@@ -38,7 +38,6 @@ errata: []
 # NOR : ECOX2300575L/Bleue-1
 
 <!-- p. 3 -->
-<!-- pied-page: PLFRSS 2023 • 3 -->
 
 # SOMMAIRE
 
@@ -58,7 +57,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: PLFRSS 2023 • 7 -->
 
 ## Article 1 – Fermeture des principaux régimes spéciaux de retraite
 
@@ -72,10 +70,8 @@ Certains de ces régimes ont notamment maintenu des âges de départ anticipé q
 
 Ainsi, à titre d’illustration, la durée de versement des pensions est plus élevée dans l’essentiel des régimes spéciaux par rapport à l’ensemble de la population:
 
-###### Tableau 1 : Durée constatée de versement de la pension pour les hommes en 2020
-
 <!-- tableau id=p007-t254 pages=7 -->
-Tableau 1 : Durée constatée de versement de la pension pour les hommes en 2020
+- **Titre** : Tableau 1 : Durée constatée de versement de la pension pour les hommes en 2020
 
 |  | Catégorie de pensionnés |  | Durée de versement de la pension |
 | --- | --- | --- | --- |
@@ -85,14 +81,12 @@ Tableau 1 : Durée constatée de versement de la pension pour les hommes en 2020
 | ›› Industries électriques et gazières |  | 26,5 ans |  |
 | ›› RATP |  | 26,9 ans |  |
 | › SNCF |  | 27,2 ans |  |
+
+- **Source** : DSS, à partir des données des caisses
 <!-- /tableau -->
 
-Source : DSS, à partir des données des caisses
-
-###### Tableau 2 : Durée constatée de versement de la pension pour les femmes en 2020
-
 <!-- tableau id=p007-t410 pages=7 -->
-Tableau 2 : Durée constatée de versement de la pension pour les femmes en 2020
+- **Titre** : Tableau 2 : Durée constatée de versement de la pension pour les femmes en 2020
 
 | Catégorie de pensionnées |  | Durée de versement de la pension |
 | --- | --- | --- |
@@ -102,9 +96,9 @@ Tableau 2 : Durée constatée de versement de la pension pour les femmes en 2020
 | ›› Industries électriques et gazières | 30,1 ans |  |
 | › SNCF | 31,7 ans |  |
 | › Banque de France | 35 ans |  |
-<!-- /tableau -->
 
-Source : DSS, à partir des données des caisses
+- **Source** : DSS, à partir des données des caisses
+<!-- /tableau -->
 
 Le financement des régimes spéciaux de retraite implique par ailleurs un effort de la solidarité nationale au bénéfice de certains secteurs ou de certaines entreprises, qui vise en partie à tenir compte de la situation démographique dégradée des régimes qui y sont rattachés, mais vient également financer les règles dérogatoires de ces régimes, notamment les départs anticipés. Les régimes spéciaux sont ainsi financés, dans une proportion variable, par des subventions publiques dont le montant s’élève à environ 5,7 Md€ pour les trois régimes les plus importants (SNCF, RATP, IEG). Les cotisations des salariés et des entreprises ne représentent que 41 % du financement des retraites à la RATP et 68 % aux IEG.
 
@@ -120,7 +114,6 @@ La mesure prévoit que le bénéfice des prestations couvrant le risque vieilles
 
 <!-- p. 8 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: 8 • PLFRSS 2023 -->
 
 Banque de France et du Conseil économique, social et environnemental (CESE) sera fermé pour les personnes recrutées dans ces organismes ou professions à compter du 1er septembre 2023. Ces assurés seront affiliés au régime général et à l’Agirc-Arrco pour le risque vieillesse, à l’exception des membres du CESE qui seront affiliés au régime général et à l’IRCANTEC.
 
@@ -162,7 +155,6 @@ La mesure relève de la seule compétence de la France.
 
 <!-- p. 9 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: PLFRSS 2023 • 9 -->
 
 Il convient de rappeler que l'article 48 du TFUE se limite à prévoir une simple coordination des législations des États membres. Les règles européennes de coordination ne mettent pas en œuvre une harmonisation des régimes nationaux de sécurité sociale. Les États membres demeurent souverains pour organiser leurs systèmes de sécurité sociale.
 
@@ -192,10 +184,8 @@ Les articles L. 711-3, L. 711-6, L. 712-1, L. 712-2, L. 712-10 et L. 713-4 du co
 
 ###### c) Application de la mesure envisagée dans les collectivités d’outre mer
 
-###### Collectivités d'Outre mer
-
 <!-- tableau id=p009-t494 pages=9 -->
-Collectivités d'Outre mer
+- **Titre** : Collectivités d'Outre mer
 
 |  |  |
 | --- | --- |
@@ -218,7 +208,6 @@ Cette fermeture aura pour conséquence une augmentation du besoin de financement
 
 <!-- p. 10 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: 10 • PLFRSS 2023 -->
 
 Enfin, la fermeture du risque vieillesse va modifier les équilibres démographiques entre les régimes, et va à ce titre faire varier les transferts au titre de la compensation démographique.
 
@@ -239,7 +228,7 @@ Concernant enfin le régime spécial du CESE, il est financé par des retenues m
 Enfin, cette mesure nécessitera de revoir le circuit de financement de ces régimes : des travaux seront conduits en 2023 dans la perspective du projet de loi de financement de la sécurité sociale pour 2024 notamment afin de maintenir le financement des prestations et droits acquis dans ces régimes. Un circuit de financement spécifique des dépenses liées au C2P devra également être prévu car les employeurs couvrent eux-mêmes leur assurés (auto-assurance) pour le risque AT-MP et ils ne sont donc actuellement pas soumis à la cotisation AT-MP de droit commun.
 
 <!-- tableau id=p010-t656 pages=10-11 -->
-Les montants précités pour 2023 dans le tableau ci-dessous ont été ajustés pour tenir compte de l’entrée en vigueur de la mesure à compter du 1er septembre 2023.
+- **Titre** : Les montants précités pour 2023 dans le tableau ci-dessous ont été ajustés pour tenir compte de l’entrée en vigueur de la mesure à compter du 1er septembre 2023.
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -255,7 +244,6 @@ Les montants précités pour 2023 dans le tableau ci-dessous ont été ajustés 
 
 <!-- p. 11 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: PLFRSS 2023 • 11 -->
 
 (1) L’impact financier lié au régime des IEG n’est pas pris en compte car du fait du mécanisme d’adossement, les cotisations « régimes de droit commun » versées au régime spécial sont déjà reversées aux régimes de droit commun.
 
@@ -301,14 +289,11 @@ Sans objet.
 
 <!-- p. 12 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: 12 • PLFRSS 2023 -->
 
 L’ensemble des entreprises et organismes concernés recrutent d’ores et déjà des personnels de droit privé hors statut lorsqu’il existe (cf. tableau n°1), ce qui permet d’envisager une mise en œuvre facilitée. S’agissant plus particulièrement des clercs et employés de notaires, les salariés du notariat dont la durée de travail est inférieure à 50 % (soit 17h30 par semaine) sont actuellement affiliés aux régimes de droit commun (cf. article 2 du décret n° 90-1215 du 20 décembre 1990).
 
-###### Tableau n°3 : Répartition des effectifs des entreprises ou organismes concernés selon le statut
-
 <!-- tableau id=p012-t113 pages=12 -->
-Tableau n°3 : Répartition des effectifs des entreprises ou organismes concernés selon le statut
+- **Titre** : Tableau n°3 : Répartition des effectifs des entreprises ou organismes concernés selon le statut
 
 |  | Embauches › Effectif total | Embauches › Statutaires | Embauches › Contractuels hors statut | Stock › Effectif total | Stock › Statutaires | Stock › Contractuels hors statut |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -355,7 +340,6 @@ La mesure entrera en vigueur le 1er septembre 2023 pour les nouveaux embauchés,
 
 <!-- p. 13 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: PLFRSS 2023 • 13 -->
 
 ###### c) Modalités d’information des assurés ou cotisants
 
@@ -367,12 +351,9 @@ La mise en œuvre de cette mesure sera suivie chaque année dans le cadre des tr
 
 <!-- p. 14 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: 14 • PLFRSS 2023 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p014-t098 pages=14 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -385,7 +366,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 15 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: PLFRSS 2023 • 15 -->
 
 <!-- tableau id=p015-t054 pages=15 -->
 | Par. 1er - Il est institué une caisse de retraite et de prévoyance pour les clercs et employés de l'un ou l'autre sexe des études notariales, des chambres de notaires, des caisses de garantie, de la caisse créée par la présente loi, ainsi que des organismes professionnels assimilés, par arrêté du garde des sceaux, ministre de la justice, et du ministre du travail et de la sécurité sociale, après avis du conseil supérieur du notariat siégeant en comité mixte. Par. 2 - Cette caisse a pour objet la constitution, au profit de l'affilié, d'une pension en cas de vieillesse ou d'invalidité prématurée, et, en cas de décès, d'une pension au profit du conjoint et des enfants mineurs, la gestion des risques maladie, longue maladie, maternité et décès, le versement d'indemnités en cas de chômage et, éventuellement, la création d'œuvres sanitaires et sociales, dans les conditions déterminées par le décret en Conseil d'Etat prévu à l'article 5 de la présente loi. L'affiliation à cette caisse est obligatoire pour tous les clercs et employés, dès leur entrée en fonctions. Le contrôle dans les études de notaire en ce qui concerne l'application des prescriptions de la présente loi et des textes pris pour son application est assuré dans des conditions et par des catégories de personnes fixées par décret en Conseil d'Etat. Les contrôleurs sont soumis au secret professionnel. | Par. 1er - Il est institué une caisse de retraite et de prévoyance pour les clercs et employés de l'un ou l'autre sexe des études notariales, des chambres de notaires, des caisses de garantie, de la caisse créée par la présente loi, ainsi que des organismes professionnels assimilés, par arrêté du garde des sceaux, ministre de la justice, et du ministre du travail et de la sécurité sociale, après avis du conseil supérieur du notariat siégeant en comité mixte. Par. 2 - Cette caisse a pour objet la constitution, au profit de l'affilié, d'une pension en cas de vieillesse ou d'invalidité prématurée, et, en cas de décès, d'une pension au profit du conjoint et des enfants mineurs, la gestion des risques maladie, longue maladie, maternité et décès, le versement d'indemnités en cas de chômage et, éventuellement, la création d'œuvres sanitaires et sociales, dans les conditions déterminées par le décret en Conseil d'Etat prévu à l'article 5 de la présente loi. Cette caisse a également pour objet la constitution, pour les clercs et employés de notaire recrutés jusqu’au 31 août 2023, d’une pension en cas de vieillesse et, en cas de décès, d’une pension au profit du conjoint et des enfants mineurs. L'affiliation à cette caisse est obligatoire pour tous les clercs et employés, dès leur entrée en fonctions. Le contrôle dans les études de notaire en ce qui concerne l'application des prescriptions de la présente loi et des textes pris pour son application est assuré dans des conditions et par des catégories de personnes fixées par décret en Conseil d'Etat. Les contrôleurs sont soumis au secret professionnel. |
@@ -397,7 +377,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 16 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: 16 • PLFRSS 2023 -->
 
 <!-- tableau id=p016-t054 pages=16-17 -->
 | Les organismes bénéficiant d'une délégation de gestion concluent une convention avec les organismes chargés de la gestion des régimes obligatoires. Les organismes à qui sont confiées des opérations de gestion reçoivent des caisses d'assurance maladie des remises de gestion en contrepartie des dépenses de fonctionnement exposées pour l'exécution des opérations de gestion. Un décret en Conseil d'Etat détermine les modalités d'organisation, de mise en œuvre et de financement de ces opérations de gestion, notamment dans le cadre de conventions, ainsi que les modalités d'évaluation de leurs résultats. Les conventions précisent, le cas échéant, les conditions dans lesquelles les organismes concernés peuvent participer aux actions portant sur l'accès aux droits et sur la gestion du risque. Ce décret détermine également les conditions dans lesquelles il peut être mis fin à ces opérations de gestion en cas de défaillance rendant impossible la gestion des régimes obligatoires dans des conditions normales. | sécurité sociale assurés mentionnés aux articles L. 712-1 et L. 712-2. Les organismes bénéficiant d'une délégation de gestion concluent une convention avec les organismes chargés de la gestion des régimes obligatoires. Les organismes à qui sont confiées des opérations de gestion reçoivent des caisses d'assurance maladie des remises de gestion en contrepartie des dépenses de fonctionnement exposées pour l'exécution des opérations de gestion. Un décret en Conseil d'Etat détermine les modalités d'organisation, de mise en œuvre et de financement de ces opérations de gestion, notamment dans le cadre de conventions, ainsi que les modalités d'évaluation de leurs résultats. Les conventions précisent, le cas échéant, les conditions dans lesquelles les organismes concernés peuvent participer aux actions portant sur l'accès aux droits et sur la gestion du risque. Ce décret détermine également les conditions dans lesquelles il peut être mis fin à ces opérations de gestion en cas de défaillance rendant impossible la gestion des régimes obligatoires dans des conditions normales. |
@@ -416,11 +395,9 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 17 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: PLFRSS 2023 • 17 -->
 
 <!-- p. 18 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: 18 • PLFRSS 2023 -->
 
 de l'application de la législation générale sur les pensions. Elles sont liquidées et payées par les administrations ou établissements auxquels appartiennent les intéressés.
 
@@ -477,7 +454,6 @@ Les agents contractuels de droit public et les personnes mentionnées à l’art
 
 <!-- p. 19 -->
 <!-- entete-page: Article 1 – Fermeture des principaux régimes spéciaux de retraite -->
-<!-- pied-page: PLFRSS 2023 • 19 -->
 
 <!-- tableau id=p019-t054 pages=19 -->
 | L'institution mentionnée au premier alinéa du présent article est soumise au contrôle de l'inspection générale des affaires sociales. | Le premier alinéa de l'article L. 355-2 s'applique aux prestations servies par cette institution. L'institution mentionnée au premier alinéa du présent article est soumise au contrôle de l'inspection générale des affaires sociales. |
@@ -487,7 +463,6 @@ Les agents contractuels de droit public et les personnes mentionnées à l’art
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- pied-page: 20 • PLFRSS 2023 -->
 
 ## Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés
 
@@ -531,7 +506,6 @@ Conformément à l’article 1er de la loi du 14 mars 2022 relative aux lois de 
 
 <!-- p. 21 -->
 <!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
-<!-- pied-page: PLFRSS 2023 • 21 -->
 
 #### III. Aspects juridiques
 
@@ -565,10 +539,8 @@ Aucune disposition n’est abrogée.
 
 ###### c) Application de la mesure envisagée dans les collectivités d’outre mer
 
-###### Collectivités d'Outre mer
-
 <!-- tableau id=p021-t614 pages=21 -->
-Collectivités d'Outre mer
+- **Titre** : Collectivités d'Outre mer
 
 |  |  |
 | --- | --- |
@@ -581,7 +553,6 @@ Collectivités d'Outre mer
 
 <!-- p. 22 -->
 <!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
-<!-- pied-page: 22 • PLFRSS 2023 -->
 
 #### IV. Evaluation des impacts
 
@@ -636,7 +607,6 @@ On estime qu’à N+1 de l’entrée en vigueur du dispositif, 90% des entrepris
 
 <!-- p. 23 -->
 <!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
-<!-- pied-page: PLFRSS 2023 • 23 -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -684,7 +654,6 @@ Le principal impact en termes d’emploi et de budget concernera sera sur les se
 
 <!-- p. 24 -->
 <!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
-<!-- pied-page: 24 • PLFRSS 2023 -->
 
 #### V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -710,12 +679,9 @@ La publication des indicateurs sera transmise au ministère du travail. Cette tr
 
 <!-- p. 25 -->
 <!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
-<!-- pied-page: PLFRSS 2023 • 25 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p025-t098 pages=25 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -724,7 +690,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 26 -->
 <!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
-<!-- pied-page: 26 • PLFRSS 2023 -->
 
 1° Sur les matières mentionnées aux articles L. 1233-21 et L. 1233-22 selon les modalités prévues à ces mêmes articles ;
 
@@ -772,12 +737,10 @@ Art. L. 5121-8. – Les entreprises qui méconnaissent l’obligation de publica
 
 <!-- p. 27 -->
 <!-- entete-page: Article 2 – Obligation de publication d’indicateurs relatifs à l’emploi des salariés âgés -->
-<!-- pied-page: PLFRSS 2023 • 27 -->
 
 ###### Le produit de cette pénalité est affecté à la caisse mentionnée à l’article L. 222-1 du code la sécurité sociale.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 • PLFRSS 2023 -->
 
 ## Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales
 
@@ -805,7 +768,6 @@ En revanche, il demeure indispensable de mettre en place les actions de coordina
 
 <!-- p. 29 -->
 <!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
-<!-- pied-page: PLFRSS 2023 • 29 -->
 
 Par cohérence, le projet de transfert des cotisations collectées ou gérées par la Caisse des dépôts et consignations est également retiré.
 
@@ -845,7 +807,6 @@ Il est de jurisprudence constante par la CJUE qu’il appartient ainsi à la lé
 
 <!-- p. 30 -->
 <!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
-<!-- pied-page: 30 • PLFRSS 2023 -->
 
 ###### b) La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
@@ -861,10 +822,8 @@ Modification des articles L.213-1, L.213-1-1, L. 243-6-6 et L. 243-6-7du code de
 
 Le IV de l’article 6, le 1° du I et le II de l’article 7 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023 sont supprimés, ainsi que le 18° du II de l’article 18 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020.
 
-###### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p030-t301 pages=30 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'Outre-mer | Collectivités d'Outre-mer |
 | --- | --- |
@@ -891,7 +850,6 @@ Il conduira en parallèle à renoncer aux gains d’efficience pour le recouvrem
 
 <!-- p. 31 -->
 <!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
-<!-- pied-page: PLFRSS 2023 • 31 -->
 
 -Maladie
 
@@ -953,7 +911,6 @@ Aucun texte nécessaire.
 
 <!-- p. 32 -->
 <!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
-<!-- pied-page: 32 • PLFRSS 2023 -->
 
 ###### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -969,12 +926,9 @@ Sans objet.
 
 <!-- p. 33 -->
 <!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
-<!-- pied-page: PLFRSS 2023 • 33 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p033-t098 pages=33 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L.213-1 du code de la sécurité sociale |  | Article L.213-1 modifié du code de la sécurité sociale |
 | --- | --- | --- | --- |
@@ -998,7 +952,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 34 -->
 <!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
-<!-- pied-page: 34 • PLFRSS 2023 -->
 
 9° De la contribution mentionnée à l’article 14 de la loi du 25 juillet 1994 relative à l'organisation du temps de travail, aux recrutements et aux mutations dans la fonction publique.
 
@@ -1028,7 +981,6 @@ La convention précise les modalités selon lesquelles les organismes mentionné
 
 <!-- p. 35 -->
 <!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
-<!-- pied-page: PLFRSS 2023 • 35 -->
 
 <!-- tableau id=p035-t054 pages=35 -->
 |  |  |  |  |
@@ -1055,7 +1007,6 @@ La convention précise les modalités selon lesquelles les organismes mentionné
 
 <!-- p. 36 -->
 <!-- entete-page: Article 3 – Modifications de l’organisation du recouvrement des cotisations sociales -->
-<!-- pied-page: 36 • PLFRSS 2023 -->
 
 <!-- tableau id=p036-t057 pages=36 -->
 | 5555-1 du code des transports au titre des rémunérations | 5555-1 du code des transports au titre des rémunérations |
@@ -1089,7 +1040,6 @@ Article  7 de la loi n°2022-1616 du 23 décembre 2022 de financement de la séc
 (…) III.-A.-Par dérogation aux 2° et 3° du XII de l'article 18 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020, les 6°, 13°, 14° et 15° ainsi que les b et d du 16° du II du même article 18, en tant qu'ils concernent les cotisations et contributions dues aux organismes mentionnés aux articles L. 922-1 et L. 922-4 du code de la sécurité sociale, sont applicables au recouvrement des cotisations et contributions dues au titre des périodes d'activité courant à compter du 1er janvier 2024. Ces organismes demeurent, après cette date, pleinement compétents pour enregistrer les droits à la retraite complémentaire acquis par leurs assurés et pour leur verser les prestations. B.-Par dérogation au c du 4° du XII de l'article 18 de la loi n° 2019-1446 du 24 décembre 2019 précitée, le 6° du II du même article 18 est applicable au titre des périodes d'activité courant à compter du 1er janvier 2025 en tant qu'il concerne les cotisations d'assurance vieillesse des agents de la fonction publique territoriale et de la fonction publique hospitalière, les cotisations d'assurance vieillesse des agents non titulaires de la fonction publique, les cotisations de retraite additionnelle des agents de la fonction publique, et les contributions mentionnées à l'article 14 de la loi n° 94-628 du 25 juillet 1994 relative à l'organisation du temps de travail, aux recrutements et aux mutations dans la fonction publique -A
 
 <!-- p. 37 -->
-<!-- pied-page: PLFRSS 2023 • 37 -->
 
 ## Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance
 
@@ -1119,7 +1069,6 @@ L’ensemble de ces mesures entrent en vigueur le 1er septembre 2023 et seront a
 
 <!-- p. 38 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 38 • PLFRSS 2023 -->
 
 ###### b) Autres options possibles
 
@@ -1173,7 +1122,6 @@ Sont modifiés :
 
 <!-- p. 39 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 39 -->
 
 -Le code rural et de la pêche maritime : articles L. 732-25 et L. 781-33 ;
 
@@ -1195,10 +1143,8 @@ Sont créés :
 
 L’article L.416-1 du code des communes et l’article L. 223-8 du code de justice administrative sont abrogés.
 
-###### c) Application de la mesure envisagée dans les collectivités d’outre mer
-
 <!-- tableau id=p039-t263 pages=39 -->
-c) Application de la mesure envisagée dans les collectivités d’outre mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 | Collectivités d'Outre mer | Collectivités d'Outre mer |
 | --- | --- |
@@ -1226,7 +1172,7 @@ Il s’établirait à 2,1 Md€ en 2024, 3,4 Md€ en 2025 et 4,9 Md€ en 2026 
 Les dotations et subventions à la charge de l’Etat au titre de l’équilibrage de certains régimes seraient en outre ajustées à la baisse compte tenu des économies induites par la réforme pour ces régimes (pour 20 M€ en 2023, 0,3 Md€ en 2024, 0,5 Md€ en 2025, et 0,5 Md€ en 2026).
 
 <!-- tableau id=p039-t676 pages=39 -->
-La mesure conduirait également à une amélioration du solde des régimes complémentaires, évaluée à 2,1 Md€ en 2026.
+- **Titre** : La mesure conduirait également à une amélioration du solde des régimes complémentaires, évaluée à 2,1 Md€ en 2026.
 
 | Organismes impactés | Impact financier en droits constatés (en M€) | Impact financier en droits constatés (en M€) | Impact financier en droits constatés (en M€) | Impact financier en droits constatés (en M€) |
 | --- | --- | --- | --- | --- |
@@ -1238,7 +1184,6 @@ La mesure conduirait également à une amélioration du solde des régimes compl
 
 <!-- p. 40 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 40 • PLFRSS 2023 -->
 
 <!-- tableau id=p040-t054 pages=40 -->
 | ROBSS |  |  |  |  |
@@ -1284,7 +1229,6 @@ Avant mesures d’accompagnement, la durée moyenne en retraite (calculée comme
 
 <!-- p. 41 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 41 -->
 
 ###### Rapport entre la durée de la retraite et la durée de vie totale, avant et après la mesure combinant le relèvement de l’AOD et la hausse plus rapide de la DAR (si la mesure était appliquée à l’ensemble des assurés, sans les ajustements au titre de l’inaptitude et des carrières longues)
 
@@ -1308,7 +1252,6 @@ Le relèvement des bornes d’âge et de la durée d’assurance nécessitera de
 
 <!-- p. 42 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 42 • PLFRSS 2023 -->
 
 ###### c) impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
 
@@ -1336,12 +1279,9 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 
 <!-- p. 43 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 43 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p043-t098 pages=43 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -1354,7 +1294,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 44 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 44 • PLFRSS 2023 -->
 
 <!-- tableau id=p044-t054 pages=44-45 -->
 | Bénéficient du taux plein même s'ils ne justifient pas de la durée requise d'assurance ou de périodes équivalentes dans le régime général et un ou plusieurs autres régimes obligatoires : 1° Les assurés qui atteignent l'âge prévu à l'article L. 161-17-2 augmenté de cinq années ; 1° bis Les assurés ayant interrompu leur activité professionnelle en raison de leur qualité d'aidant familial telle que définie à l'article L. 245-12 du code de l'action sociale et des familles qui atteignent l'âge de soixante-cinq ans dans des conditions déterminées par décret en Conseil d'Etat ; 1° ter Les assurés justifiant d'une incapacité permanente au moins égale à un taux fixé par décret, qui atteignent l'âge mentionné à l'article L. 161-17-2 ; 2°) les assurés reconnus inaptes au travail dans les conditions prévues à l'article L. 351-7 ; 3°) les anciens déportés ou internés titulaires de la carte de déporté ou interné de la Résistance ou de la carte de déporté ou interné politique ; 4°) les mères de famille salariées justifiant d'une durée minimum d'assurance dans le régime général, ou dans ce régime et celui des salariés agricoles qui ont élevé au moins un nombre minimum d'enfants, dans les conditions prévues au deuxième alinéa de l'article L. 342-4, et qui ont exercé un travail manuel ouvrier pendant une durée déterminée ; 4° bis) les travailleurs handicapés admis à demander la liquidation de leur pension de retraite avant l'âge prévu au premier alinéa de l'article L. 351-1 ; 5°) les anciens prisonniers de guerre lorsque, sur leur demande, leur pension est liquidée à un âge variant suivant la durée de captivité dans des conditions fixées par décret. Les anciens prisonniers de guerre évadés de guerre, au-delà d'un certain temps de captivité, et les anciens prisonniers rapatriés pour maladie peuvent choisir le régime le plus favorable. Toute partie de mois n'est pas prise en considération. Les dispositions du 5°) ci-dessus s'appliquent à tous les anciens combattants pour leur durée de service actif passé sous les drapeaux. | Bénéficient du taux plein même s'ils ne justifient pas de la durée requise d'assurance ou de périodes équivalentes dans le régime général et un ou plusieurs autres régimes obligatoires : 1° Les assurés qui atteignent l'âge prévu à l'article L. 161-17-2 augmenté de cinq années prévu au premier alinéa de l’article L. 161-17-2 augmenté de trois années; 1° bis Les assurés ayant interrompu leur activité professionnelle en raison de leur qualité d'aidant familial telle que définie à l'article L. 245-12 du code de l'action sociale et des familles qui atteignent l'âge de soixante-cinq ans dans des conditions déterminées par décret en Conseil d'Etat ; 1° ter Les assurés justifiant d'une incapacité permanente au moins égale à un taux fixé par décret, qui atteignent l'âge mentionné à l'article L. 161-17-2 ; 2°) les assurés reconnus inaptes au travail dans les conditions prévues à l'article L. 351-7 ; 3°) les anciens déportés ou internés titulaires de la carte de déporté ou interné de la Résistance ou de la carte de déporté ou interné politique ; 4°) les mères de famille salariées justifiant d'une durée minimum d'assurance dans le régime général, ou dans ce régime et celui des salariés agricoles qui ont élevé au moins un nombre minimum d'enfants, dans les conditions prévues au deuxième alinéa de l'article L. 342-4, et qui ont exercé un travail manuel ouvrier pendant une durée déterminée ; 4° bis) les travailleurs handicapés admis à demander la liquidation de leur pension de retraite avant l'âge prévu au premier alinéa de l'article L. 351-1 ; 5°) les anciens prisonniers de guerre lorsque, sur leur demande, leur pension est liquidée à un âge variant suivant la durée de captivité dans des conditions fixées par décret. Les anciens prisonniers de guerre évadés de guerre, au-delà d'un certain temps de captivité, et les anciens prisonniers rapatriés pour maladie peuvent choisir le régime le plus favorable. Toute partie de mois n'est pas prise en considération. Les dispositions du 5°) ci-dessus s'appliquent à tous les anciens combattants pour leur durée de service actif passé sous les drapeaux. |
@@ -1369,11 +1308,9 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 45 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 45 -->
 
 <!-- p. 46 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 46 • PLFRSS 2023 -->
 
 <!-- tableau id=p046-t054 pages=46 -->
 | Article L. 13 actuel du code des pensions civiles et militaires | Article L. 13 modifié du code des pensions civiles et militaires | Article L. 13 modifié du code des pensions civiles et militaires |
@@ -1445,7 +1382,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 47 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 47 -->
 
 bénéficiaire de l'élément de la prestation relevant du 1° de l'article L. 245-3 du code de l'action sociale et des familles.
 
@@ -1497,7 +1433,6 @@ Le nombre de trimestres pris en compte pour ce calcul est égal, à la date de l
 
 <!-- p. 48 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 48 • PLFRSS 2023 -->
 
 <!-- tableau id=p048-t054 pages=48 -->
 | a sécurité sociale et en sus du nombre de trimestres | mentionné à l'article L. 161-17-2 du code de la sécurité sociale et en sus du nombre de trimestres nécessaires pour obtenir le pourcentage maximum mentionné à l'article L. 13. Toutefois, les bonifications de durée de services et majorations de durée d'assurance, à l'exclusion de celles accordées au titre des enfants et du handicap, prévues par les dispositions législatives et réglementaires, quel que soit le régime de retraite de base au titre duquel elles ont été acquises, ne sont pas prises en compte pour le calcul de la durée d'assurance mentionnée au premier alinéa du présent III. Un décret fixe la liste des bonifications et majorations de durée auxquelles s'applique le présent alinéa. Sont pris en compte pour ce calcul les trimestres entiers cotisés. Le coefficient de majoration est de 1,25 % par trimestre supplémentaire. | mentionné à l'article L. 161-17-2 du code de la sécurité sociale et en sus du nombre de trimestres nécessaires pour obtenir le pourcentage maximum mentionné à l'article L. 13. Toutefois, les bonifications de durée de services et majorations de durée d'assurance, à l'exclusion de celles accordées au titre des enfants et du handicap, prévues par les dispositions législatives et réglementaires, quel que soit le régime de retraite de base au titre duquel elles ont été acquises, ne sont pas prises en compte pour le calcul de la durée d'assurance mentionnée au premier alinéa du présent III. Un décret fixe la liste des bonifications et majorations de durée auxquelles s'applique le présent alinéa. Sont pris en compte pour ce calcul les trimestres entiers cotisés. Le coefficient de majoration est de 1,25 % par trimestre supplémentaire. |
@@ -1522,7 +1457,6 @@ Le nombre de trimestres pris en compte pour ce calcul est égal, à la date de l
 
 <!-- p. 49 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 49 -->
 
 2° Lorsque le fonctionnaire est mis à la retraite pour invalidité et qu'il n'a pas pu être reclassé dans un emploi compatible avec son état de santé ; 3° Lorsque le fonctionnaire civil est parent d'un enfant vivant, âgé de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour cet enfant, interrompu ou réduit son activité dans des conditions fixées par décret en Conseil d'Etat et qu'il ait accompli quinze années de services effectifs. Sont assimilées à l'interruption ou à la réduction d'activité mentionnée à l'alinéa précédent les périodes n'ayant pas donné lieu à cotisation obligatoire dans un régime de retraite de base, dans des conditions fixées par décret en Conseil d'Etat. Sont assimilés à l'enfant mentionné au premier alinéa les enfants énumérés au II de l'article L. 18 que l'intéressé a élevés dans les conditions prévues au III dudit article. Les conditions d'ouverture du droit liées à l'enfant doivent être remplies à la date de la demande de pension ; 4° Lorsque le fonctionnaire ou son conjoint est atteint d'une infirmité ou d'une maladie incurable le plaçant dans
 
@@ -1546,7 +1480,6 @@ Lorsque le fonctionnaire a occupé plusieurs emplois parmi ceux mentionnés aux 
 
 <!-- p. 50 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 50 • PLFRSS 2023 -->
 
 <!-- tableau id=p050-t054 pages=50-51 -->
 | l'impossibilité d'exercer une quelconque profession, dans les conditions prévues à l'article L. 31 et sous réserve que le fonctionnaire ait accompli au moins quinze ans de services ; 5° Un décret fixe les conditions dans lesquelles l'âge d'ouverture du droit à pension est abaissé, par rapport à un âge de référence de soixante ans, pour les fonctionnaires handicapés qui totalisent, alors qu'ils étaient atteints d'une incapacité permanente d'au moins 50 %, une durée d'assurance au moins égale à une limite fixée par ce décret, tout ou partie de cette durée ayant donné lieu à versement de retenues pour pensions. Une majoration de pension est accordée aux fonctionnaires handicapés visés à l'alinéa précédent, dans des conditions déterminées par décret en Conseil d'Etat. II. – La liquidation de la pension militaire intervient : 1° Lorsqu'un officier est radié des cadres par limite d'âge ou par limite de durée de services, ou par suite d'infirmités, ou encore s'il réunit, à la date de son admission à la retraite, vingt-sept ans de services effectifs ; 1° bis Lorsqu'un militaire est parent d'un enfant vivant de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour cet enfant, interrompu ou réduit son activité dans des conditions fixées par décret en Conseil d'Etat et qu'il ait accompli quinze années de services effectifs. Sont assimilées à l'interruption ou à la réduction d'activité mentionnée à l'alinéa précédent les périodes n'ayant pas donné lieu à cotisation obligatoire dans un régime de retraite de base, dans des conditions fixées par décret en Conseil d'Etat. Sont assimilés à l'enfant mentionné au premier alinéa les enfants énumérés au II de l'article L. 18 que l'intéressé a élevés dans les conditions prévues au III dudit article ; 2° Lorsqu'un militaire non officier est radié des cadres par limite d'âge, ou par suite d'infirmités, ou encore s'il réunit, à la date de son admission à la retraite, dix-sept ans de services effectifs ; 3° Pour un militaire, lorsque son conjoint est atteint d'une infirmité ou d'une maladie incurable le plaçant dans l'impossibilité d'exercer une quelconque profession, et sous réserve que le militaire ait accompli au moins quinze ans de services ; 4° Pour les officiers généraux placés en deuxième section, conformément aux dispositions de l'article L. 4141-1 du code de la défense, à compter de soixante-sept ans. III. – La liquidation de la solde de réforme intervient immédiatement. Toutefois, cette solde n'est perçue que pendant un temps égal à la durée des services effectivement accomplis par son bénéficiaire. | 4° Lorsque le fonctionnaire ou son conjoint est atteint d'une infirmité ou d'une maladie incurable le plaçant dans l'impossibilité d'exercer une quelconque profession, dans les conditions prévues à l'article L. 31 et sous réserve que le fonctionnaire ait accompli au moins quinze ans de services ; 5° Un décret fixe les conditions dans lesquelles l'âge d'ouverture du droit à pension est abaissé, par rapport à un âge de référence de soixante ans, pour les fonctionnaires handicapés qui totalisent, alors qu'ils étaient atteints d'une incapacité permanente d' au moins 50 %, une durée d'assurance au moins égale à une limite fixée par ce décret, tout ou partie de cette durée ayant donné lieu à versement de retenues pour pensions. Une majoration de pension est accordée aux fonctionnaires handicapés visés à l'alinéa précédent, dans des conditions déterminées par décret en Conseil d'Etat. 6° Par limite d’âge. II. – La liquidation de la pension militaire intervient : 1° Lorsqu'un officier est radié des cadres par limite d'âge ou par limite de durée de services, ou par suite d'infirmités, ou encore s'il réunit, à la date de son admission à la retraite, vingt-sept ans de services effectifs ; 1° bis Lorsqu'un militaire est parent d'un enfant vivant de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour cet enfant, interrompu ou réduit son activité dans des conditions fixées par décret en Conseil d'Etat et qu'il ait accompli quinze années de services effectifs. Sont assimilées à l'interruption ou à la réduction d'activité mentionnée à l'alinéa précédent les périodes n'ayant pas donné lieu à cotisation obligatoire dans un régime de retraite de base, dans des conditions fixées par décret en Conseil d'Etat. Sont assimilés à l'enfant mentionné au premier alinéa les enfants énumérés au II de l'article L. 18 que l'intéressé a élevés dans les conditions prévues au III dudit article ; 2° Lorsqu'un militaire non officier est radié des cadres par limite d'âge, ou par suite d'infirmités, ou encore s'il réunit, à la date de son admission à la retraite, dix-sept ans de services effectifs ; 3° Pour un militaire, lorsque son conjoint est atteint d'une infirmité ou d'une maladie incurable le plaçant dans l'impossibilité d'exercer une quelconque profession, et sous réserve que le militaire ait accompli au moins quinze ans de services ; 4° Pour les officiers généraux placés en deuxième section, conformément aux dispositions de l'article L. 4141-1 du code de la défense, à compter de soixante-sept ans. III. – La liquidation de la solde de réforme intervient immédiatement. Toutefois, cette solde n'est perçue que pendant un temps égal à la durée des services effectivement accomplis par son bénéficiaire. |
@@ -1560,11 +1493,9 @@ Lorsque le fonctionnaire a occupé plusieurs emplois parmi ceux mentionnés aux 
 
 <!-- p. 51 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 51 -->
 
 <!-- p. 52 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 52 • PLFRSS 2023 -->
 
 <!-- tableau id=p052-t054 pages=52 -->
 | Pour les assurés qui demandent la liquidation de leurs droits à retraite avant l'âge prévu à l'article L. 161-17-2 du code de la sécurité sociale augmenté de cinq années et qui ne justifient pas, tant dans le régime institué par le présent chapitre que dans un ou plusieurs autres régimes obligatoires, d'une durée minimale d'assurance ou de périodes reconnues équivalentes égale à la durée mentionnée à l'article L. 161-17-3 du code de la sécurité sociale, il est appliqué un coefficient de minoration au montant de la pension de retraite forfaitaire et de la pension de retraite proportionnelle. Ce coefficient n'est pas applicable au montant de la pension de retraite forfaitaire et de la pension de retraite proportionnelle liquidées en application de l'article L. 732-23. | Pour les assurés qui demandent la liquidation de leurs droits à retraite avant l'âge prévu à l'article L. 161-17-2 du code de la sécurité sociale augmenté de cinq années prévu au premier alinéa de l’article L. 161-17-2 du code de la sécurité sociale augmenté de trois années et qui ne justifient pas, tant dans le régime institué par le présent chapitre que dans un ou plusieurs autres régimes obligatoires, d'une durée minimale d'assurance ou de périodes reconnues équivalentes égale à la durée mentionnée à l'article L. 161-17-3 du code de la sécurité sociale, il est appliqué un coefficient de minoration au montant de la pension de retraite forfaitaire et de la pension de retraite proportionnelle. Ce coefficient n'est pas applicable au montant de la pension de retraite forfaitaire et de la pension de retraite proportionnelle liquidées en application de l'article L. 732-23. |
@@ -1584,7 +1515,6 @@ Lorsque le fonctionnaire a occupé plusieurs emplois parmi ceux mentionnés aux 
 
 <!-- p. 53 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 53 -->
 
 vigueur. Cette limite d'âge est fixée à : 1° Soixante-sept ans pour celui occupant un emploi ne relevant pas de la catégorie active, au sens du premier alinéa du 1° du I de l'article L. 24 du code des pensions civiles et militaires de retraite ; 2° Un âge au plus égal à la limite définie au 1° ci-dessus pour celui occupant un emploi de la catégorie active figurant sur la nomenclature établie en application du 1° du I de l'article L. 24 du code précité.
 
@@ -1601,7 +1531,6 @@ vigueur. Cette limite d'âge est fixée à : 1° Soixante-sept ans pour celui oc
 
 <!-- p. 54 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 54 • PLFRSS 2023 -->
 
 <!-- tableau id=p054-t054 pages=54 -->
 | Sous réserve des exceptions légalement prévues par des dispositions spéciales, la limite d'âge des agents contractuels est fixée à soixante-sept ans. | Sous réserve des exceptions légalement prévues par des dispositions spéciales, la limite d'âge des agents contractuels est fixée à soixante-sept ans. Toutefois, l’agent contractuel occupant un emploi auquel s’applique la limite d’âge mentionnée au premier alinéa du présent article ou une limite d’âge qui lui est égale ou supérieure peut, sur autorisation, être maintenu en fonctions jusqu’à l’âge de soixante-dix ans. Le refus d’autorisation est motivé. Le bénéfice cumulé de ce maintien en fonctions et des reculs de limite d’âge prévus à l’article L. 556-12 du présent code ne peut conduire l’agent contractuel à être maintenu en fonctions au-delà de soixante-dix ans. |
@@ -1614,7 +1543,6 @@ vigueur. Cette limite d'âge est fixée à : 1° Soixante-sept ans pour celui oc
 
 <!-- p. 55 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 55 -->
 
 ###### L'article L. 233-8 du présent code est applicable.
 
@@ -1644,7 +1572,6 @@ Les magistrats des tribunaux administratifs et des cours administratives d'appel
 
 <!-- p. 56 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 56 • PLFRSS 2023 -->
 
 <!-- tableau id=p056-t054 pages=56-57 -->
 | Les années de services ouvrant droit au bénéfice des dispositions de l'article 17 de la loi n° 55-366 du 3 avril 1955 ne sont pas retenues pour le calcul de la bonification prévue aux alinéas précédents. | Les années de services ouvrant droit au bénéfice des dispositions de l'article 17 de la loi n° 55-366 du 3 avril 1955 ne sont pas retenues pour le calcul de la bonification prévue aux alinéas précédents. |
@@ -1665,11 +1592,9 @@ Les magistrats des tribunaux administratifs et des cours administratives d'appel
 
 <!-- p. 57 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 57 -->
 
 <!-- p. 58 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 58 • PLFRSS 2023 -->
 
 <!-- tableau id=p058-t054 pages=58 -->
 | Article 5 actuel de la loi n° 89-1007 du 31 décembre 1989 relative au corps des ingénieurs du contrôle de la navigation aérienne | Article 5 modifié de la loi n° 89-1007 du 31 décembre 1989 relative au corps des ingénieurs du contrôle de la navigation aérienne |
@@ -1682,7 +1607,6 @@ Les magistrats des tribunaux administratifs et des cours administratives d'appel
 
 <!-- p. 59 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 59 -->
 
 Pour l'application des dispositions du I de l'article L. 14 du code des pensions civiles et militaires de retraite aux fonctionnaires relevant de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière, dont la limite d'âge est fixée à soixante-deux ans et qui réunissent les conditions prévues au I de l'article L. 24 du même code à compter de l'année 2008, la durée d'assurance fait l'objet d'une majoration. Cette majoration est fixée à un an par période de dix années de services effectifs.
 
@@ -1706,7 +1630,6 @@ I. - Les fonctionnaires appartenant ou ayant appartenu aux corps des douanes exe
 
 <!-- p. 60 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 60 • PLFRSS 2023 -->
 
 <!-- tableau id=p060-t054 pages=60 -->
 | 3° Seize trimestres pour les pensions prenant effet à compter du 1er janvier 2005 ; 4° Dix-huit trimestres pour les pensions prenant effet à compter du 1er juillet 2005. Jusqu'au 31 décembre 2005, par dérogation au deuxième alinéa du I, les fonctionnaires qui quittent le service au plus tard à soixante ans peuvent prétendre au maximum de bonifications. | 3° Seize trimestres pour les pensions prenant effet à compter du 1er janvier 2005 ; 4° Dix-huit trimestres pour les pensions prenant effet à compter du 1er juillet 2005. Jusqu'au 31 décembre 2005, par dérogation au deuxième alinéa du I, les fonctionnaires qui quittent le service au plus tard à soixante ans peuvent prétendre au maximum de bonifications. |
@@ -1717,7 +1640,6 @@ I. - Les fonctionnaires appartenant ou ayant appartenu aux corps des douanes exe
 
 <!-- p. 61 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: PLFRSS 2023 • 61 -->
 
 <!-- tableau id=p061-t054 pages=61 -->
 | IV. - Les dispositions du présent article sont applicables aux enseignants admis à la retraite ou au bénéfice d'un avantage temporaire de retraite servi par l'Etat postérieurement au 31 août 2005. V. - Les modalités d'application du présent article sont précisées par décret en Conseil d'Etat. | IV. - Les dispositions du présent article sont applicables aux enseignants admis à la retraite ou au bénéfice d'un avantage temporaire de retraite servi par l'Etat postérieurement au 31 août 2005. V. - Les modalités d'application du présent article sont précisées par décret en Conseil d'Etat. |
@@ -1734,12 +1656,10 @@ I. - Les fonctionnaires appartenant ou ayant appartenu aux corps des douanes exe
 
 <!-- p. 62 -->
 <!-- entete-page: Article 7 – Relèvement de l'âge légal de départ à 64 ans et accélération du calendrier de relèvement de la durée d'assurance -->
-<!-- pied-page: 62 • PLFRSS 2023 -->
 
 mentionnés au présent III est fixé à soixante-deux ans. Par dérogation à l’article L. 14 bis du code des pensions civiles et militaires de retraite, leur âge d’annulation de la décote est fixé à soixante-cinq ans.
 
 <!-- p. 63 -->
-<!-- pied-page: PLFRSS 2023 • 63 -->
 
 ## Article 8 – Renforcement des départs anticipés
 
@@ -1779,7 +1699,6 @@ générale, alors que l’espérance de vie des femmes à 62 ans est de 23,1 ans
 
 <!-- p. 64 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 64 • PLFRSS 2023 -->
 
 #### II. Consultations obligatoires
 
@@ -1833,12 +1752,9 @@ Sans objet.
 
 <!-- p. 65 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 65 -->
-
-###### c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 <!-- tableau id=p065-t087 pages=65 -->
-c) Application de la mesure envisagée dans les collectivités d’outre mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 | Collectivités d'Outre mer | Collectivités d'Outre mer |
 | --- | --- |
@@ -1878,7 +1794,6 @@ Le maintien des âges actuels de départ anticipés pour les autres dispositifs 
 
 <!-- p. 66 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 66 • PLFRSS 2023 -->
 
 <!-- tableau id=p066-t054 pages=66 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
@@ -1906,7 +1821,7 @@ Le coût de l’ajustement du dispositif « RACL » consistant à :
 - à prendre en compte les trimestres acquis au titre de l’assurance vieillesse du parent au foyer (AVPF) ou de l’assurance vieillesse des aidants (Ava) pour le bénéfice de la retraite anticipée pour carrière longue, dans une limite de quatre trimestres ;
 
 <!-- tableau id=p066-t486 pages=66 -->
-est évalué à 0,3 Md€ à l’horizon 2026 sur le champ du système de retraite, dont 0,2 Md€ pour les seuls régimes de base obligatoires. Ces coûts sont estimés à respectivement 25 M€ et 10 M€ en 2023.
+- **Titre** : est évalué à 0,3 Md€ à l’horizon 2026 sur le champ du système de retraite, dont 0,2 Md€ pour les seuls régimes de base obligatoires. Ces coûts sont estimés à respectivement 25 M€ et 10 M€ en 2023.
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -1922,7 +1837,6 @@ est évalué à 0,3 Md€ à l’horizon 2026 sur le champ du système de retrai
 
 <!-- p. 67 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 67 -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -1962,7 +1876,6 @@ L’intégration de trimestres AVPF dans la durée réputée cotisée pour le b�
 
 <!-- p. 68 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 68 • PLFRSS 2023 -->
 
 ##### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -2002,12 +1915,9 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 
 <!-- p. 69 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 69 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p069-t098 pages=69 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -2019,7 +1929,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 70 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 70 • PLFRSS 2023 -->
 
 <!-- tableau id=p070-t054 pages=70-71 -->
 | sur demande de l'intéressé, donner lieu à une évaluation de son incapacité permanente par la commission mentionnée à l'article L. 241-5 du code de l'action sociale et des familles. | sur demande de l'intéressé, donner lieu à une évaluation de son incapacité permanente par la commission mentionnée à l'article L. 241-5 du code de l'action sociale et des familles. |
@@ -2040,11 +1949,9 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 71 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 71 -->
 
 <!-- p. 72 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 72 • PLFRSS 2023 -->
 
 <!-- tableau id=p072-t054 pages=72 -->
 | La pension des intéressés est majorée en fonction de la durée ayant donné lieu à cotisations considérée, dans des conditions précisées par décret. | La pension des intéressés est majorée en fonction de la durée ayant donné lieu à cotisations considérée, dans des conditions précisées par décret. |
@@ -2059,7 +1966,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 73 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 73 -->
 
 <!-- tableau id=p073-t054 pages=73 -->
 | 3°) les anciens déportés ou internés titulaires de la carte de déporté ou interné de la Résistance ou de la carte de déporté ou interné politique ; 4°) les mères de famille salariées justifiant d'une durée minimum d'assurance dans le régime général, ou dans ce régime et celui des salariés agricoles qui ont élevé au moins un nombre minimum d'enfants, dans les conditions prévues au deuxième alinéa de l'article L. 342-4, et qui ont exercé un travail manuel ouvrier pendant une durée déterminée ; 4° bis) les travailleurs handicapés admis à demander la liquidation de leur pension de retraite avant l'âge prévu au premier alinéa de l'article L. 351-1 ; 5°) les anciens prisonniers de guerre lorsque, sur leur demande, leur pension est liquidée à un âge variant suivant la durée de captivité dans des conditions fixées par décret. Les anciens prisonniers de guerre évadés de guerre, au-delà d'un certain temps de captivité, et les anciens prisonniers rapatriés pour maladie peuvent choisir le régime le plus favorable. Toute partie de mois n'est pas prise en considération. Les dispositions du 5°) ci-dessus s'appliquent à tous les anciens combattants pour leur durée de service actif passé sous les drapeaux. | de retraite dans les conditions prévues à l’article L. 351-1-5 ; 3°) les anciens déportés ou internés titulaires de la carte de déporté ou interné de la Résistance ou de la carte de déporté ou interné politique ; 4°) les mères de famille salariées justifiant d'une durée minimum d'assurance dans le régime général, ou dans ce régime et celui des salariés agricoles qui ont élevé au moins un nombre minimum d'enfants, dans les conditions prévues au deuxième alinéa de l'article L. 342-4, et qui ont exercé un travail manuel ouvrier pendant une durée déterminée ; 4° bis) les travailleurs handicapés admis à demander la liquidation de leur pension de retraite avant l'âge prévu au premier alinéa de l'article L. 351-1; 5°) les anciens prisonniers de guerre lorsque, sur leur demande, leur pension est liquidée à un âge variant suivant la durée de captivité dans des conditions fixées par décret. Les anciens prisonniers de guerre évadés de guerre, au-delà d'un certain temps de captivité, et les anciens prisonniers rapatriés pour maladie peuvent choisir le régime le plus favorable. Toute partie de mois n'est pas prise en considération. Les dispositions du 5°) ci-dessus s'appliquent à tous les anciens combattants pour leur durée de service actif passé sous les drapeaux. |
@@ -2071,7 +1977,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 74 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 74 • PLFRSS 2023 -->
 
 I. - La liquidation de la pension prévue à l'article L. 643-1 peut être demandée à partir de l'âge prévu au premier alinéa de l'article L. 351-1.
 
@@ -2103,7 +2008,6 @@ III. IV. - La condition d'âge prévue au premier alinéa du I est abaissée, da
 
 <!-- p. 75 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 75 -->
 
 <!-- tableau id=p075-t054 pages=75 -->
 |  | La pension des intéressés est majorée en fonction de la durée ayant donné lieu à cotisations considérée, dans des conditions précisées par décret. V. - La condition d’âge prévue au premier alinéa du I du présent article est abaissée, dans des conditions fixées par décret, pour les assurés relevant du 2° et du 3° de l’article L. 643-4. |
@@ -2116,7 +2020,6 @@ III. IV. - La condition d'âge prévue au premier alinéa du I est abaissée, da
 
 <!-- p. 76 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 76 • PLFRSS 2023 -->
 
 alinéa et au-delà de la durée mentionnée au deuxième alinéa donne lieu à une majoration de la pension dans des conditions fixées par décret en Conseil d'Etat. Toutefois, pour l'appréciation de cette condition de durée, les bonifications de durée de services et majorations de durée d'assurance, à l'exclusion de celles accordées au titre des enfants et du handicap, prévues par les dispositions législatives et réglementaires, quel que soit le régime de retraite de base au titre duquel elles ont été acquises, ne sont pas prises en compte. Un décret fixe la liste des bonifications et majorations auxquelles s'applique le présent alinéa.
 
@@ -2144,7 +2047,7 @@ III. IV.  - La condition d'âge prévue au premier alinéa du I est abaissée, d
 La pension des intéressés est majorée en fonction de la durée ayant donné lieu à cotisations considérée, dans des conditions précisées par décret.
 
 <!-- tableau id=p076-t665-x289 pages=76 -->
-V. - La condition d’âge prévue au premier alinéa du I du présent article est abaissée, dans des conditions fixées par décret, pour les assurés relevant du 2° et du 3° de l’article L. 653-4.
+- **Titre** : V. - La condition d’âge prévue au premier alinéa du I du présent article est abaissée, dans des conditions fixées par décret, pour les assurés relevant du 2° et du 3° de l’article L. 653-4.
 
 |  |
 | --- |
@@ -2154,7 +2057,6 @@ V. - La condition d’âge prévue au premier alinéa du I du présent article e
 
 <!-- p. 77 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 77 -->
 
 2° Des assurés ayant atteint l'âge prévu au premier alinéa de l'article L. 653-2 et relevant de l'une des catégories suivantes : -reconnus atteints d'une incapacité physique d'exercer leur profession dans les conditions prévues à l'article L. 653-6 ; -grands invalides mentionnés aux articles L. 36 et L. 37 du code des pensions militaires d'invalidité et des victimes de la guerre ; -anciens déportés et internés titulaires de la carte de déporté ou interné de la Résistance ou de la carte de déporté ou interné politique ; -personnes mentionnées au 5° de l'article L. 351-8.
 
@@ -2176,7 +2078,6 @@ Toute personne résidant sur le territoire métropolitain ou dans les collectivi
 
 <!-- p. 78 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 78 • PLFRSS 2023 -->
 
 Les ressortissants des Etats membres de la Communauté européenne et des autres Etats parties à l'accord sur l'Espace économique européen entrés en France pour y chercher un emploi et qui s'y maintiennent à ce titre ne peuvent bénéficier de l'allocation aux adultes handicapés. Le droit à l'allocation aux adultes handicapés est ouvert lorsque la personne ne peut prétendre, au titre d'un régime de sécurité sociale, d'un régime de pension de retraite ou d'une législation particulière, à un avantage de vieillesse, à l'exclusion de l'allocation de solidarité aux personnes âgées mentionnée à l'article L. 815-1, ou d'invalidité, à l'exclusion de la prestation complémentaire pour recours à constante d'une tierce personne visée à l'article L. 355-1, ou à une rente d'accident du travail, à l'exclusion de la prestation complémentaire pour recours à tierce personne mentionnée à l'article L. 434-2, d'un montant au moins égal à cette allocation. Lorsque cet avantage ou le montant mensuel perçu au titre de l'allocation de solidarité aux personnes âgées mentionnée à l'article L. 815-1 est d'un montant inférieur à celui de l'allocation aux adultes handicapés, celle-ci s'ajoute à la prestation sans que le total des deux avantages puisse excéder le montant de l'allocation aux adultes handicapés. Pour la liquidation des avantages de vieillesse, les bénéficiaires de l'allocation aux adultes handicapés sont réputés inaptes au travail à l'âge minimum auquel s'ouvre le droit à pension de vieillesse. Lorsqu'une personne bénéficiaire de l'allocation aux adultes handicapés se voit allouer une pension de retraite en application de l'article L. 351-7-1 A du présent code ou de l'article L. 732-30 du code rural et de la pêche maritime ou fait valoir son droit à un avantage de vieillesse, d'invalidité ou à une rente d'accident du travail, l'allocation aux adultes handicapés continue de lui être servie jusqu'à ce qu'elle perçoive effectivement l'avantage auquel elle a droit. Pour la récupération des sommes trop perçues à ce titre, les organismes visés à l'article L. 821-7 sont subrogés dans les droits des bénéficiaires vis-à-vis des organismes payeurs des avantages de vieillesse, d'invalidité ou de rentes d'accident du travail. Lorsque l'allocation aux adultes handicapés est versée en complément de la rémunération garantie visée à l'article L. 243-4 du code de l'action sociale et des familles, le cumul de cet avantage avec la rémunération garantie mentionnée ci-dessus est limité à des montants fixés par décret qui varient notamment selon que le bénéficiaire est marié ou vit maritalement ou est lié par un pacte civil de solidarité et a une ou plusieurs personnes à charge. Ces montants varient en fonction du salaire minimum de croissance prévu à l'article L. 141-4 du code du travail.
 
@@ -2190,7 +2091,6 @@ Les ressortissants des Etats membres de la Communauté européenne et des autres
 
 <!-- p. 79 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 79 -->
 
 Il est créé une aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine. Cette aide est à la charge de l'Etat. Elle est ouverte aux ressortissants étrangers, en situation régulière, vivant seuls : -âgés d'au moins soixante-cinq ans ou, en cas d'inaptitude au travail au sens de l'article L. 351-7 du code de la sécurité sociale, ayant atteint l'âge mentionné à l'article L. 161-17-2 du même code ; -qui ont fait valoir les droits aux pensions personnelles de retraite auxquels ils peuvent prétendre au titre des régimes légaux ou rendus légalement obligatoires, de base et complémentaires, français et étrangers, ainsi que des régimes des organisations internationales ; -qui justifient d'une résidence régulière et ininterrompue en France pendant les quinze années précédant la demande d'aide. Cette condition n'est pas applicable aux ressortissants d'un Etat membre de l'Union européenne, d'un autre Etat partie à l'accord sur l'Espace économique européen ou de la Confédération suisse qui remplissent les conditions prévues au premier alinéa de l'article L. 262-6 du présent code ; -qui sont hébergés, au moment de la première demande, dans un foyer de travailleurs migrants ou dans une résidence sociale ; -et dont les revenus sont inférieurs à un seuil fixé par décret en Conseil d'Etat. Son montant est calculé en fonction des ressources du bénéficiaire. Elle est versée mensuellement et revalorisée le 1er octobre de chaque année par application du coefficient mentionné à l'article L. 161-25 du code de la sécurité sociale. L'aide est supprimée lorsqu'il est constaté que l'une des conditions exigées pour son service n'est plus remplie. Le bénéfice de l'aide est supprimé à la demande des bénéficiaires, à tout moment. En cas de renonciation au bénéfice de cette aide, les bénéficiaires sont réintégrés dans leurs droits liés à la résidence. L'aide est cessible et saisissable dans les mêmes conditions et limites que les salaires. Elle est exclusive de toute aide personnelle au logement et de tous minima sociaux. Elle ne constitue en aucun cas une prestation de sécurité sociale.
 
@@ -2202,7 +2102,6 @@ Les conditions de résidence, de logement, de ressources posées pour le bénéf
 
 <!-- p. 80 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 80 • PLFRSS 2023 -->
 
 <!-- tableau id=p080-t054 pages=80 -->
 | Article L. 262-10 actuel du code de l’action sociale et des familles | Article L. 262-10 modifié du code de l’action sociale et des familles |
@@ -2214,7 +2113,6 @@ Les conditions de résidence, de logement, de ressources posées pour le bénéf
 
 <!-- p. 81 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 81 -->
 
 interrompu ou réduit son activité dans des conditions fixées par décret en Conseil d'Etat et qu'il ait accompli quinze années de services effectifs. Sont assimilées à l'interruption ou à la réduction d'activité mentionnée à l'alinéa précédent les périodes n'ayant pas donné lieu à cotisation obligatoire dans un régime de retraite de base, dans des conditions fixées par décret en Conseil d'Etat. Sont assimilés à l'enfant mentionné au premier alinéa les enfants énumérés au II de l'article L. 18 que l'intéressé a élevés dans les conditions prévues au III dudit article. Les conditions d'ouverture du droit liées à l'enfant doivent être remplies à la date de la demande de pension ; 4° Lorsque le fonctionnaire ou son conjoint est atteint d'une infirmité ou d'une maladie incurable le plaçant dans l'impossibilité d'exercer une quelconque profession, dans les conditions prévues à l'article L. 31 et sous réserve que le fonctionnaire ait accompli au moins quinze ans de services ; 5° Un décret fixe les conditions dans lesquelles l'âge d'ouverture du droit à pension est abaissé, par rapport à un âge de référence de soixante ans, pour les fonctionnaires handicapés qui totalisent, alors qu'ils étaient atteints d'une incapacité permanente d’au moins 50 %, une durée d'assurance au moins égale à une limite fixée par ce décret, tout ou partie de cette durée ayant donné lieu à versement de retenues pour pensions. Une majoration de pension est accordée aux fonctionnaires handicapés visés à l'alinéa précédent, dans des conditions déterminées par décret en Conseil d'Etat. II. – La liquidation de la pension militaire intervient : 1° Lorsqu'un officier est radié des cadres par limite d'âge ou par limite de durée de services, ou par suite d'infirmités, ou encore s'il réunit, à la date de son admission à la retraite, vingt-sept ans de services effectifs ; 1° bis Lorsqu'un militaire est parent d'un enfant vivant de plus d'un an et atteint d'une invalidité égale ou supérieure à 80 %, à condition qu'il ait, pour cet enfant, interrompu ou réduit son activité dans des conditions fixées par décret en Conseil d'Etat et qu'il ait accompli quinze années de services effectifs. Sont assimilées à l'interruption ou à la réduction d'activité mentionnée à l'alinéa précédent les périodes n'ayant pas donné lieu à cotisation obligatoire dans un régime de retraite de base, dans des conditions fixées par décret en Conseil d'Etat. Sont assimilés à l'enfant mentionné au premier alinéa les enfants énumérés au II de l'article L. 18 que l'intéressé a élevés dans les conditions prévues au III dudit article ; 2° Lorsqu'un militaire non officier est radié des cadres par limite d'âge, ou par suite d'infirmités, ou encore s'il réunit, à la date de son admission à la retraite, dix-sept ans de services effectifs ;
 
@@ -2222,7 +2120,6 @@ interrompu ou réduit son activité dans des conditions fixées par décret en C
 
 <!-- p. 82 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 82 • PLFRSS 2023 -->
 
 <!-- tableau id=p082-t054 pages=82 -->
 | 3° Pour un militaire, lorsque son conjoint est atteint d'une infirmité ou d'une maladie incurable le plaçant dans l'impossibilité d'exercer une quelconque profession, et sous réserve que le militaire ait accompli au moins quinze ans de services ; 4° Pour les officiers généraux placés en deuxième section, conformément aux dispositions de l'article L. 4141-1 du code de la défense, à compter de soixante-sept ans. III. – La liquidation de la solde de réforme intervient immédiatement. Toutefois, cette solde n'est perçue que pendant un temps égal à la durée des services effectivement accomplis par son bénéficiaire. | à la date de son admission à la retraite, dix-sept ans de services effectifs ; 3° Pour un militaire, lorsque son conjoint est atteint d'une infirmité ou d'une maladie incurable le plaçant dans l'impossibilité d'exercer une quelconque profession, et sous réserve que le militaire ait accompli au moins quinze ans de services ; 4° Pour les officiers généraux placés en deuxième section, conformément aux dispositions de l'article L. 4141-1 du code de la défense, à compter de soixante-sept ans. III. – La liquidation de la solde de réforme intervient immédiatement. Toutefois, cette solde n'est perçue que pendant un temps égal à la durée des services effectivement accomplis par son bénéficiaire. |
@@ -2236,7 +2133,6 @@ interrompu ou réduit son activité dans des conditions fixées par décret en C
 
 <!-- p. 83 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 83 -->
 
 L'âge prévu à l'article L. 732-18 est abaissé pour les personnes ayant exercé une activité non salariée agricole qui ont commencé leur activité avant un âge et dans des conditions déterminées par décret et ont accompli une durée totale d'assurance et de périodes reconnues équivalentes dans le régime d'assurance vieillesse des personnes non salariées des professions agricoles et, le cas échéant, dans un ou plusieurs autres régimes obligatoires, au moins égale à un seuil défini par décret, tout ou partie de cette durée totale ayant donné lieu à cotisations à la charge de l'assuré. Un décret précise les modalités d'application du présent article. Il indique notamment les modalités selon lesquelles peuvent être réputées avoir donné lieu au versement de cotisations une partie des périodes de service national et certaines périodes d'assurance validées en application de l'article L. 351-3 du code de la sécurité sociale ou de dispositions légales ou réglementaires ayant le même objet, applicables à des régimes obligatoires de base d'assurance vieillesse, selon les conditions propres à chacun de ces régimes.
 
@@ -2266,7 +2162,6 @@ La condition d'âge prévue à l'article L. 732-18 est abaissée dans des condit
 
 <!-- p. 84 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: 84 • PLFRSS 2023 -->
 
 <!-- tableau id=p084-t054 pages=84 -->
 | Article L. 732-23 - actuel du code rural et de la pêche maritime | Article L. 732-23 modifié du code rural et de la pêche maritime |
@@ -2280,7 +2175,6 @@ La condition d'âge prévue à l'article L. 732-18 est abaissée dans des condit
 
 <!-- p. 85 -->
 <!-- entete-page: Article 8 – Renforcement des départs anticipés -->
-<!-- pied-page: PLFRSS 2023 • 85 -->
 
 <!-- tableau id=p085-t054 pages=85 -->
 | Article L. 781-33 actuel du code rural et de la pêche maritime | Article L. 781-33 modifié du code rural et de la pêche maritime |
@@ -2291,7 +2185,6 @@ La condition d'âge prévue à l'article L. 732-18 est abaissée dans des condit
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- pied-page: PLFRSS 2023 • 86 -->
 
 ## Article 9 – Prévenir et réparer l’usure professionnelle
 
@@ -2327,7 +2220,6 @@ o en déplafonnant le nombre de points pouvant être acquis, o en accélérant l
 
 <!-- p. 87 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 87 -->
 
 ###### Ces mesures seront accompagnées de mesures réglementaires visant à renforcer les droits des assurés exposés, dont certaines auront un impact financier dès 2023 :
 
@@ -2361,7 +2253,6 @@ Le présent article accroît la pension des bénéficiaires de C2P en prenant en
 
 <!-- p. 88 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 88 • PLFRSS 2023 -->
 
 Création d’un projet de reconversion professionnelle pour les titulaires du C2P
 
@@ -2405,7 +2296,6 @@ En effet, la reconnaissance de la maladie professionnelle vaut preuve de l’eff
 
 <!-- p. 89 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 89 -->
 
 4163-2 du code du travail, alors le lien entre son IP et une exposition à l’un des facteurs ergonomiques entrant dans le champ de la retraite pour IP sera présumé.
 
@@ -2445,7 +2335,6 @@ Ce fonds sera créé auprès de l’Assurance Maladie pour accompagner les struc
 
 <!-- p. 90 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 90 • PLFRSS 2023 -->
 
 Une concertation dédiée sera conduite par une mission confiée à des personnalités qualifiées pour identifier, en lien avec les organisations syndicales, la nature et les actions financées par ce fonds.
 
@@ -2495,7 +2384,6 @@ Oui.
 
 <!-- p. 91 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 91 -->
 
 ##### 2. Introduction de la mesure dans l’ordre juridique interne
 
@@ -2507,10 +2395,8 @@ Les dispositions sont codifiées dans le code de la sécurité sociale, dans le 
 
 Pas d’abrogation.
 
-###### c) Application de la mesure envisagée dans les collectivités d’outre mer
-
 <!-- tableau id=p091-t208 pages=91 -->
-c) Application de la mesure envisagée dans les collectivités d’outre mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 | Collectivités d'Outre mer | Collectivités d'Outre mer |
 | --- | --- |
@@ -2543,12 +2429,11 @@ c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 <!-- p. 92 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 92 • PLFRSS 2023 -->
 
 -S’agissant de la mesure sur l’information, dans le cadre de la visite médicale organisée par la médecine du travail entre 60 ans et 61 ans pour les salariés particulièrement exposés aux facteurs de risques ergonomiques, le dispositif permettrait à 5 200 personnes de plus par an de bénéficier de la retraite pour inaptitude. La montée en charge serait relativement lente, du fait des nouvelles procédures à mettre en place, et de l’intérêt de plus en plus grand pour les assurés à bénéficier du dispositif du fait de la montée en charge de l’AOD de droit commun. Le montant est estimé à 6 M€ en 2023 et doublerait dès 2024 et pourrait atteindre jusqu’à 400 M€ d’ici 2032.
 
 <!-- tableau id=p092-t159 pages=92 -->
--Le fonds de prévention de l’usure professionnelle à destination des établissements publics de santé et médico-sociaux serait doté à hauteur de 30 M€ en 2023, puis de 100 M€ par an ensuite.
+- **Titre** : -Le fonds de prévention de l’usure professionnelle à destination des établissements publics de santé et médico-sociaux serait doté à hauteur de 30 M€ en 2023, puis de 100 M€ par an ensuite.
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -2584,7 +2469,6 @@ Au-delà des mesures visant à renforcer la prévention de l’usure professionn
 
 <!-- p. 93 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 93 -->
 
 ###### c) impacts sur l’environnement
 
@@ -2628,12 +2512,9 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 
 <!-- p. 94 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 94 • PLFRSS 2023 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p094-t098 pages=94 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -2643,7 +2524,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 95 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 95 -->
 
 I. ― La condition d'âge prévue au premier alinéa de l'article L. 351-1 est abaissée, dans des conditions fixées par décret, pour les assurés qui justifient d'une incapacité permanente au sens de l'article L. 434-2 au moins égale à un taux déterminé par décret, lorsque cette incapacité est reconnue au titre d'une maladie professionnelle mentionnée à l'article L. 461-1 ou au titre d'un accident de travail mentionné à l'article L. 411-1 et ayant entraîné des lésions identiques à celles indemnisées au titre d'une maladie professionnelle. II. ― La pension de retraite liquidée en application du présent article est calculée au taux plein même si l'assuré ne justifie pas de la durée requise d'assurance ou de périodes équivalentes dans le régime général et un ou plusieurs autres régimes obligatoires. III. ― Les I et II sont également applicables à l'assuré justifiant d'une incapacité permanente d'un taux inférieur à celui mentionné au I, sous réserve : 1° Que le taux d'incapacité permanente de l'assuré soit au moins égal à un taux déterminé par décret ; 2° Que l'assuré ait été exposé, pendant un nombre d'années déterminé par décret, à un ou plusieurs facteurs de risques professionnels mentionnés à l'article L. 4161-1 du code du travail ; 3° Qu'il puisse être établi que l'incapacité permanente dont est atteint l'assuré est directement liée à l'exposition à ces facteurs de risques professionnels. Une commission pluridisciplinaire dont l'avis s'impose à l'organisme débiteur de la pension de retraite est chargée de valider les modes de preuve apportés par l'assuré et d'apprécier l'effectivité du lien entre l'incapacité permanente et l'exposition aux facteurs de risques professionnels. La composition, le fonctionnement et le ressort territorial de cette commission ainsi que les éléments du dossier au vu desquels elle rend son avis sont fixés par décret. Les conditions prévues aux 2° et 3° ne sont pas applicables lorsque l'incapacité permanente est reconnue au titre d'une maladie professionnelle consécutive à un ou des facteurs de risques mentionnés au 1° et au a du 2° de l'article L. 4161-1 du code du travail. Un arrêté fixe la liste des maladies professionnelles concernées. L'avis de commission pluridisciplinaire susmentionnée n'est dans ce cas pas requis.
 
@@ -2659,7 +2539,6 @@ I. ― Les assurés titulaires d'un compte professionnel de prévention prévu �
 
 <!-- p. 96 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 96 • PLFRSS 2023 -->
 
 732-18-1 du code rural et de la pêche maritime et de l'article L. 25 bis du code des pensions civiles et militaires de retraite.
 
@@ -2683,7 +2562,6 @@ I. ― La condition d'âge prévue à l'article L. 732-18 est abaissée, dans le
 
 <!-- p. 97 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 97 -->
 
 II. ― La pension de vieillesse liquidée en application du présent article est calculée au taux plein même si l'assuré ne justifie pas de la durée requise d'assurance ou de périodes équivalentes dans le régime d'assurance vieillesse des personnes non salariées des professions agricoles et un ou plusieurs autres régimes obligatoires. III. ― Les I et II sont également applicables à l'assuré justifiant d'une incapacité permanente d'un taux inférieur à celui mentionné au I, sous réserve : 1° Que le taux d'incapacité permanente de l'assuré soit au moins égal à un taux déterminé par décret ; 2° Que l'assuré ait été exposé, pendant un nombre d'années déterminé par décret, à un ou plusieurs facteurs de risques professionnels mentionnés à l'article L. 4161-1 du code du travail ; 3° Qu'il puisse être établi que l'incapacité permanente dont est atteint l'assuré est directement liée à l'exposition à ces facteurs de risques professionnels. Une commission pluridisciplinaire dont l'avis s'impose à l'organisme débiteur de la pension de retraite est chargée de valider les modes de preuve apportés par l'assuré et d'apprécier l'effectivité du lien entre l'incapacité permanente et l'exposition aux facteurs de risques professionnels. La composition, le fonctionnement et le ressort territorial de cette commission ainsi que les éléments du dossier au vu desquels elle rend son avis sont fixés par décret. Les conditions prévues aux 2° et 3° ne sont pas applicables lorsque l'incapacité permanente est reconnue au titre d'une maladie professionnelle consécutive à un ou des facteurs de risques mentionnés au 1° et au a du 2° de l'article L. 4161-1 du code du travail. Un arrêté fixe la liste des maladies professionnelles concernées. L'avis de la commission pluridisciplinaire mentionnée à l'avant dernier alinéa n'est dans ce cas pas requis.
 
@@ -2699,7 +2577,6 @@ I.-Les employeurs d'au moins cinquante salariés, y compris les entreprises et l
 
 <!-- p. 98 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 98 • PLFRSS 2023 -->
 
 <!-- tableau id=p098-t054 pages=98 -->
 | branche étendu comprenant les thèmes mentionnés au 1° de l'article L. 4162-3. | branche étendu comprenant les thèmes mentionnés au 1° de l'article L. 4162-3. |
@@ -2711,7 +2588,6 @@ I.-Les employeurs d'au moins cinquante salariés, y compris les entreprises et l
 
 <!-- p. 99 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 99 -->
 
 <!-- tableau id=p099-t054 pages=99-100 -->
 | II.-La demande d'utilisation des points peut intervenir à tout moment de la carrière du titulaire du compte pour l'utilisation mentionnée au 2° du I et, que celui-ci soit salarié ou demandeur d'emploi, pour l'utilisation mentionnée au 1° du même I. Pour les droits mentionnés au 3° de ce I, la liquidation des points acquis, sous réserve d'un nombre suffisant, peut intervenir à partir de cinquante-cinq ans. Les droits mentionnés aux 1° et 2° du même I ne peuvent être exercés que lorsque le salarié relève, à la date de sa demande, des catégories définies au premier alinéa de l'article L. 4163-4. III.-Un décret en Conseil d'Etat fixe les modalités suivant lesquelles le salarié est informé des possibilités d'utilisation du compte et détermine les conditions d'utilisation des points inscrits sur le compte. Il fixe le barème de points spécifique à chaque utilisation du compte. Il précise les conditions et limites dans lesquelles les points acquis ne peuvent être affectés qu'à l'utilisation mentionnée au 1° du I. IV.-Pour les personnes âgées d'au moins cinquante-deux ans au 1er janvier 2015, le barème d'acquisition des points portés au compte professionnel de prévention et les conditions d'utilisation des points acquis peuvent être aménagés par décret en Conseil d'Etat afin de faciliter le recours aux utilisations prévues aux 2° et 3° du I. | II.-La demande d'utilisation des points peut intervenir à tout moment de la carrière du titulaire du compte pour l'utilisation mentionnée au 2° du I et, que celui-ci soit salarié ou demandeur d'emploi, pour l'utilisation mentionnée au 1° du même I. Pour les droits mentionnés au 3° de ce I, la liquidation des points acquis, sous réserve d'un nombre suffisant, peut intervenir à partir de cinquante-cinq ans. Les droits mentionnés aux 1° et 2° du même I ne peuvent être exercés que lorsque le salarié relève, à la date de sa demande, des catégories définies au premier alinéa de l'article L. 4163-4. III.-Un décret en Conseil d'Etat fixe les modalités suivant lesquelles le salarié est informé des possibilités d'utilisation du compte et détermine les conditions d'utilisation des points inscrits sur le compte. Il fixe le barème de points spécifique à chaque utilisation du compte. Il précise les conditions et limites dans lesquelles les points acquis ne peuvent être affectés qu'à l'utilisation mentionnée au 1° du I. L’organisme gestionnaire mentionné à l’article L. 4163-14 exerce une action de communication sur le dispositif à l’égard des employeurs mentionnés à l’article L. 4163-4 et des bénéficiaires du compte professionnel de prévention. IV.-Pour les personnes âgées d'au moins cinquante-deux ans au 1er janvier 2015, le barème d'acquisition des points portés au compte professionnel de prévention et les conditions d'utilisation des points acquis peuvent être aménagés par décret en Conseil d'Etat afin de faciliter le recours aux utilisations prévues aux 2° et 3° du I. |
@@ -2726,11 +2602,9 @@ I.-Les employeurs d'au moins cinquante salariés, y compris les entreprises et l
 
 <!-- p. 100 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 100 • PLFRSS 2023 -->
 
 <!-- p. 101 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 101 -->
 
 2° De verser aux régions des fonds pour le financement des centres de formation d'apprentis, au titre de l'article L. 6211-3, selon des modalités définies par décret en Conseil d'Etat, pris après concertation avec les régions ; 3° D'assurer la répartition et le versement des fonds issus des contributions mentionnées au I de l'article L. 6131-4 ainsi qu'aux articles L. 6331-48, L. 6331-53 et L. 6331-65 dédiées au financement de la formation professionnelle, en fonction des conditions d'utilisation des ressources allouées, des effectifs et des catégories de public, dans des conditions fixées par un décret qui précise, notamment, la liste des informations relatives aux entreprises redevables de ces contributions transmises à France compétences par les organismes chargés du recouvrement de ces fonds. Ces fonds sont affectés : a) A la Caisse des dépôts et consignations, pour le financement du compte personnel de formation ; b) A l'Etat, pour la formation des demandeurs d'emploi ; c) Aux opérateurs de compétences, selon leur champ d'intervention pour l'aide au développement des compétences au bénéfice des entreprises de moins de cinquante salariés et pour le financement de l'alternance selon des modalités fixées par décret ; d) Aux régions ; e) A l'opérateur assurant le versement de l'aide au permis de conduire ; f) Aux opérateurs chargés de la mise en œuvre du conseil en évolution professionnelle désignés au titre du 4° ; g) Aux commissions paritaires interprofessionnelles régionales mentionnées à l'article L. 6323-17-6 ; h) Aux fonds d'assurance-formation de non-salariés mentionnés à l'article L. 6332-9, sur la base de la nature d'activité du travailleur indépendant déterminée dans les conditions mentionnées aux cinquième à huitième alinéas de l'article L. 6331-50 ; 4° D'organiser et de financer le conseil en évolution professionnelle à destination de l'ensemble des actifs occupés, hors agents publics, selon des modalités fixées par décret ; 4° bis De prendre toute mesure visant à l'équilibre du budget dont elle a la charge, notamment en révisant les recommandations mentionnées aux a et f du 10° du présent article. L'équilibre du budget est réputé atteint lorsque les dépenses totales n'excèdent pas les recettes existantes, y compris reports à nouveau et hors emprunt bancaire ; 5° De verser aux commissions paritaires interprofessionnelles régionales mentionnées à l'article L. 6323-17-6 des fonds pour le financement de projets de transition professionnelle mentionnés à l'article L. 6323-17-1 selon des modalités fixées par décret ; 6° D'assurer la veille, l'observation et la transparence des coûts et des règles de prise en charge en matière de formation professionnelle, lorsque les prestataires perçoivent un financement d'un opérateur de compétences, de la commission mentionnée à l'article L. 6323-17-6, des fonds d'assurances formation de non-salariés, de l'Etat, des régions, de la Caisse des dépôts et consignations, de Pôle emploi et de l'institution mentionnée à l'article L. 5214-1, de collecter à cette fin les informations transmises par les prestataires de formation et de publier des indicateurs permettant d'apprécier la valeur ajoutée des actions de formation. A ce titre, elle est associée à la mise en œuvre du partage d'informations
 
@@ -2738,13 +2612,11 @@ I.-Les employeurs d'au moins cinquante salariés, y compris les entreprises et l
 
 <!-- p. 102 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 102 • PLFRSS 2023 -->
 
 prévu à l'article L. 6353-10 et et rend compte annuellement de l'usage des fonds de la formation professionnelle et du conseil en évolution professionnelle. Les centres de formation d'apprentis ont l'obligation de transmettre à France compétences tout élément relatif à la détermination de leurs coûts ; 7° De contribuer au suivi et à l'évaluation de la qualité des actions de formation dispensées. A ce titre, elle émet un avis sur le référentiel national mentionné à l'article L. 6316-3 ; 8° D'établir le répertoire national des certifications professionnelles prévu à l'article L. 6113-1 et le répertoire spécifique prévu à l'article L. 6113-6 ; 9° De suivre la mise en œuvre des contrats de plan régionaux de développement des formations et de l'orientation professionnelles définis au I de l'article L. 214-13 du code de l'éducation. France compétences est destinataire, à cet effet, de ces contrats de plans régionaux de développement des formations et de l'orientation professionnelles ainsi que de leurs conventions annuelles d'application ; 10° D'émettre des recommandations sur : a) Le niveau et les règles de prise en charge du financement de l'alternance afin de favoriser leur convergence et de concourir à l'objectif d'équilibre financier du système de la formation professionnelle continue et de l'apprentissage ; b) La qualité des formations effectuées, notamment au regard de leurs résultats en matière d'accès à l'emploi et à la qualification ; c) L'articulation des actions en matière d'orientation, de formation professionnelle et d'emploi ; d) La garantie de l'égal accès de tous les actifs à la formation professionnelle continue et à l'apprentissage ; e) Toute question relative à la formation professionnelle continue et à l'apprentissage, notamment à leurs modalités d'accès et à leur financement ; f) Les modalités et règles de prise en charge des financements alloués au titre du compte personnel de formation mentionné à l'article L. 6323-17-1 du présent code, en vue de leur harmonisation sur l'ensemble du territoire et de la soutenabilité du système de la formation professionnelle continue et de l'apprentissage ; 11° De mettre en œuvre toutes autres actions en matière de formation professionnelle continue et d'apprentissage qui lui sont confiées par l'Etat, les régions et les organisations syndicales de salariés et les organisations professionnelles d'employeurs représentatives au niveau national et interprofessionnel ; 12° De signaler tout dysfonctionnement identifié dans le cadre de ses missions en matière de formation professionnelle aux services de contrôle de l'Etat ; 13° De consolider, d'animer et de rendre publics les travaux des observatoires prospectifs des métiers et des qualifications mentionnés à l'article L. 2241-4 ; 14° De financer des enquêtes de satisfaction pour évaluer la qualité de l'offre de service, au regard notamment des missions des opérateurs de compétences mentionnées au 1° du I de l'article L. 6332-1. Ces enquêtes sont réalisées auprès d'une partie significative des entreprises couvertes par les accords collectifs des branches adhérentes à chaque opérateur de compétences ainsi qu'auprès des organismes de formation que l'opérateur finance. Ces enquêtes sont transmises à l'Etat, afin que leurs résultats soient pris en compte dans le cadre de l'élaboration et de l'évaluation des conventions d'objectifs et de moyens mentionnées au même article L. 6332-1 ; 15° De reverser aux opérateurs de compétences des branches concernées les montants perçus au titre des contributions supplémentaires ayant pour objet le développement de la formation professionnelle continue, créées par un accord professionnel national conclu en application de l'article L. 6332-1-2, et recouvrées par les organismes mentionnés aux articles L. 213-1 et L. 752-4 du code de la sécurité sociale et à l'article L. 723-2 du code rural et de la pêche maritime ; 16° D'établir, diffuser et actualiser selon une périodicité fixée par décret des tables de correspondance des branches et entreprises adhérentes des opérateurs de compétences, en vue de faciliter les déclarations des employeurs, et de guider l'affectation aux opérateurs de compétences des fonds collectés par les organismes mentionnés aux articles L. 225-1-1 du code de la sécurité sociale et L. 723-11 du code rural et de la pêche maritime.
 
 <!-- p. 103 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 103 -->
 
 ###### Article L6323-17-1
 
@@ -2766,7 +2638,6 @@ I.-Pour bénéficier d'un projet de transition professionnelle, le salarié doit
 
 <!-- p. 104 -->
 <!-- entete-page: Article 9 – Prévenir et réparer l’usure professionnelle -->
-<!-- pied-page: 104 • PLFRSS 2023 -->
 
 II.-Le projet du salarié peut faire l'objet d'un accompagnement par l'un des opérateurs financés par l'organisme mentionné à l'article L. 6123-5 au titre du conseil en évolution professionnelle mentionné à l'article L. 6111-6. Cet opérateur informe, oriente et aide le salarié à formaliser son projet. Il propose un plan de financement. Le projet est présenté à la commission paritaire interprofessionnelle régionale mentionnée à l'article L. 6323-17-6. Cette commission apprécie la pertinence du projet et du positionnement préalable prévu à l'article L. 6323-17-1, instruit la demande de prise en charge financière et autorise la réalisation et le financement du projet. Cette décision est motivée et notifiée au salarié. Les modalités d'accompagnement du salarié et de prise en charge financière du projet de transition professionnelle sont précisées par décret en Conseil d'Etat. Un système d'information national commun aux commissions paritaires interprofessionnelles régionales mentionnées à l'article L. 6323-17-6 est mis en œuvre par France compétences. Ses règles de création et d'alimentation sont précisées par décret en Conseil d'Etat.
 
@@ -2785,7 +2656,6 @@ d'euros pour l'année 2023.
 financement de la sécurité sociale pour 2023 I. - Le montant de la contribution de la branche Accidents du travail et maladies professionnelles du régime général de la sécurité sociale au financement du Fonds d'indemnisation des victimes de l'amiante est fixé à 220 millions d'euros au titre de l'année 2023. II. - Le montant de la contribution de la branche Accidents du travail et maladies professionnelles du régime général de la sécurité sociale au financement du Fonds de cessation anticipée d'activité des travailleurs de l'amiante est fixé à 337 millions d'euros au titre de l'année 2023. III. - Le montant du versement mentionné à l'article L. 176-1 du code de la sécurité sociale est fixé à 1,2 milliard d'euros au titre de l'année 2023. IV. - Les montants mentionnés au septième alinéa de l'article L. 242-5 du code de la sécurité sociale et à l'article L. 751-13-1 du code rural et de la pêche maritime couvrant les dépenses supplémentaires engendrées par les départs en retraite à l'âge fixé en application de l'article L. 351-1-4 du code de la sécurité sociale et les dépenses supplémentaires engendrées par le dispositif mentionné à l'article L. 4163-1 du code du travail sont fixés respectivement à 128,4 150,2 millions d'euros et à 9 9,7 millions d'euros pour l'année 2023.
 
 <!-- p. 105 -->
-<!-- pied-page: 105 • PLFRSS 2023 -->
 
 ## Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA
 
@@ -2821,7 +2691,6 @@ Afin de compenser la faiblesse des revalorisations du MICO majoré, les pensions
 
 <!-- p. 106 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 106 • PLFRSS 2023 -->
 
 Comme pour les futurs retraités, les assurés éligibles ne présentant pas des carrières complètement cotisées verront leur majoration proratisée selon le même principe.
 
@@ -2861,7 +2730,6 @@ Pour un cas type d’un non-salarié agricole ayant une carrière complète (15 
 
 <!-- p. 107 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 107 -->
 
 -Lutter contre le non-recours à l’ASPA
 
@@ -2901,7 +2769,6 @@ Conformément à l’article 1er de la loi du 14 mars 2022 relative aux lois de 
 
 <!-- p. 108 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 108 • PLFRSS 2023 -->
 
 nationale au plus tard le lendemain du dépôt du texte par le Gouvernement au Parlement et les caisses disposent d’un délai de quinze jours pour déposer leur avis sur le bureau de l’Assemblée nationale.
 
@@ -2939,10 +2806,8 @@ Sont modifiés :
 
 Sans objet
 
-###### c) Application de la mesure envisagée dans les collectivités d’outre mer
-
 <!-- tableau id=p108-t572 pages=108 -->
-c) Application de la mesure envisagée dans les collectivités d’outre mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 | Collectivités d'Outre mer | Collectivités d'Outre mer |
 | --- | --- |
@@ -2961,7 +2826,6 @@ c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 <!-- p. 109 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 109 -->
 
 L’impact financier de la revalorisation de 100 € du Mico et de la PMR, de la prise en compte de trimestres validés dans le cadre de l’assurance vieillesse des parents au foyer et de l’extension du CD de RCO est évalué en mobilisant le modèle Prisme de la Cnav pour le Mico et les éléments fournis par le Ministère de l’agriculture et de la souveraineté alimentaire pour la PMR et le CD de RCO1.
 
@@ -3011,7 +2875,6 @@ au 30 juin 2022 et du fichier apparié des échanges inter-régimes de retraite 
 
 <!-- p. 110 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 110 • PLFRSS 2023 -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -3055,7 +2918,6 @@ Les assurés ayant déjà liquidé leur retraite satisfaisant les conditions d�
 
 <!-- p. 111 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 111 -->
 
 Source : Cnav - Modèle PRISME 2022
 
@@ -3081,7 +2943,6 @@ L’assouplissement des conditions d’ouverture du droit à l’attribution de 
 
 <!-- p. 112 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 112 • PLFRSS 2023 -->
 
 Source : CNAV, modèle Prisme
 
@@ -3105,7 +2966,6 @@ Le montant de l’augmentation de la pension moyenne annuelle des femmes à la l
 
 <!-- p. 113 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 113 -->
 
 Source : CNAV, modèle Prisme
 
@@ -3145,7 +3005,6 @@ En application de la présente mesure, un décret :
 
 <!-- p. 114 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 114 • PLFRSS 2023 -->
 
 - fixera les valeurs prévues au V.
 
@@ -3163,12 +3022,9 @@ Le Comité de suivi des retraites sera chargé de veiller à ce que l’indexati
 
 <!-- p. 115 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 115 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p115-t098 pages=115 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -3178,7 +3034,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 116 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 116 • PLFRSS 2023 -->
 
 <!-- tableau id=p116-t054 pages=116-117 -->
 | III.- Les recommandations mentionnées au II portent notamment sur : 1° L'évolution de la durée d'assurance requise pour le bénéfice d'une pension sans décote, au regard notamment de l'évolution de l'espérance de vie, de l'espérance de vie à soixante ans en bonne santé, de l'espérance de vie sans incapacité, de la durée de retraite, du niveau de la population active, du taux de chômage, en particulier des jeunes et des seniors, des besoins de financement et de la productivité ; 2° Les transferts du Fonds de réserve pour les retraites vers les régimes de retraite, tenant compte de l'ampleur et de la nature d'éventuels écarts avec les prévisions financières de l'assurance retraite ; 3° En cas d'évolutions économiques ou démographiques plus favorables que celles retenues pour fonder les prévisions d'équilibre du régime de retraite par répartition, des mesures permettant de renforcer la solidarité du régime, prioritairement au profit du pouvoir d'achat des retraités les plus modestes, de l'égalité entre les femmes et les hommes et de la prise en compte de la pénibilité et des accidents de la vie professionnelle ; 4° Le niveau du taux de cotisation d'assurance vieillesse, de base et complémentaire ; 5° L'affectation d'autres ressources au système de retraite, notamment pour financer les prestations non contributives. IV.- Les recommandations mentionnées au II ne peuvent tendre à : 1° Augmenter le taux de cotisation d'assurance vieillesse, de base et complémentaire, au-delà de limites fixées par décret ; 2° Réduire le taux de remplacement assuré par les pensions, tel que défini par décret, en deçà de limites fixées par décret. V.- Le Gouvernement, après consultation des organisations représentatives des employeurs et des salariés, présente au Parlement les suites qu'il entend donner aux recommandations prévues au II. | de croissance net des cotisations et contributions sociales obligatoires d’origine légale ou conventionnelle. Dans le cas prévu au 1°, le comité : a) Adresse au Parlement, au Gouvernement, aux caisses nationales des régimes obligatoires de base d'assurance vieillesse, aux services de l'Etat chargés de la liquidation des pensions et aux régimes de retraite complémentaire légalement obligatoires des recommandations, rendues publiques, destinées à garantir le respect des objectifs mentionnés au 1° du présent II, dans les conditions prévues aux III et IV ; b) Remet, au plus tard un an après avoir adressé les recommandations prévues au a, un avis public relatif à leur suivi. III.- Les recommandations mentionnées au II portent notamment sur : 1° L'évolution de la durée d'assurance requise pour le bénéfice d'une pension sans décote, au regard notamment de l'évolution de l'espérance de vie, de l'espérance de vie à soixante ans en bonne santé, de l'espérance de vie sans incapacité, de la durée de retraite, du niveau de la population active, du taux de chômage, en particulier des jeunes et des seniors, des besoins de financement et de la productivité ; 2° Les transferts du Fonds de réserve pour les retraites vers les régimes de retraite, tenant compte de l'ampleur et de la nature d'éventuels écarts avec les prévisions financières de l'assurance retraite ; 3° En cas d'évolutions économiques ou démographiques plus favorables que celles retenues pour fonder les prévisions d'équilibre du régime de retraite par répartition, des mesures permettant de renforcer la solidarité du régime, prioritairement au profit du pouvoir d'achat des retraités les plus modestes, de l'égalité entre les femmes et les hommes et de la prise en compte de la pénibilité et des accidents de la vie professionnelle ; 4° Le niveau du taux de cotisation d'assurance vieillesse, de base et complémentaire ; 5° L'affectation d'autres ressources au système de retraite, notamment pour financer les prestations non contributives. 6° Les mesures permettant d’atteindre l’objectif mentionné au 4° du II. IV.- Les recommandations mentionnées au II ne peuvent tendre à : 1° Augmenter le taux de cotisation d'assurance vieillesse, de base et complémentaire, au-delà de limites fixées par décret ; 2° Réduire le taux de remplacement assuré par les pensions, tel que défini par décret, en deçà de limites fixées par décret. V.- Le Gouvernement, après consultation des organisations représentatives des employeurs et des salariés, présente au Parlement les suites qu'il entend donner aux recommandations prévues au II. |
@@ -3191,11 +3046,9 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 117 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 117 -->
 
 <!-- p. 118 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 118 • PLFRSS 2023 -->
 
 <!-- tableau id=p118-t062 pages=118 -->
 | Article L.731-3 du code rural et de la pêche maritime | Article L.731-3 du code rural et de la pêche maritime |
@@ -3225,7 +3078,6 @@ Pour le service de la majoration de pension, le montant des pensions de droit pr
 
 <!-- p. 119 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 119 -->
 
 <!-- tableau id=p119-t054 pages=119 -->
 | Le plafond prévu au premier alinéa est revalorisé dans les conditions prévues à l'article L. 161-23-1 du code de la sécurité sociale. Le cas échéant, le montant de la majoration est recalculé en fonction du montant des pensions versées au bénéficiaire, de l'évolution du montant minimum prévu à l'article L. 732-54-2 du présent code et de l'évolution du plafond prévu au premier alinéa du présent article. | Le plafond prévu au premier alinéa est revalorisé dans les conditions prévues à l'article L. 161-23-1 du code de la sécurité sociale. Le cas échéant, le montant de la majoration est recalculé en fonction du montant des pensions versées au bénéficiaire, de l'évolution du montant minimum prévu à l'article L. 732-54-2 du présent code et de l'évolution du plafond prévu au premier alinéa du présent article. |
@@ -3236,7 +3088,6 @@ Pour le service de la majoration de pension, le montant des pensions de droit pr
 
 <!-- p. 120 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 120 • PLFRSS 2023 -->
 
 <!-- tableau id=p120-t054 pages=120 -->
 | compter du 1er janvier 2011 ou postérieurement à cette date, la qualité d'aide familial telle que définie au 2° de l'article L. 722-10 ou la qualité de collaborateur d'exploitation ou d'entreprise agricole telle que définie à l'article L. 321-5. V.-Bénéficient également du présent régime les personnes ayant, pour les périodes antérieures au 1er janvier 2003, exercé à titre exclusif ou principal en qualité de chef d'exploitation ou d'entreprise agricole lorsque l'assuré ne justifie pas d'une durée minimale d'assurance à ce titre et les personnes ayant, pour les périodes antérieures au 1er janvier 2011, exercé à titre exclusif ou principal en qualité d'aide familial défini à l'article L. 732-34, en qualité de conjoint participant aux travaux défini au même article L. 732-34 ou en qualité de collaborateur d'exploitation ou d'entreprise agricole défini à l'article L. 732-35 dont la retraite servie à titre personnel a pris effet: 1° Avant le 1er janvier 1997 et qui justifient d'un minimum de périodes d'assurance au titre d'activités non salariées agricoles accomplies à titre exclusif ou principal ; 2° Entre le 1er janvier 1997 et le 1er janvier 2014 et qui justifient, dans un ou plusieurs autres régimes obligatoires, d'une durée d'assurance, ou de périodes reconnues équivalentes, au moins égale à la durée requise par l'article L. 732-25 pour ouvrir droit à une pension à taux plein du régime d'assurance vieillesse des professions non salariées agricoles et d'un minimum de périodes d'assurance au titre d'activités non salariées agricoles accomplies à titre exclusif ou principal. Un décret détermine le nombre maximal d'années retenues pour le bénéfice du régime et les durées minimales d'assurance requises. VI.-Les personnes dont la retraite servie à titre personnel prend effet après le 31 décembre 2013 et qui remplissent les conditions de durée d'assurance mentionnées au 2° du V bénéficient du présent régime pour les périodes accomplies à titre exclusif ou principal en qualité de chef d'exploitation ou d'entreprise agricole d'aide familial, de conjoint participant aux travaux ou de collaborateur d'exploitation ou d'entreprise agricole définies au même V. | IV.-Sont affiliées au régime de l'assurance vieillesse complémentaire obligatoire les personnes ayant, à compter du 1er janvier 2011 ou postérieurement à cette date, la qualité d'aide familial telle que définie au 2° de l'article L. 722-10 ou la qualité de collaborateur d'exploitation ou d'entreprise agricole telle que définie à l'article L. 321-5. V.-Bénéficient également du présent régime les personnes ayant, pour les périodes antérieures au 1er janvier 2003, exercé à titre exclusif ou principal en qualité de chef d'exploitation ou d'entreprise agricole lorsque l'assuré ne justifie pas d'une durée minimale d'assurance à ce titre et les personnes ayant, pour les périodes antérieures au 1er janvier 2011, exercé à titre exclusif ou principal en qualité d'aide familial défini à l'article L. 732-34, en qualité de conjoint participant aux travaux défini au même article L. 732-34 ou en qualité de collaborateur d'exploitation ou d'entreprise agricole défini à l'article L. 732-35 dont la retraite servie à titre personnel a pris effet: 1° Avant le 1er janvier 1997 et qui justifient d'un minimum de périodes d'assurance au titre d'activités non salariées agricoles accomplies à titre exclusif ou principal ; 2° Entre le 1er janvier 1997 et le 1er janvier 2014 et qui justifient, dans un ou plusieurs autres régimes obligatoires, d'une durée d'assurance, ou de périodes reconnues équivalentes, au moins égale à la durée requise par l'article L. 732-25 pour ouvrir droit à une pension à taux plein du régime d'assurance vieillesse des professions non salariées agricoles et qui ont liquidé leur pension à taux plein dans le régime d’assurance vieillesse des personnes non salariées des professions agricoles, et qui justifient d'un minimum de périodes d'assurance au titre d'activités non salariées agricoles accomplies à titre exclusif ou principal. Un décret détermine le nombre maximal d'années retenues pour le bénéfice du régime et les durées minimales d'assurance requises. VI.-Les personnes dont la retraite servie à titre personnel prend effet après le 31 décembre 2013 et qui remplissent les conditions de durée d'assurance mentionnées au 2° du V bénéficient du présent régime pour les périodes accomplies à titre exclusif ou principal en qualité de chef d'exploitation ou d'entreprise agricole d'aide familial, de conjoint participant aux travaux ou de collaborateur d'exploitation ou d'entreprise agricole définies au même V. |
@@ -3247,7 +3098,6 @@ Pour le service de la majoration de pension, le montant des pensions de droit pr
 
 <!-- p. 121 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 121 -->
 
 ###### Article L.732-60 du code rural et de la pêche maritime Article L.732-60 du code rural et de la pêche maritime
 
@@ -3294,7 +3144,6 @@ I. ― Peuvent bénéficier d'un complément différentiel de points de retraite
 
 <!-- p. 122 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: 122 • PLFRSS 2023 -->
 
 vieillesse auxquels elles peuvent prétendre auprès des régimes légaux ou rendus légalement obligatoires, de base et complémentaires, français et étrangers, ainsi qu'auprès des régimes des organisations internationales.
 
@@ -3336,14 +3185,12 @@ Pour l'application de l'article L. 732-63, les dispositions relatives aux pério
 
 <!-- p. 123 -->
 <!-- entete-page: Article 10 – Revalorisation des petites pensions et amélioration du recours à l’ASPA -->
-<!-- pied-page: PLFRSS 2023 • 123 -->
 
 L'article L. 732-63 s'applique également aux assurés qui justifient du droit à une pension à taux plein au titre du régime d'assurance vieillesse de base des personnes non salariées des professions agricoles.
 
 L'article L. 732-63 s'applique également aux assurés qui justifient du droit à une pension à taux plein au titre du régime d'assurance vieillesse de base des personnes non salariées des professions agricoles.
 
 <!-- p. 124 -->
-<!-- pied-page: 124 • PLFRSS 2023 -->
 
 ## Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle
 
@@ -3383,7 +3230,6 @@ L’article 27 de loi du 20 janvier 2014 a introduit un dispositif de rachat à 
 
 <!-- p. 125 -->
 <!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 125 -->
 
 Néanmoins, comme l’a souligné la mission confiée aux députés M. Paul Christophe et M. Arthur Delaporte, la piste du rachat de trimestres ferait reposer sur les bénéficiaires la charge de la réparation d’une situation dont ils ne sont pas responsables. De ce fait, l’attribution d’une période assimilée semble plus pertinente.
 
@@ -3435,7 +3281,6 @@ Sans objet.
 
 <!-- p. 126 -->
 <!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
-<!-- pied-page: 126 • PLFRSS 2023 -->
 
 <!-- tableau id=p126-t054 pages=126 -->
 | Collectivités d'Outre mer | Collectivités d'Outre mer |
@@ -3462,7 +3307,7 @@ Plus globalement, l’impact financier d’une validation de périodes assimilé
 L’impact financier de l’attribution d’un trimestre assimilé pour 50 jours pour les stages pratiques en entreprise du plan Barre, les stages « jeunes volontaires », les stages d’initiation à la vie professionnelle et les programmes d’insertion locale est estimé à 60 millions d’euros en cumulé (en euros constants 2019). La mesure aurait un impact maximal autour de 2025, avec près de 5 M€ de prestations supplémentaires chaque année. Autour de 2035, l’impact ne serait plus que de 1 M€ par an. Au total 35 000 assurés bénéficieraient de cette mesure, également évaluée avec une hypothèse de recours de 10%.
 
 <!-- tableau id=p126-t499 pages=126 -->
-Au total, le coût global de la validation de périodes assimilées pour les 5 dispositifs s’établirait ainsi à près de 400 millions d’euros (constants 2019) en cumulé.
+- **Titre** : Au total, le coût global de la validation de périodes assimilées pour les 5 dispositifs s’établirait ainsi à près de 400 millions d’euros (constants 2019) en cumulé.
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 |
 | --- | --- | --- | --- | --- |
@@ -3478,7 +3323,6 @@ Au total, le coût global de la validation de périodes assimilées pour les 5 d
 
 <!-- p. 127 -->
 <!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 127 -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -3530,7 +3374,6 @@ Un décret détaillera également la base forfaitaire retenue pour la prise en c
 
 <!-- p. 128 -->
 <!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
-<!-- pied-page: 128 • PLFRSS 2023 -->
 
 ###### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -3546,12 +3389,9 @@ La mise en œuvre de cette mesure sera suivie chaque année dans le cadre des tr
 
 <!-- p. 129 -->
 <!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
-<!-- pied-page: PLFRSS 2023 • 129 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p129-t098 pages=129 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -3561,7 +3401,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 130 -->
 <!-- entete-page: Article 11 – Valider pour la retraite une période assimilée pour certains stages de la formation professionnelle -->
-<!-- pied-page: 130 • PLFRSS 2023 -->
 
 7° Dans des conditions et limites d'âge, de ressources et de nombre total de trimestres validés à ce titre, fixées par le décret prévu au présent article, et sans condition d'affiliation préalable, les périodes n'ayant pas donné lieu à validation à un autre titre dans un régime de base pendant lesquelles une personne a été inscrite en tant que sportif de haut niveau sur la liste mentionnée au premier alinéa de l'article L. 221-2 du code du sport ;
 
@@ -3574,7 +3413,6 @@ Annexe : version consolidée des articles modifiés
 9° Les périodes de stage dont les cotisations sociales ont été prises en charge par l’Etat et ayant pour finalité l’insertion dans l’emploi par la pratique d’une activité professionnelle énumérées par décret en Conseil d’Etat et celles mentionnées à l’article 3 de la loi n° 79-575 du 10 juillet 1979 et à l’article 35 de la loi n°84-130 du 24 février 1984 .
 
 <!-- p. 131 -->
-<!-- pied-page: PLFRSS 2023 • 131 -->
 
 ## Article 12 - Création d'une assurance vieillesse pour les aidants (AVA)
 
@@ -3611,7 +3449,6 @@ Il est enfin proposé d’ouvrir l’AVA aux parents d’enfants éligibles à u
 
 <!-- p. 132 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: 132 • PLFRSS 2023 -->
 
 Un transfert d’une fraction de la taxe sur les salaires actuellement affectée à la CNAF vers la CNSA est également envisagé pour prendre en compte le coût de la mesure pour la branche autonomie. Ce transfert prend effet à compter du 1er janvier 2023 et sera reconduit en 2024 afin que le transfert soit neutre pour la branche autonomie.
 
@@ -3659,7 +3496,6 @@ Sans objet.
 
 <!-- p. 133 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: PLFRSS 2023 • 133 -->
 
 <!-- tableau id=p133-t062 pages=133 -->
 | Collectivités d'Outre mer |  |
@@ -3700,7 +3536,6 @@ Au total, ces mesures représentent un coût évalué à 140 M€ en année plei
 
 <!-- p. 134 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: 134 • PLFRSS 2023 -->
 
 ##### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -3744,7 +3579,6 @@ La mise en œuvre de la réforme implique la réalisation de développements inf
 
 <!-- p. 135 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: PLFRSS 2023 • 135 -->
 
 ###### c) impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
 
@@ -3772,12 +3606,9 @@ L’évolution du recours à l’assurance vieillesse pour les aidants et aux di
 
 <!-- p. 136 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: 136 • PLFRSS 2023 -->
-
-#### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p136-t119 pages=136 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L. 131-8 du code de la sécurité sociale avant |  | Article L. 131-8 du code de la sécurité sociale après |
 | --- | --- | --- | --- |
@@ -3790,7 +3621,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 137 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: PLFRSS 2023 • 137 -->
 
 périodes pour lesquelles elle ne bénéficie pas de l'allocation journalière mentionnée à l'article L. 168-8 du présent code. Dans ce second cas, l'affiliation est subordonnée à la production de justificatifs, définis par décret, sauf si la personne a bénéficié dans les deux dernières années d'une allocation journalière mentionnée au même article L. 168-8. Le travailleur non salarié mentionné à l'article L. 611-1 du présent code, à l'article L. 722-4 du code rural et de la pêche maritime ou au 2° de l'article L. 722-10 du même code ainsi que le conjoint collaborateur mentionné à l'article L. 661-1 du présent code ou aux articles L. 321-5 et L. 732-34 du code rural et de la pêche maritime qui interrompt son activité professionnelle pour s'occuper d'une personne mentionnée à l'article L. 3142-16 du code du travail présentant un handicap ou une perte d'autonomie d'une particulière gravité est affilié obligatoirement à l'assurance vieillesse du régime général. Cette affiliation n'est pas subordonnée à la radiation du travailleur non salarié du centre de formalités des entreprises dont il relève. Elle est subordonnée à la production de justificatifs, définis par décret. L'affiliation à l'assurance vieillesse du régime général au titre des quatrième et cinquième alinéas ne peut excéder une durée totale d'un an sur l'ensemble de la carrière. En outre, est affilié obligatoirement à l'assurance vieillesse du régime général de sécurité sociale et qu'elle n'exerce aucune activité professionnelle ou seulement une activité à temps partiel la personne et, pour un couple, l'un ou l'autre de ses membres : 1°) ayant la charge d'un enfant handicapé qui n'est pas admis dans un internat, dont l'incapacité permanente est au moins égale à un taux fixé par décret et qui n'a pas atteint l'âge limite d'attribution de l'allocation d'éducation de l'enfant handicapé ; 2°) ou assumant, au foyer familial, la charge d'une personne adulte handicapée dont la commission prévue à l'article L. 146-9 du code de l'action sociale et des familles reconnaît que l'état nécessite une assistance ou une présence définies dans des conditions fixées par décret et dont le taux d'incapacité permanente est au moins égal au taux ci-dessus rappelé, dès lors que ladite personne handicapée est son conjoint, son concubin, la personne avec laquelle elle a conclu un pacte civil de solidarité ou son ascendant, descendant ou collatéral ou l'ascendant, descendant ou collatéral d'un des membres du couple. Les différends auxquels peut donner lieu l'application du présent alinéa relèvent du contentieux technique de la sécurité sociale mentionné à l'article L. 142-2 du présent code. Le financement de l'assurance vieillesse des catégories de personnes mentionnées par le présent article est assuré par une cotisation à la charge exclusive des organismes débiteurs des prestations familiales et calculée sur des assiettes forfaitaires. Cependant, la Caisse nationale de solidarité pour l'autonomie rembourse à la Caisse
 
@@ -3810,7 +3640,6 @@ Le financement de l'assurance vieillesse des catégories de personnes mentionné
 
 <!-- p. 138 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: 138 • PLFRSS 2023 -->
 
 <!-- tableau id=p138-t054 pages=138 -->
 | nationale des allocations familiales les cotisations acquittées par les organismes débiteurs des prestations familiales au titre des personnes mentionnées aux quatrième et cinquième alinéas. Aucune affiliation ne peut intervenir en application des dispositions ci-dessus lorsque, au titre du ou des enfants considérés et de la même période, la personne concernée bénéficie de la majoration de durée d'assurance prévue à l'article L. 351-5 du présent code ou de périodes d'assurance attribuées par des régimes spéciaux en application du 1° de l'article L. 9 du code des pensions civiles et militaires de retraite ou de dispositions réglementaires ayant le même objet. Les dispositions d'application du présent alinéa sont déterminées en tant que de besoin par décret. | assiettes forfaitaires. Cependant, la Caisse nationale de solidarité pour l'autonomie rembourse à la Caisse nationale des allocations familiales les cotisations acquittées par les organismes débiteurs des prestations familiales au titre des personnes mentionnées aux quatrième et cinquième alinéas. Aucune affiliation ne peut intervenir en application des dispositions ci-dessus lorsque, au titre du ou des enfants considérés et de la même période, la personne concernée bénéficie de la majoration de durée d'assurance prévue à l'article L. 351-5 du présent code ou de périodes d'assurance attribuées par des régimes spéciaux en application du 1° de l'article L. 9 du code des pensions civiles et militaires de retraite ou de dispositions réglementaires ayant le même objet. Les dispositions d'application du présent alinéa sont déterminées en tant que de besoin par décret. |  |
@@ -3821,7 +3650,6 @@ Le financement de l'assurance vieillesse des catégories de personnes mentionné
 
 <!-- p. 139 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: PLFRSS 2023 • 139 -->
 
 <!-- tableau id=p139-t054 pages=139 -->
 |  | d’une demande par le travailleur non salarié, dans des conditions définies par décret. L'affiliation à l'assurance vieillesse du régime général de sécurité sociale au titre des deuxième et troisième alinéas ne peut excéder une durée totale d'un an sur l'ensemble de la carrière. En outre, est affiliée obligatoirement à l'assurance vieillesse du régime général de sécurité sociale, pour autant qu'elle n'exerce aucune activité professionnelle ou seulement une activité à temps partiel, la personne et, pour un couple, l'un ou l'autre de ses membres : 1°) Ayant la charge d'un enfant handicapé qui n'est pas admis dans un internat, dont l'incapacité permanente est au moins égale à un taux fixé par décret et qui n'a pas atteint l'âge limite d'attribution de l'allocation d'éducation de l'enfant handicapé mentionnée à l’article L. 541-1, ou pour lequel elle est éligible au complément de cette allocation prévu au deuxième alinéa du même article ; 2°) Ou apportant son aide à une personne adulte handicapée dont la commission prévue à l'article L. 146-9 du code de l'action sociale et des familles reconnaît, selon des modalités définies par décret, que l'état nécessite une assistance ou une présence et dont le taux d'incapacité permanente est au moins égal au taux mentionné au 1°, et qui est, pour le bénéficiaire, une des personnes mentionnées aux 1° à 9° de l’article L. 3142-16 du code de travail. Le financement de l'assurance vieillesse des catégories de personnes mentionnées par le présent article est assuré par une cotisation à la charge exclusive des organismes débiteurs des prestations familiales et calculée sur des assiettes forfaitaires. La Caisse nationale de solidarité pour l'autonomie rembourse à la Caisse nationale des allocations familiales les cotisations acquittées par les organismes débiteurs des prestations familiales au titre des personnes mentionnées aux deuxième à septième alinéas. |
@@ -3849,7 +3677,6 @@ Le financement de l'assurance vieillesse des catégories de personnes mentionné
 
 <!-- p. 140 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: 140 • PLFRSS 2023 -->
 
 <!-- tableau id=p140-t054 pages=140-142 -->
 | 2° Les allocations de chômage, les avantages attachés à la cessation d'activité et les aides à la reprise d'activité versés aux travailleurs involontairement privés d'emploi totalement, partiellement ou temporairement ; 3° Les avantages alloués aux assurés en situation de préretraite ou de cessation anticipée d'activité en application de dispositions réglementaires ou conventionnelles, d'une décision unilatérale de l'employeur, ou de l'article 15 de l'ordonnance n° 82-108 du 30 janvier 1982 relative aux contrats de solidarité des collectivités locales. Les conditions d'exonération accordée aux titulaires de ces avantages en fonction de leurs ressources et le taux de cotisation sont fixées par décret. Le prélèvement de la cotisation ne peut avoir pour effet de porter les avantages mentionnés aux 2° et 3° à un montant net inférieur à un seuil fixé par décret. | 2° Les allocations de chômage, les avantages attachés à la cessation d'activité et les aides à la reprise d'activité versés aux travailleurs involontairement privés d'emploi totalement, partiellement ou temporairement ; 3° Les avantages alloués aux assurés en situation de préretraite ou de cessation anticipée d'activité en application de dispositions réglementaires ou conventionnelles, d'une décision unilatérale de l'employeur, ou de l'article 15 de l'ordonnance n° 82-108 du 30 janvier 1982 relative aux contrats de solidarité des collectivités locales. Les conditions d'exonération accordée aux titulaires de ces avantages en fonction de leurs ressources et le taux de cotisation sont fixées par décret. Le prélèvement de la cotisation ne peut avoir pour effet de porter les avantages mentionnés aux 2° et 3° à un montant net inférieur à un seuil fixé par décret. | 2° Les allocations de chômage, les avantages attachés à la cessation d'activité et les aides à la reprise d'activité versés aux travailleurs involontairement privés d'emploi totalement, partiellement ou temporairement ; 3° Les avantages alloués aux assurés en situation de préretraite ou de cessation anticipée d'activité en application de dispositions réglementaires ou conventionnelles, d'une décision unilatérale de l'employeur, ou de l'article 15 de l'ordonnance n° 82-108 du 30 janvier 1982 relative aux contrats de solidarité des collectivités locales. Les conditions d'exonération accordée aux titulaires de ces avantages en fonction de leurs ressources et le taux de cotisation sont fixées par décret. Le prélèvement de la cotisation ne peut avoir pour effet de porter les avantages mentionnés aux 2° et 3° à un montant net inférieur à un seuil fixé par décret. | 2° Les allocations de chômage, les avantages attachés à la cessation d'activité et les aides à la reprise d'activité versés aux travailleurs involontairement privés d'emploi totalement, partiellement ou temporairement ; 3° Les avantages alloués aux assurés en situation de préretraite ou de cessation anticipée d'activité en application de dispositions réglementaires ou conventionnelles, d'une décision unilatérale de l'employeur, ou de l'article 15 de l'ordonnance n° 82-108 du 30 janvier 1982 relative aux contrats de solidarité des collectivités locales. Les conditions d'exonération accordée aux titulaires de ces avantages en fonction de leurs ressources et le taux de cotisation sont fixées par décret. Le prélèvement de la cotisation ne peut avoir pour effet de porter les avantages mentionnés aux 2° et 3° à un montant net inférieur à un seuil fixé par décret. |
@@ -3935,11 +3762,9 @@ Le financement de l'assurance vieillesse des catégories de personnes mentionné
 
 <!-- p. 142 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: 142 • PLFRSS 2023 -->
 
 <!-- p. 143 -->
 <!-- entete-page: Article 12 - Création d'une assurance vieillesse pour les aidants (AVA) -->
-<!-- pied-page: PLFRSS 2023 • 143 -->
 
 <!-- tableau id=p143-t057 pages=143 -->
 | complémentaires, français et étrangers, ainsi qu'auprès des | complémentaires, français et étrangers, ainsi qu'auprès des |
@@ -3948,7 +3773,6 @@ Le financement de l'assurance vieillesse des catégories de personnes mentionné
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- pied-page: 144 • PLFRSS 2023 -->
 
 ## Article 13 – Amélioration des transitions entre l’activité et la retraite
 
@@ -3990,7 +3814,6 @@ Le périmètre actuel de la retraite progressive aurait pu être maintenu, sans 
 
 <!-- p. 145 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 145 -->
 
 La création de droits nouveaux s’appliquera aux retraités reprenant une activité à condition d’avoir liquidé à taux plein. Il aurait pu être théoriquement possible d’étendre ce droit à ceux ne remplissant pas les conditions de taux plein, mais cela aurait conduit à des coûts supplémentaires de nature à retarder l’atteinte de l’équilibre financier des régimes.
 
@@ -4044,12 +3867,9 @@ Les articles L. 161-22-1 A, L.351-15, L.351-16 et L. 634-3-1 du code de la sécu
 
 <!-- p. 146 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 146 • PLFRSS 2023 -->
-
-###### c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 <!-- tableau id=p146-t087 pages=146 -->
-c) Application de la mesure envisagée dans les collectivités d’outre mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 | Collectivités d'Outre mer | Collectivités d'Outre mer |
 | --- | --- |
@@ -4078,10 +3898,8 @@ Sous cette hypothèse, les dépenses supplémentaires imputables au déploiement
 
 Ainsi, au total, les mesures visant le développement de la retraite progressive représenteraient une dépense supplémentaire de 160 M€ à l’horizon 2026, dont 50 M€ sur le champ des régimes de base obligatoires, 10 M€ sur celui des régimes complémentaires et 100 M€ pour l’Etat, au titre de la dotation d’équilibre du régime de la fonction publique d’Etat.
 
-###### Effectifs avant et après réforme
-
 <!-- tableau id=p146-t587 pages=146 -->
-Effectifs avant et après réforme
+- **Titre** : Effectifs avant et après réforme
 
 |  | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
@@ -4094,7 +3912,6 @@ Effectifs avant et après réforme
 
 <!-- p. 147 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 147 -->
 
 <!-- tableau id=p147-t054 pages=147 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
@@ -4118,7 +3935,7 @@ L’acquisition de nouveaux droits à la retraite durant la période pendant laq
 La dépense supplémentaire au titre des prestations est estimée, pour les régimes de base obligatoires, à 150 M€ en 2026, et celle assumée par les régimes complémentaires à 90 M€ (sous réserve que ces derniers dupliquent le dispositif).
 
 <!-- tableau id=p147-t433 pages=147 -->
-Ces évaluations tiennent compte du surplus de cotisations associé aux nouveaux recourants, qui vient partiellement compenser la hausse des cotisations.
+- **Titre** : Ces évaluations tiennent compte du surplus de cotisations associé aux nouveaux recourants, qui vient partiellement compenser la hausse des cotisations.
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2024 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2025 (p) | Impact financier en droits constatés (en M€) › Economie ou recette supplémentaire (signe +) › Coût ou moindre recette (signe -) › 2026 (p) |
 | --- | --- | --- | --- | --- |
@@ -4140,7 +3957,6 @@ La mesure devrait conduire à un accroissement du taux d’activité des seniors
 
 <!-- p. 148 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 148 • PLFRSS 2023 -->
 
 ###### b) impacts sociaux
 
@@ -4186,7 +4002,6 @@ La mesure ne présente pas d’impact budgétaire et d’emploi dans les caisses
 
 <!-- p. 149 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 149 -->
 
 #### V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -4226,12 +4041,9 @@ La mesure fera l’objet d’un suivi particulier, notamment dans le cadre des R
 
 <!-- p. 150 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 150 • PLFRSS 2023 -->
-
-### Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p150-t098 pages=150 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Article L. 161-17 du code de la sécurité sociale avant modification | Article 161-17 du code de la sécurité sociale après modification |
 | --- | --- |
@@ -4240,7 +4052,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 151 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 151 -->
 
 <!-- tableau id=p151-t054 pages=151 -->
 | IV.-Dans des conditions fixées par décret, à partir d'un certain âge et selon une périodicité déterminée par le décret susmentionné, chaque personne reçoit, d'un des régimes auquel elle est ou a été affiliée, une estimation indicative globale du montant des pensions de retraite auxquelles les durées d'assurance, de services ou les points qu'elle totalise lui donnent droit, à la date à laquelle la liquidation pourra intervenir, eu égard aux dispositions législatives, réglementaires et conventionnelles en vigueur. Cette estimation indicative globale est accompagnée d'une information sur les dispositifs mentionnés aux articles L. 161-22, L. 351-15 et L. 241-3-1. V.-Dans le cadre de tout projet d'expatriation, l'assuré bénéficie à sa demande d'une information, par le biais d'un entretien, sur les règles d'acquisition de droits à pension, l'incidence sur ces derniers de l'exercice de son activité à l'étranger et sur les dispositifs lui permettant d'améliorer le montant futur de sa pension de retraite. Une information est également apportée au conjoint du futur expatrié. Les conditions d'application du présent V sont définies par décret. VI.- La mise en oeuvre progressive des obligations définies par le présent article sera effectuée selon un calendrier défini par décret en Conseil d'Etat. Pour la mise en œuvre des droits prévus aux I à V, les membres du groupement mentionné au premier alinéa de l'article L. 161-17-1 mettent notamment à la disposition de celui-ci, dans des conditions définies par décret en Conseil d'Etat, les durées d'assurance et périodes correspondantes, les salaires ou revenus non salariés et le nombre de points pris en compte pour la détermination des droits à pension de la personne intéressée. Pour assurer les services définis au présent article, les organismes mentionnés au présent article sont autorisés à collecter et conserver le numéro d'inscription au répertoire national d'identification des personnes physiques des personnes concernées, dans des conditions définies par décret en Conseil d'Etat, pris après avis de la Commission nationale de l'informatique et des libertés. | + | IV.-Dans des conditions fixées par décret, à partir d'un certain âge et selon une périodicité déterminée par le décret susmentionné, chaque personne reçoit, d'un des régimes auquel elle est ou a été affiliée, une estimation indicative globale du montant des pensions de retraite auxquelles les durées d'assurance, de services ou les points qu'elle totalise lui donnent droit, à la date à laquelle la liquidation pourra intervenir, eu égard aux dispositions législatives, réglementaires et conventionnelles en vigueur. Cette estimation indicative globale est accompagnée d'une information sur les dispositifs mentionnés aux articles L. 161-22, L. 351-15 L. 161-22-1-5 et L. 241-3-1 du présent code, ainsi qu’aux articles L. 11 bis et L. 89-1 du code des pensions civiles et militaires de retraite. Une simulation de liquidation partielle dans le cadre d’une retraite progressive est jointe à cette estimation. V.-Dans le cadre de tout projet d'expatriation, l'assuré bénéficie à sa demande d'une information, par le biais d'un entretien, sur les règles d'acquisition de droits à pension, l'incidence sur ces derniers de l'exercice de son activité à l'étranger et sur les dispositifs lui permettant d'améliorer le montant futur de sa pension de retraite. Une information est également apportée au conjoint du futur expatrié. Les conditions d'application du présent V sont définies par décret. VI.- La mise en oeuvre progressive des obligations définies par le présent article sera effectuée selon un calendrier défini par décret en Conseil d'Etat. Pour la mise en œuvre des droits prévus aux I à V, les membres du groupement mentionné au premier alinéa de l'article L. 161-17-1 mettent notamment à la disposition de celui-ci, dans des conditions définies par décret en Conseil d'Etat, les durées d'assurance et périodes correspondantes, les salaires ou revenus non salariés et le nombre de points pris en compte pour la détermination des droits à pension de la personne intéressée. Pour assurer les services définis au présent article, les organismes mentionnés au présent article sont autorisés à collecter et conserver le numéro d'inscription au répertoire national d'identification des personnes physiques des personnes concernées, dans des conditions définies par décret en Conseil d'Etat, pris après avis de la Commission nationale de l'informatique et des libertés. | IV.-Dans des conditions fixées par décret, à partir d'un certain âge et selon une périodicité déterminée par le décret susmentionné, chaque personne reçoit, d'un des régimes auquel elle est ou a été affiliée, une estimation indicative globale du montant des pensions de retraite auxquelles les durées d'assurance, de services ou les points qu'elle totalise lui donnent droit, à la date à laquelle la liquidation pourra intervenir, eu égard aux dispositions législatives, réglementaires et conventionnelles en vigueur. Cette estimation indicative globale est accompagnée d'une information sur les dispositifs mentionnés aux articles L. 161-22, L. 351-15 L. 161-22-1-5 et L. 241-3-1 du présent code, ainsi qu’aux articles L. 11 bis et L. 89-1 du code des pensions civiles et militaires de retraite. Une simulation de liquidation partielle dans le cadre d’une retraite progressive est jointe à cette estimation. V.-Dans le cadre de tout projet d'expatriation, l'assuré bénéficie à sa demande d'une information, par le biais d'un entretien, sur les règles d'acquisition de droits à pension, l'incidence sur ces derniers de l'exercice de son activité à l'étranger et sur les dispositifs lui permettant d'améliorer le montant futur de sa pension de retraite. Une information est également apportée au conjoint du futur expatrié. Les conditions d'application du présent V sont définies par décret. VI.- La mise en oeuvre progressive des obligations définies par le présent article sera effectuée selon un calendrier défini par décret en Conseil d'Etat. Pour la mise en œuvre des droits prévus aux I à V, les membres du groupement mentionné au premier alinéa de l'article L. 161-17-1 mettent notamment à la disposition de celui-ci, dans des conditions définies par décret en Conseil d'Etat, les durées d'assurance et périodes correspondantes, les salaires ou revenus non salariés et le nombre de points pris en compte pour la détermination des droits à pension de la personne intéressée. Pour assurer les services définis au présent article, les organismes mentionnés au présent article sont autorisés à collecter et conserver le numéro d'inscription au répertoire national d'identification des personnes physiques des personnes concernées, dans des conditions définies par décret en Conseil d'Etat, pris après avis de la Commission nationale de l'informatique et des libertés. |
@@ -4253,7 +4064,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 152 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 152 • PLFRSS 2023 -->
 
 croissance ou au dernier salaire d'activité perçu avant la liquidation de la ou desdites pensions et sous réserve que cette reprise d'activité, lorsqu'elle a lieu chez le dernier employeur, intervienne au plus tôt six mois après la date d'entrée en jouissance de la pension.
 
@@ -4311,7 +4121,6 @@ Les dispositions des trois premiers alinéas et celles des deux premiers alinéa
 
 <!-- p. 153 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 153 -->
 
 <!-- tableau id=p153-t056 pages=153 -->
 | concurrence de la pension de retraite. Cette possibilité de cumul n'est ouverte qu'à compter de l'âge légal ou réglementaire de départ à la retraite ; 8° Activités exercées dans les zones mentionnées au 1° de l’article L. 1434-4 du code de la santé publique en qualité de professionnel de santé au sens de la quatrième partie du même code. Le premier alinéa ne fait pas obstacle à la perception des indemnités mentionnées à l'article L. 382-31 du présent code. Les dispositions du premier alinéa ne sont pas opposables à l'assuré qui demande le bénéfice d'une pension au titre d'une retraite progressive prévue par des dispositions législatives ou réglementaires, notamment par les articles L. 351-15 du présent code et L. 732-29 du code rural et de la pêche maritime. | concurrence de la pension de retraite. Cette possibilité de cumul n'est ouverte qu'à compter de l'âge légal ou réglementaire de départ à la retraite ; 8° Activités exercées dans les zones mentionnées au 1° de l’article L. 1434-4 du code de la santé publique en qualité de professionnel de santé au sens de la quatrième partie du même code. Le premier alinéa ne fait pas obstacle à la perception des indemnités mentionnées à l'article L. 382-31 du présent code. 9° Activité donnant lieu à la perception des indemnités mentionnées à l’article L. 382-31. Les dispositions du premier alinéa présent article ne sont pas opposables à l'assuré qui demande le bénéfice ou qui bénéficie d'une pension au titre d'une retraite progressive prévue par des dispositions législatives ou réglementaires, notamment par les articles L. 351-15 161-22-1-5 du présent code et L. 732-29 du code rural et de la pêche maritime. |
@@ -4347,7 +4156,6 @@ Les dispositions des trois premiers alinéas et celles des deux premiers alinéa
 
 <!-- p. 154 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 154 • PLFRSS 2023 -->
 
 l’article L. 161-22, aux troisième à sixième alinéas des articles L. 634-6 et L. 643-6 et à l’article L. 653-7 du présent code, sous réserve que la reprise d'activité, lorsqu'elle a lieu chez le dernier employeur, intervienne au plus tôt six mois après la date d'entrée en jouissance de la pension.
 
@@ -4387,7 +4195,6 @@ Par dérogation, les dispositions des articles L. 161-22, L. 161-22-1 et celles 
 
 <!-- p. 155 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 155 -->
 
 La constitution de nouveaux droits à pension de vieillesse en application du 2° de l’article L. 11-22-1 ne fait pas obstacle à l’attribution des droits ou prestations dont le bénéfice est subordonné, par les dispositions législatives et réglementaires qui les régissent, à la liquidation des droits à retraite.
 
@@ -4419,7 +4226,6 @@ Le bénéfice de la retraite progressive entraîne la liquidation provisoire et 
 
 <!-- p. 156 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 156 • PLFRSS 2023 -->
 
 durée maximale légale ou conventionnelle, en fonction de la diminution des revenus professionnels ou de la réduction de l’activité agricole. En cas de modification du temps de travail, des revenus professionnels ou de l’activité agricole conservée, cette fraction de retraite est modifiée au terme d’un délai déterminé par voie réglementaire.
 
@@ -4451,7 +4257,6 @@ Le service de la fraction de pension est supprimé à titre définitif, sans pos
 
 <!-- p. 157 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 157 -->
 
 <!-- tableau id=p157-t054 pages=157 -->
 |  |  | Le service de la fraction de pension est suspendu lorsque, en dehors des cas mentionnés au premier alinéa, les conditions pour en bénéficier ne sont plus réunies. | Le service de la fraction de pension est suspendu lorsque, en dehors des cas mentionnés au premier alinéa, les conditions pour en bénéficier ne sont plus réunies. |
@@ -4473,7 +4278,6 @@ Le service de la fraction de pension est supprimé à titre définitif, sans pos
 
 <!-- p. 158 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 158 • PLFRSS 2023 -->
 
 demande pas l'attribution de la pension de vieillesse substituée continue de bénéficier de sa pension d'invalidité jusqu'à la date à laquelle il demande le bénéfice de sa pension de retraite et au plus tard jusqu'à l'âge mentionné au 1° de l'article L. 351-8.
 
@@ -4535,7 +4339,6 @@ I.-L'assuré qui exerce, à titre exclusif, une activité à temps partiel, au s
 
 <!-- p. 159 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 159 -->
 
 <!-- tableau id=p159-t054 pages=159 -->
 | demander la liquidation de sa pension de vieillesse et le service d'une fraction de celle-ci à condition : 1° D'avoir atteint l'âge prévu au premier alinéa de l'article L. 351-1 diminué de deux années, sans pouvoir être inférieur à soixante ans ; 2° De justifier d'une durée d'assurance et de périodes reconnues équivalentes fixées par décret en Conseil d'Etat. 3° De justifier d'une quotité de temps de travail comprise entre deux limites fixées par décret en Conseil d'Etat. Cette demande entraîne la liquidation provisoire et le service de la même fraction de pension dans le régime général, le régime des salariés agricoles, le régime des professions libérales et le régime des non-salariés agricoles. La fraction de pension qui est servie varie dans des conditions fixées par voie réglementaire en fonction de la durée du travail à temps partiel ou à temps réduit ; en cas de modification de son temps de travail, cette fraction de pension est modifiée au terme d'un délai déterminé. L'assuré est informé des conditions d'application de l'article L. 241-3-1. II.-Le présent article est également applicable : 1° Par dérogation au premier alinéa du I, aux assurés exerçant soit plusieurs activités salariées à temps partiel, soit plusieurs activités salariées à temps réduit, dans des conditions déterminées par décret en Conseil d'Etat ; 2° Aux assurés exerçant à titre exclusif une activité non salariée parmi celles mentionnées à l'article L. 311-3, dans des conditions fixées par décret relatives notamment à la diminution des revenus professionnels. | + | demander la liquidation de sa pension de vieillesse et le service d'une fraction de celle-ci à condition : 1° D'avoir atteint l'âge prévu au premier alinéa de l'article L. 351-1 diminué de deux trois années, sans pouvoir être inférieur à soixante ans ; 2° De justifier d'une durée d'assurance et de périodes reconnues équivalentes fixées par décret en Conseil d'Etat. 3° De justifier d'une quotité de temps de travail comprise entre deux limites fixées par décret en Conseil d'Etat. Cette demande entraîne la liquidation provisoire et le service de la même fraction de pension dans le régime général, le régime des salariés agricoles, le régime des professions libérales et le régime des non-salariés agricoles. La fraction de pension qui est servie varie dans des conditions fixées par voie réglementaire en fonction de la durée du travail à temps partiel ou à temps réduit ; en cas de modification de son temps de travail, cette fraction de pension est modifiée au terme d'un délai déterminé. L'assuré est informé des conditions d'application de l'article L. 241-3-1. II.-Le présent article est également applicable : 1° Par dérogation au premier alinéa du I, aux assurés exerçant soit plusieurs activités salariées à temps partiel, soit plusieurs activités salariées à temps réduit, dans des conditions déterminées par décret en Conseil d'Etat ; 2° Aux assurés exerçant à titre exclusif une activité non salariée parmi celles mentionnées à l'article L. 311-3, dans des conditions fixées par décret relatives notamment à la diminution des revenus professionnels. | demander la liquidation de sa pension de vieillesse et le service d'une fraction de celle-ci à condition : 1° D'avoir atteint l'âge prévu au premier alinéa de l'article L. 351-1 diminué de deux trois années, sans pouvoir être inférieur à soixante ans ; 2° De justifier d'une durée d'assurance et de périodes reconnues équivalentes fixées par décret en Conseil d'Etat. 3° De justifier d'une quotité de temps de travail comprise entre deux limites fixées par décret en Conseil d'Etat. Cette demande entraîne la liquidation provisoire et le service de la même fraction de pension dans le régime général, le régime des salariés agricoles, le régime des professions libérales et le régime des non-salariés agricoles. La fraction de pension qui est servie varie dans des conditions fixées par voie réglementaire en fonction de la durée du travail à temps partiel ou à temps réduit ; en cas de modification de son temps de travail, cette fraction de pension est modifiée au terme d'un délai déterminé. L'assuré est informé des conditions d'application de l'article L. 241-3-1. II.-Le présent article est également applicable : 1° Par dérogation au premier alinéa du I, aux assurés exerçant soit plusieurs activités salariées à temps partiel, soit plusieurs activités salariées à temps réduit, dans des conditions déterminées par décret en Conseil d'Etat ; 2° Aux assurés exerçant à titre exclusif une activité non salariée parmi celles mentionnées à l'article L. 311-3, dans des conditions fixées par décret relatives notamment à la diminution des revenus professionnels. |
@@ -4549,7 +4352,6 @@ I.-L'assuré qui exerce, à titre exclusif, une activité à temps partiel, au s
 
 <!-- p. 160 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 160 • PLFRSS 2023 -->
 
 montant minimum fixé par décret en tenant compte de la durée d'assurance lorsque celle-ci est inférieure à la durée déterminée par ce décret. Toutefois, ce minimum n'est pas applicable aux pensions de réversion issues d'une pension dont le montant est inférieur au minimum prévu à l'article L. 351-9.
 
@@ -4607,7 +4409,6 @@ La pension due par un régime de retraite légalement obligatoire dont l'âge d'
 
 <!-- p. 161 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 161 -->
 
 <!-- tableau id=p161-t054 pages=161 -->
 | jusqu'à ce que l'assuré ait atteint l'âge à partir duquel il peut liquider cette pension ou, en cas de minoration, l'âge auquel celles-ci prennent fin. Les dispositions du premier alinéa de l'article L. 161-22 ne sont pas opposables à l'assuré qui demande le bénéfice de sa pension au titre de l'article L. 634-3-1. | + | jusqu'à ce que l'assuré ait atteint l'âge à partir duquel il peut liquider cette pension ou, en cas de minoration, l'âge auquel celles-ci prennent fin. Les dispositions du premier alinéa de l'article L. 161-22 et du présent article ne sont pas opposables à l'assuré qui demande le bénéfice ou qui bénéficie de sa pension au titre de l'article L. 634-3-1 L. 161-22-1-5 du présent code, de l’article L. 732-29 du code rural et de la pêche maritime et de l’article L. 89-1 du code des pensions civiles et militaires de retraite. | jusqu'à ce que l'assuré ait atteint l'âge à partir duquel il peut liquider cette pension ou, en cas de minoration, l'âge auquel celles-ci prennent fin. Les dispositions du premier alinéa de l'article L. 161-22 et du présent article ne sont pas opposables à l'assuré qui demande le bénéfice ou qui bénéficie de sa pension au titre de l'article L. 634-3-1 L. 161-22-1-5 du présent code, de l’article L. 732-29 du code rural et de la pêche maritime et de l’article L. 89-1 du code des pensions civiles et militaires de retraite. |
@@ -4622,7 +4423,6 @@ La pension due par un régime de retraite légalement obligatoire dont l'âge d'
 
 <!-- p. 162 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 162 • PLFRSS 2023 -->
 
 <!-- tableau id=p162-t054 pages=162 -->
 | 1° Les services accomplis par les fonctionnaires titulaires et stagiaires mentionnés à l'article 2 de la loi n° 83-634 du 13 juillet 1983 précitée ; 2° Les services militaires ; 3° Les services accomplis dans les établissements industriels de l'Etat en qualité d'affilié au régime de retraites de la loi du 21 mars 1928, modifiée par la loi n° 49-1097 du 2 août 1949 ; 4° Les services accomplis par les magistrats de l'ordre judiciaire ; 5° Les services accomplis dans les cadres locaux permanents des administrations des collectivités territoriales d'outre-mer régies par les articles 73 et 74 de la Constitution et de leurs établissements publics ainsi que, sous réserve de dispositions particulières fixées par décret, les services accomplis dans les cadres locaux permanents des administrations des collectivités territoriales de Nouvelle-Calédonie et de leurs établissements publics. Un décret en Conseil d'Etat détermine les modalités de prise en compte de ces services ; 6° Les services effectués jusqu'à la date de l'indépendance ou jusqu'à celle de leur intégration dans les cadres métropolitains par les agents ayant servi dans les cadres de l'administration de l'Algérie, des anciens pays et territoires d'outre-mer, anciens protectorats et territoires sous tutelle ; 8° Pour les instituteurs, le temps passé à l'école normale à partir de l'âge de dix-huit ans. Les périodes de services accomplies à temps partiel en application de l'article 37 de la loi n° 84-16 du 11 janvier 1984 précitée, de l'article 60 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale et de l'article 46 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière sont comptées pour la totalité de leur durée. Pour les fonctionnaires titularisés au plus tard le 1er janvier 2013, peuvent également être pris en compte pour la constitution du droit à pension les services d'auxiliaire, de temporaire, d'aide ou de contractuel, y compris les périodes de congé régulier pour longue maladie, accomplis dans les administrations centrales de l'Etat, les services extérieurs en dépendant et les établissements publics de l'Etat ne présentant pas un caractère industriel et commercial, si la validation des services de cette nature a été autorisée pour cette administration par un arrêté conjoint du ministre intéressé et du ministre des finances et si elle est demandée dans les deux années qui suivent la date de la titularisation ou d'entrée en service pour les militaires sous contrat. Le délai dont dispose l'agent pour accepter ou refuser la notification de validation est d'un an. Les services validés au titre des dixième et onzième alinéas ne peuvent être pris en compte pour parfaire la condition prévue au 1° de l'article L. 4. | 1° Les services accomplis par les fonctionnaires titulaires et stagiaires mentionnés à l'article 2 de la loi n° 83-634 du 13 juillet 1983 précitée ; 2° Les services militaires ; 3° Les services accomplis dans les établissements industriels de l'Etat en qualité d'affilié au régime de retraites de la loi du 21 mars 1928, modifiée par la loi n° 49-1097 du 2 août 1949 ; 4° Les services accomplis par les magistrats de l'ordre judiciaire ; 5° Les services accomplis dans les cadres locaux permanents des administrations des collectivités territoriales d'outre-mer régies par les articles 73 et 74 de la Constitution et de leurs établissements publics ainsi que, sous réserve de dispositions particulières fixées par décret, les services accomplis dans les cadres locaux permanents des administrations des collectivités territoriales de Nouvelle-Calédonie et de leurs établissements publics. Un décret en Conseil d'Etat détermine les modalités de prise en compte de ces services ; 6° Les services effectués jusqu'à la date de l'indépendance ou jusqu'à celle de leur intégration dans les cadres métropolitains par les agents ayant servi dans les cadres de l'administration de l'Algérie, des anciens pays et territoires d'outre-mer, anciens protectorats et territoires sous tutelle ; 8° Pour les instituteurs, le temps passé à l'école normale à partir de l'âge de dix-huit ans. Les périodes de services accomplies à temps partiel en application de l'article 37 de la loi n° 84-16 du 11 janvier 1984 précitée, de l'article 60 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale et de l'article 46 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière sont comptées pour la totalité de leur durée. Pour les fonctionnaires titularisés au plus tard le 1er janvier 2013, peuvent également être pris en compte pour la constitution du droit à pension les services d'auxiliaire, de temporaire, d'aide ou de contractuel, y compris les périodes de congé régulier pour longue maladie, accomplis dans les administrations centrales de l'Etat, les services extérieurs en dépendant et les établissements publics de l'Etat ne présentant pas un caractère industriel et commercial, si la validation des services de cette nature a été autorisée pour cette administration par un arrêté conjoint du ministre intéressé et du ministre des finances et si elle est demandée dans les deux années qui suivent la date de la titularisation ou d'entrée en service pour les militaires sous contrat. Le délai dont dispose l'agent pour accepter ou refuser la notification de validation est d'un an. Les services validés au titre des dixième et onzième alinéas ne peuvent être pris en compte pour parfaire la condition prévue au 1° de l'article L. 4. | 1° Les services accomplis par les fonctionnaires titulaires et stagiaires mentionnés à l'article 2 de la loi n° 83-634 du 13 juillet 1983 précitée ; 2° Les services militaires ; 3° Les services accomplis dans les établissements industriels de l'Etat en qualité d'affilié au régime de retraites de la loi du 21 mars 1928, modifiée par la loi n° 49-1097 du 2 août 1949 ; 4° Les services accomplis par les magistrats de l'ordre judiciaire ; 5° Les services accomplis dans les cadres locaux permanents des administrations des collectivités territoriales d'outre-mer régies par les articles 73 et 74 de la Constitution et de leurs établissements publics ainsi que, sous réserve de dispositions particulières fixées par décret, les services accomplis dans les cadres locaux permanents des administrations des collectivités territoriales de Nouvelle-Calédonie et de leurs établissements publics. Un décret en Conseil d'Etat détermine les modalités de prise en compte de ces services ; 6° Les services effectués jusqu'à la date de l'indépendance ou jusqu'à celle de leur intégration dans les cadres métropolitains par les agents ayant servi dans les cadres de l'administration de l'Algérie, des anciens pays et territoires d'outre-mer, anciens protectorats et territoires sous tutelle ; 8° Pour les instituteurs, le temps passé à l'école normale à partir de l'âge de dix-huit ans. Les périodes de services accomplies à temps partiel en application de l'article 37 de la loi n° 84-16 du 11 janvier 1984 précitée, de l'article 60 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale et de l'article 46 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière sont comptées pour la totalité de leur durée. Pour les fonctionnaires titularisés au plus tard le 1er janvier 2013, peuvent également être pris en compte pour la constitution du droit à pension les services d'auxiliaire, de temporaire, d'aide ou de contractuel, y compris les périodes de congé régulier pour longue maladie, accomplis dans les administrations centrales de l'Etat, les services extérieurs en dépendant et les établissements publics de l'Etat ne présentant pas un caractère industriel et commercial, si la validation des services de cette nature a été autorisée pour cette administration par un arrêté conjoint du ministre intéressé et du ministre des finances et si elle est demandée dans les deux années qui suivent la date de la titularisation ou d'entrée en service pour les militaires sous contrat. Le délai dont dispose l'agent pour accepter ou refuser la notification de validation est d'un an. Les services validés au titre des dixième et onzième alinéas ne peuvent être pris en compte pour parfaire la condition prévue au 1° de l'article L. 4. | 1° Les services accomplis par les fonctionnaires titulaires et stagiaires mentionnés à l'article 2 de la loi n° 83-634 du 13 juillet 1983 précitée ; 2° Les services militaires ; 3° Les services accomplis dans les établissements industriels de l'Etat en qualité d'affilié au régime de retraites de la loi du 21 mars 1928, modifiée par la loi n° 49-1097 du 2 août 1949 ; 4° Les services accomplis par les magistrats de l'ordre judiciaire ; 5° Les services accomplis dans les cadres locaux permanents des administrations des collectivités territoriales d'outre-mer régies par les articles 73 et 74 de la Constitution et de leurs établissements publics ainsi que, sous réserve de dispositions particulières fixées par décret, les services accomplis dans les cadres locaux permanents des administrations des collectivités territoriales de Nouvelle-Calédonie et de leurs établissements publics. Un décret en Conseil d'Etat détermine les modalités de prise en compte de ces services ; 6° Les services effectués jusqu'à la date de l'indépendance ou jusqu'à celle de leur intégration dans les cadres métropolitains par les agents ayant servi dans les cadres de l'administration de l'Algérie, des anciens pays et territoires d'outre-mer, anciens protectorats et territoires sous tutelle ; 8° Pour les instituteurs, le temps passé à l'école normale à partir de l'âge de dix-huit ans. Les périodes de services accomplies à temps partiel en application de l'article 37 de la loi n° 84-16 du 11 janvier 1984 précitée, de l'article 60 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale et de l'article 46 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière sont comptées pour la totalité de leur durée. Pour les fonctionnaires titularisés au plus tard le 1er janvier 2013, peuvent également être pris en compte pour la constitution du droit à pension les services d'auxiliaire, de temporaire, d'aide ou de contractuel, y compris les périodes de congé régulier pour longue maladie, accomplis dans les administrations centrales de l'Etat, les services extérieurs en dépendant et les établissements publics de l'Etat ne présentant pas un caractère industriel et commercial, si la validation des services de cette nature a été autorisée pour cette administration par un arrêté conjoint du ministre intéressé et du ministre des finances et si elle est demandée dans les deux années qui suivent la date de la titularisation ou d'entrée en service pour les militaires sous contrat. Le délai dont dispose l'agent pour accepter ou refuser la notification de validation est d'un an. Les services validés au titre des dixième et onzième alinéas ne peuvent être pris en compte pour parfaire la condition prévue au 1° de l'article L. 4. |
@@ -4634,7 +4434,6 @@ La pension due par un régime de retraite légalement obligatoire dont l'âge d'
 
 <!-- p. 163 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 163 -->
 
 l'article L. 77. La période pendant laquelle les intéressés ont été autorisés à accomplir un service à temps partiel dans les conditions prévues à l'article 37 de la loi n° 84-16 du 11 janvier 1984 précitée est comptée pour la fraction de sa durée égale au rapport entre la durée hebdomadaire du service effectué et les obligations hebdomadaires de service réglementairement fixées pour les agents de même grade exerçant à temps plein les mêmes fonctions ;
 
@@ -4692,7 +4491,6 @@ Le coefficient de minoration n'est pas applicable aux fonctionnaires handicapés
 
 <!-- p. 164 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 164 • PLFRSS 2023 -->
 
 Le coefficient de minoration n'est pas applicable aux pensions de réversion lorsque la liquidation de la pension dont le fonctionnaire aurait pu bénéficier intervient après son décès.
 
@@ -4744,7 +4542,6 @@ Toutefois, les bonifications de durée de services et majorations de durée d'as
 
 <!-- p. 165 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 165 -->
 
 <!-- tableau id=p165-t054 pages=165 -->
 | les dispositions législatives et réglementaires, quel que soit le régime de retraite de base au titre duquel elles ont été acquises, ne sont pas prises en compte pour le calcul de la durée d'assurance mentionnée au premier alinéa du présent III. Un décret fixe la liste des bonifications et majorations de durée auxquelles s'applique le présent alinéa. Sont pris en compte pour ce calcul les trimestres entiers cotisés. Le coefficient de majoration est de 1,25 % par trimestre supplémentaire. | les dispositions législatives et réglementaires, quel que soit le régime de retraite de base au titre duquel elles ont été acquises, ne sont pas prises en compte pour le calcul de la durée d'assurance mentionnée au premier alinéa du présent III. Un décret fixe la liste des bonifications et majorations de durée auxquelles s'applique le présent alinéa. Sont pris en compte pour ce calcul les trimestres entiers cotisés. Le coefficient de majoration est de 1,25 % par trimestre supplémentaire. | les dispositions législatives et réglementaires, quel que soit le régime de retraite de base au titre duquel elles ont été acquises, ne sont pas prises en compte pour le calcul de la durée d'assurance mentionnée au premier alinéa du présent III. Un décret fixe la liste des bonifications et majorations de durée auxquelles s'applique le présent alinéa. Sont pris en compte pour ce calcul les trimestres entiers cotisés. Le coefficient de majoration est de 1,25 % par trimestre supplémentaire. | les dispositions législatives et réglementaires, quel que soit le régime de retraite de base au titre duquel elles ont été acquises, ne sont pas prises en compte pour le calcul de la durée d'assurance mentionnée au premier alinéa du présent III. Un décret fixe la liste des bonifications et majorations de durée auxquelles s'applique le présent alinéa. Sont pris en compte pour ce calcul les trimestres entiers cotisés. Le coefficient de majoration est de 1,25 % par trimestre supplémentaire. |
@@ -4759,7 +4556,6 @@ Toutefois, les bonifications de durée de services et majorations de durée d'as
 
 <!-- p. 166 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 166 • PLFRSS 2023 -->
 
 <!-- tableau id=p166-t054 pages=166 -->
 | b) A partir de l'âge prévu au premier alinéa de l'article L. 351-1 du même code, lorsque l'assuré justifie d'une durée d'assurance et de périodes reconnues équivalentes mentionnée au deuxième alinéa du même article au moins égale à la limite mentionnée au même alinéa. La pension due par un régime de retraite légalement obligatoire dont l'âge d'ouverture des droits, le cas échéant sans minoration, est supérieur à l'âge prévu à l'article L. 161-17-2 du code de la sécurité sociale n'est pas retenue pour apprécier la condition de liquidation de l'ensemble des pensions de retraite, et ce jusqu'à ce que l'assuré ait atteint l'âge à partir duquel il peut liquider cette pension ou, en cas de minoration, l'âge auquel celles-ci prennent fin. | b) A partir de l'âge prévu au premier alinéa de l'article L. 351-1 du même code, lorsque l'assuré justifie d'une durée d'assurance et de périodes reconnues équivalentes mentionnée au deuxième alinéa du même article au moins égale à la limite mentionnée au même alinéa. La pension due par un régime de retraite légalement obligatoire dont l'âge d'ouverture des droits, le cas échéant sans minoration, est supérieur à l'âge prévu à l'article L. 161-17-2 du code de la sécurité sociale n'est pas retenue pour apprécier la condition de liquidation de l'ensemble des pensions de retraite, et ce jusqu'à ce que l'assuré ait atteint l'âge à partir duquel il peut liquider cette pension ou, en cas de minoration, l'âge auquel celles-ci prennent fin. Les dispositions des articles L. 84 à L. 86-1 ne sont pas applicables à l'assuré qui demande ou bénéficie d’une pension au titre de l’article L. 89-1 du présent code et des articles L. 161-22-1-5 et L. 161-22-1-9 du code de la sécurité sociale. |
@@ -4771,7 +4567,6 @@ Toutefois, les bonifications de durée de services et majorations de durée d'as
 
 <!-- p. 167 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 167 -->
 
 <!-- tableau id=p167-t054 pages=167 -->
 |  |  |  | Article L. 89-2 nouveau du code des pensions civiles et |
@@ -4788,7 +4583,6 @@ Toutefois, les bonifications de durée de services et majorations de durée d'as
 
 <!-- p. 168 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 168 • PLFRSS 2023 -->
 
 b) A partir de l'âge prévu au premier alinéa de l'article L. 351-1 du même code, lorsque l'assuré justifie d'une durée d'assurance et de périodes reconnues équivalentes mentionnée au deuxième alinéa du même article au moins égale à la limite mentionnée au même alinéa.
 
@@ -4828,7 +4622,6 @@ Sur demande de l'assuré motivée par l'impossibilité de céder, notamment dans
 
 <!-- p. 169 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 169 -->
 
 <!-- tableau id=p169-t054 pages=169-170 -->
 | dans les mêmes formes, est donnée pour une durée limitée ne pouvant excéder un maximum fixé par décret. | + | autorisation, renouvelable dans les mêmes formes, est donnée pour une durée limitée ne pouvant excéder un maximum fixé par décret. Les dispositions de l’article L. 161-22 du code de la sécurité sociale ne sont pas applicables aux assurés mentionnés à l’alinéa précédent. | autorisation, renouvelable dans les mêmes formes, est donnée pour une durée limitée ne pouvant excéder un maximum fixé par décret. Les dispositions de l’article L. 161-22 du code de la sécurité sociale ne sont pas applicables aux assurés mentionnés à l’alinéa précédent. |
@@ -4853,11 +4646,9 @@ Sur demande de l'assuré motivée par l'impossibilité de céder, notamment dans
 
 <!-- p. 170 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 170 • PLFRSS 2023 -->
 
 <!-- p. 171 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 171 -->
 
 demande, au bénéfice du salarié âgé de moins de vingt-six ans poursuivant ses études.
 
@@ -4903,7 +4694,6 @@ Pôle emploi est une institution nationale publique dotée de la personnalité m
 
 <!-- p. 172 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 172 • PLFRSS 2023 -->
 
 <!-- tableau id=p172-t054 pages=172 -->
 | suspension et la suppression de l'allocation mentionnée au même article L. 5131-6 et de l'allocation ponctuelle mentionnée à l'article L. 5131-5, dans les conditions fixées par décret en Conseil d'Etat. Pôle emploi agit en collaboration avec les instances territoriales intervenant dans le domaine de l'emploi, en particulier les maisons de l'emploi, ainsi qu'avec les associations nationales et les réseaux spécialisés d'accueil et d'accompagnement, par des partenariats adaptés. | suspension et la suppression de l'allocation mentionnée au même article L. 5131-6 et de l'allocation ponctuelle mentionnée à l'article L. 5131-5, dans les conditions fixées par décret en Conseil d'Etat. Pôle emploi agit en collaboration avec les instances territoriales intervenant dans le domaine de l'emploi, en particulier les maisons de l'emploi, ainsi qu'avec les associations nationales et les réseaux spécialisés d'accueil et d'accompagnement, par des partenariats adaptés. | suspension et la suppression de l'allocation mentionnée au même article L. 5131-6 et de l'allocation ponctuelle mentionnée à l'article L. 5131-5, dans les conditions fixées par décret en Conseil d'Etat. Pôle emploi agit en collaboration avec les instances territoriales intervenant dans le domaine de l'emploi, en particulier les maisons de l'emploi, ainsi qu'avec les associations nationales et les réseaux spécialisés d'accueil et d'accompagnement, par des partenariats adaptés. | suspension et la suppression de l'allocation mentionnée au même article L. 5131-6 et de l'allocation ponctuelle mentionnée à l'article L. 5131-5, dans les conditions fixées par décret en Conseil d'Etat. Pôle emploi agit en collaboration avec les instances territoriales intervenant dans le domaine de l'emploi, en particulier les maisons de l'emploi, ainsi qu'avec les associations nationales et les réseaux spécialisés d'accueil et d'accompagnement, par des partenariats adaptés. |
@@ -4921,7 +4711,6 @@ Pôle emploi est une institution nationale publique dotée de la personnalité m
 
 <!-- p. 173 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: PLFRSS 2023 • 173 -->
 
 <!-- tableau id=p173-t054 pages=173-174 -->
 | Les modalités d'application du présent article sont définies par décret. | Les modalités d'application du présent article sont définies par décret. | Les modalités d'application du présent article sont définies par décret. | Les modalités d'application du présent article sont définies par décret. |
@@ -4935,7 +4724,6 @@ Pôle emploi est une institution nationale publique dotée de la personnalité m
 
 <!-- p. 174 -->
 <!-- entete-page: Article 13 – Amélioration des transitions entre l’activité et la retraite -->
-<!-- pied-page: 174 • PLFRSS 2023 -->
 
 <!-- p. 175 -->
 

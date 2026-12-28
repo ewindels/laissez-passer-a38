@@ -107,10 +107,8 @@ La politique du Gouvernement en faveur des PME vise à créer les conditions pro
 
 Le présent chapitre décrit, ministère par ministère, les actions menées en faveur des PME et précise le montant des crédits budgétaires consacrés à ces actions en 2017 et 2018, ainsi que les crédits prévus en 2019. Les crédits explicitement et exclusivement destinés aux PME sont distingués de ceux s’adressant à un public plus large, qui comprend les PME, mais sans qu’il soit possible de les isoler.
 
-#### RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
-
 <!-- tableau id=p007-t237 pages=7 -->
-RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
+- **Titre** : RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
 
 | En M€ | Exécution 2017 › CP | LFI › AE | 2018 › CP | PLF › AE | 2019 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -146,8 +144,6 @@ Exécution 2017 LFI 2018 PLF 2019
 AE CP AE CP AE CP
 
 <!-- tableau id=p008-t202 pages=8 -->
-
-
 | AGRICULTURE, AGROALIMENTAIRE ET FORÊT |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission Agriculture,, alimentation, forêt et affaires rurales |  |  |  |  |  |  |
@@ -221,7 +217,7 @@ Exécution 2017 LFI 2018 PLF 2019
 AE CP AE CP AE CP
 
 <!-- tableau id=p011-t193 pages=11 -->
-MINISTERE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
+- **Titre** : MINISTERE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -554,7 +550,7 @@ En conséquence, les actions de développement économique mises en œuvre et fi
 Les entreprises, y compris les PME, n’éprouvent pas, en général, de difficultés d’accès au crédit bancaire, mais celui-ci est d’autant plus facile à obtenir que la taille de l’entreprise croît. L’évolution des encours de crédits bancaires publiés par la Banque de France montre une tendance soutenue sur la période récente :
 
 <!-- tableau id=p023-t719 pages=23 -->
-évolution des encours de crédits mobilisés des PME, y compris TPE, (montants supérieurs à 25 k€)
+- **Titre** : évolution des encours de crédits mobilisés des PME, y compris TPE, (montants supérieurs à 25 k€)
 
 | fin de période | déc-16 | mars-17 | juin-17 | sept-17 | déc-17 | mars-18 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -568,7 +564,7 @@ S’agissant plus particulièrement des TPE, on note une progression des encours
 <!-- entete-page: 24 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2019 -->
 
 <!-- tableau id=p024-t154 pages=24 -->
-évolution des encours de crédits mobilisés des TPE (crédits de tous montants)
+- **Titre** : évolution des encours de crédits mobilisés des TPE (crédits de tous montants)
 
 | fin de période | déc-16 | mars-17 | juin-17 | sept-17 | déc-17 | mars-18 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -585,7 +581,7 @@ S’agissant plus particulièrement des TPE, on note une progression des encours
 D’après l’enquête trimestrielle de la Banque de France auprès des entreprises, les TPE, PME et ETI ne souffrent pas de difficulté d’accès au crédit bancaire, si l’on en juge par le taux d’obtention de nouveaux crédits (en totalité ou à plus de 75 %). On notera toutefois que le crédit paraît d’autant plus facile à obtenir que la taille de l’entreprise croît :
 
 <!-- tableau id=p024-t381 pages=24 -->
-taux d'obtention de nouveaux crédits d'investissement
+- **Titre** : taux d'obtention de nouveaux crédits d'investissement
 
 | % | T4 2016 | T1 2017 | T2 2017 | T3 2017 | T4 2017 | T1 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -595,7 +591,7 @@ taux d'obtention de nouveaux crédits d'investissement
 <!-- /tableau -->
 
 <!-- tableau id=p024-t486 pages=24 -->
-taux d'obtention de nouveaux crédits de trésorerie
+- **Titre** : taux d'obtention de nouveaux crédits de trésorerie
 
 | % | T4 2016 | T1 2017 | T2 2017 | T3 2017 | T4 2017 | T1 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -630,7 +626,7 @@ Bpifrance Financement propose également des crédits d’investissement aux ent
 Annexe
 
 <!-- tableau id=p025-t484 pages=25 -->
-BPIFRANCE FINANCEMENT - PRETS D'INVESTISSEMENT
+- **Titre** : BPIFRANCE FINANCEMENT - PRETS D'INVESTISSEMENT
 
 | (M€) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -694,7 +690,7 @@ En 2017, 3 441 PME ont bénéficié de l’aide du programme CAP’TRONIC sous s
 <!-- /tableau -->
 
 <!-- tableau id=p027-t649 pages=27 -->
-L’évolution en nombre total de dossiers sur la même période est la suivante :
+- **Titre** : L’évolution en nombre total de dossiers sur la même période est la suivante :
 
 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -811,10 +807,8 @@ Les services de la DGFiP se sont mobilisés pour répondre aux difficultés caus
 <!-- p. 33 -->
 <!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 33 -->
 
-### ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
-
 <!-- tableau id=p033-t146 pages=33 -->
-ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
+- **Titre** : ÉDUCATION NATIONALE, ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
 
 |  | Exécution › AE | 2017 › CP | LFI 2018 › AE | CP | PLF 2019 › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -852,7 +846,7 @@ Exécution 2017 LFI 2018 PLF 2019
 AE CP AE CP AE CP
 
 <!-- tableau id=p035-t177 pages=35 -->
-TRAVAIL, EMPLOI, FORMATION PROFESSIONNELLE ET DIALOGUE SOCIAL
+- **Titre** : TRAVAIL, EMPLOI, FORMATION PROFESSIONNELLE ET DIALOGUE SOCIAL
 
 | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -963,10 +957,8 @@ Sur la base des priorités annuelles d’affectation du FACT décidées entre la
 <!-- p. 41 -->
 <!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 41 -->
 
-### AFFAIRES SOCIALES, SANTÉ ET DROITS DE FEMMES
-
 <!-- tableau id=p041-t155 pages=41 -->
-AFFAIRES SOCIALES, SANTÉ ET DROITS DE FEMMES
+- **Titre** : AFFAIRES SOCIALES, SANTÉ ET DROITS DE FEMMES
 
 |  |  | Exécution 2017 | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 | LFI 2018 › AE | LFI 2018 › CP | PLF 2019 | PLF 2019 › AE | PLF 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,7 +984,7 @@ Un nouvel accord-cadre a été signé en octobre 2017 entre l’État, la Caisse
 ### ARMÉES
 
 <!-- tableau id=p042-t158 pages=42 -->
-En M€
+- **Titre** : En M€
 
 |  |  | Exécution 2017 | Exécution 2017 › AE | Exécution 2017 | Exécution 2017 › CP | LFI 2018 | LFI 2018 › AE | LFI 2018 | LFI 2018 › CP | PLF 2019 | PLF 2019 › AE | PLF 2019 | PLF 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1479,10 +1471,8 @@ En 2018, les 4 CPDE perçoivent tous des taxes affectées. Au total, sur ces 18 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2019 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 61 -->
 
-#### Part des taxes finançant des actions en faveur des PME
-
 <!-- tableau id=p061-t137 pages=61 -->
-Part des taxes finançant des actions en faveur des PME
+- **Titre** : Part des taxes finançant des actions en faveur des PME
 
 | Taxes (en M€) | Collecté 2015 (conservé après plafonnement) | Collecté 2016 (conservé après plafonnement) | Plafonds 2017 | Collecté 2017 (conservé après plafonnement) | Plafonds 2018 |
 | --- | --- | --- | --- | --- | --- |

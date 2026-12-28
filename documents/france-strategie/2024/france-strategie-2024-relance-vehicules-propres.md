@@ -29,7 +29,6 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 2 JANVIER 2024 -->
 
 ## SOMMAIRE
 
@@ -56,7 +55,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 3 JANVIER 2024 -->
 
 ### Messages clés
 
@@ -76,7 +74,6 @@ Enfin, la prime à la conversion ne semble pas augmenter la mise au rebut nature
 
 <!-- p. 4 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 4 JANVIER 2024 -->
 
 ### Synthèse
 
@@ -94,7 +91,6 @@ Pour accélérer la transition vers des mobilités propres et encourager le verd
 
 <!-- p. 5 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 5 JANVIER 2024 -->
 
 Les bonus ont connu une réelle dynamique en 2020 et 2021 avec un doublement du nombre de bonus octroyés chaque année. Alors que 56 000 bonus ont été octroyés en 2019, 116 000 bonus ont été décidés en 2020 pour un total de 575 millions d’euros tandis qu’en 2021 ce sont 270 000 bonus qui ont été décidés pour un total de 1 069 millions d’euros. Malgré le renforcement de la prime à la conversion en 2020 (certes suivi par un durcissement en 2021), la dynamique de la prime à la conversion est à la baisse. En effet, 377 000 primes ont été accordées en 2019 contre 167 000 en 2020 (pour un total de 534 millions d’euros) et 113 000 en 2021 (293 millions d’euros).
 
@@ -112,7 +108,6 @@ Il est toutefois prématuré d’attribuer aux mesures du plan de relance l’au
 
 <!-- p. 6 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 6 JANVIER 2024 -->
 
 Par ailleurs, cette augmentation de la part de marché en France est intervenue dès janvier 2020 avec, au premier trimestre 2020, une multiplication par près de quatre pour les voitures électriques (à 7,5 %), et par deux pour les véhicules et hybrides rechargeables dans la part des véhicules particulière neufs (à 2,5 %), soit quelques mois avant le plan de relance.
 
@@ -178,7 +173,6 @@ Suède UE Norvège b/ Hybrides rechargeables
 
 <!-- p. 7 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 7 JANVIER 2024 -->
 
 30%
 
@@ -226,7 +220,6 @@ Source : SDES, RSVERO
 
 <!-- p. 8 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 8 JANVIER 2024 -->
 
 L’évaluation des dispositifs de soutien aux véhicules propres est un exercice parti-culièrement complexe, compte tenu des mesures de natures très différentes, au niveau national et européen, qui interagissent. Le comité d’évaluation de France Relance a décidé de s’appuyer sur l’expertise d’équipes académiques et de recherche afin d’évaluer l’impact des mesures de soutien aux véhicules propres du plan de relance. Un appel à projets de recherche a été publié par France Stratégie en mars 2022 pour dresser un premier bilan évaluatif de ces dispositifs. L’analyse proposée par l’Institut des politiques publiques (IPP), qui a remporté cet appel à projets, s’articule autour de deux axes : i) les effets des aides à l’achat sur les parts de marché des véhicules propres ainsi que les conséquences sur les émissions de gaz à effet de serre et sur le lieu d’assemblage des véhicules ; ii) l’effet de la prime à la conversion sur la décision de mettre hors service les véhicules anciens et sur les caractéristiques des véhicules achetés1.
 
@@ -244,7 +237,6 @@ L’évaluation causale réalisée par l’IPP sur la période 2015-2020, en Fra
 
 <!-- p. 9 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 9 JANVIER 2024 -->
 
 Les statistiques présentées jusqu’à présent sont descriptives, et ne prétendent pas identifier d’effet causal du bonus-malus. Comme vu supra, le plan de relance a relevé de 1 000 euros le bonus en 2020, mais c’est la seule variation du bonus sur la période 2015-2020, et donc insuffisante pour mener une évaluation causale. En revanche, plusieurs changements conséquents du barème du malus ont lieu sur la période, par exemple en janvier 2020 où le changement de barème a induit une hausse du malus moyen de 2 670 euros pour les véhicules concernés par ce changement.
 
@@ -290,7 +282,6 @@ L’IPP estime qu’en moyenne en France sur les cinq changements majeurs du mal
 
 <!-- p. 10 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 10 JANVIER 2024 -->
 
 ###### D’après l’IPP, les émissions des voitures neuves en 2021 seraient 7,9 % plus élevées sans malus
 
@@ -303,7 +294,7 @@ Par ailleurs, la contribution du malus à la part de marché des ventes électri
 Exercice contrefactuel, le malus à 0 en France
 
 <!-- tableau id=p010-t383 pages=10 -->
-mais le bonus est conservé en l’état
+- **Titre** : mais le bonus est conservé en l’état
 
 |  | (1) › CO 2 › Série | (2) › CO 2 › CF zéro | (3) › CO 2 › Écart | (4) › Part des ventes électriques › Série | (5) › Part des ventes électriques › CF zéro | (6) › Part des ventes électriques › Écart | (7) › Part de localisation française › Série | (8) › Part de localisation française › CF zéro | (9) › Part de localisation française › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -316,9 +307,9 @@ mais le bonus est conservé en l’état
 | ›››››› 2019 | 111 | 114 | -1,9 | 1,9 | 1,9 | 0,1 | 25 | 25 | 0,6 |
 | ››››››› 2020 | 96 | 101 | -4,3 | 6,7 | 6,4 | 0,3 | 18 | 18 | 0,5 |
 | ›››››››› 2021 | 88 | 95 | -7,9 | 9,8 | 9,1 | 0,6 | 17 | 16 | 0,5 |
-<!-- /tableau -->
 
-Source : IPP
+- **Source** : IPP
+<!-- /tableau -->
 
 ###### Sous l’hypothèse que l’effet du bonus soit symétrique que celui du malus, son évolution aurait contribué de 2019 à 2021 à une baisse de 3 % des émissions des voitures neuves
 
@@ -326,7 +317,6 @@ La variation du bonus est trop faible sur la période étudiée (2015-2020) pour
 
 <!-- p. 11 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 11 JANVIER 2024 -->
 
 Cependant, dans l’estimation réalisée prenant en compte l’ensemble des pays du panel (Allemagne, Danemark, Espagne, France, Italie, Norvège, Pays-Bas, Suède), et supposant que les effets sont les mêmes dans tous les pays, l’hypothèse de symétrie entre l’effet du bonus et du malus est validée. De plus, dans les pays qui ont eu une variation suffisante du bonus (Suède et Allemagne) pour pouvoir estimer son effet séparément, ils sont associés à des élasticités beaucoup plus fortes que le malus : l’IPP considère donc que l’hypothèse de symétrie est conservatrice.
 
@@ -344,12 +334,11 @@ La contribution du bonus à la hausse de la part des véhicules électriques ser
 
 <!-- p. 12 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 12 JANVIER 2024 -->
 
 Cette estimation reste toutefois fragile, mais aussi théorique, supposant que l’effet du bonus-malus sur les ventes de voiture est linéaire. Or, il est probable qu’en pratique, le comportement des consommateurs est peu linéaire : l’augmentation du bonus de 5 000 à 6 000 euros peut conduire à ce que l’achat de certaines voitures électriques devienne rentable, et donc avoir davantage d’effet que son augmentation de 0 à 1 000 euros.
 
 <!-- tableau id=p012-t222 pages=12 -->
-Exercice contrefactuel, le malus net (bonus – malus) est mis à 0 en France
+- **Titre** : Exercice contrefactuel, le malus net (bonus – malus) est mis à 0 en France
 
 | Période | (1) › CO 2 › Série observée | (2) › CO 2 › CF zéro bon./mal. | (3) › CO 2 › Écart en % | (4) › Part des ventes électrique › Série observée | (5) › Part des ventes électrique › CF zéro bon./mal. | (6) › Part des ventes électrique › Écart en ppc | (7) › Part de localisation française › Série observée | (8) › Part de localisation française › CF zéro bon./mal. | (9) › Part de localisation française › Écart en ppc |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -360,9 +349,9 @@ Exercice contrefactuel, le malus net (bonus – malus) est mis à 0 en France
 | 2019 | 111 | 115 | -2,7 | 1,9 | 1,0 | 0,9 | 25 | 24 | 0,8 |
 | 2020 | 96 | 104 | -7,5 | 6,7 | 3,6 | 3,1 | 18 | 17 | 1,1 |
 | 2021 | 88 | 98 | -12,1 | 9,8 | 5,8 | 3,9 | 17 | 16 | 0,7 |
-<!-- /tableau -->
 
-Source : IPP
+- **Source** : IPP
+<!-- /tableau -->
 
 ###### Aucun impact de la prime à la conversion n’est détecté sur la mise au rebut des véhicules éligibles
 
@@ -376,7 +365,6 @@ S’il existe bien un lien positif entre éligibilité à la PAC et taux de sort
 
 <!-- p. 13 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 13 JANVIER 2024 -->
 
 année, un taux de recours élevé à la PAC est associé à une émission moyenne de CO2 des véhicules neufs faible. Cette relation négative s’interprète, dans le cas du recours à la PAC, par les critères d’éligibilité des véhicules neufs, devant respecter des critères de performance (émissions de CO2, poids, etc.). Cette relation s’accentue en 2020, puis encore plus nettement en 2021, ce qui pourrait être lié à la restriction des critères d’éligibilité à l’achat des véhicules diesel en juillet 2021.
 
@@ -392,7 +380,6 @@ Source : IPP
 
 <!-- p. 14 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 14 JANVIER 2024 -->
 
 #### Introduction
 
@@ -414,7 +401,6 @@ La loi Climat et Résilience vient en préciser la trajectoire pour 2040 et les 
 
 <!-- p. 15 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 15 JANVIER 2024 -->
 
 En parallèle, la réglementation européenne impose aux constructeurs, sous peine d’amende, de réduire fortement le taux moyen d’émissions de CO2 des véhicules particuliers vendus. La révision de cette réglementation dans le cadre du paquet « Fit for 55 » prévoit de baisser le plafond d’émission de 37,5 % à horizon 2030, soit 59 gCO2/km contre 95 gCO2/km depuis 2020 (en norme NEDC1). La moyenne d’émissions est estimée à 112 gCO2/km pour les véhicules particuliers (VP) vendus en 20182 et à 103 gCO2/km pour ceux vendus en 20223. Le Conseil européen a adopté le règlement révisé en mars 2023 qui revoit à la hausse les objectifs de réduction des émissions de CO2 pour 2030 et fixe un nouvel objectif de 100 % pour 2035.
 
@@ -436,7 +422,6 @@ L’évaluation des dispositifs de soutien aux véhicules propres est un exercic
 
 <!-- p. 16 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 16 JANVIER 2024 -->
 
 #### 1. Présentation des dispositifs
 
@@ -450,14 +435,13 @@ La norme euro a été mise en place par l’Union européenne en 1988 pour les v
 
 <!-- p. 17 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 17 JANVIER 2024 -->
 
 Les normes sont divisées en trois catégories en fonction des types de véhicules associés : les véhicules légers et utilitaires, les poids lourds, les bus et les autocars, ainsi que les deux-roues, les tricycles ou les quadricycles motorisés. Depuis le 1er septembre 2017, les tests sur banc d’essai effectués en laboratoire, dits NEDC, ont été remplacés par le cycle WLTP1, plus proche des conditions réelles d’utilisation des véhicules. Les véhicules sont sujets à des normes différentes en fonction de leur date de mise en service, qui correspond à la norme Euro en vigueur l’année de la mise en circulation, ainsi qu’à leur type de motorisation. Tous les véhicules neufs doivent être conformes aux normes Euro. Celles-ci évoluent et sont de plus en plus contraignantes pour les constructeurs qui sont dans l’obligation de mettre sur le marché des véhicules de moins en moins polluants, afin de réduire les quantités globales de polluants émises par le parc routier. À titre d’exemple, les limites fixées pour les oxydes d’azote et les particules ont été respectivement diminuées de 75 % et de 65 % entre 1993 et 2001 pour les véhicules à moteur diesel. Par rapport à la norme 3, la norme Euro 4 impose une réduction supplémentaire des valeurs limites de 50 % d’oxydes d’azote. Plus précisément, le Tableau 1 ci-dessous décrit l’évolution des normes Euro pour un véhicule à moteur diesel.
 
 Tableau 1 – Valeurs limites en milligramme par kilowattheure des oxydes d’azote (Nox),
 
 <!-- tableau id=p017-t433 pages=17 -->
-monoxyde de carbone (CO), hydrocarbures (HC) et particules des différentes normes Euro pour les véhicules à moteur diesel
+- **Titre** : monoxyde de carbone (CO), hydrocarbures (HC) et particules des différentes normes Euro pour les véhicules à moteur diesel
 
 | Normes | Cycle d’homologation | Date de la mise en circulation des véhicules | No x (mg/kWh) | Co (mg/kWh) | HC (mg/kWh) | Particules (mg/kWh) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -471,17 +455,15 @@ monoxyde de carbone (CO), hydrocarbures (HC) et particules des différentes norm
 | Euro 6c | WLTP | 1er septembre 2018 | 80 | 500 | - | 4,5 |
 | Euro 6d-TEMP |  | 1er septembre 2019 | 80 | 500 | - | 4,5 |
 | Euro 6d |  | 1er septembre 2021 | 80 | 500 | - | 4,5 |
+
+- **Lecture** : la norme Euro 6c mesure les émissions émises avec la norme WLTP. Elle concerne les véhicules qui sont immatriculés à partir du 1er septembre 2018. Les limites fixées sont : 80 mg/kWh de Nox, 500 mg/kWh de CO et 4,5 mg/kWh de particules.
+- **Source** : transportpolicy.net (collaboration ICCT et DieselNet)
 <!-- /tableau -->
-
-Lecture : la norme Euro 6c mesure les émissions émises avec la norme WLTP. Elle concerne les véhicules qui sont immatriculés à partir du 1er septembre 2018. Les limites fixées sont : 80 mg/kWh de Nox, 500 mg/kWh de CO et 4,5 mg/kWh de particules.
-
-Source : transportpolicy.net (collaboration ICCT et DieselNet)
 
 [^1]: 1 Les normes NEDC et WLTP sont des normes d’homologation des véhicules neufs qui définissent les conditions dans lesquelles un modèle est testé. La norme WLTP est utilisée à partir de 2018 par la Commission européenne, car elle s’approche au plus près des conditions réelles de circulation.
 
 <!-- p. 18 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 18 JANVIER 2024 -->
 
 La révision de la norme européenne sur les véhicules neufs et l’avancée de la date d’interdiction des véhicules thermiques sont deux enjeux clés pour atteindre les objectifs de décarbonation de la mobilité.
 
@@ -509,7 +491,6 @@ En premier lieu, ce sont les crédits du bonus écologique à l’acquisition ou
 
 <!-- p. 19 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 19 JANVIER 2024 -->
 
 Au cours de la dernière décennie, le montant des aides et les conditions d’éligibilité ont été modifiés à plusieurs reprises, pour s’appliquer notamment à la location de longue durée (supérieure à deux ans) et se limiter aux véhicules électriques et hybrides rechargeables. Dans ce contexte, sur la période 2020-2022, le plan de relance a adapté une nouvelle fois le périmètre du bonus écologique, financé par l’octroi d’une enveloppe supplémentaire de 985 millions d’euros pour les véhicules légers et lourds1.
 
@@ -525,12 +506,11 @@ Les montants plafonds revalorisés au 1er juin 2020 ont été réduits de 1 00
 
 <!-- p. 20 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 20 JANVIER 2024 -->
 
 47 000 euros, le montant du bonus est donc de 5 000 euros, il est plus élevé de 2 000 euros pour les ménages modestes et de 1 000 euros pour les résidents d’outre-mer.
 
 <!-- tableau id=p020-t176 pages=20-21 -->
-Tableau 2 – Montant du bonus écologique avant et après France Relance
+- **Titre** : Tableau 2 – Montant du bonus écologique avant et après France Relance
 
 | Acqui- | Type de | Type de | Prix d’acqui- | Barème avant › France Relance, | Barème de France › Relance 1er juin | Barème de France › Relance, depuis le | Barème depuis le |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -625,16 +605,13 @@ Tableau 2 – Montant du bonus écologique avant et après France Relance
 | ›› d’occasion |  | hydrogène |  |  |  |  |  |
 | ›› | légers |  |  |  | particuliers uniquement) |  |  |
 
-* Hybrides rechargeables dont l’autonomie est supérieure ou égale à 50 km.
-
-** Un ménage est considéré comme modeste quand le revenu fiscal de référence par part est inférieur ou égal à 14 089 euros.
-
-*** à condition d’y circuler avec le nouveau véhicule pendant 6 mois ou plus suivant son acquisition.
+- **Note** : * Hybrides rechargeables dont l’autonomie est supérieure ou égale à 50 km.
+- **Note** : ** Un ménage est considéré comme modeste quand le revenu fiscal de référence par part est inférieur ou égal à 14 089 euros.
+- **Note** : *** à condition d’y circuler avec le nouveau véhicule pendant 6 mois ou plus suivant son acquisition.
 <!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 21 JANVIER 2024 -->
 
 Source : ministère de la Transition écologique
 
@@ -652,7 +629,6 @@ France Relance a également étendu le dispositif de la prime à la conversion a
 
 <!-- p. 22 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 22 JANVIER 2024 -->
 
 En août 2019, le dispositif est adapté pour que les 50 % des Français les plus aisés ne soient éligibles à la prime qu’en cas d’achat de véhicules électriques ou hybrides rechargeables, alors que les 50 % les moins aisés peuvent également en bénéficier pour l’achat d’un véhicule thermique peu émetteur1 de Crit’Air 1 ou 2.
 
@@ -668,10 +644,9 @@ Au 1er janvier 2023, comme c’est le cas pour le bonus écologique, une limite 
 
 <!-- p. 23 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 23 JANVIER 2024 -->
 
 <!-- tableau id=p023-t127 pages=23-24 -->
-Tableau 3 – Primes à la conversion en 2020 et à l’achat et la location en 2021
+- **Titre** : Tableau 3 – Primes à la conversion en 2020 et à l’achat et la location en 2021
 
 | Prime avant |  | Prime avant |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -795,24 +770,19 @@ Tableau 3 – Primes à la conversion en 2020 et à l’achat et la location en 
 |  |  |  |  |  |  | classe 1, 7 000 € pour la classe 2 et |
 |  |  |  |  |  |  | 9 000 € pour la classe 3 |
 
-* Hybrides rechargeables dont l’autonomie est supérieure ou égale à 50 km.
-
-** Les ménages sont dits « modestes » quand leur RFR/PART est inférieur ou égal à 13 489 euros par an.
-
-*** Les ménages sont dits « gros rouleurs » quand ils effectuent plus de 12 000 km par an dans le cadre de leur activité professionnelle avec leur véhicule personnel ou quand la distance domicile-lieu de travail est supérieure à 30 km.
-
-**** Le Worlwide Light Vehicles Test Procedure (WLTP) ou Procédure d’essai harmonisée pour les véhicules légers est une série de tests destinée à évaluer la consommation d’énergie, les émissions à l’échappement des véhicules thermiques et l’autonomie des véhicules électriques mis sur le marché. Cette norme est imposée depuis 2018 en Europe.
+- **Note** : * Hybrides rechargeables dont l’autonomie est supérieure ou égale à 50 km.
+- **Note** : ** Les ménages sont dits « modestes » quand leur RFR/PART est inférieur ou égal à 13 489 euros par an.
+- **Note** : *** Les ménages sont dits « gros rouleurs » quand ils effectuent plus de 12 000 km par an dans le cadre de leur activité professionnelle avec leur véhicule personnel ou quand la distance domicile-lieu de travail est supérieure à 30 km.
+- **Note** : **** Le Worlwide Light Vehicles Test Procedure (WLTP) ou Procédure d’essai harmonisée pour les véhicules légers est une série de tests destinée à évaluer la consommation d’énergie, les émissions à l’échappement des véhicules thermiques et l’autonomie des véhicules électriques mis sur le marché. Cette norme est imposée depuis 2018 en Europe.
 <!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 24 JANVIER 2024 -->
 
 Source : ministère de la Transition écologique
 
 <!-- p. 25 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 25 JANVIER 2024 -->
 
 ###### Le déploiement des bornes de recharge (100 millions d’euros)
 
@@ -832,7 +802,6 @@ Le bonus écologique et la prime à la conversion doivent contribuer au respect 
 
 <!-- p. 26 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 26 JANVIER 2024 -->
 
 Ces deux dispositifs doivent également contribuer à l’atteinte des objectifs intermédiaires du plan énergie-climat1, soit :
 
@@ -858,7 +827,6 @@ Vingt-trois pays accordent des subventions à l’achat de voitures à zéro ém
 
 <!-- p. 27 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 27 JANVIER 2024 -->
 
 Dans les pays ayant une aide à l’achat de véhicule propre exprimée en montant, la moyenne est de 5 700 euros et la médiane de 5 000 euros en septembre 2022. La France est donc dans la moyenne haute avec, à cette date, 6 000 euros de prime pour les voitures électriques des ménages.
 
@@ -902,7 +870,6 @@ L’évolution de la moyenne du malus ou du bonus appliqué aux véhicules immat
 
 <!-- p. 28 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 28 JANVIER 2024 -->
 
 Graphique 2 – Moyenne annuelle du malus pour les voitures individuelles
 
@@ -976,7 +943,6 @@ Le développement des points de recharge ouverts au public s’est accéléré g
 
 <!-- p. 29 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 29 JANVIER 2024 -->
 
 Le bonus écologique prend de plus en plus d’ampleur avec une part croissante dans les immatriculations totales des voitures neuves en France depuis 2020 (voir Graphique 4). Cette dynamique s’explique par le durcissement de la réglementation européenne présentée précédemment qui impose depuis le 1er janvier 2020, sous peine d’amende, une moyenne des émissions des voitures particulières neuves immatriculées dans l’UE inférieures ou égales à 95 gCO2/km. À partir de juin 2020, l’élargissement du bonus proposé dans le cadre du plan de relance contribue également à cette dynamique. Depuis janvier 2023, on constate une diminution des véhicules neufs éligibles au bonus, en cohérence avec la restriction du bonus écologique. En effet, à partir de janvier 2023, les véhicules hybrides rechargeables ainsi que les véhicules dont le prix dépasse 47 000 euros ne sont plus éligibles au dispositif du bonus.
 
@@ -994,7 +960,6 @@ En 2018, le barème du malus2 écologique s’est durci en s’appliquant désor
 
 <!-- p. 30 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 30 JANVIER 2024 -->
 
 Graphique 4 – Part des voitures neuves (dans le total des immatriculations)
 
@@ -1038,20 +1003,19 @@ En particulier, le rétablissement en juin 2020 de l’éligibilité des hybride
 
 <!-- p. 31 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 31 JANVIER 2024 -->
 
 Tableau 4 – Part des véhicules électriques et hybrides rechargeables
 
 <!-- tableau id=p031-t406 pages=31 -->
-dans les ventes de véhicules neufs en France
+- **Titre** : dans les ventes de véhicules neufs en France
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | Janvier-juin 2022 | Janvier-juin 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hybrides rechargeables | 0,7 | 0,9 | 4,2 | 8,3 | 8,1 | 8,0 % | 8,6 % |
 | Électriques | 1,4 | 1,9 | 6,6 | 9,7 | 13,1 | 12,0 % | 15,5 % |
-<!-- /tableau -->
 
-Source : SDES, RSVERO
+- **Source** : SDES, RSVERO
+<!-- /tableau -->
 
 Les ventes des véhicules thermiques chutent. La part des ventes de véhicules thermiques baisse drastiquement à partir de 2019, passant de 92 % des véhicules particuliers vendus en France contre 54 % en 2022 (voir Graphique 5)1.
 
@@ -1059,7 +1023,6 @@ Les ventes des véhicules thermiques chutent. La part des ventes de véhicules t
 
 <!-- p. 32 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 32 JANVIER 2024 -->
 
 Graphique 5 – Part des véhicules électriques, hybrides rechargeables et thermiques
 
@@ -1085,7 +1048,6 @@ Source : SDES, RSVERO
 
 <!-- p. 33 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 33 JANVIER 2024 -->
 
 Le succès de la Norvège dans la promotion des véhicules électriques a été principalement motivé par des incitations fiscales généreuses, notamment l’exemption des véhicules à zéro émission (ZEV) de la taxe d’immatriculation, de la TVA et des taxes sur les carburants, ainsi qu’une réduction d’au moins 50 % des taxes routières, des frais de ferry et de stationnement. Le cas norvégien souligne donc l’efficacité des incitations fiscales, mais aussi le fait que celles-ci doivent vraisemblablement être complétées par des dispositifs non fiscaux, notamment les infrastructures.
 
@@ -1157,7 +1119,6 @@ Source : European Alternative Fuels Observatory
 
 <!-- p. 34 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 34 JANVIER 2024 -->
 
 ##### 2.3. Évolution des émissions de CO2
 
@@ -1171,7 +1132,6 @@ La part des véhicules électriques dans le parc reste assez faible (0,77 % du p
 
 <!-- p. 35 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 35 JANVIER 2024 -->
 
 Graphique 7 – Total des émissions de CO2 des véhicules particuliers à diesel,
 
@@ -1208,7 +1168,7 @@ Lecture : en 2022, en France les émissions du sous-total du transport router so
 Source : Citepa
 
 <!-- tableau id=p035-t406 pages=35 -->
-Tableau 5 – Statistiques sur le renouvellement du parc en France
+- **Titre** : Tableau 5 – Statistiques sur le renouvellement du parc en France
 
 | Année | % VE ventes | % VE parc | % HEV* ventes | % HEV parc | CO2 moyen ventes | CO2 moyen parc |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1225,14 +1185,12 @@ Tableau 5 – Statistiques sur le renouvellement du parc en France
 | 2021 | 9 ,69 | 0,64 | 8,27 | 0,41 | 108,5 | 129,8 |
 | 2022 | 13,15 | 1,01 | 8,08 | 0,77 | 102,7 | 128,3 |
 
-* HEV : véhicules hybrides rechargeables. Note : le CO2 moyen est une mesure en gramme par kilomètre. Au 1ᵉʳ mars 2020, la norme WLTP de mesure des émissions de CO2 des voitures particulières neuves a succédé à la norme NEDC, en vigueur depuis 1973. La norme WLTP induit une rupture de séries dans les statistiques d’émissions : avec la nouvelle norme, les émissions moyennes de CO2 des voitures neuves sur les mois de janvier et février 2020 sont estimées supérieures de 24 % environ à celles observées avec l’ancienne norme NEDC.
+- **Note** : * HEV : véhicules hybrides rechargeables. Note : le CO2 moyen est une mesure en gramme par kilomètre. Au 1ᵉʳ mars 2020, la norme WLTP de mesure des émissions de CO2 des voitures particulières neuves a succédé à la norme NEDC, en vigueur depuis 1973. La norme WLTP induit une rupture de séries dans les statistiques d’émissions : avec la nouvelle norme, les émissions moyennes de CO2 des voitures neuves sur les mois de janvier et février 2020 sont estimées supérieures de 24 % environ à celles observées avec l’ancienne norme NEDC.
+- **Source** : Répertoire statistique des véhicules routiers (RSVERO) ; calculs IPP
 <!-- /tableau -->
-
-Sources : Répertoire statistique des véhicules routiers (RSVERO) ; calculs IPP
 
 <!-- p. 36 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 36 JANVIER 2024 -->
 
 En cinq ans, la Norvège a réussi à diviser sa moyenne annuelle d’émissions de CO2 par trois en passant de 97 g/100 km en 2015 à 37 g/100 km en 2020. Ces résultats sont cohérents avec la baisse de la part des véhicules thermiques au profit des véhicules électriques (voir Graphique 8).
 
@@ -1294,7 +1252,6 @@ Si les subventions à l’achat présentent l’avantage d’une forte acceptabi
 
 <!-- p. 37 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 37 JANVIER 2024 -->
 
 150 000 kilomètres au cours de sa vie émettra en moyenne 53 % de moins de CO2 que sa contrepartie thermique sur son cycle de vie (voir Graphique 9).
 
@@ -1316,7 +1273,6 @@ D’abord, un dynamisme équivalent, voire supérieur, se retrouve dans tous les
 
 <!-- p. 38 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 38 JANVIER 2024 -->
 
 Enfin, suite à la diminution du bonus écologique de 1 000 euros en 2023, la part des véhicules électriques continue sa progression pour atteindre 15,5 % des ventes en janvier-juin 2023 contre 12 % des ventes sur la même période en 2022.
 
@@ -1414,7 +1370,6 @@ Source : Alternative Fuel Observatory
 
 <!-- p. 39 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 39 JANVIER 2024 -->
 
 Au Royaume-Uni, l’évaluation réalisée par Frontiers Economics1 suggère que les subventions aux véhicules propres ont eu un impact notable sur le développement de l’offre et de la demande de nouveaux véhicules électriques, de même que l’installation de points de charge. L’étude estime qu’au total entre 2011 et novembre 2021 environ 90 000 ventes de voitures électriques sont attribuables à la subvention. Cet impact se réduit néanmoins avec la maturité du marché des véhicules propres, les constructeurs pouvant maintenir les prix des véhicules artificiellement élevés dans certains cas. Cette étude souligne également que la disponibilité des bornes de recharge, particulièrement à domicile, est une condition nécessaire pour le développement du marché des véhicules électriques.
 
@@ -1432,7 +1387,6 @@ L’évaluation des dispositifs de soutien aux véhicules propres est un exercic
 
 <!-- p. 40 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 40 JANVIER 2024 -->
 
 Dans cette section, l’objectif est d’évaluer la réaction des ventes de véhicules neufs face à des mécanismes incitatifs tels que le bonus-malus écologique. À partir de ces estimations, l’analyse vise à quantifier l’impact de ces incitations sur l’évolution des caractéristiques de vente de voitures neuves. Cela englobe notamment les aspects environnementaux, tels que l’intensité carbone et la proportion de véhicules électriques, ainsi que les aspects liés à la compétitivité, tels que la part de marché des constructeurs nationaux et la proportion de véhicules assemblés sur le territoire national.
 
@@ -1452,12 +1406,11 @@ Alors que la part des véhicules français soumis à un malus est à la fois él
 
 <!-- p. 41 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 41 JANVIER 2024 -->
 
 Graphique 11 – Part des véhicules affectés par le bonus et le malus
 
 <!-- tableau id=p041-t227 pages=41 -->
-chaque année en France, en pourcentage
+- **Titre** : chaque année en France, en pourcentage
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1480,7 +1433,6 @@ Source : IPP
 
 <!-- p. 42 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 42 JANVIER 2024 -->
 
 Graphique 13 – Barème du malus au cours de la période d’estimation en France
 
@@ -1502,7 +1454,6 @@ La première étape consiste à isoler un certain nombre d’événements, en l�
 
 <!-- p. 43 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 43 JANVIER 2024 -->
 
 Ils estiment la spécification suivante :
 
@@ -1522,7 +1473,6 @@ Le Graphique 14 représente l’estimation de l’équation (1). Selon les résu
 
 <!-- p. 44 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 44 JANVIER 2024 -->
 
 Graphique 14 – Effets du malus sur les ventes en France :
 
@@ -1542,7 +1492,6 @@ Une augmentation de 1 000 euros du bonus en Suède serait en moyenne associée
 
 <!-- p. 45 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 45 JANVIER 2024 -->
 
 Graphique 15 – Effets du bonus sur les ventes en Suède :
 
@@ -1556,7 +1505,6 @@ En Allemagne, une augmentation de 1 000 euros du bonus serait en moyenne assoc
 
 <!-- p. 46 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 46 JANVIER 2024 -->
 
 Graphique 16 – Effets du bonus sur les ventes en Allemagne :
 
@@ -1574,7 +1522,6 @@ L’équipe de recherche réalise une évaluation ex post de l’impact des mesu
 
 <!-- p. 47 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 47 JANVIER 2024 -->
 
 Pour pallier cette difficulté, les chercheurs se concentrent sur deux types de contrefactuels. Le premier se centre sur l’effet du malus, avec un scénario où seul le malus est mis à zéro et le bonus est conservé en l’état. Le second fait l’hypothèse que l’effet du bonus sur les véhicules électriques est symétrique à celui du malus sur les véhicules thermiques. Cette hypothèse forte ne peut être directement testée en France. Cependant, en considérant l’ensemble des pays dans leur étude, ils constatent que cette hypothèse est validée (voir Annexe, Tableau A5).
 
@@ -1588,12 +1535,11 @@ Nous allons d’abord présenter les résultats dans le scénario où seul le ma
 
 <!-- p. 48 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 48 JANVIER 2024 -->
 
 Tableau 6 – Exercice contrefactuel : le malus à 0 en France mais le bonus est conservé
 
 <!-- tableau id=p048-t334 pages=48 -->
-en l’état, prise en compte de la marge extensive la marge extensive
+- **Titre** : en l’état, prise en compte de la marge extensive la marge extensive
 
 | Période | (1) › CO2 › Série observée | (2) › CO2 › CF zéro malus | (3) › CO2 › Δ en % | (4) › Part des ventes électrique › Série observée | (5) › Part des ventes électrique › CF zéro malus | (6) › Part des ventes électrique › Δ en ppc | (7) › Part de localisation française › Série observée | (8) › Part de localisation française › CF zéro malus | (9) › Part de localisation française › Δ en ppc |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1604,17 +1550,15 @@ en l’état, prise en compte de la marge extensive la marge extensive
 | 2019 | 111 | 114 | -1,9 | 1,9 | 1,9 | 0,1 | 25 | 25 | 0,6 |
 | 2020 | 96 | 101 | -4,3 | 6,7 | 6,4 | 0,3 | 18 | 18 | 0,5 |
 | 2021 | 88 | 95 | -7,9 | 9,8 | 9,1 | 0,6 | 17 | 16 | 0,5 |
+
+- **Lecture** : en 2020, le malus aurait contribué à une baisse de 4,3 % de la consommation moyenne des véhicules, à une augmentation de 0,3 % de la part de ventes des véhicules électriques et à une augmentation de 0,5 % de la part des véhicules assemblés en France.
+- **Source** : IPP
 <!-- /tableau -->
-
-Lecture : en 2020, le malus aurait contribué à une baisse de 4,3 % de la consommation moyenne des véhicules, à une augmentation de 0,3 % de la part de ventes des véhicules électriques et à une augmentation de 0,5 % de la part des véhicules assemblés en France.
-
-Source : IPP
 
 [^1]: 1 Ce résultat ne reflète que le changement de composition et non pas d'effet de volume car il ne présente que les caractéristiques moyennes des véhicules neufs.
 
 <!-- p. 49 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 49 JANVIER 2024 -->
 
 Encadré 3 – Les modèles utilisés
 
@@ -1650,7 +1594,6 @@ Où α̂ct, θ̂jc, β𝑐̂T et ûjtcs sont les paramètres estimés grâce à 
 
 <!-- p. 50 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 50 JANVIER 2024 -->
 
 Pour estimer le contrefactuel lorsque le bonus et le malus sont égaux à zéro, ne pouvant utiliser de manière fiable l’élasticité du bonus à cause de son manque de variabilité (voir la section 1 supra), les chercheurs font l’hypothèse que l’effet du bonus sur les véhicules électriques est symétrique à celui du malus sur les véhicules thermiques. Cette hypothèse forte ne peut être directement testée en France. Cependant, en prenant en compte l’ensemble des pays dans leur étude et en calculant un effet moyen pour l’ensemble des pays de l’échantillon, ils constatent que cette hypothèse est validée (voir Annexe, Tableau A5). Ils justifient également cette approche en analysant le cas de l’Allemagne et de la Suède, où dans les deux cas, les bonus sont associés à des élasticités beaucoup plus fortes que le malus (voir Annexe, Tableaux A6 et A7). Par conséquent, ils considèrent que l’hypothèse de symétrie est conservatrice.
 
@@ -1666,12 +1609,11 @@ En résumé, en 2021, l’ensemble du système bonus-malus aurait permis une bai
 
 <!-- p. 51 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 51 JANVIER 2024 -->
 
 Tableau 7 – Exercice contrefactuel : le malus net (malus - bonus) est mis à 0 en France,
 
 <!-- tableau id=p051-t141 pages=51 -->
-prise en compte de la marge extensive
+- **Titre** : prise en compte de la marge extensive
 
 | Période | (1) › CO2 › Série observée | (2) › CO2 › CF zéro bon./mal. | (3) › CO2 › Δ en % | (4) › Part des ventes électrique › Série observée | (5) › Part des ventes électrique › CF zéro bon./mal. | (6) › Part des ventes électrique › Δ en ppc | (7) › Part de localisation française › Série observée | (8) › Part de localisation française › CF zéro bon./mal. | (9) › Part de localisation française › Δ en ppc |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1682,11 +1624,10 @@ prise en compte de la marge extensive
 | 2019 | 111 | 115 | -2,7 | 1,9 | 1,0 | 0,9 | 25 | 24 | 0,8 |
 | 2020 | 96 | 104 | -7,5 | 6,7 | 3,6 | 3,1 | 18 | 17 | 1,1 |
 | 2021 | 88 | 98 | -12,1 | 9,8 | 5,8 | 3,9 | 17 | 16 | 0,7 |
+
+- **Note** : les séries contrefactuelles sont obtenues en supposant que le malus net est de 0 (absence de politique bonus- malus), en utilisant les coefficients de la colonne (3) des tableaux correspondants (effets fixes mois-segments-fuel-pays) et en recalculant les parts de marché associées.
+- **Source** : IPP
 <!-- /tableau -->
-
-Note : les séries contrefactuelles sont obtenues en supposant que le malus net est de 0 (absence de politique bonus- malus), en utilisant les coefficients de la colonne (3) des tableaux correspondants (effets fixes mois-segments-fuel-pays) et en recalculant les parts de marché associées.
-
-Source : IPP
 
 ###### Bonus-malus et localisation de l’assemblage
 
@@ -1698,7 +1639,6 @@ Si on se concentre sur les constructeurs automobiles français, on observe la m�
 
 <!-- p. 52 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 52 JANVIER 2024 -->
 
 43 euros) pour les véhicules assemblés au moins pour partie en France. Cette évolution est principalement attribuable à une réduction du malus moyen lorsque les constructeurs français assemblent leurs voitures à l’étranger, plutôt que dans une augmentation du malus pour les véhicules assemblés en France. Ainsi, il semblerait que les constructeurs français ayant réalisé des assemblages à l’étranger ont produit des véhicules moins polluants à l’usage que les constructeurs étrangers en 2020.
 
@@ -1804,12 +1744,11 @@ Parmi les véhicules vendus en France, la France est le premier lieu d’assembl
 
 <!-- p. 53 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 53 JANVIER 2024 -->
 
 Les véhicules assemblés en France sont donc soumis à un malus moins important que les véhicules assemblés à l’étranger. Cependant cette tendance est de moins en moins marquée. En 2019, les véhicules fabriqués en France ont cessé de bénéficier en moyenne d’un bonus, passant à un malus, bien que ce dernier reste inférieur à celui des véhicules assemblés à l’étranger. Pour les constructeurs français, jusqu’en 2020 les véhicules fabriqués en France étaient soumis à un malus moyen plus faible que ceux assemblés à l’étranger. Par la suite, cette tendance s’est inversée en raison d’une baisse du malus moyen des véhicules assemblés à l’étranger. Dans l’ensemble, le système du bonus-malus semble bénéficier aux constructeurs français, où le malus moyen est particulièrement bas avec 70 euros, comparé à 5 060 euros pour l’Allemagne.
 
 <!-- tableau id=p053-t472 pages=53-54 -->
-Tableau 8 – Description du bonus-malus par pays d’assemblage en 2019
+- **Titre** : Tableau 8 – Description du bonus-malus par pays d’assemblage en 2019
 
 | Pays | Part de marché (%) › Total | Part de marché (%) › Électrique | Part des ventes avec… (%) › Malus | Part des ventes avec… (%) › Bonus | Malus-bonus moyen |
 | --- | --- | --- | --- | --- | --- |
@@ -1837,7 +1776,6 @@ Tableau 8 – Description du bonus-malus par pays d’assemblage en 2019
 
 <!-- p. 54 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 54 JANVIER 2024 -->
 
 Lecture : en 2019, 21 % des véhicules vendus en France étaient assemblés en France. Parmi ceux-ci, les véhicules soumis à un malus représentent 15 % des ventes, contre 0,2 % pour les véhicules bénéficiant d’un bonus. La vente d’un véhicule assemblé en France était associée en moyenne à un malus de 70 euros. Il est à souligner que le malus net moyen est pondéré par les ventes et inclut les véhicules neutres (sans bonus, ni malus). Enfin, 16 % des véhicules électriques vendus en France en 2019 étaient assemblés en France.
 
@@ -1857,7 +1795,6 @@ La prime à la conversion (PAC) vise à accélérer la transition du parc automo
 
 <!-- p. 55 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 55 JANVIER 2024 -->
 
 Encadré 4 – Données utilisées pour les estimations de la PAC
 
@@ -1879,7 +1816,6 @@ Dans cette section, l’objet est de vérifier si la prime à la conversion perm
 
 <!-- p. 56 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 56 JANVIER 2024 -->
 
 Encadré 5 – Approche empirique descriptive et causale
 
@@ -1897,10 +1833,9 @@ Les estimations révèlent que, sans prise en compte des caractéristiques des v
 
 <!-- p. 57 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 57 JANVIER 2024 -->
 
 <!-- tableau id=p057-t126 pages=57 -->
-Tableau 9 – Taux de sortie des véhicules éligibles à la prime à la conversion
+- **Titre** : Tableau 9 – Taux de sortie des véhicules éligibles à la prime à la conversion
 
 | Variable dépendante | Taux de mise au rebut | Taux de mise au rebut | Taux de mise au rebut | Taux de mise au rebut | Taux de mise au rebut | Taux de mise au rebut | Taux de mise au rebut | Taux de mise au rebut |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1913,11 +1848,10 @@ Tableau 9 – Taux de sortie des véhicules éligibles à la prime à la convers
 | › Âge du véhicule |  |  |  | √ | √ | √ | √ |  |
 | › Commune |  |  |  |  | √ |  |  | √ |
 | › Crit’Air-Carburant |  |  |  |  |  |  | √ |  |
+
+- **Note** : le tableau reporte les résultats de plusieurs spécifications décrites par l’équation (3,1). La variable explicative d’intérêt est ici une variable binaire égale à 1 si l’unité est éligible à la mise au rebut pour un ménage non imposable au deuxième semestre de l’année en cours. La période d’estimation est 2016-2021. Les écarts-types robustes groupés au niveau des communes de résidences des propriétaires sont reportés entre parenthèses. p < 0:10 * p < 0:05 ** p < 0:01 ***. Une unité d’observation est la combinaison unique d’un Crit’Air, âge et type de carburant et commune de résidence du propriétaire. La variable dépendante est le taux de sortie des véhicules au sein de chaque unité. La variable d’éligibilité est égale à 1 si l’unité considérée est éligible à la prime à la conversion pour un ménage non imposable au deuxième semestre de l’année en cours.
+- **Source** : estimations IPP
 <!-- /tableau -->
-
-Note : le tableau reporte les résultats de plusieurs spécifications décrites par l’équation (3,1). La variable explicative d’intérêt est ici une variable binaire égale à 1 si l’unité est éligible à la mise au rebut pour un ménage non imposable au deuxième semestre de l’année en cours. La période d’estimation est 2016-2021. Les écarts-types robustes groupés au niveau des communes de résidences des propriétaires sont reportés entre parenthèses. p < 0:10 * p < 0:05 ** p < 0:01 ***. Une unité d’observation est la combinaison unique d’un Crit’Air, âge et type de carburant et commune de résidence du propriétaire. La variable dépendante est le taux de sortie des véhicules au sein de chaque unité. La variable d’éligibilité est égale à 1 si l’unité considérée est éligible à la prime à la conversion pour un ménage non imposable au deuxième semestre de l’année en cours.
-
-Source : estimations IPP
 
 ###### Analyse sur les caractéristiques des véhicules neufs
 
@@ -1927,7 +1861,6 @@ Le Graphique 18 page suivante présente, pour chaque année de 2018 à 2021, la 
 
 <!-- p. 58 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 58 JANVIER 2024 -->
 
 Graphique 18 – Relation en coupe entre taux de recours PAC
 
@@ -1941,12 +1874,11 @@ Les régressions descriptives au niveau communal du taux de recours à la prime 
 
 <!-- p. 59 -->
 <!-- entete-page: Le soutien aux véhicules propres Chapitre 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 59 JANVIER 2024 -->
 
 Tableau 10 – Régression descriptive du taux de recours à la PAC
 
 <!-- tableau id=p059-t142 pages=59 -->
-sur plusieurs variables d’intérêt
+- **Titre** : sur plusieurs variables d’intérêt
 
 |  | CO moyen des 2 véhicules neufs | CO moyen des 2 véhicules neufs | Part des véhicules | Part des véhicules | Parts des hybrides | Parts des hybrides |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1968,17 +1900,15 @@ sur plusieurs variables d’intérêt
 | Pondération |  |  |  |  |  |  |
 | › |  |  |  | √ |  | √ |
 | › population |  |  |  |  |  |  |
+
+- **Note** : la variable explicative d’intérêt est le taux de recours à la PAC en termes de véhicules neufs. Il s’agit du nombre de dossiers PAC pour un véhicule neuf rapporté au nombre de véhicules neufs au niveau communal. La période d’estimation est 2018-2021. La colonne (4) est pondérée par la population en 2014. p < 0:10 * p < 0:05 ** p < 0:01 ***.
+- **Source** : IPP
 <!-- /tableau -->
-
-Note : la variable explicative d’intérêt est le taux de recours à la PAC en termes de véhicules neufs. Il s’agit du nombre de dossiers PAC pour un véhicule neuf rapporté au nombre de véhicules neufs au niveau communal. La période d’estimation est 2018-2021. La colonne (4) est pondérée par la population en 2014. p < 0:10 * p < 0:05 ** p < 0:01 ***.
-
-Source : IPP
 
 La prime à la conversion peut entraîner deux effets : le premier concerne l’accélération du retrait des anciens véhicules, tandis que le deuxième effet porte les caractéristiques des véhicules neufs. Bien que la prime à la conversion ne semble pas avoir d’effet significatif sur le premier effet, elle pourrait néanmoins accélérer la transition du parc automobile en influant sur le choix de véhicules neufs. En effet, le recours à la prime à la conversion nécessite l’achat d’un véhicule « propre », et réduirait ainsi l’intensité en CO2 moyenne des véhicules acquis.
 
 <!-- p. 60 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 60 JANVIER 2024 -->
 
 #### Conclusion
 
@@ -1997,7 +1927,6 @@ De cette analyse, nous relevons les constats suivants :
 - La PAC ne semble pas augmenter la mise au rebut naturel des vieux véhicules, mais agirait sur le verdissement du parc automobile en réduisant la moyenne des émissions de CO2 des véhicules achetés et en augmentant la part des véhicules électriques achetés. En effet, une corrélation est mise en avant dans la régression descriptive, au niveau communal, entre le taux de recours à la PAC et les émissions moyennes de CO2 des véhicules neufs. En moyenne, une hausse de 10 points de pourcentage du taux de recours à la PAC est associée au niveau communal à une baisse de 1,1 g/km de la moyenne des émissions de CO2 des voitures neuves.
 
 <!-- p. 61 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 61 JANVIER 2024 -->
 
 # ANNEXE
 
@@ -2019,7 +1948,6 @@ Pour les particuliers, la Hongrie et la Bulgarie ont la charge fiscale la plus f
 
 <!-- p. 62 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 62 JANVIER 2024 -->
 
 À noter que l’impact du bonus (malus) sur l’achat de véhicules propres doit être analysé au regard des différences de taxation des véhicules électriques et thermiques pour les pays étudiés. Plus l’écart de coût initial entre les véhicules thermiques et électriques est élevé dans un pays, plus le bonus (malus) devrait être important pour inciter l’achat d’un véhicule propre (voir Graphiques A1 et A2). L’élasticité de la France est de -2,1 (avec l’hypothèse de symétrie), proche de celui de la Suède avec -2,3 alors que l’Allemagne présente une élasticité de -3,6.
 
@@ -2031,7 +1959,6 @@ Source : Transport & environment (2022), The good tax guide : A comparison of ta
 
 <!-- p. 63 -->
 <!-- entete-page: Compléments sur le soutien aux véhicules propres Annexe -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 63 JANVIER 2024 -->
 
 La charge fiscale totale pour une petite voiture à essence varie considérablement d’un pays à l’autre (voir Graphique A2), avec une différence de plus de 15 000 euros entre la charge fiscale la plus élevée au Danemark (16 930 euros) et la plus faible en Bulgarie (1 512 euros). Pour la plupart des pays, la taxation de l’énergie est la composante la plus importante de la charge fiscale.
 
@@ -2045,7 +1972,6 @@ Source : Transport & environment (2022), « The good tax guide : A comparison 
 
 <!-- p. 64 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 64 JANVIER 2024 -->
 
 Différence de taxe nette entre différents modèles
 
@@ -2063,14 +1989,13 @@ Source : Transport & environment (2022), « The good tax guide : A comparison 
 
 <!-- p. 65 -->
 <!-- entete-page: Compléments sur le soutien aux véhicules propres Annexe -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 65 JANVIER 2024 -->
 
 #### 2. Résultats complémentaires des estimations
 
 Tableau A1 – Liste des événements de hausse de malus retenus dans l’échantillon
 
 <!-- tableau id=p065-t180 pages=65 -->
-en France
+- **Titre** : en France
 
 | Mois de l’événement | Variation du malus | Nombre de spécification de véhicules traités | Nombre de spécification de véhicules de contrôle |
 | --- | --- | --- | --- |
@@ -2079,16 +2004,15 @@ en France
 | Janvier 2020 | 2 670 € | 7 450 | 2 146 |
 | Mars 2020 | 1 090 € | 2 604 | 7 131 |
 | Janvier 2021 | 2 060 | 7 909 | 2 126 |
+
+- **Lecture** : le changement de barème en janvier 2020 s’est traduit par une hausse moyenne de 2 670 euros pour les véhicules affectés. Il y a 7 450 spécifications de véhicules affectés par cette hausse et 2 146 spécifications de véhicules qui ne sont pas affectés, et donc font partie du groupe de contrôle.
+- **Source** : IPP
 <!-- /tableau -->
-
-Lecture : le changement de barème en janvier 2020 s’est traduit par une hausse moyenne de 2 670 euros pour les véhicules affectés. Il y a 7 450 spécifications de véhicules affectés par cette hausse et 2 146 spécifications de véhicules qui ne sont pas affectés, et donc font partie du groupe de contrôle.
-
-Source : IPP
 
 Tableau A2 – Liste des événements de hausse de malus retenus dans l’échantillon
 
 <!-- tableau id=p065-t428 pages=65 -->
-en Allemagne et Suède
+- **Titre** : en Allemagne et Suède
 
 | Pays | Mois de l’événement | Variation du malus | Nombre de spécifications de véhicules traités | Nombre de spécifications de véhicules de contrôle |
 | --- | --- | --- | --- | --- |
@@ -2096,16 +2020,15 @@ en Allemagne et Suède
 | › Allemagne | Décembre 2019 | 1 353 € | 104 | 10 955 |
 |  | Juin 2018 | 1 157 € | 123 | 2 835 |
 | › Suède | Décembre 2019 | 1 177 € | 21 | 3 705 |
+
+- **Lecture** : en Suède, le changement de barème en juin 2018 s’est traduit par une hausse moyenne de 1 157 euros pour les véhicules affectés. Il y a 123 spécifications de véhicules affectées par cette hausse et 2 835 spécifications de véhicules qui ne sont pas affectées, et qui font donc partie du groupe de contrôle.
+- **Source** : IPP
 <!-- /tableau -->
-
-Lecture : en Suède, le changement de barème en juin 2018 s’est traduit par une hausse moyenne de 1 157 euros pour les véhicules affectés. Il y a 123 spécifications de véhicules affectées par cette hausse et 2 835 spécifications de véhicules qui ne sont pas affectées, et qui font donc partie du groupe de contrôle.
-
-Source : IPP
 
 Tableau A3 – Estimation des effets des malus/bonus sur les immatriculations de véhicules
 
 <!-- tableau id=p065-t670 pages=65-66 -->
-neufs, modèle de Poisson : France
+- **Titre** : neufs, modèle de Poisson : France
 
 |  | (1) | (2) | (3) | (4) |
 | --- | --- | --- | --- | --- |
@@ -2124,7 +2047,6 @@ neufs, modèle de Poisson : France
 
 <!-- p. 66 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 66 JANVIER 2024 -->
 
 Notes : la variable dépendante est la quantité de modèles vendus. Pour des raisons de lisibilité, le malus net (malus-bonus) T est exprimé en milliers d’euros. Les écarts-types robustes groupés au niveau des spécifications de véhicule sont reportés entre parenthèses. p < 0:10 * p < 0:05 ** p < 0:01 ***
 
@@ -2138,10 +2060,9 @@ La régulation s’applique au niveau des groupes de constructeurs automobiles. 
 
 <!-- p. 67 -->
 <!-- entete-page: Compléments sur le soutien aux véhicules propres Annexe -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 67 JANVIER 2024 -->
 
 <!-- tableau id=p067-t127 pages=67 -->
-Tableau A4 – Robustesse autour des effets spécifiques aux constructeurs
+- **Titre** : Tableau A4 – Robustesse autour des effets spécifiques aux constructeurs
 
 |  | (1) | (2) | (3) | (4) | (5) | (6) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2151,16 +2072,15 @@ Tableau A4 – Robustesse autour des effets spécifiques aux constructeurs
 | EF mois x pays + EF mois x constructeur |  | √ |  |  | √ |  |
 | Élasticité | -3,394 | -3,235 | -3,793 | -2,58 | -2,412 | -2,623 |
 | Observation | 2 151 455 | 2 148 595 | 1 474 650 | 579 792 | 578 035 | 409 842 |
+
+- **Note** : la variable dépendante est la quantité de modèles vendus. Pour des raisons de lisibilité, le malus net des bonus est exprimé en milliers d’euros. L’échantillon d’estimation inclut l’ensemble des véhicules disponibles. Un véhicule est défini comme disponible s’il a au moins eu un mois de vente positive dans un des pays de l’échantillon. La période d’estimation commence en janvier 2015 et finit en mai 2021. Les écarts-types robustes groupés au niveau des spécifications de véhicule sont reportés entre parenthèses. p < 0:10 * p < 0:05 ** p < 0:01 ***.
+- **Source** : IPP
 <!-- /tableau -->
-
-Note : la variable dépendante est la quantité de modèles vendus. Pour des raisons de lisibilité, le malus net des bonus est exprimé en milliers d’euros. L’échantillon d’estimation inclut l’ensemble des véhicules disponibles. Un véhicule est défini comme disponible s’il a au moins eu un mois de vente positive dans un des pays de l’échantillon. La période d’estimation commence en janvier 2015 et finit en mai 2021. Les écarts-types robustes groupés au niveau des spécifications de véhicule sont reportés entre parenthèses. p < 0:10 * p < 0:05 ** p < 0:01 ***.
-
-Source : IPP
 
 Tableau A5 – Estimation des effets des malus/bonus sur les immatriculations
 
 <!-- tableau id=p067-t428 pages=67 -->
-de véhicules neufs, modèle de Poisson : tous les pays
+- **Titre** : de véhicules neufs, modèle de Poisson : tous les pays
 
 | Tjt › Tjt x EV/HEVj › Tjt x ICE j › EF mois | (1) › -0,115*** › √ | (2) › -0,124*** | (3) › -0,105*** | (4) › -0,101*** › -0,106*** |
 | --- | --- | --- | --- | --- |
@@ -2171,18 +2091,17 @@ de véhicules neufs, modèle de Poisson : tous les pays
 | Élasticité ICE |  |  |  | -2,47 |
 | p-value test B ICE = B EV/HEV |  |  |  | 0,088 9 |
 | Observations | 2 151 455 | 2 151 432 | 2 115 162 | 2 115 162 |
-<!-- /tableau -->
 
-Source : IPP
+- **Source** : IPP
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: Comité d’évaluation du plan France Relance – Rapport final Volume II – Évaluation des dispositifs -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 68 JANVIER 2024 -->
 
 Tableau A6 – Estimation des effets des malus/bonus sur les immatriculations
 
 <!-- tableau id=p068-t141 pages=68 -->
-de véhicules neufs, modèle de Poisson : Allemagne
+- **Titre** : de véhicules neufs, modèle de Poisson : Allemagne
 
 | Tjt › Tjt x EV/HEVj | (1) › -0,213*** › Tjt x EV/HEVj | (2) › -0,219*** | (3) › -0,096 0*** | (4) › -0,096 0*** |
 | --- | --- | --- | --- | --- |
@@ -2194,14 +2113,14 @@ de véhicules neufs, modèle de Poisson : Allemagne
 | Élasticité EV/HEV |  |  |  | -3,62 |
 | Élasticité ICE |  |  |  | 0 |
 | Observations | 654 386 | 654 386 | 654 870 | 654 870 |
-<!-- /tableau -->
 
-Source : IPP
+- **Source** : IPP
+<!-- /tableau -->
 
 Tableau A7 – Estimation des effets des malus/bonus sur les immatriculations
 
 <!-- tableau id=p068-t423 pages=68 -->
-de véhicules neufs, modèle de Poisson : Suède
+- **Titre** : de véhicules neufs, modèle de Poisson : Suède
 
 | Tjt › Tjt x EV/HEVj | (1) › -0,081 6 › Tjt x EV/HEVj | (2) › -0,096 7* | (3) › -0,326* | (4) › -0,326* |
 | --- | --- | --- | --- | --- |
@@ -2210,13 +2129,12 @@ de véhicules neufs, modèle de Poisson : Suède
 | EF mois x segment |  | √ |  |  |
 | EF mois x segment x fuel |  |  | √ | √ |
 | Observations | 220 298 | 220 298 | 215 884 | 215 884 |
-<!-- /tableau -->
 
-Source : IPP
+- **Source** : IPP
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: Compléments sur le soutien aux véhicules propres Annexe -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 69 JANVIER 2024 -->
 
 Graphique A4 – Intervalles de confiance pour les écarts entre scénarios contrefactuels
 

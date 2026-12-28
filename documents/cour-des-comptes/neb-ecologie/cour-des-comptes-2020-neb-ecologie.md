@@ -191,10 +191,8 @@ Par rapport à la LFI 2019, les crédits de la mission ont augmenté en 2020 de 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2019 et 2020 (en M€)
-
 <!-- tableau id=p014-t207 pages=14 -->
-Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2019 et 2020 (en M€)
+- **Titre** : Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2019 et 2020 (en M€)
 
 | (en M€) | Autorisations d’engagements › LFI 2019 | Autorisations d’engagements › LFI 2020 | Autorisations d’engagements › évol. périmètre courant | évol. périmètre constant | Crédits de paiement › LFI 2019 | Crédits de paiement › LFI 2020 | Crédits de paiement › évol. périmètre courant | Crédits de paiement › évol. périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -218,9 +216,9 @@ Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à p�
 | Mission | 293,57 | 198,40 | 7,36% | -2,10% | 165,52 | 246,01 | 8,88% | -0,79% |
 | dont HT2 | 9 481,23 | 10 464,85 | 10,37% | -1,93% | 9 353,18 | 10 512,47 | 12,39% | -0,27% |
 | dont T2 | 2 812,34 | 2 733,55 | -2,80% | -2,76% | 2 812,34 | 2 733,55 | -2,80% | -2,76% |
-<!-- /tableau -->
 
-Source : Cour des comptes – les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2019 au format 2020, en tenant compte des mesures de périmètre et des transferts observés en LFI 2020. Par ailleurs, la maquette de la LFI 2020 intègre un programme nouveau, le P 355 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) qui est également retraité en 2019 à structure constante.
+- **Source** : Cour des comptes – les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2019 au format 2020, en tenant compte des mesures de périmètre et des transferts observés en LFI 2020. Par ailleurs, la maquette de la LFI 2020 intègre un programme nouveau, le P 355 Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs) qui est également retraité en 2019 à structure constante.
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 15 -->
@@ -272,10 +270,8 @@ Au total, la réserve initiale s’est élevée à 271,6 M€ en CP hors titre 2
 
 Le taux effectif de mise en réserve des crédits hors titre 2 de la mission est de 2,6 %, compte tenu des exonérations au titre du GPI et des modulations réalisées en fonction de la nature des dépenses supportées par les organismes bénéficiant d’une subvention pour charges de services publics (application d’un taux de 0,5 % sur l’assiette des dépenses de personnel). Le taux effectif de mise en réserve des crédits de titre 2 est au taux nominal, comme en 2018 et 2019.
 
-###### Tableau n° 2 : Montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2013-2020)
-
 <!-- tableau id=p018-t423 pages=18 -->
-Tableau n° 2 : Montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2013-2020)
+- **Titre** : Tableau n° 2 : Montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2013-2020)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -288,9 +284,9 @@ Tableau n° 2 : Montant et taux de mise en réserve initiale et de « surgel » 
 | 2015 | 7,77% | 7,74% | 0,72% |
 | 2014 | 7,70% | 7,52% | 0,86% |
 | 2013 | 9,52% | 9,17% | 0,96% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Rapporté à l’ensemble des crédits ouverts en LFI 2020, le montant total des mises en réserve s’est élevé à 2,3 % en AE et 3,3 % en CP. Comme en 2019, la presque totalité de la réserve a été annulée ou libérée dans l’année. Un surgel significatif (147,6 M€ en CP) a été appliqué au programme 174 – Énergie Climat, après mines, compte tenu de sous- consommations constatées, notamment sur le chèque énergie (en AE et en CP) et sur le dispositif « MaPrimeRénov » (uniquement en CP) en vue de leur annulation en LFR de fin d’année.
 
@@ -299,10 +295,8 @@ Rapporté à l’ensemble des crédits ouverts en LFI 2020, le montant total des
 <!-- p. 19 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 19 -->
 
-###### Tableau n° 3 : Mouvements intervenus sur la réserve en 2020
-
 <!-- tableau id=p019-t253 pages=19 -->
-Tableau n° 3 : Mouvements intervenus sur la réserve en 2020
+- **Titre** : Tableau n° 3 : Mouvements intervenus sur la réserve en 2020
 
 | (En M€) | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -311,9 +305,9 @@ Tableau n° 3 : Mouvements intervenus sur la réserve en 2020
 | Total des annulations dans l’année | -110,25 | -241,66 | -14,33 |
 | Total des crédits libérés dans l’année | -171,71 | -171,61 | - |
 | Total restant gelé | 5,89 | 5,94 | 0,0 |
-<!-- /tableau -->
 
-Source : MTE
+- **Source** : MTE
+<!-- /tableau -->
 
 ##### 1.2.2 Des volumes de reports de crédits très limités en AE comme en CP
 
@@ -367,9 +361,9 @@ Les ouvertures nettes en gestion en 2020 ont été portées principalement par l
 | Dont ouverture en LFR |  |  |  |  |  |  |  |  |  |  |  |
 | › | 1 041,03 M€ |  | 1 330,34 M€ |  | 9,95% |  | 12,65% |  | 5,14% |  | 7,16% |
 | ›› P355 | -9,80 M€ |  | -9,80 M€ |  | -2,40% |  | -2,40% |  | -2,46% |  | -2,46% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Au total, le solde des ouvertures et des annulations en LFR s’élève à 930,8 M€ en AE et 1 095,7 M€ en CP hors titre 2 (et hors programme 355), soit plus de 5 % des crédits disponibles.
 
@@ -501,10 +495,8 @@ D’autres programmes ont aussi connu des évolutions importantes :
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Évolution des crédits consommés à périmètre courant et à périmètre constant
-
 <!-- tableau id=p028-t224 pages=28 -->
-Tableau n° 5 : Évolution des crédits consommés à périmètre courant et à périmètre constant
+- **Titre** : Tableau n° 5 : Évolution des crédits consommés à périmètre courant et à périmètre constant
 
 |  | Crédits consommés 2019 | Crédits consommés 2020 | % évol 2018-2019 | % évol 2018-2019 › Périmètre › courant | % évol 2018-2019 › Périmètre › constant | Valeur évol 2018-2019 | Valeur évol 2018-2019 › Périmètre › courant | Valeur évol 2018-2019 › Périmètre › constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -518,9 +510,9 @@ Tableau n° 5 : Évolution des crédits consommés à périmètre courant et à 
 | P 345 | 3 248,6 | 2 974,1 |  | -8,5% | 12,81% |  | - 274,5 | 337,8 |
 | P 355 |  | 400,0 |  | - | 0,00% |  | 400,0 | - |
 | Total Mission | 14 324,9 | 16 734,8 |  | 16,8% | 5,16% |  | 2 409,9 | 821,3 |
-<!-- /tableau -->
 
-Source : données Chorus : tableau Cour des comptes– les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2019 au format 2020, en tenant compte des mesures de périmètre et des transferts observés en LFI ou en exécution 2020.
+- **Source** : données Chorus : tableau Cour des comptes– les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2019 au format 2020, en tenant compte des mesures de périmètre et des transferts observés en LFI ou en exécution 2020.
+<!-- /tableau -->
 
 ###### 1.3.1.3 Une augmentation significative à périmètre constant
 
@@ -563,10 +555,8 @@ Les dépenses en crédits de paiement destinées aux entreprises15 représentent
 <!-- p. 31 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 31 -->
 
-###### Tableau n° 6 : Répartition des dépenses d’intervention 2020 de la mission par catégorie
-
 <!-- tableau id=p031-t202 pages=31 -->
-Tableau n° 6 : Répartition des dépenses d’intervention 2020 de la mission par catégorie
+- **Titre** : Tableau n° 6 : Répartition des dépenses d’intervention 2020 de la mission par catégorie
 
 |  | AE | AE › En M€ | AE › En % | CP | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -578,9 +568,9 @@ Tableau n° 6 : Répartition des dépenses d’intervention 2020 de la mission p
 | Transferts aux collectivités territoriales |  | 105,73 | 1% |  | 172,31 | 2% |
 | Transferts aux autres collectivités |  | 492,17 | 5% |  | 447,7 | 5% |
 | Total |  | 10 257,12 | 100% |  | 9 795,28 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 La part des transferts aux ménages reste stable, à 23 %, en raison du transfert de la prime à la conversion sur le programme 174 – Énergie, climat et après mines. Le programme 345 – Service public de l’énergie ne porte plus de dépenses d’intervention en direction des ménages du fait du transfert du chèque énergie sur le programme 174.
 
@@ -595,18 +585,16 @@ Le titre 2 représente 16,58 % des CP consommés de la mission. Les dépenses de
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Évolution 2018-2020 des crédits de personnel et des emplois de la mission
-
 <!-- tableau id=p032-t188 pages=32 -->
-Tableau n° 7 : Évolution 2018-2020 des crédits de personnel et des emplois de la mission
+- **Titre** : Tableau n° 7 : Évolution 2018-2020 des crédits de personnel et des emplois de la mission
 
 |  | Exécution 2018 | Exécution 2019 | LFI + LFR 2020 | Exécution 2020 | % évol. 2019-2020 | % réalisation LFI-LFR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 (en M€) | 2 823,84 | 2 759,76 | 2 796,95 | 2 773,99 | 0,54% | 99,2% |
 | Emplois (en ETPT) | 40 250 | 38 865 | 38 501 | 38 350 | -1,33% | 99,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données Ministère
+- **Source** : Cour des comptes d’après Chorus et données Ministère
+<!-- /tableau -->
 
 Le plafond d’emplois qui s’établit à 38 501 ETPT a été exécuté à un point de plus qu’en 2019 (98,7 % au périmètre de gestion) et s’établit à 38 350 ETPT. L’écart entre le plafond d’emplois et son exécution représente moins de 1 % des emplois exécutés. Les crédits de masse salariale ont été consommés à 99 %.
 
@@ -641,10 +629,8 @@ Le plafond d’emplois du pôle ministériel a connu une diminution de 47,96 % d
 <!-- p. 33 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 33 -->
 
-###### Tableau n° 8 : Évolution du plafond d’emplois entre 2016 et 2020
-
 <!-- tableau id=p033-t241 pages=33 -->
-Tableau n° 8 : Évolution du plafond d’emplois entre 2016 et 2020
+- **Titre** : Tableau n° 8 : Évolution du plafond d’emplois entre 2016 et 2020
 
 | en ETPT | 2016 | 2017 | 2018 | 2019 | 2020 | Evolution 2019\\2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -652,9 +638,9 @@ Tableau n° 8 : Évolution du plafond d’emplois entre 2016 et 2020
 | Transferts prévus en gestion | 638 | 667 | 242 | 30 | 1 146 | 1 116 |
 | Exécution du plafond d'emplois | 42 257 | 41 088 | 40 250 | 38 865 | 38 350 | -515 |
 | Ecart entre plafond et exécution | -784 | -970 | -320 | -538 | -151 |  |
-<!-- /tableau -->
 
-Source : Ministère et RAP NB : Le tableau est présenté au format de gestion (soit P181+P217+P337 en 2015, 2016 et 2017, et P181+P217 en 2018, 2019 et 2020). Les plafonds d’emplois résultent des LFI 2015, 2016 et 2017, de la LFR 2018 et 2019 et de la LFI 2020. Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
+- **Source** : Ministère et RAP NB : Le tableau est présenté au format de gestion (soit P181+P217+P337 en 2015, 2016 et 2017, et P181+P217 en 2018, 2019 et 2020). Les plafonds d’emplois résultent des LFI 2015, 2016 et 2017, de la LFR 2018 et 2019 et de la LFI 2020. Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
+<!-- /tableau -->
 
 Les principales raisons de la diminution du plafond d’emplois entre 2019 et 2020 (- 2 018 ETPT) sont les suivantes :
 
@@ -677,10 +663,8 @@ Suite à ce rétro-transfert, le solde des transferts en gestion s’établit à
 
 Le schéma d’emploi a pour sa part, évolué en cours de gestion 2020 et a été ajusté de - 797 à -762 ETP (+ 54 A, - 367 B, - 449 C)17. À l’instar de 2019, le schéma d’emploi a été respecté puisque la diminution globale des effectifs atteint - 775 ETP, soit une sur-exécution de 13 ETP (contre 5 en 2019).
 
-###### Tableau n° 9 : Évolution du schéma d’emploi entre 2016 et 2020
-
 <!-- tableau id=p034-t432 pages=34 -->
-Tableau n° 9 : Évolution du schéma d’emploi entre 2016 et 2020
+- **Titre** : Tableau n° 9 : Évolution du schéma d’emploi entre 2016 et 2020
 
 | Schéma d'emplois en ETP | Exécution 2016 | Exécution 2017 | Exécution 2018 | Exécution 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -688,9 +672,9 @@ Tableau n° 9 : Évolution du schéma d’emploi entre 2016 et 2020
 | dont sorties pour retraite | 1 490 | 1 671 | 1 524 | 1 417 | 1 448 | 1 328 |
 | Entrées | 2 249 | 2 631 | 2 437 | 2 377 | 2 323 | 2 339 |
 | Variation des ETP (entrées moins sorties totales) | -890 | -722 | -801 | -811 | -797 | -775 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 Depuis 2013, le ministère a toujours systématiquement respecté (voire sur-exécuté certaines années), les objectifs qui lui étaient assignés en matière de réduction d’effectifs.
 
@@ -703,10 +687,8 @@ La déqualification de la structure des emplois (ou « dépyramidage », corresp
 <!-- p. 35 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 35 -->
 
-###### Tableau n° 10 Réalisation du schéma d’emploi par catégorie d’emplois en 2020 (en ETP)
-
 <!-- tableau id=p035-t239 pages=35 -->
-Tableau n° 10 Réalisation du schéma d’emploi par catégorie d’emplois en 2020 (en ETP)
+- **Titre** : Tableau n° 10 Réalisation du schéma d’emploi par catégorie d’emplois en 2020 (en ETP)
 
 | Catégories | Schéma d’emplois initial | Schéma d’emplois ajusté | Exécution du schéma | Différence schéma exécuté/ initial | Différence schéma exécuté/ ajusté |
 | --- | --- | --- | --- | --- | --- |
@@ -716,19 +698,17 @@ Tableau n° 10 Réalisation du schéma d’emploi par catégorie d’emplois en 
 | TOTAL en ETP | -797 | -762 | -775 | 22 | -13 |
 <!-- /tableau -->
 
-###### Tableau n° 11 : Réalisation du schéma d’emploi par catégorie d’emplois en ETP (2014-2020)
-
 <!-- tableau id=p035-t443 pages=35 -->
-Tableau n° 11 : Réalisation du schéma d’emploi par catégorie d’emplois en ETP (2014-2020)
+- **Titre** : Tableau n° 11 : Réalisation du schéma d’emploi par catégorie d’emplois en ETP (2014-2020)
 
 | Catégories | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total 2014-2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | -200 | -20 | -30 | -127 | -144 | 29 | -117 | -609 |
 | B | -128 | -108 | -25 | -37 | 71 | -59 | -14 | -300 |
 | C | 312 | 125 | 155 | 163 | 118 | 25 | 118 | 1 016 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère. Note de lecture : les données correspondent à l’écart entre les suppressions d’emplois prévues initialement et les suppressions effectivement réalisées par catégorie. Le total correspond au cumulé 2014-2020
+- **Source** : Cour des comptes, d’après ministère. Note de lecture : les données correspondent à l’écart entre les suppressions d’emplois prévues initialement et les suppressions effectivement réalisées par catégorie. Le total correspond au cumulé 2014-2020
+<!-- /tableau -->
 
 En dépit de la légère amélioration constatée en 2019, le ministère a « détruit » 609 emplois de catégorie A au-delà des cibles entre 2014 et 2020 tandis qu’il « créait » 1 016 emplois de catégorie C, en contradiction avec les besoins exprimés par le ministère en personnels qualifiés. Le ministère a reconnu dans sa réponse lors de la phase contradictoire que le « dépyramidage » de la structure des emplois ministérielle, dont l’année 2019 a montré qu’il n’était pas inéluctable, s’est poursuivi en 2020 du fait des « flux d'effectifs entrants et sortants de chaque catégorie, dont seuls les recrutements sont réellement pilotables afin de respecter le schéma d'emplois fixé en LFI, et les recrutements liés aux nouveaux cabinets rattachés au pôle ministériel ». La Cour appelle à nouveau l’attention sur l’incidence que cette mesure peut avoir, à terme, sur l’exercice des missions du ministère et invite ce dernier à poursuivre les travaux qu’il a lancés pour adapter via le nouveau SIRH (RenoiRH) déployé en juin 2019, son modèle de prévision des flux. Elle recommande, depuis 2018, l’établissement d’un plan ministériel de gestion prévisionnelle des ressources humaines. Le MTE indique que ce plan est en cours d’actualisation et que « ce travail se déroulera finalement sur l’année 2021 au vu des différents aléas qui ont marqué l’année 2020 ». La Cour relève ce nouveau retard18.
 
@@ -743,19 +723,17 @@ Compte tenu de la particularité des emplois et de la masse salariale rattachés
 
 ###### 1.3.2.3 Des dépenses de fonctionnement en baisse en autorisations d’engagement et en hausse en crédits de paiement
 
-###### Tableau n° 12 : Répartition des dépenses de fonctionnement de la mission par catégories
-
 <!-- tableau id=p036-t410 pages=36 -->
-Tableau n° 12 : Répartition des dépenses de fonctionnement de la mission par catégories
+- **Titre** : Tableau n° 12 : Répartition des dépenses de fonctionnement de la mission par catégories
 
 |  | AE | AE › En M€ | AE | AE › En % | CP | CP › En M€ | CP | CP › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public | 1 527,61 |  | 79% |  | 1 530,25 |  | 57% |  |
 | Fonctionnement courant | 394,88 |  | 21% |  | 1168,55 |  | 43% |  |
 | Total | 1 922,49 |  |  |  | 2 698,80 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 Les dépenses de fonctionnement courant représentent 2,3 % des AE et 6,9 % des CP de la mission.
 
@@ -810,10 +788,8 @@ A ces montants s’ajoutent des charges à payer complémentaires et supplément
 
 Pour mémoire, au vu des données disponibles arrêtées au 10 février 2021 :
 
-###### Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2019 -2020
-
 <!-- tableau id=p039-t241 pages=39 -->
-Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2019 -2020
+- **Titre** : Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2019 -2020
 
 | En M€ | 2018 › CAP auto. | 2018 › CAP compl. +suppl. | 2018 › Total CAP | 2019 › CAP auto. | 2019 › CAP compl. +suppl. | 2019 › Total CAP | 2020 › CAP auto. | 2020 › CAP compl. +suppl. | 2020 › Total CAP | Évolution 2020/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -826,9 +802,9 @@ Tableau n° 13 : Montant total des charges à payer automatiques, complémentair
 | P 217 | 4,69 | 29,59 | 34,28 | 4,14 | 26,76 | 30,90 | 6,7 | 24,7 | 31,4 | 1,6% |
 | P 345 | 0,62 | 591,22 | 591,84 | 2,55 | 396,32 | 398,88 | 0,0 | 486,7. | 486,7 | 22,0% |
 |  | 66,57 | 664,08 | 730,64 | 54,91 | 512,66 | 567,57 | 102,5 | 540,1 | 642,6 | 13,2% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MTE
+- **Source** : Cour des comptes, d’après MTE
+<!-- /tableau -->
 
 ###### 1.4.1.2 Des restes à payer en augmentation
 
@@ -839,10 +815,8 @@ En fin de gestion 2020, les restes à payer (RAP)22 sont en hausse de 338 M€ e
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Évolution du montant des restes à payer (en M€)
-
 <!-- tableau id=p040-t176 pages=40 -->
-Tableau n° 14 : Évolution du montant des restes à payer (en M€)
+- **Titre** : Tableau n° 14 : Évolution du montant des restes à payer (en M€)
 
 | En M€ | 2019 | évolution 2020 (est.) | 2020 (est.) | Evol. 2019-2020 en % | % de la mission | % de la LFI HT2 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -856,9 +830,9 @@ Tableau n° 14 : Évolution du montant des restes à payer (en M€)
 | P 345 | 686,96 | -368,72 | 318,24 | -53,7% | 5,2% | 12% |
 | P355 | - | 0,00 | 0,00 | - | 0,0% | 0% |
 | Total mission | 5 808,6 | 338,21 | 6 146,8 | 5,8% | 100,0% | 49% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus, RAP 2019.
+- **Source** : Cour des comptes d’après les données Chorus, RAP 2019.
+<!-- /tableau -->
 
 Le programme 203 représente près des trois quarts des restes à payer de la mission ; comme les années précédentes, ils excèdent les crédits de paiements ouverts en LFI.
 
@@ -970,10 +944,8 @@ Les redevances d’accès au réseau versées au titre des trains express régio
 
 ###### 2.1.3.1 Les concours de l’État en faveur du ferroviaire : des dispositifs obligatoires pour l’essentiel
 
-###### Tableau n° 15 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national)
-
 <!-- tableau id=p046-t228 pages=46 -->
-Tableau n° 15 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national)
+- **Titre** : Tableau n° 15 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national)
 
 | Domaine fonctionnel | LFI | Annu-lation | Transfert | Dépense | Taux/LFI | Dépense 2019 | Évolution 2020/2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -997,17 +969,15 @@ Depuis 2017, le programme 203 sert de véhicule au reversement à SNCF Réseau d
 <!-- p. 47 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 47 -->
 
-###### Tableau n° 16 : Subvention des investissements de régénération du réseau ferré national (provenant du dividende avant 2020)
-
 <!-- tableau id=p047-t205 pages=47 -->
-Tableau n° 16 : Subvention des investissements de régénération du réseau ferré national (provenant du dividende avant 2020)
+- **Titre** : Tableau n° 16 : Subvention des investissements de régénération du réseau ferré national (provenant du dividende avant 2020)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 (prév) |
 | --- | --- | --- | --- | --- | --- |
 | En M€ | 295,70 | 274 | 537 | 762 | 19235 |
-<!-- /tableau -->
 
-Source : MT et JPE 2021
+- **Source** : MT et JPE 2021
+<!-- /tableau -->
 
 En 2020, du fait de la réforme ferroviaire, la société SNCF Voyageurs n’a pas versé de dividendes ; la dotation SNCF versée à SNCF Réseau a donc été financée au moyen du produit d’intégration fiscale du groupe, et des réserves dont disposait la SNCF36.
 
@@ -1060,10 +1030,8 @@ Les dépenses en entretien routier et régénération routière, en titre 5, son
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 18 : Dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
-
 <!-- tableau id=p050-t188 pages=50 -->
-Tableau n° 18 : Dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
+- **Titre** : Tableau n° 18 : Dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
 
 |  | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1073,9 +1041,9 @@ Tableau n° 18 : Dépenses en faveur de la route, hors développement routier, t
 | › 5 | 488,9 | 508,9 | 504,9 | 515,6 | 505,4 | 469,2 |
 | › 6 | 6,7 | 6,7 | 5,7 | 6,1 | 5,5 | 5,5 |
 | Total | 812 | 814,4 | 869,3 | 838,7 | 866,8 | 802,1 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après restitution Chorus au 15/01/2020
+- **Source** : Cour des Comptes, d’après restitution Chorus au 15/01/2020
+<!-- /tableau -->
 
 Les efforts entrepris depuis 2012 ne se traduisent toujours pas dans l’indicateur composite de l’état des chaussées du réseau routier national (en cours de réforme). L’inertie de cet indicateur a été signalée dans les NEB précédentes : l’absence d’évolution positive de cet indicateur doit interroger à la fois sur le niveau suffisant des crédits consacrés et leur bonne utilisation.
 
@@ -1102,10 +1070,8 @@ Les charges de service public sont supportées par les différents acteurs du se
 
 Comme les années précédentes, les crédits 2020 relatifs à la compensation des charges supportées par les opérateurs ont été répartis entre le CAS Transition Énergétique (CAS TE) et le programme 345 – Service public de l’énergie, l’un et l’autre créés en 2015.
 
-###### Tableau n° 20 : Répartition des charges de service public entre le CAS TE et le programme 345
-
 <!-- tableau id=p051-t491 pages=51 -->
-Tableau n° 20 : Répartition des charges de service public entre le CAS TE et le programme 345
+- **Titre** : Tableau n° 20 : Répartition des charges de service public entre le CAS TE et le programme 345
 
 | Charges de service public | P. 345 | CAS TE |
 | --- | --- | --- |
@@ -1210,10 +1176,8 @@ Le gouvernement s’est ensuite appuyé sur ces dispositifs pour amplifier le so
 
 Cependant, une sous-consommation est constatée du fait du retard pris par l’ASP dans le traitement des aides54.
 
-###### Tableau n° 20 : Synthèse sur les bonus et primes à la conversion en 2020, comparaison avec 2019
-
 <!-- tableau id=p056-t236 pages=56 -->
-Tableau n° 20 : Synthèse sur les bonus et primes à la conversion en 2020, comparaison avec 2019
+- **Titre** : Tableau n° 20 : Synthèse sur les bonus et primes à la conversion en 2020, comparaison avec 2019
 
 | Prime à la conversion | Prévu 2020* | Réalisé 2020 | Variation | Réalisé 2019 | Variation 2020/19 |
 | --- | --- | --- | --- | --- | --- |
@@ -1230,9 +1194,9 @@ Tableau n° 20 : Synthèse sur les bonus et primes à la conversion en 2020, com
 | Personne privée |  |  |  | Nombre bénéficiai res | 64 229 | \+ 74 % |  |
 | Montant (M€) | 197,5 | 398,6 | \+102% |  |  |  |  |
 | Nombre bénéficiaires | 57 500 | 70 080 | \+22% |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGEC * en loi de finances initiales. La troisième loi de finances rectificatives a revu ces montants à la hausse comme précisé par ailleurs. NB : 26 % des véhicules acquis sont électriques ou hybrides rechargeables.
+- **Source** : DGEC * en loi de finances initiales. La troisième loi de finances rectificatives a revu ces montants à la hausse comme précisé par ailleurs. NB : 26 % des véhicules acquis sont électriques ou hybrides rechargeables.
+<!-- /tableau -->
 
 La prévision de dépenses sur ce dispositif est confrontée à la difficulté d’anticiper les évolutions du marché automobile et les réactions des consommateurs. Hors mesure liée à la crise, les montants collectés au titre du malus et les dépenses au titre des aides paraissent cependant encore assez proches.
 
@@ -1634,10 +1598,8 @@ Le tableau suivant retrace les différentes initiatives et actions qui concernen
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
-###### Tableau n° 21 : Volets du Grand plan d’investissement relevant de la mission EDMD
-
 <!-- tableau id=p076-t188 pages=76 -->
-Tableau n° 21 : Volets du Grand plan d’investissement relevant de la mission EDMD
+- **Titre** : Tableau n° 21 : Volets du Grand plan d’investissement relevant de la mission EDMD
 
 | Initiative GPI | Mise en œuvre | Investissements attendus sur la période 2018-2022 |
 | --- | --- | --- |
@@ -1646,9 +1608,9 @@ Tableau n° 21 : Volets du Grand plan d’investissement relevant de la mission 
 | ›› Soutenir la rénovation du réseau routier | Fonds de concours de l’AFITF au programme 203 | 700 M€ / 150 M€ d’AE en 2020 |
 | ›› Accélérer la rénovation du réseau ferré | Augmentation des dépenses d’investissement de SNCF Réseau, financée par les ressources du gestionnaire d’infrastructure, dont le programme 203 | 2 100 M€ / 388 M€ d’AE en 2020 |
 | ›› Développer le fonds chaleur, le fonds qualité de l’air, l’accompagnement des TPE-PME pour optimiser leurs flux matière-énergie-déchets-eau | Augmentation des fonds de l’ADEME, financée par une augmentation de la ressource État, programme 181 | 700 M€ / 158 M€ en 2020 (158 M€ d’AE en 2019, 259 M€ en 2018) |
-<!-- /tableau -->
 
-Source : MTE, Cour des comptes.
+- **Source** : MTE, Cour des comptes.
+<!-- /tableau -->
 
 Selon les termes de la circulaire de la direction du budget en date du 10 novembre 2020, le plan de relance se substitue désormais au Grand plan d’investissement. Les crédits associés feront l’objet d’un suivi lors de la prochaine exécution.
 
@@ -1784,10 +1746,8 @@ Février 2015, Rapport public annuel, tome 1 : Les agences de l’eau et la poli
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p084-t194 pages=84 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandatio n formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciati on par la Cour du degré de mise en |
 | --- | --- | --- | --- | --- | --- |
@@ -1848,10 +1808,8 @@ Source : Cour des comptes
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-###### Tableau n° 22 : Ratios d’exécution
-
 <!-- tableau id=p092-t212 pages=92 -->
-Tableau n° 22 : Ratios d’exécution
+- **Titre** : Tableau n° 22 : Ratios d’exécution
 
 |  | Crédits ouverts/LFI › AE | Crédits ouverts/LFI › CP | Crédits exécutés/LFI › AE | Crédits exécutés/LFI › CP | Crédits exécutés/ crédits ouverts › AE | Crédits exécutés/ crédits ouverts › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1865,16 +1823,18 @@ Tableau n° 22 : Ratios d’exécution
 | › Programme 345 | 101% | 111% | 100% | 111% | 100% | 100% |
 | ›› Programme 355 | 98% | 98% | 98% | 98% | 100% | 100% |
 | Total Mission | 175% | 161% | 129% | 126% | 74% | 78% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 93 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 93 -->
 
 ##### Annexe n° 5 : Déterminants de l’évolution de la masse salariale en exécuté 2020
 
-<!-- tableau id=p093-t240 pages=93 unite="(en millions d'euros)" -->
+<!-- tableau id=p093-t240 pages=93 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- | --- |
 | Socle Exécution 2019 retraitée |  | 1 857,4 M€ |
@@ -2134,10 +2094,8 @@ Pour la plupart des fonds sans personnalité morale, les frais de gestion préle
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
 
-##### Annexe n° 9 : Etat des lieux des contrats d’objectifs et de performance des opérateurs
-
 <!-- tableau id=p106-t214 pages=106 -->
-Annexe n° 9 : Etat des lieux des contrats d’objectifs et de performance des opérateurs
+- **Titre** : Annexe n° 9 : Etat des lieux des contrats d’objectifs et de performance des opérateurs
 
 | Opérateurs Programmes | Statut de l'établissement | Existence d'un COP | Signature en 2020 | Commentaires |
 | --- | --- | --- | --- | --- |
@@ -2153,10 +2111,8 @@ Annexe n° 9 : Etat des lieux des contrats d’objectifs et de performance des o
 <!-- p. 107 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES 107 -->
 
-##### Annexe n° 10 : Taxes affectées aux opérateurs de la mission (en M€)
-
 <!-- tableau id=p107-t228 pages=107 -->
-Annexe n° 10 : Taxes affectées aux opérateurs de la mission (en M€)
+- **Titre** : Annexe n° 10 : Taxes affectées aux opérateurs de la mission (en M€)
 
 | Opérateurs | Taxes affectées Exécution 2018 | Taxes affectées Execution 2019 | Taxes affectées LFI 2020 |
 | --- | --- | --- | --- |
@@ -2168,17 +2124,15 @@ Annexe n° 10 : Taxes affectées aux opérateurs de la mission (en M€)
 | Conservatoire de l’espace littoral et des rivages lacustres (CELRL) | 39 | 39 | 39 |
 | Agence nationale pour la gestion des déchets radioactifs (ANDRA) |  | 213 | 212 |
 | Total | 4 512 | 4 980 | 5 702 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Voies et moyens Tome 1 PLF 2021 et Jaune Opérateurs 2021 et données Direction du Budget pour l’exécuté.
+- **Source** : Cour des comptes d’après Voies et moyens Tome 1 PLF 2021 et Jaune Opérateurs 2021 et données Direction du Budget pour l’exécuté.
+<!-- /tableau -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
 
-##### Annexe n° 11 : Impacts de la Crise sanitaire
-
 <!-- tableau id=p108-t181 pages=108 -->
-Annexe n° 11 : Impacts de la Crise sanitaire
+- **Titre** : Annexe n° 11 : Impacts de la Crise sanitaire
 
 |  |
 | --- |

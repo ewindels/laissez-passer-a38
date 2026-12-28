@@ -161,10 +161,8 @@ La mission se compose de trois programmes. Deux programmes opérationnels de pol
 
 Par ailleurs, le programme 218 – Conduite et pilotage des politiques économiques et financières5 dont la responsable est la secrétaire générale du MEFSIN, correspond aux politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (8,9 % des CP de la mission ouverts en LFI pour 2022). Il regroupe les crédits de plusieurs directions et services d’état-major du MEFSI, dont certains pilotent des chantiers interministériels (Chorus et Portail Chorus Pro pour l’AIFE).
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2022 par programme à périmètre courant
-
 <!-- tableau id=p012-t230 pages=12 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2022 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2022 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2022/LFI 2021 | CP | Évolution LFI 2022/LFI 2021 |
 | --- | --- | --- | --- | --- |
@@ -172,9 +170,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2022 par programme à périmètre c
 | Programme 218 | 857,89 | - 9,0 % | 884,96 | - 5,8 % |
 | Programme 302 | 1 578,17 | \+ 0,4 % | 1 564,93 | 0,0 % |
 | Mission | 10 016,17 | - 1,5 % | 9 995,04 | - 1,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^5]: 5 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales comme la direction du budget, l’agence pour l'informatique financière de l’État (AIFE), direction des achats de l’État (DAE), inspection générale des finances (IGF), contrôle général économique et financier (CGEFi), direction des affaires juridiques (DAJ) à laquelle est désormais rattachée la mission d’appui au patrimoine immatériel de l’État (APIE), service commun des laboratoires (SCL), autorité de régulation des jeux (ANJ), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, mission interministérielle de coordination anti-fraude (MICAF), médiateur des ministères économiques et financiers et agence française anti-corruption (AFA).
 
@@ -440,10 +438,8 @@ Enfin, pour le programme 218, les dépenses de personnel exécutées (481,2 M€
 
 La LFI pour 2022 a fixé une baisse du schéma d’emplois de - 1 392 ETP répartis entre les programmes 156 (- 1 506 ETP), 302 (+ 33 ETP) et 218 (+ 81 ETP25). Le schéma d’emplois réalisé en 2022 présente une diminution de 1 549 ETP, soit de 157 ETP inférieure à la cible prévue en LFI. Par rapport à la prévision en LFI, les flux d’entrées (+5,2 %) et de sorties (+ 3,9 %) observés sont plus importants, tout comme les départs à la retraite (+ 2,6 %).
 
-###### Tableau n° 2 : schéma d’emplois 2022 de la mission GFP (périmètre courant, en ETP)
-
 <!-- tableau id=p024-t382 pages=24 -->
-Tableau n° 2 : schéma d’emplois 2022 de la mission GFP (périmètre courant, en ETP)
+- **Titre** : Tableau n° 2 : schéma d’emplois 2022 de la mission GFP (périmètre courant, en ETP)
 
 | En ETP | Exécution 2020 | Exécution 2021 | LFI 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -451,9 +447,9 @@ Tableau n° 2 : schéma d’emplois 2022 de la mission GFP (périmètre courant,
 | dont sorties pour retraite | 4 806,1 | 5 189,1 | 4 897,0 | 5 026,4 |
 | Entrées | 5 655,0 | 6 284,7 | 6 631,0 | 6 879,0 |
 | Variation des ETP (entrées moins sorties totales) | -2 050,0 | -1 981,2 | -1 392,0 | -1 549,1 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN
+- **Source** : secrétariat général du MEFSIN
+<!-- /tableau -->
 
 En 2022, le programme 156 a réalisé le schéma d’emplois à 9 ETP près de moins que prévu, le programme 218 a supprimé 119 ETP de plus que prévu, tandis que le solde du programme 302 s’établit à + 19 ETP, soit 14 ETP de moins que prévu.
 
@@ -639,10 +635,8 @@ Les charges à payer, qui résultent des engagements ayant donné lieu à la con
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 3 : charges à payer par programme (en M€)
-
 <!-- tableau id=p032-t133 pages=32 -->
-Tableau n° 3 : charges à payer par programme (en M€)
+- **Titre** : Tableau n° 3 : charges à payer par programme (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -650,16 +644,14 @@ Tableau n° 3 : charges à payer par programme (en M€)
 | 218 | 24,7 | 22 | 22,6 | 22,1 | 20,2 |
 | 302 | 14,6 | 13,5 | 17,5 | 12 | 10,7 |
 | Total de la mission | 65,3 | 60 | 76,6 | 73,7 | 74,7 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN. La mission a été retraitée du programme 148, transféré en LFI pour 2021.
+- **Source** : secrétariat général du MEFSIN. La mission a été retraitée du programme 148, transféré en LFI pour 2021.
+<!-- /tableau -->
 
 Les restes à payer, qui résultent des engagements non couverts par des paiements en fin d’exercice, ont augmenté de 87,8 M€ entre 2021 et 2022, pour atteindre 1 216,1 M€. Leur hausse relève à 93 % de la progression des restes à payer sur le programme 156 en matière informatique (222,9 M€ en 2022, + 26,3 M€) et immobilière (70 M€, + 42,6 M€) en raison des travaux issus du nouveau réseau de proximité. À l’inverse, la diminution des restes à payer se poursuit en 2021 sur le programme 218 en raison des améliorations apportées sur la chaîne de la dépense, même si ces gains sont limités à la suite d’engagements tardifs consécutifs aux ouvertures de crédits de fin de gestion (dégel de la réserve de précaution, loi de finances rectificatives du 2 décembre 2022) ayant permis d’engager de nouveaux contrats d’énergie.
 
-###### Tableau n° 4 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p032-t417 pages=32 -->
-Tableau n° 4 : restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 4 : restes à payer en fin d’exercice (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -667,9 +659,9 @@ Tableau n° 4 : restes à payer en fin d’exercice (en M€)
 | 218 | 301,5 | 301,7 | 295,9 | 283,2 | 276,3 |
 | 302 | 139,1 | 166,8 | 174,9 | 169,9 | 185,3 |
 | Total de la mission | 901,1 | 1 002,8 | 1 085,8 | 1 128,3 | 1 216,1 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN. La mission a été retraitée du programme 148, transféré en LFI pour 2021.
+- **Source** : secrétariat général du MEFSIN. La mission a été retraitée du programme 148, transféré en LFI pour 2021.
+<!-- /tableau -->
 
 Ces évolutions des charges à payer et des restes à payer correspondent à des dépenses repoussées sur l’exercice 2023 (v. supra), dont une partie seulement pourra être financée par le report des crédits correspondants. En dépit de la forte proportion des dépenses informatiques et immobilières dont le rythme d’engagement est souvent pluriannuel, la croissance régulière des restes à payer pour les programmes 156 et 302 et leur part importante pour le programme 218, doit conduire les responsables de programme à une vigilance accrue, puisqu’elle conduit à rigidifier la dépense pour les prochains exercices budgétaires.
 
@@ -765,10 +757,8 @@ D’autre part, la DGFiP mène onze des 54 « grands projets numériques de l’
 
 Si trois des onze chantiers portés par la DGFiP ont abouti en 2022 (Datalake, Ciblage de la fraude et valorisation des requêtes, PortailPro), des écarts importants sont constatés sur les coûts et les délais de la plupart des projets. Selon le point d’étape du COM de la DGFiP établi en mars 2022, 18 % des projets liés à l’axe de modernisation informatique sont retardés ou en retrait de la cible. Les données à fin 2022 font état d’une augmentation globale de 40 % du budget des projets en cours (pour atteindre 652,4 M€) et d’un délai supplémentaire total de 181 mois par rapport aux valeurs de référence de la DINUM51, comme détaillé dans le tableau ci-dessous. Certains projets (ROC SP et Pilat) font l’objet d’actions de sécurisation.
 
-###### Tableau n° 5 : évolution des coûts et délais des principaux projets informatiques de la DGFiP52
-
 <!-- tableau id=p038-t374 pages=38 -->
-Tableau n° 5 :  évolution des coûts et délais des principaux projets informatiques de la DGFiP52
+- **Titre** : Tableau n° 5 :  évolution des coûts et délais des principaux projets informatiques de la DGFiP52
 
 | Nom du projet | Dernière référence validée par la DINUM | Cout complet (M€) Actualisation Variation (%) |  | Dernière référence validée par la DINUM | Durée totale (mois) Actualisation Variation (%) |  | Calendrier Début | Fin estimée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -784,9 +774,9 @@ Tableau n° 5 :  évolution des coûts et délais des principaux projets informa
 | Datalake/APIM | 21,5 | 24,1 | 12% | 36 | 47 | 31% | janvier-18 | décembre-21 |
 | Ciblage de la fraude et valorisation requêtes | 27,6 | 34,5 | 25% | 115 | 114 | -1% | juillet-13 | décembre-22 |
 | TOTAL | 468,0 | 654,2 |  | 639 | 820 |  |  |  |
-<!-- /tableau -->
 
-Source : DGFiP, traitement Cour des comptes
+- **Source** : DGFiP, traitement Cour des comptes
+<!-- /tableau -->
 
 Déjà identifiés par la Cour en 201953, ces dépassements par rapport aux objectifs en matière informatique ont été soulignés à nouveau dans un rapport de l’IGF sur le COM de la
 
@@ -935,19 +925,17 @@ Contrairement aux autres programmes, le programme 218 consomme une part importan
 
 En effet, si la LFI pour 2022 prévoyait une augmentation du schéma d’emplois de + 66 ETP (+ 81 ETP précisé dans le PAP dont + 15 ETP pour le schéma du programme 368 créé sur la mission Transformation et fonction publiques), celui-ci a été exécuté à hauteur de – 53 ETP, soit un écart de – 119 ETP au regard de la programmation. Avec le décalage des dates de recrutement, intervenues tardivement, c’est en partie la trajectoire de montée en puissance de certains services qui est concernée par les difficultés de recrutement au sein du secrétariat général et des autres services du programme (TRACFIN, Autorité nationale des jeux). Cela s’est également traduit par un taux de sélectivité relativement plus faible qu’au niveau du recrutement global au niveau de l’État66.
 
-###### Tableau n° 6 : schéma d’emploi exécuté du secrétariat général du MEFSIN et du programme 218
-
 <!-- tableau id=p045-t398 pages=45 -->
-Tableau n° 6 :  schéma d’emploi exécuté du secrétariat général du MEFSIN et du programme 218
+- **Titre** : Tableau n° 6 :  schéma d’emploi exécuté du secrétariat général du MEFSIN et du programme 218
 
 | Services | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Schéma d’emplois du 218 | - 123 | - 68 | - 64,6 | - 98,8 | - 21,8 | - 25,2 | - 53,1 |
 | Schéma d’emplois du SG | - 64,7 | - 5,1 | - 35,3 | - 53,2 | - 60,1 | - 43,4 | - 27,2 |
 | Part SG/218 | 52,6 % | 7,5 % | 54,6 % | 53,8 % | 276,3 % | 172,2 % | 51,2 % |
-<!-- /tableau -->
 
-Source : SG MEFSIN. Note : Le schéma d’emplois 2022 du programme 218 ne comprend pas le périmètre MTFP suite à la création du programme 368 en LFI 2022.
+- **Source** : SG MEFSIN. Note : Le schéma d’emplois 2022 du programme 218 ne comprend pas le périmètre MTFP suite à la création du programme 368 en LFI 2022.
+<!-- /tableau -->
 
 Hors titre 2, l’exécution en AE (403,8 M€) et en CP (394,9 M€) est fortement inférieure aux ressources rendues disponibles par les différentes ouvertures de crédits. Hors LFR 2 pour 2022, seuls 87 % des crédits disponibles (453,0 M€) ont été consommés. La sous-exécution des crédits provient pour les AE du report en 2023 de différentes opérations (versement d’une indemnité à un fournisseur d’électricité, campagne de communication État employeur) ainsi que le retard pris dans certains marchés informatiques. En CP, les reports sur 2023 des restes à payer et charges à payer portent notamment sur les travaux immobiliers et les projets informatiques, justifiant les fortes demandes de reports auprès de la direction du budget.
 
@@ -1034,10 +1022,8 @@ La seconde dépense fiscale (DF n° 710109 « Exclusion de la base d’impositio
 
 En conséquence, le coût global de ces dépenses fiscales a connu une augmentation significative ces quatre dernières années, passant de 166 M€ en 2019 à 218 M€ en 2022. Malgré cela, aucune des deux dépenses fiscales n’a fait l’objet d’une évaluation en 2022 ou d’une fiabilisation du mode de calcul de leur coût.
 
-###### Tableau n° 7 : coût budgétaire des dépenses fiscales rattachées à la mission 2019-2021 (M€)
-
 <!-- tableau id=p050-t306 pages=50 -->
-Tableau n° 7 : coût budgétaire des dépenses fiscales rattachées à la mission 2019-2021 (M€)
+- **Titre** : Tableau n° 7 : coût budgétaire des dépenses fiscales rattachées à la mission 2019-2021 (M€)
 
 | Dépense fiscale | Objectif | 2017 | 2018 | 2019 | 2020 | 2021 (p.) | 2021 (r.) | 2022 (p.) | 2022 (a.) | 2023 (p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,9 +1031,9 @@ Tableau n° 7 : coût budgétaire des dépenses fiscales rattachées à la missi
 | DF 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | Orienter certains contribuables vers les centres de gestion ou une association agréés (art. 199 quater B du CGI) | 45 | 80 | 91 | 102 | 101 | 112 (+ 11%) | 110 | 123 (+ 12%) | 123 |
 | DF 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion | Exclure de la base d’imposition de la TVA les marges commerciales postérieures à la fabrication ou à l’importation des tabacs manufacturés dans les départements d’outre-mer (art. 298 sexdecies du CGI) | - | - | 75 | 80 | 75 | 90 (+ 20%) | 85 | 95 (+ 12%) | 95 |
 | TOTAL |  | 59 | 94 | 166 | 182 | 176 | 202 | 195 | 218 | 218 |
-<!-- /tableau -->
 
-Source : annexes au PLF pour 2021, 2022 et 2023, Évaluation des voies et moyens (tome 2), traitement Cour des comptes P. : prévision. R. : réalisation. A. : actualisation de la prévision.
+- **Source** : annexes au PLF pour 2021, 2022 et 2023, Évaluation des voies et moyens (tome 2), traitement Cour des comptes P. : prévision. R. : réalisation. A. : actualisation de la prévision.
+<!-- /tableau -->
 
 [^76]: 76 Selon la jurisprudence de la cour administrative d’appel de Bordeaux, si les opérations portant sur les tabacs manufacturés sont, à chacun des stades du circuit de commercialisation, soumises à la TVA à laquelle sont soumises les ventes de tabacs manufacturés réalisées dans les conditions du droit commun, demeurent exclues de l’assiette de la TVA à laquelle sont soumises les ventes de tabacs manufacturés réalisées dans ces trois départements, les marges commerciales prises postérieurement à la fabrication ou à l'importation de ces tabacs.
 
@@ -1120,10 +1106,8 @@ ANNEXES
 
 55
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p055-t138 pages=55 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

@@ -46,7 +46,6 @@ En conséquence de la situation très dégradée de ses finances publiques, elle
 [^15]: 15 NOVEMBRE 2025
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 ### 2. DES MODALITÉS DE DISCUSSION COMPLIQUÉES PAR L’ABSENCE DE MAJORITÉ À L’ASSEMBLÉE NATIONALE
 
@@ -84,7 +83,6 @@ Le même jour, le Premier ministre, dans son discours de politique générale, a
 La lettre rectificative a été déposée le 23 octobre.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 Comme l’année dernière, l’Assemblée nationale n’est pas parvenue à examiner le texte dans le délai constitutionnel de 20 jours, qui expirait la nuit du 12 au 13 novembre à minuit. Le Gouvernement a donc transmis le texte au Sénat, en faisant le choix de retenir l’ensemble des amendements adoptés par l’Assemblée nationale.
 
@@ -94,10 +92,8 @@ Comme l’année dernière, l’Assemblée nationale n’est pas parvenue à exa
 
 Les grands équilibres prévus par le texte initial étaient très proches des propositions faites par la majorité sénatoriale au Premier ministre le 8 juillet 2025, comme le montre le tableau ci-après.
 
-##### Comparaison du texte initial avec les propositions de la majorité sénatoriale
-
 <!-- tableau id=p003-t257 pages=3 -->
-Comparaison du texte initial avec les propositions de la majorité sénatoriale
+- **Titre** : Comparaison du texte initial avec les propositions de la majorité sénatoriale
 
 | En Md€, pour la seule sécurité sociale. Champ = PLFSS et textes associés. Signe positif : amélioration du solde. Source : commission des affaires sociales, d’après les textes indiqués › Dépenses Gel des prestations › Ondam Dont transfert aux complémentaires ou aux assurés | Majorité sénatoriale (8/07) › 9,0 11,7 2,5 2,5 › 5,5 5,0 1 | F. Bayrou (15/07) › 9,0 11,7 2,5 2,5 › 5,5 5,0 1 | PLFSS 2026 › 9,1 2,5 › 6,0 2,3 |
 | --- | --- | --- | --- |
@@ -120,7 +116,6 @@ Toutefois si on prend aussi en compte la montée en charge de mesures antérieur
 En effet, selon l’approche retenue par ce graphique (explicitée dans le rapport), l’effort serait à peu près équilibré entre recettes et dépenses.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 ##### Décomposition indicative de l’évolution du solde prévisionnel de la sécurité sociale entre 2025 et 2026 prévue par le texte initial
 
@@ -141,7 +136,6 @@ CCSS : commission des comptes de la sécurité sociale. LFSS : loi de financemen
 Source : Commission des affaires sociales, d’après les LFSS et les sources indiquées
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ##### Le besoin de trésorerie maximal de l’Acoss, estimé d’après les prévisions de déficit du projet
 
@@ -178,7 +172,6 @@ Source : Commission des affaires sociales
 [^2]: 2 L’Assemblée nationale n’ayant pas achevé l’examen en première lecture du PLFSS, l’article 14, comprenant le tableau d’équilibre, n’a pas été actualisé par le Gouvernement. Il n’existe donc pas d’estimation « officielle » du déficit 2026 résultant du texte de l’Assemblée nationale.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Dans le texte proposé par la commission, des mesures d’amélioration du solde de 13,6 milliards d’euros permettraient de ramener le déficit à 15,1 milliards d’euros.
 
@@ -207,7 +200,6 @@ L’article 4 bis de l’ordonnance de 1996 sur la Cades, qui a valeur organique
 À droit inchangé, les déficits cumulés de la sécurité sociale d’accumuleraient à l’Acoss, avec les risques qui en découlent.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Aussi, un récent rapport1 de la Mecss du Sénat préconise de « réviser rapidement l’article 4 bis (à valeur organique) de l’ordonnance de 1996 sur la Cades, afin de permettre un nouveau transfert de dette de l’Acoss à la Cades ».
 
@@ -240,7 +232,6 @@ La commission relève que dans une récente communication2 à la commission des 
 [^2]: 2 Cour des comptes, La situation financière de la sécurité sociale – Une perspective de redressement fragile en 2026, une impasse de financement préoccupante, communication à la commission des affaires sociales de l’Assemblée nationale, octobre 2025.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 # BRANCHE MALADIE & ONDAM
 
@@ -261,7 +252,6 @@ La progression du sous-objectif relatif aux soins de ville est fixée à 0,9 % :
 La progression du sous-objectif relatif aux établissements de santé, désormais fixée à 3,2 %, demeure particulièrement contrainte au regard de la hausse tendancielle des charges, du vieillissement de la population et de l’augmentation des maladies chroniques, ainsi que de l’impact de la hausse des cotisations à la CNRACL (600 millions d’euros). Le sous-financement des établissements va encore dégrader une situation financière particulièrement difficile, notamment pour les hôpitaux publics dont le déficit a atteint 2,9 milliards d’euros en 2024.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Le respect de la trajectoire fixée pour 2026 exige un effort significatif de maîtrise des dépenses, évalué à 7,1 milliards d’euros par le Gouvernement. À ces économies, s’ajoutent des actions de maîtrise médicalisée des dépenses et de lutte contre la fraude, pour un montant de 900 millions d’euros. Source : Commission des affaires sociales, données du PLFSS 2026
 
@@ -280,7 +270,6 @@ Dans ce contexte, la commission appelle à redéfinir une stratégie de financem
 Source : Commission des affaires sociales, données PLFSS pour 2026
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 ### 2. UN PLFSS DE RENDEMENT, DÉPOURVU D’AMBITION STRUCTURELLE
 
@@ -311,7 +300,6 @@ En premier lieu, l’article précise les conditions de rémunération des docte
 En deuxième lieu, l’article propose de créer un contrat de praticien territorial en médecine ambulatoire, ajoutant à l’arsenal existant un nouvel outil incitatif qui ne convainc pas la commission.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Elle propose de supprimer ces dispositions, pour leur substituer un dispositif autorisant à moduler la rémunération des médecins exerçant en zone sous-dense en fonction de leur patientèle.
 
@@ -340,7 +328,6 @@ Elle a en revanche conservé la pérennisation du dispositif Osys d’évaluatio
 - Enfin, faire collecter les franchises par les professionnels de santé, comme le prévoit l’article 18, réduirait le temps médical disponible et génèrerait des tensions dans les cabinets en plaçant les soignants dans un rôle de collecteur qui n’est pas le leur : la commission s’y oppose fermement.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 #### B. DES MESURES UTILES MAIS QUI MANQUENT D’ENVERGURE
 
@@ -373,7 +360,6 @@ Cette année encore, le PLFSS présenté par le Gouvernement ne fait pas preuve 
 - Pour regrettable que ce soit, l’article 23 acte le report de l’entrée en vigueur de la protection sociale complémentaire dans la fonction publique hospitalière, devenu inévitable au vu de l’avancée des négociations. La commission estime qu’il est possible de s’engager sur une entrée en vigueur en 2027 plutôt qu’en 2028, sous réserve d’une mobilisation des parties.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 # BRANCHE ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES
 
@@ -402,7 +388,6 @@ Pour autant, le déficit durable de la branche ne résulte pas tant de la dynami
 Les transferts de la branche AT-MP atteindront 2,6 milliards d’euros en 2026, soit 14 % de ses dépenses totales. Le déficit de la branche enjoint désormais à circonscrire leur portée, sauf à obérer pour l’avenir les moyens dévolus à la branche pour ses missions premières : la prévention et la réparation des AT-MP. L’effort consenti pour la prévention reste d’ailleurs bien insuffisant par rapport à l’objectif de 7 % des dépenses, fixé par la récente mission d’information de la Mecss, malgré la poursuite de la montée en charge du fonds d’investissement pour la prévention de l’usure professionnelle. Pour progresser sur cette voie, changer de paradigme et mettre en œuvre un accompagnement ciblé des entreprises semble indispensable.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Le transfert au titre de la sous-déclaration reste constant en 2026, à 1,6 milliard d’euros. Considérant que son poids dans les dépenses de la branche diminue en 2026, la commission ne portera cette année pas d’amendement visant à réduire le montant du transfert à la branche maladie. À l’avenir, la commission se réserve le droit de réévaluer sa position.
 
@@ -429,7 +414,6 @@ L’indemnité journalière AT-MP ne vise qu’à compenser la perte de revenus 
 À l’article 40, la commission a soutenu l’institution d’un capital-décès de 3 977 euros au bénéfice des ayants droit des non-salariés agricoles décédés à la suite d’un sinistre professionnel. Elle appelle par ailleurs le Gouvernement à étendre cette mesure d’équité aux ayants droit des titulaires de rentes, afin d’assurer une harmonisation bienvenue entre régimes.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 # BRANCHE VIEILLESSE
 
@@ -450,7 +434,6 @@ Ces mesures améliorent à moyen terme les projections du solde de la branche vi
 Elles permettraient de contenir les dépenses dans un contexte de vieillissement démographique, de ralentissement de la croissance de la masse salariale du secteur privé et des difficultés financières du régime des fonctionnaires territoriaux et hospitaliers, dont la dette constitue le deuxième poste de dépenses.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 ### 2. RENFORCER LES MESURES DE JUSTICE SOCIALE
 
@@ -469,7 +452,6 @@ En 2021, le montant de la pension de droit direct perçu par les femmes restait 
 La commission a adopté l’article 45 qui prévoit d’intégrer les trimestres de bonification et de majoration de durée d’assurance pour maternité et éducation de l’enfant parmi les trimestres réputés cotisés au sein du dispositif de départ en retraite anticipée pour carrière longue. Cet article annonce également une mesure d’ordre réglementaire visant, pour les mères d’un enfant ou plus, à prendre en compte les vingt-quatre meilleures années de carrière, et pour les mères de deux enfants ou plus, les vingt-trois meilleures années de carrière.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ### 3. LIMITER LE DEFICIT DE LA BRANCHE VIEILLESSE EN GELANT LES PRESTATIONS SOCIALES ET SOUS-INDEXANT LES PENSIONS DE RETRAITE, AFIN DE PRÉSERVER LE SYSTÈME PAR RÉPARTITION
 
@@ -490,7 +472,6 @@ L’Assemblée nationale avait élargi le décalage, d’un trimestre, de la chr
 La commission des affaires sociales a supprimé cet article qui lui semble injuste à plusieurs titres. Tout d’abord, en ce qu’elle relève plus de l’effet d’annonce que d’une véritable avancée, le gain d’un trimestre par génération s’avérant en réalité extrêmement mineur pour les assurés et difficilement anticipable pour la génération née en 1964. Ensuite, en ce que son financement reposerait notamment sur les retraités qui verraient leur pension sous-indexée à hauteur de 0,9 point en 2027. Enfin, l’extension opérée par l’Assemblée nationale ne se justifie pas dans la mesure où les dispositifs de retraite anticipée de la fonction publique et des carrières longues du privé préservent déjà les assurés qui en bénéficient du recul de l’AOD. La commission appelle de ses vœux une refonte du dispositif de carrière longue afin de le recentrer sur la pénibilité au travail.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 # BRANCHE FAMILLE
 
@@ -500,17 +481,18 @@ En 2026, le solde de la branche famille serait en excédent de 0,7 milliard d’
 
 Les dépenses de la branche famille s’établiraient à 59,4 milliards d’euros, en progression de 0,1 % par rapport à 2025.
 
-<!-- tableau id=p018-t361 pages=18 unite="(en milliards d’euros)" -->
-Projection de l’équilibre financier de la branche famille de la sécurité sociale
+<!-- tableau id=p018-t361 pages=18 -->
+- **Titre** : Projection de l’équilibre financier de la branche famille de la sécurité sociale
+- **Unité** : (en milliards d’euros)
 
 |  | 2026 | 2027 | 2028 | 2029 |
 | --- | --- | --- | --- | --- |
 | Recettes | 60,1 | 61,8 | 62,9 | 64,1 |
 | Dépenses | 59,4 | 59,9 | 60,7 | 61,6 |
 | Solde | 0,7 | 1,9 | 2,2 | 2,4 |
-<!-- /tableau -->
 
-Source : Projet de loi de financement de la sécurité sociale pour 2026
+- **Source** : Projet de loi de financement de la sécurité sociale pour 2026
+<!-- /tableau -->
 
 La stabilité des charges s’expliquerait d’abord par les mesures en dépenses prévues par le présent projet de loi de financement de la sécurité sociale, avec un effet estimé à 0,9 milliard d’euros. Le ralentissement du fonds national d’action sociale, par exemple, génèrerait une économie de 0,4 milliard d’euros et le décalage de la majoration pour âge des allocations familiales, prévue par décret, permettrait une économie supplémentaire de 0,2 milliard d’euros.
 
@@ -523,7 +505,6 @@ Les recettes s’établiraient en 2026 à 60,1 milliards d’euros. Ce niveau s�
 Les transferts financiers internes à la sécurité sociale affecteraient significativement le solde de la branche famille, avec une rétrocession s’élevant à près de 4,3 milliards d’euros au titre de la réforme des allègements généraux, dont environ 0,3 milliard d’euros correspondant à une réduction nette, ainsi que par la réaffectation de 1,4 milliard d’euros de contribution sociale généralisée à la Caisse nationale de l’assurance maladie.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ### 2. LES MESURES PRÉVUES EN PLFSS : LE CONGÉ SUPPLÉMENTAIRE DE NAISSANCE ET L’OPTIMISATION DU RECOUVREMENT DES PENSIONS ALIMENTAIRES
 
@@ -544,7 +525,6 @@ L’article 41 du présent projet de loi de financement de la sécurité sociale
 Pour ce faire, l’article renforce les dispositifs de l’agence de recouvrement et d’intermédiation des pensions alimentaires, en charge du service public de la pension alimentaire. En effet, elle pourrait désormais bénéficier d’une procédure de paiement direct, facilitatrice pour le recouvrement des pensions alimentaires, en passant de vingt-quatre mois à cinq années. L’agence serait également en mesure de recouvrer par cette procédure non plus seulement les termes échus, mais également ceux qui sont à échoir. Enfin, la limite de deux ans permettant à une mère en monoparentalité de bénéficier de l’accompagnement de l’agence de recouvrement et d’intermédiation des pensions alimentaires pour recouvrer les termes échus d’une créance, serait supprimée. La commission soutient cette disposition qui viendra aider les mères de famille en monoparentalité.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 # BRANCHE AUTONOMIE
 
@@ -573,7 +553,6 @@ Dans le champ du handicap également, les besoins de financement iront croissant
 [^1]: 1 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, mai 2025.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 Si les besoins à moyen terme ne sont pas évalués, comme le déplore la Cour des comptes dans son dernier rapport sur l’application des lois de financement de la sécurité sociale1, à l’évidence, ils ne sauraient être financés à ressources constantes par la branche autonomie.
 
@@ -585,10 +564,9 @@ La hausse de l’objectif de dépenses de la branche autonomie (+ 1,5 milliard d
 
 Ces moyens supplémentaires permettent principalement de financer la montée en charge de mesures récentes en lien, notamment, avec l’accroissement de l’offre médico-sociale (création de places en services de soins infirmiers à domicile (SSIAD), création de nouvelles solutions médico-sociales à destination des personnes handicapées, recrutements en Ehpad…).
 
-##### Principales mesures financées par la hausse de l’OGD en 2026
-
-<!-- tableau id=p021-t391 pages=21 unite="(en milliards d’euros)" -->
-Principales mesures financées par la hausse de l’OGD en 2026
+<!-- tableau id=p021-t391 pages=21 -->
+- **Titre** : Principales mesures financées par la hausse de l’OGD en 2026
+- **Unité** : (en milliards d’euros)
 
 |  | Mesure | Montant |
 | --- | --- | --- |
@@ -602,16 +580,15 @@ Principales mesures financées par la hausse de l’OGD en 2026
 | Mesures nouvelles (secteur handicap) |  | 0,27 |
 | › Création de nouvelles solutions médico-sociales |  | 0,25 |
 | › Neutralisation, pour les établissements, du coût de la hausse de cotisations CNRACL |  | 0,014 |
-<!-- /tableau -->
 
-Source : CNSA
+- **Source** : CNSA
+<!-- /tableau -->
 
 En dépit du ralentissement du déploiement des nouvelles solutions médico-sociales et des recrutements en Ehpad, au regard du contexte budgétaire très contraint et de l’évolution globale de l’Ondam fixée à 2 %, la hausse des moyens alloués à la branche autonomie représente un effort et permet de poursuivre le déploiement des mesures récentes.
 
 [^1]: 1 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, mai 2025.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 #### B. EN DEHORS DU CHAMP DE L’OGD, LES DÉPENSES AUGMENTERAIENT DE 0,3 MILLIARD D’EUROS
 
@@ -636,7 +613,6 @@ La commission se félicite du lancement opérationnel de cette réforme engagée
 La commission restera toutefois attentive aux travaux réglementaires qui seront conduits en 2026 pour déterminer l’équation tarifaire, et portera une attention particulière à la question de la prise en compte du coût des transports, notamment en zone rurale.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 #### B. LES AUTRES DISPOSITIFS DU PLFSS : FINANCEMENT DES REVALORISATIONS SALARIALES ET MESURE D’EFFICIENCE SUR LES PRESTATIONS
 
@@ -657,7 +633,6 @@ Enfin, les associations représentatives des personnes handicapées auditionnée
 #### La commission propose de supprimer l’article 38 sur la subsidiarité de l’APA et de la PCH vis-à-vis des indemnités versées par les assurances et les fonds d’indemnisation.
 
 <!-- p. 24 -->
-<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr -->
 
 ##### Consulter le dossier législatif :
 

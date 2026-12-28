@@ -34,7 +34,6 @@ errata: []
 ### Mai 2024
 
 <!-- p. 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 2 - -->
 
 # SOMMAIRE
 
@@ -63,7 +62,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 3 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 3 - -->
 
 <!-- sommaire -->
   - 2.2. En outre, de nombreux dispositifs complémentaires de politique publique tendent à atténuer la progressivité du barème de l’imposition des revenus — p. 63
@@ -82,7 +80,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 4 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 4 - -->
 
 # * * *
 
@@ -94,7 +91,6 @@ L’acceptation de l’impôt requiert de satisfaire deux exigences. D’une par
 
 <!-- p. 6 -->
 <!-- entete-page: 5 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 5 - -->
 
 En second lieu, les rapporteurs constatent que de nombreux dispositifs, poursuivant des objectifs de soutien au pouvoir d’achat (abattement sur les pensions de retraites, exonérations d’heures supplémentaires) ou de soutien sectoriels (réductions d’impôts pour dons, réduction visant à diversifier l’offre locative – Pinel, Denormandie, Scellier, réductions Malraux…) ont un impact significatif pour la progressivité du barème de l’IR.
 
@@ -104,7 +100,6 @@ S’agissant des exonérations et abattements visant à soutenir le pouvoir d’
 
 <!-- p. 7 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 6 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 6 - -->
 
 Néanmoins, l’essentiel des limites à la progressivité de l’imposition résulte de mécanismes fiscaux spécifiques aux extrema de la distribution des revenus. S’agissant du bas de la distribution, les rapporteurs constatent que 18 des 40 millions de foyers fiscaux, soit moins de 50% des ménages, étaient effectivement imposés à l’IR sur leurs revenus 2023. Le fait qu’une majorité de contribuables ne soient pas imposés à l’IR ne signifie en revanche nullement qu’ils ne prennent pas part à l’imposition des revenus ni qu’elle ne serait pas progressive dans la première moitié de la distribution. En effet, les prélèvements sociaux (CSG, CRDS, CASA, prélèvement de solidarité) touchent une assiette plus large que celle de l’IR, et ne dépendent en général pas directement du niveau de revenus des assujettis. Toutefois, si le barème est plutôt progressif dans les faits, il demeure opaque en pratique en raison de mécanismes spécifiques à l’entrée dans l’imposition des revenus tendant à minorer le nombre de contribuables effectivement imposés (décote, seuil minimum de recouvrement). La complexité des règles d’entrée dans le barème est à l’origine d’une perception erronée de la progressivité de l’imposition des revenus de la part des contribuables, laquelle est susceptible d’affecter le consentement à l’imposition. Parmi ces mécanismes affectant l’entrée dans le barème, les rapporteurs relèvent en outre que la décote conduit à l’application d’un barème dont les taux marginaux ne sont pas toujours progressifs. Dès lors, ils proposent de supprimer le mécanisme de décote en compensant le cas échéant les effets produits par un décalage de l’entrée dans le barème mais à un taux marginal plus élevé, ou a minima de conjugaliser celle-ci. S’agissant du haut de la distribution, il apparaît que l’essentiel des atteintes à la progressivité y sont concentrées. D’une part, les rapporteurs observent un fort accroissement de la part des revenus du capital à mesure que l’on s’élève dans la distribution des revenus, particulièrement à partir et au sein du dernier dixième de la distribution. Or, le régime d’imposition des revenus du capital apparaît comme plus favorable que celui auquel sont assujettis les autres catégories de revenu. C’est en particulier le cas du PFU mis en place en 2018. En parallèle de ce régime général applicable à la plupart des plus-values et revenus des capitaux mobiliers, différentes catégories de revenus du patrimoine bénéficient de régimes d’impositions favorables (parfois y compris en comparaison du prélèvement forfaitaire unique, ou a minima en comparaison du barème). Forts de ces constats, les rapporteurs proposent notamment de rapprocher le régime fiscal de la location meublée (régime BIC et micro-BIC) de celui de la location nue (régime foncier et microfoncier), de remplacer les abattements pour durée de détention sur les plus-values immobilières par un coefficient d’érosion monétaire, ou encore de mettre fin au schéma d’optimisation reposant sur la transmission des PER en déshérence. D’autre part, il apparaît que certains contribuables qui détiennent des parts d’entreprises et disposent d’un pouvoir décisionnaire au sein de ces dernières disposent d’une faculté de piloter le montant de leur revenu déclaré, et donc de l’impôt payé. Cette faculté est susceptible de limiter la progressivité de l’imposition des revenus, notamment dans les cas où le revenu déclaré ne permet pas de saisir en totalité la capacité contributive réelle d’un foyer fiscal. Tout d’abord, le dirigeant d’une entreprise disposant de la capacité de déterminer lui-même son mode de rémunération, ce qui lui permet d’opter pour le type de revenu le moins taxé : on parle alors de redénomination des revenus (« income shifting »). En outre, les dirigeants peuvent également réaliser des arbitrages intertemporels d’allocation des bénéfices à des fins d’optimisation, entre distribution de dividendes et placement en réserve pour accroître l’actif net de l’entreprise Ce type d’arbitrage n’est pas sans incidence sur la progressivité de l’imposition. Dans cet esprit, les rapporteurs relèvent par exemple la possibilité pour ces contribuables :
 
@@ -112,7 +107,6 @@ Néanmoins, l’essentiel des limites à la progressivité de l’imposition ré
 
 <!-- p. 8 -->
 <!-- entete-page: 7 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 7 - -->
 
 -De financer leurs dépenses courantes via le recours à l’emprunt sous forme d’un crédit lombard (en utilisant les titres de la société comme collatéral) ;
 
@@ -134,7 +128,6 @@ La plupart des mesures proposées dans ce rapport particulier vont dans le sens 
 
 <!-- p. 9 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 8 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 8 - -->
 
 # * * *
 
@@ -168,7 +161,6 @@ La plupart des mesures proposées dans ce rapport particulier vont dans le sens 
 
 <!-- p. 10 -->
 <!-- entete-page: 9 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 9 - -->
 
 - PROPOSITION N°14 : Remplacer, en cas de cession à titre gratuit de valeurs mobilières par succession ou par donation, l’effacement des plus-values par un transfert optionnel de la charge fiscale assorti d’un report d’imposition.
 
@@ -176,7 +168,6 @@ La plupart des mesures proposées dans ce rapport particulier vont dans le sens 
 
 <!-- p. 11 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 10 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 10 - -->
 
 # * * *
 
@@ -196,7 +187,6 @@ A cette fin, quatre axes principaux ont été évoqués pour orienter les travau
 
 <!-- p. 12 -->
 <!-- entete-page: 11 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 11 - -->
 
 o Dans le champ académique et institutionnel, via un rappel du cadre théorique et de la littérature existante concernant la progressivité de l’imposition des revenus ; o Dans l’opinion publique, via une présentation de la perception qu’ont les
 
@@ -218,7 +208,6 @@ Le traitement de cette thématique fait l’objet d’un développement en trois
 
 <!-- p. 13 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 12 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 12 - -->
 
 # * * *
 
@@ -228,7 +217,6 @@ Les rapporteurs tiennent à remercier chaleureusement le contre-rapporteur Nicol
 
 <!-- p. 14 -->
 <!-- entete-page: 13 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 13 - -->
 
 # 1. La progressivité globale de l’imposition des revenus des personnes physiques en France contribue à garantir l’égalité des citoyens devant les charges publiques
 
@@ -254,7 +242,6 @@ Le déclenchement de la Première Guerre mondiale et, corrélativement, la néce
 
 <!-- p. 15 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 14 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 14 - -->
 
 Au cœur des débats intellectuels autour des fondements de la fiscalité et de sa légitimité5, la progressivité demeure aujourd’hui perçue par les contribuables comme une des conditions du consentement à l’impôt.  En effet, parmi les 79 % de Français6 qui jugent le système fiscal inéquitable, 59 % considèrent que le niveau de redistribution n’est pas assez élevé tandis que 41 % estiment a contrario que l’iniquité du système tient à un niveau de redistribution trop élevé. Bien qu’animés par des appréciations contradictoires de l’intensité de la redistribution, ces deux groupes forment une large majorité qualifiant le système fiscal d’injuste pour des raisons tenant à la configuration plus ou moins progressive de la fiscalité. Loin d’être une spécificité contemporaine, ce rapport à l’impôt constitue une constante dans l’histoire nationale.
 
@@ -282,7 +269,6 @@ Le principe d’égalité appliqué à l’imposition des revenus repose sur une
 
 <!-- p. 16 -->
 <!-- entete-page: 15 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 15 - -->
 
 En posant d’une part aux termes de l’article 13 l’impératif de prise en compte des facultés (contributives) des citoyens dans leur contribution aux charges publiques, et d’autre part en fondant juridiquement la possibilité d’une différence de traitement fiscal selon le type de revenu aux termes de l’article 6, l’interprétation jurisprudentielle de la DDHC établit le support constitutionnel de l’imposition progressive.
 
@@ -304,7 +290,6 @@ La prohibition d’une imposition confiscatoire constitue une limite à la diff�
 
 <!-- p. 17 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 16 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 16 - -->
 
 Encadré n°2 - Depuis 2012, le juge constitutionnel prend en compte le « mille-feuille » fiscal pour apprécier le caractère confiscatoire d’une imposition Traditionnellement, le Conseil constitutionnel vérifiait le respect de l’article 13 de la Déclaration de 1789 en raisonnant impôt par impôt : il avait ainsi déjà censuré le caractère confiscatoire d’un impôt pris individuellement20, puis refusé d’étendre son contrôle du principe d’égalité devant les charges publiques au regard de plusieurs impositions ne répondant pas à la même finalité21. La décision n° 2012-662 du 29 décembre 2012 marque ainsi une rupture avec ce raisonnement, puisque le juge constitutionnel opère son contrôle en prenant en compte l'ensemble des impositions portant sur le même revenu et acquittées par le même contribuable. Ainsi, pour apprécier le caractère confiscatoire d'une imposition nouvelle ou d'un changement de taux, le Conseil constitutionnel calcule désormais un taux d'imposition cumulé, qualifié de « taux marginal maximal d'imposition », lequel correspond à celui que paierait le contribuable qui devrait acquitter le maximum de chacune des impositions pesant sur son revenu. La détermination quantitative du plafond que pourrait constituer ce taux marginal maximal d’imposition a été éclairée par le Conseil d’Etat, dans un avis rendu le 21 mars 2013 à la demande du Gouvernement sur les conditions de constitutionnalité d’une contribution sur les très hauts revenus. Le Conseil d’État y a en effet estimé qu'« un taux marginal maximal d'imposition des deux tiers, quelle que soit la source des revenus, doit être regardé comme le seuil au-delà duquel une mesure fiscale risque d’être censurée par le juge constitutionnel comme étant confiscatoire ou comme faisant peser une charge excessive sur une catégorie de contribuables en méconnaissance du principe d’égalité. »
 
@@ -320,7 +305,6 @@ Encadré n°2 - Depuis 2012, le juge constitutionnel prend en compte le « mille
 
 <!-- p. 18 -->
 <!-- entete-page: 17 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 17 - -->
 
 Le caractère confiscatoire d’une imposition est également prohibé par la convention européenne des droits de l’homme (CEDH) et donc pris en compte dans le cadre du contrôle de conventionalité. Ainsi, le juge vérifie-t-il le respect des stipulations de l’article 1 du 1er protocole additionnel à la Convention européenne des droits de l’homme (CEDH) en vertu duquel « toute personne physique ou morale a droit au respect de ses biens. Nul ne peut être privé de sa propriété que pour cause d’utilité publique et dans les conditions prévues par la loi et les principes généraux du droit international ». Sont ainsi examinées les conditions de conformité des législations nationales avec le principe de non-confiscation des biens22 qui, appliqué à la matière fiscale, implique la prohibition du caractère confiscatoire de l’impôt. Un tel impératif se justifie également du point de vue économique. En effet, divers travaux empiriques parmi lesquelles des études expérimentales ont mis en évidence les effets engendrés par l’imposition sur l’incitation à l’offre de travail, et plus largement sur les déterminants des arbitrages entre travail et loisir (Sutter et al., 200323, Levy-Garboua et al., 200724), entre travail dissimulé et travail déclaré (Fortin et al., 199625 ; Fortin et al., 200426) ou encore entre maintien dans le pays d’origine et exil fiscal (Cowel, 198527). Si la nature et l’ampleur de cette incidence demeurent largement débattues au sein de la littérature économique, l’intuition selon laquelle il existe un taux marginal à partir duquel les incitations à la création de richesse se trouvent réduites de façon significative (sans qu’il y ait consensus sur le niveau de ce taux) explique en partie cette exigence de non-confiscation.
 
@@ -344,7 +328,6 @@ La liquidation de l’impôt sur le revenu, qui s’opère en plusieurs étapes,
 
 <!-- p. 19 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 18 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 18 - -->
 
 Encadré n°3 - Les six étapes de la détermination à la liquidation de l’impôt :
 
@@ -360,10 +343,8 @@ Encadré n°3 - Les six étapes de la détermination à la liquidation de l’im
 
 \6. Multiplication de l’impôt dû par part par le nombre de parts fiscales du foyer, le résultat représentant en principe l’impôt dû par le foyer.
 
-#### Tableau n° 1 : Barème de calcul de l’impôt sur le revenu avant décote applicable aux revenus 2023
-
 <!-- tableau id=p019-t309 pages=19 -->
-Tableau n° 1 : Barème de calcul de l’impôt sur le revenu avant décote applicable aux revenus 2023
+- **Titre** : Tableau n° 1 : Barème de calcul de l’impôt sur le revenu avant décote applicable aux revenus 2023
 
 | Seuil d’entrée dans la tranche | Taux marginal applicable | Formule de calcul de l’impôt par part (𝑰𝒑𝒑) en euros à partir du revenu par part (𝑹𝒑𝒑) en euros |
 | --- | --- | --- |
@@ -372,9 +353,9 @@ Tableau n° 1 : Barème de calcul de l’impôt sur le revenu avant décote appl
 | 28 798 € | 30 % | 𝐼𝑝𝑝= 0,30 × ൫𝑅𝑝𝑝– 28 798൯+ 1 925 = 0,30 × 𝑅𝑝𝑝– 6 714 |
 | 82 342 € | 41 % | 𝐼𝑝𝑝= 0,41 × (𝑅𝑝𝑝– 82 342) + 17 165 = 0,41 × 𝑅𝑝𝑝– 15 771 |
 | 177 106 € | 45 % | 𝐼𝑝𝑝= 0,45 × (𝑅𝑝𝑝– 177 106) + 56 842 = 0,45 × 𝑅𝑝𝑝– 22 855 |
-<!-- /tableau -->
 
-Source : art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2024 ; Rapporteurs. Note de lecture : pour un foyer dont le revenu imposable net par part est compris entre 82 342 € et 177 106 €, le taux marginal d’imposition est de 41 %. Dans la mesure où l’impôt dû au franchissement du seuil de 82 342 € en application du barème des tranches inférieures est de 17 989 €, l’impôt par part dû pour un foyer dont le revenu par part est compris dans cette tranche s’exprime de façon affine : 𝐼𝑝𝑝= 0,41 × (𝑅𝑝𝑝– 82 342) + 17 989 = 0,41 × 𝑅𝑝𝑝– 15 771.
+- **Source** : art. 197 du CGI dans sa rédaction issue de la loi de finances pour 2024 ; Rapporteurs. Note de lecture : pour un foyer dont le revenu imposable net par part est compris entre 82 342 € et 177 106 €, le taux marginal d’imposition est de 41 %. Dans la mesure où l’impôt dû au franchissement du seuil de 82 342 € en application du barème des tranches inférieures est de 17 989 €, l’impôt par part dû pour un foyer dont le revenu par part est compris dans cette tranche s’exprime de façon affine : 𝐼𝑝𝑝= 0,41 × (𝑅𝑝𝑝– 82 342) + 17 989 = 0,41 × 𝑅𝑝𝑝– 15 771.
+<!-- /tableau -->
 
 Plusieurs mécanismes, détaillés ci-après, viennent modifier l’application de ce barème progressif : ceux intervenant en amont du barème concernant la détermination des revenus catégoriels du revenu brut global, puis du revenu net global (exonérations et revenus imposés via un taux de prélèvement proportionnel comme les revenus du capital mobilier) ; les mécanismes intervenant en aval de l’application du barème tels que la décote, les réductions d’impôts ou crédits d’impôts.
 
@@ -382,7 +363,6 @@ Le barème des prélèvements sociaux comprend également une dimension progress
 
 <!-- p. 20 -->
 <!-- entete-page: 19 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 19 - -->
 
 Placé sous condition de revenu fiscal de référence, le bénéfice de ces taux réduits et exonérations complète la progressivité de l’imposition des revenus, dans le cadre spécifique des prélèvements sociaux.
 
@@ -406,7 +386,6 @@ Comme l’ont souligné les précédentes productions du CPO sur le sujet30, le 
 
 <!-- p. 21 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 20 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 20 - -->
 
 Encadré n°5 : La notion de progressivité de l’imposition des revenus
 
@@ -434,7 +413,6 @@ L’analyse des taux moyens d’imposition exige au préalable de définir les m
 
 <!-- p. 22 -->
 <!-- entete-page: 21 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 21 - -->
 
 -1 UC pour le premier adulte du ménage, - 0,5 UC supplémentaire pour chaque personne supplémentaire de 14 ans ou plus, - 0,3 UC supplémentaire pour chaque enfant de moins de 14 ans.
 
@@ -450,7 +428,6 @@ En complément, des statistiques descriptives peuvent être réalisées sur le f
 
 <!-- p. 23 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 22 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 22 - -->
 
 En complément de cette analyse fondée sur les taux moyens d’imposition, divers dispositifs de politique publique existants ou envisagés dans le cadre du présent rapport seront examinés du point de vue de leur incidence en termes de progressivité. Pour ce faire sont proposés divers indicateurs :
 
@@ -490,7 +467,6 @@ Quatre mesures fiscales types sont ensuite modélisées, afin d’appréhender l
 
 <!-- p. 24 -->
 <!-- entete-page: 23 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 23 - -->
 
 -Une mesure progressive dont l’indice de proportionnalité est plus fortement croissant que celui de l’impôt avant mesure ;
 
@@ -535,7 +511,6 @@ La première mesure progressive, quant à elle, présente un indice de proportio
 
 <!-- p. 25 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 24 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 24 - -->
 
 La seconde mesure progressive, enfin, présente un indice de proportionnalité plus croissant que l’impôt initial lui-même. Quel que soit le critère retenu pour appréhender la progressivité d’une mesure fiscale, celle-ci améliore sans ambiguïté la progressivité de l’imposition.
 
@@ -568,7 +543,6 @@ En premier lieu, il est nécessaire de s’interroger sur la permanence ou non d
 
 <!-- p. 26 -->
 <!-- entete-page: 25 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 25 - -->
 
 #### Déciles de revenu déclaré par unité de consommation en 2023
 
@@ -624,7 +598,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 
 <!-- p. 27 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 26 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 26 - -->
 
 #### Taux moyen d’imposition par dixième de revenu déclaré par UC sur l’ensemble IR+PS
 
@@ -662,7 +635,6 @@ Comme mentionné précédemment, l’exigence de progressivité peut être appr�
 
 <!-- p. 28 -->
 <!-- entete-page: 27 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 27 - -->
 
 #### Taux moyen d’imposition par dixième de revenu déclaré par UC, pour les célibataires sans enfant
 
@@ -722,7 +694,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 
 <!-- p. 29 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 28 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 28 - -->
 
 #### Taux moyen d’imposition par dixième de revenu déclaré par UC, pour les couples sans enfant
 
@@ -790,7 +761,6 @@ La progressivité d’ensemble de l’imposition des revenus est établie à ce 
 
 <!-- p. 30 -->
 <!-- entete-page: 29 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 29 - -->
 
 En 2015, le rapport du CPO avait mis en avant le rôle déterminant de l’IR, notamment eu égard à la faible progressivité de la CSG. Ainsi, le graphique 1 supra met en évidence le fait que la courbe des taux moyens d’imposition à l’IR par décile présentait en 2013 un profil très similaire à celle de l’IR-CSG, tandis que la courbe décrivant la progressivité de la CSG était très peu pentue, étant seulement légèrement croissante sur les premiers déciles. Le même rapport du CPO indiquait que le poids dans la CSG des contribuables du dernier décile est limité à 34%, contre 70% pour l’IR. Sur la base de données plus récentes, le constat formulé par le précédent rapport du CPO semble inchangé. Comme le souligne le graphique n°8, la progressivité de l’imposition des revenus repose essentiellement sur l’impôt sur le revenu.
 
@@ -820,12 +790,9 @@ En outre, l’IR se caractérise par une forte concentration sur les dixièmes s
 
 <!-- p. 31 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 30 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 30 - -->
-
-#### Tableau n° 2 : Part de l’impôt sur le revenu avant CI, par dixième de revenu déclaré par UC
 
 <!-- tableau id=p031-t107 pages=31 -->
-Tableau n° 2 : Part de l’impôt sur le revenu avant CI, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 2 : Part de l’impôt sur le revenu avant CI, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -843,42 +810,37 @@ Tableau n° 2 : Part de l’impôt sur le revenu avant CI, par dixième de reven
 | › | 0,0% | 0,0% | 0,0% | 0,0% | 0,4% | 1,4% | 3,0% | 5,2% | 8,8% | 18,0% | 22,2% | 30,8% | 3,7% |
 | › revenu déclaré par |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | UC (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Les foyers du 10e dixième de revenu déclaré par unité de consommation concentrent 74 % de l’IR total, soit 72,1 Md€.
+- **Source** : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Les foyers du 10e dixième de revenu déclaré par unité de consommation concentrent 74 % de l’IR total, soit 72,1 Md€.
+<!-- /tableau -->
 
 Par comparaison, du fait de la progressivité de l’imposition, la distribution des revenus déclarés est certes concentrée, mais dans de moindres proportions que la distribution de l’impôt (Cf. Tableau 3). Toutefois, le patrimoine présente un niveau de concentration significativement plus élevé que les revenus déclarés, et il est utile de préciser, comme cela sera évoqué par la suite, qu’une part significative des facultés contributives des individus n’est pas comprise dans les revenus déclarés, en particulier dans la partie haute de la distribution des revenus (Cf. partie 3).
 
-#### Tableau n° 3 : Part des revenus déclarés, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p031-t600 pages=31 -->
-Tableau n° 3 :  Part des revenus déclarés, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 3 :  Part des revenus déclarés, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 10% | 20% | 30% | 40% | 50% | 60% | 70% | 80% | 90% | 100% | 100% | 100% |  |
 | › Part du dixième dans le total des revenus déclarés | 0% | 3% | 5% | 6% | 7% | 8% | 10% | 12% | 15% | 34% | 24% | 11% | 100% |
-<!-- /tableau -->
 
-Source : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Les foyers du 10e dixième de revenu déclaré par unité de consommation concentrent 34 % des revenus déclarés totaux.
+- **Source** : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Les foyers du 10e dixième de revenu déclaré par unité de consommation concentrent 34 % des revenus déclarés totaux.
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 31 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 31 - -->
 
 A titre complémentaire, il est possible de mesurer la part dans l’IR du dernier millième et du dernier dix-millième, à l’aide cette fois-ci des données exhaustives du fichier POTE pour l’année 2021 (cf. Tableau 4).
 
-#### Tableau n° 4 : Part de l’impôt sur le revenu avant CI, pour le dernier centième, le dernier millième et le dernier dix-millième de revenu déclaré par UC
-
 <!-- tableau id=p032-t172 pages=32 -->
-Tableau n° 4 : Part de l’impôt sur le revenu avant CI, pour le dernier centième, le dernier millième et le dernier dix-millième de revenu déclaré par UC
+- **Titre** : Tableau n° 4 : Part de l’impôt sur le revenu avant CI, pour le dernier centième, le dernier millième et le dernier dix-millième de revenu déclaré par UC
 
 | Quantile | 99-100% | 99,9-100% | 99,99-100% |
 | --- | --- | --- | --- |
 | Part dans l’IR (en Md€) | 32% | 13% | 5% |
-<!-- /tableau -->
 
-Source : POTE 2021. Note de lecture : Les foyers du dernier millième de revenu déclaré par unité de consommation concentrent 13 % de l’IR total en 2021.
+- **Source** : POTE 2021. Note de lecture : Les foyers du dernier millième de revenu déclaré par unité de consommation concentrent 13 % de l’IR total en 2021.
+<!-- /tableau -->
 
 Il apparaît que les différentes composantes de l’imposition sur le revenu présentent des caractéristiques à la fois distinctes et complémentaires :
 
@@ -902,14 +864,11 @@ Tout d’abord, comme l’ont rappelé la Cour des comptes (2013)36 et le CPO (2
 
 <!-- p. 33 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 32 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 32 - -->
 
 Ainsi, comme évoqué plus tôt, pour un montant de revenu fiscal de référence n’excédant pas un plafond donné, les allocations chômage bénéficient d’un taux compris entre 3,8% et 6,2% et les indemnités de maladie, maternité ou accident du travail d’un taux de 6,2%, au contraire des revenus d’activité et du capital qui sont assujettis au taux de 9,2%. En outre, les pensions de retraite et d’invalidité bénéficient d’un taux compris entre 3,8% et 8,3%. Le barème complet des taux de CSG sur les revenus de remplacement est décrit dans le tableau 5 ci-dessous :
 
-#### Tableau n° 5 : Taux de CSG applicables, par type de revenu assujetti et niveau de RFR
-
 <!-- tableau id=p033-t280 pages=33 -->
-Tableau n° 5 : Taux de CSG applicables, par type de revenu assujetti et niveau de RFR
+- **Titre** : Tableau n° 5 : Taux de CSG applicables, par type de revenu assujetti et niveau de RFR
 
 | Assiette | + | Taux de CSG | Seuils de RFR (pour 1 part fiscale) | Seuils de RFR (pour 2 parts fiscales) |
 | --- | --- | --- | --- | --- |
@@ -921,11 +880,10 @@ Tableau n° 5 : Taux de CSG applicables, par type de revenu assujetti et niveau 
 | ›› Retraites | Taux intermédiaire Taux minoré | 6,6% 3,8% | 15 989€ < RFR < 24 812€ 12 231€ < RFR < 15 988€ | 24 526€ < RFR < 38 059€ 18 761€ < RFR < 24 525€ |
 | ›› | Exonération | 0,0% | < 12 230€ | < 18 760€ |
 | › Revenus du capital |  | 9,2% | - | - |
+
+- **Source** : Rapporteurs
+- **Lecture** : Lorsque le revenu fiscal de référence d’un célibataire à la retraite dépasse 24 812€ annuels, l’ensemble de ses pensions de retraite sont assujetties à la CSG au taux plein de 8,3%.
 <!-- /tableau -->
-
-Source : Rapporteurs
-
-Note de lecture : Lorsque le revenu fiscal de référence d’un célibataire à la retraite dépasse 24 812€ annuels, l’ensemble de ses pensions de retraite sont assujetties à la CSG au taux plein de 8,3%.
 
 Ces différents taux réduits se traduisent par un gain fiscal pour les bénéficiaires de revenus de remplacement par rapport aux bénéficiaires de revenus d’activité ou du capital.
 
@@ -935,12 +893,9 @@ D’une part, l’existence de taux réduits de CSG sur les revenus de remplacem
 
 <!-- p. 34 -->
 <!-- entete-page: 33 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 33 - -->
-
-#### Tableau n° 6 : Gain fiscal induit par l’écart entre le niveau des taux réduits de CSG sur les revenus du chômage (à 0% et 3,8%) et le niveau du taux plein (à 6,2%)
 
 <!-- tableau id=p034-t108 pages=34 -->
-Tableau n° 6 : Gain fiscal induit par l’écart entre le niveau des taux réduits de CSG sur les revenus du chômage (à 0% et 3,8%) et le niveau du taux plein (à 6,2%)
+- **Titre** : Tableau n° 6 : Gain fiscal induit par l’écart entre le niveau des taux réduits de CSG sur les revenus du chômage (à 0% et 3,8%) et le niveau du taux plein (à 6,2%)
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,14 +911,12 @@ Tableau n° 6 : Gain fiscal induit par l’écart entre le niveau des taux rédu
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,2 | 1,2 | 0,9 | 0,6 | 0,4 | 0,2 | 0,1 | 0,1 | 0,1 | 0,0 | 3,8 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires de taux réduits de CSG sur les revenus du chômage en retirent un gain fiscal de 0,6 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de ces taux réduits), le gain fiscal résultant des taux de CSG réduits sur les revenus du chômage représente environ 0,3% du revenu déclaré par UC du foyer fiscal en moyenne.
 <!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires de taux réduits de CSG sur les revenus du chômage en retirent un gain fiscal de 0,6 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de ces taux réduits), le gain fiscal résultant des taux de CSG réduits sur les revenus du chômage représente environ 0,3% du revenu déclaré par UC du foyer fiscal en moyenne.
-
-#### Tableau n° 7 : Gain fiscal induit par l’écart entre le niveau des taux réduits de CSG sur les revenus de retraite (à 0%, 3,8% et 6,6%) et le niveau du taux plein (à 8,3%)
-
 <!-- tableau id=p034-t418 pages=34 -->
-Tableau n° 7 : Gain fiscal induit par l’écart entre le niveau des taux réduits de CSG sur les revenus de retraite (à 0%, 3,8% et 6,6%) et le niveau du taux plein (à 8,3%)
+- **Titre** : Tableau n° 7 : Gain fiscal induit par l’écart entre le niveau des taux réduits de CSG sur les revenus de retraite (à 0%, 3,8% et 6,6%) et le niveau du taux plein (à 8,3%)
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -979,18 +932,15 @@ Tableau n° 7 : Gain fiscal induit par l’écart entre le niveau des taux rédu
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,3 | 1,3 | 1,6 | 1,6 | 1,5 | 1,5 | 1,3 | 0,6 | 0,2 | 0,1 | 9,9 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires de taux réduits de CSG sur les pensions de retraite en retirent un gain fiscal de 1,9 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de ces taux réduits), le gain fiscal résultant des taux de CSG réduits sur les pensions de retraite représente environ 1,3% du revenu déclaré par UC du foyer fiscal en moyenne. D’autre part, le niveau du taux plein sur les revenus de remplacement lui-même, inférieur à celui auquel sont assujettis les revenus d’activité et du capital, est générateur d’un gain fiscal qui bénéficie à environ 2 millions de foyers fiscaux pour les revenus du chômage, et 4 millions de foyers fiscaux pour les revenus de retraite39. Ce gain fiscal correspond, toutes choses égales par ailleurs, au supplément de recettes qui résulterait d’une hausse du taux normal de CSG remplacement sans rien changer au niveau ou au seuil d’éligibilité des taux réduits. Il en résulte que les résultats des tableaux 8 et 9 peuvent s’additionner à ceux des tableaux 6 et 7, sans pour autant représenter la totalité du gain associé au passage de l’ensemble des taux de CSG au taux normal applicable aux traitements et salaires, c’est-à-dire à 9,2%). Ce gain est ventilé entre déciles de la façon suivante :
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires de taux réduits de CSG sur les pensions de retraite en retirent un gain fiscal de 1,9 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de ces taux réduits), le gain fiscal résultant des taux de CSG réduits sur les pensions de retraite représente environ 1,3% du revenu déclaré par UC du foyer fiscal en moyenne. D’autre part, le niveau du taux plein sur les revenus de remplacement lui-même, inférieur à celui auquel sont assujettis les revenus d’activité et du capital, est générateur d’un gain fiscal qui bénéficie à environ 2 millions de foyers fiscaux pour les revenus du chômage, et 4 millions de foyers fiscaux pour les revenus de retraite39. Ce gain fiscal correspond, toutes choses égales par ailleurs, au supplément de recettes qui résulterait d’une hausse du taux normal de CSG remplacement sans rien changer au niveau ou au seuil d’éligibilité des taux réduits. Il en résulte que les résultats des tableaux 8 et 9 peuvent s’additionner à ceux des tableaux 6 et 7, sans pour autant représenter la totalité du gain associé au passage de l’ensemble des taux de CSG au taux normal applicable aux traitements et salaires, c’est-à-dire à 9,2%). Ce gain est ventilé entre déciles de la façon suivante :
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 34 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 34 - -->
-
-#### Tableau n° 8 : Gain fiscal induit par le niveau du taux normal de CSG sur les revenus du chômage (à 6,2% contre 9,2% pour la CSG activité)
 
 <!-- tableau id=p035-t210 pages=35 -->
-Tableau n° 8 : Gain fiscal induit par le niveau du taux normal de CSG sur les revenus du chômage (à 6,2% contre 9,2% pour la CSG activité)
+- **Titre** : Tableau n° 8 : Gain fiscal induit par le niveau du taux normal de CSG sur les revenus du chômage (à 6,2% contre 9,2% pour la CSG activité)
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,20 +956,17 @@ Tableau n° 8 : Gain fiscal induit par le niveau du taux normal de CSG sur les r
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,1 | 0,1 | 0,2 | 0,2 | 0,3 | 0,3 | 0,3 | 0,2 | 0,2 | 1,9 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux assujettis au taux normal sur les revenus du chômage retirent du niveau moins élevé de ce taux normal un gain fiscal de 0,4 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant du niveau du taux normal sur les revenus du chômage représente environ 0,4‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux assujettis au taux normal sur les revenus du chômage retirent du niveau moins élevé de ce taux normal un gain fiscal de 0,4 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant du niveau du taux normal sur les revenus du chômage représente environ 0,4‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+<!-- /tableau -->
 
 [^39]: 39 L’estimation du nombre de bénéficiaires est également réalisée à l’aide du modèle de micro-simulation de la DG Trésor, appliqué à l’échantillon FELIN 2019 vieilli avec les revenus de 2023.
 
 <!-- p. 36 -->
 <!-- entete-page: 35 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 35 - -->
-
-#### Tableau n° 9 : Gain fiscal induit par le niveau du taux normal de CSG sur les revenus de retraite (à 8,3% contre 9,2% pour la CSG activité)
 
 <!-- tableau id=p036-t107 pages=36 -->
-Tableau n° 9 : Gain fiscal induit par le niveau du taux normal de CSG sur les revenus de retraite (à 8,3% contre 9,2% pour la CSG activité)
+- **Titre** : Tableau n° 9 : Gain fiscal induit par le niveau du taux normal de CSG sur les revenus de retraite (à 8,3% contre 9,2% pour la CSG activité)
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,13 +982,12 @@ Tableau n° 9 : Gain fiscal induit par le niveau du taux normal de CSG sur les r
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,3 | 1,0 | 1,3 | 1,3 | 4,1 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux assujettis au taux normal sur les pensions de retraite retirent du niveau moins élevé de ce taux normal un gain fiscal de 0,4 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant du niveau du taux normal sur les pensions de retraite représente environ 0,6‰ du revenu déclaré par UC du foyer fiscal en moyenne. La progressivité des prélèvements sociaux est donc faible et ambivalente. Comme nous l’avons vu plus tôt (cf. graphique 8), les prélèvements sociaux se caractérisent par un niveau de progressivité assez faible malgré quelques inflexions (la création du prélèvement de solidarité sur les revenus d’activité ou la création d’un taux médian de 6,6% sur les pensions de retraite en 2019 en constituent les exemples les plus récents). Leur rôle dans la progressivité de l’ensemble IR + PS apparaît, pour cette raison, marginal. Néanmoins, les taux réduits de CSG contribuent, bien que de façon limitée, à la progressivité de l’imposition des revenus. Ainsi, les tableaux 6 et 7 supra montrent que le gain fiscal résultant des taux réduits de CSG est plus concentré sur les dixièmes inférieurs de la distribution, relativement à leur niveau de revenu. En d’autres termes, le gain fiscal résultant des taux réduits de CSG représente une portion plus importante du revenu déclaré par UC pour les dixièmes inférieurs que pour les dixièmes supérieurs. Même lorsque l’on observe le niveau de gain total du dixième, une certaine concentration du gain sur les dixièmes 1 à 5 est observable. Cet état de fait n’est pas très surprenant, étant entendu que l’éligibilité au taux réduit est placée sous condition de RFR et concerne donc au premier rang des foyers fiscaux à faibles revenus. A l’inverse, les tableaux 8 et 9 également supra montrent que le niveau du taux plein, moins élevé sur les revenus de remplacement que sur les revenus d’activité, procure un gain fiscal qui bénéficie davantage aux dixièmes supérieurs de la distribution des revenus. Si ce constat demeure assez ambigu concernant les revenus de chômage, il est au contraire bien plus évident pour les pensions de retraite. Que ce soit du point de vue du gain total du dixième, du gain moyen des bénéficiaires ou du nombre de bénéficiaires par dixième, ce gain apparaît par construction (les dixièmes inférieurs bénéficiant pour une large part de taux réduits) assez concentré du 7e au 10e dixième. Même en observant l’indice de proportionnalité du gain fiscal, il apparaît de manière nette que le gain fiscal représente une part plus importante du revenu déclaré pour ces dixièmes de revenu.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux assujettis au taux normal sur les pensions de retraite retirent du niveau moins élevé de ce taux normal un gain fiscal de 0,4 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant du niveau du taux normal sur les pensions de retraite représente environ 0,6‰ du revenu déclaré par UC du foyer fiscal en moyenne. La progressivité des prélèvements sociaux est donc faible et ambivalente. Comme nous l’avons vu plus tôt (cf. graphique 8), les prélèvements sociaux se caractérisent par un niveau de progressivité assez faible malgré quelques inflexions (la création du prélèvement de solidarité sur les revenus d’activité ou la création d’un taux médian de 6,6% sur les pensions de retraite en 2019 en constituent les exemples les plus récents). Leur rôle dans la progressivité de l’ensemble IR + PS apparaît, pour cette raison, marginal. Néanmoins, les taux réduits de CSG contribuent, bien que de façon limitée, à la progressivité de l’imposition des revenus. Ainsi, les tableaux 6 et 7 supra montrent que le gain fiscal résultant des taux réduits de CSG est plus concentré sur les dixièmes inférieurs de la distribution, relativement à leur niveau de revenu. En d’autres termes, le gain fiscal résultant des taux réduits de CSG représente une portion plus importante du revenu déclaré par UC pour les dixièmes inférieurs que pour les dixièmes supérieurs. Même lorsque l’on observe le niveau de gain total du dixième, une certaine concentration du gain sur les dixièmes 1 à 5 est observable. Cet état de fait n’est pas très surprenant, étant entendu que l’éligibilité au taux réduit est placée sous condition de RFR et concerne donc au premier rang des foyers fiscaux à faibles revenus. A l’inverse, les tableaux 8 et 9 également supra montrent que le niveau du taux plein, moins élevé sur les revenus de remplacement que sur les revenus d’activité, procure un gain fiscal qui bénéficie davantage aux dixièmes supérieurs de la distribution des revenus. Si ce constat demeure assez ambigu concernant les revenus de chômage, il est au contraire bien plus évident pour les pensions de retraite. Que ce soit du point de vue du gain total du dixième, du gain moyen des bénéficiaires ou du nombre de bénéficiaires par dixième, ce gain apparaît par construction (les dixièmes inférieurs bénéficiant pour une large part de taux réduits) assez concentré du 7e au 10e dixième. Même en observant l’indice de proportionnalité du gain fiscal, il apparaît de manière nette que le gain fiscal représente une part plus importante du revenu déclaré pour ces dixièmes de revenu.
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 36 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 36 - -->
 
 Ce constat conduit à s’interroger sur la pertinence de ce dispositif. Alors que l’édition 2019 de l’enquête sur les revenus fiscaux et sociaux (ERFS)40 établit qu’« avec 2 132 euros mensuels, contre 2 099 euros mensuels pour les actifs, les retraités ont un niveau de vie 1,5 % plus élevé que celui de l’ensemble de la population en 2019. », les pensions de retraite bénéficient d’un régime de CSG spécifique, dont l’incidence en termes de progressivité est ambivalente. Si le rôle des taux réduits en termes de progressivité apparaît marginal, ces derniers ont a minima pour caractéristique de bénéficier en priorité à des foyers fiscaux à faible revenu, et donc d’améliorer la progressivité des prélèvements sociaux. A l’inverse, le niveau moins élevé du taux normal bénéficie d’abord à des foyers fiscaux situés dans la partie haute de la distribution des revenus. Même du strict point de vue de la progressivité des prélèvements sociaux, ce dispositif ne semble pas justifié, a fortiori compte tenu des perspectives de vieillissement de la population. Ainsi, selon l’Insee, en 2040, on compterait 51 personnes de 65 ans ou plus pour 100 personnes de 20 à 64 ans, contre 37 en 202141. Toutes choses égales par ailleurs, un alignement du taux normal de CSG retraite sur le niveau de la CSG activité rapporterait environ 1,3 Md€ en tenant compte de l’effet retour négatif de la hausse de CSG sur les recettes d’IR (du fait de la déductibilité partielle de la CSG), d’où il résulterait un renforcement de la progressivité de l’imposition des revenus.
 
@@ -1061,7 +1007,6 @@ La littérature économique fait apparaître une tendance généralisée en Euro
 
 <!-- p. 38 -->
 <!-- entete-page: 37 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 37 - -->
 
 #### Évolution des taux marginaux supérieurs de taxation des revenus moyen et médian dans l’UE à 15 États (1995-2021)
 
@@ -1079,7 +1024,6 @@ En se basant sur les données disponibles issues du rapport de l’OCDE « Taxin
 
 <!-- p. 39 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 38 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 38 - -->
 
 #### Évolution des taux marginaux supérieurs de taxation des revenus moyen et médian dans l’UE à 15 États (1995-2021)
 
@@ -1089,7 +1033,6 @@ Source : CPO – Rapport particulier n°3, d’après des données OCDE.
 
 <!-- p. 40 -->
 <!-- entete-page: 39 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 39 - -->
 
 # 2. La progressivité d’ensemble de l’imposition des revenus se trouve affectée par des dispositifs de politique publique adossés à l’IR
 
@@ -1117,7 +1060,6 @@ La conjugalisation de l’imposition permet de tenir compte de la structure d’
 
 <!-- p. 41 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 40 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 40 - -->
 
 Hormis ces exceptions, les couples mariés ou pacsés doivent déclarer conjointement leurs ressources et se voient attribuer deux parts fiscales. D’après le relevé d’observations définitives de la Cour des comptes (2023), ce dispositif représenterait un moindre impôt d’environ 11 milliards d’euros par rapport à une situation d’individualisation49. Plusieurs critiques sont faites au quotient conjugal50, lequel serait :
 
@@ -1153,7 +1095,6 @@ Si la progressivité de l’imposition au sens de l’article 13 de la DDHC s’
 
 <!-- p. 42 -->
 <!-- entete-page: 41 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 41 - -->
 
 #### 2.1.2.1. La conjugalisation de l’impôt sur le revenu confère aux couples aux revenus hétérogènes un gain fiscal dont le montant croît avec le niveau de revenu déclaré
 
@@ -1241,7 +1182,6 @@ Source : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vie
 
 <!-- p. 43 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 42 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 42 - -->
 
 La portée d’un tel constat doit cependant être précisée, étant donné que le fait de diviser le montant du revenu déclaré par le nombre d’unités de consommation (1,5 pour un couple marié ou pacsé) et non par le nombre de parts fiscales (2 pour un couple marié ou pacsé) tend par construction à déplacer les couples vers le haut de la distribution. Le graphique 11 reflète ainsi pour une large part l’accroissement de la capacité contributive (mesurée par le revenu déclaré par UC) qui résulte des économies d’échelle induites par la vie en couple, et non pas uniquement la plus forte propension au mariage ou au Pacs des contribuables des dixièmes supérieurs de la distribution53.
 
@@ -1261,7 +1201,6 @@ D’autres avantages fiscaux font également l’objet d’une conjugalisation, 
 
 <!-- p. 44 -->
 <!-- entete-page: 43 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 43 - -->
 
 Pour modéliser le gain fiscal associé à l’imposition commune, c’est-à-dire au quotient conjugal, nous nous appuyons sur le modèle de micro-simulation de l’IR et des prélèvements sociaux de la DG Trésor. Le gain est estimé pour chaque couple, en mesurant la différence entre l’impôt payé dans la situation actuelle, et l’impôt qui serait payé en neutralisant les effets du quotient conjugal (i.e. en supposant une quasi-individualisation de l’imposition54). La méthode de simulation de cet impôt sans quotient conjugal est précisée dans l’encadré 8.
 
@@ -1295,7 +1234,6 @@ Pour modéliser l’impôt qui serait payé par un couple en cas d’imposition 
 
 <!-- p. 45 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 44 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 44 - -->
 
 La diversité des paramètres d’estimation des effets du quotient conjugal permet d’obtenir huit combinaisons d’hypothèses, en mixant les méthodes de répartition des revenus non individualisables d’une part, et les méthodes de neutralisation des effets de la déclaration commune d’autre part. Par souci de simplicité, ces combinaisons d’hypothèses sont par la suite notées A1, A2, A3, A4, B1, B2, B3 et B455.
 
@@ -1344,7 +1282,6 @@ Un tel ordre de grandeur est cohérent avec les résultats des principaux travau
 
 <!-- p. 46 -->
 <!-- entete-page: 45 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 45 - -->
 
 Pour appréhender l’incidence de ce dispositif en termes de progressivité de l’imposition des revenus, il est nécessaire de ventiler le gain associé au quotient conjugal par décile de revenu déclaré sur la population des couples. Le graphique 14 propose ainsi une ventilation du gain total associé au quotient conjugal, par dixième de revenu déclaré par unité de consommation (sur la seule population des couples). Etant donné que huit combinaisons de paramètres ont été employées pour produire ces estimations, seules l’estimation maximale et l’estimation minimale pour chaque dixième sont ici présentées. Cela permet de matérialiser un intervalle qui contient le « véritable » gain total par dixième.
 
@@ -1386,7 +1323,6 @@ Le tableau 10 détaille l’effet du quotient conjugal sur l’ensemble des foye
 
 <!-- p. 47 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 46 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 46 - -->
 
 -S’agissant de la répartition des revenus non individualisables :
 
@@ -1414,12 +1350,9 @@ prorata des revenus individualisables, il apparaît que le choix du traitement d
 
 <!-- p. 48 -->
 <!-- entete-page: 47 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 47 - -->
-
-#### Tableau n° 10 : Gain fiscal associé à l’application du quotient conjugal
 
 <!-- tableau id=p048-t095 pages=48 -->
-Tableau n° 10 : Gain fiscal associé à l’application du quotient conjugal
+- **Titre** : Tableau n° 10 : Gain fiscal associé à l’application du quotient conjugal
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1440,20 +1373,17 @@ Tableau n° 10 : Gain fiscal associé à l’application du quotient conjugal
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires | 0,0 | 0,0 | 0,2 | 0,4 | 0,6 | 0,9 | 0,9 | 0,9 | 1,3 | 1,5 | 0,8 | 0,2 | 6,8 |
 | › (en M) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon Felin 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les couples connaissent un gain fiscal de 2 500 € en moyenne en raison du quotient conjugal. En outre, si l’on s’intéresse cette fois à l’ensemble du dixième (et non aux seuls couples), le gain fiscal résultant du quotient conjugal représente environ 1,7% du revenu déclaré par UC du foyer fiscal en moyenne. La croissance de l’indice de proportionnalité du gain fiscal (gain rapporté au revenu déclaré par UC) à mesure que l’on s’élève dans la distribution des revenus démontre que l’effet du quotient conjugal confère aux couples un gain fiscal qui est relativement concentré sur les derniers dixièmes. Cet état de fait s’explique notamment par la croissance de la proportion de couples à mesure que l’on s’élève dans la distribution des revenus et par le fait que le bénéfice du quotient conjugal s’accroit par définition avec le montant de l’impôt payé.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon Felin 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les couples connaissent un gain fiscal de 2 500 € en moyenne en raison du quotient conjugal. En outre, si l’on s’intéresse cette fois à l’ensemble du dixième (et non aux seuls couples), le gain fiscal résultant du quotient conjugal représente environ 1,7% du revenu déclaré par UC du foyer fiscal en moyenne. La croissance de l’indice de proportionnalité du gain fiscal (gain rapporté au revenu déclaré par UC) à mesure que l’on s’élève dans la distribution des revenus démontre que l’effet du quotient conjugal confère aux couples un gain fiscal qui est relativement concentré sur les derniers dixièmes. Cet état de fait s’explique notamment par la croissance de la proportion de couples à mesure que l’on s’élève dans la distribution des revenus et par le fait que le bénéfice du quotient conjugal s’accroit par définition avec le montant de l’impôt payé.
+<!-- /tableau -->
 
 Pour limiter cette incidence, il est intéressant de s’interroger sur la pertinence d’un plafonnement du bénéfice du quotient conjugal. Les tableaux 11 à 13 détaillent ainsi la répartition du supplément d’impôt qui résulterait d’un plafonnement du quotient conjugal, à partir de la méthode A4 (qui repose sur une répartition des revenus non individualisables au prorata des revenu individualisables, ainsi qu’une neutralisation des effets de l’imposition commune par l’annulation de tous les déficits, moins-values et réductions d’impôt dans la déclaration commune comme dans la déclaration individualisée).
 
 <!-- p. 49 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 48 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 48 - -->
-
-#### Tableau n° 11 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 15 000 euros
 
 <!-- tableau id=p049-t108 pages=49 -->
-Tableau n° 11 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 15 000 euros
+- **Titre** : Tableau n° 11 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 15 000 euros
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1469,16 +1399,13 @@ Tableau n° 11 : Perte fiscale associée à l’application d’un plafonnement 
 | › (en M) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Proportion |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | de couples impactés | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 3% | 6% | 21% | <1% |
+
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon Felin 2019 vieilli avec les revenus de 2023
+- **Lecture** : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, le plafonnement du quotient conjugal à 15 000€ annuels impacterait environ 100 000 foyers fiscaux, soit environ 3% des couples du dixième.
 <!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon Felin 2019 vieilli avec les revenus de 2023
-
-Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, le plafonnement du quotient conjugal à 15 000€ annuels impacterait environ 100 000 foyers fiscaux, soit environ 3% des couples du dixième.
-
-#### Tableau n° 12 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 10 000 euros
-
 <!-- tableau id=p049-t443 pages=49 -->
-Tableau n° 12 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 10 000 euros
+- **Titre** : Tableau n° 12 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 10 000 euros
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,20 +1422,16 @@ Tableau n° 12 : Perte fiscale associée à l’application d’un plafonnement 
 | › impactés (en M) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Proportion de |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | couples impactés | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 7% | 13% | 32% | 1% |
+
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon Felin 2019 vieilli avec les revenus de 2023
+- **Lecture** : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, le plafonnement du quotient conjugal à 10 000€ annuels impacterait environ 200 000 foyers fiscaux, soit environ 7% des couples du dixième.
 <!-- /tableau -->
-
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon Felin 2019 vieilli avec les revenus de 2023
-
-Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, le plafonnement du quotient conjugal à 10 000€ annuels impacterait environ 200 000 foyers fiscaux, soit environ 7% des couples du dixième.
 
 <!-- p. 50 -->
 <!-- entete-page: 49 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 49 - -->
-
-#### Tableau n° 13 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 7 000 euros
 
 <!-- tableau id=p050-t108 pages=50 -->
-Tableau n° 13 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 7 000 euros
+- **Titre** : Tableau n° 13 : Perte fiscale associée à l’application d’un plafonnement annuel des effets du quotient conjugal à 7 000 euros
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1524,11 +1447,10 @@ Tableau n° 13 : Perte fiscale associée à l’application d’un plafonnement 
 | ›› M) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Proportion de |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | couples impactés | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 2% | 12% | 20% | 41% | 3% |
+
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon Felin 2019 vieilli avec les revenus de 2023
+- **Lecture** : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, le plafonnement du quotient conjugal à 7 000€ annuels impacterait environ 300 000 foyers fiscaux, soit environ 12% des couples du dixième.
 <!-- /tableau -->
-
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon Felin 2019 vieilli avec les revenus de 2023
-
-Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, le plafonnement du quotient conjugal à 7 000€ annuels impacterait environ 300 000 foyers fiscaux, soit environ 12% des couples du dixième.
 
 Ainsi, le plafonnement du quotient conjugal permettrait de générer 0,5 Md€ de recettes supplémentaires avec un plafond de 15 000€, 1,1 Md€ avec un plafond de 10 000€, et 1,9 Md€ avec un plafond de 7 000€. Ce supplément de recettes serait généré en écrasante majorité par le dernier dixième de la distribution du revenu déclaré par UC, qui concentre une très large majorité des foyers impactés par le plafonnement58. Une mesure alternative à ce plafonnement pourrait résider dans l’alignement du quotient conjugal sur les échelles d’équivalence internationales utilisées par l’INSEE. Ainsi, un couple marié ou pacsé se verrait attribuer non pas deux parts fiscales mais simplement 1,5 part. Même si une telle mesure permettait de réduire le gain fiscal des couples aux revenus hétérogènes, elle aurait toutefois pour effet pervers de désinciter massivement au mariage ou au pacs les couples présentant des niveaux de revenu homogènes entre apporteur principal et apporteur secondaire. Une telle disposition ne sera donc pas plus amplement développée dans le cadre du présent rapport particulier. Un plafonnement du quotient conjugal, au contraire, semble justifié à plusieurs égards :
 
@@ -1538,12 +1460,9 @@ Ainsi, le plafonnement du quotient conjugal permettrait de générer 0,5 Md€ d
 
 <!-- p. 51 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 50 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 50 - -->
-
-#### Tableau n° 14 : Comparaison de l’imposition d’un couple sans enfants à une situation contrefactuelle avec imposition individualisée des couples
 
 <!-- tableau id=p051-t272 pages=51 -->
-Tableau n° 14 :  Comparaison de l’imposition d’un couple sans enfants à une situation contrefactuelle avec imposition individualisée des couples
+- **Titre** : Tableau n° 14 :  Comparaison de l’imposition d’un couple sans enfants à une situation contrefactuelle avec imposition individualisée des couples
 
 | Déclarant |  | Conjugalisation › Déclarant 1 | Conjugalisation › Déclarant 2 |  | Individualisation › Déclarant 1 | Individualisation › Déclarant 2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1552,11 +1471,10 @@ Tableau n° 14 :  Comparaison de l’imposition d’un couple sans enfants à un
 | Taux moyen d'imposition |  | 13,2% |  |  | 15,3% |  |
 | Supplément d'impôt associé à l'apporteur secondaire* | 6 000 |  |  | 958 |  |  |
 | Taux d'imposition du supplément de revenu associé à l'apporteur secondaire | 30% |  |  | 5% |  |  |
+
+- **Source** : Rapporteurs
+- **Lecture** : Le supplément de 20 000€ de revenus apportés par le déclarant 2 est imposé au taux de 30% dans la situation actuelle de conjugalisation, par rapport à un taux de 5% dans le cas d’une imposition individualisée. *Calculé comme l’écart d’impôt par rapport à une situation où le déclarant 2 n’aurait aucun revenu.
 <!-- /tableau -->
-
-Source : Rapporteurs
-
-Note de lecture : Le supplément de 20 000€ de revenus apportés par le déclarant 2 est imposé au taux de 30% dans la situation actuelle de conjugalisation, par rapport à un taux de 5% dans le cas d’une imposition individualisée. *Calculé comme l’écart d’impôt par rapport à une situation où le déclarant 2 n’aurait aucun revenu.
 
 Toutefois, si le taux marginal du supplément de revenu de l’apporteur secondaire est bien accru en cas de conjugalisation, au niveau du couple, la conjugalisation est bien avantageuse pour les déclarants, étant donné qu’elle se traduit par une réduction de leur taux moyen d’imposition (de plus de 2 points dans le tableau 14 ci-dessus).
 
@@ -1570,7 +1488,6 @@ En 2019, sur les 40 millions de foyers fiscaux, environ 10,8 millions déclarent
 
 <!-- p. 52 -->
 <!-- entete-page: 51 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 51 - -->
 
 #### Composition familiale par dixième de revenu déclaré par UC
 
@@ -1617,10 +1534,8 @@ Source : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vie
 
 Du point de vue fiscal, la charge des enfants est prise en compte via le système de parts fiscales, selon la grille de répartition ci-dessous (cf. Tableau 15).
 
-#### Tableau n° 15 : Nombre de parts du foyer fiscal
-
 <!-- tableau id=p052-t398 pages=52 -->
-Tableau n° 15 : Nombre de parts du foyer fiscal
+- **Titre** : Tableau n° 15 : Nombre de parts du foyer fiscal
 
 | Nombre d'enfants | Célibataire, veuf ou divorcé | Couple marié ou pacsé |
 | --- | --- | --- |
@@ -1629,11 +1544,10 @@ Tableau n° 15 : Nombre de parts du foyer fiscal
 | 2 | 2 | 3 |
 | 3 | 3 | 4 |
 | Par enfant supplémentaire | 1 | 1 |
+
+- **Source** : www.economie.gouv.fr
+- **Lecture** : Un couple déclarant deux enfants à charge bénéficie de trois parts de quotient familial.
 <!-- /tableau -->
-
-Source : www.economie.gouv.fr
-
-Note de lecture : Un couple déclarant deux enfants à charge bénéficie de trois parts de quotient familial.
 
 A l’instar du quotient conjugal, cette modalité de prise en compte de la composante familiale dans la fiscalité repose sur la progressivité du barème de l’IR, puisqu’elle implique de diviser le revenu déclaré par le nombre de parts avant de lui appliquer le barème, puis de multiplier l’impôt ainsi obtenu par le même nombre de parts. Ainsi, le taux marginal d’imposition supérieur peut se trouver réduit, ou a minima appliqué à une fraction moins importante du revenu déclaré.
 
@@ -1643,12 +1557,9 @@ Comme le montre le tableau 16, l’application du quotient familial se traduit p
 
 <!-- p. 53 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 52 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 52 - -->
-
-#### Tableau n° 16 : Gain fiscal associé à l’application du quotient familial, par dixième de revenu déclaré par UC
 
 <!-- tableau id=p053-t108 pages=53 -->
-Tableau n° 16 : Gain fiscal associé à l’application du quotient familial, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 16 : Gain fiscal associé à l’application du quotient familial, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,9 +1577,9 @@ Tableau n° 16 : Gain fiscal associé à l’application du quotient familial, p
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | 0,0 | 0,1 | 0,6 | 0,9 | 1,1 | 1,3 | 1,4 | 1,4 | 1,4 | 1,4 | 0,7 | 0,1 | 13,3 |
 | › couples (en M) |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires du quotient familial expérimentent un gain fiscal de 3 100 € en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble du dixième (et non aux seuls bénéficiaires), le gain fiscal résultant du quotient familial représente environ 1,6% du revenu déclaré par UC du foyer fiscal en moyenne.
+- **Source** : Modèle de microsimulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires du quotient familial expérimentent un gain fiscal de 3 100 € en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble du dixième (et non aux seuls bénéficiaires), le gain fiscal résultant du quotient familial représente environ 1,6% du revenu déclaré par UC du foyer fiscal en moyenne.
+<!-- /tableau -->
 
 Plusieurs constats peuvent être émis sur la base de ces estimations :
 
@@ -1682,7 +1593,6 @@ Toutefois, une spécificité de ce mécanisme mérite d’être analysée. En ef
 
 <!-- p. 54 -->
 <!-- entete-page: 53 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 53 - -->
 
 Comme le rappelle le relevé d’observations définitives de la Cour des Comptes (2023)61,  cette disposition inspirée à l’origine par des considérations natalistes n’est pas en cohérence avec les échelles d’équivalence internationales utilisées par l’OCDE et l’INSEE. En effet, ces échelles d’équivalence reposent sur une hypothèse de continuité des économies d’échelle sans incidence du nombre d’enfants. Une telle méthode d’attribution des unités de consommation est justifiée par une littérature abondante62, qui va même parfois jusqu’à suggérer l’existence d’économies d’échelle plus fortes à partir du troisième enfant.
 
@@ -1698,12 +1608,9 @@ Par conséquent, il y a lieu de s’interroger, en lien avec le rapport particul
 
 <!-- p. 55 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 54 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 54 - -->
-
-#### Tableau n° 17 : Perte fiscale associée à l’attribution d’une simple demi-part de quotient pour le 3e enfant et les suivants, par dixième de revenu déclaré par UC
 
 <!-- tableau id=p055-t107 pages=55 -->
-Tableau n° 17 : Perte fiscale associée à l’attribution d’une simple demi-part de quotient pour le 3e enfant et les suivants, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 17 : Perte fiscale associée à l’attribution d’une simple demi-part de quotient pour le 3e enfant et les suivants, par dixième de revenu déclaré par UC
 
 |  | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1725,9 +1632,9 @@ Tableau n° 17 : Perte fiscale associée à l’attribution d’une simple demi-
 | Proportion de |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 0% | 0% | 0% | 1% | 2% | 3% | 3% | 3% | 3% | 4% | 4% | 5% | 1% |
 | foyers impactés |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers impactés par ce dispositif seraient au nombre de 0,1M environ, soit 4% des foyers du dixième. Ceux-ci connaîtraient une hausse d’impôt de 1 900€ d’impôt en moyenne.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers impactés par ce dispositif seraient au nombre de 0,1M environ, soit 4% des foyers du dixième. Ceux-ci connaîtraient une hausse d’impôt de 1 900€ d’impôt en moyenne.
+<!-- /tableau -->
 
 Comme le montre le tableau 17 ci-dessus, une telle disposition aurait toutefois des conséquences assez larges sur la population des foyers fiscaux. En effet, même si la proportion de foyers impactés par une telle mesure tend à s’accroître à mesure que l’on s’élève dans la distribution des revenus, les indicateurs de répartition de la perte fiscale montrent que des effets significatifs seraient observables dès le 5e dixième de la distribution. Du point de vue de la progressivité, les effets de cette mesure sont donc ambigus.
 
@@ -1737,7 +1644,6 @@ La pertinence d’une telle mesure, envisagée sous l’angle de l’efficacité
 
 <!-- p. 56 -->
 <!-- entete-page: 55 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 55 - -->
 
 ### 2.1.3. Les dispositifs de majoration du quotient sont parfois éloignés de l’objectif d’appréhension des facultés contributives effectives
 
@@ -1769,7 +1675,6 @@ D’un côté, les dispositifs relevant de la première catégorie mentionnée c
 
 <!-- p. 57 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 56 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 56 - -->
 
 Ainsi, les demi-part additionnelles « invalidité » et « parent isolé » bénéficient très majoritairement à des foyers fiscaux issus des déciles 1 à 6, comme le montrent les graphiques 16 à 18 ci-dessous. C’est également le cas pour la part supplémentaire accordée au profit des veufs et veuves ayant une ou plusieurs personnes à charge, ce qui n’est surprenant puisque celle-ci constitue une simple extension de la demi-part « parent isolé ».
 
@@ -1817,7 +1722,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 
 <!-- p. 58 -->
 <!-- entete-page: 57 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 57 - -->
 
 #### Nombre de foyers fiscaux bénéficiant de la part additionnelle “veuf ou veuve avec personne à charge”, par dixième de revenu déclaré par UC
 
@@ -1875,7 +1779,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 
 <!-- p. 59 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 58 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 58 - -->
 
 #### Nombre de foyers fiscaux bénéficiant de la demi-part additionnelle “personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge ”, par dixième de revenu déclaré par UC
 
@@ -1917,12 +1820,9 @@ Néanmoins, pour limiter l’ampleur et l’incidence de ces mécanismes sur la 
 
 <!-- p. 60 -->
 <!-- entete-page: 59 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 59 - -->
-
-#### Tableau n° 18 : Niveaux de plafonnements des parts de quotient familial
 
 <!-- tableau id=p060-t094 pages=60 -->
-Tableau n° 18 : Niveaux de plafonnements des parts de quotient familial
+- **Titre** : Tableau n° 18 : Niveaux de plafonnements des parts de quotient familial
 
 | Dispositif | Nombre de parts | Plafond |
 | --- | --- | --- |
@@ -1932,18 +1832,16 @@ Tableau n° 18 : Niveaux de plafonnements des parts de quotient familial
 | Personnes invalides | 0,5 | 3 512 €** |
 | Anciens combattants | 0,5 | 3 512 €** |
 | Veuf ou veuve avec enfant à charge | 1 | 5 476 €** |
-<!-- /tableau -->
 
-Source: Rapporteurs                                                                                                                                                                                                         * Cette demi-part est en interaction en se cumulant avec les demi-parts des personnes à charge, ce qui induit par conséquent un cumul des niveaux de plafonement, portant le plafond de l’avantage en impôt procuré par les deux premières demi-parts au titre du premier enfant à charge à 4 149€ (= 2390€ + 1 759€).
+- **Source** : Rapporteurs * Cette demi-part est en interaction en se cumulant avec les demi-parts des personnes à charge, ce qui induit par conséquent un cumul des niveaux de plafonement, portant le plafond de l’avantage en impôt procuré par les deux premières demi-parts au titre du premier enfant à charge à 4 149€ (= 2390€ + 1 759€).
+<!-- /tableau -->
 
 ** L’ensemble de ces demi-parts sont soumises au plafond de droit commun de 1 759€. Néanmoins, si ce plafond est atteint, une réduction complémentaire d’impôt peut être accordée. Cette réduction d’impôt ne peut excéder 1 753€ pour les demi-parts « invalidité » et « anciens combattants », et 1 958€ pour la part « veuf ou veuve ». Ainsi, le plafond de la part « veuf » ou « veuve » est égal à la somme des plafonds de droit commun applicables aux deux demi-parts octroyées (1 759€ x 2 = 3 518€), à laquelle il faut ajouter la réduction d’impôt complémentaire de 1 958€, soit un total de 5 476€ (3 518€ + 1 958€) Cette demi-part est en interaction en se cumulant avec les demi-parts des personnes à charge, ce qui induit par conséquent un cumul des niveaux de plafonement, portant le plafond de l’avantage en impôt procuré à 7 235€ (5 476€ + 1759€).
 
 Du fait de ces mécanismes de plafonnement et malgré des gains moyens par bénéficiaire fortement croissants au niveau des dixièmes supérieurs de la distribution, le gain fiscal résultant des demi-part additionnelles ne semble pas concentré de façon manifestement disproportionnée sur le dernier dixième. En effet, l’indice de proportionnalité demeure assez stable sur les dixièmes de la moitié supérieure de la distribution (cf. Tableaux 19 à 23).
 
-#### Tableau n° 19 : Effet en impôt de la demi-part « invalidité », par dixième de revenu déclaré par UC
-
 <!-- tableau id=p060-t500 pages=60 -->
-Tableau n° 19 : Effet en impôt de la demi-part « invalidité », par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 19 : Effet en impôt de la demi-part « invalidité », par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1959,18 +1857,15 @@ Tableau n° 19 : Effet en impôt de la demi-part « invalidité », par dixième
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,3 | 0,3 | 0,2 | 0,2 | 0,2 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 | 1,7 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “invalidité” en retirent un gain fiscal de 3,0 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de cette demi-part), le gain fiscal la demi-part “invalidité” représente environ 0,4‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “invalidité” en retirent un gain fiscal de 3,0 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de cette demi-part), le gain fiscal la demi-part “invalidité” représente environ 0,4‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 60 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 60 - -->
-
-#### Tableau n° 20 : Effet en impôt de la demi-part « parent isolé », par dixième de revenu déclaré par UC
 
 <!-- tableau id=p061-t108 pages=61 -->
-Tableau n° 20 : Effet en impôt de la demi-part « parent isolé », par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 20 : Effet en impôt de la demi-part « parent isolé », par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1986,14 +1881,12 @@ Tableau n° 20 : Effet en impôt de la demi-part « parent isolé », par dixiè
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,1 | 0,1 | 0,1 | 0,1 | 1,7 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “parent isolé” en retirent un gain fiscal de 1,9 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de cette demi-part), le gain fiscal résultant la demi-part “parent isolé” représente environ 0,6‰ du revenu déclaré par UC du foyer fiscal en moyenne.
 <!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “parent isolé” en retirent un gain fiscal de 1,9 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de cette demi-part), le gain fiscal résultant la demi-part “parent isolé” représente environ 0,6‰ du revenu déclaré par UC du foyer fiscal en moyenne.
-
-#### Tableau n° 21 : Effet en impôt de la demi-part « veuf(ve) avec personne à charge », par dixième de revenu déclaré par UC
-
 <!-- tableau id=p061-t446 pages=61 -->
-Tableau n° 21 : Effet en impôt de la demi-part « veuf(ve) avec personne à charge », par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 21 : Effet en impôt de la demi-part « veuf(ve) avec personne à charge », par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2009,20 +1902,17 @@ Tableau n° 21 : Effet en impôt de la demi-part « veuf(ve) avec personne à ch
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “veuf(ve) avec enfant à charge” en retirent un gain fiscal de 3,4 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population ((et non aux seuls bénéficiaires de cette demi-part)), le gain fiscal résultant la demi-part “veuf(ve) avec enfant à charge” représente environ 0,1‰ du revenu déclaré par UC du foyer fiscal en moyenne
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “veuf(ve) avec enfant à charge” en retirent un gain fiscal de 3,4 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population ((et non aux seuls bénéficiaires de cette demi-part)), le gain fiscal résultant la demi-part “veuf(ve) avec enfant à charge” représente environ 0,1‰ du revenu déclaré par UC du foyer fiscal en moyenne
+<!-- /tableau -->
 
 .
 
 <!-- p. 62 -->
 <!-- entete-page: 61 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 61 - -->
-
-#### Tableau n° 22 : Effet en impôt de la demi-part « ancien combattant », par dixième de revenu déclaré par UC
 
 <!-- tableau id=p062-t108 pages=62 -->
-Tableau n° 22 : Effet en impôt de la demi-part « ancien combattant », par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 22 : Effet en impôt de la demi-part « ancien combattant », par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2038,14 +1928,12 @@ Tableau n° 22 : Effet en impôt de la demi-part « ancien combattant », par di
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,9 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “ancien combattant” en retirent un gain fiscal de 2,0 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de cette demi-part), le gain fiscal résultant la demi-part “ancien combattant” représente environ 0,2‰ du revenu déclaré par UC du foyer fiscal en moyenne.
 <!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “ancien combattant” en retirent un gain fiscal de 2,0 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires de cette demi-part), le gain fiscal résultant la demi-part “ancien combattant” représente environ 0,2‰ du revenu déclaré par UC du foyer fiscal en moyenne.
-
-#### Tableau n° 23 : Effet en impôt de la demi-part « personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge », par dixième de revenu déclaré par UC
-
 <!-- tableau id=p062-t462 pages=62 -->
-Tableau n° 23 : Effet en impôt de la demi-part « personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge », par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 23 : Effet en impôt de la demi-part « personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge », par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2061,15 +1949,13 @@ Tableau n° 23 : Effet en impôt de la demi-part « personnes vivant seules et a
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,1 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | 0,2 | 0,1 | 1,2 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023
+- **Lecture** : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge” en retirent un gain fiscal de 1,0 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population ((et non aux seuls bénéficiaires de cette demi-part)), le gain fiscal résultant la demi-part “personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge” représente environ 0,5‰ du revenu déclaré par UC du foyer fiscal en moyenne.
 <!-- /tableau -->
-
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023
-
-Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les bénéficiaires la demi-part “personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge” en retirent un gain fiscal de 1,0 k€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population ((et non aux seuls bénéficiaires de cette demi-part)), le gain fiscal résultant la demi-part “personnes vivant seules et ayant élevé seules pendant au moins 5 ans des enfants qui ne sont plus à leur charge” représente environ 0,5‰ du revenu déclaré par UC du foyer fiscal en moyenne.
 
 <!-- p. 63 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 62 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 62 - -->
 
 En raison des mécanismes de plafonnement, l’incidence de ces dispositifs en termes de progressivité de l’imposition des revenus semble limitée. Néanmoins, compte tenu de la diversité des mécanismes de majoration du quotient et de la pluralité de leurs objectifs, il y a lieu de s’interroger sur leur pertinence.
 
@@ -2091,7 +1977,6 @@ Dans une perspective de rationalisation visant à aligner les plafonds applicabl
 
 <!-- p. 64 -->
 <!-- entete-page: 63 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 63 - -->
 
 ## 2.2. En outre, de nombreux dispositifs complémentaires de politique publique tendent à atténuer la progressivité du barème de l’imposition des revenus
 
@@ -2109,12 +1994,9 @@ La répartition de l’effet en impôt résultant de l’abattement forfaitaire 
 
 <!-- p. 65 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 64 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 64 - -->
-
-#### Tableau n° 24 : Effet en impôt résultant de l’abattement pour frais professionnels de 10% sur les traitements et salaires, par dixième de revenu déclaré par UC (exclut donc les ménages choisissant de déduire les frais professionnels réels)
 
 <!-- tableau id=p065-t120 pages=65 -->
-Tableau n° 24 :  Effet en impôt résultant de l’abattement pour frais professionnels de 10% sur les traitements et salaires, par dixième de revenu déclaré par UC (exclut donc les ménages choisissant de déduire les frais professionnels réels)
+- **Titre** : Tableau n° 24 :  Effet en impôt résultant de l’abattement pour frais professionnels de 10% sur les traitements et salaires, par dixième de revenu déclaré par UC (exclut donc les ménages choisissant de déduire les frais professionnels réels)
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2131,14 +2013,12 @@ Tableau n° 24 :  Effet en impôt résultant de l’abattement pour frais profes
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › | 0,0 | 0,0 | 0,0 | 0,8 | 1,6 | 1,9 | 2,0 | 2,2 | 2,4 | 2,7 | 13,8 |
 | › bénéficiaires (en M) |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de l’abattement de 10% sur les traitements et salaires retirent de cette déduction forfaitaire un gain fiscal de 2 600€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), l’effet en impôt résultant de l’abattement de 10% sur les traitements et salaires représente environ 8,1‰ du revenu déclaré par UC du foyer fiscal en moyenne.
 <!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de l’abattement de 10% sur les traitements et salaires retirent de cette déduction forfaitaire un gain fiscal de 2 600€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), l’effet en impôt résultant de l’abattement de 10% sur les traitements et salaires représente environ 8,1‰ du revenu déclaré par UC du foyer fiscal en moyenne.
-
-#### Tableau n° 25 : Gain fiscal résultant de la déduction des frais professionnels (abattement de 10% ou déduction des frais réels) sur les traitements et salaires, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p065-t479 pages=65 -->
-Tableau n° 25 : Gain fiscal résultant de la déduction des frais professionnels (abattement de 10% ou déduction des frais réels) sur les traitements et salaires, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 25 : Gain fiscal résultant de la déduction des frais professionnels (abattement de 10% ou déduction des frais réels) sur les traitements et salaires, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2154,20 +2034,17 @@ Tableau n° 25 : Gain fiscal résultant de la déduction des frais professionnel
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,0 | 1,0 | 2,1 | 2,5 | 2,6 | 2,7 | 2,8 | 2,9 | 16,7 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de la déduction des frais professionnels sur les traitements et salaires retirent de cette déduction forfaitaire un gain fiscal de 2 900€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant de l’abattement de 10% sur les traitements et salaires représente environ 12,2‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de la déduction des frais professionnels sur les traitements et salaires retirent de cette déduction forfaitaire un gain fiscal de 2 900€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant de l’abattement de 10% sur les traitements et salaires représente environ 12,2‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: 65 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 65 - -->
 
 Bien que plafonné, l’effet en impôt lié à l’abattement de 10% pour frais professionnels s’élève au total à environ 14,1 Md€, dont la moitié est concentrée dans le dernier dixième de la distribution (Tableau 24). Parmi les foyers qui bénéficient de l’abattement de 10%, l’effet moyen est de 1000 €, mais celui-ci croît de manière très marquée avec le revenu déclaré par UC. Lorsque l’on tient compte de la déduction des frais réels, le gain fiscal total lié à la déduction des frais professionnels s’élève à 19,8 Md€ (Tableau 25). Ce gain fiscal est également concentré dans le haut de la distribution, et confère un gain moyen par bénéficiaire plus élevé, de 1200€ sur l’ensemble de la distribution, étant entendu que seules les personnes y ayant intérêt optent pour l’abattement sur les frais réels. Malgré cette concentration, l’abattement pour frais professionnels permet d’appréhender de manière plus fine les capacités contributives réelles du foyer fiscal, en assurant la prise en compte de certaines charges incompressibles (à l’instar des charges familiales pour les mécanismes de quotient). Ce faisant, un tel mécanisme a pour effet de favoriser l’offre de travail en limitant le taux moyen d’imposition sur les traitements et salaires. Par ailleurs, les pensions de retraite bénéficient également d’un abattement de 10% qui s’applique à l’ensemble des pensions de retraite (régimes de base et complémentaires, pensions de retraite versées sous forme de capital). Pour les revenus 2023, le minimum de déduction s’élève à 422€ par membre du foyer titulaire d’une pension. Le gain fiscal est par ailleurs plafonné à 4 123€ pour l’ensemble des membres du foyer. Ce gain est réparti de la façon suivante (cf. Tableau 26) :
 
-#### Tableau n° 26 : Gain fiscal résultant de l’abattement de 10% sur les pensions de retraite, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p066-t404 pages=66 -->
-Tableau n° 26 : Gain fiscal résultant de l’abattement de 10% sur les pensions de retraite, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 26 : Gain fiscal résultant de l’abattement de 10% sur les pensions de retraite, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,15 +2059,14 @@ Tableau n° 26 : Gain fiscal résultant de l’abattement de 10% sur les pension
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,0 | 0,1 | 0,8 | 1,2 | 1,6 | 1,6 | 1,6 | 1,4 | 8,4 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de l’abattement de 10% sur les pensions de retraite retirent de cette déduction forfaitaire un gain fiscal de 900€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant de l’abattement de 10% sur les pensions de retraite représente environ 3,2‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de l’abattement de 10% sur les pensions de retraite retirent de cette déduction forfaitaire un gain fiscal de 900€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant de l’abattement de 10% sur les pensions de retraite représente environ 3,2‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+<!-- /tableau -->
 
 Le bénéfice total de ce dispositif s’élève à environ 4,6Md€, concentrés en quasi-totalité sur la moitié supérieure de la distribution des revenus. Parmi les foyers qui bénéficient de l’abattement de 10%, le gain moyen est de 500 €, mais celui-ci croît également avec le revenu déclaré par UC.
 
 <!-- p. 67 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 66 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 66 - -->
 
 L’indice de proportionnalité fait apparaître une concentration du gain fiscal sur les derniers dixièmes, moins importante que pour l’abattement pour frais professionnels. Un tel état de fait résulte essentiellement du niveau du plafonnement de l’abattement « retraites », significativement moins élevé que celui de l’abattement « frais professionnels ». Dans une moindre mesure, il est également lié à une moindre concentration des revenus de retraite dans le dernier dixième de la distribution, comparativement aux traitements et salaires.
 
@@ -2212,7 +2088,6 @@ Tout d’abord, il est notable que si certains de ces revenus exonérés sont r�
 
 <!-- p. 68 -->
 <!-- entete-page: 67 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 67 - -->
 
 Encadré n°9 – Le revenu fiscal de référence
 
@@ -2226,7 +2101,6 @@ PROPOSITION N°5 : Mettre en œuvre une réintégration systématique de l’int
 
 <!-- p. 69 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 68 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 68 - -->
 
 En fonction de leur répartition dans la distribution des revenus et du niveau de leur plafonnement, les différents régimes d’exonération peuvent ou non avoir une incidence sur la progressivité de l’imposition des revenus. Deux dispositifs d’ampleur significative seront analysés : les heures supplémentaires et complémentaires d’une part, et les primes « partage de la valeur » (PPV) d’autre part.
 
@@ -2238,7 +2112,6 @@ Les heures supplémentaires sont les heures de travail effectuées au-delà de l
 
 <!-- p. 70 -->
 <!-- entete-page: 69 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 69 - -->
 
 #### Nombre médian d’heures supplémentaires par salarié et par an
 
@@ -2276,22 +2149,19 @@ En outre, les salariés situés dans la moitié supérieure de la distribution t
 |  |  |  |
 | --- | --- | --- |
 | Inférieur au 1er quartile | Compris entre le 1er Compris entre la quartile et la médiane médiane et le 3e quartile | Supérieur au 3e quartile |
-<!-- /tableau -->
 
-Source : Déclaration sociale nominative, base SISSMO ; calculs Dares. Champ : France hors Mayotte, salariés dont le temps de travail est décompté en heures du secteur privé hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d’intérim. Note de lecture : Pour les salariés à temps complet situés dans le dernier quartile de la distribution, la somme des rémunérations moyennes brutes annuelles issues des heures supplémentaires représente 4 074€.
+- **Source** : Déclaration sociale nominative, base SISSMO ; calculs Dares. Champ : France hors Mayotte, salariés dont le temps de travail est décompté en heures du secteur privé hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d’intérim. Note de lecture : Pour les salariés à temps complet situés dans le dernier quartile de la distribution, la somme des rémunérations moyennes brutes annuelles issues des heures supplémentaires représente 4 074€.
+<!-- /tableau -->
 
 Ainsi, le montant moyen de rémunération exonérée déclaré par les salariés du dernier quartile avoisine le double de celui déclaré par les salariés du premier quartile. L’incidence en termes de progressivité de l’imposition de ce régime ne peut toutefois pas être mesurée sur la seule base des données fiscales, puisque s’agissant d’un revenu exonéré, les déclarations fiscales sont souvent incomplètes. En revanche, il est possible de compléter l’analyse menée jusque-là, en simulant l’effet en impôt associé à la défiscalisation des heures supplémentaires à l’aide des données de l’enquête sur les revenus fiscaux et sociaux (ERFS)
 
 <!-- p. 71 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 70 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 70 - -->
 
 \2019. Cette enquête détaille, pour une année donnée, les informations relatives à un échantillon d’environ 110 000 individus représentatifs des ménages résidant en logement ordinaire de France métropolitaine. Ces informations portent sur la configuration familiale, le statut d’activité sur l’année et les différentes sources de revenus. Pour pallier l’incomplétude des déclarations fiscales, des imputations statistiques portant sur les heures supplémentaires exonérées ont été introduites dans l’ERFS 2019. Dans les deux cas, l’imputation a été réalisée à l’aide d’un tirage stratifié des éligibles, s’appuyant sur des données issues de sources externes (taux de perception et montant moyen perçu), et sous contrainte d’une cible totale. Le tableau 27 rend compte de la répartition de la rémunération des heures supplémentaires. Il est notable que ce type de rémunération concerne en volume une partie très importante de la distribution des revenus. Néanmoins, la répartition du gain fiscal résultant de cette exonération apparaît plus concentrée. Pour la modéliser, il est nécessaire d’estimer le taux marginal moyen d’imposition des traitements et salaires (c’est-à-dire le taux d’imposition d’un supplément de salaire) par dixième de revenu déclaré par UC, à l’aide des données fiscales de la même année. En multipliant, pour chaque dixième de revenu déclaré par UC, le montant des heures supplémentaires exonérées déclarées par le taux marginal moyen d’imposition des salaires, on obtient le gain fiscal total du dixième. A cet égard, il apparaît que le gain est fortement croissant, et concentré sur la seconde moitié de la distribution des revenus (les trois derniers dixièmes en particulier).
 
-#### Tableau n° 27 : Gain fiscal résultant de l’exonération des heures supplémentaires (HS), par dixième de revenu déclaré par UC
-
 <!-- tableau id=p071-t416 pages=71 -->
-Tableau n° 27 : Gain fiscal résultant de l’exonération des heures supplémentaires (HS), par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 27 : Gain fiscal résultant de l’exonération des heures supplémentaires (HS), par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2305,13 +2175,12 @@ Tableau n° 27 : Gain fiscal résultant de l’exonération des heures suppléme
 | › Gain total du |  |  |  |  |  |  |  |  |  |  |  |
 | › | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,2 | 0,2 | 0,3 | 0,3 | 0,4 | 1,5 |
 | › dixième (Md€) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 pour le taux marginal moyen d’imposition, ERFS 2019 pour la répartition des heures supplémentaires Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux déclarant 1,2 Md€ de rémunération au titre des heures supplémentaires exonérées au total. En outre, l’exonération d’impôt sur le revenu applicable aux heures supplémentaires entraîne pour les ménages de ce dixième un gain fiscal total de 0,4 Md€ environ. Par conséquent, eu égard à la forte concentration de l’impôt sur le revenu, et au fait qu’une partie significative de la moitié inférieure de la distribution des revenus n’est pas assujettie à l’IR, le bénéfice de ce dispositif incitatif est par construction limité à certains contribuables dont le montant d’IR est suffisamment important.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 pour le taux marginal moyen d’imposition, ERFS 2019 pour la répartition des heures supplémentaires Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux déclarant 1,2 Md€ de rémunération au titre des heures supplémentaires exonérées au total. En outre, l’exonération d’impôt sur le revenu applicable aux heures supplémentaires entraîne pour les ménages de ce dixième un gain fiscal total de 0,4 Md€ environ. Par conséquent, eu égard à la forte concentration de l’impôt sur le revenu, et au fait qu’une partie significative de la moitié inférieure de la distribution des revenus n’est pas assujettie à l’IR, le bénéfice de ce dispositif incitatif est par construction limité à certains contribuables dont le montant d’IR est suffisamment important.
+<!-- /tableau -->
 
 <!-- p. 72 -->
 <!-- entete-page: 71 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 71 - -->
 
 De ce fait, les gains de pouvoir d’achat résultant d’un allègement des prélèvements obligatoires sur les heures supplémentaires ont un caractère en partie régressif. Ce régime d’exonération des heures supplémentaires et complémentaires a donc une incidence sur la progressivité de l’imposition des revenus puisqu’il profite davantage aux salariés situés dans la partie haute de la distribution. En outre, l’exonération des heures supplémentaires de l’assiette de l’impôt sur le revenu et des cotisations sociales n’apparaît pas non plus justifiée dans la littérature économique. Ainsi, Cahuc et Carcillo68 ont montré qu’on aurait assisté à une hausse du nombre d’heures déclarées sans impact significatif sur la durée du travail réellement travaillée, et donc à un pur effet d’aubaine fiscal, suite à la loi TEPA de 2007 qui prévoyait la défiscalisation des heures supplémentaires à l’impôt sur le revenu, leur non-assujettissement aux cotisations sociales et salariales et leur neutralisation dans le calcul des allègements généraux de cotisations sociales. Plusieurs travaux mettent également en évidence un effet plutôt négatif de la loi TEPA sur l’emploi. Le rapport de l’IGF (2011)69 sur les niches fiscales (qui avait attribué la note de 1 sur 3 à cette niche, c’est-à-dire efficace mais très peu efficiente) estimait que cette mesure avait un impact positif sur l’activité mais ambigu sur l’emploi lorsqu’elle n’était pas financée. En revanche, en prenant en compte le financement, l’évaluation de la mesure prédisait un impact négatif sur l’emploi et ambigu au mieux sur l’activité. De même, les travaux de Cochard et al. (2011)70 ou Heyer (2011)71 estiment un impact significatif et négatif de la loi TEPA sur l’emploi. Pour toutes ces raisons, il semble souhaitable de remettre en cause cette exonération, peu efficace sur le plan économique et préjudiciable pour les finances publiques ainsi que pour la progressivité de l’imposition des revenus.
 
@@ -2333,7 +2202,6 @@ La loi n° 2018-1213 du 24 décembre 2018 a introduit la prime exceptionnelle de
 
 <!-- p. 73 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 72 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 72 - -->
 
 -La prime est versée à un travailleur de la « deuxième ligne »72 (conducteur de véhicule, agent d’entretien, caissier, employé de libre-service...) si des mesures de revalorisation sont engagées ; - La prime est versée par un organisme d’intérêt général ; - La prime est versée à un travailleur handicapé d’un établissement ou service d’« aide par le travail ».
 
@@ -2343,7 +2211,6 @@ Depuis le 1er juillet 2022, ce dispositif a été remplacé par la prime « part
 
 <!-- p. 74 -->
 <!-- entete-page: 73 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 73 - -->
 
 Néanmoins, il apparaît que ce dispositif n’a pas fait l’objet d’une évaluation dans le cadre des débats budgétaires parlementaires au cours de sa période d’application. De la même manière, de nombreux dispositifs d’assiette (exonération des primes partage de la valeur, exonération des primes Covid, modifications apportées au barème kilométrique…) ne sont pas évalués de façon régulière, que ce soit du point de vue de leur coût, de leur efficience ou de la répartition de leurs bénéficiaires dans la distribution des revenus. Quant aux dispositifs considérés comme des dépenses fiscales, l’évaluation dont ils font l’objet est souvent circonscrite à la question du coût pour les finances publiques, sans considération pour des enjeux d’efficacité économique ou de progressivité de l’imposition. Or, en privant les décideurs d’un support en faveur du maintien ou de la suppression de ces dispositifs, l’absence d’évaluation régulière de nombreux mécanismes d’assiette (abattements, exonérations) fait peser un risque sur l’efficacité et la progressivité de l’imposition. Il semble donc opportun, pour l’ensemble de ces dispositifs, d’assurer une évaluation plus systématique de leur coût et de leur pertinence. Celle-ci pourrait par exemple prendre la forme d’une évaluation d’impact périodique, notamment pour les mécanismes les plus importants en coût budgétaire ou en nombre de bénéficiaires. Pour les dépenses fiscales, le cadre de cette évaluation périodique est précisé par l’article 7 de la loi du 18 décembre 2023 de programmation de finances publiques pour les années 2023 à 2027, qui prévoit que les dépenses fiscales ne peuvent être prorogées qu’ « à la condition d'avoir fait l'objet d'une évaluation, présentée par le Gouvernement au Parlement, des principales caractéristiques des bénéficiaires des mesures, qui précise l'efficacité et le coût de celles-ci ». Une telle évaluation est également nécessaire à la prorogation des dépenses sociales, ainsi que le précise l’article 21 de ce même texte. De telle dispositions gagneraient donc à être étendues à l’ensemble des mécanismes d’assiette.
 
@@ -2365,7 +2232,6 @@ Néanmoins, il apparaît que ce dispositif n’a pas fait l’objet d’une éva
 
 <!-- p. 75 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 74 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 74 - -->
 
 -De favoriser la préservation du patrimoine culturel, via le dispositif Malraux,75, ou la réduction d’impôt en cas de dons à des organisations culturelles ;
 
@@ -2373,10 +2239,8 @@ Néanmoins, il apparaît que ce dispositif n’a pas fait l’objet d’une éva
 
 En fonction de leur répartition dans la distribution des revenus et du niveau de leur plafonnement, ces différents dispositifs fiscaux peuvent ou non avoir une incidence sur la progressivité de l’imposition des revenus. A ce titre, la répartition du gain fiscal résultant de l’ensemble des réductions d’impôt détaillée dans le tableau 28 ci-dessous est particulièrement éclairante :
 
-#### Tableau n° 28 : Gain fiscal résultant de l’ensemble des réductions d’impôt, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p075-t244 pages=75 -->
-Tableau n° 28 : Gain fiscal résultant de l’ensemble des réductions d’impôt, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 28 : Gain fiscal résultant de l’ensemble des réductions d’impôt, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2395,9 +2259,9 @@ Tableau n° 28 : Gain fiscal résultant de l’ensemble des réductions d’imp�
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,0 | 0,0 | 0,2 | 0,5 | 0,9 | 1,3 | 1,6 | 2,1 | 6,5 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient des réductions d’impôt retirent de ce dispositif un gain fiscal de 2000€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant des RI représente environ 2,7‰ du revenu déclaré par UC du foyer fiscal en moyenne
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient des réductions d’impôt retirent de ce dispositif un gain fiscal de 2000€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant des RI représente environ 2,7‰ du revenu déclaré par UC du foyer fiscal en moyenne
+<!-- /tableau -->
 
 L’ensemble des réductions d’impôt permettent de réduire le montant d’impôt payé pour un gain total de 6,1 Md€ réparti entre 6,5 M de contribuables, mais plus de deux tiers de ce gain est concentré dans le dernier dixième, qui bénéficie en moyenne d’une réduction d’impôt de 2000 € par foyer. Aussi, les trois premiers dixièmes ne bénéficient pas du gain fiscal induit par les réductions d’impôt dans la mesure où ces foyers sont généralement non imposables. Un tel état de fait résulte de la conjonction de deux effets.
 
@@ -2407,7 +2271,6 @@ D’une part, du fait du caractère non restituable de ces dispositifs, la conce
 
 <!-- p. 76 -->
 <!-- entete-page: 75 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 75 - -->
 
 Or, s’agissant de dispositifs conçus avant tout dans une optique de subvention, il n’y a pas lieu de différencier les incitations à adopter un comportement en fonction du niveau d’impôt payé, et donc de revenu. A titre d’exemple, il ne semble pas y avoir lieu de limiter aux seuls ménages imposables les incitations aux dons à des associations caritatives. Par conséquent, dans le cas de politiques publiques à visée incitative, le recours à des dispositifs ouvrant droit à restitution comme les crédits d’impôt devrait à l’avenir être privilégié.
 
@@ -2423,16 +2286,13 @@ Ainsi, les dons aux associations ou aux organismes, exclus du plafonnement globa
 
 <!-- p. 77 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 76 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 76 - -->
 
 -Les dons aux organismes d’aide aux personnes en difficulté et aux associations cultuelles ouvrent droit à une réduction d’impôt égale à 75% des versements dans la limite de 1 000€ et 562€, respectivement. La fraction du don excédant ces plafonds ouvre droit à la réduction d’impôt de 66% dans les conditions de droit commun, autrement dit dans la limite de 20% du revenu imposable. L’éventuel excédent peut être reporté sur les cinq années suivantes et ouvre également droit à la réduction d’impôt.
 
 La répartition du gain fiscal résultant de la réduction d’impôt pour dons est détaillée dans le tableau 29 ci-dessous :
 
-#### Tableau n° 29 : Gain fiscal résultant de la réduction d’impôt pour dons, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p077-t253 pages=77 -->
-Tableau n° 29 : Gain fiscal résultant de la réduction d’impôt pour dons, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 29 : Gain fiscal résultant de la réduction d’impôt pour dons, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2448,18 +2308,15 @@ Tableau n° 29 : Gain fiscal résultant de la réduction d’impôt pour dons, p
 | ›› Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,2 | 0,5 | 0,8 | 1,1 | 1,4 | 4,2 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de la RI dons retirent de ce dispositif un gain fiscal de 600€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant de la RI dons représente environ 0,8‰ du revenu déclaré par UC du foyer fiscal en moyenne. La réduction d’impôt pour dons permet de diminuer l’impôt sur le revenu de 4,2 M de foyers pour un total de 1,5 Md€, avec une réduction moyenne par foyer de 400€ environ. Il apparaît, comme pour l’ensemble des réductions d’impôt, que le gain résultant de la réduction d’impôt pour dons est particulièrement concentré dans le haut de la distribution des revenus. A l’inverse, l’effet de ce dispositif est quasi nul sur la première moitié de la distribution, en raison de son caractère non restituable et de la composition de ces dixièmes qui sont constitués en grande partie de foyers non imposables. Afin de limiter son incidence sur la progressivité de l’imposition des revenus, la réduction d’impôt pour dons, dont l’objectif initial est d’aider les associations d’intérêt général, pourrait être davantage encadrée. En premier lieu, le plafonnement global, actuellement fonction du revenu imposable, pourrait être remplacé par un montant forfaitaire, comme cela est présentement le cas pour les dons aux partis politiques par exemple. En effet, le plafonnement tel qu’il est en vigueur aujourd’hui ne semble pas répondre à un objectif de politique publique clair, puisqu’il augmente en niveau avec le revenu imposable au barème du contribuable d’une part, mais est de fait complètement décorrélé des revenus soumis au PFU d’autre part, i.e., les revenus de capitaux mobiliers et les plus-values mobilières, largement détenus par des déciles supérieurs (cf. partie 3). La répartition des effets associés à un plafonnement à 10 000€ (à titre illustratif) de la réduction d’impôt pour dons est présentée dans le tableau 30 ci-dessous :
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient de la RI dons retirent de ce dispositif un gain fiscal de 600€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant de la RI dons représente environ 0,8‰ du revenu déclaré par UC du foyer fiscal en moyenne. La réduction d’impôt pour dons permet de diminuer l’impôt sur le revenu de 4,2 M de foyers pour un total de 1,5 Md€, avec une réduction moyenne par foyer de 400€ environ. Il apparaît, comme pour l’ensemble des réductions d’impôt, que le gain résultant de la réduction d’impôt pour dons est particulièrement concentré dans le haut de la distribution des revenus. A l’inverse, l’effet de ce dispositif est quasi nul sur la première moitié de la distribution, en raison de son caractère non restituable et de la composition de ces dixièmes qui sont constitués en grande partie de foyers non imposables. Afin de limiter son incidence sur la progressivité de l’imposition des revenus, la réduction d’impôt pour dons, dont l’objectif initial est d’aider les associations d’intérêt général, pourrait être davantage encadrée. En premier lieu, le plafonnement global, actuellement fonction du revenu imposable, pourrait être remplacé par un montant forfaitaire, comme cela est présentement le cas pour les dons aux partis politiques par exemple. En effet, le plafonnement tel qu’il est en vigueur aujourd’hui ne semble pas répondre à un objectif de politique publique clair, puisqu’il augmente en niveau avec le revenu imposable au barème du contribuable d’une part, mais est de fait complètement décorrélé des revenus soumis au PFU d’autre part, i.e., les revenus de capitaux mobiliers et les plus-values mobilières, largement détenus par des déciles supérieurs (cf. partie 3). La répartition des effets associés à un plafonnement à 10 000€ (à titre illustratif) de la réduction d’impôt pour dons est présentée dans le tableau 30 ci-dessous :
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 77 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 77 - -->
-
-#### Tableau n° 30 : Perte fiscale associée à un plafonnement de la réduction d’impôt pour dons à 10 000€, par dixième de revenu déclaré par UC
 
 <!-- tableau id=p078-t197 pages=78 -->
-Tableau n° 30 :  Perte fiscale associée à un plafonnement de la réduction d’impôt pour dons à 10 000€, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 30 :  Perte fiscale associée à un plafonnement de la réduction d’impôt pour dons à 10 000€, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2471,9 +2328,9 @@ Tableau n° 30 :  Perte fiscale associée à un plafonnement de la réduction d�
 | › UC (en ‰) |  |  |  |  |  |  |  |  |  |  |  |
 | › Nombre de foyers fiscaux impactés (en | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui sont impactés par un plafonnement de la RI pour dons à 10 000€ connaissent une perte fiscale totale de 0,4 Md€ . *L’indice de proportionnalité du gain fiscal de la moyenne de l’ensemble des foyers fiscaux exclut dans ce tableau le premier dixième qui comporte des valeurs extrêmes du fait de foyers fiscaux déclarant des revenus très faibles voire nuls bénéficiant de réductions d’impôts supérieures à ces revenus.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui sont impactés par un plafonnement de la RI pour dons à 10 000€ connaissent une perte fiscale totale de 0,4 Md€ . *L’indice de proportionnalité du gain fiscal de la moyenne de l’ensemble des foyers fiscaux exclut dans ce tableau le premier dixième qui comporte des valeurs extrêmes du fait de foyers fiscaux déclarant des revenus très faibles voire nuls bénéficiant de réductions d’impôts supérieures à ces revenus.
+<!-- /tableau -->
 
 Un tel niveau de plafonnement aurait pour effet d’entraîner un supplément de recettes fiscales d’environ 0,4 Md€, dont la charge serait exclusivement répartie sur les deux derniers dixièmes de la distribution des revenus. Par ailleurs, pour décorréler l’éligibilité aux réductions d’impôt du paiement de l’impôt, le principe de leur transformation en crédit d’impôt pourrait être étudié.
 
@@ -2481,7 +2338,6 @@ PROPOSITION N°9 : Encadrer via un plafonnement plus contraignant la réduction 
 
 <!-- p. 79 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 78 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 78 - -->
 
 #### 2.2.2.2. Du fait de leur caractère restituable, les crédits d’impôt n’ont au contraire pas de réelle incidence sur la progressivité de l’IR
 
@@ -2503,12 +2359,9 @@ Par conséquent, le gain fiscal résultant des crédits d’impôts semble répa
 
 <!-- p. 80 -->
 <!-- entete-page: 79 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 79 - -->
-
-#### Tableau n° 31 : Gain fiscal résultant de l’ensemble des crédits d’impôt, par dixième de revenu déclaré par UC
 
 <!-- tableau id=p080-t108 pages=80 -->
-Tableau n° 31 : Gain fiscal résultant de l’ensemble des crédits d’impôt, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 31 : Gain fiscal résultant de l’ensemble des crédits d’impôt, par dixième de revenu déclaré par UC
 
 | Décile | 0-10% | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2530,9 +2383,9 @@ Tableau n° 31 : Gain fiscal résultant de l’ensemble des crédits d’impôt,
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,1 | 0,3 | 0,5 | 0,6 | 0,6 | 0,8 | 0,9 | 1,1 | 1,3 | 1,9 | 6,5 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient des crédits d’impôt retirent de ce dispositif un gain fiscal de 1 700€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population de ce dixième (et non aux seuls bénéficiaires), le gain fiscal résultant des RI représente environ 1,1% du revenu déclaré par UC du foyer fiscal en moyenne. *L’indice de proportionnalité du gain fiscal de la moyenne de l’ensemble des foyers fiscaux exclut dans ce tableau le premier dixième qui comporte des valeurs extrêmes du fait de foyers fiscaux déclarant des revenus très faibles voire nuls bénéficiant de crédits d’impôt supérieurs à ces revenus.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient des crédits d’impôt retirent de ce dispositif un gain fiscal de 1 700€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population de ce dixième (et non aux seuls bénéficiaires), le gain fiscal résultant des RI représente environ 1,1% du revenu déclaré par UC du foyer fiscal en moyenne. *L’indice de proportionnalité du gain fiscal de la moyenne de l’ensemble des foyers fiscaux exclut dans ce tableau le premier dixième qui comporte des valeurs extrêmes du fait de foyers fiscaux déclarant des revenus très faibles voire nuls bénéficiant de crédits d’impôt supérieurs à ces revenus.
+<!-- /tableau -->
 
 Les crédits d’impôts les plus importants sont le crédit d’impôt « Services à la personne », qui représente un coût total pour les finances publiques de 5,2 Md€, et le crédit d’impôt pour garde d’enfants hors du domicile, qui représente 1,2 Md€78.
 
@@ -2550,16 +2403,13 @@ Le plafond de 12 000€ est porté à 15 000€ (ou 18 000€ dans les mêmes co
 
 <!-- p. 81 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 80 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 80 - -->
 
 Enfin, certaines dépenses afférentes aux petits travaux ouvrent droit au crédit d’impôt dans des limites spécifiques : 500€ par foyer fiscal pour « petit bricolage d’une durée maximale de deux heures », 3 000€ pour « assistance informatique et internet à domicile et 5 000€ pour « petits travaux de jardinage ». Les services éligibles sont énumérés à l’article D7231-1 du code du travail. Les dépenses engagées au titre des services à la personne ouvrent droit au crédit d’impôt sans égard pour la situation professionnelle de l’employeur ou de l’employé.
 
 Le Tableau 32 montre que le dernier dixième de la distribution des revenus déclarés par UC concentre près de la moitié du gain fiscal total du crédit d’impôt « Services à la personne ».  Toutefois, l’incidence sur la progressivité ainsi induite doit être mise en balance avec la double logique de politique publique visée par la mise en place du crédit d’impôt80 : celle de politique de l’emploi et celle de politique sociale de soutien aux publics fragiles. Le rapport de la Cour des Comptes consacré au soutien de l’Etat aux services à la personne81 souligne la multiplicité des objectifs de ce crédit d’impôt et son coût pour les finances publiques. Il recommande une réorganisation stratégique, impliquant une réflexion sur le rôle et l’efficacité des mécanismes de soutien en place. Pour plus de développements sur l’efficacité de ce dispositif, le lecteur peut se reporter au rapport particulier n°582.
 
-#### Tableau n° 32 : Gain fiscal résultant du crédit d’impôt services à la personne, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p081-t350 pages=81 -->
-Tableau n° 32 : Gain fiscal résultant du crédit d’impôt services à la personne, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 32 : Gain fiscal résultant du crédit d’impôt services à la personne, par dixième de revenu déclaré par UC
 
 | Décile | 0-10% | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2574,9 +2424,9 @@ Tableau n° 32 : Gain fiscal résultant du crédit d’impôt services à la per
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,1 | 0,1 | 0,2 | 0,3 | 0,3 | 0,3 | 0,4 | 0,5 | 0,7 | 1,3 | 4,3 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient du CI-SAP retirent de ce dispositif un gain fiscal de 1 800€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant du CI-SAP représente environ 3,7‰ du revenu déclaré par UC du foyer fiscal en moyenne.* L’indice de proportionnalité du gain fiscal de la moyenne de l’ensemble des foyers fiscaux exclut dans ce tableau le premier dixième qui comporte des valeurs extrêmes du fait de foyers fiscaux déclarant des revenus très faibles voire nuls bénéficiant de crédits d’impôt supérieurs à ces revenus.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient du CI-SAP retirent de ce dispositif un gain fiscal de 1 800€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant du CI-SAP représente environ 3,7‰ du revenu déclaré par UC du foyer fiscal en moyenne.* L’indice de proportionnalité du gain fiscal de la moyenne de l’ensemble des foyers fiscaux exclut dans ce tableau le premier dixième qui comporte des valeurs extrêmes du fait de foyers fiscaux déclarant des revenus très faibles voire nuls bénéficiant de crédits d’impôt supérieurs à ces revenus.
+<!-- /tableau -->
 
 [^80]: 80 Pour de plus amples développements sur ce sujet, le lecteur peut se reporter au rapport particulier n°5.
 
@@ -2586,7 +2436,6 @@ Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vi
 
 <!-- p. 82 -->
 <!-- entete-page: 81 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 81 - -->
 
 #### 2.2.2.2.2. Le crédit d’impôt pour garde d’enfants hors du domicile
 
@@ -2596,10 +2445,8 @@ L’enfant doit en revanche être gardé par une assistante maternelle agréée 
 
 Du fait de sa répartition dans la distribution des revenus, l’incidence sur la progressivité de l’imposition est assez limitée. Ce crédit d’impôt est ainsi moins concentré dans le haut de la distribution que le crédit d’impôt « Services à la personne » (cf. Tableau 33). Cela s’explique par le fait que les foyers fiscaux déclarant des enfants à charge sont assez équitablement répartis dans la distribution des revenus déclarés par UC (cf. Graphique 14, partie 2.1.2.2).
 
-#### Tableau n° 33 : Gain fiscal résultant du crédit d’impôt garde d’enfant, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p082-t341 pages=82 -->
-Tableau n° 33 : Gain fiscal résultant du crédit d’impôt garde d’enfant, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 33 : Gain fiscal résultant du crédit d’impôt garde d’enfant, par dixième de revenu déclaré par UC
 
 | Décile | 0-10% | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2616,15 +2463,14 @@ Tableau n° 33 : Gain fiscal résultant du crédit d’impôt garde d’enfant, 
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › | 0,0 | 0,1 | 0,1 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 1,8 |
 | › bénéficiaires (en M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient du CI-GEHD retirent de ce dispositif un gain fiscal de 1 000€ en moyenne. En outre, si l’on ’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant du CI-GEHD représente environ 1,2‰ du revenu déclaré par UC du foyer fiscal en moyenne. * L’indice de proportionnalité du gain fiscal de la moyenne de l’ensemble des foyers fiscaux exclut dans ce tableau le premier dixième qui comporte des valeurs extrêmes du fait de foyers fiscaux déclarant des revenus très faibles voire nuls bénéficiant de crédits d’impôt supérieurs à ces revenus. Pour plus de développements sur l’efficacité de ce dispositif, le lecteur peut se reporter au rapport particulier n°5.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient du CI-GEHD retirent de ce dispositif un gain fiscal de 1 000€ en moyenne. En outre, si l’on ’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant du CI-GEHD représente environ 1,2‰ du revenu déclaré par UC du foyer fiscal en moyenne. * L’indice de proportionnalité du gain fiscal de la moyenne de l’ensemble des foyers fiscaux exclut dans ce tableau le premier dixième qui comporte des valeurs extrêmes du fait de foyers fiscaux déclarant des revenus très faibles voire nuls bénéficiant de crédits d’impôt supérieurs à ces revenus. Pour plus de développements sur l’efficacité de ce dispositif, le lecteur peut se reporter au rapport particulier n°5.
+<!-- /tableau -->
 
 [^83]: 83 Article 200 quater B du CGI
 
 <!-- p. 83 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 82 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 82 - -->
 
 # 3. L’essentiel des limites à la progressivité de l’imposition se trouvent concentrées sur les extrema de la distribution des revenus
 
@@ -2642,7 +2488,6 @@ La question de l’acceptabilité d’un impôt soulève de nombreuses questions
 
 <!-- p. 84 -->
 <!-- entete-page: 83 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 83 - -->
 
 A ce titre, le graphique 23 montre que seuls 18 des 40 millions de foyers fiscaux, soit moins de 50% des ménages, sont effectivement imposés à l’IR sur leurs revenus 2023. Par définition, un foyer fiscal est imposable à l’IR si son impôt après réductions d’impôt est strictement positif. Dans le cas contraire, on dit qu’il est « non imposable ». Néanmoins, le fait qu’un ménage soit imposable ne signifie pas nécessairement qu’il sera imposé à l’IR. En effet, seuls les foyers imposables dont l’impôt après crédits d’impôt est positif seront effectivement imposés. C’est la raison pour laquelle une faible proportion de ménages sont imposables mais non imposés.
 
@@ -2684,7 +2529,6 @@ Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vi
 
 <!-- p. 85 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 84 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 84 - -->
 
 D’autres dispositifs spécifiques à l’entrée dans l’imposition des revenus tendent à minorer le nombre de contribuables effectivement imposés. D’une part, la décote constitue un mécanisme de réduction du montant de l’IR dû par les foyers situés à l’entrée du barème de l’IR. Ce dispositif procure une réduction de l’impôt payé :
 
@@ -2698,7 +2542,6 @@ Le fait qu’une majorité de contribuables ne soient pas imposables à l’IR p
 
 <!-- p. 86 -->
 <!-- entete-page: 85 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 85 - -->
 
 ### 3.1.3. La complexité de ces règles est à l’origine d’une perception erronée de la progressivité de l’imposition des revenus de la part des contribuables
 
@@ -2710,12 +2553,9 @@ Les deux éditions du baromètre des prélèvements obligatoires du CPO88 ont mo
 
 <!-- p. 87 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 86 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 86 - -->
-
-#### Tableau n° 34 : Gain fiscal associé à l’existence de la décote, par rapport à une situation contrefactuelle sans décote et avec un barème inchangé (en Md€)
 
 <!-- tableau id=p087-t108 pages=87 -->
-Tableau n° 34 :  Gain fiscal associé à l’existence de la décote, par rapport à une situation contrefactuelle sans décote et avec un barème inchangé (en Md€)
+- **Titre** : Tableau n° 34 :  Gain fiscal associé à l’existence de la décote, par rapport à une situation contrefactuelle sans décote et avec un barème inchangé (en Md€)
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2732,9 +2572,9 @@ Tableau n° 34 :  Gain fiscal associé à l’existence de la décote, par rappo
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 | › | 0,0 | 0,0 | 1,0 | 2,6 | 3,5 | 3,9 | 3,9 | 3,1 | 0,2 | 0,2 | 19,1 |
 | › bénéficiaires (en M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les 0,2 M de foyers fiscaux qui bénéficient de la décote retirent de ce dispositif un gain fiscal de 400€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant de la décote représente environ 0,0% du revenu déclaré par UC du foyer fiscal en moyenne.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les 0,2 M de foyers fiscaux qui bénéficient de la décote retirent de ce dispositif un gain fiscal de 400€ en moyenne. En outre, si l’on s’intéresse cette fois à l’ensemble de la population (et non aux seuls bénéficiaires), le gain fiscal résultant de la décote représente environ 0,0% du revenu déclaré par UC du foyer fiscal en moyenne.
+<!-- /tableau -->
 
 Dans son fonctionnement, la décote repose sur deux paramètres principaux (Cf Tableau 35) :
 
@@ -2754,27 +2594,22 @@ Initialement fixé à 1, ce coefficient est resté stable jusqu’en 2002, lorsq
 
 <!-- p. 88 -->
 <!-- entete-page: 87 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 87 - -->
-
-#### Tableau n° 35 : Tableau de calcul de la décote
 
 <!-- tableau id=p088-t094 pages=88 -->
-Tableau n° 35 : Tableau de calcul de la décote
+- **Titre** : Tableau n° 35 : Tableau de calcul de la décote
 
 | Imposition individuelle |  | Imposition commune |
 | --- | --- | --- |
 | 𝑑é𝑐𝑜𝑡𝑒 = 873 −𝐼𝑅 × 45,25% 𝑏𝑎𝑟è𝑚𝑒 | 𝑑é𝑐𝑜𝑡𝑒 = 1 444 −𝐼𝑅 × 45,25% 𝑏𝑎𝑟è𝑚𝑒 |  |
 | › 𝐼𝑅 = max(0; (1 + 45,25%) × 𝐼𝑅 𝑑é𝑐𝑜𝑡𝑒 𝑏𝑎𝑟è𝑚𝑒 −873) = max (0; 𝐼𝑅 −𝑑é𝑐𝑜𝑡𝑒) 𝑏𝑎𝑟è𝑚𝑒 | 𝐼𝑅 = max (0; (1 + 45,25%) 𝑑é𝑐𝑜𝑡𝑒 × 𝐼𝑅 −1 444) 𝑏𝑎𝑟è𝑚𝑒 = max(0; 𝐼𝑅 −𝑑é𝑐𝑜𝑡𝑒) 𝑏𝑎𝑟è𝑚𝑒 |  |
-<!-- /tableau -->
 
-Source : www.economie.gouv.fr Comme le soulignent Trannoy et Pacifico (2015)91, la décote entraîne deux effets distincts :
+- **Source** : www.economie.gouv.fr Comme le soulignent Trannoy et Pacifico (2015)91, la décote entraîne deux effets distincts :
+<!-- /tableau -->
 
 -D’une part, à titre principal, elle permet d’exonérer d’IR les foyers fiscaux dont le gain fiscal de la décote est supérieur au montant de l’impôt avant décote ; - D’autre part, à titre incident, elle a pour effet de créer une nouvelle première tranche d’imposition implicite, dont le seuil d’entrée est plus élevé que la première tranche du barème apparent, mais dont le taux marginal est plus élevé que dans le barème apparent (cf. Tableau 36).
 
-#### Tableau n° 36 : Barème de l’IR en 2024 sur les revenus 2023, pour un célibataire (apparent et après prise en compte de la décote et de la contribution exceptionnelle sur les hauts revenus)
-
 <!-- tableau id=p088-t365 pages=88 -->
-Tableau n° 36 : Barème de l’IR en 2024 sur les revenus 2023, pour un célibataire (apparent et après prise en compte de la décote et de la contribution exceptionnelle sur les hauts revenus)
+- **Titre** : Tableau n° 36 : Barème de l’IR en 2024 sur les revenus 2023, pour un célibataire (apparent et après prise en compte de la décote et de la contribution exceptionnelle sur les hauts revenus)
 
 | Barème apparent › Tranche de revenu annuel | Barème apparent › Taux marginal d'imposition | Barème réel › Tranche de revenu annuel | Barème réel › Taux marginal d'imposition |
 | --- | --- | --- | --- |
@@ -2785,15 +2620,14 @@ Tableau n° 36 : Barème de l’IR en 2024 sur les revenus 2023, pour un céliba
 | › Au-delà de 177 107€ | 45% | De 177 107€ à 250 000€ | 45% |
 |  |  | De 250 001€ à 500 000€ | 48% |
 |  |  | Au-delà de 500 000€ | 49% |
-<!-- /tableau -->
 
-Source : Calcul des rapporteurs Par conséquent, la décote, alors qu’elle a pour but de diminuer le nombre de contribuables imposés à l’IR, introduit une modification dans le profil des taux marginaux à l’entrée dans l’imposition, dont la forme est décrite par les graphiques 24 et 25.
+- **Source** : Calcul des rapporteurs Par conséquent, la décote, alors qu’elle a pour but de diminuer le nombre de contribuables imposés à l’IR, introduit une modification dans le profil des taux marginaux à l’entrée dans l’imposition, dont la forme est décrite par les graphiques 24 et 25.
+<!-- /tableau -->
 
 [^91]: 91 Trannoy et Pacifico (2015), « Abandonner la décote, cette congère fiscale », IDEP Analyses
 
 <!-- p. 89 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 88 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 88 - -->
 
 #### Impôt sur le revenu avant et après décote pour un contribuable célibataire
 
@@ -2869,7 +2703,6 @@ Source : Calcul des rapporteurs L’étendue de cette nouvelle première tranche
 
 <!-- p. 90 -->
 <!-- entete-page: 89 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 89 - -->
 
 A cet égard, Lardeux (2021)92 a démontré que les spécificités que sont le barème par tranche, la décote et le minimum de mise en recouvrement créent effectivement une confusion entre deux seuils apparents du point de vue du contribuable. Cette étude, qui a examiné les réactions comportementales des foyers fiscaux au seuil d’entrée dans l’impôt sur le revenu, a mis en évidence la complexité des règles qui ne permet pas aux contribuables de correctement appréhender leur niveau d’imposition. En particulier, la décote créerait une confusion entre deux seuils apparents du point de vue du contribuable : le seuil effectif d’imposition et un seuil d’imposition illusoire. Du fait de cette erreur de perception, certains contribuables croient avoir intérêt à ajuster leur revenu imposable de sorte à se situer en deçà du seuil illusoire dès lors qu'un euro de revenu brut est perçu comme pouvant conduire à une entrée dans l’imposition, voire une perte de revenu nette en raison de la perte du bénéfice de minima sociaux ou du taux réduit de CSG. En s’appuyant sur les données fiscales exhaustives issues de la base POTE, l’étude met en évidence un phénomène de concentration d’un nombre significatif de contribuables au niveau des seuils de basculement perçus des taux marginaux, et non au niveau des seuils réels, manifestant une sous-optimisation de la part des contribuables. Ce phénomène est possiblement alimenté par la confusion répandue entre taux marginal et taux moyen d’imposition, qui entretient la perception d’un effet de seuil illusoire. Ainsi, le degré de complexité des dispositifs fiscaux sur l’imposition sur les revenus constitue un frein à leur bonne compréhension par les contribuables et à leur appropriation par ceux-ci. C’est ce que révèle la comparaison réalisée par Abeler et Jäger (2015)93 du comportement de deux groupes de contribuables exposés à deux modèles théoriques d’imposition sur les revenus. A l’issue de cette expérience, les contribuables exposés à un système fiscal complexe tendaient à payer une surcharge d’imposition par rapport aux contribuables se situant dans un système fiscal simple, du fait de leur mauvaise compréhension des règles applicables94. Aux États-Unis, la perte du bénéfice du dispositif de « Child Tax Credit » par les ménages au 1er janvier de l’année suivant celle où leur enfant atteint l’âge de 17 ans, étudiée par Feldman et al. (2016)95, illustre en pratique un cas fréquent d’incompréhension d’évolution de la situation fiscale des contribuables. Les ménages du groupe test de leur étude échouent ainsi, en moyenne, à anticiper la perte du crédit d’impôt au 1er janvier de l’année, mais remarquent une augmentation de leur revenu fiscal imposable dans les premiers mois de cette année et, en conséquence, réduisent les taux d’imposition déclarés pour répondre à cette perte de crédit d’impôt. Ces mésestimations apparaissent plus fréquentes pour les ménages se situant en bas de la distribution des revenus. La complexité rencontrée par les contribuables face à des effets de seuil provoque ainsi une compréhension souvent faussée du système fiscal.
 
@@ -2881,7 +2714,6 @@ A cet égard, Lardeux (2021)92 a démontré que les spécificités que sont le b
 
 <!-- p. 91 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 90 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 90 - -->
 
 Or, les études menées sur le sujet mettent en évidence un lien entre la bonne compréhension du système fiscal et de l’utilisation des recettes fiscales, et le niveau de consentement des contribuables à l’imposition et d’adhésion aux objectifs qu’il poursuit. Ainsi, parmi les personnes interrogées dans le cadre du « Baromètre des prélèvements fiscaux et sociaux en France » de 2023 du CPO96, le groupe ayant été exposé au visionnage d’une vidéo explicative sur le contrôle de l’usage des deniers publics est apparu satisfait à 37%, contre 32% en moyenne pour le groupe n’ayant pas fait l’objet de ce traitement. Ce phénomène a également été analysé aux Etats-Unis par Stantcheva (2021)97 en ce qui concerne plus spécifiquement l’impôt sur les revenus, qui révèle que l’effet des vidéos explicatives sur le groupe de traitement renforce l’adhésion de ce groupe à un système d’imposition progressif sur les revenus, à la fois chez les électeurs Démocrates et Républicains.
 
@@ -2933,16 +2765,13 @@ Source : Calcul des rapporteurs
 
 <!-- p. 92 -->
 <!-- entete-page: 91 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 91 - -->
 
 Cette situation, sans même prendre en compte l’interaction avec d’autres dispositifs comme les taux réduits de CSG ou les minima sociaux, constitue une atteinte, certes marginale, mais bien réelle, à la progressivité de l’imposition des revenus. En brouillant les incitations à l’activité tout en créant un barème dont les taux marginaux ne sont pas toujours progressifs, la décote semble nuire à la lisibilité et à l’efficacité de l’imposition du revenu des personnes physiques. Une réforme visant à intégrer la logique de la décote – à savoir un seuil d’entrée dans l’imposition plus élevé, mais à un taux marginal plus élevé – pourrait en cela être envisagée, afin d’améliorer la compréhension et l’adhésion collective à l’imposition. Dans une perspective de neutralité budgétaire, il est toutefois notable qu’une telle réforme déployée à coût nul pour les finances publiques entraînerait a priori des effets redistributifs impliquant des perdants (les personnes en situation de concubinage) et des gagnants (les couples mariés ou pacsés), eu égard à la conjugalisation partielle de la décote. A titre d’exemple, le tableau 37 ci-dessous représente la ventilation des perdants et des gagnants en cas de suppression de la décote, compensée par :
 
 -Un décalage de l’entrée dans le barème à 16 762€, soit le seuil de l’entrée dans l’impôt du barème réel avec décote ; - Une hausse du taux marginal de la première tranche à 17% ;
 
-#### Tableau n° 37 : Incidence d’une réforme combinant suppression de la décote, recul du seuil d’entrée dans l’impôt et hausse du taux marginal de la première tranche à 17%
-
 <!-- tableau id=p092-t364 pages=92 -->
-Tableau n° 37 : Incidence d’une réforme combinant suppression de la décote, recul du seuil d’entrée dans l’impôt et hausse du taux marginal de la première tranche à 17%
+- **Titre** : Tableau n° 37 : Incidence d’une réforme combinant suppression de la décote, recul du seuil d’entrée dans l’impôt et hausse du taux marginal de la première tranche à 17%
 
 | Décile | 0-10% | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2956,18 +2785,15 @@ Tableau n° 37 : Incidence d’une réforme combinant suppression de la décote,
 | Nombre de |  |  |  |  |  |  |  |  |  |  |  |
 |  | 0,0 | 0,0 | 0,0 | 0,0 | 1,4 | 1,8 | 1,8 | 1,9 | 2,8 | 3,8 | 13,4 |
 | perdants (en M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, la réforme décrite ferait 0,1 M de gagnants, 3,8 M de perdants, et se traduirait par une perte fiscale totale de 0,7 Md€ pour ce dixième. Une réforme assise sur de tels paramètres aurait un impact sur environ 19,4 millions de foyers fiscaux, pour 6 millions de gagnants (essentiellement des couples et des parents isolés bénéficiaires de la décote) et 13,4 millions de perdants (essentiellement des foyers fiscaux ne bénéficiant pas de la décote, et des célibataires sans enfant en bénéficiant). Au total, le cumul des gains et des pertes atteint 0,8 Md€ de recettes fiscales en moins pour les finances publiques. Il atteindrait jusqu’à 2,8 Md€ en moins, en cas de passage à 16% (et non 17%) du taux marginal de la première tranche. En cas de passage de cette première tranche à 18% au lieu de 17%, cela se traduirait au contraire par un gain de 1,2 Md€ pour les finances publiques. En cas d’impossibilité à mettre en œuvre une telle suppression, une solution a minima consisterait à conjugaliser totalement le mécanisme de décote, en déplaçant le plafond de la décote pour un couple à un niveau égal au double du plafond pour un célibataire (soit 2 x 1 929€ = 3 858€). Une telle mesure, qui bénéficierait à 4,9 millions de foyers fiscaux essentiellement situés dans les dixièmes 6 à 9, représenterait environ 1,3 Md€ de coût supplémentaire pour les finances publiques (Cf. Tableau 38).
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, la réforme décrite ferait 0,1 M de gagnants, 3,8 M de perdants, et se traduirait par une perte fiscale totale de 0,7 Md€ pour ce dixième. Une réforme assise sur de tels paramètres aurait un impact sur environ 19,4 millions de foyers fiscaux, pour 6 millions de gagnants (essentiellement des couples et des parents isolés bénéficiaires de la décote) et 13,4 millions de perdants (essentiellement des foyers fiscaux ne bénéficiant pas de la décote, et des célibataires sans enfant en bénéficiant). Au total, le cumul des gains et des pertes atteint 0,8 Md€ de recettes fiscales en moins pour les finances publiques. Il atteindrait jusqu’à 2,8 Md€ en moins, en cas de passage à 16% (et non 17%) du taux marginal de la première tranche. En cas de passage de cette première tranche à 18% au lieu de 17%, cela se traduirait au contraire par un gain de 1,2 Md€ pour les finances publiques. En cas d’impossibilité à mettre en œuvre une telle suppression, une solution a minima consisterait à conjugaliser totalement le mécanisme de décote, en déplaçant le plafond de la décote pour un couple à un niveau égal au double du plafond pour un célibataire (soit 2 x 1 929€ = 3 858€). Une telle mesure, qui bénéficierait à 4,9 millions de foyers fiscaux essentiellement situés dans les dixièmes 6 à 9, représenterait environ 1,3 Md€ de coût supplémentaire pour les finances publiques (Cf. Tableau 38).
+<!-- /tableau -->
 
 <!-- p. 93 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 92 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 92 - -->
-
-#### Tableau n° 38 : Incidence d’une réforme visant à conjugaliser la décote
 
 <!-- tableau id=p093-t145 pages=93 -->
-Tableau n° 38 : Incidence d’une réforme visant à conjugaliser la décote
+- **Titre** : Tableau n° 38 : Incidence d’une réforme visant à conjugaliser la décote
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2978,9 +2804,9 @@ Tableau n° 38 : Incidence d’une réforme visant à conjugaliser la décote
 | Nombre de gagnants |  |  |  |  |  |  |  |  |  |  |  |
 |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,5 | 1,3 | 1,7 | 1,2 | 0,1 | 4,9 |
 | (en M) |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, la réforme décrite ferait 0,1 M de gagnants, et se traduirait par une perte fiscale totale de 0,1 Md€ pour ce dixième.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, la réforme décrite ferait 0,1 M de gagnants, et se traduirait par une perte fiscale totale de 0,1 Md€ pour ce dixième.
+<!-- /tableau -->
 
 #### PROPOSITION N°10 : Supprimer le mécanisme de décote, en compensant cet effet par un décalage de l’entrée dans le barème mais à un taux marginal plus élevé.
 
@@ -3006,7 +2832,6 @@ Cet accroissement s’accompagne d’une forte concentration du patrimoine, comm
 
 <!-- p. 94 -->
 <!-- entete-page: 93 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 93 - -->
 
 #### 3.2.1.1. La concentration du patrimoine se traduit par un fort accroissement de la proportion des revenus du capital dans les revenus du dernier dixième de la distribution des revenus
 
@@ -3032,23 +2857,20 @@ sur le revenu, ce qui n’est pas le cas pour les autres revenus présentés ci-
 
 Les masses de ces différents revenus déclarés en 2023 sont présentées dans le tableau 39 ci-dessous :
 
-#### Tableau n° 39 : Masse totale déclarée par type de revenu
-
 <!-- tableau id=p094-t501 pages=94 -->
-Tableau n° 39 : Masse totale déclarée par type de revenu
+- **Titre** : Tableau n° 39 : Masse totale déclarée par type de revenu
 
 | Salaires | Remplacement | Indépendants | Capital |
 | --- | --- | --- | --- |
 | 841 Md€ | 411 Md€ | 84 Md€ | 138 Md€ |
-<!-- /tableau -->
 
-Source : Modèle de microsimulation de l’impôt sur le revenu de la DG Trésor, échantillon Felin 2019 vieillis pour 2023. Note de lecture : La masse totale des revenus des indépendants représente 84 Md€.
+- **Source** : Modèle de microsimulation de l’impôt sur le revenu de la DG Trésor, échantillon Felin 2019 vieillis pour 2023. Note de lecture : La masse totale des revenus des indépendants représente 84 Md€.
+<!-- /tableau -->
 
 Sur la base de ces mêmes données, il est possible de proposer une ventilation de ces masses de revenu par dixième de revenu déclaré par UC. Cette ventilation est présentée dans les graphiques 27 à 29 ci-dessous.
 
 <!-- p. 95 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 94 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 94 - -->
 
 #### Masses de revenus déclarés par catégorie, par dixième de revenu déclaré par UC (Md€)
 
@@ -3116,7 +2938,6 @@ Source : : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 
 
 <!-- p. 96 -->
 <!-- entete-page: 95 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 95 - -->
 
 La concentration des revenus du capital se traduit également par une plus forte proportion de foyers fiscaux dont la source principale de revenus (définie comme la source de revenus déclarés dont le montant est le plus important parmi les salaires, les revenus de remplacement, les revenus du capital et les revenus des indépendants) provient des revenus du capital ou des indépendants, comme le montre le graphique 29 ci-dessous. Ainsi, alors que la proportion de foyers fiscaux dont la source principale de revenus provient du capital est négligeable sur les neuf premiers dixièmes, elle atteint 8% sur le 10e décile. Cette proportion atteint 12% pour le dernier vingtième des revenus déclarés par UC, et jusqu’à 30% pour le dernier centième.
 
@@ -3165,12 +2986,9 @@ L’analyse des revenus déclarés moyens par catégorie de revenus (cf. Tableau
 
 <!-- p. 97 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 96 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 96 - -->
-
-#### Tableau n° 40 : Revenu déclaré moyen, par dixième de revenu déclaré par UC (milliers d’euros)
 
 <!-- tableau id=p097-t108 pages=97 -->
-Tableau n° 40 : Revenu déclaré moyen, par dixième de revenu déclaré par UC (milliers d’euros)
+- **Titre** : Tableau n° 40 : Revenu déclaré moyen, par dixième de revenu déclaré par UC (milliers d’euros)
 
 |  | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 95- | 99- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3192,15 +3010,14 @@ Tableau n° 40 : Revenu déclaré moyen, par dixième de revenu déclaré par UC
 | Nombre de |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 0,4 | 0,8 | 1,2 | 1,4 | 1,5 | 1,7 | 2,0 | 2,3 | 2,6 | 3,2 | 1,7 | 0,4 |
 | déclarants (en M) |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Les 2,6 M de foyers déclarant des salaires au sein du 5ème dixième de revenu déclaré par UC déclarent un salaire annuel moyen de 23 600€. Le salaire moyen est calculé sur les seuls foyers déclarant des salaires.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Les 2,6 M de foyers déclarant des salaires au sein du 5ème dixième de revenu déclaré par UC déclarent un salaire annuel moyen de 23 600€. Le salaire moyen est calculé sur les seuls foyers déclarant des salaires.
+<!-- /tableau -->
 
 En observant de façon plus approfondie, il apparaît que les revenus du capital ne sont pas répartis de manière uniforme au sein du 10e décile. Ainsi, si les graphiques précédents ont montré que les revenus du capital deviennent la source principale de revenus au sein du dernier centième de la distribution des revenus, ce constat n’est en réalité vérifié qu’à partir des deux derniers millièmes de la distribution des revenus déclarés par UC (cf. graphiques 30 et 31). Pour le vérifier, il est nécessaire de s’appuyer sur l’ensemble exhaustif des déclarations fiscales, rassemblées au sein de la base POTE 2021. Ces graphiques illustrent la croissance continue de la part des revenus du capital à mesure que l’on s’élève dans le dernier dixième de la distribution des revenus. Ainsi, parmi les 0,01% de foyers fiscaux avec les revenus déclarés par UC les plus élevés, la part des revenus du capital atteint plus de 86%.
 
 <!-- p. 98 -->
 <!-- entete-page: 97 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 97 - -->
 
 #### Revenus déclarés par millième de revenu déclaré par UC dans le dernier centième de la distribution des revenus
 
@@ -3288,7 +3105,6 @@ Dans un contexte de concentration du patrimoine, la fiscalité qui s’y appliqu
 
 <!-- p. 99 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 98 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 98 - -->
 
 -L’imposition de la détention du patrimoine : impôt sur la fortune immobilière, taxe foncière, taxe sur les logements vacants… - L’imposition sur les transferts du patrimoine (du côté du bénéficiaire) : à titre gratuit en cas de donation ou succession (droits de mutation à titre gratuit) ou dans le cadre d’une transaction (droits de mutation à titre obligatoire) ; - L’imposition sur les revenus générés par le patrimoine : cela inclut principalement les revenus des capitaux mobiliers (dividendes, intérêts…), les revenus fonciers (loyers…) et les plus-values (mobilières ou immobilières). C’est ce levier d’imposition qui fait l’objet d’une analyse dans le présent rapport.
 
@@ -3310,14 +3126,11 @@ La mise en place du PFU vise à remplir trois objectifs principaux :
 
 <!-- p. 100 -->
 <!-- entete-page: 99 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 99 - -->
 
 Du strict point de vue de la progressivité, toutes choses égales par ailleurs et notamment sans tenir compte des justifications de cette réforme en termes de concurrence fiscale et de compétitivité économique, un régime d’imposition plus favorable aux revenus du capital qu’aux revenus d’activité tend à favoriser les ménages des déciles supérieurs de la distribution des revenus. En d’autres termes, en l’absence de tout effet de comportement, l’assujettissement des revenus du capital au prélèvement forfaitaire unique plutôt qu’au barème de l’IR entraîne une réduction de l’impôt payé, correspondant à un gain fiscal pour les foyers fiscaux concernés. Ce gain fiscal est ventilé de la façon suivante (cf. Tableau 41) :
 
-#### Tableau n° 41 : Gain fiscal résultant de l’imposition des revenus du capital mobilier 2023 au PFU plutôt qu’au barème, par dixième de revenu déclaré par UC
-
 <!-- tableau id=p100-t223 pages=100 -->
-Tableau n° 41 : Gain fiscal résultant de l’imposition des revenus du capital mobilier 2023 au PFU plutôt qu’au barème, par dixième de revenu déclaré par UC
+- **Titre** : Tableau n° 41 : Gain fiscal résultant de l’imposition des revenus du capital mobilier 2023 au PFU plutôt qu’au barème, par dixième de revenu déclaré par UC
 
 | Décile | 0- | 10- | 20- | 30- | 40- | 50- | 60- | 70- | 80- | 90- | 99- | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3334,9 +3147,9 @@ Tableau n° 41 : Gain fiscal résultant de l’imposition des revenus du capital
 | › Nombre de |  |  |  |  |  |  |  |  |  |  |  |  |
 | › bénéficiaires (en | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,3 | 0,6 | 0,8 | 1,3 | 2,3 | 0,3 | 5,4 |
 | M) |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient du PFU retirent de ce mode d’imposition un gain fiscal de 3 700€ en moyenne par rapport à une situation de barémisation. En outre, si l’on s’intéresse cette fois à l’ensemble du dixième (et non aux seuls bénéficiaires), le gain fiscal résultant de l’imposition des revenus du capital au PFU représente environ 5,0‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+- **Source** : Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vieilli avec les revenus de 2023 Note de lecture : Parmi les 10% des ménages avec les revenus déclarés par UC les plus élevés, les foyers fiscaux qui bénéficient du PFU retirent de ce mode d’imposition un gain fiscal de 3 700€ en moyenne par rapport à une situation de barémisation. En outre, si l’on s’intéresse cette fois à l’ensemble du dixième (et non aux seuls bénéficiaires), le gain fiscal résultant de l’imposition des revenus du capital au PFU représente environ 5,0‰ du revenu déclaré par UC du foyer fiscal en moyenne.
+<!-- /tableau -->
 
 Il apparaît, à la lumière du tableau 41, que l’imposition des revenus du capital au PFU entraîne, toutes choses égales par ailleurs, un gain fiscal total de 8,7 Md€ pour les contribuables par rapport à une imposition de ces mêmes revenus au barème. Ce gain fiscal apparaît de manière logique extrêmement concentré sur le dernier dixième de la distribution, et notamment sur le dernier centile des revenus déclarés par UC, qui totalise à lui seul un gain de 8,0 Md€ lié à la mise en place du PFU.
 
@@ -3344,7 +3157,6 @@ Néanmoins, il est impératif à ce stade de préciser qu’une telle estimation
 
 <!-- p. 101 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 100 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 100 - -->
 
 Or, comme l’a amplement documenté la littérature économique à ce sujet104 cette hypothèse ne s’est pas vérifiée au cours de la décennie passée.
 
@@ -3372,7 +3184,6 @@ En parallèle de ce régime général applicable aux plus-values et revenus des 
 
 <!-- p. 102 -->
 <!-- entete-page: 101 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 101 - -->
 
 -Des revenus issus de la location meublée non professionnelle qui peuvent bénéficier, dans le cadre du régime micro-BIC, d’un abattement de 50% malgré un assujettissement au barème ; - Des plus-values immobilières (PVI), qui bénéficient dans plusieurs cas d’exonérations totales ou partielles, notamment en cas de vente de la résidence principale ; - Des revenus issus des livrets réglementés (livret A, livret de développement durable et solidaire (LDDS), livret d’épargne populaire (LEP)…), qui sont pour l’essentiel exonérés d’IR et de prélèvements sociaux ; - Etc.
 
@@ -3406,7 +3217,6 @@ Source: Modèle de micro-simulation de la DG Trésor, Echantillon FELIN 2019 vie
 
 <!-- p. 103 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 102 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 102 - -->
 
 #### Composition des revenus du capital déclarés*, par dixième de revenu déclaré par UC (en Md€)
 
@@ -3490,7 +3300,6 @@ Plusieurs faits saillants ses dégagent de ces graphiques :
 
 <!-- p. 104 -->
 <!-- entete-page: 103 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 103 - -->
 
 Eu égard à l’ampleur de ces revenus dans la composition des revenus des foyers fiscaux, le régime fiscal applicable à ces différents types de revenus revêt lui aussi un enjeu important du point de vue de la progressivité de l’imposition. Il importe donc les analyser un par un.
 
@@ -3506,7 +3315,6 @@ Si l’uniformisation accrue de la taxation des revenus du patrimoine, via un as
 
 <!-- p. 105 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 104 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 104 - -->
 
 #### Revenus fonciers, par dixième de revenu déclaré par UC (en M€)
 
@@ -3542,7 +3350,6 @@ En outre, même en supposant que le régime fiscal des revenus fonciers soit plu
 
 <!-- p. 106 -->
 <!-- entete-page: 105 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 105 - -->
 
 #### Revenus issus de la location meublée, par dixième de revenu déclaré par UC (en M€)
 
@@ -3580,7 +3387,6 @@ Coûteux pour les finances publiques et limitant la progressivité de l’imposi
 
 <!-- p. 107 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 106 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 106 - -->
 
 #### Répartition de l’origine des revenus locatifs, par dixième de revenu déclaré par UC (en M€)
 
@@ -3627,12 +3433,9 @@ Défini comme le revenu issu de la différence entre le prix de vente et le prix
 
 <!-- p. 108 -->
 <!-- entete-page: 107 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 107 - -->
-
-#### Tableau n° 42 : Barème de la surtaxe à l’IR des plus-values immobilières élevées imposables
 
 <!-- tableau id=p108-t107 pages=108 -->
-Tableau n° 42 : Barème de la surtaxe à l’IR des plus-values immobilières élevées imposables
+- **Titre** : Tableau n° 42 : Barème de la surtaxe à l’IR des plus-values immobilières élevées imposables
 
 | Montant de la plus-value imposable | Montant de base de l'IR + › Prélèvements sociaux | Montant de la surtaxe |
 | --- | --- | --- |
@@ -3647,9 +3450,9 @@ Tableau n° 42 : Barème de la surtaxe à l’IR des plus-values immobilières �
 | De 210 001€ à 250 000€ | 36,2% * PV | 5% PV |
 | De 250 001€ à 260 000€ | 36,2% * PV | 6% PV - (260 000 - PV) * 25/100 |
 | Supérieur à 260 001€ | 36,2% * PV | 6% PV |
-<!-- /tableau -->
 
-Source : Bulletin officiel des finances publiques
+- **Source** : Bulletin officiel des finances publiques
+<!-- /tableau -->
 
 Ce régime fiscal d’imposition est complété par des abattements pour durée de détention, dont les taux sont fixés de la façon suivante (cf. Graphique 38) :
 
@@ -3657,7 +3460,6 @@ Ce régime fiscal d’imposition est complété par des abattements pour durée 
 
 <!-- p. 109 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 108 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 108 - -->
 
 #### Evolution du taux d’imposition à l’IR et aux prélèvements sociaux d’une plus-value immobilière assujettie en fonction de la durée de détention, dans la situation actuelle et en cas de remplacement des abattements pour durée de détention par un coefficient d’érosion monétaire sur la période 1972 – 2022110, ou par un abattement fixe égal à la cible d’inflation annuelle de la BCE
 
@@ -3703,7 +3505,6 @@ Définitivement introduite en France en 1818, à la suite d’une première tent
 
 <!-- p. 110 -->
 <!-- entete-page: 109 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 109 - -->
 
 Le régime fiscal applicable aux gains d’assurance-vie111 (autrement dit aux intérêts capitalisés ou non et aux plus-values dégagées sur le capital), se caractérise par une très grande diversité. Alors qu’avant 1983, la totalité de ces gains était exonérée d’IR, de nombreuses réformes opérées depuis (1983, 1997, 1998, 2005, 2018) ont progressivement créé une pluralité de régimes fiscaux en coexistence. En effet, toutes ces réformes étant d’application non rétroactive, les assurances-vie ouvertes avant une réforme demeurent soumises au régime fiscal antérieur à celle-ci.
 
@@ -3737,7 +3538,6 @@ conditions que dans le cas d’un retrait partiel ;
 
 <!-- p. 111 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 110 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 110 - -->
 
 o En cas de sortie sous forme de rente viagère : le capital est transféré de façon
 
@@ -3787,7 +3587,6 @@ Dans un rapport publié en 2018, et consacré aux prélèvements obligatoires su
 
 <!-- p. 112 -->
 <!-- entete-page: 111 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 111 - -->
 
 -Appliquer pour l’avenir le PFU à l’ensemble des revenus perçus sur les nouveaux versements d’assurance-vie, et non pas exclusivement aux contrats dont l’encours excède 150 000€, comme c’est le cas depuis la réforme de 2018 ;
 
@@ -3831,7 +3630,6 @@ o En cas de sortie en capital :
 
 <!-- p. 113 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 112 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 112 - -->
 
 - Si le titulaire a choisi la déduction des versements de son revenu imposable « à l’entrée » (déduction limitée à 10% des revenus professionnels), la part de capital correspondant à des versements volontaires est imposée au barème (considérant qu’il s’agit en substance d’un élément de rémunération différé), tandis que le reste du capital (les plus-values réalisées) est soumis au PFU (ou au barème sur option).
 
@@ -3855,7 +3653,6 @@ Même en arguant de la concentration de ce type de revenus, un tel constat ne pe
 
 <!-- p. 114 -->
 <!-- entete-page: 113 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 113 - -->
 
 Cela étant, il apparaît que le régime fiscal du PER113 offre la possibilité de constituer un schéma d’optimisation dont la pertinence du point de vue économique mérite d’être examinée.
 
@@ -3895,7 +3692,6 @@ Compte tenu de la forte concentration des rentes viagères à titre onéreux (cf
 
 <!-- p. 115 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 114 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 114 - -->
 
 #### Rentes viagères à titre onéreux, par dixième de revenu déclaré par UC (en M€)
 
@@ -3957,7 +3753,6 @@ Ces avantages fiscaux ont pour objectif de proposer un support d’épargne trè
 
 <!-- p. 116 -->
 <!-- entete-page: 115 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 115 - -->
 
 L’incidence en termes de progressivité d’un tel régime doit donc être mise en regard de cet objectif. En tout état de cause, compte tenu du plafond de ces différents livrets, il est vraisemblable que la répartition des revenus soit moins concentrée que celle des autres revenus du capital, et qu’un tel avantage fiscal ait par conséquent une moindre incidence sur la progressivité de l’imposition.
 
@@ -3983,12 +3778,9 @@ Le dirigeant d’une entreprise dispose d’une capacité à déterminer lui-mê
 
 <!-- p. 117 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 116 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 116 - -->
-
-#### Tableau n° 43 : Cas-type décrivant les arbitrages de détermination du mode de rémunération et d’imposition optimal, pour trois niveaux de revenus
 
 <!-- tableau id=p117-t107 pages=117 -->
-Tableau n° 43 :  Cas-type décrivant les arbitrages de détermination du mode de rémunération et d’imposition optimal, pour trois niveaux de revenus
+- **Titre** : Tableau n° 43 :  Cas-type décrivant les arbitrages de détermination du mode de rémunération et d’imposition optimal, pour trois niveaux de revenus
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4005,9 +3797,9 @@ Tableau n° 43 :  Cas-type décrivant les arbitrages de détermination du mode d
 | › | dont IR au PFU (12,8%) |  | 3 840 |  | 7 680 |  | 20 480 |
 | › | dont PS au PFU (17,2%) |  | 5 160 |  | 10 320 |  | 27 520 |
 | › | Taux moyen |  | 30% |  | 30% |  | 30% |
-<!-- /tableau -->
 
-Source : Calcul des rapporteurs
+- **Source** : Calcul des rapporteurs
+<!-- /tableau -->
 
 Néanmoins, comme le souligne le rapport du comité d’évaluation des réformes de la fiscalité du capital (2023)119, un tel effet n’a pas été observé à date suite à la mise en place du PFU en 2018. En effet, les foyers fiscaux dont les dividendes déclarés ont fortement augmenté à partir de 2018 ne semblent pas avoir diminué en moyenne leurs autres revenus (notamment d’activité).
 
@@ -4025,7 +3817,6 @@ Du fait de son pouvoir décisionnaire sur l’allocation des bénéfices, un dir
 
 <!-- p. 118 -->
 <!-- entete-page: 117 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 117 - -->
 
 Un tel arbitrage peut être affecté par la fiscalité applicable aux bénéfices distribués. Ainsi, les travaux de l’IPP (2023)120 ont montré que la mise au barème des revenus du capital opérée en 2013 avait entraîné conjointement une forte diminution des dividendes versés ainsi qu’une hausse significative du taux d’épargne des sociétés. En réaction à l’accroissement de la fiscalité applicable aux dividendes, les entreprises ont fait le choix de conserver leurs bénéfices en réserves, afin de bénéficier d’une réserve de liquidités et de plus-values latentes. Par symétrie, l’accroissement significatif de l’assiette des dividendes versés depuis la mise en place du PFU en 2018 résulterait en grande partie d’un « déstockage » par les entreprises de l’épargne nette accumulée au cours de la période 2013-2018.
 
@@ -4049,7 +3840,6 @@ Or, la mise en réserve des bénéfices, qui peut s’accompagner ou non d’une
 
 <!-- p. 119 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 118 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 118 - -->
 
 Encadré N°10 : La stratégie de rachat d’actions
 
@@ -4081,7 +3871,6 @@ Du point de vue fiscal, il pouvait, avant la réforme de 2018, dans certains cas
 
 <!-- p. 120 -->
 <!-- entete-page: 119 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 119 - -->
 
 La possibilité de bénéficier d’un abattement pour durée de détention sur la plus-value de cession des titres détenus par les dirigeants incitait au maintien des bénéfices dans l’entreprise sous forme de plus-values latentes, qui étaient ensuite réalisées lorsque l’abattement pour durée de détention était maximisé, minimisant ainsi l’impôt payé sur cette plus-value.
 
@@ -4127,7 +3916,6 @@ En outre, en cas de cession à titre gratuit de l’actif incorporant une plus-v
 
 <!-- p. 121 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 120 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 120 - -->
 
 Dans ce cas, la valeur de l’actif retenue pour le calcul des droits de mutation correspond à sa valeur faciale estimée à la date de la transmission. En revanche, au moment où cet actif sera cédé à titre onéreux par le donataire ou l’héritier, l’article 150-0 D du code général des impôts prévoit que la plus-value imposable correspond à la différence entre le prix de vente et « en cas d’acquisition à titre gratuit, leur valeur retenue pour la détermination des droits de mutation ». Par conséquent, la part de la plus-value résultant de la différence entre le prix d’acquisition par le défunt ou le donateur est effacée du point de vue fiscal, et ne fera donc l’objet d’aucune imposition à l’IR. En d’autres termes la transmission par donation ou succession d’actifs entraîne l’effacement fiscal des plus-values latentes incorporées à ces actifs.
 
@@ -4145,7 +3933,6 @@ En l’état, il semble que ce mécanisme de « purge » soit source d’inégal
 
 <!-- p. 122 -->
 <!-- entete-page: 121 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 121 - -->
 
 Tout d’abord, compte tenu de la très forte concentration des plus-values mobilières (cf. Graphique 40), un tel régime ayant pour effet d’exonérer partiellement ou totalement les plus-values suite à une cession à titre gratuit a des incidences importantes en termes de progressivité. Ainsi, une estimation menée sur les transmissions des ménages américains avec les patrimoines les plus élevés montre que la part des plus-values latentes atteindrait en moyenne jusqu’à 44% du patrimoine transmis126. Ce mécanisme serait également facteur d’inégalités horizontales entre les contribuables qui réalisent des plus-values pendant leur vie et ceux qui transfèrent des plus-values latentes après leur décès. En outre, comme le souligne l’étude proposée par Hannezo (2022)127 sur le sujet, seuls les foyers fiscaux présentant des niveaux de revenus élevés ont la capacité de conserver d’importantes plus-values latentes dans l’optique de les céder à des fins d’optimisation, contrairement aux foyers fiscaux moins aisés qui ont besoin de liquider régulièrement leur épargne sous forme de revenu imposable afin de financer les dépenses de leur vie quotidienne. En outre, cette situation introduit une asymétrie de traitement fiscal entre bénéfices non distribués et bénéfices distribués, sans fondement économique évident.
 
@@ -4167,7 +3954,6 @@ Cette disposition avait été censurée par le Conseil Constitutionnel130 en con
 
 <!-- p. 123 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 122 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 122 - -->
 
 Néanmoins, comme le souligne Hannezo (2022), il semble exister une marge de manœuvre juridique pour la suppression du mécanisme de purge des plus-values latentes par la transmission à titre gratuit, en s’appuyant sur deux exemples de transmission de la charge fiscale existant en droit français. Ces exemples s’inscrivent dans l’approche « As-realisation basis ».
 
@@ -4193,7 +3979,6 @@ La suppression de la purge des plus-values latentes, assortie d’un mécanisme 
 
 <!-- p. 124 -->
 <!-- entete-page: 123 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 123 - -->
 
 #### 3.2.2.2.3. La possibilité de financer ses dépenses courantes via un emprunt personnel
 
@@ -4219,7 +4004,6 @@ Dans ce cas, les dirigeants d’entreprise disposent d’un recours. Au lieu de 
 
 <!-- p. 125 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 124 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 124 - -->
 
 -Au niveau de la société fille, les dividendes seraient taxés à l’IS en amont de leur distribution ;
 
@@ -4245,7 +4029,6 @@ Par conséquent, il apparaît qu’un pan significatif de la capacité contribut
 
 <!-- p. 126 -->
 <!-- entete-page: 125 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 125 - -->
 
 Enfin, la détention d’une holding permet à un foyer fiscal de disposer d’un support de réinvestissement de plus-values placées en report d’imposition grâce au régime de l’apport-cession (cf. Encadré 11).
 
@@ -4277,7 +4060,6 @@ Par transposition de ces dispositions en droit national, l’article 150-0 B du 
 
 <!-- p. 127 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 126 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 126 - -->
 
 Aucune exception n’était prévue pour les opérations d’apport à une société contrôlée par l’apporteur, cette configuration n’étant pas mentionnée dans les travaux parlementaires à la loi de finances pour 2000.
 
@@ -4309,7 +4091,6 @@ Bien qu’ayant été initialement conçu comme un dispositif anti-abus, le méc
 
 <!-- p. 128 -->
 <!-- entete-page: 127 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 127 - -->
 
 A l’instar de n’importe quelle holding patrimoniale, la holding d’apport-cession permet :
 
@@ -4363,7 +4144,6 @@ Source: Modèle de micro-simulation de la DG Trésor, POTE 2019 & 2021 Note de l
 
 <!-- p. 129 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 128 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 128 - -->
 
 #### Montant 2019 et 2021 des PV en report d’imposition au titre de l’article 150-0-b ter, et des PV dont le report a expiré au cours de l’année déclarées par le dernier millième de la distribution des revenus, par dix-millième de revenu déclaré par UC (Md€)
 
@@ -4407,7 +4187,6 @@ D’après le paragraphe 6 de l’article 8 de la directive « Fusions », les E
 
 <!-- p. 130 -->
 <!-- entete-page: 129 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 129 - -->
 
 Or, le droit français prévoit également certains cas d’imposition qui résultent de la revente des titres apportés eux-mêmes (voir supra). A l’évidence, la conventionnalité (c’est-à-dire la conformité au droit européen) de ces modalités d’imposition supplémentaires constitue la condition sine qua non à la conventionnalité d’un encadrement plus contraignant de ces modalités.
 
@@ -4439,7 +4218,6 @@ Néanmoins, en fonction de la contribution de ce dispositif au dynamisme de l’
 
 <!-- p. 131 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 130 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 130 - -->
 
 -De plafonner les sommes couvertes par le maintien du report. Le maintien tomberait ensuite totalement ou partiellement pour le reste des sommes.
 
@@ -4465,7 +4243,6 @@ Concernant la fiscalité des entreprises, l’IPP (2023)139 a fourni une estimat
 
 <!-- p. 132 -->
 <!-- entete-page: 131 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 131 - -->
 
 #### Taux moyen d’imposition recalculé sur la base du revenu économique
 
@@ -4479,7 +4256,6 @@ A cet égard, il apparaît que l’imposition des sociétés constitue en tout �
 
 <!-- p. 133 -->
 <!-- entete-page: LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES 132 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 132 - -->
 
 # Annexe 1 : Liste des personnes auditionnées
 
@@ -4539,7 +4315,6 @@ patrimoine » ;
 
 <!-- p. 134 -->
 <!-- entete-page: 133 LA PROGRESSIVITE DE L’IMPOSITION DES REVENUS DES PERSONNES PHY S I Q UES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires - 133 - -->
 
 - Mme Anne Jaubertie, cheffe de la division « Revenus des ménages » de l’INSEE ;
 

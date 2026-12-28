@@ -174,10 +174,8 @@ La mission est affectée de façon majeure par les évolutions de la demande d�
 
 #### 1 - Tableaux synthétiques de l’exécution des crédits de la mission en AE et CP
 
-##### Aperçu général de l'exécution 2011
-
 <!-- tableau id=p012-t526 pages=12 -->
-Aperçu général de l'exécution 2011
+- **Titre** : Aperçu général de l'exécution 2011
 
 | Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -207,10 +205,8 @@ L’analyse du tableau ci-dessus, présentant l’exécution 2011 de la mission 
 
 #### 2 - L’évolution par rapport à 2010
 
-##### Evolution des crédits LFI, crédits disponibles et dépenses nettes 2011/2010
-
 <!-- tableau id=p014-t193 pages=14 -->
-Evolution des crédits LFI, crédits disponibles et dépenses nettes 2011/2010
+- **Titre** : Evolution des crédits LFI, crédits disponibles et dépenses nettes 2011/2010
 
 |  | Autorisations d'engagement (AE) › LFI 2011 | Autorisations d'engagement (AE) › LFI 2010 | Autorisations d'engagement (AE) › Evolution 2011/2010 | Autorisations d'engagement (AE) › Crédits ouverts 2011 | Autorisations d'engagement (AE) › Crédits ouverts 2010 | Autorisations d'engagement (AE) › Evolution 2011/2010 | Autorisations d'engagement (AE) › Dépenses nettes 2011 | Autorisations d'engagement (AE) › Dépenses nettes 2010 | Autorisations d'engagement (AE) › Evolution 2011-2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -265,10 +261,8 @@ finances publiques pour 2009-2011(LPFP), pour tenir compte de l’évolution hau
 <!-- p. 17 -->
 <!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 17 -->
 
-##### LFI 2010 à 2012 et dépenses effectives (en M€)
-
 <!-- tableau id=p017-t200 pages=17 -->
-LFI 2010 à 2012 et dépenses effectives (en M€)
+- **Titre** : LFI 2010 à 2012 et dépenses effectives (en M€)
 
 | M€ |  | 2010 › LFI 2010 | 2010 › Dépense 2010 | 2010 › Ecart | 2011 › LFI 2011 | 2011 › Dépense 2011 | 2011 › Ecart | 2012 › LFI 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -276,9 +270,9 @@ LFI 2010 à 2012 et dépenses effectives (en M€)
 | › | CP | 79,40 | 87,17 | \+10 % | 72,84 | 77,43 | \+6 % | 71,64 |
 | 303 | AE | 485,70 | 595,71 | \+23 % | 490,9 | 646,66 | \+32 % | 553,45 |
 |  | CP | 478,06 | 590,73 | \+24 % | 488,6 | 646,33 | \+32 % | 560,15 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les principales difficultés de la mission se concentrent sur le programme 303, au moment de la programmation et de l’exécution des crédits de l’asile, dont les montants malgré les abondements restent inférieurs aux besoins réels. La LFI pour 2011 prévoyait, s’agissant des dépenses du programme 303-Immigration et asile, 490 M€ en AE et 489 M€ en CP : soit 17,66 % de moins en AE et 17,28 % en CP que les dépenses effectuées l’année précédente.
 
@@ -307,10 +301,8 @@ emploi aux demandeurs d’asile qui ne sont pas hébergés en CADA. Le nombre de
 
 La demande d’asile, après avoir augmenté de 19,2 % en 2009, a encore cru de 10 % en 2010 et de 8,2 % en 2011. La prévision de son évolution est influencée par les forts aléas liés à la conjoncture internationale, qui déterminent le nombre de personnes effectuant une demande d’asile en France chaque année. Les retournements de tendance ne sont pas faciles à anticiper. Ainsi, la réforme de 2003 a introduit en France la notion de pays sûr1 pour la prise en compte de la demande : les ressortissants de ces pays font, depuis lors, l’objet d’une procédure dite « prioritaire » par l’opérateur, plus rapide, qui a entraîné à l’époque une diminution sensible du nombre de demandeurs d’asile en France. Cette évolution s’est poursuivie, jusqu’à atteindre un point bas en 2007. La tendance s’est ensuite inversée, conduisant à une forte augmentation du nombre de demandeurs les quatre dernières années.
 
-##### Evolution de la demande d’asile
-
 <!-- tableau id=p018-t384 pages=18 -->
-Evolution de la demande d’asile
+- **Titre** : Evolution de la demande d’asile
 
 | Année | Nombre total de 1ères demandes d’asile (mineurs inclus) | Evolution en pourcentage |
 | --- | --- | --- |
@@ -320,11 +312,10 @@ Evolution de la demande d’asile
 | › 2010 | 48 074 | \+14,1 % |
 | ›› 2011 | 51 913 | \+8 % |
 | › 2012 (prévision) |  | \+8 % |
+
+- **Source** : Cour des comptes d’après les données et prévisions (mars 2012) du SGII
+- **Note** : la demande d’asile a augmenté au total de 10 % en 2010 et de 8,2 % en 2011, en tenant compte des demandes de réexamen, et non pas seulement des premières demandes. Ces dernières à l’inverse retracent mieux les nouvelles arrivées sur le territoire, et, par conséquent, les flux réels de personnes, indépendamment des évolutions concernant le nombre de recours formés.
 <!-- /tableau -->
-
-Source : Cour des comptes d’après les données et prévisions (mars 2012) du SGII
-
-NB : la demande d’asile a augmenté au total de 10 % en 2010 et de 8,2 % en 2011, en tenant compte des demandes de réexamen, et non pas seulement des premières demandes. Ces dernières à l’inverse retracent mieux les nouvelles arrivées sur le territoire, et, par conséquent, les flux réels de personnes, indépendamment des évolutions concernant le nombre de recours formés.
 
 Au moment de la présentation du PLF pour 2011, le SGII prévoyait une demande d’asile en 2011 stable par rapport à 2010, et une réduction des délais de traitement des demandes devant l’OFPRA et la CNDA, avec un budget initial en baisse de 17 % par rapport aux dépenses exécutées en 2010.
 
@@ -343,18 +334,16 @@ Les recrutements complémentaires effectués en 2011 au sein de l’OFPRA et de 
 
 ##### Evolution du stock de demandes en attente devant l’OFPRA et la
 
-##### CNDA
-
 <!-- tableau id=p019-t366 pages=19 -->
-CNDA
+- **Titre** : CNDA
 
 | Année | Nombre de dossiers en attente devant l’OFPRA | Nombre de dossiers en attente devant la CNDA | Total dossiers en attente |
 | --- | --- | --- | --- |
 | Au 31 décembre 2010 | 11 000 | 28 822 | 39 822 |
 | Au 31 décembre 2011 | 15 000 | 26 613 | 41 613 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données SGII
+- **Source** : Cour des comptes d’après les données SGII
+<!-- /tableau -->
 
 Quand bien même la demande d’asile nouvelle, en 2011, serait restée stable par rapport à 2010, hypothèse qui était improbable dans la conjoncture internationale qui prévalait fin 2010, la seule inertie des dépenses liées à la présence des demandeurs d’asile entrés en France en 2010 aurait dû conduire à prévoir un niveau de dépenses, en 2011, au moins équivalent à celui de l’année précédente, le temps que les recrutements effectués à l’OFPRA et à la CNDA produisent leurs effets.
 
@@ -418,10 +407,8 @@ La sous-dotation au titre de l’hébergement des demandeurs d’asile se réper
 
 On peut relever la forte diminution des dépenses d’investissement, regroupées sous le titre 5, en AE (-35,63 %) et leur augmentation en CP (+16,58 %) entre 2010 et 2011.
 
-##### Crédits consacrés au financement de l’asile (en M€)
-
 <!-- tableau id=p023-t378 pages=23 -->
-Crédits consacrés au financement de l’asile (en M€)
+- **Titre** : Crédits consacrés au financement de l’asile (en M€)
 
 | Année | HU › LFI | HU › Exécution | CADA › LFI | CADA › Exécution | ATA › LFI | ATA › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -432,9 +419,9 @@ Crédits consacrés au financement de l’asile (en M€)
 | 2009 | 30,0 | 72,4 | 195,6 | 195,7 | 30,0 | 68,4 |
 | 2010 | 30,0 | 110,2 | 202,6 | 202,3 | 53,0 | 105,0 |
 | 2011 | 40,0 | 134,0 | 199,0 | 199,0 | 54,0 | 157,8 |
-<!-- /tableau -->
 
-Source: SGII
+- **Source** : SGII
+<!-- /tableau -->
 
 La sous-dotation des crédits consacrés à l’hébergement d’urgence en hôtels ou structures collectives et à l’allocation temporaire d’activité est une tendance confirmée depuis 2007, les crédits consommés allant jusqu’à représenter plus de trois fois ceux ouverts en LFI.
 
@@ -474,10 +461,8 @@ En 2010, la dette à l’égard de Pôle Emploi, l’opérateur qui verse l’AT
 
 ##### Estimation des restes à payer par programme (recensement sur
 
-##### crédits nationaux) :
-
 <!-- tableau id=p025-t203 pages=25 -->
-crédits nationaux) :
+- **Titre** : crédits nationaux) :
 
 | Programme En € | Charges à payer › CP | Restes à payer › CP |
 | --- | --- | --- |
@@ -494,10 +479,8 @@ Aucune irrégularité n’a été constatée en 2011 en matière de gestion des 
 
 #### 1 - Le plafond d’emploi
 
-##### Evolution 2011/2009 plafond d’emplois
-
 <!-- tableau id=p025-t409 pages=25 -->
-Evolution 2011/2009 plafond d’emplois
+- **Titre** : Evolution 2011/2009 plafond d’emplois
 
 |  | 2009 | 2010 | 2011 | Evolution 2011/2009 |
 | --- | --- | --- | --- | --- |
@@ -508,9 +491,9 @@ Evolution 2011/2009 plafond d’emplois
 | Exécution du plafond d'emploi opérateurs(ETP) | 1 281 | 1 270 | 1 289 | 8 |
 | Exécution du plafond d'emploi consolidé de la mission (ETPT) | 1 879 | 1 849 | 1 853 | -26 |
 | Ecart | -36 | -48 | -49 | -13 |
-<!-- /tableau -->
 
-NB : les chiffres concernant les opérateurs sont exprimés en ETP.
+- **Note** : les chiffres concernant les opérateurs sont exprimés en ETP.
+<!-- /tableau -->
 
 ##### L’écart de 49 ETPT entre le plafond d’emplois 2011 et la réalisation tient à plusieurs facteurs :
 
@@ -525,10 +508,8 @@ NB : les chiffres concernant les opérateurs sont exprimés en ETP.
 
 #### 2 - Emplois et masse salariale : l’impact budgétaire du « un sur deux » (Non-remplacement d’un départ à la retraite sur deux)
 
-##### Le « 1 sur 2 » impact sur les effectifs
-
 <!-- tableau id=p026-t373 pages=26 -->
-Le « 1 sur 2 » impact sur les effectifs
+- **Titre** : Le « 1 sur 2 » impact sur les effectifs
 
 | Exécution du schéma d'emplois en ETP | 2009 | 2010 | 2011 | Triennal 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -595,10 +576,8 @@ S’agissant du programme 303, l'indicateur relatif à l'occupation des places d
 
 Sur l’objectif 4, qui vise à « Améliorer l'efficacité de la lutte contre l'immigration irrégulière », l'indicateur «Nombre d'interpellations de trafiquants et de facilitateurs» et celui comportant le «Nombre de personnes mises en cause pour infraction à la législation relative à l'entrée et au séjour des étrangers» posent problème, car ils reflètent davantage l’activité des services de police que leur efficacité.
 
-##### Pourcentage des crédits du programme couverts par un indicateur
-
 <!-- tableau id=p029-t420 pages=29 -->
-Pourcentage des crédits du programme couverts par un indicateur
+- **Titre** : Pourcentage des crédits du programme couverts par un indicateur
 
 |  |  | 2011 Base : CP -PLF 2011 hors fonds de concours |
 | --- | --- | --- |
@@ -606,9 +585,9 @@ Pourcentage des crédits du programme couverts par un indicateur
 | › | Zones non couvertes | Actions 12 et 15 - Intégration des étrangers en situation régulière et des réfugiés |
 | ›› P.303 P.303 | % | 86,1 % |
 | ›› | Zones non couvertes | Action 4 -Soutien |
-<!-- /tableau -->
 
-Source : SGII
+- **Source** : SGII
+<!-- /tableau -->
 
 Le dispositif de suivi de la performance concerne une proportion acceptable des crédits de la mission, après plusieurs ajustements opérés depuis 2009. Les résultats décrits par les indicateurs sont davantage le reflet de l’activité des services que de la performance des politiques menées. Ainsi, le pilotage des services déconcentrés et des opérateurs par le SGII n’est pas assis sur des critères de performance mais plus fondé sur un suivi ex post.
 
@@ -713,10 +692,8 @@ L’exécution 2011 se caractérise, comme les années précédentes, par des in
 
 ##### Tableau des crédits ouverts en LFI 2011 et consommés en 2011 pour
 
-##### HU et ATA
-
 <!-- tableau id=p032-t540 pages=32 -->
-HU et ATA
+- **Titre** : HU et ATA
 
 | (en M€) | LFI 2011 | Exécution 2011 |
 | --- | --- | --- |
@@ -730,10 +707,8 @@ Des ajustements avaient été opérés dans le cadre de la LFI 2011 et du budget
 <!-- p. 33 -->
 <!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 33 -->
 
-##### Evolution des dotations pour HU et ATA
-
 <!-- tableau id=p033-t215 pages=33 -->
-Evolution des dotations pour HU et ATA
+- **Titre** : Evolution des dotations pour HU et ATA
 
 | (en M€) | LFI 2010 | LFI 2011 | LFI 2012 |
 | --- | --- | --- | --- |

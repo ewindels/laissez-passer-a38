@@ -44,7 +44,6 @@ Directrice de la publication Magda Tomasini
 Auteure Axelle Charpentier e-ISSN 2967-5405
 
 <!-- p. 5 -->
-<!-- pied-page: Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 5 -->
 
 ## SOMMAIRE
 
@@ -70,7 +69,6 @@ Auteure Axelle Charpentier e-ISSN 2967-5405
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 -->
 
 Les effets de la taille des classes sur la performance des élèves font l'objet de nombreux débats dans la communauté scientifique comme dans la sphère politique (par ex. Hanushek 2002 ; Blatchford & Russell, 2020 ; Charousset et al., 2025 ; Assemblée nationale, 2025). La DEPP s’est saisie de cette question depuis de nombreuses années en menant des travaux d’évaluation, de revue de littérature et en soutenant des travaux de recherche relatifs à l’impact de la taille de classe sur la réussite scolaire. Suite à la mise en œuvre progressive d’une politique de réduction de la taille de classe en éducation prioritaire en classes de CP et de CE1 à partir de septembre 2017, la DEPP s’est particulièrement mobilisée pour bâtir et déployer un ensemble de travaux visant à suivre et évaluer la réforme (voir Encadré). La présente synthèse propose un panorama des travaux déjà réalisés, incluant deux nouvelles publications de la DEPP début 2026, et des projets planifiés.
 
@@ -85,7 +83,6 @@ Le protocole d’observation et d’évaluation statistique a été conçu, en a
 En 2005, la DEPP a publié une note d’évaluation d’une expérimentation d’une réduction des effectifs en CP déployée à la rentrée scolaire 2002 (Alluin et al., 2005). La réduction de la taille de classe concernait alors une centaine de classes, réparties dans dix académies où la proportion de zones prioritaires était la plus élevée et accueillant surtout des enfants de milieux défavorisés. Les classes de taille réduite comprenaient entre 8 et 12 élèves. L’étude de l’évolution des acquis des élèves s’appuyait sur une simple comparaison entre des classes à effectifs réduits et des classes dites « témoins » (à effectifs ordinaires). Elle ne permettait donc pas d’établir une relation causale entre les variables étudiées.
 
 <!-- p. 7 -->
-<!-- pied-page: Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 7 -->
 
 Les travaux de nature corrélationnelle sont globalement peu informatifs pour éclairer l’action publique. La méthode corrélationnelle peut mettre en évidence un lien entre deux variables (par exemple, le nombre d’élèves par classe et les résultats scolaires), mais ce lien n’implique pas nécessairement une relation de cause à effet entre lesdites variables. Aussi, les travaux conduits ou soutenus par la DEPP après 2005 se sont plutôt intéressés à la relation causale entre la taille de classe et les apprentissages. À partir des données du panel primaire 1997 et celles du panel secondaire 1995 fournies par la DEPP, Mathieu Valdenaire a étudié dans le cadre de sa thèse l’impact de la taille de classe sur la réussite scolaire dans le premier degré ainsi que dans le second degré (Piketty & Valdenaire, 2006). Le chercheur a exploité les variations exogènes de la taille des classes (qui sont liées aux hasards de la démographie locale) pour isoler l’impact des classes réduites sur les apprentissages. Son étude causale documente des effets positifs d’une réduction de la taille de classe pour les trois niveaux d’enseignement, qui sont toutefois nettement plus marqués dans le premier degré. La DEPP a publié en 2014 une revue de littérature qui a mis en évidence la difficulté méthodologique à établir un lien de causalité entre la taille de classe et les résultats scolaires, du fait notamment de la répartition non aléatoire des élèves et des enseignants dans les classes (Monso, 2014). Cette revue de littérature met en exergue que les travaux récents sur données françaises font globalement consensus quant à un effet positif de la réduction des effectifs par classe sur la réussite scolaire, au moins à court terme, dans le premier degré et au collège. La réduction des effectifs apparaît comme plus efficace pour les élèves d’origine sociale défavorisée ou en difficulté scolaire et pour les élèves scolarisés en éducation prioritaire.
 
@@ -110,7 +107,6 @@ La mesure a concerné les classes de CP-CE1 (d’abord en REP+ puis en REP), et 
 [^1]: 1 Un rapport de l’IGÉSR souligne qu’en 2023, le dédoublement des classes de grande section est intégralement déployé dans certains départements, mais encore en cours de déploiement dans d’autres : sur l’ensemble du territoire, en éducation prioritaire, 75 % des classes de grande section sont bénéficiaires de la mesure.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 -->
 
 ##### Les contraintes liées au bâti
 
@@ -125,7 +121,6 @@ Les enquêtes statistiques menées par la DEPP lors des deux premières années 
 [^3]: 3 Territoire qui concentre 6 % des élèves de l’éducation prioritaire pour l’ensemble de la France (RERS, 2025).
 
 <!-- p. 9 -->
-<!-- pied-page: Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 9 -->
 
 #### ↘ Les effets de court terme sur les performances des élèves
 
@@ -138,7 +133,6 @@ L’impact mesuré sur les compétences des élèves en français et en mathéma
 Une nouvelle étude de Murat et Rocher (2026) fournit des analyses qui comparent les évolutions des écarts de performance entre élèves, au cours du CP et du CE1, en fonction de leur appartenance à un réseau de l’EP et en tenant compte des IPS de leurs écoles. Il s’agit donc de prolonger l’étude des effets de court terme déjà réalisée par la DEPP sur la première cohorte d’élèves bénéficiaires (Andreu et al., 2021) en étudiant les cohortes suivantes (Tableau 1). À la différence de l’étude d’Andreu et al. (2021), le protocole de cette nouvelle étude ne permet pas d’isoler l’effet de la réduction de la taille de classe en éducation prioritaire. La causalité entre deux variables (ici la taille de classe et les performances des élèves) est un lien complexe à mettre en évidence : une modélisation statistique des progressions des élèves, à IPS constant, en fonction de leur exposition à la politique de réduction de la taille de classe, ne permet pas de neutraliser les différences de progressions liées à d’autres facteurs que les conditions socio-économiques et culturelles des familles des élèves accueillis dans les écoles (comme le climat scolaire ou les pratiques enseignantes). L’étude de Murat et Rocher (2026) s’appuie sur l’appariement de données individuelles qui permet de suivre notamment les progrès des élèves au cours des années de CP et de CE1. Si ces analyses ne permettent pas d’évaluer l’impact causal de la politique de la réduction de la taille des classes, elles prodiguent néanmoins des éléments descriptifs et corrélationnels qui éclairent les différences de performances observées dans les écoles de l’éducation prioritaire par rapport aux autres écoles qui leur ressemblent en termes d’IPS et de niveau des élèves à l’entrée en CP ou en CE1.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 -->
 
 De manière générale, une plus forte progression des élèves scolarisés en EP est observée, à niveau de départ et IPS donnés, surtout dans les compétences où l’école a le plus de poids. Au cours du CP, cet avantage de progression est plus marqué en mathématiques qu’en français, en particulier pour les REP+. Au cours du CE1, c’est en français que l’écart de progression en faveur des élèves de l’EP est plus important, en REP comme en REP+. La prise en compte du champ géographique est importante, en particulier en REP+ où plus d’un cinquième des élèves sont scolarisés dans les départements et régions d'outre-mer (DROM) : les écarts en faveur des REP+ sont plus forts lorsque le champ des analyses est restreint à la France hexagonale. Il est important de noter qu’au-delà des écarts globaux de performances, les progressions sont très hétérogènes selon les compétences évaluées.
 
@@ -149,7 +143,6 @@ Dans le cadre d’un financement COFRA, la DEPP soutient un travail de thèse re
 L’analyse économétrique vise à déterminer si les impacts positifs observés à court terme en début de cycle, notamment en français et en mathématiques, se maintiennent et s’observent à l’entrée au collège des élèves. Étudier ces effets à plus long terme est nécessaire pour mieux comprendre l’influence de la taille de classe en début d’élémentaire sur la suite du parcours scolaire des élèves. Les analyses indiquent que les bénéfices de court terme observés en fin de CP jusqu’en fin de CE1 n’apparaissent plus à l’entrée de 6e. En comparant les scores des élèves issus des écoles REP+ à ceux des élèves issus des écoles REP qui n’avaient pas connu le dédoublement, aucune différence statistiquement significative ne s’observe à l’entrée en 6e, en français comme en mathématiques. Une analyse restreinte aux DROM révèle toutefois un effet positif et statistiquement significatif sur les scores en français des élèves de REP+. En outre, une analyse de l’influence de la politique de réduction de la taille des classes sur un score socio-cognitif des élèves n’a pas non plus révélé d’effet statistiquement significatif.
 
 <!-- p. 11 -->
-<!-- pied-page: Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 11 -->
 
 Plusieurs éléments peuvent éclairer l’absence d’effets persistants observée ici. D’abord, du fait de la progressivité de la mesure de réduction de la taille de classe, cette évaluation repose sur la première cohorte d’élèves ayant bénéficié du dédoublement (la seule permettant de produire des résultats de nature causale), alors que la littérature souligne l’importance d’examiner plusieurs cohortes pour tenir compte d’effets différés et d’ajustements progressifs des pratiques susceptibles de renforcer les effets de la politique sur les apprentissages. Par ailleurs, l’analyse se limite à la réduction des effectifs en CP et CE1, tandis que la réforme a depuis été étendue à la grande section. Une exposition plus précoce et prolongée sur trois années consécutives pourrait renforcer les effets d’une réduction d’effectifs de classe. Enfin, le contexte propre à l’éducation prioritaire peut freiner la consolidation des effets. Ces contraintes structurelles, conjuguées à l’impact du Covid-19, qui a particulièrement touché les élèves socialement défavorisés, ont pu atténuer ou neutraliser les bénéfices potentiels de la politique à plus long terme. Cette étude pourra être approfondie en examinant l’impact à long terme de la politique pour les élèves bénéficiaires en REP (à partir de 2018-2019 pour la classe de CP et de 2019-2020 pour la classe de CE1). Pour ce faire, il sera nécessaire de restreindre l’échantillon du groupe des écoles n’appartenant pas à l’éducation prioritaire aux écoles présentant des caractéristiques comparables à celles situées en REP (notamment, les écoles dites « orphelines »), puis à réexaminer l’existence de tendances parallèles.
 
@@ -164,14 +157,12 @@ L’extension de la mesure de réduction de la taille de classe aux classes de g
 Le projet de thèse COFRA susmentionné s’intéresse également à l’impact de la politique de réduction de la taille de classe en éducation prioritaire sur la mobilité des enseignants. Les enquêtes statistiques conduites par la DEPP lors des premières années de mise en œuvre de la réforme ont en effet mis en exergue une amélioration des conditions d’exercice des enseignants affectés aux classes réduites (climat de classe moins perturbé, renforcement du sentiment d’efficacité personnelle) (Andreu et al., 2021). Cet effet a pu influencer les décisions de mobilité des enseignants exerçant en éducation prioritaire. L’un des enjeux de cette nouvelle étude sera d’examiner si l’un des leviers d’efficacité de la politique repose sur les profils des enseignants prenant en charge les élèves de l’éducation prioritaire. L’évaluation s’appuiera sur une approche quantitative causale. Il pourra toutefois être délicat d’isoler l’effet propre de l’amélioration des conditions de travail liée à la réduction de la taille de classe du fait de la revalorisation quasi-concomitante des primes liées à l’exercice de fonctions dans une école relevant d’un réseau d’éducation prioritaire.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 -->
 
 ##### Le lien entre pratiques enseignantes et performances des élèves dans les classes réduites en éducation prioritaire
 
 La DEPP apporte son soutien à un projet de recherche visant à investiguer plus finement le lien entre les pratiques pédagogiques des enseignants et les performances des élèves dans le contexte de la réduction de la taille de classe en éducation prioritaire. Porté par des chercheurs en sciences de l’éducation de l’Université Grenoble Alpes (Pascal Bressoux et Laurent Lima), associés à l’étude de la DEPP de 2021, le projet de recherche vise notamment à tester l’hypothèse selon laquelle l'effet de la réduction de la taille de la classe sur les performances transite par des modifications de qualités et de type d'interactions ainsi que par l'engagement des élèves dans les tâches scolaires. Ce type d’analyse pourra être mené grâce à un appariement entre les différentes données recueillies par la DEPP pour son étude de 2021 (évaluations des élèves, enquêtes sur les pratiques enseignantes et observations de classe).
 
 <!-- p. 13 -->
-<!-- pied-page: Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 13 -->
 
 # REFERENCES DES PUBLICATIONS ↘
 
@@ -192,12 +183,10 @@ Heckman, J. J. (2006). Skill formation and the economics of investing in disadva
 IGESR (2023). « Le dédoublement des classes de grande section, CP et CE1 en éducation prioritaire », Rapport à monsieur le ministre de l’Éducation nationale et de la Jeunesse n° 22-23 032B. Monso, O. (2014). « L’effet d’une réduction de la taille des classes sur la réussite scolaire en France : développements récents », Éducation & formations, 85.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 -->
 
 Murat, F., Rocher, T. (2026). « Comment progressent les élèves de l’éducation prioritaire au cours de l’école élémentaire ? Écarts de performances observés entre les élèves de REP+ et de REP et les élèves du secteur public hors éducation prioritaire », Document de travail – série études, n°2026.E02. Piketty, T., Valdenaire, M. (2006). « L’impact de la taille des classes sur la réussite scolaire dans les écoles, collèges et lycées français. Estimations à partir du panel primaire 1997 et du panel secondaire 1995 », les dossiers, n°173, DEPP. Sorre, B. (2025), « Avis présenté au nom de la commission des affaires culturelles et de l’éducation sur le projet de loi de finances pour 2026 », tome IV, Enseignement scolaire, no 2043, Assemblée nationale. Vourc’h, R., Charpentier, A., Murat, F., Rocher, T. (2022). « Élaboration et mise en œuvre d’un dispositif ad hoc d’évaluation de politique publique : le cas concret de l’évaluation de la politique de dédoublement des classes de CP et de CE1 en zones d’éducation prioritaire (2017-2021) », actes de la 14e édition des Journées de méthodologie statistique de l’Insee (JMS 2022).
 
 <!-- p. 15 -->
-<!-- pied-page: Réduction de la taille de classe en éducation prioritaire Synthèse de la DEPP n° 8 - Février 2026 15 -->
 
 ##### Retrouvez les travaux de la DEPP sur
 

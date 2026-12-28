@@ -281,10 +281,8 @@ Du fait de la rigidité des dépenses de personnel et de l’éclatement des bud
 
 Le tableau ci-dessous présente les montants des crédits initiaux alloués à la mission, les crédits intervenus en cours de gestion et les crédits consommés en 2017.
 
-###### Tableau n° 1 : Des crédits initiaux aux crédits consommés 2017
-
 <!-- tableau id=p015-t262 pages=15 -->
-Tableau n° 1 : Des crédits initiaux aux crédits consommés 2017
+- **Titre** : Tableau n° 1 : Des crédits initiaux aux crédits consommés 2017
 
 | AE (M€) | P134 | P220 | P305 | Total hors P343 | P343 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -338,9 +336,9 @@ Tableau n° 1 : Des crédits initiaux aux crédits consommés 2017
 | Autres blocages | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Crédits disponibles | 2591,99 | 465,26 | 438,04 | 3495,29 | 8,10 | 3503,39 |
 | Crédits consommés | 2574,83 | 448,19 | 434,36 | 3457,38 | 8,10 | 3465,48 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données CBCM
+- **Source** : Cour des comptes d’après Chorus et données CBCM
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION ÉCONOMIE 17 -->
@@ -508,10 +506,8 @@ Sur le programme 343, le CBCM a rendu, comme en 2016, un avis défavorable22 sur
 
 ##### 1.2.1 La réserve de précaution
 
-###### Tableau n° 2 : Utilisation de la réserve de la mission Économie
-
 <!-- tableau id=p024-t236 pages=24 -->
-Tableau n° 2 : Utilisation de la réserve de la mission Économie
+- **Titre** : Tableau n° 2 : Utilisation de la réserve de la mission Économie
 
 | Réserve en CP (en M€) |  | Utilisation |  |
 | --- | --- | --- | --- |
@@ -519,9 +515,9 @@ Tableau n° 2 : Utilisation de la réserve de la mission Économie
 | Surgel des reports | 140,21 | Dégels en gestion | 193,90 |
 | Autres surgels | 12,78 | Annulations | 25,48 |
 | Surgels techniques |  | Réserve en fin de gestion | 7,39 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 L’article 51 de la LOLF prévoit la mise en réserve d’une partie des crédits ouverts, via un gel initial. Le taux de mise en réserve en 2017 est de 0,5 % en crédits de T2 et de 8 % en AE et CP en HT2 (hors dépenses de personnel de la SCSP des opérateurs).
 
@@ -609,10 +605,8 @@ Pour ce qui concerne le programme 343, les AE disponibles ont été consommées 
 
 ###### Tableau n° 3 : Écart entre programmation, crédits disponibles et
 
-###### exécution des crédits de l’année 2017 (AE)
-
 <!-- tableau id=p028-t406 pages=28 -->
-exécution des crédits de l’année 2017 (AE)
+- **Titre** : exécution des crédits de l’année 2017 (AE)
 
 | en M€ | Prévisions | Crédits disponibles | Exécution | dont « EJ différentiel » |
 | --- | --- | --- | --- | --- |
@@ -622,9 +616,9 @@ exécution des crédits de l’année 2017 (AE)
 | Continuité territoriale numérique | 35 |  | 0 | 0 |
 | Frais CDC | 1,5 |  | 1,9 | 1,9 |
 | Total | 466,5 |  | 394,3 | 386,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, prévisions d’après DPG 2017 du programme 343, crédits disponibles qui incluent la LFI, les reports et la LFR, exécution d’après données DGE
+- **Source** : Cour des comptes, prévisions d’après DPG 2017 du programme 343, crédits disponibles qui incluent la LFI, les reports et la LFR, exécution d’après données DGE
+<!-- /tableau -->
 
 [^29]: 29 Utilisé par de nombreux utilisateurs grand public et professionnels, dont certains opérateurs d’importance vitale (OIV), pour gérer leurs services, leurs équipements ou leurs infrastructures 30 Hors RIP et frais de gestion de la CDC, la consommation des crédits par rapport aux prévisions du DPG 2017 est seulement de 23 %
 
@@ -637,10 +631,8 @@ Source : Cour des comptes, prévisions d’après DPG 2017 du programme 343, cr�
 
 La loi de programmation des finances publiques (LPFP) 2014-2019 avait fixé le plafond des CP de la mission Économie à 1 480 M€ (à périmètre constant, hors contribution au CAS Pensions), étant rappelé que pour la troisième année du triennal, ce plafond est indicatif. La LFI 2017, pour sa part, a fixé le plafond à 1 880 M€ en CP à périmètre courant (y compris le CAS Pensions).
 
-###### Tableau n° 4 : Respect du plafond de dépenses (LPFP 2014-2019)
-
 <!-- tableau id=p029-t315 pages=29 -->
-Tableau n° 4 :  Respect du plafond de dépenses (LPFP 2014-2019)
+- **Titre** : Tableau n° 4 :  Respect du plafond de dépenses (LPFP 2014-2019)
 
 |  | En CP (Md€) | 2017 |
 | --- | --- | --- |
@@ -652,9 +644,9 @@ Tableau n° 4 :  Respect du plafond de dépenses (LPFP 2014-2019)
 | Contribution de la mission au CAS pensions (e) |  | 0,24 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) |  | 1,71 |
 |  | Ecart Exécution-LPFP (III=I-II) | -0,06 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données CBCM
+- **Source** : Cour des comptes d’après données CBCM
+<!-- /tableau -->
 
 En neutralisant la recapitalisation d’Areva, le plafond de dépense de la LPFP est quasiment respecté par la mission.
 
@@ -665,18 +657,16 @@ En neutralisant la recapitalisation d’Areva, le plafond de dépense de la LPFP
 
 ##### 1.3.2 Ecarts entre les crédits initiaux et les crédits consommés
 
-###### Tableau n° 5 : Total des dépenses de la mission Économie
-
 <!-- tableau id=p030-t228 pages=30 -->
-Tableau n° 5 :  Total des dépenses de la mission Économie
+- **Titre** : Tableau n° 5 :  Total des dépenses de la mission Économie
 
 | Total mission en M€ | LFI 2016 | Exécutio n 2016 | LFI 2016 format 2017 | Exécutio n 2016 format 2017 | LFI 2017 | Exécuti on 2017 | Variation LFI en % | Variation Exécution en % | Variation LFI retraitée | Variation Exécutio n retraitée en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 1 902,2 | 2 533,4 | 2 077,0 | 4 244,1 | 2 295,8 | 3 781,1 | 20,7 | 49,2 | 10,5 | -10,9 |
 | CP | 1 700,6 | 1 710,0 | 1 875,4 | 3 485,2 | 1 879,8 | 3 465,5 | 10,5 | 102,7 | 0,2 | -0,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2017 et Chorus
+- **Source** : Cour des comptes d’après LFI 2017 et Chorus
+<!-- /tableau -->
 
 Les faits majeurs de l’exécution 2017 sont la recapitalisation d’Areva pour 1 500 M€ en AE et en CP, et l’ouverture de crédits de 8,1 M€ en AE et en CP pour le programme 343, pour financer les établissements scolaires sélectionnés dans le cadre de l'appel à projets « Collèges numériques ruraux ».
 
@@ -965,17 +955,15 @@ Sur le programme 305, le schéma d’emplois à -17 ETPT a été réalisé comme
 
 De façon générale, l’année 2017 a été marquée par : la mise en œuvre de la deuxième phase des mesures concernant les agents de catégorie B du PPCR et la première phase des mesures concernant les agents de catégories A et C, l’augmentation de la valeur du point au 1er février 2017 et la revalorisation de l’indemnité mensuelle de technicité (IMT).
 
-###### Tableau n° 6 : Dépenses de personnel de la mission Économie
-
 <!-- tableau id=p041-t542 pages=41 -->
-Tableau n° 6 :  Dépenses de personnel de la mission Économie
+- **Titre** : Tableau n° 6 :  Dépenses de personnel de la mission Économie
 
 | T2 en M€ | LFI 2016 | Exéc. 2016 | LFI 2016 format 2017 | Exéc. 2016 format 2017 | LFI 2017 | Exéc. 2017 | Variation LFI en % | Variation Exécution en % | Variation LFI retraitée | Variation Exécution retraitée en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE=CP | 932,8 | 913,3 | 924,6 | 906,1 | 937,3 | 920,2 | 0,5 | 0,8 | 1,4 | 1,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2017 et Chorus
+- **Source** : Cour des comptes d’après LFI 2017 et Chorus
+<!-- /tableau -->
 
 [^42]: 42 Pris en charge par la dotation forfaitaire de recensement. Seuls les recrutements ponctuels pour superviser le recensement a pesé sur le titre 2 du programme 220. 43 Bilan d’étape sur le transfert de services de l’Insee à Metz (octobre 2015)
 
@@ -990,10 +978,8 @@ Le non-paiement des bonifications PPCR aux agents de catégorie A de la DGCCRF d
 
 ###### Tableau n° 7 : Évolution de la consommation de T2 du programme
 
-###### 134 (en M€)
-
 <!-- tableau id=p042-t378 pages=42 -->
-134 (en M€)
+- **Titre** : 134 (en M€)
 
 |  | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Consommation crédits 2016 › HCAS | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Consommation crédits 2016 › Total | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Consommation crédits 2017 › HCAS | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Consommation crédits 2017 › Total | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Evolution de la consommation entre 2016 et 2017 › HCAS | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Evolution de la consommation entre 2016 et 2017 › Total | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Ressources 2017 (2) › HCAS | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Ressources 2017 (2) › Total | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Ecart consommation 2017 / ressources › HCAS | PROGRAMME 134 - EVOLUTION CONSOMMATION DE T2 › Ecart consommation 2017 / ressources › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +990,9 @@ Le non-paiement des bonifications PPCR aux agents de catégorie A de la DGCCRF d
 | › AC | 13,64 | 15,85 | 14,12 | 16,36 | 0,48 | 0,51 | 14,33 | 17,17 | 0,21 | 0,81 |
 | Total 134(1) | 281,06 | 388,00 | 286,35 | 395,35 | 5,29 | 7,35 | 295,05 | 408,46 | 8,70 | 13,11 |
 
-(1) : les crédits de la CRE ne sont pas pris en compte (2) base LFI
+- **Note** : (1) : les crédits de la CRE ne sont pas pris en compte (2) base LFI
+- **Source** : Données du responsable du programme 134
 <!-- /tableau -->
-
-Source : Données du responsable du programme 134
 
 Pour le programme 220, la maîtrise de la masse salariale est une priorité de gestion, car elle représente 82,2 % des dépenses totales. L’année 2017 a été marquée par le transfert « entrant » en base des emplois et de la masse salariale des élèves administrateurs et attachés statisticiens du GENES en provenance du programme 192 (4,72 M€ et 113 ETPT en budgétisation, 5,68 M€ et 122 ETPT en exécution). Il permet de faciliter le bon ajustement des places offertes aux concours aux besoins estimés de l’Insee et du service statistique public à horizon de 2 à 3 ans. Une plus grande réactivité est ainsi possible en matière de gestion prévisionnelle des emplois et des compétences (GPEEC) sur le long terme, y compris pour tenir compte des besoins des autres administrations en cadres statisticiens Insee. La circulaire du 3 avril 2017 relative aux conditions d’emploi des enquêtrices et enquêteurs de l’Insee comprend une nouvelle44 revalorisation des grilles indiciaires applicables à ces personnels (703,5 ETPT), pour un coût de 0,3 M€ en 2017, sur un montant total de 23,0 M€ en 2017.
 
@@ -1020,18 +1005,16 @@ La variation de la consommation constatée de crédits entre 2016 et 2017 (+2,17
 
 ### 2.2 Les dépenses de fonctionnement
 
-###### Tableau n° 8 : Dépenses de fonctionnement de la mission Économie
-
 <!-- tableau id=p043-t391 pages=43 -->
-Tableau n° 8 :  Dépenses de fonctionnement de la mission Économie
+- **Titre** : Tableau n° 8 :  Dépenses de fonctionnement de la mission Économie
 
 | T3 en M€ | LFI 2016 | Exécutio n 2016 | LFI 2016 format 2017 | Exécution 2016 format 2017 | LFI 2017 | Exécution 2017 | Variation LFI en % | Variation Exécution en % | Variati on LFI retraité e en % | Variation Exécutio n retraitée en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 525,5 | 623,4 | 591,8 | 2 177,0 | 574,7 | 2 036,5 | 9,4% | 226,7% | -2,9% | -6,5% |
 | CP | 512,0 | 599,6 | 578,3 | 2 153,2 | 572,1 | 2 039,9 | 11,7% | 240,2% | -1,1% | -5,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFI 2017 et Chorus
+- **Source** : Cour des comptes d’après la LFI 2017 et Chorus
+<!-- /tableau -->
 
 Pour le programme 134, le fait majeur est l’ouverture en décret d’avance d’1,5 Md€ de crédits en vue du financement d’une partie du coût de la recapitalisation d’Areva, autofinancé à hauteur de 15 M€ en CP par le programme.
 
@@ -1070,19 +1053,17 @@ Le montant fixé au titre de 2017 s’élevait à 290,9 M€. Il a été revu à
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Rémunération prévue pour les missions exercées par la Banque de France pour le compte de l’État (M€)
-
 <!-- tableau id=p046-t206 pages=46 -->
-Tableau n° 9 : Rémunération prévue pour les missions exercées par la Banque de France pour le compte de l’État (M€)
+- **Titre** : Tableau n° 9 : Rémunération prévue pour les missions exercées par la Banque de France pour le compte de l’État (M€)
 
 |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
 | Objectif de rémunération (M€) | 290,9 | 260,4 | 247,1 | 238,7 |
 | dont surendettement | 199,2 | 167,3 | 157,6 | 150,4 |
 | Nombre de dossiers déposés | 215 000 | 210 000 | 205 000 | 200 000 |
-<!-- /tableau -->
 
-Source : avenant 2 du contrat de performance entre l’État et la BdF (octobre 2016)
+- **Source** : avenant 2 du contrat de performance entre l’État et la BdF (octobre 2016)
+<!-- /tableau -->
 
 A nouveau, les coûts supportés par la Banque de France à raison des prestations qu’elle réalise pour le compte de l’État ne sont pas entièrement financés par les crédits prévus en LFI dans le programme 305. Cette sous-compensation a conduit la Banque, depuis 2014 (sur la base du déficit de compensation de 2013), à appliquer une retenue sur le dividende versé à l’État l’année suivante. L’État a finalement autorisé, par courrier du 20 octobre 2016 la Banque de France à assurer, sur la répartition de son résultat 2015, la compensation des différentiels entre les coûts complets estimés pour 2015 et 2016 et le montant des crédits budgétaires versés ces deux années. Cela a conduit à réduire le dividende versé à l’État en 2016 sur le résultat de 2015 de 18,6 %46 du déficit de compensation des années 2015 et 2016. Le dividende versé à l’État a été réduit de 15,3 M€ en 2016. Ce courrier a également autorisé la Banque à minorer le dividende versé à l’État en 2017 et 2018 dès lors que les crédits budgétaires seraient insuffisants. C’est ainsi que le dividende versé en 2017 au titre du résultat de 2016 a été réduit de 19,7 %47 de la sous-compensation attendue en 2017 (34,5 M€) soit 6,8 M€. Contrevenant au principe budgétaire d’universalité (règle de non contraction des recettes et des dépenses), cet accord constitue un contournement de la norme de dépenses auquel il convient de remédier.
 
@@ -1091,10 +1072,8 @@ A nouveau, les coûts supportés par la Banque de France à raison des prestatio
 <!-- p. 47 -->
 <!-- entete-page: MISSION ÉCONOMIE 47 -->
 
-###### Tableau n° 10 : Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État et compensation versée par l’État (M€)
-
 <!-- tableau id=p047-t224 pages=47 -->
-Tableau n° 10 : Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État et compensation versée par l’État (M€)
+- **Titre** : Tableau n° 10 : Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État et compensation versée par l’État (M€)
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1107,14 +1086,12 @@ Tableau n° 10 : Coûts engagés par la Banque de France pour les missions effec
 | › Zone franc | 0,8 | 0,8 | 0,8 | 0,7 | 0,7 | 0,7 | 0,7 |
 | Montant remboursé par l'État | 316,6 | 316,7 | 304,6 | 290,0 | 272,7 | 250,0 | 249,2 |
 | Déficit de compensation | 14,3 | 1,9 | 5,3 | 14,9 | 31,2 | 51,1 | 34,5 |
+
+- **Source** : BdF
 <!-- /tableau -->
 
-Source : BdF
-
-###### Tableau n° 11 : Minoration des dividendes versés à l’État en compensation de l’insuffisance de rémunération (M€)
-
 <!-- tableau id=p047-t505 pages=47 -->
-Tableau n° 11 : Minoration des dividendes versés à l’État en compensation de l’insuffisance de rémunération (M€)
+- **Titre** : Tableau n° 11 : Minoration des dividendes versés à l’État en compensation de l’insuffisance de rémunération (M€)
 
 | Déficit de compensation de | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -1123,9 +1100,9 @@ Tableau n° 11 : Minoration des dividendes versés à l’État en compensation 
 | Sur dividende | 2013 | 2014 | 2015 | 2015 | 2016 |
 | Taux de l'ajustement en % | 15,50 | 18,60 | 18,60 | 18,60 | 19,70 |
 | Minoration du dividende | 0,7 | 2,8 | 5,8 | 9,5 | 6,8 |
-<!-- /tableau -->
 
-Source : Banque de France
+- **Source** : Banque de France
+<!-- /tableau -->
 
 Nota bene : La minoration du dividende de 2013 versé en 2014 s’est fait sur un chiffrage provisoire de sous compensation (4,8 M€) tandis que la valeur définitive s’établissait à 5,3 M€
 
@@ -1136,10 +1113,8 @@ La rémunération des instituts d’émission d’outre-mer de 2016 a été pay�
 
 ###### Tableau n° 12 : Décomposition du coût définitif 2016 des activités
 
-###### réalisées par l’IEDOM pour le compte de l’État
-
 <!-- tableau id=p048-t285 pages=48 -->
-réalisées par l’IEDOM pour le compte de l’État
+- **Titre** : réalisées par l’IEDOM pour le compte de l’État
 
 | En M€ | 2016 › Tenue des commissions de surendettement | 2016 › Tenue du compte du Trésor | 2016 › Tenue du FICOM | 2016 › Mise en circulation des monnaies | 2016 › Total prestatio ns IEDOM |
 | --- | --- | --- | --- | --- | --- |
@@ -1147,10 +1122,9 @@ réalisées par l’IEDOM pour le compte de l’État
 | Coûts indirects | 2,82 | 0,002 | 0,022 | 0,062 | 2,90 |
 | Coûts complets | 5,59 | 0,043* | 0,087 | 0,16 | 5,88 |
 
-* La réduction significative du coût complet pour cette activité s’explique par le transfert, le 5 octobre 2015, à la BdF des activités de tenue et de gestion des comptes du Trésor domien (entrée en vigueur d’Atena, application de la BdF utilisée pour la tenue des comptes automatisée en euro et des services bancaires pour la clientèle institutionnelle).
+- **Note** : * La réduction significative du coût complet pour cette activité s’explique par le transfert, le 5 octobre 2015, à la BdF des activités de tenue et de gestion des comptes du Trésor domien (entrée en vigueur d’Atena, application de la BdF utilisée pour la tenue des comptes automatisée en euro et des services bancaires pour la clientèle institutionnelle).
+- **Source** : DGT
 <!-- /tableau -->
-
-Source : DGT
 
 Pour le programme 220, les dépenses de fonctionnement représentent 67,6 % des crédits HT2. Les principaux postes de dépenses courantes de l'Insee sont les loyers (hausse de 0,5 %), les dépenses liées aux implantations pour un montant de 23 M€ en CP (hausse de 1,1 %), les dépenses informatiques (3,4 M€ en matériel et 6,2 M€ en licences) et les frais de déplacement (6,4 M€), en hausse de 0,3 M€ par rapport à 2016, en particulier du fait des réorganisations liées à la réforme territoriale.
 
@@ -1163,18 +1137,16 @@ Le déménagement des 1 200 agents de l’Insee actuellement répartis sur deux 
 
 ### 2.3 Les dépenses d’intervention
 
-###### Tableau n° 13 : Dépenses d’intervention de la mission Économie
-
 <!-- tableau id=p049-t344 pages=49 -->
-Tableau n° 13 :  Dépenses d’intervention de la mission Économie
+- **Titre** : Tableau n° 13 :  Dépenses d’intervention de la mission Économie
 
 | T6 en M€ | LFI 2016 | Exécution 2016 | LFI 2016 format 2017 | Exécution 2016 format 2017 | LFI 2017 | Exécution 2017 | Variation LFI en % | Variation Exécution en % | Variation LFI retraitée en % | Variation Exécution retraitée en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 463,4 | 1 102,4 | 580,1 | 1 266,7 | 790,6 | 821,2 | 70,59 | -25,51 | 36,28 | -35,1 |
 | CP | 275,3 | 303,1 | 392,0 | 531,9 | 377,3 | 503,0 | 37,0 | 65,9 | -3,8 | -5,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFI 2017 et Chorus
+- **Source** : Cour des comptes d’après la LFI 2017 et Chorus
+<!-- /tableau -->
 
 ###### 2.3.1.1 La hausse des dépenses d’intervention provient des transferts et du rattrapage de dépenses de 2016
 
@@ -1222,10 +1194,8 @@ A titre exceptionnel, la DGE a participé au financement d’une aide au redéma
 
 ###### Tableau n° 14 : Evolution des dépenses d’intervention du programme
 
-###### 134 (exécutions 2014-2017)
-
 <!-- tableau id=p053-t206 pages=53 -->
-134 (exécutions 2014-2017)
+- **Titre** : 134 (exécutions 2014-2017)
 
 | En CP | 2014 | 2015 | 2016 | 2017 | Variation 2014/2017 en % | Variation 2016/2017 en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1263,9 +1233,9 @@ A titre exceptionnel, la DGE a participé au financement d’une aide au redéma
 | PIA 2017 |  |  |  | 0,1 |  |  |
 | Total | 427,4 | 368,4 | 293,7 | 469,5 | 10% | 60% |
 | Total après retraitement | 194,4 | 139,3 | 138,0 | 218,0 | 12% | 58% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du responsable du P134
+- **Source** : Cour des comptes, d’après les données du responsable du P134
+<!-- /tableau -->
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
@@ -1300,20 +1270,17 @@ Le taux de réponse par internet croît continument depuis sa mise en applicatio
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 15 : Consommation de la DFR
-
 <!-- tableau id=p056-t194 pages=56 -->
-Tableau n° 15 : Consommation de la DFR
+- **Titre** : Tableau n° 15 : Consommation de la DFR
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Consommation de CP | 22,25 | 24,20 | 22,64 | 21,00 | 23,34 |
 | Dont COM | 0,15 | 2,10 | 0,02 | 0 | 2,6 |
+
+- **Source** : Insee
+- **Note** : À partir de 2017, Mayotte n’est plus considéré comme COM, mais comme DOM pour le versement de la DFR
 <!-- /tableau -->
-
- Source : Insee
-
-NB : À partir de 2017, Mayotte n’est plus considéré comme COM, mais comme DOM pour le versement de la DFR
 
 Sur le programme 305, les dépenses d’intervention comprennent la contribution de la France au financement de l’association Bruegel et les participations de l’État aux financements de l’Institut Louis Bachelier et de l’Institut européen de régulation financière (IERF) pour un montant total de 1,2 M€, en baisse de 7,7 % par rapport à 2016.
 
@@ -1349,18 +1316,16 @@ Compte tenu du nombre limité de dossiers concernés, du fait que l’instructio
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
-###### Tableau n° 16 : Dépenses d’investissement de la mission
-
 <!-- tableau id=p058-t541 pages=58 -->
-Tableau n° 16 :  Dépenses d’investissement de la mission
+- **Titre** : Tableau n° 16 :  Dépenses d’investissement de la mission
 
 | T5 en M€ | LFI 2016 | Exécution 2016 | LFI 2016 format 2017 | Exécution 2016 format 2017 | LFI 2017 | Exécution en 2017 | Variation LFI en % | Variation Exécution en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 2,1 | 4,3 | 2,1 | 4,3 | 4,5 | 3,1 | 114,2 | -27,0 |
 | CP | 2,0 | 3,9 | 2,0 | 3,9 | 4,3 | 2,3 | 115,0 | -41,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFI pour 2017 et Chorus
+- **Source** : Cour des comptes d’après la LFI pour 2017 et Chorus
+<!-- /tableau -->
 
 [^57]: 57 Réponse au questionnaire adressé par la Cour des comptes, 15 janvier 2018 58 Loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises
 
@@ -1396,10 +1361,8 @@ En LFI, leur plafond d’emplois s’élevait à 2 612 ETPT, soit un recul de 16
 
 En exécution, la réduction est encore plus significative, puisque les opérateurs affichent 2 551 ETPT, soit un recul de 61 ETPT (-2,3 %) par rapport au plafond autorisé et de 31 ETP (-1,2 %) par rapport au ETP réels de fin 2016, ce qui représente un véritable effort, plus important qu’en 2016 (-0,3 %) et 2015 (-0,8 %).
 
-###### Tableau n° 17 : Effectifs des opérateurs de la Mission Économie
-
 <!-- tableau id=p060-t352 pages=60 -->
-Tableau n° 17 : Effectifs des opérateurs de la Mission Économie
+- **Titre** : Tableau n° 17 : Effectifs des opérateurs de la Mission Économie
 
 | Mission Économie | Effectifs (plafond d'emplois) en ETPT › LFI 2016 | Effectifs (plafond d'emplois) en ETPT › Exécution 2016 | Effectifs (plafond d'emplois) en ETPT › LFI 2017 | Effectifs (plafond d'emplois) en ETPT › Exécution 2017 | Effectifs (plafond d'emplois) en ETPT › LFI 2016 / LFI 2017 en % | Effectifs (plafond d'emplois) en ETPT › Exécution 2016 / LFI 2017 en % | Effectifs (plafond d'emplois) en ETPT › Exécution 2016 / Exécution 2017 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1409,9 +1372,9 @@ Tableau n° 17 : Effectifs des opérateurs de la Mission Économie
 | ANFr | 305 | 299 | 304 | 292 | -0,3 | \+1,6 | -2,3 |
 | Business France | 1532 | 1524 | 1523 | 1518 | -0,6 | = | = |
 | Total | 2628 | 2580 | 2612 | 2551 | -0,6 | \+1,2 | -1,2 |
-<!-- /tableau -->
 
-Source : SG Minefi
+- **Source** : SG Minefi
+<!-- /tableau -->
 
 ###### 2.5.1.2 Les subventions aux opérateurs continuent de baisser
 
@@ -1424,10 +1387,8 @@ Conformément à la proportion des opérateurs dans le programme, c’est Busine
 
 ###### Tableau n° 18 : Les ressources budgétaires des opérateurs de la
 
-###### mission
-
 <!-- tableau id=p061-t207 pages=61 -->
-mission
+- **Titre** : mission
 
 | Mission Économie (M€) | Budget (SCSP hors transferts) › LFI 2016 | Budget (SCSP hors transferts) › Exé 2016 | Budget (SCSP hors transferts) › Exé 2016 | Budget (SCSP hors transferts) › LFI 2017 | Budget (SCSP hors transferts) › LFI 2017 | Budget (SCSP hors transferts) › Exé 2017 | Budget (SCSP hors transferts) › Exé 2017 | Budget (SCSP hors transferts) | Budget (SCSP hors transferts) › LFI 2016/ › LFI 2017 en % | Budget (SCSP hors transferts) › Exé 2016 / › Exé 2017 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1435,9 +1396,9 @@ mission
 | ANFr | 31,79 |  | 30,58 |  | 31,30 |  | 30,6 |  | -1,5 | = |
 | Business France | 101,35 | 96,25 |  | 98,12 |  | 92,1 |  | -3,2 |  |  |
 | Total | 139,41 |  | 132,69 |  | 135,4 |  | 128,4 |  | -2,9 | -3,2 |
-<!-- /tableau -->
 
-Source : SG Minefi Note : la FNPCA n’apparaît pas dans la LFI pour 2017 et l’INPI est financé par des redevances, d’où leur absence dans ce tableau.
+- **Source** : SG Minefi Note : la FNPCA n’apparaît pas dans la LFI pour 2017 et l’INPI est financé par des redevances, d’où leur absence dans ce tableau.
+<!-- /tableau -->
 
 L’exécution 2017 atteint 97,7 % des emplois et 94,9 % des subventions, marquant une baisse un peu plus sensible qu’en 2016 où ces taux de consommation étaient respectivement de 98 % et 95,6 %.
 
@@ -1475,17 +1436,15 @@ responsables du programme : au 30 avril 2017, la DGT estimait, dans son point de
 
 ###### depuis plusieurs années ; en trois ans, les moyens budgétaires alloués à Business France ont chuté de plus de 10 % en lois de finances et de près de 13 % en exécution ;
 
-###### Tableau n° 19 : Les subventions de Business France
-
 <!-- tableau id=p063-t310 pages=63 -->
-Tableau n° 19 : Les subventions de Business France
+- **Titre** : Tableau n° 19 : Les subventions de Business France
 
 | (M€) | Subventions pour charge de service public › LFI 2015 | Subventions pour charge de service public › Exécu tion 2015 | Subventions pour charge de service public › LFI 2016 | Subventions pour charge de service public › Exécu tion 2016 | Subventions pour charge de service public › LFI 2017 | Subventions pour charge de service public › Exécuti on 2017 | Évolution › /LFI/Exécution en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Business France | 108,8 | 105,4 | 101,4 | 96,25 | 97,76 | 92,1 | -11 / -12,6 |
-<!-- /tableau -->
 
-Source : SG Minefi
+- **Source** : SG Minefi
+<!-- /tableau -->
 
 - elle est défendue par la tutelle de l’opérateur qui estime que
 
@@ -1776,10 +1735,8 @@ Ces handicaps méthodologiques étant identifiés, les objectifs et indicateurs 
 <!-- p. 77 -->
 <!-- entete-page: MISSION ÉCONOMIE 77 -->
 
-###### Tableau n° 20 : Objectifs et indicateurs du programme 134
-
 <!-- tableau id=p077-t195 pages=77 -->
-Tableau n° 20 : Objectifs et indicateurs du programme 134
+- **Titre** : Tableau n° 20 : Objectifs et indicateurs du programme 134
 
 |  | Objectifs |  | N° |  | Indicateurs |  | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1787,9 +1744,9 @@ Tableau n° 20 : Objectifs et indicateurs du programme 134
 | › «Améliorer l’efficacité des soutiens publics à l’internationalisation des entreprises » |  | 134-2.1 |  | « Évolution de l’efficience du financement public de Business France en matière d’internationalisation des entreprises » |  | -16,3 (meilleur que l’objectif de -3) |  |
 | › « Assurer le fonctionnement loyal et sécurisé des marchés » |  | 134-3.1 134-3.2 |  | « Taux de suite opérationnelle des indices de pratiques anti-concurrentielles transmis aux services spécialisés » « Part des suites correctives et répressives dans les suites aux contrôles d'établissements » |  | Résultat de 42,25 % pour une cible de 42,2 %, identique à 2016 Résultat de 36,3 % pour une cible de 32 %, identique à 2016 |  |
 | › « Promouvoir l’offre touristique de qualité et le tourisme social » |  | 134-4.1 |  | « Impact des politiques sociales de l’ANCV » |  | 234 464 bénéficiaires, inférieur au 250 000 attendus |  |
-<!-- /tableau -->
 
-Source : Minefi, Cour des Comptes
+- **Source** : Minefi, Cour des Comptes
+<!-- /tableau -->
 
 Pour les indicateurs 1.1., 1.2 et 2.1., il a fallu attendre les chiffres du RAP pour les connaître.
 
@@ -1815,10 +1772,8 @@ Ils ont été en constant progrès sur 5 ans et ont tous été largement atteint
 <!-- p. 79 -->
 <!-- entete-page: MISSION ÉCONOMIE 79 -->
 
-###### Tableau n° 21 : Objectifs et indicateurs du programme 220
-
 <!-- tableau id=p079-t194 pages=79 -->
-Tableau n° 21 : Objectifs et indicateurs du programme 220
+- **Titre** : Tableau n° 21 : Objectifs et indicateurs du programme 220
 
 | Objectifs | N° | Indicateurs | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -1826,9 +1781,9 @@ Tableau n° 21 : Objectifs et indicateurs du programme 220
 | › « Traiter les enquêtes de recensement dans les délais qui assurent la qualité » | 220-2.1 | « Pourcentage des communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits » | Atteint (99,99%) |
 | › « Alléger la charge de réponse des entreprises aux enquêtes statistiques » | 220-3.1 | « Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des enquêtes annuelles sectorielles » | Atteint (< 50 mn) |
 | › « Assurer l’efficience de l’enquête régulière emploi continu » | 220-4.1 | « Indice d’évolution du coût unitaire de la collecte régulière de l’enquête emploi en continu depuis 2006 (base 100 en 2006) » | Atteint (107,4 supérieur à l’objectif de 100) |
-<!-- /tableau -->
 
-Source : Minefi, Cour des Comptes
+- **Source** : Minefi, Cour des Comptes
+<!-- /tableau -->
 
 Alors que ces objectifs et indicateurs suscitaient la satisfaction, l’administration annonce qu’ils sont profondément remaniés à partir de cette année et pour toute la programmation triennale 2018-2020. Le premier, portant sur les délais de diffusion des statistiques, est le seul conservé. Les trois suivants sont supprimés, pour des motifs variables :
 
@@ -1887,10 +1842,8 @@ France, sa performance est contrastée : le nombre de dossiers traités par agen
 
 ###### La Cour recommande à l’administration et à la Banque de France de réexaminer les conditions économiques de traitement des dossiers de surendettement pour en réduire le coût moyen.
 
-###### Tableau n° 1 : Objectifs et indicateurs du programme 305
-
 <!-- tableau id=p082-t352 pages=82 -->
-Tableau n° 1 :  Objectifs et indicateurs du programme 305
+- **Titre** : Tableau n° 1 :  Objectifs et indicateurs du programme 305
 
 |  | Objectifs |  | N° |  | Indicateurs |  | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1898,9 +1851,9 @@ Tableau n° 1 :  Objectifs et indicateurs du programme 305
 | › « Contribuer à l’accessibilité et à la clarté de la norme fiscale » |  | 305-2.1 305-2.2 |  | « Fiabilité de la prévision de la dépense fiscale » « Délai de production de la doctrine fiscale opposable à l’administration » |  | Dépense fiscale 2017 réévaluée à 93 Md€ vs. une prévision à 89,9 Md€ dans le PLF Délai de 6 mois pour la publication respectée à 66,7 % vs. cible à 70 % |  |
 | › « Assurer l’efficacité du réseau international de la DG Trésor » |  | 305-3.1 |  | « Mise à disposition par les services économiques d’une information économique ciblée, pertinente et actualisée » |  | 92 % des services atteignent l’objectif sur une cible de 90 % |  |
 | › « Assurer un traitement efficace du surendettement » |  | 305-4.1 |  | 6 indicateurs relatifs à la gestion des dossiers individuels |  | Délai de traitement moyen de 4,11 mois vs. cible de 3,7 Coût de traitement de 1 033 € vs. cible de 883 € 165 dossiers traités par agent en moyenne vs. cible de 154 |  |
-<!-- /tableau -->
 
-Source : Minefi, Cour des Comptes
+- **Source** : Minefi, Cour des Comptes
+<!-- /tableau -->
 
 <!-- p. 83 -->
 <!-- entete-page: MISSION ÉCONOMIE 83 -->
@@ -1928,10 +1881,8 @@ La base de données utilisée pour les logements est celle de l’Insee87 et cel
 
 ###### Tableau n° 2 : Nombre de logements et locaux professionnels
 
-###### éligibles au THD
-
 <!-- tableau id=p084-t206 pages=84 -->
-éligibles au THD
+- **Titre** : éligibles au THD
 
 | en millions | Zone très dense | Total |
 | --- | --- | --- |
@@ -1940,9 +1891,9 @@ La base de données utilisée pour les logements est celle de l’Insee87 et cel
 | Locaux professionnels | 0,4 | 2,2 |
 | Total estimation Cour | 6,5 | 37,0 |
 | Estimation ARCEP | 6,4 | 35,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Insee, zonage des communes de l’ARCEP et estimation issue du projet de décision de l’ARCEP90
+- **Source** : Cour des comptes d’après données Insee, zonage des communes de l’ARCEP et estimation issue du projet de décision de l’ARCEP90
+<!-- /tableau -->
 
 L’ARCEP indique, dans son projet de décision d’octobre 201790, le nombre estimé de lignes du réseau de communications électroniques français (35,5 millions, contre 37,0 millions calculés par la Cour), ainsi que la part de ces lignes dans les zones d’initiative publique (15,9 millions). L’écart entre l’estimation de l’ARCEP et le calcul réalisé par la Cour avec les bases de données de l’Insee (+ 4 %) reste faible.
 

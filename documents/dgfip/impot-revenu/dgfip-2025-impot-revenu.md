@@ -47,7 +47,6 @@ La CDHR, depuis 2025, vise à assurer une imposition minimale de 20 % du revenu
 
 <!-- p. 2 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
-<!-- pied-page: 2 -->
 
 Les RICI accordés s’élèvent à 20 Md€, soit une hausse de 0,7 % (contribution de -0,2 point de pourcentage). Le reste des contributions à l’évolution de l’IR net (-0,1 point de pourcentage) est composé d'une variété de petites impositions (par exemple : la taxe des agents généraux d’assurance, l’impôt sur les revenus perçus avant ou après expatriation) [encadré 3].
 
@@ -73,7 +72,6 @@ En 2025, les foyers fiscaux déclarent un revenu net total de 1 553 Md€ (+0,
 
 <!-- p. 3 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
-<!-- pied-page: 3 -->
 
 Ces différents types de revenu ont contribué dans des proportions variables à la progression du revenu total [tableau 1]. Les TS ont augmenté de 15 Md€ en 2025, soit une hausse de 1,6 % qui contribue à 1,0 point de pourcentage à la croissance du revenu total. A titre de comparaison, la masse salariale du secteur privé a évolué de 1,9 % en 2025 (Urssaf) et celle du secteur public de 0,8 % (Insee). Les pensions et rentes ont augmenté de 13 Md€ (contribution de 0,8 point), soit une progression de 3,3 %, deux fois plus rapide que celle des TS.
 
@@ -85,10 +83,8 @@ Les revenus divers et les bénéfices agricoles sont les deux catégories de rev
 
 Enfin, la baisse des revenus fonciers s’explique principalement par un montant de déficits fonciers relativement élevé (14 Md€ en 2025, +12 %) ; les bénéfices demeurant globalement stables (+0,4 %).
 
-### Tableau 1 : Évolution et décomposition des revenus déclarés en 2024 et 2025
-
 <!-- tableau id=p003-t529 pages=3 -->
-Tableau 1 : Évolution et décomposition des revenus déclarés en 2024 et 2025
+- **Titre** : Tableau 1 : Évolution et décomposition des revenus déclarés en 2024 et 2025
 
 | Catégorie de revenus déclarés | Montant 2024 (en Md€) | Montant 2025 (en Md€) | Répartition (en %) | Évolution annuelle (en %) | Contribution à l'évolution (point de %) |
 | --- | --- | --- | --- | --- | --- |
@@ -109,7 +105,6 @@ Tableau 1 : Évolution et décomposition des revenus déclarés en 2024 et 2025
 
 <!-- p. 4 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
-<!-- pied-page: 4 -->
 
 # L’impôt hors barème acquitté par le dixième de foyers au revenu le plus élevé diminue
 
@@ -117,10 +112,8 @@ Les évolutions du revenu fiscal de référence (RFR) par part fiscale sont rela
 
 L’impôt au barème progresse relativement plus pour les 6e et 7e dixièmes (+7,0 % et +4,1 % respectivement) que pour les dixièmes les plus élevés (+2,2 % pour le 9e dixième, +1,3 % pour le dernier dixième). Pour les foyers compris entre le 3e et le 5e décile de revenu, l’impôt au barème acquitté progresse de plus de 10 %, mais beaucoup de foyers sont parmi eux sont non imposables, leur faible niveau d’impôt moyen est donc sujet à de fortes variations pas nécessairement significatives.
 
-### Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, revenus 2025
-
 <!-- tableau id=p004-t339 pages=4 -->
-Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, revenus 2025
+- **Titre** : Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, revenus 2025
 
 | Répartition des foyers selon les déciles de revenu par part | RFR par part fiscale › Moyenne (en €) | RFR par part fiscale › Évolution (en %) | Impôt au barème › Moyenne (en €) | Impôt au barème › Évolution (en %) | Impôt hors barème › Moyenne (en €) | CEHR › Moyenne (en €) | Impôt hors barème › Évolution (en %) | CEHR › Évolution (en %) | CDHR › Moyenne (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -143,14 +136,13 @@ Tableau 2 : Impôt au barème et hors barème par décile de RFR par part, reven
 | dont dernier centième | 81,14 | -0,82 | 24,54 | 0,52 | 6,03 | 1,39 | -17,7 | -28,3 | 0,62 |
 | dont dernier millième | 30,54 | -0,70 | 7,41 | 0,66 | 3,73 | 1,32 | -14,7 | -27,1 | 0,57 |
 
+- **Lecture** : Les 10 % des foyers fiscaux les plus aisés s'acquittent en moyenne de 16 339 € au titre de l’impôt au barème, de 1 801 € au titre de l’impôt hors barème, de 330 € de CEHR et de 148 € de CDHR. Source : DGFiP, fichier des déclarations de revenus (Pote).
+
 n.s. : non significatif. Les revenus des foyers des deux premiers dixièmes sont composés d’une part importante de prestations sociales non imposables et ne faisant pas l’objet de déclaration fiscale, ils ne sont donc pas couverts par cette étude. Dans certains cas plus marginaux, les revenus peuvent être pour partie imposés à l’étranger, conduisant à un taux d’imposition artificiellement élevé.
 <!-- /tableau -->
 
-Lecture : Les 10 % des foyers fiscaux les plus aisés s'acquittent en moyenne de 16 339  € au titre de l’impôt au barème, de 1 801 € au titre de l’impôt hors barème, de 330 €  de CEHR et de 148 € de CDHR. Source : DGFiP, fichier des déclarations de revenus (Pote).
-
 <!-- p. 5 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
-<!-- pied-page: 5 -->
 
 L’évolution de l’imposition hors barème entre les foyers classés par niveau de revenu est à peu près opposée à celle au barème. L’impôt hors barème croît entre le 4 et le 9 dixième des ᵉ ᵉ foyers classés par décile de RFR, avec des hausses relatives allant du simple au double (entre 4,5 % et 9,6 %), bien que représentant des montants relativement faibles (entre 12 et 74 € en moyenne par foyer selon le dixième). En revanche, pour le dernier dixième, l’impôt hors barème baisse de plus de 20 %, en lien à la fois avec la baisse de leur RFR par part (les RCM diminuent). Le même mouvement est observé sur la CEHR.
 
@@ -189,7 +181,6 @@ En 2025, 13 millions de foyers fiscaux ont bénéficié d’au moins une réduc
 
 <!-- p. 6 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
-<!-- pied-page: 6 -->
 
 Deux dispositifs participent pour 2,4 points de pourcentage à l’augmentation globale de 0,7 % des RICI : le CI pour les services à la personne (+0,3 Md€, contribution de 1,7 point) et la RI pour les revenus de source étrangère (+0,1 Md€, contribution de 0,7 point). Cette dernière pèse de manière importante, mais elle n’est pas accordée en contrepartie d’une dépense en France : elle vise à effacer une double imposition en cas de revenus perçus hors de France et déjà imposés.
 
@@ -216,15 +207,14 @@ Les foyers fiscaux ayant un revenu supérieur au dernier décile de RFR par part
 | dernier dixième | 16 146 | -1,4 | -0,3 | 2 503 | -0,8 | 0,1 | 18,1 | 15,7 |
 | dont dernier centième | 69 125 | -5,1 | -1,4 | 8 602 | -3,5 | -0,5 | 23,4 | 20,8 |
 | dont dernier millième | 281 086 | -9,4 | -1,2 | 29 871 | -8,0 | -0,5 | 23,9 | 21,6 |
-<!-- /tableau -->
 
-Note : L’évolution de l’IR net est une formule stricte du taux de variation. Pour les foyers du 1 er dixième qui avaient reçu 31 € de remboursement en 2024 et qui reçoivent 30 € en 2025, l’évolution de leur IR net est donc négative. (*) Les RICI PFU permettent d’éviter la double imposition des RCM et n’ont pas d'impact sur le montant des recettes nettes d'IR. Lecture : Les 10 % des foyers fiscaux les plus modestes perçoivent en moyenne 30 € au titre de l’IR. Source : DGFiP, fichier des déclarations de revenus (Pote).
+- **Note** : L’évolution de l’IR net est une formule stricte du taux de variation. Pour les foyers du 1 er dixième qui avaient reçu 31 € de remboursement en 2024 et qui reçoivent 30 € en 2025, l’évolution de leur IR net est donc négative. (*) Les RICI PFU permettent d’éviter la double imposition des RCM et n’ont pas d'impact sur le montant des recettes nettes d'IR. Lecture : Les 10 % des foyers fiscaux les plus modestes perçoivent en moyenne 30 € au titre de l’IR. Source : DGFiP, fichier des déclarations de revenus (Pote).
+<!-- /tableau -->
 
 En bas de l’échelle des revenus, les foyers fiscaux du premier dixième perçoivent en moyenne 30 € au titre de la restitution de CI. Les foyers des 2 au 4 dixième bénéficient également d’un ᵉ ᵉ versement moyen compris entre 72 € et 141 €.
 
 <!-- p. 7 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
-<!-- pied-page: 7 -->
 
 Le montant moyen des RICI augmente avec le niveau de revenu : il atteint 2 503 € pour les foyers du dernier dixième, contre seulement 30 € pour ceux du premier dixième. Cette grande variation a pour conséquence de diminuer l’écart entre le taux d’imposition des premiers et des derniers dixièmes de RFR ; l’écart entre le taux d’imposition du 6e et du dernier dixième passe de 16,3 à 14,6 points après prise en compte des RICI. Ce mécanisme des RICI permet aussi aux foyers des deuxième au cinquième dixièmes de passer d’un taux d’imposition brut positif a un taux d’imposition négatif (de 0,2 % à - 0,8 % pour le deuxième dixième par exemple).
 
@@ -232,10 +222,8 @@ Les foyers acquittant un impôt net (hormis ceux du dernier dixième) sont ceux 
 
 L’impôt net acquitté par les foyers du dernier dixième de revenu représente 15,7 % de leur RFR. La baisse des revenus déclarés par ces foyers en 2025 a fait baisser leur impôt sur le revenu net, de sorte que leur taux d’imposition (avant et après RICI) est resté stable par rapport à 2024. Le taux d’imposition net augmente de trois points pour les foyers du dernier millième de RFR, sans doute en lien avec la mise en œuvre de la CDHR qui assure une imposition minimum de 20 % du RFR sur les plus hauts revenus. Les effets indirects de la CDHR liés aux comportements des contribuables, à savoir la baisse marquée des montants de RCM déclarés en 2025, en moyenne moins imposés que les revenus au barème pour ces niveaux de revenus, ont aussi pu jouer à la hausse sur le taux d’imposition.
 
-### Tableau 5 : Taux d’imposition moyen du revenu après RICI dans le RFR pour les foyers classés par décile de RFR
-
 <!-- tableau id=p007-t443 pages=7 -->
-Tableau 5 : Taux d’imposition moyen du revenu après RICI dans le RFR pour les foyers classés par décile de RFR
+- **Titre** : Tableau 5 : Taux d’imposition moyen du revenu après RICI dans le RFR pour les foyers classés par décile de RFR
 
 | Répartition des foyers selon les déciles de revenu par part 1er dixième | 2024 (en %) n.s. | Taux d'imposition moyen du revenu après RICI 2025 (en %) n.s. | Variation (en%) n.s. |
 | --- | --- | --- | --- |
@@ -256,7 +244,6 @@ revenu. Source : DGFiP, fichier des déclarations de revenus 2024 et 2025 (Pote)
 
 <!-- p. 8 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
-<!-- pied-page: 8 -->
 
 ## Encadré 1 : Calendrier de publication
 
@@ -278,7 +265,6 @@ La CDHR est égale à la différence entre 20 % d’un « RFR ajusté » et d
 
 <!-- p. 9 -->
 <!-- entete-page: DGFiP Statistiques L’impôt sur le revenu 2025 N° 53 — NOVEMBRE 2026 -->
-<!-- pied-page: 9 -->
 
 ## Encadré 3 : Les mécanismes de calcul de l’IR
 

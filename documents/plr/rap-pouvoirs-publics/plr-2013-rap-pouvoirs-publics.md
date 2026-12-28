@@ -144,7 +144,7 @@ Les charges et les produits 2013 sont retracés dans le tableau ci-dessous. Pour
 | Total des recettes (hors produits calculés) | 112 012 174 | 105 299 390 | 105 433 252 | 104 632 817 |
 | TOTAL DES PRODUITS | 116 218 554 | 111 041 936 | 105 433 252 | 108 982 582 |
 
-* Allocation d’aide au retour à l’emploi
+- **Note** : * Allocation d’aide au retour à l’emploi
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -461,10 +461,8 @@ La dotation budgétaire allouée au Conseil constitutionnel pour l’exercice 20
 
 ### ANALYSE DES DÉPENSES PAR ACTION
 
-### Action I : Contrôle des normes
-
 <!-- tableau id=p022-t448 pages=22 -->
-Action I : Contrôle des normes
+- **Titre** : Action I : Contrôle des normes
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -472,7 +470,7 @@ Action I : Contrôle des normes
 <!-- /tableau -->
 
 <!-- tableau id=p022-t564 pages=22 -->
-La dépense est conforme à la prévision budgétaire (-0,32 %). Action II : Élections
+- **Titre** : La dépense est conforme à la prévision budgétaire (-0,32 %). Action II : Élections
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -492,10 +490,8 @@ Les dépenses consacrées aux relations extérieures sont très proches de la pr
 <!-- p. 23 -->
 <!-- entete-page: PLR 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Conseil constitutionnel 23 -->
 
-### Action IV : Entretien et travaux
-
 <!-- tableau id=p023-t139 pages=23 -->
-Action IV : Entretien et travaux
+- **Titre** : Action IV : Entretien et travaux
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -516,10 +512,8 @@ Les frais généraux restent maîtrisés, malgré un dépassement de la dotation
 
 La dotation budgétaire allouée en 2013 est créditrice de 1 607 939,88 €, conséquence de la pluri-annualité de la programmation des travaux.
 
-### DÉPENSES 2013 – RÉPARTITION EN ACTIONS
-
 <!-- tableau id=p023-t529 pages=23 -->
-DÉPENSES 2013 – RÉPARTITION EN ACTIONS
+- **Titre** : DÉPENSES 2013 – RÉPARTITION EN ACTIONS
 
 | Actions | Membres › Dotation | Membres › Dépense | Personnels › Dotation | Personnels › Dépense | Fonctionnement › Dotation | Fonctionnement › Dépense | Totaux › Dotation | Totaux › Dépense |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,7 +561,7 @@ Sur cet excédent, une somme de 28 454,99 € a été reversée au paiement du n
 <!-- entete-page: PLR 2013 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 27 -->
 
 <!-- tableau id=p027-t139 pages=27 -->
-Comparatif prévisions / dépenses réelles courantes sur l’année 2013
+- **Titre** : Comparatif prévisions / dépenses réelles courantes sur l’année 2013
 
 | Rubrique | Prévisions | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -598,7 +592,7 @@ Comparatif prévisions / dépenses réelles courantes sur l’année 2013
 <!-- /tableau -->
 
 <!-- tableau id=p027-t528 pages=27 -->
-Reversements C.J.R. exercice budgétaire 2013
+- **Titre** : Reversements C.J.R. exercice budgétaire 2013
 
 |  | Rubrique | Montants |
 | --- | --- | --- |

@@ -105,13 +105,11 @@ par M. Gérald DARMANIN Ministre de l’action et des comptes publics
 
 <!-- p. 6 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 5 -->
 
 ### EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 8 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 7 -->
 
 ## Un exercice de transparence de l’action publique et de respect de nos engagements
 
@@ -127,7 +125,6 @@ L’an dernier, le Gouvernement a souhaité donner un nouvel élan à cet exerci
 
 <!-- p. 9 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 8 -->
 
 ###### Les actions conduites pour mieux informer le public et le Parlement
 
@@ -153,7 +150,6 @@ Ces résultats sont le fruit d’une action résolue pour tenir nos engagements.
 
 <!-- p. 10 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 9 -->
 
 L’amélioration du solde budgétaire provient en outre d’un rendement meilleur qu’espéré des recettes de l’État. Les recettes fiscales sont ainsi supérieures de 8,8 Md€ à la prévision de la loi de finances initiale pour 2018, ce dynamisme s’expliquant pour moitié par la hausse des recettes de TVA et d’impôt sur les sociétés. Le déficit budgétaire de l’État pour 2018 s’établit à 76,0 Md€, en amélioration substantielle de près de 10 Md€ par rapport à la loi de finances initiale (86,0 Md€) et de 4 Md€ par rapport à celui prévu en loi de finances rectificative présentée en novembre 2018 (80,0 Md€).
 
@@ -179,7 +175,6 @@ Le Gouvernement a engagé l’action publique dans une démarche de transformati
 
 <!-- p. 11 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 10 -->
 
 En premier lieu, la transition écologique a fait l’objet d’un effort particulier : le chèque énergie a été augmenté en 2018 et la décision d’élargir ses bénéficiaires de 3,6 à 5,8 millions de ménages a été prise en fin d’année 2018 ; la prime à la conversion automobile mise en place en 2018 a connu dès sa première année un très fort succès (300 000 demandes contre 100 000 prévues initialement, et un volume d’aides versé de 365 M€ au lieu de 122 M€ inscrits en prévision initiale).
 
@@ -217,7 +212,6 @@ Le déficit public rapporté au PIB publié le 26 mars 2019 par l’Insee
 
 <!-- p. 12 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 11 -->
 
 ## 1. Un déficit public maintenu nettement sous le seuil des 3 % du PIB pour la deuxième année consécutive
 
@@ -249,7 +243,6 @@ En 2018, la consommation des ménages a légèrement ralenti (+ 0,8 % après + 1
 
 <!-- p. 13 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 12 -->
 
 Dans ce contexte, l’emploi marchand a été encore particulièrement dynamique en 2018 (+ 241 000 postes en moyenne annuelle), après les fortes créations d’emplois au second semestre 2017, et malgré une activité moins dynamique.
 
@@ -274,15 +267,14 @@ Au total, avec un déficit à 2,5 % du PIB en 2018, la France a confirmé son re
 | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques (Md€) | 79,7 | 79,1 | 63,6 | 59,6 |
 | Déficit public (en pourcentage du PIB) | 3,6 | 3,5 | 2,8 | 2,5 |
-<!-- /tableau -->
 
-Source : Insee, notification du 26 mars 2019
+- **Source** : Insee, notification du 26 mars 2019
+<!-- /tableau -->
 
 * Données de comptabilité budgétaire au 30 avril hors ODAL et budgets annexes
 
 <!-- p. 14 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 13 -->
 
 ###### Déficit budgétaire et déficit public
 
@@ -298,7 +290,6 @@ Si le déficit budgétaire de l’État représente bien la part prépondérante
 
 <!-- p. 15 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 14 -->
 
 ## 2. Une exécution respectueuse de l’autorisation parlementaire
 
@@ -344,7 +335,6 @@ Exécution 2017 LFI 2018 LFR 2018 Exécution 2018
 
 <!-- p. 16 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 15 -->
 
 ##### 2.2. Un résultat patrimonial qui atteint son meilleur niveau depuis 2008
 
@@ -362,7 +352,6 @@ Pour l’exercice 2018, le résultat patrimonial s’établit à - 51,9 Md€, s
 
 <!-- p. 17 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 16 -->
 
 - les opérations comptables traitées en opérations de trésorerie, principalement l’étalement des primes et décotes sur OAT en raison de conditions de taux favorables (+ 7,3 Md€ en 2018) ;
 
@@ -386,14 +375,11 @@ Il retrace les décisions financières présentes et passées et donne une visio
 
 <!-- p. 18 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 17 -->
 
 ###### Le résultat patrimonial est en forte augmentation sous l’effet du dynamisme des recettes fiscales permettant de compenser des mesures fiscales et budgétaires en faveur du soutien de l’innovation et de l’investissement ainsi que du pouvoir d’achat des ménages.
 
-###### COMPTE DE RÉSULTAT 2018
-
 <!-- tableau id=p018-t172 pages=18 -->
-COMPTE DE RÉSULTAT 2018
+- **Titre** : COMPTE DE RÉSULTAT 2018
 
 | CHARGES (en M€) | CHARGES (en M€) › 2018 | CHARGES (en M€) › 2017 retraité | CHARGES (en M€) › Variations 2018/2017 | PRODUITS (en M€) | PRODUITS (en M€) › 2018 | PRODUITS (en M€) › 2017 retraité | PRODUITS (en M€) › Variations 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,7 +403,6 @@ Les produits régaliens sont essentiellement composés de produits fiscaux nets,
 
 <!-- p. 19 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 18 -->
 
 - de l’impact de deux mesures fiscales :
 
@@ -447,12 +432,9 @@ Les charges de fonctionnement nettes s’inscrivent en baisse de 1% (- 6,8 Md€
 
 <!-- p. 20 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 19 -->
-
-###### BILAN 2018
 
 <!-- tableau id=p020-t136 pages=20 -->
-BILAN 2018
+- **Titre** : BILAN 2018
 
 | (en M€) › ACTIF | 2018 | 2017 retraité | Variations › 2018/2017 |
 | --- | --- | --- | --- |
@@ -475,7 +457,6 @@ BILAN 2018
 
 <!-- p. 21 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 20 -->
 
 ###### L’actif de l’État poursuit sa hausse, de 39,3 Md€ (+ 3,9 %), traduisant le dynamisme de la politique d’investissement de l’État.
 
@@ -505,7 +486,6 @@ Le graphique ci-dessous illustre le poids de la dette dans le passif de l’Éta
 
 <!-- p. 22 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 21 -->
 
 ###### Situation nette et poids de la dette financière de l'État (en Md€)
 
@@ -533,7 +513,9 @@ Passif net Dette financière Situation  nette
 
 Le tableau ci-dessous illustre le poids déterminant de la dette financière de l’État dans la dette publique au sens du Traité de Maastricht. En effet, la dette financière de l’État constitue l’essentiel de la dette publique, qui lui ajoute la dette des autres administrations publiques (ODAC, APUL et ASSO), des éléments de trésorerie passive de l’État comme les dépôts des correspondants du Trésor et les dettes de l’État à l’égard d’organismes tiers comme l’Agence française de développement (AFD), le Fonds européen de stabilité financière (FESF) ou EDF.
 
-<!-- tableau id=p022-t462 pages=22 unite="(En Md€)" -->
+<!-- tableau id=p022-t462 pages=22 -->
+- **Unité** : (En Md€)
+
 | en Md€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Situation nette | -723 | -757 | -835 | -910 | -938 | -1 018 | -1 115 | -1 210 | -1 262 | -1 296 |
@@ -552,7 +534,6 @@ Les engagements hors bilan (EHB) de l’État sont présentés dans l’annexe d
 
 <!-- p. 23 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 22 -->
 
 Le recensement de ces engagements dans l’annexe du compte général de l’État participe ainsi de sa dimension prospective.
 
@@ -579,7 +560,6 @@ Le service public de l’énergie : les compensations de charges de service publ
 
 <!-- p. 24 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 23 -->
 
 L’engagement de l’État au titre de son soutien aux énergies renouvelables et à la cogénération gaz
 
@@ -597,7 +577,6 @@ L’engagement de l’État au titre des aides au logement concerne les aides in
 
 <!-- p. 25 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 24 -->
 
 ##### 2.3. Passage du solde budgétaire au déficit en comptabilité nationale
 
@@ -614,7 +593,7 @@ Cet écart de + 6,1 Md€ s’explique de la manière suivante :
 - la charge d’intérêts enregistrée en 2018 en comptabilité nationale est plus faible qu’en comptabilité budgétaire, à hauteur de 6,3 Md€ (ligne « Opérations non budgétaires affectant le besoin de financement »). Les différences de comptabilisation portent sur les intérêts courus non échus.
 
 <!-- tableau id=p025-t536 pages=25 -->
-Le tableau ci-dessous retrace l’évolution de ces écarts entre comptabilité budgétaire et comptabilité nationale de 2015 à 2018.
+- **Titre** : Le tableau ci-dessous retrace l’évolution de ces écarts entre comptabilité budgétaire et comptabilité nationale de 2015 à 2018.
 
 | (en Md€) | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -628,7 +607,6 @@ Le tableau ci-dessous retrace l’évolution de ces écarts entre comptabilité 
 
 <!-- p. 26 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 25 -->
 
 Déficit de l'État en comptabilité nationale de 2009 à 2018 (en Md€)
 
@@ -660,14 +638,11 @@ Solde en comptabilité nationale
 
 <!-- p. 27 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 26 -->
 
 ## 3. Une évolution favorable du solde budgétaire sous l’effet du dynamisme des recettes
 
-##### 3.1. Le solde budgétaire de l’État ressort en amélioration de près de 10 Md€ par rapport à la loi de finances initiale
-
 <!-- tableau id=p027-t224 pages=27 -->
-3.1. Le solde budgétaire de l’État ressort en amélioration de près de 10 Md€ par rapport à la loi de finances initiale
+- **Titre** : 3.1. Le solde budgétaire de l’État ressort en amélioration de près de 10 Md€ par rapport à la loi de finances initiale
 
 | En Md€ | 2017 › Exécution définitive | LFI | 2018 › LFR | Exécution définitive | Écarts à l'exécution 2018 › Exécution 2017 | Écarts à l'exécution 2018 › LFI 2018 LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -696,7 +671,6 @@ Par rapport à 2017, le solde budgétaire ressort en dégradation de 8,3 Md€ (
 
 <!-- p. 28 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 27 -->
 
 Champ constant et champ courant
 
@@ -720,14 +694,11 @@ L’analyse à champ courant inclut au contraire ces effets et tient compte de l
 
 <!-- p. 29 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 28 -->
 
 ##### 3.2. Une stabilité des recettes, sous l’effet cumulé des baisses d’impôts et du dynamisme des encaissements liés à la poursuite de la reprise économique en 2018
 
-###### Des recettes fiscales nettes stables par rapport à 2017 mais en forte hausse par rapport au budget 2018
-
 <!-- tableau id=p029-t209 pages=29 -->
-Des recettes fiscales nettes stables par rapport à 2017 mais en forte hausse par rapport au budget 2018
+- **Titre** : Des recettes fiscales nettes stables par rapport à 2017 mais en forte hausse par rapport au budget 2018
 
 | En Md€ | 2017 › Exécution définitive | LFI | 2018 › LFR | Exécution définitive | Écarts à l'exécution 2018 › Exécution 2017 | Écarts à l'exécution 2018 › LFI 2018 LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -762,7 +733,7 @@ IR
 59 67 69 69 72 73 73
 
 <!-- tableau id=p029-t602 pages=29 -->
-2012 2013 2014 2015 2016 2017 2018
+- **Titre** : 2012 2013 2014 2015 2016 2017 2018
 
 | Exécution 2018 (M€) | Montant 2017 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI | Mesures de périmètre et de transfert | Montant 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -777,7 +748,6 @@ IR
 
 <!-- p. 30 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 29 -->
 
 Les recettes fiscales nettes (RFN) ressortent à 295,4 Md€ en 2018, atteignant pratiquement le même niveau que celui établi à fin 2017 (295,6 Md€). Cette stabilité par rapport à l’exécution 2017 s’explique par deux effets principaux :
 
@@ -803,7 +773,6 @@ Les PME continuent de bénéficier d’un soutien particulier grâce à la prés
 
 <!-- p. 31 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 30 -->
 
 ###### La transformation de l’impôt de solidarité sur la fortune en impôt sur la fortune immobilière a donné lieu à un rendement supérieur à la prévision
 
@@ -835,7 +804,6 @@ En 2018, le montant total encaissé au titre du prélèvement forfaitaire unique
 
 <!-- p. 32 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 31 -->
 
 ###### Le retard de comptabilisation du stock de droits de mutation à titre gratuit a été entièrement résorbé en parallèle de la gestion du flux
 
@@ -861,7 +829,6 @@ Les données d’exécution pour 2018 font ressortir un montant de remboursement
 
 <!-- p. 33 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 32 -->
 
 ##### 3.3. Les recettes non fiscales sont stables par rapport à 2017
 
@@ -893,7 +860,6 @@ Cette situation résulte principalement des évènements suivants, en écart à 
 
 <!-- p. 34 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 33 -->
 
 Évolution des recettes non fiscales de 2012 à 2018 (en Md€)
 
@@ -919,7 +885,6 @@ Dividendes et recettes assimilées
 
 <!-- p. 35 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 34 -->
 
 ##### 3.4. L’année 2018 a été marquée par plusieurs évènements exceptionnels sur les comptes spéciaux
 
@@ -957,7 +922,6 @@ Par rapport à l’exécution 2017, le solde des comptes spéciaux est en diminu
 
 <!-- p. 36 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 35 -->
 
 L’évolution de la situation du solde des comptes spéciaux par rapport à la prévision initiale inscrite en LFI pour 2018 relève quant à elle des évènements suivants :
 
@@ -991,7 +955,6 @@ Par ailleurs, conformément aux dispositions de l’article 21 de la LOLF, deux 
 
 <!-- p. 37 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 36 -->
 
 Le succès de la prime à la conversion (PAC) porté par le compte d’affectation spéciale « Aide à l’acquisition de véhicules propres »
 
@@ -1003,7 +966,6 @@ En recettes, la dynamique de recouvrement du malus est également supérieure au
 
 <!-- p. 38 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 37 -->
 
 ## 4. Les dépenses en 2018 : une exécution du budget pleinement maîtrisée
 
@@ -1039,7 +1001,6 @@ Le solde d’ouvertures et d’annulations de fin de gestion a été de - 0,6 Md
 
 <!-- p. 39 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 38 -->
 
 Sur le périmètre plus large des dépenses totales de l’État (ODETE), le Gouvernement a strictement tenu l’objectif qu’il s’était fixé en loi de finances initiale (425,4 Md€).
 
@@ -1063,7 +1024,6 @@ Les sur-exécutions par rapport à la LFI concernent principalement le prélève
 
 <!-- p. 40 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 39 -->
 
 ###### Focus sur la norme de dépenses pilotables et l’objectif de dépenses totales de l’État
 
@@ -1072,7 +1032,7 @@ La norme de dépenses pilotables est définie à l’article 9 de la loi du 22 j
 Cette norme permet d’appréhender les dépenses sur lesquelles des arbitrages en budgétisation ou en gestion sont possibles pour respecter la trajectoire de dépenses sur laquelle s’est engagé le gouvernement.
 
 <!-- tableau id=p040-t253 pages=40 -->
-Le tableau ci-dessous détaille le passage des dépenses du budget général et des prélèvements sur recettes à la norme de dépenses pilotables :
+- **Titre** : Le tableau ci-dessous détaille le passage des dépenses du budget général et des prélèvements sur recettes à la norme de dépenses pilotables :
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1101,7 +1061,6 @@ Ainsi, le niveau de réserve 2018 s’est établi à 4,1 Md€ en AE et 3,9 Md�
 
 <!-- p. 41 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 40 -->
 
 ###### Crédits mis en réserve -HT2 (en Md€)
 
@@ -1169,14 +1128,11 @@ Enfin, le recul de la date de fin de gestion effective du 8 au 11 décembre, pui
 
 <!-- p. 42 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 41 -->
 
 ##### 4.3. Des mouvements législatifs et réglementaires moins nombreux que les années précédentes
 
-###### A. Les modifications liées aux mesures législatives
-
 <!-- tableau id=p042-t173 pages=42 -->
-A. Les modifications liées aux mesures législatives
+- **Titre** : A. Les modifications liées aux mesures législatives
 
 | (en M€) | Loi de finances initiale n° 2017-1837 du 30 décembre 2017 | Loi de finances rectificative n°2018-1104 du 10 décembre 2018 › Ouvertures | Loi de finances rectificative n°2018-1104 du 10 décembre 2018 › Annulations | Loi de finances rectificative n°2018-1104 du 10 décembre 2018 › Total net | Total des lois de finances |
 | --- | --- | --- | --- | --- | --- |
@@ -1222,7 +1178,6 @@ Les ouvertures de crédits supplémentaires, nettes des ouvertures de remboursem
 
 <!-- p. 43 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 42 -->
 
 Les annulations de crédits, se sont élevées à 1,9 Md€ en AE et 2,1 Md€ en CP essentiellement sur la mission « Recherche et enseignement supérieur » à hauteur de 225 M€ en AE et 224 M€ en CP et sur la mission « Écologie, développement et mobilité durables » pour 151 M€ en AE et 200 M€ en CP. Des crédits ont également fait l’objet d’annulations sur la mission « Travail et emploi » à hauteur de 13 M€ en AE et 492 M€ en CP.
 
@@ -1260,7 +1215,6 @@ Ces reports ont été effectués dans un cadre consensuel et la très grande maj
 
 <!-- p. 44 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 43 -->
 
 ###### C. Les modifications de crédits demandées dans le projet de loi de règlement
 
@@ -1272,7 +1226,6 @@ Le projet de loi de règlement comporte des ouvertures et des annulations de cr�
 
 <!-- p. 45 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 44 -->
 
 Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificative par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilés entre le titre 2 (« Dépenses de personnel ») et les autres titres (« Autres dépenses ») est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
@@ -1311,9 +1264,10 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 
 <!-- p. 46 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 45 -->
 
-<!-- tableau id=p046-t197 pages=46 unite="(En millions €)" -->
+<!-- tableau id=p046-t197 pages=46 -->
+- **Unité** : (En millions €)
+
 | Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours et attributions de produits | M odifications de crédits liées à des plus-values de recettes | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Consommation | Projet de loi de règlement › Ajustements de crédits › Ouvertures | Projet de loi de règlement › Ajustements de crédits › Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 113 | - 113 | 4 612 |  | 483 887 | - 21 550 | 462 337 | 456 834 | 1 372 | - 6 875 |
@@ -1334,7 +1288,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 
 <!-- p. 47 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 46 -->
 
 ##### 4.4. Une évolution maîtrisée des dépenses du budget général
 
@@ -1348,8 +1301,9 @@ A l’inverse, d’autres missions voient leurs crédits LFI baisser par rapport
 
 L’exécution 2018 de la mission « Travail » a en outre été inférieure à la LFI 2018 (- 0,7 Md€) notamment en raison de la poursuite de la baisse, déjà constatée en 2017, de l’allocation spécifique de solidarité (ASS) et du volume des contrats aidés, dans un contexte de reprise du marché de l’emploi. L’exécution 2017 de la mission « Agriculture, alimentation, forêt et affaires rurales » avait été particulièrement affectée par trois événements (financement des crises sanitaires, du refus d’apurements communautaires et le paiement de la campagne ICHN 2016 de la Politique agricole commune) qui ont conduit à un besoin d’ouverture nette de 1 Md€. Le niveau de provision de la mission a été rehaussé en LFI 2018 (portée à 300 M€) et l’exécution 2018 n’a pas connu des aléas de la même ampleur qu’en 2017, conduisant à une exécution de la mission en baisse de 0,8 Md€ par rapport à 2017.
 
-<!-- tableau id=p047-t426 pages=47 unite="(en M€)" -->
-Cette forte variation des évolutions d’une mission à l’autre traduit les choix et les transformations menées par le Gouvernement
+<!-- tableau id=p047-t426 pages=47 -->
+- **Titre** : Cette forte variation des évolutions d’une mission à l’autre traduit les choix et les transformations menées par le Gouvernement
+- **Unité** : (en M€)
 
 | Mission | Exécution 2017 format 2017 | Exécution 2017 format 2018 | LFI 2018 | Exécution 2018 format 2018 | Écart entre exécutions 2017 et 2018 format 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1388,7 +1342,6 @@ Cette forte variation des évolutions d’une mission à l’autre traduit les c
 
 <!-- p. 48 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 47 -->
 
 ##### 4.5. Une stabilisation des restes à payer et, sur le périmètre du budget général, une très forte baisse des charges à payer1 alors que les dettes fournisseurs augmentent dans une moindre proportion
 
@@ -1442,7 +1395,6 @@ Si l’objectif n’a pu être atteint dès cette première année, essentiellem
 
 <!-- p. 49 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 48 -->
 
 Après une augmentation de 12 Md€ entre 2016 et 2017 liée notamment au lancement du PIA 3, les restes à payer 2018 s’établissent à un niveau quasiment similaire à celui de l’année précédente (118,9 Md€ en 2018 contre 118,5 Md€ en 2017 soit une hausse de + 0,34 %). La stabilité constatée recouvre des situations variables selon les missions.
 
@@ -1462,7 +1414,6 @@ Ainsi, les principales hausses se concentrent sur :
 
 <!-- p. 50 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 49 -->
 
 ###### L’évolution cumulée des charges à payer2 et des dettes fournisseurs3 dessine une tendance à la baisse
 
@@ -1538,7 +1489,6 @@ En 2018, la sincérisation de la construction budgétaire et l’abaissement à 
 
 <!-- p. 51 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 50 -->
 
 Au total, les charges à payer sont en nette diminution dans deux tiers des ministères.
 
@@ -1558,7 +1508,6 @@ Les principales diminutions observées concernent :
 
 <!-- p. 52 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 51 -->
 
 ###### Les dettes fournisseurs connaissent en revanche une hausse de 478 M€ sur le budget général
 
@@ -1612,7 +1561,6 @@ A l’inverse, les dépenses de titre 2 sont en diminution aux ministères de l�
 
 <!-- p. 53 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 52 -->
 
 <!-- tableau id=p053-t091 pages=53 -->
 | En M€ › Ministère | Total T2 HCAS › RAP 2017 | Total T2 HCAS › RAP 2018 | Total T2 HCAS › Écart | Total T2 HCAS › Écart (en % de l'exéc. 2017) | Total T2 y.c. CAS › RAP 2017 | Total T2 y.c. CAS › RAP 2018 | Total T2 y.c. CAS › Écart | Total T2 y.c. CAS › Écart (en % de l'exéc. 2017) |
@@ -1644,10 +1592,8 @@ En 2018, cette réduction de la vitesse de progression est principalement due à
 
 La progression du facteur « Autres variations de dépenses de personnel » (+ 613 M€) est principalement lié à la mise en œuvre de l’indemnité compensatrice de la hausse de la CSG (liée à la mise en place pour les fonctionnaires des mesures d’allégements de charges).
 
-###### Progression de la masse salariale hors CAS pensions d’exécution à exécution
-
 <!-- tableau id=p053-t612 pages=53 -->
-Progression de la masse salariale hors CAS pensions d’exécution à exécution
+- **Titre** : Progression de la masse salariale hors CAS pensions d’exécution à exécution
 
 |  | Exécution RAP 2017 (en M€) | Exécution RAP 2018 (en M€) | Progression (en M€) |
 | --- | --- | --- | --- |
@@ -1664,7 +1610,6 @@ Progression de la masse salariale hors CAS pensions d’exécution à exécution
 
 <!-- p. 54 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 53 -->
 
 ###### B. Les dépenses de personnel, hors contributions au CAS « Pensions », restent inférieures à celles de la LFI 2018
 
@@ -1683,7 +1628,7 @@ Ce dérapage est compensé par une sous-consommation brute de - 0,57 Md€ par r
 - des versements au CAS « Pensions » inférieurs de - 0,31 Md€ par rapport à la LFI en raison d’assiettes de cotisations (rémunérations indiciaires et primes ouvrant droit à pension des agents titulaires civils et des militaires) plus réduites que prévue et d’une budgétisation conservatrice de ces dépenses.
 
 <!-- tableau id=p054-t419 pages=54 -->
-En M€
+- **Titre** : En M€
 
 | Ministère | LFI 2018 HCAS | Exécution HCAS nette FDC et ADP | Écart | LFI 2018 | Exécution nette FDC et ADP | Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1708,7 +1653,6 @@ En M€
 
 <!-- p. 55 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 54 -->
 
 Progression annuelle des dépenses de T2 HCAS (BG) d'exécution à exécution à champ constant
 
@@ -1845,7 +1789,7 @@ LFI 2018
 (ETPT)
 
 <!-- tableau id=p055-t468 pages=55 -->
-(vii)
+- **Titre** : (vii)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1878,7 +1822,6 @@ Total général -1 1 911 192 1 949 528 -3 1 923 241 -26 284 12 134 4 823 -172 6 
 
 <!-- p. 56 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 55 -->
 
 Le plafond des autorisations d’emplois en loi de finances initiale pour 2018 s’établissait à 1 960 333 équivalents temps plein travaillés (ETPT), y compris les budgets annexes.
 
@@ -1904,7 +1847,6 @@ Treize ministères sur quinze ont désormais une vacance sous plafond inférieur
 
 <!-- p. 57 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 56 -->
 
 <!-- tableau id=p057-t096 pages=57 -->
 | Ministère | Plafond d'autorisation d'emplois 2018 (LFI+LFR) (ETPT) | Consommation des emplois 2018 (ETPT) | Vacance sous plafond (ETPT) | Vacance sous plafond (en %) |
@@ -1938,12 +1880,9 @@ Ces dispositions ont été mises en œuvre dès la LFR pour 2018 avec un abattem
 
 <!-- p. 58 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 57 -->
-
-###### Ventilation par ministère de l’abattement des plafonds au titre de la mise en œuvre de l’article 11 de la LPFP 2018-2022 mis en œuvre en LFR 2018
 
 <!-- tableau id=p058-t131 pages=58 -->
-Ventilation par ministère de l’abattement des plafonds au titre de la mise en œuvre de l’article 11 de la LPFP 2018-2022 mis en œuvre en LFR 2018
+- **Titre** : Ventilation par ministère de l’abattement des plafonds au titre de la mise en œuvre de l’article 11 de la LPFP 2018-2022 mis en œuvre en LFR 2018
 
 | Ministère | PAE PLF 2019 (en ETPT) | Abattement | PAE LFIF 2019 (en ETPT) |
 | --- | --- | --- | --- |
@@ -1989,7 +1928,6 @@ depuis 2006 (en M€)
 
 <!-- p. 59 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 58 -->
 
 Au cours de l’exercice 2018, les créations de dette supplémentaires sont principalement imputables à trois dispositifs : « l’Aide aux chômeurs créateurs repreneurs d’entreprises » (ACCRE), les aides aux logements et l’exonération de cotisations patronales pour les « travailleurs occasionnels-demandeurs d’emploi » (TO-DE). Pour ces trois dispositifs, l’exécution 2018 définitive s’est révélée supérieure – voire très significativement supérieure dans le cas de l’ACCRE – à la prévision de fin d’année communiquée par les organismes de sécurité sociale et ayant servi au calibrage des montants des versements complémentaires de fin d’année par l’État. Dans le cas des aides aux logements l’écart de 50 M€ entre la prévision et l’exécution est néanmoins à nuancer au regard de l’ampleur du montant concerné (17 Md€). Parallèlement, la dette de l’État sur le dispositif « subvention à la SNCF » a été presque intégralement apurée du fait d’un versement complémentaire de l’État. Enfin sur les autres dispositifs, les créations de dettes et créances réciproques sont inférieures à 17 M€ et traduisent ainsi les aléas de l’exécution par rapport aux prévisions de fin de gestion pour déterminer le montant des éventuels versements complémentaires de fin d’année.
 
@@ -2009,7 +1947,6 @@ Par ailleurs, à noter que l’évolution 2018 du solde de dette entre l’État
 
 <!-- p. 60 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 59 -->
 
 ##### 4.8. Une nette progression des transferts au bénéfice des collectivités territoriales en 2018
 
@@ -2043,14 +1980,13 @@ Les prélèvements sur recettes (PSR), hors TVA des régions4, s’élèvent à 
 
 <!-- p. 61 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 60 -->
 
 ###### Évolution des prélèvements sur recettes au profit des collectivités territoriales
 
 Prélèvements sur les recettes de l'Etat au profit des collectivités territoriales - Exécution (en M€) Exécution 2017 Exécution 2018 Ecart exécution
 
 <!-- tableau id=p061-t170 pages=61 -->
-2018-2017
+- **Titre** : 2018-2017
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2080,7 +2016,6 @@ Prélèvements sur les recettes de l'Etat au profit des collectivités territori
 
 <!-- p. 62 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 61 -->
 
 ##### 4.9. A l’inverse des années précédentes, une exécution en hausse de la contribution au budget européen par rapport à la prévision initiale
 
@@ -2136,7 +2071,6 @@ Cette sur-exécution est essentiellement expliquée par la révision à la baiss
 
 <!-- p. 64 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 63 -->
 
 #### DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001
 
@@ -2144,19 +2078,16 @@ La loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation
 
 <!-- p. 65 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 64 -->
 
 Annexes au projet de loi : L’article 54 de la LOLF modifié établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général et le montant des dépenses fiscales ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ; 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures ; d) La présentation des emplois effectivement rémunérés par les organismes bénéficiaires d'une subvention pour charges de service public prévue au II de l'article 5 ; e) Le montant des dépenses fiscales ; 5 – Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performances ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, une évaluation des engagements hors bilan de l’État ainsi que la liste des contrats de partenariat et des baux emphytéotiques avec leurs montants et leurs dates d’échéance. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice ; 8 – L'avis du Haut Conseil des finances publiques mentionné au I de l'article 23 de la loi organique 2012-1403 du 17 décembre 2012 précitée ; 9 – La liste des subventions versées sur proposition du Parlement au moyen de crédits ouverts dans les lois de finances afférentes à l’année concernée. Conformément à l'article 11 de la loi organique 2013-906 du 11 octobre 2013 précitée relative à la transparence de la vie publique, cette liste présente, pour chaque département, collectivité d’outre-mer et pour la Nouvelle-Calédonie : a) l’ensemble des subventions pour travaux divers d’intérêt local versées à partir de programmes relevant du ministère de l’Intérieur ; b) l’ensemble des subventions versées à des associations. Elle indique, pour chaque subvention, le nom du bénéficiaire, le montant versé, la nature du projet financé, le programme concerné et le nom du membre du Parlement, du groupe politique ou de la présidence de l’assemblée qui a proposé la subvention.
 
 <!-- p. 66 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 65 -->
 
 ### ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 68 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 67 -->
 
 #### PROJET DE LOI
 
@@ -2170,14 +2101,14 @@ Le Premier ministre, Sur le rapport du ministre de l’action et des comptes pub
 
 <!-- p. 70 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 69 -->
 
 ###### Article liminaire Solde structurel et solde effectif de l’ensemble des administrations publiques de l’année 2018
 
 Le solde structurel et le solde effectif de l’ensemble des administrations publiques résultant de l’exécution de l’année 2018 s’établissent comme suit :
 
-<!-- tableau id=p070-t192 pages=70 unite="(en points de produit intérieur brut - PIB)" -->
-1
+<!-- tableau id=p070-t192 pages=70 -->
+- **Titre** : 1
+- **Unité** : (en points de produit intérieur brut - PIB)
 
 |  | Exécution 2018 | LFI 2018 › Soldes prévus | LFI 2018 › Écart | LPFP 2018-2022 › Soldes prévus pour 2018 | LPFP 2018-2022 › Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -2203,7 +2134,6 @@ Enfin, afin de donner plus de temps à l’évaluation parlementaire, le calendr
 
 <!-- p. 71 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 70 -->
 
 ###### Article 1er Résultats du budget de l’année 2018
 
@@ -2213,7 +2143,9 @@ I – Le résultat budgétaire de l’État en 2018, hors opérations avec le Fo
 
 2
 
-<!-- tableau id=p071-t230 pages=71 unite="(en euros)" -->
+<!-- tableau id=p071-t230 pages=71 -->
+- **Unité** : (en euros)
+
 |  | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- |
 | Budget général |  |  |  |
@@ -2251,7 +2183,6 @@ I – Le résultat budgétaire de l’État en 2018, hors opérations avec le Fo
 
 <!-- p. 72 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 71 -->
 
 Exposé des motifs : Le solde budgétaire de l’exercice budgétaire 2018 s’établit à - 76,0 Md€, en amélioration de 4,0 Md€ par rapport à celui prévu par la loi de finances rectificative votée en décembre 2018 (- 80,0 Md€) et de 9,7 Md€ à la prévision établie par la LFI 2018.
 
@@ -2275,7 +2206,6 @@ Cette amélioration est principalement due à :
 
 <!-- p. 73 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 72 -->
 
 ###### Article 2 Tableau de financement de l’année 2018
 
@@ -2320,7 +2250,6 @@ Les autres ressources de trésorerie s’élèvent au total à 11,8 Md€, en ha
 
 <!-- p. 74 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 73 -->
 
 Les autres ressources de trésorerie correspondent essentiellement aux primes, nettes des décotes, enregistrées à l'émission des titres à moyen-long terme. En effet, afin de répondre à la demande de marché et de minimiser ainsi le coût de financement, l’État réémet régulièrement des titres à partir de souches obligataires créées antérieurement, dont les caractéristiques ne changent pas. En particulier, les taux de coupons des titres sont fixés avant leur émission, tandis que les taux d’intérêt fluctuent en permanence sur les marchés. Les primes et décotes à l’émission des titres compensent la différence, sur la durée de vie des titres, entre le montant des coupons qui seront versés et le taux de marché à l’émission. Si le coupon servi par un titre est supérieur au taux de marché à l’émission de ce titre, les souscripteurs paient à l’émission un prix d’achat supérieur à la somme qui sera remboursée à échéance (la valeur faciale du titre ou « pair ») : une « prime à l’émission » est alors enregistrée en trésorerie. Dans le cas contraire, une « décote à l’émission » apparaît (l’État reçoit moins que la valeur faciale du titre).
 
@@ -2335,7 +2264,7 @@ Ces ressources additionnelles et les moindres besoins de financement ont permis 
 La variation nette de la dette négociable de l’État d’une durée supérieure à un an s’établit à 79,1 Md€ en valeur faciale sur l’année 2018, soit un niveau conforme au plafond fixé par la loi de finances initiale et maintenu inchangé dans la loi de finances rectificative du 10 décembre 2018.
 
 <!-- tableau id=p074-t576 pages=74 -->
-Besoin de financement de l’État depuis 2010 (au format du tableau de financement en vigueur depuis 2014) :
+- **Titre** : Besoin de financement de l’État depuis 2010 (au format du tableau de financement en vigueur depuis 2014) :
 
 | en Md€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2347,7 +2276,6 @@ Besoin de financement de l’État depuis 2010 (au format du tableau de financem
 
 <!-- p. 75 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 74 -->
 
 ###### Article 3 Résultat de l’exercice 2018 Affectation au bilan et approbation du bilan et de l’annexe
 
@@ -2356,7 +2284,7 @@ Besoin de financement de l’État depuis 2010 (au format du tableau de financem
 I. – Le compte de résultat de l’exercice 2018 est approuvé tel que présenté dans le tableau ci-après. Le résultat comptable de l’exercice 2018 s’établit à - 51 873 259 751,09 € : Tableau des charges nettes :
 
 <!-- tableau id=p075-t193 pages=75 -->
-2
+- **Titre** : 2
 
 | En millions € |  | 2018 |
 | --- | --- | --- |
@@ -2403,10 +2331,9 @@ I. – Le compte de résultat de l’exercice 2018 est approuvé tel que présen
 
 <!-- p. 76 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 75 -->
 
 <!-- tableau id=p076-t123 pages=76 -->
-Tableau des produits régaliens nets
+- **Titre** : Tableau des produits régaliens nets
 
 | En millions € | 2018 |
 | --- | --- |
@@ -2426,7 +2353,7 @@ Tableau des produits régaliens nets
 <!-- /tableau -->
 
 <!-- tableau id=p076-t406 pages=76 -->
-Tableau de détermination du solde des opérations de l’exercice
+- **Titre** : Tableau de détermination du solde des opérations de l’exercice
 
 | En millions € | 2018 |
 | --- | --- |
@@ -2447,12 +2374,11 @@ II. – Le résultat comptable de l’exercice 2018 est affecté au bilan à la 
 
 <!-- p. 77 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 76 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
 <!-- tableau id=p077-t093 pages=77 -->
-4
+- **Titre** : 4
 
 | En millions € | 31/12/2018 › Brut | 31/12/2018 › Amortissements Dépréciations | 31/12/2018 › Net |
 | --- | --- | --- | --- |
@@ -2509,7 +2435,6 @@ III - Le bilan, après affectation du résultat comptable, s’établit comme su
 
 <!-- p. 78 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 77 -->
 
 IV – L’annexe du compte général de l’État de l’exercice 2018 est approuvée. Exposé des motifs :
 
@@ -2539,7 +2464,6 @@ Au total, il résulte de ces évolutions de l’actif et du passif une nouvelle 
 
 <!-- p. 79 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 78 -->
 
 ###### Article 4 Budget général – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -2579,7 +2503,6 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 
 <!-- p. 80 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 79 -->
 
 <!-- tableau id=p080-t064 pages=80-83 -->
 | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -2722,12 +2645,11 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 
 <!-- p. 83 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 82 -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2018 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
 <!-- tableau id=p083-t355 pages=83 -->
-3
+- **Titre** : 3
 
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- |
@@ -2755,7 +2677,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 
 <!-- p. 84 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 83 -->
 
 <!-- tableau id=p084-t064 pages=84-87 -->
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -2903,13 +2824,11 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 
 <!-- p. 87 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 86 -->
 
 Exposé des motifs : L’objectif de dépense fixé par la loi de finances initiale de 2018 a été tenu. En effet, les dépenses brutes du budget général ont atteint en exécution 455,4 Md€. La LFR a augmenté de 4,7 Md€ les crédits initiaux pour atteindre une prévision totale hors remboursements et dégrèvements d’impôts de 329,9 Md€, soit 0,2 Md€ au-dessus du montant des dépenses nettes exécutées (329,7Md€). Ce résultat souligne la qualité de la construction du budget et de son exécution. La gestion budgétaire 2018 s’est déroulée sur une base rénovée plus respectueuse de l’autorisation parlementaire. Il n’a pas été fait recours au dispositif de décret d’avance au cours de l’exercice 2018, ce qui ne s’était pas produit depuis trente ans. Dès lors, la seule ouverture de crédits complémentaire effectuée par la présente loi de règlement est celle à laquelle il est nécessairement procédé lors de chaque exercice en raison de sa nature, s’agissant de crédits évaluatifs ayant une nature de dépense fiscale. Cette ouverture est effectuée sur le programme « Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) », à hauteur de 1 372 307 056,41 € en autorisations d’engagement et de 1 371 423 097,15 € en crédits de paiement. Le projet de loi de règlement contient des données relatives aux autorisations d'engagement et aux crédits de paiement consommés durant l'année qui peuvent différer à la marge avec celles contenues dans les rapports annuels de performances. Ces derniers, en raison du temps nécessaire à leur confection, se basent en effet sur des données d’exécution qui peuvent encore varier très faiblement en raison des derniers travaux techniques de bascule des engagements.
 
 <!-- p. 88 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 87 -->
 
 L’analyse de l’exécution 2018 montre que les principales missions portant les dépenses sont, dans l’ordre décroissant, les suivantes (contributions aux pensions comprises) :
 
@@ -2925,14 +2844,13 @@ L’analyse de l’exécution 2018 montre que les principales missions portant l
 
 <!-- p. 89 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 88 -->
 
 ###### Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
 I. Le montant des autorisations d’engagement consommées sur les budgets annexes au titre de l’année 2018 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p089-t179 pages=89 -->
-1
+- **Titre** : 1
 
 | Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non engagées et non reportées |
 | --- | --- | --- | --- |
@@ -2967,13 +2885,11 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2018 sont
 
 <!-- p. 90 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 89 -->
 
 Exposé des motifs : L’article 18 de la LOLF prévoit que « des budgets annexes peuvent retracer, dans les conditions prévues par une loi de finances, les seules opérations des services de l’État non dotés de la personnalité morale résultant de leur activité de production de biens ou de prestation de services donnant lieu à paiement de redevance, lorsqu’elles sont effectuées à titre principal par lesdits services ». Deux budgets annexes ont ainsi été créés au sein du budget de l’État : le budget annexe « Contrôle et exploitation aériens » (BACEA), qui retrace les recettes et les dépenses de la direction générale de l’aviation civile (DGAC), et le budget annexe « Publications officielles et information administrative » (BAPOIA), qui retrace les recettes et les dépenses de la direction de l’information légale et administrative (DILA). Depuis l’an dernier, le solde des deux budgets annexes est pris en compte dans le solde budgétaire de la loi de règlement. Le solde du BACEA ressort à 32 M€ en 2018, contre 115 M€ en 2017, pour une prévision quasi-nulle en LFI 2018. Cette diminution est essentiellement due à une baisse des recettes de la section en capital au titre du produit brut des emprunts nul en 2018 contre 103 M€ en 2017. Le solde du BAPOIA ressort quant à lui à 50 M€ en 2018, soit une amélioration de 15 M€ par rapport à 2017 et de 21 M€ par rapport à la prévision révisée de 2018 qui s’explique principalement par une augmentation des ventes de produits (+ 9,1 M€ par rapport à la LFI 2018) et une diminution des dépenses de personnel (- 3,4 M€ par rapport à la LFI 2018) et des dépenses de fonctionnement (- 17,3 M€ par rapport à la LFI 2018). Au total, les budgets annexes améliorent le solde budgétaire de l’État à hauteur de 0,1 Md€.
 
 <!-- p. 91 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 90 -->
 
 ###### Article 6 Comptes spéciaux – Dispositions relatives aux autorisations d’engagement, aux crédits de paiement et aux découverts autorisés.
 
@@ -2982,7 +2898,7 @@ Exposé des motifs : L’article 18 de la LOLF prévoit que « des budgets annex
 I. Le montant des autorisations d’engagement consommées sur les comptes spéciaux est arrêté, au 31 décembre 2018, par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p091-t205 pages=91 -->
-1
+- **Titre** : 1
 
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- |
@@ -3017,7 +2933,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 
 <!-- p. 92 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 91 -->
 
 <!-- tableau id=p092-t064 pages=92 -->
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
@@ -3066,12 +2981,11 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 
 <!-- p. 93 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 92 -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2018, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p093-t131 pages=93 -->
-3
+- **Titre** : 3
 
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- | --- |
@@ -3100,7 +3014,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2018, p
 
 <!-- p. 94 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 93 -->
 
 <!-- tableau id=p094-t079 pages=94-95 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
@@ -3137,7 +3050,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2018, p
 
 <!-- p. 95 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 94 -->
 
 <!-- tableau id=p095-t409 pages=95 -->
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Majorations du découvert |
@@ -3162,12 +3074,11 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2018, p
 
 <!-- p. 96 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 95 -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2019 sont arrêtés, à la date du 31 décembre 2018, aux sommes ci-après :
 
 <!-- tableau id=p096-t106 pages=96 -->
-5
+- **Titre** : 5
 
 | Désignation des comptes spéciaux | Soldes au 31 décembre 2018 (en euros) › Débiteurs | Soldes au 31 décembre 2018 (en euros) › Créditeurs |
 | --- | --- | --- |
@@ -3216,7 +3127,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2019 à l’excepti
 
 <!-- p. 97 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 96 -->
 
 Exposé des motifs : Après avoir été fortement excédentaire en 2016 et 2017, contribuant à l’amélioration du solde budgétaire de l’État en 2017, comme en 2016, le solde des comptes spéciaux hors FMI, enregistre un solde excédentaire de 0,8 Md€ pour 2018.
 
@@ -3252,7 +3162,6 @@ Sur le compte de concours financiers « Prêts à des États étrangers », un s
 
 <!-- p. 98 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 97 -->
 
 Sur le compte d’opérations monétaires « Émission des monnaies métalliques », il est proposé de ne pas reprendre le solde créditeur de 63 561 735,98 € en balance d’entrée 2019 dans la mesure où ce solde n’a guère de signification puisqu’il mêle des opérations budgétaires classiques (droits de seigneuriage en recettes, frais de fabrication en dépenses) et des opérations de bilan (variation de la circulation monétaire).
 
@@ -3262,7 +3171,6 @@ Par ailleurs, s’agissant des comptes spéciaux et conformément au 5° de l’
 
 <!-- p. 99 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 98 -->
 
 ###### Article 7 Ratification du décret n° 2018-1073 du 3 décembre 2018 relatif à la rémunération de services rendus par le ministère de la défense et par les formations musicales de la gendarmerie nationale et du décret n° 2018-1274 du 26 décembre 2018 relatif aux redevances des
 
@@ -3300,7 +3208,6 @@ Afin de prévenir la caducité de ces décrets, il est nécessaire de les ratifi
 
 <!-- p. 100 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2018 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 99 -->
 
 Fait à Paris, le 15 mai 2019 M. Édouard PHILIPPE Par le Premier ministre :
 

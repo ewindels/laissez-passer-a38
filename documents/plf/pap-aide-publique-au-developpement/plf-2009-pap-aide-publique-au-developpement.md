@@ -37,7 +37,6 @@ errata: []
 Version du 03/10/2008 à 22:30:51
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -114,10 +113,8 @@ Récapitulation des crédits 11
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
-### Christine LAGARDE Ministre de L’Economie, de l’industrie et de l’emploi
-
 <!-- tableau id=p008-t196 pages=8 -->
-Christine LAGARDE Ministre de L’Economie, de l’industrie et de l’emploi
+- **Titre** : Christine LAGARDE Ministre de L’Economie, de l’industrie et de l’emploi
 
 |  |
 | --- |
@@ -173,7 +170,7 @@ Plusieurs mesures ont été annoncées par le Conseil de modernisation des polit
 Avertissement
 
 <!-- tableau id=p011-t272 pages=11 -->
-La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
+- **Titre** : La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
 
 | Mission / Programme |  | PLF 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -301,10 +298,8 @@ Les indicateurs suivis et présentés ci-après mesurent les résultats d'action
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -314,10 +309,8 @@ Les indicateurs suivis et présentés ci-après mesurent les résultats d'action
 | Totaux |  | 46 310 000 | 1 296 010 000 | 1 342 320 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t421 pages=18 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -332,10 +325,8 @@ Les indicateurs suivis et présentés ci-après mesurent les résultats d'action
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -345,10 +336,8 @@ Les indicateurs suivis et présentés ci-après mesurent les résultats d'action
 | Totaux |  | 45 954 279 | 2 191 773 360 | 2 237 727 639 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t421 pages=19 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -361,10 +350,8 @@ Les indicateurs suivis et présentés ci-après mesurent les résultats d'action
 <!-- p. 20 -->
 <!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -387,10 +374,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p021-t342 pages=21 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p021-t342 pages=21 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -409,10 +395,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p022-t236 pages=22 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -556,7 +540,7 @@ La détermination de cibles pour cet indicateur est rendue délicate par le fait
 ### INDICATEUR 1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p027-t424 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,7 +557,7 @@ Le calcul de l’indicateur intègre les dons et comptabilise les prêts accord�
 <!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2009 -->
 
 <!-- tableau id=p028-t143 pages=28 -->
-En 2006 et 2007, la répartition géographique des interventions de chaque Institution s’est établie comme suit (en volume et en pourcentage du total des interventions) :
+- **Titre** : En 2006 et 2007, la répartition géographique des interventions de chaque Institution s’est établie comme suit (en volume et en pourcentage du total des interventions) :
 
 | Institution | Année | Afrique sub saharienne › Montant en M€ | Afrique sub saharienne › % | Pays les moins avancés › Montant en M€ | Pays les moins avancés › % | Zone de solidarité prioritaire › Montant en M€ | Zone de solidarité prioritaire › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,7 +586,7 @@ La Déclaration de Paris sur l'efficacité de l'aide au développement (mars 200
 ### INDICATEUR 2.1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
 
 <!-- tableau id=p028-t672 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,7 +617,7 @@ Deux indicateurs ont été retenus pour cet objectif :
 ### INDICATEUR 3.1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat
 
 <!-- tableau id=p029-t527 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -645,7 +629,7 @@ L’effet de levier est un ratio d’efficience de l’activité de prêt et de 
 ### INDICATEUR 3.2 : Capacité de l’AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p029-t690 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,7 +656,7 @@ L’indicateur associé à cet objectif, rend compte de la part des études sout
 ### INDICATEUR 4.1 : Part des études FASEP terminées ayant donné lieu à la réalisation de projet
 
 <!-- tableau id=p030-t601 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -685,10 +669,8 @@ L’indicateur associé à cet objectif, rend compte de la part des études sout
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t221 pages=31 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -701,10 +683,8 @@ L’indicateur associé à cet objectif, rend compte de la part des études sout
 <!-- p. 32 -->
 <!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t173 pages=32 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -720,7 +700,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 626 220 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 4 098 932 230 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -728,10 +708,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aide économique et financière multilatérale
-
 <!-- tableau id=p033-t207 pages=33 -->
-ACTION n° 01 : Aide économique et financière multilatérale
+- **Titre** : ACTION n° 01 : Aide économique et financière multilatérale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -741,10 +719,8 @@ ACTION n° 01 : Aide économique et financière multilatérale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p033-t346 pages=33 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -916,10 +892,8 @@ S’inscrivant dans le cadre de l’initiative pour le secteur privé en Afrique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p039-t340 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -972,10 +946,8 @@ L’ADETEF (Assistance au Développement des Échanges en Technologies Économiq
 
 Elle intervient dans les pays émergents, en transition ou en développement sous de multiples formes : conseil, assistance à court, moyen et long terme, méthodologie et ingénierie pédagogique et audit dans des domaines tels que la procédure budgétaire, l'optimisation des systèmes budgétaires, fiscaux, de la prévision économique et de l’information statistique. La demande 2009 s’élève à 4,4 M € (AE=CP), permettant d’assurer l’équilibre budgétaire d’ADETEF et le maintien de son niveau d’activité.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p040-t635 pages=40 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1056,10 +1028,8 @@ La France s’est engagée à soutenir le renforcement des capacités commercial
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t634 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1123,10 +1093,8 @@ Il a été décidé lors du sommet du G8 de Gleneagles (juillet 2005) d’annule
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p046-t203 pages=46 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1141,7 +1109,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p046-t409 pages=46 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -1152,15 +1120,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 53 | 52 |
 | dont hors plafond d'emplois opérateurs |  | 34 | 37 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p046-t630 pages=46 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,10 +1180,9 @@ En 2007, près de 10 000 journées de mission de coopération ont été réalis�
 <!-- p. 48 -->
 <!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 OPÉRATEURS PLF 2009 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p048-t144 pages=48 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p048-t144 pages=48 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1229,7 +1194,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p048-t297 pages=48 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1246,7 +1211,7 @@ Compte de résultat (En milliers d’euros)
 Les avantages en nature (personnels mis à disposition, locaux, informatique) ne donnent pas lieu à des mouvements financiers (encaissement/décaissement) et sont valorisés en recettes et en dépenses pour 2 853 milliers d’euros.
 
 <!-- tableau id=p048-t512 pages=48 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1263,7 +1228,7 @@ Tableau de financement abrégé (En milliers d’euros)
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
 <!-- tableau id=p048-t728 pages=48 -->
-Dépenses 2008 de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1278,10 +1243,8 @@ Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 Les avantages en nature (2 853 milliers d’euros) ne donnent pas lieu à des dépenses de l’opérateur. Les dépenses totales (y compris les avantages en nature et les investissements) s’élèvent à 24 130 milliers d’euros.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p049-t187 pages=49 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -1292,7 +1255,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Autres emplois (ETPT) en fonction dans l’opérateur | 27 | 27 | 30 |
 | dont emplois rémunérés par l'État par le programme | 27 | 27 | 30 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. La forte variation de la prévision 2008 par rapport à l’exécution 2007 résulte de l’augmentation des jumelages et des contrats financés par l’Union européenne et les autres bailleurs internationaux que l’ADETEF a remportés ou gérés. Pour 2009, la prévision des emplois rémunérés par l’opérateur est prévue à ce stade légèrement supérieure à 2008 compte tenu des perspectives sur le secteur concurrentiel. La prévision 2009 des emplois rémunérés par l’État traduit pour l’essentiel une augmentation (actuellement en discussion) de mises à disposition d’experts seniors des directions des ministères économiques et financiers pour renforcer les capacités d’intervention de l’opérateur au service de la coopération de ces directions.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. La forte variation de la prévision 2008 par rapport à l’exécution 2007 résulte de l’augmentation des jumelages et des contrats financés par l’Union européenne et les autres bailleurs internationaux que l’ADETEF a remportés ou gérés. Pour 2009, la prévision des emplois rémunérés par l’opérateur est prévue à ce stade légèrement supérieure à 2008 compte tenu des perspectives sur le secteur concurrentiel. La prévision 2009 des emplois rémunérés par l’État traduit pour l’essentiel une augmentation (actuellement en discussion) de mises à disposition d’experts seniors des directions des ministères économiques et financiers pour renforcer les capacités d’intervention de l’opérateur au service de la coopération de ces directions.
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1362,10 +1325,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 
 ÉCONOMIQUE ET FINANCIÈRE
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p050-t595 pages=50 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1499,10 +1460,8 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t254 pages=57 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1514,10 +1473,8 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 | Totaux |  | 230 827 648 | 39 677 620 | 1 745 159 672 | 2 015 664 940 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t478 pages=57 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1534,10 +1491,8 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t255 pages=58 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,10 +1504,8 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 | Totaux |  | 242 805 272 | 43 209 782 | 1 897 498 940 | 2 183 513 994 | 300 000 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t479 pages=58 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1567,10 +1520,8 @@ INDICATEUR 3.3 Evaluation de la performance des opérateurs par rapport aux enga
 <!-- p. 59 -->
 <!-- entete-page: PLF 2009 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 209 Solidarité à l’égard des pays en développement 59 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1595,10 +1546,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p060-t236 pages=60 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1794,7 +1743,7 @@ Elle connaît un regain avec l’annonce par le Président de la République du 
 ### INDICATEUR 1.1 : Lutte contre la pauvreté.
 
 <!-- tableau id=p067-t397 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1824,7 +1773,7 @@ Sous indicateur 6 « Parité filles/garçons dans l'accès à l'enseignement sec
 ### INDICATEUR 1.2 : Amélioration de la gouvernance de certains pays
 
 <!-- tableau id=p069-t154 pages=69 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1853,7 +1802,7 @@ L’échelle de l’indice s’étend de 1 (minimum) à 6 (maximum). Il est appa
 ### INDICATEUR 1.3 : Contribution à la préservation des Biens Publics Mondiaux.
 
 <!-- tableau id=p069-t710 pages=69-70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1869,7 +1818,7 @@ Sources des données : AFD Commentaires Dans le cadre des objectifs du millénai
 ### INDICATEUR 1.4 : Renforcement des partenariats
 
 <!-- tableau id=p070-t465 pages=70 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1901,7 +1850,7 @@ Sources des données : CFI /MAEE L’indicateur est construit à partir d’une 
 ### INDICATEUR 1.5 : Renforcement de la dimension européenne de notre action.
 
 <!-- tableau id=p071-t639 pages=71 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1941,7 +1890,7 @@ La lettre de mission précitée souligne l’importance du « développement de 
 ### INDICATEUR 2.1 : Nombre d’inscrits dans les cursus francophones.
 
 <!-- tableau id=p072-t642 pages=72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1977,7 +1926,7 @@ Sous-indicateur « Nombre de candidats aux certifications et tests de langue fra
 ### INDICATEUR 2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères.
 
 <!-- tableau id=p074-t294 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1996,7 +1945,7 @@ Sous-indicateur « Nombre d'étudiants étrangers inscrits en master et doctorat
 ### INDICATEUR 2.3 : Nombre d’experts placés sur financements internationaux (dans les pays ayant intégré la démarche de contrôle de gestion)
 
 <!-- tableau id=p075-t271 pages=75 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2010,7 +1959,7 @@ Les ambitions de notre pays en matière d’Aide Publique au Développement néc
 ### INDICATEUR 3.1 : Concentration sur les priorités géographiques et sectorielles
 
 <!-- tableau id=p075-t660 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2027,7 +1976,7 @@ Les prévisions 2008 et 2009 sont liées au cadrage budgétaire actuellement env
 ### INDICATEUR 3.2 : Dynamisation des ressources externes.
 
 <!-- tableau id=p076-t289 pages=76 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2043,7 +1992,7 @@ Sources des données : Services de coopération et d'action culturelle des poste
 ### INDICATEUR 3.3 : Evaluation de la performance des opérateurs par rapport aux engagements des contrats d’objectifs et de moyens.
 
 <!-- tableau id=p077-t166 pages=77 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2058,10 +2007,8 @@ Source des données : MAEE Précisions méthodologiques : Périmètre retenu : t
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p078-t221 pages=78 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2073,10 +2020,8 @@ Source des données : MAEE Précisions méthodologiques : Périmètre retenu : t
 | Totaux |  | 230 827 648 | 1 784 837 292 | 2 015 664 940 | 230 827 648 | 1 850 537 292 | 2 081 364 940 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p078-t457 pages=78 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2131,7 +2076,7 @@ DÉPENSES DE PERSONNEL
 <!-- entete-page: 80 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p080-t132 pages=80 -->
-2 - Schéma d’emplois 2009
+- **Titre** : 2 - Schéma d’emplois 2009
 
 |  | G1. titulaires et CDI en administration centrale | G2. titulaires et CDI dans le réseau | G3. CDD et volontaires internationaux | G4. militaires | G5. agents de droit local | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2143,7 +2088,7 @@ DÉPENSES DE PERSONNEL
 <!-- /tableau -->
 
 <!-- tableau id=p080-t260 pages=80 -->
-3- Mesures de transferts 2009
+- **Titre** : 3- Mesures de transferts 2009
 
 |  | G1. titulaires et CDI en administration centrale | G2. titulaires et CDI dans le réseau | G3. CDD et volontaires internationaux | G4. militaires | G5. agents de droit local | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2155,7 +2100,7 @@ DÉPENSES DE PERSONNEL
 <!-- /tableau -->
 
 <!-- tableau id=p080-t388 pages=80 -->
-4 – Mouvements d’ajustements internes
+- **Titre** : 4 – Mouvements d’ajustements internes
 
 |  | G1. titulaires et CDI en administration centrale | G2. titulaires et CDI dans le réseau | G3. CDD et volontaires internationaux | G4. militaires | G5. agents de droit local | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2167,7 +2112,7 @@ DÉPENSES DE PERSONNEL
 <!-- /tableau -->
 
 <!-- tableau id=p080-t518 pages=80 -->
-5 - PLF 2009
+- **Titre** : 5 - PLF 2009
 
 |  | G1. titulaires et CDI en administration centrale | G2. titulaires et CDI dans le réseau | G3. CDD et volontaires internationaux | G4. militaires | G5. agents de droit local | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2186,7 +2131,7 @@ La ventilation de la masse salariale par programme a été élaborée à partir 
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 81 -->
 
 <!-- tableau id=p081-t139 pages=81 -->
-Les coûts moyens annuels 2009 par catégorie d’emploi pour le programme 209 sont détaillés dans le tableau suivant :
+- **Titre** : Les coûts moyens annuels 2009 par catégorie d’emploi pour le programme 209 sont détaillés dans le tableau suivant :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 | Coût moyen |
 | --- | --- | --- | --- |
@@ -2218,7 +2163,7 @@ Les systèmes de gestion et de prévision actuels ne permettent pas d’effectue
 #### HYPOTHESES D’ENTREES
 
 <!-- tableau id=p082-t177 pages=82 -->
-Au niveau ministériel, le remplacement des partants sera assuré dans la limite des évolutions du plafond des emplois présentées ci-dessous.
+- **Titre** : Au niveau ministériel, le remplacement des partants sera assuré dans la limite des évolutions du plafond des emplois présentées ci-dessous.
 
 | Catégorie d’emploi | Sorties exprimées en ETP › prévues (définitives) | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › prévues | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
@@ -2251,10 +2196,8 @@ Le GVT positif du ministère a une incidence totale en crédits de 1,92 M€ don
 
 Le GVT négatif du ministère a une incidence totale en crédits de –3,59 M€ dont –0,77 M€ pour le programme 209 (hors CAS pensions).
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p082-t689 pages=82 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2291,7 +2234,7 @@ droit local
 Cent.
 
 <!-- tableau id=p083-t180 pages=83 -->
-réseau
+- **Titre** : réseau
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2343,7 +2286,7 @@ Les établissements dotés de l’autonomie financière ne disposent pas d’une
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 <!-- tableau id=p084-t448 pages=84 -->
-Ratios gestionnaires / effectifs gérés Effectifs gérés (inclus dans le plafond d'emplois)
+- **Titre** : Ratios gestionnaires / effectifs gérés Effectifs gérés (inclus dans le plafond d'emplois)
 
 | intégralement effectifs physiques ou ETP 15 285 Effectifs gérants 368,9 2,41% | intégralement effectifs physiques ou ETP 15 285 Effectifs gérants 368,9 2,41% | intégralement effectifs physiques ou ETP 15 285 Effectifs gérants 368,9 2,41% | partiellement | Total |
 | --- | --- | --- | --- | --- |
@@ -2398,7 +2341,7 @@ Le montant de la cotisation employeur à la Caisse Nationale d’Allocations Fam
 <!-- entete-page: 86 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p086-t144 pages=86 -->
-Le montant du titre 2 hors masse salariale s’élève à 3 848 464 €.
+- **Titre** : Le montant du titre 2 hors masse salariale s’élève à 3 848 464 €.
 
 |  | Nombre de bénéficiaires | Prestation moyenne par bénéficiaire | Dotation 2008 titre 2 |
 | --- | --- | --- | --- |
@@ -2594,7 +2537,7 @@ Conformément au mandat donné par la tutelle, les subventions projets vont prin
 <!-- /tableau -->
 
 <!-- tableau id=p091-t500 pages=91 -->
-Par ailleurs, la répartition sectorielle des engagements montre une répartition assez équitable entre les différents secteurs.
+- **Titre** : Par ailleurs, la répartition sectorielle des engagements montre une répartition assez équitable entre les différents secteurs.
 
 |  | 2003 | 2003 | 2004 | 2004 | 2005 | 2005 | 2006 | 2006 | 2007 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2630,7 +2573,7 @@ Les projets financés par le FSP se répartissent en quatre catégories :
 -projets « Pays » : projets bilatéraux contribuant au développement d’un pays partenaire donnant lieu à signature de convention de financement ; -projets « inter-Etats » : projets bénéficiant à un groupe d’Etats déterminé, réunis le plus souvent dans une organisation intergouvernementale (par exemple OHADA) qui font également l’objet de conventions de financement ; -projets « mobilisateur » : projets contribuant à l’élaboration et au renforcement de politiques sectorielles de développement (par exemple, lutte contre le sida, culture et patrimoine, sport, femmes et développement, programme de renforcement institutionnel de la micro-finance et de son environnement dans les pays de la ZSP, appui à la gouvernance locale…), notamment par l’entremise d’opérations pilotes ; -projets « de type CD/FSD (Crédits déconcentrés/Fonds social de développement) » : ils se rattachent à la catégorie des projets « Pays » et correspondent à des enveloppes budgétaires d’utilisation rapide, dont la mise en œuvre est confiée aux ambassades et qui ont pour objet de permettre le financement de micro-projets locaux pour lutter contre la pauvreté et renforcer la société civile. 283 projets sont actuellement en cours d’exécution et 37 sont en instance de signature de convention de financement.
 
 <!-- tableau id=p092-t384 pages=92 -->
-L’évolution des crédits affectés pour des projets FSP se présente comme suit par année depuis 2004:
+- **Titre** : L’évolution des crédits affectés pour des projets FSP se présente comme suit par année depuis 2004:
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 (1er semestre 2008) |
 | --- | --- | --- | --- | --- | --- |
@@ -2639,7 +2582,7 @@ L’évolution des crédits affectés pour des projets FSP se présente comme su
 <!-- /tableau -->
 
 <!-- tableau id=p092-t519 pages=92 -->
-Répartition des projets FSP de 2004 à 2008 par région
+- **Titre** : Répartition des projets FSP de 2004 à 2008 par région
 
 |  | 2004 | % | 2005 | % | 2006 | % | 2007 | % | 2008 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2658,7 +2601,7 @@ Répartition des projets FSP de 2004 à 2008 par région
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 93 -->
 
 <!-- tableau id=p093-t151 pages=93 -->
-Répartition des projets par secteur : elle fait apparaître un accroissement de l’aide en faveur de la société civile et des ONG
+- **Titre** : Répartition des projets par secteur : elle fait apparaître un accroissement de l’aide en faveur de la société civile et des ONG
 
 |  | 2004 | % | 2005 | % | 2006 | % | 2007 | % | 2008 1er semestre | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2674,7 +2617,7 @@ Répartition des projets par secteur : elle fait apparaître un accroissement de
 | Co-développement * | 2,5 | 1,4 | 7,5 | 6,2 | 3 | 2 | 0 | 0 | 0 | 0 |
 |  | 176,83 |  | 120,4 |  | 136,8 |  | 118,6 |  | 83,92 |  |
 
-* Les projets co-développement ont été transférés au MIIIDS en janvier 2008 La répartition par secteur fait apparaître un net accroissement de l’aide en faveur de la société civile et des ONG depuis 2007.
+- **Note** : * Les projets co-développement ont été transférés au MIIIDS en janvier 2008 La répartition par secteur fait apparaître un net accroissement de l’aide en faveur de la société civile et des ONG depuis 2007.
 <!-- /tableau -->
 
 Comme suite au Comité de Modernisation des Politiques Publiques (CMPP), le renforcement du mandat de l’AFD se traduira par le transfert de certains projets FSP en cours et une augmentation des activités de l’agence pour le compte du MAEE (article 5). Le périmètre de ces activités, est en cours de définition. Pour en tenir compte, et dans un souci d’amélioration du rendu du rapport annuel de performance 2009, il a été décidé de ne pas fixer de répartition entre les crédits mis en œuvre par le FSP et l’AFD (cf commentaire supra).
@@ -2727,10 +2670,8 @@ Au Moyen-Orient : Liban Territoires palestiniens Yémen En Asie : Cambodge Laos 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 97 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p097-t173 pages=97 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2746,7 +2687,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 249 650 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 356 890 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -2754,10 +2695,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Animation du réseau et coordination de l’aide au développement
-
 <!-- tableau id=p098-t207 pages=98 -->
-ACTION n° 01 : Animation du réseau et coordination de l’aide au développement
+- **Titre** : ACTION n° 01 : Animation du réseau et coordination de l’aide au développement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2769,10 +2708,8 @@ ACTION n° 01 : Animation du réseau et coordination de l’aide au développeme
 
 Les effectifs de cette action regroupent les personnels affectés en administration centrale ou à l’étranger, chargés du pilotage du dispositif de coopération. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p098-t427 pages=98 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2781,7 +2718,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p098-t551 pages=98 -->
-Les crédits affectés à cette action pour 2009, qui s’élèvent, hors titre 2, à 39 677 620 € (AE=CP) sont répartis en 3 sous−actions selon la ventilation suivante:
+- **Titre** : Les crédits affectés à cette action pour 2009, qui s’élèvent, hors titre 2, à 39 677 620 € (AE=CP) sont répartis en 3 sous−actions selon la ventilation suivante:
 
 | Intitulé de la sous-action | PLF 2009 AE=CP |
 | --- | --- |
@@ -2794,7 +2731,7 @@ Les crédits affectés à cette action pour 2009, qui s’élèvent, hors titre 
 ### I - ANIMATION DU RÉSEAU-FONCTIONNEMENT DES SCAC ET DES SERVICES CENTRAUX
 
 <!-- tableau id=p098-t733 pages=98-99 -->
-Les dépenses de fonctionnement de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
+- **Titre** : Les dépenses de fonctionnement de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
 
 | Rubriques de JPE | PLF 2009 AE=CP |
 | --- | --- |
@@ -2858,7 +2795,7 @@ Les crédits pour frais de justice correspondent à une provision estimée pour 
 ### II - ANIMATION DU RÉSEAU – FONCTIONNEMENT DES EAF ET DES ESPACES CAMPUS-FRANCE
 
 <!-- tableau id=p100-t331 pages=100 -->
-Les dépenses de fonctionnement de cette sous-action recouvrent les besoins repris ci-dessous :
+- **Titre** : Les dépenses de fonctionnement de cette sous-action recouvrent les besoins repris ci-dessous :
 
 | Rubriques de JPE | PLF 2009 AE=CP |
 | --- | --- |
@@ -2933,10 +2870,8 @@ Cette présentation comptable revient à reprendre en dépenses de fonctionnemen
 
 A ce titre, il est demandé 1,9 M€ en AE=CP.
 
-### ACTION n° 02 : Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire
-
 <!-- tableau id=p102-t194 pages=102 -->
-ACTION n° 02 : Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire
+- **Titre** : ACTION n° 02 : Politiques et stratégies sectorielles bilatérales dans les pays émergents et à revenu intermédiaire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2948,10 +2883,8 @@ ACTION n° 02 : Politiques et stratégies sectorielles bilatérales dans les pay
 
 Les effectifs de cette action regroupent les personnels de la catégorie LOLF G3 (CDD et volontaires internationaux) en administration centrale et à l’étranger (personnels des SCAC et des EAF, à l’exclusion des agents de droit local pour ces derniers, Alliances françaises et assistance technique) intervenant au profit des pays émergents. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p102-t425 pages=102 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2979,7 +2912,7 @@ Dans le cadre de la coopération avec les pays émergents, les cofinancements so
 ### I - PROMOTION DE L’ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE EN FAVEUR EN DÉVELOPPEMENT
 
 <!-- tableau id=p103-t169 pages=103 -->
-Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines repris ci-dessous :
+- **Titre** : Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines repris ci-dessous :
 
 | Rubriques de JPE | PLF 2009 AE=CP |
 | --- | --- |
@@ -3027,7 +2960,7 @@ Pour mémoire, en 2008, cette dotation est répartie entre les postes (pour 6,48
 ### II - AFFIRMATION DE LA DIMENSION CULTURELLE DU DÉVELOPPEMENT
 
 <!-- tableau id=p104-t290 pages=104 -->
-Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines repris ci-dessous :
+- **Titre** : Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines repris ci-dessous :
 
 | Rubriques de JPE | PLF 2009 AE=CP |
 | --- | --- |
@@ -3120,10 +3053,8 @@ Les dispositifs sur lesquels s’appuie la coopération bilatérale mise en œuv
 
 Les effectifs de cette action regroupent les personnels de la catégorie LOLF G3 (CDD et volontaires internationaux) en administration centrale et à l’étranger (personnels des SCAC et des EAF, à l’exclusion des agents de droit local pour ces derniers, Alliances françaises et assistance technique) intervenant au profit des PMA et des pays relevant de la zone de solidarité prioritaire. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p106-t549 pages=106 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3135,7 +3066,7 @@ DÉPENSES D’INTERVENTION
 ### Répartition par sous-actions
 
 <!-- tableau id=p106-t678 pages=106 -->
-Les crédits affectés à cette action pour 2009, hors titre 2, 388 526 471 € en AE et 454 226 471 € en CP, sont répartis en 3 sous-actions selon la  ventilation suivante :
+- **Titre** : Les crédits affectés à cette action pour 2009, hors titre 2, 388 526 471 € en AE et 454 226 471 € en CP, sont répartis en 3 sous-actions selon la  ventilation suivante :
 
 | Intitulé de la sous-action | PLF 2009 AE | PLF 2009 CP |
 | --- | --- | --- |
@@ -3151,7 +3082,7 @@ Les crédits affectés à cette action pour 2009, hors titre 2, 388 526 471 € 
 ### I AFFIRMATION DE LA DIMENSION CULTURELLE DU DÉVELOPPEMENT
 
 <!-- tableau id=p107-t185 pages=107 -->
-Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
+- **Titre** : Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
 
 | Rubriques de JPE | PLF 2009 AE | PLF 2009 CP |
 | --- | --- | --- |
@@ -3204,7 +3135,7 @@ Pour mémoire, en 2008, cette dotation est répartie entre les postes (pour 10,5
 ### II - PROMOTION DE L’ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE EN FAVEUR DU DÉVELOPPEMENT
 
 <!-- tableau id=p108-t420 pages=108 -->
-Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
+- **Titre** : Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
 
 | Rubriques de JPE | PLF 2009 AE | PLF 2009 CP |
 | --- | --- | --- |
@@ -3248,7 +3179,7 @@ Pour 2009, dans le cadre du processus d’amélioration de la cohérence de la d
 ### III - DÉVELOPPEMENT DURABLE, GOUVERNANCE ET LUTTE CONTRE LA PAUVRETÉ
 
 <!-- tableau id=p109-t392 pages=109 -->
-Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
+- **Titre** : Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
 
 | Rubriques de JPE | PLF 2009 AE | PLF 2009 CP |
 | --- | --- | --- |
@@ -3387,10 +3318,8 @@ Les ETPT dévolus à cette action sont des personnels du groupe 3 (CDD et volont
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t197 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3401,7 +3330,7 @@ DÉPENSES D’INTERVENTION
 ### Répartition par sous actions
 
 <!-- tableau id=p113-t324 pages=113 -->
-Les crédits affectés à cette action pour 2009, 1 249 607 420 € (AE=CP), sont répartis en 3 sous-actions selon la ventilation  suivante :
+- **Titre** : Les crédits affectés à cette action pour 2009, 1 249 607 420 € (AE=CP), sont répartis en 3 sous-actions selon la ventilation  suivante :
 
 | Objet | PLF 2009 (AE=CP) |
 | --- | --- |
@@ -3414,7 +3343,7 @@ Les crédits affectés à cette action pour 2009, 1 249 607 420 € (AE=CP), son
 ### I - CONTRIBUTIONS À L’ONU ET AUTRES ORGANISATIONS INTERNATIONALES
 
 <!-- tableau id=p113-t500 pages=113 -->
-Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
+- **Titre** : Les dépenses d’intervention de cette sous-action recouvrent les besoins dans les domaines décrits dans le tableau ci-dessous :
 
 | Rubriques de JPE | PLF 2009 (AE=CP) |
 | --- | --- |
@@ -3558,10 +3487,8 @@ Par ailleurs, les accords commerciaux qui liaient les pays ACP et l’Union éta
 <!-- p. 118 -->
 <!-- entete-page: 118 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 06 : Aide humanitaire et alimentaire
-
 <!-- tableau id=p118-t160 pages=118 -->
-ACTION n° 06 : Aide humanitaire et alimentaire
+- **Titre** : ACTION n° 06 : Aide humanitaire et alimentaire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3570,10 +3497,8 @@ ACTION n° 06 : Aide humanitaire et alimentaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p118-t299 pages=118 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3583,7 +3508,7 @@ DÉPENSES D’INTERVENTION
 ### Répartition par sous-actions
 
 <!-- tableau id=p118-t416 pages=118 -->
-Les crédits affectés à cette action pour 2009, qui s’élèvent à 46 817 000 € (AE=CP) sont répartis en 2 sous−actions selon la ventilation suivante :
+- **Titre** : Les crédits affectés à cette action pour 2009, qui s’élèvent à 46 817 000 € (AE=CP) sont répartis en 2 sous−actions selon la ventilation suivante :
 
 | Intitulé de la sous-action | PLF 2009 AE=CP |
 | --- | --- |
@@ -3592,10 +3517,8 @@ Les crédits affectés à cette action pour 2009, qui s’élèvent à 46 817 00
 | Total action 6 | 46 817 000 |
 <!-- /tableau -->
 
-### I - AIDE HUMANITAIRE D’URGENCE : FONDS D’URGENCE HUMANITAIRE (FUH)
-
 <!-- tableau id=p118-t536 pages=118 -->
-I - AIDE HUMANITAIRE D’URGENCE : FONDS D’URGENCE HUMANITAIRE (FUH)
+- **Titre** : I - AIDE HUMANITAIRE D’URGENCE : FONDS D’URGENCE HUMANITAIRE (FUH)
 
 | Rubriques de JPE | PLF 2009 AE=CP |
 | --- | --- |
@@ -3622,10 +3545,8 @@ Santé) en faveur de populations victimes de catastrophes majeures et, d’autre
 
 Par exemple, depuis le début de l’année 2008, le volet humanitaire du CDC a opéré des interventions directes d’envoi de matériels et de personnels au Tchad (offensive rebelle, février), en Birmanie (cyclone Nargis, mai), en Chine (tremblement de terre, mai) ou encore en Géorgie (suite aux évènements en Ossétie du Sud, août 2008).
 
-### II - AIDE ALIMENTAIRE (Y COMPRIS AIDE ALIMENTAIRE D’URGENCE)
-
 <!-- tableau id=p119-t326 pages=119 -->
-II - AIDE ALIMENTAIRE (Y COMPRIS AIDE ALIMENTAIRE D’URGENCE)
+- **Titre** : II - AIDE ALIMENTAIRE (Y COMPRIS AIDE ALIMENTAIRE D’URGENCE)
 
 | Rubriques de JPE | PLF 2009 AE=CP |
 | --- | --- |
@@ -3646,10 +3567,8 @@ Par ailleurs, sur le plan de la sécurité alimentaire, notre pays œuvrera à l
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p120-t221 pages=120 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3664,7 +3583,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p120-t427 pages=120 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3675,15 +3594,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 252 | 247 |
 | dont hors plafond d'emplois opérateurs |  |  | 2 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p120-t648 pages=120 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3735,10 +3652,9 @@ Dans cette période transitoire, EGIDE garde pour le moment son autonomie de fon
 <!-- p. 123 -->
 <!-- entete-page: PLF 2009 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 123 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p123-t157 pages=123 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p123-t157 pages=123 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3761,7 +3677,7 @@ Précisions méthodologiques : Les prévisions en LFI 2008 et au PLF 2009 repren
 ### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p123-t532 pages=123 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3781,7 +3697,7 @@ Précisions méthodologiques : les données des colonnes « exécution 2007 » f
 <!-- entete-page: 124 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLF 2009 -->
 
 <!-- tableau id=p124-t131 pages=124 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3798,7 +3714,7 @@ Tableau de financement abrégé (En milliers d’euros)
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
 <!-- tableau id=p124-t335 pages=124 -->
-Dépenses 2008 de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3807,10 +3723,8 @@ Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 Précisions méthodologiques : Cette répartition tient compte uniquement des charges décaissables, donc hors compte 68 (953 K€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p124-t470 pages=124 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3818,7 +3732,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Emplois (ETP) rémunérés par l'opérateur |  | 226 | 221 |
 | dont emplois sous plafond opérateurs |  | 226 | 221 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Nota bene : le plafond d’emplois indiqué en 2009 s’entend à périmètre constant, au regard de l’activité 2008. ESTHER - GIP - ENSEMBLE POUR UNE SOLIDARITÉ THÉRAPEUTIQUE EN RÉSEAU
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Nota bene : le plafond d’emplois indiqué en 2009 s’entend à périmètre constant, au regard de l’activité 2008. ESTHER - GIP - ENSEMBLE POUR UNE SOLIDARITÉ THÉRAPEUTIQUE EN RÉSEAU
 <!-- /tableau -->
 
 Créé en 2002, et renouvelé en 2005 pour 3 ans, le groupement d’intérêt public « Ensemble pour une Solidarité Thérapeutique Hospitalière en Réseau » (GIP ESTHER) est un des outils majeurs de la France pour favoriser l’accès au traitement des patients atteints par le VIH/Sida et ses co-infections dans les pays en développement. Dans ce cadre, il favorise et coordonne la mise en œuvre et le suivi de l’intervention d’établissements hospitaliers français et d’associations françaises auprès des établissements de santé et des communautés locales.
@@ -3836,10 +3750,9 @@ Le délégué aux affaires européennes et internationales est le commissaire du
 
 Le contrat d’objectifs et de moyens mis en œuvre depuis janvier 2006 est échu depuis le 28 mars 2008. Un nouveau contrat d’objectifs et de moyens est en cours d’élaboration.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p125-t373 pages=125 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p125-t373 pages=125 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3856,7 +3769,7 @@ Précisions méthodologiques : la subvention indiquée dans les colonnes du prog
 ### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p125-t609 pages=125 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3876,7 +3789,7 @@ Précisions méthodologiques : les données des colonnes « exécution 2007 » f
 <!-- entete-page: 126 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLF 2009 -->
 
 <!-- tableau id=p126-t157 pages=126 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -3893,7 +3806,7 @@ Tableau de financement abrégé (En milliers d’euros)
 Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
 
 <!-- tableau id=p126-t361 pages=126 -->
-Dépenses 2008 de l’opérateur (En milliers d’euros)
+- **Titre** : Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3902,10 +3815,8 @@ Dépenses 2008 de l’opérateur (En milliers d’euros)
 
 Précisions méthodologiques : la répartition suivante a été faite en tenant compte uniquement des charges décaissables, donc hors compte 68 (60 K€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p126-t472 pages=126 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -3917,7 +3828,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | dont emplois rémunérés par l'État par le programme | 4 | 2 |  |
 | dont emplois rémunérés par l'État par les autres programmes de rattachement |  |  | 1 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Prévisions 2009 : les 2 ETP rémunérés par l’opérateur en 2009 mais hors plafond d’emplois correspondent à des créations de postes qui pourraient être effectuées dans le cadre d’un projet financé par UNITAID (projet en cours de négociation).
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Prévisions 2009 : les 2 ETP rémunérés par l’opérateur en 2009 mais hors plafond d’emplois correspondent à des créations de postes qui pourraient être effectuées dans le cadre d’un projet financé par UNITAID (projet en cours de négociation).
 <!-- /tableau -->
 
 La ligne « emplois rémunérés par le programme courant » en 2007 et 2008 fait référence au programme 124 « Conduite et soutien des politiques sanitaires et sociales ».
@@ -3976,10 +3887,8 @@ Aide humanitaire et alimentaire
 <!-- p. 128 -->
 <!-- entete-page: 128 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p128-t168 pages=128 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4192,10 +4101,8 @@ Les projets mis en œuvre doivent contribuer à l'augmentation des richesses pro
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p136-t254 pages=136 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -4205,10 +4112,8 @@ Les projets mis en œuvre doivent contribuer à l'augmentation des richesses pro
 | Totaux |  | 26 500 000 | 250 000 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p136-t437 pages=136 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
@@ -4223,10 +4128,8 @@ Les projets mis en œuvre doivent contribuer à l'augmentation des richesses pro
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p137-t255 pages=137 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
@@ -4236,10 +4139,8 @@ Les projets mis en œuvre doivent contribuer à l'augmentation des richesses pro
 | Totaux |  | 60 539 049 | 250 000 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p137-t421 pages=137 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- |
@@ -4252,10 +4153,8 @@ Les projets mis en œuvre doivent contribuer à l'augmentation des richesses pro
 <!-- p. 138 -->
 <!-- entete-page: 138 Développement solidaire et migrations Programme n° 301 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p138-t237 pages=138 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4276,10 +4175,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p139-t342 pages=139 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p139-t342 pages=139 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -4298,10 +4196,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p140-t236 pages=140 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4405,14 +4301,14 @@ S’assurer que l'objectif de 21 accords relatifs à la gestion concertée des f
 ### INDICATEUR 1.1 : Taux de conclusion des accords de gestion concertée des flux migratoires
 
 <!-- tableau id=p145-t336 pages=145 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de conclusion des accords de gestion concertée des flux migratoires | % | ND | ND | 30 | 30 | 33 | 100 |
-<!-- /tableau -->
 
-Source : ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire – service des affaires internationales et du développement solidaire Précisions méthodologiques : La période d'observation est de trois années glissantes : le pourcentage 2008 est calculé sur la cible 2010 (20 accords prévus au cours de la période 2008-2010) et le pourcentage pour l'année 2009 et suivante est calculé sur la cible 2011. Au cours de la période 2009-2011, il est prévu de conclure 21 accords de gestion concertée des flux migratoires, selon le séquençage suivant :
+- **Source** : ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire – service des affaires internationales et du développement solidaire Précisions méthodologiques : La période d'observation est de trois années glissantes : le pourcentage 2008 est calculé sur la cible 2010 (20 accords prévus au cours de la période 2008-2010) et le pourcentage pour l'année 2009 et suivante est calculé sur la cible 2011. Au cours de la période 2009-2011, il est prévu de conclure 21 accords de gestion concertée des flux migratoires, selon le séquençage suivant :
+<!-- /tableau -->
 
 - 7 en 2009, (33 % de la cible), - 7 en 2010, soit un total de 14 accords conclus (66 % de la cible).
 
@@ -4421,15 +4317,15 @@ Source : ministère de l’immigration, de l’intégration, de l’identité na
 ### INDICATEUR 1.2 : Taux de conclusion des accords de développement solidaire
 
 <!-- tableau id=p145-t568 pages=145 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de conclusion des accords de développement solidaire | % | ND | ND | 30 | 30 | 33 | 100 |
 | Taux de conclusion d’accords de développement solidaire comprenant un volet compte épargne développement solidaire | % | ND | ND |  | ND | 33 | 100 |
-<!-- /tableau -->
 
-Source : ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire – service des affaires internationales et du développement solidaire Précisions méthodologiques : Au cours de la période 2009-2011, il est prévu de conclure 15 accords de développement solidaire dont 9 comprenant un volet compte épargne (3 par an), selon le séquençage suivant :
+- **Source** : ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire – service des affaires internationales et du développement solidaire Précisions méthodologiques : Au cours de la période 2009-2011, il est prévu de conclure 15 accords de développement solidaire dont 9 comprenant un volet compte épargne (3 par an), selon le séquençage suivant :
+<!-- /tableau -->
 
 - 5 en 2009 (33% de la cible), - 5 en 2010, soit un total de 10 accords conclus (66% de la cible).
 
@@ -4445,7 +4341,7 @@ Conforter le développement d’une politique innovante en faveur du développem
 ### INDICATEUR 2.1 : Nombre de projets de développement solidaire financés dans les pays d’origine des migrants
 
 <!-- tableau id=p146-t342 pages=146 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4453,19 +4349,17 @@ Conforter le développement d’une politique innovante en faveur du développem
 | Montant moyen d’un projet individuel de développement solidaire financé dans les pays d’origine des migrants | € | ND | ND | 7 150 | 7 000 | 7 000 | 7 000 |
 | Nombre de projets collectifs de développement solidaire financés dans les pays d’origine des migrants | Projet | ND | ND | 30 | 60 | 100 | 120 |
 | Montant moyen d’un projet collectif de développement solidaire financé dans les pays d’origine des migrants | € | ND | ND | 37 500 | 40 000 | 40 000 | 40 000 |
-<!-- /tableau -->
 
-Source : ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire – service des affaires internationales et du développement solidaire Précisions méthodologiques : Sous-indicateurs 2.1.1 et 2.1.2, relatifs aux projets individuels : Les projets individuels sont dans le cadre de l'aide à la réinstallation, des projets économiques relevant du nouvel opérateur qui reprend entre autres les activités de l'Agence Nationale d'Accueil des Étrangers et des Migrations (ANAEM). Ce dispositif est appuyé par le ministère au niveau de l'accompagnement dans certains pays. Le nombre de projets individuels progresse en fonction du nombre d'accords signés de gestion concertée des flux migratoires et de développement solidaire. Le montant moyen inclut l’aide au montage des projets ainsi que le coût de l’accompagnement personnalisé par des opérateurs conventionnés (hors coûts liés à l'Aide au Retour Volontaire ou à l'Aide au Retour Humanitaire). La subvention d’aide au projet de réinstallation initialement d’un montant maximum de 7 000 € augmente pour soutenir des projets de plus grande envergure. Le montant de l’accompagnement varie selon la nature du projet et le pays d’exécution. Ces indicateurs ne mesurent pas pour l'instant le soutien apporté par le ministère en faveur des projets d'investissement économique non éligibles au programme du nouvel opérateur, que les bénéficiaires retournent ou pas au pays d'origine. Sous-indicateurs 2.1.3 et 2.1.4 relatifs aux projets collectifs : Les projets collectifs concernés sont ceux qui sont portés et cofinancés par les associations de migrants. Il s’agit d’actions de développement à caractère local. Cet indicateur ne concerne pas des projets de plus grande envergure portés par des ONG et les projets de coopération décentralisée sélectionnés directement par le comité du ministère. Le nombre de projets collectifs progresse en fonction du nombre d'accords signés de gestion concertée des flux migratoires et de développement solidaire. Le montant moyen correspond au montant moyen de la subvention du ministère, qui évolue proportionnellement au montant du financement mobilisé par les associations de migrants
+- **Source** : ministère de l’immigration, de l’intégration, de l’identité nationale et du développement solidaire – service des affaires internationales et du développement solidaire Précisions méthodologiques : Sous-indicateurs 2.1.1 et 2.1.2, relatifs aux projets individuels : Les projets individuels sont dans le cadre de l'aide à la réinstallation, des projets économiques relevant du nouvel opérateur qui reprend entre autres les activités de l'Agence Nationale d'Accueil des Étrangers et des Migrations (ANAEM). Ce dispositif est appuyé par le ministère au niveau de l'accompagnement dans certains pays. Le nombre de projets individuels progresse en fonction du nombre d'accords signés de gestion concertée des flux migratoires et de développement solidaire. Le montant moyen inclut l’aide au montage des projets ainsi que le coût de l’accompagnement personnalisé par des opérateurs conventionnés (hors coûts liés à l'Aide au Retour Volontaire ou à l'Aide au Retour Humanitaire). La subvention d’aide au projet de réinstallation initialement d’un montant maximum de 7 000 € augmente pour soutenir des projets de plus grande envergure. Le montant de l’accompagnement varie selon la nature du projet et le pays d’exécution. Ces indicateurs ne mesurent pas pour l'instant le soutien apporté par le ministère en faveur des projets d'investissement économique non éligibles au programme du nouvel opérateur, que les bénéficiaires retournent ou pas au pays d'origine. Sous-indicateurs 2.1.3 et 2.1.4 relatifs aux projets collectifs : Les projets collectifs concernés sont ceux qui sont portés et cofinancés par les associations de migrants. Il s’agit d’actions de développement à caractère local. Cet indicateur ne concerne pas des projets de plus grande envergure portés par des ONG et les projets de coopération décentralisée sélectionnés directement par le comité du ministère. Le nombre de projets collectifs progresse en fonction du nombre d'accords signés de gestion concertée des flux migratoires et de développement solidaire. Le montant moyen correspond au montant moyen de la subvention du ministère, qui évolue proportionnellement au montant du financement mobilisé par les associations de migrants
+<!-- /tableau -->
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 301 Développement solidaire et migrations 147 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p147-t221 pages=147 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4478,10 +4372,8 @@ Source : ministère de l’immigration, de l’intégration, de l’identité na
 <!-- p. 148 -->
 <!-- entete-page: 148 Développement solidaire et migrations Programme n° 301 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p148-t173 pages=148 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4497,7 +4389,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 10 200 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 2 100 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 149 -->
@@ -4505,10 +4397,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aides multilatérales de développement solidaire
-
 <!-- tableau id=p149-t207 pages=149 -->
-ACTION n° 01 : Aides multilatérales de développement solidaire
+- **Titre** : ACTION n° 01 : Aides multilatérales de développement solidaire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4518,10 +4408,8 @@ ACTION n° 01 : Aides multilatérales de développement solidaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p149-t346 pages=149 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4546,10 +4434,8 @@ Cette action passe principalement par la constitution, auprès d’une banque de
 
 En 2009, 3 M€ (CP) seront versés pour poursuivre la dotation du fonds fiduciaire.
 
-### ACTION n° 02 : Aides à la réinstallation des migrants dans leur pays d’origine
-
 <!-- tableau id=p149-t701 pages=149 -->
-ACTION n° 02 : Aides à la réinstallation des migrants dans leur pays d’origine
+- **Titre** : ACTION n° 02 : Aides à la réinstallation des migrants dans leur pays d’origine
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4562,10 +4448,8 @@ ACTION n° 02 : Aides à la réinstallation des migrants dans leur pays d’orig
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p150-t193 pages=150 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4580,10 +4464,8 @@ L’objectif en 2009 est de contribuer au financement de 500 dossiers pour un mo
 
 Un fonds de concours relevant du Fonds européen pour les réfugiés (FER) devrait abonder cette action à hauteur de 250 000 € (AE=CP). La Commission européenne poursuit les opérations du programme FER II (2005-2007) et met en œuvre le nouveau programme FER III (2008-2013). Au titre de ces programmes, seront co-financées des actions en vue d'améliorer les conditions d'accueil des demandeurs d’asile et de faciliter l'intégration des réfugiés. Le montant prévu sur la présente action porte sur le solde d'opérations d'aide à la réinstallation d'anciens demandeurs d'asile et réfugiés dans leur pays d'origine engagées au titre du FER II et sur les nouvelles aides attribuées dans le cadre du FER III  , qui relèvent de la politique de développement solidaire.
 
-### ACTION n° 03 : Autres actions bilatérales de développement solidaire
-
 <!-- tableau id=p150-t608 pages=150 -->
-ACTION n° 03 : Autres actions bilatérales de développement solidaire
+- **Titre** : ACTION n° 03 : Autres actions bilatérales de développement solidaire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4593,10 +4475,8 @@ ACTION n° 03 : Autres actions bilatérales de développement solidaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p150-t747 pages=150 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4684,10 +4564,8 @@ Autres actions bilatérales de développement solidaire
 
 Autres actions bilatérales de développement solidaire
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p152-t580 pages=152 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

@@ -126,10 +126,8 @@ ANNEXE N° 5. LES DÉPENSES FISCALES ...........................................
 
 ## Synthèse
 
-###### Tableau n° 1 : données synthétiques de la mission en 2022
-
 <!-- tableau id=p007-t227 pages=7 -->
-Tableau n° 1 : données synthétiques de la mission en 2022
+- **Titre** : Tableau n° 1 : données synthétiques de la mission en 2022
 
 | Crédits de paiement en LFI 2022 : |  | Total des mouvements de crédits 2022 (CP)1 : | Ouvertures/Annulations en LFR 2022 (CP) | CP de la mission consommés en 2022 : |
 | --- | --- | --- | --- | --- |
@@ -400,10 +398,8 @@ Les crédits de la mission ont par ailleurs été minorés de 20,4 M€ en AE=CP
 
 Le montant de la réserve de crédits sur le périmètre MIRES s’est élevé à 414 M€ en 2022 (404 M€ en 2021). 267 M€ ont été dégelés en gestion (245 M€ en 2021).
 
-###### Tableau n° 2 : évolution de la réserve 2021-2022 (en €)
-
 <!-- tableau id=p022-t342 pages=22 -->
-Tableau n° 2 : évolution de la réserve 2021-2022 (en €)
+- **Titre** : Tableau n° 2 : évolution de la réserve 2021-2022 (en €)
 
 | Crédits de paiement (€) | 2021 | 2022 |
 | --- | --- | --- |
@@ -418,9 +414,9 @@ Tableau n° 2 : évolution de la réserve 2021-2022 (en €)
 | Dégels en gestion | 245 356 540 | 266 982 966 |
 | Annulations | 157 271 060 | 169 348 375 |
 | Réserve en fin de gestion | 2 932 332 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RPROG
+- **Source** : Cour des comptes d’après RPROG
+<!-- /tableau -->
 
 En propos liminaire, il importe de souligner que les programmes de la MIRES10 ont vu leur réserve de précaution temporairement réduite à la suite d’annulations par le décret d’avance n° 2022-512 du 7 avril 2022. Les annulations de crédits, représentant un montant total de 235 M€ en AE=CP, ont en effet intégralement porté sur les crédits mis en réserve (hors titre 2).
 
@@ -434,10 +430,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 23
 
-###### Tableau n° 3 : annulation temporaire de crédits (en €)
-
 <!-- tableau id=p023-t138 pages=23 -->
-Tableau n° 3 : annulation temporaire de crédits (en €)
+- **Titre** : Tableau n° 3 : annulation temporaire de crédits (en €)
 
 | Programme | Montants annulés puis reconstitués (€) |  |
 | --- | --- | --- |
@@ -449,9 +443,9 @@ Tableau n° 3 : annulation temporaire de crédits (en €)
 | 193 - Recherche spatiale |  | 16 381 885 |
 | 231 – Vie étudiante |  | 85 645 174 |
 | Total |  | 234 709 315 |
-<!-- /tableau -->
 
-Source : décret d’avance, loi de finances rectificative n°2022-1157 du 16 août 2022
+- **Source** : décret d’avance, loi de finances rectificative n°2022-1157 du 16 août 2022
+<!-- /tableau -->
 
 Les annulations de crédits de la MIRES ont représenté 4 % des crédits annulés par le décret d’avance du 7 avril 2022 (5,9 Md€ au total) pour gager l’ouverture de crédits visant à répondre à la hausse des prix de l’énergie et aux conséquences de la guerre en Ukraine. À l’échelle du budget général, ces annulations ont été permises par des reports massifs de crédits, mais une partie d’entre elles portaient sur des dépenses inéluctables, justifiant leur réouverture par une seconde LFR. Elles ont ainsi constitué un « faux gage ».
 
@@ -574,10 +568,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 #### A - La dépense totale
 
-###### Tableau n° 4 : exécution budgétaire en AE/CP
-
 <!-- tableau id=p029-t211 pages=29 -->
-Tableau n° 4 : exécution budgétaire en AE/CP
+- **Titre** : Tableau n° 4 : exécution budgétaire en AE/CP
 
 | Programmes | + | LFI | Autorisations d'engagement (AE) en M€ | Autorisations d'engagement (AE) en M€ › Crédits › disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits › consommés (b) |
 | --- | --- | --- | --- | --- | --- |
@@ -688,10 +680,8 @@ Incidence de la LPR :
 
 La LPR prévoit une hausse des effectifs sous plafond de l’État et des opérateurs. Pour les années 2021 et 2022, la trajectoire prévue était la suivante :
 
-###### Tableau n° 5 : la hausse du nombre d’emplois prévue par la LPR pour les années 2021 et 2022 en ETPT
-
 <!-- tableau id=p033-t551 pages=33 -->
-Tableau n° 5 : la hausse du nombre d’emplois prévue par la LPR pour les années 2021 et 2022 en ETPT
+- **Titre** : Tableau n° 5 : la hausse du nombre d’emplois prévue par la LPR pour les années 2021 et 2022 en ETPT
 
 |  | LFI 2021 | LFI 2022 |
 | --- | --- | --- |
@@ -699,9 +689,9 @@ Tableau n° 5 : la hausse du nombre d’emplois prévue par la LPR pour les ann�
 | Programme 172 | \+ 315 | \+ 265 |
 | Total | \+ 700 | \+ 650 |
 | Total cumulé | \+ 700 | 1 350 |
-<!-- /tableau -->
 
-Source : MESR
+- **Source** : MESR
+<!-- /tableau -->
 
 L’année 2021, première annuité de la LPR, était en sous-exécution pour le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires (+ 206 ETPT pour une prévision de + 315 ETPT), ce qui pouvait s’expliquer par le temps nécessaire à la montée en charge des effets de la LPR22. Pour 2022, les données d’exécution en emplois sous plafond n’étaient pas encore disponibles à la date de délibéré du rapport provisoire. Le ministère a cependant indiqué que l’objectif restait de pouvoir atteindre les + 580 ETPT par rapport à 2020, prévus par la LPR.
 
@@ -714,19 +704,17 @@ Pour le programme 150 - Formations supérieures et recherche universitaire, les 
 
 La masse salariale des opérateurs de la MIRES est essentiellement financée par la SCSP (dépenses de titre 3) versée aux opérateurs, qui représente plus de 75 % des crédits de paiement de la mission exécutés (22,24 Md€ sur 29,42 Md€). Les dépenses de personnel qui figurent au titre 2 ne représentent que 2,2 % des dépenses de la mission et ne concernent que les programmes 150 et 14223.
 
-###### Tableau n° 6 : dépenses de personnel en € (titre 2 CAS inclus)
-
 <!-- tableau id=p034-t426 pages=34 -->
-Tableau n° 6 : dépenses de personnel en € (titre 2 CAS inclus)
+- **Titre** : Tableau n° 6 : dépenses de personnel en € (titre 2 CAS inclus)
 
 |  | LFI 2021 | Exécution 2021 (AE=CP) | LFI 2022 | Exécution 2022 (AE=CP) |
 | --- | --- | --- | --- | --- |
 | Programme 150 | 512 533 454 | 421 200 391 | 416 934 735 | 410 980 597 |
 | Programme 142 | 228 454 481 | 223 911 389 | 238 091 238 | 230 089 092 |
 | Total MIRES | 740 987 935 | 645 111 780 | 655 025 973 | 641 069 689 |
-<!-- /tableau -->
 
-Source : LFI 2022 et chorus
+- **Source** : LFI 2022 et chorus
+<!-- /tableau -->
 
 Pour le programme 150 - Formations supérieures et recherche universitaire, les dépenses de personnel financées par la SCSP concernent les établissements passés aux RCE24. Elles se sont élevées à 12,04 Md€25 en AE=CP en 2022, un niveau supérieur de 200 M€ à celui de 2021 (11,84 Md€). L’exécution des mesures « ressources humaines » (RH) de la LPR sur la masse salariale représente, quant à elle 132,7 M€.
 
@@ -738,10 +726,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 35
 
-###### Tableau n° 7 : exécution des mesures RH de la LPR sur le programme 150 HT2 (en M€)
-
 <!-- tableau id=p035-t134 pages=35 -->
-Tableau n° 7 : exécution des mesures RH de la LPR sur le programme 150 HT2 (en M€)
+- **Titre** : Tableau n° 7 : exécution des mesures RH de la LPR sur le programme 150 HT2 (en M€)
 
 | LPR : MESURES RH (en M€) - Dépenses cumulées | + | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -776,10 +762,8 @@ Trois programmes présentent une part de dépenses d’intervention significativ
 
 Par rapport aux crédits de paiement inscrits en LFI, les dépenses d’intervention constatées pour le programme 231 - Vie étudiante sont inférieures de près de 140 M€. Cet écart entre les crédits disponibles et la consommation s’explique notamment par un nombre de boursier moins élevé au premier semestre 2022 (724 000 boursiers au 30 avril 2022 et 678 888 au 31 décembre 2022, tandis que le montant inscrit en LFI 2022 pour les bourses sur critères sociaux se fondait sur un effectif prévisionnel de 777 670 pour le premier semestre 2022 et de 779 304 au second).
 
-###### Tableau n° 8 : dispositifs relevant des dépenses d’intervention du programme 231 – Vie étudiante
-
 <!-- tableau id=p036-t488 pages=36 -->
-Tableau n° 8 : dispositifs relevant des dépenses d’intervention du programme 231 – Vie étudiante
+- **Titre** : Tableau n° 8 : dispositifs relevant des dépenses d’intervention du programme 231 – Vie étudiante
 
 |  | Crédits inscrits en LFI 2022 (en M €) | Dépenses constatées 2022 (en M €) | Écarts (en M€) |
 | --- | --- | --- | --- |
@@ -794,9 +778,9 @@ Tableau n° 8 : dispositifs relevant des dépenses d’intervention du programme
 | Aide à la mobilité internationale | 25,7 | 24,7 | -1 |
 | Certification en langue | 7,3 | transfert vers P150 | - |
 | Fonds de garantie prêts étudiants | 4 | - | -4 |
-<!-- /tableau -->
 
-Source : MESR
+- **Source** : MESR
+<!-- /tableau -->
 
 <!-- p. 37 -->
 
@@ -810,10 +794,8 @@ En termes de montants, les dépenses d’intervention sont également importante
 
 Les dépenses d’investissement du titre 5 (39,3 M€ d’AE et 44,3 M€ de CP en exécution 2022) représentent une faible part des dépenses de la mission. La majeure partie est exécutée sur le programme 150 - Formations supérieures et recherche universitaire (37,6 M€ en AE et 40,9 M€ en CP), l’autre programme concerné étant le 231 - Vie étudiante. Le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires ne comprenait pas de crédits relevant du titre 5 pour l’année 2022. L’opération constatée pour 1,13 M€ en CP découle d’une convention passée avec l’Établissement Public d’Aménagement Universitaire de la Région Ile-de-France (EPAURIF), qui conduit pour le compte du MESR un ensemble d’études préalables aux futurs travaux de rénovation du site du Val de Grâce. Le bâtiment de l’ancien hôpital d’instruction des armées doit héberger à terme les occupants du projet PariSanté Campus.
 
-###### Tableau n° 9 : montants des AE/CP en exécution 2022 pour le titre 5
-
 <!-- tableau id=p037-t480 pages=37 -->
-Tableau n° 9 :  montants des AE/CP en exécution 2022 pour le titre 5
+- **Titre** : Tableau n° 9 :  montants des AE/CP en exécution 2022 pour le titre 5
 
 | Programmes | AE (en M€) | CP (en €) |
 | --- | --- | --- |
@@ -821,19 +803,17 @@ Tableau n° 9 :  montants des AE/CP en exécution 2022 pour le titre 5
 | 172 | 0 | 1,14 |
 | 231 | 1,72 | 2,25 |
 | Titre 5 MIRES | 39,33 | 44,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 Certaines dépenses d’investissement de la mission relèvent néanmoins du titre 7 (dépenses d’opérations financières). Il s’agit des dépenses réalisées directement par les opérateurs qui les supportent à partir de leur capacité d’autofinancement (CAF) et de leur fonds de roulement. Les éventuelles dotations en titre 7 couvrent notamment le financement d’opérations immobilières dont la maîtrise d’ouvrage est confiée par l’État à un opérateur ou à une collectivité territoriale.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 10 : montant des AE/CP en exécution 2022 pour le titre 7
-
 <!-- tableau id=p038-t138 pages=38 -->
-Tableau n° 10 : montant des AE/CP en exécution 2022 pour le titre 7
+- **Titre** : Tableau n° 10 : montant des AE/CP en exécution 2022 pour le titre 7
 
 | Programmes | AE (en €) | CP (en €) |
 | --- | --- | --- |
@@ -844,9 +824,9 @@ Tableau n° 10 : montant des AE/CP en exécution 2022 pour le titre 7
 | 192 | 6,04 | 2,20 |
 | 231 | 102,34 | 94,51 |
 | Titre 7 MIRES | 390,12 | 386,64 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 L’opération Campus et les contrats de plan État-régions (CPER) sont les principales opérations concernées et portent surtout sur le programme 150 - Formations supérieures et recherche universitaire et, dans une moindre mesure, sur le programme 231 - Vie étudiante.
 
@@ -856,10 +836,8 @@ Lancée en 2008, l’opération Campus avait pour objectif de rénover massiveme
 
 L’opération repose principalement sur des crédits extrabudgétaires30 mais comporte également un volet financé par des crédits budgétaires, en fonction des moyens ouverts en loi de finances.
 
-###### Tableau n° 11 : état des versements effectués par le programme 150 action 14 au titre du plan Campus
-
 <!-- tableau id=p038-t489 pages=38 -->
-Tableau n° 11 : état des versements effectués par le programme 150 action 14 au titre du plan Campus
+- **Titre** : Tableau n° 11 : état des versements effectués par le programme 150 action 14 au titre du plan Campus
 
 |  |  | Projets réalisés sous MOP › AE | Projets réalisés sous MOP › CP | Projets réalisés en PPP › AE | Projets réalisés en PPP › CP | Total Opération Campus › AE | Total Opération Campus › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -875,9 +853,9 @@ Tableau n° 11 : état des versements effectués par le programme 150 action 14 
 | 2021 | Exécution | 3,06 | 18,21 | 9,88 | 19,87 | 12,94 | 38,08 |
 |  | LFI | 5,26 | 8,86 | 10,70 | 20,49 | 15,96 | 29,35 |
 | 2022 | Exécution | - | 3,8 | 10,34 | 20,51 | 10,34 | 24,31 |
-<!-- /tableau -->
 
-Source : MESR. *MOP : maîtrise d’ouvrage publique
+- **Source** : MESR. *MOP : maîtrise d’ouvrage publique
+<!-- /tableau -->
 
 [^30]: 30 Dix sites, sélectionnés dans le cadre d’un appel à projet en 2008, se partagent une dotation exceptionnelle extrabudgétaire de 5 Md€, dont les revenus permettent de rémunérer les titulaires de contrats de partenariat ou de marchés.
 
@@ -893,10 +871,8 @@ Dans le cadre de la génération des CPER 2015-2020, 500 opérations ont été p
 
 À son terme, le taux d’exécution du CPER 2015-2020 en AE a atteint 91 % (931,64 M€ d’AE mises en place dont 834,46 M€ sur le programme 150 - Formations supérieures et recherche universitaire). La couverture en crédits de paiement des AE ouvertes entre 2015 et 2021 est présentée dans le tableau ci-dessous. Elle représente un taux de 75 % pour le programme 150 - Formations supérieures et recherche universitaire et de 98 % pour le programme 231 - Vie étudiante.
 
-###### Tableau n° 12 : crédits mobilisés de 2015 à 2022 sur les programmes 150 et 231 au titre de l’exécution des CPER 2015-2020
-
 <!-- tableau id=p039-t335 pages=39 -->
-Tableau n° 12 : crédits mobilisés de 2015 à 2022 sur les programmes 150 et 231 au titre de l’exécution des CPER 2015-2020
+- **Titre** : Tableau n° 12 : crédits mobilisés de 2015 à 2022 sur les programmes 150 et 231 au titre de l’exécution des CPER 2015-2020
 
 | Exécution en M€ | P150 › AE | P150 › CP | P231 › AE | P231 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -909,9 +885,9 @@ Tableau n° 12 : crédits mobilisés de 2015 à 2022 sur les programmes 150 et 2
 | 2021 |  | 110,23 |  | 9,90 |  | 120,13 |
 | 2022 |  | 89,58 |  | 6,00 |  | 95,58 |
 | Total | 834,46 | 621,61 | 97,18 | 94,84 | 931,64 | 716,45 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du MESR (hors contrats de convergence et de transformation Outre-mer)
+- **Source** : Cour des comptes d’après les données du MESR (hors contrats de convergence et de transformation Outre-mer)
+<!-- /tableau -->
 
 La signature des CPER 2021-2027 est intervenue en 2022 pour neuf régions31et a été décalée à 2023 pour quatre d’entre elles32.Le programme 150 - Formations supérieures et recherche universitaire représente encore la majorité des crédits alloués aux préfets de région dans leurs mandats de négociation pour l’enseignement supérieur (1,06 Md€ sur 1,18 Md€33, soit 90 %). Les AE mises à disposition au titre de la deuxième année d’exécution de cette génération de CPER s’élèvent à 94,69 M€, soit un taux d’exécution en AE de 12,6 %, ce qui représente moins d’une annuité théorique de CPER (1 176,5 M€ sur sept ans soit 168,1 M€).
 
@@ -920,19 +896,17 @@ La signature des CPER 2021-2027 est intervenue en 2022 pour neuf régions31et a 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 13 : crédits mobilisés sur les programmes 150 et 231 au titre de l’exécution des CPER 2021-2027
-
 <!-- tableau id=p040-t148 pages=40 -->
-Tableau n° 13 : crédits mobilisés sur les programmes 150 et 231 au titre de l’exécution des CPER 2021-2027
+- **Titre** : Tableau n° 13 : crédits mobilisés sur les programmes 150 et 231 au titre de l’exécution des CPER 2021-2027
 
 | Exécution en M€ | P150 › AE | P150 › CP | P231 › AE | P231 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2021 | 42,99 | 3,19 | 10,47 | 0,20 | 53,46 | 3,39 |
 | 2022 | 73,38 | 30,33 | 21,31 | 7,79 | 94,69 | 38,12 |
 | Total | 116,37 | 33,52 | 31,78 | 7,99 | 148,15 | 41,51 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du MESR
+- **Source** : Cour des comptes d’après les données du MESR
+<!-- /tableau -->
 
 ### IV - Les perspectives associées à la trajectoire budgétaire
 
@@ -942,10 +916,8 @@ Les dettes non financières (DNF) correspondent aux engagements juridiques (AE c
 
 ###### Tableau n° 14 : évolution des charges à payer (CAP)
 
-###### entre le 31 décembre 2021 et le 31 décembre 2022
-
 <!-- tableau id=p040-t468 pages=40 -->
-entre le 31 décembre 2021 et le 31 décembre 2022
+- **Titre** : entre le 31 décembre 2021 et le 31 décembre 2022
 
 | Programm e | CAP 2021 (en M€) | CAP 2022 (en M€) | Différenc e (en M€) | Part des CAP 2021 au regar d des crédit s 2021 | Part des CAP 2022 au regar d des crédit s 2022 | Différenc e (en points) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -970,9 +942,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 | --- | --- | --- | --- | --- | --- | --- |
 | 142 | 0,16 | 0 | - 0,16 | 0,0 % | 0,0 % | 0 |
 | MIRES | 1 420,21 | 1 495,58 | 75,37 | 5 % | 5,1 % | \+ 0,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les ministères et les CBCM. La part des CAP en regard des crédits est mesurée par rapport aux CP des programmes ouverts en LFI 2022. Il est à noter que les chiffres 2022 sont susceptibles d’évoluer à la baisse si des décaissements 2022 sont enregistrés tardivement dans le système d’information Chorus.
+- **Source** : Cour des comptes d’après les ministères et les CBCM. La part des CAP en regard des crédits est mesurée par rapport aux CP des programmes ouverts en LFI 2022. Il est à noter que les chiffres 2022 sont susceptibles d’évoluer à la baisse si des décaissements 2022 sont enregistrés tardivement dans le système d’information Chorus.
+<!-- /tableau -->
 
 À l’échelle de la MIRES, les CAP sont stables (+ 0,1point). La légère augmentation observée est imputable à titre principal au programme 172 - Recherches scientifiques et technologiques pluridisciplinaires dont les charges à payer sont principalement relatives à l’ANR (873,06 M€, par rapport à 702,32 M€ en 2021), ainsi qu’à des soldes de divers dispositifs centraux et locaux de la DGRI (64,02 M€, par rapport à 4,06 M€ en 2021).
 
@@ -995,10 +967,8 @@ Les restes à payer (RAP)35 en fin d'exercice 2022 sur le périmètre des progra
 
 ###### Tableau n° 15 : évolution des restes à payer (RAP)
 
-###### entre le 31 décembre 2021 et le 31 décembre 2022
-
 <!-- tableau id=p042-t151 pages=42 -->
-entre le 31 décembre 2021 et le 31 décembre 2022
+- **Titre** : entre le 31 décembre 2021 et le 31 décembre 2022
 
 | Programme | RAP 2021 (en M€) | RAP 2022 (en M€) | Différence (en M€) | Part des RAP 2021 au regard des crédits 2021 | Part des RAP 2022 au regard des crédits 2022 | Différence (en points) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,9 +980,9 @@ entre le 31 décembre 2021 et le 31 décembre 2022
 | 231 | 25,11 | 17,62 | -7,49 | 0,9% | 0,6% | -0,3 |
 | 193 | 0,00 | 0,00 | 0,00 | 0,0% | 0,0% | 0 |
 | MIRES | 3 095,40 | 2 948,48 | -146,92 | 10,9% | 10,1% | -0,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les ministères et les CBCM. La part des restes à payer en regard des crédits est mesurée par rapport aux CP des programmes ouverts en LFI 2022. Il est à noter que les chiffres 2022 sont susceptibles d’évoluer à la baisse si des décaissements 2022 devaient être enregistrés tardivement dans le système d’information Chorus.
+- **Source** : Cour des comptes d’après les ministères et les CBCM. La part des restes à payer en regard des crédits est mesurée par rapport aux CP des programmes ouverts en LFI 2022. Il est à noter que les chiffres 2022 sont susceptibles d’évoluer à la baisse si des décaissements 2022 devaient être enregistrés tardivement dans le système d’information Chorus.
+<!-- /tableau -->
 
 Alors que les restes à payer avaient connu une hausse importante entre 2020 et 202136 au regard des crédits de la mission (ratio de 10,9 % en 2021 par rapport à 9,7 % en 2020), ils ont diminué en 2022 (- 146,9 M€).
 
@@ -1099,19 +1069,17 @@ En 2020, les dépenses supplémentaires liées à la crise sanitaire sur le prog
 
 En 2022, les dépenses pour faire face à la crise sanitaire qui ont subsisté sont liées à la prolongation de ces contrats et à la poursuite de l’accompagnement psychologique des étudiants. Le montant total alloué à ces mesures s’élève à 31,47 M€.
 
-###### Tableau n° 16 : dépenses liées à la crise sanitaire - programme 150
-
 <!-- tableau id=p047-t503 pages=47 -->
-Tableau n° 16 : dépenses liées à la crise sanitaire - programme 150
+- **Titre** : Tableau n° 16 : dépenses liées à la crise sanitaire - programme 150
 
 | Mesures | Montant |  |
 | --- | --- | --- |
 | Prolongation de contrats doctoraux, postdoctoraux et d’ATER |  | 23,14 M€ |
 | › Accompagnement psychologique des étudiants (recrutement psychologues et chèques psychologiques) |  | 8,33 M€ |
 | Total |  | 31,47 M€ |
-<!-- /tableau -->
 
-Source : MESR
+- **Source** : MESR
+<!-- /tableau -->
 
 #### B - Le dialogue stratégique de gestion
 
@@ -1171,19 +1139,17 @@ Les crédits alloués à l’agence nationale de recherche (ANR) en LFI 2022 sur
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 17 : évolution du niveau d’engagement des financements d’actions de recherche attribués par l’ANR par rapport au montant inscrit en LFI 2020 (en M€)
-
 <!-- tableau id=p050-t152 pages=50 -->
-Tableau n° 17 : évolution du niveau d’engagement des financements d’actions de recherche attribués par l’ANR par rapport au montant inscrit en LFI 2020 (en M€)
+- **Titre** : Tableau n° 17 : évolution du niveau d’engagement des financements d’actions de recherche attribués par l’ANR par rapport au montant inscrit en LFI 2020 (en M€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Projets de recherche | \+ 403 | \+ 403 | \+ 403 | \+ 509 | \+ 646 | \+ 859 | \+ 1000 | \+ 1000 | \+ 1000 | \+ 1000 |
 | Mesures partenariales visant la préservation de l'emploi R&D | \+ 100 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Total des AE | \+ 503 | \+ 403 | \+ 403 | \+ 509 | \+ 646 | \+ 859 | \+ 1000 | \+ 1000 | \+ 1000 | \+ 1000 |
-<!-- /tableau -->
 
-Source : article 2 de la LPR
+- **Source** : article 2 de la LPR
+<!-- /tableau -->
 
 Depuis 2015, les crédits versés à l’ANR ont augmenté sans discontinuer, traduisant un effort global en faveur des programmes de recherche que l’établissement finance. Le suivi des crédits de l’Agence est aujourd’hui particulièrement éclairant pour mesurer l’effort entrepris en faveur de la recherche et des porteurs de projets à la lumière nouvelle de la loi de programmation. Le rapport annexé à la LPR fixe en effet un ensemble d’objectifs de progression de la recherche française, qui se traduisent notamment par une augmentation des moyens de l’ANR, et établit un lien entre le niveau de financement des appels à projets (AAP) et le taux de sélection constaté. Depuis 2015, le taux de sélection42 augmente significativement, passant de 11,54 % à 23,97 % (+12 points).
 
@@ -1413,10 +1379,8 @@ Lancé en 2018 pour une durée d'investissement de cinq années, le plan « Nano
 
 - en outre, les programmes 144 – Environnement et prospective de la politique de défense de la mission Défense et 191 – Recherche duale (civile et militaire) du ministère des Armées contribuent à hauteur de respectivement 49 M€ et 21 M€ sur la durée du plan.
 
-###### Tableau n° 18 : financement et exécution du plan « Nano 2022 »
-
 <!-- tableau id=p058-t244 pages=58 -->
-Tableau n° 18 : financement et exécution du plan « Nano 2022 »
+- **Titre** : Tableau n° 18 : financement et exécution du plan « Nano 2022 »
 
 | Source de financement | + | Type de fonds | Type de fonds | Montant prévisionnel | Exécution fin 2022 (AE) | Exécution fin 2022 (AE) |  | Exécution fin 2022 (CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1433,9 +1397,9 @@ Tableau n° 18 : financement et exécution du plan « Nano 2022 »
 | Total |  | - |  | 686,5 M€ |  | 475,5 M€ | 423,9 M€ |  |
 |  |  |  |  |  |  | (670,6 M€ en ajoutant les engagements directs de la |  |  |
 | › |  |  |  |  |  | Caisse des dépôts) |  |  |
-<!-- /tableau -->
 
-Source : DGE, montants avant mise en réserve
+- **Source** : DGE, montants avant mise en réserve
+<!-- /tableau -->
 
 La complexité du suivi budgétaire du plan induite par ces nombreuses sources de financement tend à se réduire avec la fin des financements reçus du FII et du PIA 3, mais la Cour relève cependant à nouveau cette année que le suivi financier de ce programme demeure complexe. La DGE indique que l’ensemble du plan « Nano 2022 » est financé sous la forme de subventions, à l’exception d’un prêt de 200 M€ accordé à SOITEC, qui s’ajoute à la participation de l’État. Un unique véhicule budgétaire devrait être retenu dès la budgétisation. Au total, l’exécution en AE à l’issue de la durée du plan est proche de la prévision tandis que les restes à payer devraient être apurés d’ici 2026 selon le responsable de programme.
 
@@ -1472,24 +1436,20 @@ Depuis le 1er janvier 2004, les jeunes entreprises innovantes ayant la qualité 
 
 Le nombre d’entreprises bénéficiaires est passé de 1 300 en 2004 à 4 500 en 2021 (cf. tableau n°20) et le coût total du dispositif a augmenté d’environ + 6 % par an entre 2018 et 2022. La sous-estimation répétée du dispositif a conduit à financer les surcoûts sur la réserve de précaution du programme jusqu’en 2019, au détriment des autres actions. À partir de 2020, le dispositif JEI avait fait l’objet d'un mécanisme législatif de plafonnement de la contribution à l'Acoss permettant d’éviter que ne se reproduisent les dépassements régulièrement constatés du fait du fort taux de recours au dispositif. Ce mécanisme de plafonnement a conduit à générer une dette de l’État à l’égard de l’Acoss compte tenu d’une prévision systématiquement inférieure à la réalisation.
 
-###### Tableau n° 19 : nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2020
-
 <!-- tableau id=p060-t312 pages=60 -->
-Tableau n° 19 : nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2020
+- **Titre** : Tableau n° 19 : nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2020
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019* | 2020* | 2021* | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de JEI bénéficiaires | 3 170 | 3 389 | 3 501 | 3 623 | 3 902 | 3 900 | 4 200 | 4 455 | 4500 | - |
-<!-- /tableau -->
 
-Source : Acoss *Les données ne sont pas définitives pour les exercices 2019 à 2021. Elles n’étaient pas disponibles pour l’exercice 2022 à la clôture de l’instruction.
+- **Source** : Acoss *Les données ne sont pas définitives pour les exercices 2019 à 2021. Elles n’étaient pas disponibles pour l’exercice 2022 à la clôture de l’instruction.
+<!-- /tableau -->
 
 Sur la base des réponses aux questions de la DGE, des données d’exécution issues de Chorus et des documents budgétaires joints au PLF, il apparaît que la budgétisation depuis 2022 d’une fraction des crédits en vue du remboursement de la dette n’est pas suffisante pour résorber le stock de dette constitué auprès de l’Acoss.
 
-###### Tableau n° 20 : écart entre la dotation en LFI et l’exécution (en M€)
-
 <!-- tableau id=p060-t489 pages=60 -->
-Tableau n° 20 : écart entre la dotation en LFI et l’exécution (en M€)
+- **Titre** : Tableau n° 20 : écart entre la dotation en LFI et l’exécution (en M€)
 
 |  | 2018 | 2019 | 2020* | 2021 | 2022 › 263,3 dont 15 M | 2023 › 317,7**** dont 31,8 M€ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1514,9 +1474,9 @@ POINTS D’ATTENTION PAR PROGRAMME
 | Dont dette contractée sur l’exercice |  | 0,0 | \+ 47,9 | \+ 28,1 | 0,0 |
 | Dont dette remboursée sur l’exercice |  | 0,0 | 0 | - 15 | - 31,8 |
 | Financeme nt de l’écart la prévision | Redéploiement sur le P192 | Prise en charge définitive par l’Acoss (Pas de dépassement en 2020 compte tenu d’une forfaitisation de la dotation actée dans la loi de financement de la sécurité sociale) | Prise en charge temporaire par l’Acoss avant rembour-sement par le P192 | Prise en charge temporaire par l’Acoss avant rembour-sement par le P192 |  |
-<!-- /tableau -->
 
-Source : DGE, d’après Acoss * En application de la loi de financement de la sécurité sociale pour 2020, les dépenses excédant la dotation budgétaire initiale sont intégralement prises en charge par l’Acoss. ** Montant définitif transmis par l’Acoss au titre de 2021, connue le 12 avril 2022 *** Estimation Acoss, octobre 2022 **** Estimation Acoss, juin 2022 utilisée pour la prévision PLF 2023
+- **Source** : DGE, d’après Acoss * En application de la loi de financement de la sécurité sociale pour 2020, les dépenses excédant la dotation budgétaire initiale sont intégralement prises en charge par l’Acoss. ** Montant définitif transmis par l’Acoss au titre de 2021, connue le 12 avril 2022 *** Estimation Acoss, octobre 2022 **** Estimation Acoss, juin 2022 utilisée pour la prévision PLF 2023
+<!-- /tableau -->
 
 Au regard de la dépense dynamique de ce dispositif, la Cour ne peut qu'encourager la poursuite d’une évaluation plus précise de ses effets. Le nouveau dispositif JEI a fait l’objet de deux évaluations par la DGE, l’une en 200957 et l’autre en 201258. Deux rapports ont également été remis au gouvernement en octobre 202059. Enfin, une récente étude de l’INSEE a été publiée en octobre 202160 : si ces études démontrent généralement des effets favorables au sein des entreprises bénéficiaires, sur la dynamique d'emploi notamment, il demeure encore difficile à ce stade de démontrer un impact définitif de l’aide lorsque celle-ci s'adresse à des entreprises matures. Le rapport de BPI France d’octobre 2020 rappelle à ce titre que les entreprises faisant partie du dispositif JEI sont par nature très spécifiques : il s’agit d’entreprises jeunes, majoritairement installées en Île-de-France, et, pour beaucoup, exerçant dans les secteurs d’activité d’information-communication. La dernière étude de l’INSEE, à portée méthodologique, se montre, quant-à-elle, plus sévère estimant un effet faible et incertain sur l’emploi des entreprises bénéficiaires. L’INSEE estime ainsi que le recours au dispositif JEI « aurait un effet positif sur l’emploi salarié total et sur l’emploi dédié à la recherche et au développement pour seulement 16 % des entreprises bénéficiaires à partir de leur 2ème année d'existence » tandis que le dispositif « n’aurait aucun effet sur l’emploi des entreprises ayant recours au dispositif à partir de leur 4ème année d'existence et jamais d’effet sur la rémunération versée aux salariés ». En outre, « du fait du recours plus fréquent aux Crédit impôt recherche et innovation et aux aides BPI France des JEI, ce résultat ne serait pas nécessairement attribuable au seul dispositif JEI ». Compte tenu de la forte hausse du coût du dispositif, et des faibles détails communiqués en matière de réduction des indus liés aux erreurs de déclaration ou aux fraudes, la Cour suggère d’étudier un resserrement des paramètres (durée d'éligibilité ou dégressivité éventuelle par exemple) afin de limiter le coût du dispositif et achever le remboursement de la créance constituée auprès de l’Acoss.
 
@@ -1574,10 +1534,8 @@ Pour appuyer et éclairer ses choix, la DGAC s’appuie depuis juillet 2008 sur 
 
 En 2020, le BOP « Recherche aéronautique » avait bénéficié des premières mesures issues du plan de soutien de l'État à la filière aéronautique annoncé le 9 juin 2020 autour de 3 axes : soutien d'urgence aux entreprises en difficulté (pour plus de 12,5 Md€) ; investissements dans les PME et ETI (pour près d'1 Md€) et soutien à la R&D de la filière (1,5 Md€). La consommation de ce dernier volet du plan, financé à hauteur de 930 M€ par la mission Plan de relance (programme 362 - Écologie) et le programme 190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables, est détaillée dans le tableau ci-après.
 
-###### Tableau n° 21 : consommation des crédits du plan de soutien à la R&D aéronautique
-
 <!-- tableau id=p064-t356 pages=64 -->
-Tableau n° 21 : consommation des crédits du plan de soutien à la R&D aéronautique
+- **Titre** : Tableau n° 21 : consommation des crédits du plan de soutien à la R&D aéronautique
 
 | Source de financement | 2020 (exécution) › AE | 2020 (exécution) › CP | 2021 (exécution) › AE | 2021 (exécution) › CP | 2022 (exécution) › AE | 2022 (exécution) › CP | Exécution totale 2020-2022 › AE | Exécution totale 2020-2022 › CP | 2023 (prévision) › AE | 2023 (prévision) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1585,9 +1543,9 @@ Tableau n° 21 : consommation des crédits du plan de soutien à la R&D aéronau
 | Dont crédits mis en réserve (4 %) |  |  | -10,8 | -4,5 | 0,0 | -4,6 | -10,8 | -9,1 | 0,0 | 6,25 |
 | P362 (trois transferts en gestion en 2021 et 2022) |  |  | 744 | 233 | 186 | 335,0 | 930,0 | 568 | 0,0 | 373,4 |
 | Exécution totale | 300,0 | 195,0 | 1003,2 | 340 | 186 | 445,4 | 1 489,2 | 980,3 | 0,0 | 492,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le CGDD et la DGAC
+- **Source** : Cour des comptes, d’après le CGDD et la DGAC
+<!-- /tableau -->
 
 La consommation est quasi-intégrale en AE à fin 2022 tandis que la quasi-totalité des restes à payer devraient être apurés en 2023 (492,1 M€ en CP sur 508,9 M€). Le transfert des crédits issus de la mission Plan de relance vers le programme 190 - Recherche dans les domaines de l’énergie du développement et de la mobilité durables avait été demandé par la DGAC, afin que les crédits soient gérés sur le programme pour assurer l’unicité de la mise en œuvre contractuelle et financière du volet R&D du Plan de relance aéronautique qui ne constitue qu’une unique politique publique63. La quasi-totalité de ce montant est consacrée à des subventions à la recherche car, à ce stade, les industriels n’ont exprimé que très peu de demandes de soutien pour des développements technologiques au moyen d’avances remboursables (41,13 M€ AE d’avances exécutées sur 2020-2022).
 
@@ -1640,10 +1598,8 @@ Ce programme s’inscrit dans le champ de la politique de recherche menée par l
 
 Le programme a été maintenu en 2022 dans la mission MIRES mais sans crédits d’engagement ou de paiements. Comme en 2021, les crédits ont été inscrits dès la budgétisation ce à l’action 02 - « Souveraineté technologique et résilience » du programme 363 - Compétitivité66 de la mission Plan de relance pour 140 M€ en AE=CP (contre 150 M€ en AE=CP en 2021), dont 118,7 M€ versés au CNES (recherche duale dans le domaine aérospatial) et 21,3 M€ au CEA (recherche duale en sciences du vivant, et programme NRBC-E, technologies de l’information et de la communication, composants et énergie embarquée). L’exécution des crédits consacrés à la recherche duale fait l’objet d’un développement dans la note d’analyse de l’exécution budgétaire dédiée à cette nouvelle mission67. Le caractère interministériel de la MIRES devrait être préservé à l’issue de la mise en œuvre du plan de relance, comme en témoigne la budgétisation de crédits sur le programme dans le PLF 2023 : 150 M€ en AE=CP, soit un niveau légèrement inférieur à la dernière année ayant précédé la création de la mission Plan de relance : 154 M€ en 2020).
 
-###### Tableau n° 22 : évolution des crédits votés par opérateur en CP
-
 <!-- tableau id=p067-t536 pages=67 -->
-Tableau n° 22 : évolution des crédits votés par opérateur en CP
+- **Titre** : Tableau n° 22 : évolution des crédits votés par opérateur en CP
 
 | Crédits votés AE=CP (M€) | LFI 2019 | LFI 2020 | LFI 2021 | LFI 2022 | LFI 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1651,9 +1607,9 @@ Tableau n° 22 : évolution des crédits votés par opérateur en CP
 | CEA | 29,3 | 23,8 | 22,0 | 21,3 | 22,3 |
 | Total | 179,5 | 154,0 | 150 | 140,0 | 150,0 |
 | Support budgétaire | P191 | P191 | P363 | P363 | P191 |
-<!-- /tableau -->
 
-Source : LFI
+- **Source** : LFI
+<!-- /tableau -->
 
 [^66]: 66 P363 -Compétitivité, action « 02 – Souveraineté technologique et résilience », sous-action : « Soutien au secteur spatial et financement de la recherche duale ». 67 Cf. NEB Plan de relance 2021.
 
@@ -1797,17 +1753,15 @@ Le CII est une extension du CIR créée à l’article 71 de la loi de finances 
 
 Le montant du CII est en hausse constante depuis 2013 (passé d’une créance de 68 M€ en 2014 à 303 M€ en 2022). Le nombre des entreprises qui bénéficient du CII est en forte hausse (8 791 en 2020 contre 3 125 en 2014) et comprennent en majorité moins de dix salariés (48 % en 2019) ou entre 10 et 49 salariés (39 %). Contrairement au CIR qui est majoritairement orienté vers l’industrie, le CII bénéficie pour les trois quarts aux activités de services (77 % en 2019)79.
 
-###### Tableau n° 26 : nombre annuel de bénéficiaires des dispositifs JEI et CII sur la période 2013-2022
-
 <!-- tableau id=p075-t437 pages=75 -->
-Tableau n° 26 : nombre annuel de bénéficiaires des dispositifs JEI et CII sur la période 2013-2022
+- **Titre** : Tableau n° 26 : nombre annuel de bénéficiaires des dispositifs JEI et CII sur la période 2013-2022
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 (provisoire) | 2020 (provisoire) | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CII | 3 852 | 5 312 | 6 134 | 6 701 | 7 518 | 8 228 | 8 949 | 9 058 | - | - |
-<!-- /tableau -->
 
-Source : DGE
+- **Source** : DGE
+<!-- /tableau -->
 
 En décembre 2019, le plan d’évaluation du CII mené par l’Institut national de la statistique et des études économiques (INSEE) et la direction générale des entreprises (DGE)80 concluait à un effet positif sur l’emploi des bénéficiaires du CII, ainsi qu’un effet positif à moyen terme sur le chiffre d’affaires.
 
@@ -1973,10 +1927,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT
 
 83
 
-###### Tableau n° 27 : trésoreries et fonds de roulement des opérateurs financés programmes 190, 192 et 193 (dernier budget voté ou données de clôture comptable)
-
 <!-- tableau id=p083-t151 pages=83 -->
-Tableau n° 27 : trésoreries et fonds de roulement des opérateurs financés programmes 190, 192 et 193 (dernier budget voté ou données de clôture comptable)
+- **Titre** : Tableau n° 27 : trésoreries et fonds de roulement des opérateurs financés programmes 190, 192 et 193 (dernier budget voté ou données de clôture comptable)
 
 | Programme de rattachement | Établissement | Trésorerie estimée au 31/12 | Fond de roulement estimé au 31/12 |
 | --- | --- | --- | --- |
@@ -1990,9 +1942,9 @@ Tableau n° 27 : trésoreries et fonds de roulement des opérateurs financés pr
 | 192 | GENES | 18 537 402 | 21 443 358 |
 | › 192 | LNE | 10 132 000 | 7 585 000 |
 | 193 | CNES | 440 376 000 | 10 622 000 |
-<!-- /tableau -->
 
-Source : Responsables de programmes
+- **Source** : Responsables de programmes
+<!-- /tableau -->
 
 ###### 2 - La hausse du point d’indice de la fonction publique
 
@@ -2000,10 +1952,8 @@ La revalorisation du point d’indice de 3,5 % au 1er juillet 2022 n’a pas fai
 
 S’agissant des dépenses de personnel des opérateurs du MESR, cette mesure représente un montant estimé par le ministère à 570 M€ en année pleine (cf. tableau n°29). Les effets de la revalorisation du point d’indice sur les contractuels hors plafond État, qui n’est pas automatique mais relève du domaine contractuel est en outre estimée par le ministère à 53,6 M€.
 
-###### Tableau n° 28 : effet en année pleine de la revalorisation de la valeur de 3,5% du point d’indice de la fonction publique (données 2022) – en M€
-
 <!-- tableau id=p083-t564 pages=83 -->
-Tableau n° 28 : effet en année pleine de la revalorisation de la valeur de 3,5% du point d’indice de la fonction publique (données 2022) – en M€
+- **Titre** : Tableau n° 28 : effet en année pleine de la revalorisation de la valeur de 3,5% du point d’indice de la fonction publique (données 2022) – en M€
 
 |  | Programme | Programme | Programme | Programme |
 | --- | --- | --- | --- | --- |
@@ -2108,10 +2058,8 @@ Cependant, sur la partie « recherche » de la dotation, trois indicateurs perme
 
 Ainsi, d’après les données non fiabilisées à la date de clôture de l’instruction, le ministère de l’agriculture et de la souveraineté alimentaire ne signale pas de difficultés financières sur les opérateurs relevant du programme 142 - Enseignement supérieur et recherche agricoles à l’exception de l’Institut Agro en raison des effets de la hausse des coûts de l’énergie tels qu’évoqués supra. Les plus fortes augmentations de SCSP portent sur les quatre écoles nationales vétérinaires à l’exception du réseau ACTIA.
 
-###### Tableau n° 29 : subventions pour charges de service public allouées aux opérateurs relevant du programme 142 en 2022 et crédits d’investissement hors contrat plan État-région (CPER)
-
 <!-- tableau id=p088-t244 pages=88 -->
-Tableau n° 29 : subventions pour charges de service public allouées aux opérateurs relevant du programme 142 en 2022 et crédits d’investissement hors contrat plan État-région (CPER)
+- **Titre** : Tableau n° 29 : subventions pour charges de service public allouées aux opérateurs relevant du programme 142 en 2022 et crédits d’investissement hors contrat plan État-région (CPER)
 
 | Titre | Opérateurs | Montants alloués | Évolution 2021/2022 |
 | --- | --- | --- | --- |
@@ -2139,9 +2087,9 @@ Tableau n° 29 : subventions pour charges de service public allouées aux opéra
 | › | ENSP | 0 | np |
 | › | ENVA | 332 000 € | np |
 |  | ENVT | 797 600 € | np |
-<!-- /tableau -->
 
-Source : MAA Pour mémoire le programme 142 porte également la contribution obligatoire de la France au Centre international des hautes études agronomiques méditerranéennes (CIHEAM) Pour 2022, les crédits exécutés étaient de 2,757M€ en AE/CP. (brique contribution au CIHEAM) Cette organisation intergouvernementale bénéfice également de la mise à disposition grâcieuse de quelques agents du ministère. Direction du budget : les SCSP alloués aux écoles vétérinaires dans le cadre du plan de renforcement de ces ENV est de l’ordre de 720Keuros.
+- **Source** : MAA Pour mémoire le programme 142 porte également la contribution obligatoire de la France au Centre international des hautes études agronomiques méditerranéennes (CIHEAM) Pour 2022, les crédits exécutés étaient de 2,757M€ en AE/CP. (brique contribution au CIHEAM) Cette organisation intergouvernementale bénéfice également de la mise à disposition grâcieuse de quelques agents du ministère. Direction du budget : les SCSP alloués aux écoles vétérinaires dans le cadre du plan de renforcement de ces ENV est de l’ordre de 720Keuros.
+<!-- /tableau -->
 
 <!-- p. 89 -->
 
@@ -2297,7 +2245,7 @@ Le fonds de garantie d’intervention « aides à l’innovation » (FGI-AI), qu
 Le FII a été créé en 2018 pour doter la France de la capacité à assurer sa souveraineté scientifique et technologique grâce à des moyens financiers renforcés et pérennes en faveur de l’innovation. Il a contribué notamment aux actions portées par le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle pluridisciplinaires (plans « Nano 2022 » et « Batteries ») jusqu’en 2020. Depuis 2021, le programme 425 – Financement structurel des écosystèmes d’innovation de la mission Investir pour la France de 2030 ne concentre les financements de l’aide à l’innovation des entreprises et a couvert les annuités du FII attendues en fonds de concours sur le programme 192 (cf. section 2.6.1.). La DGE indique que le FII est mis en extinction par la LFI 2023, les engagements et décaissements du fonds ayant intégralement rebudgétisés au sein du programme 425 - Financement structurel des écosystèmes d'innovation de la mission Investir pour la France de 2030, sans impact sur le programme 192. Cette rationalisation progressive des sources de financement de l’innovation est à relever mais doit s’accompagner d’une analyse de l’efficacité des aides versées.
 
 <!-- tableau id=p095-t382 pages=95-96 -->
-Un bilan financier du FII pour les années 2018 à 2022 est présenté dans le tableau ci-après
+- **Titre** : Un bilan financier du FII pour les années 2018 à 2022 est présenté dans le tableau ci-après
 
 | En M€ au 31/12/2022 | 2018 | 2019 | 2020 | 2021 | 2022 | TOTAL (2018-2022) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2392,10 +2340,8 @@ Les publications récentes de la Cour des comptes et des institutions associées
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p100-t156 pages=100 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -2514,10 +2460,8 @@ ANNEXES
 
 Sur le plan de la programmation budgétaire, la LPR prévoit une augmentation graduelle des CP sur les programmes 172, 193 et 150 pour un total de 5 105,0 M€ par rapport à la LFI 2020 sur 10 ans à compter de 2021. À l’horizon 2030, cette hausse se répartira à 61 % pour le programme 172 (hors nouveaux crédits ANR prévus dans le cadre de la mission Plan de relance), 33 % pour le programme 150 et 6 % pour le programme 193 (hors contribution à l’ESA)102.
 
-###### Tableau n° 31 : abondements de crédits de paiement par rapport à la LFI 2020
-
 <!-- tableau id=p105-t259 pages=105 -->
-Tableau n° 31 : abondements de crédits de paiement par rapport à la LFI 2020
+- **Titre** : Tableau n° 31 : abondements de crédits de paiement par rapport à la LFI 2020
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2526,9 +2470,9 @@ Tableau n° 31 : abondements de crédits de paiement par rapport à la LFI 2020
 | Programme 193 | -32 | 44 | 76 | 107 | 138 | 169 | 201 | 232 | 263 | 294 |
 | Incidence sur le P150 | 165 | 302 | 445 | 589 | 713 | 820 | 911 | 1 175 | 1 438 | 1 701 |
 | Total | 357 | 905 | 1 306 | 1 805 | 2 306 | 2 805 | 3 305 | 3 906 | 4 506 | 5 105 |
-<!-- /tableau -->
 
-Source : Loi LPR
+- **Source** : Loi LPR
+<!-- /tableau -->
 
 Cet accroissement de 5,1 Md€ de crédits budgétaires pour la MIRES ne sera pas suffisant à lui seul pour atteindre une dépense intérieure de recherche et développement des administrations (DIRDA) de 1 % du PIB (l’accroissement devant pour cela être de 0,6 Md€ plus élevé, hors effet de l’inflation)103. L’atteinte de l’objectif minimal fixé par la loi devra donc s’apprécier de concert avec d’autres mesures en faveur de la R&D financée par les administrations publiques.
 
@@ -2539,10 +2483,8 @@ Cet accroissement de 5,1 Md€ de crédits budgétaires pour la MIRES ne sera pa
 
 ##### Annexe n° 4. mouvements en cours de gestion 2022
 
-###### Tableau n° 32 : récapitulatif des mouvements de crédits des programmes de la MIRES
-
 <!-- tableau id=p106-t173 pages=106 -->
-Tableau n° 32 : récapitulatif des mouvements de crédits des programmes de la MIRES
+- **Titre** : Tableau n° 32 : récapitulatif des mouvements de crédits des programmes de la MIRES
 
 | AE (en M€) | P. 150 | P. 231 | P. 172 | P. 193 | P. 190 | P. 192 | P. 191 | P. 142 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2575,9 +2517,9 @@ Tableau n° 32 : récapitulatif des mouvements de crédits des programmes de la 
 | Fonds de concours et attribut° de crédits | 26,12 | 1,38 | 0,30 | 0,00 | 0,00 | 167,81 | 0,00 | 0,00 | 195,60 |
 | Total des crédits disponibles ( = LFI + LFR + mouv. de crédits + fonds de concours) | 14 532,76 | 3 034,72 | 7 449,29 | 1 632,15 | 2 049,28 | 899,05 | 0,00 | 379,03 | 29 976,28 |
 | Crédits consommés | 14 325,57 | 2 955,17 | 7 384,47 | 1 632,15 | 2 043,55 | 718,82 | 0,00 | 369,49 | 29 429,22 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et mouvements législatifs et règlementaires
+- **Source** : Cour des comptes d’après Chorus et mouvements législatifs et règlementaires
+<!-- /tableau -->
 
 <!-- p. 107 -->
 

@@ -63,7 +63,6 @@ Enfin, en raison du passage d’un cadre budgétaire à l’autre, la présentat
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -84,18 +83,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Remboursements et dégrèvements -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Remboursements et dégrèvements -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits par programme
+- **Titre** : Récapitulation des crédits par programme
 
 | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -108,12 +103,9 @@ Récapitulation des crédits par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Remboursements et dégrèvements -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -136,12 +128,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Remboursements et dégrèvements -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -160,7 +149,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 9 -->
 
 # Programme 200 :
 
@@ -170,16 +158,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement et crédits de paiement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement et crédits de paiement
+- **Titre** : Autorisations d’engagement et crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -209,7 +194,6 @@ Autorisations d’engagement et crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 11 -->
 
 <!-- tableau id=p011-t078 pages=11 -->
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2006 |
@@ -229,14 +213,11 @@ Autorisations d’engagement et crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 12 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement et crédits de paiement
-
 <!-- tableau id=p012-t174 pages=12 -->
-Autorisations d’engagement et crédits de paiement
+- **Titre** : Autorisations d’engagement et crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -250,12 +231,9 @@ Autorisations d’engagement et crédits de paiement
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 13 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p013-t131 pages=13 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -267,14 +245,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 14 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p014-t222 pages=14 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -300,7 +275,6 @@ Action n°05 (11,83%)
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 15 -->
 
 ### Présentation du programme
 
@@ -334,7 +308,6 @@ Le premier objectif de ce programme consiste à permettre progressivement l’id
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 16 -->
 
 ### Présentation des actions
 
@@ -364,7 +337,6 @@ En outre, en l’état actuel des pratiques et des systèmes d’information, il
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 17 -->
 
 ##### Action n° 04 : Taxe sur la valeur ajoutée
 
@@ -409,14 +381,11 @@ S’agissant des demandes de remboursement de crédits de TVA, l’objectif est 
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 18 -->
 
 La réalisation de cet objectif s’appuie sur la bonne orientation, dès réception, des demandes grâce à un dispositif d’analyse-risque, sur le traitement efficace des demandes, et sur la généralisation des restitutions par virement.
 
-###### Indicateur n° 1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours.
-
 <!-- tableau id=p018-t143 pages=18 -->
-Indicateur n° 1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours.
+- **Titre** : Indicateur n° 1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -432,16 +401,14 @@ Exprimé en taux, cet indicateur mesure le pourcentage d’entreprises ayant obt
 
 Sources des données : Les résultats de l’indicateur seront collectés à partir des applications informatiques de la DGI et de la DGCP.
 
-###### Indicateur n° 2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
-
 <!-- tableau id=p018-t391 pages=18 -->
-Indicateur n° 2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
+- **Titre** : Indicateur n° 2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 92,9 |  | 93,7 | 94 | 94 | 94* |
 
-* chiffre provisoire ; contrat de performance en cours de mise au point.
+- **Note** : * chiffre provisoire ; contrat de performance en cours de mise au point.
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
@@ -450,16 +417,13 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 19 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p019-t240 pages=19-20 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -500,16 +464,13 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 20 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Prime pour l’emploi
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p020-t482 pages=20 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -531,7 +492,6 @@ Le montant global de la prime pour l’emploi devrait atteindre 2 650 M€ en 20
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 21 -->
 
 2 070 M€ en 2005 et 2 407 M€ en 2006. La hausse des remboursements en 2006 est notamment liée au relèvement de la prime pour l’emploi afin d’engendrer un écart plus significatif en faveur des revenus du travail.
 
@@ -579,10 +539,8 @@ Nombre de foyers bénéficiaires (en milliers) Montant moyen de l'aide
 
 ##### Action n° 02 : Impôt sur le revenu
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p021-t366 pages=21 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -606,10 +564,8 @@ Au total, le montant des remboursements et dégrèvements en matière d’impôt
 
 ##### Action n° 03 : Impôt sur les sociétés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p021-t727 pages=21 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -619,7 +575,6 @@ Crédits demandés pour 2006
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 22 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -671,10 +626,8 @@ Opérations exceptionnelles
 
 ##### Action n° 04 : Taxe sur la valeur ajoutée
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p022-t634 pages=22 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -686,7 +639,6 @@ Crédits demandés pour 2006
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 23 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -752,10 +704,8 @@ Nombre de remboursements Montant moyen
 
 ##### Action n° 05 : Autres produits directs indirects et divers
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p023-t608 pages=23 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -771,7 +721,6 @@ Les crédits du programme sont classés en dépenses d’intervention. Elles cor
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 200 : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) -->
-<!-- pied-page: 24 -->
 
 Cette action enregistre principalement des dégrèvements prononcés sur impôts directs (1 450 M€ prévus pour 2006), des restitutions opérées dans le cadre de la taxation des revenus des capitaux mobiliers, que ce soit pour les résidents ou les non-résidents (ce poste en forte diminution du fait de la suppression de l’avoir fiscal devrait s’élever à 750 M€ en 2006), les dégrèvements spécifiques à la redevance, suite à son nouveau mode de prélèvement (pour 440 M€ en 2006), ainsi que les restitutions d’excédent de versement de contribution sociale sur les bénéfices (250 M€ en 2006).
 
@@ -781,10 +730,8 @@ Cette action enregistre en outre des écritures liées aux admissions en non-val
 
 Enfin, cette action retrace les intérêts moratoires et les remises de débets (à hauteur de 201 M€ en 2006).
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p024-t325 pages=24 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -792,12 +739,11 @@ Enfin, cette action retrace les intérêts moratoires et les remises de débets 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 55.038.000.000 |  | 55.038.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 25 -->
 
 # Programme 201 :
 
@@ -807,16 +753,13 @@ Enfin, cette action retrace les intérêts moratoires et les remises de débets 
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 26 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement et crédits de paiement
-
 <!-- tableau id=p026-t244 pages=26 -->
-Autorisations d’engagement et crédits de paiement
+- **Titre** : Autorisations d’engagement et crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -829,7 +772,6 @@ Autorisations d’engagement et crédits de paiement
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 27 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -853,12 +795,9 @@ Totaux 11.233.000.000
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 28 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p028-t131 pages=28 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -870,14 +809,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 29 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p029-t222 pages=29 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -900,7 +836,6 @@ Action n°04 (5,25%)
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 30 -->
 
 ### Présentation du programme
 
@@ -934,7 +869,6 @@ Au-delà de cet objectif premier, les administrations concernées se donnent, da
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 31 -->
 
 ### Présentation des actions
 
@@ -982,7 +916,6 @@ Le crédit d’impôt s’élève à 1000 € par salarié employé depuis plus 
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 32 -->
 
 ##### Action n° 02 : Taxes foncières
 
@@ -1038,7 +971,6 @@ Pour les impositions établies au titre de 2005, peuvent bénéficier d’un dé
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 33 -->
 
 - Le plafonnement de la taxe d’habitation en fonction du revenu (article 1414 A du CGI)
 
@@ -1085,20 +1017,16 @@ L’indicateur porte sur les délais de traitement de réclamations contentieuse
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 34 -->
-
-###### Indicateur n° 1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
 
 <!-- tableau id=p034-t097 pages=34 -->
-Indicateur n° 1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
+- **Titre** : Indicateur n° 1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 94,6 |  | 95,1 | * 95 | * 95 | * 95 ** |
 
-*   hors effets du contentieux de la redevance audiovisuelle collectée sur les avis de taxe d’habitation à partir de 2005.
-
-** chiffre provisoire ; contrat de performance en cours de mise au point.
+- **Note** : * hors effets du contentieux de la redevance audiovisuelle collectée sur les avis de taxe d’habitation à partir de 2005.
+- **Note** : ** chiffre provisoire ; contrat de performance en cours de mise au point.
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
@@ -1109,16 +1037,13 @@ Les résultats de l’indicateur seront collectés à partir des applications in
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 35 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p035-t240 pages=35 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,10 +1058,8 @@ Les résultats de l’indicateur seront collectés à partir des applications in
 
 ##### Action n° 01 : Taxe professionnelle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p035-t485 pages=35 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1154,7 +1077,6 @@ Les dégrèvements de taxe professionnelle englobent en premier lieu ceux qui so
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 36 -->
 
 Nombre d'entreprises
 
@@ -1196,10 +1118,8 @@ Le reste des dégrèvements (1,25 Md €) correspond aux rectifications d’impo
 
 ##### Action n° 02 : Taxes foncières
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p036-t429 pages=36 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1219,10 +1139,8 @@ Le reste des dégrèvements (343 M€) correspond aux rectifications d’imposit
 
 ##### Action n° 03 : Taxe d’habitation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p036-t726 pages=36 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1232,7 +1150,6 @@ Crédits demandés pour 2006
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 37 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1288,10 +1205,8 @@ Nombre de foyers bénéficiaires (en milliers) Montant moyen du dégrèvement
 
 ##### Action n° 04 : Admission en non valeur d’impôts locaux
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p037-t507 pages=37 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1313,7 +1228,6 @@ Les admissions en non-valeur s’établissent à 716 M€ en 2004. La hausse con
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 201 : Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) -->
-<!-- pied-page: 38 -->
 
 800
 
@@ -1345,10 +1259,8 @@ Montants en M euros
 
 Années
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p038-t314 pages=38 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1356,5 +1268,5 @@ Années
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 13.340.000.000 |  | 13.340.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

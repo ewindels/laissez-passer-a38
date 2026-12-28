@@ -210,10 +210,8 @@ Cette dernière inscription de 4 Md€ pouvait cependant paraître théorique co
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-##### Prévisions de recettes et de crédits en 2013 (en €)
-
 <!-- tableau id=p014-t191 pages=14 -->
-Prévisions de recettes et de crédits en 2013 (en €)
+- **Titre** : Prévisions de recettes et de crédits en 2013 (en €)
 
 | Programme/ Action | Crédits reportés en 2013 | Prévision de Recettes LFI 2013 | Crédits LFI 2013 AE = CP |
 | --- | --- | --- | --- |
@@ -221,9 +219,9 @@ Prévisions de recettes et de crédits en 2013 (en €)
 | 732 Désendettement de |  | 4 000 000 000 |  |
 | l’État et d’établissements publics de l’État |  |  | 4 000 000 000 |
 | TOTAL | 1 567 079 391 | 13 140 491 000 | 13 140 491 000 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 La LFR a ouvert 2 100 M€ de crédits supplémentaires sur le programme 731 « Opérations en capital intéressant les participations financières de l'État». Ce montant correspondait à :
 
@@ -238,10 +236,8 @@ Parallèlement à l’annulation de 4 000 M€ dédiés au désendettement de l�
 <!-- p. 15 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 15 -->
 
-##### Prévisions de recettes et de crédits en 2013 (en €)
-
 <!-- tableau id=p015-t191 pages=15 -->
-Prévisions de recettes et de crédits en 2013 (en €)
+- **Titre** : Prévisions de recettes et de crédits en 2013 (en €)
 
 | Programme/ Action | Crédits reportés en 2013 | Recettes LFI › 2013 | Recettes › LFR 2013 | Recettes › totales | Dépenses LFI › 2013 | Dépenses › LFR 2013 | Dépenses › totales |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -250,18 +246,16 @@ Prévisions de recettes et de crédits en 2013 (en €)
 | Dont cessions et remboursement |  | 1 000 000 000 | 1 900 000 000 | 2 900 000 000 |  |  |  |
 | 732 Désendettement de l’Etat et d’établissements publics de l’Etat | 0 | 4 000 000 000 | -4 000 000 000 | 0 | 4 000 000 000 | -4 000 000 000 | 0 |
 | TOTAL | 1 567 079 391 | 13 140 491 000 | -1 900 000 000 | 11 240 491 000 | 13 140 491 000 | -1 900 000 000 | 11 240 491 000 |
-<!-- /tableau -->
 
-Source : APE, Cour des comptes
+- **Source** : APE, Cour des comptes
+<!-- /tableau -->
 
 ### II - UNE EXECUTION MARQUEE PAR DES
 
 ### RECETTES ELEVEES DE CESSION ET DES DEPENSES IMPORTANTES FINANCEES PAR DES DOTATIONS BUDGETAIRES
 
-##### Exécution et solde du compte de 2008 à 2013
-
 <!-- tableau id=p015-t513 pages=15 -->
-Exécution et solde du compte de 2008 à 2013
+- **Titre** : Exécution et solde du compte de 2008 à 2013
 
 | En M€ | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -270,9 +264,9 @@ Exécution et solde du compte de 2008 à 2013
 | Crédits consommés | 1 765 | 1 798 | 6 710 | 716 | 10 223 | 9 871 |
 | Solde de l’exercice | 315 | 1 657 | - 3 727 | - 82 | - 494 | 1 220 |
 | Solde cumulé | 4 212 | 5 870 | 2 143 | 2 061 | 1 567 | 2 787 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -281,10 +275,8 @@ Sur l’exercice 2013, le CAS PFE affiche un solde positif de 1 220 M€. Le sol
 
 Pour la deuxième année consécutive, le montant des recettes et des dépenses s’est élevé autour de 10 Md€. Le compte a enregistré un montant de recettes de 11 091 M€ pour 9 871 M€ de dépenses en 2013.
 
-##### Programmation et exécution des crédits en 2013
-
 <!-- tableau id=p016-t276 pages=16 -->
-Programmation et exécution des crédits en 2013
+- **Titre** : Programmation et exécution des crédits en 2013
 
 | Crédits de paiement (en €) | Programme 731 | Programme 732 | Mission |
 | --- | --- | --- | --- |
@@ -301,9 +293,9 @@ Programmation et exécution des crédits en 2013
 | Fonds de concours et att. produits |  |  | 0,00 |
 | Total des crédits disponibles | 12 807 570 391,00 | 0,00 | 12 807 570 391,00 |
 | Crédits consommés | 9 871 323 659,48 | 0,00 | 9 871 323 659,48 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Dans la continuité des derniers exercices budgétaires, la mission de contribution au désendettement de l’État et de ses établissements publics a été mise entre parenthèses.
 
@@ -370,10 +362,8 @@ Les dépenses se sont élevées à 9 871 M€ sur le programme 731 pour une pré
 <!-- p. 19 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 19 -->
 
-##### Répartition des dépenses et des recettes (en €)
-
 <!-- tableau id=p019-t191 pages=19 -->
-Répartition des dépenses et des recettes (en €)
+- **Titre** : Répartition des dépenses et des recettes (en €)
 
 | Recettes | Recettes | Dépenses | Dépenses |
 | --- | --- | --- | --- |
@@ -387,9 +377,9 @@ Répartition des dépenses et des recettes (en €)
 |  |  | dont PIA | 364 657 527 |
 |  |  | dont Divers | 3 117 872 |
 | Total | 11 091 162 351 | Total | 9 871 323 159 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### 1 - Des dépenses qui s’inscrivent dans le champ de l’État actionnaire
 
@@ -513,10 +503,9 @@ Ils ne sont liés que marginalement aux mouvements effectués sur le CAS PFE et 
 <!-- p. 27 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES DE L’ÉTAT 27 -->
 
-##### Indicateurs de performance de l’objectif 1 du programme 731
-
-<!-- tableau id=p027-t203 pages=27 unite="(en %)" -->
-Indicateurs de performance de l’objectif 1 du programme 731
+<!-- tableau id=p027-t203 pages=27 -->
+- **Titre** : Indicateurs de performance de l’objectif 1 du programme 731
+- **Unité** : (en %)
 
 | Veiller à l’augmentation de la valeur des participations financières de l’État | Réalisé 2012 | Prévision révisée 2013 |
 | --- | --- | --- |
@@ -534,10 +523,8 @@ Le deuxième indicateur de performance a pour objet d’évaluer si les cessions
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-##### Indicateurs de performance de l’objectif 2 du programme 731
-
 <!-- tableau id=p028-t191 pages=28 -->
-Indicateurs de performance de l’objectif 2 du programme 731
+- **Titre** : Indicateurs de performance de l’objectif 2 du programme 731
 
 |  | Unité | 2013 Prévision PAP 2013 | 2013 Prévision actualisée |
 | --- | --- | --- | --- |

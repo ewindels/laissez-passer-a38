@@ -183,7 +183,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 1.1 : Nombre d'exercices territoriaux de gestion de crise réalisés avec activation du COD (P354)
 
 <!-- tableau id=p010-t224 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -193,7 +193,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 1.2 : Taux d'exercices PPI réalisés dans les délais réglementaires (P354)
 
 <!-- tableau id=p010-t340 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -203,7 +203,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 1.3 : Taux de contrôle des armureries (P354)
 
 <!-- tableau id=p010-t456 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -215,7 +215,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 2.1 : Délais moyens d'instruction des titres (P354)
 
 <!-- tableau id=p010-t613 pages=10 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -230,7 +230,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 2.2 : Taux d'actes transmis via le système d'information @CTES (P354)
 
 <!-- tableau id=p011-t148 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -240,7 +240,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 2.3 : Taux de contrôle des actes des collectivités locales et établissements publics (P354)
 
 <!-- tableau id=p011-t264 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -253,7 +253,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 3.1 : Délai moyen de traitement des demandes de renouvellement de titre séjour (P354)
 
 <!-- tableau id=p011-t463 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -264,7 +264,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 3.2 : Délai de traitement des demandes de passeports talents (P354)
 
 <!-- tableau id=p011-t601 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -276,7 +276,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### (P354)
 
 <!-- tableau id=p011-t729 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -291,7 +291,7 @@ Le développement durable et la transition écologique demeurent une priorité e
 ##### Indicateur 4.1 : Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires (P216)
 
 <!-- tableau id=p012-t222 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -301,10 +301,8 @@ Le développement durable et la transition écologique demeurent une priorité e
 
 ##### OBJECTIF 5 : Améliorer l'efficience de l'administration territoriale de l'État (P354)
 
-##### Indicateur 5.1 : Optimisation de l'occupation de l'immobilier de bureau (P354)
-
 <!-- tableau id=p012-t412 pages=12 -->
-Indicateur 5.1 : Optimisation de l'occupation de l'immobilier de bureau (P354)
+- **Titre** : Indicateur 5.1 : Optimisation de l'occupation de l'immobilier de bureau (P354)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -312,20 +310,16 @@ Indicateur 5.1 : Optimisation de l'occupation de l'immobilier de bureau (P354)
 | Ratio entretien courant / SUB | €/m² | 17,32 | 15,22 | 11,23 | 11,96 | 12,72 | 13,53 |
 <!-- /tableau -->
 
-##### Indicateur 5.2 : Taux de sites en multi-occupation sur le périmètre de l'ATE (P354)
-
 <!-- tableau id=p012-t529 pages=12 -->
-Indicateur 5.2 : Taux de sites en multi-occupation sur le périmètre de l'ATE (P354)
+- **Titre** : Indicateur 5.2 : Taux de sites en multi-occupation sur le périmètre de l'ATE (P354)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sites en multi-occupation | % | 42 | 38 | 44 | 39 | 40 | 40 |
 <!-- /tableau -->
 
-##### Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE (P354)
-
 <!-- tableau id=p012-t637 pages=12 -->
-Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE (P354)
+- **Titre** : Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE (P354)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -340,7 +334,7 @@ Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de 
 ##### Indicateur 6.1 : Taux de connexions au site internet départemental de l'État (P354)
 
 <!-- tableau id=p013-t197 pages=13 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -352,7 +346,7 @@ Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de 
 ##### (P354)
 
 <!-- tableau id=p013-t325 pages=13 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -361,10 +355,8 @@ Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de 
 
 ##### OBJECTIF 7 : Assurer la parité des emplois de la filière préfectorale et territoriale de l'État (P354)
 
-##### Indicateur 7.1 : Taux de féminisation dans les primo-nominations (P354)
-
 <!-- tableau id=p013-t477 pages=13 -->
-Indicateur 7.1 : Taux de féminisation dans les primo-nominations (P354)
+- **Titre** : Indicateur 7.1 : Taux de féminisation dans les primo-nominations (P354)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,7 +656,7 @@ Eu égard au nombre et à la diversité des crises auxquelles notre pays a été
 #### 1.1 – Nombre et pourcentage de postes non pourvus au niveau national
 
 <!-- tableau id=p021-t308 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -685,7 +677,7 @@ L’objectif est celui d’une saturation des postes alloués sur le P354.
 #### 1.2 – Nombre de préfectures dont le nombre de postes non pourvus est supérieur à 3%
 
 <!-- tableau id=p021-t568 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -730,7 +722,7 @@ En lien avec les services de préfecture, les services de police ou les unités 
 #### 2.1 – Nombre d'exercices territoriaux de gestion de crise réalisés avec activation du COD
 
 <!-- tableau id=p022-t670 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,7 +749,7 @@ Les modalités de calcul de l’indicateur ont évolué, les situations réelles
 #### 2.2 – Taux d'exercices PPI réalisés dans les délais réglementaires
 
 <!-- tableau id=p023-t342 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,7 +784,7 @@ A ce stade, la cible de cet indicateur a été maintenue à 85 % jusqu’en 2027
 #### 2.3 – Taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des établissements recevant du public et d'immeubles de grande hauteur
 
 <!-- tableau id=p024-t192 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -830,7 +822,7 @@ Le résultat de 2023 met en exergue un rétablissement du déficit conjoncturel 
 #### 2.4 – Taux de contrôle des armureries
 
 <!-- tableau id=p024-t699 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -890,7 +882,7 @@ Il s’agit de mesurer le déploiement de cet outil permettant de dématérialis
 #### 3.1 – Délais moyens d'instruction des titres
 
 <!-- tableau id=p026-t530 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -927,7 +919,7 @@ Concernant les permis de conduire, la cible d’instruction avait été augment�
 #### 3.2 – Délai moyen de mise à disposition des cartes nationales d'identité et passeports
 
 <!-- tableau id=p027-t317 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -949,7 +941,7 @@ Les projections faites par France Titres pour 2025 prévoient un niveau de deman
 #### 3.3 – Taux de dossiers de fraude documentaire et à l'identité détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part
 
 <!-- tableau id=p027-t639 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -984,7 +976,7 @@ Le taux de dossiers de fraude documentaire et à l’identité est de 1 ‰ en 2
 #### 3.4 – Taux d'actes transmis via le système d'information @CTES
 
 <!-- tableau id=p028-t439 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,7 +1013,7 @@ Il apparaît donc opportun de rehausser les cibles à atteindre afin de tenir co
 #### 3.5 – Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- tableau id=p029-t256 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,7 +1067,7 @@ Au regard de l’impact récurrent des crises géopolitiques et des flux migrato
 #### 4.1 – Délai moyen de traitement des premières demandes d'admission au séjour
 
 <!-- tableau id=p030-t322 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,7 +1103,7 @@ L’administration territoriale considère que la cible de 90 jours de délai de
 #### 4.2 – Délai moyen de traitement des demandes de renouvellement de titre séjour
 
 <!-- tableau id=p031-t172 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1144,7 +1136,7 @@ L’administration territoriale considère depuis plusieurs années que la cible
 #### 4.3 – Délai de traitement des demandes de passeports talents
 
 <!-- tableau id=p031-t721 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,7 +1169,7 @@ La cible de 22 jours en 2025 et de 21 jours en 2026 et 2027 traduit un objectif 
 #### 4.4 – Délai d'enregistrement des demandes d'asile au guichet unique des demandeurs d'asile (GUDA)
 
 <!-- tableau id=p032-t373 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1207,7 +1199,7 @@ Le délai cible pour l’enregistrement des demandes en GUDA à trois jours repo
 #### 4.5 – Délai moyen de traitement des demandes de renouvellement de séjour à compter de la prise de rendez-vous jusqu'à la délivrance du titre de séjour au demandeur
 
 <!-- tableau id=p032-t723 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1302,7 +1294,7 @@ Parallèlement, le ratio d’entretien courant par mètre carré de surface util
 #### 5.2 – Taux de sites en multi-occupation sur le périmètre de l'ATE
 
 <!-- tableau id=p034-t617 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1341,7 +1333,7 @@ Ce ratio devrait continuer à afficher une légère hausse en 2025 et 2026 pour 
 #### 5.3 – Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE
 
 <!-- tableau id=p035-t340 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1382,7 +1374,7 @@ Cette démarche se traduit également par l’évolution des sites internet des 
 #### 6.1 – Taux de connexions au site internet départemental de l'État
 
 <!-- tableau id=p036-t461 pages=36 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1413,7 +1405,7 @@ La cible de 12 % réalisée en 2024 correspond à une augmentation de l’audien
 #### 6.2 – Taux de sites labellisés sur le référentiel qualité de l'administration territoriale de l’État (ATE)
 
 <!-- tableau id=p037-t172 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1441,7 +1433,7 @@ Les cibles ont été fixées afin de traduire l’attention portée par le minis
 #### 7.1 – Taux de féminisation dans les primo-nominations
 
 <!-- tableau id=p037-t566 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1478,10 +1470,8 @@ Cette cible est conforme à l’objectif légal résultant de la loi du 19 juill
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2024 ET 2025
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t266 pages=39 lignes="LFI 2024|PLF 2025" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1501,10 +1491,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 2 084 720 131 | 549 923 874 | 111 582 109 | 0 | 2 746 226 114 | 43 040 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p039-t515 pages=39 lignes="LFI 2024|PLF 2025" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1527,10 +1515,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 40 -->
 <!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
-
 <!-- tableau id=p040-t157 pages=40 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1554,10 +1540,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 | + | Prévision indicative 2027 | 2 743 066 189 |  | 2 692 992 681 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
-
 <!-- tableau id=p040-t546 pages=40-41 lignes="LFI 2024|PLF 2025" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1588,10 +1572,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 <!-- p. 41 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
-##### TAXES AFFECTEES PLAFONNEES
-
 <!-- tableau id=p041-t353 pages=41 -->
-TAXES AFFECTEES PLAFONNEES
+- **Titre** : TAXES AFFECTEES PLAFONNEES
 
 | Taxe | Bénéficiaire | Plafond 2024 | Plafond 2025 |
 | --- | --- | --- | --- |
@@ -1611,10 +1593,8 @@ La perception d’une part des taxes affectées par l’ANTS est liée à sa mis
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p042-t254 pages=42 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1636,10 +1616,8 @@ Les crédits de fonctionnement d’investissement ont quant à eux vocation à c
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p043-t175 pages=43 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1659,10 +1637,8 @@ TRANSFERTS EN CREDITS
 | Liquidation de la taxe d'aménagement d'urbanisme - HT2 | ► 156 |  |  |  | -185 323 | -185 323 | -185 323 | -185 323 |
 <!-- /tableau -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p043-t535 pages=43 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1711,10 +1687,9 @@ Les transferts sortants sont à destination :
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p044-t612 pages=44 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p044-t612 pages=44 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2024 (1) | Effet des mesures de périmètre pour 2025 (2) | Effet des mesures de transfert pour 2025 (3) | Effet des corrections techniques pour 2025 (4) | Impact des schémas d’emplois pour 2025 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2024 sur 2025 | dont impact des schémas d'emplois 2025 sur 2025 | Plafond demandé pour 2025 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1749,10 +1724,9 @@ Pour mémoire, en loi de finances initiale 2024, à la faveur d’un amendement,
 
 Ces emplois avaient vocation à être compensés en masse salariale par arrêté de répartition. Au titre de la gestion 2024, le schéma d’emplois initial en loi de finances du programme 354 (+232 ETP) s’est vu réduit de -75 ETP en raison de l’absence de compensation en masse salariale des 122 créations de postes énoncées précédemment. Ainsi, sur les 77 postes EHN, 23 ont été recrutés et pris sous plafond. De même, sur les 45 emplois PFRH, 24 ont été recrutés et également pris sous plafond. En l’absence de compensation en masse salariale des autres emplois non recrutés (54 EHN et 21 PFRH), une correction du plafond d’emplois a été intégrée.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p045-t555 pages=45 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p045-t555 pages=45 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1773,10 +1747,9 @@ Les créations de 7 postes de hauts fonctionnaires correspondent à l’évaluat
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p046-t193 pages=46 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p046-t193 pages=46 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2024 | PLF 2025 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois 2024 sur 2025 | dont impact du schéma d'emplois 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,7 +1759,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 29 448,08 | 29 265,75 | -6,30 | 0,00 | -75,00 | -101,03 | \+109,92 | -210,95 |
 <!-- /tableau -->
 
-<!-- tableau id=p046-t326 pages=46 unite="(en ETP)" -->
+<!-- tableau id=p046-t326 pages=46 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2025 |
 | --- | --- | --- |
 | Administration centrale | \+7,00 | 40,00 |
@@ -1811,10 +1786,8 @@ Les services départementaux regroupent les membres du corps préfectoral, les d
 
 - gestionnaires budgétaires du programme 354 en SGAR. Les emplois en administration centrale représentent 0,1 % des moyens humains du programme et sont affectés exclusivement au Conseil supérieur de l’appui et de l’évaluation (CSATE).
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p046-t773 pages=46-47 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -1850,10 +1823,8 @@ Enfin, l’action 6 n’a pas vocation à porter des emplois, ni de dépenses de
 
 La répartition des effectifs par action demeure stable par rapport à la loi de finances 2024.
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p047-t607 pages=47 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2024-2025 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -1865,10 +1836,8 @@ Le programme 354 s’est fixé un objectif de 805 apprentis pour l’année scol
 <!-- p. 48 -->
 <!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p048-t151 pages=48 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2024 | PLF 2025 |
 | --- | --- | --- |
@@ -1889,10 +1858,9 @@ PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 9 M€ au titre du versement de l’allocation d’aides au retour à l’emploi pour 3 500 bénéficiaires.
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p048-t424 pages=48 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p048-t424 pages=48 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -1962,10 +1930,8 @@ Pour 2025, la prévision de consommation de masse salariale intègre pour ce qui
 
 - La rubrique « Autres variations » des dépenses de personnels prévoit également l’application de la prise en charge à mi-année 2025 de la PSC (4,14 M€).
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p049-t516 pages=49 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1981,10 +1947,8 @@ Les coûts moyens d’entrée et de sortie s’appuient sur l’exécution salar
 <!-- p. 50 -->
 <!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p050-t151 pages=50 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2025 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2075,7 +2039,7 @@ La nouvelle phase de ce programme vise à élargir les utilisations quotidiennes
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p052-t428 pages=52 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision › AE | 2024 Prévision › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 et années suivantes › AE | 2026 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2085,7 +2049,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p052-t551 pages=52 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2126,7 +2090,7 @@ Lancé en 2021, le projet Refonte SIV a pour finalité la « gestion des pièces
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p053-t529 pages=53 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision › AE | 2024 Prévision › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 et années suivantes › AE | 2026 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2136,7 +2100,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p053-t652 pages=53 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2170,20 +2134,16 @@ La refonte du SIV doit permettre d’assurer la pérennité technique du disposi
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2024
-
 <!-- tableau id=p055-t198 pages=55 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2024
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 (RAP 2023) | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 y.c. travaux de fin de gestion postérieurs au RAP 2023 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2024 |
 | --- | --- | --- | --- | --- |
 | 639 412 543 | 0 | 641 931 172 | 565 875 488 | 647 694 585 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p055-t314 pages=55 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2024 | CP 2025 › CP demandés sur AE antérieures à 2025 CP PLF CP FdC et AdP | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- |
@@ -2206,10 +2166,8 @@ La plupart des engagements non couverts au 31/12/2024 concernent des loyers issu
 
 #### ACTION (7,2 %)
 
-#### 01 – Coordination de la sécurité des personnes et des biens
-
 <!-- tableau id=p056-t213 pages=56 -->
-01 – Coordination de la sécurité des personnes et des biens
+- **Titre** : 01 – Coordination de la sécurité des personnes et des biens
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2246,10 +2204,8 @@ Les dépenses prévisionnelles de personnel ventilées sur l’action 01 sont di
 
 #### ACTION (17,3 %)
 
-#### 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres
-
 <!-- tableau id=p057-t172 pages=57 -->
-02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres
+- **Titre** : 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2299,10 +2255,8 @@ Par ailleurs, l’action 02 bénéficie de fonds de concours et d’attributions
 
 #### ACTION (5,3 %)
 
-#### 03 – Contrôle de légalité et conseil aux collectivités territoriales
-
 <!-- tableau id=p058-t339 pages=58 -->
-03 – Contrôle de légalité et conseil aux collectivités territoriales
+- **Titre** : 03 – Contrôle de légalité et conseil aux collectivités territoriales
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2325,10 +2279,8 @@ Cette évaluation de 146,8 M€ résulte de la prise en compte du nombre d’emp
 
 #### ACTION (29,4 %)
 
-#### 04 – Pilotage territorial des politiques gouvernementales
-
 <!-- tableau id=p059-t172 pages=59 -->
-04 – Pilotage territorial des politiques gouvernementales
+- **Titre** : 04 – Pilotage territorial des politiques gouvernementales
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2357,10 +2309,8 @@ Le regroupement de l’ensemble des hauts fonctionnaires sur cette action expliq
 
 #### ACTION (25,3 %)
 
-#### 05 – Fonctionnement courant de l'administration territoriale
-
 <!-- tableau id=p060-t172 pages=60 -->
-05 – Fonctionnement courant de l'administration territoriale
+- **Titre** : 05 – Fonctionnement courant de l'administration territoriale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2408,10 +2358,8 @@ Au-delà des dépenses de personnel relatives aux SGC et à quelques fonctions s
 
 #### ACTION (15,5 %)
 
-#### 06 – Dépenses immobilières de l'administration territoriale
-
 <!-- tableau id=p061-t262 pages=61 -->
-06 – Dépenses immobilières de l'administration territoriale
+- **Titre** : 06 – Dépenses immobilières de l'administration territoriale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2477,10 +2425,8 @@ En 2025, cet effort d’investissement soutiendra la stratégie de rénovation e
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p063-t199 pages=63 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2496,10 +2442,8 @@ Parmi les ressources de l’agence, les sommes perçues au titre de la redevance
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p063-t509 pages=63 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2512,10 +2456,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 <!-- p. 64 -->
 <!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p064-t151 pages=64 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2632,10 +2574,9 @@ Les cartes numériques fonctionnent comme une version électronique des document
 <!-- p. 68 -->
 <!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p068-t151 pages=68 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p068-t151 pages=68 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2655,7 +2596,9 @@ Le programme 354 ne verse pas de subventions pour charges de service public à l
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p068-t526 pages=68 unite="(en ETPT)" -->
+<!-- tableau id=p068-t526 pages=68 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 169 | 171 |
@@ -2729,7 +2672,7 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 #### 1.1 – Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p071-t482 pages=71-72 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2784,7 +2727,7 @@ L’objectif d’améliorer l’information des citoyens a été formalisé dans
 #### 2.1 – Amélioration de l'acheminement de la propagande à l'électeur à la bonne adresse
 
 <!-- tableau id=p072-t710 pages=72-73 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2851,7 +2794,7 @@ L’indicateur « délai moyen du remboursement de la propagande électorale » 
 #### 3.1 – Délai moyen du remboursement de la propagande électorale
 
 <!-- tableau id=p074-t400 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 3.1.1. - Municipales - Délai moyen du remboursement de la propagande électorale › 3.1.2. - Départementales - Délai moyen du remboursement de la propagande électorale › 3.1.3. - Sénatoriales - Délai moyen du remboursement de la propagande électorale | Unité jours | 2022 › Sans objet | 2023 | 2024 (Cible PAP 2024) › Sans objet | 2025 (Cible) › Sans objet | 2026 (Cible) › Non déterminé › Sans objet › Non déterminé | 2027 (Cible) › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2895,7 +2838,7 @@ Le délai moyen définitif de l’élection donnée est connu une à deux année
 #### 3.2 – Délai moyen du remboursement forfaitaire des dépenses de campagne
 
 <!-- tableau id=p075-t245 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 3.2.1. - Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.2. - Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.3. - Sénatoriales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité jours | 2022 › Sans objet | 2023 | 2024 (Cible PAP 2024) › Sans objet | 2025 (Cible) › Sans objet | 2026 (Cible) › Non déterminé › Sans objet › Non déterminé | 2027 (Cible) › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2930,10 +2873,8 @@ Le délai moyen définitif de l’élection donnée est connu une à deux année
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2024 ET 2025
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p076-t266 pages=76 lignes="LFI 2024|PLF 2025" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2947,10 +2888,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 5 363 296 | 23 858 884 | 0 | 69 120 672 | 98 342 852 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p076-t449 pages=76 lignes="LFI 2024|PLF 2025" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2967,10 +2906,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 77 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
-
 <!-- tableau id=p077-t152 pages=77 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2993,10 +2930,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 | + | Prévision indicative 2027 | 531 509 373 |  | 533 509 373 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
-
 <!-- tableau id=p077-t541 pages=77-78 lignes="LFI 2024|PLF 2025" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3035,10 +2970,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p079-t254 pages=79 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3054,10 +2987,8 @@ L’élection des représentants au Parlement européen, les élections législa
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p079-t564 pages=79 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3073,10 +3004,9 @@ La mesure de transfert entrant correspond à la rétrocession des crédits, tran
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p080-t194 pages=80 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p080-t194 pages=80 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2024 (1) | Effet des mesures de périmètre pour 2025 (2) | Effet des mesures de transfert pour 2025 (3) | Effet des corrections techniques pour 2025 (4) | Impact des schémas d’emplois pour 2025 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2024 sur 2025 | dont impact des schémas d'emplois 2025 sur 2025 | Plafond demandé pour 2025 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3102,10 +3032,9 @@ Le programme « Vie politique » prévoit un plafond d’emplois de 54 ETPT, en 
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p081-t193 pages=81 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p081-t193 pages=81 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2024 | PLF 2025 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3113,7 +3042,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 55,00 | 54,00 | 0,00 | 0,00 | -1,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p081-t298 pages=81 unite="(en ETP)" -->
+<!-- tableau id=p081-t298 pages=81 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2025 |
 | --- | --- | --- |
 | Autres | 0,00 | 0,00 |
@@ -3122,10 +3053,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Le programme « Vie politique » n’est pas soumis à un schéma d’emplois.
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p081-t452 pages=81 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -3141,10 +3070,8 @@ Les emplois du programme, rattachés à la CNCCFP, relèvent de l’action 03. P
 
 Le programme n’a pas recours aux apprentis.
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p081-t735 pages=81 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2024 | PLF 2025 |
 | --- | --- | --- |
@@ -3171,10 +3098,9 @@ Le taux de CAS pour le personnel civil augmentera au 1er janvier 2025 afin d’a
 
 Pour le programme, l’augmentation du taux représente une dépense supplémentaire de 4 k€ au CAS pensions civils.
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p082-t426 pages=82 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p082-t426 pages=82 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -3216,10 +3142,8 @@ En 2025 entre en vigueur la seconde phase de la prise en charge de la protection
 
 Le programme 232 ne fait pas l’objet de mesures catégorielles.
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p083-t384 pages=83 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -3241,20 +3165,16 @@ Les dépenses d’action sociale comprennent la restauration, la formation des a
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2024
-
 <!-- tableau id=p084-t296 pages=84 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2024
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 (RAP 2023) | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 y.c. travaux de fin de gestion postérieurs au RAP 2023 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2024 |
 | --- | --- | --- | --- | --- |
 | 12 854 309 | 0 | 223 365 385 | 226 059 293 | 17 453 644 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p084-t411 pages=84 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2025 |  | CP 2026 |  | CP 2027 |  | CP au-delà de 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3266,10 +3186,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 Totaux 94 899 248 6 237 183 4 271 101 5 025 668
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
-
 <!-- tableau id=p084-t640 pages=84 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 
 | CP 2025 demandés sur AE nouvelles en 2025 / AE 2025 | CP 2026 sur AE nouvelles en 2025 / AE 2025 | CP 2027 sur AE nouvelles en 2025 / AE 2025 | CP au-delà de 2027 sur AE nouvelles en 2025 / AE 2025 |
 | --- | --- | --- | --- |
@@ -3287,10 +3205,8 @@ Les restes à payer concernent essentiellement les dépenses liées à l’organ
 
 #### ACTION (69,8 %)
 
-#### 01 – Financement des partis
-
 <!-- tableau id=p085-t208 pages=85 -->
-01 – Financement des partis
+- **Titre** : 01 – Financement des partis
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3316,10 +3232,8 @@ En 2025, le montant des crédits dédiés à l’aide publique s’élèvera à 
 
 #### ACTION (22,7 %)
 
-#### 02 – Organisation des élections
-
 <!-- tableau id=p086-t166 pages=86 -->
-02 – Organisation des élections
+- **Titre** : 02 – Organisation des élections
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3355,10 +3269,8 @@ Il finance également les applications informatiques de la sphère électorale.
 
 #### ACTION (7,5 %)
 
-#### 03 – Commission nationale des comptes de campagne et des financements politiques
-
 <!-- tableau id=p087-t172 pages=87 -->
-03 – Commission nationale des comptes de campagne et des financements politiques
+- **Titre** : 03 – Commission nationale des comptes de campagne et des financements politiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3501,7 +3413,7 @@ Les indicateurs « Taux de réussite de l’État devant les juridictions admini
 #### 1.1 – Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p094-t373 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3533,7 +3445,7 @@ Les cibles du taux de réussite pour les autres contentieux (hors contentieux de
 #### 1.2 – Coût moyen de la fonction juridique du ministère de l'Intérieur
 
 <!-- tableau id=p095-t172 pages=95 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3808,7 +3720,7 @@ Les indicateurs de la direction du numérique
 #### 3.1 – Efficience numérique
 
 <!-- tableau id=p100-t717 pages=100 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3865,10 +3777,8 @@ Taux d’écart budgétaire agrégé L’objectif est largement dépassé. Cette
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2024 ET 2025
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p102-t266 pages=102 lignes="LFI 2024|PLF 2025" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3896,10 +3806,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 880 967 454 | 572 657 495 | 314 932 964 | 96 128 717 | 1 864 686 630 | 18 869 416 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p102-t610 pages=102-103 lignes="LFI 2024|PLF 2025" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3930,10 +3838,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 103 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
-
 <!-- tableau id=p103-t374 pages=103 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3962,10 +3868,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 <!-- p. 104 -->
 <!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
-
 <!-- tableau id=p104-t152 pages=104 lignes="LFI 2024|PLF 2025" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -4008,10 +3912,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p105-t254 pages=105 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4032,10 +3934,8 @@ Le programme 216 intègre en 2024 la poursuite des mesures liées à la LOPMI, s
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p105-t644 pages=105-106 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4063,10 +3963,8 @@ TRANSFERTS EN CREDITS
 <!-- p. 106 -->
 <!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p106-t496 pages=106-107 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -4098,10 +3996,9 @@ Par ailleurs, dans le cadre de la réforme de la protection fonctionnelle des pe
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p107-t431 pages=107 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p107-t431 pages=107 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2024 (1) | Effet des mesures de périmètre pour 2025 (2) | Effet des mesures de transfert pour 2025 (3) | Effet des corrections techniques pour 2025 (4) | Impact des schémas d’emplois pour 2025 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2024 sur 2025 | dont impact des schémas d'emplois 2025 sur 2025 | Plafond demandé pour 2025 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4149,10 +4046,9 @@ Le détail des -22 ETPT transférés est le suivant : 12 ETPT en transferts entr
 <!-- p. 109 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p109-t166 pages=109 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p109-t166 pages=109 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4178,10 +4074,9 @@ Les primo-recrutements comprennent les recrutements par voie de concours ainsi q
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p109-t634 pages=109 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p109-t634 pages=109 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2024 | PLF 2025 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois 2024 sur 2025 | dont impact du schéma d'emplois 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4196,7 +4091,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 <!-- p. 110 -->
 <!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
-<!-- tableau id=p110-t128 pages=110 unite="(en ETP)" -->
+<!-- tableau id=p110-t128 pages=110 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2025 |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 4 318,64 |
@@ -4217,10 +4114,8 @@ Une correction technique est appliquée du fait de la fin de la mise à disposit
 
 La ligne « Opérateurs » ne prenant pas les chiffres après la virgule, un écart de 0,27 ETPT sur la correction technique et un écart de -0,16 ETPT sur l’EAP du SE 2024 sur 2025 et de -0,14 ETPT sur l’EAP du SE 2025 sur 2025 s’affiche.
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p110-t558 pages=110 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -4240,10 +4135,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 <!-- p. 111 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p111-t136 pages=111 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2024-2025 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -4252,10 +4145,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Il est prévu le recrutement de 395 apprentis au titre de l’année scolaire 2024-2025 (pour un montant total de 6 M€), dont 111 au sein de la filière SIC.
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p111-t299 pages=111 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2024 | PLF 2025 |
 | --- | --- | --- |
@@ -4286,7 +4177,9 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 
 (en millions d'euros)
 
-<!-- tableau id=p112-t119 pages=111-112 unite="(en millions d'euros)" -->
+<!-- tableau id=p112-t119 pages=111-112 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
 | Socle Exécution 2024 retraitée | 596,82 |
@@ -4354,10 +4247,8 @@ Sous réserve d’affiliation à une mutuelle identifiée par le ministère, ser
 
 - Les « Autres » dépenses pour 0,16 M€ concernent l’effet année pleine de mesures relatives à deux haut-fonctionnaires conseillers de coopération intérieure en ambassade dans le cadre de la politique de rayonnement à l’international du Ministère.
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p113-t540 pages=113 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4383,10 +4274,8 @@ COUTS ENTREE-SORTIE
 
 Les coûts d’entrée peuvent être supérieurs aux coûts de sortie en raison de l’arrivée sur le programme de personnels de grade et d’ancienneté supérieurs à celui des personnels sortants.
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p114-t203 pages=114 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2025 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4433,10 +4322,8 @@ Les mesures nouvelles portées par le ministère de l’Intérieur portent sur l
 
 - La prime de fidélisation territoriale dans la fonction publique de l’État (« Prime 93 ») : le décret n° 20231016 du 2 novembre 2023 rend éligible les inspecteurs et délégués du permis de conduire et de la sécurité routière à laprime de fidélisation territoriale. Ces corps ont bénéficié d’un premier versement en 2024 et bénéficieront d’un second en 2026. Le coût 2025 représente donc une variation négative.
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p115-t382 pages=115 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -4491,7 +4378,7 @@ Suite à un incident d’intégration, le RRF devrait ouvrir au premier semestre
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p117-t683 pages=117 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision › AE | 2024 Prévision › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 et années suivantes › AE | 2026 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4504,7 +4391,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t130 pages=118 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -4523,20 +4410,16 @@ La France devrait alors rejoindre les 4 pays au monde ayant équipé leurs servi
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2024
-
 <!-- tableau id=p119-t198 pages=119 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2024
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 (RAP 2023) | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 y.c. travaux de fin de gestion postérieurs au RAP 2023 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2024 |
 | --- | --- | --- | --- | --- |
 | 1 183 345 152 | 0 | 1 951 242 331 | 984 042 215 | 1 669 568 408 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p119-t314 pages=119 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2024 | CP 2025 › CP demandés sur AE antérieures à 2025 CP PLF CP FdC et AdP | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- |
@@ -4586,10 +4469,8 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2024 est
 
 #### ACTION (40,8 %)
 
-#### 01 – État-major et services centraux
-
 <!-- tableau id=p121-t213 pages=121 -->
-01 – État-major et services centraux
+- **Titre** : 01 – État-major et services centraux
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4706,10 +4587,8 @@ Sur l’action 1, des crédits d’investissement ont été alloués à hauteur 
 
 #### ACTION (24,9 %)
 
-#### 03 – Numérique
-
 <!-- tableau id=p123-t172 pages=123 -->
-03 – Numérique
+- **Titre** : 03 – Numérique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4775,10 +4654,8 @@ Cette rubrique vise à financer des prestations d’accompagnement des fonctions
 
 #### ACTION (4,3 %)
 
-#### 04 – Action sociale et formation
-
 <!-- tableau id=p124-t601 pages=124 -->
-04 – Action sociale et formation
+- **Titre** : 04 – Action sociale et formation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4803,10 +4680,8 @@ Les crédits de l’action 4 « Action sociale et formation » (79,5 M€ en AE 
 
 - les dépenses relatives aux politiques sociales dont la sous-direction de l’action sociale et de l’accompagnement du personnel de la direction des ressources humaines a la responsabilité.
 
-##### 1. Formation, concours et promotion professionnelle (7,7 M€ en AE et CP)
-
 <!-- tableau id=p125-t452 pages=125 -->
-\1. Formation, concours et promotion professionnelle (7,7 M€ en AE et CP)
+- **Titre** : 1. Formation, concours et promotion professionnelle (7,7 M€ en AE et CP)
 
 |  | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Observations | Montant (en CP en €) (3) = (1) x (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -4901,10 +4776,8 @@ Les dépenses du secteur « missions transversales », qui concernent notamment 
 
 #### ACTION (11,4 %)
 
-#### 05 – Affaires immobilières
-
 <!-- tableau id=p128-t261 pages=128 -->
-05 – Affaires immobilières
+- **Titre** : 05 – Affaires immobilières
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4961,10 +4834,8 @@ Les crédits d’investissement (titre 5) de l’action 5 « Affaires immobiliè
 
 #### ACTION (3,9 %)
 
-#### 06 – Affaires juridiques et contentieuses
-
 <!-- tableau id=p129-t602 pages=129 -->
-06 – Affaires juridiques et contentieuses
+- **Titre** : 06 – Affaires juridiques et contentieuses
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5035,10 +4906,8 @@ La DLPAJ continuera d’assurer les dépenses de protection des personnels, admi
 
 #### ACTION (0,1 %)
 
-#### 07 – Cultes et laïcité
-
 <!-- tableau id=p132-t232 pages=132 -->
-07 – Cultes et laïcité
+- **Titre** : 07 – Cultes et laïcité
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5091,10 +4960,8 @@ Ce bureau a une triple mission :
 
 #### ACTION (2,4 %)
 
-#### 08 – Immigration, asile et intégration
-
 <!-- tableau id=p134-t166 pages=134 -->
-08 – Immigration, asile et intégration
+- **Titre** : 08 – Immigration, asile et intégration
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5116,10 +4983,8 @@ L’action 08 « Immigration, asile et intégration », qui regroupe les effecti
 
 #### ACTION (7,1 %)
 
-#### 09 – Sécurité et éducation routières
-
 <!-- tableau id=p134-t486 pages=134 -->
-09 – Sécurité et éducation routières
+- **Titre** : 09 – Sécurité et éducation routières
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5146,10 +5011,8 @@ L’action 09 « Sécurité et éducation routières », qui regroupe notamment 
 
 #### ACTION (3,3 %)
 
-#### 10 – Fonds interministériel de prévention de la délinquance
-
 <!-- tableau id=p135-t172 pages=135 -->
-10 – Fonds interministériel de prévention de la délinquance
+- **Titre** : 10 – Fonds interministériel de prévention de la délinquance
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5218,10 +5081,8 @@ Le financement de ces actions s’élève à 0,7 M€ en AE et en CP pour 2025
 
 #### ACTION (1,7 %)
 
-#### 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés
-
 <!-- tableau id=p137-t407 pages=137 -->
-11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés
+- **Titre** : 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5240,10 +5101,8 @@ Les dépenses de l’action 11 « Équipements de vidéo-protection et de survei
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p138-t199 pages=138 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5264,10 +5123,8 @@ S’agissant de l’ACMOSS, le montant de la subvention pour charges de service 
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p138-t580 pages=138 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5281,10 +5138,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 <!-- p. 139 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p139-t151 pages=139 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -5367,10 +5222,9 @@ Pour 2025, l’ACMOSS axe son activité sur :
 
 - Le déploiement du Réseau Radio du Futur auprès des communautés primo déployées, 23 départements seront ainsi dotés de ces nouvelles technologies.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p141-t442 pages=141 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p141-t442 pages=141 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5401,7 +5255,9 @@ RRF dans le cadre du déploiement des communautés, sur la finalisation de la V1
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p142-t172 pages=142 unite="(en ETPT)" -->
+<!-- tableau id=p142-t172 pages=142 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 76 | 81 |
@@ -5439,10 +5295,9 @@ L’année 2025 devrait être marquée par l’aboutissement de deux projets maj
 
 Par ailleurs, au regard des mesures salariales intervenues ces dernières années et des nouvelles missions confiées au CNAPS, un rebasage de la subvention pour charges de service public est inscrit au PLF 2025 (+1 M€).
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p143-t501 pages=143 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p143-t501 pages=143 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5469,7 +5324,9 @@ En 2025, le montant de la SCSP est revu afin d’assurer la soutenabilité des d
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p144-t316 pages=144 unite="(en ETPT)" -->
+<!-- tableau id=p144-t316 pages=144 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2024 (1) | PLF 2025 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 221 | 217 |

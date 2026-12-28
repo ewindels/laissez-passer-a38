@@ -56,7 +56,7 @@ Rapporteurs
 SOMMAIRE
 
 <!-- tableau id=p003-t178 pages=3 -->
-___
+- **Titre** : ___
 
 |  | Pages |
 | --- | --- |
@@ -249,7 +249,7 @@ Résulte de la combinaison des quatre critères présentés supra un kaléidosco
 CARACTÉRISTIQUES DES PRINCIPAUX PRODUITS D’ÉPARGNE RETRAITE
 
 <!-- tableau id=p012-t160 pages=12 -->
-ANTÉRIEURS À LA LOI PACTE
+- **Titre** : ANTÉRIEURS À LA LOI PACTE
 
 |  | Contrats « article 83 » | Contrats « Madelin » et « Madelin agricole » | PERP | PERCO |
 | --- | --- | --- | --- | --- |
@@ -258,9 +258,9 @@ ANTÉRIEURS À LA LOI PACTE
 | ›› Adhésion | Obligatoire | Facultative | Facultative | Facultative |
 | ››› Dénouement | Rente Déblocage anticipé | Rente Déblocage anticipé | Rente et, sous certaines conditions restrictives, capital Déblocage anticipé | Rente ou capital Déblocage anticipé |
 | ›››› Transférabilité | Vers un autre contrat « article 83 », un contrat « Madelin » ou un PERP | Vers un autre contrat « Madelin », un contrat « article 83 » ou un PERP | Vers un autre PERP | Vers un autre PERCO |
-<!-- /tableau -->
 
-Source : commission des finances, d’après l’étude d’impact du projet de loi relatif à la croissance et à la transformation des entreprises, 20 juin 2018, p. 244.
+- **Source** : commission des finances, d’après l’étude d’impact du projet de loi relatif à la croissance et à la transformation des entreprises, 20 juin 2018, p. 244.
+<!-- /tableau -->
 
 Les principaux contrats individuels pouvaient être souscrits dans un cadre personnel ou professionnel.
 
@@ -361,7 +361,7 @@ Par ailleurs, le PER comprend nécessairement une option de réversion de la ren
 <!-- entete-page: — 18 — -->
 
 <!-- tableau id=p018-t090 pages=18 -->
-NATURE DE LA RENTE VIAGÈRE SELON LE TYPE DE CONTRAT (2022)
+- **Titre** : NATURE DE LA RENTE VIAGÈRE SELON LE TYPE DE CONTRAT (2022)
 
 |  | Rente de base | Réversion |
 | --- | --- | --- |
@@ -477,7 +477,7 @@ Le PER peut prendre la forme d’un PER individuel, d’un PER d’entreprise co
 <!-- entete-page: — 24 — -->
 
 <!-- tableau id=p024-t090 pages=24 -->
-CARACTÉRISTIQUES DES PER COMMERCIALISÉS DEPUIS LE 1ER OCTOBRE 2019
+- **Titre** : CARACTÉRISTIQUES DES PER COMMERCIALISÉS DEPUIS LE 1ER OCTOBRE 2019
 
 | PER individuel | PERECO | PEROB |
 | --- | --- | --- |
@@ -487,9 +487,9 @@ CARACTÉRISTIQUES DES PER COMMERCIALISÉS DEPUIS LE 1ER OCTOBRE 2019
 | ›› Versements volontaires (C1) Versements Transferts (C2 et C3) | Versements volontaires (C1) Versement initial ou périodique de l’employeur (C2) Épargne salariale (C2) Transferts (C3) | Versements volontaires (C1) Épargne salariale (C2) Versements obligatoires (C3) Transferts (tout compartiment) |
 | Capital ou rente (C1 et C2) Dénouement Rente (C3) Déblocage anticipé |  |  |
 | › Transférable vers Transférabilité un autre PER | Transférable vers un autre PER (une fois tous les trois ans) | Transférable vers un autre PER, sous réserve d’avoir quitté l’entreprise pour le C3 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 - Le PER individuel se substitue aux anciens produits destinés aux particuliers et aux travailleurs non-salariés, tels que le contrat de retraite supplémentaire proposé par la Caisse nationale de prévoyance de la fonction publique (Préfon), le PERP et les contrats dits Madelin. La souscription du PER individuel est ouverte à toutes les personnes majeures, sans condition liée à la situation professionnelle. Le PER individuel peut être alimenté par les versements volontaires de l’assuré-souscripteur, par les transferts d’autres produits d’épargne retraite individuels antérieurs à la loi PACTE ou par d’autres PER. De la même manière que le PERECO et le PEROB, les droits acquis sur un PER individuel peuvent être liquidés sous forme de rente ou de capital, à l’exception des droits issus du compartiment n° 3 et provenant de versements obligatoires.
 
@@ -663,8 +663,9 @@ Les données de la DREES ne portent que sur la part des salariés couverts par u
 <!-- p. 37 -->
 <!-- entete-page: — 37 — -->
 
-<!-- tableau id=p037-t160 pages=37 unite="(en milliards d’euros)" -->
-ÉVOLUTION DES ENCOURS DU PER ET DES PRODUITS D’ÉPARGNE RETRAITE (2019-2024)
+<!-- tableau id=p037-t160 pages=37 -->
+- **Titre** : ÉVOLUTION DES ENCOURS DU PER ET DES PRODUITS D’ÉPARGNE RETRAITE (2019-2024)
+- **Unité** : (en milliards d’euros)
 
 |  | 01/10/2019 | 01/01/2020 | 01/04/2020 | 01/07/2020 | 01/10/2020 | 01/01/2021 | 31/03/2021 | 30/06/2021 | 30/09/2021 | 01/01/2022 | 31/03/2022 | 30/06/2022 | 30/09/2022 | 31/12/2022 | 31/03/2023 | 30/06/2023 | 30/09/2023 | 31/12/2023 | 31/03/2024 | Dont transferts au 31/03/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -673,9 +674,9 @@ Les données de la DREES ne portent que sur la part des salariés couverts par u
 | PERECO | 0,0 | 2,5 | 3,7 | 4,8 | 5,6 | 8,0 | 9,7 | 12,6 | 12,8 | 15,0 | 15,2 | 15,4 | 16,7 | 19,2 | 20,2 | 21,8 | 21,8 | 23,4 | 24,7 | 86 % |
 | Total PER | 0,0 | 5,9 | 7,8 | 9,9 | 12,0 | 31,7 | 38,8 | 44,8 | 48,5 | 57,9 | 66,4 | 69,7 | 73,0 | 80,7 | 84,9 | 94,0 | 95,4 | 102,8 | 108,8 | 65 % |
 | Total épargne retraite | n/a | 245,9 | 246,6 | 248,7 | 250,7 | 269,6 | n/a | n/a | 276,8 | 284,5 | 279,4 | 275,9 | 275,5 | 284,4 | 282,4 | 285,4 | 284,9 | 293,2 | 298,3 | s. o. |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses écrites de la direction générale du Trésor.
+- **Source** : commission des finances, d’après les réponses écrites de la direction générale du Trésor.
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: — 38 — -->
@@ -685,7 +686,7 @@ Source : commission des finances, d’après les réponses écrites de la direct
 Les sorties en rente demeurent prédominantes, mais leur poids recule tendanciellement. Elles représentent ainsi 67 % du montant des prestations versées au titre de l’ensemble des produits d’épargne retraite en 2022. La part des sorties sous forme de versement forfaitaire unique (VFU) et sous forme de capital s’établit respectivement à 16 % et 17 %. En revanche, le dénouement des PER commercialisés depuis la loi PACTE, qui garantissent la liberté de choix entre la sortie en rente et la sortie en capital, est marqué par la forte progression des sorties en capital. Près de 37 000 titulaires d’un PER individuel ont ainsi opté pour une sortie en capital en 2022, à hauteur de 32 % du montant des prestations servies cette année-là, contre 16 % des versements réalisés en 2021 (1). Les données communiquées par France Assureurs sur les prestations en phase de liquidation au titre du périmètre des entreprises d’assurance confirment cette appréciation.
 
 <!-- tableau id=p038-t312 pages=38 -->
-RÉPARTITION DES MODALITÉS DE DÉNOUEMENT DU PER (ENTREPRISES D’ASSURANCE)
+- **Titre** : RÉPARTITION DES MODALITÉS DE DÉNOUEMENT DU PER (ENTREPRISES D’ASSURANCE)
 
 |  | Rentes en service | VFU | Sorties en capital |
 | --- | --- | --- | --- |
@@ -694,9 +695,9 @@ RÉPARTITION DES MODALITÉS DE DÉNOUEMENT DU PER (ENTREPRISES D’ASSURANCE)
 | Total PER – 2022 | 60 % | 19 % | 21 % |
 | › PER Individuel | 58 % | 16 % | 25 % |
 | › PERECO et PEROB | 68 % | 31 % | 1 % |
-<!-- /tableau -->
 
-Source : réponses écrites de France Assureurs.
+- **Source** : réponses écrites de France Assureurs.
+<!-- /tableau -->
 
 En revanche, les administrations et les fédérations professionnelles interrogées n’ont pas été en mesure de caractériser avec précision l’utilisation des cas de déblocage anticipé. Les données communiquées aux rapporteurs par la direction générale du Trésor et France Assureurs révèlent une forte augmentation du montant total des rachats en phase de constitution de l’épargne, ces derniers progressant de 79 millions d’euros en 2020 à 907 millions d’euros en 2022 pour l’ensemble des PER. Il est toutefois impossible d’isoler, au sein des sorties effectuées avant l’échéance des contrats, les montants correspondant à des déblocages anticipés stricto sensu des transferts entre PER.
 
@@ -829,8 +830,9 @@ Le PER est un support d’investissement adapté au financement de l’économie
 
 Les acteurs auditionnés par les rapporteurs ont, dans leur grande majorité, souligné que la loi PACTE et la mise en place du PER avaient dynamisé l’épargne des Français au bénéfice du financement de l’économie. L’encours des PER assurantiels était investi dans les entreprises à hauteur de 32 milliards d’euros au 31 décembre 2022, pour un encours total des PER de 80,4 milliards d’euros à la même date. Cette approche ne couvre pas l’ensemble des investissements dans l’économie réelle, les encours du PER étant également investis dans d’autres secteurs de l’économie réelle tels que l’immobilier d’habitation (0,48 milliard d’euros).
 
-<!-- tableau id=p044-t260 pages=44 unite="(en milliards d’euros)" -->
-RÉPARTITION DE L’ENCOURS DES PER ASSURANTIELS AU TITRE DU FINANCEMENT DES ENTREPRISES (31 DÉCEMBRE 2022)
+<!-- tableau id=p044-t260 pages=44 -->
+- **Titre** : RÉPARTITION DE L’ENCOURS DES PER ASSURANTIELS AU TITRE DU FINANCEMENT DES ENTREPRISES (31 DÉCEMBRE 2022)
+- **Unité** : (en milliards d’euros)
 
 |  | Fonds euros | Unités de compte | Ensemble |
 | --- | --- | --- | --- |
@@ -838,9 +840,9 @@ RÉPARTITION DE L’ENCOURS DES PER ASSURANTIELS AU TITRE DU FINANCEMENT DES ENT
 | Dont actions | 3,70 | 11,59 | 15,29 |
 | Dont obligations | 10,16 | 3,24 | 13,41 |
 | Dont immobilier d’entreprise | 1,06 | 2,20 | 3,26 |
-<!-- /tableau -->
 
-Source : réponses écrites de France Assureurs.
+- **Source** : réponses écrites de France Assureurs.
+<!-- /tableau -->
 
 Enfin, la généralisation de la gestion pilotée par défaut permet également d’orienter les épargnants vers des placements dynamiques en dépit, selon l’expression de la direction générale du Trésor, de « l’aversion au risque qui caractérise plus généralement l’allocation de l’épargne en France ». Selon France Assureurs, l’encours des PER individuels de type assurantiel est investi à 51 % dans le cadre d’une gestion pilotée en 2022, contre 18 % pour l’encours des contrats d’assurance vie. Par ailleurs, les encours des PER assurantiels sont investis à 62 % en unités de compte lorsque le titulaire a souscrit à une gestion pilotée, contre 40 % lorsque le titulaire gère lui-même ses placements dans le cadre d’une gestion libre.
 
@@ -957,8 +959,9 @@ Les catégories socioprofessionnelles précitées sont associées à des niveaux
 <!-- p. 49 -->
 <!-- entete-page: — 49 — -->
 
-<!-- tableau id=p049-t093 pages=49 unite="(en pourcentage)" -->
-RÉPARTITION DE LA DÉTENTION D’ACTIFS PATRIMONIAUX NON PROFESSIONNELS SELON LA CATÉGORIE SOCIOPROFESSIONNELLE (2021)
+<!-- tableau id=p049-t093 pages=49 -->
+- **Titre** : RÉPARTITION DE LA DÉTENTION D’ACTIFS PATRIMONIAUX NON PROFESSIONNELS SELON LA CATÉGORIE SOCIOPROFESSIONNELLE (2021)
+- **Unité** : (en pourcentage)
 
 |  | Proportion des ménages | Patrimoine immobilier | Patrimoine financier › Livret réglementé | Patrimoine financier › Livret bancaire | Patrimoine financier › Épargne logement | Patrimoine financier › Assurance vie | Patrimoine financier › Épargne retraite et PEP | Patrimoine financier › Valeurs mobilières | Patrimoine financier › Épargne salariale | Patrimoine financier › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -975,9 +978,9 @@ RÉPARTITION DE LA DÉTENTION D’ACTIFS PATRIMONIAUX NON PROFESSIONNELS SELON L
 | Retraité ancien autre salarié | 27,1 | 63,7 | 78,0 | 5,2 | 23,6 | 42,1 | 8,7 | 11,3 | 3,7 | 84,5 |
 | Autre inactif n’ayant jamais travaillé | 3,8 | 17,7 | 67,1 | 2,4 | 11,6 | 16,9 | 1,7 | 3,4 | 2,0 | 70,9 |
 | Ensemble des ménages | 100 | 61,2 | 83,4 | 6,8 | 30,4 | 40,5 | 16,4 | 16,7 | 14,3 | 89,2 |
-<!-- /tableau -->
 
-Source : INSEE, La composition du patrimoine des ménages évolue peu à la suite de la crise sanitaire, Insee Première, n° 1899, mai 2022, p. 2.
+- **Source** : INSEE, La composition du patrimoine des ménages évolue peu à la suite de la crise sanitaire, Insee Première, n° 1899, mai 2022, p. 2.
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: — 50 — -->
@@ -1142,7 +1145,7 @@ En outre, les plafonds de déductibilité varient selon les garanties. Ils sont 
 FISCALITÉ À L’ENTRÉE DES VERSEMENTS CORRESPONDANT
 
 <!-- tableau id=p059-t096 pages=59 -->
-AUX GARANTIES COMPLÉMENTAIRES RELATIVES AU PER
+- **Titre** : AUX GARANTIES COMPLÉMENTAIRES RELATIVES AU PER
 
 | Garanties complémentaires | + | Public visé | Revenu net global, BIC, BNC et BA › Régime de déductibilité | Revenu net global, BIC, BNC et BA › Enveloppe de déduction maximum |
 | --- | --- | --- | --- | --- |
@@ -1152,9 +1155,9 @@ AUX GARANTIES COMPLÉMENTAIRES RELATIVES AU PER
 | 4 | Prévoyance complémentaire autre que 1 à 3 | Travailleurs non-salariés | Déduction du bénéfice imposable pour les titulaires de BIC et BNC (article 154 bis I al. 3 du CGI) sans possibilité de renoncer à la déduction. Pas de déduction du revenu professionnel imposable pour les titulaires de BA (article 154 bis-O A du CGI). | Concernant le bénéfice imposable (article 154 II 2 du CGI) : somme de 7 % du PASS et de 3,75 % du bénéfice imposable (dans la limite de 3 % de 8 PASS) |
 | 5 | Perte d’emploi | Travailleurs non-salariés |  | Concernant le bénéfice imposable (article 154 II 2 du CGI) : montant le plus élevé entre : 1,875 % du bénéfice imposable (dans la limite de 8 PASS) et 2,5 % du montant annuel du PASS. |
 | 6 | Garantie plancher ou valeur de rachat | Salariés et non salariés | Pas de déduction (articles 163 quinvicies, 154 bis I al 3, 154 bis-O A du CGI) | Sans objet |
-<!-- /tableau -->
 
-Source : commission des finances d’après le code général des impôts (CGI).
+- **Source** : commission des finances d’après le code général des impôts (CGI).
+<!-- /tableau -->
 
 Enfin, conformément aux règles prévues par le droit fiscal français et européen, en tenant compte également des conventions fiscales internationales en vigueur, les contribuables dont le domicile fiscal est situé à l’étranger bénéficient d’un régime spécifique en matière de déductibilité.
 
@@ -1225,7 +1228,7 @@ Nécessairement déduits (voir supra), les versements obligatoires donnent lieu 
 versements volontaires ou d’épargne salariale est soumise au taux de 9,2 %, applicable sur les revenus d’activité, du patrimoine et de placements. Pour 2024, le taux applicable dépend du revenu fiscal de référence 2022.
 
 <!-- tableau id=p063-t137 pages=63 -->
-TAUX DE CSG SELON LE REVENU FISCAL DE RÉFÉRENCE 2022 DU FOYER
+- **Titre** : TAUX DE CSG SELON LE REVENU FISCAL DE RÉFÉRENCE 2022 DU FOYER
 
 | Quotient familial › 1 part › 1,5 part › 2 parts | Revenu fiscal de référence › Taux zéro › Jusqu’à 12 230 € › Jusqu’à 15 495 € › Jusqu’à 18 760 € | Revenu fiscal de référence › Taux réduit de 3,8 % › De 12 231 € à 15 988 € › De 15 496 € à 20 257 € › De 18 761 € à 24 526 € | Revenu fiscal de référence › Taux médian de 6,6 % › De 15 989 € à 24 813 € › De 20 258 € à 31 436 € › De 24 527 € à 38 059 € | Revenu fiscal de référence › Taux normal de 8,3 % › Plus de 24 813 € › Plus de 31 436 € › Plus de 38 059 € |
 | --- | --- | --- | --- | --- |
@@ -1233,9 +1236,9 @@ TAUX DE CSG SELON LE REVENU FISCAL DE RÉFÉRENCE 2022 DU FOYER
 | › 3 parts | Jusqu’à 25 290 € | De 25 291 € à 33 064 € | De 33 065 € à 51 305 € | Plus de 51 305 € |
 | ›› Quart de part supplémentaire | 1 633 € | 1 633 € | 2 134,50 € | 3 312 € |
 | ››› Demi-part supplémentaire | 3 265 € | 3 265 € | 4 269 € | 6 623 € |
-<!-- /tableau -->
 
-Source : Service-Public.fr.
+- **Source** : Service-Public.fr.
+<!-- /tableau -->
 
 Les contribuables exonérés de CSG sont également exonérés de CRDS et de la contribution additionnelle pour l’autonomie (CASA), dont le taux est de 0,3 %, tandis que ceux qui doivent s’acquitter de la CSG à taux réduit sont uniquement exonérés de CASA et doivent payer la CRDS, dont le taux est de 0,5 %.
 
@@ -1449,15 +1452,15 @@ Le caractère rachetable des PER assurantiels est constaté, selon la réponse g
 - lorsque survient un événement permettant le déblocage anticipé des actifs du PER (voir supra), la « simple existence » de l’événement permettant le déblocage suffisant à donner au contrat un caractère rachetable (1).
 
 <!-- tableau id=p072-t211 pages=72 -->
-L’IMPOSITION DES PLANS ÉPARGNE RETRAITE À L’IMPÔT SUR LA FORTUNE IMMOBILIÈRE (IFI)
+- **Titre** : L’IMPOSITION DES PLANS ÉPARGNE RETRAITE À L’IMPÔT SUR LA FORTUNE IMMOBILIÈRE (IFI)
 
 |  | PER compte-titres | PER assurantiel |
 | --- | --- | --- |
 | Critère d’imposition | Imposable dès lors que les contrats contiennent des actifs immobiliers imposables | Imposable dès lors que le contrat est considéré comme rachetable (à compter de la date de liquidation, de l’atteinte de l’âge d’ouverture du droit à pension de retraite ou de la survenance d’un évènement permettant le déblocage anticipé du contrat) |
 | › Critère d’assiette | Fraction de la valeur correspondant à des actifs imposables | Fraction de la valeur de rachat représentative des unités de comptes constituées d’actifs immobiliers imposables |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 # c. L’imposition au titre des successions bénéficie d’un régime dérogatoire uniquement pour les PER de type assurantiel
 
@@ -1520,7 +1523,7 @@ décès de l’assuré par le bénéficiaire à titre gratuit pour le service d�
 <!-- entete-page: — 76 — -->
 
 <!-- tableau id=p076-t148 pages=76 -->
-LA FISCALITÉ DU PER À LA TRANSMISSION
+- **Titre** : LA FISCALITÉ DU PER À LA TRANSMISSION
 
 | Fiscalité du PER en cas de décès | + | Conjoint survivant, partenaire de Pacs ou, sous certaines conditions, les frères et sœurs vivant ensemble | Parents en ligne directe | Autres bénéficiaires |
 | --- | --- | --- | --- | --- |
@@ -1532,9 +1535,9 @@ LA FISCALITÉ DU PER À LA TRANSMISSION
 | ›› | Décès après 70 ans |  | Abattement global dans la limite de 30 500 euros tous contrats confondus et pour l’ensemble des bénéficiaires (article 757 B du CGI). Au-delà, les sommes transmises sont soumises aux droits de succession. |  |
 | ››› En phase de réversion de la rente | Décès avant 70 ans | Exonération (article 796-0 bis du CGI et article 796-0 ter du CGI) | Exonération si la réversion de la rente a fait l’objet d’un choix de l’assuré préalablement à son décès | Droits prélevés après application d’un abattement de 152 500 euros par bénéficiaire. La fraction taxable de la part de chaque bénéficiaire est soumise à un prélèvement au taux de 20 % jusqu’à 700 000 euros et au taux de 31,25 % au-delà (article 990 I du CGI) Exonération du prélèvement sur le capital versé au(x) bénéficiaire(s) si les conditions suivantes sont respectées : versement de primes régulièrement échelonnées dans leur montant et leur périodicité pendant une durée d’au moins quinze ans. |
 | ›››› | Décès après 70 ans |  |  | Abattement global dans la limite de 30 500 euros tous contrats confondus et pour l’ensemble des bénéficiaires (article 757 B du CGI). Au-delà, les sommes transmises sont soumises aux droits de succession. |
-<!-- /tableau -->
 
-Source : commission des finances d’après le code général des impôts (CGI).
+- **Source** : commission des finances d’après le code général des impôts (CGI).
+<!-- /tableau -->
 
 <!-- p. 77 -->
 <!-- entete-page: — 77 — -->
@@ -1553,7 +1556,7 @@ L’application du régime des rentes viagères à titre onéreux aux sorties en
 COMPARAISON DE L’IMPOSITION DES REVENUS ISSUS DES VERSEMENTS VOLONTAIRES
 
 <!-- tableau id=p078-t096 pages=78 -->
-EFFECTUÉS SUR UN PER OU UN CONTRAT D’ASSURANCE VIE
+- **Titre** : EFFECTUÉS SUR UN PER OU UN CONTRAT D’ASSURANCE VIE
 
 | Entrée (phase de constitution des droits) | Entrée (phase de constitution des droits) | Entrée (phase de constitution des droits) | Entrée (phase de constitution des droits) | Versements volontaires du PER | Versements volontaires du PER | Versements sur un contrat d’assurance vie souscrit après le 1er janvier 1983 et pour les primes correspondant à des versements effectués après le 27 septembre 2017 (1) | Versements sur un contrat d’assurance vie souscrit après le 1er janvier 1983 et pour les primes correspondant à des versements effectués après le 27 septembre 2017 (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1568,9 +1571,9 @@ EFFECTUÉS SUR UN PER OU UN CONTRAT D’ASSURANCE VIE
 | ›››››› |  |  | Produits | Prélèvements sociaux sur les revenus du patrimoine et produits de placement |  |  |  |
 | ››››› Sortie en rente (phase de restitution des droits) |  | IR |  | Régime des rentes viagères à titre gratuit (imposition au barème après abattement de 10 %) | Régime des rentes viagères à titre onéreux (2) | Application du régime des RVTO (la part imposable de la rente dépend de l’âge de l’assuré au moment du déclenchement de la rente : 70 % pour les moins de 50 ans, 50 % entre 50 et 59 ans, 40 % entre 60 et 69 ans et 30 % au-delà). |  |
 | ››››› |  | PS |  | Prélèvements sociaux sur les revenus du patrimoine et produits de placement sur assiette RVTO | Prélèvements sociaux sur les revenus du patrimoine sur assiette RVTO | Prélèvements sociaux au taux de 17,2 % (calculés sur la fraction imposable de la rente) |  |
-<!-- /tableau -->
 
-Source : commission des finances d’après le code général des impôts.
+- **Source** : commission des finances d’après le code général des impôts.
+<!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: — 79 — -->
@@ -1578,7 +1581,7 @@ Source : commission des finances d’après le code général des impôts.
 COMPARAISON DE L’IMPOSITION DES REVENUS ISSUS DES VERSEMENTS VOLONTAIRES
 
 <!-- tableau id=p079-t092 pages=79 -->
-EFFECTUÉS SUR UN PER ET SUR UN PLAN D’ÉPARGNE EN ACTIONS
+- **Titre** : EFFECTUÉS SUR UN PER ET SUR UN PLAN D’ÉPARGNE EN ACTIONS
 
 | Entrée (phase de constitution des droits) | Entrée (phase de constitution des droits) | Entrée (phase de constitution des droits) | Entrée (phase de constitution des droits) | Versements volontaires du PER | Versements volontaires du PER | Versements volontaires du PEA | Versements volontaires du PEA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1629,7 +1632,7 @@ Comparativement à l’assurance vie, la fiscalité du PER à la transmission es
 TABLEAU COMPARATIF DE LA FISCALITÉ DE L’ASSURANCE VIE
 
 <!-- tableau id=p081-t096 pages=81 -->
-ET DU PER À LA TRANSMISSION
+- **Titre** : ET DU PER À LA TRANSMISSION
 
 | Fiscalité à la transmission | + | Assurance vie (contrats souscrits à partir du 20 novembre 1991 et pour les primes versées à partir du 13 octobre 1998) (1) | Assurance vie (contrats souscrits à partir du 20 novembre 1991 et pour les primes versées à partir du 13 octobre 1998) (1) | PER compte-titres | PER compte-titres | PER assurantiel | PER assurantiel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1698,7 +1701,7 @@ En outre, l’exonération de forfait social prévue pour les entreprises de moi
 L’APPLICATION DU FORFAIT SOCIAL AUX VERSEMENTS VOLONTAIRES DES
 
 <!-- tableau id=p084-t261 pages=84 -->
-EMPLOYEURS
+- **Titre** : EMPLOYEURS
 
 | Forfait social au 1er janvier 2024 | + | Entreprise de moins de 50 salariés | Entreprise de 50 à 250 salariés | Entreprise de 250 salariés et plus |
 | --- | --- | --- | --- | --- |
@@ -1709,9 +1712,9 @@ EMPLOYEURS
 | ›››› Abondement | Sur un fonds actionnariat salarié (6) | Exonération | 10 % (7) |  |
 | ›››› | Autres investissements |  | 16 ou 20 % |  |
 | Le seuil d’assujettissement au forfait social pour les entreprises appartenant à une UES s’apprécie au niveau de l’effectif de l’UES, sauf pour l’intéressement pour lequel le seuil d’assujettissement à retenir est l’effectif de l’entreprise. |  |  |  |  |
-<!-- /tableau -->
 
-Source : Natixis.
+- **Source** : Natixis.
+<!-- /tableau -->
 
 (1) Défini à l’article L. 137-16 du code de la sécurité sociale, le forfait social au taux minoré de 16 % continue à bénéficier aux anciens PERCO à compter du 1er octobre 2022, dès lors que le pourcentage de titres PEA-PME dans l’allocation est au moins égal à 10 %. (2) Dans le cas des primes d’intéressement, l’exonération de forfait social est également appliquée aux entreprises employant au moins 50 et moins de 250 salariés. (3) Sauf pour les entreprises appartenant à une Unité Économique et Sociale (UES) de plus de 50 salariés. (4) Par tolérance, toutes les entreprises de moins de 250 salariés parties prenantes ou non d’une UES de plus de 250 salariés bénéficient de la suppression du forfait social. (5) Un employeur peut choisir de verser un abondement à ses salariés sur l’investissement de leur prime d’intéressement ou de participation, dès lors que celui-ci est prévu au règlement du plan d’épargne salariale. (6) Investissement en actions ou parts de fonds commun de placement d’entreprise (FCPE) relevant de l’article L. 214-165 du CMF du salarié. FCPE investi en actions ou certificats d’investissement émis par l’entreprise ou par une entreprise incluse dans le même périmètre de consolidation. (7) Depuis 2021, le forfait social au taux de 10 % est applicable au versement unilatéral de l’employeur destiné à l’acquisition de titres de l’entreprise ou d’une entreprise liée, lorsqu’il respecte les conditions suivantes : le versement unilatéral de l’employeur bénéficie à l’ensemble des adhérents au plan et le montant annuel
 
@@ -1721,15 +1724,15 @@ Source : Natixis.
 LE CADRE SOCIO-FISCAL DES VERSEMENTS DE L’EMPLOYEUR
 
 <!-- tableau id=p085-t096 pages=85 -->
-SUR UN PLAN D’ÉPARGNE SALARIALE OU RETRAITE
+- **Titre** : SUR UN PLAN D’ÉPARGNE SALARIALE OU RETRAITE
 
 | Type de versement | Régime social | Régime fiscal |
 | --- | --- | --- |
 | Participation Intéressement Abondement | Exonération des cotisations sociales Application du forfait social CSG/CRDS à charge des bénéficiaires | Exonération de taxes (apprentissage) et participations (formation continue, construction) Application de la taxe sur les salaires le cas échéant Déduction des bases retenues pour l’assiette de l’impôt sur les sociétés ou de l’impôt sur le revenu |
 | › Versements obligatoires (PEROB) | Exonération des cotisations sociales de la part patronale dans la limite de 5 % de la rémunération annuelle brute plafonnée à 5 PASS Application du forfait social sur la partie exonérée de cotisation sociale (20 % réduit à 16 % sous conditions) CSG/CRDS à charge des bénéficiaires | Déduction des bases imposables de l’impôt sur les sociétés de la part patronale des versements obligatoires Exonération d’IR pour le bénéficiaire dans la limite de 8 % de la rémunération annuelle brute plafonnée à 8 PASS (part patronale non imposable, la part salariale est déductible du salaire) |
-<!-- /tableau -->
 
-Source : Natixis.
+- **Source** : Natixis.
+<!-- /tableau -->
 
 total de ce versement n’excède pas 2 % du PASS. Ce versement unilatéral est pris en compte pour apprécier le plafond d’abondement global (versement unilatéral et abondement complétant le versement du salarié) de 8 % du PASS majoré de 80 %.
 
@@ -2016,7 +2019,7 @@ Les sommes investies dans un PEE peuvent toutefois être liquidées avant l’ex
 10 février 2023 relatif au partage de la valeur au sein de l’entreprise (1), dont les stipulations ont été transposées par voie réglementaire (2).
 
 <!-- tableau id=p101-t125 pages=101 -->
-COMPARAISON DES CAS DE DÉBLOCAGE ANTICIPÉ DU PER ET DU PEE
+- **Titre** : COMPARAISON DES CAS DE DÉBLOCAGE ANTICIPÉ DU PER ET DU PEE
 
 | Cas de déblocage anticipé | PER | PEE |
 | --- | --- | --- |
@@ -2035,9 +2038,9 @@ COMPARAISON DES CAS DE DÉBLOCAGE ANTICIPÉ DU PER ET DU PEE
 | ››› Dépenses liées à la rénovation énergétique de la résidence principale | Non | Oui |
 | ››› Dépenses engagées par l’intéressé, son conjoint ou partenaire de PACS en tant que proche aidant | Non | Oui |
 | ›› Acquisition d’un véhicule « propre », neuf ou d’occasion | Non | Oui |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les cas de déblocage anticipé répertoriés à l’article R. 3324-22 du code du travail et à l’article L. 224-4 du code monétaire et financier.
+- **Source** : commission des finances, d’après les cas de déblocage anticipé répertoriés à l’article R. 3324-22 du code du travail et à l’article L. 224-4 du code monétaire et financier.
+<!-- /tableau -->
 
 Le rapporteur M. Charles de Courson estime que l’alignement des cas de déblocage anticipé du PER sur ceux du PEE participerait de l’attractivité du premier tout en renforçant la cohérence du paysage des produits d’épargne susceptibles d’être mobilisés aux fins de préparation de la retraite. L’ensemble des cas de déblocage anticipé du PEE répond à des motifs d’intérêt général, tels que la création d’entreprise ou la prise en charge des dépenses engagées en tant que proche aidant, dont il est regrettable de priver les titulaires d’un PER. Ces derniers sont les plus à même de décider de l’allocation de leur épargne au regard des contraintes, des aléas et des projets de la vie quotidienne.
 
@@ -2567,7 +2570,7 @@ L’instabilité et la complexité du forfait social – qui ne s’applique pas
 <!-- entete-page: — 134 — -->
 
 <!-- tableau id=p134-t087 pages=134 -->
-SYNTHÈSE DES TAUX ET ASSIETTES DU FORFAIT SOCIAL
+- **Titre** : SYNTHÈSE DES TAUX ET ASSIETTES DU FORFAIT SOCIAL
 
 | Redevables et assiette | Taux |
 | --- | --- |
@@ -2577,9 +2580,9 @@ SYNTHÈSE DES TAUX ET ASSIETTES DU FORFAIT SOCIAL
 | › Pour l’ensemble des entreprises et pour les contributions des employeurs au titre des prestations complémentaires de prévoyance versées au bénéfice de leurs salariés, anciens salariés et de leurs ayants droit | Taux réduit de 8 % |
 | ›› Pour les entreprises dont le nombre de salariés est compris entre 50 et 250 et pour les sommes réparties au titre d’un accord d’intéressement | Taux de 0 % |
 | › Pour les entreprises de moins de 50 salariés et pour les sommes réparties au titre d’un accord d’intéressement ainsi qu’au titre de l’investissement dans un plan d’épargne salariale | Taux de 0 % |
-<!-- /tableau -->
 
-Source : rapport d’information n° 1538 de la commission des finances déposé en conclusion d’une mission d’information sur les différentiels de fiscalité entre entreprises (M. Éric Coquerel et M. Jean-René Cazeneuve).
+- **Source** : rapport d’information n° 1538 de la commission des finances déposé en conclusion d’une mission d’information sur les différentiels de fiscalité entre entreprises (M. Éric Coquerel et M. Jean-René Cazeneuve).
+<!-- /tableau -->
 
 D’une part, les différences de taux constatées peuvent être lues à l’aune des objectifs poursuivis. Ainsi, l’exonération de forfait social sur les versements effectués sur un PER d’entreprise collectif vise à inciter les petites entreprises dans lesquels ces dispositifs sont un peu moins diffusés à abonder ce type de contrat, tandis que le taux de réduit de 16 % vise à inciter les versements au sein des PME. En outre, une extension de certaines mesures dérogatoires aurait un coût important. Cela serait le cas notamment d’une exonération de l’ensemble des versements de l’employeur liés à la participation et à l’abondement obligatoire, en plus de l’intéressement qui en bénéficie déjà, dans les entreprises de moins de 250 salariés (1). Or, le forfait social finance la branche vieillesse du régime général, actuellement en déficit.
 

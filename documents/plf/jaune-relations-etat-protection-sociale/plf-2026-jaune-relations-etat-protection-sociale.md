@@ -30,7 +30,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 3 -->
 
 ## Sommaire
 
@@ -64,7 +63,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 4 -->
 
 # Introduction
 
@@ -88,7 +86,6 @@ Le champ de la protection sociale doit être distingué des administrations de s
 
 <!-- p. 5 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 5 -->
 
 Schéma 1 : Acteurs institutionnels au sens des comptes nationaux assumant des opérations de protection sociale
 
@@ -108,7 +105,6 @@ Ils présentent les dépenses, les recettes et le solde financier des comptes de
 
 <!-- p. 6 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 6 -->
 
 Schéma 2 : Illustration des différences de champs entre comptes de la protection sociale, comptes des administrations de sécurité sociale et comptes de la sécurité sociale
 
@@ -132,13 +128,11 @@ Le document comporte trois parties :
 
 <!-- p. 7 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 7 -->
 
 -La troisième rappelle les obligations de l’État à l’égard de la sécurité sociale, les replace dans une perspective historique et précise la situation des relations État - sécurité sociale au 31 décembre 2024.
 
 <!-- p. 8 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 8 -->
 
 # 1. Typologie des relations financières entre l’État et la protection sociale
 
@@ -161,7 +155,7 @@ En outre, l’État intervient également en accordant des garanties financière
 Hors garanties financières apportées par l’État, les flux financiers entre l’État et la protection sociale devraient ainsi représenter un total de 411,6 Md€ en PLF 2026.
 
 <!-- tableau id=p008-t527 pages=8 -->
-Tableau 1 : Synthèse des relations financières entre l’État et la protection sociale (hors garanties apportées à certains régimes)
+- **Titre** : Tableau 1 : Synthèse des relations financières entre l’État et la protection sociale (hors garanties apportées à certains régimes)
 
 | En Md€ | Exécution 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- |
@@ -175,7 +169,6 @@ Tableau 1 : Synthèse des relations financières entre l’État et la protectio
 
 <!-- p. 9 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 9 -->
 
 Schéma 3 : Typologie des relations financières entre l’État et la protection sociale en PLF 2026
 
@@ -191,7 +184,6 @@ Le montant des dépenses de titre 2 du budget général de l’État en PLF 2026
 
 <!-- p. 10 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 10 -->
 
 -S’agissant du risque vieillesse, le budget général de l’État retrace les cotisations salariales et les contributions employeur au compte d’affectation spéciale « Pensions » pour les pensions de ses personnels titulaires (fonctionnaires civils et militaires). Le budget de l’État porte en outre, depuis 2005, les cotisations au titre du régime de Retraite additionnelle de la fonction publique (RAFP). Enfin, l’État cotise au régime général pour la retraite des personnels non titulaires et à Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (IRCANTEC) au titre de leur régime complémentaire. Tableau 2 : Protection sociale des fonctionnaires et agents publics
 
@@ -220,10 +212,9 @@ IRCANTEC = Institution de retraite complémentaire des agents non titulaires de 
 
 <!-- p. 11 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 11 -->
 
 <!-- tableau id=p011-t108 pages=11 -->
-Tableau 3 : Cotisations sociales de l’État employeur (en M€)
+- **Titre** : Tableau 3 : Cotisations sociales de l’État employeur (en M€)
 
 | Charges sociales de l'Etat-employeur Exécution › Programmes (en M€) 2024 | LFI › 2025 | PLF › 2026 |
 | --- | --- | --- |
@@ -258,13 +249,12 @@ Tableau 3 : Cotisations sociales de l’État employeur (en M€)
 | TOTAL y compris affiliation au RG des COSPJ 62 028 | 64 669 | 66 493 |
 | [Hors-total] Participation employeur aux cotisations des agents de l'Etat aux organismes complémentaires (Protection Tous programmes - sociale complémentaire) avec titre 2 | 125 | 565 |
 | Total y compris PSC 62 028 | 64 794 | 67 058 |
-<!-- /tableau -->
 
-Note de lecture : par rapport aux précédentes versions de ce document, le champ de la ligne « Autres indemnités maladie-invalidité : prestation de l’employeur (congé de longue durée) » a été affiné méthodologiquement.
+- **Lecture** : par rapport aux précédentes versions de ce document, le champ de la ligne « Autres indemnités maladie-invalidité : prestation de l’employeur (congé de longue durée) » a été affiné méthodologiquement.
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 12 -->
 
 ### Précisions concernant l’affiliation au régime général des COSP de la justice
 
@@ -284,7 +274,6 @@ Suite à la crise sanitaire, les années 2020 à 2022 avaient été marquées pa
 
 <!-- p. 13 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 13 -->
 
 Ces exonérations sont très largement compensées à la sécurité sociale et aux organismes du champ hors-ROBSS, selon deux modalités principales.
 
@@ -308,7 +297,6 @@ De 1994 à 2006, le financement des premières moutures d’allègements génér
 
 <!-- p. 14 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 14 -->
 
 Si, depuis 2011, les allègements généraux sont compensés « pour solde de tout compte » par affectation de TVA, la majorité des exonérations ciblées6 de cotisations et contributions sociales sont, elles, désormais, compensées par crédits budgétaires conformément au principe de compensation intégrale.
 
@@ -324,10 +312,9 @@ Au total, les crédits budgétaires prévus en compensation des exonérations ci
 
 <!-- p. 15 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 15 -->
 
 <!-- tableau id=p015-t105 pages=15 -->
-Tableau 4 : Compensation d’exonérations ciblées (en M€) - par ciblage
+- **Titre** : Tableau 4 : Compensation d’exonérations ciblées (en M€) - par ciblage
 
 | Dispositif | Exécuté 2024* ROBSS Hors ROBSS Total | Exécuté 2024* ROBSS Hors ROBSS Total | Exécuté 2024* ROBSS Hors ROBSS Total | LFI 2025** ROBSS Hors ROBSS Total | LFI 2025** ROBSS Hors ROBSS Total | LFI 2025** ROBSS Hors ROBSS Total | PLF 2026*** ROBSS Hors ROBSS Total | PLF 2026*** ROBSS Hors ROBSS Total | PLF 2026*** ROBSS Hors ROBSS Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -366,10 +353,9 @@ Tableau 4 : Compensation d’exonérations ciblées (en M€) - par ciblage
 
 <!-- p. 16 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 16 -->
 
 <!-- tableau id=p016-t092 pages=16 -->
-Tableau 4 bis : Compensation d’exonérations ciblées (en M€) - par mission budgétaire
+- **Titre** : Tableau 4 bis : Compensation d’exonérations ciblées (en M€) - par mission budgétaire
 
 | Dispositif | Exécuté 2024* ROBSS Hors ROBSS Total | Exécuté 2024* ROBSS Hors ROBSS Total | Exécuté 2024* ROBSS Hors ROBSS Total | LFI 2025** ROBSS Hors ROBSS Total | LFI 2025** ROBSS Hors ROBSS Total | LFI 2025** ROBSS Hors ROBSS Total | PLF 2026*** ROBSS Hors ROBSS Total | PLF 2026*** ROBSS Hors ROBSS Total | PLF 2026*** ROBSS Hors ROBSS Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,7 +400,6 @@ R24 H24 T24 R25 H25 T25 R26 H26 T26 * Exécuté 2024, y compris opérations de r
 
 <!-- p. 17 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 17 -->
 
 Les exonérations ciblées sont principalement compensées aujourd’hui sur les crédits de la mission Travail et emploi, les missions Outre-mer et Agriculture, alimentation, forêts et affaires rurales complétant pour l’essentiel le panorama. En volume, hors déduction forfaitaire sur les heures supplémentaires et complémentaires, la plus grande part correspond à des mesures ciblées sur un secteur économique, devant les mesures ciblées sur un public spécifique et celles à zonage géographique.
 
@@ -422,7 +407,6 @@ Schéma 4 : Typologie des compensations de l’État au titre des compensations 
 
 <!-- p. 18 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 18 -->
 
 Schéma 5 : Évolution du mode de compensation des exonérations ciblées aux régimes de protection sociale depuis 2014 ( M€)
 
@@ -430,14 +414,13 @@ Précision méthodologique : Le périmètre retenu ici est celui des compensatio
 
 <!-- p. 19 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 19 -->
 
 # iii. L’État finance des prestations de protection sociale
 
 45,8 Md€ de crédits budgétaires sont prévus en PLF 2026 au titre des prestations de protection sociale financées par l’État et versées pour son compte par des organismes de sécurité sociale.
 
 <!-- tableau id=p019-t188 pages=19 -->
-Tableau 5 : Contributions budgétaires de l’État au financement des prestations de protection sociale (en M€)
+- **Titre** : Tableau 5 : Contributions budgétaires de l’État au financement des prestations de protection sociale (en M€)
 
 | Programme | Dispositif | Exécution 2024* | LFI 2025** | PLF 2026*** |
 | --- | --- | --- | --- | --- |
@@ -465,12 +448,11 @@ Tableau 5 : Contributions budgétaires de l’État au financement des prestatio
 | 149 | Indemnité viagère de départ | 6 | 4 | 1 |
 | Total |  | 45 777 | 46 899 | 45 760 |
 
-* Exécuté 2024, y compris opérations de régularisation et d’apurement de dettes et créances ** Montant des crédits LFI 2025 (avant application de la réserve de précaution, avant mouvements, ouvertures et annulations en gestion) *** Budgétisation 2026 fondée sur la prévision ACOSS de juin 2025, sous réserve de modification de répartition après actualisation des prévisions
+- **Note** : * Exécuté 2024, y compris opérations de régularisation et d’apurement de dettes et créances ** Montant des crédits LFI 2025 (avant application de la réserve de précaution, avant mouvements, ouvertures et annulations en gestion) *** Budgétisation 2026 fondée sur la prévision ACOSS de juin 2025, sous réserve de modification de répartition après actualisation des prévisions
 <!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 20 -->
 
 Note de lecture : Les données peuvent diverger avec les annexes du PLFSS. En effet, dans l’annexe, sont présentés les versements aux ménages des principales prestations tandis que le présent document regroupe les crédits budgétaires couvrant le coût de l’ensemble des prestations entrant dans le champ de la protection sociale. Par exemple, pour les aides au logement, le présent document regroupe la contribution du programme 109 du ministère chargé du logement au FNAL, mais non les autres recettes affectées au FNAL (jusqu’à leur rebudgétisation en PLF 2025) qui concourent également au financement des aides au logement.
 
@@ -490,10 +472,9 @@ Depuis 2025, le nouveau schéma de financement prévu au 3° de l’article L. 1
 
 <!-- p. 21 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 21 -->
 
 <!-- tableau id=p021-t103 pages=21 -->
-Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€)
+- **Titre** : Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€)
 
 | Subventions directes de l'État à certains régimes de sécurité sociale › Mission / Programme / Dispositif | Subventions directes de l'État à certains régimes de sécurité sociale › Exécuté 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- |
@@ -515,11 +496,11 @@ Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€
 | › Caisse nationale militaire de sécurité sociale | 4 | 5 | 5 |
 | Total des subventions directes | 868 | 937 | 980 |
 
-* Transfert de la mission Culture vers la mission RSR en 2024 ** En compensation de la suppression d'une l'affectation de fiscalité de 0,5% du produit de l'accise sur les tabacs en 2025
+- **Note** : * Transfert de la mission Culture vers la mission RSR en 2024 ** En compensation de la suppression d'une l'affectation de fiscalité de 0,5% du produit de l'accise sur les tabacs en 2025
 <!-- /tableau -->
 
 <!-- tableau id=p021-t356 pages=21 -->
-Versement prévu au 8° de l’article L. 241-3 du code de la sécurité sociale, de l'État au régime général (CNAV), en compensation de la fonction d’équilibreur en dernier ressort de certains régimes qui lui est confié depuis le 1er janvier 2025 par le 3° de l’article L. 134-3 du code de la sécurité sociale
+- **Titre** : Versement prévu au 8° de l’article L. 241-3 du code de la sécurité sociale, de l'État au régime général (CNAV), en compensation de la fonction d’équilibreur en dernier ressort de certains régimes qui lui est confié depuis le 1er janvier 2025 par le 3° de l’article L. 134-3 du code de la sécurité sociale
 
 | Mission / Programme / Dispositif | Exécuté 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- |
@@ -542,7 +523,6 @@ Note de lecture : Le total peut diverger avec l’annexe 3 du PLFSS du fait des 
 
 <!-- p. 22 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 22 -->
 
 # v. Les organismes de sécurité sociale perçoivent le produit d’impôts et taxes
 
@@ -566,10 +546,9 @@ Les prévisions de recettes pour 2026 s’appuient sur une légère hausse du pr
 
 <!-- p. 23 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 23 -->
 
 <!-- tableau id=p023-t106 pages=23 -->
-Tableau 7 : Récapitulatif des impôts et taxes affectés aux organismes de sécurité sociale ( M€)
+- **Titre** : Tableau 7 : Récapitulatif des impôts et taxes affectés aux organismes de sécurité sociale ( M€)
 
 | Taxe | Exécution 2024 (brute) | Prévision d'exécution 2025 (brute) | Prévision 2026 (brute) |
 | --- | --- | --- | --- |
@@ -620,22 +599,20 @@ Il faut toutefois noter que la plupart des engagements n’entraînent a priori 
 
 <!-- p. 24 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 24 -->
 
 <!-- tableau id=p024-t104 pages=24 -->
-Tableau 8 : Garanties financières apportées par l’État aux régimes de protection sociale
+- **Titre** : Tableau 8 : Garanties financières apportées par l’État aux régimes de protection sociale
 
 | Objet de la garantie › Montant de la garantie | Régime d'assurance chômage (Unédic) › Garantie des emprunts contractés par l'UNEDIC aux cours des années suivantes de 2011 à 2022 en principal et en intérêts. › Encours en principal au 31/12/2014 : 18,5 Md € Encours en principal au 31/12/2015 : 21,8 Md € Plafond d'émission (en principal) : - 7,5 Md € pour 2011 - 7 Md € pour 2012 - 5 Md € pour 2013 - 8 Md € pour 2014 - 6 Md € pour 2015 - 5 Md € pour 2016 - 5 Md € pour 2017 - 4,5 Md € pour 2018 - 2,5 Md € pour 2019 - 15 Md € pour 2020 (LFR 3) - 10 Md € pour 2021 - 6,25 Md€ pour 2022 - 1 Md€ pour 2023 -1 Md€ pour 2024 -4 Md€ pour 2025 › -10 Md€ pour 2026 | Caisse nationale des industries électriques et gazières (CNIEG) › Garantie de l'Etat dont bénéficie la caisse nationale des industries électriques et gazières (CNIEG) pour le service des prestations d'assurance vieillesse des IEG ne relevant pas du champ des conventions financières avec le régime général de sécurité sociale et les fédérations d'institutions de retraite complémentaire. › Contre garanties des producteurs d'électricité et de gaz (dont EDF). | Caisse Nationale d'Assurance Vieillesse (CNAV) › Garantie de l'Etat accordée à la CNAVTS pour le versement annuel de la fraction de la soulte due par la CNIEG (soulte IEG à la CNAV instituée par l'article 19-3° de la loi n°2004-803 du 9 août 2004 relative au service public de l'électricité et du gaz et aux entreprises électriques et gazières). › A compter de 2005, et au titre de la soulte du régime des industries électriques et gazières, versements annuels de 287M€ actualisés de l'inflation. | Société de Gestion du Financement et de la Garantie de l'Accession Sociale à la propriété (SG FGAS) › A compter du 1er janvier 2006, la garantie de l'Etat est accordée aux prêts consentis pour la construction, l'acquisition ou l'amélioration d'immeubles à usage principal d'habitation, destinés à l'accession sociale à la propriété. › Prêts PAS, PTZ et Eco-PTZ : - Encours garanti de 57 Md € au 31/12/2024. |
 | --- | --- | --- | --- | --- |
 | Crédits PLF 2026 | n.m. | n.m. | n.m. | 21 M€ |
 | › Durée de la garantie Textes institutifs | Jusqu'au remboursement des émissions obligataires. - Article 97 de la loi n°2010-1658 du 29 décembre 2010 de finances rectificative pour 2010 - Article 85 de la loi n°2011-1978 du 28 décembre 2011 de finances rectificative pour 2011 - Article 80 de la loi n°2012-1510 du 29 décembre 2012 de finances rectificative pour 2012 - Article 75 de la loi n°2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 - Article 111 de la loi n°2014-1655 du 29 décembre 2014 de finances rectificative pour 2014 - Article 105 de la loi n°2015-1786 du 29 décembre 2015 de finances rectificative pour 2015 - Article 122 de la loi n°2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 … Article 183 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 Article 149 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 | Jusqu'à l'extinction des ayants-droits actuels pour les périodes validées avant le 31-12-2004. Article 22 de la loi n°2004-803 du 9 août 2004 relative au secteur public de l'électricité et du gaz et aux entreprises électriques et gazières. Disposition validée par l'article 103 de la loi n°2004-1485 du 30 décembre 2004 de finances rectificative pour 2004. | Dix-neuf ans soit la durée de versement de la soulte consistant en des versements annuels de 2005 à 2024. Article 110 de la loi n°2004-1485 du 30 décembre 2004 de finances rectificative pour 2004, conformément à l'article 56 de la loi n° 2004-1370 du 20 décembre 2004 (LFSS pour 2005). | Non limitée. - Article 34 de la loi n°2005-1719 du 30 décembre 2005 de finances pour 2006 - Article 99 de la loi n°2008-1425 du 27 décembre 3008 de finances pour 2009 - Article 90 de la loi n°2010-1657 du 29 décembre 2010 de finances pour 2011 |
-<!-- /tableau -->
 
-Note : Depuis 2025, la garantie à la CNAV(TS) n’est plus répertoriée, suite au versement de la dernière soulte en 2024.
+- **Note** : Depuis 2025, la garantie à la CNAV(TS) n’est plus répertoriée, suite au versement de la dernière soulte en 2024.
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 25 -->
 
 # 2. Les dépenses de protection sociale dans le budget de l’État
 
@@ -652,7 +629,7 @@ Le remboursement de l’État à la sécurité sociale des dépenses engagées a
 La part des recettes reversées à la Sécurité sociale au titre du Ségur investissement représente 15,2 % du montant de l’enveloppe de la Facilité pour la Reprise et la Résilience (FRR) allouée à la France fin 2021, soit 5,7 Md€. Les recettes FRR sont versées au budget de l’État qui les reverse partiellement à la Sécurité sociale de sorte à compenser la majeure partie des 6 Md€ prévus dans le cadre du plan France Relance pour soutenir l’investissement dans les établissements de santé, les établissements médico-sociaux et le numérique en santé. Réalisé en 2021 par affectation d’une fraction de TVA à hauteur de 765 M€, ce reversement transite, depuis 2022, par crédits budgétaires sur le programme 379. La chronique de reversement des fonds européens sur la période 2021-2026 fait l’objet d’une convention entre les ministères économiques et financiers et les ministères chargés des affaires sociales et a été redéfinie pour mieux correspondre au rythme de décaissement des crédits par les payeurs finaux. Pour 2026 et conformément à la chronique de reversement révisée, 242 M€ seront reversés à la sécurité sociale au titre du Ségur investissement.
 
 <!-- tableau id=p025-t569 pages=25 -->
-Tableau 9 : Crédits de la mission Santé dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 9 : Crédits de la mission Santé dédiés au financement de la protection sociale (en M€)
 
 | Programme / Dispositif | Exécuté 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- |
@@ -670,7 +647,6 @@ Total 2 474                    1 328                    1 528
 
 <!-- p. 26 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 26 -->
 
 ## ii. Mission « Travail et emploi »
 
@@ -681,7 +657,7 @@ L’ensemble des crédits compensant les dispositifs de protection sociale repr�
 La mission Travail et emploi finance également des prestations de protection sociale, notamment les allocations de solidarité chômage (2,1 Md€ en PLF 2026) depuis la dissolution et la liquidation du Fonds de solidarité en application de la loi de finances rectificative n° 2016-1918 du 29 décembre 2016. Depuis 2018, les allocations de solidarité8, précédemment financées par le Fonds de solidarité sont intégralement financées par le budget général de l’État (programme 102) et versées à France Travail, opérateur en charge du versement des allocations de solidarité à leurs bénéficiaires.
 
 <!-- tableau id=p026-t393 pages=26 -->
-Tableau 10 : Crédits de la mission Travail et emploi dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 10 : Crédits de la mission Travail et emploi dédiés au financement de la protection sociale (en M€)
 
 | Programme / Dispositif | Exécuté 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- |
@@ -706,7 +682,6 @@ Total 7 039                6 932                6 698
 
 <!-- p. 27 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 27 -->
 
 ## iii. Mission « Solidarité, insertion et égalité des chances »
 
@@ -717,7 +692,7 @@ Pour rappel, la recentralisation des dépenses de revenu de solidarité active (
 Tableau 11 : Crédits de la mission Solidarité, insertion et égalité des chances dédiés au financement de la protection sociale (en M€)
 
 <!-- tableau id=p027-t298 pages=27 -->
-Programme / Dispositif Exécuté 2024 LFI 2025 PLF 2026
+- **Titre** : Programme / Dispositif Exécuté 2024 LFI 2025 PLF 2026
 
 |  |  |
 | --- | --- |
@@ -740,10 +715,9 @@ Suite au constat de la complexité persistante du dispositif, et dans un souci d
 
 <!-- p. 28 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 28 -->
 
 <!-- tableau id=p028-t106 pages=28 -->
-Tableau 12 : Crédits de la mission Outre-Mer dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 12 : Crédits de la mission Outre-Mer dédiés au financement de la protection sociale (en M€)
 
 |  |  |
 | --- | --- |
@@ -762,7 +736,7 @@ Pour mémoire, cette dernière avait été pérennisée en LFI et LFSS 2025 et l
 Comme depuis 2023, sa compensation est exclusivement assurée par des crédits budgétaires. Le programme 381 porte les crédits correspondants aux allègements généraux pour 449 M€ (précédemment compensés par affectation de TVA) et le programme 149 porte les crédits correspondant au suravantage social dont bénéficient les travailleurs occasionnels agricoles pour 143 M€, soit une dépense totale de 593 M€, à laquelle s’ajoutent 1 M€ au titre de l’indemnité viagère de départ.
 
 <!-- tableau id=p028-t460 pages=28 -->
-Tableau 13 : Crédits de la mission Agriculture, alimentation, forêt et affaires rurales dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 13 : Crédits de la mission Agriculture, alimentation, forêt et affaires rurales dédiés au financement de la protection sociale (en M€)
 
 | Programme / Dispositif | Exécuté LFI 2025 PLF 2026 2024 | Exécuté LFI 2025 PLF 2026 2024 | Exécuté LFI 2025 PLF 2026 2024 |
 | --- | --- | --- | --- |
@@ -779,14 +753,13 @@ vi. Mission « Cohésion des territoires » Les aides personnelles au logement, 
 
 <!-- p. 29 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 29 -->
 
 Tableau 14 : Crédits de la mission Cohésion des territoires dédiés au financement de la protection sociale (en M€)
 
 Programme / Dispositif Exécuté
 
 <!-- tableau id=p029-t136 pages=29 -->
-2024 LFI 2025 PLF 2026
+- **Titre** : 2024 LFI 2025 PLF 2026
 
 |  |  |
 | --- | --- |
@@ -801,7 +774,6 @@ Programme / Dispositif Exécuté
 
 <!-- p. 30 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 30 -->
 
 ## vii. Mission « Régimes sociaux et de retraite »
 
@@ -819,10 +791,9 @@ Pour rappel, la fermeture des principaux régimes spéciaux de retraite par la l
 
 <!-- p. 31 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 31 -->
 
 <!-- tableau id=p031-t104 pages=31 -->
-Tableau 15 : Crédits de la mission Régimes sociaux et de retraite dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 15 : Crédits de la mission Régimes sociaux et de retraite dédiés au financement de la protection sociale (en M€)
 
 | Programme / Dispositif | Exécuté 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- |
@@ -841,20 +812,19 @@ Tableau 15 : Crédits de la mission Régimes sociaux et de retraite dédiés au 
 | › Compensation à la CNAV de l'équilibrage des charges de retraite de la SNCF * | 3 317 | 3 229 | 3 226 |
 | › Compensation à la CNAV de l'équilibrage des charges de retraite de la RATP * | 875 | 891 | 886 |
 | Total | 6 064 | 5 992 | 5 984 |
-<!-- /tableau -->
 
-Note de lecture : le montant « exécuté 2024 » du tableau ci-après correspond, pour les lignes de compensation à la CNAV, à l’ancien schéma de financement de ces régimes, soit une subvention directe de l’État. L’intégration dans le champ de la mission d’un versement au RAVGDT, vient en substitution de la suppression, en 2025, de l’affectation à ce régime d’une fraction de 0,5 % de la fiscalité sur le tabac.
+- **Lecture** : le montant « exécuté 2024 » du tableau ci-après correspond, pour les lignes de compensation à la CNAV, à l’ancien schéma de financement de ces régimes, soit une subvention directe de l’État. L’intégration dans le champ de la mission d’un versement au RAVGDT, vient en substitution de la suppression, en 2025, de l’affectation à ce régime d’une fraction de 0,5 % de la fiscalité sur le tabac.
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 32 -->
 
 ## viii. Autres missions participant au financement de la protection sociale
 
 742 M€ de crédits budgétaires sont prévus en PLF 2026 sur d’autres missions afin de financer des prestations de protection sociale, des compensations d’exonérations de cotisations sociales ou des subventions à des régimes spéciaux. Les principaux dispositifs sont l’allocation pour demandeur d’asile (ADA), ainsi que le dispositif Jeunes entreprises innovantes (JEI). Les dépenses consacrées à l’allocation pour demandeur d’asile (ADA) sont en diminution en PLF pour 2026 en raison d’une modération de la demande d’asile et des moyens supplémentaires alloués à l’Office français de protection des réfugiés et apatrides (OFPRA) contribuant à réduire les délais de traitement des demandes d’asile. Quant au dispositif JEI, qui donne lieu une exonération partielle de cotisations sur la part de rémunération inférieure à 4,5 fois le salaire minimum de croissance pour les salariés réalisant de la recherche et développement dans les entreprises relevant de ce régime, ses crédits de compensations sont rétablis en PLF 2026.
 
 <!-- tableau id=p032-t302 pages=32 -->
-Tableau 16 : Crédits des autres missions dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 16 : Crédits des autres missions dédiés au financement de la protection sociale (en M€)
 
 | Mission / Programme / Dispositif | Exécuté 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- |
@@ -899,7 +869,6 @@ Tableau 16 : Crédits des autres missions dédiés au financement de la protecti
 
 <!-- p. 33 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 33 -->
 
 # 3. Équilibre financier des relations entre l’État et la sécurité sociale
 
@@ -915,7 +884,6 @@ Depuis la loi de financement de la sécurité sociale pour 2011, la perte de rec
 
 <!-- p. 34 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 34 -->
 
 ## ii. Présentation de l’état des sommes restant dues par l’État aux régimes obligatoires de base
 
@@ -935,7 +903,6 @@ L’article 3 de la loi organique du 14 mars 2022 a modifié l’article LO 111-
 
 <!-- p. 35 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 35 -->
 
 iii. Historique de l’évolution du solde présenté à l’état semestriel Schéma 6 : Évolution des sommes restant dues par l’État aux régimes obligatoires de base au 31 décembre des exercices 2006 à 2024
 
@@ -953,7 +920,7 @@ Depuis 2007, un mouvement d’équilibrage des relations entre l’État et la s
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
 
 <!-- tableau id=p036-t073 pages=36-40 -->
-Tableau 17 : État des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2024
+- **Titre** : Tableau 17 : État des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2024
 
 | Mise à jour ESRD | o g r a m m | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) | PAR, droits de décembre et frais de gestion (f) | PAR, droits de décembre et frais de gestion (f) | Provisions (g) | Total pour le bilan de clôture (h)=(e+f+g) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1098,13 +1065,11 @@ Tableau 17 : État des sommes restant dues par l’État aux régimes obligatoir
 
 <!-- p. 40 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 40 -->
 
 Note de lecture : Un montant positif correspond à une dette de l’État vis-à-vis des organismes de sécurité sociale, un montant négatif à une créance.
 
 <!-- p. 41 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 41 -->
 
 ## iv. Rénovation des relations financières entre l’État et la sécurité sociale
 
@@ -1118,14 +1083,11 @@ L’article 21 de la LPFP avait enfin prévu que la somme des exonérations, aba
 
 <!-- p. 42 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 42 -->
 
 # Annexes
 
-### Annexe 1 : Liste et rendement des prélèvements fiscaux bénéficiant aux organismes de protection sociale
-
 <!-- tableau id=p042-t139 pages=42-43 -->
-Annexe 1 : Liste et rendement des prélèvements fiscaux bénéficiant aux organismes de protection sociale
+- **Titre** : Annexe 1 : Liste et rendement des prélèvements fiscaux bénéficiant aux organismes de protection sociale
 
 | Taxe | Référence juridique | Organisme bénéficiaire | Exécution 2024 (brute) | Prévision d'exécution 2025 (brute) | Prévision d'exécution 2026 (brute) |
 | --- | --- | --- | --- | --- | --- |
@@ -1174,4 +1136,3 @@ Annexe 1 : Liste et rendement des prélèvements fiscaux bénéficiant aux organ
 
 <!-- p. 43 -->
 <!-- entete-page: Bilan des relations financières entre l’État et la protection sociale -->
-<!-- pied-page: 43 -->

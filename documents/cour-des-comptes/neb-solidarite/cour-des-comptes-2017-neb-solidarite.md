@@ -243,10 +243,8 @@ Le poids budgétaire des différents programmes est très inégal : le programme
 
 MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-###### Tableau n° 1 : Programmes de la mission Solidarité (en M€)
-
 <!-- tableau id=p013-t194 pages=13 -->
-Tableau n° 1 : Programmes de la mission Solidarité (en M€)
+- **Titre** : Tableau n° 1 : Programmes de la mission Solidarité (en M€)
 
 | Programme | AE LFI 2017 | CP LFI 2017 | % CP LFI 2017 | CP exéc. 2017 | % CP exéc. |
 | --- | --- | --- | --- | --- | --- |
@@ -255,25 +253,23 @@ Tableau n° 1 : Programmes de la mission Solidarité (en M€)
 | 137 | 30 | 30 | 0,17 % | 22 | 0,12 % |
 | 124 | 1 488 | 1 508 | 8,45 % | 1 470 | 7,73 % |
 | Total | 17 825 | 17 845 | 100,00 % | 19 019 | 100,00 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2017 et chorus au 18/01
+- **Source** : Cour des comptes d’après LFI 2017 et chorus au 18/01
+<!-- /tableau -->
 
 Les dépenses fiscales rattachées à la mission ont quant à elles un montant correspondant à 78 % du volume des CP inscrits en LFI soit près de 14 Md€.
 
-###### Tableau n° 2 : Dépenses fiscales de la mission Solidarité (en M€)
-
 <!-- tableau id=p013-t387 pages=13 -->
-Tableau n° 2 : Dépenses fiscales de la mission Solidarité (en M€)
+- **Titre** : Tableau n° 2 : Dépenses fiscales de la mission Solidarité (en M€)
 
 | Programme | 2017 (estimation LFI 2018) | 2016 (actualisation PLR 2016) |
 | --- | --- | --- |
 | 304 | 4 755 | 4 794 |
 | 157 | 8 972 | 8 763 |
 | Total | 13 727 | 13 557 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI 2018 et PLR 2016
+- **Source** : Cour des comptes d’après LFI 2018 et PLR 2016
+<!-- /tableau -->
 
 92,2 % des dépenses 2017 sont des dépenses d’intervention (titre 6), soit 17 534 M€.
 
@@ -315,10 +311,8 @@ Source : Cour des comptes
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Synthèse de la budgétisation 2017 de la mission
-
 <!-- tableau id=p016-t194 pages=16 -->
-Tableau n° 3 : Synthèse de la budgétisation 2017 de la mission
+- **Titre** : Tableau n° 3 : Synthèse de la budgétisation 2017 de la mission
 
 | (CP, en M€) | LFI 2016 | mesures périmètre | tendanciel | mesures nouvelles | économies | LFI 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -331,9 +325,9 @@ Tableau n° 3 : Synthèse de la budgétisation 2017 de la mission
 | Programme 137 | 28 | 0 |  | 3 | 0 | 30 |
 | Programme 124 | 767 | -2 |  | 3 | -3 | 765 |
 | Total mission | 18 358 | -1 309 | 2 026 | 16 | -1 245 | 17 845 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1.1.1 Les transferts et changements de périmètre
 
@@ -426,7 +420,7 @@ Le tableau de la page suivante présente les dotations ouvertes en LFI, les ouve
 MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
 <!-- tableau id=p021-t176 pages=21 -->
-21
+- **Titre** : 21
 
 | En € LFI | programme AE 1 487 914 017 | 124 CP 1 507 807 694 | Programme AE 5 701 716 503 | 304 CP 5 701 716 503 | Programme AE 10 606 027 430 | 157 CP 10 606 027 430 | Programme AE 29 772 326 | 137 CP 29 772 326 | Total AE 17 825 430 276 | mission CP 17 845 323 953 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -445,16 +439,16 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 COUR DES COMPTES
 
 <!-- tableau id=p022-t176 pages=22 -->
-22
+- **Titre** : 22
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Annulation de crédits gelés ( d ) | 65 222 132 | 75 738 772 | 0 | 0 | 0 | 0 | 7 500 000 | 7 500 000 | 72 722 132 | 83 238 772 |
 | Crédits disponibles | 1 444 444 701 | 1 474 052 309 | 6 548 313 856 | 6 548 340 060 | 10 978 326 028 | 10 980 704 202 | 22 382 928 | 22 382 928 | 18 993 467 513 | 19 025 479 500 |
 | Crédits consommés | 1 438 178 917 | 1 470 334 196 | 6 546 036 084 | 6 546 352 812 | 10 978 160 395 | 10 980 270 002 | 21 445 790 | 22 294 320 | 18 983 821 186 | 19 019 251 330 |
-<!-- /tableau -->
 
-Source : Farandole au 05 03 2018
+- **Source** : Farandole au 05 03 2018
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES -->
@@ -469,9 +463,9 @@ Annulations Réserve en fin de
 | Surgel des reports Autres surgels |  | gestion |
 |  | Dégels en gestion |  |
 | › Réserve | Utilisation |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le graphique ci-dessus illustre le fait que la mise en réserve des crédits de la mission Solidarité a été quasi-totalement dégelée (93,8 %) en cours de gestion pour faire face aux dépenses.
 
@@ -574,18 +568,16 @@ L’écart entre les crédits initiaux et les crédits consommés s’explique p
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Crédits initiaux et crédits consommés (CP, en M€)
-
 <!-- tableau id=p028-t204 pages=28 -->
-Crédits initiaux et crédits consommés (CP, en M€)
+- **Titre** : Crédits initiaux et crédits consommés (CP, en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  | \+5 | \+1209 | \+45 | -85 |  |
 | 17 845 |  |  |  |  | 19 019 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES -->
@@ -594,10 +586,8 @@ Source : Cour des comptes
 
 ##### 1.3.1 L’évolution des crédits de paiement consommés
 
-###### Tableau n° 4 : Exécution 2016 et exécution 2017
-
 <!-- tableau id=p029-t253 pages=29 -->
-Tableau n° 4 : Exécution 2016 et exécution 2017
+- **Titre** : Tableau n° 4 : Exécution 2016 et exécution 2017
 
 | en M€ CP | périmètre courant › exéc. 2016 | périmètre courant › exéc. 2017 | périmètre courant › évol. 2016-2017 | périmètre constant (2017) › exéc. 2016 | périmètre constant (2017) › exéc. 2017 | périmètre constant (2017) › évol. 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -606,9 +596,9 @@ Tableau n° 4 : Exécution 2016 et exécution 2017
 | programme 137 | 22,68 | 22,29 | -1,7% | 22,68 | 22,29 | -1,7% |
 | programme 124 | 1 477,83 | 1 470,33 | -0,5% | 1 479,14 | 1 470,33 | -0,6% |
 | total mission | 19 076,49 | 19 019,25 | -0,3% | 17 841,30 | 19 019,25 | 6,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 À périmètre courant, la consommation de CP de la mission est en très légère baisse de 57 M€, soit 0,3 %. Cette baisse se décompose comme suit : une augmentation sur le programme 304, en lien avec la montée en régime de la prime d’activité et une diminution sur le programme 157, qui est en fait intégralement due à une mesure de périmètre (le transfert à l’assurance maladie du financement des ESAT).
 
@@ -625,17 +615,15 @@ La loi de programmation des finances publiques (LPFP) 2014-2019 (loi n° 2014-16
 
 ###### Tableau n° 5 : Norme fixée par la LPFP 2014-2019 pour la mission
 
-###### Solidarité (Md€)
-
 <!-- tableau id=p030-t206 pages=30 -->
-Solidarité (Md€)
+- **Titre** : Solidarité (Md€)
 
 | LFI 2014 format 2015 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | 15,38 | 15,53 | 15,79 | 15,98 |
-<!-- /tableau -->
 
-Source : FPFP 2014-2019
+- **Source** : FPFP 2014-2019
+<!-- /tableau -->
 
 En tenant compte des mesures de périmètre intervenues depuis 2015, la norme LPFP, au format 2017, s’élève à 17,22 Md€ pour 2017.
 
@@ -651,10 +639,8 @@ Le tableau ci-dessous précise le montant des charges à payer constatées au 31
 
 ###### Tableau n° 6 : Charges à payer des programmes de la mission
 
-###### Solidarité (en €)
-
 <!-- tableau id=p030-t564 pages=30 -->
-Solidarité (en €)
+- **Titre** : Solidarité (en €)
 
 | en € | 2016 | 2017 | évolution 17/16 |
 | --- | --- | --- | --- |
@@ -663,9 +649,9 @@ Solidarité (en €)
 | prog 157 | 1 031 939 118,00 | 1 079 662 662,22 | 4,6 % |
 | prog 124 | 14 633 166,00 | 10 918 203,78 | -25,4 % |
 | total mission Solidarité | 1 975 055 773,00 | 1 633 393 440,41 | -17,3 % |
-<!-- /tableau -->
 
-Source : DGCS et DFAS
+- **Source** : DGCS et DFAS
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES -->
@@ -678,10 +664,8 @@ Le montant des charges à payer, qui reste élevé, s’explique par le fait que
 
 ###### Tableau n° 7 : Restes à payer sur les programmes de la mission
 
-###### Solidarité (en M€)
-
 <!-- tableau id=p031-t348 pages=31 -->
-Solidarité (en M€)
+- **Titre** : Solidarité (en M€)
 
 | En M€ | Restes à payer au 31 décembre (en M€) › 2016 | Restes à payer au 31 décembre (en M€) › 2017 |
 | --- | --- | --- |
@@ -690,9 +674,9 @@ Solidarité (en M€)
 | Programme 137 | 1,0 | 0,2 |
 | Programme 124 | 180,0 | 148,5 |
 | Total mission | 182,1 | 150,5 |
-<!-- /tableau -->
 
-Source : CBCM des ministères sociaux, restitution Chorus du 24/01/2018
+- **Source** : CBCM des ministères sociaux, restitution Chorus du 24/01/2018
+<!-- /tableau -->
 
 Selon le CBCM, le total des restes à payer à fin 2017 s’élève à 150,5 M€ soit une diminution de 17,4 % par rapport à 2016. 98,7 % de ces restes à payer sont rattachés au programme 124. Sur les autres programmes, les restes à payer sont résiduels en raison de la structure des dépenses, qui sont constituées quasi-exclusivement de dépenses d’intervention.
 
@@ -713,10 +697,8 @@ La LFI 2018 prévoit pour l’AAH un montant de dépenses de 9 734,8 M€, supé
 
 ###### Tableau n° 8 : Projections pluriannuelles sur l’AAH établies par la
 
-###### CNAF (en M€)
-
 <!-- tableau id=p032-t440 pages=32 -->
-CNAF (en M€)
+- **Titre** : CNAF (en M€)
 
 |  |  | projection mai 2017 | projection octobre 2017 |
 | --- | --- | --- | --- |
@@ -730,9 +712,9 @@ CNAF (en M€)
 |  | 2019 | 9 980 | 10 035 |
 |  | 2020 | 10 272 | 10 324 |
 |  | 2021 | 10 582 | 10 643 |
-<!-- /tableau -->
 
-Source : CNAF
+- **Source** : CNAF
+<!-- /tableau -->
 
 L’administration indique que cette évaluation prend en compte l’évolution du nombre de bénéficiaires, la revalorisation annuelle au 1er avril et l’effet de la revalorisation exceptionnelle portant le montant de l’aide à 860 € au 1er novembre 2018 (l’impact en 2018 concerne donc seulement les versements d’AAH du mois de décembre), ainsi que des mesures de simplification (diffusion d’un guide pratique pour les CDAPH, refonte des formulaires, allongement de la durée d’attribution, etc.).
 
@@ -751,10 +733,8 @@ La CNAF a établi, en mai 2107 puis en octobre 2017, des projections sur le nomb
 
 ###### Tableau n° 9 : Estimation du montant de la prime d’activité sur la
 
-###### période 2016-2021 (en M€)
-
 <!-- tableau id=p033-t576 pages=33 -->
-période 2016-2021 (en M€)
+- **Titre** : période 2016-2021 (en M€)
 
 |  | estimation mai 2017 | estimation octobre 2017 |
 | --- | --- | --- |
@@ -764,9 +744,9 @@ période 2016-2021 (en M€)
 | 2019 | 5 218 | 5 727 |
 | 2020 | 5 271 | 5 851 |
 | 2021 | 5 323 | 5 941 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CNAF
+- **Source** : Cour des comptes d’après CNAF
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -775,10 +755,8 @@ Source : Cour des comptes d’après CNAF
 
 ###### d’activité (en moyenne annuelle) sur la période 2016-2021
 
-###### (en milliers)
-
 <!-- tableau id=p034-t218 pages=34 -->
-(en milliers)
+- **Titre** : (en milliers)
 
 |  | estimation mai 2017 | estimation octobre 2017 |
 | --- | --- | --- |
@@ -788,9 +766,9 @@ Source : Cour des comptes d’après CNAF
 | 2019 | 2 740 | 2 797 |
 | 2020 | 2 736 | 2 816 |
 | 2021 | 2 731 | 2 821 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CNAF
+- **Source** : Cour des comptes d’après CNAF
+<!-- /tableau -->
 
 La dépense de prime d’activité pour 2018 était inscrite en PLF 2018 à 5 140 M€. Cette estimation, d’après le ministère, intègre les éléments suivants : l’évolution tendancielle (sous l’hypothèse d’un nombre d’allocataires de 2,65 millions de foyers en fin d’année) ; la revalorisation exceptionnelle du montant forfaitaire au 1er septembre 2018 ; la suppression de la prise en compte dérogatoire des rentes AT-MP et des pensions d’invalidité dans le calcul ; la baisse de l’abattement portant sur les revenus d’activité pris en compte. On peut cependant relever que cette prévision est inférieure en montant à la dépense réelle de 2017, et que la prévision de 2,65 millions de bénéficiaires à fin 2018 constitue un niveau plus bas que le nombre déjà observé au troisième trimestre 2017.
 
@@ -820,10 +798,8 @@ Source : Cour des comptes
 
 ###### Tableau n° 11 : Évolution du plafond d’emplois et de son exécution
 
-###### entre 2015 et 2017
-
 <!-- tableau id=p036-t266 pages=36 -->
-entre 2015 et 2017
+- **Titre** : entre 2015 et 2017
 
 | En ETPT | 2015 | 2016 | 2017 | 2018 | évolution 2017/2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -831,9 +807,9 @@ entre 2015 et 2017
 | transferts prévus en gestion | 34 | 35 | 31 |  | -4 |
 | exécution du plafond d'emploi | 10 326 | 10 137 | 10 070 |  | -67 |
 | écart entre plafond transferts/exécution | -13 | -127 | -186 |  | -59 |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères chargés des affaires sociales, DFAS.
+- **Source** : secrétariat général des ministères chargés des affaires sociales, DFAS.
+<!-- /tableau -->
 
 La consommation du plafond d’emplois en 2016 s’élève à 10 137 ETPT pour un plafond d’emplois autorisé de 10 264 ETPT, après transfert en gestion de 35 emplois, soit un solde positif de 127 ETPT.
 
@@ -846,10 +822,8 @@ Le PLF 2018 prévoit un plafond d’emplois de 9 938 ETPT soit 287 ETPT de moins
 
 ##### 2.1.2 Schéma d’emplois
 
-###### Tableau n° 12 : Le schéma d’emplois 2015-2017
-
 <!-- tableau id=p037-t222 pages=37 -->
-Tableau n° 12 :  Le schéma d’emplois 2015-2017
+- **Titre** : Tableau n° 12 :  Le schéma d’emplois 2015-2017
 
 | Schéma d'emplois en ETP | Exécution 2015 | Exécution 2016 | LFI 2017 | Exécution 2017 | écart exécution 2017/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -857,9 +831,9 @@ Tableau n° 12 :  Le schéma d’emplois 2015-2017
 | dont sorties pour retraite | 344 | 388 | 402 | 395 | -7 |
 | Entrées | 867 | 990 | 918 | 1094 | 176 |
 | Variation des ETP (entrées - sorties totales) | -212 | -127 | -80 | -188 | -108 |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères chargés des affaires sociales, DFAS.
+- **Source** : secrétariat général des ministères chargés des affaires sociales, DFAS.
+<!-- /tableau -->
 
 En 2016, le ministère chargé des affaires sociales a réalisé un schéma d’emplois de -127 ETP pour une prévision de -150 en LFI 2016. La Cour avait indiqué que l’écart de 23 ETPT de plus entre la prévision et l’exécution pour 2016 ayant été opéré pour la constitution des cabinets de la ministre de la famille, de l’enfance et des droits des femmes et de la secrétaire d’État chargée de la ville depuis février 2016, il s’agissait d’un non-respect injustifié du schéma prévu en LFI 2016.
 
@@ -880,19 +854,17 @@ ETP au titre de la gestion du fonds européen d’aide aux plus démunis (FEAD) 
 
 ##### 2.1.3 Dépenses de personnel
 
-###### Tableau n° 13 : Évolution des dépenses de personnel 2016-2017
-
 <!-- tableau id=p038-t262 pages=38 -->
-Tableau n° 13 :  Évolution des dépenses de personnel 2016-2017
+- **Titre** : Tableau n° 13 :  Évolution des dépenses de personnel 2016-2017
 
 | En M€ (AE=CP) | LFI 2016 | Exécution 2016 | LFI 2017 | Exécution 2017 | Exé. 2017 / exé. 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Total titre 2 | 730,81 | 723,59 | 742,98 | 733,17 | 1,32% |
 | dont crédits hors CAS Pensions | 524,78 | 522,44 | 533,01 | 528,57 | 1,17% |
 | dont crédits CAS Pensions | 206,03 | 201,16 | 209,97 | 204,60 | 1,71% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses relatives au personnel au titre de l’année 2017 s’élèvent à 733,17 M€ dont 204,6 M€ au titre du CAS Pensions et 528,57 M€ hors CAS Pensions. La masse salariale est exécutée à un niveau sensiblement inférieur à la dotation initiale (733 M€, soit 9,8 M€ de moins qu’en LFI).
 
@@ -919,10 +891,8 @@ Les éléments relatifs à la décomposition de l’évolution de la masse salar
 
 ###### Tableau n° 14 : Principaux facteurs d’évolution de la masse
 
-###### salariale hors CAS Pensions (M€)
-
 <!-- tableau id=p039-t206 pages=39 -->
-salariale hors CAS Pensions (M€)
+- **Titre** : salariale hors CAS Pensions (M€)
 
 | En M€ (CP) | 2016 | 2017 |
 | --- | --- | --- |
@@ -945,26 +915,24 @@ salariale hors CAS Pensions (M€)
 | Prestations sociales et allocations diverses | 0 | -0,4 |
 | Autres | 4 | -0,8 |
 | Total | 522,4 | 528,6 |
-<!-- /tableau -->
 
-Source : PLR 2016 et Secrétariat général du ministère des affaires sociales (DFAS)
+- **Source** : PLR 2016 et Secrétariat général du ministère des affaires sociales (DFAS)
+<!-- /tableau -->
 
 ### 2.2 Les dépenses de fonctionnement de l’État
 
 ###### Tableau n° 15 : Évolution des dépenses de fonctionnement de la
 
-###### mission
-
 <!-- tableau id=p039-t547 pages=39 -->
-mission
+- **Titre** : mission
 
 | En M€ | LFI 2016 | Exec 2016 | LFI 2017 | Exec 2017 |
 | --- | --- | --- | --- | --- |
 | AE | 151,49 | 154,61 | 134,57 | 144,62 |
 | CP | 161,81 | 179,16 | 154,46 | 177,84 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2017, les AE et CP exécutés s’élèvent respectivement à 144,62 M€ et 177,84 M€. Comme l’an passé, l’écart s’explique essentiellement par les crédits liés aux baux de location immobilière (figurant à l’action 12 « Affaires immobilières »). En effet, la budgétisation des dépenses liées aux baux privés nécessite d’obtenir les AE sur la durée ferme du bail qui peut être conclue pour 3, 6 ou 9 ans.
 
@@ -979,10 +947,8 @@ L’évolution la plus importante en AE concerne les dépenses de statistiques, 
 
 ###### Tableau n° 16 : Exécution des dépenses de fonctionnement
 
-###### (catégorie 31) du programme 124
-
 <!-- tableau id=p040-t400 pages=40 -->
-(catégorie 31) du programme 124
+- **Titre** : (catégorie 31) du programme 124
 
 | En M€ | Exécution 2016 › AE | Exécution 2016 › CP | Exécution 2017 › AE | Exécution 2017 › CP | Evolution en % › AE | Evolution en % › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -994,9 +960,9 @@ L’évolution la plus importante en AE concerne les dépenses de statistiques, 
 | Statistiques, études et recherche | 7,8 | 6,8 | 5,91 | 6,71 | -24,7% | -1,0 % |
 | Autres dépenses de personnel | 26,7 | 23,3 | 25,38 | 25,32 | -4,8% | 8,5 % |
 | Total | 151,6 | 176,3 | 142,2 | 175,0 | -6,2% | -0,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 41 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES -->
@@ -1040,10 +1006,8 @@ Source : Cour des comptes
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 17 : Les principales dépenses d’intervention (CP, en M€)
-
 <!-- tableau id=p042-t194 pages=42 -->
-Tableau n° 17 : Les principales dépenses d’intervention (CP, en M€)
+- **Titre** : Tableau n° 17 : Les principales dépenses d’intervention (CP, en M€)
 
 |  | Guichet / Discrét. | LFI 2016 format 2017 | Exéc. 2016 format 2017 | LFI 2017 | Exéc. 2017 | Evol. exéc. 16-17 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,9 +1035,9 @@ Tableau n° 17 : Les principales dépenses d’intervention (CP, en M€)
 | Total mission |  | 15 617,87 | 16 358,32 | 16 331,73 | 17 533,93 | 7,2 % |
 | total dépenses guichet | G | 15 486,70 | 16 243,91 | 16 215,41 | 17 435,66 | 7,3 % |
 | total dépenses discrétionnaires | D | 131,17 | 114,41 | 116,31 | 99,99 | -12,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^5]: 5 Si l’on considère que la compensation des refus d’apurement (15,33 M€), comptabilisée en titre 3, a permis à FranceAgriMer de financer des interventions, ce montant est porté à 40,48 M€ (hors réserves parlementaires), soit une hausse de 7,5 % par rapport à l’exécution 2016. 6 À quoi s’ajoutent 682 000 € de dépenses imputées par erreur en titre 3, concernant principalement le financement du dispositif « téléphone grave danger ».
 
@@ -1159,19 +1123,17 @@ Les aides exceptionnelles de fin d’année (prime de Noël) constituent la plus
 
 ###### Tableau n° 18 : Aides exceptionnelles de fin d’année (primes de Noël)
 
-###### de 2015 à 2017
-
 <!-- tableau id=p046-t206 pages=46 -->
-de 2015 à 2017
+- **Titre** : de 2015 à 2017
 
 |  | montant total (M€) | nombre de bénéficiaires (millions) | montant moyen de l’aide (€) |
 | --- | --- | --- | --- |
 | 2015 | 526 | 2,58 | 204 |
 | 2016 | 508 | 2,53 | 201 |
 | 2017 | 482 | 2,39 | 202 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 ###### 2.3.1.3 L’aide alimentaire
 
@@ -1188,10 +1150,8 @@ L’exécution 2017 se traduit donc dans Chorus par 17,51 M€ de dépenses de f
 <!-- p. 47 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES -->
 
-###### Tableau n° 19 : Décomposition des dépenses d’aide alimentaire (M€)
-
 <!-- tableau id=p047-t194 pages=47 -->
-Tableau n° 19 : Décomposition des dépenses d’aide alimentaire (M€)
+- **Titre** : Tableau n° 19 : Décomposition des dépenses d’aide alimentaire (M€)
 
 |  | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP |
 | --- | --- | --- | --- | --- |
@@ -1207,9 +1167,9 @@ Tableau n° 19 : Décomposition des dépenses d’aide alimentaire (M€)
 | Dépenses de fonctionnement (subvention pour charge de service public FranceAgriMer) | 2,17 | 2,17 | 2,11 | 2,11 |
 | Réserves parlementaires | 1,74 | 1,74 | 1,02 | 1,06 |
 | Total | 44,16 | 44,16 | 43,38 | 43,65 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCS
+- **Source** : Cour des comptes d’après données DGCS
+<!-- /tableau -->
 
 À la suite du contrôle de la Commission européenne en avril 2016 et de la suspension des versements, la DGCS a recruté en 2017 un directeur de projet pour jouer pleinement son rôle d’autorité de gestion et mettre les procédures en conformité avec les exigences européennes. Un travail détaillé de vérification de l’éligibilité des dépenses a été engagé, portant pour l’instant sur les dépenses de 2014 et de 2015. Des appels de fonds ont ainsi à nouveau été émis en 2017 par la France.
 
@@ -1239,37 +1199,33 @@ Depuis 2016, l’État assure l’essentiel du financement de à la protection d
 
 ###### Tableau n° 20 : Nombre de mesures de protection juridique
 
-###### des majeurs
-
 <!-- tableau id=p049-t206 pages=49 -->
-des majeurs
+- **Titre** : des majeurs
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services | 320 645 | 328 783 | 334 390 | 341 245 | 347 986 | 354 629 | 364 067 | 373 774 |
 | Individuels | 36 294 | 37 925 | 44 271 | 52 206 | 59 397 | 65 051 | 70 980 | 77 449 |
 | Total | 356 939 | 366 708 | 378 661 | 393 451 | 407 383 | 419 680 | 435 047 | 451 223 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCS
+- **Source** : Cour des comptes d’après données DGCS
+<!-- /tableau -->
 
 Ces dispositifs sont marqués par une progression particulièrement dynamique du nombre de mesures, qui a crû de 26 % entre 2010 et 2017 (+ 3,7 % entre 2016 et 2017). La consommation de CP a augmenté de 12,1 M€ entre 2016 et 2017 (+ 1,9 %), pour atteindre 649,5 M€, conformément à la prévision faite au stade de la LFI. Celle-ci intégrait une mesure nouvelle, la prise en charge du financement des actions d’information et de soutien des tuteurs familiaux (généralement mises en œuvre par les services mandataires).
 
 Si l’on ne prend pas en compte cette action nouvelle, le montant moyen par mesure est en baisse de 2,3 %.
 
-###### Tableau n° 21 : Montant moyen d’une mesure de protection
-
 <!-- tableau id=p049-t442 pages=49 -->
-Tableau n° 21 : Montant moyen d’une mesure de protection
+- **Titre** : Tableau n° 21 : Montant moyen d’une mesure de protection
 
 |  | 2016 | 2017 |
 | --- | --- | --- |
 | Montant total (M€) | 637,63 | 646,22 |
 | Nombre de mesures | 435 047 | 451 223 |
 | Coût moyen (€) | 1 466 | 1 432 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le ministère des solidarités et de la santé ne maîtrise pas l’évolution de cette dépense, qui dépend exclusivement des décisions des juges. Du fait des évolutions démographiques, notamment le vieillissement de la population, il est probable que l’augmentation du nombre et du coût de ces mesures de protection se poursuive.
 
@@ -1326,17 +1282,15 @@ Cette dépense, de loin la plus importante en volume de la mission, connaît en 
 
 Cette augmentation résulte à la fois de celle du montant versé (revalorisation annuelle de la prestation au 1er avril, situation macroéconomique pouvant réduire les autres ressources des personnes handicapées et rendre leur situation plus précaire, ce qui entraîne en compensation une augmentation de l’AAH) et de celle du nombre d’allocataires (+ 1,9 % entre 2016 et 2017). Le montant moyen mensuel passe de 962 € en 2016 à 703 € en 2017, soit une hausse de 1,5 %.
 
-###### Tableau n° 22 : Nombre de bénéficiaires de l’AAH au 31/12
-
 <!-- tableau id=p052-t514 pages=52 -->
-Tableau n° 22 : Nombre de bénéficiaires de l’AAH au 31/12
+- **Titre** : Tableau n° 22 : Nombre de bénéficiaires de l’AAH au 31/12
 
 | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 (constaté) | 2015 (constaté) | 2016 (constaté) | 2017 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 915 000 | 956 589 | 996 957 | 1 023 300 | 1 041 775 | 1 063 306 | 1 091900 | 1 113 000 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 La DREES estime le nombre d’allocataires à fin 2018 entre 1 120 600 et 1 136 200. La hausse du nombre de bénéficiaires se poursuit ainsi de façon continue depuis plusieurs années. Plusieurs effets explicatifs sont relevés, tels que la revalorisation des plafonds de ressources, le recul de l’âge de départ à la retraite et le vieillissement de classes d’âge nombreuses.
 
@@ -1353,18 +1307,16 @@ L’indicateur de performance 1.2 du programme 157 porte ainsi sur la « qualit�
 
 ###### Tableau n° 23 : Écarts-types des taux départementaux d’attribution
 
-###### de l’AAH pour mille habitants de 20 à 59 ans
-
 <!-- tableau id=p053-t453 pages=53 -->
-de l’AAH pour mille habitants de 20 à 59 ans
+- **Titre** : de l’AAH pour mille habitants de 20 à 59 ans
 
 |  | 2014 | 2015 | 2016 | 2017 (prévision actualisée PLF 2018) |
 | --- | --- | --- | --- | --- |
 | Premier accord | 1,6 | 2,1 | 1,7 | 1,5 |
 | Renouvellement | 3 | 3,8 | 3,8 | 3,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PLF
+- **Source** : Cour des comptes d’après PLF
+<!-- /tableau -->
 
 Ces écarts-types, en croissance jusqu’en 2016, semblent se tasser légèrement en 2017. On peut signaler qu’un guide pratique sur l’attribution de la prestation a été diffusé en 2017 à destination de l’ensemble des acteurs impliqués, visant notamment à faciliter l’appréciation de la restriction substantielle et durable d’accès à l’emploi, par des rappels juridiques, des éléments de méthode et des exemples de cas fréquemment rencontrés. Parallèlement, dans le but d’améliorer et d’harmoniser les processus de décision des MDPH, un projet de système d’information commun des MDPH a été engagé en 2015, débouchant sur des travaux de développement informatique en 2017 ; le déploiement dans l’ensemble des départements est prévu pour 2018.
 
@@ -1377,10 +1329,8 @@ L’AAH est une dépense de « guichet », dont l’évolution est dynamique dep
 
 ###### Tableau n° 24 : Budgétisation et consommation de l’AAH
 
-###### (en M€, AE=CP)
-
 <!-- tableau id=p054-t334 pages=54 -->
-(en M€, AE=CP)
+- **Titre** : (en M€, AE=CP)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1388,9 +1338,9 @@ L’AAH est une dépense de « guichet », dont l’évolution est dynamique dep
 | exécution | 5 650,1 | 6 149,6 | 6 624,6 | 7 150,0 | 7 806,2 | 8 165,4 | 8 482,1 | 8 831,0 | 9 051,7 | 9 389,6 |
 | écart | 240,1 | 337,7 | 390,4 | 211,8 | 291,0 | 10,6 | 81,8 | 317,9 | 446,2 | 337,3 |
 | ouverture LFR | 236,0 | 321,3 | 351,9 | 152,8 | 285,7 | 25,0 | 43,3 | 313,7 | 423,8 | 337,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les simulations réalisées en 2016 par la DGCS à partir des estimations de la CNAF et de la DREES intégraient l’évolution du nombre de bénéficiaires et les effets de la revalorisation annuelle au 1er avril. Elles débouchaient sur une prévision en tendanciel pour 2017 de 9 383 M€, cohérente avec les estimations de la DREES (hypothèse basse à + 2 %, hypothèse haute à + 2,5 %), et elles faisaient l’objet d’un consensus interministériel. Les arbitrages gouvernementaux8 ont néanmoins conduit à une inscription en LFI 2017 de 9 052,3 M€. Ce montant est tout juste équivalent à l’exécution 2016 (9 051,7 M€). Un montant de 337,3 M€ a dû être ouvert en loi de finances rectificative, et l’exécution 2017 s’élève finalement à 9 389,6 M€, vérifiant les prévisions techniques faites en 2016.
 
@@ -1411,19 +1361,17 @@ Cette hausse, alors que le montant moyen de l’aide reste stable, est directeme
 
 ###### Tableau n° 25 : Nombre de bénéficiaires de l’ASI (moyenne annuelle)
 
-###### et montant mensuel moyen
-
 <!-- tableau id=p055-t442 pages=55 -->
-et montant mensuel moyen
+- **Titre** : et montant mensuel moyen
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | dépenses totales ASI (M€) | 251,3 | 256,3 | 254,8 | 255,0 | 247,5 | 248,7 | 242,0 | 244,8 |
 | Nombre de bénéficiaires (moyenne annuelle) | 81 616 | 77 917 | 75 640 | 74 480 | 73 872 | 72 272 | 71 664 | 72 470 |
 | montant mensuel moyen (€) | 257 | 274 | 281 | 285 | 279 | 287 | 281 | 281 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DSS pour les effectifs (chiffre 2017 provisoire)
+- **Source** : Cour des comptes d’après données DSS pour les effectifs (chiffre 2017 provisoire)
+<!-- /tableau -->
 
 Le nombre de bénéficiaires de l’ASI, qui était en baisse constante de 2010 à 2016, connaît une légère augmentation en 2017 (+ 1,1 %).
 
@@ -1476,10 +1424,8 @@ Les ressources des ARS proviennent d’une part de la subvention pour charges de
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Tableau n° 26 : Compte de résultat des ARS (hors budget annexe)
-
 <!-- tableau id=p058-t221 pages=58 -->
-Tableau n° 26 : Compte de résultat des ARS (hors budget annexe)
+- **Titre** : Tableau n° 26 : Compte de résultat des ARS (hors budget annexe)
 
 | En k€ | 2014 2015 2016 2017 2017 CF CF CF BI CF | Évolution 2014-2017 |
 | --- | --- | --- |
@@ -1487,16 +1433,14 @@ Tableau n° 26 : Compte de résultat des ARS (hors budget annexe)
 | › Produits Subventions de l'État dont SCSP dont transferts Autres subventions Autres produits | 1 190 313 1 206 208 839 223 854 082 874 959 724 432 571 922 564 923 588 298 552 887 576 802 568 128 563 128 587 948 552 887 147 630 3 794 1795 350 444 106 612 350 255 146 259 342 307 943 21 775 21 936 19 154 6 442 14 129 | -26 % -24 % -4 % -100 % -31 % -35 % |
 | ›› Résultat | 21 193 15 244 32 211 -6 626 29 783 |  |
 | ›› Fonds de roulement en jours de fctionmnt courant | 108 883 127 947 104 954 nc nc 51 60 50 nc nc |  |
-<!-- /tableau -->
 
-Source : comptes financiers des ARS retracés dans les projets de loi de règlement, et DFAS pour les éléments provisoires de compte financier 2017 Nota : à partir de 2016, la gestion des crédits du fonds d’intervention régional (FIR), qui finance une partie importante des interventions des ARS, est présentée sur un budget annexe.
+- **Source** : comptes financiers des ARS retracés dans les projets de loi de règlement, et DFAS pour les éléments provisoires de compte financier 2017 Nota : à partir de 2016, la gestion des crédits du fonds d’intervention régional (FIR), qui finance une partie importante des interventions des ARS, est présentée sur un budget annexe.
+<!-- /tableau -->
 
 Entre 2014 et 2017, la SCSP augmente constamment (+2,5%).
 
-###### Tableau n° 27 : Subventions versées aux ARS
-
 <!-- tableau id=p058-t599 pages=58 -->
-Tableau n° 27 : Subventions versées aux ARS
+- **Titre** : Tableau n° 27 : Subventions versées aux ARS
 
 | en K€ | 2014 | 2015 | 2016 | 2017 | 2018 | évol 14/17 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,9 +1449,9 @@ Tableau n° 27 : Subventions versées aux ARS
 | disponible après MER | 584 538 | 590 768 | 590 167 | 595 888 |  | 1,9% |
 | Exécution | 576 802 | 568 128 | 563 128 | 552 887 |  | -4,1% |
 | Écart | -7 736 | -22 640 | -27 039 | -43 001 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes Nota :
+- **Source** : Cour des comptes Nota :
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES -->
@@ -1582,10 +1526,8 @@ En gestion, pour faire face aux annulations de crédits il a été demandé aux 
 
 Pour 2018, la SCSP diminue en LFI pour la première fois de 1,56%.
 
-###### Tableau n° 28 : Emplois des ARS
-
 <!-- tableau id=p061-t517 pages=61 -->
-Tableau n° 28 : Emplois des ARS
+- **Titre** : Tableau n° 28 : Emplois des ARS
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2014-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1596,9 +1538,9 @@ Tableau n° 28 : Emplois des ARS
 | Exécution | 8 671 | 8 592 | 8 410 | 8 409 |  | -3 % |
 | Écart | -217 | -196 | 307 | 187 |  |  |
 | Hors plafond | 46 | 200 | 167 | nc |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
@@ -1624,17 +1566,15 @@ Avec un plafond global de 49 emplois en ETPT (31 sous plafond et 18 hors plafond
 
 ###### Tableau n° 29 : Subvention versée à l’AFA (en K€)
 
-###### et plafond d’emplois (en ETPT)
-
 <!-- tableau id=p063-t223 pages=63 -->
-et plafond d’emplois (en ETPT)
+- **Titre** : et plafond d’emplois (en ETPT)
 
 | LFI (K€) Exécution (K€) Écart (K€) › Plafond d'emplois (ETPT) Exécution (ETPT) Écart | 2014 2015 2016 2017 › 2 933 2 774 2 703 2 563 2 844 2 631 2 437 2358 -89 -143 -266 -205 › 32 31 31 31 27 28 27 25,3 -5 -3 -4 -5,7 | 2014-2017 › -13 % -17 % › -3 % -6 % |
 | --- | --- | --- |
 | Hors plafond | 11 11 12 10,6 | -4 % |
-<!-- /tableau -->
 
-Source : PLR 2014 à 2016 et DGCS
+- **Source** : PLR 2014 à 2016 et DGCS
+<!-- /tableau -->
 
 En 2018, les plafonds d’emplois de l’agence ont été abaissés (30 sous plafond et 15 hors plafond) suite à la réduction d’effectifs au sein de ce GIP.
 
@@ -1682,10 +1622,8 @@ Les documents accompagnant les projets de lois de finances fournissent des estim
 
 ###### Tableau n° 30 : Estimation des dépenses fiscales par programme
 
-###### (M€)
-
 <!-- tableau id=p065-t206 pages=65 -->
-(M€)
+- **Titre** : (M€)
 
 |  | exercice 2016 | exercice 2017 | exercice 2018 |
 | --- | --- | --- | --- |
@@ -1697,9 +1635,9 @@ Les documents accompagnant les projets de lois de finances fournissent des estim
 | estimation en 2015 | 8 611 | - | - |
 | estimation en 2016 | 8 757 | 9 071 | - |
 | estimation en 2017 | 8 763 | 8 972 | 9 095 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PLF 2016 à 2018
+- **Source** : Cour des comptes d’après PLF 2016 à 2018
+<!-- /tableau -->
 
 Surtout, les éléments par dépense fiscale figurant dans les PAP ne sont pas de nature à permettre une analyse approfondie des déterminants de ces dépenses et de leurs évolutions. Les seules informations données concernent le nombre de bénéficiaires de chaque dispositif, mais ces chiffres ne sont disponibles que pour 20 dépenses sur 29 : il n’est donc possible d’analyser leur dynamique que de façon très grossière.
 
@@ -1714,10 +1652,8 @@ Pour les dépenses les plus importantes en montant, l’analyse ne peut guère a
 
 ###### Tableau n° 31 : Montants totaux et montants moyens par bénéficiaire
 
-###### des principales dépenses fiscales
-
 <!-- tableau id=p066-t206 pages=66 -->
-des principales dépenses fiscales
+- **Titre** : des principales dépenses fiscales
 
 |  | N° 120401 | N° 120202 | N° 070101 | N° 110203 |
 | --- | --- | --- | --- | --- |
@@ -1728,18 +1664,16 @@ des principales dépenses fiscales
 | montant moyen 2015 | 294 € | n.d. | valeur aberrante | 644 € |
 | bénéficiaires 2016 | 13 841 863 | n.d. | 3 935 000 | 1 871 601 |
 | montant moyen 2016 | 292 € | n.d. | 352 € | 641 € |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données PLF successifs Nota : n.d. : non disponible
+- **Source** : Cour des comptes d’après données PLF successifs Nota : n.d. : non disponible
+<!-- /tableau -->
 
 ###### 2.7.1.3 Des montants qui augmentent de nouveau après 2016
 
 Les dépenses fiscales de la mission avaient augmenté de 20 % entre 2008 et 2015. L’année 2016 a marqué un léger tassement, mais l’estimation actualisée fin 2017 pour l’exercice 2017 et la prévision affichée au PLF 2018 montrent une reprise de la hausse (+ 1,3 % entre 2016 et 2017). Cette hausse est principalement due à la mesure n° 070101 (exonération de taxe d’habitation en faveur des personnes âgées, handicapées ou de condition modeste) : l’évolution future devra donc être analysée en fonction des perspectives de réforme annoncées par le gouvernement.
 
-###### Tableau n° 32 : Montant des dépenses fiscales de la mission (M€)
-
 <!-- tableau id=p066-t582 pages=66 -->
-Tableau n° 32 : Montant des dépenses fiscales de la mission (M€)
+- **Titre** : Tableau n° 32 : Montant des dépenses fiscales de la mission (M€)
 
 |  |  |
 | --- | --- |
@@ -1748,9 +1682,9 @@ Tableau n° 32 : Montant des dépenses fiscales de la mission (M€)
 | 2016 (montant définitif) | 13 557 |
 | 2017 (actualisation automne 2017) | 13 727 |
 | 2018 (prévision PLF 2018) | 13 854 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PLF successifs
+- **Source** : Cour des comptes d’après PLF successifs
+<!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES -->
@@ -1935,10 +1869,8 @@ CDAPH en appréhendant le caractère quasi-automatique, ou non, des décisions d
 
 - sous-indicateur 1.2.4. Écart type des taux départementaux des accords sur décision de renouvellement d’allocation aux adultes handicapés pour mille habitants de 20 à 59 ans. Ce sous-indicateur est analogue à l’indicateur 1.2.3, en s’intéressant aux décisions de renouvellement et non de première attribution de l’AAH.
 
-###### Tableau n° 33 : Évolution des sous-indicateurs de l’indicateur 1.2
-
 <!-- tableau id=p075-t463 pages=75 -->
-Tableau n° 33 : Évolution des sous-indicateurs de l’indicateur 1.2
+- **Titre** : Tableau n° 33 : Évolution des sous-indicateurs de l’indicateur 1.2
 
 | Sous-indicateur | 2013 (réalisé) | 2014 (réalisé) | 2015 (réalisé) | 2016 (réalisé) | 2017 (prév. actual.) | 2018 (prév.) | 2020 (cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1946,9 +1878,9 @@ Tableau n° 33 : Évolution des sous-indicateurs de l’indicateur 1.2
 | 1.2.2 (%) | 24 | 24,10 | 21,52 | 22,9 | 22 | 21,5 | 20 |
 | 1.2.3 | 1,4 | 1,6 | 2,1 | 1,7 | 1,5 | 1,5 | ≤ 1,5 |
 | 1.2.4 | 2,6 | 3 | 3,8 | 3,8 | 3,5 | 3 | ≤ 2,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PLF successifs
+- **Source** : Cour des comptes d’après PLF successifs
+<!-- /tableau -->
 
 Ces indicateurs appellent plusieurs commentaires.
 
@@ -1995,10 +1927,8 @@ Même s’ils n’en donnent pas une mesure parfaite, ces indicateurs donnent un
 
 Quatre recommandations avaient été formulées par la Cour au titre de 2016 (deux recommandations reformulées par rapport à la NEB 2015 et deux nouvelles). Les deux premières ont été reprises dans le référé adressé le 19 juillet 2017 par le Premier président au ministre de l’action et des comptes publics, qui listait 50 recommandations formulées de façon récurrente et pouvant être appliquées rapidement sans moyens importants.
 
-###### Tableau n° 34 : Mise en œuvre des recommandations de la NEB 2016
-
 <!-- tableau id=p078-t377 pages=78 -->
-Tableau n° 34 : Mise en œuvre des recommandations de la NEB 2016
+- **Titre** : Tableau n° 34 : Mise en œuvre des recommandations de la NEB 2016
 
 | N° | recommandation | cotation de la mise en œuvre |
 | --- | --- | --- |
@@ -2006,9 +1936,9 @@ Tableau n° 34 : Mise en œuvre des recommandations de la NEB 2016
 | 2 | Assurer le pilotage, l’évaluation régulière et la maîtrise financière des dépenses fiscales rattachées à la mission, et supprimer celles dont l’efficacité et l’efficience apparaissent insuffisantes | non mise en œuvre |
 | 3 | Procéder à la revue des dépenses des politiques de minima sociaux et de handicap, afin de justifier d’une part la bonne articulation de l’ensemble des dispositifs de l’État entre eux (crédits budgétaires, dépenses fiscales) et d’autre part, leur cohérence avec ceux financés par les administrations sociales et locales | non mise en œuvre |
 | 4 | Inscrire dès la LFI, sur le seul programme 124, l’ensemble des crédits de fonctionnement et de personnel du SGMAS et des directions d’administration centrale qui lui sont rattachées et, à terme, envisager la fusion des programmes 124 et 155 | Mise en œuvre incomplète |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 De façon plus détaillée, la cotation de la mise en œuvre des recommandations appelle les précisions suivantes :
 

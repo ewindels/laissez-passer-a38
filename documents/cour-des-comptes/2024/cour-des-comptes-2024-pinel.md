@@ -28,7 +28,6 @@ errata: []
 ##### Septembre 2024
 
 <!-- p. 3 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -58,7 +57,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - III - Le zonage, une maille trop large pour orienter efficacement la localisation des investissements — p. 61
@@ -90,7 +88,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédures et méthodes
 
@@ -108,7 +105,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La collégialité intervient pour conclure les principales étapes des
 
@@ -123,7 +119,6 @@ Comme les contrôles et les enquêtes, les évaluations peuvent être réalisée
 Une fois l’évaluation décidée à la suite de l’examen d’une note de faisabilité en mai 2022, l’enquête a été notifiée le 3 juin 2022 à la direction générale des finances publiques (DGFiP) et à la direction de l’habitat, de l’urbanisme et des paysages (DHUP), puis le 14 septembre 2022 au secrétariat général du ministère de la transition écologique et de la cohésion des territoires, au secrétariat général du ministère de l’intérieur, à la direction générale de l’aménagement, du logement et de la nature (DGALN), au conseil général de l’environnement et du développement durable (CGEDD), à la caisse nationale d’allocations familiales (CNAF), à la mutualité sociale agricole (MSA), à l’institut national de la statistique et des études économiques (Insee), à l’agence nationale pour l’information sur le logement (ANIL), à l’agence nationale de cohésion des territoires (ANCT), à la direction du budget (DB), à la direction générale du Trésor (DGT), à l’union sociale pour l’habitat (USH), et à la direction du Groupement d’intérêt public – Système national d’enregistrement de la demande de logement social (GIP SNE).
 
 <!-- p. 7 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -145,7 +140,6 @@ Deux panels d’experts ont été réunis : le premier avec des promoteurs et co
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Deux questionnaires en ligne, réalisés au moyen du logiciel Sphinx,
 
@@ -162,7 +156,6 @@ Il a été examiné le 7 mai 2024 par le comité du rapport public et des progra
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr
 
 <!-- p. 9 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Synthèse
 
@@ -180,7 +173,6 @@ La présente évaluation vise à répondre à deux questions évaluatives : 1/ d
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Le dispositif Pinel ne remplit qu’imparfaitement les objectifs de construction et de rénovation de logements dans les zones tendues
 
@@ -197,7 +189,6 @@ En l’absence d’objectifs précis de construction ou de rénovation, le dispo
 Bien que sa performance soit difficile à mesurer précisément, le dispositif Pinel semble avoir eu un réel effet volume. Très peu utilisée dans le cadre de la rénovation de biens immobiliers, l’aide fiscale à l’investissement locatif Pinel a majoritairement concerné les logements acquis en vente en l’état futur d’achèvement (VEFA). Elle a ainsi
 
 <!-- p. 11 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -225,7 +216,6 @@ Principalement constitué de logements d’une surface moyenne de 57 m2 et d’u
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Bien que le dispositif permette bien à des ménages plutôt modestes de se loger en zones tendues dans des logements qualitatifs, les plafonds de loyer fixés peuvent parfois correspondre au montant des loyers applicables dans le secteur privé et n’apparaissent de fait pas toujours fixés de façon pertinente.
 
@@ -246,7 +236,6 @@ Sans objectif chiffrés, ni données précises et fiables, il est difficile d’
 Si son impact sur la construction demeure difficile à quantifier, les effets sur les ménages bénéficiaires sont, quant à eux, avérés. Le dispositif Pinel permet bien de faire entrer dans des logements de qualité des ménages éligibles, sans toutefois garantir la pérennité du statut intermédiaire du logement.
 
 <!-- p. 13 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -270,14 +259,12 @@ Ces pistes d’améliorations ne sont pas exhaustives. Elles ont vocation à pos
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 1 : chiffres clés du rapport
 
 Source : Cour des comptes
 
 <!-- p. 15 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -289,7 +276,6 @@ Comme le soulignait la Cour dans son référé de février 20234 sur « les comp
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour tenter de faire face à ces difficultés, la France s’est inscrite dans une politique d’incitation à l’investissement locatif des particuliers depuis près de 40 ans. Dès le début des années 80 (avec la loi Méhaignerie de 1984) et jusqu’en 2014, pas moins de quatorze dispositifs se sont succédé pour soutenir les ménages investissant dans l’immobilier locatif privé (cf. annexe n° 3). Deux facteurs ont contribué à pérenniser l’utilisation de cette politique : d’une part, le retrait progressif des investisseurs institutionnels de ce secteur d’investissement à partir de la décennie 90 ; d’autre part, la persistance du besoin de logements locatifs en quantité et en qualité.
 
@@ -300,7 +286,6 @@ N.B. Le dates mentionnées dans ce schéma correspondent aux périodes d’appli
 Outre le besoin croissant de logements, le poids des prélèvements fiscaux qui grèvent la propriété foncière en France et constituent un frein à l’investissement locatif, explique la mise en place d’une incitation des ménages pour y orienter leur épargne.
 
 <!-- p. 17 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTON
 
@@ -316,7 +301,6 @@ Par la suite, trois rapports de l’inspection générale des finances et du con
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les annonces gouvernementales de 2023 ont confirmé dans un contexte de crise majeure du secteur du logement, l’extinction de l’avantage fiscal Pinel au 31 décembre 2024, sans pour autant lui substituer un nouveau dispositif incitatif à l’investissement locatif.
 
@@ -335,7 +319,6 @@ Avec des critères d’éligibilité qui ont très largement évolué depuis son
 Le soutien à la construction de logements locatifs destinés aux ménages modestes reste indispensable dans le contexte actuel de crise du secteur, alors que le logement social n’est a priori pas en mesure de répondre à l’ensemble de la demande. Sans formuler de recommandations sur un dispositif en extinction, la Cour conclut par quelques préconisations si une politique publique en faveur de logements privés aux loyers accessibles devait être maintenue.
 
 <!-- p. 19 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -353,7 +336,6 @@ Par ailleurs, la multiplicité des déclarations fiscales à réaliser, le manqu
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Des critères d’éligibilité au dispositif Pinel qui ont régulièrement évolué depuis 2014
 
@@ -370,16 +352,13 @@ Les taux de réduction applicables ont, quant à eux, progressivement été réd
 [^9]: 9 Pour les logements situés dans un quartier prioritaire de la politique de la ville et les logements respectant un niveau élevé de qualité, les taux ne sont pas réduits à partir de 2023.
 
 <!-- p. 21 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉES FISCALES COMPLEXIFIENT SON ÉVALUATION
 
 21
 
-###### Tableau n° 1 : taux de réduction d’impôt liée au dispositif Pinel dans l’hexagone
-
 <!-- tableau id=p021-t213 pages=21 -->
-Tableau n° 1 : taux de réduction d’impôt liée au dispositif Pinel dans l’hexagone
+- **Titre** : Tableau n° 1 : taux de réduction d’impôt liée au dispositif Pinel dans l’hexagone
 
 | Durée de location | 2014 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -407,13 +386,12 @@ Tableau n° 1 : taux de réduction d’impôt liée au dispositif Pinel dans l�
 | › Engagement de location initial de 9 ans | 29 % | 29 % | 26 % | 23 % |
 | ›› Prorogation de 3 ans | 3 % | 3 % | 2 % | 2 % |
 | Total | 32 % | 32 % | 28 % | 25 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du Bulletin officiel des finances publiques – impôts
+- **Source** : Cour des comptes d’après les données du Bulletin officiel des finances publiques – impôts
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Des modalités d’acquisition qui ont été progressivement ajustées
 
@@ -438,7 +416,6 @@ Conformément aux dispositions de l’article 199 novovicies du code général d
 Dans le but de rendre l'aide à l’investissement locatif intermédiaire cohérente avec l’objectif de lutte contre l’artificialisation des sols, les articles 161 de la loi de finances pour 2020, et 169 de la loi de finances pour 2021, ont modifié l’article 199 novovicies du CGI, limitant le bénéfice de l’avantage fiscal aux logements situés dans un bâtiment d'habitation collectif. À la demande des acteurs, cette notion a été précisée par l’administration fiscale qui a conclu que la notion de bâtiment d’habitation collectif nécessite la réalisation de plus de deux logements, groupés dans un seul et même bâtiment (n’impliquant pas nécessairement la superposition verticale des logements, ces derniers pouvant être alignés ou en bande), bâtiment caractérisé par une unité de structure. Il en résulte que ce recentrage a suscité des incertitudes pour bon nombre de programmes immobiliers déjà lancés, dont l’éligibilité au dispositif Pinel devenait incertaine. Cependant, afin de permettre au secteur d’anticiper les effets de cette nouvelle condition, l’entrée en vigueur de celle-ci a été prévue avec un différé d’une année en 2021.
 
 <!-- p. 23 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉES FISCALES COMPLEXIFIENT SON ÉVALUATION
 
@@ -468,7 +445,6 @@ Conformément au décret n° 2022-384 du 17 mars 2022, le logement doit atteindr
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le logement doit également présenter un niveau de qualité d'usage et
 
@@ -483,7 +459,6 @@ Défini à l’article D. 304-1 du CCH, le zonage conventionnellement appelé AB
 Source : DHUP, FE5 ; cartographie DGALN du 25 avril 2022
 
 <!-- p. 25 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉES FISCALES COMPLEXIFIENT SON ÉVALUATION
 
@@ -505,7 +480,6 @@ Les communes de la zone C n’ouvrent, par principe, pas droit à l’avantage f
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Une révision sporadique des communes situées dans chacune des zones
 
@@ -522,7 +496,6 @@ Le particulier investisseur jouit du statut du « bailleur privé », aux yeux d
 [^16]: 16 Arrêté du 2 octobre 2023 modifiant l'arrêté du 1er août 2014 pris en application de l'article D. 304 du CCH.
 
 <!-- p. 27 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉES FISCALES COMPLEXIFIENT SON ÉVALUATION
 
@@ -534,10 +507,8 @@ L’investissement Pinel s’accompagne d’une contrainte administrative que le
 
 Tout d’abord, le formulaire 2044-EB (engagement de location) est spécifique aux biens loués sous un dispositif permettant une réduction d’impôt. La niche fiscale est conditionnée à plusieurs variables : la durée d’engagement de location (six, neuf ou douze ans), le plafonnement des loyers et des revenus du locataire, etc. La première difficulté tient dans la date à laquelle l’investisseur doit effectuer sa déclaration. Celle-ci est variable en fonction de la nature de l’investissement.
 
-###### Tableau n° 2 : détermination du fait générateur pour déclarer un investissement Pinel
-
 <!-- tableau id=p027-t403 pages=27 -->
-Tableau n° 2 : détermination du fait générateur pour déclarer un investissement Pinel
+- **Titre** : Tableau n° 2 : détermination du fait générateur pour déclarer un investissement Pinel
 
 | Nature de l’investissement | Année de déclaration |
 | --- | --- |
@@ -545,29 +516,26 @@ Tableau n° 2 : détermination du fait générateur pour déclarer un investisse
 | › - Acquisition d’un logement en vue de sa réhabilitation - Acquisition d’un logement qui fait l’objet de travaux concourant à la production ou à la livraison d’un immeuble neuf au sens de la TVA | Année d’achèvement des travaux |
 | › - Acquisition d’un logement en état futur d’achèvement - Acquisition d’un local que le contribuable transforme en logement - Acquisition de locaux inachevés, en vue de leur achèvement par le contribuable - Construction d’un logement par le contribuable | Année d’achèvement du logement |
 | › - Souscriptions de parts de SCPI | Date de réalisation de la souscription |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le formulaire 2044-EB renseigne en outre la localisation détaillée du bien, le type de bien, la valeur d’acquisition, la surface, le loyer applicable, l’identité et les ressources du locataire. Ces éléments étant déclaratifs, ils sont de facto susceptibles d’erreurs de saisie. Par ailleurs, le propriétaire bailleur dispose d’un délai de 12 mois après la date d’achèvement des travaux ou après la date d’acquisition du logement, pour trouver un premier locataire. Par conséquent, au moment de sa déclaration initiale, il n’est pas toujours en mesure de préciser certaines informations. Celle-ci doivent être transmises ultérieurement à l’administration fiscale pour continuer à bénéficier de l’avantage fiscal.
 
-###### Tableau n° 3 : pièces à joindre au formulaire 2044 EB
-
 <!-- tableau id=p028-t332 pages=28 -->
-Tableau n° 3 : pièces à joindre au formulaire 2044 EB
+- **Titre** : Tableau n° 3 : pièces à joindre au formulaire 2044 EB
 
 |  | Liste des pièces |
 | --- | --- |
 | Pièces à fournir obligatoirement | - copie du bail ou du contrat de sous-location faisant apparaître le montant du loyer ; - avis d’imposition sur les revenus du locataire. |
 | › Pièces à fournir en fonction des situations | - copie du dépôt de la demande de permis de construire ; - copie de la déclaration d’achèvement des travaux. |
 | › Pièces à tenir à la disposition de l’administration fiscale | - copie des documents justifiant le respect des performances énergétiques ; - copie de l’acte authentique d’acquisition |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les propriétaires bailleurs louant un logement non meublé perçoivent potentiellement des revenus fonciers qu’ils doivent déclarer dans le formulaire 2044 (déclaration de revenus fonciers). Ils effectuent une déclaration dite « au réel » où ils inscrivent les loyers perçus hors charge et déduisent les frais et charges afférents à la location du bien. Si le montant des loyers perçus sur l’année est inférieur à 15 000 €, la déclaration peut être dite simplifiée (système du microfoncier)17 et les charges déductibles prennent la forme d’une déduction forfaitaire de 30 % du montant des loyers hors charges perçus sur l’année.
 
@@ -576,7 +544,6 @@ Ce formulaire n’est pas particulier au propriétaire Pinel. Il permet toutefoi
 [^17]: 17 Toutefois, le contribuable peut opter pour le régime réel d’imposition, même si le montant des loyers perçus sur l’année est inférieur à 15 000 €.
 
 <!-- p. 29 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉES FISCALES COMPLEXIFIENT SON ÉVALUATION
 
@@ -600,7 +567,6 @@ Les rapports et travaux réalisés sur le dispositif Pinel par les différentes 
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tout d’abord, il est important de rappeler que les travaux de la Cour se sont exclusivement fondés sur les déclarations fiscales dématérialisées, excluant ainsi les « déclarations papier ». Or, en 2014, la déclaration fiscale par voie dématérialisée n’était pas encore totale. Par conséquent, des logements n’ont pu être pris en compte dans les analyses de la Cour.
 
@@ -617,25 +583,22 @@ Entre 2018 et 2021, la DGFiP dit avoir procédé à des rappels d’impôt sur l
 [^20]: 20 Sur la période 2014-2020. 21 Cour des comptes, Les dépenses fiscales en faveur de l’investissement locatif des ménages, référé de janvier 2018.
 
 <!-- p. 31 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉES FISCALES COMPLEXIFIENT SON ÉVALUATION
 
 31
 
-###### Tableau n° 4 : nombre de contrôles effectués par la DGFiP comportant un rappel d’impôt sur le revenu et montants correspondants (en droits)
-
 <!-- tableau id=p031-t223 pages=31 -->
-Tableau n° 4 : nombre de contrôles effectués par la DGFiP comportant un rappel d’impôt sur le revenu et montants correspondants (en droits)
+- **Titre** : Tableau n° 4 : nombre de contrôles effectués par la DGFiP comportant un rappel d’impôt sur le revenu et montants correspondants (en droits)
 
 |  | 2018 (en milliers) Nombre | 2018 Montant (en M€) | 2019 (en milliers) Nombre | 2019 Montant (en M€) | 2020 (en milliers) Nombre | 2020 Montant (en M€) | 2021 (en milliers) Nombre | 2021 Montant (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contrôle fiscal externe | 0,02 | 2,60 | 0,02 | 3,00 | 0,01 | 1,00 | 0,01 | 1,10 |
 | Contrôle sur pièce | 0,66 | 7,10 | 1,59 | 24,10 | 2,20 | 34,90 | 4,88 | 77,10 |
 | Total | 0,68 | 9,70 | 1,61 | 27,10 | 2,21 | 35,90 | 4,89 | 78,20 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGFiP
+- **Source** : Cour des comptes d’après les données de la DGFiP
+<!-- /tableau -->
 
 L’accroissement du nombre de rappels d’impôt sur le revenu, effectués sur le fondement de l’article 199 novovicies du CGI, révèle le manque de fiabilité des données renseignées mais la Cour relève que ceux-ci ne sont pour autant pas liés à une stratégie ciblée de contrôle de l’avantage fiscal Pinel par les services de la DGFiP. L’existence de champs libres dans les déclarations fiscales, source d’un nombre d’erreurs important (cf. cahier méthodologique), n’a pas conduit à la mise en place de contrôles automatisés et systématiques au moment de la saisie des données. Dans la réponse apportée au rapport de la Cour relatif à la détection de la fraude fiscale des particuliers22, le ministère de l’économie, des finances et de la souveraineté industrielle et numérique précise que « le recours au datamining sera intensifié dans les années à venir avec pour objectif que les contrôles issus du datamining représentent 50 % des contrôles des particuliers d’ici 2025 ». En complément de ces nécessaires contrôles a posteriori, il convient de sécuriser la saisie des données par une automatisation des champs de la déclaration fiscale à chaque fois que cela est possible (adresses par exemple).
 
@@ -645,7 +608,6 @@ Ces différents constats mettent en exergue la difficulté à mesurer la perform
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 1 : évolution de la dépense fiscale Pinel depuis 2014 (en M€)
 
@@ -654,7 +616,6 @@ Source : Cour des comptes d’après les tomes II des voies et moyens relatif au
 La pertinence du dispositif Pinel aurait dû s’apprécier non seulement en fonction de sa contribution aux objectifs quantitatifs de construction et de rénovation de logements, mais aussi en tenant compte du coût total estimé du dispositif. Or, la DGFiP n’a pas été en mesure de transmettre à la Cour une estimation du coût global de la dépense fiscale à échéance 2038.
 
 <!-- p. 33 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L'ÉVOLUTION CONSTANTE DU DISPOSITIF PINEL ET LE MANQUE DE ROBUSTESSE DES DONNÉES FISCALES COMPLEXIFIENT SON ÉVALUATION
 
@@ -669,7 +630,6 @@ Le dispositif Pinel s’est inscrit dans cet objectif de promotion de l’invest
 En outre, les modalités de déclaration fiscale de ces investissements se révèlent complexes et manquent de standardisation, entraînant des erreurs fréquentes de saisie, voire l'omission de certaines informations. Enfin, il existe peu de contrôles a posteriori concernant l'éligibilité effective au dispositif, alors même que de nombreuses erreurs ou omissions ont été relevées par la Cour à la seule lecture des bases disponibles de la DGFiP.
 
 <!-- p. 35 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -691,7 +651,6 @@ En dépit de ces défis, le dispositif Pinel a permis la mise sur le marché de 
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - La mobilisation de l’épargne des particuliers vers le secteur du logement intermédiaire
 
@@ -705,7 +664,6 @@ Les investisseurs Pinel constituent une population déjà observée dans divers 
 
 <!-- p. 37 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -725,7 +683,6 @@ Source : Cour des comptes d’après les déclarations d’impôt sur le revenu 
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Des propriétaires qui investissent majoritairement dans leur région de résidence
 
@@ -745,7 +702,6 @@ Les franciliens, s’ils investissent dans les départements d’Île-de-France,
 
 <!-- p. 39 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -759,7 +715,6 @@ Les propriétaires ultramarins investissent, quant à eux, aussi bien dans l’h
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Les motivations, avant tout financières, de l’investissement Pinel
 
@@ -779,7 +734,6 @@ Cependant, l'effet de levier comporte également des risques. D’une part, plus
 
 <!-- p. 41 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -797,7 +751,6 @@ Si l’avantage fiscal apparait comme le principal élément déclencheur de l�
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 21 % sur 12 ans dans l’Hexagone). Cette situation s’explique principalement par le manque d’information des investisseurs sur les taux applicables, sur la structure du marché immobilier local mais aussi par les difficultés inhérentes aux territoires ultramarins (difficultés de gestion du bien liées à l’éloignement, délais de construction allongés et risques de dégradation plus rapide du bien en raison des conditions climatiques).
 
@@ -813,7 +766,6 @@ Cette estimation apparait toutefois quelque peu optimiste. En effet, le cabinet 
 
 <!-- p. 43 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -833,7 +785,6 @@ Si l’un des objectifs du dispositif Pinel est bien de proposer des logements d
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 4 : stratégie des investisseurs après la première période d’engagement
 
@@ -847,7 +798,6 @@ La direction de l’habitat, de l’urbanisme et des paysages (DHUP), partageant
 
 <!-- p. 45 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -869,7 +819,6 @@ En 2014, dans un contexte de crise du logement, le Gouvernement avait souhaité 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 5 : évolution des ventes brutes33 en investissement locatif aidé dans le neuf entre 2003 et 2014
 
@@ -883,7 +832,6 @@ Le Gouvernement estimait que le nouveau dispositif devrait conduire à la produc
 
 <!-- p. 47 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -903,7 +851,6 @@ Pour tenter de corriger ce biais, la Cour a dans un premier temps isolé les dé
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Afin d’affiner ses estimations, elle s’est, dans un deuxième temps, intéressée à l’adresse du bien déclarée par les propriétaires. En supposant que chaque adresse ne comporte qu’un seul logement, elle obtient un nombre de 42 522 logements bénéficiant du dispositif Pinel sur la période. Toutefois, l’hypothèse d’un unique bien à une même adresse ne peut être retenue, certains immeubles d’habitations collectives ayant par exemple été, au début du dispositif, intégralement composés de logements bénéficiant de l’avantage fiscal Pinel. Ainsi, les 42 522 adresses déclarées constituent un minorant du nombre effectif de logements dits Pinel.
 
@@ -913,7 +860,6 @@ Enfin, la Cour a procédé à l’exploitation des données des déclarations d�
 
 <!-- p. 49 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -929,7 +875,6 @@ Par ailleurs, les dépenses fiscales devant régulièrement donner lieu à des �
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À l’avenir, il convient pour le Gouvernement, outre d’assortir les politiques publiques d’objectifs mesurables, de se doter des outils nécessaires pour évaluer la performance des dispositifs fiscaux qui y contribuent.
 
@@ -943,16 +888,13 @@ Les professionnels de gestion en patrimoine rencontrés par la Cour estiment que
 
 <!-- p. 51 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
 51
 
-###### Tableau n° 5 : répartition des déclarations fiscales 2044-EB par modalité d’investissement
-
 <!-- tableau id=p051-t215 pages=51 -->
-Tableau n° 5 : répartition des déclarations fiscales 2044-EB par modalité d’investissement
+- **Titre** : Tableau n° 5 : répartition des déclarations fiscales 2044-EB par modalité d’investissement
 
 |  | Modalités d’investissement | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -966,9 +908,9 @@ Tableau n° 5 : répartition des déclarations fiscales 2044-EB par modalité d�
 |  | Logement issu de la transformation d'un local affecté à un usage autre que l'habitation qui entre dans le champ de la TVA |  | 10 | 12 | 24 | 9 | 4 | 4 | 63 |
 |  | Non renseigné | 195 | 484 | 1 099 | 1 663 | 1 799 | 602 | 794 | 6 636 |
 |  | Total général | 3 669 | 20 064 | 39 095 | 52 627 | 54 070 | 41 933 | 32 473 | 243 931 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DGFiP
+- **Source** : Cour des comptes d’après les données DGFiP
+<!-- /tableau -->
 
 #### C - Les effets induits du dispositif Pinel sur le déclenchement des opérations de construction
 
@@ -978,7 +920,6 @@ Alors que la mise en œuvre du dispositif Duflot a coïncidé avec une chute des
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Indicateurs de mesure des effets à court terme de l’aide fiscale à l’investissement locatif Pinel
 
@@ -1000,7 +941,6 @@ Pour fonder ses résultats, la Cour s’est appuyée sur les bases de données s
 
 <!-- p. 53 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1010,10 +950,8 @@ SOIENT PRÉCISÉMENT MESURABLES
 
 Rapportée au nombre total de réservations de logements neufs (particuliers et institutionnels compris)36, la part des investisseurs Pinel, prenant comme hypothèse que chacune des déclarations fiscales recensées correspond à un logement), est notable puisqu’elle atteint 26 % sur la période sous revue.
 
-###### Tableau n° 6 : évolution des réservations de logements neufs entre 2014 et 2020 (France entière)
-
 <!-- tableau id=p053-t316 pages=53 -->
-Tableau n° 6 : évolution des réservations de logements neufs entre 2014 et 2020 (France entière)
+- **Titre** : Tableau n° 6 : évolution des réservations de logements neufs entre 2014 et 2020 (France entière)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1025,22 +963,19 @@ Tableau n° 6 : évolution des réservations de logements neufs entre 2014 et 20
 | Part des investisseurs dans les réservations de logements neufs [(B+C)/A] | 44 % | 53 % | 53 % | 54 % | 61 % | 61 % | 64 % | 57 % |
 | Part des investissements Pinel dans le total des réservations de logements neufs (E/A) | 4 % | 20 % | 31 % | 40 % | 32 % | 24 % | 21 % | 26 % |
 | Part des investisseurs ayant eu recours au dispositif Pinel [E/(B+C)] | 10 % | 38 % | 58 % | 75 % | 52 % | 39 % | 33 % | 45 % |
-<!-- /tableau -->
 
-Sources : *Observatoire de l’immobilier, Fédération des promoteurs immobiliers Les chiffres du logement neuf 3ème trimestre 2023 ** Données SDES, 4ème trimestre 2022, *** Données 2044EB.
+- **Source** : *Observatoire de l’immobilier, Fédération des promoteurs immobiliers Les chiffres du logement neuf 3ème trimestre 2023 ** Données SDES, 4ème trimestre 2022, *** Données 2044EB.
+<!-- /tableau -->
 
 [^36]: 36 Les données du SDES sur la commercialisation des logements neufs n’ont pris en compte les réservations de logements neufs par les institutionnels qu’à compter de 2018.
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce constat, opéré à l’échelle nationale, se vérifie également au niveau local, où, parmi un échantillon de communes observées par la Cour, le taux de logements bénéficiant de l’aide fiscale Pinel parmi les logements commencés varie entre 7 % et 40 % (Toulouse étant la commune française dans laquelle il y a eu, au cours de la période, le plus grand nombre de logements déclarés Pinel).
 
-###### Tableau n° 7 : part de déclarations fiscales Pinel parmi les logements commencés37 dans un échantillon de communes observées par la Cour entre 2015 et 2020
-
 <!-- tableau id=p054-t307 pages=54 -->
-Tableau n° 7 : part de déclarations fiscales Pinel parmi les logements commencés37 dans un échantillon de communes observées par la Cour entre 2015 et 2020
+- **Titre** : Tableau n° 7 : part de déclarations fiscales Pinel parmi les logements commencés37 dans un échantillon de communes observées par la Cour entre 2015 et 2020
 
 |  | Nombre de logements commencés | Nombre de déclarations fiscales Pinel | Taux de déclarations Pinel dans le total des logements commencés |
 | --- | --- | --- | --- |
@@ -1053,9 +988,9 @@ Tableau n° 7 : part de déclarations fiscales Pinel parmi les logements commenc
 | Saint-Denis (93) | 4 242 | 891 | 21 % |
 | Remire-Montjoly (973) | 964 | 272 | 28 % |
 | Saint-Paul (974) | 4 737 | 350 | 7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGFiP et les données de l’Observatoire des territoires 2015 à 2020
+- **Source** : Cour des comptes d’après les données de la DGFiP et les données de l’Observatoire des territoires 2015 à 2020
+<!-- /tableau -->
 
 - Part de déclarations Pinel sur le total des réservations de logements neufs ou réhabilités aux particuliers (investisseurs et propriétaires accédants)
 
@@ -1065,7 +1000,6 @@ Rapporté au total des ventes aux particuliers de logements neufs ou réhabilit�
 
 <!-- p. 55 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1083,7 +1017,6 @@ Pour autant, la comparaison entre les communes situées en zone B2 (exclues du d
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 8 : évolution du nombre de logements commencés dans un échantillon de communes de la zone B1 et de la zone B2, entre 2014 et 2020
 
@@ -1097,7 +1030,6 @@ Certaines des collectivités rencontrées par la Cour ont précisé que le dispo
 
 <!-- p. 57 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1129,7 +1061,6 @@ Elle précise que pour financer une opération en vente en état futur d’achè
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour rejoint en ce sens le constat fait par l’IGF et le CGEDD40 selon lequel « le dispositif « Pinel » emporte un effet d’allocation de l’épargne des particuliers vers le secteur du logement, puisque la réduction d’impôt incite les particuliers à orienter leur épargne sur une durée longue de 6, 9 ou 12 ans vers le financement de la construction de logement locatif neuf. Le dispositif garantit donc l’existence d’une source de financement pour le secteur du logement locatif neuf ».
 
@@ -1143,7 +1074,6 @@ Dans un rapport paru en juillet 2023, l’Agence nationale de contrôle du logem
 
 <!-- p. 59 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1175,12 +1105,9 @@ Principalement acquis en ventes en l’état futur d’achèvement, les logement
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 8 : péréquation dans la construction d’opérations mixtes
 
 <!-- tableau id=p060-t196 pages=60 -->
-Tableau n° 8 : péréquation dans la construction d’opérations mixtes
+- **Titre** : Tableau n° 8 : péréquation dans la construction d’opérations mixtes
 
 | * | Dijon (21) | Toulouse (31) | Brest (29) | Orsay (91) | Rennes (35) |
 | --- | --- | --- | --- | --- | --- |
@@ -1202,7 +1129,7 @@ Tableau n° 8 : péréquation dans la construction d’opérations mixtes
 | Péréquation pour un T2 de 40 m2 | 6 112 € HT | 9 978 € HT | Néant | 11 768,4 € HT | 5 457,6 € HT |
 | Pourcentage de la contribution du m2 privé à la construction du m2 social | 7 % | 8,72 % | 0 %* | 8,33 % | 6 % |
 
-* Les logements sociaux sont, pour cette opération, uniquement des PLS, achetés plus chers par les bailleurs sociaux et ne bénéficiant donc pas du mécanisme de péréquation. Source : Cour des comptes d’après les données des promoteurs immobiliers
+- **Note** : * Les logements sociaux sont, pour cette opération, uniquement des PLS, achetés plus chers par les bailleurs sociaux et ne bénéficiant donc pas du mécanisme de péréquation. Source : Cour des comptes d’après les données des promoteurs immobiliers
 <!-- /tableau -->
 
 45 [(𝑝𝑟𝑖𝑥 𝑑𝑒 𝑟𝑒𝑣𝑖𝑒𝑛𝑡 𝑑𝑒𝑠 𝑙𝑜𝑔𝑒𝑚𝑒𝑛𝑡𝑠 𝑠𝑜𝑐𝑖𝑎𝑢𝑥 – 𝑝𝑟𝑖𝑥 𝑑𝑒 𝑣𝑒𝑛𝑡𝑒 𝑑𝑒𝑠 𝑙𝑜𝑔𝑒𝑚𝑒𝑛𝑡𝑠 𝑠𝑜𝑐𝑖𝑎𝑢𝑥) ∗ 𝑠𝑢𝑟𝑓𝑎𝑐𝑒 𝑡𝑜𝑡𝑎𝑙 𝑒𝑛 𝑚2 𝑑𝑒𝑠 𝑙𝑜𝑔𝑒𝑚𝑒𝑛𝑡𝑠 𝑠𝑜𝑐𝑖𝑎𝑢𝑥]
@@ -1211,7 +1138,6 @@ Tableau n° 8 : péréquation dans la construction d’opérations mixtes
 
 <!-- p. 61 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1237,7 +1163,6 @@ Aux termes de l’article 17 de la loi n°89-462 du 6 juillet 1989, notamment ap
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le dispositif Pinel s’appuie, quant à lui, sur l’article D.304-1 du code
 
@@ -1251,7 +1176,6 @@ Le dispositif Pinel concerne également les opérations réalisées dans les com
 
 <!-- p. 63 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1261,25 +1185,22 @@ casernes militaires. La majorité des communes couvertes par un CRSD sont donc e
 
 Le tableau ci-dessous met en évidence la priorité donnée aux zones tendues pour la construction de « logements Pinel », étant rappelé qu’en 2023, seules les zones Abis, A et B1 demeurent éligibles au dispositif.
 
-###### Tableau n° 9 : nombre de communes et de logements par zone
-
 <!-- tableau id=p063-t509 pages=63 -->
-Tableau n° 9 : nombre de communes et de logements par zone
+- **Titre** : Tableau n° 9 : nombre de communes et de logements par zone
 
 | Zones | A bis | A | B1 | B2 | C | N/A | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de communes 2014 | 77 | 650 | 1 546 | 3 900 | 30 507 |  | 36 680 |
 | Nombre de communes 202354 | 76 | 716 | 1 677 | 3 651 | 28 825 |  | 34 945 |
 | Nombre total de « logements Pinel » (en 2020) | 10 723 | 68 436 | 135 620 | 27 709 | 933 | 510 | 243 931 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^53]: 53 Les communes de la communauté urbaine d’Arras étaient, jusqu’en 2023, toutes situées en zones B2 ou C, donc éligibles au dispositif Pinel que sous réserve de dérogations. Depuis l’arrêté du 2 octobre 2023 modifiant l'arrêté du 1er août 2014 pris en application de l'article D. 304-1 du CCH, la commune d’Arras est passée en zone B1. 54 La répartition des communes par zone prend en compte les 209 reclassements effectués en octobre 2023.
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les logements sont principalement situés, en volume, en zone B1, avec une part (55,6 %) supérieure à ce que représente cette zone en termes de parc locatif privé en France (28 %). La zone Abis est peu sollicitée pour des raisons de disponibilité et de coût du foncier. Avec 16,3 % des « logements Pinel », la région Île-de-France ne vient qu’au deuxième rang derrière l’Occitanie (17,5 %). Au total, plus de 83 % des logements construits ou rénovés grâce au dispositif Pinel se situent dans les zones tendues A et B1.
 
@@ -1289,7 +1210,6 @@ Source : Cour des comptes d’après les données de la DGFiP
 
 <!-- p. 65 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1305,7 +1225,6 @@ Source : Cour des comptes, enquête auprès de propriétaires de logements bén�
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Un dispositif qui ne constitue pas un outil de politique locale du logement
 
@@ -1321,7 +1240,6 @@ Alors que les communes sont supposées intervenir au vu d’un « déséquilibre
 
 <!-- p. 67 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1341,7 +1259,6 @@ Pourtant, la réduction des plafonds de loyer du dispositif d’aide à l’inve
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette possibilité a été très peu utilisée, à l’exception des régions Île-de-France et Auvergne-Rhône-Alpes. La modulation des plafonds de loyers présente l’inconvénient de nuire à la visibilité des investisseurs et des promoteurs, car ils sont soumis à la parution d’arrêtés préfectoraux. Un autre frein est le manque de données robustes et suffisamment localisées sur les loyers pour établir, en toute sécurité juridique, ces loyers plafonds réduits. Or, une modulation des plafonds de loyer pourrait considérablement améliorer l’efficience du dispositif en permettant de mieux calibrer les plafonds « Pinel » en fonction des loyers de marché.
 
@@ -1351,7 +1268,6 @@ Une expérimentation en région Bretagne, prévue à l’article 164 de la loi d
 
 <!-- p. 69 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1369,7 +1285,6 @@ La DGFiP conteste un certain nombre de conclusions de ce rapport d’étape et s
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Alors que les loyers y diminuent corrélativement avec l’éloignement de la commune de Rennes, les 25 communes constituant la métropole de Rennes ont obtenu un maintien de l’entière éligibilité de leur territoire, pendant que certaines zones de la commune de Rennes elle-même, plus en tension (mais constituées de zones non constructibles ou commerciales ou de parties historiques de la ville où le Pinel ne pouvait se développer) ont été exclues. 14 communes parmi ces 25 éligibles au dispositif « Pinel » disposent d’un plafond de loyer social supérieur au loyer de marché, ce qui n’a pas eu pour effet d’exclure ces territoires périphériques de l’expérimentation (exemple de Vézin-le-Coquet). Si elle juge le dispositif globalement cohérent avec les objectifs nationaux, la DHUP reconnait que certains classements posent question, notamment lorsque l’écart entre loyers de marché et plafonds de loyer du parc social est faible.
 
@@ -1383,7 +1298,6 @@ L’idée que le maillage infra-communal ait pu constituer un moyen de lutter co
 
 <!-- p. 71 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1405,7 +1319,6 @@ Selon l’Insee, en près de 50 ans, la taille des ménages français62 est pass
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le cabinet PrimeView observe, en lien avec le plafond de défiscalisation, « une légère baisse de la surface habitable des biens acquis entre les dispositifs Besson, Robien et Robien recentré (fourchette comprise entre 50 m² et 70 m² pour un T2 à T3) par rapport aux dispositifs suivants (Scellier, Duflot et Pinel). Aujourd’hui, les investisseurs privilégient l’acquisition de logements dont la surface est comprise entre 40 m² et 60 m², toujours pour des T2 et T3 »65.
 
@@ -1419,7 +1332,6 @@ Source : Cour des comptes d’après les données 2044-EB
 
 <!-- p. 73 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1439,13 +1351,11 @@ Le centre d'études et d'expertise sur les risques, la mobilité et l'aménageme
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pinel. S’agissant principalement de logements neufs, les logements dits Pinel observés par la Cour, pas plus que les résidences dans lesquels ils se situent, ne présentent de fragilités ou de dégradations imputables aux caractères locatif et intermédiaire de certains logements. De plus, peu de résidences comportant des « logements Pinel » sont intégralement ou très largement destinées à l’investissement locatif. Nombre d’entre elles font l’objet d’une mixité de l’habitat souvent imposée dans les documents d’urbanisme des collectivités locales.
 
 <!-- p. 75 -->
 <!-- entete-page: LE DISPOSITIF PINEL A MOBILISÉ L’ÉPARGNE DES PARTICULIERS VERS LE SECTEUR DU LOGEMENT, SANS QUE SES EFFETS -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SOIENT PRÉCISÉMENT MESURABLES
 
@@ -1460,7 +1370,6 @@ Alors que les professionnels du secteur voient dans le dispositif Pinel un outil
 [^69]: 69 IGF-CGEDD, Évaluation du dispositif d’aide fiscale à l’investissement locatif Pinel, novembre 2019 ; cabinet PrimeView, Étude d’évaluation de l’efficacité passée, actuelle et future des dispositifs fiscaux incitatifs soutenant l’investissement immobilier neuf locatif en France, 30 septembre 2019.
 
 <!-- p. 77 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1480,7 +1389,6 @@ L’investisseur dispose d’un délai d’un an, à compter de l’achèvement 
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Une durée de location relativement souple
 
@@ -1490,10 +1398,8 @@ Alors que la plupart des dispositifs qui l’ont précédé (hormis la loi Méha
 
 Pendant toute la durée de la location, le particulier investisseur est tenu de louer le bien en-deçà d’un certain plafond, variable en fonction de la zone dans laquelle se situe le bien et de sa superficie. Le bulletin officiel des finances publiques (BOFiP) publie annuellement une actualisation des plafonds de loyer mensuel par m2, charges non comprises. Ce plafond est révisé au 1er janvier de chaque année, en fonction de l’indice de référence des loyers (IRL). Indépendamment du zonage, le décret distingue les biens situés dans l’hexagone de ceux localisés en outre-mer70.
 
-###### Tableau n° 10 : évolution des plafonds de loyer mensuel, par m2, charges non comprises
-
 <!-- tableau id=p078-t462 pages=78 -->
-Tableau n° 10 : évolution des plafonds de loyer mensuel, par m2, charges non comprises
+- **Titre** : Tableau n° 10 : évolution des plafonds de loyer mensuel, par m2, charges non comprises
 
 |  | Zone A Bis | Zone A | Zone B1 | Zones B2 et C | Guadeloupe, La Réunion, Mayotte, Guyane, Martinique, Saint-Martin, Saint-Pierre-et-Miquelon | Polynésie française, Nouvelle-Calédonie, Wallis-et-Futuna |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,14 +1411,13 @@ Tableau n° 10 : évolution des plafonds de loyer mensuel, par m2, charges non c
 | 2019 | 17,17 | 12,75 | 10,28 | 8,93 | 10,37 | 12,80 |
 | 2020 | 17,43 | 12,95 | 10,44 | 9,07 | 10,48 | 12,81 |
 | 2021 | 17,55 | 13,04 | 10,51 | 9,13 | 10,55 | 12,83 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du Bulletin officiel des finances publiques – Impôts
+- **Source** : Cour des comptes d’après les données du Bulletin officiel des finances publiques – Impôts
+<!-- /tableau -->
 
 [^70]: 70 Comme rappelé supra, les plafonds de loyer peuvent être réduits, dans des conditions définies par décret, par le préfet de région après avis du comité régional de l'habitat et de l'hébergement, afin d'être adaptés aux particularités des marchés locatifs locaux.
 
 <!-- p. 79 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF PINEL BÉNÉFICIE AUX MÉNAGES EFFECTIVEMENT VISÉS
 
@@ -1530,7 +1435,6 @@ Les loyers moyens dans le marché locatif privé (hors charges) sont alors souve
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour autant, ces charges locatives ne prennent pas en compte les charges privatives en énergie. Or, d’après le SDES71, dans l’ensemble du parc locatif privé au 1er janvier 2023, près des trois-quarts (73 %) des logements sont classés D à G, alors que les « logements Pinel » sont classés A ou B (diagnostic de performance énergétique - DPE - neuf). Cela implique que pour les locataires, les charges en matière d’énergie du parc locatif privé sont majoritairement plus élevées que dans un « logement Pinel ». Cet élément des charges privatives n’est pas pris en compte dans la comparaison ce qui nuit à la pertinence de l’exercice.
 
@@ -1540,10 +1444,8 @@ Le logement doit être loué non-meublé et à titre d’habitation principale d
 
 ###### Tableau n° 11 : plafonds de revenus des locataires d’un « logement Pinel »
 
-###### en métropole (revenu fiscal de référence de 2019 – bail conclu en 2021)
-
 <!-- tableau id=p080-t436 pages=80 -->
-en métropole (revenu fiscal de référence de 2019 – bail conclu en 2021)
+- **Titre** : en métropole (revenu fiscal de référence de 2019 – bail conclu en 2021)
 
 | La composition du foyer locataire | Zone A bis | Zone A | Zone B1 | Zone B2 |
 | --- | --- | --- | --- | --- |
@@ -1554,14 +1456,13 @@ en métropole (revenu fiscal de référence de 2019 – bail conclu en 2021)
 | › \+ trois personnes à charge | 106 807 € | 97 766 € | 71 340 € | 63 206 € |
 | › \+ quatre personnes à charge | 120 186 € | 109 017 € | 80 399 € | 72 359 € |
 | › Majoration par personne à charge supplémentaire | 13 390 € | 12 258 € | 8 969 € | 8 070 € |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du Bulletin officiel des finances publiques – Impôts
+- **Source** : Cour des comptes d’après les données du Bulletin officiel des finances publiques – Impôts
+<!-- /tableau -->
 
 [^71]: 71 Le SDES est le service statistique des ministères en charge du logement, des transports, de l'énergie, de l'environnement, du climat et du développement durable. Sources : Fidéli 2021 ; Ademe, base des DPE d’octobre 2022 à mars 2023. France métropolitaine, Calculs SDE).
 
 <!-- p. 81 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF PINEL BÉNÉFICIE AUX MÉNAGES EFFECTIVEMENT VISÉS
 
@@ -1569,10 +1470,8 @@ LE DISPOSITIF PINEL BÉNÉFICIE AUX MÉNAGES EFFECTIVEMENT VISÉS
 
 ###### Tableau n° 12 : plafonds de revenus des locataires d’un « logement Pinel »
 
-###### en outre-mer (revenu fiscal de référence de 2019 – bail conclu en 2021
-
 <!-- tableau id=p081-t210 pages=81 -->
-en outre-mer (revenu fiscal de référence de 2019 – bail conclu en 2021
+- **Titre** : en outre-mer (revenu fiscal de référence de 2019 – bail conclu en 2021
 
 | La composition du foyer fiscal | Guadeloupe – Guyane – Martinique – Mayotte – La Réunion | Saint-Martin – Saint-Pierre-et-Miquelon | Polynésie française – Nouvelle-Calédonie – Îles Wallis et Futuna |
 | --- | --- | --- | --- |
@@ -1583,9 +1482,9 @@ en outre-mer (revenu fiscal de référence de 2019 – bail conclu en 2021
 | › \+ trois personnes à charge | 65 241 € | 65 241 € | 70 923 € |
 | › \+ quatre personnes à charge | 73 527 € | 73 527 € | 79 928 € |
 | › Majoration par personne à charge supplémentaire | \+ 8 206 € | \+ 8 206 € | \+ 8 920 € |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du Bulletin officiel des finances publiques – Impôts
+- **Source** : Cour des comptes d’après les données du Bulletin officiel des finances publiques – Impôts
+<!-- /tableau -->
 
 ## II - Le profil des locataires, bénéficiaires d’un loyer plafonné
 
@@ -1599,7 +1498,6 @@ Les limites précédemment indiquées dans l’exploitation des données issues 
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En raison de l’évolution de la composition du ménage et des besoins afférents en termes de surface, la durée d’occupation d’un logement augmente assez logiquement avec le nombre de pièces qu’il comporte. Le « logement Pinel » est donc un logement temporaire, plus des deux tiers des locataires l’occupant entre une et deux années seulement. Ce constat n’est pas fondamentalement différent de ce qui est observé dans le parc locatif privé à tailles équivalentes. À titre d’exemple, dans la métropole parisienne, la durée médiane d’occupation des logements de superficie similaire se situe entre 2,5 et 3 ans.
 
@@ -1610,7 +1508,6 @@ Source : OLAP, étude juin 2022
 Les deux tiers des répondants à l’enquête réalisée exercent une activité professionnelle ; un quart sont des personnes retraitées ou des étudiants, sans pour autant que ces derniers aient un quelconque lien familial avec le bailleur.
 
 <!-- p. 83 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF PINEL BÉNÉFICIE AUX MÉNAGES EFFECTIVEMENT VISÉS
 
@@ -1634,7 +1531,6 @@ Les limites tant méthodologiques que techniques de l’exploitation des donnée
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Une gestion locative des logements Pinel principalement externalisée
 
@@ -1649,7 +1545,6 @@ Malgré cela, la Fédération nationale de l’immobilier (FNAIM) se dit plutôt
 [^73]: 73 Quatre métiers cohabitent dans la filière de l’intermédiation entre locataires, bailleurs, vendeurs ou acquéreurs, sans que tous les acteurs économiques de la filière ne pratiquent l’ensemble de ces métiers : la promotion immobilière, la transaction immobilière, la gestion locative (prise à bail) et la gestion d’immeuble comme syndic. Le détail des enjeux pour chacun, face aux « logements Pinel » est développé en annexe n° 6.
 
 <!-- p. 85 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF PINEL BÉNÉFICIE AUX MÉNAGES EFFECTIVEMENT VISÉS
 
@@ -1669,7 +1564,6 @@ Cet exemple est révélateur d’une situation confirmée par les diverses visit
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## IV - L’influence du dispositif Pinel dans le secteur du logement
 
@@ -1684,7 +1578,6 @@ Comme le souligne la DHUP dans sa réponse à la contradiction, pour trois de ce
 [^74]: 74 Le LLi a été institué par l'article 73 de la loi de finances pour 2014, complété ultérieurement par la loi de finances pour 2021. Généralement, les bâtiments LLi sont construits et gérés par des organismes HLM ou organismes de logement social. Les critères de sélection des locataires sont rigoureux, afin de s'assurer que les logements intermédiaires profitent à ceux qui en ont le plus besoin. Pour pouvoir bénéficier d'un logement LLi, les candidats locataires doivent notamment être salariés d'une entreprise du secteur privé non-agricole comptant au moins dix employés. Le logement doit être loué à usage de résidence principale. 75 Distribué par la Caisse des dépôts et consignations et par tous les établissements de crédit ayant signé une convention avec elle, le PLi est un dispositif favorisant l'investissement dans la location immobilière. Le bénéficiaire du PLi s'engage à mettre le bien acquis en location pour une période équivalente à celle du prêt, oscillant habituellement entre neuf et 30 ans. Il s'adresse à divers profils d'investisseurs. 76 Décret du 30 septembre 2014 relatif aux logements intermédiaires.
 
 <!-- p. 87 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF PINEL BÉNÉFICIE AUX MÉNAGES EFFECTIVEMENT VISÉS
 
@@ -1716,21 +1609,18 @@ Bien que le Prêt locatif social (PLS) ne soit pas strictement classé parmi les
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 13 : comparaison des plafonds de loyers en € au m2 (en 2024)
 
 <!-- tableau id=p088-t210 pages=88 -->
-Tableau n° 13 : comparaison des plafonds de loyers en € au m2 (en 2024)
+- **Titre** : Tableau n° 13 : comparaison des plafonds de loyers en € au m2 (en 2024)
 
 | Zones | A bis | A | B1 | B2 | C |
 | --- | --- | --- | --- | --- | --- |
 | Pinel, LLi et PLi après 2014 | 18,89 | 14,03 | 11,31 | 9,83 | 9,83 |
 | PLS | 14,68 | 11,31 | 9,75 | 9,34 | 8,66 |
 | Écarts | 28,67 % | 24,05 % | 16 % | 5,25 % | 13,51 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du Bulletin officiel des finances publiques et de l’Union Sociale pour l’Habitat
+- **Source** : Cour des comptes d’après les données du Bulletin officiel des finances publiques et de l’Union Sociale pour l’Habitat
+<!-- /tableau -->
 
 Pour les plafonds de loyers autorisés, entre les PLS et les « logements Pinel », l’écart se situe entre 28 % en zone tendue et 5 % en zone B2. Les plafonds de loyers des logements intermédiaires se situent nettement au-dessus des plafonds de loyers des PLS, en zone tendue.
 
@@ -1747,7 +1637,6 @@ Compte tenu de la proximité des conditions d’accès entre parc social et « l
 Deux éléments explicatifs peuvent être avancés : la qualité médiocre des logements vacants dans le parc HLM et la proportion non négligeable de ménages à la recherche d’un logement au-dessus des plafonds de ressources exigés pour entrer dans le parc HLM.
 
 <!-- p. 89 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF PINEL BÉNÉFICIE AUX MÉNAGES EFFECTIVEMENT VISÉS
 
@@ -1765,7 +1654,6 @@ Source : Cour des comptes d’après les données de l’Insee et de la DGFiP
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 3 - À l’échelle du quartier, un dispositif qui peut avoir une double influence sur les prix du marché
 
@@ -1776,7 +1664,6 @@ A contrario, en participant à la requalification de quartiers, ils sont égalem
 [^78]: 78 En effet, ils préfèrent louer au prix du marché, par exemple un T1 à 400 € par mois, là où le plafond Pinel leur imposerait 300 €. Ce différentiel de loyer de 1 200 € par an est plus élevé que le rapport de la « niche fiscale » (autour de 900 € par an).
 
 <!-- p. 91 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DISPOSITIF PINEL BÉNÉFICIE AUX MÉNAGES EFFECTIVEMENT VISÉS
 
@@ -1797,7 +1684,6 @@ Le « logement Pinel » s’inscrit dans le parcours résidentiel classique. C�
 Le principal écueil réside dans la présence temporaire de ces logements dans le parc des loyers intermédiaires, puisque dès la sixième année le propriétaire peut décider de ne plus le louer.
 
 <!-- p. 93 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Conclusion générale
 
@@ -1817,7 +1703,6 @@ Dans le contexte actuel de crise du secteur immobilier, le besoin annuel de nouv
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La signature, le 20 mars 2024, du Pacte pour le logement intermédiaire entre le Gouvernement et les acteurs du secteur (opérateurs du logement intermédiaire, investisseurs et intermédiaires financiers), vise à financer sur trois ans la construction de 75 000 logements intermédiaires, soit 25 000 par an correspondant à un peu moins de 7 % du besoin annuel estimé par les services de l’État.
 
@@ -1836,7 +1721,6 @@ Le Pacte pour le logement intermédiaire vient concrétiser cet objectif. Parmi 
 [^79]: 79 Si le Pacte énonce que de nouveaux publics pourront en bénéficier, ciblant les habitants des résidences gérées (étudiants, séniors, travailleurs saisonniers), il convient de souligner que le dispositif Pinel permet déjà de financer des logements dans ce type de résidence. 80 Les investisseurs institutionnels ont toutefois indiqué au cours de l’enquête de la Cour des comptes qu’ils conditionnaient leur intervention à l’application d’un taux de TVA à 10 % (elle est à 20 % pour le Pinel), et d’une baisse de l’impôt sur les sociétés, en compensation du paiement des taxes foncières liées à ces futurs logements abordables.
 
 <!-- p. 95 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CONCLUSION GÉNÉRALE
 
@@ -1861,7 +1745,6 @@ Cependant, selon l’Association française de l’immobilier locatif et les con
 [^81]: 81 Qui serait, selon eux, aussi coûteuse que l’avantage fiscal Pinel et ne conduirait pas nécessairement à la construction de nouveaux logements, mais plutôt au rachat et à la réhabilitation de logements existants.
 
 <!-- p. 97 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -1871,12 +1754,10 @@ de la situation personnelle et dans les vérifications de comptabilité
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CGEDD ........ Conseil Général de l’Environnement et du Développement Durable puis l’Inspection générale de l’environnement et du développement durable (IGEDD) depuis le 1er septembre 2022 CGI ............... Code général des impôts CGP .............. Conseiller en gestion du patrimoine CPO .............. Conseil des prélèvements obligatoires CRHH .......... Comité régional de l’habitat et de l’hébergement Crous ............ Centre régional des œuvres universitaires et scolaires CRSD ........... Contrat de redynamisation de site de défense CSL .............. Compte satellite de la comptabilité nationale dédié spécifiquement au logement CSP .............. Contrôle fiscal sur pièces des particuliers effectué par la DGFIP en matière d’impôt sur le revenu, d’impôt sur la fortune immobilière et de fiscalité immobilière DGFIP .......... Direction générale des finances publiques DHUP ........... Direction de l’habitat, de l’urbanisme et des paysages DMTO .......... Droits de mutation à titre onéreux DOC ............. Déclaration d’ouverture de chantier DPE .............. Diagnostic de performance énergétique Ensae ............ École nationale de la statistique et de l'administration économique EPCI ............. Établissement public de coopération intercommunale FNAIM ......... Fédération nationale de l’immobilier FPI ................ Fédération des promoteurs immobiliers GOU ............. Grandes opérations d’urbanisme HC ................ Hors charges locatives HCC ............. Haut conseil pour le climat HPE .............. Haute performance énergétique Idheal ............ Institut des Hautes Études pour l’Action dans le Logement IGF ............... Inspection Générale des Finances Insee ............. Institut national de la statistique et des études économiques Iris ................ Ilots Regroupés pour l’Information Statistique définis par l’INSEE IRL ............... Indice de référence des loyers IS .................. Impôt sur les sociétés LFI................ Loi de finances initiale LFR .............. Loi de finances rectificative Liepp ............ Laboratoire interdisciplinaire d'évaluation des politiques publiques est une plateforme de recherche de Sciences Po LLS .............. Logement locatif social LMNP .......... Loueur meublé non professionnel
 
 <!-- p. 99 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -1890,14 +1771,12 @@ Grenelle 1 et 2, ayant pour objectif de limiter la consommation d'énergie prima
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SCPI ............. Société civile de placement immobilier SDES ............ Service des données et études statistiques Sit@del ......... Système d’informations recensant les données statistiques concernant les constructions SLS ............... Supplément de loyer de solidarité appelé « surloyer » peut être réclamé au locataire lorsque ses revenus dépassent d'au moins 20 % les revenus maximums à respecter pour l'attribution d'un logement social SRU .............. Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbain TFPB ............ Taxe foncière sur les propriétés bâties TLV .............. Taxe annuelle sur les logements vacants TRI ............... Taux de rendement interne TVA ............. Taxe sur la valeur ajoutée UBS .............. Banque suisse UE ................ Union européenne UNPI ............ Union Nationale de la Propriété Immobilière USH .............. Union sociale pour l’habitat VEFA ........... Vente en état futur d’achèvement VIR ............... Contrat de vente d’immeubles à rénover Visale ........... Caution accordée par Action Logement au locataire ZAN ............. Zéro artificialisation nette Zonage A/B/C ........... Classement des communes du territoire national en zones
 
 géographiques en fonction du déséquilibre entre l'offre et de la demande de logements ». Par ordre décroissant de tension, les zones géographiques sont : Abis, A, B1, B2 et C. La zone A bis est incluse dans la zone A, les zones B1 et B2 forment la zone B
 
 <!-- p. 101 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
@@ -1912,7 +1791,6 @@ géographiques en fonction du déséquilibre entre l'offre et de la demande de l
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : composition du comité d’accompagnement
 
@@ -1933,7 +1811,6 @@ géographiques en fonction du déséquilibre entre l'offre et de la demande de l
 - Maître Frédéric Violeau, notaire, référent immobilier du Conseil supérieur du notariat.
 
 <!-- p. 103 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1945,10 +1822,8 @@ ANNEXES
 
 Les Pays-Bas et l’Espagne voient cette partie du parc se réduire et ce progressivement depuis les années 1980, au contraire de la France, la Suède et de l’Allemagne pour lesquels elle est relativement stable.
 
-###### Tableau n° 14 : évolution de la part du parc locatif privé dans le parc résidentiel (%)
-
 <!-- tableau id=p103-t316 pages=103 -->
-Tableau n° 14 : évolution de la part du parc locatif privé dans le parc résidentiel (%)
+- **Titre** : Tableau n° 14 : évolution de la part du parc locatif privé dans le parc résidentiel (%)
 
 | Allemagne | 2000 › Environ 60 | 2010 › Environ 60 |
 | --- | --- | --- |
@@ -1958,16 +1833,14 @@ Tableau n° 14 : évolution de la part du parc locatif privé dans le parc rési
 | Pays-Bas | 13 | 10 |
 | Royaume-Uni (Angleterre uniquement) | 10 | 17 |
 | Suède | 17 | 17 |
-<!-- /tableau -->
 
-Source : Anil, Comment développer un secteur locatif privé durable ? Une comparaison internationale, septembre 2011
+- **Source** : Anil, Comment développer un secteur locatif privé durable ? Une comparaison internationale, septembre 2011
+<!-- /tableau -->
 
 Les propriétaires bailleurs ne se répartissent pas de la même façon. Ainsi, si le marché locatif privé en Espagne et au Royaume-Uni est majoritairement détenu par des personnes physiques, l’Allemagne et les Pays-Bas présentent un fort pourcentage de bailleurs institutionnels ou associatifs, voire entièrement par des sociétés de personne comme en Suède.
 
-###### Tableau n° 15 : types de propriétaires dans le secteur locatif privé (%)
-
 <!-- tableau id=p103-t544 pages=103 -->
-Tableau n° 15 : types de propriétaires dans le secteur locatif privé (%)
+- **Titre** : Tableau n° 15 : types de propriétaires dans le secteur locatif privé (%)
 
 | Pays | Personnes physiques | Institutionnels | Autres |
 | --- | --- | --- | --- |
@@ -1978,13 +1851,12 @@ Tableau n° 15 : types de propriétaires dans le secteur locatif privé (%)
 | Pays-Bas | 44 | 37 | 19 |
 | Royaume-Uni | 75 | 25 | 0 |
 | Suède | Très peu | Sociétés de personnes |  |
-<!-- /tableau -->
 
-Source : Anil, Comment développer un secteur locatif privé durable ? Une comparaison internationale, septembre 2011
+- **Source** : Anil, Comment développer un secteur locatif privé durable ? Une comparaison internationale, septembre 2011
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans des pays à tradition de propriétaires comme l’Irlande ou l’Espagne, les crises économiques depuis 2008 ont incité les ménages à se tourner vers la location, sans que l’un ou l’autre pays ne dispose d’une offre suffisante, ce qui crée des tensions dans les grandes villes et une forte augmentation des prix.
 
@@ -1994,10 +1866,8 @@ L’Allemagne, dont le parc résidentiel est majoritairement locatif, rencontre 
 
 L’existence d’une offre locative se heurte à la carence des offreurs privés sur le marché. L’Irlande et le Royaume-Uni proposent un allègement fiscal de l’imposition des revenus de la location : les revenus locatifs ne sont pas taxés en dessous d’un seuil de 4 250 £ si le locataire vit dans la résidence du propriétaire (dispositif « rent a room »).
 
-###### Tableau n° 16 : mesures de soutien au marché locatif
-
 <!-- tableau id=p104-t427 pages=104 -->
-Tableau n° 16 : mesures de soutien au marché locatif
+- **Titre** : Tableau n° 16 : mesures de soutien au marché locatif
 
 | Pays | Programmes / aides | Description |
 | --- | --- | --- |
@@ -2006,12 +1876,11 @@ Tableau n° 16 : mesures de soutien au marché locatif
 | ›› Espagne | Loi du 27 décembre 2012 | Assouplissement des critères d’application du régime fiscal des entités soumises à l’impôt sur les sociétés (IS) qui se consacrent à la location de logements |
 | ›› Irlande | Buy to let loans | Financement de l’emprunt locatif |
 | ›› | Modification, en 2009, du Landlord and Tenant Act 1980 | Suppression de la disposition qui autorisait les locataires qui louent depuis 20 ans à demander un renouvellement de bail pouvant aller jusqu’à 35 ans |
+
+- **Source** : Anil, Comment développer un secteur locatif privé durable ? Une comparaison internationale, septembre 2011
 <!-- /tableau -->
 
-Source : Anil, Comment développer un secteur locatif privé durable ? Une comparaison internationale, septembre 2011
-
 <!-- p. 105 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2019,23 +1888,20 @@ ANNEXES
 
 Le marché locatif privé ne fait pas l’objet d’une attention particulière dans la majorité des pays.
 
-###### Tableau n° 17 : imposition des revenus fonciers
-
 <!-- tableau id=p105-t234 pages=105 -->
-Tableau n° 17 : imposition des revenus fonciers
+- **Titre** : Tableau n° 17 : imposition des revenus fonciers
 
 | Pays › Allemagne › Espagne › Irlande | Système de taxation › Revenu | Assiette › Loyers et charges facturées au locataire › Montant | Charges déductibles / amortissement › Charges liées à la perception des revenus locatifs, frais d’entretien et de rénovation, taxe foncière, assurance, intérêts, frais d’expertise comptable et de conseil fiscal Déduction d’une dotation aux amortissements de 2 à 2,5 % par an › Intérêts des emprunts, travaux, impôts locaux, primes d’assurance Amortissement (3 % du montant le plus élevé entre le prix d’acquisition et la valeur cadastrale) Abattement de 40 % en cas de location de plus de deux ans Déduction du déficit foncier (hors travaux et intérêts) du revenu global › Dépenses d’entretien, réparation, assurance, frais de gestion, intérêts des emprunts locatifs et de travaux, amortissement (12,5 % pendant huit ans) | Taux › Taux progressif de quatre tranches (24 à 43 %) › Jusqu’à 41 % et soumis aux prélèvements sociaux |
 | --- | --- | --- | --- | --- |
 |  | Pays-Bas Spécifique | réel du patrimoine | Soustraction de 20 014 € puis rendement forfaitaire de 4 % | 30 % |
 | › Royaume-Uni (Angleterre) | Revenu | Loyer réel | Intérêts d’emprunt, assurance, entretien, frais d’agence et de comptabilité, taxe d’habitation, charges | Taux de 20 % sauf programme « Rent a room » (le taux de 20 % s’applique au-delà du seuil de 4 250 £ de revenus locatifs) |
 | ›› Suède | Revenu | Loyer réel |  | Déduction forfaitaire de l’impôt sur le revenu (IR) de 4 400 € |
-<!-- /tableau -->
 
-Source : Anil, Comment développer un secteur locatif privé durable ? Une comparaison internationale, septembre 2011
+- **Source** : Anil, Comment développer un secteur locatif privé durable ? Une comparaison internationale, septembre 2011
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 3 : comparaisons des différents dispositifs d’incitation fiscale
 
@@ -2050,7 +1916,6 @@ Source : Cour des comptes d’après les tomes II des voies et moyens relatif au
 Il convient de noter que des dispositifs éteints (Scellier par exemple), compte tenu de l’imputation des avantages fiscaux sur plusieurs années, continuent de produire des effets sur les finances publiques.
 
 <!-- p. 107 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2078,7 +1943,6 @@ Il s’agit de l’ensemble des opérations qui encadrent l’administration d�
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - recettes régulières (frais d’agence) constituées par un prélèvement proportionnel au loyer perçu du locataire ;
 
@@ -2101,7 +1965,6 @@ La valorisation du fonds de commerce d’un syndic est de l’ordre de trois foi
 Pour comprendre les effets de la production de logements privés neufs sur leur activité, la FNAIM souligne l'importance d'examiner le fonctionnement, la rémunération et la valorisation du fonds de commerce spécifique à chaque catégorie d'acteur. Cependant, les réserves exprimées par la FNAIM à l'égard des dispositifs fiscaux, énumérées ci-dessous, se concentrent principalement sur les conséquences de ces mesures sur le marché du neuf, plutôt que sur les dispositifs fiscaux en tant que tels.
 
 <!-- p. 109 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2125,7 +1988,6 @@ Aussi, dans le cas des immeubles neufs, il est fréquent que le syndic provisoir
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 5 : le cas particulier des résidences thématiques
 
@@ -2148,16 +2010,13 @@ Il ne s’agit pas d’une résidence médicalisée, mais d’une résidence ada
 Cela ne figurait pas dans les objectifs consacrés au dispositif Pinel, mais les résidents rencontrés sur place, dont les ressources sont conformes à l’éligibilité aux loyers plafonnés, ont fait part de leur grande satisfaction d’habiter dans cette maison où ils se sentent chez eux.
 
 <!-- p. 111 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 111
 
-###### Tableau n° 18 : tarifs mensuels de location affichés dans le hall d’entrée des « Sénioriales » au 1er janvier 2023
-
 <!-- tableau id=p111-t206 pages=111 -->
-Tableau n° 18 : tarifs mensuels de location affichés dans le hall d’entrée des « Sénioriales » au 1er janvier 2023
+- **Titre** : Tableau n° 18 : tarifs mensuels de location affichés dans le hall d’entrée des « Sénioriales » au 1er janvier 2023
 
 | Appartements | La location est soumise au respect du plafond des loyers Pinel fixé par décret | Le forfait de séjour ne comprend pas : les frais et charges de consommation privatives souscrites par le résident | (téléphone, internet, eau, électricité, taxe ordures ménagères, assurance multirisque) |
 | --- | --- | --- | --- |
@@ -2171,9 +2030,9 @@ Tableau n° 18 : tarifs mensuels de location affichés dans le hall d’entrée 
 | ›› | Les frais d’état des lieux | 3 €/m2 surface habitable |  |
 | ›› | Les frais de dossier (bail, etc.) | 8 €/m2 surface habitable |  |
 | ›› | Honoraires mensuels de gestion | 6,3 % des encaissements |  |
-<!-- /tableau -->
 
-Source : tableau d’affichage - hall de la résidence « sénioriales »
+- **Source** : tableau d’affichage - hall de la résidence « sénioriales »
+<!-- /tableau -->
 
 ##### À Rennes une résidence « étudiante » et jeunes actifs (2017)
 
@@ -2187,14 +2046,11 @@ Le zonage du PLUI a permis d’apporter une offre de logements à caractère soc
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce programme a été exclusivement vendu à des investisseurs particuliers, dont 64 ont mobilisé le dispositif Pinel. D’autres investisseurs se sont, quant à eux, orientés vers un régime de LMNP sans récupération de TVA. Une très grande majorité était des primo investisseurs recherchant un investissement sûr et défiscalisant. Le prix d’appel était de 84 000 € TTC (septembre 2015).
 
-###### Tableau n° 19 : grille des prix de ventes résidence « My Campus »
-
 <!-- tableau id=p112-t281 pages=112 -->
-Tableau n° 19 : grille des prix de ventes résidence « My Campus »
+- **Titre** : Tableau n° 19 : grille des prix de ventes résidence « My Campus »
 
 | Type : | Studio | T2 | T3 | Total |
 | --- | --- | --- | --- | --- |
@@ -2215,7 +2071,6 @@ La commercialisation de ce type de logement sous le dispositif de défiscalisati
 [^83]: 83 À partir de 209 €/mois, pour 16 m2 en 2017.
 
 <!-- p. 113 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -2229,23 +2084,19 @@ Bouygues Bretagne signale qu’il a monté d’autres opérations du même type 
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 6 : récapitulatif des avantages et des inconvénients du dispositif Pinel
 
 Source : Cour des comptes
 
 <!-- p. 115 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 115
 
-###### Tableau n° 20 : récapitulatif des avantages et des inconvénients du Pinel
-
 <!-- tableau id=p115-t198 pages=115-116 -->
-Tableau n° 20 : récapitulatif des avantages et des inconvénients du Pinel
+- **Titre** : Tableau n° 20 : récapitulatif des avantages et des inconvénients du Pinel
 
 |  | Les acquis du dispositif Pinel |
 | --- | --- |
@@ -2268,10 +2119,8 @@ Tableau n° 20 : récapitulatif des avantages et des inconvénients du Pinel
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 115 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 [^85]: 85 Lors de l’échange avec les conseillers en gestion de patrimoine ces derniers ont fait part de leurs interrogations relatives au respect du plafond. Il existe des secteurs comme Bordeaux et Toulouse où les plafonds Pinel de location conduisent à des loyers inférieurs de plus de 20 % voire 25 % à ceux du marché alors que l’objectif était d’offrir des loyers intermédiaires inférieurs de 15 % au prix du marché. Il y a aujourd’hui très peu de communes où le plafond Pinel est inférieur de moins de 15 % au loyer marché : Le Havre, Perpignan.
 
@@ -2279,6 +2128,5 @@ Tableau n° 20 : récapitulatif des avantages et des inconvénients du Pinel
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 [^87]: 87 Dreal Bretagne, Rapport au Parlement, Expérimentation en région Bretagne de déconcentration de l’éligibilité au dispositif « Pinel », mars 2022.

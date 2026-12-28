@@ -179,10 +179,8 @@ justifient de renforcer le contrôle transversal et stratégique des moyens allo
 
 En outre, l’exécution budgétaire de la mission est caractérisée par la rigidité structurelle des dépenses, qui découle à la fois d’engagements internationaux, juridiquement obligatoires ou gérés comme tels, et d’engagements politiques. Dès lors, les marges de manœuvre des gestionnaires de programme apparaissent limitées. Elle est également caractérisée par l’impact des crises internationales, dont la fréquence et l’intensité ont augmenté singulièrement depuis la guerre en Ukraine. L’enjeu pour le gestionnaire est d’améliorer l’anticipation et la prise en compte des dépenses imprévues, afin d’assurer le respect de la sincérité budgétaire et la soutenabilité de la mission.
 
-###### crédits ouverts en LFI pour 2023 par programme à périmètre courant
-
 <!-- tableau id=p013-t319 pages=13 -->
-crédits ouverts en LFI pour 2023 par programme à périmètre courant
+- **Titre** : crédits ouverts en LFI pour 2023 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2023/LFI 2022 | CP | Évolution LFI 2023/LFI 2022 |
 | --- | --- | --- | --- | --- |
@@ -191,9 +189,9 @@ crédits ouverts en LFI pour 2023 par programme à périmètre courant
 | Programme 365 | 150 | - 21,05 % | 150 | - 21, 05 % |
 | Programme 370 | 0 | 0 | 0 | 0 |
 | Mission | 8 042 | \+ 21,45 % | 5 924 | \+ 16,04 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après documents budgétaires
+- **Source** : Cour des comptes, d’après documents budgétaires
+<!-- /tableau -->
 
 ###### Mission aide publique au développement
 
@@ -676,10 +674,8 @@ Source : Cour des comptes, d’après données Chorus
 
 #### A - Des dépenses conformes à la trajectoire pluriannuelle
 
-###### évolution des dépenses exécutées depuis 2017
-
 <!-- tableau id=p031-t174 pages=31 -->
-évolution des dépenses exécutées depuis 2017
+- **Titre** : évolution des dépenses exécutées depuis 2017
 
 | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 365 › AE | Programme 365 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -690,9 +686,9 @@ Source : Cour des comptes, d’après données Chorus
 | 2021 | 1 217,5 | 1 453,2 | 2 982,6 | 2 694,6 | 1 420,0 | 1 420,0 | 5 620,1 | 5 567,8 |
 | 2022 | 2 811,6 | 1 801,7 | 3 070,0 | 3 088, 5 | 190,0 | 190,0 | 6 071,6 | 5 080,2 |
 | 2023 | 2 970,9 | 2 252,5 | 3 721,9 | 3 174,7 | 150,0 | 150,0 | 6 842,8 | 5 577,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus Note : Aucune dépense n’a été programmée ni exécutée en 2022 et 2023 sur le programme 370, créé en 2022.
+- **Source** : Cour des comptes, d’après données Chorus Note : Aucune dépense n’a été programmée ni exécutée en 2022 et 2023 sur le programme 370, créé en 2022.
+<!-- /tableau -->
 
 L’augmentation continue des crédits de la mission a permis de contribuer en 2022 au dépassement de l’objectif fixé de 0,55 % du revenu national brut consacré à l’aide publique au développement40, réaffirmé dans la loi de programmation du 4 août 2021.
 
@@ -776,10 +772,8 @@ Source : Cour des comptes, d’après données Chorus
 
 Seul le programme 209 comporte des dépenses de titre 2. En 2023, celles-ci atteignent 157,4 M€, un niveau comparable à celui de 2022. Elles représentent 4,96 % des dépenses du programme (2,8 % des dépenses de la mission, contre 3 % en 2022). En 2023, les crédits ouverts en loi de finances initiale ont été consommés à hauteur de 97,5 %.
 
-###### dépenses de titre 2, 2015-2023 (AE = CP, en M€)
-
 <!-- tableau id=p033-t540 pages=33 -->
-dépenses de titre 2, 2015-2023 (AE = CP, en M€)
+- **Titre** : dépenses de titre 2, 2015-2023 (AE = CP, en M€)
 
 | En M€ | LFI | Exécution | Écart |
 | --- | --- | --- | --- |
@@ -792,9 +786,9 @@ dépenses de titre 2, 2015-2023 (AE = CP, en M€)
 | 2021 | 162,30 | 147,30 | - 9,24 % |
 | › 2022 | 157,68 | 150,26 | -4,71 % |
 | 2023 | 161,43 | 157,40 | -2,50 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -848,10 +842,8 @@ Source : Cour des comptes
 
 ###### 2 - Des dépenses de fonctionnement qui n’en sont pas vraiment
 
-###### dépenses de titre 3 entre 2014 et 2022 (CP)
-
 <!-- tableau id=p035-t172 pages=35 -->
-dépenses de titre 3 entre 2014 et 2022 (CP)
+- **Titre** : dépenses de titre 3 entre 2014 et 2022 (CP)
 
 | En M€ | Programme 110 › LFI | Programme 110 › Exéc. | Programme 209 › LFI | Programme 209 › Exéc. | Programme 365 › LFI | Programme 365 › Exéc. | Total mission › LFI | Total mission › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,9 +852,9 @@ dépenses de titre 3 entre 2014 et 2022 (CP)
 | 2021 | 14,35 | 6,20 | 6,00 | 22,80 | 1 453,00 | 1 420,00 | 1 473,35 | 1 449,00 |
 | 2022 | 15,05 | 6,31 | 6,29 | 22,13 | 190,00 | 190,00 | 211,35 | 218,44 |
 | 2023 | 10,36 | 8,98 | 6,42 | 20,59 | 150,00 | 150,00 | 166,77 | 179,58 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 Pour le programme 110, on constate en 2023 une sous-exécution des crédits, en CP comme en AE, mais dans une proportion moindre que les années précédentes (- 13 % CP en 2023 contre - 58 % en 2022).
 
@@ -895,19 +887,17 @@ L’État avait procédé au premier versement d’une dotation en capital à l�
 
 ###### 3 - Des dépenses d’intervention sous-exécutées
 
-###### dépenses de titre 6 en LFI et en exécution
-
 <!-- tableau id=p036-t573 pages=36 -->
-dépenses de titre 6 en LFI et en exécution
+- **Titre** : dépenses de titre 6 en LFI et en exécution
 
 | En M€ | 2022 › LFI › AE | 2022 › LFI › CP | 2022 › Exécution › AE | 2022 › Exécution › CP | 2023 › LFI › AE | 2023 › LFI › CP | 2023 › Exécution › AE | 2023 › Exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P110 | 1 528,85 | 1 088,70 | 1 272,05 | 1 033,67 | 3 147,97 | 1 063,01 | 2 322,08 | 983,39 |
 | P209 | 3 059,52 | 2 888,94 | 2 903,67 | 2 916,18 | 3 892,67 | 3 268,17 | 3 548,39 | 2 996,71 |
 | Total | 4 588,37 | 3 977,64 | 4 175,72 | 3 949,85 | 7 040,63 | 4 331,18 | 5 870,47 | 3 980,10 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données PAP APD 2022 et 2023 et données Chorus
+- **Source** : Cour des comptes, d’après données PAP APD 2022 et 2023 et données Chorus
+<!-- /tableau -->
 
 En 2023, les dépenses d’intervention représentent 73 % de la mission en AE et 67 % en CP (contre respectivement 70 % et 82 % en 2022). Leur nature est différente selon qu’elles sont portées par l’un ou l’autre des deux programmes principaux. Les crédits d’intervention du programme 209 sont majoritairement mobilisés sous forme de dons (don-projet déployé par l’AFD, soutien aux organisations de la société civile, aide humanitaire, FSPI) tandis que l’essentiel des crédits d’intervention du programme 110 sont mis en œuvre sous la forme de contributions multilatérales, d’annulations de dette bilatérales et multilatérales et de bonifications.
 
@@ -925,10 +915,8 @@ De manière agrégée, ces dépenses ont été sous-exécutées à hauteur de pl
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### répartition des dépenses d’intervention (en CP)
-
 <!-- tableau id=p038-t138 pages=38 -->
-répartition des dépenses d’intervention (en CP)
+- **Titre** : répartition des dépenses d’intervention (en CP)
 
 | En M€ | Programme 110 › 2022 Exéc. | Programme 110 › 2023 LFI | Programme 110 › 2023 Exéc. | Programme 209 › 2022 Exéc. | Programme 209 › 2023 LFI | Programme 209 › 2023 Exéc. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -936,27 +924,25 @@ répartition des dépenses d’intervention (en CP)
 | Dépenses obligatoires ou inéluctables | 886,44 | 898,51 | 819,18 | 701,90 | 0,00 | 604,50 |
 | Dépenses discrétionnaires | 150,29 | 164,50 | 164,21 | 1 725,98 | 2 894,10 | 2 028,52 |
 | Total | 1 036,73 | 1 063,01 | 983,39 | 2 916,18 | 3 268,17 | 2 996,76 |
-<!-- /tableau -->
 
-Source : reconstitution Cour d’après le PAP, la NEB APD 2022, les réponses des ministères
+- **Source** : reconstitution Cour d’après le PAP, la NEB APD 2022, les réponses des ministères
+<!-- /tableau -->
 
 ###### 4 - Des dépenses d’opérations financières assujetties aux calendriers de reconstitution des fonds
 
 Les dépenses d’opérations financières portées par la mission relèvent du seul programme 11049, à hauteur de 637,53 M€ en AE et 1 260,17 M€ en CP. Elles sont du même ordre de grandeur que les dépenses prévues en loi de finances initiale. Leur poids est loin d’être négligeable, puisqu’elles représentent, en AE, plus de la moitié du programme 110 et le quart de la mission. Par rapport à 2022, ces dépenses ont suivi une évolution asymétrique (diminution de plus de la moitié en AE et augmentation de près du double en CP).
 
-###### évolution des dépenses d’opérations financières (titre 7)
-
 <!-- tableau id=p038-t508 pages=38 -->
-évolution des dépenses d’opérations financières (titre 7)
+- **Titre** : évolution des dépenses d’opérations financières (titre 7)
 
 | En M€ | Exécution › AE | Exécution › CP | Taux de consommation › AE | Taux de consommation › CP |
 | --- | --- | --- | --- | --- |
 | 2021 | 85,60 | 718,60 | 107,0 % | 99,8 % |
 | › 2022 | 1 526,36 | 758,48 | 91,4 % | 100,0 % |
 | 2023 | 637,53 | 1 260,17 | 93,8 % | 99,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après précédentes NEB APD et données Chorus
+- **Source** : Cour des comptes, d’après précédentes NEB APD et données Chorus
+<!-- /tableau -->
 
 La consommation des AE est sujette aux aléas de calendriers des reconstitutions des Fonds multilatéraux, ou aux montants anticipés supérieurs à ceux in fine négociés. La reconstitution triennale de l’Association internationale du développement (AID) (1 445,58 M€) ainsi que celle liée à la compensation des annulations de dette envers l’AID au titre de l’Initiative d’allègement de la dette multilatérale, se sont produites en 2022.
 
@@ -975,10 +961,8 @@ En 2023, les reports de crédits de paiement de l’année précédente sont en 
 
 Les charges à payer ont augmenté en 2023 sur le programme 209 : elles s’élèvent à 1,2 M€ au 31 décembre (+ 34 %) en CP, dont un tiers de dépenses d’administration centrale (multiplication par 23). Selon le ministère, leur augmentation s’explique surtout par les annonces tardives relatives à plusieurs sommets, dont le calendrier de réception des factures n’a pas permis un paiement en 2023. À moyen terme, toutefois, les charges à payer diminuent très significativement sur l’ensemble de la mission : elles sont divisées par 10 entre 2019 et 2023 (cf. tableau n° 9).
 
-###### reports de crédits par programme (en M€)
-
 <!-- tableau id=p039-t522 pages=39 -->
-reports de crédits par programme (en M€)
+- **Titre** : reports de crédits par programme (en M€)
 
 | Programme | + | Reports 2022 sortants | Reports 2023 entrants | Reports 2023 sortants | Evol. 2023/ 2022 sortants |
 | --- | --- | --- | --- | --- | --- |
@@ -988,26 +972,24 @@ reports de crédits par programme (en M€)
 | › 209 | CP | 6,49 | 4,82 | 9,25 | 43 % |
 | Total mission | AE | 23,77 | 17,99 | 151,49 | 537 % |
 |  | CP | 52,25 | 39,25 | 19,89 | - 62 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données de la DG Trésor et du MEAE Note : il n’y a pas de reports pour les programmes 365 et 370. Reports 2022 sortants : crédits disponibles en fin de gestion 2022 et disponibles ou prévus pour être reportés au moment de la LFI 2023. Reports 2023 entrants : crédits effectivement reportés de 2022 sur 2023.
+- **Source** : Cour des comptes, d’après données de la DG Trésor et du MEAE Note : il n’y a pas de reports pour les programmes 365 et 370. Reports 2022 sortants : crédits disponibles en fin de gestion 2022 et disponibles ou prévus pour être reportés au moment de la LFI 2023. Reports 2023 entrants : crédits effectivement reportés de 2022 sur 2023.
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### charges à payer par programme (CP, en M€)
-
 <!-- tableau id=p040-t133 pages=40 -->
-charges à payer par programme (CP, en M€)
+- **Titre** : charges à payer par programme (CP, en M€)
 
 | Programme | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | 110 | 18,90 | 7,90 | 1,26 | 1,26 | 0,92 |
 | 209 | 2,65 | 2,15 | 1,36 | 0,92 | 1,23 |
 | Total mission | 21,55 | 10,05 | 2,62 | 2,18 | 2,15 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données de la DG Trésor et du MEAE
+- **Source** : Cour des comptes, d’après données de la DG Trésor et du MEAE
+<!-- /tableau -->
 
 #### B - La soutenabilité à moyen terme : des cibles ajustées dans un objectif de maîtrise des dépenses publiques
 
@@ -1036,19 +1018,17 @@ Les restes à payer budgétaires sur le programme 110, tant en volume qu’en co
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
-###### restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p041-t133 pages=41 -->
-restes à payer en fin d’exercice (en M€)
+- **Titre** : restes à payer en fin d’exercice (en M€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Programme 110 | 5 851,0 | 8 487,2 | 8 308,5 | 9 470,2 | 10 765,2 |
 | Programme 209 | 2 224,6 | 2 783,9 | 3 071,8 | 3 053,3 | 3 017,3 |
 | Total de la mission | 8 075,6 | 11 271,1 | 11 380,3 | 12 523,5 | 13 782,5 |
-<!-- /tableau -->
 
-Note : Seuls les programmes 110 et 209 font l’objet de restes à payer. Hors opération concernant la facilité de financement internationale pour la vaccination (IFFIm) pour le programme 110 ; hors titre 2 pour le programme 209. Source : Cour des comptes, d’après rapports annuels de performance par programme et ministères pour les données 2023
+- **Note** : Seuls les programmes 110 et 209 font l’objet de restes à payer. Hors opération concernant la facilité de financement internationale pour la vaccination (IFFIm) pour le programme 110 ; hors titre 2 pour le programme 209. Source : Cour des comptes, d’après rapports annuels de performance par programme et ministères pour les données 2023
+<!-- /tableau -->
 
 Dès lors, les dépenses discrétionnaires apparaissent limitées et, pour les programmes 110 comme 209, sont présentées comme contraintes politiquement. Sur le programme 110, il s’agit notamment des aides budgétaires globales, bilatérales, des dispositifs de coopération technique (FEXTE, FASEP50 dont les « lignes pays » sont portées à haut niveau), Selon la DG Trésor, la réalisation de ces dépenses est certaine et seul le rythme infra-annuel de leurs décaissements est pilotable. Toutefois, la sous-consommation récurrente des crédits de l’Initiative Sommet Afrique-France, destinée à « financer des dispositifs complémentaires » non précisés à la suite des sommets Afrique-France (2021) et UE-Union africaine (2022), interroge sur l’adéquation de l’enveloppe dédiée à cette ligne (14,4 M€ en AE = CP consommés à hauteur de 5 M€ en 2022, 10 M€ en AE = CP en 2023, consommés à hauteur de 0,15 M€).
 
@@ -1069,18 +1049,16 @@ L’autre source d’incertitude sur la soutenabilité de la mission procède de
 
 Les dépenses en faveur de l’AFD contribuent à rigidifier la budgétisation des programmes de la mission : d’une part, l’aide-projet portée par le programme 209 est décaissée suivant des échéanciers pluriannuels. D’autre part, l’activité de l’AFD d’octroi de prêts engendre elle-même des dépenses pluriannuelles contraintes sur le programme 110, à travers les demandes de crédits de bonification et, depuis 2022, le besoin additionnel d’abondement du compte de réserve de l’AFD (cf. infra). La très forte hausse des crédits de bonification programmés traduit le renchérissement pour l’État des activités de prêt de l’AFD, soumises depuis 2022 à la remontée des taux d’intérêt. Cette conjoncture marque la fin de l’environnement de taux bas, qui avait prévalu ces dernières années et avait parfois permis d’octroyer des prêts sans coût direct pour l’État, c’est-à-dire sans crédit de bonification. Elle s’inscrit dans une trajectoire haussière des CP, avec un effet retard lié au déboursement progressif des prêts et à la période de grâce de remboursement prévue dans les contrats (généralement cinq à six ans). Ainsi, entre 2018 et 2024, les crédits de bonification programmés en loi de finances initiale ont été multipliés par 4,6 en AE et par 2 en CP (cf. tableau n° 5 supra). En 2023, l’État a financé 1,3 Md€ de crédits de bonification pour un volume de prêts estimé à 5,6 Md€ dont 3,9 Md€ de prêts bonifiés : en moyenne, pour chaque euro prêté par l’AFD avec une bonification du taux, l’État dépense 33 centimes.
 
-###### crédits de bonification de prêts de l’AFD aux États étrangers (en M€)
-
 <!-- tableau id=p042-t509 pages=42 -->
-crédits de bonification de prêts de l’AFD aux États étrangers (en M€)
+- **Titre** : crédits de bonification de prêts de l’AFD aux États étrangers (en M€)
 
 | Programmation initiale | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Evol. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | 370 | 995 | 1 138 | 980 | 1 050 | 1 390 | 1 700 | \+ 359 % |
 | Crédits de paiement | 185 | 192 | 190 | 230 | 266 | 310 | 380 | \+ 106 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données des projets annuels de performance (PAP)
+- **Source** : Cour des comptes, d’après données des projets annuels de performance (PAP)
+<!-- /tableau -->
 
 Si, selon la DG Trésor, « il n’est pas anticipé de risque d’insoutenabilité de la programmation et de l’exécution »52, la nécessité pour l’État de soutenir l’activité de prêts de l’AFD dans un contexte de taux d’intérêt élevés fait peser une contrainte significative et croissante sur la mission. Dans un contexte de recherche d’économies budgétaires, il s’agit de fiabiliser autant que possible l’évaluation des besoins en crédits de bonification et d’inciter l’AFD à assurer leur effet levier maximal en aide publique au développement. Plus largement, l’exposition de la budgétisation de la mission à l’environnement de taux d’intérêt incite à concrétiser le rééquilibrage progressif des instruments de l’aide au développement française au profit des dons, tel que prévu par la loi de programmation du 4 août 202153.
 
@@ -1110,10 +1088,8 @@ AE = CP) et le Fonds d’expertise technique et d’échanges d’expérience (F
 
 En 2022, dans un contexte économique international dégradé et inflationniste, le Gouvernement avait jugé intenable l’objectif de 0,7 % du revenu national brut consacré à l’APD en 2025, fixé par la loi de programmation du 4 août 202158 : l’inflation augmente mécaniquement le revenu national brut, et donc les crédits nécessaires pour atteindre une cible en pourcentage donné. Le CICID de juillet 2023 a acté le report de 2025 à 2030 de l’objectif de consacrer 0,7 % du RNB à l’aide publique au développement. La loi du 18 décembre 2023 de programmation des finances publiques pour 2023-2027 fixe un plafond de crédits de paiement pour la mission Aide publique au développement jusqu’en 2027 inclus : elle prévoit une hausse de 1 Md€ en 2027 par rapport à la loi de finances initiale pour 2023 et de 4,4 Md€ par rapport aux crédits exécutés en 2017. Néanmoins, cette trajectoire budgétaire, et plus largement celle de l’ensemble des moyens consacrés à l’aide publique au développement, n’est pas déclinée de manière à atteindre la cible de 0,7 %.
 
-###### trajectoire budgétaire de la mission Aide publique au développement
-
 <!-- tableau id=p044-t395 pages=44 -->
-trajectoire budgétaire de la mission Aide publique au développement
+- **Titre** : trajectoire budgétaire de la mission Aide publique au développement
 
 | En CP, en Md€ constants | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
@@ -1121,9 +1097,9 @@ trajectoire budgétaire de la mission Aide publique au développement
 | Exécution 2023 | 5,6 |  |  |  |
 | Loi de programmation des finances publiques (art. 13) |  | 5,9 | 6,4 | 6,9 |
 | Écart à l’exécution 2017 | 3,1 | 3,4 | 3,9 | 4,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Légifrance et données Chorus
+- **Source** : Cour des comptes, d’après Légifrance et données Chorus
+<!-- /tableau -->
 
 La révision à la baisse de la cible française d’aide publique au développement a été rendue nécessaire par l’impératif de consolidation des finances publiques. La caducité rapide des objectifs fixés met toutefois en cause la cohérence des engagements pris par l’État59 et le respect de l’intention du législateur alors même que, outre la cible globale, la loi de programmation sectorielle du 4 août 2021 fixe de multiples cibles précises, dont le suivi et l’atteinte sont partiels voire incertains (cf. encadré ci-dessous).
 
@@ -1192,10 +1168,8 @@ Source : Jaune « budget vert » 2023
 
 Les « dépenses vertes » inscrites au PLF 2024 confirment cette inflexion globale constatée sur la mission (- 26 % entre la programmation 2023 et 2024), par ailleurs significative sur le périmètre du programme 209 (- 57 %). La direction générale du Trésor indique que sur le programme 110, les dépenses prévues ont été réalisées, sans en fournir le détail alors que celui-ci avait été communiqué pour l’exercice 2022. Les données du tableau ci-dessous sont donc, à ce stade, déclaratives pour l’année 2023.
 
-###### dépenses favorables à l'environnement* (CP, en M€)
-
 <!-- tableau id=p047-t570 pages=47 -->
-dépenses favorables à l'environnement* (CP, en M€)
+- **Titre** : dépenses favorables à l'environnement* (CP, en M€)
 
 | En M€ | Exéc. 2022 | PLF 2023 | Exéc. 2023 | PLF 2024 |
 | --- | --- | --- | --- | --- |
@@ -1206,9 +1180,9 @@ dépenses favorables à l'environnement* (CP, en M€)
 | dont crédits budgétaires | 383,50 | 1 142,19 | 1 044,50 | 493,90 |
 | dont taxes affectées | 10,30 | 0,00 | 0,00 | 0,00 |
 | Total | 1 587,80 | 2 222,79 | 2 125,10 | 1 645,70 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Jaunes « budget vert » et réponses des ministères *Sur au moins une des six thématiques (cf. V-B).
+- **Source** : Cour des comptes, d’après Jaunes « budget vert » et réponses des ministères *Sur au moins une des six thématiques (cf. V-B).
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
@@ -1555,10 +1529,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE D’AIDE PUBLIQUE AU DÉVELO
 
 65
 
-###### recettes et dépenses du fonds de solidarité pour le développement en 2023
-
 <!-- tableau id=p065-t143 pages=65 -->
-recettes et dépenses du fonds de solidarité pour le développement en 2023
+- **Titre** : recettes et dépenses du fonds de solidarité pour le développement en 2023
 
 | Recettes (en M€) › Taxe de solidarité sur les billets d’avion (TSBA) | Recettes (en M€) › 210, 00 |
 | --- | --- |
@@ -1575,9 +1547,9 @@ recettes et dépenses du fonds de solidarité pour le développement en 2023
 | Facilité internationale d’achats de médicaments (UnitAid) | 85,00 |
 | Fonds vert pour le climat | 153,64 |
 | Total dépenses FSD | 738,08 |
-<!-- /tableau -->
 
-Sources : DG Trésor, MEAE
+- **Source** : DG Trésor, MEAE
+<!-- /tableau -->
 
 En 2023, près des trois-quarts des dépenses du FSD ont été consacrés au Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMSTP, 393 M€) et au Fonds vert pour le climat (153 M€).  Les recettes affectées en 2023 au Fonds de solidarité pour le développement (FSD) s’élèvent à 738 M€, dont 528 M€ au titre de la taxe sur les transactions financières et 210 M€ au titre de la taxe de solidarité sur les billets d’avion.
 
@@ -1618,10 +1590,8 @@ française – telle que définie par le comité d’aide au développement de l
 
 L’analyse de la dépense totale en faveur de l’aide publique au développement sur la décennie passée confirme cette évolution notable sous le dernier quinquennat : si l’APD française totale n’a cessé de croître depuis 2013, 87 % de l’augmentation est concentrée sur la période 2017-2023.
 
-###### évolution de la dépense totale depuis 2013
-
 <!-- tableau id=p067-t280 pages=67 -->
-évolution de la dépense totale depuis 2013
+- **Titre** : évolution de la dépense totale depuis 2013
 
 |  | 2013-2017 | 2017-2023 | 2013-2023 |
 | --- | --- | --- | --- |
@@ -1629,9 +1599,9 @@ L’analyse de la dépense totale en faveur de l’aide publique au développeme
 | › Dépense extra-budgétaire (FSD) | \+ 311 % | - 27 % | \+ 201 % |
 | ›› Dépense budgétaire listée dans le document de politique transversale | 0 % | \+ 72 % | \+ 72% |
 | › Montant total d’APD | \+ 11 % | \+ 68 % | \+ 87 % |
-<!-- /tableau -->
 
-Sources : Cour des comptes, d’après données Chorus, MEAE, DGT Note : Nouvelle méthode utilisée à partir des chiffres 2017, conduisant à réduire le volume de prêts comptabilisés.
+- **Source** : Cour des comptes, d’après données Chorus, MEAE, DGT Note : Nouvelle méthode utilisée à partir des chiffres 2017, conduisant à réduire le volume de prêts comptabilisés.
+<!-- /tableau -->
 
 La hausse de la dépense totale est principalement portée par les crédits budgétaires, qu’ils relèvent de la mission APD au sens strict ou, plus largement, des programmes inclus dans le document de politique transversale Politique française en faveur du développement. En forte augmentation entre 2013 et 2017 (+ 311 %), la dépense extra-budgétaire a été réduite en 2018 et s’est stabilisée en tendanciel depuis86, sans que de nouvelles rebudgétisations aient été entreprises. Enfin, les dépenses fiscales restent faibles, bien qu’en hausse récente (0,68 M€ en 2017, 0,17 M€ entre 2019 et 2021, 2 M€ en 2022 et 2023).
 
@@ -1705,10 +1675,8 @@ ANNEXES
 
 73
 
-##### Annexe n° 2 : suivi des recommandations 2022
-
 <!-- tableau id=p073-t159 pages=73 -->
-Annexe n° 2 :  suivi des recommandations 2022
+- **Titre** : Annexe n° 2 :  suivi des recommandations 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -1733,10 +1701,8 @@ ANNEXES
 
 75
 
-##### Annexe n° 3 : exécution générale de la mission
-
 <!-- tableau id=p075-t127 pages=75 -->
-Annexe n° 3 : exécution générale de la mission
+- **Titre** : Annexe n° 3 : exécution générale de la mission
 
 | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 365 › AE | Programme 365 › CP | Programme 370 › AE | Programme 370 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1761,9 +1727,9 @@ Annexe n° 3 : exécution générale de la mission
 | Solde des crédits ouverts et annulés hors reports vers 2024 (a)+(b)+(c)+(d)+(e)+ (f) | 3 630,14 | 2 448,73 | 3 812,10 | 3 189,12 | 150,00 | 150,00 | 0,00 | 0,00 | 7 592,24 | 5 787,85 |
 | Exécution (crédits consommés) | 2 970,93 | 2 252,54 | 3 721,88 | 3 174,73 | 150,00 | 150,00 | 0,00 | 0,00 | 6 842,81 | 5 577,27 |
 | dont rétablissements de crédits | -0,01 | -0,01 | -2,16 | -2,16 | 0,00 | 0,00 | 0,00 | 0,00 | -2,17 | -2,17 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
@@ -1819,10 +1785,8 @@ ANNEXES
 
 79
 
-##### Annexe n° 6 : les crédits à destination des opérateurs (en CP)
-
 <!-- tableau id=p079-t144 pages=79-80 -->
-Annexe n° 6 :  les crédits à destination des opérateurs (en CP)
+- **Titre** : Annexe n° 6 :  les crédits à destination des opérateurs (en CP)
 
 |  | En M€ CP | Objet | Subventions autres que SCSP et rémunérations (fonctionnement) | Transferts (intervention) | Dotations en fonds propres (opérations financières) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |

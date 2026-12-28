@@ -451,7 +451,7 @@ La loi ALUR a également modernisé le système national d’enregistrement des 
 #### Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU
 
 <!-- tableau id=p019-t352 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -512,7 +512,7 @@ Face à ce constat, le Gouvernement propose, au travers du projet de loi 3DS (di
 #### Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d'une opération de renouvellement urbain ou d’une opération de requalification de copropriétés dégradées
 
 <!-- tableau id=p021-t422 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,7 +549,7 @@ Au 31 décembre 2022, 317 EPCI avaient mis en place leur conférence intercommun
 #### Pourcentage de logements locatifs sociaux agréés
 
 <!-- tableau id=p022-t365 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -593,7 +593,7 @@ Cette orientation, mise en évidence par l’indicateur qui rend compte de l’�
 #### Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- tableau id=p023-t312 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,7 +644,7 @@ La transformation du CITE en prime unique « MaPrimeRénov’ » engagée en 202
 #### Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé
 
 <!-- tableau id=p025-t373 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,7 +760,7 @@ Ainsi, la cible à 2025 propose une augmentation de la part d’apprentis sur ce
 #### Taux de retour à l'emploi de tous les publics
 
 <!-- tableau id=p031-t338 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,7 +797,7 @@ La fixation des cibles pour l’année 2024 et suivantes, seront déterminées �
 #### Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d'un parcours d'accompagnement
 
 <!-- tableau id=p032-t276 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -841,7 +841,7 @@ S’agissant du contrat d’engagement jeune, aucune cible n’a été définie.
 #### Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p033-t207 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -898,7 +898,7 @@ Les nouvelles cibles sont donc construites sur la base du résultat de 2022 et d
 #### Nombre d'emplois francs signés au 31 décembre de l'année considérée
 
 <!-- tableau id=p034-t638 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -986,7 +986,7 @@ Depuis septembre 2018, les ZSP trouvent leur prolongement avec la mise en place 
 #### DPT-Évolution du nombre de crimes et délits, et de victimes, en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone Gendarmerie dans les communes comptant au moins un QPV
 
 <!-- tableau id=p041-t222 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,7 +1048,7 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 #### DPT-Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie dans les communes comptant au moins un QPV
 
 <!-- tableau id=p042-t444 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1131,7 +1131,7 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 #### DPT-Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police dans les communes comptant au moins un QPV
 
 <!-- tableau id=p044-t189 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1161,7 +1161,7 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, outr
 #### DPT-Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police dans les communes comptant au moins un QPV
 
 <!-- tableau id=p044-t599 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1235,7 +1235,7 @@ Les multi-victimations, caractérisées à partir des déclarations des collégi
 #### Proportion d'actes de violence grave signalés
 
 <!-- tableau id=p046-t662 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1464,7 +1464,7 @@ Près de la moitié des collégiens des réseaux d’éducation prioritaire renf
 #### Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV)
 
 <!-- tableau id=p057-t208 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,7 +1505,7 @@ Un des objectifs de la loi Refondation pour l’école est de réduire à moins 
 #### Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p058-t189 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1561,7 +1561,7 @@ Les indicateurs mesurant les écarts de taux d’encadrement à l’école prima
 #### Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP
 
 <!-- tableau id=p059-t525 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1611,7 +1611,7 @@ Par ailleurs, dans les Rep+, le temps enseignant est organisé différemment gr�
 #### Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- tableau id=p060-t634 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1696,7 +1696,7 @@ Enfin, l’Agence a bénéficié de crédits supplémentaires issus du Comité I
 #### DPT-Pratique sportive des publics prioritaires
 
 <!-- tableau id=p063-t284 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1740,7 +1740,7 @@ Au-delà de la politique de l'éducation artistique et culturelle (EAC) qui vise
 #### Mesure de l'effort en faveur des territoires prioritaires (% des crédits)
 
 <!-- tableau id=p064-t190 pages=64 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1791,7 +1791,7 @@ Le sous-indicateur 14.1 permet de vérifier que la part des jeunes résidant dan
 #### Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
 <!-- tableau id=p065-t298 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1851,7 +1851,7 @@ Là encore la prévision 2021 est limitée à hauteur de la réalisation 2019 so
 #### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p068-t209 pages=68 -->
-Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1967,7 +1967,7 @@ Les préfets, représentants de l’État, sont également les délégués terri
 #### PROGRAMME P135 – Urbanisme, territoires et amélioration de l'habitat
 
 <!-- tableau id=p072-t190 pages=72 -->
-Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2045,7 +2045,7 @@ A ce jour, cinq sites ont été constitués en Opération de requalification des
 #### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p074-t692 pages=74 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Thierry COQUIL, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Thierry COQUIL, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2127,7 +2127,7 @@ Les services de l’État ainsi que ses opérateurs participant dans le domaine 
 #### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p077-t388 pages=77 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2232,7 +2232,7 @@ Pour 2022, le programme 123 a poursuivi l’exécution des engagements passés e
 #### PROGRAMME P102 – Accès et retour à l'emploi
 
 <!-- tableau id=p080-t525 pages=80 -->
-Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2307,7 +2307,7 @@ Le déploiement du contrat d’engagement jeune (CEJ) mis en œuvre en mars 2023
 #### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- tableau id=p083-t561 pages=83 -->
-Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2344,7 +2344,7 @@ La formation initiale ou continue est le meilleur atout pour lutter contre le ch
 #### PROGRAMME P134 – Développement des entreprises et régulations
 
 <!-- tableau id=p084-t696 pages=84 -->
-Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
+- **Titre** : Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2360,7 +2360,7 @@ Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire
 #### PROGRAMME P101 – Accès au droit et à la justice
 
 <!-- tableau id=p085-t209 pages=85 -->
-Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2439,7 +2439,7 @@ SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À LA POLITIQUE DE LA VILLE
 #### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p087-t307 pages=87 -->
-Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2573,7 +2573,7 @@ L’ensemble des différents échelons administratifs de la PJJ, ainsi que son o
 #### PROGRAMME P107 – Administration pénitentiaire
 
 <!-- tableau id=p092-t532 pages=92 -->
-Mission : Justice Responsable du programme : Laurent RIDEL, Directeur de l'administration pénitentiaire
+- **Titre** : Mission : Justice Responsable du programme : Laurent RIDEL, Directeur de l'administration pénitentiaire
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2675,7 +2675,7 @@ En 2024, l’évaluation de la contribution financière du programme 107 s’app
 D’autre part, le tableau ci-dessous détaille les dépenses de fonctionnement concourant à la formation de la
 
 <!-- tableau id=p095-t305 pages=95 -->
-2de promotion de la classe Prépa-Talents de l’École nationale d’administration pénitentiaire (2022-2023) :
+- **Titre** : 2de promotion de la classe Prépa-Talents de l’École nationale d’administration pénitentiaire (2022-2023) :
 
 | Nature de dépenses | Montant |
 | --- | --- |
@@ -2689,7 +2689,7 @@ D’autre part, le tableau ci-dessous détaille les dépenses de fonctionnement 
 #### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p095-t510 pages=95 -->
-Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2801,7 +2801,7 @@ La police nationale bénéficie de crédits inscrits au plan de relance portés 
 #### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p099-t411 pages=99 -->
-Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2897,7 +2897,7 @@ La mise en place d’un parcours usager/ victime rénové dès septembre2023 ren
 ##### Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) :
 
 <!-- tableau id=p103-t175 pages=103 -->
-T2
+- **Titre** : T2
 
 | Exécution 2022 › Autorisation d’engagement | Crédits de paiement | LFI 2023 › Autorisation d’engagement | Crédits de paiement | PLF 2024 › Autorisation d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -2917,7 +2917,7 @@ La valorisation financière T2 est calculée au prorata de la population réside
 #### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p103-t484 pages=103 -->
-Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
+- **Titre** : Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2980,7 +2980,7 @@ S’agissant des opérateurs et services ministériels participant à la politiq
 #### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p105-t575 pages=105 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3035,7 +3035,7 @@ Par ailleurs, une attention particulière est portée au reclassement des milita
 #### PROGRAMME P212 – Soutien de la politique de la défense
 
 <!-- tableau id=p107-t190 pages=107 -->
-Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
+- **Titre** : Mission : Défense Responsable du programme : Christophe Mauriet, Secrétaire général pour l'administration
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3088,7 +3088,7 @@ Le soutien apporté aux élèves des lycées de la Défense est assuré par l’
 #### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p108-t688 pages=108 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3136,7 +3136,7 @@ Les modalités de calcul de la contribution de l’éducation nationale à la po
 #### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p110-t305 pages=110 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3183,7 +3183,7 @@ Les modalités de calcul de la contribution du MENJ à la politique de la ville 
 #### PROGRAMME P139 – Enseignement privé du premier et du second degrés
 
 <!-- tableau id=p111-t592 pages=111 -->
-Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3237,7 +3237,7 @@ Par ailleurs, l’enseignement privé sous contrat est depuis l’année 2023 pl
 #### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p113-t424 pages=113 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3564,7 +3564,7 @@ Apparues tardivement pendant la campagne 2022 de Parcoursup, ces formations ont 
 #### PROGRAMME P148 – Fonction publique
 
 <!-- tableau id=p124-t688 pages=124 -->
-Mission : Transformation et fonction publiques Responsable du programme : NATHALIE COLIN, Directrice générale de l'administration et de la fonction publique
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : NATHALIE COLIN, Directrice générale de l'administration et de la fonction publique
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3609,7 +3609,7 @@ Pour les 4 concours Talents dont les résultats sont connus [3], le taux d’adm
 Sur l’ensemble des concours Talents, pour les élèves des QPV le taux moyen d’admissibilité est de 33 % et le taux moyen d’admission de 25 %.
 
 <!-- tableau id=p126-t427 pages=126 -->
-Pour chaque concours, les taux sont variables pour les élèves des QPV :
+- **Titre** : Pour chaque concours, les taux sont variables pour les élèves des QPV :
 
 |  | Taux admissibilité | Taux admission |
 | --- | --- | --- |
@@ -3774,7 +3774,7 @@ Le ministère chargé de la culture poursuit une politique active dans ce domain
 #### PROGRAMME P219 – Sport
 
 <!-- tableau id=p132-t190 pages=132 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3951,7 +3951,7 @@ Ces crédits ont fait l’objet d’avenants exceptionnels au contrat de dévelo
 #### PROGRAMME P163 – Jeunesse et vie associative
 
 <!-- tableau id=p137-t274 pages=137 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Thibaut de SAINT POL, Directeur de la jeunesse, de l’éducation populaire et de la vie associative
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Thibaut de SAINT POL, Directeur de la jeunesse, de l’éducation populaire et de la vie associative
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4043,7 +4043,7 @@ SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À LA POLITIQUE DE LA VILLE
 #### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
 <!-- tableau id=p139-t473 pages=139 -->
-Mission : Cohésion des territoires Responsable du programme : Sylvain MATHIEU, Délégué interministériel pour l’hébergement et l’accès au logement
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Sylvain MATHIEU, Délégué interministériel pour l’hébergement et l’accès au logement
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4091,7 +4091,7 @@ Si les quartiers de la politique de la ville comptent parmi leurs habitants un n
 #### PROGRAMME P304 – Inclusion sociale et protection des personnes
 
 <!-- tableau id=p141-t262 pages=141 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4174,7 +4174,7 @@ Il n’est pas possible de retracer la part de ces actions qui concerne spécifi
 #### PROGRAMME P157 – Handicap et dépendance
 
 <!-- tableau id=p143-t513 pages=143 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4391,7 +4391,7 @@ L’évolution du nombre de centres et maisons de santé implantés dans et à p
 #### PROGRAMME P124 – Conduite et soutien des politiques sanitaires et sociales
 
 <!-- tableau id=p152-t457 pages=152 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4425,7 +4425,7 @@ Les directions régionales de l’économie, de l’emploi, du travail et des so
 #### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p153-t426 pages=153 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4457,7 +4457,7 @@ La MILDECA accompagne les préfectures (qui constituent son relais territorial) 
 #### PROGRAMME P112 – Impulsion et coordination de la politique d'aménagement du territoire
 
 <!-- tableau id=p154-t640 pages=154 -->
-Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4507,7 +4507,7 @@ Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opér
 #### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p156-t357 pages=156 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4578,7 +4578,7 @@ Le positionnement de ces crédits a vocation à être également reconduit en 20
 #### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p158-t322 pages=158 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5021,7 +5021,7 @@ Parmi les 127 communes éligibles, quatre sont nouvellement éligibles à la DSU
 En revanche, quatre communes de moins de 10 000 habitants perdent cette année leur éligibilité à la DSU. Parmi elles, deux communes perdent leur éligibilité en raison d’un changement de strate démographique : l’une passe sous le seuil de 5 000 habitants ; l’autre, passant sous le seuil de 10 000 habitants, la perd à cause d’indicateurs de ressources et de charges moins favorables dans cette nouvelle strate. Les deux dernières communes perdent leur éligibilité à la DSU en 2023 du fait de la variation de leurs indicateurs de ressources et de charges. Ces communes bénéficient d’une garantie de sortie pour une somme totale de 888 703 €.
 
 <!-- tableau id=p174-t246 pages=174 -->
-La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de 5 000 à 9 999 habitants est la suivante :
+- **Titre** : La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de 5 000 à 9 999 habitants est la suivante :
 
 | DONNÉES 2023 | Potentiel financier par habitant | Part des logements sociaux dans les logements TH | Part des bénéficiaires d’allocations logements dans les logements TH | Revenu par habitant | Valeur de l’indice synthétique |
 | --- | --- | --- | --- | --- | --- |
@@ -5278,10 +5278,8 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 
 - 1 M€ au titre de la contribution économique territoriale (CET), qui rassemble la CVAE et la CFE).
 
-##### Régime des différentes aides ainsi que les montants estimés des exonérations
-
 <!-- tableau id=p182-t330 pages=182 -->
-Régime des différentes aides ainsi que les montants estimés des exonérations
+- **Titre** : Régime des différentes aides ainsi que les montants estimés des exonérations
 
 |  |  |
 | --- | --- |
@@ -5293,9 +5291,9 @@ Régime des différentes aides ainsi que les montants estimés des exonérations
 | ›› | - sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ;<br>- dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu’au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
 | › | Coût estimé pour l’État |
 | › | 139 M€ en 2021, 132 M€ en 2022 et 2023. |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2024 Annexes Ville 183 DPT -->
@@ -5307,7 +5305,7 @@ RÉPARTITION DES IMPÔTS EXONÉRÉS PAR SECTEUR D’ACTIVITÉ
 - Pour la CFE :
 
 <!-- tableau id=p183-t232 pages=183 -->
-Sur un total de 10 157 entreprises bénéficiaires représentant un coût de 3,7 M€ pour les finances publiques, les activités concernées sont les suivantes :
+- **Titre** : Sur un total de 10 157 entreprises bénéficiaires représentant un coût de 3,7 M€ pour les finances publiques, les activités concernées sont les suivantes :
 
 | Secteur d’activité (A21) | Gain entreprises (en k€) | Nombre d’entreprises bénéficiaires |
 | --- | --- | --- |
@@ -5336,7 +5334,7 @@ Sur un total de 10 157 entreprises bénéficiaires représentant un coût de 3,
 - Pour la CVAE [2] :
 
 <!-- tableau id=p183-t605 pages=183-184 -->
-Sur un total de 794 entreprises bénéficiaires représentant un coût de 0,5 M€, les principales activités concernées sont les suivantes :
+- **Titre** : Sur un total de 794 entreprises bénéficiaires représentant un coût de 0,5 M€, les principales activités concernées sont les suivantes :
 
 | Secteur d’activité (A21) | Gain entreprises (en k€) | Nombre d’entreprises bénéficiaires |
 | --- | --- | --- |
@@ -5367,7 +5365,7 @@ Sur un total de 794 entreprises bénéficiaires représentant un coût de 0,5 M
 - Pour l’article 44 octies A du CGI (DFI n° 220102) :
 
 <!-- tableau id=p184-t314 pages=184 -->
-Montants en millions d’euros
+- **Titre** : Montants en millions d’euros
 
 | Secteurs d’activité A10 | Nombre d’entreprises bénéficiaires | Déduction ZFU pour les entreprises bénéficiaires | Coût IS - IR (BIC-BNC) | Effectif total de personnel |
 | --- | --- | --- | --- | --- |
@@ -5739,10 +5737,8 @@ S’agissant du programme national FSE+ pour la période 2021-2027, aucune cible
 
 Certaines actions cibleront directement les QPV et feront l’objet d’un suivi dédié au niveau national par la DGEFP, autorité de gestion du programme national FSE + concerné par les mesures citées, afin de rendre compte des efforts fournis en leur direction.
 
-##### État d’avancement de la programmation urbaine (art 7 FEDER) par programme opérationnel 2014-2020 au 30/06/2023
-
 <!-- tableau id=p200-t321 pages=200 -->
-État d’avancement de la programmation urbaine (art 7 FEDER) par programme opérationnel 2014-2020 au 30/06/2023
+- **Titre** : État d’avancement de la programmation urbaine (art 7 FEDER) par programme opérationnel 2014-2020 au 30/06/2023
 
 | Région | Programme opérationnel | Fonds | Montants UE maquettés | Montants UE programmés | Reste à programmer | Taux de programmatio n en montant UE | Nombre de projets |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5784,10 +5780,8 @@ Certaines actions cibleront directement les QPV et feront l’objet d’un suivi
 <!-- p. 201 -->
 <!-- entete-page: PLF 2024 Annexes Ville 201 DPT -->
 
-##### Montant FEDER en faveur du développement urbain durable par programme 2021-2027
-
 <!-- tableau id=p201-t156 pages=201 -->
-Montant FEDER en faveur du développement urbain durable par programme 2021-2027
+- **Titre** : Montant FEDER en faveur du développement urbain durable par programme 2021-2027
 
 | Soutien au développement des territoires urbains | Montants UE maquettés (€) |
 | --- | --- |
@@ -5821,6 +5815,6 @@ Montant FEDER en faveur du développement urbain durable par programme 2021-2027
 | › Auvergne-Rhône-Alpes - ERDF/ESF+/JTF | 20 500 000 |
 | › Corse ERDF-ESF+ | 3 300 000 |
 | TOTAL en faveur du développement urbain | 1 102 293 153 € |
-<!-- /tableau -->
 
-Source : Extraction SFC au 15 mars 2023 sur la base des programmes adoptés
+- **Source** : Extraction SFC au 15 mars 2023 sur la base des programmes adoptés
+<!-- /tableau -->

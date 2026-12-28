@@ -22,7 +22,6 @@ errata: []
 # baccalauréat 2021 édito
 
 <!-- p. 3 -->
-<!-- pied-page: baccalauréat 2021 | 1 -->
 
 Le baccalauréat est une grande institution républicaine à laquelle nous sommes tous attachés. Cependant, l’échec trop important en licence l’a peu à peu fragilisé car il n’est plus suffisamment un tremplin vers la réus-site dans l’enseignement supérieur. Le nouveau bacca-lauréat lui redonne son sens et son utilité. Il permet de mieux accompagner le travail des lycéens durant les deux années de première et de terminale et il leur donne la possibilité d’approfondir davantage ce qui va les faire réussir après l’examen. Il stabilise la voie technologique et la conforte en créant des passerelles avec le baccalauréat général.
 
@@ -39,7 +38,6 @@ Avec un baccalauréat remusclé et un lycée plus simple, plus à l’écoute de
 ###### Jean-Michel Blanquer, ministre de l’Éducation nationale
 
 <!-- p. 5 -->
-<!-- pied-page: baccalauréat 2021 | 3 -->
 
 # SOMMAIRE
 
@@ -52,7 +50,6 @@ P.8 La méthode INFOGRAPHIE  Le calendrier de la réforme INFOGRAPHIE  Pourquoi 
 ###### P.22 Un lycée pour comprendre et agir au XXie siècle INFOGRAPHIE Le parcours de Léa, future bachelière 2021
 
 <!-- p. 6 -->
-<!-- pied-page: baccalauréat 2021 | 4 -->
 
 ## Une transformation nécessaire du baccalauréat
 
@@ -77,7 +74,6 @@ En outre, le choix de série au lycée et le projet d’orientation des élèves
 À l’heure actuelle, l’obtention du baccalauréat permet uniquement de confirmer l’admission dans un cursus déjà choisi par l’élève. En effet, la majorité des lycéens de terminale des voies générale et technologique savent déjà quelles études ils poursuivront avant même le début des épreuves du baccalauréat. Actuellement, compte-tenu de son calendrier, le baccalauréat n’est pas pris en compte pour l’entrée dans l’enseignement supérieur.
 
 <!-- p. 7 -->
-<!-- pied-page: baccalauréat 2021 | 5 -->
 
 ##### Un examen qui s’est complexifié et manque de lisibilité
 
@@ -98,7 +94,6 @@ Certains de nos voisins prennent en compte les évaluations réalisées par les 
   En Espagne, la préparation du bachillerato s’effectue en deux ans. 60 % de la note finale provient du contrôle continu de la seconde année, 40 % de l’évaluation finale. Celle-ci porte sur quatre matières principales suivies par l’élève. Pour élever sa note finale et accéder à l’université, il est fréquent de présenter plusieurs options supplémentaires.
 
 <!-- p. 8 -->
-<!-- pied-page: baccalauréat 2021 | 6 -->
 
 ## Le baccalauréat aujourd’hui
 
@@ -133,12 +128,9 @@ Source : Note d’information, Depp,  juillet 2017 78,9 % 78,9 %
 2017 2016 2015 2014 2013
 
 <!-- p. 9 -->
-<!-- pied-page: baccalauréat 2021 | 7 -->
-
-###### Inscription dans l’enseignement supérieur (en %)
 
 <!-- tableau id=p009-t264 pages=9 -->
-Inscription dans l’enseignement supérieur (en %)
+- **Titre** : Inscription dans l’enseignement supérieur (en %)
 
 |  | Bac général | Bac technologique | Bac professionnel | Tous bacs confondus |
 | --- | --- | --- | --- | --- |
@@ -147,9 +139,9 @@ Inscription dans l’enseignement supérieur (en %)
 | Classe préparatoire aux grandes écoles | 12,7 | 2 | 0 | 6,9 |
 | Section de technicien supérieur | 8,5 | 41,5 | 27,8 | 20,7 |
 | Autres formations | 11,8 | 5,1 | 0,7 | 7,3 |
-<!-- /tableau -->
 
-Source : MENESR pour l’année 2015
+- **Source** : MENESR pour l’année 2015
+<!-- /tableau -->
 
 ###### En Europe
 
@@ -176,7 +168,6 @@ de la note finale à compter de 2018 LUXEMBOURG 33 %
 de la note finale
 
 <!-- p. 10 -->
-<!-- pied-page: baccalauréat 2021 | 8 -->
 
 ## La méthode
 
@@ -201,7 +192,6 @@ Une démarche de comparaison internationale a été menée sur l’organisation 
 Plusieurs dizaines de contributions volontaires de professeurs, proviseurs, inspec-teurs, parents, étudiants et lycéens ont également été reçues.
 
 <!-- p. 11 -->
-<!-- pied-page: baccalauréat 2021 | 9 -->
 
 ##### Une concertation approfondie avec les partenaires de la communauté éducative
 
@@ -230,7 +220,6 @@ La remise du rapport sur la voie professionnelle est prévue fin février. Le mi
 ###### INSERTION PROFESSIONNELLE
 
 <!-- p. 12 -->
-<!-- pied-page: baccalauréat 2021 | 10 -->
 
 ## Le calendrier de la réforme
 
@@ -251,7 +240,6 @@ La remise du rapport sur la voie professionnelle est prévue fin février. Le mi
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- pied-page: baccalauréat 2021 | 11 -->
 
 ## Le calendrier de la réforme
 
@@ -304,7 +292,6 @@ ANNÉE POUR LES ÉLÈVES DE TERMINALE : 2020/2021 les élèves choisissent d’a
 ANNÉE POUR LES ÉLÈVES DE TERMINALE : 2020/2021 les élèves choisissent d’approfondir 2 disciplines de spécialité au retour des vacances de printemps : 2 épreuves terminales portant sur les disciplines de spécialité juin : 2 épreuves terminales communes à tous les élèves : la philosophie et un oral terminal
 
 <!-- p. 14 -->
-<!-- pied-page: baccalauréat 2021 | 12 -->
 
 ## Pourquoi remuscler le baccalauréat général et technologique ?
 
@@ -337,7 +324,6 @@ Près de 50 % des candidats au baccalauréat obtiennent une mention (soit une mo
 60 % des étudiants échouent en licence
 
 <!-- p. 15 -->
-<!-- pied-page: baccalauréat 2021 | 13 -->
 
 Les lycéens doivent pouvoir approfondir les disciplines et les méthodes qui les feront réussir dans l’enseignement supérieur
 
@@ -384,7 +370,6 @@ des parents et des élèves
 du baccalauréat
 
 <!-- p. 16 -->
-<!-- pied-page: baccalauréat 2021 | 14 -->
 
 ## Faire du baccalauréat un tremplin pour la réussite
 
@@ -421,7 +406,6 @@ Comme aujourd’hui, chaque lycéen présentera une épreuve anticipée écrite 
 vie personnelle et professionnelle. Parce que l’aisance à l’oral peut constituer un marqueur social, il convient justement d’offrir à tous les élèves l’acquisition de cette compétence.
 
 <!-- p. 17 -->
-<!-- pied-page: baccalauréat 2021 | 15 -->
 
 \- L’épreuve orale repose sur la présentation d’un projet préparé dès la classe de
 
@@ -454,7 +438,6 @@ Le jury sera composé de trois personnes.
   Les bulletins scolaires seront pris en compte pour une part limitée (10 %) de la note finale afin de valoriser la régularité du travail de l’élève.
 
 <!-- p. 18 -->
-<!-- pied-page: baccalauréat 2021 | 16 -->
 
 ###### QUATRE PRINCIPES INCHANGÉS
 
@@ -475,7 +458,6 @@ Le système actuel de compensation et de mentions est maintenu
   Les enseignements en langues étrangères (disciplines non linguistiques) seront développés comme la mobilité des élèves.
 
 <!-- p. 19 -->
-<!-- pied-page: baccalauréat 2021 | 17 -->
 
 ## Les épreuves du baccalauréat 2021
 
@@ -516,7 +498,6 @@ la philosophie dans la grande tradition française, plus que jamais essentielle 
 ###### Part dans la note finale : 60%
 
 <!-- p. 21 -->
-<!-- pied-page: baccalauréat 2021 | 19 -->
 
 ### la voie générale Première et Terminale
 
@@ -679,7 +660,6 @@ Durée 3 h
 * Horaires spécifiques, en lien avec la voie technologique
 
 <!-- p. 23 -->
-<!-- pied-page: baccalauréat 2021 | 21 -->
 
 ### la voie technologique Première et Terminale
 
@@ -736,7 +716,6 @@ TMD Techniques de la musique et de la danse
 Option instrument, option danse ; enseignements facultatifs
 
 <!-- p. 24 -->
-<!-- pied-page: baccalauréat 2021 | 22 -->
 
 ## Un lycée pour comprendre et agir au xxie siècle
 
@@ -763,7 +742,6 @@ Il n’y aura plus de série en voie générale mais des parcours choisis par ch
 La voie technologique conserve son organisation actuelle en séries. Des ajustements seront apportés pour proposer un socle de culture commune articulé avec les enseigne-ments de spécialité et l’aide à l’orientation.
 
 <!-- p. 25 -->
-<!-- pied-page: baccalauréat 2021 | 23 -->
 
 ##### Des contenus d’enseignement ambitieux
 
@@ -792,14 +770,11 @@ UN Accompagnement personnalisé tout au long de l’année concentré sur la ma�
 ###### UNE AIDE À L’Orientation POUR ACCOMPAGNER VERS LA CLASSE DE PREMIÈRE (54h annuelles)
 
 <!-- p. 26 -->
-<!-- pied-page: baccalauréat 2021 | 24 -->
 
 ## Le parcours de léA, future bachelière 2021
 
-#### En seconde en 2018
-
 <!-- tableau id=p026-t215 pages=26 -->
-En seconde en 2018
+- **Titre** : En seconde en 2018
 
 | Rentrée 2018 | Léa entre en classe de seconde. | Léa suit les enseignements de la classe de seconde. Elle bénéficie |
 | --- | --- | --- |
@@ -823,7 +798,6 @@ Pour encourager et valoriser la régularité du travail, le contrôle continu re
 Fin Juin Léa passe l’épreuve anticipée de français à l’écrit et à l’oral. 2020
 
 <!-- p. 27 -->
-<!-- pied-page: baccalauréat 2021 | 25 -->
 
 #### En terminale en 2020
 

@@ -974,10 +974,8 @@ La corrélation entre portefeuille coté de l’État et CAC 40 a été plus im
 <!-- p. 42 -->
 <!-- entete-page: 40 Rapport d’activité 2025 – 2026 de l’APE -->
 
-###### Figure 6. Performance des entreprises du portefeuille coté au 30 juin 2026
-
 <!-- tableau id=p042-t142 pages=42 -->
-Figure  6. Performance des entreprises du portefeuille coté au 30 juin 2026
+- **Titre** : Figure  6. Performance des entreprises du portefeuille coté au 30 juin 2026
 
 | 30-juin-26 | + | 30-juin-26 › % du capital détenu par l’État | 30-juin-26 › % des droits de vote théoriques | Valeur de participa­ tion (M€) | déc. 2025 - juin 2026 › Variation du titre en % | déc. 2025 - juin 2026 › Variation en % du benchmark sectoriel européen* | juin 2025 - juin 2026 › Variation du titre en % | juin 2025 - juin 2026 › Variation en % du benchmark sectoriel européen* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,10 +1022,8 @@ Eutelsat, enfin, est la troisième moins bonne performance du portefeuille coté
 
 ###### L’État actionnaire a continué de promouvoir une politique de dividendes responsable
 
-###### Figure 7. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
-
 <!-- tableau id=p043-t438 pages=43 -->
-Figure  7. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
+- **Titre** : Figure  7. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1036,10 +1032,8 @@ Figure  7. Dividendes perçus par l’État des entreprises cotées et non cot
 | TOTAL | 3,5 | 2,8 | 2,4 | 2,3 | 0,3 | 2,1 | 2,3 | 2,3 | 2,5 | 4,9 |
 <!-- /tableau -->
 
-###### Figure 8. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
-
 <!-- tableau id=p043-t532 pages=43 -->
-Figure  8. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
+- **Titre** : Figure  8. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,10 +1042,8 @@ Figure  8. Dividendes perçus par l’État des entreprises cotées du portefe
 | TOTAL | 3,2 | 2,5 | 2,0 | 1,8 | 0,2 | 1,8 | 1,6 | 1,6 | 1,9 | 2,0 |
 <!-- /tableau -->
 
-###### Figure 9. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
-
 <!-- tableau id=p043-t626 pages=43 -->
-Figure  9. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
+- **Titre** : Figure  9. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1086,10 +1078,8 @@ Par ailleurs, Eramet a obtenu un cran de soutien auprès de Moody’s en mars 
 
 ###### Le nombre de crans de soutien qui est accordé est la fonction de plusieurs critères, qui varient en fonction des
 
-###### Figure 10. Crans de soutien accordés par les agences de notation du fait de la présence de l’État, au 30 juin 2026
-
 <!-- tableau id=p044-t528 pages=44 -->
-Figure  10. Crans de soutien accordés par les agences de notation du fait de la présence de l’État, au 30 juin 2026
+- **Titre** : Figure  10. Crans de soutien accordés par les agences de notation du fait de la présence de l’État, au 30 juin 2026
 
 | EDF | S&P Global Ratings Notation Nombre de crédit sans de crans soutien de soutien BB 4 | S&P Global Ratings Notation Nombre de crédit sans de crans soutien de soutien BB 4 | Notation de crédit finale BBB+ | Moody’s Notation Notation de crédit sans de crédit soutien finale Ba1 Baa1 | Moody’s Notation Notation de crédit sans de crédit soutien finale Ba1 Baa1 | Notation de crédit sans soutien BBB- | Fitch Ratings Nombre de crans de soutien 2 | Notation de crédit finale BBB+ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1179,10 +1169,8 @@ Les principaux faits marquants des entités du périmètre combiné sont détail
 
 ###### Compte de résultat
 
-###### Figure 11. Compte de résultat des 3 derniers exercices
-
 <!-- tableau id=p047-t281 pages=47 -->
-Figure  11. Compte de résultat des 3 derniers exercices
+- **Titre** : Figure  11. Compte de résultat des 3 derniers exercices
 
 |  | 31/12/2023 | 31/12/2023 pro forma | 31/12/2024 | 31/12/2024 pro forma | 31/12/2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1205,10 +1193,8 @@ Au 31 décembre 2025, le chiffre d’affaires du périmètre combiné est en d
 
 chiffre d’affaires d’EDF, partiellement compensée par l’entrée dans le périmètre de combinaison d’Alcatel Submarine Networks.
 
-###### Figure 12. Chiffre d’affaires par secteur
-
 <!-- tableau id=p047-t560 pages=47 -->
-Figure  12. Chiffre d’affaires par secteur
+- **Titre** : Figure  12. Chiffre d’affaires par secteur
 
 |  |  | 31/12/2023 | 31/12/2024 | 31/12/2025 |
 | --- | --- | --- | --- | --- |
@@ -1268,10 +1254,8 @@ Le résultat financier est globalement stable (-0,3 Md€) et s’établit à -2
 
 Insulaire Larivot ; (iii) le secteur EDF power solutions essentiellement liée à des opérations de refinancement sur les actifs existants et (iv) le secteur Royaume-Uni, concernant principalement la poursuite du chantier Hinkley Point C.
 
-###### Figure 13. Résultat financier des 3 derniers exercices
-
 <!-- tableau id=p049-t176 pages=49 -->
-Figure  13. Résultat financier des 3 derniers exercices
+- **Titre** : Figure  13. Résultat financier des 3 derniers exercices
 
 |  | 31/12/ 2023 | 31/12/ 2024 | 31/12/ 2025 |
 | --- | --- | --- | --- |
@@ -1480,10 +1464,8 @@ L’APE a développé un tableau de bord RSE pour suivre l’évolution des prat
 
 Les entreprises du portefeuille APE sont désormais plus de la moitié (55 %, contre 42 % en 2024) à avoir fixé des cibles de baisse de leurs émissions de GES à horizon 2030 sur les trois scopes. L’adaptation progresse nettement : 68 % des entreprises ont réalisé une étude de vulnérabilité de leurs infrastructures au dérèglement climatique, contre 43 % l’an dernier. Au sein des instances de gouvernance, les sujets environnementaux gagnent aussi du terrain. 70 % des entreprises ont présenté leur stratégie de décarbonation (contre 49 %), 47 % leur stratégie biodiversité (contre 30 %) et 43 % leur stratégie d’adaptation (contre 28 %).
 
-###### Figure 17. Tableaux de pilotage de la performance extra-financière du portefeuille APE 2026
-
 <!-- tableau id=p051-t487 pages=51 -->
-Figure  17. Tableaux de pilotage de la performance extra-financière du portefeuille APE 2026
+- **Titre** : Figure  17. Tableaux de pilotage de la performance extra-financière du portefeuille APE 2026
 
 | Transition Ecologique › Thématique | Indicateur | 2024 › nb entr. | 2024 › entr. | 2025 › nb entr. | 2025 › entr. | % du CA | 24/25 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1871,10 +1853,8 @@ Enfin, l’APE recommande de renforcer le pilotage RH en s’appuyant sur des ou
 <!-- p. 71 -->
 <!-- entete-page: Panorama sectoriel 69 -->
 
-##### FICHES ENTREPRISES
-
 <!-- tableau id=p071-t658 pages=71 -->
-FICHES ENTREPRISES
+- **Titre** : FICHES ENTREPRISES
 
 |  |  |
 | --- | --- |
@@ -4116,10 +4096,8 @@ En mai 2026, l’État et la Caisse des Dépôts ont conclu un accord portant 
 
 #### Annexe 1 Participations directes de l’État
 
-###### (en M€, en 2025)
-
 <!-- tableau id=p128-t196 pages=128 -->
-(en M€, en 2025)
+- **Titre** : (en M€, en 2025)
 
 | Entreprises Areva | % détenu par l’État 99,88% | Chiffre d’affaires 0 | Résultat opé­ rationnel -175 | Résultat net part du groupe -37 | Capitaux propres part du groupe 302 | Dettes financières nettes -349 | Capacité d’autofinan­ cement 128 | Dividendes versés 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4712,10 +4690,8 @@ En mai 2026, l’État et la Caisse des Dépôts ont conclu un accord portant 
 <!-- p. 148 -->
 <!-- entete-page: 146 Rapport d’activité 2025-2026 de l’APE -->
 
-#### Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2026
-
 <!-- tableau id=p148-t229 pages=148 -->
-Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2026
+- **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2026
 
 | Entreprises Aéroports de Paris (ADP) | Prénom Philippe | Nom Pascal | Fonction PDG | Rémunération décidée en 2026 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2027) 350 000 100 000 450 000 | Rémunération décidée en 2026 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2027) 350 000 100 000 450 000 | Rémunération décidée en 2026 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2027) 350 000 100 000 450 000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4786,10 +4762,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 <!-- p. 150 -->
 <!-- entete-page: 148 Rapport d’activité 2025-2026 de l’APE -->
 
-#### Annexe 5 Principales opérations conduites par l’APE depuis 2016
-
 <!-- tableau id=p150-t202 pages=150-154 -->
-Annexe 5 Principales opérations conduites par l’APE depuis 2016
+- **Titre** : Annexe 5 Principales opérations conduites par l’APE depuis 2016
 
 |  | Cessions par l’État | Principales augmentations de capital, souscriptions à des instruments de quasi fonds propres et prises de participations |
 | --- | --- | --- |
@@ -4906,9 +4880,8 @@ Annexe 5 Principales opérations conduites par l’APE depuis 2016
 | › |  | – Souscription à 1 250 titres super subordonnés à durée indéterminée (TSDI) de la Société Le Nickel-SLN à hauteur de 125 M€ (mai) |
 |  |  | – Complément de prix de 10 M€ sur achat de 24 451 900 actions ASN Holding réalisée le 31 décembre 2024 (mai) |
 
-* À ces montants s’ajoute l’ensemble des frais (frais de centralisation, frais de courtage, frais d’exécution) à hauteur de 4,87 M€.
-
-** Opérations jusqu’au 30 juin 2026.
+- **Note** : * À ces montants s’ajoute l’ensemble des frais (frais de centralisation, frais de courtage, frais d’exécution) à hauteur de 4,87 M€.
+- **Note** : ** Opérations jusqu’au 30 juin 2026.
 <!-- /tableau -->
 
 <!-- p. 154 -->
@@ -4919,10 +4892,8 @@ Annexe 5 Principales opérations conduites par l’APE depuis 2016
 
 #### Annexe 6 Recettes et emplois du CAS PFE
 
-###### Recettes
-
 <!-- tableau id=p155-t243 pages=155 -->
-Recettes
+- **Titre** : Recettes
 
 | Année 2 016 | Produits de cessions, par l'État, de titres, parts ou droits de sociétés détenus directement ou indirectement 2 269 | Reversement de dotations en capital et de produits deréduction de capital ou de liquidation 442 | Remboursement des avances d'actionnaires et créances assimilé 24 | Remboursements de créances liées à d'autres investissements, de l'État de nature patrimoniale 7 | Versement du budget général 2 539 | TOTAL 5 281 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4944,10 +4915,8 @@ Recettes
 <!-- p. 156 -->
 <!-- entete-page: 154 Rapport d’activité 2025-2026 de l’APE -->
 
-###### Emplois
-
 <!-- tableau id=p156-t142 pages=156 -->
-Emplois
+- **Titre** : Emplois
 
 | Année 2016 | Augmentations de capital, do­ tations en fonds propres, avances d'ac­ tionnaire et prêts assimilés 3 607 | Achats ou sous­ criptions de titres, parts ou droits de société 246 | Autres investisse­ ments financiers de nature patri­ moniale 150 | Prestations de services : Commis­ sions bancaires frais juridiques et frais liés aux opérations 2 | Versements au profit du Méca­ nisme européen de stabilité 0 | Désendettement de l’État ou d’éta­ blissements publics de l’État 0 | TOTAL 4 005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4997,10 +4966,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises périmètre de l’APE après les AG 2025
 
-###### (Hors administrateurs salariés et censeurs )
-
 <!-- tableau id=p157-t280 pages=157 -->
-(Hors administrateurs salariés et censeurs )
+- **Titre** : (Hors administrateurs salariés et censeurs )
 
 | Taux de féminisation des administrateurs Global – Portefeuille APE 43 % |
 | --- |
@@ -5009,10 +4976,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises cotées du périmètre de l’APE après les AG 2025 (10 entreprises)
 
-###### (Hors administrateurs représentant les salariés et censeurs)
-
 <!-- tableau id=p157-t405 pages=157 -->
-(Hors administrateurs représentant les salariés et censeurs)
+- **Titre** : (Hors administrateurs représentant les salariés et censeurs)
 
 | Entreprises Représentants de l'État (RE/AE) | Taux de féminisation des administrateurs 41% | Nombre d’administrateurs (hors RS) 29 | Nombre de femmes 12 |
 | --- | --- | --- | --- |
@@ -5041,10 +5006,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 202 5 (53 entreprises)
 
-###### (Hors administrateurs salariés et censeurs)
-
 <!-- tableau id=p158-t174 pages=158 -->
-(Hors administrateurs salariés et censeurs)
+- **Titre** : (Hors administrateurs salariés et censeurs)
 
 | Représentants de l’État (RE/AE/PQ) | Taux de féminisation des administrateurs 42% | Collège parité 345 | Nombre de femmes 145 |
 | --- | --- | --- | --- |
@@ -5126,10 +5089,8 @@ Notas:
 <!-- p. 160 -->
 <!-- entete-page: 158 Rapport d’activité 2025-2026 de l’APE -->
 
-#### Annexe 8 Effectifs par entreprise et par secteur
-
 <!-- tableau id=p160-t199 pages=160 -->
-Annexe 8 Effectifs par entreprise et par secteur
+- **Titre** : Annexe 8 Effectifs par entreprise et par secteur
 
 | Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2017 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2018 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2019 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2020 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2021 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2022 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2023 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2024 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 | 2025 › Énergie 335 248 355 793 366 903 370 829 371 967 301 146 304 444 311 261 314 187 › Engie 151 480 158 505 170 475 173 398 171 754 96 116 96 816 100 480 96 990 › Eramet 12 590 12 705 13 097 13 129 13 373 13 764 8 812 8 961 8 621 › EDF 152 033 165 790 164 727 165 200 167 157 171 490 179 550 181 850 188 679 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

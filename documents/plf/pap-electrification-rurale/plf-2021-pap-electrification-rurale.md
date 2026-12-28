@@ -163,10 +163,8 @@ Cet indicateur vise à contrôler le rythme de décaissement des subventions att
 
 ### OBJECTIF 1 : Améliorer le rythme de décaissement des subventions attribuées aux AODE
 
-### Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
-
 <!-- tableau id=p009-t636 pages=9 -->
-Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
+- **Titre** : Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -347,7 +345,7 @@ L’objectif est mesuré par deux indicateurs, l’un ciblé sur la part de fils
 ### INDICATEUR 1.1 – Résorption des départs mal alimentés (DMA)
 
 <!-- tableau id=p019-t420 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -375,7 +373,7 @@ L’évolution à la baisse de l’indicateur 2020 (données au 31/12/2018 de l�
 ### INDICATEUR 1.2 – Sécurisation des réseaux basse tension en fils nus
 
 <!-- tableau id=p020-t158 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -404,10 +402,8 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t262 pages=21 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -423,10 +419,8 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 | Total | 300 000 | 353 200 000 | 353 500 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t484 pages=21 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -447,10 +441,8 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t263 pages=22 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -465,10 +457,8 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 | Total | 200 000 | 355 000 000 | 355 200 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t471 pages=22 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -486,10 +476,8 @@ Les prévisions de l’impact de l’aide du FACE, en très forte augmentation p
 <!-- p. 23 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 23 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p023-t226 pages=23 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -507,10 +495,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p024-t286 pages=24 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -539,20 +525,16 @@ Un nouveau sous-programme « Sécurisation des fils nus » est créé à compt
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p025-t318 pages=25 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 621 432 913 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 378 489 775 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 629 051 308 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 608 769 965 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p025-t434 pages=25 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -564,10 +546,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 353 500 000 332 121 180 160 394 134 116 254 651
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p025-t669 pages=25 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -592,10 +572,8 @@ La répartition des CP afférents aux AE 2020 se base sur les rythmes de consomm
 
 ### ACTION 46,4 %
 
-### 03 – Renforcement des réseaux
-
 <!-- tableau id=p027-t242 pages=27 -->
-03 – Renforcement des réseaux
+- **Titre** : 03 – Renforcement des réseaux
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -605,10 +583,8 @@ La répartition des CP afférents aux AE 2020 se base sur les rythmes de consomm
 
 Les aides relevant de cette action visent à l’amélioration de la qualité de la distribution de l’électricité en zone rurale en contribuant à la résorption des départs mal alimentés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t397 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -623,10 +599,8 @@ Les travaux relatifs à la résorption des départs mal alimentés concernent le
 
 ### ACTION 11,9 %
 
-### 04 – Extension des réseaux
-
 <!-- tableau id=p027-t640 pages=27 -->
-04 – Extension des réseaux
+- **Titre** : 04 – Extension des réseaux
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -639,10 +613,8 @@ Les aides relevant de cette action ont pour objet d’aider à l’extension des
 <!-- p. 28 -->
 <!-- entete-page: 28 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t150 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -657,10 +629,8 @@ Les travaux relatifs à l’extension des réseaux relèvent de l’application 
 
 ### ACTION 11,8 %
 
-### 05 – Enfouissement et pose en façade
-
 <!-- tableau id=p028-t368 pages=28 -->
-05 – Enfouissement et pose en façade
+- **Titre** : 05 – Enfouissement et pose en façade
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -670,10 +640,8 @@ Les travaux relatifs à l’extension des réseaux relèvent de l’application 
 
 Cette action a pour objet d'aider les travaux réalisés pour des raisons esthétiques (enfouissement ou pose en façade), en complément d’autres travaux de renforcement ou d’extension.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t523 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -686,10 +654,8 @@ La dotation de cette action est stable.
 
 ### ACTION 0,0 %
 
-### 06 – Sécurisation des fils nus (hors faible section)
-
 <!-- tableau id=p028-t692 pages=28 -->
-06 – Sécurisation des fils nus (hors faible section)
+- **Titre** : 06 – Sécurisation des fils nus (hors faible section)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -710,10 +676,8 @@ Pour cette action, compte-tenu de la création du nouveau sous-programme « Sé
 
 ### ACTION 0,0 %
 
-### 07 – Sécurisation des fils nus de faible section
-
 <!-- tableau id=p029-t374 pages=29 -->
-07 – Sécurisation des fils nus de faible section
+- **Titre** : 07 – Sécurisation des fils nus de faible section
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -731,10 +695,8 @@ Pour cette action, compte-tenu de la création du nouveau sous-programme « Sé
 
 ### ACTION 0,1 %
 
-### 08 – Fonctionnement
-
 <!-- tableau id=p029-t725 pages=29 -->
-08 – Fonctionnement
+- **Titre** : 08 – Fonctionnement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -747,10 +709,8 @@ Pour cette action, compte-tenu de la création du nouveau sous-programme « Sé
 
 Les frais de fonctionnement du CAS sont constitués des frais logistiques et de fonctionnement de la mission du financement de l’électrification rurale (prévue à l’article 4.1.3. de l’arrêté du 9 juillet 2008 portant organisation de l’administration centrale du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire), d’une part, au titre du secrétariat du Conseil à l’électrification rurale et, d’autre part, au titre de la gestion quotidienne des opérations du CAS. Elles recouvrent la préparation et suivi de la répartition des aides, le contrôle de l’éligibilité de la dépense, le suivi des relations et des objectifs avec les autorités organisatrices de la distribution concernées, le suivi des dépenses et des pièces justificatives, ainsi que de toutes les opérations de contrôle sur pièces et sur place.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t260 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -763,10 +723,8 @@ Cette action regroupe les frais et charges de fonctionnement de la mission du fi
 
 ### ACTION 0,1 %
 
-### 09 – Déclaration d'utilité publique (Très haute tension)
-
 <!-- tableau id=p030-t488 pages=30 -->
-09 – Déclaration d'utilité publique (Très haute tension)
+- **Titre** : 09 – Déclaration d'utilité publique (Très haute tension)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -776,10 +734,8 @@ Cette action regroupe les frais et charges de fonctionnement de la mission du fi
 
 Cette action, financée jusqu’en 2013 par le programme 794, a pour objet d’aider à l’enfouissement de réseaux sous maîtrise d’ouvrage d’autorités organisatrices de la distribution d’électricité et situés sur le territoire de communes traversées par des lignes à très haute tension nouvellement créées, en contrepartie des contraintes qui s’imposent à ces dernières.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t652 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -797,10 +753,8 @@ La dotation est stable par rapport à la LFI 2020.
 
 ### ACTION 2,0 %
 
-### 10 – Intempéries
-
 <!-- tableau id=p031-t264 pages=31 -->
-10 – Intempéries
+- **Titre** : 10 – Intempéries
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -810,10 +764,8 @@ La dotation est stable par rapport à la LFI 2020.
 
 Cette action, financée jusqu’en 2013 par le programme 794, a pour objet d’aider au renforcement anticipé de départs de réseaux sous maîtrise d’ouvrage d’autorités organisatrices de la distribution d’électricité endommagés par des intempéries, voire à l’enfouissement de ces départs si cette opération est de nature à réduire les risques de destruction en cas d’intempéries ultérieures.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t429 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -833,10 +785,8 @@ La dotation 2021 est en augmentation par rapport à 2020. A été constaté en 2
 
 ### ACTION 27,7 %
 
-### 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021)
-
 <!-- tableau id=p032-t164 pages=32 -->
-11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021)
+- **Titre** : 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -846,10 +796,8 @@ La dotation 2021 est en augmentation par rapport à 2020. A été constaté en 2
 
 Les aides financées par cette action visent à la sécurisation des départs de réseau basse tension en fils nus. Ces fils nus particulièrement vulnérables aux intempéries (vent, neige) et occasionnent d’importants incidents (coupures) en cas d’événement atmosphérique exceptionnel. Leur résorption participe donc à l’amélioration globale de la qualité de la distribution électrique dans les zones rurales
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t342 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -867,10 +815,9 @@ Les nouveaux projets de sécurisation 2021 seront engagés sur cette nouvelle ac
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p033-t228 pages=33 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p033-t228 pages=33 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -882,10 +829,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p033-t424 pages=33 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -896,10 +841,8 @@ EMPLOIS DES OPÉRATEURS
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p033-t589 pages=33 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -950,10 +893,8 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p037-t262 pages=37 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -967,10 +908,8 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 | Total | 6 500 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t457 pages=37 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2021 |
 | --- | --- | --- |
@@ -989,10 +928,8 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p038-t263 pages=38 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -1002,10 +939,8 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 | Total | 4 800 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t403 pages=38 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2020 |
 | --- | --- | --- |
@@ -1018,10 +953,8 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2021 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES dans les zones non interconnectées Programme n° 794 39 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p039-t226 pages=39 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,10 +971,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p040-t286 pages=40 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,20 +999,16 @@ Deux nouvelles actions sont créées à compter de 2021. L'action 7 "Transition 
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p041-t301 pages=41 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 4 336 084 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 22 624 694 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 23 038 155 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 19 218 709 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p041-t417 pages=41 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1093,10 +1020,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 6 500 000 10 676 504 5 961 830 2 580 375
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p041-t652 pages=41 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,10 +1046,8 @@ La répartition des CP afférents aux AE 2020 prend pour hypothèse que la conso
 
 ### ACTION 15,4 %
 
-### 02 – Sites isolés
-
 <!-- tableau id=p043-t242 pages=43 -->
-02 – Sites isolés
+- **Titre** : 02 – Sites isolés
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1134,10 +1057,8 @@ La répartition des CP afférents aux AE 2020 prend pour hypothèse que la conso
 
 L’action « Sites isolés » a pour objet d’aider à la réalisation d’opérations de production décentralisée d’électricité à partir d’énergies renouvelables lorsque ces opérations sont justifiées économiquement, en évitant ou en différant des solutions classiques d’extension qui se révéleraient plus coûteuses.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t395 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1161,10 +1082,8 @@ La justification économique de chaque opération de production décentralisée 
 
 ### ACTION 46,2 %
 
-### 03 – Installations de proximité en zone non interconnectée
-
 <!-- tableau id=p044-t164 pages=44 -->
-03 – Installations de proximité en zone non interconnectée
+- **Titre** : 03 – Installations de proximité en zone non interconnectée
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1174,10 +1093,8 @@ La justification économique de chaque opération de production décentralisée 
 
 Cette action a pour objet d’aider à la réalisation d’opérations de production à partir d’installations de proximité en zone non interconnectée, lorsque ces opérations sont justifiées économiquement en évitant ou en différant des solutions classiques d’extension qui se révéleraient plus coûteuses, ou dans le cas où cela serait inenvisageable compte tenu des contraintes environnementales.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t328 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1192,10 +1109,8 @@ Les installations concernées ne doivent pas dépasser le seuil de puissance fix
 
 ### ACTION 7,7 %
 
-### 04 – Maîtrise de la demande d'énergie
-
 <!-- tableau id=p044-t571 pages=44 -->
-04 – Maîtrise de la demande d'énergie
+- **Titre** : 04 – Maîtrise de la demande d'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1205,10 +1120,8 @@ Les installations concernées ne doivent pas dépasser le seuil de puissance fix
 
 Cette action a pour objet d’aider à la réalisation d’opérations de maîtrise de la demande en énergie, susceptibles, dans de bonnes conditions économiques, d’éviter ou de différer durablement le renforcement du réseau public de distribution.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t738 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1230,10 +1143,8 @@ La dotation est en diminution par rapport à la LFI 2020 du fait d’un nombre l
 
 ### ACTION 0,0 %
 
-### 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)
-
 <!-- tableau id=p045-t442 pages=45 -->
-05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)
+- **Titre** : 05 – Déclaration d'utilité publique (Très haute tension) - (Engagements antérieurs au 1er janvier 2013)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1243,10 +1154,8 @@ La dotation est en diminution par rapport à la LFI 2020 du fait d’un nombre l
 
 ### ACTION 0,0 %
 
-### 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)
-
 <!-- tableau id=p045-t607 pages=45 -->
-06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)
+- **Titre** : 06 – Intempéries - (Engagements antérieurs au 1er janvier 2013)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1259,10 +1168,8 @@ La dotation est en diminution par rapport à la LFI 2020 du fait d’un nombre l
 
 ### ACTION 15,4 %
 
-### 07 – Transition énergétique
-
 <!-- tableau id=p046-t164 pages=46 -->
-07 – Transition énergétique
+- **Titre** : 07 – Transition énergétique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1274,10 +1181,8 @@ Cette action a pour objet d’aider à l’installation sur les réseaux en bass
 
 Ces équipements doivent être dimensionnés au regard des contraintes sur le réseau de distribution, peuvent conduire à prendre en compte éventuellement les ressources énergétiques existantes à la maille du territoire, et doivent venir en substitution d’une solution d’évolution du réseau. La demande de subvention doit être justifiée économiquement en prenant en compte la durée d’amortissement des équipements, les avantages et inconvénients de chacune des solutions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t404 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1288,10 +1193,8 @@ Ces équipements doivent être dimensionnés au regard des contraintes sur le r�
 
 ### ACTION 15,4 %
 
-### 08 – Appel à projets innovants
-
 <!-- tableau id=p046-t569 pages=46 -->
-08 – Appel à projets innovants
+- **Titre** : 08 – Appel à projets innovants
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1304,10 +1207,8 @@ Cette action a pour objet d’aider à la réalisation d’opérations exception
 <!-- p. 47 -->
 <!-- entete-page: PLF 2021 d'électricité par des énergies renouvelables ou de production de proximité Opérations de maîtrise de la demande d'électricité de production JUSTIFICATION AU PREMIER EURO dans les zones non interconnectées Programme n° 794 47 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t150 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1321,10 +1222,9 @@ Cette action a pour objet d’aider à la réalisation d’opérations exception
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p048-t240 pages=48 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p048-t240 pages=48 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1336,10 +1236,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p048-t439 pages=48 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 |  | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,10 +1248,8 @@ EMPLOIS DES OPÉRATEURS
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p048-t601 pages=48 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |

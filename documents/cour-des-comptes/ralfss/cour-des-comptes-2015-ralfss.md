@@ -30,12 +30,9 @@ errata: []
 ## Septembre 2015
 
 <!-- p. 3 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-## SOMMAIRE
 
 <!-- tableau id=p003-t189 pages=3 -->
-SOMMAIRE
+- **Titre** : SOMMAIRE
 
 |  | Réponses |
 | --- | --- |
@@ -43,10 +40,9 @@ SOMMAIRE
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p004-t173 pages=4 -->
-COUR DES COMPTES II
+- **Titre** : COUR DES COMPTES II
 
 |  | Réponses |
 | --- | --- |
@@ -54,10 +50,9 @@ COUR DES COMPTES II
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p005-t173 pages=5 -->
-SOMMAIRE III
+- **Titre** : SOMMAIRE III
 
 |  | Réponses |
 | --- | --- |
@@ -65,10 +60,9 @@ SOMMAIRE III
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p006-t173 pages=6 -->
-COUR DES COMPTES IV
+- **Titre** : COUR DES COMPTES IV
 
 |  | Réponses |
 | --- | --- |
@@ -76,7 +70,6 @@ COUR DES COMPTES IV
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## AVANT-PROPOS
 
@@ -103,7 +96,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 L’indépendance institutionnelle des juridictions financières et statutaire de leurs membres garantit que les contrôles effectués et les conclusions tirées le sont en toute liberté d’appréciation.
 
 <!-- p. 8 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES X
 
@@ -128,7 +120,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 Les rapports de la Cour des comptes sur l’application des lois de financement de la sécurité sociale, comme ceux relatifs à la certification des comptes du régime général de sécurité sociale, sont accessibles en ligne sur le site Internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par la Documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## DÉLIBÉRÉ
 
@@ -144,7 +135,6 @@ Ont participé au délibéré : M. Migaud, Premier président, MM. Durrleman, Br
 
 <!-- p. 10 -->
 <!-- entete-page: 2 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ont été entendus :
 
@@ -163,7 +153,6 @@ M. Filippini, secrétaire général, assurait le secrétariat de la chambre du c
 Fait à la Cour, le 8 septembre 2015.
 
 <!-- p. 11 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DÉLIBÉRÉ 3
 
@@ -182,7 +171,6 @@ Les travaux dont ce rapport constitue la synthèse ont été effectués :
 Le projet de rapport a été examiné et approuvé, les 17 mars, 14 avril, 19 et 29 mai, 9, 23 et 30 juin, 7, 15 et 21 juillet 2015 par le comité du rapport public et des programmes de la Cour des comptes, composé de MM. Migaud, Premier président, MM. Durrleman, Briet, Mme Ratte, Vachia, Paul, rapporteur général du comité, MM. Duchadeuil, Piolé, Mme Moati, présidents de chambre et M. Johanet, procureur général, entendu en ses avis.
 
 <!-- p. 13 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## INTRODUCTION GÉNÉRALE
 
@@ -202,7 +190,6 @@ Dans le prolongement de son dernier rapport sur la situation et les perspectives
 
 <!-- p. 14 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### L’équilibre des comptes sociaux : un objectif à réaffirmer
 
@@ -221,7 +208,6 @@ Un ralentissement marqué du rythme de réduction des déficits en 2015
 En 2015, les prévisions actualisées à l’été font apparaître une réduction limitée du déficit du fait d’une progression moins forte qu’attendu des recettes et d’une croissance toujours soutenue des dépenses. Toutes choses égales par ailleurs et sous réserve en particulier d’un strict respect de l’objectif national de dépenses d’assurance maladie, le déficit du régime général et du FSV s’établirait ainsi à -13,0 Md€ en 2015, après -13,2 Md€ en 2014. Si le solde des branches famille et
 
 <!-- p. 15 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION GÉNÉRALE 7
 
@@ -245,7 +231,6 @@ Si en effet la dette portée par la Caisse d’amortissement de la dette sociale
 
 <!-- p. 16 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette situation préoccupante impose de faire reprendre sans délai par la CADES la dette portée par l’ACOSS et, au fur et à mesure, les déficits à venir des branches famille et maladie, dont le transfert n’est toujours pas organisé. Plus ce dernier sera tardif, plus il nécessitera de mobiliser, sur une courte période, des ressources supplémentaires pour éteindre la dette sociale au terme prévu en 2024.
 
@@ -258,7 +243,6 @@ Ce mode de redressement trouve aujourd’hui des limites de plus en plus manifes
 Dans le prolongement de ses travaux antérieurs sur les impôts et taxes affectés à la protection sociale en 2012 et sur la contribution sociale généralisée en 2013, la Cour a ainsi analysé l’évolution de la part des cotisations dans le financement de la sécurité sociale. Cette dernière a connu un recul massif en 25 ans : les 322 Md€ qu’elles ont apportés en 2013 n’en représentaient plus que 60 %. Cette évolution reflète l’adaptation des modes de financement au développement de prestations devenues largement universelles qui a conduit à diversifier les recettes. Il traduit aussi le souci sans cesse plus affirmé de limiter le poids des prélèvements sociaux sur les revenus d’activité pour soutenir l’emploi et la compétitivité économique. Cette préoccupation fait obstacle désormais à toute perspective de relèvement majeur de cotisations. Cette dernière irait de fait à l’encontre de la politique conduite avec continuité depuis 1993 pour faire bénéficier les entreprises d’allègements généraux de cotisations, encore substantiellement accrus dans le cadre du pacte de responsabilité présenté en 2014.
 
 <!-- p. 17 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION GÉNÉRALE 9
 
@@ -276,7 +260,6 @@ L’objectif national annuel de dépenses d’assurance maladie (ONDAM), au taux
 
 <!-- p. 18 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un taux d’augmentation de l’ONDAM moins rapide (+2,1 %, abaissé à +2,05 % dans le cadre du programme de stabilité 2015-2018) a été retenu pour 2015. Il sera bien davantage encore contraint pour les années 2016 et 2017 (+1,75 %). Un programme triennal d’économies leur est associé, comme la Cour l’avait préconisé, mais ses modalités de mise en œuvre restent à ce stade peu précises. Pour être tenus, ces objectifs plus exigeants nécessitent la mise en œuvre d’outils de régulation renforcée des dépenses de soins de ville et de soins en établissements de santé, au-delà de nouveaux progrès nécessaires dans l’élaboration et les modalités de suivi de l’ONDAM. Ces enjeux sont d’autant plus importants que des risques significatifs de relance de la dépense sont susceptibles d’affecter le respect de ce dernier dans les années à venir.
 
@@ -289,7 +272,6 @@ La Cour a cherché à dresser un bilan des actions entreprises depuis une vingta
 Ce bilan s’avère décevant. Si l’offre de soins s’est progressivement recomposée au cours des deux dernières décennies, c’est toutefois de manière lente et inégale. Le système de soins demeure toujours très fortement centré sur l’hôpital, qui représente 37 % de la dépense de santé, beaucoup plus que chez la plupart de nos voisins, avec un nombre de lits par habitant et un nombre d’établissements de santé également supérieurs à la moyenne. Malgré des tentatives tardives de mise en place d’une médecine de parcours, les modes d’organisation des soins de ville ont peu évolué pour répondre aux besoins liés au vieillissement de la population. Les inégalités d’accès à la médecine de ville restent fortes.
 
 <!-- p. 19 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION GÉNÉRALE 11
 
@@ -305,7 +287,6 @@ Les 18 centres de lutte contre le cancer offrent une autre illustration de la n�
 
 <!-- p. 20 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La réorganisation du système de soins doit dans ces conditions constituer une priorité d’action beaucoup plus affirmée pour dégager des marges d’efficience indispensables. C’est ainsi en effet qu’il est possible de conjuguer amélioration de la qualité des prises en charge et régulation plus déterminée des dépenses.
 
@@ -320,7 +301,6 @@ Les dépenses d’assurance maladie liées aux soins dispensés en exercice lib�
 L’exemple de l’insuffisance rénale chronique terminale illustre aussi comment meilleure qualité de prise en charge et maîtrise des coûts peuvent se renforcer l’une l’autre. Cette pathologie représente en effet un enjeu de santé publique particulièrement lourd, tant par ses répercussions sur la qualité de vie des patients que par son incidence sur les dépenses de
 
 <!-- p. 21 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION GÉNÉRALE 13
 
@@ -338,7 +318,6 @@ Les objectifs de solidarité tiennent également une place importante dans le do
 
 <!-- p. 22 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les règles d’attribution et de calcul de ces prestations sont très hétérogènes entre les différents régimes de retraite, de base et complémentaires, qu’il s’agisse des conditions d’âge et de ressources, des taux de réversion ou de la prise en compte des anciens conjoints, créant de fortes disparités de situation. Elles n’ont pas été adaptées en fonction des évolutions de la société, notamment l’acquisition croissante de droits propres de retraite par les femmes, sous l’effet de leur participation au marché du travail et de l’attribution de droits familiaux de retraite liés à l’éducation d’enfants.
 
@@ -353,7 +332,6 @@ Après qu’ont été analysées la réorganisation de la mutualité sociale agr
 La départementalisation des CPAM et des CAF et la régionalisation des URSSAF ont constitué une évolution très significative dans un paysage organisationnel jusque-là généralement figé. Les fusions opérées se sont traduites par une diminution de 36 % du nombre des organismes de base, sans rupture de continuité du service ni dégradation significative de sa qualité. Pour autant, les redistributions d’activités et les refontes des modes de gestion comme la restructuration des implantations sont restées encore la plupart du temps limitées. Dans le même temps, la multiplication de mutualisations d’activités entre organismes, portant sur
 
 <!-- p. 23 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION GÉNÉRALE 15
 
@@ -373,7 +351,6 @@ Apparentés dans leurs fondements, les systèmes sociaux des deux pays reflèten
 
 <!-- p. 24 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ainsi, par exemple, les modes de pilotage en vigueur en Allemagne peuvent utilement alimenter la réflexion, en ce qu’ils donnent une priorité affirmée à l’objectif de maintien de l’équilibre financier et déclinent à cet effet une série d’outils d’ajustements à tous les niveaux qui prévient tout risque d’accumulation durable d’une dette sociale. En particulier, la mise en œuvre de mécanismes de responsabilisation des différents acteurs concernés, notamment des prescripteurs et des assurés sociaux en matière d’assurance maladie, apparaît comme l’un des éléments structurants de la protection sociale en Allemagne.
 
@@ -390,14 +367,12 @@ Comme le montrent les différents chapitres du présent rapport, des économies 
 C’est dans cette perspective que s’inscrivent les analyses et recommandations qui suivent.
 
 <!-- p. 25 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # PREMIÈRE PARTIE
 
 # LE RETOUR À L’ÉQUILIBRE DES COMPTES SOCIAUX : UNE PERSPECTIVE DIFFÉRÉE
 
 <!-- p. 27 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -410,7 +385,6 @@ C’est dans cette perspective que s’inscrivent les analyses et recommandation
 # objectif de retour à l’équilibre reporté
 
 <!-- p. 29 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 21
 
@@ -431,7 +405,6 @@ Les déficits du régime général et des autres régimes obligatoires de base o
 Le déficit agrégé du régime général et du Fonds de solidarité vieillesse (FSV) s’est inscrit à un niveau très légèrement supérieur (de 0,3 Md€) à l’objectif retenu dans la loi de financement initiale. Cette amélioration a concerné l’ensemble des branches du régime général selon une ampleur variable.
 
 <!-- p. 30 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 22
 
@@ -472,7 +445,6 @@ Source :  Cour des comptes, Commission, des comptes de la sécurité sociale (CC
 Cette amélioration a été permise par le recul de 2,8 Md€ du déficit du régime général, qui s’est inscrit à -9,7 Md€ et par l’excédent de
 
 <!-- p. 31 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 23
 
@@ -481,7 +453,7 @@ LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉ
 Tableau n° 1 :  évolution des déficits sociaux (2008-2014)
 
 <!-- tableau id=p031-t233 pages=31 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Résultat 2008 | Résultat 2009 | Résultat 2010 | Résultat 2011 | Résultat 2012 | Résultat 2013 | Résultat 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -495,9 +467,9 @@ En Md€
 | Total régime général + FSV | -9,3 | -23,5 | -28,0 | -20,9 | -17,5 | -15,4 | -13,2 |
 | Régimes obligatoires de base | -9,7 | -21,7 | -25,5 | -19,2 | -15,0 | -13,1 | -9,3 |
 | Régimes obligatoires de base et FSV | -8,9 | -24,9 | -29,6 | -22,6 | -19,1 | -16,0 | -12,8 |
-<!-- /tableau -->
 
-Source :   Cour des comptes, CCSS juin 2015.
+- **Source** : Cour des comptes, CCSS juin 2015.
+<!-- /tableau -->
 
 Contrairement à l’année précédente, marquée par une détérioration des soldes des branches maladie (-0,9 Md€) et famille (-0,7 Md€), toutes les branches du régime général ont connu une amélioration en 2014, quoique d’ampleur très inégale. Les déficits des branches maladie, famille et vieillesse se sont ainsi réduits, respectivement, de 0,3 Md€, 0,5 Md€ et 1,9 Md€ et l’excédent de la branche AT-MP a augmenté de 0,1 Md€.
 
@@ -506,7 +478,6 @@ La contraction marquée du déficit de la branche vieillesse a plus que compens�
 \2. Cette amélioration est due principalement à la réduction du déficit du régime de retraite des exploitants agricoles (-0,2 Md€, après -0,6 Md€ en 2013), sous l’effet de la baisse des charges de prestations et de la bonne tenue des cotisations et à l’excédent dégagé par la caisse nationale de retraite des agents des collectivités locales (de +0,4 Md€, après un déficit de -0,1 Md€ en 2013), sous l’effet notamment de la poursuite de l’augmentation des taux de cotisations.
 
 <!-- p. 32 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 24
 
@@ -547,14 +518,13 @@ La prévision de croissance du PIB pour 2014 est ainsi passée de +1 % en loi de
 \3. Cour des comptes, Situation et perspectives des finances publiques, juin 2015, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 33 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 25
 
 Tableau n° 2 : variations du PIB et de la masse salariale (2010-2014)
 
 <!-- tableau id=p033-t201 pages=33 -->
-En %
+- **Titre** : En %
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -564,9 +534,9 @@ En %
 | Masse salariale (champ URSSAF) | \+2,0 | \+3,6 | \+2,1 | \+1,2 | \+1,5 |
 | › Effectifs moyens | -0,2 | \+1,1 | \+0,0 | -0,6 | \+0,0 |
 | › Salaire moyen | \+2,2 | \+2,5 | \+2,2 | \+1,8 | \+1,6 |
-<!-- /tableau -->
 
-Source :  programme de stabilité 2015-2018.
+- **Source** : programme de stabilité 2015-2018.
+<!-- /tableau -->
 
 En conséquence, la loi de financement pour 2015 a revu à la hausse le déficit du régime général et du FSV attendu pour 2014, le portant à -15,4 Md€, soit son niveau de 2013. Cette dégradation de 2,1 Md€ par rapport à la prévision de la loi de financement rectificative d’août 2014 a résulté pour l’essentiel d’une réduction de la prévision de recettes du régime général4.
 
@@ -577,7 +547,6 @@ Les produits tirés des cotisations sociales, du forfait social et de la CSG se 
 \4. La seule baisse de 0,6 point de la prévision de croissance de la masse salariale privée a réduit de 1,2 Md€ les perspectives de recettes pour le régime général. Le ralentissement du PIB et la faible inflation ont par ailleurs freiné la progression de celles tirées de la quote-part de TVA affectée à la sécurité sociale. 5. Les difficultés des prévisions intégrées aux lois de financement sont réelles (Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, pour 2014, chapitre VI : les prévisions intégrées aux lois de financement de la sécurité sociale : une fiabilité à renforcer, un suivi à mieux assurer, p. 177-197, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr), mais il était jusqu’à présent peu courant que le déficit effectif se révèle plus proche de la prévision initiale que de celle révisée à la fin de l’exercice.
 
 <!-- p. 34 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 26
 
@@ -592,7 +561,7 @@ Le solde des autres régimes de base a également enregistré une évolution plu
 Tableau n° 3 : comparaison des déficits de 2014 avec les prévisions
 
 <!-- tableau id=p034-t444 pages=34 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Résultat 2013 | LFSS 2014 (1) | LFRSS 2014 | CCSS sept. 2014 | LFSS 2015 (2) | Résultat 2014 (3) | Écart (3) – (2) | Écart (3) – (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,14 +575,13 @@ En Md€
 | Total régime général et FSV | -15,4 | -12,9 | -13,3 | -15,2 | -15,4 | -13,2 | \+2,1 | -0,4 |
 | Régimes obligatoires de base (ROB) | -13,1 | -9,9 | -10,1 | -11,7 | -11,7 | -9,3 | \+2,4 | \+0,6 |
 | ROB et FSV | -16,0 | -13,3 | -13,6 | -15,3 | -15,4 | -12,8 | \+2,6 | \+0,5 |
-<!-- /tableau -->
 
-Source :   LFSS et LFRSS 2014, LFSS 2015, rapport de la CCSS de juin 2015.
+- **Source** : LFSS et LFRSS 2014, LFSS 2015, rapport de la CCSS de juin 2015.
+<!-- /tableau -->
 
 \6. Sur l’évolution du montant des remises en 2014 par rapport à l’année précédente, voir chapitre III du présent rapport : l’objectif national de dépenses d’assurance maladie : une dynamique de croissance toujours soutenue en 2014, une trajectoire de ralentissement conditionnée par la réalisation d’économies, p. 95-142.
 
 <!-- p. 35 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 27
 
@@ -630,7 +598,6 @@ Selon ces estimations, qui sont à considérer avec une certaine précaution en 
 \7. Cour des comptes, Rapport sur l’application de la loi de financement de la sécurité sociale pour 2014, chapitre I : la situation et les perspectives financières de la sécurité sociale : une réduction plus ralentie qu’attendue des déficits, une trajectoire de redressement très fragile p. 24, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr. 8. L’hypothèse de croissance potentielle est ici celle du programme de stabilité 2015-2018 d’avril 2015. L’écart de production a été ajusté à la marge (de 3,4 % à 3,3 %) en fonction des données de croissance révisées par l’INSEE depuis la publication du programme de stabilité. 9. Rapport entre le taux de croissance spontanée des recettes et le taux de croissance du PIB en valeur. L’élasticité est de 0,8 pour les cotisations sociales et de 1 pour les autres prélèvements. Cf. note méthodologique de l’indicateur n°2 du programme de qualité et d’efficience « financement » en annexe I au PLFSS pour 2014.
 
 <!-- p. 36 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 28
 
@@ -643,7 +610,7 @@ Tableau n° 4 : estimation du solde structurel du régime général
 et du FSV (2013-2014)
 
 <!-- tableau id=p036-t311 pages=36 -->
-En Md€
+- **Titre** : En Md€
 
 |  |  |  |
 | --- | --- | --- |
@@ -664,7 +631,6 @@ Le déficit du régime général et du FSV a poursuivi sa réduction en 2014 sou
 \10. Avis n° HCFP-2015-01 du 13 avril 2015 relatif aux prévisions macroéconomiques associées au projet de programme de stabilité pour les années 2015 à 2018, dont la Cour a analysé la portée dans son rapport La situation et les perspectives des finances publiques, p. 128 et suivantes, juin 2015, la Documentation française, disponible sur www.ccomptes.fr. 11. Le déficit structurel pour 2013 a été recalculé selon les hypothèses de croissance potentielle modifiées par la loi du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019.
 
 <!-- p. 37 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 29
 
@@ -675,7 +641,7 @@ Les recettes du régime général et du FSV12 ont totalisé 332,8 Md€, en prog
 Tableau n° 5 : recettes du régime général et du FSV (2012-2014)
 
 <!-- tableau id=p037-t294 pages=37 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2012 | Var. en % | 2013 | Var. en % | 2014 | Var. en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -698,7 +664,6 @@ Ces derniers ont été tirés en particulier par les mesures nouvelles de recett
 [^12]: 12 . Les recettes sont constituées des cotisations sociales assises sur les revenus d’activité (58 %), des produits de CSG (23 %), d’autres impôts, taxes et contributions sociales (12 %), des prises en charge de cotisations par l’État ainsi que, s’agissant du régime général (branche vieillesse), des transferts du FSV liés à la prise en charge par ce dernier de cotisations et de prestations.
 
 <!-- p. 38 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 30
 
@@ -713,7 +678,6 @@ Cette rétrocession du produit de ces deux prélèvements fiscaux supplémentair
 \13. La Cour a recommandé dans le Rapport sur l’application des lois de financement de la sécurité sociale pour 2014 (p. 57) que soit présentée dans la loi de financement de la sécurité sociale une évaluation a posteriori du rendement effectif des mesures nouvelles adoptées l’année précédente. 14. Augmentation de 5,88 % à 7,85 % au 1er janvier 2014 de la fraction affectée au financement de la branche.
 
 <!-- p. 39 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 31
 
@@ -722,7 +686,7 @@ Tableau n° 6 :  impact des mesures de recettes sur les produits du
 régime général et du FSV en 2014
 
 <!-- tableau id=p039-t213 pages=39 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Mesures antérieures à la LFSS pour 2014 |  |
 | --- | --- | --- |
@@ -748,16 +712,15 @@ En Md€
 | › Hausse du transfert de CSG de la CNSA à la branche famille et au FSV |  | \+0,1 |
 | › Affectation à la CNAF des cotisations de la MSA15 |  | \+0,3 |
 |  | Total | \+5,3 |
-<!-- /tableau -->
 
-Source :  Cour des comptes, LFR 2013, LFSS 2014, CCSS juin 2015.
+- **Source** : Cour des comptes, LFR 2013, LFSS 2014, CCSS juin 2015.
+<!-- /tableau -->
 
 Le schéma qui suit retrace les principaux transferts d’affectation d’impôts et de CSG ayant affecté les branches du régime général et le FSV en 2014, en particulier les 3 Md€ de TVA nette supplémentaire affectés à la branche maladie16.
 
 \15. Dans le même temps, les charges de la branche famille sont augmentées des prestations extra-légales et des charges de gestion administrative relatives aux prestations familiales servies par la Mutualité sociale agricole. 16 . Le schéma n’intègre pas le versement au FSV de 1 Md€ de reliquats de contribution sociale de solidarité (C3S), non affectés à la couverture des déficits du régime social des indépendants.
 
 <!-- p. 40 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 32
 
@@ -774,7 +737,6 @@ Les produits de CSG attribués au régime général et au FSV (76,4 Md€) n’o
 \17. Mises en place par le décret du 2 juillet 2012, la loi de financement pour 2014 et la loi du 20 janvier 2014 sur la justice et la sauvegarde du système de retraites. Cf. tableau n° 6 supra.
 
 <!-- p. 41 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 33
 
@@ -789,7 +751,7 @@ Les charges nettes du régime général ont atteint 343,8 Md€ en 2014, en haus
 Tableau n° 7 : dépenses du régime général (2012-2014)
 
 <!-- tableau id=p041-t370 pages=41 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2012 | 2013 | Var. en % | 2014 | Var. en % |
 | --- | --- | --- | --- | --- | --- |
@@ -812,7 +774,6 @@ Leur évolution s’explique pour l’essentiel par la progression des dépenses
 \18. Ont pesé en sens inverse la baisse des produits de la CSG sur les revenus du patrimoine (-5,9 %) et de la CSG sur les produits de placement (-2,3 %). 19. La part est de 47 % pour la branche maladie, de 33 % pour la branche vieillesse, de 17 % pour la branche famille et de 3 % pour la branche AT-MP.
 
 <!-- p. 42 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 34
 
@@ -831,7 +792,6 @@ Les charges ont crû de +2,2 % (soit +3,7 Md€), contre +2,4 % l’année préc
 \20. Elles en ont représenté 91,6 % en 2014, les transferts entre organismes et les charges de gestion courante ne comptant que pour 3,8 % et 3,2 %, respectivement. 21. L’écart avec le taux de progression de l’ONDAM (+2,4 %) est lié à la prise en compte des remises conventionnelles sur les médicaments en moindres dépenses dans le cadre du suivi de l’ONDAM, alors qu’elles constituent des recettes sur un plan comptable. 22. La Cour analyse en détail l’évolution de l’ONDAM dans le chapitre III du présent rapport, p. 95-142.
 
 <!-- p. 43 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 35
 
@@ -842,7 +802,7 @@ Les dépenses hors ONDAM ont également sensiblement augmenté (+2,4 %, contre c
 Tableau n° 8 : formation du résultat 2014 de la branche maladie
 
 <!-- tableau id=p043-t311 pages=43 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2013 | Variation en % | 2014 | Variation en montant | Variation en % |
 | --- | --- | --- | --- | --- | --- |
@@ -860,16 +820,15 @@ En Md€
 | › Transferts | 3,0 | \+13,1 | 3,1 | \+1,0 | \+ 4,2 |
 | › Autre produits techniques24 | 2,4 | \+25,8 | 2,8 | \+ 0,4 | \+16,7 |
 | Résultat net | -6,8 |  | -6,5 | \+ 0,3 |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes, CCSS juin 2015.
+- **Source** : Cour des comptes, CCSS juin 2015.
+<!-- /tableau -->
 
 Les produits, en progression de 2,5 % (soit +3,9 Md€), ont été soutenus par la croissance des remises conventionnelles versées par les fabricants de médicaments (+0,6 Md€) en lien avec les nouveaux
 
 \23. Ont joué en ce sens, en particulier, la croissance des prestations d’invalidité (+5,3 %) et celle des soins aux étrangers (+7,4 %). 24. Cette augmentation des autres produits techniques intègre, en particulier, 0,6 Md€ de remises conventionnelles sur les médicaments supplémentaires par rapport à 2013.
 
 <!-- p. 44 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 36
 
@@ -884,14 +843,13 @@ La branche AT-MP est demeurée excédentaire en 2014, affichant un solde de +0,7
 \25. Sur l’évolution du montant des remises en 2014 par rapport à l’année précédente, voir dans le présent rapport chapitre III : l’objectif national de dépenses d’assurance maladie : une dynamique de croissance toujours soutenue en 2014, une trajectoire de ralentissement conditionnée par la réalisation d’économies, p. 95-142. 26. Part affectée à la branche passée de 68,14 % à 60 %, au bénéfice de la mutualité sociale agricole (MSA).
 
 <!-- p. 45 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 37
 
 Tableau n° 9 : formation du résultat 2014 de la branche AT-MP
 
 <!-- tableau id=p045-t201 pages=45 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2013 | Variation en % | 2014 | Variation en montant | Variation en % |
 | --- | --- | --- | --- | --- | --- |
@@ -907,9 +865,9 @@ En Md€
 | › Contributions, impôts et taxes | 0,1 | -62,3 | 0,1 | - | - |
 | › Autres produits nets | 0,3 | - | 0,3 | - | - |
 | Résultat net | \+0,6 |  | \+0,7 |  |  |
-<!-- /tableau -->
 
-Note de lecture : les arrondis de montant peu élevés peuvent expliquer des écarts dans le calcul des soldes. Source :   Cour des comptes, CCSS juin 2015.
+- **Lecture** : les arrondis de montant peu élevés peuvent expliquer des écarts dans le calcul des soldes. Source : Cour des comptes, CCSS juin 2015.
+<!-- /tableau -->
 
 L’évolution du résultat a été plus positive qu’anticipé 27 , les cotisations ayant été en définitive supérieures de 0,3 Md€ à l’estimation initiale (et de 0,2 Md€ à la prévision révisée en loi de financement pour 2015) et les prestations inférieures de près de 0,3 Md€ à celle inscrite dans la loi de financement initiale (et de 0,2 Md€ à la dernière prévision).
 
@@ -918,7 +876,6 @@ Les produits nets ont à nouveau augmenté en 2014 à un rythme soutenu (+3,1 %,
 \27. Le résultat prévisionnel pour 2014 avait été fixé à l’origine à +0,1 Md€, puis rehaussé à +0,3 Md€ dans la loi de financement rectificative d’août 2014, avant d’être ramené à +0,2 Md€ dans la loi de financement pour 2015. 28. La baisse de la contribution en 2013 constituait une mesure ponctuelle, rendue possible par la réalisation par le FIVA d’excédents au cours des exercices antérieurs.
 
 <!-- p. 46 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 38
 
@@ -939,7 +896,6 @@ Ces mouvements ont permis de rétrocéder à la branche le gain fiscal attendu d
 \29. En pourcentage de laquelle sont fixées les prestations familiales. 30. L’attribution à la branche famille de 0,05 point de CSG supplémentaire a porté à 11,8 % (au lieu de 10,8 %) la part de produit qui lui est affectée, générant environ 0,8 Md€ de produits additionnels en 2014. 31. Dont l’affectation intégrale du produit de la taxe sur les véhicules de sociétés, des prélèvements sur les stock-options et des contributions sur les jeux et paris, pour un montant total de 1,4 Md€.
 
 <!-- p. 47 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 39
 
@@ -948,7 +904,7 @@ intervenue en 201432, à l’origine d’un recul de 0,2 % des cotisations socia
 Tableau n° 10 : formation du résultat 2014 de la branche famille
 
 <!-- tableau id=p047-t233 pages=47 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2013 | Variation en % | 2014 | Variation en montant | Variation en % |
 | --- | --- | --- | --- | --- | --- |
@@ -966,9 +922,9 @@ En Md€
 | dont taxe spéciale sur les contrats | 2,1 | - | 2,2 | \+0,1 | \+4,0 |
 | dont prélèvement de l’art. 22 LFI 2011 | 1,3 |  | 1,1 | -0,2 | -14,2 |
 | Résultat net | -3,2 |  | -2,7 | \+0,5 |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes, CCSS juin 2015.
+- **Source** : Cour des comptes, CCSS juin 2015.
+<!-- /tableau -->
 
 #### 4 - Branche vieillesse : un déficit en net recul sous l’effet d’un ralentissement des charges et de l’apport de ressources nouvelles
 
@@ -981,7 +937,6 @@ Sa part dans le déficit du régime général et du FSV s’est, à l’inverse 
 \32. Cette réduction neutralise pour les entreprises l’augmentation (+0,15 point) des cotisations patronales vieillesse inscrite dans la réforme des retraites de janvier 2014.
 
 <!-- p. 48 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 40
 
@@ -1022,14 +977,13 @@ Les prestations sociales nettes, qui représentent 93 % des charges, ont augment
 \33. Les produits ont crû de 3,8 % et les charges de 2 %, après +5,7 % et +3,9 % en 2013.
 
 <!-- p. 49 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 41
 
 Tableau n° 11 : formation du résultat 2014 de la branche vieillesse
 
 <!-- tableau id=p049-t201 pages=49 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2013 | Variation en % | 2014 | Variation en montant | Variatio n en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1046,9 +1000,9 @@ En Md€
 | dont prélèvements sur les revenus du capital | 3,3 | \+ | 1,4 | -1,9 | - |
 | › Transferts | 28,5 | \+5,1 | 29,6 | \+1,1 | \+4,0 |
 | Résultat net | -3,1 |  | -1,2 | \+1,9 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, CCSS juin 2015.
+- **Source** : Cour des comptes, CCSS juin 2015.
+<!-- /tableau -->
 
 Plus de la moitié de la hausse des produits en 2014 (2,8 Md€ sur 4,2 Md€) est imputable au dynamisme des cotisations sociales (+4 %) résultant des hausses de taux introduites par la réforme des retraites34 (cf. tableau n° 6 supra). Les prises en charge de cotisations et de prestations par le FSV et l’amélioration de la situation financière du régime des salariés agricoles ont contribué à la progression marquée (+4 %, soit +1,2 Md€) des produits de transferts.
 
@@ -1057,7 +1011,6 @@ Plus de la moitié de la hausse des produits en 2014 (2,8 Md€ sur 4,2 Md€) e
 \34. Décret du 2 juillet 2012 sur les carrières longues (+0,1 point) et loi du 20 janvier 2014 sur le système de retraites (+0,3 point). 35. La fraction de la taxe sur les salaires est passée de 56,8 % à 53,5 % (-0,4 Md€) et celle du prélèvement social sur les revenus du capital de 2,75 % à 1,15 % (-1,9 Md€).
 
 <!-- p. 50 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 42
 
@@ -1074,14 +1027,13 @@ La refonte de la répartition des contributions sociales et des recettes fiscale
 \36. Près de 0,4 Md€ de ce surcroît de recettes ont été procurés par la taxe sur les salaires et 0,5 Md€ par les produits tirés de la C3S. Ces derniers ont augmenté en 2014 du fait de l’attribution au FSV de la majeure partie du reliquat de C3S recouvré par le RSI au titre des exercices antérieurs à 2011. 37. Le FSV a bénéficié en 2014 d’une hausse de 0,06 point de la part de CSG qui lui est affectée, prélevée sur la part affectée à la caisse nationale de solidarité pour l’autonomie. Il reçoit 11,9 % des produits de CSG et le régime général 71,6 % (branches famille et maladie), le solde étant attribué à la CADES et à la CNSA.
 
 <!-- p. 51 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 43
 
 Tableau n° 12 : formation du résultat 2014 du FSV
 
 <!-- tableau id=p051-t201 pages=51 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2013 | Variation en % | 2014 | Variation en montant | Variation en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1098,9 +1050,9 @@ En Md€
 | dont taxe sur les salaires | 2,1 | \+4,7 | 2,5 | \+0,4 | \+17,8 |
 | dont contribution sociale de solidarité des sociétés (C3S) | 1,0 | \+0,6 | 1,5 | \+0,5 | \+50,0 |
 | Résultat net | -2,9 |  | -3,5 | \+0,6 |  |
-<!-- /tableau -->
 
-Source :   Cour des comptes, CCSS juin 2015.
+- **Source** : Cour des comptes, CCSS juin 2015.
+<!-- /tableau -->
 
 * *   *
 
@@ -1111,7 +1063,6 @@ La réduction des déficits sociaux s’est ainsi poursuivie à un rythme modér
 La loi de financement rectificative de la sécurité sociale d’août 2014 affichait une ambition de rétablissement de l’équilibre des comptes à l’issue d’une période de trois ans. Selon cette trajectoire, le déficit du régime général et du FSV devait baisser de plus de 4,4 Md€ dès 2015 et le retour à l’équilibre était prévu en 2017.
 
 <!-- p. 52 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 44
 
@@ -1126,7 +1077,7 @@ Les prévisions de la commission des comptes de la sécurité sociale publiées 
 Tableau n° 13 :  soldes du régime général et du FSV
 
 <!-- tableau id=p052-t450 pages=52 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2014 | 2015 › LFRSS août 2014 | 2015 › LFSS › 2015 | 2015 › Prév. juin › 2015 | 2015 › Variation prév. › 2015 /2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1145,7 +1096,6 @@ En Md€
 \38. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre I : la situation et les perspectives financières de la sécurité sociale, p. 18-57, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 53 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 45
 
@@ -1158,7 +1108,7 @@ Tableau n° 14 :  prévisions de recettes par branche du régime général et
 du FSV pour 2015
 
 <!-- tableau id=p053-t330 pages=53 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2014 | LFSS 2015 | Prév. juin 2015 | Variation en montant | Variation en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1178,7 +1128,6 @@ Les moindres recettes par rapport aux prévisions de la loi de financement recti
 \39. En raison de transferts plus importants du FSV au titre de la prise en charge de cotisations (chômeurs, stagiaires de la formation professionnelle et apprentis). 40. La baisse des recettes de la branche famille en 2015 est liée à la mise en œuvre du pacte de responsabilité et compensée par des allègements de dépenses (cf. infra).
 
 <!-- p. 54 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 46
 
@@ -1189,7 +1138,7 @@ Tableau n° 15 :  prévision de croissance du PIB et de la masse salariale
 du secteur privé en 2015
 
 <!-- tableau id=p054-t267 pages=54 -->
-En %
+- **Titre** : En %
 
 |  | LFRSS août 2014 › 2014 | LFRSS août 2014 › 2015 | Programme de stabilité 2015 › 2014 | Programme de stabilité 2015 › 2015 |
 | --- | --- | --- | --- | --- |
@@ -1197,9 +1146,9 @@ En %
 | Croissance du PIB en volume | \+1,0 | \+1,7 | \+0,4 | \+1,0 |
 | Inflation | \+1,1 | \+1,5 | \+0,5 | \+0,0 |
 | Augmentation de la masse salariale du secteur privé | \+2,2 | \+3,5 | \+1,4 | \+1,3 |
-<!-- /tableau -->
 
-Source :   LFRSS août 2014, programme de stabilité 2015.
+- **Source** : LFRSS août 2014, programme de stabilité 2015.
+<!-- /tableau -->
 
 a) Des pertes de recettes liées au pacte de responsabilité compensées à la fois par de nouvelles recettes et par des allègements de dépenses
 
@@ -1220,7 +1169,6 @@ soit un montant total de 6 Md€.
 Les modalités de la compensation du coût de ces mesures pour les régimes de sécurité sociale ont été définies par la loi de financement et la
 
 <!-- p. 55 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 47
 
@@ -1255,7 +1203,6 @@ b) Une augmentation spontanée des recettes qui resterait faible, des mesures no
 Les mesures nouvelles de l’année 2015, dont la plus grande part est liée à la première année de mise en œuvre du pacte de responsabilité et de solidarité, auraient un impact net limité sur le montant des recettes du régime général et du FSV. Ainsi, à la différence de 2014, le régime général et le FSV ne bénéficient pas de ressources supplémentaires.
 
 <!-- p. 56 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 48
 
@@ -1264,7 +1211,7 @@ Tableau n° 16 :  impact des mesures de recettes sur les produits du
 régime général et du FSV en 2015
 
 <!-- tableau id=p056-t209 pages=56 -->
-En Md€
+- **Titre** : En Md€
 
 |  |  |
 | --- | --- |
@@ -1296,14 +1243,13 @@ En Md€
 | › Contrepartie de la taxation au fil de l’eau des intérêts acquis dans le compartiment euro des contrats d’assurance-vie multi-supports | -0,2 |
 | › Effet de la suppression en 2014 de l’application des taux historiques pour les produits d’assurance-vie exonérés d’impôts sur le revenu | \+0,3 |
 | Total | -0,6 |
-<!-- /tableau -->
 
-Source :  Cour des comptes, LFSS 2015, CCSS juin 2015.
+- **Source** : Cour des comptes, LFSS 2015, CCSS juin 2015.
+<!-- /tableau -->
 
 \41. À la suite de la fiscalisation des majorations de pension décidée par la loi de finances pour 2013, la hausse du revenu fiscal de référence en 2014 se traduit par le passage de certains retraités du taux réduit au taux plein de la CSG en 2015.
 
 <!-- p. 57 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITE SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 49
 
@@ -1314,7 +1260,7 @@ Tableau n° 17 :  évolution spontanée des recettes du régime général et
 du FSV en 2015
 
 <!-- tableau id=p057-t267 pages=57 -->
-En Md€
+- **Titre** : En Md€
 
 |  |  |
 | --- | --- |
@@ -1325,9 +1271,9 @@ En Md€
 | Taux d’évolution spontanée des recettes | \+1,5 % |
 | › Taux de croissance du PIB en valeur | \+2,0 % |
 | › Élasticité au PIB des recettes du régime général et du FSV | \+0,75 |
-<!-- /tableau -->
 
-Source :   Cour des comptes, programme de stabilité 2015-2018, CCSS juin 2015.
+- **Source** : Cour des comptes, programme de stabilité 2015-2018, CCSS juin 2015.
+<!-- /tableau -->
 
 L’élasticité des recettes du régime général et du FSV au PIB serait de 0,75, soit légèrement inférieure à sa tendance de long terme, évaluée à 0,8 pour les cotisations sociales et à 1 pour les autres prélèvements42. Cet infléchissement est principalement dû à une prévision d’évolution de la masse salariale (+1,3 %), sur laquelle sont assises 80 % des recettes du régime général, sensiblement inférieure à la progression du PIB en valeur (+2,0 %).
 
@@ -1340,7 +1286,6 @@ Elle pourrait même le cas échéant s’avérer légèrement sous-estimée. L�
 [^42]: 42 . Cf. note méthodologique de l’indicateur n° 2 du programme de qualité et d’efficience « financement » en annexe I à la loi de financement pour 2014. 43. Cf. note de conjoncture de juin 2015.
 
 <!-- p. 58 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 50
 
@@ -1353,7 +1298,7 @@ Tableau n° 18 :  dépenses par branche du régime général et du FSV
 en 2015
 
 <!-- tableau id=p058-t280 pages=58 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2014 (1) | LFSS 2015 | CCSS 2015 (2) | (3)=(2)-(1) | (3)/(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1363,9 +1308,9 @@ En Md€
 | Vieillesse | 116,8 | 120,9 | 120,7 | \+3,9 | \+3,3 % |
 | Régime général (hors transferts entre branches) | 343,8 | 348,6 | 348,3 | \+4,6 | 1,3 % |
 | FSV | 20,6 | 19,6 | 20,1 | -0,5 | -2,5 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes, LFSS 2015, CCSS juin 2015.
+- **Source** : Cour des comptes, LFSS 2015, CCSS juin 2015.
+<!-- /tableau -->
 
 Cependant, les dépenses à la charge du régime général connaissent plusieurs modifications de périmètre par rapport à celles de 2014. Liées à la mise en œuvre du pacte de responsabilité, elles ont pour effet de réduire leur rythme de progression.
 
@@ -1374,7 +1319,7 @@ Tableau n° 19 :  impact des mesures de périmètre sur les charges du
 régime général en 2015
 
 <!-- tableau id=p058-t517 pages=58 -->
-En Md€
+- **Titre** : En Md€
 
 |  |  |
 | --- | --- |
@@ -1382,14 +1327,13 @@ En Md€
 | Effet de l’intégration financière du RSI | \+2,5 |
 | Prise en charge par la CNAMTS de la formation médicale des médecins | \+0,1 |
 | Total | -2,2 |
-<!-- /tableau -->
 
-Source :  Cour des comptes, LFSS 2015, CCSS juin 2015.
+- **Source** : Cour des comptes, LFSS 2015, CCSS juin 2015.
+<!-- /tableau -->
 
 Hors mesures de périmètre (-2,2 Md€), l’augmentation des dépenses du régime général serait de 6,8 Md€ et leur taux de progression de +2,0 %, supérieur à celui de la croissance spontanée des recettes (+1,5 %).
 
 <!-- p. 59 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITE SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 51
 
@@ -1406,21 +1350,20 @@ Tableau n° 20 :  taux de croissance des dépenses du régime général en
 termes réels (2012-2015)
 
 <!-- tableau id=p059-t485 pages=59 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2012 | 2013 | 2014 | 2015 (p) | 2015 à périmètre constant (p) |
 | --- | --- | --- | --- | --- | --- |
 | Taux de croissance en valeur | \+2,9 | \+2,7 | \+2,2 | \+1,3 | \+2,0 |
 | Inflation (hors tabac) | \+1,9 | \+0,7 | \+0,4 | \+0,1 | \+0,1 |
 | Taux de croissance en volume | \+1,0 | \+2,0 | \+1,8 | \+1,2 | \+1,9 |
-<!-- /tableau -->
 
-Source :   Cour des comptes, LFSS 2015, Programme de stabilité 2015-2018, note de conjoncture de l’INSEE de juin 2015.
+- **Source** : Cour des comptes, LFSS 2015, Programme de stabilité 2015-2018, note de conjoncture de l’INSEE de juin 2015.
+<!-- /tableau -->
 
 \44. Hors coût de l’intégration financière du RSI, soit 1 Md€ et de la prise en charge de la formation médicale des médecins (0,1 Md€). 45. Voir chapitre III du présent rapport : L’objectif national de dépenses d’assurance maladie : une dynamique de croissance toujours soutenue en 2014, une trajectoire de ralentissement conditionnée par la réalisation d’économies structurelles, p. 95-142. 46. Hors coût de l’intégration financière du RSI, soit 1,4 Md€. 47. Note de conjoncture de l’INSEE de juin 2015.
 
 <!-- p. 60 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 52
 
@@ -1437,7 +1380,7 @@ Tableau n° 21 :  évolution des déficits du régime général et du FSV :
 réalisations 2012-2014, prévisions 2015-2018
 
 <!-- tableau id=p060-t454 pages=60 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2012 | 2013 | 2014 | 2015 (p) | 2016 (p) | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,7 +1397,6 @@ En Md€
 Le scénario de la loi de financement rectificative pour 2014 reposait sur des hypothèses de reprise de la croissance économique et de l’inflation qui assureraient une augmentation rapide des recettes. La révision de ces prévisions par la loi de financement pour 2015 à
 
 <!-- p. 61 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITE SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 53
 
@@ -1500,7 +1442,7 @@ Tableau n° 22 :  prévisions de recettes du régime général et du FSV
 (2015-2018)
 
 <!-- tableau id=p061-t564 pages=61 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2015 | 2016 | 2017 | 2018 | Variation moyenne annuelle |
 | --- | --- | --- | --- | --- | --- |
@@ -1510,12 +1452,11 @@ En Md€
 | Vieillesse | 119,9 | 124,2 | 129,0 | 133,2 | \+3,6 % |
 | Régime général (hors transferts entre branches) | 338,9 | 350,2 | 363,3 | 375,6 | \+3,5 % |
 | FSV | 16,5 | 16,8 | 17,3 | 17,9 | \+2,7 % |
+
+- **Source** : Cour des comptes, CCSS juin 2015 (pour 2015),et LFSS 2015 (pour 2016-2018).
 <!-- /tableau -->
 
-Source :  Cour des comptes, CCSS juin 2015 (pour 2015),et LFSS 2015 (pour 2016-2018).
-
 <!-- p. 62 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 54
 
@@ -1540,7 +1481,7 @@ Tableau n° 23 :  prévision de dépenses du régime général et du FSV
 (2015-2018)
 
 <!-- tableau id=p062-t504 pages=62 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2015 | 2016 | 2017 | 2018 | Variation moyenne annuelle |
 | --- | --- | --- | --- | --- | --- |
@@ -1550,12 +1491,11 @@ En Md€
 | Vieillesse | 120,0 | 124,7 | 128,5 | 133,7 | \+3,7 % |
 | Régime général (hors transferts entre branches) | 351,9 | 357,4 | 366,6 | 376,9 | \+2,3 % |
 | FSV | 19,5 | 19,8 | 19,7 | 19,5 | - |
+
+- **Source** : Cour des comptes, CCSS juin 2015 (pour 2015) et LFSS 2015 (pour 2016-2018).
 <!-- /tableau -->
 
-Source :  Cour des comptes, CCSS juin 2015 (pour 2015) et LFSS 2015 (pour 2016-2018).
-
 <!-- p. 63 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITE SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 55
 
@@ -1568,7 +1508,7 @@ Tableau n° 24 :  prévision de croissance du PIB et de la masse salariale
 du secteur privé dans le programme de stabilité (2015-2018)
 
 <!-- tableau id=p063-t304 pages=63 -->
-En %
+- **Titre** : En %
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1576,9 +1516,9 @@ En %
 | › Croissance du PIB en volume | \+0,4 | \+1,0 | \+1,5 | \+1,5 | \+1,75 |
 | › Prix du PIB | \+0,9 | \+1,0 | \+0,9 | \+1,3 | \+1,7 |
 | Augmentation de la masse salariale privée | \+1,4 | \+1,3 | \+2,7 | \+3,1 | \+3,6 |
-<!-- /tableau -->
 
-Source :   LFSS 2015, Programme de stabilité 2015-2018.
+- **Source** : LFSS 2015, Programme de stabilité 2015-2018.
+<!-- /tableau -->
 
 Ainsi, la croissance du PIB prévue dans le programme de stabilité et la progression de la masse salariale seraient inférieures aux prévisions de la loi de financement pour 2015.
 
@@ -1591,7 +1531,6 @@ Les pouvoirs publics ont intégré au programme de stabilité des mesures d’é
 \48. Soit 2 Md€ de variation des recettes pour une variation de 1 % de la masse salariale, 1,4 Md€ de variation des dépenses pour une variation de 1 % des dépenses dans le champ de l’ONDAM et également 1,4 Md€ sur la revalorisation des prestations retraite et famille pour une variation de 1 % du taux d’inflation.
 
 <!-- p. 64 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 56
 
@@ -1610,7 +1549,7 @@ Tableau n° 25 :  projection des recettes et des dépenses du régime général 
 de stabilité (2015-2018)
 
 <!-- tableau id=p064-t551 pages=64 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -1620,14 +1559,13 @@ En Md€
 | FSV | -3,6 | -3,0 | -2,4 | -1,6 |
 | Solde du régime général et du FSV | -13,0 | -10,2 | -7,3 | -5,1 |
 | Écart/LFSS 2015 | -0,4 | 0,0 | -1,6 | -2,2 |
-<!-- /tableau -->
 
-Source :   Cour des comptes, CCSS juin 2015 (pour 2015).
+- **Source** : Cour des comptes, CCSS juin 2015 (pour 2015).
+<!-- /tableau -->
 
 L’effet net de ces révisions de sens contraire sur les recettes et les dépenses liées aux prévisions macroéconomiques du programme de stabilité serait négatif pour le solde du régime général et du FSV. Estimé
 
 <!-- p. 65 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITE SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 57
 
@@ -1650,7 +1588,6 @@ La dette reprise par cette dernière restant à amortir a atteint un point haut 
 \49. Selon les projections réalisées par la CADES, la date probable d’amortissement des dettes dont la reprise est prévue par la loi se situe en 2024.
 
 <!-- p. 66 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 58
 
@@ -1661,7 +1598,6 @@ Toutefois, il subsiste à la fin de chaque exercice une part des déficits cumul
 L’endettement total constitué de la situation nette de la CADES et de la somme des déficits du régime général portés par l’ACOSS à la fin de chaque exercice se stabiliserait à près de 160 Md€ à fin 2015 d’après les prévisions des pouvoirs publics figurant dans la loi de financement pour 2015, soit un décalage d’une année par rapport aux estimations antérieures, puis commencerait à diminuer en 2016.
 
 <!-- p. 67 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITE SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 59
 
@@ -1670,7 +1606,7 @@ Tableau n° 26 :  évolution de la dette sociale à la charge de la CADES et
 de l’ACOSS : réalisations 2011-2014, prévisions 2015-2018
 
 <!-- tableau id=p067-t213 pages=67 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 (p) | 2016 (p) | 2017 (p) | 2018 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1680,9 +1616,9 @@ En Md€
 | Dont déficits maladie et famille |  | 7,4 | 18,4 | 23,6 | 28,1 | 29,0 | 27,1 | 27,6 |
 | Dont déficits vieillesse et FSV |  | 8,7 | 6,0 | 4,6 | 3,7 | 3,5 | 2,0 | 2,1 |
 | (3)=(1)+(2) Dette sociale | 148,2 | 153,6 | 157,1 | 158,4 | 158,8 | 156,2 | 148,1 | 137,7 |
-<!-- /tableau -->
 
-Source :  Cour des comptes, LFSS 2015, CCSS juin 2015.
+- **Source** : Cour des comptes, LFSS 2015, CCSS juin 2015.
+<!-- /tableau -->
 
 Le rythme de réduction resterait faible en 2016 (2,5 Md€) et augmenterait ensuite pour atteindre 10 Md€ en 2018, soit une réduction de 21 Md€ entre fin 2014 et fin 2018.
 
@@ -1695,7 +1631,6 @@ Selon le scénario retenu dans la loi de financement pour 2015, la persistance d
 La part de la dette sociale financée à court terme par l’ACOSS, qui était de 0,3 % en 2011 après le transfert précité à la CADES est passée à 19 % en 2014. Elle atteindrait 21 % en 2015 et 21,5 % à l’horizon 2018.
 
 <!-- p. 68 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 60
 
@@ -1714,7 +1649,6 @@ En outre, la dette portée par la CADES est également soumise à un risque de t
 Au total, les risques sur la dette sociale liés à l’environnement économique et financier sur la période 2016-2018 peuvent être estimés à 6 Md€ à fin 2018. Dans cette hypothèse, la dette sociale atteindrait encore 50. La part des bons du Trésor à moins d’un an (BTF) représente 11,5 % de la dette négociable de l’État à fin 2014. Sur un besoin de financement de l’État de 179,1 Md€ en 2014, 172 Md€ ont été financés par des émissions à moyen et long terme. Voir Cour des comptes, le budget de l’État en 2014, p. 40-50, mai 2015, la Documentation française, disponible sur www.ccomptes.fr. 51. La maturité moyenne des instruments de dette (billets de trésorerie et Euro commercial papers) émis par l’ACOSS est inférieure à trois mois.
 
 <!-- p. 69 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITE SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 61
 
@@ -1729,7 +1663,6 @@ Comme la Cour l’a déjà recommandé à plusieurs reprises53, il est nécessai
 \52. Loi organique du 2 août 2005 relative aux lois de financement de la sécurité sociale modifiée par la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale. 53. Cour des comptes, Rapports sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre III : le financement des déficits sociaux, p. 100 à 105, septembre 2011, pour 2012, chapitre I : le déficit et l’endettement de la sécurité sociale : situation 2011 et perspectives, p. 47-50, septembre 2012, pour 2013, chapitre I : le déficit et l’endettement de la sécurité sociale : situation 2012 et perspectives, p. 48-51, septembre 2013 et pour 2014, chapitre V : les lois de financement de la sécurité sociale, une ambition à élargir, p. 169 et 170, septembre 2014, la Documentation française, disponibles sur www.ccomptes.fr. 54 . Une partie des 31,8 Md€ de dette prévisible portée par l’ACOSS fin 2015 correspond à des déficits dont la reprise par la CADES est déjà prévue et financée (3,7 Md€ de déficit 2015 de la branche vieillesse et du FSV et 14,6 Md€ de déficit des branches maladie et famille antérieurs à 2015).
 
 <!-- p. 70 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 62
 
@@ -1746,7 +1679,6 @@ En 2015, dans un contexte de faible augmentation de la masse salariale, la traje
 \55. Soit les déficits prévisionnels maladie et famille au titre de 2016. 56. Soit les déficits prévisionnels maladie et famille au titre de 2017. 57. Soit les déficits prévisionnels maladie, famille, vieillesse et FSV au titre de 2018.
 
 <!-- p. 71 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA SITUATION ET LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITE SOCIALE : UNE RÉDUCTION MODÉRÉE DES DÉFICITS EN 2014, UN OBJECTIF DE RETOUR À L’ÉQUILIBRE REPORTÉ 63
 
@@ -1763,7 +1695,6 @@ Ce report expose à de forts aléas la dette sociale, tout particulièrement cel
 Cette situation dangereuse impose notamment de transférer sans délai à la CADES la dette actuellement portée par l’ACOSS, dont ce n’est pas la mission et de lui faire reprendre au fur et à mesure les déficits à venir des branches famille et maladie, dont le transfert n’est toujours pas organisé. Plus ce transfert sera tardif, plus il nécessitera de mobiliser, sur une courte période, des ressources annuelles conséquentes pour éteindre la dette sociale d’ici à son terme aujourd’hui prévu en 2024.
 
 <!-- p. 72 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 64
 
@@ -1782,7 +1713,6 @@ La Cour formule ainsi les recommandations suivantes :
 \4. mettre fin au sous-financement structurel du FSV (recommandation réitérée).
 
 <!-- p. 73 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -1793,7 +1723,6 @@ La Cour formule ainsi les recommandations suivantes :
 # à 2014 : avis sur la cohérence
 
 <!-- p. 75 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 67
 
@@ -1811,7 +1740,6 @@ Les avis exprimés par la Cour portent comme les années antérieures sur les pr
 
 <!-- p. 76 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Avis de la Cour sur la cohérence des tableaux d’équilibre 2014
 
@@ -1830,7 +1758,6 @@ La Cour n’a pas été rendue destinataire par la direction de la sécurité so
 \60. Depuis 1996, la comptabilité des organismes de sécurité sociale doit être tenue en droits constatés.
 
 <!-- p. 77 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 69
 
@@ -1847,7 +1774,7 @@ Tableau n° 27 :  ensemble des régimes obligatoires de base de sécurité
 sociale
 
 <!-- tableau id=p077-t444 pages=77 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1856,22 +1783,21 @@ En Md€
 | Famille | 56,3 | 59,0 | -2,7 |
 | Accidents du travail et maladies professionnelles | 13,5 | 12,8 | 0,7 |
 | Total (après neutralisation des transferts entre branches) | 462,5 | 471,7 | -9,3 |
-<!-- /tableau -->
 
-Source :   direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 La liste triennale annexée au projet de loi de financement pour 2015 mentionne 39 régimes obligatoires de base de sécurité sociale, dont la liste est présentée en annexe. Parmi ces régimes, deux d’entre eux sont intégrés au régime général (régime spécial d’assurance vieillesse des chemins de fer secondaires et régime d’assurance maladie de la chambre de commerce et d’industrie de Paris, en voie d’extinction). En dehors du régime général, il s’agit de quinze régimes d’assurance vieillesse, de deux régime d’assurance maladie, de sept régimes d’accidents du travail - 61. Annexe 4 relative aux recettes et dépenses des régimes par catégorie et par branche.
 
 <!-- p. 78 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 maladies professionnelles, de trois régimes mixtes d’assurance vieillesse et d’assurance maladie, de trois régimes mixtes d’assurance vieillesse et d’accidents du travail - maladies professionnelles et de huit régimes mixtes d’assurance maladie, d’assurance vieillesse et d’accidents du travail - maladies professionnelles.
 
 Tableau n° 28 :  régime général de sécurité sociale
 
 <!-- tableau id=p078-t268 pages=78 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1880,23 +1806,23 @@ En Md€
 | Famille | 56,3 | 59,0 | -2,7 |
 | Accidents du travail et maladies professionnelles | 12,3 | 11,6 | \+0,7 |
 | Total (après neutralisation des transferts entre branches) | 334,1 | 343,8 | -9,7 |
-<!-- /tableau -->
 
-Source :   direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 Tableau n° 29 :  organisme concourant au financement des régimes
 
 obligatoires de base de sécurité sociale
 
 <!-- tableau id=p078-t422 pages=78 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 17,1 | 20,6 | -3,5 |
-<!-- /tableau -->
 
-Source :   direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 ### B - Avis de la Cour
 
@@ -1907,7 +1833,6 @@ Conformément aux dispositions de la loi organique relative aux lois de financem
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale et du fonds de solidarité vieillesse par leurs auditeurs externes (Cour pour les branches
 
 <!-- p. 79 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 71
 
@@ -1929,7 +1854,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 
 <!-- p. 80 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Motivations détaillées de l’avis de la Cour
 
@@ -1950,7 +1874,6 @@ Afin de faire apparaître le déficit véritable de l’ensemble des régimes ob
 \62. Cour des comptes Rapport de certification des comptes du régime général de sécurité sociale - exercice 2014, p. 74, juin 2015, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 81 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 73
 
@@ -1974,7 +1897,6 @@ Enfin, l’annexe 4 au PLFSS décompose le montant total des recettes et des dé
 
 <!-- p. 82 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 en pourcentage) l’évolution des montants par rapport à l’exercice précédent.
 
@@ -1987,7 +1909,6 @@ L’information fournie au Parlement devrait être de même nature que celle qui
 \64. Cour des comptes Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre V : les lois de financement de la sécurité sociale, une ambition à élargir, p. 153-176, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 83 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 75
 
@@ -2011,7 +1932,6 @@ Conformément à l’objet des tableaux d’équilibre, la direction de la sécu
 
 <!-- p. 84 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 sociale66, dont 1,8 Md€ au sein du régime général), les transferts entre branches (13,1 Md€ pour l’ensemble des régimes67, dont 12,1 Md€ au sein du régime général), ainsi que les transferts réciproques des branches maladie et accidents du travail - maladies professionnelles avec la caisse nationale de solidarité pour l’autonomie (soit 18,4 Md€ pour l’ensemble des régimes, dont 15,0 Md€ pour le régime général)68.
 
@@ -2028,7 +1948,6 @@ Dans le cadre des vérifications précitées, la Cour n’a pas identifié d’a
 Cependant, les conditions d’utilisation des outils bureautiques pour l’élaboration des tableaux d’équilibre induisent un risque sur l’intégrité des données chiffrées. Le manque de formalisation de l’objet et de l’enchaînement des fichiers utilisés pour le retraitement des données figurant dans les TCDC ne permet pas non plus d’écarter l’éventualité 66. À titre principal, neutralisation de la compensation démographique généralisée entre les régimes d’assurance vieillesse, des compensations bilatérales des branches maladie et AT-MP du régime général à certains régimes, de la prise en charge des déficits des branches maladie et vieillesse de certains régimes par celles du régime général, de l’adossement au régime général du financement du régime spécial d’assurance vieillesse des industries électriques et gazières et des prises en charge de cotisations par les régimes maladie en faveur des praticiens et auxiliaires médicaux. 67. À titre principal, neutralisation des concours de la branche famille à la branche vieillesse de nature directe (cotisations d’assurance vieillesse des parents au foyer) et indirecte (compensation auprès du FSV de la prise en charge par ce dernier des majorations pour enfants en faveur des régimes d’assurance vieillesse), des prises en charge par la branche famille de cotisations et de CSG dans le cadre de la prestation d’accueil du jeune enfant (PAJE) et de la compensation de la branche AT-MP à la branche maladie du régime général au titre de la sous-déclaration des accidents du travail et maladies professionnelles. 68. Cette neutralisation a pour objet de faire apparaître la contribution effective de la CNSA au financement des dépenses de l’ONDAM médico-social (soit 1,1 Md€ pour l’ensemble des régimes, dont 0,9 Md€ pour le régime général).
 
 <!-- p. 85 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 77
 
@@ -2052,7 +1971,6 @@ Comme la Cour l’a régulièrement souligné, ces retraitements s’écartent d
 
 <!-- p. 86 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 4 - L’évolution des opinions de la Cour et des commissaires aux comptes sur la qualité des comptes
 
@@ -2065,14 +1983,13 @@ Le tableau ci-après synthétise les opinions exprimées par les auditeurs exter
 \69. Comme les régimes d’assurance maladie et vieillesse de ports autonomes, la retraite des cultes d’Alsace-Moselle, les rentes d’accidents du travail du département de Paris, ou les régimes de chemin de fer secondaires. 70. Un examen limité consiste en la mise en œuvre de travaux moins étendus que ceux diligentés dans le cadre d’un audit (essentiellement entretiens avec la direction et procédures analytiques). Lorsqu’il n’en a pas identifié, il procure de ce fait un niveau d’assurance moins élevé sur l’absence d’anomalies significatives dans les comptes.
 
 <!-- p. 87 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 79
 
 Tableau n° 30 : la certification des états financiers 2014 des régimes
 
 <!-- tableau id=p087-t214 pages=87 -->
-obligatoires de base de sécurité sociale et du FSV71
+- **Titre** : obligatoires de base de sécurité sociale et du FSV71
 
 |  | Branches/organismes nationaux du régime général | Autres régimes | En % des charges brutes |
 | --- | --- | --- | --- |
@@ -2083,9 +2000,9 @@ obligatoires de base de sécurité sociale et du FSV71
 | Refus de certifier | - | - | - |
 | Impossibilité de certifier | - | - | - |
 | Régimes non significatifs / autres cas | - | 12 | 0,1 |
-<!-- /tableau -->
 
-Source :   Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 b) Les opinions exprimées par la Cour sur les comptes des branches
 
@@ -2097,7 +2014,6 @@ Pour le deuxième exercice consécutif, la Cour a certifié avec des réserves l
 
 <!-- p. 88 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 branches a conduit à renforcer certains constats, sans que cela soit le signe d’une détérioration générale de la qualité des comptes.
 
@@ -2110,7 +2026,6 @@ Dans la branche vieillesse, les efforts ont porté en 2014 sur une homogénéisa
 S’agissant de l’activité de recouvrement, la Cour a constaté des progrès s’agissant de l’évaluation des dépréciations de créances (correction des principales distorsions), mais relève la persistance de faiblesses du contrôle interne pour les prélèvements sociaux sur les salaires et les revenus de remplacement et le maintien d’incertitudes et de désaccords concernant l’évaluation des principales estimations comptables. S’agissant des prélèvements sur les revenus des travailleurs indépendants, les progrès du dispositif de contrôle interne ont permis d’alléger l’expression de la réserve de la Cour, même si des incertitudes significatives continuent à affecter une partie des montants comptabilisés au titre de ces prélèvements en 2014.
 
 <!-- p. 89 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 81
 
@@ -2130,7 +2045,6 @@ Comme les exercices précédents, les comptes des autres régimes et du FSV ont 
 
 <!-- p. 90 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## II - Avis de la Cour sur la cohérence du tableau patrimonial au 31 décembre 2014
 
@@ -2141,7 +2055,6 @@ En application du 3° du A du I de l’article LO. 111-3 du code de la sécurit�
 \72. Rapport retraçant la situation patrimoniale [au 31 décembre du dernier exercice clos] des régimes obligatoires de base et des organismes concourant à leur financement, à l'amortissement de leur dette ou à la mise en réserve de recettes à leur profit et décrivant les mesures prévues pour la couverture des déficits constatés [pour le dernier exercice clos].
 
 <!-- p. 91 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 83
 
@@ -2154,12 +2067,11 @@ Le tableau patrimonial au 31 décembre 2014 présenté ci-après figurera à l�
 \73. L’activité de recouvrement et les quatre branches du régime général (maladie, AT-MP, famille et vieillesse). 74. Sont notamment concernés, au titre de l’absence de bilan qui lui serait propre, le régime des pensions civiles et militaires de l’État et, au regard de leur caractère faiblement significatif sur le plan financier, les fonds communs des accidents du travail (FCAT) et des accidents du travail agricole (FCATA), le service de l’allocation de solidarité aux personnes âgées (SASPA), les régimes de retraite de l’Opéra de Paris et de la Comédie française et, nouvellement en 2014, le fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE), ainsi que le fonds d’allocation temporaire d’invalidité des agents des collectivités locales (FATIACL). L’écart entre le nombre total de régimes intégrés ou, à l’inverse, non pris en compte dans le périmètre du tableau patrimonial (37 au total) et celui des régimes mentionnés dans la liste annexée au projet de loi de financement pour 2015 (39) correspond à deux régimes intégrés juridiquement et comptablement à des branches du régime général (régime spécial d’assurance vieillesse des chemins de fer secondaires et régime d’assurance maladie de la chambre de commerce et d’industrie de Paris). 75. Le tableau patrimonial n’est pas présenté à périmètre constant, les deux régimes retirés de ce dernier en 2014 (FSPOIE et FATIACL) n’affectant que marginalement la comparabilité des exercices (le montant cumulé de leur bilan s’élève à 0,15 Md€ et celui de leurs capitaux propres à 0,1 Md€ au 31 décembre 2014).
 
 <!-- p. 92 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COUR DES COMPTES 84
 
 <!-- tableau id=p092-t180 pages=92 -->
-Tableau n° 31 :  tableau patrimonial au 31 décembre 2014
+- **Titre** : Tableau n° 31 :  tableau patrimonial au 31 décembre 2014
 
 |  | ACTIF (en Md€) |  | 2014 |  | 2013 |  | Var. |  | PASSIF (en Md€) | 2014 | 2013 |  | Var. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2214,12 +2126,11 @@ Tableau n° 31 :  tableau patrimonial au 31 décembre 2014
 | Produits à recevoir de l’État |  | 0,5 |  | 0,5 |  | 0,0 |  |  |  |  |  |  |  |
 | Autres actifs |  | 5,2 |  | 1,8 |  | 3,3 |  | Autres passifs, dont soulte IEG |  | 13,1 | 13,8 | -0,7 |  |
 | TOTAL DE L’ACTIF |  | 135,2 |  | 126,7 |  | 8,4 |  | TOTAL DU PASSIF |  | 135,2 | 126,7 | 8,4 |  |
+
+- **Source** : direction de la sécurité sociale.
 <!-- /tableau -->
 
-Source : direction de la sécurité sociale.
-
 <!-- p. 93 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 85
 
@@ -2231,7 +2142,6 @@ Par analogie avec la présentation des comptes de l’État, le montant présent
 
 <!-- p. 94 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 quant à lui réduit de 2,3 Md€ en raison d’une reprise des déficits (10 Md€) 80 moins élevée que son résultat 2013 affecté en report à nouveau au 31 décembre 2014 (12,4 Md€).
 
@@ -2246,7 +2156,6 @@ L’endettement financier net de la sécurité sociale, qui correspond à la dif
 \80. Le décret n° 2014-97 du 3 février 2014 a transféré à la CADES les déficits de la branche vieillesse et du FSV pour l’exercice 2013 (6 Md€) et une partie du déficit constaté de la branche maladie pour 2012 (à hauteur de 4 Md€, au regard d’un déficit 2012 d’un montant total de 5,85 Md€). 81. Pour l’essentiel, il s’agit de l’endettement social porté par la CADES et par l’ACOSS. 82. Les actifs financiers sont principalement détenus par le FRR (37,2 Md€), la CADES (8,7 Md€ au titre du préfinancement du remboursement d’emprunts) et le régime de retraites de la Banque de France (4,6 Md€). 83. À titre principal, l’endettement financier de l’ACOSS comprend des titres émis sur les marchés financiers (24,2 Md€) et un prêt à moyen terme souscrit auprès de la Caisse des Dépôts et Consignations (6 Md€). 84. Une avance de l’ACOSS au régime agricole de 2,5 Md€ est venue se substituer fin 2014 à un crédit relais bancaire de 1,7 Md€ contracté par la CCMSA. Cette avance « intra-périmètre » du tableau patrimonial qui figure en dette d’exploitation au bilan du régime agricole est neutralisée dans le cadre du tableau patrimonial, mais vient accroître l’endettement financier de l’ACOSS et, ce faisant, du régime général.
 
 <!-- p. 95 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 87
 
@@ -2266,7 +2175,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 
 <!-- p. 96 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \1. Malgré des améliorations à leur justification, les actifs et passifs
 
@@ -2283,7 +2191,6 @@ Par ailleurs, la Cour appelle l’attention sur les éléments suivants, qui son
 \86. En vue de financer une partie des reprises de déficits des branches famille, maladie et vieillesse du régime général et du FSV, la LFSS 2011 a prévu le versement par le FRR à la CADES de 2,1 Md€ par an entre 2011 et 2024, soit 29,4 Md€ au total. 87. Par analogie avec le traitement comptable des versements du FRR aux régimes de retraite alors prévu à partir de 2020 (avis n° 2008-10 du conseil national de la comptabilité – CNC -), les versements du FRR à la CADES sont opérés en premier lieu sur les réserves du fonds et, quand celles-ci sont épuisées, sur ses dotations. De ce fait, dans le tableau patrimonial, le montant restant dû à la CADES a été reclassé dans le poste « dotations » du FRR. 88 . Dans l’annexe à ses comptes, la CADES mentionne ces ressources en tant qu’engagements reçus du FRR. 89. Avis n° 2003-07 du conseil national de la comptabilité (CNC).
 
 <!-- p. 97 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 89
 
@@ -2301,7 +2208,6 @@ Les informations communiquées à cette fin par le régime social des indépenda
 
 <!-- p. 98 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Si des améliorations notables ont été apportées aux éléments de justification communiqués à la Cour92, le RSI continue à rencontrer des difficultés pour isoler, au sein de son bilan global, les actifs et passifs respectifs des régimes de base intégrés au tableau patrimonial et des régimes complémentaires qui n’en relèvent pas.
 
@@ -2318,7 +2224,6 @@ Pour ce qui concerne les régimes et le fonds de solidarité vieillesse qui sont
 Au regard des opinions de certification avec réserves exprimées par la Cour sur les états financiers du régime général, de certification avec réserves exprimées par les commissaires aux comptes sur ceux d’autres régimes (RSI, régime agricole, régime des mines, ENIM et CNAVPL), la fiabilité des données comptables intégrées au tableau patrimonial est imparfaitement assurée pour ce qui concerne notamment les estimations 92 . Notes méthodologiques, balance générale ventilée par régimes et tableau de passage entre les bilans par régimes et le bilan combiné. 93. La CADES soumet volontairement ses états financiers à un audit contractuel. Dans son rapport sur la qualité des comptes des administrations publiques de l’exercice 2013 (Cour des comptes, La qualité des comptes des administrations publiques, p. 25, octobre 2014, la Documentation française, disponible sur www.ccomptes.fr), la Cour a estimé qu’au regard des enjeux financiers liés à ses activités, les états financiers de la CADES devraient faire l’objet d’une certification obligatoire en application de dispositions légales.
 
 <!-- p. 99 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 91
 
@@ -2340,19 +2245,17 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 100 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \7. mettre fin sans délai aux contractions de produits et de charges dans les tableaux d’équilibre, en contrariété avec le cadre normatif fixé par la loi organique relative aux lois de financement de la sécurité sociale pour l’établissement des comptes des régimes obligatoires de base de sécurité sociale (recommandation réitérée).
 
 <!-- p. 101 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES TABLEAUX D’ÉQUILIBRE ET LE TABLEAU PATRIMONIAL DE LA SÉCURITE SOCIALE RELATIFS A 2014 : AVIS SUR LA COHÉRENCE 93
 
 Annexe : liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité
 
 <!-- tableau id=p101-t230 pages=101-102 -->
-sociale, présentés par branche.
+- **Titre** : sociale, présentés par branche.
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT-MP |
 | --- | --- | --- | --- |
@@ -2368,10 +2271,8 @@ sociale, présentés par branche.
 
 <!-- p. 102 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 103 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -2388,7 +2289,6 @@ sociale, présentés par branche.
 # d’économies structurelles
 
 <!-- p. 105 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE CROISSANCE TOUJOURS SOUTENUE EN 2014, UNE TRAJECTOIRE DE RALENTISSEMENT
 
@@ -2409,7 +2309,6 @@ Si des progrès ont été apportés à la construction de l’ONDAM, des faibles
 \94. À objectif inchangé par rapport à la loi de financement rectificative d’août 2014 (soit 178,3 Md€), la loi de financement pour 2015 a modifié dans sa partie rectificative portant sur 2014 sa répartition par sous-objectifs.
 
 <!-- p. 106 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 98
 
@@ -2426,14 +2325,14 @@ L’objectif national des dépenses d’assurance maladie (ONDAM), à caractère
 Tableau n° 32 : évolution de l’ONDAM voté depuis 2010
 
 <!-- tableau id=p106-t390 pages=106 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2014* |
 | --- | --- | --- | --- | --- | --- | --- |
 | ONDAM voté | 162,4 | 167,1 | 171,1 | 175,4 | 179,1 | 178,3 |
 | Objectif d’évolution de l’ONDAM 95 | \+3,0 % | \+2,9 % | \+2,5 % | \+2,7 % | \+2,4 % | \+2,4 % |
 
-* LFSS rectificative. Source :  lois de financement de la sécurité sociale.
+- **Note** : * LFSS rectificative. Source : lois de financement de la sécurité sociale.
 <!-- /tableau -->
 
 Le niveau de l’ONDAM voté correspond à un objectif de progression des dépenses de + 2,4 %, en baisse par rapport aux exercices précédents. Ce taux est inférieur de 0,2 point, conformément aux recommandations de la Cour96, au taux de +2,6 % initialement retenu pour 2014 par la loi du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017. Après le ressaut constaté en 2013, il reprend ainsi un mouvement de baisse tendancielle.
@@ -2441,7 +2340,6 @@ Le niveau de l’ONDAM voté correspond à un objectif de progression des dépen
 \95. L’objectif d’évolution ainsi indiqué ne se rapporte pas à l’ONDAM voté l’année précédente, mais à une base de référence correspondant à une prévision de dépenses actualisée sur le même périmètre de dépenses ou, le cas échéant, sur un périmètre modifié. 96. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre III : l’objectif national de dépenses d’assurance maladie en 2012, p. 85-111, septembre 2013, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 107 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2466,7 +2364,6 @@ Dans la loi de financement initiale pour 2014, les objectifs d’évolution des 
 \97. Voir chapitre V du présent rapport : vingt ans de recomposition territoriale de l’offre de soins, p. 185-216. 98 . Voir chapitre VI du présent rapport : la stratégie et le pilotage central de l’organisation du système de soins : une refonte nécessaire, p. 217-244. 99. Moyenne des taux d’évolution cible des établissements de santé tarifés à l’activité (2,64 %) et des autres dépenses relatives aux établissements de santé (1,28 %). 100. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre III : l’objectif national de dépenses d’assurance maladie : une efficacité réduite en 2013, une construction à revoir, p. 91-121, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 108 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 100
 
@@ -2475,7 +2372,7 @@ COUR DES COMPTES
 Tableau n° 33 : structure de l’ONDAM 2014 voté en loi de financement
 
 <!-- tableau id=p108-t196 pages=108 -->
-2014 et taux d’évolution cible des sous-objectifs et postes de dépenses
+- **Titre** : 2014 et taux d’évolution cible des sous-objectifs et postes de dépenses
 
 | Sous-Objectifs |  | Composantes |  |  | LFSS 2014 › Montant de dépenses voté (Md€) | LFSS 2014 › Montant de dépenses voté (Md€) | LFSS 2014 | LFSS 2014 › Taux d’évolution voté (%) | LFSS 2014 › Taux d’évolution voté (%) |  | LFSS 2013 › Taux d’évolution voté (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2502,14 +2399,13 @@ Tableau n° 33 : structure de l’ONDAM 2014 voté en loi de financement
 | + |  | ex-FIQCS |  | 0,1 |  |  | 37,0 |  |  |  |  |
 | › |  | Dotations aux fonds |  | 0,5 |  |  | 5,2 |  |  |  |  |
 | Total |  |  |  | 179,1 |  |  | \+2,4 |  |  |  | \+2,7 |
-<!-- /tableau -->
 
-Source :  direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 \101. Les dotations relatives respectivement aux personnes âgées et aux personnes handicapées constituent deux sous-objectifs distincts de l’ONDAM.
 
 <!-- p. 109 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2534,7 +2430,6 @@ L’ONDAM médico-social, constitué par la contribution des régimes d’assura
 [^102]: 102 . Objectif national des dépenses de médecine, chirurgie et obstétrique, hors enveloppe allouée aux missions d’intérêt général et d’aide à la contractualisation (MIGAC).
 
 <!-- p. 110 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 102
 
@@ -2557,7 +2452,6 @@ La Cour a mis en évidence depuis plusieurs années l’incidence sans cesse cro
 \103. Cette augmentation traduit l’incidence d’une meilleure estimation des provisions relatives aux soins non encore facturés par les pays tiers et d’évolutions réglementaires (notamment le règlement européen n° 987/09) qui tendent à accélérer le rythme de facturation des pays partenaires. À ce jour, la CNAMTS n’a pas mis en place de suivi analytique de l’évolution des actes remboursés.
 
 <!-- p. 111 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2574,7 +2468,7 @@ Ce « re-basage » important a constitué un progrès substantiel, qui a permis 
 Tableau n° 34 : recalage de la base de référence de l’ONDAM 2014
 
 <!-- tableau id=p111-t429 pages=111 -->
-En Md€
+- **Titre** : En Md€
 
 |  | LFSS 2014 | LFRSS 2014 | Effet base résiduel |
 | --- | --- | --- | --- |
@@ -2583,16 +2477,15 @@ En Md€
 | Base 2014 définitive (LFRSS) | - | 174,05 | 174,05 |
 | ONDAM 2013 définitif | - | - | 173,68 |
 | Correction de l’effet base | -0,65 | -1,40 | 0,37 |
-<!-- /tableau -->
 
-Source :  Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 À l’issue de cette double correction, a néanmoins subsisté dans la construction de l’ONDAM 2014 un effet base résiduel, de l’ordre de 370 M€ 105 , lié à la surestimation du montant des provisions
 
 \104. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre III : l’objectif national de dépenses d’assurance maladie : une efficacité réduite en 2013, une construction à revoir, p. 91-121, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr. 105. Ce montant représente 0,2 % de la base 2014 définitive.
 
 <!-- p. 112 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 104
 
@@ -2609,7 +2502,7 @@ Comme les années précédentes, plusieurs changements de périmètre ont été 
 Tableau n° 35 : incidence des modifications de périmètre sur le montant
 
 <!-- tableau id=p112-t386 pages=112 -->
-prévisionnel des dépenses intégrées à l’ONDAM de 2012 à 2014
+- **Titre** : prévisionnel des dépenses intégrées à l’ONDAM de 2012 à 2014
 
 | Opérations sur la base | 2012 › M€ | 2012 › % | 2013 › M€ | 2013 › % | 2014 › M€ | 2014 › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2620,16 +2513,15 @@ prévisionnel des dépenses intégrées à l’ONDAM de 2012 à 2014
 | Établissements et services médico-sociaux | -2 | - | -28 | -0,2 | -18 | -0,1 |
 | Autres prises en charge | - | - | \+55 | \+4,7 | \+280 | \+21,1 |
 | Total | -128 | -0,1 | - | - | \+13 | - |
-<!-- /tableau -->
 
-Source :   direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 En dehors de la création du 7ème sous-objectif relatif au FIR, les principales modifications de périmètre concernent les sous-objectifs « dépenses de soins de ville » et « autres prises en charge ».
 
 \106. L’excès de provisions ainsi constaté concerne principalement le champ des soins de ville, pour un montant de 204 M€ (dont 84 M€ sur les dépenses de médicaments) et le champ hospitalier, pour un montant de 176 M€ (dont 119 M€ au titre des activités de soins en médecine, chirurgie et obstétrique des secteurs public et privé).
 
 <!-- p. 113 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2652,7 +2544,6 @@ Par ailleurs, l’ONDAM ne comprend pas certaines charges supportées par les r�
 \107. Cour des comptes, Communication à la commission des affaires sociales et à la mission d’évaluation et de contrôle des lois de financement de la sécurité sociale de l’Assemblée nationale, Les arrêts de travail et les indemnités journalières au titre de la maladie, juillet 2012, la Documentation française, disponible sur www.ccomptes.fr. 108. Cour des comptes, Communication à la commission des affaires sociales du Sénat, Les dépenses de l’assurance maladie hors prise en charge des soins, novembre 2011, la Documentation française, disponible sur www.ccomptes.fr. 109. Comme l’office national d’indemnisation des accidents médicaux, l’agence de la biomédecine, l’institut national de prévention et d’éducation pour la santé ou l’organisme assurant la gestion financière des actions de développement professionnel continu des professionnels libéraux de santé. 110. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre XIII : l’assurance maternité : une place à clarifier, p. 379-403, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 114 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 106
 
@@ -2673,7 +2564,6 @@ La surestimation des tendanciels - qui résulte notamment des progressions forte
 \111. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre VI : l’objectif national de dépenses d’assurance maladie pour les soins de ville : une surestimation des économies, un outil à réajuster, p. 201-613, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr. 112. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre VI : la fixation de l’enveloppe des établissements de santé dans le cadre de l’ONDAM, p. 173-198, septembre 2013, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 115 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2694,7 +2584,6 @@ La construction de l’ONDAM hospitalier consiste à prévoir l’évolution des
 \113. Au moment de la prévision des tendanciels de l’ONDAM 2014 (printemps 2013), seuls les remboursements au titre des soins du mois de janvier 2013 étaient connus avec une précision suffisante. 114. Les médicaments rétrocédés sont délivrés par les pharmacies à usage intérieur des établissements de santé car ils nécessitent un suivi de la prescription ou de la délivrance compte tenu de contraintes particulières de distribution, de dispensation ou d’administration. 115 . Missions d’intérêt général et aides à la contractualisation (investissement, restructurations et le soutien aux établissements déficitaires, recherche…). 116. Charges à caractère médical, hôtelier et général.
 
 <!-- p. 116 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 108
 
@@ -2707,7 +2596,7 @@ charges des établissements, la connaissance des déterminants de l’évolution
 Tableau n° 36 : mesures d’économies de l’ONDAM 2014
 
 <!-- tableau id=p116-t348 pages=116 -->
-En M€
+- **Titre** : En M€
 
 | Mesures d’économies | + | LFSS 2014 | LFSS 2014 |
 | --- | --- | --- | --- |
@@ -2721,14 +2610,13 @@ En M€
 | › Établissements de santé | Efficience à l’hôpital dont économies relatives aux achats dont amélioration de l’efficience et de la pertinence des prises en charge | 440 300 140 | 0,6 Md€ |
 | › ESMS | Abondement de l’OGD par prélèvement sur les réserves de la CNSA | 70 | 0,1 Md€ |
 | Total ONDAM |  |  | 2,4 Md€ |
-<!-- /tableau -->
 
-Source :   annexe 9 du projet de loi de financement de la sécurité sociale pour 2014.
+- **Source** : annexe 9 du projet de loi de financement de la sécurité sociale pour 2014.
+<!-- /tableau -->
 
 \117. Effectif des établissements publics et privés, nombre d’agents rémunérés au SMIC, effet du GVT... 118. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre XIV : les dépenses de personnel médical et non médical des hôpitaux, p. 409-445, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 117 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2745,7 +2633,7 @@ Tableau n° 37 :  décomposition des mesures de maîtrise médicalisée des
 dépenses de soins de ville dans l’ONDAM 2014
 
 <!-- tableau id=p117-t457 pages=117 -->
-En M€
+- **Titre** : En M€
 
 |  | Objectif |
 | --- | --- |
@@ -2756,14 +2644,13 @@ En M€
 | Transports | 65 |
 | Kinésithérapeutes | 45 |
 | Total | 600 |
-<!-- /tableau -->
 
-Source :   CNAMTS.
+- **Source** : CNAMTS.
+<!-- /tableau -->
 
 Dans le secteur des établissements de santé, les économies programmées portaient principalement sur des mesures d’efficience (440 M€), résultant de la rationalisation des achats hospitaliers 119 , notamment par le biais de mutualisations et de l’amélioration de la pertinence des prises en charge. Ces économies ont été intégrées dans la construction de l’ONDAM et prises en compte dans la fixation des enveloppes de financement allouées aux établissements, sans que la méthodologie utilisée pour les évaluer soit précisée dans l’annexe 9 du 119. Performance hospitalière pour des achats responsables (programme PHARE).
 
 <!-- p. 118 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 110
 
@@ -2782,7 +2669,6 @@ En 2014, les dépenses comprises dans le champ de l’ONDAM121 ont augmenté de 
 \120. Qui a notamment pour objet de décrire l’impact des mesures nouvelles sur les comptes. 121. Données provisoires, avant dénouement des provisions comptabilisées à fin 2014. 122. Données définitives, après dénouement des provisions comptabilisées à fin 2013.
 
 <!-- p. 119 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2793,7 +2679,7 @@ CONDITIONNÉE PAR LA RÉALISATION D’ÉCONOMIES STRUCTURELLES 111
 Tableau n° 38 : évolution de l’ONDAM exécuté entre 2013 et 2014
 
 <!-- tableau id=p119-t201 pages=119 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs 2014 | Exécuté 2013 (définitif) | Exécuté 2014 (provisoire) | Variation 2013-2014 | Variation en % |
 | --- | --- | --- | --- | --- |
@@ -2808,9 +2694,9 @@ En Md€
 | Total ESMS | 17 106 | 17 490 | \+384 | \+2,2 |
 | Autres prises en charge | 1 615 | 1 727 | \+112 | \+7,0 |
 | Total | 173 680 | 177 866 | \+4 186 | \+2,4 |
-<!-- /tableau -->
 
-Source :  Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Si le taux de progression des dépenses par rapport à 2013 est conforme à l’objectif fixé, l’augmentation des dépenses comprises dans le champ de l’ONDAM atteint toutefois son niveau le plus élevé depuis 2011 et est trois fois supérieure à celle du PIB en valeur.
 
@@ -2819,7 +2705,7 @@ Tableau n° 39 : évolution de l’ONDAM exécuté, du produit intérieur
 brut en valeur et de l’inflation de 2010 à 2014
 
 <!-- tableau id=p119-t542 pages=119 -->
-En %
+- **Titre** : En %
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2827,14 +2713,13 @@ En %
 | Taux d’évolution du PIB en valeur | 3,07 | 3,04 | 1,34 | 1,42 | 0,75 |
 | Taux de l’inflation | 1,50 | 2,10 | 2,00 | 0,90 | 0,50 |
 | Part de l’ONDAM dans le PIB | 8,10 | 8,08 | 8,15 | 8,20 | 8,34 |
-<!-- /tableau -->
 
-Source :  Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 L’augmentation des dépenses en 2014 apparaît d’autant plus forte qu’elle est intervenue dans un contexte pourtant favorable à la maîtrise des dépenses, compte tenu d’une part d’une très faible inflation (+0,5 %) et, d’autre part, de la poursuite du gel du point d’indice de la fonction
 
 <!-- p. 120 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 112
 
@@ -2851,7 +2736,6 @@ Les revenus réels des professionnels de santé exerçant à titre libéral bén
 Le décalage entre l’augmentation de l’ONDAM et celle de la richesse nationale, quasi récurrent depuis 2008, se traduit par une augmentation significative de la part des dépenses d’assurance maladie dans le PIB, qui atteint 8,3 % en 2014, contre 7,7 % en 2008. Par ailleurs, elle alimente le déficit de la branche maladie du régime général (6,5 Md€ en 2014), qui représente à lui seul la moitié des déficits sociaux.
 
 <!-- p. 121 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2894,7 +2778,6 @@ Base 100 en 2005 Source :   Cour des comptes.
 En 2014, l’augmentation des dépenses comprises dans le champ de l’ONDAM a été tirée par celle relative aux soins de ville. Leur augmentation, qui atteint +2,3 Md€, soit +2,9 %, représente plus de la moitié (54,7 %) de la hausse totale de l’ONDAM. Elle excède de beaucoup non seulement celles constatées pour 2012 et pour 2013 (+1,7 %), mais aussi l’objectif, plus élevé, fixé pour 2014 par la loi de financement initiale pour 2014 à +2,4 % et confirmé à ce même niveau par la loi de financement rectificative d’août 2014.
 
 <!-- p. 122 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 114
 
@@ -2905,7 +2788,7 @@ Tableau n° 40 : évolution de l’ONDAM soins de ville exécuté
 entre 2013 et 2014
 
 <!-- tableau id=p122-t216 pages=122 -->
-En M€
+- **Titre** : En M€
 
 | Composantes | Exécuté 2013 (définitif)123 | Exécuté 2014 (provisoire) | Variation 2013-2014 | Variation en % |
 | --- | --- | --- | --- | --- |
@@ -2932,7 +2815,6 @@ La croissance des dépenses brutes relatives aux médicaments (+1,05 Md€, soit
 \123. Exécuté 2013 après neutralisation des changements de périmètre de 2014. 124. Dans le cadre du suivi de l’ONDAM, le montant des remises conventionnelles sur les médicaments et les dispositifs médicaux est intégralement imputé aux médicaments. 125. Le coût par patient du traitement peut atteindre 40 000 €. 126. Le montant brut des remboursements est légèrement inférieur à 1,2 Md€.
 
 <!-- p. 123 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2955,7 +2837,6 @@ En outre, la loi de financement pour 2015 a instauré une contribution dont sont
 Dans le cadre de l’exécution de l’ONDAM 2014, le produit des remises a été intégralement déduit des dépenses de soins de ville de l’année 2014, alors qu’une partie - non documentée auprès de la Cour -, des remises en question se rapporte à des médicaments qui ne seront
 
 <!-- p. 124 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 116
 
@@ -2972,7 +2853,6 @@ Les dépenses de dispositifs médicaux ont connu une progression accélérée (+
 \127. Voir chapitre IX : les dépenses de soins infirmiers et de masso-kinésithérapie en exercice libéral : une progression non maîtrisée, des mesures de régulation à prendre sans délai, p. 295-338. 128. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre X : les dispositifs médicaux : une dépense non maîtrisée, p. 291-318, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 125 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -2991,7 +2871,6 @@ Le tableau ci-après détaille l’évolution des différentes catégories de d�
 \129. Rapport de la CNAMTS au ministre chargé de la sécurité sociale et au Parlement sur l’évolution des charges et produits de l’assurance maladie au titre de 2016, 2 juillet 2015.
 
 <!-- p. 126 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 118
 
@@ -3000,7 +2879,7 @@ COUR DES COMPTES
 Tableau n° 41 :  évolution de l’ONDAM hospitalier entre 2013 et 2014
 
 <!-- tableau id=p126-t201 pages=126 -->
-En M€
+- **Titre** : En M€
 
 |  | Exécuté 2013 (définitif) | Exécuté 2014 (provisoire) | Variation 2013-2014 | Variation en % |
 | --- | --- | --- | --- | --- |
@@ -3026,14 +2905,13 @@ En M€
 | Établissements de santé tarifés à l’activité MCO et MIGAC (public et privé) | 54 176 | 55 379 | \+1 203 | \+2,2 |
 | Autres dépenses relatives aux établissements de santé PSY, SSR, USLD et FMESPP (public et privé) | 19 348 | 19 393 | \+45 | \+0,2 |
 | Total | 73 524 | 74 771 | \+1 247 | \+1,7 |
-<!-- /tableau -->
 
-Source :  direction générale de l’offre de soins.
+- **Source** : direction générale de l’offre de soins.
+<!-- /tableau -->
 
 \130. Greffes, prélèvements d’organes et urgences.
 
 <!-- p. 127 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3056,7 +2934,6 @@ Sur moyenne période, l’augmentation du volume d’activité des établissemen
 \131. Dans ces développements, le secteur public regroupe les établissements publics de santé (hôpitaux publics) et les établissements de statut privé à caractère non lucratif. Le secteur privé vise exclusivement les établissements à but lucratif (cliniques). 132. Cour des comptes, rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre X : les dispositifs médicaux : une dépense non maîtrisée, p. 291-318, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr. 133. 3,7 Md€ en 2014.
 
 <!-- p. 128 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 120
 
@@ -3065,15 +2942,15 @@ COUR DES COMPTES
 Tableau n° 42 :  évolution du volume d’activité en MCO depuis 2010
 
 <!-- tableau id=p128-t204 pages=128 -->
-En %
+- **Titre** : En %
 
 | Évolution du volume d’activité (nombre de séjours et séances) | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Secteur public | \+3,1 | \+3,0 | \+3,1 | \+2,1 | \+2,6 |
 | Secteur privé à but lucratif | \+1,2 | \+1,8 | \+1,0 | \+0,3 | \+1,5 |
-<!-- /tableau -->
 
-Source :  agence technique de l’information sur l’hospitalisation.
+- **Source** : agence technique de l’information sur l’hospitalisation.
+<!-- /tableau -->
 
 Contrairement aux dépenses de MCO, les dotations relatives aux MIGAC ont baissé en valeur absolue par rapport à 2013 (-216 M€, soit une baisse de -3,6 %). Par ailleurs, les dotations allouées aux activités de psychiatrie et de soins de suite et de réadaptation du secteur public ont augmenté moins fortement (+1,1 %) que les dépenses du secteur privé à but lucratif ayant le même objet (+3,4 %). Ces constats ont pour origine la mise en œuvre, en cours d’année, de mesures de régulation des dotations allouées au secteur public afin d’assurer le respect de l’ONDAM global (voir infra).
 
@@ -3090,7 +2967,6 @@ Au regard d’un ONDAM voté en loi de financement rectificative de la sécurit�
 Au-delà des montants comptabilisés par les régimes obligatoires de base d’assurance maladie dans leurs états financiers de l’exercice 2014,
 
 <!-- p. 129 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3113,7 +2989,6 @@ Cette exécution de l’ONDAM par sous-objectif en 2014 apparaît ainsi satisfai
 \134. Les montants estimatifs des remises dues par deux laboratoires ont été évalués postérieurement à la clôture (mars 2015) des comptes 2014 de la CNAMTS, à laquelle le produit des remises est affecté. Le tarif de remboursement a été fixé en mai 2015 par le comité économique des produits de santé. 135 . L’autorisation temporaire d’utilisation précède l’autorisation de mise sur le marché.
 
 <!-- p. 130 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 122
 
@@ -3128,7 +3003,7 @@ Tableau n° 43 : exécution de l’ONDAM 2014 par rapport aux prévisions
 2014 dans la loi de financement pour 2015 et la loi de financement rectificative d’août 2014
 
 <!-- tableau id=p130-t357 pages=130 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs 2014 | LFSSR 2014 | LFSS 2015 (partie relative à 2014) | ONDAM 2014 (exécution provisoire) | Sur/sous exécution en M€ › par rapport à LFSSR | Sur/sous exécution en M€ › par rapport à LFSS 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3142,16 +3017,15 @@ En Md€
 | ESMS | 17 589 | 17 490 | 17 490 | -99 | - |
 | Autres prises en charge | 1 679 | 1 682 | 1 727 | 48 | 45 |
 | Total | 178 291 | 178 291 | 177 865 | -425 | -425 |
-<!-- /tableau -->
 
-Source :   Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 La conjonction d’un écart négatif d’exécution global identique et d’une répartition différente de ce dernier, selon que l’on se réfère à la loi de financement rectificative pour 2014 ou bien à la loi de financement pour 2015, brouille très fortement l’appréciation de la réalité de l’exécution de l’ONDAM par rapport aux prévisions.
 
 En l’augmentant sensiblement en fin d’année, la loi de financement pour 2015 a ainsi pris acte du dépassement du sous-objectif relatif aux soins de ville fixé par la loi de financement rectificative d’août 2014. Elle a pris en compte par ailleurs les réductions des dotations aux établissements hospitaliers et médico-sociaux mises en œuvre en fin
 
 <!-- p. 131 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3172,7 +3046,6 @@ a) La réduction des dotations hospitalières
 À titre principal, l’écart négatif d’exécution de l’ONDAM relatif aux établissements de santé (473 M€ par rapport à la loi de financement rectificative pour 2014 ou 373 M€ par rapport à la loi de financement pour 2015) traduit l’incidence de mesures de réduction des dotations hospitalières intervenues au cours de l’année 2014 à hauteur de 449 M€ au total, soit 0,6 % du montant des dépenses prévu par la loi de financement rectificative d’août 2014. Ces mesures ont pris la forme de mises en réserve de crédits par la suite non « dégelés » et de crédits non délégués en fin d’année.
 
 <!-- p. 132 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 124
 
@@ -3183,7 +3056,7 @@ Tableau n° 44 : exécution du sous-objectif relatif aux établissements de
 santé en 2014
 
 <!-- tableau id=p132-t215 pages=132 -->
-En M€
+- **Titre** : En M€
 
 |  | LFSS rectificative 2014 | LFSS 2015 (partie 2014) | ONDAM 2014 (exécution provisoire) | sur/sous exécution (M€) par rapport à LFSSR 2014 | sur/sous exécution (M€) par rapport à LFSS 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3197,9 +3070,9 @@ En M€
 | › FMESPP | 104 | 103 | 103 | -1 | - |
 | Autres dépenses des établissements de santé | 1 257 | 1 254 | 1 227 | -30 | -27 |
 | Total | 75 245 | 75 144 | 74 774 | -473 | -373 |
-<!-- /tableau -->
 
-Source :   direction générale de l’offre de soins.
+- **Source** : direction générale de l’offre de soins.
+<!-- /tableau -->
 
 Le secteur hospitalier a également été affecté en fin d’année par la diminution de la contribution des régimes d’assurance maladie au FIR, fixée à 3,045 Md€ par l’arrêté du 30 décembre 2014, soit une baisse de 75 M€, prise en compte par la loi de financement pour 2015, par rapport à l’enveloppe prévue par la loi de financement rectificative pour 2014 (soit 2,4 % du sous-objectif prévu par cette dernière).
 
@@ -3212,7 +3085,6 @@ La loi du 31 décembre 2012 de programmation des finances publiques pour les ann
 En 2014, ces mises en réserve, se rapportant aux sous-objectifs de l’ONDAM relatifs aux établissements de santé, aux établissements médico-sociaux et au FIR ont atteint 545 M€.
 
 <!-- p. 133 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3243,7 +3115,6 @@ Ces mesures ponctuelles de réduction des dotations aux établissements de sant�
 \136. Décret du 28 février 2013 portant application de l’article L. 162-22-9-1 du code de la sécurité sociale.
 
 <!-- p. 134 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 126
 
@@ -3260,21 +3131,20 @@ Cette réduction est intervenue en deux temps, une première fois en loi de fina
 Tableau n° 45 : exécution de l’ONDAM médico-social en 2014
 
 <!-- tableau id=p134-t472 pages=134 -->
-En M€
+- **Titre** : En M€
 
 |  | LFSS rectificative 2014 | LFSS 2015 (partie 2014) | ONDAM 2014 (exécution provisoire) | sur/sous exécution (M€) par rapport à LFSSR 2014 | sur/sous exécution (M€) par rapport à LFSS 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Contribution de l’assurance maladie aux dépenses des établissements et services pour personnes âgées | 8 566 | 8 515 | 8 515 | -51 | - |
 | Contribution de l’assurance maladie aux dépenses des établissements et services pour personnes handicapées | 9 024 | 8 975 | 8 975 | -49 | - |
 | Total | 17 590 | 17 490 | 17 490 | -100 | - |
-<!-- /tableau -->
 
-Source :   Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 \137. Agence technique de l’information hospitalière : 3ème relevé infra-annuel 2014, juin 2015.
 
 <!-- p. 135 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3297,7 +3167,6 @@ La rigueur accrue de construction de l’ONDAM 2014, du fait de la suppression d
 \139. L’autre source de financement est constituée par une fraction (52 %) de la contribution de solidarité autonomie. 140. Entre 2010 et 2014, elles ont augmenté de 222 M€, soit +52 %. 141. Fixée à 138 M€ par la loi de financement de la sécurité sociale pour 2014, la dotation à l’office national d’indemnisation des accidents médicaux au titre de 2014 a été réduite à 118 M€ par la loi de financement de la sécurité sociale pour 2015.
 
 <!-- p. 136 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 128
 
@@ -3318,7 +3187,6 @@ Les modes de régulation mis en œuvre ont permis de compenser les effets de dyn
 La loi du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019 avait fixé une progression de l’ONDAM de +2,1 % en 2015, de +2 % en 2016 et de +1,9 % en 2017, soit +2 % en moyenne. Depuis lors, le programme de stabilité 2015-2018 a réduit ces taux de progression à +2,05 % en 2015 et +1,75 % pour chacune des années 2016 et 2017 dans l’objectif d’accentuer l’effort de maîtrise des dépenses d’assurance maladie.
 
 <!-- p. 137 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3329,7 +3197,7 @@ CONDITIONNÉE PAR LA RÉALISATION D’ÉCONOMIES STRUCTURELLES 129
 Tableau n° 46 : évolution du taux cible de progression de l’ONDAM
 
 <!-- tableau id=p137-t204 pages=137 -->
-En %
+- **Titre** : En %
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -3339,9 +3207,9 @@ En %
 | Loi de programmation des finances publiques 2014-2019 |  |  | 2,1 | 2,0 | 1,9 |
 | LFSS 2015 |  |  | 2,1 |  |  |
 | Programme de stabilité 2015-2018 (avril 2015) |  |  | 2,05 | 1,75 | 1,75 |
-<!-- /tableau -->
 
-Source :   lois financières et programme de stabilité.
+- **Source** : lois financières et programme de stabilité.
+<!-- /tableau -->
 
 #### 1 - Des objectifs de progression resserrés pour les années 2015 à 2017
 
@@ -3354,7 +3222,6 @@ L’objectif d’un taux d’évolution cible de l’ONDAM limité à +2,05 %, a
 \142. Outre une partie des crédits mis en réserve (175 M€), cet objectif révisé s’est accompagné ainsi d’annulations affectant l’ONDAM hospitalier (103 M€), l’ONDAM médico-social (95 M€), le FIR (27 M€) et les autres prises en charge (25 M€). 143. Écart tenant à la prise en compte, au titre de l’exercice 2014, de remises conventionnelles sur les médicaments destinés au traitement de l’hépatite C (130 M€) postérieurement à la présentation du programme de stabilité (avril 2015).
 
 <!-- p. 138 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 130
 
@@ -3363,7 +3230,7 @@ COUR DES COMPTES
 Tableau n° 47 : construction de l’ONDAM 2015
 
 <!-- tableau id=p138-t201 pages=138 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs 2015 | Base* | Évolution › Md€ | Évolution › % | Autres › Provisions | Autres › Économies | Évolution cible › Md€ | Évolution cible › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3385,7 +3252,7 @@ Tableau n° 48 : prévisions d’évolution de l’ONDAM, du produit
 intérieur brut et de l’inflation de 2014 à 2017
 
 <!-- tableau id=p138-t481 pages=138 -->
-En %
+- **Titre** : En %
 
 |  | 2014* | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -3401,7 +3268,6 @@ En %
 La loi de programmation des finances publiques pour les années 2014 à 2019 a fixé, pour les dépenses d’assurance maladie, un objectif d’économies de 10 Md€ par rapport à une évolution tendancielle des dépenses pour les années 2015 à 2017 estimée à +3,8 %. Le programme de stabilité 2015-2018 induit la réalisation d’un effort supplémentaire d’économies de l’ordre de 600 M€ sur les deux années 2016 et 2017.
 
 <!-- p. 139 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3420,7 +3286,6 @@ Pour le secteur hospitalier, les économies prévues s’élèvent à 3 Md€ su
 \144. Circulaire du 22 avril 2015 relative à la campagne tarifaire 2015 adressée aux directeurs généraux des agences régionales de santé.
 
 <!-- p. 140 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 132
 
@@ -3433,7 +3298,7 @@ du plan triennal 2015-2017
 En M€
 
 <!-- tableau id=p140-t227 pages=140 -->
-Mesures d'économies LFSS 2015 - 2017
+- **Titre** : Mesures d'économies LFSS 2015 - 2017
 
 |  |
 | --- |
@@ -3485,7 +3350,6 @@ ESMS
 L’année 2015 est la première année de mise en œuvre de ce plan, avec des économies programmées de 3,2 Md€, en hausse de près de 800 M€ par rapport à 2014.
 
 <!-- p. 141 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3498,7 +3362,7 @@ Tableau n° 50 : tableau récapitulatif des mesures d’économies relatives
 à l’ONDAM 2015
 
 <!-- tableau id=p141-t213 pages=141 -->
-En M€
+- **Titre** : En M€
 
 | Mesures d'économies | + | LFSS 2015 | LFSS 2015 | LFSS 2014 |
 | --- | --- | --- | --- | --- |
@@ -3524,16 +3388,15 @@ En M€
 |  | Tarification des plasmas thérapeutiques | 10 |  |  |
 | › ESMS | Rééquilibrage de la contribution de l'ONDAM à l'OGD | 160 | 0,2 Md€ | 0,1 Md€ |
 | Économies ONDAM 2015 |  |  | 3,2 Md€ | 2,4 Md€ |
-<!-- /tableau -->
 
-Source :  annexe 9 des projets de loi de financement de la sécurité sociale pour 2014 et pour 2015.
+- **Source** : annexe 9 des projets de loi de financement de la sécurité sociale pour 2014 et pour 2015.
+<!-- /tableau -->
 
 L’élaboration d’un programme pluriannuel d’économies associé à la trajectoire d’évolution de l’ONDAM constitue en soi un progrès notable dès lors qu’un certain nombre d’actions ne peuvent avoir d’effets que dans la durée, ainsi que la Cour l’avait recommandé145.
 
 \145. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre V : les lois de financement de la sécurité sociale : une ambition à élargir, p. 153-176, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 142 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 134
 
@@ -3550,7 +3413,6 @@ Pour les produits de santé, sont attendues des économies d’environ 1 Md€ p
 \146. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre IX : la diffusion des médicaments génériques : des résultats trop modestes, des coûts élevés, p. 257-318, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr. 147 . Le répertoire des groupes génériques permet, pour chaque médicament de référence, de connaître les génériques associés. 148. Dispositif national « tiers payant contre génériques » réservant le tiers payant aux assurés acceptant la substitution du médicament générique au princeps.
 
 <!-- p. 143 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3567,7 +3429,6 @@ Les économies attendues du développement de la chirurgie ambulatoire153 (400 M
 149 . Le répertoire des groupes génériques permet, pour chaque médicament de référence, de connaître les génériques associés. 150. En volume : part des génériques dans le marché des groupes génériques : 75 % (77 % en 2013) et part des génériques dans le marché total : 31,6 % (30,9 % en 2013). En valeur : part des génériques dans le marché des groupes génériques : 65,5 % (64,9 % en 2013) et part des génériques dans le marché total : 18,2 % (18,7 % en 2013). Source : Comité économique des produits de santé. 151. Médicaments prescrits à l’hôpital et remboursés aux hôpitaux par l’assurance maladie en sus des prestations d’hospitalisation. 152. Article 47 de la loi de financement de la sécurité sociale pour 2009 : fixation d’un taux national servant au ciblage des établissements de santé dont le taux de progression des dépenses est supérieur au taux national et qui, par suite, doivent faire l’objet d’un contrôle de la part des agences régionales de santé. 153. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre VIII : la chirurgie ambulatoire, p. 229-252, septembre 2013, la Documentation française, disponible sur www.ccomptes..fr et dans le cadre du présent rapport, l’annexe 1 : le suivi des recommandations formulées par la Cour, p. 637-652. 154. ATIH.
 
 <!-- p. 144 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 136
 
@@ -3588,7 +3449,6 @@ Après l’annulation de 175 M€ de crédits pris sur l’enveloppe des crédit
 Elle constitue une marge de sécurité très limitée au regard, d’une part, de la nécessité pour respecter l’ONDAM en taux de l’exécuter en montant à un niveau inférieur de 100 M€ à l’enveloppe prévisionnelle et, d’autre part, des aléas de la gestion et des incertitudes affectant le montant attendu des économies, en particulier lorsqu’elles sont censées provenir des actions de maîtrise médicalisée. Ce montant est, en effet, d’environ 700 M€ pour 2015, alors que l’objectif d’économies fixé pour
 
 <!-- p. 145 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3607,7 +3467,6 @@ Dans le même sens, ainsi que la Cour l’a préconisé dans son rapport 2014, u
 \155. Taux d’atteinte : 77 %. 156. CNAMTS.
 
 <!-- p. 146 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 138
 
@@ -3624,7 +3483,6 @@ Dans le domaine conventionnel, l’année 2016 sera marquée par la négociation
 \157. Cour des comptes, Communication à la commission des finances du Sénat, La masse salariale de l’État, enjeux et leviers, juillet 2015, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 147 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3641,7 +3499,6 @@ En tout état de cause, pour être atteints, les objectifs affichés de ralentis
 158 L’article L. 162-14-1-1 du code de la sécurité sociale prévoit l’entrée en vigueur d’une mesure conventionnelle de revalorisation tarifaire six mois après son approbation. En second lieu, lorsqu’il existe un risque sérieux de dépassement de l’ONDAM, selon le comité d’alerte, imputable ou non aux soins de ville, les revalorisations conventionnelles peuvent être suspendues et reportées à l’année suivante. 159. Cour des comptes, Rapports sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre XI : les transports de patients à la charge de l’assurance maladie, p. 309-338, septembre 2012 ; pour 2013, chapitre XIII : les dépenses de biologie médicale, p. 365-592, septembre 2013 ; pour 2014, chapitre VIII : les conventions avec les professions libérales de santé : répondre aux besoins des patients, mieux assurer l’efficience de la dépense, p. 231-256 et chapitre X : les dispositifs médicaux : une dépense non maîtrisée, p. 291-318, septembre 2014, la Documentation française, disponibles sur www.ccomptes.fr. 160. Voir chapitre IX du présent rapport : les dépenses de soins infirmiers et de masso-kinésithérapie en exercice libéral : une progression non maîtrisée, des mesures de régulation à prendre sans délai, p. 301-344 et chapitre X : l’insuffisance rénale chronique terminale : favoriser des prises en charge plus efficientes, p. 345-378.
 
 <!-- p. 148 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 140
 
@@ -3664,7 +3521,6 @@ Dans le cadre du programme de stabilité 2015-2018, les pouvoirs publics ont ret
 \161. Selon la commission des comptes de la sécurité sociale dans son rapport de juin 2015.
 
 <!-- p. 149 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’OBJECTIF NATIONAL DE DÉPENSES D’ASSURANCE MALADIE : UNE DYNAMIQUE DE
 
@@ -3691,7 +3547,6 @@ La Cour formule ainsi les recommandations suivantes :
 \13. abaisser le niveau du seuil d’alerte afin qu’il conserve son efficacité et son rôle de régulation de la dépense d’assurance maladie (recommandation réitérée).
 
 <!-- p. 151 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre IV
 
@@ -3704,7 +3559,6 @@ La Cour formule ainsi les recommandations suivantes :
 # cohérence et une lisibilité à rétablir
 
 <!-- p. 153 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -3726,7 +3580,6 @@ Cette évolution, marquée par un recul continu et très sensible de la part rel
 
 <!-- p. 154 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de soutien à l’emploi et de compétitivité économique (I). Devenues un prélèvement brouillé et de plus en plus instable, les cotisations sociales doivent gagner en cohérence et en lisibilité dans le cadre en particulier de l’intégration annoncée du crédit d’impôt pour la compétitivité et l’emploi aux allègements généraux de charges, dans le respect des logiques de financement des différents risques et régimes de sécurité sociale (II).
 
@@ -3737,7 +3590,6 @@ Conformément à la logique assurantielle qui a présidé à sa création en 194
 \165. Au sens de la comptabilité nationale, les ASSO couvrent non seulement les régimes obligatoires de base de sécurité sociale (en dehors du régime de pensions civiles et militaires de l’État) et les régimes complémentaires à ces derniers, mais aussi le régime d’assurance chômage, différents fonds de financement et organismes et les hôpitaux publics.
 
 <!-- p. 155 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -3778,7 +3630,6 @@ Par ailleurs, la France comptait au nombre des pays mobilisant le plus les cotis
 Les évolutions intervenues depuis lors - exonérations de cotisations supplémentaires dans le cadre du pacte de responsabilité d’une part, hausse programmée des cotisations retraite patronales et salariales d’autre part - devraient, toutes choses égales par ailleurs, maintenir la part de financement par cotisation à un niveau supérieur à 60 % en 2016 et réduire d’environ 1 point la part des cotisations patronales au sein des cotisations totales.
 
 <!-- p. 156 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 148
 
@@ -3817,7 +3668,6 @@ Source :  Calcul Cour des comptes d’après données INSEE.
 L’évolution spontanée du produit des cotisations sociales, à structure et taux inchangés, qui aurait conduit à une baisse de plus d’un point de leur part dans le PIB, n’aurait pu financer seule la dynamique continue d’augmentation des dépenses de sécurité sociale. Des ajustements multiples ont cherché à compenser cette érosion tendancielle, avant que soit engagée une diversification des ressources de la sécurité sociale visant à ne plus faire dépendre son financement des seules cotisations.
 
 <!-- p. 157 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 149
 
@@ -3884,7 +3734,6 @@ Source :  Cour des comptes d’après données INSEE et législation sociale.
 \166. Cour des comptes, Rapport public thématique, Garantir l’avenir des retraites complémentaires AGIRC-ARRCO, décembre 2014, p. 46-49, disponible sur www.ccomptes.fr.
 
 <!-- p. 158 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 150
 
@@ -3903,7 +3752,6 @@ vieillesse
 Jusqu’en 1978, les cotisations au régime général sur la partie des salaires supérieure au plafond de la sécurité sociale restaient marginales 169 . Au cours des quinze années suivantes, une part prépondérante des cotisations aux régimes de base a été déplafonnée. Leurs taux s’ajoutent ainsi à ceux appliqués au-delà du plafond de la sécurité sociale par l’AGIRC depuis sa création en 1947. 167. Des hausses de cotisations ont également porté sur les régimes de base des artisans, des commerçants et de professions libérales. 168. De façon identique pour les parts salariales et patronales, même si la hausse de taux patronale 2014 pour la CNAVTS a été compensée, pour les entreprises, par une baisse équivalente du taux de cotisation « famille », comme au début des années 1970. 169. Elles étaient limitées à 3 points de cotisation maladie instaurés en 1967.
 
 <!-- p. 159 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 151
 
@@ -3960,7 +3808,6 @@ Le déplafonnement des cotisations famille en 1989 et 1990 visait quant à lui �
 Les cotisations maladie et famille assises sur les rémunérations des titulaires de la fonction publique ont été déplafonnées en même temps que celles du secteur privé, tout en demeurant applicables aux seuls traitements, à l’exclusion des primes et indemnités.
 
 <!-- p. 160 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 152
 
@@ -3977,7 +3824,6 @@ En 1990, les cotisations sociales représentaient 86 % des recettes des ASSO, so
 Cette évolution s’est radicalement inversée avec la mise en place de la CSG en 1991, qui a cherché notamment à élargir l’assiette des prélèvements sociaux aux autres revenus que ceux du travail, puis avec la montée en puissance des exonérations de cotisations patronales dans l’objectif d’alléger le coût du travail. Ce double mouvement s’est traduit, par un recul de plus de 20 points de la part des cotisations sociales dans les recettes des ASSO en général et des régimes de sécurité sociale en particulier.
 
 <!-- p. 161 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 153
 
@@ -4064,7 +3910,6 @@ La création de la CSG et sa substitution en 1991 à une partie des cotisations 
 Cette modification structurelle de l’architecture du financement de la sécurité sociale s’est doublée d’une autre évolution majeure qui a
 
 <!-- p. 162 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 154
 
@@ -4079,7 +3924,6 @@ La réduction supplémentaire des cotisations patronales familiales intervenue e
 \170. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre V : le financement de la sécurité sociale par l’impôt, p. 135-163, septembre 2012, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 163 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 155
 
@@ -4142,7 +3986,6 @@ C’est l’assurance maladie qui a vu la part de son financement par cotisation
 Les cotisations de la branche famille, soit 32 Md€ de cotisations exclusivement patronales prévues pour 2015, représentent encore 61 % de ses recettes, malgré la diminution générale de taux de 0,15 point intervenue en 2014, puis la nouvelle baisse de 1,8 point appliquée au 1er janvier 2015 pour les salaires ne dépassant pas 1,6 SMIC 171. Les contributions de l’État employeur au financement des pensions civiles et militaires des fonctionnaires ne sont pas considérées comme des cotisations et ne sont donc pas comprises dans ce graphique. En 2015, elles représentent 16 % du total des cotisations ainsi définies au sens large (18 % en 1990). 172. Seul demeure un taux de 0,75 %.
 
 <!-- p. 164 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 156
 
@@ -4163,7 +4006,6 @@ Dans un contexte marqué par le recul de la part des salaires dans la valeur ajo
 \173. Cour des comptes, Communications à la Commission des affaires sociales de l’Assemblée nationale, Le financement de la branche famille, novembre 2012 et mai 2013, disponibles sur www.ccomptes.fr. 174. 73 % si l’on y ajoute la contribution de l’État employeur au financement des pensions civiles et militaires.
 
 <!-- p. 165 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 157
 
@@ -4184,7 +4026,6 @@ Cotisations sociales et contributivité
 La contributivité au sens strict, en matière de sécurité sociale, correspond à l’existence d’une relation de proportionnalité entre le niveau individuel des prestations reçues et le niveau des cotisations individuellement acquittées. À la création de la sécurité sociale, un lien direct existait entre affiliation, perception de cotisations et pour partie montant des prestations : contrairement aux prestations en nature de l’assurance maladie, indépendantes de toute considération de revenu, les prestations en espèces - indemnités journalières, pensions d’invalidité, rentes d’accidents du travail - maladies professionnelles, pensions de retraites, prestations familiales pour une part (allocation de logement familiale) étaient liées non seulement, pour en bénéficier, aux cotisations acquittées pour le compte de et par l’assuré social, proportionnelles au revenu d’activité dans la limite du plafond de la sécurité sociale, mais aussi, dans leur calcul, au revenu professionnel. Dans cette logique, les prestations constituent à proprement parler la juste contrepartie des cotisations acquittées.
 
 <!-- p. 166 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 158
 
@@ -4203,7 +4044,6 @@ Dans ce contexte, la mise en place de la CSG a poursuivi en 1991 un objectif de 
 Par la suite, la dynamique d’évolution de chacune des assiettes, en particulier celles constituées des revenus du capital, l’augmentation des taux et l’élargissement des assiettes ont permis à la CSG de connaître une évolution constamment supérieure à celles des cotisations sociales et du PIB. Elle a ainsi, comme la Cour l’a souligné175, pris le relais des cotisations sociales pour rendre soutenable la vive progression des dépenses de la sécurité sociale depuis vingt ans en contribuant de manière de plus en plus déterminante à la progression de ses recettes. Elle a de fait apporté à la sécurité sociale, selon les estimations de la Cour, un surcroît 175. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre IV : l’apport de la contribution sociale généralisée au financement de la sécurité sociale, p. 113-141, septembre 2013, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 167 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 159
 
@@ -4281,7 +4121,6 @@ Le poids additionné des cotisations sociales salariales et de la CSG prélevée
 
 <!-- p. 168 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un élargissement d’assiette permettant une plus grande
 
@@ -4300,7 +4139,7 @@ Dès la fin des années 1970, les politiques en faveur de l’emploi ont commenc
 Tableau n° 51 :  exonérations ciblées de cotisations sociales (2013)
 
 <!-- tableau id=p168-t586 pages=168 -->
-En M€
+- **Titre** : En M€
 
 |  |  |
 | --- | --- |
@@ -4317,7 +4156,6 @@ En M€
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4343,14 +4181,13 @@ Ainsi, pour les entreprises de plus de 20 salariés, l’allègement de charges 
 
 <!-- p. 170 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 52 :  évolution des taux du barème et des allègements au
 
 niveau du SMIC à la suite des mesures du pacte de responsabilité
 
 <!-- tableau id=p170-t213 pages=170 -->
-En %
+- **Titre** : En %
 
 | Entreprises de plus de 20 salariés | 2014 | 2016 |
 | --- | --- | --- |
@@ -4381,7 +4218,6 @@ La part des cotisations sociales dans le financement de la sécurité sociale a 
 \178. La loi de financement rectificative pour 2014 a mis en place des exonérations de cotisations famille pour les travailleurs indépendants, à hauteur de 1 Md€, en tant que pendant à la réduction des cotisations patronales des employeurs de salariés.
 
 <!-- p. 171 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4409,7 +4245,6 @@ Or, les cotisations sociales maladie et famille continuent de s’appliquer avec
 
 <!-- p. 172 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les différences de taux et d’assiettes applicables entre les principales
 
@@ -4428,7 +4263,6 @@ Parmi les différentes catégories de cotisants au régime général ou aux rég
 L’effort contributif associé aux titulaires des trois fonctions publiques est réduit par un taux de cotisation inférieur à celui applicable au secteur privé, tout particulièrement pour la fonction publique d’État et par l’exclusion des primes de l’assiette des cotisations.
 
 <!-- p. 173 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4443,7 +4277,7 @@ Tableau n° 53 :  comparaison des taux d’effort contributif maladie (hors
 indemnités journalières et pensions d’invalidité) en 2014*179
 
 <!-- tableau id=p173-t305 pages=173 -->
-En %
+- **Titre** : En %
 
 |  | Salariés de droit commun au régime général | Titulaire FPE | Titulaire FPT/FPH | Indépendants | Exploitants agricoles |
 | --- | --- | --- | --- | --- | --- |
@@ -4459,14 +4293,13 @@ Malgré des taux identiques en 2014, les cotisations familiales donnaient aussi 
 
 <!-- p. 174 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 54 :  comparaison des taux d’effort contributif famille
 
 en 2014180
 
 <!-- tableau id=p174-t215 pages=174 -->
-En %
+- **Titre** : En %
 
 |  | Salariés de droit commun au régime général | Titulaire des trois fonctions publiques | Indépendants | Exploitants agricoles |
 | --- | --- | --- | --- | --- |
@@ -4483,7 +4316,7 @@ Tableau n° 55 :  comparaison des taux d’effort contributif maladie (hors
 IJ et invalidité) et famille en 2016*181
 
 <!-- tableau id=p174-t459 pages=174 -->
-En %
+- **Titre** : En %
 
 |  | Salariés de droit commun au régime général | Titulaire FPE | Titulaire FPT/FPH | Indépendants | Exploitants agricoles |
 | --- | --- | --- | --- | --- | --- |
@@ -4496,7 +4329,6 @@ En %
 \180. Compte non tenu des sous-déclarations d’assiette par certains non-salariés et de l’impact de la détermination sur une base forfaitaire du revenu fiscal d’une partie des exploitants agricoles. 181. Idem.
 
 <!-- p. 175 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4520,7 +4352,6 @@ Les branches maladie et vieillesse de base du RSI étant désormais intégrées 
 
 <!-- p. 176 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Comme la Cour l’a déjà souligné, la modification fondamentale du modèle de financement du RSI que représente la suppression sur trois ans de la contribution sociale de solidarité, qui équilibrait jusque-là les branches maladie et vieillesse de ce régime et l’intégration financière complète de ces dernières au régime général rendent impérative la poursuite de l’augmentation d’un effort contributif qui reste inférieur à celui des salariés, sauf à laisser à la charge du régime général et donc de ces derniers les déficits structurels que connaît le RSI.
 
@@ -4533,7 +4364,6 @@ La limitation de l’assiette des cotisations maladie et famille aux seuls trait
 \182. Voir sur ce point la recommandation formulée par la Cour des comptes dans son Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre XVI : les retraites des artisans et des commerçants : une soutenabilité menacée, un poids croissant pour la collectivité nationale, p. 467-490, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr. 183. Cour des comptes, Rapports sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre XV : les retraites des exploitants agricoles, p. 423-450, septembre 2013 ; pour 2014, chapitre XVI : les retraites des artisans et commerçants : une soutenabilité menacée, un poids croissant pour la collectivité nationale, p. 467-490, septembre 2014, la Documentation française, disponibles sur www.ccomptes.fr. 184. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2007, chapitre VI : l’assiette des prélèvements sociaux finançant le régime général p. 166, septembre 2007, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 177 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4553,14 +4383,13 @@ Principale dérogation au droit commun par leur montant (20,7 Md€ en 2013), le
 
 <!-- p. 178 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 56 :  niveau des taux de cotisations patronales du barème et
 
 des taux effectifs selon le niveau de salaire en 2016
 
 <!-- tableau id=p178-t213 pages=178 -->
-En %
+- **Titre** : En %
 
 | Entreprises de plus de 20 salariés | 1 SMIC | 1,3 SMIC | >1,6 SMIC |
 | --- | --- | --- | --- |
@@ -4579,13 +4408,12 @@ En %
 | dont CSA | - | 0,18 | 0,30 |
 | dont FNAL | - | 0,30 | 0,50 |
 
-* la réduction de 1,8 point de cotisation famille applicable jusqu’à 3,5 SMIC est considérée ici comme intégrée au barème. Source :  Cour des comptes d’après LFRSS 2014.
+- **Note** : * la réduction de 1,8 point de cotisation famille applicable jusqu’à 3,5 SMIC est considérée ici comme intégrée au barème. Source : Cour des comptes d’après LFRSS 2014.
 <!-- /tableau -->
 
 Comme l’a déjà souligné la Cour en 2011 dans son rapport sur les prélèvements fiscaux et sociaux en France et en Allemagne 185 , ce décalage entre les taux de prélèvement effectifs et les taux réglementaires nuit à la transparence des coûts du travail. À ce titre, il risque de fausser l’appréciation portée par les acteurs économiques, en particulier étrangers, sur l’attractivité du territoire français. L’intégration des allègements généraux dans le barème des cotisations sociales mettrait un terme à ce décalage et obligerait les pouvoirs publics à redéfinir et donc à réexaminer, la plupart des exonérations ciblées. La Cour a ainsi déjà recommandé à plusieurs reprises une telle « barèmisation »186 depuis le changement de modalités de compensation par l’État de ces allègements généraux introduit par la loi de financement pour 2011, avec l’affectation pérenne de ressources fiscales à la sécurité sociale, sans plus tenir compte, comme par le passé, de l’évolution annuelle de leur coût effectif. 185. Cour des comptes, Rapport public thématique, Les prélèvements sociaux et fiscaux en France et en Allemagne, mars 2011, la Documentation française, disponible sur www.ccomptes.fr. 186. Cour des comptes, Rapports sur l’application des lois de financement de la sécurité sociale pour 2012, chapitre V : le financement de la sécurité sociale par l’impôt, p. 136-163, septembre 2012 ; pour 2013, chapitre V : la maîtrise des niches sociales, un enjeu toujours majeur, p. 143-171, septembre 2013, la Documentation française, disponibles sur www.ccomptes.fr.
 
 <!-- p. 179 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4607,7 +4435,6 @@ Cette évolution souhaitable en termes de lisibilité et de simplification offre
 
 <!-- p. 180 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 du travail, en réponse à un référé récent de la Cour190, sur certaines incidences de l’intégration des allègements généraux dans le barème (différenciation des barèmes par risque et disparition des conditionnalités aujourd’hui attachées aux allègements 191 ), pourraient ainsi s’inscrire dans le cadre plus large des réformes en cours (nouvelles étapes d’allègement de charges, évolution du CICE notamment).
 
@@ -4622,7 +4449,6 @@ La part des cotisations sociales dans les recettes de l’ensemble des régimes 
 \190. Référé sur le pilotage et le suivi des allègements généraux de cotisations sociales patronales sur les bas salaires en tant qu’instrument de politique de l’emploi, rendu public le 21 avril 2015, disponible sur www.ccomptes.fr. 191. Conditionnalités relatives au respect de la législation sociale et du droit du travail. 192. Seules les cotisations à l’ARRCO sur les rémunérations des apprentis font l’objet d’une mesure d’exonération.
 
 <!-- p. 181 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4643,7 +4469,7 @@ Tableau n° 57 :  répartition du coût des allègements généraux entre
 régimes pour l’année 2013
 
 <!-- tableau id=p181-t400 pages=181 -->
-En M€
+- **Titre** : En M€
 
 |  | Montant des allégements généraux | Rapportés à la masse salariale concernée | Rapportés à la masse théorique des cotisations concernées |
 | --- | --- | --- | --- |
@@ -4654,9 +4480,9 @@ En M€
 | MSA salariés (maladie + vieillesse) | 909 | 4,8 % | 21 % |
 | Autres | 48 | < 1 % | n.d |
 | Total | 20 733 |  |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après données CCSS et PLFSS 2015.
+- **Source** : Cour des comptes d’après données CCSS et PLFSS 2015.
+<!-- /tableau -->
 
 Les mesures du pacte de responsabilité, mises en œuvre par la loi de financement rectificative d’août 2014, prévoient un renforcement des allègements généraux au niveau du SMIC : quelle que soit la taille de l’entreprise, ces allègements représentent désormais la totalité des points de cotisations patronales dues aux branches maladie, famille et vieillesse du régime général, ainsi qu’un point de cotisation AT-MP193.
 
@@ -4664,7 +4490,6 @@ Les mesures du pacte de responsabilité, mises en œuvre par la loi de financeme
 
 <!-- p. 182 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutes choses égales par ailleurs, le renforcement des allègements généraux au niveau du SMIC conduira à réduire encore la part des cotisations sociales dans les ressources de la branche vieillesse, au risque que cette part devienne inférieure à celle des prestations de la branche à caractère contributif.
 
@@ -4679,7 +4504,6 @@ Or, les allègements actuels conduisent déjà à supprimer au niveau du SMIC la
 \194. Article L. 241-13 du code de la sécurité sociale dans sa rédaction actuelle issue de la loi de financement rectificative pour 2014. 195. Dans la mesure où, à montant brut égal, un allègement de cotisations induit un surcroît d’IS (de l’ordre de 20 à 25 % selon la direction du Budget) contrairement à un crédit d’impôt, cette hypothèse suppose que les 20 Md€ de CICE soient transformés en quelques 24 à 25 Md€ d’allègements supplémentaires, soit, sur la même plage de rémunération que le CICE (de 1 à 2,5 SMIC) non pas 6 points d’allègement de cotisations, mais au moins 7,5 points.
 
 <!-- p. 183 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4694,7 +4518,7 @@ allègements généraux supplémentaires de cotisations patronales à
 paramètres constants
 
 <!-- tableau id=p183-t236 pages=183 -->
-40,00%
+- **Titre** : 40,00%
 
 |  |  |
 | --- | --- |
@@ -4786,7 +4610,6 @@ Plusieurs combinaisons sont naturellement envisageables en fonction des objectif
 
 <!-- p. 184 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Illustration de quelques scénarios possibles d’évolution du soutien
 
@@ -4803,7 +4626,6 @@ Le troisième (scénario S3) correspond au choix d’un profil plus régulier de
 \196. Le rapport Gallois Pacte pour la compétitivité de l’industrie française (novembre 2012) préconisait une réduction de charges sur une plage de salaires étendue allant jusqu’à 3,5 SMIC afin de viser directement les secteurs exportateurs. C’est au demeurant en cohérence avec cette préconisation qu’il est prévu d’élargir en 2016 aux salaires situés entre 1,6 et 3,5 SMIC l’exonération de cotisations patronales familiales de 1,8 point dont ont bénéficié en 2015 les rémunérations jusqu’à un plafond de 1,6 SMIC.
 
 <!-- p. 185 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4865,7 +4687,6 @@ Respecter pleinement cette logique contributive essentielle, c’est-à-dire ne 
 
 <!-- p. 186 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 1,1 SMIC du fait du cumul des allègements généraux de cotisations et du CICE.
 
@@ -4882,7 +4703,6 @@ Sauf à compromettre la légitimité d’un type de prélèvement qui est au fon
 À ce titre, l’intégration financière des branches maladie et vieillesse du RSI au régime général en 2015 soulève de manière pressante la question de l’harmonisation des efforts contributifs entre travailleurs indépendants et salariés, dès lors que la suppression de leur mécanisme d’équilibrage par la contribution sociale de solidarité risque de laisser supporter au régime général et par là même aux salariés, la charge des déficits structurels du RSI.
 
 <!-- p. 187 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES COTISATIONS SOCIALES : UNE PLACE PRÉPONDÉRANTE MAIS EN DÉCLIN DANS  LE
 
@@ -4900,7 +4720,6 @@ Respecter pleinement cette logique contributive essentielle apparaît souhaitabl
 
 <!-- p. 188 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour formule ainsi les recommandations suivantes :
 
@@ -4911,19 +4730,16 @@ La Cour formule ainsi les recommandations suivantes :
 \16. prendre en considération, à l’occasion de la transformation du CICE en allègements généraux de charges, la logique contributive de financement des régimes de retraites complémentaires et d’assurance chômage et celle, de nature assurantielle, de financement du risque AT-MP.
 
 <!-- p. 189 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # DEUXIÈME PARTIE
 
 # RENFORCER LA RÉGULATION DE L’ASSURANCE MALADIE ET LA MAÎTRISE DE SES DÉPENSES
 
 <!-- p. 191 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # A – La réorganisation inaboutie de l’offre de soins
 
 <!-- p. 193 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre V
 
@@ -4932,7 +4748,6 @@ La Cour formule ainsi les recommandations suivantes :
 # de l’offre de soins : un bilan décevant
 
 <!-- p. 195 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT 187 _____________________ PRÉSENTATION _______________________
 
@@ -4948,7 +4763,6 @@ Dans le prolongement des analyses qu’elle a déjà consacrées récemment à p
 
 <!-- p. 196 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’offre de soins s’est recomposée au cours des vingt dernières années, mais de manière lente et inégale (I). Les leviers utilisés par les pouvoirs publics pour la faire évoluer ont progressivement perdu de leur force contraignante et produisent des résultats décroissants (II). Alors que les contraintes vont s’accentuer, de nouveaux outils sont nécessaires afin d’assurer l’égalité d’accès à des soins de qualité pour tous (III).
 
@@ -4961,7 +4775,6 @@ L’hôpital occupe historiquement une place importante dans le système de soin
 \201. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre XI : l’avenir des hôpitaux locaux, p. 307-332, septembre 2013, la Documentation française, disponible sur www.ccomptes.fr. 202. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre VIII : la chirurgie ambulatoire, p. 229-252 septembre 2013, la Documentation française, disponible sur www.ccomptes.fr. 203. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre VIII : les conventions avec les professions libérales de santé : répondre aux besoins des patients, mieux assurer l’efficience de la dépense, p. 231-256, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr. 204. Régions Bourgogne, Bretagne et Centre.
 
 <!-- p. 197 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5043,7 +4856,6 @@ Sur vingt ans, le nombre de lits a diminué de 22,5 %, au bénéfice notamment d
 
 <!-- p. 198 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Sur les dix dernières années, si le nombre de lits206 est passé de 8 à 6,4 pour 1 000 habitants, la France demeure toutefois encore au-dessus de la moyenne de cinq lits pour 1 000 habitants des pays membres de l’OCDE (organisation de coopération et de développement économiques), comme le montre le graphique ci-après et à un niveau supérieur à celui des pays nordiques, mais aussi des Pays-Bas, de l’Italie ou de l’Espagne, même s’il est plus faible qu’en Allemagne.
 
@@ -5095,7 +4907,6 @@ L’hôpital conserve toujours une place majeure dans le système de soins fran�
 \206. Il s’agit des lits qui sont maintenus de façon continue et pour lesquels des ressources humaines sont allouées et immédiatement disponibles pour les soins des patients admis. Ils comprennent les lits de soins aigus, psychiatriques, de long séjour et les autres lits hospitaliers. 207. En 2000, la France comptait 51,4 hôpitaux par million d’habitants.
 
 <!-- p. 199 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5113,7 +4924,6 @@ La baisse globale des capacités hospitalières depuis 1994 ne s’est pas accom
 
 <!-- p. 200 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 conséquences de la politique de réduction du temps de travail n’expliquent que pour partie cette tendance209.
 
@@ -5132,14 +4942,13 @@ Les capacités hospitalières ont évolué de manière très diverse entre les d
 \209. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre XIV : les dépenses de personnel médical et non médical des hôpitaux : une maîtrise précaire, p. 441-463, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr 210. Éco santé.
 
 <!-- p. 201 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
 193
 
 <!-- tableau id=p201-t201 pages=201 -->
-Tableau n° 58 : évolution des capacités en lits et places (1994-2012)
+- **Titre** : Tableau n° 58 : évolution des capacités en lits et places (1994-2012)
 
 |  |  | 1994 | 2003 | 2012 | Variation (%) › 1994/2012 | Variation (%) › 1994/2003 | Variation (%) › 2003/2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5159,9 +4968,9 @@ Tableau n° 58 : évolution des capacités en lits et places (1994-2012)
 | › Psychiatrie | Places | 25 897 | 25 864 | 28 289 | \+9,2 | 0 | \+9,4 |
 |  | Total | 106 200 | 84 459 | 84 798 | -20,2 | -20,5 | \+0,4 |
 | › Soins longue durée | Lits | 77 821 | 79 290 | 31 113 | -58,7 | \+1,9 | -59,5 |
-<!-- /tableau -->
 
-Source :   Éco santé, établissements publics, privés non lucratifs et privés.
+- **Source** : Éco santé, établissements publics, privés non lucratifs et privés.
+<!-- /tableau -->
 
 Entre 1994 et 2012, les capacités d’hospitalisation en obstétrique comme en chirurgie ont diminué d’un quart. Celles en médecine sont en revanche demeurées stables ou presque (-3 %). Dans le même temps, 30 % des lits de psychiatrie ont fermé.
 
@@ -5171,7 +4980,6 @@ Les capacités en soins de suite et de réadaptation ont crû pour leur part de 
 
 <!-- p. 202 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 4 - Des restructurations plus profondes dans le secteur privé que dans le secteur public
 
@@ -5188,7 +4996,6 @@ Ce développement de l’offre sanitaire du secteur médico-social a eu pour obj
 \212. Sur 1 097 cliniques, 959 sont spécialisées soit en court séjour, soit en soins de suite, soit en psychiatrie, les établissements polyvalents étant l’exception. 213. Éco santé.
 
 <!-- p. 203 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5208,12 +5015,11 @@ Plus de 500 000 professionnels de santé216 dispensent des soins de ville217, en
 
 <!-- p. 204 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 59 : évolution de la démographie de certaines professions de
 
 <!-- tableau id=p204-t213 pages=204 -->
-santé au titre de l’exercice libéral (1994-2014)
+- **Titre** : santé au titre de l’exercice libéral (1994-2014)
 
 |  | 1994 | 1999 | 2004 | 2009 | 2014* | Variation (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5232,7 +5038,6 @@ santé au titre de l’exercice libéral (1994-2014)
 Leur distribution géographique est hétérogène, ce qui conduit à des inégalités territoriales d’accès à l’offre de soins. Selon l’atlas 2014 de la démographie médicale réalisé par le conseil national de l’ordre des médecins, les densités médicales varient, au 1er janvier 2014, de 238 médecins pour 100 000 habitants en Picardie à 366 médecins pour 100 000 habitants en Île-de-France et en Provence-Alpes-Côte d’Azur. Ces disparités sont encore plus sensibles au niveau départemental, voire infra-départemental (entre pôles urbains et zones rurales isolées) et entre professions de santé, comme le montrent les cartes ci-après :
 
 <!-- p. 205 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5250,7 +5055,6 @@ Les inégalités territoriales sont plus marquées pour certaines professions m�
 
 <!-- p. 206 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Aux difficultés d’accès aux soins résultant de l’éloignement géographique des professionnels de santé, peuvent s’ajouter des obstacles financiers liés au déficit d’une offre de soins à tarif opposable dans certaines zones. Ces obstacles se sont renforcés. La part des spécialistes exerçant en secteur II est passée de 30 % en 1985 à 38 % en 2005 et à 43 % en 2013. En outre, les dépassements ont très fortement augmenté : le taux moyen de dépassement a doublé depuis 1990 pour s’établir à 56 % en 2013. Dans certaines agglomérations, les patients n’ont, pour certaines spécialités, plus d’autre choix que de s’adresser à des médecins de secteur II.
 
@@ -5259,7 +5063,6 @@ Les négociations conventionnelles menées par la Caisse nationale d’assurance
 \218. La densité des médecins généralistes libéraux est comprise entre 66 médecins pour 100 000 habitants en Seine-Saint-Denis et 126 médecins pour 100 000 habitants dans les Pyrénées-Orientales. 219. La densité des médecins spécialistes libéraux est comprise entre 31 médecins pour 100 000 habitants en Haute-Saône et 236 médecins pour 100 000 habitants à Paris. Pour ne citer qu’une seule spécialité, la densité des ophtalmologues en 2013 varie de 3,3 pour 100 000 habitants en Haute-Saône à 18,3 pour 100 000 habitants à Paris. 220. La densité des chirurgiens-dentistes libéraux varie en 2011 de 29 pour 100 000 habitants dans la Somme à 101 pour 100 000 habitants à Paris. 221. La densité des infirmiers est comprise entre 35 infirmiers pour 100 000 habitants dans les Hauts-de-Seine et 316 pour 100 000 habitants dans les Côtes-d’Armor. 222. Le délai moyen national d’attente pour un ophtalmologiste est de 111 jours en moyenne, de 57 jours pour un gynécologue et de 50 jours pour un dermatologue, mais ces moyennes recouvrent des disparités territoriales importantes. Source : Jalma, enquête IFOP 2014.
 
 <!-- p. 207 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5279,7 +5082,6 @@ Dix ans plus tard, cette réforme reste inaboutie 224 . Malgré l’adhésion de
 
 <!-- p. 208 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de soins, a fortement compromis les objectifs de cette réforme225. Le médecin traitant n’est pas devenu le pivot d’une organisation plus intégrée du système de soins à même de répondre à l’évolution des besoins de prise en charge.
 
@@ -5290,7 +5092,6 @@ En tout état de cause, ce règlement ne pourra être le levier de changement at
 \225. Cour des comptes, Communication à la commission des finances de l’Assemblée nationale, « Le coût du dossier médical personnel depuis sa mise en place », juillet 2012, la Documentation française, disponible sur www.ccomptes.fr. 226. Les premières évaluations tendent à montrer que la création d’une maison de santé a plutôt un impact favorable sur la densité médicale des zones fragiles. Cf. IRDES, questions d’économie de la santé, n° 189 juillet / août 2013 et n°190 septembre 2013. 227. Arrêté du 23 février 2015 portant approbation du règlement arbitral applicable aux structures de santé pluri-professionnelles de proximité. Cette aide est attribuée en contrepartie de l’atteinte d’objectifs en matière d’accessibilité horaire, d’articulation avec une offre de soins de second recours et de mise en place de système d’information commun notamment.
 
 <!-- p. 209 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5314,7 +5115,6 @@ Les agences régionales ont en effet eu tendance à s’abstenir de mentionner e
 
 <!-- p. 210 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 conflit et de blocage conduisant finalement à la faire échouer ou de susciter des contentieux qu’elles seraient susceptibles de perdre229. Les SROS se sont donc de plus en plus limités aux opérations pour lesquelles la modalité envisagée n’était pas susceptible d’être contestée par les différents acteurs.
 
@@ -5331,7 +5131,6 @@ Les objectifs quantifiés ont ainsi été remplacés par des indicateurs de pilo
 \229. Pour autant, l’analyse de la quinzaine de jugements rendus depuis l'adoption des SROS-PRS fait apparaître que des ARS ont vu leurs décisions (d'autorisation ou de refus d'autorisation d'activités) annulées lorsqu'elles n'étaient pas en mesure de démontrer que celles-ci étaient justifiées par la situation de l'offre de soins et les besoins de santé de la population, tels que présentés notamment dans leur SROS. Des annulations ont ainsi été prononcées lorsque les SROS manquaient de clarté, de précision et/ ou étaient insuffisamment cohérents avec les décisions prises. D’autres recours ont été rejetés, lorsque les agences ont pu se prévaloir de seuils d'activité ou de normes plus précises. 230. Guide méthodologique 2011 pour l’élaboration des SROS-PRS.
 
 <!-- p. 211 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5351,7 +5150,6 @@ Cependant, la portée de la norme a eu tendance à s’affaiblir, soit qu’elle
 
 <!-- p. 212 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les pouvoirs publics ont de fait progressivement renoncé à agir par la norme. Ainsi, les décrets qui devaient, en application des articles L. 6122-1 et L. 6123-1 du code de la santé publique, réglementer les activités de médecine et de chirurgie n’ont toujours pas été pris. Un projet de texte avait cependant été préparé par l’administration afin de fixer à 1 500 actes le seuil d’activité minimal en chirurgie, mais l’ampleur de ses conséquences - il aurait entraîné la fermeture de 134 structures (64 % dans l’hospitalisation publique, 26 % dans le secteur des cliniques à but lucratif et 10 % dans celui des établissements privés à but non lucratif) - a entraîné son abandon.
 
@@ -5366,7 +5164,6 @@ Indépendamment du fait que les activités de soins de suite et de réadaptation
 \235. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2013, chapitre VIII : la chirurgie ambulatoire, p. 229-253., septembre 2013, la Documentation française, disponible sur www.ccomptes.fr. 236. Voir chapitres VIII et X du présent rapport : l’avenir des centres de lutte contre le cancer : un positionnement à redéfinir dans l’offre de soins, p. 269-298 et l’insuffisance rénale chronique terminale : favoriser des prises en charge plus efficientes, p. 345-378.
 
 <!-- p. 213 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5388,7 +5185,6 @@ En 2009, la loi « Hôpital, patients, santé et territoires » a érigé la coo
 
 <!-- p. 214 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les établissements sont de fait de plus en plus souvent engagés dans de multiples dispositifs de coopération237, qui poursuivent plusieurs objectifs : la recherche de l’efficience (optimisation des ressources entre plusieurs établissements, par exemple sur des fonctions supports), le maintien d’une offre de soins (lorsque des problèmes de démographie médicale ou des contraintes financières menacent leur pérennité) et l’organisation de parcours de soins (pour assurer des complémentarités au travers du partage par exemple de plateaux techniques ou l’organisation de consultations avancées).
 
@@ -5401,7 +5197,6 @@ Les dispositifs qui rencontrent le plus de succès sont ceux qui remettent le mo
 \237. Plus d’une quinzaine de dispositifs existent actuellement : groupements d’intérêt économique (GIE), groupements d’intérêt public (GIP), groupements de coopération sanitaire (GCS) de moyens ou d’établissements de santé, de fédérations médicales, de communautés hospitalières de territoire (CHT). On compte 500 GCS et une centaine de CHT. 222 directions communes hospitalières ont été mises en place entre 2004 et 2012.
 
 <!-- p. 215 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5423,7 +5218,6 @@ Il en est ainsi particulièrement de la prise en charge des personnes âgées : 
 
 <!-- p. 216 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 issues de l’article 70 de la loi de financement de la sécurité sociale pour 2012240, qui portent tous deux sur de nouveaux modes d’organisation des soins destinés à optimiser les parcours de soins des personnes âgées en risque de perte d’autonomie. Toutes ces expérimentations sont limitées à un territoire, une pathologie ou une population et mises en œuvre à petite échelle, sans préfigurer une réforme structurelle241.
 
@@ -5440,7 +5234,6 @@ Dès lors, même si certaines spécialités ont commencé d’ores et déjà à 
 Le graphique suivant fait apparaître l’inversion de la pyramide des âges des médecins entre 1990 et 2012, ainsi que la féminisation croissante de la profession dont l’incidence sur ses modalités d’exercice est sensible. Il montre l’importance du nombre de départs en retraite au cours des dix prochaines années, qui ne seront compensés que pour moitié par l’entrée dans la profession de jeunes praticiens. 240 . L’expérimentation porte sur les nouveaux modes d’organisation des soins destinés à optimiser les parcours de soins des personnes âgées en risque de perte d’autonomie. 241 . Voir chapitre VI du présent rapport : la stratégie et le pilotage central de l’organisation du système de soins : une refonte nécessaire, p. 217-244. 242. DREES, Dossiers solidarités et santé : la démographie médicale à l'horizon 2030 : de nouvelles projections nationales et régionales détaillées, n° 12, 2009.
 
 <!-- p. 217 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5460,7 +5253,6 @@ En constante et rapide progression depuis son instauration 1997, l'ONDAM a été
 
 <!-- p. 218 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 aux établissements que pour les soins de ville, ce qui a permis de retarder la recomposition de l’offre de soins. Le poids des dépenses de l’assurance maladie dans le PIB n’a de fait cessé d’augmenter. Elles ont crû 1,4 fois plus vite que le PIB entre 1996 et 2006245. Au cours des cinq dernières années, marquées par une faible croissance économique et une demande de soins toujours dynamique, l’ONDAM voté a augmenté deux fois plus vite que le PIB en valeur246. Le respect de l’ONDAM continue en outre de s’accompagner de déficits élevés, qui concourent à augmenter la dette sociale.
 
@@ -5475,7 +5267,6 @@ Préparer le système de soins à relever les enjeux liés à l’évolution des
 \245. Commission des comptes de la sécurité sociale, Regard sur douze ans d'ONDAM (1997 à 2008), mars 2009. 246. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre III : l’objectif national de dépenses d’assurance maladie : une efficacité réduite en 2013, une construction à revoir, p. 93-121, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 219 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5497,7 +5288,6 @@ La création d’un fonds d’intervention régional (FIR) par la loi de finance
 
 <!-- p. 220 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le fonds d’intervention régional
 
@@ -5516,7 +5306,6 @@ Dans le prolongement de cette réforme, plusieurs pistes pourraient être envisa
 \249. Articles L. 1435-8 à L. 1434-10 du code de la santé publique.
 
 <!-- p. 221 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5534,7 +5323,6 @@ Au regard de leurs compétences et de leurs responsabilités, les ARS devraient 
 
 <!-- p. 222 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La fixation d’objectifs indicatifs de dépense aux 17 ARS pourrait contribuer à améliorer ce pilotage financier régional. Dans le respect de l’objectif national de dépense d’assurance maladie voté par le Parlement, ces objectifs seraient déterminés en appliquant un tendanciel d’évolution différencié selon une trajectoire pluriannuelle aux dépenses constatées sur le plan régional des différents secteurs de l’offre de soins (hôpital, médecine de ville et secteur médico-social). Le niveau de ces objectifs aurait pour objet de moduler la contrainte financière en fonction des besoins de rééquilibrage de l’offre de soins régionale entre secteurs, mais aussi entre régions en fixant des objectifs de résorption progressive des inégalités en termes de santé publique et d’accès aux soins qui se constatent aujourd’hui et que la reconduction de financements sur une base essentiellement historique ne permet pas véritablement de corriger.
 
@@ -5545,7 +5333,6 @@ De même, dans des limites définies au plan national et dans le cadre d’une e
 \250. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre VII : les projets régionaux de santé : un cadre peu opérationnel, p. 323-347, septembre 2014, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 223 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 VINGT ANS DE RECOMPOSITION TERRITORIALE DE L’OFFRE DE SOINS : UN BILAN DÉCEVANT
 
@@ -5565,7 +5352,6 @@ Des décisions prises aujourd’hui dépendent la qualité, l’acces-sibilité,
 
 <!-- p. 224 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour formule ainsi les recommandations suivantes :
 
@@ -5580,7 +5366,6 @@ La Cour formule ainsi les recommandations suivantes :
 \21. permettre aux agences régionales de santé de décliner certains éléments des politiques conventionnelles au niveau régional dans un cadre défini au plan national et dans la limite d’une enveloppe financière prédéterminée.
 
 <!-- p. 225 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre VI
 
@@ -5591,7 +5376,6 @@ La Cour formule ainsi les recommandations suivantes :
 # une refonte nécessaire
 
 <!-- p. 227 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5613,7 +5397,6 @@ Pourtant, l’ambition que paraissait porter la création de la DGOS, du SGMAS e
 
 <!-- p. 228 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Une direction générale de l’offre de soins qui peine à remplir sa mission stratégique
 
@@ -5632,7 +5415,6 @@ La DGOS est donc la direction chargée de la régulation et de l’organisation 
 La DGOS a perdu une partie des prérogatives qui étaient celles de la DHOS pour intervenir dans l’organisation du système de soins. Surtout, elle n’exerce pas les missions nouvelles qui lui sont reconnues par le décret qui l’a constituée.
 
 <!-- p. 229 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5656,7 +5438,6 @@ En outre, pour les établissements, le rôle de la DGOS ne s’inscrit pas dans 
 
 <!-- p. 230 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Une intervention centrée sur l’encadrement des dépenses des
 
@@ -5679,7 +5460,6 @@ L’intervention de la DGOS est en revanche moins déterminante s’agissant des
 \253. Relevé de décisions du CNP du 11 octobre 2013.
 
 <!-- p. 231 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5707,7 +5487,6 @@ En principe, la DGOS, à l’instar des autres directions du ministère, doit s�
 
 <!-- p. 232 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 des dispositions du décret du 8 juillet 2010 relatif au pilotage national des ARS255 et du SGMAS qui en assure le secrétariat.
 
@@ -5726,7 +5505,6 @@ Comme la direction (DHOS) à laquelle elle a succédé, la DGOS n’a pas mis à
 \255. Le directeur général de l’offre de soins est l’un des 16 membres du CNP (cf. infra II).
 
 <!-- p. 233 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5744,7 +5522,6 @@ En matière d’amélioration des performances des établissements de santé, la
 
 <!-- p. 234 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Autorité de santé (HAS), qui émet des recommandations, manque de clarté. Bien que la DGOS comprenne une sous-direction de la performance, elle ne joue pas de rôle d’impulsion et de cohérence d’ensemble. Alors que l’évaluation et le renforcement de la performance doivent être au cœur de la recomposition de l’offre de soins, une configuration faisant intervenir sur des sujets proches trois structures publiques différentes n’est pas des plus lisibles pour les acteurs du système de soins et affaiblit l’impact potentiel de leurs travaux respectifs.
 
@@ -5763,7 +5540,6 @@ La confusion avec les attributions de la DGOS s’est même accrue, la CNAMTS ay
 Dans le même temps, la CNAMTS a développé en son sein une direction déléguée à la gestion et à l’organisation des soins (DDGOS), compétente sur l’ensemble du champ de l’offre de soins, qui compte désormais plus d’agents que la DGOS (286 emplois, exprimés en ETP, à fin novembre 2014, en augmentation continue ou presque depuis 2009). Il y a donc aujourd’hui deux directions de l’organisation des soins, l’une au
 
 <!-- p. 235 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5785,7 +5561,6 @@ La DSS et la DGOS ont en commun des attributions en matière de régulation fina
 
 <!-- p. 236 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En l’absence de texte clair, la répartition des dossiers résulte d’une pratique et d’une culture administratives qui placent la DGOS au second plan, y compris sur des sujets qui relèvent par essence de son champ d’intervention. Un exemple caractéristique est celui des PAERPA260. Le projet a été porté par la DSS alors qu’il relevait par nature de la DGOS et de la DGCS. C’est aussi le cas des protocoles de coopération médicale (visés par l’article 51 du code de la santé publique), où règne une confusion entre les interventions de la DSS et celles de la DGOS.
 
@@ -5802,7 +5577,6 @@ En outre, la compétence de la DGOS sur l’offre de soins dans le champ médico
 \260. Cf. infra II, B, voir encadré. 261. Voir chapitre V du présent rapport : vingt ans de recomposition territoriale de l’offre de soins : un bilan décevant, p. 185-216.
 
 <!-- p. 237 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5830,7 +5604,6 @@ Les professionnels libéraux de santé et en particulier le principal syndicat d
 
 <!-- p. 238 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Une gestion des ressources humaines pour partie irrégulière et inadaptée aux besoins en expertise
 
@@ -5845,7 +5618,6 @@ La DGOS avait lancé un plan stratégique en 2011-2013 pour améliorer l’adéq
 En réalité, le principal indicateur utilisé est celui du nombre de notes produites sur trois années : la DGOS estime qu’elle atteint un taux de réalisation très satisfaisant qui est de 85 %. Or, la performance d’une administration ne peut tant reposer sur la quantité de notes ou de circulaires produites, que sur sa capacité réelle à donner une portée stratégique à la mise en œuvre de ses attributions. À cet égard, la DGOS ne s’est pas dotée d’un dispositif qui permette de mesurer réellement 263. Régulièrement dénoncée par la Cour, cette situation a fait l’objet d’une première régularisation se traduisant par la signature de conventions et, pour les agents de catégorie A, par la mise en place de remboursements par l’État. 264 . Si les dispositions statutaires relatives à la fonction publique hospitalière prévoient le recours à des agents contractuels depuis la publication du décret n° 91-155 du 6 février 1986, leur mise à disposition est strictement réglementée. Le décret n° 2010-19 du 6 janvier 2010 prévoit une mise à disposition limitée aux seuls agents contractuels en CDI et énumère également la liste exhaustive des organismes d’accueil potentiels, dont l’administration centrale ne fait pas partie. Ainsi, les mises à disposition de contractuels de la fonction publique hospitalière sont irrégulières.
 
 <!-- p. 239 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5865,7 +5637,6 @@ La création des ARS imposait d’organiser les relations entre l’administrati
 
 <!-- p. 240 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le conseil national de pilotage des agences régionales de santé
 
@@ -5894,7 +5665,6 @@ Les textes fixant l’organisation et les attributions de la DGOS, du CNP et du 
 Trois types de pilotage seraient en principe nécessaires :
 
 <!-- p. 241 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5918,7 +5688,6 @@ La stratégie semble plutôt relever, aux termes du décret du 15 mars 2010 cré
 
 <!-- p. 242 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 prévoit qu’un comité stratégique « assiste le directeur général dans la définition des orientations stratégiques de l'offre de soins et suit leur mise en œuvre ». Présidé par le directeur général de l’offre de soins, il réunit les directeurs de l’ANAP, de l’ATIH et du CNG, un directeur général d’ARS et les membres de la direction générale désignés par le directeur général ainsi que, en tant que de besoin, le représentant de tout autre organisme concerné par l'offre de soins. Toutefois, ce comité n’a été réuni que deux fois depuis sa création268. Les comptes rendus de ses réunions font apparaître qu’elles étaient tournées vers la mise en œuvre de la stratégie interne de la DGOS, dans ses premiers mois de fonctionnement.
 
@@ -5935,7 +5704,6 @@ C’est la DSS qui, pourtant, n’a pas de compétence en matière de coordinati
 \268. Les deux réunions  ont eu lieu les 10 septembre 2010 et 15 mars 2011.
 
 <!-- p. 243 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -5961,7 +5729,6 @@ Toutefois, le terme générique d’« instruction » utilisé par la loi a ét�
 
 <!-- p. 244 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Certes, le CNP a assez vite distingué celles qui étaient signalées de celles qui ne l’étaient pas. En outre, le secrétaire général a proposé de distinguer quatre types d’instructions271 : les instructions de mise en œuvre d’une politique publique ; les guides pratiques ; les enquêtes visant à collecter des informations ; les instructions ponctuelles.
 
@@ -5984,7 +5751,6 @@ Enfin, il s’est avéré difficile de corréler comme prévu la révision annue
 \271. Réunion du CNP du 21 juin 2013.
 
 <!-- p. 245 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -6006,7 +5772,6 @@ Le système de pilotage prévu en 2010 a ainsi montré ses limites. Sa réforme 
 
 <!-- p. 246 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Une organisation générale à reconstruire
 
@@ -6025,7 +5790,6 @@ La composition du CNP est simultanément trop étroite. Afin de pallier leur abs
 L’élargissement de la composition du CNP aux directeurs généraux d’ARS permettrait de faire partager et d’impulser plus fortement la stratégie de l’offre de soins, de mieux calibrer la charge de travail induite par les instructions et de concentrer l’action sur les sujets essentiels. Il est d’autant plus nécessaire que le rôle des ARS s’étend (montée en puissance du FIR, dispositions du projet de loi portant modernisation de notre système de santé étendant les attributions des ARS à une déclinaison territoriale de la politique conventionnelle et à
 
 <!-- p. 247 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -6047,7 +5811,6 @@ Les attributions du secrétaire général, qui porte le titre de secrétaire gé
 
 <!-- p. 248 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 les directions régionales de la jeunesse, des sports et de la cohésion sociale et les directions départementales de la cohésion sociale, ainsi que les directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi co-pilotées avec le secrétaire général des ministères financiers.
 
@@ -6064,7 +5827,6 @@ Indépendamment de toute évolution du champ de compétence et du positionnement
 [^276]: 276 . Voir en ce sens le référé de la Cour au Premier ministre en date du 25 juillet 2014 sur les secrétaires généraux et secrétariats généraux de ministères, disponible sur www.ccomptes.fr, qui propose notamment, dans sa recommandation n°5, de « veiller, pour l’ensemble des fonctions de soutien, à la suppression des doublons entre les postes des secrétaires généraux et ceux des différentes directions chargées des politiques publiques ».
 
 <!-- p. 249 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -6086,7 +5848,6 @@ En outre, deux sous-directions en particulier apparaissent en difficulté au reg
 
 <!-- p. 250 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de négociation avec les professionnels libéraux et de prospective, pour les professionnels de ville comme pour les agents hospitaliers.
 
@@ -6107,7 +5868,6 @@ La question se pose de la réalité d’un pilotage stratégique par une instanc
 Néanmoins, cinq ans après la création des ARS, du SGMAS, du CNP et de la DGOS, force est de constater que la préparation et la mise en œuvre de la politique de santé et de l’offre de soins se heurtent à des difficultés de fonctionnement et d’organisation majeures.
 
 <!-- p. 251 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA STRATÉGIE ET LE PILOTAGE CENTRAL DE L’ORGANISATION DU SYSTÈME DE SOINS : UNE REFONTE NÉCESSAIRE
 
@@ -6127,7 +5887,6 @@ Ces principes appellent une restructuration de l’organisation du ministère de
 
 <!-- p. 252 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour améliorer l’efficacité de la politique de l’offre de soins et, partant, de la politique de santé, la Cour formule les recommandations suivantes :
 
@@ -6140,7 +5899,6 @@ Pour améliorer l’efficacité de la politique de l’offre de soins et, partan
 \25. recentrer la composition du comité national de pilotage des ARS, sous la présidence régulière du ministre de la santé, sur le secrétaire général, les directeurs du ministère les plus concernés (DGOS, DGCS, DGS et DSS), le directeur général de la CNAMTS et le directeur de la CNSA et l’élargir aux directeurs généraux des ARS.
 
 <!-- p. 253 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre VII
 
@@ -6149,7 +5907,6 @@ Pour améliorer l’efficacité de la politique de l’offre de soins et, partan
 # poursuivre activement
 
 <!-- p. 255 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6171,7 +5928,6 @@ Au regard de la problématique générale de la recomposition territoriale de l�
 
 <!-- p. 256 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Le renforcement des normes de fonctionnement : un effet restructurant lourd mais incomplet
 
@@ -6188,7 +5944,6 @@ Un seuil d’activité est fixé : les petites maternités réalisant moins de 3
 De nombreux établissements ont dû fermer leurs maternités, faute de pouvoir se mettre en conformité. Au total, le nombre de lits et celui des établissements ont baissé d’un tiers entre 1996 et 2012, alors que la natalité est un peu plus forte que dans les années 1990 et globalement stable depuis 2000 : les naissances se répartissent donc entre un nombre resserré d’établissements (544 en 2012), dont l’activité et la taille ont tendance à augmenter.
 
 <!-- p. 257 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6201,7 +5956,7 @@ Au total, 83 % des accouchements ont eu lieu, en 2012, dans des maternités en e
 Tableau n° 60 : répartition des accouchements par tranche d’activité
 
 <!-- tableau id=p257-t382 pages=257 -->
-des maternités
+- **Titre** : des maternités
 
 | Nombre d’accouchements | 2002 › Nombre d’établissements | 2002 › Accouchements | 2002 › % | 2012 › Nombre d’établissements | 2012 › Accouchements | 2012 › % | Variation du nombre d’accouchements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6213,9 +5968,9 @@ des maternités
 | 300-499 | 82 | 32 817 | 4 | 35 | 14 148 | 2 | -57 % |
 | <300 | 42 | 9 324 | 1,1 | 19 | 4 362 | 0,5 | -53 % |
 | Total | 681 | 787 005 | 100 | 544 | 816 211 | 100 | \+4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après SAE-(DREES), France entière.
+- **Source** : Cour des comptes d’après SAE-(DREES), France entière.
+<!-- /tableau -->
 
 Les évolutions diffèrent également en fonction des types et des statuts juridiques d’établissements.
 
@@ -6223,12 +5978,11 @@ La catégorie de maternités qui a connu une réduction du nombre d’établisse
 
 <!-- p. 258 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 61 : évolution du nombre d’accouchements selon le type
 
 <!-- tableau id=p258-t243 pages=258 -->
-d’autorisation
+- **Titre** : d’autorisation
 
 | Nombre d'accouchements | 2002 | % | 2012 | % | Écart | Variation 2012/2002 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6236,9 +5990,9 @@ d’autorisation
 | Maternité de type II | 308 536 | 39,2 % | 395 562 | 48,5 % | 87 026 | \+28,2 % |
 | Maternité de type I | 326 659 | 41,5 % | 219 990 | 27,0 % | -106 669 | -32,7 % |
 | Total | 787 005 | 100,0 % | 816 211 | 100,0 % | 29 206 | \+3,7 % |
-<!-- /tableau -->
 
-Source : SAE-(DREES), calculs Cour des comptes, France entière.
+- **Source** : SAE-(DREES), calculs Cour des comptes, France entière.
+<!-- /tableau -->
 
 L’évolution de la structuration de l’offre de soins accompagne un mouvement plus général vers des soins de plus en plus techniques et donc coûteux, notamment en maternités de type III quand ces dernières prennent en charge des accouchements normaux qui ne sont pas leur vocation et une médicalisation accrue de l’accouchement280.
 
@@ -6249,7 +6003,6 @@ La réduction du nombre de maternités n’a pas affecté la desserte du territo
 \280. Selon l’enquête nationale périnatale, la proportion de femmes dont le travail a été déclenché artificiellement est passée de 19,7 % à 22,7 % entre 2003 et 2010. Au cours de la même période, celle des accouchements avec péridurale ou rachianesthésie est passée de 74,9 % à 81,4 %. 281. La durée médiane reste de 17 minutes. 282. Études et Résultats n° 776, octobre 2011.
 
 <!-- p. 259 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6275,7 +6028,6 @@ De même, les grossesses gémellaires présentent un risque majoré de complicat
 
 <!-- p. 260 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 prématurées. Cependant, aucune règle formelle n’interdit ces naissances dans les maternités de type I, qui accueillent 13 % d’entre elles. Parmi les grossesses multiples (plus de deux enfants284), certes peu nombreuses, qui sont prises en charge en établissements de type I, le taux de mortalité est le triple de celui en maternités de type III. Pourtant, les grossesses multiples sont identifiées dès la première échographie prénatale, ce qui devrait permettre une orientation optimale.
 
@@ -6290,7 +6042,6 @@ Parmi les régions dont la situation a été examinée par les juridictions fina
 \284. Une grossesse multiple sur vingt s’accompagne du décès d’un enfant.
 
 <!-- p. 261 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6314,7 +6065,6 @@ Le principal outil mis en place pour veiller à la prise en charge globale et co
 
 <!-- p. 262 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’articulation effective entre maternités et professionnels de ville est quant à elle tributaire de l’offre disponible, laquelle connaît des disparités. Certaines maternités délèguent complètement à la ville leurs consultations, d’autres doivent les assumer intégralement faute de médecins libéraux.
 
@@ -6331,7 +6081,6 @@ Une étude de 2012286 menée sur un échantillon de 106 maternités au sujet des
 \285. Le taux de mortinatalité dans les maternités de type I était de 3,6 pour mille en 2002, 4,1 en 2008 et 4,3 en 2012. 286. C. Dupont, C. Deneux-Tharaux, Journal de gynécologie obstétrique et biologie de la reproduction, mai 2012.
 
 <!-- p. 263 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6355,7 +6104,6 @@ D’autre part, en deçà de 1 500 accouchements par an, les exigences sont iden
 
 <!-- p. 264 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Des normes appliquées seulement de manière partielle
 
@@ -6370,7 +6118,6 @@ Deux traits caractérisent ces difficultés. Tout d’abord, elles ont un caract
 [^288]: 288 . Centre national de gestion des praticiens hospitaliers et des personnels de direction de la fonction hospitalière.
 
 <!-- p. 265 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6379,7 +6126,7 @@ LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 Tableau n° 62 :  équipes soignantes suivant la taille des maternités en
 
 <!-- tableau id=p265-t213 pages=265 -->
-2010
+- **Titre** : 2010
 
 |  | < 500 accouchements |  | 1 000 à | 1 500 à | > 1 999 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6391,9 +6138,9 @@ Tableau n° 62 :  équipes soignantes suivant la taille des maternités en
 | Anesthésiste-réanimateur |  |  |  |  |  |  |
 | › dans le secteur de naissance dans l'établissement | 10 % | 16 % | 24 % | 47 % | 87 % | 39 % |
 |  | 24 % | 39 % | 52 % | 50 % | 13 % | 35 % |
-<!-- /tableau -->
 
-Source : enquête nationale périnatale 2010.
+- **Source** : enquête nationale périnatale 2010.
+<!-- /tableau -->
 
 Dans des conditions conformes aux qualifications requises, le partage des tâches entre médecins et sages-femmes évolue vers une plus large délégation à ces dernières pour les accouchements normaux, même s’il s’agit là souvent d’ajustements contraints aux circonstances. Cependant, cette évolution n’est pas suffisante pour assurer la correcte application des normes de personnel.
 
@@ -6405,7 +6152,6 @@ Le recours abondant à l’intérim et aux emplois contractuels, très coûteux 
 
 <!-- p. 266 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les établissements tentent aussi de renforcer leur attractivité en recourant soit à des majorations de rémunération en application de dispositions légales (postes prioritaires dotés de primes, contrats d’engagement de service public proposés aux internes), qui se révèlent peu incitatives pour les professions de la naissance, soit, fréquemment, par des accommodements avec les règles, notamment celles relatives à la rétribution des gardes et astreintes ou à l’exercice libéral à l’hôpital.
 
@@ -6420,7 +6166,6 @@ On ne peut que constater une forme de tolérance à l’égard des défauts de r
 \289. Olivier Véran, député de l’Isère, rapport devant la commission des affaires sociales de l’Assemblée nationale, Hôpital cherche médecins, coûte que coûte, décembre 2013.
 
 <!-- p. 267 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6442,7 +6187,6 @@ Les déficits peuvent être très importants : ils dépassent parfois le montant
 
 <!-- p. 268 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 l’hospitalisation privée, 58 % des maternités en clinique de type I connaissaient une situation très fragile en 2012. Le caractère déficitaire des maternités a pu être supporté par le passé par les cliniques privées dans le but de fidéliser une patientèle de proximité. Cette stratégie a été délaissée dans les dernières années et les nombreux regroupements d’établissements privés ont été accompagnés d’un désengagement de l’activité obstétrique.
 
@@ -6461,7 +6205,6 @@ Les normes d’effectifs s’élevant avec le volume d’activité non pas régu
 La tarification des actes réalisés dans les maternités ne tient pas compte de ces effets de seuil. Elle est ainsi décalée par rapport à la réalité des coûts.
 
 <!-- p. 269 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6479,7 +6222,6 @@ Pour autant, la solution ne saurait consister en un relèvement général des ta
 
 <!-- p. 270 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Une efficience limitée
 
@@ -6494,7 +6236,7 @@ Un tiers des maternités ont des taux d’occupation inférieurs à 60 %. Le tau
 Tableau n° 63 : répartition des maternités selon les taux d’occupation
 
 <!-- tableau id=p270-t446 pages=270 -->
-moyens en obstétrique en 2012
+- **Titre** : moyens en obstétrique en 2012
 
 |  | Taux d’occupation moyen | Répartition des maternités | Répartition des maternités › ≤ 60 % | Répartition des maternités › > 60 % et < 80 % | Répartition des maternités › ≥ 80 % |
 | --- | --- | --- | --- | --- | --- |
@@ -6502,14 +6244,13 @@ moyens en obstétrique en 2012
 | › Type II | 72,2 % |  | 15,7 % | 57,4 % | 26,9 % |
 | › Type III | 84,1 % |  | 0,0 % | 37,9 % | 62,1 % |
 | › Tous établissements | 70,2 % |  | 33,5 % | 43,2 % | 23,3 % |
-<!-- /tableau -->
 
-Source : données DREES, calculs Cour.
+- **Source** : données DREES, calculs Cour.
+<!-- /tableau -->
 
 Au regard du volume d’activité, les plus petits services ont des taux particulièrement faibles (26,9 % pour ceux réalisant moins de 300 accouchements, 46 % entre 300 et 500 accouchements). Il est vrai que le minimum de 15 lits imposé aux services d’obstétrique depuis 1998, bien que très loin d’être systématiquement respecté, contribue parfois à cette sous-occupation. Un faible taux peut du reste aussi bien découler d’un surdimensionnement de la structure que d’une activité faible dans l’absolu : dans les deux cas, il y a inadéquation entre activité et ressources mobilisées et coûts de fonctionnement excessifs par rapport aux besoins.
 
 <!-- p. 271 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6547,7 +6288,6 @@ Plusieurs pistes d’amélioration existent. La tarification actuelle n’encour
 
 <!-- p. 272 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Des réorganisations inéluctables qui requièrent un pilotage effectif de l’offre de soins
 
@@ -6564,7 +6304,6 @@ Le risque est patent d’une série de fermetures brutales ou de réorientations
 \294. Cinq ARS prévoient un nombre significatif de fermetures, quand quatre autres n’excluent pas, au contraire, une augmentation. 295 . Dans quatre régions, la fourchette varie entre une augmentation et une diminution de l’offre de maternités.
 
 <!-- p. 273 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6584,7 +6323,6 @@ S’il est jugé souhaitable que de petites maternités soient maintenues lorsqu
 
 <!-- p. 274 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -6599,7 +6337,6 @@ En l’état, cette recomposition aboutit à un maillage rendu fragile par des d
 Cette situation appelle les pouvoirs publics à se départir de leur attentisme, qui revient trop souvent à attendre des accidents graves pour engager des restructurations ponctuelles, pour engager une politique active de pilotage de l’offre. Une nouvelle étape de recomposition du réseau des maternités est inévitable et nécessaire, mais elle risque de se traduire par des ajustements mal maîtrisés, au détriment notamment de certaines zones fragiles si n’est pas saisie l’opportunité de mettre en place un dispositif pérenne, cohérent et efficient. Elle doit faire l’objet d’un pilotage attentif selon une logique comparable, fondée sur des impératifs de sécurité et sur l’objectif de redresser les indicateurs de santé publique en matière de périnatalité.
 
 <!-- p. 275 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MATERNITÉS : UNE RÉORGANISATION À POURSUIVRE ACTIVEMENT
 
@@ -6618,7 +6355,6 @@ La Cour formule les recommandations suivantes :
 \30. réduire la durée moyenne de séjour grâce notamment à un meilleur accompagnement du retour à domicile des mères et mettre fin à la sous-occupation des maternités en supprimant les lits inutiles et les moyens qui y sont affectés.
 
 <!-- p. 277 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre VIII
 
@@ -6629,7 +6365,6 @@ La Cour formule les recommandations suivantes :
 # de soins
 
 <!-- p. 279 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -6647,7 +6382,6 @@ Dans le prolongement des travaux qu’elle a consacrés à la place des établis
 
 <!-- p. 280 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Elle a constaté que sa spécificité restait marquée, mais s’atténuait sous l’effet notamment de la généralisation par les plans cancer successifs des pratiques dont les CLCC avaient été les initiateurs (I). Les fragilités de nombreux centres posent la question de leur avenir et nécessitent de mettre en place des coopérations plus larges et plus abouties (II).
 
@@ -6668,7 +6402,6 @@ En termes d’activité, les CLCC représentent une part nettement plus importan
 [^301]: 301 Trois plans cancer sont intervenus (2003-2007, 2009-2013 et 2014-2019). Il n’a pas été établi de bilan chiffré du premier plan. Le coût de l’exécution du deuxième plan cancer est estimé à 1,2 Md€ et le montant prévisionnel du troisième plan atteint 1,5 Md€. 302. Il s’agit du nombre de personnes prises en charge au titre d’un cancer. 303. Un patient peut être pris en charge dans plusieurs établissements.
 
 <!-- p. 281 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -6716,7 +6449,6 @@ Dans la plupart des régions qui comptent un ou plusieurs CLCC et CHU, le cumul 
 
 <!-- p. 282 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cartes n°s 7 et 8 : répartition régionale de l’activité de cancérologie (en nombre d’hospitalisations) réalisée par les CLCC et les CHU
 
@@ -6727,7 +6459,6 @@ Une forte concurrence en Île-de-France
 En Île-de-France, 147 structures disposent d’une autorisation d’activité de traitement du cancer : deux CLCC (l’Institut Curie et l’Institut Gustave Roussy – IGR-), l’Assistance publique-Hôpitaux de Paris (AP-HP) sur 21 sites, 34 centres hospitaliers généraux, 11 établissements privés non lucratifs et 79 établissements privés lucratifs. L’offre de soins oncologiques repose ainsi sur quelques grands établissements et sur un grand nombre de petits établissements avec des activités parfois isolées. Les deux CLCC assurent 22,7 % de l’activité régionale de cancérologie, l’AP-HP en réalisant pour sa part 32,2 %.
 
 <!-- p. 283 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -6765,7 +6496,6 @@ En 2013, le centre Léon Bérard de Lyon disposait du nombre le plus élevé de 
 
 <!-- p. 284 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 places), tandis que les centres de taille moyenne (comme Nancy ou Bordeaux) comptaient 180 à 190 lits et places.
 
@@ -6784,7 +6514,6 @@ Les CLCC interviennent aussi de manière significative pour les cancers des voie
 [^307]: 307 . Unicancer, qui a pour objet de représenter les intérêts des centres, est un groupement de coopération sanitaire de moyens, qui réunit depuis 2011 les CLCC et la Fédération nationale des centres de lutte contre le cancer (FNCLCC), cette dernière agissant en tant qu’organisme patronal pour la négociation de la convention collective. 308. La sénologie est l’étude des anomalies du sein. 309. Les données relatives au positionnement des CLCC et des autres catégories d’établissements dans l’offre de soins oncologiques ont été établies par l’INCa et par l’Agence technique de l'information sur l'hospitalisation (ATIH).
 
 <!-- p. 285 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -6795,7 +6524,7 @@ l’activité nationale)310. Les centres sont également des établissements de 
 Tableau n° 64 : part des CLCC dans l’activité nationale pour certains
 
 <!-- tableau id=p285-t256 pages=285 -->
-cancers rares
+- **Titre** : cancers rares
 
 | Zone du corps | Nombre d'hospitalisations pour cancer en 2013 | Part de l'activité nationale en % en 2013 |
 | --- | --- | --- |
@@ -6803,9 +6532,9 @@ cancers rares
 | Tissus mous | 25 144 | 50,1 |
 | Os | 12 161 | 40,0 |
 | Système nerveux | 50 538 | 32,8 |
-<!-- /tableau -->
 
-Source :  INCa.
+- **Source** : INCa.
+<!-- /tableau -->
 
 En revanche, pour certaines tumeurs, les CLCC ont une activité très en retrait. Ainsi, alors que le cancer de la prostate constitue le premier cancer chez l’homme, il est marginalement pris en charge par les CLCC, la chirurgie prostatique étant principalement réalisée dans les services spécialisés en urologie des établissements privés ou publics. De même, seuls les centres de Marseille, Rouen et Villejuif exercent une activité d’hématologie. Le fait que les CLCC n’interviennent pas dans la prise en charge de certains cancers résulte généralement soit de choix anciens de spécialisation, soit de décisions de répartition d’activité avec les CHU.
 
@@ -6817,7 +6546,6 @@ Les CLCC sont historiquement orientés vers la radiothérapie, mode de traitemen
 
 <!-- p. 286 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ils disposaient de 114 appareils de radiothérapie sur un parc total national de 479 appareils (soit près d’un quart)312.
 
@@ -6834,7 +6562,6 @@ Le premier plan cancer a prévu la mise en place de pôles régionaux de cancér
 Les CLCC jouent un rôle souvent déterminant dans la mise en œuvre de ces orientations. Ainsi, le siège de huit réseaux régionaux de cancérologie315 sur 25 est implanté dans un CLCC. Certains centres portent des réseaux spécifiques d’organisation des prises en charge pour 312. Sur un parc de 479 appareils de traitement de radiothérapie en 2013, les CHU disposaient de 73 appareils, les CH de 74 appareils, tandis que le secteur privé était équipé de 197 appareils, dont 189 dans les cabinets libéraux (INCa). 313. Ce volume d’équipements représente 4 % des scanners, 3 % des IRM et 19 % des Tep-scan installés dans l’ensemble des établissements publics et privés. 314. Le pôle régional est constitué d’établissements de santé qui exercent, en sus de leurs activités de soins standards, des missions régionales hautement spécialisées, de recours et d’expertise, de recherche clinique et d’innovation. 315 . Il s’agit des régions Alsace, Aquitaine, Auvergne, Bourgogne, Bretagne, Lorraine, Midi-Pyrénées et Rhône-Alpes. Le réseau régional de cancérologie (RRC) a un rôle de coordination de l’ensemble des opérateurs, avec pour objectifs l’amélioration de la qualité des pratiques, du partage d’expériences et de la communication des données médicales du patient.
 
 <!-- p. 287 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -6856,7 +6583,6 @@ Malgré leur statut privé, l’État joue un rôle majeur dans leur gouvernance
 
 <!-- p. 288 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Une prise en charge pluridisciplinaire et innovante
 
@@ -6867,7 +6593,6 @@ Les CLCC ont été à l’origine d’innovations organisationnelles importantes
 \319. L’un des programmes de recherche de l’Institut Curie initié en 2011 a pour objet de concevoir des vaccins thérapeutiques pour apprendre aux cellules immunitaires à engager le combat contre des cellules cancéreuses en épargnant les cellules saines. Des prototypes de vaccins sont à l’étude pour les cancers du poumon et de l’ovaire. 320. Les soins de support sont l'ensemble des soins et soutiens nécessaires aux personnes malades. Il s’agit notamment de la prise en compte de la douleur, de la fatigue, les problèmes nutritionnels, des troubles digestifs… Ils concernent aussi les difficultés sociales, la souffrance psychique, les perturbations de l'image corporelle et l'accompagnement de la fin de vie (soins palliatifs). 321 . L’Institut Curie et le centre Antoine Lacassagne (Nice) disposent de la protonthérapie, équipement de radiothérapie de haute précision permettant notamment de traiter des tumeurs localisées de l’œil ou du cerveau, tout en limitant les impacts sur les organes sains ou critiques, sensibles aux radiations.
 
 <!-- p. 289 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -6889,7 +6614,6 @@ Les CLCC réunissent en leur sein non seulement des activités de soins, mais au
 
 <!-- p. 290 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 accueille 14 unités mixtes de recherche regroupant 90 équipes associées au CNRS, à l’INSERM et aux universités d’Île-de-France325.
 
@@ -6922,7 +6646,6 @@ Employant 39 % du nombre total de personnels affectés à la recherche clinique 
 \325. En 2013, sur 1 107 personnes (dont 406 chercheurs) travaillant au centre de recherche de l’Institut Curie, 443 étaient employées par le CNRS, l’INSERM et les universités. Sur les 187 chercheurs en contrat à durée indéterminée du centre, seuls deux étaient directement salariés de l’Institut. 326. La recherche clinique est une recherche effectuée chez l'être humain qui vise à améliorer la prise en charge et le traitement de la maladie. Dans ce cadre, des essais cliniques sont pratiqués sur des patients.
 
 <!-- p. 291 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -6946,7 +6669,6 @@ Elle conduit certains CHU, comme notamment l’AP-HP depuis avril 2014, à réor
 
 <!-- p. 292 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Une spécificité progressivement moins marquée sous l’effet des plans cancer
 
@@ -6967,7 +6689,6 @@ Depuis 2009 et conformément à deux décrets du 21 mars 2007 et à un arrêté 
 \328. Cour des comptes, Rapport public thématique : La mise en œuvre du Plan cancer, p. 104-105, juin 2008, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 293 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -6989,7 +6710,6 @@ Ont ainsi été diffusés à l’ensemble des établissements de santé dès le 
 
 <!-- p. 294 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 dans les CLCC antérieurement au deuxième plan qui en a fait l’une de ses principales orientations. Par ailleurs, la réduction des délais de diagnostic a fait l’objet d’expérimentations dans les CLCC bien avant qu’elle ne soit portée comme un objectif du troisième plan cancer.
 
@@ -7010,7 +6730,6 @@ Un nombre croissant de centres connaît une situation déficitaire : alors que 6
 \330. Le centre de Lyon a dégagé le déficit le plus important (-4,9 M€), suivi de ceux de Toulouse (-2,8 M€) et de Nancy (-2,4 M€). 331. Les centres de Dijon, de Montpellier et de Rennes.
 
 <!-- p. 295 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -7019,7 +6738,7 @@ LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L�
 Tableau n° 65 : évolution des résultats des CLCC
 
 <!-- tableau id=p295-t201 pages=295 -->
-En M€
+- **Titre** : En M€
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7041,7 +6760,6 @@ Par ailleurs, les dotations versées par les ARS aux CLCC au titre des missions 
 
 <!-- p. 296 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les ressources issues de la générosité publique
 
@@ -7060,7 +6778,6 @@ Au cours des opérations de rapprochement entre le CLCC et le CHU de Toulouse, u
 \333. Article L. 6162-2 du code de la santé publique. 334. Cour des comptes, Rapport sur un organisme bénéficiant de dons : L’Institut Curie, février 2015, disponible sur www.ccomptes.fr. 335. Le personnel médical représente un coût annuel moyen chargé de 150 600 € par an dans les CLCC contre 111 000 € dans les CHU et le personnel non médical un coût de 52 700 € contre 44 123 € dans les CHU (Unicancer, rapport « bilan et perspectives 2011-2013 » et ATIH, « Analyse des bilans sociaux des établissements publics de santé à fin 2012 », janvier 2014).
 
 <!-- p. 297 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -7080,7 +6797,6 @@ La fédération Unicancer envisage une révision sur certains points de la conve
 
 <!-- p. 298 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les évolutions tarifaires en cancérologie
 
@@ -7099,7 +6815,6 @@ La situation financière des CLCC et la taille réduite d’un grand nombre d’
 Sous l’impulsion de la fédération Unicancer, un mouvement de rapprochements entre CLCC s’amplifie. Cependant, dans plusieurs cas, les évolutions les plus pertinentes pourraient prendre la forme de fusions, non tant entre des CLCC, qu’entre des CLCC et des CHU.
 
 <!-- p. 299 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -7123,7 +6838,6 @@ Une deuxième fusion a été opérée en janvier 2011 entre les centres d’Ange
 
 <!-- p. 300 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 l’autre maintenus même si leur faible éloignement aurait pu poser la question d’un regroupement géographique, au moment en particulier où le CHU de Nantes est engagé dans une importante opération de relocalisation et de reconstruction qui amènera le CLCC à se réimplanter à son immédiate proximité. Dès 2012, l’ICO est devenu le premier CLCC de province en termes de nombre de patients atteints d’un cancer (9 897 en 2013). À égalité avec l’Institut Curie, il possède désormais le plus important parc d’équipements de radiothérapie. En outre, il présente le taux le plus élevé de chirurgie ambulatoire du sein parmi les CLCC et se classe au 4ème rang en volume d’essais cliniques.
 
@@ -7134,7 +6848,6 @@ Cependant, des fusions juridiques sans réduction du nombre de sites souvent sit
 \339. Sept cancéropôles régionaux ou interrégionaux mis en place par les ministères chargés de la santé et de la recherche visent à coordonner la recherche en cancérologie en décloisonnant secteurs et disciplines. Ils facilitent l'émergence de réseaux de recherche multidisciplinaires en rassemblant les communautés scientifique, clinique, industrielle des établissements de santé et des centres de recherche.
 
 <!-- p. 301 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -7160,7 +6873,6 @@ Ce type de démarche à l’initiative des CLCC ou sous l’impulsion des ARS ve
 
 <!-- p. 302 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Plus substantiellement, le partenariat des CLCC avec des établissements publics ou privés à l’activité complémentaire peut leur permettre de compenser leur spécialisation dans le cancer du sein. Les centres peuvent ainsi augmenter leur activité en prenant en charge des patients adressés par les établissements partenaires pour un diagnostic d’imagerie, un traitement de radiothérapie ou une consultation auprès d’un spécialiste. En contrepartie, ils orientent leurs patients vers des établissements partenaires afin de les faire bénéficier de prises en charge pour lesquelles ils ne détiennent pas d’autorisation.
 
@@ -7175,7 +6887,6 @@ La quasi-totalité des CLCC (14 sur 18) est pourtant située sur le même site o
 \341. L’article 15 de la loi du 10 août 2007 relative aux libertés et responsabilités des universités, issu d’un amendement législatif, qui prévoit la conclusion d’une convention constitutive de centre hospitalier et universitaire entre l’unité de formation et de recherche de médecine, le centre hospitalier régional et le CLCC est inégalement appliqué ; seuls l’Institut Gustave Roussy, les CLCC de Rennes et de Toulouse et l’Institut de cancérologie de Lorraine ont pu à ce jour signer une telle convention. 342. Seuls l’Institut Gustave Roussy, l’Institut Curie et le CLCC de Montpellier ne sont pas situés à proximité immédiate d’un CHU. Pour sa part, l’Institut Paoli-Calmettes est proche de l’un des sites de l’Assistance publique- Hôpitaux de Marseille, mais ce dernier n’a pas d’activité en cancérologie.
 
 <!-- p. 303 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -7195,7 +6906,6 @@ L’engagement des CLCC et des CHU dans des coopérations plus intégrées appar
 
 <!-- p. 304 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au-delà, la question ne saurait être éludée d’un rapprochement organique entre certains CHU et CLCC, notamment, mais non exclusivement quand l’isolement géographique des CLCC rend en réalité difficilement envisageable leur rapprochement avec d’autres centres.
 
@@ -7212,7 +6922,6 @@ Le modèle de prise en charge global et pluridisciplinaire des CLCC qui fonde le
 \343. Caen, Reims, Strasbourg et Nancy s’agissant des CHU situés à proximité de CLCC.
 
 <!-- p. 305 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES CENTRES DE LUTTE CONTRE LE CANCER : UN POSITIONNEMENT À REDÉFINIR DANS L’OFFRE DE SOINS
 
@@ -7233,12 +6942,10 @@ La Cour formule les recommandations suivantes :
 \32. examiner les possibilités de fusion entre CLCC, et de coopération renforcée avec les CHU n’excluant pas la fusion avec ces derniers, notamment ceux faisant l’objet d’opérations de restructuration immobilière.
 
 <!-- p. 307 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # B – La maîtrise de dépenses à fort dynamisme
 
 <!-- p. 309 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre IX
 
@@ -7253,7 +6960,6 @@ La Cour formule les recommandations suivantes :
 # sans délai
 
 <!-- p. 311 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7275,7 +6981,6 @@ La Cour a constaté que les dépenses continuaient à croître à un rythme trè
 
 <!-- p. 312 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Des dépenses en forte augmentation, dont les déterminants sont insuffisamment analysés
 
@@ -7294,7 +6999,6 @@ Les actes des masseurs-kinésithérapeutes relèvent de trois lettres-clés : AM
 \346. Comptes nationaux de la santé 2013, DREES, collection études et statistiques, édition 2014. La consommation de soins et biens médicaux, retracée dans les comptes annuels de la santé, porte sur la totalité de la dépense : assurance maladie obligatoire de base, assurance complémentaire santé et sommes restant à la charge des assurés.
 
 <!-- p. 313 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7317,7 +7021,7 @@ Tableau n° 66 :  remboursement des actes des auxiliaires médicaux
 exerçant à titre libéral par l’assurance maladie (2000-2014)
 
 <!-- tableau id=p313-t403 pages=313 -->
-En M€
+- **Titre** : En M€
 
 |  | 2000 | 2005 | 2010 | 2013 | 2014 | TCAM* 2000-2014 euros courants | TCAM* 2000-2014 euros constants |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7333,7 +7037,6 @@ La hausse des remboursements des actes d’auxiliaires médicaux est de fait tr�
 
 <!-- p. 314 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Graphique n° 24 : évolution comparée des remboursements des actes des
 
@@ -7362,7 +7065,6 @@ Les remboursements d’actes infirmiers et de masso-kinésithérapie représente
 Les seuls soins infirmiers en représentent 59 % et constituent, avec 6,4 Md€ en 2014, le premier poste de dépenses. Ces remboursements ont été multipliés par 2,7 depuis 2000, selon un taux de progression annuel moyen de 6,6 % en euros constants. Les actes médico-infirmiers (AMI) représentent 40 % des honoraires et les actes infirmiers de soins (AIS) 35 %, ces derniers augmentant plus vite sur la période récente. Le solde est essentiellement constitué des frais de déplacement (indemnités forfaitaires de déplacement et indemnités kilométriques).
 
 <!-- p. 315 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7414,7 +7116,6 @@ Aux termes de la convention nationale des masseurs-kinésithérapeutes, les dép
 
 <!-- p. 316 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - L’augmentation du nombre d’actes : la cause première de la progression des dépenses
 
@@ -7433,7 +7134,6 @@ L’effet volume lié à l’augmentation du nombre d’actes constitue le princ
 \347. La décomposition entre effet volume et effet prix n’est pas effectuée pour les années antérieures et ne peut donc être retracée depuis 2000.
 
 <!-- p. 317 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7451,7 +7151,6 @@ Après une première revalorisation en 2002, les infirmiers ont bénéficié de 
 
 <!-- p. 318 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La valeur des lettres-clés des masseurs-kinésithérapeutes avait été abaissée en 2000, puis a retrouvé en 2002 son niveau antérieur. La profession a bénéficié sur la période récente de deux vagues de revalorisation : en 2007, par la révision du coefficient d’actes majeurs, relatifs aux rééducations des conséquences d’affections orthopédiques et rhumatologiques350 ; en 2012, par l’augmentation de la valeur des lettres-clés AMK, AMC et AMS, ainsi que de l’IFD. L’effet prix a été plus marqué que l’effet volume dans la consommation de soins de masso-kinésithérapie en 2012 et en 2013.
 
@@ -7466,7 +7165,6 @@ En 2013, le revenu moyen estimé par la CNAMTS des infirmiers ressort à 52 022 
 \350. La méthode retenue dans les comptes nationaux de la santé établis par la DREES minore l’effet prix, dans la mesure où les incidences de la hausse du nombre de coefficients afférents à une lettre clé de nomenclature générale des actes professionnels (NGAP) sont prises en compte dans les effets volume et non dans les effets prix, alors que la hausse du nombre de coefficients aboutit à une augmentation du prix des actes concernés indépendamment de l’évolution de leur nombre. 351. Données DGFiP. Les résultats fiscaux correspondent à la différence entre les bénéfices et les déficits fiscaux, déterminés après déduction des charges.
 
 <!-- p. 319 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7477,15 +7175,15 @@ LIBÉRAL : UNE PROGRESSION NON MAÎTRISÉE, DES MESURES DE RÉGULATION À PRENDR
 Tableau n° 67 :  évolution des revenus annuels moyens
 
 <!-- tableau id=p319-t201 pages=319 -->
-En euros constants
+- **Titre** : En euros constants
 
 |  | 2000 | 2007 | 2013 | TCAM (2013/2000) | TCAM (2013/2007) |
 | --- | --- | --- | --- | --- | --- |
 | Infirmiers | 30 517 | 44 142 | 52 022 | \+2,9 % | \+1,3 % |
 | Masseurs-kinésithérapeutes | 31 123 | 41 243 | 42 428 | \+0,9 % | -1,3 % |
-<!-- /tableau -->
 
-Source :  CNAMTS.
+- **Source** : CNAMTS.
+<!-- /tableau -->
 
 Entre 2000 et 2013, le revenu net moyen des infirmiers, calculé par la CNAMTS, a progressé de 46 % en euros constants, soit une augmentation de 2,9 % en moyenne annuelle, qui se ralentit sur la période 2007-2013. Celui des masseurs-kinésithérapeutes a augmenté de 12 % en euros constants, soit une progression de 0,9 % en moyenne annuelle, qui recouvre cependant une baisse sur  la période 2007-2013.
 
@@ -7495,12 +7193,11 @@ L’amplitude qui peut être observée dans la distribution des revenus relativi
 
 <!-- p. 320 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 68 : répartition par décile des résultats fiscaux (BNC) des
 
 <!-- tableau id=p320-t211 pages=320 -->
-infirmiers exerçant à titre libéral (2012)
+- **Titre** : infirmiers exerçant à titre libéral (2012)
 
 | Tranche de résultats fiscaux | Montant des résultats fiscaux (en M€) | Revenu moyen par professionnel (en €) |
 | --- | --- | --- |
@@ -7515,14 +7212,14 @@ infirmiers exerçant à titre libéral (2012)
 | De 58 706 € à 72 931 € | 469,7 | 65 001,38 |
 | De 72 932 € à 451 020 € | 699,9 | 96 845,16 |
 | Moyenne |  | 42 149,69 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données de la DGFiP.
+- **Source** : Cour des comptes, d’après des données de la DGFiP.
+<!-- /tableau -->
 
 Tableau n° 69 :  répartition par décile des résultats fiscaux (BNC) des
 
 <!-- tableau id=p320-t447 pages=320 -->
-masseurs-kinésithérapeutes exerçant à titre libéral (2012)
+- **Titre** : masseurs-kinésithérapeutes exerçant à titre libéral (2012)
 
 | Tranche de résultats fiscaux | Montant des résultats fiscaux (en M€) | Revenu moyen par professionnel (en €) |
 | --- | --- | --- |
@@ -7537,14 +7234,13 @@ masseurs-kinésithérapeutes exerçant à titre libéral (2012)
 | De 57 003 € à 71 326 € | 339,5 | 63 469,81 |
 | De 71 327 € à 496 566 € | 492,8 | 92 146,60 |
 | Moyenne |  | 40 014,21 |
-<!-- /tableau -->
 
-Source :   Cour des comptes, d’après des données de la DGFiP.
+- **Source** : Cour des comptes, d’après des données de la DGFiP.
+<!-- /tableau -->
 
 Par comparaison, la rémunération moyenne en établissement public de santé s’élevait en 2013 à 30 395 € pour les infirmiers et à 29 224 € pour les masseurs-kinésithérapeutes.
 
 <!-- p. 321 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7566,7 +7262,6 @@ L’augmentation de la population française, y compris de sa compo-sante la plu
 
 <!-- p. 322 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Graphique n° 27 : évolution comparée du nombre d’actes des auxiliaires médicaux et de la population (2005-2014)
 
@@ -7601,7 +7296,6 @@ Le recours aux soins s’intensifie certes avec l’âge. C’est notamment vrai
 \356. CNAMTS, Rapport sur les charges et produits de l’assurance maladie pour 2014, p. 114-122, juillet 2013.
 
 <!-- p. 323 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7618,36 +7312,35 @@ Ces explications sont beaucoup moins probantes pour les masseurs-kinésithérape
 Tableau n° 70 :  répartition par classe d’âge de la patientèle en 2013
 
 <!-- tableau id=p323-t576 pages=323 -->
-En %
+- **Titre** : En %
 
 |  | 0-15 ans | 16-59 ans | 60-69 ans | 70 ans et plus |
 | --- | --- | --- | --- | --- |
 | Infirmiers | 2,7 | 36,7 | 18,3 | 42,3 |
 | Masseurs-kinésithérapeutes | 9,4 | 50,8 | 14,7 | 25,0 |
-<!-- /tableau -->
 
-Source :  SNIR-PS 2013 - Tous régimes, France métropolitaine.
+- **Source** : SNIR-PS 2013 - Tous régimes, France métropolitaine.
+<!-- /tableau -->
 
 [^357]: 357 . La prescription de masso-kinésithérapie par les médecins généralistes et rhumatologues libéraux, rapport d’étude pour la DREES et l’ONDPS, Plein sens, décembre 2009.
 
 <!-- p. 324 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant des maladies chroniques, la part des prises en charge à 100 % au titre des ALD pèse très fortement dans les dépenses, plus particulièrement pour les soins infirmiers, pour lesquels elle représente 90 % du total. Toutefois, si le nombre de patients pour lesquels l’assurance maladie reconnaît une affection de longue durée a augmenté358, la structure de remboursement, au regard de la part des prises en charge à 100 % des actes infirmiers et de masso-kinésithérapie, est restée stable dans le temps, ce qui suggère que l’augmentation du nombre de patients en ALD accompagne la dynamique de la dépense, mais n’en constitue pas le seul facteur explicatif. En tout état de cause, aucune étude n’a mesuré à ce jour l’intensité de la charge en soins paramédicaux,liée aux affections de longue durée.
 
 Tableau n° 71 : part des prises en charge à 100 % (ALD et autres
 
 <!-- tableau id=p324-t357 pages=324 -->
-motifs) dans les dépenses remboursées par l’assurance maladie
+- **Titre** : motifs) dans les dépenses remboursées par l’assurance maladie
 
 |  | 2000 | 2005 | 2010 | 2013 |
 | --- | --- | --- | --- | --- |
 | Infirmiers libéraux | 89,5 % | 90,3 % | 89,9 % | 89,7 % |
 | › Masseurs-kinésithérapeutes libéraux | 64,1 % | 60,1 % | 60,4 % | 60,6 % |
-<!-- /tableau -->
 
-Source :   montants remboursés de 2000 à fin août 2014 -date de liquidation régime général y compris SLM y compris frais de déplacement.
+- **Source** : montants remboursés de 2000 à fin août 2014 -date de liquidation régime général y compris SLM y compris frais de déplacement.
+<!-- /tableau -->
 
 D’autres explications à la forte hausse des dépenses remboursées sont ainsi à rechercher dans l’organisation de l’offre de soins.
 
@@ -7658,7 +7351,6 @@ Au 1er janvier 2014, les infirmiers et les masseurs-kinésithérapeutes constitu
 [^358]: 358 . Le nombre de patients en ALD relevant du régime général est passé de 6,7 millions en 2004 à 9,7 millions en 2013. 359. Dans les développements de ce chapitre, les données relatives à la démographie des infirmiers et des masseurs-kinésithérapeutes sont issues des statistiques publiées annuellement par la DREES à partir de l’exploitation de fichiers corrigés du répertoire Adeli. Elles portent sur les auxiliaires médicaux ayant une activité libérale exclusive ou mixte (libérale et salariée) occupés, ce qui exclut les bénévoles et les personnes en recherche d’emploi.
 
 <!-- p. 325 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7706,7 +7398,6 @@ Mise en œuvre depuis 1981 pour les masseurs-kinésithérapeutes et 1983 pour le
 
 <!-- p. 326 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 du passage aux 35 heures des établissements de santé, puis il s’est pratiquement stabilisé au niveau très élevé alors atteint, progressant de 0,3 % par an depuis lors.
 
@@ -7751,7 +7442,6 @@ Source :  DREES, enquête Écoles, 2012.
 \362. Selon les chiffres communiqués par l’ordre des masseurs-kinésithérapeutes : en 2014, 755 primo-installations dont 220 personnes ayant des diplômes obtenus à l’étranger (parmi lesquels 137 Français).
 
 <!-- p. 327 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7781,7 +7471,6 @@ Avec 56 masseurs-kinésithérapeutes pour 100 000 habitants, la Picardie est tro
 
 <!-- p. 328 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Cartes n° 9 et 10 : densité des infirmiers et masseurs-kinésithérapeutes exerçant à titre libéral par département
 
@@ -7794,7 +7483,6 @@ Ces disparités départementales recoupent, avec certains écarts364, celle des 
 \364. À titre d’illustration, les départements de la Seine-Maritime, de la Somme et de la Loire-Atlantique sont bien desservis en médecins généralistes, mais sont moins bien dotés en auxiliaires médicaux que ceux du littoral méditerranéen.
 
 <!-- p. 329 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7818,7 +7506,6 @@ Compte tenu de la liberté d’installation des professionnels libéraux, le pre
 
 <!-- p. 330 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’impact des quotas sur l’évolution globale et régionale des effectifs d’infirmiers et de masseurs-kinésithérapeutes libéraux est limité par la rigidité des capacités de formation, qu’amplifie la définition tardive par le ministère de la santé des places ouvertes en première année. Par ailleurs, la procédure de détermination des quotas ne prend pas en compte les enjeux de régulation des effectifs libéraux, en particulier dans les zones sur-dotées. La définition des quotas s’inscrit d’abord dans une logique de saturation des capacités de formation locales. Elle ne fait pas l’objet de la part des pouvoirs publics, contrairement aux études de médecine, d’une politique active de régulation et d’orientation des flux de formation en fonction notamment du caractère sur ou sous-doté des différents territoires de manière à contribuer à un rééquilibrage progressif.
 
@@ -7831,7 +7518,6 @@ Pour déterminer les quotas, la direction générale de l’offre de soins (DGOS
 \365. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre V : la répartition territoriale des médecins libéraux, p. 147- 172, septembre 2011, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 331 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7859,7 +7545,6 @@ Pour les infirmiers, l’avenant n° 3 à leur convention nationale (septembre 2
 
 <!-- p. 332 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 la prise en charge des cotisations sociales dues au titre des allocations familiales. Dans les zones sur-dotées qui comprenaient, selon la CNAMTS en 2011, 27,2 % des effectifs libéraux, l’accès au conventionnement ne peut intervenir qu’en remplacement d’une cessation définitive d’activité dans la même zone.
 
@@ -7874,7 +7559,6 @@ De plus, ces dispositifs ont induit un fort effet d’aubaine : ils ont d’abor
 \367. Fin 2014, 2 220 infirmiers et 1 736 masseurs-kinésithérapeutes avaient conclu un contrat incitatif, soit 74,6 % des infirmers et 67,5 % des masseurs-kinésithérapeutes déjà installés ou s’installant dans une zone déficitaire. 369. Le nombre d’installations est passé, de 2010 à 2014, de 262 à 441 en zones très sous-dotées et de 1 771 à 985 en zones sur-dotées, selon les données de l’Observatoire conventionnel infirmier (mai 2015). 370 Le nombre d’installations est passé, de 2010 à 2014, de 164 à 281 en zones très sous-dotées et de 981 à 1 184 en zones sur-dotées, selon les données de l’Observatoire conventionnel des masseurs-kinésithérapeutes (avril 2015).
 
 <!-- p. 333 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7893,7 +7577,7 @@ Ainsi, dans les régions les mieux dotées, le nombre moyen de patients suivis p
 Tableau n° 72 :  écarts régionaux pour les honoraires par patient
 
 <!-- tableau id=p333-t490 pages=333 -->
-pour les infirmiers et les masseurs-kinésithérapeutes (2014)
+- **Titre** : pour les infirmiers et les masseurs-kinésithérapeutes (2014)
 
 |  | Honoraires par patient (en €) | Nombre moyen de patients | Nombre d’actes par patient | Densité |
 | --- | --- | --- | --- | --- |
@@ -7909,13 +7593,12 @@ pour les infirmiers et les masseurs-kinésithérapeutes (2014)
 | › France métropolitaine | 334 | 246 | 18 | 97 |
 | › Picardie | 330 | 284 | 18 | 56 |
 | › Pays de la Loire | 264 | 285 | 15 | 82 |
-<!-- /tableau -->
 
-Source :  SNIR –PS 2014, tous régimes et DREES. France métropolitaine.
+- **Source** : SNIR –PS 2014, tous régimes et DREES. France métropolitaine.
+<!-- /tableau -->
 
 <!-- p. 334 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’inégale distribution des auxiliaires médicaux sur le territoire a aussi pour corollaire une modification des pratiques professionnelles qui soulève la question de la pertinence des actes.
 
@@ -7928,7 +7611,6 @@ Ces situations doivent être appréhendées en tenant compte des autres segments
 \371. Observatoire conventionnel des masseurs-kinésithérapeutes (novembre 2013).
 
 <!-- p. 335 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -7943,7 +7625,7 @@ Il n’existe pas de corrélation systématique entre le poids relatif des dépe
 Tableau n° 73 : exemples de disparités départementales en matière de
 
 <!-- tableau id=p335-t362 pages=335 -->
-dépenses liées à l’activité des auxiliaires médicaux
+- **Titre** : dépenses liées à l’activité des auxiliaires médicaux
 
 | Département | % dépenses totales infirmiers | % dépenses totales MK | % population › France métropolitaine | % population › âgée de plus de 75 ans | Taux d’équipement › en SSIAD | Taux d’équipement › en EHPAD |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7963,7 +7645,6 @@ Le cas des Bouches-du-Rhône est très atypique : en 2014, les dépenses liées 
 
 <!-- p. 336 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des distorsions de même nature peuvent être constatées, quoique à un moindre degré, pour le département voisin du Var. Les dépenses sont significativement supérieures au poids relatif de sa population (3,3 % pour les dépenses de soins infirmiers et 2,6 % pour celles de masso-kinésithérapie contre 1,6 % pour la population), avec toutefois une proportion de personnes âgées de plus de 75 ans (11,7 %) supérieure à la moyenne nationale. La Corse-du-Sud a elle aussi des dépenses élevées de soins infirmiers au regard de sa population, malgré un taux élevé d’équipement en SSIAD, de même que de masso-kinésithérapie).
 
@@ -7976,7 +7657,6 @@ Le seul élément qui vient nuancer les constats précédents est le taux d’é
 Tout en prenant en considération le rôle important que tiennent les auxiliaires médicaux en exercice libéral dans le suivi des patients, 372. DREES, Les services de soins infirmiers à domicile en 2008, Études et résultats n° 739, septembre 2010.
 
 <!-- p. 337 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -8000,7 +7680,6 @@ Entre 2010 et 2014, la CNAMTS a mis en place dans le cadre de l’avenant n° 3 
 
 <!-- p. 338 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Si une légère baisse du nombre moyen de séances peut être
 
@@ -8017,7 +7696,6 @@ L’activité en soins infirmiers et en masso-kinésithérapie dépendant pour l
 \373. Article L. 162-1-7 du code de la sécurité sociale : « lorsqu’il s’agit d’actes en série, ces conditions de prescription peuvent préciser le nombre d’actes au-delà duquel un accord préalable du service du contrôle médical est nécessaire en application de l’article L. 315-2 pour poursuivre à titre exceptionnel la prise en charge, sur le fondement d’un référentiel élaboré par la Haute Autorité de santé ou validé par celle-ci sur proposition de l’Union nationale des caisses d’assurance maladie ».
 
 <!-- p. 339 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -8041,7 +7719,6 @@ De même, il n’a pas été mis en place de dispositif de suivi des prescriptio
 
 <!-- p. 340 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Renforcer les actions de contrôle
 
@@ -8060,7 +7737,6 @@ Les contrôles mis en œuvre apparaissent très insuffisants au regard des enjeu
 \377. Voir notamment Cour des comptes, Rapport sur la certification des comptes du régime général de sécurité sociale - exercice 2013, juin 2014 et exercice 2014, juin 2015, la Documentation française, disponibles sur www.ccomptes.fr.
 
 <!-- p. 341 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -8082,7 +7758,6 @@ Quoique insuffisants au regard de l’ampleur des risques financiers, les contr�
 
 <!-- p. 342 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le programme de 2010 concernant des infirmiers « méga-actifs » a
 
@@ -8101,7 +7776,6 @@ La nomenclature générale des actes professionnels (NGAP) devrait permettre d�
 \382. La cotation AMK 9 correspond à la rééducation de tout ou partie de plusieurs membres, ou du tronc et d’un ou plusieurs membres. Une mesure d’impact du contrôle après trois mois a montré que le taux d’anomalies avait été ramené à 19 %.
 
 <!-- p. 343 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -8121,7 +7795,6 @@ La nomenclature des actes demande ainsi à être réformée en profondeur, que c
 
 <!-- p. 344 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Une offre de soins à rééquilibrer
 
@@ -8136,7 +7809,6 @@ Pour être pertinente, la définition des quotas doit d’abord reposer sur une 
 Par ailleurs, l’obligation d’exercice dans une structure collective avant l’installation en libéral qui existe pour les infirmiers pourrait être étendue aux masseurs-kinésithérapeutes. Cela permettrait de retarder leur installation en libéral et de répondre au déficit en masso-kinésithérapie de l’hôpital. Afin de contribuer au rééquilibrage géographique, une affectation prioritaire dans des structures collectives situées dans les zones déficitaires mériterait d’être étudiée.
 
 <!-- p. 345 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -8162,7 +7834,6 @@ Enfin, accordée à l’origine pour faciliter l’engagement des professionnels
 
 <!-- p. 346 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 kinésithérapeutes par l’assurance maladie devrait être davantage mobilisée pour réduire les disparités territoriales. Si les dispositions conventionnelles conditionnent la prise en charge des cotisations familiales à l’exercice dans des zones déficitaires, elles ont maintenu les prises en charge de cotisations maladie et vieillesse en faveur des professionnels installés dans des zones fortement dotées. Les prises en charge de cotisations devraient au contraire être intégralement modulées en fonction de la zone d’exercice des auxiliaires médicaux exerçant à titre libéral. Afin de revêtir un caractère réellement incitatif, cette modulation pourrait aller jusqu’à une suppression dans les zones sur-dotées.
 
@@ -8185,7 +7856,6 @@ Afin de répondre aux besoins liés au vieillissement et à la dépendance, l’
 Ainsi, le rôle des auxiliaires médicaux libéraux en matière de prévention et d’éducation thérapeutique du patient est amené à se renforcer comme dans le cadre de l’expérimentation « Asalée », issue de
 
 <!-- p. 347 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -8205,7 +7875,6 @@ Plus généralement, une étude de l’OCDE 386 montre que deux grands rôles so
 
 <!-- p. 348 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En matière d’évolution des pratiques, le système allemand se
 
@@ -8222,7 +7891,6 @@ Si l’évolution des rôles respectifs des auxiliaires médicaux et des médeci
 Malgré un coût financier important pour l’assurance maladie (563 M€ pour les infirmiers et 319 M€ pour les masseurs-kinésithérapeutes après négociations entre 2007, année d’entrée en vigueur des nouvelles conventions et 2014), les revalorisations tarifaires ont été insuffisamment mises au service des objectifs de meilleure
 
 <!-- p. 349 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -8238,7 +7906,6 @@ Ce système de rémunération rend plus difficile l’évolution des pratiques e
 
 <!-- p. 350 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Fixer et faire respecter un objectif impératif de maîtrise des dépenses
 
@@ -8253,7 +7920,6 @@ Pour être pleinement efficace, cet encadrement des dépenses devrait s’accomp
 \389. 45 M€ en 2014 et 30 M€ en 2015. Le rapport de la commission des comptes de la sécurité sociale de juin 2015 indique qu’aucune économie n’a été réalisée en 2014 (taux de réalisation de l’objectif de maîtrise médicalisée de 0 %).
 
 <!-- p. 351 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DÉPENSES DE SOINS INFIRMIERS ET DE MASSO-KINÉSITHÉRAPIE EN EXERCICE
 
@@ -8275,7 +7941,6 @@ Un plan d’action complet devrait être mis en œuvre sans délai par les pouvo
 
 <!-- p. 352 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - construire une véritable gestion du risque, quasi inexistante aujourd’hui, en intégrant à la fois prescripteurs et dispensateurs de soins pour être efficace et en s’appuyant sur des contrôles très substantiellement renforcés dont les constats de la Cour sur l’étendue des anomalies et des fraudes mettent en évidence l’absolue nécessité ;
 
@@ -8296,7 +7961,6 @@ Dans cette perspective, la Cour formule les recommandations suivantes :
 \37. instaurer une enveloppe de prescriptions par médecin en fonction des caractéristiques de sa patientèle et assortie de mécanismes de responsabilisation des prescripteurs et des dispensateurs de soins permettant d’en assurer le respect.
 
 <!-- p. 353 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre X
 
@@ -8307,7 +7971,6 @@ Dans cette perspective, la Cour formule les recommandations suivantes :
 # charge plus efficientes
 
 <!-- p. 355 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8331,7 +7994,6 @@ Cette pathologie, souvent liée au diabète, représente ainsi un enjeu de sant�
 
 <!-- p. 356 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 qualité de vie des patients que par son incidence sur les dépenses de l’assurance maladie.
 
@@ -8348,7 +8010,7 @@ La Haute Autorité de santé (HAS) distingue cinq niveaux de sévérité de la m
 Tableau n° 74 :  épidémiologie de l’insuffisance rénale chronique à
 
 <!-- tableau id=p356-t523 pages=356 -->
-ses différents stades
+- **Titre** : ses différents stades
 
 | Stade IRC | DFG | Population |
 | --- | --- | --- |
@@ -8358,16 +8020,15 @@ ses différents stades
 | 4 | 15-29 | 225 000 |
 | 5 sans épuration extra-rénale | 14-10 | 40 000 |
 | 5 avec épuration extra-rénale | 0-9 | 70 000 |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après la HAS (2012).
+- **Source** : Cour des comptes d’après la HAS (2012).
+<!-- /tableau -->
 
 Malgré la stabilisation de l’incidence399 la prévalence de l’IRCT tend à croître du fait de l’allongement de la durée de vie des personnes au stade 5. L’épidémiologie de l’IRCT est, selon le Réseau épidémiologie et information en néphrologie (REIN), marquée par de fortes variations régionales : les régions de l’Ouest de la France, de la Basse-Normandie à
 
 \399. Les patients incidents sont les nouveaux patients de l’année alors que les patients prévalents sont l’intégralité des patients.
 
 <!-- p. 357 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8418,7 +8079,6 @@ Source :  Agence de la biomédecine (ABM), graphique Cour des comptes.
 
 <!-- p. 358 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Malgré cette évolution positive, la France souffre encore d’une pénurie de reins : la liste d’attente comportait 10 736 personnes au 31 décembre 2013.
 
@@ -8435,7 +8095,6 @@ L’hémodialyse en centre prend principalement en charge les patients dont l’
 L’hémodialyse en unité de dialyse médicalisée (UDM) prend en charge les patients nécessitant une présence médicale non continue ou ne souhaitant pas être pris en charge à domicile ou en unité d’autodialyse (cf. ci-dessous). Les postes doivent être au moins au nombre de 6 et chacun ne peut servir plus de 3 patients par 24 heures. L’équipe de néphrologues peut être commune avec celle d’un centre d’hémodialyse (cf. ci-dessus). Le personnel soignant doit être suffisant pour assurer la présence permanente d’un infirmier pour 4 patients, mais celle d’un aide-soignant n’est pas requise. Chaque poste doit mesurer au moins 8 m².
 
 <!-- p. 359 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8450,7 +8109,7 @@ La dialyse à domicile, par hémodialyse ou par dialyse péritonéale nécessite
 Tableau n° 75 :  évolution du nombre de patients en fonction des
 
 <!-- tableau id=p359-t346 pages=359 -->
-différents modes de dialyse entre 2004 et 2012
+- **Titre** : différents modes de dialyse entre 2004 et 2012
 
 |  | 2004 | 2012 | Variation |
 | --- | --- | --- | --- |
@@ -8461,9 +8120,9 @@ différents modes de dialyse entre 2004 et 2012
 | Hémodialyse à domicile | 663 | 285 | -57 % |
 | Autres (dont entraînement) | 1 046 | 1 222 | \+17 % |
 | Total | 33 176 | 44 844 | \+35 % |
-<!-- /tableau -->
 
-Source :  SAE-(DREES), calculs Cour des comptes.
+- **Source** : SAE-(DREES), calculs Cour des comptes.
+<!-- /tableau -->
 
 Les principales alternatives à la dialyse en centre - l’autodialyse et la dialyse péritonéale -, stagnent ou reculent. En 2012, elles ne concernaient plus respectivement que 19 % et 9 % des patients, contre 22 % et 11 % en 2004.
 
@@ -8473,21 +8132,20 @@ De fait, le développement des capacités de prise en charge en dialyse a été 
 
 <!-- p. 360 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 76 :  évolution du nombre de structures de dialyse entre
 
 <!-- tableau id=p360-t213 pages=360 -->
-2004 et 2012
+- **Titre** : 2004 et 2012
 
 |  | 2004 | 2012 | 2012/2004 |
 | --- | --- | --- | --- |
 | Centres | 255 | 278 | \+9 % |
 | Unités de dialyse médicalisées | 23 | 157 | \+583 % |
 | Unités d'autodialyse | 115 | 124 | \+8 % |
-<!-- /tableau -->
 
-Source :  SAE-(DREES), calculs Cour des comptes.
+- **Source** : SAE-(DREES), calculs Cour des comptes.
+<!-- /tableau -->
 
 La forte croissance des unités de dialyse médicalisées ne s’est pas traduite par une couverture plus fine du territoire puisque ces structures sont pour la quasi-totalité d’entre elles adossées à des centres lourds.
 
@@ -8506,7 +8164,6 @@ Les établissements privés non lucratifs prennent en charge 38 % des patients, 
 Depuis 2004, la part de ces derniers a reculé (-5 %), alors que celle des cliniques privées augmentait (+3 %404). Si les structures d’activité des hôpitaux publics et des cliniques privées sont très proches, centres et unités de dialyse médicalisées en représentant l’essentiel (plus de 80 %), le secteur privé non lucratif fait une place importante aux solutions alternatives, autodialyse (35 %) et dialyse péritonéale (16 %). 403. Établissements de santé privés d'intérêt collectif. 404. SAE-(DREES), calculs Cour des comptes.
 
 <!-- p. 361 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8524,7 +8181,6 @@ Le programme d'action « insuffisance rénale chronique » 2002-2004 en sept poi
 
 <!-- p. 362 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### A - Des progrès limités dans la prévention de la maladie
 
@@ -8543,7 +8199,6 @@ Alors que le diagnostic est nécessairement biologique, l’évaluation de la fo
 \408. L’augmentation de l'albumine dans les urines est la première manifestation décelable de la néphropathie diabétique.
 
 <!-- p. 363 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8561,7 +8216,6 @@ Les proportions élevées de démarrage de dialyses en urgence résultent fréqu
 
 <!-- p. 364 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Des prises en charge perfectibles
 
@@ -8580,7 +8234,6 @@ De ce fait, la performance globale de la France en nombre de transplantations r�
 [^411]: 411 . Évaluation médico-économique des stratégies de prise en charge de l’insuffisance rénale chronique terminale en France, HAS, octobre 2014. 412. ABM, calculs Cour des comptes. 413. Contre 2,5 % entre 2009 et 2012.
 
 <!-- p. 365 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8604,7 +8257,6 @@ Ces inégalités n’ont pas reculé depuis 2004. Il n’a pas été remédié �
 
 <!-- p. 366 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces disparités mettent en question les organisations mises en place, tout particulièrement en ce qui concerne les prélèvements et transplantations d’organes. Elles soulèvent également la question de l’égalité de traitement dans l’attribution des greffons, dans un contexte de rareté, voire de pénurie.
 
@@ -8621,7 +8273,6 @@ Les règles d’attribution ont été revues début 2015, avec la mise en place 
 Les patients ne sont ainsi pas assurés que l’attribution des greffons se fasse systématiquement en fonction de considérations objectives, qu’il s’agisse des priorités d’affectation, comme au demeurant de la qualité des greffons qui leur sont proposés, l’information qui leur est donnée sur ce dernier point demeurant très lacunaire, alors que les critères d’éligibilité des reins transplantables se sont progressivement élargis.
 
 <!-- p. 367 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8641,7 +8292,6 @@ La dialyse péritonéale, pourtant mise en avant dans le cadre du programme d’
 
 <!-- p. 368 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Une maîtrise insuffisante des coûts de la dialyse
 
@@ -8664,7 +8314,6 @@ Dès lors, les tarifs ont simplement repris la moyenne des prix de journée ant�
 La structure de tarification des différents modes de prise en charge qui en a résulté s’est avérée très favorable à la dialyse en centre lourd. Elle a en revanche hypothéqué la rentabilité des solutions alternatives pour les établissements, ce qui explique, dans une certaine mesure, la
 
 <!-- p. 369 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8706,7 +8355,6 @@ Si une baisse des tarifs des centres lourds et des unités de dialyse médicalis
 
 <!-- p. 370 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La place de la dialyse dans l’activité des néphrologues : une incitation
 
@@ -8727,7 +8375,6 @@ Depuis dix ans, la marge brute d’exploitation422 des structures spécialisées
 \422. Excédent brut d’exploitation / chiffre d’affaires. 423. Résultat net / chiffre d’affaires.
 
 <!-- p. 371 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8751,21 +8398,20 @@ La plupart des patients effectuent plus de 300 déplacements par an pour un coû
 
 <!-- p. 372 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 77 :  autonomie des patients dialysés et mode de transport
 
 <!-- tableau id=p372-t201 pages=372 -->
-En %
+- **Titre** : En %
 
 |  | VSL/Taxi | Ambulance | Voiture particulière | Transports en commun | Autre |
 | --- | --- | --- | --- | --- | --- |
 | Marche autonome | 80,15 | 11,52 | 6,23 | 0,96 | 1,13 |
 | Nécessité d'une tierce personne | 38,67 | 59,78 | 0,67 | 0,03 | 0,85 |
 | Incapacité totale | 15,01 | 83,33 | 0,65 | 0,14 | 0,86 |
-<!-- /tableau -->
 
-Source :   données ABM, calculs Cour des comptes.
+- **Source** : données ABM, calculs Cour des comptes.
+<!-- /tableau -->
 
 Si 10 % des patients relevant de la catégorie « marche autonome » utilisaient les transports en commun, il en résulterait une économie d’environ 50 M€.
 
@@ -8780,7 +8426,6 @@ Les modalités de prise en charge varient certes d’un pays à l’autre, selon
 \426. Les comparaisons internationales en matière de dialyse sont d’interprétation délicate en raison de différences de périmètre (par exemple sur l’intégration de l’EPO dans les forfaits), de chronologie (années proches mais non-identiques) ou de situation des patients (état de santé et qualité de la prise en charge). Elles ne sont toutefois pas susceptibles de justifier l’importance des écarts de coûts constatés.
 
 <!-- p. 373 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8793,7 +8438,7 @@ Tableau n° 78 :  coût moyen de la dialyse dans trois pays européens
 rapporté à celui en France
 
 <!-- tableau id=p373-t291 pages=373 -->
-En €
+- **Titre** : En €
 
 |  | France | Allemagne | Belgique | Royaume-Uni |
 | --- | --- | --- | --- | --- |
@@ -8801,9 +8446,9 @@ En €
 | Coût moyen rapporté à celui de la France | - | 58 % | 69 % | 64 % |
 | Coût moyen par patient dialysé par an | 62 610 | 40 000 | 45 800 | 28 278 |
 | Coût moyen rapporté à celui de la France | - | 64 % | 73 % | 45 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après l’Association allemande des dialyseurs et la Société allemande de néphrologie pour l’Allemagne, le Centre fédéral d’expertise des soins de santé pour la Belgique, le NHS et le NICE pour le Royaume-Uni et la HAS et l’ATIH pour la France ; toutes années postérieures à 2010.
+- **Source** : Cour des comptes d’après l’Association allemande des dialyseurs et la Société allemande de néphrologie pour l’Allemagne, le Centre fédéral d’expertise des soins de santé pour la Belgique, le NHS et le NICE pour le Royaume-Uni et la HAS et l’ATIH pour la France ; toutes années postérieures à 2010.
+<!-- /tableau -->
 
 Ces différences de coûts ne se traduisent pas par des différences de qualité des traitements ou d’espérance de vie objectivées 428 . Elles mettent en lumière l’ampleur des marges de progression pour une prise en charge plus efficiente de cette pathologie.
 
@@ -8811,7 +8456,6 @@ Ces différences de coûts ne se traduisent pas par des différences de qualité
 
 <!-- p. 374 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Conjuguer qualité de la prise en charge et maîtrise des coûts
 
@@ -8830,7 +8474,6 @@ Certes, cette insuffisance est favorisée par le caractère asymptomatique de l�
 Par ailleurs, les entrées en dialyse s’élargissent à des patients dont la fonction rénale résiduelle est relativement meilleure, alors qu’il n’a pas
 
 <!-- p. 375 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8852,7 +8495,6 @@ Principale source des transplantations rénales avec près de 90 % de celles-ci,
 
 <!-- p. 376 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 a) Améliorer le recensement des donneurs potentiels
 
@@ -8871,7 +8513,6 @@ Depuis 1976, la loi dispose que lorsqu'une personne est décédée, il peut êtr
 \430. European Renal Association – European Dialysis and Transplant Association (ERA-EDTA). 431. Au 31 décembre 2013, le registre ne comptait que 89 817 oppositions valides.
 
 <!-- p. 377 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8893,7 +8534,6 @@ L’impact d’une division par deux du nombre de refus, c’est-à-dire de l’
 
 <!-- p. 378 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 c) Recourir à l’ensemble des possibilités légales de prélèvement
 
@@ -8914,7 +8554,6 @@ Pour l’essentiel (près de 97 % en 2013), ces derniers restent pratiqués sur 
 - et les personnes décédées en mort encéphalique qui font un arrêt cardiaque irréversible au cours de la prise en charge en réanimation (« Maastricht IV »). 436. Un établissement a été autorisé en 2014 à s’engager dans cette démarche. À fin mars 2015, trois greffes avaient été réalisées à ce titre.
 
 <!-- p. 379 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8938,7 +8577,6 @@ Le commerce d’organes représenterait 5 % à 10 % des reins transplantés dans
 
 <!-- p. 380 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En France, le principe d’extra patrimonialité du corps humain est
 
@@ -8957,7 +8595,6 @@ Cela est d’autant plus singulier qu’il est possible de contacter chacun des 
 La réalisation de 6 000 greffes annuelles de rein permettrait de mettre fin aux listes d’attente. Un objectif de cette nature pourrait être réalisé à moyen terme à cadre juridique constant en mettant en œuvre une politique plus active de prélèvement (augmentation des prélèvements sur les donneurs décédés et les donneurs vivants, amélioration du recensement et renforcement des coordinations hospitalières et des équipes de greffe).
 
 <!-- p. 381 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -8979,7 +8616,6 @@ Si étaient substitués à ces contraintes de moyens des objectifs de qualité e
 
 <!-- p. 382 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 susceptibles de diminuer les distances parcourues par les patients et d’améliorer ainsi la qualité de vie de ces derniers.
 
@@ -9000,7 +8636,6 @@ Comme il a été indiqué, l’essentiel de l’activité des hôpitaux publics 
 \440. Cette molécule était facturée à part.
 
 <!-- p. 383 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -9020,7 +8655,6 @@ Au-delà des phases de démarrage de la dialyse et du traitement des insuffisanc
 
 <!-- p. 384 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### __________ CONCLUSION ET RECOMMANDATIONS ___________
 
@@ -9035,7 +8669,6 @@ Le futur plan greffe qui devrait en 2016 prendre le relais de celui mis en œuvr
 La mise en œuvre de ces orientations permettrait une amélioration très significative de la prise en charge de l’insuffisance rénale chronique terminale au bénéfice d’abord de la qualité de vie et de l’autonomie des
 
 <!-- p. 385 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’INSUFFISANCE RÉNALE CHRONIQUE TERMINALE : FAVORISER DES PRISES EN CHARGE PLUS EFFICIENTES
 
@@ -9056,14 +8689,12 @@ La Cour formule ainsi les recommandations suivantes :
 \42. mettre un terme à la pratique de la priorité locale pour l’allocation d’une partie des reins prélevés sur les donneurs décédés, dès la mise en œuvre des recommandations visant à harmoniser les pratiques d’inscription sur les listes d’attente de greffe, en cours d’élaboration par la Haute Autorité de santé.
 
 <!-- p. 387 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # TROISIÈME PARTIE
 
 # DES SOLIDARITÉS À REPENSER
 
 <!-- p. 389 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre XI
 
@@ -9074,7 +8705,6 @@ La Cour formule ainsi les recommandations suivantes :
 # une modernisation souhaitable
 
 <!-- p. 391 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9094,7 +8724,6 @@ La Cour fait d’abord le constat de leur rôle toujours majeur au regard de la 
 
 <!-- p. 392 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 situation (II). Dans le contexte notamment d’une évolution rapide des modèles conjugaux et des transformations de l’emploi féminin, se pose la question de leur modernisation et de leur harmonisation progressive. À ce titre, sont présentées plusieurs pistes de réflexion envisageables, dont l’approfondissement pourrait permettre le cas échéant de construire un scénario de référence en vue d’une convergence à terme des dispositifs de réversion (III).
 
@@ -9113,7 +8742,6 @@ Le droit à la réversion, initialement réservé aux veuves des agents de la fo
 \444. Par ailleurs, il existe d’autres dispositifs ayant pour objet d’aider les veuf(ve)s à faire face aux conséquences financières de la disparition de leur conjoint, comme l’allocation veuvage, aide sous condition de ressources attribuée pour deux ans au maximum aux veuf(ve)s de moins de 55 ans n’ayant pas droit à la réversion, ou les capitaux-décès versés par l’assurance-maladie. 445. Sauf invalidité de l’époux survivant.
 
 <!-- p. 393 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9135,7 +8763,6 @@ S’agissant des femmes retraitées qui bénéficient à la fois d’une pension
 
 <!-- p. 394 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cet impact décroît fortement avec les générations les plus récentes. Ainsi, pour les femmes de 85 ans et plus titulaires à la fois d’une pension de droit propre et d’une pension de réversion, le rapport de leur pension de droit propre à celle des hommes est en moyenne de seulement 43 % ; le rapport de la pension totale atteint 92 %, réversion comprise. S’agissant des veuves de 60 à 64 ans, le même rapport passe en moyenne de 64 % à 97 %449.
 
@@ -9154,7 +8781,6 @@ Les projections réalisées en 2012 pour le Conseil d’orientation des retraite
 \449. Les retraitées de cette même génération - titulaires ou non d’une pension de réversion - ont en moyenne un niveau de droit propre de 67 % de celui des hommes.
 
 <!-- p. 395 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9172,12 +8798,11 @@ Comme le montre le tableau suivant, les montants financiers et la part relative 
 
 <!-- p. 396 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 79 :  pensions de droits dérivés versées en 2014452
 
 <!-- tableau id=p396-t197 pages=396 -->
-En M€
+- **Titre** : En M€
 
 |  |  | En % des prestations légales « vieillesse » |
 | --- | --- | --- |
@@ -9198,14 +8823,13 @@ En M€
 | CNIEG | 572 | 13,0 % |
 | Mines | 545 | 33,5 % |
 | Total | 33 556 | 11,3 % |
-<!-- /tableau -->
 
-Source :  données sous-jacentes aux tableaux d’équilibre et états financiers.
+- **Source** : données sous-jacentes aux tableaux d’équilibre et états financiers.
+<!-- /tableau -->
 
 La part de la réversion dans la masse totale de retraites versées par chaque régime dépend des règles applicables ainsi que de la structure démographique de la population concernée. Les pourcentages les plus élevés se constatent de fait dans les régimes vieillissants où la moyenne d’âge des retraités est élevée - donc le risque de veuvage plus fort - et les cotisants essentiellement masculins (mines). A contrario, la féminisation et la relative jeunesse démographique de la caisse nationale de retraite des agents des collectivités locales (CNRACL) se traduisent par une faible 452 . CNAVTS : caisse nationale d’assurance vieillesse des travailleurs salariés (retraites de base des salariés du secteur privé) ; ARRCO : association pour le régime de retraite complémentaire des salariés. AGIRC : association générale des institutions de retraite des cadres ; MSA : mutualité sociale agricole (retraites de base et complémentaires des exploitants agricoles, retraites de base des salariés du régime agricole). RSI : régime social des indépendants (retraites de base et complémentaires des artisans et des commerçants) ; CNAVPL : caisse nationale d’assurance vieillesse des professions libérales (retraites de base et complémentaires) ; CNRACL : caisse nationale de retraite des agents des collectivités locales (retraites des fonctionnaires des collectivités territoriales et des hôpitaux) ; IRCANTEC : institution de retraite complémentaire des agents non-titulaires de l’État, des collectivités territoriales et des hôpitaux ; CNIEG : caisse nationale des industries électriques et gazières (retraites des salariés relevant du statut du personnel de celles-ci).
 
 <!-- p. 397 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9222,7 +8846,7 @@ Au regard du montant des pensions de réversion rapporté au PIB, la France se s
 Tableau n° 80 :  part des pensions de réversion dans le PIB et le total
 
 <!-- tableau id=p397-t432 pages=397 -->
-des dépenses de retraites au sein de l’Union européenne
+- **Titre** : des dépenses de retraites au sein de l’Union européenne
 
 |  | 2010 En % du PIB | 2010 En % des pensions |
 | --- | --- | --- |
@@ -9237,9 +8861,9 @@ des dépenses de retraites au sein de l’Union européenne
 | Pologne | 0,6 | 5,1 |
 | Suède | 0,5 | 5,2 |
 | Pays-Bas | 0,2 | 2,9 |
-<!-- /tableau -->
 
-Source :  « The 2012 Ageing Report », Commission européenne, Comité de politique économique.
+- **Source** : « The 2012 Ageing Report », Commission européenne, Comité de politique économique.
+<!-- /tableau -->
 
 La place des pensions de réversion diffère fortement selon les pays. Elle est réduite dans ceux, notamment du Nord de l’Europe, où les droits sociaux (et parfois la fiscalité des particuliers) sont davantage individualisés et les écarts entre sexes en matière d’emploi sont moins accusés, de sorte que les femmes accumulent davantage de droits propres. Il est plus important en Europe du sud et en Allemagne où la répartition
 
@@ -9247,7 +8871,6 @@ La place des pensions de réversion diffère fortement selon les pays. Elle est 
 
 <!-- p. 398 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 des rôles au sein des couples a moins évolué. La France se trouve dans une situation intermédiaire par rapport à ces situations contrastées.
 
@@ -9268,7 +8891,6 @@ En fait, les dispositions propres à chaque régime conjuguent des approches mul
 \454. Sont décrites ici les règles s’appliquant à l’attribution de nouvelles pensions en 2015, certaines retraites actuellement versées obéissant à des dispositions antérieures. 455. Voir notamment le sixième rapport du COR Retraites : droits familiaux et conjugaux décembre 2008.
 
 <!-- p. 399 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9298,7 +8920,6 @@ Dans les régimes de professions libérales, il n’y a pas de condition de dur�
 
 <!-- p. 400 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 deux années est appliquée, dans la plupart des régimes complémentaires, sauf lorsqu’un enfant est issu du mariage.
 
@@ -9321,7 +8942,6 @@ S’il avait été fonctionnaire, sa veuve aurait droit à une pension de réver
 \457. La pension peut être révisée en fonction de l’évolution de ces revenus. Toutefois, elle ne peut plus l’être à compter de trois mois après la liquidation de l’ensemble des pensions de retraite de base et complémentaire ou de trois mois après le 60ème anniversaire, en l’absence de droits personnels (cristallisation).
 
 <!-- p. 401 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9347,7 +8967,6 @@ Le calcul des ressources du conjoint survivant tient compte de tous les avantage
 
 <!-- p. 402 -->
 <!-- entete-page: 394 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En revanche, sont exclus du calcul l’éventuelle majoration de 10 % pour enfants de la retraite de droit propre du conjoint survivant, les pensions de réversion attribuées par les régimes complémentaires, ou encore les revenus que produisent les biens issus du chef de l’assuré décédé et de la communauté.
 
@@ -9364,7 +8983,6 @@ En effet, les premiers(ères) bénéficient dans tous les cas de l’intégralit
 \459. Ces modalités de calcul se situent dans le prolongement d’anciennes règles de non-cumul de droits propres et dérivés (il fallait n’avoir pas travaillé et pas acquis de droits propres pour être éligible à la réversion) puis de plafonnement de ce cumul, qui préexistaient à la réforme des retraites de 2003.
 
 <!-- p. 403 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9386,7 +9004,6 @@ Le régime général applique un taux de 54 % depuis 1995, l’AGIRC-ARRCO, de 6
 
 <!-- p. 404 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La diversité des taux applicables, selon les régimes, n’a pas de justification précise, notamment dans des différences de situation selon les catégories socio-professionnelles concernées.
 
@@ -9405,7 +9022,6 @@ Cette condition demeure également applicable dans les régimes des fonctions pu
 [^463]: 463 . Cette réforme a notamment trouvé sa justification dans une volonté de simplification, étant entendu que s’applique par ailleurs une condition de ressources (le cas échéant au couple dont fait partie l’ayant droit). Il s’agissait aussi de ne plus peser sur le choix de certain(e)s veuf(ve)s de se remarier.
 
 <!-- p. 405 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9425,7 +9041,6 @@ Dans le régime général, le conjoint ou ex-conjoint, en l’absence d’autre(
 
 <!-- p. 406 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À l’AGIRC-ARRCO, les ex-conjoints (non-remariés) se partagent, en l’absence de conjoint survivant, une pension de réversion à raison de la durée de leur union respective avec le défunt, mais cette fois-ci rapportée à la durée d’assurance de ce dernier467. S’il y a un conjoint survivant, on pratique une proratisation en fonction de la seule durée des unions (i.e. de chacune rapportée à leur somme), indépendamment cette fois-ci de la durée d’assurance du défunt. De ce fait, le remariage de l’ouvrant-droit est susceptible d’améliorer le niveau de la pension de réversion versée à l’ex-conjoint, sous réserve qu’il n’ait pas divorcé une nouvelle fois avant son décès. Il suffit pour cela qu’il ait été plus longtemps assuré que marié.
 
@@ -9440,7 +9055,6 @@ Au régime général, si l’assuré décédé ne s’est jamais remarié, l’e
 Ces divergences entre les salariés du secteur privé, les fonctionnaires et les travailleurs indépendants et au sein de la catégorie des salariés entre les régimes de base et complémentaires (qui appliquent des règles différentes) ne peuvent être considérées comme la conséquence de différences objectives de situations. Par ailleurs, la très grande complexité de ces règles et de leurs combinaisons (puisqu’un même conjoint survivant peut bénéficier de plusieurs pensions de réversion, au titre de différents régimes) rend incompréhensibles ces dispositifs pour leurs bénéficiaires potentiels. 467. Ou de la durée totale des mariages, si cette dernière excède le plafond de la durée d’assurance. 468. Ou l’avait fait mais en divorçant à nouveau, en ne laissant ainsi à son décès aucun conjoint survivant, mais uniquement des ex-conjoints.
 
 <!-- p. 407 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9449,19 +9063,18 @@ LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAIT
 Tableau n° 81 : principales règles en matière de réversion dans les
 
 <!-- tableau id=p407-t197 pages=407 -->
-principaux régimes
+- **Titre** : principaux régimes
 
 | Bénéficiaires › Condition d’âge › Condition de durée de mariage › Condition de ressources | Régime général, régimes alignés, MSA exploitants › Conjoints et ex-conjoints survivants - même remariés › 55 ans › Non › Oui - 1 666 €/mois - Revenus exclus : majorations pour enfant(s) du survivant, réversion des régimes complémentaires, revenus issus des biens de l’assuré ou de la communauté | Régimes complémentaires AGIRC-ARRCO › Conjoints et ex-conjoints survivants - non-remariés › - 55 ans (ARRCO) - 60 ans (AGIRC). 55 ans si réversion au régime de base. Entre 55 et 60 ans avec un abattement selon l’âge, sinon. › Non | Fonctions publiques* › Conjoints et ex-conjoints survivants - isolés (ne vivant pas en couple, marié ou non) › Non › 4 ans, ou 2 ans avant la cessation d’activité, sauf si un ou plusieurs enfants sont issus du mariage › Non | IRCANTEC › Conjoints et ex-conjoints survivants - non-remarié › 50 ans › 4 ans ou 2 ans avant les 55 ans de l’affilié ou avant qu’il ait cessé ses fonctions. Pas de condition si un ou plusieurs enfants sont issus du mariage › Non | RSI › Conjoints et ex-conjoints survivants - même remariés › 55 ans › Non › Oui - 1 666 €/mois (base), 6 340 €/mois (complémentaire) - Revenus exclus : majoration pour enfant(s) du survivant, réversion des régimes complémentaires, revenus issus des biens de l’assuré ou de la communauté - Suppression de la condition de ressources au régime de base pour les ayants droit d’au moins 65 ans sous certaines conditions | CNAVPL et caisses complémentaires (ex. : CARCDSF) › - base : tous conjoints et ex-conjoints - complémentaire : non-remariés (sauf pharmaciens et agents d’assurance) › - base : 55 ans - complémentaire : 60 ou 65 ans › - base : non - complémentaire : 2 ans dans la plupart des régimes, sauf si un ou plusieurs enfants sont issus du mariage › - base : oui - complémentaire : non |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de | 54 % (voire 60 % |  |  |  | - base : 54 % (75 % à 65 ans sous certaines conditions si l’assuré | - base : 54 % - complémentaire : 60 % (taux plus |
 | › réversion | avec majoration) | 60 % | 50 % | 50 % | commerçant avait cotisé au régime des conjoints avant le 31/12/2003) - complémentaire : 60 % | élevés possibles, jusqu’à 100 %, en contrepartie de cotisations facultatives) |
 
-* Fonctions publiques de l’État, territoriale et hospitalière. Les règles des régimes spéciaux (SNCF, RATP et industries électriques et gazières) s’inspirent de celles qui s’appliquent à la fonction publique, mais les paramètres peuvent être quelque peu différents. Source :   Cour des comptes
+- **Note** : * Fonctions publiques de l’État, territoriale et hospitalière. Les règles des régimes spéciaux (SNCF, RATP et industries électriques et gazières) s’inspirent de celles qui s’appliquent à la fonction publique, mais les paramètres peuvent être quelque peu différents. Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 408 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Les pistes d’évolution envisageables pour une modernisation et une harmonisation progressive
 
@@ -9482,7 +9095,6 @@ Cette progression des droits propres à retraite des femmes n’est pas sans inc
 \469. Voir le rapport annuel du COR sur les évolutions et les perspectives des retraites en France, juin 2014. 470. C. Bonnet, J.-M. Hourriez, « Inégalités entre hommes et femmes au moment de la retraite en France », in Regards sur la parité, INSEE Références, 2012.
 
 <!-- p. 409 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9500,7 +9112,6 @@ L’INSEE a cherché à évaluer l’effet du veuvage selon la génération471, 
 
 <!-- p. 410 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Graphique n° 34 : impact du veuvage sur le revenu par unité de
 
@@ -9546,7 +9157,6 @@ Depuis les années 1970, se sont développés de manière parallèle des droits 
 \474. Les dispositifs décrits ci-après concernent les assurés du régime général et des régimes alignés. Des dispositifs obéissant à des finalités et principes identiques s’appliquent dans les régimes de la fonction publique et les régimes spéciaux.
 
 <!-- p. 411 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9568,7 +9178,6 @@ Alors que sur dix femmes nées en 1930, on ne dénombrait qu’une personne cél
 
 <!-- p. 412 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au total, si elles contribuent à la réduction des écarts de pension entre hommes et femmes, les pensions de réversion, qui ne sont soumises à aucune condition de travail ou de maternité, ne constituent pas toujours, dans le cadre des règles en vigueur, le moyen le plus efficient de parvenir à ce résultat.
 
@@ -9587,7 +9196,6 @@ La loi de 2003 avait prévu notamment la suppression de la condition d’âge et
 La situation est différente dans les régimes complémentaires de salariés. En effet, l’âge d’éligibilité de la réversion a été porté de 50 à
 
 <!-- p. 413 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9615,7 +9223,6 @@ Afin de limiter les conséquences paradoxales de la hausse tendancielle des droi
 
 <!-- p. 414 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une orientation de cette nature, qui ne saurait naturellement pas se
 
@@ -9636,7 +9243,6 @@ Une réforme des dispositifs de réversion devrait impérativement obéir à qua
 \479. 283,58 € par mois en 2015, pour 60 trimestres de cotisation (proratisés en cas de durée moindre) au régime général et dans les régimes alignés sur ce dernier.
 
 <!-- p. 415 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9662,7 +9268,6 @@ Naturellement, les conditions d’accès à l’allocation veuvage, à laquelle 
 
 <!-- p. 416 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Le critère des ressources
 
@@ -9673,7 +9278,6 @@ Compte tenu du fait que dans les régimes de retraite de la fonction publique et
 \480. De manière alternative, une allocation équivalente pourrait être créée au sein des régimes de retraite de fonctionnaires. 481. C’est-à-dire des proportions proches de la part moyenne de la pension de base versée par la CNAVTS aux anciens travailleurs du secteur privé à carrière complète selon qu’ils étaient cadres ou non-cadres (monopensionnés à la CNAVTS, c’est-à-dire affilié au seul régime général au titre de l’assurance vieillesse de base).
 
 <!-- p. 417 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9695,7 +9299,6 @@ Par ailleurs, dans le régime général et les régimes alignés sur ce dernier,
 
 <!-- p. 418 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Les règles d’attribution et de partage dans le cas d’ex-conjoints
 
@@ -9710,7 +9313,6 @@ Un calcul de la pension de réversion au prorata de la durée du mariage sur la 
 De plus, au régime général, les caisses doivent s’assurer de la survie des ayants droit potentiels non seulement à la liquidation de la première pension de réversion mais aussi par la suite, puisqu’elles doivent procéder à un nouveau partage au décès de l’un d’eux (même non-bénéficiaire). En pratique, elles n’effectuent habituellement pas de
 
 <!-- p. 419 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9732,7 +9334,6 @@ Par ailleurs, une première étape dans le sens d’une plus grande clarté du f
 
 <!-- p. 420 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### ______________________ CONCLUSION ________________________
 
@@ -9749,7 +9350,6 @@ Ces constats soulèvent la question d’une modernisation et d’une harmonisati
 Dans le cadre de ces principes, les hypothèses de réforme présentées par la Cour pourraient contribuer à dessiner un scénario de référence pour une convergence à terme des dispositifs de réversion. Sa réalisation appellerait l’approfondissement des axes d’évolution suivants par les pouvoirs publics et par les partenaires sociaux, s’agissant pour ces derniers des régimes de retraite complémentaire des salariés dont ils ont la responsabilité :
 
 <!-- p. 421 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAITABLE
 
@@ -9766,7 +9366,6 @@ LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAIT
 - examiner la possibilité de faire apparaître la part correspondant au financement des pensions de réversion au sein des cotisations d’assurance vieillesse.
 
 <!-- p. 423 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre XII
 
@@ -9777,7 +9376,6 @@ LES PENSIONS DE RÉVERSION : UN RÔLE TOUJOURS MAJEUR, UNE MODERNISATION SOUHAIT
 # une action à mieux cibler
 
 <!-- p. 425 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -9799,7 +9397,6 @@ La Cour a constaté que la mise en place de la CMU-C et de l’ACS s’était im
 
 <!-- p. 426 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 particulier de la persistance d’un non-recours massif (II). Compte tenu de l’incidence de l’extension de la population de leurs bénéficiaires potentiels sur leur soutenabilité financière, un ciblage accru de ces dispositifs apparaît devoir être envisagé (III).
 
@@ -9814,7 +9411,6 @@ La déconnexion croissante de la prise en charge des dépenses de santé par l�
 Les restes à charge des dépenses de santé laissés par l’assurance maladie obligatoire ont eu tendance à s’accroître substantiellement.
 
 <!-- p. 427 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -9834,7 +9430,6 @@ Cependant, les assurés n’entrant pas dans le champ de ces exonérations peuve
 
 <!-- p. 428 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, des participations à la charge des assurés ont été instaurées au-delà du ticket modérateur : forfait journalier hospitalier (1983) ; franchises (2005) et participations forfaitaires (2008), avec des exonérations et dans la limite d’un montant annuel (50 € par assuré). Le montant du forfait hospitalier a augmenté plus que proportionnellement à celui du revenu disponible des ménages.
 
@@ -9855,7 +9450,6 @@ Depuis 1985, la proportion globale de médecins de secteur II s’inscrit aux al
 \488. Orientations pour des négociations conventionnelles avec les médecins, conseil de l’UNCAM du 12 juillet 2012, actualisation 2013 : observatoire des pratiques tarifaires, 12 mars 2014.
 
 <!-- p. 429 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -9877,7 +9471,6 @@ Cette stabilité apparente recouvre cependant des niveaux très différents entr
 
 <!-- p. 430 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - La mise en place d’étages distincts de couverture complémentaire pour les ménages défavorisés
 
@@ -9898,7 +9491,6 @@ La CMU-C a été instaurée par la loi du 27 juillet 1999, en remplacement de l�
 \493. Versent des cotisations, au taux de 8 %, les personnes titulaires de la CMU-B dont les ressources dépassent un certain plafond (9 601 € par foyer à compter du 1er octobre 2014), soit 48 000 personnes en 2014 (2 % du total). 494. Cette prestation, dont le montant forfaitaire varie en fonction du nombre de membres du foyer, assure un minimum de ressources aux personnes qui n’exercent aucune activité professionnelle et ne sont pas couvertes par un dispositif de prise en charge au titre du chômage.
 
 <!-- p. 431 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -9922,7 +9514,6 @@ L’attribution de l’ACS est tributaire des mêmes conditions de stabilité de
 
 <!-- p. 432 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 2014, 1,2 million de personnes étaient titulaires d’un droit à l’ACS et près d’un million l’utilisaient à la même date pour souscrire des garanties d’assurance complémentaire santé.
 
@@ -9947,7 +9538,6 @@ Le plafond de ressources de l’ACS est fixé en pourcentage de celui de la CMU-
 Afin d’augmenter la population éligible à cette aide, il a été porté de 15 % au-delà de celui de la CMU-C à l’entrée en vigueur de l’aide au
 
 <!-- p. 433 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -9964,7 +9554,7 @@ Depuis sa création, l’ACS a fait l’objet de quatre augmentations, modulées
 Tableau n° 82 :  augmentations du montant de l’ACS
 
 <!-- tableau id=p433-t383 pages=433 -->
-En €
+- **Titre** : En €
 
 |  |  | < 16 ans | 16–24 ans | 25–49 ans | 50–59 ans | 60 ans > |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9976,15 +9566,14 @@ En €
 | + |  |  | 200 |  |  |  |
 |  | 1/1/2014 |  |  |  |  | 550 |
 | Augmentation |  | \+33,3 % | \+166,7 % | \+33,3 % | \+133,3 % | \+120,0 % |
-<!-- /tableau -->
 
-Source : lois de financement de la sécurité sociale, loi du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires.
+- **Source** : lois de financement de la sécurité sociale, loi du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires.
+<!-- /tableau -->
 
 L’ACS réduit dans une mesure importante la dépense supportée par ses bénéficiaires pour l’acquisition de garanties d’assurance. En 2013, elle a ainsi pris en charge, en moyenne, plus de la moitié (52 %) du tarif des garanties souscrites et permis de ramener le taux d’effort financier des utilisateurs de l’ACS au niveau constaté pour les cadres et les professions intellectuelles (soit 4,1 %, ou un demi-mois de revenu). L’effort financier demeure cependant élevé pour les personnes âgées de 70 ans et plus (5,4 % pour les 70 à 79 ans 6,4 % pour les 80 ans et plus).
 
 <!-- p. 434 -->
 <!-- entete-page: 426 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## II - Un accès aux soins toujours imparfaitement assuré
 
@@ -10001,7 +9590,6 @@ Toutefois, une part importante des publics visés par la CMU-C et, plus encore, 
 \495. Nouvelle série de données, à la suite de la suppression de doubles comptes. 496. Compte tenu de l’absence de gestion de cette information par les systèmes d’information de l’assurance maladie (avant le 1er juillet 2015), le nombre de ceux qui souscrivent effectivement des garanties d’assurance complémentaire santé n’est pas connu. Le nombre de contrats souscrits oscille aux alentours de 80 % des attestations délivrées.
 
 <!-- p. 435 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10021,7 +9609,6 @@ Une part indéterminée des ménages qui ne demandent pas l’attribution de la 
 
 <!-- p. 436 -->
 <!-- entete-page: 428 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Un non-recours prépondérant à l’ACS
 
@@ -10038,7 +9625,6 @@ Pour une part, la faiblesse du taux de recours à l’ACS est à relier à celle
 \501. Malgré l’enjeu qui s’attache à leur évaluation, les bénéficiaires potentiels de la CMU-C et à l’ACS dans les DOM ne font pas l’objet d’estimations. 502. Dans l’estimation de la DREES (décembre 2014), le taux de non-recours à l’ACS était compris entre 49 % et 64 % pour 2011 et entre 57 % et 70 % pour 2012. 503. Selon une enquête de la direction de l’animation, de la recherche, des études et des statistiques (DARES, fin 2010), le non-recours au RSA activité seul (hors cumul avec le RSA socle) atteignait 68 % des bénéficiaires potentiels de ce droit (valeur centrale de l’estimation), soit un taux voisin de celui du non-recours à l’ACS.
 
 <!-- p. 437 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10064,7 +9650,6 @@ Selon une étude portant sur l’année 2010 publiée par la CNAMTS506, la CMU-C
 
 <!-- p. 438 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de ses bénéficiaires. Ainsi, en moyenne, ces derniers supportaient un reste à charge égal à 1,8 % de leurs dépenses. Plus des trois-quarts des bénéficiaires de la CMU-C n’avaient aucun reste à charge ; pour 95 % de ceux qui en avaient eu un, il s’élevait à moins de 5 € par mois.
 
@@ -10079,7 +9664,6 @@ En 2006, l’utilisation de l’ACS a été conditionnée à la souscription de 
 [^507]: 507 . Mis en place par la réforme de l’assurance maladie de 2004, les contrats « responsables » ne remboursent pas les franchises médicales et participations forfaitaires à la charge de l’assuré, ainsi que les majorations de ticket modérateur et dépassements appliqués pour cause de non-respect du parcours de soins. 508. Prise en charge du ticket modérateur sur les consultations médicales auprès du seul médecin traitant (intégrale), des médicaments remboursés à 65 % par l’assurance maladie (à hauteur de 30 %) et des frais d’analyse et de laboratoire prescrits par le médecin traitant (à hauteur de 35 %). 509. En 2013, les contrats classés E, ceux procurant les garanties les plus faibles, dans la typologie des contrats d’assurance les plus souscrits établie par la DREES regroupaient près de la moitié des utilisateurs de l’ACS (47,6 %), contre moins d’un sixième (15,6 %) de celle des contrats individuels pris ensemble en 2012 ; les contrats de classe D tenaient eux aussi une place plus importante (31,6 %, contre 24 %). De plus, les contrats souscrits par les titulaires de l’ACS comportaient en moyenne des garanties moins élevées que celles figurant dans les contrats individuels de même classe pris dans leur ensemble.
 
 <!-- p. 439 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10097,7 +9681,6 @@ Afin de permettre aux assurés titulaires d’une attestation d’un droit à l�
 
 <!-- p. 440 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 d’assurance maladie et les sites internet des régimes obligatoires de base d’assurance maladie mettent à leur disposition un calculateur du prix des garanties en fonction de l’âge, après déduction de l’ACS, ainsi que des éléments d’information qualitatifs sur les contrats sélectionnés.
 
@@ -10120,7 +9703,6 @@ Selon l’enquête biennale effectuée par l’institut de recherche et de déve
 \512. Avenant n° 8 à la convention médicale, entré en vigueur le 15 février 2013. 513. En application de la loi de financement de la sécurité sociale pour 2015. 514. À compter du 1er juillet 2015 en application de la loi précitée. 515. Depuis 2013.
 
 <!-- p. 441 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10142,7 +9724,6 @@ Pour autant, le cadre juridique de la mise en cause et de la sanction des profes
 
 <!-- p. 442 -->
 <!-- entete-page: 434 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 santé et aux territoires (« HPST ») ayant notamment pour objet de permettre aux directeurs de caisses d’assurance maladie de sanctionner sur un plan financier les professionnels de santé ne respectant pas leurs obligations n’ont toujours pas fait l’objet de décrets d’application, plus de six ans après la promulgation de ce texte.
 
@@ -10159,7 +9740,6 @@ L’élargissement massif de la population des bénéficiaires potentiels de la 
 La protection complémentaire santé bénéficie de deux types de financements publics : la taxe de solidarité additionnelle aux cotisations d’assurance maladie assise sur le prix des contrats collectifs et individuels d’assurance santé affectée au Fonds CMU-C aux fins de financer les dispositifs de solidarité en faveur des ménages défavorisés ; des aides fiscales et sociales accordées aux contrats collectifs d’entreprise. Les
 
 <!-- p. 443 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10181,7 +9761,6 @@ S’ils n’ont pas souhaité instaurer une attribution automatique, les pouvoir
 
 <!-- p. 444 -->
 <!-- entete-page: 436 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les actions de promotion de la CMU-C et de l’ACS mises en œuvre
 
@@ -10200,7 +9779,6 @@ Le paradoxe d’un élargissement continu de l’accès à l’ACS et à la CMU-
 [^518]: 518 . Cet organisme ne met par ailleurs en œuvre aucune action particulière de promotion de la CMU-C et de l’ACS auprès de ses publics. 519. Plan local d’accompagnement du non-recours aux droits, aux services et aux soins, des incompréhensions devant la complexité des démarches et/ou des informations médico-administratives et des ruptures engendrées par le fonctionnement même du service public (PLANIR).
 
 <!-- p. 445 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10220,7 +9798,6 @@ Moyennant un prix réduit (compte tenu du financement de 50 % au moins des garan
 
 <!-- p. 446 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En revanche, il est probable qu’une part importante des ménages défavorisés inactifs qui remplissent les conditions pour les obtenir continuera à ne pas bénéficier de la CMU-C ou de l’ACS, faute d’en connaître l’existence, d’en comprendre l’intérêt ou d’engager les démarches nécessaires ou, pour ceux qui en remplissent les conditions au vu des informations que détiennent les organismes sociaux, d’y être affiliés de manière automatique.
 
@@ -10239,7 +9816,6 @@ Cette estimation ne tient cependant pas compte de la généralisation de la prot
 \521. Application des montants moyens de dépenses au titre de la CMU-C et à l’ACS observés pour 2013 aux bornes basse et haute de l’estimation du non-recours à ces droits pour cette même année, soit entre 1,6 million et 2,7 millions de non-recourants pour la CMU-C et 1,9 million à 3,4 millions de non-recourants pour l’ACS. 522. Ou la maintenir pendant une durée de douze mois pour les personnes qui perdent leur emploi (portabilité des droits).
 
 <!-- p. 447 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10265,7 +9841,6 @@ Les prévisions financières les plus récentes du Fonds CMU-C (juin 2015) prenn
 
 <!-- p. 448 -->
 <!-- entete-page: 440 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 elles ne permettent pas d’établir si l’augmentation du nombre de titulaires de la CMU-C s’accompagnerait d’une réduction significative du non-recours. S’agissant de l’ACS, elles consolident implicitement le maintien d’un non-recours massif à cette aide.
 
@@ -10276,7 +9851,7 @@ Tableau n° 83 :  résultats et prévisions de résultats du Fonds CMU-C et
 de la gestion de la CMU-C par l’assurance maladie
 
 <!-- tableau id=p448-t335 pages=448 -->
-En M€
+- **Titre** : En M€
 
 |  | 2013 réel | 2014 réel | 2015 prév. | 2016 prév. | 2017 prév. | 2018 prév. | 2019 prév. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10290,14 +9865,13 @@ En M€
 | Solde Fonds CMU-C | 0 | 25 | 32 | -40 | -83 | -112 | -72 |
 | Solde CMU-C pour la CNAMTS | 195 | 68 | - | - | - | - | -60 |
 | Solde total | 195 | 93 | 32 | -40 | -83 | -112 | -132 |
-<!-- /tableau -->
 
-Source : Fonds CMU-C (note au directeur de la sécurité sociale, 5 juin 2015).
+- **Source** : Fonds CMU-C (note au directeur de la sécurité sociale, 5 juin 2015).
+<!-- /tableau -->
 
 \524. Les organismes gestionnaires des droits à la CMU-C sont remboursés par le Fonds CMU-C à hauteur des dépenses réelles de prestations complémentaires dans la limite d’un forfait par bénéficiaire. 525 . En application des dispositions en vigueur, le Fonds CMU-C verse à la CNAMTS son résultat excédentaire dans la limite des charges de prestations complémentaires liées à la CMU-C exposées par la branche maladie du régime général. Pour 2013 et 2014, ces dispositions ont été appliquées au titre non seulement des charges de l’exercice en cours, mais aussi de celles de l’exercice précédent, ce qui explique le solde positif de la CMU-C pour la CNAMTS.
 
 <!-- p. 449 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10323,7 +9897,6 @@ En outre, le niveau de la fiscalité sur les contrats d’assurance santé a for
 
 <!-- p. 450 -->
 <!-- entete-page: 442 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - Un préalable : la sécurisation de l’attribution des droits
 
@@ -10340,7 +9913,6 @@ La CNAMTS a tardivement engagé en 2009 un projet de refonte de la base ressourc
 Au-delà des évolutions de cet outil programmées pour 2016-2017, une refonte globale du processus de gestion est indispensable afin d’intégrer de manière automatisée les informations émanant des demandeurs et de confronter de manière automatisée leurs déclarations avec les informations détenues par l’administration fiscale et par les organismes sociaux (dans le cadre du répertoire national commun de la protection sociale).
 
 <!-- p. 451 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10358,7 +9930,6 @@ La CNAMTS a annoncé à la mi-mai 2015 un plan national de sécurisation de l’
 
 <!-- p. 452 -->
 <!-- entete-page: 444 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 bancaire. En outre, elle prévoit de renforcer la communication sur les ressources à déclarer et les sanctions liées à une sous-déclaration éventuelle (application de pénalités financières par les directeurs de casses d’assurance maladie notamment). Compte tenu de l’effort de solidarité consenti par la collectivité528, il apparaît en effet indispensable de dissuader, par la combinaison d’actions préventives et répressives, les sous-déclarations volontaires de ressources.
 
@@ -10373,7 +9944,6 @@ Ce désalignement de la définition des ressources par rapport à celle du reven
 \528. En matière de tarifs sociaux de l’énergie comme de dépenses de santé. 529. Notamment le RSA socle, le RSA activité, les aides au logement, une partie des prestations de la prestation d’accueil du jeune enfant - PAJE (allocation de base, complément de libre choix du mode de garde, prime à la naissance ou à l’adoption), l’allocation de rentrée scolaire (ARS), l’allocation d’éducation de l’enfant handicapé (AEEH) et ses compléments, l’allocation personnalisée d’autonomie (APA), la prestation complémentaire pour recours à tierce personne, les majorations pour tierce personne et la prestation de compensation.
 
 <!-- p. 453 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10397,7 +9967,6 @@ La CNAMTS n’applique pas à cet indicateur de correctifs destinés à neutrali
 
 <!-- p. 454 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De même, les facteurs explicatifs du niveau et de l’évolution des charges de prestations complémentaires servies au titre de la CMU-C ne sont pas éclairés. Ainsi, l’augmentation du montant moyen de prestation complémentaire par bénéficiaire de la CMU-C jusqu’en 2011, puis sa stagnation en 2012, suivie d’une baisse en valeur absolue en 2013 et en 2014 (à hauteur de -2,4 % et de -2,5 %) ne fait l’objet d’aucune analyse précise. L’information comptable sur le montant total de charges de prestations complémentaires par poste de dépenses, qui fait apparaître des évolutions contrastées entre la ville (stagnation des charges) et l’hôpital (hausse au titre des séjours et consultations, mais baisse au titre du forfait journalier hospitalier), n’est pas complétée par une information relative au montant moyen de prestation par assuré consommant des soins.
 
@@ -10408,7 +9977,6 @@ Toutefois, si elle a comparé la fréquence du recours au système de santé et 
 \532. Au titre des prestations exécutées en 2012 et liquidées jusqu’à fin juin 2013, sur un champ couvrant la France entière et toutes les prestations, à l’exception de celles remboursées par les mutuelles par délégation du régime général.
 
 <!-- p. 455 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ACCÈS AUX SOINS DES MÉNAGES DÉFAVORISÉS : UN BILAN EN DEMI-TEINTE, UNE ACTION À MIEUX CIBLER
 
@@ -10430,7 +9998,6 @@ S’agissant des dispositifs de solidarité destinés à favoriser l’accès au
 
 <!-- p. 456 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \44. en fonction de la réalisation des risques de déséquilibre financier, envisager l’harmonisation des ressources prises en compte pour attribuer la CMU-C et l’ACS avec celles intégrées au seuil de pauvreté monétaire (987 € mensuels en 2012, dernière année connue) ainsi que l’alignement du plafond de l’ACS sur ce dernier ;
 
@@ -10447,14 +10014,12 @@ Au-delà, il convient d’enrayer l’érosion du niveau de la prise en charge d
 \533. Voir chapitre V du présent rapport : vingt ans de recomposition territoriale de l’offre de soins : un bilan décevant, p. 185-216. 534. Voir chapitre X du présent rapport : l’insuffisance rénale chronique terminale : favoriser des prises en charge plus efficientes pour les patients, p. 345-378.
 
 <!-- p. 457 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # QUATRIÈME PARTIE
 
 # GÉRER DE MANIÈRE PLUS EFFICIENTE
 
 <!-- p. 459 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre XIII
 
@@ -10465,7 +10030,6 @@ Au-delà, il convient d’enrayer l’érosion du niveau de la prise en charge d
 # significatif, un impossible statu quo
 
 <!-- p. 461 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10485,7 +10049,6 @@ Dix ans après sa précédente enquête et dans le prolongement des bilans qu’
 
 <!-- p. 462 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 8,6 Md€ de dépenses administratives539 de ces branches et activité en 2014.
 
@@ -10500,7 +10063,6 @@ Les trois réseaux de la branche maladie, de la branche famille et de l’activi
 L’objectif fixé à la création de la sécurité sociale d’une caisse par département n’avait été de fait que très partiellement atteint. Des tentatives, au milieu des années 90541, d’inscrire dans un texte législatif 539. 8,6 Md€ de dépenses effectives de gestion administrative (crédits limitatifs), dont 5,5 Md€ pour la branche maladie, 1,9 Md€ pour la branche famille et 1,3 Md€ pour l’activité de recouvrement. 540. CAF du Pas-de-Calais, de l’Isère, du Béarn et Soule, du Val-de-Marne, de Paris et de Seine-Maritime ; CPAM de Lille-Douai, de Rouen-Elbeuf-Dieppe-Seine-Maritime, du Béarn et Soule et des Hauts-de-Seine ; URSSAF des Pays-de-la-Loire, d’Aquitaine, de Rhône-Alpes et de Midi-Pyrénées. 541. En 1994 et 1996.
 
 <!-- p. 463 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10520,7 +10082,6 @@ Les conventions d’objectifs et de gestion (COG) ont engagé à partir de 2005 
 
 <!-- p. 464 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des objectifs inégalement précis dans les conventions d’objectifs et de
 
@@ -10541,7 +10102,6 @@ Ainsi, la CNAMTS, outre un pilotage et un suivi très attentifs, a apporté un s
 Dans les trois cas, la modification des instances de gouvernance et de représentation du personnel a été encadrée au plan national, mais conduite et négociée localement.
 
 <!-- p. 465 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10567,7 +10127,6 @@ Après avoir expérimenté cinq rapprochements de caisses infra-départementales
 
 <!-- p. 466 -->
 <!-- entete-page: 458 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les deux autres réseaux ont suivi une approche différente.
 
@@ -10582,7 +10141,7 @@ L’ampleur des réorganisations territoriales diffère entre les trois réseaux
 Tableau n° 84 : les réorganisations des réseaux maladie, famille et
 
 <!-- tableau id=p466-t559 pages=466 -->
-recouvrement (2005 - 2014)
+- **Titre** : recouvrement (2005 - 2014)
 
 |  | Maladie | Famille | Recouvrement | Recouvrement |
 | --- | --- | --- | --- | --- |
@@ -10591,12 +10150,11 @@ recouvrement (2005 - 2014)
 | ›› Calendrier | 1er janvier 2010 | Année 2011 | 2008-2010 | 2012-2014 |
 | ››› Organismes fusionnés | 48 en 22 | 34 en 13 | 24 en 11 | 89 en 22 |
 | ›››› Réduction du nombre d’organismes | -26 (de 128 à 102) soit -20 % | -21 (de 122 à 101) soit -17 % | -13 (de 102 à 89) soit -16 % | -67 (de 89 à 22) soit -75 % |
+
+- **Source** : Cour des comptes d’après données CNAMTS, CNAF et ACOSS.
 <!-- /tableau -->
 
-Source :  Cour des comptes d’après données CNAMTS, CNAF et ACOSS.
-
 <!-- p. 467 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10618,7 +10176,6 @@ Cette recomposition significative ne s’est toutefois pas inscrite dans une per
 
 <!-- p. 468 -->
 <!-- entete-page: 460 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Une logique d’efficience souvent encore inaboutie
 
@@ -10633,7 +10190,6 @@ De fait, les regroupements opérés, s’ils se sont traduits sur un plan strict
 [^547]: 547 . La COG 2006-2009 de la branche maladie situe les rapprochements d’organismes dans le chapitre sur le renforcement de la performance et de l’efficience globale de la branche. La COG 2005-2008 de la branche famille installe les développements sur la structuration des organismes infra-départementaux dans le chapitre portant sur l’optimisation des ressources de la branche, la COG suivante dans celui sur l’optimisation de la performance de gestion et sur un fonctionnement en réseau plus efficace. La COG 2006-2009 du recouvrement prévoit de renforcer l’échelon départemental dans le chapitre sur le renforcement de l’efficience du réseau piloté par l’ACOSS. 548. « Renforcer la qualité du service rendu aux allocataires, garantir la cohérence de l'action sociale familiale et optimiser les coûts ». 549. « Pour répondre aux exigences portées par le métier », en « assurant un niveau de qualité de service, de performance et de maîtrise des risques accrus ».
 
 <!-- p. 469 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10648,7 +10204,7 @@ Une mobilité géographique et fonctionnelle des agents très encadrée
 Les contraintes affectant la mobilité des agents n’ont cessé de s’alourdir au fil des trois protocoles successifs 550 passés avec leurs organisations représentatives par l’union des caisses nationales de sécurité sociale (UCANSS) sur l’incidence des réorganisations sur la gestion des effectifs.
 
 <!-- tableau id=p469-t306 pages=469 -->
-Tableau n° 85 :  effectifs concernés par les réorganisations
+- **Titre** : Tableau n° 85 :  effectifs concernés par les réorganisations
 
 | Maladie | Famille | Recouvrement |
 | --- | --- | --- |
@@ -10669,7 +10225,6 @@ Du point de vue géographique, les salariés dont le nouveau lieu de travail se 
 
 <!-- p. 470 -->
 <!-- entete-page: 462 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En application du protocole de 2013, une prime temporaire552 est attribuée à tout salarié qui accepte une mobilité fonctionnelle lors d’opérations de réorganisation, par exemple un changement d’activité au sein du même site. Les données de l’UCANSS font apparaître que 4 000 agents ont bénéficié d’actions de formation continue en lien avec un objectif de mobilité fonctionnelle, mais ne permettent pas d’appréhender le nombre de ceux qui ont effectivement accepté une mobilité fonctionnelle.
 
@@ -10688,7 +10243,6 @@ La CAF de Seine-Maritime a cherché à dépasser les quatre structures préexist
 \552. Un demi-mois de salaire (changement d’emploi au sein de la même famille de métier) ou un mois entier (changement de famille de métier). 553. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XIII : la productivité dans les organismes du régime général, p. 375-404, septembre 2011, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 471 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10710,7 +10264,6 @@ Certains organismes ont connu une réorganisation partielle, comme la CAF de l�
 
 <!-- p. 472 -->
 <!-- entete-page: 464 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Afin de favoriser l’acceptation de la régionalisation, le cadre départemental a pour partie été conservé dans le cadre des nouvelles URSSAF régionalisées. Ainsi, des conseils départementaux paritaires557 ont reçu mission d’analyser le contexte économique et social local, la politique de service aux usagers et celle de lutte contre les fraudes. En outre, ont été instaurées des instances départementales d’instruction des recours amiables, qui rendent des avis préalablement à leur examen par la commission de recours amiable de niveau régional558.
 
@@ -10719,7 +10272,6 @@ Pour le reste, la liberté d’organisation laissée aux échelons locaux a entr
 Quel que soit le mode d’organisation retenu, les directions des URSSAF régionalisées se sont attachées à regrouper sur certains sites la gestion de comptes cotisants autres que ceux relevant du « cœur de métier » des employeurs de salariés du secteur privé (collectivités publiques, employeurs de personnels de maison, praticiens et auxiliaires médicaux, voire artisans et commerçants). Les comptes cotisants des employeurs du secteur privé tendent eux-mêmes à être reventilés entre les différents sites en fonction d’objectifs d’efficience, indépendamment de 557. À raison de huit représentants des employeurs de salariés et des travailleurs indépendants et de huit représentants des assurés sociaux. 558. L’instance départementale d’instruction des recours amiables (IDIRA) comprend dix membres désignés parmi les membres des conseils départementaux à raison de cinq représentants des employeurs de salariés et des travailleurs indépendants et cinq représentants des salariés. Elle prépare les examens de la commission de recours amiable régionale en émettant de simples avis. Les membres titulaires et remplaçants de l’IDIRA proviennent du conseil départemental, organe issu de la dissolution des conseils d’administration départementaux.
 
 <!-- p. 473 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10736,14 +10288,14 @@ Le resserrement du nombre d’entités juridiques des trois réseaux s’est acc
 Tableau n° 86 :  évolution du nombre de sites permanents des réseaux
 
 <!-- tableau id=p473-t330 pages=473 -->
-maladie, famille et recouvrement de 2009 à 2014
+- **Titre** : maladie, famille et recouvrement de 2009 à 2014
 
 | Réduction du nombre de sites permanents | Maladie › -180 (de 1 427 à 1 247) soit -12,6 % | Famille › -55 (de 417 à 362) soit -13,4 % | Recouvrement › -8 (de 178 à 170) soit -4,5 % |
 | --- | --- | --- | --- |
 | Réduction du nombre d’organismes locaux | -20 % | -17 % | -78 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après données UCANSS, CNAMTS, CNAF et ACOSS.
+- **Source** : Cour des comptes d’après données UCANSS, CNAMTS, CNAF et ACOSS.
+<!-- /tableau -->
 
 Dans la branche famille, le nombre d’implantations immobilières occupées à titre permanent par les CAF fusionnées560 a paradoxalement augmenté de 4 % entre 2010 et 2013, alors que pour les CAF non concernées par la départementalisation il a diminué de 1,6 %.
 
@@ -10757,7 +10309,6 @@ Le caractère figé de la carte des implantations du régime général, jusqu’
 
 <!-- p. 474 -->
 <!-- entete-page: 466 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une optimisation des surfaces immobilières à poursuivre
 
@@ -10772,7 +10323,6 @@ Une enquête réalisée par la CNAMTS, à la demande de la Cour, pour mesurer le
 \561. La SUN par poste de travail de l’État s’établit à 14,4 m² en 2013 selon le rapport annuel de performance de la mission budgétaire relative à la gestion du patrimoine immobilier de l’État. 562. Ces données ne sont pas disponibles pour les URSSAF. 563. Emplois en CDD (6,3 M€), primes de mobilité (2,5 M€), indemnités de mobilité géographiques (0,08 M€). 564. Attributions de points de compétence (3,9 M€) et de postes (2,3 M€), promotions (1 M€).
 
 <!-- p. 475 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10794,14 +10344,13 @@ En définitive, le mouvement de départementalisation mis en œuvre dans les tro
 
 <!-- p. 476 -->
 <!-- entete-page: 468 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 87 : évolution du nombre d’agents (ETP- CDI) du régime
 
 général (2009 à 2014)
 
 <!-- tableau id=p476-t213 pages=476 -->
-.
+- **Titre** : .
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2014/2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10809,9 +10358,9 @@ général (2009 à 2014)
 | Allocations familiales | 32 320 | 32 619 | 32 466 | 32 631 | 32 314 | 32 089 | -0,7% |
 | Recouvrement | 13 514 | 13 534 | 13 509 | 13 453 | 13 380 | 13 194 | -2,4% |
 | Total | 121 136 | 119 560 | 117 426 | 116 714 | 115 558 | 112 954 | -6,8% |
-<!-- /tableau -->
 
-Source :  CNAMTS, CNAF et ACOSS.
+- **Source** : CNAMTS, CNAF et ACOSS.
+<!-- /tableau -->
 
 * *   *
 
@@ -10826,7 +10375,6 @@ Les obstacles à une réorganisation plus profonde ont ainsi favorisé le dével
 La branche maladie, l’activité de recouvrement, ainsi que la branche vieillesse ont de longue date mutualisé leurs moyens informatiques dans le cadre de centres régionaux de traitement informatiques. En revanche, comme l’a déjà documenté la Cour en 2004,
 
 <!-- p. 477 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10848,7 +10396,6 @@ Les caisses nationales ont laissé une latitude importante à l'échelon local. 
 
 <!-- p. 478 -->
 <!-- entete-page: 470 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - Un foisonnement d’initiatives portant principalement sur des activités périphériques
 
@@ -10861,7 +10408,6 @@ Pour ce qui concerne la branche famille, il a fallu attendre 2009 pour que la CN
 [^568]: 568 . Pour ce qui concerne les achats, les dossiers des travailleurs migrants, le traitement en lecture automatique des déclarations trimestrielles de ressources du RSA et des déclarations de ressources, l’éditique et la régulation des charges. 569. Numérisation des dossiers allocataires (hors lecture automatisée de documents), gestion du contentieux/recouvrement et paie. 570 . Ce dispositif mobilise plus de 700 agents. Pour la seule liquidation des prestations, 5,6 % de la production nationale a été assurée par 44 CAF, dont 12 sont aussi des CAF aidées.
 
 <!-- p. 479 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10883,7 +10429,6 @@ Compte tenu de l’absence de mobilité des effectifs et de l’impossibilité d
 
 <!-- p. 480 -->
 <!-- entete-page: 472 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une mise en cohérence géographique imparfaitement assurée
 
@@ -10898,7 +10443,6 @@ Afin d’assurer un équilibre d’emplois et d’activités entre caisses pivot
 \572. Données relatives à l’année 2010. La CNAMTS ne dispose pas de données plus récentes. 573 . Fonctions supports (numérisation, formation continue, documentation), expertises (communication, immobilier, études socio-économiques, contrôle de gestion, achats régionaux) et la production (gestion de l’allocation de soutien familial (ASF), gestion de l’AVPF, plateaux téléphoniques physiques ou virtuels). 574 . Télé-recouvrement, accueil en langage des signes, gestion des allocations différentielles des travailleurs frontaliers et des créances internationales. 575. Gestion de la personne, gestion de l’allocation journalière de présence parentale ou de prestations spécifiques, recouvrement amiable et forcé, fonctions comptables, contrôles sur les assurés et prise en charge d’une partie de la production ou de la vérification d’une autre CAF et maîtrise des risques (contrôle interne des activités). 576. Pour les régions Bretagne et Rhône-Alpes, les CAF ont décidé de transférer la totalité de la gestion de l’allocation de soutien familial au lieu d’une partie de celle-ci. À l’inverse, pour la numérisation des documents des allocataires, certaines CAF ont exclu des tâches prévues par la caisse nationale dans le périmètre de l’activité mutualisée.
 
 <!-- p. 481 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10926,7 +10470,6 @@ Dans la branche famille, la multitude des champs couverts conduit à un très gr
 
 <!-- p. 482 -->
 <!-- entete-page: 474 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’enchevêtrement des mutualisations au sein de la branche famille
 
@@ -10941,7 +10484,6 @@ La CAF de Pau s’est engagée dans onze domaines de mutualisation de 2009 à 20
 Dans la branche maladie, environ 700 mutualisations d’activités concernant plusieurs CPAM étaient dénombrées en 2013. Elles résultent des 450 projets mis en œuvre sur la période de la COG 2006-2009 et des 250 autres lancés pendant la COG 2010-2013. Pour autant, certaines activités n’ont encore été que partiellement mutualisées.
 
 <!-- p. 483 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -10967,7 +10509,6 @@ Généralement, seule une partie des activités mutualisées est transférée. L
 
 <!-- p. 484 -->
 <!-- entete-page: 476 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des responsabilités mal définies
 
@@ -10988,7 +10529,6 @@ Dans la branche famille, de très nombreux comités ont été créés. Pour chaq
 \579. En application de l’article D. 122-23 du code de la sécurité sociale.
 
 <!-- p. 485 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -11008,7 +10548,6 @@ Dans la branche famille, la démarche reste à construire. Pour la mise en œuvr
 
 <!-- p. 486 -->
 <!-- entete-page: 478 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 3 - Une contribution difficile à mesurer aux efforts de productivité
 
@@ -11025,7 +10564,6 @@ Au total, la contribution des mutualisations mises en œuvre aux efforts de prod
 [^582]: 582 . Cinq centres assurent désormais l’impression, la mise sous plis, l’affranchissement et la remise à l’opérateur postal des documents faisant l’objet de lecture automatique ainsi que les notifications Cristal. La moitié des courriers de la branche famille était prise en charge par ces centres en 2012. La question de la taille de ces derniers reste posée avec des volumes de plis traités très disparates (rapport de 1 à 5). 583. IGAS, Bilan de la COG 2006-2009, mai 2010. 584 . Sur ces 367 ETP, 80 proviendraient de la mutualisation de la paie. Cette estimation procède d’une hypothèse de traitement de 300 bulletins de salaires par agent, alors que le centre de gestion de Paris, qui fait partie du dispositif mutualisé, ne traite que 170 bulletins par agent fin 2014.
 
 <!-- p. 487 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -11047,7 +10585,6 @@ Au-delà de la nécessité de dégager à cet effet activement et rapidement tou
 
 <!-- p. 488 -->
 <!-- entete-page: 480 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### A - Des réorganisations à parachever
 
@@ -11058,16 +10595,16 @@ Au-delà de la nécessité de dégager à cet effet activement et rapidement tou
 Tableau n° 88 : écarts de taille entre organismes (2013)
 
 <!-- tableau id=p488-t307 pages=488 -->
-En ETP
+- **Titre** : En ETP
 
 |  | Maladie | Famille | Recouvrement |
 | --- | --- | --- | --- |
 | Entité la plus petite, en ETP | 107 | 65 | 87 |
 | Entité la plus grande, en ETP | 2 316 | 1 479 | 2 856 |
 | Écart de 1 à … | 22 | 23 | 33 |
-<!-- /tableau -->
 
-Source :  CNAMTS, CNAF et ACOSS, calculs Cour des comptes
+- **Source** : CNAMTS, CNAF et ACOSS, calculs Cour des comptes
+<!-- /tableau -->
 
 À titre illustratif, au 31 décembre 2013, les effectifs des 25 plus petites CPAM - dont 19 avec des effectifs inférieurs à 200 salariés - représentaient 4 275 agents, chiffre d’un ordre de grandeur comparable au gain de 4 490 emplois attendu pour l’ensemble de la branche à l’horizon 2017. Autre comparaison possible s’agissant du réseau du recouvrement, parmi les 23 sites infra-départementaux maintenus en activité, l’effectif cumulé des 13 sites les moins importants de chacun des dix départements concernés correspond au nombre d’emplois à restituer à la fin de la COG 2014-2017 en vigueur.
 
@@ -11076,7 +10613,6 @@ S’agissant des écarts d’emplois dans la branche maladie, parmi les 22 caiss
 \586. La notion d’équivalence s’analyse ici en termes de nombre de bénéficiaires consommants pondérés (BCP) par CPAM. Il consiste en la somme du nombre d’assurés, de prestataires de soins et de décomptes de remboursements, pondérés en fonction de la charge de travail afférente à chacune de ces unités élémentaires. Pour être comparées entre elles, les CPAM ont été regroupées par strates de 50 000 BCP.
 
 <!-- p. 489 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -11091,22 +10627,21 @@ De fait, les écarts de coûts entre organismes font apparaître un potentiel é
 Tableau n° 89 : écarts de coûts entre organismes (2013)590
 
 <!-- tableau id=p489-t317 pages=489 -->
-En  €
+- **Titre** : En  €
 
 |  | Maladie | Famille | Recouvrement |
 | --- | --- | --- | --- |
 | Organisme le moins coûteux par ETP | 45 509 | 34 100 | 60 150 |
 | Organisme le plus coûteux par ETP | 63 334 | 63 800 | 79 592 |
 | Écart de 1 à… | 1,39 | 1,87 | 1,33 |
-<!-- /tableau -->
 
-Source :   CNAMTS, CNAF et ACOSS, calculs Cour des comptes.
+- **Source** : CNAMTS, CNAF et ACOSS, calculs Cour des comptes.
+<!-- /tableau -->
 
 À titre d’exemple, si les 25 CPAM les moins performantes - sous-ensemble qui ne coïncide pas avec celui des 25 CPAM les plus petites - atteignaient le coût moyen par bénéficiaires des 25 CPAM les plus performantes, l’économie pourrait atteindre 274 M€591. De même, un alignement des 30 CAF les plus coûteuses sur les dix CAF les moins coûteuses permettrait une économie de l’ordre de 50 M€. Pour le réseau du recouvrement, l’économie potentielle de l’alignement des 587. La notion d’équivalence s’analyse ici en termes de nombre de bénéficiaires consommants pondérés (BCP) par CPAM. Il consiste en la somme du nombre d’assurés, de prestataires de soins et de décomptes de remboursements, pondérés en fonction de la charge de travail afférente à chacune de ces unités élémentaires. Pour être comparées entre elles, les CPAM ont été regroupées par strates de 50 000 BCP. 588. Paris, Bouches-du-Rhône, Hauts-de-Seine, Rhône et Seine-Saint-Denis. 589. Nord, Bouches-du-Rhône, Paris, Rhône et Seine-Saint-Denis. 590 . Méthode de calcul identique pour les trois réseaux : budget de gestion administrative de l’organisme divisé par le nombre d’ETPMA. 591. En 2013, les coûts de fonctionnement des CPAM sont évalués par la CNAMTS à 3,3 Md€ (sur le seul champ des dépenses de fonctionnement des CPAM hors charges de gestion de la CNAMTS, du service médical, des CGSS et des CARSAT pour la partie service social de l'assurance maladie) et hors diverses dépenses à caractère limitatif (la principale étant représentée par les remises de gestion des mutuelles délégataires). Avec un coût moyen du bénéficiaire consommant pondéré (BCP) de 62,07 €. Le coût moyen du BCP des 25 CPAM les plus performantes s’établit à 53,01 €. En appliquant ce coût moyen aux 15 628 149 BCP des 25 CPAM les moins performantes, les coûts totaux seraient ramenés à 2,8 Md€.
 
 <!-- p. 490 -->
 <!-- entete-page: 482 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 cinq URSSAF les plus onéreuses sur les cinq les plus performantes s’établirait à 66 M€. Au total, cette homogénéisation des performances de productivité conduirait, toutes choses égales par ailleurs, à un potentiel d’économies de près de 400 M€, soit l’équivalent d’environ 6 500 ETP592.
 
@@ -11121,7 +10656,6 @@ Pour la branche famille, les 12 caisses dont le nombre d’allocataires pondér�
 \592. Avec pour référence un coût annuel de 61 000 € par ETP, charges comprises. 596. Mesures réalisées à partir du nombre de bénéficiaires consommants pondérés (BCP), indicateur tenant compte de la consommation par classe d’âge des ressortissants de chaque CPAM. Les organismes comptant plus de 500 000 bénéficiaires se situent au-dessus de la moyenne nationale en termes de coût du BCP, à l’exception notable de la CPAM des Hauts-de-Seine (qui liquide par délégation les prestations du régime complémentaire d’assurance maladie des industries électriques et gazières). Les indicateurs de qualité correspondent aux résultats de l’axe « service » des contrats pluriannuels de gestion passés entre les caisses et la CNAMTS.
 
 <!-- p. 491 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -11145,7 +10679,6 @@ De manière générale, la dématérialisation croissante des échanges entre le
 
 <!-- p. 492 -->
 <!-- entete-page: 484 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Si certaines initiatives ont permis de concentrer l’expertise et la gestion de processus complexes sur certains sites, elles restent relativement limitées.
 
@@ -11162,7 +10695,6 @@ Surtout, les entreprises comptant au moins 2 000 salariés, dites « très grand
 [^598]: 598 . Île-de-France, Nord-Pas-de-Calais, Alsace, Rhône-Alpes, Pays-de-la-Loire, Aquitaine, Midi-Pyrénées et Provence-Alpes-Côte d’Azur. En 2012, les TGE assujetties à une obligation de versement en un lieu unique ont versé 54,9 Md€ de prélèvements sociaux aux huit URSSAF précitées (soit 17,9 % du total des prélèvements sociaux collecté par le réseau des URSSAF). Par ailleurs, les entreprises qui ont opté pour un versement en un lieu unique (auprès de l’une des URSSAF) ont versé 49,5 Md€ de prélèvements sociaux pour cette même année (soit 16,1 % du total des prélèvements sociaux collecté par le réseau des URSSAF). Évaluation de la COG ACOSS 2010-2013, IGAS, février 2014.
 
 <!-- p. 493 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -11186,7 +10718,6 @@ Dans une préoccupation de taille pertinente d’organisme et au regard de la ca
 
 <!-- p. 494 -->
 <!-- entete-page: 486 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CPAM et des CAF pourrait être davantage modulé en fonction d’une stratégie de réorganisation d’ensemble des activités. En fonction du schéma cible qui serait retenu à la suite de cette analyse, le ressort des caisses pourrait, selon le cas, conserver un caractère départemental ou bien couvrir plusieurs départements, voire tout ou partie d’une région.
 
@@ -11199,7 +10730,6 @@ S’agissant du réseau du recouvrement, l’ACOSS a engagé la mise en œuvre d
 \600. Aquitaine-Limousin-Poitou-Charentes, Rhône Alpes-Auvergne et Languedoc-Roussillon-Midi-Pyrénées.
 
 <!-- p. 495 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -11221,7 +10751,6 @@ Au-delà des fonctions support, la question peut se poser de la mutualisation pl
 
 <!-- p. 496 -->
 <!-- entete-page: 488 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ainsi recommandé que soit étudiée la reprise en gestion technique par ces dernières de leur traitement604.
 
@@ -11234,7 +10763,6 @@ La nouvelle génération des conventions d’objectifs et de gestion des branche
 \604. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XV : la réorganisation de la Mutualité sociale agricole, p. 435-459, septembre 2011, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 497 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -11258,7 +10786,6 @@ Le mouvement des années récentes apparaît ainsi encore largement inabouti. Su
 
 <!-- p. 498 -->
 <!-- entete-page: 490 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les disparités de taille et de performance des organismes locaux restent pourtant considérables. Les objectifs fixés au régime général en termes de restitutions d’emplois et d’économies de gestion imposent aujourd’hui à chaque branche de définir de nouveaux modèles organisationnels. Les organismes nationaux du régime général devraient tirer toutes les potentialités des réorganisations déjà effectuées, engager un mouvement vigoureux de réduction des écarts de productivité et de coûts entre organismes et anticiper la concentration sur certains sites du traitement des activités de production majeures que permet leur dématérialisation de plus en plus poussée. Ils devraient aussi, chaque fois que possible, mettre en œuvre des mutualisations entre branches du régime général, voire entre régimes de sécurité sociale, dont les caisses sont le plus souvent implantées dans les mêmes agglomérations.
 
@@ -11273,7 +10800,6 @@ La Cour formule ainsi les recommandations suivantes :
 \50. fixer des objectifs contraignants aux caisses nationales pour réduire vigoureusement les écarts de taille et de coût entre organismes en définissant une dimension critique minimale pour le maintien de sites en
 
 <!-- p. 499 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA RÉORGANISATION DES RÉSEAUX DE CAISSES DU RÉGIME GÉNÉRAL :
 
@@ -11290,7 +10816,6 @@ activité et la pérennisation d’organismes distincts et en alignant les moins
 \53. mettre en œuvre la convention cadre de performance de l’article L. 114-23 du code de la sécurité sociale pour développer les mutualisations interbranches et inter-régimes.
 
 <!-- p. 501 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre XIV
 
@@ -11301,7 +10826,6 @@ activité et la pérennisation d’organismes distincts et en alignant les moins
 # une exigence à confirmer pleinement
 
 <!-- p. 503 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11321,7 +10845,6 @@ L’exigence de qualité comptable ne vaut cependant pas pour les seuls établis
 
 <!-- p. 504 -->
 <!-- entete-page: 496 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les ministères de la santé et des finances ont mis ainsi à profit le délai laissé par la loi pour appliquer l’obligation de certification pour conduire un important travail préparatoire destiné à améliorer la qualité des comptes des différents établissements publics de santé.
 
@@ -11332,7 +10855,6 @@ Ces travaux confirment l’importance des enjeux de la fiabilisation des comptes
 \608. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2007, chapitre X : la fiabilité des comptes des hôpitaux, p. 93-117, septembre 2007, la Documentation française, disponible sur www.ccomptes.fr. 609. Ces établissements représentent près de 4 Md€ de produits de fonctionnement. Les comptes de 23 d’entre eux sont obligatoirement soumis à certification, dont sept dès l’exercice comptable 2014. À titre principal, les contrôles se sont déroulés au cours du second semestre 2014, postérieurement à la clôture des comptes 2013 et en amont de celle des comptes 2014. À l’exception de quelques établissements, la plupart des contrôles sont intervenus en amont du choix et a fortiori de l’intervention des commissaires aux comptes. 610 . Alsace, Aquitaine-Poitou-Charente, Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté, Centre-Limousin, Champagne-Ardenne-Lorraine, Île-de-France, Languedoc-Roussillon, Midi-Pyrénées, Nord-Pas-de-Calais-Picardie, Basse-Normandie-Haute-Normandie, Pays-de-la-Loire, Provence-Alpes-Côte-d’Azur, Guadeloupe-Guyane-Martinique.
 
 <!-- p. 505 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11354,7 +10876,6 @@ Si des efforts ont depuis lors été entrepris pour limiter, voire résorber des
 
 <!-- p. 506 -->
 <!-- entete-page: 498 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces nombreuses anomalies affectent le niveau des résultats comptables des établissements hospitaliers. En 2010 613, le retraitement par les juridictions financières des résultats d’un échantillon de 33 établissements montrait qu’un peu plus des deux tiers des établissements en déficit voyaient leur situation aggravée et que plus de la moitié affichant un excédent étaient en réalité en déficit.
 
@@ -11371,7 +10892,6 @@ De fait, l’objectif de qualité comptable et plus particulièrement l’obliga
 \613. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2010, chapitre XI : la situation financière des hôpitaux, p. 261-292, septembre 2010, la Documentation française, disponible sur www.ccomptes.fr. 614. Rapport de la commission de concertation sur les missions de l’hôpital, présidée par M. Gérard Larcher, 2008.
 
 <!-- p. 507 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11395,7 +10915,6 @@ Ses textes d’application ont limité l’obligation de certification par un co
 
 <!-- p. 508 -->
 <!-- entete-page: 500 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 100 M€ de produits à leur compte de résultat principal617, soit au total 158 hôpitaux sur près de 900. Au-delà de 1,2 Md€, la loi prévoit que les comptes sont susceptibles d’être certifiés soit par la Cour, soit par un commissaire aux comptes.
 
@@ -11408,7 +10927,6 @@ Le calendrier de la certification a par ailleurs été aménagé, le dispositif 
 Choisis parmi les établissements volontaires les plus avancés dans la préparation de la certification, 31 établissements ont vu leurs comptes 2014 soumis à obligation de certification en 2015. Les établissements de cette première « vague », parmi lesquels quatre centres hospitaliers universitaires (CHU de Montpellier, de Limoges, d’Angers et de Poitiers), représentent 16 % des produits des établissements soumis à certification. Ils sont répartis dans 18 régions métropolitaines, avec une forte représentation de l’Île-de-France, du Nord-Pas-de-Calais et de la Picardie. 617. Décret du 23 décembre 2013. Ce seuil doit être constaté lors de l'approbation du compte financier pendant trois exercices consécutifs. Si les activités portées par les budgets annexes ne sont pas prises en considération dans l’appréciation de ces seuils, les données comptables qui s’y rapportent entrent dans le champ de la certification, l’auditeur externe se prononçant sur le compte de résultat « toutes activités confondues » (cf. arrêté du 15 décembre 2014 relatif au compte financier des établissements publics de santé). 618. Les GCS titulaires d’autorisations d’activité, qui constituent des établissements de santé, entrent dans le champ de la certification sous réserve que leurs produits soient supérieurs à 100 M€. 619. Décret du 23 décembre 2013 définissant les établissements publics de santé soumis à la certification des comptes.
 
 <!-- p. 509 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11442,7 +10960,6 @@ Si les résultats de la première « vague » de certification sont globalement 
 
 <!-- p. 510 -->
 <!-- entete-page: 502 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les résultats de la première vague de certification des comptes des
 
@@ -11461,7 +10978,6 @@ Celui des Hôpitaux de Saint-Maurice est lui aussi pour partie lié à un défau
 [^620]: 620 . CHU de Montpellier, centre hospitalier de Gonesse, centre hospitalier intercommunal de Poissy-Saintt-Germain et centres hospitaliers de Verdun et de Boulogne-sur-Mer. 621. CHU de Poitiers et centre hospitalier de Saint-Quentin.
 
 <!-- p. 511 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11483,7 +10999,6 @@ La place dans la dépense hospitalière des établissements dont les états fina
 
 <!-- p. 512 -->
 <!-- entete-page: 504 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 cependant d’être attentif au bilan coût/bénéfice de la certification, en tenant compte de la diversité des organismes concernés et des enjeux financiers qu’ils recouvrent. Les retours d’expérience sur les trois premières vagues de certification permettront de mieux apprécier l’intérêt d’une éventuelle extension du champ de cette obligation.
 
@@ -11504,7 +11019,6 @@ Dans l’attente, les établissements ont dû toutefois engager les travaux de f
 \624. Arrêtés du 19 décembre 2014 relatifs à l’instruction budgétaire et comptable des EPS M21, précédés d’une publication partielle (arrêté du 16 juin 2014). 625. Avis n° 2012–05 du 18 octobre 2012 relatif aux changements de méthodes comptables, changements d’estimations comptables et corrections d’erreurs.
 
 <!-- p. 513 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11520,7 +11034,6 @@ Demeure également la problématique de l’absence de neutralisation dans le co
 
 <!-- p. 514 -->
 <!-- entete-page: 506 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) La mise en place d’un dispositif d’accompagnement des
 
@@ -11537,7 +11050,6 @@ En octobre 2011, la direction générale de l’offre de soins et la direction g
 \628. Circulaire du 10 octobre 2011 relative au lancement du projet de fiabilisation des comptes de l’ensemble des établissements publics de santé. 629. Circulaire du 20 août 2012 relative à l’accompagnement du projet de fiabilisation des comptes de l’ensemble des établissements publics de santé et aux objectifs fixés aux établissements publics de santé pour l’année 2012. 630 . L’auditabilité des systèmes d’information fait référence à la traçabilité des opérations et des contrôles réalisés et à la documentation produite à leur appui. Quand les contrôles ne peuvent être documentés de manière de manière probante auprès de l’auditeur externe, ils sont présumés ne pas exister. 631. Dont les CHU d’Angers et de Tours et les centres hospitaliers de Verdun, de Beauvais, de Lens, de Belfort-Montbéliard, de Montauban et de Toulon-la Seyne-sur-Mer.
 
 <!-- p. 515 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11561,7 +11073,6 @@ L’ARS Nord-Pas-de-Calais632 participe à l’animation du projet de certificat
 
 <!-- p. 516 -->
 <!-- entete-page: 508 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ARS Île-de-France633 finance pour sa part deux structures de
 
@@ -11584,7 +11095,6 @@ Dans certains cas, les dispositifs de pilotage mis en œuvre relèvent des direc
 [^633]: 633 . La certification concerne trois établissements dès l’exercice 2014, 16 pour l’exercice 2015 et cinq (dont l’AP-HP) pour l’exercice 2016, pour un montant total de 10,8 Md€ de produits.
 
 <!-- p. 517 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11614,7 +11124,6 @@ Destinée à assurer la fiabilité des états financiers et à renforcer le cont
 
 <!-- p. 518 -->
 <!-- entete-page: 510 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Adaptés à leurs ressources et à leur niveau d’expertise, les outils pratiques élaborés par les établissements de santé de grande taille avec le concours de la DGFiP (notamment les référentiels de contrôle interne) peuvent être perçus comme trop complexes par les établissements de plus petite dimension.
 
@@ -11633,7 +11142,6 @@ Par ailleurs, les hôpitaux ont fréquemment recours à des auditeurs externes a
 Les établissements étant initialement peu au fait des procédures de certification comptable et les commissaires aux comptes étant eux-mêmes 637 . Les réponses apportées aux questionnaires adressés par la Cour (18 ARS répondantes pour 2013 et 9 ARS répondantes pour 2014) font ressortir un pourcentage d’établissements soumis à certification parmi les établissements bénéficiaires de soutiens à la fiabilisation de 88 % en 2013 (pour un montant alloué de 6,2 M€ dans les régions concernées) et de 100 % en 2014 (pour un montant de 2 M€).
 
 <!-- p. 519 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11659,7 +11167,6 @@ Dans ses consultations, UniHA s’est efforcé d’élargir l’appel à la conc
 
 <!-- p. 520 -->
 <!-- entete-page: 512 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les marchés passés par les 31 premiers établissements dont les comptes 2014 ont été soumis à certification sont répartis entre huit cabinets639, dont les trois premiers certifient les comptes des deux tiers des établissements.
 
@@ -11676,7 +11183,6 @@ Aux coûts correspondant aux marchés de certification stricto sensu s’ajouten
 [^639]: 639 . Grant Thornton, qui a absorbé le groupe Tuillet en juillet 2014 (11 établissements), Deloitte (5), Exco (5), PWC (4), KPMG (3), Orcom, EY et Mazars (un établissement chacun). 640. UniHA, Bilan Accord-cadre vague 1 « Désignation du commissaire aux comptes pour la certification des comptes », février 2015. 641. Coût annuel de 66 000 € (TTC) pour le centre hospitalier de Saintes et de 116 920 € (TTC) pour le CHU d’Angers.
 
 <!-- p. 521 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11696,7 +11202,6 @@ Le haut degré d’exigence qui doit entourer les diligences d’audit des commi
 
 <!-- p. 522 -->
 <!-- entete-page: 514 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’indépendance des prestations de conseil par rapport à celles de
 
@@ -11713,7 +11218,6 @@ La prise de connaissance de la teneur et des résultats des diligences effectué
 \643. Article L. 822-11 du code de commerce. 644. Consultations portant sur le contrôle interne relatif au traitement de l’information comptable et financière, audits contractuels destinés à répondre à des besoins spécifiques d’information financière de tiers, examens limités ayant le même objet, attestations portant sur des informations établies par la direction et ayant un lien avec la comptabilité ou avec des données qui la sous-tendent, procédures convenues de contrôle mises en œuvre sur des sujets déterminés en lien avec les comptes, consultations (demande d’avis) sur des sujets en lien avec les comptes et l’information financière, diligences d’acquisition, diligences de cession et responsabilité sociale et environnementale.
 
 <!-- p. 523 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11737,7 +11241,6 @@ Alors que l’informatique constitue un élément clé de la qualité des compte
 
 <!-- p. 524 -->
 <!-- entete-page: 516 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En dépit des soutiens, méthodologiques et financiers, apportés par les administrations des finances et de la santé, les systèmes d’information présentent encore des risques importants pour la certification des comptes de nombreux établissements.
 
@@ -11750,7 +11253,6 @@ Les contrôles effectués par les chambres régionales des comptes ont fait appa
 \645. L’enrichissement des informations transmises par ce protocole (par exemple les types et la nature des pièces comptables) permet de faire l’économie de saisies manuelles et de supprimer les erreurs dont elles peuvent être à l’origine. 646. Le centre hospitalier de Chambéry a fusionné depuis le 1er janvier 2015 avec le centre hospitalier d’Aix-les-Bains au sein du centre hospitalier Métropole Savoie.
 
 <!-- p. 525 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11776,7 +11278,6 @@ Compte tenu de son objet, qui vise les risques liés à la gestion d’Hélios a
 
 <!-- p. 526 -->
 <!-- entete-page: 518 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 sur les contrôles effectués par les établissements sur la bonne exécution des tâches de gestion de l’application qui relèvent de leurs attributions (et non de celles de l’échelon national).
 
@@ -11793,7 +11294,6 @@ De fait, la fiabilisation des comptes est l’occasion pour les établissements 
 Les progrès à réaliser par les établissements concernent notamment la documentation des processus et des contrôles exercés sur les tâches de gestion entrant dans le cadre de ces derniers.
 
 <!-- p. 527 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11815,7 +11315,6 @@ Par ailleurs, l’importance des relations financières des établissements publ
 
 <!-- p. 528 -->
 <!-- entete-page: 520 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Des traitements comptables à préciser et un impact global à éclairer
 
@@ -11830,7 +11329,6 @@ De manière générale, les écritures comptables de remboursement de frais, en 
 \650. La fiche n° 16 « comptabilisation et valorisation des produits liés aux séjours à cheval » établie par la DGFiP et la DGOS (février 2015) fixe des principes généraux, mais laisse les établissements choisir leur propre méthode de valorisation, qu’il leur revient cependant de documenter.
 
 <!-- p. 529 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11850,7 +11348,6 @@ Le provisionnement des passifs liés aux emprunts structurés est de nature à a
 
 <!-- p. 530 -->
 <!-- entete-page: 522 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 nouvelles dotations ou des reprises sur provisions qui seraient effectuées par les établissements ayant contracté des emprunts structurés.
 
@@ -11869,7 +11366,6 @@ Fréquemment, ces changements comptables ont une incidence directe sur les résu
 \654. Changements de méthodes comptables, corrections d’erreurs et changements de modalités d’estimation comptable.
 
 <!-- p. 531 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11899,7 +11395,6 @@ Le bilan de l’établissement comprenait ainsi 37 M€ de provisions pour renou
 
 <!-- p. 532 -->
 <!-- entete-page: 524 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les démarches de fiabilisation menées par l’établissement dans la
 
@@ -11916,7 +11411,6 @@ Pour autant, les impacts des changements comptables ne sont pas recensés et sui
 La qualité des comptes des établissements publics de santé représente un enjeu majeur, qu’il s’agisse de l’ampleur des volumes financiers concernés au sein des organismes divers dépendant des assurances sociales, de l’importance des relations qu’ils entretiennent avec l’assurance maladie, pour laquelle la fiabilité des comptes hospitaliers n’est pas sans incidence sur la qualité de ses propres 656. Présentation du bilan et du compte de résultat de l’exercice antérieur au dernier exercice clos selon les méthodes appliquées à l’exercice au cours duquel est effectué un changement de méthode.
 
 <!-- p. 533 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LA QUALITÉ DES COMPTES DES ÉTABLISSEMENTS PUBLICS DE SANTÉ : UNE EXIGENCE À CONFIRMER PLEINEMENT
 
@@ -11934,7 +11428,6 @@ Un bilan complet ne pourra être dressé qu’en 2017, après la certification d
 
 <!-- p. 534 -->
 <!-- entete-page: 526 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, il convient de veiller à ce que les corrections apportées aux comptes hospitaliers soient recensées au niveau national, de manière à asseoir sur des bases suffisamment précises le pilotage financier des hôpitaux durant la période 2015-2017, cruciale pour la maîtrise d’un ONDAM fortement resserré et le rétablissement des comptes de l’assurance maladie.
 
@@ -11947,14 +11440,12 @@ La Cour formule ainsi les recommandations suivantes :
 \56. formaliser une méthode de provisionnement des emprunts structurés.
 
 <!-- p. 535 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # CINQUIÈME PARTIE
 
 # LES SYSTÈMES DE RETRAITES ET D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE : ÉLÉMENTS DE COMPARAISON
 
 <!-- p. 537 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES ET D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE : ÉLÉMENTS DE COMPARAISON
 
@@ -11974,7 +11465,6 @@ Dans l’un comme dans l’autre domaine, le France et l’Allemagne partagent e
 
 <!-- p. 538 -->
 <!-- entete-page: 530 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Respectivement premier et second États de la zone euro par leur population (81,1 millions et 66,3 millions d’habitants à fin 2014) et leur économie (2 908 Md€ de PIB et 2 133 Md€ de PIB en 2014), l’Allemagne et la France sont par ailleurs toutes deux confrontées à des contraintes de soutenabilité de leurs finances sociales.
 
@@ -11991,7 +11481,6 @@ Les choix collectifs propres à chaque pays se manifestent dans l’étendue de 
 [^660]: 660 . Cour des comptes, Rapport public thématique, Les prélèvements fiscaux et sociaux en France et en Allemagne, mars 2011, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 539 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES ET D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE : ÉLÉMENTS DE COMPARAISON
 
@@ -12013,7 +11502,6 @@ Les modes d’organisation, de financement et de pilotage des systèmes de retra
 
 <!-- p. 540 -->
 <!-- entete-page: 532 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - depuis 2006, l’assurance vieillesse des salariés réalise des excédents en Allemagne, tandis qu’elle enregistre en France des déficits continus depuis 2005. Entre 2000 et 2014, l’assurance vieillesse des salariés en Allemagne a dégagé 16 Md€ d’excédents, tandis que la branche vieillesse du régime général français accumulait 65 Md€ de déficits.
 
@@ -12026,7 +11514,6 @@ Sur un plan méthodologique, ses travaux ont pris appui sur l’exploitation des
 Afin d’assurer l’homogénéité des données, la Cour se réfère dans le cas général à des données publiques internationales, issues des bases de l’Organisation de coopération et de développement économique (OCDE), d’Eurostat et des institutions européennes. Ces données sont mentionnées en explicitant les précautions méthodologiques que rendent nécessaires des différences de périmètre et de classement des dépenses entre les deux pays.
 
 <!-- p. 541 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre XV
 
@@ -12035,7 +11522,6 @@ Afin d’assurer l’homogénéité des données, la Cour se réfère dans le ca
 # en Allemagne
 
 <!-- p. 543 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12053,7 +11539,6 @@ Proches dans leur conception générale, ces derniers n’en présentent pas moi
 
 <!-- p. 544 -->
 <!-- entete-page: 536 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Approche méthodologique
 
@@ -12070,7 +11555,6 @@ Pour compléter cette approche par des échanges directs, plusieurs réunions on
 \661. Rentenversicherungsbericht, BMAS. 662. Alterssicherungssbericht. Ce document, le plus complet, n’est réalisé que tous les quatre ans, la dernière version date de 2012. 663. Rentenversicherung in Zeitreihen. 664. Les retraites et les retraités en 2014. 665. Composé de 12 experts et fondé en 1958, il se prononce sur la validité des données et projections fournies dans le rapport annuel du BMAS.
 
 <!-- p. 545 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12090,7 +11574,6 @@ Ces distinctions se retrouvent dans les deux pays, mais selon des contours diff�
 
 <!-- p. 546 -->
 <!-- entete-page: 538 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### représentation du système de retraites français Schéma° 2 :
 
@@ -12177,7 +11660,6 @@ Si le régime général des salariés du secteur privé, géré par la caisse na
 Hors le cas des régimes « complets » (fonction publique notamment), les régimes de base sont pratiquement toujours assortis de régimes complémentaires, pour la plupart gérés par répartition, dont les plus importants sont ceux gérés pour les salariés par l’AGIRC et l’ARRCO. Les régimes de droit commun des salariés (régime général et régimes complémentaires AGIRC-ARRCO) représentent un peu plus de 60 % du montant total des pensions versées.
 
 <!-- p. 547 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12186,7 +11668,7 @@ LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 ##### représentation du système de retraites allemand Schéma° 3 :
 
 <!-- tableau id=p547-t212 pages=547 -->
-3 millions 1,9 million
+- **Titre** : 3 millions 1,9 million
 
 |  | Pour une partie des salariés 24 Md€ | Pour tous les contractuels | Pour tous les contractuels | Régime des fonctionnaires 44 Md€ | Régimes des libéraux 4,7 Md€ | Régime des agriculteurs 2,8 Md€ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12217,7 +11699,6 @@ Le principal régime de base allemand (Deutsche Rentenversicherung, DRV), dit au
 
 <!-- p. 548 -->
 <!-- entete-page: 540 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le régime légal allemand, un régime par points
 
@@ -12234,7 +11715,6 @@ La gouvernance des principaux régimes est identique en France et en Allemagne :
 En France, l’affiliation à un régime de base est universelle et obligatoire dès lors qu’on exerce une activité professionnelle. Tel n’est pas entièrement le cas en Allemagne. En pratique, les artisans et les principales professions libérales sont soumis à une obligation d’affiliation, mais les autres travailleurs indépendants - commerçants et chefs d’entreprises - en sont dispensés et n’ont donc pas de régime de retraite. Leur nombre est évalué à 3,3 millions de personnes sur les 4,4 millions de travailleurs indépendants, soit 8 % de la population active occupée, alors qu’en France les commerçants et les chefs d’entreprise sont couverts par le régime social des indépendants (RSI, 2,8 millions de cotisants au total). Selon le BMAS, 3 % des personnes de 65 ans et plus (1 % des hommes et 5 % des femmes) ne perçoivent de retraite d’aucune régime (certains pouvant alors bénéficier du minimum social vieillesse - Grundsicherung im Alter, voir infra), tandis qu’en France, les personnes qui bénéficient uniquement de prestations du minimum vieillesse, en
 
 <!-- p. 549 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12256,7 +11736,6 @@ En Allemagne, ce sont principalement les salariés du privé et les contractuels
 
 <!-- p. 550 -->
 <!-- entete-page: 542 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 obligatoire. Pour les salariés du secteur privé, elle ne l’est que dans certaines branches en application de conventions collectives (métallurgie, chimie). Dans les autres cas, il s’agit d’une possibilité à la discrétion de l’employeur. Chaque entreprise définit si et dans quelle mesure, elle contribue à une couverture retraite complémentaire pour ses salariés669. Seule la moitié environ des salariés du privé concernés acquiert des droits au titre d’une retraite complémentaire670.
 
@@ -12267,7 +11746,6 @@ Au total, les retraites complémentaires d’entreprise allemandes des salariés
 \669. La loi fait seulement obligation aux entreprises, depuis 2001, de mettre en place à la demande des salariés une possibilité de conversion de leur salaire en droits à la retraite (Entgeltumwandlung). 670. À défaut de centralisation des données, les estimations reposent sur des sondages dont les résultats sont affectés d’incertitudes importantes. Le rapport Alterssicherungsbericht 2012 fondé sur ces sondages évalue à 60 % la proportion d’affiliés à la DRV qui bénéficie d’une complémentaire, ce chiffre faisant en fait la moyenne d’un taux de 50 % dans le secteur privé et de 100 % parmi les contractuels de la fonction publique. 671 . La « Betriebsrente » est à 84 % présente dans les entreprises de plus de 1 000 salariés, mais seulement à 30 % dans celles de moins de dix salariés. Elle est trois à quatre fois plus répandue dans les Länder de l’Ouest que ceux de l’Est. 672 . Alterssicherungsbericht, 2012. La retraite complémentaire obligatoire des contractuels de la fonction publique verse quant à elle environ 11 Md€ de prestations et recueille 17 milliards de cotisations. Les cotisations sont supérieures aux prestations s’agissant de régimes par capitalisation en cours de montée en charge. 673. Les montants investis doivent cependant toujours être garantis et l’entreprise conserve une responsabilité ultime à cet égard.
 
 <!-- p. 551 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12293,7 +11771,6 @@ Un second agrégat, calculé par Eurostat, mesure la part dans le PIB de l’ens
 
 <!-- p. 552 -->
 <!-- entete-page: 544 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Exception faite des retraites complémentaires (généralisées en
 
@@ -12308,7 +11785,6 @@ L’Allemagne a développé un « troisième étage » d’épargne individuelle
 \676. De Walter Riester, ministre fédéral du travail à l’origine de leur introduction. 677. L’investissement est déductible du revenu imposable dans la limite de 2 100 € par an et peut donner lieu à crédit d’impôt. Ce seuil n’a pas été revu depuis près de 15 ans, ce qui constitue implicitement une baisse du soutien de l’État. Une prime de base de 154 € maximum est accordée par l’État fédéral, augmentée de 185 € par enfant né avant 2008, de 300 € par enfant né après cette date et majorée pour les personnes à faibles revenus. Le taux moyen de subvention est ainsi de 30 %.
 
 <!-- p. 553 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12326,7 +11802,6 @@ En Allemagne, plusieurs études ont critiqué un manque de clarté dans les prod
 
 <!-- p. 554 -->
 <!-- entete-page: 546 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) En France : les dispositifs d’épargne retraite par capitalisation
 
@@ -12339,7 +11814,6 @@ L’introduction dans le cadre de la réforme des retraites de 2003 du plan d’
 \684. Pour une analyse détaillée de ces dispositifs, voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XII : les aides publiques à l’épargne retraite, p. 347-371, septembre 2011, la Documentation française, disponible sur www.ccomptes.fr. 685. PREFON créé en 1967, dispositifs FONPEL/CAREM-MUDEL introduits en 1993 pour les élus locaux, COREM et CRH (complémentaire retraite des hospitaliers) pour les instituteurs et le personnel hospitalier, dispositif des exploitants agricoles. 686. Pour une analyse détaillée de ces dispositifs, voir Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre XII : les aides publiques à l’épargne retraite, p. 347-371, septembre 2011, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 555 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12367,7 +11841,6 @@ Les réformes de 2003 ont ainsi eu l’ambition de poser les bases d’un « tro
 
 <!-- p. 556 -->
 <!-- entete-page: 548 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour688 a eu l’occasion de mettre en évidence les limites de ces dispositifs pour la France. L’information fournie aux épargnants sur les niveaux de risque pris au travers de ces produits est parfois insuffisante, alors même qu’ils sont parfois élevés. En raison de la nature de leur exposition, ces produits ont pu être sensiblement affectés par les crises financières. Par ailleurs, le défaut de ciblage des dispositifs se traduit par des effets d’aubaine. Ce sont les catégories socio-professionnelles les plus favorisées qui recourent le plus à ces dispositifs. Des limites de nature identique ont été observées en Allemagne au titre des plans « Riester ».
 
@@ -12376,7 +11849,6 @@ Toutefois, comparer la diffusion des placements spécifiquement destinés à la 
 \688. Cf. note précédente. 689 . Enquête de la FFSA et du GEMA sur les motivations de souscription en assurance-vie, mars 2014. 690. Les provisions mathématiques relatives aux différents supports d’assurance-vie sont estimées par la Fédération française des sociétés d’assurance (FFSA), (« L’assurance vie en mars 2015 »). 691. Étude Allianz, Global Wealth report 2014 : 68 890 € par habitant en France contre 63 851 € par habitant en Allemagne.
 
 <!-- p. 557 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12398,7 +11870,6 @@ En Allemagne, lorsqu’une retraite complémentaire existe, le taux de cotisatio
 
 <!-- p. 558 -->
 <!-- entete-page: 550 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 salariés du secteur privé contribuaient à hauteur de 4,5 Md€ seulement sur un total de 35 Md€ de cotisations ; les contractuels de la fonction publique cotisaient à leur régime spécifique à hauteur de 1 Md€ seulement sur un total de 17 Md€ de cotisations.
 
@@ -12415,7 +11886,6 @@ S’agissant du régime général des salariés du secteur privé, les cotisatio
 \695. Die Struktur der Arbeitskosten in der deutschen Wirtschaft, Christoph Schröder, mai 2014. 696 . Voir chapitre IV du présent rapport : les cotisations sociales : une place prépondérante mais en déclin dans le financement de la sécurité sociale, une cohérence et une lisibilité à rétablir.
 
 <!-- p. 559 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12459,7 +11929,6 @@ Sur un plan économique, la part du financement des retraites des salariés du s
 
 <!-- p. 560 -->
 <!-- entete-page: 552 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 vieillesse, historiquement compensés par des impôts et taxes affectés, soit un montant supérieur à ces derniers (7,1 Md€).
 
@@ -12498,7 +11967,6 @@ Source :  Cour des comptes d’après la DRV (hors Knappschaft) et le BMAS. 699.
 [^15]: 15 Md€
 
 <!-- p. 561 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12522,22 +11990,21 @@ En Allemagne, selon le rapport de la DRV pour l’année 2013, des pensions d’
 
 <!-- p. 562 -->
 <!-- entete-page: 554 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 subventions aux régimes spéciaux sont du même ordre de grandeur en France et en Allemagne, mais les transferts de compensation sont plus élevés dans notre pays, sous l’effet principalement d’un nombre de bénéficiaires plus important dans les régimes agricoles.
 
 Tableau n° 90 :  transferts de l’État et des régimes de sécurité sociale
 
 <!-- tableau id=p562-t257 pages=562 -->
-vers d’autres régimes en 2013
+- **Titre** : vers d’autres régimes en 2013
 
 |  | France | Allemagne |
 | --- | --- | --- |
 | Transfert de l’État vers les régimes spéciaux | 7,6 Md€ (900 000 bénéficiaires) | 5,5 Md€ (mineurs-cheminots-marins), 1 million de bénéficiaires, 2,2 Md€ (exploitants agricoles), 600 000 bénéficiaires |
 | › Transferts entre régimes vers les régimes spéciaux | 8 Md€, essentiellement en faveur de 3,3 millions de bénéficiaires des régimes agricoles | 2,3 Md€ pour 1,7 million de bénéficiaires |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après des données de la DREES, de la DRV et du budget fédéral.
+- **Source** : Cour des comptes d’après des données de la DREES, de la DRV et du budget fédéral.
+<!-- /tableau -->
 
 Les retraites des fonctionnaires en France et en Allemagne
 
@@ -12548,7 +12015,6 @@ Le droit allemand établit une différence de principe entre les retraites de dr
 \702. En Allemagne, seule une minorité de salariés du secteur public (1,7 million) a le statut de fonctionnaire. Les fonctionnaires peuvent être employés aussi bien par l’État fédéral que par des collectivités locales ; leur régime de retraite inclut aussi les juges et les militaires qui relèvent par ailleurs d’un statut spécifique. La majorité des postes du secteur public sont occupés par des contractuels (environ 5 millions de personnes).
 
 <!-- p. 563 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12566,7 +12032,6 @@ L’âge effectif de départ des fonctionnaires allemands n’est pas significat
 
 <!-- p. 564 -->
 <!-- entete-page: 556 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 d’un quart (de l’ordre de 2 300 € par mois en Allemagne707 contre 1 900 € par mois en France). La pension des fonctionnaires allemands est intégralement fiscalisée, à la différence de celles des retraités de la DRV (voir infra) ; le régime français n’opère quant à lui pas de distinction avec les autres retraités, toutes les pensions étant soumises à l’impôt sur le revenu.
 
@@ -12585,7 +12050,6 @@ Par la suite, des ajustements paramétriques sont intervenus régulièrement, po
 \707. Fachserie 14, Reihe 6.1, Statistisches Bundesamt. 708. Un tableau détaillé des réformes intervenues dans les deux pays est présenté en annexe.
 
 <!-- p. 565 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12605,7 +12069,6 @@ En termes de répartition de la charge des réformes entre les parties prenantes
 
 <!-- p. 566 -->
 <!-- entete-page: 558 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - En Allemagne, des réformes visant plus explicitement à préserver la compétitivité des entreprises
 
@@ -12620,7 +12083,6 @@ Soumise à des perspectives démographiques nettement plus dégradées que la Fr
 - depuis la réforme Riester de 2001, les pensions ont été revalorisées à nouveau en fonction des salaires bruts, mais aussi des dépenses des salariés au titre de leur plan Riester714. En contrepartie, un soutien à la capitalisation privée a été mis en œuvre. Les plans Riester sont ainsi apparus comme appelés à contrebalancer la quasi-totalité de la baisse anticipée du taux de remplacement dans le régime légal (baisse 711. Les années d’école et de formation au-delà de 16 ans étaient prises en compte dans le calcul de la durée d’assurance, à concurrence de treize années. 712. Pr. B. Rürup, in Les réformes de la protection sociale en Allemagne, 2013, DREES-CIRAC. 713. Cette borne ne jouant toutefois pas un rôle identique dans les deux pays (voir infra). 714. Ce facteur qui conduisait à réduire la retraite légale au fur et à mesure que progresserait la capitalisation privée est abandonné depuis 2013.
 
 <!-- p. 567 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12642,7 +12104,6 @@ En définitive, soumise à des perspectives démographiques nettement moins favo
 
 <!-- p. 568 -->
 <!-- entete-page: 560 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 mêmes paramètres que la France (bornes d’âge, indexation) et dans un calendrier comparable, mais de manière sensiblement plus appuyée.
 
@@ -12667,7 +12128,6 @@ Le régime de base français est moins avantageux que le régime légal allemand
 Le calcul de la retraite légale allemande fait intervenir un plafond au niveau du double du salaire moyen, qui revient à plafonner les pensions à 2 645 € par mois (en 2015, Länder de l’Ouest). Par comparaison, la retraite de base française est plafonnée à un demi-plafond de la sécurité sociale, soit 1 585 € par mois (en 2015).
 
 <!-- p. 569 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12687,19 +12147,18 @@ En Allemagne, à l’issue des dernières réformes, les conditions d’âge int
 
 <!-- p. 570 -->
 <!-- entete-page: 562 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p570-t201 pages=570 -->
-Tableau n° 91 :  les conditions d’âge dans le régime légal allemand
+- **Titre** : Tableau n° 91 :  les conditions d’âge dans le régime légal allemand
 
 |  | Génération 1950 | Génération 1964 (terme de la réforme) |
 | --- | --- | --- |
 | Cas général, à partir de 5 années de cotisation | 65 ans Pas de liquidation anticipée possible même avec décote | 67 ans Pas de liquidation anticipée possible même avec décote |
 | › Carrière « particulièrement longue » : au moins 45 ans d’assurance | 63 ans si 45 ans d’assurance Pas de liquidation anticipée possible même avec décote | 65 ans si 45 ans d’assurance Pas de liquidation anticipée possible même avec décote |
 | › Carrière « longue » : au moins 35 ans d’assurance Chômeurs avec au moins 15 ans d’assurance | 65 ans Liquidation anticipée possible (dès 63 ans) avec décote de 3,6 % par an | 67 ans Liquidation anticipée possible (dès 63 ans) avec décote de 3,6 % par an |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après la DRV. La durée d’assurance s’entend tous régimes. Les lignes du tableau relatives à la carrière « particulièrement longue » et à la carrière « longue » retracent l’effet du « Rentenpaket » de 2014.
+- **Source** : Cour des comptes d’après la DRV. La durée d’assurance s’entend tous régimes. Les lignes du tableau relatives à la carrière « particulièrement longue » et à la carrière « longue » retracent l’effet du « Rentenpaket » de 2014.
+<!-- /tableau -->
 
 Au total, les statistiques relatives à l’âge effectif de départ à la retraite font apparaître un écart de l’ordre de deux années entre les deux pays : selon les données du COR, les retraités du régime général nés entre 1938 et 1946 ont en moyenne liquidé leurs droits à 61,5 ans ; cet âge a atteint 62 ans en 2013. Le dernier rapport annuel de la DRV montre que la majorité des assurés allemands liquide ses droits à 65 ans et que la moyenne est de l’ordre de 64 ans.
 
@@ -12708,7 +12167,6 @@ Les simulations effectuées par le COR 718 sur la base d’une carrière complè
 \718. Les facteurs de modulation du montant de la pension selon l’âge de départ à la retraite et la durée validée en France et à l’étranger, COR, 25 novembre 2014. Ces simulations reposent sur l’hypothèse de carrières complètes.
 
 <!-- p. 571 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12746,24 +12204,21 @@ Cet écart en faveur des retraités français, dans il est vrai un contexte dém
 
 Tableau n° 92 : âge effectif de sortie du marché du travail,
 
-###### 2014 et projection 2040
-
 <!-- tableau id=p571-t561 pages=571 -->
-2014 et projection 2040
+- **Titre** : 2014 et projection 2040
 
 |  | Hommes › 2014 | Hommes › 2040 | Femmes › 2014 | Femmes › 2040 |
 | --- | --- | --- | --- | --- |
 | France | 60,8 | 63,1 | 60,9 | 63,1 |
 | Allemagne | 65,1 | 65,7 | 64,2 | 65,3 |
-<!-- /tableau -->
 
-Source :   « Ageing report 2015 ».
+- **Source** : « Ageing report 2015 ».
+<!-- /tableau -->
 
 \719. L’âge de sortie du marché du travail est estimé d’après la variation des taux d’activité et ne coïncide donc pas nécessairement avec l’âge de la liquidation.
 
 <!-- p. 572 -->
 <!-- entete-page: 564 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 3 - Des dispositifs de solidarité dans l’ensemble plus marqués en France au niveau des régimes de base
 
@@ -12776,7 +12231,6 @@ S’agissant des minima de pension, il existe en Allemagne uniquement un minimum
 \720. La durée maximale de chômage indemnisé est de 12 mois en Allemagne pour les moins de 50 ans et jusqu’à 24 mois au-delà. Elle est en France de 24 mois pour les moins de 50 ans et jusqu’à 36 mois au-delà. 721. L’accord de coalition actuel prévoit d’examiner dans la législature l’opportunité d’instaurer un minimum de pension plus élevé que le minimum social actuel, dont le bénéfice serait réservé aux personnes ayant une durée minimale d’assurance. 722. En 2010, cette allocation concernait 412 000 bénéficiaires.
 
 <!-- p. 573 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12792,7 +12246,6 @@ En France, selon le rapport726 réalisé, en application de la loi de janvier 20
 
 <!-- p. 574 -->
 <!-- entete-page: 566 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En Allemagne, il n’existe pas d’équivalent à la majoration de 10 %
 
@@ -12811,7 +12264,6 @@ En Allemagne, les retraites de base de la DRV évoluent en fonction des salaires
 \727. Un point par enfant né avant 1992 (porté à deux en 2014 par la réforme de la Müterrente, 3 points par enfant né après cette date). 728. La complémentaire des contractuels de la fonction publique accorde ainsi une réversion sous conditions de ressources.
 
 <!-- p. 575 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12845,7 +12297,6 @@ Cette évolution est d’abord le reflet d’une stratégie de compétitivité p
 
 <!-- p. 576 -->
 <!-- entete-page: 568 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 comprimer leurs salaires réels bien davantage que leurs homologues françaises entre 2001 et 2008, avec un effet mécanique sur l’indexation des retraites. Ainsi, les salaires réels ont augmenté de près de 10 % en France sur la période, alors qu’ils ont légèrement baissé en Allemagne (-2 %) au cours de la même période730. Les retraites ont progressé encore moins vite que les salaires, d’au moins 5 %731.
 
@@ -12864,7 +12315,6 @@ En France, les retraités disposent de nombreux dispositifs favorables : exempti
 \730. Eurostat. 731. Rapprochement des données Eurostat et DRV. 732 . Ainsi, pour les retraités percevant déjà une retraite avant 2005, le taux d’exonération n’est plus que de 50 % et par la suite, jusqu’en 2040, la part de la retraite soumise à impôt sur le revenu augmente de 2 % par an pour chaque nouvelle génération de retraités. La part des cotisations salariales soumises à cet impôt diminue en parallèle, d’ici 2025, de 40 % à 0 %.
 
 <!-- p. 577 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12879,7 +12329,7 @@ Tableau n° 93 :  retraite moyenne brute de droit direct,
 régime général français et régime légal allemand en 2013
 
 <!-- tableau id=p577-t321 pages=577 -->
-En euros
+- **Titre** : En euros
 
 |  | Ensemble | Femmes | Hommes (écart / femmes) | Écart de salaires H/F |
 | --- | --- | --- | --- | --- |
@@ -12887,9 +12337,9 @@ En euros
 | Allemagne - DRV734 |  | 571 | 994 (+74 %) 982 (+31 %) 1 046 (+100 %) | \+22,4 % |
 | Est | 760 | 749 |  |  |
 | Ouest |  | 522 |  |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après des données de la CNAVTS, de DRV, de l’INSEE et d’Eurostat.
+- **Source** : Cour des comptes d’après des données de la CNAVTS, de DRV, de l’INSEE et d’Eurostat.
+<!-- /tableau -->
 
 L’écart des pensions de droit direct entre hommes et femmes est très marqué en Allemagne : +74 % contre +29 % en France. En Allemagne, les femmes bénéficient de retraites plus élevées à l’Est, en raison de carrières plus complètes ; c’est l’inverse pour les hommes, le montant du salaire devenant ici déterminant.
 
@@ -12899,7 +12349,6 @@ Compte tenu des régimes complémentaires obligatoires735 et de l’incidence de
 
 <!-- p. 578 -->
 <!-- entete-page: 570 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 les femmes de plus de 65 ans 737, la pension moyenne pouvant être estimée pour l’ensemble des retraités de plus de 65 ans à environ 1 250 € d’après les données de la DREES.
 
@@ -12908,7 +12357,6 @@ En Allemagne en revanche, on peut évaluer pour les plus de 65 ans le montant mo
 \737. Champ : tous retraités d’un droit direct ou indirect, source EIR 2012. Le choix de retenir ici les plus de 65 ans est dicté par le souci de comparabilité avec les données allemandes.
 
 <!-- p. 579 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12919,7 +12367,7 @@ Tableau n° 94 :  retraite moyenne brute de droit direct versée par les
 principaux régimes en Allemagne en 2011
 
 <!-- tableau id=p579-t213 pages=579 -->
-En €
+- **Titre** : En €
 
 | 2011 | Hommes › Proportion des retraités de plus de 65 ans concernés | Hommes › Montant moyen mensuel des droits directs | Femmes › Proportion des retraitées de plus de 65 ans concernées | Femmes › Montant moyen mensuel des droits directs | Ensemble (Allemagne) › Montant des droits directs (+ de 65 ans) | Ensemble (France) › Montant des droits directs (tous âges de retraités)738 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12936,9 +12384,9 @@ En €
 | Complémentaire de la fonction publique |  |  |  |  | 315 | Sans objet |
 | + | 10 % | 398 | 10 % | 253 |  |  |
 | Ensemble des droits directs |  | 1 599 |  | 643 | 1 071 moyenne pondérée739 | 1 250 (2012) |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après des données de la DREES, Alterssicherungsbericht 2012.
+- **Source** : Cour des comptes d’après des données de la DREES, Alterssicherungsbericht 2012.
+<!-- /tableau -->
 
 L’effet de la réversion atténue les écarts entre hommes et femmes, d’une même proportion de 37 % dans les deux pays. La retraite moyenne totale tous régimes passe ainsi en France à 1 702 € pour les hommes et à 1 179 € pour les femmes, soit un montant moyen porté à 1 412 €. En Allemagne, les hommes perçoivent en moyenne une retraite de 1 659 €, les femmes de 1 026 €, la moyenne des deux sexes s’élevant à 1 306 € (pour les plus de 65 ans, données 2012).
 
@@ -12946,7 +12394,6 @@ L’effet de la réversion atténue les écarts entre hommes et femmes, d’une 
 
 <!-- p. 580 -->
 <!-- entete-page: 572 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Si les pensions des hommes sont ainsi très comparables dans les deux pays, se marque un écart important (de l’ordre de 15 %) entre celles des femmes, dans un sens favorable aux retraitées françaises. Cet écart s’explique pour l’essentiel par des carrières féminines moins complètes en Allemagne qu’en France dans les décennies précédentes. Cette situation est en partie transitoire : dans la période récente, le taux d’activité professionnelle des femmes Outre-Rhin a rejoint et dépassé celui constaté en France. L’introduction de la Mütterrente devrait aussi contribuer à une convergence. Ce constat doit toutefois être nuancé par un recours des femmes au temps partiel qui demeure plus marqué en Allemagne (47 % contre 31 % en France) et qui se répercute sur les droits à retraite.
 
@@ -12965,7 +12412,6 @@ Différents facteurs dont la pondération est délicate conduisent toutefois à 
 \740. Une décomposition des différences de niveaux de vie des actifs et des retraités en Europe, Carole Bonnet, Olivier Bontout et Anne-Juliette Lecour, 2014. S’y ajoute l’impact d’un patrimoine moyen plus élevé en France et davantage concentré dans notre pays au profit des générations plus âgées. 741. La notion de revenu équivalent prend en compte la taille du ménage.
 
 <!-- p. 581 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -12997,7 +12443,6 @@ Le taux de cotisation applicable chaque année est lui-même simultanément fix�
 
 <!-- p. 582 -->
 <!-- entete-page: 574 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de réserves équivalentes à au moins 0,2 mois et au plus 1,5 mois de dépenses. Il doit respecter un plafond fixé à 20 % jusqu’en 2020 et à 22 % jusqu’en 2030.
 
@@ -13016,7 +12461,6 @@ Comme l’indique le graphique ci-après, ces objectifs n’ont pu être atteint
 \743. Selon le dernier rapport annuel, le taux de remplacement avant impôt (pour un retraité à carrière complète au salaire médian) s’établirait à 48 % en 2014, avec une baisse prévue jusqu’à 44,4 % en 2028. Le niveau des cotisations atteindrait 21,4 % en 2028. Les bornes légales sont donc à ce stade respectées jusqu’à l’horizon de prévision tel que fixé par la loi-cadre de 2001, ce qui a d’ailleurs toujours été le cas à ce jour, le cas échéant au prix de réformes. 744. L’effet du « facteur Riester » a ainsi été reporté, une règle selon laquelle les pensions ne peuvent baisser en termes nominaux a été ajoutée, le taux de cotisation qui aurait dû selon la formule de calcul être abaissé dernièrement à 18,3 % ne l’a été qu’à 18,7 %. À chaque fois, ces ajustements ont requis l’intervention d’une loi. Par ailleurs, dans le passé, le gouvernement allemand a dû recourir à certaines dispositions telles que la baisse du montant de la réserve obligatoire de la DRV ou l’accélération des paiements des cotisations par les entreprises.
 
 <!-- p. 583 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -13082,7 +12526,6 @@ Dans ce contexte, cet apport de ressources a permis de réduire le taux de cotis
 
 <!-- p. 584 -->
 <!-- entete-page: 576 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Graphique n° 39 : évolution du taux de cotisation à l’assurance légale
 
@@ -13119,7 +12562,6 @@ Ce mode de pilotage est demeuré cependant imprécis et peu encadré, faute que 
 La loi du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites a apporté à cet égard un progrès significatif. Elle a précisé les indicateurs à suivre : taux de remplacement, durée projetée de
 
 <!-- p. 585 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -13137,7 +12579,6 @@ Une augmentation pourrait également survenir en Allemagne : le BMAS estime qu�
 
 <!-- p. 586 -->
 <!-- entete-page: 578 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Graphique n° 40 : évolution du taux de cotisation748 au régime général
 
@@ -13150,7 +12591,6 @@ Par ailleurs, l’examen sur longue période de la structure du financement du s
 [^748]: 748 . Comme indiqué supra, le taux de cotisation ne reflète pas la réalité de l’incidence des cotisations sur le coût du travail tel qu’elle peut être ressentie par les entreprises, en raison des allègements généraux de charges en France jusqu’à 1,6 SMIC, qui n’a pas d’équivalent en Allemagne. Dans ce dernier pays, seuls les « mini » et les « midi-jobs » (jusqu’à 850 €) sont soumis à des taux de cotisation dérogatoires, selon une logique différente puisque les droits sont affectés à due proportion. 749. Le taux français et le taux allemand du graphique précédent ne sont pas ici directement comparables, le second ne prenant pas en compte les cotisations éventuelles acquittées au titre d’un régime complémentaire d’entreprise. Si l’on ne considère que le régime de base, le taux de cotisation sous le plafond en France a augmenté depuis 1993 de 0,6 point, passant de 14,75 % à 15,35 %.
 
 <!-- p. 587 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -13198,7 +12638,6 @@ Champ : France : CNAVTS + FSV. Allemagne : DRV. Source :  Cour des comptes, DRV.
 
 <!-- p. 588 -->
 <!-- entete-page: 580 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En définitive, en partie du fait d’une contrainte démographique moindre, la France a fait le choix de préserver davantage le niveau des pensions que l’Allemagne, sans pour autant augmenter fortement les cotisations.
 
@@ -13221,7 +12660,6 @@ Dans le passé récent, le contexte économique a été plus favorable à la sou
 En outre, si l’espérance de vie à la naissance est identique pour les hommes dans les deux pays, elle est de deux ans plus courte pour les femmes en Allemagne qu’en France. S’agissant de l’espérance de vie à 65 ans, le même écart de deux ans est observé au bénéfice des femmes en France et un écart d’un an est cette fois constaté au bénéfice des hommes en France. Il en résulte une pression accrue sur les coûts du système de retraite français.
 
 <!-- p. 589 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -13238,14 +12676,14 @@ En France, le taux de fécondité a retrouvé dès 1993 son niveau de 1973 (2 en
 Dans ce contexte, les ratios de dépendance sont appelés à diverger rapidement au-delà de 2025, plaçant le système de retraites allemand sous une contrainte beaucoup plus forte que son homologue français.
 
 <!-- tableau id=p589-t394 pages=589 -->
-Graphique n° 43 : évolution passée et projetée du ratio de dépendance
+- **Titre** : Graphique n° 43 : évolution passée et projetée du ratio de dépendance
 
 |  |  |
 | --- | --- |
 | 80 60 40 20 0 | 1990 1995 2000 2005 2010 2015 2020 2025 2030 2035 2040 2045 2050 2055 2060 ratio de dépendance France ratio de dépendance Allemagne |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après données Eurostat jusqu’en 2013, hypothèses pour le « Ageing Report 2015 ».
+- **Source** : Cour des comptes d’après données Eurostat jusqu’en 2013, hypothèses pour le « Ageing Report 2015 ».
+<!-- /tableau -->
 
 La population allemande décroîtrait de 80,8 millions en 2013 jusqu’à un niveau situé entre à 67,6 millions (Destatis, 2015, scénario bas de migration) et 73,1 millions (scénario haut) en 2060, tandis que la France compterait 73,6 millions d’habitants à cette même date selon le scénario central de l’INSEE, contre 66,3 millions actuellement.
 
@@ -13253,7 +12691,6 @@ La population allemande décroîtrait de 80,8 millions en 2013 jusqu’à un niv
 
 <!-- p. 590 -->
 <!-- entete-page: 582 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - De nouveaux ajustements prévisibles dans les deux pays
 
@@ -13270,7 +12707,6 @@ En outre, dans les deux pays, les résultats sont évidemment sensibles au nivea
 En France, les dernières projections du COR752 montrent que le système de retraites reste déficitaire dans tous les scénarios au moins jusqu’en 2025, pour un montant cumulé compris entre -2,8 et -4 points de PIB courant. Par la suite, il n’est équilibré que dans les scénarios favorables (A’, A et B), dans lesquels le taux de chômage est de 4,5 % de la population active sur toute la période (et les revenus d’activité augmenteraient respectivement de 2 %, de 1,8 % et de 1,5 % par an). Il reste déficitaire dans les scénarios (C et C’) où le chômage est de 7 % (et dans lesquels l’augmentation des revenus d’activité en termes réels est de 1,3 % ou de 1 % par an). Selon le COR, à un horizon de 20 ans, un 751. Rapport annuel du COR, juin 2015. 752. Rapport annuel juin 2015.
 
 <!-- p. 591 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -13292,7 +12728,6 @@ D’autres travaux sous l’égide du Sachverstaendigenrat 753 montrent en outre
 
 <!-- p. 592 -->
 <!-- entete-page: 584 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 augmentation n’est pas jugée souhaitable, telles qu’un nouveau recul de l’âge légal de départ à la retraite (à 68 ou 69 ans au lieu de 67 ans), perspective soulevée par le Sachverstaendigenrat.
 
@@ -13305,7 +12740,6 @@ En définitive, l’équilibre des régimes de retraite dans les deux pays n’e
 \755. Elles reposent cependant in fine sur un scénario de convergence entre États européens pour ce qui est de certains paramètres et non pas sur la simple continuation des tendances passées. Ainsi, pour l’Allemagne, elles supposent un rebond de la fécondité qui n’est pas observable en tendance et, de même pour la France, une baisse du chômage. Par construction, elles tendent donc à favoriser la prédiction d’un rapprochement des situations. Par ailleurs, le rapport n’a pas pour objet d’évaluer si les systèmes de retraites seront équilibrés à terme, mais seulement d’estimer le niveau tendanciel des dépenses et l’évolution des retraites servies en fonction des réformes déjà adoptées. 756. D’autant que la comparaison de ces ratios est perturbée en défaveur de la France par la non-prise en compte des complémentaires dans les données allemandes et de certains régimes spéciaux (avec un effet de l’ordre de 1 % à 1,3 % du PIB).
 
 <!-- p. 593 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -13325,7 +12759,6 @@ L’un et l’autre pays ont cherché au cours des années 2000 à instituer un 
 
 <!-- p. 594 -->
 <!-- entete-page: 586 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La priorité plus marquée donnée aux objectifs de compétitivité économique et d’équilibre financier du système de retraites et le caractère encore plus significatif des enjeux démographiques ont conduit l’Allemagne à mettre en œuvre des réformes plus rapides et plus profondes que celles menées par la France.
 
@@ -13340,7 +12773,6 @@ Enfin, le régime de base des salariés en Allemagne bénéficie d’un financem
 Le mode de pilotage du système de retraites allemand comporte des mécanismes automatiques qui permettent par des ajustements réguliers d’en garantir l’équilibre, mais supposent d’être très attentifs à leurs conséquences éventuelles quand ils jouent sur la situation des retraités. Par comparaison, celui du système de retraites français, s’il vient d’être renforcé dans des conditions qui marquent un progrès, ne préjuge pas aussi nettement de la hiérarchie des objectifs poursuivis. Il laisse aux pouvoirs publics toute latitude pour agir ou non selon des leviers qu’il leur appartient de définir. Cette latitude peut conduire à reporter des efforts nécessaires jusqu’à ce qu’ils deviennent inévitables sous forme d’une réforme de grande ampleur, à la pédagogie difficile, là où notre système de retraites gagnerait à s’inscrire dans un mouvement d’adaptations en continu.
 
 <!-- p. 595 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 
@@ -13358,12 +12790,11 @@ En dépit d’un contexte démographique très différent, la France pourrait ai
 
 <!-- p. 596 -->
 <!-- entete-page: 588 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Annexe : principales réformes des systèmes de retraites en Allemagne et
 
 <!-- tableau id=p596-t213 pages=596 -->
-en France (1990-2015)
+- **Titre** : en France (1990-2015)
 
 |  | Allemagne | France |
 | --- | --- | --- |
@@ -13371,12 +12802,11 @@ en France (1990-2015)
 | 1995-2005 | 1998 : attribution d’un point de TVA au financement des retraites 1999 : attribution d’une partie du produit de la taxe sur les carburants au financement des retraites 2001/2 : réforme Riester. Incitation à la capitalisation privée et prise en compte des montants investis dans l’indexation des retraites, qui passe du salaire net au salaire brut. Plafonnement des hausses de cotisation. 2003 : hausse du taux de cotisation 2004 : ajout d’un facteur de soutenabilité dans l’indexation des retraites. | 2003 : indexation de la durée d’assurance requise pour le taux plein sur l’espérance de vie (41,5 ans). Introduction du PERP et du PERCO. 1993-1996 : accord AGIRC-ARRCO sur l’évolution de la valeur du point, les taux de cotisation et les taux d’appel. |
 | 2005-2010 | 2007 : augmentation progressive des bornes d’âge, de 65 à 67 ans et de 43 à 45 ans. 2008 : hausse du taux de cotisation. | 2006 : hausse des cotisations CNAVTS 2010 : augmentation progressive des bornes d’âge pour l’ouverture des droits, de 60 à 62 ans. |
 | 2010-2015 | 2012-2015 : baisse des cotisations 2014 : RentenPaket : octroi de points supplémentaires aux mères ayant élevé des enfants, ouverture d’une possibilité (transitoire) de départ à 63 ans avec 45 ans de cotisation (qui pourrait en pratique bénéficier à un salarié sur 3). | 2012 : extension des possibilités de départ avant 62 ans pour les carrières longues 2014 : augmentation des cotisations de 0,3 point d’ici 2017, poursuite de l’allongement de la durée d’assurance requise pour le taux plein (43 ans en 2035). Passage à la référence du revenu plutôt qu’à celle de l’impôt acquitté pour la détermination du taux de CSG applicable aux retraités. Gel des pensions de base jusqu’en octobre 2014. Fiscalisation des majorations de pension. À l’AGIRC-ARRCO, augmentation des cotisations et revalorisation inférieure à l’inflation pour 2014 et 2015. |
+
+- **Source** : Cour des comptes.
 <!-- /tableau -->
 
-Source :  Cour des comptes.
-
 <!-- p. 597 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre XVI
 
@@ -13385,7 +12815,6 @@ Source :  Cour des comptes.
 # en France et en Allemagne
 
 <!-- p. 599 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13405,7 +12834,6 @@ Les constats qui s’en dégagent mettent en évidence un socle commun, mais des
 
 <!-- p. 600 -->
 <!-- entete-page: 592 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Approche méthodologique
 
@@ -13426,7 +12854,6 @@ Le présent chapitre n’a pas pour ambition de comparer les systèmes de santé
 Proches en proportion des richesses nationales respectives, les dépenses de santé diffèrent également peu par habitant : 3 611,1 € pour l’Allemagne contre 3 465,8 € pour la France en 2012. Elles ont progressé dans les deux cas à un rythme rapide entre 2000 et 2009 (+2,1 % par an en termes réels). Cette dynamique s’est poursuivie ensuite au même
 
 <!-- p. 601 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13488,22 +12915,21 @@ Si les dépenses de santé des deux pays se situent dans une fourchette étroite
 
 <!-- p. 602 -->
 <!-- entete-page: 594 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tableau n° 95 : dépenses de santé par type en France et en Allemagne
 
 (2013)
 
 <!-- tableau id=p602-t213 pages=602 -->
-En %
+- **Titre** : En %
 
 | Pays | Soins en milieu hospitalier | Soins ambulatoires | Soins de longue durée | Biens médicaux | Services pour la collectivité |
 | --- | --- | --- | --- | --- | --- |
 | France | 37 | 22 | 11 | 21 | 9 |
 | Allemagne | 29 | 30 | 12 | 20 | 9 |
-<!-- /tableau -->
 
-Source :   OCDE.
+- **Source** : OCDE.
+<!-- /tableau -->
 
 Du côté de la médecine de ville, les fortes dépenses qui apparaissent en Allemagne sont à rapporter au nombre plus élevé, de près de 50 % par rapport à la France, des consultations par habitant, alors que les densités de médecins de ville sont proches (1,9 pour 1 000 habitants en Allemagne contre 1,8 pour 1 000 en France759), ce qui aboutit à un niveau de revenu nettement supérieur en Allemagne, pour les généralistes (138 000 € par an en 2011760 contre 82 020 € en France) comme pour les spécialistes (181 000 € contre 133 460 €). Les effectifs rapportés à la population des autres professions de santé sont également plus importants en Allemagne, qu’il s’agisse des dentistes (0,67 pour 1 000 habitants contre 0,56) ou des infirmiers (1,9 pour 1 000 contre 1,5).
 
@@ -13514,7 +12940,6 @@ Deux autres facteurs contribuent en revanche à ces différences de poids relati
 \759. L’Allemagne compte en revanche davantage de spécialistes : 2,32 pour 1 000 habitants en 2012, contre 1,76 en France. 760. Les statistiques de revenu des médecins, tant allemandes que françaises, ne sont pas disponibles pour les années plus récentes. En revanche, les données concernant notre pays, établies à partir d’enquêtes fiscales, prennent en compte les dépassements d’honoraires et les exonérations de charges dont bénéficient les médecins. 761. L’activité de l’hôpital en soins de ville est significative en France, plus récente et limitée en Allemagne. 762. Données OCDE relatives à 2011.
 
 <!-- p. 603 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13536,7 +12961,6 @@ Les caisses d’assurance maladie sont gérées de façon paritaire entre repré
 
 <!-- p. 604 -->
 <!-- entete-page: 596 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’organisation des caisses d’assurance maladie en Allemagne
 
@@ -13553,7 +12977,6 @@ Ces dispositions ont eu des effets importants sur le nombre de caisses, qui éta
 [^765]: 765 . Aujourd’hui, seuls les agriculteurs relèvent obligatoirement du système des caisses agricoles. 766. Les caisses peuvent, lorsque c’est le cas, prélever sur leurs réserves pour limiter le montant des cotisations supplémentaires. 767. Les cotisations des employeurs ne sont en revanche pas susceptibles d’être modulées. 768. L’information des assurés sur les taux de cotisation supplémentaires doit être assurée en indiquant le cas échéant les tarifs plus avantageux proposés par la concurrence.
 
 <!-- p. 605 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13577,7 +13000,6 @@ Mais elle en diffère sur plusieurs points. L’assurance maladie est fondée en
 
 <!-- p. 606 -->
 <!-- entete-page: 598 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de la sécurité sociale qui font du Parlement, qui adopte chaque année l’objectif national de dépenses d’assurance maladie (ONDAM), la clef de voûte du système.
 
@@ -13596,20 +13018,19 @@ Tableau n° 96 : répartition des dépenses de santé par type de
 financement en 2012
 
 <!-- tableau id=p606-t541 pages=606 -->
-En %
+- **Titre** : En %
 
 | Pays | Administrations publiques hors sécurité sociale | Sécurité sociale771 | Versements nets des ménages | Assurance privée | Autres |
 | --- | --- | --- | --- | --- | --- |
 | France | 3,9 | 73,8 | 7,8 | 13,8 | 0,6 |
 | Allemagne | 6,8 | 70,4 | 12,2 | 9,6 | 1,0 |
-<!-- /tableau -->
 
-Source :   OCDE.
+- **Source** : OCDE.
+<!-- /tableau -->
 
 \770. En outre, l’État fédéral mais aussi les Länder et les communes remboursent directement une proportion élevée des frais médicaux engagés par leurs agents. 771. Il s’agit de l’ensemble des acteurs intervenant pour prendre en charge des dépenses de santé, dont les accidents du travail.
 
 <!-- p. 607 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13620,7 +13041,7 @@ La prise en charge par les systèmes de sécurité sociale, elle est globalement
 Tableau n° 97 : dépenses de santé par financeur en Allemagne en
 
 <!-- tableau id=p607-t354 pages=607 -->
-2012772 En Md€ et en %
+- **Titre** : 2012772 En Md€ et en %
 
 | Financeur | Montant pris en charge | Proportion prise en charge |
 | --- | --- | --- |
@@ -13633,15 +13054,14 @@ Tableau n° 97 : dépenses de santé par financeur en Allemagne en
 | Employeurs | 12,9 | 4,3 % |
 | Ménages | 40,6 | 13,5 % |
 | Total des dépenses de santé | 300,4 | 100,0 % |
-<!-- /tableau -->
 
-Source :  Statistisches Bundesamt, 2014.
+- **Source** : Statistisches Bundesamt, 2014.
+<!-- /tableau -->
 
 \772. Les données de ce tableau ne correspondent pas exactement à celles du tableau précédent, en raison de conventions de classement et de comptabilisation des dépenses différentes entre l’OCDE et l’Office statistique allemand. 773. Le chiffre donné par l’office statistique fédéral pour l’année 2012 diffère de celui des dépenses du Fonds de santé pour cette même année (184,25 Md€) parce que ce fonds comptabilise dans ses dépenses les mises en réserve provenant de ses excédents de l’année et que certaines de ses autres dépenses, pour un montant faible, ne sont pas retenues par l’Office statistique comme faisant partie des dépenses de santé (« Explications des données retenues dans les statistiques », comptabilité des dépenses de santé, code 23611, p. 3 et 4, Statistischesbundesamt, 2014).
 
 <!-- p. 608 -->
 <!-- entete-page: 600 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Des évolutions contrastées
 
@@ -13656,7 +13076,6 @@ Le poids des dépenses a également été réduit grâce à la mise en place de 
 Pour atténuer l’impact de ces co-paiements, l’Allemagne a mis en place en 2004, au terme d’une longue évolution, un « bouclier sanitaire » protégeant de façon uniforme l’ensemble de la population couverte par 774. Sauf pour les enfants et les défauts de vision lourds. 775. Ceux qui ne sont pas prescrits par ordonnance ou ne sont pas en rapport avec une entrée, une sortie d’hôpital ou une urgence. 776. Cette catégorie de franchise a cependant pu être supprimée au 1er janvier 2013, grâce à la bonne santé financière de l’AML.
 
 <!-- p. 609 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13678,7 +13097,6 @@ Les patients atteints d’affections de longue durée (ALD), soit 9,6 millions d
 
 <!-- p. 610 -->
 <!-- entete-page: 602 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 l’élargissement de la liste des affections en cause 779 , bénéficient cependant d’une prise en charge à 100 %.
 
@@ -13691,7 +13109,6 @@ Afin de prévenir le renoncement aux soins, a été mise en place en 2000 la cou
 \779. Du fait de la définition de la 31ème (forme évolutive et invalidante d’une affection grave pour des soins prévisibles d’une durée supérieure à six mois) et de la 32ème maladie (plusieurs affections conduisant à un état pathologique nécessitant les mêmes soins) en particulier. 780. Elles ont, notamment du fait des remboursements hospitaliers, augmenté de 1,2 point depuis 2003, où elles ne couvraient que 12,6 % des dépenses de santé en France (base de données santé OCDE). 781 . Voir chapitre XII du présent rapport : l’accès aux soins des ménages défavorisés : un bilan en demi-teinte, une action à mieux cibler, p. 415-448. 782. Voir chapitre XII précité du présent rapport.
 
 <!-- p. 611 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13715,7 +13132,6 @@ En Allemagne, à côté de l’assurance maladie légale, des assurances maladie
 
 <!-- p. 612 -->
 <!-- entete-page: 604 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les dispositifs d’assurance maladie strictement complémentaires ne prennent en revanche en charge en Allemagne que 2 % environ des dépenses de santé. Le niveau de remboursement par l’assurance maladie légale laisse en effet, contrairement à la France, peu d’espace pour des offres de couverture complémentaire dont les assurés ressentent par ailleurs moins le besoin.
 
@@ -13726,7 +13142,6 @@ Les similitudes dans l’organisation et les dépenses du système de santé des
 Sur le plan de la prise en charge des dépenses de soins par l’assurance de base, les chemins suivis se sont également écartés puisque l’Allemagne, qui a maintenu un niveau plus élevé de prise en charge mais sur un périmètre plus restreint, a progressivement associé des franchises croissantes à un « bouclier sanitaire », tandis que la France, dans un contexte de désengagement de l’assurance maladie des soins courants, a concentré les prises en charge sur les soins les plus lourds et les pathologies les plus graves, avec le dispositif des ALD, tout en encourageant le développement de la couverture complémentaire, notamment pour les ménages défavorisés, avec la CMU-C et l’ACS, et pour les salariés.
 
 <!-- p. 613 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13754,7 +13169,6 @@ La nécessité d’assurer l’équilibre simultané de l’ensemble d’entre e
 
 <!-- p. 614 -->
 <!-- entete-page: 606 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La réforme de 2007 a consisté à mettre en place un Fonds de santé qui mutualise l’ensemble des ressources, cotisations de base 784 et subvention publique essentiellement et qui les répartit ensuite entre les caisses en fonction de critères uniformes, en prenant en compte les facteurs sous-tendant leurs dépenses, comme le nombre, l’âge, le sexe et la morbidité des personnes couvertes785.
 
@@ -13781,7 +13195,6 @@ Les niveaux respectifs des cotisations de base des entreprises et des assurés e
 \784. Voir infra schéma n°1. Elles ont donc désormais un taux unique pour toute l’Allemagne. 785 . Ce dispositif, dit de « compensation pour la structure du risque et de la morbidité », a été mis effectivement en place en 2009.
 
 <!-- p. 615 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13801,7 +13214,6 @@ S’ajoutent à ces outils les marges de manœuvre créées par la prudence dans
 
 <!-- p. 616 -->
 <!-- entete-page: 608 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 a) La subvention de l’État fédéral et l’utilisation des réserves
 
@@ -13824,7 +13236,6 @@ Le législateur allemand ne procède pas par des lois annuelles sur le modèle f
 \787. L’évolution de la subvention fédérale et le niveau des réserves sont détaillés infra.
 
 <!-- p. 617 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13850,7 +13261,6 @@ Le principal instrument d’action mis en place par les lois de financement de l
 
 <!-- p. 618 -->
 <!-- entete-page: 610 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cet instrument combine des prévisions de dépenses faites sur une part prépondérante du champ de l’assurance maladie de la sécurité sociale avec des mesures d’économies destinées à atteindre l’objectif fixé. Il a été renforcé par la loi organique du 2 août 2005 qui a réformé le cadre des lois de financement de la sécurité sociale, puisqu’il est depuis lors voté par sous-objectifs décomposant les principaux secteurs de la dépense.
 
@@ -13867,7 +13277,6 @@ Le principal mécanisme de nature à peser sur l’apparition de déficits est c
 Cette contrainte ne joue pas en effet pour la partie de la dette de l’assurance maladie à court terme qui demeure gérée par l’agence centrale des organismes de sécurité sociale (ACOSS), dans l’attente d’un transfert
 
 <!-- p. 619 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -13937,7 +13346,6 @@ En Allemagne, le financement de l’assurance maladie repose essentiellement sur
 
 <!-- p. 620 -->
 <!-- entete-page: 612 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 limite d’un plafond790, réparties à égalité entre les deux contributeurs, à l’exception de la cotisation supplémentaire, qui s’ajoute à ces cotisations de base, mais qui pèse sur les seuls assurés (voir supra). La subvention de l’État fédéral vient en appoint de cette ressource principale791.
 
@@ -14000,7 +13408,6 @@ Dans ce cadre, après deux années de déficits de l’assurance maladie, la loi
 \790. 4 050 € mensuels en 2014. 791. Les recettes sont constituées à 92,6 % par les cotisations et à 7,4 % par la subvention.
 
 <!-- p. 621 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14048,7 +13455,6 @@ En France, les recettes ont été plus diversifiées qu’en Allemagne, puisque 
 
 <!-- p. 622 -->
 <!-- entete-page: 614 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Du fait de la variété de ses ressources et de la moins grande sensibilité du PIB à la crise de 2009, la branche maladie doit en partie son déficit au dynamisme de ses dépenses et au fait que l’objectif national des dépenses d’assurance maladie (ONDAM) a été, sur une grande partie de la période, dépassé.
 
@@ -14099,7 +13505,6 @@ Linéaire (Allemagne AML) Linéaire (France ONDAM)
 Source :  Ministère fédéral de la santé, lois de financement de la sécurité sociale.
 
 <!-- p. 623 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14137,7 +13542,6 @@ La modération des dépenses ne s’est en revanche pas accompagnée d’une dis
 
 <!-- p. 624 -->
 <!-- entete-page: 616 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Des performances inégales en matière de dépenses administratives
 
@@ -14154,7 +13558,6 @@ Les deux pays ont développé des philosophies distinctes de la régulation fina
 \793. Une étude de 2010 montre que les dépenses réelles sont légèrement inférieures à ce chiffre (Rheinish-Westfälisches Institut für Wirtschaftforschung ADMED), Potentiels d’économies dans les coûts administratifs des caisses d’assurance maladie légale (Einsparpotenziale bei den Verwaltungskosten gesetzlicher Kranken-versicherungen). Le ministère fédéral de la santé signale en outre de fortes disparités entre les caisses (de 3,5 % à 6,5 % de dépenses administratives). Les chiffres français et allemands provenant de sources différentes et non harmonisées (CCSS et BMG), des différences de méthodes de comptabilisation peuvent exister. 794. IGF-IGAS, Rapport sur les coûts de gestion de l’assurance maladie, septembre 2013. 795. Le chiffre d’affaire total de l’assurance privée était de 33,2 Md€ en 2014 (rapport d’activité de l’Union des assurances privées), hors assurance dépendance et contrats particuliers. Sur cette somme, 7,7 Md€ concernent l’assurance complémentaire. La même source chiffre à 3,25 Md€ les coûts administratifs de gestion de ces contrats.
 
 <!-- p. 625 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14180,7 +13583,6 @@ Les deux pays sont engagés dans une démarche de rationalisation de leur parc h
 
 <!-- p. 626 -->
 <!-- entete-page: 618 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 chaînes d’hôpitaux privés à but lucratif, notamment dans les Länder orientaux797.
 
@@ -14195,7 +13597,6 @@ Les différences de périmètre et, en particulier, l’existence en France d’
 \797. La répartition des établissements de santé est de 35 % pour les hôpitaux publics, 26 % pour les établissements privés à but non lucratif et 39 % pour les cliniques privées en France et de 30 % pour les hôpitaux publics, 34 % pour les établissements privés à but non lucratif et 34 % pour les cliniques privées à but lucratif en Allemagne.
 
 <!-- p. 627 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14213,7 +13614,6 @@ En conséquence, certaines mesures adoptées récemment, de même que la réform
 
 <!-- p. 628 -->
 <!-- entete-page: 620 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - L’encadrement financier des hôpitaux : la négociation des budgets en Allemagne, une déclinaison de l’ONDAM en France
 
@@ -14234,7 +13634,6 @@ L’Allemagne a mis en place, à la même date qu’en France, une tarification 
 \802. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2011, chapitre VII : tarification à l’activité et convergence tarifaire, p. 199-227, septembre 2011, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 629 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14260,7 +13659,6 @@ L’étape la plus déterminante en termes de régulation de la dépense consist
 
 <!-- p. 630 -->
 <!-- entete-page: 622 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 volume d’activité pondéré (casemix) autorisé auquel sera appliqué le prix unitaire. Ce budget est partiellement opposable aux hôpitaux au travers d’un double mécanisme de dégressivité tarifaire. Le premier mécanisme consiste en un bonus-malus incitant les hôpitaux à rester dans le volume d’activité négocié : une décote de 65 % du prix unitaire est appliquée aux volumes réalisés en dépassement du budget, tandis que les sous-exécutions ouvrent droit à un paiement compensatoire égal à 20 %. Un deuxième mécanisme de décote concerne les augmentations de volumes négociés d’une année sur l’autre. Il se traduit par une moindre progression du prix unitaire négocié au niveau du Land. Un institut de recherche allemand804 a estimé que la progression des volumes pondérés des séjours de 1 % avait conduit entre 2010 et 2013 à une réduction de 0,24 % de la croissance du prix unitaire fixé à l’échelon fédéré. Depuis 2013, ce mécanisme de décote, qui du fait de son articulation avec le prix unitaire du Land, ne touche pas seulement les hôpitaux à l’origine de l’accroissement de l’activité, est neutralisé partiellement pour les établissements dont l’activité n’a pas progressé d’une année sur l’autre.
 
@@ -14271,7 +13669,6 @@ Les outils de régulation ont ainsi été construits en Allemagne à l’inverse
 [^804]: 804 . Étude de l’institut de recherche économique de Rhénanie Nord-Westphalie réalisée à la demande du ministère fédéral de la santé sur les fondements des différences dans les prix unitaires à l’échelon fédéré (décembre 2013). 805. En application de l’article L. 162-22-9-2 du code de la sécurité sociale.
 
 <!-- p. 631 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14293,7 +13690,6 @@ La période récente a été marquée en France par une forte relance de l’inv
 
 <!-- p. 632 -->
 <!-- entete-page: 624 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Des rémunérations des médecins à la fois plus encadrées et plus élevées en Allemagne
 
@@ -14316,7 +13712,6 @@ L’organisation des acteurs de la négociation est un deuxième facteur d’eff
 Un mécanisme de règlement des différends efficace vient enfin assurer qu’une solution sera dans tous les cas trouvée à des problèmes qui mobilisent souvent des positions opposées de la part des prestataires de soins et des caisses d’assurance maladie. Lorsque, comme c’est le cas presque chaque année, les deux parties ne parviennent pas à se mettre
 
 <!-- p. 633 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14338,7 +13733,6 @@ Enfin, contrairement à l’Allemagne, les partenaires de la négociation n’en
 
 <!-- p. 634 -->
 <!-- entete-page: 626 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Des enveloppes de rémunération limitatives en Allemagne
 
@@ -14365,7 +13759,6 @@ Il consiste tout d’abord à déterminer une « enveloppe de rémunération glo
 [^808]: 808 . Les autres paiements concernent les circonstances imprévues comme les épidémies, ainsi que les prestations que les pouvoirs publics souhaitent encourager pour des raisons de santé publique (vaccinations, dépistages, chirurgie ambulatoire, programmes de gestion des maladies chroniques par exemple).
 
 <!-- p. 635 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14374,15 +13767,15 @@ LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 Tableau n° 98 : organisation de la négociation de la rémunération sous
 
 <!-- tableau id=p635-t213 pages=635 -->
-enveloppe des médecins en Allemagne
+- **Titre** : enveloppe des médecins en Allemagne
 
 | Niveau d’organisation | Participants à la négociation | Résultat de la négociation |
 | --- | --- | --- |
 | Bund | - Confédération fédérale des caisses d’assurance maladie<br>- Union fédérale des médecins de caisses (représentées paritairement au sein du Comité d’évaluation) | - Valeur fédérale d’orientation du point<br>- Grille uniforme d’évaluation |
 | › Länder | - Caisses locales d’assurance maladie<br>- Union locale des médecins de caisse | - Adaptation locale de la valeur du point (rare)<br>- Adaptation locale de la grille (rare)<br>- Détermination des volumes de soins conduisant à celle d’une enveloppe de rémunérations globale |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après le code social allemand, livre V.
+- **Source** : Cour des comptes d’après le code social allemand, livre V.
+<!-- /tableau -->
 
 Les paiements concernant les soins extérieurs à « l’enveloppe de rémunération globale liée à la morbidité », s’ils ne sont pas strictement plafonnés, font toutefois l’objet de discussions entre les caisses et les médecins. Dans certains cas, des volumes cibles d’actes sont contractualisés.
 
@@ -14400,7 +13793,6 @@ Les tarifs de remboursement - ou tarifs de référence - de l’assurance maladi
 
 <!-- p. 636 -->
 <!-- entete-page: 628 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En outre, les laboratoires doivent également contribuer à l’effort de
 
@@ -14421,7 +13813,6 @@ Les assurés
 La responsabilisation des assurés passe tant par le niveau de remboursement avec l’existence de tickets modérateurs relativement élevés (entre 5 et 10 € par boîte), qui s’ajoutent à la différence qui peut exister entre le prix pratiqué par le laboratoire et le tarif de remboursement fixé par l’assurance maladie (l’impact des écarts en question sur l’accès aux soins étant maîtrisé par l’existence d’un bouclier sanitaire fonction du revenu de l’assuré, voir supra). En sens inverse, les assurés peuvent être exemptés du paiement du ticket modérateur lorsque le prix du médicament est inférieur au tarif de remboursement.
 
 <!-- p. 637 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14447,7 +13838,6 @@ Sans devoir recourir à des suppléments d’honoraires au-delà de la Grille un
 
 <!-- p. 638 -->
 <!-- entete-page: 630 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de manœuvre pour des politiques incitatives en faveur de certaines prestations ou certains types de contrats. Des programmes de traitement structurés pour les maladies chroniques associant plusieurs types de prestataires de soins ont ainsi pu être développés et atteindre plusieurs millions de patients en limitant les coûts additionnels pour le Fonds de santé813.
 
@@ -14464,7 +13854,6 @@ En France, afin de limiter l’augmentation des dépenses de soins de ville, ce 
 \813. Les caisses mettant en place ces programmes reçoivent toutefois du Fonds de santé une aide - 148 € par dossier en 2013 - qui diminue régulièrement. L’exonération des franchises sur les soins médicaux dont bénéficient depuis 2008 les adhérents à ces dispositifs, ainsi que les tarifs optionnels que peuvent leur offrir les caisses, contribuent également à leur succès.
 
 <!-- p. 639 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14516,7 +13905,6 @@ Par ailleurs, il convient de prendre en compte la dynamique de développement de
 
 <!-- p. 640 -->
 <!-- entete-page: 632 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 vraisemblablement avec les mesures incitatives prévues par l’avenant 8 à la convention médicale815.
 
@@ -14533,7 +13921,6 @@ Les honoraires des médecins de ville en Allemagne sont décidés par la voie de
 \815. Créant notamment le nouveau « contrat d’accès aux soins ». 816. En revanche, les prestations non remboursées ont eu tendance à se développer ces dernières années. 817. Dans certaines conditions, jusqu’à 3,5 fois le tarif de la grille spécifique à l’assurance privée. 818. 29 % en 2013, d’après une étude de l’Office statistique fédéral.
 
 <!-- p. 641 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SYSTÈMES D’ASSURANCE MALADIE EN FRANCE ET EN ALLEMAGNE
 
@@ -14549,19 +13936,16 @@ S’agissant du pilotage du système, le rôle essentiel que jouent en Allemagne
 
 <!-- p. 642 -->
 <!-- entete-page: 634 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’exemple allemand montre que des règles strictes dans le contrôle de certaines dépenses sectorielles permettent en définitive à toutes les parties prenantes du système de santé d’en retirer des bénéfices, qu’il s’agisse des médecins, par des revenus élevés, des patients, qui bénéficient de niveaux de prise en charge appropriés et de tarifs respectés et des entreprises et des ménages qui en assurent le financement, parce que ces disciplines contribuent à l’équilibre financier de l’assurance maladie en prévenant ainsi le poids très lourd du financement de la dette sociale.
 
 Pour ce qui est de la soutenabilité financière de l’assurance maladie, en effet, la priorité sous contrainte législative que l’Allemagne accorde à son équilibre financier s’est traduite par la mise en œuvre ces dernières années, de dispositifs conduisant à des excédents et à l’accumulation de réserves appréciables. Les résultats moins favorables de la France dans ce domaine montrent la nécessité, maintes fois soulignée par la Cour, de renforcer l’ONDAM, par une meilleure formulation, un calibrage plus juste, une pesée plus forte et plus décisive sur chaque compartiment de la dépense. Cet affermissement devrait s’inscrire dans le cadre plus large de la consolidation du cadre organique des lois de financement de la sécurité sociale, dont la Cour a également montré l’intérêt dans le rapport sur l’application des lois de financement de la sécurité sociale de septembre 2014. Une réflexion pourrait à cette occasion s’ouvrir sur l’opportunité de compléter ce cadre par une règle d’équilibrage proscrivant, sous une forme ou une autre, des déficits durables de l’assurance maladie.
 
 <!-- p. 643 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # ANNEXES
 
 <!-- p. 645 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexe 1
 
@@ -14570,7 +13954,6 @@ Pour ce qui est de la soutenabilité financière de l’assurance maladie, en ef
 # formulées par la Cour
 
 <!-- p. 647 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES PAR LA COUR
 
@@ -14590,7 +13973,6 @@ Surtout, elle réexamine périodiquement de manière approfondie des domaines qu
 
 <!-- p. 648 -->
 <!-- entete-page: 640 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Destinataires des rapports de la Cour sur l’application des lois de financement de la sécurité sociale au titre de sa mission constitutionnelle d’assistance au Parlement, l’Assemblée nationale et le Sénat s’appuient sur ses constats pour procéder à des enquêtes. Parmi les récents thèmes d’investigation des missions d’évaluation et de contrôle des lois de financement de la sécurité sociale constituées au sein de leurs commissions des affaires sociales, figurent ainsi plusieurs sujets examinés par la Cour dans le cadre de ses rapports sur la sécurité sociale, comme la situation du régime social des indépendants, les transports sanitaires ou la gestion mutualiste des prestations d’assurance maladie des étudiants.
 
@@ -14603,7 +13985,6 @@ Les développements qui suivent sont consacrés aux résultats du suivi par la C
 Dans ses précédents rapports sur la sécurité sociale, la Cour utilisait cinq cotations pour apprécier les suites données à ses recommandations : recommandation totalement mise en œuvre, partiel-lement mise en œuvre, non mise en œuvre, refusée ou devenue sans objet.
 
 <!-- p. 649 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES PAR LA COUR
 
@@ -14616,7 +13997,7 @@ Les nouvelles cotations ont été appliquées aux recommandations, au nombre de 
 Tableau n° 99 :  suites données aux recommandations des trois derniers
 
 <!-- tableau id=p649-t311 pages=649 -->
-rapports
+- **Titre** : rapports
 
 | Recommandations des rapports | Présent rapport (2015) › 2012 | Présent rapport (2015) › 2013 | Présent rapport (2015) › 2014 | Présent rapport (2015) › Total | Présent rapport (2015) › % | Précédent rapport (2014) › 2011/ 2012/ 2013 | Précédent rapport (2014) › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14628,9 +14009,9 @@ rapports
 | Refus de mise en œuvre | 4 | 9 | 4 | 17 | 7 % | 21 | 9 % |
 | Devenues sans objet | 1 | 0 | 0 | 1 | 0 % | 2 | 1 % |
 | Total | 68 | 80 | 92 | 240 | 100 % | 229 | 100 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir des réponses apportées par les administrations.
+- **Source** : Cour des comptes, à partir des réponses apportées par les administrations.
+<!-- /tableau -->
 
 Comme le montre le tableau qui précède, une part prépondérante des recommandations formulées par la Cour, voisine de 60 %, est prise en compte par les pouvoirs publics ou par les organismes nationaux de sécurité sociale dans un délai de trois ans.
 
@@ -14640,7 +14021,6 @@ Cette proportion tend à s’accroître avec l’ancienneté des recommandations
 
 <!-- p. 650 -->
 <!-- entete-page: 642 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 mais 58 % seulement de celles du rapport 2014. En parallèle, la proportion de recommandations n’ayant fait l’objet d’aucun début de mise en œuvre (33 % en moyenne) tend à décroître avec l’ancienneté du rapport considéré (25 % des recommandations du rapport 2012, contre 38 % de celles du rapport 2014).
 
@@ -14655,7 +14035,6 @@ Les 240 recommandations publiées dans les trois derniers RALFSS (2012 à 2014) 
 Comme le montre le tableau ci-après, les recommandations relatives aux questions de financement de la sécurité sociale et aux dépenses d’assurance maladie ont un caractère prépondérant au cours des trois dernières années. Elles représentent ainsi 70 % du nombre total de recommandations.
 
 <!-- p. 651 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES PAR LA COUR
 
@@ -14664,7 +14043,7 @@ LE SUIVI DES RECOMMANDATIONS FORMULÉES PAR LA COUR
 Tableau n° 100 : ventilation de la mise en œuvre des recommandations
 
 <!-- tableau id=p651-t213 pages=651 -->
-par thématique
+- **Titre** : par thématique
 
 |  | Nombre de recomman -dations | % | Totalemen t mises en œuvre | Incomplèt ement mises en œuvre | En cour de mise en œuvre totale | Non mises en œuvre | Refus de mise en œuvre | Devenues sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14676,9 +14055,9 @@ par thématique
 | Organisation et gestion de la sécurité sociale | 23 | 10 | 3 | 6 | 9 | 2 | 3 | 0 |
 | Pilotage et gouvernance du système de santé | 15 | 6 | 0 | 1 | 6 | 8 | 0 | 0 |
 | Total | 240 | 100 | 13 | 69 | 61 | 79 | 17 | 1 |
-<!-- /tableau -->
 
-Source :   Cour des comptes, RALFSS 2012 à 2014.
+- **Source** : Cour des comptes, RALFSS 2012 à 2014.
+<!-- /tableau -->
 
 Le croisement des recommandations classées par thème et des cotations retenues par la Cour fait apparaître que les recommandations relatives au champ hospitalier et aux retraites connaissent des taux plus réduits de mise en œuvre, tous degrés confondus, que celles des autres domaines. Pour ces deux domaines, les recommandations non mises en œuvre représentent ainsi respectivement 45 % et 41 % du nombre total de recommandations.
 
@@ -14688,7 +14067,6 @@ Ce constat renvoie à la difficulté persistante à mener des restructurations d
 
 <!-- p. 652 -->
 <!-- entete-page: 644 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Une proportion réduite de recommandations non retenues, portant sur des mesures structurelles
 
@@ -14711,7 +14089,6 @@ Au nombre de 17 au titre des trois derniers rapports, les recommandations non re
 \824. Dans le cadre du présent rapport, voir chapitre IV : les cotisations sociales : une place prépondérante mais en déclin dans le financement de la sécurité sociale, une cohérence et une lisibilité à rétablir, p. 143-180.
 
 <!-- p. 653 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES PAR LA COUR
 
@@ -14733,7 +14110,6 @@ La Cour recommandait dès lors de revoir l’économie de ces prestations, en re
 
 <!-- p. 654 -->
 <!-- entete-page: 646 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - Le renforcement de l’aide aux familles vulnérables
 
@@ -14752,7 +14128,6 @@ Enfin, la majoration du complément de libre choix d’activité (CLCA), équiva
 Selon les prévisions des pouvoirs publics, ces différentes mesures conduiraient la branche famille à réaliser 790 M€ d’économies en 2017 et, à l’issue de leur montée en charge, 960 M€ en 2019. Ces économies compenseraient et au-delà les dépenses supplémentaires liées au
 
 <!-- p. 655 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES PAR LA COUR
 
@@ -14770,7 +14145,6 @@ La Cour recommandait notamment d’aligner la tarification de la chirurgie en ho
 
 <!-- p. 656 -->
 <!-- entete-page: 648 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 tarifaire suivie depuis 2003 incitait les établissements à développer la chirurgie ambulatoire, mais pas à dégager des gains d’efficience, conduisant à la persistance de surcapacités importantes en lits dans les services de chirurgie.
 
@@ -14783,7 +14157,6 @@ Malgré le potentiel de développement de la chirurgie ambulatoire, la Cour rele
 \832. IGAS–IGF, Rapport sur les Perspectives du développement de la chirurgie ambulatoire en France (MAP), juillet 2014. 833. Direction générale de l’offre de soins d’après un travail de l’Agence technique de l’information hospitalière.
 
 <!-- p. 657 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES PAR LA COUR
 
@@ -14796,7 +14169,7 @@ Les capacités ont continué à diminuer, mais moins rapidement que l’activit�
 Tableau n° 101 : évolution des capacités de chirurgie en hospitalisation
 
 <!-- tableau id=p657-t276 pages=657 -->
-complète (2011-2013)
+- **Titre** : complète (2011-2013)
 
 |  | Nombre de lits installés au 31/12 | Nombre de journées (en millions) |
 | --- | --- | --- |
@@ -14806,9 +14179,9 @@ complète (2011-2013)
 | › 2013 | 76 595 | 16,8 |
 | ›› Variation 2012 – 2013 | -4,2 % | -10,5 % |
 | Total | -6,4 % | -13,0 % |
-<!-- /tableau -->
 
-Source :  SAE-(DREES),
+- **Source** : SAE-(DREES),
+<!-- /tableau -->
 
 Le plan triennal d’économies de l’ONDAM (2015-2017) 835 a cependant révisé à la hausse l’objectif d’augmentation du taux de chirurgie ambulatoire comme le recommandait la Cour (53 % en 2017, contre un objectif antérieur de 50 % en 2016, suivi de 62 % à l’horizon 2020) et y a associé la réalisation d’un montant chiffré, comme le Cour l’avait également préconisé (400 M€ d’économies en chirurgie d’ici à 2017, dont 80 M€ en 2015, puis 160 M€ en 2016 et à nouveau en 2017), permises par des regroupements d’unités de soins et des réductions de capacités en hospitalisation complète. Au regard du potentiel qu’offre le développement de la chirurgie ambulatoire, ces mesures conduisent à mobiliser une part encore très partielle des gains d’efficience possibles.
 
@@ -14816,7 +14189,6 @@ Le plan triennal d’économies de l’ONDAM (2015-2017) 835 a cependant révis�
 
 <!-- p. 658 -->
 <!-- entete-page: 650 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Un refus de mise en œuvre : les dépenses de biologie médicale
 
@@ -14833,7 +14205,6 @@ Cette recommandation n’a pas été mise en œuvre.
 \836. Cour des comptes, Rapport sur l’application des lois de financement de la sécurité social pour 2013, chapitre XIII : les dépenses de biologie médicale, p. 365-592, septembre 2013, la Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 659 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS FORMULÉES PAR LA COUR
 
@@ -14844,14 +14215,12 @@ Au contraire, un protocole d’accord sur la biologie médicale pour la période
 La Cour a été toutefois très partiellement entendue sur sa préconisation de développer des recommandations de bonne pratique dans ce secteur. Elle avait notamment souligné l’évolution fulgurante des dosages de la vitamine D, conduisant à une dépense de près de 100 M€ sans nécessité médicale précisément identifiée. Son usage a fait l’objet d’une recommandation de la Haute Autorité de santé, rendue opposable par une décision de l’UNCAM en mai 2014, visant à réduire les dosages de vitamine D. La CNAMTS fait état de 23 M€ d’économies à ce titre.
 
 <!-- p. 661 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexe 2
 
 # Récapitulatif des recommandations
 
 <!-- p. 663 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -14883,7 +14252,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 
 <!-- p. 664 -->
 <!-- entete-page: 656 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Chapitre III – L’objectif national de dépenses d’assurance maladie : une dynamique de croissance toujours soutenue en 2014, une trajectoire de ralentissement conditionnée par la réalisation d’économies structurelles
 
@@ -14906,7 +14274,6 @@ Chapitre III – L’objectif national de dépenses d’assurance maladie : une 
 \15. redéfinir à l’occasion de la transformation du CICE en allègements généraux de charges le barème des cotisations sociales, de manière à supprimer toute déconnexion entre taux affichés et cotisations effectives ;
 
 <!-- p. 665 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -14936,7 +14303,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 
 <!-- p. 666 -->
 <!-- entete-page: 658 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Chapitre VI – La stratégie et le pilotage central de l’organisation du système de soins : une refonte nécessaire
 
@@ -14959,7 +14325,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \29. définir un schéma cible d’organisation à moyen terme des maternités, reposant notamment sur une analyse de l’opportunité d’une réappréciation à la hausse des seuils d’activité et sur une objectivation du bon dimensionnement et de l’articulation des maternités pour optimiser les prises en charge ;
 
 <!-- p. 667 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -14989,7 +14354,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 
 <!-- p. 668 -->
 <!-- entete-page: 660 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Chapitre X – L’insuffisance rénale chronique terminale : favoriser des prises en charge plus efficientes
 
@@ -15012,7 +14376,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \43. favoriser le recours à la CMU-C et à l’ACS en interrogeant les fichiers des administrations sur un champ élargi, en assurant le recueil exhaustif des demandes de CMU-C lors de l’instruction des demandes de RSA et en rendant obligatoire l’engagement par les caisses d’assurance
 
 <!-- p. 669 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -15042,7 +14405,6 @@ maladie d’une démarche systématique de promotion de la CMU-C et de l’ACS a
 
 <!-- p. 670 -->
 <!-- entete-page: 662 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \51. recentrer les mutualisations sur les processus de production et les fonctions support à enjeux significatifs de productivité, en attribuant notamment aux caisses concernées des blocs de compétence cohérents ;
 
@@ -15059,14 +14421,12 @@ maladie d’une démarche systématique de promotion de la CMU-C et de l’ACS a
 \56. formaliser une méthode de provisionnement des emprunts structurés.
 
 <!-- p. 671 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # RÉPONSES DES ADMINISTRATIONS
 
 # ET DES ORGANISMES CONCERNÉS
 
 <!-- p. 673 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### SOMMAIRE DES RÉPONSES
 
@@ -15098,7 +14458,6 @@ maladie d’une démarche systématique de promotion de la CMU-C et de l’ACS a
 
 <!-- p. 674 -->
 <!-- entete-page: 666 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
   - RÉPONSE DE LA DIRECTRICE GÉNÉRALE DU CENTRE HOSPITALIER UNIVERSITAIRE DE REIMS — p. 690
@@ -15130,7 +14489,6 @@ maladie d’une démarche systématique de promotion de la CMU-C et de l’ACS a
 <!-- /sommaire -->
 
 <!-- p. 675 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS 667 Chapitre XIV - La qualité des comptes des établissements publics de santé : une exigence à confirmer pleinement — p. 722
@@ -15163,7 +14521,6 @@ RÉPONSE DE LA DIRECTRICE GÉNÉRALE DU CENTRE HOSPITALIER INTERCOMMUNAL
 
 <!-- p. 676 -->
 <!-- entete-page: 668 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
   - ANDRÉ GRÉGOIRE DE MONTREUIL — p. 745
@@ -15185,7 +14542,6 @@ RÉPONSE DE LA DIRECTRICE GÉNÉRALE DU CENTRE HOSPITALIER INTERCOMMUNAL
 <!-- /sommaire -->
 
 <!-- p. 677 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15209,7 +14565,6 @@ En définitive, l’année 2014 illustre pleinement la volonté et la pertinence
 
 <!-- p. 678 -->
 <!-- entete-page: 670 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant de l’année 2015, en raison d’une faible progression des recettes, liée à l’absence de mesures nouvelles significatives – conformément au choix du Gouvernement – et de leur dynamisme encore faible, les prévisions de la Commission des comptes de juin dernier n’aboutissent pas à une réduction du déficit dans une ampleur comparable à celle des années passées. Néanmoins, les efforts en dépense se poursuivent à un rythme équivalent s’agissant de la branche Famille et même accru s’agissant de l’ONDAM. Il n’est donc nullement justifié de qualifier l’année 2015 d’année « blanche », sauf à laisser accroire que l’effort serait relâché, ce qui ne correspond pas à la réalité des mesures prises, ni même aux constats faits par la Cour dans son rapport.
 
@@ -15222,7 +14577,6 @@ La Cour signale enfin que, tandis que la dette accumulée à la CADES tend à se
 \2. Nous notons par ailleurs que la Cour a pris acte des progrès réalisés dans la fiabilisation de la construction de l’ONDAM. Cependant,
 
 <!-- p. 679 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15238,7 +14592,6 @@ Le programme de stabilité présenté en avril 2015 prévoit une évolution de l
 
 <!-- p. 680 -->
 <!-- entete-page: 672 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \3. L’analyse menée par la Cour sur les cotisations sociales et l’évolution de leur place dans les recettes des régimes contribue à un débat pertinent dans le contexte actuel marqué par des mesures qui contribuent à transformer les modalités de financement de la sécurité sociale. Nous partageons avec la Cour une conception qui tendrait à faire de la cotisation et de la prestation les deux contreparties – l’une sous forme d’obligation, l’autre sous forme de droit – de l’affiliation à un régime de sécurité sociale. Cette affiliation, historiquement appuyée sur un critère professionnel et qui tend à évoluer vers un critère de résidence garantit l’accès aux prestations, aujourd’hui largement universalisées, et justifie une obligation de cotisation des affiliés et des employeurs conditionnée à leur situation professionnelle et proportionnée aux revenus qu’ils en tirent plutôt qu’aux montants de prestations perçues.
 
@@ -15249,7 +14602,6 @@ S’agissant de la stratégie de recomposition de l’offre de soins, le projet 
 L’encadrement réglementaire des activités de soins constitue un levier important. Une réflexion sur les évolutions nécessaires du régime  juridique régissant les conditions d’implantation et de fonctionnement des activités de soins a été engagée par les services du ministère chargé des affaires sociales depuis plusieurs mois, en lien avec les ARS et les fédérations
 
 <!-- p. 681 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15269,7 +14621,6 @@ Comme le recommande par ailleurs la Cour, une plus forte prise en compte des sp�
 
 <!-- p. 682 -->
 <!-- entete-page: 674 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Concernant les CPOM, comme l’indique la Cour, le CNP a simplifié les CPOM de la seconde génération 2015-2018. L’ambition est de revenir à l’essence même d’un contrat pluriannuel resserré sur un nombre limité d’objectifs et d’indicateurs.
 
@@ -15282,7 +14633,6 @@ Nous partageons également les observations sur la nécessaire régularisation d
 La définition d’un maillage territorial approprié conciliant les enjeux de proximité et de qualité de la prise en charge est au cœur des priorités du Gouvernement. Comme le rapport le met en évidence, la recomposition de l’offre en maternités a été substantielle depuis l’entrée en vigueur des décrets de 1998. L’adaptation du nombre et de la localisation des maternités dans les années à venir ne peut s’envisager qu’au terme d’une appréciation au cas
 
 <!-- p. 683 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15306,7 +14656,6 @@ Les propositions concernant la répartition géographique de l’offre rejoignen
 
 <!-- p. 684 -->
 <!-- entete-page: 676 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les propositions relatives à la réforme des modes de rémunération des professionnels de santé sont difficilement réalisables à court terme. La mise en place d’enveloppes financières limitatives par médecin traitant pour réguler les dépenses liées aux auxiliaires médicaux est difficile à établir à partir d’une caractérisation de leur patientèle (âge, pathologie et comorbidités) acceptable par les partenaires conventionnels. Nos priorités portent davantage sur l'évaluation de l'efficience des coopérations entre auxiliaires médicaux et médecins, notamment dans le cadre de l'expérimentation ASALEE, dont l'évaluation médico-économique sera réalisée d'ici la fin de l'année.
 
@@ -15317,7 +14666,6 @@ Les propositions relatives à la réforme des modes de rémunération des profes
 Nous rejoignons largement le constat établi par la Cour. Néanmoins, toute évolution devrait prendre en compte les différences de modèles existants, notamment les spécificités propres aux régimes complémentaires, dont les paramètres relèvent de la responsabilité des partenaires sociaux, ainsi que le coût des adaptations induites par équité dans certains régimes (comme par exemple le coût d’une extension de l'assurance veuvage). Surtout, toute évolution même paramétrique, impliquera  des arbitrages quant aux objectifs poursuivis à privilégier.
 
 <!-- p. 685 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15333,7 +14681,6 @@ Plus encore, le Gouvernement a engagé des actions sans précédent en faveur de
 
 <!-- p. 686 -->
 <!-- entete-page: 678 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les reconfigurations n’avaient cependant pas pour objet de définir une taille critique d’organisme, mais le resserrement des réseaux en cohérence avec la logique territoriale et en fonction des compétences exercées. En recherchant une organisation optimale, les restructurations participent aussi à la réduction continue des coûts, comme en témoignent les dernières COG signées au sein du régime général qui programment des réductions d’effectifs significatives et contribuent à l’objectif d’économies sur les frais de gestion de notre système de protection sociale, fixé à près de 1,5 Md€ à l’horizon 2017.
 
@@ -15344,7 +14691,6 @@ En outre, les mutualisations de services ou d’activités entre plusieurs organ
 Ce bilan sera aussi l’occasion, comme la Cour le recommande, d’analyser l’impact des corrections d’écriture, y compris s’agissant de la méthode de provisionnement des emprunts structurés et d’évaluer les incidences de la certification sur les résultats financiers des hôpitaux consolidés au plan national.
 
 <!-- p. 687 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15374,7 +14720,6 @@ Je souhaite rappeler les effets positifs de la politique de régulation démogra
 
 <!-- p. 688 -->
 <!-- entete-page: 680 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Chapitre VI La stratégie et le pilotage central de l’organisation du système de soins : une refonte nécessaire
 
@@ -15389,7 +14734,6 @@ Si des réunions bilatérales ont été mises en place de manière régulière a
 Par ailleurs, il n'est pas fondé d'opposer la DGOS et la CNAMTS qui n'ont pas le même rôle ni le même positionnement : la CNAMTS exerce ses missions d'opérateurs dans le cadre de missions définies par les textes législatifs et réglementaires et conformément aux objectifs fixés avec l'État dans sa convention d'objectifs et de gestion, avec une tutelle exercée par le Ministère chargé de la santé et de la sécurité sociale. Ainsi, au sein de la CNAMTS, la DGOS a des missions différentes, adaptées au rôle d'opérateur
 
 <!-- p. 689 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15419,14 +14763,12 @@ Il paraît en revanche particulièrement peu pertinent d’en conclure que le «
 
 <!-- p. 690 -->
 <!-- entete-page: 682 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, depuis la parution des principaux textes organisant la prise en charge en cancérologie (2007) et surtout dans les toutes dernières années, de nouvelles grandes avancées, à la fois scientifiques, technologiques et donc organisationnelles sont à l’œuvre. Aujourd’hui, le caractère innovant de la prise en charge en cancérologie ne peut plus se mesurer à l’aune du modèle de prise en charge du début des années 2000. Le nouveau modèle, tel qu’il commence à émerger, issu des résultats des essais de recherche clinique, est celui d’une approche stratifiée des stratégies thérapeutiques, calée d’une part sur une caractérisation biologique des tumeurs par ciblage moléculaire et, d’autre part sur des « méga »-données issues de la « vraie vie ». L’approche moléculaire permettant les thérapies ciblées efface la notion d’organe, c’est-à-dire qu’un traitement actif sur une anomalie donnée peut être efficace, quel que soit l’organe atteint de cancer s’il présente justement ce biomarqueur. Or, l’organisation historique des CLCC, fondée sur une prise en charge oncologique transversale, est justement la plus à même de s’affranchir de l’origine anatomique des cancers. La caractérisation moléculaire des tumeurs et le développement de l’immunothérapie entraînent une multiplication des types de traitements, variables par leur mode d’administration, souvent par voie orale, mais aussi par leurs effets secondaires. C’est la justification des essais cliniques mais aussi des études en vie réelle. Celles –ci vont imposer une organisation nouvelle de la prise en charge, avec une évaluation permanente et rapide au niveau individuel (le malade) et collectif (pour le suivi du rapport bénéfice/risque des médicaments). Or là encore les CLCC anticipent d’ores et déjà cette évolution. Les études d’envergure internationale CANTO et ESME, sous le pilotage d’UNICANCER, qui permettent le recueil et l’accès à ce type de données de suivi longitudinal, en sont l’illustration.
 
 Ces évolutions structurantes de la prise en charge des patients atteints de cancer entrainent d’autres modifications qui ont été identifiées par l’étude prospective conduite par UNICANCER, dite EVOLPEC, citée dans le rapport et pour lesquelles les CLCC sont reconnus comme porteurs de ces changements majeurs. Le 3ème plan cancer reprend d'ailleurs en grande partie cette étude dont aucun autre acteur du système de santé n'avait anticipé les enjeux. Dans la mesure où la caractérisation moléculaire des tumeurs implique de nouvelles modalités de travail entre anatomopathologistes, biologistes et bio-informaticiens, les CLCC ont déjà réorganisé leurs services de diagnostic en créant des services de
 
 <!-- p. 691 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15450,7 +14792,6 @@ La Cour relève la détérioration des résultats financiers des CLCC au cours d
 
 <!-- p. 692 -->
 <!-- entete-page: 684 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - le déséquilibre relatif des comptes de résultats n'affecte en rien la santé financière du groupe UNICANCER telle que reflétée par le bilan, marqué par une trésorerie qui reste suffisante, un endettement modéré et maîtrisé et des fonds propres non affectés par les résultats d'exploitation.
 
@@ -15459,7 +14800,6 @@ UNICANCER relève en outre que les principales raisons des difficultés budgéta
 La Cour pointe l’augmentation de certains types de dépenses à caractère général et d’hôtellerie. UNICANCER en a pleine conscience, et veillera à l’avenir, comme l’y invite la Cour, à ce que les CLCC utilisent pour ces postes de dépenses beaucoup plus largement le groupement d’achats UNICANCER Achats. Les CLCC, conscients des contraintes financières qui s’imposent à eux, ont décidé de déployer au sein du réseau UNICANCER un programme de missions dites « d’appui » depuis début 2014 : cette démarche, destinée à rendre un avis de pairs sur l’adéquation entre la situation financière de chaque CLCC et ses projets, ainsi qu’à proposer des pistes d’efficience, est menée par des équipes médicales et de direction de différents centres, formées et pilotées par le siège. Le lancement de cette démarche explique en grande partie l'amélioration des résultats entre 2013 et2014. Au-delà, les directions générales de CLCC, dans le cadre de la nouvelle stratégie de groupe, souhaitent voir le siège d’UNICANCER jouer un rôle de conseil, voire de pilotage plus serré en matière médico-économique, par le développement d’une supervision qui se concrétisera, dès le 2ème semestre 2015, par un avis rendu sur les décisions stratégiques prises par les CLCC ainsi que par la mise en place d’une structure d’accompagnement qui suivra les centres à risque ou en difficulté financière et validera les projets d’investissements lourds. Ces nouvelles missions ne se substitueront bien sûr en aucun cas à celles des ARS, mais permettront de sécuriser les pouvoirs publics quant à la bonne gestion des CLCC, grâce à une capacité d’anticipation voire d’alerte en cas de problème.
 
 <!-- p. 693 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15477,7 +14817,6 @@ Néanmoins, si la coopération avec les CHU est ainsi déjà une réalité impor
 
 <!-- p. 694 -->
 <!-- entete-page: 686 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour démontre elle-même que les CLCC restent un modèle d’organisation dans la prise en charge des patients et le regroupement avec les CHU n’apporterait rien de ce point de vue ; au contraire, une telle intégration se traduirait de facto par la disparition du modèle des Centres et d'UNICANCER en tant que réseau, avec une dilution complète de ces derniers dans le modèle organisationnel des CHU, sans aucun gain sur le plan médical et scientifique mais avec une difficulté nouvelle pour les patients qui n'auront plus la garantie d'accéder à des soins de haut niveau sans reste à charge. La proposition de la cour conduirait à déstabiliser profondément le système hospitalier français, alors que les bouleversements de la cancérologie sont rapides et profonds et demandent donc beaucoup de réactivité et d’adaptation pour assurer la meilleure prise en charge au meilleur coût ;
 
@@ -15490,7 +14829,6 @@ La stratégie de groupe UNICANCER a été redéfinie au terme d’une réflexion
 L’ambition de cette nouvelle stratégie est de maintenir les CLCC, en position d’avant-garde sur le modèle actualisé des « comprehensive cancer centers », dont la Cour reconnaît la valeur et où s’écrit la cancérologie du futur. Il s’agit, autour des SIRIC labellisés par l’INCa (tous portés par les CLCC sauf un), de proposer une offre de soins très spécifique en pleine évolution qui inclut la recherche clinique et qui doit se positionner en tête de réseaux de recours. UNICANCER considère ainsi que les CLCC ont vocation à participer au volet cancérologique des projets médico-scientifiques des futurs groupements hospitaliers de territoire.
 
 <!-- p. 695 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15514,7 +14852,6 @@ Un tel regroupement géographique n’a pu être envisagé tant les bassins de p
 
 <!-- p. 696 -->
 <!-- entete-page: 688 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pays de la Loire, mais également en recrutement extrarégional (sud de la Bretagne pour le site René Gauducheau dans l’agglomération nantaise, nord du Poitou-Charentes et du Centre pour le site Paul Papin d’Angers).
 
@@ -15553,7 +14890,6 @@ J’accuse réception des extraits du chapitre VIII du rapport sur l’applicati
 Faisant suite à votre demande, j’ai l’honneur de vous informer que je n’ai aucune remarque à formuler sur les éléments transmis.
 
 <!-- p. 697 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15589,7 +14925,6 @@ Je vous informe que l’Agence régionale de santé Île-de-France n’a pas de 
 
 <!-- p. 698 -->
 <!-- entete-page: 690 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE L’AGENCE RÉGIONALE
 
@@ -15632,7 +14967,6 @@ HOSPITALIER UNIVERSITAIRE DE REIMS
 Les collaborations entre le CHU de Reims et le CLCC (Institut Jean Godinot) sont les suivantes :
 
 <!-- p. 699 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15670,7 +15004,6 @@ Après avoir pris connaissance des extraits du chapitre VIII - l’avenir des CL
 
 <!-- p. 700 -->
 <!-- entete-page: 692 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## B – La maîtrise de dépenses à fort dynamisme
 
@@ -15691,7 +15024,6 @@ La remarque de la Cour concernant l'absence de mesure de régulation des soins i
 La pertinence des actes constitue un axe majeur pour l'Assurance maladie qu'il convient bien entendu de renforcer encore. À cet égard, pour les soins de ville, des programmes d'accompagnement et de contrôle auprès des professionnels de santé sont régulièrement développés. À ce titre, l'assurance maladie a mis en œuvre en 2014 un plan de suivi des majorations « pour acte unique » et « pour coordination infirmière » portant sur la facturation de ces majorations par les infirmiers, avec un envoi de courrier de sensibilisation aux infirmiers n'ayant pas respecté les modalités de facturation. Par ailleurs, comme vous l'évoquez, la CNAMTS, a proposé de développer un programme d'autonomisation des patients insulino-dépendants. Des travaux ont de plus été engagés par 1'Assurance maladie, en partenariat avec les syndicats infirmiers sur la refonte de la démarche en
 
 <!-- p. 701 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15707,7 +15039,6 @@ De plus, il convient de considérer l'ensemble des actions menées par l'Assuran
 
 <!-- p. 702 -->
 <!-- entete-page: 694 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 19,3 M€ en 2014). Les contrôles menés par les Caisses ont abouti à la détection de plus de 2 500 fraudes et activités fautives de 2007 à 2014. La CNAMTS élabore actuellement un programme national de contrôle vis-à-vis des masseurs-kinésithérapeutes, qui sera diffusé au cours du dernier trimestre 2015. Elle maintiendra également le ciblage de professionnels présentant des indicateurs d'activité atypiques, notamment des auxiliaires médicaux, de manière à ce que des contrôles soient effectués de manière régulière par les organismes locaux, en adéquation avec leurs moyens disponibles.
 
@@ -15718,7 +15049,6 @@ La proposition de la Cour de mettre en place « une enveloppe globale limitative
 Par ailleurs, pour être pertinentes, de telles enveloppes autant macroéconomiques que par prescripteur nécessitent de tenir compte de critères objectifs pour les déterminer en fonction des caractéristiques populationnelles ou de patientèle et d'anticiper leur évolution en fonction des besoins. Ce système de lettres-clés « flottantes » déjà expérimenté dans le passé (début des années 2000) a été supprimé compte tenu de la difficulté de mise en œuvre. Enfin la définition d'enveloppes de soins d'auxiliaires médicaux par prescripteur, manifestant .la sujétion des professions
 
 <!-- p. 703 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15744,7 +15074,6 @@ Dès 2008, dans un contexte d'augmentation prévisible des besoins du fait de l'
 
 <!-- p. 704 -->
 <!-- entete-page: 696 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce plan constitue l'objectif stratégique numéro 1 du COP. Il comporte 57 indicateurs de suivi dont 44 concernent le prélèvement et la greffe d'organes et de tissus. C'est donc bien une priorité très forte pour l'Agence, soutenue par ses tutelles et son conseil d'administration auxquels il est rendu compte régulièrement. Dans un contexte de pénurie d’organes, affectant l'ensemble des pays industrialisés et émergents, le choix a été fait d'agir sur l'ensemble des leviers envisageables pour élargir les possibilités de prélèvement et donc de greffe sans privilégier une source par rapport à une autre (donneurs décédés, donneurs vivants) et tout en améliorant l'équité dans l'accès aux greffons dans le cadre éthique posé par les lois de bioéthique, la convention d'Oviédo et le protocole additionnel sur la transplantation d'organes et de tissus ainsi que les principes directeurs de l'OMS adoptés par l'Assemblée mondiale de la santé en mai 2010.
 
@@ -15755,7 +15084,6 @@ Pour la greffe par donneurs vivants, on constate une forte augmentation au cours
 Même si des progrès restent nécessaires, les résultats sont d'ores et déjà encourageants. Les greffes rénales ont progressé de 5 % en 2014 (3232 greffes) par rapport à 2013 (3074) et les greffes réalisées à partir de donneurs vivants de 28 %, franchissant la barre symbolique de 500 greffes, soit 16 % des greffes rénales totales. En nombre de greffes de rein (tous donneurs confondus), la France occupe, en 2013, la septième place (parmi les pays de l'Union Européenne plus la Norvège, la Suisse et les USA) avec 47,8 greffes rénales réalisées par million d'habitants (48,9 pmh en 2014), ce qui, contrairement à ce que pourraient laisser penser certaines phrases du rapport, sans être satisfaisant au regard du nombre de patients en attente de greffes, est tout à fait honorable.
 
 <!-- p. 705 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15781,7 +15109,6 @@ Il convient également de souligner que les pratiques d'inscription ont évolué
 
 <!-- p. 706 -->
 <!-- entete-page: 698 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \3. Les règles d'attribution des greffons
 
@@ -15802,7 +15129,6 @@ Si l'attribution d'un rein en local persiste, elle est désormais davantage modu
 Le travail en cours, sous le pilotage de la DGOS, sur l'organisation et la mutualisation du prélèvement, ainsi que la mise en œuvre du dispositif de télétransmission d'images par I'ABM, financé pour 400 000 € par la DGOS, participent pour leur part à l'amélioration du prélèvement.
 
 <!-- p. 707 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15826,7 +15152,6 @@ Pour préparer ces textes d'application, la ministre a annoncé une concertation
 
 <!-- p. 708 -->
 <!-- entete-page: 700 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \4. 3. Recours à l'ensemble des possibilités légales de prélèvement : le prélèvement sur donneurs décédés après arrêt circulatoire contrôlé (Maastricht 3).
 
@@ -15849,7 +15174,6 @@ Le prélèvement et la greffe d'organe sont des sujets sensibles qui doivent êt
 - pour le don du vivant, le prélèvement d'un organe sur une personne en bonne santé est une transgression du principe de déontologie médicale
 
 <!-- p. 709 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15873,7 +15197,6 @@ Cela signifierait un doublement de l'activité de prélèvement et de greffe qui
 
 <!-- p. 710 -->
 <!-- entete-page: 702 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE NATIONALE
 
@@ -15888,7 +15211,6 @@ Cette recommandation rejoint les travaux menés par la CNAMTS depuis 2012 sur un
 Par ailleurs, la proposition de la Cour d'insérer un indicateur se rapportant à l'insuffisance rénale chronique terminale dans la rémunération sur objectif de santé publique des médecins rejoint une réflexion en cours sur l'introduction d'indicateurs mesurables dans nos systèmes d'information (examens de biologie sanguine, dont la créatinémie au moins annuelle pour les patients traités pour hypertension artérielle, et créatinémie et albiminurie au moins annuelles pour les patients diabétiques). Un indicateur de prévention de l'IRCT pourrait ainsi être envisagé dans le cadre de 1'évolution de la ROSP à négocier avec les représentants des médecins pour la prochaine convention médicale. Dans cette attente, la mise en place d'une étude sur le parcours de soins de patients sur une période de deux ans avant la mise sous traitement par dialyse ou par greffe doit permettre d'objectiver les carences dans la prise en charge des patients : insuffisance de contact avec le néphrologue, iatrogénie, approche indirecte de l'observance du traitement par le nombre de boîtes consommées... et de déterminer ainsi les actions les plus pertinentes pour améliorer la prise en charge de ces patients, la prévention de l'IRCT passant par le contrôle de la tension artérielle et le contrôle du diabète.
 
 <!-- p. 711 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15916,7 +15238,6 @@ La proposition reste toutefois de portée générale et certains éléments devr
 
 <!-- p. 712 -->
 <!-- entete-page: 704 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \2. L'introduction d'une condition de ressources pour attribuer les pensions de réversion comporte un degré de complexité très élevé en gestion et un coût important de mise en œuvre. Cela nous semble une fausse évidence de calquer le système du régime général des salariés du privé.
 
@@ -15935,7 +15256,6 @@ Le SRE émet donc les plus grandes réserves en gestion sur la duplication des c
 Le SI du SRE devra être adapté pour intégrer les nouvelles dispositions. Ces évolutions rentreront en concurrence en termes de charge sur des ressources contraintes sur la partie liée à la réforme de la gestion des pensions, et au déploiement du compte individuel retraite. L’impact serait fort sur le rythme de bascule des employeurs qui avaient prévu de confier la gestion de leur demande de pension au SRE, et que la Cour avait recommandé d'accélérer, rythme qui sera par ailleurs grévé par le coût en ETP induit, qui représente plus du quart des effectifs du SRE consacré à la liquidation. À moyens constants, le surcoût généré en gestion par la mise sous conditions de ressources ne permettra plus au SRE d'assurer comme aujourd'hui l'absence de rupture de paiement entre le traitement et la pension.
 
 <!-- p. 713 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -15957,7 +15277,6 @@ Le fait de liquider les pensions d'orphelins en fonction de la durée de l'union
 
 <!-- p. 714 -->
 <!-- entete-page: 706 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DU PRÉSIDENT DU CONSEIL D’ORIENTATION DES
 
@@ -15984,7 +15303,6 @@ L'introduction d'un critère de condition de ressources, tel qu'envisagée par l
 - la mise en place d'un critère dans la réglementation même des régimes ;
 
 <!-- p. 715 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16004,7 +15322,6 @@ La question des réversions fait partie des sujets à l'ordre du jour des négoc
 
 <!-- p. 716 -->
 <!-- entete-page: 708 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DU DIRECTEUR DE LA CAISSE NATIONALE D’ASSURANCE VIEILLESSE DES TRAVAILLEURS SALARIÉS
 
@@ -16031,7 +15348,6 @@ Elle est en revanche très attachée à l'autonomie des régimes complémentaire
 Je vous rappelle que depuis le 1er juillet 2004, les pensions de réversion du régime de base des professionnels libéraux sont calculées et servies dans les mêmes conditions que celles du régime général, à l'exception toutefois de la majoration de 10 % pour au moins trois enfants.
 
 <!-- p. 717 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16051,7 +15367,6 @@ La CNAVPL considère que la réversion occupe (et occupera encore demain même s
 
 <!-- p. 718 -->
 <!-- entete-page: 710 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une réflexion pour adapter les règles qui s'imposent aujourd'hui dans le calcul des réversions lors des changements dans la vie familiale (divorces, remariages…) permettrait certainement de clarifier les mécanismes de réversion pour les "usagers". Une unification des règles en la matière est certainement souhaitable (règles relatives aux conditions de remariage/vie en couple).
 
@@ -16074,7 +15389,6 @@ Par ailleurs nous ne pouvons que confirmer le très faible nombre de plaintes d�
 Lorsque les juridictions sont saisies, les sanctions peuvent être très sévères comme le démontre la décision de la Chambre disciplinaire du Conseil national qui vous a déjà été transmise le 16 avril 2015.
 
 <!-- p. 719 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16100,7 +15414,6 @@ Dans le contexte évoqué, il nous paraît nécessaire de rappeler à tous les d
 
 <!-- p. 720 -->
 <!-- entete-page: 712 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DU DIRECTEUR DE LA CAISSE NATIONALE DES
 
@@ -16123,7 +15436,7 @@ Dans le cadre de la mise en œuvre de la prime d'activité au 1er janvier 2016, 
 S'agissant de la recherche de bénéficiaires potentiels, la mise en place des rendez-vous des droits doit parallèlement contribuer à la promotion des dispositifs de couverture santé : l'accès à la couverture santé étant systématiquement abordé lors de ces entretiens.
 
 <!-- tableau id=p720-t665 pages=720 -->
-En 2014, 168 186 rendez-vous des droits ont été réalisés par les agents des CAF. La répartition s'est réalisée comme tel :
+- **Titre** : En 2014, 168 186 rendez-vous des droits ont été réalisés par les agents des CAF. La répartition s'est réalisée comme tel :
 
 |  |  |
 | --- | --- |
@@ -16133,7 +15446,6 @@ En 2014, 168 186 rendez-vous des droits ont été réalisés par les agents des 
 <!-- /tableau -->
 
 <!-- p. 721 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16157,7 +15469,6 @@ C'est en analysant les résultats de ces programmes, leurs succès et leurs limi
 
 <!-- p. 722 -->
 <!-- entete-page: 714 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La mise en cause par la Cour du refus de la CNAMTS d'élaborer une politique de prévention et de détention des comportements spécifiques aux publics les plus précaires mérite d'être nuancée : la CNAMTS ne reste pas inactive vis-à-vis des plus fragiles (par exemple sur le volet prévention nos centres d'examen de santé réalisent chaque année plus de 500 000 examens périodiques de santé), et le rapport charges et produits pour 2016 consacre un chapitre à l'accès aux soins des populations vulnérables, en rappelant justement que les populations bénéficiaires de la CMU-C et de l'ACS sont plus fréquemment impactées par les maladies chroniques que la population générale, ce qui détermine un recours aux soins spécifique.
 
@@ -16170,7 +15481,6 @@ En ce qui concerne la réforme du dispositif de l’ACS mise en œuvre depuis le
 Afin de promouvoir la réforme de l’ACS et accroître la connaissance de ce dispositif, une vaste campagne de communication a été lancée le 29 juin dernier par la ministre des Affaires sociales, de la Santé et des Droits des femmes, lors d'une visite à la caisse primaire d'assurance maladie du Val- de-Marne, à Créteil.
 
 <!-- p. 723 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16192,7 +15502,6 @@ Enfin, s’agissant de la maîtrise des risques comptables et financiers, je reg
 
 <!-- p. 724 -->
 <!-- entete-page: 716 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## QUATRIÈME PARTIE – GÉRER DE MANIÈRE PLUS EFFICIENTE
 
@@ -16215,7 +15524,6 @@ La Cour souligne que les trois protocoles conclus entre l'UCANSS et les organisa
 Cette appréciation n'est pas partagée par l'UCANSS. Ces accords ont été conclus par l'UCANSS dans le cadre de mandats approuvés par le Comité exécutif des Directeurs et ont été régulièrement agréés par les services de l'État. Plutôt que d'apporter des restrictions aux évolutions de réseaux, ces accords ont au contraire permis de les accompagner et de garantir un climat social apaisé, alors même que les organismes se trouvaient, toutes branches de législation confondues, dans une situation déjà complexe, marquée par la forte maîtrise des effectifs et l'accroissement des attentes sociales à leur égard. Il est à cet égard remarquable que ces évolutions significatives (départementalisation du réseau des CPAM et des CAF, régionalisation des
 
 <!-- p. 725 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16245,7 +15553,6 @@ Le nombre de CAF pivots ne doit pas occulter le fait que, sur chaque domaine mut
 
 <!-- p. 726 -->
 <!-- entete-page: 718 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 domaines. La rationalisation de l'organisation est donc bien réelle et repose sur une homogénéisation des schéma régionaux de mutualisation (SRM) en concentrant la gestion d'une activité sur une CAF pivot couvrant environ 500 000 allocataires pour chaque domaine concerné.
 
@@ -16256,7 +15563,6 @@ Ce cadre homogène a permis une avancée certaine du déploiement des mutualisat
 Le périmètre socle de chacun des domaines de mutualisation est stabilisé et s'applique de façon homogène sur le territoire, en conformité aux référentiels de processus afférents 839 . Le choix fait d'un pilotage des domaines par processus est structurant et garantit l'homogénéité du service rendu. Il implique une animation renforcée dans le cadre des instances nationales d'appui (une pour chaque domaine obligatoire régional et national) qui répondent à un besoin d'accompagnement technique et sont chargées de l'amélioration continue. Ces instances opérationnelles articulent leurs travaux avec le niveau de pilotage stratégique incarné par le comité de coordination des SRM intégré dans le règlement d'organisation de la CNAF. Celui-ci a un rôle décisionnel et réunit l'ensemble des directeurs coordonnateurs. 838. Concernant le SNGP : 37 CAF deviendront bien adhérentes du service au plus tard le 31 décembre 2016, conformément à l'objectif COG. Pour la numérisation, l'ensemble des CAF sera rattaché à une CAF pivot, y compris dans le cadre d'externalisations avant la fin de la COG. Quant au cas particulier d'lie de France, l'organisation de la téléphonie s'appuie sur 2 plateformes de services regroupant respectivement 4 CAF: la gestion des appels téléphoniques se fait en lien avec des Caf de province et la plateforme externalisée vers Satel. 839. Les dérogations à ce cadre homogène poursuivent, selon les cas, une logique d'offres de services complémentaires ou d'élargissement géographique, au regard des futures régions administratives (ainsi le rapprochement prévu entre les CAF pivots de Saône et Loire et du Doubs concerne non pas la numérisation mais la gestion des appels téléphoniques. De même, le périmètre de mutualisation de I'AVPF (et non de I'ASF) s'inscrit dans le cadre du découpage des régions CARSAT, d'où la gestion confiée de l'activité à la Caf du Jura pour le compte des Caf de Bourgogne et de Franche-Comté).
 
 <!-- p. 727 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16282,7 +15588,6 @@ Comme il est relevé par la Cour, les décrets actuels régissant la responsabil
 
 <!-- p. 728 -->
 <!-- entete-page: 720 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 afin de faire évoluer les dispositions législatives dans le cadre du PLFSS 2016, en coordination avec les autres Branches.
 
@@ -16303,7 +15608,6 @@ Sous cette réserve, les gains d'efficience pourraient être plus importants d'i
 [^842]: 842 . L'outil GRH ne constitue pas un obstacle à la mutualisation interbranche. D'ailleurs, une coopération est engagée à ce titre avec l'Institut National de Formation {rattaché à l'UCANSS).
 
 <!-- p. 729 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16329,7 +15633,6 @@ En revanche, comme l'indique la Cour, il est aujourd'hui souhaitable, en tirant 
 
 <!-- p. 730 -->
 <!-- entete-page: 722 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À cet égard, la recommandation de la Cour visant à fixer des objectifs contraignants à la CNAMTS pour réduire les écarts de taille et de coût entre organismes ne correspond pas à la logique retenue par la CNAMTS qui consiste à se focaliser sur une taille critique des processus et non des organismes. Cette démarche mérite toutefois, afin d'en garantir la lisibilité et le pilotage d'ensemble, d'être inscrite dans un schéma cible d'organisation fonctionnelle. Des propositions en ce sens sont en cours d'élaboration par la CNAMTS en collaboration avec les directeurs du réseau. Ainsi, la Mission Déléguée 17 associant CNAMTS et réseau travaille actuellement à définir, sur les processus identifiés comme prioritaires, la cartographie cible d'une organisation fonctionnelle.
 
@@ -16348,7 +15651,6 @@ Le rôle assuré par la Compagnie nationale des commissaires aux comptes, auprè
 En ce qui concerne les remarques faites par la Cour concernant des dossiers spécifiquement évoqués, je ne suis pas en mesure d'y apporter des
 
 <!-- p. 731 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16378,7 +15680,6 @@ Ainsi, la Cour pourrait avoir accès aux informations utiles à plusieurs niveau
 
 <!-- p. 732 -->
 <!-- entete-page: 724 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Lors de l'audition de la Compagnie nationale par la Cour des comptes le 8 juin dernier, nous vous avons indiqué que la profession est tout à fait disposée à mettre en place un dispositif spécifique d'échange d'informations entre la Cour et les commissaires aux comptes. Ce dispositif existe déjà avec l'ACPR et a fait ses preuves quant à sa pertinence et à son efficacité. Un guide de ces relations pourrait ainsi être préparé afin qu'un cadre clair pour l'ensemble des parties prenantes soit établi et permette de régler en amont toutes les difficultés qui pourraient se présenter.
 
@@ -16397,7 +15698,6 @@ La première année, un grand nombre d'informations va être recueilli qui lui p
 Sur la base de ces travaux, le commissaire aux comptes construit son « approche d'audit ». C'est-à-dire qu'il va déterminer les travaux à mettre en œuvre pour former et étayer son opinion sur les comptes. C'est au cours de cette phase qu'il fixera les procédures et systèmes d'information à revoir et à tester. Il exerce son jugement professionnel tout au long de ses travaux, notamment pour décider de la nature, du calendrier et de 1'étendue des procédures d'audit à mettre en œuvre, et pour conclure à partir des éléments collectés. C'est ainsi qu'il pourra déterminer les travaux à mettre en œuvre la
 
 <!-- p. 733 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16423,7 +15723,6 @@ La Cour indique dans le rapport que « par ailleurs, l'importance des relations 
 
 <!-- p. 734 -->
 <!-- entete-page: 726 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce développement propose la mise en place d'une procédure de confirmation des soldes comptables entre les établissements publics de santé et les caisses primaires d'assurance maladie.
 
@@ -16444,7 +15743,6 @@ Des travaux ont été engagés entre la Direction générale de 1'offre de soins
 La Cour indique dans le projet de rapport que « les refacturations de charges du budget principal aux budgets annexes servent parfois de variables d'ajustement, modifiant la réalité des charges de chacune des activités et donc de leurs résultats. Les écritures comptables de refacturation interne entre les comptes de résultat principal et annexes, sont parfois empreintes de considérations étrangères à la sincérité des comptes, tenant par exemple à 1'évolution du tarif hébergement dans une unité de soins de longue durée fixé et en partie financé par les conseils généraux. »
 
 <!-- p. 735 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16470,7 +15768,6 @@ Les Hôpitaux Universitaires de Strasbourg font partie de la vague 2 de certific
 
 <!-- p. 736 -->
 <!-- entete-page: 728 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE L’AGENCE RÉGIONALE
 
@@ -16507,7 +15804,6 @@ L’accompagnement de la DRFIP a été effectif pour les établissements soumis 
 Des formations se sont déroulées à destination de l’ensemble des établissements publics de santé
 
 <!-- p. 737 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16541,7 +15837,6 @@ Les emprunts structurés, dont les effets de la renégociation du fait de la var
 
 <!-- p. 738 -->
 <!-- entete-page: 730 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce n’est qu’au moment de la renégociation de la dette par le CHU de Martinique en 2013 se traduisant par la contractualisation d’un emprunt accompagné d’un remboursement anticipé du contrat « Helvetix 3 Euro » avec refinancement auprès du même prêteur qu’est la Caisse d’Epargne, que l’avis de l’ARS a été sollicité, conformément au décret et à la circulaire ci-dessus référencés. Cette demande de renégociation de la part du CHUM était à mettre en lien avec l’accord cadre du 2 décembre 2012 signé avec l’ARS pour le retour à l’équilibre de l’établissement.
 
@@ -16556,7 +15851,6 @@ En effet, ne sont éligibles que les EPS dont le budget global est inférieur à
 L’article 17 de la loi HPST a inscrit dans le code de la santé publique (article L. 6145-16) le principe de la certification des comptes de certains établissements publics de santé. Ainsi, les établissements de santé dont les recettes dépassent 100 M€, doivent s’engager dans cette démarche. En ce qui concerne le CHU de Martinique, l’échéance est pour 2016 car faisant partie de la « vague 3 ».
 
 <!-- p. 739 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16598,7 +15892,6 @@ L'ajustement de l'inventaire a été finalisé en mars 2015 et la comptabilisati
 
 <!-- p. 740 -->
 <!-- entete-page: 732 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les travaux débuteront en septembre 2015, dans cette attente, une forte mobilité a été installée dans les établissements afin de préparer la venue du certificateur et de répondre aux mieux aux exigences de ce dernier.
 
@@ -16627,7 +15920,6 @@ RÉGIONALE DE SANTÉ DE RHÔNE-ALPES
 Les extraits que vous m'avez communiqués n'appellent pas d'observation de notre part.
 
 <!-- p. 741 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16673,7 +15965,6 @@ L’extrait de rapport communiqué au centre hospitalier régional universitaire
 
 <!-- p. 742 -->
 <!-- entete-page: 734 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DU CENTRE HOSPITALIER
 
@@ -16698,7 +15989,6 @@ Le CHU SE s’est donc engagé à établir la régularité et la sincérité de 
 Au-delà de la sincérité des comptes, le CHU SE s’est également engagé dans une politique résolue de rétablissement des équilibres de gestion. Le Directeur général actuellement en fonction a signé avec l’ARS
 
 <!-- p. 743 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16728,7 +16018,6 @@ Les emprunts structurés du CHU SE ont tous été fournis par la Banque DEXIA, e
 
 <!-- p. 744 -->
 <!-- entete-page: 736 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces contrats structurés sont non capés ni sécurisés. En cas d’évolution très défavorable et sans appui extérieur l’établissement pourrait être placé dans une situation de rupture financière majeure, cette hypothèse présentant le risque de mettre éventuellement en cause sa capacité à assumer ses missions principales (soins, enseignement, recherche).
 
@@ -16753,7 +16042,6 @@ Malgré toutes ses qualités annoncées, cet emprunt a dû être réaménagé en
 La direction financière du CHU de l’époque a sans doute pensé pouvoir améliorer ses engagements et ses capacités d’investissement en
 
 <!-- p. 745 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16769,7 +16057,6 @@ En complément, on doit souligner que les indemnités de remboursement anticipé
 
 <!-- p. 746 -->
 <!-- entete-page: 738 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p746-t173 pages=746 -->
 | IRA en K€ | 2012 | 2013 | 2014 | 2015 |
@@ -16809,7 +16096,6 @@ Dans le cadre de la certification des comptes, les risques générés par les pr
 La fiche 4 du guide de Fiabilisation des Comptes définit des modalités de corrections d’erreurs sur exercices antérieurs, en situation nette, c’est-à-dire au sein des passifs du haut de bilan sans impacter le compte de résultat
 
 <!-- p. 747 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16833,7 +16119,6 @@ L’écart très important entre les deux méthodes traduit le risque futur qui 
 
 <!-- p. 748 -->
 <!-- entete-page: 740 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Proposition 1
 
@@ -16862,7 +16147,6 @@ En effet même en cas de provisions constituées, la trésorerie des établissem
 Avec l’appui de ses conseils spécialisés (cabinets Riskedge, Klopfer, Visconti), le CHU SE mène depuis plusieurs années des actions soutenues pour parvenir à l’assainissement et à la sécurisation de sa dette. Cette
 
 <!-- p. 749 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16892,7 +16176,6 @@ Un mécanisme amortisseur des impacts injustifiés en trésorerie pourrait être
 
 <!-- p. 750 -->
 <!-- entete-page: 742 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 -fixation d’une enveloppe maximale sur la durée du CREF de l’établissement, mobilisée par tranches annuelles lorsque le critère précédent est vérifié ;
 
@@ -16917,7 +16200,6 @@ En résumé
 La gouvernance du CHU de Saint-Étienne est fortement mobilisée par le rétablissement des équilibres financiers de l’établissement et conduit une politique active en ce sens. La direction générale, les responsables médicaux, les cadres soignants comprennent et partagent cet objectif.
 
 <!-- p. 751 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16939,7 +16221,6 @@ Concernant la politique de sécurité, les Hôpitaux Universitaires de Strasbour
 
 <!-- p. 752 -->
 <!-- entete-page: 744 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Concernant les changements comptables, il est exact que, dans le cadre de la préparation de la certification comptable, les Hôpitaux Universitaires de Strasbourg ont été amenés à revoir certains modes d’amortissement.
 
@@ -16954,7 +16235,6 @@ Concernant la remarque faite au chapitre XIV III-A-2 sur la formalisation et la 
 À l'issue de cette prestation, début 2015, le CHU a confié la réalisation d'un audit à blanc des comptes de l'exercice 2014 au cabinet Priee Waterhouse Coopers. Cette action a clairement démontré le besoin d'une compétence nouvelle de contrôle interne au sein du CHU de Tours. En conséquence, il est créé dès septembre 2015, une cellule de contrôle interne composée d'un attaché d'administration hospitalière, chargé de cette fonction, et des relations avec le cabinet du commissariat aux comptes. Ce professionnel est en cours de recrutement à ce jour.
 
 <!-- p. 753 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -16992,7 +16272,6 @@ Je vous précise enfin que l’établissement a fait auditer ses comptes 2014 pa
 
 <!-- p. 754 -->
 <!-- entete-page: 746 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DU CENTRE HOSPITALIER
 
@@ -17027,7 +16306,6 @@ Ces deux points concernent d’une part la fragilité et l’auditabilité des s
 La complexité du système d’information de l’Hôpital Nord Franche-Comté a été mise en évidence par une étude du cabinet Mazars
 
 <!-- p. 755 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -17055,7 +16333,6 @@ Le travail de fiabilisation et de préparation à la certification a nécessité
 
 <!-- p. 756 -->
 <!-- entete-page: 748 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 On ne peut donc pas affirmer que l'établissement n'a pas dégagé de ressources pour mener ce travail.
 
@@ -17080,7 +16357,6 @@ L'inventaire général des actifs (biens amortissables) est établi et actualis�
 Cet ensemble communiqué au trésorier, au Conseil de surveillance et à l'ARS permet d'avoir une vision complète et fiable de l'ensemble des actifs des HSM.
 
 <!-- p. 757 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -17130,7 +16406,6 @@ Ces véhicules de transport font l'objet d'un contrôle technique annuel.
 
 <!-- p. 758 -->
 <!-- entete-page: 750 COUR DES COMPTES -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \6. Mobiliers de bureau et hôtelier
 
@@ -17157,7 +16432,6 @@ VERDUN-SAINT MIHIEL
 L’extrait de rapport communiqué au centre hospitalier Verdun Saint-Mihiel n’appelle pas d’observations de sa part.
 
 <!-- p. 759 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -17188,7 +16462,6 @@ Au 4ème paragraphe du 1-C-2-b, la rédaction peut laisser penser que c'est le s
 De plus, les travaux conduits par la DREES pour le Haut conseil pour l’avenir de l’assurance maladie (HCAAM) ont montré que si on considère en montants les dépenses, les restes à charge des personnes en ALD sont en moyenne supérieurs à ceux des personnes qui ne sont pas en ALD (cf. avis du HCAAM du 27 janvier 2011). Il convient également de souligner dans le paragraphe suivant que dans la période récente l'accroissement des dépenses
 
 <!-- p. 760 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 752
 
@@ -17209,12 +16482,9 @@ L'équilibre des comptes en Allemagne a en effet été permis par un ajustement 
 Je relève également que comme le montre le graphique de la Cour des comptes, l'assurance maladie française a été plus performante depuis la fin des années 2000 que son homologue allemande pour contenir la progression de la dépense par habitant, et que la progression des dépenses de santé a été plus importante en Allemagne qu'en France.
 
 <!-- p. 761 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-# Glossaire
 
 <!-- tableau id=p761-t188 pages=761-762 -->
-Glossaire
+- **Titre** : Glossaire
 
 | AB ABM ACOSS ACS AGIRC AIS ALD | Allocation de base Agence de biomédecine Agence centrale des organismes de sécurité sociale Aide au paiement d'une complémentaire santé Association générale des institutions de retraite des cadres Actes infirmiers de soins Affection de longue durée |
 | --- | --- |
@@ -17239,15 +16509,13 @@ Glossaire
 <!-- /tableau -->
 
 <!-- p. 762 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 763 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 GLOSSAIRE
 
 <!-- tableau id=p763-t149 pages=763 -->
-755
+- **Titre** : 755
 
 |  |  |
 | --- | --- |
@@ -17268,7 +16536,6 @@ GLOSSAIRE
 <!-- /tableau -->
 
 <!-- p. 764 -->
-<!-- pied-page: Sécurité sociale 2015 – septembre 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 756
 

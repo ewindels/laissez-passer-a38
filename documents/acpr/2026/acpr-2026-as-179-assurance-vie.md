@@ -26,7 +26,6 @@ errata: []
 # L’assurance-vie en 2025
 
 <!-- p. 2 -->
-<!-- pied-page: L’assurance-vie en 2025 2 -->
 
 ## SYNTHÈSE GÉNÉRALE
 
@@ -39,7 +38,6 @@ Mots-clés : assurance-vie, épargne Codes JEL : G22
 [^1]: 1 Cette étude s’appuie sur la collecte hebdomadaire et trimestrielle des flux d’assurance-vie et épargne retraite réalisée par l’ACPR auprès d’environ 90 organismes, dont environ 70 organismes pour l’assurance-vie.
 
 <!-- p. 3 -->
-<!-- pied-page: L’assurance-vie en 2025 3 -->
 
 ## CHIFFRES CLÉS
 
@@ -70,7 +68,6 @@ Mots-clés : assurance-vie, épargne Codes JEL : G22
 2,65 %
 
 <!-- p. 4 -->
-<!-- pied-page: L’assurance-vie en 2025 4 -->
 
 ## SOMMAIRE
 
@@ -85,7 +82,6 @@ Mots-clés : assurance-vie, épargne Codes JEL : G22
 ### L’amélioration du rendement relatif des contrats euros explique leur attractivité ....... 14
 
 <!-- p. 5 -->
-<!-- pied-page: L’assurance-vie en 2025 5 -->
 
 # Une collecte exceptionnelle dans un contexte d’épargne des ménages toujours élevée
 
@@ -100,7 +96,6 @@ Source : Banque de France
 [^2]: 2 Les chiffres présentés dans cette partie sont issus de la comptabilité nationale financière établie par la Banque de France Épargne des ménages - 2025-Q3 | Banque de France). Ces flux intègrent non seulement les versements déduits des retraits (concept de collecte nette ci-après) mais également les revenus des placements attribués aux déposants/assurés qui sont capitalisés et donc considérés comme réinvestis.
 
 <!-- p. 6 -->
-<!-- pied-page: L’assurance-vie en 2025 6 -->
 
 L’assurance-vie et l’épargne retraite restent les principaux placements financiers des ménages français, représentant 32,9 % du patrimoine financier des Français, soit 2 153,5 milliards d’euros, devant les actions non cotées et autres participations (22,2 %) et les dépôts bancaires rémunérés (20,9 %) (cf. graphique 2). Le poids de l’assurance-vie dans le patrimoine financier de ménages se renforce ces deux dernières années mais reste sensiblement inférieur à son niveau d’avant crise Covid et pendant la période de taux bas (38-40 %).
 
@@ -113,7 +108,6 @@ Source : Banque de France
 décollecte sur les dépôts bancaires Depuis 2024, la collecte nette en assurance-vie est en miroir d’une décollecte sur les dépôts bancaires, une fois les intérêts capitalisés sur les dépôts rémunérés déduits, les chiffres précédents incluant les flux correspondant à ces intérêts. En baisse depuis 2021, la collecte nette sur ces derniers est devenue négative en 2024 et baisse à nouveau en 2025, tandis que la collecte nette en assurance-vie, bien en deçà des flux des dépôts bancaires entre 2016 et 2023, s’est fortement redressée depuis 2024 (cf. graphique 3). Au global, le solde total de la collecte en assurance-vie et en dépôts bancaires demeure positif et en hausse en 2025. Les groupes de bancassurance enregistrent en particulier une décollecte sur leurs dépôts bancaires en 2025.
 
 <!-- p. 7 -->
-<!-- pied-page: L’assurance-vie en 2025 7 -->
 
 ### Graphique 3 Flux nets, hors intérêts capitalisés sur les dépôts bancaires et les contrats d’assurance-vie, en milliards d’euros
 
@@ -128,7 +122,6 @@ primes et une baisse des rachats La collecte nette d’’assurance-vie (support
 [^3]: 3 Compte tenu du délai de déclaration et de règlement des sinistres, on observe un décalage de quelques mois entre l’évolution du nombre de décès et des sinistres en assurance-vie.
 
 <!-- p. 8 -->
-<!-- pied-page: L’assurance-vie en 2025 8 -->
 
 ### Graphique 4 Primes, prestations (rachats et sinistres) et collecte nette sur l’ensemble des supports rachetables, en milliards d’euros
 
@@ -139,7 +132,6 @@ Source : ACPR La croissance de la collecte brute a reposé aussi bien sur les su
 Source : ACPR
 
 <!-- p. 9 -->
-<!-- pied-page: L’assurance-vie en 2025 9 -->
 
 Les rachats sur les supports en euros (50,8 milliards d’euros) ont enregistré une baisse de -3,9 milliards d’euros (-7,1 %), et les rachats sur les supports en UC (20,2 milliards d’euros) ont également diminué dans une moindre mesure (-0,9 milliards d’euros, -4,3 %) (cf. graphique 6).
 
@@ -154,7 +146,6 @@ Le taux de rachat (rachats rapportés aux provisions) a diminué sur tous les su
 Source : ACPR Note : les rachats sont rapportées aux provisions de l’année N-1
 
 <!-- p. 10 -->
-<!-- pied-page: L’assurance-vie en 2025 10 -->
 
 Le niveau du taux de rachat varie selon le type de supports mais aussi selon les organismes par type de clientèle (patrimoniale ou grand public, et dans le cas de certains contrats de capitalisation, entreprises) et la sensibilité des contrats aux avantages fiscaux est liée à leur durée de détention (cf. graphique 8). En 2025, pour chacun des supports, les taux de rachats sont moins dispersés (l’intervalle interquartile s’est réduit de 78, 66 et 27 points de base pour les supports en euros, les supports en unités de comptes, et tous supports confondus respectivement) et globalement plus bas (les moyennes ont baissé). Les taux de rachats maximums observés ont également baissé, comparés à 2024.
 
@@ -169,7 +160,6 @@ Source : ACPR
 [^4]: 4 Somme des soldes entre les arbitrages bruts UC vers euros et euros vers UC de chaque établissement.
 
 <!-- p. 11 -->
-<!-- pied-page: L’assurance-vie en 2025 11 -->
 
 ### Une collecte nette des contrats non rachetables en hausse en 2025
 
@@ -202,7 +192,6 @@ Source : ACPR
 [^5]: 5 L’encadré se base sur les données de la collecte des flux en assurance-vie et épargne retraite régie par l’instruction ACPR 2023-I-20 entrée en vigueur au 1er juillet 2024. Elle a élargi le périmètre des organismes assujettis à la collecte en incluant les organismes de retraite professionnelle supplémentaire (vérifiant les seuils d’assujettissement définis dans l’instruction) et permet dès lors de distinguer les contrats PER dans la collecte. Cette étude s’appuie sur les dernières données remises par les organismes, qui peuvent être révisées à l’occasion de remises ultérieures, et applique un redressement statistique pour les données manquantes.
 
 <!-- p. 12 -->
-<!-- pied-page: L’assurance-vie en 2025 12 -->
 
 # Une collecte nette positive et en hausse sur les supports en euros comme en unités de compte
 
@@ -219,7 +208,6 @@ Source : ACPR
 redevient positive pour les autres assureurs En 2025, les bancassureurs continuent de dominer le marché avec une collecte nette positive de 37,8 milliards d’euros en 2025, nettement supérieure à celle des autres organismes d’assurance (+6,2 milliards d’euros). Cette dernière est cependant redevenue positive en 2025 après des niveaux négatifs depuis 2022 (cf. graphique 13).
 
 <!-- p. 13 -->
-<!-- pied-page: L’assurance-vie en 2025 13 -->
 
 Contrairement aux autres organismes d’assurance en décollecte nette sur les supports euros, la collecte nette positive des bancassureurs a été portée aussi bien par les supports UC que par les supports euros, dont les soldes ont atteint respectivement 27,1 et 10,7 milliards d’euros. Cette différence de dynamique entre les bancassureurs et les autres organismes d’assurance prend son origine dans la collecte des primes brutes. Les bancassureurs ont bénéficié en 2025 d’une collecte brute inédite depuis 2011 de 40,4 milliards d’euros sur les supports UC (soit 66 % des primes UC perçues en 2025) et de 69,4 milliards d’euros sur les supports euros (soit 71 % des primes euros perçues en 2025). Comme le montre l’inversion des flux entre assurance-vie et dépôts bancaires, les bancassureurs ont pu bénéficier de la désaffection de leur clientèle pour les produits bancaires en les orientant vers des produits en assurance-vie (graphique 3).
 
@@ -228,7 +216,6 @@ Contrairement aux autres organismes d’assurance en décollecte nette sur les s
 Source : ACPR
 
 <!-- p. 14 -->
-<!-- pied-page: L’assurance-vie en 2025 14 -->
 
 # L’amélioration du rendement relatif des contrats euros explique leur attractivité
 
@@ -245,7 +232,6 @@ d’assurance pour 2025 / Inflation : INSEE / Autres : Banque de France
 [^6]: 6 L’estimation préliminaire est basée sur les déclarations faites par les organismes d’assurance à l’ACPR et sur les communiqués de presse de ces organismes. Les chiffres définitifs concernant le taux de revalorisation, basés sur les états de reporting des organismes d’assurance à l’ACPR, seront publiés dans l’Analyses et Synthèses « Revalorisation des contrats d’assurance-vie et de capitalisation ». 7 Moyenne annuelle des taux apparents calculés en rapportant les flux d'intérêts courus des mois sous revue à la moyenne mensuelle des encours correspondants Cf. Publication mensuelle de la Banque de France sur les taux de rémunération des dépôts bancaires.
 
 <!-- p. 15 -->
-<!-- pied-page: L’assurance-vie en 2025 15 -->
 
 Après une période de taux de revalorisation négatifs en termes réels (une fois déduite l’inflation) de 2021 à 2023, le taux réel de revalorisation des contrats en euros est redevenu positif en 2024, à 0,64 % et s’élèverait à 1,75 % en 2025 grâce à la baisse de l’inflation.
 
@@ -254,14 +240,12 @@ Après une période de taux de revalorisation négatifs en termes réels (une fo
 Source : Taux de revalorisation : états nationaux spécifiques remis à l’ACPR de 2016 à 2024 et publications des organismes d’assurance pour 2025 / Inflation retraitée des courbes de taux : INSEE / Autres : Banque de France
 
 <!-- p. 16 -->
-<!-- pied-page: L’assurance-vie en 2025 16 -->
 
 ### La revalorisation des supports en euros
 
 Le montant attribué au titre de la participation aux bénéfices est déterminé à partir d’une quote-part des produits financiers et du résultat technique de l’exercice. La part des produits financiers consacrée à la participation aux bénéfices doit s’élever au minimum à 85 %, conformément au seuil réglementaire. Cette part est évaluée au niveau de l’ensemble des assurés et non pas assuré par assuré. Ainsi, les organismes d’assurance peuvent prévoir au contrat un pourcentage plus élevé, sur la durée de vie du contrat ou bien de façon ponctuelle (les « bonus »). Ce bonus a in fine pour contrepartie, soit une moindre rémunération des assurés ne bénéficiant pas de bonus, soit une baisse de la marge de l’assureur. En outre, la participation aux bénéfices calculée au titre d’une année ne correspond pas toujours aux revalorisations effectivement servies aux assurés sur cette même année. En effet, l’enveloppe de participation aux bénéfices peut être partiellement mise en réserve via des dotations à la provision pour participation aux bénéfices (PPB), ou au contraire, les revalorisations de l’année majorées par des reprises de cette même provision. Les taux de revalorisation peuvent inclure des dispositifs de bonus liés aux primes ou à la structure du contrat. Les bonus attribués sur les primes versées en fonds en euros s’expliquent par le fait que l’augmentation des flux accroît les capacités de réinvestissement et accélère le renouvellement de l’actif. Ce mécanisme peut contribuer à améliorer le rendement global du portefeuille servant de base au calcul de la participation aux bénéfices, pour l’ensemble des contrats relevant du même fonds général. En revanche, les bonus conditionnés à la détention d’unités de compte (UC) reposent sur une logique différente, d’incitation des clients à détenir des supports UC comportant un risque d’investissement pour l’épargnant à la différence du volet euros. En principe, le coût de la garantie du fonds en euros est en effet déjà couvert par les chargements propres au support garanti, ainsi que par la part de résultat technique et financier conservée par l’assureur dans le cadre de la participation aux bénéfices. Par ailleurs, ces mécanismes peuvent avoir pour effet de démutualiser partiellement le rendement du fonds en euros. En effet, l’actif général est généralement géré collectivement, et son rendement est, par construction, mutualisé entre l’ensemble des porteurs de contrats relevant du même périmètre. Lorsque des règles de distribution prévoient des bonifications réservées à certains contrats sur la base de critères externes à la performance de l’actif du périmètre considéré (par exemple, la proportion d’UC détenue), une part du rendement généré collectivement est affectée de manière différenciée entre assurés, sans lien direct avec leur contribution au financement ou au risque du fonds garanti. Ces éléments contribuent à expliquer les écarts de rémunération observés entre catégories homogènes de contrats, en fonction des modalités d’attribution des bonus et de leur articulation avec le principe de gestion collective du fonds en euros (cf. Analyses et Synthèses n°175 « Revalorisation des contrats d’assurance-vie et de capitalisation »).
 
 <!-- p. 17 -->
-<!-- pied-page: L’assurance-vie en 2025 17 -->
 
 ## Un écart de rendement avec les taux bancaires en faveur des taux de
 

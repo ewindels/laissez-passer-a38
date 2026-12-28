@@ -75,10 +75,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### REMBOURSEMENTS ET DÉGRÈVEMENTS
-
 <!-- tableau id=p007-t330 pages=7 -->
-REMBOURSEMENTS ET DÉGRÈVEMENTS
+- **Titre** : REMBOURSEMENTS ET DÉGRÈVEMENTS
 
 |  |  |
 | --- | --- |
@@ -224,7 +222,7 @@ L'objectif est d'améliorer le service à l'usager en réduisant le délai entre
 ### INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours
 
 <!-- tableau id=p014-t630 pages=14 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -241,7 +239,7 @@ Exprimé en taux, cet indicateur mesure le pourcentage d’entreprises ayant obt
 ### INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours
 
 <!-- tableau id=p015-t160 pages=15 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -255,7 +253,7 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 ### INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
 <!-- tableau id=p015-t352 pages=15 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,10 +271,8 @@ Précisions méthodologiques
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t230 pages=16 -->
-2013 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -309,10 +305,8 @@ Précisions méthodologiques
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2012/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2012/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -342,10 +336,8 @@ Précisions méthodologiques
 <!-- p. 18 -->
 <!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -363,10 +355,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p019-t221 pages=19-20 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -402,10 +392,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p021-t196 pages=21 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -464,10 +452,8 @@ AE nouvelles en 2013
 
 Totaux 85 172 311 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p021-t500 pages=21 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -482,7 +468,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 ### ACTION n° 11 Remboursements et restitutions liés à la mécanique de l’impôt
 
 <!-- tableau id=p022-t213 pages=22 -->
-76,4 %
+- **Titre** : 76,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -509,10 +495,8 @@ Pour faire suite aux recommandations de la Cour des comptes, ces remboursements 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p023-t196 pages=23 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -542,7 +526,7 @@ Cette sous-action est nouvellement créée dans le présent PLF, notamment afin 
 Une prévision de 1,1 Md€ a été retenue pour la contribution sociale sur les bénéfices brute (ligne 1302). A ce stade, les prévisions de remboursements et dégrèvements sont nulles. ACTION n° 12 Remboursements et dégrèvements liées à des politiques publiques
 
 <!-- tableau id=p025-t208 pages=25 -->
-7,7 %
+- **Titre** : 7,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -561,10 +545,8 @@ Cette action concentre les remboursements et dégrèvements liés à des politiq
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p026-t196 pages=26 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -638,7 +620,7 @@ Cette sous-action regroupe essentiellement :
 - les dégrèvements en faveur des personnes de condition modeste au titre des "droits acquis". Le montant de dégrèvements accordés aux particuliers est prévu à 548 M€ pour 2012 et à 536 M€ pour 2013. La légère augmentation de l’estimation des dégrèvements entre 2011 et 2012 résulte de la hausse du coût du dégrèvement en faveur des personnes exonérées ou dégrevées de taxe d’habitation (coût estimé de 462 M€ en 2012 contre seulement 438 M€ en 2011). En revanche, le coût du dispositif du dégrèvement en faveur des personnes de condition modeste au titre des "droits acquis » devrait légèrement diminuer entre 2011 et 2012. Enfin, les dégrèvements en faveur des personnes qui ont perçu pour la dernière fois le RMI en 2009 se sont appliqués pour la dernière fois en 2011. ACTION n° 13 Remboursements et dégrèvements liés à la gestion des produits de l’Etat
 
 <!-- tableau id=p028-t527 pages=28 -->
-15,9 %
+- **Titre** : 15,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -667,20 +649,16 @@ Cette action retrace principalement les dégrèvements liés à la gestion des p
 
 - en sous-action 8, les dations en paiement, les intérêts moratoires et les remises de débets. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p029-t457 pages=29 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 3 344 769 000 | 3 344 769 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p029-t560 pages=29 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -839,7 +817,7 @@ L’objectif est d’améliorer le service à l’usager en réduisant le délai
 ### INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- tableau id=p037-t412 pages=37 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -857,10 +835,8 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t254 pages=38 -->
-2013 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -876,10 +852,8 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t255 pages=39 -->
-2012/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2012/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -893,10 +867,8 @@ Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contenti
 <!-- p. 40 -->
 <!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -910,10 +882,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t221 pages=41 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -927,20 +897,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 42 -->
 <!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p042-t170 pages=42 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
 | 0 |  | 10 203 500 000 | 10 203 500 000 |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p042-t303 pages=42 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
@@ -990,10 +956,8 @@ L’action comprend en particulier :
 
 - Le dégrèvement de CVAE (article 1586 quater du CGI). Les entreprises peuvent bénéficier d’un dégrèvement de CVAE sur demande effectuée au moment de la liquidation définitive de cet impôt. Le dégrèvement est égal à la différence entre le montant de cette cotisation (1,5 % de la valeur ajoutée) et l’application à la valeur ajoutée d’un taux calculé en fonction du chiffre d’affaires de l’entreprise. Figurent également dans cette action les dégrèvements en matière de taxe professionnelle ou de CET destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée à l’un des dispositifs énumérés ci-dessus. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p044-t310 pages=44 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1022,7 +986,7 @@ Les dégrèvements de la TP, la CFE, l’IFER et le dégrèvement barémique de 
 ### ACTION n° 02 Taxes foncières
 
 <!-- tableau id=p045-t159 pages=45 -->
-7,9 %
+- **Titre** : 7,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1042,10 +1006,8 @@ Cette action retrace les dégrèvements de taxes foncières. Pour le foncier bâ
 
 - Dégrèvement en cas de disparition d’un immeuble non bâti à la suite d’un événement extraordinaire (inondation, avalanche…) (art 1397 du CGI) Figurent également dans cette action les dégrèvements en matière de taxe foncière destinés à rectifier une erreur ou à la suite d’une procédure contentieuse non directement liée à un des dispositifs énumérés ci-dessus. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p045-t746 pages=45 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1060,7 +1022,7 @@ Les dégrèvements en matière de taxe foncière correspondent à des transferts
 L’essentiel des dégrèvements correspond aux rectifications d'impositions effectuées postérieurement à l'émission initiale. À cet égard, le nombre global d’affaires en matière de taxe foncière a baissé significativement (-8,96 %) entre la période septembre 2010 / juin 2011 (« campagne 2010 ») et période septembre 2011 / juin 2012 (« campagne 2011 »), en raison de la baisse des réclamations (-0,59 %) et, surtout, des demandes gracieuses (-28,69 %). Avec un volume de 84 140 demandes reçues sur la période septembre 2011 / juin 2012, le flux « gracieux » est inférieur à celui des deux campagnes précédentes. L’action concerne également les dégrèvements d’office de taxe foncière sur les propriétés bâties (TFPB) accordés aux personnes âgées ou de condition modeste (70 M€ en 2012), les dégrèvements partiels de TFPB en faveur des organismes HLM et des SEM (77 M€ en 2012) et les dégrèvements de taxe foncière sur les propriétés non bâties dont bénéficient certains agriculteurs (pertes de récolte et jeunes agriculteurs) pour un total estimé à 34 M€ pour 2012. Au total, les crédits de cette action sont estimés à 0,82 Md€ en 2012 et à 0,86 Md€ pour 2013. ACTION n° 03 Taxe d’habitation
 
 <!-- tableau id=p046-t371 pages=46 -->
-34 %
+- **Titre** : 34 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1070,10 +1032,8 @@ L’essentiel des dégrèvements correspond aux rectifications d'impositions eff
 
 Cette action retrace notamment le plafonnement de la taxe d’habitation en fonction du revenu prévu à l’article 1414 A du CGI Les contribuables autres que ceux mentionnés à l’article 1414 du CGI, bénéficient d’un dégrèvement de la fraction de leur cotisation au titre de leur habitation principale qui excède 3,44 % de leur revenu fiscal de référence, diminué d’un abattement dont le montant varie selon le nombre de parts de quotient familial. Les contribuables ayant un RFR compris entre 0 et les limites fixées au I de l’article 1414 A du CGI bénéficient d’un plafonnement total de taxe d’habitation. Celui-ci peut être réduit en application du mécanisme de gel des taux et/ou de gel des abattements. Afin de limiter les effets de seuil, un mécanisme complémentaire a été institué en 2009 de manière à ce que la réduction du dégrèvement soit fonction du montant du revenu fiscal de référence (minoration de la réduction du dégrèvement et, donc, majoration du dégrèvement accordé in fine). Sont concernés les contribuables non soumis à l’ISF l’année précédant celle d’imposition, dont le revenu fiscal de référence de 2010, pour les impositions à la taxe d’habitation 2011, n’excède pas 23 572 € pour la première part de quotient familial, majoré de 5 505 € pour la première demi-part, et 4 334 € à compter de la deuxième demi-part supplémentaire. Figurent également dans cette action les dégrèvements en matière de taxe d’habitation destinés à rectifier une erreur ou suite à une procédure contentieuse non directement liée au dispositif énuméré ci-dessus. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t753 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1086,7 +1046,7 @@ DÉPENSES D’INTERVENTION
 Les dégrèvements au titre de la TH correspondent à des transferts aux collectivités locales. Les dégrèvements dus au plafonnement de la taxe d’habitation (TH) en fonction du revenu en constituent la part prépondérante, le coût de ce dispositif devant atteindre 3,0 Md€ en 2012 et 3,2 Md€ en 2013. De manière très nettement plus marginale, cette action concerne également le dégrèvement d'office de TH en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées (coût estimé à 30 M€ pour 2012 et 31 M€ pour 2013) et le dégrèvement en faveur des personnes de condition modeste relogées dans le cadre d’un projet conventionné au titre du programme de l’Agence Nationale pour la Rénovation Urbaine (coût estimé à 29 M€ pour 2012 et 32 M€ pour 2013). Les autres dégrèvements (d’un montant total de l’ordre de 0,6 Md€ en 2012 et de 0,45 Md€ en 2013) correspondent à des rectifications d’impositions effectuées postérieurement à l’émission initiale. À cet égard, le nombre de réclamations déposées en matière de taxe d’habitation a diminué de 3,6 % entre le premier semestre 2011 et le premier semestre 2011, le nombre de demandes gracieuses diminuant de 1,7 % dans le même temps. Au total, les crédits de cette action sont estimés à 3,56 Md€ pour 2012 et à 3,70 Md€ pour 2013. ACTION n° 04 Admission en non valeur d’impôts locaux
 
 <!-- tableau id=p047-t409 pages=47 -->
-3,6 %
+- **Titre** : 3,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1105,10 +1065,8 @@ L’action retrace les dépenses consécutives aux constats d’irrecouvrabilit�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t196 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

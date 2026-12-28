@@ -30,7 +30,6 @@ errata: []
 # PLFSS 2015
 
 <!-- p. 3 -->
-<!-- pied-page: Programme "AT-MP" • 3 -->
 
 ## SOMMAIRE
 
@@ -67,7 +66,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: SOMMAIRE -->
-<!-- pied-page: 4 • Programme "AT-MP" -->
 
 <!-- sommaire -->
   - Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation — p. 51
@@ -86,7 +84,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "AT-MP" • 5 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
@@ -116,7 +113,6 @@ Le programme de qualité et d’efficience « accidents du travail - maladies pr
 
 <!-- p. 6 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 6 • Programme "AT-MP" -->
 
 #### Objectif n°1 : réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention
 
@@ -194,7 +190,6 @@ Les visites d’entreprises réalisées par l’inspection du travail et les con
 
 <!-- p. 7 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "AT-MP" • 7 -->
 
 La réforme de la tarification du risque AT-MP adoptée en 2010, et qui est pleinement effective depuis le 1er janvier 2014, vise notamment, grâce à un nouveau mode d'imputation des dépenses au coût moyen, à réduire le délai entre le sinistre et sa prise en compte dans le calcul du taux de cotisation. Elle permettra in fine une meilleure valorisation des efforts de prévention engagés par les entreprises. Par ailleurs, l’abaissement du seuil d'effectif à partir duquel s'effectue une tarification individuelle accroît le nombre d’entreprises soumises à cette tarification et les entreprises soumises à une tarification mixte voient augmenter le poids de leur sinistralité propre dans le calcul de leurs cotisations, ce qui contribue ainsi à l’amélioration de la prévention des risques (indicateur n°1-6).
 
@@ -204,10 +199,8 @@ L’amélioration de la reconnaissance des maladies professionnelles et de l’�
 
 A côté de la procédure de reconnaissance des maladies professionnelles fondée sur des tableaux décrivant les conditions pour bénéficier d’une indemnisation au titre des différentes affections liées au milieu professionnel, il existe des procédures complémentaires autorisant la reconnaissance des maladies professionnelles qui ne répondent pas aux critères définis dans les tableaux ou qui n’y figurent pas, permettant ainsi de prendre en compte des pathologies qui ne sont normalement pas attribuées à l’exercice d’une activité professionnelle. Ces procédures ont permis de reconnaître plus de 7 500 maladies en 2013 soit 15% de l’ensemble des maladies professionnelles cette année (indicateur n°2-1). Leur nombre a augmenté de 3 200 depuis 2006 (cf. tableau ci-après).
 
-##### Nombre de maladies professionnelles reconnues par dérogation aux critères des tableaux (alinéa 3) et en dehors des tableaux (alinéa 4)
-
 <!-- tableau id=p007-t389 pages=7 -->
-Nombre de maladies professionnelles reconnues par dérogation aux critères des tableaux (alinéa 3) et en dehors des tableaux (alinéa 4)
+- **Titre** : Nombre de maladies professionnelles reconnues par dérogation aux critères des tableaux (alinéa 3) et en dehors des tableaux (alinéa 4)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -219,9 +212,9 @@ Nombre de maladies professionnelles reconnues par dérogation aux critères des 
 | › Affections de la peau | 28 | 16 | 26 | 79 | 29 | 37 | 38 | 30 |
 | › Autres pathologies | 38 | 162 | 119 | 132 | 113 | 102 | 122 | 136 |
 | Pathologies reconnues au titre de l’alinéa 4 | 150 | 176 | 186 | 227 | 235 | 258 | 299 | 491 |
-<!-- /tableau -->
 
-Source : CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 L’équité de la reconnaissance des accidents du travail et des maladies professionnelles passe également par une homogénéisation des pratiques des caisses primaires d’assurance maladie. Cet objectif sera poursuivi dans la COG 2014-2017 de la branche AT-MP. Les études menées par la CNAMTS montrent que la dispersion des taux de reconnaissance observés dans les différentes caisses primaires est plus forte pour les maladies professionnelles que pour les accidents du travail et les accidents de trajet (indicateur n°2-2). Dans deux domaines particuliers, les accidents de trajet et les TMS, la réduction des disparités de la prise en charge par les organismes locaux fait l’objet d’un objectif national depuis 2008, et de fait on observe une réduction appréciable de l’hétérogénéité dans le domaine des TMS. Les évolutions sont toutefois plus irrégulières pour les accidents de trajet mais sont orientées à la baisse depuis 2007.
 
@@ -233,7 +226,6 @@ En 2014, l’excédent diminuerait en lien avec la hausse du versement de la bra
 
 <!-- p. 8 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 8 • Programme "AT-MP" -->
 
 Outre les dépenses relatives aux accidents du travail et aux maladies professionnelles qui peuvent être rattachées à une entreprise, la branche AT-MP supporte un ensemble de dépenses qui sont mutualisées entre les entreprises car elles ne peuvent pas être attribuées à une seule entreprise (les accidents de trajet, les frais de gestion, les compensations inter-régimes, la contribution au titre de la sous-déclaration des accidents et des maladies professionnelles et les dépenses inscrites au compte spécial y compris les dotations aux fonds finançant les coûts liés à l’exposition à l’amiante). La fraction mutualisée du taux de cotisation AT-MP a augmenté régulièrement depuis 2006, en raison notamment du poids croissant de l’indemnisation des victimes de l’amiante. Elle est stable à 61 % depuis 2011 (indicateur n°3-2). La maîtrise des diverses majorations de taux de cotisation au titre de ces dépenses conditionne l’effectivité des incitations des employeurs à la prévention des risques professionnels au travers de l’individualisation de leur tarification.
 
@@ -257,14 +249,11 @@ Les responsables administratifs portant à titre principal les politiques sous-j
 
 <!-- p. 11 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 11 -->
 
 ## LISTE DES INDICATEURS DE CADRAGE
 
-## ET DES PRODUCTEURS TECHNIQUES
-
 <!-- tableau id=p011-t144 pages=11 -->
-ET DES PRODUCTEURS TECHNIQUES
+- **Titre** : ET DES PRODUCTEURS TECHNIQUES
 
 | Indicateur | Producteurs techniques |
 | --- | --- |
@@ -281,7 +270,6 @@ ET DES PRODUCTEURS TECHNIQUES
 
 <!-- p. 12 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 12 • Programme "AT-MP" -->
 
 #### Indicateur n°1 : Évolution et répartition des prestations d'AT-MP
 
@@ -393,7 +381,6 @@ Au-delà du régime général, si les masses des prestations versées au titre d
 
 <!-- p. 13 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 13 -->
 
 Il est à noter toutefois que la dynamique des prestations d’accidents du travail et de maladies professionnelles varie fortement d’un régime à l’autre. Les prestations légales servies par le régime général ont progressé de 2,1 % par an en moyenne de 2003 à 2013 en euros courants. Les prestations de régimes spéciaux comme la RATP (+4,9 % par an en moyenne) ou de régimes de création récente tels que le régime des exploitants agricoles (+7,1 % par an en moyenne) s’accroissent bien plus vite. A contrario, d’autres régimes qui comptent de moins en moins d’affiliés et sont en voie d’extinction comme le fonds commun des accidents du travail - FCAT- pour le régime général et le FCATA pour les salariés et exploitants agricoles, voient leurs prestations servies en diminution, du fait d’une baisse des effectifs (­11,1 % par an en moyenne pour le FCAT et -4,4 % pour le FCATA). Ces régimes versent notamment des majorations de rentes à des personnes bénéficiant d’une rente au titre d’un accident ou d’une maladie professionnelle survenus avant le 1er juillet 1962 pour le FCAT et, respectivement, avant le 1er juillet 1973 et 2002 pour les salariés et les exploitants pris en charge au titre du FCATA.
 
@@ -433,22 +420,18 @@ Les prestations pour incapacité temporaire représentent 46 % des indemnités l
 
 <!-- p. 14 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 14 • Programme "AT-MP" -->
 
 Précisions méthodologiques Les montants présentés sont repris des rapports de la Commission des comptes de la Sécurité sociale. Ils sont donc exprimés en droits constatés et en millions d’euros courants. Pour les années 2003 à 2013, il s’agit des charges de prestations nettes telles que retranscrites dans les rapports de la Commission des comptes de la Sécurité sociale. Ils sont donc exprimés en droits constatés (y compris dotations aux provisions et reprises sur provisions) et en millions d’euros courants. Ces montants reflètent les dépenses de l’ensemble des prestations légales versées au titre des accidents du travail ou des maladies professionnelles, c’est-à-dire les dépenses d’indemnités journalières (IJ), les dépenses de soins (en ville ou en établissement) et les rentes ou capitaux versés pour l’indemnisation des accidents du travail et maladies professionnelles. Les prestations extra-légales, autres prestations de prévention ou servies aux allocataires du FCAATA (qui concernent uniquement le régime général), ne sont pas comptabilisées ici. Les charges liées au FIVA et au FCAATA sont traitées dans le cadre de l’indicateur de cadrage n° 8. Ces comptes ne permettent pas d’isoler les dépenses inhérentes à chacun des risques « accident du travail », « accident de trajet » et « maladie professionnelle » qui sont donc présentés de manière agrégée. Précisions sur certains sigles : FCAT : Fonds commun des accidents du travail ; MSA : Mutualité sociale agricole ; FCATA : Fonds commun des accidents du travail agricole ; ATIACL : Allocation temporaire d’invalidité des agents des collectivités locales ; CANSSM : Caisse autonome nationale de Sécurité sociale dans les mines ; IEG : Caisse des industries électriques et gazières ; ENIM : Établissement national des invalides de la marine. Enfin, les « Autres régimes spéciaux » comprennent, pour le risque accident du travail considéré ici, le régime des ouvriers des établissements militaires (RATOCEM) et ceux des collectivités locales de Paris.
 
 <!-- p. 15 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 15 -->
 
 #### Indicateur n°2 : Répartition et évolution du nombre d’accidents du travail, d’accidents du trajet et de maladies professionnelles reconnus par la CNAMTS, avec et sans arrêt
 
 Il s’agit ici d’appréhender de manière globale le nombre d’AT-MP survenus sur la période 2007-2013, qu’ils aient donné lieu ou non à un arrêt de travail, afin de présenter un panorama global de la sinistralité.
 
-##### Évolution du nombre d’accidents du travail, d’accidents de trajet et de MP avec arrêt de 2007 à 2013 (régime général)
-
 <!-- tableau id=p015-t178 pages=15 -->
-Évolution du nombre d’accidents du travail, d’accidents de trajet et de MP avec arrêt de 2007 à 2013 (régime général)
+- **Titre** : Évolution du nombre d’accidents du travail, d’accidents de trajet et de MP avec arrêt de 2007 à 2013 (régime général)
 
 | Catégorie de sinistre | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 (e) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -460,9 +443,9 @@ Il s’agit ici d’appréhender de manière globale le nombre d’AT-MP survenu
 | dont maladies professionnelles avec arrêt (***) | 43 800 | 45 400 | 49 300 | 50 700 | 55 100 | 54 000 | 51 452 |
 | Total AT-MP | 1 341 000 | 1 319 700 | 1 222 700 | 1 205 900 | 1 215 300 | 1 137 600 | 1 102 028 |
 | dont AT-MP avec arrêt | 849 400 | 837 300 | 794 600 | 808 000 | 825 000 | 785 000 | 763 078 |
-<!-- /tableau -->
 
-Source : CNAMTS –valeurs arrondies /  pour l’ensemble des sinistres reconnus : Datamart AT-MP données nationales ORPHEE non définitives constatées début février 2014  /  pour les sinistres avec 1ère indemnisation en espèces : statistiques nationales de sinistralité AT-MP, données SGE-TAPR (*) : hors bureaux et autres catégories particulières, (**) : y compris bureaux et autres catégories particulières, (***) : y compris compte spécial. (e) : estimé
+- **Source** : CNAMTS –valeurs arrondies / pour l’ensemble des sinistres reconnus : Datamart AT-MP données nationales ORPHEE non définitives constatées début février 2014 / pour les sinistres avec 1ère indemnisation en espèces : statistiques nationales de sinistralité AT-MP, données SGE-TAPR (*) : hors bureaux et autres catégories particulières, (**) : y compris bureaux et autres catégories particulières, (***) : y compris compte spécial. (e) : estimé
+<!-- /tableau -->
 
 ##### Répartition des accidents du travail, des accidents de trajet et des MP avec arrêt, ayant fait l’objet d’un premier règlement en 2013 (régime général)
 
@@ -490,7 +473,6 @@ Concernant les accidents du travail, ceux entraînant un arrêt ont diminué ent
 
 <!-- p. 16 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 16 • Programme "AT-MP" -->
 
 (- 7,7% sur la période 2011-2013). Au total, sur la période 2007-2013, le nombre d’accidents du travail avec arrêt a diminué de 14,1%, soit -2,5% en moyenne annuelle.
 
@@ -558,7 +540,6 @@ La baisse globale du nombre d’accident du travail est due à la combinaison de
 
 <!-- p. 17 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 17 -->
 
 L’évolution du nombre de maladies professionnelles doit s’apprécier sur une plus longue période, étant donné que les délais de latence peuvent être relativement longs. Aux facteurs expliquant l’évolution des accidents du travail s’ajoute pour les maladies professionnelles l’évolution des modes de reconnaissance (en particulier la modification en 2011 du tableau 57 relatif aux affections périarticulaires provoquées par certains gestes et postures de travail).
 
@@ -570,7 +551,6 @@ Précisions méthodologiques A noter que les données portant sur l’ensemble d
 
 <!-- p. 18 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 18 • Programme "AT-MP" -->
 
 #### Indicateur n°3 : Répartition des AT-MP par secteur d’activité au regard des effectifs de salariés affiliés au régime général dans ces secteurs
 
@@ -636,7 +616,6 @@ Sur l’ensemble des secteurs considérés, la fréquence des accidents du trava
 
 <!-- p. 19 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 19 -->
 
 ##### Fréquence des accidents du travail avec arrêt pour 1 000 employés, selon le secteur d’activité (CTN) de 2000 à 2013
 
@@ -684,7 +663,6 @@ Précisions méthodologiques Les données présentées ci-dessus sont issues des
 
 <!-- p. 20 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 20 • Programme "AT-MP" -->
 
 #### Sous-indicateur n°3-2 : Répartition des accidents de trajet avec arrêt par secteur d’activité, et évolution du taux d’accidents depuis 2000
 
@@ -782,7 +760,6 @@ Source : CNAMTS (statistiques nationales technologiques AT-MP) - 2014.
 
 <!-- p. 21 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 21 -->
 
 Les secteurs d’activité dans lesquels les accidents de trajet sont les plus nombreux en valeur absolue sont ceux des Activités de services II et travail temporaire (26 % de l’ensemble des secteurs), des Activité services І (19 %) et des Services, commerces, industries de l’alimentation (17 %).
 
@@ -790,7 +767,6 @@ La fréquence des accidents de trajet pour 1 000 salariés, calculée comme le n
 
 <!-- p. 22 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 22 • Programme "AT-MP" -->
 
 #### Sous-indicateur n°3-3 : Répartition des maladies professionnelles avec arrêt par secteur d’activité, et évolution du taux de maladies professionnelles depuis 2000
 
@@ -892,7 +868,6 @@ Source : Calculs DSS sur la base de données CNAMTS (statistiques nationales tec
 
 <!-- p. 23 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 23 -->
 
 Le rapport du nombre de maladies nouvellement reconnues dans l’année à l’effectif de chaque CTN multiplié par 1 000 montre que les secteurs les plus accidentogènes sont les Industries du bois, ameublement, papier-carton avec 6,5 maladies professionnelles nouvellement reconnues pour 1 000 employés en 2013, devant le secteur Services, commerces, industries de l’alimentation avec 4,5  maladies professionnelles pour 1 000 employés en moyenne dans ce secteur.
 
@@ -912,7 +887,6 @@ Précisions méthodologiques Le mécanisme d’imputation des maladies professio
 
 <!-- p. 24 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 24 • Programme "AT-MP" -->
 
 #### Indicateur n°4 : Structure par catégorie de sinistres, des nouveaux bénéficiaires de prestations AT-MP
 
@@ -970,14 +944,11 @@ Précisions méthodologiques Comme pour l’indicateur de cadrage n°2, la stati
 
 <!-- p. 25 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 25 -->
 
 #### Indicateur n°5 : Niveaux moyens des flux de rentes et de capitaux d’AT-MP servis par la CNAMTS par bénéficiaire
 
-##### Caractéristiques des flux de capitaux servis par la CNAMTS de 2007 à 2013 (IP<10 %)
-
 <!-- tableau id=p025-t129 pages=25 -->
-Caractéristiques des flux de capitaux servis par la CNAMTS de 2007 à 2013 (IP<10 %)
+- **Titre** : Caractéristiques des flux de capitaux servis par la CNAMTS de 2007 à 2013 (IP<10 %)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -993,14 +964,12 @@ Caractéristiques des flux de capitaux servis par la CNAMTS de 2007 à 2013 (IP<
 | › Taux IP moyen | 5,0% | 5,0% | 4,9% | 4,9% | 4,9% | 4,8% | 4,9% |
 | ›› Montant moyen | 1 808 € | 1 815 € | 1 804 € | 1 824 € | 1 848 € | 1 872 € | 1 910 € |
 | ››› Age moyen | 54,2 ans | 53,6 ans | 53,2 ans | 53,1 ans | 53,1 ans | 53,0 ans | 53,0 ans |
+
+- **Source** : CNAMTS (statistiques nationales technologiques AT-MP) - 2014. Le taux moyen des incapacités partielles permanentes (IPP) de moins de 10 % est très proche d’un type de sinistre à l’autre, de l’ordre de 5 %. En conséquence, les indemnisations servies sous forme d’un capital forfaitaire - capital ne pouvant excéder 10 % (voir Précisions méthodologiques) - sont également voisines, allant de 1 899 € à 1 910 € en moyenne en 2013.
 <!-- /tableau -->
 
-Source : CNAMTS (statistiques nationales technologiques AT-MP) - 2014. Le taux moyen des incapacités partielles permanentes (IPP) de moins de 10 % est très proche d’un type de sinistre à l’autre, de l’ordre de 5 %. En conséquence, les indemnisations servies sous forme d’un capital forfaitaire - capital ne pouvant excéder 10 % (voir Précisions méthodologiques) - sont également voisines, allant de 1 899 € à 1 910 € en moyenne en 2013.
-
-##### Caractéristiques des flux de rentes servies par la CNAMTS de 2007 à 2013 (IP≥10 %)
-
 <!-- tableau id=p025-t450 pages=25 -->
-Caractéristiques des flux de rentes servies par la CNAMTS de 2007 à 2013 (IP≥10 %)
+- **Titre** : Caractéristiques des flux de rentes servies par la CNAMTS de 2007 à 2013 (IP≥10 %)
 
 |  |  | 2007 |  | 2008 |  | 2009 |  | 2010 |  | 2011 |  | 2012 |  | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,15 +985,14 @@ Caractéristiques des flux de rentes servies par la CNAMTS de 2007 à 2013 (IP�
 | › Taux IP moyen |  | 26,6% |  | 26,0% |  | 25,8% |  | 25,5% |  | 24,6% |  | 24,5% |  | 24,8% |
 | ›› Montant moyen |  | 3 988 € |  | 3 873 € |  | 3 963 € |  | 3 970 € |  | 3 874 € |  | 4 016 € |  | 4 168 € |
 | › Age moyen | 55,7 ans |  | 55,6 ans |  | 55,6 ans |  | 55,3 ans |  | 55,4 ans |  | 55,9 ans |  | 56,1 ans |  |
-<!-- /tableau -->
 
-Source : CNAMTS (statistiques nationales technologiques AT-MP) - 2014.
+- **Source** : CNAMTS (statistiques nationales technologiques AT-MP) - 2014.
+<!-- /tableau -->
 
 Pour les IPP de 10 % et plus, associés aux sinistres donnant lieu à une indemnisation sous forme de rente - dont le taux est nécessairement supérieur à 10 % -, les montants servis sont croissants avec le taux d’incapacité permanente et le salaire. Ils sont donc logiquement les plus élevés pour les maladies professionnelles qui combinent, en moyenne, le taux d’incapacité le plus élevé (2,7 points de plus que pour les accidents du trajet et 7 points de plus que pour les autres accidents du travail) avec un âge des victimes plus avancé et donc un salaire plus élevé. L’indemnisation moyenne de l’incapacité permanente au titre des maladies professionnelles atteint donc 4 168 € par an en 2013, contre 3 278 € pour les accidents de trajet et 2 315 € pour les autres accidents du travail, pour lesquels les séquelles sont en moyenne, moins graves. À niveau d’incapacité donné, leur évolution d’une année sur l’autre résulte tant des revalorisations annuelles des rentes que de la progression des salaires moyens au sein de la population active.
 
 <!-- p. 26 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 26 • Programme "AT-MP" -->
 
 Que l’on considère les accidents du travail ou les maladies professionnelles entraînant une incapacité permanente inférieure à 10 % ou celles qui engendrent les séquelles les plus graves (incapacité permanente de 10 % et plus), l’âge des victimes est assez similaire par catégorie de sinistre. Il est plus élevé pour les maladies professionnelles (56,1 ans en moyenne), que pour les accidents du travail (47,6 ans en moyenne), en raison du temps de latence généralement long de ces pathologies et plus bas pour les accidents du trajet (45,1 ans en moyenne), ce qui s’explique par une surreprésentation des personnes jeunes au sein des accidents de la route, qui constituent l’essentiel de ces sinistres.
 
@@ -1036,7 +1004,6 @@ Précisions méthodologiques Les statistiques présentées ici portent sur le ch
 
 <!-- p. 27 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 27 -->
 
 #### Indicateur n°6 : Nombre et ventilation par pathologie des maladies professionnelles indemnisées par les caisses primaires d’assurance maladie
 
@@ -1111,7 +1078,6 @@ Précisions méthodologiques Les statistiques présentées ici portent sur le ch
 
 <!-- p. 28 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 28 • Programme "AT-MP" -->
 
 #### Indicateur n°7 : Nombre de victimes indemnisées par le fonds d’indemnisation des victimes de l’amiante (FIVA) et/ou par le fonds de cessation anticipée d’activité des travailleurs de l’amiante (FCAATA), et montants moyens versés
 
@@ -1119,18 +1085,16 @@ Précisions méthodologiques Les statistiques présentées ici portent sur le ch
 
 Les personnes victimes de pathologies liées à l’exposition à l’amiante et leurs ayants droit peuvent obtenir du FIVA la réparation intégrale de leurs préjudices. Cette indemnisation vient compléter celle réalisée par ailleurs, notamment par les régimes de Sécurité sociale. Le FIVA permet ainsi d’éviter aux victimes une procédure contentieuse. Chaque victime reçoit une offre d’indemnisation pour tous les postes de préjudice reconnus par les tribunaux.
 
-##### Flux annuel des demandes d’indemnisations et nombre de nouvelles victimes indemnisées par le FIVA
-
 <!-- tableau id=p028-t230 pages=28 -->
-Flux annuel des demandes d’indemnisations et nombre de nouvelles victimes indemnisées par le FIVA
+- **Titre** : Flux annuel des demandes d’indemnisations et nombre de nouvelles victimes indemnisées par le FIVA
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014(p) | 2015(p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nouvelles victimes indemnisées | 7 400 | 6200 | 6 800 | 7 100 | 7 600 | 7 900 | 6 600 | 6 100 |
 | Nouvelles demandes d’indemnisations | 6 550 | 6 650 | 6 000 | 5 500 | 4 400 | 5 200 | 5 800 | 5 800 |
-<!-- /tableau -->
 
-Source : FIVA et prévisions pour 2014 et 2015 sous-jacentes aux données présentées dans le rapport CCSS de septembre 2014 – chiffres arrondis.
+- **Source** : FIVA et prévisions pour 2014 et 2015 sous-jacentes aux données présentées dans le rapport CCSS de septembre 2014 – chiffres arrondis.
+<!-- /tableau -->
 
 Le nombre de nouvelles victimes indemnisées par le FIVA a progressé de façon très dynamique jusqu’en 2004, ce qui traduit la montée en charge du dispositif. À ses débuts, le FIVA a en particulier dû traiter les dossiers des personnes reconnues atteintes d’une pathologie de l’amiante à une date antérieure à la mise en place du fonds. De 2005 à 2006, le nombre d’offres proposées par le Fonds a fléchi, ce qui, compte tenu de l’augmentation des demandes de victimes  a induit un accroissement des stocks de dossiers. L’année 2007 a été une année record en termes d’offres proposées aux victimes (8 900 offres environ) en raison de l’échéance du délai de prescription des dossiers au 31 décembre 2007.
 
@@ -1144,13 +1108,11 @@ Il est à noter que les indemnisations servies par le FIVA aux victimes viennent
 
 <!-- p. 29 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 29 -->
 
 Précisions méthodologiques Le fonds d’indemnisation des victimes de l’amiante (FIVA) a été mis en place par la loi de financement de la sécurité sociale pour 2001 et le décret d’application du 23 octobre 2001 pour prendre en charge l’indemnisation en réparation intégrale des personnes atteintes d’une pathologie liée à l’amiante, qu’elle soit ou non contractée dans un cadre professionnel. Le fonds prend en charge les maladies d'origine professionnelle occasionnées par l'amiante reconnues par la Sécurité sociale, les maladies spécifiques figurant dans l'arrêté du 5 mai 2002 (pour lesquelles le constat vaut justification de l'exposition à l'amiante) et enfin toute maladie pour laquelle le lien avec une exposition à l'amiante est reconnu par le FIVA après examen par la commission d'examen des circonstances de l'exposition à l'amiante. Les premières victimes ont été indemnisées en 2003. Les prévisions du nombre d’offres formulées par le fonds sont identiques à celles présentées dans le rapport de la Commission des comptes de la Sécurité sociale (CCSS) de septembre 2014. Pour plus de détails sur le barème indicatif d’indemnisation du FIVA, la gestion des dossiers par le Fonds et les caractéristiques des victimes qu’il indemnise, se rapporter au rapport d’activité du FIVA (année 2013), téléchargeable sur le site internet de l’organisme.
 
 <!-- p. 30 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 30 • Programme "AT-MP" -->
 
 #### Sous-indicateur n°7-2 : Nombre de personnes admises en préretraite FCAATA et montant moyen de l’allocation de cessation anticipée d’activité des travailleurs de l’amiante (ACAATA)
 
@@ -1198,39 +1160,33 @@ Au 31 décembre 2013, en données cumulées depuis la création du Fonds en 2000
 
 <!-- p. 31 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 31 -->
-
-##### Effectifs d’allocataires du FCAATA au 31 décembre, de 2000 à 2015
 
 <!-- tableau id=p031-t072 pages=31 -->
-Effectifs d’allocataires du FCAATA au 31 décembre, de 2000 à 2015
+- **Titre** : Effectifs d’allocataires du FCAATA au 31 décembre, de 2000 à 2015
 
 | 2000 | 2002 | 2004 | 2006 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 (p) | 2015(p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3 800 | 16 700 | 27 200 | 33 100 | 33 200 | 32 900 | 30 600 | 28 600 | 26 200 | 23 800 | 21 700 | 19 900 |
-<!-- /tableau -->
 
-Source : CNAMTS jusqu’en 2013 (chiffres arrondis) et projections CCSS de septembre 2014 pour 2014 et 2015.
+- **Source** : CNAMTS jusqu’en 2013 (chiffres arrondis) et projections CCSS de septembre 2014 pour 2014 et 2015.
+<!-- /tableau -->
 
 Le montant mensuel de l’ACAATA servie est proportionnel aux derniers salaires perçus par le bénéficiaire (cf. Précisions méthodologiques). Son montant moyen atteint 1 786 € mensuels en 2013, et il évolue sous l’effet des revalorisations annuelles des allocations déjà liquidées et des écarts entre les montants servis aux personnes composant les flux entrants et sortants.
 
-##### Montants mensuels moyens de l’ACAATA brute, de 2000 à 2015 (euros courants)
-
 <!-- tableau id=p031-t216 pages=31 -->
-Montants mensuels moyens de l’ACAATA brute, de 2000 à 2015 (euros courants)
+- **Titre** : Montants mensuels moyens de l’ACAATA brute, de 2000 à 2015 (euros courants)
 
 | 2000 | 2002 | 2004 | 2006 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 (p) | 2014 (p) | 2015 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 290 | 1 516 | 1 516 | 1 584 | 1 609 | 1 625 | 1 674 | 1 703 | 1 750 | 1 786 | 1 799 | 1 814 |
-<!-- /tableau -->
 
-Source : CNAMTS jusqu’en 2013 et projections CCSS de septembre 2014 pour 2014 et 2015.
+- **Source** : CNAMTS jusqu’en 2013 et projections CCSS de septembre 2014 pour 2014 et 2015.
+<!-- /tableau -->
 
 Précisions méthodologiques Le nombre de personnes présentes en préretraite FCAATA est comptabilisé par différence entre les flux mensuels de nouveaux allocataires et les flux mensuels de sortie du dispositif - pour motif de décès ou de départ en retraite. Ces données sont fournies par l’application AGATA de la CNAMTS. La prévision de croissance des effectifs pour les années 2014 et 2015 présentée est cohérente avec celle de la Commission des comptes de la sécurité sociale (CCSS) de septembre 2014. Il s’agit d’un scénario de projection qui prolonge la tendance d’évolution du nombre de nouvelles demandes observée depuis la mise en place du fonds ; ce scénario prévoit par ailleurs une très légère dérive du taux de décès d’un stock d’allocataires vieillissant et un taux de départ en retraite progressant pour atteindre 27 % en 2015. Le nombre de personnes indemnisées par le FIVA et celui d’allocataires du FCAATA ne sont pas cumulables. En effet, certaines victimes indemnisées par le FIVA peuvent également bénéficier du dispositif de préretraite FCAATA (sous réserve qu’elles satisfassent les conditions d’âge et de durée d’exposition professionnelle, ou lorsqu’elles sont entrées dans le dispositif parce qu’elles étaient atteintes d’une pathologie professionnelle provoquée par l’amiante). L’allocation des travailleurs de l’amiante est calculée en fonction de la moyenne actualisée des salaires mensuels bruts des 12 derniers mois d’activité salariée (pour lesquels ne sont pas prises en compte les périodes d’activité donnant lieu à rémunération réduite). Elle est égale à 65 % du salaire de référence dans la limite du plafond de la sécurité sociale (soit 3 129 € mensuels en 2014), et à 50 % de ce salaire pour la fraction comprise entre une et deux fois ce plafond. Toutefois, le montant de l’allocation ne peut être inférieur à 120 % du montant minimal de l’allocation spéciale du Fonds national de l’emploi (AS-FNE), soit 1 157,05 € bruts mensuels depuis le 1er avril 2013, sans toutefois être supérieur à 85 % du salaire de référence de la personne. Une fois liquidée, l’ACAATA est revalorisée chaque année comme les pensions.
 
 <!-- p. 32 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 32 • Programme "AT-MP" -->
 
 #### Indicateur n°8 : Part des contributions de la branche AT-MP consacrée à l’indemnisation des victimes de l’amiante (tableaux 30, 30bis et dotations aux fonds FIVA et FCAATA) rapportée à l’ensemble des dépenses de la branche
 
@@ -1288,7 +1244,6 @@ La forte progression des reconnaissances de maladies professionnelles liées à 
 
 <!-- p. 33 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 33 -->
 
 - des modifications de la législation : plus forte fréquence des reconnaissances en faute inexcusable de l’employeur du fait de la jurisprudence de la Cour de cassation depuis février 2002 ; allègement des procédures de reconnaissance du caractère professionnel des mésothéliomes ; fixation des délais de la prise de décision de la caisse… (cf. étude de la CNAMTS de février 2005 sur les affections professionnelles dues à l’amiante).
 
@@ -1306,7 +1261,6 @@ Précisions méthodologiques Les données présentées dans l’indicateur de ca
 
 <!-- p. 34 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 34 • Programme "AT-MP" -->
 
 #### Indicateur n°9 : Répartition des salariés et du nombre d’accidents avec arrêt en fonction du mode de tarification (individuelle / mixte / collective)
 
@@ -1366,7 +1320,6 @@ Le rapport du nombre de sinistres aux effectifs montre que les entreprises à ta
 
 <!-- p. 35 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "AT-MP" • 35 -->
 
 Précisions méthodologiques
 
@@ -1408,14 +1361,11 @@ D’autres règles spécifiques s’appliquent à des catégories d’entreprise
 
 <!-- p. 39 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: Programme "AT-MP" • 39 -->
 
 ## LISTE DES INDICATEURS D’OBJECTIFS/RÉSULTATS
 
-## ET DES PRODUCTEURS TECHNIQUES
-
 <!-- tableau id=p039-t145 pages=39 -->
-ET DES PRODUCTEURS TECHNIQUES
+- **Titre** : ET DES PRODUCTEURS TECHNIQUES
 
 | Objectif Indicateur | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
 | --- | --- | --- | --- |
@@ -1440,14 +1390,13 @@ ET DES PRODUCTEURS TECHNIQUES
 
 <!-- p. 40 -->
 <!-- entete-page: Obj ectif n°1 : Réduire la fréquence et la gravité des accidents du tr avail, des accidents du traj et et des mal adi es professionnelles grâce à la pr éventi on PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 40 • Programme "AT-MP" -->
 
 #### Indicateur n°1-1 : Indice de fréquence des accidents du travail et des maladies professionnelles
 
 Finalité : les indices de fréquence renseignent sur l’évolution de la sinistralité dans le domaine des accidents du travail et des maladies professionnelles.
 
 <!-- tableau id=p040-t182 pages=40 -->
-Résultats : les indices de fréquence des accidents du travail, des accidents du trajet et des maladies professionnelles avec arrêt évoluent de la manière suivante de 2001 à 2013 pour 1 000 salariés :
+- **Titre** : Résultats : les indices de fréquence des accidents du travail, des accidents du trajet et des maladies professionnelles avec arrêt évoluent de la manière suivante de 2001 à 2013 pour 1 000 salariés :
 
 | Catégorie de sinistre | 2001 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1460,9 +1409,9 @@ Résultats : les indices de fréquence des accidents du travail, des accidents d
 | Maladies professionnelles avec arrêt | 1,4 | 2,4 | 2,4 | 2,5 | 2,7 | 2,7 | 2,9 | 2,9 | 2,8 |  |
 | MP ayant entraîné une IP | 0,6 | 1,3 | 1,2 | 1,2 | 1,3 | 1,4 | 1,5 | 1,6 | 1,5 |  |
 | MP avec décès | n.d | n.d | n.d | 0,02 | 0,03 | 0,03 | 0,03 | 0,03 | 0,02 |  |
-<!-- /tableau -->
 
-Source : CNAMTS (statistiques nationales technologiques AT-MP) - 2014.
+- **Source** : CNAMTS (statistiques nationales technologiques AT-MP) - 2014.
+<!-- /tableau -->
 
 Depuis 2001, on observe d’une manière générale une diminution progressive de l’indice de fréquence des accidents du travail (-21% sur la période 2001 - 2013). Si l’indice de fréquence des accidents du travail est en baisse constante (à part une très légère hausse en 2011), et s’établit désormais à 34 pour mille salariés, l’indice des accidents de trajet avec arrêt qui était stable depuis entre 2006 et 2008 (à 4,7) a progressé entre 2009 et 2011 avant de baisser en 2012 pour finalement augmenter à nouveau en 2013 pour atteindre 5 accidents pour mille salariés.
 
@@ -1478,29 +1427,27 @@ Précisions méthodologiques : les sinistres avec arrêt sont dénombrés de la 
 
 <!-- p. 41 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention -->
-<!-- pied-page: Programme "AT-MP" • 41 -->
 
 La CNAMTS rappelle que « pour les indices de fréquence des accidents du travail, l’usage est de travailler sur l’ensemble correspondant aux salariés et aux accidents des 9 principaux secteurs d’activité, à l’exclusion des bureaux, sièges sociaux et des catégories professionnelles particulières » (cf. indicateur de cadrage n° 3 pour plus de précisions sur le champ) alors que l’indice de fréquence n’est pas défini sur un ensemble particulier dans le cas des accidents de trajet et des maladies professionnelles. Si les données présentées pour chaque catégorie de sinistres recouvrent le même champ, cette différence peut entraîner une surévaluation des indices de fréquence relatifs aux accidents de trajet et aux maladies professionnelles.
 
 <!-- p. 42 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 42 • Programme "AT-MP" -->
 
 #### Indicateur n°1-2 : Indice de fréquence des accidents du travail dans les secteurs à plus fort risque
 
 Finalité : si l’indice de fréquence des accidents du travail au niveau national permet de suivre l’évolution globale de la sinistralité, il ne rend pas compte de l’hétérogénéité entre les différents secteurs d’activité. En retenant les trois secteurs à plus fort taux de sinistralité (BTP, services, commerces et industries de l’alimentation et le secteur du Bois, ameublement, papier-carton, vêtements des textiles, du vêtement, des cuirs et peaux et des pierres et terres à feu, cf. sous-indicateur de cadrage n°3-1), l’indicateur choisi vise à apprécier si la fréquence des accidents du travail de ces trois secteurs diffère de la moyenne générale, une fois neutralisés les effets liés à la taille des différents secteurs. Il s’inscrit dans le droit fil des recommandations du Conseil européen qui, par sa résolution du 25 juin 2007, invite les États membres « à définir et à mettre en œuvre des stratégies nationales de santé et de sécurité qui soient cohérentes et adaptées aux réalités nationales, en coopération avec les partenaires sociaux et, s'il y a lieu, en fixant dans ce contexte des objectifs mesurables en vue de réduire encore le nombre d'accidents du travail et l'incidence des maladies professionnelles, particulièrement dans les secteurs d'activité où les taux sont supérieurs à la moyenne ».
 
 <!-- tableau id=p042-t286 pages=42 -->
-Résultats : l’indice de fréquence des accidents du travail dans les trois secteurs visés évolue comme suit de 2002 à 2013 :
+- **Titre** : Résultats : l’indice de fréquence des accidents du travail dans les trois secteurs visés évolue comme suit de 2002 à 2013 :
 
 | Secteurs d’activité | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indice moyen national des CTN B, D et F* (1) | 71,7 | 67,6 | 65,6 | 65,2 | 64,9 | 65,1 | 62,6 | 59,4 | 58,3 | 58,5 | 55,5 | 53,1 | Dimi-nution |
 | Indice moyen national Accidents du travail (2) | 43,0 | 40,9 | 39,5 | 39,1 | 39,4 | 39,4 | 38,0 | 36,0 | 36,0 | 36,2 | 35,0 | 34,0 |  |
 | Surreprésentation** par rapport à la moyenne des accidents dans les trois secteurs les plus à risque (1) / (2) | 1,67 | 1,65 | 1,66 | 1,67 | 1,65 | 1,65 | 1,65 | 1,65 | 1,62 | 1,62 | 1,59 | 1,56 |  |
-<!-- /tableau -->
 
-Source : CNAMTS (statistiques nationales technologiques AT-MP) - 2014. * Indice de fréquence pour 1 000 salariés. CTN B : BTP ; CTN D : Services, commerces, industries de l’alimentation ; CTN F : Bois, ameublement, papier-carton, textiles, vêtement, cuirs et peaux, pierres et terres à feu. ** Lecture : un ratio égal à 1,56 signifie une surreprésentation de 56 % de la fréquence des accidents du travail (par salarié du régime général) dans ces trois secteurs par rapport à la moyenne globale de l’ensemble des secteurs.
+- **Source** : CNAMTS (statistiques nationales technologiques AT-MP) - 2014. * Indice de fréquence pour 1 000 salariés. CTN B : BTP ; CTN D : Services, commerces, industries de l’alimentation ; CTN F : Bois, ameublement, papier-carton, textiles, vêtement, cuirs et peaux, pierres et terres à feu. ** Lecture : un ratio égal à 1,56 signifie une surreprésentation de 56 % de la fréquence des accidents du travail (par salarié du régime général) dans ces trois secteurs par rapport à la moyenne globale de l’ensemble des secteurs.
+<!-- /tableau -->
 
 On observe que l’indice de fréquence des trois secteurs à plus forte sinistralité est en diminution progressive entre 2002 et 2013 (- 26 % sur la période) à un rythme légèrement plus rapide que celui de l’indice de fréquence moyen tous secteurs confondus (- 21 % sur la même période). Toutefois, rapportés à l’effectif des salariés du régime général des différents secteurs, les trois secteurs les plus à risque se caractérisent en 2013 par une sinistralité qui demeure supérieure de 56 % à la moyenne nationale.
 
@@ -1510,7 +1457,6 @@ Précisions méthodologiques : les indices de fréquence présentés ici ne couv
 
 <!-- p. 43 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention -->
-<!-- pied-page: Programme "AT-MP" • 43 -->
 
 #### Indicateur n°1-3 : Indice de gravité des accidents du travail et des maladies professionnelles
 
@@ -1523,14 +1469,14 @@ Finalité : la gravité peut être appréciée à travers plusieurs indicateurs,
 #### Sous-indicateur n°1-3-1 : Nombre de journées de travail perdues en raison d’un accident du travail pour 1 000 heures travaillées
 
 <!-- tableau id=p043-t264 pages=43 -->
-Résultats : le nombre de journées perdues pour cause d’accident du travail pour 1 000 heures travaillées évolue comme suit de 2001 à 2013 :
+- **Titre** : Résultats : le nombre de journées perdues pour cause d’accident du travail pour 1 000 heures travaillées évolue comme suit de 2001 à 2013 :
 
 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1,06 | 1,17 | 1,35 | 1,33 | 1,25 | 1,27 | 1,28 | 1,31 | 1,32 | 1,32 | 1,39 | 1,39 | 1,38 | Diminution |
-<!-- /tableau -->
 
-Source : CNAMTS (statistiques nationales technologiques AT-MP) - 2014.
+- **Source** : CNAMTS (statistiques nationales technologiques AT-MP) - 2014.
+<!-- /tableau -->
 
 Exprimé en nombre de journées perdues pour 1 000 heures travaillées, le taux de gravité des accidents du travail avec arrêt a progressé de 31 % entre 2001 et 2012 malgré deux années de baisse en milieu de période (2004 et 2005). Deux phénomènes expliquent cette évolution : elle dépend étroitement, d’une part, de la gravité des sinistres et, d’autre part, des comportements de prescription. A taux de gravité donné, ces comportements vont dans le sens d’une augmentation de la durée moyenne d’un arrêt qui peut refléter une meilleure reconnaissance par les médecins prescripteurs des dommages subis par les victimes d’accidents. Ce taux de gravité est en légère baisse entre 2012 et 2013 (moins de 1%).
 
@@ -1544,21 +1490,20 @@ Précisions méthodologiques : l’indicateur ne concerne que les accidents du t
 
 <!-- p. 44 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 44 • Programme "AT-MP" -->
 
 #### Sous-indicateur n°1-3-2 : Taux moyen d’une incapacité partielle permanente pour les AT, les MP et les accidents de trajet ayant donné lieu à une incapacité permanente
 
 <!-- tableau id=p044-t140 pages=44 -->
-Résultats : les taux moyen d’incapacité partielle permanente (IPP) pour les accidents du travail, de trajet et les maladies professionnelles entre 2004 et 2013 varient comme suit :
+- **Titre** : Résultats : les taux moyen d’incapacité partielle permanente (IPP) pour les accidents du travail, de trajet et les maladies professionnelles entre 2004 et 2013 varient comme suit :
 
 | Catégorie de sinistre | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accidents du travail | 9,9 | 9,8 | 10,2 | 10,6 | 10,3 | 10,3 | 10,7 | 10,3 | 10,2 | 10,3 |  |
 | Accidents de trajet | 14,1 | 14,3 | 14,1 | 14,3 | 14,2 | 13,6 | 14,2 | 13,9 | 13,5 | 14,0 | Diminution |
 | Maladies professionnelles | 16,2 | 15,5 | 15,5 | 16,1 | 15,4 | 15,4 | 15,1 | 14,5 | 13,9 | 13,7 |  |
-<!-- /tableau -->
 
-Source : CNAMTS (statistiques nationales technologiques AT-MP) – 2014.
+- **Source** : CNAMTS (statistiques nationales technologiques AT-MP) – 2014.
+<!-- /tableau -->
 
 Le taux moyen d’incapacité permanente pour les accidents de travail a augmenté de 4,0 % entre 2004 et 2013. Cette faible évolution (0,44 % par an en moyenne) peut s’expliquer par le fait que seuls 6 % des accidents du travail avec arrêt ont donné lieu en 2013 à une incapacité permanente. Ils concernent donc une population réduite aux caractéristiques particulières.
 
@@ -1572,23 +1517,22 @@ Précisions méthodologiques : lorsque les séquelles d’un accident sont conso
 
 <!-- p. 45 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention -->
-<!-- pied-page: Programme "AT-MP" • 45 -->
 
 #### Indicateur n°1-4 : Évolution du nombre de visites de prévention de l’assurance maladie
 
 Finalité : les visites d’entreprises par des agents de l’assurance maladie (risques professionnels) visent à inviter les employeurs à prendre des mesures de prévention. Elles sont concentrées, conformément aux engagements pris dans les contrats pluriannuels de gestion avec les caisses régionales (CARSAT, CRAM, CGSS), vers les établissements à risque avéré (à l’origine de 30 % des accidents de travail), vers les très petites entreprises - TPE - (avec un objectif de 10 % d’interventions), et à partir de 2010, vers les établissements avec un niveau d’indemnités journalières atypique (programme de maîtrise médicalisée en entreprises).
 
 <!-- tableau id=p045-t214 pages=45 -->
-Résultats : le nombre de visites effectuées par les agents de l’assurance maladie dans les entreprises évolue comme suit :
+- **Titre** : Résultats : le nombre de visites effectuées par les agents de l’assurance maladie dans les entreprises évolue comme suit :
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de visites | 53 326 | 58 078 | 59 153 | 60 396 | 61 163 | 82 114 |
 | Établissements à risque avéré : % d’accidents de travail reconnus dans les entreprises visitées | 35,18 % | 35,82 % | 36,07 % | 34,21 % | 33,79 % | 34,14 % |
 | % d’interventions vers les TPE | - | - | 14,98 % | 15,52 % | 15,69 % | 15,15 % |
-<!-- /tableau -->
 
-Source : CNAMTS - DRP.
+- **Source** : CNAMTS - DRP.
+<!-- /tableau -->
 
 Conformément aux engagements pris dans les contrats pluriannuels de gestion des caisses régionales, ces visites ont concernées, d’une part, des établissements à risques avérés : en 2012, en moyenne, 34,1 % d’accident de travail avaient été reconnues dans ces entreprises. D’autre part, les agents de l’assurance maladie visitent des très petites entreprises (TPE) : en 2011, 15,2 % des entreprises visitées étaient des TPE.
 
@@ -1612,7 +1556,6 @@ Précisions méthodologiques : s’agissant des visites en entreprises et les in
 
 <!-- p. 46 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 46 • Programme "AT-MP" -->
 
 #### Indicateur n°1-5 : Évaluation de l’impact du Plan national d’actions coordonnées
 
@@ -1642,13 +1585,12 @@ Finalité : cet indicateur vise à évaluer l’action du Plan national d’acti
 |  |  |  |  |  |  |  | fréquence des |
 |  |  |  |  |  |  |  | AT graves entre |
 |  |  |  |  |  |  |  | 2008 et 2011 dans les 3 secteurs concernés |
-<!-- /tableau -->
 
-Source : Direction des risques professionnels – CNAMTS.
+- **Source** : Direction des risques professionnels – CNAMTS.
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention -->
-<!-- pied-page: Programme "AT-MP" • 47 -->
 
 ##### Les programmes du PNAC 2009-2012, poursuivis en 2013
 
@@ -1704,7 +1646,6 @@ De ce bilan, il ressort notamment que :
 
 <!-- p. 48 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 48 • Programme "AT-MP" -->
 
 - plus de 46 500 salariés ont bénéficié d’une action de maîtrise ou de substitution ; ce qui représente 61% de l’effectif salarié initialement exposé ;
 
@@ -1738,7 +1679,6 @@ Par ailleurs, l’Assurance Maladie Risques Professionnels s’est mobilisée po
 
 <!-- p. 49 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention -->
-<!-- pied-page: Programme "AT-MP" • 49 -->
 
 #### Indicateur n°1-6 : Évolution comparée des taux de cotisations AT-MP et de la sinistralité des entreprises
 
@@ -1777,7 +1717,6 @@ Construction de l’indicateur : pour les entreprises assujetties à tarificatio
 
 <!-- p. 50 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 50 • Programme "AT-MP" -->
 
 Compte tenu de la date d’entrée en vigueur de la réforme, l’indicateur ne pourra être produit qu’à compter de fin 2014.
 
@@ -1787,7 +1726,6 @@ Enfin, les taux s’entendent avant abattements liés à d’éventuels disposit
 
 <!-- p. 51 -->
 <!-- entete-page: Obj ectif n°2 : Amélior er la reconnaissance des AT-MP et l’équi té de l a réparati on Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation -->
-<!-- pied-page: Programme "AT-MP" • 51 -->
 
 #### Indicateur n°2-1 : Évolution de la reconnaissance des maladies professionnelles par des voies non standard
 
@@ -1800,7 +1738,7 @@ Lorsque tous les critères définis dans le tableau ne sont pas remplis, un comi
 Le suivi des décisions des CRRMP relatives à ces pathologies permet donc d’apprécier l’importance de l’écart entre le strict cadre défini par les tableaux de maladies professionnelles et la pratique de reconnaissance de ces maladies.
 
 <!-- tableau id=p051-t351 pages=51 -->
-Résultats : l’évolution des reconnaissances  de maladies professionnelles au titre de l’alinéa 3 des tableaux, tous régimes confondus, est présentée ci-dessous.
+- **Titre** : Résultats : l’évolution des reconnaissances  de maladies professionnelles au titre de l’alinéa 3 des tableaux, tous régimes confondus, est présentée ci-dessous.
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1811,9 +1749,9 @@ Résultats : l’évolution des reconnaissances  de maladies professionnelles au
 | Affections de la peau | 28 | 16 | 26 | 79 | 29 | 37 | 38 | 30 |  |
 | Autres pathologies | 38 | 162 | 119 | 132 | 113 | 102 | 119 | 136 |  |
 | Ensemble des pathologies reconnues au titre de l’alinéa 3 | 4169 | 4181 | 4675 | 5463 | 5913 | 6564 | 7598 | 7021 |  |
-<!-- /tableau -->
 
-Source : bilan des CRRMP CNAMTS, 2013 (voir les précisions méthodologiques).
+- **Source** : bilan des CRRMP CNAMTS, 2013 (voir les précisions méthodologiques).
+<!-- /tableau -->
 
 Les CRRMP ont donné 7021 avis favorables suite à une demande de reconnaissance en maladie professionnelle au titre de l’alinéa 3, soit pour la première fois  moins de reconnaissances que l’année précédente.
 
@@ -1827,7 +1765,6 @@ Le taux de reconnaissance en  maladie professionnelle des pathologies demandées
 
 <!-- p. 52 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 52 • Programme "AT-MP" -->
 
 Construction de l’indicateur : l’indicateur est construit comme la somme des reconnaissances, pour les diverses pathologies, au titre de l’alinéa 3. Pour plus de lisibilité des résultats, des regroupements ont été opérés ici par grande catégorie de pathologies.
 
@@ -1845,7 +1782,6 @@ Construction de l’indicateur : l’indicateur est construit comme la somme des
 
 <!-- p. 53 -->
 <!-- entete-page: Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation -->
-<!-- pied-page: Programme "AT-MP" • 53 -->
 
 #### Sous-indicateur n°2-1-2 : Évolution des reconnaissances de maladies professionnelles par les CRRMP hors tableaux (alinéa 4)
 
@@ -1854,14 +1790,14 @@ Finalité : en dehors du cadre défini par l’alinéa 3 de l’article L 461-1 
 L’indicateur mesure l’importance des pathologies professionnelles reconnues par cette voie non standard, au titre de l’alinéa 4 de l’article L 461-1 du code de la Sécurité sociale. L’évolution de ce type de reconnaissance vise à refléter de nouvelles catégories de pathologies liées à des agents causaux déjà identifiés, ou encore l’apparition de nouveaux agents causaux. Il s’agit donc de repérer les domaines dans lesquels la reconnaissance des maladies professionnelles pourrait être améliorée, en particulier par la création éventuelle de nouveaux tableaux.
 
 <!-- tableau id=p053-t284 pages=53 -->
-Résultats : le tableau ci-dessous montre l’évolution des reconnaissances au titre de l’alinéa 4, tous régimes confondus.
+- **Titre** : Résultats : le tableau ci-dessous montre l’évolution des reconnaissances au titre de l’alinéa 4, tous régimes confondus.
 
 | Nombre de pathologies | 1995 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | Objectif › Repérage des |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | reconnues hors tableaux (alinéa 4) | 17 | 150 | 176 | 186 | 227 | 235 | 258 | 299 | 491 | maladies non reconnues par la voie standard |
-<!-- /tableau -->
 
-Source: bilan des CRRMP, CNAMTS.
+- **Source** : bilan des CRRMP, CNAMTS.
+<!-- /tableau -->
 
 Seul le bilan des comités régionaux de reconnaissance des maladies professionnelles (CRRMP) permet de rendre compte de façon fiable et exhaustive des reconnaissances de maladies professionnelles attribuées au titre de l’alinéa 4.
 
@@ -1879,7 +1815,6 @@ Précisions méthodologiques : le champ des comités régionaux de reconnaissanc
 
 <!-- p. 54 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 54 • Programme "AT-MP" -->
 
 #### Indicateur n°2-2 : Hétérogénéité des taux de reconnaissance des accidents du travail et des maladies professionnelles entre caisses primaires d’assurance maladie
 
@@ -1888,7 +1823,7 @@ Précisions méthodologiques : le champ des comités régionaux de reconnaissanc
 Finalité : l’objet de cet indicateur est de mesurer les écarts entre les caisses d’assurance maladie (102 caisses primaires en métropole depuis la fusion de certains organismes, effective au 1er janvier 2010, et 4 caisses générales de sécurité sociale outre-mer) en matière de reconnaissance des accidents du travail, des accidents de trajet et des maladies professionnelles. L’objectif visé est de réduire le plus possible ces écarts afin de renforcer l’équité de la réparation.
 
 <!-- tableau id=p054-t219 pages=54 -->
-Résultats : les données relatives aux taux de reconnaissance sont présentées pour les années 2007 à 2013 :
+- **Titre** : Résultats : les données relatives aux taux de reconnaissance sont présentées pour les années 2007 à 2013 :
 
 |  | Moyenne (en %) | Écart-type | Moyenne pondérée 1er décile | Moyenne pondérée 9ème décile | Écart D1-D9 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1908,9 +1843,9 @@ Résultats : les données relatives aux taux de reconnaissance sont présentées
 | › 2011 | 74,0 | 5,1 | 65,4 | 84,4 | 19,0 |  |
 | › 2012 | 74,2 | 4,8 | 66,3 | 83,5 | 17,2 |  |
 | › 2013 (*) | 73,2 | 5,9 | 65,5 | 83,5 | 18,0 |  |
-<!-- /tableau -->
 
-Source : CNAMTS - Datamart AT-MP interrogé en juin 2014, statistiques Orphée en date de dernière décision connue. (*) Résultats provisoires.
+- **Source** : CNAMTS - Datamart AT-MP interrogé en juin 2014, statistiques Orphée en date de dernière décision connue. (*) Résultats provisoires.
+<!-- /tableau -->
 
 En 2013, les caisses ont reconnu en moyenne 74,9% des accidents de travail déclarés (contre 76,2 % en 2012). Par ailleurs, l’écart-type, qui mesure la dispersion des taux de reconnaissances entre caisses primaires, a légèrement augmenté (4,8 % en 2013 contre 4,5 % en 2012), ce qui traduit la persistance d’une hétérogénéité des pratiques de reconnaissance. Pour les accidents de trajet, le taux de reconnaissance est inférieur en moyenne (73,2 % en 2013 après 74,3 % en 2012), et l’évolution de l’écart-type, qui avait baissé entre 2011 et 2012, est en hausse en 2013, il s’établit à 5,9. L’hétérogénéité des pratiques des caisses primaires en termes de reconnaissance des accidents de travail et de trajet apparaît en augmentation en 2013.
 
@@ -1920,7 +1855,6 @@ Construction de l’indicateur : cet indicateur a été retenu par la CNAMTS afi
 
 <!-- p. 55 -->
 <!-- entete-page: Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation -->
-<!-- pied-page: Programme "AT-MP" • 55 -->
 
 Afin de tenir compte des différences de population salariée existant entre caisses, le taux de reconnaissance moyen pour les deux déciles extrêmes est calculé en pondérant le taux de reconnaissance de chaque caisse du décile par le nombre de dossiers déclarés à la caisse.
 
@@ -1930,7 +1864,6 @@ D’autre part, le décret n° 2009-938 du 29 juillet 2009 (paru au J.O. du 31 j
 
 <!-- p. 56 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 56 • Programme "AT-MP" -->
 
 #### Sous-indicateur n°2-2-2 : Hétérogénéité pour les maladies professionnelles
 
@@ -1946,9 +1879,9 @@ Résultats : des données relatives aux taux de reconnaissance des maladies prof
 | 2011 | 80,4 | 6,8 | 67 | 90,1 | 23,1 |  |
 | 2012 | 72,1 | 7,5 | 55,9 | 83,2 | 27,2 |  |
 | 2013 (*) | 72,4 | 7,9 | 56,9 | 82,1 | 25,1 |  |
-<!-- /tableau -->
 
-Source : CNAMTS - Datamart AT-MP interrogé en juin 2014, (statistiques Orphée en date de dernière décision connue). (*) résultats provisoires.
+- **Source** : CNAMTS - Datamart AT-MP interrogé en juin 2014, (statistiques Orphée en date de dernière décision connue). (*) résultats provisoires.
+<!-- /tableau -->
 
 En 2013, le taux moyen de reconnaissance des maladies professionnelles connaît une légère hausse. En effet, celui-ci est passé de 72,1 % en 2012 à 72,4 %en 2013. Suite à plusieurs années de diminution de 2007 à 2011, l’écart-type a augmenté en 2012 et en 2013, passant de 6,8 en 2011 à 7,9 en 2013. Ceci traduit un fléchissement des progrès accomplis pour atteindre l’objectif national dont fait parti, pour la branche AT-MP,  la diminution des écarts de pratiques de reconnaissance des troubles musculo-squelettiques entre caisses primaires d’assurance maladie (le but étant une réduction des écarts de 15%).
 
@@ -1964,21 +1897,20 @@ Précisions méthodologiques : le taux de reconnaissance calculé ici a pour bas
 
 <!-- p. 57 -->
 <!-- entete-page: Obj ectif n°3 : Gar antir l a vi abilité financière de l a branche Objectif n°3 : Garantir la viabilité financière de la branche -->
-<!-- pied-page: Programme "AT-MP" • 57 -->
 
 #### Indicateur n°3-1 : Taux d’adéquation des dépenses avec les recettes de la CNAMTS AT-MP
 
 Finalité : l’indicateur de taux d’adéquation des dépenses et des recettes retenu est similaire à celui présenté pour chacune des branches de la sécurité sociale examinées dans les différents programmes de qualité et d’efficience. Il vise à apprécier l’équilibre financier du régime général de la branche accidents du travail - maladies professionnelles.
 
 <!-- tableau id=p057-t182 pages=57 -->
-Résultats : l’équilibre réalisé et projeté pour la CNAMTS AT-MP est le suivant :
+- **Titre** : Résultats : l’équilibre réalisé et projeté pour la CNAMTS AT-MP est le suivant :
 
 | Dépenses (Mds€) Recettes (Mds€) Solde (Mds€) | 2011 › 11,6 11,3 -0,2 | 2012 › 11,7 11,5 -0,2 | 2013 › 11,3 12,0 0,6 | 2014(p) › 11,8 12,0 0,2 | 2015(p) › 12,1 12,3 0,2 | 2016(p) › 12,3 12,7 0,4 | 2017(p) › 12,4 13,2 0,8 | 2018(p) › 12,6 13,8 1,2 | Objectif › Équilibre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes /dépenses | 98,1% | 98,5% | 105,6% | 101,8% | 101,6% | 103,6% | 106,6% | 109,8% |  |
-<!-- /tableau -->
 
-Source : PLFSS pour 2015.
+- **Source** : PLFSS pour 2015.
+<!-- /tableau -->
 
 Comme les autres branches du régime général, la branche AT-MP a été affectée à partir de 2009 par l’incidence de la crise économique et financière sur ses recettes. En 2011, une augmentation de 0,1 point en moyenne des taux de cotisation à la charge des employeurs a toutefois permis de rapprocher le solde de la branche de l’équilibre, compte tenu de l’absence d’inflexion notable de la trajectoire des dépenses. En 2012, la hausse des transferts versés par la branche, au titre de la sous-déclaration des accidents du travail, de la dotation au fonds d’indemnisation des victimes de l’amiante (FIVA) et de la prise en charge des départs dérogatoires pour pénibilité, a retardé le retour à l’équilibre. En 2013, la hausse des taux de cotisation, la diminution de la dotation au fonds d’indemnisation des victimes de l’amiante (FIVA) et l’absence de transferts vis à vis de la CNAV au titre de la pénibilité ont permis, pour la première foi depuis 2008, le retour à l’équilibre financier.
 
@@ -1992,7 +1924,6 @@ Précisions méthodologiques : le champ de cet indicateur est celui de la branch
 
 <!-- p. 58 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 58 • Programme "AT-MP" -->
 
 #### Indicateur n°3-2 : Part du taux de cotisation AT-MP non liée à la sinistralité propre des entreprises
 
@@ -2009,7 +1940,7 @@ Précisions sur les majorations d’équilibre de la branche AT-MP : quatre type
 - M4 : créée par l'article 2 du décret 2011-353 du 30 mars 2011, couvre les prévisions des dépenses supplémentaires engendrées par le dispositif d'abaissement de l’âge de la retraite à 60 ans pour les personnes justifiant d’un taux d’incapacité permanente reconnue au titre d’une maladie professionnelle ou d’un accident du travail au moins égal à 20% et dans certaines conditions pour les personnes justifiant d’un taux compris entre 10 et 20%.
 
 <!-- tableau id=p058-t459 pages=58 -->
-Résultats : la part des majorations d’équilibre dans le taux de cotisation net moyen de la branche (désigné ici pour simplifier sous le terme de « taux de cotisation AT-MP ») évolue comme suit :
+- **Titre** : Résultats : la part des majorations d’équilibre dans le taux de cotisation net moyen de la branche (désigné ici pour simplifier sous le terme de « taux de cotisation AT-MP ») évolue comme suit :
 
 | Part des majorations d’équilibre (en %) | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2019,9 +1950,9 @@ Résultats : la part des majorations d’équilibre dans le taux de cotisation n
 | M4 (pénibilité) |  |  |  |  |  |  |  |  | 0,8 | 0 | 0 |  |
 | Part mutualisée |  |  |  |  |  |  |  |  |  |  |  | Pas |
 | (total M1+M2+M3) | 59,7 | 58,8 | 58,3 | 58,7 | 58,7 | 59,1 | 60,2 | 61,2 | 61 | 61 | 61 | d’augmen-tation |
-<!-- /tableau -->
 
-Source : CNAMTS statistiques nationales technologiques AT-MP - 2014, valeurs arrondies. * Cf. la partie Construction de l’indicateur pour plus de précisions concernant la construction de la part de M2 dans le taux net.
+- **Source** : CNAMTS statistiques nationales technologiques AT-MP - 2014, valeurs arrondies. * Cf. la partie Construction de l’indicateur pour plus de précisions concernant la construction de la part de M2 dans le taux net.
+<!-- /tableau -->
 
 L’ensemble des majorations d’équilibre représente une part du taux de cotisation AT-MP de l’ordre de 61 % en 2014. L’analyse en dynamique de la part mutualisée montre une augmentation lente mais régulière entre 2006 et 2011 avant une diminution en 2012 puis une stabilité depuis. De façon symétrique, la part des dépenses directement liée à la sinistralité des entreprises ou des branches (aussi appelée taux brut) s’établit à 39 % des charges totales de la branche en 2014.
 
@@ -2029,7 +1960,6 @@ La part de la majoration M1, qui mutualise le coût des accidents de trajet, dé
 
 <!-- p. 59 -->
 <!-- entete-page: Objectif n°3 : Garantir la viabilité financière de la branche -->
-<!-- pied-page: Programme "AT-MP" • 59 -->
 
 Construction de l’indicateur : le taux net représente la valeur du taux de cotisation qui, appliquée à la masse salariale des employés, permet d’assurer un rendement garantissant l’équilibre financier de la branche. En pratique, ce taux se calcule selon la formule suivante :
 
@@ -2045,14 +1975,13 @@ Le « coût du risque » servant à déterminer le taux de cotisation brut recou
 
 <!-- p. 60 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 60 • Programme "AT-MP" -->
 
 #### Indicateur n°3-3 : Montants récupérés dans le cadre des procédures de recours contre tiers
 
 Finalité : l’indicateur permet de suivre, année après année, et pour chaque régime de sécurité sociale, les sommes recouvrées au titre du recours contre tiers, c’est-à-dire dans les situations où la responsabilité d’un tiers est engagée dans la survenue de l’accident ou de la maladie professionnelle. Une grande partie des situations de recours contre tiers concerne des accidents de trajet.
 
 <!-- tableau id=p060-t199 pages=60 -->
-Résultats : les montants nets récupérés évoluent comme suit (en millions d’euros courants) :
+- **Titre** : Résultats : les montants nets récupérés évoluent comme suit (en millions d’euros courants) :
 
 | M€ courants | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | Part 2013 de chacun des régimes | Évolution annuelle 2008/2013 | Taux moyen de recouvrement 2013* | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2066,9 +1995,9 @@ Résultats : les montants nets récupérés évoluent comme suit (en millions d�
 | ENIM | 1,5 | 2,5 | 4,4 | 4,6 | 4,2 | 0,9 | 0,3% | -10,3% | 1,4% |  |
 | Banque de France | 0,1 | 0,8 | 0,3 | 0,2 | 0,2 | 0,2 | 0,1% | 28,0% | 6,2% |  |
 | Tous régimes de base | 438,6 | 383,6 | 309,6 | 210,1 | 247,1 | 323,9 | 100,0% | -5,9% | 3,4% | Augmen-tation |
-<!-- /tableau -->
 
-Source : Commission des comptes de la Sécurité sociale - septembre 2014.
+- **Source** : Commission des comptes de la Sécurité sociale - septembre 2014.
+<!-- /tableau -->
 
 * Il s'agit du montant recouvré net rapporté à l'ensemble des prestations légales nettes du régime.
 
@@ -2083,7 +2012,6 @@ Construction de l’indicateur : les données figurant dans les comptes de chaqu
 Précisions méthodologiques : les montants sont ceux des comptes de la Sécurité sociale, tous régimes, ils sont exprimés en millions d’euros courants, nets des provisions et des admissions en non valeur.
 
 <!-- p. 61 -->
-<!-- pied-page: Programme "AT-MP" • 61 -->
 
 ## LISTE DES SIGLES UTILISÉS
 
@@ -2205,7 +2133,6 @@ IT : Incapacité temporaire
 
 <!-- p. 62 -->
 <!-- entete-page: Liste des sigles utilisés -->
-<!-- pied-page: 62 • Programme "AT-MP" -->
 
 ### L
 

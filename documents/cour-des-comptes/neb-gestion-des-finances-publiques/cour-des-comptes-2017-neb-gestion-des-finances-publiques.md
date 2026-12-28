@@ -243,10 +243,8 @@ Elle se compose de quatre programmes qui peuvent être classés en deux grandes 
 
 Le montant des crédits ouverts en LFI pour 2017 est détaillé dans le tableau ci-après :
 
-###### Tableau n° 1 : Crédits ouverts en LFI pour 2017 par programme
-
 <!-- tableau id=p015-t398 pages=15 -->
-Tableau n° 1 : Crédits ouverts en LFI pour 2017 par programme
+- **Titre** : Tableau n° 1 : Crédits ouverts en LFI pour 2017 par programme
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -255,9 +253,9 @@ Tableau n° 1 : Crédits ouverts en LFI pour 2017 par programme
 | Programme 302 | 1 540,2 | 1 526,3 |
 | Programme 148 | 240,1 | 240,1 |
 | Mission | 11 029,5 | 10 860,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^2]: 2 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales (direction du budget, direction générale de l’administration et de la fonction publique, agence pour l'informatique financière de l'État, centre interministériel de services informatiques relatifs aux ressources humaines, direction des achats de l’État), l’inspection générale des finances (IGF), le contrôle général économique et financier (CGEFI) et plusieurs autres directions et entités : direction des affaires juridiques (DAJ), service commun des laboratoires (SCL), autorité de régulation des jeux en ligne (ARJEL), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, médiateur des ministères économiques et financiers. Sont également inscrits sur ce programme, depuis 2017, les effectifs et les crédits de l’agence française anti-corruption1 (AFA) créée par la loi n° 2016-1691 du 9 décembre 2016.
 
@@ -294,10 +292,8 @@ En revanche, les crédits de HT2 en CP diminuent de 2,7 % par rapport à la LFI 
 
 ### 1.2. La gestion des crédits
 
-###### Tableau n° 1 : Des crédits initiaux aux crédits consommés
-
 <!-- tableau id=p018-t224 pages=18 -->
-Tableau n° 1 :  Des crédits initiaux aux crédits consommés
+- **Titre** : Tableau n° 1 :  Des crédits initiaux aux crédits consommés
 
 | Mission GFPRH (en M€) | AE | CP | dont T2 |
 | --- | --- | --- | --- |
@@ -316,9 +312,9 @@ Tableau n° 1 :  Des crédits initiaux aux crédits consommés
 | Crédits consommés en 2017 | 10 913,65 | 10 943,10 | 8 669,63 |
 | Crédits consommés en 2016 | 11 054,52 | 10 88,32 | 8 577,33 |
 | Crédits consommés en 2015 | 11 033,08 | 11 111,78 | 8 703,28 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 ##### 1.2.1. Les annulations et ouvertures de crédits
 
@@ -346,10 +342,8 @@ La totalité des reports généraux de 2016 sur 2017 a fait l’objet d’un sur
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Gestion des crédits mis en réserve
-
 <!-- tableau id=p020-t214 pages=20 -->
-Tableau n° 2 : Gestion des crédits mis en réserve
+- **Titre** : Tableau n° 2 : Gestion des crédits mis en réserve
 
 | Mission GFPRH | AE HT2 | CP HT2 | T2 |
 | --- | --- | --- | --- |
@@ -364,27 +358,25 @@ Tableau n° 2 : Gestion des crédits mis en réserve
 | Dégels pour annulations | 186,90 | 152,87 | 15,81 |
 | Réserve de fin de gestion | 0,00 | 0,00 | -17,22 |
 | Total des utilisations de la réserve | 320,61 | 246,88 | 46,48 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 La proportion des crédits ayant donné lieu à un dégel pour besoins de gestion en cours d’exercice est de 29 % en AE HT2, de 22 % en CP HT2 et de 51 % pour les crédits de titre 2. La quasi-totalité des crédits annulés par les décrets d’avance et la LFR ont été pris sur les crédits mis en réserve. En 2017, les annulations de crédits mis en réserve ont donc été sensiblement plus importantes qu’en 2016.
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
-###### Tableau n° 3 : Taux d’annulation des crédits mis en réserve
-
 <!-- tableau id=p021-t212 pages=21 -->
-Tableau n° 3 : Taux d’annulation des crédits mis en réserve
+- **Titre** : Tableau n° 3 : Taux d’annulation des crédits mis en réserve
 
 | En % | AE HT2 | CP HT2 | T2 |
 | --- | --- | --- | --- |
 | 2016 | 21 % | 29 % | 0 % |
 | 2017 | 58 % | 62 % | 25 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 À l’issue de la gestion 2017, la réserve de précaution affichait un solde nul en HT2 (AE et CP) et un disponible de 17,2 M€ en crédits de titre 2.
 
@@ -454,10 +446,8 @@ Les reports de crédits ont concerné les programmes 156, 218 et 302 de la missi
 
 En application de la loi de programmation des finances publiques pour les années 2014 à 2019, le plafond de dépenses attribué à la mission GFPRH, hors CAS Pensions, fonds de concours et attributions de produits pour l’année 2017, a été fixé à 8,14 Md€ hors effets de périmètre et transferts.
 
-###### Tableau n° 4 : Respect du plafond de dépenses (LPFP 2014-2019)
-
 <!-- tableau id=p024-t341 pages=24 -->
-Tableau n° 4 :  Respect du plafond de dépenses (LPFP 2014-2019)
+- **Titre** : Tableau n° 4 :  Respect du plafond de dépenses (LPFP 2014-2019)
 
 | En CP (Md€) | 2017 |
 | --- | --- |
@@ -469,9 +459,9 @@ Tableau n° 4 :  Respect du plafond de dépenses (LPFP 2014-2019)
 | Contributions de la mission au CAS Pensions (e) | 2,73 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 8,16 |
 | Écart LPFP - exécution (III = I-II) | -0,21 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 Après prise en compte des mesures de périmètre10, l’exécution des dépenses en 2017, hors fonds de concours et contributions au CAS Pensions, est supérieure de 0,21 M€ au plafond de dépenses. De fait, la budgétisation de 2017 a été construite sans référence à l’annuité correspondante de la LPFP. La lettre de cadrage du ministre de l’économie et des finances du 27 avril 2017 précisait en effet que le PLF devait être construit à partir de la LFI pour 2016. La LPFP 2014-2019 était pourtant toujours en vigueur et son article 13 fixait un plafond de dépenses qui ne pouvait être dépassé pour les exercices 2015, 2016 et 2017. Cette pratique critiquable contribue à l’affaiblissement de la portée des LPFP.
 
@@ -493,10 +483,8 @@ Hors titre 212, comme indiqué dans le tableau ci-dessous, compte tenu des repor
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Exécution HT2 en 2017
-
 <!-- tableau id=p026-t194 pages=26 -->
-Tableau n° 5 : Exécution HT2 en 2017
+- **Titre** : Tableau n° 5 : Exécution HT2 en 2017
 
 | En M€ | AE HT2 | CP HT2 |
 | --- | --- | --- |
@@ -507,9 +495,9 @@ Tableau n° 5 : Exécution HT2 en 2017
 | 3. Reports en 2018 hors FDC | 123,45 | 8,10 |
 | 4. Réalisé 2017 hors FDC + Reports en 2018 (4=2+3) | 2 336,90 | 2 244,04 |
 | 5. Écart (5=4-1) | -70,35 | 81,66 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers 1.4 La soutenabilité budgétaire
+- **Source** : Secrétariat général des ministères économiques et financiers 1.4 La soutenabilité budgétaire
+<!-- /tableau -->
 
 Les charges à payer sont en légère augmentation (3,7 M€) par rapport à l’exercice précédent, tandis que les restes à payer sont en diminution (- 34,1 M€).
 
@@ -522,10 +510,8 @@ Le programme 156 enregistre une baisse de 16 % de ses charges à payer en fin d�
 <!-- p. 27 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
-###### Tableau n° 6 : Charges à payer
-
 <!-- tableau id=p027-t212 pages=27 -->
-Tableau n° 6 : Charges à payer
+- **Titre** : Tableau n° 6 : Charges à payer
 
 | Prog. | 2016 | 2017 |
 | --- | --- | --- |
@@ -534,18 +520,16 @@ Tableau n° 6 : Charges à payer
 | 302 | 11,2 | 15,6 |
 | 148 | 2,1 | 2,6 |
 | Total général | 63 | 66,7 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers (montants en M€)
+- **Source** : Secrétariat général des ministères économiques et financiers (montants en M€)
+<!-- /tableau -->
 
 ##### 1.4.2 Restes à payer
 
 L’état des engagements non couverts par des paiements en fin d’exercice a diminué de 34 M€ (-3,5%) entre 2016 et 2017.
 
-###### Tableau n° 7 : Restes à payer en fin d’exercice
-
 <!-- tableau id=p027-t463 pages=27 -->
-Tableau n° 7 :  Restes à payer en fin d’exercice
+- **Titre** : Tableau n° 7 :  Restes à payer en fin d’exercice
 
 | Prog. | 2016 | 2017 |
 | --- | --- | --- |
@@ -554,9 +538,9 @@ Tableau n° 7 :  Restes à payer en fin d’exercice
 | 302 | 146,9 | 142,5 |
 | 148 | 51,4 | 26,2 |
 | Total | 982,513 | 948,4 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers (montants en M€)
+- **Source** : Secrétariat général des ministères économiques et financiers (montants en M€)
+<!-- /tableau -->
 
 Cette diminution, portant principalement sur le programme 148, s’explique par un changement de pratiques sur les dépenses d’action sociale pour la garde des enfants de moins de 6 ans, à la demande du CBCM. Ces dépenses sont désormais engagées en début d’année n et non plus en fin d’année n-1.
 
@@ -580,10 +564,8 @@ Cette diminution, portant principalement sur le programme 148, s’explique par 
 
 L’exécution des dépenses du titre 2 en 2017 se caractérise par une hausse de 1,1 % (+ 92,3 M€) par rapport à celle de 2016. Ce résultat marque ainsi une inflexion par rapport aux exécutions des années précédentes qui étaient en diminution (- 0,8 % entre 2014 et 2015, puis - 1,4 % entre 2015 et 2016).
 
-###### Tableau n° 8 : Évolution détaillée des dépenses de titre 2
-
 <!-- tableau id=p029-t411 pages=29 -->
-Tableau n° 8 : Évolution détaillée des dépenses de titre 2
+- **Titre** : Tableau n° 8 : Évolution détaillée des dépenses de titre 2
 
 | Montants en M€ | 2014 | 2015 | 2016 | LFI 2017 | 2017 | Évolution 2017 / 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -592,9 +574,9 @@ Tableau n° 8 : Évolution détaillée des dépenses de titre 2
 | dont CAS Pensions | 2 722,61 | 2 706,12 | 2 688,98 | 2 739,71 | 2 725,74 | 1,4% |
 | Prestations sociales | 31,75 | 31,47 | 28,09 | 31,27 | 27,96 | -0,5% |
 | Total mission | 8 774,46 | 8 703,28 | 8 577,33 | 8 726,09 | 8 669,63 | 1,1% |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 L’augmentation des dépenses de personnel, concentrée sur les programmes 156 et 302, tient à la fois à des mesures générales et à des décisions spécifiques à la mission.
 
@@ -621,9 +603,9 @@ Sur le programme 302, comme le montre le tableau ci-dessous, les dépenses de pe
 | --- |
 | Graphique n° 2 : Programme 302, exécution des crédits du titre 2 (en M€) |
 | 1 200 1 190 1 180 1 170 1 160 1 150 1 140 1 130 1 120 1 110 1 100 2013 2014 2015 2016 2017 |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères économiques et financiers et DGDDI
+- **Source** : secrétariat général des ministères économiques et financiers et DGDDI
+<!-- /tableau -->
 
 Les dépenses de personnel du programme 218 sont en augmentation de 1,6 M€ en 2017, contre une diminution de 14,3 M€ en 2016. Cette évolution s’explique principalement par l’évolution du point d’indice et par l’accord PPCR. La suppression de deux cabinets ministériels en cours d’exercice, des vacances de postes plus importantes qu’anticipées et la montée en puissance de recrutement dans certaines structures telles que la direction générale de l’administration et de la fonction publique, l’Agence française anticorruption et TRACFIN ont par ailleurs marqué cette exercice mais à un niveau moindre.
 
@@ -688,10 +670,8 @@ La LFI pour 2017 a fixé un schéma d’emplois de – 1 398 ETP pour la mission
 
 ###### Tableau n° 9 : Schéma d’emplois 2017 de la mission
 
-###### GFPRH (en ETP)
-
 <!-- tableau id=p034-t340 pages=34 -->
-GFPRH (en ETP)
+- **Titre** : GFPRH (en ETP)
 
 |  | Exécution › 2014 | Exécution › 2015 | Exécution › 2016 | LFI › 2017 | Exécution › 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -699,9 +679,9 @@ GFPRH (en ETP)
 | Dont retraites | 4 652 | 4 444 | 4 456 | 4 358 | 4 687 |
 | Entrées | 5 106 | 4 772 | 5 325 | 5 599 | 6 236 |
 | Variation des ETP | -2 532 | -2 354 | -1 888 | -1 398 | -1 448 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 Le schéma d’emplois réalisé en 2017 fait ressortir une sur-exécution de 50 emplois par rapport à la LFI (- 1 448) et de 65 emplois par rapport à la LFI atténuée. Il a été respecté à l’unité près pour le programme 156 (- 1 630 ETP) et le programme 302 (+ 250 ETP). En revanche, comme les années précédentes, les suppressions d’emplois du programme 218 sont supérieures à l’objectif assigné (- 68 ETP contre - 3 ETP). Cette situation résulte essentiellement de la réduction du nombre de ministres et de secrétaires d’État relevant du programme, de la limitation du nombre de membres de cabinets ministériels fixé par le décret n° 2017-1063 du 18 mai 2017 et de la montée en puissance, moins rapide que prévu, de l’agence française anticorruption.
 
@@ -868,10 +848,8 @@ Envisagé pour fin 2017, sur la base d’économies de constatation, l’apureme
 
 ###### Tableau n° 11 : Versements du programme 302 au
 
-###### RAVGDT en 2017
-
 <!-- tableau id=p040-t448 pages=40 -->
-RAVGDT en 2017
+- **Titre** : RAVGDT en 2017
 
 | En M€ | Montant contribution | Date de versement |
 | --- | --- | --- |
@@ -880,9 +858,9 @@ RAVGDT en 2017
 | 1er trimestre 2017 | 7,0 | 26/06/2017 |
 | 2e trimestre 2017 | 8,3 | 07/08/2017 |
 | Total | 30,5 |  |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 Aucun crédit pour la régularisation du trimestre non versé à la caisse des dépôts et consignations n’a été prévu dans la LFI pour 2018. La recommandation n° 3 formulée par la Cour au titre de la gestion 2016 est donc maintenue.
 
@@ -912,10 +890,8 @@ Cette évolution s’explique par la création de 110 places supplémentaires d�
 
 ###### Tableau n° 12 : Programme 148 – financement des écoles de
 
-###### formation des fonctionnaires (CP en exécution)
-
 <!-- tableau id=p042-t256 pages=42 -->
-formation des fonctionnaires (CP en exécution)
+- **Titre** : formation des fonctionnaires (CP en exécution)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,9 +906,9 @@ formation des fonctionnaires (CP en exécution)
 | › Subvention / ETP (en €) | 50 754 | 50 820 | 50 705 | 49 940 | 54035 | 52643 | 51736 | 51144 |
 | Total |  |  |  |  |  |  |  |  |
 | › ETP sous plafond | 1 335 | 1 322 | 1 284 | 1 269 | 1 233 | 1214 | 1223 | 1253 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 Une partie des attachés restent recrutés directement par les ministères de l’éducation nationale (200 ETP en 2016) et de l’intérieur (40 ETP en 2016). Ce recrutement direct, qui apporte à ces ministères une entrée en fonction plus rapide que les IRA et une souplesse de gestion, empêche une harmonisation interministérielle du niveau de formation initiale des attachés et une présentation transparente de son coût global.
 
@@ -970,10 +946,8 @@ Comme elle l’a déjà signalé au titre des exercices précédents et dans un 
 
 ###### Tableau n° 13 : Coût budgétaire des dépenses fiscales
 
-###### rattachées à la mission
-
 <!-- tableau id=p044-t311 pages=44 -->
-rattachées à la mission
+- **Titre** : rattachées à la mission
 
 |  | Dépense fiscale › DF 160302 Déduction forfaitaire de 3 % | Objectif › Inciter les médecins au conventionnement avec | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -981,9 +955,9 @@ rattachées à la mission
 |  | DF 110211 Réduction d’impôt pour frais de | Orienter certains |  |  |  |  |
 |  | comptabilité d’adhésion à un centre de gestion ou une association agréés et | contribuables vers un centre de gestion ou une association agréés | 46 | 52 | 54 | 45 |
 | TOTAL |  |  | 59 | 65 | 68 | 59 |
-<!-- /tableau -->
 
-Source : Annexe au PLF 2018, Évaluation des voies et moyens
+- **Source** : Annexe au PLF 2018, Évaluation des voies et moyens
+<!-- /tableau -->
 
 [^27]: 27 Cour des comptes, Recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances, référé, 19 juillet 2017
 
@@ -1004,10 +978,8 @@ Entre la LFI 2011 et la LFI 2018, le nombre d’objectifs a ainsi été ramené 
 
 L’équilibre, déterminé en 2011, entre les trois différentes natures d'indicateurs : qualité, efficacité, efficience a été maintenu :
 
-###### Tableau n° 14 : Proportion d’indicateurs par type
-
 <!-- tableau id=p045-t566 pages=45 -->
-Tableau n° 14 : Proportion d’indicateurs par type
+- **Titre** : Tableau n° 14 : Proportion d’indicateurs par type
 
 |  | Indicateurs de qualité | Indicateurs d’efficacité | Indicateurs d’efficicence |
 | --- | --- | --- | --- |

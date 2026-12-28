@@ -80,10 +80,8 @@ La soutenabilité budgétaire des perspectives pluriannuelles de la mission est 
 <!-- p. 7 -->
 <!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 7 -->
 
-# Sommaire
-
 <!-- tableau id=p007-t210 pages=7 -->
-Sommaire
+- **Titre** : Sommaire
 
 | Introduction ................................................................................... 9 | Introduction ................................................................................... 9 |
 | --- | --- |
@@ -184,10 +182,8 @@ Le CBCM des services du Premier ministre a d’ailleurs donné un avis favorable
 
 ## 1.2 La gestion des crédits et sa régularité
 
-#### Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p014-t338 pages=14 -->
-Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 | En M€ | Programme 126 AE CP | Programme 126 AE CP | Programme 165 AE CP | Programme 165 AE CP | Programme 164 AE CP | Programme 164 AE CP | Programme 340 AE CP | Programme 340 AE CP | Total mission AE CP | Total mission AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -206,9 +202,9 @@ Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et d
 | › de crédits gelés | 0,59 | 0,59 | 3,58 | 4,31 |  |  |  |  | 4,17 | 4,9 |
 | › Crédits disponibles | 43,52 | 43,52 | 602,71 | 450,9 | 228 | 222,9 | 0,5 | 0,5 | 874,73 | 717,82 |
 | › Crédits consommés | 43,52 | 43,52 | 455,6 | 428,3 | 220,58 | 218,29 | 0,4 | 0,4 | 720,1 | 690,51 |
-<!-- /tableau -->
 
-Source : Responsables des programmes
+- **Source** : Responsables des programmes
+<!-- /tableau -->
 
 [^4]: 4 Pour le programme 165, un avis favorable à la programmation HT2 est donné mais celle-ci devait être complétée de certains projets adossés aux crédits de reports et d’autres ouvertures de crédits à venir. Pour les programmes 164 et 340, la CBCM a émis un avis favorable assorti d’une réserve sur la soutenabilité budgétaire de la masse salariale pour le programme 164. 5 Le CBCM n’est pas compétent pour contrôler le programme 126.
 
@@ -319,17 +315,15 @@ Au sein des crédits Hors titre 2 du budget du programme 165 – Conseil d’Ét
 <!-- p. 21 -->
 <!-- entete-page: MISSION CONSEIL ET CONTRÔLE DE L’ÉTAT 21 -->
 
-#### Tableau n° 2 : Impacts budgétaires de la crise sanitaire pour le programme 165 – Conseil d’État et juridictions administratives
-
 <!-- tableau id=p021-t189 pages=21 -->
-Tableau n° 2 : Impacts budgétaires de la crise sanitaire pour le programme 165 – Conseil d’État et juridictions administratives
+- **Titre** : Tableau n° 2 : Impacts budgétaires de la crise sanitaire pour le programme 165 – Conseil d’État et juridictions administratives
 
 | Dépenses supplémentaires ou moindres recettes › 1,15 M€ pour l’équipement informatique du télétravail (ordinateurs, augmentation des capacités d’audio et visio conférences, accès au SI à distance) | Moindres dépenses › 5,6 M€ dont : - 3,4 M€ de décalage de paiements suite à des retards de travaux - 1,5 M€ de frais de justice - 0,6 M€ de frais de déplacements - 0,1 M€ de formations |
 | --- | --- |
 | Solde | - 4,45 M€ |
-<!-- /tableau -->
 
-Source : Conseil d’État
+- **Source** : Conseil d’État
+<!-- /tableau -->
 
 Concernant les crédits du titre 2 du budget du programme 165 – Conseil d’État et autres juridictions administratives, compte tenu de la sous-consommation notamment induite par la crise sanitaire, des annulations de crédits ont été arbitrées à hauteur de 3,3 M€.
 
@@ -340,17 +334,15 @@ La crise sanitaire a eu des conséquences importantes sur les conditions de réa
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-#### Tableau n° 3 : Impacts budgétaires de la crise sanitaire pour le programme 164 – Cour des comptes et autres juridictions financières
-
 <!-- tableau id=p022-t187 pages=22 -->
-Tableau n° 3 : Impacts budgétaires de la crise sanitaire pour le programme 164 – Cour des comptes et autres juridictions financières
+- **Titre** : Tableau n° 3 : Impacts budgétaires de la crise sanitaire pour le programme 164 – Cour des comptes et autres juridictions financières
 
 | Dépenses supplémentaires ou moindres recettes › 0,33 M€ dont : - 0,21 M€ de masques - 0,06 M€ de matériel informatique - 0,05 M€ de matériel sanitaire et prestations nettoyage - 0,01 M€ de cellule psychologique | Moindres dépenses › 2,32 M€ dont : - 1,41 M€ d’économies sur les missions de contrôle ; - 0,41 M€ d’économies sur les frais de commissariat aux comptes - 0,5 M€ d’économies sur les formations en présentiel. |
 | --- | --- |
 | Solde | - 1,99 M€ |
-<!-- /tableau -->
 
-Source : Conseil d’État
+- **Source** : Conseil d’État
+<!-- /tableau -->
 
 La crise sanitaire a également eu un impact en gestion, autant sur le titre 2 que sur les dépenses de fonctionnement. D’une part, le schéma d’emplois autorisé n’a pas été réalisé de la manière escomptée. Ainsi, les recrutements ont été à la fois moins nombreux et plus tardifs que programmés. D’autre part, certaines dépenses de fonctionnement ont été moindres du fait du confinement. À titre d’illustration, de nombreux déplacements temporaires ont été annulés et plusieurs formations prévues ont dû être reportées, annulées ou organisées en visio-conférence. À l’inverse, des dépenses nouvelles ont été nécessaires pour faire face à la crise et assurer la continuité de l’activité des juridictions financières (masques et autres équipements de protection, matériel informatique pour le travail à distance, par exemple).
 
@@ -384,17 +376,15 @@ Enfin, une autre priorité du Conseil a été de maintenir le plus possible le n
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-#### Tableau n° 4 : Impacts budgétaires de la crise sanitaire pour le programme 126 - CESE
-
 <!-- tableau id=p024-t187 pages=24 -->
-Tableau n° 4 : Impacts budgétaires de la crise sanitaire pour le programme 126 - CESE
+- **Titre** : Tableau n° 4 : Impacts budgétaires de la crise sanitaire pour le programme 126 - CESE
 
 | Dépenses supplémentaires ou moindres recettes › 0,541 M€ dont - 0,05 M€ de matériels de protection sanitaire - 0,112 M€ d’équipements informatiques (PC et licences) - 0,004 M€ de perte de denrées alimentaires - 0,375 M€ de manque à gagner de valorisation | Moindres dépenses › 1,03 M€ dont : - 0,85 M€ de déplacements - 0,08 M€ de restauration - 0,07 M€ de formation - 0,02 M€ de logistique - 0,007 M€ de services |
 | --- | --- |
 | Solde | - 0,49 M€ |
-<!-- /tableau -->
 
-Source : CESE
+- **Source** : CESE
+<!-- /tableau -->
 
 Pour mettre en œuvre le télétravail, des dépenses d’investissement en matière informatique ont été réalisées à hauteur de 112 037 €.
 
@@ -411,10 +401,8 @@ Enfin, des annulations de crédits à hauteur de 2,5 M€ ont été décidées �
 
 ### 1.3.1 Les emplois et les dépenses de personnel
 
-#### Tableau n° 5 : Évolution du plafond d’emplois et de son exécution
-
 <!-- tableau id=p025-t254 pages=25 -->
-Tableau n° 5 : Évolution du plafond d’emplois et de son exécution
+- **Titre** : Tableau n° 5 : Évolution du plafond d’emplois et de son exécution
 
 |  | Schéma d'emplois en ETP | 2017 › 133* | 2018 › 141** | 2019 › 164*** | 2020 › 149**** |
 | --- | --- | --- | --- | --- | --- |
@@ -448,10 +436,8 @@ Le plafond d’emplois du programme 165 – Conseil d’État et autres juridict
 
 Le programme a connu 827 départs, dont 90 pour retraite et 930 recrutements, mouvements en hausse d’années en années depuis 2018.
 
-#### Tableau n° 6 : Décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
-
 <!-- tableau id=p026-t399 pages=26 -->
-Tableau n° 6 : Décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
+- **Titre** : Tableau n° 6 : Décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
 
 | en M€ | PGR 165 | PGR 126 | PGR 164 et 340 |
 | --- | --- | --- | --- |
@@ -463,9 +449,9 @@ Tableau n° 6 : Décomposition de l’évolution de la masse salariale (hors CAS
 | GVT positif et mesures individuelles | 3,01 | 0,12 | 2,07 |
 | Mesures diverses | -0,48 | 1,04 | 0,37 |
 | Exécution 2020 | 259,89 | 36,18 | 145,13 |
-<!-- /tableau -->
 
-Sources : CE, CESE, CC
+- **Source** : CE, CESE, CC
+<!-- /tableau -->
 
 Les dépenses de personnel s’élèvent à 582,8 M€ en 2020, soit 84 % des crédits consommés et 98 % des crédits prévus en LFI. Elles augmentent de 0,3%, cette évolution s’expliquant davantage par les effets de la crise sur les recrutements que par les facteurs d’évolution de la masse salariale reportés dans le tableau n°5.
 
@@ -482,10 +468,8 @@ Pour le programme 340 - HCFP, les crédits initiaux étaient de 0,48 M€ pour u
 
 ### 1.3.2 Les dépenses de fonctionnement
 
-#### Tableau n° 7 : Évolution des dépenses de fonctionnement
-
 <!-- tableau id=p027-t520 pages=27 -->
-Tableau n° 7 : Évolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 7 : Évolution des dépenses de fonctionnement
 
 | En M€ | Exécution 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- |
@@ -494,9 +478,9 @@ Tableau n° 7 : Évolution des dépenses de fonctionnement
 | PGR 164 | 23,51 | 23,75 | 23,65 |
 | PGR 340 | 0,02 | 0,05 | 0,01 |
 | Total mission | 94,73 | 96,97 | 96,42 |
-<!-- /tableau -->
 
-Source : Responsables des programmes
+- **Source** : Responsables des programmes
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -541,10 +525,8 @@ La mission ne compte qu’une dépense d’intervention, sur le programme 164 �
 
 ### 1.3.4 Les dépenses d’investissement
 
-#### Tableau n° 8 : Évolution des dépenses d’investissement
-
 <!-- tableau id=p030-t384 pages=30 -->
-Tableau n° 8 : Évolution des dépenses d’investissement
+- **Titre** : Tableau n° 8 : Évolution des dépenses d’investissement
 
 | En M€ | Exéc. 2019 › AE | Exéc. 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | Exéc. 2020 › AE | Exéc. 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -552,9 +534,9 @@ Tableau n° 8 : Évolution des dépenses d’investissement
 | PGR 165 | 4,32 | 6,48 | 12,3 | 14,41 | 16,59 | 10,65 |
 | PGR 164 | 2,11 | 1,19 | 1,94 | 1,05 | 0,64 | 1,56 |
 | Total mission | 6,93 | 8,39 | 14,24 | 15,46 | 17,97 | 12,91 |
-<!-- /tableau -->
 
-Source : Responsables des programmes
+- **Source** : Responsables des programmes
+<!-- /tableau -->
 
 Pour la mission, les dépenses d’investissement sont peu importantes (environ 2% des crédits de la mission) même si elles augmentent du fait des crédits du programme 165 – Conseil d’État et autres juridictions administratives entre 2019 et 2020.
 

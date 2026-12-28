@@ -38,7 +38,6 @@ errata: []
 ## Janvier 2025 g AVERTISSEMENT
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 Cette synthèse est destinée à faciliter la lecture et l’utilisation du rapport de la Cour des comptes.
 
@@ -49,7 +48,6 @@ Les réponses des administrations, des organismes et des collectivités concern�
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Sommaire
 
@@ -66,7 +64,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 ## Recommandations�����������������������������������������������������������������������13
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # Introduction
 
@@ -79,7 +76,6 @@ Au printemps 2023, les propriétaires ont été invités à vérifier et éventu
 En raison notamment de l’incompréhension des contribuables sur ce qui leur était demandé, l’administration fiscale n’a cependant pas pu disposer en temps utile de données robustes sur l’occupation des locaux. Le déploiement de GMBI s’est déroulé dans des conditions particulièrement difficiles et, de ce fait, plus d’un million de contribuables ont été imposés, à tort, à la taxe d’habitation ou à la taxe sur les logements vacants. L’administration a dû consentir des dégrèvements très importants, d’un montant supérieur à 1,3 Md€, équivalent à 34 % du produit de ces taxes en 2023. Conformément aux dispositions du code général des impôts, ces dégrèvements ont été entièrement à la charge de l’État, le produit de ces taxes restant acquis aux collectivités territoriales. Dans un contexte financier très difficile pour les finances publiques, tous les efforts doivent être conduits pour qu’une perte d’une telle ampleur ne se reproduise pas en 2024.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 1Un projet ambitieux de modernisation dont le pilotage défaillant a entraîné un triplement du coût initial
 
@@ -97,7 +93,6 @@ En conséquence, l’outil mis en production en janvier 2023 n’était dans les
 
 <!-- p. 8 -->
 <!-- entete-page: Un projet ambitieux de modernisation dont -->
-<!-- pied-page: 8 -->
 
 ## le pilotage défaillant a entraîné un triplement du coût initial
 
@@ -106,7 +101,6 @@ En conséquence, l’outil mis en production en janvier 2023 n’était dans les
 Synthèse du Rapport public thématique de la Cour des comptes périmètre certes élargi par rapport au projet initial. Ce dépassement s’explique en grande partie par le recours massif à des prestataires externes, pour un total de 25 M€, soit les deux tiers des dépenses affichées.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Une première campagne déclarative chaotique et aux très lourdes conséquences financières pour l’État 2
 
@@ -124,7 +118,6 @@ Pour faire face à cette situation de crise, la DGFiP a été conduite à mettre
 
 <!-- p. 10 -->
 <!-- entete-page: Une première campagne déclarative -->
-<!-- pied-page: 10 -->
 
 ## chaotique et aux très lourdes conséquences financières pour l’État
 
@@ -137,7 +130,6 @@ Synthèse du Rapport public thématique de la Cour des comptes des collectivité
 Dans un contexte de diminution des recettes des taxes d’habitation résiduelles (sur les résidences secondaires et les locaux vacants), la DGFiP doit désormais se fixer pour objectif de réduire très sensiblement et à brève échéance le taux de dégrèvements de ces impôts. Par ailleurs, lorsque les collectivités territoriales manquent à leurs obligations déclaratives au titre de l’occupation de leurs propres biens immobiliers, les dégrèvements induits ne devraient pas être à la charge de l’État.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 3Une application qui ne contribue pas suffisamment à la nécessaire amélioration de la connaissance des données en matière de logement
 
@@ -150,7 +142,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 À moyen terme, des réflexions plus abouties devraient être engagées sur l’apport de GMBI à d’autres politiques publiques ou pour des usages connexes propres aux métiers de la DGFiP, par exemple pour les contrôles fiscaux. Il est enfin important d’anticiper la réforme des valeurs locatives cadastrales, plusieurs fois repoussée, pour obtenir une cartographie précise des loyers perçus en France par les propriétaires bailleurs
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 # Recommandations
 

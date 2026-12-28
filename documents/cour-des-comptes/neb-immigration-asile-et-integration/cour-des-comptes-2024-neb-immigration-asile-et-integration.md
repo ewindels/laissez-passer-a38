@@ -395,10 +395,8 @@ Néanmoins, en exécution, on note la poursuite de la baisse des dépenses en fa
 
 En effet, ces dépenses se sont élevées en 2024 à 227,9 M€ en AE et 230,6 M€ en CP, dont 95,5 M€ en AE et 98,3 M€ en CP pour l’hébergement, 131,3 M€ en AE et CP pour l’Ada12 contre 320,9 M€ en AE et 321,8 M € en CP en 2023, dont 144,1 M€ en AE et 145 M€ en CP pour l’hébergement et 173,4 M€ en AE et CP pour l’Ada.
 
-###### dépenses en faveur des BPT ukrainiens depuis 2022
-
 <!-- tableau id=p023-t349 pages=23 -->
-dépenses en faveur des BPT ukrainiens depuis 2022
+- **Titre** : dépenses en faveur des BPT ukrainiens depuis 2022
 
 | En CP, en M€ | Exéc. 2022 | Exéc. 2023 | Exéc. 2024 |
 | --- | --- | --- | --- |
@@ -406,9 +404,9 @@ dépenses en faveur des BPT ukrainiens depuis 2022
 | Dépenses d’hébergement | 253,2 | 145 | 98,3 |
 | Autres dépenses (dont accueil de jour et transport) | 10,2 | 3,4 | 1,1 |
 | Total des dépenses en faveur des BPT Ukrainiens | 481,8 | 321,8 | 230,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEF
+- **Source** : Cour des comptes à partir des données de la DGEF
+<!-- /tableau -->
 
 Contrairement à 2023, où l’absence de crédits supplémentaires pour les BPT n’avait été confirmée au ministère de l’intérieur qu’à la fin du deuxième trimestre, l’absence d’abondement en cours d’année autrement que par des dégels avait été signifiée au ministère de l’intérieur dès la lettre-plafond préfigurant la construction budgétaire pour 2024. Dans l’attente, les dispositions nécessaires devaient être prises pour piloter la trésorerie du programme et assurer les paiements nécessaires jusqu’à la loi de finances rectificative de fin de gestion.
 
@@ -554,10 +552,8 @@ Source : Cour des comptes à partir des données de la DGEF
 
 ###### 1 - Les dépenses de fonctionnement (hors subventions pour charge de service public)
 
-###### exécution des dépenses de fonctionnement hors fonds de concours
-
 <!-- tableau id=p029-t172 pages=29 -->
-exécution des dépenses de fonctionnement hors fonds de concours
+- **Titre** : exécution des dépenses de fonctionnement hors fonds de concours
 
 | En CP, en M€ | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 |
 | --- | --- | --- | --- | --- |
@@ -567,9 +563,9 @@ exécution des dépenses de fonctionnement hors fonds de concours
 | Dépenses de fonctionnement de l'État (catégorie 31) | 4,12 | 29,35 | 101,32 | 49,87 |
 | Subventions pour charges de service public (catégorie 32) + Corrections CICC fonds européens | 252,32 | 256,96 | 226,99 | 221,29 |
 | Total dépenses de fonctionnement de l'État du programme 104 | 256,44 | 286,32 | 328,30 | 271,16 |
-<!-- /tableau -->
 
-Source : Cour des comptes, statistiques du ministère de l’intérieur de mars 2025
+- **Source** : Cour des comptes, statistiques du ministère de l’intérieur de mars 2025
+<!-- /tableau -->
 
 Le montant de l’exécution des dépenses de fonctionnement de la mission (catégories 31 et 32) en crédits de paiement (CP) était de 592,3 M€ en 2024 contre 557,4 M€ en 2023, soit une hausse de 35,4 M€ (+ 6,3 %).
 
@@ -601,17 +597,15 @@ Les dépenses d’investissement (y compris fonds de concours) sont ainsi en bai
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
-###### exécution des dépenses d’investissement hors fonds de concours
-
 <!-- tableau id=p031-t138 pages=31 -->
-exécution des dépenses d’investissement hors fonds de concours
+- **Titre** : exécution des dépenses d’investissement hors fonds de concours
 
 | En CP, en M€ | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 |
 | --- | --- | --- | --- | --- |
 | Investissements (CP) du programme 303 | 47,15 | 30,35 | 156,11 | 42,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, statistiques du ministère de l’intérieur de février 2025
+- **Source** : Cour des comptes, statistiques du ministère de l’intérieur de février 2025
+<!-- /tableau -->
 
 ###### 3 - La prépondérance des dépenses d’intervention
 
@@ -625,10 +619,8 @@ Les dépenses discrétionnaires s’élèvent à 650,8 M€ contre 766,6 M€ en
 
 Les dotations réglementées augmentent quant à elles de 4,8 % (+ 23,2 M€) entre 2023 et 2024 (à 504,4 M€). La hausse porte à la fois sur les centres d’accueil de demandeurs d’asile (Cada) et sur les centres provisoires d’hébergement (CPH) en raison de l’ouverture progressive de places et de la revalorisation salariale de + 3 %.
 
-###### évolution des dépenses d’intervention de la mission
-
 <!-- tableau id=p031-t618 pages=31-32 -->
-évolution des dépenses d’intervention de la mission
+- **Titre** : évolution des dépenses d’intervention de la mission
 
 | En CP, en M€ | LFI 2023 | Exéc.2023 | LFI 2024 | Exéc.2024 |
 | --- | --- | --- | --- | --- |
@@ -676,19 +668,17 @@ Des travaux de corrections entrepris en 2024 ont permis de corriger les CAP 2023
 
 L’évolution des charges à payer entre 2023 et 2024, en diminution de 2 M€, s’explique essentiellement par la baisse des dépenses d’hébergement d’urgence (- 7 M€) et des hausses des dépenses des systèmes d'information de la DGEF (+ 4 M€) et des dépenses de fonctionnement des centres de rétention administrative. (+ 1 M€).
 
-###### charges à payer par programme (en M€)
-
 <!-- tableau id=p033-t522 pages=33 -->
-charges à payer par programme (en M€)
+- **Titre** : charges à payer par programme (en M€)
 
 | Programme | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
 | 303 | 23 | 2916 | 27 |
 | 104 | 1 | 1 | 1 |
 | Total de la mission | 24 | 30 | 28 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEF
+- **Source** : Cour des comptes, données DGEF
+<!-- /tableau -->
 
 [^16]: 16 Des travaux entrepris par la CBCM ont permis de corriger ce chiffre qui avait auparavant été annoncé à 148 M€.
 
@@ -713,19 +703,17 @@ D’après la CBCM, une première analyse démontre deux natures de dépense pri
 
 Enfin, il convient de noter la hausse des RAP des dépenses des systèmes d'information, de 41 M€ par rapport à 2023, compte tenu des nombreux projets informatiques engagés en 2024 (Anef, France Visas, SI Visas,..). Cette hausse marquée des RAP intervient alors que les dépenses des systèmes d’information ont également fortement progressé en 2024 (+14,8 M€ cf. supra). Pour rappel, les RAP 2023 de cette dépense étaient de 0,4 M€.
 
-###### restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p034-t560 pages=34 -->
-restes à payer en fin d’exercice (en M€)
+- **Titre** : restes à payer en fin d’exercice (en M€)
 
 | Programme | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
 | 303 | 310 | 356 | 841 | 540 |
 | 104 | 3 | 7 | 47 | 41 |
 | Total de la mission | 313 | 363 | 887 | 581 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données CBCM
+- **Source** : Cour des comptes, données CBCM
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
@@ -778,10 +766,8 @@ Sur le plan procédural, 58 % des demandes d’asile ont été enregistrées en 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### évolution 2023/2024 des 8 premiers pays pour la demande d’asile en guichet unique des demandeurs d’asile
-
 <!-- tableau id=p038-t199 pages=38 -->
-évolution 2023/2024 des 8 premiers pays pour la demande d’asile en guichet unique des demandeurs d’asile
+- **Titre** : évolution 2023/2024 des 8 premiers pays pour la demande d’asile en guichet unique des demandeurs d’asile
 
 | Nationalité | 2023 | Évolution 2022/2023 |
 | --- | --- | --- |
@@ -793,9 +779,9 @@ Sur le plan procédural, 58 % des demandes d’asile ont été enregistrées en 
 | Haïti | 4800 | \+114 % |
 | Turquie | 9889 | -40 % |
 | Bangladesh | 9587 | -43 % |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur, DGEF
+- **Source** : ministère de l’intérieur, DGEF
+<!-- /tableau -->
 
 Les données fiabilisées sur les requalifications de procédures Dublin en procédure normale ou en procédure accélérée ne sont pas encore disponibles. 2 59519 demandeurs d’asile placés en procédure Dublin ont été transférés vers le pays responsable de l’examen de leur demande. Le délai d’enregistrement entre les Spada et les Guda s’élève en moyenne à 2,7 jours ouvrés contre 3,8 jours ouvrés en 2023.
 
@@ -813,10 +799,8 @@ LES POLITIQUES PUBLIQUES
 
 Les personnes cessent de percevoir l’Ada après notification de l’accord ou du refus de leur demande d’asile. Les capacités décisionnelles de l’Office français de protection des réfugiés et apatrides (Ofpra) et de la Cour nationale du droit d’asile (CNDA) ont donc une influence directe sur l’évolution de cette allocation.
 
-###### évolution de la demande d’asile et de l’attribution de la protection internationale
-
 <!-- tableau id=p039-t272 pages=39 -->
-évolution de la demande d’asile et de l’attribution de la protection internationale
+- **Titre** : évolution de la demande d’asile et de l’attribution de la protection internationale
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2023/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -828,9 +812,9 @@ Les personnes cessent de percevoir l’Ada après notification de l’accord ou 
 | Décisions CNDA hors mineurs accompagnants | 42 025 | 68 403 | 67 142 | 66 358 | 61 593 | -7,2 % |
 | Total attribution de l'asile avec mineurs accompagnants | 33 201 | 54 379 | 56 276 | 60 892 | 70 225 | \+15, 3 % |
 | Taux de protection | 38,9 % | 39,2 % | 41,4 % | 44,7 % | 49,3 % | \+ 4,6 pts |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les statistiques du ministère de l’intérieur de janvier 2024
+- **Source** : Cour des comptes, d’après les statistiques du ministère de l’intérieur de janvier 2024
+<!-- /tableau -->
 
 L’Ofpra a rendu en 2024, 141 842 décisions, soit un niveau légèrement supérieur à celui de 2023 (+ 3,7 %). Le maintien de l’activité décisionnelle à un niveau élevé n’a pas permis de stabiliser le stock de l’office qui atteint au 30 novembre 67 485 dossiers contre 53 370 en fin d’année 2023. Corrélativement, le stock a légèrement vieilli en 2024 (3,9 mois d’âge moyen du stock au mois de novembre contre 3,5 mois en fin d’année 2023). Dans le même temps, la part des dossiers de moins de deux mois est en recul au sein du stock, passant de 44 % en décembre 2023 à 36 % en décembre 2024. Sur les 11 premiers mois de l’année 2024, le délai moyen de traitement de l’Ofpra est de 136 jours (4,5 mois) en 2024 contre 127 jours en 2023 (4,2 mois). Il est en moyenne de 160 jours en procédure normale et de 102 jours en procédure accélérée.
 
@@ -849,10 +833,8 @@ Si le délai d'instruction des demandes par l'Ofpra s'est légèrement dégradé
 
 S’agissant de l’allocation pour demandeur d’asile (Ada), le nombre prévisionnel de demandeurs d’asile éligibles retenu pour 2024 s’élevait à 106 011, pour une budgétisation initiale à hauteur d’environ 293,9 M€ (hors frais de gestion versés à l’Ofii). En exécution 2024, selon les données de la CBCM, 373 M€ ont été versés aux demandeurs d’asile et en moyenne, 149 151 individus par mois ont bénéficié de l’Ada.
 
-###### nombre moyen d’individus allocataires de l’Ada
-
 <!-- tableau id=p040-t453 pages=40 -->
-nombre moyen d’individus allocataires de l’Ada
+- **Titre** : nombre moyen d’individus allocataires de l’Ada
 
 | Catégorie | En décembre | En moyenne dans l'année |
 | --- | --- | --- |
@@ -865,9 +847,9 @@ nombre moyen d’individus allocataires de l’Ada
 | Nombre moyen d'individus n'ayant pas bénéficié du pécule | 96 806 | 98 712 |
 | Dont DA | 75 671 | 74 317 |
 | Dont BPT | 21 135 | 24 395 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEF
+- **Source** : Cour des comptes à partir des données de la DGEF
+<!-- /tableau -->
 
 La budgétisation des dépenses de l’Ada (hors BPT) pour l’exercice 2024 a reposé sur un modèle de prévision structuré, fondé sur une estimation des flux de demandeurs et bénéficiaires. Cette approche s’appuie sur plusieurs paramètres clés : la projection du nombre de primo-demandeurs d’asile, le ratio d’intégration dans le dispositif (proportion de primo-demandeurs accédant à l’Ada), ainsi que la prévision des décisions rendues par l’Ofpra et la CNDA.
 
@@ -889,10 +871,8 @@ Concernant le parc d’hébergement, l’année 2024 a été marquée par des co
 
 L’impact de ces restrictions budgétaires s’observe dans les chiffres suivants :
 
-###### évolution des places d’hébergement de la mission IAI
-
 <!-- tableau id=p041-t477 pages=41 -->
-évolution des places d’hébergement de la mission IAI
+- **Titre** : évolution des places d’hébergement de la mission IAI
 
 | Indicateur | Prévisions LFI 2024 | Réalisation 2024 | Écart |
 | --- | --- | --- | --- |
@@ -901,9 +881,9 @@ L’impact de ces restrictions budgétaires s’observe dans les chiffres suivan
 | Places non reconstituées |  |  | - |
 |  | 1 295 | 0 |  |
 |  |  |  | 1 295 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les statistiques du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les statistiques du ministère de l’intérieur
+<!-- /tableau -->
 
 #### D - Rationalisation, sécurisation juridique et renforcement des contrôles sur le parc d’hébergement
 
@@ -914,18 +894,16 @@ Dans un souci de gestion efficiente des ressources, des efforts ont été entrep
 
 L’indisponibilité des places a été réduite grâce à l’introduction d’un module spécifique dans l’outil DN@-NG en novembre 2023, faisant chuter le taux moyen d’indisponibilité de 5 % (5 000 places par mois) à 2,6 % (2 700 places par mois).
 
-###### évolution du taux d’occupation et des places disponibles avant et après l’introduction de l’outil DN@-NG
-
 <!-- tableau id=p042-t213 pages=42 -->
-évolution du taux d’occupation et des places disponibles avant et après l’introduction de l’outil DN@-NG
+- **Titre** : évolution du taux d’occupation et des places disponibles avant et après l’introduction de l’outil DN@-NG
 
 | Indicateur | Avant réforme | Après réforme | Évolution |
 | --- | --- | --- | --- |
 | Taux d’occupation | 96,5 % | 97,8 % | \+1,3 % |
 | Nombre moyen de places indisponibles | 5 000 | 2 700 | -46 % |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 S’agissant de la vacance, l’analyse mensuelle par l’Ofii de l’occupation du parc de chaque région et du nombre d’allocataires de l’Ada en besoin d’hébergement a permis de réaliser plusieurs opérations d’orientations de grande ampleur du public non hébergé vers des structures disposant de places vacantes. Ces opérations ont permis de maintenir l’occupation du parc à un niveau élevé tout au long de l’année dans un contexte de baisse de la primo-demande d’asile enregistrée en Guda en 2024 par rapport à 2023 (- 9 %).
 
@@ -1037,10 +1015,8 @@ Concernant les formations linguistiques et civiques, la mise en œuvre des cinq 
 
 La dépense de ces formations, portée par l’Ofii, avait été prévue à 97,54 M€ en CP. L’objectif 2024 sous-tendant le budget initial (BI) 2024 de l’Ofii était de de 118 000 CIR signés se décomposant ainsi : 115 000 CIR en métropole et 3 000 CIR à Mayotte. L’exécution s’est finalement établie à 132,2 M€ en CP contre 125,9 M€ exécutés en 2023.
 
-###### évolution des dépenses du programme 104 (en M€)
-
 <!-- tableau id=p046-t396 pages=46 -->
-évolution des dépenses du programme 104 (en M€)
+- **Titre** : évolution des dépenses du programme 104 (en M€)
 
 | en M€ | Exécution › 2022 › AE | Exécution › 2022 › CP | Exécution › 2023 › AE | Exécution › 2023 › CP | LFI 2024 › 2024 › AE | LFI 2024 › 2024 › CP | Exécution 2024 › 2024 › AE | Exécution 2024 › 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1063,9 +1039,9 @@ LES POLITIQUES PUBLIQUES
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actions spécifiques d'intégration des réfugiés | 20,35 | 16,06 | 77,62 | 37,70 | 100,00 | 100,00 | 48,42 | 53,76 |
 | Total | 482,23 | 478,25 | 576,38 | 536,14 | 431,41 | 431,36 | 346,70 | 352,19 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les données du ministère de l’intérieur
+<!-- /tableau -->
 
 #### B - Après sa montée en charge, une pause pour le programme Agir
 
@@ -1200,10 +1176,8 @@ CP au titre de la participation de l’agence du service civique (ASC) au financ
 
 Le tableau ci-dessous détaille l’exécution 2024 des fonds européens rattachés à la mission par fonds de concours.
 
-###### gestion des fonds de concours 2024 pour les programmes 104 et 303 (en M€)
-
 <!-- tableau id=p052-t435 pages=52 -->
-gestion des fonds de concours 2024 pour les programmes 104 et 303 (en M€)
+- **Titre** : gestion des fonds de concours 2024 pour les programmes 104 et 303 (en M€)
 
 | Fonds de concours (M€) | 2023 Mission IAI › AE | 2023 Mission IAI › CP | 2024 Mission IAI › AE | 2024 Mission IAI › CP | Écart 2024-2023 › AE | Écart 2024-2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1235,9 +1209,9 @@ LES POLITIQUES PUBLIQUES
 | dt REM | 0,04 | 0,04 | 0,1 | 0,09 | 0,06 | 0,05 |
 | dt autres | 0,4 | 0,4 | 4,4 | 4,4 | 4 | 4 |
 | Reports vers N+1 (ou "reports sortants") | 49,3 | 59,2 | 47,8 | 64,2 | -1,5 | 5 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses du ministère de l’intérieur
+- **Source** : Cour des comptes à partir des réponses du ministère de l’intérieur
+<!-- /tableau -->
 
 Après une programmation de la mission très volontariste pour l’année 2023 de 179,4 M€ qui n’avait pas été atteinte (les fonds de concours rattachés au cours de l’année 2023 étaient de 59,6 M€, correspondant seulement à 33 %de l’objectif initial), la programmation plus prudente pour 2024, ainsi que les efforts déployés par la DGEF, la DB, la CBCM et le SGAE, ont permis d’atteindre un ratio de 49 % avec 51 M€ rattachés pour un objectif de 104,9 M€.
 
@@ -1284,19 +1258,17 @@ Deux opérateurs sont rattachés à la mission :
 
 Pour le financement de leurs dépenses de personnel et de fonctionnement, l’Ofpra et l’Ofii perçoivent une subvention de l’État pour charges de service public.
 
-###### les subventions pour charges de service public de l’Ofpra et l’Ofii
-
 <!-- tableau id=p057-t520 pages=57 -->
-les subventions pour charges de service public de l’Ofpra et l’Ofii
+- **Titre** : les subventions pour charges de service public de l’Ofpra et l’Ofii
 
 | Focus sur la SCSP | LFI 2023 | Mouvements 2023 (DA, LFR1, PLFR2)* | Exéc. 2023 | LFI 2024 | Mouvements 2024** | Exéc. 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ofpra (303) (à compter de 2024 y/c SCI) | 103,50 | -4,40 | 99,10 | 108,19 | -6,45 | 101,73 |
 | Ofii (104) | 252,32 | 4,64 | 256,96 | 217,99 | -4,10 | 213,88 |
 | Total | 355,82 | 0,24 | 356,06 | 326,18 | -10,55 | 315,61 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les données du ministère de l’intérieur
+<!-- /tableau -->
 
 Pour le programme 303, l’Ofpra affiche pour 2024 un excédent budgétaire de +0,26 M€, les recettes s’établissant à 108,45 M€ et les dépenses à 108,18 M€. Le taux de consommation des crédits s’élève donc à 99,76 % en CP.
 
@@ -1376,10 +1348,8 @@ Entre 2023 et 2024, l’évolution des ressources de l’Ofii prend également e
 
 En 2024, l’Ofii a bénéficié des financements publics suivants :
 
-###### évolution du financement apporté à l’Ofii par le budget de l’État (en M€)
-
 <!-- tableau id=p060-t400 pages=60 -->
-évolution du financement apporté à l’Ofii par le budget de l’État (en M€)
+- **Titre** : évolution du financement apporté à l’Ofii par le budget de l’État (en M€)
 
 | CP en M€ | BI 2023 | Mouvements 2023 * | Exécution 2023 | BI 2024 | Mouvements 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,7 +1364,7 @@ En 2024, l’Ofii a bénéficié des financements publics suivants :
 | Ressources propres | 1,08 | 0,57 | 0,58 | 3,03 | 0,58 | 3,61 |
 | Total | 313,75 | 10,84 | 323,77 | 337,84 | 6,47 | 344,31 |
 
-* Les colonnes mouvements prennent en compte les budgets rectificatifs de l'opérateur. Source : Cour des comptes à partir des données de la DGEF
+- **Note** : * Les colonnes mouvements prennent en compte les budgets rectificatifs de l'opérateur. Source : Cour des comptes à partir des données de la DGEF
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -1449,19 +1419,17 @@ En 2024, la consommation d’emplois de l’Office correspond ainsi à 1 031 ETP
 
 La différence entre le plafond d’emplois de 2024 (1 036 ETPT) et la consommation constatée (- 5 ETPT) s’explique principalement par un décalage dans la prise en charge sous plafond des agents C-MAE (au 1er septembre 2024, au lieu du 1er janvier, dans l’attente de la signature de la convention avec le MEAE).
 
-###### évolution des plafond et schéma d’emplois de l’Ofpra
-
 <!-- tableau id=p062-t294 pages=62 -->
-évolution des plafond et schéma d’emplois de l’Ofpra
+- **Titre** : évolution des plafond et schéma d’emplois de l’Ofpra
 
 | en ETPT | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2023/2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs | 1 005 | 1 003 | 1 003 | 1 011 | 1036 | \+2,4 % |
 | Exécution du plafond d'emplois opérateurs | 910 | 995 | 990 | 1 001 | 1031 | \+3 % |
 | Écart (plafond - exécution) | -95 | -8 | -13 | -2 | -5 | \+250 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les réponses du ministère de l’intérieur
+<!-- /tableau -->
 
 Le 26 novembre 2024, le conseil d’administration de l’Ofpra a adopté le budget initial de l’établissement pour l’exercice 2025.Ce budget, établi à partir du PLF pour 2025, se caractérise par la création des 29 postes supplémentaires précités, portant le plafond d’emplois de l’établissement à 1 065 ETPT (contre 1 036 ETPT en 2024).
 
@@ -1475,19 +1443,17 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’A
 
 ###### 2 - L’Office français de l’immigration et de l’intégration
 
-###### évolution des plafond et schéma d’emplois de l’Ofii
-
 <!-- tableau id=p063-t172 pages=63 -->
-évolution des plafond et schéma d’emplois de l’Ofii
+- **Titre** : évolution des plafond et schéma d’emplois de l’Ofii
 
 | en ETPT | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs | 1 168 | 1 168 | 1 208 | 1 217 | 1 227 | 1 % |
 | Exécution du plafond d'emplois opérateurs | 1143,7 | 1 156,6 | 1 200 | 1 202 | 1 209 | 1 % |
 | Écart (plafond - exécution) | -24 | -11 | -8 | -15 | -18 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses du ministère de l’intérieur
+- **Source** : Cour des comptes, d’après les réponses du ministère de l’intérieur
+<!-- /tableau -->
 
 Le plafond d’emplois de l’Ofii s’élève à 1 227 ETPT en LFI 2024, en progression de dix ETPT par rapport à la LFI 2023. Par décision du 1er février 2024, la DGEF a notifié à l’Ofii, au titre du programme 104, un rehaussement du plafond de + 10 ETPT pour permettre à l’opérateur la mise en œuvre de l’aide au retour volontaire (ARV) dans le cadre de la stratégie du desserrement des places d’hébergement en IDF et de la création de sas.
 
@@ -1619,10 +1585,8 @@ ANNEXES
 
 69
 
-##### Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p069-t143 pages=69 -->
-Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -1639,7 +1603,7 @@ capacités d’accueil de ces publics vulnérables ont crû fortement depuis 201
 ANNEXES
 
 <!-- tableau id=p071-t096 pages=71 -->
-71
+- **Titre** : 71
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |

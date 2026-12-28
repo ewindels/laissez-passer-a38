@@ -202,10 +202,8 @@ S’agissant de la masse salariale, la programmation intégrait les principaux f
 
 En excluant l’ancien programme 333, les crédits de paiement des seuls programmes 129 et 308 ont augmenté de 2,37 M€ soit 0,30 %, entre la LFI 2019 et la LFI 2020 ; cette variation atteint 11,81 M€, soit 1,60 % si on neutralise la baisse du CAS pensions (9,44 M€).
 
-##### Tableau n° 1 : De la LFI 2019 à la LFI 2020
-
 <!-- tableau id=p015-t432 pages=15 -->
-Tableau n° 1 : De la LFI 2019 à la LFI 2020
+- **Titre** : Tableau n° 1 : De la LFI 2019 à la LFI 2020
 
 | en M€ | LFI 2019 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2020 | Écart 2020-2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -214,9 +212,9 @@ Tableau n° 1 : De la LFI 2019 à la LFI 2020
 | HT2 | 497,19 | 0,54 | -2,26 | 21,71 | 517,18 | 19,98 |
 | Total mission | 788,58 | -0,76 | 4,47 | -1,34 | 790,95 | 2,37 |
 | Total mission hors CAS pensions | 739,53 | -0,59 | 3,60 | 8,80 | 751,34 | 11,81 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Globalement, les crédits de titre 2 hors CAS pensions diminuent de 3,37 % pour la mission (de 19,24 % en intégrant le CAS pensions) et augmentent de 4,02 % en hors T2.
 
@@ -235,10 +233,8 @@ La budgétisation est faite en AE=CP à l’exception des types de dépenses sui
 
 - les marchés forfaitaires, dont l’exécution s’étale sur plusieurs années.
 
-##### Tableau n° 2 : Programme 129, de la LFI 2019 à la LFI 2020
-
 <!-- tableau id=p016-t395 pages=16 -->
-Tableau n° 2 : Programme 129, de la LFI 2019 à la LFI 2020
+- **Titre** : Tableau n° 2 : Programme 129, de la LFI 2019 à la LFI 2020
 
 | En M€ | LFI 2019 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2020 | Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -247,9 +243,9 @@ Tableau n° 2 : Programme 129, de la LFI 2019 à la LFI 2020
 | HT2 | 444,82 | 0,65 | -2,06 | 21,25 | 464,66 | 19,84 |
 | Total | 690,28 | -0,54 | 3,44 | -3,15 | 690,03 | -0,25 |
 | Total hors CAS pensions | 645,51 | -0,37 | 2,70 | 7,28 | 655,13 | 9,62 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 ###### 1.1.1.1 Titre 2
 
@@ -345,10 +341,8 @@ En effet, pour les baux privés, la budgétisation en CP correspond au coût du 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-##### Tableau n° 3 : Programme 308, de la LFI 2019 à la LFI 2020
-
 <!-- tableau id=p020-t170 pages=20 -->
-Tableau n° 3 : Programme 308, de la LFI 2019 à la LFI 2020
+- **Titre** : Tableau n° 3 : Programme 308, de la LFI 2019 à la LFI 2020
 
 | En M€ | LFI 2019 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2020 | Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -481,10 +475,8 @@ L’exécution s’établit à 91 et 93 % des crédits disponibles, respectiveme
 
 #### 1.2.1 L’exécution des crédits de la mission
 
-##### Tableau n° 4 : Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p026-t199 pages=26 -->
-Tableau n° 4 : Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 4 : Des crédits initiaux aux crédits consommés (en M€)
 
 | 2020 (en M€) | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -504,9 +496,9 @@ Tableau n° 4 : Des crédits initiaux aux crédits consommés (en M€)
 | Crédits disponibles | 714,94 | 683,65 | 98,82 | 99,90 | 813,76 | 783,56 |
 | Crédits consommés | 659,93 | 619,83 | 95,15 | 95,83 | 755,08 | 715,65 |
 | Taux d'exécution des crédits disponibles | 92,3% | 90,7% | 96,3% | 95,9% | 92,8% | 91,3% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 #### 1.2.2 La gestion de la réserve
 
@@ -525,10 +517,8 @@ Ainsi, la totalité des crédits LFI de la DINUM, soit 29,6 M€ en AE et 26,6 M
 
 Comme le détaille le tableau suivant, le montant mis en réserve s’est élevé à 19,63 M€ en AE et 18,95 M€ en CP.
 
-##### Tableau n° 5 : Mise en réserve initiale
-
 <!-- tableau id=p027-t209 pages=27 -->
-Tableau n° 5 : Mise en réserve initiale
+- **Titre** : Tableau n° 5 : Mise en réserve initiale
 
 | Mise en réserve initiale (en M€) | Programme 129 | Programme 308 | Total Mission |
 | --- | --- | --- | --- |
@@ -601,10 +591,8 @@ Les très nombreux arrêtés d’attributions de produits et de fonds de concour
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Tableau n° 6 : Attributions de produits et fonds de concours 2020
-
 <!-- tableau id=p030-t170 pages=30 -->
-Tableau n° 6 : Attributions de produits et fonds de concours 2020
+- **Titre** : Tableau n° 6 : Attributions de produits et fonds de concours 2020
 
 | AE=CP (en M€) | HT2 | T2 | Total |
 | --- | --- | --- | --- |
@@ -680,10 +668,8 @@ Le taux d’exécution des crédits disponibles est supérieur à 90 % pour chac
 
 Ce taux est également supérieur, pour les CP, à ce qu’il serait en rapportant les crédits consommés aux crédits votés en LFI.
 
-##### Tableau n° 7 : Taux d’exécution des crédits en 2020
-
 <!-- tableau id=p033-t292 pages=33 -->
-Tableau n° 7 : Taux d’exécution des crédits en 2020
+- **Titre** : Tableau n° 7 : Taux d’exécution des crédits en 2020
 
 | (en M€) | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -692,16 +678,14 @@ Tableau n° 7 : Taux d’exécution des crédits en 2020
 | Crédits consommés | 659,93 | 619,83 | 95,15 | 95,83 | 755,08 | 715,65 |
 | Exécution / LFI | 92,9% | 89,8% | 94,7% | 95,0% | 93,1% | 90,5% |
 | Exécution / Crédits disponibles | 92,3% | 90,7% | 96,3% | 95,9% | 92,8% | 91,3% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 #### 1.3.1 Impact de la crise sanitaire sur les programmes de la mission
 
-##### Tableau n° 8 : Impact de la crise sanitaire sur les BOP du programme 129 (CP en M€)
-
 <!-- tableau id=p033-t475 pages=33 -->
-Tableau n° 8 : Impact de la crise sanitaire sur les BOP du programme 129 (CP en M€)
+- **Titre** : Tableau n° 8 : Impact de la crise sanitaire sur les BOP du programme 129 (CP en M€)
 
 | BOP du programme 129 | Dépenses supplémentaires | Moindres dépenses | Solde |
 | --- | --- | --- | --- |
@@ -712,9 +696,9 @@ Tableau n° 8 : Impact de la crise sanitaire sur les BOP du programme 129 (CP en
 | SGDSN | 2,05 | 1,55 | 1,50 |
 | Soutien | 1,38 | 3,20 | -1,82 |
 | TOTAL | 24,68 | 9,38 | 15,30 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 - Le SIG est celui des services du Premier ministre qui a consommé le plus de CP du fait de la crise en 2020, notamment pour le numéro vert 24/7 activé de mars à juin, pour la création et la diffusion de supports de communication dédiés à la Covid 19, pour la réalisation de sondages sur le suivi de l’adoption des gestes barrières, la connaissance des Français sur l’épidémie, et pour la réponse aux besoins d’information qu’ils révèlent. à des économies ont été engendrées du fait de l’arrêt de campagnes de communication déjà initiées sur l’écologie ou la réforme des retraites par exemple.
 
@@ -729,10 +713,8 @@ Source : DSAF
 
 - Le SGDSN a prolongé le marché ISIS23 et donc reporté la passation du futur marché, acheté du matériel de travail à distance et des fournitures de prévention. Il a économisé en contrepartie sur les transport et déplacements, les réceptions et les colloques - Le BOP soutien, dont le DSAF est le responsable, fait état de dépenses supplémentaires informatiques et logistiques, et d’économies sur des travaux et déplacements.
 
-##### Tableau n° 9 : Impact de la crise sanitaire sur les BOP du programme 308 (CP en M€)
-
 <!-- tableau id=p034-t472 pages=34 -->
-Tableau n° 9 : Impact de la crise sanitaire sur les BOP du programme 308 (CP en M€)
+- **Titre** : Tableau n° 9 : Impact de la crise sanitaire sur les BOP du programme 308 (CP en M€)
 
 | BOP du programme 129 | Dépenses supplémentaires | Moindres dépenses |
 | --- | --- | --- |
@@ -741,9 +723,9 @@ Tableau n° 9 : Impact de la crise sanitaire sur les BOP du programme 308 (CP en
 | DDD |  | 0,3 |
 | CNCDH |  | 0,00 |
 | TOTAL | 0,20 | 0,60 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 - Les dépenses supplémentaires de la HATVP concernent la santé, l’informatique, la logistique ou la formation ; celles de la CNIL ne sont pas plus précises que « hausse des dépenses entraînée par la crise ».
 
@@ -763,10 +745,8 @@ Le tableau n° 10 et les graphiques n° 5 et n° 6 ci-dessous font apparaître, 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-##### Tableau n° 10 : LFI et exécution par titre (en M€)
-
 <!-- tableau id=p036-t170 pages=36 -->
-Tableau n° 10 : LFI et exécution par titre (en M€)
+- **Titre** : Tableau n° 10 : LFI et exécution par titre (en M€)
 
 | Par titre | LFI 2020 › AE | LFI 2020 › CP | Exéc. 2020 › AE | Exéc. 2020 › CP |
 | --- | --- | --- | --- | --- |
@@ -796,9 +776,9 @@ Tableau n° 10 : LFI et exécution par titre (en M€)
 | › P129 | 710,39 | 690,03 | 659,93 | 619,83 |
 | › P308 | 100,50 | 100,92 | 95,15 | 95,83 |
 | Total Mission | 810,89 | 790,95 | 755,08 | 715,65 |
-<!-- /tableau -->
 
-Source : Chorus, et DSAF (pour la répartition des crédits HT2 de la LFI par titre) En rouge, valeurs calculées, par différence entre les chiffres HT2 (Chorus) et T 3-5-6 (communiqués par la DSAF)
+- **Source** : Chorus, et DSAF (pour la répartition des crédits HT2 de la LFI par titre) En rouge, valeurs calculées, par différence entre les chiffres HT2 (Chorus) et T 3-5-6 (communiqués par la DSAF)
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 37 -->
@@ -814,10 +794,8 @@ Source : Chorus, et DSAF (pour la répartition des crédits HT2 de la LFI par ti
 
 ###### 1.3.3.1 Plafond d’emplois et schéma d’emplois
 
-##### Tableau n° 11 : Exécution du plafond d’emplois (en ETPT)
-
 <!-- tableau id=p038-t223 pages=38 -->
-Tableau n° 11 : Exécution du plafond d’emplois (en ETPT)
+- **Titre** : Tableau n° 11 : Exécution du plafond d’emplois (en ETPT)
 
 | en ETPT |  | 2018 | 2019 | 2020 | Évolution 2020/2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -833,9 +811,9 @@ Tableau n° 11 : Exécution du plafond d’emplois (en ETPT)
 | › Mission | Transferts prévus en gestion | -60 | -33 | 9 | 41 |
 | › DAG | Exécution | 3 301 | 3 358 | 3 183 | -174 |
 |  | Écart entre plafond et exécution | -191 | -122 | -335 |  |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 ###### Programme 129 – Plafond d’emplois
 
@@ -860,10 +838,8 @@ Un autre transfert entrant est intervenu en gestion 2020 de + 5 ETPT à destinat
 
 La consommation 2020 s’élève à 2 613 ETPT, soit 306 ETPT de moins que le plafond. Cet écart important provient principalement de la décision de ne plus procéder au remboursement des 266 ETPT jusqu’alors mis à disposition par le ministère des armées. Le PLF 2021 prévoit le transfert des ETPT au profit du ministère des armées, un tel écart ne se reproduira donc pas.
 
-##### Tableau n° 12 : Exécution du schéma d’emplois
-
 <!-- tableau id=p039-t342 pages=39 -->
-Tableau n° 12 : Exécution du schéma d’emplois
+- **Titre** : Tableau n° 12 : Exécution du schéma d’emplois
 
 | Schéma d'emplois en ETP | PRG | Exécution 2018 | Exécution 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -879,9 +855,9 @@ Tableau n° 12 : Exécution du schéma d’emplois
 | Variation des ETP (entrées moins sorties totales) | 129 | 10 | 26 | 48 | 127 |
 | + | 308 | 4 | 21 | 19 | 20 |
 | TOTAL |  | 14 | 47 | 67 | 147 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 [^25]: 25 « À compter de l'exercice 2019, le plafond des autorisations d'emplois prévu en loi de finances initiale, spécialisé par ministère, conformément à l'article 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus. » 26 Voir supra, partie 1.1.1.1.
 
@@ -967,10 +943,8 @@ ETP arbitrés, soit une sous-exécution de - 3 ETP ;
 
 ###### 1.3.3.2 La gestion des crédits de titre 2
 
-##### Tableau n° 13 : Crédits T2 du PLF à la consommation
-
 <!-- tableau id=p043-t434 pages=43 -->
-Tableau n° 13 : Crédits T2 du PLF à la consommation
+- **Titre** : Tableau n° 13 : Crédits T2 du PLF à la consommation
 
 | AE=CP (en M€) | P 129 | P308 | Mission |
 | --- | --- | --- | --- |
@@ -994,9 +968,9 @@ Tableau n° 13 : Crédits T2 du PLF à la consommation
 | › Annulation de crédits gelés ( d ) | -1,05 | -0,24 | -1,29 |
 | Crédits disponibles | 223,65 | 47,06 | 270,71 |
 | Crédits consommés | 215,18 | 44,89 | 260,07 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
@@ -1028,10 +1002,8 @@ PSOP, variation des remboursements relatifs aux agents mis à disposition, varia
 <!-- p. 45 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 45 -->
 
-##### Tableau n° 14 : Facteurs d’évolution de la masse salariale hors CAS pensions
-
 <!-- tableau id=p045-t182 pages=45 -->
-Tableau n° 14 : Facteurs d’évolution de la masse salariale hors CAS pensions
+- **Titre** : Tableau n° 14 : Facteurs d’évolution de la masse salariale hors CAS pensions
 
 | (en M€) | P 129 | P 308 | Total |
 | --- | --- | --- | --- |
@@ -1044,9 +1016,9 @@ Tableau n° 14 : Facteurs d’évolution de la masse salariale hors CAS pensions
 | GVT positif (mesures individuelles) | 2,26 | 0,58 | 2,84 |
 | mesures diverses | -10,74 | -0,08 | -10,82 |
 | Exécution 2020 | 185,09 | 41,23 | 226,32 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 ##### Graphique n° 8 : De la masse salariale 2019 à la masse salariale 2020 (hors CAS pensions)
 
@@ -1067,10 +1039,8 @@ Que l’on compare avec la LFI ou avec l’exercice antérieur, l’augmentation
 
 Les actions mises en place par le SIG et la DINUM pour répondre à la crise sanitaire (voir sous-partie 1.3.1 supra), mais aussi quelques autres de moindre importance (voir en annexe) expliquent cette évolution des dépenses de fonctionnement.
 
-##### Tableau n° 15 : Dépenses de fonctionnement
-
 <!-- tableau id=p046-t443 pages=46 -->
-Tableau n° 15 : Dépenses de fonctionnement
+- **Titre** : Tableau n° 15 : Dépenses de fonctionnement
 
 | Titre 3 (en M€) | Exéc. 2019 › AE | Exéc. 2019 › CP | Exéc. 2019 format 2020 › AE | Exéc. 2019 format 2020 › CP | LFI 2020 › AE | LFI 2020 › CP | Exéc. 2020 › AE | Exéc. 2020 › CP | Écart 2020/2019 › AE | Écart 2020/2019 › CP | Écart 2020/LFI › AE | Écart 2020/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1083,9 +1053,9 @@ Tableau n° 15 : Dépenses de fonctionnement
 | Fonct Etat | 276,64 | 282,70 | 407,37 | 321,40 | 291,50 | 272,20 | 343,71 | 302,71 | -63,66 | -18,69 | 52,21 | 30,51 |
 | SCSP | 41,60 | 41,60 | 37,05 | 37,05 | 41,44 | 41,44 | 37,73 | 37,73 | 0,68 | 0,68 | -3,71 | -3,71 |
 | T3 MISSION | 318,24 | 324,30 | 444,43 | 358,46 | 332,95 | 313,64 | 381,44 | 340,44 | -62,98 | -18,01 | 48,50 | 26,80 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 [^32]: 32 Et encore 45,5 % et 42,3 % si l’on exclut les subventions pour charges de service public versées aux opérateurs (compte budgétaire 32, alors que les dépenses de fonctionnement au sens strict sont enregistrées sous le compte 31).
 
@@ -1108,10 +1078,8 @@ Il s’agit des subventions versées :
 
 #### 1.3.5 Dépenses d’intervention
 
-##### Tableau n° 16 : Dépenses d’intervention
-
 <!-- tableau id=p047-t348 pages=47 -->
-Tableau n° 16 : Dépenses d’intervention
+- **Titre** : Tableau n° 16 : Dépenses d’intervention
 
 | Interventions (en M€) | Exéc. 2019 › AE | Exéc. 2019 › CP | Exéc. 2019 format 2020 › AE | Exéc. 2019 format 2020 › CP | LFI 2020 › AE | LFI 2020 › CP | Exéc. 2020 › AE | Exéc. 2020 › CP | Écart 2020/2019 › AE | Écart 2020/2019 › CP | Écart 2020/LFI › AE | Écart 2020/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1124,9 +1092,9 @@ Tableau n° 16 : Dépenses d’intervention
 | Discrétionnaires | 75,6 | 74,8 | 75,6 | 74,7 | 72,6 | 72,2 | 74,9 | 74,6 | -0,7 | -0,2 | 2,3 | 2,4 |
 | Guichet | 10,1 | 10,1 | 10,1 | 10,1 | 11,2 | 11,2 | 10,4 | 10,4 | 0,4 | 0,4 | -0,8 | -0,8 |
 | T6 MISSION | 85,7 | 84,8 | 85,7 | 84,8 | 83,8 | 83,4 | 85,4 | 85,0 | -0,3 | 0,2 | 1,6 | 1,6 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 En 2019, la consommation des crédits d’intervention est de 85,4 M€ en AE et 85,0 M€1 M€ en CP, soit respectivement 11,3 % en AE et 11,8 % en CP des crédits consommés par la mission.
 
@@ -1139,19 +1107,17 @@ Concernant le programme 129, quasiment toutes les dépenses d’intervention de 
 
 #### 1.3.6 Dépenses d’investissement
 
-##### Tableau n° 17 : Dépenses d’investissement
-
 <!-- tableau id=p048-t199 pages=48 -->
-Tableau n° 17 : Dépenses d’investissement
+- **Titre** : Tableau n° 17 : Dépenses d’investissement
 
 | Titre 5 (en M€) | Exéc. 2019 › AE | Exéc. 2019 › CP | Exéc. 2019 format 2020 › AE | Exéc. 2019 format 2020 › CP | LFI 2020 › AE | LFI 2020 › CP | Exéc. 2020 › AE | Exéc. 2020 › CP | Écart 2020/2019 › AE | Écart 2020/2019 › CP | Écart 2020/LFI › AE | Écart 2020/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P129 | 26,4 | 29,4 | 29,4 | 32,4 | 117,4 | 117,2 | 25,8 | 27,6 | -3,7 | -4,8 | -91,7 | -89,6 |
 | P308 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,1 | 0,1 | -0,1 | -0,1 | -0,1 | -0,1 |
 | Mission | 26,6 | 29,6 | 29,6 | 32,6 | 117,6 | 117,3 | 25,8 | 27,6 | -3,8 | -5,0 | -91,7 | -89,7 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 En 2020, la consommation des crédits d’investissement est de 25,8 M€ en AE , contre 26,6 M€ en 201933, et de 27,6 M€ en CP, contre 29,7 M€ en 2019, soit respectivement 3,4 % en AE et 3,9 % en CP des crédits consommés par la mission (contre 3,8  % et 4,2 %).
 
@@ -1170,10 +1136,8 @@ Une annexe détaille les investissements réalisés, par programme (le programme
 
 #### 1.4.1 Les crédits non consommés
 
-##### Tableau n° 18 : Crédits non consommés (en CP)
-
 <!-- tableau id=p049-t246 pages=49 -->
-Tableau n° 18 : Crédits non consommés (en CP)
+- **Titre** : Tableau n° 18 : Crédits non consommés (en CP)
 
 | CP (en M€) | P129 | P308 | Mission |
 | --- | --- | --- | --- |
@@ -1195,10 +1159,8 @@ Tableau n° 18 : Crédits non consommés (en CP)
 | % | 2,9% | 0,8% | 2,6% |
 <!-- /tableau -->
 
-##### Tableau n° 19 : Crédits non consommés (en AE)
-
 <!-- tableau id=p049-t456 pages=49 -->
-Tableau n° 19 : Crédits non consommés (en AE)
+- **Titre** : Tableau n° 19 : Crédits non consommés (en AE)
 
 | AE (en M€) | P129 | P308 | Mission |
 | --- | --- | --- | --- |
@@ -1254,10 +1216,8 @@ Les deux programmes sont concernés par cette hausse sensible :
 <!-- p. 51 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 51 -->
 
-##### Tableau n° 20 : Charges à payer par action fin 2019 et fin 2020
-
 <!-- tableau id=p051-t170 pages=51 -->
-Tableau n° 20 : Charges à payer par action fin 2019 et fin 2020
+- **Titre** : Tableau n° 20 : Charges à payer par action fin 2019 et fin 2020
 
 |  | Actions | Actions | Charges à payer au 31/12/2019 | Charges à payer au 31/12/2020 |
 | --- | --- | --- | --- | --- |
@@ -1281,27 +1241,25 @@ Tableau n° 20 : Charges à payer par action fin 2019 et fin 2020
 |  | 13 | Commission du secret de la défense nationale | - | - |
 |  | Sous-total P 308 |  | 435 874 | 780 129 |
 | TOTAL |  |  | 17 115 341 | 20 595 995 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 S’ajoute un report de charges de 2,3 M€ sur le programme 129 (BOP CIVEN), le CIVEN  ayant arrêté d’engager les indemnisations à compter de novembre 2020 sans en informer le RPROG34.
 
 #### 1.4.3 Les AENE
 
-##### Tableau n° 21 : AENE
-
 <!-- tableau id=p051-t559 pages=51 -->
-Tableau n° 21 : AENE
+- **Titre** : Tableau n° 21 : AENE
 
 | En € | 2018 | 2019 | 2020 | Var 2019/2018 | Var. 2020/2019 |
 | --- | --- | --- | --- | --- | --- |
 | P 129 | 1 172 499 | 502 850 | 428 652 | -57,1 % | -14,8% |
 | P 308 |  |  |  |  |  |
 | Total mission DAG | 1 172 499 | 502 850 | 428 652 | -57,1 % | -14,8 % |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 [^34]: 34 Voir avis CBCM sur la programmation 2021 du programme 129.
 
@@ -1310,10 +1268,8 @@ Source : DSAF
 
 #### 1.4.4 Les restes à payer
 
-##### Tableau n° 22 : Restes à payer fin2019 et fin 2020
-
 <!-- tableau id=p052-t199 pages=52 -->
-Tableau n° 22 : Restes à payer fin2019 et fin 2020
+- **Titre** : Tableau n° 22 : Restes à payer fin2019 et fin 2020
 
 | En € | Action | Intitulé | Restes à payer au 31/12/2019 | Restes à payer au 31/12/2020 | Évolution 2020/2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1339,25 +1295,23 @@ Tableau n° 22 : Restes à payer fin2019 et fin 2020
 |  |  | Commission du secret de la défense nationale | - | - |  |
 |  |  | Sous-total P 308 | 3 116 217 | 2 441 578 | -21,6% |
 | TOTAL MISSION |  |  | 415 287 789 | 454 716 489 | 9,5% |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 L’évolution des restes à payer depuis 2018 est la suivante :
 
-##### Tableau n° 23 : Évolution des restes à payer 2018-2020
-
 <!-- tableau id=p052-t562 pages=52 -->
-Tableau n° 23 : Évolution des restes à payer 2018-2020
+- **Titre** : Tableau n° 23 : Évolution des restes à payer 2018-2020
 
 | ( M€) | 31/12/2018 | 31/12/2019 | 31/12/2020 |
 | --- | --- | --- | --- |
 | P 129 | 421,4 | 412,2 | 452,3 |
 | P 308 | 2,8 | 3,1 | 2,4 |
 | Total | 424,2 | 415,3 | 454,7 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les restes à payer au 31 décembre 2020 sont très supérieurs à ce qu’ils étaient dans les dernières années. Ils sont très supérieurs aussi au montant qui a servi, au moment de l’élaboration du PLF 2021, à évaluer les engagements non couverts par des paiements au 31 décembre 2020 et à préparer l’échéancier des CP nécessaires pour les années 2021 et suivantes.
 
@@ -1401,10 +1355,8 @@ Les « objectifs (2) et indicateurs (3) les plus représentatifs de la mission �
 <!-- p. 57 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 57 -->
 
-##### Tableau n° 24 : Objectifs et indicateurs du programme 129
-
 <!-- tableau id=p057-t165 pages=57 -->
-Tableau n° 24 : Objectifs et indicateurs du programme 129
+- **Titre** : Tableau n° 24 : Objectifs et indicateurs du programme 129
 
 | P129 › OBJECTIF 1 › INDICATEUR 1.1 | P129 › Favoriser l'adoption, dans les meilleurs délais, des décrets d'application des lois et des mesures de transposition des directives européennes › Taux d'application des lois | 2018 | Cibles 2019 2020 | Cibles 2019 2020 | Résultats 2018 2019 2020 | Résultats 2018 2019 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1452,9 +1404,9 @@ Tableau n° 24 : Objectifs et indicateurs du programme 129
 | › Sous-indicateur | Taux d'écart budgétaire agrégé (projets informatiques) | -14,4 | 0 | ND | 16,5 | NA |
 | › INDICATEUR 7.5 | Efficience de la fonction achat | 10 | 5 | 2,5 | 6,2 | 2,2 |
 | › INDICATEUR 7.6 | Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 | 3,51 | 4,67 | 4,58 | 3,87 | 4,6 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1483,10 +1435,8 @@ Aucun des objectifs ni indicateurs du programme 308 ne figure parmi « les plus 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-##### Tableau n° 25 : Objectifs et indicateurs du programme 308
-
 <!-- tableau id=p060-t170 pages=60 -->
-Tableau n° 25 : Objectifs et indicateurs du programme 308
+- **Titre** : Tableau n° 25 : Objectifs et indicateurs du programme 308
 
 | P 308 › OBJECTIF 1 › INDICATEUR 1.1 | P 308 › Défendre et protéger efficacement les droits et les libertés › Nombre de dossiers et de réclamations traités par an et par un ETP d’agent traitant |  | Cibles › 2018 | Cibles › 2019 | Cibles | Cibles › 2020 | Résultats › 2018 | Résultats | Résultats › 2019 | Résultats › 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1532,9 +1482,9 @@ Tableau n° 25 : Objectifs et indicateurs du programme 308
 | › Sous-indicateur | DDD | 6,14 |  | 5,94 | 4,95 |  | 6,80 |  | 5,90 |  |
 | › Sous-indicateur | CSA | 5 |  | 4,93 | 4,26 |  | 4,68 |  | 5,07 |  |
 | › Sous-indicateur | CNIL | 2,5 |  | 2,9 | 2,7 |  | 2,6 |  | 2,9 |  |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 61 -->
@@ -1589,10 +1539,8 @@ Il faut également tenir compte d’un versement fait à la Grande Chancellerie 
 <!-- p. 63 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 63 -->
 
-##### Tableau n° 26 : Versements aux opérateurs
-
 <!-- tableau id=p063-t170 pages=63 -->
-Tableau n° 26 : Versements aux opérateurs
+- **Titre** : Tableau n° 26 : Versements aux opérateurs
 
 | Opérateur | BOP | SCSP | Dotation en capital |
 | --- | --- | --- | --- |
@@ -1600,9 +1548,9 @@ Tableau n° 26 : Versements aux opérateurs
 | Grande Chancellerie de la Légion d’honneur | Ordre de la Légion d’honneur | 24,85 | 2,39 |
 | OFDT CIFAD | MILDECA |  |  |
 | Total |  | 35,20 | 2,39 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 #### 3.2.2 Perspectives
 
@@ -1621,10 +1569,8 @@ Leurs plafonds d’emplois autorisés et exécutés des trois dernières années
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-##### Tableau n° 27 : Plafonds d’emplois des opérateurs de la mission (programme 129)
-
 <!-- tableau id=p064-t182 pages=64 -->
-Tableau n° 27 : Plafonds d’emplois des opérateurs de la mission (programme 129)
+- **Titre** : Tableau n° 27 : Plafonds d’emplois des opérateurs de la mission (programme 129)
 
 | Opérateurs de la mission | 2018 | 2019 | 2020 | Évolution 2020/2019 |
 | --- | --- | --- | --- | --- |
@@ -1646,9 +1592,9 @@ Tableau n° 27 : Plafonds d’emplois des opérateurs de la mission (programme 1
 | IHEDN | -8 | -8 | 0 | 8 |
 | INHESJ | -7 | -8 | -24 | -16 |
 | OFDT | 0 | -2 | -2 | 0 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 ##### Plafond d’emplois et exécution (en ETPT pour les opérateurs)
 
@@ -1746,10 +1692,8 @@ La conduite des grands projets numériques de l’État, Communication à la com
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-#### Annexe n° 3 : Carte des BOP
-
 <!-- tableau id=p070-t196 pages=70 -->
-Annexe n° 3 : Carte des BOP
+- **Titre** : Annexe n° 3 : Carte des BOP
 
 | Programme |  | Action › N° | Action | Action › Intitulé |  | Sous action › N° | Sous action | Sous action › Intitulé | BOP | RBOP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1785,10 +1729,8 @@ Annexe n° 3 : Carte des BOP
 <!-- p. 71 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 71 -->
 
-#### Annexe n° 4 : Sigles et acronymes
-
 <!-- tableau id=p071-t198 pages=71-72 -->
-Annexe n° 4 :  Sigles et acronymes
+- **Titre** : Annexe n° 4 :  Sigles et acronymes
 
 |  |  |
 | --- | --- |

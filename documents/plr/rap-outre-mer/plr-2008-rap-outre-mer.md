@@ -37,7 +37,6 @@ errata: []
 # OUTRE-MER
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -260,10 +259,8 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t254 pages=14 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -278,10 +275,8 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 | Total des AE consommées |  |  | 83 553 070 | 35 860 399 | 5 973 332 | 1 097 518 283 | 1 222 905 084 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t461 pages=14 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -301,10 +296,8 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -316,10 +309,8 @@ Le programme englobe le Service militaire adapté (SMA). Dispositif original qui
 | Total des AE consommées |  |  | 84 174 968 | 44 673 379 | 8 043 083 | 1 092 300 715 |  | 1 229 192 145 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t424 pages=15 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -351,10 +342,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 17 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 138 Emploi outre-mer 17 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p017-t236 pages=17 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -378,10 +367,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p017-t627 pages=17 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2007 | Autorisations d’engagement › Prévues en LFI pour 2008 | Autorisations d’engagement › Ouvertes en 2008 | Crédits de paiement › Ouverts en 2007 | Crédits de paiement › Prévus en LFI pour 2008 | Crédits de paiement › Ouverts en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -395,30 +382,24 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p018-t274 pages=18 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/09/2008 |  | 6 384 053 |  | 10 010 651 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRET D’ANNULATION
-
 <!-- tableau id=p018-t369 pages=18 -->
-DÉCRET D’ANNULATION
+- **Titre** : DÉCRET D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/03/2009 |  |  |  |  |  | 2 700 |  | 2 700 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p018-t465 pages=18 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -427,10 +408,8 @@ ARRÊTÉ DE REPORT
 | Total |  | 9 785 086 |  | 7 264 188 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p018-t594 pages=18 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -450,20 +429,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 19 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 138 Emploi outre-mer 19 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p019-t137 pages=19 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/12/2008 | 0 | 215 000 000 | 0 | 215 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p019-t233 pages=19 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,10 +454,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2008 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2008.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p020-t342 pages=20-21 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p020-t342 pages=20-21 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -532,10 +506,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p022-t236 pages=22 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -571,7 +543,7 @@ ACTION n° 02 : Aide à l’insertion et à la qualification professionnelle
 ### INDICATEUR 1.1 : Ecart entre le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année et le taux de croissance de l’emploi salarié outre-mer au titre de la même année
 
 <!-- tableau id=p024-t286 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -595,7 +567,7 @@ L’indicateur est calculé à partir des données fournies par l’ACOSS (agenc
 ### INDICATEUR 1.2 : Ecart entre le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année et le taux de croissance de l’emploi salarié dans les entreprises analogues de métropole
 
 <!-- tableau id=p024-t651 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -629,7 +601,7 @@ Le dispositif d’exonérations des cotisations patronales de sécurité sociale
 ### INDICATEUR 2.1 : Taux d’insertion des volontaires en fin de contrat
 
 <!-- tableau id=p026-t319 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,10 +628,8 @@ Cette maîtrise du taux d’attrition est la conséquence de l’amélioration :
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t221 pages=28 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,7 +647,7 @@ Cette maîtrise du taux d’attrition est la conséquence de l’amélioration :
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- tableau id=p028-t487 pages=28 -->
-Total des autorisations de fongibilité asymétrique délivrées au programme : 0 DÉPENSES DE PERSONNEL
+- **Titre** : Total des autorisations de fongibilité asymétrique délivrées au programme : 0 DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,10 +673,8 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- p. 29 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 138 Emploi outre-mer 29 -->
 
-### ÉVOLUTION DES EMPLOIS
-
 <!-- tableau id=p029-t137 pages=29 -->
-ÉVOLUTION DES EMPLOIS
+- **Titre** : ÉVOLUTION DES EMPLOIS
 
 | Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
@@ -739,10 +707,8 @@ Pour les volontaires du Service militaire adapté (bénéficiaires du dispositif
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p030-t323 pages=30 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP |
 | --- | --- | --- |
@@ -755,10 +721,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les 25 ETPT de l’administration centrale correspondent aux postes de l’état-major du SMA à Paris, les 790 ETPT des services déconcentrés correspondent à l’encadrement civil et militaire des formations du SMA et les 2 900 ETPT « Autres » correspondent aux volontaires bénéficiaires du dispositif SMA.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p030-t506 pages=30 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -769,10 +733,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le plafond d’emploi indiqué pour le programme 138 comprend 3 715 ETPT. Les personnels de ce programme sont intégralement imputés sur l’action n°02 « aides à l’insertion et à la qualification professionnelle » de ce programme. Il s’agit des personnels civils et militaires du Service militaire adapté.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p030-t658 pages=30 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
 | --- | --- | --- | --- |
@@ -789,10 +751,8 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 Cet indicateur met en relief la distinction entre les agents dont la gestion et l’administration sont partielles (fonctionnaires, ouvriers et militaires de carrière) et les agents dont la gestion est totale par le SMA (agents contractuels, volontaires techniciens et volontaires stagiaires).
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p031-t200 pages=31 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- | --- |
@@ -820,10 +780,8 @@ Cet indicateur met en relief la distinction entre les agents dont la gestion et 
 
 L’extension en année pleine de l’augmentation du point d’indice 2007 a représenté une dépense de 121 601 € et les hausses de la valeur du point fonction publique au 1er février 2008 (+ 0,5 % en niveau) et au 1er octobre 2008 une dépense de 82 265 €. L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008, a été versée à 47 agents du programme 138 pour un coût de 13 677 €.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p031-t596 pages=31 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Coût 2008 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -857,10 +815,8 @@ Compte tenu de l'important turn-over de l'encadrement militaire chaque été (28
 
 En 2008, les crédits consommés au titre des prestations sociales ont représenté 850 248 €, dont 659 783 € d’allocations familiales et 96 318 € d’allocations pour jeune enfant (APJE). Le montant de la LFI 2008 (716 000 €) a été définie sur la base de la réalisation 2006, le plan annuel de mutation 2007 n'étant pas connu à ce moment là. Fin 2008, près de 80 % de l'encadrement militaire de 2006 a été renouvelé donc 80 % des situations de familles.
 
-### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
-
 <!-- tableau id=p032-t576 pages=32 -->
-CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
+- **Titre** : CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
 |  | Réalisation 2007 | LFI 2008 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -897,10 +853,8 @@ Le SMA n'a pas d'explication pour justifier cette augmentation de près de 40 % 
 <!-- p. 34 -->
 <!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t170 pages=34 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -932,10 +886,8 @@ S’agissant du solde des engagements non encore couverts au 31 décembre 2008, 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Abaissement du coût du travail
-
 <!-- tableau id=p035-t204 pages=35 -->
-ACTION n° 01 : Abaissement du coût du travail
+- **Titre** : ACTION n° 01 : Abaissement du coût du travail
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -945,10 +897,8 @@ ACTION n° 01 : Abaissement du coût du travail
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p035-t353 pages=35 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -966,7 +916,7 @@ La totalité des crédits de l’action n°01 du programme 138 correspond au mon
 Enfin, dans le cadre de la poursuite du plan d’apurement des dettes de l’État vis à vis des organismes de sécurité sociale mis en place par le gouvernement, une dotation globale de 395,82 M€ a été ouverte en LFR 2008, en faveur du RSI. Sur ce montant, 373,45 M€ sont venus régulariser le total des impayés dus au titre des années antérieures à 2008. Le total de la dette due par le secrétariat d’État à l’outre-mer au RSI au titre des exercices 2005, 2006 et 2007, soit 170,34 M€, a ainsi été compensé. Le tableau ci-dessous établit le récapitulatif des versements effectués au titre de l’exercice 2008 :
 
 <!-- tableau id=p036-t254 pages=36 -->
-Autorisations d’engagement Crédits de paiement
+- **Titre** : Autorisations d’engagement Crédits de paiement
 
 | Compensation des exonérations | Prévisions | Consommation | Prévisions | Consommation |
 | --- | --- | --- | --- | --- |
@@ -997,10 +947,8 @@ L’action n°02 comprend la totalité des ETPT du programme, soit un plafond de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p037-t193 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1009,10 +957,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 9 293 000 |  | 9 293 000 |  |
 <!-- /tableau -->
 
-### A – DEPENSES DE FONCTIONNEMENT DU SMA (CATEGORIE 31)
-
 <!-- tableau id=p037-t329 pages=37 -->
-A – DEPENSES DE FONCTIONNEMENT DU SMA (CATEGORIE 31)
+- **Titre** : A – DEPENSES DE FONCTIONNEMENT DU SMA (CATEGORIE 31)
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1046,10 +992,8 @@ En ce qui concerne les dépenses de fonctionnement imputées en titre 3, il ne d
 
 -les subventions pour charges de service public : elles ne devraient regrouper que l’ensemble des crédits versés à l’agence nationale pour la promotion des travailleurs d’outre-mer (ANT), unique opérateur du ministère de l’outre-mer. La subvention de fonctionnement pour charges de services publics versée à l’ANT au titre de l’exercice 2008 s’est élevée à 7 500 000 € en AE et en CP. Cependant à la suite d’une erreur d’imputation budgétaire effectuée par la Guadeloupe quant à ses dépenses relatives à l’accompagnement et l’évaluation, un montant en CP de 193 390 € apparaît sur cette ligne.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p038-t661 pages=38 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1068,10 +1012,8 @@ Les dépenses d’investissement du SMA constituent la totalité des dépenses d
 
 -des reports de crédits de 2007 vers 2008 pour 392 667 € en AE et 1 044 605 € en CP ; - un exercice de fongibilité vers le titre 3 du SMA pour 912 707 € en AE et 1 877 887 € en CP ; - une annulation de crédits de 240 758 € en AE et 385 925 € en CP ; - un transfert interne au programme en provenance du BOP central emploi de 292 794 € en AE et CP. En conséquence, l’assiette de la dépense d’investissement du SMA s’élevait à 4 472 754 € en AE et 6 979 514 € en CP hors fonds de concours. Les AE disponibles hors fonds de concours ont été affectées et consommées à 100 %. Les CP non consommés sont évalués à 320 384 € et s’expliquent avant tout par des décalages dans les livraisons de matériels ou réception de travaux. En outre, 1 808 544 € de CP ont été consommés au titre des restes à payer des AE des années antérieures. 948 780 € en AE et CP de produits de fonds de concours ont été rattachés en titre 5 au cours de l’année 2008. L’écart avec la prévision du PLF 2008 résulte de la volonté du SMA de compléter ses ressources habituelles (LFI et fonds européens) par le développement de partenariats, notamment avec les collectivités territoriales ultramarines. 195 360 € en AE et CP correspondant à deux rattachements tardifs n’ont pas été consommés et ont fait l’objet de reports en 2009. Pour les 9 formations du SMA, l’investissement en équipement porte sur 68 véhicules divers de transport et de formation professionnelle (pour une prévision initiale de 40 véhicules). Par ailleurs, la rationalisation et l’optimisation du parc roulant a permis une réduction de 14 % des véhicules (800 à 687) en deux ans, avec un taux de renouvellement de ce parc de 10 % en 2008. Dans le domaine de l’infrastructure, le retard pris dans les versements de fonds européens ont conduit le SMA à transférer des crédits du titre 5 au titre 3 (cf. supra) et à réviser son plan pluriannuel de travaux, en différant les grosses opérations (constructions) pour se consacrer à des opérations de rénovation et de mises aux normes, plus nombreuses mais moins coûteuses. Ainsi, 63 opérations ont été initiées pour 15 opérations initialement prévues, 56 ont été terminées dans l’année et les 7 opérations en cours entraînent des restes à payer de 867 367 € en 2009.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p039-t563 pages=39 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1141,10 +1083,8 @@ Ces actions menées en matière de restructuration du dialogue social outre-mer 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p044-t221 pages=44 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1161,7 +1101,7 @@ Avertissement La subvention de fonctionnement pour charges de services publics v
 Avertissement
 
 <!-- tableau id=p044-t491 pages=44 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 (RAP) | Prévision 2008 * (Budget prévisionnel) | Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- |
@@ -1172,15 +1112,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | › - sous plafond d'emplois opérateurs |  | 129 | 128 |
 | - hors plafond d'emplois opérateurs |  |  |  |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p044-t712 pages=44-45 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1251,10 +1189,8 @@ Aide à l’insertion et à la qualification professionnelle
 
 Aide à l’insertion et à la qualification professionnelle
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p047-t614 pages=47 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2008 Crédits directs y.c. FDC et ADP | LFI 2008 après ventilation interne | LFI 2008 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1283,7 +1219,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 ### ANALYSE DES RÉSULTATS
 
 <!-- tableau id=p048-t458 pages=48 -->
-Il n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : Il n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -1406,10 +1342,8 @@ Concernant les modalités de gestion du programme, les services se sont attaché
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t254 pages=55 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1434,10 +1368,8 @@ Concernant les modalités de gestion du programme, les services se sont attaché
 | Total des AE consommées |  |  | 3 876 270 | 1 057 817 | 791 071 579 | 796 005 666 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p055-t571 pages=55 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1477,10 +1409,8 @@ Concernant les modalités de gestion du programme, les services se sont attaché
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p057-t255 pages=57 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1502,10 +1432,8 @@ Concernant les modalités de gestion du programme, les services se sont attaché
 | Total des AE consommées |  |  | 7 642 809 | 4 988 345 | 840 276 778 |  | 852 907 932 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t534 pages=57 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1552,10 +1480,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 59 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 59 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p059-t236 pages=59 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1575,10 +1501,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p059-t574 pages=59 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2007 | Autorisations d’engagement › Prévues en LFI pour 2008 | Autorisations d’engagement › Ouvertes en 2008 | Crédits de paiement › Ouverts en 2007 | Crédits de paiement › Prévus en LFI pour 2008 | Crédits de paiement › Ouverts en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1592,10 +1516,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p060-t274 pages=60 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1605,10 +1527,8 @@ DÉCRET DE TRANSFERT
 | Total |  |  |  |  |  | 3 244 833 |  | 1 617 333 |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p060-t415 pages=60 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1617,20 +1537,16 @@ DÉCRET DE VIREMENT
 | Total |  |  |  |  |  | 7 143 388 |  | 10 769 986 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p060-t544 pages=60 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2008 |  |  |  |  |  | 8 130 350 |  | 9 200 897 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p060-t639 pages=60 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1642,30 +1558,24 @@ ARRÊTÉ DE REPORT
 <!-- p. 61 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 61 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p061-t137 pages=61 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11/03/2008 | 0 | 3 811 225 | 0 | 3 811 225 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p061-t233 pages=61 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/12/2008 | 0 | 0 | 0 | 0 |  | 8 044 099 |  | 6 044 099 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p061-t328 pages=61 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1681,10 +1591,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2008 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2008.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (10)
-
-<!-- tableau id=p062-t342 pages=62-63 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
+<!-- tableau id=p062-t342 pages=62-63 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -1753,10 +1662,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (10)
 <!-- p. 63 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 63 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (1)
-
-<!-- tableau id=p063-t573 pages=63 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+<!-- tableau id=p063-t573 pages=63 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -1823,10 +1731,8 @@ S’agissant d’une mesure visant à accroître directement le pouvoir d’acha
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p066-t236 pages=66 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1887,7 +1793,7 @@ ACTION n° 07 : Insertion économique et coopération régionales
 ### INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans le cadre d’une convention de programmation urbaine
 
 <!-- tableau id=p068-t274 pages=68 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1905,7 +1811,7 @@ Source des données : Directions départementales de l’équipement (DDE). L’
 ### INDICATEUR 1.2 : Part des ménages logés dans le parc social locatif ayant des ressources inférieures à 60% du plafond LLS
 
 <!-- tableau id=p068-t550 pages=68 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2011 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1932,7 +1838,7 @@ Source des données : Les sources des données sont différentes selon les anné
 ### INDICATEUR 1.3 : Pourcentage de logements attribués à des ménages vivant en situation d’insalubrité
 
 <!-- tableau id=p069-t154 pages=69 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2009 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1964,7 +1870,7 @@ Réunion sur les 24 communes que compte le département. S’agissant de la Guya
 ### INDICATEUR 2.1 : Respect du taux de cofinancement prévu dans les opérations contractualisées
 
 <!-- tableau id=p070-t688 pages=70 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2013 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1998,7 +1904,7 @@ Source des données : Préfectures, hauts-commissariats, administrations supéri
 ### INDICATEUR 2.2 : Montant de l’investissement privé mobilisé par euro public investi dans des opérations contractualisées
 
 <!-- tableau id=p071-t542 pages=71 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2013 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2032,7 +1938,7 @@ Même si la part de l’investissement privé pourra généralement tendre à au
 ### INDICATEUR 3.1 : Coût moyen du passeport mobilité bénéficiant au public étudiant corrigé de l’évolution du prix du pétrole
 
 <!-- tableau id=p073-t294 pages=73 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2051,7 +1957,7 @@ L’objectif d’optimisation de l’efficience des dispositifs favorisant la co
 ### INDICATEUR 4.1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
 
 <!-- tableau id=p074-t466 pages=74 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2076,7 +1982,7 @@ Source des données : Cet indicateur est renseigné à partir des lettres des re
 ### INDICATEUR 4.2 : Part des crédits de la dotation globale de développement économique (DGDE) dans les investissements financés par la Polynésie française
 
 <!-- tableau id=p075-t166 pages=75 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2096,7 +2002,7 @@ L’action n°06 « Collectivités territoriales » est rattachée au programme 
 ### INDICATEUR 5.1 : Délai moyen de traitement des dossiers de demandes d’aides
 
 <!-- tableau id=p076-t480 pages=76 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2119,10 +2025,8 @@ A l’exception de FAME, les aides déléguées concernent des événements surv
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p078-t221 pages=78 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2154,7 +2058,7 @@ L’écart entre le montant brut (796 M€) et le montant net (645 M€) d’AE 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p078-t689 pages=78 -->
-Crédits de paiement génération CPER 2000-2006
+- **Titre** : Crédits de paiement génération CPER 2000-2006
 
 | Action | CP 2008 › Prévision | CP 2008 › Consommation | CP sur engagements à couvrir après 2008 › Prévision | CP sur engagements à couvrir après 2008 › Prévision actualisée |
 | --- | --- | --- | --- | --- |
@@ -2166,7 +2070,7 @@ Crédits de paiement génération CPER 2000-2006
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 123 Conditions de vie outre-mer 79 -->
 
 <!-- tableau id=p079-t128 pages=79 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2008 › Rappel du montant initial | Prévision 2008 › Autorisations d’engagement | Prévision 2008 › Crédits de paiement | Consommation 2008 › Autorisations d’engagement | Consommation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -2175,7 +2079,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p079-t220 pages=79 -->
-Consommation 2008 (synthèse)
+- **Titre** : Consommation 2008 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -2185,10 +2089,8 @@ Consommation 2008 (synthèse)
 <!-- p. 80 -->
 <!-- entete-page: 80 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p080-t174 pages=80 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2216,10 +2118,8 @@ En 2008, 47,37 % des crédits de paiement consommés sur le programme 123 ont co
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Logement
-
 <!-- tableau id=p081-t204 pages=81 -->
-ACTION n° 01 : Logement
+- **Titre** : ACTION n° 01 : Logement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2229,30 +2129,24 @@ ACTION n° 01 : Logement
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p081-t353 pages=81 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 117 358 |  | 156 606 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p081-t456 pages=81 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  | 130 000 |  | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p081-t558 pages=81 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2260,9 +2154,9 @@ DÉPENSES D’INTERVENTION
 | Transferts aux entreprises | 118 150 000 | 135 659 570 | 98 355 932 | 110 999 663 |
 | Transferts aux collectivités territoriales | 37 750 000 | 20 658 836 | 21 301 695 | 13 543 356 |
 | Transferts aux autres collectivités |  | 1 510 095 |  | 5 765 184 |
-<!-- /tableau -->
 
-Avertissement : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Malgré le travail important effectué en 2008 pour procéder à la réimputation des opérations antérieures à 2006 sur les nouveaux articles d’exécution, des anomalies sont cette année encore constatées dans les écritures comptables quant à la répartition des engagements et des dépenses par titre et catégorie de transferts.
+- **Note** : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Malgré le travail important effectué en 2008 pour procéder à la réimputation des opérations antérieures à 2006 sur les nouveaux articles d’exécution, des anomalies sont cette année encore constatées dans les écritures comptables quant à la répartition des engagements et des dépenses par titre et catégorie de transferts.
+<!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
@@ -2300,10 +2194,8 @@ L’effort de l’État en matière de RHI dans les DOM et à Mayotte s’est é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t193 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2311,20 +2203,16 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 150 000 |  | 150 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p084-t304 pages=84 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  | 927 817 |  | 7 030 601 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t406 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2332,9 +2220,9 @@ DÉPENSES D’INTERVENTION
 | Transferts aux entreprises | 1 300 000 | 7 461 842 | 1 500 000 | 12 940 791 |
 | Transferts aux collectivités territoriales | 129 800 000 | 90 527 955 | 105 500 000 | 98 501 024 |
 | Transferts aux autres collectivités | 2 800 000 | 56 281 409 | 2 900 000 | 44 683 654 |
-<!-- /tableau -->
 
-Avertissement : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé.
+- **Note** : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé.
+<!-- /tableau -->
 
 ### 1) Les opérations contractualisées AE = 107 372 283 € CP = 148 182 340 €
 
@@ -2361,7 +2249,7 @@ Le taux d’engagement de 14 % (au lieu des 28 % attendus après deux ans de mis
 <!-- entete-page: 86 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p086-t151 pages=86 -->
-Au cours de l’exercice 2008, 78 454 725 € ont été engagés et 25 337 828 € ont été mandatés au titre de ces nouveaux contrats, selon la répartition suivante :
+- **Titre** : Au cours de l’exercice 2008, 78 454 725 € ont été engagés et 25 337 828 € ont été mandatés au titre de ces nouveaux contrats, selon la répartition suivante :
 
 | Collectivités | Contrats et conventions | Montant inscrit au contrat | Engagements En 2008 | Mandatements En 2008 |
 | --- | --- | --- | --- | --- |
@@ -2374,7 +2262,7 @@ Au cours de l’exercice 2008, 78 454 725 € ont été engagés et 25 337 828 �
 | › Nouvelle-Calédonie | Contrats de développement 2006-2010 | 200 466 749 | 50 948 025 | 13 094 830 |
 | Total |  | 522 345 849 | 78 454 725 | 25 337 828 |
 
-* Le montant n’inclut pas la part LBU du contrat à hauteur de 123 M€, qui est positionnée sur l’action n°01 « logement » du programme 123. Saint-Pierre-et-Miquelon : Le montant des crédits consommés au cours de l’exercice 2008 sur le contrat de développement 2007-2013 s’est élevé à 1 341 113 € en AE (soit 20% des crédits inscrits au contrat) et 1 173 232 € en CP. Le montant dont a bénéficié cette année la politique contractuelle de Saint-Pierre-et-Miquelon est ainsi légèrement supérieur à une tranche théorique annuelle (soit 962 857 €), afin de compenser la faible consommation de l’année 2007 et d’obtenir un taux d’engagement de 29 % au 31 décembre 2008 conformément aux prévisions contractuelles. Dans ce cadre, 0,4 M€ ont été versés à la société EDC (Exploitation des carrières) en vue de permettre une diversification de ses activités par une réorientation vers le secteur de l’aquaculture. L’objectif de cette mesure vise à sécuriser la production d’un point de vue technique et financier, tout en maintenant l’emploi dans un secteur en grande difficulté. Par ailleurs, ces crédits ont permis la mise en œuvre de travaux de réhabilitation des voiries (0,3 M€) et de consolidation des équipements de la gare maritime (0,2 M€) de la commune de Saint-Pierre. Les financements restants étaient essentiellement destinés à des opérations d’appui au développement de la capacité d’expertise du conseil territorial de Saint-Pierre-et-Miquelon. Mayotte : L’exercice 2008 constitue la première année du nouveau contrat de projet 2008-2014 signé le 28 mars 2008, pour lequel une contribution du ministère en charge de l’outre-mer est prévue sur l’action n°02 « Aménagement du territoire » du programme à hauteur de 141,85 M€. Au cours de cet exercice, 18 150 313 € en AE et 5 686 027 € en CP ont été consommés en faveur de ce nouveau contrat, principalement sur le projet relatif à la réalisation du second quai du port de Longoni (16,5 M€ en AE). Au regard de l’augmentation importante des flux de marchandises, la mise en place de ces infrastructures portuaires, qui disposaient déjà de financements dans le cadre du contrat de plan 2000-2006 et de la convention de développement 2003-2007, constitue en effet l’une des priorités du développement économique de Mayotte. Le taux d’engagement pour cette première année atteint donc 13 %. Par ailleurs, en 2008, 5 781 167 € en CP ont été consommés au titre du contrat de plan 2000-2006 conclu avec la collectivité de Mayotte. Au terme de cet exercice, les engagements et paiements du ministère en charge de l’outre-mer s’élèvent respectivement à 91 590 692 € et 63 534 920 €, soit 97 % et 67 % de l’engagement total du ministère sur la période contractuelle. En outre, 25 020 712 € ont été payés au titre de la convention de développement 2003-2007, pour laquelle le programme 123 participe à hauteur de 104,2 M€ sur la période. Au terme de l’exercice, le montant des engagements s’élève à 73 789 070 €, soit 71 % du montant prévu, et le montant des mandatements à 48 585 404 €, soit 66 % des engagements. Nouvelle-Calédonie : Les contrats signés les 4 et 6 mars 2006 avec la Nouvelle-Calédonie, d’une part, les trois Provinces, l’agglomération du Grand Nouméa et les autres communes d’autre part, ont engagé l’État à hauteur de 393,93 M€ pour la période 2006-2010, dont 200,47 M€ sont à la charge du programme 123. En 2008, 50 948 025 € ont été engagés et 13 094 830 € ont été payés au titre de ces nouveaux contrats. L’effort particulier mis en place cette année en faveur de la Nouvelle-Calédonie a permis de passer d’un taux d’engagement de 22 % fin 2007 à un taux de 48 % au 31 décembre 2008. Les financements mis en œuvre au cours de l’exercice 2008 ont été principalement axés sur le rattrapage des retards pris en termes d’habitat, de réalisation de logements sociaux et d’assainissement. De la même manière qu’en 2007, les crédits de paiements ont été affectés en priorité (à hauteur de 77 %) au règlement des retards de paiements constatés sur l’ancienne génération de contrats de développement de la Nouvelle-Calédonie. Pour ce faire, 42 646 923 € ont été mandatés en 2008, ce qui a permis de solder la dette constituée (dépenses justifiées mais non mandatées faute de CP délégués) sur le programme 123 au titre des contrats 2000-2006. En outre, 807 891 € ont été engagés sur ces anciens contrats afin de permettre la clôture de petites opérations. Wallis et Futuna : En 2008, 1 789 160 € en AE et 4 301 169 € en CP ont été consommés au titre du nouveau contrat de développement 2007-2011, soit un taux d’engagement de 22 % au 31 décembre 2008. Ces crédits ont été utilisés principalement pour la poursuite des travaux d’aménagement de la piste de Vélé (0,8 M€) et l’engagement de nouvelles opérations notamment en terme de transports (réalisation d’infrastructures routières : 0,1 M€, sécurisation des infrastructures portuaires : 0,1 M€) et d’équipements (développement du réseau électrique : 0,08 M€). En outre, 2 874 927 € ont été payés au titre de la convention de développement 2003-2007, pour laquelle le programme 123 participe à hauteur de 15,5 M€ sur la période. Par ailleurs, 244 978 € en CP ont été mobilisés pour régler les dépenses afférentes aux opérations engagées dans le cadre du contrat de développement arrivé à échéance en 2006. Polynésie française : Un nouveau contrat de projets a été signé le 27 mai 2008 en faveur de la Polynésie française, pour lequel une contribution du ministère en charge de l’outre-mer est prévue à hauteur de 140 M€ sur la période 2008-2013. Compte tenu de la signature relativement tardive de ce contrat, seuls quelques projets ont été mis en œuvre, d’où une consommation peu importante, qui s’élève à 5 036 744 € en AE et à 170 962 € en CP, soit un taux d’engagement de 4 %. Ces crédits ont été principalement affectés au financement des études préalables et des travaux d’assainissement de l’agglomération de Papeete, qui constituent l’une des priorités de ce nouveau contrat. Au regard des besoins constatés au second semestre 2008, une partie des crédits initialement prévus au titre de ce contrat a été réaffectée en faveur des contrats de Nouvelle-Calédonie, afin de résorber les retards d’engagement sur ces dispositifs contractuels. Par ailleurs, 8 927 261 € en CP ont été versés afin de régler les factures parvenues au cours de l’exercice et relatives au contrat de développement 2000-2003/ 2004. En outre, 1 189 370 € ont été engagés et 911 608 € ont été payés en 2008 au titre du contrat urbain de cohésion sociale 2007-2009 conclu avec l’agglomération de Papeete.
+- **Note** : * Le montant n’inclut pas la part LBU du contrat à hauteur de 123 M€, qui est positionnée sur l’action n°01 « logement » du programme 123. Saint-Pierre-et-Miquelon : Le montant des crédits consommés au cours de l’exercice 2008 sur le contrat de développement 2007-2013 s’est élevé à 1 341 113 € en AE (soit 20% des crédits inscrits au contrat) et 1 173 232 € en CP. Le montant dont a bénéficié cette année la politique contractuelle de Saint-Pierre-et-Miquelon est ainsi légèrement supérieur à une tranche théorique annuelle (soit 962 857 €), afin de compenser la faible consommation de l’année 2007 et d’obtenir un taux d’engagement de 29 % au 31 décembre 2008 conformément aux prévisions contractuelles. Dans ce cadre, 0,4 M€ ont été versés à la société EDC (Exploitation des carrières) en vue de permettre une diversification de ses activités par une réorientation vers le secteur de l’aquaculture. L’objectif de cette mesure vise à sécuriser la production d’un point de vue technique et financier, tout en maintenant l’emploi dans un secteur en grande difficulté. Par ailleurs, ces crédits ont permis la mise en œuvre de travaux de réhabilitation des voiries (0,3 M€) et de consolidation des équipements de la gare maritime (0,2 M€) de la commune de Saint-Pierre. Les financements restants étaient essentiellement destinés à des opérations d’appui au développement de la capacité d’expertise du conseil territorial de Saint-Pierre-et-Miquelon. Mayotte : L’exercice 2008 constitue la première année du nouveau contrat de projet 2008-2014 signé le 28 mars 2008, pour lequel une contribution du ministère en charge de l’outre-mer est prévue sur l’action n°02 « Aménagement du territoire » du programme à hauteur de 141,85 M€. Au cours de cet exercice, 18 150 313 € en AE et 5 686 027 € en CP ont été consommés en faveur de ce nouveau contrat, principalement sur le projet relatif à la réalisation du second quai du port de Longoni (16,5 M€ en AE). Au regard de l’augmentation importante des flux de marchandises, la mise en place de ces infrastructures portuaires, qui disposaient déjà de financements dans le cadre du contrat de plan 2000-2006 et de la convention de développement 2003-2007, constitue en effet l’une des priorités du développement économique de Mayotte. Le taux d’engagement pour cette première année atteint donc 13 %. Par ailleurs, en 2008, 5 781 167 € en CP ont été consommés au titre du contrat de plan 2000-2006 conclu avec la collectivité de Mayotte. Au terme de cet exercice, les engagements et paiements du ministère en charge de l’outre-mer s’élèvent respectivement à 91 590 692 € et 63 534 920 €, soit 97 % et 67 % de l’engagement total du ministère sur la période contractuelle. En outre, 25 020 712 € ont été payés au titre de la convention de développement 2003-2007, pour laquelle le programme 123 participe à hauteur de 104,2 M€ sur la période. Au terme de l’exercice, le montant des engagements s’élève à 73 789 070 €, soit 71 % du montant prévu, et le montant des mandatements à 48 585 404 €, soit 66 % des engagements. Nouvelle-Calédonie : Les contrats signés les 4 et 6 mars 2006 avec la Nouvelle-Calédonie, d’une part, les trois Provinces, l’agglomération du Grand Nouméa et les autres communes d’autre part, ont engagé l’État à hauteur de 393,93 M€ pour la période 2006-2010, dont 200,47 M€ sont à la charge du programme 123. En 2008, 50 948 025 € ont été engagés et 13 094 830 € ont été payés au titre de ces nouveaux contrats. L’effort particulier mis en place cette année en faveur de la Nouvelle-Calédonie a permis de passer d’un taux d’engagement de 22 % fin 2007 à un taux de 48 % au 31 décembre 2008. Les financements mis en œuvre au cours de l’exercice 2008 ont été principalement axés sur le rattrapage des retards pris en termes d’habitat, de réalisation de logements sociaux et d’assainissement. De la même manière qu’en 2007, les crédits de paiements ont été affectés en priorité (à hauteur de 77 %) au règlement des retards de paiements constatés sur l’ancienne génération de contrats de développement de la Nouvelle-Calédonie. Pour ce faire, 42 646 923 € ont été mandatés en 2008, ce qui a permis de solder la dette constituée (dépenses justifiées mais non mandatées faute de CP délégués) sur le programme 123 au titre des contrats 2000-2006. En outre, 807 891 € ont été engagés sur ces anciens contrats afin de permettre la clôture de petites opérations. Wallis et Futuna : En 2008, 1 789 160 € en AE et 4 301 169 € en CP ont été consommés au titre du nouveau contrat de développement 2007-2011, soit un taux d’engagement de 22 % au 31 décembre 2008. Ces crédits ont été utilisés principalement pour la poursuite des travaux d’aménagement de la piste de Vélé (0,8 M€) et l’engagement de nouvelles opérations notamment en terme de transports (réalisation d’infrastructures routières : 0,1 M€, sécurisation des infrastructures portuaires : 0,1 M€) et d’équipements (développement du réseau électrique : 0,08 M€). En outre, 2 874 927 € ont été payés au titre de la convention de développement 2003-2007, pour laquelle le programme 123 participe à hauteur de 15,5 M€ sur la période. Par ailleurs, 244 978 € en CP ont été mobilisés pour régler les dépenses afférentes aux opérations engagées dans le cadre du contrat de développement arrivé à échéance en 2006. Polynésie française : Un nouveau contrat de projets a été signé le 27 mai 2008 en faveur de la Polynésie française, pour lequel une contribution du ministère en charge de l’outre-mer est prévue à hauteur de 140 M€ sur la période 2008-2013. Compte tenu de la signature relativement tardive de ce contrat, seuls quelques projets ont été mis en œuvre, d’où une consommation peu importante, qui s’élève à 5 036 744 € en AE et à 170 962 € en CP, soit un taux d’engagement de 4 %. Ces crédits ont été principalement affectés au financement des études préalables et des travaux d’assainissement de l’agglomération de Papeete, qui constituent l’une des priorités de ce nouveau contrat. Au regard des besoins constatés au second semestre 2008, une partie des crédits initialement prévus au titre de ce contrat a été réaffectée en faveur des contrats de Nouvelle-Calédonie, afin de résorber les retards d’engagement sur ces dispositifs contractuels. Par ailleurs, 8 927 261 € en CP ont été versés afin de régler les factures parvenues au cours de l’exercice et relatives au contrat de développement 2000-2003/ 2004. En outre, 1 189 370 € ont été engagés et 911 608 € ont été payés en 2008 au titre du contrat urbain de cohésion sociale 2007-2009 conclu avec l’agglomération de Papeete.
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -2437,7 +2325,7 @@ Les crédits consacrés aux offices de l’eau se sont élevés en 2008 à 276 0
 ### 5) IFRECOR AE = 385 645 € CP = 344 906 €
 
 <!-- tableau id=p089-t572 pages=89 -->
-En 2008, la contribution du ministère en charge de l’outre-mer à la protection des récifs coralliens s’est chiffrée à 315 739 € en AE et 172 554 € en CP, répartis comme suit :
+- **Titre** : En 2008, la contribution du ministère en charge de l’outre-mer à la protection des récifs coralliens s’est chiffrée à 315 739 € en AE et 172 554 € en CP, répartis comme suit :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2486,10 +2374,8 @@ En 2008, le ministère en charge de l’outre-mer a participé au financement, p
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p091-t664 pages=91 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2499,10 +2385,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 92 -->
 <!-- entete-page: 92 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p092-t150 pages=92 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2510,9 +2394,9 @@ DÉPENSES D’INTERVENTION
 | Transferts aux entreprises | 1 835 000 | 1 861 950 | 1 835 000 | 3 892 712 |
 | Transferts aux collectivités territoriales | 1 073 000 | 9 115 382 | 1 073 000 | 8 756 753 |
 | Transferts aux autres collectivités | 1 972 998 | 8 104 697 | 1 972 998 | 7 448 813 |
-<!-- /tableau -->
 
-Avertissement : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Catégorie 61 – Transferts aux ménages AE = 25 941 295 € CP = 24 836 128 € Passeport mobilité AE = 25 941 295 €    CP = 24 836 128 € Applicable depuis le 1er juillet 2002, le dispositif « passeport mobilité » a pour objectif de favoriser la mobilité des ressortissants d’outre-mer qui poursuivent leurs études ou effectuent un stage de formation ou d’accès à l’emploi en métropole. En 2008, 20 945 personnes (contre 24 177 en 2007), issues en majorité des départements d’outre-mer, ont bénéficié de cette mesure. La répartition des bénéficiaires, selon leur collectivité d’origine et l’objet de leur mobilité, est la suivante :
+- **Note** : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Catégorie 61 – Transferts aux ménages AE = 25 941 295 € CP = 24 836 128 € Passeport mobilité AE = 25 941 295 € CP = 24 836 128 € Applicable depuis le 1er juillet 2002, le dispositif « passeport mobilité » a pour objectif de favoriser la mobilité des ressortissants d’outre-mer qui poursuivent leurs études ou effectuent un stage de formation ou d’accès à l’emploi en métropole. En 2008, 20 945 personnes (contre 24 177 en 2007), issues en majorité des départements d’outre-mer, ont bénéficié de cette mesure. La répartition des bénéficiaires, selon leur collectivité d’origine et l’objet de leur mobilité, est la suivante :
+<!-- /tableau -->
 
 <!-- tableau id=p092-t507 pages=92 -->
 |  | Passeport mobilité étudiant | Passeport mobilité formation |
@@ -2576,19 +2460,17 @@ Au cours de l'exercice 2008, les engagements et paiements effectués à ce titre
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p095-t193 pages=95 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux ménages | 3 650 000 | -43 612 | 3 650 000 | 2 579 495 |
 | Transferts aux collectivités territoriales |  | 1 961 560 |  | 0 |
 | Transferts aux autres collectivités | 31 579 515 | 31 583 393 | 31 579 515 | 31 615 283 |
-<!-- /tableau -->
 
-Avertissement : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Catégorie 61 - Transferts aux ménages AE = 3 365 905 € CP = 3 365 840 € 1) Allocation vieillesse à Saint-Pierre-et-Miquelon AE = CP   786 345 € A Saint-Pierre-et-Miquelon, le financement de l'allocation versée aux personnes âgées a représenté un coût de 786 345 € et a concerné 195 bénéficiaires.
+- **Note** : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Catégorie 61 - Transferts aux ménages AE = 3 365 905 € CP = 3 365 840 € 1) Allocation vieillesse à Saint-Pierre-et-Miquelon AE = CP 786 345 € A Saint-Pierre-et-Miquelon, le financement de l'allocation versée aux personnes âgées a représenté un coût de 786 345 € et a concerné 195 bénéficiaires.
+<!-- /tableau -->
 
 ### 2) Protection sociale dans les collectivités du Pacifique AE = CP 2 546 560 €
 
@@ -2619,28 +2501,24 @@ Des subventions ont été attribuées à 21 associations locales et nationales d
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p097-t193 pages=97 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 19 528 |  | 19 528 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p097-t295 pages=97 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux ménages |  | 7 000 |  | 7 000 |
 | Transferts aux autres collectivités | 3 002 000 | 3 376 190 | 3 002 000 | 3 390 531 |
-<!-- /tableau -->
 
-Avertissement : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé.
+- **Note** : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé.
+<!-- /tableau -->
 
 ### Catégorie 64 - Transfert aux autres collectivités AE = CP 2 800 673 € 1) Développement de la culture kanak AE = CP 1 161 871 €
 
@@ -2673,17 +2551,15 @@ Le ministère chargé de l’outre-mer accorde des subventions à certaines asso
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p099-t193 pages=99 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 326 314 | 346 702 | 326 314 | 248 366 |
-<!-- /tableau -->
 
-Avertissement : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Catégorie 31 - Autres que personnel AE = 334 422 € CP = 334 416 € Lutte contre l’orpaillage clandestin AE = CP     212 987 € Dans le cadre de la lutte contre l'exploitation illégale des ressources du sol guyanais, des opérations appelées « Anaconda » sont menées par la gendarmerie nationale afin de repérer en hélicoptères les sites clandestins, puis d’intervenir immédiatement pour détruire les moteurs des pompes ou des groupes électrogènes indispensables à l'orpaillage. Le protocole TOUCAN, signé le 29 juin 2006 par le préfet de la Guyane et le commandant supérieur des Forces Armées en Guyane (FAG), organise la participation des forces armées aux opérations ANACONDA de destruction des sites illégaux en forêt, aux côtés des gendarmes principalement. Depuis 2005, le nombre des opérations ANACONDA n’a cessé de progresser. De nouvelles interventions, bénéficiant de renforts militaires supplémentaires et annoncées officiellement par le Président de la République lors de son déplacement en Guyane les 11 et 12 février 2008, ont également été mises en place. Il s’agit des opérations « Harpie », menées du 14 février au 26 juin 2008, qui visaient à mettre un terme à l'orpaillage illégal en asséchant les flux logistiques des orpailleurs et en démantelant les chantiers clandestins. 201 missions ont été réalisées. La contribution de la préfecture de la Guyane, essentiellement par l’affrètement de moyens aériens, s’est élevée à 212 987 €.
+- **Note** : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Catégorie 31 - Autres que personnel AE = 334 422 € CP = 334 416 € Lutte contre l’orpaillage clandestin AE = CP 212 987 € Dans le cadre de la lutte contre l'exploitation illégale des ressources du sol guyanais, des opérations appelées « Anaconda » sont menées par la gendarmerie nationale afin de repérer en hélicoptères les sites clandestins, puis d’intervenir immédiatement pour détruire les moteurs des pompes ou des groupes électrogènes indispensables à l'orpaillage. Le protocole TOUCAN, signé le 29 juin 2006 par le préfet de la Guyane et le commandant supérieur des Forces Armées en Guyane (FAG), organise la participation des forces armées aux opérations ANACONDA de destruction des sites illégaux en forêt, aux côtés des gendarmes principalement. Depuis 2005, le nombre des opérations ANACONDA n’a cessé de progresser. De nouvelles interventions, bénéficiant de renforts militaires supplémentaires et annoncées officiellement par le Président de la République lors de son déplacement en Guyane les 11 et 12 février 2008, ont également été mises en place. Il s’agit des opérations « Harpie », menées du 14 février au 26 juin 2008, qui visaient à mettre un terme à l'orpaillage illégal en asséchant les flux logistiques des orpailleurs et en démantelant les chantiers clandestins. 201 missions ont été réalisées. La contribution de la préfecture de la Guyane, essentiellement par l’affrètement de moyens aériens, s’est élevée à 212 987 €.
+<!-- /tableau -->
 
 ### Moyens de sécurité civile AE = 121 435 € CP = 121 429 €
 
@@ -2702,20 +2578,16 @@ Ces crédits contribuent au financement du fonctionnement de la sécurité civil
 | Total | 121 435,23 | 121 429,18 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p100-t264 pages=100 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  | 0 |  | 98 329 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p100-t367 pages=100 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2756,10 +2628,8 @@ Outre le versement de 777 781 € au profit de la commune de Capesterre Belle-Ea
 <!-- p. 102 -->
 <!-- entete-page: 102 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### Dotations aux collectivités territoriales AE = 307 806 031 € CP = 290 646 390 €
-
 <!-- tableau id=p102-t139 pages=102 -->
-Dotations aux collectivités territoriales AE = 307 806 031 € CP = 290 646 390 €
+- **Titre** : Dotations aux collectivités territoriales AE = 307 806 031 € CP = 290 646 390 €
 
 |  | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2866,25 +2736,21 @@ Cette dotation inscrite au budget 2008 n’a pas été versée à la Polynésie 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p105-t498 pages=105 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 111 424 | 190 794 | 111 424 | 196 160 |
-<!-- /tableau -->
 
-Avertissement : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Les dépenses du titre 3 s’élèvent à 178 662,94 € en AE et 180 681,08 € en CP. Les écarts constatés en 2008 relèvent d’imputations erronées au niveau local. L’essentiel des crédits de fonctionnement a permis le financement des comités de gestion, l’organisation de séminaires de coopération régionale tels que la Conférence Antilles-Guyane organisée par la Guadeloupe les 21 et 22 avril 2008 pour un coût de 31 386,93 €. Outre une participation financière de La Réunion pour la tenue en 2008 de la Conférence UICN (Union Internationale pour la Conservation de la Nature) organisée à Saint-Denis du 7 au 11 juillet, l’ensemble des collectivités ultramarines a dû engager des frais de déplacement exceptionnels pour participer à cet événement.
+- **Note** : La répartition des engagements et mandatements entre titres et catégories de transfert doit être appréhendée avec réserve : des anomalies sont en effet constatées dans les imputations comptables des opérations. Les développements qui suivent s’attacheront donc à détailler essentiellement le suivi par destination des engagements effectués en 2008, par type de dispositif financé. Les dépenses du titre 3 s’élèvent à 178 662,94 € en AE et 180 681,08 € en CP. Les écarts constatés en 2008 relèvent d’imputations erronées au niveau local. L’essentiel des crédits de fonctionnement a permis le financement des comités de gestion, l’organisation de séminaires de coopération régionale tels que la Conférence Antilles-Guyane organisée par la Guadeloupe les 21 et 22 avril 2008 pour un coût de 31 386,93 €. Outre une participation financière de La Réunion pour la tenue en 2008 de la Conférence UICN (Union Internationale pour la Conservation de la Nature) organisée à Saint-Denis du 7 au 11 juillet, l’ensemble des collectivités ultramarines a dû engager des frais de déplacement exceptionnels pour participer à cet événement.
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p106-t150 pages=106 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2966,10 +2832,8 @@ Insertion économique et coopération régionales
 
 Insertion économique et coopération régionales
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p107-t643 pages=107 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2008 Crédits directs y.c. FDC et ADP | LFI 2008 après ventilation interne | LFI 2008 après ventilation externe |
 | --- | --- | --- | --- |
@@ -3008,7 +2872,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 ### ANALYSE DES RÉSULTATS
 
 <!-- tableau id=p108-t526 pages=108 -->
-Il n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : Il n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |

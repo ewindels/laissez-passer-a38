@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# Budget vert PLF 2024
-
 <!-- tableau id=p001-t001 feuille="Budget vert PLF 2024" plage=A1:W1611 -->
-Budget vert PLF 2024
+- **Titre** : Budget vert PLF 2024
 
 | Type dépense | Mission | Numéro programme | Programme | Crédits budgétaires uniquement › Code action | Crédits budgétaires uniquement › Action (si crédit budgétaire) | Taxes affectées uniquement › Affectataire (si taxe affectée) | Dépenses fiscales uniquement › Impôt (si dépense fiscale) | Code dépense | Libellé | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | % 2023 (si différent de 100) | % 2024 (si différent de 100) | Catégorie générale | 569 513 465 523 › Exécution 2022 CP | 577 460 356 622 › LFI 2023 CP (ou prévision 2023 si dépense fiscale) | 569 682 615 275 › PLF 2024 CP (ou prévision 2024 si dépense fiscale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

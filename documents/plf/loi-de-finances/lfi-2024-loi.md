@@ -112,7 +112,7 @@ e) A la première phrase du dernier alinéa, le montant : « 1 868 € » est re
 <!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p003-t118 pages=3 -->
-C. – Le 1 du III de l’article 204 H est ainsi modifié : 1o Le tableau du second alinéa du a est ainsi rédigé : «
+- **Titre** : C. – Le 1 du III de l’article 204 H est ainsi modifié : 1o Le tableau du second alinéa du a est ainsi rédigé : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -139,7 +139,7 @@ C. – Le 1 du III de l’article 204 H est ainsi modifié : 1o Le tableau du se
 <!-- /tableau -->
 
 <!-- tableau id=p003-t569 pages=3-4 -->
-» ; 2o Le tableau du second alinéa du b est ainsi rédigé : «
+- **Titre** : » ; 2o Le tableau du second alinéa du b est ainsi rédigé : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -169,7 +169,7 @@ C. – Le 1 du III de l’article 204 H est ainsi modifié : 1o Le tableau du se
 <!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p004-t332 pages=4 -->
-» ; 3o Le tableau du second alinéa du c est ainsi rédigé : «
+- **Titre** : » ; 3o Le tableau du second alinéa du c est ainsi rédigé : «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -3032,7 +3032,7 @@ b) A la seconde phrase du premier alinéa et à la fin du second alinéa, le tau
 b) La seconde ligne du tableau du dernier alinéa est ainsi rédigée :
 
 <!-- tableau id=p072-t618 pages=72 -->
-«
+- **Titre** : «
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3266,7 +3266,7 @@ construit, soit amélioré, soit acquis et amélioré avec le concours financier
 b) Le tableau du deuxième alinéa du II est complété par une ligne ainsi rédigée :
 
 <!-- tableau id=p078-t120 pages=78 -->
-«
+- **Titre** : «
 
 |  |
 | --- |
@@ -4338,7 +4338,7 @@ Le 9o du VI de l’article 9 de la loi no 2022-1157 du 16 août 2022 de finances
 <!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p103-t102 pages=103 -->
-2o Le tableau du second alinéa est ainsi rédigé : «
+- **Titre** : 2o Le tableau du second alinéa est ainsi rédigé : «
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -4470,7 +4470,7 @@ g) Le tableau du second alinéa du même E est ainsi modifié :
 - est ajoutée une ligne ainsi rédigée :
 
 <!-- tableau id=p106-t311 pages=106 -->
-«
+- **Titre** : «
 
 |  |
 | --- |
@@ -4524,10 +4524,8 @@ Le chapitre Ier du titre II du livre IV du code des impositions sur les biens et
 
 5o Après le mot : « paragraphe », la fin du dernier alinéa de l’article L. 421-60 est supprimée ; 6o L’article L. 421-61 est abrogé ; 7o Après le premier alinéa de l’article L. 421-62, il est inséré un tableau ainsi rédigé :
 
-### « Barème CO2, méthode dite WLTP pour les années à compter de 2024
-
 <!-- tableau id=p107-t442 pages=107-109 -->
-« Barème CO2, méthode dite WLTP pour les années à compter de 2024
+- **Titre** : « Barème CO2, méthode dite WLTP pour les années à compter de 2024
 
 | Emissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) |
 | --- | --- |
@@ -4616,10 +4614,8 @@ Le chapitre Ier du titre II du livre IV du code des impositions sur les biens et
 
 » ; 8o L’article L. 421-63 est ainsi modifié : a) Au premier alinéa, l’année : « 2013 » est remplacée par l’année : « 2014 » ; b) Le tableau du dernier alinéa est supprimé ; 9o L’article L. 421-64 est ainsi modifié : a) Au premier alinéa, l’année : « 2013 » est remplacée par l’année : « 2014 » ; b) Après le même premier alinéa, il est inséré un tableau ainsi rédigé :
 
-### « Barème en puissance administrative pour les années à compter de 2024
-
 <!-- tableau id=p109-t631 pages=109-110 -->
-« Barème en puissance administrative pour les années à compter de 2024
+- **Titre** : « Barème en puissance administrative pour les années à compter de 2024
 
 | Puissance administrative (en CV) | Tarif 2024 (en €) |
 | --- | --- |
@@ -4651,10 +4647,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 12o L’article L. 421-75 est ainsi rédigé : « Art. L. 421-75. – Les barèmes associant un tarif marginal à chaque fraction de la masse en ordre de marche du véhicule, exprimée en kilogrammes et arrondie à l’unité, sont, pour chaque année de première immatriculation du véhicule à compter de 2022, les suivants :
 
-### « Barème pour les années à compter de 2024
-
 <!-- tableau id=p110-t431 pages=110 -->
-« Barème pour les années à compter de 2024
+- **Titre** : « Barème pour les années à compter de 2024
 
 | Fraction de la masse en ordre de marche (en kg) | Tarif marginal (en €) |
 | --- | --- |
@@ -4666,10 +4660,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 | A partir de 2 100 | 30 |
 <!-- /tableau -->
 
-### « Barème pour les années 2022 et 2023
-
 <!-- tableau id=p110-t612 pages=110 -->
-« Barème pour les années 2022 et 2023
+- **Titre** : « Barème pour les années 2022 et 2023
 
 | Fraction de la masse en ordre de marche (en kg) | Tarif marginal (en €) |
 | --- | --- |
@@ -4694,10 +4686,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Le tarif est égal à la somme des produits de chaque fraction par le tarif marginal associé. » ; 18o Les articles L. 421-120 à L. 421-122 sont ainsi rédigés : « Art. L. 421-120. – Le barème WLTP associant un tarif marginal à chaque fraction des émissions de dioxyde de carbone (CO2), exprimées en grammes par kilomètre, est le suivant :
 
-### « Barème WLTP
-
 <!-- tableau id=p111-t283 pages=111 -->
-« Barème WLTP
+- **Titre** : « Barème WLTP
 
 | Fraction des émissions de CO2 (en g/km) | Tarif marginal (en €) |
 | --- | --- |
@@ -4714,10 +4704,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Art. L. 421-121. – Le barème NEDC associant un tarif marginal à chaque fraction des émissions de dioxyde de carbone (CO2), exprimées en grammes par kilomètre, est le suivant :
 
-### « Barème NEDC
-
 <!-- tableau id=p111-t569 pages=111 -->
-« Barème NEDC
+- **Titre** : « Barème NEDC
 
 | Fraction des émissions de CO2 (en g/km) | Tarif marginal (en €) |
 | --- | --- |
@@ -4737,10 +4725,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
-### « Barème en puissance administrative
-
 <!-- tableau id=p112-t119 pages=112 -->
-« Barème en puissance administrative
+- **Titre** : « Barème en puissance administrative
 
 | Fraction de la puissance administrative (en CV) | Tarif marginal (en €) |
 | --- | --- |
@@ -4753,10 +4739,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 » ; 19o A compter du 1er janvier 2025, les mêmes articles L. 421-120 à L. 421-122 sont ainsi rédigés : « Art. L. 421-120. – Le barème WLTP associant un tarif marginal à chaque fraction des émissions de dioxyde de carbone (CO2), exprimées en grammes par kilomètre, est le suivant :
 
-### « Barème WLTP
-
 <!-- tableau id=p112-t328 pages=112 -->
-« Barème WLTP
+- **Titre** : « Barème WLTP
 
 | Fraction des émissions de CO2 (en g/km) | Tarif marginal (en €) |
 | --- | --- |
@@ -4773,10 +4757,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Art. L. 421-121. – Le barème NEDC associant un tarif marginal à chaque fraction des émissions de dioxyde de carbone (CO2), exprimées en grammes par kilomètre, est le suivant :
 
-### « Barème NEDC
-
 <!-- tableau id=p112-t591 pages=112 -->
-« Barème NEDC
+- **Titre** : « Barème NEDC
 
 | Fraction des émissions de CO2 (en g/km) | Tarif marginal (en €) |
 | --- | --- |
@@ -4796,10 +4778,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
-### « Barème en puissance administrative
-
 <!-- tableau id=p113-t119 pages=113 -->
-« Barème en puissance administrative
+- **Titre** : « Barème en puissance administrative
 
 | Fraction de la puissance administrative (en CV) | Tarif marginal (en €) |
 | --- | --- |
@@ -4812,10 +4792,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 » ; 20o A compter du 1er janvier 2026, lesdits articles L. 421-120 à L. 421-122 sont ainsi rédigés : « Art. L. 421-120. – Le barème WLTP associant un tarif marginal à chaque fraction des émissions de dioxyde de carbone (CO2), exprimées en grammes par kilomètre, est le suivant :
 
-### « Barème WLTP
-
 <!-- tableau id=p113-t328 pages=113 -->
-« Barème WLTP
+- **Titre** : « Barème WLTP
 
 | Fraction des émissions de CO2 (en g/km) | Tarif marginal (en €) |
 | --- | --- |
@@ -4832,10 +4810,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Art. L. 421-121. – Le barème NEDC associant un tarif marginal à chaque fraction des émissions de dioxyde de carbone (CO2), exprimées en grammes par kilomètre, est le suivant :
 
-### « Barème NEDC
-
 <!-- tableau id=p113-t591 pages=113 -->
-« Barème NEDC
+- **Titre** : « Barème NEDC
 
 | Fraction des émissions de CO2 (en g /km) | Tarif marginal (en €) |
 | --- | --- |
@@ -4855,10 +4831,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
-### « Barème en puissance administrative
-
 <!-- tableau id=p114-t120 pages=114 -->
-« Barème en puissance administrative
+- **Titre** : « Barème en puissance administrative
 
 | Fraction de la puissance administrative (en CV) | Tarif marginal (en €) |
 | --- | --- |
@@ -4871,10 +4845,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 » ; 21o A compter du 1er janvier 2027, les mêmes articles L. 421-120 à L. 421-122 sont ainsi rédigés : « Art. L. 421-120. – Le barème WLTP associant un tarif marginal à chaque fraction des émissions de dioxyde de carbone (CO2), exprimées en grammes par kilomètre, est le suivant :
 
-### « Barème WLTP
-
 <!-- tableau id=p114-t338 pages=114 -->
-« Barème WLTP
+- **Titre** : « Barème WLTP
 
 | Fraction des émissions de CO2 (en g/km) | Tarif marginal (en €) |
 | --- | --- |
@@ -4890,10 +4862,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Art. L. 421-121. – Le barème NEDC associant un tarif marginal à chaque fraction des émissions de dioxyde de carbone (CO2), exprimées en grammes par kilomètre, est le suivant :
 
-### « Barème NEDC
-
 <!-- tableau id=p114-t597 pages=114 -->
-« Barème NEDC
+- **Titre** : « Barème NEDC
 
 | Fraction des émissions de CO2 (en g/km) | Tarif marginal (en €) |
 | --- | --- |
@@ -4912,10 +4882,8 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 
 « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
-### « Barème en puissance administrative
-
 <!-- tableau id=p115-t119 pages=115 -->
-« Barème en puissance administrative
+- **Titre** : « Barème en puissance administrative
 
 | Fraction de la puissance administrative (en CV) | Tarif marginal (en €) |
 | --- | --- |
@@ -4944,8 +4912,9 @@ b) Les articles L. 421-134 et L. 421-135 sont ainsi rédigés : « Art. L. 421-1
 
 « 3o La catégorie des véhicules les plus polluants, qui regroupe les véhicules ne relevant ni du 1o, ni du 2o du présent article.
 
-<!-- tableau id=p115-t617 pages=115 unite="(En euros.)" -->
-« Art. L. 421-135. – Le tarif annuel, en fonction de la catégorie d’émissions de polluants, est le suivant : «
+<!-- tableau id=p115-t617 pages=115 -->
+- **Titre** : « Art. L. 421-135. – Le tarif annuel, en fonction de la catégorie d’émissions de polluants, est le suivant : «
+- **Unité** : (En euros.)
 
 | Catégorie d’émissions de polluants | Tarif annuel |
 | --- | --- |
@@ -5245,7 +5214,7 @@ b) Après le I, il est inséré un I bis ainsi rédigé :
 « II ter. – L’assiette déterminée dans les conditions prévues aux II ou II bis est majorée de 40 % lorsque : « 1o Soit le niveau théorique de pollution lié à l’activité est supérieur au seuil prévu au III et qu’un dispositif de suivi n’est pas mis en place ;
 
 <!-- tableau id=p121-t429 pages=121 -->
-« 2o Soit le dispositif de suivi n’est pas validé. » ; d) Le III est ainsi rédigé : « III. – Le seuil mentionné aux II bis et II ter est fixé par décret, dans les limites suivantes : «
+- **Titre** : « 2o Soit le dispositif de suivi n’est pas validé. » ; d) Le III est ainsi rédigé : « III. – Le seuil mentionné aux II bis et II ter est fixé par décret, dans les limites suivantes : «
 
 | Eléments constitutifs de la pollution | Unité | Seuils de suivi régulier des rejets › Minimal | Seuils de suivi régulier des rejets › Maximal |
 | --- | --- | --- | --- |
@@ -5612,7 +5581,7 @@ b) Au deuxième alinéa, les mots : « par chacun des tableaux mentionnés au pr
 « Ce tarif est majoré pour la fraction des déchets qui sont réceptionnés à compter de l’atteinte de l’objectif annuel mentionné au b bis du présent A. Cette majoration est déterminée par arrêté conjoint des ministres chargés du budget et de l’environnement entre un minimun de 5 € par tonne et un maximum de 10 € par tonne ; »
 
 <!-- tableau id=p129-t357 pages=129 -->
-b) Le tableau du second alinéa du b est ainsi rédigé : «
+- **Titre** : b) Le tableau du second alinéa du b est ainsi rédigé : «
 
 | Désignation des installations de traitement thermique de déchets non dangereux concernées | Unité de perception | Tarif (en euros) |
 | --- | --- | --- |
@@ -6034,7 +6003,7 @@ III. – Le code des relations entre le public et l’administration est ainsi m
 2o Après la quatorzième ligne du tableau du second alinéa des articles L. 552-3, L. 562-3 et L. 572-1, est insérée une ligne ainsi rédigée :
 
 <!-- tableau id=p139-t682 pages=139 -->
-«
+- **Titre** : «
 
 |  |  |
 | --- | --- |
@@ -6363,7 +6332,7 @@ I. – Le III de l’article 112 de la loi no 2022-1726 du 30 décembre 2022 pr�
 b) Le montant : « 0,013 € » est remplacé par le montant : « 0,012 € » ; 5o Le troisième alinéa est ainsi modifié : a) Au début, la mention : « 2o » est remplacée par la mention : « b) » ; b) Le montant : « 0,007 € » est remplacé par le montant : « 0,006 € » ; 6o A la première phrase du quatrième alinéa, les mots : « premier alinéa » sont remplacés par les mots : « présent 1o » ;
 
 <!-- tableau id=p147-t196 pages=147 -->
-7o Au cinquième alinéa, l’année : « 2023 » est remplacée par l’année : « 2024 » ; 8o Le tableau de l’avant-dernier alinéa est ainsi rédigé : «
+- **Titre** : 7o Au cinquième alinéa, l’année : « 2023 » est remplacée par l’année : « 2024 » ; 8o Le tableau de l’avant-dernier alinéa est ainsi rédigé : «
 
 | Région | Pourcentage |
 | --- | --- |
@@ -6385,7 +6354,7 @@ b) Le montant : « 0,013 € » est remplacé par le montant : « 0,012 € » ;
 » ; 9o Avant le dernier alinéa, il est inséré un 2o ainsi rédigé : « 2o Pour les départements : « a) A 0,201 € par hectolitre, s’agissant des supercarburants sans plomb ; « b) A 0,101 € par hectolitre, s’agissant du gazole présentant un point d’éclair inférieur à 120oC. « Chaque département reçoit un produit correspondant à un pourcentage de la fraction de tarif mentionné au présent 2o. Ce pourcentage est égal au montant du droit à compensation de chaque département rapporté au montant total du droit à compensation de l’ensemble des départements.
 
 <!-- tableau id=p147-t599 pages=147-148 -->
-« A compter de 2024, ces pourcentages sont fixés comme suit : «
+- **Titre** : « A compter de 2024, ces pourcentages sont fixés comme suit : «
 
 | Département | Pourcentage |
 | --- | --- |
@@ -6445,7 +6414,7 @@ V. – Le I de l’article 38 de la loi no 2015-1785 du 29 décembre 2015 préci
 4o Au début du 2o, le montant : « 0,122 € » est remplacé par le montant : « 0,151 € » ; 5o A la première phrase et à la seconde phrase, deux fois, du septième alinéa, le mot : « région » est remplacé par les mots : « collectivité territoriale » ;
 
 <!-- tableau id=p149-t154 pages=149 -->
-6o Au huitième alinéa, l’année : « 2020 » est remplacée par l’année : « 2024 » ; 7o Le tableau du neuvième alinéa est ainsi rédigé : «
+- **Titre** : 6o Au huitième alinéa, l’année : « 2020 » est remplacée par l’année : « 2024 » ; 7o Le tableau du neuvième alinéa est ainsi rédigé : «
 
 | Collectivité territoriale | Pourcentage |
 | --- | --- |
@@ -6503,7 +6472,7 @@ V. – Le I de l’article 38 de la loi no 2015-1785 du 29 décembre 2015 préci
 <!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p150-t374 pages=150 -->
-». VII. – Le tableau du dernier alinéa du I de l’article 40 de la loi no 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi rédigé : «
+- **Titre** : ». VII. – Le tableau du dernier alinéa du I de l’article 40 de la loi no 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi rédigé : «
 
 | Région | Gazole | Supercarburant sans plomb |
 | --- | --- | --- |
@@ -7255,7 +7224,7 @@ D. – Le III bis est ainsi modifié : 1o A la fin du premier alinéa, les mots 
 c) A la fin de la seconde phrase du même deuxième alinéa, les mots : « mentionné au I » sont remplacés par les mots : « général des agences de l’eau » ;
 
 <!-- tableau id=p173-t129 pages=173 -->
-d) Les six dernières lignes de la seconde colonne du tableau du dernier alinéa sont ainsi rédigées : «
+- **Titre** : d) Les six dernières lignes de la seconde colonne du tableau du dernier alinéa sont ainsi rédigées : «
 
 |  |
 | --- |
@@ -8852,7 +8821,7 @@ b) Le II est ainsi rédigé : « II. – Par dérogation au I du présent articl
 « Ces compensations sont attribuées en fonction de la population de ces communes, selon un barème fixé par décret. » ;
 
 <!-- tableau id=p211-t129 pages=211 -->
-4o La dix-huitième ligne du tableau du second alinéa du I de l’article L. 2573-7 est ainsi rédigée : «
+- **Titre** : 4o La dix-huitième ligne du tableau du second alinéa du I de l’article L. 2573-7 est ainsi rédigée : «
 
 |  |  |
 | --- | --- |
@@ -10436,9 +10405,8 @@ II. – COMPTES D’OPÉRATIONS MONÉTAIRES
 | › Dont dotation en fonds propres .................................................................................................................................................................................. | - |
 | Ressources affectées ***.............................................................................................................................................................................................. |  |
 
-* Les fonds de concours et les attributions de produits correspondent à des données estimatives pour 2024. Ces données sont calculées au regard des informations connues avant le dépôt du projet de loi de finances.
-
-** Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
+- **Note** : * Les fonds de concours et les attributions de produits correspondent à des données estimatives pour 2024. Ces données sont calculées au regard des informations connues avant le dépôt du projet de loi de finances.
+- **Note** : ** Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
 <!-- /tableau -->
 
 <!-- p. 249 -->

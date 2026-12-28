@@ -216,10 +216,8 @@ Les actions misent en œuvre s’articulent selon cinq champs principaux d’int
 
 ## des milieux aquatiques et prévention des inondations". Ces actions sont supportées par le programme 181 « prévention des risques ». B – Objectifs et indicateurs de performance (LOLF)
 
-#### 1. Nombre de communes couvertes par un PPRN
-
 <!-- tableau id=p018-t219 pages=18 -->
-\1. Nombre de communes couvertes par un PPRN
+- **Titre** : 1. Nombre de communes couvertes par un PPRN
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | Réalisation 2017 | Prévision 2018 (PAP 2018) (PAP 2018) | Réalisation 2018 | Cible 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -246,10 +244,8 @@ Au 31 décembre 2018, 11 893 communes étaient dotées d’un PPRN approuvé et 
 
 Un léger ralentissement, tant en prescription qu’en approbation, est à souligner depuis 2009, année où l’objectif d’approbation des communes à fort enjeux était fixé. Depuis 2010, l’évolution de la courbe de prescription est essentiellement liée à des objectifs de prévention consécutifs à la tempête Xynthia qui a conduit à la mise en œuvre de PRRN dans les communes soumises à des risques littoraux importants.
 
-#### Nombre de DICRIM, PCS, PPR et TIM cumulé au 19/06/2019
-
 <!-- tableau id=p019-t487 pages=19 -->
-Nombre de DICRIM, PCS, PPR et TIM cumulé au 19/06/2019
+- **Titre** : Nombre de DICRIM, PCS, PPR et TIM cumulé au 19/06/2019
 
 | Type de procédure | Nombre sur GASPAR |
 | --- | --- |
@@ -279,10 +275,8 @@ IV Justification au premier euro A – Situation de Trésorerie Au 31 décembre 
 
 ## _________________
 
-## Au 31 décembre 2018
-
 <!-- tableau id=p021-t370 pages=21 -->
-Au 31 décembre 2018
+- **Titre** : Au 31 décembre 2018
 
 | DEPENSES |  | RECETTES |  |
 | --- | --- | --- | --- |
@@ -327,10 +321,8 @@ Ce montant comprend :
 
 ## _________________
 
-## Au 31 décembre 2018 en millions d’euros
-
 <!-- tableau id=p022-t537 pages=22 -->
-Au 31 décembre 2018 en millions d’euros
+- **Titre** : Au 31 décembre 2018 en millions d’euros
 
 | Recettes par type de mesure › Produit du prélèvement | 2018 › 133,95 (2) |
 | --- | --- |
@@ -365,10 +357,8 @@ Le détail de ces dépenses est présenté dans les tableaux qui suivent.
 
 ## Tableau n°3 ________________
 
-## SYNTHESE DES DEPENSES FINANCEES EN 2017 SUR LE FONDS PAR TYPE DE MESURES AU 31 DECEMBRE 2018
-
 <!-- tableau id=p024-t251 pages=24 -->
-SYNTHESE DES DEPENSES FINANCEES EN 2017 SUR LE FONDS PAR TYPE DE MESURES AU 31 DECEMBRE 2018
+- **Titre** : SYNTHESE DES DEPENSES FINANCEES EN 2017 SUR LE FONDS PAR TYPE DE MESURES AU 31 DECEMBRE 2018
 
 | Dépenses par type de mesure | Total 2018 | Rappel prévisions 2018 | Rappel dépenses 2017 | Rappel dépenses 2016 | Rappel dépenses 2015 | Rappel dépenses 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -438,10 +428,8 @@ Les dépenses présentées dans ce tableau de synthèse par type de mesures sont
 <!-- p. 28 -->
 <!-- entete-page: 28 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
-## D – Mesures d’acquisition de biens
-
 <!-- tableau id=p028-t142 pages=28 -->
-D – Mesures d’acquisition de biens
+- **Titre** : D – Mesures d’acquisition de biens
 
 | Dépenses par type de mesure | Dépenses 2018 | Rappel dépenses 2017 | Rappel dépenses 2016 | Rappel dépenses 2015 | Rappel dépenses 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -575,10 +563,8 @@ Ce financement est prévu par l’article 6 de la loi n° 2011-725 du 23 juin 20
 <!-- p. 33 -->
 <!-- entete-page: PLF 2020 Rapport sur la gestion du fonds de prévention des risques naturels majeurs 33 -->
 
-## Le montant de l’aide est calculé selon un barème défini par arrêté et limité à 40 000 € par bien. En 2018, 0,3 M€ ont été délégués pour la Guyane et Mayotte. F – Dépenses afférentes à l’élaboration des PPRN et à l’information préventive
-
 <!-- tableau id=p033-t210 pages=33 -->
-Le montant de l’aide est calculé selon un barème défini par arrêté et limité à 40 000 € par bien. En 2018, 0,3 M€ ont été délégués pour la Guyane et Mayotte. F – Dépenses afférentes à l’élaboration des PPRN et à l’information préventive
+- **Titre** : Le montant de l’aide est calculé selon un barème défini par arrêté et limité à 40 000 € par bien. En 2018, 0,3 M€ ont été délégués pour la Guyane et Mayotte. F – Dépenses afférentes à l’élaboration des PPRN et à l’information préventive
 
 | Cofinancement des PPRN et information préventive | Dépenses 2018 | Rappel dépenses 2017 | Rappel dépenses 2016 | Rappel dépenses 2015 | Rappel dépenses 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -603,10 +589,8 @@ En application de l’article 136-I de la loi de finances pour 2006 du 30 décem
 
 Les financements accordés permettent aux services déconcentrés de l’État de mettre en œuvre l’information des acquéreurs et des locataires et l’information préventive à la charge de l’État, souvent en cohérence avec la mise en œuvre des PPRN : dossiers départementaux des risques majeurs, transmission d’informations aux maires, actions d’information et de sensibilisation sur les risques majeurs, mise en ligne de la connaissance. En 2018, 0,8 M€ ont été mobilisés pour les actions d’information préventive. Les principales opérations ont été réalisées à la Réunion avec un programme de sensibilisation des populations sur le risque d’inondation à montée rapide (0,11 M€), des actions de sensibilisation, formation et communication sur le risque sismique dans les Alpes-Maritimes (0,07 M€),  la sensibilisation des scolaires de l’arc méditerranéen au risque de crues rapides (0,04 M€) et la révision des cartographie des feux de forêt pour l’actualisation des DICRIM et DDRM dans le Gard (0,04 M€) et l’Hérault (0,04 M€). Les autres financements concernent des opérations inférieures à 0,03 M€ réparties sur l’ensemble du territoire. G – Dépenses afférentes à la cartographie pour la mise en œuvre de la directive
 
-## européenne « inondations »
-
 <!-- tableau id=p034-t405 pages=34 -->
-européenne « inondations »
+- **Titre** : européenne « inondations »
 
 | Dépenses cartographie directive inondation | Dépenses 2018 | Rappel dépenses 2017 | Rappel dépenses 2016 | Rappel Dépenses 2015 | Rappel dépenses 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -640,10 +624,8 @@ Le détail de ces prévisions de dépenses est présenté dans les tableaux qui 
 
 ## PREVISION DE DEPENSES DU FPRNM PAR CATEGORIES DE MESURES POUR LA PERIODE 2019-2020 _________________
 
-##### Au 31 août 2019 en millions d’euros
-
 <!-- tableau id=p037-t251 pages=37 -->
-Au 31 août 2019 en millions d’euros
+- **Titre** : Au 31 août 2019 en millions d’euros
 
 | Opérations financées par le fonds | Rappel dépenses 2018 | Prévisions 2019 | Prévisions 2020 |
 | --- | --- | --- | --- |
@@ -679,10 +661,8 @@ par an depuis le 1er janvier 2018, soit 131,5 M€ déduction faite des frais d�
 <!-- p. 38 -->
 <!-- entete-page: 38 Rapport sur la gestion du fonds de prévention des risques naturels majeurs PLF 2020 -->
 
-## A – Mesures d’acquisition de biens
-
 <!-- tableau id=p038-t142 pages=38 -->
-A – Mesures d’acquisition de biens
+- **Titre** : A – Mesures d’acquisition de biens
 
 | Type de mesure | + | Rappel 2018 | 2019 | T2 2019 | T3 2019 | T4 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -716,7 +696,7 @@ Les opérations moins avancées en procédure, mais pour lesquelles un risque im
 ## Au 31 aout 2019 en millions d’euros
 
 <!-- tableau id=p039-t270 pages=39 -->
-(Indemnités d’expropriation et dépenses liées à la limitation de l’accès et à la démolition des biens exposés)
+- **Titre** : (Indemnités d’expropriation et dépenses liées à la limitation de l’accès et à la démolition des biens exposés)
 
 | Commune | Dépts | Risque | Rappel 2018 | Dépenses 2e trim. 2019 | Dépenses 3e trim. 2019 | Dépenses 4e trim. 2019 | Total 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -813,10 +793,8 @@ Sur la mesure études, travaux et équipements des collectivités territoriales,
 
 Aussi, depuis le 1er janvier 2018, les nouveaux PAPI s’inscrivent dans la démarche PAPI 3 prévoyant de nouvelles dispositions applicables à ces programmes. Les besoins 2019 et 2020 sont de l’ordre de 70 M€ par an pour les PAPI, et les plans grands fleuves. Ces besoins importants sont justifiés par le passage en phase opérationnelle d'un certain nombre de PAPI d'envergure tels que les PAPI des cadereaux de Nîmes, Isère Amont, Giers ou encore Argens. Pour les opérations relatives aux risques naturels terrestres (mouvements de terrain, chutes de blocs, avalanches), les besoins sont estimés à 5 M€ sur la base de la moyenne des consommations constatées ces dernières années. Une enveloppe complémentaire de 5 à 9 M€ par an est prévue pour répondre aux autres situations (multirisque, opérations ponctuelles hors démarche globale…) Pour les études et travaux de prévention du risque sismique sur les bâtiments scolaires s’inscrivant dans le cadre du Plan Séisme Antilles, une enveloppe prévisionnelle de 17 M€ par an est programmée en 2019 et 2020. Les crédits prévus contribueront à poursuivre les travaux de confortement des écoles primaires, des collèges et lycées en Guadeloupe et Martinique sur la période 2016/2020 du Plan Séismes Antilles. C – Dépenses afférentes à l'élaboration des PPRN, à l'information préventive et la
 
-## cartographie de la directive inondations
-
 <!-- tableau id=p043-t484 pages=43 -->
-cartographie de la directive inondations
+- **Titre** : cartographie de la directive inondations
 
 | Type de mesure | Rappel 2018 | Total 2019 | T2 2019 | T3 2019 | T4 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |

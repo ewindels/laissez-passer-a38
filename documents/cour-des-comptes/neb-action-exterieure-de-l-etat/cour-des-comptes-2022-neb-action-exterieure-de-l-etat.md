@@ -154,10 +154,8 @@ La mission Action extérieure de l’État représente 0,59 % du budget de l’�
 
 Le budget de la mission connaît une hausse à périmètre courant de 4,5% en CP (+ 2,04% en 2021). Cette évolution est marquée par une hausse en CP du programme 105 (+ 6,24 %), du programme 185 (+ 2,15 %), et du programme 151 (+ 0,47 %).
 
-###### Tableau n° 1 : les masses budgétaires de la mission (M€)
-
 <!-- tableau id=p009-t570 pages=9 -->
-Tableau n° 1 :  les masses budgétaires de la mission (M€)
+- **Titre** : Tableau n° 1 :  les masses budgétaires de la mission (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
@@ -165,9 +163,9 @@ Tableau n° 1 :  les masses budgétaires de la mission (M€)
 | 185 | 730,81 | 730,81 |
 | 151 | 373,92 | 374,05 |
 | Total | 3 055,71 | 3 058,63 |
-<!-- /tableau -->
 
-Source : données MEAE et LFEXE, présentation Cour des comptes
+- **Source** : données MEAE et LFEXE, présentation Cour des comptes
+<!-- /tableau -->
 
 La masse salariale de la mission3 représente 1 022,88 M€ d’AE et CP en exécution, y compris le compte d’affectation spéciale (CAS) « pensions », soit 34,65 % des crédits de la mission exécutés en CP (3,04 Md€) ; les crédits d’intervention s’élèvent quant à eux à 1 065,92 M€ en CP, soit 35,06 % des CP (52,44 % hors titre 2).
 
@@ -1037,10 +1035,8 @@ Les crédits de titre 2 votés en loi de finances initiale pour 2022 pour la mis
 
 L’augmentation du point d’indice sur la masse salariale a pesé 8M€ sur les crédits de titre de 2 de la mission.
 
-###### Tableau n° 2 : exécution des crédits de titre 2
-
 <!-- tableau id=p038-t287 pages=38 -->
-Tableau n° 2 : exécution des crédits de titre 2
+- **Titre** : Tableau n° 2 : exécution des crédits de titre 2
 
 | En M € › MISSION AEE | Programme 105 › AE | Programme 105 › CP | Programme 151 › AE | Programme 151 › CP | Programme 185 › AE | Programme 185 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1050,16 +1046,14 @@ Tableau n° 2 : exécution des crédits de titre 2
 | + | 960 | 960 | 955 | 955 | 642 | 642 | 558 | 558 |
 | Crédits consommés | 712 604 | 712 604 | 240 026 | 240 026 | 70 254 | 70 254 | 1 022 884 | 1 022 884 |
 | + | 116 | 116 | 625 | 625 | 109 | 109 | 851 | 851 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 La mission laisse un solde de fin de gestion de 3,3 M€.
 
-###### Tableau n° 3 : facteurs d’évolution de la masse salariale
-
 <!-- tableau id=p038-t455 pages=38 -->
-Tableau n° 3 : facteurs d’évolution de la masse salariale
+- **Titre** : Tableau n° 3 : facteurs d’évolution de la masse salariale
 
 | Facteurs d'évolution de la masse salariale hors CAS Pensions de 2021 à 2022 | en M€ |
 | --- | --- |
@@ -1075,9 +1069,9 @@ Tableau n° 3 : facteurs d’évolution de la masse salariale
 | Rebasages de dépenses au profil atypique | 1,4 |
 | Autres variations de dépenses | \+26,3 |
 | Dépenses de personnel 2022 | 817,3 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Par rapport au socle de la masse salariale 2020 de 829,21 M€, 0,08 M€ de crédits de titre 2, au titre de l'indemnité dite de garantie individuelle de pouvoir d'achat (décret n° 2008-539 du 6 juin 2008) ont été versés en 2021.
 
@@ -1108,18 +1102,16 @@ Le coût de ces mesures est estimé à 15,1 M€ sur le périmètre ministériel
 
 Compte tenu de la date de parution au Journal officiel de la décision du 29 décembre 2022 fixant la répartition des emplois du réseau culturel et de coopération, le premier volet d’un plan de convergence des rémunérations des contractuels de droit public affectés à l’étranger avec celles des titulaires, à fonctions identiques (volet qui a concerné les fonctions de conseiller de coopération et d’action culturelle, conseiller adjoint  de coopération et d’action culturelle, secrétaire général d’institut français et secrétaire général adjoint, directeurs d’alliance française) sera mis en œuvre en 2023.
 
-###### Tableau n° 4 : plafond d’emplois et exécution (en ETPT pour la mission)
-
 <!-- tableau id=p039-t622 pages=39 -->
-Tableau n° 4 : plafond d’emplois et exécution (en ETPT pour la mission)
+- **Titre** : Tableau n° 4 : plafond d’emplois et exécution (en ETPT pour la mission)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Plafond d’emplois de la mission (LFI+ LFR + mouvements en gestion) | 11 888 | 12 115 | 12 088 | 12 105 | 12 108 |
 | Emplois de la mission exécutés | 11 851 | 12 076 | 12 018 | 12 080 | 12 097 |
-<!-- /tableau -->
 
-Source : données Chorus, présentation Cour des comptes
+- **Source** : données Chorus, présentation Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -1175,10 +1167,8 @@ En gestion 2022, toutes catégories d’emploi confondues, la mise en œuvre du 
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
-###### Tableau n° 5 : exécution du schéma d’emploi
-
 <!-- tableau id=p041-t137 pages=41 -->
-Tableau n° 5 : exécution du schéma d’emploi
+- **Titre** : Tableau n° 5 : exécution du schéma d’emploi
 
 | Catégories d'emplois | Schéma d'emplois 2022 en ETP prévu en PLF (hors PFUE) | Bilan de l’exécution 2022 en ETP au périmètre ministériel (dont ETP PFUE supprimés) |
 | --- | --- | --- |
@@ -1191,9 +1181,9 @@ Tableau n° 5 : exécution du schéma d’emploi
 | G4 – Militaires |  |  |
 | G5 – ADL | 0 | -65 |
 | Total | 0 | -90 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Les écarts au schéma d’emplois constatés par catégorie s’expliquent de la façon suivante :
 
@@ -1210,10 +1200,8 @@ Les crédits inscrits en LFI 2022 au titre des dépenses de fonctionnement (927,
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 6 : crédits du titre 3
-
 <!-- tableau id=p042-t138 pages=42 -->
-Tableau n° 6 : crédits du titre 3
+- **Titre** : Tableau n° 6 : crédits du titre 3
 
 |  | En M€ |  | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -1228,9 +1216,9 @@ Tableau n° 6 : crédits du titre 3
 | + |  | Variation | 0 | 0,1 |
 | Total mission 2021 |  |  | 844 | 839,9 |
 | Total mission 2022 |  |  | 899 | 893,3 |
-<!-- /tableau -->
 
-Source : données AEBE au 08-02-23
+- **Source** : données AEBE au 08-02-23
+<!-- /tableau -->
 
 a) Programme 105
 
@@ -1286,19 +1274,17 @@ En LFI 2022, le titre 6 de la mission représente 1 075 M€ en AE=CP, soit une 
 
 Sur l’ensemble de la mission, les dépenses d’intervention ont été exécutées à hauteur de 1066,6 M€, soit une augmentation de 6,8 % par rapport à l’exécution 2021. Les dépenses d’intervention ont représenté 31,3 % des dépenses du programme 105 ; 28,6 % du programme 151 et 20,2 % du programme 185.
 
-###### Tableau n° 7 : dépenses d’intervention
-
 <!-- tableau id=p044-t273 pages=44 -->
-Tableau n° 7 : dépenses d’intervention
+- **Titre** : Tableau n° 7 : dépenses d’intervention
 
 | En CP, en M€ | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- |
 | Dépenses de guichet | 113,3 | 137,4 | 152,5 |
 | Dépenses discrétionnaires | 870,2 | 937,6 | 915 |
 | Total des dépenses d'intervention | 998,2 | 1075 | 1066 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 a) Programme 105
 
@@ -1354,18 +1340,16 @@ Ces crédits d’intervention ont connu une hausse de 52,5 M€ en 2022 (+39,2 p
 
 Les crédits d’investissement inscrits en LFI 2022 augmentent de 3,7 % en AE et diminuent de 0,9 % en CP par rapport à la LFI 2021. En exécution les dépenses ont augmenté de 7,5 % en AE et diminué de 7,3 % en CP. Elles sont exclusivement portées par le P105.
 
-###### Tableau n° 8 : dépenses d’investissement de la mission AEE
-
 <!-- tableau id=p046-t659 pages=46 -->
-Tableau n° 8 : dépenses d’investissement de la mission AEE
+- **Titre** : Tableau n° 8 : dépenses d’investissement de la mission AEE
 
 | En CP, en M€ | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- |
 | Investissements (AE) | 79,5 | 52,1 | 82,4 | 56 |
 | Investissements (CP) | 79,5 | 61,7 | 78,7 | 57,2 |
-<!-- /tableau -->
 
-Source : MEAE a) Les dépenses immobilières
+- **Source** : MEAE a) Les dépenses immobilières
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
@@ -1515,10 +1499,8 @@ Les 9,5 M€ sont constitués majoritairement de factures non encore réceptionn
 
 Les engagements non couverts par des paiements s’élèvent à 127,6 M€. L’échéancier de paiement actualisé au 10 janvier 2023 se décompose comme suit :
 
-###### Tableau n° 9 : échéancier des restes à payer
-
 <!-- tableau id=p052-t424 pages=52 -->
-Tableau n° 9 : échéancier des restes à payer
+- **Titre** : Tableau n° 9 : échéancier des restes à payer
 
 |  | Engagements non couverts par des paiements au 31/12/2022 | CP 2023 sur engagements antérieurs à 2022 | CP 2024 sur engagements antérieurs à 2022 | CP 2025 et au-delà sur engagements antérieurs à 2022 |
 | --- | --- | --- | --- | --- |
@@ -1526,9 +1508,9 @@ Tableau n° 9 : échéancier des restes à payer
 | › Programme 151 | 2 022 531 € | 170 000 € | 1 752 531 € | 100 000 € |
 | ›› Programme 185 | 268 009 € | 268 009 € | - € | - € |
 | Total | 127 589 700 € | 35 438 009 € | 20 752 531 € | 71 399 160 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Pour le programme 105, les restes à payer concernent :
 
@@ -1679,15 +1661,15 @@ Source : données Chorus, présentation Cour des comptes
 0,0
 
 <!-- tableau id=p060-t311 pages=60 -->
-P. 151 P. 185 P. 105
+- **Titre** : P. 151 P. 185 P. 105
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Dépenses fiscales | 0,00 | 0,00 | 0,00 |
 | Dépenses budgétaires | 0,38 | 0,75 | 1,91 |
-<!-- /tableau -->
 
-Source : données Chorus, présentation MEAE
+- **Source** : données Chorus, présentation MEAE
+<!-- /tableau -->
 
 <!-- p. 61 -->
 
@@ -1820,10 +1802,8 @@ ANNEXES
 
 67
 
-###### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p067-t158 pages=67 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -1845,10 +1825,8 @@ ANNEXES
 
 69
 
-###### Annexe n° 3. exécution de la mission
-
 <!-- tableau id=p069-t141 pages=69 -->
-Annexe n° 3. exécution de la mission
+- **Titre** : Annexe n° 3. exécution de la mission
 
 | En M€ | N° de programme ou de dotation : | N° de programme ou de dotation : | N° de programme ou de dotation : | N° de programme ou de dotation : | N° de programme ou de dotation : | N° de programme ou de dotation : | Total des programmes et dotations | Total des programmes et dotations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1874,9 +1852,9 @@ Annexe n° 3. exécution de la mission
 | dont rétablissements de crédits | -18,35 | -18,35 | -1,13 | -1,13 | -1,89 | -1,89 | -21,36 | -21,36 |
 | (*) hors reports vers 2023 |  |  |  |  |  |  |  |  |
 | Taux de consommation | 95,4% | 96,8% | 98,7% | 98,3% | 99,7% | 99,7% | 96,9% | 97,7% |
-<!-- /tableau -->
 
-Source : Données MEAE  et LFEXE  au 08-02-2023, présentation Cour des comptes
+- **Source** : Données MEAE et LFEXE au 08-02-2023, présentation Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
@@ -1890,7 +1868,7 @@ ANNEXES
 71
 
 <!-- tableau id=p071-t132 pages=71 -->
-2-Exécution par titre
+- **Titre** : 2-Exécution par titre
 
 | En M€ | En M€ | T2 › AE | T2 › CP | T3 › AE | T3 › CP | T5 › AE | T5 › CP | T6 › AE | T6 › CP | T7 › AE | T7 › CP | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1908,12 +1886,12 @@ ANNEXES
 |  | Variation % | 5,1% | 5,1% | 0,0% | 0,1% |  |  | 35,0% | 35,0% |  |  | 6,0% | 6,1% |
 | Total mission 2021 |  | 969,70 | 969,70 | 843,97 | 839,88 | 45,62 | 56,05 | 997,65 | 998,21 | 0,41 | 0,41 | 2 857,35 | 2 864,25 |
 | Total mission 2022 |  | 1 022,88 | 1 022,88 | 898,64 | 893,31 | 56,78 | 57,95 | 1 066,61 | 1 065,92 | 0,15 | 0,15 | 3 045,07 | 3 040,23 |
+
+- **Source** : Données MEAE et AEBE au 08-02-23, présentation Cour des comptes
 <!-- /tableau -->
 
-Source : Données MEAE et AEBE au 08-02-23, présentation Cour des comptes
-
 <!-- tableau id=p071-t449 pages=71-73 -->
-3-Exécution par action et sous-action en hors titre 2
+- **Titre** : 3-Exécution par action et sous-action en hors titre 2
 
 | Mission AEE HT2 - Données AEBE au 08-02-23 › En € | Exécuté 2021 › AE | Exécuté 2021 › CP | Exécuté 2022 › AE | Exécuté 2022 › CP | Évolution exécution › AE | Évolution exécution › CP | Évolution exécution en % › AE | Évolution exécution en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1973,7 +1951,7 @@ Source : Données MEAE et AEBE au 08-02-23, présentation Cour des comptes
 | 07 Diplomatie économique et développement du tourisme | 33,62 | 33,62 | 48,90 | 48,90 | 15,28 | 15,28 | 45,5% | 45,5% |
 | TOTAL | 2 857,35 | 2 864,25 | 3 045,07 | 3 040,23 | 187,72 | 175,98 | 6,6% | 6,1% |
 
-Source : données MEAE, CDBE, présentation Cour des comptes
+- **Source** : données MEAE, CDBE, présentation Cour des comptes
 
 Source : données MEAE, AEBE au 08-02-2023, présentation Cour des comptes
 <!-- /tableau -->
@@ -1985,7 +1963,7 @@ Source : données MEAE, AEBE au 08-02-2023, présentation Cour des comptes
 <!-- entete-page: 74 COUR DES COMPTES -->
 
 <!-- tableau id=p074-t126 pages=74 -->
-4- Taux d’exécution des crédits disponibles
+- **Titre** : 4- Taux d’exécution des crédits disponibles
 
 | M€ | + | Gestion 2021 › Crédits disponibles | Gestion 2021 › Crédits consommés | Gestion 2021 › Taux de consommation | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1997,9 +1975,9 @@ Source : données MEAE, AEBE au 08-02-2023, présentation Cour des comptes
 | › | CP | 710,04 | 706,60 | 99,5% | 751,79 | 749,49 | 99,7% |
 | Total mission | AE | 2 959,63 | 2 857,35 | 96,5% | 3 144,10 | 3 045,07 | 96,9% |
 | › | CP | 2 941,39 | 2 864,25 | 97,4% | 3 111,86 | 3 040,23 | 97,7% |
-<!-- /tableau -->
 
-Source : données MEAE, CDBE, AEBE et LFEXE au 08-02-2023, présentation Cour
+- **Source** : données MEAE, CDBE, AEBE et LFEXE au 08-02-2023, présentation Cour
+<!-- /tableau -->
 
 <!-- p. 75 -->
 
@@ -2063,7 +2041,7 @@ M€) ;
 - la participation de tiers métropolitains aux dépenses de coopération militaire et de sécurité exposées par la France (0,05 M€) ;
 
 <!-- tableau id=p076-t308 pages=76 -->
-La liste des fonds de concours et attributions de produits figure ci-après :
+- **Titre** : La liste des fonds de concours et attributions de produits figure ci-après :
 
 | Programme | N° | Libellé FDC |  | Titre |  | Taux de restitution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2121,9 +2099,9 @@ ANNEXES
 |  | 2-3-00002 | la location d'établissements culturels et d'enseignements situés à l'étranger | HT2 | 100% |
 | › |  | Produit des recettes perçues au titre de |  |  |
 |  | 2-3-00585 | l'activité de la diplomatie culturelle et d'influence de la France à l'étranger (ex EAF) | HT2 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données Chorus et MEAE
+- **Source** : Cour des comptes, à partir des données Chorus et MEAE
+<!-- /tableau -->
 
 Le suivi de l’exécution en recettes et en dépenses donne lieu à des échanges réguliers entre la sous-direction du budget, la sous-direction de la comptabilité et les services prescripteurs pour vérifier l’exécution de ces crédits au regard des restitutions Chorus. Les différents exercices budgétaires sont l’occasion d’actualiser les prévisions de rattachement et d’exécution.
 
@@ -2161,10 +2139,8 @@ ANNEXES
 
 - 408 734 € ont été transférés du programme 232 (ministère de l’Intérieur) pour le financement des dépenses engagées par le ministère de l'Europe et des affaires étrangères pour l'organisation des élections présidentielle et législatives 2022 au titre des Français de l'étranger.
 
-###### Tableau n° 10 : transferts entrants (HT2) :
-
 <!-- tableau id=p079-t213 pages=79-80 -->
-Tableau n° 10 : transferts entrants (HT2) :
+- **Titre** : Tableau n° 10 : transferts entrants (HT2) :
 
 | Prog. sortant | Ministère | Prog. entrant | Objet | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2196,7 +2172,7 @@ Tableau n° 10 : transferts entrants (HT2) :
 | 176 | MININT | 185 | Contribution de la France à la 2ème conférence des donateurs de l'ALIPH | 91 780 | 91 780 |
 | Total transferts entrants HT2 |  |  |  | 19 224 965 | 19 693 490 |
 
-Source : Cour des comptes, à partir des données Chorus et MEAE
+- **Source** : Cour des comptes, à partir des données Chorus et MEAE
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -2208,10 +2184,8 @@ ANNEXES
 
 81
 
-###### Tableau n° 11 : transferts sortants ( HT2)
-
 <!-- tableau id=p081-t138 pages=81 -->
-Tableau n° 11 : transferts sortants  ( HT2)
+- **Titre** : Tableau n° 11 : transferts sortants  ( HT2)
 
 | Prog. sortant | Prog. entrant | Ministère | Objet | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2226,9 +2200,9 @@ Tableau n° 11 : transferts sortants  ( HT2)
 | P185 | P134 | MEFSIN | Tableau de bord du tourisme durable | 100 000 | 100 000 |
 | P105 | P178 | MINARM | Transfert au titre de la FEP pillier2 « Enveloppe UKR » | 29 191 343 | 29 191 343 |
 | Total transferts sortants |  |  |  | 35 885 605 | 35 885 605 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données Chorus et MEAE
+- **Source** : Cour des comptes, à partir des données Chorus et MEAE
+<!-- /tableau -->
 
 ###### Autre mouvements opérés en cours d’année :
 
@@ -2236,10 +2210,8 @@ Source : Cour des comptes, à partir des données Chorus et MEAE
 
 - arrêté du 6 décembre 2022 portant répartition de 9,2 M€ de crédits de titre 2 dont 719 K€ de crédits CAS « Pensions » en provenance du programme 551 à destination des programmes 151 et 185.
 
-###### Tableau n° 12 : crédits annulés et ouverts en LFR :
-
 <!-- tableau id=p081-t647 pages=81-82 -->
-Tableau n° 12 : crédits annulés et ouverts en LFR :
+- **Titre** : Tableau n° 12 : crédits annulés et ouverts en LFR :
 
 | Programme | Sources | AE ouvertes | CP ouverts | AE annulées | CP annulés |
 | --- | --- | --- | --- | --- | --- |
@@ -2270,10 +2242,8 @@ Source : MEAE
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-###### Annexe n° 7. contribution NUOI environnement 2020 – 2022
-
 <!-- tableau id=p084-t141 pages=84 -->
-Annexe n° 7. contribution NUOI environnement 2020 – 2022
+- **Titre** : Annexe n° 7. contribution NUOI environnement 2020 – 2022
 
 |  |  | LFI 2020 | Exécution 2020 (1) | LFI 2021 | PLF 2022 (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -2321,5 +2291,5 @@ ANNEXES
 | Total des contributions internationales inscrites sur le P.105 (hors OMP) |  | 413 950 664 € | 403 659 309 € | 423 977 299 € | 423 828 144 € |
 | › Part des dépenses environnement |  | 4,38% | 4,36% | 4,22% | 4,33% |
 
-(1) Données produites sous réserve de vérification des imputations dans le cadre des travaux sur le RAP
+- **Note** : (1) Données produites sous réserve de vérification des imputations dans le cadre des travaux sur le RAP
 <!-- /tableau -->

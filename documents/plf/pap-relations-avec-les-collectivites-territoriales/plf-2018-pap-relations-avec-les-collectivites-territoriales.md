@@ -123,7 +123,7 @@ En 2018, le Gouvernement décide de poursuivre le soutien apporté à l’invest
 ### ÉVOLUTION DES CRÉDITS POUR 2018-2020
 
 <!-- tableau id=p008-t663 pages=8 -->
-Plafonds de la mission (hors contribution de l’État au CAS pensions) (en millions d’euros)
+- **Titre** : Plafonds de la mission (hors contribution de l’État au CAS pensions) (en millions d’euros)
 
 |  | LFI 2017 au format 2018 (1) | PLF 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -135,10 +135,9 @@ Plafonds de la mission (hors contribution de l’État au CAS pensions) (en mill
 <!-- p. 9 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
-<!-- tableau id=p009-t152 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+<!-- tableau id=p009-t152 pages=9 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Unité** : (en millions d’euros)
 
 | Priorité / Action GPI |  | 2018 |
 | --- | --- | --- |
@@ -167,7 +166,7 @@ En termes de financement, des instruments budgétaires seront mobilisés via une
 ### OBJECTIF MRC.1 (P119.1) : Promouvoir les projets de développement local
 
 <!-- tableau id=p009-t686 pages=9 -->
-Indicateur P119.1.1 : Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25% et 35% (du point de vue du contribuable)
+- **Titre** : Indicateur P119.1.1 : Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25% et 35% (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -180,7 +179,7 @@ Indicateur P119.1.1 : Pourcentage de projets bénéficiant d'un taux de subventi
 ### OBJECTIF MRC.2 : Assurer la péréquation des ressources entre collectivités
 
 <!-- tableau id=p010-t164 pages=10 -->
-Indicateur MRC.2.1 : Volumes financiers relatifs consacrés à la péréquation verticale (du point de vue du citoyen)
+- **Titre** : Indicateur MRC.2.1 : Volumes financiers relatifs consacrés à la péréquation verticale (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -190,7 +189,7 @@ Indicateur MRC.2.1 : Volumes financiers relatifs consacrés à la péréquation 
 <!-- /tableau -->
 
 <!-- tableau id=p010-t309 pages=10 -->
-Indicateur MRC.2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale (du point de vue du citoyen)
+- **Titre** : Indicateur MRC.2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -267,7 +266,9 @@ Ainsi, le montant total de crédits du programme « Concours spécifiques et adm
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p014-t209 pages=14 unite="(en milliers d’euros)" -->
+<!-- tableau id=p014-t209 pages=14 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P119 – Concours financiers aux collectivités territoriales et à leurs groupements | 3 410 909 |  |  | 3 410 909 | 0 % |
@@ -358,7 +359,7 @@ Pour illustrer cet objectif, deux indicateurs ont été retenus :
 ### INDICATEUR 1.1 mission Pourcentage de projets bénéficiant d'un taux de subvention compris entre 25% et 35%
 
 <!-- tableau id=p017-t455 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -383,7 +384,7 @@ Il est proposé ici de fixer une cible légèrement inférieure à celle du pré
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p018-t171 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -411,10 +412,8 @@ Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inféri
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t260 pages=19 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -428,10 +427,8 @@ Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inféri
 | Total | 3 598 462 044 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t511 pages=19 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -450,10 +447,8 @@ Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inféri
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t259 pages=20 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -467,10 +462,8 @@ Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inféri
 | Total | 4 017 569 954 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t511 pages=20 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -487,10 +480,8 @@ Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inféri
 <!-- p. 21 -->
 <!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 21 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -508,10 +499,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. L'impact des dispositions fiscales de ce dernier sur les recettes 2018 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p022-t352 pages=22 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p022-t352 pages=22 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -528,10 +518,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p023-t224 pages=23 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -547,10 +535,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p023-t526 pages=23 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,20 +556,16 @@ Les mesures de transfert, d’un montant de 4,5 M€ en AE et en CP, corresponde
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p024-t191 pages=24 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 2 516 276 883 |  | 3 984 308 942 | 2 986 084 034 | 3 514 501 791 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p024-t315 pages=24 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -595,10 +577,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux | 3 410 909 207 | 1 225 475 705 | 734 540 688 | 1 742 038 235 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p024-t535 pages=24 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -621,7 +601,7 @@ Trois dotations d'investissement du programme 119, figurant dans l'action n° 1,
 En 2017 et 2018, le fonds exceptionnel de soutien aux régions (action n° 3, cf. infra) fait également l'objet d'une consommation pluriannuelle (la totalité des 450 M€ d'AE a été notifiée en 2017 mais il reste 250 M€ de CP à mandater en 2018).
 
 <!-- tableau id=p025-t214 pages=25 -->
-La couverture des engagements antérieurs et nouveaux en 2018 sera réalisée selon le rythme indiqué ci-dessous selon les échéanciers bâtis par la DGCL en fonction des historiques de consommation :
+- **Titre** : La couverture des engagements antérieurs et nouveaux en 2018 sera réalisée selon le rythme indiqué ci-dessous selon les échéanciers bâtis par la DGCL en fonction des historiques de consommation :
 
 | en € | + | Montants des engagements | Couverture des engagements › CP 2018 | Couverture des engagements › CP 2019 | Couverture des engagements › CP 2020 | Couverture des engagements › CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -645,10 +625,8 @@ La couverture des engagements antérieurs et nouveaux en 2018 sera réalisée se
 
 ACTION N° 01 51,6 %
 
-### Soutien aux projets des communes et groupements de communes
-
 <!-- tableau id=p026-t222 pages=26 -->
-Soutien aux projets des communes et groupements de communes
+- **Titre** : Soutien aux projets des communes et groupements de communes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -656,10 +634,8 @@ Soutien aux projets des communes et groupements de communes
 | Crédits de paiement |  | 1 417 727 153 | 1 417 727 153 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p026-t346 pages=26 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -730,10 +706,8 @@ L'article 102 de la LFR pour 2004 prévoit que les communes et groupements de co
 
 La dotation communale d’insularité créée par la loi de finances pour 2017 est stable pour 2018. Elle vise à prendre en compte, pour les « îles-communes » métropolitaines, les charges induites par l’insularité.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p028-t593 pages=28 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | Titre 2 | Hors Titre 2 | Total |
 | --- | --- | --- | --- |
@@ -748,10 +722,8 @@ Une part de la dotation de soutien à l’investissement local sera consacrée �
 
 ACTION N° 02 3,6 %
 
-### Dotation générale de décentralisation des communes
-
 <!-- tableau id=p029-t164 pages=29 -->
-Dotation générale de décentralisation des communes
+- **Titre** : Dotation générale de décentralisation des communes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -759,10 +731,8 @@ Dotation générale de décentralisation des communes
 | Crédits de paiement |  | 130 308 258 | 130 308 258 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t289 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -789,10 +759,8 @@ Ainsi, pour les communes, les transferts de compétences ont été compensés da
 
 ACTION N° 03 5,9 %
 
-### Soutien aux projets des départements et des régions
-
 <!-- tableau id=p029-t722 pages=29 -->
-Soutien aux projets des départements et des régions
+- **Titre** : Soutien aux projets des départements et des régions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -803,10 +771,8 @@ Soutien aux projets des départements et des régions
 <!-- p. 30 -->
 <!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t156 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -827,10 +793,8 @@ Le fonds exceptionnel de soutien aux régions, au Département de Mayotte et aux
 
 ACTION N° 04 7,4 %
 
-### Dotation générale de décentralisation des départements
-
 <!-- tableau id=p030-t608 pages=30 -->
-Dotation générale de décentralisation des départements
+- **Titre** : Dotation générale de décentralisation des départements
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -838,10 +802,8 @@ Dotation générale de décentralisation des départements
 | Crédits de paiement |  | 265 337 672 | 265 337 672 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t732 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -861,10 +823,8 @@ La DGD des départements prend également en compte les mouvements financiers r�
 
 ACTION N° 05 25,2 %
 
-### Dotation générale de décentralisation des régions
-
 <!-- tableau id=p031-t382 pages=31 -->
-Dotation générale de décentralisation des régions
+- **Titre** : Dotation générale de décentralisation des régions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -872,10 +832,8 @@ Dotation générale de décentralisation des régions
 | Crédits de paiement |  | 908 104 567 | 908 104 567 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t507 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -903,10 +861,8 @@ Elle comprend notamment :
 
 ACTION N° 06 6,3 %
 
-### Dotation générale de décentralisation concours particuliers
-
 <!-- tableau id=p032-t429 pages=32 -->
-Dotation générale de décentralisation concours particuliers
+- **Titre** : Dotation générale de décentralisation concours particuliers
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -914,10 +870,8 @@ Dotation générale de décentralisation concours particuliers
 | Crédits de paiement |  | 227 575 588 | 227 575 588 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t554 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -966,10 +920,8 @@ A partir de 2018, le montant est majoré de 0,02 M€ en raison d'un transfert d
 <!-- p. 34 -->
 <!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t156 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1029,7 +981,7 @@ Au 1er janvier 2016, le fonds de solidarité en faveur des collectivités territ
 ### INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p037-t412 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1053,10 +1005,8 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1066,10 +1016,8 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 | Total | 551 826 | 1 912 000 | 182 208 046 | 184 671 872 | 90 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t418 pages=38 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1084,10 +1032,8 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t255 pages=39 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1097,10 +1043,8 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 | Total | 551 826 | 1 912 000 | 286 879 633 | 289 343 459 | 90 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t418 pages=39 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1113,10 +1057,8 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 <!-- p. 40 -->
 <!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -1136,10 +1078,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t224 pages=41 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,20 +1094,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p042-t191 pages=42 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 314 188 709 |  | 491 518 420 | 452 193 950 | 353 513 179 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p042-t315 pages=42 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -1179,10 +1115,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux | 249 481 164 | 65 118 109 | 33 431 126 | 190 244 652 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p042-t535 pages=42 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -1198,10 +1132,8 @@ Sur le programme 122 la majorité des crédits sont en AE=CP. Ceci explique pour
 
 ACTION N° 01 22,7 %
 
-### Aides exceptionnelles aux collectivités territoriales
-
 <!-- tableau id=p043-t222 pages=43 -->
-Aides exceptionnelles aux collectivités territoriales
+- **Titre** : Aides exceptionnelles aux collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1232,10 +1164,8 @@ Le montant des autorisations d’engagement et des crédits de paiement ouverts 
 <!-- p. 44 -->
 <!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t156 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1246,10 +1176,8 @@ Le montant des autorisations d’engagement et des crédits de paiement ouverts 
 
 ACTION N° 02 1,3 %
 
-### Administration des relations avec les collectivités territoriales
-
 <!-- tableau id=p044-t300 pages=44 -->
-Administration des relations avec les collectivités territoriales
+- **Titre** : Administration des relations avec les collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1280,10 +1208,8 @@ La DGCL dispose de plusieurs outils informatiques structurants destinés à l’
 
 Il est à noter que le budget prévisionnel reflète la montée en gamme de l’application ACTES-BUDGETAIRES-ODM qui se trouve inscrite dans la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles promulguée le 29 janvier 2014, et permet ainsi de faire face à deux échéances majeures : la dématérialisation obligatoire des budgets pour les métropoles dans un délai de 3 ans (2017), et la dématérialisation obligatoire des budgets pour les collectivités de plus de 50 000 habitants dans un délai de 5 ans (2019).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t242 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1298,10 +1224,8 @@ Depuis le 1er janvier 2008, l’ensemble des effectifs de la DGCL figure sur le 
 
 ACTION N° 04 75,9 %
 
-### Dotations Outre-Mer
-
 <!-- tableau id=p045-t452 pages=45 -->
-Dotations Outre-Mer
+- **Titre** : Dotations Outre-Mer
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1336,10 +1260,8 @@ Cette DGC, inscrite sur le programme 122, a été dotée au 1er janvier 2010 à 
 
 Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Martin visent à compenser, d’une part, des transferts de charges opérés par la loi organique n° 2007-223 du 21 février 2007 non couverts par des transferts d’impôts et, d’autre part, les charges résultant de la généralisation à compter du 1er janvier 2011 du revenu de solidarité active (RSA) prévue par l’ordonnance n° 2010-686 du 24 juin 2010. Elle ne supporte aucune majoration au PLF 2018.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p046-t516 pages=46 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1390,7 +1312,7 @@ Le travail de répartition des dotations est l’une des missions fondamentales 
 ### INDICATEUR 1.1 Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p049-t414 pages=49 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1412,7 +1334,7 @@ La prévision pour 2018 reste stable et correspond à la cible fixée pour 2017 
 ### INDICATEUR 1.2 Dates de communication des dotations
 
 <!-- tableau id=p049-t702 pages=49 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1521,7 +1443,7 @@ Il s’agit de veiller à ce que les groupements à fiscalité propre soient eff
 ### INDICATEUR 3.1 Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 
 <!-- tableau id=p052-t492 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1546,7 +1468,7 @@ La progression de cet indicateur pour les communautés de communes indique la mo
 ### INDICATEUR 3.2 Rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI
 
 <!-- tableau id=p053-t195 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP | 2017 Prévision actualisée | 2018 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1604,9 +1526,8 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 | PSR Guyane |  |  |  | 18 | 18 |
 | TOTAL Prélèvements sur recettes | 44 374 | 44 245 | -6% | -3 918 | 40 327 |
 
-* Le PSR « Compensation d’exonérations relatives à la fiscalité locale » est issu de la fusion de la part réduction pour création d’établissement (RCE) de l’ancien PSR « Dotation de compensation de la taxe professionnelle » et du PSR « Compensation d’exonérations relatives à la fiscalité locale »
-
-** Le PSR “DUCSTP” est issu de la fusion de la part hors RCE de l’ancien PSR « Dotation de compensation de la taxe professionnelle » et du PSR « Compensation d’exonération au titre de la réduction de la fraction de recettes prises en compte dans les bases de la taxe professionnelle des titulaires de bénéfices non commerciaux ».
+- **Note** : * Le PSR « Compensation d’exonérations relatives à la fiscalité locale » est issu de la fusion de la part réduction pour création d’établissement (RCE) de l’ancien PSR « Dotation de compensation de la taxe professionnelle » et du PSR « Compensation d’exonérations relatives à la fiscalité locale »
+- **Note** : ** Le PSR “DUCSTP” est issu de la fusion de la part hors RCE de l’ancien PSR « Dotation de compensation de la taxe professionnelle » et du PSR « Compensation d’exonération au titre de la réduction de la fraction de recettes prises en compte dans les bases de la taxe professionnelle des titulaires de bénéfices non commerciaux ».
 <!-- /tableau -->
 
 <!-- p. 57 -->

@@ -123,7 +123,6 @@ Organisation : Céline MARTIN.
 Le rapport n’est rendu possible que par la qualité de la collaboration apportée par l’ensemble des régimes de Sécurité sociale et des fonds dont les comptes sont présentés. Il a bénéficié d’importants échanges avec les directions du ministère des solidarités et de la santé et du ministère de l’action et des comptes publics ainsi qu’avec les services et les agents comptables des caisses nationales de sécurité sociale et du FSV.
 
 <!-- p. 3 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 3 -->
 
 ## Table des matières
 
@@ -174,7 +173,6 @@ Le rapport n’est rendu possible que par la qualité de la collaboration apport
 
 <!-- p. 4 -->
 <!-- entete-page: Table des matières -->
-<!-- pied-page: 4 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 <!-- sommaire -->
   - 5.6 Régime spécial des agents de la SNCF — p. 210
@@ -258,7 +256,7 @@ Le tableau ci-après présente les soldes annexés à la loi de financement de l
 ###### Soldes par branches du régime général, des régimes de base et du FSV
 
 <!-- tableau id=p006-t615 pages=6 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | 2020 | 2021 (p) › CCSS | 2021 (p) › LFSS | 2021 (p) › Révisions LFSS - CCSS › Total | 2021 (p) › Révisions LFSS - CCSS › dont ajustement hyp. macro | 2021 (p) › Révisions LFSS - CCSS › dont mesures | 2022 (p) › CCSS | 2022 (p) › LFSS | 2022 (p) › Révisions LFSS - CCSS › Total | 2022 (p) › Révisions LFSS - CCSS › dont ajustement hyp. macro | 2022 (p) › Révisions LFSS - CCSS › dont mesures |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -272,9 +270,9 @@ en milliards d’euros
 | RG+FSV | -38,7 | -34,5 | -33,5 | 1,0 | 2,2 | -1,2 | -21,4 | -20,4 | 1,0 | 2,1 | -1,0 |
 | Régimes de base Régimes de base et FSV | -37,3 | -32,4 | -31,2 | 1,1 1,0 | 2,3 | -1,2 | -20,6 | -19,7 | 0,9 0,7 | 2,2 | -1,3 -1,4 |
 |  | -39,7 | -34,8 | -33,7 |  | 2,2 | -1,2 | -22,1 | -21,4 |  | 2,1 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 [^6]: 6 • Les Comptes de la Sécurité Sociale - septembre 2021
 
@@ -314,7 +312,6 @@ Les Comptes de la Sécurité Sociale - septembre 2021 • 7
 # SYNTHESE
 
 <!-- p. 10 -->
-<!-- pied-page: 10 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### Synthèse
 
@@ -338,12 +335,9 @@ En revanche, le Haut Conseil « juge les prévisions d’emploi et de masse sala
 
 <!-- p. 11 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 11 -->
-
-###### Tableau 1 ● Principales hypothèses macro-économiques du PLFSS
 
 <!-- tableau id=p011-t068 pages=11 -->
-Tableau 1 ● Principales hypothèses macro-économiques du PLFSS
+- **Titre** : Tableau 1 ● Principales hypothèses macro-économiques du PLFSS
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 (p) | 2022 (t) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -363,16 +357,16 @@ Tableau 1 ● Principales hypothèses macro-économiques du PLFSS
 | › Prix hors tabac | 1,0% | 1,6% | 0,9% | 0,2% | 1,4% | 1,5% |
 | › Revalorisation de la BMAF en moyenne annuelle | 0,3% | 0,8% | 0,5% | 0,3% | 0,2% | 1,2% |
 | Revalorisation des pensions en moyenne annuelle | 0,2% | 0,6% | 0,3% | 1,0% | 0,4% | 1,1% |
-<!-- /tableau -->
 
-Note : La prime exceptionnelle de pouvoir d'achat en faveur des salariés gagnant moins de trois fois le Smic, instaurée en 2019 et reconduite en 2020 et 2021, est exonérée d'impôt et de cotisations sociales. Non prise en compte dans la masse salariale soumise à cotisations, elle explique les différences d’évolution en 2019 et 2022 avec la masse salariale y compris primes exceptionnelles.
+- **Note** : La prime exceptionnelle de pouvoir d'achat en faveur des salariés gagnant moins de trois fois le Smic, instaurée en 2019 et reconduite en 2020 et 2021, est exonérée d'impôt et de cotisations sociales. Non prise en compte dans la masse salariale soumise à cotisations, elle explique les différences d’évolution en 2019 et 2022 avec la masse salariale y compris primes exceptionnelles.
+<!-- /tableau -->
 
 Comme chaque année, pour illustrer les aléas susceptibles d’affecter les perspectives financières de la sécurité sociale, le tableau ci-dessous rappelle la sensibilité des résultats aux hypothèses de masse salariale et d’inflation ainsi que les effets d’une variation d’un point des dépenses de l’ONDAM et de la TVA.
 
 ###### Tableau 2 ● Sensibilité des résultats aux hypothèses de prévision
 
 <!-- tableau id=p011-t384 pages=11 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | CNAM maladie | CNAM AT-MP | CNAV | CNAF | CNSA | Régime général |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -380,9 +374,9 @@ En millions d’euros
 | Dépenses maladie : impact d’une hausse de 1 % dans le champ de l’ONDAM | 2 050 | 50 |  |  | 260 | 2 360 |
 | Inflation : impact (en année pleine) d’une hausse de 1 point du taux d'inflation sur la revalorisation légale des prestations | 60 | 30 | 1 200 | 210 | 20 | 1 520 |
 | Consommation : impact d'une hausse de 1 % de la TVA | 430 |  |  |  |  | 430 |
-<!-- /tableau -->
 
-Source : DSS/SD6/6A
+- **Source** : DSS/SD6/6A
+<!-- /tableau -->
 
 #### En 2021, vers un déficit de la sécurité sociale toujours très élevé, bien que revu à la baisse
 
@@ -391,7 +385,7 @@ Le déficit des régimes de base et du FSV atteindrait 34,8 Md€ en 2021, sur l
 ###### Tableau 3 ● Solde des régimes de base et du FSV de 2018 à 2022
 
 <!-- tableau id=p011-t651 pages=11 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | 2018 | 2019 | 2020 | 2021 (p) | 2022 (t) |
 | --- | --- | --- | --- | --- | --- |
@@ -410,14 +404,13 @@ Le déficit estimé pour 2021 (-34,8 Md€) resterait encore supérieur à celui
 
 <!-- p. 12 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 12 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ###### Graphique 1 ● Évolution du solde des régimes de base de sécurité sociale et du FSV (2002-2022) avant mesures nouvelles du PLFSS pour 2022
 
 0 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 (p)
 
 <!-- tableau id=p012-t106 pages=12 -->
-2022 (t) En milliards d'euros
+- **Titre** : 2022 (t) En milliards d'euros
 
 |  |
 | --- |
@@ -452,7 +445,7 @@ Le déficit prévisionnel du régime général et du FSV s’élèverait à -34,
 ###### Tableau 4 ● Soldes par branches du régime général et du FSV de 2018 à 2022
 
 <!-- tableau id=p012-t500 pages=12 -->
-en milliards d'euros
+- **Titre** : en milliards d'euros
 
 |  | 2018 | 2019 | 2020 | 2021(p) | 2022(t) |
 | --- | --- | --- | --- | --- | --- |
@@ -473,14 +466,13 @@ Source DSS
 
 <!-- p. 13 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 13 -->
 
 ###### Graphique 2 ● Évolution des soldes du régime général de sécurité sociale 2000-2022
 
 15 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 (p)
 
 <!-- tableau id=p013-t093 pages=13 -->
-2022 (t)
+- **Titre** : 2022 (t)
 
 |  |  |
 | --- | --- |
@@ -507,10 +499,8 @@ Alors que la loi de financement pour 2021 a prévu un déficit de -35,8 Md€ en
 
 Avec la révision des hypothèses économiques associées aux projets de lois financières pour 2022 dans le sens d’une reprise plus marquée de l’activité économique, la prévision de déficit pour 2021 s’élève désormais à -34,5 Md€ (RG+FSV). Cette amélioration de 3,8 Md€ des estimations de solde par rapport à celle de juin dernier se décompose en une amélioration des perspectives de recettes de 6,3 Md€ et des dépenses supplémentaires à hauteur de 2,5 Md€.
 
-###### Tableau 5 ● Écart entre la prévision de solde RG+FSV pour 2021 de la CCSS de juin 2021 et la prévision actualisée de la CCSS de septembre 2021 (en Md€)
-
 <!-- tableau id=p013-t506 pages=13 -->
-Tableau 5 ● Écart entre la prévision de solde RG+FSV pour 2021 de la CCSS de juin 2021 et la prévision actualisée de la CCSS de septembre 2021 (en Md€)
+- **Titre** : Tableau 5 ● Écart entre la prévision de solde RG+FSV pour 2021 de la CCSS de juin 2021 et la prévision actualisée de la CCSS de septembre 2021 (en Md€)
 
 |  | 2021 |
 | --- | --- |
@@ -529,7 +519,6 @@ L’amélioration des estimations de recettes (+6,3 Md€) repose pour l’essen
 
 <!-- p. 14 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 14 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 À l’inverse, la réévaluation des dépenses détériorerait le solde (-2,5 Md€), principalement du fait de l’évolution des prestations couvertes par l’ONDAM (+2 Md€), en raison des dépenses exceptionnelles liées à la crise sanitaire (+1,4 Md€) mais aussi de la dynamique des soins de ville. Par ailleurs, le rebond de la masse salariale améliore la capacité contributive de la branche vieillesse au titre de la compensation démographique, conduisant à une réévaluation à la hausse des transferts à ce titre (0,6 Md€).
 
@@ -537,10 +526,8 @@ L’amélioration des estimations de recettes (+6,3 Md€) repose pour l’essen
 
 Les régimes de base autres que le régime général seraient au total dans une situation proche de l’équilibre en 2021, à l’exception de la caisse nationale de retraite des agents des collectivités locales (CNRACL) qui resterait à un niveau de déficit élevé (-1,0 Md€), après avoir atteint -1,5 Md€ en 2020.
 
-###### Tableau 6 ●Principaux régimes de base autres que le régime général 2018-2022
-
 <!-- tableau id=p014-t314 pages=14 -->
-Tableau 6 ●Principaux régimes de base autres que le régime général 2018-2022
+- **Titre** : Tableau 6 ●Principaux régimes de base autres que le régime général 2018-2022
 
 |  | 2018 | 2019 | 2020 | 2021 (p) | 2022 (t) |
 | --- | --- | --- | --- | --- | --- |
@@ -571,12 +558,11 @@ Le tableau suivant retrace ces évolutions compte tenu des modifications de pér
 
 <!-- p. 15 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 15 -->
 
 ###### Tableau 7 ● Croissance des produits nets et charges nettes du régime général (2012-2022)
 
 <!-- tableau id=p015-t078 pages=15 -->
-en %
+- **Titre** : en %
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016* | 2017** | 2018*** | 2019 | 2020 | 2021(p)**** | 2022(t) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -584,11 +570,9 @@ en %
 | › Produits nets | 4,4% | 3,1% | 3,2% | 1,9% | 0,9% | 3,0% | 3,1% | 2,0% | -2,7% | 6,6% | 3,7% |
 | › Ecart | 1,5% | 0,4% | 1,0% | 0,9% | 0,8% | 0,6% | 0,7% | -0,2% | -8,9% | 1,7% | 3,0% |
 
-** Evolution 2017 par rapport au 2016 champ PUMa
-
-*** Evolution 2018 par rapport au 2017 pro forma (intégration du RSI)
-
-**** Evolution 2021 à périmètre 2021 (yc CNSA)
+- **Note** : ** Evolution 2017 par rapport au 2016 champ PUMa
+- **Note** : *** Evolution 2018 par rapport au 2017 pro forma (intégration du RSI)
+- **Note** : **** Evolution 2021 à périmètre 2021 (yc CNSA)
 <!-- /tableau -->
 
 ##### Les autres régimes de base
@@ -599,10 +583,8 @@ Avant mesures nouvelles, les autres régimes de base seraient encore globalement
 
 En 2020, les recettes affectées aux régimes obligatoires de base et au FSV se sont élevées à 497,2 Md€, en baisse de 2,1% après une progression de 1,9% en 2019. Les pertes d’emplois du fait de la crise et la très forte augmentation du recours à l’activité partielle ont fait chuter la masse salariale du secteur privé (-5,7%), expliquant 2,2 points de la baisse des recettes du fait de la part prépondérante des revenus d’activité dans leur assiette (64%). Ainsi, les cotisations sociales ont diminué de 4,6%, en lien notamment avec les reports de paiement décidés pour les travailleurs indépendants pour les aider à faire face à la chute brutale d’activité (coût de 5,0 Md€ pour l’ensemble des régimes de base) et avec les exonérations et aides au paiement exceptionnelles de prélèvements sociaux (2,9 Md€ pour les régimes de base), sans effet toutefois sur le solde de la sécurité sociale grâce à la compensation de l’Etat. En sens inverse, les allègements généraux ont moins pesé sur la dynamique des recettes avec la diminution de la masse salariale, atténuant ainsi la baisse des cotisations. La forte contraction des recettes de CSG dans leur ensemble (-3,5%), principalement du fait de la CSG sur les revenus d’activité et les revenus du capital en lien avec la crise, s’est toutefois révélée inférieure à celle de la masse salariale en raison de la nette progression de la CSG prélevée sur les revenus de remplacement avec le recours accru à l’activité partielle et l’explosion des indemnités journalières. Les impôts et taxes ont continué de progresser (+1,4%), avec les mesures nouvelles (hausse des droits sur le tabac, contribution exceptionnelle à la charge des organismes complémentaires) et le calcul de certaines assiettes sur l’année 2019. La très forte hausse des charges pour non-recouvrement (+5,8 Md€) s’explique par l’enregistrement de provisions pour risque de non-recouvrement de créances découlant de la crise et des remises partielles de dette sociale aux petites entreprises les plus touchées. Les transferts ont augmenté fortement avec le versement du FRR à la CNAV de la soulte des industries électriques et gazières dont il avait la gestion (5 Md€).
 
-###### Tableau 8 ● Composition des recettes des régimes de base et du FSV (2018-2022)
-
 <!-- tableau id=p015-t594 pages=15 -->
-Tableau 8 ● Composition des recettes des régimes de base et du FSV (2018-2022)
+- **Titre** : Tableau 8 ● Composition des recettes des régimes de base et du FSV (2018-2022)
 
 | ROBSS+FSV |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -615,7 +597,6 @@ Tableau 8 ● Composition des recettes des régimes de base et du FSV (2018-2022
 
 <!-- p. 16 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 16 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 En 2021, la reprise économique conduirait à un net rebond des produits (+5,4% à périmètre constant, +6,5% avec l’intégration de la CNSA aux régimes de base). La progression estimée de la masse salariale du secteur privé (+6,2%) contribuerait pour 2,4 points à la hausse des recettes. Elle bénéficierait des effets des revalorisations salariales dans les établissements privés dans le cadre du Ségur de la santé (+0,8 Md€) mais serait freinée par la hausse des allègements généraux, avec le repli de l’activité partielle, qui a davantage concerné les salariés rémunérés à un niveau proche du Smic. La reconduction des exonérations et des aides au paiement exceptionnelles accordées aux employeurs et aux travailleurs indépendants (3,9 Md€) serait neutre sur l’évolution des recettes et sur le solde, du fait de leur compensation par l’Etat. La régularisation des reports de cotisations applicables aux indépendants (4,1 Md€) et un retour du budget européen dans le cadre du plan de relance, sous forme d’un versement de l’Etat (0,8 M€) en faveur des investissements hospitaliers prévus par le Ségur de la santé, permettraient de neutraliser l’essentiel du contrecoup de l’affectation de la soulte IEG à la CNAV en 2020. Les autres assiettes contribueraient pour 3,1 points à l’augmentation des recettes. La TVA, qui correspond à 40% du total des recettes fiscales affectées à la sécurité sociale, progresserait nettement avec la reprise de la consommation (+4,5 Md€ ; +12,3% hors mesure d’ajustement de sa quote-part). Les revalorisations salariales dans les établissements publics décidées dans le cadre du Ségur de la santé conduiraient à 1,9 Md€ de prélèvements sociaux supplémentaires. La création de la nouvelle branche autonomie contribuerait à la progression des recettes à hauteur de 1,0 point, avec l’intégration aux régimes de base des recettes de la CSA (2,1 Md€), de la CASA (0,8 Md€) et d’une part de CSG activité (2,3 Md€).
 
@@ -625,10 +606,8 @@ En 2022, la poursuite de la reprise de l’activité porterait les recettes à 5
 
 Les dépenses de l’ensemble des régimes de base (ROBSS) et du FSV ont progressé de 5,3% en 2020 en raison des dépenses exceptionnelles liées à la crise. En 2021, un effet de périmètre vient s’ajouter à l’effet de la crise et aux dépenses nouvelles avec la création de la branche autonomie, augmentant de 5,4 Md€ le total des dépenses. Il progresserait de 5,0% en 2021 à périmètre courant, et de 4,0% à périmètre constant. En 2022, les dépenses atteindraient 569,5 Md€ (+1,0%), ralenties par la baisse des dépenses exceptionnelles à la crise sanitaire.
 
-###### Tableau 9 ● Répartition des charges nettes de l’ensemble des régimes de base et du FSV par type en millions d’euros
-
 <!-- tableau id=p016-t545 pages=16 -->
-Tableau 9 ● Répartition des charges nettes de l’ensemble des régimes de base et du FSV par type en millions d’euros
+- **Titre** : Tableau 9 ● Répartition des charges nettes de l’ensemble des régimes de base et du FSV par type en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -654,7 +633,6 @@ En 2020, les prestations légales ont progressé de 4,7% après 1,9% en 2019, le
 
 <!-- p. 17 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 17 -->
 
 En 2021, les dépenses totales continueraient de croître fortement, de 5,0% à périmètre courant et de 4,0% à périmètre constant hors prise en compte des effets de la création de la branche autonomie. Les mesures prévues dans le cadre du Ségur de la santé et les dépenses liées à la crise sanitaire contribueraient à porter le total des dépenses à 564,1 Md€. Les prestations vieillesse ralentiraient (+1,7% après +2,2%) en raison d’une moindre revalorisation des pensions de retraite.
 
@@ -694,7 +672,6 @@ Sous l’effet de l’accélération de la circulation des virus (troisième vag
 
 <!-- p. 18 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 18 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 La commission des comptes de septembre 2021 ajoute 2,0 Md€ de risque de dépassement, soit un total de 11,6 Md€, portant le total des dépenses relevant de l’ONDAM à 237,0 Md€. Ces dépassements concernent à hauteur de 1,6 Md€ les dépenses exceptionnelles, dont 1,3 Md€ de surcoûts au titre des dépenses de dépistage et 0,1 Md€ pour la poursuite de la campagne de vaccination. Ils portent aussi sur de nouvelles dépenses de soins de ville hors crise (+0,8 Md€), principalement sur les produits de santé et les indemnités journalières.
 
@@ -722,7 +699,6 @@ Au total, le dépassement de 11,6 Md€ par rapport à la LFSS se répartirait d
 
 <!-- p. 19 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 19 -->
 
 ###### Graphique 3 ● Evolution dans le champ de l’ONDAM depuis 2004
 
@@ -738,7 +714,6 @@ Enfin, comme évoqué dans l’avertissement de cette synthèse, cette projectio
 
 <!-- p. 20 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 20 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Les prestations de retraite
 
@@ -766,16 +741,13 @@ En 2020, partant d’une situation proche de l’équilibre en 2019 (-1,7 Md€)
 
 <!-- p. 21 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 21 -->
 
 En 2021, le déficit des régimes de base et du FSV resterait très élevé (-34,8 Md€) mais en amélioration de 5,0 Md€ grâce au rebond des produits (+6,5%), du fait de la reprise économique, et à une progression des dépenses toujours élevée, en lien avec les développements de la crise sanitaire, mais à rythme inférieur à celui des produits (+5,0%).
 
 Pour 2022, avant toute mesure nouvelle, le compte tendanciel retrace les effets de la poursuite du rebond de l’activité et d’un niveau de mesures exceptionnelles de gestion de crise nettement moindre qu’en 2021. Le déficit tendanciel s’élèverait à -22,1 Md€. La progression attendue des recettes (+3,4%), en lien avec la reprise économique et l’augmentation de la masse salariale, expliquerait largement cette réduction du déficit. La faible progression des dépenses (+1,0%) y contribuerait avec une provision pour dépenses exceptionnelles de gestion de crise nettement inférieure à celles des deux années précédentes sous l’hypothèse d’un retour à la normale de l’activité des offreurs de soins.
 
-###### Tableau 11 ● Charges et produits de l’ensemble des régimes de base et du FSV (2018-2022)
-
 <!-- tableau id=p021-t292 pages=21 -->
-Tableau 11 ● Charges et produits de l’ensemble des régimes de base et du FSV (2018-2022)
+- **Titre** : Tableau 11 ● Charges et produits de l’ensemble des régimes de base et du FSV (2018-2022)
 
 |  |  |  |  |  |  | en mil | liard d'euros |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -817,7 +789,6 @@ Les dépenses du champ de l’ONDAM ont dépassé de 13,8 Md€ l’objectif vot
 
 <!-- p. 22 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 22 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 l’achat de masques, d’équipements de protection et autres matériels pour les établissements de santé. La dotation au FIR a aussi été augmentée de 0,3 Md€ pour couvrir des dépenses supplémentaires consacrées à la lutte contre la pandémie.
 
@@ -853,7 +824,6 @@ En 2021, le déficit de la CNAM se redresserait légèrement mais demeurerait à
 
 <!-- p. 23 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 23 -->
 
 En effet, les charges de la branche maladie resteraient affectées par des dépenses très importantes liées directement à la lutte contre l’épidémie de Covid-19 et à la montée en charge des mesures pérennes du Ségur de la santé.
 
@@ -867,19 +837,16 @@ Les produits de la branche maladie sont fortement affectés par le transfert de 
 
 <!-- p. 24 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 24 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
-
-###### Tableau 12 ● Charges et produits de la branche maladie du régime général (2019-2022) en millions d’euros
 
 <!-- tableau id=p024-t097 pages=24 -->
-Tableau 12 ● Charges et produits de la branche maladie du régime général (2019-2022) en millions d’euros
+- **Titre** : Tableau 12 ● Charges et produits de la branche maladie du régime général (2019-2022) en millions d’euros
 
 | Charges nettes › Prestations sociales Prestations entrant dans le champ de l'ONDAM Prestations hors ONDAM Transferts Transferts vers les régimes de base Fonds ONDAM Autres transferts (CMU, Soins urgents) Charges de gestion courante Autres charges nettes Produits nets › Cotisations, impôts et taxes nets Cotisations sociales brutes Cotisations prises en charge par l'Etat CSG brute Impôts, taxes et autres contributions sociales bruts Charges nettes liées au non recouvrement Transferts nets Transferts des régimes de base Autres transferts Autres produits nets | 2019 216 648 › 202 838 189 843 12 995 7 043 925 6 056 62 6 393 374 215 182 › 207 209 73 241 2 239 71 795 60 512 -578 2 876 1 368 1 508 5 097 | 2020 238 757 › 219 863 206 679 13 184 12 260 881 11 380 0 6 308 325 208 317 › 198 707 69 017 2 678 69 165 60 884 -3 036 2 883 1 269 1 614 6 727 | % 10,2 › 8,4 8,9 1,5 ++ -4,8 ++ ---1,3 -13,0 -3,2 › -4,1 -5,8 19,6 -3,7 0,6 ++ 0,2 -7,3 7,0 32,0 | 2021(p) 230 719 › 208 759 196 808 11 951 15 175 2 185 12 980 10 6 447 338 201 367 › 190 944 73 844 2 957 47 401 67 384 -643 3 111 1 727 1 384 7 312 | % -3,4 › -5,1 -4,8 -9,4 23,8 ++ 14,1 ++ 2,2 4,0 -3,3 › -3,9 7,0 10,4 -31,5 10,7 --7,9 36,1 -14,2 8,7 | 2022(t) % 228 580 -0,9 › 208 159 -0,3 195 727 -0,5 12 433 4,0 13 697 -9,7 2 257 3,3 11 422 -12,0 18 ++ 6 379 -1,0 344 1,7 207 745 3,2 › 197 212 3,3 77 438 4,9 2 319 -21,6 49 015 3,4 69 115 2,6 -675 5,0 3 115 0,1 1 658 -4,0 1 457 5,2 7 418 1,5 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Résultat net | -1 466 | -30 440 |  | -29 353 |  | -20 835 |
-<!-- /tableau -->
 
-Source : DSS/SD EPF/6A.
+- **Source** : DSS/SD EPF/6A.
+<!-- /tableau -->
 
 En 2022, avant mesures nouvelles de la LFSS, le solde de la CNAM se redresserait nettement et atteindrait -20,8 Md€. Du fait du contexte de crise sanitaire, cette prévision intègre exceptionnellement une provision au titre des dépenses liées la lutte contre la Covid-19, à hauteur de 4,9 Md€, qui correspond au montant qui sera inscrit en PLFSS 2022, intégrant notamment des achats de vaccins déjà décidés et la poursuite de la campagne vaccinale (cf. fiche 2.2). Cette prévision repose sur une révision du partage entre tendanciel et mesures nouvelles, à la suite des récents travaux du Haut conseil pour l’avenir de l’assurance maladie (cf. encadré de la fiche 2.2). Elle n’intègre pas les mesures nouvelles de régulation de l’ONDAM, ni les mesures nouvelles de dépenses postérieures au Ségur de la santé qui trouveront leur traduction dans le PLFSS pour 2022. La prévision repose par ailleurs sur l’hypothèse d’un retour à une tendance normale d’activité des offreurs de soins, en ville comme en établissements sanitaires et médico-sociaux.
 
@@ -893,7 +860,6 @@ En 2020, la branche a été en déficit (-0,2 Md€), situation qu’elle n’av
 
 <!-- p. 25 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 25 -->
 
 La baisse d’activité, en particulier lors du premier confinement, et le recours massif au télétravail ont eu également pour effet de réduire le nombre d’accidents d’origine professionnelle, se traduisant par un net ralentissement des dépenses (+0,3% après +1,6% en 2019). Les prestations sociales dans le champ de l’ONDAM ont vu leur croissance limitée à 2,3% en 2020 après 7,0% en 2019. Les prestations en nature au titre des soins de ville se sont fortement contractées (-9,2%) et les indemnités journalières ont fortement ralenti (+3,2% après +9,7% en 2019). En revanche, les financements des soins en établissements ont crû de 9,5% en raison de la mise en œuvre des premières revalorisations salariales prévues dans le cadre du Ségur de la santé. Les prestations hors ONDAM ont diminué de 2,4%, la montée en charge des dépenses au titre du compte professionnel de prévention (C2P) ne compensant pas la diminution des dépenses au titre des rentes d’incapacité permanente (-2,0%) découlant de la baisse des effectifs de bénéficiaires. Les transferts à la charge de la branche poursuivent leur baisse structurelle (-1,5%), avec un nouveau recul des départs anticipés en retraite au titre de l’amiante.
 
@@ -913,12 +879,9 @@ Les charges de gestion courante seraient en hausse (+4,5%), en raison des coûts
 
 <!-- p. 26 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 26 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
-
-###### Tableau 13 ● Évolution des charges et des produits nets de la CNAM-AT (2019-2022) en millions d’euros
 
 <!-- tableau id=p026-t087 pages=26 -->
-Tableau 13 ● Évolution des charges et des produits nets de la CNAM-AT (2019-2022) en millions d’euros
+- **Titre** : Tableau 13 ● Évolution des charges et des produits nets de la CNAM-AT (2019-2022) en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -928,9 +891,9 @@ Tableau 13 ● Évolution des charges et des produits nets de la CNAM-AT (2019-2
 | Produits nets | 13 214 | 12 052 -8,8 | 13 118 8,8 | 14 045 7,1 |
 | Cotisations, impôts, et produits affectés nets Cotisations sociales brutes (yc PEC Etat) Charges liées au non-recouvrement Autres produits nets | 12 737 12 963 -226 477 | 11 679 -8,3 12 097 -6,7 -419 ++ 373 -21,8 | 12 734 9,0 12 992 7,4 -258 -38,5 384 2,8 | 13 661 7,3 13 836 6,5 -176 -31,8 384 0,0 |
 | Résultat net | 975 | -222 | 587 | 1 431 |
-<!-- /tableau -->
 
-Source : DSS/SD EPF/6A
+- **Source** : DSS/SD EPF/6A
+<!-- /tableau -->
 
 En 2022, le solde de la branche poursuivrait son amélioration en s’établissant à 1,4 Md€ ; les produits seraient à nouveau dynamiques (+7,1%) et les dépenses atones (+0,7%). Les cotisations seraient tirées par la croissance de la masse salariale du privé (+6,6%), et dépasseraient leur niveau d’avant-crise. Avant mesures nouvelles du PLFSS, les prestations relevant du champ de l’ONDAM seraient en hausse de 4,1%, portées par le dynamisme des indemnités journalières. A l’inverse, les prestations hors ONDAM seraient stables (+0,3%), avec les rentes pour incapacité permanente en légère hausse (+0,9%) et les autres prestations légales hors ONDAM, principalement en lien avec l’amiante, qui poursuivraient leur baisse tendancielle (-9,5%).
 
@@ -946,7 +909,6 @@ Les dépenses de la CNAV et du FSV ont progressé de 1,8% en 2020. Si les presta
 
 <!-- p. 27 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 27 -->
 
 ###### Graphique 6 ● Evolution du solde de la branche retraite du régime général et du FSV (2005-2022)
 
@@ -986,14 +948,11 @@ Les prestations seraient plus dynamiques qu’en 2021 (+2,8% après +2,0%), en r
 
 <!-- p. 28 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 28 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les produits (+4,3%) seraient plus dynamiques que les dépenses (+2,8%). Les cotisations sociales augmenteraient de 5,5%, tirées par la croissance de la masse salariale du secteur privé (+6,6%), tandis que la CSG progresserait également fortement (+4,2%).
 
-###### Tableau 14 ● Charges et produits de la branche retraite du régime général et du FSV (2019-2022)
-
 <!-- tableau id=p028-t116 pages=28 -->
-Tableau 14 ● Charges et produits de la branche retraite du régime général et du FSV (2019-2022)
+- **Titre** : Tableau 14 ● Charges et produits de la branche retraite du régime général et du FSV (2019-2022)
 
 |  | 2019 | 2020 | % | 2021 (p) | % | 2022 (p) % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1003,7 +962,7 @@ Tableau 14 ● Charges et produits de la branche retraite du régime général e
 | Contributions, impôts et taxes nets Cotisations sociales (dont prises en charge par l’État) CSG brute sur revenus de remplacement sur revenus du capital sur autres revenus, majorations et pénalités Impôts, taxes et contributions sociales Charges liées au non-recouvrement Transferts nets Autres produits nets | 123 637 91 267 17 402 4 929 12 476 -2 15 715 -748 11 916 332 | 117 906 -4,6 86 424 -5,3 16 863 -3,1 5 119 3,9 11 745 -5,9 -1 --17 665 12,4 -3 047 ++ 16 895 41,8 1,0 335 |  | 127 002 7,7 92 778 7,4 17 334 2,8 7 847 53,3 9 487 -19,2 0 --17 628 -0,2 -738 ++ 11 918 -29,5 -1,2 331 |  | 133 213 4,9 97 920 5,5 18 059 4,2 8 109 3,3 9 950 4,9 0 --17 966 1,9 -732 -0,7 11 661 -2,2 0,2 332 |
 | Résultat net | -2 961 | -6 189 |  | -6 078 |  | -4 165 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ##### La branche famille, un retour aux excédents dès 2021
@@ -1020,7 +979,6 @@ Les produits ont connu une nette baisse (-6,3%). Les cotisations sociales et la 
 
 <!-- p. 29 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 29 -->
 
 des allocations d’activité partielle et des indemnités journalières. Les cotisations prises en charge par l’Etat ont bondi (+28,2%) en raison des exonérations exceptionnelles mises en place au bénéfice des employeurs pour faire face à la crise économique, financées par l’Etat.
 
@@ -1064,16 +1022,13 @@ En 2022, avant mesures nouvelles du PLFSS, l’excédent de la CNAF s’établir
 
 <!-- p. 30 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 30 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 La croissance des dépenses s’explique quasi uniquement par celle des transferts : ces derniers contribueraient pour 0,6 point à l’évolution totale de 0,7%. Les transferts à la charge de la CNAF seraient encore tirés à la hausse par l’allongement du congé paternité mis en place à compter du 1er juillet 2021 ; l’effet en année pleine de cette mesure se traduirait par une dépense supplémentaire de 0,2 Md€ en 2022. Les prestations d’entretien seraient en hausse (+0,9%), portées par une revalorisation en moyenne annuelle plus forte en 2022 (1,2%) qu’en 2021 (0,4%). Enfin, la prestation d’accueil du jeune enfant (­1,8%) reviendrait à son niveau habituel après une année 2021 marquée par un surcoût lié à la réforme de la prime à la naissance (cf. supra).
 
 Les recettes affectées à la branche seraient dynamiques en 2022 (+3,6%). Ses produits de cotisations sociales progresseraient de 5,2%, en retrait par rapport à la hausse de la masse salariale privée (+6,6%). Ce décalage s’explique par la baisse des cotisations des travailleurs indépendants (-6,6%) dont le niveau avait été gonflé en 2021 par d’importantes régularisations au titre de 2020. Les recettes de CSG progresseraient quant à elles de 3,1% tandis que les impôts et taxes affectés à la branche famille marqueraient le pas.
 
-###### Tableau 15 ● Charges et produits de la branche famille du régime général (2018-2022)
-
 <!-- tableau id=p030-t247 pages=30 -->
-Tableau 15 ● Charges et produits de la branche famille du régime général (2018-2022)
+- **Titre** : Tableau 15 ● Charges et produits de la branche famille du régime général (2018-2022)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1083,9 +1038,9 @@ Tableau 15 ● Charges et produits de la branche famille du régime général (2
 | PRODUITS NETS | 51 401 2,0 | 48 156 -6,3 | 50 546 5,0 | 52 361 3,6% |
 | › Cotisations, contributions, impôts et taxes Cotisations sociales brutes Cotisations prises en charge par l'Etat CSG brute Impôts, taxes et autres contributions sociales Charges liées au non-recouvrement Transferts reçus nets Autres produits nets | 50 399 1,9 30 313 3,3 686 -19,3 11 965 14,7 7 422 -16,5 13 ++ 202 -6,7 800 11,1 | 47 235 -6,3 28 907 -4,6 880 28,2 11 600 -3,0 6 756 -9,0 -908 ++ 199 -1,6 722 -9,8 | 49 587 5,0 30 715 6,3 987 12,2 12 287 5,9 5 923 -12,3 -326 --196 -1,5 763 5,7 | 51 391 3,6% 32 304 5,2% 748 -24,2% 12 673 3,1% 5 813 -1,9% -148 ++ 203 3,2% 767 0,5% |
 | › RESULTAT NET | 1 525 | -1 815 | 1 191 | 2 681 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ##### La nouvelle branche autonomie du régime général : des comptes en déficit du fait de la crise et du dynamisme de ses dépenses
 
@@ -1099,7 +1054,6 @@ Le financement des établissements médico-sociaux au travers de l’objectif gl
 
 <!-- p. 31 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 31 -->
 
 compenser les moindres recettes des EHPAD sur leur section hébergement, du fait des places vacantes à la suite des décès de résidents liés à la crise sanitaire. Les versements aux département, qui couvrent les transferts de la CNSA au titre du financement d’une partie de l’APA et de la PCH, le financement des maisons départementales des personnes handicapées et les crédits pour les conférences des financeurs, ont été très dynamiques (+9,4%) tirés par la poursuite de la montée en charge de l’APA2 mise en place par la loi d’adaptation de la société au vieillissement de 2016.
 
@@ -1107,10 +1061,8 @@ La dotation de l’assurance maladie au titre de l’ONDAM médicosocial progres
 
 Les recettes propres de la CNSA, essentiellement assises sur les revenus d’activité du secteur privé, ont chuté de 5,4%, affectées par la crise sanitaire et la contraction de la masse salariale qu’elle a entraînée.
 
-###### Tableau 16 ● Charges et produits de la branche autonomie du régime général (2019-2022)
-
 <!-- tableau id=p031-t240 pages=31 -->
-Tableau 16 ● Charges et produits de la branche autonomie du régime général (2019-2022)
+- **Titre** : Tableau 16 ● Charges et produits de la branche autonomie du régime général (2019-2022)
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1141,9 +1093,9 @@ Tableau 16 ● Charges et produits de la branche autonomie du régime général 
 |  |  |  |  |  |  |  | 0,0 |
 | Autres produits | 1 | 1 | -43,1 | 0 | -- | 0 |  |
 | Résultat net | 111 | -627 |  | -896 |  | -545 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A ; * jusqu’en 2020 inclus, le financement des établissements médico-sociaux via l’objectif global de dépenses (OGD) constituait un transfert de la CNSA à la CNAM. A compter de l’intégration de la CNSA au régime général en 2021, le financement des établissements médico-sociaux est directement pris en charge par la CNSA.
+- **Source** : DSS/SDEPF/6A ; * jusqu’en 2020 inclus, le financement des établissements médico-sociaux via l’objectif global de dépenses (OGD) constituait un transfert de la CNSA à la CNAM. A compter de l’intégration de la CNSA au régime général en 2021, le financement des établissements médico-sociaux est directement pris en charge par la CNSA.
+<!-- /tableau -->
 
 En 2021, le résultat de la CNSA se dégraderait à nouveau, avec un déficit de 0,9 Md€, malgré un important rebond des recettes (+8,7%).
 
@@ -1157,7 +1109,6 @@ Les transferts aux départements ralentiraient (+1,7%) avec l’achèvement de l
 
 <!-- p. 32 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 32 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Enfin les charges liées au non recouvrement croîtraient fortement (0,5 Md€ en 2021 après 0,1 Md€ en 2020), en raison de la modification profonde du financement de la CNSA qui se voit affecter en 2021 une fraction de CSG pour financer l’intégralité de l’ONDAM médico-social en remplacement du transfert annuel qui lui était versé par la CNAM jusqu’en 2020. La crise pèse sur le recouvrement de la CSG sur les revenus d’activité, augmentant conjoncturellement les restes à recouvrer et accroissant en conséquence les provisions pour dépréciation de ces créances.
 
@@ -1183,7 +1134,6 @@ En 2021, le plafond d’emprunt a été maintenu à 95 Md€. Le point bas « br
 
 <!-- p. 33 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 33 -->
 
 ##### Un transfert progressif de 136 Md€ de dette à la CADES dans le cadre d’une prolongation de son activité jusqu’en 2033
 
@@ -1209,14 +1159,11 @@ En 2021, des transferts à la CADES à hauteur de 40 Md€ sont prévus, qui s�
 
 <!-- p. 34 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 34 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Annexe 1 : Mosaïque des régimes
 
-###### Tableau 17 ● Population couverte par les régimes de base en 2021
-
 <!-- tableau id=p034-t088 pages=34 -->
-Tableau 17 ● Population couverte par les régimes de base en 2021
+- **Titre** : Tableau 17 ● Population couverte par les régimes de base en 2021
 
 | Régime › Régime général | Population couverte › Salariés du secteur privé › Employés de maison (EPM) › Agents non titulaires des fonctions publiques d'Etat, territoriale et hospitalières › Artistes auteurs | Maladie-invalidité › ● | AT/MP › ● | Vieillesse › ● |
 | --- | --- | --- | --- | --- |
@@ -1271,14 +1218,11 @@ Tableau 17 ● Population couverte par les régimes de base en 2021
 
 <!-- p. 35 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 35 -->
 
 #### Annexe 2 : Tableaux des charges et produits
 
-###### Tableau 18 ● Charges nettes, produits nets et soldes du régime général et du FSV, par branche (2018-2022)
-
 <!-- tableau id=p035-t098 pages=35 -->
-Tableau 18 ● Charges nettes, produits nets et soldes du régime général et du FSV, par branche (2018-2022)
+- **Titre** : Tableau 18 ● Charges nettes, produits nets et soldes du régime général et du FSV, par branche (2018-2022)
 
 | En millions d'euros | 2018 | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -1336,12 +1280,9 @@ Tableau 18 ● Charges nettes, produits nets et soldes du régime général et d
 
 <!-- p. 36 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 36 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
-
-###### Tableau 19 ● Charges nettes, produits nets et soldes de l’ensemble des régimes de base, par branche (2018-2022)
 
 <!-- tableau id=p036-t078 pages=36 -->
-Tableau 19 ● Charges nettes, produits nets et soldes de l’ensemble des régimes de base, par branche (2018-2022)
+- **Titre** : Tableau 19 ● Charges nettes, produits nets et soldes de l’ensemble des régimes de base, par branche (2018-2022)
 
 | En millions d'euros | 2018 | 2019 | 2020 | 2021 (p) | 2022 (t) |
 | --- | --- | --- | --- | --- | --- |
@@ -1399,14 +1340,11 @@ Tableau 19 ● Charges nettes, produits nets et soldes de l’ensemble des régi
 
 <!-- p. 37 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 37 -->
 
 #### Annexe 3 : Solde des régimes de base et du FSV de 2018 à 2020 (en Md€)
 
-###### Tableaux 20 des soldes des principaux régimes de base (2018-2022)
-
 <!-- tableau id=p037-t104 pages=37 -->
-Tableaux 20 des soldes des principaux régimes de base (2018-2022)
+- **Titre** : Tableaux 20 des soldes des principaux régimes de base (2018-2022)
 
 |  | 2018 | 2019 | 2020 | 2021 (p) | 2022 (t) |
 | --- | --- | --- | --- | --- | --- |
@@ -1439,7 +1377,6 @@ Tableaux 20 des soldes des principaux régimes de base (2018-2022)
 # 1. LES RECETTES
 
 <!-- p. 40 -->
-<!-- pied-page: 40 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 1.1 Vue d’ensemble des recettes
 
@@ -1461,12 +1398,11 @@ En 2020, les recettes des régimes de base et du FSV ont nettement diminué (-2,
 
 <!-- p. 41 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 41 -->
 
 ###### Tableau 1 ● Ressources nettes des régimes de base et du FSV par catégorie de recettes
 
 <!-- tableau id=p041-t083 pages=41 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1486,9 +1422,8 @@ en millions d’euros
 | Autres produits nets | 7 700 | 7,9 | 8 830 | 14,7 | 9 416 | 6,6 | 9 500 | 0,9 |
 | Total des produits nets des régimes de base et du FSV | 508 012 | 1,9 | 497 233 | -2,1 | 529 328 | 6,5 | 547 353 | 3,4 |
 
-Source : DSS/SDEPF/6A.
-
-* La création de la branche autonomie conduit, en 2021, à intégrer les recettes de la CASA (2,1 Md€), de la CSA (0,8 Md€) et une fraction supplémentaire de CSG activité (2,3 Md€) au champ des régimes de base. Note : les montants des cotisations sociales et de la CSG sont légèrement différents de ceux présentés en fiche 1.2 et 1.3 car les prises en charge de cotisations et contributions par la CNAF au titre de la prestation d’accueil du jeune enfant sont ici déduites des recettes présentées.
+- **Source** : DSS/SDEPF/6A.
+- **Note** : * La création de la branche autonomie conduit, en 2021, à intégrer les recettes de la CASA (2,1 Md€), de la CSA (0,8 Md€) et une fraction supplémentaire de CSG activité (2,3 Md€) au champ des régimes de base. Note : les montants des cotisations sociales et de la CSG sont légèrement différents de ceux présentés en fiche 1.2 et 1.3 car les prises en charge de cotisations et contributions par la CNAF au titre de la prestation d’accueil du jeune enfant sont ici déduites des recettes présentées.
 <!-- /tableau -->
 
 ###### Graphique 1 ● Répartition des recettes des régimes de base et du FSV par catégorie de recettes (2020)
@@ -1565,7 +1500,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 42 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 42 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les impôts et taxes sont restés stables : d’abord l’assiette de certains prélèvements n’a pas été affectée par la crise, soit parce qu’elle est mesurée sur 2019 soit parce qu’elle concerne des secteurs non directement affectés par la crise sanitaire ; ensuite, l’effet des mesures est largement positif en 2020, contribuant au total pour 0,5 point à l’évolution des recettes fiscales.
 
@@ -1589,12 +1523,11 @@ Les recettes progresseraient de 3,4% en 2022 pour atteindre 547,4 Md€, avant m
 
 <!-- p. 43 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 43 -->
 
 ###### Tableau 2 ● Principales mesures en 2020
 
 <!-- tableau id=p043-t081 pages=43 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | Branche maladie | Branche AT-MP | Branche famille | Branche vieillesse | FSV | Autres ROBSS | RG+FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1619,16 +1552,15 @@ en milliards d’euros
 | Suppression des taxes huilles (via transfert d'une fraction de droits alcools au RCO agricole) | -0,1 |  |  |  |  |  | -0,1 |
 | Taxe spéciale sur les conventions d'assurance automobile |  |  | -0,1 |  |  |  | -0,1 |
 | Taxe de solidarité additionnelle | -0,1 |  |  |  |  |  | -0,1 |
+
+- **Source** : DSS/SDEPF/6A
+- **Note** : les revalorisations salariales décidées dans le cadre du Ségur de la santé ont un impact sur les recettes des régimes de base chaque année à partir de 2020. Toutefois, leur impact est inclus dans les hypothèses de progression de la masse salariale des secteurs concernés et ne font plus l’objet d’une estimation séparée.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A
-
-Note : les revalorisations salariales décidées dans le cadre du Ségur de la santé ont un impact sur les recettes des régimes de base chaque année à partir de 2020. Toutefois, leur impact est inclus dans les hypothèses de progression de la masse salariale des secteurs concernés et ne font plus l’objet d’une estimation séparée.
 
 ###### Tableau 3 ● Principales mesures en 2021 (avant éventuelles mesures rectificatives du PLFSS 2022)
 
 <!-- tableau id=p043-t358 pages=43 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | Branche maladie | Branche AT MP | - Branche famille | Branche vieillesse | Branche autonomie | FSV | Autres ROBSS | RB+FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,7 +1598,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 3 ● Principales mesures en 2022 (avant éventuelles mesures nouvelles du PLFSS 2022)
 
 <!-- tableau id=p043-t625 pages=43 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | Branche maladie | Branche AT-MP | Branche famille | Branche vieillesse | Branche autonomie | FSV | Autres ROBSS | RB+FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1680,12 +1612,11 @@ en milliards d’euros
 |  | 0,3 |  | -0,05 | -0,04 |  |  |  | 0,3 |
 |  |  |  |  |  |  |  |  | 0,0 |
 |  |  |  |  |  |  |  |  | 0,0 |
+
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A
-
 <!-- p. 44 -->
-<!-- pied-page: 44 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 1.2 Les cotisations
 
@@ -1713,12 +1644,11 @@ Les salariés avec un niveau de rémunération proche du Smic ont été très af
 
 <!-- p. 45 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 45 -->
 
 ###### Tableau 1 ● Cotisations des régimes de base par catégorie de cotisants
 
 <!-- tableau id=p045-t082 pages=45 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 M€ % |  | 2020 M€ % |  | 2021 (p) M€ % |  | 2022 (p) M€ % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,13 +1725,12 @@ Encadré 1 ● Les charges liées au non recouvrement (CLNR) Les charges liées 
 | --- | --- | --- | --- | --- |
 | Cotisations brutes Charges liées au non recouvrement | 257 450 - 4,1 -1856 | 245 455 - 4,7 -5806 | 259 437 5,7 -1806 | 271 448 4,6 -1480 |
 | › dont ANV, annulations et remises dont evol. nette des provisions Cotisations nettes | -2006 150 255 594 - 4,2 | -1599 -4207 239 649 - 6,2 | -1606 -200 257 631 7,5 | -1612 132 269 968 4,8 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 46 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Des exonérations et des aides au paiement exceptionnelles limitant les cotisations versées par les entreprises
 
@@ -1833,12 +1762,11 @@ En 2022, avant mesures nouvelles de la LFSS 2022, les cotisations du secteur pri
 
 <!-- p. 47 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 47 -->
 
 ###### Tableau 2 ● Décomposition de la croissance des cotisations sur les salaires du secteur privé
 
 <!-- tableau id=p047-t084 pages=47 -->
-en points
+- **Titre** : en points
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1859,10 +1787,10 @@ en points
 | Effet plafond Effet des mesures* |  |
 | Congé paternité Effets comptables Evolution résiduelle |  |
 
+- **Source** : DSS/SDEPF/6A. Champ : secteur privé hors EPM et régimes spéciaux d’entreprises
+
 *L’effet des revalorisations du Ségur de la santé est intégré dans l’évolution de la masse salariale.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A. Champ : secteur privé hors EPM et régimes spéciaux d’entreprises
 
 Encadré 2 ● Valeurs de point de cotisation des actifs des régimes de base Ces valeurs représentent le rendement théorique d’une augmentation d'un point du taux de cotisation. Elles supposent une compensation intégrale de la hausse des exonérations compensées induites par la hausse de taux (y compris des allègements généraux sur les bas salaires). Elle est en forte baisse par rapport aux années antérieures, en raison de la forte baisse de la masse salariale en 2020.
 
@@ -1885,7 +1813,7 @@ Encadré 2 ● Valeurs de point de cotisation des actifs des régimes de base Ce
 en millions d’euros
 
 <!-- tableau id=p047-t383 pages=47 -->
--10,00%
+- **Titre** : -10,00%
 
 |  | 2020 |
 | --- | --- |
@@ -1925,7 +1853,6 @@ Encadré 3 ● Revalorisation du plafond de la sécurité sociale Le recours mas
 
 <!-- p. 48 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 48 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### L’évolution des cotisations des autres secteurs a aussi été marquée par les effets de la crise sanitaire et ses conséquences économiques
 
@@ -1949,7 +1876,6 @@ En 2021, les cotisations appelées connaitraient un rebond de l’ordre de 30% p
 
 <!-- p. 49 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 49 -->
 
 En 2022, avant mesures nouvelles, malgré une hausse du revenu moyen estimée à 5,0%, les cotisations des travailleurs indépendants diminueraient nettement (-7,8%) en contrecoup des régularisations enregistrées en 2021. Les cotisations resteraient inférieures d’environ 3% à leur niveau de 2019.
 
@@ -1970,7 +1896,6 @@ En 2020, les cotisations des particuliers employeurs ont diminué de 8,4%, un ry
 La catégorie des autres actifs représente 4% des cotisations des régimes de base. Elle est composée en premier lieu par les cotisations acquittées par les grandes entreprises relevant de régimes spéciaux (les industries électriques et gazières, la SNCF et la RATP) et de petits régimes (tels que les régimes des marins ou des mineurs). En 2020, la baisse de ces cotisations (-4,3%) a été portée par les baisses d’assiette de la SNCF et de la RATP, en raison des mesures de limitations des transports, ainsi que par la fermeture du régime spécial de la SNCF à compter du 1er janvier 2020. Les cotisations des Français de l’étranger et des frontaliers suisses ont aussi connu une baisse importante. En 2021, ces cotisations seraient en légère hausse (+0,6%) sous l’effet de la reprise de l’activité. En 2022, elles diminueraient en raison de la baisse tendancielle des cotisations du régime spécial de la SNCF consécutive à sa fermeture.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 1.3 La CSG
 
@@ -1996,7 +1921,6 @@ La brutale dégradation du contexte économique a provoqué une baisse important
 
 <!-- p. 51 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 51 -->
 
 ###### Graphique 1 ● Répartition de la CSG par assiette, tous affectataires
 
@@ -2077,7 +2001,7 @@ Source : DSS/SDEPF/6A Tableau 1 ● Rendement de la CSG par assiette, tous affec
 Source : DSS/SDEPF/6A
 
 <!-- tableau id=p051-t406 pages=51 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2085,7 +2009,7 @@ en millions d’euros
 | › CSG sur les revenus d'activité CSG sur les revenus de remplacement CSG sur les revenus du capital CSG sur les revenus du patrimoine CSG sur les revenus du placement CSG sur les jeux Majorations et pénalités CSG brute Consolidation de la CSG prise en charge dans le cadre de la PAJE | 89 805 3,4 22 836 -4,6 13 341 -3,9 6 114 -4,1 7 228 -3,8 509 7,3 234 -0,5 126 724 1,1 - 386 -10,3 | 84 400 -6,0 24 239 6,1 12 559 -5,9 6 095 -0,3 6 465 -10,6 392 -0,2 144 -38,4 121 735 -3,9 - 329 -14,8 | 91 316 8,2 23 822 -1,7 13 108 4,4 6 092 0,0 7 016 8,5 452 0,2 153 6,2 128 850 5,8 - 360 9,6 | 94 830 3,8 24 093 1,1 13 735 4,8 6 605 8,4 7 130 1,6 512 0,1 163 6,6 133 333 3,5 - 365 1,2 |
 | › CSG brute consolidée des prises en charge | 126 339 1,1 | 121 406 -3,9 | 128 490 5,8 | 132 968 3,5 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Tableau 2 ● Décomposition de l’évolution de la CSG sur revenus d’activité par assiette
@@ -2114,7 +2038,7 @@ CSG sur revenus d'activité totale 84 400 -6,0 91 316 8,2 94 830 3,8
 Secteur privé 55 881 -5,7 59 313 6,1 63 074 6,3
 
 <!-- tableau id=p051-t606 pages=51 -->
-Contribution à l'évolution CSG revenus d'activité -3 370 -3,8 3 431 4,1 3 761 4,1
+- **Titre** : Contribution à l'évolution CSG revenus d'activité -3 370 -3,8 3 431 4,1 3 761 4,1
 
 |  |
 | --- |
@@ -2122,9 +2046,9 @@ Contribution à l'évolution CSG revenus d'activité -3 370 -3,8 3 431 4,1 3 761
 | Travailleurs indépendants (Art./Com. PAM) 8 450 11 415 10 637 -21,8 35,1 -6,8 Contribution à l'évolution CSG revenus d'activité -2 351 2 965 -778 -2,6 3,5 -0,9 |
 | Autres (agricoles, autres secteurs) 3 321 3 340 3 416 0,7 0,6 2,3 Contribution à l'évolution CSG revenus d'activité 25 18 77 0,0 0,0 0,1 |
 | Source : DSS/SDEPF/6A Note de lecture : en 2020, la CSG sur revenu d'activité a baissé de 6,0%. Cette évolution est expliquée par la baisse de l'assiette de l'ensemble des revenus d'activité. Les assiettes qui ont contribué à cette baisse sont les revenus du secteur privé (-3,8 points) et des travailleurs indépendants (-2,6 points). L’assiette du secteur public joue en sens inverse pour 0,3 point et celle des autres secteurs, dont le secteur agricole est neutre. |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 #### 1.3 • La CSG
 
@@ -2132,7 +2056,6 @@ Note de lecture : en 2020, la CSG sur revenu de remplacement a augmenté de 6,1%
 
 <!-- p. 52 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 52 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Les attributaires de la seule CSG activité ont subi une baisse plus marquée
 
@@ -2162,7 +2085,6 @@ La CSG sur les revenus d’activité augmenterait de 3,8% avant mesures nouvelle
 
 <!-- p. 53 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 53 -->
 
 ###### Graphique 3 ● Répartition de la CSG par affectataires, toutes assiettes
 
@@ -2283,7 +2205,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 5 ● Rendement de la CSG par attributaire *
 
 <!-- tableau id=p053-t452 pages=53 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2298,12 +2220,12 @@ en millions d’euros
 | Tous régimes brut 126 724 1,1 121 735 -3,9 |  |  | 128 850 5,8 | 133 333 3,5 |
 | › Provisions et reprises nettes et ANV | -102 | -1 509 | -49 | -148 |
 | Tous régimes net 126 622 1,2 120 226 -5,1 |  |  | 128 802 7,1 | 133 185 3,4 |
+
+- **Source** : DSS/SDEPF/6A * Les montants de CSG présentés ici ne sont pas consolidés des prises en charge par la CNAF au titre de la prestation d’accueil du jeune enfant (PAJE). Tableau 6 ● Valeur de point de la CSG par assiette
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A * Les montants de CSG présentés ici ne sont pas consolidés des prises en charge par la CNAF au titre de la prestation d’accueil du jeune enfant (PAJE). Tableau 6 ● Valeur de point de la CSG par assiette
-
 <!-- tableau id=p053-t640 pages=53 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -2321,7 +2243,6 @@ en millions d’euros
 Source : DSS/SDEPF/6A Note de lecture : la valeur de point correspond, pour chaque assiette et chaque taux, au rapport du rendement de la CSG et du taux facial.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 1.4 Les autres contributions, impôts et taxes
 
@@ -2349,7 +2270,6 @@ Les changements d’affectations ont eu un impact de 0,5 point sur l’évolutio
 
 <!-- p. 55 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 55 -->
 
 Encadré 1 ● Présentation des principales contributions et taxes affectées à la sécurité sociale - Les prélèvements sociaux sur les revenus du capital (hors CSG) regroupent le prélèvement social et sa contribution additionnelle
 
@@ -2372,7 +2292,7 @@ Sa réduction progressive, prévue dans le pacte de responsabilité, avait condu
 ###### Tableau 1 ● Décomposition de l’évolution des recettes fiscales et contributions affectées aux organismes de sécurité sociale
 
 <!-- tableau id=p055-t447 pages=55 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2398,7 +2318,7 @@ en millions d’euros
 | Suppression / affectation d'une fraction de taxe sur les salaires à l'Urssaf Caisse nationale | -1 403 | -2,3 | 1 446 | 1,5 |  |  |  |  |
 | Evolution spontanée |  | 3,1 |  | -0,7 |  | 5,5 |  | 2,6 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 #### 1.4 • Les autres contributions, impôts et taxes
@@ -2407,7 +2327,6 @@ Note : les organismes de sécurité sociale ne bénéficient pas toujours de l�
 
 <!-- p. 56 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 56 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Une évolution spontanée en baisse
 
@@ -2439,12 +2358,11 @@ A l’inverse, la mesure décidée en LFSS 2021 d’une contribution sur les org
 
 <!-- p. 57 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 57 -->
 
 ###### Tableau 2 ● Contributions sociales (hors CSG), impôts et taxes bruts affectés aux organismes de sécurité sociale
 
 <!-- tableau id=p057-t093 pages=57 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2475,7 +2393,7 @@ en millions d’euros
 | Taxes sur les produits alimentaires | 132 | -31,1 | - 8 | -- | - | \++ | - | - |
 | Autres contributions, impôts et taxes | 15 | -- | 76 | \++ | 79 | 3,7 | 78 | -0,5 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 Encadré 2  ●  Les taxes sur le tabac Le rendement des droits de consommation sur le tabac s’est établi à 14,4 Md€ en 2020 pour la Cnam, en forte hausse (+1,8 Md€) par rapport à l’année 2019 (12,6 Md€), sous le double effet des dernières étapes de hausse de fiscalité et, principalement, des effets non anticipés de la crise sanitaire et économique. La trajectoire de hausse de fiscalité des produits du tabac adoptée dans le cadre de la loi de financement de la sécurité sociale pour 2018 est arrivée à son terme avec une dernière augmentation des accises en novembre 2020. Lors du premier trimestre 2020, et comme en 2019, les données de mise à la consommation ont globalement confirmé la trajectoire attendue de hausse de fiscalité votée en LFSS pour 2018 en termes de prix, de volumes et de recettes. La crise sanitaire et économique a conduit à une forte hausse du rendement des droits de consommation sur le tabac, constatée à partir du mois d’avril, essentiellement du fait des restrictions des déplacements et des mesures de fermeture des frontières, qui ont réorienté les achats transfrontaliers vers le réseau des buralistes nationaux, comme en atteste la forte hausse des mises à la consommation dans les départements frontaliers (à titre d’illustration, l’augmentation des ventes observée dans les différents départements frontaliers en avril 2020, premier mois complet de fermeture des frontières, par rapport à avril 2019 varie de +20% à + 77% en volume1). L’effet global sur les recettes de la crise sanitaire et économique peut être estimé à +1,2 Md€, correspondant au surplus de recettes constaté par rapport aux prévisions antérieures à mars 2020. Par ailleurs le rendement constaté en 2020 est de 0,5 Md€ supérieur aux prévisions réalisées pour la CCSS de septembre 2020 (13,9 Md€), ce qui s’explique essentiellement par la reconduction non anticipée des mesures de restriction liées à la crise sanitaire durant l’automne. Les évolutions sur l’ensemble de la période 2018-2020 traduisent de façon structurelle un déport de consommation de la cigarette vers les autres produits du tabac, et notamment le tabac à rouler, avec des réductions de mises à la consommation moindres qu’anticipé pour ces produits. Ainsi, sur la période 2018-2020 les ventes de cigarettes ont diminué en volume de 19 %, alors que celles du tabac à rouler n’ont diminué que de 9 % (comparaison volumes 2020 par rapport aux volumes 2017), malgré une mesure de hausse de fiscalité votée en LFSS 2018 plus prononcée pour le tabac à rouler que pour les cigarettes. En 2020, cette tendance, renforcée par les effets du confinement, a conduit à mesurer une élasticité positive pour le tabac à rouler sur la période comprise entre avril et octobre 2020 de +0,87 ainsi qu’en novembre (+0,48) qui traduit une augmentation sur la période des volumes mis en vente : en effet, sur l’ensemble de l’année 2020, la vente de tabac à rouler a augmenté en volume de 11,5%. L’année 2021 constitue la première année durant laquelle l’ensemble des hausses de fiscalité opérées les années précédentes, et notamment celle du mois de novembre 2020 produisent leur effet en année pleine. Le rendement des droits de consommation sur le tabac devrait diminuer par rapport à l’année précédente pour atteindre environ 14,2 Md€ (pour la Cnam) dans la mesure où l’essentiel du gain observé au titre de l’année 2020 repose sur des effets non pérennes liés à la gestion de la crise sanitaire sur dix mois. Toutefois, la prolongation de la crise sanitaire en 2021 sur une partie de l’année, même moindre qu’en 2020, contribue à prévoir à nouveau des recettes supérieures à celles qui auraient pu être observées en l’absence de mesures de restriction liées à cette crise. Cet effet est estimé pour 2021 à environ 0,5 Md€. Pour l’année 2022, l’absence de mesure de restriction de circulation donnerait lieu à une diminution des rendements liée à un retour aux pratiques antérieures en matière d’achats transfrontaliers. En outre, 2022 devrait être la première année depuis 2018 sans surcroît de recette lié à une hausse de fiscalité. Le rendement fiscal pour cette année-là est estimé à 13,7 Md€, très proche de la prévision établie pour 2021 avant la survenue de la crise sanitaire et donc sans prise en compte des effets des restrictions de circulation.
@@ -2486,7 +2404,6 @@ Encadré 2  ●  Les taxes sur le tabac Le rendement des droits de consommation 
 
 <!-- p. 58 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 58 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Un fort dynamisme de l’évolution spontanée du fait des revalorisations du Ségur de la santé
 
@@ -2528,12 +2445,9 @@ La croissance spontanée des recettes fiscales est surtout marquée par l’augm
 
 <!-- p. 59 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 59 -->
-
-###### Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes, par affectataire du régime général et du FSV
 
 <!-- tableau id=p059-t083 pages=59 -->
-Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes, par affectataire du régime général et du FSV
+- **Titre** : Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes, par affectataire du régime général et du FSV
 
 | en millions d’euros | 2019 | % | 2020 | % | 2021 (p) | en millions d’euros › % | en millions d’euros › 2022 (p) | en millions d’euros › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2609,7 +2523,6 @@ Tableau 3 ● Contributions sociales (hors CSG), impôts et taxes, par affectata
 Source : DSS/SDEPF/6A. Note : les montants présentés ici diffèrent de ceux présentés en tableaux 1 et 2 car ils portent uniquement sur le champ du régime général et du FSV et excluent donc les autres régimes de base, l’Urssaf Caisse nationale et le Fonds Complémentaire Santé Solidaire notamment.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 1.5 Les prélèvements sociaux sur les revenus du capital
 
@@ -2637,12 +2550,9 @@ Les mesures nouvelles n’auraient qu’un impact faible sur le produit des pré
 
 <!-- p. 61 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 61 -->
-
-###### Tableau 1 ● Évolution des clés de répartition du produit des prélèvements sociaux sur le capital
 
 <!-- tableau id=p061-t164 pages=61 -->
-Tableau 1 ● Évolution des clés de répartition du produit des prélèvements sociaux sur le capital
+- **Titre** : Tableau 1 ● Évolution des clés de répartition du produit des prélèvements sociaux sur le capital
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -2660,16 +2570,16 @@ Tableau 1 ● Évolution des clés de répartition du produit des prélèvements
 | › CRDS | 0,50% | 0,50% | 0,50% | 0,50% | 0,50% |
 | › CADES | 0,50% | 0,50% | 0,50% | 0,50% | 0,50% |
 | Total ASSO | 15,2% | 9,7% | 9,7% | 9,7% | 9,7% |
-<!-- /tableau -->
 
-Source : DSS/SDFSS/5B
+- **Source** : DSS/SDFSS/5B
+<!-- /tableau -->
 
 ###### Tableau 2 ● Estimation de l’évolution à législation constante et de l’évolution due aux mesures nouvelles du produit des prélèvements sociaux (produit brut)
 
 #### 1.5 • Les prélèvements sociaux sur les revenus du capital
 
 <!-- tableau id=p061-t472 pages=61 -->
-En%
+- **Titre** : En%
 
 |  | 2018 | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -2682,15 +2592,14 @@ En%
 | EVOLUTION GLOBALE | 4,3 | -34,0 | -6,1 | 4,5 | 4,8 |
 | dont produits de patrimoine | 3,6 | -34,2 | -0,6 | -0,2 | 8,4 |
 | dont produits de placement | 4,9 | -33,9 | -10,9 | 8,9 | 1,6 |
-<!-- /tableau -->
 
-Source : DSS/SDFSS/5B
+- **Source** : DSS/SDFSS/5B
+<!-- /tableau -->
 
 (*) Dont STDR
 
 <!-- p. 62 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 62 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### En 2022, le rebond des revenus du patrimoine permettrait de consolider la croissance des prélèvements sociaux sur les revenus du capital
 
@@ -2706,12 +2615,9 @@ Taxation au fil de l’eau des intérêts acquis dans les plans d’épargne log
 
 <!-- p. 63 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 63 -->
-
-###### Tableau 3 ● Évolution des prélèvements sociaux sur les revenus du capital par attributaire depuis 2018 (hors nouveau prélèvement de solidarité, affecté à l’État à compter de 2019, cf. tableau 1)
 
 <!-- tableau id=p063-t100 pages=63 -->
-Tableau 3 ● Évolution des prélèvements sociaux sur les revenus du capital par attributaire depuis 2018 (hors nouveau prélèvement de solidarité, affecté à l’État à compter de 2019, cf. tableau 1)
+- **Titre** : Tableau 3 ● Évolution des prélèvements sociaux sur les revenus du capital par attributaire depuis 2018 (hors nouveau prélèvement de solidarité, affecté à l’État à compter de 2019, cf. tableau 1)
 
 | En millions d’euros |  |  | 2019 | % | 2020 | % | 2021 (p) | % | En millions d’euros › 2022 (p) % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2755,7 +2661,6 @@ Source : DSS/SDEPF/6A
 Note : Les données relatives aux prélèvements sur les produits du patrimoine sont brutes des frais d'assiette et de recouvrement (FAR) et des frais de dégrèvements et de non-valeur (FDNV) prélevés au profit de l’État. Les FAR, au taux de 0,5%, couvrent les frais engagés par les services de l’Etat pour liquider, mettre en recouvrement et contrôler le montant des prélèvements sociaux dus. Les FDNV, au taux de 3,6%, sont la contrepartie de la garantie par l’Etat de l’affectation du montant total des émissions et correspond donc au risque de non recouvrement assumé par l’Etat. Les données relatives aux prélèvements sur les produits de placement sont brutes de FAR, les risques de non recouvrement et de non-valeur étant assumés par les affectataires.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 1.6 Les dispositifs d’exonération en faveur de l’emploi
 
@@ -2779,12 +2684,11 @@ En 2021 et 2022, sur les régimes de base, la réduction générale de cotisatio
 
 <!-- p. 65 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 65 -->
 
 ###### Tableau 1 ● Synthèse
 
 <!-- tableau id=p065-t081 pages=65 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2811,12 +2715,12 @@ en millions d’euros
 | Aide au paiement de cotisations |  | 228 |  |  |  |  |  |
 | COUT TOTAL DES MESURES EN FAVEUR DE L'EMPLOI | 68 510 72,9 | 67 496 | -1,5 | 73 747 | 9,3 | 74 930 | 1,6 |
 | dont cotisations des régimes de base de sécurité sociale dont contributions hors régimes de base de sécurité sociale | 60 207 52,0 8 303 | 57 391 -4,7 10 105 21,7 |  | 62 520 8,9 11 227 11,1 |  | 63 357 1,3 11 573 3,1 |  |
+
+- **Source** : DSS/SDEPF/6A-6C sur données fournies par l'Urssaf Caisse nationale et les régimes de sécurité sociale Tableau 2 ● Evolution des montants des différents dispositifs d’allégements à vocation générale
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A-6C sur données fournies par l'Urssaf Caisse nationale et les régimes de sécurité sociale Tableau 2 ● Evolution des montants des différents dispositifs d’allégements à vocation générale
-
 <!-- tableau id=p065-t421 pages=65 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2878,7 +2782,6 @@ Source : DSS/SDEPF/6A-6C sur données fournies par l’Urssaf Caisse nationale e
 
 <!-- p. 66 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: 66 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### La dynamique des exonérations compensées portée par les exonérations exceptionnelles en 2020 et 2021
 
@@ -2900,7 +2803,6 @@ Les analyses qui suivent détaillent les dispositifs par secteur, sur le champ d
 
 <!-- p. 67 -->
 <!-- entete-page: 1 • Les recettes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 67 -->
 
 - Les exonérations orientées vers des secteurs économiques spécifiques ont diminué en 2020 (-3,9%). Du fait du recul de l’activité, les exonérations sur les heures supplémentaires ont diminué. Ce recul a été plus marqué sur la part patronale, qui concerne seulement les entreprises de moins 20 salariés, dans lesquelles les salaires sont moins élevés en moyenne. Les exonérations sur l’aide à domicile et les services à la personne ont aussi diminué, en lien avec la crise. Seule l’exonération TODE a connu une forte hausse, liée à un effet de rattrapage comptable. En 2021, le coût de ces dispositifs serait en nette hausse (+8,6%) du fait de la reprise de l’activité. L’exonération TODE reculerait néanmoins, suite au contrecoup de l’effet comptable 2020 et à l’épisode de gel du mois d'avril qui a fortement pesé sur certains secteurs d’activité agricole (vergers et vignes en particulier). En 2022, le coût de ces dispositifs s’élèverait à 5,4 Md€ (+1,5%).
 
@@ -2909,7 +2811,7 @@ Les analyses qui suivent détaillent les dispositifs par secteur, sur le champ d
 ###### Tableau 3 ● Montant des principales mesures d’exonérations ciblées entre 2019 et 2021
 
 <!-- tableau id=p067-t363 pages=67 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2969,7 +2871,6 @@ Source : DSS/SDEPF/6A-6C sur données fournies par l’URSSAF caisse nationale e
 # 2. LES DEPENSES
 
 <!-- p. 70 -->
-<!-- pied-page: 70 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 2.1 Vue d'ensemble des dépenses
 
@@ -3001,7 +2902,6 @@ En 2019, les prestations retraite et maladie expliquaient chacune la moitié de 
 
 <!-- p. 71 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 71 -->
 
 ###### Encadré ● Précisions méthodologiques sur la décomposition de la croissance des prestations et présentation du chapitre
 
@@ -3056,7 +2956,7 @@ Source : DSS/SDEPF/6A.
 ###### Tableau 1 ● Répartition des charges nettes de l’ensemble des régimes de base et du FSV par type
 
 <!-- tableau id=p071-t633 pages=71 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2019 | % | 2020 | % | Structure 2020 | 2021(p) | % | 2022(t) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3075,7 +2975,6 @@ En millions d’euros
 
 <!-- p. 72 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 72 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Par ailleurs, les prestations de retraite ont été dynamisées en 2020 par une revalorisation en moyenne plus élevée, après la sous-indexation de 2019 (+0,8% en moyenne après +0,3% en 2019 ; cf. fiche 2.5). Toutefois, leur progression a été ralentie par de moindres flux de départs, qui pourraient être liés au relèvement de l’âge automatique du taux plein qui s’achèvera en 2022 et à la mise en place des coefficients dits de « solidarité » de l’Agirc-Arrco au 1er janvier 2019, ceux-ci visant à inciter les assurés ayant atteint l’âge légal à décaler la date de liquidation de leur pension.
 
@@ -3101,14 +3000,13 @@ Enfin, les prestations de retraite repartiraient à la hausse, tirées par une r
 
 <!-- p. 73 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 73 -->
 
 ###### Graphique 2 ● Répartition des dépenses en 2020
 
 ###### Tableau 2 ● Répartition des dépenses par branche
 
 <!-- tableau id=p073-t077 pages=73 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3198,7 +3096,7 @@ Note de lecture : les prestations légales de la branche maladie ont contribué 
 ###### Tableau 3 ● Répartition des prestations légales par branche
 
 <!-- tableau id=p073-t543 pages=73 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3221,7 +3119,6 @@ en millions d’euros
 Source : DSS/SD EPF/6A.
 
 <!-- p. 74 -->
-<!-- pied-page: 74 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 2.2 L’ONDAM en 2020, 2021 et 2022
 
@@ -3232,7 +3129,7 @@ La loi de financement de la sécurité sociale pour 2021 avait rectifié l’obj
 En 2020, les dépenses dans le champ de l’ONDAM se sont élevées à 219,4 Md€, en dépassement de 460 M€ par rapport à l’objectif rectifié en LFSS pour 2021 et de 13,8 Md€ par rapport à l’objectif initial en LFSS pour 2020. Ce dépassement de 13,8 Md€ correspond à des coûts exceptionnels liés à la crise sanitaire (18,3 Md€) ou à la mise en œuvre du Ségur de la santé (1,4 Md€), qui sont partiellement compensées par de moindres remboursements de soins en ville et d’autres prises en charges (4,2 Md€), par de moindres dépenses en établissements de santé (0,7 Md€) et par une taxation exceptionnelle des organismes complémentaires (1,0 Md€).
 
 <!-- tableau id=p074-t347 pages=74 -->
-Tableau 1 ● Dépenses dans le champ de l’ONDAM en 2020
+- **Titre** : Tableau 1 ● Dépenses dans le champ de l’ONDAM en 2020
 
 | Constat 2020 (en Md€) | Constat 2019 | Base 2020 (1) | Objectif 2020 LFSS 2020 | Objectif 2020 revu en LFSS 2021 | Constat 2020 (2) | Taux d'évolution (2/1) | Écarts à la LFSS pour 2021 | Ecart à la LFSS initiale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3261,7 +3158,6 @@ Source : Constat de l’ONDAM/DSS/6B
 
 <!-- p. 75 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 75 -->
 
 - 2,2 Md€ au titre des tests diagnostiques PCR effectués dans les laboratoires de biologie médicale de ville ou par les infirmiers libéraux, et des tests antigéniques principalement en officines. Pour rappel, Le gouvernement avait fixé initialement un objectif de 700 000 tests-PCR par semaine et l’a augmenté à hauteur de 1 million de tests par semaine au courant du mois d’aout (ville + hôpital). Les tests réalisés en ville représentent environ 85% de l’ensemble des tests. Cette objectif a été largement dépassé sur le quatrième trimestre avec en moyenne 1,3 millions de tests PCR par semaine en ville. Ainsi entre mars et fin décembre, environ 30 millions de tests PCR ont été réalisés en laboratoires de ville et un peu plus de 3 millions de tests antigéniques entre octobre et décembre (cf. fiche 2.3 du rapport de la CCSS de juin 2021) ;
 
@@ -3285,7 +3181,6 @@ Source : Cnam
 
 <!-- p. 76 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 76 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 - 2,3 Md€ destinés à financer les primes et l’indemnisation des heures supplémentaires des personnels hospitaliers et dans les établissements médico-sociaux (en particulier dans les EHPAD). Les dépenses dans le champ de l’ONDAM hospitalier augmenteraient de 1,6 Md€ et de 0,8 Md€ dans l’ONDAM médico-social. Il s’agit essentiellement du versement d’une prime de 1500 € pour l’ensemble des personnels à l’hôpital et en EPHAD dans les 40 départements les plus exposés à l’épidémie. Dans les autres départements, les primes s’élèvent à 1000 € pour les personnels en EPHAD et à 500 € pour les salariés à l’hôpital. Durant toute la durée de l’état de crise sanitaire, les heures supplémentaires des personnels soignants médicaux et non médicaux sont également majorées de 50% ;
 
@@ -3307,7 +3202,6 @@ Source : DSS/SDEPF/6B
 
 <!-- p. 77 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 77 -->
 
 ##### Les premières mesures du Ségur de la santé pour un montant de 1,4 Md€ en 2020
 
@@ -3331,7 +3225,6 @@ La crise sanitaire liée à la COVID a rendu difficile l’analyse de la conjonc
 
 <!-- p. 78 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 78 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 - 0,1 Md€ de dépenses de biologie médicale hors tests-PCR : si l’activité hors tests de dépistage des biologistes sous-exécute de 0,2 Md€, la non mise en œuvre de la baisse du « B » en avril 2020 compense partiellement cette sous-exécution à hauteur de 0,1 Md€ ;
 
@@ -3361,7 +3254,6 @@ La LFSS 2021 a décidé la mise à contribution des organismes complémentaires 
 
 <!-- p. 79 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 79 -->
 
 #### Un risque de dépassement de l’ONDAM 2021 estimé à 11,6 Md€
 
@@ -3391,7 +3283,6 @@ Une provision de 4,3 Md€ avait été intégrée dans l’ONDAM 2021 afin de co
 
 <!-- p. 80 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 80 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ###### Graphique 4 ● Synthèse des surcoûts Covid 2021 par sous-objectif
 
@@ -3413,7 +3304,6 @@ La crise sanitaire a eu un impact majeur sur l’activité des établissements d
 
 <!-- p. 81 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 81 -->
 
 Au regard de la persistance de la crise sanitaire et de son impact durable sur le fonctionnement des établissements de santé, il a été décidé de prolonger la garantie de recettes d’abord au premier semestre 2021, puis à l’ensemble de l’année. Ce dispositif assure à chaque établissement de santé un financement de l’assurance maladie égal au minimum à celui versé en 2020, augmenté de la hausse des tarifs hospitaliers arrêtée pour l’année 2021. Les dépenses au titre des produits de santé financés par la liste en sus et des médicaments sous autorisation temporaire d’utilisation (ATU) seraient inférieures de 0,1 Md€ à ce qui avait été anticipé.
 
@@ -3423,10 +3313,8 @@ Compte tenu de ces dispositifs de garantie de financement, les projections actua
 
 La chronologie de mise en œuvre de certaines mesures prévues en LFSS pour 2021 dans le cadre du Ségur de la santé est légèrement modifiée, conduisant à revoir le coût 2021à la baisse de de 0,2 Md€ en raison du report sur 2022 de crédits alloués à la compensation les soins non programmés (avant mesures rectificatives du PLFSS 2022).
 
-###### Tableau 2 ● Synthèse des révisions de l’ONDAM depuis la LFSS pour 2021
-
 <!-- tableau id=p081-t334 pages=81 -->
-Tableau 2 ● Synthèse des révisions de l’ONDAM depuis la LFSS pour 2021
+- **Titre** : Tableau 2 ● Synthèse des révisions de l’ONDAM depuis la LFSS pour 2021
 
 |  | LFSS 2021 Provision ONDAM (1) | Écarts à la LFSS 2021 en CCSS de juin (2) | Écarts à la CCSS de juin 2021 en CCSS de septembre 2021 (3) | ONDAM en CCSS septembre 2021 (4)=(1)+(2)+(3) | Ecart à la provision ONDAM (5)=(4)-(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3463,13 +3351,12 @@ Tableau 2 ● Synthèse des révisions de l’ONDAM depuis la LFSS pour 2021
 | Dépenses relatives aux établissements et services pour personnes handicapées | 12,0 | 12,3 | 12,4 | 12,4 | 0,9% |
 | Dépenses relatives au Fonds d'intervention régional | 3,9 | 3,9 | 3,8 | 4,1 | 6,0% |
 | Autres prises en charges | 7,0 | 7,0 | 3,8 | 7,3 | 3,3% |
-<!-- /tableau -->
 
-Source : DSS/6B
+- **Source** : DSS/6B
+<!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 82 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ###### Graphique 1 ● Evolution dans le champ de l’ONDAM depuis 2004
 
@@ -3487,7 +3374,6 @@ Enfin, comme évoqué dans l’avertissement de cette synthèse, ces projections
 
 <!-- p. 83 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 83 -->
 
 Encadré – Une approche renouvelée de l’évolution tendancielle de l’Ondam Depuis 2007, le rapport de septembre de la CCSS présente une évolution dite tendancielle de l’Ondam N+1, avant mesures nouvelles d’économies. Jusqu’à cette date, la commission avait fait le choix de présenter un compte du régime général hybride, avec des évolutions tendancielles pour les recettes et les dépenses des branches hors maladie et AT-MP, mais incluant le montant d’Ondam post-mesures nouvelles, tel que décidé en PLFSS, en raison de la difficulté à construire un tendanciel pour l’Ondam.
 
@@ -3502,7 +3388,6 @@ Pour le tendanciel des soins de ville, le choix est fait de prolonger les tendan
 #### 2.2 • L’ONDAM en 2020, 2021 et 2022
 
 <!-- p. 84 -->
-<!-- pied-page: 84 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 2.3 La consommation de soins de ville
 
@@ -3524,12 +3409,9 @@ Les remboursements de médicaments et d’honoraires des pharmaciens évoluraien
 
 <!-- p. 85 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 85 -->
-
-###### Tableau 1 ● Évolution des prestations de soins de ville
 
 <!-- tableau id=p085-t070 pages=85 -->
-Tableau 1 ● Évolution des prestations de soins de ville
+- **Titre** : Tableau 1 ● Évolution des prestations de soins de ville
 
 | RÉGIME GÉNÉRAL (yc anciens affiliés RSI) | 2019 | 2020 | Evolution 2020/2019 | Prévision 2021 | Evolution 2021/2020 | Part dans la dépense | Contrib. à la croissance (points de pourcentage) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3555,12 +3437,12 @@ Tableau 1 ● Évolution des prestations de soins de ville
 | Indemnités journalières | 11 745 | 14 761 | 25,7% | 13 637 | -7,6% | 14,0% | -1,1 |
 | Autres | 280 | 146 | -48,0% | 255 | 74,8% | 0,3% | 0,2 |
 | Campagne de vaccination | - | - | - | 1 191 | - | 1,2% | 0,6 |
+
+- **Source** : calcul DSS, données CNAM. - Champ : Régime générale + anciens affiliés RSI, France entière
 <!-- /tableau -->
 
-Source : calcul DSS, données CNAM.   -  Champ : Régime générale + anciens affiliés RSI, France entière
-
 <!-- tableau id=p085-t409 pages=85 -->
-Tableau 2 ● Évolution des prestations de soins de ville (taux de croissance anuel moyen entre 2019 et 2021)
+- **Titre** : Tableau 2 ● Évolution des prestations de soins de ville (taux de croissance anuel moyen entre 2019 et 2021)
 
 | RÉGIME GÉNÉRAL (yc anciens affiliés RSI) | 2019 | Prévision 2021 | TCAM 2021/2019 | Prévision 2021 (hors Covid) | TCAM 2021/2019 (hors Covid) | TCAM 2015/2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3594,7 +3476,6 @@ Source : calcul DSS, données CNAM et RSI (TCDC).   -  Champ : Régime général
 
 <!-- p. 86 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 86 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Les remboursements de dispositifs médicaux et de soins dentaires tirés à la hausse par la mise en oeuvre du 100% santé
 
@@ -3612,7 +3493,6 @@ Les remboursements de soins de masso-kinésithérapie progresseraient de 4,0%/an
 
 <!-- p. 87 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 87 -->
 
 ###### Graphique 1 ● Nombre de tests RT-PCR et antigéniques entre mars 2020 et août 2021
 
@@ -3632,7 +3512,6 @@ Source CNAM, Données cjo-cvs, France Métropolitaine, RG+RSI. Calcul DSS
 
 <!-- p. 88 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 88 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les remboursements d’honoraires des orthophonistes augmenteraient de 3,0%/an entre 2019 et 2021(3,2%/an en valeur et 2,8% en volume).
 
@@ -3664,7 +3543,6 @@ Les prévisions de dépenses de rémunération des professionnels de santé au t
 
 <!-- p. 89 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 89 -->
 
 ###### Graphique 5 ● Dépenses remboursées de médicaments entre janvier 2018 et mai 2021
 
@@ -3681,7 +3559,6 @@ Les prévisions de dépenses de rémunération des professionnels de santé au t
 Source CNAM, Données cjo-cvs, France Métropolitaine, RG+RSI. Calcul DSS.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 2.4 Les prestations maladie, AT-MP et autonomie hors ONDAM
 
@@ -3711,12 +3588,11 @@ Les indemnités journalières maternité et paternité ont représenté une dép
 
 <!-- p. 91 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 91 -->
 
 ###### Tableau 1 ● Décomposition des prestations hors ONDAM (en M€)
 
 <!-- tableau id=p091-t077 pages=91 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3729,23 +3605,19 @@ en millions d’euros
 | S DSS SDEPF 6A |  |  |  |  |  |  |
 <!-- /tableau -->
 
-###### Tableau 2 ● Les pensions d’invalidité (en M€)
-
 <!-- tableau id=p091-t263 pages=91 -->
-Tableau 2 ● Les pensions d’invalidité (en M€)
+- **Titre** : Tableau 2 ● Les pensions d’invalidité (en M€)
 
 |  | 2 019 2020 2021 (p) 2022 (t) |
 | --- | --- |
 | MONTANTS NETS | 7 619 7 714 7 699 7 882 |
 | › Progession en valeur dont revalorisation dont effet volume | 1,7% 1,2% -0,2% 2,4% 0,5% 0,7% 0,2% 1,2% 1,2% 0,5% -0,4% 1,2% |
+
+- **Source** : DSS/SDEPF/6A. Champ : tous régimes
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A. Champ : tous régimes
-
-###### Tableau 3 ● Les prestations d’incapacité permanente servies par la branche AT-MP (en M€)
-
 <!-- tableau id=p091-t366 pages=91 -->
-Tableau 3 ● Les prestations d’incapacité permanente servies par la branche AT-MP (en M€)
+- **Titre** : Tableau 3 ● Les prestations d’incapacité permanente servies par la branche AT-MP (en M€)
 
 |  | 2 019 2 020 2021 (p) 2022 (t) |
 | --- | --- |
@@ -3762,16 +3634,16 @@ Source : DSS/SDEPF/6A.
 ###### Tableau 4 ● Les indemnités journalières pour congés maternité, paternité et pour accueil de l’enfant
 
 <!-- tableau id=p091-t495 pages=91 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 |  | 2 019 % | 2020 % | 2021 (p) % | 2022 (t) % |
 | TOTAL INDEMNITES JOURNALIERES | 3 345 1,0 | 3 277 -2,0 | 3 493 6,6 | 3 771 7,9 |
 | › IJ maternité IJ paternité et d'accueil de l'enfant | 3 102 1,1 244 0,4 | 3 041 -2,0 236 -3,0 | 3 087 1,5 406 72,1 | 3 158 2,3 613 50,9 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 5 ● L’allocation d’éducation de l’enfant handicapé
 
@@ -3786,7 +3658,6 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 92 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 92 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Les dépenses d’actions de prévention en forte hausse en 2020
 
@@ -3812,7 +3683,6 @@ Les charges du fonds d’indemnisation des victimes de l’amiante (FIVA) ont di
 
 <!-- p. 93 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 93 -->
 
 Encadré 1 ● Le fonds de cessation anticipée d'activité des travailleurs de l'amiante (FCAATA) Les LFSS pour 1999, 2000 et 2001 ont mis en place un dispositif de cessation anticipée d’activité ouvert à partir de 50 ans aux salariés du régime général atteints de maladies professionnelles liées à l’amiante ou ayant travaillé dans des établissements de fabrication de matériaux contenant de l'amiante, du flocage et de calorifugeage à l'amiante ou de construction et de réparation navales. Le champ des salariés éligibles a été étendu en 2000 aux dockers professionnels et en 2002 aux personnels portuaires de manutention. Depuis 2003, il est également ouvert aux salariés agricoles atteints de maladies professionnelles liées à l’amiante. Les allocations de cessation anticipée d'activité sont prises en charge par le fonds de cessation anticipée d'activité des travailleurs de l’amiante (FCAATA). Le fonds prend également à sa charge les cotisations au régime de l'assurance volontaire vieillesse ainsi que les cotisations aux régimes de retraite complémentaire dues par les bénéficiaires des allocations versées par le fonds. La loi portant réforme des retraites de 2010 a maintenu pour les allocataires l’âge minimal de départ à 60 ans et l’âge de départ au taux plein à 65 ans. Pour compenser ces départs dérogatoires, un nouveau transfert au profit de la CNAV a été mis à la charge du fonds à compter de 2011. Depuis 2019, le fonds est exclusivement financé par une contribution de la branche AT-MP du régime général fixée chaque année par la LFSS, et par une contribution de la branche AT-MP du régime des salariés agricoles. A la suite d’observations de la Cour des comptes dans le cadre de sa mission de certification des comptes du régime général, le FCAATA, fonds sans personnalité morale, est consolidé depuis 2012 dans les comptes de la branche AT-MP. Du fait des opérations de consolidation, la dotation de la branche AT-MP au FCAATA n’apparaît plus dans son compte de résultat dans la mesure où l’enregistrement des dépenses réelles du fonds s’y substitue désormais.
 
@@ -3863,7 +3733,6 @@ Fonds de roulement N 95 143 116 -19,1 53 -54,2
 Sources : FIVA jusqu'en 2020 - prévisions DSS/SDEPF/6C pour 2021.
 
 <!-- p. 94 -->
-<!-- pied-page: 94 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 2.5 Les prestations de retraite
 
@@ -3895,12 +3764,11 @@ Le nombre de retraités a légèrement marqué le pas en 2020 (+1,1% après +1,3
 
 <!-- p. 95 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 95 -->
 
 ###### Tableau 1 ● Prestations légales de la branche vieillesse des régimes de base
 
 <!-- tableau id=p095-t077 pages=95 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3908,9 +3776,9 @@ en millions d’euros
 | Régimes de base | 236 831 | 2,0 | 241 967 2,2 |  | 246 107 1,7 | 252 345 | 2,5 |
 | Droits propres Droits dérivés Autres prestations nettes | 213 054 2,3 23 650 0,2 126 -- |  | 218 070 2,4 23 688 0,2 209 ++ | 90% 10% 0% | 222 246 1,9 23 668 -0,1 193 -7,8 | 228 282 2,7 23 869 0,9 194 0,6 |  |
 | Source:DSS/SDEPF/6A–Régim | esderetraite |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Note de lecture : les autres prestations nettes incluent diverses prestations (veuvage, frais mandataires judiciaires, versement forfaitaire unique, paiements hors électroniques) et les dotations nettes aux provisions pour prestations légales ainsi que les pertes sur créances irrécouvrables.
+- **Lecture** : les autres prestations nettes incluent diverses prestations (veuvage, frais mandataires judiciaires, versement forfaitaire unique, paiements hors électroniques) et les dotations nettes aux provisions pour prestations légales ainsi que les pertes sur créances irrécouvrables.
+<!-- /tableau -->
 
 ###### Graphique 1 ● Répartition des prestations de retraite entre les différents régimes de base en 2020
 
@@ -3949,7 +3817,7 @@ Source : DSS/SDEPF/6A - Régimes de retraite
 ###### Tableau 2 ● Contribution des droits propres et des droits dérivés à l’évolution des prestations
 
 <!-- tableau id=p095-t426 pages=95 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -3957,11 +3825,10 @@ en points
 | › Droits propres | 2,1 | 2,1 | 1,7 | 2,5 |
 | › Droits dérivés | 0,0 | 0,0 | 0,0 | 0,1 |
 | › Autres prestations nettes | -0,1 | 0,0 | 0,0 | 0,0 |
+
+- **Source** : DSS/SDEPF/6A – Régimes de retraite
+- **Lecture** : la contribution des droits propres à l’évolution des prestations de retraite servies par les régimes de base a été de 2,1 points en 2019 (sur +2,0% d’évolution). Graphique 2 ● Contribution des différents facteurs à l’évolution des droits propres, en neutralisant les effets de la LURA
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A – Régimes de retraite
-
-Note de lecture : la contribution des droits propres à l’évolution des prestations de retraite servies par les régimes de base a été de 2,1 points en 2019 (sur +2,0% d’évolution). Graphique 2 ● Contribution des différents facteurs à l’évolution des droits propres, en neutralisant les effets de la LURA
 
 3,0
 
@@ -4013,7 +3880,6 @@ Note de lecture : en 2020, la hausse de la pension moyenne a contribué à haute
 
 <!-- p. 96 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 96 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Par ailleurs, le relèvement de l’âge automatique du taux plein, de 65 à 67 ans, intervenant de 2016 à 2022 dans les régimes alignés et de fonctionnaires, contribue à diminuer le nombre de départs mais dans des proportions relativement faibles : les économies réalisées par la CNAV suite à ce relèvement atteindraient environ 0,3 Md€ en 2020. Le décalage de l’âge légal de 60 à 62 ans, qui se poursuit dans les régimes spéciaux, a un impact faible compte tenu du nombre restreint de bénéficiaires concernés.
 
@@ -4043,12 +3909,11 @@ Au total, en tenant compte de ces différents effets, les prestations de droit p
 
 <!-- p. 97 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 97 -->
 
 Encadré 1 ● La revalorisation des pensions La date de revalorisation des pensions des régimes de base a été décalée du 1er janvier au 1er avril en 2009, puis au 1er octobre en 2014. L’article 57 de la LFSS pour 2016 a modifié la méthode de calcul du coefficient de revalorisation qui n’est depuis lors plus fondée sur une prévision d’inflation avec des correctifs l’année suivante, mais qui est fonction de l’évolution de la valeur moyenne des indices de prix mensuels (hors tabac) calculée sur les 12 derniers mois. Le coefficient de revalorisation correspond à l’évolution de la valeur moyenne de l’indice des prix à la consommation publié par l’INSEE calculé sur la période d’août N-1 à juillet N (par rapport à la valeur moyenne de l’indice sur la période août N-2 à juillet de l’année N-1). L’allocation de solidarité aux personnes âgées (ASPA) continue d’être revalorisée au 1er avril, selon la valeur moyenne de l’indice des prix à la consommation publié par l’INSEE calculé de février N-1 à janvier N. L’article 41 de la LFSS pour 2018 a décalé la revalorisation des pensions de retraite du 1er octobre au 1er janvier de l’année suivante ; pour l’ASPA, la revalorisation a en revanche été anticipée du 1er avril au 1er janvier. De ce fait, la revalorisation effective des pensions en 2018 a été nulle au 1er octobre et l’effet de la revalorisation des pensions en moyenne annuelle ne s’est élevé qu’à 0,6% en 2018, alors qu’il aurait été de 0,85% hors mesure. La revalorisation annuelle des pensions versées a été fixée à 0,3% au 1er janvier 2019, par dérogation du taux prévu et en application de l’article 68 de la LFSS pour 2019. Au 1er janvier 2020, les pensions des retraités percevant une pension mensuelle brute totale inférieure à 2000 € ont été revalorisées de 1,0%, tandis que celles des retraités au-delà de ce seuil ont été revalorisées de 0,3% (LFSS pour 2020) ; en moyenne, sur l’ensemble des régimes de base, le taux moyen de revalorisation a été de 0,8%. Au 1er janvier 2021, la pensions des retraités a été revalorisée de manière uniforme de 0,4%. En 2022, la prévision de revalorisation des pensions reposerait sur l’inflation anticipée entre août 2020 et juillet 2021, et la revalorisation s’élèverait à 1,1%.
 
 <!-- tableau id=p097-t312 pages=97 -->
-Détail du calcul de la revalorisation des pensions en points
+- **Titre** : Détail du calcul de la revalorisation des pensions en points
 
 |  | 2019 | 2020 | 2021 | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -4139,7 +4004,6 @@ Note de lecture : le tendanciel représente la situation actuelle après prise e
 
 <!-- p. 98 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 98 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Les pensions pour retraite anticipée ont poursuivi leur repli en 2020
 
@@ -4165,12 +4029,9 @@ Enfin, certains régimes ont une structure démographique jeune comme ceux des p
 
 <!-- p. 99 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 99 -->
-
-###### Tableau 3 ● Les retraites anticipées pour carrières longues
 
 <!-- tableau id=p099-t080 pages=99 -->
-Tableau 3 ● Les retraites anticipées pour carrières longues
+- **Titre** : Tableau 3 ● Les retraites anticipées pour carrières longues
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -4179,14 +4040,14 @@ Tableau 3 ● Les retraites anticipées pour carrières longues
 | › Nombre de bénéficiaires d’une RACL en moyenne annuelle Masses de pensions RACL en M€ Contribution de la RACL à l'évolution des DP de la CNAV | 252 564 -11,7 3 204 -8,1 -0,2 | 234 357 -7,2 3 013 -6,0 -0,2 | 224 759 -4,1 2 952 -2,0 -0,1 | 204 714 -8,9 2 799 -5,2 -0,2 |
 | Ensemble des régimes de base |  |  |  |  |
 | › Masses de pensions RACL en M€ Contribution de la RACL à l'évolution des DP | 5 923 -6,5 -0,3 | 5 473 -7,6 -0,2 | 5 477 0,1 0,0 | 5 452 -0,5 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - régimes de retraite
+- **Source** : DSS/SDEPF/6A - régimes de retraite
+<!-- /tableau -->
 
 ###### Tableau 4 ● Prestations légales nettes des régimes de base
 
 <!-- tableau id=p099-t230 pages=99 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4200,16 +4061,16 @@ en millions d’euros
 | ›› Exploitants agricoles CNAVPL (régime de base) SASPA CNBF CAVIMAC | 6 973 -2,7 1 684 5,2 630 4,7 180 7,2 161 -4,6 | 6 808 -2,4 1 774 5,3 645 2,5 191 6,1 155 -3,6 | 3% 1% 0% 0% 0% | 6 648 -2,3 1 873 5,6 642 -0,6 207 8,2 149 -3,8 | 6 526 -1,8 1 991 6,3 644 0,3 226 9,3 151 1,1 |
 | ›› Autres régimes de base | 9 628 -0,8 | 9 574 -0,6 | 4% | 9 519 -0,6 | 9 539 0,2 |
 | › Ensemble des régimes de base | 236 831 2,0 | 241 967 2,2 |  | 246 107 1,7 | 252 345 2,5 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A -Régimes de retraite
+- **Source** : DSS/SDEPF/6A -Régimes de retraite
+<!-- /tableau -->
 
 * dont Opéra de Paris, Comédie française, l’Assemblée Nationale, les Sapeurs-pompiers volontaires...
 
 ###### Tableau 5 ● Contribution des régimes à l’évolution, hors revalorisation, de l’ensemble des prestations
 
 <!-- tableau id=p099-t511 pages=99 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -4226,7 +4087,6 @@ en points
 Source : DSS/SDEPF/6A - Régimes de retraite
 
 <!-- p. 100 -->
-<!-- pied-page: 100 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 2.6 Les prestations familiales
 
@@ -4258,12 +4118,9 @@ En 2021, les prestations consacrées à la petite enfance rebondiraient (+4,6%) 
 
 <!-- p. 101 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 101 -->
-
-###### Tableau 1 ● Dépenses de prestations financées par la CNAF
 
 <!-- tableau id=p101-t070 pages=101 -->
-Tableau 1 ● Dépenses de prestations financées par la CNAF
+- **Titre** : Tableau 1 ● Dépenses de prestations financées par la CNAF
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4277,7 +4134,7 @@ Tableau 1 ● Dépenses de prestations financées par la CNAF
 | Total des prestations légales financées par la CNAF | 31 406 -0,3 | 31 295 -0,4 | 100% | 30 110 -3,8 | 30 092 -0,1 |
 | › Majorations pour enfants à charge Prestations extralégales Congé paternité TOTAL PRESTATIONS* FINANCEES PAR LA CNAF | 4 927 1,3 5 615 3,3 263 0,3 42 211 0,4 | 4 994 1,4 5 636 0,4 258 -1,9 42 183 -0,1 |  | 5 045 1,0 5 844 3,7 451 74,6 41 450 -1,7 | 5 136 1,8 6 001 2,7 680 50,9 41 909 1,1 |
 
-Source:DSS/SDEPF/6A–CNAF Champ:tousrégimes Franceentière horsMayotte
+- **Source** : DSS/SDEPF/6A–CNAF Champ:tousrégimes Franceentière horsMayotte
 <!-- /tableau -->
 
 (*) Sont aussi présentées ici, à titre indicatif, les dépenses plus larges que les seules prestations légales : les majorations de pensions pour enfants à charge ainsi que le congé paternité qui sont comptablement des transferts de la branche famille vers les autres branches. Ces charges, ainsi que les prestations extralégales, sont analysées en fiche 4.5.
@@ -4294,7 +4151,6 @@ Note : les mesures de revalorisation limitée à 0,3% de la BMAF décidées en L
 
 <!-- p. 102 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 102 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les prestations versées au titre de l’allocation de base et de la prime de naissance seraient quasi-stables (+0,3%), malgré le repli des naissances, en raison de la réforme de la prime de naissance, qui avance le versement de la prime au 7ème mois de grossesse, alors qu’elle était versée au 2ème mois après la naissance précédemment (+0,2 Md€ en 2021). Sans cette mesure, les prestations versées au titre de l’allocation de base et de la prime de naissance baisseraient de 5,1%.
 
@@ -4324,29 +4180,25 @@ En 2022, avant mesures nouvelles du PLFSS, les prestations versées seraient qua
 
 <!-- p. 103 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 103 -->
 
 ###### Tableau 2 ● Contribution à l’évolution de la dépense, par prestation
 
 <!-- tableau id=p103-t100 pages=103 -->
-en points
+- **Titre** : en points
 
 |  | 2018 2019 2020 2021(p) 2022(p) |
 | --- | --- |
 | Prestations d'entretien Prestation d'accueil du jeune enfant (PAJE) Autres prestations | 1,2 0,4 1,9 -1,6 0,6 -1,2 -0,8 -2,3 1,7 -0,7 0,3 0,2 0,3 -0,7 0,0 |
 | › Evolution des prestations légales | 0,2% -0,3% -0,4% -3,8% -0,1% |
 
-Source : DSS/SDEPF/6A – CNAF.
+- **Source** : DSS/SDEPF/6A – CNAF.
+- **Champ** : tous régimes, France entière hors Mayotte.
 <!-- /tableau -->
-
-Champ : tous régimes, France entière hors Mayotte.
 
 Encadré 1 ● Méthodologie de la décomposition de l’évolution des prestations familiales Les prestations familiales sont exprimées en proportion de la base mensuelle des allocations familiales (BMAF). L’effet revalorisation automatique mesure l’impact de sa revalorisation, à l’exception des prises en charge des cotisations du complément mode de garde pour lesquelles on utilise l’évolution du SMIC, qui fournit la meilleure approximation de l’évolution des rémunérations des assistantes maternelles et gardes à domicile. La LFSS pour 2016 a modifié la méthode de calcul du coefficient de revalorisation de la BMAF. Afin d’améliorer la lisibilité des modalités de revalorisation et d’éviter à l’avenir des correctifs négatifs, la revalorisation suit désormais l’évolution de la valeur moyenne des indices de prix mensuels (hors tabac) calculée sur les 12 derniers mois. Le coefficient de revalorisation correspond donc dorénavant à l’évolution de la valeur moyenne de l’indice des prix à la consommation publié par l’Insee calculée sur la période de février N-1 à janvier N (par rapport à la valeur moyenne de l’indice sur la période février N-2 à janvier de l’année N-1). En 2019, la LFSS a limité la revalorisation des prestations légales à 0,3%. Cette mesure a été reconduite en 2020 par la LFSS pour 2020.
 
-###### Tableau 3 ● Calcul du taux de revalorisation appliqué à la BMAF
-
 <!-- tableau id=p103-t393 pages=103 -->
-Tableau 3 ● Calcul du taux de revalorisation appliqué à la BMAF
+- **Titre** : Tableau 3 ● Calcul du taux de revalorisation appliqué à la BMAF
 
 |  | 2018 2019 2020(p) 2021(p) 2022(p) |
 | --- | --- |
@@ -4359,7 +4211,6 @@ L’effet mesures nouvelles correspond à l’impact des réformes mises en œuv
 #### 2.6 • Les prestations familiales
 
 <!-- p. 104 -->
-<!-- pied-page: 104 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 2.7 La gestion administrative
 
@@ -4387,7 +4238,6 @@ L’évolution des dépenses de gestion au cours des exercices depuis 2013 refl�
 
 <!-- p. 105 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 105 -->
 
 - la réduction des effectifs, à un rythme modulé en fonction de la situation de chaque branche ;
 
@@ -4453,10 +4303,8 @@ Les dépenses brutes somment les dépenses de gestion administrative figurant da
 
 #### 2.7 • La gestion administrative
 
-###### Tableau 2 ● Evolution réelle des effectifs des branches du régime général (source : données CIASSP)
-
 <!-- tableau id=p105-t631 pages=105 -->
-Tableau 2 ● Evolution réelle des effectifs des branches du régime général (source : données CIASSP)
+- **Titre** : Tableau 2 ● Evolution réelle des effectifs des branches du régime général (source : données CIASSP)
 
 | ET P mo yen annuel (so urce: do nnées C IA SSP ) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Evo l. 19-20 | Evo l. 07-20 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4465,15 +4313,14 @@ Tableau 2 ● Evolution réelle des effectifs des branches du régime général 
 | R etraite | 14 149 | 14 083 | 13 932 | 13 835 | 13 743 | 13 548 | 13 386 | 13 072 | 12 965 | 12 947 | 12 739 | 12 088 | 11 898 | 13 245 | 11,3% | -6,4% |
 | R eco uvrement | 14 183 | 14 303 | 14 021 | 13 962 | 14 154 | 14 127 | 13 767 | 13 484 | 13 383 | 13 343 | 13 281 | 13 226 | 13 336 | 15 112 | 13,3% | 6,6% |
 | T o tal R G | 159 413 | 157 908 | 158 551 | 155 851 | 153 642 | 152 534 | 151 178 | 148 268 | 148 090 | 147 033 | 146 246 | 144 001 | 141 857 | 147 332 | 3,9% | -7,6% |
-<!-- /tableau -->
 
-Note de lecture : les chiffres de la branche maladie intègrent les effectifs du réseau UGECAM. En 2020, l’augmentation des effectifs au sein des branches Maladie, Retraite et Recouvrement est due à l’intégration des effectifs de l’ex RSI.
+- **Lecture** : les chiffres de la branche maladie intègrent les effectifs du réseau UGECAM. En 2020, l’augmentation des effectifs au sein des branches Maladie, Retraite et Recouvrement est due à l’intégration des effectifs de l’ex RSI.
+<!-- /tableau -->
 
 [^1]: 1 en intégrant en 2017 les dépenses équivalentes réintégrées en 2020 du RSI et du fonds national d’action sociale de la CNAF
 
 <!-- p. 106 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 106 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 - le renforcement des mutualisations entre organismes, qu’il s’agisse de fonctions métier (gestion des rachats de trimestres à la CNAV) ou de support (gestion de la paie à la CNAF ; mutualisations des capacités d’éditique de la CNAM, de l’URSSAF Caisse nationale et de la MSA, à partir de 2021, dans le cadre du projet CEREUS), au niveau local ou national voire en interbranches. La branche maladie a, quant à elle, retenu un périmètre couvrant 12 processus relevant d’une logique de mutualisation de niveau national (ex : création de centres nationaux pour la paie ou le capital décès) ou de niveau régional (ex : création de plusieurs pôles régionaux en fonction des processus concernés : rentes, recours contre tiers, etc.). Les possibilités offertes aux organismes ont encore été accrues depuis la LFSS pour 2016 qui autorise des mutualisations interbranches ou inter-régimes dans d’autres activités, support ou métier.
 
@@ -4501,10 +4348,9 @@ Les dépenses de personnel forment, logiquement pour un secteur de service, 78% 
 
 <!-- p. 107 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 107 -->
 
 <!-- tableau id=p107-t054 pages=107 -->
-Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des branches du régime général
+- **Titre** : Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des branches du régime général
 
 | Les délais de traitement | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4527,9 +4373,9 @@ Tableau 3 ● Evolution de quelques indicateurs de la qualité de service des br
 | Retraite | Déclarations annuelles des données sociales (DADS) dématérialisées (en%) | 99,4 | 99,6 | 99,6 | 99,8 | 99,8 | 99,8 | 99,9 | 100 |
 | Recouvrement | Taux de paiements dématérialisés en montants (en%) | 96,6 | 98,4 | 98,2 | 98,5 | 99 | 99,5 | 99,7 | 99,9 |
 |  | Taux de dématérialisation des paiements des cotisations employeurs en nombre de comptes (en %) | ND | ND | 87 | 90,3 | 94,1 | 97,1 | 98,2 | 98,9 |
-<!-- /tableau -->
 
-Source : DSS-SD4/A avec données caisses
+- **Source** : DSS-SD4/A avec données caisses
+<!-- /tableau -->
 
 ###### Graphique 1 ● Evolution 2007-2021 (p) des dépenses de gestion du régime général (base 100 en 2007), hors investissements
 
@@ -4545,7 +4391,6 @@ La courbe présente 2 valeurs sur 2017-2021, l’une présentant les dépenses e
 
 <!-- p. 108 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 108 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 En 2020, les dépenses de personnel ont globalement augmenté de près de 13%. Cette augmentation est principalement liée à l’intégration des effectifs de l’ex RSI au sein du régime général, ainsi qu’à l’intégration des frais de gestion de l’action sociale au sein du budget de gestion de la CNAF. En comparant à périmètre égal1, la variation est alors de +2%. Alors que les organismes poursuivent les efforts en matière de diminutions d’effectifs, la gestion de la crise sanitaire a nécessité des dépenses supplémentaires en raison, d’une part des primes accordées (indemnités télétravail, primes Covid) et d’autre part, des recrutements de personnel en CDD pour assurer la mise en place des dispositifs de contact tracing et accompagner la reprise du recouvrement.
 
@@ -4571,7 +4416,6 @@ Les investissements immobiliers ont connu une diminution de 33% en 2020 en raiso
 
 <!-- p. 109 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 109 -->
 
 ###### Graphique 2 ● Evolution 2007-2021(p) des dépenses de gestion du régime général par branche (base 100 en 2007), hors investissements
 
@@ -4600,7 +4444,6 @@ ETP moyen annuel
 A uto no mie 116 126
 
 <!-- p. 110 -->
-<!-- pied-page: 110 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 2.8 L’action sociale et la prévention
 
@@ -4630,26 +4473,21 @@ Hors crédits d’investissement, les dépenses d’action sociale et de préven
 
 <!-- p. 111 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 111 -->
-
-###### Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement pour 2021
 
 <!-- tableau id=p111-t155 pages=111 -->
-Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement pour 2021
+- **Titre** : Tableau 1 ● Dépenses prévisionnelles d’action sociale, de prévention et d’investissement pour 2021
 
 | en milllions d'euros | dépenses hors investissement | dépenses d'investissement | total |
 | --- | --- | --- | --- |
 | Action sanitaire et sociale | 6 452 | 337 | 6 789 |
 | Prévention | 413 | 0,0 | 413 |
 | Total | 6 865 | 337 | 7 202 |
+
+- **Source** : DSS/SD4/4A à partir de données CNAM, CNAV et CNAF
 <!-- /tableau -->
 
-Source : DSS/SD4/4A à partir de données CNAM, CNAV et CNAF
-
-###### Tableau 2 ● Evolution à périmètre courant des dépenses d’action sociale et de prévention 2010-2021 (p)
-
 <!-- tableau id=p111-t381 pages=111 -->
-Tableau 2 ● Evolution à périmètre courant des dépenses d’action sociale et de prévention 2010-2021 (p)
+- **Titre** : Tableau 2 ● Evolution à périmètre courant des dépenses d’action sociale et de prévention 2010-2021 (p)
 
 | ASS & Prévention hors investissement | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (p) | Evol 20-21 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4675,7 +4513,6 @@ Note de lecture : A partir de 2020, les frais de gestion de l’action sociale d
 
 <!-- p. 112 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 112 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### L’action sanitaire et sociale
 
@@ -4701,7 +4538,6 @@ La précédente COG portait une orientation structurante en faveur du logement d
 
 <!-- p. 113 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 113 -->
 
 ###### Graphique 1 ● Evolution des dépenses d’action sociale et de prévention (hors investissement, base 100 en 2009)
 
@@ -4713,7 +4549,6 @@ Note de lecture : A partir de 2020, les frais de gestion de l’action sociale d
 
 <!-- p. 114 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: 114 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Sur la COG 2018-2022, l’assurance retraite développe des outils innovants de prévention de la perte d’autonomie à destination de nouveaux publics de retraités, notamment grâce à leurs aidants, ainsi qu’en direction des professionnels. L’assurance retraite s’appuie notamment sur la filière « silver économie » pour faire émerger à côté des solutions e-santé de nouvelles réponses techniques.
 
@@ -4735,7 +4570,6 @@ Les dépenses d’action sanitaire et sociale relatives à des prestations spéc
 
 <!-- p. 115 -->
 <!-- entete-page: 2 • Les dépenses -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 115 -->
 
 ##### La prévention, l’éducation et l’information sanitaire
 
@@ -4754,7 +4588,6 @@ L’année 2017 a été marquée par la création d’un fonds de lutte contre l
 # 3. ECLAIRAGES
 
 <!-- p. 118 -->
-<!-- pied-page: 118 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 3.1 L’impact de la crise sanitaire sur l’activité hospitalière en 2020
 
@@ -4798,7 +4631,6 @@ Lecture : Le nombre de séjours réalisés en avril 2020 a diminué de -53% par 
 
 <!-- p. 119 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 119 -->
 
 ##### Une activité MCO affectée différemment selon les catégories d’activités de soins
 
@@ -4841,14 +4673,12 @@ Au dernier trimestre 2020, marqué par la seconde vague épidémique, les baisse
 | › | \+10% 0 -10% -20% -30% -40% -50% -60% -70% -80% | Janv Fév | Mars |  |  | Avril |  |  | Mai |  | Juin | Juillet Août |  | Sept | Oct |  |  | Nov | Déc |  |  |
 | › (+1 JO*) Médecine Source : PMSI MCO – ATIH |  |  |  |  |  |  |  | (-2 JO*) Chirurgie |  |  | (+2 JO*)(-1 JO*) InTteercvhenniqtiounens el peu invasives |  |  | (+1 JO*)(-1 JO*)(+1 JO*)(+1 JO*) Obstétrique *JO = jours ouvrés (cf. encadré |  |  |  |  |  |  | 2) |
 
-Source : PMSI MCO – ATIH
+- **Source** : PMSI MCO – ATIH
+- **Lecture** : Le nombre de séjours de chirurgie réalisés au mois d’avril 2020 a diminué de -75% par rapport au mois d’avril 2019.
 <!-- /tableau -->
-
-Lecture : Le nombre de séjours de chirurgie réalisés au mois d’avril 2020 a diminué de -75% par rapport au mois d’avril 2019.
 
 <!-- p. 120 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 120 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### L’impact de la crise sanitaire dépend des spécificités de prise en charge en MCO
 
@@ -4894,7 +4724,6 @@ Source : PMSI MCO – ATIH                                                      
 
 <!-- p. 121 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 121 -->
 
 ###### Graphique 6 ● Evolutions mensuelles du nombre de séjours MCO 2020/2019 - secteur ex-OQN
 
@@ -4922,7 +4751,6 @@ Encadré 1 ● Les catégories d’activité de soins et les groupes de planific
 
 <!-- p. 122 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 122 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### L’hospitalisation à domicile mobilisée durant la crise sanitaire
 
@@ -4942,9 +4770,9 @@ Quel que soit le mois, l’activité d’HAD augmente en 2020 par rapport à 201
 | Séjours | 254,1 | 16,0% (+ 35 100 séjours) | 9,4% (+20 700 séjours |
 | Patients | 151,4 | 20,0% (+25 300 patients) | 9,6% (+12 100 patients) |
 | Journées | 6 535,5 | 10,9% (+ 641 000 journées) | 7,3% (+432 000 journées) |
-<!-- /tableau -->
 
-Source : PMSI HAD – ATIH
+- **Source** : PMSI HAD – ATIH
+<!-- /tableau -->
 
 ##### Une adaptation traduite par l’évolution de la structure d’activité en HAD
 
@@ -4988,7 +4816,6 @@ Source : PMSI HAD – ATIH
 
 <!-- p. 123 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 123 -->
 
 ###### Graphique 9 ● Evolution du nombre de journées HAD entre 2019 et 2020 par mode de prise en charge
 
@@ -5001,7 +4828,6 @@ Encadré 2 ● Sources et notions Source de données MCO : PMSI MCO 2019 et 2020
 Encadré 3 ● Pour aller plus loin Analyse de l’activité hospitalière 2020 sur le site ATIH :  synthèse PDF qui présente des analyses plus détaillées par champ https://www.atih.sante.fr/panorama-national-de-l-activite-hospitaliere Fichiers nationaux par champ d’activité sur la plateforme ScanSanté : éléments chiffrés par agrégat d’activité (effectifs et évolutions) https://www.scansante.fr/applications/analyse-activite-nationale Outil de restitution et analyse des séjours Covid : indicateurs de prise en charge des patients COVID par les établissements de santé https://scancovid.scansante.fr/scancovid/
 
 <!-- p. 124 -->
-<!-- pied-page: 124 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 3.2 La réforme de financement des structures de médecine d’urgence
 
@@ -5028,7 +4854,7 @@ Public et privé non
 Privé "ex-OQN"
 
 <!-- tableau id=p124-t376 pages=124 -->
-lucratif "ex-DG"
+- **Titre** : lucratif "ex-DG"
 
 |  |
 | --- |
@@ -5045,9 +4871,9 @@ lucratif "ex-DG"
 | 40-59 ans 19% 25% |
 | › 12% 15% 60-79 ans |
 | 80 ans et plus 6% 5% |
-<!-- /tableau -->
 
-Source : SNDS (DCIR-PMSI) et Statistique Annuelle des Etablissements de santé (SAE), France entière, tous régimes - Traitement DSS
+- **Source** : SNDS (DCIR-PMSI) et Statistique Annuelle des Etablissements de santé (SAE), France entière, tous régimes - Traitement DSS
+<!-- /tableau -->
 
 #### Le financement des structures de médecine d’urgence
 
@@ -5061,12 +4887,11 @@ Le « forfait annuel urgences » (FAU) est destiné à couvrir par ailleurs les 
 
 <!-- p. 125 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 125 -->
 
 ###### Tableau 2 ● Financement des urgences et des SMUR en 2019
 
 <!-- tableau id=p125-t100 pages=125 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | € | % |
 | --- | --- | --- |
@@ -5078,9 +4903,9 @@ En millions d’euros
 | Prime de risque urgences et forfait activité isolée urgence (FAI U) | 72 | 1% |
 | Mission d'intérêt général milieux périlleux | 3 | 0% |
 | Total | 4900 |  |
-<!-- /tableau -->
 
-Source : DGOS
+- **Source** : DGOS
+<!-- /tableau -->
 
 En cas d’hospitalisation consécutive à un passage aux urgences, seul le séjour hospitalier hors urgence est facturé au patient par les établissements de santé (selon la grille tarifaire des groupes homogènes de séjour – GHS). Ensuite, une quote-part GHS est réallouée en interne aux structures d’urgences en tant que contribution à leur financement.
 
@@ -5150,7 +4975,6 @@ Encadré 1  ●  Le financement des urgences en 2020 Face à l'épidémie de Cov
 
 <!-- p. 126 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 126 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Une réforme du financement des urgences décidée en LFSS 2020
 
@@ -5182,7 +5006,6 @@ Le forfait à l’activité. Ces nouveaux forfaits, pris en charge à 100% par l
 
 <!-- p. 127 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 127 -->
 
 1° Un forfait de base dépendant de l’âge du patient, majoré lorsque le patient est arrivé en ambulance ou selon la lourdeur de la prise en charge (estimée à l’aide de la classification des malades aux urgences, CCMU) ;
 
@@ -5213,7 +5036,6 @@ III Etude d’impact de l’article 28 du PLFSS 2021.
 IV En effet, la réforme prévoit de rediriger une partie du financement des tarifs MCO vers cette dotation. Au 1er mars 2021, les tarifs UHCD concernés ont été diminués de 25% et l’équivalent de la recette perdue est venue alimenter la dotation populationnelle. Une baisse équivalente est prévue en mars 2022 pour atteindre l’objectif de 50% de transfert vers la dotation populationnelle.
 
 <!-- p. 128 -->
-<!-- pied-page: 128 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 3.3 L’impact de la crise sanitaire sur les dépenses de dispositifs médicaux
 
@@ -5267,12 +5089,9 @@ En 2020, les dépenses remboursées de DM de type générique s’élèvent à 7
 
 <!-- p. 129 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 129 -->
-
-###### Tableau 1 ● Evolution des montants remboursés par titre de la LPP depuis 2015
 
 <!-- tableau id=p129-t067 pages=129 -->
-Tableau 1 ● Evolution des montants remboursés par titre de la LPP depuis 2015
+- **Titre** : Tableau 1 ● Evolution des montants remboursés par titre de la LPP depuis 2015
 
 | Part du TCAM TCAM 2015 2016 2017 2018 2019 2020 total en Croissance 2015 à 2015 à (Md€) (Md€) (Md€) (Md€) (Md€) (Md€) 2020 2020/2019 2019 2020 (%) |
 | --- |
@@ -5357,7 +5176,6 @@ Les dispositifs et prestations destinés au maintien et aux soins à domicile (t
 
 <!-- p. 130 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 130 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ###### Graphique 5 ● Décomposition de la croissance des dépenses remboursées en de ville
 
@@ -5417,10 +5235,8 @@ Source : Calculs DSS/SD6/6B d’après données DCIR / SNDS en juillet 2021.
 
 En ville, plusieurs catégories de dispositifs ont connu une diminution du niveau des remboursements en 2020, dans le contexte de la crise sanitaire. Parmi elles, les cinq catégories les plus touchées sont les orthoprothèses, les orthèses plantaires, les appareils divers de correction orthopédique et les fauteuils roulants, à propulsion manuelle et par moteur électrique. En cumulé, les remboursements au titre de ces catégories baissent de 539 M€, dont 278 M€ pour les cinq postes les plus contributeurs (cf. tableau 2). La limitation des déplacements de longue distance en raison de la crise aurait pu conduire à diminuer le nombre de blessés de la route (-21% selon l’Observatoire national interministériel de la sécurité routière) et, par conséquent, le besoin de ce type d’équipement.
 
-###### Tableau 2 ● Top 5 des sous-chapitres* ayant le plus contribué à la décroissance des montants remboursés en ville en 2020
-
 <!-- tableau id=p130-t477 pages=130 -->
-Tableau 2 ● Top 5 des sous-chapitres* ayant le plus contribué à la décroissance des montants remboursés en ville en 2020
+- **Titre** : Tableau 2 ● Top 5 des sous-chapitres* ayant le plus contribué à la décroissance des montants remboursés en ville en 2020
 
 | Ecart Contribution Croissance Rang Libellé 2020-2019 à la 2020/2019 (M€) croissance | Ecart Contribution Croissance Rang Libellé 2020-2019 à la 2020/2019 (M€) croissance |
 | --- | --- |
@@ -5437,7 +5253,6 @@ A l’inverse, certains postes de dépenses ont poursuivi leur croissance malgr�
 
 <!-- p. 131 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 131 -->
 
 #### Evolution de la dépense à l’hôpital
 
@@ -5507,12 +5322,11 @@ Source : Calculs DSS/SD6/6B d’après données PMSI /ATIH en juillet 2021. La b
 | Total des 5 derniers sous-chapitres Total des sous-chapitres que tirent negativement la croissance | -182 -13,2% -9,01 pt -202 -12% -9,98 pt |
 | › Total des sous-chapitres que tirent positivement la croissance | 23 8% +1,13 pt |
 | Total remboursements à l'hôpital | -179 -8,9% 8,85 pt |
+
+- **Source** : Calculs DSS/SD6/6B d’après données PMSI / ATIH en juillet 2021. (1) SNITEM info, n. 219, automne 2020. (2) Les DM de titre III et V sont inscrits sur la liste en sus en établissement de santé, ils sont à ce titre pris en charge en sus des prestations d’hospitalisation.
 <!-- /tableau -->
 
-Source : Calculs DSS/SD6/6B d’après données PMSI / ATIH en juillet 2021. (1) SNITEM info, n. 219, automne 2020. (2) Les DM de titre III et V sont inscrits sur la liste en sus en établissement de santé, ils sont à ce titre pris en charge en sus des prestations d’hospitalisation.
-
 <!-- p. 132 -->
-<!-- pied-page: 132 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 3.4 Eclairage international : protection contre les restes à charge élevés en santé (Belgique, Allemagne, Pays-Bas)
 
@@ -5548,7 +5362,6 @@ Les patients non exonérés, soit du forfait journalier hospitalier qui n’est 
 
 <!-- p. 133 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 133 -->
 
 ##### Des restes à charges limités par l’intervention des organismes complémentaires
 
@@ -5566,10 +5379,8 @@ Le rôle des assurances santé complémentaires en France, consistant à finance
 
 De plus, comme l’a rappelé récemment la Cour des comptesvi, outre les exonérations, la France ne dispose pas de mécanisme global permettant de limiter les risques de restes à charge élevés, notamment pour les personnes n’ayant pas d’assurance maladie complémentaire. Or certains de nos pays voisins ont mis en place de tels mécanismes (Allemagne, Belgique, Pays Bas, Suède, Suisse).
 
-###### Tableau 1 ● Répartition des séjours hospitaliers avec au moins une nuitée, en MCO, selon les motifs d’exonération des restes à charge (2019)
-
 <!-- tableau id=p133-t472 pages=133 -->
-Tableau 1 ● Répartition des séjours hospitaliers avec au moins une nuitée, en MCO, selon les motifs d’exonération des restes à charge (2019)
+- **Titre** : Tableau 1 ● Répartition des séjours hospitaliers avec au moins une nuitée, en MCO, selon les motifs d’exonération des restes à charge (2019)
 
 |  |  |
 | --- | --- |
@@ -5578,13 +5389,12 @@ Tableau 1 ● Répartition des séjours hospitaliers avec au moins une nuitée, 
 | ›› Aucun motif d’exonération (médecine hors ALD) | 21 % |
 | ›› Patient dont le séjour a inclus la réalisation d’un acte coûteux (séjours de chirurgie hors ALD) | 12,7 % |
 | › Patient exonéré du forfait journalier hospitalier mais pas du ticket modérateur | 0,3 % |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité Sociale
+- **Source** : Direction de la Sécurité Sociale
+<!-- /tableau -->
 
 <!-- p. 134 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 134 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Le « maximum à facturer » : plafonds de restes à charge en fonction du revenu en Belgique
 
@@ -5630,7 +5440,6 @@ D’après la loi, la cotisation annuelle proposée par une mutuelle ne doit pas
 
 <!-- p. 135 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 135 -->
 
 #### En Allemagne, des plafonds de restes à charge définis à la fois par l’assurance maladie et par l’administration fiscale
 
@@ -5661,7 +5470,6 @@ panier de soin de l’assurance maladie, les transports sanitaires, les disposit
 
 <!-- p. 136 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 136 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ###### Tableau 4 ● Seuils de taux d’efforts à partir desquels les dépenses de santé sont déductibles de l’assiette de l’impôt sur le revenu en Allemagne (2019)
 
@@ -5707,7 +5515,6 @@ Enfin, les personnes vivant dans un quartier défavorisé du pays ont une probab
 
 <!-- p. 137 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 137 -->
 
 ###### Graphique 2 ● Evolution de la franchise au premier euro néerlandaise entre 2008 et 2021
 
@@ -5722,7 +5529,6 @@ i Adjerad et Courtejoie, DREES, 2021. Des restes à charge après assurance mala
 iii Adjerad et Courtejoie, DREES, 2021. Hospitalisation : des restes à charge après assurance maladie obligatoire plus élevés en soins de suite et de réadaptation et en psychiatrie. Études et résultats, 1192. iv Op. cit. supra v Op. cit. ii vi Cour des comptes, juin 2021. Les complémentaires santé. vii Vektis, 2019 Zorgthermometer. viii Esch, Thamar E. M. van, Anne E. M. Brabers, Christel E. van Dijk, Lisette Gusdorf, Peter P. Groenewegen, et Judith D. de Jong, 2017. Increased Cost Sharing and Changes in Noncompliance with Specialty Referrals in The Netherlands. Health Policy 121, nᵒ 2. ix Dijk, Christel E. van, Judith D. de Jong, Robert A. Verheij, Tessa Jansen, Joke C. Korevaar, et Dinny H. de Bakker, 2016. Compliance with referrals to medical specialist care: patient and general practice determinants: a cross-sectional study. BMC Family Practice 17, nᵒ 1.
 
 <!-- p. 138 -->
-<!-- pied-page: 138 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 3.5 Sous-déclaration des maladies professionnelles et accidents du travail
 
@@ -5776,7 +5582,6 @@ Source : CNAM – DRP ; calculs DSS
 
 <!-- p. 139 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 139 -->
 
 ##### Le transfert à la branche maladie
 
@@ -5847,12 +5652,9 @@ Encadré 2 • Méthodologie d’évaluation de la sous-déclaration Les dépens
 
 <!-- p. 140 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 140 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
-
-###### Tableau 1 ● Évaluation de la sous-déclaration des AT et MP en 2020
 
 <!-- tableau id=p140-t072 pages=140 -->
-Tableau 1 ● Évaluation de la sous-déclaration des AT et MP en 2020
+- **Titre** : Tableau 1 ● Évaluation de la sous-déclaration des AT et MP en 2020
 
 | Pathologies professionnelles › TMS | Pathologies professionnelles › Canal carpien › Tendinopathies de l'épaule › Tendinopathies du coude › Tendinopathies main et doigts | Nombre de cas Coût moyen Coût de la sous-sous-déclarés annuel (€) déclaration (M€) › 4 100 à 15 600 3 280 13 à 51 › 14 100 à 32 400 11 030 155 à 357 › 8 300 à 24 000 5 550 46 à 133 › 5 000 à 7 600 3 950 20 à 30 | Explication de l'intervalle › Intervalle de confiance des études épidémiologiques |
 | --- | --- | --- | --- |
@@ -5866,9 +5668,9 @@ Tableau 1 ● Évaluation de la sous-déclaration des AT et MP en 2020
 | › | dont AT avec arrêt | 224 400 290 66 |  |
 | › | dont AT sans arrêt | 525 900 80 44 |  |
 | Total |  | 1230 à 2112 |  |
-<!-- /tableau -->
 
-Source : Rapport de la commission L. 176-2, 2021 ; Note : TMS = troubles musculo-squelettiques ; BPCO = broncho-pneumopathies chroniques obstructives
+- **Source** : Rapport de la commission L. 176-2, 2021 ; Note : TMS = troubles musculo-squelettiques ; BPCO = broncho-pneumopathies chroniques obstructives
+<!-- /tableau -->
 
 Des données épidémiologiques plus récentes et précises
 
@@ -5900,14 +5702,11 @@ En 2017 (dernière année disponible) au moins 1,68 million d’accidents du tra
 
 <!-- p. 141 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 141 -->
 
 Encadré 3 ● Enquête sur les maladies à caractère professionnel (MCP) L’enjeu majeur en termes de santé publique des maladies à caractère professionnel (MCP) conduit Santé publique France à réaliser une surveillance épidémiologique pour quantifier et suivre les expositions professionnelles, les maladies en lien avec le travail et leurs conséquences sur l’emploi et la sous-reconnaissance des maladies professionnelles. L’institution élabore des indicateurs reproductibles et fiables, déjà mobilisés par les deux précédentes commissions, et portant à la fois sur les expositions professionnelles et sur les principales pathologies en lien avec le travail. MCP s’appuie un réseau de médecins du travail volontaires et leurs équipes.
 
-###### Tableau 2 ● Coût estimé de la sous-déclaration dans les trois derniers rapports de la commission, par pathologie
-
 <!-- tableau id=p141-t104 pages=141 -->
-Tableau 2 ● Coût estimé de la sous-déclaration dans les trois derniers rapports de la commission, par pathologie
+- **Titre** : Tableau 2 ● Coût estimé de la sous-déclaration dans les trois derniers rapports de la commission, par pathologie
 
 |  | Date | Effectifs, en milliers › Bas | Effectifs, en milliers › Haut | Coûts, en M€ › Bas Haut |
 | --- | --- | --- | --- | --- |
@@ -5939,10 +5738,8 @@ La prise en compte de l’évolution du nombre de sinistres reconnus par la bran
 
 Source : Rapport de la commission L. 176-2, 2021
 
-###### Tableau 3 ● Contribution à la hausse de la sous-déclaration estimée entre les rapports de 2017 et 2021
-
 <!-- tableau id=p141-t418 pages=141 -->
-Tableau 3 ● Contribution à la hausse de la sous-déclaration estimée entre les rapports de 2017 et 2021
+- **Titre** : Tableau 3 ● Contribution à la hausse de la sous-déclaration estimée entre les rapports de 2017 et 2021
 
 |  |  |
 | --- | --- |
@@ -5956,9 +5753,9 @@ Tableau 3 ● Contribution à la hausse de la sous-déclaration estimée entre l
 | ›› Actualisation des effectifs reconnus par la branche | -3% |
 | ›› Actualisation des coûts (hors cancer et AT) | 20% |
 | › Ecart entre la commission de 2017 et celle de 2021 (417 M€) | 100% |
-<!-- /tableau -->
 
-Source : Rapport de la commission L. 176-2, 2021
+- **Source** : Rapport de la commission L. 176-2, 2021
+<!-- /tableau -->
 
 Encadré 4 ● Principales recommandations de la commission Prenant acte du caractère plurifactoriel de la sous-déclaration des AT-MP, la commission formule des recommandations s’adressant aux acteurs de la santé au travail mais aussi aux employeurs, victimes et caisses de sécurité sociale. Ainsi, elle préconise :
 
@@ -5987,7 +5784,6 @@ Encadré 4 ● Principales recommandations de la commission Prenant acte du cara
 - la mise en place d’un suivi annuel des préconisations de la commission.
 
 <!-- p. 142 -->
-<!-- pied-page: 142 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 3.6 Les exonérations et aides au paiement ciblées liées à la crise sanitaire
 
@@ -6011,18 +5807,16 @@ Dans le cadre de la levée progressive des restrictions, la LFR pour 2021 a main
 
 La somme des taux des prélèvements sociaux concernés par l’exonération atteint, en 2020, 26% pour un salarié rémunéré sous le plafond annuel de la sécurité sociale (PASS, cf. tableau 1).
 
-###### Tableau 1 • Taux d’exonération « Covid »
-
 <!-- tableau id=p142-t597 pages=142 -->
-Tableau 1 • Taux d’exonération « Covid »
+- **Titre** : Tableau 1 • Taux d’exonération « Covid »
 
 |  |
 | --- |
 | Total sous le AT-MP (part mutualisée) UNEDIC Vieillesse Maladie Famille PASS FNAL CSA |
 | 7% 10,45% 3,45% 0,70% 0,30% 0,10% 4,05% 26,05% |
-<!-- /tableau -->
 
-Source : Annexe 5 au PLFSS pour 2021
+- **Source** : Annexe 5 au PLFSS pour 2021
+<!-- /tableau -->
 
 Cette exonération de cotisations et contributions patronales s’articule avec les dispositifs de droit commun existants : allégements généraux sur les bas salaires (AG) et taux réduits de cotisations patronales d’allocations familiales et d’assurance maladie (cf. encadré 1).
 
@@ -6032,10 +5826,8 @@ Le taux d’exonération augmente également de 6 points à partir des rémunér
 
 Encadré 1 ● Les dispositifs d’exonération de droit commun Le barème des prélèvements sociaux de droit commun prévoit l’application de taux réduits, de 6 points pour les cotisations maladie sur les rémunérations inférieures ou égales à 2,5 Smic et de 1,8 point pour les cotisations familiales, jusqu’à 3,5 Smic. A ces taux réduits s’ajoutent les allègements généraux sur les bas salaires (AG) qui consistent en une exonération dégressive de cotisations, totale au niveau du Smic et s’annulant pour les rémunérations équivalentes à 1,6 Smic. Les allègements généraux concernent les cotisations d’assurance maladie, d’assurance vieillesse, d’allocations familiales, AT-MP (dans la limite de la part mutualisée commune à l’ensemble des entreprises), et les contributions de solidarité pour l’autonomie (CSA), d’assurance-chômage, de retraite supplémentaire (Agirc-Arrco), et logement (FNAL). Leur taux maximal s’établissait à 32,05% ou 32,45 % (selon le taux de FNAL) en 2020.
 
-###### Tableau 2 • Taux d’exonération « Covid » pour différents niveaux de revenus
-
 <!-- tableau id=p142-t676 pages=142 -->
-Tableau 2 • Taux d’exonération « Covid » pour différents niveaux de revenus
+- **Titre** : Tableau 2 • Taux d’exonération « Covid » pour différents niveaux de revenus
 
 |  | Taux faciaux de Effet taux Effet cotisation sur le Effet AG réduits AF et exonération champ des AG AM "Covid" |
 | --- | --- |
@@ -6044,13 +5836,12 @@ Tableau 2 • Taux d’exonération « Covid » pour différents niveaux de reve
 | › 1,6 Smic | 33,8% -7,8% -26,0% |
 | › 2,5 Smic | 32,9% -7,8% -25,1% |
 | › 3,5 Smic | 30,7% -1,8% -30,7% |
-<!-- /tableau -->
 
-Source : DSS/EPF/6C
+- **Source** : DSS/EPF/6C
+<!-- /tableau -->
 
 <!-- p. 143 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 143 -->
 
 ###### Graphique 1 ● Articulation de l’exonération « Covid » et des dispositifs de droit commun
 
@@ -6066,10 +5857,8 @@ Elle est utilisable pour le paiement de l’ensemble des cotisations et contribu
 
 La somme des montants exonérés et de l’aide au paiement est supérieure au montant des cotisations patronales dues au titre d’une période d’emploi (cf. tableau 3). Le montant de l’aide au paiement peut dès lors s’imputer également sur les cotisations salariales dues aux Urssaf précomptées par l’employeur.
 
-###### Tableau 3 ● Taux des aides « Covid » au regard des cotisations dues
-
 <!-- tableau id=p143-t518 pages=143 -->
-Tableau 3 ● Taux des aides « Covid » au regard des cotisations dues
+- **Titre** : Tableau 3 ● Taux des aides « Covid » au regard des cotisations dues
 
 |  | 1 Smic | 1,3 Smic | 1,6 Smic | 2,5 Smic | 3,5 Smic | 5 Smic |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6082,24 +5871,20 @@ Tableau 3 ● Taux des aides « Covid » au regard des cotisations dues
 | ›› Taux de cotisations restant dues après AG, taux réduits et exonération "Covid" | 6,3% | 12,0% | 12,3% | 13,3% | 13,7% | 17,1% |
 | › Taux aide au paiement | -20,0% | -20,0% | -20,0% | -20,0% | -20,0% | -20,0% |
 | › Ratio (Exonération "Covid"+ aide au paiment) / Cotisations patronales restant dues | -316% | -131% | -120% | -117% | -114% | -106% |
+
+- **Source** : DSS/EPF/6C
+- **Note** : le taux facial correspond au barème des cotisations patronales de sécurité sociale avant tout dispositif d’allégement ou de réduction de taux. Il s’établit à 46,2% dont 33,8% sur le champ des allégements généraux, cf. encadré 1 et tableau 2. Les autres cotisations intégrées dans ce taux sont, pour les cotisations de sécurité sociale, la part non mutualisée du taux AT-MP, et pour le champ hors sécurité sociale, les contributions à la construction, à l’apprentissage, à la formation professionnelle et aux transports. Lecture : pour un salarié dont la rémunération est équivalente à 1,3 Smic, l’application des allégements généraux et des réductions de taux conduisent à un taux de cotisations restant dues de 25,7%. Pour ce niveau de rémunération, le taux d’exonération « Covid » s’établit à 13,7% (soit environ la moitié, 53%, des cotisations restant dues). L’aide au paiement qui complète le dispositif d’exonération est calculée comme 20% de l’assiette de cotisations et permet donc de couvrir un montant supérieur à celui dû au titre d’un mois donné. Ainsi pour un salarié dont la rémunération équivaut à 1,3 Smic, les deux dispositifs (exonération « Covid » et aide au paiement) peuvent s’élever jusqu’à 1,3 fois le montant des cotisations dues (131%).
 <!-- /tableau -->
-
-Source : DSS/EPF/6C
-
-Note : le taux facial correspond au barème des cotisations patronales de sécurité sociale avant tout dispositif d’allégement ou de réduction de taux. Il s’établit à 46,2% dont 33,8% sur le champ des allégements généraux, cf. encadré 1 et tableau 2. Les autres cotisations intégrées dans ce taux sont, pour les cotisations de sécurité sociale, la part non mutualisée du taux AT-MP, et pour le champ hors sécurité sociale, les contributions à la construction, à l’apprentissage, à la formation professionnelle et aux transports. Lecture : pour un salarié dont la rémunération est équivalente à 1,3 Smic, l’application des allégements généraux et des réductions de taux conduisent à un taux de cotisations restant dues de 25,7%. Pour ce niveau de rémunération, le taux d’exonération « Covid » s’établit à 13,7% (soit environ la moitié, 53%, des cotisations restant dues). L’aide au paiement qui complète le dispositif d’exonération est calculée comme 20% de l’assiette de cotisations et permet donc de couvrir un montant supérieur à celui dû au titre d’un mois donné. Ainsi pour un salarié dont la rémunération équivaut à 1,3 Smic, les deux dispositifs (exonération « Covid » et aide au paiement) peuvent s’élever jusqu’à 1,3 fois le montant des cotisations dues (131%).
 
 <!-- p. 144 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 144 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Des dispositifs ciblant des secteurs particulièrement affectés par les conséquences de la pandémie
 
 Les mesures spécifiques d’exonération et d’aide au paiement sont destinées aux entreprises des secteurs les plus affectés par la crise économique. Leur éligibilité dépend de leur taille, de la variation de leur chiffre d’affaires et des restrictions d’activité qui les ont concernés. Les conditions d’intégration au sein d’une des trois catégories d’entreprises définies réglementairement ont été adaptées au fil du temps (cf. tableau 4).
 
-###### Tableau 4 ● Evolution des conditions d’accès aux dispositifs « Covid »
-
 <!-- tableau id=p144-t232 pages=144 -->
-Tableau 4 ● Evolution des conditions d’accès aux dispositifs « Covid »
+- **Titre** : Tableau 4 ● Evolution des conditions d’accès aux dispositifs « Covid »
 
 |  |  | S1 | S1 bis | S2 |
 | --- | --- | --- | --- | --- |
@@ -6137,7 +5922,6 @@ Encadré 2 ● La classification des entreprises par secteur d’activité (Nace
 
 <!-- p. 145 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 145 -->
 
 La catégorie S1b rassemble des entreprises de moins de 250 salariés dont l’activité dépend de celle des secteurs S1 et qui ont subi une très forte baisse de leur chiffre d’affaires du fait de l’épidémie. Il s’agit principalement d’activités de commerce, de services de proximité, ou immobilières. Dans le cadre de la LFR3, toutes les PME de S1b qui ont subi une baisse de chiffre d’affaires d’au moins 80% entre le 15 mars et le 15 mai 2020 étaient éligibles aux deux mesures au titre des périodes d’emploi du 1er février au 31 mai 2020. La LFSS pour 2021 a assoupli le critère de baisse de chiffre d’affaires en l’abaissant à 50% et introduit une condition d’interdiction d’accueil du public. Les entreprises des secteurs relevant de S1b représentent 12% de l’ensemble des entreprises ayant déclaré un montant au titre de l’exonération ou de l’aide au paiement
 
@@ -6165,7 +5949,6 @@ Dans le secteur de l’hébergement et de la restauration, la situation économi
 
 <!-- p. 146 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 146 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Graphique 4 ● Part des entreprises dont l’activité a été arrêtée ou a diminué très fortement (de plus de 50%) au cours du mois précédent en 2020, dans les cinq secteurs observés
 
@@ -6187,7 +5970,6 @@ Ce recours a été plus faible dans les secteurs qui ont été relativement moin
 
 <!-- p. 147 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 147 -->
 
 Graphique 6 ● Taux de recours à l’activité partielle en 2020, dans les 5 secteurs identifiés
 
@@ -6200,7 +5982,6 @@ Encadré 3 ● Les autres mesures de réduction de prélèvements sociaux Au-del
 #### 3.6 • Les exonérations et aides au paiement ciblées liées à la crise sanitaire
 
 <!-- p. 148 -->
-<!-- pied-page: 148 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 3.7 Coût de la prise en charge des personnes âgées selon leur degré d’autonomie et leur lieu de résidence
 
@@ -6232,7 +6013,6 @@ Les bénéficiaires de l’APA dont la perte d’autonomie est la moins sévère
 
 <!-- p. 149 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 149 -->
 
 ###### Graphique 1 ● Répartition des bénéficiaires de l’APA selon le degré de dépendance (GIR)
 
@@ -6270,7 +6050,6 @@ Encadré 2 ● Conventions et périmètre retenus L’évaluation présentée da
 
 <!-- p. 150 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 150 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Les dépenses en EHPAD s’élèvent à 19 Md€, dont les deux tiers sont couverts par les finances publiques
 
@@ -6310,7 +6089,6 @@ Sous les conventions retenues pour cette estimation, la participation des assur�
 
 <!-- p. 151 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 151 -->
 
 ###### Graphique 4 ● Répartition des financements alloués à l’accueil des bénéficiaires de l’APA résidant à domicile, selon la dimension prise en charge et le financeur, en 2019
 
@@ -6338,7 +6116,6 @@ Sources : CNAM, INSEE, CNAF, CNSA, Drees et DSS ; calculs DSS
 
 <!-- p. 152 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 152 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### La part couverte par les dépenses publiques augmente avec le degré de perte d’autonomie
 
@@ -6359,9 +6136,9 @@ Nombre de points selon le GIR :
 | --- | --- |
 | Pathos moyen | 254 225 193 150 |
 | GIR dépendance | 1040 1040 660 660 |
-<!-- /tableau -->
 
-Sources : GIR – CASF ; Pathos - CNSA (Hapi) : calcul DSS
+- **Source** : GIR – CASF ; Pathos - CNSA (Hapi) : calcul DSS
+<!-- /tableau -->
 
 ###### Graphique 6 ● Coût annuel moyen des 3 dimensions de la prise en charge en EHPAD
 
@@ -6389,7 +6166,6 @@ Comme pour les EHPAD, la ventilation des dépenses à domicile repose sur plusie
 
 <!-- p. 153 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 153 -->
 
 La répartition des dépenses au titre de la dépendance est issue de travaux relatifs aux montants moyens des plans d’aide notifiés dans le cadre de l’APA à domicile (Drees, Etudes et résultats n°1152, 2020). Ces clés de répartition ont également été appliquées pour répartir le montant de l’exonération au titre de l’emploi à domicile qui bénéficie aux personnes fragiles. Là encore, le montant annuel moyen par GIR augmente avec le degré de dépendance : il s’établit à 4 400 € pour les GIR 4 et à 15 700 € pour les GIR 1.
 
@@ -6425,12 +6201,11 @@ Hors participation laissée à la charge des assurés, la répartition par finan
 |  | Etablissement GIR 1 GIR 2 GIR 3 GIR 4 | Domicile GIR 1 GIR 2 GIR 3 GIR 4 |
 | --- | --- | --- |
 | Cout total Cout FIPU % Sécurité sociale dans le coût FIPU | 40 000 37 400 32 600 28 700 27 700 25 100 20 300 16 400 74% 71% 70% 63% | 32 900 22 400 14 700 7 500 31 800 21 400 14 000 7 100 69% 65% 66% 59% |
+
+- **Source** : CNAM, INSEE, CNAF, CNSA, Drees et DSS ; calculs DSS
 <!-- /tableau -->
 
-Source : CNAM, INSEE, CNAF, CNSA, Drees et DSS ; calculs DSS
-
 <!-- p. 154 -->
-<!-- pied-page: 154 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 3.8 Les minima de pension et leurs évolutions récentes
 
@@ -6462,7 +6237,6 @@ La situation des exploitants agricoles est spécifique car ils peuvent bénéfic
 
 <!-- p. 155 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 155 -->
 
 Le minimum garanti (Miga) est le minimum des fonctionnaires et de la plupart des assurés des régimes spéciaux (cf. encadré 4). Son montant, de 1 187 €, est plus élevé que le Mico ou la PMR, car les régimes concernés sont des régimes intégrés : les assurés ne perçoivent pas de retraite complémentaire. A l’inverse, la retraite à l’Agirc-Arrco s’ajoute à la pension de base (y compris Mico) pour les salariés du privé. Contrairement aux autres minima, le montant du Miga n’est pas strictement proportionnel à la durée de service. Quand l’assuré a entre 15 et 40 années de service, le montant est déterminé par une formule qui lui est plus favorable, et partir de 40 années de services, le
 
@@ -6473,7 +6247,7 @@ Selon les régimes, lors du décès d’un assuré bénéficiaire d’un minimum
 Certains assurés, poly-pensionnés, sont éligibles à plusieurs minima de pensions. Dans ce cas, c’est le minimum dont le plafond d’écrêtement est le plus élevé qui est calculé en premier (souvent le Mico). La PMR est cependant calculée avant le CD-RCO. Une fois le calcul des autres minima effectué, le Mico est à nouveau écrêté si le nouveau montant des pensions dépasse le plafond.
 
 <!-- tableau id=p155-t238 pages=155 -->
-Tableau 1• paramètres législatifs
+- **Titre** : Tableau 1• paramètres législatifs
 
 | Population concernée | Dispositif | Champ couvert par la pension › Pension de base | Champ couvert par la pension › complémentaire | Conditions d'accès › Taux plein | Conditions d'accès › Subsidiarité | Conditions d'accès › Autre | Pensions prises en compte dans le calcul › Droits propres | Pensions prises en compte dans le calcul › Droits dérivés | Pensions prises en compte dans le calcul › Surcote | Pensions prises en compte dans le calcul › Majoration pour enfants | Réversion | Montant 2021 | Seuil d'écrêtement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6505,28 +6279,24 @@ Les montants mensuels faibles des salariés agricoles s’expliquent par l’imp
 
 <!-- p. 156 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 156 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
-
-###### Tableau 2• Montants moyens mensuels et effectifs de bénéficiaires de minima dans les principaux régimes en 2020
 
 <!-- tableau id=p156-t097 pages=156 -->
-Tableau 2• Montants moyens mensuels et effectifs de bénéficiaires de minima dans les principaux régimes en 2020
+- **Titre** : Tableau 2• Montants moyens mensuels et effectifs de bénéficiaires de minima dans les principaux régimes en 2020
 
 | Regime | Montant moyen Effectif |
 | --- | --- |
 | Mico (Cnav + SSI) Mico (MSA-Salariés) Miga (CNRACL) Miga (SRE) PMR (MSA-Exploitants) CD-RCO (MSA-Exploitants) | 110 € 4 900 000 40 € 1 120 000 230 € 490 000 130 € 170 000 70 € 150 000 50 € 220 000 |
+
+- **Source** : Cnav, MSA, CNRACL, SRE
+- **Note** : pour le Mico et la PMR, le montant moyen est recalculé à partir des effectifs et des masses servies. Le montant moyen du Mico pour la MSA est celui de 2019 ; montants arrondis à la dizaine d’euros, et effectifs à la dizaine de milliers. Les montants du CD-RCO sont présentés avant revalorisation de 2021.
 <!-- /tableau -->
-
-Sources : Cnav, MSA, CNRACL, SRE
-
-Note : pour le Mico et la PMR, le montant moyen est recalculé à partir des effectifs et des masses servies. Le montant moyen du Mico pour la MSA est celui de 2019 ; montants arrondis à la dizaine d’euros, et effectifs à la dizaine de milliers. Les montants du CD-RCO sont présentés avant revalorisation de 2021.
 
 ##### Les minima de pensions : 8,9 Md€ en 2020
 
 Les minima de pension sont financés par chaque régime de retraite. En 2020, le coût total des différents dispositifs (hors régimes spéciaux) est de 8,9 Md€ (tableau 3), dont environ 7 Md€ pour le Mico.
 
 <!-- tableau id=p156-t328 pages=156 -->
-Tableau 3• Coût des dispositifs en 2020 (Md€)
+- **Titre** : Tableau 3• Coût des dispositifs en 2020 (Md€)
 
 | Regime | Prestations |
 | --- | --- |
@@ -6557,10 +6327,8 @@ Enfin, les autres bénéficiaires du Mico (26% au RG) obtiennent le taux plein e
 
 Dans la fonction publique (SRE et CNRACL), l’obtention du taux plein par les bénéficiaires du Miga se fait plus souvent au titre de la durée (dans environ 60% des cas), et moins fréquemment au titre de l’atteinte de l’âge d’annulation de la décote (moins de 10% des cas). A la MSA-Exploitants, une très large majorité des nouveaux bénéficiaires atteignent le taux plein par la durée (ce qui est une condition pour le CD-RCO). Le profil des salariés agricoles est plus proche de celui des salariés du privé.
 
-###### Tableau 4• Bénéficiaires d’un minimum de pension parmi les nouveaux retraités, par motif de départ
-
 <!-- tableau id=p156-t339 pages=156 -->
-Tableau 4• Bénéficiaires d’un minimum de pension parmi les nouveaux retraités, par motif de départ
+- **Titre** : Tableau 4• Bénéficiaires d’un minimum de pension parmi les nouveaux retraités, par motif de départ
 
 | Regime | Effectif | âge | Motifs de départ durée catégorie | Motifs de départ durée catégorie | autres |
 | --- | --- | --- | --- | --- | --- |
@@ -6570,17 +6338,15 @@ Tableau 4• Bénéficiaires d’un minimum de pension parmi les nouveaux retrai
 | SRE (Miga) | 2 600 | 9% | 64% | 23% | 4% |
 | MSA-Exploitants (PMR) | 3 300 | 6% | 80% | 14% |  |
 | MSA-Exploitants (CD-RCO) | 4 500 | 0% | 99% | 1% |  |
+
+- **Source** : Cnav (modèle Prisme), CNRACL, MSA, SRE
+- **Note** : les données Cnav – CNRACL – SRE portent sur 2019, les données MSA sur 2020.
 <!-- /tableau -->
-
-Sources : Cnav (modèle Prisme), CNRACL, MSA, SRE
-
-Note : les données Cnav – CNRACL – SRE portent sur 2019, les données MSA sur 2020.
 
 Encadré 2 ● Les caractéristiques des bénéficiaires de petites pensions Le Gouvernement a confié aux députés Nicolas Turquois et Lionel Causse une mission sur les petites pensions de retraite, dont les conclusions ont été remises en mai 2021. Le rapport établit un diagnostic sur la situation des retraités percevant une petite pension, c’est-à-dire inférieure à 1 000 € par mois. La mission en dénombre près de 5,7 millions, soit 31% des retraités. Les assurés aux carrières discontinues ou partielles, qui n’ont validé aucun trimestre pendant au moins 10 années, ont le risque le plus élevé de percevoir une petite pension (inférieure à 1 000 € pour 80 % d’entre eux). En conséquence, les femmes sont davantage touchées que les hommes (50% contre 20%). Certaines catégories, comme les indépendants ou les agriculteurs non-salariés sont également surreprésentées, en raison notamment du caractère récent de leurs dispositifs de retraite complémentaire.
 
 <!-- p. 157 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 157 -->
 
 #### Une histoire marquée par l’extension puis l’harmonisation des dispositifs
 
@@ -6610,7 +6376,6 @@ En 2009, la condition de subsidiarité, qui impose d’avoir liquidé l’ensemb
 
 <!-- p. 158 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: 158 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 L’introduction de ce mécanisme induit une forte baisse de la part des bénéficiaires du Mico, en particulier polypensionnés, parmi les nouveaux retraités à partir de 2012 (graphique 2). Ainsi, parmi les assurés partis à la retraite en 2012 (première année d’application de l’écrêtement), 163 000 bénéficient aujourd’hui du Mico. Ils auraient été 255 000 sans ce changement législatif. Cela induit des écarts importants entre le stock d’une part et les nouveaux retraités de l’autre (cf. tableau 5).
 
@@ -6633,11 +6398,10 @@ Sources : Cnav, CNRACL, MSA, SRE
 | ›› Fl | Cnav-Salariés (Mico) | 11% 28% 20% |
 | ››› ux | SRE (Miga) | 4% 5% 5% |
 | ›› 2019 | CNRACL (Miga) | 24% 24% 24% |
+
+- **Source** : Cnav, CNRACL, SRE
+- **Champ** : anciens salariés du privé (stock et flux) et indépendants (stock uniquement) ; CNRACL : anciens fonctionnaires FPT et FPH.
 <!-- /tableau -->
-
-Sources : Cnav, CNRACL, SRE
-
-Champ : anciens salariés du privé (stock et flux) et indépendants (stock uniquement) ; CNRACL : anciens fonctionnaires FPT et FPH.
 
 Cet effet est particulièrement fort dans les régimes comptant des assurés avec peu de trimestres. Ainsi, à la MSA-salariés, la part de bénéficiaires du Mico, de plus de 70% en 2011, chute à 20% en 2013. Dans une moindre mesure, au RG, la part est passée de plus de 45% en 2011 à environ 25% en 2013. A l’inverse, les régimes comme la MSA Exploitants, où la plupart des assurés restent plusieurs années, ont conservé des parts de bénéficiaires plutôt stables.
 
@@ -6663,7 +6427,6 @@ En termes financiers, les évolutions sont donc le résultat de plusieurs effets
 
 <!-- p. 159 -->
 <!-- entete-page: 3 • Eclairages -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 159 -->
 
 Encadré 3 ● L’effet de la mesure d’écrêtement sur les délais de versement La condition de subsidiarité, introduite en 2012, oblige l’assuré à avoir liquidé toutes ses pensions dans les régimes obligatoires pour bénéficier des minima de pension. Tant que l’assuré ne remplit pas cette condition, les minima ne lui sont pas versés. Ainsi, une partie des nouveaux retraités 2020 bénéficieront du Mico à l’avenir, mais ne sont pas encore décomptés dans les effectifs de bénéficiaires faute de remplir la condition de subsidiarité. Une fois la condition remplie, il faut également que l’ensemble des pensions ait été calculé, et comparer les montants au plafond d’écrêtement concerné. L’ensemble de ces opérations prend du temps : en mars 2021, le calcul n’avait été effectué définitivement que pour un peu plus de 10% des nouveaux bénéficiaires potentiels du Mico partis en 2020 à la Cnav. En remontant au flux de nouveaux retraités 2016, soit des personnes ayant liquidé leur pension au RG depuis 5 ans, le calcul avait été effectué pour quatre bénéficiaires potentiels sur cinq. Au RG, quand l’assuré remplit la condition de subsidiarité mais que le Mico n’a pas encore été calculé, il peut être attribué une avance. Si le Mico théorique est supérieur à un seuil (106 € mensuels en 2021), il est versé à titre d’avance, en attendant la possibilité de le calculer définitivement.
 
@@ -6692,7 +6455,6 @@ Encadré 4 ● Méthodologie Cette fiche couvre l’ensemble des régimes propos
 # GENERAL ET DU FSV
 
 <!-- p. 162 -->
-<!-- pied-page: 162 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 4.1 Les comptes du régime général et du FSV
 
@@ -6724,12 +6486,9 @@ La situation économique plus favorable devrait également permettre d’amélio
 
 <!-- p. 163 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 163 -->
-
-###### Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€)
 
 <!-- tableau id=p163-t067 pages=163 -->
-Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€)
+- **Titre** : Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M€)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6783,15 +6542,13 @@ Tableau 1 ● Principaux agrégats consolidés du régime général et du FSV (M
 | › Transferts avec régimes complémentaires | 1 244 5,2 | 1 223 -1,7 | 1 236 1,0 | 1 257 1,8 |
 | CHARGES DE GESTION COURANTE AUTRES CHARGES NETTES | 12 047 -1,6 225 ++ | 12 013 -0,3 130 -- | 12 608 5,0 104 -19,8 | 12 485 -1,0 104 -0,2 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 #### 4.1 • Les comptes du régime général et du FSV
 
-###### Tableau 3 ● Contribution des facteurs à l’évolution des charges nettes
-
 <!-- tableau id=p163-t650 pages=163 -->
-Tableau 3 ● Contribution des facteurs à l’évolution des charges nettes
+- **Titre** : Tableau 3 ● Contribution des facteurs à l’évolution des charges nettes
 
 |  | 2019 | 2020 | 2021(p) | 2022(p) |
 | --- | --- | --- | --- | --- |
@@ -6806,13 +6563,12 @@ Tableau 3 ● Contribution des facteurs à l’évolution des charges nettes
 | › Transferts versés nets | 0,3 | 1,0 | 1,6 | -0,2 |
 | › Charges de gestion courante | 0,0 | 0,0 | 0,1 | 0,0 |
 | › Autres charges nettes | 0,0 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 <!-- p. 164 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: 164 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Par ailleurs, les exonérations exceptionnelles mises en place en 2020 en réponse à la crise augmenteraient encore en 2021 (+14,3%) en raison de l’enregistrement dans les comptes 2021 des exonérations de la vague 2 se rapportant aux périodes d’emploi de septembre à décembre 2020 et de la poursuite de ces mesures de soutien en 2021 (notamment la vague 3 pour les périodes de janvier à avril 2021).
 
@@ -6846,12 +6602,11 @@ Les recettes fiscales et autres contributions évolueraient encore positivement 
 
 <!-- p. 165 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 165 -->
 
 ###### Tableau 4 ● Produits consolidés du régime général et du FSV (M€)
 
 <!-- tableau id=p165-t084 pages=165 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -6876,10 +6631,8 @@ En millions d’euros
 
 #### 4.1 • Les comptes du régime général et du FSV
 
-###### Tableau 5 ● Décomposition de l’évolution des produits nets (en points)
-
 <!-- tableau id=p165-t617 pages=165 -->
-Tableau 5 ● Décomposition de l’évolution des produits nets (en points)
+- **Titre** : Tableau 5 ● Décomposition de l’évolution des produits nets (en points)
 
 |  | 2019 | 2020 | 2021(p) | 2022(p) |
 | --- | --- | --- | --- | --- |
@@ -6891,12 +6644,11 @@ Tableau 5 ● Décomposition de l’évolution des produits nets (en points)
 | › Autres impôts, taxes et contributions sociales nets | 10,0 | 0,4 | 2,2 | 0,5 |
 | › Transferts reçus nets | 0,1 | 1,2 | -1,3 | -0,1 |
 | › Autres produits | 0,1 | 0,4 | 0,2 | 0,0 |
+
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
-
 <!-- p. 166 -->
-<!-- pied-page: 166 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 4.2 Les comptes de la branche maladie
 
@@ -6918,7 +6670,6 @@ En 2021, le déficit de la CNAM se redresserait légèrement mais demeurerait à
 
 <!-- p. 167 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 167 -->
 
 ###### Graphique 1 ● Evolution du déficit de la CNAM au regard des principaux déterminants macroéconomiques
 
@@ -6927,7 +6678,7 @@ Encadré 1 ● Impact financier de la création de la 5ème branche sur les comp
 ###### Tableau 1 ● Evolution des produits de cotisation, de contributions sociales et de recettes fiscales nets
 
 <!-- tableau id=p167-t483 pages=167 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -6947,7 +6698,6 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 168 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: 168 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### A périmètre constant, les charges continueraient de croître fortement en 2021
 
@@ -6977,12 +6727,11 @@ Les cotisations sociales augmenteraient de 4,9% et les produits de CSG de 3,4%, 
 
 <!-- p. 169 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 169 -->
 
 ###### Tableau 2 ● Charges et produits nets de la CNAM
 
 <!-- tableau id=p169-t077 pages=169 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | 2020 | % | 2021(p) | % | 2022(t) | % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7046,7 +6795,6 @@ en millions d’euros
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- pied-page: 170 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 4.3 Les comptes de la branche AT-MP
 
@@ -7078,12 +6826,11 @@ Les charges liées au non recouvrement ont aussi presque doublé, participant au
 
 <!-- p. 171 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 171 -->
 
 ###### Tableau 1 ● Evolution des charges et des produits nets de la CNAM AT-MP
 
 <!-- tableau id=p171-t174 pages=171 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7119,7 +6866,6 @@ en millions d’euros
 
 <!-- p. 172 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: 172 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### En 2021, la branche AT-MP renouerait avec les excédents du fait de la reprise économique
 
@@ -7157,12 +6903,11 @@ Avant mesures nouvelles, les recettes augmenteraient très fortement (+7,1%). Le
 
 <!-- p. 173 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 173 -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et des produits nets
 
 <!-- tableau id=p173-t077 pages=173 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021(p) | 2022(t) |
 | --- | --- | --- | --- | --- |
@@ -7192,9 +6937,9 @@ en points
 | › Charges liées au non-recouvrement | 0,6 | -1,5 | 1,3 | 0,6 |
 | › Recours contre tiers | 0,2 | -0,7 | 0,0 | 0,0 |
 | › Autres produits nets | 0,0 | -0,1 | 0,1 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 Encadré 1 - Vue d’ensemble des dépenses de la CNAM AT-MP Les dépenses de la CNAM AT-MP sont constituées en premier lieu par les prestations qui en représentent 76% en 2020. Parmi elles, les prestations de soins intégrées au périmètre de l’ONDAM se distinguent des autres dépenses de la branche par leur dynamique plus forte. Les prestations dans le champ de l’ONDAM sont tirées par les indemnités journalières qui en constituent la majorité, tandis que les prestations en nature progressent à un rythme plus modéré dans un contexte global de réduction de la sinistralité1. En dehors du périmètre de l’ONDAM, la branche finance notamment des rentes servies aux victimes d’un accident du travail ou souffrant de maladies professionnelles en cas d’incapacité permanente. La réduction tendancielle de la sinistralité est un facteur modérateur de ces dépenses, atones en volume. En conséquence la dynamique des rentes est portée par leur revalorisation légale annuelle, qui suit l’inflation. Les années 2019 et 2020 ont cependant constitué une exception avec une revalorisation limitée à 0,3% au 1er avril. La branche finance également des prestations aux victimes de l’amiante à travers deux fonds. Le FCAATA, dont les charges et les produits sont combinés dans les comptes de la branche, verse une allocation pour cessation anticipée d’activité (ACAATA) et prend en charge les cotisations aux régimes de retraite des personnes qui en sont bénéficiaires ainsi que leurs départs anticipés en retraite. Le fonds d’indemnisation des victimes de l’amiante (FIVA) reçoit une dotation de la branche. La branche assure d’autres transferts : un versement à la CNAM destiné à couvrir le coût pour l’assurance maladie de la sous-déclaration des accidents du travail (fixé à 1 Md€ depuis 2015), ainsi que des dotations d’équilibre des branches AT­MP du régime des salariés agricoles et du régime des mines. Depuis 2018, elle finance également le besoin de financement de la branche AT-MP du régime des marins, assuré auparavant par la branche maladie (LFSS pour 2018). Enfin, depuis 2018, la branche a repris à sa charge les dépenses du fonds pénibilité ainsi que celle du fonds commun des accidents du travail (FCAT). En effet, l’ordonnance relative au compte professionnel de prévention prévoit, d’une part, la réforme concomitante du compte personnel de prévention de la pénibilité (devenu compte professionnel de prévention ou C2P) et du dispositif de départ en retraite anticipée pour incapacité permanente (« pénibilité 2010 »), et, d’autre part, le transfert à compter du 1er janvier 2018 du financement du C2P à la branche AT-MP du régime général et du régime des salariés agricoles. Le financement du C2P se traduit par un surcroît de dépenses d’actions de prévention, les salariés exposés à la pénibilité acquérant des points qu’ils peuvent utiliser pour se former ou travailler à temps partiel sans perte de rémunération, ainsi que par un surcroît de transfert à la CNAV, au titre de l’utilisation de points pour départ anticipé en retraite.
 
@@ -7203,7 +6948,6 @@ Encadré 1 - Vue d’ensemble des dépenses de la CNAM AT-MP Les dépenses de la
 [^1]: 1 Le nombre d’accidents de travail, d’accidents de trajet et de maladies professionnelles a diminué de 11,6% en moyenne entre 2010 et 2019 (-2,3 % pour ceux ayant donné lieu à un arrêt) - cf. indicateur n°1.2 de l’annexe 1 du PLFSS 2021 consacré aux accidents du travail/maladies professionnelles.
 
 <!-- p. 174 -->
-<!-- pied-page: 174 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 4.4 Les comptes de la branche vieillesse
 
@@ -7225,12 +6969,11 @@ Les cotisations sociales brutes ont reculé de 6,0% essentiellement en raison de
 
 <!-- p. 175 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 175 -->
 
 ###### Tableau 1 ● Evolution des charges et produits nets
 
 <!-- tableau id=p175-t095 pages=175 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7325,7 +7068,6 @@ Source: DSS/SDEPF/6A – CNAV.
 
 <!-- p. 176 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: 176 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### En 2021, malgré le rebond économique, le déficit se stabiliserait à un niveau élevé
 
@@ -7361,12 +7103,11 @@ Les recettes de la branche seraient à nouveau dynamiques (+3,6%). Les cotisatio
 
 <!-- p. 177 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 177 -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
 <!-- tableau id=p177-t077 pages=177 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -7397,9 +7138,9 @@ en points
 | › Versement FRR de la soulte IEG | 0,0 | 3,7 | -3,7 | 0,0 |
 | › Autres transferts | 0,1 | 0,1 | 0,1 | -0,1 |
 | › Autres produits nets | 0,0 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - CNAV
+- **Source** : DSS/SDEPF/6A - CNAV
+<!-- /tableau -->
 
 ##### Encadré 1 ● Les impacts des dernières lois sur les recettes de la branche vieillesse
 
@@ -7408,7 +7149,6 @@ La structure des recettes de la branche vieillesse a été sensiblement modifié
 #### 4.4 • Les comptes de la branche vieillesse
 
 <!-- p. 178 -->
-<!-- pied-page: 178 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 4.5 Les comptes de la branche famille
 
@@ -7448,12 +7188,11 @@ En 2021, le solde de la CNAF rebondirait de 3,0 Md€ sous l’effet de la repri
 
 <!-- p. 179 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 179 -->
 
 ###### Tableau 1 ● Charges et produits nets de la CNAF
 
 <!-- tableau id=p179-t092 pages=179 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7477,7 +7216,7 @@ En millions d’euros
 | › TRANSFERTS RECUS NETS AUTRES PRODUITS NETS | 202 -6,7 800 11,1 | 199 -1,6 722 -9,8 | 196 -1,5 763 5,7 | 203 3,2 767 0,5 |
 | › RESULTAT NET | 1 525 | -1 815 | 1 191 | 2 681 |
 
-Note:lemontantdescotisationssocialesdessalariésnecorres ond asaumontantaffichédanslafiche12 enraisondelaconsolidationicidescotisations
+- **Note** : lemontantdescotisationssocialesdessalariésnecorres ond asaumontantaffichédanslafiche12 enraisondelaconsolidationicidescotisations
 <!-- /tableau -->
 
 et des produits de CSG assis sur les revenus des employés et personnels de maison qui sont pris en charge par la CNAF au titre de la prestation d’accueil du jeune enfant (PAJE). Tableau 2 ● Contribution des facteurs à l’évolution des charges et des produits nets de la CNAF
@@ -7485,7 +7224,7 @@ et des produits de CSG assis sur les revenus des employés et personnels de mais
 #### 4.5 • Les comptes de la branche famille
 
 <!-- tableau id=p179-t558 pages=179 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -7503,13 +7242,12 @@ en points
 | › Autres impôts, taxes et contributions sociales | -2,5 | -1,7 | -1,7 | -0,2 |
 | › Transferts reçus nets | 0,0 | 0,0 | 0,0 | 0,0 |
 | › Autres produits nets | 0,2 | -0,2 | 0,1 | 0,0 |
-<!-- /tableau -->
 
-Source: DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 <!-- p. 180 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: 180 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 En contrepartie, la CNAF cède une fraction de 9,1 points de taxe sur les salaires à la CNAM, afin de neutraliser l’impact sur son solde du transfert de l’AEEH. Ainsi, en neutralisant cet effet de périmètre, les dépenses de la CNAF progresseraient de 1,1% (-1,2% en tenant compte du transfert de l’AEEH) et ses recettes augmenteraient de 7,6% (contre 5,0% y compris transfert).
 
@@ -7541,7 +7279,6 @@ Les recettes seraient dynamiques en 2022 (+3,6%). Les cotisations sociales progr
 
 <!-- p. 181 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 181 -->
 
 Encadré 1 ● Modification du financement de la CNAF induite par la mise en œuvre du pacte de responsabilité depuis 2016 Dans le cadre de la seconde phase du pacte de responsabilité, la LFSS pour 2016 a étendu la baisse de taux de cotisations famille aux salaires compris entre 1,6 et 3,5 SMIC à compter du 1er avril. Un nouveau transfert de charges vers l’Etat est venu compenser cette perte, mais également le tarissement de la recette des caisses de congés payés et les pertes relatives aux attributions gratuites d’actions, induites par la loi pour la croissance, l'activité et l'égalité des chances économiques. Les allocations logement à caractère familial ainsi que les dépenses afférentes à la protection juridique des majeurs ne font donc dorénavant plus partie du périmètre des dépenses de la CNAF. A l’instar de 2015, pour assurer la neutralité, des transferts internes à la sécurité sociale ont été prévus par la LFSS pour 2016 : la CNAF a ainsi rétrocédé tous les prélèvements assis sur les revenus du capital. Ces transferts permettaient en outre de se mettre en conformité avec le droit européen quant à l’affectation des recettes assises sur les revenus du capital à des prestations non-contributives. Elle a également vu sa quote-part de CSG assise sur les revenus d’activité et de remplacement diminuer d’un montant équivalent en prévision au surcroît de taxe sur les salaires dont sa part a été augmentée. En 2017, l’effet en année pleine de l’extension de la baisse de taux de cotisations aux salaires compris entre 1,6 et 3,5 SMIC et de la disparition de la recette issue des caisses de congés payés a été neutralisé via la compensation par l’Etat d’exonérations auparavant non-compensées. De plus, la CNAF s’est vue réaffecter intégralement le rendement de la taxe sur les véhicules de société, et a bénéficié de la modification du fait générateur de cette taxe. Sa part de taxe sur les salaires a été sensiblement augmentée en contrepartie du transfert à la CNAM de ses droits de consommation sur les tabacs, et d’une baisse de sa fraction de TSA en faveur de la CNAM mais également du fonds CMU. La LFSS pour 2018 a instauré une baisse de 2,15 points des cotisations famille assises sur les revenus des actifs non-salariés en contrepartie de la hausse de 1,7 point de la CSG. Cette baisse de recettes a été en partie compensée via la hausse de la fraction de la taxe sur les salaires affectée à la CNAF. A cette mesure s’ajoute également le « verdissement » du barème de la taxe sur les véhicules de société et la suppression de la quatrième tranche de la taxe sur les salaires. Enfin, la CNAF a pâti de la non-compensation du crédit d’impôt sur la taxe sur les salaires, à hauteur de sa quote-part (-0,3 M€). Dans le cadre de la LFSS pour 2019, des opérations de réaffectations sont opérées. Ainsi, une fraction de la taxe sur les salaires de la CNAF est transférée d’une part, à la CNAV en compensation de la perte de recettes induite par les exonérations sur les heures supplémentaires, et d’autre part, à l’Acoss dans le cadre de sa mission de compensation à l’Agirc-Arrco de leurs pertes de recettes induites par le renforcement des allègements généraux. En contrepartie, elle perçoit de la CSG assise sur les revenus d’activité et de remplacement en provenance de la CNAM. La LFSS pour 2021 a créé la 5ème branche de la Sécurité sociale en intégrant la CNSA au régime général. Cette création s’est accompagnée de réaffectations de dépenses et de recettes. Ainsi, les dépenses d’AEEH ne sont désormais plus à la charge de la CNAF ; en contrepartie, la fraction de taxe sur les salaires affectée à la CNAF a été réduite de 9,1 points en 2021 (cf. fiches 1.1, 2.1 et 4.6).
 
@@ -7550,7 +7287,6 @@ Encadré 2 ● Les réformes récentes des prestations familiales En parallèle 
 #### 4.5 • Les comptes de la branche famille
 
 <!-- p. 182 -->
-<!-- pied-page: 182 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 4.6 Les comptes de la branche autonomie
 
@@ -7578,7 +7314,6 @@ Une partie de ce dynamisme s’explique par un élargissement du périmètre de 
 
 <!-- p. 183 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 183 -->
 
 ###### Graphique 1 ● Répartition des charges nettes de la CNSA en 2020
 
@@ -7604,7 +7339,6 @@ A partir du 1er janvier 2021, la CNSA gère la 5ème branche du régime généra
 
 <!-- p. 184 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: 184 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Les dépenses seraient tirées à la hausse par les accords du « Ségur de la santé »
 
@@ -7636,7 +7370,6 @@ Les recettes de cotisations et d’impôts seraient dynamiques (+5,1%), du fait 
 
 <!-- p. 185 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 185 -->
 
 ##### Encadré 2 ● Financement des établissements et services médico-sociaux pour les personnes âgées et pour les personnes handicapées
 
@@ -7653,7 +7386,7 @@ A partir de 2021, le montant de l’objectif global de dépenses correspond simp
 ###### Tableau 1 ● Evolution des charges et des produits nets de la CNSA
 
 <!-- tableau id=p185-t361 pages=185 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | 2019 | 2020 | % | 2021 (p) | % | 2022 (t) | % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7689,14 +7422,13 @@ En millions d’euros
 |  |  |  |  |  |  |  |  | o |
 | Charges consolidées de l'ONDAM médico-social Produits consolidés de l'ONDAM médico-social | 4 940 5 051 | 5 400 9,3 4 773 -5,5 |  | 32 134 ++ 31 237 ++ |  | 33 356 3,8 32 811 5,0 |  | es c |
 | RESULTAT NET | 111 | -627 |  | -896 |  | -545 |  | L |
-<!-- /tableau -->
 
-Source: DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 (*) Jusqu’en 2020, les dépenses d’OGD étaient dans les transferts entre organismes de sécurité sociale ; pour faciliter la lecture du tableau, les montants ont été remontés en prestations.
 
 <!-- p. 186 -->
-<!-- pied-page: 186 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 4.7 Les comptes du FSV
 
@@ -7730,7 +7462,6 @@ A l’inverse, la CSG sur les revenus de remplacement a connu une hausse de son 
 
 <!-- p. 187 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 187 -->
 
 Encadré 1 ● Evolution du périmètre des dépenses du fonds et de la structure de ses recettes Le fonds de solidarité vieillesse assure le financement d’avantages vieillesse non contributifs relevant de la solidarité nationale et servis par les régimes de retraite de base de la sécurité sociale. Les dépenses du FSV sont principalement :
 
@@ -7741,7 +7472,7 @@ Encadré 1 ● Evolution du périmètre des dépenses du fonds et de la structur
 ###### Tableau 1 ● Charges et produits nets du FSV
 
 <!-- tableau id=p187-t471 pages=187 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7764,7 +7495,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 188 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: 188 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Le déficit du FSV serait quasiment stable en 2021, à 2,4 Md€
 
@@ -7796,12 +7526,11 @@ De plus, les prises en charge de cotisations diminueraient (-1,3%), après les h
 
 <!-- p. 189 -->
 <!-- entete-page: 4 • Les comptes du régime général et du FSV -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 189 -->
 
 ###### Tableau 2 ● Contribution des principaux facteurs à l’évolution des charges et produits nets
 
 <!-- tableau id=p189-t077 pages=189 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -7822,9 +7551,9 @@ en points
 | › CSG sur revenus d'activité, de remplacement et autres | 28,7 | 1,1 | 16,4 | 1,5 |
 | › Charges liées au recouvrement | 0,3 | 0,1 | 0,3 | -0,1 |
 | › Autres produits nets | -0,2 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### Graphique 1 ● Prises en charge de cotisations et de prestations, dont le minimum contributif, par le FSV (2011-20212
 
@@ -7864,7 +7593,6 @@ Encadré 2 ● Le mode de calcul des prises en charge de cotisations au titre du
 # 5. LES AUTRES REGIMES DE BASE
 
 <!-- p. 192 -->
-<!-- pied-page: 192 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.1 Régime des salariés agricoles
 
@@ -7892,12 +7620,11 @@ La hausse des dépenses vieillesse (+1,8%) a été soutenue par la mise en en œ
 
 <!-- p. 193 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 193 -->
 
 ###### Tableau 1 ● Données générales – toutes branches
 
 <!-- tableau id=p193-t077 pages=193 -->
-effectifs et montants en millions d'euros
+- **Titre** : effectifs et montants en millions d'euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -7914,14 +7641,14 @@ effectifs et montants en millions d'euros
 | › Transfert d'équilibrage PUMa | 2 049 | 2 672 | 2 618 | 2 254 |
 | › Transfert d'équilibrage Viellesse | -413 | -249 | -157 | -50 |
 | › RÉSULTAT NET (après transfert d'équilibrage) | 32 | 72 | 28 | 39 |
-<!-- /tableau -->
 
-Note : le résultat net toutes branches correspond uniquement au solde de la branche AT-MP (cf. encadré 1) ; source : DSS/SDEPF/6A – MSA
+- **Note** : le résultat net toutes branches correspond uniquement au solde de la branche AT-MP (cf. encadré 1) ; source : DSS/SDEPF/6A – MSA
+<!-- /tableau -->
 
 ###### Tableau 2 ● Branche vieillesse
 
 <!-- tableau id=p193-t378 pages=193 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7963,7 +7690,6 @@ Source : DSS/SDEPF/6A – MSA
 
 <!-- p. 194 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 194 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 La baisse des produits vieillesse (-0,5%) s’explique, en premier lieu, par le recul du transfert de compensation démographique (-1,8%), sous l’effet de l’effondrement de la masse salariale du secteur privé qui a contribué à réduire drastiquement la charge de compensation démographique des principaux régimes contributeurs et notamment la CNAV (cf. fiche 6.2).
 
@@ -7991,14 +7717,13 @@ En 2021, le résultat net de la branche resterait en excédent (+28 M€), bien 
 
 <!-- p. 195 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 195 -->
 
 En 2022, le solde de la branche s’établirait à 39 M€ sous l’effet d’une progression des produits (+2,4%) supérieure à celle des charges (+0,7%).
 
 ###### Tableau 3 ● Branche AT – MP
 
 <!-- tableau id=p195-t122 pages=195 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % 640 4,4 560 2,7 547 2,7 247 5,6 220 5,3 28 ++ 192 -1,1 27 7,8 300 0,7 13 -0,8 7 -4,5 6 9,9 6 9,9 | % | 2020 % 605 -5,6 547 -2,3 537 -1,9 245 -0,9 221 0,2 22 -20,3 198 3,2 24 -9,7 291 -2,8 10 -18,3 7 3,0 7 4,8 7 4,8 | % | 2021 (p) % 629 4,0 570 4,2 560 4,3 257 4,8 230 4,2 26 18,1 203 2,6 27 10,5 303 3,9 10 -1,5 8 10,3 7 10,4 7 10,4 | % | 2022 (p) % 633 0,7 574 0,7 564 0,7 258 0,6 232 0,9 24 -8,0 208 2,1 26 -2,0 305 0,8 10 1,5 8 9,2 8 9,3 8 9,3 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8015,9 +7740,9 @@ en millions d’euros
 | › Transfert venant du régime général | 128 | 2,8 | 130 | 1,4 | 125 | -3,7 | 121 | -3,4 |
 | › AUTRES PRODUITS NETS | 42 | 38,8 | 20 | -- | 17 | -16,1 | 15 | -6,5 |
 | › RÉSULTAT NET | 32 |  | 51 |  | 28 |  | 39 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A – MSA
+- **Source** : DSS/SDEPF/6A – MSA
+<!-- /tableau -->
 
 ###### Graphique 1 ● Décomposition de l’évolution des pensions de droits propres depuis l’instauration de la LURA
 
@@ -8054,7 +7779,6 @@ Evolution des droits propres
 Source : DSS/SDEPF/6A – MSA
 
 <!-- p. 196 -->
-<!-- pied-page: 196 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.2 Régime des exploitants agricoles
 
@@ -8074,12 +7798,11 @@ La baisse des produits (-3,7%) provient essentiellement du recul du transfert de
 
 <!-- p. 197 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 197 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p197-t078 pages=197 -->
-effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d'euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -8093,14 +7816,14 @@ effectifs en moyenne annuelle et montants en millions d'euros
 | CHARGES NETTES | 14 431 -1,6 | 14 924 3,4 | 13 499 -9,5 | 12 788 -5,3 |
 | › Charges PUMa Partie PUMa Partie Spécifique Charges Vieillesse Charges AT - MP | 7 042 -0,3 6 882 -0,3 160 0,8 7 134 -2,7 255 -2,5 | 7 651 8,6 7 450 8,3 201 25,1 6 982 -2,1 290 13,8 | 6 495 -15,1 6 313 -15,3 182 -9,2 6 810 -2,5 194 -33,1 | 5 905 -9,1 5 721 -9,4 184 0,9 6 687 -1,8 196 1,0 |
 | › RÉSULTAT NET | 169 | 4 | 318 | 376 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - MSA
+- **Source** : DSS/SDEPF/6A - MSA
+<!-- /tableau -->
 
 ###### Tableau 2 ● Branche vieillesse
 
 <!-- tableau id=p197-t352 pages=197 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2018 | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8133,7 +7856,6 @@ Source : DSS/SDEPF/6A – MSA
 
 <!-- p. 198 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 198 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 La récession provoquée par la crise sanitaire a aussi provoqué une forte hausse des charges liées au non recouvrement, diminuant de 0,1 Md€ les recettes. Ses effets ont également affecté le rendement des taxes sur les alcools et les boissons non alcoolisées, en raison de la fermeture temporaire des bars et restaurants (-0,1 Md€). Les cotisations ont stagné malgré une hausse de 1,5% de leur assiette, construite sur la base des revenus des années antérieures et donc épargnée par la crise. Leur progression a été freinée par les réductions forfaitaires de cotisations et contributions, dont le coût s’est élevé à 13 M€, mises en place pour aider les exploitants agricoles ayant subi une perte de chiffres d’affaires d’au moins 50% par rapport à la même période de l’année précédente. Ces réductions forfaitaires étant entièrement compensées, elles se sont traduites par une hausse équivalente des cotisations prises en charge par l’Etat, avec au global un impact neutre sur le solde de la branche.
 
@@ -8153,7 +7875,6 @@ En 2022, l’excédent de la branche atteindrait 0,4 Md€ en 2021, soit une pro
 
 <!-- p. 199 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 199 -->
 
 #### La branche AT-MP a connu une baisse ponctuelle de son excédent en 2020
 
@@ -8170,7 +7891,7 @@ En 2022, le solde s’établirait à 25 M€, en légère dégradation en raison
 ###### Tableau 3 ● Accidents du travail et maladie professionnelles
 
 <!-- tableau id=p199-t437 pages=199 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2021 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8204,7 +7925,6 @@ en millions d’euros
 Source : DSS/SDEPF/6A – MSA
 
 <!-- p. 200 -->
-<!-- pied-page: 200 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.3 Régime de retraite des fonctionnaires civils et militaires de l’État
 
@@ -8213,7 +7933,7 @@ Encadré 1 ● Présentation générale Le régime spécial de retraite des fonc
 #### 5.3 • Régime de retraite des fonctionnaires civils et militaires de l’État
 
 <!-- tableau id=p200-t532 pages=200 -->
-Taux de cotisation salariale vieillesse de la FPE au 1er janvier
+- **Titre** : Taux de cotisation salariale vieillesse de la FPE au 1er janvier
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8227,12 +7947,11 @@ La loi du 9 novembre 2010 a prévu le relèvement de deux ans de l’âge d’ou
 
 <!-- p. 201 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 201 -->
 
 ###### Tableau 1 ● Données générales – Ensemble des risques
 
 <!-- tableau id=p201-t077 pages=201 -->
-effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d'euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8252,16 +7971,15 @@ effectifs en moyenne annuelle et montants en millions d'euros
 | › Branche maladie (prestations d’invalidité) | 392 | -2,4 | 384 | -2,1 | 367 | -4,4 | 341 | -7,2 |
 | › Branche AT-MP | 219 | -0,6 | 217 | -0,8 | 216 | -0,8 | 217 | 0,8 |
 | Résultat net | 0 |  | 0 |  | 0 |  | 0 |  |
+
+- **Source** : DSS/SDEPF/6A - SRE et Direction du budget
+- **Lecture** : La distinction entre les deux branches vieillesse et invalidité de la FPE étant conventionnelle, la présentation ci-après des résultats et des estimations est faite toutes branches confondues.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A - SRE et Direction du budget
-
-Note de lecture : La distinction entre les deux branches vieillesse et invalidité de la FPE étant conventionnelle, la présentation ci-après des résultats et des estimations est faite toutes branches confondues.
 
 ###### Tableau 2 ● Ensemble des risques
 
 <!-- tableau id=p201-t319 pages=201 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8280,14 +7998,13 @@ en millions d’euros
 | › AUTRES PRODUITS NETS | 98 | 35 -- | 33 -4,7 | 41 23,5 |
 | Résultat net | 0 | 0 | 0 | 0 |
 
-Source:DSS/SDEPF/6A-SREetDirectiondubud et
+- **Source** : DSS/SDEPF/6A-SREetDirectiondubud et
 <!-- /tableau -->
 
 #### 5.3 • Régime de retraite des fonctionnaires civils et militaires de l’État
 
 <!-- p. 202 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 202 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les prestations sociales versées par le régime de retraite des fonctionnaires de l’État se sont élevées à 55,2 Md€ en 2020 et représentent 98% des charges du régime. Les pensions de retraite, qui sont la principale dépense, ont atteint 51,7 Md€. Le régime sert également des pensions d’invalidité avant et après l’âge légal de départ en retraite et des rentes au titre des accidents du travail et maladies professionnelles.
 
@@ -8382,7 +8099,6 @@ Note de lecture : la baisse des cotisations salariales en 2020 a expliqué -0,5 
 
 <!-- p. 203 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 203 -->
 
 #### La cotisation d’équilibre de l’État se stabiliserait en 2021 et augmenterait en 2022
 
@@ -8417,7 +8133,6 @@ Encadré 2 ● Compte des fonctionnaires civils et militaires et compte d’affe
 - Dans la convention retenue par la CCSS pour la présentation de ce compte, les charges de l’exercice sont équilibrées par une cotisation d’équilibre à la charge de l’employeur principal Cette contribution diffère de celle retracée dans la comptabilité budgétaire du CAS Pensions. En application de l’article 21 de la LOLF, le solde cumulé du CAS Pensions ne peut être en déséquilibre, ce qui n’interdit pas qu’il soit négatif une année si ses réserves, ou son solde cumulé, permettent de faire face aux dépenses de l’année. En l’occurrence le CAS Pensions est en excédent croissant depuis plusieurs années. Les charges de chaque exercice sont exactement équilibrées par des cotisations d’équilibre de l’employeur principal, conformément à l’obligation d’équilibre du CAS fixée par l’article 21 de la LOLF, qui est ici traduite en droits constatés, et aux principes applicables aux régimes d’employeur. Le solde du CAS pensions peut au contraire être en déséquilibre tant que ses réserves, ou solde cumulé, permettent de couvrir les dépenses. Par ailleurs, le taux de la contribution employeur dont s’acquittent tous les employeurs de fonctionnaires de l’État est fixé chaque année ex ante pour équilibrer le CAS, compte tenu des prévisions de dépenses, d’autres recettes et du niveau du solde cumulé. Cette construction ex ante et la gestion pluriannuelle de l’équilibre expliquent aussi pourquoi, ex post, le niveau de cotisations d’équilibre de l’employeur principal nécessaire pour équilibrer le compte de résultat du régime diffère dans la présentation de ce rapport.
 
 <!-- p. 204 -->
-<!-- pied-page: 204 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.4 Régime spécial des fonctionnaires territoriaux et hospitaliers
 
@@ -8433,12 +8148,11 @@ Le déficit du régime a doublé en 2020 pour atteindre 1,5 Md€ (après 0,7 Md
 
 <!-- p. 205 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 205 -->
 
 ###### Tableau 1 ● CNRACL et FATIACL* – Données générales
 
 <!-- tableau id=p205-t077 pages=205 -->
-effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d'euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8466,7 +8180,7 @@ effectifs en moyenne annuelle et montants en millions d'euros
 Source : DSS/SDEPF/6A - Caisse des dépôts et consignations Tableau 2 ● CNRACL – Branches vieillesse et maladie
 
 <!-- tableau id=p205-t290 pages=205 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Branches vieillesse et maladie | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8524,19 +8238,18 @@ Source : DSS/SDEPF/6A - Caisse des dépôts et consignations.
 ###### Tableau 3 ● FATIACL – Branche AT-MP
 
 <!-- tableau id=p205-t681 pages=205 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
 | CHARGES NETTES Prestations « AT-MP» nettes (ATI) Autres charges nettes (dont charges de gestion courante) | 185 2,7 176 2,8 8 0,6 | 187 1,3 178 1,1 8 4,1 | 190 1,5 181 1,5 9 2,1 | 195 2,7 187 3,1 8 -6,1 |
 | › PRODUITS NETS Cotisations sociales nettes Autres produits nets Résultat net | 204 1,1 201 0,7 2 37,8 19 | 206 1,0 203 1,1 2 -6,5 19 | 215 4,7 213 4,8 2 0,0 26 | 219 1,6 216 1,5 3 13,4 24 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
+<!-- /tableau -->
 
 <!-- p. 206 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 206 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 La revalorisation des pensions a été plus élevée en 2020 ; elle a atteint +0,8% après +0,3% en 2019, en application de la mesure de revalorisation différenciée de 1,0% pour les pensions inférieures à 2 000 euros et 0,3% pour les pensions supérieures. À l’inverse, la croissance des effectifs de pensionnés a été moins dynamique (+3,6% après +3,9%), la dynamique étant atténuée par le décalage progressif de l’âge du taux plein automatique, amorcé en 2016. De plus, l’effondrement de la masse salariale du secteur privé (-5,7%) a contribué à réduire drastiquement la charge de compensation démographique de la CNAV et à augmenter celle des autres principaux régimes contributeurs. La charge de la CNRACL a ainsi augmenté de 7,2% au titre de la compensation démographique alors qu’elle avait reculé de plus de 10% les deux années précédentes. Le transfert de cotisations versé à l’État pour neutraliser le coût de la décentralisation des agents de l’État vers les collectivités locales s’est élevé à 0,5 Md€, en léger repli en raison de la diminution des effectifs concernés encore actifs (cf. encadré 2 et tableau 6). Enfin les charges de gestion courantes ont progressé de 5,6 %.
 
@@ -8560,12 +8273,9 @@ Représentant 95% des charges du fonds, les allocations temporaires d’invalidi
 
 <!-- p. 207 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 207 -->
-
-###### Tableau 4 ● Contribution des différents facteurs à l’évolution des cotisations sociales des actifs de la branche vieillesse
 
 <!-- tableau id=p207-t084 pages=207 -->
-Tableau 4 ● Contribution des différents facteurs à l’évolution des cotisations sociales des actifs de la branche vieillesse
+- **Titre** : Tableau 4 ● Contribution des différents facteurs à l’évolution des cotisations sociales des actifs de la branche vieillesse
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -8577,14 +8287,14 @@ Tableau 4 ● Contribution des différents facteurs à l’évolution des cotisa
 | ›› Effet hausse de taux de cotisation | 0,7% | 0,6% |  |  |
 | ›› Effet exonérations des heures supplémentaires | -0,2% |  |  |  |
 | › Hausse des cotisations sociales des actifs (hors rachats) | 1,4% | 2,4% | 4,5% | 1,4% |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
+<!-- /tableau -->
 
 ###### Tableau 5 ● Situation financière de la branche vieillesse de la CNRACL depuis 2009
 
 <!-- tableau id=p207-t233 pages=207 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8593,14 +8303,12 @@ en millions d’euros
 | hausses de taux de cotisation | 0 | 0 | 118 | 255 | 1 134 | 2 061 | 2 304 | 2 549 | 2 749 | 2 884 | 3 020 | 3 155 | 3 155 | 3 155 |
 | produits exceptionnels | 0 | 0 | 0 | 690 | 200 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Résultat net (après transferts de décentralisation, hausses de taux et produits exceptionnels) | 27 | -491 | -375 | -14 | -105 | 432 | 296 | 274 | 15 | -572 | -722 | -1 473 | -987 | -1 541 |
+
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
-
-###### Tableau 6 ● Taux de cotisation salariale et patronale de la CNRACL au 1er janvier
-
 <!-- tableau id=p207-t331 pages=207 -->
-Tableau 6 ● Taux de cotisation salariale et patronale de la CNRACL au 1er janvier
+- **Titre** : Tableau 6 ● Taux de cotisation salariale et patronale de la CNRACL au 1er janvier
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8642,7 +8350,6 @@ Instauré par l’article 59 de la loi de finances pour 2010, le transfert de d�
 Un transfert net de décentralisation décroissant depuis 2015 en raison de la progression des produits au titre des prestations La charge nette de décentralisation pour la CNRACL s’est élevée à 58 M€ en 2020, en diminution de 74 M€ (cf. tableau ci-dessus). Cette tendance s’explique par la hausse des prises en charge de pensions par l’État, au rythme des départs en retraite des agents décentralisés. En l’absence de nouveaux transferts, ces flux de départs en retraite conduisent en plus à une diminution des cotisations reversées par la CNRACL à l’État, une diminution qui était auparavant masquée par les hausses de taux de cotisation. En 2020, l’État a versé à la CNRACL 454 M€, soit une hausse de 11.3%. Ce transfert se compose d’un transfert de 409 M€ au titre des pensions de retraite versées, d’un transfert de 42 M€ au titre de la compensation démographique et d’un autre de 3 M€ au titre des cotisations versées. En contrepartie, la CNRACL a versé à l’Etat 512 M€ de cotisations perçues pour ces personnels.
 
 <!-- p. 208 -->
-<!-- pied-page: 208 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.5 Le FSPOEIE
 
@@ -8651,7 +8358,7 @@ Présentation générale Institué par la loi du 21 mars 1928, afin de créer un
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p208-t341 pages=208 -->
-effectifs en moyenne annuelle et montants en millions d'euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d'euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8670,16 +8377,15 @@ effectifs en moyenne annuelle et montants en millions d'euros
 | dont prestations nettes | 1 857 | 0,2 | 1 862 | 0,2 | 1 861 | 0,0 | 1 867 | 0,3 |
 | Poids des prestations dans l'ensemble des charges | 99,6% |  | 99,5% |  | 99,6% |  | 99,6% |  |
 | Résultat net | -8 |  | -2 |  | 0 |  | 0 |  |
+
+- **Source** : DSS/SDEPF/6A - Caisse des dépôts et consignations
+- **Lecture** : la distinction entre les branches vieillesse et maladie-invalidité étant conventionnelle, elles sont confondues ici.
 <!-- /tableau -->
-
-Source : DSS/SDEPF/6A - Caisse des dépôts et consignations
-
-Note de lecture : la distinction entre les branches vieillesse et maladie-invalidité étant conventionnelle, elles sont confondues ici.
 
 ###### Tableau 2 ● Compte de résultat du FSPOEIE - Tous risques
 
 <!-- tableau id=p208-t527 pages=208 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8705,7 +8411,6 @@ Source : DSS/SDEPF/6A- Caisse des dépôts et consignations
 
 <!-- p. 209 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 209 -->
 
 #### Un régime démographiquement en déclin financé aux trois quarts par une subvention d’équilibre
 
@@ -8737,12 +8442,11 @@ Les cotisations sociales continueraient de baisser également (-7,9% en 2021, -7
 | ›› dont effet décret de juillet 2012 | 0,05% | 0,05% |  |  |  |  |  |  |
 | ›› dont effet réforme 2014 | 0,08% | 0,08% | 0,08% |  |  |  |  |  |
 | › Taux de cotisation patronale | 34,28% | 34,51% | 34,63% | 34,63% | 35,01% | 35,01% | 35,01% | 35,01% |
+
+- **Source** : DSS/SDEPF/6A- Caisse des dépôts et consignations
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A- Caisse des dépôts et consignations
-
 <!-- p. 210 -->
-<!-- pied-page: 210 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.6 Régime spécial des agents de la SNCF
 
@@ -8760,12 +8464,11 @@ Encadré 1 ● Présentation générale Le régime spécial des agents de la SNC
 
 <!-- p. 211 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 211 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p211-t077 pages=211 -->
-effectifs en moyenne annuelle et montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8794,14 +8497,14 @@ effectifs en moyenne annuelle et montants en millions d’euros
 | Subvention d'équilibre viellesse | 3 219 |  | 3 385 |  | 3 263 |  | 3 233 |  |
 | Contribution employeur AT-MP | 72 |  | 70 |  | 71 |  | 69 |  |
 | RÉSULTAT NET (après mécanismes d'équilibrage) | 0 |  | 0 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CPRPSNCF
+- **Source** : DSS/SDEPF/6A et CPRPSNCF
+<!-- /tableau -->
 
 ###### Tableau 2 ●Branche vieillesse
 
 <!-- tableau id=p211-t317 pages=211 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -8842,7 +8545,6 @@ Source : DSS/SDEPF/6A et CPRPSNCF
 
 <!-- p. 212 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 212 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Un régime structurellement déséquilibré par un ratio démographique très défavorable
 
@@ -8876,7 +8578,6 @@ En 2022, ce phénomène se poursuivrait et les produits de cotisations se replie
 
 <!-- p. 213 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 213 -->
 
 ##### Le régime bénéficie de transferts de compensation de plus en plus importants
 
@@ -8891,7 +8592,7 @@ En 2021, l’évolution des dépenses (+1,8%) résulterait principalement du reb
 ###### Tableau 4 ● Accidents du travail et maladies professionnelles
 
 <!-- tableau id=p213-t368 pages=213 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -8913,7 +8614,6 @@ en millions d’euros
 Source : DSS/SDEPF/6A et SNCF
 
 <!-- p. 214 -->
-<!-- pied-page: 214 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.7 Régime spécial des agents de la RATP
 
@@ -8967,12 +8667,11 @@ En septembre 2018, un accord entre l’Etat et la RATP a conduit à une hausse d
 
 <!-- p. 215 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 215 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p215-t077 pages=215 -->
-effectifs au 31 décembre et montant en millions d'euros
+- **Titre** : effectifs au 31 décembre et montant en millions d'euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8986,7 +8685,7 @@ effectifs au 31 décembre et montant en millions d'euros
 | › Produits maladie Partie PUMa Partie spécifique Produits vieillesse Produits At-MP | 315 -5,4 301 -5,0 14 -14,3 1 185 -1,7 25 1,8 | 356 12,9 328 9,0 28 ++ 1 213 2,3 23 -7,3 | 323 -9,1 296 -9,9 28 -0,3 1 238 2,1 23 2,6 | 324 0,2 296 0,1 28 0,7 1 255 1,3 24 2,2 |
 | › Résultat net | -18 | -12 | 0 | 0 |
 
-Source : DSS/SDEPF/6A et RATP ’ ’
+- **Source** : DSS/SDEPF/6A et RATP ’ ’
 <!-- /tableau -->
 
 Les charges et produits de la branche maladie sont présentés dans ce tableau à titre d’information ; elles ne font pas l’objet de commentaires dans cette fiche.
@@ -8994,7 +8693,7 @@ Les charges et produits de la branche maladie sont présentés dans ce tableau �
 ###### Tableau 2 ● Branche vieillesse
 
 <!-- tableau id=p215-t448 pages=215 -->
-en millions d'euro
+- **Titre** : en millions d'euro
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9015,14 +8714,13 @@ en millions d'euro
 | › Produits nets hors subvention d'équilibre 505 2,5 481 -4,8 504 4,7 509 1,0 |  |  |  |  |
 | Besoin de financement de régime 698 0,2 744 6,6 735 -1,2 746 1,5 |  |  |  |  |
 
-Source : DSS/SDEPF/6A et RATP
+- **Source** : DSS/SDEPF/6A et RATP
 <!-- /tableau -->
 
 #### 5.7 • Régime spécial des agents de la RATP
 
 <!-- p. 216 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 216 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les charges et les produits de la branche maladie du régime sont intégrés à l’état financier établi sur le champ de la protection universelle maladie (PUMa) pour la partie relevant du droit commun. Les prestations dites « spécifiques » de la branche maladie font l’objet d’une analyse en fiche 5.12. Afin d’assurer la comparabilité des données sur l’ensemble de la période, seules les branches vieillesse et accidents du travail sont présentées dans cette fiche.
 
@@ -9048,12 +8746,11 @@ En 2021, avec la reprise économique et la fin du recours très large à l’act
 
 <!-- p. 217 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 217 -->
 
 ###### Tableau 3 ● Contributions à l’évolution des charges et produits nets de la branche vieillesse
 
 <!-- tableau id=p217-t080 pages=217 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -9066,23 +8763,21 @@ en points
 | › Cotisations sociales salariales | 0,7 | -0,6 | 0,8 | 0,2 |
 | › Subvention d'équilibre | -2,7 | 4,4 | 0,2 | 0,9 |
 | › Autres produits | 0,0 | -0,1 | 0,0 | 0,0 |
+
+- **Source** : DSS/SDEPF/6A et RATP
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A et RATP
-
-###### Tableau 4 ● Taux de cotisation de la branche vieillesse
-
 <!-- tableau id=p217-t248 pages=217 -->
-Tableau 4 ● Taux de cotisation de la branche vieillesse
+- **Titre** : Tableau 4 ● Taux de cotisation de la branche vieillesse
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
 | Taux de cotisations salariales | 12,95% | 12,95% | 12,95% | 12,95% |
 | › dont hausse loi retraite de janvier 2014 | 0,05% |  |  |  |
 | › Taux de cotisations patronales * | 19,18% | 18,84% | 19,18% | 19,18% |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et RATP * : Taux estimatifs prévisionnels pour 2021 et 2022
+- **Source** : DSS/SDEPF/6A et RATP * : Taux estimatifs prévisionnels pour 2021 et 2022
+<!-- /tableau -->
 
 #### Une contribution de la RATP constitue l’essentiel des ressources de la branche AT-MP et permet son équilibre
 
@@ -9097,7 +8792,7 @@ En 2021, les dépenses augmenteraient de 2,6%. Les prestations d’incapacité p
 ###### Tableau 5 ● Branche accidents du travail et maladies professionnelles
 
 <!-- tableau id=p217-t614 pages=217 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9114,7 +8809,6 @@ en millions d'euros
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- pied-page: 218 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.8 Régime spécial des industries électriques et gazières (CNIEG)
 
@@ -9136,12 +8830,11 @@ Les prestations de retraite ont fortement ralenti en 2019 (+1,4%, l’évolution
 
 <!-- p. 219 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 219 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p219-t077 pages=219 -->
-effectifs France entière en moyenne annuelle et montants en millions d’euros
+- **Titre** : effectifs France entière en moyenne annuelle et montants en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9157,14 +8850,14 @@ effectifs France entière en moyenne annuelle et montants en millions d’euros
 | dont prestations sociales nettes | 5 219 | 1,4 | 5 286 | 1,3 | 5 355 | 1,3 | 5 454 | 1,8 |
 | Poids des prestations dans l'ensemble des charges | 63,8% | 1,2 | 64,3% | 3,0 | 65,0% | 3,7 | 65,5% | 1,9 |
 | Résultat net | 57 |  | 140 |  | 177 |  | 165 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
+<!-- /tableau -->
 
 ###### Schéma 1 ● Décomposition des prestations vieillesse versées en 2020 selon leur mode de financement
 
 <!-- tableau id=p219-t304 pages=219 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |
 | --- | --- |
@@ -9216,7 +8909,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 220 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 220 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 En 2020, le ralentissement des droits propres provient du moindre dynamisme des effectifs de bénéficiaires (+0,1%) et de la pension moyenne (+0,7%) par rapport à 2019 (en retrait de -0,2 point chacun par rapport à 2019 ; cf. graphique 1). Ce net ralentissement s’explique par la montée en charge de la hausse de l'âge légal de départ en retraite débutée en 2017 pour ce régime, qui avait déjà eu un impact particulièrement important en 2019 sur le nombre de nouveaux mois en paiement et donc sur les effectifs et la pension moyenne (l’effet noria étant moindre du fait de nouveaux retraités moins nombreux, ce sont en effet eux qui ont en moyenne les pensions les plus élevées). Cet effet baissier s’est maintenu au même niveau en 20201. Par ailleurs, la mesure de la LFSS pour 2020 fixant la revalorisation annuelle à 0,3% pour les pensions supérieures à 2 000€ mensuels et à 1% pour celles inférieures à ce montant (cf. encadré 1 de la fiche 2.5) s’est traduite pour la CNIEG par une revalorisation moyenne de 0,4% ; une évolution proche de celle enregistrée en 2019 (+0,3%).
 
@@ -9238,12 +8930,11 @@ Les cotisations sociales recouvrées par la branche vieillesse de la CNIEG se so
 
 <!-- p. 221 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 221 -->
 
 ###### Tableau 2 ● Branche vieillesse
 
 <!-- tableau id=p221-t077 pages=221 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9296,7 +8987,7 @@ Source : DSS/SDEPF/6A et CNIEG
 ###### Tableau 3 ● Évolution des pensions de retraite versées selon leur mode de financement
 
 <!-- tableau id=p221-t683 pages=221 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % | s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9307,13 +8998,12 @@ en millions d’euros
 | › droits spécifiques financés par les employeurs | 940 | -2,5 | 911 | -3,1 | 878 | -3,6 | 840 | -4,3 |  |
 | › droits spécifiques passés | 779 | -1,4 | 776 | -0,4 | 769 | -0,9 | 765 | -0,5 |  |
 | › droits spécifiques futurs | 161 | -7,1 | 135 | -16,1 | 109 | -19,5 | 75 | -30,7 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
+<!-- /tableau -->
 
 <!-- p. 222 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 222 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les cotisations servent à financer les droits spécifiques futurs (DSF), les droits spécifiques passés non régulés (DSPNR) et les cotisations reversées aux régimes de droit commun (cf. encadré).
 
@@ -9337,12 +9027,11 @@ Les risques invalidité et AT-MP représentent 1,5% des charges nettes totales d
 
 <!-- p. 223 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 223 -->
 
 ###### Tableau 4 ● Ensemble des risques
 
 <!-- tableau id=p223-t077 pages=223 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Branche vieillesse, maladie et AT/MP | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9388,7 +9077,7 @@ Source : DSS/SDEPF/6A et CNIEG
 ###### Tableau 5 ● Branche AT-MP
 
 <!-- tableau id=p223-t445 pages=223 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9402,14 +9091,14 @@ en millions d’euros
 | › Cotisations patronales non plafonnées | 58 | -4,9 | 59 | 1,1 | 58 | -1,8 | 57 | -1,2 |
 | › Autres produits nets | 5 | 5,5 | 5 | 13,7 | 5 | 4,5 | 5 | -2,1 |
 | RESULTAT NET | 0 |  | 0 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
+- **Source** : DSS/SDEPF/6A et CNIEG
+<!-- /tableau -->
 
 ###### Tableau 6 ● Branche maladie - invalidité
 
 <!-- tableau id=p223-t608 pages=223 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9424,12 +9113,11 @@ en millions d’euros
 | › Cotisations patronales non plafonnées | 58 | 13,8 | 65 | 10,7 | 69 | 7,2 | 74 | 6,9 |
 | › Autres produits nets | 1 | 9,7 | 1 | 1,0 | 1 | 7,5 | 1 | -2,3 |
 | RESULTAT NET | 0 |  | 0 |  | 0 |  | 0 |  |
+
+- **Source** : DSS/SDEPF/6A et CNIEG
 <!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNIEG
-
 <!-- p. 224 -->
-<!-- pied-page: 224 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.9 Caisse autonome nationale de sécurité sociale dans les mines
 
@@ -9455,12 +9143,11 @@ Si la baisse des effectifs de cotisants se traduit par une réduction continue d
 
 <!-- p. 225 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 225 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p225-t077 pages=225 -->
-effectifs en moyenne annuelle et montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle et montants en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -9498,7 +9185,7 @@ Les données de la branche Maladie sont données à titre d’information et ne 
 ###### Tableau 2 ● - Branche vieillesse
 
 <!-- tableau id=p225-t474 pages=225 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 | % | 2022 | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9532,13 +9219,12 @@ en millions d’euros
 | Subvention d'équilibre | 1 101 | -5,7 | 1056 | -4,1 | 1 000 | -5,3 | 963 | -3,7 |
 | AUTRES PRODUITS NETS | 17 | \++ | 0 | -- | 0 | -0,5 | 0 | -0,4 |
 | RÉSULTAT NET | 10 |  | 12 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et Caisse des dépôts et consignation.
+- **Source** : DSS/SDEPF/6A et Caisse des dépôts et consignation.
+<!-- /tableau -->
 
 <!-- p. 226 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 226 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Le besoin de financement de la branche vieillesse baisserait légèrement à l’horizon 2022
 
@@ -9576,12 +9262,11 @@ Ces dépenses sont financées quasi-intégralement par un produit de compensatio
 
 <!-- p. 227 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 227 -->
 
 ###### Tableau 3 ● Branche AT-MP
 
 <!-- tableau id=p227-t077 pages=227 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9606,7 +9291,7 @@ en millions d’euros
 | › AUTRES PRODUITS NETS | 0 |  |  |  |  |  |  |  |
 | › RESULTAT NET | 0,0 |  |  |  |  |  |  |  |
 
-Source : DSS/SD-EPF/6A et CANSSM.
+- **Source** : DSS/SD-EPF/6A et CANSSM.
 <!-- /tableau -->
 
 ###### Tableau 4 ● Evolution des prestations légales vieillesse et des recettes depuis 2010
@@ -9616,7 +9301,6 @@ Source : DSS/SD-EPF/6A et CANSSM.
 ###### Tableau 5 ● Evolution des prestations légales vieillesse et de la subvention d’équilibre depuis 2010
 
 <!-- p. 228 -->
-<!-- pied-page: 228 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.10 Caisse nationale d’assurance vieillesse des professions libérales
 
@@ -9650,12 +9334,11 @@ S’agissant des professions libérales hors micro-entrepreneurs, le nombre de c
 
 <!-- p. 229 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 229 -->
 
 ###### Tableau 1 ● CNAVPL - Données générales
 
 <!-- tableau id=p229-t079 pages=229 -->
-effectif en moyenne annuelle et montants en millions d’euros
+- **Titre** : effectif en moyenne annuelle et montants en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -9665,14 +9348,14 @@ effectif en moyenne annuelle et montants en millions d’euros
 | Charges nettes | 2 489 -6,9 | 2 654 6,6 | 2 651 -0,1 | 2 506 -5,5 |
 | dont prestations nettes dont droits propres dont droits dérivés dont transfert de compensation démographique Poids des prestations dans l'ensemble des charges | 1 684 5,2 1 565 5,6 119 0,2 692 -29,9 67,6% | 1 774 5,3 1 655 5,7 119 0,1 788 13,8 66,8% | 1 873 5,6 1 752 5,9 120 1,3 701 -11,0 70,7% | 1 979 5,6 1 856 5,9 122 1,3 449 -35,9 79,0% |
 | Résultat net | 404 | 112 | -21 | 144 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### Tableau 2 ● Régime de base de la CNAVPL
 
 <!-- tableau id=p229-t347 pages=229 -->
-montants en millions d’euros
+- **Titre** : montants en millions d’euros
 
 |  | 2 019 | % | 2 020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9701,7 +9384,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 230 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 230 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 S’agissant des micro-entrepreneurs (ME), si la baisse prévisible du nombre de cotisants a bien eu lieu en 2019 (de l'ordre de 22%), une opération de rattrapage administratif, effectuée par l'ACOSS au cours des premiers mois de 2020, a entraîné une progression de l'ordre de 16,0% de l'effectif.
 
@@ -9727,10 +9409,9 @@ Malgré un ratio démographique en nette dégradation, la CNAVPL compte toujours
 
 <!-- p. 231 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 231 -->
 
 <!-- tableau id=p231-t095 pages=231 -->
-Tableau 3 ● Contribution des facteurs à l’augmentation des charges et des produits en points
+- **Titre** : Tableau 3 ● Contribution des facteurs à l’augmentation des charges et des produits en points
 
 |  | 2 019 | 2 020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -9806,7 +9487,6 @@ ratio cotisants/bénéficiaires (2ème axe)
 Source : DSS/SDEPF/6A
 
 <!-- p. 232 -->
-<!-- pied-page: 232 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.11 Les autres régimes
 
@@ -9815,7 +9495,7 @@ Les « autres régimes » présentés dans cette fiche regroupent des régimes o
 ###### Tableau 1 ● Charges nettes, soldes et effectifs des autres régimes en 2020
 
 <!-- tableau id=p232-t345 pages=232 -->
-effectifs en fin d’année
+- **Titre** : effectifs en fin d’année
 
 |  | Charges nettes (M€) | Soldes (M€) | Branche vieillesse et invalidité › bénéficiaires | Branche vieillesse et invalidité › cotisants | Branche maladie et AT-MP › bénéficiaires | Branche maladie et AT-MP › cotisants |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9838,14 +9518,14 @@ effectifs en fin d’année
 | Préfecture du haut-Rhin - PREF HR | 0,05 | 0,0 | 3 |  |  |  |
 | Caisse de retraite du chemin de fer franco éthiopien - CRCFE | 0,04 | 0,0 | 7 |  |  |  |
 | Total autres régimes | 4 112 | 78 | 351 177 | 193 527 | 298 198 | 111 264 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 2 ● Données générales des autres régimes
 
 <!-- tableau id=p232-t599 pages=232 -->
-en millions d’euros et effectifs en fin d’année
+- **Titre** : en millions d’euros et effectifs en fin d’année
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9866,19 +9546,18 @@ en millions d’euros et effectifs en fin d’année
 | Poids des prestations dans l'ensemble des charges | 95,2% |  | 95,2% |  | 95,4% |  | 95,4% |  |
 | Résultat | 272 |  | 78 |  | 179 |  | 204 |  |
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
 <!-- /tableau -->
 
 #### 5.11 • Les autres régimes
 
 <!-- p. 233 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 233 -->
 
 ###### Tableau 3 ● Charges et produits nets des autres régimes, toutes branches
 
 <!-- tableau id=p233-t093 pages=233 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -9895,14 +9574,14 @@ en millions d’euros
 | › Compensations Transferts d'équilibrage Transferts des régimes de base avec fonds concourant au financement dont Prise en charge par le FSV du minimum vieillesse Transferts avec les régimes complémentaires Contributions publiques | 108 -0,6 150 -6,7 647 5,0 647 5,0 2 -8,1 1 141 -0,3 | 132 21,5 149 -1,2 668 3,2 668 3,2 2 17,8 1 112 -2,5 | 128 -3,0 135 -9,4 666 -0,3 666 -0,3 2 0,0 1 103 -0,8 | 137 7,6 135 0,3 668 0,3 668 0,3 2 0,0 1 090 -1,2 |
 | › Autres produits | 192 24,1 | 108 -43,8 | 84 -22,0 | 83 -1,6 |
 | › RESULTAT NET | 272 | 78 | 179 | 204 |
-<!-- /tableau -->
 
-Source: DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 4 ● Montants des mécanismes d'équilibrages * des autres régimes
 
 <!-- tableau id=p233-t519 pages=233 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -9934,7 +9613,6 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 234 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 234 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### ENIM : une branche vieillesse structurellement déficitaire et une banche AT intégrée financièrement au régime général
 
@@ -9958,12 +9636,11 @@ En 2021, avec une revalorisation de nouveau indexée sur l’inflation (+0,4%) e
 
 <!-- p. 235 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 235 -->
 
 ###### Tableau 5 ● ENIM – Évolution des charges et produits nets
 
 <!-- tableau id=p235-t079 pages=235 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9990,14 +9667,14 @@ en millions d’euros
 | Transferts avec les régimes complémentaires | 2 | -8,1 | 2 | 17,8 | 2 | 0,0 | 2 | 0,0 |
 | Autres produits | 13 | -2,4 | 12 | -2,2 | 12 | 0,0 | 12 | 0,0 |
 | RESULTAT NET | 17 |  | 12 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 6 ● CRPCEN – Évolution des charges et produits nets
 
 <!-- tableau id=p235-t383 pages=235 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10015,14 +9692,14 @@ en millions d’euros
 | Compensations | 27 | -12 | 50 | \++ | 37 | -25 | 47 | 25,5 |
 | Autres produits | 38 | \++ | 24 | -38 | 20 | -15 | 20 | 0,6 |
 | RESULTAT NET | 187 |  | 123 |  | 134 |  | 144 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 7 ● SASPA – Évolution des charges et produits nets
 
 <!-- tableau id=p235-t604 pages=235 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10045,7 +9722,6 @@ Source : DSS/SDEPF/6A.
 
 <!-- p. 236 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 236 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Banque de France : la contribution de l’employeur en augmentation plus modérée
 
@@ -10077,12 +9753,11 @@ En 2022, la contribution serait quasi stable avec une évolution des prestations
 
 <!-- p. 237 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 237 -->
 
 ###### Tableau 8 ● Banque de France – Évolution des charges et produits nets
 
 <!-- tableau id=p237-t079 pages=237 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10102,14 +9777,14 @@ en millions d’euros
 | Compensations | 7 | \++ | 8 | 7,9 | 12 | 46,0 | 13 | 16,8 |
 | Autres produits | 29 | -34,4 | 20 | -28,5 | 17 | -14,7 | 15 | -11,5 |
 | RESULTAT NET | 0 |  | 1 |  | 0 |  | 0 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 9● CNBF– Évolution des charges et produits nets
 
 <!-- tableau id=p237-t315 pages=237 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10131,14 +9806,14 @@ en millions d’euros
 | Charges liées au non recouvrement | -59 | -- | -48 | -19,2 | -21 | -- | -14 | -33,2 |
 | Autres produits | 33 | \++ | 5 | -- | 12 | \++ | 13 | 4,1 |
 | RESULTAT NET | 62 |  | -25 |  | 45 |  | 56 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Tableau 10 ● CAVIMAC – Évolution des charges et produits nets
 
 <!-- tableau id=p237-t562 pages=237 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | % | 2020 | % | 2021 (p) | % | 2022 (p) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10164,7 +9839,6 @@ en millions d’euros
 Source : DSS/SDEPF/6A.
 
 <!-- p. 238 -->
-<!-- pied-page: 238 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 5.12 Les comptes spécifiques maladie
 
@@ -10192,12 +9866,11 @@ Pour couvrir ces dépenses spécifiques, les régimes recourent à quatre types 
 
 <!-- p. 239 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 239 -->
 
 ###### Tableau 1 ● Les charges et les produits spécifiques des autres régimes (en M€)
 
 <!-- tableau id=p239-t077 pages=239 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | 2020 | % | 2021(p) | % | 2022(t) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10240,9 +9913,9 @@ en millions d’euros
 | Dont produits de gestion courante (yc frais de gestion) | 274 | 279 | 1,8 | 278 | -0,3 | 278 | 0,0 |
 | Produits exceptionnels | 4 | 9 | \++ | 9 | -1 | 9 | 0 |
 | RESULTAT NET | -8 | -26 |  | -1 |  | -3 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 #### 5.12 • Les comptes spécifiques maladie
 
@@ -10252,7 +9925,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 240 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: 240 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Les dépenses spécifiques ont augmenté en lien avec la crise sanitaire
 
@@ -10288,12 +9960,11 @@ La dotation d’équilibre la plus importante versée par la CNAM bénéficie à
 
 <!-- p. 241 -->
 <!-- entete-page: 5 • Les autres régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 241 -->
 
 ###### Tableau 2 ● Répartition des charges par régime et pour chaque régime par section
 
 <!-- tableau id=p241-t080 pages=241 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | Charges nettes › PUMA › 2019 | Charges nettes › PUMA › 2020 | Charges nettes › PUMA › 2021(p) | Charges nettes › PUMA › 2022(t) | Charges nettes › Spécifique › 2019 | Charges nettes › Spécifique › 2020 | Charges nettes › Spécifique › 2021(p) | Charges nettes › Spécifique › 2022(t) | Charges nettes › Total › 2019 | Charges nettes › Total › 2020 | Charges nettes › Total › 2021(p) | Charges nettes › Total › 2022(t) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10307,9 +9978,9 @@ en millions d’euros
 | RATP | 301 | 328 | 296 | 296 | 14 | 28 | 28 | 28 | 315 | 356 | 323 | 324 |
 | CAVIMAC | 193 | 208 | 151 | 150 | 1 | 1 | 1 | 1 | 194 | 209 | 153 | 151 |
 | TOTAL CHARGES NETTES | 17 591 | 18 976 | 16 643 | 15 643 | 886 | 938 | 908 | 907 | 18 477 | 19 915 | 17 551 | 16 550 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A.
+- **Source** : DSS/SDEPF/6A.
+<!-- /tableau -->
 
 ###### Graphiques 2 ● Charges PUMa et spécifiques par régime en 2020
 
@@ -10328,7 +9999,6 @@ Source : DSS/SDEPF/6A
 # REGIMES DE BASE
 
 <!-- p. 244 -->
-<!-- pied-page: 244 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 6.1 Vue d’ensemble des transferts
 
@@ -10358,12 +10028,11 @@ Les régimes de base bénéficient également de 9,1 Md€ de transferts permett
 
 <!-- p. 245 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 245 -->
 
 ###### Tableau 1 ● Panorama des flux financiers par catégorie en 2020
 
 <!-- tableau id=p245-t077 pages=245 -->
-en milliards d'euros
+- **Titre** : en milliards d'euros
 
 | Transferts | Régimes de base de sécurité sociale versés reçus | Régimes de base de sécurité sociale versés reçus | Régimes complémentaires versés reçus | Fonds de solidarité vieillesse versés reçus | CNSA versés reçus |
 | --- | --- | --- | --- | --- | --- |
@@ -10373,9 +10042,9 @@ en milliards d'euros
 | Total | 41,2 | 61,4 | 1,3 6,5 | 19,0 0,0 | 1,5 0,0 |
 | Montant des transferts internes Montant des transferts externes | 26,8 26,8 14,4 34,6 |  | 1,2 0,1 0,1 6,4 | - - 19,0 0,0 | - - 1,5 0,0 |
 | Part des transferts externes dans les agrégats de charges et produits | 2,7% | 6,9% | 0,1% 6,3% | 101,2% 0,0% | 5,1% 0,0% |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### Graphique 1a ● Transferts reçus par les régimes de base en 2021
 
@@ -10391,7 +10060,6 @@ Précisions méthodologiques Dans cette fiche, les flux présentés sont les flu
 
 <!-- p. 246 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: 246 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Parmi ces dotations du régime général, la CNAM-AT prend en charge pour les régimes des salariés agricoles et des mines une partie des rentes versées chaque année afin de pallier la baisse tendancielle du nombre de cotisants de ces régimes, pour un total de 0,4 Md€ en 2020.
 
@@ -10425,27 +10093,26 @@ En 2020, les transferts internes aux régimes de base ont diminué (-2,7%) en ra
 
 <!-- p. 247 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 247 -->
 
 ###### Tableau 2 ● Evolution des transferts versés et reçus par les régimes de base
 
 <!-- tableau id=p247-t077 pages=247 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
 | Transferts reçus par les régimes de base Prise en charge de prestations Prise en charge de cotisations Contributions de l'Etat Contribution nette de la CNSA Versement FRR de la soulte des IEG Autres (complémentaires…) Transferts versés par les régimes de base Prise en charge de cotisations Financement à des fonds (FIVA, fonds maladie,...) Concours aux départements Autres | 29,0 -0,2 4,6 -8,1 13,8 1,9 7,7 -2,3 1,4 2,4 1,5 18,6 9,4 5,0 3,4 2,2 5,6 8,2 0,0 0,5 -7,6 | 34,6 19,5 4,0 -13,3 14,9 7,5 7,8 2,3 1,5 8,8 5,0 1,6 8,2 14,4 ++ 3,4 0,2 10,8 ++ 0,0 0,2 -- | 30,4 -12,1 4,0 0,0 15,3 3,0 7,6 -2,7 0,0 --3,5 ++ 20,5 41,8 3,5 2,6 11,5 6,1 3,4 2,1 ++ | 29,8 -1,9 4,0 1,1 15,1 -1,3 7,6 -0,2 0,0 3,1 -11,4 19,5 -4,7 3,5 0,9 10,1 -12,1 3,7 8,6 2,1 4,7 |
 | Solde des transferts 19,5 20,2 9,9 |  |  |  | 10,3 |
-<!-- /tableau -->
 
-Source : DSS/SD6A.
+- **Source** : DSS/SD6A.
+<!-- /tableau -->
 
 Dans ce tableau ne sont retracés que les transferts qu’échangent les régimes de base avec d’autres organismes. Le détail des transferts internes est présenté dans le tableau 3.
 
 ###### Tableau 3 ● Evolution des transferts internes aux régimes de base
 
 <!-- tableau id=p247-t334 pages=247 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10455,9 +10122,9 @@ en milliards d’euros
 | ›› Branche vieillesse Compensation démographique Transfert d'équilibrage Autres Branche maladie Transfert d'équilibrage Autres Branche AT-MP Branche Famille | 11,1 2,5 5,9 -0,1 0,5 17,1 4,8 4,4 1,8 2,6 0,4 -15,8 1,4 9,7 0,4 9,4 0,3 4,7 | 10,8 -3,1 5,8 -1,8 0,3 -33,8 4,7 -1,5 1,7 -5,2 0,4 -6,9 1,4 -4,6 0,4 -1,3 0,3 -9,5 | 10,7 -1,1 5,9 2,1 0,2 -25,9 4,6 -3,2 1,9 9,0 0,4 0,7 1,5 11,4 0,4 -12,5 0,3 9,6 | 10,7 -0,2 5,8 -0,6 0,1 -40,0 4,7 2,5 2,0 2,4 0,4 -1,6 1,6 3,5 0,4 -4,8 0,3 1,2 |
 | ›› Transferts entre branches | 13,7 0,3 | 13,5 -1,9 | 13,9 2,8 | 14,2 2,3 |
 | › Pris en charge par la CNAF Prise en charge de cotisations Prise en charge de prestations Pris en charge par la CNAM-AT Pris en charge par la CNAM | 12,2 0,8 7,0 -0,7 5,2 3,1 1,2 -1,5 0,3 -11,5 | 12,0 -1,7 6,8 -3,9 5,2 1,2 1,2 -0,2 0,3 -14,6 | 12,4 3,2 6,9 2,4 5,5 4,2 1,2 -1,9 0,3 3,0 | 12,7 2,5 7,0 0,2 5,7 5,5 1,2 0,3 0,3 2,6 |
-<!-- /tableau -->
 
-Source : DSS/SD6A.
+- **Source** : DSS/SD6A.
+<!-- /tableau -->
 
 #### 6.1 • Vue d’ensemble des transferts
 
@@ -10466,7 +10133,6 @@ Source : DSS/SD6A.
 Source : DSS/SD6A.
 
 <!-- p. 248 -->
-<!-- pied-page: 248 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 6.2 La compensation généralisée vieillesse
 
@@ -10492,19 +10158,18 @@ Le volume des transferts de compensation démographique vieillesse s’explique 
 
 <!-- p. 249 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 249 -->
 
 ###### Tableau 1 ● Les prévisions de transferts de compensation généralisée vieillesse
 
 <!-- tableau id=p249-t080 pages=249 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
 | Transferts entre régimes salariés Transferts entre bloc salariés et régimes non salariés Total | 3 235 -0,3 3 684 -12,1 6 681 -7,6 | 3 193 -1,3 3 234 -12,2 6 222 -6,9 | 3 404 6,6 2 938 -9,2 6 097 -2,0 | 3 559 4,6 2 604 -11,3 5 955 -2,3 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale (SDEPF/6A)
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
+<!-- /tableau -->
 
 Les montants de transferts de compensation peuvent différer de ceux présentés en fiche 6.1. Dans la fiche 6.1, le volume des transferts de compensation par exercice comprend l’acompte au titre d’un exercice et la régularisation au titre de l’exercice antérieur.
 
@@ -10586,7 +10251,6 @@ Les régimes spéciaux contributeurs regroupent la RATP, la CNIEG et la CPRP-SNC
 
 <!-- p. 250 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: 250 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Les régimes de salariés sont les principaux contributeurs
 
@@ -10614,7 +10278,6 @@ Par ailleurs, la hausse modérée des prestations de référence désormais inde
 
 <!-- p. 251 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 251 -->
 
 ###### Graphique 3 ● Evolution du ratio démographique des régimes contributeurs et des régimes bénéficiaires du second étage de la compensation démographique vieillesse
 
@@ -10661,7 +10324,7 @@ Le ratio démographique des régimes contributeurs correspond à la somme des b�
 ###### Tableau 2 ● Les prévisions de transferts de compensation généralisée vieillesse par régime
 
 <!-- tableau id=p251-t410 pages=251 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  | 2019 | % Etage 1 Etage 2 | % Etage 1 Etage 2 | 2020 | % | 2021 (p) | % | 2022 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10694,7 +10357,6 @@ Note : les régimes bénéficiaires ont des montants négatifs
 
 <!-- p. 252 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: 252 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Encadré 2 ● Des transferts sensibles aux réformes récentes Bien que les transferts de compensation représentent dans leur globalité de la situation démographique respective de chaque régime, les paramètres utilisés pour établir les calculs reposent en partie sur des conventions. Ainsi, certaines modifications législatives constituent une modification exogène des paramètres ce qui entraîne des variations dans les transferts, et ce malgré l’absence de modification structurelle de la situation démographique des régimes concernés. Jusqu’en 2015, les effectifs d’auto-entrepreneurs (AE) étaient comptabilisés comme cotisants dans le cadre de la compensation dès lors que leurs revenus étaient supérieurs à 200 heures de SMIC. En effet, la règle de répartition des cotisations des AE par branche conduisait le risque vieillesse de base à être abondé en dernier. La profonde réforme du régime micro social s’est accompagnée d’un abandon de cette règle de répartition : ainsi le risque vieillesse de base est abondé de la cotisation d’un AE dès le premier euro de cotisation. En conséquence, le décompte des effectifs de cotisants du régime général des non-salariés et de la CNAVPL inclut désormais l’ensemble des cotisants avec un CA non nul dès 2016 ; cette modification s’est traduite par une hausse de 0,3 Md€ du transfert à la charge du régime général en 2016 mais, in fine, par une amélioration de son solde (+30 M€ ; cf. tableau infra). Avant 2017, plusieurs dispositifs d’exonérations de cotisations constituaient une perte pour la sécurité sociale. Avec les lois financières pour 2017, un certain nombre de ces dispositifs sont désormais compensés. Cette nouvelle ressource conduit à comptabiliser les personnes faisant l’objet de ces exonérations dans les effectifs de cotisants des régimes concernés par ces dispositifs. Cette réforme affecte notamment le régime général, dont le solde est amélioré de 34 M€ en 2017, et la CNAVPL. Par ailleurs, les effectifs de cotisants du régime général des non-salariés et de la CNAVPL sont aussi impactés par une mesure de la LFSS pour 2017 qui a prévu, à partir du 1er janvier 2018, l’immatriculation des nouveaux cotisants auto-entrepreneurs au régime général plutôt qu’à la CNAVPL. Tendanciellement, cette mesure va jouer symétriquement sur les ratios démographiques de ces deux régimes entraînant, toutes choses égales par ailleurs, une baisse de la charge de compensation de la CNAVPL et du produit perçu par l’ex-RSI (ce qui pèserait in fine sur la CNAV pour 45 M€ en 2018, via la consolidation des comptes de l’ex-RSI). Enfin, la réforme ferroviaire de 2018 prévoit la fermeture du statut de cheminot à partir de janvier 2020. Cela se traduit par l’affiliation à la CNAV des nouveaux agents de la SNCF ce qui toutes choses égales par ailleurs améliore le ratio démographique de la CNAV et dégrade celui du régime de la SNCF. Si l’impact financier de cette réforme est faible à court terme il augmentera tendanciellement. Les prestations de référence peuvent aussi être affectées par des mesures exogènes provoquant des variations importantes des montants de transfert. D’une part, comme les prestations de référence étaient réduites des montants de prises en charge du FSV, les mesures successives redéfinissant la contribution du fonds (cf. fiche 4.6) ont impacté les montants de transfert. Toutefois, la modification réglementaire de 2018 a figé les montants de prestations de référence de 2017 pour les faire évoluer ensuite chaque année en appliquant la revalorisation des prestations vieillesse et a limité l’impact de cette réforme ainsi que celui de la LURA. En effet, cette dernière réforme aurait aussi conduit à une augmentation progressive de la prestation de référence du fait que la pension moyenne de la MSA salariés et du régime général des non-salariés va augmenter puisqu’ils deviendront le régime liquidateur unique de poly-pensionnés aux régimes alignés. Cependant, l’indexation des prestations de référence sur la revalorisation des pensions peut elle aussi impacter les transferts de compensation lorsque que celle-ci est l’objet de mesures en LFSS (notamment pour 2019 en fixant la revalorisation à 0,3% indépendamment de l’évolution des prix). Tableau ● Impact des évolutions législatives récentes sur le transfert brut versé par la CNAV et sur son solde financier (effet net, après prise en compte des régimes financièrement intégrés au RG)
 
@@ -10710,27 +10372,23 @@ Encadré 2 ● Des transferts sensibles aux réformes récentes Bien que les tra
 | Evol. presta. de réf. à 0,3% contre 1,0% (comme pension vieillesse) | 2019 | -32 | 7 |
 | Fermeture du statut à la SNCF (réforme ferroviaire) | 2021 | 10 | -10 |
 | Changement évolution prestation de réf. | 2018 | 35 | 124 |
-<!-- /tableau -->
 
-Note de lecture : l’intégration des bénéficiaires de l’ACCRE à compter de 2017 a conduit à diminuer le transfert versé par la CNAV de 0,2 Md€. Le régime, désormais étendu aux non-salariés affiliés au régime général, voit son solde s’améliorer via la hausse de charge de compensation pour la CNAVPL même si le produit de compensation démographique perçu par les non-salariés du régime général diminue.
+- **Lecture** : l’intégration des bénéficiaires de l’ACCRE à compter de 2017 a conduit à diminuer le transfert versé par la CNAV de 0,2 Md€. Le régime, désormais étendu aux non-salariés affiliés au régime général, voit son solde s’améliorer via la hausse de charge de compensation pour la CNAVPL même si le produit de compensation démographique perçu par les non-salariés du régime général diminue.
+<!-- /tableau -->
 
 <!-- p. 253 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 253 -->
-
-###### Tableau 3 ● Evolution des prestations de référence
 
 <!-- tableau id=p253-t094 pages=253 -->
-Tableau 3 ● Evolution des prestations de référence
+- **Titre** : Tableau 3 ● Evolution des prestations de référence
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
 | Prestation de référence salariés Prestation de référence non salariés | 2 153 0,3 3 275 0,3 | 2 175 1,0 3 308 1,0 | 2 184 0,4 3 322 0,4 | 2 207 1,1 3 356 1,1 |
+
+- **Note** : les règles encadrant la définition de la prestation de référence ont évolué en 2018 et suivent désormais la revalorisation légale des pensions vieillesse.
+- **Source** : Direction de la sécurité sociale (SDEPF/6A)
 <!-- /tableau -->
-
-Note : les règles encadrant la définition de la prestation de référence ont évolué en 2018 et suivent désormais la revalorisation légale des pensions vieillesse.
-
-Source : Direction de la sécurité sociale (SDEPF/6A)
 
 ###### Tableau 4 ● L’effet des transferts de compensation sur le solde de la CNAV et de l’Etat en 2020
 
@@ -10771,7 +10429,6 @@ ENIM -76
 Note de lecture : l’impact financier se réfère à l’impact sur les comptes de l’organisme qui équilibre. Ainsi, les lignes Régime général et État correspondent à la somme des transferts affectant les soldes de la CNAV et les dépenses de l’État (compte tenu des subventions d’équilibre qu’il verse au FSPOEIE, à la CPRPSNCF, à la CANSSM, à la CRPRATP et à l’ENIM et de l’impact des transferts sur les comptes de la FPE). Compte tenu de l’équilibrage financier du régime des salariés agricoles et de la suppression du RSI désormais intégré au régime général, les transferts de compensation pèsent sur le solde financier de la CNAV à hauteur de 0,9 Md€ en 2020 (soit un montant bien inférieur aux 4,0 Md€ effectivement versés par le régime).
 
 <!-- p. 254 -->
-<!-- pied-page: 254 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 6.3 Les mécanismes d’équilibrage
 
@@ -10797,14 +10454,11 @@ Enfin, de nombreux régimes spéciaux bénéficient d’une subvention versée p
 
 <!-- p. 255 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 255 -->
 
 Encadré 1 ● Le cas particulier des branches famille et maladie (PUMa) Contrairement aux autres branches de la protection sociale qui sont éclatées entre de multiples régimes, les comptes de la branche famille sont consolidés dans les comptes de la CNAF, bien que cette caisse partage la gestion de la branche avec d’autres régimes. Depuis 2014, la branche famille de la MSA est totalement intégrée dans les comptes de la CNAF. Les charges de prestations extralégales et de gestion administrative, ainsi que les cotisations qui les financent, qui apparaissaient encore dans les comptes de la branche famille de la MSA en 2013 ont été intégrées au compte de la CNAF. La LFSS pour 2016 a profondément modifié la présentation des comptes de la branche maladie du régime général : elle est ainsi devenue une branche quasi-universelle sur le modèle de la branche famille. Elle retrace désormais les prestations de droit commun des autres régimes maladie (hors part spécifique) ainsi que leurs produits de cotisations, de CSG et leurs recettes fiscales qui assurent le financement de ces dépenses. Par ailleurs, le mécanisme de compensation bilatérale a été supprimé. Au total, la PUMa a donc profondément modifié les mécanismes d’équilibrage des régimes d’assurance maladie. Les flux financiers entre la CNAM et les autres régimes maladie – et notamment les mécanismes d’équilibrage – diminuent très fortement. Dans ce rapport, les comptes de la CNAM sont présentés sur le champ élargi de la PUMA. Cependant, les comptes des autres régimes maladie, présentés dans le chapitre 5, correspondent à l’ensemble du champ de la branche maladie couverte par ces régimes. Ainsi, il n’y a pas identité entre les transferts d’équilibrage de la CNAM et ceux figurant dans les comptes des autres régimes maladie.
 
-###### Tableau 1 ● L’équilibrage financier des régimes par branche en 2020
-
 <!-- tableau id=p255-t308 pages=255 -->
-Tableau 1 ● L’équilibrage financier des régimes par branche en 2020
+- **Titre** : Tableau 1 ● L’équilibrage financier des régimes par branche en 2020
 
 | Branche Maladie/PUMa (1) | Branche AT | Branche Vieillesse |
 | --- | --- | --- |
@@ -10844,7 +10498,6 @@ Les zones bleues indiquent que le risque n’est pas couvert par le régime ; le
 
 <!-- p. 256 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: 256 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Certains régimes ne bénéficient d’un mécanisme d’équilibrage que pour une partie seulement des risques qu’ils couvrent, tels que le régime des exploitants agricoles dont les branches AT et vieillesse ne bénéficient pas de mécanismes d’équilibrage, la CRPCEN pour sa branche retraite ou la CNIEG pour le financement de certains droits de retraite (cf. fiche 5.8).
 
@@ -10882,21 +10535,19 @@ Les mécanismes financés par le régime général vieillesse et AT ont vu leur 
 
 <!-- p. 257 -->
 <!-- entete-page: 6 • Relations financières des régimes de base -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 257 -->
 
 ###### Tableau 2 ● Evolution des mécanismes d’équilibrage
 
 <!-- tableau id=p257-t089 pages=257 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
 | Intégration financière à la CNAM Intégration financière à la CNAV Transfert d'équilibrage de la CNAM-AT Contribution d'équilibre à la charge de l'employeur principal Subvention d'équilibre Autres * | 0,4 16,0 0,1 -8,8 0,4 -1,8 42,6 1,4 7,5 -2,9 0,6 5,1 | 0,4 1,2 0,1 -7,6 0,4 -5,4 43,6 2,3 7,7 2,6 0,6 3,4 | 0,4 0,7 0,2 174,2 0,4 -7,8 43,7 0,4 7,5 -2,7 0,6 -0,4 | 0,4 -1,6 0,1 -44,8 0,4 -4,9 45,0 3,0 7,5 -0,2 0,6 0,0 |
 | Total | 51,6 0,8 | 52,8 2,3 | 52,9 0,2 | 54,1 2,2 |
 
-Source:DirectiondelaSécuritésociale(SDEPF/6A)
-
-* La catégorie Autres regroupe la prise en charge par le FSV du minimum vieillesse versé par le service d’allocations de solidarité aux personnes âgées (SASPA, cf. fiche 5.11).
+- **Source** : DirectiondelaSécuritésociale(SDEPF/6A)
+- **Note** : * La catégorie Autres regroupe la prise en charge par le FSV du minimum vieillesse versé par le service d’allocations de solidarité aux personnes âgées (SASPA, cf. fiche 5.11).
 <!-- /tableau -->
 
 ###### Graphique 1 ● Répartition des mécanismes d’équilibrage par type en 2020
@@ -10930,14 +10581,14 @@ Source : Direction de la Sécurité sociale (SDEPF/6A).
 #### 6.3 • Les mécanismes d’équilibrage
 
 <!-- tableau id=p257-t576 pages=257 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
 | SNCF FSPOEIE Mines Marins - ENIM RATP Ex-SEITA Assemblée nationale Rentes accidents du travail des ouvriers civils des établissements militaires - RATOCEM Opéra de Paris Régime d’indemnisation des sapeurs-pompiers volontaires - RISP Comédie française Caisse de retraites des régies férroviares d'outre-mer - CRRFOM Assistance publique de Paris | 3 219 -2,7 1 397 -2,6 1 101 -5,7 815 0,2 680 -4,5 147 -3,0 89 -0,2 56 -1,3 14 0,0 12 2,3 3 0,0 1 -15,8 1 -7,1 | 3 385 5,2 1 429 2,3 1 056 -4,1 813 -0,2 732 7,7 142 -3,7 89 -0,2 53 -4,0 18 25,7 12 -2,9 4 31,7 1 -14,5 1 -1,1 | 3 251 -4,0 1 441 0,8 1 000 -5,3 794 -2,3 735 0,4 136 -4,0 89 -0,1 53 -0,8 13 -24,1 12 -1,4 3 -22,7 1 -12,7 1 -3,0 | 3 253 0,0 1 468 1,9 963 -3,7 779 -1,9 741 0,9 131 -4,0 89 0,4 54 1,1 19 38,6 12 -1,3 5 34,2 1 -10,6 1 -1,8 |
 | Total des subventions d'équilibre de l'Etat | 7 536 -2,9 | 7 735 2,6 | 7 529 -2,7 | 7 513 -0,2 |
 
-Source:DirectiondelaSécuritésociale(SDEPF/6A)
+- **Source** : DirectiondelaSécuritésociale(SDEPF/6A)
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -10945,7 +10596,6 @@ Source:DirectiondelaSécuritésociale(SDEPF/6A)
 # 7. ELEMENTS COMPLEMENTAIRES
 
 <!-- p. 260 -->
-<!-- pied-page: 260 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 7.1 Le financement des besoins de trésorerie de l’Urssaf caisse nationale
 
@@ -10975,12 +10625,9 @@ Le contexte financier qui prévaut depuis la fin 2015 a fortement modifié les c
 
 <!-- p. 261 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 261 -->
-
-###### Tableau 1 ● Principales données de trésorerie de l’Urssaf caisse nationale depuis 2013 (besoin de financement du seul régime général)
 
 <!-- tableau id=p261-t087 pages=261 -->
-Tableau 1 ● Principales données de trésorerie de l’Urssaf caisse nationale depuis 2013 (besoin de financement du seul régime général)
+- **Titre** : Tableau 1 ● Principales données de trésorerie de l’Urssaf caisse nationale depuis 2013 (besoin de financement du seul régime général)
 
 | En Md€ | + |  | 2013 | 2014 2015 2016 2017 | 2018 2019 2020 | 2021 (p) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10989,11 +10636,10 @@ Tableau 1 ● Principales données de trésorerie de l’Urssaf caisse nationale
 | › | Point bas annuel net |  | -27,2 Md€ | -29,6 Md€ -32,8 Md€ -33,4 Md€ -27,3 Md€ | -26,8 Md€ -25,5 Md€ -60,4 Md€ |  | -57,0 Md€ |
 | › | Encours maximum mobilisé |  | 29,3 Md€ | 32,1 Md€ 35,1 Md€ 37,8 Md€ 32,7 Md€ | 34,8 Md€ 33,1 Md€ 89,7 Md€ |  | 79,7 Md€ |
 |  | Résultat net de trésorerie |  | -26,0 M€ | -27,9 M€ 16,4 M€ 91,7 M€ 125,7 M€ | 118,9 M€ 119,9 M€ 143,4 M€ |  | 256,4 M€ |
+
+- **Source** : DSS/Urssaf caisse nationale – Prévisions à septembre 2021
+- **Note** : L’encours maximum mobilisé ou point bas en « brut » comprend tous les financements mobilisés, y compris l’immobilisation de sommes sur des comptes de secours pour pallier d’éventuels incidents, ainsi que les sommes liées aux « surémissions », notamment en amont de l’échéance des pensions.
 <!-- /tableau -->
-
-Source : DSS/Urssaf caisse nationale – Prévisions à septembre 2021
-
-Note : L’encours maximum mobilisé ou point bas en « brut » comprend tous les financements mobilisés, y compris l’immobilisation de sommes sur des comptes de secours pour pallier d’éventuels incidents, ainsi que les sommes liées aux « surémissions », notamment en amont de l’échéance des pensions.
 
 ###### Graphique 1 ● Comparatif des profils nets de trésorerie de l’Urssaf caisse nationale de 2019 à 2022
 
@@ -11048,7 +10694,6 @@ Source : Urssaf caisse nationale – prévisions à septembre 2021
 
 <!-- p. 262 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: 262 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les charges d’intérêts bancaires et sur les opérations de marché se sont élevées à 97,5 M€ et proviennent essentiellement des intérêts débiteurs sur le compte courant (92,5 M€), des frais sur les émissions de titres financiers (3,1 M€) et de la commission d’engagement sur les avances de court terme versée à la CDC (2 M€).
 
@@ -11076,7 +10721,6 @@ Dans un contexte marqué par un recours prépondérant aux titres de créances n
 
 <!-- p. 263 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 263 -->
 
 Encadré 2 ● Les instruments de financement de l’Urssaf caisse nationale Avec un besoin moyen de financement prévisionnel de 65,3 Md€, en hausse par rapport à l’exercice 2020, la structure de financement de l’Urssaf caisse nationale pour 2021 fait une large place, comme lors des exercices précédents, aux instruments de marché, ce qui lui a permis de bénéficier du niveau exceptionnellement bas des taux d’intérêt à court terme. Les concours de la Caisse des dépôts et consignations Les relations entre l’Urssaf caisse nationale et la CDC sont régies par une convention couvrant la période 2019-2023 qui prévoit une structuration en trois niveaux pour les prêts accordés l’Urssaf caisse nationale :
 
@@ -11089,7 +10733,6 @@ Encadré 2 ● Les instruments de financement de l’Urssaf caisse nationale Ave
 #### 7.1 • Le financement des besoins de trésorerie de l’Urssaf caisse nationale
 
 <!-- p. 264 -->
-<!-- pied-page: 264 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 7.2 Du résultat comptable à la variation de trésorerie
 
@@ -11123,7 +10766,6 @@ L’écart entre la variation de trésorerie du régime général (-30,9 Md€) 
 
 <!-- p. 265 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 265 -->
 
 -l’enregistrement comptable de certaines dotations du régime général à des fonds a lieu l’année de la parution du texte qui en fixe le montant, alors que les versements interviennent au rythme de leurs besoins ; en 2021 les versements seraient inférieurs de 1,4 Md€ aux dotations.
 
@@ -11133,10 +10775,8 @@ L’écart entre la variation de trésorerie du régime général (-30,9 Md€) 
 
 -les « autres éléments » regroupent notamment des opérations non prises en compte dans les décalages temporels, lesquels ne portent que sur le mois de janvier. Ce sont principalement des opérations de clôture des comptes (produits à recevoir, charges à payer, provisions) qui contribuent au résultat du régime général sans contrepartie en trésorerie.
 
-###### Tableau 1 ● Le passage entre résultat en droits constatés et variation de trésorerie de 2018 à 2021
-
 <!-- tableau id=p265-t294 pages=265 -->
-Tableau 1 ● Le passage entre résultat en droits constatés et variation de trésorerie de 2018 à 2021
+- **Titre** : Tableau 1 ● Le passage entre résultat en droits constatés et variation de trésorerie de 2018 à 2021
 
 | en milliards d'euros | en milliards d'euros | 2018 | 2019 | 2020 | 2021 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -11230,7 +10870,6 @@ Tableau 1 ● Le passage entre résultat en droits constatés et variation de tr
 - 48,0 (*) Hors reprise de dette par la CADES, hors versement au FRR et hors apurement de la dette par l'Etat. Source : Urssaf Caisse nationale.
 
 <!-- p. 266 -->
-<!-- pied-page: 266 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 7.3 La situation patrimoniale des organismes de sécurité sociale
 
@@ -11252,16 +10891,13 @@ Le financement du passif net de la sécurité sociale est assuré à titre princ
 
 <!-- p. 267 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 267 -->
 
 ###### Graphique 1 ● Evolution du passif net de la sécurité sociale et de l’endettement net en assurant le financement (en Md€)
 
 Source : DSS/MCP
 
-###### Tableau 1 ● Décomposition de l’endettement financier net (en Md€)
-
 <!-- tableau id=p267-t378 pages=267 -->
-Tableau 1 ● Décomposition de l’endettement financier net (en Md€)
+- **Titre** : Tableau 1 ● Décomposition de l’endettement financier net (en Md€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -11287,7 +10923,6 @@ Les prêts et dépôts de garantie (1,3 Md€) comprennent pour l’essentiel de
 
 <!-- p. 268 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: 268 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Encadré 1 ● Eclairages méthodologiques L’élaboration du tableau patrimonial repose sur une combinaison comptable des bilans des organismes compris dans son périmètre, après neutralisation des soldes réciproques résultant des relations financières entre ces organismes. Ces bilans sont établis selon les principes de la comptabilité générale, conformément aux dispositions du plan comptable unique des organismes de sécurité sociale1, et font l’objet d’un audit annuel de certification par la Cour des comptes (régime général) ou par des commissaires aux comptes (autres organismes). Pour des raisons techniques, les données utilisées pour l’établissement du tableau patrimonial ne recouvrent pas l’exhaustivité des régimes obligatoires de base de sécurité sociale qui figurent dans la liste triennale annexée au PLFSS en application de l’article L.O. 111-4 du code de la sécurité sociale. D’une part, cinq régimes n’ont pas de bilan : le principal est le régime de retraite des agents de l’Etat qui ne donne pas lieu à l’établissement d’un bilan séparé de celui de l’Etat. D’autre part, sont exclus depuis l’origine certains régimes à la double condition qu’ils ne soient pas autorisés par la LFSS à recourir à des ressources non permanentes et que cette exclusion ait un impact négligeable (total du bilan inférieur, depuis 2017, à 30 M€ contre 200 M€ auparavant). Par ailleurs, l’ACOSS est intégrée au périmètre du tableau patrimonial afin de retracer le financement des besoins de trésorerie du régime général dont l’agence centrale assure la gestion. Les retraitements de combinaison effectués pour neutraliser les soldes réciproques entre organismes portent à titre principal sur :
 
@@ -11303,7 +10938,6 @@ Encadré 1 ● Eclairages méthodologiques L’élaboration du tableau patrimoni
 
 <!-- p. 269 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 269 -->
 
 ##### 2.2 L’actif financier
 
@@ -11333,7 +10967,6 @@ Il porte principalement sur des créances relatives aux cotisations, contributio
 
 <!-- p. 270 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: 270 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Le montant de créances exigibles au titre de ces cotisations, contributions sociales et impôts et taxes indiqué au bilan (16,9 Md€ à fin 2020) correspond de façon générale à leur valeur recouvrable, c'est-à-dire nette des provisions pour dépréciation évaluées de manière statistique à 29,0 Md€ en 2020. Par exception, figurent pour leur valeur brute uniquement les créances des entités ne relevant pas du champ du tableau patrimonial.
 
@@ -11349,12 +10982,9 @@ L’actif circulant comprend par ailleurs des créances et produits à recevoir 
 
 <!-- p. 271 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 271 -->
-
-###### Tableau 2 ● Actif (en M€)
 
 <!-- tableau id=p271-t085 pages=271 -->
-Tableau 2 ● Actif (en M€)
+- **Titre** : Tableau 2 ● Actif (en M€)
 
 | en M€ | 2020 › Brut | 2020 › Amort. Dépréc. | 2020 › Net | 2019 › Net | variation 2019/2020 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11374,7 +11004,6 @@ Source : DSS/MCP
 
 <!-- p. 272 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: 272 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 En dehors des créances et produits à recevoir sur l’Etat, les créances sur les entités publiques et organismes de protection sociale comprennent principalement les soldes des opérations de trésorerie des caisses nationales du régime général avec la Caisse de sécurité sociale de Mayotte, dans l’attente de l’intégration de la caisse dans le périmètre des comptes du régime général (3,4 Md€, en hausse de 0,7 Md€ par rapport à fin 2019). L’augmentation ponctuelle de créances sur plusieurs autres entités (+ 0,3 Md€ de créance de la CNAV envers les régimes du personnel civil et militaire de l’Etat au titre de la compensation démographique vieillesse, + 0,3 Md€ de créance de la CNAM au titre de dépenses de complémentaire santé solidaire à rembourser par le Fonds C2S) expliquent également l’évolution du poste à fin 2020.
 
@@ -11400,7 +11029,6 @@ Les fonds propres, négatifs à hauteur de 86,7 Md€ au 31 décembre 2020, repr
 
 <!-- p. 273 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 273 -->
 
 - la somme du report à nouveau (-108,1 Md€) et des résultats de l’exercice (-22,9 Md€), soit -131,0 Md€ au total, qui est représentative des déficits cumulés des régimes de base et du FSV au 31 décembre 2020. Le solde du report à nouveau et du résultat de la CADES à fin 2020 (-93,2 Md€) correspond au montant des déficits repris par la caisse qui demeurent à amortir.
 
@@ -11424,12 +11052,9 @@ Le niveau des provisions a fortement augmenté à la clôture 2020 (+ 3,7 Md€,
 
 <!-- p. 274 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: 274 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
-
-###### Tableau 3 ● Passif (en M€)
 
 <!-- tableau id=p274-t085 pages=274 -->
-Tableau 3 ● Passif (en M€)
+- **Titre** : Tableau 3 ● Passif (en M€)
 
 | en M€ | 2020 | 2019 | variation 2019/2020 |
 | --- | --- | --- | --- |
@@ -11470,7 +11095,6 @@ Source : DSS/MCP
 
 <!-- p. 275 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 275 -->
 
 Encadré 3 ● La variation des fonds propres en 2020 Les fonds propres négatifs retracés dans le tableau patrimonial représentent la somme des déficits passés restant à amortir ou encore le montant des passifs – essentiellement financiers – qui demeureraient impayés si l’actif était entièrement réalisé. Pour l’essentiel, ce sont les résultats annuels – négatifs ou positifs – des régimes et organismes qui font varier les fonds propres. D’autres éléments peuvent concourir à leur évolution mais ils sont strictement encadrés : il s’agit des changements de méthode et corrections comptables, des variations latentes de valeur du portefeuille du FRR dans le cadre des règles comptables qui lui sont propres, et enfin des apports externes de ressources (dotations). Le tableau ci-dessous (en Md€) récapitule l’évolution des fonds propres du tableau patrimonial en 2020 :
 
@@ -11486,7 +11110,7 @@ Encadré 3 ● La variation des fonds propres en 2020 Les fonds propres négatif
 | Autres (effet des retraitements et évolutions de périmètre, changements de méthode et corrections comptables, évolution des dotations) | 0,2 |
 | Fonds propres au 31 décembre N | -86,7 |
 
-* Ce versement, qui réduit les capitaux propres du FRR, est enregistré en produits dans les comptes de la CADES.
+- **Note** : * Ce versement, qui réduit les capitaux propres du FRR, est enregistré en produits dans les comptes de la CADES.
 <!-- /tableau -->
 
 #### 7.3 • La situation patrimoniale des organismes de sécurité sociale
@@ -11507,7 +11131,6 @@ L’endettement brut des régimes de base autres que le régime général ressor
 
 <!-- p. 276 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: 276 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Encadré 4 ● Le schéma de reprise de dette par la CADES à compter de 2011 La LFSS pour 2011 a prévu la reprise par la CADES d’un montant maximal de 130 Md€ de dette selon les modalités suivantes :
 
@@ -11527,7 +11150,6 @@ Le passif circulant comprend ensuite des dettes à l’égard des cotisants (4,4
 
 <!-- p. 277 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 277 -->
 
 Les dettes à l’égard des entités publiques et organismes de protection sociale hors du champ du tableau patrimonial s’élèvent à 16,4 Md€ au 31 décembre 2020. Elles correspondent, en premier lieu, à hauteur de 6,8 Md€ aux sommes à reverser par l’ACOSS aux organismes tiers pour lesquels les URSSAF et CGSS assurent des missions de recouvrement (régimes complémentaires de la CNDSSTI, Unédic, Fonds CMUC, CNSA, AOT...), dont l’augmentation de 2,0 Md€ par rapport à fin 2019 est à mettre en relation avec celle des créances de cotisations affectées à ces attributaires à l’actif du bilan.
 
@@ -11544,7 +11166,6 @@ Les autres passifs incluent par ailleurs 4,2 Md€ de dettes envers des crédite
 Enfin, ils comprennent des produits constatés d’avance, en très forte diminution (1,1 Md€ fin 2020 contre 6,4 Md€ fin 2019, soit – 5,3 Md€) suite à la reprise au compte de résultat de l’exercice 2020 des produits constatés d’avance de la CNAV au titre de la soulte IEG (cf. encadré 2). Les produits constatés d’avance qui demeurent au bilan fin 2020 résultent, d’une part, des prélèvements sociaux recouvrés en 2020 mais dont le fait générateur se rattache à l’exercice 2021, et d’autre part, des comptes d’ajustement de devises de la CADES, dont l’évolution du solde contribue à la hausse du poste à fin 2020 (1,8 Md€ contre 0,3 Md€ fin 2019).
 
 <!-- p. 278 -->
-<!-- pied-page: 278 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 7.4 Certification des comptes 2020
 
@@ -11576,7 +11197,6 @@ La Cour a certifié les comptes 2020 des branches maladie, accident du travail, 
 
 <!-- p. 279 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 279 -->
 
 Au-delà de cette situation exceptionnelle, l’ensemble des branches ont poursuivi en 2020 leurs travaux sur les principaux chantiers devant concourir à la qualité des comptes et à la levée des réserves du certificateur, qu’il s’agisse de la sécurisation des processus métier (dispositif de ressources mensuelles pour le calcul de allocations logement dans la branche famille, répertoire de gestion des carrières uniques et nouvel outil de régularisation des carrières dans la branche retraite, refonte des moteurs de liquidation des prestations en nature et des prestations en espèces dans la branche maladie) ou de la consolidation des dispositifs de contrôle interne devant permettre de garantir le paiement à bon droit des prestations. Par ailleurs, une feuille de route complète de lutte contre la fraude comprenant notamment une évaluation chiffrée de la fraude dont sont victimes les caisses de sécurité sociale, a été envoyée aux organismes de sécurité sociale.
 
@@ -11586,10 +11206,8 @@ Plusieurs régimes de base voient leurs comptes certifiés sans réserve de long
 
 L’ensemble des comptes des régimes de base ainsi que le FSV sont désormais certifiés sans réserve, à l’exception des comptes de la mutualité sociale agricole qui font l’objet d’une réserve due à l’incertitude sur la fiabilité des données notifiées par des organismes extérieurs ou l’Etat à la CCMSA.
 
-###### Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
-
 <!-- tableau id=p279-t304 pages=279 -->
-Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
+- **Titre** : Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
 
 | 2009 › 2010 › 2011 | Régime général › RECOUVREMENT certification avec réserves (5 réserves) certification avec réserves (9 réserves) certification avec réserves (8 réserves) | Régime général › MALADIE certification avec réserves (6 réserves) certification avec réserves (5 réserves) | Régime général › AT certification avec réserves (3 réserves) refus de certification | Régime général › RETRAITE refus de certification certification avec réserves (7 réserves) certification avec réserves (6 réserves) | Régime général › FAMILLE certification avec réserves (7 réserves) certification avec réserves (5 réserves) refus de certification (limites du contrôle | Autres régimes / FSV › certification avec réserves › CNMSS, ENIM › CNMSS, ENIM, CNAVPL › MSA, ENIM, CNAVPL | Autres régimes / FSV › refus de certifier › RSI, CNAVPL, MSA, CANSSM › RSI, MSA, CANSSM › RSI, CANSSM | Autres régimes / FSV › certification sans réserve autres régimes et FSV |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11607,7 +11225,6 @@ Tableau 1 ● Evolution des opinions sur les comptes depuis 2009
 #### 7.4 • Certification des comptes 2020
 
 <!-- p. 280 -->
-<!-- pied-page: 280 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 7.5 La CADES
 
@@ -11641,12 +11258,11 @@ La CADES a élaboré un indicateur de performance qui lui permet de suivre au co
 
 <!-- p. 281 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 281 -->
 
 ###### Tableau 1 ● Reprises de dettes par la CADES depuis l’origine
 
 <!-- tableau id=p281-t082 pages=281 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 | Année de reprise de dette | Dette reprise cumulée | Amortissement annuel | Amortissement cumulé | Situation nette de l'année |
 | --- | --- | --- | --- | --- |
@@ -11677,9 +11293,9 @@ en millions d’euros
 | 2020 | 280 496 | 16 089 | 187 492 | -93 004 |
 | 2021 (Prévisionnel) | 320 496 | 17 449 | 204 941 | -115 555 |
 | 2022 (Prévisionnel) | 360 496 | 18 290 | 223 231 | -137 265 |
-<!-- /tableau -->
 
-Source : DSS/CADES
+- **Source** : DSS/CADES
+<!-- /tableau -->
 
 Encadré 1 ● Ressources de la CADES La contribution au remboursement de la dette sociale (CRDS) a été jusqu’en 2008 la ressource quasi-unique de la CADES. Son taux est de 0,5 %. Pour satisfaire aux exigences de la loi organique du 2 août 2005 qui impose que toute nouvelle opération de reprise de dette par la CADES soit accompagnée de l’affectation de recettes nouvelles afin de ne pas allonger la durée d’amortissement de la dette sociale, une fraction de 0,2 point de CSG, auparavant attribuée au FSV, a été affectée à la CADES à compter du 1er janvier 2009. La reprise de dette votée en LFSS pour 2011 s’est également accompagnée d’une affectation à la CADES de recettes nouvelles permettant, conformément à la loi organique du 13 novembre 2010 relative à la gestion de la dette sociale, de ne pas prolonger de plus de quatre années l’horizon prévisionnel d’amortissement de la dette sociale. Il s’agissait de :
 
@@ -11695,7 +11311,6 @@ Encadré 1 ● Ressources de la CADES La contribution au remboursement de la det
 
 <!-- p. 282 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: 282 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### En 2020, la CADES a amorti 16,1 Md€ de dette sociale
 
@@ -11725,7 +11340,6 @@ Compte tenu du niveau de trésorerie de la CADES au 31 décembre 2020 (11,1 Md�
 
 <!-- p. 283 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 283 -->
 
 Encadré 2 ● Stratégie de financement de la CADES Pour faire face à ses engagements, la CADES est habilitée à contracter des emprunts selon une stratégie approuvée par son conseil d’administration dont les principes fondamentaux sont :
 
@@ -11792,7 +11406,6 @@ Source : CADES
 #### 7.5 • La CADES
 
 <!-- p. 284 -->
-<!-- pied-page: 284 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 7.6 Le fonds de réserve pour les retraites
 
@@ -11820,7 +11433,6 @@ Les actifs du portefeuille se répartissaient, au 31 décembre 2020, à hauteur 
 
 <!-- p. 285 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 285 -->
 
 Cette performance s’explique par deux événements importants :
 
@@ -11830,10 +11442,8 @@ Cette performance s’explique par deux événements importants :
 
 ###### Graphique 1 ● Évolution de la structure de l’actif du FRR
 
-###### Tableau 1 ● Valeur de marché de l’actif du FRR depuis 2017 et performance annuelle
-
 <!-- tableau id=p285-t463 pages=285 -->
-Tableau 1 ● Valeur de marché de l’actif du FRR depuis 2017 et performance annuelle
+- **Titre** : Tableau 1 ● Valeur de marché de l’actif du FRR depuis 2017 et performance annuelle
 
 | 2017 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -11851,12 +11461,10 @@ Source : FRR
 
 <!-- p. 286 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: 286 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
-###### Tableau 2 ● Comptes définitifs 2017-2020 et prévisionnels 2021
-
-<!-- tableau id=p286-t083 pages=286 unite="(en millions d’euros)" -->
-Tableau 2 ● Comptes définitifs 2017-2020 et prévisionnels 2021
+<!-- tableau id=p286-t083 pages=286 -->
+- **Titre** : Tableau 2 ● Comptes définitifs 2017-2020 et prévisionnels 2021
+- **Unité** : (en millions d’euros)
 
 |  | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 (p) | 2021 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11879,9 +11487,9 @@ Tableau 2 ● Comptes définitifs 2017-2020 et prévisionnels 2021
 | (produits financiers – charges financières) |  |  |  |  |  |  |  |  |  |  |
 | RESULTAT DE L’EXERCICE | 2392 |  | 945 |  | 842 |  | 722 |  | 1472 |  |
 | (produits nets – charges nettes) |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : FRR
+- **Source** : FRR
+<!-- /tableau -->
 
 La performance globale depuis l’origine du fonds s’est ainsi en moyenne élevée à 3,9% par an, en diminution en raison de la crise. Depuis la date de démarrage du nouveau modèle de gestion (fin 2010), la performance annualisée s’établit à 4,5%.
 
@@ -11903,14 +11511,12 @@ La valeur de marché du portefeuille du FRR au 30 juin 2021 était de 25,6 Md€
 
 <!-- p. 287 -->
 <!-- entete-page: 7 • Eléments complémentaires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 287 -->
 
 La performance annuelle estimée depuis le 31 décembre 2020 s’élève à 4,9%, portant la performance nominale annualisée depuis l’origine du Fonds à 4,1 % (4,7% depuis fin 2010). Les actifs de performance et de couverture affichent des performances estimées respectives de 8,8% et -0,2%.
 
-###### Tableau 3 ● Résultat du FRR depuis 2017
-
-<!-- tableau id=p287-t142 pages=287 unite="(en millions d’euros)" -->
-Tableau 3 ● Résultat du FRR depuis 2017
+<!-- tableau id=p287-t142 pages=287 -->
+- **Titre** : Tableau 3 ● Résultat du FRR depuis 2017
+- **Unité** : (en millions d’euros)
 
 |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -11930,11 +11536,10 @@ Tableau 3 ● Résultat du FRR depuis 2017
 | Frais de gestion administrative | -96 | -68 | -103 | -92 |
 | dont commissions de gestion | -73 | -46 | -77 | -68 |
 | Résultat exceptionnel | 0 | 0 | 8 | 0 |
+
+- **Source** : FRR
+- **Lecture** : Le résultat présenté ci-dessus ne prend en compte que les gains et pertes effectivement réalisés sur les cessions de titres. Il n’intègre donc pas les plus ou moins-values latentes.
 <!-- /tableau -->
-
-Source : FRR
-
-Note de lecture : Le résultat présenté ci-dessus ne prend en compte que les gains et pertes effectivement réalisés sur les cessions de titres. Il n’intègre donc pas les plus ou moins-values latentes.
 
 ###### Graphique 2 ● Evolution de l’actif du FRR depuis le 1er janvier 2007 jusqu’au 30 juin 2021 (en milliards d’euros)
 
@@ -11947,7 +11552,6 @@ Note de lecture : Le résultat présenté ci-dessus ne prend en compte que les g
 # OBLIGATOIRES
 
 <!-- p. 290 -->
-<!-- pied-page: 290 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 8.1 Vue d’ensemble des régimes complémentaires
 
@@ -11967,12 +11571,9 @@ En 2019, le résultat net des régimes complémentaires s’est fortement améli
 
 <!-- p. 291 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 291 -->
-
-###### Tableau 1 ● Prestations servies et population couverte par les régimes complémentaires obligatoires – Poids dans les régimes complémentaires et niveau du résultat comptable en 2020
 
 <!-- tableau id=p291-t081 pages=291 -->
-Tableau 1 ● Prestations servies et population couverte par les régimes complémentaires obligatoires – Poids dans les régimes complémentaires et niveau du résultat comptable en 2020
+- **Titre** : Tableau 1 ● Prestations servies et population couverte par les régimes complémentaires obligatoires – Poids dans les régimes complémentaires et niveau du résultat comptable en 2020
 
 | Régime | Prestations servies | Population couverte | Poids dans les prestations en 2020 | Résultat comptable en 2020 (en Md€) |
 | --- | --- | --- | --- | --- |
@@ -11984,9 +11585,9 @@ Tableau 1 ● Prestations servies et population couverte par les régimes compl�
 | CRPNPAC | pensions de retraite | Personnel navigant de l'aéronautique civile | 0,7% | -0,1 |
 | Exploitants agricoles | pensions de retraite | Exploitants agricoles | 0,8% | 0,0 |
 | CNBF | pensions de retraite pensions d'invalidité et prestations décès | Avocats | 0,3% 0,02% | 0,0 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A Tableau 2 ● Compte consolidé des régimes complémentaires obligatoires
+- **Source** : DSS/SDEPF/6A Tableau 2 ● Compte consolidé des régimes complémentaires obligatoires
+<!-- /tableau -->
 
 en millions d’euros
 
@@ -12085,7 +11686,6 @@ Salariés avec complémentaire
 Source : DSS/SDEPF/6A
 
 <!-- p. 292 -->
-<!-- pied-page: 292 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 8.2 AGIRC-ARRCO
 
@@ -12107,12 +11707,11 @@ Les régimes complémentaires des salariés non cadres (ARRCO) et des cadres (AG
 
 <!-- p. 293 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 293 -->
 
 ###### Tableau 1 ● Données générales (régime unifié)
 
 <!-- tableau id=p293-t077 pages=293 -->
-Effectifs en moyenne annuelle et montants en millions d’euros
+- **Titre** : Effectifs en moyenne annuelle et montants en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -12128,14 +11727,14 @@ Effectifs en moyenne annuelle et montants en millions d’euros
 | › Solde technique (y.c. opérations de gestion courante) | 375 | -5 273 | -1 566 | 712 |
 | › Solde financier | 809 | 1 174 | 1 546 | 1 601 |
 | › Solde des opérations exceptionnelles | 47 | 60 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
+<!-- /tableau -->
 
 ###### Tableau 2 ● Les comptes de l’AGIRC-ARRCO
 
 <!-- tableau id=p293-t316 pages=293 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12179,7 +11778,7 @@ en millions d’euros
 | Produits exceptionnels | 178 | 9,3 | 131 | -26,4 | 0 | -- | 0 | - |
 | RÉSULTAT NET | 1 230 |  | -4 039 |  | -19 |  | 2 313 |  |
 
-Source:DirectiondelaSécuritésociale(SDEPF/6A)etAGIRC-ARRCO
+- **Source** : DirectiondelaSécuritésociale(SDEPF/6A)etAGIRC-ARRCO
 <!-- /tableau -->
 
 #### 8.2 • AGIRC-ARRCO
@@ -12188,7 +11787,6 @@ Note : dans le cadre de l’adossement, les montants de cotisations reçues de l
 
 <!-- p. 294 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: 294 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 En 2019, le résultat net1 consolidé de l’AGIRC-ARRCO s’élevait à 1,2 Md€ (cf. tableaux 1 et 2), porté par la forte amélioration de son solde technique (+2,2 Md€ par rapport à 2018), en raison essentiellement de la hausse des taux de cotisations découlant de la fusion des deux caisses. En 2020, le régime s’est cependant retrouvé fortement déficitaire du fait des conséquences économiques de la crise sanitaire : son déficit s’est élevé à 4,0 Md€. Il serait proche de l’équilibre (-19 M€) dès 2021 avec le rebond de l’économie. En 2022, dans un contexte conjoncturel favorable, le régime renouerait avec une situation excédentaire (+2,3 Md€).
 
@@ -12214,12 +11812,11 @@ Les récents accords (cf. encadré 1 et tableau 3), tout comme le reversement pa
 
 <!-- p. 295 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 295 -->
 
 ###### Tableau 3 ● Principales conséquences financières de l’accord du 30 octobre 2015
 
 <!-- tableau id=p295-t089 pages=295 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12228,14 +11825,13 @@ en milliards d’euros
 | › Extension de la cotisation AGFF | 0,1 | - | - | - | - | - | - |
 | › Hausse du taux contractuel et du taux d'appel |  |  |  | 2,0 | 2,0 | 2,0 | 2,0 |
 | › Coefficients de solidarité (bonus/malus) |  |  |  | 0,1 | 0,3 | 0,4 | 0,5 |
+
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
+- **Lecture** : en 2020, les mesures de l’accord d’octobre 2015 amélioreraient la situation financière de l’AGIRC-ARRCO de 4,2 Md€ en cumulé depuis 2016. La hausse du taux d’appel et du taux contractuel conduirait à augmenter les recettes du régime de 2,0 Md€ tandis que la sous-indexation et le décalage de la revalorisation en novembre ont exceptionnellement engendré un coût de 0.3 Md €génèreraient une économie de 0,4 Md€ supplémentaire, soit une économie totale de 1,9 Md€ en cumulé, et la mise en place des coefficients de solidarité conduirait à 0,3 Md€ d’économies. Tableau 4 ● Contribution à la croissance des charges et produits techniques
 <!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
-
-Note de lecture : en 2020, les mesures de l’accord d’octobre 2015 amélioreraient la situation financière de l’AGIRC-ARRCO de 4,2 Md€ en cumulé depuis 2016. La hausse du taux d’appel et du taux contractuel conduirait à augmenter les recettes du régime de 2,0 Md€ tandis que la sous-indexation et le décalage de la revalorisation en novembre ont exceptionnellement engendré un coût de 0.3 Md €génèreraient une économie de 0,4 Md€ supplémentaire, soit une économie totale de 1,9 Md€ en cumulé, et la mise en place des coefficients de solidarité conduirait à 0,3 Md€ d’économies. Tableau 4 ● Contribution à la croissance des charges et produits techniques
-
 <!-- tableau id=p295-t255 pages=295 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -12252,9 +11848,9 @@ en points
 | ›› Prise en charge de l'ASF | -8,7 | 0,0 | 0,0 | 0,0 |
 | ›› Versement par l'AGFF de ses excédents | -6,7 | 0,0 | 0,0 | 0,0 |
 | › Autres (y.c. produits de gestion courante) | 0,1 | 0,0 | 0,1 | 0,1 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
+<!-- /tableau -->
 
 Encadré 2 ● Les coefficients de solidarité issus de l’accord du 30 octobre 2015 L’accord du 30 octobre 2015 a prévu la mise en application d’un système de bonus/malus (« coefficients de solidarité ») afin d’inciter les assurés à reculer leur demande de liquidation de retraite complémentaire. Ce système est mis en place depuis le 1er janvier 2019 et concerne les générations nées à compter du 1er janvier 1957. Dans le détail, les « malus » et « bonus » sont appliqués comme suit : - un abattement de 10% est appliqué sur la pension pendant 3 ans (sans qu’il puisse s’appliquer à partir de 67 ans) si l’assuré liquide sa retraite complémentaire à la première date à laquelle il bénéficie du taux plein au régime de base. Certaines catégories d’assurés sont toutefois exclues de ce dispositif1 : les personnes handicapées, celles ayant bénéficié à la veille de leur retraite à taux plein de l’allocation spécifique de solidarité (ASS), les bénéficiaires pour lesquels est reconnue une incapacité permanente partielle de 20% ou plus à la suite d’un accident de travail ou de trajet, les titulaires d’une pension d’invalidité de 2ème ou 3ème catégorie et ceux qui sont exonérés de CSG. Le taux d’abattement a aussi été diminué (5%) pour les assurés assujettis à la CSG à taux réduit ; - aucun abattement n’est appliqué sur la pension si la demande de liquidation intervient 1 an après que l’assuré ait rempli les conditions pour obtenir le taux plein au régime de base ; - un bonus sera appliqué pendant une année si la demande de liquidation intervient au moins 2 ans après l’obtention du taux plein : 10% de majoration si elle intervient 2 après ; 20 % de majoration pour ceux ayant attendu 3 ans ; 30% de majoration pour ceux ayant attendu 4 ans. En 2019, l’AGIRC-ARRCO estime que plus de 185 000 individus sont concernés par ces bonus et malus. Parmi les éligibles au dispositif, seuls 3% décaleraient leur liquidation afin d’annuler le malus dont ils font l’objet ou d’obtenir un bonus. Globalement, ces coefficients ont conduit à une économie de près de 0,1 Md€ sur les prestations servies en 2019. En 2020, ils seraient 245 000 concernés et seuls 4% des éligibles décaleraient leur liquidation ; ces coefficients amèneraient une économie supplémentaire d’environ 0,2 Md€. Pour 2021 et 2022, les effectifs touchés par le malus s’élèveraient à 255 000 assurés et l’économie supplémentaire réalisée en cumulé à 0,4 Md€ en 2021 et 0,5 Md € en 2022.
 
@@ -12264,7 +11860,6 @@ Encadré 2 ● Les coefficients de solidarité issus de l’accord du 30 octobre
 
 <!-- p. 296 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: 296 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Les prestations vieillesse sont reparties à la hausse en lien avec la fin du relèvement de l’âge légal de départ en retraite et les revalorisations appliquées
 
@@ -12288,7 +11883,6 @@ En 2022, les recettes de l’AGIRC-ARRCO ralentiraient (+4,9 % après +5,4%). Le
 
 <!-- p. 297 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 297 -->
 
 Encadré 3 ● Evolution des transferts reçus de l’AGFF La réforme des retraites de 2010, mise en œuvre pour l’AGIRC et l’ARRCO par l’accord du 18 mars 2011, s’est traduite par le relèvement progressif de l’âge légal de départ en retraite, à compter de 2011, et le relèvement progressif de l’âge de départ au taux plein automatique, à compter de 2016. Ce décalage a eu une double conséquence sur les transferts versés par l’AGFF :
 
@@ -12326,10 +11920,8 @@ Excédent de l'AGFF
 
 Source : Direction de la Sécurité sociale (SDEPF/6A) et AGIRC-ARRCO.
 
-###### Tableau 5● Taux de cotisations applicables avant et après la fusion des deux régimes
-
 <!-- tableau id=p297-t454 pages=297 -->
-Tableau 5● Taux de cotisations applicables avant et après la fusion des deux régimes
+- **Titre** : Tableau 5● Taux de cotisations applicables avant et après la fusion des deux régimes
 
 | Taux de cotisations de retraite complémentaire applicable au 1er Taux des cotisations janvier 2018 Assiette Employeur Salarié | + | Taux des cotisations |
 | --- | --- | --- |
@@ -12345,7 +11937,7 @@ Tableau 5● Taux de cotisations applicables avant et après la fusion des deux 
 le 1er janvier 2019
 
 <!-- tableau id=p297-t645 pages=297 -->
-Employeur Salarié
+- **Titre** : Employeur Salarié
 
 | Revenu dans la limite de 1 PSS Régime AGIRC-ARCCO - salarié cadre et non cadre Revenu compris entre 1 et 8 PSS › Revenu dans la limite de 1 PSS Contribution d’équilibre générale (CEG) - salarié cadre et non cadre Revenu compris entre 1 et 8 PSS | + | 4,72%* 12,95%* › 1,29% 1,62% | 3,15%* 8,64%* › 0,86% 1,08% |
 | --- | --- | --- | --- |
@@ -12358,7 +11950,6 @@ Employeur Salarié
 complémentaire AGIRC et ARCCO étaient appelées à 125 % du taux contractuel en 2018. Ce taux est passé à 127% depuis le 1er janvier 2019. **Les salariés cadres dont le salaire brut mensuel était inférieur à 3 664,82 € sont redevables de la cotisation GMP (garantie minimale de points) dont la valeur mensuelle était fixée à 72,71€ en 2018 dont 45,11 € à la charge de l’employeur et 27,60 € à la charge du salarié. Cette cotisation minimale a disparu dans le cadre de la fusion des régimes AGIRC-ARCCO en 2019.
 
 <!-- p. 298 -->
-<!-- pied-page: 298 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 8.3 IRCANTEC
 
@@ -12398,12 +11989,11 @@ En 2020, les produits ont nettement diminué (-7,9% après +7,7% en 2019). Cette
 
 <!-- p. 299 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 299 -->
 
 ###### Tableau 1 ● Données générales
 
 <!-- tableau id=p299-t080 pages=299 -->
-Effectifs et montants en millions d’euros
+- **Titre** : Effectifs et montants en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -12412,13 +12002,11 @@ Effectifs et montants en millions d’euros
 | Charges nettes dont prestations sociales brutes poids des prestations dans l'ensemble des charges Produits nets dont cotisations sociales brutes poids des cotisations dans l'ensemble des produits | 3 248 1,3 3 364 4,7 104% 4 348 7,7 3 732 3,7 86% | 3 860 18,9 3 507 4,2 91% 4 006 -7,9 3 981 6,7 99% | 3 654 -5,3 3 672 4,7 100% 4 270 6,6 4 210 5,8 99% | 3 825 4,7 4 060 10,6 106% 4 506 5,5 4 538 7,8 101% |
 | Résultat net | 1 101 | 145 | 616 | 681 |
 
-Source : DSS/SDEPF/6A et IRCANTEC.
+- **Source** : DSS/SDEPF/6A et IRCANTEC.
 <!-- /tableau -->
 
-###### Tableau 2 ● Evolution des taux de cotisations théoriques depuis 2010
-
 <!-- tableau id=p299-t318 pages=299 -->
-Tableau 2 ● Evolution des taux de cotisations théoriques depuis 2010
+- **Titre** : Tableau 2 ● Evolution des taux de cotisations théoriques depuis 2010
 
 |  | tranche A tranche A Agent Employeur | tranche B tranche B Agent Employeur |
 | --- | --- | --- |
@@ -12435,7 +12023,6 @@ Source : Traitement Caisses des dépôts et consignations sur données IRCANTEC.
 
 <!-- p. 300 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: 300 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Les cotisations, qui représentent près de 92% des produits du régime, ont augmenté de 3,3% (après 1,9% en 2019) sous l’effet de la hausse du salaire moyen (+4,9%). Le nombre de cotisants a diminué de 1,6% modérant la dynamique des cotisations.
 
@@ -12463,12 +12050,11 @@ Les produits progresseraient de nouveau fortement de 5,5%. Les cotisations socia
 
 <!-- p. 301 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 301 -->
 
 ###### Tableau 3 ● Evolution des charges et des produits nets
 
 <!-- tableau id=p301-t080 pages=301 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12491,7 +12077,7 @@ en millions d’euros
 | › Résultat technique (hors solde finacier) | 545 | 507 | 616 |  | 681 |  |
 | Charges tenchiques Produits techniques | 3 247 1,4 3 792 0,3 | 3 432 5,7 3 938 3,9 | 3 654 6,5 4 270 8,4 |  | 3 825 4,7 4 506 5,5 |  |
 
-Source:DSS/SDEPF/6AetIRCANTEC
+- **Source** : DSS/SDEPF/6AetIRCANTEC
 <!-- /tableau -->
 
 ###### Encadré 2 ● Présentation des transferts versés et reçus par l’IRCANTEC
@@ -12509,7 +12095,6 @@ L’IRCANTEC échange également des transferts de compensation au titre du prin
 En sens inverse, le changement de statut de l’employeur La Poste en mars 2010 fait que les nouveaux salariés sont affiliés à l’AGIRC et à l’ARRCO alors que les anciens salariés sont toujours affiliés à l’IRCANTEC. Une compensation financière est donc versée par l’AGIRC et l’ARRCO à ce titre. L’IRCANTEC reçoit par ailleurs des transferts au titre des prises en charge de cotisations : un transfert de l’UNEDIC pour prise en charge des cotisations des chômeurs et un autre pour prise en charge des cotisations des apprentis versées par l’Etat.
 
 <!-- p. 302 -->
-<!-- pied-page: 302 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 8.4 Régimes complémentaire vieillesse et invalidité-décès des indépendants
 
@@ -12519,12 +12104,11 @@ Encadré 1 ● Présentation générale Le 1er janvier 2018, le régime social d
 
 <!-- p. 303 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 303 -->
 
 ###### Tableau 1 ● Données générales du régime vieillesse complémentaire des indépendants (y compris micro-entrepreneurs)
 
 <!-- tableau id=p303-t090 pages=303 -->
-effectifs en moyenne annuelle, montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle, montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12540,16 +12124,16 @@ effectifs en moyenne annuelle, montants en millions d’euros
 | dont prestations | 2 022 | 3,1% | 3 205 | 58,5% | 2 222 | -30,7% | 2 225 | 0,2% |
 | Poids des prestations dans l'ensemble des charges | 41,1% |  | 78,0% |  | 63,0% |  | 93,6% |  |
 | Résultat net | 986 |  | -1 785 |  | 644 |  | -31 |  |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### Tableau 2 ● Données générales du régime invalidité-décès des indépendants (y compris micro-entrepreneurs)
 
 #### 8.4 • Régimes complémentaire vieillesse et invalidité-décès des indépendants
 
 <!-- tableau id=p303-t333 pages=303 -->
-effectifs en moyenne annuelle, montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle, montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12562,13 +12146,13 @@ effectifs en moyenne annuelle, montants en millions d’euros
 | dont prestations Poids des prestations dans l'ensemble des charges | 382 3,2% 60,5% |  | 333 -12,6% 64,5% |  | 346 3,8% 66,6% |  | 463 33,8% 89,0% |  |  |
 | Résultat net | 11 |  | -96 |  | 30 |  | -129 |  |  |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 ###### Tableau 3 ● Données générales du régime complémentaire des entrepreneurs du bâtiment et des travaux publics
 
 <!-- tableau id=p303-t557 pages=303 -->
-effectifs en moyenne annuelle, montants en millions d’euros
+- **Titre** : effectifs en moyenne annuelle, montants en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12581,12 +12165,11 @@ effectifs en moyenne annuelle, montants en millions d’euros
 | dont prestations | 20 | -8,3% | 19 | -9,0% | 17 | -7,8% | 16 | -9,1% |
 | Résultat net | 0 |  | 0 |  | 0 |  | 0 |  |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 304 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: 304 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### Les résultats comptables des régimes de retraite complémentaire et d’invalidité-décès des indépendants sont largement dépendants des opérations financières
 
@@ -12610,12 +12193,11 @@ En 2021, les cotisations nettes appelées connaitraient un rebond de l’ordre d
 
 <!-- p. 305 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 305 -->
 
 ###### Tableau 4 ● Régime vieillesse complémentaire des indépendants
 
 <!-- tableau id=p305-t077 pages=305 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -12636,7 +12218,7 @@ en millions d’euros
 | › Solde financier et exceptionnel | 706 | 102 | 378 | 14 |  |
 | › Résultat hors solde financier et exceptionnel | 280 | -1887 | 266 | -44 |  |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 #### 8.4 • Régimes complémentaire vieillesse et invalidité-décès des indépendants
@@ -12644,7 +12226,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 5 ● Régime complémentaire des entrepreneurs du bâtiment et des travaux publics
 
 <!-- tableau id=p305-t570 pages=305 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -12655,12 +12237,11 @@ en millions d’euros
 | › PRODUITS DE GESTION TECHNIQUE NETS | 20 -8,8 | 19 -9,1 | 17 -7,8 | 16 -9,1 |
 | › RESULTAT NET | 0 | 0 | 0 | 0 |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 <!-- p. 306 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: 306 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 Pour plus de 70% des cotisants (hors professions médicales), les cotisations provisionnelles avaient en effet été calculées sur la base du revenu 2019 diminué de 50% ; lors de la régularisation, elles seront ajustées sur la base du revenu 2020 réellement observé, dont on estime ici qu’il sera inférieur de 10% en moyenne par rapport au revenu 2019. Ce mécanisme entraîne ainsi un report massif de cotisations de 2020 à 2021, estimé ici à 0,7 Md€ : les assujettis qui ont choisi de bénéficier de la division par deux de leur revenu de référence pour le calcul de leurs cotisations provisionnelles 2020 subiraient une régularisation négative dès lors que leur revenu a chuté de moins de 50% en 2020, majorant en moyenne très fortement leurs cotisations annuelles ; à l’inverse, les cotisants ayant opté pour conserver 100% de leur revenu 2019 comme référence de leur calcul de cotisations 2020 bénéficieraient d’une régularisation positive si leur revenu a baissé en 2020, mais ces régularisations seraient en moyenne beaucoup plus faibles. En sens inverse, la baisse de 10% du revenu moyen des non-salariés en 2020 pèserait sur les cotisations provisionnelles 2021, appelées sur la base du revenu 2020. La LFSS pour 2021 a également renforcé le dispositif de réduction des cotisations sociales de la 3ème loi de finances rectificative pour 2020, qui permettait aux cotisants des secteurs particulièrement touchés par la crise sanitaire d’appliquer un abattement supplémentaire à leur revenu estimé 2020. Cet abattement supplémentaire viendrait réduire les cotisations et contributions d’environ 0,1 Md€ pour le RCI et 0,02 Md€ pour le RID en 2021.
 
@@ -12682,12 +12263,11 @@ Jusqu’en 2014, les ressources étaient presque exclusivement composées de la 
 
 <!-- p. 307 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 307 -->
 
 Tableau 6 ● Régime invalidité-décès
 
 <!-- tableau id=p307-t080 pages=307 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -12708,13 +12288,12 @@ en millions d’euros
 | › Solde financier et exceptionnel | 48 | 19 | 35 | 0 |  |
 | › Résultat hors solde financier et exceptionnel | -37 | -116 | -5 | -129 |  |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 #### 8.4 • Régimes complémentaire vieillesse et invalidité-décès des indépendants
 
 <!-- p. 308 -->
-<!-- pied-page: 308 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 8.5 CNAVPL complémentaire vieillesse et invalidité - décès
 
@@ -12726,7 +12305,7 @@ Encadré 1 - Présentation générale Trois types de régimes viennent compléte
 ###### Tableau 1 ● Données générales – Régimes d’assurance vieillesse complémentaire obligatoire (RCO)
 
 <!-- tableau id=p308-t273 pages=308 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -12734,7 +12313,7 @@ en millions d’euros
 | › dont cotisations nettes (y compris cotisations prises en charge par l'état) Poids des cotisations dans l'ensemble des produits Charges nettes | 3 864 2,4 65,1% 3 927 -12,9 | 3 825 -1,0 71,6% 4 467 13,8 | 3 814 -0,3 86,2% 4 081 -8,6 | 3 831 0,4 86,2% 4 289 5,1 |
 | › dont prestations nettes Poids des prestations dans l'ensemble des charges Résultat net | 3 481 5,6 88,7% 2 007 | 3 709 6,5 83,0% 873 | 3 914 5,5 95,9% 341 | 4 121 5,3 96,1% 154 |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 #### 8.5 • CNAVPL complémentaire vieillesse et invalidité - décès
@@ -12742,7 +12321,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 2 ● Données générales – Régimes d’assurance invalidité-décès (RID)
 
 <!-- tableau id=p308-t449 pages=308 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
@@ -12751,32 +12330,31 @@ en millions d’euros
 | dont prestations nettes | 313 10,3 | 610 94,5 | 318 -47,9 | 326 2,5 |
 | Poids des prestations dans l'ensemble des charges | 72,9% | 66,3% | 85,7% | 85,9% |
 | Résultat net | 95 | -344 | 29 | 25 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 ###### Tableau 3 ● Données générales – Régimes des prestations complémentaires de vieillesse (PCV)
 
 <!-- tableau id=p308-t614 pages=308 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 % | 2020 % | 2021 (p) % | 2022 (p) % |
 | --- | --- | --- | --- | --- |
 | Cotisants vieillesse (hors auto-entrepreneurs) Bénéficiaires vieillesse Vieillesse droit direct Vieillesse droit dérivé Produits nets | 3,8 397 647 193 735 10,6 163 095 11,5 6,0 30 640 1 452 9,2 | 2,3 406 646 5,1 203 701 172 001 5,5 3,5 31 700 1 500 3,3 | 2,3 416 002 5,2 214 209 181 406 5,5 3,5 32 803 1 501 0,0 | 425 729 2,3 225 285 5,2 191 336 5,5 3,5 33 949 1 517 1,1 |
 | › dont cotisations nettes (y compris cotisations prises en charge par l'état) Poids des cotisations dans l'ensemble des produits Charges nettes | 6,8 1 365 94,0% 5,8 1 251 | 3,9 1 418 94,5% 1 416 13,3 | 3,1 1 462 97,4% -5,4 1 340 | 1 480 1,3 97,6% 1 404 4,8 |
 | › dont prestations Poids des prestations dans l'ensemble des charges Résultat net | 1 208 5,2 96,6% 201 | 1 371 13,4 96,8% 84 | 1 323 -3,5 98,8% 161 | 1 387 4,8 98,8% 113 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 309 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 309 -->
 
 ###### Tableau 4 ● Régimes d’assurance vieillesse complémentaire obligatoire (RCO)
 
 <!-- tableau id=p309-t077 pages=309 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12810,7 +12388,7 @@ En millions d’euros
 | Solde financier et exceptionnel | 1 690 |  | 943 |  | 506 |  | 511 |  |
 | RESULTAT HORS SOLDE FINANCIER ET EXCEPTIONNEL | 317 |  | -71 |  | -166 |  | -356 |  |
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 #### 8.5 • CNAVPL complémentaire vieillesse et invalidité - décès
@@ -12818,7 +12396,7 @@ Source : DSS/SDEPF/6A
 ###### Tableau 5 ● Contribution des facteurs à l’évolution des charges et des produits
 
 <!-- tableau id=p309-t518 pages=309 -->
-en points
+- **Titre** : en points
 
 |  | 2019 | 2020 | 2021 (p) | 2022 (p) |
 | --- | --- | --- | --- | --- |
@@ -12838,13 +12416,12 @@ en points
 | › Produits de gestion courante | -0,2 | 0,0 | -0,1 | 0,0 |
 | › Produits exceptionnels | 5,0 | -0,5 | -11,3 | 0,0 |
 | › Charges liées au non recouvrements des autres produits | 0,0 | 0,2 | -0,3 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
+<!-- /tableau -->
 
 <!-- p. 310 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: 310 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### Les résultats comptables des régimes de retraite complémentaire et d’invalidité-décès des professions libérales sont dépendants des opérations financières
 
@@ -12870,7 +12447,6 @@ En 2022, le retour aux niveaux de revenus attendus hors crise sanitaire aurait, 
 
 <!-- p. 311 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 311 -->
 
 #### Encadré 2 - Les régimes des prestations complémentaires de vieillesse (PCV)
 
@@ -12885,7 +12461,7 @@ Les caisses en charge des régimes de retraite des professions de santé gèrent
 ###### Tableau 6 ● Régimes des prestations complémentaires de vieillesse (PCV)
 
 <!-- tableau id=p311-t280 pages=311 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12923,7 +12499,6 @@ Source : DSS/SDEPF/6A
 
 <!-- p. 312 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: 312 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 #### La dynamique des prestations vieillesse accrue par les dispositifs exceptionnels de soutien aux affiliés
 
@@ -12943,12 +12518,11 @@ Les pensions vieillesse des régimes PCV ont progressé de 5,0% en 2020 et conti
 
 <!-- p. 313 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 313 -->
 
 ###### Tableau 7 ● Régimes d’assurance invalidité-décès
 
 <!-- tableau id=p313-t077 pages=313 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  | 2019 | 2019 % | 2020 | 2020 % | 2021 (p) | 2021 (p) % | 2022 (p) | 2022 (p) % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12984,15 +12558,13 @@ en millions d’euros
 | › Solde financier et exceptionnel | 75 |  | 11 |  | 15 |  | 15 |  |
 | › RESULTAT NET HORS SOLDE FINANCIER | 20 |  | -356 |  | 14 |  | 10 |  |
 
-Source:DSS/SDEPF/6A
+- **Source** : DSS/SDEPF/6A
 <!-- /tableau -->
 
 #### 8.5 • CNAVPL complémentaire vieillesse et invalidité - décès
 
-###### Tableau 8 ● Régimes d’assurance vieillesse complémentaire obligatoire et d’invalidité-décès
-
 <!-- tableau id=p313-t484 pages=313 -->
-Tableau 8 ● Régimes d’assurance vieillesse complémentaire obligatoire et d’invalidité-décès
+- **Titre** : Tableau 8 ● Régimes d’assurance vieillesse complémentaire obligatoire et d’invalidité-décès
 
 | Régimes | Populations couvertes | Cotidasations d’assurance vieillesse complémentaire obligatoire | Cotisations d’assurance invalidité-décès |
 | --- | --- | --- | --- |
@@ -13011,7 +12583,6 @@ Tableau 8 ● Régimes d’assurance vieillesse complémentaire obligatoire et d
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- pied-page: 314 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 8.6 Régime de retraite additionnelle de la fonction publique
 
@@ -13024,7 +12595,7 @@ Présentation générale Le régime de retraite additionnelle de la fonction pub
 ###### Tableau 1 ● Les comptes du RAFP
 
 <!-- tableau id=p314-t610 pages=314 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13037,13 +12608,12 @@ en millions d’euros
 | Produits exceptionnels | 3 | 6 ++ | 0 -- | 0 - |
 | Résultat net | 0 | 0 | 0 | 0 |
 | Résultat financier | 724 | 839 | 1 036 | 886 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A - ERAFP
+- **Source** : DSS/SDEPF/6A - ERAFP
+<!-- /tableau -->
 
 <!-- p. 315 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 315 -->
 
 #### Un régime au tout début de sa montée en charge
 
@@ -13064,7 +12634,6 @@ En 2020, le montant des cotisations encaissées s’est élevé à 1,9 Md€, st
 Le régime a commencé à verser des prestations à partir de 2006 pour un montant de 28 M€. Ce montant a connu des évolutions contrastées ces dernières années : l’évolution des pensions versées durant la période de montée en charge du régime est donc délicate à interpréter. Ainsi, jusqu’en 2008, l’intégralité des pensions servies l’étaient sous forme de capital, pour tous les individus disposant de moins de 5 125 points à liquider ; la part des versements sous forme de rente progresse régulièrement depuis. Le versement en capital peut conduire certains assurés à liquider leur pension RAFP postérieurement à la demande de liquidation dans les régimes de base. Ces éléments jouent fortement sur l’évolution des prestations d’année en année. En 2020, les pensions ont fortement augmenté (+13,1% après -11,6%). Les bénéficiaires d’une rente augmentent rapidement : 47 600 en 2015 et 268 000 en 2020. Toutefois, le montant annuel moyen des rentes (380 €) étant très inférieur au versement moyen en capital (2 805 €), celles-ci pèsent encore peu dans les dépenses totales de prestations qui sont surtout marquées par les fortes fluctuations des versements en capital. L’instauration du capital fractionné le 1er mai 2019 explique la forte hausse des charges en 2020. En effet, pour les allocataires qui disposent de 4 600 à 5 124 points, le capital fait désormais l’objet de deux versements, le premier ne correspondant plus qu’à l’équivalent des 15 premiers mois de pension versés en rente (comprise entre 214 € pour 4 600 points à 239 € pour 5 124 points en 2020). Ce versement a réduit les prestations en capital en 2019 et les a augmentés en 2020 avec le versement de régularisation (297 M€ après 288 M€ en 2019). Sous l’hypothèse conventionnelle d’une liquidation simultanée dans les régimes de base et le RAFP, les prestations augmenteraient en 2021 (+1,2%) avant de se réduire légèrement en 2022 (-0,7%).
 
 <!-- p. 316 -->
-<!-- pied-page: 316 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### 8.7 Les autres régimes complémentaires
 
@@ -13096,12 +12665,11 @@ En 2022, le solde fléchirait légèrement essentiellement sous l’effet d’un
 
 <!-- p. 317 -->
 <!-- entete-page: 8 • Les régimes complémentaires obligatoires -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 317 -->
 
 ###### Tableau 1 ● Régime complémentaire des exploitants agricoles de la MSA (RCO)
 
 <!-- tableau id=p317-t077 pages=317 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13120,7 +12688,7 @@ Source : DSS/SDEPF/6A et MSA
 ###### Tableau 2 ● Régime complémentaire du personnel navigant professionnel de l’aviation civile
 
 <!-- tableau id=p317-t316 pages=317 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13143,7 +12711,7 @@ Source : DSS/SDEPF/6A et CRPNPAC
 #### 8.7 • Les autres régimes complémentaires
 
 <!-- tableau id=p317-t535 pages=317 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13166,16 +12734,15 @@ en millions d’euros
 | › Résultat technique | 86 |  | 27 |  | 20 |  | 13 |  |
 | › Cotisants vieillesse | 71 299 | 5,6 | 72 235 | 1,3 | 72 957 | 1,0 | 73 906 | 1,3 |
 | › Bénéficiaires vieillesse | 17 807 | 3,3 | 18 172 | 2,0 | 19 517 | 7,4 | 20 924 | 7,2 |
-<!-- /tableau -->
 
-Source : DSS/SDEPF/6A et CNBF
+- **Source** : DSS/SDEPF/6A et CNBF
+<!-- /tableau -->
 
 <!-- p. 319 -->
 
 # 9. ANNEXES
 
 <!-- p. 320 -->
-<!-- pied-page: 320 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ### ANNEXE 1
 
@@ -13212,7 +12779,6 @@ Un décret détermine les modalités d'application du présent article et préci
 #### ANNEXE 1
 
 <!-- p. 321 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 321 -->
 
 ### ANNEXE 2
 
@@ -13276,7 +12842,6 @@ n) Un représentant désigné par la Fédération nationale de la mutualité fra
 
 <!-- p. 322 -->
 <!-- entete-page: 9 • Annexes -->
-<!-- pied-page: 322 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 6° Le président du Centre national des professions de santé ainsi que cinq représentants des organisations professionnelles de médecins et trois représentants des établissements de soins désignés par le ministre chargé de la sécurité sociale ;
 
@@ -13319,7 +12884,6 @@ Le montant de l'indemnité allouée au Secrétaire général permanent et aux au
 #### ANNEXE 2
 
 <!-- p. 323 -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 323 -->
 
 ### ANNEXE 3
 
@@ -13367,7 +12931,6 @@ M. Jean-Pierre VIOLA Conseiller maître à la Cour des comptes
 
 <!-- p. 324 -->
 <!-- entete-page: 9 • Annexes -->
-<!-- pied-page: 324 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### IV - ORGANISATIONS PROFESSIONNELLES, SYNDICALES ET SOCIALES
 
@@ -13397,7 +12960,6 @@ M. Jacques BUISSON Administrateur de l’Union nationale des associations famili
 
 <!-- p. 325 -->
 <!-- entete-page: 9 • Annexes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 325 -->
 
 ##### V - ORGANISMES DE SÉCURITÉ SOCIALE
 
@@ -13431,7 +12993,6 @@ M. Thierry BEAUDET Président de la Fédération nationale de la mutualité fran
 
 <!-- p. 326 -->
 <!-- entete-page: 9 • Annexes -->
-<!-- pied-page: 326 • Les Comptes de la Sécurité Sociale - septembre 2021 -->
 
 ##### VI - CENTRE NATIONAL DES PROFESSIONS DE SANTÉ
 
@@ -13477,12 +13038,9 @@ M. Jean-Pierre LABOUREIX Conseiller-maître à la Cour des comptes
 
 <!-- p. 327 -->
 <!-- entete-page: 9 • Annexes -->
-<!-- pied-page: Les Comptes de la Sécurité Sociale - septembre 2021 • 327 -->
-
-###### ADMINISTRATIONS INVITÉES
 
 <!-- tableau id=p327-t090 pages=327 -->
-ADMINISTRATIONS INVITÉES
+- **Titre** : ADMINISTRATIONS INVITÉES
 
 |  |  |
 | --- | --- |

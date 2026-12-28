@@ -241,10 +241,8 @@ La mission interministérielle Enseignement scolaire (MIES) est composée de six
 
 Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission interministérielle Enseignement scolaire.
 
-###### Tableau n° 1 : crédits en M€ et plafond d’emplois en ETPT adoptés en loi de finances initiale pour 2024
-
 <!-- tableau id=p013-t464 pages=13 -->
-Tableau n° 1 :  crédits en M€ et plafond d’emplois en ETPT adoptés en loi de finances initiale pour 2024
+- **Titre** : Tableau n° 1 :  crédits en M€ et plafond d’emplois en ETPT adoptés en loi de finances initiale pour 2024
 
 |  | Crédits › AE | Crédits › CP | Crédits › dont titre 2 | Crédits › T2/Total des crédits | Plafond d’emplois › Effectifs en ETPT | Plafond d’emplois › % du total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -256,9 +254,9 @@ Tableau n° 1 :  crédits en M€ et plafond d’emplois en ETPT adoptés en loi
 | s/ total MEN | 85 408,2 | 85 306,5 | 79 630,0 | 93,3 % | 1 059 644 | 98,5 % |
 | P 143 | 1 697,4 | 1 695,7 | 1 114,8 | 65,7 % | 15 605 | 1,5 % |
 | Total mission | 87 105,6 | 87 002,2 | 80 744,7 | 92,8 % | 1 075 249 | 100 % |
-<!-- /tableau -->
 
-Source : LFI 2024
+- **Source** : LFI 2024
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 -->
@@ -287,10 +285,8 @@ Le budget de la mission Enseignement scolaire ouvert en LFI 2024 est en hausse d
 
 Après neutralisation des mesures de périmètre, la hausse des crédits de titre 2 est de 5 % à périmètre constant et celle des crédits hors titre 2 est de 14 % en CP. La forte augmentation des crédits HT2 s’explique par la création d’une allocation en faveur des lycéens de la voie professionnelle (+ 400 M€ pour le MEN et + 66,7 M€ pour le programme 143).
 
-###### Tableau n° 2 : la loi de finances initiale pour 2024, en M€
-
 <!-- tableau id=p015-t517 pages=15 -->
-Tableau n° 2 :  la loi de finances initiale pour 2024, en M€
+- **Titre** : Tableau n° 2 :  la loi de finances initiale pour 2024, en M€
 
 | Programmes | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | T2+HT2 › AE | T2+HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -403,10 +399,8 @@ Source : Cour des comptes d’après RAP et Chorus pour 2024
 
 Paradoxalement, cette sous-exécution chronique s’accompagne d’une hausse continue de l’enveloppe ouverte en LFI depuis 2020. Ainsi, en 2024, le montant des crédits prévisionnel est en augmentation de 81,49 M€ par rapport à la LFI 2023.
 
-###### Tableau n° 3 : évolution des dépenses de personnel (T2) à destination de la formation depuis 2018, en M€
-
 <!-- tableau id=p021-t384 pages=21 -->
-Tableau n° 3 :  évolution des dépenses de personnel (T2) à destination de la formation depuis 2018, en M€
+- **Titre** : Tableau n° 3 :  évolution des dépenses de personnel (T2) à destination de la formation depuis 2018, en M€
 
 |  |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -424,9 +418,9 @@ Tableau n° 3 :  évolution des dépenses de personnel (T2) à destination de la
 | enseignants et d'orientation | Taux de consommation | 82 % | 75 % | 68 % | 67 % | 59 % | 37 % | 33 % |
 | TOTAL T2 non consommé |  | 204,30 | 354,85 | 402,27 | 454,29 | 648,37 | 1 090,28 | 1 178,68 |
 | Taux de consommation des crédits |  | 87,2 % | 77,9 % | 74,7 % | 72,0 % | 60,9 % | 37,8 % | 35,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP et Chorus pour 2024
+- **Source** : Cour des comptes d’après RAP et Chorus pour 2024
+<!-- /tableau -->
 
 Le ministère justifie la sous-exécution de cette enveloppe par la baisse des effectifs de stagiaires en formation initiale, les abandons de lauréats en cours de formation et par le fait que les stagiaires à temps plein (titulaires d’un master MEEF ou disposant d’une expérience antérieure suffisante) sont rémunérés sur d’autres actions. Malgré ces effets bien identifiés, la programmation budgétaire des crédits de formation initiale est toujours établie à partir du nombre de postes ouverts au concours. En outre, cette prévision ne s’effectue pas par action, mais par facteurs d’évolution de la masse salariale, ensuite ventilés par action. Cette méthode de prévision explique notamment la hausse de l’enveloppe en LFI 2024, par l’effet mécanique des mesures de revalorisation intervenues en 202320. Elle éclaire surtout la sous-exécution chronique de ces crédits, puisque les hypothèses retenues en programmation ne tiennent pas compte des effets baissiers majeurs que le ministère a pourtant clairement identifiés.
 
@@ -484,10 +478,8 @@ Les crédits ouverts en LFI ont été abondés en gestion de 1,03 Md€ en AE et
 <!-- p. 25 -->
 <!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 25 -->
 
-###### Tableau n° 4 : des crédits initiaux aux crédits consommés, en M€
-
 <!-- tableau id=p025-t109 pages=25 -->
-Tableau n° 4 :  des crédits initiaux aux crédits consommés, en M€
+- **Titre** : Tableau n° 4 :  des crédits initiaux aux crédits consommés, en M€
 
 |  | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -519,10 +511,8 @@ Tableau n° 4 :  des crédits initiaux aux crédits consommés, en M€
 
 Le montant total des reports de crédits s’élève à 394,13 M€ en AE et 160,20 M€ en CP. Par rapport à 2023, le montant des crédits reportés est plus élevé en AE (+ 112,77 M€), et plus faible en CP (- 18,23 M€). Les reports concernent majoritairement des crédits de HT2.
 
-###### Tableau n° 5 : les reports de crédits effectués en 2024, en M€
-
 <!-- tableau id=p025-t591 pages=25 -->
-Tableau n° 5 :  les reports de crédits effectués en 2024, en M€
+- **Titre** : Tableau n° 5 :  les reports de crédits effectués en 2024, en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -531,9 +521,9 @@ Tableau n° 5 :  les reports de crédits effectués en 2024, en M€
 | Dont T2 | 4,03 | 4,03 |
 | Crédits généraux | 79,40 | 123,54 |
 | Total reports | 394,13 | 160,20 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -577,10 +567,8 @@ Quatre décrets de transfert de crédits ont été pris en cours de gestion pour
 
 Trois décrets de virement ont redéployé des crédits entre les programmes pour un solde de - 0,90 M€ sur le titre 2 et de + 2,3 M€ sur le hors titre 2. Les virements les plus importants concernent un redéploiement de 11,5 M€ de crédits HT2 du programme 139 vers le programme 214 pour le financement de dépenses informatiques et 34,4 M€ de titre 2 du programme 139 vers les autres programmes du MEN afin d’assurer la bonne exécution de la paie de fin d’année. Un ajustement interne de 13,5 M€ de crédits hors titre 2 a été opéré du programme 230 vers le programme 214. Le détail des décrets de transfert et de virement figure en Annexe n° 5 :.
 
-###### Tableau n° 6 : montant des transferts et virements intervenus en gestion, en M€
-
 <!-- tableau id=p027-t421 pages=27 -->
-Tableau n° 6 :  montant des transferts et virements intervenus en gestion, en M€
+- **Titre** : Tableau n° 6 :  montant des transferts et virements intervenus en gestion, en M€
 
 |  | T2 › AE=CP | HT2 › AE | HT2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -591,9 +579,9 @@ Tableau n° 6 :  montant des transferts et virements intervenus en gestion, en M
 | 214 | 13,08 | -15,89 | 29,22 | -2,81 | 42,30 |
 | 143 | 37,40 | 0,77 | 0,77 | 38,18 | 38,18 |
 | Total | 1,87 | -15,27 | 18,31 | -13,40 | 20,19 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 ###### 4 - Les fonds de concours et attributions de produits
 
@@ -625,10 +613,8 @@ D’autres mouvements sont intervenus pour un montant de 2,7 M€, notamment au 
 <!-- p. 29 -->
 <!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 29 -->
 
-###### Tableau n° 7 : mouvements de fongibilité asymétrique, en M€
-
 <!-- tableau id=p029-t110 pages=29 -->
-Tableau n° 7 :  mouvements de fongibilité asymétrique, en M€
+- **Titre** : Tableau n° 7 :  mouvements de fongibilité asymétrique, en M€
 
 |  | Programmes | Montant |
 | --- | --- | --- |
@@ -639,18 +625,16 @@ Tableau n° 7 :  mouvements de fongibilité asymétrique, en M€
 | 214 - Soutien |  | 3,60 |
 | 143 - Enseignement technique agricole |  | 25,53 |
 | Total |  | 37,23 |
-<!-- /tableau -->
 
-Source : MEN et MASA
+- **Source** : MEN et MASA
+<!-- /tableau -->
 
 En ce qui concerne l’enseignement technique agricole, le mouvement de fongibilité asymétrique qui abonde chaque année les crédits HT2 du programme 143 pour le financement des établissements privés du temps plein s’est élevé à 22 M€ (cf. point I -D -2 -). Le report de la prise en charge de la rémunération des AESH employés en CDI sur le titre 2 a également nécessité un mouvement de fongibilité asymétrique de 3,5 M€35.
 
 #### C - La réserve de précaution
 
-###### Tableau n° 8 : mise en réserve de crédits pour 2024, en M€
-
 <!-- tableau id=p029-t411 pages=29 -->
-Tableau n° 8 :  mise en réserve de crédits pour 2024, en M€
+- **Titre** : Tableau n° 8 :  mise en réserve de crédits pour 2024, en M€
 
 |  | Titre 2 › AE = CP | Hors titre 2 › AE | Hors titre 2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -660,9 +644,9 @@ Tableau n° 8 :  mise en réserve de crédits pour 2024, en M€
 | Dégels | 408,2 | 12,6 | 9,8 | 420,7 | 418,0 |
 | Annulations de crédits gelés | 470,0 | 233,6 | 234,1 | 703,6 | 704,1 |
 | Réserve en fin de gestion | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : ministères La présentation détaillée des crédits mis en réserve figure en Annexe n° 7 :.
+- **Source** : ministères La présentation détaillée des crédits mis en réserve figure en Annexe n° 7 :.
+<!-- /tableau -->
 
 ###### 1 - La réserve de précaution sur les programmes relevant du MEN
 
@@ -719,10 +703,8 @@ Sur le hors titre 2, des crédits mis en réserve ont été annulés pour un mon
 
 Les crédits exécutés en 2024 s’élèvent à 86,56 Md€ en AE et 86,40 Md€ en CP, soit une hausse de 5,6 % en AE et de 5,3 % en CP par rapport à 2023. La dépense sur le titre 2 augmente de 4,8 Md€ en CP (+ 6,3 %) tandis que celle que HT2 baisse de 396 M€ en CP (- 6,3 %) en raison du transfert en titre 2 de la rémunération des AESH et d’une partie des AED. Depuis 2020, les dépenses de la mission ont augmenté de 12,4 Md€ (+ 17 %), dont 11,9 Md€ pour les dépenses de rémunération (+ 17,6 %).
 
-###### Tableau n° 9 : exécution de la dépense, en M€
-
 <!-- tableau id=p032-t336 pages=32 -->
-Tableau n° 9 :  exécution de la dépense, en M€
+- **Titre** : Tableau n° 9 :  exécution de la dépense, en M€
 
 |  | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | T2+HT2 › AE | T2+HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -761,10 +743,8 @@ Concernant les programmes d’enseignement, on remarque une légère tendance à
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 10 : plafond d’emplois 2024 par programme, en ETPT
-
 <!-- tableau id=p034-t145 pages=34 -->
-Tableau n° 10 :  plafond d’emplois 2024 par programme, en ETPT
+- **Titre** : Tableau n° 10 :  plafond d’emplois 2024 par programme, en ETPT
 
 |  | 140 - 1er degré public | 141 - 2nd degré public | 230 - Vie de l'élève | 139 - Ens privé 1er & 2nd degrés | 214 - Soutien | S/total MEN | 143 - Ens.tech. agricole | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -778,9 +758,9 @@ Tableau n° 10 :  plafond d’emplois 2024 par programme, en ETPT
 | Plafond d'emploi LFI 2024 | 342 947 | 451 353 | 103 714 | 132 960 | 28 670 | 1 059 644 | 15 605 | 1 075 249 |
 | Écart plafond LFI 2023 / LFI 2024 | -1330 | -680 | 24 106 | -501 | 266 | 21 861 | 390 | 22 251 |
 | Evol. plafond LFI 2023 / LFI 2024 | -0,4 % | -0,2 % | 30,3 % | -0,4 % | 0,9 % | 2,1 % | 2,6 % | 2,1 % |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 ###### Graphique n° 5 : plafond d’emplois et exécution de la mission, en ETPT
 
@@ -795,10 +775,8 @@ En 2024, l’exécution est de nouveau marquée par une sous-réalisation du pla
 
 La sous-consommation du plafond d’emplois de la mission est essentiellement portée par le MEN qui affiche une sous-réalisation de 5 513 ETPT par rapport à la LFI (contre une sous-consommation de 18 409 ETPT en 2023). En 2024, c’est le programme 214 – Soutien à la politique de l’éducation nationale qui connait le taux d’exécution le plus bas (93,7 %). Comme chaque année, le plafond d’emplois des enseignants a été surestimé : le P139 affiche un taux de consommation de 98,3 %, le P140 de 99,4 % et le P141 de 99,7 %.
 
-###### Tableau n° 11 : consommation du plafond d’emplois, en ETPT
-
 <!-- tableau id=p035-t261 pages=35 -->
-Tableau n° 11 :  consommation du plafond d’emplois, en ETPT
+- **Titre** : Tableau n° 11 :  consommation du plafond d’emplois, en ETPT
 
 | Prog. | 2023 › LFI + mouvements en gestion | 2023 › Réalisation | 2024 › LFI | 2024 › Mouve-ments en gestion | 2024 › LFI + mouvements en gestion | 2024 › Réali-sation | 2024 › Écart à la LFI | 2024 › Taux de consom -mation | Évolution 2023-2024 › Prévi-sions | Évolution 2023-2024 › Réalisa -tion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -810,9 +788,9 @@ Tableau n° 11 :  consommation du plafond d’emplois, en ETPT
 | S/total MEN | 1 037 823 | 1 019 376 | 1 059 644 | 38 | 1 059 682 | 1 054 131 | -5 513 | 99,5% | 2,1% | 3,4% |
 | P 143 | 15 215 | 15 210 | 15 605 |  | 15 605 | 15 428 | -177 | 98,9% | 2,6% | 1,4% |
 | Total MIES | 1 053 038 | 1 034 586 | 1 075 249 | 38 | 1 075 287 | 1 069 559 | -5 690 | 99,5% | 2,1% | 3,4% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 En 2024, le plafond d’emplois du programme 230 – Vie de l’élève est dépassé (102,1 %), contrairement à 2023 où ce plafond d’emploi n’était exécuté qu’à hauteur de 91,6 %. En 2023, un décalage était intervenu dans le transfert des AESH et AED vers le titre 2, ayant entrainé des reports sur 2024. En 2024, ce transfert s’est accéléré et a été finalisé plus tôt que prévu. En effet, afin de répondre à la demande de certaines académies et de faciliter le pilotage du contingent d’AESH, il a été décidé en gestion en 2024 de transférer l’intégralité du contingent de 18 578 ETP d’AESH du HT2 vers le T2 au plus tard le 1er décembre 2024, soit 8 485 ETPT, contre 4 192 ETPT inscrits en LFI.
 
@@ -835,10 +813,8 @@ En 2024, le schéma d’emplois réalisé à l’échelle de la mission s’éta
 
 Au MASA, le programme 143 a réalisé un schéma d’emplois de + 6 ETP pour un solde de + 20 ETP prévu en LFI. Cet écart de 14 ETP s’explique par les difficultés de recrutement de médecins scolaires : sur les 15 recrutements autorisés, un seul a été réalisé.
 
-###### Tableau n° 12 : évolution du schéma d’emplois de la MIES (hors AESH du MEN), en ETP
-
 <!-- tableau id=p036-t511 pages=36 -->
-Tableau n° 12 :  évolution du schéma d’emplois de la MIES (hors AESH du MEN), en ETP
+- **Titre** : Tableau n° 12 :  évolution du schéma d’emplois de la MIES (hors AESH du MEN), en ETP
 
 |  | Exécution 2022 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- |
@@ -847,19 +823,17 @@ Tableau n° 12 :  évolution du schéma d’emplois de la MIES (hors AESH du MEN
 | Entrées | 56 189 | 58 797 | 52 318 | 54 304 |
 | Schéma d’emplois réalisé | -4 424 | 1 997 |  | -419 |
 | Schéma d’emploi prévu | \+ 34 | -1 974 | -2 420 |  |
-<!-- /tableau -->
 
-Note : personnels enseignants et non enseignants des programmes du MEN (hors AESH) et du programme 143. Le détail du schéma d’emplois figure en Annexe n° 10 :.Source : ministères
+- **Note** : personnels enseignants et non enseignants des programmes du MEN (hors AESH) et du programme 143. Le détail du schéma d’emplois figure en Annexe n° 10 :.Source : ministères
+<!-- /tableau -->
 
 [^41]: 41 Pour son pilotage, le ministère de l’éducation nationale a adopté un rythme calé essentiellement sur l’année scolaire, les départs et les arrivées intervenant majoritairement au mois de septembre. De ce fait, l’évolution de la consommation du plafond d’emplois d’une année donnée N résulte aux deux-tiers de la réalisation du schéma d’emplois N-1 et pour le tiers restant de la réalisation du schéma d’emplois à la rentrée de septembre de l’année en cours.
 
 <!-- p. 37 -->
 <!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 37 -->
 
-###### Tableau n° 13 : exécution du schéma d’emplois du MEN par programme, en ETP
-
 <!-- tableau id=p037-t105 pages=37 -->
-Tableau n° 13 :  exécution du schéma d’emplois du MEN par programme, en ETP
+- **Titre** : Tableau n° 13 :  exécution du schéma d’emplois du MEN par programme, en ETP
 
 |  | Entrées | Sorties | Dont départs en retraite | Schéma d'emplois exécuté (a) | Schéma d'emplois prévu en LFI | Schéma d'emplois cible* (b) | Écart schéma d'emplois (a) - (b) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -871,15 +845,13 @@ Tableau n° 13 :  exécution du schéma d’emplois du MEN par programme, en ETP
 | 214 | 2 172 | 1 667 | 753 | 505 | 253 | 427 | 78 |
 | Total MEN | 52 825 | 53 250 | 16 659 | 839 | 560 | 2 150 | -1 311 |
 
-* LFI + report de 1 590 ETP du schéma d’emploi 2023 Source : MEN
+- **Note** : * LFI + report de 1 590 ETP du schéma d’emploi 2023 Source : MEN
 <!-- /tableau -->
 
 Le P214 présente une sur-réalisation de 78 ETP, conséquente d’un tranfert en gestion de 135 emplois depuis le P141 pour accompagner le mouvement de bascule des AESH. Un solde de 505 ETP était constaté fin 2024, alors que seuls 427 ETP étaient autorisés.
 
-###### Tableau n° 14 : exécution du schéma d’emplois des personnels enseignants (hors report de 1 590 ETP du schéma d’emploi 2023), en ETP
-
 <!-- tableau id=p037-t397 pages=37 -->
-Tableau n° 14 :  exécution du schéma d’emplois des personnels enseignants (hors report de 1 590 ETP du schéma d’emploi 2023), en ETP
+- **Titre** : Tableau n° 14 :  exécution du schéma d’emplois des personnels enseignants (hors report de 1 590 ETP du schéma d’emploi 2023), en ETP
 
 | Program -mes | ENSEIGNANTS (titulaires et contractuels) › Entrées (a) | ENSEIGNANTS (titulaires et contractuels) › Sorties (b) | ENSEIGNANTS (titulaires et contractuels) › dont départs en retraite | ENSEIGNANTS (titulaires et contractuels) › Schéma d'emploi s réalisé (a) - (b) | ENSEIGNANTS (titulaires et contractuels) › Schéma d'emploi s prévu en LFI | ENSEIGNANTS (titulaires et contractuels) › Écarts au schéma d'emploi s | ENSEIGNANTS STAGIAIRES › Entrées (a) | ENSEIGNANTS STAGIAIRES › Sorties (b) | ENSEIGNANTS STAGIAIRES › Schéma d'emploi s réalisé (a) - (b) | ENSEIGNANTS STAGIAIRES › Schéma d'emploi s prévu en LFI | ENSEIGNANTS STAGIAIRES › Écarts au schéma d'emploi s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -891,9 +863,9 @@ Tableau n° 14 :  exécution du schéma d’emplois des personnels enseignants (
 | S/total MEN | 26 782 | 26 715 | 12 788 | 67 | -2 693 | 2 760 | 18 449 | 19 189 | -740 | 0 | -740 |
 | 143 | 1 076 | 1 076 | 141 | 0 | 0 | 0 | nd | nd | nd | nd | nd |
 | Total MIES | 27 858 | 27 791 | 12 929 | 67 | -2 693 | 2 760 | 18 449 | 19 189 | -740 | 0 | -740 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Concernant les enseignants (titulaires et contractuels), les cibles résultant de l’autorisation de report accordée après la LFI ne sont approchées que pour l’enseignement privé sous contrat :
 
@@ -921,10 +893,8 @@ En 2024, le montant des crédits de titre 2 consommés sur le périmètre de la 
 <!-- p. 39 -->
 <!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 39 -->
 
-###### Tableau n° 15 : prévision et consommation des crédits T2, en M€
-
 <!-- tableau id=p039-t109 pages=39 -->
-Tableau n° 15 :  prévision et consommation des crédits T2, en M€
+- **Titre** : Tableau n° 15 :  prévision et consommation des crédits T2, en M€
 
 |  | P 140 | P 141 | P 230 | P 139 | P 214 | S / total MEN | P 143 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -941,24 +911,22 @@ Tableau n° 15 :  prévision et consommation des crédits T2, en M€
 | Taux d'exécution CAS | 100% | 100% | 100% | 100% | 100% | 100% | 99,8% | 100% |
 | Taux d'exécution T2 hors CAS | 100% | 100% | 100% | 100% | 100% | 100% | 97,4% | 99,9% |
 
-* après fongibilité asymétrique, et dont 4 M€ de reports de FDC sur 2024 Source : ministères et Chorus
+- **Note** : * après fongibilité asymétrique, et dont 4 M€ de reports de FDC sur 2024 Source : ministères et Chorus
 <!-- /tableau -->
 
 La dépense de titre 2 de la MIES (CAS Pensions compris) est en croissance accélérée : elle a augmenté de 4,77 Md€ (+ 6,3 %) en 202442, contre 3,49 Md€ (+ 4,8 %) en 2023, 2,27 Md€ en 2022 (+ 3,2 %) et 1,38 Md€ en 2021 (+ 2 %).
 
-###### Tableau n° 16 : évolution des crédits T2 de la mission, en Md€
-
 <!-- tableau id=p039-t457 pages=39 -->
-Tableau n° 16 :  évolution des crédits T2 de la mission, en Md€
+- **Titre** : Tableau n° 16 :  évolution des crédits T2 de la mission, en Md€
 
 |  | Exécution 2023 | LFI 2024 | Exécution 2024 | Evol. 23/24 en Md€ | Evol. 23/24 en % | Taux d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 75,69 | 80,74 | 80,46 | 4,77 | 6,3% | 99,6% |
 | dont T2 hors CAS Pensions | 53,92 | 58,10 | 58,19 | 4,27 | 7,9% | 100,2% |
 | dont CAS Pensions | 21,77 | 22,64 | 22,27 | 0,50 | 2,3% | 98,3% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Hors CAS Pensions, les crédits ont été surconsommés de 91,7 M€ par rapport à la LFI, dont 98,9 M€ sur le périmètre du MEN. C’est donc le CAS qui permet la sous-consommation des crédits de titre 2 : il n’est exécuté qu’à 98,3 % de l’enveloppe ouverte en LFI.
 
@@ -969,10 +937,8 @@ L’évolution de la masse salariale est supérieure à celle des emplois consom
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 17 : évolution des emplois et de la masse salariale hors CAS Pensions en exécution
-
 <!-- tableau id=p040-t123 pages=40 -->
-Tableau n° 17 :  évolution des emplois et de la masse salariale hors CAS Pensions en exécution
+- **Titre** : Tableau n° 17 :  évolution des emplois et de la masse salariale hors CAS Pensions en exécution
 
 |  | Emplois en ETPT › 2023 | Emplois en ETPT › 2024 | Emplois en ETPT › Evol. | Emplois en ETPT › % | Masse salariale hors CAS Pensions, en M€ › 2023 | Masse salariale hors CAS Pensions, en M€ › 2024 | Masse salariale hors CAS Pensions, en M€ › Evol. | Masse salariale hors CAS Pensions, en M€ › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -984,9 +950,9 @@ Tableau n° 17 :  évolution des emplois et de la masse salariale hors CAS Pensi
 | S/total MEN | 1 019 374 | 1 054 131 | 34 757 | 3,4% | 53 126,52 | 57 335,52 | 4 208,99 | 7,9% |
 | P 143 | 15 210 | 15 428 | 218 | 1,4% | 796,74 | 857,67 | 60,93 | 7,6% |
 | Total MIES | 1 034 584 | 1 069 559 | 34 975 | 3,4% | 53 923,27 | 58 193,19 | 4 269,93 | 7,9% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 L’augmentation de la dépense de titre 2 peut être décomposée en quatre volets :
 
@@ -1000,10 +966,8 @@ L’augmentation de la dépense de titre 2 peut être décomposée en quatre vol
 
 Comme depuis 2022, et bien que le transfert des AESH et AED ait été plus rapide que prévu, les mouvements structurels et de périmètre ont eu un impact inférieur aux diverses mesures générales et catégorielles.
 
-###### Tableau n° 18 : les composantes de l’évolution de la masse salariale hors CAS Pensions, en M€
-
 <!-- tableau id=p040-t506 pages=40 -->
-Tableau n° 18 :  les composantes de l’évolution de la masse salariale hors CAS Pensions, en M€
+- **Titre** : Tableau n° 18 :  les composantes de l’évolution de la masse salariale hors CAS Pensions, en M€
 
 |  | MEN | MASA | Total |
 | --- | --- | --- | --- |
@@ -1072,10 +1036,8 @@ La dépense en heures supplémentaires44 du MEN s’est élevée à 1 537,36 M�
 <!-- p. 43 -->
 <!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 43 -->
 
-###### Tableau n° 19 : les heures supplémentaires au MEN
-
 <!-- tableau id=p043-t105 pages=43 -->
-Tableau n° 19 :  les heures supplémentaires au MEN
+- **Titre** : Tableau n° 19 :  les heures supplémentaires au MEN
 
 | Heures | 2022* › Dépenses en M€ | 2022* › Évaluation des contingents | 2023 › Dépenses en M€ | 2023 › Évaluation des contingents | 2024 › Dépenses en M€ | 2024 › Évaluation des contingents | Évolution des dépenses 2022/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1085,17 +1047,15 @@ Tableau n° 19 :  les heures supplémentaires au MEN
 | Autres | 8,34 | 307 655 | 9,95 | 358 487 | 9,05 | 321 721 | 8,4 % |
 | Total | 1 511,91 |  | 1 583,40 |  | 1 537,36 |  | 1,7 % |
 
-* hors Mayotte Périmètre : programmes 140, 141, 230 et 139, dépenses hors charges. Source : MEN
+- **Note** : * hors Mayotte Périmètre : programmes 140, 141, 230 et 139, dépenses hors charges. Source : MEN
 <!-- /tableau -->
 
 Une relative stabilisation des indemnités pour missions particulières
 
 Les heures supplémentaires rétribuant uniquement les tâches effectuées en présence d’élèves, les indemnités pour missions particulières (IMP) permettent la rétribution de tâches accomplies hors de leur présence45. Contrairement aux heures supplémentaires, cette indemnité est forfaitaire (1 250 € hors charges), mais fractionnable.
 
-###### Tableau n° 20 : évolution des indemnités pour missions particulières (IMP), hors charges
-
 <!-- tableau id=p043-t416 pages=43 -->
-Tableau n° 20 :  évolution des indemnités pour missions particulières (IMP), hors charges
+- **Titre** : Tableau n° 20 :  évolution des indemnités pour missions particulières (IMP), hors charges
 
 | Programmes | 2022 › Dépenses en M€* | 2023 › Dépenses en M€ | 2024 › Dépenses en M€ | 2024 › Nombre | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -1105,7 +1065,7 @@ Tableau n° 20 :  évolution des indemnités pour missions particulières (IMP),
 | 230 | 12,59 | 4,64 | 4,37 | 3 497 | -5,8% |
 | Total | 154,47 | 161,57 | 163,15 | 130 517 | 1,0% |
 
-* hors Mayotte Source : MEN
+- **Note** : * hors Mayotte Source : MEN
 <!-- /tableau -->
 
 Après une forte progression de la dépense (+ 11,8 % entre 2020 et 2023), on constate une relative stabilisation en 2024 (+ 1,58 M€, soit + 1 %). Dans le premier degré, la hausse observée (+ 4,1 M€) est la conséquence de la revalorisation effectuée à la rentrée 202346, financée par l’enveloppe catégorielle déployée en 2023 et par le redéploiement d’une partie de l’enveloppe d’HS du programme. Au contraire, les autres programmes connaissent une baisse de la dépense d’IMP, qui pourrait s’expliquer par l’effet de la montée en puissance du Pacte enseignant, rémunèrant aussi certaines missions rétribuées en IMP.
@@ -1129,10 +1089,8 @@ Les accompagnants des élèves en situation de handicap (AESH) sont des personne
 
 Le ministère de l’éducation nationale a décidé d’anticiper le passage de tous les AESH sur le titre 2 initialement prévu pour le 1er janvier 2025. Au cours de l’exercice 2024, 18 578 ETP d’AESH, soit 8 485 ETPT, ont été transférés du HT2 vers le T2. Au 31 décembre 2024, ce sont 73 092 ETPT d’AESH (dont 53 400 en CDI et 19 692 en CDD) qui sont désormais rémunérés sur le titre 247.
 
-###### Tableau n° 21 : évolution des effectifs et dépenses des AESH du MEN (T2 et HT2)
-
 <!-- tableau id=p044-t631 pages=44-45 -->
-Tableau n° 21 :  évolution des effectifs et dépenses des AESH du MEN (T2 et HT2)
+- **Titre** : Tableau n° 21 :  évolution des effectifs et dépenses des AESH du MEN (T2 et HT2)
 
 |  | Effectifs en ETPT 2023 | Effectifs en ETPT 2024 | Montant en M€ | Évolution 2024/2023 en ETPT |
 | --- | --- | --- | --- | --- |
@@ -1173,10 +1131,8 @@ Concernant le MEN, 2 869 AED sont passés du HT2 vers le plafond d’emplois en 
 
 94,2 M€ (passage des AED en CDI sur le titre 2) et par diverses mesures générales et catégorielles s’appliquant à ces personnels50.
 
-###### Tableau n° 22 : évolution des effectifs et dépenses des AED du MEN (T2 et HT2)
-
 <!-- tableau id=p046-t145 pages=46 -->
-Tableau n° 22 :  évolution des effectifs et dépenses des AED du MEN (T2 et HT2)
+- **Titre** : Tableau n° 22 :  évolution des effectifs et dépenses des AED du MEN (T2 et HT2)
 
 | Exécution 2024 | Effectifs en ETPT | Montant en M€ | Solde entrées/sorties 2024/2023 |
 | --- | --- | --- | --- |
@@ -1184,9 +1140,9 @@ Tableau n° 22 :  évolution des effectifs et dépenses des AED du MEN (T2 et HT
 | AED en CDD (HT2) | 43 610 | 1402,6 | -2 772 |
 | AED prépro (HT2) | 3 135 | 95,1 | -196 |
 | Total | 52 776 | 1 698,0 | 122 |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 Concernant l’enseignement agricole, le nombre d’AED rémunérés sur le programme 143 s’élève à 1 295 ETPT dont 1 161,5 ETPT en CDD et donc rémunérés sur le titre 6 (soit une dépense de 39 M€) et 133,5 ETPT en CDI rémunérés sur le titre 2. En 2024, 68 AED (soit 59,7 ETPT) ont bénéficié d’un CDI après six ans d’ancienneté.
 
@@ -1207,10 +1163,8 @@ En exécution, les dépenses de fonctionnement s’élèvent à 1 007,6 M€ en 
 <!-- p. 47 -->
 <!-- entete-page: L’ANALYSE DE L’EXECUTION BUDGETAIRE 47 -->
 
-###### Tableau n° 23 : les dépenses de fonctionnement, CP en M€
-
 <!-- tableau id=p047-t109 pages=47 -->
-Tableau n° 23 :  les dépenses de fonctionnement, CP en M€
+- **Titre** : Tableau n° 23 :  les dépenses de fonctionnement, CP en M€
 
 | Programmes | LFI 2023 | Exécution 2023 | LFI 2024 | Exécution 2024 | Évolution 2023/2024 | Évolution 2023/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1222,9 +1176,9 @@ Tableau n° 23 :  les dépenses de fonctionnement, CP en M€
 | S/total MEN | 844,72 | 781,40 | 888,55 | 830,60 | 49,20 | 6,3 % |
 | P143 | 17,42 | 9,64 | 15,34 | 11,54 | 1,90 | 19,7 % |
 | Total mission | 862,14 | 791,04 | 903,89 | 842,14 | 51,10 | 6,5 % |
-<!-- /tableau -->
 
-Source : NEB 2023 et Chorus pour 2024
+- **Source** : NEB 2023 et Chorus pour 2024
+<!-- /tableau -->
 
 Les dépenses de fonctionnement du programme 140 – Enseignement scolaire public du premier degré progressent de 29,5 % (+ 12 M€) par rapport à 2023 en raison principalement des dépenses imputables au fonds d’innovation pédagogique (+ 10,4 M€). Cependant, les crédits de la LFI ont été sous-exécutés de 38,6 M€, soit un niveau de sous-exécution bien moindre qu’en 2023. Cette sous consommation des crédits ouverts en LFI s’explique notamment par un transfert de 3,5 M€ au programme 150 destinés au fonctionnement des instituts nationaux supérieur du professorat et de l’éducation (INSPÉ) et par le retard pris dans le versement des gratifications aux étudiants en master MEEF.
 
@@ -1247,19 +1201,17 @@ Les dépenses de fonctionnement du programme 143 – Enseignement technique agri
 
 Les dépenses d’intervention de la mission (4,9 Md€ dont 4,3 Md€ pour le MEN) reculent de 445,4 M€ en 2024 (- 8,3 %) en raison du transfert de la rémunération des AESH et d’une partie des AED sur le titre 2 du programme 230, ce qui entraîne une diminution de 881,6 M€ sur le titre 6. Toutefois, cette baisse dissimule une forte augmentation de la dépense en titre 6 sur les programmes 139, 141 et 143 de 445,3 M€ (+ 31 %) en raison de la mise en place de l’allocation en faveur des lycéens de la voie professionnelle dans le cadre de la valorisation des périodes de formation en milieu professionnel52.
 
-###### Tableau n° 24 : les dépenses d’intervention par catégories, en M€
-
 <!-- tableau id=p048-t416 pages=48 -->
-Tableau n° 24 :  les dépenses d’intervention par catégories, en M€
+- **Titre** : Tableau n° 24 :  les dépenses d’intervention par catégories, en M€
 
 |  | MEN | P143 | Total | Évolution 2023/2024 | Évolution 2023/2024 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 2 035,0 | 562,5 | 2 597,4 | 489,9 | 23,2% |
 | Dépenses discrétionnaires | 2 310,0 | 15,4 | 2 325,5 | -933,5 | -28,6% |
 | Total | 4 345,0 | 577,9 | 4 922,9 | -443,6 | -8,3% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 a) Les dépenses de guichet
 
@@ -1318,10 +1270,8 @@ Les dépenses discrétionnaires de l’enseignement technique agricole s’élè
 
 Les dépenses d’investissement relèvent presque exclusivement du programme 214 – Soutien de la politique de l’éducation nationale59. Elles s’élèvent en 2024 à 169,6 M€ en CP et reculent de 1,2 M€ (- 0,7 %) par rapport à 2023. Le montant des AE consommées (164,1 M€) reste en deçà des crédits ouverts en LFI (216 M€) bien que le taux de consommation soit plus élevé qu’en 2023 (76 % contre 61 %).
 
-###### Tableau n° 25 : les dépenses d’investissement, en M€
-
 <!-- tableau id=p051-t213 pages=51 -->
-Tableau n° 25 :  les dépenses d’investissement, en M€
+- **Titre** : Tableau n° 25 :  les dépenses d’investissement, en M€
 
 |  | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Évolution 2023/2024 › AE | Évolution 2023/2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,9 +1282,9 @@ Tableau n° 25 :  les dépenses d’investissement, en M€
 | Grands projets informatiques | 22,5 | 28,2 | 24,7 | 26,8 | 2,2 | - 1,4 |
 | Autres immobilisations | 2,8 | 3,0 | 2,8 | 2,7 | 0 | - 0,3 |
 | Total | 160,4 | 170,8 | 164,3 | 169,6 | 3,9 | -1,2 |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 Les constructions scolaires à Mayotte, qui constituent le premier poste d’investissement, se sont accélérées en 2024 pour atteindre 71,4 M€ en AE (+ 2,3 M€) et 72,5 M€ en CP (+ 8,6 M€)60.
 
@@ -1439,10 +1389,8 @@ Source : Cour des comptes
 
 En gardant le rythme d’accélération observé depuis 2021, le cap symbolique des 100 Md€ serait largement dépassé par la mission en 2027. Néanmoins, cette accélération devrait connaître un coup d’arrêt en 2025, comme prévu par la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques (LPFP) pour les années 2023 à 2027. Le plafond de CP pour 2024 avait été fixé à 64,2 Md€ hors CAS pour la MIES. Malgré des crédits ouverts en LFI supérieurs à ce plafond, les annulations en cours d’exercice en ont assuré le respect. En LFI 2025, les crédits hors CAS ouverts sont légèrement inférieurs à ceux de la LFI 2024 (mais toujours supérieurs à l’exécution de 2024) et respectent bien le plafond prévu en LPFP.
 
-###### Tableau n° 26 : évolution des plafonds de crédits de paiements de la mission Enseignement scolaire 2023-2026 (hors CAS Pensions), en Md€
-
 <!-- tableau id=p056-t576 pages=56 -->
-Tableau n° 26 :  évolution des plafonds de crédits de paiements de la mission Enseignement scolaire 2023-2026 (hors CAS Pensions), en Md€
+- **Titre** : Tableau n° 26 :  évolution des plafonds de crédits de paiements de la mission Enseignement scolaire 2023-2026 (hors CAS Pensions), en Md€
 
 |  | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
@@ -1450,9 +1398,9 @@ Tableau n° 26 :  évolution des plafonds de crédits de paiements de la mission
 | LFI votée | 60,26 | 64,36 | 64,32 |  |
 | Écart LPFP / LFI | -0,04 | 0,16 | -0,78 |  |
 | Exécution | 60,26 | 64,13 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données LPFP 2023-2027 et LFI 2025
+- **Source** : Cour des comptes d’après données LPFP 2023-2027 et LFI 2025
+<!-- /tableau -->
 
 La détermination de cette trajectoire s’appuie principalement sur des hypothèses de démographie scolaire et sur l’impact des différentes revalorisations intervenues en 2023. D’autres déterminants, comme l’impact du contexte inflationniste sur la garantie individuelle de pouvoir d’achat (GIPA) ou la mise en place des gratifications de stages pour les élèves de la voie professionnelle, ont été intégrés dans la prévision pluriannuelle. Les mesures non financées en LFI 2024 (dont l’évolution du régime de versement de la prime d’exercice en Seine-Saint-Denis) ont été prises en compte lors de l’actualisation de la trajectoire en PLF 2025.
 
@@ -1775,10 +1723,8 @@ La Cour formule la recommandation suivante :
 
 Les dépenses fiscales de la MIES sont estimées pour 2024 à 1 160 M€ (1,3 % des crédits de la MIES), en hausse de 47 M€ par rapport à 2023. Elles se déclinent en dépenses fiscales à titre principal (222 M€) et en dépenses fiscales à titre subsidiaire (938 M€, + 47 M€).
 
-###### Tableau n° 27 : dépenses fiscales depuis 2022, en M€
-
 <!-- tableau id=p075-t415 pages=75 -->
-Tableau n° 27 :  dépenses fiscales depuis 2022, en M€
+- **Titre** : Tableau n° 27 :  dépenses fiscales depuis 2022, en M€
 
 |  | de manière principale › 2022 | Dépenses fiscales contribuant au programme | Dépenses fiscales contribuant au programme › de manière principale › 2023 | Dépenses fiscales contribuant au programme › de manière principale › 2024 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2022 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2023 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1791,9 +1737,9 @@ Tableau n° 27 :  dépenses fiscales depuis 2022, en M€
 | › 730207 – Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, et taux de 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du 1er et 2nd degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  |  | 159 | 149 | 159 |
 | Total programme 230 |  | 220 | 222 | 222 | 159 | 149 | 159 |
 | Ensemble |  | 220 | 222 | 222 | 838 | 891 | 938 |
-<!-- /tableau -->
 
-Source : réponses du MEN Note : chiffrage définitif pour 2022, estimations pour 2023 et 2024. * La réduction d’impôt pour frais de scolarité dans l’enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n’est pas connu.
+- **Source** : réponses du MEN Note : chiffrage définitif pour 2022, estimations pour 2023 et 2024. * La réduction d’impôt pour frais de scolarité dans l’enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n’est pas connu.
+<!-- /tableau -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
@@ -1859,10 +1805,8 @@ France Éducation international (FEi) a élaboré un nouveau COP (2023-2026) qui
 
 Les opérateurs sont majoritairement financés par le MEN qui leur verse une subvention pour charge de service public (SCSP) destinée à couvrir les dépenses de personnel et une partie des dépenses de fonctionnement. Le total des SCSP versées en 2024 s’élève à 141,3 M€ (- 11,3 M€ par rapport à 2023).
 
-###### Tableau n° 28 : subventions pour charge de service public attribuées aux opérateurs, en M€
-
 <!-- tableau id=p079-t377 pages=79 -->
-Tableau n° 28 :  subventions pour charge de service public attribuées aux opérateurs, en M€
+- **Titre** : Tableau n° 28 :  subventions pour charge de service public attribuées aux opérateurs, en M€
 
 | Opérateurs | LFI 2023 | Exéc. 2023 | PLF 2024 | LFI 2024 | Exéc. 2024 | Évolution LFI 24/23 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,9 +1816,9 @@ Tableau n° 28 :  subventions pour charge de service public attribuées aux opé
 | ONISEP | 22,2 | 22,1 | 22,7 | 21,5 | 21,2 | -0,9 |
 | Réseau Canopé | 86,3 | 84,8 | 88,0 | 83,3 | 81,8 | -3,0 |
 | Total | 154,2 | 152,6 | 160,9 | 149,9 | 141,3 | -11,3 |
-<!-- /tableau -->
 
-Source : MEN et PAP 2024
+- **Source** : MEN et PAP 2024
+<!-- /tableau -->
 
 Alors que le PLF prévoyait une hausse de 6,7 M€ de la SCSP des opérateurs afin de compenser les mesures de revalorisations salariales décidées en 2023 (+ 4,2 M€) et des financer certains projets du CNED (+ 2,5 M€), les crédits du programme 214 votés en LFI ont reculé de 20,5 M€. Cette économie s’est portée en partie sur la subvention des opérateurs qui a été diminuée de 11 M€ par rapport au montant prévu initialement (- 4,3 M€ par rapport à la LFI 2023). En exécution, les opérateurs ont subi une nouvelle mesure d’économie de 8,6 M€ (- 11,4 M€ par rapport à 2023)127.
 
@@ -1887,10 +1831,8 @@ Alors que le PLF prévoyait une hausse de 6,7 M€ de la SCSP des opérateurs af
 
 Le plafond d’emplois s’élevait à 2 707 ETPT en LFI, en diminution de 138 ETPT par rapport à 2023 en raison de l’abattement parlementaire pour vacance d’emplois liée à l’article 12 de la loi de programmation des finances publiques pour les années 2023 à 2027128. En exécution, il s’établit à 2 707 ETPT (- 24 ETPT par rapport à 2023). Le nombre d’emplois sous plafond rémunérés par les opérateurs a diminué de 181 ETPT depuis 2020. Cette baisse s’explique par le transfert aux régions d’une partie des compétences de l’Onisep et par les mesures d’économies imposées à Réseau Canopé. En dépit de l’abattement technique pratiqué, le plafond des opérateurs du MEN reste sous-consommé de 153 ETPT en 2024.
 
-###### Tableau n° 29 : emplois sous plafond législatif des opérateurs, en ETPT
-
 <!-- tableau id=p080-t256 pages=80 -->
-Tableau n° 29 :  emplois sous plafond législatif des opérateurs, en ETPT
+- **Titre** : Tableau n° 29 :  emplois sous plafond législatif des opérateurs, en ETPT
 
 | Opérateurs | LFI 2023 | Exéc. 2023 | LFI 2024 | Exéc. 2024 | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -1900,9 +1842,9 @@ Tableau n° 29 :  emplois sous plafond législatif des opérateurs, en ETPT
 | ONISEP | 329 | 306 | 322 | 301 | -5 |
 | Réseau Canopé | 1 328 | 1 213 | 1 261 | 1 185 | -28 |
 | Total | 2 998 | 2 731 | 2 860 | 2 701 | -30 |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 ###### Graphique n° 9 : plafond d’emplois des opérateurs et exécution depuis 2020, en ETPT
 
@@ -1915,18 +1857,16 @@ Source : MEN
 
 81
 
-###### Tableau n° 30 : emplois des opérateurs, en ETPT
-
 <!-- tableau id=p081-t109 pages=81 -->
-Tableau n° 30 :  emplois des opérateurs, en ETPT
+- **Titre** : Tableau n° 30 :  emplois des opérateurs, en ETPT
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | Variation 2020-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 2 888 | 2 740 | 2 724 | 2 731 | 2 701 | -187 |
 | Emplois hors plafond | 43 | 50 | 93 | 120 | 131 | 88 |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 À l’inverse, les emplois hors plafond ont été multipliés par trois en cinq ans passant de 43 ETPT en 2020 à 138 ETPT en 2024. Cette tendance concerne tous les opérateurs du programme, mais est plus nette chez les plus importants d’entre eux. L’Onisep, le Cned et Réseau Canopé sont engagés depuis plusieurs années dans des projets structurants, financés par les crédits du PIA 4 – France 2030, qui nécessitent des moyens humains supplémentaires129.
 
@@ -1994,10 +1934,8 @@ Un ensemble de crédits doit être ajouté à la dépense budgétaire de 86 522,
 
 <!-- p. 85 -->
 
-## Liste des abréviations
-
 <!-- tableau id=p085-t182 pages=85-87 -->
-Liste des abréviations
+- **Titre** : Liste des abréviations
 
 |  |  |
 | --- | --- |
@@ -2115,10 +2053,8 @@ Liste des abréviations
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
 
-##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p090-t132 pages=90 -->
-Annexe n° 1 :  liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 :  liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 | Titre de la publication | Date de la publication |
 | --- | --- |
@@ -2141,10 +2077,8 @@ Annexe n° 1 :  liste des publications récentes de la Cour des comptes en lien 
 
 91
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p091-t136 pages=91-92 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2156,7 +2090,7 @@ Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution 
 | 6 | Introduire des indicateurs mesurant la dépense de l’État par élève aux différents niveaux de formation, en distinguant enseignement public et privé sous contrat (MEN). | Le ministère indique qu’un tel indicateur risquerait de donner lieu à des comparaisons entre programmes qui n'ont pas lieu d'être, le champ des dépenses couvert par l'État n'étant pas le même suivant les programmes budgétaires. En outre, il indique qu’un tel indicateur serait très difficile à cibler. | L’indication de la dépense par élève est un élément budgétaire essentiel, et rien n’interdit de l’assortir d’un commentaire explicitant les écarts entre programmes. | Refus |
 | 7 | Transférer la charge budgétaire des psychologues de l'éducation nationale, inscrite aux programmes 140 et 141, vers le programme 230 – Vie de l'élève (MEN). | Le MEN indique qu’il demeure défavorable à ce transfert, en raison des missions de ces PsyEN qui s’inscrivent dans le cadre de l’action pédagogique. Leur rôle de conseil, d’accompagnement à l’orientation et de conseillers techniques auprès des établissements justifie, pour le MEN, leur prise en charge budgétaire par les programmes 140 et 141. | La Cour continue de considérer qu’il est nécessaire de clarifier la situation de ces personnels, dont la gestion est encore noyée au sein de celle des enseignants. Ce transfert n’empêchera en rien la collaboration des PsyEN avec ces derniers. | Refus |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 92 -->
@@ -2167,10 +2101,8 @@ Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution 
 
 93
 
-##### Annexe n° 3 : loi de finances initiale pour 2024
-
 <!-- tableau id=p093-t117 pages=93 -->
-Annexe n° 3 :  loi de finances initiale pour 2024
+- **Titre** : Annexe n° 3 :  loi de finances initiale pour 2024
 
 | Programmes | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Évolution 23/24 › AE | Évolution 23/24 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2195,30 +2127,26 @@ Annexe n° 3 :  loi de finances initiale pour 2024
 | Total MIES | 82 550,69 | 82 397,08 | 87 105,63 | 87 002,15 | 5,5% | 5,6% |
 | Titre 2 - Dépenses de personnel | 76 227,60 | 76 227,60 | 80 744,72 | 80 744,72 | 5,9% | 5,9% |
 | Hors titre 2 | 6 323,09 | 6 169,48 | 6 360,91 | 6 257,43 | 0,6% | 1,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données LFI
+- **Source** : Cour des comptes d’après données LFI
+<!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
 
-###### Tableau n° 31 : les amendements au PLF 2024 adoptés par le Parlement, en M€
-
 <!-- tableau id=p094-t109 pages=94 -->
-Tableau n° 31 :  les amendements au PLF 2024 adoptés par le Parlement, en M€
+- **Titre** : Tableau n° 31 :  les amendements au PLF 2024 adoptés par le Parlement, en M€
 
 | Amendement Non numéroté AN II-2235 AN II-2513 AN II-810 | Progr. 140 140 214 230 | Titre 2 AE CP 22 22 | Titre 2 AE CP 22 22 | AE CP 30 30 0,8 0,8 1,5 1,5 | AE CP 30 30 0,8 0,8 1,5 1,5 | Hors titre 2 Manuels scolaires : Investissement de l'État à la rentrée scolaire 2024 pour financer, aux côtés des communes, l'achat de manuels scolaires Territoire éducatif rural (TER) : octroi de moyens supplémentaires à destination des territoires éducatifs ruraux Santé scolaire : permettre la continuité pédagogique des enfants malades par des robots d'assistance Santé scolaire : octroi de moyens supplémentaires aux infirmières scolaires et pallier le manque d'attractivité |
 | --- | --- | --- | --- | --- | --- | --- |
 | AN II-810 AN II-976 AN II - 801 | 214 230 230 | 56,7 | 56,7 | -22 30 23,3 | -22 30 23,3 | Santé scolaire : octroi de moyens supplémentaires aux infirmières scolaires et pallier le manque d'attractivité Harcèlement scolaire : moyens supplémentaires pour lutter contre le harcèlement scolaire Comité interministériel des villes : financement des nouvelles mesures éducatives en faveur de la politique de la ville suite aux annonces de la Première Ministre à l'issue du comité interministériel des villes. |
 | SEN II-324 AN II-1885 TOTAL | 230 230 | 78,7 | 78,7 | 23 3 89,6 | 23 3 89,6 | Fonds de soutien aux activités périscolaires : abondement du fonds de soutien afin de tenir compte d'une diminution des forfaits à la RS 2024. Voyages scolaires : création d'un fonds national d’aide au départ en voyages scolaires doté de 3 millions d’euros à destination des écoles primaires. |
+
+- **Source** : MEN
 <!-- /tableau -->
 
-Source : MEN
-
-###### Tableau n° 32 : modifications apportées au PLF 2024, en M€
-
 <!-- tableau id=p094-t537 pages=94 -->
-Tableau n° 32 :  modifications apportées au PLF 2024, en M€
+- **Titre** : Tableau n° 32 :  modifications apportées au PLF 2024, en M€
 
 | Prog | Titre 2 › PLF › AE=CP | Titre 2 › Amende -ments › AE=CP | Titre 2 › LFI › AE=CP | Hors titre 2 › PLF › AE | Hors titre 2 › PLF › CP | Hors titre 2 › Amende-ments › AE | Hors titre 2 › Amende-ments › CP | Hors titre 2 › LFI › AE | Hors titre 2 › LFI › CP | Total Amendements › AE | Total Amendements › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2229,19 +2157,17 @@ Tableau n° 32 :  modifications apportées au PLF 2024, en M€
 | 214 | 2 030,4 |  | 2 030,4 | 935,6 | 863,9 | -20,5 | -20,5 | 915,1 | 843,4 | -20,5 | -20,5 |
 | 230 | 4 655,6 | 78,7 | 4 734,3 | 3 315,4 | 3 285,4 | 79,3 | 79,3 | 3 394,7 | 3 364,7 | 158,0 | 158,0 |
 | Total | 80 666,0 | 78,7 | 80 744,7 | 6 271,3 | 6 167,8 | 89,6 | 89,6 | 6 360,9 | 6 257,4 | 168,3 | 168,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 95 -->
 <!-- entete-page: ANNEXES -->
 
 95
 
-##### Annexe n° 4 : les reports de crédits
-
 <!-- tableau id=p095-t115 pages=95 -->
-Annexe n° 4 :  les reports de crédits
+- **Titre** : Annexe n° 4 :  les reports de crédits
 
 | Programme 140 | FDC › Crédits généraux Total reports P140 FDC | Total reports AE CP 3 874 326 4 135 365 28 737 867 49 220 270 32 612 193 53 355 635 6 050 462 6 228 677 27 921 581 32 022 040 33 972 043 38 250 717 3 414 774 3 581 390 | Total reports AE CP 3 874 326 4 135 365 28 737 867 49 220 270 32 612 193 53 355 635 6 050 462 6 228 677 27 921 581 32 022 040 33 972 043 38 250 717 3 414 774 3 581 390 › 49 220 270 53 355 635 6 228 677 | dont T2 AE CP 760 493 760 493 › 0 760 493 2 549 039 | dont T2 AE CP 760 493 760 493 › 0 760 493 2 549 039 |
 | --- | --- | --- | --- | --- | --- |
@@ -2272,10 +2198,8 @@ Source : Cour des comptes
 
 <!-- p. 97 -->
 
-##### Annexe n° 5 : les décrets de transfert et de virement, en milliers d’euros
-
 <!-- tableau id=p097-t145 pages=97 -->
-Annexe n° 5 :  les décrets de transfert et de virement, en milliers d’euros
+- **Titre** : Annexe n° 5 :  les décrets de transfert et de virement, en milliers d’euros
 
 | Transferts entrants | Prog. | T2 | HT2 › AE | HT2 › CP | ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2422,9 +2346,9 @@ COUR DES COMPTES
 | + | 214 | 6 865,8 |  |  |
 | Virement en provenance du programme 139 - Enseignement privé du premier et du second degrés à destination des autres programmes de la MIES afin d’assurer la bonne exécution de la paie de décembre 2024. | 230 | 21 422,2 |  |  |
 | Total virements |  | - 900,0 | 2 327,4 | 2 327,4 |
-<!-- /tableau -->
 
-Sources : décret n° 2024-601, décret n° 2024-602 et décret n° 2024-604 du 26/06/24 ; décret n° 2024-1055 du 22/11/24 ; décret n° 2024-1060 du 23/11/24 ; décret n° 2024-1077 du 28/11/24 ; et décret n° 2022-1173 du 6/12/24.
+- **Source** : décret n° 2024-601, décret n° 2024-602 et décret n° 2024-604 du 26/06/24 ; décret n° 2024-1055 du 22/11/24 ; décret n° 2024-1060 du 23/11/24 ; décret n° 2024-1077 du 28/11/24 ; et décret n° 2022-1173 du 6/12/24.
+<!-- /tableau -->
 
 <!-- p. 103 -->
 
@@ -2432,10 +2356,8 @@ Sources : décret n° 2024-601, décret n° 2024-602 et décret n° 2024-604 du 
 
 ANNEXES
 
-##### Annexe n° 6 : les mouvements de fongibilité asymétrique
-
 <!-- tableau id=p103-t145 pages=103 -->
-Annexe n° 6 :  les mouvements de fongibilité asymétrique
+- **Titre** : Annexe n° 6 :  les mouvements de fongibilité asymétrique
 
 | Programmes › 139 - Enseignement | Montant en k€ | Motif › Droit d’accueil des élèves des écoles maternelles et élémentaires pendant le temps |
 | --- | --- | --- |
@@ -2454,19 +2376,17 @@ Annexe n° 6 :  les mouvements de fongibilité asymétrique
 | + | 3 468 | Prise en charge de la rémunération des AESH en CDI sur le budget des ELPLEFPA. |
 | Sous-total MASA | 25 529,30 |  |
 | Total mission | 37 232,43 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministères
+- **Source** : Cour des comptes d’après données ministères
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 -->
 
 COUR DES COMPTES
 
-##### Annexe n° 7 : la gestion des crédits mis en réserve
-
 <!-- tableau id=p104-t146 pages=104 -->
-Annexe n° 7 : la gestion des crédits mis en réserve
+- **Titre** : Annexe n° 7 : la gestion des crédits mis en réserve
 
 | Prog. | AE › Prog. | Crédits LFI | Titre 2 | Titre 2 › Réserve initiale | Titre 2 › Surgels | Titre 2 › Dégels | Titre 2 | Titre 2 › Annulations de crédits gelés | Titre 2 | Titre 2 › Réserve en fin de gestion | Autres titres › Crédits LFI | Autres titres › Réserve initiale | Autres titres › Surgels | Autres titres › Dégels | Autres titres | Autres titres › Annulations de crédits gelés | Autres titres | Autres titres › Réserve en fin de gestion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2494,9 +2414,9 @@ Annexe n° 7 : la gestion des crédits mis en réserve
 | › | P 143 |  | 1 114,8 | 5,6 | 0,0 | 5,6 |  | 0,0 |  | 0,0 | 580,9 | 15,2 | 6,1 | 3,9 |  | 17,3 |  | 0,0 |
 |  | Total | 80 744,7 |  | 403,7 | 474,5 | 408,2 | 470,0 |  | 0,0 |  | 6 257,4 | 177,7 | 66,2 | 9,8 | 234,1 |  | 0,0 |  |
 |  | MIES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 105 -->
 
@@ -2506,10 +2426,8 @@ ANNEXES
 
 ##### Annexe n° 8 : L’exécution de la loi de finances
 
-###### Tableau n° 33 : Évolution de la dépense en AE, en M€
-
 <!-- tableau id=p105-t178 pages=105 -->
-Tableau n° 33 : Évolution de la dépense en AE, en M€
+- **Titre** : Tableau n° 33 : Évolution de la dépense en AE, en M€
 
 | Programmes | 2023 › Crédits disponibles (a) | 2023 › Exécution (b) | 2023 › Taux d'exécution | 2024 › Crédits disponibles (a) | 2024 › Exécution (b) | 2024 › Taux d'exécution | Évol. crédits consommés 2023/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2543,10 +2461,8 @@ Tableau n° 33 : Évolution de la dépense en AE, en M€
 
 COUR DES COMPTES
 
-###### Tableau n° 34 : évolution de la dépense en CP, en M€
-
 <!-- tableau id=p106-t138 pages=106 -->
-Tableau n° 34 : évolution de la dépense en CP, en M€
+- **Titre** : Tableau n° 34 : évolution de la dépense en CP, en M€
 
 | Programmes | 2023 › Crédits disponibles (a) | 2023 › Exécution (b) | 2023 › Taux d'exécution | 2024 › Crédits disponibles (a) | 2024 › Exécution (b) | 2024 › Taux d'exécution | Évol. crédits consommés 2023/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2626,7 +2542,7 @@ La dépense de formation hors titre 2 concerne principalement la formation conti
 L’enveloppe ouverte en LFI 2024 est en baisse par rapport à 2023 (- 4,8 M€). Cela traduit, d’après le ministère, un effort d’économie et non d’ajustement structurel, bien que ces crédits soient constamment sous-exécutés. Néanmoins, et contrairement aux crédits de titre 2, la tendance est à la réduction de l’écart. Malgré la réduction de l’enveloppe initiale, ces dépenses connaissent encore une sous-consommation en 2024, due à une baisse de la dépense globale constatée (- 3,8 M€, portée exclusivement par le P139, la dépense des P141 et P140 étant en légère hausse). Cette sous-exécution est justifiée par le ministère par deux mouvements : l’annulation en cours d’exercice de 10,1 M€ et le transfert de 6,6 M€ vers le programme 150 – Formations supérieures et recherche universitaire au titre de la formation initiale des enseignants assurée par les INSPÉ (cf. Chapitre I II -A -3 -).
 
 <!-- tableau id=p110-t410 pages=110 -->
-Tableau n° 35 : évolution des dépenses hors T2 à destination de la formation depuis 2018, en M€
+- **Titre** : Tableau n° 35 : évolution des dépenses hors T2 à destination de la formation depuis 2018, en M€
 
 |  |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2643,9 +2559,9 @@ Tableau n° 35 : évolution des dépenses hors T2 à destination de la formation
 | › Formation des personnels enseignants et d'orientation | Moindre consommation | 16,23 | 7,04 | 7,83 | 15,59 | 4,39 | 7,98 | 4,40 |
 |  | Taux de consommation | 56% | 77% | 66% | 39% | 84% | 78% | 86% |
 | Total HT2 non consommé |  | 23,92 | 10,99 | 13,87 | 23,79 | 9,85 | 16,65 | 15,62 |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 <!-- p. 111 -->
 
@@ -2653,10 +2569,8 @@ Source : MEN
 
 ANNEXES
 
-##### Annexe n° 10 : le schéma d’emplois de la MIES
-
 <!-- tableau id=p111-t147 pages=111 -->
-Annexe n° 10 :  le schéma d’emplois de la MIES
+- **Titre** : Annexe n° 10 :  le schéma d’emplois de la MIES
 
 | Prévision LFI (a) | Total (prévision) › Entrées prévues | Total (prévision) › Sorties prévues | Total (prévision) › dont départs en retraite | Schém a prévu | Entrées prévue s | Dont enseignants › Sorties prévue s | Dont enseignants › dont départs en retraite | Schém a prévu | Dont enseignants stagiaires › Entrées prévue s | Dont enseignants stagiaires › Sorties prévue s | Dont enseignants stagiaires › Schém a prévu | Dont autres personnels › Entrées Sorties prévue prévue s s | Dont autres personnels › Schém a prévu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2769,10 +2683,8 @@ ANNEXES
 
 ##### Annexe n° 12 : les dépenses fiscales
 
-###### Tableau n° 36 : évolution des dépenses fiscales de 2014 à 2024, en M€
-
 <!-- tableau id=p115-t174 pages=115 -->
-Tableau n° 36 :  évolution des dépenses fiscales de 2014 à 2024, en M€
+- **Titre** : Tableau n° 36 :  évolution des dépenses fiscales de 2014 à 2024, en M€
 
 | Nom du dispositif | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2784,9 +2696,9 @@ Tableau n° 36 :  évolution des dépenses fiscales de 2014 à 2024, en M€
 | Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5 % par des prestataires dans les établissements publics ou privés d'enseignement 1er et 2nd degrés (n°730207) | 768 | 770 | 880 | 983 | 909 | 423 | 385 | 330 | 364 | 149 |  |
 | Sous-total P230 | 964 | 942 | 1 05 0 | 1 10 8 | 1 08 2 | 593 | 589 | 543 | 584 | 371 |  |
 | TOTAL MIES | 1 63 4 | 1 61 2 | 1 81 5 | 1 88 3 | 1 87 9 | 1 48 3 | 1 46 9 | 1 10 6 | 1 25 9 | 1113 |  |
-<!-- /tableau -->
 
-Notes : données prévisionnelles pour 2022 et 2023 Source : MEN
+- **Note** : données prévisionnelles pour 2022 et 2023 Source : MEN
+<!-- /tableau -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 -->
@@ -2809,10 +2721,8 @@ ANNEXES
 
 ##### Annexe n° 13 : les données relatives aux fonds de concours
 
-###### Tableau n° 37 : crédits de fonds de concours rattachés en 2024, en euros
-
 <!-- tableau id=p117-t177 pages=117 -->
-Tableau n° 37 :  crédits de fonds de concours rattachés en 2024, en euros
+- **Titre** : Tableau n° 37 :  crédits de fonds de concours rattachés en 2024, en euros
 
 | Prog. | Titre | Code fonds | Libellé | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2847,9 +2757,9 @@ Tableau n° 37 :  crédits de fonds de concours rattachés en 2024, en euros
 | Total MIES T2 |  |  |  | 2 617 070 | 2 617 070 |
 | Total MIES HT2 |  |  |  | 31 851 347 | 31 851 347 |
 | Total MIES |  |  |  | 34 468 417 | 34 468 417 |
-<!-- /tableau -->
 
-Note : données au 20 décembre 2024 Source : MEN
+- **Note** : données au 20 décembre 2024 Source : MEN
+<!-- /tableau -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 -->

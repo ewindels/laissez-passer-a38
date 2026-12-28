@@ -296,8 +296,9 @@ Le Rapporteur spécial réitère les observations formulées l’an dernier par 
 
 L’évolution proposée des crédits entre 2015 et 2016 est la suivante :
 
-<!-- tableau id=p012-t123 pages=12 unite="(en millions d’euros)" -->
-PROGRAMME 304 : DOTATIONS EN 2015 ET 2016
+<!-- tableau id=p012-t123 pages=12 -->
+- **Titre** : PROGRAMME 304 : DOTATIONS EN 2015 ET 2016
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de l’action | AE › 2015 | AE › 2016 | CP › 2015 | CP › 2016 |
 | --- | --- | --- | --- | --- |
@@ -310,9 +311,9 @@ PROGRAMME 304 : DOTATIONS EN 2015 ET 2016
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 15,8 | 14,5 | 15,8 | 14,5 |
 | 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  | 60,0 |  | 60,0 |
 | Total | 2 630,6 | 5 129,9 | 2 630,6 | 5 129,9 |
-<!-- /tableau -->
 
-Source : projet annuel de performances 2016.
+- **Source** : projet annuel de performances 2016.
+<!-- /tableau -->
 
 I.  LA MISE EN PLACE DE LA PRIME D’ACTIVITÉ
 
@@ -561,8 +562,9 @@ La répartition du financement entre financeurs publics s’établit comme suit 
 
 Le tableau ci-après décrit l'évolution des crédits consacrés au financement des mesures de protection juridique des majeurs depuis 2012 pour l’ensemble des financeurs publics à l’exception des préposés d’établissement pour lesquels les chiffres ne sont pas disponibles .
 
-<!-- tableau id=p023-t337 pages=23 unite="(en millions d’euros)" -->
-FINANCEMENT DE LA PROTECTION JURIDIQUE DES MAJEURS
+<!-- tableau id=p023-t337 pages=23 -->
+- **Titre** : FINANCEMENT DE LA PROTECTION JURIDIQUE DES MAJEURS
+- **Unité** : (en millions d’euros)
 
 | Financeurs publics | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -570,9 +572,9 @@ FINANCEMENT DE LA PROTECTION JURIDIQUE DES MAJEURS
 | Départements | 4,0 | 3,0 | 1,6 | 1,7 |
 | Sécurité sociale | 335,4 | 343,0 | 362,4 | 376,3 |
 | TOTAL | 556,8 | 570,7 | 595,6 | 617,4 |
-<!-- /tableau -->
 
-Source : Ministère des affaires sociales, de la santé et des droits des femmes
+- **Source** : Ministère des affaires sociales, de la santé et des droits des femmes
+<!-- /tableau -->
 
 Les crédits consacrés au financement du dispositif sont répartis entre deux catégories d’intervenants : les services mandataires financés sous forme de dotation globale et les mandataires exerçant à titre individuel qui sont rémunérés sur la base de forfaits mensuels.
 
@@ -626,8 +628,9 @@ Au-delà de ces dotations budgétaires, les financements apportés par les créd
 
 Le tableau ci-après récapitule le montant agrégé des financements publics (hors dépenses fiscales) mobilisés pour le service des prestations de sécurité sociale ou d’aide sociale et médico-sociale, le soutien aux revenus ou l’accompagnement des personnes handicapées, que les dispositifs de soutien aux personnes handicapées et leur famille soient mis en œuvre directement par les administrations publiques ou qu’ils le soient par l’intermédiaire d’opérateurs distincts, publics ou privés, à but lucratif ou non.
 
-<!-- tableau id=p027-t448 pages=27 unite="(en milliards d’euros)" -->
-FINANCEMENTS PUBLICS DU HANDICAP
+<!-- tableau id=p027-t448 pages=27 -->
+- **Titre** : FINANCEMENTS PUBLICS DU HANDICAP
+- **Unité** : (en milliards d’euros)
 
 |  | Exécution › 2013 | Exécution › 2014 | Prévision › 2015 |
 | --- | --- | --- | --- |
@@ -638,9 +641,9 @@ FINANCEMENTS PUBLICS DU HANDICAP
 | CNAF - allocation éducation enfants handicapés et allocation journalière de présence parentale | 0,82 | 0,87 | Non disponible |
 | Départements (net concours CNSA) | 6,06 | Non disponible | Non disponible |
 | Total hors départements | 26,63 | 32,69 | Non disponible |
-<!-- /tableau -->
 
-Sources : Direction générale de la cohésion sociale (DGCS), Direction de la sécurité sociale (DSS),Caisse nationale de solidarité pour l’autonomie (CNSA), Caisse nationale d’allocations familiales (CNAF), Observatoire de l’action sociale décentralisée (ODAS).
+- **Source** : Direction générale de la cohésion sociale (DGCS), Direction de la sécurité sociale (DSS),Caisse nationale de solidarité pour l’autonomie (CNSA), Caisse nationale d’allocations familiales (CNAF), Observatoire de l’action sociale décentralisée (ODAS).
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: — 28 — -->
@@ -649,8 +652,9 @@ Le programme 157 connaît en 2016 une quasi-stagnation de ses dotations (+ 0,05 
 
 Pour 2016, le programme sera doté de 11 597,6 millions d’euros. L’évolution proposée des crédits de paiement (de même montant que les autorisations d’engagement) entre 2015 et 2016 est la suivante.
 
-<!-- tableau id=p028-t224 pages=28 unite="(en millions d’euros)" -->
-PROGRAMME 157 : CRÉDITS DE PAIEMENT EN 2015 ET 2016
+<!-- tableau id=p028-t224 pages=28 -->
+- **Titre** : PROGRAMME 157 : CRÉDITS DE PAIEMENT EN 2015 ET 2016
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de l’action | 2015 | 2016 | évolution |
 | --- | --- | --- | --- |
@@ -661,9 +665,9 @@ PROGRAMME 157 : CRÉDITS DE PAIEMENT EN 2015 ET 2016
 | 05 – Personnes âgées | 3,0 | 2,4 | – 22% |
 | 06 – Pilotage du programme | 3,8 | 3,7 | – 0,6% |
 | Total | 11 591,3 | 11 597,6 | \+ 0,1% |
-<!-- /tableau -->
 
-Source : projets annuels de performances.
+- **Source** : projets annuels de performances.
+<!-- /tableau -->
 
 I.  LES DOTATIONS DE L’ALLOCATION AUX ADULTES HANDICAPÉS : UNE
 
@@ -685,7 +689,7 @@ L’AAH est un minimum social catégoriel, attribué aux personnes reconnues han
 Minimum social, l’AAH est subsidiaire par rapport à d’autres avantages : pension d’invalidité (dont, le cas échéant, l’allocation supplémentaire d’invalidité), rente d’accident du travail ou avantage vieillesse, qui doivent en conséquence être sollicités en priorité par rapport à cette allocation. Elle est soumise, notamment, à des conditions de ressources et peut se cumuler avec les ressources personnelles de l’intéressé et, s’il y a lieu, de son conjoint, concubin ou partenaire de pacte civil de solidarité dans la limite d’un certain plafond. Le plafond annuel de ressources de 9 691,8 euros (au 1er septembre 2015) est doublé pour un couple jusqu’au 1er janvier 2016 puis augmenté de 80 % à compter de cette date (1), et il est majoré de 50 % par enfant à charge.
 
 <!-- tableau id=p029-t252 pages=29 -->
-ÉVOLUTION DU MONTANT DE L’ALLOCATION AUX ADULTES HANDICAPÉS
+- **Titre** : ÉVOLUTION DU MONTANT DE L’ALLOCATION AUX ADULTES HANDICAPÉS
 
 | Échéances | Taux de revalorisation | AAH en euros | Progression depuis 2007 › En pourcentage | Progression depuis 2007 › En euros |
 | --- | --- | --- | --- | --- |
@@ -703,9 +707,9 @@ Minimum social, l’AAH est subsidiaire par rapport à d’autres avantages : pe
 | 01/09/13 | 1,75 % | 790,18 | 27,2 % | 168,91 |
 | 01/09/14 | 1,30 % | 800,45 | 28,8 | 179,48 |
 | 01/09/15 | 0,90 % | 807,70 | 30,0 | 179,36 |
-<!-- /tableau -->
 
-Source : ministère des Affaires sociales, de la santé et des droits des femmes.
+- **Source** : ministère des Affaires sociales, de la santé et des droits des femmes.
+<!-- /tableau -->
 
 Enfin, deux compléments d’AAH sont prévus pour les personnes les plus lourdement handicapées et qui vivent dans un logement indépendant : le complément de ressources pour les personnes handicapées (CPR), destiné aux allocataires dont la capacité de travail est inférieure à 5 %, et la majoration pour la vie autonome (MVA), attribuée aux personnes qui vivent dans un logement indépendant, perçoivent des aides au logement et ne perçoivent pas de revenu d’activité à caractère professionnel propre.
 
@@ -742,7 +746,7 @@ De surcroît, comme le montre le tableau ci-après (1), les prévisions d’effe
 ÉVOLUTION DU NOMBRE DE BÉNÉFICIAIRES DE L’AAH
 
 <!-- tableau id=p031-t296 pages=31 -->
-ET DES CRÉDITS CORRESPONDANTS
+- **Titre** : ET DES CRÉDITS CORRESPONDANTS
 
 | Années | Nombre de bénéficiaires au 31/12 | Montant moyen de l’allocation (en euros) | Crédits inscrits en LFI (en millions d’euros) | Dépenses effectives (en millions d’euros) | Crédits inscrits en LFR et redéploiement (en millions d’euros) | Solde (total des crédits inscrits - dépenses effectives) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -756,9 +760,9 @@ ET DES CRÉDITS CORRESPONDANTS
 | 2014 | 1 041 775 | 692 | 8 400,77 | 8 503,00 | 81,80 | – 20,40 |
 | › 2015 | Entre 1 058 600 et 1 061 600 | 705 | 8 524,43 | 8 820,00 (prévision) |  |  |
 | 2016 | Entre 1 076 300 et1 085 600 | 721 | 8 515,51 |  |  |  |
-<!-- /tableau -->
 
-Source : ministère des Affaires sociales, de la santé et des droits des femmes.
+- **Source** : ministère des Affaires sociales, de la santé et des droits des femmes.
+<!-- /tableau -->
 
 L’hypothèse d’une ouverture de crédits par décret d’avance ou dans le cadre de la LFR de fin d’année est plus que probable.
 
@@ -943,8 +947,9 @@ Globalement, les crédits du programme, qui avaient progressé de 20,3 millions 
 
 PROGRAMME 137 : CRÉDITS DE PAIEMENT ET AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p041-t108 pages=41 unite="(en euros)" -->
-EN 2015 ET 2016
+<!-- tableau id=p041-t108 pages=41 -->
+- **Titre** : EN 2015 ET 2016
+- **Unité** : (en euros)
 
 | Numéro et intitulé de l’action | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -954,9 +959,9 @@ EN 2015 ET 2016
 | 14- Actions de soutien, d’expérimentation en faveur de l’égalité entre les femmes et les hommes | 4 378 713 |  |
 | 15- Prévention et lutte contre la prostitution et la traite des êtres humains (nouveau) | 2 237 709 | 4 983 360 |
 | Total | 25 295 021 | 26 957 660 |
-<!-- /tableau -->
 
-Source : projet annuel de performances.
+- **Source** : projet annuel de performances.
+<!-- /tableau -->
 
 A.  LES CRÉDITS D’ACTIONS ET EXPÉRIMENTATIONS POUR LA CULTURE
 

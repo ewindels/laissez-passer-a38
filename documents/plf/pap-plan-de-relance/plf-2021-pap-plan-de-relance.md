@@ -196,7 +196,7 @@ Si la responsabilité des trois programmes est centralisée sous l’autorité d
 ### Indicateur 1.1 : Taux de consommation des crédits
 
 <!-- tableau id=p010-t215 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -219,7 +219,7 @@ Les crédits de paiements ont été ouverts au regard des prévisions de décais
 ### Indicateur 2.1 : Créations d'emplois liées aux mesures de relance
 
 <!-- tableau id=p010-t532 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -229,7 +229,7 @@ Les crédits de paiements ont été ouverts au regard des prévisions de décais
 ### Indicateur 2.2 : Réduction des émissions de CO2 en France
 
 <!-- tableau id=p010-t642 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -402,7 +402,7 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 ### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p018-t306 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -431,7 +431,7 @@ La rénovation thermique des bâtiments publics financée par le plan de relance
 ### INDICATEUR 2.1 – Economie d’énergie attendue
 
 <!-- tableau id=p018-t743 pages=18-19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -473,7 +473,7 @@ La rénovation énergétique des logements privés est un axe important du plan 
 ### INDICATEUR 3.1 – Nombre de logements sortis du statut de « passoire thermique » grâce à MaPrimeRénov’
 
 <!-- tableau id=p020-t158 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,7 +501,7 @@ La part modale des transports non routiers est un indicateur qui permet de mesur
 ### INDICATEUR 4.1 – Part modale des transports non routiers
 
 <!-- tableau id=p020-t667 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -578,7 +578,7 @@ La France s’est fixée pour objectif de réduire ses émissions de gaz à effe
 ### INDICATEUR 5.1 – Émissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p022-t620 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,10 +605,8 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p024-t262 pages=24 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -624,10 +622,8 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 | Total | 26 000 000 | 3 995 000 000 | 14 337 000 000 | 0 | 18 358 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t495 pages=24 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -648,20 +644,16 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t263 pages=25 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t363 pages=25 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
@@ -671,10 +663,8 @@ Il est à noter que les prévisions ne prennent pas en compte, à ce stade, l'ef
 <!-- p. 26 -->
 <!-- entete-page: 26 Écologie Programme n° 362 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t226 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -697,10 +687,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p027-t286 pages=27 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -725,10 +713,8 @@ A noter que les dépenses relevant du titre 3 (dépenses de fonctionnement) sont
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p028-t301 pages=28 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -756,10 +742,8 @@ Le plan de relance de 100 Md€ inclut en 2020 des ouvertures et redéploiement
 
 ### ACTION 34,3 %
 
-### 01 – Rénovation énergétique
-
 <!-- tableau id=p029-t242 pages=29 -->
-01 – Rénovation énergétique
+- **Titre** : 01 – Rénovation énergétique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -769,10 +753,8 @@ Le plan de relance de 100 Md€ inclut en 2020 des ouvertures et redéploiement
 
 L’action rénovation énergétique regroupe les dépenses du plan de relance en faveur de la rénovation énergétique des bâtiments publics, des logements sociaux, des logements privés et des locaux des TPE/PME. Elle comprend une enveloppe totale de 6,4 Md€, dont 2,8 Md€ pour 2021. Ce montant inclut des dépenses non budgétaires (crédit d’impôt en faveur de la rénovation énergétique des PME et TPE, pour un montant total évalué à 105 M€).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t421 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -843,10 +825,8 @@ Enfin, 10 M€ au total, dont 5 M€ dès 2021, seront consacrés au financeme
 
 ### ACTION 6,8 %
 
-### 02 – Biodiversité, lutte contre l'artificialisation
-
 <!-- tableau id=p031-t175 pages=31 -->
-02 – Biodiversité, lutte contre l'artificialisation
+- **Titre** : 02 – Biodiversité, lutte contre l'artificialisation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -858,10 +838,8 @@ L’action 2 « biodiversité, lutte contre l’artificialisation » recouvre 
 
 L’objectif est le maintien des écosystèmes terrestres, littoraux, maritimes et aquatiques en bon État, de manière à permettre aux territoires de s’adapter plus facilement aux effets du changement climatique et à divers risques pour ainsi être plus résilients.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t354 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -935,10 +913,8 @@ Les crédits mis en œuvre en 2021 seront ainsi affectés pour :
 
 ### ACTION 5,4 %
 
-### 03 – Décarbonation de l'industrie
-
 <!-- tableau id=p032-t744 pages=32 -->
-03 – Décarbonation de l'industrie
+- **Titre** : 03 – Décarbonation de l'industrie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -953,10 +929,8 @@ Le plan de relance de l’économie prévoit une enveloppe totale de 1,2 Md€ 
 
 Alors que les activités industrielles représentent près de 20 % des émissions de gaz à effet de serre en France, les mesures portées par cette action visent à faire évoluer les modes de production vers un modèle bas carbone compatible avec l’objectif national et européen de neutralité carbone en 2050. Elles doivent permettre de faire de la transition énergétique un levier de performance de l’industrie française à moyen terme par l’investissement, tout en renforçant la sécurité de l’approvisionnement énergétique de la France.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t288 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -988,10 +962,8 @@ Un premier appel à projets sera lancé dès 2020 pour identifier et sélectionn
 
 ### ACTION 2,7 %
 
-### 04 – Économie circulaire et circuits courts
-
 <!-- tableau id=p034-t175 pages=34 -->
-04 – Économie circulaire et circuits courts
+- **Titre** : 04 – Économie circulaire et circuits courts
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1003,10 +975,8 @@ Dans la continuité de la loi anti-gaspillage pour une économie circulaire, le 
 
 Ces crédits viendront renforcer les moyens mis en œuvre dans le cadre du fonds « économie circulaire et déchets » de l’Agence de l’environnement de la maîtrise de l’énergie (Ademe).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t354 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1034,10 +1004,8 @@ Des crédits à hauteur de 18 M€ en CP sont prévus à ce titre en 2021.
 
 ### ACTION 6,1 %
 
-### 05 – Transition agricole
-
 <!-- tableau id=p035-t164 pages=35 -->
-05 – Transition agricole
+- **Titre** : 05 – Transition agricole
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1053,10 +1021,8 @@ L’action Transition agricole du plan de relance vise à accélérer la transfo
 
 - accompagner l’adaptation de l’agriculture et de la forêt françaises aux conséquences du changement climatique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t384 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1196,10 +1162,8 @@ En complément du soutien aux associations de lutte contre la pauvreté porté p
 
 ### ACTION 1,4 %
 
-### 06 – Mer
-
 <!-- tableau id=p039-t164 pages=39 -->
-06 – Mer
+- **Titre** : 06 – Mer
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1209,10 +1173,8 @@ En complément du soutien aux associations de lutte contre la pauvreté porté p
 
 L’action Mer prévoit un montant global de 250 M€ visant soutenir le développement de solutions vertueuses dans l'ensemble des dimensions du développement durable en matière de pêche et culture marine ainsi que d’infrastructures et d’équipements portuaires. Les ports, maillon clé de la logistique et de l’offre touristique et des territoires où ils sont implantés, doivent en effet poursuivre et intensifier leur action résolue et ambitieuse en matière d’exemplarité environnementale. Cette action aura par ailleurs vocation à accompagner la modernisation de la flotte de navires des affaires maritimes. Concernant la pêche et l’aquaculture, la vocation première des crédits mobilisés sera d’apporter des financements à des projets permettant de renforcer la performance environnementale et sociale du secteur, tout en renforçant sa résilience économique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t376 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1243,10 +1205,8 @@ L’action comptera enfin 25 M€ destinés au renouvellement de la flotte de c
 
 ### ACTION 19,6 %
 
-### 07 – Infrastructures et mobilité vertes
-
 <!-- tableau id=p040-t175 pages=40 -->
-07 – Infrastructures et mobilité vertes
+- **Titre** : 07 – Infrastructures et mobilité vertes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1264,10 +1224,8 @@ L’action Infrastructures et mobilités vertes du plan de relance représente a
 
 Cette somme vise à apporter des solutions de mobilité plus respectueuses de l’environnement  ; elle s’inscrit dans la logique des propositions portées par la Convention Citoyenne pour le Climat. En cohérence avec les objectifs définis par la loi d’orientation des mobilités (LOM), l’action concerne à la fois les transports individuels et les transports collectifs, afin d’avoir un impact positif pour le plus grand nombre d’utilisateurs. Les mesures portées par cette action permettront de diminuer l’empreinte carbone et environnementale des transports et de développer la part modale des modes de transports non routiers (ferroviaire et vélo notamment) tout en répondant aux problématiques d’accessibilité et de desserte des territoires.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t484 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1326,10 +1284,8 @@ Les autorités organisatrices de la distribution d’électricité (AODE) soumet
 
 ### ACTION 20,3 %
 
-### 08 – Énergies et technologies vertes
-
 <!-- tableau id=p042-t362 pages=42 -->
-08 – Énergies et technologies vertes
+- **Titre** : 08 – Énergies et technologies vertes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1341,10 +1297,8 @@ Le plan de relance consacre un total de 8,2 Md€ au soutien aux technologies v
 
 Il est ouvert sur la mission relance en PLF 2021 un total de 3 732 M€ en AE et de 911 M€ en CP.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t591 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1415,10 +1369,8 @@ Il est ouvert en PLF 2021, 1 532 M€ d’AE et 556 M€ de CP qui pourront se
 
 ### ACTION 3,3 %
 
-### 09 – Dotation régionale d'investissement
-
 <!-- tableau id=p044-t562 pages=44 -->
-09 – Dotation régionale d'investissement
+- **Titre** : 09 – Dotation régionale d'investissement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1435,10 +1387,8 @@ L’enveloppe correspondante sera dédiée aux régions notamment pour les aider
 <!-- p. 45 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 362 Écologie 45 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t150 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1519,7 +1469,7 @@ Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et 
 ### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p050-t306 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1551,7 +1501,7 @@ Ces interventions ont vocation à combler les défaillances du marché qui peuve
 ### INDICATEUR 2.1 – Écart de taux de pérennité à 3 ans des entreprises aidées
 
 <!-- tableau id=p051-t177 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,7 +1533,7 @@ Le résultat 2018 indique que le taux de survie à trois ans des entreprises cr�
 ### INDICATEUR 2.2 – Suivi des volumes de capitaux déployés par les véhicules d’investissement bénéficiant de la garantie Bpifrance
 
 <!-- tableau id=p051-t635 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1620,7 +1570,7 @@ Cela passe également par un soutien aux projets  de localisation de l’activi
 ### INDICATEUR 3.1 – Nombre d’emplois créés ou maintenus grâce aux dispositifs de relocalisations sectorielles ou territoriales
 
 <!-- tableau id=p052-t608 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1656,7 +1606,7 @@ Les mesures du volet Export du Plan de relance visent à renforcer la force de f
 ### INDICATEUR 4.1 – Nombre de missions VIE engagées dans les PME et ETI
 
 <!-- tableau id=p053-t469 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1681,7 +1631,7 @@ La mesure « Chèques VIE » entrant en vigueur au 1er janvier 2021. Le nombre
 ### INDICATEUR 4.2 – Taux d’impact en termes de courant d’affaire du chèque export
 
 <!-- tableau id=p054-t158 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1709,7 +1659,7 @@ La numérisation des entreprises est un enjeu de compétitivité et de productiv
 ### INDICATEUR 5.1 – Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- tableau id=p054-t585 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1744,10 +1694,8 @@ La France a opéré une remontée significative ces dernières années, et l’e
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p056-t262 pages=56 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1760,10 +1708,8 @@ La France a opéré une remontée significative ces dernières années, et l’e
 | Total | 2 172 107 776 | 632 991 715 | 2 850 000 000 | 348 500 000 | 6 003 599 491 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p056-t463 pages=56 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1781,20 +1727,16 @@ La France a opéré une remontée significative ces dernières années, et l’e
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p057-t263 pages=57 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t363 pages=57 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
@@ -1804,10 +1746,8 @@ La France a opéré une remontée significative ces dernières années, et l’e
 <!-- p. 58 -->
 <!-- entete-page: 58 Compétitivité Programme n° 363 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p058-t226 pages=58 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1834,10 +1774,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p059-t286 pages=59 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1859,20 +1797,16 @@ A noter que les dépenses relevant du titre 3 (dépenses de fonctionnement) sont
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p060-t287 pages=60 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 0 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 0 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 431 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p060-t406 pages=60 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2020 | CP 2021 › CP demandés sur AE antérieures à 2021 CP PLF CP FdC et AdP | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2021 | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2021 | CP au-delà de 2023 › Estimation des CP au-delà de 2023 sur AE antérieures à 2021 |
 | --- | --- | --- | --- | --- |
@@ -1884,10 +1818,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 | Totaux | 3 995 677 751 | 2 010 000 000 | 346 000 000 | 82 921 740 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p060-t642 pages=60 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -1903,10 +1835,8 @@ Le plan de relance de 100 Md€ inclut en 2020 des ouvertures et redéploiement
 
 ### ACTION 15,1 %
 
-### 01 – Financement des entreprises
-
 <!-- tableau id=p061-t228 pages=61 -->
-01 – Financement des entreprises
+- **Titre** : 01 – Financement des entreprises
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1916,10 +1846,8 @@ Le plan de relance de 100 Md€ inclut en 2020 des ouvertures et redéploiement
 
 Durant la crise sanitaire, les entreprises françaises ont largement bénéficié des financements soutenus par l’État, en particulier des prêts garantis par l’État. Afin de poursuivre leur développement et de continuer à investir, certaines entreprises ont désormais besoin d’un soutien en fonds propres et quasi-fonds propres face à la dégradation de leur bilan. Le Plan de relance apporte une réponse de l’État à ce besoin. Plusieurs mesures seront déployées afin de renforcer le bilan des TPE, des PME et des ETI par la mobilisation de l’épargne financière.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p061-t405 pages=61 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1969,10 +1897,8 @@ Cette dépense est exécutée en titre 3.
 
 ### ACTION 26,1 %
 
-### 02 – Souveraineté technologique et résilience
-
 <!-- tableau id=p062-t737 pages=62 -->
-02 – Souveraineté technologique et résilience
+- **Titre** : 02 – Souveraineté technologique et résilience
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1985,10 +1911,8 @@ Cette dépense est exécutée en titre 3.
 
 Le Plan de relance comprend un axe relatif à la souveraineté technologique et industrielle, qui se matérialise notamment par un soutien à l’innovation ainsi qu’à la relocalisation, afin d’assurer l’indépendance et la résilience de l’économie française. La LFR 3 en juillet 2020 a déjà donné lieu à l’ouverture de crédits à hauteur de 248  M€ d’AE et 30 M€ de CP en faveur de la relocalisation (sectorielle et dans les territoires).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t212 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2067,10 +1991,8 @@ La dépense est exécutée en titre 6.
 
 ### ACTION 1,7 %
 
-### 03 – Plan de soutien à l'export
-
 <!-- tableau id=p065-t302 pages=65 -->
-03 – Plan de soutien à l'export
+- **Titre** : 03 – Plan de soutien à l'export
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2090,10 +2012,8 @@ Ces crédits s’ajoutent aux 8,3 M€ en AE et en CP ouverts dans le cadre de 
 
 L’action n° 03 « Plan de soutien à l’export » comporte le financement des dispositifs de soutien à l’export portés par Business France et par BPI assurance export, ainsi que les crédits dédiés aux fonds d'études et d'aide au secteur privé (FASEP).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t585 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2157,10 +2077,8 @@ Cette dépense est effectuée en titre 6 (transfert aux entreprises).
 
 ### ACTION 30,5 %
 
-### 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
-
 <!-- tableau id=p067-t176 pages=67 -->
-04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
+- **Titre** : 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2176,10 +2094,8 @@ En 2021, 1 828,7 M€ en AE et 1 119,9 M€ en CP sont ouverts à ce titre en 
 
 Ces crédits s’ajoutent aux crédits ouverts en LFR 3 pour la numérisation des entreprises (56 M€ en AE et 26 M€ en CP).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t418 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2483,10 +2399,8 @@ Il s’agit d’appuyer les initiatives numérique à fort impact au sein de l�
 
 ### ACTION 26,7 %
 
-### 05 – Culture
-
 <!-- tableau id=p075-t288 pages=75 -->
-05 – Culture
+- **Titre** : 05 – Culture
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2498,10 +2412,8 @@ L’action n° 05 regroupe les crédits destinés au secteur de la culture et vi
 
 Ces crédits s’ajoutent aux ouverts dans le cadre de la LFR 3 de juillet 2020, ainsi qu’aux aides d’urgence hors LFR.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p075-t455 pages=75 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2624,10 +2536,8 @@ Ces crédits doivent de mettre en place des mesures transversales en faveur des 
 
 ### ACTION 0,0 %
 
-### 06 – Commandes militaires
-
 <!-- tableau id=p078-t392 pages=78 -->
-06 – Commandes militaires
+- **Titre** : 06 – Commandes militaires
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2637,10 +2547,8 @@ Ces crédits doivent de mettre en place des mesures transversales en faveur des 
 
 L’action n° 06 porte 41,6 M€ en CP. Ces crédits sont destinés à financer l’acquisition d’hélicoptères par la gendarmerie nationale et la sécurité civile afin de renforcer la capacité aérienne des deux forces.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p078-t547 pages=78 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2748,7 +2656,7 @@ Enfin, des efforts sont également consentis en faveur de la recherche et de la 
 ### INDICATEUR 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p084-t302 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2773,7 +2681,7 @@ De la même manière, les crédits de paiements ont été ouverts au regard des 
 ### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle
 
 <!-- tableau id=p084-t641 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2796,7 +2704,7 @@ Le dispositif est prévu pour 2021 ; aucune cible n'est donc définie pour 2023.
 ### INDICATEUR 2.2 – Nombre de salariés concernés par l’activité partielle
 
 <!-- tableau id=p085-t245 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2816,7 +2724,7 @@ Le dispositif est prévu pour 2021 ; aucune cible n'est donc définie pour 2023.
 ### INDICATEUR 2.3 – Nombre d’heures chômées financées par l’activité partielle
 
 <!-- tableau id=p085-t499 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2847,7 +2755,7 @@ Dans le cadre du plan de relance, une aide aux employeurs d’apprentis et une a
 ### INDICATEUR 3.1 – Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- tableau id=p086-t342 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2910,10 +2818,8 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p088-t262 pages=88 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2928,10 +2834,8 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 | Total | 43 034 861 | 1 136 500 000 | 50 000 000 | 10 718 205 897 | 49 500 000 | 11 997 240 758 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t482 pages=88 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2951,20 +2855,16 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p089-t263 pages=89 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t363 pages=89 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FdC et AdP prévus en 2020 |
 | --- | --- |
@@ -2974,10 +2874,8 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 <!-- p. 90 -->
 <!-- entete-page: 90 Cohésion Programme n° 364 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p090-t226 pages=90 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3006,10 +2904,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p091-t286 pages=91 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3033,20 +2929,16 @@ A noter que les dépenses relevant du titre 3 (dépenses de fonctionnement) sont
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p092-t287 pages=92 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | 0 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 0 | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | 0 | Évaluation des engagements non couverts par des paiements au 31/12/2020 | 2 240 081 853 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p092-t403 pages=92 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2021 |  | CP 2022 |  | CP 2023 |  | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3058,10 +2950,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 Totaux 11 367 263 678 1 995 628 914 683 720 489 147 674 669
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
-
 <!-- tableau id=p092-t638 pages=92 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2021
 
 | CP 2021 demandés sur AE nouvelles en 2021 / AE 2021 | CP 2022 sur AE nouvelles en 2021 / AE 2021 | CP 2023 sur AE nouvelles en 2021 / AE 2021 | CP au-delà de 2023 sur AE nouvelles en 2021 / AE 2021 |
 | --- | --- | --- | --- |
@@ -3077,10 +2967,8 @@ Le plan de relance de 100 Md€ inclut en 2020 des ouvertures et redéploiement
 
 ### ACTION 41,6 %
 
-### 01 – Sauvegarde de l'emploi
-
 <!-- tableau id=p093-t242 pages=93 -->
-01 – Sauvegarde de l'emploi
+- **Titre** : 01 – Sauvegarde de l'emploi
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3094,10 +2982,8 @@ A la suite du dispositif exceptionnel d’activité partielle mobilisé dès le 
 
 - les dépenses liées au FNE-Formation qui permettent de financer les formations des salariés en activité partielle.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p093-t485 pages=93 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3140,10 +3026,8 @@ En nomenclature, cette dépense est un transfert aux autres collectivités
 
 ### ACTION 28,9 %
 
-### 02 – Jeunes
-
 <!-- tableau id=p094-t610 pages=94 -->
-02 – Jeunes
+- **Titre** : 02 – Jeunes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3203,10 +3087,8 @@ Ces financements pour 2021 s’ajoutent aux crédits d’ores et déjà ouverts 
 <!-- p. 96 -->
 <!-- entete-page: 96 Cohésion Programme n° 364 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p096-t150 pages=96 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3395,7 +3277,7 @@ Le projet CAP’JEUNES apporte un accompagnement et un soutien financier aux jeu
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 364 Cohésion 101 -->
 
 <!-- tableau id=p101-t145 pages=101 -->
-Dans le cadre du plan de relance, une prime renforcée de 10 000€ sera octroyée à 2500 jeunes en difficulté souhaitant créer leur entreprise.
+- **Titre** : Dans le cadre du plan de relance, une prime renforcée de 10 000€ sera octroyée à 2500 jeunes en difficulté souhaitant créer leur entreprise.
 
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
@@ -3626,10 +3508,8 @@ Par ailleurs, le programme 150 (formations supérieures et recherche universitai
 
 ### ACTION 0,8 %
 
-### 03 – Handicap
-
 <!-- tableau id=p107-t338 pages=107 -->
-03 – Handicap
+- **Titre** : 03 – Handicap
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3639,10 +3519,8 @@ Par ailleurs, le programme 150 (formations supérieures et recherche universitai
 
 Le Gouvernement entend renforcer les dispositifs d'insertion des personnes en situation de handicap en favorisant leur accès à l'emploi. Pour 2021, 100 M€ en AE et 93,4 M€ en CP seront consacrés à la création d'une prime à l'embauche des travailleurs handicapés et au renforcement des dispositif d'accompagnement vers et dans l'emploi de ces personnes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p107-t503 pages=107 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3681,10 +3559,8 @@ Les crédits dédiés à ce dispositif, portés à 7 M€ en 2019 (+ 2 M€) o
 
 ### ACTION 12,3 %
 
-### 04 – Formation professionnelle
-
 <!-- tableau id=p108-t680 pages=108 -->
-04 – Formation professionnelle
+- **Titre** : 04 – Formation professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3707,10 +3583,8 @@ Les crédits dédiés à l’action « Formation professionnelle » financeron
 
 - Une enveloppe de 1 Md€ vient renforcer les moyens des opérateurs clés de l'emploi et de l'insertion (France compétences et Pôle emploi).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p109-t356 pages=109 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3823,10 +3697,8 @@ Afin de renforcer les moyens (en effectifs et en intervention) dont Pôle emploi
 
 ### ACTION 3,6 %
 
-### 05 – Recherche
-
 <!-- tableau id=p112-t450 pages=112 -->
-05 – Recherche
+- **Titre** : 05 – Recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3836,10 +3708,8 @@ Afin de renforcer les moyens (en effectifs et en intervention) dont Pôle emploi
 
 Cette action vise à accélérer la montée en puissance de la recherche compétitive en France via le plan de relance européen, en complétant la montée en puissance des moyens budgétaires déjà prévus pour l’agence nationale de la recherche (ANR) dans le cadre de la loi de programmation de la recherche (LPR).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p112-t603 pages=112 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3867,10 +3737,8 @@ Dans l’attente du remboursement du budget général par les financements europ
 
 ### ACTION 0,4 %
 
-### 06 – Coopération sanitaire
-
 <!-- tableau id=p113-t324 pages=113 -->
-06 – Coopération sanitaire
+- **Titre** : 06 – Coopération sanitaire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3886,10 +3754,8 @@ En outre, notre contribution à Unitaid, agence d’innovation en santé dont no
 
 A ce titre, la mission "Plan de relance de l’Économie" porte 50 M€ de crédits au bénéfice de l’OMS (25 M€) et d’autres organismes de santé internationaux (Gavi, Unitaid, etc.), crédits versés par le Ministère de l’Europe et des Affaires Étrangères.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p113-t627 pages=113 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3903,10 +3769,8 @@ A ce titre, la mission "Plan de relance de l’Économie" porte 50 M€ de cré
 
 ### ACTION 10,8 %
 
-### 07 – Cohésion territoriale
-
 <!-- tableau id=p114-t164 pages=114 -->
-07 – Cohésion territoriale
+- **Titre** : 07 – Cohésion territoriale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3920,10 +3784,8 @@ Cette action rassemble les moyens du plan de relance dédiés au soutien des ter
 
 Par ailleurs, les collectivités territoriales bénéficient de mesures de soutiens (soutien exceptionnel de compensation des pertes de recettes fiscales et de redevances pour le bloc communal, les collectivités d’outre-mer et la Corse, mécanisme d’avances remboursables de DMTO pour les départements, soutien exceptionnel à l’investissement local) pour un total de 5,2 Md€ sur la période, dont une partie a déjà donné lieu à des ouvertures en LFR3 pour 2020 et une partie trouve sa conséquence dans des ouvertures en PLF 2021 au sein de la mission « Relations avec les collectivités territoriales » ainsi que des prélèvements sur recettes au profit des collectivités territoriales. Les territoires ultramarins bénéficieront d’un financement dédié à hauteur de 50 M€, parmi cette enveloppe, notamment pour le renforcement des capacités d’ingénierie locale.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p114-t504 pages=114 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4042,10 +3904,8 @@ Une enveloppe de 350 M€ (350 M€ en AE et 88 M€ en CP en 2021) est prév
 
 ### ACTION 1,7 %
 
-### 08 – Soutien aux personnes précaires
-
 <!-- tableau id=p118-t178 pages=118 -->
-08 – Soutien aux personnes précaires
+- **Titre** : 08 – Soutien aux personnes précaires
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4053,10 +3913,8 @@ Une enveloppe de 350 M€ (350 M€ en AE et 88 M€ en CP en 2021) est prév
 | Crédits de paiement | 0 | 86 500 000 | 86 500 000 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p118-t306 pages=118 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

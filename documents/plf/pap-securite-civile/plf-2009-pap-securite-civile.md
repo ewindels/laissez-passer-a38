@@ -37,7 +37,6 @@ errata: []
 Version du 30/09/2008 à 17:20:02
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -130,7 +129,7 @@ Les reformes qui seront mises en œuvre sur la mission sur la période 2009-2011
 Avertissement
 
 <!-- tableau id=p009-t272 pages=9 -->
-La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
+- **Titre** : La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
 
 | Mission / Programme |  | PLF 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -243,10 +242,8 @@ L’expérience a montré le besoin de mettre en œuvre, dans des situations de 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2009 PROJET ANNUEL DE PERFORMANCES Programme n° 161 Intervention des services opérationnels 15 -->
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p015-t150 pages=15 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -274,10 +271,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t254 pages=16 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -288,10 +283,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Totaux |  | 127 565 180 | 84 676 259 | 49 739 480 | 261 980 919 | 445 173 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t434 pages=16 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -307,10 +300,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -321,10 +312,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Totaux |  | 119 479 000 | 423 229 091 | 20 310 000 | 563 018 091 | 1 076 136 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t434 pages=17 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -338,10 +327,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 18 -->
 <!-- entete-page: 18 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -368,10 +355,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p019-t342 pages=19 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p019-t342 pages=19 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -389,10 +375,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -478,7 +462,7 @@ Cet objectif répond à l’action 1, “ Participation à la lutte contre les f
 #### INDICATEUR 1.1 : Disponibilité opérationnelle de la flotte de la base d’avions de la sécurité civile par flottille durant la "saison feux"
 
 <!-- tableau id=p024-t337 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -495,7 +479,7 @@ Cet objectif, qui porte sur l’action 1 “ Participation à la lutte contre le
 #### INDICATEUR 2.1 : Coût total de l’heure de vol de la flotte de la BASC par flottille
 
 <!-- tableau id=p024-t718 pages=24-25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,7 +497,7 @@ Cet objectif, qui porte sur l’action 1 “ Participation à la lutte contre le
 Précisions méthodologiques : Le coût total comprend la maintenance, le carburant, le fonctionnement de la Base aérienne de la sécurité civile (BASC) et la rémunération des équipages et du personnel de soutien. La prise en compte de l’ensemble de ces éléments permet de se rapprocher de la notion de coût complet. Le tableau détaille le montant de ces quatre postes pour les années 2006 et 2007. Le coût total de l’heure de vol résulte de la moyenne de chaque poste de dépenses pondérée par le nombre d’heures de vol réalisées par chaque type de flottille.
 
 <!-- tableau id=p025-t267 pages=25 -->
-Maintenance Fonctionnement Carburant Equipage TOTAL
+- **Titre** : Maintenance Fonctionnement Carburant Equipage TOTAL
 
 |  | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,7 +510,7 @@ Maintenance Fonctionnement Carburant Equipage TOTAL
 <!-- /tableau -->
 
 <!-- tableau id=p025-t387 pages=25 -->
-Nombre d’heures de vol effectuées par l’ensemble de la flotte d’avions :
+- **Titre** : Nombre d’heures de vol effectuées par l’ensemble de la flotte d’avions :
 
 |  |  | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- |
@@ -544,7 +528,7 @@ Cet objectif répond à l’action 1 du programme, “ Participation à la lutte
 #### INDICATEUR 3.1 : Disponibilité des véhicules spécifiques de la lutte contre les feux de forêts des unités d’instruction et d’intervention de la sécurité civile durant la "saison feux"
 
 <!-- tableau id=p025-t680 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -563,7 +547,7 @@ Cet objectif répond à l’action 2 du programme, relative aux interventions sp
 #### INDICATEUR 4.1 : Pourcentage des effectifs en opérations ou disponibles pour intervention (moyens engagés et engageables)
 
 <!-- tableau id=p026-t374 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -577,7 +561,7 @@ Cet objectif répond à l’action 3 du programme, relative aux secours à perso
 #### INDICATEUR 5.1 : Taux de disponibilité de la flotte du groupement d’hélicoptères
 
 <!-- tableau id=p026-t747 pages=26-27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -593,7 +577,7 @@ Précisions méthodologiques : Disponibilité totale : nombre d'appareils de la 
 #### INDICATEUR 5.2 : Coût total de l’heure de vol de la flotte du groupement d’hélicoptères de la sécurité civile
 
 <!-- tableau id=p027-t287 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -603,7 +587,7 @@ Précisions méthodologiques : Disponibilité totale : nombre d'appareils de la 
 Précisions méthodologiques : Le coût total comprend la maintenance, le carburant, le fonctionnement des bases et du groupement d’hélicoptères, et la rémunération de l’équipage pour se rapprocher de la notion de coût complet. Le tableau ci-dessous présente les coûts détaillés par poste selon les nouvelles modalités de calcul pour 2007 et rétrospectivement pour 2006.
 
 <!-- tableau id=p027-t426 pages=27 -->
-Maintenance Fonctionnement Carburant Equipage Total
+- **Titre** : Maintenance Fonctionnement Carburant Equipage Total
 
 |  | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,7 +600,7 @@ Nombre d’heures de vol effectuées pour l’ensemble de la flotte d’hélicop
 #### INDICATEUR 5.3 : Coût total de la flotte GHSC / nombre de personnes secourues
 
 <!-- tableau id=p027-t586 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -637,7 +621,7 @@ Cet objectif répond à l’action 4 du programme, relative à la neutralisation
 #### INDICATEUR 6.1 : Délai moyen de satisfaction des demandes d’interventions sur engins de guerre (explosion ordonance disposal ou EOD)
 
 <!-- tableau id=p028-t447 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -649,7 +633,7 @@ Précisions méthodologiques : L’indicateur prend en compte la moyenne des dé
 #### INDICATEUR 6.2 : Délai moyen d’intervention sur colis piégé
 
 <!-- tableau id=p028-t649 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -669,10 +653,8 @@ Le service ne maîtrisant pas ce type d’intervention, il n’y a pas de levier
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p030-t221 pages=30 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -683,10 +665,8 @@ Le service ne maîtrisant pas ce type d’intervention, il n’y a pas de levier
 | Totaux |  | 127 565 180 | 134 415 739 | 261 980 919 | 127 565 180 | 114 384 259 | 241 949 439 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p030-t429 pages=30 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -716,7 +696,7 @@ Le programme “ Intervention des services opérationnels ” comprend 2 103 ETP
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 31 -->
 
 <!-- tableau id=p031-t159 pages=31 -->
-Le coût moyen d’un emploi par catégorie d’emplois, hors CAS pension et avec CAS pension, est le suivant :
+- **Titre** : Le coût moyen d’un emploi par catégorie d’emplois, hors CAS pension et avec CAS pension, est le suivant :
 
 | Catégories d’emplois | Coût moyen hors CAS pension (cat.21 et 22) | Coût moyen avec CAS pension estimé (cat. 21 et 22) |
 | --- | --- | --- |
@@ -736,10 +716,8 @@ Indépendamment des transferts, 212 sorties sont prévues en 2009, qui se décom
 
 Le GVT positif (ou effet de carrière) est estimé à 1,5% en 2009, ce qui représente une progression de la masse salariale, hors CAS pensions, de 0,74M€. Le GVT positif correspond au différentiel de la masse indiciaire des effectifs présents sur 2 années consécutives. Il s’exprime en pourcentage. Le GVT négatif (ou effet de noria) représente une économie de masse salariale de 0,04M€. Le GVT solde est de 0,7M€.
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p031-t623 pages=31 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -867,10 +845,8 @@ Le groupement des moyens aériens acquitte des redevances de route auprès de l�
 <!-- p. 36 -->
 <!-- entete-page: 36 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t170 pages=36 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -921,10 +897,8 @@ non couverts par des paiements au 31/12/2007
 <!-- p. 37 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 37 -->
 
-#### Prévision du solde des engagements non couverts par des CP au 31/12/2009
-
 <!-- tableau id=p037-t156 pages=37 -->
-Prévision du solde des engagements non couverts par des CP au 31/12/2009
+- **Titre** : Prévision du solde des engagements non couverts par des CP au 31/12/2009
 
 |  |  |
 | --- | --- |
@@ -939,10 +913,8 @@ Prévision du solde des engagements non couverts par des CP au 31/12/2009
 | Total | 104 918 267 |
 <!-- /tableau -->
 
-#### Estimation des CP 2010 sur engagements non couverts au 31/12/2009
-
 <!-- tableau id=p037-t311 pages=37 -->
-Estimation des CP 2010 sur engagements non couverts au 31/12/2009
+- **Titre** : Estimation des CP 2010 sur engagements non couverts au 31/12/2009
 
 |  |  |
 | --- | --- |
@@ -955,10 +927,8 @@ Estimation des CP 2010 sur engagements non couverts au 31/12/2009
 | Total | 57 027 351 |
 <!-- /tableau -->
 
-#### Estimation des CP 2011 sur engagements non couverts au 31/12/2009
-
 <!-- tableau id=p037-t454 pages=37 -->
-Estimation des CP 2011 sur engagements non couverts au 31/12/2009
+- **Titre** : Estimation des CP 2011 sur engagements non couverts au 31/12/2009
 
 |  |  |
 | --- | --- |
@@ -967,10 +937,8 @@ Estimation des CP 2011 sur engagements non couverts au 31/12/2009
 | Total | 10 648 435 |
 <!-- /tableau -->
 
-#### Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009
-
 <!-- tableau id=p037-t544 pages=37 -->
-Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009
+- **Titre** : Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009
 
 |  |  |
 | --- | --- |
@@ -985,10 +953,8 @@ Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les en
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Participation de l’État à la lutte contre les feux de forêts
-
 <!-- tableau id=p038-t207 pages=38 -->
-ACTION n° 01 : Participation de l’État à la lutte contre les feux de forêts
+- **Titre** : ACTION n° 01 : Participation de l’État à la lutte contre les feux de forêts
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1000,10 +966,8 @@ ACTION n° 01 : Participation de l’État à la lutte contre les feux de forêt
 
 Les activités qui contribuent à l’action 1 "Participation de l’État à la lutte contre les feux de forêts" représentent 948 ETPT. Elles sont prises en charge par le personnel de la base d’avions de la sécurité civile, soit 112 personnels techniques, 16 ouvriers d’État et 2 personnels administratifs, ainsi que par 60 % de l’effectif total des formations militaires de la sécurité civile en poste dans les unités et à l’état-major, soit 818 ETPT de militaires, en proportion de la part de la lutte contre les feux de forêts dans leurs missions. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p038-t463 pages=38 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1039,10 +1003,8 @@ De nouveaux marchés de maintenance des avions de la sécurité civile entrent e
 
 Le montant du besoin s’établit à 3,868 M€, calculé sur la base d’un prix du litre de carburant de 0,71 €, d’une consommation moyenne de 675 litres par heure de vol, et d’une prévision de réalisation d’environ 8 100 heures de vol. Le coût du carburant à l’heure de vol est de 479 €.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p039-t552 pages=39 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1079,10 +1041,8 @@ Un programme de renouvellement des matériels spécifiques de lutte contre les f
 
 Sont rattachés à cette action 545 ETPT de militaires, soit 40 % de l’effectif des formations militaires de la sécurité civile en poste dans les unités et à l’état-major. Ce chiffre correspond à la part des interventions spécialisées sur les autres catastrophes naturelles et technologiques dans leurs missions. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t620 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1094,10 +1054,8 @@ Les crédits de fonctionnement de l'action 2 couvrent d’une part le fonctionne
 <!-- p. 41 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 41 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p041-t154 pages=41 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1132,10 +1090,8 @@ Les 299 ETPT de l’action 3 correspondent aux personnels du groupement d'hélic
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t180 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1160,10 +1116,8 @@ Le groupement d’hélicoptères possède la capacité technique pour assurer l�
 
 Le montant des crédits inscrits s’établit à 3,281 M€, calculé sur la base d’un prix du litre de carburant de 0,71 € correspondant au prix moyen constaté sur les six derniers mois de l’année 2007, d’une consommation moyenne de 265 litres par heure de vol, et d’une prévision de réalisation de 17 440 heures de vol. Le coût du carburant à l’heure de vol est de 188 €.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p042-t747 pages=42 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1211,10 +1165,8 @@ La redéfinition du format des forces armées outre-mer préconisée par le Livr
 
 Sont compris dans cette action les personnels des 20 centres et 6 antennes de déminage, soit 311 ETPT. Ces effectifs se composent de 12 personnels techniques, 2 ouvriers d’État, 82 personnels relevant de la catégorie des hauts fonctionnaires, corps de conception et de direction et corps de commandement de la police nationale, 213 personnels du corps d’encadrement et d’application de la police nationale et 2 personnels administratifs. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p044-t298 pages=44 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1223,10 +1175,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses de fonctionnement courant des services de déminage, chiffrées à 3,57 M€, sont déterminées par leurs effectifs, soit 311 ETPT, valorisés par les coûts moyens par agent constatés en 2008, soit 11 479 €. Sur la base du nombre d’interventions sur engins de guerre (13 444) et sur colis suspects (3 648) réalisées en 2007, représentant un total de 17 092 interventions, le coût de fonctionnement rapporté à une intervention ressort à 209 €.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p044-t465 pages=44 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1326,10 +1276,8 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- p. 47 -->
 <!-- entete-page: PLF 2009 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 47 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p047-t171 pages=47 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1461,10 +1409,8 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t254 pages=54 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,10 +1420,8 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 | Totaux |  | 23 766 248 | 22 143 982 | 18 445 000 | 119 991 378 | 2 468 548 | 186 815 156 | 1 088 621 |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t416 pages=54 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1492,10 +1436,8 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 
 #### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t255 pages=55 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,10 +1447,8 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 | Totaux |  | 24 640 000 | 19 611 076 | 246 855 | 118 861 895 | 2 468 548 | 165 828 374 | 1 320 000 |
 <!-- /tableau -->
 
-#### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p055-t417 pages=55 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1521,10 +1461,8 @@ Confirmant le rôle des collectivités territoriales dans le dispositif national
 <!-- p. 56 -->
 <!-- entete-page: 56 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p056-t237 pages=56 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1558,10 +1496,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p057-t342 pages=57 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p057-t342 pages=57 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -1579,10 +1516,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p058-t236 pages=58 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1687,7 +1622,7 @@ Cet objectif répond à l’action 1, préparation et gestion des crises, du pro
 #### INDICATEUR 1.1 : Indices de mobilisation des colonnes de renforts prévisionnelles et curatives
 
 <!-- tableau id=p062-t486 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1712,7 +1647,7 @@ Précisions méthodologiques : Numérateur : cumul des jours d’engagement des 
 #### INDICATEUR 1.2 : Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatique pendant la campagne "saison feux"
 
 <!-- tableau id=p063-t156 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1748,7 +1683,7 @@ Le renforcement de la sécurité des sapeurs-pompiers en intervention constitue 
 #### INDICATEUR 2.1 : Accidentologie des sapeurs-pompiers en service commandé
 
 <!-- tableau id=p064-t255 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1762,7 +1697,7 @@ lors d’accident de circulation d’un véhicule de secours en allant et en rev
 #### INDICATEUR 2.2 : Attrait des formations proposées par l’Ecole nationale supérieure des officiers de sapeurs-pompiers
 
 <!-- tableau id=p064-t502 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1781,7 +1716,7 @@ L’indicateur n°1 permet de suivre la progression de l’arrivée des SDIS sur
 #### INDICATEUR 3.1 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
 <!-- tableau id=p065-t192 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,10 +1730,8 @@ Précisions méthodologiques : Numérateur : nombre de sapeurs-pompiers exploita
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p066-t221 pages=66 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1808,10 +1741,8 @@ Précisions méthodologiques : Numérateur : nombre de sapeurs-pompiers exploita
 | Totaux |  | 23 766 248 | 163 048 908 | 186 815 156 | 23 766 248 | 155 839 357 | 179 605 605 |
 <!-- /tableau -->
 
-#### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p066-t400 pages=66 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1841,7 +1772,7 @@ Le programme “ Coordination des moyens de secours ” compte 414 ETPT, soit un
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 67 -->
 
 <!-- tableau id=p067-t143 pages=67 -->
-Le coût moyen d’un emploi par catégorie d’emplois, hors CAS pension et avec CAS pension, est le suivant :
+- **Titre** : Le coût moyen d’un emploi par catégorie d’emplois, hors CAS pension et avec CAS pension, est le suivant :
 
 | Catégorie d’emplois | Coût moyen hors CAS pension (cat.21 et 22) | Coût moyen avec CAS pension estimé (cat.21 et 22) |
 | --- | --- | --- |
@@ -1871,10 +1802,8 @@ Indépendamment du transfert de 27 ETPT vers le programme 216  “ Conduite et p
 
 Le GVT positif (ou effet de carrière) est estimé à 1,2% en 2009, ce qui représente une progression de la masse salariale, hors CAS pensions, de 0,11M€. Le GVT positif correspond au différentiel de la masse indiciaire des effectifs présents sur 2 années consécutives. Il s’exprime en pourcentage. Le GVT négatif (ou effet de noria) représente une économie de la masse salariale de 0,02M€. Le GVT solde est de 0,09M€.
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p067-t607 pages=67 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1956,10 +1885,8 @@ Le programme "Coordination des moyens de secours" regroupe les dépenses de pers
 <!-- p. 71 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 71 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p071-t173 pages=71 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1975,7 +1902,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 13 205 220 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 60 329 023 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. CP 2009 demandés sur AE antérieures à 2009
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. CP 2009 demandés sur AE antérieures à 2009
 <!-- /tableau -->
 
 <!-- tableau id=p071-t678 pages=71 -->
@@ -2041,10 +1968,8 @@ Prévision du solde des engagements non couverts par des CP au 31/12/2009 Estima
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Préparation et gestion des crises
-
 <!-- tableau id=p073-t207 pages=73 -->
-ACTION n° 01 : Préparation et gestion des crises
+- **Titre** : ACTION n° 01 : Préparation et gestion des crises
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2056,10 +1981,8 @@ ACTION n° 01 : Préparation et gestion des crises
 
 136 ETPT sont rattachés à l’action 1 “ Préparation et gestion des crises ”, soit 32,85 % des effectifs du programme. Ils sont ventilés de la manière suivante : 22 personnels administratifs, 5 personnels techniques, 1 personnel du corps d’encadrement et d’application et 108 militaires. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p073-t437 pages=73 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2089,10 +2012,8 @@ En 2009, 0,085 M€ sont dédiés au renouvellement et à l’acquisition de pet
 
 Soutien logistique (0,273 M€ en AE = CP) 0,273 M€  sont inscrits en AE et en CP pour couvrir des dépenses de soutien logistique aux services qui travaillent sur l’action. Ces crédits comprennent notamment 0,190 M€ destinés aux dépenses de téléphonie opérationnelle. Le solde, soit 0,083 M€, correspond aux crédits de logistique opérationnelle du COGIC (notamment les traductions, la cartographie et les crédits d’alimentation des personnels mobilisés en temps de crise).
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p074-t229 pages=74 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2109,10 +2030,8 @@ En cas de survenance d’un attentat terroriste mettant en œuvre des substances
 
 La réserve nationale est constituée de matériels destinés au secours et à la protection des populations. Il s'agit de matériels livrables à tout instant en tous points du territoire. Les trois établissements de soutien opérationnel et logistique disposent à cette fin de 17 000 m3 de capacité de stockage. Les crédits 2009, soit 0,425 M€ en AE et 0,175 M€ en CP, sont destinés à l’acquisition de 3 groupes électrogènes d’une puissance de 250 KVA et à l’amélioration des capacités de traitement d’une CELTE (cellule de traitement de l’eau) pour mieux filtrer les hydrocarbures et produire une eau de qualité médicale grâce à la technologie d'ultrafiltration.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t699 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2164,10 +2083,8 @@ L’État participe par la voie de transferts à diverses actions de prévention
 
 L’action 2 “ Coordination des acteurs de la sécurité civile ” compte 30 ETPT, soit 7,25 % des effectifs du programme, qui constituent la sous-direction des sapeurs-pompiers et des acteurs du secours (SDSPAS) : 26 personnels administratifs, dont 15 contractuels relevant de l’article 34 de la loi du 12 avril 2000 et un contractuel de la police nationale ; 2 personnels techniques 2 ouvriers d’État. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t560 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2184,10 +2101,8 @@ Le montant de la subvention de fonctionnement 2009 s’élève à 4, 47 M€. Il
 <!-- p. 77 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 77 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p077-t154 pages=77 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2196,10 +2111,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement de l’action 2 “ Coordination des acteurs de la sécurité civile ” sont entièrement consacrés au projet ANTARES, présenté dans la partie relative aux grands projets.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t266 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2245,10 +2158,8 @@ La brigade de sapeurs-pompiers de Paris (BSPP) est une unité militaire de l’a
 
 Les dépenses de fonctionnement du service technique d’inspection des installations classées (S.T.I.I.C.) et du service interdépartemental de la protection civile (S.I.P.C.) de la préfecture de police sont remboursées par l'État à la ville de Paris sur la base de 40 % de la charge nette du service, les rémunérations des personnels d’État du S.I.P.C étant remboursées à 100 %. Le montant de cette dépense est de 2, 576 M €. Subvention à des associations et organismes concourant à la mission de sécurité civile (0,227 M€ en AE = CP) Des subventions sont versées notamment à l’œuvre des pupilles des sapeurs-pompiers, à la société nationale de secours en mer et à la fédération nationale de protection civile. Leur montant total s’établit à 0,23 M€ en 2009.
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p078-t600 pages=78 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2271,10 +2182,8 @@ Le montant des crédits inscrits en dotation en fonds propres, soit 2,468 M€ e
 
 L’action 3 “ Soutien à la politique de sécurité civile ” compte 248 ETPT (soit 59,9 % des ETPT du programme), en fonction à Asnières, dans les locaux de la direction de la défense et de la sécurité civiles, ainsi que dans les établissements de soutien opérationnel et logistique. Ces effectifs se répartissent en 83 personnels administratifs, 67 personnels techniques, 94 ouvriers d’État, 3 personnels relevant de la catégorie “ hauts fonctionnaires, corps de conception et de direction, corps de commandement ” de la police nationale et 1 agents du corps d’encadrement et d’application de la police. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p079-t312 pages=79 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2308,10 +2217,8 @@ Ces mises à disposition donnent lieu à remboursement sur la base de convention
 
 Ce poste correspond aux dépenses de fonctionnement liées à la maintenance et au support des réseaux locaux de la DSC (câblage et éléments actifs). Le coût de ces prestations est estimé en 2008 à 0,183 M€, soit 160 € par poste avec un parc de 1 150 postes. Loyers budgétaires (0,07 M€ en AE et en CP) 0,07 M€ sont consacrés aux loyers versés au titre des immeubles domaniaux hébergeant majoritairement des bureaux. Sont ainsi concernés à la sécurité civile les locaux de l’ESOL sud à Marseille et de l’ESOL Nord à Méry-sur-Oise.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p080-t402 pages=80 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2322,10 +2229,8 @@ Les crédits d’investissement de l’action 3 relative au soutien à la politi
 
 0,55 M€ financeront l’acquisition  sur 3 ans de 3 véhicules légers tout terrain (VLTT) à 40.000 € par unité (1 VLTT par ESOL) et de 3 poids lourds logistiques à 0,11 M€ par unité (1 PLL par ESOL) et sur 2 ans de 2 camions "atelier" servant au dépannage des véhicules d’intervention des services opérationnels (déminage et formations militaires de la sécurité civile) à 0,05 M€ par unité (1 camion pour les ESOL Nord et Sud).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t593 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2339,10 +2244,8 @@ DÉPENSES D’INTERVENTION
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p081-t221 pages=81 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2361,7 +2264,7 @@ En 2009, le montant de la subvention versée par l’Etat s’élève au total �
 Avertissement
 
 <!-- tableau id=p081-t490 pages=81 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2372,7 +2275,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 124 | 122 |
 | dont hors plafond d'emplois opérateurs |  |  |  |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. La réduction des emplois de l’ENSOSP rémunérés par le programme “ Coordination des moyens de secours ” est due à la prise en charge directe par l’école de 2 agents intervenue en 2008.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. La réduction des emplois de l’ENSOSP rémunérés par le programme “ Coordination des moyens de secours ” est due à la prise en charge directe par l’école de 2 agents intervenue en 2008.
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -2380,10 +2283,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 #### EMPLOIS DES OPÉRATEURS
 
-#### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p082-t165 pages=82 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2404,10 +2305,9 @@ EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 L’École Nationale des Officiers de Sapeurs-Pompiers (ENSOSP) a été instituée par le décret n°2004-502 du 07 juin 2004. Les missions assignées à l’ENSOSP (Établissement public national à caractère administratif placé sous la tutelle du ministère chargé de la sécurité civile) lui confèrent un rôle d’école d’application comparable aux autres écoles de formation de cadres de la fonction publique et d’animateur du réseau des écoles de sapeurs-pompiers, ainsi qu’un rôle premier dans l’organisation de formations en matière d’incendie et de secours à l’intention des acteurs que les sapeurs-pompiers. L’établissement, sous la tutelle de l’État, garant de la cohérence de la sécurité civile au plan national, est chargé de la diffusion des règles d’emploi des sapeurs-pompiers afin d’assurer l’unité de doctrine et de commandement. Dans le cadre de la valorisation de son savoir-faire, l’accent est mis sur le rôle de l’ENSOSP en matière d’études et de recherche dans les domaines relevant du champ de compétence des services d’incendies et de secours, ainsi que sur sa vocation internationale et notamment européenne.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p083-t409 pages=83 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p083-t409 pages=83 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2429,7 +2329,7 @@ La subvention attribuée par l’État permet de réaliser des actions de format
 #### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p084-t155 pages=84 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2446,7 +2346,7 @@ Compte de résultat (En milliers d’euros)
 Outre la subvention versée par l’État pour financer le fonctionnement général de l’école, les recettes de l’ENSOSP se composent de subventions de la part du CNFPT et de collectivités territoriales mais également de ressources propres essentiellement issus de la tarification de journées de formation auprès des services départementaux d’incendie et de secours. En 2007, l’ENSOSP a organisé 54 484 journées stagiaires ; elle en prévoit 70 000 au titre de 2008 et 80 000 au titre de 2009.
 
 <!-- tableau id=p084-t395 pages=84 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2458,10 +2358,8 @@ Tableau de financement abrégé (En milliers d’euros)
 | Apport au fonds de roulement | 8 009 |  | Prélèvement sur le fonds de roulement |  | 7 160 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p084-t554 pages=84 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2472,7 +2370,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | dont emplois rémunérés par l'État par le programme | 4 | 2 | 2 |
 | dont emplois rémunérés par d'autres collectivités ou organismes |  | 78 | 99 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Le plafond des emplois rémunérés par l’ENSOSP autorisé au titre de l’année 2009 est de 122 ETPT. Ceux ci concernent essentiellement des fonctionnaires de l’État et des collectivités territoriales affectés ou détachés auprès de l’ENSOSP, et directement rémunérés par celui-ci, ainsi que des agents contractuels. Les autres emplois sont occupés par des agents rémunérés par d’autres collectivités faisant l’objet d’une convention de mise à disposition auprès de l’ENSOSP. Il s’agit de :
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. Le plafond des emplois rémunérés par l’ENSOSP autorisé au titre de l’année 2009 est de 122 ETPT. Ceux ci concernent essentiellement des fonctionnaires de l’État et des collectivités territoriales affectés ou détachés auprès de l’ENSOSP, et directement rémunérés par celui-ci, ainsi que des agents contractuels. Les autres emplois sont occupés par des agents rémunérés par d’autres collectivités faisant l’objet d’une convention de mise à disposition auprès de l’ENSOSP. Il s’agit de :
 <!-- /tableau -->
 
 - sapeurs pompiers professionnels des services départementaux d’incendie et de secours
@@ -2558,10 +2456,8 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- p. 87 -->
 <!-- entete-page: PLF 2009 Coordination des moyens de secours ANALYSE DES COÛTS Programme n° 128 87 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p087-t171 pages=87 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

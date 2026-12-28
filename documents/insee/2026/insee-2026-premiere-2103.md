@@ -68,31 +68,29 @@ Au sein des communes rurales, seulement 6 % de la surface est artificialisée. 
 
 En moyenne, plus de la moitié (56 %) de la superficie des grands centres urbains est artificialisée, contre 29 % dans les centres urbains intermédiaires. Ces moyennes masquent néanmoins de nombreux écarts, qui peuvent refléter les caractéristiques géographiques des territoires. Ainsi des communes très denses mais avec un large massif forestier, comme Saint-Louis à La Réunion, Allauch près de Marseille, ou encore Aigremont dans les Yvelines, ont des taux de surfaces artificialisées beaucoup plus faibles (près de 18 %). Les autres communes urbaines se divisent en deux catégories de même niveau de densité (ceintures urbaines et petites villes), selon qu’elles sont proches ou pas des centres urbains [Beck et al., 2023]. L’artificialisation des communes des ceintures urbaines a été une réponse à la demande de foncier pour le développement économique et résidentiel des pôles urbains. Elles illustrent ainsi une forme d’étalement urbain avec, en moyenne, 21 % de leur superficie artificialisée, contre 16 % dans les communes classées comme petites villes, plus éloignées des pôles urbains. Cet écart s’observe de manière générale, mais aussi à
 
-# 2. Population et surfaces selon la densité communale en 2021
-
 <!-- tableau id=p002-t400 pages=2 -->
-\2. Population et surfaces selon la densité communale en 2021
+- **Titre** : 2. Population et surfaces selon la densité communale en 2021
 
 | Niveaux de densité Grands centres urbains Centres urbains intermédiaires Petites villes Ceintures urbaines Communes urbaines | Communes (en %) 2,0 1,8 2,7 5,7 12,2 | Surface (en %) 1,7 2,8 3,5 4,0 12,0 | Surface artificialisée (en %) 10,6 9,3 6,6 9,9 36,4 | Taux de surfaces Population artificialisées (en %) (en %) 55,7 37,2 28,6 14,2 16,3 6,2 21,3 10,2 26,2 67,8 | Taux de surfaces Population artificialisées (en %) (en %) 55,7 37,2 28,6 14,2 16,3 6,2 21,3 10,2 26,2 67,8 | Surfaces artificialisées par habitant (en m²) 204 467 768 689 384 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Bourgs ruraux Rural à habitat dispersé Rural à habitat très dispersé Communes rurales France hors Guyane | 14,5 52,5 20,8 87,8 100,0 | 18,7 47,0 22,3 88,0 100,0 | 21,8 32,1 9,7 63,6 100,0 | 10,1 5,9 3,8 6,3 8,7 | 15,1 14,7 2,4 32,2 100,0 | 1 033 1 559 2 830 1 409 714 |
-<!-- /tableau -->
 
-Lecture : Les grands centres urbains représentent 37,2 % de la population, 2,0 % des communes et 1,7 % de la surface en France hors Guyane. Avec un taux d’artificialisation de 55,7 %, ils représentent 10,6 % de la surface artificialisée totale, soit 204 m² de surface artificialisée par habitant. Champ : France hors Guyane. Sources : Insee, Recensement de la population 2021 ; IGN, référentiel OCS GE.
+- **Lecture** : Les grands centres urbains représentent 37,2 % de la population, 2,0 % des communes et 1,7 % de la surface en France hors Guyane. Avec un taux d’artificialisation de 55,7 %, ils représentent 10,6 % de la surface artificialisée totale, soit 204 m² de surface artificialisée par habitant. Champ : France hors Guyane. Sources : Insee, Recensement de la population 2021 ; IGN, référentiel OCS GE.
+<!-- /tableau -->
 
 # 3. Part des différentes catégories de surfaces artificialisées selon la densité des communes en 2021
 
 <!-- tableau id=p002-t602 pages=2 -->
-en %
+- **Titre** : en %
 
 | Niveaux de densité | Sols imperméables en raison › du bâti | Sols imperméables en raison › d’un revêtement › à usage routier | Sols imperméables en raison › d’un revêtement › pour d’autres usages | Sols imperméables en raison › Ensemble | Sols perméables › sans végétation | Sols perméables › en végétation | Sols perméables › réaffectés | Sols perméables › Ensemble | Surfaces artificialisées |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Grands centres urbains 32,7 16,5 13,3 62,5 4,7 30,5 2,3 37,5 100,0 Centres urbains intermédiaires 26,9 15,9 11,0 53,8 5,2 39,3 1,7 46,2 100,0 Petites villes 23,0 16,7 7,8 47,5 5,2 45,7 1,6 52,5 100,0 Ceintures urbaines 22,7 16,1 8,3 47,1 4,6 46,7 1,6 52,9 100,0 Communes urbaines 26,7 16,3 10,3 53,3 4,9 39,9 1,9 46,7 100,0 |  |  |  |  |  |  |  |  |  |
 | Bourgs ruraux 19,9 19,2 5,9 45,0 5,7 48,0 1,3 55,0 100,0 Rural à habitat dispersé 16,7 22,6 3,3 42,6 5,8 50,4 1,2 57,4 100,0 Rural à habitat très dispersé 15,6 30,5 1,5 47,6 6,1 45,5 0,8 52,4 100,0 Communes rurales 17,6 22,6 3,9 44,1 5,8 48,9 1,2 55,9 100,0 |  |  |  |  |  |  |  |  |  |
 | France hors Guyane et Mayotte | 20,9 | 20,3 | 6,3 | 47,5 | 5,5 | 45,6 | 1,4 | 52,5 | 100,0 |
-<!-- /tableau -->
 
-Note : L’usage routier correspond aux routes et aux infrastructures associées (parkings, aires de repos, etc.). Les sols perméables sans végétation sont des terrains stabilisés et compactés, recouverts de matériaux minéraux (voies ferrées, chemins, carrières, chantiers, etc.). Les sols réaffectés correspondent à des sols non artificialisés définis comme étant artificialisés dans le cadre des adaptations précisées par décrets   encadré. Lecture : En 2021, 32,7 % des sols artificialisés des grands centres urbains sont imperméables en raison du bâti. Champ : France hors Guyane et Mayotte. Sources : Insee ; IGN, référentiel OCS GE.
+- **Note** : L’usage routier correspond aux routes et aux infrastructures associées (parkings, aires de repos, etc.). Les sols perméables sans végétation sont des terrains stabilisés et compactés, recouverts de matériaux minéraux (voies ferrées, chemins, carrières, chantiers, etc.). Les sols réaffectés correspondent à des sols non artificialisés définis comme étant artificialisés dans le cadre des adaptations précisées par décrets encadré. Lecture : En 2021, 32,7 % des sols artificialisés des grands centres urbains sont imperméables en raison du bâti. Champ : France hors Guyane et Mayotte. Sources : Insee ; IGN, référentiel OCS GE.
+<!-- /tableau -->
 
 Insee Première l n° 2103 l Mai 2026 végétation (jardins) augmente dans les communes moins denses, où il est plus fréquent de disposer d’espaces verts près des logements ou des entreprises, hormis dans le rural à habitat très dispersé. Dans ces communes très peu artificialisées (moins de 4 %), où il existe une forte présence de champs, les routes représentent plus de 30 % des surfaces artificialisées (10 points de plus qu’au niveau national).
 

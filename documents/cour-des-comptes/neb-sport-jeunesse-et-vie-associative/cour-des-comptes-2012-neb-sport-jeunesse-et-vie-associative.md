@@ -151,10 +151,8 @@ Des modifications de périmètre ont été introduites et ne concernent que le p
 
 ##### 1 - La synthèse de l’exécution en AE/CP
 
-###### Tableau n° 1 : exécution des crédits de la mission en AE et en CP en 2012 (en M€)
-
 <!-- tableau id=p008-t313 pages=8 -->
-Tableau n° 1 : exécution des crédits de la mission en AE et en CP en 2012 (en M€)
+- **Titre** : Tableau n° 1 : exécution des crédits de la mission en AE et en CP en 2012 (en M€)
 
 | Autorisations d'engagement (AE) en M€ | programme 163 | programme 219 | Mission sport jeunesse et vie associative |
 | --- | --- | --- | --- |
@@ -180,10 +178,8 @@ L’essentiel des fonds de concours provient du CNDS. Les autres fonds de concou
 
 Aux crédits ouverts en LFI se sont ajoutés 11,3 M€ AE et 6,3 M€ en CP de reports sur le programme 219 relatifs à des opérations d'investissement affectées non engagées au 31 décembre 2011.
 
-###### Tableau n°2 – Programmation et exécution des crédits en 2012 - Autorisations d'engagements en M€
-
 <!-- tableau id=p009-t392 pages=9 -->
-Tableau n°2 – Programmation et exécution des crédits en 2012 - Autorisations d'engagements en M€
+- **Titre** : Tableau n°2 – Programmation et exécution des crédits en 2012 - Autorisations d'engagements en M€
 
 | Autorisations d'engagements |  | programme |  | programme |  | Mission sport |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -201,17 +197,15 @@ Tableau n°2 – Programmation et exécution des crédits en 2012 - Autorisation
 |  |  | 0,002 |  | 21,71 |  | 21,71 |
 | Total des crédits disponibles |  | 213,36 |  | 268,69 |  | 482,05 |
 | Crédits consommés |  | 198,05 |  | 260,66 |  | 458,72 |
-<!-- /tableau -->
 
-Source : direction des affaires financières, informatiques, immobilières et des services (DAFIIS).
+- **Source** : direction des affaires financières, informatiques, immobilières et des services (DAFIIS).
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### Tableau n°3 - Programmation et exécution des crédits en 2012 - Crédits de paiement en M€
-
 <!-- tableau id=p010-t193 pages=10 -->
-Tableau n°3 - Programmation et exécution des crédits en 2012 - Crédits de paiement en M€
+- **Titre** : Tableau n°3 - Programmation et exécution des crédits en 2012 - Crédits de paiement en M€
 
 | Crédits de paiement | programme 163 | programme | Mission sport |
 | --- | --- | --- | --- |
@@ -228,9 +222,9 @@ Tableau n°3 - Programmation et exécution des crédits en 2012 - Crédits de pa
 | Fonds de concours et att. produits | 0 ,002 | 21,93 | 21,93 |
 | Total des crédits disponibles | 214,95 | 266,62 | 481, 58 |
 | Crédits consommés | 199,00 | 265,36 | 464,37 |
-<!-- /tableau -->
 
-Source : direction des affaires financières, informatiques, immobilières et des services (DAFIIS).
+- **Source** : direction des affaires financières, informatiques, immobilières et des services (DAFIIS).
+<!-- /tableau -->
 
 ##### 2 - Les changements de périmètre de la mission
 
@@ -514,10 +508,8 @@ Le tableau n°7 ci-après donne l’évolution des dépenses de fonctionnement d
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n°7 - Evolution des dépenses de fonctionnement depuis la LFI 2010 (en M€)
-
 <!-- tableau id=p024-t193 pages=24 -->
-Tableau n°7 - Evolution des dépenses de fonctionnement depuis la LFI 2010 (en M€)
+- **Titre** : Tableau n°7 - Evolution des dépenses de fonctionnement depuis la LFI 2010 (en M€)
 
 |  | LFI 2010 | Exec. 2010 | LFI 2011 | Exec. 2011 | LFI 2012 | Exec. 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,15 +518,15 @@ Tableau n°7 - Evolution des dépenses de fonctionnement depuis la LFI 2010 (en 
 <!-- /tableau -->
 
 <!-- tableau id=p024-t317 pages=24 -->
-Source : direction des affaires financières, informatiques, immobilières et des services DAFIIS
+- **Titre** : Source : direction des affaires financières, informatiques, immobilières et des services DAFIIS
 
 | Elément pris en compte pour une reconstitution de l’année 2010 (LFI et exécution) au périmètre 2013 : | Elément pris en compte pour une reconstitution de l’année 2010 (LFI et exécution) au périmètre 2013 : | Elément pris en compte pour une reconstitution de l’année 2010 (LFI et exécution) au périmètre 2013 : |
 | --- | --- | --- |
 | Déduction des lignes budgétaires de la |  |  |
 | catégorie 31 du programme soutien 210, fusionné avec le programme soutien 124 (mission Solidarité) à partir de 2011. | -46,88 | -6,91 |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->
 
 Les « dépenses de fonctionnement autres que celles de personnels » (catégorie 31) sont peu élevées par rapport au total des dépenses de la mission Sport, jeunesse et vie associative. En 2012, elles représentent, en effet, 18,06 M€ sur un total de dépenses de 464,4 M€, soit 3,9 % des crédits consommés. Les crédits de la mission sont majoritairement constitués des dépenses d’intervention (dont, notamment, le soutien aux fédérations sportives), qui représentent 49 % des crédits consommés en 2012.
 
@@ -596,19 +588,17 @@ Le tableau n°10 ci-après retrace les dépenses d'investissement de la mission 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n°10 : dépenses d’investissement de la mission sport, jeunesse et vie associative (en €)
-
 <!-- tableau id=p028-t205 pages=28 -->
-Tableau n°10 : dépenses d’investissement de la mission sport, jeunesse et vie associative (en €)
+- **Titre** : Tableau n°10 : dépenses d’investissement de la mission sport, jeunesse et vie associative (en €)
 
 |  | LFI 2012 › AE | LFI 2012 › CP | Réalisation › AE | Réalisation › CP |
 | --- | --- | --- | --- | --- |
 | programme 163 | 0 | 0 | 0 | 0 |
 | programme 219 | 22 482 234 | 22 392 203 | 11 493 504 | 22 705 215 |
 | Total | 22 482 234 | 22 392 203 | 11 493 504 | 22 705 215 |
-<!-- /tableau -->
 
-Source : LFI 2012 (PLF 2013) – exécution (chorus – extraction du 29/01/2013).
+- **Source** : LFI 2012 (PLF 2013) – exécution (chorus – extraction du 29/01/2013).
+<!-- /tableau -->
 
 Les dépenses d’investissement du programme 219 – Sport concernent la rénovation de la zone sud de l’INSEP réalisée sous maîtrise d’ouvrage de l’Etat et les opérations de modernisation des CREPS et des écoles nationales.
 
@@ -623,18 +613,16 @@ Le tableau n°11 retrace les restes à payer sur investissements (autorisations 
 <!-- p. 29 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 29 -->
 
-###### Tableau n°11 - Restes à payer sur investissements (AE, en €)
-
 <!-- tableau id=p029-t187 pages=29 -->
-Tableau  n°11  - Restes à payer sur investissements (AE, en €)
+- **Titre** : Tableau  n°11  - Restes à payer sur investissements (AE, en €)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 et au-delà | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 | programme 163 | 0 | 0 | 0 | 0 | 0 | 0 |
 | programme 219 | 14 839 097 | 10 178 186 | 1 473 345 | 1 539 734 | 45 738 962 | 73 769 324 |
-<!-- /tableau -->
 
-Source : direction des affaires financières, informatiques, immobilières et des services (DAFIIS).
+- **Source** : direction des affaires financières, informatiques, immobilières et des services (DAFIIS).
+<!-- /tableau -->
 
 ### E - Les dépenses fiscales
 
@@ -642,10 +630,8 @@ L’importance des dépenses fiscales et leur disproportion par rapport au budge
 
 Non seulement l’exercice 2012 ne déroge pas à cette règle, mais la disproportion s’amplifie, dans la mesure où les dépenses fiscales auront progressé de 562 M€ sur trois ans. Le coût total des dépenses fiscales s’élevait à 1 668 M€ en 2010, et est estimé à 2 230 M€ en 2012, soit une hausse de 33,7 % en trois ans. Les augmentations portent sur la mesure DF 110201- réduction d'impôt au titre des dons (+ 100 M€ en 2012) et sur la mesure DF 210309- réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes d'intérêt général (+130 M€ en 2012).
 
-###### Tableau n°12 : Sport jeunesse et vie associative – dépenses fiscales
-
 <!-- tableau id=p029-t484 pages=29 -->
-Tableau n°12 : Sport jeunesse et vie associative – dépenses fiscales
+- **Titre** : Tableau n°12 : Sport jeunesse et vie associative – dépenses fiscales
 
 |  | Dépenses fiscales principales rattachées aux deux programmes › Nombre de dispositifs | Dépenses fiscales principales rattachées aux deux programmes › Montant total (en M€) | Dépenses fiscales subsidiaires rattachées aux deux programmes › Nombre de dispositifs | Dépenses fiscales subsidiaires rattachées aux deux programmes › Montant total (en M€) |
 | --- | --- | --- | --- | --- |
@@ -653,9 +639,9 @@ Tableau n°12 : Sport jeunesse et vie associative – dépenses fiscales
 | 2011 | 16 | 2 006 | 2 | n.c |
 | 2012 | 16 | 2 230 | 1 | n.c |
 | Evolution sur 3 ans | 0 | 562 | 0 |  |
-<!-- /tableau -->
 
-Source : direction des affaires financières, informatiques, immobilières et des services (DAFIIS) – PAP 2012 et 2013
+- **Source** : direction des affaires financières, informatiques, immobilières et des services (DAFIIS) – PAP 2012 et 2013
+<!-- /tableau -->
 
 Le programme 163 - Jeunesse et vie associative concentre l’essentiel des dépenses fiscales associées à la mission. Celles-ci représentent 2 214 M€, soit près de dix fois les crédits ouverts sur le programme 163 – Jeunesse et vie associative (229,97 M€).
 
@@ -664,10 +650,8 @@ Le programme 163 - Jeunesse et vie associative concentre l’essentiel des dépe
 
 Les dépenses fiscales les plus significatives rattachées au programme 163 figurent dans le tableau n°13 ci-après.
 
-###### Tableau n°13 : principales dépenses fiscales rattachées au programme 163 – Jeunesse et vie associative en 2012
-
 <!-- tableau id=p030-t254 pages=30 -->
-Tableau n°13 : principales dépenses fiscales rattachées au programme 163 – Jeunesse et vie associative en 2012
+- **Titre** : Tableau n°13 : principales dépenses fiscales rattachées au programme 163 – Jeunesse et vie associative en 2012
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage actualisé 2012 (En M€) |
 | --- | --- | --- |
@@ -680,9 +664,9 @@ Tableau n°13 : principales dépenses fiscales rattachées au programme 163 – 
 | 320105 | Taxation à un taux réduit des produits de titres de créances négociables sur un marché réglementé, perçus par des organismes sans but lucratif. | 10 |
 | 720203 | Exonération de taxe sur la valeur ajoutée (TVA) des publications des collectivités publiques et des organismes à but non lucratif. | 1 |
 | Coût total des dépenses fiscales chiffrées |  | 2 214 |
-<!-- /tableau -->
 
-Source : PAP 2013
+- **Source** : PAP 2013
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 31 -->
@@ -888,7 +872,7 @@ La montée en charge du service civique est très rapide : 6 000 jeunes en 2010,
 Ces chiffres sont toutefois inférieurs à ceux mentionnés dans la loi de programmation des finances publiques du 28 décembre 2010 (15 000 jeunes dès 2011), puis dans le projet annuel de performances du projet de loi de finances pour 2012 (25 000 jeunes en 2012). La loi du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017 fixe comme objectif 30 000 jeunes en 2013 et 100 000 en 2017. Pour 2015, l’objectif cible, qui ne figure pas dans la loi de programmation du 31 décembre 2012 mais dans le projet annuel de performance 2013 de la mission, est de 50 000 jeunes engagés.
 
 <!-- tableau id=p041-t441 pages=41 -->
-La montée en charge du service civique conduit néanmoins à faire peser une charge toujours croissante sur le programme 163.
+- **Titre** : La montée en charge du service civique conduit néanmoins à faire peser une charge toujours croissante sur le programme 163.
 
 |  | Programme 163 | Service civique | % SC/PROG |
 | --- | --- | --- | --- |
@@ -899,9 +883,9 @@ La montée en charge du service civique conduit néanmoins à faire peser une ch
 | LFI 2012 | 229 970 979 € | 133 650 000 € | 58 % |
 | Exécution 2012 | 212 889 541,26 | 123 862 456 € | 58 % |
 | LFI 2013 | 231 851 150 € | 144 580 000 € | 62 % |
-<!-- /tableau -->
 
-Source : DAFIIS Ministère des affaires sociales 5 Statistiques au 26 février 2013.
+- **Source** : DAFIIS Ministère des affaires sociales 5 Statistiques au 26 février 2013.
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -912,9 +896,9 @@ Pour financer la montée en charge du dispositif, il est prévu dans la loi du 3
 | Mission Sport, jeunesse et vie associative | LFI 2012 Format 2013 | 2013 | 2014 | 2015 | Evolution moyenne 2013-2015 |
 | --- | --- | --- | --- | --- | --- |
 | Montant des CP en Md€ | 0,49 | 0,46 | 0,48 | 0,56 | 4,96 % |
-<!-- /tableau -->
 
-Source : loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017
+- **Source** : loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017
+<!-- /tableau -->
 
 La subvention versée pour le service civique s’élevait en 2011 à 89,7 M€ pour 13 400 jeunes, et en 2012 à 123,9 M€ pour 19 329 jeunes. Pour 2015, l’objectif annoncé est d’augmenter de 30 000 le nombre de jeunes engagés en service civique (+ 150 %) avec une dotation budgétaire majorée pour la mission de 70 M€.
 
@@ -969,9 +953,9 @@ Les montants dus au titre de l’indemnité pour absence de club résident (IACR
 | 15/08/2013 | 4 180 304,50 | 0 | 0,00 | 4 180 304,50 |
 | 15/11/2013 | 4 180 304,50 | 0 | 0,00 | 4 180 304,50 |
 | total 2013 | 16 721 218,00 | 311 773,47 | 1 028 299,20 | 16 004 692,27 |
-<!-- /tableau -->
 
-Source : ministère des sports, de la jeunesse et de la vie associative
+- **Source** : ministère des sports, de la jeunesse et de la vie associative
+<!-- /tableau -->
 
 ##### 3 - Le partenariat public-privé avec l’INSEP : développer les ressources propres
 
@@ -1142,10 +1126,8 @@ Tableau n°17 – La régulation en gestion du montant total des subventions pou
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-##### Tableau n°4 : Décomposition des dépenses par titres - autorisation d'engagements (M€)
-
 <!-- tableau id=p054-t204 pages=54 -->
-Tableau n°4 : Décomposition des dépenses par titres - autorisation d'engagements (M€)
+- **Titre** : Tableau n°4 : Décomposition des dépenses par titres - autorisation d'engagements (M€)
 
 |  |  | programme 163 | programme 219 | Mission |
 | --- | --- | --- | --- | --- |
@@ -1164,17 +1146,15 @@ Tableau n°4 : Décomposition des dépenses par titres - autorisation d'engageme
 | › Evolution 2012/2011 | Titre 5 | -100,00% | -87,36% |  |
 |  | Titre 6 | -34,83% | 75,37% |  |
 |  | Titre 7 |  |  |  |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 55 -->
 
-#### Tableau n°5 : Décomposition des dépenses par titres - crédits de paiement (M€)
-
 <!-- tableau id=p055-t224 pages=55 -->
-Tableau n°5 : Décomposition des dépenses par titres - crédits de paiement (M€)
+- **Titre** : Tableau n°5 : Décomposition des dépenses par titres - crédits de paiement (M€)
 
 |  | Titre 2 | programme 163 | programme 219 | Mission |
 | --- | --- | --- | --- | --- |
@@ -1197,10 +1177,8 @@ Tableau n°5 : Décomposition des dépenses par titres - crédits de paiement (M
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### Tableau n°6 : Synthèse de l'exécution 2012 par titre en autorisations d'engagement et crédits de paiement (en M€)
-
 <!-- tableau id=p056-t260 pages=56 -->
-Tableau n°6 : Synthèse de l'exécution 2012 par titre en autorisations d'engagement et crédits de paiement (en M€)
+- **Titre** : Tableau n°6 : Synthèse de l'exécution 2012 par titre en autorisations d'engagement et crédits de paiement (en M€)
 
 |  |  | Exécution 2012 | Evolution 2011-2012 | Evolution 2011-2012 |
 | --- | --- | --- | --- | --- |
@@ -1222,10 +1200,8 @@ Tableau n°6 : Synthèse de l'exécution 2012 par titre en autorisations d'engag
 <!-- p. 57 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 57 -->
 
-##### Tableau n°8 : Dépenses d'intervention 2012 et évolution depuis 2010 Programme 163 en M€
-
 <!-- tableau id=p057-t219 pages=57 -->
-Tableau n°8 : Dépenses d'intervention 2012 et évolution depuis 2010 Programme 163  en M€
+- **Titre** : Tableau n°8 : Dépenses d'intervention 2012 et évolution depuis 2010 Programme 163  en M€
 
 | Catégorie |  | Liste | Montant 2012 |
 | --- | --- | --- | --- |
@@ -1258,7 +1234,7 @@ Tableau n°8 : Dépenses d'intervention 2012 et évolution depuis 2010 Programme
 <!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t189 pages=58 -->
-Tableau n°  9 : dépenses d'intervention supérieures à 20 M€
+- **Titre** : Tableau n°  9 : dépenses d'intervention supérieures à 20 M€
 
 | Mission et programmes | Dispositifs | Bénéficiaires (ménages, entreprises, collectivités) | Dépenses en 2012 (en M€) | Indicateur de rigidité (1) |
 | --- | --- | --- | --- | --- |
@@ -1267,17 +1243,15 @@ Tableau n°  9 : dépenses d'intervention supérieures à 20 M€
 | › | Subventions aux fédérations sportives (y compris aides |  |  | 3. Ce caractère discrétionnaire doit cependant être relativisé par les éléments suivants: ces subventions sont versées à des fédérations sportives agrées, |
 | 219 - sports | personnalisées pour 9,4 M€). | autres collectivités | 94,7 | pour l'exécution de missions de service public, dans le cadre de conventions d'objectifs qui sont le plus souvent pluriannuelles (2009-2012 avec les fédérations olympiques des Jeux d'été). |
 | Total mission |  |  | 139,6 |  |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 59 -->
 
-###### Tableau n°14 - Emplois des opérateurs sous plafond
-
 <!-- tableau id=p059-t245 pages=59 -->
-Tableau n°14 - Emplois des opérateurs sous plafond
+- **Titre** : Tableau n°14 - Emplois des opérateurs sous plafond
 
 | Tous opérateurs de la mission | LFI 2010 | Exec. 2010 | LFI 2011 | Exec. 2011 | LFI 2012 | Exec. 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,10 +1269,8 @@ Tableau n°14 - Emplois des opérateurs sous plafond
 
 ###### 60 COUR DES COMPTES
 
-###### Tableau 15 : subventions aux opérateurs de la mission en milliers d'euros et en CP
-
 <!-- tableau id=p060-t190 pages=60 -->
-Tableau 15 : subventions aux opérateurs de la mission en milliers d'euros et en CP
+- **Titre** : Tableau 15 : subventions aux opérateurs de la mission en milliers d'euros et en CP
 
 | Tous opérateurs de la mission | LFI 2010 | Exec. 2010 | LFI 2011 | Exec. 2011 | LFI 2012 | Exec 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1319,10 +1291,8 @@ A ce montant, il faut ajouter une partie de la subvention de l'ASC qui n'est pas
 
 <!-- p. 61 -->
 
-###### MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 61
-
 <!-- tableau id=p061-t146 pages=61 -->
-MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 61
+- **Titre** : MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 61
 
 | CREPS | LFI 2010 | Exécution 2010 | LFI 2011 | Exécution 2011 | LFI 2012 | Exécution | PLF 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,10 +1319,8 @@ En 2010, l'IFCE était intégré dans l'opérateur "Ecoles" du programme 219. A 
 
 <!-- p. 62 -->
 
-###### 62 COUR DES COMPTES
-
 <!-- tableau id=p062-t146 pages=62 -->
-62 COUR DES COMPTES
+- **Titre** : 62 COUR DES COMPTES
 
 | INSEP | LFI 2010 | Exécution 2010 | LFI 2011 | Exécution 2011 | LFI 2012 | Exécution | PLF 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1374,17 +1342,15 @@ En 2010, l'IFCE était intégré dans l'opérateur "Ecoles" du programme 219. A 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions du programme 219 | 1 396 | 2 201 | 1 572 | 1 658 | 2 613 | 2 150 | 2 549 |
 | Taxes affectées |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 63 -->
 
-###### Tableau 16 - Evolutions des subventions versées pour un échantillon d'opérateurs
-
 <!-- tableau id=p063-t220 pages=63 -->
-Tableau 16 - Evolutions des subventions versées pour un échantillon d'opérateurs
+- **Titre** : Tableau 16 - Evolutions des subventions versées pour un échantillon d'opérateurs
 
 | Tous opérateurs de la mission | 2011 | 2012 | Evolution en % |
 | --- | --- | --- | --- |
@@ -1392,17 +1358,15 @@ Tableau 16 - Evolutions des subventions versées pour un échantillon d'opérate
 | Agence du service civique | 67,42 | 101,97 | 51,25 |
 | INSEP | 22,92 | 21,44 | -6,46 |
 | Ecoles | 18,95 | 18,29 | -3,48 |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-###### Tableau n° 17 - La régulation en gestion du montant total des subventions pour charge de service public
-
 <!-- tableau id=p064-t194 pages=64 -->
-Tableau n° 17 - La régulation en gestion du montant total des subventions pour charge de service public
+- **Titre** : Tableau n° 17 - La régulation en gestion du montant total des subventions pour charge de service public
 
 | Programme 163 | En M€ | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -1423,6 +1387,6 @@ Tableau n° 17 - La régulation en gestion du montant total des subventions pour
 | Crédits rétablis en gestion et versés aux opérateurs | 0 |  |
 | › Crédits annulés | -0,043 |  |
 | Crédits restés sans emploi au terme de la gestion | 0 | 0,00% |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->

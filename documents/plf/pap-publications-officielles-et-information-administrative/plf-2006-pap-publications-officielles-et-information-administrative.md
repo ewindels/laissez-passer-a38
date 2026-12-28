@@ -73,7 +73,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -94,12 +93,9 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Journaux officiels -->
-<!-- pied-page: 5 -->
-
-# Tableau d’équilibre
 
 <!-- tableau id=p005-t150 pages=5 -->
-Tableau d’équilibre
+- **Titre** : Tableau d’équilibre
 
 | Dépenses |  | Recettes |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -149,10 +145,8 @@ Tableau d’équilibre
 
 ### Évaluation des recettes
 
-#### Section des opérations courantes
-
 <!-- tableau id=p008-t159 pages=8 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -169,10 +163,8 @@ Section des opérations courantes
 |  | Totaux recettes de fonctionnement |  |  | 157.927.066 | 170.537.304 | \+12.610.238 |
 <!-- /tableau -->
 
-#### Section des opérations en capital
-
 <!-- tableau id=p008-t373 pages=8 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Numéro des lignes et désignation des recettes | + | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -211,10 +203,9 @@ S'agissant des frais de port, la baisse prévisible des expéditions et la fin d
 
 Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords pris avec la Documentation française qui font de la DJO son imprimeur privilégié.
 
-###### TABLEAU DES RECETTES
-
-<!-- tableau id=p009-t220 pages=9 unite="(en euros)" -->
-TABLEAU DES RECETTES
+<!-- tableau id=p009-t220 pages=9 -->
+- **Titre** : TABLEAU DES RECETTES
+- **Unité** : (en euros)
 
 | n° de compte | LIBELLE compte 70.00 | Réel 2004 | LFI 2005 | LFI 2006 |
 | --- | --- | --- | --- | --- |
@@ -248,10 +239,8 @@ TABLEAU DES RECETTES
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
-###### Tableau des estimations de recettes 2005 et 2006 des annonces officielles
-
 <!-- tableau id=p010-t097 pages=10 -->
-Tableau des estimations de recettes 2005 et 2006 des annonces officielles
+- **Titre** : Tableau des estimations de recettes 2005 et 2006 des annonces officielles
 
 | Recettes 2005 | + | 1 LFI année 2004 | 2 Réel année 2004 | 3 Ratio › 2 sur 1 | 4 LFI année 2005 | 5 Projection année 2005 | 6 Ratio › 5 sur 2 | 7 Évolution des recettes › 2005 sur 2004 | 8 Ratio › 5 sur 4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -288,10 +277,8 @@ Tableau des estimations de recettes 2005 et 2006 des annonces officielles
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Mission : Journaux officiels -->
 
-### Récapitulation des crédits et des emplois par programme
-
 <!-- tableau id=p012-t153 pages=12 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -299,10 +286,8 @@ Récapitulation des crédits et des emplois par programme
 | Totaux hors résultat d’exploitation et hors variation du fonds de roulement | 170.421.902 |  | 171.181.902 |  | 574 |
 <!-- /tableau -->
 
-### Récapitulation des crédits par section et programme
-
 <!-- tableau id=p012-t309 pages=12 -->
-Récapitulation des crédits par section et programme
+- **Titre** : Récapitulation des crédits par section et programme
 
 | Section / programme | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 |
 | --- | --- | --- |
@@ -316,14 +301,11 @@ Récapitulation des crédits par section et programme
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Mission : Journaux officiels -->
-<!-- pied-page: 14 -->
 
 ### Récapitulation des crédits par programme et action
 
-###### Section des opérations courantes
-
 <!-- tableau id=p014-t182 pages=14 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -336,12 +318,9 @@ Section des opérations courantes
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Mission : Journaux officiels -->
-<!-- pied-page: 15 -->
-
-###### Section des opérations en capital
 
 <!-- tableau id=p015-t181 pages=15 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -354,14 +333,11 @@ Section des opérations en capital
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Mission : Journaux officiels -->
-<!-- pied-page: 16 -->
 
 ### Présentation des crédits selon la nomenclature comptable
 
-###### Section des opérations courantes
-
 <!-- tableau id=p016-t193 pages=16 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Numéro et intitulé du compte ou du sous-compte | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -381,12 +357,9 @@ Section des opérations courantes
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Mission : Journaux officiels -->
-<!-- pied-page: 17 -->
-
-###### Section des opérations en capital
 
 <!-- tableau id=p017-t192 pages=17 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Numéro et intitulé du compte ou du sous-compte | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -401,7 +374,6 @@ Section des opérations en capital
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 19 -->
 
 # Programme 621 :
 
@@ -409,16 +381,13 @@ Section des opérations en capital
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 20 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p020-t248 pages=20 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- |
@@ -428,10 +397,8 @@ Autorisations d’engagement
 | Totaux hors résultat d’exploitation et variation du fonds de roulement | 158.931.544 | 11.490.358 | 170.421.902 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p020-t400 pages=20 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- |
@@ -443,16 +410,13 @@ Crédits de paiement
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 21 -->
 
 #### Présentation des crédits, par action et compte,
 
 #### du PLF 2006, de la LFI 2005 et de l’exécution 2004
 
-#### Action n° 01 : Intégration et édition des données
-
 <!-- tableau id=p021-t213 pages=21 -->
-Action n° 01 : Intégration et édition des données
+- **Titre** : Action n° 01 : Intégration et édition des données
 
 |  |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -478,12 +442,9 @@ Action n° 01 : Intégration et édition des données
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 22 -->
-
-#### Action n° 02 : Diffusion des données
 
 <!-- tableau id=p022-t134 pages=22 -->
-Action n° 02 : Diffusion des données
+- **Titre** : Action n° 02 : Diffusion des données
 
 |  |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -509,12 +470,9 @@ Action n° 02 : Diffusion des données
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 23 -->
-
-#### Action n° 03 : Soutien technique, administratif et commercial
 
 <!-- tableau id=p023-t134 pages=23 -->
-Action n° 03 : Soutien technique, administratif et commercial
+- **Titre** : Action n° 03 : Soutien technique, administratif et commercial
 
 |  |  | Exécution 2004 › Autorisations | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -543,14 +501,11 @@ Action n° 03 : Soutien technique, administratif et commercial
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 24 -->
 
 #### Présentation des crédits selon la nomenclature comptable
 
-###### Section des opérations courantes
-
 <!-- tableau id=p024-t192 pages=24 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -569,12 +524,9 @@ Section des opérations courantes
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 25 -->
-
-###### Section des opérations en capital
 
 <!-- tableau id=p025-t182 pages=25 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -586,14 +538,11 @@ Section des opérations en capital
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 26 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p026-t222 pages=26 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -613,7 +562,6 @@ Action n°03 (27,97%)
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 27 -->
 
 ### Présentation du programme
 
@@ -649,7 +597,6 @@ Les activités de soutien à la production sont regroupées dans une troisième 
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 28 -->
 
 ### Présentation des actions
 
@@ -697,7 +644,6 @@ Une étape essentielle a été franchie  le 2 juin 2004, avec la réforme de la 
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 29 -->
 
 L’année 2005 a été marquée par la dématérialisation de la diffusion du BALO, dont la version électronique disponible sur le site journal-officiel.gouv.fr, fait foi depuis le 1er juillet, ce qui a permis l’arrêt de l’impression de ce bulletin dont la diffusion papier avait considérablement décru.
 
@@ -724,10 +670,8 @@ La mesure de la performance et la maîtrise des coûts s’appuiera sur une remi
 
 Cet objectif vise à mesurer la performance de la DJO en phase de production amont. Les leviers d'action reposent sur les mesures destinées à promouvoir la saisie à la source parmi lesquelles la politique tarifaire (dégressif selon support de transmission) et le développement de partenariats (concentrateurs, Préfecture, SOLON...).
 
-###### Indicateur n° 1 : Taux moyen de saisie à la source
-
 <!-- tableau id=p029-t628 pages=29 -->
-Indicateur n° 1 : Taux moyen de saisie à la source
+- **Titre** : Indicateur n° 1 : Taux moyen de saisie à la source
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -742,14 +686,11 @@ Indicateur n° 1 : Taux moyen de saisie à la source
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 30 -->
 
 - Mode de calcul : par catégorie de produits, numérateur = nombre total de pages pré-saisies, dénominateur = nombre de pages publiées.
 
-###### Indicateur n° 2 : Délai moyen de traitement d’une demande de publication d’une annonce.
-
 <!-- tableau id=p030-t133 pages=30 -->
-Indicateur n° 2 : Délai moyen de traitement d’une demande de publication d’une annonce.
+- **Titre** : Indicateur n° 2 : Délai moyen de traitement d’une demande de publication d’une annonce.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -764,10 +705,8 @@ Le choix a été fait de suivre le délai de publication des seules annonces (av
 
 Seuls les avis d’appels publics à la concurrence (AAPC) publiés au BOAMP (environ 130.000 annonces par an) sont concernés et non les avis d’attribution du BOAMP ou les avis du BODACC ou du BALO.
 
-###### Indicateur n° 3 : Coût moyen de traitement de la page publiée.
-
 <!-- tableau id=p030-t378 pages=30 -->
-Indicateur n° 3 : Coût moyen de traitement de la page publiée.
+- **Titre** : Indicateur n° 3 : Coût moyen de traitement de la page publiée.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -800,16 +739,13 @@ Il s'agit également d'offrir l'éventail le plus large de support aux citoyens 
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 31 -->
 
 S'agissant de la pertinence et de la qualité des outils de diffusion dématérialisée, deux indicateurs sont proposés :
 
 -Indicateur 1 : nombre de visiteurs uniques sur les sites Légifrance et Journal officiel (deux sous-indicateurs mesurent l'audience des sites Internet, cette audience étant examinée comme représentative de la satisfaction des citoyens). - Indicateur 2 : satisfaction des visiteurs des sites Légifrance et Journal officiel (deux sous-indicateurs mesurent directement le degré de satisfaction des visiteurs via une enquête). Deux autres indicateurs ont vocation à évaluer l’action de la DJO pour mettre à disposition du plus grand nombre de citoyens l’information juridique et légale en continuant à produire des éditions papiers (indicateurs 3 et 4). Bien que la diffusion gratuite par internet concurrence fortement les ventes de publication papier, la Direction des journaux officiels inscrit son action dans une démarche de service public et de service rendu en maintenant la diffusion papier. Encore faut-il évaluer l’impact de cette volonté et des mesures correspondantes sur la baisse de ce mode de diffusion.
 
-###### Indicateur n° 1 : nombre de visiteurs uniques sur les sites
-
 <!-- tableau id=p031-t257 pages=31 -->
-Indicateur n° 1 : nombre de visiteurs uniques sur les sites
+- **Titre** : Indicateur n° 1 : nombre de visiteurs uniques sur les sites
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -829,10 +765,8 @@ Indicateur n° 1 : nombre de visiteurs uniques sur les sites
 
 - Mode de calcul : cumul à partir de données journalières.
 
-###### Indicateur n° 2 : satisfaction des visiteurs des sites
-
 <!-- tableau id=p031-t518 pages=31 -->
-Indicateur n° 2 : satisfaction des visiteurs des sites
+- **Titre** : Indicateur n° 2 : satisfaction des visiteurs des sites
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -854,12 +788,9 @@ Indicateur n° 2 : satisfaction des visiteurs des sites
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 32 -->
-
-###### Indicateur n° 3 : nombre de publications diffusées
 
 <!-- tableau id=p032-t097 pages=32 -->
-Indicateur n° 3 : nombre de publications diffusées
+- **Titre** : Indicateur n° 3 : nombre de publications diffusées
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -877,10 +808,8 @@ Indicateur n° 3 : nombre de publications diffusées
 
 - Nature précise des données de base : il s’agit de l’ensemble de nos publications codes et brochures, à savoir: codes et textes législatifs, conventions collectives, rapports spéciaux, l’office des publications européennes, les guides et instructions.
 
-###### Indicateur n° 4 : nombre d’abonnés aux éditions législatives et réglementaire.
-
 <!-- tableau id=p032-t320 pages=32 -->
-Indicateur n° 4 : nombre d’abonnés aux éditions législatives et réglementaire.
+- **Titre** : Indicateur n° 4 : nombre d’abonnés aux éditions législatives et réglementaire.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -900,10 +829,8 @@ Indicateur n° 4 : nombre d’abonnés aux éditions législatives et réglement
 
 - Mode de calcul : cumul à partir de données mensuelles.
 
-###### Indicateur n° 5 : coût de diffusion.
-
 <!-- tableau id=p032-t580 pages=32 -->
-Indicateur n° 5 : coût de diffusion.
+- **Titre** : Indicateur n° 5 : coût de diffusion.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -921,16 +848,13 @@ Indicateur n° 5 : coût de diffusion.
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 33 -->
 
 ###### Objectif n° 3 (du point de vue du contribuable) : Assurer à moindre coût le soutien.
 
 Les premières conclusions d’un audit en cours seront formulées en fin d’année 2005, et devront permettre d’identifier de nouveaux leviers dont les effets pourront se ressentir en 2007.
 
-###### Indicateur n° 1 : Coût global de soutien.
-
 <!-- tableau id=p033-t181 pages=33 -->
-Indicateur n° 1 : Coût global de soutien.
+- **Titre** : Indicateur n° 1 : Coût global de soutien.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -945,16 +869,13 @@ Indicateur n° 1 : Coût global de soutien.
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 34 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p034-t240 pages=34 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action | Autorisations d’engagement › Dépenses de Autres dépenses personnel |  |  | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de Autres dépenses personnels |  |  | Crédits de paiement › Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -968,10 +889,8 @@ Indicateur n° 1 : Coût global de soutien.
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p034-t466 pages=34 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -981,7 +900,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  |  | 348 | 336 | -12 |  |
 |  | Total |  | 590 | 574 | -16 |  |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -994,7 +913,6 @@ A fin 2006 (cf. tableau ci-dessus) il est prévu un effectif réalisé de 574, s
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 35 -->
 
 ##### HYPOTHÈSE D’ENTRÉE
 
@@ -1016,10 +934,9 @@ En 2006 les crédits de personnel hors titulaires connaîtront une augmentation 
 
 ###### MASSE SALARIALE
 
-###### PERSONNEL FONCTIONNAIRE
-
-<!-- tableau id=p035-t438 pages=35 unite="(en euros)" -->
-PERSONNEL FONCTIONNAIRE
+<!-- tableau id=p035-t438 pages=35 -->
+- **Titre** : PERSONNEL FONCTIONNAIRE
+- **Unité** : (en euros)
 
 |  | Prévision d'exécution 2005 | GVT positif 2006 | Variation des effectifs 2006 | Autres facteurs | Événements exceptionnels 2006 | Demande 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,12 +947,10 @@ PERSONNEL FONCTIONNAIRE
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 36 -->
 
-###### PERSONNEL NON FONCTIONNAIRE
-
-<!-- tableau id=p036-t103 pages=36 unite="(en euros)" -->
-PERSONNEL NON FONCTIONNAIRE
+<!-- tableau id=p036-t103 pages=36 -->
+- **Titre** : PERSONNEL NON FONCTIONNAIRE
+- **Unité** : (en euros)
 
 |  | Prévision d'exécution 2005 | GVT positif 2006 | Catégoriel 2006 | Variation des effectifs 2006 | Autres facteurs | Événements exceptionnels 2006 | Demande 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1044,10 +959,9 @@ PERSONNEL NON FONCTIONNAIRE
 | Sous-total (A) | 38 965 456 | 663 574 | -198 113 | -349 687 | 0 | 0 | 39 081 230 |
 <!-- /tableau -->
 
-###### PERSONNELS NON TITULAIRES A/ CADRES
-
-<!-- tableau id=p036-t304 pages=36 unite="(en euros)" -->
-PERSONNELS  NON TITULAIRES A/ CADRES
+<!-- tableau id=p036-t304 pages=36 -->
+- **Titre** : PERSONNELS  NON TITULAIRES A/ CADRES
+- **Unité** : (en euros)
 
 |  |  |
 | --- | --- |
@@ -1065,10 +979,9 @@ PERSONNELS  NON TITULAIRES A/ CADRES
 | - cotisations sociales | 15 231 |
 <!-- /tableau -->
 
-###### B/ PERSONNELS DE MAITRISE
-
-<!-- tableau id=p036-t526 pages=36 unite="(en euros)" -->
-B/ PERSONNELS DE MAITRISE
+<!-- tableau id=p036-t526 pages=36 -->
+- **Titre** : B/ PERSONNELS DE MAITRISE
+- **Unité** : (en euros)
 
 |  |  |
 | --- | --- |
@@ -1088,12 +1001,10 @@ B/ PERSONNELS DE MAITRISE
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 37 -->
 
-###### C/ PERSONNELS D'EXECUTION
-
-<!-- tableau id=p037-t108 pages=37 unite="(en euros)" -->
-C/ PERSONNELS D'EXECUTION
+<!-- tableau id=p037-t108 pages=37 -->
+- **Titre** : C/ PERSONNELS D'EXECUTION
+- **Unité** : (en euros)
 
 |  |  |
 | --- | --- |
@@ -1111,10 +1022,8 @@ C/ PERSONNELS D'EXECUTION
 | - cotisations sociales | 10 001 |
 <!-- /tableau -->
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p037-t343 pages=37 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1127,7 +1036,7 @@ Effectifs et activité des services
 ##### Autres éléments
 
 <!-- tableau id=p037-t496 pages=37 -->
-1/ CFA (congés de fin d’activité)
+- **Titre** : 1/ CFA (congés de fin d’activité)
 
 | exercice | nombre de bénéficiaires | dépense estimée 2006 |
 | --- | --- | --- |
@@ -1157,7 +1066,6 @@ Un montant de 20 400 € a été reconduit en 2006. Il se répartit comme suit :
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 38 -->
 
 4/ Caisse des pensions
 
@@ -1175,10 +1083,8 @@ Le montant de 137 600 € correspond à 0,45% de la masse salariale.
 
 ##### Action n° 01 : Intégration et édition des données
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p038-t372 pages=38 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1192,10 +1098,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-###### Montant en M€
-
 <!-- tableau id=p038-t548 pages=38 -->
-Montant en M€
+- **Titre** : Montant en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1209,7 +1113,6 @@ Montant en M€
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 39 -->
 
 Achats : 47 646 000 € 6041000 "sous-traitance travaux impression" : marchés Corlet, Lafontaine et PLB L’internalisation prévue du traitement prépresse du BALO à la DJO doit permettre une économie évaluée à 0,9 M€ Enregistrement des dépenses de la SACIJO sur ce paragraphe à hauteur de 41,29 M€ soit une économie de 5,85 M€ sur le réel 2004 Comptabilisation des reversements effectués aux greffes en dépenses et non en réduction de recettes : montant estimés à 2M€
 
@@ -1221,7 +1124,7 @@ Achats : 47 646 000 € 6041000 "sous-traitance travaux impression" : marchés C
 <!-- /tableau -->
 
 <!-- tableau id=p039-t245 pages=39 -->
-6043000 "sous-traitance disques optiques compacts" : Maintien de la dépense au niveau des prévisions 2005
+- **Titre** : 6043000 "sous-traitance disques optiques compacts" : Maintien de la dépense au niveau des prévisions 2005
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 250.000.€ |
 | --- | --- |
@@ -1229,7 +1132,7 @@ Achats : 47 646 000 € 6041000 "sous-traitance travaux impression" : marchés C
 <!-- /tableau -->
 
 <!-- tableau id=p039-t339 pages=39 -->
-6048000 "autres sous-traitance" : Maintien de la dépense 2004, concerne les dépenses pour les fiches de la Cour de Cassation
+- **Titre** : 6048000 "autres sous-traitance" : Maintien de la dépense 2004, concerne les dépenses pour les fiches de la Cour de Cassation
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 6.000.€ |
 | --- | --- |
@@ -1237,7 +1140,7 @@ Achats : 47 646 000 € 6041000 "sous-traitance travaux impression" : marchés C
 <!-- /tableau -->
 
 <!-- tableau id=p039-t444 pages=39 -->
-Services extérieurs : 1000 € 6185000 "frais de colloques" : Diminution de la dépense 2004 de 1 815 €
+- **Titre** : Services extérieurs : 1000 € 6185000 "frais de colloques" : Diminution de la dépense 2004 de 1 815 €
 
 | décisions antérieures | 2.815.€ |
 | --- | --- |
@@ -1265,10 +1168,9 @@ Autres services extérieurs : 4 069 740 € 6228100 "collaborations diverses" : 
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 40 -->
 
 <!-- tableau id=p040-t108 pages=40 -->
-6282100 "travaux à façon" : Reconduction des prévisions 2005 . Ces dépenses concernent la base INCA
+- **Titre** : 6282100 "travaux à façon" : Reconduction des prévisions 2005 . Ces dépenses concernent la base INCA
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 30.000.€ |
 | --- | --- |
@@ -1276,7 +1178,7 @@ Autres services extérieurs : 4 069 740 € 6228100 "collaborations diverses" : 
 <!-- /tableau -->
 
 <!-- tableau id=p040-t214 pages=40 -->
-Autres charges de gestion courante : 5 000 € 6511000 "redevances pour concessions, brevets et licences"" : Reconduction de la dépense 2004
+- **Titre** : Autres charges de gestion courante : 5 000 € 6511000 "redevances pour concessions, brevets et licences"" : Reconduction de la dépense 2004
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 5.000.€ |
 | --- | --- |
@@ -1286,7 +1188,7 @@ Autres charges de gestion courante : 5 000 € 6511000 "redevances pour concessi
 ##### DÉPENSES D’INFORMATIQUE
 
 <!-- tableau id=p040-t335 pages=40 -->
-61-02" fonctionnement informatique: Faible diminution des dépenses informatiques
+- **Titre** : 61-02" fonctionnement informatique: Faible diminution des dépenses informatiques
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 255.240.€ -.240.€ |
 | --- | --- |
@@ -1311,10 +1213,8 @@ L’enjeu du projet consiste à fournir une application performante, moderne et 
 
 ##### Action n° 02 : Diffusion des données
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p040-t708 pages=40 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1324,7 +1224,6 @@ Crédits demandés pour 2006
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 41 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1345,7 +1244,7 @@ Premiers effets du plan de réduction de la gâche papier Suppression de l'édit
 ###### 6011200 "papier divers" : marchés Papeterie de France, Navarre, Antalis
 
 <!-- tableau id=p041-t390 pages=41 -->
-Augmentation du volume des travaux qui seront confiés par la Documentation française mais cette action se traduira par une augmentation des recettes encaissées pour ces travaux évaluée à 0,98 M€
+- **Titre** : Augmentation du volume des travaux qui seront confiés par la Documentation française mais cette action se traduira par une augmentation des recettes encaissées pour ces travaux évaluée à 0,98 M€
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 1.819.800.€ 370.200.€ |
 | --- | --- |
@@ -1362,7 +1261,7 @@ Augmentation du volume des travaux qui seront confiés par la Documentation fran
 <!-- /tableau -->
 
 <!-- tableau id=p041-t642 pages=41 -->
-6022110"carburants et lubrifiants machines" En application des dispositions réglementaires, il faudra faire des essais en charge des groupes électrogènes
+- **Titre** : 6022110"carburants et lubrifiants machines" En application des dispositions réglementaires, il faudra faire des essais en charge des groupes électrogènes
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 20.000.€ 4.000.€ |
 | --- | --- |
@@ -1371,7 +1270,6 @@ Augmentation du volume des travaux qui seront confiés par la Documentation fran
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 42 -->
 
 6022300"fournitures d'atelier" L'impact des rénovations entreprises devraient se faire sentir malgré une augmentation du parc de machines d'impression. Avec le démarrage de la presse numérique et la baisse de production de 3%, on peut estimer la diminution des fournitures d'atelier à 2,7%
 
@@ -1384,7 +1282,7 @@ Augmentation du volume des travaux qui seront confiés par la Documentation fran
 ###### 6026100 "emballages perdus"
 
 <!-- tableau id=p042-t220 pages=42 -->
-Un tassement des abonnements papier devrait permettre de diminuer ce poste de 15%
+- **Titre** : Un tassement des abonnements papier devrait permettre de diminuer ce poste de 15%
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 500.000.€ -130.000.€ |
 | --- | --- |
@@ -1412,7 +1310,7 @@ Une étude visant à rationaliser le système d’air comprimé est lancée et u
 <!-- /tableau -->
 
 <!-- tableau id=p042-t594 pages=42 -->
-60632000"petit outillage", 6063300 "linge, vêtements de travail, produits d'entretien" Il s'agit du renouvellement du courant donc maintien des estimations 2005.
+- **Titre** : 60632000"petit outillage", 6063300 "linge, vêtements de travail, produits d'entretien" Il s'agit du renouvellement du courant donc maintien des estimations 2005.
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 66.000.€ |
 | --- | --- |
@@ -1421,7 +1319,6 @@ Une étude visant à rationaliser le système d’air comprimé est lancée et u
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 43 -->
 
 60170C "achats de marchandises revendues en l'état" Stabilité pour les documents du Sénat Diminution des documents de l'Assemblée nationale": - 10 000€  et de ceux de l'OPOCE : -120 000€ Augmentation des ouvrages vendus en librairie (Imprimerie nationale, Documentation française et autres). La DJO souhaite élargir cette diffusion à de nouvelles institutions et des conventions sont en cours de signature dont la Réunion des musées nationaux.
 
@@ -1433,7 +1330,7 @@ Une étude visant à rationaliser le système d’air comprimé est lancée et u
 <!-- /tableau -->
 
 <!-- tableau id=p043-t261 pages=43 -->
-6041000 "sous-traitance travaux impression" Enregistrement des dépenses de la SACIJO sur ce paragraphe à hauteur de 7,865 M€ soit une économie de 1,1 M€ sur le réel 2004.
+- **Titre** : 6041000 "sous-traitance travaux impression" Enregistrement des dépenses de la SACIJO sur ce paragraphe à hauteur de 7,865 M€ soit une économie de 1,1 M€ sur le réel 2004.
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 8.979.561.€ -1.114.561.€ |
 | --- | --- |
@@ -1441,7 +1338,7 @@ Une étude visant à rationaliser le système d’air comprimé est lancée et u
 <!-- /tableau -->
 
 <!-- tableau id=p043-t401 pages=43 -->
-Services extérieurs = 783 900 € 6135100 "location de matériel et outillage" Location de la presse numérique à hauteur de 470 000€ et d'un photocopieur couleur pour 110 000€.
+- **Titre** : Services extérieurs = 783 900 € 6135100 "location de matériel et outillage" Location de la presse numérique à hauteur de 470 000€ et d'un photocopieur couleur pour 110 000€.
 
 | décisions antérieures | 200.000.€ |
 | --- | --- |
@@ -1452,7 +1349,7 @@ Services extérieurs = 783 900 € 6135100 "location de matériel et outillage" 
 ###### 6155100"réparations matériel technique", 6156310 "maintenance matériel technique",6185000" frais de colloques et de séminaires"
 
 <!-- tableau id=p043-t532 pages=43 -->
-Les réparations et la maintenance dépendent de l'autonomie de la DJO à résoudre les pannes. L'objectif est fixé à -3% Frais de colloques : diminution de la dépense 2004 de 18 140 €
+- **Titre** : Les réparations et la maintenance dépendent de l'autonomie de la DJO à résoudre les pannes. L'objectif est fixé à -3% Frais de colloques : diminution de la dépense 2004 de 18 140 €
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 218.539.€ -24.639.€ |
 | --- | --- |
@@ -1470,7 +1367,6 @@ Autres services extérieurs = 18 218 000 € 6228100 "collaborations diverses" :
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 44 -->
 
 ###### 6231000"publicité ", 6233000 "foires et expositions", 6242100"affranchissements journaux", 6242200 "collecte du courrier"
 
@@ -1510,12 +1406,11 @@ Charges locatives : elles concernant les locaux de la rue Finlay et restent stab
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 45 -->
 
 ##### DÉPENSES D’INFORMATIQUE
 
 <!-- tableau id=p045-t147 pages=45 -->
-Fonctionnement informatique = 1 150 000 € Diminution des dépenses informatiques concernant des prestations de services informatiques.
+- **Titre** : Fonctionnement informatique = 1 150 000 € Diminution des dépenses informatiques concernant des prestations de services informatiques.
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 1.223.300.€ -.73.300€ |
 | --- | --- |
@@ -1527,7 +1422,7 @@ Fonctionnement informatique = 1 150 000 € Diminution des dépenses informatiqu
 ##### DÉPENSES D’ÉQUIPEMENT
 
 <!-- tableau id=p045-t323 pages=45 -->
-Montant en M€
+- **Titre** : Montant en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1561,7 +1456,6 @@ LFI 2005 1,25 0,75 Proposition 2006 : 0,50 0,50 dont : décisions antérieures d
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 46 -->
 
 <!-- tableau id=p046-t078 pages=46 -->
 |  | Dépenses d’immobilier liées à la diffusion | Titre 5 |
@@ -1574,10 +1468,8 @@ LFI 2005 1,25 0,75 Proposition 2006 : 0,50 0,50 dont : décisions antérieures d
 
 ##### Action n° 03 : Soutien technique, administratif et commercial
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p046-t240 pages=46 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1595,10 +1487,8 @@ Montant en M€
 
 AE CP
 
-###### LFI 2005 13,34 13,34 Proposition 2006 : 8,09 8,09
-
 <!-- tableau id=p046-t468 pages=46 -->
-LFI 2005 13,34 13,34 Proposition 2006 : 8,09 8,09
+- **Titre** : LFI 2005 13,34 13,34 Proposition 2006 : 8,09 8,09
 
 |  |
 | --- |
@@ -1620,7 +1510,6 @@ LFI 2005 13,34 13,34 Proposition 2006 : 8,09 8,09
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 47 -->
 
 6022800 "autres fournitures consommables" :dépense stable à 37 000 € se décomposant en 7 000€ pour le papier toilette, 3 000€ pour la vaisselle jetable, 25 000 pour les essuie mains; 2 000€ pour diverses fournitures.
 
@@ -1634,7 +1523,7 @@ LFI 2005 13,34 13,34 Proposition 2006 : 8,09 8,09
 ###### 60161T "fournitures non stockables"
 
 <!-- tableau id=p047-t265 pages=47 -->
-Correspond en majorité à des dépenses incontournables : eau, électricité, chauffage urbain auxquels il faut ajouter le carburant pour les 10 véhicules 8 000 €
+- **Titre** : Correspond en majorité à des dépenses incontournables : eau, électricité, chauffage urbain auxquels il faut ajouter le carburant pour les 10 véhicules 8 000 €
 
 |  |  |
 | --- | --- |
@@ -1651,7 +1540,7 @@ Correspond en majorité à des dépenses incontournables : eau, électricité, c
 6068000 "autres fournitures" : se décompose en  241 000€ pour du mobilier de bureau, 18 000€ pour des pièces (serrures, lavabos); 30 000 € pour des articles de quincaillerie; 27 000€ pour de la vaisselle diverse pour le restaurant d'entreprise, et 24 000€ pour des décorations florales
 
 <!-- tableau id=p047-t449 pages=47 -->
-Les dépenses sont stables à 390 200€
+- **Titre** : Les dépenses sont stables à 390 200€
 
 |  |  |
 | --- | --- |
@@ -1664,7 +1553,7 @@ Les dépenses sont stables à 390 200€
 6135100 "location de matériel et outillage" : marché Alho location (bâtiments modulaires loués pendant le réaménagement des locaux) pour 98 000€, contrat Biotop (location fontaines d'eau réseaux) pour 15 400 €, Contrat Euronet (location de serviettes industrielles) pour 19 000€, location de bennes 2 000€
 
 <!-- tableau id=p047-t653 pages=47 -->
-6135330 "location matériel de bureau" : divers contrats pour 105 000€
+- **Titre** : 6135330 "location matériel de bureau" : divers contrats pour 105 000€
 
 |  |  |
 | --- | --- |
@@ -1674,7 +1563,6 @@ Les dépenses sont stables à 390 200€
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 48 -->
 
 ###### 61155Y "travaux entretien et réparations sur biens mobiliers"
 
@@ -1685,7 +1573,7 @@ Les dépenses sont stables à 390 200€
 6155400 "matériel de transport" : révisions et contrôle technique sur 10 véhicules pour 30 000 € (dont 22 000€ supplémentaires provenant de la suppression du garage automobile interne)
 
 <!-- tableau id=p048-t183 pages=48 -->
-6155500 "matériel de bureau" : 3 000 €
+- **Titre** : 6155500 "matériel de bureau" : 3 000 €
 
 |  |  |
 | --- | --- |
@@ -1705,7 +1593,7 @@ Les dépenses sont stables à 390 200€
 6181000"documentation générale" et 6183000"documentation technique" : 117 abonnements et divers ouvrages juridiques et techniques pour 90 000€
 
 <!-- tableau id=p048-t389 pages=48 -->
-6185000"Frais de colloques et séminaires" : diminution de la dépense 2004 de 18 140€
+- **Titre** : 6185000"Frais de colloques et séminaires" : diminution de la dépense 2004 de 18 140€
 
 |  |  |
 | --- | --- |
@@ -1724,7 +1612,7 @@ Les dépenses sont stables à 390 200€
 pour 90 000€) + sous-traitance d’une partie de gardiennage (loge Desaix pour 120 900€)
 
 <!-- tableau id=p048-t604 pages=48 -->
-Contrôles médicaux et formation à la sécurité : dépenses obligatoires (42 500€)
+- **Titre** : Contrôles médicaux et formation à la sécurité : dépenses obligatoires (42 500€)
 
 |  |  |
 | --- | --- |
@@ -1735,12 +1623,11 @@ Contrôles médicaux et formation à la sécurité : dépenses obligatoires (42 
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 49 -->
 
 ###### 6248000"divers transports"
 
 <!-- tableau id=p049-t124 pages=49 -->
-Divers transports en urgence de matériels et fournitures pour 24 000€
+- **Titre** : Divers transports en urgence de matériels et fournitures pour 24 000€
 
 |  |  |
 | --- | --- |
@@ -1751,7 +1638,7 @@ Divers transports en urgence de matériels et fournitures pour 24 000€
 ###### 6256000 "missions", 6257000 "frais de réception", 6257100"fêtes et cérémonie"
 
 <!-- tableau id=p049-t254 pages=49 -->
-Reconduction des besoins 2005
+- **Titre** : Reconduction des besoins 2005
 
 |  |  |
 | --- | --- |
@@ -1766,7 +1653,7 @@ Reconduction des besoins 2005
 6261120 "affranchissements manuels" : 1 000€
 
 <!-- tableau id=p049-t406 pages=49 -->
-6261300"téléphones, télégrammes, Internet" : divers marchés  pour 500 000€
+- **Titre** : 6261300"téléphones, télégrammes, Internet" : divers marchés  pour 500 000€
 
 |  |  |
 | --- | --- |
@@ -1781,7 +1668,7 @@ Versement aux organismes de formation : établi sur la base de 3%
 Déclaration annuelle des salaires 2004 : 30 332 880 € x prévision augmentation de la masse salariale 2005 (2,05%) et 2006 (1,60%) soit 943 500€
 
 <!-- tableau id=p049-t573 pages=49 -->
-Frais de stage et CIF : 45 000€
+- **Titre** : Frais de stage et CIF : 45 000€
 
 |  |  |
 | --- | --- |
@@ -1791,7 +1678,6 @@ Frais de stage et CIF : 45 000€
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 50 -->
 
 ###### Autres dépenses
 
@@ -1804,7 +1690,7 @@ Transport de fonds : contrat Brink's (9 000€)
 Blanchissage : 1 000€
 
 <!-- tableau id=p050-t199 pages=50 -->
-Services bancaires et assimilés : économie de 8 000€ liée à la fermeture du CCP
+- **Titre** : Services bancaires et assimilés : économie de 8 000€ liée à la fermeture du CCP
 
 |  |  |
 | --- | --- |
@@ -1814,20 +1700,16 @@ Services bancaires et assimilés : économie de 8 000€ liée à la fermeture d
 |  | 575 000 € |
 <!-- /tableau -->
 
-###### IMPOTS ET TAXES : 113 500€ chapitre 63-00 : dépenses obligatoires (hors personnel)
-
 <!-- tableau id=p050-t357 pages=50 -->
-IMPOTS ET TAXES : 113 500€ chapitre 63-00 : dépenses obligatoires (hors personnel)
+- **Titre** : IMPOTS ET TAXES : 113 500€ chapitre 63-00 : dépenses obligatoires (hors personnel)
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 113.500.€ |
 | --- | --- |
 |  | 113 500 € |
 <!-- /tableau -->
 
-###### AUTRES CHARGES DE GESTIONS COURANTES : 177 200 € chapitre 65-00 : Petits reliquats, perte sur créances
-
 <!-- tableau id=p050-t502 pages=50 -->
-AUTRES CHARGES DE GESTIONS COURANTES : 177 200 € chapitre 65-00 : Petits reliquats, perte sur créances
+- **Titre** : AUTRES CHARGES DE GESTIONS COURANTES : 177 200 € chapitre 65-00 : Petits reliquats, perte sur créances
 
 |  |  |
 | --- | --- |
@@ -1835,10 +1717,8 @@ AUTRES CHARGES DE GESTIONS COURANTES : 177 200 € chapitre 65-00 : Petits reliq
 |  | 177 200 € |
 <!-- /tableau -->
 
-###### CHARGES FINANCIERES : 2 000€ 66-00 : chèques impayés, chèques étrangers
-
 <!-- tableau id=p050-t643 pages=50 -->
-CHARGES FINANCIERES : 2 000€ 66-00 : chèques impayés, chèques étrangers
+- **Titre** : CHARGES FINANCIERES : 2 000€ 66-00 : chèques impayés, chèques étrangers
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 2.000.€ |
 | --- | --- |
@@ -1847,12 +1727,9 @@ CHARGES FINANCIERES : 2 000€ 66-00 : chèques impayés, chèques étrangers
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 51 -->
-
-###### CHARGES EXCEPTIONNELLES : 426 500€ 67-00 : corrections sur ventes pénalités sur marchés, pertes sur créances (426 500 €)
 
 <!-- tableau id=p051-t134 pages=51 -->
-CHARGES EXCEPTIONNELLES : 426 500€ 67-00 : corrections sur ventes  pénalités sur marchés, pertes sur créances (426 500 €)
+- **Titre** : CHARGES EXCEPTIONNELLES : 426 500€ 67-00 : corrections sur ventes  pénalités sur marchés, pertes sur créances (426 500 €)
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 426.500.€ |
 | --- | --- |
@@ -1860,7 +1737,7 @@ CHARGES EXCEPTIONNELLES : 426 500€ 67-00 : corrections sur ventes  pénalités
 <!-- /tableau -->
 
 <!-- tableau id=p051-t308 pages=51 -->
-ŒUVRES SOCIALES : 568 012€ subvention à des associations : CGOS (423 140€) (1,2% de la masse salariale), restaurant (129 272 €),ASJO( 15 600 €)
+- **Titre** : ŒUVRES SOCIALES : 568 012€ subvention à des associations : CGOS (423 140€) (1,2% de la masse salariale), restaurant (129 272 €),ASJO( 15 600 €)
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 568.012.€ |
 | --- | --- |
@@ -1869,10 +1746,8 @@ CHARGES EXCEPTIONNELLES : 426 500€ 67-00 : corrections sur ventes  pénalités
 
 ##### DÉPENSES D’IMMOBILIER
 
-###### SERVICES EXTERIEURS : 885 000 € 6132000 "locations immobilières contrats de location des bureaux (rue Finlay) et de places de parking : 485 000 €
-
 <!-- tableau id=p051-t514 pages=51 -->
-SERVICES EXTERIEURS : 885 000 € 6132000 "locations immobilières contrats de location des bureaux (rue Finlay) et de places de parking : 485 000 €
+- **Titre** : SERVICES EXTERIEURS : 885 000 € 6132000 "locations immobilières contrats de location des bureaux (rue Finlay) et de places de parking : 485 000 €
 
 | décisions antérieures décisions nouvelles proposées dont économies moyens nouveaux | 485.000.€ |
 | --- | --- |
@@ -1882,7 +1757,7 @@ SERVICES EXTERIEURS : 885 000 € 6132000 "locations immobilières contrats de l
 ###### 6152000 "travaux entretien sur biens immobilisés"
 
 <!-- tableau id=p051-t655 pages=51 -->
-Dépenses courantes à hauteur de 35 200 € + dépenses supplémentaires imputées auparavant sur de l'investissement pour 364 800 €
+- **Titre** : Dépenses courantes à hauteur de 35 200 € + dépenses supplémentaires imputées auparavant sur de l'investissement pour 364 800 €
 
 | décisions antérieures décisions nouvelles proposées dont | 35.200.€ |
 | --- | --- |
@@ -1892,14 +1767,13 @@ Dépenses courantes à hauteur de 35 200 € + dépenses supplémentaires imput�
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 52 -->
 
 ##### DÉPENSES D’INFORMATIQUE
 
 ###### FONCTIONNEMENT INFORMATIQUES : 1 575 000€ 61.02 : fonctionnement informatique
 
 <!-- tableau id=p052-t226 pages=52 -->
-Diminution liée à la baisse des assistances à maîtrise d’ouvrage qui avaient sensiblement progressé en 2005 car liées à la mise en place de la GRC (gestion de la relation client)
+- **Titre** : Diminution liée à la baisse des assistances à maîtrise d’ouvrage qui avaient sensiblement progressé en 2005 car liées à la mise en place de la GRC (gestion de la relation client)
 
 | décisions antérieures décisions nouvelles proposées dont | 1.675.400.€ |
 | --- | --- |
@@ -1925,10 +1799,8 @@ DÉPENSES D’INVESTISSEMENT
 |  | 2.61 | 4.61 |
 <!-- /tableau -->
 
-##### DÉPENSES D’ÉQUIPEMENT
-
 <!-- tableau id=p052-t539 pages=52 -->
-DÉPENSES D’ÉQUIPEMENT
+- **Titre** : DÉPENSES D’ÉQUIPEMENT
 
 |  |  | AE 2006 | CP 2006 |
 | --- | --- | --- | --- |
@@ -1942,12 +1814,9 @@ DÉPENSES D’ÉQUIPEMENT
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 621 : Journaux officiels -->
-<!-- pied-page: 53 -->
-
-##### DÉPENSES D’IMMOBILIER
 
 <!-- tableau id=p053-t102 pages=53 -->
-DÉPENSES D’IMMOBILIER
+- **Titre** : DÉPENSES D’IMMOBILIER
 
 |  | Marché de travaux (réaménagement des locaux) : | AE 2006 | CP 2006 |
 | --- | --- | --- | --- |
@@ -1961,10 +1830,8 @@ DÉPENSES D’IMMOBILIER
 |  | Total immobilier | 2,45 | 4,45 |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p053-t339 pages=53 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1972,5 +1839,5 @@ DÉPENSES D’IMMOBILIER
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 10.830.000 |  | 800.000 | 10.030.000 |
 |  | Total pour le programme | 181.251.902 |  | 171.181.902 | 10.070.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

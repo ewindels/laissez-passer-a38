@@ -190,10 +190,8 @@ P.304 P.157 P.137 Total mission
 
 Source : Cour des comptes, d’après Chorus
 
-###### Tableau n° 1 : part des programmes au sein de la mission Solidarité (en M€)
-
 <!-- tableau id=p010-t392 pages=10 -->
-Tableau n° 1 :  part des programmes au sein de la mission Solidarité (en M€)
+- **Titre** : Tableau n° 1 :  part des programmes au sein de la mission Solidarité (en M€)
 
 |  | LFI 2025 | Part des CP LFI | Exécution 2025 | Part des CP exécutés |
 | --- | --- | --- | --- | --- |
@@ -201,9 +199,9 @@ Tableau n° 1 :  part des programmes au sein de la mission Solidarité (en M€)
 | Programme 157 | 16 057,57 | 53,0 % | 16 183,80 | 52,5 % |
 | Programme 137 | 94,02 | 0,3 % | 100,36 | 0,3 % |
 | Total | 30 308,71 | 100,0 % | 30 856,87 | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et Chorus. CP : crédits de paiement
+- **Source** : Cour des comptes d’après LFI et Chorus. CP : crédits de paiement
+<!-- /tableau -->
 
 Les dépenses fiscales rattachées à la mission sont évaluées à 13 242 M€ en 20252, soit 43 % du montant des CP exécutés en 2025.
 
@@ -315,10 +313,8 @@ Un surgel des crédits a par ailleurs été appliqué aux trois programmes de la
 
 Ces crédits ont été totalement remis à disposition du responsable en fin de gestion s’agissant des programmes 304 et 157 et l’ont quasi intégralement été s’agissant du programme 137 (solde conservé pour être reporté sur 2026, dans le cadre du schéma de fin de gestion).
 
-###### Tableau n° 2 : mise en réserve, annulation et utilisation des crédits de la mission (en CP, en M€)
-
 <!-- tableau id=p017-t242 pages=17 -->
-Tableau n° 2 :  mise en réserve, annulation et utilisation des crédits de la mission (en CP, en M€)
+- **Titre** : Tableau n° 2 :  mise en réserve, annulation et utilisation des crédits de la mission (en CP, en M€)
 
 |  | Mission | Programme 304 | Programme 157 | Programme 137 |
 | --- | --- | --- | --- | --- |
@@ -330,9 +326,9 @@ Tableau n° 2 :  mise en réserve, annulation et utilisation des crédits de la 
 | › Dégels en gestion | 225,4 | 106,8 | 110,3 | 8,4 |
 | › Annulations | 0,0 | 0,0 | 0,0 | 0,0 |
 | › Réserve en fin de gestion | 1,1 | 0,0 | 0,0 | 1,1 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 #### C - Des ouvertures de crédits importantes en loi de fin de gestion
 
@@ -433,10 +429,8 @@ Comme chaque année, la quasi-totalité des crédits de la mission est consommé
 
 Les charges à payer de la mission demeurent faibles à l’échelle de la mission (3,8 M€) mais sont en forte augmentation (+ 77 % entre les clôtures des gestions 2024 et 2025 à périmètre constant). L’essentiel de l’augmentation est imputable au programme 304. Plus du tiers des charges à payer de ce programme relèvent de l’action – aide alimentaire.
 
-###### Tableau n° 3 : les charges à payer de la mission
-
 <!-- tableau id=p020-t209 pages=20 -->
-Tableau n° 3 :  les charges à payer de la mission
+- **Titre** : Tableau n° 3 :  les charges à payer de la mission
 
 | Programmes | 2024 | Charges à payer automatiques au 31 décembre en € › 2024 | Charges à payer automatiques au 31 décembre en € › 2025 | Évol. 2024/2025 |
 | --- | --- | --- | --- | --- |
@@ -444,9 +438,9 @@ Tableau n° 3 :  les charges à payer de la mission
 | 157 |  | 80 117 | 419 225 | 423 % |
 | 137 |  | 205 634 | 136 689 | -34 % |
 | Total |  | 2 189 449 | 3 864 525 | 77 % |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 #### B - La soutenabilité budgétaire à moyen terme : des restes à payer faibles au regard du poids budgétaire de la mission et stables par rapport à 2024
 
@@ -454,10 +448,8 @@ Les restes à payer sont faibles au regard du poids budgétaire de la mission So
 
 À périmètre constant, le montant des restes à payer de la mission est stable entre 2024 et 2025. La hausse constatée sur le programme 157 s’explique par le fait qu’un nouveau marché a été notifié en décembre 2025 ayant pour objet le déploiement et la gestion d’une plateforme téléphonique nationale dédiée aux personnes majeures en situation de vulnérabilité, victimes de maltraitance.
 
-###### Tableau n° 4 : les restes à payer de la mission
-
 <!-- tableau id=p020-t554 pages=20 -->
-Tableau n° 4 :  les restes à payer de la mission
+- **Titre** : Tableau n° 4 :  les restes à payer de la mission
 
 | Programmes | Restes à payer au 31 décembre en € et en CP › 2024 | Restes à payer au 31 décembre en € et en CP › 2025 |
 | --- | --- | --- |
@@ -465,9 +457,9 @@ Tableau n° 4 :  les restes à payer de la mission
 | 157 | 2 914 263 | 4 316 821 |
 | 137 | 602 753 | 599 584 |
 | Total | 27 079 487 | 27 812 621 |
-<!-- /tableau -->
 
-Source : SBCM, Chorus
+- **Source** : SBCM, Chorus
+<!-- /tableau -->
 
 <!-- p. 21 -->
 
@@ -588,10 +580,8 @@ Elle est d’abord entrée en vigueur en Guyane et à Mayotte à compter du 1er 
 
 La dépense de RSA financée sur les crédits du programme 304 s’est élevée en 2025 à 1 698 M€, dont 897 M€ en outre-mer et 801 M€ en métropole, soit des montants en progression de 5 % par rapport à l’exécution constatée en 2024 (respectivement 856 M€ et 760 M€) mais légèrement inférieurs aux crédits inscrits en LFI (respectivement 902 M€ et 805 M€), qui se fondaient sur une évolution tendancielle dynamique et l’effet de la baisse du non-recours.
 
-###### Tableau n° 5 : dépenses des départements au titre du RSA recentralisé (en M€)
-
 <!-- tableau id=p028-t516 pages=28-29 -->
-Tableau n° 5 :  dépenses des départements au titre du RSA recentralisé (en M€)
+- **Titre** : Tableau n° 5 :  dépenses des départements au titre du RSA recentralisé (en M€)
 
 |  | LFI 2025 | Exécution 2025 |
 | --- | --- | --- |
@@ -651,10 +641,8 @@ De manière nouvelle, cette action a également comporté en 2025 une compensati
 
 Les crédits ouverts en LFI 2025 s’élèvent à 419 M€ (AE/CP), ce qui représente une augmentation de près de 22 % par rapport à la LFI 2024, du fait principalement de cette dernière mesure nouvelle. Le montant exécuté s’est établi à 376 M€ en CP, soit un taux d’exécution d’environ 90 %, l’essentiel de l’écart étant imputable au dispositif relatif aux MNA (cf. infra, chapitre II.I.E.2).
 
-###### Tableau n° 6 : crédits de l’action 17 protection et accompagnement des enfants, des jeunes et des familles vulnérables (CP) en €
-
 <!-- tableau id=p031-t650 pages=31-32 -->
-Tableau n° 6 :  crédits de l’action 17 protection et accompagnement des enfants, des jeunes et des familles vulnérables (CP) en €
+- **Titre** : Tableau n° 6 :  crédits de l’action 17 protection et accompagnement des enfants, des jeunes et des familles vulnérables (CP) en €
 
 |  | LFI 2025 | Exécution 2025 |
 | --- | --- | --- |
@@ -752,10 +740,8 @@ Une telle évolution s’explique en partie par un effort de plus grande sincér
 
 Avec 217,2 M€ de crédits de paiement consommés, le taux d’exécution de cette action atteint environ 86 % au global. Cette moyenne masque toutefois de forts écarts entre les différents dispositifs, tant sur leur versant contractualisé que pour les mesures déployées à l’échelle nationale.
 
-###### Tableau n° 7 : programmation et consommation des crédits de l’action 23 -Pacte des solidarités
-
 <!-- tableau id=p035-t443 pages=35-36 -->
-Tableau n° 7 :  programmation et consommation des crédits de l’action 23 -Pacte des solidarités
+- **Titre** : Tableau n° 7 :  programmation et consommation des crédits de l’action 23 -Pacte des solidarités
 
 |  | LFI 2025 › AE | LFI 2025 › CP | Exécution 2025 › AE | Exécution 2025 › CP | Taux de consommation › AE | Taux de consommation › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -829,10 +815,8 @@ En effet, ce sont des mesures nouvelles décidées à l’automne 2025 qui ont c
 
 La DGCS estime toutefois que la constitution de ces marges de manœuvre budgétaires, en cours de gestion, ne résulte que des réticences de certains acteurs territoriaux à prendre part au cofinancement des mesures partenariales prévues par la stratégie de contractualisation. Elle justifie en outre les redéploiements effectués vers l’action 14 par les besoins exprimés par les services déconcentrés et relève que, en valeur absolue, le montant exécuté des dépenses discrétionnaires d’aide alimentaire en 2025 est inférieur d’environ 30 % à celui de l’exercice précédent.
 
-###### Tableau n° 8 : les dépenses d’aide d’alimentaire en LFI /exécution en €
-
 <!-- tableau id=p038-t427 pages=38 -->
-Tableau n° 8 :  les dépenses d’aide d’alimentaire en LFI /exécution en €
+- **Titre** : Tableau n° 8 :  les dépenses d’aide d’alimentaire en LFI /exécution en €
 
 |  | LFI 2025 › AE | LFI 2025 › CP | Exécution 2025 › AE | Exécution 2025 › CP |
 | --- | --- | --- | --- | --- |
@@ -845,9 +829,9 @@ Tableau n° 8 :  les dépenses d’aide d’alimentaire en LFI /exécution en �
 | Part technique FSE+ | 513 228 | 513 228 | 65 161 | 1 468 |
 | Dotation complémentaire pour dépenses inéligibles | 10 538 120 | 10 538 120 | 10 196 160 | 9 853 323 |
 | Total action 14 | 149 350 604 | 149 350 604 | 156 602 786 | 157 654 749 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les informations transmises par la DGCS
+- **Source** : Cour des comptes, d’après les informations transmises par la DGCS
+<!-- /tableau -->
 
 La hausse des crédits déconcentrés consacrés à l’aide alimentaire a par ailleurs été pérennisée lors de la budgétisation initiale retenue en PLF 2026, expliquant la progression de 10 M€ par rapport à la LFI 2025 de l’action 14, qui atteint 159 M€.
 
@@ -1310,10 +1294,8 @@ financières, « L’allocation aux adultes handicapés », juin 2023
 
 ANNEXES 69
 
-##### Annexe n° 2 : la gestion 2025 des programmes de la mission Solidarité, insertion et égalité des chances
-
 <!-- tableau id=p063-t170 pages=63 -->
-Annexe n° 2 : la gestion 2025 des programmes de la mission Solidarité, insertion et égalité des chances
+- **Titre** : Annexe n° 2 : la gestion 2025 des programmes de la mission Solidarité, insertion et égalité des chances
 
 | En M€ | N° de programme ou de dotation : 304 | N° de programme ou de dotation : 157 | N° de programme ou de dotation : 137 |
 | --- | --- | --- | --- |
@@ -1321,17 +1303,15 @@ Annexe n° 2 : la gestion 2025 des programmes de la mission Solidarité, inserti
 | › dont rétablissements de crédits | -0,43 -0,43 | 0,00 0,00 | -0,09 -0,09 |
 | ›› (*) hors reports vers 2026 |  |  |  |
 | ››› Taux de consommation | 99,9% 99,8% | 100,0% 100,0% | 98,7% 98,3% |
-<!-- /tableau -->
 
-Source : LFI, infocentre Chorus
+- **Source** : LFI, infocentre Chorus
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-##### Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p064-t161 pages=64 -->
-Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |

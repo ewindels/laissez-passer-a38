@@ -356,10 +356,8 @@ D’autres mesures de périmètre affectent les programmes de la mission :
 
 - Le programme 174 – Energie, climat et après-mines accueille à compter de 2023 les dépenses préalablement portées par le compte de commerce 914 « renouvellement des concessions hydroélectriques »3, à hauteur de 1,5 M€ en AE=CP.
 
-###### Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2022 et 2023 (en M€)
-
 <!-- tableau id=p016-t283 pages=16 -->
-Tableau n° 1 :  évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2022 et 2023 (en M€)
+- **Titre** : Tableau n° 1 :  évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2022 et 2023 (en M€)
 
 | (en M€) | Autorisations d’engagements › LFI 2022 | Autorisations d’engagements › LFI 2023 | Autorisations d’engagements › Evol périmètre courant | Autorisations d’engagements › Evol périmètre constant | Crédits de paiement › LFI 2022 | Crédits de paiement › LFI 2023 | Crédits de paiement › Evol périmètre courant | Crédits de paiement › Evol périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -380,9 +378,9 @@ Tableau n° 1 :  évolution des crédits initiaux à périmètre courant et à p
 | Total Mission | 21 577,01 | 38 974,65 | 80,63% | 69,04% | 21 248,92 | 37 490,08 | 76,43% | 71,72% |
 | dont HT2 | 18 838,56 | 36 162,77 | 91,96% | 91,96% | 18 510,47 | 34 678,20 | 87,34% | 87,34% |
 | dont T2 | 2 738,45 | 2 811,88 | 2,68% | 2,68% | 2 738,45 | 2 811,88 | 2,68% | 2,68% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les programmes 113, 174 et 380 ont reçu un avis favorable du contrôleur budgétaire et comptable ministériel (CBCM), reflet d’une programmation jugée soutenable.
 
@@ -447,10 +445,8 @@ Ces taux de mise en réserve rompent avec les taux réduits appliqués depuis 20
 
 De plus, le programme 174 a procédé en début de gestion à un surgel des reports. Sur les 434 M€ en AE et 1 194,8 M€ en CP reportés, 182 M€ en AE et CP ont été soumis à ce surgel.
 
-###### Tableau n° 2 : montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2017-2023)
-
 <!-- tableau id=p019-t437 pages=19 -->
-Tableau n° 2 :  montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2017-2023)
+- **Titre** : Tableau n° 2 :  montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2017-2023)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -462,9 +458,9 @@ Tableau n° 2 :  montant et taux de mise en réserve initiale et de « surgel »
 | 2019 | 2,85 % | 2,79 % | 0,50 % |
 | 2018 | 2,7 % | 2,7 % | 0,5 % |
 | 2017 | 11,08 % | 11,10 % | 0,71 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Une part importante de la réserve a été annulée par la loi de fin de gestion à hauteur de 0,59 Md€ en AE et 0,70 Md€ en CP, majoritairement sur le programme 174 qui voit l’intégralité de sa réserve annulée.
 
@@ -509,10 +505,8 @@ consommés sur l’exercice. De fait, quatre programmes de la mission ont été 
 
 #### C - Des annulations de crédits en fin de gestion, en deçà de la réserve
 
-###### Tableau n° 3 : annulations et ouvertures par programme en loi de finances de fin de gestion (LFG)
-
 <!-- tableau id=p021-t422 pages=21 -->
-Tableau n° 3 :  annulations et ouvertures par programme en loi de finances de fin de gestion (LFG)
+- **Titre** : Tableau n° 3 :  annulations et ouvertures par programme en loi de finances de fin de gestion (LFG)
 
 |  | Annulation ou ouverture En M€ › AE | Annulation ou ouverture En M€ › CP | Taux d'annulation ou d'ouverture/LFI en % › AE | Taux d'annulation ou d'ouverture/LFI en % › CP |
 | --- | --- | --- | --- | --- |
@@ -527,9 +521,9 @@ Tableau n° 3 :  annulations et ouvertures par programme en loi de finances de f
 | P355 | 4,0 | 4,0 | 0,44% | 0,44% |
 | P380 | - | -50,0 | - | -10,00% |
 | Total | -753,3 | -1 227,5 | -1,93% | -3,27% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Six des dix programmes de la mission sont concernés par des annulations de crédits, pour un total de 845,60 M€ en AE et 1 298,87 M€ en CP. Elles relèvent principalement d’annulations partielles des crédits mis en réserve, à l’exception des programme 380 en CP et 174 en AE et
 
@@ -772,10 +766,8 @@ Les dépenses en CP destinées aux entreprises représentent, en 2023, 26,65 Md�
 
 Les dépenses d’intervention du programme 345 ont majoritairement financé les mesures exceptionnelles de protection des consommateurs d’électricité et de gaz pour un montant de 15,1 Md€ (soit 75 % du total du programme), les crédits restants de 5 Md€ ont couvert les charges traditionnelles de service public de l’énergie dont un montant de 3,1 Md€ qui concerne le soutien en zone non interconnectée.
 
-###### Tableau n° 4 : répartition des dépenses d’intervention 2023 de la mission par catégorie
-
 <!-- tableau id=p026-t267 pages=26 -->
-Tableau n° 4 :  répartition des dépenses d’intervention 2023 de la mission par catégorie
+- **Titre** : Tableau n° 4 :  répartition des dépenses d’intervention 2023 de la mission par catégorie
 
 |  | AE › En M€ | AE › En % | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- |
@@ -789,9 +781,9 @@ Tableau n° 4 :  répartition des dépenses d’intervention 2023 de la mission 
 | Dont P. 380 | 1 481,87 | 4% | 188,73 | 1% |
 | Transferts aux autres collectivités | 1 102,99 | 3% | 915,29 | 3% |
 | Total | 33 666,86 | 100% | 32 639,05 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus. *Cette catégorie recouvre des transferts qui peuvent in fine bénéficier aux ménages, comme c’est le cas des mesures de protection des consommateurs portées par le P. 345.
+- **Source** : Cour des comptes, d’après Chorus. *Cette catégorie recouvre des transferts qui peuvent in fine bénéficier aux ménages, comme c’est le cas des mesures de protection des consommateurs portées par le P. 345.
+<!-- /tableau -->
 
 La part des transferts aux ménages représente 14% des dépenses d’intervention de la mission, ratio stable depuis 2021, mais en augmentation en montant (+6,3% entre 2022 et 2023, après +68,4% entre 2021 et 2022). Ils sont portés quasi-exclusivement par le programme 174 – Énergie, climat et après mines au profit principal de cinq dispositifs : les aides aux véhicules propres (bonus automobile et primes à la conversion) (1,7 Md€), MaPrimeRénov’ (1,2 Md€), le chèque énergie et les chèques exceptionnels (1,2 Md€).
 
@@ -809,18 +801,16 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Conduite et pilotage des politiques de l’écologie du développement et de la mobilité durables et, dans une moindre mesure, le programme 181 – Prévention des risques, uniquement pour les emplois de l’Autorité de sûreté nucléaire (ASN).
 
-###### Tableau n° 5 : évolution 2021-2023 des crédits de personnel et des emplois de la mission
-
 <!-- tableau id=p027-t206 pages=27 -->
-Tableau n° 5 :  évolution 2021-2023 des crédits de personnel et des emplois de la mission
+- **Titre** : Tableau n° 5 :  évolution 2021-2023 des crédits de personnel et des emplois de la mission
 
 |  | Exécution 2020 | Exécution 2021 | Exécution 2022 | LFI – LFG 2023 | Exécution 2023 | % évol. 2022-2023 | % réalisation LFI-LFG |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 (en M€) | 2 773,99 | 2 688,90 | 2 802,52 | 2 828,75 | 2 802,01 | -0,02% | 99,1 % |
 | Emplois (en ETPT) | 38 350 | 36 289 | 35 332 | 35 478 | 35 166 | -0,46 % | 99,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données MTE. Le montant de T2 tient compte des mouvements de fongibilité asymétrique en 2022.
+- **Source** : Cour des comptes d’après Chorus et données MTE. Le montant de T2 tient compte des mouvements de fongibilité asymétrique en 2022.
+<!-- /tableau -->
 
 Le plafond d’emplois de la mission s’établit à 35 478 ETPT, auquel sont retranchés des transferts en gestion à hauteur de 21 ETPT, soit un plafond en gestion de 35 457 ETPT. Il a été exécuté à hauteur de 35 166 ETPT, soit 99,0 %, niveau équivalent à celui de 2022, mais plus faible qu’en 2021 (99,6 %). L’écart entre le plafond d’emplois et son exécution représente moins de 1 % des emplois exécutés. Les crédits de masse salariale présentent un reliquat de 26,7 M€.
 
@@ -872,10 +862,8 @@ En 2023, cette baisse du plafond d’emploi en loi de finances prend en compte l
 
 - de mesures de transferts sortants, soit -141 ETPT, principalement au profit de l’OFB au titre du transfert des laboratoires d’hydrobiologie précédemment rattachés aux DREAL (69 ETPT), ainsi qu’au profit de u ministère de l’intérieur pour le transfert de la liquidation des taxes d’urbanisme à la DGFIP (49 ETPT).
 
-###### Tableau n° 6 : évolution du plafond d’emplois entre 2017 et 2023
-
 <!-- tableau id=p028-t374 pages=28 -->
-Tableau n° 6 :  évolution du plafond d’emplois entre 2017 et 2023
+- **Titre** : Tableau n° 6 :  évolution du plafond d’emplois entre 2017 et 2023
 
 | en ETPT | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Évolution 2022/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,9 +871,9 @@ Tableau n° 6 :  évolution du plafond d’emplois entre 2017 et 2023
 | Transferts prévus en gestion | 667 | 242 | 30 | 1 146 | 235 | 32 | -21 | -53 |
 | Exécution du plafond d'emplois | 41 088 | 40 250 | 38 865 | 38 350 | 36 289 | 35 332 | 35 166 | -166 |
 | Écart entre plafond et exécution | -970 | -320 | -538 | -151 | -149 | -349 | -291 | 58 |
-<!-- /tableau -->
 
-Source : ministère. NB : Le tableau est présenté au format de gestion (soit P181+ P217+ P337 en 2017, et P181+ P217 en 2018 à 2023). Les plafonds d’emplois résultent des LFI 2017 et 2023, des LFR 2018, 2019, 2020, 2021 et 2022.
+- **Source** : ministère. NB : Le tableau est présenté au format de gestion (soit P181+ P217+ P337 en 2017, et P181+ P217 en 2018 à 2023). Les plafonds d’emplois résultent des LFI 2017 et 2023, des LFR 2018, 2019, 2020, 2021 et 2022.
+<!-- /tableau -->
 
 En gestion, le plafond d’emploi est affecté par un solde de transfert de -21 ETPT, principalement pour la création de centres de gestion financière en administration centrale et en régions.
 
@@ -901,10 +889,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 13 ETP en 2020). Les flux entrants et sortants sont supérieurs aux niveaux anticipés. Les flux entrants sont supérieurs de 10 % par rapport à 2022 et de 35 % par rapport à la moyenne 2017-2022.
 
-###### Tableau n° 7 : évolution du schéma d’emploi entre 2017 et 2023
-
 <!-- tableau id=p029-t192 pages=29 -->
-Tableau n° 7 :  évolution du schéma d’emploi entre 2017 et 2023
+- **Titre** : Tableau n° 7 :  évolution du schéma d’emploi entre 2017 et 2023
 
 | Schéma d'emploi en ETP | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -912,9 +898,9 @@ Tableau n° 7 :  évolution du schéma d’emploi entre 2017 et 2023
 | dont sorties pour retraite | 1 671 | 1 524 | 1 417 | 1 328 | 1387 | 1 284 | 1 342 | 1 242 |
 | Entrées | 2 631 | 2 437 | 2 377 | 2 339 | 2740 | 3 208 | 3 219 | 3 546 |
 | Variation des ETP (entrées moins sorties totales) | -722 | -801 | -811 | -775 | -744 | -307 | 6 | 65 |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 ###### 2 - La gestion 2023 confirme la poursuite du repyramidage
 
@@ -924,10 +910,8 @@ De nouveaux ajustements sont intervenus jusqu’en novembre dans l’objectif de
 
 Le schéma d’emploi exécuté s’approche de ces plafonds, donnant lieu à un repyramidage supplémentaire de +187 A et +17 B, confirmant l’inflexion observée en 2022. La réalisation du schéma d’emploi a donné lieu à un suivi rapproché et des ajustements « limités au strict nécessaire au regard des besoins avérés de recrutement en catégorie A et B ».
 
-###### Tableau n° 8 : réalisation du schéma d’emploi par catégorie d’emplois en 2023 (en ETP)
-
 <!-- tableau id=p029-t601 pages=29 -->
-Tableau n° 8 :  réalisation du schéma d’emploi par catégorie d’emplois en 2023 (en ETP)
+- **Titre** : Tableau n° 8 :  réalisation du schéma d’emploi par catégorie d’emplois en 2023 (en ETP)
 
 | Catégories | Schéma d’emploi initial | Schéma d’emploi après amendement | Exécution du schéma | Différence schéma exécuté/ schéma amendé |
 | --- | --- | --- | --- | --- |
@@ -935,28 +919,26 @@ Tableau n° 8 :  réalisation du schéma d’emploi par catégorie d’emplois e
 | B | 0 | 2 | 19 | \+17 |
 | C | -2 | -2 | -209 | -207 |
 | Total | 56 | -68 | 65 | -3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère
+- **Source** : Cour des comptes, d’après ministère
+<!-- /tableau -->
 
 Sur moyenne période (2017-2023), et malgré la très forte inflexion enregistrée en 2023, le pôle ministériel a sur-exécuté les schémas d’emploi des catégories A et B, au profit du recrutement d’agents de catégorie C. Le repyramidage mis en œuvre en 2023 a cependant permis de compenser le dépyramidage en A enregistré entre 2020 et 2022 par rapport aux schémas d’emplois initiaux.
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 9 : écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2017-2023)
-
 <!-- tableau id=p030-t206 pages=30 -->
-Tableau n° 9 :  écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2017-2023)
+- **Titre** : Tableau n° 9 :  écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2017-2023)
 
 | Catégories | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Total 2017-2023 | Total 2020-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | -127 | - 144 | 29 | - 117 | - 72 | 22 | 197 | - 212 | 30 |
 | B | -37 | 71 | -59 | - 14 | - 44 | - 51 | 19 | - 115 | - 90 |
 | C | 163 | 118 | 25 | 118 | 151 | - 54 | - 209 | 312 | 6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère
+- **Source** : Cour des comptes, d’après ministère
+<!-- /tableau -->
 
 Le ministère a poursuivi en 2023 l’élaboration d’un plan ministériel de gestion prévisionnelle des ressources humaines, recommandée par la Cour depuis 201812. Ces travaux dont le pôle ministériel annonçait l’an passé une finalisation en 2023, n’ont débuté qu’en novembre s’agissant de la DGITM pour laquelle ils devraient s’échelonner sur 4 ans et n’ont pas encore été lancés pour les métiers supports, tels que ceux de la commande publique, et ce malgré les observations réitérées de la Cour.
 
@@ -1021,10 +1003,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 33
 
-###### Tableau n° 10 : montant total des charges à payer (CAP) automatiques, complémentaires et supplémentaires 2021-2023
-
 <!-- tableau id=p033-t150 pages=33 -->
-Tableau n° 10 :  montant total des charges à payer (CAP) automatiques, complémentaires et supplémentaires 2021-2023
+- **Titre** : Tableau n° 10 :  montant total des charges à payer (CAP) automatiques, complémentaires et supplémentaires 2021-2023
 
 | En M€ | 2021 › CAP auto. | 2021 › CAP compl. +suppl. | 2021 › Total CAP | 2022 › CAP auto. | 2022 › CAP compl. +suppl. | 2022 › Total CAP | 2023 › CAP auto. | 2023 › CAP compl. +suppl. * | 2023 › Total CAP | Évolution 2022-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,18 +1018,16 @@ Tableau n° 10 :  montant total des charges à payer (CAP) automatiques, complé
 | P 345 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0 | 0 | 0,0 | - |
 | P380 |  |  |  |  |  |  | 8,3 | 1,8 | 10,1 | s.o. |
 | Total | 94,0 | 21,7 | 115,7 | 79,6 | 48,2 | 127,8 | 71,0 | 33,7 | 106,5 | -17% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MTE. * montants provisoires hors CAP manuelles
+- **Source** : Cour des comptes, d’après MTE. * montants provisoires hors CAP manuelles
+<!-- /tableau -->
 
 ###### 2 - Des restes à payer toujours élevés
 
 Fin 2023, les restes à payer (RAP) sont estimés à 11,72 Md€, contre 11,19 Md€ en 2022 et 7,12 Md€ en 2021, soit une hausse de 0,5 Md€. Hors programme 380, les restes à payer de la mission sont en baisse, mais demeurent élevés, et supérieurs à leur niveau de 2021 (7,1 Md€).
 
-###### Tableau n° 11 : évolution du montant des restes à payer (en M€)
-
 <!-- tableau id=p033-t545 pages=33 -->
-Tableau n° 11 :  évolution du montant des restes à payer (en M€)
+- **Titre** : Tableau n° 11 :  évolution du montant des restes à payer (en M€)
 
 |  | 2022 | 2023 | Evol. 2022-2023 en % | % de la mission | % de la LFI HT2 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1063,9 +1041,9 @@ Tableau n° 11 :  évolution du montant des restes à payer (en M€)
 | P 345 | 0,6 | 0,3 | - | - | - |
 | P 380 |  | 1 697,8 | - | 14,5 % | 85 % |
 | Total | 11 186,6 | 12 256,4 | 4,8 % | 100,00% | 60% |
-<!-- /tableau -->
 
-Source : MTE
+- **Source** : MTE
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -1123,10 +1101,8 @@ La mission occupe une place majeure dans les dépenses de l’État ayant fait l
 
 D’après le rapport sur l’impact environnemental du budget de l’État annexé au PLF pour 2024 (« budget vert »), les dépenses portées par la mission19 en LFI 2023 sont ainsi constituées de 23,73 Md€ de dépenses jugées défavorables à l’environnement, 15,93 Md€ de dépenses jugées favorables à l’environnement, 2,47 Md€ de dépenses dites mixtes, 9,26 Md€ de dépenses neutres et 0,06 Md€ de dépenses non cotées.
 
-###### Tableau n° 12 : impact environnemental des dépenses de la mission EDMD
-
 <!-- tableau id=p036-t423 pages=36 -->
-Tableau n° 12 :  impact environnemental des dépenses de la mission EDMD
+- **Titre** : Tableau n° 12 :  impact environnemental des dépenses de la mission EDMD
 
 | En Md€ | Exec. 2022 | PLF 2023 | LFI 2023 | Part de la mission dans l’ensemble du budget vert État – LFI 2023 (%) |
 | --- | --- | --- | --- | --- |
@@ -1136,9 +1112,9 @@ Tableau n° 12 :  impact environnemental des dépenses de la mission EDMD
 | Neutre | 8,65 | 7,47 | 9,26 | 2,3 % |
 | Non coté | 0,11 | 0,06 | 0,06 | 0,1 % |
 | Total | 43,32 | 39,43 | 51,45 | 8,9 % |
-<!-- /tableau -->
 
-Source : rapport sur l’impact environnemental du budget de l’État, #PLF 2024, octobre 2023 ; Rapport sur l’impact environnemental du budget de l’État, octobre 2022 ; Retraitement Cour des comptes. Lecture de la dernière colonne : la mission EDMD porte 70,6 % des dépenses jugées défavorables à l’environnement au sein du budget de l’État.
+- **Source** : rapport sur l’impact environnemental du budget de l’État, #PLF 2024, octobre 2023 ; Rapport sur l’impact environnemental du budget de l’État, octobre 2022 ; Retraitement Cour des comptes. Lecture de la dernière colonne : la mission EDMD porte 70,6 % des dépenses jugées défavorables à l’environnement au sein du budget de l’État.
+<!-- /tableau -->
 
 [^18]: 18 L’évaluation porte sur l’ensemble des crédits budgétaires, taxes affectées et dépenses fiscales, soit 577,46 Md€ en LFI 2023, dont 71,89 Md€ (12,4 %) sont considérés comme ayant un impact environnemental, favorable, défavorable ou mixte. 19 Crédits budgétaires, dépenses fiscales rattachées à titre principal et taxes affectées aux opérateurs de la mission, hors crédits affectées au CAS Pensions.
 
@@ -1216,10 +1192,8 @@ Destinée en 2020 aux ménages aux revenus modestes, cette prime a été ouverte
 
 En intégrant la réserve de 5 %, la LFI 2023 prévoyait pour Ma Prime Rénov’ des crédits à hauteur de 2,5 Md€ en AE et de 2,3 Md€ en CP sur le programme 17436, en forte progression par rapport aux 1,7 Md€ en AE et 1,4 Md€ en CP ouverts par la LFI 2022. Pour replacer cette hausse dans son contexte, il faut tenir compte des crédits ouverts en 2022 en loi de finances rectificative sur le programme 174 (+ 0,4 Md€ en AE ; 0 M€ en CP) et sur le programme 362 au titre du plan de relance (0,2 Md€ en AE ; 0,8 Md€ en CP) : au total, les crédits du budget général de l’État alloués à Ma Prime Rénov’ s’élevaient à 2,4 Md€ en AE et 2,2 Md€ en CP en 2022.
 
-###### Tableau n° 13 : crédits de paiement du budget général de l’État consacrés à Ma Prime Rénov’ en 2022 et 2023 (en Md€)
-
 <!-- tableau id=p041-t421 pages=41 -->
-Tableau n° 13 :  crédits de paiement du budget général de l’État consacrés à Ma Prime Rénov’ en 2022 et 2023 (en Md€)
+- **Titre** : Tableau n° 13 :  crédits de paiement du budget général de l’État consacrés à Ma Prime Rénov’ en 2022 et 2023 (en Md€)
 
 | En Md€ de CP | Ouvertures en LFI 2022 | Ouvertures 2022 | Exécuté 2022 | Ouvertures en LFI 2023 | Ouvertures après annulation en LFG 2023 | Exécuté 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1227,7 +1201,7 @@ Tableau n° 13 :  crédits de paiement du budget général de l’État consacr�
 | Dont 174 | 1,4 | 1,4 | 1,3 | 2,3 | 1,2 | 1,2 |
 | Dont 362 | 0,4 | 0,8* | 0,8 | 0,3 | 0,3 | 0,3 |
 
-* : 0,4 M€ ouverts en LFI 2022 auxquels s’ajoutent 0,4 M€ liés à des reports de 2021 sur 2022 Source : Cour des comptes à partir des données de la DGEC et de Chorus
+- **Note** : * : 0,4 M€ ouverts en LFI 2022 auxquels s’ajoutent 0,4 M€ liés à des reports de 2021 sur 2022 Source : Cour des comptes à partir des données de la DGEC et de Chorus
 <!-- /tableau -->
 
 En 2023, les crédits consommés au titre des aides Ma Prime Rénov’ sur le programme 174 s’élèvent à 2,0 Md€ en AE et à seulement 1,2 Md€ en CP, à un niveau presque identique à celui de 2022 (2,0 Md€ en AE et 1,3 Md€ en CP). L’exécution est marquée par une forte sous-consommation en CP qui a conduit à l’annulation de crédits par la loi de fin de gestion 2023 (à hauteur de 0,4 Md€ en AE et 1,1 Md€ en CP) et à un redéploiement de 0,04 Md€ d’AE et CP vers les aides aux véhicules propres. Cette annulation résulte du rythme de demandes de paiement plus faible qu’attendu et de décisions de gestion budgétaire prises en 2023 pour réduire le niveau de la trésorerie de l’ANAH fléchée sur Ma Prime Rénov’ : d’une part, le versement de l’intégralité du solde de la contribution France relance sur le programme 362 (287,1 M€) ; d’autre part, la mobilisation de la trésorerie fléchée de l’ANAH à hauteur de 585,3 M€37. Ainsi, en 2023, la ventilation des crédits du budget général de l’État consommés au titre des aides Ma Prime Rénov’, portés par les programmes 174 et 362, a été calibrée pour dépenser la totalité des AE mis à disposition de l’ANAH en 2021 et 2022 au titre du plan de relance (1 655,1 M€).
@@ -1274,10 +1248,8 @@ Pour le chèque « standard », les crédits prévus en LFI 2023 s’élevaient 
 
 Les reliquats de chèque énergie exceptionnels ouverts en 2021 et en 2022 engendrent un reste à payer à fin 2023 de 345 M€ qui concerne principalement le chèque énergie exceptionnel 2022 (327 M€)44. Le tableau suivant détaille le reste à payer cumulé à fin 2023, par type de chèque énergie exceptionnel :
 
-###### Tableau n° 15 : ouverture et consommation d’AE et de CP, Restes-à-payer cumulés liés aux chèques énergie exceptionnels sur 2022 et 2023 (M€)
-
 <!-- tableau id=p044-t259 pages=44 -->
-Tableau n° 15 :  ouverture et consommation d’AE et de CP, Restes-à-payer cumulés liés aux chèques énergie exceptionnels sur 2022 et 2023 (M€)
+- **Titre** : Tableau n° 15 :  ouverture et consommation d’AE et de CP, Restes-à-payer cumulés liés aux chèques énergie exceptionnels sur 2022 et 2023 (M€)
 
 |  | Année N | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -1306,9 +1278,9 @@ Tableau n° 15 :  ouverture et consommation d’AE et de CP, Restes-à-payer cum
 | › | AE engagés nets des REJB (1) | 2 230 | -405 |
 | › | CP consommés (2) | 1 094 | 582 |
 | › | Restes à payer cumulés | 1 332 | 345 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEC et de Chorus
+- **Source** : Cour des comptes à partir des données de la DGEC et de Chorus
+<!-- /tableau -->
 
 automatique de son montant sur sa facture d’énergie pour les années suivantes (sans démarche à faire de sa part). En 2022, un « espace bénéficiaires » a été mis à disposition des bénéficiaires sur le site du chèque énergie permettant de disposer d’un récapitulatif de leurs informations. 44 Le reste-à-payer au 31/12/23 sera connu début 2024 après traitement des dégagements 2023.
 
@@ -1378,10 +1350,8 @@ Le programme a été consommé en 2023 à un niveau en forte augmentation par ra
 
 Déjà mobilisé en 2022 pour financer les acomptes sur les boucliers tarifaires électricité et gaz et la remise carburant52, le programme 345 a financé en 2023 les mesures exceptionnelles de protection aux consommateurs53 pour un total de 15,2 Md€ soit 75 % du montant des crédits. Ces mesures sont regroupées dans l’action 17 du programme. Le montant restant, 5 Md€, a couvert les charges traditionnelles de service public de l’énergie54 dont 3,2 Md€ concerne le soutien en zone non interconnectée (ZNI).
 
-###### Tableau n° 16 : consommation des crédits du programme 345 en 2022 et en 2023
-
 <!-- tableau id=p048-t459 pages=48 -->
-Tableau n° 16 :  consommation des crédits du programme 345 en 2022 et en 2023
+- **Titre** : Tableau n° 16 :  consommation des crédits du programme 345 en 2022 et en 2023
 
 | En € › Actions | Crédits P. 345 consommés en 2022 › AE | Crédits P. 345 consommés en 2022 › CP | Crédits P. 345 consommés en 2023 › AE | Crédits P. 345 consommés en 2023 › CP |
 | --- | --- | --- | --- | --- |
@@ -1407,18 +1377,16 @@ LES POLITIQUES PUBLIQUES
 | 15. Frais divers | 60 943 670 | 60 512 710 | 87 719 646 | 87 883 770 |
 | 17. Mesures exceptionnelles de protection des consommateurs | 4 620 782 042 | 4 620 653 093 | 15 168 958 880 | 15 169 087 829 |
 | TOTAL | 12 139 312 976 | 12 138 753 067 | 20 169 891 125 | 20 170 184 198 |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir des chiffres Chorus)
+- **Source** : Cour des comptes (à partir des chiffres Chorus)
+<!-- /tableau -->
 
 Sur ce montant total de 15,2 Md€, 65 % des crédits ont financé les mesures de soutien à l’électricité (sous-action 17-01) soit un montant de 9,9 Md€ en AE et CP. Les mesures de soutien au gaz (sous-action 17-02) ont constitué le reste (35 %) pour un montant de 5,4 Md€ en AE et CP. Le montant de 15,2 Md€ intègre également le remboursement par l’ASP du trop-perçu sur la mesure carburant en 2022 (102,3 M€).
 
 Ces mesures qui ont représenté 75 % de l’exécution des crédits du programme en 2023 consistent en une multiplicité de dispositifs à destination des consommateurs d’électricité et de gaz, opérés par la CDC55 ou par l’ASP56 (cf. présentation des mesures en Annexe n° 6 :).
 
-###### Tableau n° 17 : crédits consommés action 17
-
 <!-- tableau id=p049-t410 pages=49 -->
-Tableau n° 17 :  crédits consommés action 17
+- **Titre** : Tableau n° 17 :  crédits consommés action 17
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -1426,9 +1394,9 @@ Tableau n° 17 :  crédits consommés action 17
 | 17-02 mesures à destination des consommateurs de gaz | 5 369 656 664 | 5 369 785 613 |
 | 17-03 récupération du trop-perçu mesure carburant | -102 300 000 | -102 300 000 |
 | Total action 17 | 15 168 958 880 | 15 169 087 829 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 ###### 2 - L’évolution à la baisse du coût brut des mesures exceptionnelles de protection des consommateurs
 
@@ -1586,32 +1554,28 @@ LES POLITIQUES PUBLIQUES
 
 57
 
-###### Tableau n° 18 : évolution du montant des mesures exceptionnelles financées par le programme 345 en 2023
-
 <!-- tableau id=p057-t151 pages=57 -->
-Tableau n° 18 :  évolution du montant des mesures exceptionnelles financées par le programme 345 en 2023
+- **Titre** : Tableau n° 18 :  évolution du montant des mesures exceptionnelles financées par le programme 345 en 2023
 
 | Évolution du montant des mesures exceptionnelles | LFI 2023 (€) | % | Exécution 2023 (€) | % |
 | --- | --- | --- | --- | --- |
 | Action 17 : mesures exceptionnelles à destination des consommateurs | 17 921 640 423 |  | 15 169 087 829 |  |
 | dont 17-01 : mesures à destination des consommateurs d’électricité | 8 879 488 91 | 49,5 % | 9 901 602 216 | 65,3 % |
 | dont 17-02 : mesures à destination des consommateurs de gaz | 9 042 151 508 | 50,5 % | 5 369 785 613 | 35,4 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
-###### Tableau n° 19 : évolution des montants des mesures exceptionnelles durant l’exécution 2023 du programme 345
-
 <!-- tableau id=p057-t350 pages=57 -->
-Tableau n° 19 :  évolution des montants des mesures exceptionnelles durant l’exécution 2023 du programme 345
+- **Titre** : Tableau n° 19 :  évolution des montants des mesures exceptionnelles durant l’exécution 2023 du programme 345
 
 | Évolution des recettes EnR (charges négatives) et des dépenses des mesures exceptionnelles | Charges négatives et coûts bruts des mesures exceptionnelles | Montant net des mesures exceptionnelles |
 | --- | --- | --- |
 | LFI 2023 | Charges négatives : - 32 Md€ Mesures exceptionnelles : 49,9 Md€ | 17,9 Md€ |
 | › Exécution 2023 | Charges négatives : -11,5 Md€ Mesures exceptionnelles : 26,6 Md€ | 15,2 Md€ |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 7 - La gestion de la trésorerie du programme par les calendriers de paiement pose à nouveau la question de la réforme du mode de paiement des charges de service public à cheval sur deux exercices
 
@@ -1755,10 +1719,8 @@ concours n’est pas directement retracée dans Chorus, ce qui rend sa lecture d
 
 En 2023, 51 % des CP ouverts sur le programme 203 sont financés sur fonds de concours77 (44,5 % en AE). Cette proportion se retrouve dans les exécutions puisque, d’après la DGITM, 4 307,5 M€ concernent des fonds de concours (3 977,1 M€ en AE). Outre la régénération ferroviaire (1 797 M€ de CP), financée sur le fonds de concours SNCF78, de nombreuses autres actions sont financées à 100 % sur fonds de concours, essentiellement AFIT France, listés dans le tableau n°20 ci-dessous, pour un total de 2 510,8 M€ en CP. Ainsi, en CP, 45 % des interventions (titre 6), la quasi-totalité du titre 5 et un tiers du titre 3 sont financées sur fonds de concours.
 
-###### Tableau n° 20 : consommations sur les sous actions fonds de concours et principaux contributeurs (M€)
-
 <!-- tableau id=p065-t323 pages=65 -->
-Tableau n° 20 :  consommations sur les sous actions fonds de concours et principaux contributeurs (M€)
+- **Titre** : Tableau n° 20 :  consommations sur les sous actions fonds de concours et principaux contributeurs (M€)
 
 | Ss. action | Ss. Action libellé | Exécution › AE | Exécution › CP |  | Principaux contributeurs › AFIT France/Autres |
 | --- | --- | --- | --- | --- | --- |
@@ -1778,9 +1740,9 @@ Tableau n° 20 :  consommations sur les sous actions fonds de concours et princi
 | Total |  | 3 977,1 | 4 307,5 |  |  |
 | dont AFIT France principal contributeur |  | 2 180,4 | 2 510,8 |  |  |
 | dont SNCF principal contributeur |  | 1 796,7 | 1 796,7 |  |  |
-<!-- /tableau -->
 
-Source : DGITM
+- **Source** : DGITM
+<!-- /tableau -->
 
 Les rapporteurs de la Cour des comptes ont bien noté que les RAP79 donnent le détail des crédits fonds de concours du P203 versés par l’agence, par sous-action. Ils ont également noté l’inclusion, pour la première fois, dans la partie « opérateur AFIT France » du RAP 2022, d’une décomposition des investissements de l’agence selon la destination (par exemple : ferroviaire existant, ferroviaire fret, route CPER, etc. - décomposition qui figure déjà dans le rapport d’activité de l’opérateur). Ils soulignent l’intérêt de cette démarche. Cependant, l’information sur la part des dépenses transitant par le P203, pour chaque destination, n’est pas disponible.
 
@@ -1842,10 +1804,8 @@ LES POLITIQUES PUBLIQUES
 
 69
 
-###### Tableau n° 21 : facteurs d'évolution de la masse salariale hors CAS Pensions en 2022 et 2023
-
 <!-- tableau id=p069-t152 pages=69 -->
-Tableau n° 21 :  facteurs d'évolution de la masse salariale hors CAS Pensions en 2022 et 2023
+- **Titre** : Tableau n° 21 :  facteurs d'évolution de la masse salariale hors CAS Pensions en 2022 et 2023
 
 | En M€ | 2023 | 2022 |
 | --- | --- | --- |
@@ -1866,9 +1826,9 @@ Tableau n° 21 :  facteurs d'évolution de la masse salariale hors CAS Pensions 
 | Autres variations de dépenses | 6,19* | 7,98 |
 | Dépenses de personnel N | 1899,20 | 1917,82 |
 | Dépenses de personnel N hors dépenses au profil atypique | 1884,34 | 1825,03 |
-<!-- /tableau -->
 
-Source : données ministères. *Comprend notamment les dépenses couvertes par fonds de concours en 2023 (8,78 M€), les rétablissements des indus de rémunérations (-11,84 M€), l’indemnité pouvoir d’achat (7,09 M€).
+- **Source** : données ministères. *Comprend notamment les dépenses couvertes par fonds de concours en 2023 (8,78 M€), les rétablissements des indus de rémunérations (-11,84 M€), l’indemnité pouvoir d’achat (7,09 M€).
+<!-- /tableau -->
 
 L’augmentation du point d’indice de la fonction publique représente le premier facteur d’évolution de la masse salariale HCAS portée par le programme 217. Elle inclut l’extension en année pleine de la revalorisation de 3,5 % de la valeur du point d’indice de la fonction publique à compter du 1er juillet 2022 (22,44 M€) et la revalorisation de 1,5 % à compter du 1er juillet 2023 (9,95 M€)88.
 
@@ -1948,10 +1908,8 @@ LES POLITIQUES PUBLIQUES
 
 73
 
-###### Tableau n° 22 : exécution du fonds vert en 2023 (en M€)
-
 <!-- tableau id=p073-t138 pages=73 -->
-Tableau n° 22 :  exécution du fonds vert en 2023 (en M€)
+- **Titre** : Tableau n° 22 :  exécution du fonds vert en 2023 (en M€)
 
 | Axes | AE | LFI | LFI › CP | AE | Exécuté › AE | Exécuté › CP | Mesures | AE | Exécuté › AE | Exécuté › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1976,19 +1934,17 @@ Tableau n° 22 :  exécution du fonds vert en 2023 (en M€)
 | + |  |  |  |  |  |  | Communication | 0,68 |  | 0,28 |
 | + |  |  |  |  |  |  | Restructuration des locaux d’activité | 23,50 |  | 6,14 |
 | Total | 2000 |  | 500 |  | 1999,43 | 301,67 |  |  |  |  |
-<!-- /tableau -->
 
-Source : LFI 2023, Exécution Chorus, mise en forme Cour des comptes
+- **Source** : LFI 2023, Exécution Chorus, mise en forme Cour des comptes
+<!-- /tableau -->
 
 Si les crédits relèvent majoritairement de dépenses d’intervention (titre 6, cf. Tableau n° 23 :), et notamment du compte 63 (transferts aux collectivités territoriales), une part non négligeable a été exécutée sur d’autre titres, et notamment du titre 32 (subvention pour charges de service public). Le ministère indique qu’il s’agit d’erreurs d’imputation de crédits transférés aux opérateurs chargés d’assister les services de l’État pour l’instruction des dossiers. La DGALN indique avoir précisé les consignes et prévoit d’en contrôler la bonne application.
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Tableau n° 23 : exécution du fonds vert par compte budgétaire (en M€)
-
 <!-- tableau id=p074-t138 pages=74 -->
-Tableau n° 23 :  exécution du fonds vert par compte budgétaire (en M€)
+- **Titre** : Tableau n° 23 :  exécution du fonds vert par compte budgétaire (en M€)
 
 | Compte budgétaire | AE | CP |
 | --- | --- | --- |
@@ -1999,9 +1955,9 @@ Tableau n° 23 :  exécution du fonds vert par compte budgétaire (en M€)
 | 63 | 1 481,87 | 188,73 |
 | 64 | 177,59 | 42,10 |
 | Total | 1 999,43 | 301,67 |
-<!-- /tableau -->
 
-Source : données Chorus
+- **Source** : données Chorus
+<!-- /tableau -->
 
 Le tableau de bord91 retrace un ensemble de 18 165 dossiers déposés, dont 10 440, soit 57 %, ont été acceptés et subventionnés à hauteur de 2 Md€, soit près de 100 % de l’enveloppe engagée en 2023. Le taux de refus apparait très faible, seuls 2 508 dossiers ayant refusés ou classés sans suites (24 %), le reste étant toujours en cours d’instruction.
 
@@ -2274,20 +2230,18 @@ DES MOYENS TOUJOURS EN CROISSANCE, MAIS DES MISSIONS DISPARATES
 0
 
 <!-- tableau id=p087-t291 pages=87 -->
-P. 380 P. 113 P. 159 P. 355 P. 181 P. 217 P. 205 P. 174 P. 203 P. 345
+- **Titre** : P. 380 P. 113 P. 159 P. 355 P. 181 P. 217 P. 205 P. 174 P. 203 P. 345
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 0 | 10 | 0 | 0 | 70 | 1 | 5617 | 2345 | 1668 | 0 |
 | Dépenses budgétaires | 302 | 339 | 497 | 905 | 1109 | 2994 | 357 | 4987 | 8624 | 20170 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
-###### Tableau n° 24 : les cinq principales dépenses fiscales de la mission EDMD en 2023
-
 <!-- tableau id=p087-t384 pages=87 -->
-Tableau n° 24 :  les cinq principales dépenses fiscales de la mission EDMD en 2023
+- **Titre** : Tableau n° 24 :  les cinq principales dépenses fiscales de la mission EDMD en 2023
 
 | Dépense fiscale | Impact environnemental | 2021 (r.) | 2022 (r.) | 2023 (p.) | 2023 (a.) | 2024 (p.) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2329,19 +2283,17 @@ l’essentiel par le programme 181 – Prévention des risques (747,1 M€), abo
 
 Le principal mode de financement des opérateurs de la mission reste les taxes affectées, pour un montant évalué en 2023 à 6,10 Md€115, en croissance par rapport à l’exécution 2022 (+15 %). Ces taxes affectées, au nombre de 17, bénéficient à treize opérateurs rattachés à la mission, et en premier lieu à l’AFIT France (2,75 Md€) et aux six agences de l’eau (2,20 Md€). Les autres établissements concernés sont notamment la Société du Grand Paris (SGP) et Voies navigables de France (VNF).
 
-###### Tableau n° 25 : financement des opérateurs de la mission EDMD
-
 <!-- tableau id=p089-t306 pages=89 -->
-Tableau n° 25 :  financement des opérateurs de la mission EDMD
+- **Titre** : Tableau n° 25 :  financement des opérateurs de la mission EDMD
 
 |  | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
 | SCSP depuis la mission EDMD | 1 474 | 1 415 | 1 515 | 1 670 |
 | Taxes affectées | 5 499 | 5 215 | 5 297 | 6 097 |
 | Budget opérateurs | 11 794 | 12 340 | 13 122 | 14 519 |
-<!-- /tableau -->
 
-Source : Cour des comptes – Les données 2023 relatives aux taxes affectées et au budget des opérateurs sont estimatives
+- **Source** : Cour des comptes – Les données 2023 relatives aux taxes affectées et au budget des opérateurs sont estimatives
+<!-- /tableau -->
 
 L’augmentation du produit des taxes affectées sur l’exercice 2023 résulte principalement de l’augmentation du produit de la « Fraction affectée du produit du relèvement du tarif de taxe intérieure de consommation sur les produits énergétiques (TICPE) sur le carburant gazole », au bénéfice de l’AFIT France, qui passe de 1,25 Md€ en 2022 à 1,91 Md€ en 2023, la croissance devant se poursuivre en 2024 (2,09 Md€). Cette taxe est plafonnée, mais son plafond est réévalué chaque année « de manière à financer les dépenses opérationnelles de l’AFIT France inscrite dans le projet de loi d’orientation des mobilités »116, à la hausse ou à la baisse, ce qui rend le principe même de plafonnement peu opérant.
 
@@ -2535,10 +2487,8 @@ La Cour formule la recommandation suivante :
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p102-t118 pages=102 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2666,10 +2616,8 @@ De ce montant, il convient d’enlever le montant des recettes (charges négativ
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
 
-###### Tableau n° 26 : évolution du montant brut des mesures exceptionnelles de protection des consommateurs financées par le programme 345 en 2023 (hors prise en compte des recettes EnR)
-
 <!-- tableau id=p114-t123 pages=114 -->
-Tableau n° 26 :  évolution du montant brut des mesures exceptionnelles de protection des consommateurs financées par le programme 345 en 2023 (hors prise en compte des recettes EnR)
+- **Titre** : Tableau n° 26 :  évolution du montant brut des mesures exceptionnelles de protection des consommateurs financées par le programme 345 en 2023 (hors prise en compte des recettes EnR)
 
 |  | en millions d'€ |  | LFI 2023 |  | févr-23 |  | mars-23 |  | mai-23 |  | juil-23 |  | sept-23 |  | déc-23 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2686,9 +2634,9 @@ Tableau n° 26 :  évolution du montant brut des mesures exceptionnelles de prot
 | Solde remise carburant |  |  | 0 |  | 0 |  | -99 |  | -99 |  | -103 |  | -103 |  | -102 |
 | Total hors remise carburant |  | 49900 |  | 36153 |  | 33810 |  | 33715 |  | 25037 |  | 27279 |  | 26729 |  |
 | Total |  | 49900 |  | 36153 |  | 33711 |  | 33616 |  | 24934 |  | 27176 |  | 26627 |  |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 ###### Présentation des mesures exceptionnelles de protection des consommateurs d’électricité et de gaz financées par le programme 345 en 2023
 
@@ -2781,10 +2729,8 @@ La répartition globale par action et sous-action est la suivante :
 <!-- p. 121 -->
 <!-- entete-page: ANNEXES 121 -->
 
-###### Tableau n° 27 : montant des charges de service public calculé par la CRE (délibération du 21 septembre 2023)
-
 <!-- tableau id=p121-t109 pages=121 -->
-Tableau n° 27 :  montant des charges de service public calculé par la CRE (délibération du 21 septembre 2023)
+- **Titre** : Tableau n° 27 :  montant des charges de service public calculé par la CRE (délibération du 21 septembre 2023)
 
 | Actions | Sous-actions | en € |
 | --- | --- | --- |
@@ -2809,9 +2755,9 @@ Tableau n° 27 :  montant des charges de service public calculé par la CRE (dé
 |  | 15.03 Compléments de prix ARENH | -1 437 325 |
 |  | Total | 70 906 880 |
 | Total |  | -10 679 196 730 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 Le montant des charges négatives par le ministère en 2023
 
@@ -2820,10 +2766,8 @@ Quant aux charges négatives recouvrées ou déduites qui s’élèvent à 11,5 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
 
-###### Tableau n° 28 : les charges négatives versées ou déduites en 2023
-
 <!-- tableau id=p122-t095 pages=122 -->
-Tableau n° 28 :  les charges négatives versées ou déduites en 2023
+- **Titre** : Tableau n° 28 :  les charges négatives versées ou déduites en 2023
 
 | CSPE 2023 charges négatives (en €) | 2023 | Janv-24 | Total |
 | --- | --- | --- | --- |
@@ -2832,9 +2776,9 @@ Tableau n° 28 :  les charges négatives versées ou déduites en 2023
 | dont charges déduites (hors EDF) | -344 657 227 | 0 | -344 657 227 |
 | dont charges déduites EDF | -9 938 259 774 | -287 744 487 | -10 226 004 262 |
 | Total | -11 578 025 482 | -389 270 411 | -11 967 295 893,02 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 <!-- p. 123 -->
 <!-- entete-page: ANNEXES 123 -->
@@ -3033,10 +2977,8 @@ Le reste à payer total des engagements pris avant fin 2022 dans le scénario ha
 
 La maquette budgétaire du programme 345 a été profondément remaniée dans son volet performance. Les modifications et création d’objectifs et indicateurs apparaissent en grisé. Les objectifs et indicateurs repris en 2024 apparaissent en jaune, les suppressions d’objectifs et d’indicateurs apparaissent en bleu.
 
-###### Tableau n° 30 : évolution du volet performance du programme 345
-
 <!-- tableau id=p133-t218 pages=133 -->
-Tableau n° 30 :  évolution du volet performance du programme 345
+- **Titre** : Tableau n° 30 :  évolution du volet performance du programme 345
 
 |  |  | Objectifs |  | Indicateurs |
 | --- | --- | --- | --- | --- |
@@ -3049,9 +2991,9 @@ Tableau n° 30 :  évolution du volet performance du programme 345
 | › | Objectif n°3 : contribuer à la péréquation tarifaire dans les ZNI assorti |  | Ratio du montant pris en charge par la CSPE par rapport au coût total de production par ZNI |  |
 | › | Objectif n°4 : « contribuer à porter à au moins 6,5 gigawatts les capacités installées d’effacement en 2023 » |  | -capacités d’effacement -prix clearing de l’appel d’offres effacement contractualisé pour l’année (€/MW) |  |
 | › | Objectif 5 : « développer une filière de l’hydrogène renouvelable et décarbonée |  | Compensation du différentiel entre les coûts de production de l’hydrogène décarboné et les coûts de production de l’hydrogène fossile |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir des PAP 2023 et 2024 du programme 345)
+- **Source** : Cour des comptes (à partir des PAP 2023 et 2024 du programme 345)
+<!-- /tableau -->
 
 Les objectifs, indicateurs et cibles du volet performance du programme 345, qui proviennent du CAS Transition énergétique sont au nombre de deux: un objectif n° 1 « contribuer à porter à 40 % la part des énergies renouvelables (EnR) dans la production d'électricité en 2030 », avec pour indicateur la part des énergies renouvelables dans la production d’électricité; et un objectif n° 2 « contribuer à l'injection annuelle de 6 TWh de biométhane à l'horizon 2023 », avec pour indicateur le volume de biométhane injecté, complété par deux indicateurs supplémentaires en 2023 : la part des énergies renouvelables dans la consommation de gaz en 2030 ; la rémunération de référence moyenne des nouveaux contrats de soutien pour l’injection de gaz.
 
@@ -3105,10 +3047,8 @@ Concernant les AE, la non consommation s’élève à 2 426,9 M€ (3 041 M€ e
 
 A – Les effectifs sous plafond des opérateurs
 
-###### Tableau n° 31 : plafonds d’effectifs des opérateurs de la mission 2017-2023 (LFI+LFR/LFG)
-
 <!-- tableau id=p137-t174 pages=137-138 -->
-Tableau n° 31 :  plafonds d’effectifs des opérateurs de la mission 2017-2023 (LFI+LFR/LFG)
+- **Titre** : Tableau n° 31 :  plafonds d’effectifs des opérateurs de la mission 2017-2023 (LFI+LFR/LFG)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Évolution 2017-2023 | Évolution 2017-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3227,10 +3167,8 @@ La faiblesse des moyens de fonctionnement mobilisés (3-4 ETP) pour l’AFIT Fra
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
 
-##### Annexe n° 14 : état des lieux des contrats d’objectifs et de performance des opérateurs
-
 <!-- tableau id=p142-t119 pages=142-143 -->
-Annexe n° 14 :  état des lieux des contrats d’objectifs et de performance des opérateurs
+- **Titre** : Annexe n° 14 :  état des lieux des contrats d’objectifs et de performance des opérateurs
 
 | Prog. | Opérateurs | Statut | COP en vigueur |
 | --- | --- | --- | --- |

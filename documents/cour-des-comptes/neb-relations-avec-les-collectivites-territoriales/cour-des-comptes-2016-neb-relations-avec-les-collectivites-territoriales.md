@@ -221,18 +221,16 @@ Ces dotations fonctionnant selon une logique d’appel à projets, il y a néces
 <!-- p. 15 -->
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 15 -->
 
-###### Tableau n° 1 : Évolution des crédits exécutés de la mission entre 2012 et 2016
-
 <!-- tableau id=p015-t217 pages=15 -->
-Tableau n° 1 :  Évolution des crédits exécutés de la mission entre 2012 et 2016
+- **Titre** : Tableau n° 1 :  Évolution des crédits exécutés de la mission entre 2012 et 2016
 
 | M€ | 2012 | 2013 | 2014 | 2015 | 2016 | Évolution 2016/2012 | 2014/ 2013 | 2015/ 2014 | 2016/ 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 2 677,3 | 2 709,7 | 2 775,9 | 3 005,2 | 3 726,6 | 39% | 2,4% | 8,3% | 24,0% |
 | CP | 2 661,4 | 2 720,6 | 2 738,0 | 2 747,6 | 2 813,7 | 6% | 0,6% | 0,4% | 2,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les trois principales dotations globales de décentralisation au profit des communes, des départements et des régions ont évolué entre 2015 et 2016, principalement du fait de reports de 2015 sur 2016 concernant la DGD des communes16. Les DGD des départements et des régions ont peu évolué entre 2015 et 2016.
 
@@ -288,10 +286,8 @@ Au total, sur les trois dotations d’investissement (DETR, DPV et DSIL), on rel
 <!-- p. 19 -->
 <!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 19 -->
 
-###### Tableau n° 2 : Crédits en AE et CP dédiés à la DETR, à la DPV et à la DSIL
-
 <!-- tableau id=p019-t280 pages=19 -->
-Tableau n° 2 :  Crédits en AE et CP dédiés à la DETR, à la DPV et à la DSIL
+- **Titre** : Tableau n° 2 :  Crédits en AE et CP dédiés à la DETR, à la DPV et à la DSIL
 
 | M€ | DETR › AE | DETR › CP | DDU/ DPV › AE | DDU/ DPV › CP | DSIL › AE | DSIL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -308,9 +304,9 @@ Tableau n° 2 :  Crédits en AE et CP dédiés à la DETR, à la DPV et à la DS
 | Crédits disponibles 2016 | 816,0 | 613,1 | 100,8 | 63,3 | 790,6 | 44,2 |
 | Exécution 2016 | 770,6 | 591,224 | 88,6 | 62,4 | 790,6 | 42,4 |
 | LFI 2017 | 996 | 718,7 | 150 | 88,4 | 570 | 232 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 D’autre part, des ajustements de compensation au titre des dotations générales de décentralisation (DGD) ont induit une augmentation de crédits au titre des DGD du BOP n° 2 de 1,8 M€ en AE et en CP entre la LFI 2015 et la LFI 2016. Ces crédits, pour l’essentiel votés par amendement en LFI 2016, avaient vocation à procéder à plusieurs corrections des compensations versées aux collectivités au titre des transferts, créations et extensions de compétences25.
 
@@ -323,10 +319,8 @@ D’autre part, des ajustements de compensation au titre des dotations général
 
 Les prévisions pour l’indemnisation des collectivités territoriales au titre des calamités publiques sont, par nature, difficiles à établir dans le cadre du projet de loi de finances, le responsable de programme ne connaissant pas à l’avance le montant exact des indemnisations qui dépendent du contrôle de plusieurs corps d’inspections26 et des arbitrages interministériels.
 
-###### Tableau n° 3 : Crédits en AE et CP dédiés aux « calamités publiques »
-
 <!-- tableau id=p020-t312 pages=20 -->
-Tableau n° 3 :  Crédits en AE et CP dédiés aux « calamités publiques »
+- **Titre** : Tableau n° 3 :  Crédits en AE et CP dédiés aux « calamités publiques »
 
 | M€ | AE | CP |
 | --- | --- | --- |
@@ -339,9 +333,9 @@ Tableau n° 3 :  Crédits en AE et CP dédiés aux « calamités publiques »
 | Crédits disponibles 2016 | 40 | 35 |
 | Exécution 2016 | 29 | 29 |
 | LFI 2017 | 54 | 19 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGCL
+- **Source** : Cour des comptes d’après DGCL
+<!-- /tableau -->
 
 la compensation des postes d’ouvriers des parcs et ateliers chargés de la gestion des ports départementaux et des ports d’intérêt national, transférés par le ministère de l’environnement, de l’énergie et de la mer en application de la loi LRL de 2004) ; Augmentation de 0,5 M€ pour la DGD « domaine public fluvial » (ajustement de la compensation du transfert au 1er janvier 2015 des services du ministère de l’environnement, de l’énergie et de la mer chargés de la gestion du domaine public fluvial de la Sèvre niortaise, du Mignon et des Autizes). 26 Conseil général de l’agriculture, de l’alimentation et des espaces ruraux, conseil général de l’environnement et du développement durable, inspection générale de l’administration et inspection générale des finances.
 
@@ -350,10 +344,8 @@ la compensation des postes d’ouvriers des parcs et ateliers chargés de la ges
 
 ### 1.2 La gestion infra-annuelle des crédits
 
-###### Tableau n° 4 : Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p021-t236 pages=21 -->
-Tableau n° 4 :  Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 4 :  Des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ | Programme 119 › AE | Programme 119 › CP | Programme 122 › AE | Programme 122 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -375,9 +367,9 @@ Tableau n° 4 :  Des crédits initiaux aux crédits consommés (en M€)
 | Annulation de crédits gelés (d) | 41,5 | 147,2 |  |  | 41,5 | 147,2 |
 | Crédits disponibles | 3 515,1 | 2 533,3 | 561,2 | 535,3 | 4 021,0 | 2 907,7 |
 | Crédits consommés | 3 435,4 | 2 491,9 | 291,2 | 321,8 | 3 726,6 | 2 813,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1.2.1 Une réserve de précaution au périmètre trop large, imparfaitement appliquée et présentant d’importantes limites
 
@@ -665,10 +657,8 @@ performances de l’emploi de ces crédits » : en l’absence de toute disposit
 
 Dans l’ensemble, les dépenses exceptionnelles évoluent de la manière suivante :
 
-###### Tableau n° 5 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
-
 <!-- tableau id=p037-t352 pages=37 -->
-Tableau n° 5 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
+- **Titre** : Tableau n° 5 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
 
 | M€ | Communes en difficulté › AE | Communes en difficulté › CP | Calamités publiques › AE | Calamités publiques › CP | TDIL › AE | TDIL › CP | Restruct. Défense41 › AE | Restruct. Défense41 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,9 +671,9 @@ Tableau n° 5 : Programmation et exécution de certaines aides exceptionnelles a
 | DRICE 2016 | 2 | 2 | 15 | 5 | 93 | 93 | 0 | 0 |
 | Crédits disponibles 2016 | 2 | 2 | 40 | 35 | 87 | 87 | 1 | 1 |
 | Exécution 2016 | 2 | 2 | 29 | 29 | 87 | 86 | 1 | 1 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur, DGCL (hors retraits et recyclages d’AE).
+- **Source** : Ministère de l’intérieur, DGCL (hors retraits et recyclages d’AE).
+<!-- /tableau -->
 
 Au sein des dotations d’intervention, la question est posée du caractère inéluctable de la DGD bibliothèques.
 
@@ -726,10 +716,8 @@ Aucune étude ni analyse n’ayant été faite depuis lors, la Cour renouvelle l
 
 À droit constant et à pratique inchangée, des économies ne semblent pas possibles sur la majorité des dotations inscrites sur le budget général, compte tenu des obligations juridiques qui incombent à l’État. Par conséquent, la diminution des concours financiers de l’État aux collectivités territoriales en loi de finances initiale pour 2016 de 3,3 Md€ par rapport à l’exécution 2015 a été intégralement imputée sur les prélèvements sur recettes (contribution au redressement des finances publiques par une diminution de la part forfaitaire de la DGF).
 
-###### Tableau n° 6 : Comparaison LPFP – exécution 2016
-
 <!-- tableau id=p040-t385 pages=40 -->
-Tableau n° 6 :  Comparaison LPFP – exécution 2016
+- **Titre** : Tableau n° 6 :  Comparaison LPFP – exécution 2016
 
 | En CP (Md€) | 2016 |
 | --- | --- |
@@ -741,9 +729,9 @@ Tableau n° 6 :  Comparaison LPFP – exécution 2016
 | Contribution de la mission au CAS pensions (e) | 0,00 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 2,81 |
 | Écart Exécution-LPFP (III=I-II) | -0,01 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### 3.2 La soutenabilité à court et moyen terme
 
@@ -856,10 +844,8 @@ Recommandation 4 : (précisée) Appliquer la réserve de précaution à un péri
 
 ##### Annexe n° 1 : Échéancier du fonds d’investissement local
 
-##### Echéancier Fonds d'Investissement local
-
 <!-- tableau id=p047-t230 pages=47 -->
-Echéancier Fonds d'Investissement local
+- **Titre** : Echéancier Fonds d'Investissement local
 
 |  | CP 2016 | CP 2017 | CP 2018 | CP 2019 | CP 2020 | CP 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -872,9 +858,9 @@ Echéancier Fonds d'Investissement local
 | › CP année n / reste à payer sur AE 2017 |  | 14,11% | 35,25% | 43,42% | 35,44% | 30,50% |
 | Taux de consommation AE 2009 par millésime |  | 14,11% | 30,27% | 24,15% | 11,15% | 6,20% |
 | › Besoin de CP | 120 000 000,00 | 355 050 229,54 | 435 397 986,91 | 282 417 261,96 | 138 781 903,58 | 69 619 714,38 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->

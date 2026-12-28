@@ -42,7 +42,6 @@ Septembre 2020 Évaluation
 #### SEPTEMBRE 2020
 
 <!-- p. 5 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 3 SEPTEMBRE 2020 -->
 
 ## TABLE DES MATIÈRES
 
@@ -56,12 +55,10 @@ Septembre 2020 Évaluation
 
 <!-- p. 6 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 4 SEPTEMBRE 2020 -->
 
 ###### ANNEXES ................................................................................................................. 43
 
 <!-- p. 7 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 5 SEPTEMBRE 2020 -->
 
 ## RÉSUMÉ
 
@@ -79,7 +76,6 @@ Bien que s’apparentant à une baisse du coût du travail, le CICE avait des ob
 
 <!-- p. 8 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 6 SEPTEMBRE 2020 -->
 
 L’évaluation micro-économétrique menée par TEPP porte ici sur les années 2013-2016 (contre 2013-2015 précédemment, les données 2017 n’étant pas disponibles au moment de la rédaction). Par rapport aux années précédentes, les sources de données utilisées ont été multipliées et les méthodes statistiques ont été croisées, ce qui renforce la solidité des résultats. L’apport principal réside dans la méthode retenue pour prendre en compte les groupes. Désormais, les entreprises appartenant à un même groupe sont consolidées dans les estimations, ce qui permet d’éviter des hypothèses arbitraires sur la répartition du CICE entre les entreprises d’un même groupe.
 
@@ -93,7 +89,6 @@ L’évaluation macrosectorielle se déroule en deux parties. D’abord, l’OFC
 
 <!-- p. 9 -->
 <!-- entete-page: Résumé -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 7 SEPTEMBRE 2020 -->
 
 L’OFCE a choisi de privilégier cette dernière estimation, l’année 2017 étant potentiel-lement perturbée par d’autres mesures, dont l’annonce de la transformation du CICE en allègements de cotisations.
 
@@ -110,7 +105,6 @@ Ces estimations macroéconomiques ne sont pas à prendre au pied de la lettre, c
 [^2]: 2 La loi Pacte prévoit dans son article 221 que le comité a vocation à évaluer plus largement « les réformes visant au développement des entreprises adoptées par le Parlement, y compris celles relatives à leur niveau de charges sociales » et à apprécier « l’appropriation par les acteurs concernés et les éventuels effets indésirables des réformes ».
 
 <!-- p. 11 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 9 SEPTEMBRE 2020 -->
 
 ## INTRODUCTION
 
@@ -128,12 +122,11 @@ Le CICE, par sa nature fiscale, constituait donc un mécanisme de baisse du coû
 
 <!-- p. 12 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 10 SEPTEMBRE 2020 -->
 
 Tableau 1 – Créances déclarées relativement à la période couverte par les études
 
 <!-- tableau id=p012-t189 pages=12 -->
-(par année de versement des salaires)
+- **Titre** : (par année de versement des salaires)
 
 | Millésime | Redevables à l’IS › Nombre | Redevables à l’IS › Montant (millions €) | Redevables à l’IR › Nombre | Redevables à l’IR › Montant (millions €) | Total créances IS+IR › Nombre | Total créances IS+IR › Montant (millions €) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -143,10 +136,9 @@ Tableau 1 – Créances déclarées relativement à la période couverte par les
 | 2016* | 868 594 | 17 635 | 431 971 | 875 | 1 300 565 | 18 510 |
 | 2017* | 884 660 | 21 223 | 418 386 | 929 | 1 303 046 | 22 152 |
 
-* Au 31 août 2019.
+- **Note** : * Au 31 août 2019.
+- **Source** : DGFiP
 <!-- /tableau -->
-
-Source : DGFiP
 
 Ce dispositif a donné lieu à une démarche d’évaluation mise en place dès 2013, dans le cadre d’un comité de suivi institué par l’article 66 de la loi n° 2012-1510 du 29 décembre 2012, modifié par l’article 72 de la loi n° 2013-1278 du 29 décembre 2013.
 
@@ -156,7 +148,6 @@ La suppression du CICE a été actée dans la loi de finances pour 2018 et effec
 
 <!-- p. 13 -->
 <!-- entete-page: Introduction -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 11 SEPTEMBRE 2020 -->
 
 Cependant, à l’issue du rapport 2018 d’évaluation du CICE, le comité invitait à poursuivre les travaux dans plusieurs directions.
 
@@ -172,7 +163,6 @@ Une approche sectorielle et macroéconomique, à partir de données de la compta
 
 <!-- p. 14 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 12 SEPTEMBRE 2020 -->
 
 L’analyse macroéconomique comporte également ses propres limites, car elle repose sur des hypothèses et choix relatifs à la modélisation de l’économie dans son ensemble, au comportement des agents économiques, et dispose d’une puissance statistique bien moindre car on dispose de moins d’observations (données sur 38 branches au maximum) qu’au niveau des entreprises.
 
@@ -185,7 +175,6 @@ France Stratégie remercie les équipes de chercheurs et les membres du comité 
 [^1]: 1 Voir annexes 3 et 4 en fin de volume.
 
 <!-- p. 15 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 13 SEPTEMBRE 2020 -->
 
 # CHAPITRE 1
 
@@ -201,7 +190,6 @@ La méthode d’ensemble reste inchangée, avec une estimation de l’impact du 
 
 <!-- p. 16 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 14 SEPTEMBRE 2020 -->
 
 ### Une approche renouvelée de la mesure du CICE et de ses bénéficiaires
 
@@ -217,7 +205,6 @@ L’échantillon d’entreprises désormais mobilisé comporte donc des entrepri
 
 <!-- p. 17 -->
 <!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 15 SEPTEMBRE 2020 -->
 
 Les entreprises ne faisant pas partie d’un groupe fiscal sont intégrées à titre individuel dans l’échantillon, avec la contrainte qu’elles soient présentes également durant toute la période d’observation (2009-2016).
 
@@ -233,7 +220,6 @@ Afin de mesurer les effectifs moyens, deux sources de données sont mobilisées 
 
 <!-- p. 18 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 16 SEPTEMBRE 2020 -->
 
 - les effectifs moyens DADS sont calculés en tenant compte de la durée de chaque poste. Si par exemple un poste non annexe est occupé durant six mois, l’effectif moyen est de 0,5.
 
@@ -253,7 +239,6 @@ Une deuxième amélioration concerne la mesure de la masse salariale des entrepr
 
 <!-- p. 19 -->
 <!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 17 SEPTEMBRE 2020 -->
 
 ##### Un approfondissement des tests de robustesse
 
@@ -269,7 +254,6 @@ La méthode retenue est une stratégie d’identification en doubles différence
 
 <!-- p. 20 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 18 SEPTEMBRE 2020 -->
 
 La stratégie d’identification en doubles différences est valable sous deux conditions :
 
@@ -285,7 +269,6 @@ Parmi les améliorations apportées, une plus grande importance est accordée au
 
 <!-- p. 21 -->
 <!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 19 SEPTEMBRE 2020 -->
 
 Un autre axe d’amélioration concerne les tests de validité des instruments (tests de sur-identification d’Hansen). Dans les rapports précédents, la validité des instruments était fréquemment remise en question par les tests. Une explication possible de cette invalidité concernait certaines valeurs extrêmes d’une des variables de contrôle, le taux d’endettement, qui sont désormais corrigées dans ce nouvel exercice. Par ailleurs, le fait de choisir des instruments retardés de deux périodes au lieu d’une permet d’améliorer la validité globale de l’instrument pour certaines périodes.
 
@@ -297,7 +280,6 @@ Cette approche demeure différentielle, c’est-à-dire qu’elle cherche à ide
 
 <!-- p. 22 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 20 SEPTEMBRE 2020 -->
 
 L’absence d’effets pour les entreprises des trois premiers quartiles peut surprendre, dans la mesure où les effets trouvés pour les entreprises du quatrième quartile sont a contrario relativement forts, à partir de 2014 : 115 000 emplois créés ou sauvegardés en 2014, 105 000 en moyenne sur la période 2014-2015 et un peu moins de 100 000 sur la période 2014-2016, ce qui représente environ 5 % de l’emploi de ces entreprises, qui concentrent de l’ordre de 12-13 % des effectifs éligibles au CICE2.
 
@@ -315,7 +297,6 @@ de l’existence d’une variation du CICE pour pouvoir identifier l’effet du 
 
 <!-- p. 23 -->
 <!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 21 SEPTEMBRE 2020 -->
 
 − la deuxième explication pourrait être liée au fait que plus on avance dans le temps,
 
@@ -335,7 +316,6 @@ Enfin, des estimations visent à identifier un effet du CICE sur différentes va
 
 <!-- p. 24 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 22 SEPTEMBRE 2020 -->
 
 2013) apparaissent pour le quartile des entreprises les plus bénéficiaires du CICE, mais aucun effet n’est identifiable sur les marges ou la rentabilité économique.
 
@@ -351,7 +331,6 @@ Cette estimation parallèle montre que l’effet sur l’emploi est surtout iden
 
 <!-- p. 25 -->
 <!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 23 SEPTEMBRE 2020 -->
 
 En revanche, sur l’échantillon des groupes fiscaux, aucun effet sur l’emploi ne ressort significativement, y compris sur les groupes les plus bénéficiaires du CICE et quelle que soit la période considérée. Compte tenu de la manière dont l’échantillon a été constitué, il convient de prendre avec prudence cette absence d’effet significatif parmi les groupes. Elle peut aussi s’expliquer par le fait que les groupes sont en moyenne de plus grande taille, avec un chiffre d’affaires plus important, plus localisé dans l’industrie (voir infra), et in fine relativement moins exposés au CICE (en proportion de leur masse salariale) que les entreprises indépendantes.
 
@@ -369,7 +348,6 @@ Dans les services (échantillon de 75 150 entreprises ou groupes fiscaux), des e
 
 <!-- p. 26 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 24 SEPTEMBRE 2020 -->
 
 Dans l’industrie (échantillon de 23 389 entreprises ou groupes fiscaux), les effets sur l’emploi ressortent moins : des effets significativement différents de zéro n’apparais-sent que sur l’emploi en équivalent temps plein sur les troisième et quatrième quartiles en 2013 et 2014, mais pas sur les effectifs physiques.
 
@@ -389,7 +367,6 @@ Les résultats suggèrent que les élasticités de l’emploi aux exonérations 
 
 <!-- p. 27 -->
 <!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 25 SEPTEMBRE 2020 -->
 
 En revanche, une fois pris en compte l’effet des exonérations, l’effet du CICE ne ressort pas de façon spécifique pour les entreprises ayant une plus forte proportion de bas salaires. Or on pourrait s’attendre, de prime abord, à ce que l’effet du CICE, comme toute baisse du coût du travail, ressorte aussi plus fortement dans le quartile des entreprises ayant le plus de salariés à faible salaire.
 
@@ -404,7 +381,6 @@ CICE joue un rôle relativement moins important en termes de coût du travail, e
 Comme l’évoquent différents rapporteurs sur cette étude (voir annexe 3), cette analyse selon le niveau de salaire mériterait des investigations complémentaires.
 
 <!-- p. 29 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 27 SEPTEMBRE 2020 -->
 
 # CHAPITRE 2
 
@@ -426,7 +402,6 @@ Cette étape se décompose en plusieurs temps :
 
 <!-- p. 30 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 28 SEPTEMBRE 2020 -->
 
 2) Une fois les coefficients de ces modèles estimés, l’OFCE définit le contrefactuel à partir de ces mêmes équations sur la période 2013-2017, c’est-à-dire en calculant les valeurs des variables d’intérêt prédites par les modèles en l’absence du CICE, et ce pour chaque branche. Elle peut ainsi calculer sur cette période l’écart entre la valeur observée de chaque variable et celle « contrefactuelle » issue d’un modèle économique non affecté par le CICE. Un écart positif statistiquement significatif entre emploi « observé » dans la comptabilité nationale et niveau d’emploi simulé pour une branche une année donnée signifie que certains facteurs explicatifs, tels que des politiques publiques initiées après 2012, ont pu induire un surcroît d’emploi par rapport à ce que l’on pouvait attendre « normalement » de la dynamique de l’économie.
 
@@ -440,7 +415,6 @@ Ce travail sectoriel a été effectué à différents niveaux de détail de la n
 
 <!-- p. 31 -->
 <!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 29 SEPTEMBRE 2020 -->
 
 16 branches1, tandis que l’analyse la plus fine porte plus exactement sur 32 branches2. Cette seconde décomposition est celle qui est privilégiée car elle permet d’avoir une analyse plus détaillée et notamment de mener, en plus des estimations globales sur l’ensemble des branches, des estimations séparées entre les branches productrices de « biens » et celles productrices de « services »3, afin de mettre en évidence des effets différents entre ces deux grands domaines du système productif. On peut en effet imaginer que les comportements – d’emploi, de salaire, de prix d’exportation ou d’investissement – diffèrent entre ces deux grandes familles (pour des raisons d’exposition à la concurrence internationale, par exemple).
 
@@ -458,7 +432,6 @@ Cette méthode, qu’elle porte sur la désagrégation de l’économie en 17 ou
 
 <!-- p. 32 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 30 SEPTEMBRE 2020 -->
 
 Ce faible nombre d’observations rend aussi plus difficile le contrôle d’autres mesures coïncidentes tels le Pacte de responsabilité ou la Prime à l’embauche. Par ailleurs, le contrefactuel construit repose sur des hypothèses structurelles fortes. Si le modèle de comportement est mal spécifié, cela peut entraîner des biais d’estimation, notamment pour les branches non marchandes dont les comportements peuvent s’écarter fortement de la logique sous-tendant le comportement des branches marchandes.
 
@@ -478,7 +451,6 @@ Sur l’ensemble des branches, l’OFCE identifie une relation positive entre ce
 
 <!-- p. 33 -->
 <!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 31 SEPTEMBRE 2020 -->
 
 « attendu ou prédit ». Mais la significativité et la valeur des coefficients dépendent de la pondération retenue pour les secteurs : la relation n’est pas significative pour la pondération par le nombre d’entreprises ou la valeur ajoutée ; et sur 2013-2016, 1 point de CICE (rapporté à la masse salariale superbrute) aurait augmenté l’emploi d’une branche entre 0,5 % et 1,2 % par rapport à une autre branche, selon la pondération retenue (masse salariale, emploi, ou aucune pondération).
 
@@ -494,7 +466,6 @@ Des tests de robustesse des effets du CICE sur l’emploi ont été menés et te
 
 <!-- p. 34 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 32 SEPTEMBRE 2020 -->
 
 Graphique 1 – Relation entre CICE (rapporté à la masse salariale)
 
@@ -510,7 +481,6 @@ Source : OFCE (2020), Évaluation de l’impact du CICE, op. cit.
 
 <!-- p. 35 -->
 <!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 33 SEPTEMBRE 2020 -->
 
 La prise en compte de l’année 2017, en matière d’effet du CICE sur l’emploi, renforce l’ampleur des résultats, avec une élasticité dans les services compris entre 0,7 et 1,0. Il est certes possible que cet effet plus fort traduise une plus grande appropriation par les entreprises, et un effet du CICE qui croîtrait avec le temps. Mais l’estimation des effets du CICE apparaît particulièrement fragile cette année.
 
@@ -526,7 +496,6 @@ Une autre explication pourrait tenir à l’existence d’autres dispositifs pub
 
 <!-- p. 36 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 34 SEPTEMBRE 2020 -->
 
 Selon la même méthode, l’OFCE cherche à identifier l’effet du CICE sur les salaires moyens par tête (SMPT), sur la période 2013-2017. Un effet positif sur les salaires sur l’ensemble de l’échantillon apparaît significatif, mais l’analyse plus fine tend là aussi à montrer que cet effet relève plus particulièrement des branches des services, car il n’est pas ou peu significatif sur le sous-échantillon des branches relevant des biens.
 
@@ -544,7 +513,6 @@ L’analyse macrosectorielle menée par l’OFCE s’est intéressée à l’imp
 
 <!-- p. 37 -->
 <!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 35 SEPTEMBRE 2020 -->
 
 Ainsi les estimations au niveau de la nomenclature NA38 sur un ensemble de 14 branches exportatrices (dont l’essentiel est donc dans l’industrie)1 font ressortir un effet négatif significatif, suggérant que plus une branche a bénéficié du CICE (en pourcentage de sa valeur ajoutée), plus l’évolution observée des prix d’exportation a été inférieure à celle prédite par le modèle en l’absence de CICE. Autrement dit, cela tendrait à souligner que le CICE a pu effectivement participer à la modération des prix à l’exportation des entreprises françaises dans l’industrie. Ce résultat est toutefois fragile et doit avant tout être considéré comme une tendance plausible. L’ampleur de l’effet semble en effet peu réaliste. Les écarts mesurés entre prix d’exportation simulés et observés sont particulièrement élevés, et la magnitude de l’effet associé à ce canal paraît disproportionnée au regard des montants de CICE touchés par ces secteurs. Par ailleurs, certains tests de robustesse effectués ne sont pas totalement concluants2.
 
@@ -560,7 +528,6 @@ L’analyse menée sur l’ensemble de l’échantillon3, puis en séparant les 
 
 <!-- p. 38 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 36 SEPTEMBRE 2020 -->
 
 La prise en compte, en plus de l’effet direct, du canal indirect lié à la diffusion des effets prix par les consommations intermédiaires entre branches fait ressortir des effets plus nets, et cohérents, notamment lorsqu’on distingue les secteurs des biens et les secteurs des services. Des coefficients significativement négatifs ressortent – quelle que soit la pondération – dans les branches productrices de biens (industrie notamment, construction et agriculture), ce qui tendrait à confirmer que dans celles-ci, plus elles ont bénéficié du CICE directement et indirectement par une baisse du coût de leurs intrants, plus elles l’ont répercuté sur leurs propres prix. À l’inverse, pour les branches des services, les coefficients sont plus inconstants et moins significatifs, ce qui ne permet pas d’envisager une transmission sur leurs prix.
 
@@ -574,7 +541,6 @@ En résumé, les travaux de l’OFCE au niveau des branches tendent, avec toutes
 
 <!-- p. 39 -->
 <!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 37 SEPTEMBRE 2020 -->
 
 - à l’inverse, dans les branches productrices des biens (industrie, agriculture et construction), qui sont notamment plus exposées à la concurrence internationale, l’impact du CICE n’aurait pas ou peu porté sur l’emploi et les salaires, mais aurait plus été mobilisé dans une logique de compétitivité pour modérer les prix, et possiblement ceux à l’exportation. Néanmoins, ces effets prix, s’ils sont identifiables comme tendance, demeurent difficilement interprétables en termes d’ampleur ;
 
@@ -590,7 +556,6 @@ Les résultats précédents ne permettent réellement d’envisager une quantifi
 
 <!-- p. 40 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 38 SEPTEMBRE 2020 -->
 
 Graphique 2 – Emplois créés ou sauvegardés selon la pondération retenue (en milliers) :
 
@@ -610,7 +575,6 @@ L’exercice réalisé ici diffère à deux niveaux :
 
 <!-- p. 41 -->
 <!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 39 SEPTEMBRE 2020 -->
 
 - ce modèle est « calé » sur certains des résultats macrosectoriels issus de la première phase sur un même échantillon, et non plus à partir des résultats issus des travaux micro-économétriques.
 
@@ -628,7 +592,6 @@ Three-ME est un modèle d’équilibre général keynésien, dans lequel les pri
 
 <!-- p. 42 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 40 SEPTEMBRE 2020 -->
 
 Par rapport à la plupart des modèles macroéconomiques d’inspiration néo-keynésienne de l’économie française, Three-ME présente l’avantage d’être structuré autour d’une désagrégation multisectorielle relativement détaillée. Dans sa calibration principale, il dispose d’une segmentation en 37 secteurs écono-miques. Dans le cadre des travaux d’évaluation du CICE, Three-ME a été complètement recalibré pour correspondre à la classification A38.
 
@@ -642,7 +605,6 @@ Dans un scénario alternatif, le CICE est intégralement financé au fil du temp
 
 <!-- p. 43 -->
 <!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 41 SEPTEMBRE 2020 -->
 
 Dès lors les estimations effectuées sur la période 2013-2016 supposent un financement partiel, le dernier tiers des baisses de dépenses n’ayant pas eu lieu, tandis que les estimations présentées en 2017 impliquent un financement total du dispositif.
 
@@ -658,19 +620,16 @@ Ces simulations, indicatives, souffrent de nombreuses limites : les incertitudes
 
 <!-- p. 44 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 42 SEPTEMBRE 2020 -->
 
 Graphique 3 – Effets du CICE sur l’emploi en 2017, en milliers d’emploi
 
 Source : OFCE (2020), Évaluation de l’impact du CICE, op. cit., p. 55
 
 <!-- p. 45 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 43 SEPTEMBRE 2020 -->
 
 # ANNEXES
 
 <!-- p. 47 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 45 SEPTEMBRE 2020 -->
 
 # ANNEXE 1
 
@@ -719,7 +678,6 @@ Sébastien ROUX, Insee, CREST, Ined
 Alain TRANNOY, EHESS, AMSE, conseiller scientifique à France Stratégie
 
 <!-- p. 49 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 47 SEPTEMBRE 2020 -->
 
 # ANNEXE 2
 
@@ -750,7 +708,6 @@ Aurélien SAUSSAY, Sciences Po Paris, OFCE (au moment de la rédaction de l’é
 Nicolas YOL, Sciences Po Paris, OFCE (au moment de la rédaction de l’étude)
 
 <!-- p. 51 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 49 SEPTEMBRE 2020 -->
 
 # ANNEXE 3
 
@@ -760,7 +717,6 @@ Nicolas YOL, Sciences Po Paris, OFCE (au moment de la rédaction de l’étude)
 
 <!-- p. 52 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 50 SEPTEMBRE 2020 -->
 
 #### Alain Trannoy
 
@@ -776,7 +732,6 @@ La ligne de force du nouveau rapport, en sus de consolider les évaluations port
 
 <!-- p. 53 -->
 <!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe TEPP Annexe 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 51 SEPTEMBRE 2020 -->
 
 En mobilisant le fichier PERIM de la DGFiP, les auteurs ont constitué un panel de 7 741 groupes fiscaux pérennes employant cinq salariés et plus, et couvrant 50 % de l’emploi salarié au sein des groupes fiscaux.
 
@@ -788,13 +743,11 @@ Ce rapport permet donc d’élucider l’énigme qui nimbait les estimations du 
 
 <!-- p. 54 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 52 SEPTEMBRE 2020 -->
 
 La transformation du CICE en allègement de charge devrait mettre fin à cette ambiguïté du CICE, à cette dualité du CICE, et le comportement des groupes devrait s’aligner sur celui des entreprises indépendantes. C’est en tout cas la prédiction la plus plausible que l’on peut formuler à la suite de ces recherches de l’équipe TEPP.
 
 <!-- p. 55 -->
 <!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe TEPP Annexe 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 53 SEPTEMBRE 2020 -->
 
 #### Clémence Lenoir et Marie Khater
 
@@ -810,7 +763,6 @@ L’exploitation de nouvelles données dans ce sixième rapport permet de condui
 
 <!-- p. 56 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 54 SEPTEMBRE 2020 -->
 
 Les conclusions sont plus riches que celles des rapports précédents grâce à la distinction des effets sur les groupes fiscaux et les entreprises individuelles. Le CICE aurait permis de créer ou sauvegarder environ 115 000 emplois en 2014 et autour de 100 000 en moyenne sur les périodes 2014-2015 et 2014-20161. L’effet serait très hétérogène entre les entreprises : l’effet sur l’emploi viendrait uniquement des entreprises individuelles tandis que les groupes fiscaux les plus bénéficiaires du CICE n’auraient pas systématiquement créé plus d’emplois. L’analyse sectorielle reste peu concluante : les résultats ne sont pas robustes sur l’emploi dans l’industrie tandis que l’effet emploi dans le tertiaire n’est pas directement interprétable comme étant lié au CICE. Le CICE poursuivant l’objectif de compétitivité des entreprises, l’équipe TEPP évalue son effet sur différentes variables relatives à l’activité des entreprises. Si des effets significatifs sont trouvés sur l’activité (valeur ajoutée), sur les variables liées à la compétitivité (valeur ajoutée par tête et investissement notamment) les effets estimés sont moins robustes et plus difficiles à interpréter.
 
@@ -822,7 +774,6 @@ De nombreux tests consolident et renforcent la validité des résultats des rapp
 
 <!-- p. 57 -->
 <!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe TEPP Annexe 3 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 55 SEPTEMBRE 2020 -->
 
 L’analyse est conduite sur un échantillon très important mais non exhaustif : 123 344 entreprises et groupes fiscaux présents continûment sur la période 2009-2016 et employant 5 salariés ou plus. L’échantillon des groupes fiscaux représente un peu plus de la moitié de l’emploi et du CICE perçu sur la période. La restriction de l’échantillon aux entreprises présentes tout au long de la période pour les entreprises individuelles et aux entreprises appartenant au même groupe fiscal pour les autres a un impact sur l’interprétation des résultats. Par exemple, dans un groupe fiscal qui utiliserait le CICE pour s’étendre et créer de nouvelles unités, ces unités créées seraient écartées de l’analyse (aléas à la baisse de l’effet du CICE). Inversement, pour un groupe fiscal qui péricliterait et fermerait des entités, les fermetures ne seraient pas prises en considération dans l’échantillon (aléas à la hausse de l’effet du CICE).
 
@@ -836,7 +787,6 @@ Il reste également à mieux comprendre pourquoi les emplois créés ou sauvegar
 
 <!-- p. 58 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 56 SEPTEMBRE 2020 -->
 
 Il serait utile de s’assurer de la significativité statistique de cette baisse et de vérifier que celle-ci n’est pas un artefact statistique lié par exemple à la moindre qualité de l’instrument utilisé. La présentation de régressions de première étape, sous forme de tableau ou de graphe, permettrait de vérifier l’évolution dans le temps de la corrélation entre l’exposition au CICE mesurée entre 2011 et 2012, et les créances effectivement initialisées de CICE entre 2014 et 2016. Si ce résultat était confirmé, il resterait peu intuitif au regard des modalités du CICE et de sa montée en charge. Du fait des modalités, les versements de CICE perçus par les entreprises1 augmentent fortement les premières années : 6,2 milliards en 2014, 11,7 milliards en 2015. La relative atonie des effets emploi trancherait alors avec la dynamique budgétaire du CICE et resterait à expliquer.
 
@@ -864,7 +814,6 @@ FRANCE STRATÉGIE 57 OCTOBRE 2018 www.strategie.gouv.fr
 
 <!-- p. 60 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 58 SEPTEMBRE 2020 -->
 
 #### Anne Epaulard
 
@@ -888,7 +837,6 @@ La méthode, développée pour l’occasion, enchaîne 4 étapes :
 
 <!-- p. 61 -->
 <!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe OFCE Annexe 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 59 SEPTEMBRE 2020 -->
 
 - la dernière étape consiste enfin à injecter les impacts du CICE précédemment calculés dans un modèle macro-économétrique pour prendre en compte les effets de bouclage macroéconomiques et ceux du financement (les hausses d’impôts et les baisses de dépenses publiques qui ont accompagné la mise en place du CICE afin d’en financer une partie).
 
@@ -910,7 +858,6 @@ Il y a deux façons de commenter ces résultats. La première s’attarde aux di
 
 <!-- p. 62 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 60 SEPTEMBRE 2020 -->
 
 ###### A – Les principales étapes
 
@@ -930,7 +877,6 @@ Cependant, au moment de passer aux simulations macroéconomiques, seuls les effe
 
 <!-- p. 64 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 62 SEPTEMBRE 2020 -->
 
 #### Adrien Lagouge
 
@@ -946,7 +892,6 @@ La première et la dernière étape de cette approche ont déjà bénéficié de
 
 <!-- p. 65 -->
 <!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe OFCE Annexe 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 63 SEPTEMBRE 2020 -->
 
 Le choix de procéder à une pondération dans la régression est avant tout une méthode de correction de l’hétéroscédasticité des résidus. Elle ne devrait donc pas en tant que telle modifier la valeur calculée de l’estimande mais uniquement son écart-type et donc son éventuelle significativité (via l’estimation de son intervalle de confiance). Ce résultat économétrique général est certes seulement valable de manière asymptotique, c’est-à-dire dans des échantillons de grande taille et il peut être mis en défaut à distance finie dans des échantillons de plus petite taille comme celui construit dans cette étude. Il est néanmoins légèrement étonnant que la valeur de l’effet estimé soit si dépendante de la variable de pondération retenue.
 
@@ -956,7 +901,6 @@ De fait, à la lecture des différentes figures proposées lors de la présentat
 
 <!-- p. 66 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 64 SEPTEMBRE 2020 -->
 
 Pour conclure, je trouve qu’il serait utile de mettre en perspective les résultats agrégés de cette nouvelle étude avec ceux des précédents travaux menés avec la même méthodologie. Cette étude constitue en quelque sorte une évaluation finale du CICE puisqu’elle tient compte de l’intégralité de sa montée en charge sur la période 2013-2017. Dans ces conditions, la mise en évidence d’un effet récessif sur le PIB en 2017 lié à l’introduction du CICE et à son mode particulier de financement est une conclusion particulièrement forte et originale par rapport à ce qui a été dit jusqu’à présent par ce comité. Elle gagnerait donc à mon avis à être plus commentée par les auteurs afin que son interprétation puisse être facilitée dans l’hypothèse où elle viendrait à être utilisée dans le débat public autour de cette mesure de politique publique.
 
@@ -964,7 +908,6 @@ Pour conclure, je trouve qu’il serait utile de mettre en perspective les résu
 
 <!-- p. 67 -->
 <!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe OFCE Annexe 4 -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 65 SEPTEMBRE 2020 -->
 
 #### Thomas Bourdais
 
@@ -990,7 +933,6 @@ biens, mais celui-ci serait difficilement quantifiable. En effet, bien que les e
 
 <!-- p. 68 -->
 <!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
-<!-- pied-page: FRANCE STRATÉGIE www.strategie.gouv.fr 66 SEPTEMBRE 2020 -->
 
 Au total, cette première étape suggère que le CICE aurait permis d’augmenter la masse salariale dans les services, à travers l’emploi ou le salaire moyen, tandis qu’il aurait permis de baisser les prix dans les secteurs produisant des biens.
 

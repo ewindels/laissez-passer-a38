@@ -96,10 +96,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Aide publique au développement
 
-### MISSION
-
 <!-- tableau id=p007-t289 pages=7 -->
-MISSION
+- **Titre** : MISSION
 
 | AIDE PUBLIQUE AU DÉVELOPPEMENT |  |
 | --- | --- |
@@ -144,7 +142,7 @@ Les crédits d’aide multilatérale permettent de participer à l’effort inte
 ### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p009-t607 pages=9 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -260,10 +258,8 @@ En complément de ces contributions destinées à financer l’activité des ins
 
 La France veille à la complémentarité entre son action bilatérale et son action multilatérale, dans son rôle d’actionnaire, de financeur et de partenaire dans la mise en œuvre de projets conjoints. Il s’agit à la fois d’agir sur la définition des priorités et des stratégies au sein des institutions multilatérales, d’accroître la visibilité et la portée de notre aide bilatérale et de toucher des secteurs ou des pays difficilement accessibles pour un bailleur intervenant seul. En tant que gouverneurs des banques multilatérales de développement (BMD), le ministre de l’Économie et des Finances et la directrice générale du Trésor sont particulièrement impliqués dans la mise en œuvre de cette complémentarité.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p015-t368 pages=15 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -288,7 +284,7 @@ S'assurer que les crédits affectés aux banques et aux fonds multilatéraux son
 ### INDICATEUR 1.1 Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p016-t383 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,7 +299,7 @@ Source des données : DG Trésor / Banques multilatérales de développement.
 Le calcul de l’indicateur intègre les dons et comptabilise les prêts accordés à hauteur de leur élément de concessionnalité de manière à pouvoir obtenir un indicateur global de répartition géographique, pondéré en fonction de la contribution française à chacun de ces fonds.
 
 <!-- tableau id=p016-t560 pages=16 -->
-Pour 2018, la répartition géographique des interventions de chaque institution s’établit comme suit :
+- **Titre** : Pour 2018, la répartition géographique des interventions de chaque institution s’établit comme suit :
 
 |  |  | Afrique subsaharienne | Pays les moins avancés (PMA) |
 | --- | --- | --- | --- |
@@ -311,9 +307,9 @@ Pour 2018, la répartition géographique des interventions de chaque institution
 | Fonds africain de développement (Banque africaine de développement) | 2018 | 100 % | 89 % |
 | Fonds asiatique de développement (Banque asiatique de développement) | 2018 | - | 54 % |
 | Fonds international de développement agricole | 2018 | 62 % | 80 % |
-<!-- /tableau -->
 
-Note : ratios calculés sur la base des engagements en dons et élément-don des prêts (unité : %).
+- **Note** : ratios calculés sur la base des engagements en dons et élément-don des prêts (unité : %).
+<!-- /tableau -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -339,7 +335,7 @@ Deux indicateurs ont été retenus pour cet objectif :
 ### INDICATEUR 2.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État
 
 <!-- tableau id=p017-t541 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -362,7 +358,7 @@ Pour 2018, la prévision actualisée d’effet de levier est de 12,4. Pour les a
 ### INDICATEUR 2.2 Capacité de l'AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p018-t280 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,10 +389,8 @@ Les objectifs de 80 % des volumes de financement allant à des projets satisfais
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -406,10 +400,8 @@ Les objectifs de 80 % des volumes de financement allant à des projets satisfais
 | Total | 8 180 000 | 1 301 865 000 | 0 | 1 310 045 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t417 pages=19 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -424,10 +416,8 @@ Les objectifs de 80 % des volumes de financement allant à des projets satisfais
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -437,10 +427,8 @@ Les objectifs de 80 % des volumes de financement allant à des projets satisfais
 | Total | 7 080 000 | 783 420 721 | 50 000 000 | 840 500 721 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t417 pages=20 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -453,10 +441,8 @@ Les objectifs de 80 % des volumes de financement allant à des projets satisfais
 <!-- p. 21 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 21 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -478,10 +464,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p022-t352 pages=22 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p022-t352 pages=22 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -498,10 +483,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p023-t224 pages=23 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -516,20 +499,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p024-t191 pages=24 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 6 341 019 033 |  | 901 230 721 | 1 022 063 997 | 5 521 402 050 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p024-t308 pages=24 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -540,10 +519,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 1 079 032 439 | 886 405 414 | 554 041 497 | 4 311 967 700 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p024-t522 pages=24 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -555,10 +532,8 @@ Compte-tenu de nombreux engagements pluriannuels (fonds multilatéraux pour lesq
 <!-- p. 25 -->
 <!-- entete-page: PLF 2019 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 25 -->
 
-### Prévision de couverture sur les prochains exercices des engagements restant à couvrir au 31 décembre 2018
-
 <!-- tableau id=p025-t171 pages=25-26 -->
-Prévision de couverture sur les prochains exercices des engagements restant à couvrir au 31 décembre 2018
+- **Titre** : Prévision de couverture sur les prochains exercices des engagements restant à couvrir au 31 décembre 2018
 
 | en M€ | AE restant à couvrir au 31/12/2018 | CP 2019 | CP 2020 | CP 2021 | CP 2022/2023 | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -617,10 +592,8 @@ TOTAL 5 521,4 912,4 853,8 539,8 1 189,7 2 025,7
 
 ACTION N° 01 5,5 %
 
-### Aide économique et financière multilatérale
-
 <!-- tableau id=p027-t222 pages=27 -->
-Aide économique et financière multilatérale
+- **Titre** : Aide économique et financière multilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -645,10 +618,8 @@ Enfin, la France accorde des prêts aux institutions internationales de dévelop
 <!-- p. 28 -->
 <!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t156 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -836,10 +807,8 @@ Le Fonds international de développement agricole (FIDA) est une institution fin
 
 ACTION N° 02 94,5 %
 
-### Aide économique et financière bilatérale
-
 <!-- tableau id=p035-t486 pages=35 -->
-Aide économique et financière bilatérale
+- **Titre** : Aide économique et financière bilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -868,10 +837,8 @@ Cette action retrace également les crédits destinés au Fonds français pour l
 
 Enfin, l’Agence française d’expertise technique internationale (AFETI), qui a pour nom d’usage « Expertise France », a été créée le 1er janvier 2015.Elle résulte de la fusion de six opérateurs publics, dont l’agence de coopération technique internationale des ministères chargés de l’économie et des finances (ADETEF - Assistance au développement des échanges en technologies économiques et financières). Expertise France gère, coordonne et facilite la mise à disposition de l’expertise technique publique à l’international, contribuant, s’agissant des ministères économiques et financiers, à améliorer la gouvernance économique, financière et industrielle. Ses actions sont financées en partie par le programme 1104 et de façon croissante par des organismes multilatéraux (Union européenne et Banque mondiale notamment). Le développement de son activité s’inscrit dans un objectif de rayonnement de l’expertise française et d’autofinancement. Aux termes du CIDID du 8 février 2018, Expertise France va se voir intégré au groupe AFD.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t541 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1006,10 +973,8 @@ Le PRCC, initié en 2002 entre la direction générale du Trésor et la directio
 
 ACTION N° 03 0,0 %
 
-### Traitement de la dette des pays pauvres
-
 <!-- tableau id=p042-t364 pages=42 -->
-Traitement de la dette des pays pauvres
+- **Titre** : Traitement de la dette des pays pauvres
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1034,10 +999,8 @@ Les accords de consolidation donnant lieu à l’annulation des créances porté
 
 Cette action comprend également les crédits destinés à compenser le coût, pour les institutions multilatérales, des annulations de dette décidées au cours des dernières années et en particulier à la réunion des ministres des finances du G8 de Londres (juin 2005), de manière à ce que leurs moyens d'action en faveur du développement soient pleinement maintenus.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t242 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1184,10 +1147,8 @@ Le CICID de 2018 a acté la mise en œuvre d’une politique ambitieuse d’éva
 <!-- p. 51 -->
 <!-- entete-page: PLF 2019 Solidarité à l'égard des pays en développement PROJET ANNUEL DE PERFORMANCES Programme n° 209 51 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p051-t169 pages=51 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -1238,7 +1199,7 @@ Le CICID fixe comme objectif de la politique française d'aide publique au déve
 ### INDICATEUR 1.1 Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID
 
 <!-- tableau id=p053-t171 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1302,7 +1263,7 @@ L'action de la France en matière de santé se fait principalement par le canal 
 ### INDICATEUR 1.2 Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
 <!-- tableau id=p055-t171 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1345,7 +1306,7 @@ L'action multilatérale du Programme 209 est largement portée par le secteur de
 ### INDICATEUR 1.3 Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p056-t277 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1382,7 +1343,7 @@ L'ajout de ce nouvel indicateur dans l'objectif « Renforcer les partenariats »
 ### INDICATEUR 2.1 Part de l’APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p057-t233 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1417,7 +1378,7 @@ En 2015, une évaluation sur la contribution de la société civile à la politi
 ### INDICATEUR 2.2 Evolution de l’APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p058-t171 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1460,7 +1421,7 @@ Les collectivités territoriales françaises sont des partenaires historiques de
 ### INDICATEUR 2.3 Volume de l’activité des opérateurs AFD et Expertise France en gestion déléguée par l’Union européenne
 
 <!-- tableau id=p059-t183 pages=59 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1490,7 +1451,7 @@ Le Fonds européen de développement représente environ la moitié des crédits
 ### INDICATEUR 3.1 Part des engagements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p059-t577 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1550,7 +1511,7 @@ Le CICID de février 2018 appelle à un meilleur contrôle des coûts de l'aide,
 ### INDICATEUR 4.1 Coût moyen de l'instruction d'un projet de l'AFD
 
 <!-- tableau id=p061-t691 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1579,7 +1540,7 @@ Cet indicateur permet de vérifier que leur évolution est cohérente avec celle
 ### INDICATEUR 4.2 Part de la rémunération sur les projets gérés par l'AFD
 
 <!-- tableau id=p062-t389 pages=62 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1608,7 +1569,7 @@ L'indicateur vise à mesurer la part des crédits transférés à l'AFD, servant
 ### INDICATEUR 4.3 Frais de gestion
 
 <!-- tableau id=p063-t171 pages=63 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1647,10 +1608,8 @@ Les décaissements du FED en matière de frais de gestion suivent une augmentati
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1662,10 +1621,8 @@ Les décaissements du FED en matière de frais de gestion suivent une augmentati
 | Total | 153 150 588 | 853 872 | 3 055 349 060 | 3 209 353 520 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t443 pages=64 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1682,10 +1639,8 @@ Les décaissements du FED en matière de frais de gestion suivent une augmentati
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p065-t255 pages=65 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1697,10 +1652,8 @@ Les décaissements du FED en matière de frais de gestion suivent une augmentati
 | Total | 165 230 981 | 35 118 022 | 1 643 077 429 | 1 843 426 432 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p065-t443 pages=65 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1715,10 +1668,8 @@ Les décaissements du FED en matière de frais de gestion suivent une augmentati
 <!-- p. 66 -->
 <!-- entete-page: 66 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p066-t237 pages=66 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1741,10 +1692,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p067-t224 pages=67 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1798,7 +1747,7 @@ S'inscrivant dans la dynamique de l'Accord de Paris, l’engagement de l'AFD en 
 #### Evolution depuis 2010 des crédits alloués au don-projet AFD (hors dons-projets ONG) :
 
 <!-- tableau id=p068-t590 pages=68 -->
-Montants en millions d’euros, avant mise en réserve
+- **Titre** : Montants en millions d’euros, avant mise en réserve
 
 |  | LFI 2010 | LFI 2011 | LFI 2012 | LFI 2013 | LFI 2014 | LFI 2015 | LFI 2016 | LFI 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1857,18 +1806,18 @@ Pour 2019, en vue de permettre la montée en puissance  de cet instrument, le no
 L’évolution des crédits des projets FSP/FSPI se présente comme suit depuis 2012 (ces crédits servent à financer les projets en cours et les nouveaux projets):
 
 <!-- tableau id=p070-t204 pages=70 -->
-En millions d'euros
+- **Titre** : En millions d'euros
 
 |  | LFI 2012 | LFI 2013 | LFI 2014 | LFI 2015 | LFI 2016 | LFI 2017 | LFI 2018 | PLF 2019*** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE en € | 50 | 50 | 50 | 45 | 34 | 34 | 34 | 24 |
 | CP en € | 62,4 | 55 | 47,6 | 43 | 32,1 | 32,3 | 34 | 24 |
 
-*** Concerne des projets FSPI uniquement, étant entendu que le Fonds Muskoka, auparavant financé à hauteur de 10 M€ en AE=CP sur cette ligne, est désormais imputé sur la ligne «Partenariats ODD »
+- **Note** : *** Concerne des projets FSPI uniquement, étant entendu que le Fonds Muskoka, auparavant financé à hauteur de 10 M€ en AE=CP sur cette ligne, est désormais imputé sur la ligne «Partenariats ODD »
 <!-- /tableau -->
 
 <!-- tableau id=p070-t326 pages=70 -->
-La répartition par région et secteurs d’intervention des projets FSP/FSPI engagés dans l'année depuis 2012 en AE (données d’exécution) est la suivante :
+- **Titre** : La répartition par région et secteurs d’intervention des projets FSP/FSPI engagés dans l'année depuis 2012 en AE (données d’exécution) est la suivante :
 
 | Répartition par région | 2012 | 2013 | 2014 | 2015 | 2016** | 2017*** | 2018*** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1880,7 +1829,7 @@ La répartition par région et secteurs d’intervention des projets FSP/FSPI en
 | › Mobilisateur/ ensemble des pays prioritaires* | 66 % | 61 % | 72 % | 60 % | 83 % | / | / |
 | TOTAL | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
 
-* Les projets mobilisateurs Muskoka inclus : 20M€ en 2015, 10M€ en 2016, 10M€ en 2017 ** Concerne uniquement les projets Muskoka et un Piscca Liban de 2015, pas de nouveaux projets sur le FSP classique en 2016, 2017 et 2018 *** Concerne des projets FSPI uniquement
+- **Note** : * Les projets mobilisateurs Muskoka inclus : 20M€ en 2015, 10M€ en 2016, 10M€ en 2017 ** Concerne uniquement les projets Muskoka et un Piscca Liban de 2015, pas de nouveaux projets sur le FSP classique en 2016, 2017 et 2018 *** Concerne des projets FSPI uniquement
 <!-- /tableau -->
 
 <!-- tableau id=p070-t527 pages=70 -->
@@ -1894,7 +1843,7 @@ La répartition par région et secteurs d’intervention des projets FSP/FSPI en
 | › Recherche, Développement | 1 % | 1 % | 3 % | 3 % |  | 0 % | 22 % |
 | TOTAL | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
 
-* Concerne uniquement les projets Muskoka et un projet PISCCA Liban de 2015, pas de nouveaux projets FSP classiques en 2016, 2017 et 2018 ** Concerne des projets FSPI uniquement
+- **Note** : * Concerne uniquement les projets Muskoka et un projet PISCCA Liban de 2015, pas de nouveaux projets FSP classiques en 2016, 2017 et 2018 ** Concerne des projets FSPI uniquement
 <!-- /tableau -->
 
 <!-- p. 71 -->
@@ -1912,10 +1861,8 @@ La répartition par région et secteurs d’intervention des projets FSP/FSPI en
 
 - Création d'une activité propre à la Direction de Coopération et de sécurité ("DCSD: projets en matière de sécurité"). La DCSD bénéficiait jusqu'à présent de crédits du programme 209 via l'outil du FSP. Cet instrument étant supprimé en 2019 et les projets de la DCSD non éligibles au nouvel outil (FSPI), la DCSD continuera à bénéficier de crédits du P209 au sein de la brique aide-projet; le code activité créé permettra d'isoler les dépenses de cette direction.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p071-t407 pages=71 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1947,10 +1894,8 @@ Experts placés auprès de la Commission européenne : 544 221 € transférés 
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p072-t176 pages=72 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2018 (1) | Effet des mesures de périmètre pour 2019 (2) | Effet des mesures de transfert pour 2019 (3) | Effet des corrections techniques pour 2019 (4) | Impact des schémas d’emplois pour 2019 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2018 sur 2019 (7) | dont impact des schémas d'emplois 2019 sur 2019 (8) | Plafond demandé pour 2019 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1962,10 +1907,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | 1 625 | -60 |  |  | -52 | -23 | -29 | 1 513 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p072-t370 pages=72 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p072-t370 pages=72 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1981,10 +1925,8 @@ Nota : les commentaires sur l’évolution des emplois et les hypothèses d’en
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p072-t603 pages=72 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2018 ETPT | PLF 2019 ETPT |
 | --- | --- | --- |
@@ -1995,17 +1937,15 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Services à l’étranger | 314 | 303 |
 | Autres | 1 149 | 1 060 |
 | Total | 1 625 | 1 513 |
-<!-- /tableau -->
 
-N.B. : Les personnels relevant des catégories LOLF G3 « CDD et volontaires internationaux » et G4 « militaires » pouvant être affectés soit en administration centrale, soit à l’étranger, il n’est pas possible de les ventiler, en prévision, selon cet axe. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
+- **Note** : Les personnels relevant des catégories LOLF G3 « CDD et volontaires internationaux » et G4 « militaires » pouvant être affectés soit en administration centrale, soit à l’étranger, il n’est pas possible de les ventiler, en prévision, selon cet axe. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
+<!-- /tableau -->
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 73 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p073-t136 pages=73 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -2047,7 +1987,7 @@ Ces établissements disposent de deux types de personnels :
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 <!-- tableau id=p074-t277 pages=74 -->
-Socle ETPT
+- **Titre** : Socle ETPT
 
 |  |  | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2055,7 +1995,7 @@ Socle ETPT
 <!-- /tableau -->
 
 <!-- tableau id=p074-t380 pages=74 -->
-Ratio gestionnaires/effectifs
+- **Titre** : Ratio gestionnaires/effectifs
 
 |  | Unité | 2016 réalisation RAP 2016 | 2017 réalisation RAP 2017 | 2018 prévision | 2018 prévision actualisée | 2019 prévision | cible 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2066,10 +2006,8 @@ Ratio gestionnaires/effectifs
 
 La prévision actualisée pour 2018 est légèrement supérieure à la prévision initiale, en raison d'un nombre d'effectifs gérés (dénominateur) supérieur à la prévision qui avait été réalisée à l'été 2017. Le chiffre communiqué dans le cadre de cette actualisation traduit toutefois bien la baisse des effectifs au titre du schéma d'emplois et des transferts attendus au cours de cet exercice. La stabilité des effectifs gérants traduit quant à elle la nécessité pour la Direction des ressources humaines d'accompagner jusqu'à leur terme les réformes ayant un impact sur le volume des effectifs du MEAE, à la baisse, mais également à la hausse. A ce titre, la réforme des réseaux de l'Etat à l'étranger entraînera en 2019 une hausse significative des effectifs gérés, sans que ce transfert ne s'accompagne d'un transfert de gestionnaires depuis les autres ministères. Cela se traduira par une baisse du ratio gérant-géré en 2019.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p074-t608 pages=74 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -2095,10 +2033,9 @@ Le montant de la contribution employeur au CAS pensions s’élève à 164,9 M�
 
 Le montant prévu au titre du versement de l'allocation d'aide au retour à l'emploi (ARE) s'élève à 3,54 M€ pour l'ensemble des programmes du MEAE pour un nombre prévisionnel de bénéficiaires de 430.Le montant prévu sur le programme 209 est de 2,37 M€.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p075-t265 pages=75 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p075-t265 pages=75 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -2146,10 +2083,8 @@ La ligne « Autres variations des dépenses de personnel » (0,12 M€) intègre
 
 Le GVT positif (ou effet de carrière) du programme 209 est évalué à 1,24 M€ (soit 0,83 % de la masse salariale hors CAS pensions). L'impact du GVT négatif (ou effet de noria) est valorisé à hauteur de 0,38 M€ (0,26 % de la masse salariale HCAS), soit un solde de 1,62 M€ (1,09 %). Compte tenu de l'évolution des effets de change et de prix sur la rémunération des personnels expatriés d'une part, de l'effet des requalifications observées au sein de la population des agents de droit local d'autre part, les agents entrants ont un coût supérieur aux effectifs sortants ce qui conduit le GVT négatif à être positif en 2019.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p076-t311 pages=76 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2161,10 +2096,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts des agents présentés ici sont au niveau ministériel dont la présentation détaillée figure dans le programme 105.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p076-t478 pages=76 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2019 | Coût 2019 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,10 +2117,9 @@ Les données relatives aux mesures catégorielles figurent dans la justification
 <!-- p. 77 -->
 <!-- entete-page: PLF 2019 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 77 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p077-t155 pages=77 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p077-t155 pages=77 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -2204,20 +2136,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p078-t191 pages=78 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 976 494 906 |  | 1 680 271 668 | 1 577 020 682 | 1 079 745 892 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p078-t308 pages=78 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -2229,10 +2157,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 1 865 593 181 | 403 008 016 | 355 168 765 | 1 512 178 862 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p078-t522 pages=78 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -2246,10 +2172,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 02 62,0 %
 
-### Coopération bilatérale
-
 <!-- tableau id=p079-t222 pages=79 -->
-Coopération bilatérale
+- **Titre** : Coopération bilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2276,10 +2200,8 @@ Les interventions peuvent être mises en œuvre par le ministère directement ou
 <!-- p. 80 -->
 <!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p080-t156 pages=80 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2354,10 +2276,8 @@ Près de 14% (1,3 M€) des fonds permettent d’appuyer des interventions de di
 
 Enfin, 5% (0,5 M€) des fonds servent à financer la coordination du dispositif du FFM, les activités de communication et de visibilité et le suivi-évaluation.
 
-#### Opér ation budgétaire « Moyens attribués aux établissements partenaires » : 45 030 554 € en AE=CP
-
 <!-- tableau id=p081-t733 pages=81 -->
-Opér ation budgétaire « Moyens attribués aux établissements partenaires »   : 45 030 554 € en AE=CP
+- **Titre** : Opér ation budgétaire « Moyens attribués aux établissements partenaires »   : 45 030 554 € en AE=CP
 
 | Moyens attribués aux établissements partenaires - DÉPENSES D'INTERVENTION | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2467,10 +2387,8 @@ En complément de l’Initiative en faveur des pays pauvres très endettés (IPP
 
 Pour 2019, les prévisions de décaissement des C2D ont été calculées sur le fondement des contrats signés et en cours d’exécution à la date d’établissement du projet de loi de finances (Cameroun, Congo, Côte d’Ivoire, Guinée, République démocratique du Congo, Mozambique, et Mauritanie) et de la possible signature de deux nouveaux contrats ,(Côte d’Ivoire et RDC).
 
-#### Prévisions du volume des C2D par pays en 2019 (en M€)
-
 <!-- tableau id=p085-t516 pages=85 -->
-Prévisions du volume des C2D par pays en 2019 (en M€)
+- **Titre** : Prévisions du volume des C2D par pays en 2019 (en M€)
 
 | Pays | 2019 › Part AFD (P209) | 2019 › Part État |
 | --- | --- | --- |
@@ -2486,10 +2404,8 @@ Prévisions du volume des C2D par pays en 2019 (en M€)
 | Total des parts AFD + Etat |  | 537,82 |
 <!-- /tableau -->
 
-### Opération budgétaire « Gestion et sortie de crise » : 100 000 000 € en AE=CP
-
 <!-- tableau id=p085-t715 pages=85 -->
-Opération budgétaire « Gestion et sortie de crise »   : 100 000 000 € en AE=CP
+- **Titre** : Opération budgétaire « Gestion et sortie de crise »   : 100 000 000 € en AE=CP
 
 | Gestion et sortie de crise - DÉPENSES D'INTERVENTION | AE | Crédits de paiement |
 | --- | --- | --- |
@@ -2695,10 +2611,8 @@ En 2019, le programme d’AAP sera le suivant :
 
 ACTION N° 05 5,9 %
 
-### Coopération multilatérale
-
 <!-- tableau id=p091-t715 pages=91 -->
-Coopération multilatérale
+- **Titre** : Coopération multilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2715,10 +2629,8 @@ La France est présente dans les grandes enceintes en charge de la régulation m
 
 La France mène également une politique active en soutien à la Francophonie multilatérale, qui est l’une des composantes de sa diplomatie d’influence. Elle veille à la bonne articulation des principales orientations adoptées par l’Organisation internationale de la Francophonie (OIF) et les opérateurs de la francophonie avec sa propre politique étrangère. Le MEAE demeure le premier contributeur de l’OIF (qui regroupe 54 États et gouvernements membres, quatre membres associés ainsi que 26 observateurs). Il soutient l’Assemblée Parlementaire de la Francophonie (APF) et les opérateurs de la Francophonie : l’Agence Universitaire de la Francophonie (AUF), l’Association Internationale des Maires Francophones (AIMF) et l’Université Senghor d’Alexandrie qui interviennent notamment dans les domaines de l’enseignement supérieur, de la recherche et de la coopération décentralisée.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p092-t413 pages=92 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2729,10 +2641,8 @@ La France mène également une politique active en soutien à la Francophonie mu
 | Total | 188 395 739 | 194 109 000 |
 <!-- /tableau -->
 
-### 1) Opération budgétaire « Francophonie » : 48 454 160 € en AE et 54 167 421 € en CP
-
 <!-- tableau id=p092-t544 pages=92 -->
-1) Opération budgétaire « Francophonie »   : 48 454 160 € en AE et 54 167 421 € en CP
+- **Titre** : 1) Opération budgétaire « Francophonie »   : 48 454 160 € en AE et 54 167 421 € en CP
 
 | Francophonie - DÉPENSES DE FONCTIONNEMENT | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2785,10 +2695,8 @@ Le ministère poursuivra également son appui à l’AIMF. Elle versera une cont
 <!-- p. 94 -->
 <!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### 2) Opération budgétaire « Contributions multilatérales » : 139 941 579 € en AE=CP
-
 <!-- tableau id=p094-t141 pages=94 -->
-2) Opération budgétaire « Contributions multilatérales »   : 139 941 579 € en AE=CP
+- **Titre** : 2) Opération budgétaire « Contributions multilatérales »   : 139 941 579 € en AE=CP
 
 | Contributions multilatérales - DÉPENSES D'INTERVENTION | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2869,10 +2777,8 @@ Versement au  Fonds Fiduciaire d'Urgence (FFU) européen La contribution frança
 
 ACTION N° 07 27,4 %
 
-### Coopération communautaire
-
 <!-- tableau id=p096-t602 pages=96 -->
-Coopération communautaire
+- **Titre** : Coopération communautaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2912,10 +2818,8 @@ Les principaux secteurs de concentration des PIN sont: la gouvernance, l’agric
 <!-- p. 98 -->
 <!-- entete-page: 98 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p098-t156 pages=98 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2934,10 +2838,8 @@ Les prévisions demeurent stables pour 2019 et 2020. Les plafonds de 4,9 Mds€ 
 
 ACTION N° 08 4,8 %
 
-### Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
-
 <!-- tableau id=p098-t577 pages=98 -->
-Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
+- **Titre** : Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |

@@ -33,7 +33,6 @@ errata: []
 # 2024
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 # Notice explicative
 
@@ -48,7 +47,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 « Le Parlement est informé des prévisions et de la répartition des ressources de la participation des employeurs à l'effort de construction entre chacune des catégories d'emplois ainsi que de l'état d'exécution de la convention mentionnée au présent article par un document de programmation transmis au Parlement lors du dépôt des projets de loi de finances. Ce document est déposé sur le bureau des assemblées parlementaires et distribué au moins cinq jours francs avant l'examen, par l'Assemblée nationale, en première lecture, de l'article d'équilibre du projet de loi de finances de l'année. »
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Table des matières
 
@@ -73,7 +71,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # I. ORGANISATION D’ACTION LOGEMENT
 
@@ -108,7 +105,6 @@ Trois commissaires du Gouvernement sont présents au sein des conseils d’admin
 [^1]: 1 Le rôle spécifique de la société immobilière des chemins de fer français (SICF), a été préservé dans le cadre de la réforme, en faisant le seul collecteur encore agréé à collecter la PEEC en dehors d’ALS.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Action Logement est soumis au contrôle de l’Agence nationale de contrôle du logement social (ANCOLS). L’ANCOLS a notamment pour mission de contrôler le respect des dispositions législatives et réglementaires applicables aux organismes du réseau Action Logement ou bénéficiant de ses aides, et des acteurs du logement locatif social. L’ANCOLS a également pour compétence d’évaluer la contribution de la PEEC aux catégories d’emploi prévues par la loi ainsi que l'efficience de la gestion, de l'organisation territoriale et de l'ensemble de l'activité consacrée à la mission de construction et de gestion du logement social et des organismes HLM.
 
@@ -133,7 +129,6 @@ Selon l’article L. 313-3 du code de la construction et de l’habitation, les 
 Le 31 août 2022, l’Insee a reclassé la société ALS comme une « administration publique » sous-catégorisée comme un « organisme divers d’administration centrale » (ODAC), décision contre laquelle ALS a introduit un recours contentieux le 10 février 2023, après un recours gracieux formulé auprès de l’INSEE qui n’a pas abouti. Ce repositionnement, rétroactif depuis 2020, impacte les finances publiques en intégrant la dette et le besoin de financement d’ALS au sein respectivement des indicateurs de dette et de déficit publics.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 # II. RESSOURCES ET EMPLOIS D’ACTION LOGEMENT
 
@@ -176,12 +171,9 @@ La Convention quinquennale du 16 janvier 2018 entre l’État et Action Logement
 Le rapport annuel de l’ANCOLS concernant l’évaluation et l’exécution de la convention quinquennale, prévu par l’article L. 342-2 du CCH, n’étant pas encore publié pour l’année 2022, les données figurant dans cette partie proviennent du rapport d’exécution produit par Action Logement.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
-
-### a. Ressources 2018-2022
 
 <!-- tableau id=p008-t090 pages=8 -->
-a. Ressources 2018-2022
+- **Titre** : a. Ressources 2018-2022
 
 | Ressources PEEC (en M€) |  | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -194,12 +186,12 @@ a. Ressources 2018-2022
 | Retours prêts personnes physiques |  | 661 | 610 | 565 | 587 | 537 | 2 960 |
 | Compensation État |  | 0 | 0 | 238 | 0 | 0 | 238 |
 | Total Ressources PEEC |  | 2 936 | 2 916 | 2 976 | 2 667 | 2 608 | 14 103 |
+
+- **Source** : ANCOLS (RASF 2021 paru en 2023) pour les années 2018 à 2021 et Action Logement (comptes sociaux 2022) pour 2022.
 <!-- /tableau -->
 
-Sources : ANCOLS (RASF 2021 paru en 2023) pour les années 2018 à 2021 et Action Logement (comptes sociaux 2022) pour 2022.
-
 <!-- tableau id=p008-t495 pages=8 -->
-Il faut ajouter à ces ressources le recours à l’emprunt obligataire à partir de 2019 via un programme d’émission obligataire Euro MediumTerm Note.
+- **Titre** : Il faut ajouter à ces ressources le recours à l’emprunt obligataire à partir de 2019 via un programme d’émission obligataire Euro MediumTerm Note.
 
 | Emprunts (M€) | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -207,21 +199,20 @@ Il faut ajouter à ces ressources le recours à l’emprunt obligataire à parti
 <!-- /tableau -->
 
 <!-- tableau id=p008-t639 pages=8 -->
-Soit un total de ressources de près de 19,1 Md€ contre 24 Md€ d’emplois sur la même période, ce qui explique la diminution de la trésorerie d’ALS de 2018 à 2022.
+- **Titre** : Soit un total de ressources de près de 19,1 Md€ contre 24 Md€ d’emplois sur la même période, ce qui explique la diminution de la trésorerie d’ALS de 2018 à 2022.
 
 | Trésorerie au 31/12 (en Md€) | 2017 | 2017 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action Logement | 3,62 |  | 4,01 | 5,61 |  | 4,21 |  | 2,61 |  | 2,80 |  |
 | Services |  |  |  |  |  |  |  |  |  |  |  |
 | Dont Fonds PEEC |  | 2,75 | 2,84 |  | 4,54 |  | 3,03 |  | 1,14 |  | 1,21 |
-<!-- /tableau -->
 
-Source : Action Logement, comptes consolidés
+- **Source** : Action Logement, comptes consolidés
+<!-- /tableau -->
 
 La baisse de la trésorerie ne recouvre pas exactement la différence emplois-ressources du fait d’un décalage temporel dans l’exécution des emplois qui est parfois de plusieurs années entre l’engagement et le décaissement définitif, et des périmètres mouvants de comptabilité. Ainsi, une partie du déficit de ressources 2018-2022 devra être couvert sur des emprunts réalisés pendant la période 2023-2027.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ### b. Emplois 2018-2022 de la NCQ et du PIV avec relance
 
@@ -260,7 +251,6 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 [^2]: 2 ONV : opérateur national de vente HLM. Filiale d’ALS.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 <!-- tableau id=p010-t071 pages=10 -->
 | Emplois (en M€) | Année | 2018 | 2019 | 2020 | 2021 | 2022 | Total 2018-2022 | Objectif 2018-2022 | Atteinte |
@@ -271,12 +261,11 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 |  | FNAL |  |  | 500 | 1 000 | - | 1 500 | 1 500 | 100% |
 |  | FNAVDL |  |  |  | 10 | 10 | 20 | 20 | 100% |
 | TOTAL |  | 2 471 | 2 460 | 5 511 | 7 302 | 6 340 | 24 058 | 25 249 | 95% |
+
+- **Source** : Action Logement (rapport d’activité 2022).
 <!-- /tableau -->
 
-Source : Action Logement (rapport d’activité 2022).
-
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 # III. CONTRIBUTION DE LA PEEC AU FINANCEMENT DES POLITIQUES NATIONALES
 
@@ -311,7 +300,6 @@ Concernant le NPNRU, la convention 2023-2027 prévoit une contribution totale d�
 En contrepartie du financement, issu de la PEEC, Action Logement obtient des droits de réservation sur les futurs logements ainsi que des terrains ou des droits à construire dans les quartiers au profit de l’AFL et des filiales ESH du groupe (12 000 logements pour AFL et 5 500 pour les filiales ESH du groupe).
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 ### d. Participation de l’Association Foncière Logement (AFL) à l’objectif de mixité
 

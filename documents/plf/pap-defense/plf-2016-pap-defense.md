@@ -155,7 +155,7 @@ Les moyens alloués à la recherche et au développement (R&D) témoignent égal
 #### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p009-t328 pages=9 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2015 au format du PLF 2016 | LPFP 2016 au format du PLF 2016 | PLF 2016 | LPFP 2017 au format du PLF 2016 |
 | --- | --- | --- | --- | --- |
@@ -209,7 +209,7 @@ Enfin, concernant les restructurations, 2016 sera à la fois la troisième anné
 #### Indicateur P178.4.1 : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
 <!-- tableau id=p010-t694 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -231,7 +231,7 @@ Enfin, concernant les restructurations, 2016 sera à la fois la troisième anné
 #### Indicateur P146.1.1 : Taux de réalisation des équipements
 
 <!-- tableau id=p011-t204 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -251,7 +251,7 @@ Enfin, concernant les restructurations, 2016 sera à la fois la troisième anné
 #### Indicateur P146.2.2 : Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- tableau id=p011-t569 pages=11 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +393,9 @@ Enfin, la mission « Défense » soutient également des programmes appartenant 
 
 #### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p017-t271 pages=17-18 unite="(en milliers d’euros)" -->
+<!-- tableau id=p017-t271 pages=17-18 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P144 – Environnement et prospective de la politique de défense | 1 284 854 |  | \+676 544 | 1 961 398 | \+52,7 % |
@@ -447,7 +449,9 @@ Enfin, la mission « Défense » soutient également des programmes appartenant 
 <!-- p. 18 -->
 <!-- entete-page: 18 Défense Mission ANALYSE DES COÛTS PLF 2016 -->
 
-<!-- tableau id=p018-t547 pages=18 unite="(en milliers d’euros)" -->
+<!-- tableau id=p018-t547 pages=18 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | \+251 479 |
@@ -581,10 +585,8 @@ Au-delà, la nouvelle gouvernance de ces travaux de S&T au sein du ministère de
 
 Cette nouvelle gouvernance se traduit par la production d’un document d’orientation des travaux de S&T qui décrit notamment l’emploi des crédits d’études amont, sur la base d’une segmentation de la recherche scientifique et technologique en agrégats sectoriels présentant une cohérence en termes d’objectifs capacitaires, industriels et technologiques. Il sera mis à jour début 2016 pour la période 2016-2021.
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p024-t577 pages=24 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -615,7 +617,7 @@ La prospective constitue l'élément fédérateur des différentes actions réun
 #### INDICATEUR 1.1 Taux de coopération européenne en matière de prospective, de recherche et de technologie
 
 <!-- tableau id=p025-t476 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -662,7 +664,7 @@ Dans ce cadre, la mission de contre-ingérence de la DPSD repose sur deux activi
 #### INDICATEUR 2.1 Taux d'avis émis dans les délais prescrits
 
 <!-- tableau id=p026-t458 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -699,7 +701,7 @@ Le maintien, en décembre 2014, d’un objectif de performance du « taux d’av
 #### INDICATEUR 2.2 Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits
 
 <!-- tableau id=p027-t233 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -738,7 +740,7 @@ L’autonomie stratégique est un objectif majeur de la politique de défense. E
 #### INDICATEUR 3.1 Taux de progression des technologies spécifiques nécessaires à la défense
 
 <!-- tableau id=p028-t193 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,7 +779,7 @@ Le contrôle des transferts des biens et des technologies sensibles est un enjeu
 #### INDICATEUR 4.1 Délai de traitement des dossiers d'exportation de matériels de guerre
 
 <!-- tableau id=p029-t193 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -805,10 +807,8 @@ Ce délai prend en compte la présence de licences plus complexes, les difficult
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t255 pages=30 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -824,10 +824,8 @@ Ce délai prend en compte la présence de licences plus complexes, les difficult
 | Total | 1 111 849 240 | 105 454 467 | 56 632 435 | 8 750 000 | 1 282 686 142 | 87 600 |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t515 pages=30 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -848,10 +846,8 @@ Ce délai prend en compte la présence de licences plus complexes, les difficult
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t255 pages=31 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -867,10 +863,8 @@ Ce délai prend en compte la présence de licences plus complexes, les difficult
 | Total | 1 185 881 258 | 114 680 000 | 49 575 012 | 1 350 136 270 | 87 295 |
 <!-- /tableau -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t507 pages=31 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -889,10 +883,8 @@ Ce délai prend en compte la présence de licences plus complexes, les difficult
 <!-- p. 32 -->
 <!-- entete-page: 32 Environnement et prospective de la politique de défense Programme n° 144 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p032-t237 pages=32 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -917,10 +909,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p033-t224 pages=33 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -942,7 +932,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 #### RÉPARTITION DES CRÉDITS PAR OPÉRATIONS STRATÉGIQUES (OS)
 
 <!-- tableau id=p034-t171 pages=34 -->
-SYNTHESE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 | OS | Répartition des crédits par OS - AE 2016 › Titre 3 | Répartition des crédits par OS - AE 2016 › Titre 5 | Répartition des crédits par OS - AE 2016 › Titre 6 | Répartition des crédits par OS - AE 2016 › Titre 7 | Répartition des crédits par OS - AE 2016 › Total | Répartition des crédits par OS - CP 2016 › Titre 3 | Répartition des crédits par OS - CP 2016 › Titre 5 | Répartition des crédits par OS - CP 2016 › Titre 6 | Répartition des crédits par OS - CP 2016 › Titre 7 | Répartition des crédits par OS - CP 2016 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -964,7 +954,7 @@ SYNTHESE PAR OS ET PAR TITRE (en M€)
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p035-t524 pages=35 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -976,10 +966,9 @@ Les montants inscrits au titre de la génération de CPER 2015-2020 sont présen
 <!-- p. 36 -->
 <!-- entete-page: 36 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p036-t168 pages=36 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p036-t168 pages=36 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -1006,20 +995,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p037-t187 pages=37 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 1 487 221 217 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 1 400 521 423 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 1 379 011 395 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 1 497 207 510 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p037-t341 pages=37 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,10 +1016,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 1 284 853 616 755 378 233 406 764 117 332 985 286
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p037-t564 pages=37 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -1054,10 +1037,8 @@ Enfin, l’échéancier de CP exclut les reports de paiements prévisionnels iss
 
 ACTION N° 03 19,5 %
 
-#### Recherche et exploitation du renseignement intéressant la sécurité de la France
-
 <!-- tableau id=p038-t222 pages=38 -->
-Recherche et exploitation du renseignement intéressant la sécurité de la France
+- **Titre** : Recherche et exploitation du renseignement intéressant la sécurité de la France
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1065,10 +1046,8 @@ Recherche et exploitation du renseignement intéressant la sécurité de la Fran
 | Crédits de paiement |  | 234 310 770 | 234 310 770 | 87 600 |
 <!-- /tableau -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t338 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1118,7 +1097,7 @@ L’OS FAS supporte les dépenses de fonctionnement courant liées aux soutiens 
 #### 2. Aspects financiers :
 
 <!-- tableau id=p039-t542 pages=39 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1161,7 +1140,7 @@ L’OS « Renseignement » comprend les investissements et les dépenses opérat
 #### 2. Aspects financiers :
 
 <!-- tableau id=p040-t483 pages=40 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévision de crédits 2016 › AE HTF | Prévision de crédits 2016 › AE affectées sur TF | Prévision de crédits 2016 › Total AE | Prévision de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,7 +1157,7 @@ Pour limiter les dépenses, la capacité d’engagement sur l’OB « Renseignem
 <!-- entete-page: PLF 2016 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 41 -->
 
 <!-- tableau id=p041-t140 pages=41 -->
-2.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 2.2 - Tableau des Autorisations d’Engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Description | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1189,10 +1168,8 @@ Pour limiter les dépenses, la capacité d’engagement sur l’OB « Renseignem
 
 À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
 
-##### Prévisions de crédits 2016
-
 <!-- tableau id=p041-t250 pages=41 -->
-Prévisions de crédits 2016
+- **Titre** : Prévisions de crédits 2016
 
 | OB | AE | CP |
 | --- | --- | --- |
@@ -1248,7 +1225,7 @@ L’OS FAS supporte des dépenses de fonctionnement courant directement liées �
 #### 2. Aspects financiers :
 
 <!-- tableau id=p042-t436 pages=42 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1291,7 +1268,7 @@ La mission de la DPSD est de « renseigner pour protéger ». Elle se traduit pa
 #### 2. Aspects financiers :
 
 <!-- tableau id=p043-t384 pages=43 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1343,7 +1320,7 @@ Cette OB est en augmentation en AE de 0,49 M€, soit 17 %. Les CP diminuent de 
 À titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extrabudgétaires par opération budgétaire est la suivante :
 
 <!-- tableau id=p044-t342 pages=44 -->
-Prévisions de crédits 2016
+- **Titre** : Prévisions de crédits 2016
 
 | OB | AE | CP |
 | --- | --- | --- |
@@ -1353,10 +1330,8 @@ Prévisions de crédits 2016
 
 ##### COÛTS SYNTHÉTIQUES
 
-#### SYNTHESE ACTION 3 PAR OS ET PAR TITRE (EN M€)
-
 <!-- tableau id=p044-t469 pages=44 -->
-SYNTHESE ACTION 3 PAR OS ET PAR TITRE (EN M€)
+- **Titre** : SYNTHESE ACTION 3 PAR OS ET PAR TITRE (EN M€)
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1366,10 +1341,8 @@ SYNTHESE ACTION 3 PAR OS ET PAR TITRE (EN M€)
 | Total | 143,96 | 105,45 | 0,10 | - | 249,51 | 134,47 | 99,74 | 0,10 | - | 234,31 |
 <!-- /tableau -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p044-t565 pages=44 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | Niveau | Libellé | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 - 29,00 29,00 |
 | --- | --- | --- | --- | --- | --- |
@@ -1378,10 +1351,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
 | Total |  | - | 29,00 | 29,00 |  |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p044-t664 pages=44 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1403,10 +1374,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT SUR TRANCHES FONCTIONNELLES (EN M€)
 
 ACTION N° 07 77,4 %
 
-#### Prospective de défense
-
 <!-- tableau id=p045-t164 pages=45 -->
-Prospective de défense
+- **Titre** : Prospective de défense
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1414,10 +1383,8 @@ Prospective de défense
 | Crédits de paiement |  | 1 009 695 499 | 1 009 695 499 |  |
 <!-- /tableau -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t280 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1460,7 +1427,7 @@ Les besoins de la sous action 07-01 « Analyse stratégique » sont couverts par
 #### 2. Aspects financiers :
 
 <!-- tableau id=p046-t362 pages=46 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1539,7 +1506,7 @@ La part de la sous-action 07-02 supportée par l’opération stratégique « Di
 #### 2. Aspects financiers :
 
 <!-- tableau id=p048-t707 pages=48 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1559,7 +1526,7 @@ La part de la sous-action 07-02 supportée par l’opération stratégique « Pr
 #### 2. Aspects financiers :
 
 <!-- tableau id=p049-t236 pages=49 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1647,7 +1614,7 @@ En outre, ce domaine a pour enjeu la préservation des compétences, la maturati
 #### 2. Aspects financiers :
 
 <!-- tableau id=p052-t162 pages=52 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1710,7 +1677,7 @@ Les crédits de l’opération stratégique « Dissuasion » couvrent les étude
 #### 2. Aspects financiers :
 
 <!-- tableau id=p053-t645 pages=53 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1750,7 +1717,7 @@ L’opération stratégique « Fonctionnement et activités spécifiques » (FAS
 #### 2. Aspects financiers :
 
 <!-- tableau id=p054-t563 pages=54 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1805,7 +1772,7 @@ Cette OS concerne les subventions versées à des organismes d’études, fondat
 #### 2. Aspects financiers :
 
 <!-- tableau id=p056-t183 pages=56 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1821,10 +1788,8 @@ Les crédits de cette opération budgétaire correspondent :
 
 ##### COÛTS SYNTHÉTIQUES
 
-#### SYNTHESE ACTION 7
-
 <!-- tableau id=p056-t437 pages=56 -->
-SYNTHESE ACTION 7
+- **Titre** : SYNTHESE ACTION 7
 
 | OS Titre 3 Dissuasion 161,00 Fonctionnement et activités spécifiques 253,21 Prospective et préparation de l'avenir 546,07 Total 960,28 ECHEANCIER DES PAIEMENTS Opérations stratégiques RàP à fin 2014 | OS Titre 3 Dissuasion 161,00 Fonctionnement et activités spécifiques 253,21 Prospective et préparation de l'avenir 546,07 Total 960,28 ECHEANCIER DES PAIEMENTS Opérations stratégiques RàP à fin 2014 | AE CP Titre 5 Titre 6 Titre 7 Total Titre 3 Titre 5 Titre 6 Titre 7 Total - - - 161,00 240,00 - - - 240,00 - 17,74 8,75 279,70 253,21 - 17,74 3,20 274,15 - 5,64 - 551,72 489,90 - 5,64 - 495,55 - 23,38 8,75 992,42 983,11 - 23,38 3,20 1 009,70 ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€) Engagements Paiements Eng 2015 Eng 2016 2015 2016 2017 2018 >2018 Total | AE CP Titre 5 Titre 6 Titre 7 Total Titre 3 Titre 5 Titre 6 Titre 7 Total - - - 161,00 240,00 - - - 240,00 - 17,74 8,75 279,70 253,21 - 17,74 3,20 274,15 - 5,64 - 551,72 489,90 - 5,64 - 495,55 - 23,38 8,75 992,42 983,11 - 23,38 3,20 1 009,70 ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€) Engagements Paiements Eng 2015 Eng 2016 2015 2016 2017 2018 >2018 Total |
 | --- | --- | --- | --- |
@@ -1843,10 +1808,8 @@ SYNTHESE ACTION 7
 
 ACTION N° 08 3,2 %
 
-#### Relations internationales et diplomatie de défense
-
 <!-- tableau id=p056-t683 pages=56 -->
-Relations internationales et diplomatie de défense
+- **Titre** : Relations internationales et diplomatie de défense
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1895,7 +1858,7 @@ Les crédits de l’OS AOP couvrent les dépenses de déplacements du personnel 
 #### 2. Aspects financiers :
 
 <!-- tableau id=p058-t166 pages=58 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | OS | OB | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1945,7 +1908,7 @@ Les programmes soutenus le sont sous réserve qu’ils présentent une réelle v
 #### 2. Aspects financiers :
 
 <!-- tableau id=p059-t432 pages=59 -->
-2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
+- **Titre** : 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1955,10 +1918,8 @@ Les programmes soutenus le sont sous réserve qu’ils présentent une réelle v
 
 ##### COÛTS SYNTHÉTIQUES
 
-#### SYNTHESE ACTION 8 PAR OS ET PAR TITRE (EN M€)
-
 <!-- tableau id=p059-t546 pages=59 -->
-SYNTHESE ACTION 8 PAR OS ET PAR TITRE (EN M€)
+- **Titre** : SYNTHESE ACTION 8 PAR OS ET PAR TITRE (EN M€)
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1968,10 +1929,8 @@ SYNTHESE ACTION 8 PAR OS ET PAR TITRE (EN M€)
 | Total | 7,61 | - | 33,15 | - | 40,76 | 7,61 | - | 33,15 | - | 40,76 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p059-t628 pages=59 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1991,10 +1950,8 @@ SYNTHESE ACTION 8 PAR OS ET PAR TITRE (EN M€)
 <!-- p. 60 -->
 <!-- entete-page: 60 Environnement et prospective de la politique de défense Programme n° 144 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t151 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2011,10 +1968,9 @@ SYNTHESE ACTION 8 PAR OS ET PAR TITRE (EN M€)
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p061-t210 pages=61 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p061-t210 pages=61 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2034,10 +1990,8 @@ De plus, l’ENSTA Bretagne et l’ISAE bénéficieront en 2016 de dotations en 
 
 #### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-#### DE FILE
-
 <!-- tableau id=p061-t563 pages=61 lignes=ETP|ETPT -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2071,10 +2025,8 @@ DE FILE
 
 Les plafonds d’emplois des opérateurs du programme 144 sont maintenus en 2016 au niveau de la LFI 2015.
 
-#### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p062-t273 pages=62 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2106,10 +2058,9 @@ Les principaux objectifs et indicateurs de l’opérateur ENSTA Bretagne sont d�
 
 Son schéma pluriannuel de stratégie immobilière (SPSI) a été validé par France Domaine en 2012 et soumis au conseil d’administration du 30 mars 2012. En outre, l’école s’efforce de mettre en œuvre les mesures transversales relatives au plan achats des opérateurs en recourant, dans la mesure du possible, aux marchés du ministère de la défense.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p063-t612 pages=63 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p063-t612 pages=63 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2129,7 +2080,7 @@ Le montant de la subvention pour charges de service public prend par ailleurs en
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p064-t168 pages=64 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2146,7 +2097,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p064-t354 pages=64 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2174,8 +2125,9 @@ Le tableau de financement abrégé fait apparaître un prélèvement sur le fond
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p065-t180 pages=65 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p065-t180 pages=65 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2183,10 +2135,8 @@ dépréciations d’actifs.
 | Total | 13 151 | 5 938 |  | 2 430 | 21 519 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p065-t287 pages=65 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2216,10 +2166,9 @@ Les objectifs du COP portent notamment sur le développement des partenariats av
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) a été transmis à France Domaine et soumis au conseil d’administration du 22 mars 2012.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p066-t246 pages=66 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p066-t246 pages=66 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2231,7 +2180,7 @@ FINANCEMENT DE L’ÉTAT
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p066-t410 pages=66 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2248,7 +2197,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p066-t596 pages=66 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2282,8 +2231,9 @@ Les écarts entre les budgets initiaux 2014 et 2015 résultent principalement de
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p067-t442 pages=67 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p067-t442 pages=67 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2291,10 +2241,8 @@ dépréciations d’actifs.
 | Total | 16 539 | 6 028 | 0 | 1 031 | 23 598 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p067-t549 pages=67 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2324,10 +2272,9 @@ En tant qu’opérateur, l’ISAE est rattaché à l’action n°7 « Prospectiv
 
 Les principaux objectifs et indicateurs de l’opérateur ISAE sont définis par le contrat d’objectifs et de performance pluriannuel 2012-2016 qui a été validé en mars 2012.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p068-t432 pages=68 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p068-t432 pages=68 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2349,7 +2296,7 @@ Le montant de la subvention pour charges de service public prend par ailleurs en
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p069-t154 pages=69 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2366,7 +2313,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p069-t342 pages=69 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2398,8 +2345,9 @@ L’importance des charges et ressources sur l’année 2015 s’explique, comme
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p070-t180 pages=70 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p070-t180 pages=70 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2407,10 +2355,8 @@ dépréciations d’actifs.
 | Total | 30 048 | 12 754 | 0 | 20 715 | 63 517 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p070-t287 pages=70 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2443,10 +2389,9 @@ L’ONERA est l’opérateur intermédiaire du premier programme d’investissem
 
 À ce titre, il gère depuis 2010, dans le cadre du PIA 1, une enveloppe de crédits de 1,5 Md€, relevant initialement du programme 328 « Recherche dans le domaine aéronautique ». L’État a, par ailleurs, confié à l’ONERA la gestion des fonds du deuxième programme d’investissements d’avenir (PIA 2) relevant du programme 410 « Recherche dans le domaine aéronautique » d’une enveloppe de crédits de 1 Md€.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p071-t220 pages=71 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p071-t220 pages=71 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2464,7 +2409,7 @@ Les crédits versés au titre des PIA sont gérés en compte de tiers et n’app
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p071-t485 pages=71 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2481,7 +2426,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p071-t672 pages=71 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2517,8 +2462,9 @@ Les dépenses d’investissement découlent du plan pluriannuel d’investisseme
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p072-t632 pages=72 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p072-t632 pages=72 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2529,10 +2475,8 @@ dépréciations d’actifs.
 <!-- p. 73 -->
 <!-- entete-page: PLF 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 73 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p073-t138 pages=73 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2552,7 +2496,7 @@ L’évolution des emplois sous plafond résulte de la programmation budgétaire
 #### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2010 (PIA I)
 
 <!-- tableau id=p073-t363 pages=73 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits consommés | Prévision de consommation en 2015 (2) › Crédits engagés | Prévision de consommation en 2015 (2) › Crédits consommés | Prévision de consommation en 2016 (3) › Crédits engagés | Prévision de consommation en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2572,7 +2516,7 @@ La notion de crédits engagés reprend celle donnée par le commissariat génér
 #### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DÉCIDÉS EN 2014 (PIA II)
 
 <!-- tableau id=p073-t728 pages=73 -->
-En tant qu’opérateur intermédiaire (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire (en milliers d’euros)
 
 | Crédits reçus en 2014 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits consommés | Prévision de consommation en 2015 (2) › Crédits engagés | Prévision de consommation en 2015 (2) › Crédits consommés | Prévision de consommation en 2016 (3) › Crédits engagés | Prévision de consommation en 2016 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2607,10 +2551,9 @@ Son schéma pluriannuel de stratégie immobilière (SPSI) a été validé par Fr
 <!-- p. 75 -->
 <!-- entete-page: PLF 2016 Environnement et prospective de la politique de défense OPÉRATEURS Programme n° 144 75 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p075-t158 pages=75 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p075-t158 pages=75 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2629,7 +2572,7 @@ La subvention de charges pour service public versée par le programme n°150 de 
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p075-t455 pages=75 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2646,7 +2589,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p075-t642 pages=75 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2676,8 +2619,9 @@ Ces investissements sont principalement destinés à financer l’extension des 
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p076-t394 pages=76 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p076-t394 pages=76 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2685,10 +2629,8 @@ dépréciations d’actifs.
 | Total | 78 442 | 29 046 | 0 | 18 808 | 126 296 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p076-t500 pages=76 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -2847,7 +2789,7 @@ Cet objectif porte exclusivement sur la fonction stratégique connaissance-antic
 #### INDICATEUR 1.1 Taux de satisfaction de la fonction stratégique connaissance - anticipation
 
 <!-- tableau id=p081-t492 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2889,7 +2831,7 @@ L’objectif porte sur la fonction stratégique de prévention. Celle-ci vise pr
 #### INDICATEUR 2.1 Efficacité du pré-positionnement des forces
 
 <!-- tableau id=p082-t550 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2929,7 +2871,7 @@ La fonction stratégique de protection est la première des cinq fonctions de no
 #### INDICATEUR 3.1 Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection
 
 <!-- tableau id=p083-t550 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3026,7 +2968,7 @@ L’objectif porte sur la fonction stratégique intervention. Les armées doiven
 #### INDICATEUR 4.1 Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France
 
 <!-- tableau id=p085-t744 pages=85-86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3109,7 +3051,7 @@ DIRISI : le résultat est issu des seules indisponibilités ayant un impact opé
 #### INDICATEUR 4.2 Capacité à réaliser les contrats opérationnels permettant de gérer les crises
 
 <!-- tableau id=p087-t482 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3198,7 +3140,7 @@ La préparation des forces nécessite de disposer d’équipements techniquement
 #### INDICATEUR 5.1 Niveau de réalisation des activités et de l'entraînement
 
 <!-- tableau id=p089-t386 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3251,7 +3193,7 @@ Armée de l’air : L’activité 2016 devrait amorcer une remontée  vers les n
 #### INDICATEUR 5.2 Disponibilité des matériels par rapport aux exigences des contrats opérationnels
 
 <!-- tableau id=p090-t591 pages=90-91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3361,7 +3303,7 @@ Les difficultés structurelles rencontrées sur les flottes de transport tactiqu
 #### INDICATEUR 6.1 Efficience de la fonction « restauration-hébergement »
 
 <!-- tableau id=p093-t424 pages=93 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3412,7 +3354,7 @@ Cet indicateur vise à améliorer l’appréciation du rapport coût/efficacité
 #### INDICATEUR 6.2 Coût de la fonction maintien en condition opérationnelle par milieu
 
 <!-- tableau id=p094-t396 pages=94 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3477,10 +3419,8 @@ Milieu aéronautique : l’augmentation du coût du MCO aéronautique à l’heu
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p096-t255 pages=96-97 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3520,10 +3460,8 @@ Milieu aéronautique : l’augmentation du coût du MCO aéronautique à l’heu
 <!-- p. 97 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Préparation et emploi des forces Programme n° 178 97 -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t241 pages=97-98 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3569,10 +3507,8 @@ Milieu aéronautique : l’augmentation du coût du MCO aéronautique à l’heu
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p099-t255 pages=99-100 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3612,10 +3548,8 @@ Milieu aéronautique : l’augmentation du coût du MCO aéronautique à l’heu
 <!-- p. 100 -->
 <!-- entete-page: 100 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p100-t241 pages=100-101 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3659,10 +3593,8 @@ Milieu aéronautique : l’augmentation du coût du MCO aéronautique à l’heu
 <!-- p. 102 -->
 <!-- entete-page: 102 Préparation et emploi des forces Programme n° 178 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p102-t237 pages=102 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -3688,10 +3620,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p103-t352 pages=103 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p103-t352 pages=103 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -3708,10 +3639,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p104-t224 pages=104-105 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3775,10 +3704,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 Le tableau de synthèse ci-dessus tient compte des attributions de produits du service de santé des armées, qui sont évalués à 157,8 M€ et déversés sur le hors titre 2. En revanche, il n'intègre pas les autorisations d'engagement supplémentaires (97 M€) accordées au service pour lui permettre d'amorcer, dès le début de la gestion, des opérations qui ont vocation à être couvertes ultérieurement par des attributions de produits. Le tableau de synthèse n’intègre pas non plus les autorisations d’engagement supplémentaires (50 M€) qui ont vocation à être couvertes par des cessions de matériels.
 
-#### ÉCHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€)
-
 <!-- tableau id=p107-t393 pages=107 -->
-ÉCHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€)
+- **Titre** : ÉCHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3807,20 +3734,16 @@ Le tableau de synthèse ci-dessus tient compte des attributions de produits du s
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p108-t191 pages=108 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 6 570 374 396 |  | 10 229 951 167 | 7 500 503 073 | 7 598 071 317 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p108-t345 pages=108 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -3832,10 +3755,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 7 504 507 922 | 4 699 713 894 | 2 762 777 664 | 1 975 010 434 |
 <!-- /tableau -->
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p108-t564 pages=108 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -3855,10 +3776,8 @@ Enfin, l’échéancier de CP exclut les reports de paiements prévisionnels iss
 
 ACTION N° 01 4,8 %
 
-#### Planification des moyens et conduite des opérations
-
 <!-- tableau id=p109-t222 pages=109 -->
-Planification des moyens et conduite des opérations
+- **Titre** : Planification des moyens et conduite des opérations
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3866,10 +3785,8 @@ Planification des moyens et conduite des opérations
 | Crédits de paiement |  | 440 729 790 | 440 729 790 |  |
 <!-- /tableau -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p109-t338 pages=109 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4483,10 +4400,8 @@ L’opération budgétaire « EPM des SIC » (entretien programmé des matériel
 
 ACTION N° 02 15,4 %
 
-#### Préparation des forces terrestres
-
 <!-- tableau id=p123-t576 pages=123 -->
-Préparation des forces terrestres
+- **Titre** : Préparation des forces terrestres
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -4515,10 +4430,8 @@ Concernant les structures et l’organisation, l’année 2016 marquera une rupt
 
 Dans ce contexte, l’emploi de l’armée de terre, au-delà de son contrat opérationnel (dépassement du nombre de théâtres en gestion de crise et 7 000 hommes engagés sur le territoire national), engendre une usure des forces et une rapide dégradation du capital opérationnel, avec une certaine prise de risque sur les OPEX et un allongement des délais de montée en puissance pour l’hypothèse d’engagement majeur « intervention » (HEM-INTER). La remontée en puissance associée à l’adaptation de la préparation opérationnelle sont les conditions indispensables pour pallier l’érosion du socle des savoir-faire génériques.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p124-t459 pages=124 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4651,7 +4564,7 @@ Pour le milieu aéroterrestre, le service industriel de l’aéronautique (SIAé
 c. Activités principales des forces prévues en 2016
 
 <!-- tableau id=p127-t700 pages=127-128 -->
-Environ 30 000 matériels terrestres majeurs seront soutenus par les organismes de maintenance en 2016. Les principaux parcs de matériels terrestres sont les suivants :
+- **Titre** : Environ 30 000 matériels terrestres majeurs seront soutenus par les organismes de maintenance en 2016. Les principaux parcs de matériels terrestres sont les suivants :
 
 | Matériels majeurs soutenus | Parc en service en 2016 (fin d’année) | Age moyen (ans) du parc en service au 1er janvier 2016 |
 | --- | --- | --- |
@@ -4668,7 +4581,7 @@ Environ 30 000 matériels terrestres majeurs seront soutenus par les organismes 
 <!-- entete-page: 128 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p128-t250 pages=128 -->
-Les matériels majeurs soutenus par les organismes de maintenance des matériels aéroterrestres seront les suivants en 2016:
+- **Titre** : Les matériels majeurs soutenus par les organismes de maintenance des matériels aéroterrestres seront les suivants en 2016:
 
 | Matériels majeurs soutenus | Parc en service en 2016 (fin d’année) | Age moyen (ans) du parc en service au 1erjanvier 2016 |
 | --- | --- | --- |
@@ -4954,10 +4867,8 @@ Autorisations d’engagement affectées sur tranches fonctionnelles
 
 ACTION N° 03 31,9 %
 
-#### Préparation des forces navales
-
 <!-- tableau id=p136-t552 pages=136 -->
-Préparation des forces navales
+- **Titre** : Préparation des forces navales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -4994,10 +4905,8 @@ Le chef d’état-major de la marine est responsable, devant le chef d’état-m
 
 Le chef d’état-major de la marine est responsable, devant le chef d’état-major des armées, de l’aptitude des forces navales à réaliser les contrats opérationnels assignés, y compris les missions générales de service public qui lui incombent. Il conduit et organise les actions procurant aux forces navales les ressources humaines dont elles ont besoin, le soutien qu’elles requièrent et l’entraînement nécessaire à leur engagement.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p137-t614 pages=137 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5024,7 +4933,7 @@ b. Unités concernées
 Les unités rattachées à cette sous-action sont les états-majors organiques, les états-majors de force et les formations qui leur sont rattachées ; les états-majors des commandants de zone maritime, d’arrondissement maritime et de la marine en un lieu déterminé et les formations qui leur sont rattachées ; les préfectures maritimes ; la gendarmerie maritime. Elles comprennent également les centres de transmissions, les sémaphores et le bataillon des marins pompiers de Marseille.
 
 <!-- tableau id=p138-t362 pages=138 -->
-Les principales composantes de la force d’action navale (FAN) sont les suivantes :
+- **Titre** : Les principales composantes de la force d’action navale (FAN) sont les suivantes :
 
 | Bâtiments | Unités en parc fin 2016 | Age moyen au 31/12/16 (années)*** |
 | --- | --- | --- |
@@ -5034,13 +4943,13 @@ Les principales composantes de la force d’action navale (FAN) sont les suivant
 | Bâtiments amphibie | 3 | 8 |
 | Bâtiment de souveraineté et de présence | 27 | 26 |
 
-* 5 frégates de lutte anti-sous-marine type F70, 3 frégates type FREMM, 2 frégates de défense aérienne type Horizon, 2 frégates anti-aériennes, 5 frégates légères type La Fayette. **La composante intègre les chasseurs de mines de type « Tripartite » et les bâtiments base pour plongeurs-démineurs. *** Il est à noter que l’âge moyen d’un parc vieillit linéairement mais qu’il rajeunit de façon variable en  fonction des retraits de service et des admissions au service actif.
+- **Note** : * 5 frégates de lutte anti-sous-marine type F70, 3 frégates type FREMM, 2 frégates de défense aérienne type Horizon, 2 frégates anti-aériennes, 5 frégates légères type La Fayette. **La composante intègre les chasseurs de mines de type « Tripartite » et les bâtiments base pour plongeurs-démineurs. *** Il est à noter que l’âge moyen d’un parc vieillit linéairement mais qu’il rajeunit de façon variable en fonction des retraits de service et des admissions au service actif.
 <!-- /tableau -->
 
 Les unités de la force océanique stratégique et des forces sous-marines (FOST) sont principalement les 4 sous-marins nucléaires lanceurs d’engin (SNLE - moyenne d’âge 14 ans au 31/12/16) et les 6 sous-marins nucléaires d’attaque (SNA - moyenne d’âge 29 ans au 31/12/16).
 
 <!-- tableau id=p138-t594 pages=138 -->
-Les principales unités de l’aéronautique navale sont les bases d’aéronautique navale (BAN) et les flottilles mettant en œuvre les aéronefs suivants :
+- **Titre** : Les principales unités de l’aéronautique navale sont les bases d’aéronautique navale (BAN) et les flottilles mettant en œuvre les aéronefs suivants :
 
 | Aéronefs | Nombre de matériels en parc au 31/12/16 | Age moyen au 31/12/16 (ans) |
 | --- | --- | --- |
@@ -5051,7 +4960,7 @@ Les principales unités de l’aéronautique navale sont les bases d’aéronaut
 | NH90 | 18 | 4,1 |
 | Hélicoptères de soutien et de service public | 28 | 38,8 |
 
-* Le nombre indiqué tient compte du Rafale M1 affecté au développement qui restera à rétrofiter au standard F3.
+- **Note** : * Le nombre indiqué tient compte du Rafale M1 affecté au développement qui restera à rétrofiter au standard F3.
 <!-- /tableau -->
 
 La force des fusiliers marins et des commandos rassemble la base des fusiliers marins et commandos de Lorient, les sept commandos marine, deux groupements de fusiliers marins et sept compagnies de fusiliers marins.
@@ -5371,10 +5280,8 @@ Les recettes non fiscales prévues correspondent aux équipements d’accompagne
 
 ACTION N° 04 28,2 %
 
-#### Préparation des forces aériennes
-
 <!-- tableau id=p148-t164 pages=148 -->
-Préparation des forces aériennes
+- **Titre** : Préparation des forces aériennes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -5401,10 +5308,8 @@ Le chef d’état-major de l’armée de l’air (CEMAA) est responsable de l’
 
 Dans cette perspective, le CEMAA a défini dès 2013 le plan stratégique Air Unis pour « Faire Face » qui fixe une feuille de route pour une armée de l’air opérationnelle, modernisée, partenaire et portée par la communauté des aviateurs. Cette dynamique se poursuivra en 2016 par la modernisation des capacités de combat, la simplification des structures de l’armée de l’air, la valorisation de son personnel ainsi que le développement de partenariats.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p149-t239 pages=149 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5605,7 +5510,7 @@ Concernant la SIMMAD, ses effectifs sont répartis entre les sites de Paris (pô
 <!-- entete-page: 154 Préparation et emploi des forces Programme n° 178 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p154-t178 pages=154 -->
-Les matériels soutenus sont les suivants :
+- **Titre** : Les matériels soutenus sont les suivants :
 
 | Familles aéronefs | Parc en 2016 | Age moyen du parc[1] |
 | --- | --- | --- |
@@ -5845,10 +5750,8 @@ La ressource, en légère augmentation par rapport au PLF 2015 (+2,7 %), est ven
 
 ACTION N° 05 16,6 %
 
-#### Logistique et soutien interarmées
-
 <!-- tableau id=p162-t274 pages=162 -->
-Logistique et soutien interarmées
+- **Titre** : Logistique et soutien interarmées
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -5856,10 +5759,8 @@ Logistique et soutien interarmées
 | Crédits de paiement |  | 1 341 614 804 | 1 341 614 804 | 180 845 311 |
 <!-- /tableau -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p162-t390 pages=162 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6438,10 +6339,8 @@ A titre indicatif, la répartition des fonds de concours et des attributions de 
 
 Les recettes attendues au titre de l’OB « soutien individuel » correspondent principalement à des cessions à titre onéreux d’effets d’habillement à des tiers individuels (personnel militaire d’active ou de réserve, etc.).
 
-#### SYNTHESE ACTION 5
-
 <!-- tableau id=p183-t359 pages=183 -->
-SYNTHESE ACTION 5
+- **Titre** : SYNTHESE ACTION 5
 
 | OS | AE M(€) › Titre 3 | AE M(€) › Titre 5 | AE M(€) › Titre 6 | AE M(€) › Titre 7 | AE M(€) › Total | CP M(€) › Titre 3 | CP M(€) › Titre 5 | CP M(€) › Titre 6 | CP M(€) › Titre 7 | CP M(€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6453,10 +6352,8 @@ SYNTHESE ACTION 5
 | Total | 1 344,46 | 59,98 | 0,49 | - | 1 404,93 | 1 286,94 | 54,19 | 0,49 | - | 1 341,61 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
-
 <!-- tableau id=p183-t478 pages=183 -->
-ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
+- **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE (EN M€)
 
 | Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6478,10 +6375,8 @@ SYNTHESE ACTION 5
 | Total | 918,85 | 1 715,67 | 1 585,77 | 1 797,49 | 1 522,46 | 676,62 | 120,51 | 103,22 | 4 220,30 |
 <!-- /tableau -->
 
-#### AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p183-t642 pages=183 -->
-AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | Opérations stratégiques | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -6494,10 +6389,8 @@ AUTORISATIONS D’ENGAGEMENT AFFECTEES SUR TRANCHES FONCTIONNELLES (EN M€)
 
 ACTION N° 06 3,1 %
 
-#### Surcoûts liés aux opérations extérieures
-
 <!-- tableau id=p184-t164 pages=184 -->
-Surcoûts liés aux opérations extérieures
+- **Titre** : Surcoûts liés aux opérations extérieures
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -6505,10 +6398,8 @@ Surcoûts liés aux opérations extérieures
 | Crédits de paiement |  | 280 000 000 | 280 000 000 | 30 000 000 |
 <!-- /tableau -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p184-t280 pages=184 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6721,7 +6612,7 @@ Cet objectif s’inscrit dans le contexte de refonte de la gouvernance ministér
 #### INDICATEUR 1.1 Taux de satisfaction des employeurs
 
 <!-- tableau id=p191-t501 pages=191 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6750,7 +6641,7 @@ L'année 2014 a été une année de transition. L’année 2015 voit aboutir les
 #### INDICATEUR 1.2 Taux de reclassement du personnel militaire
 
 <!-- tableau id=p192-t171 pages=192 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6774,7 +6665,7 @@ En 2014, le taux de reclassement du personnel militaire s'est élevé à 64 %, s
 #### INDICATEUR 1.3 Performance des leviers de départs aidés rapportée aux volumes de déflation
 
 <!-- tableau id=p192-t671 pages=192 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6814,7 +6705,7 @@ L’actualisation de la loi de programmation militaire conduit à atténuer les 
 L’objectif est de suivre le respect des engagements en termes de coûts et de délais pris par le service d’infrastructure de la défense (SID) auprès de ses bénéficiaires. Il permet également d’apprécier la fiabilité des estimations réalisées par le SID lors des études d’avant-projet servant de base à ces engagements. INDICATEUR 2.1 transversal Respect des délais et des coûts des grands projets d'infrastructure
 
 <!-- tableau id=p193-t502 pages=193 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6827,7 +6718,7 @@ Précisions méthodologiques
 Cet indicateur transversal interministériel sera progressivement mis en place en 2016. Il fait actuellement l’objet d’une expérimentation. Son mode de calcul doit être fiabilisé et son périmètre opératif (projets >5M€) précisé pour garantir sa robustesse et son auditabilité.
 
 <!-- tableau id=p193-t668 pages=193 -->
-Dans l’attente de la consolidation de cet indicateur transversal, il est transmis à titre d’information les prévisions et cibles de l’indicateur historique :
+- **Titre** : Dans l’attente de la consolidation de cet indicateur transversal, il est transmis à titre d’information les prévisions et cibles de l’indicateur historique :
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision ac-tualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6921,7 +6812,7 @@ Les trois musées du ministère de la défense ont pour mission d'assurer la con
 #### INDICATEUR 4.1 Ressources propres des trois musées rapportées à leur coût de fonctionnement
 
 <!-- tableau id=p196-t171 pages=196 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6970,7 +6861,7 @@ Cet objectif décline autour de quatre axes l’efficience des fonctions transve
 #### INDICATEUR 5.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p197-t342 pages=197 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6999,7 +6890,7 @@ Le réalisé 2014 (2,87 %) est supérieur à l’objectif prévisionnel révisé
 #### INDICATEUR 5.2 transversal Efficience immobilière
 
 <!-- tableau id=p198-t171 pages=198 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7025,7 +6916,7 @@ L’indicateur « efficience immobilière » a été modifié pour le PAP 2016 �
 #### INDICATEUR 5.3 transversal Efficience de la fonction achat
 
 <!-- tableau id=p198-t569 pages=198 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7060,7 +6951,7 @@ Il existe différents leviers de performance associés à chaque stratégie d'ac
 #### INDICATEUR 5.4 Efficience bureautique
 
 <!-- tableau id=p199-t469 pages=199 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7088,7 +6979,7 @@ Ce nouvel indicateur est issu de travaux d’harmonisation interministériels. I
 #### INDICATEUR 5.5 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p200-t246 pages=200 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7116,10 +7007,8 @@ L'objectif ministériel est de maintenir le taux légal d'emploi et d'atteindre 
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p201-t255 pages=201-203 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7203,10 +7092,8 @@ L'objectif ministériel est de maintenir le taux légal d'emploi et d'atteindre 
 <!-- p. 203 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 203 -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p203-t707 pages=203-206 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7295,10 +7182,8 @@ L'objectif ministériel est de maintenir le taux légal d'emploi et d'atteindre 
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p207-t255 pages=207-209 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7377,10 +7262,8 @@ L'objectif ministériel est de maintenir le taux légal d'emploi et d'atteindre 
 <!-- p. 209 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de la défense Programme n° 212 209 -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p209-t506 pages=209-211 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7462,10 +7345,8 @@ L'objectif ministériel est de maintenir le taux légal d'emploi et d'atteindre 
 <!-- p. 212 -->
 <!-- entete-page: 212 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p212-t237 pages=212 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -7502,10 +7383,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p213-t352 pages=213 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p213-t352 pages=213 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -7522,10 +7402,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 214 -->
 <!-- entete-page: 214 Soutien de la politique de la défense Programme n° 212 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p214-t147 pages=214 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p214-t147 pages=214 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -7538,10 +7417,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p215-t224 pages=215-218 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7639,10 +7516,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 #### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OS (EN M€)
 
-#### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p220-t458 pages=220 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7674,10 +7549,9 @@ En intégrant les 37 mesures de transfert (-5 ETPT pour le passage en mode factu
 
 Enfin, les crédits demandés pour 2016, d’un montant de 17 973 083 007 €, concernent la prévision de dépense associée aux effectifs en activité (les dépenses « hors socle », qui ne sont pas liées aux effectifs en activité, ne sont ici pas prises en compte).
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p221-t232 pages=221 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p221-t232 pages=221 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7697,10 +7571,8 @@ Les flux d'entrées et de sorties 2016 s'inscrivent dans la dynamique de l'actua
 
 Ces flux traduisent la nécessité d'assurer un recrutement conséquent, notamment de militaires du rang et de sous-officiers au profit de la force opérationnelle terrestre (FOT), tout en maintenant une dynamique de départs indispensable au dépyramidage des effectifs militaires et au respect de leur contingentement par grade.
 
-#### REPARTITION DE L'EFFECTIF SOUS PLAFOND
-
 <!-- tableau id=p221-t570 pages=221 -->
-REPARTITION DE L'EFFECTIF SOUS PLAFOND
+- **Titre** : REPARTITION DE L'EFFECTIF SOUS PLAFOND
 
 | Catégories | Effectifs exprimés en ETPT › Plafond d'emplois 2016 | Effectifs exprimés en ETPT › dont SIAé | Effectifs exprimés en ETPT › dont Présidence de la République |
 | --- | --- | --- | --- |
@@ -7721,10 +7593,8 @@ REPARTITION DE L'EFFECTIF SOUS PLAFOND
 <!-- p. 222 -->
 <!-- entete-page: 222 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### REPARTITION DU PLAFOND D'EMPLOIS PAR GESTIONNAIRE
-
 <!-- tableau id=p222-t136 pages=222 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR GESTIONNAIRE
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR GESTIONNAIRE
 
 |  | Effectifs exprimés en ETPT |
 | --- | --- |
@@ -7746,10 +7616,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR GESTIONNAIRE
 
 Au sein de ce programme, les crédits sont répartis par gestionnaire des ressources humaines en charge d'un budget opérationnel de programme (BOP). Ces gestionnaires, responsables de BOP, disposent donc des leviers adéquats pour assurer le pilotage de leur masse salariale. Quelques exceptions au principe de construction demeurent, s'agissant de populations particulières compte tenu de la spécificité de leur métier : personnel médical et paramédical, ingénieurs contractuels du domaine de l'armement, certains personnels du renseignement, aumôniers civils. De même, plusieurs populations à faible effectif sont regroupées dans un même BOP (contrôleurs généraux des armées, personnels des affaires pénales militaires et gendarmes n'appartenant pas aux gendarmeries spécialisées).
 
-#### REFERENTIEL D’OPERATION BUDGETAIRE
-
 <!-- tableau id=p222-t469 pages=222 -->
-REFERENTIEL D’OPERATION BUDGETAIRE
+- **Titre** : REFERENTIEL D’OPERATION BUDGETAIRE
 
 | OPERATION STRATEGIQUE (OS) | OPERATION PROGRAMMEE (OP) | OPERATION BUDGETAIRE (OB) | PAP 2015 | PAP 2016 |
 | --- | --- | --- | --- | --- |
@@ -7779,10 +7647,8 @@ REFERENTIEL D’OPERATION BUDGETAIRE
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p223-t176 pages=223 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -7797,10 +7663,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les périmètres d'administration centrale (définis par le décret modifié n°2000-1178 du 4 décembre 2000) et de l'étranger (personnel permanent à l'étranger – attachés de défense et unités pré-positionnées) du ministère de la défense ne correspondent ni à un budget opérationnel de programme (BOP), ni à une action/sous action. Dès lors, la détermination du plafond d’emplois par service ne revêt qu'une valeur indicative. Les effectifs ventilés ci-dessus constituent une estimation du volume des effectifs (en équivalents temps plein) présents au 1er janvier 2016.
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p223-t409 pages=223-224 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -7863,10 +7727,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 La répartition du plafond d'emplois par action / sous-action est donnée à titre indicatif; les effectifs par armée, direction et service n'étant arrêtés entre gestionnaires de personnel et employeurs qu'après la publication du PAP.
 
-#### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p224-t666 pages=224 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -7881,10 +7743,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 225 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 225 -->
 
-#### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p225-t142 pages=225 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
 | --- | --- |
@@ -7918,7 +7778,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- /tableau -->
 
 <!-- tableau id=p225-t508 pages=225 -->
-Les -293 M€ correspondent au débasage des attributions de produits du service de santé des armées.
+- **Titre** : Les -293 M€ correspondent au débasage des attributions de produits du service de santé des armées.
 
 |  |  |
 | --- | --- |
@@ -7939,10 +7799,8 @@ Les -293 M€ correspondent au débasage des attributions de produits du service
 <!-- p. 226 -->
 <!-- entete-page: 226 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p226-t136 pages=226 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -7963,10 +7821,8 @@ Les coûts budgétaires présentés ci-dessus retracent le coût de l'ensemble d
 
 La nouvelle catégorie d'emploi des volontaires stagiaires du service militaire volontaire (SMV) est introduite suite  à l'expérimentation lancée en septembre 2015.
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p226-t404 pages=226-227 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2016 | Coût 2016 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8028,10 +7884,8 @@ Le GVT positif est évalué à 173,86 M€. Il intègre 3 M€ de revalorisation
 <!-- p. 228 -->
 <!-- entete-page: 228 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p228-t150 pages=228 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -8061,10 +7915,8 @@ Par ailleurs, le montant  prévisionnel de la cotisation employeur est de :
 
 - 338 M€ à la caisse nationale d’allocations familiales pour les personnels titulaires et non-titulaires du ministère.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p228-t513 pages=228 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -8097,7 +7949,7 @@ Les « autres dépenses de prestations sociales » (2 783 971 euros) comprennent
 #### ACTION SOCIALE – HORS TITRE 2
 
 <!-- tableau id=p229-t259 pages=229 -->
-Outre les crédits en titre 2, l'ensemble des autres crédits sont inscrits, pour l'action sociale, en titres 3 et 5  de l’action 6 du programme 212 ( 85,45 M€ en AE et en CP).
+- **Titre** : Outre les crédits en titre 2, l'ensemble des autres crédits sont inscrits, pour l'action sociale, en titres 3 et 5  de l’action 6 du programme 212 ( 85,45 M€ en AE et en CP).
 
 | Type de dépenses | Effectifs concernés ( ETP) | Prévision titre 3 | Prévision titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -8141,7 +7993,7 @@ L’objectif est d’assurer, la détermination, le calcul et le suivi d’une s
 <!-- /tableau -->
 
 <!-- tableau id=p230-t210 pages=230 -->
-Présentation multicritère du projet
+- **Titre** : Présentation multicritère du projet
 
 | Outil d’analyse utilisé › Date de mise à jour de l’analyse MAREVA › Période d’analyse de la rentabilité | MAREVA-2 › Juillet 2015 › 2014-2029 |
 | --- | --- |
@@ -8168,7 +8020,7 @@ La durée du projet est estimée à 24 mois. Elle correspond au délai entre la 
 <!-- /tableau -->
 
 <!-- tableau id=p232-t485 pages=232 -->
-Présentation multicritère du projet
+- **Titre** : Présentation multicritère du projet
 
 | Outil d’analyse utilisé › Date de mise à jour de l’analyse MAREVA › Période d’analyse de la rentabilité | MAREVA-2 › Décembre 2014 › 2014-2027 |
 | --- | --- |
@@ -8201,7 +8053,7 @@ Présentation multicritère du projet
 Les informations relatives à l’analyse multicritère du projet Garde-Archipel  ne sont pas encore disponibles.  Elles le seront au moment de la revue de lancement de l’opération, prévue fin 2015.
 
 <!-- tableau id=p234-t504 pages=234 -->
-Outil d’analyse utilisé MAREVA-2
+- **Titre** : Outil d’analyse utilisé MAREVA-2
 
 |  |
 | --- |
@@ -8229,10 +8081,8 @@ Outil d’analyse utilisé MAREVA-2
 
 #### CONTRAT DE PARTENARIAT / PPP "BALARD"
 
-#### Echéancier des paiements associés aux engagements antérieurs à 2016 et prévus en 2016, par titre
-
 <!-- tableau id=p235-t202 pages=235 -->
-Echéancier des paiements associés aux engagements antérieurs à 2016 et prévus en 2016, par titre
+- **Titre** : Echéancier des paiements associés aux engagements antérieurs à 2016 et prévus en 2016, par titre
 
 | Description | Engagements (M€) › Engagements restant à payer à fin 2015 | Engagements (M€) › Eng 2016 | Paiements (M€) › 2016 | Paiements (M€) › >2016 | Paiements (M€) › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8319,10 +8169,8 @@ Travaux Les principaux ouvrages ont été mis à la disposition du ministère le
 <!-- p. 237 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 237 -->
 
-##### Calendrier des principales échéances :
-
 <!-- tableau id=p237-t132 pages=237 -->
-Calendrier des principales échéances :
+- **Titre** : Calendrier des principales échéances :
 
 | Juin 2011 à février 2012 : | Préparation, dépôt, instruction et délivrance du permis de construire |
 | --- | --- |
@@ -8360,7 +8208,7 @@ Ce projet s’accompagnera de la libération d’une quinzaine d’emprises pari
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p238-t190 pages=238 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8369,7 +8217,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p238-t284 pages=238 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8416,7 +8264,7 @@ Conformément à la note du Premier ministre en date du 16 février 2015 portant
 Afin de lisser la dépense induite par ce renouvellement, il a été décidé d’amorcer celui-ci en 2015 par l’achat de véhicules neufs auprès de l’UGAP, tout en tenant compte de la trajectoire de réduction de la flotte (passage de 14 168 véhicules début 2015 à 12 341 véhicules en 2019).
 
 <!-- tableau id=p239-t456 pages=239 -->
-Tableau des prévisions globales (renouvellement et maintenance des VLGC) :
+- **Titre** : Tableau des prévisions globales (renouvellement et maintenance des VLGC) :
 
 | Consommations (En millions d’euros) | 2015 (prévision) | 2016 (prévision) | 2017 (prévision) | 2018 (prévision) | 2019 (prévision) | 2020 (prévision) | 2021 (prévision) | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8448,7 +8296,7 @@ Périmètre du projet et état d'avancement Le parc est constitué d’une parti
 <!-- entete-page: 240 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p240-t140 pages=240 -->
-Evolution des dépenses, comprise dans l’enveloppe globale des véhicules, avant remboursement :
+- **Titre** : Evolution des dépenses, comprise dans l’enveloppe globale des véhicules, avant remboursement :
 
 | Consommations (En millions d’euros) | 2011 et avant (réalisé) | 2012 (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (prévision) | 2016 (prévision) | 2017 et après (prévision) | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8505,10 +8353,8 @@ Enfin, d’un point de vue financier, il convient de souligner un gain possible 
 
 Le tableau infra décrit les prévisions relatives aux marchés de Saint-Thomas d’Aquin (STA) et du fort de Vanves.
 
-#### Tableau des consommations et des prévisions
-
 <!-- tableau id=p241-t296 pages=241 -->
-Tableau des consommations et des prévisions
+- **Titre** : Tableau des consommations et des prévisions
 
 | Consommations (En millions d’euros) | 2012 et avant (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (prévision) | 2016 (prévision) | 2017 et après (prévision) | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8520,10 +8366,8 @@ Par site, les états de réalisation sont les suivants :
 
 Saint-Thomas d’Aquin (STA) Le marché FM a été engagé pour la période 2012-2013 pour un montant de 1,12 M€. Le site de STA doit être libéré après installation des services sur Balard. Par conséquent, les tranches conditionnelles du marché ont donc été affermies en fonction de la date de cession du site. La prévision 2016 en AE correspond à un soutien « services » et « techniques » a minima après le départ en 2015 des organismes qui étaient implantés sur ce site.
 
-#### Tableau des consommations et des prévisions (Marché FM De Saint-Thomas d’Aquin)
-
 <!-- tableau id=p241-t486 pages=241 -->
-Tableau des consommations et des prévisions (Marché FM De Saint-Thomas d’Aquin)
+- **Titre** : Tableau des consommations et des prévisions (Marché FM De Saint-Thomas d’Aquin)
 
 | Consommations (En millions d’euros) | 2012 et avant (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (prévision) | 2016 (prévision) | 2017 et après (prévision) | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8537,10 +8381,8 @@ A l’issue du précédent marché de facility management (FM), un nouveau march
 
 A partir de 2012, les prévisions en AE indiquées dans le tableau ci-dessous, correspondent à l’engagement de la tranche ferme annuelle pour 2 M€, à quoi s’ajoute la part à bons de commande, estimée à 0,3 M€ par an. L’actuel marché, qui devait prendre fin en 2015, a été prorogé par avenant jusqu’en 2017 date à laquelle son renouvellement à l’issue d’un nouvel appel d’offres, est programmé.
 
-#### Tableau des consommations et des prévisions (Marché FM du fort de Vanves)
-
 <!-- tableau id=p241-t689 pages=241 -->
-Tableau des consommations et des prévisions (Marché FM du fort de Vanves)
+- **Titre** : Tableau des consommations et des prévisions (Marché FM du fort de Vanves)
 
 | Consommations (En millions d’euros) | 2012 et avant (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (prévision) | 2016 (prévision) | 2017 et après (prévision) | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8557,10 +8399,8 @@ La première phase ayant démontré l’efficacité de ce type de marché, il a 
 
 Balard Les prestations de ce MMS ont été intégralement reprises par OPALE DEFENSE dans le cadre du regroupement sur Balard des états-majors et des services. Le solde comptable du marché sera établi en 2015.
 
-#### Tableau des consommations et des prévisions (Marché MMS Balard)
-
 <!-- tableau id=p242-t234 pages=242 -->
-Tableau des consommations et des prévisions (Marché MMS Balard)
+- **Titre** : Tableau des consommations et des prévisions (Marché MMS Balard)
 
 | Consommations (En millions d’euros) | 2011 et avant (réalisé) | 2012 (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (prévision) | 2016 et après (prévision) | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8572,10 +8412,8 @@ Tableau des consommations et des prévisions (Marché MMS Balard)
 
 Ce MMS d’une durée de 5 ans relatif à l’exécution des prestations de services sur les sites de Bellechasse, Grenelle et Invalides a été notifié le 26 janvier 2010.
 
-#### Tableau des prévisions (Marché MMS de Bellechasse, Grenelle et Invalides)
-
 <!-- tableau id=p242-t375 pages=242 -->
-Tableau des prévisions (Marché MMS de Bellechasse, Grenelle et Invalides)
+- **Titre** : Tableau des prévisions (Marché MMS de Bellechasse, Grenelle et Invalides)
 
 | Consommations (En millions d’euros) | 2011 et avant (réalisé) | 2012 (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (prévision) | 2016 (prévision) | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8591,10 +8429,8 @@ Le marché FM au profit du site d’Arcueil a été notifié le 15 février 2011
 
 Depuis 2012, ce marché intègre l’alimentation (poste de dépenses faisant l’objet de l’émission de bons de commande) d’un montant maximum annuel TTC de 1,46 M€.
 
-#### Tableau des prévisions (Marché FM d’Arcueil)
-
 <!-- tableau id=p242-t604 pages=242 -->
-Tableau des prévisions (Marché FM d’Arcueil)
+- **Titre** : Tableau des prévisions (Marché FM d’Arcueil)
 
 | Consommations (En millions d’euros) | 2011 et avant (réalisé) | 2012 (réalisé) | 2013 (réalisé) | 2014 (réalisé) | 2015 (prévision) | 2016 (prévision) | 2017 et après | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8615,10 +8451,8 @@ Afin de poursuivre le soutien du site de l’Hôtel de Brienne après le regroup
 <!-- p. 243 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Soutien de la politique de la défense Programme n° 212 243 -->
 
-#### Tableau des prévisions (Marché FM d’Hôtel de Brienne)
-
 <!-- tableau id=p243-t144 pages=243 -->
-Tableau des prévisions (Marché FM d’Hôtel de Brienne)
+- **Titre** : Tableau des prévisions (Marché FM d’Hôtel de Brienne)
 
 | Consommations (En millions d’euros) | 2011 et avant (réalisé) | 2012 (réalisé) | 2013 (réalisé) | 2014 (prévision) | 2015 (prévision) | 2016 (prévision) | 2017 et après (prévision) | Coût total de l'opération |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8628,10 +8462,8 @@ Tableau des prévisions (Marché FM d’Hôtel de Brienne)
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-#### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p243-t317 pages=243 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8648,7 +8480,7 @@ INDICATEURS IMMOBILIERS
 | Entretien lourd | 11 | Ratio entretien lourd* / SUB (parc domanial et quasi-propriété) | € / m2 | AE CP | AE CP | AE CP |
 | + | 12 | Coût des travaux structurants | € | AE CP | AE CP | AE CP |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'Etat" et ceux financés sur le programme 309.
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'Etat" et ceux financés sur le programme 309.
 <!-- /tableau -->
 
 Le ministère continue la rationalisation de ses emprises d'administration centrale sur la base des chiffres du tableau précédent.
@@ -8662,10 +8494,9 @@ Les coûts et la SUB sont définis dans le contrat du PPP Balard. Le prestataire
 <!-- p. 244 -->
 <!-- entete-page: 244 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p244-t194 pages=244 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p244-t194 pages=244 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -8698,20 +8529,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p245-t187 pages=245 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | 3 013 435 913 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 3 021 629 145 | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | 1 987 090 859 | Évaluation des engagements non couverts par des paiements au 31/12/2015 | 3 343 937 935 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p245-t341 pages=245 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2016 |  | CP 2017 |  | CP 2018 |  | CP au-delà de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8723,10 +8550,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 Totaux 2 048 524 831 1 184 195 748 610 057 399 1 849 699 911
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p245-t564 pages=245 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -8746,10 +8571,8 @@ Enfin, l’échéancier de CP exclut les reports de paiements prévisionnels iss
 
 ACTION N° 04 7,5 %
 
-#### Politique immobilière
-
 <!-- tableau id=p246-t222 pages=246 -->
-Politique immobilière
+- **Titre** : Politique immobilière
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -8843,7 +8666,7 @@ L’opération stratégique « Infrastructure de défense » comprend les crédi
 #### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p251-t204 pages=251 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE HTF | Prévisions de crédits 2016 › AE affectées sur TF | Prévisions de crédits 2016 › Total AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9175,7 +8998,7 @@ III - DESCRIPTION TECHNIQUE
 Avec la rénovation et le renforcement de ses aires aéronautiques, la base aérienne d’Orléans sera amenée à accueillir des gros porteurs de plus de 140 tonnes. Elle constituera ainsi un pôle d’excellence du transport aérien militaire, avec les bases aériennes d'Istres et d’Évreux. Ambitionnant d’accueillir le pôle franco-allemand de formation tactique sur A400M, la base aérienne d’Orléans deviendra un point focal de la coopération européenne en matière de transport aérien en proposant ses services à d’autres nations.
 
 <!-- tableau id=p257-t560 pages=257 -->
-IV – CALENDRIER
+- **Titre** : IV – CALENDRIER
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -9235,10 +9058,8 @@ Il est attendu de ce programme de pouvoir répondre aux quatre grandes fonctions
 
 - mouvements de munitions : création ou adaptation de quais pyrotechniques.
 
-##### IV - CALENDRIER
-
 <!-- tableau id=p259-t257 pages=259 -->
-IV - CALENDRIER
+- **Titre** : IV - CALENDRIER
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -9308,7 +9129,7 @@ Les ouvrages à réaliser ou à réhabiliter sur la BA 125 d’Istres permettron
 - le transit aérien sera réalisé par l’Escadron de transit et d’accueil aérien (ETAA).
 
 <!-- tableau id=p260-t500 pages=260 -->
-IV - CALENDRIER
+- **Titre** : IV - CALENDRIER
 
 | Opérations | Évènements | Dates(*) | Références initiales / Observations |
 | --- | --- | --- | --- |
@@ -9393,7 +9214,7 @@ Compte tenu du caractère très spécifique de ces unités, le recours à une d�
 Les fonctions types à remplir sont toutefois parfaitement communes pour l’ensemble des unités, elles ont permis de définir des ouvrages dont l’organisation spatiale, les surfaces, et la disposition au sein de l’emprise peuvent être différentes d’une armée à l’autre. On note en revanche que les standards techniques qualitatifs et de durabilité de l’infrastructure sont totalement comparables sur l’ensemble du programme. On peut citer en particulier le recours à des hangars de stationnement qui intègrent un système de maîtrise de la température et de l’hygrométrie ambiante permettant de réduire considérablement les effets du vieillissement sur les appareils.
 
 <!-- tableau id=p262-t422 pages=262 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 | Opération | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -9466,7 +9287,7 @@ III - DESCRIPTION TECHNIQUE
 <!-- /tableau -->
 
 <!-- tableau id=p264-t357 pages=264 -->
-IV - CALENDRIER
+- **Titre** : IV - CALENDRIER
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -9521,7 +9342,7 @@ Les principales opérations d’infrastructure (bâtiment de maintenance et de r
 Il convient de noter qu’un travail d'harmonisation des infrastructures d'accueil du CAIMAN et du TIGRE a été mené afin de définir des normes communes et de mettre à profit l'expérience acquise dans la réalisation des infrastructures TIGRE.
 
 <!-- tableau id=p265-t774 pages=265-266 -->
-IV - CALENDRIER
+- **Titre** : IV - CALENDRIER
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -9671,7 +9492,7 @@ Ce programme doit permettre la modernisation des infrastructures de l’armée d
 - travées de maintenance de niveau I-II.
 
 <!-- tableau id=p269-t230 pages=269 -->
-IV - CALENDRIER
+- **Titre** : IV - CALENDRIER
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -9752,7 +9573,7 @@ Les futurs réseaux et installations électriques du port de Brest doivent dispo
 - d’une fonction de remplacement permettant une production d’électricité en 20 kV/50 Hz en cas de coupure ou de restriction du réseau d’alimentation de RTE. Les fonctions livraison, transformation et conversion seront assurées par deux « pôles électriques ».
 
 <!-- tableau id=p270-t506 pages=270 -->
-IV - CALENDRIER
+- **Titre** : IV - CALENDRIER
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -9802,7 +9623,7 @@ Les travaux prévus ont pour but de satisfaire les besoins définis par les util
 - fiabiliser les installations existantes.
 
 <!-- tableau id=p271-t598 pages=271 -->
-IV - CALENDRIER
+- **Titre** : IV - CALENDRIER
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -9870,7 +9691,7 @@ Ensemble des systèmes d’information et de communication opérationnels des fo
 Les travaux d'infrastructure sont essentiellement liés à l’implantation d’un centre de contrôle, de coordination et de commandement à Cinq-Mars-la-Pile en Touraine. Sur ce site, les travaux prévus doivent permettre au programme d’armement de faire installer l’ensemble du système. Les anciennes installations sont retirées, les galeries et l’approvisionnement en énergie sont remis à niveau. Enfin, les unités devant sortir de l’ouvrage d’accueil sont relogées sur le camp Mailloux. En périphérie de cette opération majeure un grand nombre de sites de l’armée de l’air verront des travaux préalables d’infrastructure afin de redéployer ou de mettre en place des nouveau systèmes de surveillance, de guidage et de contrôle du trafic aérien.
 
 <!-- tableau id=p273-t418 pages=273 -->
-IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
+- **Titre** : IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -10008,7 +9829,7 @@ Pour maintenir l’aptitude de l’armée de terre à remplir l’ensemble de se
 -une acquisition et un perfectionnement de nouveaux savoir-faire ; - une appropriation de nouvelles procédures de combat interarmes ; - une adaptation aux nouvelles menaces.
 
 <!-- tableau id=p277-t204 pages=277 -->
-IV - CALENDRIER
+- **Titre** : IV - CALENDRIER
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -10018,10 +9839,8 @@ IV - CALENDRIER
 
 COÛTS SYNTHÉTIQUES
 
-#### SYNTHESE ACTION 4
-
 <!-- tableau id=p277-t345 pages=277 -->
-SYNTHESE ACTION 4
+- **Titre** : SYNTHESE ACTION 4
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10031,10 +9850,8 @@ SYNTHESE ACTION 4
 | Total | 315,70 | 1 284,93 | 10,70 | - | 1 611,33 | 313,33 | 847,18 | 10,70 | - | 1 171,22 |
 <!-- /tableau -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p277-t470 pages=277 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 
 | Opérations stratégiques | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 |
 | --- | --- | --- | --- | --- |
@@ -10043,10 +9860,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 | Total | 543,37 | 459,65 | 1 003,01 | 400,07 |
 <!-- /tableau -->
 
-#### ÉCHEANCIERS DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
-
 <!-- tableau id=p277-t576 pages=277 -->
-ÉCHEANCIERS DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
+- **Titre** : ÉCHEANCIERS DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS
 
 | Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10068,10 +9883,8 @@ Cet échéancier intègre, au titre de l’opération stratégique « Infrastruc
 <!-- p. 278 -->
 <!-- entete-page: 278 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p278-t151 pages=278 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10086,10 +9899,8 @@ Cet échéancier intègre, au titre de l’opération stratégique « Infrastruc
 
 ACTION N° 05 0,6 %
 
-#### Systèmes d'information, d'administration et de gestion
-
 <!-- tableau id=p278-t350 pages=278 -->
-Systèmes d'information, d'administration et de gestion
+- **Titre** : Systèmes d'information, d'administration et de gestion
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10121,7 +9932,7 @@ Le financement de cette action par l’opération stratégique EAC est subdivis�
 #### 2- ASPECTS FINANCIERS
 
 <!-- tableau id=p279-t338 pages=279 -->
-Autorisations d'engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d'engagement et crédits de paiement (en €)
 
 | Niveau Description | + | Prévisions de crédits 2016 › AE HTF | Prévisions de crédits 2016 › AE affectées sur TF | Prévisions de crédits 2016 › Total AE | Prévisions de crédits 2016 › CP | Unité d'œuvre Volume (eR na Ctio P) | Unité d'œuvre Volume (eR na Ctio P) | Unité d'œuvre Volume (eR na Ctio P) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10217,10 +10028,8 @@ Le projet SOURCE SOLDE est consécutif à la décision du ministre de la défens
 <!-- p. 282 -->
 <!-- entete-page: 282 Soutien de la politique de la défense Programme n° 212 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p282-t253 pages=282 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10234,10 +10043,8 @@ Le projet SOURCE SOLDE est consécutif à la décision du ministre de la défens
 
 ##### COÛTS SYNTHÉTIQUES
 
-#### SYNTHESE ACTION 5
-
 <!-- tableau id=p282-t460 pages=282 -->
-SYNTHESE ACTION 5
+- **Titre** : SYNTHESE ACTION 5
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10245,10 +10052,8 @@ SYNTHESE ACTION 5
 | Total | 86,44 | 51,85 | - | - | 138,28 | 74,86 | 35,96 | - | - | 110,82 |
 <!-- /tableau -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p282-t552 pages=282 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 
 | Opérations stratégiques | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 |
 | --- | --- | --- | --- | --- |
@@ -10256,10 +10061,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 | Total | 38,23 | - | 38,23 | 6,79 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS
-
 <!-- tableau id=p282-t647 pages=282 -->
-ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS
+- **Titre** : ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS
 
 | Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10275,10 +10078,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENT DES TRANCHES FONCTIONNELLES (EN M€)
 
 ACTION N° 06 0,6 %
 
-#### Politiques des ressources humaines
-
 <!-- tableau id=p283-t164 pages=283 -->
-Politiques des ressources humaines
+- **Titre** : Politiques des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10434,7 +10235,7 @@ Les autres crédits concernent l’OB « Action sociale - Accompagnement RH en f
 A titre indicatif, la répartition des fonds de concours, des attributions de produits attendus et des ressources extra-budgétaires est la suivante :
 
 <!-- tableau id=p288-t287 pages=288 -->
-Prévisions de crédits 2016
+- **Titre** : Prévisions de crédits 2016
 
 | OB | AE | CP |
 | --- | --- | --- |
@@ -10460,10 +10261,8 @@ Les autres prévisions de recettes se répartissent comme suit :
 
 ##### COÛTS SYNTHÉTIQUES
 
-#### SYNTHESE ACTION 6
-
 <!-- tableau id=p288-t708 pages=288 -->
-SYNTHESE ACTION 6
+- **Titre** : SYNTHESE ACTION 6
 
 | OS | AE › Titre 3 | AE › Titre 5 | AE › Titre 6 | AE › Titre 7 | AE › Total | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10485,10 +10284,8 @@ SYNTHESE ACTION 6
 |  | Somme Eng. 306,44 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p289-t265 pages=289 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10503,10 +10300,8 @@ SYNTHESE ACTION 6
 
 ACTION N° 08 0,2 %
 
-#### Politique culturelle et éducative
-
 <!-- tableau id=p289-t465 pages=289 -->
-Politique culturelle et éducative
+- **Titre** : Politique culturelle et éducative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10616,10 +10411,8 @@ COÛTS SYNTHÉTIQUES
 
 #### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p293-t442 pages=293 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10636,10 +10429,8 @@ COÛTS SYNTHÉTIQUES
 
 ACTION N° 10 0,3 %
 
-#### Restructurations
-
 <!-- tableau id=p293-t666 pages=293 -->
-Restructurations
+- **Titre** : Restructurations
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -10729,7 +10520,7 @@ L’opération stratégique (OS) « Infrastructure de défense » comprend les c
 #### 2. ASPECTS FINANCIERS
 
 <!-- tableau id=p296-t606 pages=296 -->
-Autorisations d’engagement et crédits de paiement (en €)
+- **Titre** : Autorisations d’engagement et crédits de paiement (en €)
 
 | Niveau | Description | Prévisions de crédits 2016 › AE HTF | Prévisions de crédits 2016 › AE affectées sur TF | Prévisions de crédits 2016 › Total AE | Prévisions de crédits 2016 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10739,7 +10530,7 @@ Autorisations d’engagement et crédits de paiement (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p296-t695 pages=296 -->
-Tableau des autorisations d'engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : Tableau des autorisations d'engagements sur Tranches Fonctionnelles (en M€)
 
 | OB | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 |
 | --- | --- | --- | --- | --- |
@@ -10804,10 +10595,8 @@ COÛTS SYNTHÉTIQUES
 
 #### SYNTHESE ACTION 10
 
-#### TABLEAU DES AUTORISATIONS D'ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p298-t261 pages=298 -->
-TABLEAU DES AUTORISATIONS D'ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D'ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | Opérations stratégiques | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 |
 | --- | --- | --- | --- | --- |
@@ -10819,10 +10608,8 @@ TABLEAU DES AUTORISATIONS D'ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 Cet échéancier intègre, concernant l’OS « Infrastructure de défense », des paiements effectués sur le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » à hauteur, pour 2016, de 2,51 M€.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p298-t570 pages=298 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10844,10 +10631,8 @@ Cet échéancier intègre, concernant l’OS « Infrastructure de défense », d
 
 ACTION N° 11 1,7 %
 
-#### Pilotage, soutien et communication
-
 <!-- tableau id=p299-t164 pages=299 -->
-Pilotage, soutien et communication
+- **Titre** : Pilotage, soutien et communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11041,10 +10826,8 @@ COÛTS SYNTHÉTIQUES
 
 #### ÉCHÉANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p305-t473 pages=305 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11058,10 +10841,8 @@ COÛTS SYNTHÉTIQUES
 
 ACTION N° 50 2,3 %
 
-#### Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
-
 <!-- tableau id=p305-t670 pages=305 -->
-Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
+- **Titre** : Recherche et exploitation du renseignement intéressant la sécurité de la France - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11074,10 +10855,8 @@ Recherche et exploitation du renseignement intéressant la sécurité de la Fran
 
 ACTION N° 51 0,1 %
 
-#### Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
-
 <!-- tableau id=p306-t176 pages=306 -->
-Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
+- **Titre** : Prospective de défense - Personnel travaillant pour le programme "Environnement et prospective de la politique de défense"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11087,10 +10866,8 @@ Prospective de défense - Personnel travaillant pour le programme "Environnement
 
 ACTION N° 52 0,2 %
 
-#### Relations internationales
-
 <!-- tableau id=p306-t305 pages=306 -->
-Relations internationales
+- **Titre** : Relations internationales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11100,10 +10877,8 @@ Relations internationales
 
 ACTION N° 53 9,0 %
 
-#### Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
-
 <!-- tableau id=p306-t446 pages=306 -->
-Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
+- **Titre** : Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme "Équipement des forces "
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11113,10 +10888,8 @@ Préparation et conduite des opérations d'armement - Personnel travaillant pour
 
 ACTION N° 54 4,6 %
 
-#### Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p306-t587 pages=306 -->
-Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11126,10 +10899,8 @@ Planification des moyens et conduite des opérations - Personnel travaillant pou
 
 ACTION N° 55 28,5 %
 
-#### Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p306-t728 pages=306 -->
-Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11142,10 +10913,8 @@ Préparation des forces terrestres - Personnel travaillant pour le programme "Pr
 
 ACTION N° 56 10,5 %
 
-#### Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p307-t176 pages=307 -->
-Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11155,10 +10924,8 @@ Préparation des forces navales - Personnel travaillant pour le programme "Prép
 
 ACTION N° 57 10,9 %
 
-#### Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p307-t317 pages=307 -->
-Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11168,10 +10935,8 @@ Préparation des forces aériennes- Personnel travaillant pour le programme "Pr�
 
 ACTION N° 58 14,5 %
 
-#### Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p307-t458 pages=307 -->
-Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11181,10 +10946,8 @@ Logistique et soutien interarmées - Personnel travaillant pour le programme "Pr
 
 ACTION N° 59 0,9 %
 
-#### Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
-
 <!-- tableau id=p307-t599 pages=307 -->
-Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
+- **Titre** : Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11194,10 +10957,8 @@ Surcoûts liés aux opérations - Personnel travaillant pour le programme "Prép
 
 ACTION N° 60 2,2 %
 
-#### Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
-
 <!-- tableau id=p307-t728 pages=307 -->
-Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
+- **Titre** : Politique immobilière - Personnel travaillant pour l'action "Politique immobilière"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11210,10 +10971,8 @@ Politique immobilière - Personnel travaillant pour l'action "Politique immobili
 
 ACTION N° 61 1,5 %
 
-#### Politiques des ressources humaines - Personnel travaillant pour l'action "Politiques des ressources"
-
 <!-- tableau id=p308-t164 pages=308 -->
-Politiques des ressources humaines - Personnel travaillant pour l'action "Politiques des ressources"
+- **Titre** : Politiques des ressources humaines - Personnel travaillant pour l'action "Politiques des ressources"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11223,10 +10982,8 @@ Politiques des ressources humaines - Personnel travaillant pour l'action "Politi
 
 ACTION N° 62 0,2 %
 
-#### Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
-
 <!-- tableau id=p308-t305 pages=308 -->
-Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
+- **Titre** : Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11236,10 +10993,8 @@ Politique culturelle et éducative - gestion et communication des archives histo
 
 ACTION N° 63 0,7 %
 
-#### Restructurations - Personnel travaillant pour l'action "Restructurations"
-
 <!-- tableau id=p308-t434 pages=308 -->
-Restructurations - Personnel travaillant pour l'action "Restructurations"
+- **Titre** : Restructurations - Personnel travaillant pour l'action "Restructurations"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11249,10 +11004,8 @@ Restructurations - Personnel travaillant pour l'action "Restructurations"
 
 ACTION N° 64 2,1 %
 
-#### Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
-
 <!-- tableau id=p308-t563 pages=308 -->
-Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
+- **Titre** : Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11262,10 +11015,8 @@ Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien "
 
 ACTION N° 65 0,4 %
 
-#### Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée"
-
 <!-- tableau id=p308-t704 pages=308 -->
-Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée"
+- **Titre** : Journée défense et citoyenneté - Personnel travaillant pour le programme "Liens entre la Nation et son armée"
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11278,10 +11029,8 @@ Journée défense et citoyenneté - Personnel travaillant pour le programme "Lie
 
 ACTION N° 66 0,1 %
 
-#### Rayonnement et contribution extérieure
-
 <!-- tableau id=p309-t164 pages=309 -->
-Rayonnement et contribution extérieure
+- **Titre** : Rayonnement et contribution extérieure
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11291,10 +11040,8 @@ Rayonnement et contribution extérieure
 
 ACTION N° 67 0,4 %
 
-#### Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
-
 <!-- tableau id=p309-t305 pages=309 -->
-Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
+- **Titre** : Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -11307,10 +11054,9 @@ Pilotage, soutien et communication - dépenses de personnel des cabinets et des 
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p310-t210 pages=310 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p310-t210 pages=310 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11326,10 +11072,8 @@ Les subventions pour charges de service public sont destinées au CEA (6,8 M€)
 
 #### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-#### DE FILE
-
 <!-- tableau id=p310-t463 pages=310 lignes=ETP|ETPT -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11354,10 +11098,8 @@ DE FILE
 <!-- p. 311 -->
 <!-- entete-page: PLF 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 311 -->
 
-#### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p311-t150 pages=311 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -11397,10 +11139,8 @@ Conformément aux articles R.1411-7 à R.1411-11 du code de la défense, le mini
 
 Au titre de la mission confiée au CEA par l’article D.1333-28 du code de la défense relatif à la gestion patrimoniale des matières nucléaires intéressant la défense, le CEA perçoit une subvention destinée à couvrir le financement de ses moyens nécessaires à la cohérence des données de la gestion patrimoniale des matières nucléaires intéressant la défense.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p312-t633 pages=312 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11440,10 +11180,9 @@ Enfin, l’établissement s’est engagé depuis le conseil d’administration d
 
 L’établissement s’inscrit pleinement dans le cadre du plan achats des opérateurs en recourant, le plus souvent possible, aux marchés du ministère de la défense.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p313-t683 pages=313 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p313-t683 pages=313 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11464,7 +11203,7 @@ Par ailleurs, la subvention de l’établissement connaît un abattement de 0,20
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p314-t280 pages=314 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11481,7 +11220,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p314-t468 pages=314 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11511,8 +11250,9 @@ Tableau de financement agrégé : le budget initial pour 2015 n’intègre pas l
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p315-t218 pages=315 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p315-t218 pages=315 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11520,10 +11260,8 @@ dépréciations d’actifs.
 | Total | 16 730 | 3 246 | 0 | 2 224 | 22 200 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p315-t317 pages=315 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11545,10 +11283,8 @@ Les crédits versés à l’IRSN permettent de financer des expertises à la dem
 
 Compte tenu de l’obligation pour le ministère de la défense d’atteindre les objectifs de sûreté concernant ses activités et installations nucléaires de défense, dans le cadre de la réglementation en vigueur, il participe financièrement à l’appui technique de l’IRSN au DSND en lui versant une subvention, laquelle s’élève à 3,67 M€ pour 2016.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p315-t650 pages=315 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | (1) La réalisation 2014 reprend la présentation du RAP 2014. | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11577,10 +11313,9 @@ Le contrat d’objectifs et de performance (COP) 2015-2019 du musée a été sig
 
 Le musée continue de participer au plan achats des opérateurs en recourant à des marchés de la défense et en développant la mutualisation avec les autres musées de la défense.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p316-t504 pages=316 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p316-t504 pages=316 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11598,7 +11333,7 @@ La subvention pour charges de service public du musée a vocation à financer le
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p317-t154 pages=317 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11615,7 +11350,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p317-t342 pages=317 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11647,8 +11382,9 @@ La programmation des investissements, hors reports, concerne essentiellement la 
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p318-t180 pages=318 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p318-t180 pages=318 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11656,10 +11392,8 @@ dépréciations d’actifs.
 | Total | 5 538 | 3 046 |  | 2 163 | 10 747 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p318-t287 pages=318 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11685,10 +11419,9 @@ Le contrat d’objectifs et de performance (COP) 2015-2019 du musée a été sig
 <!-- p. 319 -->
 <!-- entete-page: PLF 2016 Soutien de la politique de la défense OPÉRATEURS Programme n° 212 319 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p319-t210 pages=319 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p319-t210 pages=319 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11706,7 +11439,7 @@ La subvention pour charges de service public du musée a vocation à financer le
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p319-t476 pages=319 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11723,7 +11456,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p319-t663 pages=319 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11755,8 +11488,9 @@ En 2015, les dépenses d'investissement ont vocation à financer la poursuite du
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p320-t480 pages=320 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p320-t480 pages=320 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11764,10 +11498,8 @@ dépréciations d’actifs.
 | Total | 8 925 | 6 856 | 0 | 2 003 | 17 784 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p320-t587 pages=320 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11796,10 +11528,9 @@ Le bilan de la mise en œuvre du schéma pluriannuel de stratégie immobilière 
 
 Le musée continue de participer au plan achats des opérateurs en recourant à des marchés de la défense et en développant la mutualisation avec les autres musées de la défense.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p321-t464 pages=321 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p321-t464 pages=321 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11818,7 +11549,7 @@ La subvention pour charges de service public a vocation à financer les charges 
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p322-t154 pages=322 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11835,7 +11566,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p322-t342 pages=322 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11867,8 +11598,9 @@ Les dépenses d’investissement ont pour objectifs principaux d’achever les t
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p323-t180 pages=323 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p323-t180 pages=323 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11876,10 +11608,8 @@ dépréciations d’actifs.
 | Total | 5 010 | 4 620 | 0 | 7 885 | 17 515 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p323-t287 pages=323 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11916,10 +11646,9 @@ Le SHOM a mis en œuvre les mesures transversales relatives au plan d’achats d
 <!-- p. 324 -->
 <!-- entete-page: 324 Soutien de la politique de la défense Programme n° 212 OPÉRATEURS PLF 2016 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p324-t158 pages=324 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p324-t158 pages=324 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11935,7 +11664,7 @@ Par ailleurs, la subvention pour charges de service public pour 2016 intègre un
 #### BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p324-t388 pages=324 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11952,7 +11681,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p324-t575 pages=324 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2014 (1) | Budget initial 2015 | Ressources | Compte financier 2014 (1) | Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -11996,8 +11725,9 @@ Les dépenses d’investissement de 5 M€ correspondent, pour l’essentiel, à
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p325-t506 pages=325 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p325-t506 pages=325 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12009,10 +11739,8 @@ dépréciations d’actifs.
 | Total | 36 840 | 11 080 | 0 | 5 004 | 52 924 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p325-t654 pages=325 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -12097,10 +11825,8 @@ Pour les quatre systèmes de forces conventionnels, les principales livraisons a
 
 Les principales commandes concernent, un système de drones MALE, le centre multi-missions de Mont de Marsan et un radar fixe SCCOA, la rénovation de l’avionique des SDCA, un prototype système de drones de lutte anti-mines SLAMF, des systèmes de renseignement d’origine électromagnétique, des systèmes de cyberdéfense, 45 stations  de communication COMCEPT, le cœur stratégique du réseau DESCARTES, des radars MURIN, 34 modules projetables SIA, l’industrialisation de la rénovation du Mirage 2000D, le lancement de la réalisation de la rénovation à mi-vie du SCALP-EG, le lancement de la réalisation AIF (arme individuelle du fantassin), des équipements SAR pour un avion Falcon 50, le lancement du développement et de l’acquisition de moyens de simulation pour l’entraînement au missile MISTRAL. Au titre de l’actualisation de la LPM, et dans la continuité des commandes de l’année 2015 (7 hélicoptères Tigre, 6 hélicoptères NH 90, le troisième satellite CSO de MUSIS), les principales commandes 2016 concernent, la mise à disposition d’une capacité de 4 avions de transport C130, la régénération de véhicules blindés légers, deux navires BSAH, un bâtiment multi-missions, des roquettes à précision métrique pour le Tigre et le lancement de l’opération CERBERE.
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p329-t560 pages=329 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -12134,7 +11860,7 @@ Les indicateurs ci-dessous permettent de mesurer la performance réalisée dans 
 #### INDICATEUR 1.1 Taux de réalisation des équipements
 
 <!-- tableau id=p330-t444 pages=330 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12167,7 +11893,7 @@ Une stabilité des prévisions et cibles a été retenue pour les années à ven
 #### INDICATEUR 1.2 Evolution annuelle moyenne des délais de réalisation des opérations d'armement principales
 
 <!-- tableau id=p331-t270 pages=331 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12193,7 +11919,7 @@ Pour atteindre cet objectif, le ministère de la défense fait porter ses effort
 #### INDICATEUR 2.1 Efficience du processus de paiement
 
 <!-- tableau id=p331-t700 pages=331 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12225,7 +11951,7 @@ Pour le P146, le montant des intérêts moratoires versés dépend principalemen
 #### INDICATEUR 2.2 Evolution annuelle moyenne des devis à terminaison des opérations d'armement principales
 
 <!-- tableau id=p332-t424 pages=332 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12251,10 +11977,8 @@ Certains programmes (NH90, TIGRE, PDL NG et patrouilleur futur notamment) seront
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p333-t255 pages=333-334 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12323,10 +12047,8 @@ Certains programmes (NH90, TIGRE, PDL NG et patrouilleur futur notamment) seront
 <!-- p. 335 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 335 -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p335-t168 pages=335-336 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12397,10 +12119,8 @@ Certains programmes (NH90, TIGRE, PDL NG et patrouilleur futur notamment) seront
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p337-t255 pages=337-339 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -12468,10 +12188,8 @@ Certains programmes (NH90, TIGRE, PDL NG et patrouilleur futur notamment) seront
 <!-- p. 339 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 339 -->
 
-#### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p339-t221 pages=339-340 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -12541,10 +12259,8 @@ Certains programmes (NH90, TIGRE, PDL NG et patrouilleur futur notamment) seront
 <!-- p. 341 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Équipement des forces Programme n° 146 341 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p341-t237 pages=341 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -12564,10 +12280,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p342-t224 pages=342-344 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12634,10 +12348,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 344 -->
 <!-- entete-page: 344 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### SYNTHESE PAR OS ET PAR TITRE (en M€)
-
 <!-- tableau id=p344-t242 pages=344 -->
-SYNTHESE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 | Opérations stratégiques | Répartition des crédits par OS - AE 2016 (M€) › Titre 3 | Répartition des crédits par OS - AE 2016 (M€) › Titre 5 | Répartition des crédits par OS - AE 2016 (M€) › Titre 6 | Répartition des crédits par OS - AE 2016 (M€) › Titre 7 | Répartition des crédits par OS - AE 2016 (M€) › Total | Répartition des crédits par OS - CP 2016 (M€) › Titre 3 | Répartition des crédits par OS - CP 2016 (M€) › Titre 5 | Répartition des crédits par OS - CP 2016 (M€) › Titre 6 | Répartition des crédits par OS - CP 2016 (M€) › Titre 7 | Répartition des crédits par OS - CP 2016 (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12655,10 +12367,8 @@ Conformément à la loi organique relative aux lois de finances, les opérations
 <!-- p. 345 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 345 -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TF (EN M€)
-
 <!-- tableau id=p345-t140 pages=345 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TF (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TF (EN M€)
 
 | OS | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 |
 | --- | --- | --- | --- | --- |
@@ -12692,7 +12402,7 @@ AOA
 1 404,08 317,48 527,31 329,06 140,41 89,83 1 404,08
 
 <!-- tableau id=p345-t419 pages=345 -->
-1 291,27 297,97 461,02 310,77 221,51 1 291,27
+- **Titre** : 1 291,27 297,97 461,02 310,77 221,51 1 291,27
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12722,20 +12432,16 @@ Les échéanciers de paiement ci-dessus (ventilés ensuite à l’action) associ
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p346-t191 pages=346 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 35 964 115 195 |  | 20 261 381 430 | 7 836 907 001 | 36 367 568 000 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p346-t345 pages=346 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -12747,10 +12453,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 10 016 444 657 | 8 572 070 509 | 6 622 400 862 | 24 833 619 002 |
 <!-- /tableau -->
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p346-t564 pages=346 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -12783,10 +12487,8 @@ C’est pourquoi, il convient de se référer aux échéanciers linéaires des p
 | › Crédits de paiement |  | 2 889 654 015 | 2 889 654 015 |  |
 <!-- /tableau -->
 
-#### SYNTHESE PAR OS ET PAR TITRE (en M€)
-
 <!-- tableau id=p348-t326 pages=348 -->
-SYNTHESE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12794,10 +12496,8 @@ SYNTHESE PAR OS ET PAR TITRE (en M€)
 | Total | 469,94 | 3 251,03 | - | - | 3 720,97 | 509,37 | 2 380,29 | - | - | 2 889,65 |
 <!-- /tableau -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p348-t423 pages=348 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | OS | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -12805,10 +12505,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 | Total | 723,45 | 1 587,70 | 2 311,15 | 1 564,02 | 747,13 |
 <!-- /tableau -->
 
-#### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
-
 <!-- tableau id=p348-t518 pages=348 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 
 | OS | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12819,10 +12517,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 |  | Somme des engts |  | 11 310,07 | Somme des paiements |  |  |  |  | 11 310,07 |
 <!-- /tableau -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p348-t692 pages=348 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12857,7 +12553,7 @@ Maître d’œuvre industriel : Airbus Defence and Space (Airbus DS). Propulsion
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p349-t625 pages=349 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -12869,7 +12565,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p349-t733 pages=349 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12883,7 +12579,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p350-t166 pages=350 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12892,7 +12588,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p350-t266 pages=350 -->
-5.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12901,7 +12597,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p350-t366 pages=350 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | 2015 | 2016 | Paiements › 2017 | Paiements › 2018 | >2018 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12946,7 +12642,7 @@ Maîtrise d’œuvre DCNS avec sous-traitance à la société CNIM.
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p351-t278 pages=351 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -12959,7 +12655,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p351-t404 pages=351 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12971,7 +12667,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p351-t517 pages=351 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -12981,7 +12677,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p351-t633 pages=351 -->
-5.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12991,7 +12687,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p351-t749 pages=351 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements | Engagements | Engagements | Paiements | Paiements | Paiements | Paiements | Paiements | Paiements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13037,7 +12733,7 @@ Maître d’œuvre industriel : MBDA France. Principaux sous-traitants et coopé
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p352-t696 pages=352 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13055,7 +12751,7 @@ L’échéancier de commande / livraisons de la rénovation sera consolidé au l
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p353-t166 pages=353 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13064,7 +12760,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p353-t266 pages=353 -->
-5.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13073,7 +12769,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p353-t366 pages=353 -->
-5.3 – Tableau des engagements et des paiements 2016 (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements 2016 (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13106,7 +12802,7 @@ Les travaux sont confiés à la direction des applications militaires du Commiss
 III – ASPECTS FINANCIERS
 
 <!-- tableau id=p354-t230 pages=354 -->
-3.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 3.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13115,7 +12811,7 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p354-t330 pages=354 -->
-3.2 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 3.2 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13182,7 +12878,7 @@ Pour le domaine de la composante océanique, les industriels concernés sont pri
 III – ASPECTS FINANCIERS
 
 <!-- tableau id=p355-t546 pages=355 -->
-3.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 3.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13194,7 +12890,7 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p355-t662 pages=355 -->
-3.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 3.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13269,7 +12965,7 @@ Pour le M45 et M51 : le maître d’œuvre est Airbus Defence and Space ; pour l
 III – ASPECTS FINANCIERS
 
 <!-- tableau id=p357-t357 pages=357 -->
-3.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 3.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13279,7 +12975,7 @@ III – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p357-t473 pages=357 -->
-3.2 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 3.2 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13333,7 +13029,7 @@ Pour les systèmes RAMSES, SYDEREC et TRANSOUM, le maître d’œuvre est Thales
 III - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p358-t615 pages=358 -->
-3.1 – Calendrier
+- **Titre** : 3.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13361,7 +13057,7 @@ IV – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p359-t218 pages=359 -->
-4.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 4.2 – Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13370,7 +13066,7 @@ IV – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p359-t299 pages=359 -->
-4.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 4.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13403,7 +13099,7 @@ La sous-action regroupe les travaux et opérations visant à renouveler à terme
 Le programme SNLE 3G vise à remplacer les 4 SNLE type « Le Triomphant » au-delà de l’horizon 2030. Sous-marin à propulsion nucléaire, il est conçu pour pouvoir embarquer le missile M51, selon la logique incrémentale retenue et répondre à l’évolution à venir de la menace, en particulier en matière d’invulnérabilité.
 
 <!-- tableau id=p359-t744 pages=359 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -13420,7 +13116,7 @@ Les principaux industriels concernés sont DCNS et Areva TA.
 IV - CALENDRIER - DATES CLES
 
 <!-- tableau id=p360-t230 pages=360 -->
-Le calendrier sera défini lors du lancement de la réalisation.
+- **Titre** : Le calendrier sera défini lors du lancement de la réalisation.
 
 | Opération | Événement | Date | Référence initiale |
 | --- | --- | --- | --- |
@@ -13430,7 +13126,7 @@ Le calendrier sera défini lors du lancement de la réalisation.
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p360-t386 pages=360 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13439,7 +13135,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p360-t473 pages=360 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13448,7 +13144,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p360-t573 pages=360 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13466,10 +13162,8 @@ Les engagements 2016 sont destinés au lancement des travaux de développement d
 
 ACTION N° 07 15,9 %
 
-#### Commandement et maîtrise de l'information
-
 <!-- tableau id=p361-t249 pages=361 -->
-Commandement et maîtrise de l'information
+- **Titre** : Commandement et maîtrise de l'information
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -13477,10 +13171,8 @@ Commandement et maîtrise de l'information
 | Crédits de paiement |  | 1 843 042 591 | 1 843 042 591 | 9 840 000 |
 <!-- /tableau -->
 
-#### SYNTHESE PAR OS ET PAR TITRE (en M€)
-
 <!-- tableau id=p361-t354 pages=361 -->
-SYNTHESE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13489,10 +13181,8 @@ SYNTHESE PAR OS ET PAR TITRE (en M€)
 | Total | 274,67 | 1 887,53 | 0,38 | - | 2 162,58 | 477,21 | 1 365,51 | 0,33 | - | 1 843,04 |
 <!-- /tableau -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p361-t464 pages=361 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | OS | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -13500,10 +13190,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 | Total | 2 223,09 | 1 725,35 | 3 948,45 | 1 892,21 | 2 056,23 |
 <!-- /tableau -->
 
-#### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
-
 <!-- tableau id=p361-t559 pages=361 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 
 | OS | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13520,10 +13208,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 <!-- p. 362 -->
 <!-- entete-page: 362 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p362-t151 pages=362 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13606,7 +13292,7 @@ Par ailleurs, au titre des autres opérations, cette sous-action comprend égale
 II - Cible
 
 <!-- tableau id=p363-t468 pages=363 -->
-Etape 3
+- **Titre** : Etape 3
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -13638,7 +13324,7 @@ Maîtrise d’œuvre système SCCOA : Thales (radars, systèmes de surveillance,
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p364-t192 pages=364 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13658,7 +13344,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 L’évolution des calendriers de mise en service des derniers sites SRSA résulte de retards sur les prérequis d’infrastructures et la mise à disposition de réseaux. L’évolution du calendrier de livraison du radar HMA 3D de Lyon résulte du changement de site (Lyon Mont Verdun vers Lyon Mont Thou) et celui du 1er radar fixe M/BA 3D résulte d’un retard sur les prérequis d’infrastructures.
 
 <!-- tableau id=p364-t462 pages=364 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13697,7 +13383,7 @@ La mise à disposition des salles techniques du 3 ème centre ACCS est décalée
 V – ASPECTS FINANCIERS
 
 <!-- tableau id=p365-t228 pages=365 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13708,7 +13394,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p365-t339 pages=365 -->
-5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13718,7 +13404,7 @@ V – ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p365-t451 pages=365 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13783,7 +13469,7 @@ Cette sous-action comprend également :
 - le maintien en condition opérationnelle des SIOC de l’armée de terre (Système d’Information et de Commandement des Forces SICF, Système d’Information Régimentaire SIR, ATLAS, Système d’Information Terminal Élémentaire SITEL).
 
 <!-- tableau id=p366-t621 pages=366 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -13800,7 +13486,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 367 -->
 
 <!-- tableau id=p367-t140 pages=367 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13811,7 +13497,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Décalage en 2017 des dernières intégrations suite à la consolidation des décisions de programmation, ayant conduit à équiper les PC secondaires des PVP et VB2L SIR avec des kits de numérisation allégés.
 
 <!-- tableau id=p367-t260 pages=367 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13823,7 +13509,7 @@ Décalage en 2017 des dernières intégrations suite à la consolidation des dé
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p367-t381 pages=367 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13832,10 +13518,8 @@ V - ASPECTS FINANCIERS
 |  | Total | - | 8 000 000 | 8 000 000 | 50 826 149 |
 <!-- /tableau -->
 
-##### 5.2 Autorisations d’engagements sur tranche fonctionnelle (en M€)
-
 <!-- tableau id=p367-t493 pages=367 -->
-5.2 Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13844,7 +13528,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p367-t578 pages=367 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13888,7 +13572,7 @@ L’opération GEODE 4D vise à renforcer les capacités d’élaboration des do
 La sous-action comprend également les opérations qui permettent d’assurer la collecte de sources d’information brutes (images d’observation satellite) et leur transformation en données géographiques exploitables par les systèmes d’armes et les systèmes d’information opérationnels. Elle comprend également l’acquisition, au profit des unités spécialisées de la défense, des moyens informatiques de production, de stockage et de distribution des données géographiques. La capacité de production de données cartographiques est de l’ordre de 1,5 millions de km²/an.
 
 <!-- tableau id=p368-t615 pages=368 -->
-II - Cible
+- **Titre** : II - Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -13918,7 +13602,7 @@ La stratégie d’acquisition de l’opération sera définie à l’issue du st
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p369-t332 pages=369 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -13937,7 +13621,7 @@ La totalité des postes DNG3D a été livrée en 2011. L’échéancier de comma
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p369-t575 pages=369 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -13946,7 +13630,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p369-t673 pages=369 -->
-5.2 -  Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 -  Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13955,7 +13639,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p369-t770 pages=369-370 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements | Engagements | Engagements | Paiements | Paiements | Paiements | Paiements | Paiements | Paiements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14010,7 +13694,7 @@ L’organisation industrielle des opérations CERBERE et OMEGA sera définie lor
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p371-t192 pages=371 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14024,7 +13708,7 @@ L’échéancier des opérations CERBERE et OMEGA sera défini au lancement de l
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p371-t351 pages=371 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14035,7 +13719,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p371-t475 pages=371 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14045,7 +13729,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p371-t581 pages=371 -->
-5.3 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14076,7 +13760,7 @@ Les principaux engagements prévus en 2016 couvrent :
 A titre indicatif, la répartition des fonds de concours attendue est la suivante :
 
 <!-- tableau id=p372-t168 pages=372 -->
-Prévisions de crédits 2016
+- **Titre** : Prévisions de crédits 2016
 
 | OS | OP | AE | CP |
 | --- | --- | --- | --- |
@@ -14103,7 +13787,7 @@ Le système d’information des armées (SIA) vise à fournir à l’ensemble de
 - assurer la mise en cohérence des SIOC participant aux capacités opérationnelles assignées au SIA (architecture, rationalisation et convergence par inflexion des SIOC existants, qualification d’ensemble, appui aux structures de gouvernance…). Inscrit dans une logique à la fois incrémentale et interarmées, le SIA permet d’atteindre un niveau capacitaire équivalent à celui des systèmes qu’il remplace (SIC 21, SICF, SCCOA hors temps réel, SIC PSP, INTRACED) tout en réduisant le coût de possession, et en améliorant l’interopérabilité au sein de chaque armée, entre armées et en interalliés.
 
 <!-- tableau id=p372-t665 pages=372 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14120,7 +13804,7 @@ Les tâches industrielles de niveau système sont assurées par un architecte in
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p373-t178 pages=373 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14133,7 +13817,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 La prise en compte du retour d’expérience des opérations précédentes en matière de réalisation de systèmes d’information opérationnels a modifié en 2015 le planning d’ensemble du programme. Celui-ci intègre désormais une phase d’évaluation globale du système de 12 à 18 mois en fonction des armées, afin de vérifier le fonctionnement d’ensemble des briques du SIA avec les forces.
 
 <!-- tableau id=p373-t357 pages=373 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14146,7 +13830,7 @@ Sept modules projetables dont la livraison était prévue en 2014 sont décalés
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p373-t516 pages=373 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14155,7 +13839,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p373-t595 pages=373 -->
-5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14164,7 +13848,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p373-t681 pages=373 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14209,7 +13893,7 @@ Les satellites SYRACUSE 3A et 3B permettent à la France de remplir un rôle maj
 Le maintien en condition opérationnelle du programme SYRACUSE III comprend le maintien à poste des satellites en orbite et le maintien en condition opérationnelle de l’ensemble des systèmes et équipements du segment sol.
 
 <!-- tableau id=p374-t593 pages=374 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14227,7 +13911,7 @@ Segment spatial : maîtrise d’œuvre industrielle assurée par Thales Alenia S
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p375-t178 pages=375 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14239,7 +13923,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p375-t306 pages=375 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14252,7 +13936,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p375-t443 pages=375 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14262,7 +13946,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p375-t556 pages=375 -->
-5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14271,7 +13955,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p375-t653 pages=375 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14308,7 +13992,7 @@ I - BESOINS OPERATIONNELS ET DESCRIPTION TECHNIQUE
 Le programme MELCHIOR vise à doter les forces (dont les forces spéciales) de moyens de communications hautes fréquences (HF) modernes, constitués de réseaux radio tactiques (en versions caisson, station embarquée sur véhicule ou station portable). Ces moyens permettent la diffusion des renseignements recueillis et la transmission des ordres de bout en bout, tout en garantissant l’interopérabilité avec les réseaux des armées comme des alliés dans des modes de fonctionnement discrets, protégés du brouillage et sécurisés. Il permet des communications de très grande élongation (jusqu’à 5 000 km) pour un débit multiplié par 4 par rapport à la génération précédente. Il offre une capacité de messagerie sécurisée.
 
 <!-- tableau id=p376-t536 pages=376 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14325,7 +14009,7 @@ Maître d’œuvre industriel : Thales Communications & Security.
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p376-t738 pages=376 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14338,7 +14022,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 377 -->
 
 <!-- tableau id=p377-t152 pages=377 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14349,7 +14033,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 | Rétrofit stations VS1 en VS2 |  |  |  |  |  |  |
 | › | Livraisons |  |  |  | 200 | 200 |
 
-* stations MELCHIOR livrées en VS2 ** Correction d’une erreur introduite dans le RAP 2014.
+- **Note** : * stations MELCHIOR livrées en VS2 ** Correction d’une erreur introduite dans le RAP 2014.
 <!-- /tableau -->
 
 Le calendrier des rétrofits de stations commandés en 2014 et 2015 a été ajusté en fonction des disponibilités des stations opérationnelles des forces spéciales.
@@ -14357,7 +14041,7 @@ Le calendrier des rétrofits de stations commandés en 2014 et 2015 a été ajus
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p377-t352 pages=377 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14366,7 +14050,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p377-t440 pages=377 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14375,7 +14059,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p377-t537 pages=377 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14433,7 +14117,7 @@ COMSAT NG (communications par satellite de nouvelle génération) L’opération
 Le programme PR4G VS4-IP a été clos en 2010.
 
 <!-- tableau id=p379-t586 pages=379 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14473,7 +14157,7 @@ SELTIC NG : Les aspects industriels et commerciaux seront définis au lancement 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p380-t678 pages=380 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14500,7 +14184,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p381-t272 pages=381 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14547,7 +14231,7 @@ V - ASPECTS FINANCIERS
 <!-- entete-page: 382 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p382-t152 pages=382 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14566,7 +14250,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p382-t371 pages=382 -->
-5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14584,7 +14268,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p382-t581 pages=382-383 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14649,7 +14333,7 @@ Les principaux engagements prévus en 2016 couvrent :
 - des hausses économiques pour l’ensemble des opérations.
 
 <!-- tableau id=p383-t644 pages=383 -->
-À titre indicatif, la répartition des fonds de concours attendue est la suivante :
+- **Titre** : À titre indicatif, la répartition des fonds de concours attendue est la suivante :
 
 |  | OS OP | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP |
 | --- | --- | --- | --- |
@@ -14676,7 +14360,7 @@ Les principales performances concernent les débits, le support simultané de la
 L’opération « CONTACT Intégration Véhicules » a pour enjeu l’intégration des équipements CONTACT sur des véhicules terrestres de l’armée de terre constituant le cœur de deux brigades interarmes.
 
 <!-- tableau id=p384-t390 pages=384 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -14695,7 +14379,7 @@ Les aspects industriels et commerciaux de l’opération « CONTACT Intégration
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p384-t606 pages=384 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Événements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14728,7 +14412,7 @@ L’échéancier commandes/livraisons de l’opération « CONTACT Intégration 
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p385-t301 pages=385 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14738,7 +14422,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p385-t398 pages=385 -->
-5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14748,7 +14432,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p385-t499 pages=385 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14893,7 +14577,7 @@ Les aspects industriels et commerciaux des opérations MURIN, ALSR, ROEM tactiqu
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p389-t344 pages=389 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -14919,7 +14603,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le décalage de livraison de l’ALSR est lié au délai de contractualisation du marché, qui ne sera notifié que fin 2015. Le décalage dans la commande des systèmes MALE Reaper de 2015 à 2016 est dû au retard de livraison des offres américaines.
 
 <!-- tableau id=p389-t720 pages=389-390 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations² | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14944,7 +14628,7 @@ Les échéanciers de commandes/livraisons des opérations ROEM Tactique, MURIN, 
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p390-t324 pages=390 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -14967,7 +14651,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p390-t642 pages=390-391 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14992,7 +14676,7 @@ V - ASPECTS FINANCIERS
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 391 -->
 
 <!-- tableau id=p391-t276 pages=391-392 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15075,7 +14759,7 @@ Les principaux engagements prévus en 2016 couvrent :
 À titre indicatif, la répartition des fonds de concours attendue est la suivante :
 
 <!-- tableau id=p392-t652 pages=392 -->
-Prévisions de crédits 2016
+- **Titre** : Prévisions de crédits 2016
 
 | OS | OP | AE | CP |
 | --- | --- | --- | --- |
@@ -15108,7 +14792,7 @@ Suite à la mise en place d’une coopération avec l’Allemagne, le périmètr
 Par rapport à Hélios II, MUSIS apportera une meilleure résolution (identification de cibles plus petites) et une augmentation importante du nombre d’images accessibles quotidiennement. Le troisième satellite permettra d’améliorer le délai de revisite.
 
 <!-- tableau id=p393-t554 pages=393 -->
-II - Cible
+- **Titre** : II - Cible
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15148,7 +14832,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Des difficultés relatives au développement de la partie optique, aujourd’hui résolues, ont conduit à un décalage du lancement des deux premiers satellites CSO.
 
 <!-- tableau id=p394-t298 pages=394 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15163,7 +14847,7 @@ Des difficultés relatives au développement de la partie optique, aujourd’hui
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p394-t455 pages=394 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15172,7 +14856,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p394-t552 pages=394 -->
-5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15181,7 +14865,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p394-t649 pages=394 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15224,7 +14908,7 @@ Le programme DESCARTES fera appel aux industriels du domaine des télécommunica
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p395-t638 pages=395 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15252,7 +14936,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p396-t217 pages=396 -->
-5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15261,7 +14945,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p396-t314 pages=396 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15296,7 +14980,7 @@ Le programme CERES (Capacité de Renseignement Électromagnétique Spatiale) vie
 Le système CERES est basé sur une constellation de 3 satellites. Il permettra de recueillir régulièrement sur l’ensemble du globe les informations permettant de cartographier et d’analyser le fonctionnement des émetteurs électromagnétiques dans les bandes de fréquences d’intérêt radar et télécommunication. Son architecture SSI répond aux exigences spécifiques des activités ROEM.
 
 <!-- tableau id=p397-t214 pages=397 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15310,7 +14994,7 @@ Trois industriels français sont regroupés au sein d’un consortium  pour rép
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p397-t406 pages=397 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15321,7 +15005,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p397-t503 pages=397 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15333,7 +15017,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p397-t619 pages=397 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagement HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15342,7 +15026,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p397-t710 pages=397 -->
-5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15376,10 +15060,8 @@ Les principaux engagements prévus en 2016 couvrent la réalisation et la valida
 | Crédits de paiement |  | 1 273 920 964 | 1 273 920 964 | 1 000 000 |
 <!-- /tableau -->
 
-#### SYNTHESE PAR OS ET PAR TITRE (en M€)
-
 <!-- tableau id=p398-t464 pages=398 -->
-SYNTHESE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15388,10 +15070,8 @@ SYNTHESE PAR OS ET PAR TITRE (en M€)
 | Total | 204,97 | 2 629,22 | - | - | 2 834,19 | 288,97 | 980,91 | 4,04 | - | 1 273,92 |
 <!-- /tableau -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p398-t574 pages=398 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | OS | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -15399,10 +15079,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 | Total | 1 179,63 | 2 571,10 | 3 750,73 | 748,30 | 3 002,44 |
 <!-- /tableau -->
 
-#### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
-
 <!-- tableau id=p398-t669 pages=398 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 
 | OS | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15420,10 +15098,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 
 Somme des engts 11 943,05 Somme des paiements 11 943,05
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p399-t193 pages=399 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15451,13 +15127,13 @@ La sous-action comprend les prestations de soutien initial de la flotte A400M et
 La France, première nation ayant réceptionné des A400M, a mis en œuvre un soutien des appareils articulé autour d’une coopération avec le Royaume-Uni dont l’objet est en particulier la mise en place de stocks de rechanges communs.
 
 <!-- tableau id=p399-t713 pages=399 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
 | A400M | 50 | * | * |
 
-* La cible globale prévue par la loi de programmation militaire est de 50 avions de transport tactique. 15 A400M auront été livrés d’ici 2019.
+- **Note** : * La cible globale prévue par la loi de programmation militaire est de 50 avions de transport tactique. 15 A400M auront été livrés d’ici 2019.
 <!-- /tableau -->
 
 <!-- p. 400 -->
@@ -15470,7 +15146,7 @@ Le programme est réalisé en coopération à 6 pays : Allemagne, France, Espagn
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p400-t318 pages=400 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15485,7 +15161,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 (*) date contractuelle issue de l’étalement des livraisons négocié en 2014 pour respecter le cadrage défini par la loi de programmation militaire 2014-2019.
 
 <!-- tableau id=p400-t493 pages=400 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15493,13 +15169,13 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 | A400M |  |  |  |  |  |  |
 |  | Livraisons | 6 | 2 | 3 | * | * |
 
-* La cible globale prévue par la loi de programmation militaire est de 50 avions de transport tactique. 15 A400M auront été livrés d’ici 2019. La baisse des prévisions de livraison résulte des retards industriels actuellement constatés notamment sur la mise au point des nouvelles capacités contractuellement dues dès le 3ème avion de 2015.
+- **Note** : * La cible globale prévue par la loi de programmation militaire est de 50 avions de transport tactique. 15 A400M auront été livrés d’ici 2019. La baisse des prévisions de livraison résulte des retards industriels actuellement constatés notamment sur la mise au point des nouvelles capacités contractuellement dues dès le 3ème avion de 2015.
 <!-- /tableau -->
 
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p400-t666 pages=400 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15508,7 +15184,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p400-t760 pages=400 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15521,7 +15197,7 @@ V - ASPECTS FINANCIERS
 Total 33,77 110,00 143,77 94,71 49,06
 
 <!-- tableau id=p401-t167 pages=401 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15566,7 +15242,7 @@ Avions gouvernementaux (AUG) Cette opération a permis le renouvellement partiel
 C130 Complément capacitaire Afin de répondre aux besoins accrus de mobilité sur les théâtres du fait de la multiplication des opérations et des fortes élongations de la bande sahélo-saharienne (BSS) notamment, l’actualisation de la loi de programmation militaire 2014-2019 prévoit l’étude de la mise à disposition, d’ici la fin de la période, d’une capacité de quatre C130, dont deux à capacité de ravitaillement d’hélicoptères.
 
 <!-- tableau id=p402-t356 pages=402 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15593,7 +15269,7 @@ Le contrat EPC a été notifié à la société Airborne Systems.
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p402-t726 pages=402 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15614,7 +15290,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p403-t200 pages=403 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15631,7 +15307,7 @@ L’échéancier de l’opération « C130 Modernisation » sera établi lors du
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p403-t408 pages=403 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15647,7 +15323,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p403-t608 pages=403 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15729,7 +15405,7 @@ La rénovation des Cougar consiste à :
 Cette rénovation confèrera aux Cougar une vingtaine d’années de potentiel d’utilisation supplémentaire pour un budget de l’ordre de 30 % de celui d’une acquisition d’hélicoptères neufs en remplacement.
 
 <!-- tableau id=p405-t330 pages=405 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -15743,7 +15419,7 @@ La maîtrise d’œuvre industrielle est assurée par Airbus Helicopters.
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p405-t506 pages=405 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15754,7 +15430,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p405-t626 pages=405 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15766,7 +15442,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p405-t752 pages=405 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15778,7 +15454,7 @@ V - ASPECTS FINANCIERS
 <!-- entete-page: 406 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p406-t152 pages=406 -->
-5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15787,7 +15463,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p406-t242 pages=406 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15831,7 +15507,7 @@ II - CIBLE
 | NFH | 27 | 27 |  |
 | TTH | 68 | * |  |
 
-* la cible globale prévue par le Livre blanc sur la défense et la sécurité nationale de 2013 est de 115 hélicoptères de manœuvre. L’actualisation de la loi de programmation militaire 2014-2019 a validé l’acquisition de 6 TTH supplémentaires aux 68 appareils déjà commandés.
+- **Note** : * la cible globale prévue par le Livre blanc sur la défense et la sécurité nationale de 2013 est de 115 hélicoptères de manœuvre. L’actualisation de la loi de programmation militaire 2014-2019 a validé l’acquisition de 6 TTH supplémentaires aux 68 appareils déjà commandés.
 <!-- /tableau -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
@@ -15841,7 +15517,7 @@ Le programme est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p407-t364 pages=407 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15853,7 +15529,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p407-t498 pages=407 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15864,13 +15540,13 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 | TTH |  |  |  |  |  |  |
 | › | Livraisons | 13 | 4 | 4 | * | * |
 
-* La cible globale prévue par le Livre blanc sur la défense et la sécurité nationale de 2013 est de 115 hélicoptères de manœuvre. Les échéanciers ont été revus à la suite de l’actualisation de la LPM 2014-2019 qui prévoit l’acquisition de 6 TTH supplémentaires.
+- **Note** : * La cible globale prévue par le Livre blanc sur la défense et la sécurité nationale de 2013 est de 115 hélicoptères de manœuvre. Les échéanciers ont été revus à la suite de l’actualisation de la LPM 2014-2019 qui prévoit l’acquisition de 6 TTH supplémentaires.
 <!-- /tableau -->
 
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p407-t692 pages=407 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15899,7 +15575,7 @@ Niveau Opérations AEANE fin 2015 AE affectées
 <!-- /tableau -->
 
 <!-- tableau id=p408-t184 pages=408 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15952,7 +15628,7 @@ Le choix du titulaire de l’opération HIL sera effectué lors du lancement de 
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p409-t422 pages=409 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -15966,7 +15642,7 @@ Les échéanciers de l’opération HIL seront établis lors du lancement de la 
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p409-t584 pages=409 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -15978,7 +15654,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p409-t700 pages=409 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16045,13 +15721,13 @@ Les performances opérationnelles principales sont :
 - des moyens de manutention.
 
 <!-- tableau id=p410-t718 pages=410 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
 | PPT | 2400 | 1 600 | Mise en cohérence avec les travaux de programmation 2014-2019* |
 
-* 900 véhicules auront été livrés d’ici 2019.
+- **Note** : * 900 véhicules auront été livrés d’ici 2019.
 <!-- /tableau -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
@@ -16064,7 +15740,7 @@ La maîtrise d’œuvre a été confiée aux cotraitants IVECO S.p.A et SOFRAME.
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p411-t192 pages=411 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16074,7 +15750,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p411-t294 pages=411 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16088,7 +15764,7 @@ Les travaux de programmation ont pris en compte les enseignements des récents e
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p411-t470 pages=411 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16097,7 +15773,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p411-t556 pages=411 -->
-5.2 -Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 -Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16106,7 +15782,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p411-t646 pages=411 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16179,7 +15855,7 @@ Les échéanciers des opérations Flotte Logistique et FoMEDEC seront définis l
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p413-t322 pages=413 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16190,7 +15866,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p413-t440 pages=413 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16202,7 +15878,7 @@ V - ASPECTS FINANCIERS
 L’affectation en 2016, année du lancement du stade de réalisation sur FoMEDEC, est justifiée par des engagements prévus début 2017.
 
 <!-- tableau id=p413-t587 pages=413 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16227,7 +15903,7 @@ Les principaux engagements 2016 recouvrent le financement des heures de vol et l
 A titre indicatif, la répartition des fonds de concours attendue est la suivante (en M€) :
 
 <!-- tableau id=p414-t219 pages=414 -->
-Prévisions de crédits 2016
+- **Titre** : Prévisions de crédits 2016
 
 | OS | OP | AE | CP |
 | --- | --- | --- | --- |
@@ -16256,7 +15932,7 @@ Selon des priorités à définir en fonction du contexte opérationnel, les MRTT
 Polyvalent, le MRTT assure une large gamme de missions : ravitaillement en vol des aéronefs (Rafale, Mirage 2000, SDCA, aéronefs étrangers…), transport de passagers et de fret, évacuation sanitaire de blessés. Le MRTT est également un acteur essentiel de la composante aéroportée de la dissuasion.
 
 <!-- tableau id=p414-t668 pages=414 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16273,7 +15949,7 @@ L’industriel retenu pour la réalisation est Airbus Defence and Space. Les avi
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p415-t178 pages=415 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16286,7 +15962,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Au titre de l’actualisation de la LPM 2014-2019, il est prévu d’anticiper à 2018 la commande de 3 avions.
 
 <!-- tableau id=p415-t322 pages=415 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16298,7 +15974,7 @@ Au titre de l’actualisation de la LPM 2014-2019, il est prévu d’anticiper �
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p415-t448 pages=415 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16307,7 +15983,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p415-t537 pages=415 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16316,7 +15992,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p415-t634 pages=415 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16334,10 +16010,8 @@ Les principaux engagements prévus en 2016 couvrent la commande des éléments d
 
 ACTION N° 09 28,2 %
 
-#### Engagement et combat
-
 <!-- tableau id=p416-t195 pages=416 -->
-Engagement et combat
+- **Titre** : Engagement et combat
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -16345,10 +16019,8 @@ Engagement et combat
 | Crédits de paiement |  | 3 316 689 133 | 3 316 689 133 | 500 000 |
 <!-- /tableau -->
 
-#### SYNTHESE PAR OS ET PAR TITRE (en M€)
-
 <!-- tableau id=p416-t300 pages=416 -->
-SYNTHESE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16357,10 +16029,8 @@ SYNTHESE PAR OS ET PAR TITRE (en M€)
 | Total | 229,20 | 3 591,52 | 14,46 | - | 3 835,18 | 707,62 | 2 590,67 | 18,39 | - | 3 316,69 |
 <!-- /tableau -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p416-t410 pages=416 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | OS | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -16368,10 +16038,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 | Total | 3 510,88 | 3 245,60 | 6 756,48 | 1 276,54 | 5 479,94 |
 <!-- /tableau -->
 
-#### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
-
 <!-- tableau id=p416-t505 pages=416 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 
 | OS | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16388,10 +16056,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 <!-- p. 417 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 417 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p417-t151 pages=417 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -16417,7 +16083,7 @@ Le missile de croisière naval (MDCN) vise à permettre la conduite d’opérati
 La portée recherchée est de la classe 1 000 km. La précision à l’impact est équivalente à celle du SCALP EG (visant à éviter tout effet collatéral). La charge militaire devra favoriser les effets de souffle et d’éclats et assurer la perforation de cibles moyennement durcies.
 
 <!-- tableau id=p417-t570 pages=417 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16433,7 +16099,7 @@ La société MBDA assure la maîtrise d’œuvre pour le développement et la pr
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p417-t746 pages=417 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16453,7 +16119,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 L’évolution du dernier jalon est principalement liée au retard de la qualification industrielle.
 
 <!-- tableau id=p418-t211 pages=418 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16469,7 +16135,7 @@ L’évolution du dernier jalon est principalement liée au retard de la qualifi
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p418-t406 pages=418 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16478,7 +16144,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p418-t491 pages=418 -->
-5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16487,7 +16153,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p418-t583 pages=418 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16524,7 +16190,7 @@ Outre le PEM Rafale, la sous-action comprend :
 - des travaux permettant d’assurer la mise en œuvre du Rafale (moyens de préparation et de restitution des missions, simulateurs d’entraînement) et des travaux visant à traiter les faits techniques rencontrés en opération, à entretenir l'interopérabilité avec les alliés et la navigabilité de l’appareil, à introduire des capacités complémentaires suite au retour d’expérience et à maintenir les moyens de développement, d’essais et de production.
 
 <!-- tableau id=p419-t527 pages=419 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16544,7 +16210,7 @@ L'architecture industrielle du programme est confiée à Dassault Aviation. La c
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p420-t166 pages=420 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16557,11 +16223,11 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 | › RAFALE F3R * | Lancement du standard | décembre 2013 | décembre 2013 |
 | › | Qualification du standard F3R | 2018 | 2018 |
 
-*  comprend l’intégration du missile Meteor au Rafale.
+- **Note** : * comprend l’intégration du missile Meteor au Rafale.
 <!-- /tableau -->
 
 <!-- tableau id=p420-t374 pages=420 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16571,13 +16237,13 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 | ›› RAFALE : Rétrofit Rafale F1-F3 * | Commandes | 10 |  |  |  | 10 |
 | ›› | Livraisons | 2 | 2 | 3 | 3 | 10 |
 
-* Nombre d’avions rétrofités. ** Le parc global issu du Livre blanc sur la défense et la sécurité nationale de 2013 et de la loi de programmation militaire 2014-2019 est de 225 aéronefs comprenant des Rafale, des Mirage 2000-5 et des Mirage 2000D. Les livraisons de Rafale en 2015 prennent en compte le prélèvement pour l’export de 6 biplaces initialement prévus pour une livraison à l’armée de l’air. La livraison de ces 6 biplaces est reprogrammée pour l’armée de l’air entre 2016 et 2018.
+- **Note** : * Nombre d’avions rétrofités. ** Le parc global issu du Livre blanc sur la défense et la sécurité nationale de 2013 et de la loi de programmation militaire 2014-2019 est de 225 aéronefs comprenant des Rafale, des Mirage 2000-5 et des Mirage 2000D. Les livraisons de Rafale en 2015 prennent en compte le prélèvement pour l’export de 6 biplaces initialement prévus pour une livraison à l’armée de l’air. La livraison de ces 6 biplaces est reprogrammée pour l’armée de l’air entre 2016 et 2018.
 <!-- /tableau -->
 
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p420-t619 pages=420 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16605,7 +16271,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p421-t264 pages=421 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16677,7 +16343,7 @@ Les autres opérations de la sous-action comprennent :
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 423 -->
 
 <!-- tableau id=p423-t166 pages=423 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16710,7 +16376,7 @@ ATM2 CDG : La société DCNS est le maître d’œuvre d’ensemble du programme
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p423-t613 pages=423 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16739,7 +16405,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le nouveau décalage du jalon de lancement du stade d’élaboration de l’opération RMV SCALP EG de mars 2015 à décembre 2015 est lié à la nécessité d’analyses complémentaires des options étudiées au stade d’orientation. La livraison du dernier PDL NG redevient conforme au calendrier initial.
 
 <!-- tableau id=p424-t236 pages=424 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16762,7 +16428,7 @@ Les livraisons AASM pour 2015 ont été diminuées du fait d’un étalement des
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p424-t518 pages=424 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16776,7 +16442,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p424-t683 pages=424 -->
-5.2 - Tableau des autorisations d’engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16793,7 +16459,7 @@ V - ASPECTS FINANCIERS
 Total 316,18 207,00 523,18 149,88 373,30
 
 <!-- tableau id=p425-t169 pages=425 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16849,7 +16515,7 @@ Le VBCI est un véhicule blindé à 8 roues motrices se déclinant en deux versi
 Le VCI est équipé d’une tourelle moyen calibre et peut embarquer, outre le pilote et le radio/tireur, un groupe de combat de neuf hommes équipés FELIN. Le VPC est équipé d’une tourelle d’auto-défense 12,7 mm téléopérée et de 2 postes SIR (système d’information régimentaire) ; il embarque cinq servants. Pour prendre en compte les menaces EEI (engins explosifs improvisés) rencontrées sur les théâtres, une partie du parc est adaptée via une augmentation de la réserve de masse à 32 tonnes. Le programme a été clos en 2015.
 
 <!-- tableau id=p426-t304 pages=426 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16864,7 +16530,7 @@ La maîtrise d’œuvre est assurée par un groupement momentané d’entreprise
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p426-t480 pages=426 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16874,7 +16540,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p426-t583 pages=426 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16889,7 +16555,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p426-t744 pages=426 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -16901,7 +16567,7 @@ V - ASPECTS FINANCIERS
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 427 -->
 
 <!-- tableau id=p427-t140 pages=427 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16910,7 +16576,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p427-t240 pages=427 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16934,7 +16600,7 @@ I - BESOINS OPERATIONNELS ET DESCRIPTION TECHNIQUE
 Le Tigre est un hélicoptère de combat pouvant assurer la lutte de jour comme de nuit contre des objectifs terrestres ou aériens lents. Il assure des missions d’appui-protection (version Tigre HAP) et d’appui-destruction (version Tigre HAD). Sa vitesse élevée et sa manœuvrabilité sont optimales pour le vol tactique. Il a un haut niveau de discrétion et de survivabilité. La version HAP dispose d’un canon de 30 mm et de roquettes et peut embarquer quatre missiles MISTRAL. La version HAD peut embarquer en outre des missiles de destruction au sol (Hellfire 2). Le programme prend en compte la réalisation d’hélicoptères en version HAP et HAD puis la transformation progressive en un parc homogène de HAD.
 
 <!-- tableau id=p427-t742 pages=427 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -16959,7 +16625,7 @@ Le programme est réalisé en coopération avec l’Allemagne et à partir de 20
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p428-t384 pages=428 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -16970,7 +16636,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p428-t509 pages=428 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16978,13 +16644,13 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 | TIGRE |  |  |  |  |  |  |
 | › | Livraisons | 49 | 5 | 5 | 12 | 71* |
 
-* La cible globale prévue par le Livre blanc sur la défense et la sécurité nationale de 2013 est de 140 hélicoptères de reconnaissance et d’attaque. Pour atteindre et conserver le format de 67 Tigre au standard unique HAD à l’horizon 2025, et compte tenu de l’attrition constatée et prévisible, la production totale aura été de 71 appareils (25 Tigre au standard HAD seront livrés entre 2014 et 2019).
+- **Note** : * La cible globale prévue par le Livre blanc sur la défense et la sécurité nationale de 2013 est de 140 hélicoptères de reconnaissance et d’attaque. Pour atteindre et conserver le format de 67 Tigre au standard unique HAD à l’horizon 2025, et compte tenu de l’attrition constatée et prévisible, la production totale aura été de 71 appareils (25 Tigre au standard HAD seront livrés entre 2014 et 2019).
 <!-- /tableau -->
 
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p428-t709 pages=428 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17005,7 +16671,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p429-t211 pages=429 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17027,7 +16693,7 @@ I - BESOINS OPERATIONNELS ET DESCRIPTION TECHNIQUE
 La torpille F21 est destinée à détruire ou à neutraliser des bâtiments de surface ou des sous-marins dont la plupart sont dotés de système de détection et de contre-mesure anti-torpille. Intégrée sur tous les sous-marins, elle remplacera la F17 mod. 2 en apportant une amélioration des performances face aux nouvelles menaces. Le programme Artémis comprend l’acquisition de torpilles de combat F21, le système de soutien associé, les moyens d’essai et l’intégration à bord des SNLE classe « Le Triomphant » et des SNA.
 
 <!-- tableau id=p429-t643 pages=429 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17044,7 +16710,7 @@ Les industriels concernés sont Thales et DCNS qui assure la maîtrise d’œuvr
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p430-t167 pages=430 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17054,7 +16720,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p430-t272 pages=430 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17066,7 +16732,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p430-t410 pages=430 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17075,7 +16741,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p430-t487 pages=430 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17084,7 +16750,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p430-t584 pages=430 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements | Engagements | Engagements | Paiements | Paiements | Paiements | Paiements | Paiements | Paiements |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17118,7 +16784,7 @@ Cette sous-action regroupe les travaux et opérations participant au maintien de
 - assure la capacité d’emports sous Rafale et à bord des sous-marins Barracuda respectivement en missiles Exocet AM39 et SM39 (définition Block 2 Mod 2).
 
 <!-- tableau id=p431-t436 pages=431 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels › Missiles MM40 Block 3 (retrofit de Block 2) | Initiale › 45 retrofits | Actuelle › 45 retrofits | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17126,7 +16792,7 @@ II - CIBLE
 | Kits AM39 Block 2 Mod 2 | 40 kits | 40 kits |  |
 | Kits SM39 Block 2 Mod 2 | 40 kits | 40 kits |  |
 
-* correspond aux quantités prévues sur la période de la loi de programmation militaire 2014-2019.
+- **Note** : * correspond aux quantités prévues sur la période de la loi de programmation militaire 2014-2019.
 <!-- /tableau -->
 
 III - ASPECTS INDUSTRIELS ET COMMERCIAUX
@@ -17136,7 +16802,7 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA. La soci�
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p431-t671 pages=431 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17152,7 +16818,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- entete-page: 432 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p432-t140 pages=432 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17173,7 +16839,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p432-t359 pages=432 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17182,7 +16848,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p432-t443 pages=432 -->
-5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17191,7 +16857,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p432-t537 pages=432 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17218,7 +16884,7 @@ I - BESOINS OPERATIONNELS ET DESCRIPTION TECHNIQUE
 Les frégates multi-missions (FREMM) constituent l’ossature principale de la force navale dans les différents domaines de lutte à la mer et remplaceront la plupart des frégates anciennes, notamment les types F67 Tourville (déjà désarmées), F70 Georges Leygues et FAA Cassard. Les frégates FREMM sont à même d’opérer dans le cadre de coopérations interarmées et/ou interalliées, isolément ou au sein d’une force navale. Les FREMM sont des frégates de la classe des 6 000 tonnes qui mettent en œuvre des capacités antinavires (missiles mer-mer), des moyens d’autodéfense contre les sous-marins (torpilles MU 90), ainsi que des capacités d’autodéfense anti-aérienne (missiles ASTER 15) pour la version anti sous-marine (ASM) ou de défense aérienne pour la version à capacité renforcée de défense aérienne (missiles ASTER 15 et 30). L’opération couvre aussi l’embarquement d’une capacité de frappe dans la profondeur (missiles de croisière navals) ainsi qu’une capacité sonar pour la détection sous-marine. Ces frégates embarquent l’hélicoptère NH90.
 
 <!-- tableau id=p433-t407 pages=433 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17232,7 +16898,7 @@ Le programme est conduit au sein de l’OCCAr en coopération avec l’Italie. L
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p433-t620 pages=433 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17264,7 +16930,7 @@ Les échéanciers ont été revus lors des travaux d’actualisation de la loi d
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p434-t302 pages=434 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17273,7 +16939,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p434-t391 pages=434 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17282,7 +16948,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p434-t490 pages=434 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17309,7 +16975,7 @@ I - BESOINS OPERATIONNELS ET DESCRIPTION TECHNIQUE
 Le Barracuda est un sous-marin nucléaire d’attaque destiné à la maîtrise des espaces maritimes. Il assure le soutien de la force océanique stratégique (FOST) ou d’une force aéronavale. Il participe en outre aux opérations de projection de forces et de frappe dans la profondeur (missile de croisière naval) et aux opérations spéciales (commandos et nageurs de combat). Il peut également agir isolément. Le Barracuda est équipé d’une propulsion nucléaire. Il est capable de mettre en œuvre la torpille F21, le missile anti-navire SM39 modernisé, le missile de croisière naval (MdCN) et des nageurs de combat avec leur matériel. Le sous-marin est doté de moyens de communication permettant son intégration au sein d’une force navale.
 
 <!-- tableau id=p435-t376 pages=435 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17323,7 +16989,7 @@ DCNS et Areva TA sont regroupés au sein d’un groupement momentané d’entrep
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p435-t587 pages=435 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17336,7 +17002,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p435-t736 pages=435 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17351,7 +17017,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p436-t178 pages=436 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17360,7 +17026,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p436-t265 pages=436 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17369,7 +17035,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p436-t363 pages=436 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17461,7 +17127,7 @@ Autres opérations : Cette sous-action comprend également au titre des autres o
 - le maintien des capacités des systèmes de direction de combat.
 
 <!-- tableau id=p438-t686 pages=438 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17504,7 +17170,7 @@ Les organisations industrielles des opérations Véhicules Forces Spéciales, FT
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p439-t714 pages=439 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17539,7 +17205,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le calendrier de l’opération Démantèlement SNA sera consolidé lors de l’approbation du dossier de retrait de service des SNA de classe Rubis. Le calendrier des opérations FTI et FLF rénovation a été défini par l’actualisation de la loi de programmation militaire 2014-2019. Le décalage des livraisons des MU 90 résulte du retard industriel dans l’assemblage des torpilles.
 
 <!-- tableau id=p440-t464 pages=440 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17592,7 +17258,7 @@ Niveau Libellé Affectation sur TF Engagements HTF Total d’AE CP
 <!-- /tableau -->
 
 <!-- tableau id=p441-t389 pages=441 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17613,7 +17279,7 @@ Niveau Libellé Affectation sur TF Engagements HTF Total d’AE CP
 <!-- /tableau -->
 
 <!-- tableau id=p441-t688 pages=441-442 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17702,7 +17368,7 @@ Les principaux engagements prévus en 2016 couvrent :
 À titre indicatif, la répartition des attributions de produits et fonds de concours attendue est la suivante :
 
 <!-- tableau id=p443-t296 pages=443 -->
-Prévisions de crédits 2016
+- **Titre** : Prévisions de crédits 2016
 
 | OS | OP | AE | CP |
 | --- | --- | --- | --- |
@@ -17739,7 +17405,7 @@ II - CIBLE
 Les cibles de l’étape 1 sont :
 
 <!-- tableau id=p443-t777 pages=443 -->
-Matériels Initiale Actuelle Raison de la modification
+- **Titre** : Matériels Initiale Actuelle Raison de la modification
 
 |  |
 | --- |
@@ -17771,7 +17437,7 @@ Les maîtrises d’œuvre des autres marchés du programme (VBMR léger, SICS, s
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p444-t382 pages=444 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -17781,7 +17447,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p444-t484 pages=444 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17806,7 +17472,7 @@ Les commandes de véhicules de séries sont prévues à compter de 2017.
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p444-t748 pages=444 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17818,7 +17484,7 @@ V - ASPECTS FINANCIERS
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 445 -->
 
 <!-- tableau id=p445-t140 pages=445 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17827,7 +17493,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p445-t227 pages=445 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17851,7 +17517,7 @@ I - BESOINS OPERATIONNELS ET DESCRIPTION TECHNIQUE
 Le système de missile moyenne portée (MMP) est destiné à équiper les unités de combat au contact et les forces spéciales débarquées et à les doter d’une capacité de neutralisation de combattants et de cibles blindées, de jour comme de nuit jusqu’à 2 500 mètres. Il remplacera notamment le missile de combat tactique MILAN en service depuis 1974.
 
 <!-- tableau id=p445-t628 pages=445 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -17881,7 +17547,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p446-t230 pages=446 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17898,7 +17564,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p446-t425 pages=446 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -17907,7 +17573,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p446-t512 pages=446 -->
-5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17916,7 +17582,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p446-t602 pages=446 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17940,10 +17606,8 @@ Les principaux engagements prévus en 2016 couvrent :
 
 ACTION N° 10 6,4 %
 
-#### Protection et sauvegarde
-
 <!-- tableau id=p447-t164 pages=447 -->
-Protection et sauvegarde
+- **Titre** : Protection et sauvegarde
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -17951,10 +17615,8 @@ Protection et sauvegarde
 | Crédits de paiement |  | 429 730 248 | 429 730 248 | 2 185 963 |
 <!-- /tableau -->
 
-#### SYNTHESE PAR OS ET PAR TITRE (en M€)
-
 <!-- tableau id=p447-t269 pages=447 -->
-SYNTHESE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17963,10 +17625,8 @@ SYNTHESE PAR OS ET PAR TITRE (en M€)
 | Total | 53,55 | 818,96 | - | - | 872,51 | 145,43 | 283,70 | 0,60 | - | 429,73 |
 <!-- /tableau -->
 
-#### TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
-
 <!-- tableau id=p447-t380 pages=447 -->
-TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
+- **Titre** : TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 
 | OS | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -17974,10 +17634,8 @@ TABLEAU DES AUTORISATIONS D’ENGAGEMENTS SUR TRANCHES FONCTIONNELLES (EN M€)
 | Total | 551,86 | 739,30 | 1 291,16 | 330,75 | 960,42 |
 <!-- /tableau -->
 
-#### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
-
 <!-- tableau id=p447-t474 pages=447 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 
 | OS | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17994,10 +17652,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 <!-- p. 448 -->
 <!-- entete-page: 448 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p448-t151 pages=448 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18070,7 +17726,7 @@ Bâtiments de Soutien et d’Assistance Hauturier (BSAH) Cette opération vise �
 Au titre des autres opérations, la sous-action comprend également l’acquisition de petits bâtiments divers pour la marine nationale (instruction, servitude...).
 
 <!-- tableau id=p449-t678 pages=449 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18116,7 +17772,7 @@ L’organisation industrielle de l’opération « Mirage 2000D : Rénovation à
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p450-t600 pages=450 -->
-4.1 – Calendrier
+- **Titre** : 4.1 – Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18152,7 +17808,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le décalage de la mise en exploitation de SECOIA résulte d’un retard industriel dans la réalisation du gros œuvre des infrastructures pyrotechniques de l’installation.
 
 <!-- tableau id=p451-t355 pages=451 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18178,7 +17834,7 @@ Conformément aux décisions de l’actualisation de la LPM, le B2M et les deux 
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p451-t686 pages=451-452 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d’AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18197,7 +17853,7 @@ V - ASPECTS FINANCIERS
 <!-- entete-page: 452 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p452-t200 pages=452 -->
-5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
+- **Titre** : 5.2 - Tableau des autorisations d’engagements sur tranche fonctionnelle (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18212,7 +17868,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p452-t381 pages=452 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18264,7 +17920,7 @@ Les principaux engagements prévus en 2016 couvrent :
 A titre indicatif, la répartition des fonds de concours attendue est la suivante :
 
 <!-- tableau id=p453-t259 pages=453 -->
-Prévisions de crédits 2016
+- **Titre** : Prévisions de crédits 2016
 
 | OS | OP | AE | CP |
 | --- | --- | --- | --- |
@@ -18291,7 +17947,7 @@ La famille FSAF se compose de missiles ASTER 30 et ASTER 15 bi-étages à vecteu
 Il est prévu un traitement des obsolescences des munitions combiné à une amélioration de performances face aux missiles balistiques de théâtre (opération ASTER 30 Block 1 NT).
 
 <!-- tableau id=p453-t673 pages=453 -->
-II - CIBLE
+- **Titre** : II - CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18310,7 +17966,7 @@ Le programme FSAF est un programme en coopération franco-italienne, intégré �
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p454-t240 pages=454 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18324,7 +17980,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 Le décalage de la livraison du dixième système SAMP/T de série est lié à un retard industriel.
 
 <!-- tableau id=p454-t400 pages=454 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18348,7 +18004,7 @@ Le décalage de la livraison du dernier système SAMP/T est lié à un retard in
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p454-t652 pages=454 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18357,7 +18013,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p454-t739 pages=454 -->
-5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
+- **Titre** : 5.2 - Autorisations d’engagements sur Tranches Fonctionnelles (en M€)
 
 | Niveau | Opérations | AEANE fin 2015 | AE affectées 2016 | Total AE | Engagement 2016 | AEANE fin 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18369,7 +18025,7 @@ V - ASPECTS FINANCIERS
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 455 -->
 
 <!-- tableau id=p455-t152 pages=455 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18414,7 +18070,7 @@ Autres opérations La sous-action comprend également les activités suivantes :
 - les travaux relatifs aux matériels de contre-minage, aux véhicules de reconnaissance blindés et aux moyens de lutte contre les EEI (engins explosifs improvisés).
 
 <!-- tableau id=p456-t264 pages=456 -->
-II – CIBLE
+- **Titre** : II – CIBLE
 
 | Matériels | Initiale | Actuelle | Raison de la modification |
 | --- | --- | --- | --- |
@@ -18430,7 +18086,7 @@ La maîtrise d’œuvre industrielle est confiée à la société MBDA.
 IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 
 <!-- tableau id=p456-t440 pages=456 -->
-4.1 - Calendrier
+- **Titre** : 4.1 - Calendrier
 
 | Opérations | Évènements | Dates | Références initiales |
 | --- | --- | --- | --- |
@@ -18439,7 +18095,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- /tableau -->
 
 <!-- tableau id=p456-t526 pages=456 -->
-4.2 - Echéancier commandes-livraisons
+- **Titre** : 4.2 - Echéancier commandes-livraisons
 
 | Opérations | C/L | Avant 2015 | 2015 | 2016 | Après 2016 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18451,7 +18107,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 V - ASPECTS FINANCIERS
 
 <!-- tableau id=p456-t639 pages=456 -->
-5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 5.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | Affectation sur TF | Engagements HTF | Total d'AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -18479,7 +18135,7 @@ V - ASPECTS FINANCIERS
 <!-- /tableau -->
 
 <!-- tableau id=p457-t253 pages=457 -->
-5.3 - Tableau des engagements et des paiements (en M€)
+- **Titre** : 5.3 - Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18519,10 +18175,8 @@ Les principaux engagements prévus en 2016 couvrent :
 
 ACTION N° 11 1,4 %
 
-#### Préparation et conduite des opérations d'armement
-
 <!-- tableau id=p458-t164 pages=458 -->
-Préparation et conduite des opérations d'armement
+- **Titre** : Préparation et conduite des opérations d'armement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -18530,10 +18184,8 @@ Préparation et conduite des opérations d'armement
 | Crédits de paiement |  | 199 881 743 | 199 881 743 | 50 000 000 |
 <!-- /tableau -->
 
-#### SYNTHESE PAR OS ET PAR TITRE (en M€)
-
 <!-- tableau id=p458-t269 pages=458 -->
-SYNTHESE PAR OS ET PAR TITRE (en M€)
+- **Titre** : SYNTHESE PAR OS ET PAR TITRE (en M€)
 
 | OS | AE (M€) › Titre 3 | AE (M€) › Titre 5 | AE (M€) › Titre 6 | AE (M€) › Titre 7 | AE (M€) › Total | CP (M€) › Titre 3 | CP (M€) › Titre 5 | CP (M€) › Titre 6 | CP (M€) › Titre 7 | CP (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18543,10 +18195,8 @@ SYNTHESE PAR OS ET PAR TITRE (en M€)
 | Total | 75,32 | 109,94 | 2,75 | - | 188,02 | 86,56 | 110,57 | 2,76 | - | 199,88 |
 <!-- /tableau -->
 
-#### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
-
 <!-- tableau id=p458-t394 pages=458 -->
-ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
+- **Titre** : ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 
 | OS | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18569,10 +18219,8 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OS (EN M€)
 <!-- p. 459 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Équipement des forces Programme n° 146 459 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p459-t151 pages=459 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -18613,7 +18261,7 @@ L’OS FAS recouvre les dépenses de fonctionnement courant de la DGA, les dépe
 <!-- entete-page: 460 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p460-t150 pages=460 -->
-2.1 – Tableau des autorisations d'engagement et des crédits de paiements (en €)
+- **Titre** : 2.1 – Tableau des autorisations d'engagement et des crédits de paiements (en €)
 
 | OS | OB | Prévision de crédits 2016 › AE | Prévision de crédits 2016 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -18658,7 +18306,7 @@ L’OS « dépenses hors dotation budgétaire » (DHDB) recouvre les dépenses e
 Cette opération concerne les dépenses réalisées dans le but de fournir à un client public ou privé une prestation d’expertise ou d’essais. Elle est entièrement financée par des fonds de concours et attributions de produits.
 
 <!-- tableau id=p461-t352 pages=461 -->
-À titre indicatif, les ressources extrabudgétaires (fonds de concours et attributions de produits) attendus par opération budgétaire sont les suivantes (en M€) :
+- **Titre** : À titre indicatif, les ressources extrabudgétaires (fonds de concours et attributions de produits) attendus par opération budgétaire sont les suivantes (en M€) :
 
 | OS | OB | Prévisions de crédits 2016 (AE) | Prévisions de crédits 2016 (CP) |
 | --- | --- | --- | --- |
@@ -18673,7 +18321,7 @@ Cette opération concerne les dépenses réalisées dans le but de fournir à un
 <!-- /tableau -->
 
 <!-- tableau id=p461-t532 pages=461 -->
-3.1 – Tableau des engagements et des paiements
+- **Titre** : 3.1 – Tableau des engagements et des paiements
 
 | Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18764,7 +18412,7 @@ Les travaux d’entretien et de mises aux normes, qui représentent des opérati
 III – ASPECTS FINANCIERS
 
 <!-- tableau id=p464-t690 pages=464 -->
-3.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
+- **Titre** : 3.1 - Autorisations d’engagement et crédits de paiement année 2016 (en €)
 
 | Niveau | Libellé | AE | CP |
 | --- | --- | --- | --- |
@@ -18782,7 +18430,7 @@ III – ASPECTS FINANCIERS
 Total 110 105 760 110 730 695
 
 <!-- tableau id=p465-t169 pages=465 -->
-3.2 – Tableau des engagements et des paiements (en M€)
+- **Titre** : 3.2 – Tableau des engagements et des paiements (en M€)
 
 | Niveau | Opérations | Engagements › Eng restant à payer à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

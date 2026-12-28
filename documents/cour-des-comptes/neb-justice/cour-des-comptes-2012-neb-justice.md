@@ -240,7 +240,7 @@ Les tableaux suivants présentent l’exécution des crédits de la mission Just
 ##### Tableaux de synthèse de l’exécution en AE et CP
 
 <!-- tableau id=p008-t419 pages=8 -->
-En M€
+- **Titre** : En M€
 
 | Autorisations d'engagement | program me 101 | program me 107 | program me 166 | program me 182 | program me 310 | program me 335 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -259,9 +259,9 @@ En M€
 | Crédits consommés 2012 | 311,07 | 3 337,98 | 4 300,39 | 771,51 | 491,65 | 2,92 | 9 215,51 |
 | Crédits consommés 2011 | 362,12 | 2 966,99 | 2 912,23 | 763,57 | 247,29 | - | 7 252,19 |
 | Consommation 2012/2011 | - 14,1 % | 12,5 % | 47,7 % | 1,0 % | 98,8 % | - | 27,1 % |
-<!-- /tableau -->
 
-Sources : CHORUS (2012) et loi de règlement 2011
+- **Source** : CHORUS (2012) et loi de règlement 2011
+<!-- /tableau -->
 
 <!-- p. 9 -->
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
@@ -269,7 +269,7 @@ Sources : CHORUS (2012) et loi de règlement 2011
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES9
 
 <!-- tableau id=p009-t204 pages=9 -->
-En M€
+- **Titre** : En M€
 
 | Crédits de paiement | program me 101 | program me 107 | program me 166 | program me 182 | program me 310 | program me 335 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -288,9 +288,9 @@ En M€
 | Crédits consommés 2012 | 311,10 | 2 965,64 | 2 998,89 | 754,55 | 267,03 | 3,02 | 7 300,24 |
 | Crédits consommés 2011 | 362,50 | 2 813,71 | 2 901,46 | 764,10 | 265,62 | - | 7 107,40 |
 | Consommation 2012/2011 | - 14,2 % | 5,4 % | 3,4 % | - 1,2 % | 0,5 % | - | 2,7 % |
-<!-- /tableau -->
 
-Sources : CHORUS (2012) et loi de règlement 2011
+- **Source** : CHORUS (2012) et loi de règlement 2011
+<!-- /tableau -->
 
 ### A - L’exécution des crédits de la mission en 2012
 
@@ -411,7 +411,7 @@ Le tableau suivant retrace sa répartition entre les programmes :
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES17
 
 <!-- tableau id=p017-t188 pages=17 -->
-En Euros
+- **Titre** : En Euros
 
 | Programme | Réserve T2 | Réserve HT2 – AE | Réserve HT2 – CP |
 | --- | --- | --- | --- |
@@ -422,9 +422,9 @@ En Euros
 | 310 | 597 439 | 9 352 463 | 9 201 589 |
 | 335 | 12 429 | 70 512 | 61 901 |
 | Total | 22 483 714 | 313 725 216 | 171 236 581 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 En juillet 2012, compte tenu des prévisions de dépenses d’aide juridictionnelle, le programme 101 – Accès au droit et à la justice a fait l’objet d’un gel complémentaire de 17,2 M€ en AE/CP.
 
@@ -505,16 +505,16 @@ REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES21 l’administration pénit
 Les réalisations sont très proches des évaluations de recettes (23,1 M€) et prévisions de dépenses (23 M€) figurant dans le PAP 2012, comme le retrace le tableau suivant.
 
 <!-- tableau id=p021-t260 pages=21 -->
-En M€
+- **Titre** : En M€
 
 | CC n° 909 | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | 2012 | 24,9 | 22,6 | 2,3 |
 | 2011 | 24,4 | 23,8 | 0,6 |
 | Ecart | \+ 0,5 | - 1,2 | 1,7 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 L’amélioration du résultat procède d’une diminution des dépenses, principalement celles de renouvellement des matériels et installations d’exploitation.
 
@@ -534,16 +534,16 @@ Comme en 2011, les évaluations de recettes et les prévisions de dépenses figu
 <!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t188 pages=22 -->
-En M€
+- **Titre** : En M€
 
 | CC n° 912 | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Cantine | 98,5 | 100 | -1,5 |
 | Travail des détenus | 52,5 | 58,2 | -5,7 |
 | Total | 151 | 158,2 | -7,2 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 Deux anomalies, en réalité dues à des difficultés de déversement de l’application comptable existante (REP) dans CHORUS, ont affecté la présentation des opérations de ce compte en 2012.
 
@@ -573,7 +573,7 @@ Comme en 2011, les missions du ministère de la justice sont jugées prioritaire
 Le tableau suivant retrace l’exécution du plafond d’emplois consolidé de la mission Justice de 2010 à 2012.
 
 <!-- tableau id=p023-t348 pages=23 -->
-En ETPT
+- **Titre** : En ETPT
 
 |  | 2010 | 2011 | 2012 | Evolution 2012/2011 |
 | --- | --- | --- | --- | --- |
@@ -584,9 +584,9 @@ En ETPT
 | Exécution du plafond d'emplois opérateurs | 527 | 515 | 518 | 3 |
 | Exécution du plafond d'emplois consolidé de la mission | 73 776 | 75 604 | 75 992 | 388 |
 | Ecart entre plafond et exécution | -351 | -948 | - 1 416 | - 468 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 L’évolution varie selon les programmes. Par ailleurs, les schémas d’emplois 2012 ont été fortement impactés par la baisse non prévue du nombre de départs en retraite constatés en cours d’année : seuls 1 360 des 2 046 départs en retraite prévus dans le PAP 2012 se sont effectivement produits. Hormis pour le programme 182 – Protection judiciaire de la jeunesse, le budget triennal 2011-2013 prévoyait la mise en œuvre de mesures d’économies compensées par des créations d’emplois. La LFI 2012 prévoyait ainsi pour le programme 182 des mesures d’économies de 140 emplois dans le cadre de la RGPP, correspondant à la poursuite des réformes au sein de la direction de la protection judiciaire de la jeunesse. Ces suppressions d’emplois sont partiellement compensées par 110 créations d’emplois dans le cadre de la réforme de la justice des mineurs. Au titre du schéma d’emploi, le plafond d’emplois a été réduit de 30 ETP.
 
@@ -644,7 +644,7 @@ Cette exécution a logiquement entraîné des mouvements en fin d’année, néc
 Au total, la dépense de titre 2 du programme 107 en 2012 s’établit à 1 900,6 M€, le solde d’exécution au 31 décembre à 1,37 M€. Le tableau suivant retrace l’évolution comparée des dépenses globales de rémunération des différents métiers de l’administration pénitentiaire.
 
 <!-- tableau id=p026-t357 pages=26 -->
-En M€
+- **Titre** : En M€
 
 |  | 2010 | 2011 | 2012 | Variation 2012/2010 |
 | --- | --- | --- | --- | --- |
@@ -654,9 +654,9 @@ En M€
 | Directeurs des services pénitentiaires | 41,4 | 42,8 | 43,3 | 4,6 % |
 | Personnels de surveillance | 1 286,3 | 1 340,3 | 1 395,6 | 8,5 % |
 | TOTAL | 1 716,9 | 1 791,3 | 1 866,4 | 8,7 % |
-<!-- /tableau -->
 
-Source : Ministère de la justice Nota : Ces restitutions de la masse salariale par catégorie d’emploi et par corps, issues de l’infocentre POEMS, ne comprennent pas les dépenses insusceptibles de se rattacher à un emploi, ni les dépenses outre-mer.
+- **Source** : Ministère de la justice Nota : Ces restitutions de la masse salariale par catégorie d’emploi et par corps, issues de l’infocentre POEMS, ne comprennent pas les dépenses insusceptibles de se rattacher à un emploi, ni les dépenses outre-mer.
+<!-- /tableau -->
 
 ### B - Les autres dépenses de fonctionnement (catégorie 31)
 
@@ -668,15 +668,15 @@ Le rapport annexé à la loi du 28 décembre 2010 de programmation des finances 
 ###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES27
 
 <!-- tableau id=p027-t187 pages=27 -->
-En M€
+- **Titre** : En M€
 
 | Dépenses imputées sur la catégorie 31 | LFI 2010 | Exécution 2011 | LFI 2012 | Exécution 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 1 705,02 | 1 877,05 | 1 864,00 | 1 855,32 | 1 888,61 |
 | Dépenses à périmètre constant | 1 705,02 | 1 877,05 | 1 864,00 | 1 855,32 | 1 888,61 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 Globalement, les dépenses de catégorie 31 de la mission ne suivent pas cette tendance : représentant près de 97 % des CP ouverts sur le titre 3, elles n’ont baissé que de 1,2 % par rapport à l’exécution 2011, et augmenté de 8,8 % par rapport à la LFI 2010. L’évolution est cependant contrastée selon la nature des dépenses. Des économies ont été réalisées en 2012 dans plusieurs domaines :
 
@@ -698,7 +698,7 @@ Au sein des dépenses de fonctionnement courant du programme 166 – Justice jud
 La loi de programmation des finances publiques 2011-2014 prévoit une stabilisation des dépenses de guichet et une réduction à terme de 10 % des dépenses discrétionnaires. A périmètre constant, près de 90 % des dépenses d’intervention de la mission sont des dépenses de guichet :
 
 <!-- tableau id=p028-t317 pages=28 -->
-En M€
+- **Titre** : En M€
 
 | Catégorie | Liste des dépenses d’intervention | Montant 2012 |
 | --- | --- | --- |
@@ -722,9 +722,9 @@ En M€
 |  | Convention de financement de la médecine légale | 53,98 |
 |  | Total dotations réglementées | 55,09 |
 | Total des dépenses d’intervention |  | 476,52 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 A elles seules, les dépenses d’aide juridictionnelle représentent plus de 60 % du total des dépenses d’intervention ; le nombre de bénéficiaires est stable depuis 2006 – environ 900 000 admissions chaque année. L’application en année pleine du droit de timbre dit « contribution pour l’aide juridique », dont le produit encaissé en 2012 a atteint 59,9 M€, a fait baisser les dépenses d’aide juridictionnelle de 341,9 M€ à 292,2 M€ entre 2011 et 2012.
 
@@ -742,7 +742,7 @@ En revanche, les dépenses discrétionnaires continuent d’augmenter, malgré u
 Dans le tableau suivant qui présente l’évolution des dépenses d’intervention depuis 2010, les dépenses liées à la réforme du financement de la médecine légale (53,9 M€ en AE et CP), indûment imputées sur le titre 6, ont été exclues.
 
 <!-- tableau id=p029-t429 pages=29 -->
-En M€
+- **Titre** : En M€
 
 | Catégorie | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -750,9 +750,9 @@ En M€
 | Dépenses discrétionnaires | 40,6 | 32,2 | 49,2 |
 | Dotations réglementées |  | 0,2 | 1,1 |
 | Total des dépenses d'intervention | 439,0 | 462,7 | 422,5 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 La réforme de la médecine légale mise en œuvre depuis 2011, conformément au schéma directeur de la médecine légale élaboré conjointement par les ministres chargés de la justice et de la santé, prévoit que des structures dédiées à la médecine légale, implantées dans certains établissements publics de santé, sont financées par un paiement forfaitaire annuel du programme 166 – Justice judiciaire correspondant à 20 % de leurs dépenses de personnel. Toutefois, en raison de l’importance de son volume d’activité, l’Hôtel-Dieu de Paris reste en-dehors de cette réforme, et ses prestations demeurent payées à l’acte.
 
@@ -774,7 +774,7 @@ Etaient également inscrits en LFI 2012 les crédits consacrés à la rénovatio
 Le nouveau gouvernement a souhaité reprendre en maîtrise d’ouvrage publique la majeure partie des opérations initialement prévues en PPP, lorsque l’état d’avancement du projet le permettait. Dans le tableau suivant, l’écart entre LFI et réalisation des dépenses d’investissement de la mission Justice traduit, en particulier en ce qui concerne les AE, la révision des projets gouvernementaux en matière immobilière en 2012.
 
 <!-- tableau id=p030-t589 pages=30 -->
-En M€
+- **Titre** : En M€
 
 | Programme | LFI 2012 › AE | LFI 2012 › CP | Réalisation › AE | Réalisation › CP |
 | --- | --- | --- | --- | --- |
@@ -783,9 +783,9 @@ En M€
 | 182 – Protection judiciaire de la jeunesse | 43,11 | 23,11 | 14,06 | 10,55 |
 | 310 – Conduite et pilotage de la politique de la justice | 35,32 | 18,19 | 224,13 | 9,17 |
 | Total | 3 055,18 | 508,29 | 2 499,45 | 414,95 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
@@ -814,7 +814,7 @@ Le périmètre des opérateurs n’a pas changé en 2012. Deux d’entre eux ass
 Pour contribuer à la maîtrise des dépenses, les subventions pour charges de service public des opérateurs de la mission ont été réduites entre 2011 et 2012, à l’exception de celle de l’ENM, confrontée à une augmentation du nombre des auditeurs de justice (102 de plus qu’en 2011) et au renforcement de la formation continue des magistrats. Le tableau suivant donne la mesure de cette évolution pour chacun des opérateurs.
 
 <!-- tableau id=p032-t357 pages=32 -->
-En M€
+- **Titre** : En M€
 
 |  | 2011 | 2012 | Evolution 2012/2011 |
 | --- | --- | --- | --- |
@@ -824,9 +824,9 @@ En M€
 | EPPJP | 2,31 | 1,29 | -44,2% |
 | GIP Droit & recherche | 0,52 | 0,53 | 1,9% |
 | Total | 61,56 | 60,79 | -1,3% |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 Il convient par ailleurs de préciser que, contrairement aux années antérieures, la subvention versée à l’APIJ en 2012 n’intègre pas la TVA : cette évolution fait suite à une analyse de la direction de la législation fiscale, selon laquelle les dotations budgétaires versées par l’Etat à l’établissement ne constituent pas la contrepartie d’une prestation de services, et n’ont donc pas à être soumises à la TVA. Pour être fondée, cette interprétation n’en vient pas moins atténuer l’effort de mise en œuvre, par le programme 310, de la règle d’application aux opérateurs des dispositifs de maîtrise de la dépense. Même compte tenu de cette modification d’assiette, les subventions pour charges de service public de la mission ne baissent globalement que de 1,3 % en 2012.
 
@@ -842,16 +842,16 @@ REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES33 1,5 % par an. Les effecti
 Les effectifs hors plafond sont demeurés stables. Le tableau suivant présente l’évolution du plafond d’emplois des opérateurs entre 2011 et 2012.
 
 <!-- tableau id=p033-t284 pages=33 -->
-En M€
+- **Titre** : En M€
 
 | Opérateurs | ENM | ENAP | EPPJP | APIJ | GIP Droit et justice | Total opérateurs |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond 2011 | 177 | 239 | 15 | 95 | 1 | 527 |
 | Suppression d'emplois | -4 | -5 | -15 | 18 | 0 | -6 |
 | Plafond 2012 | 173 | 234 | 0 | 113 | 1 | 521 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 Ainsi, les opérateurs de la mission s’inscrivent bien dans une tendance de diminution des effectifs, sans atteindre toutefois l’objectif de 1,5 % fixé pour l’ensemble du budget de l’Etat ; cet objectif ne paraît pourtant pas hors de portée.
 
@@ -949,7 +949,7 @@ A périmètre constant, les objectifs du budget triennal sont respectés, comme 
 <!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t188 pages=38 -->
-En M€
+- **Titre** : En M€
 
 |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
@@ -958,16 +958,16 @@ En M€
 | Ecart | 932,77 | 1 294,26 | 25,37 | -4,19 |
 | Dépenses exécutées | 7 252,19 | 9 215,84 | 7 107,40 | 7 300,24 |
 | Ecart | -1 545,21 | -496,73 | -20,59 | -35,69 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 #### 2 - La soutenabilité de la trajectoire au-delà de 2012
 
 Les opérations immobilières conduites, dans les années récentes, pour la rénovation des juridictions et des établissements pénitentiaires, induisent pour la mission Justice une charge budgétaire future, que traduisent les tableaux de suivi des CP associés à la consommation des AE : près de 80 % des restes à payer se rapportent aux investissements immobiliers.
 
 <!-- tableau id=p038-t433 pages=38 -->
-En M€
+- **Titre** : En M€
 
 |  | Engagements non couverts par des paiements au 31/12/2012 | dont : part des investissements |
 | --- | --- | --- |
@@ -978,9 +978,9 @@ En M€
 | Programme 310 | 351,9 | 69,0 |
 | Programme 335 | 0,1 | - |
 | Total mission | 8 010,0 | 6 237,0 |
-<!-- /tableau -->
 
-Source : PAP 2013 (chiffres prévisionnels)
+- **Source** : PAP 2013 (chiffres prévisionnels)
+<!-- /tableau -->
 
 De même, le tableau suivant, qui présente l’évolution des AE affectées et non engagées entre 2010 et 2011-2012, reflète l’ampleur des projets immobiliers du ministère de la justice. En effet, les LFI 2011 et 2012 ont ouvert des volumes conséquents d’AE sur les programmes 107-Administration pénitentiaire et 166 – Justice judiciaire, destinés à financer des opérations immobilières très importantes. La réalisation de ces opérations a nécessité dans un premier temps l’affectation des AE lors du lancement des projets, l’engagement des AE n’intervenant qu’au moment de la signature des contrats de PPP.
 
@@ -989,10 +989,8 @@ En M€
 <!-- p. 39 -->
 <!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE CANTINES ET TRAVAIL DES DETENUS DANS LE CADRE PENITENTIAIRE ET -->
 
-###### REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES39
-
 <!-- tableau id=p039-t172 pages=39 -->
-REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES39
+- **Titre** : REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES39
 
 | Situation au 31/12 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -1001,9 +999,9 @@ REGIE INDUSTRIELLE DES ETABLISSEMENTS PENITENTIAIRES39
 | Programme 182 | 20,8 | 9,2 | 18,0 |
 | Programme 310 | 14,5 | 7,8 | 10,9 |
 | Total | 584,7 | 1 946,9 | 1 011,7 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 Ces données traduisent le degré élevé de rigidité de la dépense de la mission Justice : à elles seules, les dépenses de masse salariale (4 493,2 M€), les dépenses de guichet (372,2 M€) et les engagements sous forme de PPP donnant lieu à des décaissements futurs (3 313 M€ prévus pour les établissements pénitentiaires et les palais de justice), plus de 80 % des AE et 68 % des CP ouverts en LFI font l’objet d’une dépense contrainte, dépourvue de marge de manœuvre.
 

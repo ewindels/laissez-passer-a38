@@ -19,7 +19,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: PROJET DE LOI N° 78 -->
-<!-- pied-page: et in-8° 629. -->
 
 # SÉNAT
 
@@ -87,7 +86,6 @@ Il est également consulté sur toutes mesures destinées à lutter contre la s�
 
 <!-- p. 4 -->
 <!-- entete-page: Il est composé notamment de représentants de — 4 — -->
-<!-- pied-page: conventions-types annexées aux décrets ; -->
 
 l'administration, des collectivités locales, des constructeurs et gestionnaires de logements, des organismes d'allocations familiales et des usagers.
 
@@ -116,7 +114,6 @@ Le montant de l'aide personnalisée au logement est calculé en fonction d'un ba
 
 <!-- p. 6 -->
 <!-- entete-page: Ce barème est établi en prenant en consi­ — 6 — -->
-<!-- pied-page: loi n° 75-623 du 11 juillet 1975. -->
 
 dération :
 
@@ -157,7 +154,6 @@ Les recettes du Fonds national de l'habitation sont constituées notamment par d
 
 <!-- p. 8 -->
 <!-- entete-page: — des bailleurs de logements qui ont passé une — 8 — -->
-<!-- pied-page: Fonds national de l'habitation avec, d'une part, la -->
 
 convention dans les conditions définies à l'article 7, paragraphes 2 et 3, de la présente loi.
 
@@ -188,7 +184,6 @@ L'aide personnalisée au logement est versée : — en cas de location, au baill
 
 <!-- p. 10 -->
 <!-- entete-page: Dans des cas qui seront précisés par décret, elle — 10 — -->
-<!-- pied-page: obéit à la même périodicité que le paiement du -->
 
 pourra être versée au locataire ou au propriétaire du logement.
 
@@ -253,7 +248,6 @@ Le Conseil national de l'accession à la propriété est consulté sur la revisi
 
 <!-- p. 14 -->
 <!-- entete-page: Il est également consulté sur toutes mesures — 14 — -->
-<!-- pied-page: propriétaire ou aux copropriétaires. -->
 
 destinées à lutter contre la ségrégation ou à réhabi­ liter l'habitat existant.
 
@@ -288,7 +282,6 @@ Les dispositions du présent titre règlent, dans la mesure où elles dérogent 
 
 <!-- p. 16 -->
 <!-- entete-page: — 16 — -->
-<!-- pied-page: organismes chargés de la liquidation et du paie­ -->
 
 Art. 25.
 
@@ -357,7 +350,6 @@ Le locataire ou l'occupant de bonne foi visé aux deuxième et troisième aliné
 
 <!-- p. 20 -->
 <!-- entete-page: ayant accepté dans le délai de six mois un nouveau — 20 — -->
-<!-- pied-page: liation, à la date prévue pour son expiration, béné­ -->
 
 Art. 31 .
 

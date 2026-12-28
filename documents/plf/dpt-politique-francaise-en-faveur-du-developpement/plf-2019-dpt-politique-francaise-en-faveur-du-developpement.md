@@ -288,9 +288,9 @@ Par ailleurs, la France a décidé de consacrer au moins 75 % de l’effort fina
 | 18 | Brésil | 46 | 65 | 692 | 103 | 173 | 201 | 125 |
 | 19 | Nigéria | 79 | 66 | 66 | 108 | 139 | 117 | 123 |
 | 20 | Sénégal | 168 | 172 | 272 | 177 | 258 | 142 | 120 |
-<!-- /tableau -->
 
-Source : OCDE.Stat - CAD2a
+- **Source** : OCDE.Stat - CAD2a
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 15 -->
@@ -307,10 +307,8 @@ concessionnels du Trésor : il s’agit des ressources financières permettant d
 
 la suite desquelles l’État dédommage les institutions françaises telles que l’AFD lorsqu’elles sont affectées par ces annulations.
 
-### Décomposition de l’effort financier de l’État en 2017 (M€)
-
 <!-- tableau id=p015-t325 pages=15 -->
-Décomposition de l’effort financier de l’État en 2017 (M€)
+- **Titre** : Décomposition de l’effort financier de l’État en 2017 (M€)
 
 |  |  |
 | --- | --- |
@@ -318,9 +316,9 @@ Décomposition de l’effort financier de l’État en 2017 (M€)
 | Coût État des prêts (AFD, prêts concessionnels du Trésor) | 325 |
 | Coût des annulations de dette | 317 |
 | Effort financier total | 1 089 |
-<!-- /tableau -->
 
-Source : DG Trésor
+- **Source** : DG Trésor
+<!-- /tableau -->
 
 ### Répartition géographique de l'APD brute totale française en 2016
 
@@ -399,10 +397,8 @@ La France a également renforcé son soutien au Fonds international de développ
 
 En matière d’eau et d’assainissement, les engagements d’APD ont atteint près de 900 M€ en 2017. Les financements sont octroyés majoritairement sous forme de prêts (95 % en 2017). L’Afrique reste la première zone d’intervention, avec près de la moitié des engagements, suivie par l’Asie pour un peu moins d’un tiers.
 
-### Montant des engagements d’aide bilatérale, par secteur, depuis 2012 (en M€)
-
 <!-- tableau id=p018-t442 pages=18 -->
-Montant des engagements d’aide bilatérale, par secteur, depuis 2012 (en M€)
+- **Titre** : Montant des engagements d’aide bilatérale, par secteur, depuis 2012 (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -415,14 +411,12 @@ Montant des engagements d’aide bilatérale, par secteur, depuis 2012 (en M€)
 | dont aide alimentaire | 41 | 35 | 36 | 37 | 35 | 37 |
 | dont aide humanitaire | 37 | 31 | 36 | 32 | 139 | 161 |
 | Total | 9 258 | 6 972 | 7 183 | 8 389 | 8 243 | 9 450 |
+
+- **Source** : OCDE. Secteurs basés sur les catégories du CAD.
 <!-- /tableau -->
 
-Source : OCDE. Secteurs basés sur les catégories du CAD.
-
-### Montant des engagements d’aide bilatérale en faveur du genre, de l’environnement, du climat et de la biodiversité, depuis 2012 (en M€)
-
 <!-- tableau id=p018-t658 pages=18 -->
-Montant des engagements d’aide bilatérale en faveur du genre, de l’environnement, du climat et de la biodiversité, depuis 2012 (en M€)
+- **Titre** : Montant des engagements d’aide bilatérale en faveur du genre, de l’environnement, du climat et de la biodiversité, depuis 2012 (en M€)
 
 | Marqueurs | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -431,9 +425,9 @@ Montant des engagements d’aide bilatérale en faveur du genre, de l’environn
 | Changement climatique - adaptation | 481 | 366 | 884 | 1 091 | 977 | 1 536 |
 | Changement climatique - atténuation | 2 509 | 1 227 | 1 632 | 2 335 | 1 748 | 2 789 |
 | Marqueur biodiversité | 405 | 189 | 535 | 1 441 | 1 723 | 2 102 |
-<!-- /tableau -->
 
-Source : OCDE. Ces objectifs sont transversaux aux différents secteurs d’intervention ; les données de ce tableau ne se cumulent pas avec les données par secteur du tableau précédent.
+- **Source** : OCDE. Ces objectifs sont transversaux aux différents secteurs d’intervention ; les données de ce tableau ne se cumulent pas avec les données par secteur du tableau précédent.
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 19 -->
@@ -548,9 +542,9 @@ Ces prévisions doivent être utilisées avec précaution. Elles se fondent nota
 | ›› Collectivités territoriales et agences de l'eau Frais administratifs de l'AFD Capitalisation de fonds | 98 118 118 289 354 354 - - 100 | 120 123 369 394 - 200 |
 | › TOTAL APD | 8 701 10 052 9 589 | 10 359 11 010 |
 | ›› APD en % du RNB (nouvelle série SEC 2014) | 0,38 % 0,43 % 0,40 % | 0,43 % 0,44 % |
-<!-- /tableau -->
 
-Source : DG Trésor (octobre 2018)
+- **Source** : DG Trésor (octobre 2018)
+<!-- /tableau -->
 
 N.B. Pour les années 2016 et 2017, les données sont présentées selon l’ancienne méthodologie de comptabilisation de l’APD. Pour les années 2018 et 2019, elles le sont selon la nouvelle méthodologie, en équivalents-dons. Pour 2017, aux côtés de l’APD classique, est également présenté le chiffre calculé selon le régime dit transitoire : application de la nouvelle méthodologie mais aux opérations éligibles à l’APD selon les anciens seuils d’éligibilité.
 
@@ -612,7 +606,7 @@ Au total, l’impact sur le montant total d’APD d’un pays donneur variera se
 L’aide française est mise en œuvre à travers trois canaux : bilatéral, européen et multilatéral. Au sens du CAD, l’aide européenne est rattachée à la catégorie multilatérale.
 
 <!-- tableau id=p026-t239 pages=26 -->
-Le tableau ci-dessous présente la ventilation de l’APD française entre ces canaux.
+- **Titre** : Le tableau ci-dessous présente la ventilation de l’APD française entre ces canaux.
 
 |  | 2017 (régime 2 016 2 017 transitoire) | 2018 (nouvelle 2019 (nouvelle méthode) méthode) |
 | --- | --- | --- |
@@ -621,9 +615,9 @@ Le tableau ci-dessous présente la ventilation de l’APD française entre ces c
 | › Aide multilatérale | 3 600 4 153 4 241 | 4 584 4 386 |
 | › Union européenne (dons) Fond européen de développement (FED) Commission européenne Autres multilatéraux (dons et prêts) Dons Prêts | 2 223 2 133 2 133 704 742 742 1 519 1 391 1 391 1 378 2 020 2 107 1 681 1 800 1 800 - 303 220 308 | 2 268 2 418 850 878 1 418 1 540 2 316 1 968 1 771 1 934 545 34 |
 | › APD totale | 8 701 10 052 9 589 | 10 359 11 010 |
-<!-- /tableau -->
 
-Source : DG Trésor, sur la base des données transmises par les différentes administrations contribuant au présent document de politique transversale.
+- **Source** : DG Trésor, sur la base des données transmises par les différentes administrations contribuant au présent document de politique transversale.
+<!-- /tableau -->
 
 N.B. Données 2017 encore en cours d’examen par les services de l’OCDE.
 
@@ -643,9 +637,9 @@ La part de l’aide bilatérale baisse en 2018 du fait de la nouvelle méthode d
 | Aide bilatérale nette totale (i) + (ii) + (iii) 5 101 5 898 5 248 |  |  | 5 775 6 624 |
 | Total APD 8 701 10 052 9 589 |  |  | 10 359 11 010 |
 | Part APD bilatérale dans l'APD totale 59 % 59 % 55 % |  |  | 56 % 60 % |
-<!-- /tableau -->
 
-Sources: DG-Trésor et CAD.
+- **Source** : DG-Trésor et CAD.
+<!-- /tableau -->
 
 N.B. :
 
@@ -725,7 +719,7 @@ La programmation de l’aide financée par les taxes affectées pour les années
 <!-- entete-page: 30 Politique française en faveur du développement DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p030-t135 pages=30 -->
-RECETTES
+- **Titre** : RECETTES
 
 | En millions d'euros | 2017 | 2018 (Program-maton) | 2019 (PLF) |
 | --- | --- | --- | --- |
@@ -765,9 +759,9 @@ RECETTES
 | FMI - Bonifcatons Facilité pour la réducton de la pauvreté et pour la croissance (FRPC) | 5,1 | 1,9 | 0,0 |
 | Programme de renforcement des capacités commerciales (PRCC) | 0,0 | 1,7 | pris en charge par la mission budgétaire APD |
 | Facilité de fnancement des collectvités territoriales françaises (FICOL) | 3,8 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-NB : Les recettes ne sont pas systématiquement égales aux dépenses sur une année donnée, du fait du report d'opérations. 7 M€ de TTF affectée à l'AFD au titre de 2016 n'ont ainsi pas été utilisés au cours de cette année et reportés sur les exercices ultérieurs. Sur le FSD, 5 M€ d'ABG en faveur du Tchad ont de même été reportés de 2016 à 2017.
+- **Note** : Les recettes ne sont pas systématiquement égales aux dépenses sur une année donnée, du fait du report d'opérations. 7 M€ de TTF affectée à l'AFD au titre de 2016 n'ont ainsi pas été utilisés au cours de cette année et reportés sur les exercices ultérieurs. Sur le FSD, 5 M€ d'ABG en faveur du Tchad ont de même été reportés de 2016 à 2017.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française en faveur du développement DPT 31 -->
@@ -802,7 +796,7 @@ Programme 209 : Solidarité à l'égard des pays en développement
 ### INDICATEUR 1.1 Part des engagements du FED sur les priorités stratégiques françaises  [Programme 209]
 
 <!-- tableau id=p032-t433 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,7 +854,7 @@ Programme 209 : Solidarité à l'égard des pays en développement
 ### INDICATEUR 2.1 Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID [Programme 209]
 
 <!-- tableau id=p034-t498 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,7 +924,7 @@ Programme 852 : Prêts à des États étrangers pour consolidation de dettes env
 ### INDICATEUR 3.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l’initiative en faveur des pays pauvres très endettés  [Programme 852]
 
 <!-- tableau id=p036-t600 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,7 +964,7 @@ Programme 110 : Aide économique et financière au développement
 ### INDICATEUR 4.1 Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires  [Programme 110]
 
 <!-- tableau id=p038-t433 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,7 +979,7 @@ Source des données : DG Trésor / Banques multilatérales de développement.
 Le calcul de l’indicateur intègre les dons et comptabilise les prêts accordés à hauteur de leur élément de concessionnalité de manière à pouvoir obtenir un indicateur global de répartition géographique, pondéré en fonction de la contribution française à chacun de ces fonds.
 
 <!-- tableau id=p038-t610 pages=38 -->
-Pour 2018, la répartition géographique des interventions de chaque institution s’établit comme suit :
+- **Titre** : Pour 2018, la répartition géographique des interventions de chaque institution s’établit comme suit :
 
 |  |  | Afrique subsaharienne | Pays les moins avancés (PMA) |
 | --- | --- | --- | --- |
@@ -993,9 +987,9 @@ Pour 2018, la répartition géographique des interventions de chaque institution
 | Fonds africain de développement (Banque africaine de développement) | 2018 | 100 % | 89 % |
 | Fonds asiatique de développement (Banque asiatique de développement) | 2018 | - | 54 % |
 | Fonds international de développement agricole | 2018 | 62 % | 80 % |
-<!-- /tableau -->
 
-Note : ratios calculés sur la base des engagements en dons et élément-don des prêts (unité : %).
+- **Note** : ratios calculés sur la base des engagements en dons et élément-don des prêts (unité : %).
+<!-- /tableau -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1013,7 +1007,7 @@ Programme 172 : Recherches scientifiques et technologiques pluridisciplinaires
 ### INDICATEUR 5.1 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme  [Programme 172]
 
 <!-- tableau id=p039-t273 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,7 +1042,7 @@ Programme 851 : Prêts à des États étrangers en vue de faciliter la vente de 
 ### INDICATEUR 6.1 Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.  [Programme 851]
 
 <!-- tableau id=p040-t297 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1087,7 +1081,7 @@ Programme 110 : Aide économique et financière au développement
 ### INDICATEUR 7.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l'État  [Programme 110]
 
 <!-- tableau id=p041-t433 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1110,7 +1104,7 @@ Pour 2018, la prévision actualisée d’effet de levier est de 12,4. Pour les a
 ### INDICATEUR 7.2 Capacité de l'AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement [Programme 110]
 
 <!-- tableau id=p042-t183 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1148,7 +1142,7 @@ Programme 209 : Solidarité à l'égard des pays en développement
 ### INDICATEUR 9.1 Part de l’APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale [Programme 209]
 
 <!-- tableau id=p043-t320 pages=43 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1228,10 +1222,8 @@ Les données présentées dans ce tableau représentent, en CP, des versements d
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
-
 <!-- tableau id=p047-t278 pages=47 -->
-SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
+- **Titre** : SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,10 +1292,8 @@ Les actions en matière d’aide au développement sont également mises en oeuv
 <!-- p. 49 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 49 -->
 
-### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE (150)
-
 <!-- tableau id=p049-t164 pages=49 -->
-FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE (150)
+- **Titre** : FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE (150)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1356,10 +1346,8 @@ Au sein du MESRI, la DAEI travaille au développement de l’internationalisatio
 <!-- p. 53 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 53 -->
 
-### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
-
 <!-- tableau id=p053-t164 pages=53 -->
-AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
+- **Titre** : AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1404,10 +1392,8 @@ Les institutions multilatérales de développement sont elles aussi indemnisées
 
 Le responsable du programme 110 est la directrice générale du Trésor, qui est, selon les institutions, gouverneure ou gouverneure suppléante des banques multilatérales de développement (BMD) et assure la cotutelle de l'AFD. Dans le cadre des accords de coopération monétaire, il est administrateur des banques centrales de la zone franc. Par ailleurs, la Direction générale du Trésor assure la présidence et le secrétariat du Club de Paris. Le programme 110 est mis en œuvre par le service des affaires multilatérales et du développement (SAMD) et par le service des affaires bilatérales et de l’internationalisation des entreprises (SABINE) de la DG Trésor. Les crédits de personnel des agents de l’État mettant en œuvre les actions de ce programme sont imputés sur le programme 305 « Stratégie économique et fiscale ».
 
-### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
-
 <!-- tableau id=p055-t375 pages=55 -->
-RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
+- **Titre** : RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1464,10 +1450,8 @@ S’agissant des autres opérateurs, on peut citer, à titre d’exemple, les do
 
 Dans le domaine des sciences de la terre, le BRGM consacre une part significative de son activité aux pays du Sud, notamment l’Afrique, dans le cadre de contrats financés en coûts complets par les demandeurs, qu'il s'agisse d'entreprises ou d'autorités publiques.
 
-### VIE ÉTUDIANTE (231)
-
 <!-- tableau id=p058-t523 pages=58 -->
-VIE ÉTUDIANTE (231)
+- **Titre** : VIE ÉTUDIANTE (231)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,10 +1496,8 @@ Ces aides peuvent être complétées par : -des aides à la mobilité internatio
 
 Les principaux opérateurs du programme sont le réseau des œuvres universitaires et les établissements publics à caractère scientifique, culturel et professionnel. Concernant le programme « Vie étudiante », ils ont pour mission d’améliorer et de faciliter les conditions de vie et d’études, d’accueillir les étudiants étrangers et de favoriser la mobilité. Les principaux champs d’action des CROUS sont le logement, la restauration, les aides sociales, la culture et les emplois temporaires.
 
-### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES (142)
-
 <!-- tableau id=p060-t538 pages=60 -->
-ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES (142)
+- **Titre** : ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES (142)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1537,10 +1519,8 @@ Pour l'année 2018 et suivantes, l’objectif est de maintenir le nombre d’ét
 
 Le pilotage du programme est assuré par le service de l'enseignement supérieur, de la recherche et de l'innovation (SESRI) et sa mise en œuvre par les 18 établissements d’enseignement supérieur. Le responsable du programme est le Directeur général de l'enseignement et de la recherche (DGER) du MAA.
 
-### PRÊTS À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE (851)
-
 <!-- tableau id=p061-t289 pages=61 -->
-PRÊTS À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE (851)
+- **Titre** : PRÊTS À DES ÉTATS ÉTRANGERS EN VUE DE FACILITER LA VENTE DE BIENS ET DE SERVICES CONCOURANT AU DÉVELOPPEMENT DU COMMERCE EXTÉRIEUR DE LA FRANCE (851)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1574,10 +1554,8 @@ Le programme comporte une action unique « Prêts à des États étrangers en vu
 
 La responsable du programme est la directrice générale du Trésor.
 
-### PRÊTS À L'AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS (853)
-
 <!-- tableau id=p062-t318 pages=62 -->
-PRÊTS À L'AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS (853)
+- **Titre** : PRÊTS À L'AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS (853)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1607,10 +1585,8 @@ Hors participations aux différents fonds, les montants de ce programme ne sont 
 
 Le responsable du programme est la directrice générale du Trésor.
 
-### PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE (852)
-
 <!-- tableau id=p063-t363 pages=63 -->
-PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE (852)
+- **Titre** : PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE (852)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1634,10 +1610,8 @@ Le programme comporte une action unique. Elle retrace les prêts consentis dans 
 
 Le responsable du programme est la directrice générale du Trésor.
 
-### DIPLOMATIE CULTURELLE ET D'INFLUENCE (185)
-
 <!-- tableau id=p064-t239 pages=64 -->
-DIPLOMATIE CULTURELLE ET D'INFLUENCE (185)
+- **Titre** : DIPLOMATIE CULTURELLE ET D'INFLUENCE (185)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1704,10 +1678,8 @@ Le MEAE s’appuie en outre sur les opérateurs suivants :
 <!-- p. 66 -->
 <!-- entete-page: 66 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
-
 <!-- tableau id=p066-t164 pages=66 -->
-ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
+- **Titre** : ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1739,10 +1711,8 @@ Sur l’action n°1 « Coordination de l’action diplomatique » sont imputées
 
 Au sein du ministère des Affaires étrangères, plusieurs directions dédiées à la conduite d’ensemble de la diplomatie prennent part à l’élaboration de la politique transversale en matière d’aide publique au développement. L’extension du champ d’intervention de la Direction de la coopération de sécurité et de défense (DCSD) a traduit un souci de cohérence dans la conduite et le traitement des actions de coopération bilatérales et multilatérales. Plus particulièrement, la DCSD se concentre sur des projets définis en partenariat et privilégiant une approche régionale ou sous-régionale dans le domaine du maintien de la paix, du renforcement de l’Etat de droit et de la sécurité intérieure. Elle développe ses actions en étroite synergie avec les projets conduits par la Direction Générale de la mondialisation dans le domaine de la gouvernance démocratique. La Direction des Nations unies, des organisations internationales, des droits de l’homme et de la francophonie (NUOI) est chargée de suivre et de coordonner les questions relatives aux affaires politiques, économiques, aux droits de l’homme et aux affaires humanitaires et sociales traitées dans les enceintes internationales, notamment les Nations unies (ONU et ses institutions spécialisées). En outre, sont concernés les services qui ont vocation à soutenir l’action diplomatique (notamment les affaires juridiques, la communication, le porte-parolat et le haut fonctionnaire correspondant de défense et de sécurité) ainsi que les fonctions « soutien » assurées par la Direction générale de l’administration et de la modernisation pour le compte commun des quatre programmes placés sous la responsabilité du ministre des Affaires étrangères afin de mieux gérer ses ressources humaines et ses moyens (système d’information et de communications, politique immobilière, logistique diplomatique, sécurité).
 
-### IMMIGRATION ET ASILE (303)
-
 <!-- tableau id=p067-t585 pages=67 -->
-IMMIGRATION ET ASILE (303)
+- **Titre** : IMMIGRATION ET ASILE (303)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,10 +1765,8 @@ L’Office français de protection des réfugiés et apatrides (OFPRA) poursuit 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 69 -->
 
-### OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT (731)
-
 <!-- tableau id=p069-t164 pages=69 -->
-OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT (731)
+- **Titre** : OPÉRATIONS EN CAPITAL INTÉRESSANT LES PARTICIPATIONS FINANCIÈRES DE L'ÉTAT (731)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1836,10 +1804,8 @@ Le programme 731 comporte cinq actions :
 
 Le responsable du programme est le Commissaire aux participations de l’État.
 
-### GENDARMERIE NATIONALE (152)
-
 <!-- tableau id=p070-t239 pages=70 -->
-GENDARMERIE NATIONALE (152)
+- **Titre** : GENDARMERIE NATIONALE (152)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1891,10 +1857,8 @@ En sus des militaires détachés temporairement de leurs unités, la gendarmerie
 
 Dans le cadre de la sécurisation des frontières extérieures de l’Union européenne, un escadron de gendarmerie mobile est désormais en alerte pour répondre aux sollicitations de l’agence Frontex. 12 personnels sont engagés dans les points d’accès (« hotspots ») grecs ou italiens pour enregistrer l’identité des migrants. 50 personnels sont en alerte 5 jours en cas d’activation de la réserve de réaction rapide (force projetable de Frontex de 1 500 personnels). Enfin, 22 personnels sont susceptibles d’être déployés dans les points d’accès pour raccompagner les migrants illégaux vers des pays tiers.
 
-### ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE (144)
-
 <!-- tableau id=p071-t623 pages=71 -->
-ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE (144)
+- **Titre** : ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE (144)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1918,10 +1882,8 @@ Cette contribution relevait, jusqu’en 2012, de l’action 6 « Diplomatie de d
 
 Ce programme est placé sous la responsabilité du directeur général des relations internationales et de la stratégie (DGRIS).
 
-### PRÉPARATION ET EMPLOI DES FORCES (178)
-
 <!-- tableau id=p072-t508 pages=72 -->
-PRÉPARATION ET EMPLOI DES FORCES (178)
+- **Titre** : PRÉPARATION ET EMPLOI DES FORCES (178)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1949,10 +1911,8 @@ ACTION n° 05 : Logistique et soutien interarmées Le BOP « service de santé d
 
 ACTION n° 06 : Surcoûts liés aux opérations extérieures La finalité de cette action est d’assurer la mise en œuvre de la partie intervention extérieure des contrats opérationnels telle qu’elle est décrite dans le Livre Blanc sur la défense et la sécurité nationale de 2013. Pour le service de santé des armées la valorisation des prestations de soins réalisées dans le cadre de l’aide médicale aux populations (AMP) s’établit en 2017 à 8 216 505 € et à 362 101 € pour les cessions gratuites de produits de santé.
 
-### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
-
 <!-- tableau id=p073-t453 pages=73 -->
-CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
+- **Titre** : CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2017,10 +1977,8 @@ L’agence de coopération technique internationale EXPERTISE France regroupe de
 <!-- p. 75 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Politique française en faveur du développement DPT 75 -->
 
-### ENSEIGNEMENT TECHNIQUE AGRICOLE (143)
-
 <!-- tableau id=p075-t164 pages=75 -->
-ENSEIGNEMENT TECHNIQUE AGRICOLE (143)
+- **Titre** : ENSEIGNEMENT TECHNIQUE AGRICOLE (143)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2041,10 +1999,8 @@ Le montant global en 2017 a été de 991 900 euros. L’objectif, pour les anné
 
 Le pilotage de ces actions est assuré par la sous-direction de la recherche, de l'innovation et de la coopération internationale (SDRICI) et la mise en œuvre par les établissements d’enseignement agricole publics ou privés. Le responsable du programme est le directeur général de l'enseignement et de la recherche (DGER) du MAA.
 
-### SPORT (219)
-
 <!-- tableau id=p075-t632 pages=75 -->
-SPORT (219)
+- **Titre** : SPORT (219)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2058,10 +2014,8 @@ Le ministère chargé des sports contribue à l’aide publique au développemen
 
 Les montants correspondent aux contributions volontaire et obligatoire versées au profit de la CONFEJES.
 
-### JEUNESSE ET VIE ASSOCIATIVE (163)
-
 <!-- tableau id=p076-t204 pages=76 -->
-JEUNESSE ET VIE ASSOCIATIVE (163)
+- **Titre** : JEUNESSE ET VIE ASSOCIATIVE (163)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2074,10 +2028,8 @@ Le programme « jeunesse et vie associative » regroupe une partie des crédits 
 
 Ces crédits sont imputés sur l’action 02 « Actions en faveur de la jeunesse et de l’éducation populaire » du programme 163.
 
-### COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE (149)
-
 <!-- tableau id=p076-t649 pages=76 -->
-COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE (149)
+- **Titre** : COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE (149)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2122,10 +2074,8 @@ La mise en œuvre de ce volet est assurée par BusinessFrance, SOPEXA, FranceAgr
 <!-- p. 78 -->
 <!-- entete-page: 78 Politique française en faveur du développement DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### PRÉVENTION DES RISQUES (181)
-
 <!-- tableau id=p078-t192 pages=78 -->
-PRÉVENTION DES RISQUES (181)
+- **Titre** : PRÉVENTION DES RISQUES (181)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2151,10 +2101,8 @@ Par ailleurs, une contribution de 500 000 euros sera versée aux fonds d’affec
 
 Pour 2019-2022, il est prévu de reconduire les financements attribués à l’association IISD et au Fonds d’affectation spéciale pour le financement des activités de recherche et d’observations systématiques pertinentes à la Convention de Vienne qui est géré par le Programme des Nations Unies pour l’Environnement (PNUE)  à l’identique, soit environ 24 000 €.
 
-### CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS) (117)
-
 <!-- tableau id=p079-t314 pages=79 -->
-CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS) (117)
+- **Titre** : CHARGE DE LA DETTE ET TRÉSORERIE DE L'ÉTAT (CRÉDITS ÉVALUATIFS) (117)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2356,9 +2304,9 @@ S’agissant de la répartition sectorielle des engagements, le tableau suivant 
 | Environnement et ressources naturelles | 38 | 46 | 106 | 190 | 4 % |
 | TOTAL | 278 | 254 | 4 143 | 4 676 | 100 % |
 | Hors secteurs CICID | 42 | 187 | 505 | 734 |  |
-<!-- /tableau -->
 
-Source : AFD
+- **Source** : AFD
+<!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Politique française en faveur du développement DPT ANNEXES PLF 2019 -->
@@ -2399,7 +2347,7 @@ Les dotations en capital des banques de développement, qui interviennent à par
 ### Le tableau ci-dessous retrace les crédits prévus en PLF 2019.
 
 <!-- tableau id=p091-t164 pages=91 -->
-Dépenses budgétaires comptabilisables en APD* - prévisions pour 2018-2019 (en M€)
+- **Titre** : Dépenses budgétaires comptabilisables en APD* - prévisions pour 2018-2019 (en M€)
 
 | Dépenses du budget général › Missions et programmes | 2018 › CP PLF | 2018 › APD (2) | 2018 › % | 2019 › CP PLF | 2019 › APD (2) | 2019 › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2428,9 +2376,9 @@ Dépenses budgétaires comptabilisables en APD* - prévisions pour 2018-2019 (en
 | Participations financières de l'État |  |  | 2 % |  |  | 3 % |
 | › 731-opérations en capital intéressant les participations de l'État | 4 000 | 141 |  | 8 000 | 216 |  |
 | TOTAL des dépenses budgétaires comptabilisables en APD |  | 6 085 | 100 % |  | 6 706 | 100 % |
-<!-- /tableau -->
 
-Sources : DG-Trésor, Direction du budget, MAEDI.
+- **Source** : DG-Trésor, Direction du budget, MAEDI.
+<!-- /tableau -->
 
 Les montants utilisés pour calculer l’effort d’APD correspondent à la somme des CP comptabilisables en APD de l’ensemble des programmes consacrés à la politique transversale, augmentés des crédits Outre-mer divers du tableau ci-dessus, éclatés entre de nombreux programmes.
 
@@ -2487,14 +2435,14 @@ Ces interventions répondent aux orientations de l’aide française, avec un ac
 Les prêts concessionnels du Trésor, qui financent des projets contribuant au développement des pays emprunteurs et qui comportent un élément don minimum, sont qualifiables en prêts APD selon les règles du CAD de l’OCDE. Le décaissement d’un prêt concessionnel du Trésor donne lieu à l’enregistrement d’une contribution à l’effort d’APD de la France à hauteur du montant du prêt gouvernemental déboursé. Réciproquement, tout remboursement du capital d’un prêt d’APD s’impute en déduction des déboursements à hauteur du montant remboursé. Le mode de comptabilisation en APD va changer pendant une période transitoire pour les années 2015 à 2017 puis définitivement à compter des prêts décaissés en 2018 en application de la réforme mentionnée ci-dessus, ces prêts seront à l’avenir comptabilisés à hauteur de leur équivalent-don.
 
 <!-- tableau id=p093-t457 pages=93 -->
-Impact APD et budgétaire des prêts concessionnels du Trésor (en M€)
+- **Titre** : Impact APD et budgétaire des prêts concessionnels du Trésor (en M€)
 
 | Programme | CP LFI 2018 | Estimation APD 2018 | CP PLF 2019 | Estimation APD 2019 |
 | --- | --- | --- | --- | --- |
 | 851 - Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | 353 | 114 | 481 | 169 |
-<!-- /tableau -->
 
-Source : DG-Trésor (octobre  2018)
+- **Source** : DG-Trésor (octobre 2018)
+<!-- /tableau -->
 
 ### 2. Les prêts portés par l’AFD
 
@@ -2526,16 +2474,16 @@ Les prêts très concessionnels sont exclusivement adossés par la RCS. Les autr
 Le calcul de l’impact en APD des ressources budgétaires octroyées à l’AFD par l’État obéit aux règles fixées par le CAD. S’agissant d’une activité de prêts, l’impact en termes d’APD – dans le cas où les prêts remplissent les critères de qualification en APD – est, jusqu’au chiffre d’APD relatif à l’année 2018 qui sera publié en 2019 (année d’application de la nouvelle méthode de comptabilisation pour le chiffre officiel d’APD), positif à hauteur du montant déboursé lors du décaissement du prêt, et négatif les années suivantes à hauteur des remboursements effectués par les pays bénéficiaires. L’impact annuel de l’activité de prêts de l’AFD est donc égal à la variation de l’encours de prêts concessionnels (c’est-à-dire qualifiables en APD) de l’AFD. De ce fait, il n’y a pas de correspondance directe entre les crédits budgétaires des programmes 110 et 853 d’un côté, et l’impact des prêts de l’AFD sur l’effort d’APD de l’autre. En application de la nouvelle méthode de comptabilisation des prêts en APD, seul l’équivalent-don des prêts sera compté en APD au moment de chaque décaissement. Plus un prêt sera concessionnel, plus le niveau d’élément don sera élevé et plus l’équivalent-don mesuré également (l’équivalent-don est le produit du montant décaissé et de l’élément-don du prêt considéré). Cependant, ces deux canaux de financement des prêts de l’AFD (programmes 110 et 853) contribuent conjointement à rendre possible la mise en place de prêts aux conditions financières de l’APD. Dans ce contexte, le volume d’APD engendré par les activités de prêts de l’AFD est agrégé au niveau de l’ensemble des deux programmes.
 
 <!-- tableau id=p094-t624 pages=94 -->
-Impact budgétaire et APD des prêts bilatéraux de l’AFD(1) (en M€)
+- **Titre** : Impact budgétaire et APD des prêts bilatéraux de l’AFD(1) (en M€)
 
 | Programme | LFI 2018 | Estimation APD 2018 en équivalent-dons | PLF 2019 déposé | estimation APD 2019 en équivalents-dons |
 | --- | --- | --- | --- | --- |
 | 110 - Aide économique et financière au développement | 184 |  | 192 |  |
 | 853 - Prêts à l’AFD en vue de favoriser le développement |  | 1 664 |  | 1 930 |
 | économique et social dans les États Étrangers (2) | 233 |  | 388 |  |
-<!-- /tableau -->
 
-Source : DG-Trésor (octobre 2018)
+- **Source** : DG-Trésor (octobre 2018)
+<!-- /tableau -->
 
 1) A partir de 2018, les remboursements ne seront plus comptabilisés en APD négative compte tenu de la réforme de la comptabilisation qui entre en vigueur au 1er janvier 2018.
 
@@ -2582,14 +2530,14 @@ L’impact APD reflète ainsi :
 Le tableau ci-dessous présente les impacts APD et budgétaire des opérations de refinancement. Les crédits budgétaires correspondent aux crédits alloués sur le programme 852 pour le déboursement de prêts de refinancement.
 
 <!-- tableau id=p096-t282 pages=96 -->
-Impact budgétaire et APD des opérations de refinancement et de remboursements inscrites dans le programme 852 (en M€)
+- **Titre** : Impact budgétaire et APD des opérations de refinancement et de remboursements inscrites dans le programme 852 (en M€)
 
 | Programme | LFI 2018 | Estimation APD 2018 | PLF 2019 | Estimation APD 2019 |
 | --- | --- | --- | --- | --- |
 | 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 268 | 64 | 245 | 446 |
-<!-- /tableau -->
 
-Source : DG-Trésor (septembre 2018)
+- **Source** : DG-Trésor (septembre 2018)
+<!-- /tableau -->
 
 Le montant brut d'APD lié aux refinancements devrait être de 115 M€ en 2018 et de 492 M€ en 2018, dont il faut déduire respectivement, 50 M€ et 47 M€ de remboursement en principal pour obtenir l'APD nette liée aux refinancements comptabilisée sur le programme 852. Les prévisions d’APD ont été réalisées suivant l’état actuel des négociations au CAD de l’OCDE.
 
@@ -2615,7 +2563,7 @@ Les annulations portant sur des prêts du compte de concours financiers « Prêt
 <!-- entete-page: PLF 2019 Politique française en faveur du développement ANNEXES DPT 97 -->
 
 <!-- tableau id=p097-t174 pages=97 -->
-Le tableau ci-dessous présente, par programme et par mission, l’impact budgétaire et APD des annulations de dette.
+- **Titre** : Le tableau ci-dessous présente, par programme et par mission, l’impact budgétaire et APD des annulations de dette.
 
 | Annulations de créances | 2018 › Impact budgétaire › Montant LFI | 2018 › Impact budgétaire › Imputation | 2018 › Impact APD | 2019 › Impact budgétaire › Montant PLF | 2019 › Impact budgétaire › Imputation | 2019 › Impact APD |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2625,24 +2573,24 @@ Le tableau ci-dessous présente, par programme et par mission, l’impact budgé
 | RPE (ex-CST 903-07) |  |  | 2 |  |  | 1 |
 | Compte de consolidation (ex-CST 903-17) |  |  | 11 |  |  | 27 |
 | Total | 30 |  | 114 | 19 |  | 469 |
-<!-- /tableau -->
 
-Source : DG Trésor (septembre 2018)
+- **Source** : DG Trésor (septembre 2018)
+<!-- /tableau -->
 
 La réalisation de ces prévisions est fonction du calendrier d’avancement des pays dans le cadre de l’initiative pays pauvres très endettés (PPTE). Les montants de certaines créances n’ont pu qu’être estimés, et demeurent sujets à d’importants aléas.
 
 ### 4. Un traitement de dette, comprenant une annulation et/ou un rééchelonnement, peut affecter un ou plusieurs programmes
 
 <!-- tableau id=p097-t436 pages=97 -->
-Comptabilisation des annulations et des rééchelonnements de dettes en 2017, selon la nature des créances
+- **Titre** : Comptabilisation des annulations et des rééchelonnements de dettes en 2017, selon la nature des créances
 
 | Nature des créances | Organisme titulaire de la créance | Comptabilisation des annulations (part annulée d'une créance) | Comptabilisation des refinancements (rééchelonnement de créances) |
 | --- | --- | --- | --- |
 | Prêts AFD accordés dans le cadre de son activité pour compte propre ou aux risques de l'État | Programme 110 (action 3) AFD 38 M€ |  | Programme 852 0 M€ |
 | › Prêts du Trésor gérés par Natixis Prêts du Trésor issus de consolidation | État (programme 851) Apurement par voie législative 12 M€ État (programme 852) |  | Programme 852 0 M€ |
-<!-- /tableau -->
 
-Source : DG Trésor
+- **Source** : DG Trésor
+<!-- /tableau -->
 
 ### 5. Détails des utilisations des plafonds d’autorisations sur les remises de dettes consenties à titre multilatéral et bilatéral
 
@@ -2658,14 +2606,14 @@ Aucun relèvement de plafond n’a été réalisé en 2017.
 L’utilisation de ces plafonds est retracée ci-dessous :
 
 <!-- tableau id=p098-t161 pages=98 -->
-Annulations multilatérales (en M€)
+- **Titre** : Annulations multilatérales (en M€)
 
 | 2007 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Annulations réalisées Cumul | 906 12 779 | 1 207 13 986 | 398 14 384 | 289 14 672 | 992 15 672 | 719 16 392 | 173 16 565 | 325 16 890 | 20 16 910 | 69 16 979 | 89 17 067 |
-<!-- /tableau -->
 
-Source : DG Trésor
+- **Source** : DG Trésor
+<!-- /tableau -->
 
 Les annulations multilatérales ont concerné :
 
@@ -2696,14 +2644,14 @@ Guinée, le Honduras, l’Irak, le Malawi, le Mali, la Mauritanie, le Nigeria, l
 - en 2017, la Mauritanie et Cuba.
 
 <!-- tableau id=p098-t471 pages=98 -->
-Annulations bilatérales additionnelles (en M€)
+- **Titre** : Annulations bilatérales additionnelles (en M€)
 
 | 2007 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Annulations réalisées Cumul | 208 790 | 85 875 | 148 1 023 | 553 1 576 | 170 1 746 | 136 1 882 | 165 2 047 | 1 481 3 527 | 286 3 813 | 753 4 559 | 7 4 566 |
-<!-- /tableau -->
 
-Source : DG Trésor
+- **Source** : DG Trésor
+<!-- /tableau -->
 
 A noter que le montant des annulations réalisées depuis 2014 inclut le montant total de chaque C2D signé, conformément à une évolution des normes comptables, qui impose de prendre en compte le montant du C2D en totalité à sa signature (et non plus échéance après échéance). Cette nouvelle comptabilisation a notamment nécessité de demander un rehaussement du plafond annulations bilatérales additionnelles dans les PLF 2016 et PLFR 2016,
 
@@ -2751,7 +2699,7 @@ Tanzanie, le Tchad et la République Démocratique du Congo ;
 - en 2017, la Guinée.
 
 <!-- tableau id=p099-t258 pages=99 -->
-Répartition de l’APD par zones d’intervention et type de financement
+- **Titre** : Répartition de l’APD par zones d’intervention et type de financement
 
 | Pays Pauvres Prioritaires : APD nette en millions d'euros | Pays Pauvres Prioritaires : APD nette en millions d'euros | Pays Pauvres Prioritaires : APD nette en millions d'euros | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2809,12 +2757,12 @@ Répartition de l’APD par zones d’intervention et type de financement
 |  | APD bilatérale totale nette en % |  | 15 % | 15 % | 16 % | 9 % | 18 % | 18 % |
 | › APD multilatérale imputée |  |  | 635 | 630 | 577 | 531 | 765 | ND |
 | APD (bi et multi imputée)/APD totale- % |  |  | 17 % | 16 % | 17 % | 12 % | 12 % | ND |
+
+- **Source** : Site OCDE/ CAD 2a et DG Trésor (*les données 2017 sont en cours de validation par l’OCDE)
 <!-- /tableau -->
 
-Source: Site OCDE/ CAD 2a et DG Trésor (*les données 2017 sont en cours de validation par l’OCDE)
-
 <!-- tableau id=p100-t298 pages=100 -->
-Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
+- **Titre** : Répartition de l’APD par catégories de revenu des pays bénéficiaires et type de financement
 
 | PMA : APD nette en millions d'euros | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2872,9 +2820,9 @@ Répartition de l’APD par catégories de revenu des pays bénéficiaires et ty
 |  | APD bilatérale totale nette en % | 27 % | 30 % | 25 % | 29 % | 31 % | 25 % | 28 % |
 | › APD multilatérale imputée |  | 761 | 725 | 709 | 707 | 741 | 867 | ND |
 | APD PMA/APD totale- % |  | 26 % | 28 % | 23 % | 27 % | 27 % | 25 % | ND |
-<!-- /tableau -->
 
-Source: Site OCDE/ CAD 2a et DG Trésor (*les données 2017 sont en cours de validation par l’OCDE)
+- **Source** : Site OCDE/ CAD 2a et DG Trésor (*les données 2017 sont en cours de validation par l’OCDE)
+<!-- /tableau -->
 
 a : Par don, l’OCDE entend un transfert en espèces ou en nature qui n'entraîne pas d'obligation juridique de remboursement pour le bénéficiaire. Dans les statistiques  du CAD, sont considérés comme des dons, les subventions projets, la coopération technique (dont les écolages), l’aide alimentaire à des fins de développement, l’aide humanitaire, les remises de dettes, les aides consenties à des organisations non gouvernementales,  les frais administratifs, et le coût des réfugiés dans le pays donneur.
 
@@ -2892,14 +2840,14 @@ Les collectivités territoriales françaises contribuent également à l’effor
 L'APD des collectivités territoriales pour 2017 s’est élevée à 101 M€, soit +18 M€ par rapport à 2016.
 
 <!-- tableau id=p102-t372 pages=102 -->
-APD des collectivités territoriales (en M€)
+- **Titre** : APD des collectivités territoriales (en M€)
 
 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 70 | 61 | 56 | 63 | 60 | 53 | 57 | 83 | 101 |
-<!-- /tableau -->
 
-Source : DG Trésor *les données 2017 sont en cours de validation à l’OCDE
+- **Source** : DG Trésor *les données 2017 sont en cours de validation à l’OCDE
+<!-- /tableau -->
 
 Le montant d’APD des collectivités territoriales figurant ci-dessus est constitué sur la base des réponses fournies à une déclaration en ligne menée par la Délégation pour l'action extérieure des collectivités territoriales du ministère de l'Europe et des affaires étrangères (DAECT de la DG de la Mondialisation, de la culture, de l'enseignement et du développement international). Une meilleure communication, la diffusion d’une plaquette d’information sur l’APD auprès des collectivités territoriales et la dématérialisation complète de la déclaration des données d’APD ont permis ces dernières années d’obtenir un aperçu plus fidèle des opérations de coopération décentralisée, en particulier pour l’année 2016.
 

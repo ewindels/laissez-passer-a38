@@ -26,7 +26,7 @@ errata: []
 Une dépense fiscale dont la fin du fait générateur est antérieure à l'année du projet de loi de finances est sur une ligne grisée,
 
 <!-- tableau id=p001-t002 feuille="Explication détailléé" plage=A2:F470 -->
-$@Entete
+- **Titre** : $@Entete
 
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Dépense fiscale › Information complémentaire |
 | --- | --- | --- | --- | --- | --- |
@@ -504,7 +504,7 @@ $@Entete
 Les chiffrages des colonnes F,G et H sont en millions d'euros
 
 <!-- tableau id=p002-t003 feuille=Chiffrages plage=A3:H471 -->
-Légende des colonnes F,G et H sans montant :" - " (tiret) aucun effet budgétaure, " ε " montant inférieur à 0,5 M€ non calculé, " nc " montant non calculé
+- **Titre** : Légende des colonnes F,G et H sans montant :" - " (tiret) aucun effet budgétaure, " ε " montant inférieur à 0,5 M€ non calculé, " nc " montant non calculé
 
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numero | Dépense fiscale › Libellé législatif | Réalisation › 2022 | Prévision › 2023 | Prévision › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -982,7 +982,7 @@ Légende des colonnes F,G et H sans montant :" - " (tiret) aucun effet budgétau
 Une création ou supression postérieure au V&M précédent est indiquée par la colonne K et motivée dans la colonne L. Une proposition de création ou de suppresion est indiquée par l'exercice budgétaire du présent V&M dans les colonnes correspondantes.
 
 <!-- tableau id=p003-t003 feuille=Echéances plage=A3:L471 -->
-Une dépense fiscale dont la fin du fait générateur est antérieure à l'année du projet de loi de finances est sur une ligne grisée,
+- **Titre** : Une dépense fiscale dont la fin du fait générateur est antérieure à l'année du projet de loi de finances est sur une ligne grisée,
 
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Création | Dernière modification | Fin du fait générateur | Fin d'incidence budgétaire | Suppression | Création ou suppresion postérieure au V&M précédent | Motif de la création ou suppression |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1455,10 +1455,8 @@ Une dépense fiscale dont la fin du fait générateur est antérieure à l'anné
 | Autres droits | Composantes de la taxe générale sur les activités polluantes | Exonérations | 990301 | Exonération des réceptions de déchets non dangereux par les installations de co-incinération | 2018 |  | Non borné | Non borné |  |  |  |
 <!-- /tableau -->
 
-# Bénéficiaires
-
 <!-- tableau id=p004-t001 feuille=Bénéficiaires plage=A1:G469 -->
-Bénéficiaires
+- **Titre** : Bénéficiaires
 
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Bénéficaire › Nature | Bénéficaire › Nombre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1931,10 +1929,8 @@ Bénéficiaires
 | Autres droits | Composantes de la taxe générale sur les activités polluantes | Exonérations | 990301 | Exonération des réceptions de déchets non dangereux par les installations de co-incinération | Entreprises | 8 |
 <!-- /tableau -->
 
-# Méthodologie
-
 <!-- tableau id=p005-t001 feuille=Méthodologie plage=A1:H469 -->
-Méthodologie
+- **Titre** : Méthodologie
 
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Fiabilité du réalisé | Méthode de chiffrage | Changement de méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2407,10 +2403,8 @@ Méthodologie
 | Autres droits | Composantes de la taxe générale sur les activités polluantes | Exonérations | 990301 | Exonération des réceptions de déchets non dangereux par les installations de co-incinération | Très bonne | Reconstitution de base taxable à partir de données déclaratives fiscales | x |
 <!-- /tableau -->
 
-# Références juridiques
-
 <!-- tableau id=p006-t001 feuille="Références juridiques" plage=A1:H469 -->
-Références juridiques
+- **Titre** : Références juridiques
 
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Norme fiscale de référence | Référence juridique › Code | Référence juridique › Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2888,7 +2882,7 @@ Références juridiques
 Les dépenses fiscales sont rattachées à un seul programme à titre principal et peuvent être rattachées à d'autres programmes à titre subsidiaire.
 
 <!-- tableau id=p007-t003 feuille="Programme de rattachement" plage=A3:H528 -->
-Les modalités de calcul de l'impôt (ou dépenses fiscales déclassées) n'ont aucun rattachement.
+- **Titre** : Les modalités de calcul de l'impôt (ou dépenses fiscales déclassées) n'ont aucun rattachement.
 
 | Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Programme budgétaire de rattachement › Code | Programme budgétaire de rattachement › Libellé | Programme budgétaire de rattachement › Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3421,7 +3415,7 @@ Les modalités de calcul de l'impôt (ou dépenses fiscales déclassées) n'ont 
 # Modalités de calcul de l'impôt
 
 <!-- tableau id=p008-t002 feuille="Modalités de calcul de l'impôt" plage=A2:R83 -->
-Les modalités de calcul de l'impôt (ou dépenses fiscales déclassées) sont présentées à part et de manière plus synthétique. La légende des colonnes G, H et I est la même que pour l'onglet "Chiffrages"
+- **Titre** : Les modalités de calcul de l'impôt (ou dépenses fiscales déclassées) sont présentées à part et de manière plus synthétique. La légende des colonnes G, H et I est la même que pour l'onglet "Chiffrages"
 
 | Catégorie | Sous catégorie | Sous sous catégorie | Modalité de calcul de l'impôt › Numéro | Modalité de calcul de l'impôt › Libellé législatif | Déclassement | Réalisation | Prévision de réalisation | Prévision | Création | Dernière modification | Fin du fait générateur | Fin d'incidence budgétaire | Suppression | Création ou suppresion postérieure au V&M précédent | Motif de la création ou suppression | Référence juridique › Code | Référence juridique › Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

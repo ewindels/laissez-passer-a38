@@ -166,10 +166,8 @@ Le tableau ci-dessous offre une vue synthétique des moyens alloués à la missi
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Plafonds de crédits en M€ et d’emplois adoptés en LFI
-
 <!-- tableau id=p010-t188 pages=10 -->
-Tableau n° 1 : Plafonds de crédits en M€ et d’emplois adoptés en LFI
+- **Titre** : Tableau n° 1 : Plafonds de crédits en M€ et d’emplois adoptés en LFI
 
 |  | AE | CP | Dont titre 2 | T2/Total | Effectifs (en ETPT) | % du total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -181,9 +179,9 @@ Tableau n° 1 : Plafonds de crédits en M€ et d’emplois adoptés en LFI
 | s/ total MENJS | 74 553,10 | 74 421,32 | 69 156,65 | 92,9% | 1 022 496 | 98,5% |
 | P 143 | 1 483,61 | 1 483,61 | 973,99 | 65,6% | 15 266 | 1,5% |
 | Total mission | 76 036,71 | 75 904,93 | 70 130,63 | 92,4% | 1 037 762 | 100% |
-<!-- /tableau -->
 
-Source : LFI 2021
+- **Source** : LFI 2021
+<!-- /tableau -->
 
 Avec 75,9 Md€ de crédits de paiement, la mission interministérielle enseignement scolaire est le premier poste de dépenses pour l’État2 en LFI 2021. Elle représente 21,3 % des crédits de paiement du budget général1.
 
@@ -272,10 +270,8 @@ Source : Chorus
 
 #### A - La réserve de précaution
 
-###### Tableau n° 3 : Mise en réserve de crédits pour 2021, en M€5
-
 <!-- tableau id=p015-t495 pages=15 -->
-Tableau n° 3 : Mise en réserve de crédits pour 2021, en M€5
+- **Titre** : Tableau n° 3 : Mise en réserve de crédits pour 2021, en M€5
 
 |  | Titre 2 › AE = CP | Hors titre 2 › AE | Hors titre 2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -285,9 +281,9 @@ Tableau n° 3 : Mise en réserve de crédits pour 2021, en M€5
 | Dégels | 350,65 | 118,94 | 113,66 | 469,59 | 464,32 |
 | Annulations de crédits gelés | 0,00 | 91,28 | 91,28 | 91,28 | 91,28 |
 | Réserve en fin de gestion | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 [^5]: 5 La présentation détaillée des crédits mis en réserve figure en annexe n° 3.
 
@@ -353,10 +349,8 @@ Source : ministères
 
 Le montant total des reports de crédits s’est élevé à 254,11 M€ en AE (dont 33,65 M€ de reports sur fonds de concours) et 52,37 M€ en CP (dont 41,5 M€ de reports sur fonds de concours). Si le montant des AE reportées est plus élevé qu’en 2020, celui des CP est en recul par rapport à 201912.
 
-###### Tableau n° 4 : Les reports de crédits effectués en 2021, en M€
-
 <!-- tableau id=p019-t282 pages=19 -->
-Tableau n° 4 : Les reports de crédits effectués en 2021, en M€
+- **Titre** : Tableau n° 4 : Les reports de crédits effectués en 2021, en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -365,9 +359,9 @@ Tableau n° 4 : Les reports de crédits effectués en 2021, en M€
 | dont T2 | 1,36 | 1,36 |
 | Crédits généraux | 7,96 | 10,87 |
 | Total reports | 254,11 | 52,37 |
-<!-- /tableau -->
 
-Source : MENJS et MAA
+- **Source** : MENJS et MAA
+<!-- /tableau -->
 
 ###### 1 - Les reports d’AE
 
@@ -411,10 +405,8 @@ Trois décrets de transfert ont été pris en cours de gestion pour un solde pos
 <!-- p. 21 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
-###### Tableau n° 5 : Montant des transferts et virements intervenus en gestion, en M€
-
 <!-- tableau id=p021-t198 pages=21 -->
-Tableau n° 5 : Montant des transferts et virements intervenus en gestion, en M€
+- **Titre** : Tableau n° 5 : Montant des transferts et virements intervenus en gestion, en M€
 
 | Programmes | T2 | HT2 | T2+HT2 |
 | --- | --- | --- | --- |
@@ -425,9 +417,9 @@ Tableau n° 5 : Montant des transferts et virements intervenus en gestion, en M�
 | 214 | -11,49 | 18,08 | 6,59 |
 | 143 | 5,27 | 1,70 | 6,97 |
 | Total | 35,72 | 29,99 | 65,71 |
-<!-- /tableau -->
 
-Source : MENJS et MAA
+- **Source** : MENJS et MAA
+<!-- /tableau -->
 
 Trois décrets de virement ont permis de redéployer des crédits entre les programmes du MENJS d’une part et ceux du MAA d’autre part. Les montants les plus significatifs concernent le redéploiement de crédits de titre 2 afin d’assurer la bonne exécution de la paie de décembre : 25 M€ en provenance des programmes 141 (- 13 M€) et 214 (- 12 M€) destinés à abonder les crédits des programmes 139 (+ 12 M€) et 230 (+ 13 M€). D’autres virements d’un montant de 0,07 M€ en AE et 0,03 M€ en CP ont également été opérés.
 
@@ -486,10 +478,8 @@ Sur le programme 214, 2 M€ positionnés initialement sur le titre 2 ont été 
 
 Enfin, un troisième mouvement à hauteur de 361 962 € a été effectué en fin de gestion au titre des emplois gagés18.
 
-###### Tableau n° 1 : Mouvements de fongibilité asymétrique
-
 <!-- tableau id=p024-t311 pages=24 -->
-Tableau n° 1 : Mouvements de fongibilité asymétrique
+- **Titre** : Tableau n° 1 : Mouvements de fongibilité asymétrique
 
 | Programmes P140 - Enseignement scolaire du 1er degré public P141 - Enseignement scolaire du 2nd degré public P230 - Vie de l'élève | Montant en € 2 131 670 81 585 333 061 5 543 353 206 815 | Motif Droit d’accueil des élèves instauré par la loi n°2008-790 du 20 août 2008. Convention entre l’académie d’Orléans-Tours et les maisons départementales des personnes handicapées (MDPH) Dépenses de masse salariale de l’Agence nationale de rénovation urbaine (ANRU) au titre des actions menées dans le cadre du PIA Revalorisation des AESH dans le cadre du Grenelle de l'éducation Financement de la rémunération des personnels mis à disposition par les académies auprès de certaines MDPH. |
 | --- | --- | --- |
@@ -503,7 +493,7 @@ Tableau n° 1 : Mouvements de fongibilité asymétrique
 | s/total MAA | 21 534 573 |  |
 | Total mission | 50 211 015 |  |
 
-Source:MENJSetMAA
+- **Source** : MENJSetMAA
 <!-- /tableau -->
 
 [^18]: 18 Environ 1 200 emplois de contractuels dans les CFA et CFPPA relevant des établissements d’enseignement technique agricole ont été créés en 1998. En dépit de leur titularisation qui aurait dû avoir pour conséquence leur prise en charge par l’État, ces personnels sont restés à la charge des établissements concernés.
@@ -521,10 +511,8 @@ Au total, la fongibilité asymétrique opérée sur le programme 143 s’élève
 
 #### A - La dépense totale
 
-###### Tableau n° 2 : Exécution budgétaire en AE/CP
-
 <!-- tableau id=p025-t434 pages=25 -->
-Tableau n° 2 : Exécution budgétaire en AE/CP
+- **Titre** : Tableau n° 2 : Exécution budgétaire en AE/CP
 
 | Programmes | + | LFI | Autorisations d’engagement (AE) en M€ › LFI | Autorisations d’engagement (AE) en M€ › Crédits › disponibles (a) | Autorisations d’engagement (AE) en M€ › Crédits › consommés (b) |
 | --- | --- | --- | --- | --- | --- |
@@ -580,10 +568,8 @@ Source : Chorus
 
 Source : Chorus
 
-###### Tableau n° 3 : Évolution des dépenses entre 2020 et 2021
-
 <!-- tableau id=p028-t477 pages=28 -->
-Tableau n° 3 : Évolution des dépenses entre 2020 et 2021
+- **Titre** : Tableau n° 3 : Évolution des dépenses entre 2020 et 2021
 
 | Programmes | + | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2020 | Autorisations d'engagement (AE) en M€ › Crédits disponibles › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2020 | Autorisations d'engagement (AE) en M€ › Exécution › 2021 | Autorisations d'engagement (AE) en M€ › Évol. › 2021/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -595,9 +581,9 @@ Tableau n° 3 : Évolution des dépenses entre 2020 et 2021
 | s/total MENJS |  | 72 983,94 | 75 123,84 | 2,9% | 72 555,48 | 74 517,21 | 2,7% |
 | 143 | Ens. agricole | 1 470,74 | 1 497,98 | 1,9% | 1 464,99 | 1 488,29 | 1,6% |
 | Total mission |  | 74 454,68 | 76 621,82 | 2,9% | 74 020,44 | 76 005,50 | 2,7% |
-<!-- /tableau -->
 
-Source : LFI, RAP 2020 et Chorus
+- **Source** : LFI, RAP 2020 et Chorus
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 29 -->
@@ -606,10 +592,8 @@ Source : LFI, RAP 2020 et Chorus
 
 Source : Chorus
 
-###### Tableau n° 4 : Évolution des dépenses entre 2020 et 2021
-
 <!-- tableau id=p029-t497 pages=29 -->
-Tableau n° 4 : Évolution des dépenses entre 2020 et 2021
+- **Titre** : Tableau n° 4 : Évolution des dépenses entre 2020 et 2021
 
 | Programmes | + | Crédits de paiement (CP) en M€ | Crédits de paiement (CP) en M€ › Crédits disponibles › 2020 | Crédits de paiement (CP) en M€ › Crédits disponibles › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 | Crédits de paiement (CP) en M€ › Exécution › 2020 | Crédits de paiement (CP) en M€ › Exécution › 2021 | Crédits de paiement (CP) en M€ › Évol. › 2021/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -621,9 +605,9 @@ Tableau n° 4 : Évolution des dépenses entre 2020 et 2021
 | s/total MENJS |  |  | 72 722,33 | 74 786,76 | 2,8% | 72 504,39 | 74 416,35 | 2,6% |
 | 143 | Ens. agricole |  | 1 471,49 | 1 499,47 | 1,9% | 1 464,23 | 1 481,45 | 1,2% |
 | Total mission |  |  | 74 193,83 | 76 286,22 | 2,8% | 73 968,62 | 75 897,80 | 2,6% |
-<!-- /tableau -->
 
-Source : LFI, RAP 2020 et Chorus
+- **Source** : LFI, RAP 2020 et Chorus
+<!-- /tableau -->
 
 Les crédits exécutés en 2021 s’élèvent à 76 005,5 M€ en AE et 75 897,8 M€ en CP. La dépense est en hausse de 1,9 Md€ à champ courant par rapport à 2020, soit une hausse de 2,6 % en AE et 2,5 % en CP. Le rapprochement des services de l’éducation nationale, de la jeunesse et des sports s’est traduit par une dépense de 138 M€ sur le programme 214.
 
@@ -642,10 +626,8 @@ Les dépenses de la mission ont augmenté de 5,6 Md€ entre 2017 et 2021 (+ 7,9
 
 Le plafond d’emplois de la mission Enseignement scolaire pour 2021 adopté en loi de finances initiale est de 1 037 762 ETPT, en hausse de 0,3 % (+ 3 343 ETPT) par rapport au plafond voté en 202021. Alors que la mission faisait encore, en 2020, l'objet d’un schéma d'emplois particulièrement exigeant (- 5 003 ETPT), la réforme de l’organisation territoriale de l’État (OTE) et le rapprochement entre l’Éducation, la Jeunesse et les Sports (+ 2 477 ETPT) sont à l’origine d’un assouplissement, interrompant de fait la contraction du plafond d’emplois engagée depuis 2018.
 
-###### Tableau n° 5 : Plafond d’emplois 2021 par programme, en ETPT
-
 <!-- tableau id=p030-t501 pages=30 -->
-Tableau n° 5 : Plafond d’emplois 2021 par programme, en ETPT
+- **Titre** : Tableau n° 5 : Plafond d’emplois 2021 par programme, en ETPT
 
 |  | 140 - 1er degré public | 141 - 2nd degré public | 230 - Vie de l'élève | 139 - Ens privé 1er & 2nd degrés | 214 - Soutien | S/total MEN | 143 - Ens.tech. agricole | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -673,10 +655,8 @@ Source : ministères
 
 En 2021, l’exécution est de nouveau marquée par une sous réalisation du plafond d’emplois adopté en LFI, à hauteur de 11 400 ETPT, en augmentation par rapport à 2020 (10 512)22. Celui-ci a été consommé à hauteur de 98,9 % de la prévision en LFI. Cette sous-consommation résulte notamment de l’extension en année pleine du schéma d’emplois de 2020.
 
-###### Tableau n° 6 : Consommation du plafond d’emplois
-
 <!-- tableau id=p031-t507 pages=31 -->
-Tableau n° 6 : Consommation du plafond d’emplois
+- **Titre** : Tableau n° 6 : Consommation du plafond d’emplois
 
 | Programmes | 2020 › LFI + mouvements en gestion | 2020 › Réalisation | 2021 › LFI | 2021 › Mouve-ments en gestion | 2021 › Total | 2021 › Réalisation | 2021 › Ecart à la LFI | 2021 › Taux de consom-mation | Évolution 2021-2020 › Prévisions | Évolution 2021-2020 › Réalisa-tion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,9 +668,9 @@ Tableau n° 6 : Consommation du plafond d’emplois
 | S/total MENJS | 1 019 137 | 1 008 663 | 1 022 496 | 66 | 1 022 562 | 1 011 099 | -11 397 | 98,9% | 0,3% | 0,2% |
 | P 143 | 15 334 | 15 303 | 15 266 | 0 | 15 266 | 15 263 | -3 | 100,0% | -0,4% | -0,3% |
 | Total MIES | 1 034 471 | 1 023 966 | 1 037 762 | 66 | 1 037 828 | 1 026 362 | -11 400 | 98,9% | 0,3% | 0,2% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 [^22]: 22 11 589 en 2019, 13 867 en 2018 et 16 814 en 2017.
 
@@ -714,10 +694,8 @@ L’exécution se caractérise par un net infléchissement avec un solde des ent
 <!-- p. 33 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
-###### Tableau n° 7 : Évolution du schéma d’emplois de la MIES, en ETP
-
 <!-- tableau id=p033-t198 pages=33 -->
-Tableau n° 7 : Évolution du schéma d’emplois de la MIES, en ETP
+- **Titre** : Tableau n° 7 : Évolution du schéma d’emplois de la MIES, en ETP
 
 | Schéma d'emplois en ETP | Exécution 2019 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- |
@@ -725,9 +703,9 @@ Tableau n° 7 : Évolution du schéma d’emplois de la MIES, en ETP
 | dont sorties pour retraite | 18 446 | 19 822 | 21 437 | 21 009 |
 | Entrées | 51 733 | 53 341 | 54 481 | 52 883 |
 | Variation des ETP (entrées moins sorties) | - 3 866 | 2 988 | - 80 | - 4 059 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Le schéma d’emplois réalisé s’établit à - 4 059 ETP, dont - 3 987 pour les programmes du ministère de l’éducation nationale et - 72 pour le programme du ministère de l’agriculture et de l’alimentation.
 
@@ -762,10 +740,8 @@ En conséquence, confronté à de nombreux défis (réduction des effectifs d’
 
 En 2021, le montant des crédits de titre 2 consommés, sur le périmètre de la mission « enseignement scolaire » a été de 69,934 milliards d’euros, inférieur au montant des crédits de ce titre (70,130 Md€) prévus en loi de finances initiale. Un tel résultat inédit s’inscrit dans un processus de meilleur suivi de la dépense salariale et de réduction régulière de l’abondement inscrit en loi de finances rectificative28.
 
-###### Tableau n° 9 : Prévision et consommation des crédits T2, en M€
-
 <!-- tableau id=p036-t292 pages=36 -->
-Tableau n° 9 : Prévision et consommation des crédits T2, en M€
+- **Titre** : Tableau n° 9 : Prévision et consommation des crédits T2, en M€
 
 |  | P 140 | P 141 | P 230 | P 139 | P 214 | S / total MENJS | P 143 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,35 +757,31 @@ Tableau n° 9 : Prévision et consommation des crédits T2, en M€
 | Taux d'exécution T2 | 99,7% | 99,6% | 99,5% | 99,9% | 98,3% | 99,6% | 97,2% | 99,6% |
 | Taux d'exécution CA S | 99,5% | 99,4% | 98,6% | 102,4% | 95,8% | 99,3% | 96,4% | 99,3% |
 | Taux d'exécution T2 hors CAS | 99,8% | 99,8% | 99,8% | 99,9% | 99,3% | 99,8% | 97,5% | 99,8% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Le niveau d’exécution des crédits de T2 au regard des crédits disponibles s’établit à 99,6 %. Ce taux est légèrement inférieur à celui constaté en 2020 (99,75 %). Au regard de la LFI 2021, le montant des crédits non consommés de la mission est de 196,6 M€ dont 174,5 M€ sur le seul périmètre du ministère de l’éducation nationale, de la jeunesse et des sports.
 
-###### Tableau n° 10 : Évolution des crédits T2 de la mission, en Md€
-
 <!-- tableau id=p036-t599 pages=36 -->
-Tableau n° 10 : Évolution des crédits T2 de la mission, en Md€
+- **Titre** : Tableau n° 10 : Évolution des crédits T2 de la mission, en Md€
 
 |  | exécution 2019 | exécution 2020 | Evol. 19/20 | Evol. en % | exécution 2021 | Evol. 21/20 | Evol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | 67,64 | 68,55 | 0,91 | 1,3% | 69,93 | 1,38 | 2,0% |
 | T2 hors CAS pensions | 47,28 | 47,86 | 0,58 | 1,2% | 49,04 | 1,18 | 2,5% |
 | CAS pensions | 20,36 | 20,69 | 0,33 | 1,6% | 20,89 | 0,20 | 1,0% |
-<!-- /tableau -->
 
-Source : ministères 28 12,03 M€ en 2020, 128,34 M€ en 2019 et 203,32 M€ en 2018.
+- **Source** : ministères 28 12,03 M€ en 2020, 128,34 M€ en 2019 et 203,32 M€ en 2018.
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 37 -->
 
 En 2021, la masse salariale exécutée a augmenté de 1,38 Md€, soit + 2 % contre 0,91 Md€ en 2020 (+ 1,35 %)29. À périmètre constant, l’évolution aurait été de 1,74 %.
 
-###### Tableau n° 11 : Évolution des emplois et de la masse salariale
-
 <!-- tableau id=p037-t243 pages=37 -->
-Tableau n° 11 : Évolution des emplois et de la masse salariale
+- **Titre** : Tableau n° 11 : Évolution des emplois et de la masse salariale
 
 |  | Emplois en ETPT › 2020 | Emplois en ETPT › 2021 | Emplois en ETPT › Evol. en ETPT | Emplois en ETPT › Evol. En % | Masse salariale (crédits T2 hors CAS pensions) › 2020 | Masse salariale (crédits T2 hors CAS pensions) › 2021 | Masse salariale (crédits T2 hors CAS pensions) › Evol. en M€ | Masse salariale (crédits T2 hors CAS pensions) › Evol. En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -821,18 +793,16 @@ Tableau n° 11 : Évolution des emplois et de la masse salariale
 | S/total MENJS | 1 008 663 | 1 011 099 | 0 | 0,0% | 47 149,17 | 48 318,37 | 1 169,20 | 2,5% |
 | P 143 | 15 303 | 15 263 | -40 | -0,3% | 710,41 | 724,89 | 14,49 | 2,0% |
 | Total MIES | 1 023 966 | 1 026 362 | -40 | 0,0% | 47 859,58 | 49 043,26 | 1 183,69 | 2,5% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 L’évolution de la masse salariale est supérieure à celle des emplois consommés, qui sont demeurés stables. Ce différentiel illustre une augmentation du niveau de rémunération de l’emploi moyen.
 
 L’augmentation de la masse salariale peut être décomposée en deux facteurs : les mesures catégorielles pérennes d’une part, en particulier de revalorisation des traitements des enseignants, et l’impact des mouvements structurels, en particulier le glissement vieillesse technicité (GVT), d’autre part. En 2021, contrairement aux années précédentes, les mouvements structurels ont eu un impact inférieur aux diverses mesures catégorielles.
 
-###### Tableau n° 12 : Les différentes composantes de l’évolution de la masse salariale au MENJS (en M€)
-
 <!-- tableau id=p037-t538 pages=37 -->
-Tableau n° 12 :  Les différentes composantes de l’évolution de la masse salariale au MENJS (en M€)
+- **Titre** : Tableau n° 12 :  Les différentes composantes de l’évolution de la masse salariale au MENJS (en M€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -844,9 +814,9 @@ Tableau n° 12 :  Les différentes composantes de l’évolution de la masse sal
 |  | GVT positif (mesures individuelles) | 644,39 |
 |  | Mesures diverses | 447,98 |
 |  | Exécution 2021 | 48 318,4 |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 [^29]: 29 La progression avait été de 1,11 Md€ en 2019 (+ 1,66 %), de 1,36 Md€ (+ 2,1 %) en 2018 et de 2,67 Md€ (+ 4,3 % en 2017).
 
@@ -877,7 +847,7 @@ La prime d’attractivité
 La prime d’attractivité35 a été versée à compter du mois de mai 2021 aux enseignants en début de carrière et qui ont jusqu’à quinze ans d’ancienneté (portés à vingt-deux ans en 2022), pour un montant compris entre 41 et 116 euros par mois selon les échelons36. Les conseillers principaux d’éducation, les psychologues de l’éducation nationale et les contractuels sont également concernés. L’ambition selon laquelle « aucun professeur ne gagne moins de 2 000 euros par mois » ne pourra être atteinte avant plusieurs années.
 
 <!-- tableau id=p039-t328 pages=39 -->
-Prime d’attractivité en fonction de l’échelon pour les fonctionnaires
+- **Titre** : Prime d’attractivité en fonction de l’échelon pour les fonctionnaires
 
 | Échelon | Montant annuel brut |
 | --- | --- |
@@ -887,9 +857,9 @@ Prime d’attractivité en fonction de l’échelon pour les fonctionnaires
 | › 4ème échelon | 900 € |
 | › 3ème échelon | 1 250 € |
 | › 2ème échelon | 1 400 € |
-<!-- /tableau -->
 
-Source : ministère de l’Éducation nationale, de la Jeunesse et des Sports
+- **Source** : ministère de l’Éducation nationale, de la Jeunesse et des Sports
+<!-- /tableau -->
 
 En 2021, la prime a concerné 31 % des enseignants titulaires et 96 % des contractuels, bénéficiant d’une hausse comprise entre 1 400 euros et 500 euros bruts annuels pour les titulaires et entre 400 et 800 euros pour les contractuels. Un professeur débutant gagne ainsi 100 euros nets de plus chaque mois. Un contractuel en début de carrière gagne 54 euros nets de plus chaque mois.
 
@@ -906,10 +876,8 @@ Les heures supplémentaires années (HSA) se distinguent des heures supplémenta
 
 Le coût total des heures supplémentaires en 2021 était de 1,173 milliard d’euros. Sur l’année 2021, dans l’enseignement public du second degré, 581 560 HSA ont été effectuées. Entre 2017 et 2021, le volume a augmenté de 56 091 HSA, ce qui correspond à 3 116 ETP de professeurs certifiés pour le seul enseignement public du second degré.
 
-###### Tableau n° 13 : Les heures supplémentaires dans l’enseignement public du second degré
-
 <!-- tableau id=p040-t395 pages=40 -->
-Tableau n° 13 : Les heures supplémentaires dans l’enseignement public du second degré
+- **Titre** : Tableau n° 13 : Les heures supplémentaires dans l’enseignement public du second degré
 
 | Heur es | 2017 › Dépenses en M€ (hors charges) | 2017 › Évaluation des contingents | 2018 › Dépenses en M€ (hors charges) | 2018 › Évaluation des contingents | 2019 › Dépenses en M€ (hors charges) | 2019 › Évaluation des contingents | 2020 › Dépenses en M€ (hors charges) | 2020 › Évaluation des contingents | 2021 › Dépenses en M€ (hors charges) | 2021 › Évaluation des contingents | 21/17 › Évol. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -918,9 +886,9 @@ Tableau n° 13 : Les heures supplémentaires dans l’enseignement public du sec
 | HI | 72,59 | 1 249 767 | 77,20 | 1 279 089 | 76,83 | 1 269 598 | 57,53 | 926 259 | 74,70 | 1 204 032 | - 3,7 % |
 | Autre s | 18,30 | 725 755 | 8,63 | 327 915 | 8,50 | 320 689 | 6,57 | 248 746 | 8,20 | 308 056 | - 57,6 % |
 | Total | 1 063,42 | NS | 1 104,91 | NS | 1 141,15 | NS | 1 108,52 | NS | 1 173,99 | NS |  |
-<!-- /tableau -->
 
-Source : MENJS.
+- **Source** : MENJS.
+<!-- /tableau -->
 
 Par rapport à 2017, seules les HSA présentent une hausse de leur consommation (+ 10,7 %), tandis que les HSE, les heures d’interrogation (HI) et les autres heures supplémentaires restent en baisse (respectivement - 2,7 %, - 3,7 % et - 57,5 %).
 
@@ -952,10 +920,8 @@ En 2021, le nombre total d’élèves dans le second degré public comme le nomb
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Les moyens d’enseignement du second degré entre 2017 et 2021
-
 <!-- tableau id=p042-t200 pages=42 -->
-Tableau n° 14 : Les moyens d’enseignement du second degré entre 2017 et 2021
+- **Titre** : Tableau n° 14 : Les moyens d’enseignement du second degré entre 2017 et 2021
 
 | Programme 141 | 2017 | 2018 | 2019 | 2020 | 2021 | 2021/ 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -963,9 +929,9 @@ Tableau n° 14 : Les moyens d’enseignement du second degré entre 2017 et 2021
 | HSA dépenses en euros (en milliers, hors charges) | 737 371,2 | 763 903,9 | 792 386 | 824 964,9 | 845 119 | \+ 14,6 % |
 | Effectifs 2nd degré public (en milliers) | 4 437 | 4 446,5 | 4 468,5 | 4 473,6 | 4 463,4 | \+ 0,6 % |
 | Emplois en ETPT | 451 893 | 453 966 | 453 822 | 450 251 | 449 322 | - 0,6 % |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 Ces dernières années, la croissance des heures supplémentaires est également liée au déploiement de dispositifs mobilisant de nombreuses heures supplémentaires. C’est notamment le cas des « vacances apprenantes », mais également des stages de réussite et de « devoirs faits », dont le financement est imputé sur les programmes 230 et 139. En 2020, le coût de ce seul dispositif sur le titre 2 s’élevait à 58,5 M€, dont 52,8 M€ en HSE et 5,7 M€ en vacation.
 
@@ -986,10 +952,8 @@ Quatre ans après son introduction, le coût de ce dispositif aura dépassé le 
 
 Pour la Cour, la nécessité de contrepartie peut et doit être mieux prise en compte dans la politique salariale du MENJS. À ce titre, les mesures sur le métier d’enseignant projetées à la suite du Grenelle de l’éducation constituent une occasion que le ministère doit saisir².
 
-###### Tableau n° 15 : Part du dispositif PPCR au sein des mesures catégorielles
-
 <!-- tableau id=p043-t300 pages=43 -->
-Tableau n° 15 :  Part du dispositif PPCR au sein des mesures catégorielles
+- **Titre** : Tableau n° 15 :  Part du dispositif PPCR au sein des mesures catégorielles
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | Cumul |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -997,9 +961,9 @@ Tableau n° 15 :  Part du dispositif PPCR au sein des mesures catégorielles
 | Autres mesures catégorielles | 254,9 | 40,4 | 81,3 | 88,9 |  |  |
 | Total | 730,4 | 124,0 | 226,3 | 393,5 |  |  |
 | PPCR/Total | 65,1 % | 67,4 % | 64,1 % | 77,4 % |  | xx % |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 #### C - Les dépenses hors titre 2
 
@@ -1007,10 +971,8 @@ Source : MENJS
 
 Les crédits de titre 3 ouverts en LFI 2021 se sont élevés à 820 M€ en AE et 744 M€ en CP en recul de 103 M€ en AE et 50 M€ en CP par rapport à la LFI 2020.
 
-###### Tableau n° 16 : Les dépenses de fonctionnement, CP en M€
-
 <!-- tableau id=p043-t555 pages=43 -->
-Tableau n° 16 : Les dépenses de fonctionnement, CP en M€
+- **Titre** : Tableau n° 16 : Les dépenses de fonctionnement, CP en M€
 
 |  | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- |
@@ -1022,9 +984,9 @@ Tableau n° 16 : Les dépenses de fonctionnement, CP en M€
 | S/total MENJS | 680,57 | 640,27 | 736,76 | 884,82 |
 | P143 | 13,53 | 4,99 | 7,28 | 8,63 |
 | Total mission | 694,10 | 645,26 | 744,04 | 893,45 |
-<!-- /tableau -->
 
-Source : NEB 2020 et Chorus pour 2021
+- **Source** : NEB 2020 et Chorus pour 2021
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
@@ -1054,19 +1016,17 @@ En 2021, les dépenses d’intervention se sont élevées à 4 931,87 M€, dont
 
 Elles se répartissent entre dépenses dites « de guichet » et dépenses discrétionnaires.
 
-###### Tableau n° 17 : Les dépenses d’intervention par catégories, en M€
-
 <!-- tableau id=p045-t478 pages=45 -->
-Tableau n° 17 : Les dépenses d’intervention par catégories, en M€
+- **Titre** : Tableau n° 17 : Les dépenses d’intervention par catégories, en M€
 
 |  | MENJS | P143 | Total |
 | --- | --- | --- | --- |
 | dépenses de guichet | 1 557,06 | 503,49 | 2 060,54 |
 | dépenses discrétionnaires | 2 858,92 | 12,41 | 2 871,33 |
 | Total | 4 415,97 | 515,89 | 4 931,87 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 a) Les dépenses de guichet
 
@@ -1119,10 +1079,8 @@ Le principal poste de dépense demeure la rémunération des assistants d’édu
 
 Les crédits versés aux EPLE permettent de rémunérer les AED et les AESH employés en CDD par les établissements, ainsi que les contrats aidés en outre-mer et les volontaires en service civique.
 
-###### Tableau n° 18 : Répartition des personnels du MENJS rémunérés hors titre 2
-
 <!-- tableau id=p048-t459 pages=48 -->
-Tableau n° 18 : Répartition des personnels du MENJS rémunérés hors titre 2
+- **Titre** : Tableau n° 18 : Répartition des personnels du MENJS rémunérés hors titre 2
 
 |  | 2020 › Effectifs | 2020 › Crédits, en M€ | 2021 › Effectifs | 2021 › Crédits, en M€ |
 | --- | --- | --- | --- | --- |
@@ -1131,9 +1089,9 @@ Tableau n° 18 : Répartition des personnels du MENJS rémunérés hors titre 2
 | Total | 81 345 | 863,6 | 90 968 | 2 529,6 |
 | Contrats aidés46 | 1 596 | 12,5 | 793 | 12,0 |
 | Volontaires en service civique | 15 538 | 10,9 | 16 920 | 13,4 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Après avoir connu une baisse en 2020, le nombre d’AED a augmenté de 3 525 ETPT en 2021 et atteint son niveau le plus élevé depuis 2017 (+ 4 542 ETPT en 5 ans). Cette croissance s’explique par la possibilité offerte aux établissements d’enseignement par la loi Pour une École de la confiance de recruter des assistants d’éducation pour exercer au sein des établissements ou écoles des fonctions d’enseignement ou d’éducation intégrées à leurs parcours de préprofessionnalisation. Ce parcours de préprofessionnalisation de trois ans a pris effet à la rentrée scolaire 2019, avec 1 181 étudiants recrutés en L2. Le dispositif est monté en puissance avec 1 884 nouveaux recrutements à la rentrée 2020 et 3 000 autres à la rentrée 2021. L’objectif du ministère est d’atteindre 7 884 AED en préprofessionnalisation à la rentrée scolaire 2022, soit 4 273 ETPT. Enfin, la loi n° 2022-299 du 2 mars 2022 permet désormais aux AED de bénéficier d’un CDI après six ans de fonctions47. En pareille hypothèse, le ministère a fait le choix de transférer leur rémunération sur le titre 2.
 
@@ -1153,10 +1111,8 @@ Les AESH recrutés par les établissements relevant du MENJS sont depuis 2019 r�
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 19 : Répartition des AESH du MENJS selon leur contrat, en ETPT
-
 <!-- tableau id=p050-t200 pages=50 -->
-Tableau n° 19 : Répartition des AESH du MENJS selon leur contrat, en ETPT
+- **Titre** : Tableau n° 19 : Répartition des AESH du MENJS selon leur contrat, en ETPT
 
 |  | 2020 | 2021 | Évolution |
 | --- | --- | --- | --- |
@@ -1165,9 +1121,9 @@ Tableau n° 19 : Répartition des AESH du MENJS selon leur contrat, en ETPT
 | dont CDI | 12 479 | 13 222 | \+ 743 |
 | AESH HT2 (CDD) | 32 341 | 38 439 | \+ 6 098 |
 | Total | 67 988 | 73 705 | 5 717 |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 Pour l’assistance éducative, les établissements d’enseignement agricole ont disposé d’un nombre d’AED équivalent à 1 311 ETPT (+ 63 ETPT par rapport à 2020) pour un montant de 35,4 M€, en hausse de 1,5 % par rapport à 2020 (+ 0,5 M€). La hausse des crédits est de 18,9 % entre 2017 et 2021. Le nombre d’AED prévu initialement a été revu à la hausse en fin d’exercice afin de compenser les besoins supplémentaires en personnel de surveillance engendrés par la crise sanitaire, notamment en termes de suivi des opérations de vaccination. Cette dépense supplémentaire représente 60 ETPT.
 
@@ -1188,18 +1144,16 @@ Le dépenses d’investissement relèvent presque exclusivement du programme 214
 
 Les dépenses d’investissement sont en hausse de 16,6 % par rapport à 2020. Les crédits consommés en 2021 s’élèvent sur l’ensemble de la mission à 153 M€ en AE et 131,7 M€ en CP, contre 113 M€ en AE et CP en 2020. On constate, comme lors des exercices précédents, une consommation de CP supérieure aux crédits prévus en LFI. Cet écart résulte de la budgétisation en titre 3 (fonctionnement) des dépenses informatiques, incluant les grands projets informatiques, et de leur exécution en partie sur le titre 5 (investissement)52. Cette pratique récurrente rend difficile le suivi de l’exécution des crédits ouverts en LFI. Il serait nécessaire de procéder à une répartition budgétaire plus cohérente.
 
-###### Tableau n° 20 : Les dépenses d’investissement, en M€
-
 <!-- tableau id=p051-t481 pages=51 -->
-Tableau n° 20 : Les dépenses d’investissement, en M€
+- **Titre** : Tableau n° 20 : Les dépenses d’investissement, en M€
 
 |  | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- |
 | AE | 177,49 | 112,52 | 158,66 | 153,00 |
 | CP | 62,86 | 113,02 | 102,83 | 131,70 |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 L’immobilier représente le premier poste de dépense (60 % des CP consommés) : 44,4 M€ pour les constructions scolaires outre-mer ; 4,8 M€ pour les établissements scolaires à la charge de l’État et 29,5 M€ pour les dépenses du propriétaire. Bien qu’en progression par rapport à 2020, le taux d’exécution en AE reste assez faible sur le périmètre des constructions scolaires (63,7 %). Cet écart correspond à la part de crédits affectés et non consommés à l’issu de l’exercice pour les opérations constructions scolaires du second degré à Mayotte financées dans le cadre du contrat de convergence pour la période 2019-2022. La consommation d’AE en 2021 s’élève à 82,23 M€ (hors établissements à la charge de l’État).
 
@@ -1292,10 +1246,8 @@ Si l’évolution en cours permet de disposer au total de moyens d’enseignemen
 
 Plusieurs facteurs influencent le coût élevé de l'enseignement secondaire en France par rapport à la moyenne de l'OCDE.
 
-###### Tableau n° 21 : La dépense intérieure d’éducation, en euros
-
 <!-- tableau id=p056-t442 pages=56 -->
-Tableau n° 21 : La dépense intérieure d’éducation, en euros
+- **Titre** : Tableau n° 21 : La dépense intérieure d’éducation, en euros
 
 |  |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020p |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1307,9 +1259,9 @@ Tableau n° 21 : La dépense intérieure d’éducation, en euros
 |  | dont Second cycle général et technologique | 11 970 | 11 910 | 11 860 | 11 640 | 11 560 | 11 500 | 11 560 | 11 660 | 11 140 |
 |  | dont Second cycle professionnel | 12 980 | 13 010 | 12 980 | 13 000 | 12 970 | 13 140 | 13 070 | 13 110 | 12 680 |
 | dont Apprentissage |  | 6 780 | 7 330 | 7 490 | 7 780 | 7 840 | 7 840 | 7 730 | 7 500 | 7 070 |
-<!-- /tableau -->
 
-Source : DEPP-MENJS-MESRI, Compte de l'éducation.
+- **Source** : DEPP-MENJS-MESRI, Compte de l'éducation.
+<!-- /tableau -->
 
 [^59]: 59 À quoi s’ajoute depuis septembre 2019, l’entrée en vigueur de l’engagement de ne fermer aucune école en milieu rural sans l'accord du maire.
 
@@ -1322,10 +1274,8 @@ L'une des raisons tient au coût salarial des professeurs qui sont mieux payés 
 
 Dans sa note d’information n° 21-20 de mai 2021, la Direction de l’évaluation, de la prospective et de la performance (DEPP) a ramené le nombre total des HSE réalisées sur l’année entière à un nombre par semaine, en considérant qu’une année scolaire normale compte 36 semaines de cours.
 
-###### Tableau n° 22 : Les HSA et les HSE des enseignants sur l'année scolaire 2019-2020
-
 <!-- tableau id=p057-t436 pages=57 -->
-Tableau n° 22 : Les HSA et les HSE des enseignants sur l'année scolaire 2019-2020
+- **Titre** : Tableau n° 22 : Les HSA et les HSE des enseignants sur l'année scolaire 2019-2020
 
 |  | Font des heures supplémentaires | Cumulent HSA et HSE | Nombre moyen d'HSA par semaine de cours | Nombre moyen d'HS par semaine de cours | Part des HSE dans les HS |
 | --- | --- | --- | --- | --- | --- |
@@ -1337,9 +1287,9 @@ Tableau n° 22 : Les HSA et les HSE des enseignants sur l'année scolaire 2019-2
 | Autres titulaires | 66,1% | 20,5% | 0,63 | 0,91 | 30,8% |
 | Enseignants non-titulaires | 73,6% | 24,6% | 1,22 | 1,45 | 15,9% |
 | Total | 83,5% | 40,4% | 1,57 | 1,88 | 16,5% |
-<!-- /tableau -->
 
-Lecture : Sur l'année scolaire 2019-2020, 83,5 % des enseignants ont fait au moins une heure supplémentaire et 40,4 % des enseignants ont cumulé HSA et HSE. En moyenne, ils ont réalisé 1,88 HS (dont 1,57 HSA). Les HSE représentent 16,5 % du total des HS Champ : France métropolitaine + DOM - Public et privé sous contrat. Source : DEPP-MENJS : Bases Relais / Note d'information, n°21.20 © DEPP
+- **Lecture** : Sur l'année scolaire 2019-2020, 83,5 % des enseignants ont fait au moins une heure supplémentaire et 40,4 % des enseignants ont cumulé HSA et HSE. En moyenne, ils ont réalisé 1,88 HS (dont 1,57 HSA). Les HSE représentent 16,5 % du total des HS Champ : France métropolitaine + DOM - Public et privé sous contrat. Source : DEPP-MENJS : Bases Relais / Note d'information, n°21.20 © DEPP
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1348,10 +1298,8 @@ En ajoutant ce nombre à celui de HSA réalisées par semaine, la DEPP constate 
 
 Le montant des heures supplémentaires étant assis sur le traitement indiciaire brut des intéressés, plus celui-ci est élevé, plus les heures supplémentaires perçues sont importantes, d'autre part, les maximums de service des enseignants agrégés étant inférieurs à ceux des certifiés (15 heures contre 18 heures), le seuil de déclenchement des heures supplémentaires est logiquement plus élevé pour ces derniers.
 
-###### Tableau n° 23 : Montant moyen des HSA par regroupement de grades et par sexe à la rentrée 2020, en euros
-
 <!-- tableau id=p058-t383 pages=58 -->
-Tableau n° 23 : Montant moyen des HSA par regroupement de grades et par sexe à la rentrée 2020, en euros
+- **Titre** : Tableau n° 23 : Montant moyen des HSA par regroupement de grades et par sexe à la rentrée 2020, en euros
 
 | Grades | Montant moyen annuel d'une HSA | Montant moyen pour une femme bénéficiant de HSA | Montant moyen pour un homme bénéficiant de HSA |
 | --- | --- | --- | --- |
@@ -1362,9 +1310,9 @@ Tableau n° 23 : Montant moyen des HSA par regroupement de grades et par sexe à
 | Autres titulaires (3) | 1 103 | 1 788 | 1 921 |
 | Enseignants non-titulaires | 1 083 | 2 293 | 2 644 |
 | Total | 1 410 | 2 915 | 3 578 |
-<!-- /tableau -->
 
-Lecture : À la rentrée 2020, la rémunération annuelle moyenne pour les HSA effectuées pour les professeurs agrégés hommes en bénéficiant est de 6 082 € contre 4 766 € pour les femmes en bénéficiant soit 28 % en plus pour les hommes contre 29 % en plus en 2019 et 32 % en plus en 2018. 1. Y compris certifiés et professeurs de lycée professionnel bi-admissibles 2. Y compris professeurs d'EPS bi-admissibles 3. Quasi-exclusivement des enseignants des corps du premier degré Champ : France métropolitaine + DOM - Public et privé sous contrat. Source : DEPP-MENJS : Bases Relais / Réf. : Note d'information, n°21.20 © DEPP
+- **Lecture** : À la rentrée 2020, la rémunération annuelle moyenne pour les HSA effectuées pour les professeurs agrégés hommes en bénéficiant est de 6 082 € contre 4 766 € pour les femmes en bénéficiant soit 28 % en plus pour les hommes contre 29 % en plus en 2019 et 32 % en plus en 2018. 1. Y compris certifiés et professeurs de lycée professionnel bi-admissibles 2. Y compris professeurs d'EPS bi-admissibles 3. Quasi-exclusivement des enseignants des corps du premier degré Champ : France métropolitaine + DOM - Public et privé sous contrat. Source : DEPP-MENJS : Bases Relais / Réf. : Note d'information, n°21.20 © DEPP
+<!-- /tableau -->
 
 Enfin, le décret n° 2021-1326 du 12 octobre 2021 relatif aux heures supplémentaires effectuées par les personnels enseignants titulaires du second degré autorisés à travailler à temps partiel élargit le périmètre des enseignants éligibles aux HSA en rendant compatible, à compter du
 
@@ -1500,10 +1448,8 @@ Plusieurs mesures prolongent par ailleurs des actions initiées dans le cadre de
 
 (50 M€) pour des collégiens ou des lycéens, prolonge de même les financements d’internats des PIA 1 et 2. Sa mise en œuvre, comme pour l’ensemble des mesures du plan de relance relatives au bâtiment, rencontre des difficultés dues à une moindre disponibilité des entreprises de ce secteur et à une pénurie de certaines matières premières.
 
-###### Tableau n° 24 : Consommation des crédits du plan de relance en 202166 (pour le MENJS)
-
 <!-- tableau id=p066-t274 pages=66 -->
-Tableau n° 24 : Consommation des crédits du plan de relance en 202166 (pour le MENJS)
+- **Titre** : Tableau n° 24 : Consommation des crédits du plan de relance en 202166 (pour le MENJS)
 
 | Intitulé de la mesure | Echéance PNRR | Modalités de Déploiement | Circuit budgétaire | Consommation des crédits › Montant Total › AE et CP | Consommation des crédits › Total ouvert 2021 › AE | Consommation des crédits › Total ouvert 2021 › CP | Consommation des crédits › Total consommé s 2021 › AE | Consommation des crédits › Total consommé s 2021 › CP | Consommation des crédits › Taux de consommation des crédits 2021 › % AE | Consommation des crédits › Taux de consommation des crédits 2021 › % CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,9 +1458,9 @@ Tableau n° 24 : Consommation des crédits du plan de relance en 202166 (pour le
 | Poursuite d'études pour les néo-bacheliers | 2021 | Masse salariale | Transfert 139 et P.141 | 92 | 92 | 39 | 28,9 | 29 | 31,4% | 74,1% |
 | Transformation Numérique de l'Etat et des territoires : Continuité pédagogique - établissements, enseignants et élèves | 2022 | AAP | Délégation | 131 | 141 | 111 | 97,6 | 11 | 69,3% | 10,2% |
 | Transformation Numérique de l'Etat et des territoires : Continuité administrative - nouveaux services applicatifs | 2026 | Commande publique | Délégation | 35 | 28,6 | 11,1 | 23,9 | 15 | 83,6% | 136,9% |
-<!-- /tableau -->
 
-Source : MENJS. Pour la mesure « Transformation Numérique de l'État et des territoires : Continuité pédagogique - établissements, enseignants et élèves », transfert de 9,7 M€ en faveur de l'AAP SNEE. Pour la mesure « Transformation Numérique de l'État et des territoires : Continuité administrative - nouveaux services applicatifs », transfert sortant de 6,4 M€ pour constituer le stock stratégique DINUM.
+- **Source** : MENJS. Pour la mesure « Transformation Numérique de l'État et des territoires : Continuité pédagogique - établissements, enseignants et élèves », transfert de 9,7 M€ en faveur de l'AAP SNEE. Pour la mesure « Transformation Numérique de l'État et des territoires : Continuité administrative - nouveaux services applicatifs », transfert sortant de 6,4 M€ pour constituer le stock stratégique DINUM.
+<!-- /tableau -->
 
 [^66]: 66 Certaines dépenses, comme par exemple la poursuite d’étude des néo bacheliers, ont débuté en 2020.
 
@@ -1562,10 +1508,8 @@ Sur une période plus resserrée (2019-2021), la tendance est contrastée, avec 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-###### Tableau n° 25 : Dépenses fiscales depuis 2019, en M€
-
 <!-- tableau id=p070-t188 pages=70 -->
-Tableau n° 25 : Dépenses fiscales depuis 2019, en M€
+- **Titre** : Tableau n° 25 : Dépenses fiscales depuis 2019, en M€
 
 |  | Dépenses fiscales contribuant au programme › de manière principale › 2019 | Dépenses fiscales contribuant au programme › de manière principale › 2020 | Dépenses fiscales contribuant au programme › de manière principale › 2021 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2019 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2020 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1576,9 +1520,9 @@ Tableau n° 25 : Dépenses fiscales depuis 2019, en M€
 | › 110215 - Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire * | 170 | 204 | 210 |  |  |  |
 | › 730207 - Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du 1er et 2nd degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  | 423 | 385 | 425 |
 | Total | 170 | 204 | 210 | 1 313 | 1 265 | 1 315 |
-<!-- /tableau -->
 
-Source : réponses du MENJS. Exécutions 2019, 2020 et prévision 2021 figurant dans le tome 2 de l’annexe « Voies et Moyens » aux PLF 2020 et 2021. Les données d’exécution 2021 ne peuvent être fournies à ce stade. * La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire, Le montant rattaché à chaque programme n'est pas connu.
+- **Source** : réponses du MENJS. Exécutions 2019, 2020 et prévision 2021 figurant dans le tome 2 de l’annexe « Voies et Moyens » aux PLF 2020 et 2021. Les données d’exécution 2021 ne peuvent être fournies à ce stade. * La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire, Le montant rattaché à chaque programme n'est pas connu.
+<!-- /tableau -->
 
 Ces dépenses restent cependant peu ciblées envers les familles en difficulté financière et sont insuffisamment évaluées. Par exemple, l’exonération des salaires des apprentis ne concerne que ceux dont le foyer fiscal est imposable. Il en est de même pour la réduction d’impôts pour frais de scolarité dans le secondaire. Pour l’exonération concernant les salaires des étudiants, si le comité d’évaluation des dépenses fiscales et des niches sociales l’a jugé pertinente au regard de l’objectif poursuivi, il a jugé que l’absence de données sur les bénéficiaires ne permet pas d’en apprécier l’impact. De même, l’évaluation de l’impact du taux réduit de TVA sur la restauration collective est délicate.
 
@@ -1610,10 +1554,8 @@ Les ressources allouées aux opérateurs atteindraient 156,09 M€ en 2021, soit
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-###### Tableau n° 26 : Mission enseignement scolaire - subventions pour charges de service public et dotations en fonds propres
-
 <!-- tableau id=p072-t200 pages=72 -->
-Tableau n° 26 : Mission enseignement scolaire - subventions pour charges de service public et dotations en fonds propres
+- **Titre** : Tableau n° 26 : Mission enseignement scolaire - subventions pour charges de service public et dotations en fonds propres
 
 |  | LFI 2020 | Exécution 2020 | LFI 2020 format 2021 | Exécution 2020 format 2021 | LFI 2021 | Prévision d'exécution 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1623,9 +1565,9 @@ Tableau n° 26 : Mission enseignement scolaire - subventions pour charges de ser
 | ONISEP | 27,55 | 27,61 | 27,55 | 27,61 | 24,55 | 24,66 |
 | Réseau Canopé | 87,08 | 87,84 | 87,08 | 87,84 | 85,88 | 85,78 |
 | Total crédits budgétaires | 150,13 | 154,23 | 150,13 | 154,23 | 150,46 | 156,09 |
-<!-- /tableau -->
 
-Source : réponses du MENJS
+- **Source** : réponses du MENJS
+<!-- /tableau -->
 
 C’est principalement l’abondement de la subvention pour charges de service public (SCSP) (6,1 M€) du CNED qui explique cette hausse, dont 4,4 M€ pour le dispositif de continuité pédagogique « Ma classe à la maison » durant la crise sanitaire, ainsi que pour l’offre Program’cours destinée à assurer la continuité pédagogique des enseignements lors d’absence de courte durée des enseignants et 1,1 M€ pour mettre en place divers dispositifs71.
 
@@ -1644,10 +1586,8 @@ Le nombre d’emplois sous plafond des opérateurs inscrits au programme 214 att
 
 Il serait en diminution par rapport à la prévision en LFI 2021 de 283 ETPT, en raison de vacances de postes non pourvus et de gels d’emplois.
 
-###### Tableau n° 27 : Emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
-
 <!-- tableau id=p073-t310 pages=73 -->
-Tableau n° 27 : Emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
+- **Titre** : Tableau n° 27 : Emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
 
 |  | LFI 2020 | Exécution 2020 | LFI 2020 format 2021 | Exécution 2020 format 2021 | LFI 2021 | Prévision d'exécution 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1657,9 +1597,9 @@ Tableau n° 27 : Emplois sous plafond législatif, opérateurs de l’enseigneme
 | ONISEP | 434 | 401 | 434 | 401 | 379 | 337 |
 | Réseau Canopé | 1 378 | 1 255 | 1 378 | 1 255 | 1 333 | 1 205 |
 | Total emplois sous plafond | 3 183 | 2 888 | 3 183 | 2 888 | 3 048 | 2 765 |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 La plupart des opérateurs ont contribué à cet effort : l’ONISEP (55 ETPT)72, Réseau Canopé (45 ETPT)73 et le CNED (40 ETPT)74. Seul Fei a vu ses ETPT augmenter (+ 5), afin de venir en appui du développement de l’activité du département évaluation et certification (notamment, la préparation du test d’anglais pour les collégiens).
 
@@ -1670,19 +1610,17 @@ La comparaison est rendue plus difficile, en intégrant les emplois hors plafond
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Tableau n° 28 : Emplois des opérateurs, en ETPT
-
 <!-- tableau id=p074-t231 pages=74 -->
-Tableau n° 28 : Emplois des opérateurs, en ETPT
+- **Titre** : Tableau n° 28 : Emplois des opérateurs, en ETPT
 
 |  | 2019 | 2020 | 2021 | variation 2021-2019 | variation % |
 | --- | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 3 031 | 2 888 | 2 765 | -266 | -9% |
 | Emplois hors plafond | 42 | 43 | 56 | 14 | 33% |
 | Emplois rémunérés par l'État | 1 186 | 1 186 | * |  |  |
-<!-- /tableau -->
 
-Source : RAP et réponse du ministère
+- **Source** : RAP et réponse du ministère
+<!-- /tableau -->
 
 Pour autant, depuis 2016, le schéma d’emplois des opérateurs apparaît de plus en plus contraint.
 
@@ -1817,10 +1755,8 @@ L'action INEE compte aujourd’hui sept volets84 et une action transversale d'é
 <!-- p. 81 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 81 -->
 
-###### Tableau n° 29 : Volets de l’action INEE, en M€
-
 <!-- tableau id=p081-t186 pages=81 -->
-Tableau n° 29 : Volets de l’action INEE, en M€
+- **Titre** : Tableau n° 29 : Volets de l’action INEE, en M€
 
 |  | Objectif initial | Objectif post-redéploiements | Engagements |
 | --- | --- | --- | --- |
@@ -1839,10 +1775,8 @@ Tableau n° 29 : Volets de l’action INEE, en M€
 
 Les chiffres d’exécution 2021 (22 M€ en AE et 18,7 M€ en CP) figurent dans le tableau ci-après.
 
-###### Tableau n° 30 : Crédits versés en 2021 au titre des actions INEE, en euros (consommation au 17 décembre 2021), en euros
-
 <!-- tableau id=p081-t453 pages=81 -->
-Tableau n° 30 : Crédits versés en 2021 au titre des actions INEE, en euros (consommation au 17 décembre 2021), en euros
+- **Titre** : Tableau n° 30 : Crédits versés en 2021 au titre des actions INEE, en euros (consommation au 17 décembre 2021), en euros
 
 | Progr amme | Référentiel de programmation | AE 2021 | CP 2021 |
 | --- | --- | --- | --- |
@@ -1855,9 +1789,9 @@ Tableau n° 30 : Crédits versés en 2021 au titre des actions INEE, en euros (c
 | › | Bring Your Own Device (BYOD) | 279 105 | 198 925 |
 | › | Studios médias | 184 595 | 102 330 |
 | TOTAL |  | 21 983 754 | 18 663 633 |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 La mise en œuvre des projets financés par le PIA 2 est présentée en annexe n° 11.
 
@@ -2105,10 +2039,8 @@ Ces crédits doivent être augmentés d’une partie des crédits du Programme d
 <!-- p. 97 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 97 -->
 
-### Annexe n° 1 : : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p097-t246 pages=97 -->
-Annexe n° 1 : : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 : : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 | Titre de la publication | Date de la publication |
 | --- | --- |
@@ -2133,10 +2065,8 @@ Annexe n° 1 : : Liste des publications récentes de la Cour des comptes en lien
 
 98 COUR DES COMPTES
 
-### Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p098-t213 pages=98 -->
-Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2146,7 +2076,7 @@ Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution
 <!-- p. 99 -->
 
 <!-- tableau id=p099-t164 pages=99 -->
-MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 99
+- **Titre** : MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 99
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2157,7 +2087,7 @@ MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 99
 <!-- p. 100 -->
 
 <!-- tableau id=p100-t166 pages=100 -->
-100 COUR DES COMPTES
+- **Titre** : 100 COUR DES COMPTES
 
 |  | en matière de numérique, veiller à ce que les crédits ouverts pour la formation continue des enseignants soient pleinement utilisés. | crédits est soulignée régulièrement par le responsable de programme en cours de gestion. Globalement l’exécution 2021 se caractérise par une baisse par rapport à 2020 essentiellement portée par les frais de déplacement (-44 % dans le premier degré, -61 % dans le second degré) qui sont, pour la première fois, inférieurs aux frais d’organisation, dont la baisse est limitée (respectivement –7 % et -14 %). Ces éléments peuvent traduire une diminution des formations organisées en présentiel, mais pas une baisse du nombre de jours de formation. | constat de manière régulière depuis de nombreuses années, ce qui l’a conduit à formuler une recommandation lors de la NEB 2020. |  |
 | --- | --- | --- | --- | --- |
@@ -2168,7 +2098,7 @@ MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 99
 <!-- p. 101 -->
 
 <!-- tableau id=p101-t164 pages=101 -->
-MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 101
+- **Titre** : MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 101
 
 |  | bilans de santé obligatoires pour tous les élèves. | cours de déploiement en 2021, vise à améliorer à moyen terme l’exhaustivité des données et leur fiabilisation. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2192,10 +2122,8 @@ Par ailleurs, la recommandation concerne aussi d’autres indicateurs comme l’
 
 MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 103
 
-### Annexe n° 3 : : Gestion des crédits de la mission mis en réserve
-
 <!-- tableau id=p103-t213 pages=103 -->
-Annexe n° 3 : : Gestion des crédits de la mission mis en réserve
+- **Titre** : Annexe n° 3 : : Gestion des crédits de la mission mis en réserve
 
 | AE › Prog. | Titre 2 › Crédits LFI | Titre 2 › Réserve initiale | Titre 2 › Dégels | Titre 2 › Annulations de crédits gelés | Titre 2 › Réserve en fin de gestion | Autres titres › Crédits LFI | Autres titres › Réserve initiale | Autres titres › Surgels | Autres titres › Dégels | Autres titres › Annulations de crédits gelés | Autres titres › Réserve en fin de gestion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2224,17 +2152,15 @@ Annexe n° 3 : : Gestion des crédits de la mission mis en réserve
 | s/total MENJS | 69 156,65 | 345,78 | 345,78 | 0,00 | 0,00 | 5 264,68 | 95,54 | 103,76 | 110,24 | 89,06 | 0,00 |
 | P 143 | 973,99 | 4,87 | 4,87 |  | 0,00 | 509,62 | 5,65 |  | 3,42 | 2,23 | 0,00 |
 | Total MIES | 70 130,63 | 350,65 | 350,65 | 0,00 | 0,00 | 5 774,30 | 101,19 | 103,76 | 113,66 | 91,28 | 0,00 |
-<!-- /tableau -->
 
-Source : Ministères
+- **Source** : Ministères
+<!-- /tableau -->
 
 <!-- p. 105 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 105 -->
 
-### Annexe n° 4 : : Les décrets de transfert et de virement, en milliers d’euros
-
 <!-- tableau id=p105-t212 pages=105 -->
-Annexe n° 4 : : Les décrets de transfert et de virement, en milliers d’euros
+- **Titre** : Annexe n° 4 : : Les décrets de transfert et de virement, en milliers d’euros
 
 |  | Transferts entrants |  | Prog. |  | T2 | HT2 |  | ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2348,10 +2274,8 @@ Annexe n° 4 : : Les décrets de transfert et de virement, en milliers d’euros
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
 
-### Annexe n° 6 : : Ensemble des doublettes en terminale générale en 2021
-
 <!-- tableau id=p110-t213 pages=110-113 -->
-Annexe n° 6 : : Ensemble des doublettes en terminale générale en 2021
+- **Titre** : Annexe n° 6 : : Ensemble des doublettes en terminale générale en 2021
 
 | Doublettes | Nombre d'élèves | Part des élèves (%) | Nombre de filles |
 | --- | --- | --- | --- |
@@ -2509,10 +2433,8 @@ Note : L’enseignement biologie-écologie est réservée aux formations dispens
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
 
-### Annexe n° 7 : : Bilan de la crise sanitaire de la Mission Enseignement scolaire
-
 <!-- tableau id=p114-t213 pages=114 -->
-Annexe n° 7 : : Bilan de la crise sanitaire de la Mission Enseignement scolaire
+- **Titre** : Annexe n° 7 : : Bilan de la crise sanitaire de la Mission Enseignement scolaire
 
 | Intitulé de la dépense | Montant de CP 2021 (M€) |
 | --- | --- |
@@ -2568,10 +2490,8 @@ Source : MENJS
 
 ### Annexe n° 8 : : Données relatives aux dépenses fiscales
 
-###### Tableau n° 31 : Évolution des dépenses fiscales, de 2011 à 2021, en M€
-
 <!-- tableau id=p116-t224 pages=116 -->
-Tableau n° 31 : Évolution des dépenses fiscales, de 2011 à 2021, en M€
+- **Titre** : Tableau n° 31 : Évolution des dépenses fiscales, de 2011 à 2021, en M€
 
 | Nom du dispositif | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2592,10 +2512,8 @@ Tableau n° 31 : Évolution des dépenses fiscales, de 2011 à 2021, en M€
 
 ### Annexe n° 9 : : Données relatives aux opérateurs
 
-###### Tableau n° 32 : Versements de subventions pour charges de services SCSP, en euros
-
 <!-- tableau id=p117-t222 pages=117 -->
-Tableau n° 32 : Versements de subventions pour charges de services SCSP, en euros
+- **Titre** : Tableau n° 32 : Versements de subventions pour charges de services SCSP, en euros
 
 |  | Exécution 2020 | Exécution 2021 | écart € | écart % |
 | --- | --- | --- | --- | --- |
@@ -2605,14 +2523,12 @@ Tableau n° 32 : Versements de subventions pour charges de services SCSP, en eur
 | ONISEP | 27 610 729 | 24 660 243 | -2 950 486 | -10,69% |
 | Réseau Canopé | 87 837 133 | 85 779 427 | -2 057 706 | -0,0234 |
 | TOTAL | 154 230 729 | 156 089 781 | 1 859 052 | 1,21% |
+
+- **Source** : MENJS
 <!-- /tableau -->
 
-Source : MENJS
-
-###### Tableau n° 33 : : Emplois des opérateurs, en ETPT
-
 <!-- tableau id=p117-t383 pages=117 -->
-Tableau n° 33 : : Emplois des opérateurs, en ETPT
+- **Titre** : Tableau n° 33 : : Emplois des opérateurs, en ETPT
 
 |  |  | RAP 2019 | RAP 2020 | 2021 | variation 2021-2019 | variation % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2640,10 +2556,8 @@ Pour les exercices 2019 et 2020, les données sont issues des RAP, et pour l’e
 
 ### Annexe n° 10 : : Données relatives aux fonds de concours
 
-###### Tableau n° 34 : Fonds de concours, rattachements 2021, en AE et CP, en euros
-
 <!-- tableau id=p118-t224 pages=118 -->
-Tableau n° 34 :  Fonds de concours, rattachements 2021, en AE et CP, en euros
+- **Titre** : Tableau n° 34 :  Fonds de concours, rattachements 2021, en AE et CP, en euros
 
 | Code et libellé fonds | Rattachements 2021 › AE | Rattachements 2021 › CP |
 | --- | --- | --- |
@@ -2665,9 +2579,9 @@ Tableau n° 34 :  Fonds de concours, rattachements 2021, en AE et CP, en euros
 | 1-3-00883 Participations diverses aux dépenses dans le domaine de l’éducation (réservé aux versements effectués par des tiers résidants en outre-mer, étranger et Europe hors UE) | 15 203 | 15 203 |
 | 1-2-00275 Participations diverses aux dépenses dans le domaine de l’éducation | 1 209 423 | 1 209 423 |
 | Total | 300 056 292 | 297 986 292 |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 <!-- p. 119 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 119 -->

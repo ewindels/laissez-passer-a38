@@ -42,7 +42,6 @@ Les auteurs de ce Focus souhaitent remercier le magazine Challenges po
 (*) Respectivement : CAE ; France Stratégie ; Université Paris‐Dauphine et CAE ; CAE ; LSE ; LSE et CAE ; Université de Harvard et CAE.
 
 <!-- p. 2 -->
-<!-- pied-page: 2 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 1. Augmentation de la part du capital net privé dans le revenu national net
 
@@ -57,7 +56,6 @@ Source : WID.
 (1) https://wid.world/fr/methodology‐fr/
 
 <!-- p. 3 -->
-<!-- pied-page: 3 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 3. Patrimoine des plus grandes fortunes françaises, données Challenges (en milliards d’euros)
 
@@ -72,7 +70,6 @@ Avec l’aide du magazine Challenges, nous avons utilisé les données�
 Source : Calculs CAE à partir des données Challenges.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 analyses supplémentaires Repenser l’héritage : -->
 
 ## 1.2. Estimation de la distribution des grands héritages
 
@@ -90,25 +87,20 @@ Le tableau 2 propose une estimation de la distribution des héritages�
 
 Enfin, le tableau 3 utilise les données DMTG 2010 pour estimer ces mêmes seuils de distribution, sur les héritages cette fois. Si les quantiles 0,5 et 0,1 % semblent être d’une magnitude comparable à ceux obtenus en tableau 2, les autres divergent. Cela est probablement dû à la différence de nature des données, ainsi qu’au faible nombre d’observations dans les quantiles supérieurs (surtout dans les données DMTG 2010 qui ne sont pas exhaustives à l’inverse des données POTE‐ISF).
 
-## Tableau 1. Distribution des grands héritages
-
 <!-- tableau id=p004-t376 pages=4 -->
-Tableau 1. Distribution des grands héritages
+- **Titre** : Tableau 1. Distribution des grands héritages
 
 |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
 | Décès individus > 1,3 million | 3 655 | 3 990 | 4 145 | 4 338 |
 | En % des décès France | 0,67 | 0,69 | 0,71 | 0,73 |
+
+- **Champ** : Individus dont le patrimoine « individuel » est supérieur à 1,3 million d’euros au sens de l’ISF.
+- **Source** : POTE‐ISF.
 <!-- /tableau -->
 
-Champ : Individus dont le patrimoine « individuel » est supérieur à 1,3 million d’euros au sens de l’ISF.
-
-Source : POTE‐ISF.
-
-## Tableau 2. Distribution estimée des héritages « ISF » (2,5 enfants, 20 % du patrimoine va au conjoint survivant, en euros)
-
 <!-- tableau id=p004-t510 pages=4 -->
-Tableau 2. Distribution estimée des héritages « ISF » (2,5 enfants, 20 % du patrimoine va au conjoint survivant, en euros)
+- **Titre** : Tableau 2. Distribution estimée des héritages « ISF » (2,5 enfants, 20 % du patrimoine va au conjoint survivant, en euros)
 
 |  | Quantiles distribution des héritages simulés | Quantiles distribution des héritages simulés | Quantiles distribution des héritages simulés | Quantiles distribution des héritages simulés | Quantiles distribution des héritages simulés | Moyenne | Moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -117,9 +109,9 @@ Tableau 2. Distribution estimée des héritages « ISF » (2,5 enfants,
 | 2015 |  |  |  |  |  |  |  |
 | 2016 |  |  |  |  |  |  |  |
 | 2017 |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : POTE‐ISF.
+- **Source** : POTE‐ISF.
+<!-- /tableau -->
 
 (2)  Par  exemple,  les  biens  professionnels  ne  sont  ni  taxés  à  l’ISF, ni  lors  des  successions  (du  fait  du  Pacte Dutreil notamment). Les deux assiettes diffèrent cependant sur certains points, comme pour l'abattement sur la résidence principale qui est plus élevé pour l’ISF, et pour l’absence d’abattement sur l’assurance‐vie pour l’ISF.
 
@@ -128,20 +120,17 @@ Source : POTE‐ISF.
 (4) Soit le seuil d’entrée de l’ISF à cette période.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 analyses supplémentaires Repenser l’héritage : -->
-
-## Tableau 3. Estimation de la distribution des héritages à partir de l'enquête DMTG 2010 (en euros constants)
 
 <!-- tableau id=p005-t087 pages=5 -->
-Tableau 3. Estimation de la distribution des héritages à partir de l'enquête DMTG 2010 (en euros constants)
+- **Titre** : Tableau 3. Estimation de la distribution des héritages à partir de l'enquête DMTG 2010 (en euros constants)
 
 |  | Quantiles | distribution des | héritages |  | Moyenne | Moyenne |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0,50 % | 0,10 % | 0,05 % | 0,01 % | 0,005 % | > 0,5 % | > 0,1 % |
 | 485 560 | 1 243 896 | 2 529 633 | 7 396 627 | obs. insuff. | 1 356 744 | 4 010 991 |
-<!-- /tableau -->
 
-Source : DMTG, 2010.
+- **Source** : DMTG, 2010.
+<!-- /tableau -->
 
 Pour  les  donations,  une  publication  récente  de  l’INSEE  (cf.  Cazenave‐Lacrouts  et  Hubert,  2021)  montre également que, à âge comparable, les ménages donateurs ont en moyenne un patrimoine net deux fois supérieurs  aux  autres  ménages  (3  fois  pour  la  médiane).  Ils  ont  également  des  niveaux  de  vie significativement  plus  élevés.  Les  ménages  qui  reçoivent  une  donation  sont,  eux  aussi,  mieux  dotés  en patrimoine  que  les  autres  ménages.  Les  probabilités  de  donation  et  de  réception  d’une  donation  sont croissantes avec la richesse des ménages. Cela signifie que pour les donations, le patrimoine circule surtout entre ménages appartenant aux plus haut déciles de la distribution du patrimoine. Plus de 80 % de ménages n’ont reçu aucune donation au cours de leur vie et seuls 8 % en ont effectué une.
 
@@ -156,7 +145,6 @@ Source : Piketty (2013).
 Parallèlement, nous assistons à une augmentation des dons entre vifs. L’importance des donations au sein des transmissions a augmenté ces dernières années (cf. graphique 6). En 2006, près de 45 % des flux annuels de transmission provenaient de donations, contre environ 20 % en 1984.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 6. Augmentation de la part des dons inter vivos dans les transmissions
 
@@ -173,7 +161,6 @@ Les barèmes en ligne indirecte sont inchangés depuis plusieurs décen
 (6) Sauf pour les versements faits après 70 ans (pour des contrats souscrits après 1991). Les conjoints survivants et partenaires de PACS sont quoi qu’il arrive toujours exonérés, selon certaines conditions les frères et sœurs également.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 7. Taux d’imposition des héritages reçus, par montant reçu et degré de parenté
 
@@ -186,7 +173,6 @@ Du fait de cette disparité du niveau d’imposition, les transmissions
 Sources : Conseil des impôts (1986) et Conseil des prélèvements obligatoires (2009).
 
 <!-- p. 8 -->
-<!-- pied-page: 8 analyses supplémentaires Repenser l’héritage : -->
 
 Si la France dispose d’importants revenus fiscaux sur les successions par rapport aux autres pays, c’est en partie dû à la forte taxation des transmissions en ligne indirecte (cf. graphiques 9 et 10).
 
@@ -199,7 +185,6 @@ Source : Calculs CAE à partir des données OCDE.
 Source : Calculs CAE à partir des données OCDE.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 analyses supplémentaires Repenser l’héritage : -->
 
 Relativement  aux  autres  pays,  la  France  présente  un  taux  marginal  supérieur  plus  élevé  sur  l’héritage. Cependant, cela n’a pas toujours été le cas, et cela est autant dû à une augmentation progressive du taux français qu’à une diminution des taux étrangers depuis les années 1980 (cf. graphique 11).
 
@@ -209,10 +194,8 @@ Source : Piketty (2019), figure 10.12).
 
 Enfin, le patrimoine transmis évolue dans sa nature. La part de l’immobilier dans les successions, majoritaire avant 1989, diminue fortement et constitue à présent moins d’un tiers de la valeur des héritages reçus. Inversement,  la  part  des  biens  financiers  dans  l’héritage  passe  de  50 %  en  1980  à  78 %  aujourd’hui (cf. tableau 4).
 
-## Tableau 4. Proportion des différents types d'héritages selon leur année de réception (en %)
-
 <!-- tableau id=p009-t455 pages=9 -->
-Tableau 4. Proportion des différents types d'héritages selon leur année de réception (en %)
+- **Titre** : Tableau 4. Proportion des différents types d'héritages selon leur année de réception (en %)
 
 | Année Nature des |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -229,18 +212,16 @@ Tableau 4. Proportion des différents types d'héritages selon leur ann
 | ›› Entre 1990 et 1999 |  |  |  |  |
 | ›› Entre 2000 et 2009 |  |  |  |  |
 | ›› À partir de 2010 |  |  |  |  |
+
+- **Champ** : Héritages reçus par les ménages ordinaires résidant en France (hors Mayotte).
+- **Source** : INSEE, enquête Histoire de vie et Patrimoine 2017‐2018 https ://www.insee.fr/fr/statistiques/5057249?sommaire= 5057311#titre‐bloc‐1
 <!-- /tableau -->
-
-Champ : Héritages reçus par les ménages ordinaires résidant en France (hors Mayotte).
-
-Source :  INSEE,  enquête  Histoire  de  vie  et  Patrimoine  2017‐2018  https ://www.insee.fr/fr/statistiques/5057249?sommaire= 5057311#titre‐bloc‐1
 
 La question du patrimoine professionnel est difficile à appréhender. Ce patrimoine est à la fois fortement concentré et très exonéré (dans les successions comme dans l’ISF). Il est compliqué de l’identifier, de le quantifier, et de le séparer du patrimoine financier. Cependant, une étude récente de Bach et al. (2021) montre que ce patrimoine est fortement concentré chez les plus riches (même au sein des 0,1 % les plus fortunés)(7). Le graphique 12 illustre cette concentration dans les quantiles supérieurs de patrimoine.
 
 (7) Cette conclusion résulte d’un appariement inédit entre les données fiscales et des données sur les détentions de parts de sociétés cotées et non cotées en 2017.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 12. Concentration du patrimoine professionnel
 
@@ -255,7 +236,6 @@ Il est important de pouvoir déterminer si ces deux problématiques so
 Black et al. (2020) calculent également la corrélation entre la richesse des parents et celle de leurs enfants avec des données suédoises. Le graphique 13 montre que cette corrélation s’accroît à mesure qu’on tend vers les familles les plus riches. L’étude cherche ensuite à savoir si l’explication peut être biologique, c’est‐à‐ dire si cette corrélation pourrait être expliquée génétiquement. L’article se focalise alors sur une population d’enfants  adoptés,  et  évalue  la  corrélation  intergénérationnelle  de  ces  enfants  avec  leurs  parents biologiques,  ainsi  qu’avec  leurs  parents  adoptifs.  Les  auteurs  trouvent  que  les  corrélations intergénérationnelles sont beaucoup plus fortes avec les parents adoptifs qu’avec les parents biologiques, suggérant alors une explication autre que l’explication biologique (cf. graphique 14). Les auteurs trouvent également que la corrélation intergénérationnelle est plus forte chez les enfants ayant potentiellement reçu un héritage.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 13. Corrélation intergénérationnelle (IGC) du patrimoine Suède
 
@@ -274,7 +254,6 @@ La  taxation  des  successions  et  donations  est  un  impôt  peu  p
 Les résultats du graphique 16 montrent que ce dilemme n’est pas un désaccord entre enfants et parents mais bien un dilemme individuel commun aux deux générations. Du point de vue des enfants, il est juste que les enfants de parents riches héritent plus, mais dans le même temps injuste qu’ils aient de meilleures conditions de  vie.  Du  point  de  vue  des  parents,  il  est  perçu  comme  normal  qu’ils  puissent  transmettre  toute  leur richesse, mais également juste de taxer les parents riches.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 analyses supplémentaires Repenser l’héritage : -->
 
 Le graphique 17 montre qu’en France, l’héritage figure parmi les sources de richesse qui devraient être les moins taxées selon les répondants (au même niveau que les revenus du travail par exemple).
 
@@ -287,7 +266,6 @@ Source : Stantcheva (2021).
 Source : Stantcheva (2021).
 
 <!-- p. 13 -->
-<!-- pied-page: 13 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 17. Taxation sur une échelle de 1 à 10 des différentes sources de revenu ‐ Opinions des répondants, France
 
@@ -300,7 +278,6 @@ Aux  problématiques  morales  et  de  justice  sociale  s’ajoutent  d
 Source : Stantcheva (2021).
 
 <!-- p. 14 -->
-<!-- pied-page: 14 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 19. Perception du taux effectif de l’impôt sur les successions
 
@@ -312,10 +289,8 @@ Source : France Stratégie (2018).
 
 Le principe de la donation avec réserve d’usufruit est simple : il consiste à donner uniquement la « nue‐ propriété » d’un bien (mobilier ou immobilier), le donateur conservant l’usufruit du bien, c’est‐à‐dire le droit de l’utiliser et d’en tirer des revenus. L’avantage fiscal vient du fait que le montant des droits de mutation va être établi à partir de la valeur de la nue‐propriété, qui est considérée comme plus faible que la valeur de la propriété entière, avec un barème qui dépend de l’âge de l’usufruitier. Ainsi, la valeur de la nue‐propriété va de 10 % de la valeur du bien pour un donateur âgé de moins de 21 ans à 90 % pour un donateur de plus de 91 ans (cf. tableau 5). Au décès du donateur, l’usufruit s’éteint au profit des donataires qui deviennent automatiquement pleins propriétaires, sans droit de mutation à acquitter en complément.
 
-## Tableau 5 : Barème fiscal de la valeur de l’usufruit et de la nue‐propriété actuellement en vigueur (en %)
-
 <!-- tableau id=p014-t473 pages=14 -->
-Tableau 5 : Barème fiscal de la valeur de l’usufruit et de la nue‐propriété actuellement en vigueur (en %)
+- **Titre** : Tableau 5 : Barème fiscal de la valeur de l’usufruit et de la nue‐propriété actuellement en vigueur (en %)
 
 | Âge de l'usufruitier |  | Valeur | Valeur |
 | --- | --- | --- | --- |
@@ -329,16 +304,15 @@ Tableau 5 : Barème fiscal de la valeur de l’usufruit et de la nu
 | 81 ans révolus |  |  |  |
 | 91 ans révolus |  |  |  |
 | Plus de 91 ans révolus |  |  |  |
-<!-- /tableau -->
 
-Source : https://www.service‐public.fr/simulateur/calcul/bareme‐fiscal‐usufruit/particuliers
+- **Source** : https://www.service‐public.fr/simulateur/calcul/bareme‐fiscal‐usufruit/particuliers
+<!-- /tableau -->
 
 Le barème actuellement en vigueur date de 2004 (loi de Finances pour 2004 (n° 2003‐1311 du 30 décembre 2003), art.19). La logique de la réforme de 2004 était de prendre en compte l’allongement de l’espérance de vie et actualiser le barème initial de l’usufruit qui datait de 1901(8).
 
 (8) À noter que jusqu’en 2011, des abattements pour les donations (que ce soit en nue‐propriété ou en pleine propriété) étaient appliqués en fonction de l’âge du donateur. Ils ont été supprimés en 2011 (loi n° 2011‐900 du 29 juillet 2011 de finances rectificative pour 2011 art. 8).
 
 <!-- p. 15 -->
-<!-- pied-page: 15 analyses supplémentaires Repenser l’héritage : -->
 
 ## 1.6.2. Estimations de la sous‐évaluation des montants donnés du fait du démembrement(9)
 
@@ -352,10 +326,8 @@ Cette simulation permet d’estimer que la valeur totale de biens déc
 
 On a donc une sous‐estimation de 40 % de la valeur pour 45 % des donations. Cela veut dire que les montant imposés actuellement au titre des donations correspondent à seulement 75 % du montant qui devrait être imposé  si  on  supprimait  la  possibilité  de  donner  en  nue‐propriété.  En  d’autres  termes,  le  montant  des donations déclarées serait 30 % supérieur sans principe de nue‐propriété.
 
-## Tableau 6. Montant moyen des donations en fonction de l’âge du donateur
-
 <!-- tableau id=p015-t375 pages=15 -->
-Tableau 6. Montant moyen des donations en fonction de l’âge du donateur
+- **Titre** : Tableau 6. Montant moyen des donations en fonction de l’âge du donateur
 
 |  |  | Âge du donateur | Âge du donateur | Âge du donateur | Âge du donateur | Âge du donateur | Âge du donateur | Âge du donateur | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -363,9 +335,9 @@ Tableau 6. Montant moyen des donations en fonction de l’âge du don
 | › |  | 30 ans | à 49 ans | 49 ans | à 59 ans | à 69 ans | à 79 ans | et plus |  |
 | › Montant moyen de la transaction (en euros) | 22 600 35 900 49 700 44 800 41 500 36 300 35 300 39 000 2 500 7 500 33 000 185 000 288 000 305 000 216 000 1 037 000 |  |  |  |  |  |  |  |  |
 | Nombre de transactions |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires (2008).
+- **Source** : Conseil des prélèvements obligatoires (2008).
+<!-- /tableau -->
 
 ## 1.6.3. Analyses sur l’exonération des biens professionnels (Pacte Dutreil)
 
@@ -376,7 +348,6 @@ Les transmissions de biens professionnels bénéficient d’un abattement
 (10) Les signataires doivent s’engager à conserver collectivement les titres pendant 4 ans, puis à les conserver à titre individuel pendant 2 ans.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 analyses supplémentaires Repenser l’héritage : -->
 
 Depuis une dizaine d’années, nous observons une hausse tendancielle des signatures de pactes Dutreil. Le nombre de pactes est passé de moins de 700 en 2008‐2009, à plus de 2000 en moyenne en 2018‐2020 (cf. graphique 20).
 
@@ -397,38 +368,32 @@ La base de données Fidji de la DGFiP permet d’observer les montant
 [^15]: 15 % dans le cadre d’une succession.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 analyses supplémentaires Repenser l’héritage : -->
-
-## Tableau 7. Pactes Dutreil dont les montants sont déclarés dans l’application Fidji de la DGFIP (en %)
 
 <!-- tableau id=p017-t080 pages=17 -->
-Tableau 7. Pactes Dutreil dont les montants sont déclarés dans l’application Fidji de la DGFIP (en %)
+- **Titre** : Tableau 7. Pactes Dutreil dont les montants sont déclarés dans l’application Fidji de la DGFIP (en %)
 
 | Type de transmission |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Donation | 9 18 74 84 89 85 2 6 28 66 66 75 8 16 68 83 88 84 |  |  |  |  |  |  |
 | Succession |  |  |  |  |  |  |  |
 | Ensemble |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGFiP (GF‐3).
+- **Source** : DGFiP (GF‐3).
+<!-- /tableau -->
 
 Les montants moyens reçus par bénéficiaires sont conséquents et très variables d’une année à l’autre (cf. tableau 6). Les montants sont particulièrement élevés pour 2018 : 6 millions d’euros par héritier en moyenne, 2,5 millions par donataire en moyenne.
 
-## Tableau 8. Montants moyens des biens professionnels reçus par bénéficiaire Dutreil (en millions d’euros)
-
 <!-- tableau id=p017-t266 pages=17 -->
-Tableau 8. Montants moyens des biens professionnels reçus par bénéficiaire Dutreil (en millions d’euros)
+- **Titre** : Tableau 8. Montants moyens des biens professionnels reçus par bénéficiaire Dutreil (en millions d’euros)
 
 | Type de bénéficiaire |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Donataires Dutreil | 0,9 2,5 1,6 1,4 3,7 6,2 1,2 1,8 |  |  |  |  |
 | Héritiers Dutreil |  |  |  |  |  |
+
+- **Champ** : Pactes Dutreil déclarés dans l’application Fidji.
+- **Source** : calculs CAE à partir des données DGFiP (GF‐3).
 <!-- /tableau -->
-
-Champ : Pactes Dutreil déclarés dans l’application Fidji.
-
-Source : calculs CAE à partir des données DGFiP (GF‐3).
 
 Pour les donations Dutreil, dont un nombre significatif est réalisé en nue‐propriété, les montants déclarés ne reflètent  pas  la  totalité  de  la  valeur  des  biens  professionnels.  Les  données  Fidji  ne  permettent  pas  de distinguer les donations en pleine propriété de celles en nue‐propriété. Si l’on ajoutait l’usufruit transmis au décès  du  donataire,  les  montants  reçus  dans  le  cadre  des  donations  Dutreil  augmenteraient  d’environ 20 %(11).
 
@@ -437,7 +402,6 @@ Au niveau agrégé, les montants des transmissions par pacte Dutreil r
 (11) En considérant que 40 % des montants transmis le sont en démembrement de propriété. Pour calculer la valeur de l’usufruit, on considère ici que le donateur a 70 ans en moyenne au moment de la donation, soit 35 ans de plus que l’âge moyen des donataires observé dans les données.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 22. Estimations des montants annuels transmis par pacte Dutreil (en milliards d’euros)
 
@@ -458,12 +422,9 @@ Pour les donations Dutreil, on considère que les donataires reçoivent
 (12) Par « impôt marginal » on entend ici le montant d’impôt supplémentaire à payer lorsqu’on ajoute les actifs Dutreil à la succession ou à la donation.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 analyses supplémentaires Repenser l’héritage : -->
-
-## Tableau 9. Taux d’imposition estimé sur les actifs Dutreil transmis (en %)
 
 <!-- tableau id=p019-t058 pages=19 -->
-Tableau 9. Taux d’imposition estimé sur les actifs Dutreil transmis (en %)
+- **Titre** : Tableau 9. Taux d’imposition estimé sur les actifs Dutreil transmis (en %)
 
 |  |  | 2017 | 2017 | 2017 |  | 2018 | 2018 | 2019 | 2019 | 2019 | 2020 | 2020 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,9 +437,9 @@ Tableau 9. Taux d’imposition estimé sur les actifs Dutreil transmis�
 | Donation |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Pleine‐propriété avant 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Pleine‐propriété après 70 ans |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Calculs CAE à partir des données DGFiP (GF‐3).
+- **Source** : Calculs CAE à partir des données DGFiP (GF‐3).
+<!-- /tableau -->
 
 Les  estimations  minimales  et  maximales  du  coût  total  de  la  niche  Dutreil  sont  présentées  dans  le graphique 23.
 
@@ -499,7 +460,6 @@ Ainsi, la Fédération française de l’assurance (FFA) publie depuis 
 Par ailleurs, la DGFiP est dotée depuis 2016 d’une base de données administratives à des fins de contrôle, dénommée FICOVIE, qui couvre l’ensemble des contrats d’assurance‐vie dont l’encours dépasse 7 500 euros. Les  assureurs  ont  l’obligation  de  fournir  des  données  actualisées  pour  chaque  contrat,  notamment  au moment du décès de l’assuré. Les extractions de FICOVIE, réalisées à notre demande par la direction des projets numériques de la DGFiP, permettent un premier éclairage sur la concentration des transmissions par assurance‐vie et le coût de cette niche fiscale pour les recettes de l’État. Nous avons exploité les données FICOVIE  pour  les  années  2017  et  2018,  années  pour  lesquelles  la  qualité  des  données  nous  a  paru satisfaisante(13).
 
 <!-- p. 20 -->
-<!-- pied-page: 20 analyses supplémentaires Repenser l’héritage : -->
 
 Selon ces deux sources, il apparaît que les sommes transmises par contrat d’assurance‐vie sont d’un montant très significatif d’un point de vue macroéconomique, que leur distribution est fortement concentrée, et qu’elles font l’objet d’une taxation très modérée en moyenne.
 
@@ -524,12 +484,9 @@ Les  données  FICOVIE  mettent  en  évidence  la  forte  concentration
 (13) L’arrêté de création de FICOVIE date du 1er septembre 2016. Pour les années 2019 et 2020, les données étaient encore incomplètes compte tenu des délais pour identifier les bénéficiaires et procéder aux versements notamment.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 analyses supplémentaires Repenser l’héritage : -->
-
-## Tableau 10. Distribution des transmissions par assurance‐vie selon le montant reçu par bénéficiaire
 
 <!-- tableau id=p021-t080 pages=21 -->
-Tableau 10. Distribution des transmissions par assurance‐vie selon le montant reçu par bénéficiaire
+- **Titre** : Tableau 10. Distribution des transmissions par assurance‐vie selon le montant reçu par bénéficiaire
 
 |  |  |  | 2017 | 2017 |  |  | 2018 | 2018 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -540,9 +497,9 @@ Tableau 10. Distribution des transmissions par assurance‐vie selon le 
 |  | Entre 152 500 et 852 500 |  |  |  |  |  |  |  |  |
 |  | Plus de 852 500 |  |  |  |  |  |  |  |  |
 |  | Total FICOVIE |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : FICOVIE, DGFiP (Direction des projets numériques).
+- **Source** : FICOVIE, DGFiP (Direction des projets numériques).
+<!-- /tableau -->
 
 À partir de FICOVIE, il est possible de mesurer les montants d’impôt prélevés sur les contrats au moment de la transmission aux bénéficiaires des contrats. On rappelle que, fiscalement, les transmissions d’assurance‐ vie ne font pas partie de la succession du défunt(14). Elles sont taxées selon un barème spécifique et les assureurs effectuent le prélèvement fiscal au moment du versement au bénéficiaire du contrat.
 
@@ -561,7 +518,6 @@ Le coût de la niche fiscale sur l’assurance‐vie est considérable,
 (16)  Cet  abattement  s’ajoute  à  celui  des  droits  de  succession.  Ainsi,  un  héritier  qui  recevrait  en  ligne  directe 100 000 euros en liquidités et 150 000 euros en assurance vie ne payerait aucun droit de succession, alors qu’un individu recevant 250 000 euros en liquidités payerait des droits de successions d’environ 28 000 euros.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 analyses supplémentaires Repenser l’héritage : -->
 
 # 2. Documentation technique des calculs et simulations
 
@@ -594,7 +550,6 @@ Notre objectif étant de reconstituer la distribution des successions e
 Afin de déterminer le nombre de successions non déclarées à ajouter dans la base, nous estimons tout d’abord le nombre d’enfants héritant en 2006. Nous multiplions le nombre de décès en France en 2006 par le nombre moyen d'enfants dans les successions en ligne directe de la base. Ensuite, nous lui soustrayons le total pondéré d’héritiers dans les successions en ligne directe de la base. Le résultat obtenu détermine le nombre  de  successions  non  déclarées  à  ajouter  dans  la  base  afin  de  rendre  compte  de  l’ensemble  des successions en 2006.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 analyses supplémentaires Repenser l’héritage : -->
 
 Afin d’attribuer un montant aux successions non déclarées que nous ajoutons, nous nous appuyons sur les estimations de Piketty (2010). Ainsi, nous supposons que l’actif net moyen des héritages non déclarés est égal à 15 % de l’actif net moyen des héritages déclarés. Les droits nets sur ces nouveaux héritages sont nuls, puisqu’ils n’ont pas fait l’objet d’une déclaration.
 
@@ -627,7 +582,6 @@ avec r1 le rang initial, r2 le nouveau rang, N le nombre d’observa
 La corrélation de Spearman entre r1 et r2 est 0,66. Le calcul de r2 fournit un nouveau classement des héritages en ligne indirecte.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 analyses supplémentaires Repenser l’héritage : -->
 
 Ensuite, nous utilisons r2 pour associer les héritages en lignes directe et indirecte, rang par rang (les héritages en ligne directe restant simplement classés par montant).
 
@@ -652,7 +606,6 @@ Afin  de  calculer  les  droits  moyens  payés  sur  les  donations  
 (17)  www.performance‐publique.budget.gouv.fr/sites/performance_publique/files/files/documents/budget/comptes /2006/donnees_budgetaires_2006.pdf
 
 <!-- p. 25 -->
-<!-- pied-page: 25 analyses supplémentaires Repenser l’héritage : -->
 
 ## 2.2.2. Estimation du patrimoine économique total hérité
 
@@ -689,7 +642,6 @@ directe et indirecte payés au cours de la vie d’un individu, divis
 (18) Calculs CAE à partir des données de Bach, et al. (2021). Ici, est défini comme patrimoine non professionnel tout patrimoine compris dans l’assiette d’imposition de l’impôt sur la fortune.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 analyses supplémentaires Repenser l’héritage : -->
 
 − le taux effectif sur le patrimoine économique total : ce taux correspond aux droits de succession et
 
@@ -712,12 +664,9 @@ Au moment de notre analyse, le barème officiel de taxation des succe
 (19) D’après www.service‐public.fr/particuliers/vosdroits/F14198, consulté le 11.11.2021.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 analyses supplémentaires Repenser l’héritage : -->
-
-## Tableau 11. Barème de taxation des successions en ligne directe en France
 
 <!-- tableau id=p027-t064 pages=27 -->
-Tableau 11. Barème de taxation des successions en ligne directe en France
+- **Titre** : Tableau 11. Barème de taxation des successions en ligne directe en France
 
 | Part taxable après abattement de 100 000 euros |  | Barème d'imposition (en %) |
 | --- | --- | --- |
@@ -728,9 +677,9 @@ Tableau 11. Barème de taxation des successions en ligne directe en F
 | De 552 325 à 902 838 euros |  |  |
 | De 902 839 à 1 805 677 euros |  |  |
 | Plus de 1 805 677 euros |  |  |
-<!-- /tableau -->
 
-Source : Calcul des auteurs et www.service‐public.fr/particuliers/vosdroits/F14198, consulté le 11.11.2021.
+- **Source** : Calcul des auteurs et www.service‐public.fr/particuliers/vosdroits/F14198, consulté le 11.11.2021.
+<!-- /tableau -->
 
 ## 2.3.2. Taxation de la part des assurances‐vie exemptée au taux marginal officiel
 
@@ -745,7 +694,6 @@ Le gain fiscal induit par la suppression de la niche fiscale sur les
 Nous estimons ainsi que la valeur totale des assurances‐vie actuellement exclues de la base fiscale était en 2006 égales à environ 32,7 milliards d’euros sur l’ensemble du cycle de vie des individus, et aurait représenté un gain fiscal de 5 milliards d’euros si ces transmissions étaient taxées au barème actuel des successions en ligne directe.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 analyses supplémentaires Repenser l’héritage : -->
 
 ## 2.3.3. Taxation de la part des démembrements exemptée au taux marginal officiel
 
@@ -768,7 +716,6 @@ Source : Calcul des auteurs et www.service‐public.fr/particuliers/vosdro
 (21) En supposant que l’âge moyen des donataires pour les biens en nue‐propriété est le même que pour l’ensemble des donations, on peut utiliser les données sur la répartition par âge du donataire fournies dans le tableau 14 du rapport du Conseil des prélèvements obligatoires (2009, op. cit.) pour estimer la valeur que ces biens auraient eu s’ils avaient été donnés en pleine propriété.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 analyses supplémentaires Repenser l’héritage : -->
 
 ## 2.3.4. Taxation de la part des patrimoines professionnels exemptée du fait des pactes Dutreil au taux marginal officiel
 
@@ -803,7 +750,6 @@ La deuxième hypothèse (« Assiette 2 ») est celle d’une réforme�
 Le patrimoine économique total hérité est ici défini selon la méthodologie présentée section 2.2.2.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 analyses supplémentaires Repenser l’héritage : -->
 
 ## 2.4.2. Proposition d’un nouveau barème d’imposition
 
@@ -824,7 +770,6 @@ Source : Calculs des auteurs.
 Nous testons quatre combinaisons d’assiettes et de barèmes : une imposition des successions déclarées selon l’Assiette 1 au Barème 1 et Barème 3, et une imposition des successions déclarées selon l’Assiette 2 au Barème 2  et  4.  Les  taux  effectifs  d’imposition  du  patrimoine  économique  total  hérité  pour  ces  quatre scénarios sont présentés pour chaque fractile dans le graphique 28.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 28. Comparaison des taux effectifs induits par chaque scénario de réforme de la taxation sur l'héritage
 
@@ -843,12 +788,9 @@ Dans nos deuxième et troisième scénarios redistributifs, au lieu d�
 Les transferts des recettes fiscales additionnelles selon l’assiette, le barème et le scénario redistributif choisis sont détaillés dans le tableau 12 et les graphiques 29, 30 et 31.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 analyses supplémentaires Repenser l’héritage : -->
-
-## Tableau 12. Propositions de transferts de patrimoines pour chaque scénario de réforme de la taxation sur l'héritage
 
 <!-- tableau id=p032-t074 pages=32 -->
-Tableau 12. Propositions de transferts de patrimoines pour chaque scénario de réforme de la taxation sur l'héritage
+- **Titre** : Tableau 12. Propositions de transferts de patrimoines pour chaque scénario de réforme de la taxation sur l'héritage
 
 | Scénario redistributif |  | Hypothèse de réforme de la base fiscale et barème d'imposition des successions | Hypothèse de réforme de la base fiscale et barème d'imposition des successions | Hypothèse de réforme de la base fiscale et barème d'imposition des successions |
 | --- | --- | --- | --- | --- |
@@ -861,16 +803,15 @@ Tableau 12. Propositions de transferts de patrimoines pour chaque scén
 | › | 16 800 euros sur P0‐10, 27 900 euros sur P0‐10, 20 900 euros sur P0‐10, transfert de 16,800 euros à transfert de 27 900 euros à transfert de 20 900 euros à P10‐20, P10‐20, 24 000 euros à P20‐ P10‐20, 16 000 euros à P20‐ 12 500 euros à P20‐30 30 17 000 euros à P30‐70 30, 9 500 à P30‐70 6 500 euros à P30‐70 9,3 19,0 12,3 |  |  |  |
 | Recettes fiscales supplémentaires totales |  |  |  |  |
 | (en milliards d’euros) |  |  |  |  |
-<!-- /tableau -->
 
-Source : Calculs des auteurs.
+- **Source** : Calculs des auteurs.
+<!-- /tableau -->
 
 ## Graphique 29. Scénarios de transferts après réforme selon Assiette 1‐Barème 1
 
 Source : Calculs des auteurs.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 30. Scénarios de transferts après réforme selon Assiette 2‐Barème 2
 
@@ -881,7 +822,6 @@ Source : Calculs des auteurs.
 Source : Calculs des auteurs.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 analyses supplémentaires Repenser l’héritage : -->
 
 Le patrimoine net hérité moyen selon l’assiette, le barème et le scénario redistributif choisi sont détaillés dans les graphiques 32 à 37.
 
@@ -894,7 +834,6 @@ Source : Calculs des auteurs.
 Source : Calculs des auteurs.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 34. Patrimoine net hérité après transfert et réforme selon Assiette 2‐Barème 2‐P0‐100
 
@@ -905,7 +844,6 @@ Source : Calculs des auteurs.
 Source : Calculs des auteurs.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 analyses supplémentaires Repenser l’héritage : -->
 
 ## Graphique 36. Patrimoine net hérité après transfert et réforme selon Assiette 2‐Barème 4‐P0‐100
 
@@ -916,7 +854,6 @@ Source : Calculs des auteurs.
 Source : Calculs des auteurs.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 analyses supplémentaires Repenser l’héritage : -->
 
 ## Références bibliographiques
 

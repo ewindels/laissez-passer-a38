@@ -120,19 +120,17 @@ Jusqu’en 2015, cette mission était utilisée pour budgétiser en PLF la prati
 
 # 1 EXÉCUTION DES DEPENSES
 
-###### Tableau n° 1 : Synthèse de l’exécution 2017
-
 <!-- tableau id=p008-t208 pages=8 -->
-Tableau n° 1 : Synthèse de l’exécution 2017
+- **Titre** : Tableau n° 1 : Synthèse de l’exécution 2017
 
 | M€ | AE | CP |
 | --- | --- | --- |
 | crédits ouverts en LFI | 324 | 24 |
 | crédits répartis en exécution | 17,2 | 17,2 |
 | crédits annulés (décret 30 novembre) | 112,6 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 Sur les 324 M€ en autorisations d’engagement (AE) et 24 M€ en crédits de paiement (CP) ouverts en LFI sur la dotation « dépenses accidentelles et imprévisibles », 17,2 M€ en AE et CP ont été consommés en 2017.
 

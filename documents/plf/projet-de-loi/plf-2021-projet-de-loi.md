@@ -275,10 +275,8 @@ Enfin, le solde budgétaire traduit les importantes mesures fiscales de poursuit
 
 ###### b. L'’évolution des prélèvements obligatoires
 
-###### Évolution des prélèvements obligatoires (2018-2021)
-
 <!-- tableau id=p012-t150 pages=12 -->
-Évolution des prélèvements obligatoires (2018-2021)
+- **Titre** : Évolution des prélèvements obligatoires (2018-2021)
 
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -315,9 +313,8 @@ Enfin, le solde budgétaire traduit les importantes mesures fiscales de poursuit
 | Effet temporaire de la bascule CICE cotisations * |  | -20,0 | 14,9 | 0,5 |
 | Total ** | -9,3 | -29,0 | -1,0 | -8,9 |
 
-* Effet sur les prélèvements obligatoires et non sur le solde public.
-
-** Hors mesure de périmètre de France compétences.
+- **Note** : * Effet sur les prélèvements obligatoires et non sur le solde public.
+- **Note** : ** Hors mesure de périmètre de France compétences.
 <!-- /tableau -->
 
 Le budget 2021 amplifie et accélère la baisse des impôts engagée depuis 2017 pour favoriser le pouvoir d’achat, la croissance et l’emploi. Le taux de prélèvements obligatoires s’établira ainsi à 43,8 % de la richesse nationale en 2021, en baisse de 1 point par rapport à 2020 et de 0,3 point par rapport à 2019. En 2020, le taux de prélèvements obligatoires serait transitoirement plus élevé qu’en 2019 et en 2021 car les recettes de prélèvements obligatoires ont diminué moins vite que la richesse nationale, effet qui agirait en sens inverse lors de la phase de rebond en 2021.
@@ -407,7 +404,7 @@ Cette évolution s’explique par l’absence de reconduction ou l’atténuatio
 Présenté le 3 septembre dernier, le plan de relance de l’économie s’élève à 100 Md€ qui seront engagés d’ici 2022. Dès 2020, ce sont au moins 15 Md€ de crédits toutes administrations publiques qui ont vocation à être engagés au service de la relance, moyens qui ont été en grande partie ouverts en LFR III. Le PLF 2021 porte l’essentiel des moyens additionnels en faveur de la relance sur le budget de l’État (86 Md€ au total), avec en particulier  : 36 Md€ en autorisations d'engagement et 22 Md€ en crédits de paiement sur la mission « Plan de relance » dès 2021 ; la baisse des impôts de production, qui représente 10 Md€ en 2021 ; le nouveau Programme d'investissements d'avenir (PIA 4), qui mobilisera 11 Md€ au titre du plan de relance.
 
 <!-- tableau id=p016-t276 pages=16 -->
-Le principe retenu, pour les crédits budgétaires, est une concentration des ouvertures d'AE en 2021.
+- **Titre** : Le principe retenu, pour les crédits budgétaires, est une concentration des ouvertures d'AE en 2021.
 
 |  |  |
 | --- | --- |
@@ -537,10 +534,8 @@ Le plan de relance portera enfin une attention particulière à l’économie so
 
 La norme de dépenses pilotables de l’État s’élève à 290,1 Md€, soit une hausse de 10,3 Md€ à périmètre constant par rapport à la LFI pour 2020.
 
-###### Dépenses de l'État (format maquette PLF 2021 *)
-
 <!-- tableau id=p021-t304 pages=21 -->
-Dépenses de l'État (format maquette PLF 2021 *)
+- **Titre** : Dépenses de l'État (format maquette PLF 2021 *)
 
 | Tableau de normes en crédits de paiement (en Md€) Maquette PLF 2021 | Exécution 2017 | Exécution 2018 | Exécution 2019 | LFI 2020 non modifiée LFR 3 | LFI 2020 modifiée LFR3 | PLF 2021 constant | Mesures de périmètre et de transfert | PLF 2021 courant | Ecarts PLF21 /LFI20 non modifée LFR 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -628,7 +623,7 @@ Enfin, les crédits de la mission « Investissements d’avenir » augmentent 
 | Transformation et fonction publiques | 0,2 | 0,2 | 0,2 | 0,6 | 0,6 | 0,7 | 0,0 | 0,7 |
 | Travail et emploi | 25,7 | 23,4 | 22,2 | 22,3 | 22,8 | 22,7 | 0,0 | 22,7 |
 
-* La mission « Plan de relance » ne figure pas dans le tableau ci-dessous car elle n'est pas intégrée à la norme de dépenses.
+- **Note** : * La mission « Plan de relance » ne figure pas dans le tableau ci-dessous car elle n'est pas intégrée à la norme de dépenses.
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -728,10 +723,8 @@ La recentralisation du RSA à la Réunion et Mayotte entraîne une mesure de pé
 <!-- p. 28 -->
 <!-- entete-page: 28 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2021 -->
 
-###### Typologie des changements de périmètre depuis 2017
-
 <!-- tableau id=p028-t150 pages=28-30 -->
-Typologie des changements de périmètre depuis 2017
+- **Titre** : Typologie des changements de périmètre depuis 2017
 
 |  | LFI 2017 | LFI 2018 | LFI 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -758,10 +751,9 @@ Typologie des changements de périmètre depuis 2017
 <!-- p. 31 -->
 <!-- entete-page: PLF 2021 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 31 -->
 
-#### Évaluation des Recettes du budget général
-
-<!-- tableau id=p031-t169 pages=31 unite="(en millions d'euros)" -->
-Évaluation des Recettes du budget général
+<!-- tableau id=p031-t169 pages=31 -->
+- **Titre** : Évaluation des Recettes du budget général
+- **Unité** : (en millions d'euros)
 
 | Désignation des recettes | Évaluations initiales pour 2020 LFI LFI+LFR | Évaluations révisées pour 2020 | Évaluations pour 2021 |
 | --- | --- | --- | --- |
@@ -818,10 +810,9 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 
 (1) Les prévisions de solde structurel et de solde effectif de l'ensemble des administrations publiques pour l'année  2021, l'exécution de l'année 2019 et la prévision d'exécution de l'année 2020 s'établissent comme suit :
 
-###### (2)
-
-<!-- tableau id=p035-t277 pages=35 unite="(En points de produit intérieur brut)" -->
-(2)
+<!-- tableau id=p035-t277 pages=35 -->
+- **Titre** : (2)
+- **Unité** : (En points de produit intérieur brut)
 
 |  | Exécution 2019 | Prévision d’exécution 2020 | Prévision 2021 |
 | --- | --- | --- | --- |
@@ -871,7 +862,7 @@ Les hypothèses ayant servi au calcul du solde structurel sont celles de la loi 
 S'il est probable que la crise aura un impact sur la croissance potentielle, la réévaluation de celle-ci ne pourra être réalisée précisément qu'en sortie de crise.
 
 <!-- tableau id=p036-t558 pages=36 -->
-Pour mémoire :
+- **Titre** : Pour mémoire :
 
 | En Md€ | Exécution 2019 | Prévision d’exécution 2020 | Prévision 2021 |
 | --- | --- | --- | --- |
@@ -948,7 +939,7 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 (17) 1° Le tableau du second alinéa du a est ainsi rédigé :
 
 <!-- tableau id=p038-t670 pages=38-39 -->
-(18) «
+- **Titre** : (18) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -982,7 +973,7 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 (20) 2° Le tableau du second alinéa du b est ainsi rédigé :
 
 <!-- tableau id=p039-t449 pages=39-40 -->
-(21) «
+- **Titre** : (21) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -1016,7 +1007,7 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 (23) 3° Le tableau du second alinéa du c est ainsi rédigé :
 
 <!-- tableau id=p040-t229 pages=40 -->
-(24) «
+- **Titre** : (24) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -2169,7 +2160,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (16) « b) La date de première immatriculation en France est déterminée en fonction des caractéristiques du véhicule à cette date conformément au tableau ci-dessous :
 
 <!-- tableau id=p072-t603 pages=72 -->
-(17) «
+- **Titre** : (17) «
 
 | Caractéristiques du véhicule | Date de première immatriculation en France |
 | --- | --- |
@@ -2203,7 +2194,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (27) « - lorsque les émissions sont supérieures ou égales à 21 grammes par kilomètre et inférieures ou égales à 269 grammes par kilomètre, le tarif est déterminé par le barème suivant :
 
 <!-- tableau id=p073-t344 pages=73-74 -->
-(28) «
+- **Titre** : (28) «
 
 | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2362,7 +2353,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (68) « C. – Pour les véhicules mentionnés au 2° du II de l’article 1010 bis, lorsque les frais que l’entreprise prend à sa charge sont déterminés en fonction de la distance parcourue par le véhicule pour les déplacements professionnels, la proportion résultant du A du présent II est multipliée par un pourcentage déterminé en fonction de cette distance, exprimée en kilomètres sur une année, à partir du barème suivant :
 
 <!-- tableau id=p076-t530 pages=76 -->
-(69) «
+- **Titre** : (69) «
 
 | Distance annuelle parcourue (en km) | Pourcentage |
 | --- | --- |
@@ -2501,7 +2492,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (94) « 2° Pour les véhicules ne relevant pas du nouveau dispositif d’immatriculation, ayant fait l’objet d’une réception européenne, immatriculés pour la première fois à compter du 1er juin 2004 et qui n’étaient pas utilisés par le redevable avant le 1er janvier 2006, au produit entre les émissions de dioxyde de carbone, exprimées en grammes par kilomètre, et un tarif unitaire, exprimé en euro par gramme par kilomètre, déterminé en fonction de ces mêmes émissions à partir du barème suivant :
 
 <!-- tableau id=p079-t658 pages=79-80 -->
-(95) «
+- **Titre** : (95) «
 
 | Émissions de dioxyde de carbone (en g/km) | Tarif unitaire (en €/g/km) |
 | --- | --- |
@@ -2524,7 +2515,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (97) « 3° Pour les véhicules autres que ceux mentionnés au 1° ou au 2° du présent I, au montant déterminé en fonction de la puissance administrative, exprimée en chevaux administratifs, à partir du barème suivant :
 
 <!-- tableau id=p080-t241 pages=80 -->
-(98) «
+- **Titre** : (98) «
 
 | Puissance administrative (en CV) | Tarif par véhicule (en €) |
 | --- | --- |
@@ -2581,7 +2572,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (119) « Art. 1010 octies. – I. – A. – Le tarif de la taxe annuelle relative aux émissions de polluants atmosphériques prévue au b du 1° du de l’article 1010 est déterminé en fonction de l’année de la première immatriculation du véhicule et de sa source d’énergie à partir du barème suivant :
 
 <!-- tableau id=p081-t170 pages=81 -->
-(120) «
+- **Titre** : (120) «
 
 | Année de première immatriculation du véhicule | Tarif lorsque la source d’énergie est exclusivement le gazole (en €) | Tarif pour les autres sources d’énergie (en €) |
 | --- | --- | --- |
@@ -2638,7 +2629,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (141) « III  – A. – Le tarif de la taxe annuelle à l’essieu est déterminé en fonction du nombre d’essieux, du poids total autorisé en charge, exprimé en tonnes, et de la présence ou non d’un système de suspension pneumatique :
 
 <!-- tableau id=p082-t248 pages=82 -->
-(142) «
+- **Titre** : (142) «
 
 | Type de véhicule | Nombre d’essieux | Poids total autorisé en charge du véhicule ou de l’ensemble (tonnes) | Tarif en présence d’un système de suspension pneumatique (€) | Tarif en l’absence d’un système de suspension pneumatique (€) |
 | --- | --- | --- | --- | --- |
@@ -2715,7 +2706,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (169) « 2° Lorsque les émissions sont supérieures ou égales à 123 grammes par kilomètre et inférieures ou égales à 225 grammes par kilomètre, le barème est le suivant :
 
 <!-- tableau id=p083-t531 pages=83-84 -->
-(170) «
+- **Titre** : (170) «
 
 | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Émissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2757,7 +2748,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (173) « B. – Le barème en puissance administrative du malus à compter du 1er janvier 2022 est fixé comme suit :
 
 <!-- tableau id=p084-t422 pages=84 -->
-(174) «
+- **Titre** : (174) «
 
 | Puissance administrative (en CV) | Montant de la taxe (en euros) | Puissance administrative (en CV) | Montant de la taxe (en euros) |
 | --- | --- | --- | --- |
@@ -2798,7 +2789,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (183) « II. – A. – Le tarif du malus, en euro, est déterminé à partir des émissions de dioxyde de carbone, en gramme par kilomètre, ou à partir de la puissance administrative, en chevaux administratifs, au moyen des barèmes suivants :
 
 <!-- tableau id=p085-t236 pages=85 -->
-(184) «
+- **Titre** : (184) «
 
 | Type de véhicule (nature du barème) | Date de première immatriculation du véhicule | Dispositions relatives au barème applicable |
 | --- | --- | --- |
@@ -2821,7 +2812,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (189) « 2° Lorsque les émissions sont supérieures ou égales à 131 grammes par kilomètre et inférieures ou égales à 225 grammes par kilomètre, le barème est le suivant :
 
 <!-- tableau id=p085-t617 pages=85-86 -->
-(190) «
+- **Titre** : (190) «
 
 | Emissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Emissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Emissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) | Emissions de dioxyde de carbone (en g/km) | Tarif par véhicule (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2861,7 +2852,7 @@ Compte tenu des chantiers opérationnels à conduire, une réforme en trois éta
 (193) « B. – Le barème en puissance administrative du malus à compter du 1er janvier 2021 est fixé comme suit :
 
 <!-- tableau id=p086-t470 pages=86 -->
-(194) «
+- **Titre** : (194) «
 
 | Puissance administrative (en CV) | Montant de la taxe (en euros) | Puissance administrative (en CV) | Montant de la taxe (en euros) |
 | --- | --- | --- | --- |
@@ -2996,7 +2987,7 @@ pas 0,005 g/litre 11 Hectolitre 67,29
 (29) d) Au IV, le tableau du second alinéa est remplacé par le tableau suivant :
 
 <!-- tableau id=p089-t290 pages=89 -->
-(30) «
+- **Titre** : (30) «
 
 | Produits | Tarif (€/hL) | Pourcentage cible |
 | --- | --- | --- |
@@ -3043,7 +3034,7 @@ pas 0,005 g/litre 11 Hectolitre 67,29
 (47) « C. – Pour l’application du 1° du 1 du B, ne sont pas prises en compte les quantités d’énergie issues de matières premières mentionnées ci-dessous excédant le seuil indiqué, apprécié par catégorie :
 
 <!-- tableau id=p090-t254 pages=90 -->
-(48) «
+- **Titre** : (48) «
 
 | Catégorie de matières premières | Seuil pour les essences | Seuil pour les gazoles | Seuil pour les carburéacteurs |
 | --- | --- | --- | --- |
@@ -3058,7 +3049,7 @@ pas 0,005 g/litre 11 Hectolitre 67,29
 (49) « D. – Pour l’application des 1° et 2° du 1 du B, ne sont pas prises en compte les quantités d’énergie autres que celles issues des matières premières avancées contenues dans les produits inclus dans l’assiette et conduisant à excéder la différence entre le pourcentage cible mentionné au IV et le montant indiqué dans le tableau suivant :
 
 <!-- tableau id=p090-t500 pages=90 -->
-(50) «
+- **Titre** : (50) «
 
 | Essences | Gazoles | Carburéacteurs |
 | --- | --- | --- |
@@ -3068,7 +3059,7 @@ pas 0,005 g/litre 11 Hectolitre 67,29
 (51) « E. – Pour l’application des 1° et 2° du 1 du B, les quantités d’énergie sont comptabilisées après application du coefficient indiqué dans le tableau suivant, pour une fraction qui ne peut, après application de ce coefficient, excéder le seuil indiqué dans ce même tableau. Au-delà de ce seuil, les quantités d’énergie sont comptabilisées à leur valeur réelle, le cas échéant dans les limites prévues au C ou au D.
 
 <!-- tableau id=p090-t605 pages=90 -->
-(52) «
+- **Titre** : (52) «
 
 | Energie › Énergie issue des matières premières avancées, autres que | Coefficient multiplicatif | Seuil pour les essences différence entre le | Seuil pour les gazoles différence entre le | Seuil pour les carburéacteurs |
 | --- | --- | --- | --- | --- |
@@ -3695,10 +3686,8 @@ Le III du présent dispositif précise les modalités de minoration des variable
 
 (1) Pour 2021, les prélèvements opérés sur les recettes sur les recettes de l'État au profit des collectivités territoriales sont évalués à 43 248 126 109 € qui se répartissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p109-t262 pages=109-110 -->
-(2)
+- **Titre** : (2)
 
 | Intitulé du prélèvement | Montant (en euros) |
 | --- | --- |
@@ -4152,7 +4141,9 @@ L'augmentation de la prévision du PSR-UE en 2021 par rapport à la prévision i
 
 (1) I. - Pour 2021, les ressources affectées au budget, évaluées dans l’état A annexé à la présente loi, les plafonds des charges et l’équilibre général qui en résulte sont fixés aux montants suivants :
 
-<!-- tableau id=p123-t344 pages=123 unite="(en millions d'euros*)" -->
+<!-- tableau id=p123-t344 pages=123 -->
+- **Unité** : (en millions d'euros*)
+
 |  | RESSOURCES | CHARGES | SOLDES |
 | --- | --- | --- | --- |
 | Budget général |  |  |  |
@@ -4189,8 +4180,9 @@ L'augmentation de la prévision du PSR-UE en 2021 par rapport à la prévision i
 
 (2) II. - Pour 2021 :
 
-<!-- tableau id=p124-t158 pages=124 unite="(En milliards d’euros)" -->
-(3) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
+<!-- tableau id=p124-t158 pages=124 -->
+- **Titre** : (3) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
+- **Unité** : (En milliards d’euros)
 
 | Besoin de financement |  |
 | --- | --- |
@@ -4343,10 +4335,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 
 (1) Le plafond des autorisations d’emplois de l’État, pour 2021, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p131-t336 pages=131 -->
-(2)
+- **Titre** : (2)
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en ETPT |
 | --- | --- |
@@ -4408,10 +4398,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 
 (1) I. Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2021, exprimé en équivalents temps plein travaillé, est fixé à 405 152 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p133-t249 pages=133-135 -->
-(2)
+- **Titre** : (2)
 
 | Mission / Programme | Plafond exprimé en ETPT |
 | --- | --- |
@@ -4529,10 +4517,8 @@ Enfin, le présent article revient sur une disposition dérogatoire au plafond d
 
 (1) I. - Pour 2021, le plafond des autorisations d’emplois des agents de droit local des établissements à autonomie financière mentionnés à l’article 66 de la loi de finances pour 1974 (n° 73-1150 du 27 décembre 1973), exprimé en équivalents temps plein, est fixé à 3 411. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p137-t261 pages=137 -->
-(2)
+- **Titre** : (2)
 
 | MISSION / PROGRAMME | PLAFOND exprimé en équivalents temps plein |
 | --- | --- |
@@ -4559,10 +4545,8 @@ Comme en 2020, ce plafond s’applique aux seuls agents de droit local recrutés
 
 (1) Pour 2021, le plafond des autorisations d’emplois de diverses autorités publiques dont les effectifs ne sont pas inclus dans un plafond d’autorisation des emplois rémunérés par l’État, exprimé en équivalents temps plein travaillé, est fixé à 2 621 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p138-t261 pages=138 -->
-(2)
+- **Titre** : (2)
 
 |  | PLAFOND exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -4608,10 +4592,8 @@ Les  plafonds des autres entités sont stables par rapport à 2020.
 
 (1) Les reports de 2020 sur 2021 susceptibles d’être effectués à partir des programmes mentionnés dans le tableau figurant ci-dessous ne pourront excéder le montant des crédits ouverts sur ces mêmes programmes par la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
-###### (2)
-
 <!-- tableau id=p140-t322 pages=140 -->
-(2)
+- **Titre** : (2)
 
 | INTITULE DU PROGRAMME 2020 | INTITULE DE LA MISSION DE RATTACHEMENT 2020 | INTITULE DU PROGRAMME 2021 | INTITULE DE LA MISSION DE RATTACHEMENT 2021 |
 | --- | --- | --- | --- |
@@ -5768,10 +5750,9 @@ Olivier DUSSOPT
 
 #### ÉTAT A (Article 32 du Projet de loi) Voies et moyens
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p180-t260 pages=180-184 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p180-t260 pages=180-184 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2021 |
 | --- | --- | --- |
@@ -5964,10 +5945,9 @@ BUDGET GÉNÉRAL
 <!-- p. 185 -->
 <!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 185 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p185-t192 pages=185 unite="(en euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p185-t192 pages=185 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (en euros)
 
 | Intitulé de la recette | Évaluation pour 2021 |
 | --- | --- |
@@ -6000,10 +5980,9 @@ Récapitulation des recettes du budget général
 <!-- p. 186 -->
 <!-- entete-page: 186 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2021 -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p186-t192 pages=186 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p186-t192 pages=186 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2021 |
 | --- | --- | --- |
@@ -6049,10 +6028,9 @@ BUDGETS ANNEXES
 <!-- p. 187 -->
 <!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 187 -->
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p187-t192 pages=187-190 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p187-t192 pages=187-190 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2021 |
 | --- | --- | --- |
@@ -6166,10 +6144,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 191 -->
 <!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 191 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p191-t192 pages=191-192 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p191-t192 pages=191-192 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2021 |
 | --- | --- | --- |
@@ -6231,10 +6208,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT B (Article 33 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p193-t262 pages=193-198 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p193-t262 pages=193-198 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6474,10 +6450,9 @@ BUDGET GÉNÉRAL
 
 #### ÉTAT C (Article 34 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p199-t262 pages=199 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p199-t262 pages=199 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6498,10 +6473,9 @@ BUDGETS ANNEXES
 
 #### ÉTAT D (Article 35 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p200-t278 pages=200 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p200-t278 pages=200 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6538,10 +6512,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 201 -->
 <!-- entete-page: PLF 2021 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 201 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p201-t192 pages=201-202 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p201-t192 pages=201-202 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6589,10 +6562,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT E (Article 36 du projet de loi) Répartition des autorisations de découvert
 
-### COMPTES DE COMMERCE
-
-<!-- tableau id=p203-t262 pages=203 unite="(en euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p203-t262 pages=203 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -6611,10 +6583,9 @@ COMPTES DE COMMERCE
 |  | Total | 20 518 709 800 |
 <!-- /tableau -->
 
-### COMPTES D'OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p203-t592 pages=203 unite="(en euros)" -->
-COMPTES D'OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p203-t592 pages=203 -->
+- **Titre** : COMPTES D'OPÉRATIONS MONÉTAIRES
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -6631,10 +6602,8 @@ COMPTES D'OPÉRATIONS MONÉTAIRES
 <!-- p. 206 -->
 <!-- entete-page: 206 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-#### Présentation des recettes et dépenses budgétaires pour 2021 en une section de fonctionnement et une section d'investissement
-
 <!-- tableau id=p206-t184 pages=206-207 -->
-Présentation des recettes et dépenses budgétaires pour 2021 en une section de fonctionnement et une section d'investissement
+- **Titre** : Présentation des recettes et dépenses budgétaires pour 2021 en une section de fonctionnement et une section d'investissement
 
 | I.Section de fonctionnement (en Md€) |  |  |  |
 | --- | --- | --- | --- |
@@ -6678,10 +6647,9 @@ Présentation des recettes et dépenses budgétaires pour 2021 en une section de
 
 #### Tableaux d’évolution des dépenses et observations générales
 
-#### 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2021 à ceux votés pour 2020 (hors fonds de concours)
-
-<!-- tableau id=p208-t232 pages=208 unite="(en euros)" -->
-\1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2021 à ceux votés pour 2020 (hors fonds de concours)
+<!-- tableau id=p208-t232 pages=208 -->
+- **Titre** : 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2021 à ceux votés pour 2020 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -6718,7 +6686,9 @@ Présentation des recettes et dépenses budgétaires pour 2021 en une section de
 <!-- p. 209 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 209 -->
 
-<!-- tableau id=p209-t117 pages=209-213 unite="(en euros)" -->
+<!-- tableau id=p209-t117 pages=209-213 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Transformation et fonction publiques | 549 142 794 | 335 087 100 | 644 755 369 | 714 197 123 |
@@ -6879,10 +6849,9 @@ Présentation des recettes et dépenses budgétaires pour 2021 en une section de
 <!-- p. 214 -->
 <!-- entete-page: 214 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-#### 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2021 à ceux votés pour 2020 (hors fonds de concours)
-
-<!-- tableau id=p214-t188 pages=214 unite="(en euros)" -->
-\2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2021 à ceux votés pour 2020 (hors fonds de concours)
+<!-- tableau id=p214-t188 pages=214 -->
+- **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2021 à ceux votés pour 2020 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics |
 | --- | --- | --- | --- | --- |
@@ -6890,10 +6859,8 @@ Présentation des recettes et dépenses budgétaires pour 2021 en une section de
 | › | LFI 2020 | PLF 2021 | LFI 2020 | PLF 2021 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p214-t297 pages=214 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -6913,7 +6880,9 @@ Missions constituées de dotations
 <!-- p. 215 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 215 -->
 
-<!-- tableau id=p215-t131 pages=215-217 unite="(en euros)" -->
+<!-- tableau id=p215-t131 pages=215-217 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 2. Dépenses de Autorisations d’engagement › LFI 2020 | personnel › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -7009,17 +6978,17 @@ Missions constituées de dotations
 <!-- p. 218 -->
 <!-- entete-page: 218 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-<!-- tableau id=p218-t139 pages=218 unite="(en euros)" -->
+<!-- tableau id=p218-t139 pages=218 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement | Titre 3. Dépenses de fonctionnement | Titre 3. Dépenses de fonctionnement | Titre 3. Dépenses de fonctionnement | Titre 3. Dépenses de fonctionnement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
 | › | LFI 2020 | PLF 2021 | LFI 2020 | PLF 2021 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p218-t247 pages=218 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7058,7 +7027,9 @@ Missions constituées de dotations
 <!-- p. 219 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 219 -->
 
-<!-- tableau id=p219-t117 pages=219 unite="(en euros)" -->
+<!-- tableau id=p219-t117 pages=219 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2020 | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Enseignement scolaire | 717 003 486 | 833 035 905 | 694 101 714 | 757 084 486 |
@@ -7087,10 +7058,8 @@ Missions constituées de dotations
 | › Conduite et soutien des politiques sanitaires et sociales | 752 278 438 | 755 417 076 | 724 003 201 | 764 331 375 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p219-t635 pages=219 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7109,7 +7078,9 @@ Missions ministérielles
 <!-- p. 220 -->
 <!-- entete-page: 220 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-<!-- tableau id=p220-t117 pages=220-222 unite="(en euros)" -->
+<!-- tableau id=p220-t117 pages=220-222 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2020 | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Diplomatie culturelle et d'influence | 515 880 905 | 521 480 905 | 515 880 905 | 521 480 905 |
@@ -7197,7 +7168,9 @@ Missions ministérielles
 <!-- p. 223 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 223 -->
 
-<!-- tableau id=p223-t131 pages=223 unite="(en euros)" -->
+<!-- tableau id=p223-t131 pages=223 -->
+- **Unité** : (en euros)
+
 | Titre 4. Charges de la dette de l’État › Mission / Programme | Titre 4. Charges de la dette de l’État › Autorisations d’engagement › LFI 2020 | Titre 4. Charges de la dette de l’État › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -7212,7 +7185,9 @@ Missions ministérielles
 <!-- p. 224 -->
 <!-- entete-page: 224 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-<!-- tableau id=p224-t139 pages=224 unite="(en euros)" -->
+<!-- tableau id=p224-t139 pages=224 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -7221,10 +7196,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p224-t287 pages=224 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7249,10 +7222,8 @@ Missions interministérielles
 | › Recherche culturelle et culture scientifique (ancien) | 503 125 | 0 | 503 125 | 0 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p224-t653 pages=224 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7269,7 +7240,9 @@ Missions ministérielles
 <!-- p. 225 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 225 -->
 
-<!-- tableau id=p225-t117 pages=225 unite="(en euros)" -->
+<!-- tableau id=p225-t117 pages=225 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations d’engagement › LFI 2020 | Titre 5. Dépenses d’investissement › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 48 931 487 | 79 861 486 | 48 931 487 | 79 861 486 |
@@ -7312,7 +7285,9 @@ Missions ministérielles
 <!-- p. 226 -->
 <!-- entete-page: 226 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-<!-- tableau id=p226-t117 pages=226 unite="(en euros)" -->
+<!-- tableau id=p226-t117 pages=226 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses › Mission / Programme | Titre 5. Dépenses › Autorisations d’engagement › LFI 2020 | d’investissement › Autorisations d’engagement | d’investissement › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Conduite et pilotage de la politique de la justice | 71 670 | 328 | 84 891 773 | 142 170 591 | 152 279 471 |
@@ -7335,7 +7310,9 @@ Missions ministérielles
 <!-- p. 227 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 227 -->
 
-<!-- tableau id=p227-t139 pages=227 unite="(en euros)" -->
+<!-- tableau id=p227-t139 pages=227 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -7344,10 +7321,9 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
-<!-- tableau id=p227-t287 pages=227-231 unite="(en euros)" -->
-Missions interministérielles
+<!-- tableau id=p227-t287 pages=227-231 -->
+- **Titre** : Missions interministérielles
+- **Unité** : (en euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7507,7 +7483,9 @@ Missions interministérielles
 <!-- p. 232 -->
 <!-- entete-page: 232 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-<!-- tableau id=p232-t139 pages=232 unite="(en euros)" -->
+<!-- tableau id=p232-t139 pages=232 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -7516,10 +7494,8 @@ Missions interministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p232-t287 pages=232 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7545,10 +7521,8 @@ Missions interministérielles
 | › Enseignement supérieur et recherche agricoles | 15 279 220 | 15 952 447 | 16 141 941 | 16 815 168 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p232-t716 pages=232 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7562,7 +7536,9 @@ Missions ministérielles
 <!-- p. 233 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 233 -->
 
-<!-- tableau id=p233-t117 pages=233 unite="(en euros)" -->
+<!-- tableau id=p233-t117 pages=233 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2020 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Agriculture, alimentation, forêt et affaires rurales | 38 123 | 889 | 35 753 260 | 38 123 889 | 35 465 760 |
@@ -7599,10 +7575,9 @@ Missions ministérielles
 <!-- p. 234 -->
 <!-- entete-page: 234 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-#### 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2021 à ceux votés pour 2020 (budget général ; hors fonds de concours)
-
-<!-- tableau id=p234-t194 pages=234 unite="(en euros)" -->
-\3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2021 à ceux votés pour 2020 (budget général ; hors fonds de concours)
+<!-- tableau id=p234-t194 pages=234 -->
+- **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2021 à ceux votés pour 2020 (budget général ; hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre / Catégorie | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -7636,10 +7611,9 @@ Missions ministérielles
 <!-- p. 235 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 235 -->
 
-#### 4. Tableau d’évolution des plafonds d’emplois
-
-<!-- tableau id=p235-t166 pages=235-236 unite="(en ETPT)" -->
-\4. Tableau d’évolution des plafonds d’emplois
+<!-- tableau id=p235-t166 pages=235-236 -->
+- **Titre** : 4. Tableau d’évolution des plafonds d’emplois
+- **Unité** : (en ETPT)
 
 | Ministère ou budget annexe / Programme | Emplois 2020 | Emplois 2021 |
 | --- | --- | --- |
@@ -7722,10 +7696,9 @@ Missions ministérielles
 <!-- p. 237 -->
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 237 -->
 
-#### 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2021 à celles de 2020
-
-<!-- tableau id=p237-t162 pages=237 unite="(en euros)" -->
-\5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2021 à celles de 2020
+<!-- tableau id=p237-t162 pages=237 -->
+- **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2021 à celles de 2020
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations | d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7734,10 +7707,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p237-t303 pages=237 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7775,7 +7746,9 @@ Missions interministérielles
 <!-- p. 238 -->
 <!-- entete-page: 238 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-<!-- tableau id=p238-t117 pages=238-239 unite="(en euros)" -->
+<!-- tableau id=p238-t117 pages=238-239 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Solidarité, insertion et égalité des chances | 475 000 | 805 000 | 475 000 | 805 000 |
@@ -7850,10 +7823,9 @@ Missions interministérielles
 <!-- p. 240 -->
 <!-- entete-page: 240 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
-#### 6. Présentation, regroupée par ministère, des crédits proposés pour 2021 par programme du budget général
-
-<!-- tableau id=p240-t194 pages=240-243 unite="(en euros)" -->
-\6. Présentation, regroupée par ministère, des crédits proposés pour 2021 par programme du budget général
+<!-- tableau id=p240-t194 pages=240-243 -->
+- **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2021 par programme du budget général
+- **Unité** : (en euros)
 
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8013,10 +7985,9 @@ Missions interministérielles
 
 #### Tableaux de synthèse des comptes spéciaux
 
-###### Solde des comptes spéciaux
-
-<!-- tableau id=p244-t229 pages=244 unite="(en euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p244-t229 pages=244 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2020 | PLF 2021 |
 | --- | --- | --- |
@@ -8035,10 +8006,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-###### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p244-t524 pages=244 unite="(en euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p244-t524 pages=244 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2020 | PLF 2021 |
 | --- | --- | --- |

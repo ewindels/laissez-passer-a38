@@ -340,10 +340,8 @@ Fonds propres Dotations non consommables Dotations décennales
 <!-- p. 16 -->
 <!-- entete-page: 16 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN GLOBAL DE LA MISE EN ŒUVRE DU PIA PLF 2021 -->
 
-### TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CRÉDITS PAR ACTION DU PIA 1 EN M€
-
 <!-- tableau id=p016-t162 pages=16 -->
-TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CRÉDITS PAR ACTION DU PIA 1 EN M€
+- **Titre** : TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CRÉDITS PAR ACTION DU PIA 1 EN M€
 
 | ACTIONS PIA 1 | Opérateurs | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | au 01/01/2017 | Au 01/01/2018 | Au 30/06/2019 | Au 30/06/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -394,16 +392,14 @@ TABLEAU 1 : ÉVOLUTION DE LA RÉPARTITION DES CRÉDITS PAR ACTION DU PIA 1 EN M�
 | Recherche dans le domaine aéronautique | ONERA | 1 500 | 1 500 | 1 500 | 1 500 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 | 1 685 |
 | TOTAL |  | 34 640 | 34 640 | 34 967 | 34 967 | 34 684 | 34 002 | 34 262 | 34 262 | 34 229 | 33 857 | 33 608 |
 
-* y compris intérêts redéployés en 2012 et 2016
+- **Note** : * y compris intérêts redéployés en 2012 et 2016
 <!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN GLOBAL DE LA MISE EN ŒUVRE DU PIA 17 -->
 
-### TABLEAU 2 : ÉVOLUTION DE LA RÉPARTITION DES CRÉDITS PAR ACTION DU PIA 2 EN M€
-
 <!-- tableau id=p017-t162 pages=17 -->
-TABLEAU 2 : ÉVOLUTION DE LA RÉPARTITION DES CRÉDITS PAR ACTION DU PIA 2 EN M€
+- **Titre** : TABLEAU 2 : ÉVOLUTION DE LA RÉPARTITION DES CRÉDITS PAR ACTION DU PIA 2 EN M€
 
 | ACTIONS PIA 2 | Opérateur | LFI 2014 | Fin 2014 | Fin 2015 | Mi 2016 | au 01/01/2017 | Au 01/01/2018 | Au 30/06/2019 | Au 30/06/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,16 +436,14 @@ TABLEAU 2 : ÉVOLUTION DE LA RÉPARTITION DES CRÉDITS PAR ACTION DU PIA 2 EN M�
 | Démonstrateurs technologiques aéronautiques | ONERA | 1 220 | 1 009 | 1 009 | 1 009 | 1 009 | 1 009 | 1 009 | 679 |
 | TOTAL |  | 12 000 | 12 282 | 12 964 | 12 864 | 12 779 | 12 813 | 12 851 | 12 537 |
 
-* y compris intérêts redéployés en 2012 et 2016
+- **Note** : * y compris intérêts redéployés en 2012 et 2016
 <!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN GLOBAL DE LA MISE EN ŒUVRE DU PIA PLF 2021 -->
 
-### TABLEAU 3 : ÉVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
-
 <!-- tableau id=p018-t123 pages=18 -->
-TABLEAU 3 : ÉVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
+- **Titre** : TABLEAU 3 : ÉVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
 
 | PIA 1 et 2 - missions et programmes | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +582,7 @@ Les enveloppes du PIA 3 n’ont évolué qu’à la marge et n’ont pas connu d
 Les redéploiements effectués en loi de finances rectificative pour 2018 ont été de trois natures : des redéploiements internes au PIA 1 et 2, des redéploiements des PIA 1 et 2 vers le PIA 3 ainsi que des redéploiements internes au PIA 3.
 
 <!-- tableau id=p020-t220 pages=20 -->
-1/ Redéploiements PIA 1&2
+- **Titre** : 1/ Redéploiements PIA 1&2
 
 | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programm e | Actions bénéficiaires | PIA | Opérateur "receveur" | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -601,7 +595,7 @@ Les redéploiements effectués en loi de finances rectificative pour 2018 ont é
 <!-- /tableau -->
 
 <!-- tableau id=p020-t384 pages=20 -->
-2/ Redéploiements PIA 1 et 2 vers PIA 3
+- **Titre** : 2/ Redéploiements PIA 1 et 2 vers PIA 3
 
 | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programm e | Actions bénéficiaires | PIA | Opérateur "receveur" | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -610,7 +604,7 @@ Les redéploiements effectués en loi de finances rectificative pour 2018 ont é
 <!-- /tableau -->
 
 <!-- tableau id=p020-t482 pages=20 -->
-3/ Redéploiements internes PIA 3
+- **Titre** : 3/ Redéploiements internes PIA 3
 
 | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programm e | Actions bénéficiaires | PIA | Opérateur "receveur" | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -634,7 +628,7 @@ Les redéploiements effectués en loi de finances rectificative pour 2019 ont é
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN GLOBAL DE LA MISE EN ŒUVRE DU PIA 21 -->
 
 <!-- tableau id=p021-t125 pages=21 -->
-1/ Redéploiements PIA 1&2 > actions PIA 1&2
+- **Titre** : 1/ Redéploiements PIA 1&2 > actions PIA 1&2
 
 | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programme | Actions cibles | PIA | Opérateur "receveur " | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,7 +638,7 @@ Les redéploiements effectués en loi de finances rectificative pour 2019 ont é
 <!-- /tableau -->
 
 <!-- tableau id=p021-t238 pages=21 -->
-2/ Redéploiements PIA 1&2 > actions PIA 3 (rétablissement de crédits sur la mission IA)
+- **Titre** : 2/ Redéploiements PIA 1&2 > actions PIA 3 (rétablissement de crédits sur la mission IA)
 
 | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programme | Actions cibles | PIA | Opérateur "receveur " | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -657,7 +651,7 @@ Les redéploiements effectués en loi de finances rectificative pour 2019 ont é
 <!-- /tableau -->
 
 <!-- tableau id=p021-t413 pages=21 -->
-3/ Redéploiements PIA 3
+- **Titre** : 3/ Redéploiements PIA 3
 
 | Actions contributrices | PIA | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programme | Actions cibles | PIA | Opérateur "receveur" | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,7 +757,7 @@ Les sources du cofinancement se composent notamment de :
 <!-- entete-page: 26 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN GLOBAL DE LA MISE EN ŒUVRE DU PIA PLF 2021 -->
 
 <!-- tableau id=p026-t131 pages=26 -->
-La répartition exhaustive par action et par catégorie figure dans le tableau ci-dessous.
+- **Titre** : La répartition exhaustive par action et par catégorie figure dans le tableau ci-dessous.
 
 | En M€ | Etat (hors PIA) | Opérateur | Privé | Public | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -870,10 +864,8 @@ S’agissant des fonds d’investissements, fonds directs et fonds de fonds, il 
 <!-- p. 28 -->
 <!-- entete-page: 28 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN GLOBAL DE LA MISE EN ŒUVRE DU PIA PLF 2021 -->
 
-### RETOURS FINANCIERS RÉALISÉS ET ESTIMÉS AU 30 JUIN 2020
-
 <!-- tableau id=p028-t120 pages=28 -->
-RETOURS FINANCIERS RÉALISÉS ET ESTIMÉS AU 30 JUIN 2020
+- **Titre** : RETOURS FINANCIERS RÉALISÉS ET ESTIMÉS AU 30 JUIN 2020
 
 | Montants en M€ › Nature | Montants en M€ › Actions | Montants en M€ › Opérateur | ROI réalisés › 2011 | ROI réalisés › 2012 | ROI réalisés › 2013 | ROI réalisés › 2014 | ROI réalisés › 2015 | ROI réalisés › 2016 | ROI réalisés › 2017 | ROI réalisés › 2018 | ROI réalisés › 2019 | ROI prévisionnels › 2020 | ROI prévisionnels › 2021 | ROI prévisionnels › 2022 | ROI prévisionnels › 2023 | ROI prévisionnels › à partir de 2024 | Tt l é é l oa g n ra |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,7 +953,7 @@ Certains projets pour lesquels l’État attendait des retours financiers ont d�
 #### Pertes
 
 <!-- tableau id=p030-t256 pages=30 -->
-Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul) :
+- **Titre** : Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul) :
 
 | Opérateur | Date | Pertes (en M€) |
 | --- | --- | --- |
@@ -1008,7 +1000,7 @@ La CDC bénéficie d’un objectif de plafond de frais de gestion définie dans 
 Bpifrance et l’ONERA5 bénéficient également de frais de gestion, plafonnés pour l’ensemble des postes de dépenses (personnels et autres frais) et définis dans les conventions pour chaque action.
 
 <!-- tableau id=p031-t241 pages=31 -->
-Les dispositions relatives aux frais de gestion des fonds d’investissement directs et des fonds de fonds figurent dans les règlements des fonds et ne sont donc pas présentées dans le présent rapport.
+- **Titre** : Les dispositions relatives aux frais de gestion des fonds d’investissement directs et des fonds de fonds figurent dans les règlements des fonds et ne sont donc pas présentées dans le présent rapport.
 
 | En K€ | Enveloppe totale tous PIA au 30 juin 2020 (1) | Définition du plafond de frais de gestion | Frais de gestion réalisés 2018 | Frais de gestion réalisés 2019 | Frais de gestion prévisionnels 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1020,7 +1012,7 @@ Les dispositions relatives aux frais de gestion des fonds d’investissement dir
 | ONERA | 2 363 500 | 0,2% | 291 | 270 | 299 |
 | Total | 42 616 412 |  | 25 754 | 26 492 |  |
 
-* en cours de validation par le SGPI
+- **Note** : * en cours de validation par le SGPI
 <!-- /tableau -->
 
 (1) les enveloppes BPI et CDC correspondent à la somme des actions concernées par la facturation des frais de gestion
@@ -1077,10 +1069,8 @@ Cette première section distingue les actions relevant de l’enseignement scola
 
 À titre liminaire, le tableau infra récapitule les aspects financiers (hors frais de gestion) et le nombre de projets au 30 juin 2020 des actions de cette partie.
 
-### Aspects financiers au 30 juin 2020 (hors frais de gestion)
-
 <!-- tableau id=p035-t586 pages=35 -->
-Aspects financiers au 30 juin 2020 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2020 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements | Engagements Contractualisations Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1304,10 +1294,8 @@ Pour 2020, l’objectif est de solder les derniers projets restants pour permett
 
 À titre liminaire, le tableau infra récapitule les aspects financiers de deux programmes du PIA 3 (hors frais de gestion) et le nombre de projets au 30 juin 2020 des actions de cette partie. Les aspects financiers relatifs aux IDEFI sont détaillés dans la partie dédiée. La composition des IDEFI fait également l’objet d’une présentation en annexe 2.
 
-### Aspects financiers au 30 juin 2020 (hors frais de gestion)
-
 <!-- tableau id=p041-t658 pages=41 -->
-Aspects financiers au 30 juin 2020 (hors frais de gestion)
+- **Titre** : Aspects financiers au 30 juin 2020 (hors frais de gestion)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,7 +1315,7 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 - les IDEFI visent à soutenir des initiatives ambitieuses, à la hauteur des standards internationaux, et emblématiques d’une offre d’enseignement supérieur renouvelée, ainsi qu’à promouvoir de véritables démonstrateurs qui préfigurent, à tous les niveaux de formation, les formations universitaires de demain par de nouvelles démarches de formation, de nouveaux contenus et de nouvelles méthodes ;
 
 <!-- tableau id=p042-t197 pages=42 -->
-• les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
+- **Titre** : • les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
 | Montants en M€ | Nombre de projets | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC | Montant contractualisé DNC | Contractualisations | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1418,7 +1406,7 @@ L'action « Territoires d'innovation pédagogique » (TIP), encadrée en partie 
 Cette action vise à financer des innovations dans le domaine éducatif, principalement pour l’enseignement scolaire et la transition avec l’enseignement supérieur. Elle se compose désormais de quatre volets détaillés infra.
 
 <!-- tableau id=p044-t458 pages=44 -->
-Au 30 juin 2020, l’action a engagé à hauteur de 158 M€ (contre 5,3 M€ au 30 juin 2019), le dispositif est en pleine phase de déploiement.
+- **Titre** : Au 30 juin 2020, l’action a engagé à hauteur de 158 M€ (contre 5,3 M€ au 30 juin 2019), le dispositif est en pleine phase de déploiement.
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Nombre de projets | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,10 +1544,8 @@ Les projets d’Instituts Convergence réunissent trois conditions. La première
 <!-- p. 49 -->
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 49 -->
 
-### Liste des « Instituts Convergence »
-
 <!-- tableau id=p049-t130 pages=49 -->
-Liste des « Instituts Convergence »
+- **Titre** : Liste des « Instituts Convergence »
 
 | Acronyme du Projet | Intitulé de l’Institut Convergences | Porteur du projet | Montant en M€ (DC+intérêts DNC) |
 | --- | --- | --- | --- |
@@ -1782,7 +1768,7 @@ En 2019, les SATT ont engagé 56 M€ dans des nouveaux projets de maturation po
 S’agissant des expérimentations complémentaires des SATT pour un montant de 30 M€, 4 expérimentations ont ainsi été expertisées en 2019 (C-Valo, Alienor Transfert, Clermont Auvergne Innovation, SATT Aquitaine Science Transfert) et soutenues en complément de Normandie Valorisation et PSL Valorisation déjà créées. La contractualisation est en cours.
 
 <!-- tableau id=p057-t206 pages=57 -->
-Les indicateurs de réalisation suivants mesurent le flux de l’année 2019 par rapport au flux de l’année 2018 pour les 13 SATT en activité ainsi que pour les expérimentations complémentaires en cours.
+- **Titre** : Les indicateurs de réalisation suivants mesurent le flux de l’année 2019 par rapport au flux de l’année 2018 pour les 13 SATT en activité ainsi que pour les expérimentations complémentaires en cours.
 
 | Indicateur | Valeur mesurée au 31/12/2018(en flux du 01/01/2018AU 31/12/2018) | Valeur mesurée au 31/12/2019 (en flux du 01/01/2019 AU 31/12/2019) |
 | --- | --- | --- |
@@ -1990,7 +1976,7 @@ On observe une légère augmentation du nombre de partenaires privés (539 à fi
 <!-- entete-page: 62 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA PLF 2021 -->
 
 <!-- tableau id=p062-t131 pages=62 -->
-Les indicateurs d’impact figurent dans le tableau infra.
+- **Titre** : Les indicateurs d’impact figurent dans le tableau infra.
 
 | Indicateur › Fondateurs et partenaires pluriannuels – secteur privé › Fondateurs et partenaires pluriannuels – secteur public › Partenaires sur projets cofinanceurs de l’IRT - dont fondateurs › Partenaires sur projets non-cofinanceurs de l’IRT - dont fondateurs | Valeur mesurée au 31/12/2019 (cumul 2012 - 2019) › 539 (flux 2019) › 126 (flux 2019) › 540 (flux 2019) › 116 (flux 2019) |  | Valeur mesurée au 31/12/2019 (cumul 2012 - 2019) › 539 (flux 2019) › 126 (flux 2019) › 540 (flux 2019) › 116 (flux 2019) |
 | --- | --- | --- | --- |
@@ -2042,7 +2028,7 @@ L’État évalue régulièrement les instituts et vérifie notamment leur capac
 En 2018 et 2019, les évaluations triennales ont été menées sur Supergrid, France Energies Marines (FEM) et Géodénergies. Pour Supergrid et FEM, les évaluations se sont avérées positives. En revanche, l’évaluation de Géodénergies n’a pas été satisfaisante et l’ANR a constaté que, depuis son lancement, Geodenergies n’avait pas posé les bases attendues d’un ITE. Il a donc été décidé de cesser son financement.
 
 <!-- tableau id=p063-t323 pages=63 -->
-Il existe aujourd’hui les 8 structures ITE suivantes :
+- **Titre** : Il existe aujourd’hui les 8 structures ITE suivantes :
 
 | ITE en activité | Région | Thématique |
 | --- | --- | --- |
@@ -2588,7 +2574,7 @@ En conséquence, il a été décidé de créer 6 sous-actions à l’action « S
 Le bilan financier au 30 juin 2020 de l’ensemble de l’action figure dans le tableau ci-dessous :
 
 <!-- tableau id=p080-t442 pages=80 -->
-Le tableau infra présente l’objectif de l’action, le nombre de projets financés dans le cadre des 6 sous-actions (2 vagues pour chacune, à l’exception de « cohortes »), et l’état de la mise en œuvre.
+- **Titre** : Le tableau infra présente l’objectif de l’action, le nombre de projets financés dans le cadre des 6 sous-actions (2 vagues pour chacune, à l’exception de « cohortes »), et l’état de la mise en œuvre.
 
 | Sous-action | Objectifs | Nombre de projets | Statut |
 | --- | --- | --- | --- |
@@ -2958,10 +2944,8 @@ Un des projets a été remboursé volontairement en mars 2020 (rachat de la soci
 <!-- p. 91 -->
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITÉS STRATÉGIQUES DU PIA 91 -->
 
-### Indicateurs d’impact au 30 juin 2020
-
 <!-- tableau id=p091-t132 pages=91 -->
-Indicateurs d’impact au 30 juin 2020
+- **Titre** : Indicateurs d’impact au 30 juin 2020
 
 | Indicateur |  | Valeurs cibles pour les 3 projets restants à compter de 2020 |
 | --- | --- | --- |
@@ -3374,10 +3358,8 @@ En 2018, 6 projets supplémentaires ont pu être sélectionnés à partir des re
 
 - Sciences comportementales et nudge : 1 M€
 
-### Indicateurs par appels à projets au 30/06/2020
-
 <!-- tableau id=p102-t262 pages=102 -->
-Indicateurs par appels à projets au 30/06/2020
+- **Titre** : Indicateurs par appels à projets au 30/06/2020
 
 | Projets | Indicateur de résultat | Valeur mesurée au 30/06/20 |
 | --- | --- | --- |
@@ -3493,7 +3475,7 @@ Au 30 juin 2020, le portefeuille du FNA est composé de 29 Fonds, et le montant 
 Au 31 décembre 2019, 470 entreprises ont été financées pour un montant total de 640 M€. Sur l’année 2019, 42 nouvelles entreprises ont ainsi été financées contre 50 en 2018 et 69 en 2017.Le secteur du digital représente 44 % des montants investis, devant les sciences de la vie (38 %) et les technologies propres (18 %). Au 30 juin 2020, Les entreprises financées ont levé 2 475 M€ auprès d’investisseurs tiers, publics ou privés.
 
 <!-- tableau id=p105-t345 pages=105 -->
-Les indicateurs de résultat sont détaillés dans le tableau infra.
+- **Titre** : Les indicateurs de résultat sont détaillés dans le tableau infra.
 
 | Indicateur | Valeur mesurée au 31/12/2019 |
 | --- | --- |
@@ -3536,7 +3518,7 @@ Les instruments financiers du PIA ESS (contrat d’apport associatif et prêt pa
 Par son mode d’intervention, le PIA ESS a fortement renforcé des acteurs majeurs du financement de l’ESS en France, de manière très ciblée (réseau France active et PARGEST notamment). Il a en revanche eu un effet moins significatif sur l’ouverture effective d’autres partenaires financiers à l’ESS.
 
 <!-- tableau id=p106-t574 pages=106 -->
-Les données issues des indicateurs au 30 juin 2020 figurent dans le tableau infra.
+- **Titre** : Les données issues des indicateurs au 30 juin 2020 figurent dans le tableau infra.
 
 | Indicateur | Valeur mesurée 30/06/2019 | Valeur mesurée 30/06/2020 |
 | --- | --- | --- |
@@ -3674,10 +3656,8 @@ Sa doctrine d’action comporte désormais trois volets :
 
 ### Annexe 1 : Évolution des enveloppes des actions par mission et programme budgétaire
 
-### Mission « Recherche et enseignement supérieur »
-
 <!-- tableau id=p111-t221 pages=111 -->
-Mission « Recherche et enseignement supérieur »
+- **Titre** : Mission « Recherche et enseignement supérieur »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3721,10 +3701,8 @@ Mission « Recherche et enseignement supérieur »
 | PIA 1 + 2 | total (M€) | - | - | - | - | 27 359 | 27 559 | 27 662 | 27 727 | 27 777 | 27 778 | 27 488 |
 <!-- /tableau -->
 
-### Mission « Enseignement scolaire »
-
 <!-- tableau id=p111-t632 pages=111 -->
-Mission « Enseignement scolaire »
+- **Titre** : Mission « Enseignement scolaire »
 
 | PIA 1 - programme et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3741,10 +3719,8 @@ Mission « Enseignement scolaire »
 <!-- p. 112 -->
 <!-- entete-page: 112 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2021 -->
 
-### Mission « Travail et Emploi »
-
 <!-- tableau id=p112-t131 pages=112 -->
-Mission « Travail et Emploi »
+- **Titre** : Mission « Travail et Emploi »
 
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3756,10 +3732,8 @@ Mission « Travail et Emploi »
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 566 | 556 | 556 | 556 | 551 |
 <!-- /tableau -->
 
-### Mission « Sport, jeunesse et vie associative »
-
 <!-- tableau id=p112-t280 pages=112 -->
-Mission « Sport, jeunesse et vie associative »
+- **Titre** : Mission « Sport, jeunesse et vie associative »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (annulation) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3767,10 +3741,8 @@ Mission « Sport, jeunesse et vie associative »
 | Favoriser des politiques de jeunesse intégrées à l'échelle d'un territoire | ANRU | 100 | 16 | 84 | 84 | 94 | 94 | 94 | 94 |
 <!-- /tableau -->
 
-### Mission « Cohésion des territoires »
-
 <!-- tableau id=p112-t400 pages=112 -->
-Mission « Cohésion des territoires »
+- **Titre** : Mission « Cohésion des territoires »
 
 | PIA 1 - programme et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3779,10 +3751,8 @@ Mission « Cohésion des territoires »
 | Prime exceptionnelle (FSREH) | ASP | 0 | 0 | 0 | 135 | 135 | 41 | 41 | 41 | 41 | 37 | 37 |
 <!-- /tableau -->
 
-### Mission « Défense »
-
 <!-- tableau id=p112-t516 pages=112 -->
-Mission « Défense »
+- **Titre** : Mission « Défense »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 1 (ouverture) | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3792,10 +3762,8 @@ Mission « Défense »
 | Recherche civile et militaire | CNES |  | 132 |  | 132 | 132 | 132 | 132 | 132 | 132 |
 <!-- /tableau -->
 
-### Mission « Direction de l’action du gouvernement »
-
 <!-- tableau id=p112-t646 pages=112 -->
-Mission « Direction de l’action du gouvernement »
+- **Titre** : Mission « Direction de l’action du gouvernement »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 2014 (annulation) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3806,10 +3774,8 @@ Mission « Direction de l’action du gouvernement »
 <!-- p. 113 -->
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 113 -->
 
-### Mission « Agriculture »
-
 <!-- tableau id=p113-t148 pages=113 -->
-Mission « Agriculture »
+- **Titre** : Mission « Agriculture »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3817,10 +3783,8 @@ Mission « Agriculture »
 | Projets agricoles et agroalimentaires d'avenir | FranceAgriMer | 0 | 120 | 120 | 120 | 120 | 120 | 120 | 120 |
 <!-- /tableau -->
 
-### Mission « Écologie, développement et mobilité durables »
-
 <!-- tableau id=p113-t312 pages=113 -->
-Mission « Écologie, développement et mobilité durables »
+- **Titre** : Mission « Écologie, développement et mobilité durables »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3850,10 +3814,8 @@ Mission « Écologie, développement et mobilité durables »
 <!-- p. 114 -->
 <!-- entete-page: 114 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2021 -->
 
-### Mission « Économie »
-
 <!-- tableau id=p114-t131 pages=114 -->
-Mission « Économie »
+- **Titre** : Mission « Économie »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

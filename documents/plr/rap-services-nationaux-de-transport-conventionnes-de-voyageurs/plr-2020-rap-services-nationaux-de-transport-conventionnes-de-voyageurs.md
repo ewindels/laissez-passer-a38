@@ -239,7 +239,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 298 400 000 | 302 777 363 |  |
 | Total Exécution | 296 692 186 | 276 226 963 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -347,7 +347,7 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 ### INDICATEUR 1.1 – Contribution à l'exploitation ramenée aux véhicules-kilomètres
 
 <!-- tableau id=p016-t274 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -379,7 +379,7 @@ Les contributions à l’exploitation prises en compte pour le calcul des indica
 ### INDICATEUR 1.2 – Taux de remplissage
 
 <!-- tableau id=p016-t699 pages=16 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -437,7 +437,7 @@ La valeur de cet indicateur reste ainsi à confirmer sur la base des éléments 
 ### INDICATEUR 2.1 – Régularité des services nationaux de transport conventionnés à 5 minutes
 
 <!-- tableau id=p018-t238 pages=18 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -466,7 +466,7 @@ La régularité mesurée sur l’année 2020 est légèrement inférieure aux pr
 La régularité moyenne de chacune des lignes du périmètre conventionné sur les mois de janvier à décembre 2020 est précisée à titre indicatif dans le tableau ci-après :
 
 <!-- tableau id=p019-t184 pages=19 -->
-Régularité à 5 minutes des TET de jour pour l’année 2020
+- **Titre** : Régularité à 5 minutes des TET de jour pour l’année 2020
 
 |  |  |  |
 | --- | --- | --- |
@@ -496,10 +496,8 @@ Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure artic
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p020-t262 pages=20 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -516,10 +514,8 @@ Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure artic
 | Total des AE consommées |  | 692 186 | 229 400 000 | 230 092 186 |  |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t494 pages=20 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -541,10 +537,8 @@ Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure artic
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t189 pages=21 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -558,10 +552,8 @@ Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure artic
 | Total des AE consommées 1 182 966 261 100 000 |  |  |  |  | 262 282 966 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t380 pages=21 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -575,10 +567,8 @@ Un plan d’action est en cours sur la ligne Bordeaux-Marseille (meilleure artic
 | Total des CP consommés 756 031 265 066 036 |  |  |  |  | 265 822 067 |
 <!-- /tableau -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t608 pages=21 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2019 | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Consommées* en 2020 | Crédits de paiement › Consommés* en 2019 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Consommés* en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -592,7 +582,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | -14 300 000 |  |  | -9 922 637 |  |
 | Total* | 262 282 966 | 231 800 000 | 230 092 186 | 265 822 067 | 236 177 363 | 209 626 963 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -600,10 +590,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p022-t262 pages=22 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -611,10 +599,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 217 034 |  | 5 227 932 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p022-t390 pages=22 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,10 +608,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 14 517 034 |  | 15 150 569 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p022-t518 pages=22 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,10 +623,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p023-t272 pages=23 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,19 +640,16 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 230 092 186 | 230 092 186 | 0 | 209 626 963 | 209 626 963 |
 | Crédits ouverts - crédits consommés |  |  | \+1 707 814 | \+1 707 814 |  | \+26 550 400 | \+26 550 400 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
+- **Note** : Le total « crédits ouverts – crédits consommés » ne correspond pas, pour les autorisations d’engagement, au total des crédits réellement disponibles à fin 2020. En effet, comme indiqué précédemment, un désengagement de 900 000 € d’AE antérieures à 2020 relatives à la compensation 2019 a été opéré en 2020 suite à la signature du troisième avenant à la convention TET 2016-2020 (celui-ci ayant conduit à revoir la compensation prévisionnelle 2019 de 245,9 M€ à 245,0 M€).
 <!-- /tableau -->
-
-NB : Le total « crédits ouverts – crédits consommés » ne correspond pas, pour les autorisations d’engagement, au total des crédits réellement disponibles à fin 2020. En effet, comme indiqué précédemment, un désengagement de 900 000 € d’AE antérieures à 2020 relatives à la compensation 2019 a été opéré en 2020 suite à la signature du troisième avenant à la convention TET 2016-2020 (celui-ci ayant conduit à revoir la compensation prévisionnelle 2019 de 245,9 M€ à 245,0 M€).
 
 Ce désengagement conduit à baisser la consommation d'AE de 900 000 €.
 
 Le total des autorisations d’engagement réellement disponibles à fin 2020 est ainsi de 807 814 €.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p023-t688 pages=23 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -688,10 +667,8 @@ Les ressources de la LFI 2020 ont été complétées par un report de 217 034 �
 
 La loi de finances rectificative du 30 novembre 2020 (LFR 2020) a annulé environ 14,5 M€ d’AE et 15,2 M€ de CP au regard notamment de la réduction du montant de la compensation prévisionnelle 2020 inscrite à l’annexe 10 de la convention d’exploitation suite à la signature du troisième avenant le 26 février 2020 (220,2 M€) par rapport au montant pris comme hypothèse dans le cadre de la LFI 2020 (234,5 M€).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p024-t321 pages=24 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -706,10 +683,8 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 ### DÉPENSES PLURIANNUELLES
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p025-t245 pages=25 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -719,10 +694,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 1 707 814 | dont CP consommés en 2020 sur engagements 2020 (P4) | 208 755 020 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p025-t460 pages=25 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -756,10 +729,8 @@ Les engagements non couverts au 31/12/2020 (P5) comprennent les AE enragées en 
 
 ### ACTION
 
-### 01 – Contribution à l'exploitation des services nationaux de transport conventionnés
-
 <!-- tableau id=p027-t242 pages=27 -->
-01 – Contribution à l'exploitation des services nationaux de transport conventionnés
+- **Titre** : 01 – Contribution à l'exploitation des services nationaux de transport conventionnés
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -769,10 +740,8 @@ Les engagements non couverts au 31/12/2020 (P5) comprennent les AE enragées en 
 
 Les crédits de l’action n° 01 permettent de contribuer à la couverture du déficit courant d’exploitation des lignes de trains d’équilibre du territoire dont l’État est autorité organisatrice, la part de la compensation relative à la contribution de l’État aux investissements relatifs à la maintenance de régénération du matériel roulant existant relevant du second programme de ce compte d’affectation spéciale (programme n° 786).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t445 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -792,10 +761,8 @@ Un premier acompte correspondant à 90% de du montant de cette compensation conv
 
 ### ACTION
 
-### 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
-
 <!-- tableau id=p028-t176 pages=28 -->
-02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
+- **Titre** : 02 – Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -807,10 +774,8 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 
 L’écart en AE par rapport aux prévisions de la LFI 2020 s’explique principalement par la déclaration sans suite de la procédure de mise en concurrence des lignes TET Nantes-Lyon et Nantes-Bordeaux, intervenue à la mi-décembre 2020 (non commande de plusieurs prestations d’assistance en lien avec l’analyse des offres des candidats, les négociations à mener avec ces candidats, la mise au point du contrat d’exploitation, etc.).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t424 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -821,10 +786,8 @@ L’écart en AE par rapport aux prévisions de la LFI 2020 s’explique princip
 
 ### ACTION
 
-### 03 – Contributions versées aux régions au titre de l'exploitation des services nationaux de transports antérieurement conventionnés
-
 <!-- tableau id=p028-t608 pages=28 -->
-03 – Contributions versées aux régions au titre de l'exploitation des services nationaux de transports antérieurement conventionnés
+- **Titre** : 03 – Contributions versées aux régions au titre de l'exploitation des services nationaux de transports antérieurement conventionnés
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -839,10 +802,8 @@ Les crédits de l’action n° 03 correspondent ainsi aux contributions qui ont 
 <!-- p. 29 -->
 <!-- entete-page: PLR 2020 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 29 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t155 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -892,7 +853,7 @@ Le financement des opérations de renouvellement du matériel roulant des lignes
 ### INDICATEUR 1.1 – Nombre de trains fortement impactés à cause d'une défaillance du matériel roulant
 
 <!-- tableau id=p033-t274 pages=33 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2020 Réalisation | 2020 Cible PAP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -934,7 +895,7 @@ Sur la base des éléments transmis par SNCF Voyageurs, le sous-indicateur du no
 Le pourcentage de trains supprimés à cause d'une défaillance du matériel roulant pour chacune des lignes du périmètre conventionné au 1er janvier 2020 est précisé dans le tableau ci-après :
 
 <!-- tableau id=p034-t236 pages=34 -->
-Pourcentage de trains supprimés à cause d’une défaillance du matériel roulant pour l’année 2020 (en %)
+- **Titre** : Pourcentage de trains supprimés à cause d’une défaillance du matériel roulant pour l’année 2020 (en %)
 
 |  |  |  |
 | --- | --- | --- |
@@ -962,7 +923,7 @@ Le pourcentage de trains en grand retard (> 30 minutes) à cause d'une défailla
 Pourcentage de trains en grand retard à cause d’une défaillance
 
 <!-- tableau id=p034-t624 pages=34 -->
-du matériel roulant en 2020
+- **Titre** : du matériel roulant en 2020
 
 |  |  |  |
 | --- | --- | --- |
@@ -989,10 +950,8 @@ PARIS - BRIANÇON 3,9%
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t262 pages=35 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1006,10 +965,8 @@ PARIS - BRIANÇON 3,9%
 | Total des AE consommées |  | 66 600 000 | 66 600 000 |  |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t473 pages=35 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1028,10 +985,8 @@ PARIS - BRIANÇON 3,9%
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p036-t189 pages=36 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -1042,10 +997,8 @@ PARIS - BRIANÇON 3,9%
 | Total des AE consommées 73 000 000 |  |  | 73 000 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t359 pages=36 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -1056,10 +1009,8 @@ PARIS - BRIANÇON 3,9%
 | Total des CP consommés 73 000 000 |  |  | 73 000 000 |
 <!-- /tableau -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p036-t601 pages=36 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2019 | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Consommées* en 2020 | Crédits de paiement › Consommés* en 2019 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Consommés* en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,7 +1019,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total hors FdC et AdP |  | 66 600 000 |  |  | 66 600 000 |  |
 | Total* | 73 000 000 | 66 600 000 | 66 600 000 | 73 000 000 | 66 600 000 | 66 600 000 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1078,10 +1029,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p037-t272 pages=37 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1095,13 +1044,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Total des crédits consommés |  | 0 | 66 600 000 | 66 600 000 | 0 | 66 600 000 | 66 600 000 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p037-t541 pages=37 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,10 +1062,8 @@ PASSAGE DU PLF À LA LFI
 
 ### DÉPENSES PLURIANNUELLES
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p038-t245 pages=38 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2020 |  | CP 2020 |
 | --- | --- | --- | --- |
@@ -1128,10 +1073,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2020 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2020 sur engagements 2020 (P4) | 66 600 000 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p038-t460 pages=38 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,10 +1101,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### ACTION
 
-### 01 – Contribution au matériel roulant des services nationaux de transport conventionnés
-
 <!-- tableau id=p039-t241 pages=39 -->
-01 – Contribution au matériel roulant des services nationaux de transport conventionnés
+- **Titre** : 01 – Contribution au matériel roulant des services nationaux de transport conventionnés
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,10 +1112,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 La présente action a vocation à couvrir le financement de la part de la compensation relative à la contribution de l’État aux investissements relatifs à la maintenance de régénération du matériel roulant existant. Elle retrace plus précisément en dépenses la part de la compensation nécessaire pour couvrir les dotations pour amortissements et frais financiers relatifs au matériel roulant existant.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t444 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1185,10 +1124,8 @@ La présente action a vocation à couvrir le financement de la part de la compen
 
 ### ACTION
 
-### 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés
-
 <!-- tableau id=p039-t638 pages=39 -->
-02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés
+- **Titre** : 02 – Frais d'enquêtes, d'études et de conseil relatifs au matériel roulant des services nationaux de transport conventionnés
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |

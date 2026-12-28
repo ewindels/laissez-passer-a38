@@ -213,7 +213,7 @@ Source : Cour des comptes
 En loi de finances initiale (LFI), la programmation initiale 2025 de la mission est d’1 Md€ en AE et 722 M€ en CP, soit une diminution respectivement de 20 % et 34 % par rapport à 2024 à périmètre identique. La baisse repose sur le programme immobilier (348) et le programme transformation publique (349). En parallèle, une hausse de 11 % des dépenses de personnel est observée sur le programme support 368 en raison de nouveaux recrutements de la direction interministérielle à la transformation publique (DITP).
 
 <!-- tableau id=p013-t381 pages=13 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2024 & 2025 par programme (en M€)
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 & 2025 par programme (en M€)
 
 |  | AE 2025 | AE 2024 | Évol (en %) | CP 2025 | CP 2024 | Évol (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -224,9 +224,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2024 & 2025 par programme (en M€)
 | dont titre 2 | 1,50 | / | / | 1,50 | / | / |
 | Programme 368 | 53,76 | 48,3 | 11 % | 53,76 | 48,3 | 11 % |
 | Mission | 1 002,98 | 1 253,5 | - 20 % | 722, 12 | 1 095,7 | - 34,10 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^2]: 2 Rémunération de formation ou de surveillance d’examen (P 148) et de possibilité de recrutements en contrats courts/apprentis pour l’administration territoriale de l’État (P 354), non utilisés cependant.
 
@@ -257,10 +257,8 @@ Source : Cour des comptes
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 2 : dépenses de la mission par titre (CP) en M€
-
 <!-- tableau id=p016-t134 pages=16 -->
-Tableau n° 2 :  dépenses de la mission par titre (CP) en M€
+- **Titre** : Tableau n° 2 :  dépenses de la mission par titre (CP) en M€
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -271,9 +269,9 @@ Tableau n° 2 :  dépenses de la mission par titre (CP) en M€
 | Dépenses d'investissement (T5) | 101,3 | 263,4 | 409,6 | 376,5 | 211,7 |
 | Dépenses d'intervention (T6) | 51,4 | 44,4 | 108,9 | 73,0 | 58,2 |
 | Dépenses d'opérations financières (T7) | 44,1 | 18,7 | 38,0 | 15,1 | 10,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’article 13 de la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques (LPFP) pour les années 2023 à 2027 fixe pour la mission Transformation et fonction publiques un plafond de dépenses pour 2025 et 2026 de 0,8 Md€ hors CAS Pensions. Celui-ci a été respecté avec des dépenses exécutées en 2025 de 0,59 Md€ en CP.
 
@@ -296,10 +294,8 @@ S’agissant des dépenses discrétionnaires, la programmation a intégré le so
 
 ###### 1 - Des mouvements infra annuels qui se compensent
 
-###### Tableau n° 3 : crédits ouverts en 2025 pour le programme 148 (en M€)
-
 <!-- tableau id=p017-t309 pages=17 -->
-Tableau n° 3 : crédits ouverts en 2025 pour le programme 148 (en M€)
+- **Titre** : Tableau n° 3 : crédits ouverts en 2025 pour le programme 148 (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -315,9 +311,9 @@ Tableau n° 3 : crédits ouverts en 2025 pour le programme 148 (en M€)
 | Exécution (crédits consommés) | 249,36 | 249,19 |
 | dont rétablissements de crédits | - 1,52 | - 1,52 |
 | Taux de consommation | 93,1% | 93,2% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les mouvements entrants en reports de crédits 2024 sont les autorisations d’engagements non échues (AENE)7 pour 2,5 M€8 et les fonds de concours9 Aides financières au développement de l’accueil des jeunes enfants des agents de l’État en structure de garde collective pour 6,5 M€ en AE et 10,4 M€ en CP, le programme Handi'Talents de 0,3 M€ en AE et en CP et les contributions d'organismes extérieurs à l'État aux systèmes d’information RenoiRH pour 0,6 M€ en AE et 0,8 M€ en CP.
 
@@ -334,18 +330,16 @@ La réserve de précaution du programme a été annulée intégralement à haute
 
 Au 31 décembre 2025, le montant des restes à payer du programme 148 était de 66,4 M€ et les charges à payer de 6 M€. Les restes à payer portent sur les engagements non soldés au titre des marchés de réservation de berceaux de crèches, tandis que les charges à payer concernent des engagements de prestations informatiques du CISIRH tels que RenoiRH et Mentor.
 
-###### Tableau n° 4 : charges et restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p018-t464 pages=18 -->
-Tableau n° 4 :  charges et restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 4 :  charges et restes à payer en fin d’exercice (en M€)
 
 | Programme | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 24-25 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charges à payer | N.D. | 1,7 | 3,5 | 3,5 | 5,3 | 6 | 13 |
 | Restes à payer | 34,1 | 54,1 | 82,3 | 86,9 | 66,3 | 66,4 | 0,15 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN
+- **Source** : secrétariat général du MEFSIN
+<!-- /tableau -->
 
 S’agissant des perspectives budgétaires à moyen terme, les évolutions tendancielles et les programmations diverses, la DGAFP a indiqué qu’il s’agissait de « données prospectives qui ne peuvent être communiquées dans le cadre des NEB 2025 ».
 
@@ -364,10 +358,8 @@ Ce montant recouvre les fonds de concours de l’action sociale interministérie
 
 Le taux de consommation des crédits inscrits en LFI s’élève globalement à 94 % en CP, ce montant étant lesté par des taux d’exécution de 78 % au titre de l’apprentissage dans la fonction publique territoriale14 et de 46 % s’agissant du nouveau dispositif de rentes temporaires d'éducation et de rente viagère pour handicap gérées par le centre national de la fonction publique territoriale (CNFPT) et le service des retraites de l’État (SRE).
 
-###### Tableau n° 5 : taux d’exécution par action (en M€)
-
 <!-- tableau id=p019-t393 pages=19 -->
-Tableau n° 5 :  taux d’exécution par action (en M€)
+- **Titre** : Tableau n° 5 :  taux d’exécution par action (en M€)
 
 | Action/brique (en M€) | AE | LFI 2025 › AE | LFI 2025 › CP | AE | Exécution 2025 › AE | Exécution 2025 › CP | AE | Taux d’exé (%) › AE | Taux d’exé (%) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -385,9 +377,9 @@ Tableau n° 5 :  taux d’exécution par action (en M€)
 | CISIRH |  | 22,3 | 22,3 |  | 23,5 | 21,3 |  | 105 % | 96 % |
 | Sous-total Action 3 Appui et innovation RH |  | 30,1 | 30,1 |  | 32,8 | 29,9 |  | 109 % | 99 % |
 | Totaux |  | 263,2 | 264,9 |  | 249,2 | 249 |  | 95 % | 94 % |
-<!-- /tableau -->
 
-Source : DGAFP, Cour des comptes
+- **Source** : DGAFP, Cour des comptes
+<!-- /tableau -->
 
 [^13]: 13 Aide au financement de places pour les employeurs (contrat enfance-jeunesse CAF/régions/exploitants). 14 7 000 accords de financement des frais de formation des contrats d’apprentissage dans la FPT, soit 11,3 M€, en deçà du plafond annuel de la convention d’objectifs et de moyens 2023-2025 (fixé à 15 M€).
 
@@ -413,10 +405,8 @@ Outre les mesures salariales, la hausse des dépenses s’explique par l’augme
 <!-- p. 21 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
-###### Tableau n° 6 : ETPT et subvention pour charges de service public des IRA
-
 <!-- tableau id=p021-t242 pages=21 -->
-Tableau n° 6 :  ETPT et subvention pour charges de service public des IRA
+- **Titre** : Tableau n° 6 :  ETPT et subvention pour charges de service public des IRA
 
 | Programme | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -427,9 +417,9 @@ Tableau n° 6 :  ETPT et subvention pour charges de service public des IRA
 | Complément versement (en M€) | -0,4 | -0,4 | 0,4 | 5 | 10 | 6 | N.A. |
 | Exécution (en M€) | 39,7 | 39,7 | 40,5 | 47 | 57,1 | 57,4 | 45 % |
 | Écart (en %) | -1,01 % | -1,01 % | 0,99 % | 10,64 % | 17,51 % | 10,45 % | / |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 ###### 3 - Des dépenses d’études et de communication qui dépassent la programmation initiale de 31 %
 
@@ -446,10 +436,8 @@ Ces dépenses concernent les actions relatives aux mesures et aux politiques de 
 
 La mission du CISIRH consiste à moderniser la fonction ressources humaines de l’État par des systèmes d'information visant à améliorer le pilotage des emplois et de la masse salariale ainsi que le suivi des effectifs de l’État. Les crédits du programme 148 affectés au CISIRH étaient en LFI 2025 de 22,3 M€ en AE et en CP, soit + 1 M€ par rapport à la LFI 2024. Outre les crédits de fonds de concours (cf. supra), des transferts ont eu lieu en cours de gestion : d’une part, sortants pour 0,5 M€, dans le cadre de refacturations informatiques concernant le cloud interministériel, l’hébergement du centre serveur des douanes et la liaison des réseaux ; et, d’autre part, entrants pour 0,3 M€ au titre de la participation financière du ministère de l’agriculture et de la souveraineté alimentaire et du ministère de l’aménagement du territoire et de la transition écologique au développement du projet RenoiRH ainsi que des refacturations informatiques pour les interfaces (API) entre les applications externes et RenoiRH. L’enjeu principal à venir pour le CISIRH est l’intégration du ministère de l’éducation nationale et du ministère des armées dans le système d’information.
 
-###### Tableau n° 7 : détails des crédits exécutés du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH) en M€
-
 <!-- tableau id=p022-t379 pages=22 -->
-Tableau n° 7 :  détails des crédits exécutés du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH) en M€
+- **Titre** : Tableau n° 7 :  détails des crédits exécutés du centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH) en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -458,9 +446,9 @@ Tableau n° 7 :  détails des crédits exécutés du centre interministériel de
 | Appui au projet | 0 | 0 |
 | Fonctionnement courant | 0,2 | 0,2 |
 | Total | 23,5 | 21,3 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 ### II - Le programme 348 - Performance et résilience du parc immobilier de l’État et de ses opérateurs
 
@@ -477,10 +465,8 @@ Créé en loi de finances 201817, son premier objectif était de financer un pla
 
 Le programme 348 ne représente pas la totalité des crédits de la politique immobilière de l’État. Ceux-ci sont éclatés et repartis en 47 programmes, représentant un total 11,5 Md€ en AE et 10,56 Md€ CP dans la LFI 2025. Le programme 348 ne représente que 5,35 % de l’ensemble en AE et 2,84 % en CP. Au total, les crédits du programme 348 sont de 614,7 M€ en AE et 300 M€ en CP en loi de finances initiale.
 
-###### Tableau n° 8 : évolution des crédits initiaux à périmètre courant/constant entre 2023 et 2025 en M€
-
 <!-- tableau id=p023-t274 pages=23 -->
-Tableau n° 8 :  évolution des crédits initiaux à périmètre courant/constant entre 2023 et 2025 en M€
+- **Titre** : Tableau n° 8 :  évolution des crédits initiaux à périmètre courant/constant entre 2023 et 2025 en M€
 
 | Programme 348 (LFI) | 2023 | Autorisations d’engagement | Autorisations d’engagement › 2024 | Autorisations d’engagement › 2025 | 2023 | Crédits de paiement | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -489,9 +475,9 @@ Tableau n° 8 :  évolution des crédits initiaux à périmètre courant/constan
 | dont 12 - Travaux et gros entretien à la charge du propriétaire |  | 15,16 | 368,29 | 586,21 |  | 234,18 | 227,77 | 220,85 |
 | dont 13 - Acquisitions, construction |  | 0 | 9,06 |  |  | 157,52 | 29 |  |
 | dont 14 - Résilience19 |  | 150 | 296,5 | 21,5 |  | 150 | 249,6 | 54,75 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 À périmètre et architecture budgétaires inchangés, ils ont diminué en AE (- 95,1 M€, soit - 13,4 %) et surtout en CP (- 227,8 M€, soit - 43,16 %) par rapport à l’exercice 2024, notamment au cours du débat budgétaire (- 61 M€ en AE et - 60 M€ en CP). Les CP sont en baisse du fait du l’extinction progressive du plan de rénovation des cités administratives qui arrive à échéance en 2026 (cf. annexe n° 2), les 300 M€ ouverts en 2025 finançant l’achèvement de leur plan de rénovation (89 M€), ainsi que des opérations de nature similaire visant à moderniser le parc de l’État et de ses opérateurs pour contribuer à la transition environnementale20. Les AE subissent quant à elles une légère érosion due à la période des services votés du 1er janvier au 15 février qui a bloqué les engagements.
 
@@ -504,27 +490,23 @@ Ce programme est caractérisé par le poids prédominant des dépenses d’inves
 
 ###### Tableau n° 9 : montants en M€ et parts en % des dépenses d’investissement (titre 5)
 
-###### du programme 348
-
 <!-- tableau id=p024-t147 pages=24 -->
-du programme 348
+- **Titre** : du programme 348
 
 |  | LFI 2023 | % des AE /CP 2023 | LFI 2024 | % des AE/CP 2024 | LFI 2025 | % des AE/CP 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Investissement (AE) | 165,9 | 100 % | 696,84 | 98,2 % | 593,7 | 96,6 % |
 | Investissement (CP) | 552,7 | 100 % | 515,87 | 97,7 % | 278,55 | 92,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### B - La gestion des crédits
 
 Le programme 348 est caractérisé par de forts mouvements entre les crédits votés en loi de finances initiale, les crédits ouverts et ceux qui sont consommés.
 
-###### Tableau n° 10 : crédits ouverts en 2025 pour le programme 348 en M€
-
 <!-- tableau id=p024-t329 pages=24 -->
-Tableau n° 10 : crédits ouverts en 2025 pour le programme 348 en M€
+- **Titre** : Tableau n° 10 : crédits ouverts en 2025 pour le programme 348 en M€
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -541,9 +523,9 @@ Tableau n° 10 : crédits ouverts en 2025 pour le programme 348 en M€
 | Exécution (crédits consommés) | 465,91 | 239,27 |
 | dont rétablissements de crédits | - 1,47 | - 1,47 |
 | Taux de consommation | 55,1 % | 83,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les crédits ouverts en cours de gestion 2025, 845,91 M€ en AE et 287,69 M€ en CP, sont supérieurs aux crédits initiaux de la loi de finances en AE (614,71 Md€) du fait de reports très importants et inférieurs en CP (300,05 M€). L’exercice 2025 ne se distingue pas des exercices antérieurs dans ce domaine.
 
@@ -558,10 +540,8 @@ Cela se traduit par des appels à projets impliquant de nombreux acteurs et fina
 
 A cette difficulté à consommer les crédits ouverts s’ajoutent des écarts hétérogènes selon les actions par rapport aux crédits votés en LFI.
 
-###### Tableau n° 11 : écart à la LFI par action en M€
-
 <!-- tableau id=p025-t310 pages=25 -->
-Tableau n° 11 : écart à la LFI par action en M€
+- **Titre** : Tableau n° 11 : écart à la LFI par action en M€
 
 | Action/brique | LFI 2025 › AE | LFI 2025 › CP | Consommés en 2025 › AE | Consommés en 2025 › CP | Écart en M€ / LFI › AE | Écart en M€ / LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -570,9 +550,9 @@ Tableau n° 11 : écart à la LFI par action en M€
 | 13 – Acquisition construction | 0 | 0 | 50,91 | 8,31 | \+ 50,91 | \+ 8,31 |
 | 14 - Résilience | 21,5 | 54,75 | 36,5 | 81,39 | \+ 15 | \+ 26,64 |
 | Totaux | 614,71 | 300,05 | 465,91 | 239,27 | - 148,8 | - 60,78 |
-<!-- /tableau -->
 
-Source : DIE / Cour des comptes
+- **Source** : DIE / Cour des comptes
+<!-- /tableau -->
 
 Si les écarts très importants concernant les travaux lourds sont relativement attendus, il est plus surprenant de constater une telle variabilité, tant en AE qu’en CP, en matière d’études, d’acquisition/construction et de résilience (travaux à gains rapides et densification des espaces).
 
@@ -587,10 +567,8 @@ La mise en réserve initiale de 16,5 M€ est conforme au taux de 5,5 % du monta
 
 ###### Tableau n° 12 : montants des crédits mis en réserve et utilisation (en CP, en M€)
 
-###### en 2025
-
 <!-- tableau id=p026-t147 pages=26 -->
-en 2025
+- **Titre** : en 2025
 
 |  | Programme 348 |
 | --- | --- |
@@ -603,9 +581,9 @@ en 2025
 | › Dégels en gestion | 16,5 |
 | › Annulations | 19 |
 | Réserve en fin de gestion |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’intégralité de cette réserve initiale de 16,5 M€ a été débloquée et consommée au cours de l’exercice, contrairement aux 19 M€ de surgels intégralement annulés en gestion.
 
@@ -613,19 +591,17 @@ L’intégralité de cette réserve initiale de 16,5 M€ a été débloquée et
 
 L’exercice 2025 est marqué par un report de crédits de 457,45 M€ (AE) et 15 M€ (CP).
 
-###### Tableau n° 13 : reports de crédits du programme 348 en M€
-
 <!-- tableau id=p026-t480 pages=26 -->
-Tableau n° 13 :  reports de crédits du programme 348 en M€
+- **Titre** : Tableau n° 13 :  reports de crédits du programme 348 en M€
 
 |  | AE | CP |
 | --- | --- | --- |
 | Report sur 2025 | 457,45 | 15,00 |
 | Report sur 2024 | 90,61 | 16,58 |
 | Report sur 2023 | 141,29 | 7,99 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le report d’AE est nettement plus élevé qu’en 2024 et 2023, conséquence des retards pris dans les chantiers de rénovation des 39 puis 36 cités administratives. Les engagements de dépenses se sont donc concentrés sur 2025, année d’achèvement de beaucoup de rénovations.
 
@@ -662,10 +638,8 @@ Ces annulations de crédits du programme s’expliquent par plusieurs facteurs b
 
 Les crédits du programme 348 sont marqués par une sous-consommation chronique des crédits ouverts, tout particulièrement des AE.
 
-###### Tableau n° 14 : crédits en LFI, ouverts et exécutés 2023-2025 en M€
-
 <!-- tableau id=p027-t591 pages=27-28 -->
-Tableau n° 14 :  crédits en LFI, ouverts et exécutés 2023-2025 en M€
+- **Titre** : Tableau n° 14 :  crédits en LFI, ouverts et exécutés 2023-2025 en M€
 
 |  | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -715,18 +689,16 @@ Au total, l’analyse fine des dépenses de ce programme ne fait que mettre en e
 
 Le tableau ci-dessous montre une forte augmentation des restes à payer en 2025.
 
-###### Tableau n° 15 : charges et restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p029-t357 pages=29 -->
-Tableau n° 15 :  charges et restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 15 :  charges et restes à payer en fin d’exercice (en M€)
 
 | Programme | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Charges à payer29 | N.D. | N.D. | N.D. | N.D. | 45 | 22,8 |
 | Restes à payer | 216 | 541 | 490,9 | 322,3 | 272,9 | 499,5 |
-<!-- /tableau -->
 
-Source : DIE / Cour des comptes
+- **Source** : DIE / Cour des comptes
+<!-- /tableau -->
 
 Ils s’élèvent au 31 décembre 2025 à 499,5 M€, contre 273 M€ au 31 décembre 2024. Cette augmentation s’explique essentiellement par l’engagement des AE liées aux marchés pour la construction et la rénovation du centre administratif départemental (CAD) de Nanterre (Hauts-de-Seine) en fin d’année, le deuxième du pays par sa taille. Le calendrier de paiement s’échelonne jusqu’en 2029.
 
@@ -755,10 +727,8 @@ L’essentiel du montant des crédits, tant en AE qu’en CP, est regroupé dans
 
 Les crédits du programme 349 - Transformation publique s’établissent en loi de finances initiale pour 202532 à 71,2 M€ en AE et 103,11 M€ en CP.
 
-###### Tableau n° 16 : évolution des crédits initiaux entre 2023 et 2025 en M€
-
 <!-- tableau id=p030-t524 pages=30 -->
-Tableau n° 16 :  évolution des crédits initiaux entre 2023 et 2025 en M€
+- **Titre** : Tableau n° 16 :  évolution des crédits initiaux entre 2023 et 2025 en M€
 
 |  | Autorisations d’engagement › LFI 2023 | Autorisations d’engagement › LFI 2024 | Autorisations d’engagement › LFI 2025 | Crédits de paiement › LFI 2023 | Crédits de paiement › LFI 2024 | Crédits de paiement › LFI 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -767,9 +737,9 @@ Tableau n° 16 :  évolution des crédits initiaux entre 2023 et 2025 en M€
 | dont 02 - Accompagnement du changement de l'action publique | 17,1 | 20,7 | 22,5 | 17,1 | 20,7 | 22,5 |
 | dont 03 – Conseillers numériques France Services | 44 |  |  | 44 |  |  |
 | dont 04 – Renouveau démocratique | 0,1 | 1,8 | 1,5 | 0,1 | 1,8 | 1,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^31]: 31 Gérées par le programme 368 Conduite et pilotage de la transformation et de la fonction publiques en dehors de crédits alloués en LFI de 1,5 M€ en AE et en CP qui ont vocation à poursuivre les mêmes objectifs qu’en 2024, à savoir recruter des contrats courts et des apprentis au profit de l’administration territoriale de l’État afin de soutenir la réalisation de leurs projets. Ils seront exécutés via le programme 354 après transfert. 32 Cf. LOI n° 2025-127 du 14 février 2025 de finances pour 2025 (1) - Légifrance.
 
@@ -796,10 +766,8 @@ Le CBCM a émis un avis favorable à la programmation budgétaire du programme 3
 
 Le programme 349 est caractérisé par de très importants écarts entre les crédits votés en loi de finances initiale, les crédits ouverts et ceux qui sont consommés.
 
-###### Tableau n° 17 : crédits ouverts en 2025 pour le programme 349
-
 <!-- tableau id=p031-t516 pages=31-32 -->
-Tableau n° 17 : crédits ouverts en 2025 pour le programme 349
+- **Titre** : Tableau n° 17 : crédits ouverts en 2025 pour le programme 349
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -856,10 +824,8 @@ Les crédits disponibles non exécutés en fin de gestion s’élèvent à 0,35 
 
 Une analyse plus fine par action montre des écarts significatifs, tant en AE qu’en CP et toujours à la baisse, entre les crédits votés en LFI et les crédits consommés.
 
-###### Tableau n° 18 : écart à la LFI par action en M€
-
 <!-- tableau id=p033-t323 pages=33 -->
-Tableau n° 18 : écart à la LFI par action en M€
+- **Titre** : Tableau n° 18 : écart à la LFI par action en M€
 
 | Action/brique | LFI 2025 › AE | LFI 2025 › CP | AE | Consommés en 2025 › AE | Consommés en 2025 › CP | Écart en M€ / LFI › AE | Écart en M€ / LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -867,9 +833,9 @@ Tableau n° 18 : écart à la LFI par action en M€
 | 02 - Accompagnement du changement de l'action publique | 22,5 | 22,5 |  | 11,1 | 11,4 | - 11,4 | - 11,1 |
 | 04 – Renouveau démocratique | 1,5 | 1,5 |  | 0,5 | 0,5 | - 1 | - 1 |
 | Totaux | 71,0 | 103,1 |  | 39,0 | 53,3 | - 32 | - 49,8 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La sous-consommation de l’action 04 Renouveau démocratique s’explique par la faible mobilisation par les ministères du Centre interministériel de la participation citoyenne (CIPC) chargé des campagnes éponymes dans le cadre du dispositif de conversation avec les Français souhaité par l’exécutif. L’essentiel des dépenses a concerné le maintien en condition opérationnelle de la plateforme Agora38 (0,2 M€) et le versement de la cotisation annuelle de la France (0,2 M€) au partenariat pour un gouvernement ouvert (PGO).
 
@@ -884,10 +850,8 @@ La mise en réserve en 2025 a été élevée, à hauteur d’un tiers des crédi
 
 ###### Tableau n° 19 : montants des crédits mis en réserve et utilisation (en CP, en M€)
 
-###### en 2025
-
 <!-- tableau id=p034-t147 pages=34 -->
-en 2025
+- **Titre** : en 2025
 
 |  | Programme 348 |
 | --- | --- |
@@ -900,27 +864,25 @@ en 2025
 | › Dégels en gestion |  |
 | › Annulations | 34,5 |
 | Réserve en fin de gestion |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 2 - Des reports de 0,66 M€ sur l’exercice 2025
 
 Les reports de 2024 sur l’exercice 2025 sont faibles, de l’ordre de 0,66 M€. Il s’agit de crédits sur fonds de concours dévolus au programme d’investissement d’avenir (PIA), restitués en fin de gestion après confirmation par le secrétariat général pour l'investissement (SGPI) et la Caisse des dépôts de l’impossibilité de redéployer ces crédits.
 
-###### Tableau n° 20 : reports de crédits du programme 349 en M€
-
 <!-- tableau id=p034-t485 pages=34 -->
-Tableau n° 20 :  reports de crédits du programme 349 en M€
+- **Titre** : Tableau n° 20 :  reports de crédits du programme 349 en M€
 
 |  | AE | CP |
 | --- | --- | --- |
 | Report sur 2025 | 0,66 | 0,66 |
 | Report sur 2024 | 91,38 | 30,31 |
 | Report sur 2023 | 7,21 | 6,68 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les importants reports de crédits de 2023 sur 2024 étaient essentiellement motivés par deux objets : le financement du Fonds vert de l’État39 et des restes à charge du Fonds pour la transformation de l’action publique (FTAP) pour 25,3 M€ en CP.
 
@@ -933,10 +895,8 @@ Les annulations de crédits sont très importantes, en hausse entre 2023 et 2025
 <!-- p. 35 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
-###### Tableau n° 21 : annulations de crédits en M€
-
 <!-- tableau id=p035-t134 pages=35 -->
-Tableau n° 21 :  annulations de crédits en M€
+- **Titre** : Tableau n° 21 :  annulations de crédits en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -946,9 +906,9 @@ Tableau n° 21 :  annulations de crédits en M€
 | dont LFG | 66,6 | 7,9 |
 | Annulations en 2023 | 15,3 | 0 |
 | dont LFG | 15,32 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces annulations ont représenté 39,3 % des crédits votés en LFI en AE et 33,5 % en CP. Ces crédits ont tous été annulés en gestion en raison de la sous-consommation et de la sur-programmation récurrente. Il convient de préciser que les fortes annulations d’AE en 2024 ont eu un impact sur les CP programmés initialement en 2025, devenus, pour partie, sans objet.
 
@@ -956,10 +916,8 @@ Ces annulations ont représenté 39,3 % des crédits votés en LFI en AE et 33,5
 
 Le programme 349 se caractérise par une sous-consommation des crédits ouverts.
 
-###### Tableau n° 22 : crédits en LFI, ouverts et exécutés 2023-2025 en M€
-
 <!-- tableau id=p035-t431 pages=35 -->
-Tableau n° 22 :  crédits en LFI, ouverts et exécutés 2023-2025 en M€
+- **Titre** : Tableau n° 22 :  crédits en LFI, ouverts et exécutés 2023-2025 en M€
 
 |  | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -971,9 +929,9 @@ Tableau n° 22 :  crédits en LFI, ouverts et exécutés 2023-2025 en M€
 | dont 03 – Conseillers numériques France Services | 41,4 | 41,4 |  |  |  |  |
 | dont 04 – Renouveau démocratique | 1,4 | 0,9 | 0,7 | 1,1 | 0,5 | 0,5 |
 | Taux d’exécution en % / crédits ouverts | 62,3 % | 86,3 % | 65,1 % | 97,7 % | 89,5 % | 77,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 1 - L’avenir du FTAP en suspens
 
@@ -1009,18 +967,16 @@ Le plafond d’emplois de la DITP est passé de 91 à 176 ETPT entre 2022 et 202
 
 Les restes et charges à payer du programme 349 sont en forte baisse depuis 2022.
 
-###### Tableau n° 23 : charges et restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p037-t260 pages=37 -->
-Tableau n° 23 :  charges et restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 23 :  charges et restes à payer en fin d’exercice (en M€)
 
 | Programme | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Charges à payer | 5,01 | 9,96 | 11,08 | 11,79 | 6,05 | 2,6 |
 | Restes à payer | 127,87 | 160,94 | 146,85 | 99,48 | 32,8 | 18,35 |
-<!-- /tableau -->
 
-Source : DITP / Cour des comptes
+- **Source** : DITP / Cour des comptes
+<!-- /tableau -->
 
 D’un montant de 6,05 M€ en fin de gestion 2024, les charges à payer sont nettement inférieures en fin de gestion 202542 à hauteur de 2,6 M€. Elles se ventilent pour 90 % (2,4 M€) sur l’action 01 (FTAP)43, le reste relevant de l’action 02 (0,2 M€).
 
@@ -1043,10 +999,8 @@ Une augmentation de la masse salariale, du plafond et du schéma d’emplois est
 
 La programmation de la loi de finances initiale 2025 était de 44,25 M€ hors compte d’affectation spéciales (CAS) Pensions, soit une hausse de + 3,22 M€ par rapport à la LFI 2024 (41,03 M€).
 
-###### Tableau n° 24 : exécution de la masse salariale 2025 hors CAS Pensions (AE/CP en M€)45
-
 <!-- tableau id=p038-t357 pages=38 -->
-Tableau n° 24 :  exécution de la masse salariale 2025 hors CAS Pensions (AE/CP en M€)45
+- **Titre** : Tableau n° 24 :  exécution de la masse salariale 2025 hors CAS Pensions (AE/CP en M€)45
 
 | Actions | Exé 2024 | LFI 2025 | Exécution 2025 | Ecart exé / LFI 2025 |
 | --- | --- | --- | --- | --- |
@@ -1054,9 +1008,9 @@ Tableau n° 24 :  exécution de la masse salariale 2025 hors CAS Pensions (AE/CP
 | DITP | 15,04 | 17,08 | 17,52 | \+ 0,44 |
 | Total | 46,92 | 53,76 | 50,97 | - 2,79 |
 | Total hors CAS pensions | 40,2 | 44,25 | 43,97 | - 0,28 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 L’exécution 2024 (46,92 M€) avait déjà été supérieure de 5 M€ à la LFI, augmentation expliquée, selon le responsable de programme,  par l’extension en année pleine du schéma d’emplois (- 1,49 M€) ; des mesures catégorielles (- 0,69 M€) ; des mesures générales (- 0,24 M€) ; un glissement-vieillesse-technicité (GVT + 0,15 M€) ; un rebasage de dépenses exceptionnelles (+ 0,09 M€) et d’autres variations (+ 0,04M€) ; la rémunération des apprentis (+ 0,05 M€) ; le rabot « absentéisme » (- 0,16 M€) ainsi que  la réduction de l'indemnisation du congé de maladie ordinaire à 90 % du traitement durant les trois premiers mois du congé. Cependant, ces explications techniques à hauteur de 2 M€ ne suffisent pas à justifier l’écart de 5 M€, le reste étant dû à une augmentation des effectifs.
 
@@ -1067,10 +1021,8 @@ L’exécution 2025 du programme 368 poursuit cette même dynamique, avec toutef
 <!-- p. 39 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
-###### Tableau n° 25 : crédits ouverts en 2025 pour le programme 368 (en M€)
-
 <!-- tableau id=p039-t134 pages=39 -->
-Tableau n° 25 : crédits ouverts en 2025 pour le programme 368 (en M€)
+- **Titre** : Tableau n° 25 : crédits ouverts en 2025 pour le programme 368 (en M€)
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -1079,9 +1031,9 @@ Tableau n° 25 : crédits ouverts en 2025 pour le programme 368 (en M€)
 | Solde des crédits ouverts et annulés (*) (a)+(b) | 53,86 | 53,86 |
 | Exécution (crédits consommés) | 50,97 | 50,97 |
 | Taux de consommation (%) | 94,6 % | 94,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Hors crédits destinés au CAS Pensions, cela représente une exécution de 43,97 M€, inférieure de 0,28 M€ à la LFI (44,25 M€). L’écart s’explique par une valorisation du schéma d’emplois supérieure, liée à l’impact en ETPT du schéma d’emplois 2025 (+ 0,68 M€) ; l’absence d’économies constatées sur l’absentéisme (+ 0,16 M€) ; des hausses de cotisations sociales (+ 0,08 M€) et des mesures catégorielles (+ 0,08 M€). A contrario, une dépense inférieure est constatée en matière de ruptures conventionnelles (- 0,05 M€) ; du glissement-vieillesse-technicité (GVT) solde (- 0,08 M€) et une moindre dépense en matière de rappels (- 0,46 M€) et de ruptures conventionnelles (- 0,05 M€)46.
 
@@ -1089,10 +1041,8 @@ Hors crédits destinés au CAS Pensions, cela représente une exécution de 43,9
 
 La mission bénéficie depuis 2022 d’une hausse régulière de son plafond d’emplois à hauteur de + 104 ETPT sur quatre ans.
 
-###### Tableau n° 26 : évolution du plafond d’emplois 2022-2025 (ETPT)
-
 <!-- tableau id=p039-t488 pages=39-40 -->
-Tableau n° 26 :  évolution du plafond d’emplois 2022-2025 (ETPT)
+- **Titre** : Tableau n° 26 :  évolution du plafond d’emplois 2022-2025 (ETPT)
 
 |  | 2022 | 2023 | 2024 | 2025 | Evol 2022-2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1121,10 +1071,8 @@ Source : SG MEF
 
 Le plafond d’emplois de la DITP a quasiment doublé entre 2022 et 2025 (91 à 176 ETPT exécutés, soit + 93 %).
 
-###### Tableau n° 27 : répartition du plafond d’emplois (ETPT)
-
 <!-- tableau id=p040-t245 pages=40 -->
-Tableau n° 27 :  répartition du plafond d’emplois (ETPT)
+- **Titre** : Tableau n° 27 :  répartition du plafond d’emplois (ETPT)
 
 |  | LFI 2023 - emplois | RAP 2023 | LFI 2024 - emplois | RAP 2024 | LFI 2025 - emplois | Evol 2023-2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1132,23 +1080,21 @@ Tableau n° 27 :  répartition du plafond d’emplois (ETPT)
 | DITP | 130,0 | 112,3 | 167,0 | 148,4 | 196,0 | 50,77 % |
 | CISIRH | 149,0 | 140,2 | 153,0 | 144,8 | 147,0 | - 1,34 % |
 | Total | 470,0 | 432,3 | 514,0 | 474,8 | 537,0 | 14,26 % |
-<!-- /tableau -->
 
-Source : SG MEF
+- **Source** : SG MEF
+<!-- /tableau -->
 
 Ce plafond n’est toutefois pas saturé en exécution, le programme 368 affichant 515,3 ETPT exécutés dont 93 % de catégories A et A+.
 
-###### Tableau n° 28 : exécution du plafond d’emplois 2025 (en ETPT)
-
 <!-- tableau id=p040-t429 pages=40 -->
-Tableau n° 28 :  exécution du plafond d’emplois 2025 (en ETPT)
+- **Titre** : Tableau n° 28 :  exécution du plafond d’emplois 2025 (en ETPT)
 
 | Exécution 2024 | LFI 2025 | Exécution 2025 | Ecart exécution / exé 2024 | Ecart exécution / LFI 2025 |
 | --- | --- | --- | --- | --- |
 | 474,5 | 537,0 | 515,3 | \+ 40,8 | - 21,7 |
-<!-- /tableau -->
 
-Source : SG MEF
+- **Source** : SG MEF
+<!-- /tableau -->
 
 #### C - Un schéma d’emplois en hausse de 8 ETP par rapport à la prévision initiale
 
@@ -1159,10 +1105,8 @@ Au total, cela a généré un impact de + 5,7 ETPT au vu des dates d’entrées 
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
-###### Tableau n° 29 : exécution du schéma d’emplois 2025 (en ETP)
-
 <!-- tableau id=p041-t134 pages=41 -->
-Tableau n° 29 :  exécution du schéma d’emplois 2025 (en ETP)
+- **Titre** : Tableau n° 29 :  exécution du schéma d’emplois 2025 (en ETP)
 
 |  | LFI 2025 | Exécution 2025 | Ecarts |
 | --- | --- | --- | --- |
@@ -1171,9 +1115,9 @@ Tableau n° 29 :  exécution du schéma d’emplois 2025 (en ETP)
 | B | - 9,0 | 3,0 | 12,0 |
 | C | 0,0 | 0,0 | 0,0 |
 | Total | - 7,0 | 1,1 | 8,1 |
-<!-- /tableau -->
 
-Source : SG MEF
+- **Source** : SG MEF
+<!-- /tableau -->
 
 ### V - L’incidence sur l’environnement47 des dépenses de la mission
 
@@ -1181,18 +1125,16 @@ Le rapport sur l'impact environnemental du budget annexé au PLF 2025 indique qu
 
 Cependant, le programme 148 - Fonction publique a un impact favorable à deux titres : d’une part, en gestion 2025, il a financé la rénovation du restaurant inter-administratif de Nanterre via un décret de transfert de 5,5 M€ à destination du programme 348 ; d’autre part, la DGAFP a la charge du pilotage interministériel de la formation à la transition écologique des agents de l’État à la suite de la délégation interministérielle à l’encadrement supérieur (DIESE) qui a eu cette responsabilité pour les cadres supérieurs avec un cofinancement du programme 34948. Le parcours est proposé en distanciel, en collaboration avec le ministère en charge de la transition écologique (CGDD et DRH) et ses trois opérateurs (CEREMA, Muséum national d’histoire naturelle, École nationale des ponts et chaussées). L’exécution 2025 est en diminution par rapport à l’exécution 2024.
 
-###### Tableau n° 30 : exécution des dépenses de formation à la transition écologique (en M€)
-
 <!-- tableau id=p041-t561 pages=41 -->
-Tableau n° 30 :  exécution des dépenses de formation à la transition écologique (en M€)
+- **Titre** : Tableau n° 30 :  exécution des dépenses de formation à la transition écologique (en M€)
 
 |  | AE | 2024 › AE | 2024 › CP | AE | 2025 | 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Formation à la transition écologique (programme 148) |  | 0,84 | 1,62 |  | 0,19 | 0,10 |
 | Formation à la transition écologique (programme 349) |  | 0,5 | 0,5 |  | 0 | 0 |
-<!-- /tableau -->
 
-Source : SG MEF
+- **Source** : SG MEF
+<!-- /tableau -->
 
 En PLF 2023, le programme 348 avait été coté comme étant entièrement favorable à la lutte contre le changement climatique, dans la mesure où il finance des travaux lourds de rénovation et de restructuration, permettant de réduire la dépendance aux énergies fossiles et d’améliorer la performance environnementale du parc immobilier de l’État et de ses opérateurs, ainsi que les études associées. Cette cotation a été affinée ensuite. En PLF 202449, l’action 348-13 nommée « Acquisition, construction » a été évaluée comme ayant un impact mixte sur l’environnement et non plus favorable. Cette action finance l’acquisition ou la reconstruction de bâtiments lorsque cette solution est considérée comme plus efficace que la rénovation de l’existant. La démolition suivie d’une reconstruction génère significativement plus de déchets qu’une rénovation et est donc cotée défavorablement sur l’axe « Déchets ». Aucun crédit n’a été programmé en 2025 au titre de l’action 348-13 en LFI, tant en AE qu’en CP. En revanche, 50,91 M€ et 8,31 M€ ont été exécutés, respectivement en AE et CP.
 
@@ -1327,10 +1269,8 @@ Les concours Talents ont été ouverts en 2025 pour l’école nationale de la m
 
 Afin de pouvoir mener à bien l’expérimentation, la DGAFP doit encore recueillir davantage de données comparées aux voies de recrutement classique avec un indicateur de pourcentage d’admis venant de quartiers politique de la ville ou de zones de revitalisations rurales.
 
-###### Tableau n° 31 : nombre de places dans les prépas talents
-
 <!-- tableau id=p048-t650 pages=48 -->
-Tableau n° 31 :  nombre de places dans les prépas talents
+- **Titre** : Tableau n° 31 :  nombre de places dans les prépas talents
 
 | Année | Places proposées | Places occupées |
 | --- | --- | --- |
@@ -1351,9 +1291,9 @@ LES POLITIQUES PUBLIQUES
 | --- | --- | --- |
 | 2025-2026 | 1 762 | 1 530 |
 | Total | 9 049 | 6 665 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 ###### 4 - Le financement du dialogue social
 
@@ -1374,10 +1314,8 @@ Quatre dispositifs collectifs complètent les prestations de l’action sociale 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 32 : prestations d’actions sociales interministérielles
-
 <!-- tableau id=p050-t174 pages=50 -->
-Tableau n° 32 :  prestations d’actions sociales interministérielles
+- **Titre** : Tableau n° 32 :  prestations d’actions sociales interministérielles
 
 | Prestation | Aide |  | Dépenses 2024 (M€) |  | Dépenses 2025 (M€) |  | Bénéficiaires › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,9 +1332,9 @@ Tableau n° 32 :  prestations d’actions sociales interministérielles
 | › | Logements temporaires |  | 1,4 |  | 1,0 |  | N.C. |
 | Total prestations collectives |  |  | 61,7 |  | 51,6 | / |  |
 | Total des prestations |  |  | 141,3 |  | 123,5 | / |  |
-<!-- /tableau -->
 
-Source : DGAFP, Cour des comptes
+- **Source** : DGAFP, Cour des comptes
+<!-- /tableau -->
 
 La DGAFP réalise un recensement des besoins par ministère, en lien avec les prestataires nationaux et les plateformes régionales pour le niveau déconcentré. Le montant total des actions représente 123,5 M€ pour 5,8 millions d’agents publics, soit un équivalent de 21 € par an et par agent, mais le nombre de bénéficiaires réel est bien moindre. Ainsi, la DGAFP indique que 65 000 agents ont disposé de chèques vacances en 2025 pour un montant total de 20,3 M€, soit 312 € par bénéficiaire. Une évaluation de l’efficience de l’action sociale interministérielle au regard de celle des ministères serait souhaitable.
 
@@ -1418,19 +1356,17 @@ Depuis 2020, les indicateurs du programme 348 sont restés identiques et aligné
 
 Les indicateurs du programme sont les suivants jusqu’en 2025, date de la fin de la plupart des chantiers de rénovation des cités administratives (cf. annexe n° 2).
 
-###### Tableau n° 33 : indicateurs du programme 348 (2020-2025)
-
 <!-- tableau id=p051-t333 pages=51 -->
-Tableau n° 33 :  indicateurs du programme 348 (2020-2025)
+- **Titre** : Tableau n° 33 :  indicateurs du programme 348 (2020-2025)
 
 |  | 2020 cible | 2020 réalisé | 2021 cible | 2021 réalisé | 2022 cible | 2022 réalisé | 2023 cible | 2023 réalisé | 2024 cible | 2024 réalisé | 2025 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Économie d’énergie attendue en millions de kWhep/an | 139 | 137,5 | 139 | 132,5 | 132,5 | 129 | 130,85 | 127,8 | 126,8 | 127,7 | 127,7 |
 | Optimisation de la surface occupée en milliers de m² SUB restitués | 239 | 257 | 239 | 246 | 246 | 243 | 243 | 241,4 | 240,1 | 240,1 | 240,1 |
 | Coût du kWhep économisé (efficience) en €/Kwh | 7,1 | 7,2 | 7,1 | 7,5 | 7,5 | 7,75 | 7,6 | 7,8 | 7,9 | 7,9 | 7,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des PAP du programme 348
+- **Source** : Cour des comptes à partir des PAP du programme 348
+<!-- /tableau -->
 
 Leur évolution montre une baisse tendancielle des économies d’énergie attendues et un coût croissant du coût du kWhep économisé, ce qui semble cohérent avec l’achèvement de la rénovation des cités administratives.
 
@@ -1547,18 +1483,16 @@ Les mécanismes mis en œuvre ces dernières années ont ainsi permis de réduir
 
 En complément, l’agence de conseil interne renforce les capacités de l’État en la matière, en sus des inspections, afin de réaliser en propre une part croissante des besoins en prestations intellectuelles externes. L’agence avait un effectif cible de 75 ETP à sa création, et dispose à ce jour de 65 agents. Les économies générées par l’agence de conseil interne et identifiées par la DITP se montent à 4 M€ en 2024 et 5,4 M€ en 2025. Il s’agit du coût des prestations si elles avaient été confiées à un cabinet de conseil extérieur, en partant du postulat que toutes les missions effectuées par l’agence de conseil interne auraient donné lieu à une sous-traitance.
 
-###### Tableau n° 34 : économies générées par la création en 2024 d’une agence de conseil interne de l’État
-
 <!-- tableau id=p057-t350 pages=57 -->
-Tableau n° 34 : économies générées par la création en 2024 d’une agence de conseil interne de l’État
+- **Titre** : Tableau n° 34 : économies générées par la création en 2024 d’une agence de conseil interne de l’État
 
 |  | ETP moyen annuel de consultants | Taux d'activité congés exclus | Coût rém. brute chargée externe (M€) | Coût rém. brute chargée interne (M€) | Économie (M€) | Économie par consultant (€) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2024 | 44 | 94 % | 7,56 | 3,57 | 3,99 | 89 318 |
 | 2025 | 51 | 90 % | 9,52 | 4,14 | 5,38 | 107 600 |
-<!-- /tableau -->
 
-Source : DITP
+- **Source** : DITP
+<!-- /tableau -->
 
 Pour l’année 2025, 21 missions ont été menées par l’agence ou sont en cours de réalisation. La DITP évalue le gain par consultant à 100 K€ sur une année en prenant en compte le différentiel de rémunération, les marges des prestataires privés et autres coûts annexes. Enfin, elle estime que la création de cette agence ne crée pas un effet d’aubaine massif au profit des ministères du fait du processus de sélection des missions mis en place par la DITP.
 
@@ -1614,10 +1548,8 @@ ANNEXES
 
 61
 
-##### Annexe n° 2 : calendrier des rénovations des cités administratives
-
 <!-- tableau id=p061-t165 pages=61-62 -->
-Annexe n° 2 : calendrier des rénovations des cités administratives
+- **Titre** : Annexe n° 2 : calendrier des rénovations des cités administratives
 
 | Cité | Date de sélection | Nature des travaux | Montant du projet | Modalités contractuelles | Date de signature. du MGP ou MCR | PROJET › EN MGP › OU MCR › Date de signature. du MGP ou MCR | PROJET EN LOI MOP › Date de signature. des marchés de MOE | PROJET EN LOI MOP › Date de notification des marchés de travaux | Date de réception effective (E) ou prévisionnelle (P) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

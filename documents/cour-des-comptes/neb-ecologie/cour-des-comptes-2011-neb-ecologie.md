@@ -1006,10 +1006,8 @@ Engagements pluriannuels de l’AFITF : le conseil d’administration de l’AFI
 
 Les flux financiers croisés en 2011: En 2011, l’État a versé, outre la subvention d’équilibre inscrite dans le projet de loi de finances (974 M€), 400 M€ supplémentaires au titre du produit de la remise en concession de l’A63. De l’AFITF, ont été rattachés au budget général par voie de fonds de concours, 4,89 Md€ d’autorisations d’engagement et 1,98 Md€ de crédits de paiement. Parmi ces fonds de concours, 3,41 Md€ étaient liés au contrat de partenariat.
 
-##### Ressources de l’AFITF et flux vers le budget général en 2011
-
 <!-- tableau id=p054-t382 pages=54 -->
-Ressources de l’AFITF et flux vers le budget général en 2011
+- **Titre** : Ressources de l’AFITF et flux vers le budget général en 2011
 
 | Ressources 2011 | Montant (M€) | Montant (M€) |
 | --- | --- | --- |
@@ -1021,10 +1019,10 @@ Ressources de l’AFITF et flux vers le budget général en 2011
 | Flux de l'opérateur vers le budget général en 2011 | AE* | CP |
 | › Fonds de concours 2011 de l'AFITF vers le programme 203 | 4 890 | 1 223 |
 
+- **Source** : Cour, ministère, contrôleur budgétaire et comptable ministériel
+
 *dont 3,41 Md€ pour le dispositif écotaxe poids lourds
 <!-- /tableau -->
-
-Sources : Cour, ministère, contrôleur budgétaire et comptable ministériel
 
 ##### Le cas particulier du contrat de partenariat public privé relatif à l’écotaxe poids lourds
 

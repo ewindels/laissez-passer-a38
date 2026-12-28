@@ -249,10 +249,8 @@ Contrairement à 2022, les programmes de la mission Culture ont été affectés 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : modifications de périmètre de la mission Culture intervenues en gestion 2023
-
 <!-- tableau id=p014-t152 pages=14 -->
-Tableau n° 1 : modifications de périmètre de la mission Culture intervenues en gestion 2023
+- **Titre** : Tableau n° 1 : modifications de périmètre de la mission Culture intervenues en gestion 2023
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -272,9 +270,9 @@ Tableau n° 1 : modifications de périmètre de la mission Culture intervenues e
 | 361 | 3 303 234 | 3 303 234 |
 | 180*2 | 0 | 0 |
 | 334* | 1 503 751 | 1 503 751 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Ces changements de périmètre s’articulent autour de trois domaines : les grands projets portés par le ministère et les participations des autres missions à ces projets, les évolutions en matière de ressources humaines principalement dues aux délégations de gestion encouragées par la Cour, et les participations à des projets interministériels depuis ou vers le ministère.
 
@@ -370,10 +368,8 @@ Les attributions de produits sont d’un niveau modeste et s’élèvent à 1,7 
 
 Conformément à la circulaire du 30 novembre 2022 (NOR : ECOB2234274C), le taux de mise en réserve des crédits hors T2 a été fixé à 5 % en 2023, soit un point de plus qu’en 2022. L’application de ce taux en 2023, comme les années précédentes, a eu pour conséquence de contraindre plus fortement la gestion budgétaire. De plus, une augmentation du taux de mise en réserve (ou « surgel ») est intervenue en cours de gestion 2023, montant le taux de mise en réserve à 6%.
 
-###### Tableau n° 2 : évolution de la réserve de précaution au cours de l’année 2023 (en CP, en M€)
-
 <!-- tableau id=p018-t461 pages=18 -->
-Tableau n° 2 :  évolution de la réserve de précaution au cours de l’année 2023 (en CP, en M€)
+- **Titre** : Tableau n° 2 :  évolution de la réserve de précaution au cours de l’année 2023 (en CP, en M€)
 
 | Mouvements sur crédits gelés | P224 HT2 › CP | P131 › CP | P175 › CP | P361 › CP | CP | TOTAL › Mission › Culture › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -382,9 +378,9 @@ Tableau n° 2 :  évolution de la réserve de précaution au cours de l’année
 | Dégel anticipé (tamponné de 22 novembre 2023) | -5,4 | -29,3 | -4,8 | -32,8 |  | -72,2 |
 | Dégel de fin de gestion (tamponné de 23 décembre 2023) |  | -2,5 | -35,0 | -6,8 |  | -44,3 |
 | Annulation (loi de fin de gestion) |  | -17,9 | -11,9 | 0,0 |  | -29,8 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Les dégels des réserves de précaution ont permis de couvrir les principaux besoins suivants :
 
@@ -493,10 +489,8 @@ Les dépenses exécutées de la mission Culture ont progressé de 24 % en AE et 
 
 En 2023, si les crédits votés en LFI ont progressé de 7,5 %, passant de 3 460 M€ à 3 718 M€ en CP, les crédits disponibles augmentent de +10,3 % passant de 3 622 M€ à 3 995 M€ en CP.
 
-###### Tableau n° 3 : crédits votés en LFI et crédits disponibles (en M€)
-
 <!-- tableau id=p023-t569 pages=23 -->
-Tableau n° 3 : crédits votés en LFI et crédits disponibles (en M€)
+- **Titre** : Tableau n° 3 : crédits votés en LFI et crédits disponibles (en M€)
 
 |  |  | CP | CP › LFI 2022 | AE › Crédits disponibles 2022 | CP › LFI 2023 | AE › LFI 2023 | CP › Crédits disponibles 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -507,9 +501,9 @@ Tableau n° 3 : crédits votés en LFI et crédits disponibles (en M€)
 | + | 224 | 775 | 789 | 814 | 812 | 823 |  |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  | 835 |
 | + | 361 | 748 | 771 | 802 | 800 | 854 |  |
-<!-- /tableau -->
 
-Source : Chorus, retraitement Cour des comptes.
+- **Source** : Chorus, retraitement Cour des comptes.
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -538,10 +532,8 @@ Le taux d’exécution des crédits 2023 de la mission Culture, proche de 100% a
 
 La consommation quasi-totale des crédits ne laisse subsister que des reports marginaux. Les crédits éligibles aux reports s’élèvent à 21,1M€ en AE et 4,66 M€ en CP, soit 0,5% et 0,1% respectivement des crédits disponibles.
 
-###### Tableau n° 4 : taux d’exécution des programmes de la mission en 2023
-
 <!-- tableau id=p024-t526 pages=24 -->
-Tableau n° 4 : taux d’exécution des programmes de la mission en 2023
+- **Titre** : Tableau n° 4 : taux d’exécution des programmes de la mission en 2023
 
 | Programmes | Taux de consommation › AE | Taux de consommation › CP | AE | Taux de consommation – Hors reports AENE et fonds de concours › AE | Taux de consommation – Hors reports AENE et fonds de concours › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -549,9 +541,9 @@ Tableau n° 4 : taux d’exécution des programmes de la mission en 2023
 | › P175 Patrimoines | 88,9% | 91,4% |  | 99,8% | 99,9% |
 | › P224 Soutien aux politiques du ministère de la culture | 98,8% | 98,7% |  | 98,8% | 98,7% |
 | › P 361 Transmission des savoirs et démocratisation de la culture | 97,6% | 99,9% |  | 98,0% | 99,9% |
-<!-- /tableau -->
 
-Source : ministère de la culture et Chorus.
+- **Source** : ministère de la culture et Chorus.
+<!-- /tableau -->
 
 [^4]: 4 Les rétablissements de crédits ne donnent lieu à aucun acte réglementaire ou disposition législative, mais, annulant une dépense, ils ont pour conséquence d’augmenter non pas le montant des crédits disponibles mais le solde restant disponible de chaque programme. Le recours aux rétablissements de crédits est une procédure en gestion qui permet de pallier les aléas de gestion. Le montant fluctue donc d’une année sur l’autre en fonction de la gestion et des potentielles difficultés rencontrées au cours de l’année.
 
@@ -582,10 +574,8 @@ Titre 7 : dépenses d'opérations financières
 
 Source : ministère de la culture
 
-###### Tableau n° 5 : exécution des crédits de la mission Culture depuis 2018 (en M€, CP, y compris fonds de concours)
-
 <!-- tableau id=p025-t478 pages=25 -->
-Tableau n° 5 : exécution des crédits de la mission Culture depuis 2018 (en M€, CP, y compris fonds de concours)
+- **Titre** : Tableau n° 5 : exécution des crédits de la mission Culture depuis 2018 (en M€, CP, y compris fonds de concours)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Variation 2023/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -595,9 +585,9 @@ Tableau n° 5 : exécution des crédits de la mission Culture depuis 2018 (en M�
 | Titre 6 : dépenses d'intervention | 895 | 935 | 1 086 | 1 284 | 1 375 | 1 473 | 64,6% |
 | Titre 7 : dépenses d'opérations financières | 195 | 166 | 237 | 393 | 228 | 0,3 | -99,8% |
 | Total | 2 912 | 2 947 | 3 166 | 3 835 | 3 610 | 3 866,3 | 32,8% |
-<!-- /tableau -->
 
-Source : ministère de la culture, retraitement Cour des comptes
+- **Source** : ministère de la culture, retraitement Cour des comptes
+<!-- /tableau -->
 
 Deux titres représentent une part prépondérante des crédits consommés, les dépenses de fonctionnement (dont les subventions pour charge de service public des opérateurs du ministère) et les dépenses d’intervention qui, entre 2018 et 2023, ont augmenté respectivement de + 27,1 % et + 64,6 %. Ces augmentations s’expliquent d’une part, par les délégations de gestion au CNL et à l’INP en 2022 (respectivement 1 M€ et 1,2 M€), et au Mobilier national en 2023 (20,4 M€), qui ont eu pour effet de transférer des crédits T2 en catégorie 32, ainsi d’augmenter les enveloppes de fonctionnement, d’autre part, depuis 2021, la hausse des dépenses de guichet de type Pass Culture.
 
@@ -627,10 +617,8 @@ Plafond d’emplois autorisés et exécutés
 
 Source : ministère de la culture
 
-###### Tableau n° 6 : évolution et exécution du plafond d'emplois ministériels 2022-2023 (en ETPT)
-
 <!-- tableau id=p027-t594 pages=27 -->
-Tableau n° 6 : évolution et exécution du plafond d'emplois ministériels 2022-2023 (en ETPT)
+- **Titre** : Tableau n° 6 : évolution et exécution du plafond d'emplois ministériels 2022-2023 (en ETPT)
 
 | en ETPT | 2022 | 2023 | Evolution 2023/2022 |
 | --- | --- | --- | --- |
@@ -638,9 +626,9 @@ Tableau n° 6 : évolution et exécution du plafond d'emplois ministériels 2022
 | Transferts prévus en gestion | -7 | -4,33 | 2,67 |
 | Exécution du plafond d'emplois | 9 241 | 8 959 | -283 |
 | Écart entre plafond et exécution | -186 | -148 | 38 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 En 2023, le plafond d’emplois ministériels autorisé par la LFI était de 9 111 ETPT, il a été diminué de -4,33 ETPT (soit -6 ETPT en transferts sortants et 1,67 ETPT en transferts entrants), ces mouvements étant retracés dans deux décrets portant transfert de crédits, n°2023-511 en date du 27 juin 2023 et n°2023-1061 du 20 novembre 2023.
 
@@ -649,19 +637,17 @@ En 2023, le plafond d’emplois ministériels autorisé par la LFI était de 9 1
 
 Le plafond exécuté présente une situation comparable à celle des trois années précédentes de sous-exécution de l’objectif législatif, l’écart étant de -148 ETPT.
 
-###### Tableau n° 7 : évolution et exécution du plafond d'emplois des opérateurs 2022-2023 (en ETPT)
-
 <!-- tableau id=p028-t232 pages=28 -->
-Tableau n° 7 : évolution et exécution du plafond d'emplois des opérateurs 2022-2023 (en ETPT)
+- **Titre** : Tableau n° 7 : évolution et exécution du plafond d'emplois des opérateurs 2022-2023 (en ETPT)
 
 | en ETPT | 2022 | 2023 | Evolution 2023/2022 |
 | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs (LFI) | 16 525 | 16 850 | 325 |
 | Exécution du plafond d'emplois opérateurs | 16 175 | nc | nc |
 | Écart | -350 | nc | nc |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 L’écart entre les emplois autorisés et réalisés constaté en 2022 (-350 ETPT) s’explique principalement par l’écart d’exécution de 102 ETPT de l’opérateur RMN-GP, lié à la fermeture du Grand Palais pour travaux entrainant l’arrêt de son exploitation, compensée en partie par l’exploitation du Grand Palais éphémère, ainsi que par la fermeture du musée du Cluny pour travaux jusqu’en mai 2022.
 
@@ -680,10 +666,8 @@ Selon le ministère, elle le sera en mars, après la publication des comptes fin
 
 L’exécution du schéma d’emplois
 
-###### Tableau n° 8 : évolution du schéma d’emplois depuis 2019
-
 <!-- tableau id=p029-t209 pages=29 -->
-Tableau n° 8 : évolution du schéma d’emplois depuis 2019
+- **Titre** : Tableau n° 8 : évolution du schéma d’emplois depuis 2019
 
 | Schéma d'emplois en ETP | Exéc. 2019 | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,9 +675,9 @@ Tableau n° 8 : évolution du schéma d’emplois depuis 2019
 | dont retraites | 351,6 | 295 | 290 | 285 | 303 | 292 | 367 | 350 | 326 |
 | Entrées | 820,4 | 728 | 623 | 743 | 831 | 727 | 950 | 902,5 | 925 |
 | Variation des ETP | - 63,2 | - 15 | - 146 | - 30 | -34 | -15 | -12 | 7 | 6,5 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Le schéma d’emplois prévu en LFI 2023 s’établissait à un solde de + 7 ETP (valorisé à 0,4 ETPT au titre de l’impact des flux sur 2023). Le schéma d’emplois 2023 a été réalisé à hauteur de + 6,5 ETP (valorisé à 1,3 ETPT) : le nombre de départs a été légèrement supérieur aux prévisions (918,5 ETP au lieu des 895,5 initialement prévus) ; le nombre d’entrées a augmenté de façon concomitante (+47 ETP par rapport aux prévisions), en raison d’une augmentation des recrutements et des concours (+16 ETP).
 
@@ -704,10 +688,8 @@ Comme l’an dernier, le ministère connaît des difficultés pour recruter sur 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 9 : exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
-
 <!-- tableau id=p030-t138 pages=30 -->
-Tableau n° 9 :  exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
+- **Titre** : Tableau n° 9 :  exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
 
 | Filière LOLF | Solde ETP LFI 2022 | Solde ETP exécuté | Solde ETPT LFI 2022 | Solde ETPT exécuté | Solde ETP LFI 2023 | Solde ETP exécuté | Solde ETPT LFI 2023 | Solde ETPT exécuté |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,9 +700,9 @@ Tableau n° 9 :  exécution du solde de schéma d’emplois par filière (en ETP
 | Surveillance | 0,2 | -21,7 | -13,3 | -18 | -39,6 | -38,7 | -29,6 | -29 |
 | Scientifique | 0,5 | -40 | 2,6 | -17,9 | -33,9 | -37 | -16 | -10,7 |
 | Total | -14,9 | -12 | -8,3 | -40,3 | 7 | 6,5 | -0,4 | 1,3 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Au vu de ces constats, nonobstant les efforts déjà accomplis, il paraît encore indispensable :
 
@@ -749,10 +731,8 @@ Ces mesures comprennent notamment la reconduction de la garantie individuelle du
 
 L’exécution 2023 du titre T2 s’est élevée finalement à 518,93 M€ en AE=CP hors CAS pensions. Ce montant est provisoire (même s’il retrace assez fidèlement les grands déterminants de la dépense) en raison du processus de consolidation : seule l’exécution présentée au rapport annuel de performance pourra être considérée comme définitive.
 
-###### Tableau n° 10 : facteurs d'évolution de la masse salariale hors CAS Pensions
-
 <!-- tableau id=p031-t246 pages=31 -->
-Tableau n° 10 : facteurs d'évolution de la masse salariale hors CAS Pensions
+- **Titre** : Tableau n° 10 : facteurs d'évolution de la masse salariale hors CAS Pensions
 
 |  | Prévision 2023 | Exécution 2023 |
 | --- | --- | --- |
@@ -768,9 +748,9 @@ Tableau n° 10 : facteurs d'évolution de la masse salariale hors CAS Pensions
 | ›› Rebasages de dépenses au profil atypique | -1,12 M€ | -1,21 M€ |
 | ››› Autres variations de dépenses | 5,07 M€ | 0,94 M€ |
 | ›› Dépenses de personnel 2023 | 516,08 M€ | 518,93 M€ |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 L’écart entre la prévision d’exécution des dépenses de personnel 2023 et l’exécution réelle s’explique par des variations intervenues en gestion 2022 et 2023. Ces variations ne peuvent donc pas être prévues dans le socle d’exécution de l’année N, dont la budgétisation repose sur, d’une part l’exécution N-2 et d’autre part sur la prévision d’exécution N-1.
 
@@ -785,35 +765,31 @@ Ces dépenses supplémentaires sont compensées par un solde du glissement vieil
 
 Les dépenses de catégorie 31 correspondent à toutes les dépenses de fonctionnement autres que les dépenses de personnel. Celles de catégorie 32 correspondent aux subventions pour charges de service public destinées aux opérateurs.
 
-###### Tableau n° 11 : évolution des dépenses de fonctionnement – titre 3 (CP, M€).
-
 <!-- tableau id=p032-t312 pages=32 -->
-Tableau n° 11 : évolution des dépenses de fonctionnement – titre 3 (CP, M€).
+- **Titre** : Tableau n° 11 : évolution des dépenses de fonctionnement – titre 3 (CP, M€).
 
 | En CP, en M€ | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement de l’État (catégorie 31) | 128,4 | 155,3 | 130,2 | 168,3 |
 | Subventions pour charges de service public (catégorie 32) | 996,6 | 1 042 | 1 078,9 | 1 098,3 |
 | Total dépenses de fonctionnement de l'État | 1 125 | 1 197,3 | 1 209,1 | 1 266,3 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Bien que les crédits de fonctionnement (catégorie 31) aient été revalorisés en LFI de plus de 1,8 M€, ils présentent toujours une situation de sur-exécution ou de sous-budgétisation (+ 38,1 M€).
 
 ###### Tableau n° 12 : sur-exécution des crédits de fonctionnement ministériels (catégorie 31)
 
-###### en M€ et CP.
-
 <!-- tableau id=p032-t512 pages=32 -->
-en M€ et CP.
+- **Titre** : en M€ et CP.
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sur-exécution | \+ 14,4 | \+ 25,4 | \+ 24,4 | \+ 27,6 | \+ 18,8 | \+ 26,1 | \+ 26,9 | \+ 38,1 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 La catégorie 31 comprend également beaucoup de dépenses « métier » qui ne relèvent pas des moyens généraux du ministère (dépenses d’entretien sur les monuments historiques de l’État, soutien aux archives nationales, dépenses de fonctionnement des services à compétences nationales…). Le ministère de la culture indique également poursuivre une politique volontariste d’économies sur ses propres dépenses de fonctionnement, qui se traduit par les éléments suivants :
 
@@ -836,10 +812,8 @@ Sur le programme 131, l’action 6 « Soutien à l’emploi dans le secteur cult
 
 Sur le programme 175, la hausse des dépenses d’intervention traduit le soutien du ministère aux actions menées en partenariat avec les collectivités locales du réseau des Villes et Pays d’art et d’histoire.
 
-###### Tableau n° 13 : évolution des dépenses d’intervention entre 2019 et 2023 (CP, M€)
-
 <!-- tableau id=p033-t496 pages=33 -->
-Tableau n° 13 : évolution des dépenses d’intervention entre 2019 et 2023 (CP, M€)
+- **Titre** : Tableau n° 13 : évolution des dépenses d’intervention entre 2019 et 2023 (CP, M€)
 
 | En M€ |  | 2020 | 2021 | 2022 | 2023 | Variation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -851,28 +825,26 @@ Tableau n° 13 : évolution des dépenses d’intervention entre 2019 et 2023 (C
 | › Programme 224 | 238,2 | 271,16 | 7,6 | 10,4 | 15,4 | -94% |
 | › Programme 361 |  |  | 355,2 | 475,5 | 533 |  |
 | › Mission Culture | 903,6 | 1 083 | 1 284 | 1 375,4 | 1 471,6 | 63% |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 En 2021, le nouveau programme 361 a regroupé les crédits précédemment portés par le programme 186 - Recherche culturelle et culture scientifique et par le programme 224 (actions 01, 02 et 09 transférées vers le P 361).
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 14 : composantes des dépenses d’intervention (CP exécutés en M€)
-
 <!-- tableau id=p034-t138 pages=34 -->
-Tableau n° 14 : composantes des dépenses d’intervention (CP exécutés en M€)
+- **Titre** : Tableau n° 14 : composantes des dépenses d’intervention (CP exécutés en M€)
 
 |  | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 244 | 314 | 302,51 | 367,89 |
 | Dépenses discrétionnaires | 1 094,85 | 1 061,43 | 1 121,93 | 1 103,66 |
 | Total des dépenses d'intervention | 1 338,85 | 1 375,43 | 1 424,44 | 1 471,55 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 ###### 5 - Les dépenses d’investissement (titre 5) et d’opérations financières (titre 7)
 
@@ -880,18 +852,16 @@ En 2023, les investissements conduits par le ministère et ses opérateurs sont 
 
 La hausse des crédits de 96% en LFI au cours des exercices 2022 et 2023 s’explique par ce changement de périmètre, qui, cependant, n’a pas été basculé dans Chorus pour le suivi de l’exécution. La bascule devrait avoir lieu en 2024. Ainsi, les deux chiffres ne prennent pas en compte le même périmètre. Toutefois, l’investissement demeure sous-exécuté : il en résulte un montant d’AENE reportées 2023 sur 2024 de 36,1 M€, dont 35,3 M€ pour le programme 175.
 
-###### Tableau n° 15 : une sous-exécution élevée de l’investissement ministériel (en M€)
-
 <!-- tableau id=p034-t445 pages=34 -->
-Tableau n° 15 :  une sous-exécution élevée de l’investissement ministériel (en M€)
+- **Titre** : Tableau n° 15 :  une sous-exécution élevée de l’investissement ministériel (en M€)
 
 | en M€ | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
 | Investissements (AE) | 207,01 | 139,21 | 380,62 | 145,35 |
 | Investissements (CP) | 188,97 | 118,22 | 370,93 | 138,41 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 L’importance croissante des grands travaux
 
@@ -906,10 +876,8 @@ La programmation de ces grands travaux n’est pas exhaustive puisque ne sont pr
 
 Certes, parmi les grands travaux, le projet de reconversion des ateliers Berthier en cité du théâtre (coût global 115,8 M€) a été déprogrammé en 2023 afin de participer au rééquilibrage de la programmation des grands investissements du ministère sur 2023-2027 et aux mesures d’économies demandées à partir de 2024. Néanmoins, la Cour s’interroge sur le processus de décisions, notamment sur l’échéancier des priorités.
 
-###### Tableau n° 16 : programmation des grands travaux (>20 M€ HT)
-
 <!-- tableau id=p035-t212 pages=35 -->
-Tableau n° 16 : programmation des grands travaux (>20 M€ HT)
+- **Titre** : Tableau n° 16 : programmation des grands travaux (>20 M€ HT)
 
 | Opérations | Prog. | Début | fin | Coût global en M€ | Coût MC (hors EP) | Exécuté avant › 31/12/2022 › AE | Exécuté avant › 31/12/2022 › CP | Exécuté 2023 › AE | Exécuté 2023 › CP | Crédits restant à mobiliser après 2023 › AE | Crédits restant à mobiliser après 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -932,9 +900,9 @@ Tableau n° 16 : programmation des grands travaux (>20 M€ HT)
 | + |  |  |  |  |  | 37,54 | 7,00 | 1,00 | 10,00 | 7,46 | 29,00 |
 | Traitement des façades CND | 131 | 2017 | 2025 | 22,53 | 22,53 | 22,53 | 0,33 | - | 1,20 | - | 21,00 |
 | Total |  |  |  | 1 452,05 | 956,58 | 407,03 | 215,90 | 64,88 | 86,83 | 484,67 | 653,85 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Des surcoûts supplémentaires sont à prévoir du fait du renchérissement du coût des matières premières, de leur disponibilité aléatoire et des délais très courts imposés à plusieurs chantiers (dans un contexte de forte demande de travaux publics en Ile-de-France lié aux Jeux Olympiques de 2024). Une revue du coût global a été réalisée par le ministère en 2023. L’augmentation liée à l’inflation qui en résulte (hors effet périmètre EP Versailles et CNAP et changement de programme pour l’Abbaye de Clairvaux) est estimée à 75 M€ pour le coût pris en charge par le ministère.
 
@@ -970,10 +938,8 @@ Le montant des charges à payer en fin d’exercice n’est pas encore disponibl
 <!-- p. 37 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
-###### Tableau n° 17 : charges à payer en fin d’exercice de 2016 à 2023 (en M€)
-
 <!-- tableau id=p037-t171 pages=37 -->
-Tableau n° 17 : charges à payer en fin d’exercice de 2016 à 2023 (en M€)
+- **Titre** : Tableau n° 17 : charges à payer en fin d’exercice de 2016 à 2023 (en M€)
 
 |  | Fin 2016 | Fin 2017 | Fin 2018 | Fin 2019 | Fin 2020 | Fin 2021 | Fin 2022 | Fin 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -982,18 +948,16 @@ Tableau n° 17 : charges à payer en fin d’exercice de 2016 à 2023 (en M€)
 | Programme 224 | 2,86 | 1,03 | 3,18 | 2,08 | 2,01 | 2,24 | 2,29 | nc |
 | Programme 361 |  |  |  |  |  | 0,60 | 0,20 | nc |
 | Mission Culture | 20,72 | 12,88 | 15,73 | 13,66 | 22,38 | 19,34 | 11,54 | nc |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 ###### 3 - Les restes à payer (RAP)
 
 Fin 2023, les restes à payer (RAP) qui correspondent au solde des autorisations d’engagement (AE) n’ayant pas donné lieu à consommation de crédits de paiement au 31 décembre sont estimés à 1,02 Md€, soit un niveau inférieur à celui de fin 2022. La hausse de l’agrégat observée depuis 2016 traduit la reprise des grands chantiers patrimoniaux : l’essentiel des restes à payer sont constitués d’engagements anciens du programme 175 - Patrimoines.
 
-###### Tableau n° 18 : évolution des restes à payer depuis 2016 (CP, en M€)
-
 <!-- tableau id=p037-t435 pages=37 -->
-Tableau n° 18 : évolution des restes à payer depuis 2016 (CP, en M€)
+- **Titre** : Tableau n° 18 : évolution des restes à payer depuis 2016 (CP, en M€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,9 +966,9 @@ Tableau n° 18 : évolution des restes à payer depuis 2016 (CP, en M€)
 | Programme 224 | 54,13 | 59,47 | 65,57 | 111,25 | 109,75 | 33,57 | 36,46 | 37,22 |
 | Programme 361 |  |  |  |  |  | 75,45 | 63,91 | 58,24 |
 | Mission Culture | 694,83 | 750,31 | 808,43 | 981,52 | 980,05 | 1 012,95 | 1 034,09 | 1 023,58 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 La Cour ne peut que formuler les mêmes constats que les années passées sur l’exécution du programme 175 - Patrimoines. Même s’il est constaté une diminution de ce stock, elle déplore que le ministère ne cherche pas à résorber de façon plus diligente le stock de restes à payer du programme. Il s’expose à un risque de demandes de crédits de paiement dans les années futures très supérieures à ses disponibilités, ce risque étant sans doute aggravé par le fait qu’une grande part des projets d’investissements sont conduits de façon relativement autonome par des opérateurs.
 
@@ -1023,10 +987,8 @@ Le taux d’exécution des crédits 2023 de la mission Culture proche de 97 % ne
 
 Les crédits éligibles aux reports s’élèvent à 158,86 M€ en AE et 119,02 M€ en CP soit de 4 % des crédits disponibles en AE et 3% en CP.
 
-###### Tableau n° 19 : exécution de la mission Culture (en M€)
-
 <!-- tableau id=p038-t394 pages=38 -->
-Tableau n° 19 : exécution de la mission Culture (en M€)
+- **Titre** : Tableau n° 19 : exécution de la mission Culture (en M€)
 
 |  | Crédits disponibles › AE | Crédits disponibles › CP | Consommation › AE | Consommation › CP | Taux de consommation › AE | Taux de consommation › CP | Crédits éligibles aux reports › AE | Crédits éligibles aux reports › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,9 +997,9 @@ Tableau n° 19 : exécution de la mission Culture (en M€)
 | P224 "Soutien aux politiques du ministère de la culture" | 823,17 | 821,47 | 811,06 | 809,8 | 98,50% | 98,60% | 1,24 | 1,42 |
 | P361 "Transmission des savoirs et démocratisation de la culture" | 854,36 | 834,53 | 827,77 | 833,44 | 96,90% | 99,90% | 20,38 | 1,05 |
 | Total | 4 051,81 | 3 994,94 | 3 855,63 | 3 865,69 | 95,20% | 96,80% | 158,86 | 119,02 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 #### B - La trajectoire pluriannuelle
 
@@ -1046,17 +1008,15 @@ Si la LPFP 2023-2027 a été promulguée le 18 décembre 2023, le projet de loi 
 <!-- p. 39 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
-###### Tableau n° 20 : plafonds de crédits alloués
-
 <!-- tableau id=p039-t138 pages=39 -->
-Tableau n° 20 : plafonds de crédits alloués
+- **Titre** : Tableau n° 20 : plafonds de crédits alloués
 
 | Crédits de paiement | Loi de finances pour 2023 (format 2023) | Loi de finances pour 2023 (format 2024) | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Culture | 3,5 | 3,5 | 3,7 | 3,8 | 3,8 |
-<!-- /tableau -->
 
-Source : LPFP 2023-2027
+- **Source** : LPFP 2023-2027
+<!-- /tableau -->
 
 #### C - Les augmentations déjà prévues
 
@@ -1064,10 +1024,8 @@ La LFI 2024 prévoit une augmentation des crédits de la mission Culture à haut
 
 Les évolutions de dépenses fiscales ont quant à elles été limitées.
 
-###### Tableau n° 21 : Crédits ouverts en LFI 2024 – Mission Culture (en M€)
-
 <!-- tableau id=p039-t348 pages=39 -->
-Tableau n° 21 : Crédits ouverts en LFI 2024 – Mission Culture (en M€)
+- **Titre** : Tableau n° 21 : Crédits ouverts en LFI 2024 – Mission Culture (en M€)
 
 | Programmes | AE | CP |
 | --- | --- | --- |
@@ -1076,9 +1034,9 @@ Tableau n° 21 : Crédits ouverts en LFI 2024 – Mission Culture (en M€)
 | P224 Soutien aux politiques du ministère de la culture | 846 | 844 |
 | P361 Transmission des savoirs et démocratisation de la culture | 830 | 824 |
 | Total | 4 188 | 3 905 |
-<!-- /tableau -->
 
-Source : LFI 2024
+- **Source** : LFI 2024
+<!-- /tableau -->
 
 ### V - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -1221,9 +1179,9 @@ Tableau n° 22 : parts individuelle et collective du Pass Culture
 | Part collective |  |  |  |  |  |  |  |
 | › Classe | 6ème | 5ème | 4ème | 3ème | 2nde | 1ère | Terminale |
 | ›› Part collective | 25 € | 25 € | 25 € | 25 € | 30 € | 30 € | 30 € |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Le Pass Culture est principalement financé par deux ministères (culture et éducation nationale) selon les modalités principales suivantes :
 
@@ -1236,10 +1194,8 @@ Il est à noter qu’en 2022 les subventions au titre de la part collective ont 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 23 : consommation des subventions des autres ministères
-
 <!-- tableau id=p046-t138 pages=46 -->
-Tableau n° 23 : consommation des subventions des autres ministères
+- **Titre** : Tableau n° 23 : consommation des subventions des autres ministères
 
 |  | Subvention reçue en 2022 | Crédits 2022 à reporter sur 2023 | Taux de consommation |
 | --- | --- | --- | --- |
@@ -1247,9 +1203,9 @@ Tableau n° 23 : consommation des subventions des autres ministères
 | › Agriculture | 687 817 € | 585 127 € | 15% |
 | ›› Armées | 65 610 € | 63 040 € | 4% |
 | › Mer | 20 000 € | 19 370 € | 3% |
-<!-- /tableau -->
 
-Source : ministère de la culture, retraitement Cour des Comptes
+- **Source** : ministère de la culture, retraitement Cour des Comptes
+<!-- /tableau -->
 
 En 2023, le rapport de la Cour relatif à la création et la mise en œuvre du Pass Culture9 a constaté une sous-estimation importante de l’effort financier public. Ainsi, selon les hypothèses retenues par la Cour, le budget cible consacré au Pass Culture est évalué entre 222 M€ et 327 M€, auquel il faut ajouter la part collective (plafond fixé à 51 M€ en 2023).
 
@@ -1284,10 +1240,8 @@ Ce montant est évalué par le ministère selon les modalités suivantes, sur le
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 24 : autres dispositifs (en M€)
-
 <!-- tableau id=p048-t138 pages=48 -->
-Tableau n° 24 : autres dispositifs (en M€)
+- **Titre** : Tableau n° 24 : autres dispositifs (en M€)
 
 | Programme / Action | LFI 2023 › AE | LFI 2023 › CP | Exécution 2023 › AE | Exécution 2023 › CP |
 | --- | --- | --- | --- | --- |
@@ -1306,9 +1260,9 @@ Tableau n° 24 : autres dispositifs (en M€)
 | › P175-08 Acquisition et enrichissement des collections publiques | 1,30 | 1,30 | 1,14 | 1,13 |
 | › P175-09 Patrimoine archéologique | 5,45 | 5,45 | 4,38 | 4,35 |
 | Total | 1 097,10 | 1 096,77 | 1 110,18 | 1 112,81 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 #### C - L’impossible comparaison de l’impact des actions des opérateurs en faveur des jeunes
 
@@ -1339,19 +1293,17 @@ La présentation de la créance fiscale mentionnée dans le tome 2 Voies et Moye
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 25 : dépenses fiscales par programme (en M€)
-
 <!-- tableau id=p050-t138 pages=50 -->
-Tableau n° 25 : dépenses fiscales par programme (en M€)
+- **Titre** : Tableau n° 25 : dépenses fiscales par programme (en M€)
 
 | Programme | Chiffrage 2022 PLF 2022 (M€) | Chiffrage 2023 PLF 2023 (M€) | Chiffrage 2024 PLF 2024 (M€) |
 | --- | --- | --- | --- |
 | P 175 | 168 | 218 | 193 |
 | P 131 | 920 | 647 | 588 |
 | PREVISION TOTAL | 1 088 | 865 | 781 |
-<!-- /tableau -->
 
-Source : Voies et Moyens T2, PLF 2022, 2023 et 2024
+- **Source** : Voies et Moyens T2, PLF 2022, 2023 et 2024
+<!-- /tableau -->
 
 Cette estimation mentionnée dans chaque projet de loi de finances pour l’exercice à venir fait apparaître une diminution des dépenses fiscales entre 2022 et 2024 de 307 M€ pour les seules dépenses rattachées à la mission Culture.
 
@@ -1375,10 +1327,8 @@ MOYENS CONSACRÉS PAR L’ETAT À LA POLITIQUE DE LA CULTURE
 
 51
 
-###### Tableau n° 26 : hiérarchie des dépenses fiscales par montant (en M€)
-
 <!-- tableau id=p051-t138 pages=51 -->
-Tableau n° 26 :  hiérarchie des dépenses fiscales par montant (en M€)
+- **Titre** : Tableau n° 26 :  hiérarchie des dépenses fiscales par montant (en M€)
 
 | Classement des dépenses fiscales | Nombre | Montant de la prévision d’exécution 2021 PLF 2022 |
 | --- | --- | --- |
@@ -1387,9 +1337,9 @@ Tableau n° 26 :  hiérarchie des dépenses fiscales par montant (en M€)
 | 50M€ < prévision d'exécution < ou = 100 M€ | 2 | 154 |
 | Prévision d'exécution supérieure à 100 M€ | 2 | 470 |
 | Total | 24 | 781 |
-<!-- /tableau -->
 
-Source : Évaluation voies et moyens T2 - PLF 2022 et PLF 2023
+- **Source** : Évaluation voies et moyens T2 - PLF 2022 et PLF 2023
+<!-- /tableau -->
 
 #### B - Les évolutions des dépenses fiscales entérinées par la loi de finances de 2023
 
@@ -1501,18 +1451,16 @@ Fin 2023, la mission Culture compte 72 opérateurs dont :
 
 Le tableau ci-dessous met en évidence la progression élevée des crédits budgétaires versés aux opérateurs depuis 2019 : les subventions pour charges de service public ont augmenté de +56,6 % tandis que les subventions pour charges d’investissement (anciennement « dotation en fonds propres » cat. 72) ont augmenté de +48,7 %.
 
-###### Tableau n° 27 : évolution des moyens alloués aux opérateurs de la mission Culture, à périmètre courant en 2023 (CP en M€)
-
 <!-- tableau id=p055-t451 pages=55 -->
-Tableau n° 27 : évolution des moyens alloués aux opérateurs de la mission Culture, à périmètre courant en 2023 (CP en M€)
+- **Titre** : Tableau n° 27 : évolution des moyens alloués aux opérateurs de la mission Culture, à périmètre courant en 2023 (CP en M€)
 
 | Tous opérateurs de la mission | Exécution › 2019 | Exécution › 2020 | Exécution › 2021 | Exécution › 2022 | Exécution › 2023 | Variation › 2023/2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | SCSP (cat.32) | 824,62 | 952 | 1 208 | 1 042 | 1 291 | 156,6% |
 | Subventions pour charges d’investissement (cat. 53) | 161,02 | 171,01 | 345,58 | 227,2 | 239,4 | 148,7% |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 Le principal facteur d’évolution entre 2022 et 2023 est la délégation de gestion suite à la création de l’établissement public Mobilier National (+20,4 M€). Par ailleurs, les écarts entre 2022 et 2023 sont portés par des rebasages des opérateurs, dans un contexte d’inflation et de sortie de crise. Parmi les évolutions les plus notables, on peut relever le Louvre (+7,4 M€), le CMN (+5,3 M€), l’Inrap (+4,8 M€), Universcience (+4,3 M€) ou l’ONP (+3 M€).
 
@@ -1523,10 +1471,8 @@ Les concours exceptionnels octroyés aux opérateurs culturels leur ont permis d
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 28 : équilibre financier des principaux opérateurs soutenus durant la crise
-
 <!-- tableau id=p056-t138 pages=56 -->
-Tableau n° 28 : équilibre financier des principaux opérateurs soutenus durant la crise
+- **Titre** : Tableau n° 28 : équilibre financier des principaux opérateurs soutenus durant la crise
 
 |  | Aides octroyées (2020-2022) | Variation du solde budgétaire (2019-2023) | Capacité d’autofinancement 2019 | Capacité d’autofinancement 2023 |
 | --- | --- | --- | --- | --- |
@@ -1545,9 +1491,9 @@ Tableau n° 28 : équilibre financier des principaux opérateurs soutenus durant
 | ››››› Centre Pompidou | 33,2 M€ | -0,1 M€ | -1,9 M€ | -6,2 M€ |
 | ››››› INRAP | 34,5 M€ | \+17,2 M€ | \+12,4 M€ | -3,3 M€ |
 | ›››› Universcience | 36,8 M€ | -19,1 M€ | \+7,1 M€ | \+4,4 M€ |
-<!-- /tableau -->
 
-Source : ministère de la culture, direction du budget, retraitement Cour des comptes
+- **Source** : ministère de la culture, direction du budget, retraitement Cour des comptes
+<!-- /tableau -->
 
 Comme l’an dernier, il apparaît indispensable que ces établissements s’engagent dans un réexamen de leurs plans d’affaires. La question du modèle économique est donc plus que jamais d’actualité pour les grands opérateurs. Une réflexion doit être menée sur la diversification de leurs ressources propres, la révision de leurs programmations artistiques et de l’ensemble de leurs dépenses
 
@@ -1573,10 +1519,8 @@ Ces calculs théoriques ne prennent pas compte les événements particuliers à 
 
 Les effets de l’inflation sur les dépenses du ministère et de ses opérateurs, depuis le rebond de l’inflation observé en 2022, ont ainsi été évalués sur l’année 2023 à +209 M€ dont +77,6 M€ au titre de l’inflation observée en 2022, dont les effets ont continué de se faire sentir en 2023 puisqu’elle n’a pas reflué ; +131,3 M€ au titre de l’inflation constatée durant la seule année 2023.
 
-###### Tableau n° 29 : évaluation des effets de l’inflation par programme (en M€)
-
 <!-- tableau id=p057-t530 pages=57 -->
-Tableau n° 29 : évaluation des effets de l’inflation par programme (en M€)
+- **Titre** : Tableau n° 29 : évaluation des effets de l’inflation par programme (en M€)
 
 |  | Estimation inflation 2023 | Ecart réel à financer par rapport à la base 2022 | Mesures obtenues en PLF 2023 |
 | --- | --- | --- | --- |
@@ -1585,9 +1529,9 @@ Tableau n° 29 : évaluation des effets de l’inflation par programme (en M€)
 | P224 | 1,93 | 3,01 | 0,64 |
 | P361 | 16,84 | 25,26 | 10,48 |
 | Total Mission Culture | 120,85 | 192,59 | 71,67 |
-<!-- /tableau -->
 
-Source : ministère de la culture
+- **Source** : ministère de la culture
+<!-- /tableau -->
 
 ###### 2 - Des impacts de l’inflation partiellement atténués
 
@@ -1612,10 +1556,8 @@ Si des mesures ont été prises par l’ensemble des opérateurs du ministère a
 
 Par ailleurs, les opérateurs sont tenus de décliner les mesures du rendez-vous salarial de juin 2023 alors que celles-ci s’inscrivent dans un contexte d’inflation et alourdiront durablement leurs dépenses. Le ministère estime les coûts induits à 16,6 M€ en 2023. Ils sont évalués à 25,1 M€ en année pleine en 2024.
 
-###### Tableau n° 30 : effets de l’inflation – grands opérateurs
-
 <!-- tableau id=p058-t540 pages=58 -->
-Tableau n° 30 : effets de l’inflation – grands opérateurs
+- **Titre** : Tableau n° 30 : effets de l’inflation – grands opérateurs
 
 |  | Évaluation des effets de l’inflation (année 2023) | Crédits obtenus | Écart | Remarques du ministère de la culture › L’établissement s’inscrit dans une démarche de |
 | --- | --- | --- | --- | --- |
@@ -1644,9 +1586,9 @@ MOYENS CONSACRÉS PAR L’ETAT À LA POLITIQUE DE LA CULTURE
 | ›››› RMN-GP | 1,4 M€ (2 M€ en cumul 2022-2023) | 1,9 M€ | -0,1 M€ |  |
 | ›››› CNAC-GP | 2,7 M€ (3,8 M€ en cumul 2022-2023) | 3,6 M€ | -0,2 M€ |  |
 | ›››› Universcience | 5,9 M€ (8,8 M€ en cumul 2022-2023) | 4,3 M€ | -4,5 M€ | Le surcoût des seules dépenses de fluides devrait s’établir à 4,3 M€ en 2023 par rapport à 2022. |
-<!-- /tableau -->
 
-Source : ministère de la culture, retraitement Cour des comptes
+- **Source** : ministère de la culture, retraitement Cour des comptes
+<!-- /tableau -->
 
 Les surcoûts liés aux dépenses de fluides consomment ou excèdent dans la plupart des cas la totalité de l’enveloppe obtenue au titre de l’inflation, ce qui signifie qu’un reste à financer important subsiste pour les opérateurs, pour ces dépenses de fluides comme pour les autres dépenses indexées et les dépenses de personnel en raison notamment des mesures du rendez-vous salarial et des évolutions automatiques. Pour l’EP Versailles et le CMN, dont la SCSP ne couvre respectivement que 33% et 25% des charges de fonctionnement, là où la moyenne ministérielle s’établit aux alentours de 70%, la méthode retenue a tendance à minorer le besoin réel. Ainsi, pour ces deux établissements, les crédits obtenus correspondent aux besoins réels évalués par les services de tutelle du ministère.
 
@@ -1723,10 +1665,8 @@ ANNEXES
 
 65
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p065-t161 pages=65 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de |
 | --- | --- | --- | --- | --- |
@@ -1799,10 +1739,8 @@ ANNEXES
 
 69
 
-##### Annexe n° 3 : montant des crédits ouverts et consommés 2023
-
 <!-- tableau id=p069-t146 pages=69 -->
-Annexe n° 3 : montant des crédits ouverts et consommés 2023
+- **Titre** : Annexe n° 3 : montant des crédits ouverts et consommés 2023
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1831,9 +1769,9 @@ Annexe n° 3 : montant des crédits ouverts et consommés 2023
 | dont rétablissements de crédits | -1,28 |  | -1,28 | -0,72 |  | -0,72 | -4,04 |  | -4,04 | -0,13 |  | -0,13 |
 | (*) hors reports vers 2024 |  |  |  |  |  |  |  |  |  |  |  |  |
 | Taux de consommation | 99,6% | 99,9% |  | 88,8% | 91,3% |  | 98,5% | 98,6% |  | 96,9% | 99,9% |  |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
@@ -2173,10 +2111,8 @@ ANNEXES
 
 81
 
-##### Annexe n° 5 : dépenses fiscales relevant à titre principal de la mission Culture
-
 <!-- tableau id=p081-t161 pages=81 -->
-Annexe n° 5 :  dépenses fiscales relevant à titre principal de la mission Culture
+- **Titre** : Annexe n° 5 :  dépenses fiscales relevant à titre principal de la mission Culture
 
 | Numéro | Libellé législatif |  | Chiffrage › 2022 › PLF 2022 (M€) |  | Chiffrage › 2023 › PLF 2023 (M€) | Chiffrage › 2024 › PLF 2023 (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2254,6 +2190,6 @@ ANNEXES
 | + |  |  |  |  |  |  | 588 |
 |  | PREVISION TOTAL |  | 1088 |  | 865 |  |  |
 | + |  |  |  |  |  |  | 781 |
-<!-- /tableau -->
 
-Source : Évaluation voies et moyens T2 - PLF 2022, PLF 2023 et PLF 2024 Légende pour le chiffrage :  - = aucun effet budgétaire ; ε = montant inférieur à 0,5 M€ ; nc = non calculé ou non communiqué
+- **Source** : Évaluation voies et moyens T2 - PLF 2022, PLF 2023 et PLF 2024 Légende pour le chiffrage : - = aucun effet budgétaire ; ε = montant inférieur à 0,5 M€ ; nc = non calculé ou non communiqué
+<!-- /tableau -->

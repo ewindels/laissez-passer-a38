@@ -19,7 +19,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: Version web : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11929 -->
-<!-- pied-page: Page 1 / 2 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -37,7 +36,6 @@ La régulation du temps passé par les élèves devant les écrans répond à de
 
 <!-- p. 2 -->
 <!-- entete-page: Version web : https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11929 -->
-<!-- pied-page: Page 2 / 2 -->
 
 # Données clés
 

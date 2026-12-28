@@ -30,7 +30,6 @@ errata: []
 ##### Octobre 2020
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 <!-- sommaire -->
 - II - Avis de la Cour sur la cohérence du tableau patrimonial au 31 décembre 2019 — p. 95
@@ -95,7 +93,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -133,7 +130,6 @@ errata: []
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 <!-- sommaire -->
 - II - Des simplifications à conduire dans l’intérêt des bénéficiaires — p. 263
@@ -169,7 +165,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 7
@@ -196,7 +191,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Procédures et méthodes
 
@@ -214,7 +208,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -233,7 +226,6 @@ Le rapporteur général était M. Seiller, conseiller maître, et son adjoint é
 Le projet de rapport a été délibéré par la sixième chambre de la Cour les 16, 17, 18 et 25 mars, 17 avril, 5, 25, 26 et 29 mai, 2, 12, 16, 22, 23, 24 et 26 juin, 8 juillet 2020.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -250,7 +242,6 @@ Le projet de rapport a été examiné et approuvé, les 9 et 23 juin et les 2, 7
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Délibéré
 
@@ -264,7 +255,6 @@ Ont participé au délibéré : M. Moscovici, Premier président, MM. Morin, And
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Ont été entendus :
 
@@ -279,7 +269,6 @@ M. Lefort, secrétaire général, assurait le secrétariat de la chambre du cons
 Fait à la Cour, le 2 octobre 2020.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Synthèse
 
@@ -297,7 +286,6 @@ C’est dans cette perspective que ce rapport s’attache successivement1 :
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### - à mesurer l’impact des conséquences de la crise sanitaire sur les
 
@@ -316,7 +304,6 @@ Si les recettes du régime général et du FSV connaîtraient un fort rebond en 
 [^2]: 2 Cour des comptes, Les résultats de la sécurité sociale en 2019 : l’interruption d’une longue séquence de retour à l’équilibre, juin 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 SYNTHÈSE
 
@@ -340,7 +327,6 @@ Or, au regard des prévisions du projet de loi de financement pour 2021, le mont
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Une trajectoire de désendettement à reprendre
 
@@ -359,7 +345,6 @@ Tant la situation économique résultant de la crise sanitaire que les niveaux, 
 [^4]: 4 En dehors de l’assurance chômage, de la pauvreté pour les personnes d’âge actif et, avant la loi du 7 août relative à la dette sociale et à l’autonomie, de la perte d’autonomie. 5 Cour des comptes, « Le pilotage de la trajectoire financière de la sécurité sociale : créer les conditions d’un équilibre durable », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 SYNTHÈSE
 
@@ -379,7 +364,6 @@ Il devrait viser une efficacité et une sélectivité accrues des dépenses, tou
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Tirer les enseignements d’une décennie de régulation des dépenses
 
@@ -398,7 +382,6 @@ Pour la branche famille et la branche vieillesse en revanche, des mesures toucha
 Les prestations familiales légales (hors logement) versées par les caisses d’allocations familiales avaient augmenté, depuis le début des années 2000 et jusqu’en 2014, à un rythme annuel soutenu de +2,2 %. Elles ont été ensuite stabilisées en valeur à un niveau légèrement supérieur à 31 Md€. Cette évolution a été facilitée par le net ralentissement de la natalité depuis 2014 (en 2019, 66 000 naissances de moins ont été
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 SYNTHÈSE
 
@@ -418,7 +401,6 @@ La Cour avait noté en 20177 que ce sont des réformes dans de multiples domaine
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Trois enquêtes illustrent à nouveau la nécessité de conduire des actions continues et méthodiques concernant un spectre large de domaines, en utilisant le maximum de leviers, organisationnels, financiers ou de gestion du risque. Conduites pour l’essentiel avant que se déclare l’épidémie de covid-19, elles procèdent à des bilans des politiques conduites dans des domaines différents :
 
@@ -439,7 +421,6 @@ Depuis 2016, tout hôpital public doit être membre d’un groupement hospitalie
 [^8]: 8 Cour des comptes, Les groupements hospitaliers de territoire, communication à la commission des affaires sociales du Sénat, juillet 2020. 9 Cour des comptes, « Les indemnités journalières » et « Les transports programmés dans les secteurs sanitaire et médicosocial », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 SYNTHÈSE
 
@@ -459,7 +440,6 @@ L’enquête conduite par la Cour montre des chevauchements entre les différent
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 La simplification de ces dispositifs et une répartition plus nette des responsabilités entre l’administration centrale et les ARS sont indispensables pour améliorer l’efficacité de l’action publique et en réduire le coût de gestion.
 
@@ -478,7 +458,6 @@ Les facteurs structurels, liés au vieillissement de la population, au développ
 La branche vieillesse et la branche famille du régime général consacrent, respectivement, 7 Md€ et environ 6 Md€ à des dispositifs peu ou mal connus, qui constituent des enjeux néanmoins importants pour les publics qui en bénéficient. Les dépenses d’action sociale des caisses d’allocations familiales ont augmenté fortement sur la dernière décennie, à l’inverse des dépenses de minima de pension, versés par les régimes de retraite à certains de leurs bénéficiaires, dont le poids a diminué dans le total des pensions versées.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 SYNTHÈSE
 
@@ -494,7 +473,6 @@ La Cour constate que les minima de pension ont vu leur finalité se transformer 
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Parmi ses autres constats, la Cour relève la complexité des dispositifs de minima. Leur interdépendance conduit à ce qu’en pratique, au 31 décembre 2018, en raison d’insuffisances de coordination entre régimes de retraite, près d’un demi-million de personnes ayant pris leur retraite et éligibles potentiellement au minimum contributif servi par le régime général, voient leurs dossiers rester durablement en suspens, situation susceptible de priver certaines d’entre elles, malgré des versements d’acomptes, d’une partie d’une ressource mensuelle qui est en moyenne d’environ 130 euros. Elle note enfin l’absence d’application par les régimes de retraite de la fonction publique de la règle d’écrêtement, à laquelle ils sont pourtant soumis par la loi.
 
@@ -511,7 +489,6 @@ Cependant, malgré des progrès notables de l’organisation et du pilotage de l
 [^11]: 11 Cf. chapitre III du présent rapport « L’évolution des dépenses de prestations familiales et d’assurance retraite : des réformes et des effets importants pour les assurés ».
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 SYNTHÈSE
 
@@ -535,7 +512,6 @@ Deux enquêtes complémentaires sont consacrées respectivement au recouvrement 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Approfondir les réorganisations des branches de prestations pour améliorer la qualité de la gestion en maîtrisant les coûts
 
@@ -550,7 +526,6 @@ Plutôt que des fusions de Caf et de CPAM dans certains départements, la Cour r
 Afin de mieux prévenir la désinsertion professionnelle et d’amplifier les synergies entre les branches maladie et AT-MP, la Cour recommande également de rattacher aux CPAM les travailleurs sociaux et certaines fonctions de la branche AT-MP, qui sont actuellement des services des caisses d’assurance retraite et de santé au travail (Carsat). La Cnam aura également à se réinterroger sur la pertinence du maintien du service médical de l’assurance maladie dans un réseau territorial disjoint et parallèle à celui des caisses primaires.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 SYNTHÈSE
 
@@ -569,7 +544,6 @@ La conduite de ces multiples évolutions, stratégiques pour son avenir, exigera
 [^13]: 13 Cour des comptes, « La déclaration sociale nominative », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 # Récapitulatif des recommandations
 
@@ -589,7 +563,6 @@ La conduite de ces multiples évolutions, stratégiques pour son avenir, exigera
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 \3. Améliorer la qualité et la rigueur des évaluations des gains d’efficience figurant à l’annexe 7 des lois de financement de la sécurité sociale et constatés au titre du dernier exercice clos (ministère chargé des affaires sociales).
 
@@ -614,7 +587,6 @@ La conduite de ces multiples évolutions, stratégiques pour son avenir, exigera
 \9. Pour les Migac, réduire et réviser la liste des Mig ; basculer en Fir celles qui ne répondent à aucun enjeu national spécifique ainsi que les aides à la contractualisation régionales (ministère chargé de la sécurité sociale).
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -638,7 +610,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### TROISIÈME PARTIE
 
@@ -665,7 +636,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \24. Réduire l’intervention de la branche famille dans les dispositifs d’accompagnement scolaire (ministère chargé des affaires sociales, Cnaf).
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -691,7 +661,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Chapitre XI Le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis
 
@@ -708,14 +677,12 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \36. Réexaminer la pertinence du maintien d’activités de production dans chaque département (Acoss).
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Première partie
 
 ## Une nouvelle trajectoire de retour à l’équilibre à construire
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre I
 
@@ -728,7 +695,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 ## un endettement à contenir
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -744,7 +710,6 @@ En 2020, la sécurité sociale connaîtra un déficit inédit, lié aux impacts 
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### I - Un déficit sans précédent en 2020
 
@@ -757,7 +722,6 @@ La crise sanitaire a bouleversé ces perspectives financières. Selon le projet 
 Le déficit des régimes obligatoires de base de la sécurité sociale et du FSV évoluerait de façon comparable puisqu’il s’élèverait, d’après le PLFSS 2021, à 46,1 Md€ en 2020, après 1,7 Md€ en 2019. Il dépasse de près de 2 Md€ celui du régime général et du FSV, en raison principalement des déficits de la caisse nationale de retraite des agents des collectivités locales (CNRACL) et de la caisse nationale d’assurance vieillesse des professions libérales (CNAVPL), qui s’élèveraient respectivement à 1,5 Md€ et à 0,7 Md€ en 2020.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -787,12 +751,9 @@ En 2020, le déficit du régime général et du FSV augmenterait ainsi de 42,5 M
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 1 : soldes 2020 du régime général et du FSV (LFSS 2020 et PLFSS 2021, en Md€)
 
 <!-- tableau id=p044-t210 pages=44 -->
-Tableau n° 1 : soldes 2020 du régime général et du FSV (LFSS 2020 et PLFSS 2021, en Md€)
+- **Titre** : Tableau n° 1 : soldes 2020 du régime général et du FSV (LFSS 2020 et PLFSS 2021, en Md€)
 
 |  | 2019 › Réalisé (1) | 2020 › LFSS 2020 (2) | 2020 › PLFSS 2021 (3) | 2020 › Écart à la LFSS (3)-(2) | 2020 › Variation 2020/2019 (3)-(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -804,16 +765,15 @@ Tableau n° 1 : soldes 2020 du régime général et du FSV (LFSS 2020 et PLFSS 2
 | FSV | -1,6 | -1,4 | -3,2 | -1,8 | -1,6 |
 | Vieillesse + FSV | -3,0 | -4,1 | -11,0 | -6,9 | -8,0 |
 | RG+FSV | -1,9 | -5,4 | -44,4 | -39,0 | -42,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2020 et du PLFSS 2021
+- **Source** : Cour des comptes, d’après les données de la LFSS 2020 et du PLFSS 2021
+<!-- /tableau -->
 
 La crise sanitaire a un effet « ciseaux » sur les recettes et les dépenses de la sécurité sociale. Pénalisées par le recul de l’activité économique et de l’emploi et par un élargissement très significatif du dispositif d’activité partielle, les recettes chuteraient (-5,0 % contre +2,3 % attendu dans la LFSS 2020 et +2,0 % en 2019). Pour leur part, les dépenses accéléreraient (+5,5 % contre +2,3 % dans la LFSS 2020 et +2,2 % en 2019), sous l’effet des dépenses supplémentaires engagées pour lutter contre la crise sanitaire.
 
 Les recettes jouent un rôle prépondérant dans la dégradation de 39,0 Md€ du solde prévisionnel 2020 entre la LFSS 2020 et le PLFSS 2021 : elles ont été revues à la baisse de 27,3 Md€, tandis que les dépenses l’ont été à la hausse de 11,5 Md€.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -825,10 +785,8 @@ La LFSS 2020 prévoyait une augmentation en 2020 des recettes du régime génér
 
 La crise sanitaire a bouleversé les hypothèses économiques des lois financières (tableau n° 2) et, ce faisant, les prévisions de recettes.
 
-###### Tableau n° 2 : principales hypothèses économiques 2019 et 2020
-
 <!-- tableau id=p045-t372 pages=45 -->
-Tableau n° 2 : principales hypothèses économiques 2019 et 2020
+- **Titre** : Tableau n° 2 : principales hypothèses économiques 2019 et 2020
 
 |  | 2019 | 2020 › LFSS 2020 | 2020 › PLFSS 2021 |
 | --- | --- | --- | --- |
@@ -838,20 +796,17 @@ Tableau n° 2 : principales hypothèses économiques 2019 et 2020
 | › Taux d’évolution de l’indice des prix hors tabac | \+0,9 % | \+1,0 % | \+0,2 % |
 | › Taux d’évolution du PIB en volume | \+1,5 % | \+1,3 % | -10,0 % |
 | › Taux d’évolution de la consommation des ménages en volume | \+1,6 % | \+1,5 % | -8,0 % |
-<!-- /tableau -->
 
-Sources : LFSS 2020, PLFSS 2021, Insee
+- **Source** : LFSS 2020, PLFSS 2021, Insee
+<!-- /tableau -->
 
 Selon les prévisions du PLFSS 2021, les recettes du régime général et du FSV se contracteraient de 5,0 % en 2020 par rapport à 2019 (tableau n° 3). En montant, elles reculeraient de 20,2 Md€ par rapport à 2019, et de 27,3 Md€ par rapport à la prévision de la LFSS 2020.
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 3 : recettes du régime général et du FSV (LFSS 2020 et PLFSS 2021, en Md€)
 
 <!-- tableau id=p046-t210 pages=46 -->
-Tableau n° 3 : recettes du régime général et du FSV (LFSS 2020 et PLFSS 2021, en Md€)
+- **Titre** : Tableau n° 3 : recettes du régime général et du FSV (LFSS 2020 et PLFSS 2021, en Md€)
 
 |  | 2019 (1) | Variation 2019/2018 | 2020 LFSS 2020 | Variation 2020/2019 LFSS 2020* | 2020 PLFSS 2021 (2) | Variation 2020/2019 (2)/(1) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -863,7 +818,7 @@ Tableau n° 3 : recettes du régime général et du FSV (LFSS 2020 et PLFSS 2021
 | FSV | 17,2 | \+0,0 % | 18,2 | \+9,6 % | 16,5 | -4,1 % |
 | Total RG+FSV | 402,5 | \+2,0 % | 409,6 | \+2,3 % | 382,3 | -5,0 % |
 
-* Taux d’évolution relativement à la prévision de réalisation 2019 par la LFSS 2020. Source : Cour des comptes, d’après les données de la LFSS 2020 et du PLFSS 2021
+- **Note** : * Taux d’évolution relativement à la prévision de réalisation 2019 par la LFSS 2020. Source : Cour des comptes, d’après les données de la LFSS 2020 et du PLFSS 2021
 <!-- /tableau -->
 
 La chute des recettes prévues par rapport à la LFSS 2020 traduit principalement trois phénomènes16 : une contraction des prélèvements sociaux sur les revenus d’activité ; une diminution des prélèvements fiscaux et sociaux assis sur d’autres assiettes ; une hausse des charges liées au recouvrement des prélèvements sociaux17.
@@ -873,7 +828,6 @@ Par ailleurs, des mesures exceptionnelles d’apport de recettes ont été adopt
 [^16]: 16 Dont la portée est atténuée à la marge par l’effet base favorable sur 2020 du surcroît de recettes de 2019 (2,9 Md€) par rapport à la prévision de la LFSS 2020 et par la hausse des prélèvements sur les revenus de remplacement, liée au renforcement du dispositif d’activité partielle (soit 0,9 Md€, voir 1- infra). 17 Présentées en minoration des recettes dans les prévisions de la CCSS.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -895,7 +849,6 @@ Au total, le nombre de salariés pour lesquels une demande d’indemnisation au 
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Le renforcement du dispositif d’activité partielle
 
@@ -912,7 +865,6 @@ Le décret n° 2020-926 du 28 juillet 2020 a par ailleurs instauré un dispositi
 [^22]: 22 Articles L. 5122-1 à L. 5122-5 du code du travail.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -938,7 +890,6 @@ Les circonstances économiques pourraient justifier, le cas échéant, un montan
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Le report du versement des prélèvements sociaux sans demande préalable dans le cadre de la crise sanitaire
 
@@ -959,7 +910,6 @@ Il s’agit d’une part du versement en une fois à la branche vieillesse, pré
 [^25]: 25 Article R. 243-21 du code de la sécurité sociale. 26 La principale mesure nouvelle est l’effet en 2020 de la hausse des droits sur les tabacs (+0,6 Md€). Ces mesures intègrent par ailleurs l’organisation de la compensation à l’Unédic de l’effet en année pleine en 2020 de l’extension au 1er octobre 2019 de l’allègement général dégressif de cotisations patronales aux cotisations chômage (perte de recettes supplémentaire pour l’Unédic de 2,7 Md€ en 2020, après 0,9 Md€ en 2019).
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -977,12 +927,9 @@ Le tableau ci-après détaille les effets des mesures nouvelles en recettes ayan
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 4 : effet des mesures nouvelles sur les produits du régime général et du FSV (PLFSS 2021, en Md€)
 
 <!-- tableau id=p052-t206 pages=52 -->
-Tableau n° 4 : effet des mesures nouvelles sur les produits du régime général et du FSV (PLFSS 2021, en Md€)
+- **Titre** : Tableau n° 4 : effet des mesures nouvelles sur les produits du régime général et du FSV (PLFSS 2021, en Md€)
 
 | Intitulé de la mesure | + |  | RG | \+FSV |  |  | ACOSS |  |  | Unédic |  | Agirc- | Arrco |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1013,11 +960,10 @@ Tableau n° 4 : effet des mesures nouvelles sur les produits du régime généra
 |  | Total |  | 0,0 |  |  | 0,1 |  |  | 0,0 |  |  | 0,1 |  |
 |  | Mesures de périmètre en dépenses** |  | -0,3 |  |  |  |  |  |  |  |  |  |  |
 
-* La principale mesure concerne la hausse des droits sur les tabacs (+0,6 Md€). ** Transfert du financement de l’Agence nationale de sécurité du médicament (ANSM) et de l’Agence nationale de santé publique (ANSP) de l’État à la branche maladie. Source : Cour des comptes d’après les données de la LFSS 2020, du rapport de la CCSS de septembre 2020 et du PLFSS 2021
+- **Note** : * La principale mesure concerne la hausse des droits sur les tabacs (+0,6 Md€). ** Transfert du financement de l’Agence nationale de sécurité du médicament (ANSM) et de l’Agence nationale de santé publique (ANSP) de l’État à la branche maladie. Source : Cour des comptes d’après les données de la LFSS 2020, du rapport de la CCSS de septembre 2020 et du PLFSS 2021
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1039,7 +985,6 @@ La 3e LFR 2020, adoptée en juin 2020, instaure trois mesures exceptionnelles d�
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Une accélération des dépenses concentrée sur celles relevant de l’Ondam
 
@@ -1047,10 +992,8 @@ La LFSS 2020 prévoyait une accélération des dépenses du régime général et
 
 Selon la prévision du PLFSS 2021, les dépenses croîtraient en 2020 plus de deux fois plus vite (à +5,5 %) pour atteindre 426,6 Md€, contre 415,1 Md€ dans la LFSS 2020 et 404,5 Md€ en 2019 (tableau n° 5).
 
-###### Tableau n° 5 : dépenses du régime général et du FSV (LFSS 2020 et PLFSS 2021 en Md€ et en %)
-
 <!-- tableau id=p054-t399 pages=54 -->
-Tableau n° 5 : dépenses du régime général et du FSV (LFSS 2020 et PLFSS 2021 en Md€ et en %)
+- **Titre** : Tableau n° 5 : dépenses du régime général et du FSV (LFSS 2020 et PLFSS 2021 en Md€ et en %)
 
 |  | 2019 › Réalisé (1) | 2019 › Variation 2019/2018 | 2020 › LFSS 2020 | 2020 › Variation 2020/2019 LFSS 2020* | 2020 › PLFSS 2021 (2) | 2020 › Variation 2020/2019 (2)/(1) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1062,7 +1005,7 @@ Tableau n° 5 : dépenses du régime général et du FSV (LFSS 2020 et PLFSS 202
 | FSV | 18,8 | -1,1 % | 18,2 | -3,7 % | 19,7 | \+5,0 % |
 | Total RG+FSV | 404,5 | \+2,2 % | 415,1 | \+2,3 % | 426,6 | \+5,5 % |
 
-* Taux d’évolution relativement à la prévision de réalisation 2019 par la LFSS 2020. Source : Cour des comptes, d’après les données de la LFSS 2020 et du PLFSS 2021
+- **Note** : * Taux d’évolution relativement à la prévision de réalisation 2019 par la LFSS 2020. Source : Cour des comptes, d’après les données de la LFSS 2020 et du PLFSS 2021
 <!-- /tableau -->
 
 Pour l’essentiel, l’écart par rapport à la LFSS 2020 (soit 11,5 Md€) porte sur des dépenses relevant de l’objectif national de dépenses d’assurance maladie (Ondam).
@@ -1070,7 +1013,6 @@ Pour l’essentiel, l’écart par rapport à la LFSS 2020 (soit 11,5 Md€) por
 [^33]: 33 Celles dépassant 2 000 euros bruts mensuels étant revalorisées de 0,3 %, comme en 2019.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1100,7 +1042,6 @@ Ce surcroît de dépenses dans le champ de l’Ondam par rapport à la LFSS 2020
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 - 2 Md€ de dépenses diverses, dont 1,5 Md€ pour les tests effectués dans les laboratoires de biologie médicale de ville et 0,5 Md€ d’autres dépenses (frais de distribution de masques dans les pharmacies, prise en charge à 100 % des téléconsultations, etc.).
 
@@ -1119,7 +1060,6 @@ Bien que dans une moindre mesure, les prestations maladie et AT-MP hors Ondam (1
 [^35]: 35 Particulièrement les masseurs-kinésithérapeutes et les orthophonistes. À l’inverse, les remboursements de soins infirmiers seraient conformes à la prévision de la LFSS 2020.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1143,7 +1083,6 @@ Les prestations de retraite, qui représentent près de 95 % des dépenses de la
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 b) Des dépenses de la branche famille à nouveau en hausse du fait principalement de la revalorisation de l’allocation
 
@@ -1162,7 +1101,6 @@ Enfin, les transferts nets (10,4 Md€) seraient un peu plus dynamiques qu’en 
 [^38]: 38 Composées principalement des allocations familiales, mais aussi du complément familial, de l’allocation de soutien familial et de l’allocation de rentrée scolaire. 39 Le décret n° 2020-985 du 5 août 2020 prévoit une majoration exceptionnelle en 2020 de cette allocation d'un montant de 100 euros par enfant. 40 Correspondant aux effets annuels des revalorisations de +1 % au 1er avril 2018 et +0,3 % au 1er avril 2019 et 2020. 41 Composées principalement du complément mode de garde (CMG), mais aussi de l’allocation de base, des allocations versées pendant le congé parental (CLCA, Prepare) et des primes à la naissance ou à l’adoption.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1184,14 +1122,11 @@ En 2020, les déficits anciens déjà transférés à la Cades continueront à �
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 En revanche, les déficits les plus récents, avant prise en compte de la reprise de dette par la Cades votée dans la loi relative à la dette sociale et à l’autonomie du 7 août 2020, sont portés par l’Acoss, qui les finance par des emprunts de court terme (moins de 12 mois). D’environ 15 Md€ fin 2016, à la suite du dernier transfert de dette intervenu cette même année, leur montant s’élevait déjà à 25,6 Md€ fin 2019. Compte tenu du montant du déficit du régime général (hors AT-MP) et du FSV pour 2020 prévu par le PLFSS 2021, il atteindrait 69,7 Md€ fin 2020. Comme la Cades va reprendre d’ici la fin 2020 16,4 Md€ de dette de la branche maladie et du FSV, l’Acoss financerait fin 2020 53,3 Md€ de dette sociale.
 
-###### Tableau n° 6 : évolution de la dette sociale (2016-2020, en Md€)
-
 <!-- tableau id=p060-t347 pages=60 -->
-Tableau n° 6 : évolution de la dette sociale (2016-2020, en Md€)
+- **Titre** : Tableau n° 6 : évolution de la dette sociale (2016-2020, en Md€)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 Avant reprise | 2020 Après reprise |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,11 +1135,10 @@ Tableau n° 6 : évolution de la dette sociale (2016-2020, en Md€)
 | (1)+(2) Dette sociale totale en fin d’année | 150,5 | 141,6 | 128,1 | 114,7 | 142,8 | 146,4* |
 | Endettement financier net de l’Acoss pour les branches du RG | 18,4 | 24,9 | 18,7 | 21,2 | n.d. | n.d. |
 
-* Le montant après reprise est supérieur de 3,6 Md€ car il intègre la reprise de la dette du régime agricole de retraite des non-salariés (MSA). Note : le montant de dette avant reprise correspond à celui avant les opérations de reprise de dette par la Cades en 2020 prévues par les lois organique et ordinaire du 7 août 2020. Source : Cour des comptes
+- **Note** : * Le montant après reprise est supérieur de 3,6 Md€ car il intègre la reprise de la dette du régime agricole de retraite des non-salariés (MSA). Note : le montant de dette avant reprise correspond à celui avant les opérations de reprise de dette par la Cades en 2020 prévues par les lois organique et ordinaire du 7 août 2020. Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1226,7 +1160,6 @@ La hausse considérable des besoins de financement du régime général et du FS
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### L’accroissement des émissions d’emprunts par l’Acoss à la suite du déclenchement de la crise sanitaire
 
@@ -1243,7 +1176,6 @@ Source : Banque centrale européenne NeuCP : Negotiable EUropean Commercial Pape
 [^48]: 48 L’encours maximal d’émissions de l’Acoss sur les marchés monétaires a été atteint le 22 juin, à 89,7 Md€.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1253,10 +1185,8 @@ La loi organique et la loi ordinaire du 7 août 2020 relatives à la dette socia
 
 Cette nouvelle reprise de dette conduira à porter à près de 400 Md€ le montant total de la dette transférée à la Cades depuis sa création en 1996. Elle recouvre trois opérations distinctes, détaillées dans le tableau ci-après.
 
-###### Tableau n° 7 : reprises par la Cades prévues par la loi du 7 août 2020 relative à la dette sociale et à l’autonomie
-
 <!-- tableau id=p063-t333 pages=63 -->
-Tableau n° 7 : reprises par la Cades prévues par la loi du 7 août 2020 relative à la dette sociale et à l’autonomie
+- **Titre** : Tableau n° 7 : reprises par la Cades prévues par la loi du 7 août 2020 relative à la dette sociale et à l’autonomie
 
 | Périodes éligibles à reprise | Périmètre des reprises | Montant maximal des reprises (en Md€) |
 | --- | --- | --- |
@@ -1266,13 +1196,12 @@ Tableau n° 7 : reprises par la Cades prévues par la loi du 7 août 2020 relati
 | Dette des établissements publics de santé |  |  |
 | Emprunts contractés avant 2020 | Couverture d’échéances d’emprunt des établissements publics de santé | 13,0 |
 | Total |  | 136,0 |
-<!-- /tableau -->
 
-Source : lois organique et ordinaire du 7 août 2020 relatives à la dette sociale et à l’autonomie
+- **Source** : lois organique et ordinaire du 7 août 2020 relatives à la dette sociale et à l’autonomie
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 La reprise de 31 Md€ de déficits antérieurs à 2020 vise en premier lieu 16,2 Md€ de déficits de la branche maladie du régime général et 9,9 Md€ de déficits du FSV49. Afin d’alléger la trésorerie de l’Acoss, qui leur accordait des avances avant la crise sanitaire, elle concerne aussi les déficits passés des régimes de retraite des non-salariés agricoles et des fonctionnaires territoriaux et hospitaliers (CNRACL), à hauteur respectivement de 3,6 Md€ et de 1,2 Md€.
 
@@ -1289,7 +1218,6 @@ La loi organique du 7 août 2020 repousse au 31 décembre 2033 le terme de l’a
 [^49]: 49 Contrairement aux reprises passées, les montants de dette à reprendre ne sont pas calculés comme la somme des déficits passés depuis la précédente reprise, mais comme le montant fin 2019 des capitaux propres négatifs, hors réserves (soit le montant des reports à nouveau auquel le résultat de l’exercice courant est ajouté). 50 Décret relatif au transfert à la Caisse d’amortissement de la dette sociale des déficits du régime général, du Fonds de solidarité vieillesse et de la Caisse centrale de mutualité agricole à effectuer en 2020. 51 En vertu des dispositions organiques de l’article 4 bis de l’ordonnance du 24 janvier 1996, tout nouveau transfert de dette à la Cades doit être accompagné d'une hausse de ses ressources afin de ne pas accroître la durée d'amortissement de la dette.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1311,12 +1239,9 @@ Selon le PLFSS 2021, le déficit du régime général et du FSV se réduirait de
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 8 : trajectoire pluriannuelle du PLFSS 2021 et écarts à la trajectoire de la LFSS 2020 (2020-2024)
 
 <!-- tableau id=p066-t210 pages=66 -->
-Tableau n° 8 : trajectoire pluriannuelle du PLFSS 2021 et écarts à la trajectoire de la LFSS 2020 (2020-2024)
+- **Titre** : Tableau n° 8 : trajectoire pluriannuelle du PLFSS 2021 et écarts à la trajectoire de la LFSS 2020 (2020-2024)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1328,9 +1253,9 @@ Tableau n° 8 : trajectoire pluriannuelle du PLFSS 2021 et écarts à la traject
 | Écart à la LFSS 2020 | -27,3 | -4,7 | -6,7 | -7 | n.d. |
 | Progression de la masse salariale (en %) | -7,9 | \+6,8 | \+4,7 | \+3,7 | \+3,4 |
 | Écart à la LFSS 2020 | -10,7 | \+3,8 | \+1,4 | \+0,3 | n.d. |
-<!-- /tableau -->
 
-Source : PLFSS 2021
+- **Source** : PLFSS 2021
+<!-- /tableau -->
 
 À l’horizon 2023, comme le montre le tableau précédent, la dégradation du solde du régime général et du FSV par rapport à la LFSS 2020, qui atteindrait près de 22 Md€, résulterait principalement d’un surplus de 15 Md€ de dépenses, alors que les recettes seraient réduites de 7 Md€.
 
@@ -1341,7 +1266,6 @@ Les pouvoirs publics se sont engagés sur de nouvelles dépenses, pérennes, en 
 La nouvelle trajectoire pluriannuelle du PLFSS 2021 intègre notamment les dépenses supplémentaires, généralement pérennes, liées au « Ségur de la santé » et, de manière accessoire, à la création de la nouvelle branche « Autonomie ». Au total, les dépenses du régime général et du FSV augmenteraient de 3,7 % en 2021, après 5,5 % en 2020 et 2,2 % en 2019. La hausse des dépenses en 2021 recouvrirait notamment 8,9 Md€ de dépenses supplémentaires au titre de l’Ondam (soit +3,5 %), dont 14 Md€ de dépenses hors covid, compensées en partie par la baisse de 5,1 Md€ des dépenses exceptionnelles liées au covid (passage de 9,4 à 4,3 Md€). Hors covid, le taux de progression de l’Ondam atteindrait ainsi +6,0 % en 2021.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1369,7 +1293,6 @@ Lors de la présentation des conclusions du « Ségur de la santé », le 21 jui
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Selon le PLFSS 2021, les dépenses supplémentaires liées au « Ségur de la santé » s’élèveraient à 1 Md€ en 2020 au titre de la revalorisation de 90 euros intervenue à partir du 1er septembre 2020 pour les sages-femmes et les personnels non médicaux des établissements de santé et des Ehpad. En 2021, les dépenses supplémentaires atteindraient 7,9 Md€, dont 5,8 Md€ pour les revalorisations salariales et 1,7 Md€ pour le soutien à l’investissement. En 2022, 2 Md€ de dépenses supplémentaires correspondraient pour l’essentiel à l’achèvement des revalorisations salariales.
 
@@ -1384,7 +1307,6 @@ Le PLFSS 2021 précise le périmètre, à ce stade provisoire, de la nouvelle br
 Dans le PLFSS 2021, la création de la nouvelle branche autonomie a ainsi des incidences limitées en termes de nouvelles dépenses. Les prévisions de dépenses n’intègrent cependant pas les dépenses supplémentaires qui pourraient résulter du projet de loi sur le grand âge et l’autonomie, que le Gouvernement entend déposer dans les mois à venir. Afin de financer des dépenses supplémentaires, la loi du 7 août 2020 précitée a par ailleurs réaffecté 0,15 point de CSG de la Cades à la CNSA à compter du 1er janvier 2024, soit 2,3 Md€ (voir supra).
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1406,12 +1328,9 @@ Ainsi, si l’activité économique revient en 2022 à son niveau de 2019 dans l
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 9 : prévisions de croissance et de perte d’activité en volume par rapport aux scénarios d’avant-crise pour la France (2020-2022, en %)
 
 <!-- tableau id=p070-t222 pages=70 -->
-Tableau n° 9 : prévisions de croissance et de perte d’activité en volume par rapport aux scénarios d’avant-crise pour la France (2020-2022, en %)
+- **Titre** : Tableau n° 9 : prévisions de croissance et de perte d’activité en volume par rapport aux scénarios d’avant-crise pour la France (2020-2022, en %)
 
 |  | Prévisions de croissance | 2020 › Prévisions de croissance | 2021 › Prévisions de croissance | 2022 › Prévisions de croissance | 2023 › Prévisions de croissance |
 | --- | --- | --- | --- | --- | --- |
@@ -1426,14 +1345,13 @@ Tableau n° 9 : prévisions de croissance et de perte d’activité en volume pa
 | Banque de France (14 septembre 2020) |  | -9,7 | -4,3 | -2,6 | n.d. |
 | Commission européenne (7 juillet 2020) |  | -11,7 | -6,2 | n.d. | n.d. |
 | FMI (juin 2020) |  | -13,6 | -8,5 | n.d. | n.d. |
-<!-- /tableau -->
 
-Note : les scénarios d’avant-crise servant de référence pour le calcul des pertes d’activité sont les projections macroéconomiques de la Banque de France de décembre 2019, les perspectives économiques de l’OCDE de novembre 2019, la trajectoire pluriannuelle du rapport économique, social et financier d’octobre 2019 pour le Gouvernement et les prévisions économiques d’automne de la Commission européenne. Source : projets de loi de finances et de financement de la sécurité sociale pour 2021, projections macroéconomiques de la Banque de France de septembre 2020, perspectives économiques de l’OCDE de septembre 2020, World economic outlook du FMI de juin 2020 et prévisions d’été de la Commission européenne de juillet 2020
+- **Note** : les scénarios d’avant-crise servant de référence pour le calcul des pertes d’activité sont les projections macroéconomiques de la Banque de France de décembre 2019, les perspectives économiques de l’OCDE de novembre 2019, la trajectoire pluriannuelle du rapport économique, social et financier d’octobre 2019 pour le Gouvernement et les prévisions économiques d’automne de la Commission européenne. Source : projets de loi de finances et de financement de la sécurité sociale pour 2021, projections macroéconomiques de la Banque de France de septembre 2020, perspectives économiques de l’OCDE de septembre 2020, World economic outlook du FMI de juin 2020 et prévisions d’été de la Commission européenne de juillet 2020
+<!-- /tableau -->
 
 Avec l’engagement de nouvelles dépenses pérennes (voir A supra), les pertes d’activité économique attendues entre 2020 et 2022 expliquent la dégradation des recettes et donc du solde du régime général et du FSV par rapport aux prévisions d’avant la crise sanitaire.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1455,7 +1373,6 @@ L’ampleur potentielle des pertes pérennes de recettes peut être illustrée p
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Si elle se confirmait, cette hypothèse de perte de PIB potentiel conduirait à une perte durable de 8 Md€ de recettes au-delà de 2021 par rapport au scénario d’avant-crise et, ce faisant, à une dégradation d’un montant identique du solde du régime général et du FSV58.
 
@@ -1470,7 +1387,6 @@ Le ralentissement précédant la crise financière de 2008, celui du début des 
 [^58]: 58 Sous la double hypothèse que la conjoncture économique n’ait pas d’incidence sur le rythme d’évolution des dépenses et que les recettes sociales réagissent avec une élasticité unitaire aux variations de l’activité économique, comme observé en moyenne par le passé. 59 Voir programme de stabilité 2003-2005.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1490,7 +1406,6 @@ En l’absence de dépôt par le Gouvernement d’un projet de loi de financemen
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 La trajectoire prévisionnelle de l’annexe B du PLFSS 2021 fait toutefois apparaître que cette provision de 92 Md€ ne suffirait pas à couvrir les déficits du régime général et du FSV (hors branche AT-MP) au titre des années 2020 à 2023. En effet, le montant agrégé de ces déficits atteindrait près de 122 Md€. Si l’on ajoute par ailleurs le déficit attendu pour 2024, soit près de 20 Md€, ce sont près de 142 Md€ de dettes supplémentaires qui devraient être amortis par la Cades, soit près de 50 Md€ au-delà du montant provisionné dans la loi du 7 août 2020.
 
@@ -1505,7 +1420,6 @@ Compte tenu du niveau atteint par les prélèvements obligatoires, soit 44,1 % d
 Il n’apparaît pas non plus souhaitable de réduire le déficit de la sécurité sociale par des transferts de recettes de l’État à la sécurité sociale ou de dépenses de cette dernière à l’État. En effet, la situation du budget de l’État est encore plus dégradée que celle de la sécurité sociale : d’après le projet de loi de finances pour 2021, son déficit dépasserait 150 Md€ pour cette même année.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1521,7 +1435,6 @@ En l’absence de mesures nouvelles en recettes, pour que la sécurité sociale 
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Un retour durable de la sécurité sociale à l’équilibre financier nécessite de ramener l’évolution de ses dépenses, par un effort continu, en deçà de la croissance potentielle. Par rapport aux années précédentes, cet effort devrait être d’autant plus important que la crise sanitaire réduirait durablement le niveau de l’activité ou celui de la croissance potentielle. Au regard de la place des dépenses des régimes obligatoires de base de sécurité sociale et du FSV dans l’ensemble des dépenses publiques – en 2019, elles ont atteint 509,7 Md€, soit 38 % du total des dépenses publiques et 21 % du PIB –, il s’agit là d’un enjeu essentiel pour l’évolution du solde et de l’endettement des administrations publiques prises dans leur globalité.
 
@@ -1532,7 +1445,6 @@ Dans le cadre du présent rapport annuel sur l’application des lois de finance
 [^63]: 63 Voir chapitre IX du présent rapport et Cour des comptes, La lutte contre les fraudes aux prestations sociales : des progrès trop lents, un changement d’échelle indispensable, septembre 2020, communication à la commission des affaires sociales du Sénat, disponible sur www.ccomptes.fr. 64 Voir chapitre VI du présent rapport. 65 Voir chapitre VIII du présent rapport. 66 « L’insuffisance rénale chronique terminale : une prise en charge à réformer au bénéfice des patients », in Rapport public annuel, février 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES PERSPECTIVES FINANCIÈRES DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : UNE DÉGRADATION MAJEURE, UN ENDETTEMENT À CONTENIR
 
@@ -1554,7 +1466,6 @@ Au-delà de son impact sur 2020, la crise sanitaire pourrait avoir une empreinte
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Avant la crise sanitaire, l’Acoss, du fait de la répétition attendue de déficits jusqu’en 2023, était appelée à financer des montants croissants de dette par des emprunts de court terme, avec des risques de refinancement de plus en plus significatifs. La crise sanitaire a rendu indispensable un transfert massif de dettes à la Cades, par la loi du 7 août 2020, afin d’allonger la maturité des emprunts. Pour permettre ce transfert sans affecter de ressources supplémentaires à la Cades, l’extinction de cette dernière a été repoussée de 2024 à 2033.
 
@@ -1569,7 +1480,6 @@ Il devrait porter sur la recherche d’une efficacité accrue des dépenses de s
 Dans le cadre du présent rapport sur l’application des lois de financement de la sécurité sociale, comme de ceux qui l’ont précédé, la Cour émet à cet égard plusieurs préconisations visant à réguler plus efficacement et à accroître la qualité des dépenses de sécurité sociale, notamment des soins, en fonction des objectifs mêmes qui leur sont assignés par le législateur et à réduire les pertes financières liées à des erreurs et à des fraudes affectant les prestations sociales. Sans avoir un caractère exclusif, ces préconisations constituent autant de leviers possibles de l’effort indispensable de maîtrise des dépenses à engager.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Avis de la Cour sur la cohérence
 
@@ -1578,7 +1488,6 @@ Dans le cadre du présent rapport sur l’application des lois de financement de
 ## de la sécurité sociale pour l’exercice 2019
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -1598,7 +1507,6 @@ Sous certaines observations portant sur leur présentation et sur la fiabilité 
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### I - Avis de la Cour sur la cohérence des tableaux d’équilibre pour l’exercice 2019
 
@@ -1615,7 +1523,6 @@ Bien que conforme aux dispositions de l’article LO. 111-3 du code de la sécur
 \73. Depuis 1996, la comptabilité des organismes de sécurité sociale doit être tenue en droits constatés.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -1635,12 +1542,9 @@ En 2019, le régime général a enregistré un déficit de 0,4 Md€, contre un 
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 10 : tableau d’équilibre du régime général de sécurité sociale au titre de 2019 (en Md€)
 
 <!-- tableau id=p084-t212 pages=84 -->
-Tableau n° 10 : tableau d’équilibre du régime général de sécurité sociale au titre de 2019 (en Md€)
+- **Titre** : Tableau n° 10 : tableau d’équilibre du régime général de sécurité sociale au titre de 2019 (en Md€)
 
 |  | Produits | Charges | Solde |
 | --- | --- | --- | --- |
@@ -1651,35 +1555,30 @@ Tableau n° 10 : tableau d’équilibre du régime général de sécurité socia
 | Toutes branches (hors transferts entre branches) en net | 402,4 | 402,8 | -0,4 |
 | Fonds de solidarité vieillesse | 17,2 | 18,8 | -1,6 |
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse en net | 402,6 | 404,5 | -1,9 |
+
+- **Source** : direction de la sécurité sociale
 <!-- /tableau -->
 
-Source : direction de la sécurité sociale
-
-###### Tableau n° 11 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
-
 <!-- tableau id=p084-t463 pages=84 -->
-Tableau n° 11 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
+- **Titre** : Tableau n° 11 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale (en Md€)
 
 |  | Produits | Charges | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 17,2 | 18,8 | -1,6 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 Au titre de l’exercice 2019, les projets de tableaux d’équilibre transmis à la Cour font apparaître un déficit agrégé des régimes obligatoires de base de sécurité sociale et du FSV de 1,7 Md€, contre 1,4 Md€ en 2018. L’excédent de l’ensemble des régimes obligatoires de base de sécurité sociale, qui atteignait 0,3 Md€ en 2018, a fait place à un léger déficit en 2019, soit 0,2 Md€.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
 85
 
-###### Tableau n° 12 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2019 (en Md€)
-
 <!-- tableau id=p085-t212 pages=85 -->
-Tableau n° 12 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2019 (en Md€)
+- **Titre** : Tableau n° 12 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2019 (en Md€)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1690,9 +1589,9 @@ Tableau n° 12 : tableau d’équilibre de l’ensemble des régimes obligatoire
 | Toutes branches (hors transferts entre branches) en net | 509,1 | 509,3 | -0,2 |
 | Fonds de solidarité vieillesse | 17,2 | 18,8 | -1,6 |
 | Toutes branches (hors transferts entre branches), y compris fonds de solidarité vieillesse, en net | 508,0 | 509,7 | -1,7 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 La liste triennale annexée au projet de loi de financement pour 2018 mentionne 35 régimes obligatoires de base de sécurité sociale, dont le détail est récapitulé en annexe. En dehors du régime général, les régimes obligatoires de base comprennent treize régimes d’assurance vieillesse, deux régimes d’assurance maladie, sept régimes d’accidents du travail-maladies professionnelles, trois régimes mixtes d’assurance vieillesse et d’assurance maladie, trois régimes mixtes d’assurance vieillesse et d’accidents du travail-maladies professionnelles ainsi que six régimes mixtes d’assurance maladie, d’assurance vieillesse et d’accidents du travail-maladies professionnelles.
 
@@ -1702,7 +1601,6 @@ Cette liste n’a pas été mise à jour à la suite de la suppression, à compt
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 La dégradation du solde du régime général et de l’ensemble des régimes obligatoires de base de sécurité sociale en 2019 par rapport à 2018 doit être relativisée. En effet, 0,6 Md€ de produits de remises dues par les entreprises pharmaceutiques au titre de l’autorisation temporaire d’utilisation (ATU) de certains médicaments et post-ATU ont été enregistrés à tort dans les comptes de l’exercice 2020 de la branche maladie du régime général75. Si ces remises avaient été intégrées, comme elles l’auraient dû, aux recettes de l’exercice 2019, le déficit du régime général et du FSV se serait établi à 1,3 Md€ en 2019, soit un niveau identique ou presque à celui de 2018. De ce fait, le déficit de l’ensemble des régimes obligatoires de base de sécurité sociale et du FSV se serait établi à 1,1 Md€, soit un montant réduit par rapport à 2018.
 
@@ -1717,7 +1615,6 @@ En outre, l’appréciation de la Cour tient compte des opinions exprimées sur 
 [^75]: 75 Cf. Cour des comptes, Rapport sur la certification des comptes du régime général de la sécurité sociale – Exercice 2019, mai 2020, La Documentation française, disponible sur www.ccomptes.fr. 76 Sur cette question, voir C- 4 infra.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -1737,7 +1634,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 \5. les réserves formulées par la Cour sur les comptes du régime
 
@@ -1766,7 +1662,6 @@ l’augmentation ou la diminution des provisions pour rappels de prestations et 
 Comme la Cour l’a souligné, les contractions ainsi opérées s’écartent du cadre fixé par les dispositions de niveau organique du code de la sécurité sociale pour l’établissement des comptes annuels et du principe comptable général de non-compensation des produits et des charges.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -1788,7 +1683,6 @@ En revanche, elle n’a pas remis en cause le fait générateur des produits cor
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 De plus, les avenants signés aux conventions conclues en 2019 portent sur le même objet que ces dernières, dont ils reprennent les caractéristiques essentielles78. Ils n’exonèrent pas les entreprises du montant initialement dû et la décote de 3 % de ce dernier s’appuie sur les éléments de calcul et les droits acquis en 2019.
 
@@ -1801,7 +1695,6 @@ Dans le silence sur ce point de la loi de financement de la sécurité sociale p
 [^78]: 78 Sont ainsi inchangés les montants fermes des remises portant sur les exercices antérieurs à 2019, le prix de référence et les éléments de calcul pour la remise de 2019.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -1827,12 +1720,9 @@ In fine, ces mouvements ont amélioré le solde de la branche vieillesse de 153 
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 13 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2019 des régimes obligatoires de base et du FSV82
 
 <!-- tableau id=p092-t219 pages=92 -->
-Tableau n° 13 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2019 des régimes obligatoires de base et du FSV82
+- **Titre** : Tableau n° 13 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2019 des régimes obligatoires de base et du FSV82
 
 |  | Branches/ organismes nationaux du régime général | Autres régimes | En % des charges brutes 2019 |
 | --- | --- | --- | --- |
@@ -1842,14 +1732,13 @@ Tableau n° 13 : synthèse des opinions exprimées par les auditeurs externes su
 | ››› avec réserve(s) | recouvrement du régime général. l’activité de famille) et | caisse de retraites du personnel de la RATP ; fonds de solidarité vieillesse | 81,8 % |
 | ›› Régimes dont l’opinion des commissaires aux |  | Trois régimes de retraite (ex-Seita, |  |
 | ››› comptes reste en attente ou comportant des enjeux réduits | - | Port autonome de Strasbourg, ministres des cultes d’Alsace-Moselle) | Non significatif |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^82]: 82 Par rapport aux 35 régimes mentionnés dans la liste annexée au projet de loi de financement pour 2018, figurent ici 28 régimes, du fait du regroupement en un seul régime – le régime agricole – des régimes agricoles des salariés et des non-salariés ; de l’intégration au régime général, à compter du 1er janvier 2018, du régime social des indépendants, du régime spécial d’assurance maladie du personnel du Port autonome de Bordeaux et du fonds commun des accidents du travail (FCAT) ; de l’intégration au régime agricole du fonds commun des accidents du travail agricole (Fcata) ; de la clôture du régime des chemins de fer de l’Hérault ; du regroupement des rentes d’accidents du travail de la mairie de Paris et du département de Paris à compter du 1er janvier 2019, à la suite de la substitution de la Ville de Paris à la commune et au département de Paris dans l’ensemble de leurs droits et obligations.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -1871,7 +1760,6 @@ Dans les branches maladie et AT-MP, les dispositifs de contrôle interne conserv
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Dans un contexte marqué, pour la branche famille, par une forte hausse du nombre de foyers allocataires de la prime d’activité (+ 1,4 million en 2019) à la suite des mesures d’urgence économique et sociale de fin 2018, les erreurs qui affectent les prestations versées ont continué à s’accroître. Ainsi, les indus et rappels non détectés au bout de neuf mois par les dispositifs de contrôle interne ont atteint 5,7 Md€. Ils équivalent à un cinquième des montants versés pour la prime d’activité, et à un sixième des montants pour le RSA.
 
@@ -1890,7 +1778,6 @@ L’absence de contrôles sur les assiettes déclarées par la RATP, qui permett
 Les comptes des autres régimes ont été certifiés sans réserve. Les opinions des auditeurs externes des régimes comportant des enjeux réduits (cf. tableau n° 13 supra) n’ont pas toutes été transmises à la Cour.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -1914,14 +1801,12 @@ Le tableau patrimonial au 31 décembre 2019 présenté ci-après figure à l’a
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Tableau n° 14 : tableau patrimonial au 31 décembre 2019
 
 Source : direction de la sécurité sociale
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -1943,7 +1828,6 @@ En 2019, les capitaux propres se sont améliorés de 15,6 Md€ (après 11,6 Md�
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre le passif85 et l’actif financiers86, atteint 74,6 Md€ au 31 décembre 2019. Pour la quatrième année consécutive, il se réduit (de 12,1 Md€ par rapport à fin 2018). Cette réduction recouvre :
 
@@ -1960,7 +1844,6 @@ Conformément aux dispositions de la loi organique du 13 novembre 2010 relative 
 [^85]: 85 Pour l’essentiel, l’endettement social est porté par la Cades et par l’Acoss. 86 Les actifs financiers sont principalement détenus par le FRR (33,4 Md€), la Cades (3,4 Md€), le régime de retraites de la Banque de France (12,7 Md€), la MSA (2,2 Md€) et l’Acoss (1,5 Md€). 87 L’endettement financier net de l’Acoss au 31 décembre 2019 correspond au montant de ses dettes financières (27,9 Md€), déduction faite du solde de ses disponibilités au bilan (1,4 Md€). Pour l’essentiel, les dettes financières comprennent des titres émis sur les marchés monétaires de Paris et de Londres (26,6 Md€, contre 23,1 Md€ fin 2018). 88 La détermination et le rapprochement des actifs et passifs réciproques sont justifiés par des accords de soldes, validés par les agents comptables, ou directement à partir des balances comptables auditées. Deux accords de soldes n’étaient pas disponibles sous leur forme définitive à la date du présent avis. Les montants pour lesquels la réciprocité n’a pu être observée au 31 décembre 2019 sont non significatifs.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -1978,7 +1861,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Elle formule néanmoins l’observation suivante :
 
@@ -1993,7 +1875,6 @@ Par ailleurs, la Cour appelle l’attention sur les cinq éléments suivants, n�
 [^90]: 90 En vue de financer une partie des reprises de déficits des branches famille, maladie et vieillesse du régime général et du FSV, la LFSS 2011 a prévu le versement par le FRR à la Cades de 2,1 Md€ par an entre 2011 et 2024, soit 29,4 Md€ au total. 91 Par analogie avec le traitement comptable des versements du FRR aux régimes de retraite alors prévu à partir de 2020 (avis n° 2008-10 du conseil national de la comptabilité – CNC –), les versements du FRR à la Cades sont opérés en premier lieu sur les réserves du fonds et, quand celles-ci sont épuisées, sur ses dotations. De ce fait, dans le tableau patrimonial, le montant restant dû à la Cades a été reclassé dans le poste « dotations » du FRR. 92 Dans l’annexe à ses comptes, la Cades mentionne ces ressources en tant qu’engagements reçus du FRR (hors bilan). 93 Avis n° 2003-07 du conseil national de la comptabilité (CNC), modifié par l’avis n° 2008-10 du 5 juin 2008.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -2007,7 +1888,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 \5. comme les années précédentes, les titres de participation, inscrits initialement en immobilisations par les entités détentrices, sont reclassés en valeurs mobilières et titres de placement, pour un montant de 3,5 Md€95 (3,2 Md€ en 2018). Si ces actifs ne répondent pas strictement à la définition comptable des valeurs mobilières de placement96, ce reclassement permet de présenter l’ensemble des actifs financiers à une même rubrique (« Actif financier »).
 
@@ -2022,7 +1902,6 @@ Pour ce qui concerne les régimes et le fonds de solidarité vieillesse compris 
 [^95]: 95 Ces titres, essentiellement détenus par les régimes autres que le régime général, sont principalement portés par la CNAVPL (1,3 Md€), la MSA (1,1 Md€), la CNBF (0,5 Md€) et la Banque de France (0,4 Md€). 96 Le plan comptable général (PCG) définit les valeurs de placement comme étant des titres acquis en vue de réaliser un gain à brève échéance (PCG 82, p. I.44), tandis que les titres de participation sont détenus de façon durable et permettent d’exercer une influence sur la société émettrice des titres ou d’en assurer le contrôle (PCG 82, p. I.42). 97 Dans son rapport sur la qualité des comptes des administrations publiques de l’exercice 2013 (Cour des comptes, La qualité des comptes des administrations publiques, la Documentation française, octobre 2014, p. 25, disponible sur www.ccomptes.fr), la Cour a estimé qu’au regard des enjeux financiers liés à ses activités, les états financiers de la Cades devraient faire l’objet d’une certification obligatoire en application de dispositions légales à instaurer.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 
@@ -2044,12 +1923,9 @@ Comme les années précédentes, les faiblesses constatées dans les dispositifs
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche98
 
 <!-- tableau id=p104-t226 pages=104 -->
-Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche98
+- **Titre** : Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche98
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT-MP |
 | --- | --- | --- | --- |
@@ -2064,7 +1940,6 @@ Annexe - liste des régimes (hors régime général) intégrés au tableau d’�
 [^98]: 98 À la suite des évolutions intervenues au 1er janvier 2019.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2019
 
@@ -2076,12 +1951,11 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 | Régime de retraite de la Comédie française (CRCF) Régime d’assurance vieillesse du personnel du Port autonome de Strasbourg Ex-SEITA |  | X X X |  |
 | Régimes gérés par la Caisse des Dépôts et Consignations en 2019 |  |  |  |
 | › Caisse nationale de retraite des agents des collectivités locales (CNRACL) Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) Rentes accidents du travail des ouvriers civils des établissements militaires (Ratocem) Service de l’allocation de solidarité aux personnes âgées (Saspa) Fonds de l’allocation temporaire d’invalidité des agents des collectivités locales (Fatiacl) Régime d’indemnisation des sapeurs-pompiers communaux non professionnels (Risp) Rentes accidents du travail (Ville de Paris) Rentes accidents du travail (Assistance publique des hôpitaux de Paris) Régime des cultes d’Alsace-Moselle |  | X X X X | X X X X X |
+
+- **Source** : Cour des comptes, à partir de la liste des régimes annexée au PLFSS 2019 et après prise en compte des évolutions intervenues en 2019
 <!-- /tableau -->
 
-Source : Cour des comptes, à partir de la liste des régimes annexée au PLFSS 2019 et après prise en compte des évolutions intervenues en 2019
-
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre II
 
@@ -2094,7 +1968,6 @@ Source : Cour des comptes, à partir de la liste des régimes annexée au PLFSS 
 ## des réformes à intensifier
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2110,7 +1983,6 @@ Ce bilan souligne les acquis, à préserver, d’une régulation financière (I)
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### I - La régulation des dépenses de santé par l’Ondam, des acquis à préserver
 
@@ -2133,7 +2005,6 @@ L’Ondam encadre l’évolution des dépenses des régimes d’assurance maladi
 [^100]: 100 Indemnités journalières maladie et accidents du travail et maladies professionnelles.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2149,12 +2020,9 @@ Le Parlement vote non seulement l’objectif de dépenses global, mais égalemen
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 15 : dépenses constatées par sous-objectif depuis 2010 (Md€)
 
 <!-- tableau id=p112-t211 pages=112 -->
-Tableau n° 15 : dépenses constatées par sous-objectif depuis 2010 (Md€)
+- **Titre** : Tableau n° 15 : dépenses constatées par sous-objectif depuis 2010 (Md€)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Progression annuelle 2010-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2176,7 +2044,6 @@ La progression annuelle moyenne de 2,3 % enregistrée depuis 2010 pour les dépe
 [^105]: 105 Après neutralisation du transfert de 230 M€ de dépenses vers le sous-objectif relatif aux établissements de santé en 2019 dans le cadre de la réforme du financement des transports inter-établissements (article 80 de la loi de financement de la sécurité sociale pour 2019). 106 Cf. chapitre VI « La régulation des dépenses de dispositifs médicaux : des actions de maîtrise à accentuer » du présent rapport.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2196,7 +2063,6 @@ En six ans, le taux de progression de l’Ondam a été ramené de 3 % en 2010 �
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Alors même qu’avec des taux de progression beaucoup plus élevés, il n’avait jamais été respecté entre 1997 et 2009107, le niveau de l’Ondam fixé chaque année en loi de financement de la sécurité sociale n’a plus été dépassé en exécution entre 2010 et 2019. Durant cette période, le comité d’alerte sur l’évolution des dépenses d’assurance maladie, qui doit saisir les ministres de tout risque sérieux de dépassement de l’Ondam supérieur à 0,5 %108, n’a jamais eu l’occasion de le faire109. En 2020, le comité d’alerte n’a pas jugé utile, lors de son avis rendu le 30 mai, de notifier une alerte justifiant l’engagement de la procédure de mesures de redressement, puisqu’il avait été informé par un courrier des ministres chargés de la santé et des comptes publics en date du 20 mai de l’intention du Gouvernement de proposer à l’occasion de la prochaine loi de financement une rectification à la hausse de l’Ondam pour 2020 afin d’intégrer les dépenses supplémentaires dues à la crise sanitaire.
 
@@ -2207,7 +2073,6 @@ Deux sous-périodes peuvent être distinguées : durant la première partie de l
 [^107]: 107 Plus d’1 Md€ de dépassement en moyenne annuelle entre 2004 et 2009. 108 Ce seuil, initialement fixé à 0,75 %, a été abaissé progressivement à 0,5 % entre 2011 et 2013. 109 Antérieurement, en 2007, le comité avait dès le mois d’avril alerté le Gouvernement sur un risque de dépassement de 2 Md€, lequel a pris des mesures de redressement pour un total de 400 M€, qui n’ont pas empêché un dépassement de l’objectif à hauteur de 2,9 Md€ à la fin de l’année 2007.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2223,7 +2088,6 @@ Par ailleurs, alors que jusqu’en 2013, les dépenses de soins de ville étaien
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 3 - Un desserrement en fin de période
 
@@ -2240,7 +2104,6 @@ La progression des dépenses d’assurance maladie a significativement ralenti e
 [^112]: 112 Loi du 22 janvier 2018. 113 Loi n° 2019-774 du 24 juillet 2019 relative à l'organisation et à la transformation du système de santé.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2256,7 +2119,6 @@ DCS : dépense courante de santé. Source : OCDE
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 2 - Un haut niveau de prise en charge
 
@@ -2271,7 +2133,6 @@ Source : direction de la recherche, des études, des évaluations et des statist
 [^114]: 114 La dernière évolution en ce sens a été l’institution de la franchise médicale par l’article 52 de la loi de financement pour 2008.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2297,7 +2158,6 @@ L’évolution tendancielle des soins de ville est calculée en prolongeant la c
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’évolution tendancielle des soins hospitaliers n’est pas calculée comme celle des soins de ville par une approche statistique, en raison d’éléments exogènes116 difficilement prévisibles, qui ont un impact sur la progression annuelle. La méthode se fonde sur une estimation de la progression prévisionnelle des charges hospitalières, à laquelle sont ajoutées les mesures nouvelles, pour déboucher sur une évolution tendancielle de 4 % en 2018, puis 3,4 % en 2019.
 
@@ -2312,7 +2172,6 @@ La définition des différentes mesures d’économies est souvent discutable118
 [^116]: 116 La régulation infra-annuelle, l’ajustement des différentes dotations de financement et les ajustements prix/volume sur les tarifs. 117 L’élasticité d’une variable B par rapport à une variable A est la variation de B quand A varie de 1 %. 118 Cour des comptes, « L’objectif national des dépenses d’assurance maladie : une construction et une exécution fragiles », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2332,7 +2191,6 @@ L’Ondam est un agrégat de dépenses, qui est construit sur la base de donnée
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 C’est le cas notamment de mauvaises prises en compte de faits générateurs des dépenses et d’exercices de rattachement des dépenses et des recettes en atténuation de ces dernières. La Cour a ainsi constaté que les résultats 2019 de la branche maladie avaient été minorés à tort par l’absence de rattachement à cet exercice de produits à recevoir de remises versées par les laboratoires pharmaceutiques, ce qui a majoré à hauteur de 680 M€ le niveau de l’Ondam exécuté et augmente d’autant le déficit 2019 de la branche maladie, et à l’inverse rendra plus aisé le respect de l’objectif au titre des exercices suivants durant lesquels les remises auront effectivement été versées et seront donc déduites des dépenses.
 
@@ -2347,7 +2205,6 @@ Les circuits de financement des établissements et services médico-sociaux rend
 [^119]: 119 Cour des comptes, « L’objectif national des dépenses d’assurance maladie : une construction et une exécution fragiles », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2371,7 +2228,6 @@ La loi organique relative à la dette sociale et à l’autonomie du 7 août 202
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Une régulation variable selon les secteurs
 
@@ -2394,7 +2250,6 @@ Le rythme modéré de progression de la dépense doit cependant être relativis�
 [^121]: 121 Y compris certains médicaments, vendus au public par les pharmacies d’usage intérieur (PUI) des établissements de santé.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2412,7 +2267,6 @@ Source : Cour des comptes d’après données CEPS et GERS, France métropolitai
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 2 - Des degrés de régulation différents des secteurs de l’hospitalisation et des soins de ville.
 
@@ -2427,7 +2281,6 @@ Les crédits mis en réserve ont été annulés en fin d’exercice, en tout ou 
 [^123]: 123 La loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014 prévoit à son article 8 que pour garantir le respect des montants fixés au II, une partie des dotations relevant de l’Ondam est mise en réserve au début de chaque exercice. Son montant ne peut être inférieur à 0,3 % de l’Ondam. 124 En 2019, ces mises en réserve atteignaient 601 M€, réparties entre les établissements de santé (416 M€, soit 0,5 % du sous-objectif prévisionnel) et les établissements du secteur médico-social (150 M€, soit 0,7 % des sous-objectifs concernés). 125 Les tarifs sont ajustés à l’occasion des « campagnes tarifaires » annuelles en fonction de la progression prévisionnelle d’activité, de manière à ne pas dépasser l’enveloppe prévue pour les versements tarifaires dans la construction de l’Ondam.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2436,7 +2289,7 @@ LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MA
 b) Une quasi absence de régulation des soins délivrés en ville
 
 <!-- tableau id=p127-t243 pages=127 -->
-Les soins délivrés par les professionnels libéraux en ville n’ont pas fait l’objet d’un encadrement équivalent, à l’exception de la biologie.
+- **Titre** : Les soins délivrés par les professionnels libéraux en ville n’ont pas fait l’objet d’un encadrement équivalent, à l’exception de la biologie.
 
 |  |
 | --- |
@@ -2451,7 +2304,6 @@ Le rythme des négociations menées par l’assurance maladie avec les différen
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Les revalorisations, accordées à l’occasion de la signature
 
@@ -2470,7 +2322,6 @@ Si l’annualité de l’Ondam permet un pilotage précis de la dépense, les ou
 [^127]: 127 Dispositif entré en vigueur au 1er janvier 2020, qui prévoit l’absence de reste à charge pour les soins dentaires relevant d’un panier précisément défini pour les assurés couverts par un contrat complémentaire santé responsable. 128 Cette réserve est construite à partir de la majoration de l’évolution tendancielle des soins de ville prise en compte dans l’élaboration de l’Ondam annuel, compensée par des économies dont la réalisation demeure incertaine. Son montant est porté à 150 M€ par la loi de financement de la sécurité sociale pour 2020.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2486,7 +2337,6 @@ L’annexe 1, en revanche, présente le programme de qualité et d’efficience 
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Cette situation, où le champ du débat législatif annuel est circonscrit au vote de mesures financières et à la fixation des objectifs pour l’année suivante, polarise les débats sur le niveau de progression annuelle de l’Ondam, et non pas sur l’efficacité ou l’efficience des dépenses. Face à des tensions observées dans certains segments du système de santé, le niveau global des taux a ainsi été rehaussé en 2018 et 2019 de 0,2 point par rapport à celui fixé par la trajectoire des finances publiques 2018-2022, comme si aucune marge d’efficience n’était par ailleurs mobilisable.
 
@@ -2497,7 +2347,6 @@ Enfin, l’encadrement global des dépenses d’assurance maladie par l’Ondam 
 [^133]: 133 Cf. chapitre V « Les financements par dotation aux établissements de santé (Migac et Fir) : une simplification nécessaire » du présent rapport.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2517,7 +2366,6 @@ Source : programme de qualité et d’efficience (PQE) assurance maladie 2020, p
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Graphique n° 12 : taux global de chirurgie ambulatoire
 
@@ -2532,7 +2380,6 @@ La permanence de défauts de l’organisation des filières de soins se traduira
 [^135]: 135 Cour des comptes, « La lutte contre les maladies cardio-neurovasculaires : une priorité à donner à la prévention et à la qualité des soins », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2550,7 +2397,6 @@ Tout en maintenant un encadrement annuel, global et sectoriel, de la dépense pa
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Quelques thématiques de qualité et d’efficience des soins récemment documentées
 
@@ -2595,7 +2441,6 @@ Haut conseil pour l’avenir de l’assurance maladie
 [^137]: 137 Rapports sur l’application des lois de financement de la sécurité sociale (sauf (*) : rapport public annuel 2020). 138 Rapports « charges et produits ».
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE ENTRE 2010 ET 2019 : DES PROGRÈS DANS LA MAÎTRISE GLOBALE DES DÉPENSES, DES RÉFORMES À INTENSIFIER
 
@@ -2619,12 +2464,10 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 \4. accroître la contribution des soins de ville à l’effort de régulation des dépenses de santé, en mettant en place un dispositif permettant de compenser un dépassement des objectifs (ministère chargé des affaires sociales, Cnam).
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre III
 
@@ -2637,7 +2480,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## pour les assurés
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -2653,7 +2495,6 @@ Les dépenses de prestations familiales (I) ont été stabilisées en euros cour
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### I - Les prestations familiales : des dépenses stabilisées, une redistribution accrue
 
@@ -2668,7 +2509,6 @@ Après avoir connu une augmentation soutenue (+2,2 % par an en moyenne) depuis l
 * Hors logement depuis 2006 et hors allocation de parent isolé – API – et allocation aux adultes handicapés – AAH – jusqu’en 2009, Source : États financiers combinés de la branche famille (2006-2019)
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -2676,10 +2516,8 @@ L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE
 
 La part des dépenses de prestations familiales au sein de l’ensemble des prestations légales versées par les caisses d’allocations familiales (Caf)141 reflue continûment depuis 2008, passant de 50 % (29,2 Md€ sur 58,1 Md€) à 42 % (31,3 Md€ sur 75,4 Md€) en 2019, au profit des dépenses de minima sociaux assurées pour le compte de l’État (prime d’activité, allocation aux adultes handicapés) et des départements (revenu de solidarité active).
 
-###### Graphique n° 14 : évolution de la répartition des prestations légales versées par la branche famille
-
 <!-- tableau id=p141-t341 pages=141 -->
-Graphique n° 14 : évolution de la répartition des prestations légales versées par la branche famille
+- **Titre** : Graphique n° 14 : évolution de la répartition des prestations légales versées par la branche famille
 
 |  |
 | --- |
@@ -2687,15 +2525,14 @@ Graphique n° 14 : évolution de la répartition des prestations légales versé
 | › 42% 42% 42% 34% 34% 36% |
 | › 26% 26% 26% 27% 28% 29% 30% 26% 26% 26% |
 | 25% 26% 26% 25% 25% 25% 25% 24% 24% 22% 24% 24% 23% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des programmes de qualité et d’efficience (PQE) annexés aux projets de lois de financement de la sécurité sociale
+- **Source** : Cour des comptes à partir des programmes de qualité et d’efficience (PQE) annexés aux projets de lois de financement de la sécurité sociale
+<!-- /tableau -->
 
 [^141]: 141 Les Caf versent également, parmi les prestations légales, des aides au logement (16,9 M€ en 2018) et des minima sociaux pour compte de tiers, c’est-à-dire de l’État et des départements (26,9 Md€ en 2018). Les aides d’action sociale (5,5 Md€ en 2018, cf. chapitre VIII) ne font pas partie des prestations légales. Source : programmes de qualité et d’efficience annexés aux projets de loi de financement de la sécurité sociale et comptes combinés de la branche famille.
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Alors qu’il constituait la mission historique de la branche famille, le service des prestations familiales représente en 2019 moins de la moitié des prestations légales servies par la branche.
 
@@ -2712,7 +2549,6 @@ On constate ainsi en 2019 (753 000 naissances), 65 000 naissances annuelles de m
 [^142]: 142 L’apparent ressaut de 2014 est dû à l’intégration de Mayotte dans les statistiques nationales à compter de cet exercice. 7 181 naissances ont été constatées à Mayotte pour l’année 2014. Sans l’entrée de ce département dans les statistiques nationales le nombre de naissances aurait été d’environ 811 400, soit un niveau équivalent à 2013.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -2732,7 +2568,6 @@ Le montant de la sous-indexation de la BMAF par rapport à l’inflation depuis 
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Une baisse des prestations liées à la petite enfance et un effort en faveur des familles les moins aisées
 
@@ -2753,7 +2588,6 @@ Deux prestations facilitent la conciliation entre vie familiale et vie professio
 [^149]: 149 Les données sont issues des états financiers combinés de la branche famille. 150 Au plus à 80 % d’un temps complet. Le parent doit justifier d’une activité antérieure : huit trimestres de cotisations vieillesse au cours des deux dernières années pour la première naissance ou bien au cours des quatre dernières années à partir du deuxième enfant. La somme des prestations Prepare versées aux deux parents ne peut excéder 398,40 euros par mois.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -2777,7 +2611,6 @@ En deuxième lieu, les dépenses d’allocation de base et de prime à la naissa
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’allocation de base de la prestation d’accueil du jeune enfant (Paje), qui était jusqu’alors servie à un taux unique, a été scindée en un taux plein et un taux partiel de 50 % à compter du 1er avril 2014, et son montant a été gelé153. Il a ensuite été abaissé de 8,5 % pour les enfants nés à compter du 1er avril 2018 à 169,02 euros mensuels pour le taux plein (contre 184,62 euros jusqu’alors), et à 84,51 euros (contre 92,31 euros) pour le taux partiel. Pour un enfant à charge, le plafond de ressources a été abaissé de 30 027 euros en 2017 à 26 923 euros en 2020 pour le taux plein et de 35 872 euros à 32 165 euros pour le taux partiel pour les enfants nés à compter du 1er avril 2018. Près de 160 000 familles, soit 10 % des bénéficiaires potentiels avant réforme, ont ainsi perdu le bénéfice de cette prestation ou sont passées du taux plein au taux partiel du fait de cette modification des conditions de ressources.
 
@@ -2790,7 +2623,6 @@ Le soutien monétaire aux familles comprenant de jeunes enfants a donc baissé a
 [^153]: 153 Article 74 de la LFSS 2014. 154 Cf. chapitre VIII du présent rapport.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -2810,7 +2642,6 @@ L’allocation de soutien familial (ASF – 1,8 Md€)158 s’adresse aux person
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 3 - Un ciblage accru sur les familles à faible revenu
 
@@ -2831,7 +2662,6 @@ Un complément familial majoré a été mis en place à compter du 1er avril 201
 [^160]: 160 Les allocations familiales ne sont plus servies au taux plein qu’aux familles dont les ressources annuelles (année N-2) sont inférieures ou égales à 69 309 euros (pour une famille avec 2 enfants), 75 084 euros (3 enfants) et 80 859 euros (4 enfants), plus 5 775 euros par enfant supplémentaire. Pour les familles dont les ressources annuelles excèdent ces montants, les prestations familiales sont divisées par 2 ou 4 selon deux paliers de revenus. 161 Une prestation est dite « sous condition de ressources » si l’éligibilité dépend des ressources, et non si le montant est modulé selon le niveau des ressources. Ainsi, les allocations familiales demeurent une prestation sans condition de ressources, même si le montant versé en dépend. 162 États financiers combinés de la branche famille 2019, p. 33.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -2847,7 +2677,6 @@ Les différentes mesures prises depuis 2013 (concernant les prestations familial
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### II - Les réformes des retraites depuis 1993 : un frein à la hausse des dépenses, des efforts inégalement répartis
 
@@ -2866,7 +2695,6 @@ La réforme de 1993 a été limitée aux régimes du secteur privé. Pour les as
 [^168]: 168 Déjà en vigueur depuis 1987 via les coefficients de revalorisation fixés par la loi en valeur absolue par référence à l’évolution prévisionnelle des prix à la consommation.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -2900,7 +2728,6 @@ En 2018, les dépenses de retraite s’élevaient à 13,8 % du PIB (324,9 Md€)
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Graphique n° 16 : dépenses de retraite rapportées au PIB avec et sans les réformes des retraites de base depuis 1993
 
@@ -2913,7 +2740,6 @@ La contrepartie est une progression relativement moins rapide des ressources des
 [^170]: 170 Conseil d’orientation des retraites, novembre 2019, op. cit. 171 A. Marino, « Vingt ans de réformes des retraites : quelle contribution des règles d’indexation ? », Insee analyses n° 17, avril 2014. 172 Rapport annuel du Cor, juin 2019. 173 Environ 110 % si on tient compte de l’avantage lié au fait que les retraités sont davantage propriétaires de leur résidence principale.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -2931,7 +2757,6 @@ Les dépenses publiques de retraite rapportées au PIB ne sont cependant pas dir
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’indexation sur les prix rend les dépenses de retraite rapportées au PIB sensibles au rythme de croissance de l’économie : plus la croissance est forte et plus les salaires augmentent par rapport aux prix, ce qui contribue à freiner les dépenses de retraite en part de PIB. Les dépenses de retraite en part de PIB en 2040 se situeraient entre 13,1 et 14,1 % selon les scénarios de croissance retenus par le Cor dans ses projections de juin 2019.
 
@@ -2944,7 +2769,6 @@ Note : moyenne des espérances de vie à 60 ans des femmes et des hommes. Source
 [^174]: 174 Si ces gains continuaient à se situer sur le scénario de mortalité haute de l’Insee, les dépenses de retraite rapportées au PIB seraient moins élevées que dans le scénario de référence, d’environ 0,2 point de PIB à l’horizon 2030 selon le Cor.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -2964,7 +2788,6 @@ La plupart des pays européens, le Japon et le Canada ont, depuis le début des 
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Augmenter les âges de la retraite. Différentes mesures ont été
 
@@ -2979,7 +2802,6 @@ Les analyses suivantes présentent les économies résultant de différentes mes
 [^181]: 181 Ce qui permet de partir à la retraite aux mêmes âges avec, pour un âge donné, une pension minorée, et s’apparente, dans ses effets, à une augmentation de la durée de cotisation nécessaire pour une retraite complète.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -3003,7 +2825,6 @@ Selon la Drees185, le recul des âges légaux de la retraite (âge minimum et â
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 12,2 Md€ à horizon 2040, soit alors du même ordre que l’allongement de la durée d’assurance. Le recul des âges légaux de la retraite contribuerait ainsi aux économies de dépenses liées à toutes les réformes depuis 2010 à hauteur de 80 % en 2020, mais seulement un tiers en 2040.
 
@@ -3022,7 +2843,6 @@ La réforme de 1993 a fait passer de 10 à 25 le nombre d’années retenues pou
 [^186]: 186 La hausse de la CSG sur les pensions de retraite, dont le taux normal est passé de 1,10 % à sa création en 1991 à 8,30 % depuis 2018, a également contribué à freiner la croissance du montant net des pensions, tout en augmentant les ressources de la sécurité sociale. 187 A. Marino, Insee, 2014, op. cit. 188 Du 1er janvier au 1er avril (2009), puis au 1er octobre (2014), puis de nouveau au 1er janvier de l’année suivante (année blanche en 2018). 189 Évaluation préalable de l’article 44 du PLFSS 2019 (devenu article 68 dans la LFSS).
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -3038,7 +2858,6 @@ Source : H. Martin, « Impact des réformes de 2010 à 2015 sur les masses finan
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Les baisses de rendement des régimes complémentaires
 
@@ -3053,7 +2872,6 @@ Ils ont eu pour objectif de prendre en compte certaines situations, au titre des
 [^191]: 191 F. Nortier-Ribordy, « Évolution des conditions d’acquisition des droits dans les régimes complémentaires depuis 1993 : impacts sur les pensions à la liquidation », Retraite et Société n° 74, Cnav, 2016. 192 Décret du 23 septembre 2008 et arrêté du 30 décembre 2008. 193 H. Martin, Drees, décembre 2016, op. cit. 194 « Partir plus tôt à la retraite : des dispositifs nombreux et inégalement justifiés, une redéfinition nécessaire », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -3071,7 +2889,6 @@ En moyenne, de 2013 à 2015, près d’une personne sur trois autour de 60 ans n
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Cette mesure a accru les dépenses d’invalidité, d’autant que, dans la plupart des régimes, les pensions d’invalidité sont transformées en pensions de retraite à l’âge minimum légal. Selon la Drees199, entre 125 000 et 150 000 personnes supplémentaires par an bénéficieraient à partir de 2017 d’une pension d’invalidité entre 60 et 62 ans (8 % de cette classe d’âge), occasionnant un surcoût de 1,2 à 1,5 Md€ par an. Parallèlement, environ 80 000 personnes supplémentaires (5 % de la classe d’âge) seraient allocataires de l’un des trois principaux minima sociaux (revenu de solidarité active socle, allocation de solidarité spécifique et allocation adulte handicapé), pour un supplément d’allocations de l’ordre de 600 M€ par an, réévalué par la Cour200, sur la classe d’âge 60-64 ans, à 710 M€.
 
@@ -3084,7 +2901,6 @@ Les mesures visant à équilibrer le système de retraite ont, plus généraleme
 [^199]: 199 « Invalidité et minima sociaux : quels effets du passage de la retraite de 60 à 62 ans ? », Les dossiers de la Drees n° 6, octobre 2016. 200 Cour des comptes, Les fins de carrière : un risque de précarité pour les séniors exclus du marché du travail, un coût croissant pour la solidarité, référé, juillet 2019, disponible sur www.ccomptes.fr. 201 « Report de l’âge de la retraite et taux d’emploi des seniors : le cas de la réforme des retraites de 2010 », Insee Analyses n° 30, janvier 2017. 202 Cour des comptes, référé précité sur les fins de carrière, juillet 2019. 203 Directement en cas de hausse de cotisation salariale ou dans l’hypothèse où l’entreprise baisse le salaire net en cas de hausse de cotisation patronale.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -3110,7 +2926,6 @@ La réforme de 2003 visait à stabiliser jusqu’en 2020 le ratio entre durée d
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Les évolutions au fil des générations de la durée de retraite (différence entre l’espérance de vie de chaque génération et son âge moyen de départ à la retraite) rapportée à la durée de vie (ou espérance de vie) permettent d’apprécier cette notion d’équité introduite en 2003.
 
@@ -3123,7 +2938,6 @@ Cette évolution dépend des hypothèses de mortalité. La durée de retraite ra
 Source : rapport annuel du Cor de juin 2019
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -3155,7 +2969,6 @@ Le montant moyen des pensions rapporté au revenu moyen d’activité, ou taux d
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Les plus jeunes générations seraient ainsi désavantagées à l’aune de cet indicateur, en raison surtout des effets de la réforme de 1993. Les réformes ultérieures auraient des effets contrastés. Le prolongement des carrières pour certains assurés leur permet d’accumuler davantage de droits à retraite, ce qui tend in fine à augmenter le taux de remplacement. À l’inverse, le dispositif des carrières longues, en permettant des départs anticipés et donc un allongement de la durée de retraite, les derniers accords Agirc-Arrco ou encore le décalage de la date de revalorisation des pensions contribuent à diminuer le taux de remplacement moyen.
 
@@ -3178,7 +2991,6 @@ La réforme de 2003 a fait converger la durée d’assurance requise pour le tau
 [^209]: 209 Il se calcule pour chaque génération comme le ratio entre la somme, actualisée selon le taux de croissance du SMPT, des cotisations versées dans les différents régimes et celle des revenus d’activité perçus au cours de la carrière. 210 En l’absence d’historique large des taux de cotisation dans les différents régimes, ne sont considérées ici que les périodes d’affiliation au régime général, mais les hausses de cotisation ont concerné tous les régimes, y compris ceux de la fonction publique.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -3202,7 +3014,6 @@ Si le dispositif des carrières longues, créé en 2003, est ouvert à tous et c
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Selon la Drees215, l’application des règles de retraite des salariés du secteur privé aux fonctionnaires nés en 1958216 aurait des effets marqués sur l’âge de départ à la retraite : 62 % pourraient bénéficier du taux plein au même âge, 27 % plus tard (les catégories actives) et 11 % plus tôt (surtout des femmes bénéficiant de majorations de durée d’assurance pour enfants). L’impact sur le montant des pensions serait faible en moyenne mais variable selon les assurés. Sous l’hypothèse de salaires nets inchangés lors du passage aux règles du secteur privé (avec le taux de cotisation moyen Agirc-Arrco), la pension moyenne des fonctionnaires diminuerait de 0,5 %, mais 52 % verraient leur pension tous régimes cumulée sur le cycle de vie augmenter, notamment parmi ceux dont la part des primes dans la rémunération est importante, et 48 % la verraient diminuer.
 
@@ -3215,7 +3026,6 @@ Les réformes des retraites ont également visé notamment à en atténuer les e
 [^214]: 214 Depuis le début des années 2000, le champ des catégories actives se réduit. En 2017, 31 000 fonctionnaires sont partis à la retraite au titre d’une catégorie active. 215 « Les différences de retraite entre secteurs public et privé : résultats de simulations », Les dossiers de la Drees n° 16, mai 2017. 216 Première génération ayant des règles relatives à l’âge de la retraite et à la durée d’assurance similaires entre salariés du régime général et fonctionnaires sédentaires. 217 Ainsi que, hors système de retraite, les revalorisations exceptionnelles du minimum vieillesse (voir le chapitre VII sur les minima de pension de retraite).
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -3235,14 +3045,12 @@ Bien que les femmes aient plus souvent de faibles salaires que les hommes, les r
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Graphique n° 21 : effets pour la génération 1980 des principales mesures des réformes des retraites de 2010 à 2015 sur la durée moyenne de la retraite, la pension moyenne relative et la pension moyenne cumulée sur le cycle de vie
 
 ANI Agirc-Arrco : accords nationaux interprofessionnels, Association générale des institutions de retraite des cadres-Association des régimes de retraite complémentaire des salariés. Notes : la pension moyenne relative est relative au salaire moyen par tête de l’économie. Les catégories de salaire « bas », « moyen-bas », etc. correspondent aux quartiles de salaire annuel médian entre 50 et 54 ans. Lecture : la pension moyenne tous régimes cumulée sur le cycle de vie des assurés de la génération 1980 appartenant au quartile de salaire le plus élevé diminue de 3,4 %, après les réformes des retraites mises en œuvre entre 2010 et 2015, par rapport à une situation sans réformes. Champ : ensemble des retraités de la génération 1980, y compris versement forfaitaire unique. Source : EIC 2009, modèle TRAJECTOIRE, Drees. Scénario macroéconomique B du Cor de la séance de décembre 2014
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ÉVOLUTION DES DÉPENSES DE PRESTATIONS FAMILIALES ET D’ASSURANCE RETRAITE : DES RÉFORMES ET DES EFFETS IMPORTANTS POUR LES ASSURÉS
 
@@ -3264,21 +3072,18 @@ Les réformes menées en France depuis 1993 dans le domaine de la retraite ont c
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 La maîtrise des dépenses de retraite a toutefois conduit à des transferts de charge vers d’autres prestations sociales (chômage, invalidité, minima sociaux), atténuant les économies sur les dépenses publiques.
 
 Par ailleurs, cet effort n’a pas été également réparti entre les assurés : les jeunes générations et les assurés à bas revenus ont davantage contribué à la réduction des dépenses. À cet égard, autant l’impact sur les assurés des réformes conduites dans le domaine des prestations familiales est la résultante de choix explicites, autant les effets sur la retraite de ces assurés n’apparaissent pas avoir été anticipés.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Deuxième partie
 
 ## Approfondir les politiques engagées pour rendre le système de santé plus efficace
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre IV
 
@@ -3289,7 +3094,6 @@ Par ailleurs, cet effort n’a pas été également réparti entre les assurés 
 ## une réforme à poursuivre
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3303,7 +3107,6 @@ La loi du 26 janvier 2016 relative à la modernisation de notre système de sant
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Par une enquête de terrain auprès d’établissements et l’analyse inédite de la totalité des projets médicaux partagés des GHT225, la Cour a cherché à vérifier la capacité des GHT à répondre à ces objectifs. Les résultats de l’enquête font apparaître les difficultés des GHT à atteindre les objectifs assignés par la loi, dessinant ainsi un bilan en demi-teinte de ces regroupements, dont les causes sont exogènes aux GHT (I). Sans une modification substantielle de son cadre juridique, cette réforme restera largement empêchée (II).
 
@@ -3318,7 +3121,6 @@ Le découpage territorial des GHT aurait dû contribuer à corriger les inégali
 [^225]: 225 L’enquête menée par la Cour a porté sur la totalité des 136 GHT. Au cours de cette étude, 129 projets médicaux partagés (PMP) ont été analysés et près de 500 professionnels de santé, élus et usagers ont été rencontrés dans 13 GHT représentatifs (soit un GHT par région métropolitaine et au total 77 établissements de santé).
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
@@ -3336,7 +3138,6 @@ Source : Cour des comptes d’après les données Diamant, pour les 135 GHT déf
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 En termes de capacité d’hospitalisation, 66 GHT disposent de moins de 1 000 lits et places228. En ne prenant en compte que les seules activités de médecine, chirurgie et obstétrique, 32 GHT disposent de moins de 500 lits et places et réalisent moins de 50 000 séjours par an, alors que 15 GHT ont plus de 2 000 lits et places pour une activité de plus de 130 000 séjours par an. Ainsi, l’activité réunie des 10 GHT de plus petite taille représente moins de 40 % de l’activité totale d’un GHT comme celui des Bouches-du-Rhône.
 
@@ -3345,16 +3146,13 @@ Du fait de cette hétérogénéité, tous les GHT ne sont pas en mesure d’offr
 [^228]: 228 Année 2018, toutes activités sanitaires confondues (MCO, SSR, Psychiatrie et USLD). 229 Modalité d’hospitalisation permettant par exemple le suivi médical en hospitalisation de jour des grossesses pathologiques, des grossesses à risques et la surveillance des dépassements de terme. 230 C’est-à-dire l’ensemble des actes médicaux invasifs ayant pour but le diagnostic ou le traitement d’une pathologie, réalisés sous guidage et sous contrôle de l’imagerie produite par des appareils de radiologie. 231 « Avenir de la radiologie interventionnelle », La Presse Médicale, volume 48, n° 6, pages 648-654 (juin 2019).
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
 181
 
-###### Tableau n° 16 : typologie de l’offre de soins proposée par les GHT232
-
 <!-- tableau id=p181-t198 pages=181 -->
-Tableau n° 16 : typologie de l’offre de soins proposée par les GHT232
+- **Titre** : Tableau n° 16 : typologie de l’offre de soins proposée par les GHT232
 
 | Typologie de prise en charge | effectif 2016 | effectif 2018 | % (2018) |
 | --- | --- | --- | --- |
@@ -3377,9 +3175,9 @@ Tableau n° 16 : typologie de l’offre de soins proposée par les GHT232
 | GHT disposant d’un bloc | 131 | 131 | 99,2 % |
 | GHT disposant de salles d’activités interventionnelles sous imagerie | 106 | 106 | 80,3 % |
 | GHT disposant de salles d’activités interventionnelles sous imagerie fonctionnant 24h/24 | 49 | 50 | 37,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la SAE-Drees et PMSI-Atih, France entière, 2018 HC : hospitalisation complète ; HP : hospitalisation partielle ; SSR : soins de suite et de réadaptation ; USLD : unité de soins de longue durée ; HAD : hospitalisation à domicile. Note de lecture : nombre de GHT offrant, en 2016 ou 2018, un type de prise en charge donnée. Le ratio figurant à la dernière colonne exclut les GHT psychiatriques du dénominateur pour les activités MCO. Le périmètre pris en compte peut donc légèrement varier d’une ligne à l’autre.
+- **Source** : Cour des comptes d’après les données de la SAE-Drees et PMSI-Atih, France entière, 2018 HC : hospitalisation complète ; HP : hospitalisation partielle ; SSR : soins de suite et de réadaptation ; USLD : unité de soins de longue durée ; HAD : hospitalisation à domicile. Note de lecture : nombre de GHT offrant, en 2016 ou 2018, un type de prise en charge donnée. Le ratio figurant à la dernière colonne exclut les GHT psychiatriques du dénominateur pour les activités MCO. Le périmètre pris en compte peut donc légèrement varier d’une ligne à l’autre.
+<!-- /tableau -->
 
 Ainsi, pour ce qui concerne la prise en charge des pathologies graves et urgentes que sont l’accident vasculaire cérébral (AVC) et l’infarctus du myocarde233, il apparaît que 24 GHT, couvrant une part substantielle du territoire national, ne disposent pas d’une unité neuro-vasculaire (UNV). Parmi ceux-ci, trois GHT bénéficient d’une UNV implantée sur leur territoire mais qui relève d’un établissement privé non membre du GHT234. Par ailleurs, 38 GHT ne disposent pas d’un plateau d’angioplastie coronaire235 au sein des établissements membres : certes, sept d’entre eux bénéficient de la présence d’un plateau relevant d’un établissement privé non membre du GHT, mais il reste que dans les 31 autres, dont 15 départementaux, l’offre de soins est significativement incomplète. Au total, 35 % des GHT236 ne disposent pas d’une offre de soins de référence pour ces deux pathologies, obligeant ces groupements à recourir à une coopération hors GHT, en contradiction avec les objectifs de la réforme en termes d’égalité d’accès à une offre de soins publique de qualité.
 
@@ -3387,12 +3185,9 @@ Ainsi, pour ce qui concerne la prise en charge des pathologies graves et urgente
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 17 : UNV et cardiologie interventionnelle dans les GHT
 
 <!-- tableau id=p182-t327 pages=182 -->
-Tableau n° 17 : UNV et cardiologie interventionnelle dans les GHT
+- **Titre** : Tableau n° 17 : UNV et cardiologie interventionnelle dans les GHT
 
 | Typologie de prise en charge | effectif 2019 | % (2019) |
 | --- | --- | --- |
@@ -3401,16 +3196,15 @@ Tableau n° 17 : UNV et cardiologie interventionnelle dans les GHT
 | GHT ne disposant ni d’une UNV ni d’un PT d’angioplastie | 18 | 14,0 % |
 | GHT disposant d’une UNV et d’un PT d’angioplastie | 84 | 65,1 % |
 | GHT disposant soit d’une UNV soit d’un PT d’angioplastie | 27 | 20,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données croisées de la SAE, de la base Argos, des ARS et des sites internet des établissements Note de lecture : le ratio figurant à la dernière colonne exclut du dénominateur les GHT outre-mer et les GHT strictement psychiatriques, ainsi que, pour les seules activités d’angioplastie, le GHT Paris Psychiatrie et Neurosciences.
+- **Source** : Cour des comptes d’après les données croisées de la SAE, de la base Argos, des ARS et des sites internet des établissements Note de lecture : le ratio figurant à la dernière colonne exclut du dénominateur les GHT outre-mer et les GHT strictement psychiatriques, ainsi que, pour les seules activités d’angioplastie, le GHT Paris Psychiatrie et Neurosciences.
+<!-- /tableau -->
 
 En 2019, soit trois ans après l’adoption de la loi de modernisation de notre système de santé, l’Igas a établi une liste des activités de référence devant être présentes dans l’ensemble des GHT237. Parmi ces activités figurent l’obstétrique, la psychiatrie et les spécialités interventionnelles. Force est donc de constater que ce panier de soins minimal n’est aujourd’hui pas présent dans l’ensemble des GHT.
 
 [^234]: 234 Ces trois GHT sont situés en région Île-de-France. 235 L’angioplastie coronaire est indiquée prioritairement en cas de syndrome coronaire aigu ou au cours de l’infarctus aigu du myocarde (dans un délai idéal de trois heures après le début des symptômes) ou en cas d’échec de la thrombolyse (moyen médicamenteux pour déboucher l’artère). 236 Soit 18 GHT sans aucune offre en la matière et 27 GHT avec une offre partielle. 237 C. Dagorn, D. Giorgi, A. Meunier, Bilan d’étape des groupements hospitaliers de territoire, Igas, décembre 2019.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
@@ -3428,7 +3222,6 @@ De plus, d’ici à 2040, certains territoires seront confrontés à une forte h
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Poitou-Charentes et Picardie. À l’inverse, en Ile-de-France ainsi que dans les ex-régions Nord-Pas-de-Calais et Rhône-Alpes, territoires où la proportion des moins de 39 ans est d’ores et déjà la plus forte, la densité en médecins spécialistes progressera fortement, alors que l’augmentation de l’âge moyen des habitants sera faible. C’est donc dans les territoires les plus jeunes et les moins exposés à l’évolution des maladies chroniques que la démographie médicale en spécialistes va le plus progresser entre 2020 et 2040. Si la création des GHT ne peut résoudre à elle seule les problèmes de démographie médicale, laisser perdurer des groupements de taille réduite, non adossés à un centre hospitalier important, notamment en Lorraine, en Poitou-Charentes ou en Picardie, ne permettra pas de préparer activement le phénomène de transition épidémiologique243 que représentent les maladies chroniques. Ces GHT resteront exposés à des difficultés durables en termes de recrutement médical et de maintien des activités de proximité et de référence.
 
@@ -3439,7 +3232,6 @@ Alors que la loi pousse les GHT à mettre en œuvre une stratégie d’intégrat
 [^243]: 243 La transition épidémiologique est le passage, sous l’influence du développement socio-économique, d’une structure de mortalité à dominante infectieuse à une structure de mortalité à dominante chronique et dégénérative (l’une n’excluant pas l’autre, comme le montre l’épidémie de covid-19, qui touche particulièrement les patients atteints de maladies chroniques). 244 La nature des soins délivrés à l’hôpital revêt une grande variabilité en termes de complexité et de risques associés. À ce titre, les soins hospitaliers sont répartis en trois niveaux de complexité et/ou de risques croissants : les soins de proximité, de référence et de recours. La gradation des soins vise à assurer la bonne répartition de ces activités entre établissements hospitaliers en concentrant les activités les plus spécialisées sur un nombre restreint d’établissements, afin de garantir une meilleure sécurité de prise en charge par le biais de files actives de patients plus importantes.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
@@ -3455,7 +3247,6 @@ Sur le plan médicotechnique, rares sont les initiatives visant à rassembler de
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Dans la plupart des cas, les causes de cet attentisme sont externes aux GHT et ont à la fois une dimension juridique, financière, technique et statutaire. Le manque de ressources médicales constitue un facteur de blocage omniprésent.
 
@@ -3468,7 +3259,6 @@ Cette absence de personnalité morale se traduit en termes de gouvernance par un
 [^248]: 248 Par exemple, le GHT du Limousin doit actuellement consulter environ 90 instances pour faire évoluer sa convention constitutive ou son PMP. D’autres GHT de taille plus modeste sont également confrontés à la nécessité de consulter une cinquantaine d’instances pour agir sur leur projet médical ou sur une action stratégique.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
@@ -3490,7 +3280,6 @@ En termes d’orientations stratégiques, les GHT ont souvent tenté d’apporte
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Du fait de ces orientations, la création des GHT n’a pas conduit à une plus forte mutualisation des plateaux techniques les plus coûteux. Ainsi en 2014, l’hospitalisation publique comptait 3 338 salles d’interventions chirurgicales réparties au sein de 454 sites hospitaliers254. Entre 2014 et 2018, le nombre de salles a diminué de 0,7 % par an et le nombre de sites hospitaliers détenteur d’un bloc opératoire a diminué 1,2 % par an. Cependant, en incluant l’activité d’obstétrique, le nombre d’établissements publics disposant d’un bloc opératoire n’a pas varié ainsi que le nombre d’établissements publics disposant d’une unique salle d’intervention chirurgicale (26 établissements)255.
 
@@ -3505,7 +3294,6 @@ Si dans 59 % des GHT, l’établissement support voit son activité progresser p
 [^252]: 252 Ce mode de collaboration, qui consiste à projeter des médecins dans les établissements de santé éloignés des grands centres urbains afin d’y pratiquer des consultations médicales spécialisées régulières, est ancien et préexistait aux GHT. Au sein des PMP, la Cour a identifié 439 filières qui mentionnent la mise en œuvre d’au moins une consultation avancée, soit 28 % des filières cliniques. 253 Le partage de temps médical figure dans 302 filières cliniques ou médicotechniques (soit 11 % des filières) et dans 86 PMP. 254 Hors obstétrique, d’après les données de la Drees (Panorama des établissements de santé pour 2016 et 2020). 255 D’après les données Hospidiag SAE-Drees 2014 et 2018 (indicateur CI-E5 pour les CHR, CH et HP).
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
@@ -3529,7 +3317,6 @@ Compte tenu de la complexité de la gouvernance des GHT et des lourdeurs entraî
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Les directions communes, source d’efficience dans la gestion administrative, permettent en effet de mieux valoriser le rôle des GHT auprès des élus et de favoriser la prise de décisions intégratives, cohérentes et compatibles avec les objectifs de la réforme261. Cette voie doit être encouragée.
 
@@ -3542,7 +3329,6 @@ La mise en œuvre d’une direction commune devrait avoir pour vocation d’enco
 [^261]: 261 Ainsi, parmi les 25 GHT présentant les niveaux d’intégration les plus forts selon l’analyse menée par la Cour, figurent 13 GHT en direction commune (soit 52 %). A contrario, parmi les 25 GHT présentant les scores intégratifs les plus faibles, ne figurent que quatre GHT en direction commune (soit 16 %). 262 À titre d’illustration, le conseil de surveillance du CH de Vendôme s’est opposé en 2018 à la mise en place d’une direction commune avec le CH de Blois dans le cadre du GHT Loir-et-Cher. Jusqu’en 2018, le CH de Château-Thierry et de Soissons étaient en direction commune au sein du même GHT. Cette situation a été interrompue en 2018, à la suite d’une décision du conseil de surveillance du CH de Château-Thierry. 263 À titre d’illustration, la décision de fusion des quatre établissements MCO du GHT Bretagne Sud a été prise en juin 2016 pour une mise en œuvre effective au 1er janvier 2018.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
@@ -3560,7 +3346,6 @@ Certains GHT sont allés au-delà, en apportant une aide ciblée aux équipes ho
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Enfin, quelques GHT ont pu déployer une réponse territoriale plus
 
@@ -3573,7 +3358,6 @@ La mesure des résultats de la réforme des GHT n’a pas été réalisée de ma
 Cette absence d’une politique formalisée d’évaluation de la mise en œuvre et des réalisations des GHT leur porte aujourd’hui préjudice, puisqu’elle ne permet pas de déterminer leurs incidences sur l’offre publique de soins. Pour corriger ce manque, la mesure des effets des GHT pourrait aujourd’hui prendre la forme d’un avenant à leur convention
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
@@ -3597,7 +3381,6 @@ L’épidémie de covid-19 ne saurait masquer le phénomène de transition épid
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Les expériences internationales, notamment en Amérique du Nord, montrent l’intérêt d’un accompagnement volontariste du patient, qui nécessite non le recours à des plateaux techniques spécialisés en proximité, mais un fort niveau d’expertise médicale spécialisée (par exemple : cardiologues, endocrinologues, neurologues) au plus près des patients. Ainsi, dans le cadre du programme Medicare, a été développé aux États-Unis un modèle de soins conçu pour cibler les patients à haut risque en termes de maladies chroniques grâce à une coordination des soins ciblée, une éducation thérapeutique des patients et une gestion proactive de la maladie267.
 
@@ -3608,7 +3391,6 @@ Pour ce faire, la réforme des hôpitaux de proximité, engagée en 2019268, pou
 [^267]: 267 Pour ce faire, des centres de soins de quartier agissent comme des extensions des cabinets de médecins de soins primaires. L’objectif du centre de soins est de fournir un guichet unique pour les services de soins ainsi que les services sociaux (déplacement, repas) et la gestion des rendez-vous avec les hôpitaux spécialisés et partenaires. Chaque centre offre une gamme de services médicaux (soins primaires, santé mentale, gestion du diabète, des plaies, de l’hypertension artérielle) et des activités de prévention. 268 L’article 35 de la loi du 24 juillet 2019 autorise en effet le Gouvernement à prendre, par voie d’ordonnances dans les 18 mois, « toute mesure relevant du domaine de la loi visant à définir les modalités d'organisation, de fonctionnement et de gouvernance de ces établissements, notamment en ouvrant leur gouvernance aux acteurs du système de santé du territoire concerné ».
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES GROUPEMENTS HOSPITALIERS DE TERRITOIRE : UN BILAN EN DEMI-TEINTE, UNE RÉFORME À POURSUIVRE
 
@@ -3631,7 +3413,6 @@ La Cour formule ainsi les recommandations suivantes :
 \8. renforcer le suivi de la réforme au niveau tant national que régional et piloter de manière plus opérationnelle le suivi des actions des groupements via un avenant aux conventions constitutives, fixant objectifs et indicateurs de résultat (ministère chargé de la santé, ARS).
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre V
 
@@ -3644,7 +3425,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## une simplification nécessaire
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3662,7 +3442,6 @@ Pour remédier aux défauts de ces financements (I), la Cour propose leur remise
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### I - Un système de financement devenu illisible
 
@@ -3683,7 +3462,6 @@ La définition272 de cette dotation, peu précise, témoigne du caractère vaste
 [^271]: 271 Cf. chapitre II du présent rapport « Les dépenses d’assurance maladie entre 2010 et 2019 : des progrès dans la maîtrise globale des dépenses, des réformes à intensifier ». 272 Article L. 162-22-13 précité.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
@@ -3703,7 +3481,6 @@ Il regroupe essentiellement des crédits de l’assurance-maladie, constituant �
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Les cinq missions éligibles à des financements du Fir273
 
@@ -3728,7 +3505,6 @@ Source : applicatif « harmonisation et partage d’information » (Hapi) (monta
 [^273]: 273 Source : article L. 1435-8 du code de la santé publique
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
@@ -3750,7 +3526,6 @@ L’analyse détaillée des aides à la contractualisation montre par ailleurs q
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Une gestion des dotations devenue très complexe
 
@@ -3765,7 +3540,6 @@ La croissance du nombre de Mig nuit à la lisibilité des dispositifs de finance
 [^277]: 277 Arrêté du 18 juin 2019 fixant la liste des structures, des programmes, des actions, des actes et des produits financés au titre des missions d’intérêt général mentionnées aux articles D. 162-6 et D. 162-7 du code de la sécurité sociale ainsi que la liste des missions d’intérêt général financées au titre de la dotation mentionnée à l’article L. 162-23-8. 278 Dont 15 concernent le champ des soins de suite et de réadaptation (SSR). 279 Centre national de ressources de la douleur, centre national pour malades jeunes Alzheimer et apparenté, centre de référence sur les agents tératogènes et centre national de ressources et de résilience et centre national de soins palliatifs et de la fin de vie. 280 Année de première application du nouveau modèle de financement en SSR. 281 La Cour a eu l’occasion de rappeler la complexité du modèle de T2A. Cf. Cour des comptes, L’avenir de l’assurance-maladie, rapport public thématique, novembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
@@ -3783,7 +3557,6 @@ Les autres financements Mig non modélisés sont calculés le plus souvent sur d
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Enfin, en l’absence de modalités de calcul établies sur des bases incontestables, les montants des dotations peuvent parfois être ajustés pour répondre aux besoins financiers d’établissements ou à des sollicitations locales.
 
@@ -3806,7 +3579,6 @@ Les Migac et le Fir bénéficient essentiellement aux établissements de santé,
 [^288]: 288 5 en 2016, 9 en 2017, 6 en 2018, 5 en 2019. 289 La majorité des données chiffrées citées dans le présent chapitre sont issues de l’exploitation par la Cour de la base Hapi.
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
@@ -3818,10 +3590,8 @@ Source : applicatif « harmonisation et partage d’information » (Hapi) / Cour
 
 Au sein du Fir, les associations représentent en 2019 près de 29 % des attributions du fonds contre 20 % en 2014. Les financements attribués à des établissements médico-sociaux ou directement à des professionnels libéraux sont marginaux.
 
-###### Tableau n° 18 : bénéficiaires des crédits du Fir
-
 <!-- tableau id=p207-t496 pages=207 -->
-Tableau n° 18 : bénéficiaires des crédits du Fir
+- **Titre** : Tableau n° 18 : bénéficiaires des crédits du Fir
 
 | Type de bénéficiaire | 2014 | % 2014 | 2019 | % 2018 |
 | --- | --- | --- | --- | --- |
@@ -3829,15 +3599,14 @@ Tableau n° 18 : bénéficiaires des crédits du Fir
 | › Associations et autres | 676 991 782 € | 20,22 % | 1 032 424 657 € | 28,62 % |
 | ›› Établissements sociaux et médicaux sociaux |  | 0 % | 28 701 324 € | 0,80 % |
 | › Professionnels de santé | 472 271 € | 0,01 % | 4 653 619 € | 0,13 % |
-<!-- /tableau -->
 
-Source : applicatif « harmonisation et partage d’information » (Hapi) / Cour des comptes
+- **Source** : applicatif « harmonisation et partage d’information » (Hapi) / Cour des comptes
+<!-- /tableau -->
 
 Des disparités importantes sont enfin observables selon les territoires tant pour les crédits récurrents que pour les crédits non reconductibles d’une année sur l’autre.
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Carte n° 1 : montant par habitant 2014-2019 des dotations régionales Migac et Fir, hors crédits non reconductibles (en €)
 
@@ -3848,7 +3617,6 @@ Ainsi, la dotation Migac/Fir par habitant hors crédits non reconductibles sur l
 Ces disparités sont encore plus notables s’agissant des crédits non reconductibles qui bénéficient largement à la Corse et à l’outre-mer.
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
@@ -3868,7 +3636,6 @@ Lorsque la situation financière d’un établissement ne laisse pas d’autre c
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Si de nombreux critères sont pris en compte pour sélectionner les établissements soutenus (soldes intermédiaires de gestion, indicateurs financiers, plans prévisionnels de trésorerie, etc.), le montant des aides versées n’est pas normé et se fait sans lien direct avec le Comité pour la performance et la modernisation de l’offre de soins (Copermo), dont le rôle est pourtant souvent cité dans les plans de retour à l’équilibre.
 
@@ -3883,7 +3650,6 @@ Depuis 2015, le Fir s’est doté d’un dispositif de péréquation, visant à 
 Selon le rapport d’activité du Fir, la péréquation s’applique à 60 % du total des crédits. En 2019, elle a porté sur un montant de 1,6 Md€ (soit moins de 50 %), sachant qu’elle n’est pas appliquée aux dotations de la Corse et des régions ultramarines du fait de la prépondérance du critère populationnel mais également pour des raisons de spécificités territoriales, réelles mais non explicitées. En outre, la péréquation est encadrée, de façon à ce que l’évolution de la dotation d’une région ne puisse conduire, d’une année sur l’autre, à une baisse supérieure à 1 %. Ses effets ne peuvent donc être que très modestes (quelques centaines de milliers d’euros en général). Ils ne font d’ailleurs l’objet d’aucun chiffrage national et n’ont donc à ce jour pas permis de limiter les disparités historiques dans la répartition des dotations.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
@@ -3909,7 +3675,6 @@ Il paraîtrait plus justifié de réserver l’utilisation de la dotation Migac 
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Outre une extension des marges de manœuvre des ARS, cette meilleure articulation avec le niveau régional aurait pour effet de simplifier drastiquement l’allocation des ressources au niveau national.
 
@@ -3924,16 +3689,13 @@ Ces montants témoignent de la volonté des agences régionales de santé de ré
 [^294]: 294 Addictologie, génétique. 295 Il s’agit des crédits relatifs au financement de Paerpa (18,6 M€ liquidés en 2018), de la sécurisation des prêts structurés des établissements de santé et de la télémédecine (9,3 M€).
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
 213
 
-###### Tableau n° 19 : part des crédits du Fir utilisés pour la prévention et le médico-social par fongibilité en 2018
-
 <!-- tableau id=p213-t210 pages=213 -->
-Tableau n° 19 : part des crédits du Fir utilisés pour la prévention et le médico-social par fongibilité en 2018
+- **Titre** : Tableau n° 19 : part des crédits du Fir utilisés pour la prévention et le médico-social par fongibilité en 2018
 
 |  |  |  |
 | --- | --- | --- |
@@ -3954,9 +3716,9 @@ Tableau n° 19 : part des crédits du Fir utilisés pour la prévention et le m�
 | ››› Corse | - | 0,0 % |
 | ››› Hauts-de-France | - | 0,0 % |
 | ›› Guyane | - | 0,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – rapport d’activité du Fir 2018 – Note de lecture : en 2018, en région Ile-de-France, 9,8 % des crédits du Fir péréqué ont été redéployés vers la prévention et le médico-social
+- **Source** : Cour des comptes – rapport d’activité du Fir 2018 – Note de lecture : en 2018, en région Ile-de-France, 9,8 % des crédits du Fir péréqué ont été redéployés vers la prévention et le médico-social
+<!-- /tableau -->
 
 #### Renforcer le contrôle de l’utilisation des dotations Migac et Fir
 
@@ -3968,7 +3730,6 @@ Pour accompagner certains de leurs projets d’investissement, les établissemen
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Or, le suivi par les ARS des investissements réalisés par les établissements de santé est très insuffisant. Celles-ci reconnaissent d’ailleurs que certaines aides peuvent financer des opérations dont le dimensionnement a été réduit sans que l’aide ait été ajustée au montant actualisé, ou des équipements totalement amortis, voire des immobilisations vendues ou encore des investissements finalement non encore réalisés. Très souvent, les pièces justificatives se limitent à un simple arrêté de notification fixant le montant de la dotation ou un courrier signé du ministre, sans état des immobilisations ni contrats d’emprunts297.
 
@@ -3987,7 +3748,6 @@ Par ailleurs, les décisions d’attribution appellent un contrôle renforcé de
 [^297]: 297 À titre d’exemple, l’ARS de Bourgogne-Franche a communiqué un courrier du ministre chargé de la santé de novembre 2006 pour seule justification de l’allocation de 4,9 M€ par an au CHU de Besançon depuis 2010. 298 Certains échanges contradictoires avec les ARS ont cependant dû être interrompus par la crise sanitaire liée à l’épidémie de covid-19.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
@@ -4013,7 +3773,6 @@ Ces constats tendent à confirmer la persistance de certaines pratiques pouvant 
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Améliorer la transparence des financements
 
@@ -4032,7 +3791,6 @@ L’exploitation effective des informations et des données disponibles est donc
 [^301]: 301 Pilotage des rapports d’activité des missions d’intérêt général.
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES FINANCEMENTS PAR DOTATION AUX ÉTABLISSEMENTS DE SANTÉ (MIGAC ET FIR) : UNE SIMPLIFICATION NÉCESSAIRE
 
@@ -4052,7 +3810,6 @@ La Cour note également que, depuis 2012, il n’existe plus de rapport spécifi
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4069,7 +3826,6 @@ La Cour formule ainsi les recommandations suivantes au ministre chargé de la s�
 \12. s’assurer de la bonne affectation des crédits Migac destinés aux activités de soins et de leur visibilité pour les équipes médicales et soignantes concernées.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre VI
 
@@ -4080,7 +3836,6 @@ La Cour formule ainsi les recommandations suivantes au ministre chargé de la s�
 ## à accentuer
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4096,7 +3851,6 @@ Malgré un léger ralentissement de la dépense, sa croissance reste nettement s
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Avertissement : l’impact de la pandémie de covid-19
 
@@ -4115,7 +3869,6 @@ Pour être remboursé en ville, le dispositif doit être inscrit sur la liste de
 [^305]: 305 Ne sont ainsi pas spécifiquement abordées les problématiques liées aux respirateurs ou aux masques chirurgicaux. Ces derniers doivent, d’ailleurs, être distingués des masques « FFP » (« filtering facepiece » ou « pièce faciale filtrante »), qui ne constituent pas des dispositifs médicaux, mais des équipements de protection individuelle (EPI). À ce titre, ils relèvent du règlement (UE) 2016/425 du Parlement européen et du Conseil du 9 mars 2016 et leur vente et usage sont soumis, comme pour les dispositifs médicaux, à l’examen de leur conformité aux exigences essentielles de santé et de sécurité par un organisme national. 306 Sauf si son coût d’usage est pris en compte dans le tarif rémunérant l’acte du médecin utilisant le dispositif médical (gants, stéthoscopes, masques, etc.).
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4133,7 +3886,6 @@ Dans les établissements de santé, les dispositifs médicaux, y compris les éq
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Les établissements sociaux et médico-sociaux jouissent de la même liberté de négociation. Pour les établissements d’hébergement pour personnes âgées dépendantes (Ehpad), un arrêté fixe la liste des dispositifs pris en charge dans le cadre de leurs tarifs journaliers de soins311. La Cour a estimé que la dépense de dispositifs médicaux par les Ehpad était de l’ordre de 0,25 Md€ en 2018.
 
@@ -4148,7 +3900,6 @@ Note : indice 100 en 2011. Source : Cour des comptes, Drees, Atih, infocentre DG
 [^310]: 310 L’incertitude tient au manque de données comptables sur les dépenses des cliniques. 311 Petit matériel et fournitures médicales (abaisse-langue, gant stérile, nutriment pour supplémentation orale, etc.) et matériel médical amortissable (électrocardiographe, déambulateur, lit médical, coussin d’aide à la prévention d’escarres, etc.). 312 Évolution de l’objectif national des dépenses d’assurance-maladie (Ondam).
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4170,7 +3921,6 @@ La hausse de la prévalence de certaines pathologies et l’amélioration de leu
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Le virage ambulatoire, qui conduit à réaliser en ville des actes traditionnellement hospitaliers, sert souvent à expliquer la dynamique de la dépense de dispositifs médicaux en ville318, qui, entre 2010 et 2018, a progressé plus vite qu’à l’hôpital319. Toutefois, d’autres facteurs, comme les maladies chroniques déjà évoquées (diabète, apnée du sommeil notamment), contribuent à cette croissance, sans lien direct avec un transfert de prise en charge de l’hôpital vers la ville320. Faute d’études, il est difficile d’évaluer avec certitude l’impact du virage ambulatoire.
 
@@ -4179,7 +3929,6 @@ Le progrès technique peut stimuler, quant à lui, la dépense en permettant la 
 [^318]: 318 Lits médicalisés, perfusions, incontinence urinaire, pansements, etc. 319 5,3 % en moyenne, contre une progression des dépenses de dispositifs utilisés à l’hôpital public et pris en charge dans les tarifs des prestations d’hospitalisation de 3,5 % et une progression sur la même période des remboursements sur la liste « en sus » de 3,9 % quel que soit le type d’établissement (privé ou public). 320 De même, la chirurgie ambulatoire ne s’accompagne pas systématiquement d’un surplus de dépenses en ville. Cf. Cour des comptes, « Le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital », in Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr. 321 Dépenses de dispositifs médicaux pour les diabétiques de type 1 : 4 300 euros pour la prise en charge par une pompe à insuline contre 900 euros pour les multi-injections. Source : Cnam, Améliorer la qualité du système de santé et maîtriser les dépenses Propositions de l’Assurance Maladie pour 2020 (« rapport charges et produits »), 2019. 322 Le cycle d’innovation des dispositifs médicaux est plus court et incrémental que celui de l’industrie pharmaceutique : malgré des dépenses de recherche et développement plus faibles, le nombre de brevets est comparable ; la recherche fondamentale y est moins importante.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4195,7 +3944,6 @@ Le secteur se distingue par ses canaux de distribution multiples. Les dispositif
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### II - Une régulation accrue mais toujours insuffisamment efficace
 
@@ -4210,7 +3958,6 @@ Doté d’outils juridiques progressivement renforcés, le comité est handicap�
 [^327]: 327 En définissant notamment leurs conditions de prescription et de prise en charge. 328 Définis par l’article L. 165-2 du code de la sécurité sociale. 329 Par voie de lettres d’orientations ministérielles.
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4230,7 +3977,6 @@ Pour fixer le tarif, le CEPS prend en compte l’avis de la CNEDiMTS relatif à 
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’avis de la CNEDiMTS doit comporter également des données de la population cible pour l’usage du dispositif, qui, associées le cas échéant aux prévisions de l’industriel sur les volumes des ventes, permettraient au comité d’évaluer l’impact financier de la prise en charge du dispositif. Selon le CEPS, cette population cible n’est toutefois pas toujours estimée par la CNEDiMTS, ou l’est parfois de manière rétroactive ou trop large (apnée du sommeil, escarres).
 
@@ -4241,7 +3987,6 @@ Enfin, des évaluations médico-économique peuvent être réalisées par la com
 [^335]: 335 Ainsi, des solutions ophtalmiques ont pu conserver des tarifs différents, selon qu’elles comportent ou non des conservateurs et tensioactifs, alors même que leur service rendu est identique. 336 Le prochain accord-cadre devrait par ailleurs, dans le prolongement des engagements pris dans le cadre du CSIS, prévoir des mécanismes de valorisation des investissements réalisés sur le territoire de l’Union européenne. 337 En l’absence d’une instance européenne de coordination qui faciliterait l’échange de ces informations, comme cela commence à se pratiquer dans le domaine des médicaments. 338 Amélioration du service attendu de majeur à modéré et impact significatif sur les dépenses d’assurance maladie.
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4259,7 +4004,6 @@ Les mêmes difficultés concernent la « charte (…) de la promotion des dispos
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 En incluant le délai d’évaluation de la HAS, les délais d’instruction dépassaient 700 jours en 2016, loin des 180 jours prévus par les textes réglementaires342. À partir de 2017, ces délais ont été en nette réduction : ils atteignaient 190 jours en 2018, dont 94 jours s’agissant de la partie relevant du comité pour une cible de 80 jours 343.
 
@@ -4274,7 +4018,6 @@ Les pouvoirs publics n’ont pas su parvenir à une gestion suffisamment dynamiq
 [^342]: 342 Article R. 163-9 du code de la sécurité sociale. 343 Hors HAS. Mais il faut distinguer la phase de négociation, qui relève effectivement du seul comité et s’est établie en moyenne à 54 jours en 2019, et la phase de rédaction des arrêtés et de signature des décisions par les directions ministérielles qui s’établit à 45 jours, pour une cible de 10 jours. 344 A également été développé un formulaire unique de déclarations des ventes dans le cadre du calcul des remises conventionnelles et de plusieurs formulaires de requêtes auprès des fabricants et distributeurs qui aurait, selon le CEPS, considérablement simplifié les échanges avec les acteurs du secteur.
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4292,7 +4035,6 @@ Par ailleurs, les descriptions des lignes génériques sont censées faire l’o
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Cour à recommander dès 2014 la mise en œuvre d’une procédure allégée. Enfin, des révisions uniquement tarifaires peuvent être négociées par le CEPS sans que le ministère chargé de la santé et des affaires sociales ne révise concomitamment les conditions de prise en charge, ce qui limite l’impact des modifications tarifaires et complique la relation avec les fabricants et distributeurs349.
 
@@ -4307,7 +4049,6 @@ Contrairement aux prescripteurs en ville, les établissements de santé peuvent 
 [^349]: 349 Pour plusieurs descriptions génériques (auto-traitement du diabète, nutrition entérale et parentérale). 350 Les établissements conservent par ailleurs 50 % de la différence éventuelle entre le prix d’achat du dispositif et son tarif de responsabilité (si ce dernier est supérieur). 351 Fixées par une simple « notice d’information » datant de 2011. 352 Le prix doit dépasser 30 % du montant du forfait du ou des GHS concernés. 353 Le dispositif médical doit être prescrit dans au moins 20 % des cas en dehors des groupes homogènes de malades concernés. Ce critère, comme celui du prix, a été défini par le Conseil de l’hospitalisation (recommandation n° 2011-31 en date du 14 décembre 2011). Ni l’un ni l’autre n’ont fait l’objet d’actualisation. 354 Loi n° 2011-2012 du 29 décembre 2011 relative au renforcement de la sécurité sanitaire du médicament et des produits de santé. 355 Efficacité clinique ; efficience au regard des alternatives thérapeutiques ; présence de spécifications techniques particulières (article L. 165-11, code de la sécurité sociale).
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4325,7 +4066,6 @@ Une gestion plus active de la liste « en sus », comme le préconisait déjà l
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Une régulation financière à relancer et à réorienter
 
@@ -4333,10 +4073,8 @@ Les cibles d’économies annuelles définies pour les dispositifs médicaux rem
 
 Les économies réalisées ont davantage porté sur la maîtrise des prix que des volumes, même si le comité éprouve depuis 2019 des difficultés croissantes à atteindre les cibles relatives aux dispositifs prescrits en ville361. Les résultats des actions de l’assurance maladie sont restés pour leur part, depuis 2018, très en deçà des objectifs.
 
-###### Tableau n° 20 : objectifs annuels d’économies et économies annuelles réalisées sur les dispositifs médicaux (2015-2019)
-
 <!-- tableau id=p236-t347 pages=236 -->
-Tableau n° 20 : objectifs annuels d’économies et économies annuelles réalisées sur les dispositifs médicaux (2015-2019)
+- **Titre** : Tableau n° 20 : objectifs annuels d’économies et économies annuelles réalisées sur les dispositifs médicaux (2015-2019)
 
 | M€ | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -4347,16 +4085,15 @@ Tableau n° 20 : objectifs annuels d’économies et économies annuelles réali
 | Total des objectifs | 50 | 70 | 130 | 180 | 275 |
 | Économies réalisées | 47 | 46 | 202 | 140 | 194 |
 | Taux d’atteinte | 94 % | 66 % | 155 % | 78 % | 71 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de la direction de la sécurité sociale et du CEPS
+- **Source** : Cour des comptes d’après données de la direction de la sécurité sociale et du CEPS
+<!-- /tableau -->
 
 Depuis 2018, les baisses tarifaires (graphique ci-après) ont porté sur les dépenses les plus dynamiques, soit les traitements à domicile et dispositifs médicaux implantables364. Outre les baisses de prix365, le CEPS a accentué l’intensité de sa régulation en recourant, de manière croissante depuis 2015, aux remises conventionnelles, dont l’application conduit, pour l’assurance maladie, à des prix implicites des dispositifs médicaux
 
 [^361]: 361 En revanche, le CEPS a depuis 2018 systématiquement dépassé ses objectifs de baisses tarifaires sur les dispositifs médicaux de la liste « en sus ». 362 À partir de 2018, les économies présentées sont nettes de remises. 363 Les économies liées à la « maîtrise médicalisée » correspondent aux actions de la Cnam visant à limiter la progression des volumes des dispositifs médicaux prescrits ; elles sont évaluées par la différence entre l’évolution effective des volumes et leur évolution « tendancielle ». 364 Les dépenses liées aux orthèses et aux prothèses (soit 21 % de la dépense de dispositifs médicaux en ville) n’ont quasiment pas fait l’objet de baisses tarifaires. 365 Qui s’appliquent aux tarifs de responsabilité qui constituent la base du remboursement par l’assurance maladie obligatoire.
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4372,7 +4109,6 @@ Note : Ce graphique compare la participation des principales catégories de disp
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Les remises conventionnelles sur les dispositifs médicaux
 
@@ -4385,7 +4121,6 @@ Note de lecture : Pour 2017, les actions de la Cnam ont porté sur des dispositi
 [^368]: 368 En particulier les clauses « prix-volume » qui déclenchent, au-delà d’un seuil de chiffre d’affaires, une remise proportionnelle, les clauses de capping qui déclenchent, au-delà d’une population cible, un quasi-remboursement du produit, et les remises proportionnelles dès « la première unité ».
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4409,7 +4144,6 @@ La méthode actuelle pour organiser les baisses de prix repose sur l’annonce a
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Cette méthode, peu propice à la prévisibilité du chiffre d’affaires pour les fabricants et prestataires de dispositifs médicaux, a conduit par deux fois, en 2016 et 2018, à la rupture des discussions avec les représentants des prestataires de dispositifs médicaux à domicile371. La dernière « crise des prestataires »372 a contribué en 2019 à la non-atteinte des objectifs d’économies relatifs aux soins de ville.
 
@@ -4424,7 +4158,6 @@ La « clause de sauvegarde » annuelle introduite par la loi de financement de l
 [^371]: 371 Ces ruptures sont intervenues à la suite de deux projets de baisses tarifaires dans les domaines du maintien à domicile et de divers traitements (incontinence, perfusions), qui auraient entraîné, d’après les représentants des prestataires, des dégradations excessives de leurs marges, qui n’ont pu être objectivées. 372 Celle-ci s’est déroulée dans un contexte particulièrement tendu : les prestataires souhaitaient une évolution de leur statut, qui leur a été refusée. L’Igas a fait diverses propositions de pistes d’évolution dans un rapport rendu public à l’été 2020. 373 Deux décisions en 2015, neuf en 2019. 374 Notamment : sièges coquilles de série, tire-laits et traitements de l’incontinence. 375 Comme en 2018 pour des bio-prothèses valvulaires en nom de marque représentant une dépense de 230 M€.
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4442,7 +4175,6 @@ Une mise en œuvre ordonnée de la trajectoire pluriannuelle par le CEPS et l’
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Vers une meilleure prise en compte de l’efficience et de la pertinence dans le mécanisme de tarification
 
@@ -4455,7 +4187,6 @@ Un deuxième type de contrats, conclu dans une perspective de meilleure pertinen
 [^382]: 382 +3 % pour les perfusions en 2018, +1 % pour la pression positive continue en 2019. 383 Ou des remises conventionnelles en cas amélioration effective du service rendu par le dispositif. 384 Cnam, Améliorer la qualité du système de santé et maîtriser les dépenses : les propositions de l’Assurance Maladie pour 2020, 2019.
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4473,7 +4204,6 @@ Les traitements de l’apnée de sommeil par pression positive continue386 conna
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Une « gestion du risque » à mieux cibler vers les prescriptions atypiques
 
@@ -4490,7 +4220,6 @@ En outre, le développement de la prescription dématérialisée, encore en 2020
 [^388]: 388 Début 2020, les dispositifs médicaux étaient le quatrième motif de consultation de cette application (3 751 consultations sur les 90 derniers jours). 389 À titre d’exemple, la Cour a évalué que 19 % des prescriptions nationales d’oxygénothérapie à court terme et qu’un quart des prescriptions nationale de perfusions à domicile étaient concentrées dans deux régions (Provence-Alpes-Côte d’Azur et Corse) qui ne représentent que 8 % de la population. 390 La mise sous accord préalable de sièges-coquilles de série avait réduit cette dépense de 30 M€ en 2018, mais a été annulée par le Conseil d’État dès 2019 pour erreur manifeste d’appréciation dans le choix du critère de pertinence retenu (grille « AGGIR »).
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4510,7 +4239,6 @@ Enfin, si la détection de fraudes nécessite des enquêtes approfondies, il app
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4529,7 +4257,6 @@ La Cour formule ainsi les recommandations suivantes :
 \15. élaborer une stratégie pluriannuelle de structuration et de professionnalisation des achats de dispositifs médicaux assortie d’outils méthodologiques à destination des établissements de santé leur permettant d’obtenir des réductions de prix lors des négociations (ministère chargé de la santé) ;
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE À ACCENTUER
 
@@ -4538,14 +4265,12 @@ LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE
 \16. mobiliser l’ensemble des outils de gestion du risque, en les associant à des objectifs rehaussés d’économies dans les dépenses de dispositifs médicaux en ville et à l’hôpital (Cnam).
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Troisième partie
 
 ## Mieux cibler certaines prestations de solidarité
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre VII
 
@@ -4556,7 +4281,6 @@ LA RÉGULATION DES DÉPENSES DE DISPOSITIFS MÉDICAUX : DES ACTIONS DE MAÎTRISE
 ## devenue incertaine
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -4572,7 +4296,6 @@ Existant en France comme dans d’autres pays, les minima de pension des régime
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### I - Minima de pension et minimum vieillesse, une articulation à améliorer
 
@@ -4589,16 +4312,13 @@ Selon l’OCDE395, la pension, forfaitaire ou minimum selon les pays étudiés, 
 [^394]: 394 Allemagne, Belgique, Canada, Espagne, États-Unis, Italie, Japon, Pays-Bas, Suède, Royaume-Uni. Secrétariat général du Cor, Les minima de pension et de vieillesse à l’étranger, document n° 7, réunion du Cor du 24 mai 2018. 395 OCDE, Pensions at a Glance, édition 2019.
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES MINIMA DE PENSION DE RETRAITE : UN SYSTÈME COMPLEXE À LA LOGIQUE DEVENUE INCERTAINE
 
 255
 
-###### Tableau n° 21 : montant des minima de pension et de vieillesse en pourcentage du salaire brut moyen en 2018
-
 <!-- tableau id=p255-t210 pages=255 -->
-Tableau n° 21 : montant des minima de pension et de vieillesse en pourcentage du salaire brut moyen en 2018
+- **Titre** : Tableau n° 21 : montant des minima de pension et de vieillesse en pourcentage du salaire brut moyen en 2018
 
 |  | Pension forfaitaire universelle servie entière | Minimum de pension propre au système de retraite servi entier | Minimum vieillesse |
 | --- | --- | --- | --- |
@@ -4613,9 +4333,9 @@ Tableau n° 21 : montant des minima de pension et de vieillesse en pourcentage d
 | ››› Pays-Bas | 29 % | s.o. | s.o. |
 | ››› Suède | 21 % | s.o. | s.o. |
 | ››› Royaume-Uni | 17 % | s.o. | 22 % |
-<!-- /tableau -->
 
-Source : OCDE, Pensions at a Glance, édition 2019. s.o. = sans objet.
+- **Source** : OCDE, Pensions at a Glance, édition 2019. s.o. = sans objet.
+<!-- /tableau -->
 
 ###### L’exemple de la pension garantie en Suède
 
@@ -4629,7 +4349,6 @@ Comme la majorité des pays, la France a fait le choix d’un système à deux v
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Le minimum vieillesse
 
@@ -4646,7 +4365,6 @@ Les principaux dispositifs de minima de pension, en nombre de bénéficiaires et
 Pour bénéficier des minima de pension, il faut remplir les conditions d’une pension à taux plein. En outre, pour le Mico et la PMR, il faut avoir liquidé l’ensemble de ses droits à la retraite (subsidiarité) et le total de pensions tous régimes doit être inférieur à un certain montant (écrêtement).
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES MINIMA DE PENSION DE RETRAITE : UN SYSTÈME COMPLEXE À LA LOGIQUE DEVENUE INCERTAINE
 
@@ -4670,7 +4388,6 @@ Initialement, la logique poursuivie par le Mico, principal dispositif de minima 
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Des majorations de droits substantielles pour leurs bénéficiaires
 
@@ -4689,7 +4406,6 @@ Selon la Drees401, pour les personnes qui ont liquidé pour la première fois de
 [^399]: 399 Toutefois, contrairement au Mico et à la PMR, le Miga n’est pas complété par la pension d’un régime complémentaire. 400 Les données de pensions tous régimes sont issues du dernier échantillon inter-régimes de retraités (EIR) portant sur 2016. L’EIR est constitué tous les quatre ans par la Drees. 401 Les retraités et les retraites, fiche 09, Drees, édition 2019.
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES MINIMA DE PENSION DE RETRAITE : UN SYSTÈME COMPLEXE À LA LOGIQUE DEVENUE INCERTAINE
 
@@ -4709,7 +4425,6 @@ Pour certains travailleurs à faibles revenus d’activité, les minima de pensi
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Lorsque la pension de base portée au Mico, augmentée de la retraite complémentaire, reste inférieure au minimum vieillesse et que les autres revenus du ménage sont faibles, l’Aspa peut en conséquence être versée en complément. Ainsi, en 2016, 9,0 % des retraités bénéficiaires d’un minimum de pension dans leur régime principal402 percevaient également l’Aspa (dont 5,7 % parmi les femmes et 19,8 % parmi les hommes).
 
@@ -4728,7 +4443,6 @@ L’évolution du niveau des minima de pension, moins favorable que celle du min
 [^402]: 402 Régime dans lequel la personne a validé le plus de trimestres.
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES MINIMA DE PENSION DE RETRAITE : UN SYSTÈME COMPLEXE À LA LOGIQUE DEVENUE INCERTAINE
 
@@ -4744,7 +4458,6 @@ Les « coups de pouce » donnés au Mico majoré403 de 2004 à 2008 ont permis d
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Ce n’est cependant plus le cas pour les générations qui partent actuellement à la retraite405. Ainsi, la pension totale nette d’un retraité né en 1956 et assujetti au taux réduit de CSG est de 81,4 % du Smic net après une carrière complète et à temps plein au Smic.
 
@@ -4763,7 +4476,6 @@ L’orientation retenue par le projet de loi instituant un système universel de
 [^405]: 405 Cf. le rapport annuel du Cor de juin 2019.
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES MINIMA DE PENSION DE RETRAITE : UN SYSTÈME COMPLEXE À LA LOGIQUE DEVENUE INCERTAINE
 
@@ -4795,12 +4507,9 @@ Pour les non-salariés agricoles ayant été chefs d’exploitation pendant au m
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 22 : Principales différences entre le Mico et le Miga
 
 <!-- tableau id=p264-t198 pages=264 -->
-Tableau n° 22 : Principales différences entre le Mico et le Miga
+- **Titre** : Tableau n° 22 : Principales différences entre le Mico et le Miga
 
 |  | Mico | Miga |
 | --- | --- | --- |
@@ -4810,9 +4519,9 @@ Tableau n° 22 : Principales différences entre le Mico et le Miga
 | ››› Barème | Montant strictement proportionnel à la durée validée (et à la durée cotisée pour la majoration) et maximum pour une durée correspondant à celle requise pour le taux plein | Montant croissant avec la durée validée (hors certaines majorations) à un rythme différent selon la durée (moins de 15 ans, entre 15 et 30 ans, entre 30 et 40 ans) et maximum pour 40 ans |
 | ››› Plafond de pension totale | 1 191,56 € par mois | Prévu par la loi du 9 novembre 2010 mais non mise en œuvre |
 | ›› En cas de décès du bénéficiaire | Non pris en compte dans la réversion du conjoint | Pris en compte dans la réversion du conjoint |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 2 - Des écarts de règles qui soulèvent des questions d’équité
 
@@ -4821,7 +4530,6 @@ Les conditions de subsidiarité et d’écrêtement, qui n’auraient plus à s�
 [^407]: 407 Sauf dans le cadre de conventions bilatérales qui les prévoient. Actuellement, la condition d’écrêtement pour le Mico et la PMR s’applique différemment en cas de pensions servies par des régimes étrangers ; elle ne s’applique pas à ces pensions dans le cadre de la coordination européenne ou de conventions bilatérales et, lorsqu’elle s’applique, l’information exhaustive manque souvent.
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES MINIMA DE PENSION DE RETRAITE : UN SYSTÈME COMPLEXE À LA LOGIQUE DEVENUE INCERTAINE
 
@@ -4845,7 +4553,6 @@ Un retraité né en 1958, ayant cotisé au régime général (50 trimestres) et 
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Enfin, ces trois minima de pension dépendent de la durée d’assurance selon des modalités différentes qui présentent des effets de seuil. Pour le Miga, un barème linéaire en référence à la durée requise pour le taux plein, comme pour le Mico et la PMR, serait plus lisible et éviterait un effet de seuil à 15 années de service. Dans le cas du Mico, la distinction entre durée validée et durée cotisée complexifie le barème ; par ailleurs, le seuil de 120 trimestres cotisés, qui représente environ les trois quarts409 d’une carrière complète cotisée, crée un effet de seuil qui pourrait être lissé à coût inchangé par un barème progressif.
 
@@ -4866,7 +4573,6 @@ L’articulation des minima avec la réversion diffère également selon les dis
 [^409]: 409 Cette part se réduit progressivement au fil des générations compte tenu de l’allongement de la durée requise pour le taux plein.
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES MINIMA DE PENSION DE RETRAITE : UN SYSTÈME COMPLEXE À LA LOGIQUE DEVENUE INCERTAINE
 
@@ -4888,14 +4594,11 @@ Parmi les pensions liquidées en 2017, 37,0 % étaient potentiellement éligible
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Tableau n° 23 : attribution et versement du Mico, à la fin de l’année
 
-###### 2018, pour les pensions liquidées au régime général en 2017 (en %)
-
 <!-- tableau id=p268-t210 pages=268 -->
-2018, pour les pensions liquidées au régime général en 2017 (en %)
+- **Titre** : 2018, pour les pensions liquidées au régime général en 2017 (en %)
 
 |  |  |
 | --- | --- |
@@ -4908,9 +4611,9 @@ Parmi les pensions liquidées en 2017, 37,0 % étaient potentiellement éligible
 | Avances servies sur Mico | 2,8 |
 | Mico non calculé et non servi | 8,1 |
 | Ensemble | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la Cnav
+- **Source** : Cour des comptes d’après les données de la Cnav
+<!-- /tableau -->
 
 Comme l’a relevé  la Cour dans le cadre de la certification des comptes de la branche vieillesse du régime général412, près d’un demi-million de majorations de pension au titre du Mico était en attente de calcul à fin 2019413 dans la branche vieillesse du régime général. Le même phénomène se produit à la MSA salariés, probablement de moindre ampleur, même s’il n’existe aucun suivi du stock des dossiers en attente. Sans informations nouvelles, ni la Cnav, ni la MSA salariés ne reviennent sur ces dossiers, susceptibles de rester de nombreuses années en attente, d’autant que les conventions d’objectifs et de gestion avec l’État ne comprennent pas d’objectifs relatifs au versement du montant définitif du Mico.
 
@@ -4923,7 +4626,6 @@ Les minima de pensions ne font pas l’objet d’une demande de la part des assu
 [^412]: 412 Une instance de pilotage visant à mobiliser l’ensemble des régimes pour fiabiliser l’EIRR a été mise en place sous l’égide de la direction de la sécurité sociale, à la suite des préconisations de la Cour. 413 Il s’agit des pensions pour lesquelles toute l’information n’est pas disponible pour calculer le Mico.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LES MINIMA DE PENSION DE RETRAITE : UN SYSTÈME COMPLEXE À LA LOGIQUE DEVENUE INCERTAINE
 
@@ -4939,7 +4641,6 @@ Il est donc indispensable que les régimes de retraite développent l’informat
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4960,7 +4661,6 @@ Dans le prolongement des réformes antérieures, la Cour formule les recommandat
 \20.  améliorer l’information sur les dispositifs de minima en renforçant la communication pour les assurés ne liquidant pas leur pension à taux plein (ministère chargé des retraites, ministère chargé des comptes publics, Cnav, CCMSA, Caisse des dépôts et consignations).
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre VIII
 
@@ -4971,7 +4671,6 @@ Dans le prolongement des réformes antérieures, la Cour formule les recommandat
 ## à améliorer
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4987,7 +4686,6 @@ Les dépenses d’action sociale de la branche famille ont fortement augmenté e
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### L’action sociale, un cadre de gestion spécifique et méconnu
 
@@ -5004,7 +4702,6 @@ Les moyens de l’action sociale ont été fortement sollicités à partir de 20
 [^417]: 417 Les Caf versent également des aides au logement, le revenu de solidarité active, la prime d’activité, l’allocation adulte handicapé, etc. 418 L’article L. 223-1 du code de la sécurité sociale (CSS) prévoit que la Cnaf a pour rôle « de gérer un fonds d’action sanitaire et sociale dans le cadre d’un programme fixé par arrêté du ministre des affaires sociales, après avis de son conseil d’administration ». Selon l’article L. 263-1 du CSS, les Caf « exercent une action sanitaire et sociale en faveur de leurs ressortissants et des familles de ceux-ci dans le cadre du programme » précité.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5030,7 +4727,6 @@ Deux grands secteurs, à la croissance soutenue, concentrent 82 % des dépenses 
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 - le temps libre des enfants et de la famille : 22 % des dépenses (1,35 Md€, +22,6 % depuis 2013), dont 1,1 Md€ au titre des prestations de service (+33 % depuis 2013, principalement dans le périscolaire (accueils de loisirs), du fait de la réforme des rythmes scolaires).
 
@@ -5047,7 +4743,6 @@ L’évolution des besoins des familles conduit la Cnaf à orienter et mieux enc
 [^419]: 419 Les micro-crèches et les crèches familiales, qui ne sont pas financées par la PSU, sont éligibles au complément de libre choix du mode de garde (CMG) qui est une composante de la prestation légale « Prestation d’accueil du jeune enfant » (Paje). Cette prestation est versée directement aux parents, et assure une prise en charge partielle des coûts qu’ils supportent pour faire garder les enfants par une assistante maternelle agréée, une garde à domicile ou une micro-crèche.
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5069,7 +4764,6 @@ Parallèlement, l’État s’est désengagé, depuis la loi de finances pour 20
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 2 - Le soutien aux centres sociaux
 
@@ -5088,7 +4782,6 @@ Cette évolution traduit le poids croissant des politiques définies et organis�
 Toutefois, à compter de 2013, le mouvement de centralisation des crédits a été tempéré par la création de « fonds complémentaires » fléchés (212 M€ ouverts en 2018 pour 176 M€ dépensés), dont l’engagement relève des conseils d’administration des Caf dans le respect des orientations nationales fixées par la Cnaf. Parmi ces fonds, le fonds « publics et
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5112,7 +4805,6 @@ Le conseil d’administration d’une Caf peut désigner en son sein une ou plus
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Usuellement, chaque Caf dispose d’une commission d’action
 
@@ -5129,7 +4821,6 @@ Fin 2018, 74 Caf et 3 fédérations de Caf425 géraient 279 services426. Le nomb
 [^425]: 425 Certaines Caf se sont regroupées en fédérations sur une base régionale pour assurer des charges en commun (par exemple, la gestion de villages de vacances). 426 Un tiers d’entre eux (84) sont des centres sociaux, abritant généralement divers autres services sociaux (accueils de loisirs, crèches, lieux d’accueil enfants-parents, etc.) également financés et gérés directement par les Caf.
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5151,7 +4842,6 @@ Afin d’améliorer la prévision budgétaire et d’ajuster les dépenses aux b
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Depuis 2001, les moyens de l’action sociale (essentiellement du personnel, 7 264 ETP au titre de 2019430) étaient principalement identifiés dans un budget d’action sociale distinct du budget de gestion administrative, qui concernait les prestations légales. Les crédits affectés à la gestion de l’action sociale étaient inclus dans la dotation locale d’action sociale. À compter de 2020, l’ensemble des dépenses de personnel et de fonctionnement de chaque Caf est regroupé dans un budget commun de gestion. Cela permettra une vision consolidée des effectifs des Caf et devrait faciliter le suivi et les arbitrages en matière de ressources humaines.
 
@@ -5170,7 +4860,6 @@ Entre 2013 et 2018, la branche famille avait reçu de l’État l’objectif de 
 [^429]: 429 La fongibilité permet d’utiliser des crédits prévus initialement pour un type de dépenses pour un autre type de dépenses. 430 La structure des emplois s’est modifiée au profit de fonctions telles que la gestion des situations clients et les conseils de service à l’usager tandis que celles liées à l’intervention et au développement social ont diminué. En particulier, les effectifs relevant des Caf affectés aux équipements en gestion directe seraient passés de 1 674 ETPMA en 2013 à 1 220 ETPMA en 2018.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5186,7 +4875,6 @@ L’augmentation des dépenses consacrées au financement de la PSU (+27 % depui
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Graphique n° 33 : évolution comparée des financements et des capacités d’accueil
 
@@ -5199,7 +4887,6 @@ Ainsi, la PSU ne procure plus un effet de levier majeur à la création d’équ
 [^433]: 433 L’article R. 2324-17 du code de la santé publique définit les micro-crèches comme « les établissements d'accueil collectif dont la capacité est limitée à dix places ». 434 En 2018, les micro-crèches Paje représentaient 7,6 % du total.
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5217,7 +4904,6 @@ Les fortes dépenses dans les départements les plus dotés pourraient notamment
 
 <!-- p. 286 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Carte n° 2 : les aides au titre de l’accueil des jeunes enfants (par enfant par département) en 2018
 
@@ -5228,7 +4914,6 @@ Avec la création de 30 000 places nouvelles, la Cog 2018-2022 poursuit des obje
 [^438]: 438 Depuis juillet 2019, le conseil d’administration de la Cnaf a étendu les objectifs de rééquilibrage des places en établissement d’accueil du jeune enfant aux zones de revitalisation rurale. 439 Programme de qualité et d’efficience « famille » annexé au PLFSS 2020, p. 86. 440 C’est-à-dire de garde par un tiers, regroupant les établissements d’accueil du jeune enfant, les assistants maternels, les salariées à domicile et l’école préélémentaire.
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5252,7 +4937,6 @@ Le contrat enfance jeunesse (CEJ) passé avec les acteurs locaux constituait jus
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Les modalités d’intervention de l’offre ont été rénovées dans le cadre du déploiement des nouvelles conventions territoriales globales (CTG) signées entre la Caf et les collectivités partenaires. À compter de 2020, pour simplifier la gestion pour les partenaires et réduire les écarts de financement des services aux familles, la prestation de service enfance-jeunesse est remplacée par un bonus « territoire CTG ». Une enveloppe destinée à la petite enfance est prévue en 2022 à hauteur de 769 M€. Ainsi, un établissement d’accueil du jeune enfant pourra être financé, en complément de la PSU, par le bonus « territoire CTG » (financement forfaitaire par place d’établissement d’accueil du jeune enfant) et, s’il remplit les conditions, par les bonus « mixité sociale » et « inclusion handicap ». Pour les établissements d’accueil de jeunes enfants uniquement, le bonus « territoire CTG » prend en compte le potentiel financier par habitant et le niveau de vie par habitant afin de soutenir les collectivités les moins riches. Un forfait pour le développement des nouvelles offres de services est également prévu selon un barème national et les financements des services existants d’un même territoire seront harmonisés.
 
@@ -5265,7 +4949,6 @@ L’objectif de rééquilibrage de l’offre d’accueil des jeunes enfants fix�
 [^442]: 442 La lettre interprétative de la Cog fixe un indicateur LI-01-40 mesurant « l’écart des taux de couverture entre les zones les moins bien dotées et la moyenne nationale en matière d’accueil des jeunes enfants ».
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5289,7 +4972,6 @@ La Cnaf a enfin engagé la construction d’un indicateur des tensions locales p
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Dans un contexte de baisse de la natalité française depuis 2015, cet indicateur pourrait être modulé par la prospective démographique, dès lors que la décision d’ouvrir des places d’accueil emporte des conséquences financières à moyen et long termes.
 
@@ -5304,7 +4986,6 @@ Dans ce contexte, plusieurs rapports récents s’interrogent sur la pertinence 
 Cependant, ce scénario ne prend pas en compte la question de la régulation de l’offre d’accueil collectif de la petite enfance. Or, les restes à charge des familles sont inégaux suivant le type d’établissement. Les crèches Paje sont moins accessibles aux familles à revenus modestes que les crèches financées par la PSU. En revanche, l’implantation d’une micro-crèche financée par la Paje à proximité d’une crèche existante financée par la PSU risque de réduire le taux de fréquentation de celle-ci par les familles aisées, entraînant une hausse de son coût de revient par enfant et une augmentation du coût pour la branche famille liée à la baisse de la participation des familles. Il est donc nécessaire d’assurer la cohérence de l’offre de modes de garde collectifs au sein d’un territoire.
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5322,7 +5003,6 @@ Les modifications successives des rythmes scolaires entre 2013 et 2018444 ont co
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’intervention de la branche a été ainsi une réponse à des décisions qui lui ont été entièrement extérieures. Ses financements sont de surcroît versés sans ciblage particulier des territoires ou des publics. L’opportunité de l’intervention de la branche famille dans le champ éducatif, extra- et périscolaire, se pose et s’étend d’ailleurs au cofinancement des actions portées par les contrats locaux d’accompagnement scolaire (Clas) financés par les Caf à hauteur de près de 31 M€ en 2018. Les Clas, qui concernent 200 000 enfants, ont des points communs et des liens fréquents avec les nombreux autres dispositifs visant la réussite des enfants menés dans le cadre de la politique de la ville ou de l’éducation prioritaire : programmes de réussite éducative (PRE), réseaux d’éducation prioritaire (REP et REP+), cité éducative, etc.
 
@@ -5331,7 +5011,6 @@ Les Caf n’assument qu’un rôle de financeur minoritaire448 de ces dispositif
 [^448]: 448 Via une prestation de service égale à 32,5 % du prix de revient des actions. À l’échelle nationale, le financement est majoritairement supporté par le bloc communal (38 %) et les Caf (30 %). L’État contribue à hauteur de 11 % sur ses fonds dédiés à la politique de la ville, les conseils départementaux à 5 % et les conseils régionaux à 1 %.
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ACTION SOCIALE DE LA BRANCHE FAMILLE : DES DÉPENSES IMPORTANTES, UN IMPACT À AMÉLIORER
 
@@ -5356,14 +5035,12 @@ La Cour formule ainsi les recommandations suivantes :
 \24. réduire l’intervention de la branche famille dans les dispositifs d’accompagnement scolaire (ministère chargé des affaires sociales, Cnaf).
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Quatrième partie
 
 ## Faire progresser la qualité et l’efficience de la gestion
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre IX
 
@@ -5376,7 +5053,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## des progrès indispensables
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -5396,7 +5072,6 @@ Le versement des prestations par les caisses du régime général est affecté d
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### I - Les erreurs affectant les prestations sociales :
 
@@ -5417,7 +5092,6 @@ Ces indicateurs mesurent la fréquence des erreurs non corrigées ou la portée 
 Les indicateurs sont calculés en extrapolant les erreurs constatées à la suite de contrôles portant sur des échantillons représentatifs de dossiers traités par les caisses du régime général de sécurité sociale. Leur valeur statistique centrale, seule mentionnée dans les développements qui suivent, est située dans des fourchettes (intervalles de confiance) établies avec une probabilité de 95 %. Cela signifie que la valeur réelle des indicateurs a 95 % de chance d’être comprise dans les fourchettes en question.
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5439,12 +5113,9 @@ Les erreurs liées aux propres opérations des Caf et non corrigées au bout de 
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 24 : erreurs définitives affectant les prestations versées par les caisses du régime général de sécurité sociale
 
 <!-- tableau id=p302-t210 pages=302 -->
-Tableau n° 24 : erreurs définitives affectant les prestations versées par les caisses du régime général de sécurité sociale
+- **Titre** : Tableau n° 24 : erreurs définitives affectant les prestations versées par les caisses du régime général de sécurité sociale
 
 | Domaine | + | Fréquence des erreurs (en % du nombre de prestations) | En Md€ | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › En % du montant des prestations | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5460,11 +5131,10 @@ Tableau n° 24 : erreurs définitives affectant les prestations versées par les
 | Total |  |  | 5,0 |  |  |  | Majoritairement en faveur des |
 |  |  |  |  |  |  |  | bénéficiaires |
 
-* Ce sous-total est calculé comme le montant le plus élevé des deux indicateurs de la branche famille, dans la mesure où une partie des erreurs commises par les Caf portent sur des données elles-mêmes erronées. Il s’agit donc d’un minorant par rapport au montant total des erreurs. ** Les indus non liés à des fraudes sont prescrits au bout de 24 mois. *** Cette mesure comprend aussi les erreurs affectant les révisions de droit de retraites déjà attribuées (voir infra pour cette notion). Source : Cour des comptes (rapport de certification des comptes 2019 du régime général)
+- **Note** : * Ce sous-total est calculé comme le montant le plus élevé des deux indicateurs de la branche famille, dans la mesure où une partie des erreurs commises par les Caf portent sur des données elles-mêmes erronées. Il s’agit donc d’un minorant par rapport au montant total des erreurs. ** Les indus non liés à des fraudes sont prescrits au bout de 24 mois. *** Cette mesure comprend aussi les erreurs affectant les révisions de droit de retraites déjà attribuées (voir infra pour cette notion). Source : Cour des comptes (rapport de certification des comptes 2019 du régime général)
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5480,7 +5150,6 @@ Enfin, pour la branche vieillesse, les erreurs affectant les attributions de pen
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Une part prépondérante des erreurs a une origine interne aux caisses de retraite. Environ 60 % des erreurs concernent les éléments de la carrière professionnelle pris en compte pour calculer les droits à la retraite ; une autre cause fréquente d’erreurs est la prise en compte de ressources erronées pour l’attribution des pensions de réversion et du minimum vieillesse (allocation de solidarité aux personnes âgées). Ces erreurs ont le plus souvent un effet durable, jusqu’au décès du bénéficiaire. Ainsi, la Cnav estime que les erreurs affectant les retraites attribuées en 2019 auront une incidence de 1,1 Md€ sur la durée moyenne de versement des prestations concernées.
 
@@ -5493,7 +5162,6 @@ Pour l’essentiel (90 %), les montants d’erreurs affectant les règlements de
 [^459]: 459 Cette mesure comprend aussi les révisions de droit suscitées par l’apport de nouveaux éléments aux dossiers des retraités, qui conduisent à recalculer rétroactivement le montant des prestations de retraite à partir de la date de leur entrée en jouissance. 460 Île-de-France, Nord-Picardie, Provence-Alpes-Côte d’Azur, Languedoc-Roussillon et Midi-Pyrénées.
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5519,7 +5187,6 @@ En effet, les erreurs qui affectent certaines prestations (ou droits) ne sont pa
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 1 - L’absence totale de mesure pour certaines prestations
 
@@ -5534,25 +5201,22 @@ Par ailleurs, pour les domaines où il en existe, les indicateurs disponibles co
 [^462]: 462 Une pension d’invalidité peut être suspendue ou modifiée du fait de l’application de règles de cumul avec les revenus professionnels. 463 L’évolution de l’incapacité permanente de l’assuré peut justifier une révision. 464 Voir chapitre VIII du présent rapport. 465 L’AVPF vise à assurer, sous certaines conditions (perception de certaines prestations familiales et de ressources inférieures à un certain montant), la continuité des droits à la retraite aux assuré(e)s qui cessent ou réduisent leur activité professionnelle pour s’occuper d’un ou plusieurs enfants en bas âge ou d’une personne handicapée. Des équivalents salaires calculés par référence au Smic sont reportés aux comptes de carrière des assuré(e)s et donnent lieu au versement par la Cnaf de cotisations à la Cnav.
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
 307
 
-###### Tableau n° 25 : erreurs non prises en compte dans les indicateurs de risque financier résiduel des branches de prestations en 2019
-
 <!-- tableau id=p307-t206 pages=307 -->
-Tableau n° 25 : erreurs non prises en compte dans les indicateurs de risque financier résiduel des branches de prestations en 2019
+- **Titre** : Tableau n° 25 : erreurs non prises en compte dans les indicateurs de risque financier résiduel des branches de prestations en 2019
 
 |  | Branche |  | Facteur de risque |
 | --- | --- | --- | --- |
 | Maladie et AT-MP |  | - Pour les facturations directes à l’assurance maladie de frais de santé par les professionnels libéraux et les établissements privés lucratifs : ➢ facturation d’actes, de prestations ou de biens fictifs ou surcotés, sans divergence avec une prescription médicale ou les règles de tarification ➢ activités du service médical (dont vérification du lien entre les dépenses et une affection de longue durée exonérant le ticket modérateur, respect des accords préalables pour les actes et prestations concernés, etc.).<br>- Règlement des séjours facturés par les établissements de santé publics et privés non lucratifs (40,6 Md€)<br>- Allongement injustifié de la durée de versement, inexactitude des salaires déclarés et activité du service médical pour les indemnités journalières maladie, maternité et AT-MP<br>- Cohérence de l’ouverture et du calcul des droits aux indemnités journalières avec l’assiette salariale déclarée au titre des prélèvements sociaux |  |
 | › Vieillesse |  | - Cohérence des salaires pris en compte pour attribuer les retraites avec l’assiette salariale déclarée au titre des prélèvements sociaux<br>- Révision de service466 sans modification du montant de la prestation versée (minimum vieillesse, pensions de réversion) |  |
 | › Famille |  | Données prises en compte pour attribuer l’allocation de rentrée scolaire (2,0 Md€) |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (rapport de certification des comptes 2019 du régime général)
+- **Source** : Cour des comptes (rapport de certification des comptes 2019 du régime général)
+<!-- /tableau -->
 
 Ainsi, les erreurs définitives qui affectent le règlement des séjours facturés par les établissements de santé publics et privés non lucratifs (40,6 Md€ en 2019) ne sont pas évaluées. De même, le coût d’actes, de prestations et de biens fictifs ou surcotés, dont les facturations ne font pas apparaître de contradiction avec la réglementation ou avec une prescription médicale467, n’est pas mesuré.
 
@@ -5560,7 +5224,6 @@ Ainsi, les erreurs définitives qui affectent le règlement des séjours factur�
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Pour combler ces lacunes, il conviendrait que la Cnam effectue des contrôles approfondis sur des échantillons de factures et de séjours choisis de manière aléatoire. À défaut, elle pourrait redresser sur un plan statistique les résultats des contrôles mis en œuvre dans le cadre de la lutte contre les fraudes, qui sont ciblés sur certaines caractéristiques des facturations ou de l’activité des professionnels468 et des établissements de santé469.
 
@@ -5571,7 +5234,6 @@ Enfin, les Urssaf et les caisses de sécurité sociale ne rapprochent pas, sauf 
 [^468]: 468 Par exemple, les professionnels de santé dits « méga-actifs », dont le niveau d’activité facturée à l’assurance maladie dépasse très nettement la moyenne. 469 Par exemple, certains types de séjours facturés par les établissements de santé. 470 Ainsi, début 2019, 23 jours s’écoulaient en moyenne entre la convocation de l’assuré et la présentation de ce dernier devant le médecin conseil et 18 jours entre la remise en cause de l’arrêt de travail et la reprise du travail interrompant l’indemnisation. 471 Cour des comptes, « Les indemnités journalières : des dépenses croissantes pour le risque maladie, une nécessaire maîtrise des arrêts de travail », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr. 472 Voir le chapitre XI du présent rapport, « Le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis ».
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5593,12 +5255,9 @@ Alors que les conventions d’objectifs et de gestion (Cog) entre l’État et l
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 26 : principaux risques d’erreur insuffisamment couverts par les dispositifs de contrôle interne en 2019
 
 <!-- tableau id=p310-t210 pages=310 -->
-Tableau n° 26 : principaux risques d’erreur insuffisamment couverts par les dispositifs de contrôle interne en 2019
+- **Titre** : Tableau n° 26 : principaux risques d’erreur insuffisamment couverts par les dispositifs de contrôle interne en 2019
 
 |  | Branche |  | Risque d’erreur |
 | --- | --- | --- | --- |
@@ -5606,14 +5265,13 @@ Tableau n° 26 : principaux risques d’erreur insuffisamment couverts par les d
 | › AT-MP |  | Erreurs affectant les données prises en compte pour l’attribution et le versement des indemnités journalières et des rentes pour incapacité permanente (constats n° 1 à 4) |  |
 | › Famille |  | - Identification incorrecte des bénéficiaires des prestations et des tiers, comme les bailleurs et les débiteurs de pensions alimentaires (constat n° 6)<br>- Erreurs affectant les données prises en compte pour l’attribution des prestations (constats n° 7 et 8)<br>- Erreurs affectant la liquidation par les Caf de la prime d’activité, du RSA, de la Paje et de l’AAH (constats n° 9 à 13) |  |
 | › Vieillesse |  | - Erreurs affectant la gestion des comptes des titulaires de prestations et des opérations de paiement (constat n° 4)<br>- Erreurs affectant l’attribution et la révision des retraites (constats n° 6 à 9 et n° 12 et 13)<br>- Erreurs affectant les données de carrière transmises par les employeurs et les organismes partenaires (constat n° 14) |  |
-<!-- /tableau -->
 
-Note : les constats numérotés sont ceux associés aux réserves par branche du rapport de certification des comptes 2019 du régime général. Source : Cour des comptes (rapport de certification des comptes 2019 du régime général)
+- **Note** : les constats numérotés sont ceux associés aux réserves par branche du rapport de certification des comptes 2019 du régime général. Source : Cour des comptes (rapport de certification des comptes 2019 du régime général)
+<!-- /tableau -->
 
 Afin de réduire effectivement les erreurs, les processus de gestion des prestations doivent être fiabilisés en amont et les actions de contrôle être renforcées en aval.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5637,7 +5295,6 @@ Ainsi, entre 2016 et 2019, la proportion de pensions de retraite nouvellement at
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 S’agissant des erreurs affectant les données déclarées par les bénéficiaires des prestations versées par les Caf non corrigées 24 mois après leur versement, leur montant représentait en 2018 4,9 % de celui des prestations versées, soit 3,4 Md€, contre 2,9 % et 2,0 Md€ en 2014.
 
@@ -5654,7 +5311,6 @@ La complexité des règles des prestations favorise les erreurs. Ainsi, les réf
 [^475]: 475 Du fait de la revalorisation de ce minimum social fin 2018, les montants versés au titre de la prime d’activité ont augmenté de 6 % en 2019 par rapport à 2018 ; le nombre d’allocataires a augmenté de 1,4 million. 476 Classification commune des actes médicaux (CCAM) pour les actes techniques, nomenclature générale des actes professionnels (NGAP) pour les autres actes médicaux ainsi que les actes paramédicaux, nomenclature des actes de biologie médicale (NABM).
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5676,7 +5332,6 @@ En revanche, les ordonnances de prescriptions médicales dématérialisées rest
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Or, à ce jour, l’assurance maladie propose un dispositif de prescription dématérialisée uniquement pour les transports de patients en ambulance ou en véhicule sanitaire léger, qui reste peu utilisé477. Elle achève par ailleurs d’expérimenter la dématérialisation des prescriptions des médicaments et d’une partie des dispositifs médicaux. D’ici 2022, elle entend néanmoins proposer des solutions de dématérialisation couvrant la totalité des actes (notamment de soins infirmiers et de masso-kinésithérapie et de biologie), des prestations et des biens prescrits. Ce calendrier apparaît ambitieux au vu des réalisations actuelles. En tout état de cause, il ne préjuge pas du développement de l’usage par les médecins libéraux et les établissements de santé des nouveaux services qui leur seront proposés.
 
@@ -5689,7 +5344,6 @@ La branche famille a par conséquent engagé une transformation du processus d�
 [^477]: 477 Le service de prescription électronique est utilisé par un peu plus de 5 000 médecins de ville. Il est par ailleurs expérimenté par cinq établissements de santé, en mode intégré à leurs outils de gestion centralisée des transports (Cnam, Rapport sur l’évaluation des charges et produits de l’assurance maladie pour 2020, juillet 2019). 478 Échanges de données avec la DGFiP (prise en compte des revenus déclarés) et Pôle emploi (vérification des déclarations de situations de chômage) ; contrôles sur pièces déclenchés par la détection automatisée d’incohérences entre les ressources et l’absence d’activité déclarées par les allocataires et celles connues par les Caf, à partir notamment des données de la DGFiP et de Pôle emploi ; contrôles sur pièces et sur place sélectionnés par une représentation statistique du risque d’erreur (datamining) ou par des signalements internes aux services ou provenant de partenaires administratifs. 479 Cette réforme, dont la loi de finances pour 2019 avait prévu l’entrée en vigueur au 1er avril 2019, doit prendre effet, après plusieurs reports, au 1er janvier 2021. 480 Cette réforme, dont la loi de finances pour 2018 avait prévu l’entrée en vigueur au 1er janvier 2019, doit prendre effet, après plusieurs reports, au 1er janvier 2021.
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5705,7 +5359,6 @@ Enfin, l’utilisation des données du DRM permettra aux Caf de détecter des re
 
 <!-- p. 316 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 3 - Automatiser les processus de gestion
 
@@ -5726,7 +5379,6 @@ Réduire les erreurs affectant les prestations nécessite aussi de développer l
 [^486]: 486 Fenêtres sur écran rappelant des points réglementaires, arbres de décision préconisant une conduite à tenir en fonction de la situation de l’assuré et des justificatifs produits.
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5748,7 +5400,6 @@ Dans l’ensemble des caisses du régime général, les coordonnées bancaires c
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 2 - Renforcer les supervisions et les contrôles internes aux services
 
@@ -5765,7 +5416,6 @@ Enfin, le pilotage et le suivi des dispositifs de contrôle interne mis en œuvr
 [^490]: 490 Dans les caisses de sécurité sociale, le terme de supervision désigne les contrôles de premier niveau effectués par l’encadrement de proximité des agents des services ordonnateurs ; celui de contrôle désigne les vérifications effectuées par les agences comptables sur les opérations auxquelles procèdent les services ordonnateurs.
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5785,7 +5435,6 @@ De fait, les actions de contrôle qui visent plus particulièrement ces risques 
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Au regard des éléments d’information disponibles, seulement 4 % au plus des infirmiers libéraux – profession pour laquelle les montants de préjudices détectés au titre de fraudes sont les plus élevés – font l’objet chaque année de contrôles, au demeurant de portée variable.
 
@@ -5798,7 +5447,6 @@ En définitive, le renforcement des contrôles sur place ou des contrôles sur p
 [^493]: 493 Le pourcentage total de correction dépasse 100 % car la situation d’un allocataire peut appeler à la fois la constatation d’un indu et d’un rappel pour des motifs distincts.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE VERSEMENT À BON DROIT DES PRESTATIONS SOCIALES : DES ERREURS TROP FRÉQUENTES, DES PROGRÈS INDISPENSABLES
 
@@ -5819,7 +5467,6 @@ La réalisation de ces objectifs nécessite d’engager ou de mener à leur term
 La prévention et la réduction des erreurs préjudiciables aux finances publiques et aux bénéficiaires des prestations, quelles qu’en soient l’origine (interne ou externe aux caisses) et la qualification (fraude ou simple erreur), doivent désormais s’imposer, pour les pouvoirs publics et les responsables des branches du régime général, comme une priorité du service public de la sécurité sociale, au même titre que la maîtrise des délais de versement des prestations, que la simplification des démarches pour les bénéficiaires des prestations ou que la réduction des dépenses de gestion administrative.
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre X
 
@@ -5830,7 +5477,6 @@ La prévention et la réduction des erreurs préjudiciables aux finances publiqu
 ## général : des évolutions nécessaires
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -5846,7 +5492,6 @@ Entre 2009 et 2011, les Caf et la plupart496 des CPAM qui avaient un ressort inf
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Schéma n° 1 : les réseaux de caisses des branches de prestations
 
@@ -5857,7 +5502,6 @@ Depuis lors, les mutualisations d’activités entre caisses locales ont pris un
 [^497]: 497 Cour des comptes, « La réorganisation des réseaux de caisses du régime général : un mouvement significatif, un impossible statu quo », in Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, p. 451-492, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -5877,7 +5521,6 @@ Le réseau de la Cnam (71 208 ETPMA et 189,6 Md€ de prestations légales en 20
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Le réseau de la Cnaf (34 301 ETPMA et 62,5 Md€ de prestations
 
@@ -5898,7 +5541,6 @@ Pour l’action sociale collective (subventions de fonctionnement et d’investi
 [^501]: 501 Les services de certains départements ainsi que les centres communaux d’action sociale participent à l’instruction des demandes.
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -5924,7 +5566,6 @@ Sous l’effet du développement des services en ligne, du fort recul des visite
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 D’après les analyses des caisses nationales du régime général, en France métropolitaine, la totalité de la population pouvait accéder en moins de 30 minutes en voiture à un point d’accueil de la sécurité sociale ou à une maison de services au public. La densité des lieux d’accueil du public n’est pas corrélée à la taille du ressort géographique des caisses, mais est fonction de la superficie et de la population des bassins de vie à desservir.
 
@@ -5933,7 +5574,6 @@ D’après les analyses des caisses nationales du régime général, en France m
 [^503]: 503 En 2019, la Cour constatait un recul des visites aux accueils physiques entre 2014 et 2018 de 65 % en CPAM, 44 % en Caf et 60 % dans la branche vieillesse, et une diminution du nombre de lieux d’accueil sur la même période de 33 % en CPAM, 12 % en Caf et 45 % en Carsat. 504 Points relais Caf d’aides aux démarches et points d’accueil numériques. 505 En février 2020, 534 structures France Services avaient obtenu le label délivré par les préfets, dans le cadre d’un objectif de couverture de chaque canton par une structure France Services d’ici 2022 annoncé par le Président de la République en décembre 2019. Pour mémoire, les maisons de services au public étaient au nombre de 1 313 fin 2018, dont près de 1 000 étaient partenaires de la branche famille, 774 de l’assurance maladie et 782 de la branche vieillesse.
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -5953,7 +5593,6 @@ Sauf en cas de reconstruction d’un nouveau siège associé à un regroupement 
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Dans la branche retraite, la production était historiquement assurée par les sièges. Dans la seconde moitié des années 2000, elle a été déconcentrée dans des agences locales dans l’objectif déclaré de rapprocher le service de ses usagers, qui pourtant ne les fréquentent principalement qu’au seul moment de la préparation de leur départ à la retraite. L’émiettement de la production, la perte de compétence sur certaines opérations (régularisations de carrière), la difficulté à affecter un cadre technique à chaque agence et les charges de loyers ont suscité dans un second temps un resserrement du nombre d’agences. La Cnav a pour objectif que chaque agence, au moins une par département, soit dotée de 9 à 15 conseillers-retraite. Toutefois beaucoup sont plus petites, dans des départements urbains comme ruraux.
 
@@ -5968,7 +5607,6 @@ La faible mobilité géographique des agents du régime général fige durableme
 [^507]: 507 Un avenant du 5 septembre 2017, entré en vigueur le 1er janvier 2019, a prolongé jusqu’à fin 2022 l’économie globale des protocoles de 2006 et 2013, en l’étendant aux mutualisations d’activités entre branches. 508 0,76 % pour les cadres, contre 0,2 % pour les non-cadres. 509 Les mobilités fonctionnelles au sein du même organisme (sans changement d’employeur) étaient estimées par l’Ucanss à 4,6 % en 2015.
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -5990,21 +5628,18 @@ Trois types de mutualisation peuvent être distingués : des missions nationales
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-###### Tableau n° 27 : effectifs participant aux activités mutualisées en 2019 (en ETP)
 
 <!-- tableau id=p334-t210 pages=334 -->
-Tableau n° 27 : effectifs participant aux activités mutualisées en 2019 (en ETP)
+- **Titre** : Tableau n° 27 : effectifs participant aux activités mutualisées en 2019 (en ETP)
 
 | Missions nationales › Entraide du réseau › Mutualisations entre caisses | Branche maladie (CPAM) › 1 519 (3,3 %) › 200 (0,4 %) › 6 528 (14,0 %) | Branche famille › 351 (1,1 %) › 406 (1,2 %) › 2 640 (8,1 %) | Branche vieillesse › 395 (3,5 %) › 73 (0,6 %) › 565 (5,0 %) |
 | --- | --- | --- | --- |
 | Total ETP mutualisés | 8 247 | 3 397 | 1033 |
 | Total ETP réseau | 46 539 | 32 612 | 11 413 |
 | Part en ETP des activités mutualisées | 17,7 % | 10,4 % | 9,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations des caisses nationales (comptabilisation analytique des emplois)
+- **Source** : Cour des comptes d’après les informations des caisses nationales (comptabilisation analytique des emplois)
+<!-- /tableau -->
 
 Les mutualisations portent sur des effectifs d’inégale importance entre les branches, mais croissants. Dans l’assurance maladie, la part des effectifs concernés a plus que doublé entre 2015 et 2019. Les mutualisations entre caisses de retraite mobilisent quatre fois plus d’agents en 2019 qu’en 2015. La comptabilité analytique de la branche famille ne permet que depuis récemment de suivre de façon fiable les moyens par activité et de retracer les activités mutualisées entre caisses.
 
@@ -6017,7 +5652,6 @@ Les mutualisations existent depuis longtemps dans les branches maladie et famill
 Le projet « travail en réseau » (Tram) de l’assurance maladie, déployé entre 2016 et 2019, illustre le plus nettement cette évolution : les mutualisations ont un caractère obligatoire pour l’ensemble des caisses, elles font application de cahiers des charges précis, les 12 processus
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6025,10 +5659,8 @@ L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU 
 
 mutualisés dans le cadre national511 ou régional512 sont dotés d’objectifs chiffrés à réaliser par les caisses et la Cnam en effectue un suivi étroit. En 2019, Tram représentait 4 070 ETP (contre 2 458 ETP pour les « autres mutualisations » préexistantes à Tram), soit 8,7 % des effectifs des CPAM. Il regroupe la moitié des effectifs affectés à des mutualisations et la majeure partie de la hausse des effectifs en question depuis 2014.
 
-###### Tableau n° 28 : répartition par domaine des effectifs participant aux activités mutualisées entre caisses
-
 <!-- tableau id=p335-t296 pages=335 -->
-Tableau n° 28 : répartition par domaine des effectifs participant aux activités mutualisées entre caisses
+- **Titre** : Tableau n° 28 : répartition par domaine des effectifs participant aux activités mutualisées entre caisses
 
 |  | Branche maladie (2019) | Branche famille (2019) | Branche vieillesse (2019) |
 | --- | --- | --- | --- |
@@ -6036,15 +5668,14 @@ Tableau n° 28 : répartition par domaine des effectifs participant aux activit�
 | › Télépho-ne et courriels | 2 052 ETP Plateaux Tram téléphone Plateaux de gestion des courriels | 973 ETP Plateformes de services | 61 ETP Pôles de téléphonie mutualisée |
 | ›› Support | 295 ETP Paie (processus national) Oppositions | 618 ETP Numérisation (processus national) Paie (processus national) Éditique (processus national) | 29 ETP Sinistres Voyages professionnels Micro-filmage Numérisation |
 | ›› | 6 528 ETP | 2 640 ETP | 565 ETP |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations des caisses nationales
+- **Source** : Cour des comptes d’après les informations des caisses nationales
+<!-- /tableau -->
 
 [^511]: 511 Au nombre de quatre : aide médicale d’État, capitaux décès, plateforme de délestage durable, paie. 512 Au nombre de huit : rentes AT-MP ; invalidité ; plateformes de service employeurs et assurés (deux plateformes) ; numérisation des feuilles de soins ; recours contre tiers ; relations internationales ; oppositions.
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Dans l’ensemble des branches, les mutualisations concernent assez peu les droits et prestations, en dehors de ceux qui comptent des effectifs réduits de bénéficiaires et dont les compétences des équipes peuvent être difficiles à maintenir :
 
@@ -6059,7 +5690,6 @@ En revanche, les mutualisations concernent fortement la relation avec les béné
 En outre, des activités support très mobilisatrices en main-d’œuvre, adossées à des équipements industriels, ont été mutualisées ou sont en voie de l’être : l’éditique depuis 2014 dans la branche famille ; la numérisation des courriers reçus, engagée avant 2013 dans les Caf, doit être mutualisée entre 2020 et 2022 dans l’assurance maladie, avec d’importants gains de productivité et de forts enjeux de redéploiement de personnel peu qualifié.
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6083,7 +5713,6 @@ Quand les mutualisations d’activités ont une incidence importante sur l’act
 
 <!-- p. 338 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Seuls les processus du programme « Tram » de l’assurance maladie font l’objet de tableaux de bord de suivi harmonisés et complets. Seule la Cnam a, s’agissant de Tram, fait coïncider les objectifs chiffrés assignés aux caisses locales515, avec le périmètre redéfini de leurs missions.
 
@@ -6094,7 +5723,6 @@ Par ailleurs, les Caf et les CPAM qui ont cédé certaines activités à titre d
 513 L’allocataire pondéré est l’unité d’évaluation de la charge de travail des Caf. Il pondère les allocataires physiques de chaque Caf en fonction de la complexité du traitement de leur dossier (plus forte pour les allocataires du RSA et de la prime d’activité que ceux des allocations familiales) ; 15 profils sont distingués. 514 L’unité d’œuvre des CPAM est le bénéficiaire (assuré) consommant, à âge standardisé, pondéré des charges induites par l’environnement de l’activité de chaque caisse (taux de population active, qui joue sur les indemnités journalières ; part des bénéficiaires de la CMU-C, dont la gestion est plus lourde que celle des droits à la protection de base ; densité médicale, qui influence le volume de prescriptions). 515 Dans les objectifs personnels des directeurs (qui donnent lieu à une part variable de rémunération) et les contrats pluriannuels de gestion (CPG), qui déterminent la contribution de chaque caisse locale à l’atteinte des objectifs nationaux fixés par les conventions d’objectifs et de gestion négociées par les caisses nationales avec l’État (2018-2022 pour les Cog en vigueur). 516 Rachats de cotisations et versements pour la retraite, annulations de cotisations (anciens salariés) et rétablissements dans les droits (anciens fonctionnaires). 517 Pour sa part, l’attribution du contrôle et du paiement aux directions financières et comptables des caisses qui gèrent la paie et les achats pour le compte d’autres caisses ne ferait pas obstacle au maintien de leur comptabilisation par ces dernières.
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6122,16 +5750,13 @@ Si les caisses départementales de petite taille ont été soumises à de moindr
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 1 - Des caisses de petite taille plutôt préservées des diminutions d’effectifs
 
 La baisse des effectifs n’est pas proportionnelle à la taille des caisses. Ainsi, le quart des CPAM aux effectifs les moins nombreux a réduit ses effectifs de quatre points de moins que le quart des plus grandes caisses. Dans la branche famille, le quart des caisses les plus petites a bénéficié d’une hausse d’effectifs de 2,6 % en moyenne quand les effectifs des quarts suivants ont diminué.
 
-###### Tableau n° 29 : variation des effectifs des CPAM et Caf en fonction de leur taille (2014-2018)
-
 <!-- tableau id=p340-t317 pages=340 -->
-Tableau n° 29 : variation des effectifs des CPAM et Caf en fonction de leur taille (2014-2018)
+- **Titre** : Tableau n° 29 : variation des effectifs des CPAM et Caf en fonction de leur taille (2014-2018)
 
 | En ETPMA, CDI et CDD – hors DOM | CPAM › Évolution des effectifs 2014-2018 | CPAM › Poids dans l’ensemble des caisses (2018) | Caf › Évolution des effectifs 2014-2018 | Caf › Poids dans l’ensemble des caisses (2018) |
 | --- | --- | --- | --- | --- |
@@ -6139,9 +5764,9 @@ Tableau n° 29 : variation des effectifs des CPAM et Caf en fonction de leur tai
 | › 2ème quart des caisses | -4,3 % | 15,3 % | - 0,3 % | 14,7 % |
 | › 3ème quart des caisses | -6,5 % | 24,2 % | -2,7 % | 24,5 % |
 | › 4ème quart des caisses | -7,5 % | 51,9 % | -1,1 % | 52,4 % |
-<!-- /tableau -->
 
-Lecture : le premier quart des CPAM, qui représente les 26 premières caisses (sur 101) par ordre croissant de leurs effectifs, a vu ses effectifs cumulés baisser de 3,6 % entre 2014 et 2018. Leur poids dans l’ensemble représente la part de leurs effectifs ramenés à l’ensemble des effectifs des CPAM. Source : Cour des comptes à partir des données des caisses nationales
+- **Lecture** : le premier quart des CPAM, qui représente les 26 premières caisses (sur 101) par ordre croissant de leurs effectifs, a vu ses effectifs cumulés baisser de 3,6 % entre 2014 et 2018. Leur poids dans l’ensemble représente la part de leurs effectifs ramenés à l’ensemble des effectifs des CPAM. Source : Cour des comptes à partir des données des caisses nationales
+<!-- /tableau -->
 
 Ainsi, les deux réseaux départementaux restent structurés de façon très déséquilibrée, la moitié des plus petites CPAM et Caf employant respectivement 23,9 % et 23,1 % des effectifs totaux.
 
@@ -6152,7 +5777,6 @@ La moindre baisse des effectifs des caisses de petite taille s’explique par un
 En 2018, selon les caisses, entre 0,5 % et 68,3 % des effectifs des CPAM consacraient leur activité à un autre ressort territorial que celui de leur caisse, pour une moyenne nationale de 11,3 %. Les plus petites caisses prennent en charge beaucoup plus d’activités mutualisées que les autres. La balance des activités prises et cédées fait néanmoins apparaître des
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6174,23 +5798,20 @@ Les caisses locales, tout particulièrement les Caf et les CPAM à maille dépar
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Le poids de chaque caisse dans la charge d’activité globale des branches varie grandement. Ainsi, un quart de l’activité526 se concentre dans quelques très grandes caisses (neuf CPAM, huit Caf et deux caisses de retraite) et, à l’autre extrémité, un quart est assumé par un grand nombre de petites caisses : 54 CPAM, 55 Caf et cinq Carsat. Cette disparité a pour corollaire celle du nombre d’agents, comme le montre le tableau ci-après.
 
 ###### Tableau n° 30 : disparité des effectifs (ETPMA CDI et CDD)
 
-###### entre les caisses locales métropolitaines (2018)
-
 <!-- tableau id=p342-t278 pages=342 -->
-entre les caisses locales métropolitaines (2018)
+- **Titre** : entre les caisses locales métropolitaines (2018)
 
 | Plus petite caisse › Plus grande caisse | CPAM › 99 (Creuse) › 2 156 (Paris) | Caf › 67 (Hautes-Alpes) › 1 429 (Nord) | Caisses de retraite › 286 (Auvergne) › 2 242 (Ile de France) |
 | --- | --- | --- | --- |
 | Écart de 1 à … | 22 | 21 | 8 (3,7 hors Ile-de-France) |
-<!-- /tableau -->
 
-Note : les effectifs de la caisse régionale de retraite d’Ile de France sont reconstitués à partir des données de comptabilité analytique identifiant les fonctions non-nationales. Source : Cour des comptes d’après les informations des caisses nationales
+- **Note** : les effectifs de la caisse régionale de retraite d’Ile de France sont reconstitués à partir des données de comptabilité analytique identifiant les fonctions non-nationales. Source : Cour des comptes d’après les informations des caisses nationales
+<!-- /tableau -->
 
 La question de la taille critique minimale reste posée pour les caisses et les sites territorialisés (agences retraite, de Caf ou de CPAM) situés dans des agglomérations de taille petite ou moyenne. La poursuite de la baisse des effectifs des branches conduira nécessairement à l’amplifier.
 
@@ -6199,7 +5820,6 @@ La petite taille des équipes peut présenter certains avantages (réactivité p
 [^526]: 526 Activité mesurée en fonction des caractéristiques des fichiers d’assurés des CPAM et d’allocataires des Caf et du nombre de dossiers retraite produits pondérés par les ressources humaines qui leur sont consacrées. 527 Ainsi, dans la branche famille, un projet de mutualisation des moyens et des dossiers soumis au contrôle des directeurs comptables et financiers vise à combler les déséquilibres constatés dans une vingtaine de Caf et ainsi, à aligner les taux de contrôle sur une cible nationale et non plus sur la capacité à faire localement.
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6221,7 +5841,6 @@ Les caisses de taille plus importante ont des coûts de coordination interne plu
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 2 - Une qualité de service inégale
 
@@ -6240,7 +5859,6 @@ Les Carsat (17 098 ETP en 2019), qui ont succédé aux caisses régionales d’a
 [^530]: 530 En 2018, les délais étaient compris, selon les CPAM franciliennes, entre 32 jours (Seine-et-Marne) et 44 jours (Val-d’Oise), pour un engagement national de traitement en 28 jours, atteint par la moitié des CPAM, et une moyenne nationale de 30,3 jours. 531 Les Caf du Nord, de Paris, des Bouches-du-Rhône, de la Seine-Saint-Denis, de l’Essonne et de la Seine-et-Marne avaient un délai de traitement, exprimé du point de vue de l’usager, compris entre 18,4 et 22,3 jours, pour une moyenne de 14,7 jours dans le réseau en 2019.
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6260,7 +5878,6 @@ Malgré son rattachement à la direction de la Cnam en charge du réseau, le ser
 
 <!-- p. 346 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Malgré des progrès récents, ce mode d’organisation, lié à l’attachement des médecins conseils à l’indépendance de leur pratique, ne facilite pas le travail en commun avec les services administratifs des CPAM. Le service médical a pris un retard important par rapport à ces dernières dans le développement d’une culture du reporting et du management par objectif. Le déploiement du nouvel outil informatique de gestion des activités du service médical, du projet « missions, organisation et performance » du service médical et du système de management intégré, qui couvre ce dernier, doit contribuer à améliorer ses performances.
 
@@ -6275,7 +5892,6 @@ Le service médical ne doit pas rester durablement à l’écart des principales
 [^535]: 535 Cour des comptes, La mutualité sociale agricole, rapport public thématique, mai 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6299,7 +5915,6 @@ L’ampleur de l’effort attendu de réduction d’effectifs accentue les inter
 
 <!-- p. 348 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 #### Rééquilibrer plus fortement la charge d’activité et consolider les métiers et les expertises
 
@@ -6320,7 +5935,6 @@ Une redéfinition du périmètre minimal des missions communes à toutes les cai
 Pour maintenir les métiers et expertises et garantir des équipes d’une taille suffisante, il convient d’amplifier la spécialisation des caisses locales sur certains processus, en élargissant le périmètre des activités gérées en commun au-delà des mutualisations actuelles. En outre, les mutualisations obligatoires doivent avoir une place accrue, sur le modèle de Tram.
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6342,7 +5956,6 @@ Ces déséquilibres plaident en faveur d’un transfert plus ample de segments d
 
 <!-- p. 350 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 À cette fin, il convient que les caisses nationales transfèrent des autorisations d’emplois « libérées » par des départs à la retraite à ces autres caisses. Dans la branche famille, le « jumelage » optionnel entre deux caisses, aujourd’hui peu développé, pourrait amorcer cette évolution. Dans l’ensemble des branches, la mise en œuvre d’une gestion prévisionnelle des emplois, des compétences et des organisations à cinq et dix ans est indispensable, comme la Cour l’a recommandé537, afin d’orienter les choix de recrutement et de formation, appréhendés au niveau des territoires.
 
@@ -6361,7 +5974,6 @@ La CCSS de Lozère a développé des synergies entre branches en matière de rel
 [^537]: 537 Cour des comptes, « La gestion du personnel des organismes de sécurité sociale : une stratégie de modernisation à définir sans tarder », in La Sécurité sociale – Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2016, La Documentation française, disponible sur www.ccomptes.fr. 538 En Lozère, les organismes du régime général de sécurité sociale partagent, depuis leur création, pour la gestion des risques maladie, famille et recouvrement une direction commune. La CCSS gère les activités maladie et famille sous sa responsabilité. Le recouvrement est piloté par l’Urssaf Languedoc-Roussillon.
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6381,7 +5993,6 @@ Le regroupement au sein de chaque réseau, dans un cadre interdépartemental, de
 
 <!-- p. 352 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Par rapport aux actuelles caisses départementales de petite taille, qui représentent plus de la moitié des caisses des réseaux de la Cnaf et de la Cnam, les nouvelles structures auraient des équipes de production de taille suffisante et conserveraient une diversité de missions et d’enjeux restant attractive pour de futurs recrutés. Le cas échéant, elles pourraient être mises en réseau, dans le cadre régional, avec d’autres caisses.
 
@@ -6404,7 +6015,6 @@ Ils ont vocation à être renforcés afin de favoriser une homogénéité accrue
 Par ailleurs, les expertises rares devraient être davantage mutualisées dans le cadre régional, grâce à une mise en réseau facilitée par le travail à distance : aide au pilotage (statisticiens, démographes, contrôleurs de gestion), communication, graphisme, ressources humaines (recrutement, gestion prévisionnelle des emplois et des compétences,
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6428,7 +6038,6 @@ Depuis 2018, les opérations immobilières des bâtiments communs aux branches d
 
 <!-- p. 354 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 2 - La mutualisation de données
 
@@ -6445,7 +6054,6 @@ Le lancement fin 2018 par la Cnaf et la Cnam d’une réflexion conjointe a perm
 [^545]: 545 Prévue à l’origine au 1er janvier 2019, cette réforme prendra effet au 1er janvier 2021. 546 Ensemble des prestations versées par les Caf ; complémentaire santé solidaire, indemnités journalières, pensions d’invalidité et rentes AT-MP pour les CPAM. 547 À partir d’un seul identifiant et d’un seul mot de passe, l’assuré peut accéder à ses comptes personnels dans les différentes administrations et organismes. Cette solution n’est toutefois pas utilisée par les services en ligne de la Cnaf, fondés sur une identification par foyer. Une évolution est attendue sur ce point courant 2020.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 L’ORGANISATION TERRITORIALE DES RÉSEAUX DES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : DES ÉVOLUTIONS NÉCESSAIRES
 
@@ -6465,7 +6073,6 @@ Enfin, il convient de réexaminer les prérogatives des conseils d’administrat
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 La Cour formule ainsi les recommandations suivantes :
 
@@ -6482,7 +6089,6 @@ La Cour formule ainsi les recommandations suivantes :
 \30. définir un socle obligatoire de coopérations interbranches nationales et locales, couvrant notamment les fonctions support, la mesure de la productivité et le déploiement d’outils communs de gestion de la relation client afin de promouvoir des parcours communs pour les assurés et allocataires (ministère chargé de la sécurité sociale et caisses nationales du régime général).
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Chapitre XI
 
@@ -6493,7 +6099,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## chantiers inaboutis
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -6511,7 +6116,6 @@ L’extension à venir du périmètre de ses missions représente un nouveau dé
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### I - Une place de plus en plus centrale dans la collecte des prélèvements sociaux
 
@@ -6528,7 +6132,6 @@ Le réseau comprend en outre huit centres nationaux spécialisés rattachés à 
 [^550]: 550 Exprimés en équivalents temps plein moyens annuels (ETPMA). 551 Centre national du Chèque emploi service universel (Rhône-Alpes) et centre national Pajemploi (Auvergne) ; deux centres nationaux de gestion du Titre emploi service entreprise (Tese) (Aquitaine, Île-de-France) ; centre national Chèque emploi associatif (CEA) (Nord-Pas-de-Calais) ; centre national Firmes étrangères (Alsace) et deux centres nationaux de gestion des prélèvements sociaux des travailleurs frontaliers exerçant en Suisse (Rhône-Alpes et Franche-Comté).
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6540,7 +6143,6 @@ Lecture : Cesu : Chèque emploi service universel ; Tese : Titre emploi service 
 
 <!-- p. 362 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 En 2019, le réseau des Urssaf a procédé à la collecte de 357,5 Md€ de prélèvements sociaux552 auprès de 9,5 millions de cotisants, dont 2,1 millions d’employeurs de salariés, 3,5 millions de travailleurs indépendants et 3,4 millions de particuliers employeurs. L’Urssaf Île-de-France assurait à elle seule la collecte d’environ un tiers de ces prélèvements et les quatre plus grandes Urssaf553 de près des deux tiers. Au-delà de l’hétérogénéité du tissu économique local, la centralisation croissante dans le cadre national de la collecte des prélèvements sociaux des entreprises de grande taille contribue à expliquer cet état de fait (voir II – C – infra).
 
@@ -6555,7 +6157,6 @@ Les reprises de collecte déjà intervenues et celles prévues par la LFSS 2020 
 [^552]: 552 Outre ce montant, correspondant aux prélèvements effectivement collectés par le réseau des Urssaf, l’Acoss centralise par ailleurs, en vue de leur versement à leurs attributaires, d’autres prélèvements collectés par l’État et d’autres organismes sociaux. 553 Île-de-France, Rhône-Alpes, Provence-Alpes-Côte d’Azur et Nord-Pas-de-Calais. 554 Une grande partie des attributaires est constituée des 342 (en 2018) autorités organisatrices de la mobilité, attributaires du versement transport. 555 Au titre de la cotisation au Fonds national d’aide au logement (Fnal).
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6567,10 +6168,8 @@ La collecte des prélèvements sociaux des travailleurs indépendants, c’est-�
 
 Depuis 2018, la collecte des prélèvements sociaux des artisans-commerçants est intégralement confiée au réseau des Urssaf. Cette évolution marque l’ultime étape de l’unification de la collecte des artisans-commerçants, après l’instauration du RSI en 2006, puis du dispositif dit de l’interlocuteur social unique (Isu) en 2008, partagé entre le réseau des Urssaf et le RSI556 (voir tableau ci-après).
 
-###### Tableau n° 31 : unification de la collecte des prélèvements sociaux des artisans-commerçants
-
 <!-- tableau id=p363-t382 pages=363 -->
-Tableau n° 31 : unification de la collecte des prélèvements sociaux des artisans-commerçants
+- **Titre** : Tableau n° 31 : unification de la collecte des prélèvements sociaux des artisans-commerçants
 
 | Prélèvement | Avant 2006 |  | 2006- |  | 2008- |  | Depuis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6578,9 +6177,9 @@ Tableau n° 31 : unification de la collecte des prélèvements sociaux des artis
 | › Cotisations retraite | Ava Organic | RSI |  | Isu (RSI-Urssaf) |  | Urssaf |  |
 | ›› Cotisations maladie | Assurance maladie des professions indépendantes |  |  |  |  |  |  |
 | › Cotisations famille, CSG-CRDS, contribution formation professionnelle | Urssaf | Urssaf |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La collecte des cotisations maladie des professions libérales a également été transférée en 2018 au réseau des Urssaf557.
 
@@ -6590,16 +6189,13 @@ Désormais, seule reste hors du périmètre des Urssaf la collecte des cotisatio
 
 <!-- p. 364 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ##### 2 - L’unification progressive de la collecte des prélèvements sociaux des employeurs de salariés
 
 Quant aux employeurs de salariés, la LFSS 2020 a prévu d’ici 2023 le transfert au réseau des Urssaf de la collecte des cotisations de retraite complémentaire obligatoire (Agirc-Arrco) et d’autres prélèvements qui, cumulés aux prélèvements déjà transférés depuis 2018, représentent un montant supplémentaire de collecte d’un peu plus de 110 Md€ (voir tableau ci-après)559.
 
-###### Tableau n° 32 : transferts de collecte prévus au réseau des Urssaf entre 2018 et 2023 hors travailleurs indépendants
-
 <!-- tableau id=p364-t328 pages=364 -->
-Tableau n° 32 : transferts de collecte prévus au réseau des Urssaf entre 2018 et 2023 hors travailleurs indépendants
+- **Titre** : Tableau n° 32 : transferts de collecte prévus au réseau des Urssaf entre 2018 et 2023 hors travailleurs indépendants
 
 | Prélèvements transférés | Montant en 2019 (en Md€) | Date prévue* |
 | --- | --- | --- |
@@ -6619,13 +6215,12 @@ Tableau n° 32 : transferts de collecte prévus au réseau des Urssaf entre 2018
 | › Contributions légales et conventionnelles à la formation |  | 2021 puis |
 | › professionnelle et à l’apprentissage (loi du 5 septembre 2018) | 9,1 | reporté à 2022 |
 
-* La date prévue correspond à l’année de mise en œuvre opérationnelle du transfert de collecte, qui peut être postérieure à la période d’activité à laquelle elle s’applique. ** Ce montant est inférieur à celui mentionné supra, dans la mesure où il ne comprend pas les cotisations de Nouvelle-Calédonie, de Monaco et des expatriés, la collecte de ces dernières n’ayant pas vocation à être transférée aux Urssaf. Source : Cour des comptes
+- **Note** : * La date prévue correspond à l’année de mise en œuvre opérationnelle du transfert de collecte, qui peut être postérieure à la période d’activité à laquelle elle s’applique. ** Ce montant est inférieur à celui mentionné supra, dans la mesure où il ne comprend pas les cotisations de Nouvelle-Calédonie, de Monaco et des expatriés, la collecte de ces dernières n’ayant pas vocation à être transférée aux Urssaf. Source : Cour des comptes
 <!-- /tableau -->
 
 [^559]: 559 S’il ne s’agit pas au sens strict d’un transfert de collecte, le réseau des Urssaf est également chargé de la mise en œuvre d’ici 2021 de la modulation dans certains secteurs des contributions chômage en fonction du taux de séparation dans l’entreprise.
 
 <!-- p. 365 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6645,7 +6240,6 @@ Recommandé par la Cour562, le transfert aux Urssaf d’ici 2022 de la collecte 
 
 <!-- p. 366 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Dans le régime Agirc-Arrco, les droits à la retraite complémentaire des salariés sont fonction du montant des cotisations déclarées par leurs employeurs. Pour sécuriser les droits à la retraite, l’Agirc-Arrco recalcule les cotisations par salarié à partir notamment de leurs données de rémunération déclarées par la déclaration sociale nominative (DSN). Ces opérations de fiabilisation, essentielles à l’exactitude des droits des salariés au regard des cotisations, doivent impérativement être préservées.
 
@@ -6658,7 +6252,6 @@ Outre le rapprochement préalable des bases de comptes cotisants entre les deux 
 [^564]: 564 Comme décrit dans l’étude d’impact annexée au PLFSS 2020. 565 Pour une présentation détaillée des dysfonctionnements rencontrés lors de la mise en place de l’Isu, voir Cour des comptes, « Le régime social des indépendants et l’interlocuteur social unique », in Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2012, p. 197-230, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 367 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6680,7 +6273,6 @@ En matière de contrôle des entreprises, la Cour a recommandé d’harmoniser l
 
 <!-- p. 368 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ### II - Des gains d’efficacité à mobiliser dans le cadre de l’organisation actuelle de la collecte
 
@@ -6699,16 +6291,13 @@ Ce taux a baissé par rapport à 2015 (il atteignait 1,7 %), du fait principalem
 Le taux de Rar des travailleurs indépendants continue toutefois à dépasser amplement celui des employeurs de salariés du secteur privé (0,7 % en 2019). En 2019, les indépendants représentaient à cet égard près de 50 % des Rar toutes catégories de cotisants confondues, pour seulement 8 % des prélèvements.
 
 <!-- p. 369 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
 369
 
-###### Tableau n° 33 : prélèvements liquidés, restes à recouvrer (Rar) et taux de Rar à 15 mois par catégorie de cotisants au niveau national
-
 <!-- tableau id=p369-t210 pages=369 -->
-Tableau n° 33 : prélèvements liquidés, restes à recouvrer (Rar) et taux de Rar à 15 mois par catégorie de cotisants au niveau national
+- **Titre** : Tableau n° 33 : prélèvements liquidés, restes à recouvrer (Rar) et taux de Rar à 15 mois par catégorie de cotisants au niveau national
 
 |  | Prélèvements liquidés en 2019 (en M€) | Restes à recouvrer y c. taxations d’office568 en 2019 (en M€) | 2015 | Taux de Rar y c. taxations d’office (en %) › 2015 | Taux de Rar y c. taxations d’office (en %) › 2019 | 2015 | Taux de Rar hors taxations d’office (en %) | Taux de Rar hors taxations d’office (en %) › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6719,7 +6308,7 @@ Tableau n° 33 : prélèvements liquidés, restes à recouvrer (Rar) et taux de 
 | Particuliers employeurs* | 325 | 28 |  | 8,1 % | 8,7 % |  | 2,9 % | 3,1 % |
 | Total** | 357 473 | 4 211 |  | 1,7 % | 1,2 % |  | 1,1 % | 0,8 % |
 
-* Hors particuliers employeurs adhérant aux dispositifs simplifiés Cesu et Pajemploi. ** Les montants totaux de prélèvements liquidés et de Rar excèdent la somme des lignes supérieures dans la mesure où ils intègrent des catégories de cotisants résiduelles non représentées dans le tableau (la principale est celle des praticiens et auxiliaires médicaux). Note : les Rar incluent les créances pour lesquelles des délais de paiement ont été accordés. Source : Calculs Cour des comptes, à partir de données transmises par l’Acoss
+- **Note** : * Hors particuliers employeurs adhérant aux dispositifs simplifiés Cesu et Pajemploi. ** Les montants totaux de prélèvements liquidés et de Rar excèdent la somme des lignes supérieures dans la mesure où ils intègrent des catégories de cotisants résiduelles non représentées dans le tableau (la principale est celle des praticiens et auxiliaires médicaux). Note : les Rar incluent les créances pour lesquelles des délais de paiement ont été accordés. Source : Calculs Cour des comptes, à partir de données transmises par l’Acoss
 <!-- /tableau -->
 
 ##### 2 - Une normalisation du recouvrement des artisans-commerçants à achever
@@ -6732,7 +6321,6 @@ Depuis 2011, les Rar des artisans-commerçants s’améliorent graduellement et 
 
 <!-- p. 370 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Graphique n° 34 : taux de restes à recouvrer à 15 mois au niveau national par catégorie de travailleur indépendant, y compris et hors taxations d’office (en %)
 
@@ -6749,7 +6337,6 @@ La performance du réseau des Urssaf est pénalisée par les montants élevés d
 [^569]: 569 Entre janvier et avril 2018, puis entre juillet et octobre 2019.
 
 <!-- p. 371 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6773,7 +6360,6 @@ Un projet de transformation du système d’information cœur de métier intitul
 
 <!-- p. 372 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Après une réorientation dès 2015572, le coût de ce projet, initialement sous-estimé, a été fortement réévalué. Sur le champ des seules dépenses sous-traitées573, le coût du projet est ainsi passé de 124 M€ d’après le plan de transformation du SI recouvrement de décembre 2015 à 163 M€ d’après la Cog État-Acoss 2018-2022 ; ce montant n’a pas été révisé depuis lors.
 
@@ -6788,7 +6374,6 @@ Par ailleurs, pour certains chantiers récemment livrés, la montée en charge s
 [^572]: 572 Alors que le projet consistait initialement en un remplacement complet du SNV2, le choix a été fait en 2015 de procéder plutôt par des évolutions progressives de ce dernier. En 2016, l’Acoss a constaté une charge exceptionnelle de 15 M€ correspondant aux coûts externes immobilisés de développements qui ne seront en définitive pas utilisés. 573 Les dépenses informatiques se décomposent entre les dépenses internes, qui correspondent à des tâches informatiques réalisées par des agents du réseau des Urssaf, et les dépenses externes, réalisées par des prestataires extérieurs.
 
 <!-- p. 373 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6814,7 +6399,6 @@ Le seuil à partir duquel une entreprise ayant plusieurs établissements a l’o
 
 <!-- p. 374 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 En contrepartie, la collecte des près de 340 000 comptes de
 
@@ -6833,7 +6417,6 @@ Par ailleurs, si tous les sites physiques de l’ex-RSI transférés en 2020 ne 
 [^576]: 576 Certaines activités, telles que l’accueil du public, les contrôles sur place ou la gestion des recours amiables et juridictionnels, se prêtent plus difficilement à un regroupement sur un seul site. 577 Sur les 32 sites transférés, 7 ont d’ores et déjà été fusionnés avec un site Urssaf, 6 sites ont vocation à être cédés et 3 sites à être restitués en fin de bail.
 
 <!-- p. 375 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6849,7 +6432,6 @@ Note : à l’exception des centres Cesu (Saint-Étienne) et Pajemploi (Le Puy-e
 
 <!-- p. 376 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Malgré un recours très large aux outils de communication à distance, la multiplicité et la spécialisation inégale des sites dans les Urssaf compliquent le pilotage des activités par les responsables régionaux. Le maintien dans tous les départements de sites de production, qui se consacrent notamment à la gestion courante des comptes cotisants des employeurs privés, devrait ainsi être reconsidéré. Cette évolution des sites de production n’aurait pas de conséquence sur la situation actuelle d’un accueil physique des cotisants dans tous les départements.
 
@@ -6864,7 +6446,6 @@ Les coûts unitaires de collecte présentés chaque année au Parlement en annex
 [^579]: 579 Compte tenu de l’intégration de 350 ETP environ au titre de transferts de collecte. 580 Dont 1 970 ETP au titre de l’ex-RSI, dont 221 transférés au 1er juillet 2019, 102 recrutés entre 2018 et 2019 sous plafond RSI et 1 647 transférés au 1er janvier 2020. 581 Voir le rapport précité sur la collecte des prélèvements versés par les entreprises. 582 Notamment les prélèvements collectés par la DGFiP, la DGDDI et la MSA ou précomptés sur les revenus de remplacement, les encaissements venant d’entités tierces au régime général, les excédents de trésorerie des organismes du régime général et les versements de la Cades quand elle reprend des dettes.
 
 <!-- p. 377 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6886,7 +6467,6 @@ S’agissant des irrégularités sur assiettes déclarées, outre la limitation 
 
 <!-- p. 378 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Sous réserve d’une fiabilité accrue des déclarations, les contrôles sur pièces et sur place de la situation des cotisants pourraient alors être plus nettement orientés vers la répression du travail dissimulé, à l’encontre de cotisants aux pratiques frauduleuses et dont le consentement au prélèvement n’aura pu être obtenu par d’autres moyens.
 
@@ -6901,7 +6481,6 @@ Une récente évolution doit d’ailleurs contribuer à renforcer la portée des
 [^585]: 585 Le développement de telles actions « proactives » à l’égard des contribuables peut être constaté pour la plupart des organismes de collecte au niveau international. Voir pour une présentation : OCDE, The Changing Tax Compliance Environment and the Role of Audit [L’évolution du consentement au prélèvement et le rôle du contrôle], septembre 2017. 586 Voir pour une présentation détaillée : Cour des comptes, « La déclaration sociale nominative : une première étape réussie, une nouvelle impulsion nécessaire », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, p. 321-354, La Documentation française, disponible sur www.ccomptes.fr. 587 Article 18 de la LFSS 2020, dont l’application reste conditionnée à l’adoption d’un décret d’application.
 
 <!-- p. 379 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6923,7 +6502,6 @@ Cette fiabilisation bénéficierait aussi à la détermination des droits aux re
 
 <!-- p. 380 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 La généralisation par les Urssaf de contrôles automatisés de cohérence à grande échelle sur les données de la DSN par salarié apparaît donc indispensable. Le niveau des appels supplémentaires de cotisations qu’effectue Agirc-Arrco, soit environ 1 Md€ par an, afin d’assurer l’adéquation du montant des salaires sur lesquels sont assises les cotisations avec celui des salaires ouvrant des droits à retraite, atteste l’importance de cet enjeu financier, non seulement pour les retraites complémentaires à la suite du transfert de la collecte des cotisations aux Urssaf en 2022, mais aussi pour les branches du régime général elles-mêmes (155,9 Md€ de cotisations patronales et salariales des entreprises du secteur privé en 2019).
 
@@ -6938,7 +6516,6 @@ Au-delà, la suppression de l’obligation de transmission de données agrégée
 [^590]: 590 Article 19 de la LFSS 2020. 591 Déclaration de résultats professionnels, aussi appelée « liasse fiscale ». 592 Par exemple, les motifs de suspension et de fin de contrat de travail comportent respectivement près de 80 et près de 50 valeurs possibles. 593 Aussi appelé code-type de personnel (CTP).
 
 <!-- p. 381 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -6962,16 +6539,13 @@ La rénovation des sites internet du réseau des Urssaf doit à cet égard être
 
 <!-- p. 382 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 La LFSS 2018 prévoyait par ailleurs la création d’un site internet destiné à présenter l’ensemble des instructions et circulaires relatives aux allègements et réductions de prélèvements sociaux596. La mise en ligne de ce site internet, initialement prévue le 1er janvier 2019, interviendrait au mieux courant 2020. Au-delà, l’ensemble des règles applicables aux prélèvements sociaux mériterait d’être rassemblé dans un recueil en ligne, sur le mode du Bulletin officiel des finances publiques (BOFiP).
 
 Par ailleurs, la qualité de la réponse apportée aux sollicitations des cotisants (15 millions de sollicitations en 2019 tous canaux de contact confondus ; voir tableau ci-après) doit être améliorée.
 
-###### Tableau n° 34 : nombre de contacts sollicités par les cotisants toutes catégories au niveau national (en millions)
-
 <!-- tableau id=p382-t349 pages=382 -->
-Tableau n° 34 : nombre de contacts sollicités par les cotisants toutes catégories au niveau national (en millions)
+- **Titre** : Tableau n° 34 : nombre de contacts sollicités par les cotisants toutes catégories au niveau national (en millions)
 
 |  | 2015 | 2017 | 2019 | Évol. 2015-2019 (en %) |
 | --- | --- | --- | --- | --- |
@@ -6981,7 +6555,7 @@ Tableau n° 34 : nombre de contacts sollicités par les cotisants toutes catégo
 | Courriels | 0,82 | 0,94 | 0,95 | \+15 % |
 | Total | 21,73 | 19,11 | 15,05 | -31 % |
 
-* Une même visite en accueil physique, s’agissant notamment des experts-comptables, peut concerner plusieurs cotisants. Source : Calculs Cour des comptes, à partir de données transmises par l’Acoss
+- **Note** : * Une même visite en accueil physique, s’agissant notamment des experts-comptables, peut concerner plusieurs cotisants. Source : Calculs Cour des comptes, à partir de données transmises par l’Acoss
 <!-- /tableau -->
 
 L’enquête annuelle de l’Acoss indique pour 2018 un taux de satisfaction des contacts, hors travailleurs indépendants et cotisants en outre-mer, de 79,6 % tous canaux de contact confondus.
@@ -6995,7 +6569,6 @@ S’agissant de la réponse téléphonique, la capacité à traiter les pics d�
 [^596]: 596 Article 9 de la LFSS 2018.
 
 <!-- p. 383 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -7019,7 +6592,6 @@ Cette évolution permettrait, comme la Cour l’a recommandé599, d’accroître
 
 <!-- p. 384 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 À cet égard, entre 2015 et 2019, les effectifs affectés aux contrôles ont globalement diminué (de 1 679 à 1 585 ETPMA). En leur sein, ceux dévolus aux contrôles d’assiette sur pièces ont augmenté (de 177 à 194), ceux consacrés aux contrôles d’assiette sur place ont baissé (de 1 205 à 1 096) et ceux affectés aux actions de LCTD ont été simplement préservés (passant de 297 à 295). Ces évolutions ont pu amoindrir celle du montant total des redressements, toutes actions de contrôle confondues, qui a stagné à 1,3 Md€ par an entre 2015 et 2018, avant d’augmenter à 1,4 Md€600 en 2019.
 
@@ -7036,7 +6608,6 @@ Renforcer la lutte contre le travail dissimulé appelle enfin un effort accru de
 [^600]: 600 Dont 680 M€ de redressements en 2019 au titre des actions de LCTD, 748 M€ au titre des contrôles comptables d’assiette et 17 M€ au titre des contrôles sur pièces. 601 Ce taux de couverture, toutes actions de contrôle confondues entre le 1er janvier et le 31 juillet 2019, était en moyenne de 2,4 % en outre-mer contre 4,6 % en métropole.
 
 <!-- p. 385 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -7054,7 +6625,6 @@ Au-delà, préalablement à la mise en œuvre d’une saisie conservatoire, il c
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -7067,7 +6637,6 @@ Plus particulièrement, la recherche de l’exhaustivité des prélèvements soc
 Au total, l’avenir du réseau des Urssaf dépendra non seulement de la réussite des transferts de collecte, mais aussi de sa capacité à rationaliser ses moyens et son organisation territoriale, et à améliorer le service rendu aux cotisants dans un contexte économique rendu plus difficile par les conséquences de la crise sanitaire.
 
 <!-- p. 387 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHANTIERS INABOUTIS
 
@@ -7088,7 +6657,6 @@ La Cour formule ainsi les recommandations suivantes :
 \36. réexaminer la pertinence du maintien de sites physiques de production dans chaque département (Acoss).
 
 <!-- p. 389 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Liste des abréviations
 
@@ -7096,14 +6664,12 @@ AAH  ............ Allocation aux adultes handicapés Acoss ............ Agence c
 
 <!-- p. 390 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 CEA ............. Chèque emploi associatif Cesu ............. Chèque emploi service universel CEJ  .............. Contrat enfance jeunesse CEPS ............ Comité économique des produits de santé CNEDiMTS . Commission nationale d’évaluation des dispositifs médicaux et des technologies de santé CHU  ............ Centre hospitalier universitaire CMG ............ Complément de libre choix du mode de garde CMU-C  ....... Couverture maladie universelle complémentaire Cnaf .............. Caisse nationale des allocations familiales Cnam  ........... Caisse nationale de l’assurance maladie Cnav  ............ Caisse nationale d’assurance vieillesse CNAVPL  .... Caisse nationale d’assurance vieillesse des professions libérales CNBF  .......... Caisse nationale des barreaux français CNC  ............ Conseil national de la comptabilité CNDS  .......... Comité de normalisation des données sociales CNDSSTI  .... Caisse nationale déléguée pour la sécurité sociale des travailleurs indépendants CNFE ........... Centre national firmes étrangères CNIEG  ........ Caisse nationale des industries électriques et gazières CNMSS  ....... Caisse nationale militaire de sécurité sociale CNoCP  ........ Conseil de normalisation des comptes publics CNRACL  .... Caisse nationale de retraites des agents des collectivités locales CNSA  .......... Caisse nationale de solidarité pour l’autonomie CNTFS ......... Centres nationaux de gestion des prélèvements sociaux des travailleurs frontaliers exerçant en Suisse CPAM  ......... Caisse primaire d’assurance maladie CPOM  ......... Contrat pluriannuel d’objectifs et de moyens CPRP-RATP  Caisse de prévoyance et de retraite du personnel de la RATP CPRP-SNCF  Caisse de prévoyance et de retraite du personnel de la SNCF CPTS  ........... Communauté professionnelle territoriale de santé CRCF ........... Régime de retraite de la Comédie française CRDS  .......... Contribution pour le remboursement de la dette sociale CROP  .......... Régime de retraite de l’Opéra national de Paris CRPCEN  ..... Caisse de retraite et de prévoyance des clercs et employés de
 
 notaire
 
 <!-- p. 391 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -7113,14 +6679,12 @@ CSG  ............. Contribution sociale généralisée CSIS  ............ Consei
 
 <!-- p. 392 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 FSPOEIE ...... Fonds spécial des pensions des ouvriers des établissements industriels de l’État FSV .............. Fonds de solidarité vieillesse GHT ............. Groupement hospitalier de territoire HAD ............. Hospitalisation à domicile HAS ............. Haute Autorité de santé HCAAM....... Haut conseil pour l’avenir de l’assurance maladie HCFP ........... Haut Conseil des finances publiques Igas ............... Inspection générale des affaires sociales IGF ............... Inspection générale des finances Ircantec......... Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques LFSS ............ Loi de financement de la sécurité sociale LPFP ............ Loi de programmation des finances publiques LPPR ............ Loi de programmation pluriannuelle de la recherche M€ ................ Million d’euros MCO ............ Médecine-chirurgie-obstétrique Md€ .............. Milliard d’euros MDPH .......... Maison départementale des personnes handicapées MSA ............. Mutualité sociale agricole NABM  ........ Nomenclature des actes de biologie médicale NGAP .......... Nomenclature générale des actes professionnels OCDE .......... Organisation de coopération et de développement économiques OGD ............. Objectif global de dépenses médico-sociales Ondam .......... Objectif national des dépenses d’assurance maladie PCG .............. Plan comptable général Paerpa .......... Parcours de santé des personnes âgées en risque de perte d’autonomie Patrim  .......... Base des données relatives à la vente de biens immobiliers PIB ............... Produit intérieur brut PL ................. Professions libérales PLFSS .......... Projet de loi de financement de la sécurité sociale PMSI ............ Programme de médicalisation des systèmes d’information PSU .............. Prestation de service unique Ralfss  .......... Rapport sur l’application des lois de financement de la sécurité
 
 sociale
 
 <!-- p. 393 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -7129,17 +6693,13 @@ LISTE DES ABRÉVIATIONS
 RATP ........... Régie autonome des transports parisiens Ratocem  ...... Rentes accidents du travail des ouvriers civils des établissements militaires RG ................ Régime général RGCU .......... Répertoire de gestion des carrières unique Risp  ............. Régime d’indemnisation des sapeurs-pompiers communaux non professionnels ROBSS ......... Régime obligatoire de base de sécurité sociale RSA .............. Revenu de solidarité active RSI ............... Régime social des indépendants SAE .............. Statistique annuelle des établissements de santé SASPA  ........ Service de l’allocation de solidarité aux personnes âgées SNCF ........... Société nationale des chemins de fer français SNGI ............ Système national de gestion des identifiants SSR .............. Soins de suite et de réadaptation SRE .............. Service des retraites de l’État T2A .............. Tarification à l’activité TESE  ........... Titre emploi service entreprise TO ................ Taxations d’office TVA ............. Taxe sur la valeur ajoutée Uncam .......... Unité nationale des caisses d’assurance maladie Urssaf  .......... Union pour le recouvrement des cotisations de sécurité sociale et d’allocations familiales USLD  .......... Unité de soins de longue durée
 
 <!-- p. 395 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ## Réponses des administrations et organismes concernés
 
 <!-- p. 397 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
-
-#### Sommaire
 
 <!-- tableau id=p397-t204 pages=397 -->
-Sommaire
+- **Titre** : Sommaire
 
 |  |
 | --- |
@@ -7161,7 +6721,6 @@ Sommaire
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE NATIONALE D’ASSURANCE MALADIE (CNAM)
 
@@ -7179,7 +6738,6 @@ En effet, dans l’objectif d’améliorer la fluidité des parcours de soins, n
 
 <!-- p. 400 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Or, on constate actuellement une grande diversité dans la structuration des GHT, la densité de leur maillage territorial et leur articulation avec les établissements médico-sociaux. Ainsi, fin 2019, si le GHT métropolitain moyen couvre une population de 472 000 habitants pour une superficie de 4 340 km2, cette moyenne agrège une grande diversité de situations. En effet, 40 % des GHT ont un périmètre infra-départemental, 30 % départemental et 30 % supra-départemental. Ils sont composés de 2 à 20 établissements, et l’intégration des établissements médico-sociaux (ESMS) demeure marginale, concernant essentiellement les EHPAD.
 
@@ -7194,7 +6752,6 @@ Concernant la recommandation consistant à mettre en place sans attendre, des m�
 La Cnam souscrit à la proposition n° 14 « établir une trajectoire pluriannuelle d’évolution des dépenses de dispositifs médicaux, déclinée à travers un plan de révision des nomenclatures et de réduction de la liste « en sus » articulés avec des objectifs de baisses tarifaires », mais souligne
 
 <!-- p. 401 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 401
 
@@ -7212,7 +6769,6 @@ Enfin, l’Assurance compte parmi ses actions prioritaires celle d’accroître 
 
 <!-- p. 402 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Je souhaiterais enfin préciser quelques points qui ne me semblent pas donner une représentation adéquate de la situation. La Cour note ainsi que malgré des progrès récents, le service médical a pris un retard important par rapport aux CPAM dans le développement d’une culture du reporting et du management par objectif. Or, il me paraît important de souligner la mise en place par le service médical d’un dispositif de contrôle interne unifié ainsi que l’évolution de son système d’information (projet MATIS sur la gestion des indemnités journalières) qui facilitera sa gestion et son reporting.
 
@@ -7225,7 +6781,6 @@ Le rapport préconise d’extraire des Carsat certaines activités (service soci
 S’agissant de l’activité AT-MP, que la Cour suggère de rattacher à la CPAM du chef-lieu de région, plusieurs projets communs aux COG des deux branches relèvent déjà de cette orientation et le rapprochement de ces missions avec celle de la réparation, déjà réalisée en CPAM aujourd’hui, présenterait, il est vrai, une certaine cohérence. Toutefois, il importe de souligner que l’ensemble des ressources et fonctions support des activités en tarification et en prévention est aujourd’hui intriqué dans
 
 <!-- p. 403 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 403
 
@@ -7241,7 +6796,6 @@ La mise en place de caisses interdépartementales paraît en décalage avec les 
 
 <!-- p. 404 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Je tiens enfin à insister sur le fort attachement de la Cnam à une organisation départementale de ses structures, maillage indispensable pour assurer un service public de proximité.
 
@@ -7258,7 +6812,6 @@ Ci-dessous les remarques de la Caisse nationale des allocations familiales sur l
 Le contenu du Chapitre VIII consacré à l’action sociale donne à voir un pan méconnu et pourtant essentiel de l’activité de la Branche famille. Il en explicite les principales caractéristiques, dont sa complexité liée à son caractère partenarial. En effet, l’action sociale et en particulier le soutien aux services aux familles, qui en constitue la part principale, renvoie avant tout à un rôle d’animation, de conviction et de soutien technique et financier des acteurs locaux : collectivités locales,
 
 <!-- p. 405 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 405
 
@@ -7286,7 +6839,6 @@ S’agissant de l’accueil du jeune enfant, première politique publique souten
 
 <!-- p. 406 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Les inégalités territoriales que souligne la Cour sont réelles. Elles mériteraient cependant d’être revues dans leur présentation. En effet, en n’intégrant dans les dépenses que les seuls crédits d’action sociale, la Cour met uniquement en lumière l’apport de la Branche en matière d’accueil collectif, l’accueil individuel étant financé par le Fnpf. Dès lors, en l’état, les inégalités mises en exergue sont plus le reflet des écarts dans la structure de l’offre d’accueil que dans l’implication financière de la branche au profit des 0-3 ans.
 
@@ -7303,7 +6855,6 @@ Consciente des limites des seuls indicateurs relatifs à l’offre d’accueil, 
 Au niveau national, la Branche a engagé des travaux avec un prestataire pour construire un indicateur de tension entre l’offre et la demande, qui est en cours de finalisation. Une fois stabilisé, la branche veillera à sa diffusion dans le réseau et s’attachera à l’intégrer au cours de la prochaine Cog dans les critères d’attribution des aides au développement de structures nouvelles.
 
 <!-- p. 407 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 407
 
@@ -7327,7 +6878,6 @@ Enfin, et au-delà du programme d’évaluation existant qui permet de mesurer r
 
 <!-- p. 408 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Recommandation 24
 
@@ -7348,7 +6898,6 @@ Le modèle de la caisse généraliste et polyvalente a déjà profondément évo
 Par ailleurs, le référentiel de management de la ressource dirigeante a fait l’objet d’une refonte importante en 2019, avec une nouvelle définition
 
 <!-- p. 409 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 409
 
@@ -7370,7 +6919,6 @@ La Cnaf est défavorable à la création de caisses interdépartementales pour p
 
 <!-- p. 410 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 - La départementalisation des Caf n’a été achevée que fin 2017 avec la fusion des Caf de Pau et de Bayonne ; la Cnaf veut désormais capitaliser sur un réseau totalement aligné sur la maille départementale.
 
@@ -7383,7 +6931,6 @@ En revanche, la Cnaf est favorable à l’émergence de caisses communes de séc
 Plus largement, la Cnaf s’inscrit dans les remarques de la Cour visant à intensifier les redistributions d’activité entre Caf au bénéfice de celles affichant des performances satisfaisantes, notamment à travers le dispositif de jumelage de production.
 
 <!-- p. 411 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 411
 
@@ -7397,7 +6944,6 @@ L’article L. 122-9 du code de la sécurité sociale prévoit le cas de figure 
 
 <!-- p. 412 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 <!-- tableau id=p412-t154 pages=412 -->
 |  |
@@ -7415,7 +6961,6 @@ L’Acoss confirme et partage l’exigence de qualité attendue de ce transfert 
 L’extension de cette activité au bénéfice de l’Agirc Arrco sera de nature à étendre à de nouveaux contrôles, en bénéficiant des compétences historiques du partenaire en la matière.
 
 <!-- p. 413 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 413
 
@@ -7437,7 +6982,6 @@ Enfin, l’Acoss relève que l’ensemble des mesures prises pour la maîtrise d
 
 <!-- p. 414 -->
 <!-- entete-page: 414 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### Concernant la rationalisation à poursuivre de l’organisation et des moyens
 
@@ -7452,7 +6996,6 @@ La branche a en effet fait l’expérience depuis plusieurs années du managemen
 Passer de la spécialisation des équipes à l’affirmation d’une nécessité de spécialisation des sites relève d’une représentation du travail surdéterminant le lieu de réalisation des activités et supposant la présence de tous les collaborateurs sur le même site : or, cette représentation est aujourd’hui obsolète, tant par l’expérience de plusieurs années de fonctionnement en management multisites que par le déploiement généralisé et accéléré du télétravail.
 
 <!-- p. 415 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 415
 
@@ -7472,7 +7015,6 @@ La proposition de remettre en cause la présence de sites de production sans « 
 
 <!-- p. 416 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 apporter une réponse satisfaisante aux usagers dans le cadre de rendez-vous peut supposer de recourir à des collaborateurs maîtrisant les transactions réalisées dans le cadre de la production.
 
@@ -7493,7 +7035,6 @@ La rénovation des sites Pajemploi, Tese et Cea est bien inscrite à la feuille 
 Le projet de site internet rassemblant les instructions et circulaires relatives aux prélèvements sociaux constitue bien un projet de recueil en ligne rassemblant les règles relatives aux prélèvements sociaux sur le modèle du BOFIP : la mise en ligne du bulletin officiel de la sécurité sociale – BOSS – est prévue pour le 15 octobre 2020.
 
 <!-- p. 417 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 417
 
@@ -7519,7 +7060,6 @@ La MSA poursuit les travaux de fiabilisation de l’EIRR (Echanges inter-régime
 
 <!-- p. 418 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DU GIE AGIRC-ARRCO
 
@@ -7534,7 +7074,6 @@ Ces travaux de cadrage ont été guidés par la recherche de cohérence dans les
 Il convient de souligner l’importance d’intégrer également au projet la nécessaire mise en place d’un dispositif de fiabilisation au fil de l’eau des données portées par les Déclarations Sociales Nominatives, en particulier individuelles, au plus près de l’acte déclaratif et dans le cadre d’une régularisation progressive tout au long de l’année, ainsi que d’un dispositif d’accompagnement des entreprises dans le but qu’elles fiabilisent leur DSN ou à défaut qu’une DSN de régularisation soit réalisée. Cette intégration est indispensable compte tenu de l’impact, d’une part financier, de ces régularisations pour le régime Agirc-Arrco de l’ordre d’un milliard d’euros par an et, d’autre part sur les droits des salariés grâce à la fiabilisation des données individuelles déclarées. Il faut rappeler que c’est cet aspect fondamental lié à l’individualisation des droits résultant de la déclaration des salaires et du recouvrement des créances qui est à l’origine des difficultés de mise en œuvre des contrôles des cotisations Agirc-Arrco par les Urssaf tel que prévu par la LFSS 2007.
 
 <!-- p. 419 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 419
 
@@ -7562,6 +7101,5 @@ Compte tenu de l’importance de ses ressources humaines actuellement affectées
 
 <!-- p. 420 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2020 – octobre 2020 -->
 
 Enfin, l’Agirc-Arrco entend pleinement jouer dans le schéma cible son rôle de co-traitant de l’Acoss dans le respect du champ de responsabilité de chacun des organismes, d’une part en participant aux opérations de fiabilisations de la DSN aux côtés des équipes des Urssaf et d’autre part en exerçant pleinement ses responsabilités de contrôle des opérations de recouvrement des cotisations ainsi confiées à l’opérateur Acoss.

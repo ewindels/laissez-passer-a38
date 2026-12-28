@@ -37,7 +37,6 @@ errata: []
 # CULTURE
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -355,10 +354,8 @@ Les perspectives du programme Patrimoines s’articulent notamment autour de tro
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -388,10 +385,8 @@ Les perspectives du programme Patrimoines s’articulent notamment autour de tro
 <!-- p. 21 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 21 -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -423,10 +418,8 @@ Les perspectives du programme Patrimoines s’articulent notamment autour de tro
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -453,10 +446,8 @@ Les perspectives du programme Patrimoines s’articulent notamment autour de tro
 <!-- p. 23 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 23 -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,10 +497,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 25 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 25 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -536,10 +525,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p025-t672 pages=25 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2007 | Autorisations d’engagement › Prévues en LFI pour 2008 | Autorisations d’engagement › Ouvertes en 2008 | Crédits de paiement › Ouverts en 2007 | Crédits de paiement › Prévus en LFI pour 2008 | Crédits de paiement › Ouverts en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -553,20 +540,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉ DE RÉPARTITION POUR MESURES GÉNÉRALES
-
 <!-- tableau id=p026-t274 pages=26 -->
-ARRÊTÉ DE RÉPARTITION POUR MESURES GÉNÉRALES
+- **Titre** : ARRÊTÉ DE RÉPARTITION POUR MESURES GÉNÉRALES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11/12/2008 | 27 540 |  | 27 540 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p026-t369 pages=26 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -575,20 +558,16 @@ DÉCRET DE TRANSFERT
 | Total |  | 1 500 000 |  | 2 000 000 |  | 1 400 000 |  | 1 700 000 |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p026-t498 pages=26 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/11/2008 |  |  |  |  | 0 | 6 750 000 | 0 | 6 750 000 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p026-t594 pages=26 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -598,10 +577,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  | 4 587 255 | 16 649 679 | 4 587 255 | 16 099 938 |
 <!-- /tableau -->
 
-### DÉCRET D’ANNULATION
-
 <!-- tableau id=p026-t735 pages=26-27 -->
-DÉCRET D’ANNULATION
+- **Titre** : DÉCRET D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,10 +590,8 @@ DÉCRET D’ANNULATION
 <!-- p. 27 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 27 -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p027-t218 pages=27 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -625,10 +600,8 @@ ARRÊTÉ DE REPORT
 | Total | 21 559 | 266 124 719 | 21 559 | 61 038 838 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p027-t347 pages=27-28 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -724,10 +697,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 29 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 29 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p029-t137 pages=29 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -743,10 +714,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2008 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2008.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (12)
-
-<!-- tableau id=p030-t372 pages=30-31 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
+<!-- tableau id=p030-t372 pages=30-31 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -820,7 +790,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
 <!-- p. 32 -->
 <!-- entete-page: 32 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2008 -->
 
-<!-- tableau id=p032-t124 pages=32 unite="(En millions d’euros)" -->
+<!-- tableau id=p032-t124 pages=32 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage définitif pour 2007 | Chiffrage initial pour 2008 | Chiffrage actualisé pour 2008 |
 | --- | --- | --- | --- |
 | Coût total des dépenses fiscales2 | 146 | 106 | 171 |
@@ -833,10 +805,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p033-t236 pages=33 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -931,7 +901,7 @@ ACTION n° 08 : Acquisition et enrichissement des collections publiques
 ### INDICATEUR 1.1 : Amélioration des procédures de signalement, de protection et de conservation
 
 <!-- tableau id=p036-t262 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -948,7 +918,7 @@ Précisions et fiabilité de l'évaluation de la réalisation Le premier sous-in
 ### INDICATEUR 1.2 : Développement des programmes de travaux d’entretien dans les monuments historiques
 
 <!-- tableau id=p036-t605 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -967,7 +937,7 @@ Au 18/02/09, 26 DRAC ont renseigné l’indicateur pour 2006. La valeur 2006 a �
 ### INDICATEUR 1.3 : Qualité de la maîtrise d’ouvrage Etat
 
 <!-- tableau id=p037-t154 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,7 +962,7 @@ Concernant le développement de la conservation préventive, axe majeur de la po
 ### INDICATEUR 2.1 : Accessibilité physique des collections au public
 
 <!-- tableau id=p038-t648 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1011,7 +981,7 @@ Précisions et fiabilité de l'évaluation de la réalisation 1ère ligne : L’
 ### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p039-t243 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1026,7 +996,7 @@ Précisions et fiabilité de l'évaluation de la réalisation 1ère ligne : Rapp
 ### INDICATEUR 2.3 : Fréquentation des sites Internet relatifs au patrimoine et à l’architecture
 
 <!-- tableau id=p039-t585 pages=39 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1046,7 +1016,7 @@ Précisions et fiabilité de l'évaluation de la réalisation 3ème ligne : La v
 ### INDICATEUR 2.4 : Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p040-t154 pages=40 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1067,7 +1037,7 @@ La diffusion et la transmission des œuvres patrimoniales constituent un axe fon
 ### INDICATEUR 3.1 : Effet de levier de la participation financière de l’Etat dans les travaux de restauration des monuments historiques
 
 <!-- tableau id=p042-t259 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1083,7 +1053,7 @@ L’indicateur a été calculé sur la base du mode de calcul modifié dans le P
 ### INDICATEUR 3.2 : Effet de levier de la part des fonds publics dans l’acquisition de trésors nationaux et d’oeuvres d’intérêt national
 
 <!-- tableau id=p042-t462 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1099,7 +1069,7 @@ Le nombre d’opérations (paiement dans l’année considérée) prises en comp
 ### INDICATEUR 3.3 : Taux de ressources propres des institutions patrimoniales
 
 <!-- tableau id=p042-t634 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1124,10 +1094,8 @@ Le ministère poursuit ses efforts pour mobiliser ses partenaires publics ou pri
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1155,7 +1123,7 @@ Le ministère poursuit ses efforts pour mobiliser ses partenaires publics ou pri
 <!-- /tableau -->
 
 <!-- tableau id=p044-t591 pages=44 -->
-(*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1181,10 +1149,8 @@ Le ministère poursuit ses efforts pour mobiliser ses partenaires publics ou pri
 | FDC et ADP prévus | 120 000 |  | 120 000 |  |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
 <!-- tableau id=p045-t252 pages=45 -->
-ÉVOLUTION DES EMPLOIS
+- **Titre** : ÉVOLUTION DES EMPLOIS
 
 | Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
@@ -1211,7 +1177,7 @@ Lors de la réalisation du projet annuel de performance 2008, les prévisions d�
 Les coûts moyens comprennent les éléments suivants :
 
 <!-- tableau id=p046-t275 pages=46 -->
--la rémunération indiciaire ; - les primes et indemnités ; - les charges sociales, hors contributions au CAS pensions.
+- **Titre** : -la rémunération indiciaire ; - les primes et indemnités ; - les charges sociales, hors contributions au CAS pensions.
 
 | Filières | Entrants | Sortants | Présents |
 | --- | --- | --- | --- |
@@ -1219,16 +1185,14 @@ Les coûts moyens comprennent les éléments suivants :
 | Filière technique et enseignement | 30 536 | 41 279 | 32 940 |
 | Filière accueil, surveillance et magasinage | 24 645 | 25 156 | 26 923 |
 | Filière scientifique | 42 745 | 54 011 | 48 624 |
-<!-- /tableau -->
 
-NB : A l’exception de la filière accueil, surveillance et magasinage, composée uniquement d’agents de catégorie C, la structuration des effectifs par filière d’emploi agrège des catégories statutaires très différentes (A+, A, B et C). Les coûts moyens sont en réalité des coûts composites. Le rapprochement entre les coûts entrants, sortants et coûts moyens doit donc être fait avec prudence. En effet, compte tenu du périmètre restreint des effectifs concernés et de l’absence d’homogénéité de la répartition par corps, les coûts d’emploi peuvent connaître des évolutions atypiques d’une année sur l’autre. En outre, il peut exister, pour certaines filières, un décalage entre les catégories d’emploi sortantes (principalement de catégorie C) et les catégories d’emploi entrantes (essentiellement de catégorie A), ce qui peut expliquer que des coûts sortants soient inférieurs aux coûts moyens ou entrants.
+- **Note** : A l’exception de la filière accueil, surveillance et magasinage, composée uniquement d’agents de catégorie C, la structuration des effectifs par filière d’emploi agrège des catégories statutaires très différentes (A+, A, B et C). Les coûts moyens sont en réalité des coûts composites. Le rapprochement entre les coûts entrants, sortants et coûts moyens doit donc être fait avec prudence. En effet, compte tenu du périmètre restreint des effectifs concernés et de l’absence d’homogénéité de la répartition par corps, les coûts d’emploi peuvent connaître des évolutions atypiques d’une année sur l’autre. En outre, il peut exister, pour certaines filières, un décalage entre les catégories d’emploi sortantes (principalement de catégorie C) et les catégories d’emploi entrantes (essentiellement de catégorie A), ce qui peut expliquer que des coûts sortants soient inférieurs aux coûts moyens ou entrants.
+<!-- /tableau -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p046-t536 pages=46 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP |
 | --- | --- | --- |
@@ -1241,10 +1205,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Sont comptabilisés dans la catégorie « Autres » les emplois affectés aux services à compétence nationale (1 087 ETPT) et les emplois affectés aux établissements publics rattachés au programme Patrimoines (1 542 ETPT).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p046-t720 pages=46-47 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1262,10 +1224,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 47 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 47 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p047-t240 pages=47 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- |
@@ -1296,10 +1256,8 @@ Les hausses de la valeur du point fonction publique au 1er mars 2008 (+0,5% en n
 <!-- p. 48 -->
 <!-- entete-page: 48 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p048-t135 pages=48 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure › Effets extension année pleine mesures 2007 | ETPT concernés | Mois | Coût 2008 | Coût 2008 |  | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1326,10 +1284,8 @@ En 2008, la poursuite de la requalification de la filière surveillance du progr
 
 En 2008, les sorties constatées sur le programme Patrimoines ont représenté 178 ETP, dont 60 ETP au titre des départs à la retraite, pour un solde Entrées/Sorties de -34 ETP. Cet effort de maîtrise de l’emploi public s’est traduit sur le plan des crédits par une économie de 656 407 €. Le GVT positif  réalisé en 2008 est de 1,38 % (le taux moyen du ministère a été utilisé pour tous les programmes), ce qui représente une progression de la masse salariale de 0,87 M€ (hors crédits destinés au CAS pensions) sur le programme Patrimoines.
 
-### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
-
 <!-- tableau id=p048-t656 pages=48 -->
-CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
+- **Titre** : CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
 |  | Réalisation 2007 | LFI 2008 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -1363,7 +1319,7 @@ Cet écart témoigne de la prudence du ministère à s’engager dans des opéra
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p050-t439 pages=50 -->
-Crédits de paiement génération CPER 2000-2006
+- **Titre** : Crédits de paiement génération CPER 2000-2006
 
 | Action | CP 2008 › Prévision | CP 2008 › Consommation | CP sur engagements à couvrir après 2008 › Prévision | CP sur engagements à couvrir après 2008 › Prévision actualisée |
 | --- | --- | --- | --- | --- |
@@ -1373,7 +1329,7 @@ Crédits de paiement génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p050-t538 pages=50 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2008 › Rappel du montant initial | Prévision 2008 › Autorisations d’engagement | Prévision 2008 › Crédits de paiement | Consommation 2008 › Autorisations d’engagement | Consommation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -1384,7 +1340,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p050-t678 pages=50 -->
-Consommation 2008 (synthèse)
+- **Titre** : Consommation 2008 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -1405,10 +1361,8 @@ D’un point de vue général, le rythme d’engagement et de mandatement des cr
 <!-- p. 52 -->
 <!-- entete-page: 52 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t170 pages=52 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1449,10 +1403,8 @@ Tout d’abord, il est à noter que l’échéancier ne tient pas compte des ann
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Patrimoine monumental et archéologique
-
 <!-- tableau id=p054-t204 pages=54 -->
-ACTION n° 01 : Patrimoine monumental et archéologique
+- **Titre** : ACTION n° 01 : Patrimoine monumental et archéologique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1460,10 +1412,8 @@ ACTION n° 01 : Patrimoine monumental et archéologique
 | Crédits de paiement | 21 569 800 | 327 758 178 | 349 327 978 | 22 364 429 | 363 318 352 | 385 682 781 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p054-t320 pages=54 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -1473,10 +1423,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent les personnels servant en administration centrale à la direction de l’architecture et du patrimoine (DAPA), au Palais de l’Elysée et dans les résidences présidentielles, au château de Fontainebleau, au domaine de Compiègne, au Palais Royal et aux Tuileries, ainsi qu’à la direction de la recherche archéologique subaquatique et sous marine de Marseille et au Centre national de la préhistoire de Périgueux. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p054-t517 pages=54 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1485,10 +1433,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 1 000 |  | 1 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p054-t641 pages=54 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1500,10 +1446,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 55 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p055-t150 pages=55 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1521,7 +1465,7 @@ Prévision 2008 (y compris prévision de
 Exécution 2008
 
 <!-- tableau id=p055-t333 pages=55 -->
-fonds de concours)
+- **Titre** : fonds de concours)
 
 |  | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -1540,7 +1484,7 @@ Au global, l’écart entre l’exécution et la prévision en AE (- 34 M€) r�
 ### I CREDITS MONUMENTS HISTORIQUES
 
 <!-- tableau id=p056-t144 pages=56 -->
-Tableau général des crédits consacrés à la conservation, à l’entretien et à la restauration des monuments historiques
+- **Titre** : Tableau général des crédits consacrés à la conservation, à l’entretien et à la restauration des monuments historiques
 
 | (En millions d’euros) | Prévision 2008 › AE | Prévision 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
 | --- | --- | --- | --- | --- |
@@ -1561,9 +1505,9 @@ Tableau général des crédits consacrés à la conservation, à l’entretien e
 | Fonds de concours MH | 9,80 | 15,85 | Sans objet | Sans objet |
 | Sous-total crédits non budgétaires | 9,80 | 15,85 | Sans objet | Sans objet |
 | Total Monuments historiques | 334,56 | 303,82 | 252,52 | 286,94 |
-<!-- /tableau -->
 
-NB : les crédits d’entretien et de restauration des monuments nationaux affectés au Centre des monuments nationaux (CMN) figurent dans l’exécution ci-dessus dès lors qu’ils ont été consommés par les DRAC et le SNT. La subvention globale d’entretien et d’investissement versée au CMN (31,43 M€ en AE=CP) n’apparaît donc pas en tant que telle. Elle n’est pas comptabilisée dans l’exécution, sauf à hauteur de sa consommation dans les services.
+- **Note** : les crédits d’entretien et de restauration des monuments nationaux affectés au Centre des monuments nationaux (CMN) figurent dans l’exécution ci-dessus dès lors qu’ils ont été consommés par les DRAC et le SNT. La subvention globale d’entretien et d’investissement versée au CMN (31,43 M€ en AE=CP) n’apparaît donc pas en tant que telle. Elle n’est pas comptabilisée dans l’exécution, sauf à hauteur de sa consommation dans les services.
+<!-- /tableau -->
 
 ### A) Crédits monuments historiques « hors grands projets »
 
@@ -1647,7 +1591,7 @@ Le montant total des autres crédits affectés au patrimoine monumental s’él�
 Les dépenses de fonctionnement courant (crédits centraux) ont été exécutés comme suit :
 
 <!-- tableau id=p059-t579 pages=59 -->
-Prévision LFI Exécution
+- **Titre** : Prévision LFI Exécution
 
 | Destination des crédits | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -1683,10 +1627,8 @@ Les crédits déconcentrés ont permis de financer en région des opérations de
 | Crédits de paiement | 2 055 284 | 23 904 087 | 25 959 371 | 2 649 139 | 25 485 332 | 28 134 471 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p060-t554 pages=60 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -1696,10 +1638,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent les personnels servant en administration centrale à la direction de l’architecture et du patrimoine (DAPA) et au musée des monuments français au sein de la Cité de l’architecture et du patrimoine. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t728 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1721,10 +1661,8 @@ Les crédits déconcentrés, exécutés à hauteur de 0,3 M€ en AE et 1,5 M€
 
 Les dépenses en subventions pour charges de service public ont concerné majoritairement la Cité de l’architecture et du patrimoine (CAPA) et ont été exécutées à hauteur de 14,96 M€ en AE=CP, soit la prévision LFI, impact de la régulation budgétaire déduit. Ouverte en septembre 2007, la CAPA a enregistré 299.289 entrées (gratuités et payantes) en 2008.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p061-t476 pages=61 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1733,10 +1671,8 @@ DÉPENSES D’INVESTISSEMENT
 
 2,3 M€ en AE ont été engagées en dépenses d’investissement par les DRAC en faveur des opérations d'étude des plans de sauvegarde et de mise en valeur. En effet, malgré une prévision en dépenses de fonctionnement courant, la nature pluriannuelle de ces opérations, dont la durée s’échelonne sur plus de cinq ans au total (tranche ferme et 1 ou 2 tranche conditionnelles confondues), explique la décision de certaines DRAC d’engager les AE en dépenses d’investissement.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t652 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1768,10 +1704,8 @@ Au global, les crédits d’intervention, prévus à hauteur de 4,9 M€ en AE=C
 | Crédits de paiement | 96 777 779 | 354 028 117 | 450 805 896 | 91 721 512 | 352 642 190 | 444 363 702 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p062-t556 pages=62 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -1786,10 +1720,8 @@ Ces effectifs recouvrent les personnels servant en administration centrale à la
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t193 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1847,7 +1779,7 @@ Les dépenses de fonctionnement courant ont permis de financer :
 Ces dépenses de fonctionnement comprennent également une partie des dépenses de restauration des services à compétence nationale, prévues en crédits d’investissement en LFI mais exécutées en dépenses de fonctionnement lorsque les opérations ne sont pas pluriannuelles. La fongibilité exercée s’élève à 3 M€ en CP. En 2008, 1,5 M€ en AE=CP ont abondé les crédits centraux de fonctionnement courant, majoritairement au titre de recettes perçues par la réunion des musées nationaux (RMN) pour le compte des SCN, reversées par voie de fonds de concours sur le budget du ministère. Subventions pour charge de service public
 
 <!-- tableau id=p064-t356 pages=64 -->
-Les subventions pour charge de service public ont été exécutées de la façon suivan
+- **Titre** : Les subventions pour charge de service public ont été exécutées de la façon suivan
 
 | Opérateur | Prévision › AE | Prévision › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -1873,10 +1805,8 @@ Par ailleurs, 0,7 M€ en AE=CP ont été versés en subventions pour charge de 
 <!-- p. 65 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 65 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p065-t250 pages=65 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1894,10 +1824,8 @@ Les dépenses d’investissement ont permis de financer en 2008 :
 
 - la subvention de la réunion des musées nationaux (RMN) pour les acquisitions des SCN, qui a été prévue en LFI dans l’action 08 « Acquisitions et enrichissement des collections publiques » à hauteur de 2,2 M€ en AE=CP. L’écart en AE avec la LFI (- 13,1 M€) montre que tous les engagements prévus n’ont pas eu lieu. La majeure partie des AE a en effet fait l’objet d’affectation en faveur de projets tels que le réaménagement et l’extension du musée Picasso (cf. supra).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t609 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1933,10 +1861,8 @@ Les crédits centraux ont été exécutés à hauteur de 4,6 M€ en AE=CP confo
 | Crédits de paiement | 29 960 897 | 42 189 130 | 72 150 027 | 28 039 298 | 42 428 393 | 70 467 691 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p066-t751 pages=66 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -1949,10 +1875,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent les personnels servant en administration centrale à la direction des archives de France (DAF), dans les services à compétence nationale en dépendant sur les sites de Paris, Fontainebleau, Aix-en-Provence, Espeyran, Roubaix et Pierrefitte-sur-Seine. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p067-t243 pages=67 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1967,10 +1891,8 @@ Les crédits exécutés en fonctionnement courant en 2008 ont permis de financer
 
 - les chantiers connexes du projet de Pierrefitte-sur-Seine (chantier des fonds, système d’information archivistique et dématérialisation des instruments de recherche), à hauteur de 3,3 M€ en AE et 2,0 M€ en CP. L’imputation comptable en fonctionnement est liée à la nature des prestations effectuées dans le cadre des chantiers connexes (marchés de dépoussiérage et de conditionnement, assistance à maîtrise d’ouvrage, assistance juridique). En AE, les crédits non utilisés au profit des services déconcentrés en dépenses d’intervention ont majoritairement permis ce redéploiement. En CP, les crédits ont été fongibilisés à partir des crédits prévus en dépenses d’investissement pour les chantiers connexes. Par ailleurs, 0,6 M€ en CP ont été exécutés par le service national des travaux en faveur du désamiantage du bâtiment dit « Peigne » au centre des archives contemporaines de Fontainebleau. Les crédits avaient été budgétés en dépenses d’investissement mais ont été exécutés en dépenses de fonctionnement pour des raisons d’imputation comptable (obligation réglementaire). Les subventions pour charges de service public ont été exécutées à hauteur de 0,2 M€ en AE=CP conformément à la prévision LFI afin de financer les projets de la cité de l’architecture et du patrimoine et de la réunion des musées nationaux qui participent à la conservation d’archives.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p067-t665 pages=67 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2002,10 +1924,8 @@ L’écart avec la prévision LFI est de 2,2 M€ en AE et 1,3 M€ en CP (rése
 
 Les crédits exécutés à hauteur de 0,4 M€ en CP, conformément à la prévision LFI en CP, ont permis de financer la restauration des couvertures et des charpentes au château d’Espeyran où se trouve le Centre national du microfilm et de numérisation.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p068-t583 pages=68 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2035,10 +1955,8 @@ En AE, réserve de précaution déduite, 3,9 M€ n’ont pas été engagés si 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p069-t522 pages=69 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2055,10 +1973,8 @@ Les dépenses de fonctionnement ont permis de financer :
 <!-- p. 70 -->
 <!-- entete-page: 70 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p070-t150 pages=70 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2085,10 +2001,8 @@ Les crédits déconcentrés, exécutés à hauteur de 2,6 M€ en AE et 2,7 M€
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p070-t622 pages=70 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2101,10 +2015,8 @@ La subvention pour charges de service public versée à la Cinémathèque franç
 <!-- p. 71 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p071-t150 pages=71 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2113,10 +2025,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits consacrés en 2008 par le service national des travaux au fort de Saint-Cyr-l’Ecole ont permis l’engagement et le paiement des travaux sur le premier bâtiment de stockage de films à hauteur de 3,8 M€ en AE et 1,2 M€ en CP. Le financement en AE a été permis par fongibilité exercée à partir des autres actions du programme.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t302 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2133,10 +2043,8 @@ Les crédits ont été exécutés en totalité en administration déconcentrée.
 | Crédits de paiement | 1 659 014 | 2 281 500 | 3 940 514 | 1 660 091 | 2 346 339 | 4 006 430 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p071-t592 pages=71 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -2151,20 +2059,16 @@ Ces effectifs recouvrent les personnels servant à la délégation générale à
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p072-t193 pages=72 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  | 4 800 |  | 4 800 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p072-t295 pages=72 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2211,10 +2115,8 @@ L’année 2008 a été marquée par la Présidence française de l'Union europ�
 | Crédits de paiement | 517 008 | 18 616 905 | 19 133 913 | 503 992 | 14 137 109 | 14 641 101 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p073-t351 pages=73 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -2224,10 +2126,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent des personnels servant à la direction des musées de France (DMF). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p073-t526 pages=73 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2235,7 +2135,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p073-t617 pages=73 -->
-Les subventions pour charges de service public versées pour les acquisitions ont concerné les opérateurs suivants :
+- **Titre** : Les subventions pour charges de service public versées pour les acquisitions ont concerné les opérateurs suivants :
 
 | Secteurs | + | Prévision › AE | Prévision › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2259,10 +2159,8 @@ Les subventions pour charges de service public versées pour les acquisitions on
 
 La subvention d’acquisition pour le Centre des monuments nationaux (CMN) avait fait l’objet d’un versement anticipé en gestion 2007. Par ailleurs, ont été exécutées en subventions pour charges de service public les crédits du fonds du patrimoine alloués aux opérateurs. En 2008 ont été concernés le CNAC-GP, le musée Guimet, la bibliothèque nationale de France (BNF) en plus de leurs crédits prévus en LFI en catégorie 32, ainsi que le musée de la musique, le château de Versailles, le musée du Louvre et la Comédie française. Les crédits avaient été budgétés en dépenses d’intervention en LFI 2008 sur la ligne fonds du patrimoine, destinée à abonder les autres catégories en fonction des décisions d’acquisitions prises par le ministère.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p074-t274 pages=74 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2277,10 +2175,8 @@ Les dépenses d’investissement ont permis de financer en 2008 :
 
 - une acquisition en faveur du patrimoine monumental (0,1 M€ en AE=CP). Les crédits d’acquisition de la réunion des musées nationaux pour le compte des SCN ont été exécutés à hauteur de 2,2 M€ en AE=CP en dépenses d’investissement sur l’action 03 alors qu’ils ont été prévus en action 08 en LFI.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t479 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2299,10 +2195,8 @@ Les dépenses d’intervention ont permis de financer en 2008 :
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p075-t221 pages=75 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2317,7 +2211,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p075-t440 pages=75 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 (RAP) | Prévision 2008 * (Budget prévisionnel) | Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- |
@@ -2328,15 +2222,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | › - sous plafond d'emplois opérateurs |  | 11 286 | 11 089 |
 | › - hors plafond d'emplois opérateurs |  | 95 | 93 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p075-t661 pages=75-76 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › par ce › ETP (2) sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › par ce › ETP (2) sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,10 +2270,9 @@ Concernant le CMN, le PAP 2009 indiquait un plafond d'emploi de 909 ETPT établi
 
 ### BIBLIOTHÈQUE NATIONALE DE FRANCE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p077-t250 pages=77 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p077-t250 pages=77 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2398,7 +2289,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p077-t477 pages=77 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -2413,7 +2304,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p077-t650 pages=77 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -2434,8 +2325,9 @@ Les ressources de l'État intègrent en 2008 en fonctionnement une subvention ex
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p078-t217 pages=78 unite="(en milliers d’euros)" -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p078-t217 pages=78 -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 |  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Fonctionnement | Intervention | Intervention |  | Investissement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2450,7 +2342,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  |  | 7 |  |  |  | 7 |  | 7 |
 | › - rémunérés par l'État par ce programme |  |  |  |  | 7 |  |  |  | 7 |  | 7 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 La BnF a enregistré au cours de l’année 2008 un très bon niveau de fréquentation des salles de lecture de la bibliothèque de recherche, avec 388 574 entrées, soit une progression de 3,4% par rapport à 2007, résultant à la fois d’un bon maintien de la fréquentation des salles de Richelieu, malgré le démarrage des travaux de rénovation du Quadrilatère, et d’une forte progression des entrées des salles du Rez-de-Jardin du site François-Mitterrand. Cette progression de la fréquentation des salles de recherche s’accompagne d’un maintien à un niveau élevé de la satisfaction des lecteurs. L’année 2008 aura été marquée en revanche par une nouvelle diminution de la fréquentation des salles de la bibliothèque d’étude du site François-Mitterrand (559 000 entrées contre 578 000 en 2007). Forte de ce constat, la BnF a engagé une réflexion sur une réforme du Haut-de-Jardin, portant tant sur l'offre documentaire que sur les services proposés. Les résultats de fréquentation des expositions programmées par la BnF sur ses différents sites ont également été très favorables (255 000 visiteurs en 2008, contre 175 500 en 2007), portés par les succès des expositions l’Enfer de la Bibliothèque, Prenez soin de vous (Sophie Calle) et Daumier. La fréquentation de la bibliothèque numérique Gallica enregistre aussi de très bons résultats, en particulier sa version enrichie de nouvelles fonctionnalités Gallica 2 mise en ligne à partir d’octobre 2007 (1 135 000 visites et 22,7 millions de pages vues pour Gallica 2 sur l’année 2008 et un quasi doublement de la fréquentation moyenne par jour entre le premier et le dernier trimestre 2008). Soutenue par les programmes de numérisation en nombre des imprimés et de la presse, l’offre de documents disponibles dans Gallica s’est fortement enrichie tout au long de l’année pour atteindre en fin d’année 87 000 ouvrages numérisés, 2 200 titres de périodiques et revues (représentant près de 340 000 fascicules), 230 000 documents iconographiques, près de 5 000 cartes et plans et plus de 500 documents sonores. A ces fonds de la BnF s’ajoutent 4 500 documents issus des fonds d’autres bibliothèques et près de 5 000 ouvrages sous droits mis à disposition des internautes dans le cadre d’un partenariat avec les éditeurs. L’année 2008 aura également vu l’ouverture de la bibliothèque numérique Europeana, dont la BnF constitue le premier contributeur européen.
@@ -2468,10 +2360,9 @@ L’écart entre les crédits votés en LFI 2008 et l’exécution fait apparaî
 
 - une mise en réserve de 5,89M€ en CP et 5,8M€ en AE qui s'est traduite par une annulation de crédits. Comme en 2007, la BnF connaît une vacance d’environ 3,5% au regard de son plafond d’emplois. Si le recrutement sans concours de 40 magasiniers au 1er avril a permis de réduire la vacance importante de cette catégorie de personnel, le différentiel persistant entre plafond et exécuté s'explique, outre la vacance frictionnelle classique, par une forte mobilité et un nombre plus important que prévu de départs à la retraite qui n'ont pas tous fait l'objet d'un remplacement. CENTRE DES MONUMENTS NATIONAUX
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p079-t595 pages=79 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p079-t595 pages=79 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2494,7 +2385,7 @@ La différence entre 2007 et 2008 s’explique par la rebudgétisation en 2008 d
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p080-t155 pages=80 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -2509,7 +2400,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p080-t328 pages=80 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -2527,8 +2418,9 @@ En section de fonctionnement, les 599 K€ inscrits en « autres subventions » 
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p080-t560 pages=80 unite="(en milliers d’euros)" -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p080-t560 pages=80 -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 |  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2542,9 +2434,8 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 469 |  | 474 |  | 431 |
 | › - rémunérés par l'État par ce programme |  |  |  | 469 |  | 474 |  | 431 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
-
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 <!-- /tableau -->
 
 <!-- p. 81 -->
@@ -2590,10 +2481,9 @@ DAPA ; pour la même opération, une subvention de 10 K€ a été versée par l
 
 ### CENTRE NATIONAL D’ART ET DE CULTURE - GEORGES POMPIDOU
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p083-t193 pages=83 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p083-t193 pages=83 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2614,7 +2504,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p083-t483 pages=83 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -2629,7 +2519,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p083-t656 pages=83 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -2646,8 +2536,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p084-t174 pages=84 unite="(en milliers d’euros)" -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p084-t174 pages=84 -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation › 55 960 45 305 55 214 47 522 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 55 960 45 305 55 214 47 522 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 55 960 45 305 55 214 47 522 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) |  | Intervention | Intervention › Prévision 2008 * (Budget prévisionnel) | Investissement | 6 902 108 167 7 141 109 877 Réalisation 2008 (Compte financier) | Total › 6 902 108 167 7 141 109 877 Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2655,7 +2546,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Emplois (ETP) rémunérés par l'opérateur |  |  |  |  | 1 090 |  |  | 1 089 |
 | › - sous plafond opérateurs |  |  |  |  | 1 090 |  |  | 1 089 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 L'année 2008 aura été marquée pour le Centre Pompidou par les événements suivants, qui traduisent la vocation pluridisciplinaire de l'établissement. En 2008, la fréquentation du Centre Pompidou (hors BPI) a atteint 3,9 millions de visiteurs, soit un niveau comparable au résultat de l'année 2007. Cette stabilité globale masque en réalité le grand succès de la fréquentation du musée national d'art moderne et des galeries d'expositions : Traces du sacré, L’atelier de Giacometti, Futurisme (plus 6,3 % entre 2007 et 2008 soit 2,749 millions de visiteurs en 2008 contre 2,586 en 2007). Le dynamisme de la fréquentation du musée et des expositions est contrebalancé par un recul sensible de la fréquentation des autres espaces et activités proposées par le Centre (-15,6% soit 1,132 millions de visiteurs en 2008 contre 1,310 en 2007). Il faut souligner que cet excellent résultat pour le MNAM a été obtenu en dépit d'une révision en cours d’année de la programmation, avec le report de l’exposition dédiée à Calder au printemps 2009 et son remplacement par une présentation du travail de l’architecte Dominique Perrault. La politique scientifique du musée s’est poursuivie en 2008, notamment par une politique dynamique d’enrichissement des collections. Le Centre Pompidou a affiné ses études et sa réflexion autour du renouvellement de ses treize centrales d’air. Leur remplacement accompagné d’une opération de désamiantage s’impose comme la seule réponse technique à la vétusté de ces installations. L’année 2008 a permis également d’avancer la réflexion autour du choix du statut de l’antenne Centre Pompidou Metz, en liaison avec les collectivités concernées. La réalisation du bâtiment avance dans le respect des délais et de l’enveloppe redéfinis en 2007, et la livraison est prévue pour le second semestre 2009. Une manifestation de préfiguration intitulée Constellation est prévue à Metz en octobre 2009. Analyse des écarts
@@ -2681,10 +2572,9 @@ Pompidou et ses partenaires ;
 
 Concernant les emplois, la différence entre le budget prévisionnel 2008 et l'exécution correspond à une vacance frictionnelle quasiment nulle (moins de 0,1%). Enfin, le résultat du musée présente un déficit de 180 K€, inférieur d’un quart aux prévisions. MUSÉE DU LOUVRE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p085-t270 pages=85 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p085-t270 pages=85 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2703,7 +2593,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p085-t524 pages=85 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -2718,7 +2608,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p085-t698 pages=85 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -2735,8 +2625,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p086-t209 pages=86 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p086-t209 pages=86 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,10 +2647,8 @@ Précisions méthodologiques
 
 Prévision : hors dotation aux amortissements (8,8 M€) Exécution : hors dotation aux amortissements (11,5 M€)
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p086-t447 pages=86 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 (RAP) | Prévision 2008 * (Budget prévisionnel) | Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- |
@@ -2770,7 +2659,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Autres emplois (ETPT) en fonction dans l’opérateur | 16 | 12 | 10 |
 | › - rémunérés par l'État par ce programme | 16 | 12 | 10 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 L'année 2008 aura été marquée pour le musée du Louvre par les événements suivants, qui confortent l'élargissement des missions de l'opérateur. L’établissement a atteint un niveau de fréquentation historique en 2008 avec 8,5 millions de visiteurs (+2% par rapport à 2007), dont 5,7 millions de payants. L’objectif de 7 millions de visiteurs inscrit dans le contrat de performance est ainsi largement dépassé. Cette augmentation recouvre à la fois une baisse de la fréquentation des collections permanentes (-1%), une première depuis cinq ans, et un succès non démenti des expositions temporaires. La baisse de la fréquentation des collections permanentes s’est fait ressentir au second semestre 2008 (–4%), et s’explique par un recul très net des publics touristiques ouest-européens et états-uniens, en grande partie compensé par une très bonne fréquentation des touristes d’Amérique latine et d’Australie. La politique scientifique du musée s’est poursuivie en 2008, notamment par une politique dynamique d’enrichissement des collections. Ainsi, 110 œuvres nouvelles représentant une valeur totale de plus de 25 M€ ont intégré les collections du musée.
@@ -2844,10 +2733,8 @@ DE L’EQUIPEMENT
 <!-- p. 89 -->
 <!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 175 Patrimoines 89 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p089-t158 pages=89 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2008 Crédits directs y.c. FDC et ADP | LFI 2008 après ventilation interne | LFI 2008 après ventilation externe |
 | --- | --- | --- | --- |
@@ -3090,10 +2977,8 @@ Au titre du programme Création, les perspectives s'articulent autour de deux ax
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p102-t254 pages=102 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3112,10 +2997,8 @@ Au titre du programme Création, les perspectives s'articulent autour de deux ax
 | Total des AE consommées |  |  | 55 685 086 | 314 021 800 | 5 754 175 | 428 964 401 | 804 425 462 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p102-t518 pages=102 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3139,10 +3022,8 @@ Au titre du programme Création, les perspectives s'articulent autour de deux ax
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p103-t255 pages=103 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3158,10 +3039,8 @@ Au titre du programme Création, les perspectives s'articulent autour de deux ax
 | Total des AE consommées |  |  | 55 570 682 | 314 482 546 | 6 557 334 | 412 343 585 |  | 788 954 147 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p103-t481 pages=103 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3199,10 +3078,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 105 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 131 Création 105 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p105-t236 pages=105 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3228,10 +3105,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p105-t652 pages=105 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2007 | Autorisations d’engagement › Prévues en LFI pour 2008 | Autorisations d’engagement › Ouvertes en 2008 | Crédits de paiement › Ouverts en 2007 | Crédits de paiement › Prévus en LFI pour 2008 | Crédits de paiement › Ouverts en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3245,30 +3120,24 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p106-t274 pages=106 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 12/11/2008 | 0 | 6 750 000 | 0 | 6 750 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p106-t369 pages=106 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/11/2008 |  |  |  |  | 2 909 920 |  | 2 909 920 |  |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p106-t465 pages=106 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3277,10 +3146,8 @@ ARRÊTÉ DE REPORT
 | Total |  | 9 406 430 |  | 5 656 917 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p106-t594 pages=106-107 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3331,20 +3198,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 107 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 131 Création 107 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p107-t542 pages=107 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/12/2008 | 0 | 41 300 | 0 | 41 300 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p107-t637 pages=107 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3360,10 +3223,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2008 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2008. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2008.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (8)
-
-<!-- tableau id=p108-t342 pages=108-109 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
+<!-- tableau id=p108-t342 pages=108-109 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -3422,10 +3284,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- p. 109 -->
 <!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 131 Création 109 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p109-t419 pages=109-110 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p109-t419 pages=109-110 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
@@ -3472,10 +3333,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p111-t236 pages=111 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3542,7 +3401,7 @@ ACTION n° 04 : Économie des professions et des industries culturelles
 ### INDICATEUR 1.1 : Renouvellement des bénéficiaires des commandes, des acquisitions et des aides à la création
 
 <!-- tableau id=p114-t274 pages=114 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3556,7 +3415,7 @@ Compte tenu de la date de finalisation des rapports d’activité des structures
 ### INDICATEUR 1.2 : Renouvellement des équipes artistiques aidées (conventionnement et aides à projet)
 
 <!-- tableau id=p114-t510 pages=114 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3573,7 +3432,7 @@ Sources des données : Application OPUS DRAC En 2007 et 2008, 22 DRAC ont rensei
 ### INDICATEUR 1.3 : Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p115-t166 pages=115 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3589,7 +3448,7 @@ La formule de cet indicateur a été modifiée lors de l'élaboration du PAP 200
 ### INDICATEUR 1.4 : Nombre de nouveaux titres publiés dans les secteurs de vente lente
 
 <!-- tableau id=p115-t458 pages=115 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3610,7 +3469,7 @@ Le deuxième indicateur mesure le renouvellement des compagnies aidées au titre
 ### INDICATEUR 2.1 : Équilibre financier des opérateurs
 
 <!-- tableau id=p116-t612 pages=116 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3631,7 +3490,7 @@ N1 = Théâtre en ordre de marche; N2 = Total des charges inscrites au budget de
 ### INDICATEUR 2.2 : Garantie de l’emploi artistique
 
 <!-- tableau id=p117-t204 pages=117 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3646,7 +3505,7 @@ Sources des données : Pour la DMDTS, comptes financiers de l’Opéra national 
 ### INDICATEUR 2.3 : Effort de conventionnement avec les structures subventionnées
 
 <!-- tableau id=p117-t467 pages=117 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3660,7 +3519,7 @@ Sources des données : application OPUS DRAC Le périmètre de l’indicateur po
 ### INDICATEUR 2.4 : Optimisation de la procédure de traitement des demandes de subvention
 
 <!-- tableau id=p117-t667 pages=117 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3687,7 +3546,7 @@ Les conventions d’objectifs avec les structures, et leur évaluation, constitu
 ### INDICATEUR 3.1 : Fréquentation des lieux subventionnés
 
 <!-- tableau id=p119-t466 pages=119 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3706,7 +3565,7 @@ Compte tenu de la date de finalisation des rapports d’activité des structures
 ### INDICATEUR 3.2 : Niveau de fréquentation payante des lieux subventionnés
 
 <!-- tableau id=p120-t154 pages=120 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3720,7 +3579,7 @@ Compte tenu de la date de finalisation des rapports d’activité des structures
 ### INDICATEUR 3.3 : Fréquentation des lieux subventionnés par le public scolaire
 
 <!-- tableau id=p120-t383 pages=120 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3742,7 +3601,7 @@ En ce qui concerne les réseaux déconcentrés, la fréquentation payante se mai
 ### INDICATEUR 4.1 : Effort de diffusion territoriale
 
 <!-- tableau id=p121-t553 pages=121 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3760,7 +3619,7 @@ Compte tenu de la date de finalisation des rapports d’activité des structures
 ### INDICATEUR 4.2 : Part de marché des commerces culturels indépendants
 
 <!-- tableau id=p122-t154 pages=122 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3774,7 +3633,7 @@ Sources des données : enquête annuelle TN-Sofres sur les achats de livres, ré
 ### INDICATEUR 4.3 : Efficacité du soutien à l’exportation des industries culturelles (livres et disques)
 
 <!-- tableau id=p122-t318 pages=122 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3793,10 +3652,8 @@ L’objectif consiste à améliorer la diffusion et la circulation des œuvres e
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p124-t221 pages=124 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3818,7 +3675,7 @@ L’objectif consiste à améliorer la diffusion et la circulation des œuvres e
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- tableau id=p124-t552 pages=124 -->
-Total des autorisations de fongibilité asymétrique délivrées au programme : 44 000 DÉPENSES DE PERSONNEL
+- **Titre** : Total des autorisations de fongibilité asymétrique délivrées au programme : 44 000 DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3843,10 +3700,8 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- p. 125 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 125 -->
 
-### ÉVOLUTION DES EMPLOIS
-
 <!-- tableau id=p125-t150 pages=125 -->
-ÉVOLUTION DES EMPLOIS
+- **Titre** : ÉVOLUTION DES EMPLOIS
 
 | Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
@@ -3862,7 +3717,7 @@ Pour 2008, la consommation d'emplois du programme s'établit à 1.058 ETPT : 295
 Les coûts moyens comprennent les éléments suivants :
 
 <!-- tableau id=p125-t411 pages=125 -->
--la rémunération indiciaire ; - les primes et indemnités ; - les charges sociales, hors contributions au CAS pensions.
+- **Titre** : -la rémunération indiciaire ; - les primes et indemnités ; - les charges sociales, hors contributions au CAS pensions.
 
 | Filières | Entrants | Sortants | Présents |
 | --- | --- | --- | --- |
@@ -3870,16 +3725,14 @@ Les coûts moyens comprennent les éléments suivants :
 | Filière technique et enseignement | 30 536 | 41 279 | 32 940 |
 | Filière accueil, surveillance et magasinage | - | 25 156 | 26 923 |
 | Filière scientifique | 42 745 | 54 011 | 48 624 |
-<!-- /tableau -->
 
-NB : A l’exception de la filière accueil, surveillance et magasinage, composée uniquement d’agents de catégorie C, la structuration des effectifs par filière d’emploi agrège des catégories statutaires très différentes (A+, A, B et C). Les coûts moyens sont en réalité des coûts composites. Le rapprochement entre les coûts entrants, sortants et coûts moyens doit donc être fait avec prudence. En effet, compte tenu du périmètre restreint des effectifs concernés et de l’absence d’homogénéité de la répartition par corps, les coûts d’emploi peuvent connaître des évolutions atypiques d’une année sur l’autre. En outre, il peut exister, pour certaines filières, un décalage entre les catégories d’emploi sortantes (principalement de catégorie C) et les catégories d’emploi entrantes (essentiellement de catégorie A), ce qui peut expliquer que des coûts sortants soient inférieurs aux coûts moyens ou entrants.
+- **Note** : A l’exception de la filière accueil, surveillance et magasinage, composée uniquement d’agents de catégorie C, la structuration des effectifs par filière d’emploi agrège des catégories statutaires très différentes (A+, A, B et C). Les coûts moyens sont en réalité des coûts composites. Le rapprochement entre les coûts entrants, sortants et coûts moyens doit donc être fait avec prudence. En effet, compte tenu du périmètre restreint des effectifs concernés et de l’absence d’homogénéité de la répartition par corps, les coûts d’emploi peuvent connaître des évolutions atypiques d’une année sur l’autre. En outre, il peut exister, pour certaines filières, un décalage entre les catégories d’emploi sortantes (principalement de catégorie C) et les catégories d’emploi entrantes (essentiellement de catégorie A), ce qui peut expliquer que des coûts sortants soient inférieurs aux coûts moyens ou entrants.
+<!-- /tableau -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p125-t656 pages=125 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP |
 | --- | --- | --- |
@@ -3895,10 +3748,8 @@ Sont comptabilisés dans la catégorie « Autres » les emplois affectés aux se
 <!-- p. 126 -->
 <!-- entete-page: 126 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p126-t174 pages=126 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -3910,10 +3761,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total Transferts de gestion |  | 1 024 | 1 058 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p126-t326 pages=126 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
 | --- | --- |
@@ -3944,10 +3793,8 @@ Les hausses de la valeur du point fonction publique au 1er mars 2008 (+0,5% en n
 <!-- p. 127 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 127 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p127-t135 pages=127 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Coût 2008 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -3973,10 +3820,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 
 En 2008, les sorties constatées sur le programme Création ont représenté 72 ETP, dont 18 ETP au titre des départs à la retraite, pour un solde Entrées/Sorties de -41 ETP. Cet effort de maîtrise de l’emploi public s’est traduit sur le plan des crédits par une économie de 791 728 €. Le GVT positif  réalisé en 2008 est de 1,38 % (le taux moyen du ministère a été utilisé pour tous les programmes), ce qui représente une progression de la masse salariale de 0,3 M€ (hors crédits destinés au CAS pensions).
 
-### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
-
 <!-- tableau id=p127-t576 pages=127 -->
-CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
+- **Titre** : CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
 |  | Réalisation 2007 | LFI 2008 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -3997,7 +3842,7 @@ Les crédits prévus pour le programme « Création » s’élevaient au PLF 200
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p128-t563 pages=128 -->
-Crédits de paiement génération CPER 2000-2006
+- **Titre** : Crédits de paiement génération CPER 2000-2006
 
 | Action | CP 2008 › Prévision | CP 2008 › Consommation | CP sur engagements à couvrir après 2008 › Prévision | CP sur engagements à couvrir après 2008 › Prévision actualisée |
 | --- | --- | --- | --- | --- |
@@ -4006,7 +3851,7 @@ Crédits de paiement génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p128-t658 pages=128 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2008 › Rappel du montant initial | Prévision 2008 › Autorisations d’engagement | Prévision 2008 › Crédits de paiement | Consommation 2008 › Autorisations d’engagement | Consommation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -4020,7 +3865,7 @@ Génération CPER 2007-2013
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 129 -->
 
 <!-- tableau id=p129-t140 pages=129 -->
-Consommation 2008 (synthèse)
+- **Titre** : Consommation 2008 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -4036,10 +3881,8 @@ Comme indiqué dans le PAP 2008, le montant initial de la génération 2007 – 
 <!-- p. 130 -->
 <!-- entete-page: 130 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p130-t170 pages=130 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4076,10 +3919,8 @@ Ces engagements non soldés au 31/12/2008 - hors charges à payer - qui augmente
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p132-t204 pages=132 -->
-ACTION n° 01 : Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : ACTION n° 01 : Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4087,10 +3928,8 @@ ACTION n° 01 : Soutien à la création, à la production et à la diffusion du 
 | Crédits de paiement | 8 568 990 | 640 858 786 | 649 427 776 | 8 346 734 | 646 744 258 | 655 090 992 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p132-t320 pages=132 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -4100,10 +3939,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent les personnels servant en administration centrale à la direction de la musique, de la danse, du théâtre et des spectacles (DMDTS). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p132-t501 pages=132 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4115,7 +3952,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 133 -->
 
 <!-- tableau id=p133-t139 pages=133 -->
-Les dépenses de fonctionnement ont été exécutées ainsi :
+- **Titre** : Les dépenses de fonctionnement ont été exécutées ainsi :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4147,10 +3984,8 @@ Les dépenses de fonctionnement ont été exécutées ainsi :
 <!-- p. 134 -->
 <!-- entete-page: 134 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p134-t150 pages=134 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4158,7 +3993,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p134-t242 pages=134 -->
-L’exécution des crédits d’investissement de l’action 1 s’est répartie comme suit :
+- **Titre** : L’exécution des crédits d’investissement de l’action 1 s’est répartie comme suit :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4183,10 +4018,8 @@ L’exécution est inférieure de 7,95 M€ en AE et de 3,83 M€ en CP à la pr
 
 0,04 M€ d’AE et 0,34 M€ de CP ont fait l’objet d’un mouvement de déconcentration en faveur de la DRAC Lorraine d’une part, (0,04 M€ d’AE et 0,1 M€ de CP) pour solder les engagements de l’État relatifs à l’orgue de la Cathédrale de Saint-Dié, et de la DRAC Auvergne d’autre part (0,24 M€ de CP), pour solder la construction du Centre national du costume de scène de Moulins. Enfin, la DRAC Midi-Pyrénées a consommé des crédits d’investissement de titre 5 au titre de travaux de réhabilitation concernant le Théâtre de la Digue à Toulouse (0,02 M€ d’AE et 0,2 M€ de CP).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p135-t237 pages=135 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4197,7 +4030,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p135-t378 pages=135 -->
-La consommation des 350,23 M€ en AE et des 356,10 M€ en CP de crédits d’intervention s’est répartie comme suit entre l’administration centrale et les services déconcentrés :
+- **Titre** : La consommation des 350,23 M€ en AE et des 356,10 M€ en CP de crédits d’intervention s’est répartie comme suit entre l’administration centrale et les services déconcentrés :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4233,7 +4066,7 @@ Mis à part les crédits relatifs aux bourses et aux commandes artistiques, pré
 <!-- entete-page: 136 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p136-t126 pages=136 -->
-En M€ AE CP Nombre de bénéficiaires
+- **Titre** : En M€ AE CP Nombre de bénéficiaires
 
 |  | LFI | Consommés | LFI | Consommés | Données au PAP 2008 | Données estimées au 1er avril 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4265,10 +4098,8 @@ Au total, la consommation des crédits laisse apparaître une minoration de cré
 <!-- p. 137 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 137 -->
 
-### Crédits centraux – intervention – investissement
-
 <!-- tableau id=p137-t131 pages=137 -->
-Crédits centraux – intervention – investissement
+- **Titre** : Crédits centraux – intervention – investissement
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4332,10 +4163,8 @@ Pour une grande partie, soit 17,33 M€, ces crédits ont permis d’honorer l�
 | Crédits de paiement | 30 509 204 | 55 598 379 | 86 107 583 | 29 514 757 | 59 896 069 | 89 410 826 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p139-t496 pages=139 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -4345,10 +4174,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent les personnels servant en administration centrale à la délégation aux arts plastiques (DAP), au Centre national des arts plastiques (CNAP), au Mobilier national, à la manufacture des Gobelins et à la manufacture de Sèvres. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p139-t690 pages=139 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4360,10 +4187,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 140 -->
 <!-- entete-page: 140 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### Dépenses de fonctionnement autres que celles de personnel
-
 <!-- tableau id=p140-t131 pages=140 -->
-Dépenses de fonctionnement autres que celles de personnel
+- **Titre** : Dépenses de fonctionnement autres que celles de personnel
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4397,10 +4222,8 @@ L’exécution fait apparaître un écart de 1,65 M€ en AE et 1,94 M€ en CP 
 <!-- p. 141 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 141 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p141-t150 pages=141 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4408,7 +4231,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p141-t242 pages=141 -->
-L’exécution des crédits d’investissement de l’action 2 s’est répartie comme suit :
+- **Titre** : L’exécution des crédits d’investissement de l’action 2 s’est répartie comme suit :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4441,10 +4264,8 @@ Au total, l’exécution est inférieure de 2,95 M€ en AE et de 2,39 M€ en C
 
 Les crédits déconcentrés consommés en investissement pour la commande publique, à hauteur de 0,08 M€ en AE et de 0,05 M€ en CP, correspondent à une erreur d’imputation comptable ; ils auraient dû être consommés en catégorie 64 « Transferts aux autres collectivités ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p142-t187 pages=142 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4454,7 +4275,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p142-t304 pages=142 -->
-Les crédits d’intervention se sont répartis comme suit entre l’administration centrale et l’administration déconcentrée :
+- **Titre** : Les crédits d’intervention se sont répartis comme suit entre l’administration centrale et l’administration déconcentrée :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4472,7 +4293,7 @@ Les crédits d’intervention se sont répartis comme suit entre l’administrat
 Au global apparaît ainsi une consommation des crédits d’intervention supérieure de 2,37 M€ en AE et de 4,28 M€ en CP aux prévisions, dont 1,82 M€ en AE=CP correspondent aux crédits de commande publique initialement inscrits en dépenses d’investissement (titre 5) (cf. supra). L’écart résiduel s’explique par des redéploiement effectués depuis les crédits d’investissement prévus à l’action 1 pour solder les engagements FEDER et résorber la dette en crédits de paiement. Crédits centraux – intervention – fonctionnement et investissement
 
 <!-- tableau id=p142-t573 pages=142-143 -->
-La consommation des crédits centraux s’est réalisée comme suit :
+- **Titre** : La consommation des crédits centraux s’est réalisée comme suit :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4523,16 +4344,14 @@ Au global, l’exécution des crédits centraux d’intervention a été conform
 | Commande publique déconcentrée | 0 | 1,56 | 46 | 0,03 |
 | Total | 19,00 | 19,71 | 136 |  |
 
-* Il est à signaler que 5 centres d'art contemporain sont financés sur d'autres programmes de la mission Culture. La consommation des dépenses de fonctionnement est de 19,71 M€, soit 0,71 M€ de plus que la prévision. Cet écart résulte à la fois de la consommation de 1,56 M€ au titre des crédits de commande publique initialement inscrits en titre 5 et déconcentrés en gestion, et d’une prévision un peu trop élevée pour les centres d’art. Le budget 2009 a tenu compte de cet ajustement.
+- **Note** : * Il est à signaler que 5 centres d'art contemporain sont financés sur d'autres programmes de la mission Culture. La consommation des dépenses de fonctionnement est de 19,71 M€, soit 0,71 M€ de plus que la prévision. Cet écart résulte à la fois de la consommation de 1,56 M€ au titre des crédits de commande publique initialement inscrits en titre 5 et déconcentrés en gestion, et d’une prévision un peu trop élevée pour les centres d’art. Le budget 2009 a tenu compte de cet ajustement.
 <!-- /tableau -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### Crédits déconcentrés – intervention – investissement
-
 <!-- tableau id=p144-t131 pages=144 -->
-Crédits déconcentrés – intervention – investissement
+- **Titre** : Crédits déconcentrés – intervention – investissement
 
 | En M€ › Investissement | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4561,10 +4380,8 @@ La consommation des crédits d’investissement s’est élevée à 7,27 M€ en
 | Crédits de paiement | 18 905 570 | 13 883 500 | 32 789 070 | 16 707 939 | 12 908 852 | 29 616 791 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p144-t645 pages=144 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -4579,10 +4396,8 @@ Ces effectifs recouvrent les personnels servant en administration centrale à la
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p145-t193 pages=145 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4596,10 +4411,8 @@ Les dépenses de fonctionnement recouvrent d’une part des dépenses liées au 
 
 Une subvention de 6,7 M€ a été versée à la Bibliothèque publique d’information (BPI), à hauteur de 6,4 M€ pour son fonctionnement et de 0,33 M€ au titre de ses opérations d’investissement. L’écart de 0,1 M€  entre les crédits LFI et les crédits consommés correspond au reliquat de régulation budgétaire.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p145-t444 pages=145 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4609,7 +4422,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p145-t560 pages=145 -->
-Les crédits d’intervention se sont répartis comme suit entre l’administration centrale et l’administration déconcentrée :
+- **Titre** : Les crédits d’intervention se sont répartis comme suit entre l’administration centrale et l’administration déconcentrée :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4620,10 +4433,8 @@ Les crédits d’intervention se sont répartis comme suit entre l’administrat
 | Total | 6,27 | 5,51 | 7,07 | 6,18 |
 <!-- /tableau -->
 
-### Crédits centraux – intervention - fonctionnement
-
 <!-- tableau id=p145-t688 pages=145 -->
-Crédits centraux – intervention - fonctionnement
+- **Titre** : Crédits centraux – intervention - fonctionnement
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4681,10 +4492,8 @@ Les crédits d’intervention en région ont permis de financer le soutien :
 <!-- p. 147 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 147 -->
 
-### EFFECTIFS
-
 <!-- tableau id=p147-t160 pages=147 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -4694,10 +4503,8 @@ EFFECTIFS
 
 Ces effectifs recouvrent les personnels servant au Centre national du livre (CNL). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p147-t311 pages=147 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 |  | Catégorie | Catégorie |  | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4711,10 +4518,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’écart de 0,23 M€ en CP pour le Centre national de la variété, de la chanson et du jazz s’explique par le paiement en 2008 d’un « reste à payer » 2007 dû à un problème technique des outils comptables fin 2007. Le Centre national du livre a bénéficié d’un mouvement de fongibilité à hauteur de 0,06 M€ à partir des dépenses d’intervention de l’action 3 « Livre et lecture ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p147-t555 pages=147 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4724,7 +4529,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p147-t672 pages=147 -->
-Les crédits d’intervention se sont répartis comme suit entre l’administration centrale et l’administration déconcentrée :
+- **Titre** : Les crédits d’intervention se sont répartis comme suit entre l’administration centrale et l’administration déconcentrée :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4741,7 +4546,7 @@ Les crédits d’administration déconcentrée comme d’administration centrale
 ### Crédits centraux – intervention – fonctionnement
 
 <!-- tableau id=p148-t169 pages=148 -->
-La consommation des 30,05 M€ en AE et 30,10 M€ en CP a été répartie comme suit entre les crédits « Livre » et les crédits « Spectacle vivant » :
+- **Titre** : La consommation des 30,05 M€ en AE et 30,10 M€ en CP a été répartie comme suit entre les crédits « Livre » et les crédits « Spectacle vivant » :
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -4779,10 +4584,8 @@ Concernant les crédits « Livre », l’écart entre la LFI et la consommation 
 <!-- p. 149 -->
 <!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 149 -->
 
-### Crédits déconcentrés – intervention – fonctionnement
-
 <!-- tableau id=p149-t131 pages=149 -->
-Crédits déconcentrés – intervention – fonctionnement
+- **Titre** : Crédits déconcentrés – intervention – fonctionnement
 
 | En M€ | AE › LFI | AE › Consommés | CP › LFI | CP › Consommés | Nombre de bénéficiaires › * | Coût moyen unitaire en € |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4799,7 +4602,7 @@ Crédits déconcentrés – intervention – fonctionnement
 | › Autres dispositifs |  | 0,15 |  | 0,16 |  |  |
 | Total | 4,00 | 4,56 | 4,00 | 4,71 |  | 0 |
 
-* Les bénéficiaires « maisons édition » et « librairies » ne prennent en compte que celles ayant bénéficié d'aides individuelles des DRAC. La consommation des crédits « Livre et Lecture » s’est élevée à 2,76 M€ en AE et 2,82 M€ en CP, qui ont permis de soutenir comme prévu les maisons d’édition en région et les petites et moyennes entreprises du secteur de la librairie, qui contribuent à la diversité de l’offre culturelle. La consommation des crédits « Cinéma » s’est élevée à 1,7 M€ en AE et 1,79 M€ en CP. Ce sont des redéploiements au sein du programme qui ont permis de majorer les crédits « Cinéma ». Dans le domaine du spectacle vivant, la DRAC Île-de-France a consommé 0,1 M€ au titre de la mise en réseau du secteur du théâtre. Au total, la consommation des crédits sur l’action 4 aura été la suivante :
+- **Note** : * Les bénéficiaires « maisons édition » et « librairies » ne prennent en compte que celles ayant bénéficié d'aides individuelles des DRAC. La consommation des crédits « Livre et Lecture » s’est élevée à 2,76 M€ en AE et 2,82 M€ en CP, qui ont permis de soutenir comme prévu les maisons d’édition en région et les petites et moyennes entreprises du secteur de la librairie, qui contribuent à la diversité de l’offre culturelle. La consommation des crédits « Cinéma » s’est élevée à 1,7 M€ en AE et 1,79 M€ en CP. Ce sont des redéploiements au sein du programme qui ont permis de majorer les crédits « Cinéma ». Dans le domaine du spectacle vivant, la DRAC Île-de-France a consommé 0,1 M€ au titre de la mise en réseau du secteur du théâtre. Au total, la consommation des crédits sur l’action 4 aura été la suivante :
 <!-- /tableau -->
 
 <!-- tableau id=p149-t520 pages=149 -->
@@ -4826,10 +4629,8 @@ Crédits déconcentrés – intervention – fonctionnement
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p150-t221 pages=150 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4844,7 +4645,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p150-t440 pages=150 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 (RAP) | Prévision 2008 * (Budget prévisionnel) | Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- |
@@ -4855,15 +4656,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | › - sous plafond d'emplois opérateurs |  | 3 744 | 3 684 |
 | › - hors plafond d'emplois opérateurs |  | 0 | 0 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p150-t661 pages=150-151 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4896,10 +4695,9 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 ### CITÉ DE LA MUSIQUE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p152-t250 pages=152 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p152-t250 pages=152 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4916,7 +4714,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p152-t485 pages=152 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -4931,7 +4729,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p152-t658 pages=152 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -4952,8 +4750,9 @@ La différence entre le financement État et les ressources inscrites dans le pr
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p153-t197 pages=153 unite="(en milliers d’euros)" -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p153-t197 pages=153 -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation › 14 643 15 932 14 923 16 849 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 14 643 15 932 14 923 16 849 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 14 643 15 932 14 923 16 849 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) |  | Intervention | Intervention › Prévision 2008 * (Budget prévisionnel) | Investissement | 1 700 32 275 3 470 35 242 Réalisation 2008 (Compte financier) | Total › 1 700 32 275 3 470 35 242 Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4961,7 +4760,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 277 |  | 276 |
 | › - sous plafond opérateurs |  |  |  |  |  | 277 |  | 276 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
 <!-- /tableau -->
 
 Comme évoqué dans le Projet annuel de Performance pour 2009, la hausse de plafond d'emploi de la Cité de la musique entre 2007 et 2008 de 78 ETP correspond à la prise en compte dans le plafond des emplois non permanents, jusqu'ici non inclus dans le calcul. Il s'agit donc d'une modification de périmètre. ANALYSE DES RÉSULTATS
@@ -4973,10 +4772,9 @@ L'année 2008 a été marquée pour la Cité de la musique par de très bons ré
 
 En ce qui concerne les financements de l'État, l'écart entre les crédits votés en LFI 2008 et l'exécution s'explique  par l'octroi d'une subvention exceptionnelle grâce au soutien du Fonds du patrimoine, pour l'acquisition d'un clavecin classé Trésor national. Une subvention de 242 K€ a par ailleurs été versée depuis le programme 224 « Transmission des savoirs et démocratisation de la culture », action 4 pour l'élaboration d'un portail sur la vie orchestrale française et sur les musiques du monde. En outre, l'engagement dès 2008 par redéploiement au niveau du programme de la totalité de la subvention 2009 d'investissement explique le différentiel complémentaire de 1,14M€ en AE entre la LFI et l'exécuté. Corrélés à un dégel de la mise en réserve (qui explique l'augmentation des ressources provenant de l'État entre le budget prévisionnel et le compte financier de l'opérateur), les très bons résultats de la Cité de la musique en termes de fréquentation lui permettent de terminer l'année par un excédent de 0,87M€, lui laissant plus de marges de manœuvre pour le financement de ses investissements à venir. ETABLISSEMENT PUBLIC DU PARC ET DE LA GRANDE HALLE DE LA VILLETTE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p154-t445 pages=154 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p154-t445 pages=154 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4988,7 +4786,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p154-t604 pages=154 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -5006,7 +4804,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 131 Création 155 -->
 
 <!-- tableau id=p155-t131 pages=155 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -5024,8 +4822,9 @@ La différence entre le financement État et les ressources inscrites dans le pr
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p155-t363 pages=155 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p155-t363 pages=155 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5039,7 +4838,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | › Emplois rémunérés par l’opérateur |  |  | 212 |  |  |  |
 | › Emplois (ETP) rémunérés par l'opérateur - sous plafond opérateurs |  |  | 230 222 230 222 |  |  |  |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 Outre des expositions, et notamment la fin de l'exposition « Bêtes et Hommes » inaugurée fin 2007, la programmation 2008 a intégré les domaines du cirque, du théâtre, de la danse, de la musique et du cinéma, avec une grande part de manifestations gratuites et de plein air. La fréquentation totale des manifestations de l’EPPGHV est de 279 533 personnes en 2008 hors actions de médiation (dont 149 994 spectateurs au titre des activités de spectacle vivant). La fréquentation de l’ensemble de ces actions de médiation culturelle en 2008 est de 44 165 jeunes visiteurs. L'année 2008 a été marquée pour l'EPPGHV par la première année d'exploitation de la Grande Halle après sa rénovation. L'opérateur y développe une importante activité commerciale en accueillant des salons à vocation éducative, culturelle et de loisirs. La Grande Halle a accueilli 17 événements commerciaux représentant 45 jours d’exploitation et une fréquentation de 184 711 personnes.  Les recettes de l’ensemble des événements commerciaux représentent en 2008 1,44 M€.
@@ -5057,10 +4856,9 @@ L’écart entre la LFI et l'exécuté de 0,046 M€ s'explique par les mouvemen
 
 - un abondement de 0,46 M€ en fin de gestion pour tenir compte des tensions budgétaires prévisibles sur 2009. La différence entre le plafond d'emploi 2008 et l'exécuté s'explique par une vacance frictionnelle et à l'anticipation d'une baisse de plafond d'emploi de 4 ETPT opérée en 2009, dans le cadre du non-remplacement d'un départ à la retraite sur deux. La consommation est en hausse de 10 ETPT par rapport à 2007 : cette hausse s'explique par la reprise en année pleine des activités culturelles et commerciales de la Grande Halle, à la suite de sa rénovation. OPÉRA NATIONAL DE PARIS
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p156-t436 pages=156 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p156-t436 pages=156 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5073,7 +4871,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p156-t607 pages=156 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -5091,7 +4889,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 131 Création 157 -->
 
 <!-- tableau id=p157-t131 pages=157 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -5109,8 +4907,9 @@ La différence entre le tableau relatif au financement Etat et les ressources in
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p157-t363 pages=157 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p157-t363 pages=157 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5124,7 +4923,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | › Emplois rémunérés par l’opérateur |  |  | 1 809 |  |  |  |
 | Emplois (ETP) rémunérés par l'opérateur - sous plafond opérateurs |  |  | 1 800 1 773 1 800 1 773 |  |  |  |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 L’Opéra national de Paris a connu en 2008 plusieurs évolutions importantes. Le cadrage budgétaire pluriannuel de l’établissement a été finalisé et validé par les services du Premier ministre.  Il constitue le document de pilotage budgétaire de l’établissement pour la période 2008/2015. Sous réserve d’une actualisation de la subvention de fonctionnement de 1,2% par an, l’Opéra de Paris s’est engagé dans une maîtrise de ses dépenses et une optimisation de son taux d’autofinancement, à travers notamment l’augmentation des recettes de billetterie. Les résultats de l’année 2008 sont conformes aux cadres budgétaires désormais établis : le solde de production, correspondant aux dépenses engagées pour les spectacles et les recettes afférentes (billetterie, apports en coproduction…) atteint le niveau historique de 12,2 M€, porté par de nombreuses tournées, notamment au Japon. Le nombre total de spectateurs (payants et gratuits) est passé de 763 053 pour l’année civile 2007 à  795 619  en 2008 (soit 4% de progression, avec un taux de remplissage maintenu de 88%). Le mécénat continue d’enregistrer des résultats à la hausse avec une progression de 13%, soit 7,4 M€.
@@ -5136,10 +4935,9 @@ En outre, en matière d'investissement, 2008 a été marquée par la poursuite d
 
 Concernant le tableau de financement de l’État, l’évolution des crédits entre la LFI 2008 et l’exécution correspond à l’impact des crédits mis en réserve, qui ont été maintenus, pour un montant de 2,77 M€ en CP, leur rétablissement n’étant pas justifié par l’évolution de la situation financière de l’établissement, qui est restée dans le cadre budgétaire évoqué ci-dessus sans que la levée de cette mise en réserve soit nécessaire.  L’amélioration du résultat au compte financier de l’opérateur par rapport à son budget prévisionnel s’explique par une augmentation des ressources propres liées à la hausse des recettes de billetterie et de mécénat et une bonne maîtrise des charges de fonctionnement. En ce qui concerne l’investissement le tableau de financement abrégé traduit une amélioration de la capacité de l’Opéra national de Paris à réaliser les opérations programmées et à consommer les crédits correspondants. Concernant le plafond d’emplois, la réduction du volume des agents permanents est liée pour partie à la nature des spectacles présentés, aux modalités des calendriers de répétition et à une vacance frictionnelle des effectifs. THÉÂTRES NATIONAUX
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p158-t434 pages=158 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p158-t434 pages=158 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5152,7 +4950,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p158-t605 pages=158 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -5170,7 +4968,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 131 Création 159 -->
 
 <!-- tableau id=p159-t131 pages=159 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -5188,8 +4986,9 @@ La différence entre les montants de subvention qui figurent dans le tableau de 
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p159-t363 pages=159 unite="(en milliers d’euros)" -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p159-t363 pages=159 -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation › 50 340 36 738 50 156 37 890 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 50 340 36 738 50 156 37 890 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 50 340 36 738 50 156 37 890 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) |  | Intervention | Intervention › Prévision 2008 * (Budget prévisionnel) | Investissement | 4 518 91 596 5 037 93 083 Réalisation 2008 (Compte financier) | Total › 4 518 91 596 5 037 93 083 Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5197,7 +4996,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Emplois (ETP) rémunérés par l'opérateur |  |  |  |  |  | 892 |  | 879 |
 | › - sous plafond opérateurs |  |  |  |  |  | 892 |  | 879 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
 <!-- /tableau -->
 
 Les évolutions constatées entre les données inscrites au PAP 2009 et celles indiquées ci-dessus tiennent à la modification du périmètre de calcul des emplois sous plafond. Ces mesures d'ajustements sont purement techniques et ne traduisent pas de création d'emplois. ANALYSE DES RÉSULTATS
@@ -5266,10 +5065,8 @@ Soutien à la création, à la production, à la diffusion et à la valorisation
 
 Économie des professions et des industries culturelles
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p161-t661 pages=161 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2008 Crédits directs y.c. FDC et ADP | LFI 2008 après ventilation interne | LFI 2008 après ventilation externe |
 | --- | --- | --- | --- |
@@ -5299,10 +5096,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 811 130 302 |  | 811 130 302 | \+9 590 308 | \+16 342 809 |
 <!-- /tableau -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p162-t469 pages=162 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -5515,10 +5310,8 @@ La fonction juridique a, quant à elle, été mobilisée autour de trois objecti
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p177-t254 pages=177 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5541,10 +5334,8 @@ La fonction juridique a, quant à elle, été mobilisée autour de trois objecti
 | Total des AE consommées |  |  | 355 660 486 | 240 704 985 | 26 923 201 | 186 888 008 | 810 176 680 |  |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p177-t530 pages=177 lignes="Prévision LFI 2008|Consommation 2008" -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5572,10 +5363,8 @@ La fonction juridique a, quant à elle, été mobilisée autour de trois objecti
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p178-t255 pages=178 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5597,10 +5386,8 @@ La fonction juridique a, quant à elle, été mobilisée autour de trois objecti
 | Total des AE consommées |  |  | 352 115 520 | 229 948 101 | 20 596 596 | 201 398 312 |  | 804 058 529 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p178-t539 pages=178 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5646,10 +5433,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 180 -->
 <!-- entete-page: 180 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2008 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p180-t236 pages=180 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Consommées en 2008 (*) | Crédits de paiement › Consommés en 2007 (*) | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Consommés en 2008 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5676,10 +5461,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p180-t672 pages=180 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2007 | Autorisations d’engagement › Prévues en LFI pour 2008 | Autorisations d’engagement › Ouvertes en 2008 | Crédits de paiement › Ouverts en 2007 | Crédits de paiement › Prévus en LFI pour 2008 | Crédits de paiement › Ouverts en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5693,10 +5476,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p181-t274 pages=181 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5707,20 +5488,16 @@ DÉCRET DE TRANSFERT
 | Total |  | 4 860 |  | 4 860 | 15 860 000 | 1 000 000 | 15 860 000 | 1 000 000 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p181-t427 pages=181 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/11/2008 | 12 611 924 |  | 12 611 924 |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p181-t522 pages=181 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5729,10 +5506,8 @@ ARRÊTÉ DE REPORT
 | Total |  | 34 921 547 |  | 9 881 761 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p181-t651 pages=181-182 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5773,20 +5548,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 182 -->
 <!-- entete-page: 182 Transmission des savoirs et démocratisation de la culture Programme n° 224 CRÉDITS DU PROGRAMME PLR 2008 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p182-t482 pages=182 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/12/2008 | 0 | 0 | 0 | 0 |  | 8 028 983 |  | 14 681 535 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p182-t577 pages=182 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5798,10 +5569,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p183-t236 pages=183 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5857,7 +5626,7 @@ ACTION n° 07 : Fonctions de soutien du ministère
 ### INDICATEUR 1.1 : Niveau d’insertion professionnelle des diplômés de l’enseignement supérieur Culture
 
 <!-- tableau id=p185-t262 pages=185 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5891,7 +5660,7 @@ L’objectif est l’amélioration de l’adéquation entre formation et emploi 
 ### INDICATEUR 2.1 : Part des enfants et adolescents ayant bénéficié d’une action d’éducation artistique et culturelle
 
 <!-- tableau id=p187-t233 pages=187 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5910,7 +5679,7 @@ Parce qu’elle participe à la formation de la personne et du citoyen, l’édu
 ### INDICATEUR 3.1 : Accessibilité des lieux culturels aux personnes en situation de handicap
 
 <!-- tableau id=p188-t343 pages=188 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5924,7 +5693,7 @@ Ont été pris en compte, cette année, tous les établissements publics accueil
 ### INDICATEUR 3.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p188-t602 pages=188 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5954,7 +5723,7 @@ Les établissements ont jusqu’en 2015 pour se mettre en conformité avec la lo
 ### INDICATEUR 4.1 : Part d’étudiants européens et étrangers accueillis dans des institutions culturelles et des structures de formation en France subventionnées par le ministère
 
 <!-- tableau id=p190-t559 pages=190 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5981,7 +5750,7 @@ La création d’un espace culturel européen est une des priorités du ministè
 ### INDICATEUR 5.1 : Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p192-t209 pages=192 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5995,7 +5764,7 @@ Le calcul du coût des fonctions de soutien, inclut la masse salariale des perso
 ### INDICATEUR 5.2 : Ratio d’efficience de la gestion des ressources humaines : part des effectifs du ministère affectés à la gestion des ressources humaines
 
 <!-- tableau id=p192-t457 pages=192 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6010,7 +5779,7 @@ Le périmètre de cet indicateur a été modifié en 2007. Ainsi ne sont plus in
 ### INDICATEUR 5.3 : Ratio d’efficience bureautique
 
 <!-- tableau id=p192-t706 pages=192 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision mi 2008 | 2008 Réalisation | 2010 Cible PAP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6032,10 +5801,8 @@ Le résultat de l’indicateur relatif au coût des fonctions de soutien par ETP
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p194-t221 pages=194 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6061,7 +5828,7 @@ Le résultat de l’indicateur relatif au coût des fonctions de soutien par ETP
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- tableau id=p194-t578 pages=194 -->
-Total des autorisations de fongibilité asymétrique délivrées au programme : 1 413 676 DÉPENSES DE PERSONNEL
+- **Titre** : Total des autorisations de fongibilité asymétrique délivrées au programme : 1 413 676 DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6086,10 +5853,8 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 | Prestations sociales et allocations diverses | 3 958 833 | 3 430 111 | 3 958 833 | 3 430 111 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
 <!-- tableau id=p195-t241 pages=195 -->
-ÉVOLUTION DES EMPLOIS
+- **Titre** : ÉVOLUTION DES EMPLOIS
 
 | Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
@@ -6130,7 +5895,7 @@ Lors de la réalisation du projet annuel de performance 2008, les prévisions d�
 ### Coûts annuels par filière d’emploi (en euros)
 
 <!-- tableau id=p196-t542 pages=196 -->
-Les coûts moyens comprennent les éléments suivants : - la rémunération indiciaire ; - les primes et indemnités ; - les charges sociales, hors contributions au CAS pensions.
+- **Titre** : Les coûts moyens comprennent les éléments suivants : - la rémunération indiciaire ; - les primes et indemnités ; - les charges sociales, hors contributions au CAS pensions.
 
 | Filières | Entrants | Sortants | Présents |
 | --- | --- | --- | --- |
@@ -6138,19 +5903,17 @@ Les coûts moyens comprennent les éléments suivants : - la rémunération indi
 | Filière technique et enseignement | 30 536 | 41 279 | 32 940 |
 | Filière accueil, surveillance et magasinage | 24 645 | 25 156 | 26 923 |
 | Filière scientifique | 42 745 | 54 011 | 48 624 |
-<!-- /tableau -->
 
-NB : A l’exception de la filière accueil, surveillance et magasinage, composée uniquement d’agents de catégorie C, la structuration des effectifs par filière d’emploi agrège des catégories statutaires très différentes (A+, A, B et C). Les coûts moyens sont en réalité des coûts composites. Le rapprochement entre les coûts entrants, sortants et coûts moyens doit donc être fait avec prudence. En effet, compte tenu du périmètre restreint des effectifs concernés et de l’absence d’homogénéité de la répartition par corps, les coûts d’emploi peuvent connaître des évolutions atypiques d’une année sur l’autre. En outre, il peut exister, pour certaines filières, un décalage entre les catégories d’emploi sortantes (principalement de catégorie C) et les catégories d’emploi entrantes (essentiellement de catégorie A), ce qui peut expliquer que des coûts sortants soient inférieurs aux coûts moyens ou entrants.
+- **Note** : A l’exception de la filière accueil, surveillance et magasinage, composée uniquement d’agents de catégorie C, la structuration des effectifs par filière d’emploi agrège des catégories statutaires très différentes (A+, A, B et C). Les coûts moyens sont en réalité des coûts composites. Le rapprochement entre les coûts entrants, sortants et coûts moyens doit donc être fait avec prudence. En effet, compte tenu du périmètre restreint des effectifs concernés et de l’absence d’homogénéité de la répartition par corps, les coûts d’emploi peuvent connaître des évolutions atypiques d’une année sur l’autre. En outre, il peut exister, pour certaines filières, un décalage entre les catégories d’emploi sortantes (principalement de catégorie C) et les catégories d’emploi entrantes (essentiellement de catégorie A), ce qui peut expliquer que des coûts sortants soient inférieurs aux coûts moyens ou entrants.
+<!-- /tableau -->
 
 <!-- p. 197 -->
 <!-- entete-page: PLR 2008 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 197 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p197-t162 pages=197 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP |
 | --- | --- | --- |
@@ -6163,10 +5926,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Sont comptabilisés dans la catégorie « Autres » les emplois affectés aux services à compétence nationale (661 ETPT) et les emplois affectés aux établissements publics rattachés au programme Transmission des savoirs et démocratisation de la culture (2 217 ETPT).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p197-t372 pages=197 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -6180,10 +5941,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 |  | Transferts de gestion |  | -310 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p197-t535 pages=197 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale › Socle Exécution 2007 retraitée Exécution 2007 hors CAS Pensions Changements de périmètre du programme 2008/2007 Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois 2007 Schéma d'emplois 2008 | (en millions d’euros) › 261,9 270,5 -8,3 -0,3 › -1,8 1,2 -3 |
 | --- | --- |
@@ -6201,10 +5960,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Les hausses de la valeur du point fonction publique au 1er mars 2008 (+0,5% en niveau) et au 1er octobre 2008 ont représenté une dépense de 1.158.862 €. Le montant des crédits consacrés à l’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, s’élève à 561.044 € sur le programme.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p198-t227 pages=198 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure › Effets extension année pleine mesures 2007 |  | ETPT concernés | Mois | Mois | Coût 2008 | Coût 2008 |  | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6238,10 +5995,8 @@ En 2008, les sorties constatées sur le programme Transmission des savoirs et d�
 <!-- p. 199 -->
 <!-- entete-page: PLR 2008 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 199 -->
 
-### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
-
 <!-- tableau id=p199-t137 pages=199 -->
-CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
+- **Titre** : CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
 |  | Réalisation 2007 | LFI 2008 | Réalisation 2008 |
 | --- | --- | --- | --- |
@@ -6268,7 +6023,7 @@ Les crédits du programme « Transmission des savoirs et démocratisation de la 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p200-t414 pages=200 -->
-Crédits de paiement génération CPER 2000-2006
+- **Titre** : Crédits de paiement génération CPER 2000-2006
 
 | Action | CP 2008 › Prévision | CP 2008 › Consommation | CP sur engagements à couvrir après 2008 › Prévision | CP sur engagements à couvrir après 2008 › Prévision actualisée |
 | --- | --- | --- | --- | --- |
@@ -6278,7 +6033,7 @@ Crédits de paiement génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p200-t521 pages=200 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2008 › Rappel du montant initial | Prévision 2008 › Autorisations d’engagement | Prévision 2008 › Crédits de paiement | Consommation 2008 › Autorisations d’engagement | Consommation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -6290,7 +6045,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p200-t690 pages=200 -->
-Consommation 2008 (synthèse)
+- **Titre** : Consommation 2008 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -6309,10 +6064,8 @@ La consommation des CPER 2007/2013 s’est élevée à 2,38 M€ en AE et 0,63 M
 <!-- p. 202 -->
 <!-- entete-page: 202 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p202-t170 pages=202 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -6349,10 +6102,8 @@ Seine, Lyon, Saint-Etienne, Belleville), dans les écoles d’art (ENSBA, Les Su
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p204-t204 pages=204 -->
-ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et insertion professionnelle
+- **Titre** : ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et insertion professionnelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6360,10 +6111,8 @@ ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et inser
 | Crédits de paiement | 110 569 809 | 219 337 960 | 329 907 769 | 105 206 342 | 216 773 503 | 321 979 845 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p204-t320 pages=204 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -6373,10 +6122,8 @@ EFFECTIFS
 
 Plus des ¾ des effectifs recouvrent les personnels affectés dans les écoles d’architecture. Les autres personnels sont affectés dans les écoles d’art, dans les écoles du spectacle vivant, à l’École du Louvre et à l’Institut national du patrimoine Les dépenses de l’action 1 hors titre 2 se sont élevées à 205,19 M€ en AE et 216,77 M€ en CP, soit une consommation inférieure aux prévisions de la LFI. Cet écart s’explique principalement par le poids de la réserve de précaution. En AE, la sous-consommation reflète également la prudence des directions, notamment celles des DRAC, dans le lancement de nouveaux projets et leur volonté d’apurer les dettes. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p204-t588 pages=204 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6422,10 +6169,8 @@ La justification au premier euro des opérateurs principaux figure dans la parti
 <!-- p. 206 -->
 <!-- entete-page: 206 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p206-t150 pages=206 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6436,7 +6181,7 @@ DÉPENSES D’INVESTISSEMENT
 Les dépenses d’investissement se sont élevées à 2,86 M€ en AE et 13,53 M€ en CP et ont été inférieures de 5,17 M€ en AE et 1,75 M€ en CP à la prévision de la LFI. Cet écart s’explique par la mise en œuvre de la réserve de précaution mais également par des changements de calendrier et la volonté de privilégier le règlement des engagements antérieurs à 2008 plutôt que de démarrer de nouvelles opérations ce qui ce traduit par une faible consommation d’AE. Les écoles nationales supérieures d’architecture
 
 <!-- tableau id=p206-t330 pages=206 -->
-La répartition des crédits est la suivante :
+- **Titre** : La répartition des crédits est la suivante :
 
 |  | Maîtrise d’ouvrage › EMOC | LFI 2008 › Crédits budgétaires › AE | LFI 2008 › Crédits budgétaires › CP | Exécution › Crédits budgétaires › AE | Exécution › Crédits budgétaires › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -6488,10 +6233,8 @@ Opérations sous convention EMOC : 0,9 M€ en AE et 5,81 M€ en CP 0,9 M€ en
 
 Le démarrage des travaux confiés au SNT par l’ENSBA et l’ENSCI a subi un retard dû à la prolongation des études et consultations d’entreprises. La première tranche des travaux d’étanchéité de la Villa Arson est désormais achevée. 0,08 M€ en AE et 0,02 M€ en CP ont été consacrés à divers travaux dans différentes écoles, notamment à l’achèvement de la sécurité incendie du Conservatoire national supérieur d’art dramatique.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p207-t637 pages=207 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6508,7 +6251,7 @@ Ces crédits s’élèvent en 2008 à 24,23 M€ en AE et 24,76 M€ en CP. Ces 
 <!-- entete-page: 208 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p208-t139 pages=208 -->
-Les bourses se répartissent par type d’établissement comme indiqué dans le tableau ci-dessous :
+- **Titre** : Les bourses se répartissent par type d’établissement comme indiqué dans le tableau ci-dessous :
 
 |  | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
 | --- | --- | --- | --- | --- |
@@ -6538,7 +6281,7 @@ Le total des transferts aux collectivités territoriales est de 12,94 M€ en AE
 <!-- entete-page: PLR 2008 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 209 -->
 
 <!-- tableau id=p209-t139 pages=209 -->
-Les crédits transférés aux collectivités se répartissent comme suit :
+- **Titre** : Les crédits transférés aux collectivités se répartissent comme suit :
 
 | Catégorie 63 | Crédits centraux › Exécution 2008 › AE | Crédits centraux › Exécution 2008 › CP | Crédits déconcentrés › LFI 2008 › AE | Crédits déconcentrés › LFI 2008 › CP | Crédits déconcentrés › Exécution 2008 › AE | Crédits déconcentrés › Exécution 2008 › CP | TOTAL › Exécution 2008 › AE | TOTAL › Exécution 2008 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6553,7 +6296,7 @@ Les crédits transférés aux collectivités se répartissent comme suit :
 Ces crédits n’étaient pas prévus en LFI. Les crédits dépensés dans le domaine du spectacle vivant correspondent à la mise en place d’un pôle d’enseignement supérieur sur le CEFEDEM de Bretagne (0,02 M€), à l’organisation des examens de certificats d’aptitude de professeur de musique par des écoles municipales en régie directe pour 0,04 M€ (Orléans, Paris et Avignon) et à une opération de tutorat avec la ville de Castres (0,004 M€). 0,06 M€ ont été consacrés à la validation des acquis d’expérience (VAE) dans le domaine des arts plastiques et du spectacle vivant. Crédits déconcentrés : 12,82 M€ en AE et 14,16 M€ en CP 0,98 M€ en AE et 0,99 M€ en CP ont été versés pour le soutien aux structures d’enseignement supérieur et d’insertion professionnelle dans le domaine du spectacle vivant telles que le Département de formation des enseignants de la danse et de la musique (DEFEDEM) de Lille ou le Centre d'études supérieures musique et danse (CESMD) de Poitiers. La majorité des crédits prévus dans cette catégorie en LFI a en réalité été exécutée en catégorie 64. Les subventions pour les écoles d’art territoriales s’élèvent à 11,35 M€ en AE et 12,76 M€ en CP. L’écart avec les prévisions de la LFI (6,19 M€ en AE et 2,6 M€ en CP) est notamment lié aux opérations d’investissement qui ont été suspendues ou repoussées et à la priorité donnée par les DRAC à l’apurement des restes à payer. Ainsi, 1,19 M€ en AE et 2,81 M€ en CP ont été consacrés à des travaux dans les écoles d’art contre 5,54 M€ en AE et 3,36 M€ en CP prévus en LFI. Cette différence s’explique en particulier par le glissement de calendrier du projet ARTEM-Nancy en raison du retard pris par le concours d’architecture. Les dépenses d’investissement se répartissent comme suit :
 
 <!-- tableau id=p209-t638 pages=209 -->
-Exécution 2008
+- **Titre** : Exécution 2008
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6592,7 +6335,7 @@ Crédits centraux, fonctionnement : 6,37 M€ en AE et 6,33 M€ en CP En LFI, l
 Crédits déconcentrés : 22,07 M€ en AE et 20,71 M€ en CP Les subventions aux structures d’arts plastiques ont été légèrement réévaluées par rapport à la prévision initiale et s’élèvent à 4,7 M€ en AE=CP. Le studio national des arts contemporains du Fresnoy a bénéficié en 2008 d’un abondement de 0,2 M€ en AE=CP pour son investissement. Les subventions versées aux organismes de spectacle vivant sont inférieures à la prévision de la LFI (9,40 M€ en AE et 8,88 M€ en CP en 2008 contre 15,50 M€ en AE et 14,91 M€ en CP en LFI). En effet, 7,96 M€ en AE et 7,12 M€ en CP ont été versés à des structures d’insertion professionnelle relevant du spectacle vivant ainsi que du livre. Les opérations d’investissement s’élèvent à 0,38 M€ en AE et 0,16 M€ en CP et n’ont pas été réalisées telles que prévues en LFI. Ainsi, les travaux du CEFEDEM Pays-de-la-Loire ont été reportés à 2009.
 
 <!-- tableau id=p211-t312 pages=211 -->
-Exécution 2008
+- **Titre** : Exécution 2008
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6605,10 +6348,8 @@ Exécution 2008
 | TOTAL | 380 590 | 169 808 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Soutien à l’éducation artistique et culturelle
-
 <!-- tableau id=p211-t546 pages=211 -->
-ACTION n° 02 : Soutien à l’éducation artistique et culturelle
+- **Titre** : ACTION n° 02 : Soutien à l’éducation artistique et culturelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6616,10 +6357,8 @@ ACTION n° 02 : Soutien à l’éducation artistique et culturelle
 | Crédits de paiement | 597 868 | 31 492 316 | 32 090 184 | 546 386 | 32 374 089 | 32 920 475 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p211-t662 pages=211 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -6634,10 +6373,8 @@ Ces effectifs recouvrent les personnels servant en administration centrale à la
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p212-t193 pages=212 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6651,20 +6388,16 @@ DÉPENSES DE FONCTIONNEMENT
 
 0,47 M€ en AE=CP ont été versés au Centre national de la cinématographie (CNC) au titre de la subvention pour la numérisation et la diffusion du catalogue « Image de la culture ». Cependant, les crédits exécutés par le CNC pour renforcer les actions de soutien à l’éducation artistique et culturelle se sont en réalité élevés à 0,5 M€ en AE=CP grâce au redéploiement de 0,03 M€ en AE=CP par le CNC des crédits initialement destinés à l’action 4. L’école du Louvre a bénéficié d’un versement de 0,07 M€ en AE=CP pour le financement du projet « Histoire européenne des arts », et notamment la création d’un site Internet, dans le cadre de la présidence française de l’Union européenne et dans le perspective du développement de l’enseignement de l’histoire des arts à l’école. Le Centre national de la danse (0,07 M€ en AE=CP), l’Ecole d’architecture de Paris-La Villette (0,02 M€ en AE=CP) et la Villa Arson (0,01 M€ en CP) ont également reçu des subventions pour le développement de leurs actions pédagogiques.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p212-t531 pages=212 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  | 1 189 |  | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p212-t633 pages=212 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6742,10 +6475,8 @@ Le coût moyen par enfant des actions d’éducation artistique et culturelle es
 
 Les crédits destinés au soutien des établissements d’enseignement spécialisé s’élèvent en 2008 à 32,20 M€ en AE et 31,52 M€ en CP et dépassent la prévision de la LFI. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p215-t441 pages=215 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6754,7 +6485,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p215-t542 pages=215 -->
-Les crédits d’intervention se répartissent de la façon suivante :
+- **Titre** : Les crédits d’intervention se répartissent de la façon suivante :
 
 |  | LFI 2008 › AE | LFI 2008 › CP | AE |
 | --- | --- | --- | --- |
@@ -6785,10 +6516,8 @@ La quasi-totalité de ces crédits (27,84 M€ en AE=CP) est destinée au foncti
 | Crédits de paiement | 969 491 | 59 265 373 | 60 234 864 | 1 015 815 | 59 217 321 | 60 233 136 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p216-t573 pages=216 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -6803,10 +6532,8 @@ Il s’agit des personnels de l’administration centrale affectés à la délé
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p217-t193 pages=217 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6821,7 +6548,7 @@ Les dépenses de fonctionnement se sont élevées à 0,20 M€ en AE et 0,15 M�
 Ces crédits, qui se sont élevés à 5,46 M€ en AE=CP, se répartissent comme indiqué ci-dessous :
 
 <!-- tableau id=p217-t433 pages=217 -->
-LFI 2008 Exécution 2008
+- **Titre** : LFI 2008 Exécution 2008
 
 |  | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -6833,10 +6560,8 @@ LFI 2008 Exécution 2008
 
 La contribution du ministère de la culture et de la communication au financement de la Cité nationale de l’histoire et de l’immigration (CNHI) s’est élevée à 1,68 M€ en AE=CP conformément à la LFI. Une subvention complémentaire de 0,3 M€ en AE=CP est portée sur le programme « Patrimoines » au titre des acquisitions. La subvention de fonctionnement versée au CNC s’est élevée à 2,35 M€ en AE=CP, soit le montant prévu en LFI diminué de la mise en réserve. Cependant, en 2008, le CNC a consacré 1,85 M€ en AE=CP au plan de restauration des films anciens et redéployé 0,55 M€ sur les actions d’éducation artistique et culturelle. Parmi les autres subventions versées par le ministère, on peut notamment citer celles du musée d’Orsay (0,65 M€ en CP), du musée des Arts décoratifs (0,11 M€ en CP), de la Cité de la musique (0,24 M€ en CP) ou encore les crédits de numérisation délégués à la Cinémathèque et à la Villa Arson (0,09 M€ en AE=CP).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p217-t712 pages=217 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6848,7 +6573,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- entete-page: 218 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p218-t151 pages=218 -->
-Les dépenses d’investissement se sont élevées à 9,36 M€ en AE et 10,77 M€ en CP. Largement supérieures à la prévision de la LFI, elles se répartissent comme suit :
+- **Titre** : Les dépenses d’investissement se sont élevées à 9,36 M€ en AE et 10,77 M€ en CP. Largement supérieures à la prévision de la LFI, elles se répartissent comme suit :
 
 |  | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 › AE | Exécution 2008 › CP |
 | --- | --- | --- | --- | --- |
@@ -6863,10 +6588,8 @@ Les dépenses d’investissement se sont élevées à 9,36 M€ en AE et 10,77 M
 
 Les dépenses d’immobilisation corporelle se sont élevées à 9,09 M€ en AE et 10,40 M€ en CP contre 2 M€ en AE et 3 M€ en CP prévus en LFI. Grâce à un redéploiement de crédits au sein du programme en fin de gestion, 5,5 M€ en AE et 7,42 M€ en CP ont été versés par anticipation à l’Etablissement public de maîtrise d’ouvrage des travaux culturels (EMOC) pour les travaux d’installation de la CNHI. Sur un budget de 20 M€ en AE=CP, la contribution du ministère de la Culture et de la Communication s’élève à 11,75 M€ en AE=CP. De plus, la consommation de crédits comprend 3,59 M€ en AE et 2,98 M€ en CP de fonds de concours qui n’étaient pas prévus en LFI. Ces crédits ont été versés pour l’aménagement intérieur du Quartier Henri IV dans le cadre l’installation du Centre de musique de chambre de Fontainebleau « Proquartet » lancée en 2003. Toutefois, l’élargissement du projet de « Proquartet » dans le cadre plus global d’une valorisation du domaine national de Fontainebleau décidée en 2008, nécessite la modification du projet architectural initial en 2009 et le décalage du début des travaux en 2010. Les dépenses d’immobilisation incorporelle se sont élevées à 0,27 M€ en AE et 0,37 M€ en CP pour 1,8 M€ en AE=CP réservés pour la numérisation en LFI. En administration centrale, 0,12 M€ en AE et 0,13 M€ en CP ont été utilisés pour la numérisation par exemple, l’Ecole thématique CNRS Linguistique de corpus oraux (ELCO). Dans les services déconcentrés, 0,15 M€ en AE et 0,24 M€ en CP ont été consacrés à des projets de numérisation (tels que la numérisation de fonds photographiques, la Banque numérique du savoir d'Aquitaine (BNSA), etc. Une partie de ces crédits a été exécutée en dépenses d’intervention indistinctement en fonctionnement et en investissement (titre 6).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p218-t616 pages=218 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6881,7 +6604,7 @@ Les crédits d’intervention ont été abondés en LFI de 5,86 M€ en AE=CP qu
 <!-- entete-page: PLR 2008 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 219 -->
 
 <!-- tableau id=p219-t139 pages=219 -->
-Les crédits se répartissent comme suit :
+- **Titre** : Les crédits se répartissent comme suit :
 
 |  | Exécution 2008 › Crédits centraux › AE | Exécution 2008 › Crédits centraux › CP | Exécution 2008 › Crédits déconcentrés › AE | Exécution 2008 › Crédits déconcentrés › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6917,10 +6640,8 @@ Le ministère soutient également des associations telles que Emmaüs, ATD quart
 <!-- p. 221 -->
 <!-- entete-page: PLR 2008 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 221 -->
 
-### EFFECTIFS
-
 <!-- tableau id=p221-t160 pages=221 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -6930,10 +6651,8 @@ EFFECTIFS
 
 Il s’agit des personnels de l’administration centrale affectés à la délégation au développement et aux affaires internationales (DDAI). Les crédits d’action culturelle internationale se sont élevés à 19,15 M€ en AE et 19,14 M€ en CP soit une consommation supérieure de 1,45 M€ en AE et 1,46 M€ en CP à la LFI. L’action a bénéficié de crédits fongibilisés depuis les actions 1 et 4. Ces crédits ont permis de financer les dépenses non prévues en LFI liées d’une part à la contribution du ministère de la culture et de la communication à l’exposition universelle de Saragosse et à la participation à l’exposition internationale de Shanghai ; d’autre part, à la présidence française de l’Union européenne (PFUE). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p221-t419 pages=221 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6947,10 +6666,8 @@ La quasi-totalité des crédits (0,71 M€ en AE=CP) a été consacrée à l’o
 
 Ces dépenses correspondent à des compléments de subvention versés à la CAPA (0,03 M€ en AE=CP) pour l’accueil et formation d'élèves étrangers, à l’Ecole nationale supérieure des métiers de l’image et du son (ENSMIS) et la Bibliothèque nationale de France (BNF) pour l’accueil des chercheurs (0,04 M€ en AE=CP) et au marché international de la musique (MIDEM, 0,04 M€ en AE=CP).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p221-t706 pages=221 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6963,7 +6680,7 @@ DÉPENSES D’INTERVENTION
 <!-- entete-page: 222 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p222-t151 pages=222 -->
-La consommation des crédits d’intervention de cette action s’est élevée à 18,30 M€ en AE=CP et se répartit comme suit :
+- **Titre** : La consommation des crédits d’intervention de cette action s’est élevée à 18,30 M€ en AE=CP et se répartit comme suit :
 
 |  | LFI 2008 › Crédits centraux › AE=CP | LFI 2008 › Crédits déconcentrés › AE=CP | Exécution 2008 › Crédits centraux › AE=CP | Exécution 2008 › Crédits déconcentrés › AE=CP | TOTAL › AE=CP |
 | --- | --- | --- | --- | --- | --- |
@@ -6988,10 +6705,8 @@ L’Office national de diffusion artistique a reçu en 2007 une subvention de 0,
 | Crédits de paiement | 246 629 367 | 112 318 269 | 358 947 636 | 246 501 926 | 109 172 923 | 355 674 849 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p224-t426 pages=224 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Numéro et intitulé de l’action | ETPT | Filière administrative | Filière technique et enseignement | Filière surveillance | Filière scientifique |
 | --- | --- | --- | --- | --- | --- |
@@ -7006,10 +6721,8 @@ Comme en témoigne l’analyse des coûts, une part essentielle des agents conco
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p225-t193 pages=225 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7031,7 +6744,7 @@ Les dépenses de fonctionnement du ministère se sont élevées à 88,97 M€ en
 <!-- /tableau -->
 
 <!-- tableau id=p225-t496 pages=225 -->
-Les dépenses de fonctionnement en administration centrale Elles s’élèvent à 60,37 M€ en AE et 56,73 M€ en CP.
+- **Titre** : Les dépenses de fonctionnement en administration centrale Elles s’élèvent à 60,37 M€ en AE et 56,73 M€ en CP.
 
 |  | LFI 2008 › AE = CP | Exécution 2008 › AE | Exécution 2008 › CP |
 | --- | --- | --- | --- |
@@ -7142,10 +6855,8 @@ Le tableau de synthèse ci-dessus présente une vision consolidée des crédits 
 <!-- p. 229 -->
 <!-- entete-page: PLR 2008 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 229 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p229-t150 pages=229 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7184,7 +6895,7 @@ Ces dépenses correspondent notamment à des achats de véhicules (0,12 M€ en 
 Il est possible de notamment citer les opérations suivantes :
 
 <!-- tableau id=p230-t152 pages=230 -->
-Exécution 2008
+- **Titre** : Exécution 2008
 
 | DRAC | Opération | AE | CP |
 | --- | --- | --- | --- |
@@ -7196,10 +6907,8 @@ Exécution 2008
 
 Les travaux d'investissement entrepris sur les locaux des DRAC du Languedoc-Roussillon, de Midi-Pyrénées et du Nord-Pas-de-Calais s'inscrivent dans une démarche de rationalisation du parc immobilier de l'Etat. Ils visent en effet à permettre un regroupement de services préalable à la cession d'immeubles, et améliorent significativement les taux d'occupation.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p230-t356 pages=230 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7213,10 +6922,8 @@ Les dépenses d’intervention qui se sont élevées à 0,01 M€ en AE et 0,07 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p231-t221 pages=231 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7231,7 +6938,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p231-t440 pages=231 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 (RAP) | Prévision 2008 * (Budget prévisionnel) | Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- |
@@ -7242,15 +6949,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | › - sous plafond d'emplois opérateurs |  | 2 880 | 2 808 |
 | › - hors plafond d'emplois opérateurs |  | 0 | 0 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p231-t661 pages=231-232 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › par ce › ETP (2) sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › par ce › ETP (2) sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7282,10 +6987,9 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 ### CENTRE NATIONAL DE LA CINÉMATOGRAPHIE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p233-t250 pages=233 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p233-t250 pages=233 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7304,7 +7008,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p233-t494 pages=233 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -7319,7 +7023,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p233-t667 pages=233 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -7336,8 +7040,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p234-t183 pages=234 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p234-t183 pages=234 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7351,10 +7056,8 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Total des crédits consommés |  | 27 268 | 18 289 | 488 002 | 74 002 | 607 561 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p234-t356 pages=234 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 (RAP) | Prévision 2008 * (Budget prévisionnel) | Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- |
@@ -7362,7 +7065,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Emplois (ETP) rémunérés par l'opérateur |  | 467 | 461 |
 | › - sous plafond opérateurs |  | 467 | 461 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 Établissement public chargé du soutien au cinéma et à l’audiovisuel, le CNC exerce également des compétences régaliennes de nature réglementaire pour le compte de l’État. Dans le cadre de la Révision générale des politiques publiques, ce statut atypique a été conforté par les décisions prises en décembre 2007 par le conseil de modernisation des politiques publiques. Pour autant, la mise en conformité des pratiques existantes avec l’ordonnancement juridique rendait nécessaire la réforme de la gouvernance du CNC, à travers la mise en place d’un véritable conseil d’administration, et par une réforme du droit du cinéma, qui n’était pas intervenue depuis 1956. En effet, aujourd’hui, par exception dans le domaine administratif, les pouvoirs normalement dévolus à un conseil d’administration sont exercés en droit par le seul directeur général du CNC. Dans les faits, un comité financier composé de représentants du ministère de la culture et du ministère de l’économie et des finances se réunit pour examiner notamment le budget et les comptes du Centre. Les professionnels sont tenus informés dans le cadre d’une commission dite «Chavane » qui se réunit deux fois par an. La loi portant réforme de l’audiovisuel public, adoptée par le Parlement le 5 février 2009, habilite le gouvernement à réformer par voie d’ordonnance, la gouvernance du CNC et le droit du cinéma et des autres arts et industries de l’image animée. Les réalisations 2008 du CNC en matière de soutien au cinéma, à l’audiovisuel et au multimédia sont détaillées, pour celles qui concerne des dispositifs financés par les taxes affectées à l’établissement, dans un rapport annuel de performance spécifique. Les autres interventions conduites par le CNC, sur des crédits versés par le ministère de la culture, ont notamment permis au titre du soutien à l’éducation artistique de financer des programmes pour la sensibilisation et l’accès des scolaires et du jeune public au cinéma, dans le cadre des dispositifs nationaux « École au cinéma », « Collège au cinéma » et « Lycéens et apprentis au cinéma », présents dans 90 % des départements et 96 % des régions à la rentrée scolaire 2008. Par ailleurs, elles ont contribué au financement du plan de restauration des films anciens, du fonds « Image de la diversité », des dispositifs de diffusion culturelle et des programmes européens (« Eurimages » et « Europa cinéma »).
@@ -7380,10 +7083,9 @@ Le budget du CNC et son exécution présentent des spécificités liées à la n
 
 - les immobilisations financières correspondent aux aides versées sous forme d’avance remboursable. Ici également, les crédits non exécutés concernent des aides attribuées mais non encore versées. Ils feront l’objet de reports sur l’exercice 2009 au titre des restes à payer. L’autre écart important provient de l’exécution des ressources affectées. Conformément à l’instruction M91, sont inscrites au budget, pour un montant égal en dépenses et en recettes, l’ensemble des conventions conclues avec les partenaires bailleurs de fonds, y compris les produits à recevoir. En exécution, seules les dépenses réalisées sont comptabilisées, d’où des écarts parfois importants sur certaines conventions. Les crédits non exécutés font l’objet de reports automatiques sur l’exercice suivant. En ce qui concerne la consommation du plafond d’emplois, le faible écart observé (1,4 %) entre le plafond d’ETP et l’exécution au 31 décembre 2008 s’explique par le niveau résiduel des vacances de postes en réduction depuis la fin 2007. CONSERVATOIRES NATIONAUX SUPÉRIEURS DE MUSIQUE, DE DANSE ET D’ART DRAMATIQUE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p235-t660 pages=235 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p235-t660 pages=235 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7399,7 +7101,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p236-t155 pages=236 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -7414,7 +7116,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p236-t328 pages=236 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -7428,8 +7130,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p236-t519 pages=236 unite="(en milliers d’euros)" -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p236-t519 pages=236 -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 |  | Destination › Prévision › Consommation |  | Personnel | Fonctionnement | Intervention | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7443,7 +7146,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Autres emplois (ETPT) en fonction dans l’opérateur |  |  |  | 126 |  | 131 |  | 120 |
 | › - rémunérés par l'État par ce programme |  |  |  | 126 |  | 131 |  | 120 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 <!-- /tableau -->
 
 <!-- p. 237 -->
@@ -7460,10 +7163,9 @@ Sur les crédits, l'abondement entre la LFI et l'exécuté s'explique par un ver
 
 ### ECOLES NATIONALES SUPÉRIEURES D’ARCHITECTURE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p238-t193 pages=238 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p238-t193 pages=238 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7479,7 +7181,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p238-t406 pages=238 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -7494,7 +7196,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p238-t579 pages=238 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -7515,8 +7217,9 @@ Les montants inscrits dans le compte financier correspondent aux dernières pré
 
 ### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p239-t187 pages=239 unite="(en milliers d’euros)" -->
-Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p239-t187 pages=239 -->
+- **Titre** : Avertissement : Les dépenses 2008 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation › 21 475 25 232 23 106 29 917 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Personnel › 21 475 25 232 23 106 29 917 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) | Fonctionnement › 21 475 25 232 23 106 29 917 CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR Réalisation 2007 (RAP) |  | Intervention Investissement | Intervention Investissement › 5 202 6 719 Prévision 2008 * (Budget prévisionnel) | Intervention Investissement | 51 909 59 742 Réalisation 2008 (Compte financier) | Total › 51 909 59 742 Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7526,7 +7229,7 @@ Avertissement : Les dépenses 2008 présentées par destination n’incluent pas
 | Autres emplois (ETPT) en fonction dans l’opérateur |  |  | 1 612 |  | 1 575 |  |  | 1 601 |
 | › - rémunérés par l'État par ce programme |  |  | 1 612 |  | 1 575 |  |  | 1 601 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 ### L'année 2008 aura été marquée pour les écoles par les événements suivants :
@@ -7548,10 +7251,9 @@ La différence au niveau des crédits entre le LFI 2008 et l'exécution s'expliq
 
 Concernant l’écart entre le plafond d’emploi prévisionnel et l’exécution, celui-ci s’explique principalement par la reprogrammation à la rentrée 2009/2010 de nouveaux programmes pédagogiques initialement prévus à la rentrée 2008/2009. Les éventuelles erreurs de périmètre seront réintégrées dans le calcul du plafond 2009. ECOLES NATIONALES SUPÉRIEURES D’ART ET DE DESIGN
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p240-t256 pages=240 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p240-t256 pages=240 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2007 › Autorisations d’engagement | Réalisation 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | Réalisation 2008 › Autorisations d’engagement | Réalisation 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7566,7 +7268,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p240-t456 pages=240 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Budget prévisionnel | Compte financier | Recettes | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -7581,7 +7283,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p240-t629 pages=240 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier | Ressources | Budget prévisionnel | Compte financier |
 | --- | --- | --- | --- | --- | --- |
@@ -7596,10 +7298,8 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- p. 241 -->
 <!-- entete-page: PLR 2008 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 241 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p241-t137 pages=241 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 (RAP) | Prévision 2008 * (Budget prévisionnel) | Réalisation 2008 (Compte financier) |
 | --- | --- | --- | --- |
@@ -7609,7 +7309,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Autres emplois (ETPT) en fonction dans l’opérateur | 444 | 439 | 437 |
 | › - rémunérés par l'État par ce programme | 444 | 439 | 437 |
 
-* Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
+- **Note** : * Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. ANALYSE DES RÉSULTATS
 <!-- /tableau -->
 
 ### Point sur la contractualisation
@@ -7685,10 +7385,8 @@ DE L’EQUIPEMENT
 <!-- p. 244 -->
 <!-- entete-page: 244 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2008 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p244-t147 pages=244 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2008 Crédits directs y.c. FDC et ADP | LFI 2008 après ventilation interne | LFI 2008 après ventilation externe |
 | --- | --- | --- | --- |
@@ -7756,10 +7454,8 @@ NB : les modalités de déversement choisies ne diffèrent pas d’un programme 
 <!-- p. 246 -->
 <!-- entete-page: 246 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2008 -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p246-t143 pages=246 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |

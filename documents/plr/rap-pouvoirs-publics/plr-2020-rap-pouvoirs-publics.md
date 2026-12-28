@@ -170,7 +170,7 @@ Pour mémoire, le budget élaboré lors de la LFI prévoyait un prélèvement su
 ## Ce résultat tient à plusieurs facteurs, notamment la baisse des dépenses liées aux déplacements et la maîtrise des dépenses de personnel.
 
 <!-- tableau id=p010-t416 pages=10 -->
-Les dépenses sont détaillées ci-après par nature de dépenses et par destination :
+- **Titre** : Les dépenses sont détaillées ci-après par nature de dépenses et par destination :
 
 | DÉPENSES (en €) | 2019 › Budget initial (LFI) › AE | 2019 › Budget initial (LFI) › CP | 2019 › Budget exécuté › AE | 2019 › Budget exécuté › CP | 2020 › Budget initial (LFI) › AE | 2020 › Budget initial (LFI) › CP | 2020 › Budget exécuté › AE | 2020 › Budget exécuté › CP | 2020 › Budget exécuté (part dans le budget) › AE | 2020 › Budget exécuté (part dans le budget) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -228,7 +228,7 @@ S’agissant des dépenses de personnel, conformément à la règle budgétaire 
 | Allocation retour à l'emploi | 717 495 | 571 414 | -20,4 % |
 | Total dépenses de personnel | 70 974 860 | 71 407 005 | 0,6 % |
 
-* Pour les dépenses de personnel AE=CP
+- **Note** : * Pour les dépenses de personnel AE=CP
 <!-- /tableau -->
 
 Les dépenses de personnel se sont élevées à 71,407 M€, contre 70,975 M€ en 2019, soit une augmentation de seulement 0,43 M€ (+ 0,6 %). Cette variation limitée marque une nette décélération dans le rythme d’évolution de ce poste comparée aux hausses enregistrées en 2018 et 2019 respectivement de +4,61 M€ et +1,42 M€.
@@ -343,7 +343,7 @@ La dotation de la présidence est de 105,316 M€. Elle est versée en totalit�
 ## Les recettes propres
 
 <!-- tableau id=p014-t460 pages=14 -->
-Les recettes propres encaissées diminuent de 2,53 M€ en 2019 à 1,71 M€ en 2020 (- 0,82 M€, soit - 32 %).
+- **Titre** : Les recettes propres encaissées diminuent de 2,53 M€ en 2019 à 1,71 M€ en 2020 (- 0,82 M€, soit - 32 %).
 
 | Produits propres (en €) | 2019 › Budget initial (LFI) | 2019 › Recettes réalisées | 2020 › Budget initial (LFI) | 2020 › Recettes réalisées |
 | --- | --- | --- | --- | --- |
@@ -387,7 +387,7 @@ Le poste des « Autres produits » comptabilise notamment le reversement suite 
 ## RÉSULTAT BUDGÉTAIRE
 
 <!-- tableau id=p015-t466 pages=15 -->
-Le volume des crédits de paiement 2020 (106 794 795 €) est financé par la dotation et les produits propres à hauteur de 107 024 703 €. Il en résulte un excédent budgétaire de 229 908,24 €.
+- **Titre** : Le volume des crédits de paiement 2020 (106 794 795 €) est financé par la dotation et les produits propres à hauteur de 107 024 703 €. Il en résulte un excédent budgétaire de 229 908,24 €.
 
 | DÉPENSES (en €) | Crédits budgétés › AE | Crédits budgétés › CP | Crédits consommés › AE | Crédits consommés › CP | RECETTES (en €) | Recettes budgétées | Recettes encaissées |
 | --- | --- | --- | --- | --- | --- | --- | --- |

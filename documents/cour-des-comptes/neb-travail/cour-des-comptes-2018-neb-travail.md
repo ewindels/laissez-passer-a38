@@ -297,10 +297,8 @@ En sens inverse, la mutualisation des crédits de fonctionnement sous l’égide
 <!-- p. 17 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 17 -->
 
-##### La programmation initiale des crédits (en M€)
-
 <!-- tableau id=p017-t204 pages=17 -->
-La programmation initiale des crédits (en M€)
+- **Titre** : La programmation initiale des crédits (en M€)
 
 | en M€ | LFI 2017 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -338,9 +336,9 @@ La programmation initiale des crédits (en M€)
 | programme 155 (hors T2) | 104,21 | -37,67 | -2,78 | -2,88 | 60,89 |
 | Total mission | 15 457,78 | 1 211,49 | -1 239,06 | -68,65 | 15 361,56 |
 | Total mission hors CAS | 15 266,57 | 1 211,49 | -1 239,06 | -66,05 | 15 172,95 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires
+- **Source** : Cour des comptes, d’après les documents budgétaires
+<!-- /tableau -->
 
 ###### 1.1.1.2 L’évolution tendancielle de la dépense
 
@@ -400,19 +398,17 @@ En sens inverse, le programme 102 concentre les mesures d’économies de la mis
 
 - - 13 M€ au titre des allocations PACEA pour tenir compte du niveau observé de consommation de l’aide sur les premiers mois de l’année 2017.
 
-##### Graphique n° 2 : De la LFI 2017 à la LFI 2018 (CP en M€)
-
 <!-- tableau id=p019-t484 pages=19 -->
-Graphique n° 2 : De la LFI 2017 à la LFI 2018 (CP en M€)
+- **Titre** : Graphique n° 2 : De la LFI 2017 à la LFI 2018 (CP en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 |  |  | \+ 483 | ‐1239 |  |  |
 |  | \+1 211 |  |  | ‐552 |  |
 | 15 458 |  |  |  |  | 15 362 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires
+- **Source** : Cour des comptes d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -443,10 +439,8 @@ Les ouvertures d’AE sur le programme 103 en loi de finances rectificatives (+ 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-##### Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p022-t204 pages=22 -->
-Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ | Programme 102 › AE | CP | Programme 103 › AE | CP | Programme 111 › AE | CP | Programme 155 › AE | CP | Total Mission › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -468,9 +462,9 @@ Des crédits initiaux aux crédits consommés (en M€)
 | Annulations ( d ) | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | -1,67 | -1,57 | -1,67 | -1,57 |
 | Crédits disponibles | 7 189,70 | 7 595,52 | 6 481,41 | 6 842,51 | 145,27 | 76,45 | 696,26 | 694,45 | 14 512,65 | 15 208,92 |
 | Crédits consommés | 6 942,53 | 7 476,74 | 6 189,86 | 6 724,36 | 139,99 | 71,58 | 680,49 | 676,06 | 13 952,87 | 14 948,74 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires et les réponses au questionnaire adressé à l’administration
+- **Source** : Cour des comptes, d’après les documents budgétaires et les réponses au questionnaire adressé à l’administration
+<!-- /tableau -->
 
 Les montants finalement exécutés s’établissent à 13 953 M€ en AE et 14 949 M€ en CP, soit 96 % des crédits ouverts.
 
@@ -555,9 +549,9 @@ Les autres surgels intervenus sur la mission s’élèvent à 14 M€ en AE et 6
 | --- |
 | Graphique n° 3 : Utilisation de la réserve de précaution (CP) |
 | 100% 90% Réserve en fin 80% de gestion Autres surgels 70% Annulations 60% 50% 40% Dégels en 30% gestion Réserve initiale 20% 10% 0% Réserve Utilisation de la réserve |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+<!-- /tableau -->
 
 Si les CP mis en réserve sur le programme 102 ont été intégralement dégelés puis annulés en LFR, une partie des AE a été dégelée en fin d’année pour financer un virement de 118 M€ vers le programme 103 afin de faire face à des engagements nouveaux (subventions exceptionnelle pour l’Afpa et compensation d’exonérations de cotisations sociales).
 
@@ -788,10 +782,8 @@ La LFI 2018 est la première année d’exécution de la loi de programmation de
 
 Les CP exécutés, hors fonds de concours, attributions de produits et contribution au CAS pensions, sont inférieurs de 0,69 Md€ à la norme de dépense, compte tenu d’un volume de contrats aidés prescrits plus faible que prévu, de la montée en charge plus lente qu’anticipée du PIC et de l’extinction plus rapide que prévue de l’aide à l’embauche pour les TPE-PME.
 
-##### Écart entre l’exécution 2018 et la norme de dépense issue de la LPFP pour 2018 à 2022
-
 <!-- tableau id=p035-t515 pages=35 -->
-Écart entre l’exécution 2018 et la norme de dépense issue de la LPFP pour 2018 à 2022
+- **Titre** : Écart entre l’exécution 2018 et la norme de dépense issue de la LPFP pour 2018 à 2022
 
 | En CP (Md€) | 2018 |
 | --- | --- |
@@ -801,9 +793,9 @@ Les CP exécutés, hors fonds de concours, attributions de produits et contribut
 | Contribution de la mission au CAS pensions (c) | 0,18 |
 | Exécution 2018 hors fonds de concours et pensions (II = a - b - c) | 14,48 |
 | Ecart Exécution-LPFP (III=I-II) | 0,69 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires.
+- **Source** : Cour des comptes, d’après les documents budgétaires.
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -990,10 +982,8 @@ L’effort de maîtrise des effectifs de l’État se traduit pour la mission, d
 
 En exécution, ces objectifs ont été atteints et même dépassés, compte tenu notamment de la sous-exécution du schéma d’emplois.
 
-##### Plafond et schéma d’emplois 2016-2018
-
 <!-- tableau id=p042-t508 pages=42 -->
-Plafond et schéma d’emplois 2016-2018
+- **Titre** : Plafond et schéma d’emplois 2016-2018
 
 | en ETPT | 2016 | 2017 | 2018 | Evolution 2018/2017 |
 | --- | --- | --- | --- | --- |
@@ -1002,9 +992,9 @@ Plafond et schéma d’emplois 2016-2018
 | Plafond d'emploi (LFR) | 9 701 | 9 523 | 9 091 | - 432 |
 | Exécution du plafond d'emplois | 9 538 | 9 233 | 8 977 | - 256 |
 | Ecart entre plafond et exécution | - 172 | - 302 | - 126 |  |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 43 -->
@@ -1016,9 +1006,9 @@ Source : DFAS
 | dont sorties pour retraite | 340 | 399 | 388 | 441 |
 | Entrées | 537 | 559 | 447 | 595 |
 | Variation des ETP (entrées moins sorties totales) | - 138 | - 263 | - 239 | - 224 |
-<!-- /tableau -->
 
-Source : DFAS.
+- **Source** : DFAS.
+<!-- /tableau -->
 
 La LFI 2018 prévoyait une diminution du plafond d’emploi de 272 ETPT par rapport à la LFI 2017. Cet objectif impliquait :
 
@@ -1070,10 +1060,8 @@ Le schéma d’emplois s’est traduit par une diminution de la masse salariale 
 
 Les dépenses de fonctionnement (titre 3) s’établissent en 2018 à 1 875 M€ en AE et 1 913 M€ en CP, soit 13 % des crédits de la mission. Elles correspondent principalement aux subventions pour charges de service public (SCSP) versées aux opérateurs (1 711 M€ en AE et en CP), au premier rang desquels figure Pôle emploi (1 458 M€). Ces dépenses sont traitées plus spécifiquement dans la partie consacrée aux opérateurs.
 
-##### Dépenses de fonctionnement (titre 3)
-
 <!-- tableau id=p045-t306 pages=45 -->
-Dépenses de fonctionnement (titre 3)
+- **Titre** : Dépenses de fonctionnement (titre 3)
 
 | En M€ | Exéc. 2016 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- |
@@ -1087,9 +1075,9 @@ Dépenses de fonctionnement (titre 3)
 | CP | 93,67 | 66,20 | 60,68 | 62,90 |
 | Total - AE | 1 730,62 | 1 711,37 | 1 773,20 | 1 875,09 |
 | CP | 1 742,99 | 1 726,37 | 1 769,79 | 1 912,92 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Hors SCSP, les dépenses de fonctionnement de la mission Travail et emploi sont limitées à 164 M€ en AE et 202 M€ en CP. Elles ont été multipliées par trois par rapport à 2017 en raison du versement de plusieurs subventions exceptionnelles à l’Afpa, pour un montant cumulé de 141 M€ en AE et en CP.
 
@@ -1149,10 +1137,8 @@ Les règles d’imputation des subventions versées à l’opérateur devraient 
 <!-- p. 49 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 49 -->
 
-##### Principaux dispositifs d’intervention
-
 <!-- tableau id=p049-t197 pages=49 -->
-Principaux dispositifs d’intervention
+- **Titre** : Principaux dispositifs d’intervention
 
 | En CP en M€ | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 | 2018 /2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -1196,9 +1182,9 @@ Principaux dispositifs d’intervention
 | Programme 111 (études, FACT et soutien négo collective) | 8,1 | 7,4 | 7,8 | 7,4 | 0,0% |
 | Dépenses réglementées (programme 111 - paritarisme) | 34 | 34 | 34 | 34 | 0,0% |
 | Total des dépenses d'intervention | 13 051 | 13 199 | 12 899 | 12 357 | -6,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+<!-- /tableau -->
 
 #### 2.3.1 Les principaux dispositifs du programme 102
 
@@ -1341,10 +1327,8 @@ Le dispositif des exonérations a fait l’objet de plusieurs évaluations ces d
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-##### Insertion par l’activité économique
-
 <!-- tableau id=p058-t202 pages=58 -->
-Insertion par l’activité économique
+- **Titre** : Insertion par l’activité économique
 
 |  | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 › LFI | 2018 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1378,10 +1362,9 @@ Insertion par l’activité économique
 | › Coût budgétaire pour l'Etat (CP en M€) | 365,9 | 815,7 | 765,7 | 1 018,8 | 1 059,2 | 1 113,5 |
 | › Nombre d'ETP conventionnés | n.c | 67 106 | 68 626 | 69 672 | 70 985 | 70 626 |
 
-* Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP.
+- **Note** : * Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP.
+- **Source** : Cour des comptes, d’après les documents budgétaires et les réponses au questionnaire adressé à l’administration.
 <!-- /tableau -->
-
-Source : Cour des comptes, d’après les documents budgétaires et les réponses au questionnaire adressé à l’administration.
 
 Les résultats obtenus en termes d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique sont très variables selon le type de structure. Ils ressortent globalement en progression, mais demeurent inférieurs aux objectifs fixés dans le cadre des projets annuels de performance. En tout état de cause, ces indicateurs donnent une indication quant à la situation des personnes à court terme uniquement, et ils varient selon la conjoncture. De plus, ils ne permettent pas d’apprécier l’impact du profil des personnes concernées et de leur éloignement relatif à l’emploi. Sans comparaison avec des individus témoins, ils constituent donc une mesure très imparfaite de l’efficacité des dispositifs37.
 
@@ -1424,10 +1407,8 @@ Les missions locales se sont développées depuis 1982 et ont pour objet d'aider
 <!-- p. 61 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 61 -->
 
-##### Financement sur le programme 102 des missions locales et des principaux dispositifs qu’elles mettent en œuvre
-
 <!-- tableau id=p061-t204 pages=61 -->
-Financement sur le programme 102 des missions locales et des principaux dispositifs qu’elles mettent en œuvre
+- **Titre** : Financement sur le programme 102 des missions locales et des principaux dispositifs qu’elles mettent en œuvre
 
 | En CP (M€) | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 › LFI | 2018 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1445,9 +1426,9 @@ Financement sur le programme 102 des missions locales et des principaux disposit
 | Fonds d'insertion professionnelle des jeunes (FIPJ) | 9,8 | 8 | 3,8 | 1,3 | 0 | 0,4 |
 | Actions de parrainage | 3 | 4,4 | 4 | 4,8 | 5 | 4,6 |
 | TOTAL | 1 322,50 | 1 689,60 | 1 733,30 | 1 513,20 | 1 277,20 | 1 134,80 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 * En 2014, 16,6 M€ d'allocations au titre de la garantie jeunes ont été financés sur la trésorerie de l'ASP
 
@@ -1543,10 +1524,8 @@ Au total, cette mesure a représenté un coût de 1 345 M€, dont :
 
 ##### Coût consolidé du plan « 500 000 formations »
 
-##### et de sa prolongation sur 2017
-
 <!-- tableau id=p066-t289 pages=66 -->
-et de sa prolongation sur 2017
+- **Titre** : et de sa prolongation sur 2017
 
 |  | Consommation AE (en €) › 2016 | Consommation AE (en €) › 2017 | Consommation AE (en €) › Total | Consommation CP (en €) › 2016 | Consommation CP (en €) › 2017 | Consommation CP (en €) › 2018 | Consommation CP (en €) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1557,9 +1536,9 @@ et de sa prolongation sur 2017
 | dont Conseils régionaux |  | 249,1 | 249,1 |  | 117,8 | 104,8 | 222,6 |
 | Pôle emploi |  | 244,3 | 244,3 |  | 73,3 | 96,6 | 169,9 |
 | Total | 987,4 | 504,6 | 1 491,9 | 399,3 | 690,4 | 255,1 | 1 344,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 L’ensemble des avenants aux conventions de 2016 et de 2017 ont été soldés, à l’exception d’une région, Nouvelle-Aquitaine, pour laquelle le débouclage n’est pas encore finalisé. Le solde de 8 % des deux conventions (2016 et 2017) correspond à un montant maximum de 8 M€ en crédits de paiement.
 
@@ -1580,19 +1559,17 @@ La deuxième mesure du plan d’urgence consistait en une prime à l’embauche 
 
 Les dernières demandes d’aide étant arrivées au plus tard six mois après la clôture du dispositif (soit le 31 décembre 2017), la LFI 2018 ne prévoyait aucune nouvelle AE. Par conséquent, l’enjeu budgétaire sur ce dispositif est de mandater les restes à payer, sur la base des remontées de dépenses et des pièces justificatives transmises par les employeurs à l’ASP.
 
-##### Coût consolidé de la prime à l’embauche dans les TPE-PME
-
 <!-- tableau id=p067-t399 pages=67 -->
-Coût consolidé de la prime à l’embauche dans les TPE-PME
+- **Titre** : Coût consolidé de la prime à l’embauche dans les TPE-PME
 
 |  | AE › 2016 | AE › 2017 | AE › 2018 | AE › Total | CP › 2016 | CP › 2017 | CP › 2018 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 80,4 | 3 627,0 | 0,0 | 3 707 | 84,8 | 1 932,0 | 1 105,8 | 3 122,6 |
 | Exécution | 3 006,0 | 2 088,7 | 0,0 | 5 095 | 539,6 | 1 581,1 | 762,2 | 2 882,9 |
 | Taux d'exécution | 3738,8% | 57,6% |  | 137,4% | 636,3% | 81,8% | 68,9% | 92,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration
+- **Source** : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration
+<!-- /tableau -->
 
 Mis à part le profil atypique de l’année 2016, qui tient au fait que les crédits (en AE et en CP) de cette mesure nouvelle annoncée début 2016 n’avaient pas été prévus en LFI, les chiffres d’exécution pour 2017 et 2018 mettent en évidence les difficultés de pilotage de ce dispositif. La  prévision d’exécution budgétaire a été rendue complexe par la durée de l’aide (un an), ses modalités de versement (500 € par trimestre échu) et l’absence de prévision possible du nombre de dossiers ouverts qui donneront lieu à transmission des justificatifs nécessaires par les employeurs pour déclencher le paiement de l’aide. Le taux d’exécution des CP ouverts en LFI (69,9 %) n’est pas linéaire (81,8 % en 2017) et sensiblement inférieur au taux moyen de consommation (97,1 %) des CP des autres dépenses de guichet du programme 103. Les restes à payer sur ce dispositif sont de 2,9 M€. Il sera procédé à des retraits d’engagements en 2019.
 
@@ -1700,10 +1677,8 @@ Créé par la loi du 6 août 2015 pour la croissance, l'activité et l'égalité
 
 Les dépenses d’investissement et les opérations financières sont retracées dans le tableau ci-dessous. Elles représentent de faibles montants.
 
-##### Dépenses d’investissement et opérations financières
-
 <!-- tableau id=p073-t422 pages=73 -->
-Dépenses d’investissement et opérations financières
+- **Titre** : Dépenses d’investissement et opérations financières
 
 | En M€ | Exéc. 2015 | Exéc. 2016 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1713,9 +1688,9 @@ Dépenses d’investissement et opérations financières
 | › CP | 0,46 | -20,00 | 8,86 | 3,00 | 4,00 |
 | Total - AE | 3,39 | -17,07 | 6,12 | 3,00 | 4,26 |
 | CP | 4,61 | -16,79 | 9,09 | 3,00 | 4,33 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 #### 2.4.1 Les dépenses d’investissement
 
@@ -1802,7 +1777,7 @@ Plus globalement, la plupart des dépenses fiscales portées par le programme 11
 #### 3.1.3 Sur le programme 102
 
 <!-- tableau id=p077-t353 pages=77 -->
-Trois dépenses fiscales sont rattachées au programme 102, pour un coût total estimé à 89 M€ en 2018.
+- **Titre** : Trois dépenses fiscales sont rattachées au programme 102, pour un coût total estimé à 89 M€ en 2018.
 
 |  |
 | --- |
@@ -1827,10 +1802,8 @@ L’exécution 2018 est de 1 457,97 M€, soit 0,58 M€ de plus que la subventi
 
 Les transferts sont en diminution de 9,5 M€ par rapport à 2017, la forte augmentation en 2017 par rapport à 2016 correspondant essentiellement à la prolongation du plan « 500 000 formations ». Il est à noter que l’évolution des montants de transfert ressort imparfaitement de la présentation des opérateurs incluse dans le rapport annuel de performance 2017 et les projets annuels de performance 2018 et 2019 de la mission.
 
-##### Concours de la mission à Pôle emploi
-
 <!-- tableau id=p078-t334 pages=78 -->
-Concours de la mission à Pôle emploi
+- **Titre** : Concours de la mission à Pôle emploi
 
 | En M€ | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- |
@@ -1842,9 +1815,9 @@ Concours de la mission à Pôle emploi
 | programme 103 | 197,9 | 171,9 | 142,5 | 117,6 |
 | dont Plan "500 000" | 104,9 | 368,5 | 224,7 | 255,1 |
 | Total | 1 959,4 | 2 205,6 | 1 968,9 | 1 936,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 S’ajoutent aux montants des transferts les crédits nécessaires au versement de l’allocation de solidarité spécifique (2 358 M€ exécutés en 2018).
 
@@ -1872,10 +1845,8 @@ Le montant total des subventions versées à l’Afpa en 2018 s’est élevé à
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-##### Calendrier de versement des subventions exceptionnelles à l’Afpa
-
 <!-- tableau id=p080-t207 pages=80 -->
-Calendrier de versement des subventions exceptionnelles à l’Afpa
+- **Titre** : Calendrier de versement des subventions exceptionnelles à l’Afpa
 
 | Montant subvention |  | Tranche versée |  | Date de versement |
 | --- | --- | --- | --- | --- |
@@ -1889,9 +1860,9 @@ Calendrier de versement des subventions exceptionnelles à l’Afpa
 | › | 25 M€ |  | 23/11/2018 |  |
 | › | 13 M€ |  | 12/12/2018 |  |
 | › 6 M€ |  |  | 27/12/2018 |  |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Comme l’a relevé à plusieurs reprises la Cour, des interrogations se posent sur la compatibilité de ces aides récurrentes avec le droit de la concurrence.
 
@@ -2189,10 +2160,8 @@ La principale difficulté dans l’interprétation des taux d’insertion à la 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-##### Modes de calcul des taux d’insertion dans l’emploi
-
 <!-- tableau id=p096-t194 pages=96 -->
-Modes de calcul des taux d’insertion dans l’emploi
+- **Titre** : Modes de calcul des taux d’insertion dans l’emploi
 
 | Indicateur (PAP/RAP) | Objectif | Méthode et données |
 | --- | --- | --- |
@@ -2201,9 +2170,9 @@ Modes de calcul des taux d’insertion dans l’emploi
 | ›› 3.1. « Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat aidé », | Évaluer la performance du dispositif « contrat aidé » | Enquête ASP/DARES effectuée par voie postale auprès de tous les salariés sortant de contrats aidés au cours de l’année, 6 mois après leur sortie |
 | ›› 3.2. : « Taux d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique » | Évaluer la performance des structures de l’IAE | Les données sur la situation du salarié en insertion dès la sortie de la structure sont renseignées manuellement par les responsables des structures sur l’extranet IAE. |
 | ›› 3.4. « Taux de sortie positive vers l’emploi et d’autonomie des jeunes ayant bénéficié de la garantie jeunes » | Évaluer la performance du dispositif « garantie jeunes » | Données extraites du système d’information des Missions Locales, I-Milo. La sortie est dite « positive » dès lors que le jeune a pu accéder à une formation professionnelle, obtenir un emploi, créer une entreprise ou cumuler au moins 80 jours ouvrés d’expériences professionnelles sur 12 mois d’accompagnement. |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^66]: 66 Ces deux indicateurs ne mesurent pas le retour à l’emploi sur le même champ. L’indicateur 1.2 mobilise une enquête portant sur les sortants des catégories A, B, C de Pôle emploi (enquête « Sortants ») et les retours à l’emploi considérés à une sortie de ces catégories. L’indicateur 2.1, pour sa part, mobilise des données administratives (FNA pour le repérage des sortants de formation, FH et DPAE pour le retour à l’emploi), et mesure le retour à l’emploi pour les demandeurs d’emploi de catégorie A et B. Une bascule de plus d’un mois en catégorie C est alors considérée comme un retour à l’emploi.
 
@@ -2332,10 +2301,8 @@ Concernant l’indicateur 3.2. : « Taux d’insertion dans l’emploi à la sor
 <!-- p. 105 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 105 -->
 
-##### Taux d’insertion dans l’emploi à la sortie des structures de l’IAE pour la période 2012-2017
-
 <!-- tableau id=p105-t214 pages=105 -->
-Taux d’insertion dans l’emploi à la sortie des structures de l’IAE pour la période 2012-2017
+- **Titre** : Taux d’insertion dans l’emploi à la sortie des structures de l’IAE pour la période 2012-2017
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2355,9 +2322,9 @@ Taux d’insertion dans l’emploi à la sortie des structures de l’IAE pour l
 | Objectif fixé dans le PAP |  |  |  | 27 | 28 | 24 |
 | Taux d'insertion dans l'emploi durable à la sortie des ACI |  | 10 | 8,7 | 8,4 | 9,2 | 10,7 |
 | Objectif fixé dans le PAP |  |  |  |  | 12 | 10 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données des projets et rapports annuels de performances de la mission Travail et emploi.
+- **Source** : Cour des comptes d’après données des projets et rapports annuels de performances de la mission Travail et emploi.
+<!-- /tableau -->
 
 Les écarts de résultats selon les types de structures sont à corréler avec la difficulté de la situation des bénéficiaires à l’entrée dans un parcours d’insertion. Les entreprises de travail temporaire d’insertion (ETTI), qui présentent les meilleurs taux d’insertion dans l’emploi, accueillent les personnes les moins éloignées de l’emploi, aptes à être placées en intérim au sein d’une entreprise classique. À l’opposé, les salariés des ateliers et chantiers d’insertion (ACI), les plus éloignés de l’emploi, cumulent en général plusieurs difficultés sociales, ce qui explique des taux de sortie en emploi plus faibles.
 
@@ -2539,10 +2506,8 @@ Pôle emploi à l’épreuve du chômage de masse, rapport public thématique, j
 
 114 COUR DES COMPTES
 
-#### Annexe n° 2 : o
-
 <!-- tableau id=p114-t202 pages=114 -->
-Annexe n° 2 :  o
+- **Titre** : Annexe n° 2 :  o
 
 | N° 2017 › 1* | Recommandation formulée au sein de la note d’exécution budgétaire 2017 › Prendre en compte pour le vote de la loi de finances initiale les prévisions les plus récentes de dépenses en matière d’allocations et de contrats aidés, ainsi que le financement des mesures nouvelles significatives décidées après l’élaboration de la loi de finances | Réponse de l’administration › Les prévisions de dépenses sont effectuées conjointement par la direction du Budget, la délégation générale à l’Emploi et à la formation professionnelle et la direction générale des Finances publiques avec les dernières données disponibles avant le dépôt du PLF. | Appréciation par la Cour du degré de mise en œuvre* › Refus de mise en œuvre |
 | --- | --- | --- | --- |
@@ -2555,7 +2520,7 @@ Annexe n° 2 :  o
 115 115
 
 <!-- tableau id=p115-t176 pages=115 -->
-MISSION TRAVAIL ET EMPLOI
+- **Titre** : MISSION TRAVAIL ET EMPLOI
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2564,7 +2529,7 @@ MISSION TRAVAIL ET EMPLOI
 | › 6 | Clarifier les objectifs poursuivis par les dépenses fiscales au regard de ceux assignés à la mission et les assortir d’indicateurs de performance | Le rattachement des dépenses fiscales aux différentes missions budgétaires et la clarification de leurs objectifs relève de la compétence de la direction de la Législation fiscale. | Non mise en œuvre |
 | 7 | Revoir la maquette de performance du programme 103 afin que l’ensemble des indicateurs puissent être renseignés au moins sur la base d’estimations provisoires | Un indicateur figurant dans le PAP du programme 103, qui ne pouvait plus être renseigné compte tenu de l’interruption de la source de données issue d’une enquête réalisée par la DARES et des délais nécessaires pour la reconstituer à partir des données issues de la DSN78, a été supprimé en 2019. | Mise en œuvre en cours |
 
-* Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 [^78]: 78 Part des embauches en CDI par rapport aux jeunes embauchés

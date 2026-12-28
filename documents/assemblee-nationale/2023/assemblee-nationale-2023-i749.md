@@ -182,7 +182,7 @@ Eu égard à la spécificité des compétences techniques qu’exige l’examen 
 Les commissions du développement durable et de l’aménagement du territoire et des lois ont chacune publié récemment un rapport faisant état de l’application des dispositions qui les concernent (1).
 
 <!-- tableau id=p009-t307 pages=9 -->
-TITRES ET ARTICLES DU PROJET DE LOI ADOPTÉ ET DE LA LOI PROMULGUÉE
+- **Titre** : TITRES ET ARTICLES DU PROJET DE LOI ADOPTÉ ET DE LA LOI PROMULGUÉE
 
 |  | Articles du projet de loi adopté | Articles de la loi promulguée |
 | --- | --- | --- |
@@ -211,7 +211,7 @@ Parlement peuvent donner à penser que dans la mise en application d’un certai
 TABLEAUX RÉCAPITULATIFS DES MESURES RÉGLEMENTAIRES
 
 <!-- tableau id=p010-t166 pages=10 -->
-PRISES SUR L’ENSEMBLE DU TEXTE
+- **Titre** : PRISES SUR L’ENSEMBLE DU TEXTE
 
 | Textes d’application › Habilitations à légiférer par ordonnance › Décrets (2) › Total mesures d’application | Mesures prises, champ de la CAE › 39/40 (1) › 45/66 › 84/106 |
 | --- | --- |
@@ -267,7 +267,7 @@ Vos rapporteures ont choisi de se concentrer en priorité sur la mise en applica
 <!-- entete-page: — 14 — -->
 
 <!-- tableau id=p014-t090 pages=14 -->
-TAUX D’APPLICATION DES DISPOSITIONS DU TITRE V PAR CHAPITRE
+- **Titre** : TAUX D’APPLICATION DES DISPOSITIONS DU TITRE V PAR CHAPITRE
 
 | Chapitre Ier : Rénover les bâtiments | Décrets (1) › 11/11 (2) | Ordonnances › 1/1 |
 | --- | --- | --- |
@@ -355,7 +355,7 @@ Cette adaptation des documents « en cascade » est rendue nécessaire d’une p
 <!-- entete-page: — 18 — -->
 
 <!-- tableau id=p018-t102 pages=18 -->
-PROCÉDURES ET DÉLAIS APPLICABLES POUR L’ADAPTATION DES DOCUMENTS DE PLANIFICATION ET D’URBANISME (ARTICLE 194)
+- **Titre** : PROCÉDURES ET DÉLAIS APPLICABLES POUR L’ADAPTATION DES DOCUMENTS DE PLANIFICATION ET D’URBANISME (ARTICLE 194)
 
 |  |  | Délai d’entrée en vigueur de la |
 | --- | --- | --- |
@@ -370,9 +370,9 @@ PROCÉDURES ET DÉLAIS APPLICABLES POUR L’ADAPTATION DES DOCUMENTS DE PLANIFIC
 | ››› SCoT | Procédure de modification simplifiée engagée lors de la première évolution ou la première évaluation du SCoT Dispense pour les SCoT de moins de dix ans prévoyant des objectifs chiffrés de réduction de la consommation d’espace d’au moins 33 % par rapport à la période décennale précédente En cas de non-intégration par le document régional sous deux ans, intégration directe sous deux ans Les SCoT en cours d’élaboration doivent aussi intégrer les objectifs | Intégrée sous cinq ans, sous peine de suspension des ouvertures à l’urbanisation Objectif minimum de 50 % si intégration directe à défaut d’intégration dans le document régional |
 | ››› PLU (i) | Procédure de modification simplifiée Dispense pour les PLU de moins de dix ans prévoyant des objectifs chiffrés de réduction de la consommation d’espace d’au moins 33 % par rapport à la période décennale précédente Engagée lors de la première évolution ou la première évaluation du PLU En cas de non-intégration par le document régional sous deux ans et en l’absence de SCoT, intégration directe sous deux ans | Intégrée sous six ans, sous peine d’interdiction de délivrance des autorisations d’urbanisme dans les zones AU Objectif minimum de 50 % si intégration directe à défaut d’intégration dans le document régional et dans le SCoT |
 | ›› CC | Procédure de révision Dispense pour les cartes communales de moins de dix ans engendrant une réduction de la consommation d’espace d’au moins 33 % par rapport à la période décennale précédente Engagée sous trois mois (identique au PLU) En cas de non-intégration par le document régional sous deux ans et en l’absence de SCoT, intégration directe sous trois mois | Intégrée sous six ans, sous peine d’interdiction de délivrance des autorisations d’urbanisme dans les secteurs constructibles Objectif minimum de 50 % si intégration directe à défaut d’intégration dans le document régional |
-<!-- /tableau -->
 
-Source : commission des affaires économiques du Sénat.
+- **Source** : commission des affaires économiques du Sénat.
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: — 19 — -->
@@ -437,7 +437,7 @@ décrets d’application des articles 192 et 194 ont été présentés dans troi
 TABLEAU DES CONSULTATIONS MENÉES POUR L’ÉLABORATION DU DÉCRET N° 2022-762
 
 <!-- tableau id=p022-t182 pages=22 -->
-PAR LE PÔLE LOGEMENT DU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE
+- **Titre** : PAR LE PÔLE LOGEMENT DU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE
 
 |  | Participants à la consultation |  | Date de la consultation |
 | --- | --- | --- | --- |
@@ -449,9 +449,9 @@ PAR LE PÔLE LOGEMENT DU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE
 | › AMRF |  | 19/01/2022 |  |
 | › AMF et Fédération des SCoT (cabinets) |  | 21/01/2022 |  |
 | › AMRF, Régions de France, Villes de France, Fédération des SCoT, APVF, ANEM, AMF, Intercommunalités de France, France urbaine |  | 28/02/2022 |  |
-<!-- /tableau -->
 
-Source : direction de l’habitat, de l’urbanisme et des paysages (ministère de la transition écologique et de la cohésion des territoires).
+- **Source** : direction de l’habitat, de l’urbanisme et des paysages (ministère de la transition écologique et de la cohésion des territoires).
+<!-- /tableau -->
 
 \3.  La comptabilisation des grands projets continue de faire l’objet de réflexions qui aboutiront à une adaptation législative
 
@@ -548,7 +548,7 @@ Cette démarche est utile pour laisser le temps de faire remonter les difficult�
 COMPARAISON DES TYPOLOGIES DE SOLS ARTIFICIALISÉS ET DE SOLS
 
 <!-- tableau id=p028-t103 pages=28 -->
-NON ARTIFICIALISÉS PRÉVUES PAR LA LOI ET LE DÉCRET
+- **Titre** : NON ARTIFICIALISÉS PRÉVUES PAR LA LOI ET LE DÉCRET
 
 |  | LÉGISLATEUR | LÉGISLATEUR | POUVOIR RÉGLEMENTAIRE ANNEXE À L’ARTICLE R. 101-1 DU CODE DE L’URBANISME |
 | --- | --- | --- | --- |
@@ -729,7 +729,7 @@ Si le pouvoir réglementaire n’a pas estimé nécessaire de le mentionner expr
 COMPARAISON DES CRITÈRES DE DÉROGATION
 
 <!-- tableau id=p037-t102 pages=37 -->
-PRÉVUS PAR LA LOI ET LE DÉCRET
+- **Titre** : PRÉVUS PAR LA LOI ET LE DÉCRET
 
 |  | LÉGISLATEUR | POUVOIR RÉGLEMENTAIRE ARTICLE R. 752-6 DU CODE DE COMMERCE |
 | --- | --- | --- |
@@ -770,7 +770,7 @@ Enfin, le décret renforce les facultés de mutualisation des services locaux en
 <!-- entete-page: — 39 — -->
 
 <!-- tableau id=p039-t090 pages=39 -->
-MISSIONS DES OHF SELON LA LOI ET LE DÉCRET
+- **Titre** : MISSIONS DES OHF SELON LA LOI ET LE DÉCRET
 
 | LÉGISLATEUR · ARTICLE L. 302-1 DU CODE DE LA CONSTRUCTION ET DE L’HABITATION |
 | --- |
@@ -953,7 +953,7 @@ Afin de conférer une portée normative concrète aux échelles de référence d
 réglementaire, une assise législative. Le législateur et le pouvoir réglementaire ont porté de façon concomitante une évolution majeure du diagnostic de performance énergétique en faisant dépendre du respect des seuils le droit pour les propriétaires d’offrir leur bien à la location en instaurant, en France hexagonale (1), le double seuil de ses étiquettes en fonction à la fois du niveau de consommation énergétique primaire (Cep) du logement et de sa performance en matière d’émissions de gaz à effet de serre (EGES) (2).
 
 <!-- tableau id=p048-t228 pages=48 -->
-CORRESPONDANCE DES ÉTIQUETTES ÉNERGÉTIQUES ET DU DOUBLE SEUIL ÉNERGIE PRIMAIRE/ÉMISSIONS DE GES
+- **Titre** : CORRESPONDANCE DES ÉTIQUETTES ÉNERGÉTIQUES ET DU DOUBLE SEUIL ÉNERGIE PRIMAIRE/ÉMISSIONS DE GES
 
 | LÉGISLATEUR ARTICLE L. 173-1-1 DU CODE DE LA CONSTRUCTION ET DE L’HABITATION | + | POUVOIR RÉGLEMENTAIRE ARRÊTÉ 31 MARS 2021 ANNEXE 5* (PRÉSENTATION SIMPLIFIÉE) |
 | --- | --- | --- |
@@ -1064,7 +1064,7 @@ Un décret en Conseil d’État a précisé les contraintes et les coûts qui ju
 CARACTÉRISTIQUES DES BÂTIMENTS POUR LESQUELS LES TRAVAUX POURRONT ÊTRE DITS « PERFORMANTS » S’ILS ENGENDRENT UN GAIN DE DEUX CLASSES DE DPE
 
 <!-- tableau id=p053-t284 pages=53 -->
-ET ÉTUDIENT LES SIX POSTES DE TRAVAUX
+- **Titre** : ET ÉTUDIENT LES SIX POSTES DE TRAVAUX
 
 |  | LÉGISLATEUR · ARTICLE L. 111-1 CCH, 17° BIS |
 | --- | --- |
@@ -1098,7 +1098,7 @@ L’article 172 de la loi prévoit que, lorsqu’aucune autre solution technique
 PRÉCISIONS RÉGLEMENTAIRES CONCERNANT LES MODALITÉS DE NOTIFICATION
 
 <!-- tableau id=p055-t102 pages=55 -->
-ET DE CONVENTION DANS LE CADRE DE L’EXERCICE DU DROIT DE SURPLOMB
+- **Titre** : ET DE CONVENTION DANS LE CADRE DE L’EXERCICE DU DROIT DE SURPLOMB
 
 | LÉGISLATEUR ARTICLE L. 113-5-1 CCH | POUVOIR RÉGLEMENTAIRE ARTICLES R. 113-19 À R. 113-21 CCH |
 | --- | --- |
@@ -1163,7 +1163,7 @@ C.  DÉBLOQUER LES SITUATIONS DANS LES COPROPRIÉTÉS
 Comme l’a rappelé M. Mickaël Nogal, rapporteur de ces dispositions de la loi, lors de son audition par vos rapporteures, le traitement des rénovations énergétiques dans les copropriétés, à ce jour moins satisfaisant que dans les maisons individuelles, du fait notamment des difficultés inhérentes à la prise de décision collective, constitue un enjeu majeur de la bonne mise en œuvre de la loi et de l’adaptation du parc de logements.
 
 <!-- tableau id=p058-t227 pages=58 -->
-CALENDRIER DE L’INDÉCENCE ÉNERGÉTIQUE ET DES OBLIGATIONS DES COPROPRIÉTÉS
+- **Titre** : CALENDRIER DE L’INDÉCENCE ÉNERGÉTIQUE ET DES OBLIGATIONS DES COPROPRIÉTÉS
 
 |  | Calendrier de l’indécence énergétique | Copropriétés > 200 lots | Copropriétés entre 51 et 200 lots | Copropriétés < 50 lots |
 | --- | --- | --- | --- | --- |
@@ -1291,7 +1291,7 @@ Les modalités de mise en œuvre de la mission d’accompagnement et les conditi
 PRÉCISIONS RÉGLEMENTAIRES CONCERNANT LA MISE EN ŒUVRE
 
 <!-- tableau id=p063-t287 pages=63 -->
-DE L’ACCOMPAGNEMENT DES TRAVAUX
+- **Titre** : DE L’ACCOMPAGNEMENT DES TRAVAUX
 
 | LÉGISLATEUR ARTICLE L. 232-3 CE | POUVOIR RÉGLEMENTAIRE ARTICLES R. 232-1 À R. 232-8 CE |
 | --- | --- |
@@ -1785,7 +1785,7 @@ En application du I de l’article 268 de la loi Climat et résilience, il incom
 Cette prescription trouve désormais une traduction dans les dispositions du décret n° 2022-1654 du 26 décembre 2022 (1). Les articles 2 et 3 de ce texte fixent ainsi, pour chaque exercice entre 2022 et 2030, un objectif de réduction des émissions de protoxyde d’azote et des émissions d’ammoniac du secteur agricole. Ainsi que le montrent les deux tableaux extraits du décret, cet objectif est exprimé en pourcentage par rapport aux volumes mesurés, respectivement, en 2015 et en 2005.
 
 <!-- tableau id=p087-t370 pages=87 -->
-OBJECTIFS DE RÉDUCTION ANNUELLE D’ÉMISSIONS DE PROTOXYDE D’AZOTE DU SECTEUR AGRICOLE DE 2022 À 2030
+- **Titre** : OBJECTIFS DE RÉDUCTION ANNUELLE D’ÉMISSIONS DE PROTOXYDE D’AZOTE DU SECTEUR AGRICOLE DE 2022 À 2030
 
 | Année | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1793,7 +1793,7 @@ OBJECTIFS DE RÉDUCTION ANNUELLE D’ÉMISSIONS DE PROTOXYDE D’AZOTE DU SECTEU
 <!-- /tableau -->
 
 <!-- tableau id=p087-t485 pages=87 -->
-OBJECTIFS DE RÉDUCTION ANNUELLE D’ÉMISSIONS D’AMMONIAC DU SECTEUR AGRICOLE DE 2022 À 2030
+- **Titre** : OBJECTIFS DE RÉDUCTION ANNUELLE D’ÉMISSIONS D’AMMONIAC DU SECTEUR AGRICOLE DE 2022 À 2030
 
 | Année | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2002,10 +2002,8 @@ https://assnat.fr/gllKNP
 <!-- p. 99 -->
 <!-- entete-page: — 99 — -->
 
-# ANNEXE I : TABLEAU DES DISPOSITIONS DE LA LOI N° 2021-1104 DU 22 AOUT 2021 (1)
-
 <!-- tableau id=p099-t160 pages=99 -->
-ANNEXE I : TABLEAU DES DISPOSITIONS DE LA LOI N° 2021-1104 DU 22 AOUT 2021 (1)
+- **Titre** : ANNEXE I : TABLEAU DES DISPOSITIONS DE LA LOI N° 2021-1104 DU 22 AOUT 2021 (1)
 
 | Article | Numéro dans la navette | Objet de l’article |
 | --- | --- | --- |
@@ -2298,10 +2296,8 @@ ANNEXE I : TABLEAU DES DISPOSITIONS DE LA LOI N° 2021-1104 DU 22 AOUT 2021 (1)
 <!-- p. 111 -->
 <!-- entete-page: — 111 — -->
 
-# ANNEXE II : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE III DE LA LOI N° 2021-1104 DU 22 AOUT 2021
-
 <!-- tableau id=p111-t160 pages=111 -->
-ANNEXE II : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE III DE LA LOI N° 2021-1104 DU 22 AOUT 2021
+- **Titre** : ANNEXE II : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE III DE LA LOI N° 2021-1104 DU 22 AOUT 2021
 
 | Article de la loi | Base légale | Objet | Direction responsable | Observations |
 | --- | --- | --- | --- | --- |
@@ -2412,10 +2408,8 @@ ANNEXE II : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE III DE LA LOI N° 20
 <!-- p. 119 -->
 <!-- entete-page: — 119 — -->
 
-# ANNEXE III : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE V DE LA LOI N° 2021-1104 DU 22 AOUT 2021
-
 <!-- tableau id=p119-t178 pages=119-120 -->
-ANNEXE III : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE V DE LA LOI N° 2021-1104 DU 22 AOUT 2021
+- **Titre** : ANNEXE III : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE V DE LA LOI N° 2021-1104 DU 22 AOUT 2021
 
 | Article de la loi | Base légale | Objet | Direction responsable | Observations |
 | --- | --- | --- | --- | --- |
@@ -2455,7 +2449,7 @@ ANNEXE III : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE V DE LA LOI N° 202
 <!-- entete-page: — 122 — -->
 
 <!-- tableau id=p122-t071 pages=122 -->
-Chapitre III : Lutter contre l’artificialisation des sols en adaptant les règles d’urbanisme (Art. 191 à 226)
+- **Titre** : Chapitre III : Lutter contre l’artificialisation des sols en adaptant les règles d’urbanisme (Art. 191 à 226)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2495,7 +2489,7 @@ Chapitre III : Lutter contre l’artificialisation des sols en adaptant les règ
 <!-- entete-page: — 125 — -->
 
 <!-- tableau id=p125-t071 pages=125-126 -->
-Chapitre V : Adapter les territoires aux effets du dérèglement climatique (Articles 236 à 251)
+- **Titre** : Chapitre V : Adapter les territoires aux effets du dérèglement climatique (Articles 236 à 251)
 
 | 236, V › 237, 1° › 238, I | Article L. 321-13 A, code de l’environnement › Article L. 219-1 A, code de l’environnement | Date d’entrée en vigueur de l’article 236 de la loi, et au plus tard le 1er janvier 2023 › Adoption du projet de stratégie nationale de gestion intégrée du trait de côte › Composition et fonctionnement du Conseil national de la mer et des littoraux | DGPR › DEB › DAM/DML | Décret n° 2022-1289 du 1er octobre 2022 relatif à l’information des acquéreurs et des locataires sur les risques › Décret simple Objectif de publication décembre 2022 › Codification à droit constant de l’article 43 de la loi « Littoral » du 3 janvier 1986. La mesure est déjà appliquée par le décret d’application n° 2011-637 du 9 juin 2011 relatif aux attributions, à la composition et au fonctionnement du CNML, et ne nécessite pas de décret. |
 | --- | --- | --- | --- | --- |
@@ -2518,10 +2512,8 @@ Chapitre V : Adapter les territoires aux effets du dérèglement climatique (Art
 <!-- p. 127 -->
 <!-- entete-page: — 127 — -->
 
-# ANNEXE IV : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE VI DE LA LOI N° 2021-1104 DU 22 AOUT 2021
-
 <!-- tableau id=p127-t122 pages=127 -->
-ANNEXE IV : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE VI DE LA LOI N° 2021-1104 DU 22 AOUT 2021
+- **Titre** : ANNEXE IV : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE VI DE LA LOI N° 2021-1104 DU 22 AOUT 2021
 
 | Article de la loi | Base légale | Objet | Direction responsable | Observations |
 | --- | --- | --- | --- | --- |
@@ -2540,10 +2532,8 @@ ANNEXE IV : MESURES REGLEMENTAIRES D’APPLICATION DU TITRE VI DE LA LOI N° 202
 <!-- p. 129 -->
 <!-- entete-page: — 129 — -->
 
-# ANNEXE V : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE III DE LA LOI N° 2021-1104 DU 22 AOUT 2021
-
 <!-- tableau id=p129-t178 pages=129 -->
-ANNEXE V : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE III DE LA LOI N° 2021-1104 DU 22 AOUT 2021
+- **Titre** : ANNEXE V : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE III DE LA LOI N° 2021-1104 DU 22 AOUT 2021
 
 | Article | Objet |  | Ministère et |  | Ordonnance | Ratification |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2611,10 +2601,8 @@ ANNEXE V : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE III DE LA LOI N° 2021-1
 <!-- p. 133 -->
 <!-- entete-page: — 133 — -->
 
-# ANNEXE VI : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE V DE LA LOI N° 2021-1104 DU 22 AOUT 2021
-
 <!-- tableau id=p133-t162 pages=133 -->
-ANNEXE VI : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE V DE LA LOI N° 2021-1104 DU 22 AOUT 2021
+- **Titre** : ANNEXE VI : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE V DE LA LOI N° 2021-1104 DU 22 AOUT 2021
 
 | Article | Objet de l’habilitation |  | Ministère et terme | Ordonnance publiée | Ratification |
 | --- | --- | --- | --- | --- | --- |
@@ -2644,10 +2632,8 @@ ANNEXE VI : ORDONNANCES PRISES SUR LE FONDEMENT DU TITRE V DE LA LOI N° 2021-11
 <!-- p. 135 -->
 <!-- entete-page: — 135 — -->
 
-# ANNEXE VII : RAPPORTS À REMETTRE AU PARLEMENT EN APPLICATION DE LA LOI N° 2021-1104 DU 22 AOUT 2021
-
 <!-- tableau id=p135-t122 pages=135 -->
-ANNEXE VII : RAPPORTS À REMETTRE AU PARLEMENT EN APPLICATION DE LA LOI N° 2021-1104 DU 22 AOUT 2021
+- **Titre** : ANNEXE VII : RAPPORTS À REMETTRE AU PARLEMENT EN APPLICATION DE LA LOI N° 2021-1104 DU 22 AOUT 2021
 
 | Article de la loi | Date limite de dépôt | Objet | Ministère | Transmission |
 | --- | --- | --- | --- | --- |

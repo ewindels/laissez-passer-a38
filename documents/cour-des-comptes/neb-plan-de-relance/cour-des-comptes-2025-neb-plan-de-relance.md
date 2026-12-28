@@ -251,10 +251,8 @@ Au-delà de la suppression du programme 364 – Cohésion, aucune mesure de pér
 
 Selon les données communiquées par la direction du budget, la nomenclature de la mission Plan de relance comprenait en cours d’exercice 2025, 15 actions budgétaires, dont neuf concernaient le programme 362 et six le programme 363.
 
-###### Tableau n° 1 : actions budgétaires au sein de la mission Plan de relance
-
 <!-- tableau id=p015-t516 pages=15-16 -->
-Tableau n° 1 :  actions budgétaires au sein de la mission Plan de relance
+- **Titre** : Tableau n° 1 :  actions budgétaires au sein de la mission Plan de relance
 
 | Programme | Action | Libellé |
 | --- | --- | --- |
@@ -368,10 +366,8 @@ Selon les données fournies par la direction du budget, sept activités budgéta
 
 Parallèlement à ces nouveaux engagements juridiques, la direction du budget et les services prescripteurs ont continué à opérer les retraits d’AE correspondant aux engagements obsolètes. D’après les données fournies par la direction du budget, les retraits d’AE ont concerné 79 activités budgétaires, 44 briques et 13 BOP distincts, pour un montant total de 205,6 M€. Ces retraits ont particulièrement touché des dispositifs mis en œuvre par l’Agence de la transition écologique (ADEME), l’Agence des services et paiement (ASP), l’Agence nationale pour la rénovation urbaine (ANRU) et Bpifrance.
 
-###### Tableau n° 2 : annulations d’AE par programme, par action et par brique - 2025
-
 <!-- tableau id=p020-t378 pages=20 -->
-Tableau n° 2 :  annulations d’AE par programme, par action et par brique - 2025
+- **Titre** : Tableau n° 2 :  annulations d’AE par programme, par action et par brique - 2025
 
 | Action | Brique | AE annulées (M€) |
 | --- | --- | --- |
@@ -399,9 +395,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 | Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes (0363-04) | Mise à niveau numérique et fonctionnement - Intérieur (3219) | -1,12 |
 | Culture (ss-action tech) (0363-05-01) | Culture - Presse (3230) | -5,03 |
 | Infrastructures et mobilité vertes (0362-07) | Résilience des réseaux électriques (3269) | -1,24 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget
+- **Source** : Cour des comptes à partir de données direction du budget
+<!-- /tableau -->
 
 Ont ainsi notamment été annulées :
 
@@ -436,10 +432,8 @@ Selon les données de la direction du budget, 115 activités budgétaires, 57 br
 
 Les principales briques concernées étaient :
 
-###### Tableau n° 3 : consommation de CP par programme, action et par brique – 2025 (sélection32)
-
 <!-- tableau id=p022-t361 pages=22 -->
-Tableau n° 3 :  consommation de CP par programme, action et par brique – 2025 (sélection32)
+- **Titre** : Tableau n° 3 :  consommation de CP par programme, action et par brique – 2025 (sélection32)
 
 | Action | Brique | CP consommés (M€) |
 | --- | --- | --- |
@@ -471,9 +465,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 | Mer (0362-06) | Verdissement des ports et de la flotte (3179) | 20,64 |
 | Infrastructures et mobilité vertes (0362-07) | Mobilité du quotidien (3180) | 246,35 |
 | Infrastructures et mobilité vertes (0362-07) | Ferroviaire - soutien aux petites lignes, aux trains de nuit et au fret (3181) | 79,65 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget
+- **Source** : Cour des comptes à partir de données direction du budget
+<!-- /tableau -->
 
 Au sein du programme 362 – Écologie, les principales actions financées ont été les infrastructures et la mobilité vertes (342,8 M€), la rénovation énergétique (240,1 M€), les énergies et technologies vertes (192,9 M€), la biodiversité et la lutte contre l’artificialisation (130 M€). Pour ce qui concerne le programme 363 – Compétitivité, les CP consommés se sont répartis entre financement des entreprises (106,7 M€33), souveraineté technologique et résilience (94,8 M€) et modernisation des administrations régaliennes (43,2 M€).
 
@@ -528,10 +522,8 @@ En dépit de cette architecture largement décentralisée, l’analyse de l’ex
 
 Au sein du programme 362 – Écologie, 47,1 % des CP, soit 1,31 Md€ ont été mis à la disposition des responsables de budgets opérationnels. Au sein du programme 363 – Compétitivité, cette proportion a été de 24,7 %, soit 288,7 M€.
 
-###### Tableau n° 4 : crédits centralisés ou décentralisés au stade de la mise à disposition, par programme
-
 <!-- tableau id=p025-t568 pages=25 -->
-Tableau n° 4 :  crédits centralisés ou décentralisés au stade de la mise à disposition, par programme
+- **Titre** : Tableau n° 4 :  crédits centralisés ou décentralisés au stade de la mise à disposition, par programme
 
 |  |  | AE (M€) | CP (M€) |
 | --- | --- | --- | --- |
@@ -544,9 +536,9 @@ Tableau n° 4 :  crédits centralisés ou décentralisés au stade de la mise à
 |  | Crédits centralisés (à la main du RPROG) | 59,5 | 2 354,5 |
 | › Mission | Crédits décentralisés (à la main des RBOP) | 69,3 | 1 598,9 |
 |  | Total | 128,8 | 3 953,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget
+- **Source** : Cour des comptes à partir de données direction du budget
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -571,10 +563,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Cette proportion est quasiment identique que l’on considère le programme 362 – Écologie (73,0 %) ou le programme 363 – Compétitivité (72,5 %). Elle doit se lire comme un majorant du poids réel de la gestion intermédiée, dans la mesure où certains dispositifs financés par la mission Plan de relance combinent en réalité une délégation de gestion avec imputation directe sur le programme relance et une intermédiation via enveloppe dédiée aux opérateurs48.
 
-###### Tableau n° 5 : crédits consommés par titre de gestion, mission Plan de relance 2025
-
 <!-- tableau id=p027-t217 pages=27 -->
-Tableau n° 5 :  crédits consommés par titre de gestion, mission Plan de relance 2025
+- **Titre** : Tableau n° 5 :  crédits consommés par titre de gestion, mission Plan de relance 2025
 
 |  |  | AE (M€) | CP (M€) |
 | --- | --- | --- | --- |
@@ -655,10 +645,8 @@ En réponse aux recommandations de la Cour, et dans l’optique de préparer la 
 
 Les crédits issus du plan de relance continueront à être suivis par le truchement d’activités budgétaires dédiées, créés par les responsables de budgets opérationnels concernés au sein des programmes d’accueil. Sept nouvelles activités ont ainsi été créées au sein du programme 175 – Patrimoines, six au sein du programme 134 – Développement des entreprises et régulations, deux au sein du programme 129 – Coordination du programme gouvernemental, une au sein du programme 131 – Création, une au sein du programme 110 – Aide économique et financière au développement et une au sein du programme 349 – Transformation publique.
 
-###### Tableau n° 6 : reclassement des activités du programme 363 à la suite de sa mise en extinction
-
 <!-- tableau id=p030-t258 pages=30 -->
-Tableau n° 6 :  reclassement des activités du programme 363 à la suite de sa mise en extinction
+- **Titre** : Tableau n° 6 :  reclassement des activités du programme 363 à la suite de sa mise en extinction
 
 | Ancien BOP | Programme d’accueil | Activité budgétaire | Libellé activité 2026 |
 | --- | --- | --- | --- |
@@ -682,9 +670,9 @@ Tableau n° 6 :  reclassement des activités du programme 363 à la suite de sa 
 | 0363-MEFR | 134 | 013421240102 | ExPRE363 – Industrie du futur |
 | 0363-MEFR | 110 | 011000020414 | ExPRE363 – FASEP |
 | 0363-MEFR | 349 | 03490101A001 | Ex PRE363 – FITN |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Quoique très largement avancés, les travaux de préparation de la mise en extinction du programme 363 – Compétitivité laissent encore en suspens trois interrogations.
 
@@ -723,10 +711,8 @@ En mai 2025, la France a perçu un versement de 3,3 Md€ de l’Union européen
 
 Après la révision du plan national, approuvé par le Conseil de l’Union européenne le 9 décembre 2025, la France déposera sa cinquième et dernière demande de paiement en 2026, afin de recevoir le solde de 6,1 Md€ de subventions attendues. Si cette dernière était honorée, la France devrait ainsi avoir reçu 40,3 Md€ de subventions au titre du PNRR.
 
-###### Tableau n° 7 : financements reçus de l’Union européenne, au titre du PNRR
-
 <!-- tableau id=p032-t468 pages=32 -->
-Tableau n° 7 :  financements reçus de l’Union européenne, au titre du PNRR
+- **Titre** : Tableau n° 7 :  financements reçus de l’Union européenne, au titre du PNRR
 
 | Année | Etape | Montant |
 | --- | --- | --- |
@@ -738,9 +724,9 @@ Tableau n° 7 :  financements reçus de l’Union européenne, au titre du PNRR
 | ››› 2025 | Quatrième demande de remboursement | 3 262 M€ |
 | ››› 2026 | Cinquième demande de remboursement | 6 140 M€ |
 | Total |  | 40 270 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^62]: 62 Cf. règlement (UE) 2021/241 du Parlement européen et du Conseil du 12 février 2021 établissant la facilité pour la reprise et la résilience.
 
@@ -848,10 +834,8 @@ En 2025, 1,31 Md€ ont été mis à disposition de ces derniers, soit moins de 
 
 À l’échelle des BOP du programme, le taux d’exécution global s’établit à 92,7 % des crédits mis à disposition. Ce taux est en progression de près de trois points par rapport à 2024, porté par les BOP TMER, TECO, MEFR et MCTR77, représentant environ 80 % des crédits, mis à disposition comme exécutés. Ce taux reflète à la fois la progression de la réalisation des projets, en lien avec leur maturité opérationnelle et les difficultés de prévision inhérente à la conception du plan de relance, constitué d’une multiplicité de dispositifs, sensibles à des aléas structurels et/ou conjoncturels.
 
-###### Tableau n° 8 : taux d’exécution des crédits disponibles et mis à disposition, par BOP (en M€)
-
 <!-- tableau id=p038-t525 pages=38 -->
-Tableau n° 8 :  taux d’exécution des crédits disponibles et mis à disposition, par BOP (en M€)
+- **Titre** : Tableau n° 8 :  taux d’exécution des crédits disponibles et mis à disposition, par BOP (en M€)
 
 | BOP | CP disponibles | CP mis à disposition des RBOP | Exécution des CP | Taux d'exécution des CP disponibles | Taux d'exécution des CP mis à disposition |
 | --- | --- | --- | --- | --- | --- |
@@ -1173,10 +1157,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 D’après les données fournies par la direction du budget, l’exécution du programme 363 – Compétitivité a donné lieu à la consommation de 6,69 Md€ d’AE entre 2020 et 2025. Sur la même période, 6,33 Md€ de CP ont été ouverts sur le programme, laissant un reste à payer de 352,7 M€ au 31 décembre 2025, soit 5,4 % des engagements pris.
 
-###### Tableau n° 9 : écoulement AE/CP – programme 363 – Compétitivité
-
 <!-- tableau id=p049-t305 pages=49 -->
-Tableau n° 9 :  écoulement AE/CP – programme 363 – Compétitivité
+- **Titre** : Tableau n° 9 :  écoulement AE/CP – programme 363 – Compétitivité
 
 | M€ | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1184,9 +1166,9 @@ Tableau n° 9 :  écoulement AE/CP – programme 363 – Compétitivité
 | CP ouverts durant l'exercice | 110,9 | 2 943,4 | 1 944,3 | 678,1 | 386,8 | 271,3 |
 | AE restant à couvrir au 31.12 | 264,8 | 2 556,1 | 1 766,8 | 1 187,6 | 613,7 | 352,7 |
 | % AE restant à couvrir | 70,5 % | 45,6 % | 26,1 % | 17,3 % | 9,2 % | 5,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget
+- **Source** : Cour des comptes à partir de données direction du budget
+<!-- /tableau -->
 
 À l’heure où sa suppression s’annonce, le programme 363 – Compétitivité présente ainsi un reste à payer comparable en montant à celui que le programme 364 – Cohésion présentait au moment où il a été placé en extinction (374,8 M€) mais d’une ampleur comparée supérieure (5,3 % d’AE non couvertes, contre 2,1 %).
 
@@ -1216,10 +1198,8 @@ Cette disparition attendue, qui est consubstantielle à la nature temporaire d�
 
 D’après les données fournies par la direction du budget, 42,0 Md€ d’AE ont été engagées sur la mission Plan de relance entre 202098 et 2025.
 
-###### Tableau n° 10 : consommation d’AE sur la mission Plan de relance – 2020 à 2025
-
 <!-- tableau id=p051-t535 pages=51 -->
-Tableau n° 10 :  consommation d’AE sur la mission Plan de relance – 2020 à 2025
+- **Titre** : Tableau n° 10 :  consommation d’AE sur la mission Plan de relance – 2020 à 2025
 
 | M€ | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1227,9 +1207,9 @@ Tableau n° 10 :  consommation d’AE sur la mission Plan de relance – 2020 à
 | 363 – Compétitivité | 375,6 | 5 234,7 | 1 155,0 | 98,9 | -187,2 | 10,2 | 6 687,4 |
 | 364 – Cohésion | - | 15 946,2 | 2 950,3 | -79,4 | -995,1 | - | 17 822,0 |
 | Mission | 884,7 | 34 957,2 | 7 578,4 | 18,3 | -1 273,4 | -132,5 | 42 032,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget
+- **Source** : Cour des comptes à partir de données direction du budget
+<!-- /tableau -->
 
 [^97]: 97 Cf. article 15 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 98 En début de gestion 2021, la mission Plan de relance disposait de 39,3 Md€ d’AE et de 22,2 Md€ de CP, dont 3,1 Md€ d’AE et 0,3 Md€ de CP issus de reports 2020 vers 2021. Ces reports s’expliquent par le fait que des engagements pris en 2020 sur d’autres supports budgétaires ont été couverts par des CP de la mission Plan de relance. Cf. Cour des comptes, Analyse de l’exécution budgétaire 2021 – Mission Plan de relance, avril 2022.
 
@@ -1240,10 +1220,8 @@ Comme l’objet de la mission l’exigeait, la consommation d’AE a été élev
 
 Sur la même période, la chronique de la consommation des CP, d’un montant total de 38,5 Md€, a suivi une trajectoire de forme comparable (pic en 2021), quoique moins marquée.
 
-###### Tableau n° 11 : consommation de CP sur la mission Plan de relance – 2020 à 2025
-
 <!-- tableau id=p052-t236 pages=52 -->
-Tableau n° 11 :  consommation de CP sur la mission Plan de relance – 2020 à 2025
+- **Titre** : Tableau n° 11 :  consommation de CP sur la mission Plan de relance – 2020 à 2025
 
 | M€ | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1251,18 +1229,16 @@ Tableau n° 11 :  consommation de CP sur la mission Plan de relance – 2020 à 
 | 363 – Compétitivité | 110,9 | 2 943,4 | 1 944,3 | 678,1 | 386,8 | 271,3 | 6 334,7 |
 | 364 – Cohésion | - | 12 095,6 | 4 636,9 | 632,0 | 82,6 | - | 17 447,1 |
 | Mission | 272,8 | 18 848,7 | 11 593,6 | 4 126,4 | 2 235,7 | 1 486,4 | 38 563,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget
+- **Source** : Cour des comptes à partir de données direction du budget
+<!-- /tableau -->
 
 Les exercices 2021 et 2022 ont concentré l’essentiel des décaissements de CP, totalisant 30,4 Md€ sur un total de 38,6 Md€ (78,8 %). À la suite, le montant annuel des décaissements de CP a progressivement fléchi, passant de 4,1 Md€ en 2023 à 1,5 Md€ en 2025.
 
 À l’échelle infra-programme, la chronique des décaissements de CP s’établit comme suit par action budgétaire.
 
-###### Tableau n° 12 : consommation de CP sur la mission Plan de relance – 2020 à 2025
-
 <!-- tableau id=p052-t450 pages=52 -->
-Tableau n° 12 :  consommation de CP sur la mission Plan de relance – 2020 à 2025
+- **Titre** : Tableau n° 12 :  consommation de CP sur la mission Plan de relance – 2020 à 2025
 
 | M€ | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,18 +1276,16 @@ UN PREMIER BILAN DE L’EXÉCUTION BUDGÉTAIRE DE LA MISSION PLAN DE RELANCE
 | Cohésion territoriale (0364-07) | - | 197,2 | 365,9 | 210,6 | 156,2 | - | 929,9 |
 | Soutien aux personnes précaires (0364-08) | - | 67,4 | 37,1 | 20,4 | 4,5 | - | 129,3 |
 | Mission | 272,8 | 18 849 | 11 594 | 4 126 | 2 236 | 1 486 | 38 563,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget
+- **Source** : Cour des comptes à partir de données direction du budget
+<!-- /tableau -->
 
 ### II - Des restes à payer significatifs, des engagements inscrits dans la durée
 
 Le décalage temporel entre consommation d’AE et consommation de CP implique l’existence de restes à payer, c’est-à-dire d’engagements juridiques pris sous forme d’AE restant en attente d’une contrepartie financière sous forme de CP. Entre 2020 et 2025, pour la mission Plan de relance, l’évolution de l’écart AE-CP a été la suivante.
 
-###### Tableau n° 13 : état des lieux des écarts AE-CP entre 2020 et 2025 – mission Plan de relance
-
 <!-- tableau id=p053-t378 pages=53 -->
-Tableau n° 13 :  état des lieux des écarts AE-CP entre 2020 et 2025 – mission Plan de relance
+- **Titre** : Tableau n° 13 :  état des lieux des écarts AE-CP entre 2020 et 2025 – mission Plan de relance
 
 | M€ |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1331,9 +1305,9 @@ Tableau n° 13 :  état des lieux des écarts AE-CP entre 2020 et 2025 – missi
 |  | CP ouverts durant l'exercice | 272,8 | 18 848,7 | 11 593,6 | 4 126,4 | 2 235,7 | 1 486,4 |
 | › Mission | AE restant à couvrir au 31.12 | 611,9 | 16 720,4 | 12 705,2 | 8 597,1 | 5 088,0 | 3 469,1 |
 |  | % AE restant à couvrir | 69,2% | 46,7% | 29,3% | 19,8% | 12,1% | 8,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget (au 2 février 2026) et rapport annuel de performance 2025
+- **Source** : Cour des comptes à partir de données direction du budget (au 2 février 2026) et rapport annuel de performance 2025
+<!-- /tableau -->
 
 Au niveau de la mission, l’écart AE-CP, c’est-à-dire le volant d’AE restant à couvrir avec des CP, s’élevait à 3,47 Md€ d’AE au 31 décembre 202599. Pour l’essentiel, il s’agit de restes à payer sur le programme 362 – Écologie (2,74 Md€), qui seront couverts par les dépenses des exercices à venir sur ce programme ou ceux destinés à accueillir ses actions.
 
@@ -1368,10 +1342,8 @@ Il en ressort que l’objectif d’exécution assigné à la mission a été, po
 
 Le rythme de décaissement des crédits a toutefois été fortement différencié entre les différents programmes de la mission.
 
-###### Tableau n° 14 : rythme de décaissements des crédits de la mission Plan de relance – prévu vs réalisé
-
 <!-- tableau id=p055-t284 pages=55 -->
-Tableau n° 14 :  rythme de décaissements des crédits de la mission Plan de relance – prévu vs réalisé
+- **Titre** : Tableau n° 14 :  rythme de décaissements des crédits de la mission Plan de relance – prévu vs réalisé
 
 | M€ |  | 2021 | 2022 | 2023 | 2024-2025 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1391,9 +1363,9 @@ Tableau n° 14 :  rythme de décaissements des crédits de la mission Plan de re
 |  | Réalisé | 18 848,7 | 11 593,6 | 4 126,4 | 3 722,0 | 38 290,7 |
 | › Mission | Écart annuel | 3 100,3 | -1 346,0 | 304,3 | -945,4 | 97,2% |
 |  | Écart cumulé | 3 100,3 | 1 754,3 | 2 058,6 | 1 113,2 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données direction du budget
+- **Source** : Cour des comptes à partir de données direction du budget
+<!-- /tableau -->
 
 L’exécution du programme 364 Cohésion s’est caractérisée, dès 2021, par un rythme plus intense que prévu par la programmation de 2020. Ce programme destiné à « protéger les revenus des ménages » et « défendre la cohésion sociale, l'emploi des jeunes et l’équité entre les territoires »103 a continument excédé ses objectifs de décaissement. Son exécution a systématiquement été plus rapide que la trajectoire initiale fixée en 2020. À sa mise en extinction en 2025, il avait donné lieu à une dépense égale à 122,9 % de l’objectif initial affiché.
 
@@ -1438,10 +1410,8 @@ La situation s’est ensuite progressivement améliorée sans toutefois que le r
 
 Les retards enregistrés dans le décaissement des crédits des programmes 362 et 363 expliquent pour partie le montant des reports de crédits élevés observés tout au long de la durée de vie de la mission Plan de relance, dont le fonctionnement en circuit fermé, sans ouverture de crédits nouveaux, a tendu de plus en plus à s’apparenter à celui d’un compte d’affectation spéciale. Ils ont également joué un rôle dans la constitution d’importants restes à payer à l’heure où la mission s’apprête à être clôturée.
 
-###### Tableau n° 15 : exécution de la mission Plan de relance 2021 – 2025 - CP
-
 <!-- tableau id=p056-t622 pages=56 -->
-Tableau n° 15 :  exécution de la mission Plan de relance 2021 – 2025 - CP
+- **Titre** : Tableau n° 15 :  exécution de la mission Plan de relance 2021 – 2025 - CP
 
 | M€ | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1450,9 +1420,9 @@ Tableau n° 15 :  exécution de la mission Plan de relance 2021 – 2025 - CP
 | Total exécuté | 18 848,7 | 11 593,6 | 4 126,4 | 2 235,7 | 1 486,3 |
 | Taux de reports | 1,3 % | 34,6 % | 61,2 % | 86,6 % | 103,3 % |
 | Taux d’exécution | 75,1 % | 64,3 % | 42,0 % | 34,0 % | 37,6 % |
-<!-- /tableau -->
 
-Note : le total des crédits disponibles pour l’exercice 2025 est inférieur aux reports du fait du transfert de 130,1 M€ de CP opérés par les décrets n° 2025-624 et n° 2025-1158 du 3 décembre 2025 Source : Cour des comptes à partir de données Chorus
+- **Note** : le total des crédits disponibles pour l’exercice 2025 est inférieur aux reports du fait du transfert de 130,1 M€ de CP opérés par les décrets n° 2025-624 et n° 2025-1158 du 3 décembre 2025 Source : Cour des comptes à partir de données Chorus
+<!-- /tableau -->
 
 <!-- p. 57 -->
 
@@ -1518,10 +1488,8 @@ Annexe n° 1 : suivi des recommandations formulées  au titre de l’exécution 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p062-t161 pages=62 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° | Recommandation formulée | Suite donnée par l’administration à la recommandation | Appréciation du degré de mise en œuvre* |
 | --- | --- | --- | --- |

@@ -30,7 +30,6 @@ errata: []
 ##### Janvier 2022
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Sommaire
 
@@ -68,7 +67,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 <!-- sommaire -->
 - Chapitre III Dans quelle mesure le RSA permet-il de sortir de la pauvreté ? — p. 75
@@ -99,7 +97,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -120,7 +117,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Procédures et méthodes
 
@@ -136,7 +132,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -153,7 +148,6 @@ La présente évaluation de politique publique a été conduite par une formatio
 L’évaluation inclut dans son champ le RSA proprement dit (soit environ 11 Md€ de dépenses d’allocation), les allocations qui se situent dans son immédiate continuité (prime d’activité pour les bénéficiaires du RSA, prime de Noël, revenu de solidarité outre-mer), ainsi que les démarches et actions d’accompagnement déployées en faveur de ses bénéficiaires. Les allocations connexes qui peuvent être accordées par les collectivités locales ont été également prises en compte dans le cadre d’une étude académique co-pilotée et cofinancée par la Cour des comptes.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -175,7 +169,6 @@ En raison du contexte sanitaire, les éléments de comparaisons internationales 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Le projet de rapport a été préparé puis délibéré le 11 octobre 2021
 
@@ -188,7 +181,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Synthèse
 
@@ -202,7 +194,6 @@ Compte tenu de la hausse tendancielle du nombre de bénéficiaires depuis la cr�
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Le RSA fait partie des dispositifs dits « d’activation » des dépenses sociales institués dans de nombreux pays de l’OCDE à partir de la fin des années 1990. Alors que les allocations destinées à procurer un minimum de ressources aux personnes en difficulté laissaient craindre des comportements de renoncement au travail (les « trappes à inactivité »), il s’agissait pour les promoteurs du RSA de faire en sorte que « le travail paye » en toute circonstance. L’ambition de la loi de 2008 était donc que le RSA, tout en garantissant un niveau minimal de ressources et un accompagnement personnalisé comme le RMI, préserve davantage les incitations à l’activité professionnelle. Cette préoccupation s’est traduite dans les trois objectifs assignés au dispositif : « assurer à ses bénéficiaires des moyens convenables d’existence afin de lutter contre la pauvreté, encourager l’exercice ou le retour à une activité professionnelle et aider à l’insertion sociale des bénéficiaires ».
 
@@ -221,7 +212,6 @@ La présente évaluation a été pilotée par une formation interjuridictions ra
 [^1]: 1 La démarche évaluative a pour particularité de s’intéresser aux résultats effectifs d’un dispositif ou d’une politique. Contrairement à d’autres travaux des juridictions financières, il ne s’agit donc pas ici d’examiner la performance de la gestion du RSA par les acteurs qui en sont chargés, mais bien d’estimer dans quelle mesure le RSA répond aux objectifs qui lui sont assignés.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 SYNTHÈSE
 
@@ -245,7 +235,6 @@ La gestion et le financement du RSA sont confiés aux départements, chefs de fi
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Cette dispersion des rôles pose des difficultés. Elle soulève un problème de compréhension pour les bénéficiaires du RSA, confrontés à une juxtaposition peu lisible de plusieurs guichets. Pour les acteurs eux-mêmes, la coordination est complexe, ce qui aboutit à de réels dysfonctionnements. Le manque d’harmonisation des systèmes d’information en est un exemple caractérisé qui compromet gravement la capacité de piloter et de suivre les parcours des bénéficiaires et de s’assurer qu’ils répondent à leurs besoins.
 
@@ -260,7 +249,6 @@ Il en est résulté un effet de ciseau dû à l'écart croissant depuis 2009 ent
 Cet écart pèse très différemment en fonction des départements. Dans les neuf territoires étudiés, il varie du simple au quadruple ; il est particulièrement important à La Réunion et en Seine-Saint-Denis, deux
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 SYNTHÈSE
 
@@ -284,7 +272,6 @@ Dans le cadre de la présente évaluation, les juridictions financières estimen
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Le public ciblé est insuffisamment atteint
 
@@ -299,7 +286,6 @@ En réponse à la première question évaluative, le RSA bénéficie insuffisamm
 [^4]: 4 Comme indiqué précédemment, l’objet de la présente évaluation n’était pas de vérifier la bonne application de la règle de droit et donc d’analyser la fraude mais d’estimer dans quelle mesure le RSA répond aux objectifs qui lui sont assignés par la loi. 5 En effet, près de 12 % des sommes versées au titre du RSA, soit 1,4 Md€, l’auraient été à tort en 2019, principalement du fait de fraudes. Cf. La lutte contre les fraudes aux prestations sociales, communication à la commission des affaires sociales du Sénat, septembre 2020.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 SYNTHÈSE
 
@@ -325,7 +311,6 @@ Le RSA est ainsi le dispositif qui, au sein de l’ensemble du système socio-fi
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Les bénéficiaires du RSA peuvent également prétendre à un ensemble d’aides connexes, mises en place par les collectivités territoriales. Généralement non prises en compte dans les études car mal recensées, ces aides participent pourtant à la réduction de la pauvreté : l’étude Équinoxe effectuée par une équipe de l’université Gustave Eiffel en partenariat avec les juridictions financières, dont les résultats sont publiés parallèlement à la présente évaluation, met en lumière que sur un échantillon de 20 communes, ces aides représentent entre 6,5 % et 12,7 % de l’ensemble des ressources des ménages ne disposant pas de revenus d’activité.
 
@@ -340,7 +325,6 @@ Les simulations sur barème montrent que tel a été le cas dès la mise en plac
 Ainsi, s’il ne permet pas de franchir le seuil de pauvreté monétaire, le RSA permet en revanche de réduire nettement son intensité et il protège efficacement contre la très grande pauvreté, tout en incitant à l’activité professionnelle dans presque toutes les situations.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 SYNTHÈSE
 
@@ -364,7 +348,6 @@ Même si une certaine prudence doit s’attacher à l’analyse de ces résultat
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’accès à l’emploi reste difficile pour les bénéficiaires du RSA
 
@@ -379,7 +362,6 @@ Au total, sept ans après l’entrée au RSA d’une cohorte d’allocataires, s
 Ces difficultés expliquent probablement que l’accès à l’emploi soit une dimension secondaire dans la perception que les bénéficiaires ont eux-mêmes du RSA. Ils ne sont que 29 % à estimer que le RSA leur permettra de trouver un CDD ou un emploi en intérim et 21 % qu’il leur permettra de trouver un CDI. Pour autant, seuls 15 % des bénéficiaires interrogés citent
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 SYNTHÈSE
 
@@ -401,7 +383,6 @@ Première étape des parcours individuels, l’orientation vers un organisme d�
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 La qualité de l’orientation est plus difficile à apprécier, mais des incohérences notables apparaissent tant à l’échelle nationale que départementale. Les parts respectives de l’accompagnement professionnel, réalisé par Pôle emploi, ou de l’accompagnement social réalisé par le Département et ses délégataires, varient dans des proportions considérables d’un territoire à l’autre, sans qu’il soit possible d’expliquer cette hétérogénéité par la réalité économique et sociale des départements ou par les difficultés spécifiques des bénéficiaires. En 2019, si en moyenne 41 % des personnes bénéficiaires du RSA sont orientées vers Pôle emploi, cette proportion varie de 0 % en Corrèze et 4 % dans la Marne et dans le Var, à 65 % dans l’Allier et 71 % à La Réunion.
 
@@ -418,7 +399,6 @@ L’analyse du contenu des contrats révèle part ailleurs un défaut de substan
 Par ailleurs, même si la quantification précise de l’accompagnement s’avère difficile en raison de la carence des systèmes d’information, un manque d’intensité très net peut être constaté. Le nombre de personnes suivies par chaque travailleur social varie de 55 à 144 dans les
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 SYNTHÈSE
 
@@ -440,7 +420,6 @@ Les résultats sont plus mitigés concernant le contenu réel de l’accompagnem
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Seul l’accompagnement « global », mis en place en partenariat avec les départements, permet réellement de densifier l’accompagnement et d’avoir un impact positif sur le retour à l’emploi. Avec une capacité limitée (69 000 personnes fin 2019), il ne bénéficie cependant qu’à 4 % des allocataires du RSA avant sa montée en puissance au cours de l’année 2021.
 
@@ -451,7 +430,6 @@ Ce dernier axe d’évaluation relatif à l’accompagnement met en lumière les
 Au terme des travaux effectués par les juridictions financières, les résultats du RSA apparaissent contrastés. Deux succès importants peuvent être mis à son actif : la protection des allocataires contre la grande pauvreté et la suppression des trappes à inactivité. Trois faiblesses majeures sont en revanche relevées : une atteinte insuffisante du public cible, qui laisse subsister des situations de précarité et d’exclusion ; une faiblesse de l’accompagnement et de la contractualisation, qui obère les perspectives d’insertion et prend à défaut la logique des droits et devoirs voulue par le législateur ;  et, in fine, un  accès difficile à l’emploi, qui compromet la promesse centrale du dispositif de faire des revenus du travail le principal rempart contre la pauvreté.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 SYNTHÈSE
 
@@ -468,7 +446,6 @@ Au vu de ces constats, les juridictions financières formulent dix-sept recomman
 À défaut d’un engagement fort de l’ensemble des acteurs, le RSA risque d’évoluer, pour un nombre croissant de personnes, vers une simple allocation de survie, marquant l’échec des ambitions affichées en 2008 lors de sa création.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Récapitulatif des orientations et des recommandations
 
@@ -494,7 +471,6 @@ Au vu de ces constats, les juridictions financières formulent dix-sept recomman
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 \3. Expérimenter l’automatisation de l’information d’éligibilité probable à l’allocation, afin d’en mesurer l’impact sur le non-recours et la qualité de service, et d’identifier les conditions préalables d’une éventuelle généralisation.
 
@@ -517,7 +493,6 @@ Au vu de ces constats, les juridictions financières formulent dix-sept recomman
 \10. Améliorer la connaissance des aides connexes locales afin d’identifier l’existence d’éventuels effets dissuasifs vis-à-vis de l’activité dans les territoires.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉCAPITULATIF DES ORIENTATIONS ET DES RECOMMANDATIONS
 
@@ -550,7 +525,6 @@ de la Cnaf et de la CCMSA
 \17. Réformer le dispositif de financement du RSA en privilégiant le transfert aux départements de ressources durables dont la dynamique est cohérente avec celle de la dépense.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Introduction
 
@@ -564,7 +538,6 @@ Mis en place par la loi du 1er décembre 2008, le RSA s’est substitué au reve
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’accompagnement dont bénéficiaient les allocataires du RMI a lui aussi été transformé avec le RSA, suivant une logique dite des « droits et devoirs ». En contrepartie de l’aide monétaire et de l’accompagnement qu’il reçoit, le bénéficiaire doit lui-même s’engager dans une démarche d’insertion. Cette double dimension se concrétise par la signature d’un « contrat » récapitulant les engagements réciproques du bénéficiaire et de son organisme d’accompagnement.
 
@@ -581,7 +554,6 @@ Cet enjeu est renouvelé avec les difficultés liées à la sortie de la crise s
 La question de l’efficacité du RSA se pose également dans la perspective de deux réformes importantes annoncées par le gouvernement. Dans le cadre d’un « revenu universel d’activité » (RUA), le RSA pourrait ainsi être regroupé avec d’autres minima sociaux sous forme d’une allocation unique ; en parallèle, l’accompagnement des bénéficiaires du RSA pourrait être profondément réformé avec la mise en place d’un « service public de l’insertion et de l’emploi » (SPIE) qui bénéficierait à l’ensemble des personnes rencontrant des difficultés pour s’insérer sur le marché du travail.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 INTRODUCTION
 
@@ -603,7 +575,6 @@ Force est de constater que ces limites n’ont pas été réellement dépassées
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Le périmètre de la présente évaluation et les questions évaluatives
 
@@ -616,7 +587,6 @@ Selon l’article premier de la loi de 2008, ces objectifs sont au nombre de tro
 Si le périmètre de l’évaluation semble en conséquence assez naturel – il s’agit du public bénéficiaire du RSA, à observer sur une période courant depuis la mise en place du dispositif en 2009 jusqu’à aujourd’hui – la réforme de 2016 pose une difficulté particulière qu’il convient de résoudre. À cette date, le RSA-Activité a en effet été fondu avec la prime pour l’emploi dans la nouvelle prime d’activité. Or le public de cette nouvelle prestation est beaucoup plus large : en 2017, il comptait 2,9 millions de foyers bénéficiaires, contre 0,9 million pour le RSA-Activité au moment de sa suppression fin 2015. Les caractéristiques d’une partie de ce public élargi tout comme ses difficultés ne sont donc plus les mêmes : certains connaissent des situations d’emploi plus durables, avec un niveau de revenu supérieur.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 INTRODUCTION
 
@@ -648,7 +618,6 @@ Comme l’exige l’approche évaluative, un travail d’exploitation de nombreu
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Deux études ont enfin été diligentées pour compléter ce volet quantitatif : la première porte sur les aides connexes, et a été réalisée en partenariat avec l’université Gustave Eiffel ; la seconde a pris la forme d’une enquête auprès d’un échantillon représentatif d’allocataires et d’anciens allocataires du RSA et a été réalisée par l’institut de sondage BVA.
 
@@ -657,7 +626,6 @@ Le premier chapitre permet d’aborder un ensemble de points préliminaires, imp
 Les quatre chapitres suivants sont consacrés aux réponses aux questions évaluatives. Le chapitre II traite du public touché par le RSA, de ses visages et du non-recours. Le chapitre III est consacré à la question de la pauvreté et le chapitre IV au thème de l’accès à l’emploi. Enfin, le chapitre V examine l’accompagnement dont bénéficient les allocataires, sous deux axes principaux : son contenu et son efficacité.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Chapitre I
 
@@ -677,7 +645,6 @@ Le revenu de solidarité active, minimum social « de droit commun », se prése
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Depuis 1er avril 2021, ce montant forfaitaire mensuel s’élève à 565,34 € pour une personne seule et sans revenu d’activité. Il peut être majoré, temporairement et sans condition d’âge, pour un parent isolé assumant la charge d’un ou plusieurs enfants – dont l’un a moins de trois ans – ou pour une femme enceinte isolée. Il est communément appelé RSA « majoré ». Le montant réellement versé est fréquemment minoré par un forfait logement (jusqu’à 67,84 € pour une personne seule) déduit du montant garanti pour les personnes qui perçoivent par ailleurs une aide au logement ou qui sont hébergées à titre gratuit. À cette allocation mensuelle peuvent s’ajouter une prime d’activité pour les allocataires exerçant une activité rémunérée, une prime dite « de Noël », les allocations logements et les prestations familiales de droit commun, ainsi que diverses aides locales relevant de « droits connexes ».
 
@@ -694,7 +661,6 @@ La moyenne des ressources perçues au cours des trois mois précédant la demand
 Dans le dispositif, est prévu, en plus du versement de l’allocation, un accompagnement destiné à favoriser l’insertion sociale et professionnelle. Il est inclus dans une logique globale dite des « droits et devoirs » : en contrepartie de l’aide monétaire et de l’accompagnement qu’elles reçoivent, les personnes ont obligation de réaliser une démarche d’insertion, laquelle constitue symétriquement un devoir des organismes d’accompagnement vis-à-vis des bénéficiaires.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -718,7 +684,6 @@ Depuis 2014, Pôle emploi et les départements proposent enfin un double accompa
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Au-delà de cette typologie et des dénominations, les différents types
 
@@ -737,7 +702,6 @@ En raison notamment du très fort niveau de non-recours, évalué aux deux tiers
 [^13]: 13 Seules certaines configurations familiales très particulières, par le jeu des prestations familiales et non pas à cause du RSA, permettent à des foyers de bénéficier de ressources de solidarité d’un montant équivalent ou proche à celui du SMIC. 14 Cf. Christophe Sirugue, Réforme des dispositifs de soutien aux revenus d’activité modestes, rapport à M. le Premier ministre, juillet 2013. 103 p.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -765,7 +729,6 @@ Dans le cas du RUA, les travaux préparatoires considérables qui ont été men�
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ## II - Une décentralisation imparfaite au profit des départements
 
@@ -782,7 +745,6 @@ Dispositif légal relevant de la solidarité nationale, le régime du RSA est fi
 [^16]: 16 Voir notamment Annexe n° 1 : récapitulatif des acteurs du RSA.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -806,7 +768,6 @@ Or, les outils actuels trouvent très vite leurs limites. À titre d’exemple, 
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 De manière générale, les outils dont disposent les départements et les autres acteurs ne permettent pas un suivi précis des bénéficiaires ni une bonne coordination des actions menées. Le rôle de chef de file des départements aurait dû leur permettre d’imposer l’harmonisation des données et les échanges entre systèmes d’information, ce qui, dix ans après la création du RSA, est loin d’être le cas.
 
@@ -825,7 +786,6 @@ Le rapport de synthèse de la concertation sur la réforme du service public de 
 Une telle « surcouche » constituerait une évolution appréciable si elle permet des échanges de données plus exhaustifs et plus fluides. Mais il a été rapporté aux juridictions financières qu’un modèle plus simple et
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -855,7 +815,6 @@ Parmi les autres usages terminologiques, les travailleurs sociaux et les associa
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Après une augmentation ininterrompue des effectifs depuis la création du RSA, conséquence de la crise économique de 2008, le nombre d’allocataires a légèrement diminué à partir de 2016 pour se stabiliser en 2019. Suite à la crise sanitaire, il a atteint jusqu’à 2,1 millions d’allocataires au 30 novembre 2020 (+ 8 % en glissement annuel), avant d’afficher une légère décroissance depuis (2 millions au 31 mars 2021 selon des données provisoires de la Drees).
 
@@ -868,16 +827,13 @@ Périmètre : France métropolitaine en 2009 et 2010 puis France entière. Dépe
 La dépense publique totale liée au RSA est estimée à 14,76 Md€ en 2018 et à 15,01 Md€ en 2019, en progression de 1,7 %. Elle se décompose en trois grands blocs (allocation, insertion et gestion administrative) dont le détail figure en annexe.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
 47
 
-###### Tableau n° 1 : estimation de la dépense associée au RSA (en M€)
-
 <!-- tableau id=p047-t198 pages=47 -->
-Tableau n° 1 : estimation de la dépense associée au RSA (en M€)
+- **Titre** : Tableau n° 1 : estimation de la dépense associée au RSA (en M€)
 
 |  | 2018 | 2019 | % en 2019 |
 | --- | --- | --- | --- |
@@ -911,7 +867,6 @@ La dépense d’allocation a progressé de plus de 39 % entre 2009 et 2019, s’
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 La progression de la dépense entre 2009 et 2015 est d’abord liée à celle du nombre d’allocataires23. Si ce dernier a ensuite connu une relative stabilité entre 2015 et 2020, la dépense a poursuivi sa hausse sous l’effet de la revalorisation de 10 % sur cinq ans décidée dans le cadre du plan pluriannuel contre la pauvreté et pour l’inclusion sociale de 2013.
 
@@ -934,7 +889,6 @@ Enfin, d’autres allocations nationales comme les aides au logement, les presta
 [^22]: 22 Comprenant l’aide à domicile et l’aide à l’accueil, et en dehors de l’allocation aux adultes handicapés financée par l’État. 23 Et notamment avec l’entrée en vigueur du RSA dans les départements et certaines collectivités d’Outre-mer au 1er janvier 2011. 24 Depuis le 1er janvier 2020, le RSO, comme le RSA, est recentralisé et financé par l’État en Guyane et à La Réunion. 25 Hors Mayotte et y compris Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon. 26 Pour la seule année 2020, compte tenu du contexte sanitaire, deux aides exceptionnelles de solidarité ont également été versées aux foyers les plus modestes.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -948,10 +902,8 @@ Les dépenses touchant à l’orientation, à l’accompagnement et à l’inser
 
 Les dépenses d’insertion engagées par les départements au titre de l’accompagnement ont continûment diminué, selon la Drees, de la création du RSA jusqu’en 2018. Cette tendance est à rebours des recommandations exprimées par le comité national d’évaluation et par la Cour des comptes en 2011 ainsi que des objectifs affichés par le plan pluriannuel de lutte contre la pauvreté de 2013. L’intervention de l’État à travers des outils dédiés pourrait avoir permis de stabiliser ces dépenses en 2019.
 
-###### Tableau n° 2 : évolution des dépenses d'insertion des départements
-
 <!-- tableau id=p049-t448 pages=49 -->
-Tableau n° 2 : évolution des dépenses d'insertion des départements
+- **Titre** : Tableau n° 2 : évolution des dépenses d'insertion des départements
 
 | (en millions d’€) | 2014 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -971,7 +923,6 @@ Ainsi, le fonds d’appui aux politiques d’insertion (FAPI) a financé des act
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’État finance ou cofinance également des dispositifs réservés aux personnes les plus éloignées de l’emploi (CUI-CAE, CUI-CIE, emplois d’avenir, emplois francs et insertion par l’activité économique) pour un montant de 1,42 Md€ en 2019. Près d’un tiers de ces crédits bénéficie à des allocataires du RSA.
 
@@ -990,7 +941,6 @@ Le transfert des compétences de gestion et de financement du RMI aux départeme
 [^28]: 28 Ce dispositif stabilise le montant de l’allocation pour une durée de trois mois. Il réduit de manière substantielle le nombre et le volume des indus et des trop perçus, allégeant d’autant la gestion administrative de l’allocation.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -1014,14 +964,11 @@ Un premier mécanisme de financement complémentaire a donc été mis en place d
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Au total, ces recettes ont progressé d’un peu moins de 20 % entre 2009 et 2019. Le produit lié à la part de TICPE transférée a quant à lui progressé de 10 % sur cette période, essentiellement entre 2009 et 2013 du fait exclusif de l’augmentation de la part transférée aux départements, et non du fait d’un meilleur rendement de la taxe elle-même puisque la consommation de produits pétroliers a décru.
 
-###### Tableau n° 3 : le financement du RSA depuis 2009 – hors droits de mutation à titre onéreux (DMTO)
-
 <!-- tableau id=p052-t316 pages=52 -->
-Tableau n° 3 : le financement du RSA depuis 2009 – hors droits de mutation à titre onéreux (DMTO)
+- **Titre** : Tableau n° 3 : le financement du RSA depuis 2009 – hors droits de mutation à titre onéreux (DMTO)
 
 | en M€ | 2009 | 2012 | 2015 | 2018 | 2019 | Δ 2019/2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1044,7 +991,6 @@ Le financement du RSA résulte donc d’un empilement de mécanismes qui, à par
 Malgré la mise en place des dispositifs additionnels de compensation à partir de 2014, et quelle que soit la part de dépense qu’il serait légitime que les départements assument au titre de leur responsabilité
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -1062,7 +1008,6 @@ Pour autant, l’impact global de l’effet ciseau est difficile à établir. L�
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 La première, entre 2010 et 2011, montre que la crise de 2008 a commencé à produire ses effets sur la dépense de RSA mais que l’épargne brute des départements s’est maintenue et a même continué à progresser, notamment grâce à la dynamique des DMTO. À partir de 2011, la courbe de l’épargne brute des départements s’infléchit nettement, épousant celle de leurs recettes, tandis que l’évolution du reste à charge RSA continue sa progression. Enfin, la situation s’améliore à partir de l’année 2016 : l’épargne brute se redresse, du fait d’un coup d’arrêt marqué de la dynamique d’évolution des dépenses de fonctionnement.
 
@@ -1077,7 +1022,6 @@ Source : Juridictions financières, d’après données DGCL
 Le reste à charge RSA (hors DMTO) pèse en réalité très différemment en fonction des départements. Il est particulièrement important à La Réunion et en Seine-Saint-Denis, deux territoires dans lesquels il a manifestement pesé dans les décisions de renationalisation du dispositif, engagée ou à venir. Il varie du simple au quadruple entre l’Allier ou l’Ille-et-Vilaine et La Réunion.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -1095,7 +1039,6 @@ Source : Juridictions financières
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Ces analyses convergentes laissent penser que le poids croissant des dépenses de RSA mal compensées contribuent à la dégradation de la situation financière des départements les plus affectés.
 
@@ -1112,7 +1055,6 @@ En application de l’article 72-2 de la Constitution et de l’article L. 1614-
 Les départements concernés demeurant responsables de l’accompagnement, cette recentralisation de la charge de l’allocation revient à renoncer au principe « financeur = décideur » qui avait présidé à la décentralisation opérée en 2003 : les départements resteraient en effet responsables de la formalisation des engagements réciproques et du contrôle des démarches qui matérialisent la logique des droits et devoirs, laquelle est supposée conditionner le versement de l’allocation. Dans son rapport public thématique de novembre 2019 consacré à l’allocation adulte handicapé (AAH), la Cour des comptes a montré à quelles difficultés et à quelles dérives était exposée une organisation au sein de laquelle le financeur (l’État dans le cas de l’AAH) ne maîtrise aucun des leviers de la dépense. Il serait dommageable qu’une telle organisation s’applique également au RSA.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 UN CADRE INSTITUTIONNEL ET FINANCIER INADAPTÉ DÈS L’ORIGINE
 
@@ -1130,14 +1072,12 @@ La forte augmentation du nombre de bénéficiaires du RSA, +45 % entre 2008 et 2
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Le maintien pendant près de vingt ans d’une clé de financement aussi manifestement inadaptée qu’insuffisante doit être regretté tant il a pu contribuer, dans certains départements au moins, à la dégradation des moyens affectés à l’accompagnement. Le dispositif de recentralisation à la carte inscrit dans le projet de loi dit « 3DS » constitue une issue possible aux situations départementales les plus critiques, mais il n’apportera pas de solution soutenable et satisfaisante pour les autres. De surcroît, il affaiblit le principe « financeur = décideur » qui était au cœur de la décentralisation du RMI, avec à la clé le risque de réduire la portée pratique de la logique des droits et devoirs.
 
 Ces constats appellent donc tout à la fois à un renforcement de la capacité de coordination et de pilotage du RSA et une réforme profonde, de son financement.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Chapitre II
 
@@ -1155,7 +1095,6 @@ En ce qui concerne l’accompagnement, l’appréciation de la couverture des b�
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ## I - Le public ciblé par le RSA
 
@@ -1174,7 +1113,6 @@ Un revenu universel est une allocation servie à l’ensemble de la population s
 Un revenu inconditionnel de 560 € a été testé en Finlande en 2017 et 2018 sur un échantillon de 2 000 demandeurs d’emploi. Les résultats publiés en 2019 ont montré une légère amélioration de la santé mentale, un meilleur accès à l’emploi et le sentiment d’une meilleure intégration sociale. Ces résultats n’étaient cependant pas suffisamment conséquents ni significatifs pour justifier une généralisation de ce revenu inconditionnel.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 LE RSA BÉNÉFICIE-T-IL AUX PERSONNES AUXQUELLES IL EST DESTINÉ ?
 
@@ -1196,20 +1134,17 @@ Les moins de 25 ans ne sont éligibles au RSA que sous condition de parentalité
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-###### Tableau n° 4 : nombre d’allocataires du RSA de moins de 25 ans au 31 décembre de l’année
 
 <!-- tableau id=p062-t210 pages=62 -->
-Tableau n° 4 : nombre d’allocataires du RSA de moins de 25 ans au 31 décembre de l’année
+- **Titre** : Tableau n° 4 : nombre d’allocataires du RSA de moins de 25 ans au 31 décembre de l’année
 
 |  | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | Allocataires du RSA de moins de 25 ans | 111 792 | 94 190 | 95 190 | 99 989 |
 | dont allocataires du RSA jeune actif | 1 645 | 1 028 | 779 | 734 |
-<!-- /tableau -->
 
-Sources : Drees, Minima sociaux et prestations sociales, éditions 2017 à 2020, Cnaf pour le RSA jeune actif
+- **Source** : Drees, Minima sociaux et prestations sociales, éditions 2017 à 2020, Cnaf pour le RSA jeune actif
+<!-- /tableau -->
 
 ###### Les jeunes et les minima sociaux en Europe
 
@@ -1224,16 +1159,13 @@ Avec le revenu minimum vital, l’Espagne aborde la question de la solidarité f
 La population des 18-24 ans bénéficie actuellement, en dehors du RSA et du RSA jeune actif, d’aides spécifiques en fonction de sa situation vis-à-vis de l’activité.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 LE RSA BÉNÉFICIE-T-IL AUX PERSONNES AUXQUELLES IL EST DESTINÉ ?
 
 63
 
-###### Tableau n° 5 : répartition de 18-24 ans selon l’activité en 2019
-
 <!-- tableau id=p063-t199 pages=63 -->
-Tableau n° 5 : répartition de 18-24 ans selon l’activité en 2019
+- **Titre** : Tableau n° 5 : répartition de 18-24 ans selon l’activité en 2019
 
 | Position | Femmes › 18-20 ans | Femmes › 21-24 ans | Hommes › 18-20 ans | Hommes › 21-24 ans | Ensemble › 18-24 ans |
 | --- | --- | --- | --- | --- | --- |
@@ -1243,9 +1175,9 @@ Tableau n° 5 : répartition de 18-24 ans selon l’activité en 2019
 | Au chômage | 66 533 | 123 923 | 102 787 | 192 462 | 485 705 |
 | Inactivité (hors études) | 115 244 | 212 440 | 111 562 | 147 354 | 586 600 |
 | Total | 1 188 085 | 1 475 276 | 1 253 504 | 1 503 611 | 5 420 476 |
-<!-- /tableau -->
 
-Source : Insee, France, portait social, édition 2020 et bilan démographique 2019
+- **Source** : Insee, France, portait social, édition 2020 et bilan démographique 2019
+<!-- /tableau -->
 
 Sous conditions de ressources, les étudiants peuvent percevoir une bourse. Selon le Ministère de l’enseignement supérieur, 718 000 étudiants ont bénéficié d’une bourse sur critères sociaux pour l’année 2019-2020. Le montant le plus élevé de cette bourse était de dix mensualités de 568 € pour l’année 2020-2021, soit un montant proche de celui du RSA.
 
@@ -1257,7 +1189,6 @@ Ces dispositifs, présents ou à venir, ciblent ainsi la population des 18-24 an
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ## II - Une atteinte partielle des publics ciblés
 
@@ -1274,7 +1205,6 @@ Les causes du non-recours avancées par les acteurs du dispositif et le secteur 
 La DGCS souhaite s’appuyer sur les réformes en cours et le dispositif de ressources mensuelles (DRM) pour simplifier les démarches, le calcul de l’allocation, et l’accès aux droits (cf. infra). La téléprocédure, avec la possibilité de vérifier ses droits par le biais d’un simulateur avant demande en ligne, constitue une avancée sur ce point, d’autant qu’elle se traduit aussi par la réduction des délais d’instruction. Si les CAF et les caisses MSA accueillent et accompagnent les allocataires potentiels pour effectuer ces démarches sur des bornes informatiques, la peur du numérique est parfois avancée comme raison de non-recours par les travailleurs sociaux et les associations.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 LE RSA BÉNÉFICIE-T-IL AUX PERSONNES AUXQUELLES IL EST DESTINÉ ?
 
@@ -1298,7 +1228,6 @@ La lutte contre les fraudes au RSA est principalement opérée par les CAF et le
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Au sein du réseau des CAF, les fraudes au RSA représentaient 46 % des fraudes détectées pour l’ensemble des prestations versées et 60 % de la masse financière correspondante (323,7 M€) en 201933. Le détail de la typologie des fraudes détectées ne permet pas d’isoler celles concernant spécifiquement le RSA mais, dans l’ensemble des fraudes détectées en 2019, 70 % sont des omissions ou des erreurs de déclarations sur les revenus et l’isolement.
 
@@ -1317,7 +1246,6 @@ Du point de vue de certains bénéficiaires, ces contrôles peuvent être vus co
 [^33]: 33 La MSA gère un peu moins de 1,5 % des foyers allocataires du RSA. Ses actions de lutte contre les fraudes sont proches de celles des CAF. 34 Cf. La lutte contre les fraudes aux prestations sociales, communication de la Cour des comptes à la commission des affaires sociales du Sénat (septembre 2020). En effet, près de 12 % des sommes versées au titre du RSA le sont à tort, du fait des erreurs, généralement intentionnelles, que commettent certains allocataires de cette prestation quand ils effectuent des déclarations relatives à leur situation.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 LE RSA BÉNÉFICIE-T-IL AUX PERSONNES AUXQUELLES IL EST DESTINÉ ?
 
@@ -1341,14 +1269,11 @@ Chaque année, la Drees effectue une enquête auprès des départements pour ét
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Un taux de contractualisation effective de la population-cible peut alors être calculé en additionnant ces différents taux et en les pondérant selon les effectifs qu’ils concernent. Cette méthode débouche sur un taux moyen de contractualisation de 40,2 % avec l’ensemble des personnes visées par le RSA ; il serait de 57 % en neutralisant l’impact du non-recours.
 
-###### Tableau n° 6 : estimations des taux de populations-cibles du RSA ayant un accompagnement contractualisé au 31 décembre 2019
-
 <!-- tableau id=p068-t295 pages=68 -->
-Tableau n° 6 : estimations des taux de populations-cibles du RSA ayant un accompagnement contractualisé au 31 décembre 2019
+- **Titre** : Tableau n° 6 : estimations des taux de populations-cibles du RSA ayant un accompagnement contractualisé au 31 décembre 2019
 
 | Objectifs du RSA › Moyens | Catégories de population considérée | Taux d’atteinte (au sein de la catégorie) | Taux d’atteinte (population-cible totale) | Mesures utilisées › Non-recours à |
 | --- | --- | --- | --- | --- |
@@ -1360,14 +1285,13 @@ Tableau n° 6 : estimations des taux de populations-cibles du RSA ayant un accom
 | ›››› Encourager l’activité | Dont orientés vers un accompagnement professionnel (Pôle Emploi) | 41 % des orientés 100 % de PPAE signés36 | 23,4 % avec PPAE signé | Estimation du taux des bénéficiaires ayant un PPAE signé |
 | ››››› Encourager l’activité / Aider à l’insertion sociale | Dont orientés vers un accompagnement socio-professionnel | 6 % des orientés 50 % de CER signés | 1,7 % avec CER signé | Taux des bénéficiaires ayant un CER signé |
 | ›››› Aider à l’insertion sociale | Dont orientés vers un accompagnement social | 53 % des orientés 50 % de CER signés | 15,1 % avec CER signé | Taux des bénéficiaires ayant un CER signé |
-<!-- /tableau -->
 
-Source : Juridictions financières selon données Drees et Pôle Emploi
+- **Source** : Juridictions financières selon données Drees et Pôle Emploi
+<!-- /tableau -->
 
 [^36]: 36 La Drees récolte les données des départements pour réaliser ses études. Pôle Emploi n’effectue pas de mesure particulière sur le taux de signature de PPAE mais presque tous les demandeurs d’emploi signent des PPAE (seulement 135 refus sur toute la population) et le délai moyen de signature d’un PPAE après inscription sur les listes de demandeur d’emploi est de 21 jours. Par prudence, un taux de 100 % de signature de PPAE a été retenu.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 LE RSA BÉNÉFICIE-T-IL AUX PERSONNES AUXQUELLES IL EST DESTINÉ ?
 
@@ -1391,12 +1315,9 @@ Chaque année la Drees établit un panorama des minima sociaux et de leurs bén�
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-###### Tableau n° 7 : caractéristiques des allocataires du RSA au 31 décembre 2019
 
 <!-- tableau id=p070-t212 pages=70 -->
-Tableau n° 7 : caractéristiques des allocataires du RSA au 31 décembre 2019
+- **Titre** : Tableau n° 7 : caractéristiques des allocataires du RSA au 31 décembre 2019
 
 | Caractéristiques | Détails | Taux | Taux dans la population des 15-69 ans |
 | --- | --- | --- | --- |
@@ -1414,9 +1335,9 @@ Tableau n° 7 : caractéristiques des allocataires du RSA au 31 décembre 2019
 | ›› | 50 à 59 ans | 19 % | 20 % |
 | ›› | 60 à 64 ans | 6 % | 9 % |
 | › | 65 ans et plus | 2 % | 9 % |
-<!-- /tableau -->
 
-Source : Drees, Minima sociaux et prestations sociales, édition 2021
+- **Source** : Drees, Minima sociaux et prestations sociales, édition 2021
+<!-- /tableau -->
 
 La population des bénéficiaires du RSA est composée pour plus de la moitié de personnes isolées et pour environ un tiers de parents isolés (dont 97 % de femmes). De ces situations découlent des difficultés spécifiques.
 
@@ -1427,16 +1348,13 @@ En se fondant sur un panel réalisé par la Drees à partir de plusieurs bases d
 [^37]: 37 L’échantillon national inter-régimes d’allocataires de compléments de revenus d’activité et de minima sociaux (ENIACRAMS) est un panel annuel de bénéficiaires ou d’anciens bénéficiaires de compléments de revenus d’activité et de minima sociaux d’âge actif réalisé à partir de données administratives collectées auprès des organismes gestionnaires de ces minima et de l’Insee. https://drees.solidarites-sante.gouv.fr
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 LE RSA BÉNÉFICIE-T-IL AUX PERSONNES AUXQUELLES IL EST DESTINÉ ?
 
 71
 
-###### Tableau n° 8 : profils types de bénéficiaires du RSA retenus pour l’évaluation
-
 <!-- tableau id=p071-t206 pages=71 -->
-Tableau n° 8 : profils types de bénéficiaires du RSA retenus pour l’évaluation
+- **Titre** : Tableau n° 8 : profils types de bénéficiaires du RSA retenus pour l’évaluation
 
 | Catégories dans la population des BRSA | Caractéristiques en comparaison à la population en âge et en capacité de travailler et à la population des bénéficiaires du RSA | Part dans l’échantillon | Part chez les 15-69 ans |
 | --- | --- | --- | --- |
@@ -1449,9 +1367,9 @@ Tableau n° 8 : profils types de bénéficiaires du RSA retenus pour l’évalua
 | ›› Personnes de moins de 25 ans | Forte sous-représentation par apport à la population en âge de travailler Surreprésentation de femmes, des personnes avec enfant, et des sans emploi | 3 % | 19 % |
 | ›› Personnes de 25 à 29 ans | Surreprésentation de personnes de nationalité française, des personnes diplômées du Bac ou BEP/CAP | 12 % | 9 % |
 | ›› Personnes de plus de 60 ans | Surreprésentation des hommes, sans enfant, des personnes étrangères, des personnes faiblement qualifiées | 8 % | 10 % |
-<!-- /tableau -->
 
-Source : Juridictions financières à partir de données Drees (base ENIACRAMS, vague 2017)
+- **Source** : Juridictions financières à partir de données Drees (base ENIACRAMS, vague 2017)
+<!-- /tableau -->
 
 Ces profils-types permettent d’identifier des difficultés spécifiques à certaines situations, comme la garde d’enfant pour les mères isolées ou l’insertion sociale pour les personnes seules.
 
@@ -1463,7 +1381,6 @@ Les juridictions financières ont fait procéder à une enquête auprès de bén
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### Graphique n° 6 : difficultés quotidiennes déclarées par les bénéficiaires du RSA (sondage téléphonique, mars 2021)
 
@@ -1478,7 +1395,6 @@ Cette enquête met aussi en lumière une difficulté moins communément identifi
 Au 31 décembre 2019, une personne sur six parmi les 2 167 500 bénéficiaires du RSA est présente dans le dispositif depuis plus de dix ans.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 LE RSA BÉNÉFICIE-T-IL AUX PERSONNES AUXQUELLES IL EST DESTINÉ ?
 
@@ -1494,7 +1410,6 @@ Selon une estimation réalisée par les juridictions financières avec la métho
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1509,7 +1424,6 @@ Cette première question évaluative appelle ainsi à questionner la définition
 Enfin, les observations rassemblées en réponse à cette première question éclairent une situation qui fera l’objet d’autres développements dans la suite du présent rapport : elles soulignent la faiblesse du taux de contractualisation de l’accompagnement, qui résulte d’une médiocre application de la logique de « droits et devoirs » par les départements, quelles qu’en soient les raisons.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Chapitre III
 
@@ -1531,7 +1445,6 @@ Plusieurs indicateurs normalisés ont été définis par Eurostat au début des 
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 - Le taux de pauvreté « en conditions de vie » ou de « privation matérielle »
 
@@ -1546,7 +1459,6 @@ Enfin, une autre limite concerne les données statistiques disponibles (et donc 
 [^39]: 39 Insee, enquête SRCV-Silc.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA PERMET-IL DE SORTIR DE LA PAUVRETÉ ?
 
@@ -1566,14 +1478,11 @@ Cette situation résulte directement des montants garantis par l’allocation et
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Ces niveaux sont très comparables à ceux observés dans la plupart des pays équivalents à la France, seul le Danemark disposant d’un dispositif plus généreux40.
 
-###### Tableau n° 9 : montants mensuels maximaux de dispositifs comparables au RSA dans quelques pays européens en 2020
-
 <!-- tableau id=p078-t253 pages=78 -->
-Tableau n° 9 : montants mensuels maximaux de dispositifs comparables au RSA dans quelques pays européens en 2020
+- **Titre** : Tableau n° 9 : montants mensuels maximaux de dispositifs comparables au RSA dans quelques pays européens en 2020
 
 | Pays | Montant / personne seule | Montant / couple + 1 enfant | Commentaire |
 | --- | --- | --- | --- |
@@ -1585,9 +1494,9 @@ Tableau n° 9 : montants mensuels maximaux de dispositifs comparables au RSA dan
 | ›› France | 565 € | 1 016 € |  |
 | ›› Italie | 780 € | 1 080 € | Dont 280 € d’aide au logement |
 | › Royaume-Uni | 372 € | 906 € | Y compris l’aide au logement |
-<!-- /tableau -->
 
-Source : Juridictions financières d’après données MISSOC (fiches pays et tableaux comparatifs), note Cnaf, Les Minima sociaux au sein de l’Union européenne de décembre 2020 et rapport du Parlement européen, Minimum Income Policies in EU Member States de 2017.
+- **Source** : Juridictions financières d’après données MISSOC (fiches pays et tableaux comparatifs), note Cnaf, Les Minima sociaux au sein de l’Union européenne de décembre 2020 et rapport du Parlement européen, Minimum Income Policies in EU Member States de 2017.
+<!-- /tableau -->
 
 Une récente analyse sur cas-types de France Stratégie publiée en décembre 2019 montre bien que sans revenu d’activité, et quelle que soit la composition familiale retenue, la somme des revenus constitués des prestations sociales et familiales de droit commun auxquels peuvent prétendre les allocataires du RSA (RMI/RSA, allocations logement, allocations familiales pour l’essentiel) n’a jamais permis de dépasser un plafond situé à 86 % du seuil de pauvreté depuis 2000. Ce niveau a même baissé depuis 2000 et il était situé entre 63,7 % et 78,3 % en 2018.
 
@@ -1598,7 +1507,6 @@ Une analyse sur données réelles, en distinguant les bénéficiaires du RSA en 
 [^40]: 40 Le montant de l’aide danoise est toutefois soumis à condition. Le bénéficiaire ayant perçu l’aide pendant au moins un an lors des trois dernières années doit travailler au moins 225 heures par an sous peine de réduction de l’allocation.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA PERMET-IL DE SORTIR DE LA PAUVRETÉ ?
 
@@ -1614,12 +1522,9 @@ Le taux de pauvreté à 60 % du revenu médian des bénéficiaires du RSA, s’i
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-###### Tableau n° 10 : taux et intensité de la pauvreté, en fonction de la part de RSA dans les revenus (2018)
 
 <!-- tableau id=p080-t204 pages=80 -->
-Tableau n° 10 : taux et intensité de la pauvreté, en fonction de la part de RSA dans les revenus (2018)
+- **Titre** : Tableau n° 10 : taux et intensité de la pauvreté, en fonction de la part de RSA dans les revenus (2018)
 
 | Périmètre | Taux pauvreté à 60% | Intensité de la pauvreté à 60% | Moyenne niveau de vie | Premier quartile niveau de vie | Médiane niveau de vie | Troisième quartile niveau de vie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1632,16 +1537,14 @@ Tableau n° 10 : taux et intensité de la pauvreté, en fonction de la part de R
 | Entre 10 et 25% | 56,7 | 17,9 | 1 123 | 845 | 996 | 1 305 |
 | Entre 25 et 50% | 86,2 | 25,6 | 856 | 719 | 817 | 963 |
 | Au moins 50% | 99,5 | 31,8 | 700 | 631 | 725 | 783 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, individus vivant dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Juridictions financières d’après ERFS 2018
+- **Champ** : France métropolitaine, individus vivant dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Juridictions financières d’après ERFS 2018
+<!-- /tableau -->
 
 Ces analyses sont confirmées par la mesure de la contribution des différentes composantes du revenu des ménages pauvres sur la réduction du taux et de l’intensité de la pauvreté à 60 % du revenu médian : celle du RSA est nettement moins significative que la contribution des prestations familiales ou des aides au logement. Ces aides permettent de réduire de respectivement -0,4 %, -1,9 % et -2 % le taux de pauvreté, qui passe de 22,3 % avant à 14,8 % après redistribution dans la population générale.
 
-###### Tableau n° 11 : effet de la redistribution sur le taux de pauvreté, l’intensité de la pauvreté et le seuil de pauvreté (2018)
-
 <!-- tableau id=p080-t496 pages=80 -->
-Tableau n° 11 : effet de la redistribution sur le taux de pauvreté, l’intensité de la pauvreté et le seuil de pauvreté (2018)
+- **Titre** : Tableau n° 11 : effet de la redistribution sur le taux de pauvreté, l’intensité de la pauvreté et le seuil de pauvreté (2018)
 
 |  | Taux de pauvreté : niveau | Effet en niveau sur le taux de pauvreté | Intensité de la pauvreté : niveau | Effet en niveau sur l'intensité de la pauvreté | Seuil de pauvreté : niveau | Effet en niveau sur le seuil de pauvreté |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1654,12 +1557,11 @@ Tableau n° 11 : effet de la redistribution sur le taux de pauvreté, l’intens
 | Garantie jeunes | 15,86 | - 0,05 | 20,50 | - 0,3 | 1 060 | 0 |
 | Prime d'activité | 14,80 | - 1,1 | 19,60 | - 0,9 | 1 063 | 3 |
 | Revenu disponible | 14,80 | - 7,5 | 19,57 | - 20,22 | 1 063 | - 93 |
+
+- **Note** : Le revenu initial comprend les revenus d’activité, les revenus de remplacement, les pensions alimentaires et les revenus du patrimoine. Champ : France métropolitaine, personnes vivant dans un logement ordinaire, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Juridictions financières, d’après traitement Drees, ERFS 2018
 <!-- /tableau -->
 
-Note : Le revenu initial comprend les revenus d’activité, les revenus de remplacement, les pensions alimentaires et les revenus du patrimoine. Champ : France métropolitaine, personnes vivant dans un logement ordinaire, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Juridictions financières, d’après traitement Drees, ERFS 2018
-
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA PERMET-IL DE SORTIR DE LA PAUVRETÉ ?
 
@@ -1671,10 +1573,8 @@ Plus de la moitié des bénéficiaires du RSA (51,4 %) sont considérés comme p
 
 L’insuffisance des ressources et les conditions de logement particulièrement dégradées comparativement aux autres individus ressortent particulièrement de la liste des privations. Les plus gros écarts entre les deux groupes d’étude concernent les restrictions de consommation.
 
-###### Tableau n° 12 : les taux de privation des bénéficiaires du RSA et des non bénéficiaires en 2018 pour une sélection d’items
-
 <!-- tableau id=p081-t362 pages=81 -->
-Tableau n° 12 : les taux de privation des bénéficiaires du RSA et des non bénéficiaires en 2018 pour une sélection d’items
+- **Titre** : Tableau n° 12 : les taux de privation des bénéficiaires du RSA et des non bénéficiaires en 2018 pour une sélection d’items
 
 | Privations | BRSA | Non BRSA | Tous |
 | --- | --- | --- | --- |
@@ -1696,24 +1596,21 @@ Tableau n° 12 : les taux de privation des bénéficiaires du RSA et des non bé
 | Surpeuplement | 20,1 | 7,4 | 7,7 |
 | Difficulté à chauffer | 43,7 | 20,5 | 21,1 |
 | Taux de pauvreté en conditions de vie (au moins 8 privations sur 27) | 51,4 | 10,8 | 11,7 |
-<!-- /tableau -->
 
-Source : Juridictions financières, exploitation SRCV 2018
+- **Source** : Juridictions financières, exploitation SRCV 2018
+<!-- /tableau -->
 
 Les femmes bénéficiaires du RSA sont davantage pauvres en condition de vie. En effet, plus de 60 % des bénéficiaires du RSA pauvres sont des femmes, alors qu’elles représentent 56 % des bénéficiaires.
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 #### C - L’intensité de la pauvreté des bénéficiaires du RSA est aggravée par la durée du séjour dans le dispositif
 
 Une analyse centrée sur des bénéficiaires du RSA restés plusieurs années dans le dispositif pendant des périodes différentes41 montre que  le niveau d’intensité de la pauvreté augmente parallèlement à la durée de perception. Le nombre de privations liées aux conditions de vie s’accroît avec le nombre d’années passées au RSA, et le niveau de vie des ménages bénéficiaires, approché par le revenu mensuel par unité de consommation, se dégrade.
 
-###### Tableau n° 13 : niveau de vie mensuel des bénéficiaires du RSA en fonction de leur ancienneté dans le dispositif (2018)
-
 <!-- tableau id=p082-t328 pages=82 -->
-Tableau n° 13 : niveau de vie mensuel des bénéficiaires du RSA en fonction de leur ancienneté dans le dispositif (2018)
+- **Titre** : Tableau n° 13 : niveau de vie mensuel des bénéficiaires du RSA en fonction de leur ancienneté dans le dispositif (2018)
 
 |  | Moy | Niveau de vie mensuel › (en euros) | Niveau de vie mensuel › (en euros) › 1er quart. | Niveau de vie mensuel › (en euros) › Méd. | Niveau de vie mensuel › (en euros) › 3e quart. |
 | --- | --- | --- | --- | --- | --- |
@@ -1726,10 +1623,8 @@ Tableau n° 13 : niveau de vie mensuel des bénéficiaires du RSA en fonction de
 
 Précisions méthodologiques : utilisation de pondérations longitudinales redressées Source : Juridictions financières, d’après SRCV 2018
 
-###### Tableau n° 14 : privations liées aux conditions de vie pour les bénéficiaires du RSA en fonction de leur ancienneté dans le dispositif
-
 <!-- tableau id=p082-t495 pages=82 -->
-Tableau n° 14 : privations liées aux conditions de vie pour les bénéficiaires du RSA en fonction de leur ancienneté dans le dispositif
+- **Titre** : Tableau n° 14 : privations liées aux conditions de vie pour les bénéficiaires du RSA en fonction de leur ancienneté dans le dispositif
 
 |  | Taux PCV | Moy | Nombre de privations liées aux conditions de vie | Nombre de privations liées aux conditions de vie › 1er quart. | Nombre de privations liées aux conditions de vie › Méd. | Nombre de privations liées aux conditions de vie › 3e quart. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,7 +1640,6 @@ Précisions méthodologiques : utilisation de pondérations longitudinales redre
 [^41]: 41 Afin de constituer l’échantillon, seules les personnes majeures et suivies pendant au moins 4 ans entre 2011 et 2018 dans l’enquête SRCV ont été sélectionnées, ce qui représente 31 801 individus, dont 757 individus qui ont touché le RSA au moins une année, soit 2 % de l’échantillon. Une personne est considérée comme étant au RSA une année donnée si elle a perçu au moins une fois le RSA au cours de l’année.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA PERMET-IL DE SORTIR DE LA PAUVRETÉ ?
 
@@ -1763,7 +1657,6 @@ Champ : France métropolitaine, individus vivant dans un ménage dont le revenu 
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 En revanche, les profils pour lesquels la pauvreté est la plus intense ne sont pas les plus fréquemment touchés. Il s’agit plutôt des étrangers, des personnes ayant un niveau de diplôme plus faible ou résidant en zone rurale et des plus de 60 ans.
 
@@ -1782,16 +1675,13 @@ S’agissant de l’intensité de la pauvreté, si elle est nettement plus impor
 L’effet du RSA sur l’intensité de la pauvreté aux seuils de 40 % et de 50 % du revenu médian est manifeste : il contribue à réduire de près de 10 points l’intensité de la pauvreté, sur une baisse totale de respectivement 25,5 et 28,2 points expliquée par l’ensemble du système de redistribution.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA PERMET-IL DE SORTIR DE LA PAUVRETÉ ?
 
 85
 
-###### Tableau n° 15 : effet de la redistribution sur le taux de pauvreté, l’intensité de la pauvreté et le seuil de pauvreté à 50 % et 40 % (2018)
-
 <!-- tableau id=p085-t210 pages=85 -->
-Tableau n° 15 : effet de la redistribution sur le taux de pauvreté, l’intensité de la pauvreté et le seuil de pauvreté à 50 % et 40 % (2018)
+- **Titre** : Tableau n° 15 : effet de la redistribution sur le taux de pauvreté, l’intensité de la pauvreté et le seuil de pauvreté à 50 % et 40 % (2018)
 
 |  |  | Taux de | Effet en niveau | Intensité de la | Effet en niveau sur | Seuil de | Effet en niveau |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1819,9 +1709,9 @@ Tableau n° 15 : effet de la redistribution sur le taux de pauvreté, l’intens
 |  | Garantie jeunes | 3,97 | - 0,08 | 18,4 | 0 | 707 | 0 |
 |  | Prime d'activité | 3,4 | - 0,6 | 19,6 | 1,2 | 708 | 1 |
 |  | Revenu disponible | 3,4 | - 9,3 | 19,63 | - 28,23 | 708 | - 63 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Juridictions financières, d’après traitement Drees, ERFS 2018.
+- **Champ** : France métropolitaine, personnes appartenant à un ménage vivant dans un logement ordinaire, dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Juridictions financières, d’après traitement Drees, ERFS 2018.
+<!-- /tableau -->
 
 Ces analyses sont confirmées par l’examen du taux de pauvreté à 40 % du revenu médian en fonction du poids de l’allocation RSA dans les revenus. Le taux de pauvreté varie en effet de 5,6 % à 43,9 % pour les allocataires dont les revenus sont composés à plus de 50 % de RSA, mais ces taux sont de deux à quatre fois moins élevés que les taux équivalents calculés par rapport au seuil de 50 %.
 
@@ -1829,12 +1719,9 @@ L’intensité de la pauvreté est toujours inférieure pour les bénéficiaires
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-###### Tableau n° 16 : taux et intensité de la pauvreté à 50 % et à 40 %, en fonction de la part de RSA dans les revenus (2018)
 
 <!-- tableau id=p086-t210 pages=86 -->
-Tableau n° 16 : taux et intensité de la pauvreté à 50 % et à 40 %, en fonction de la part de RSA dans les revenus (2018)
+- **Titre** : Tableau n° 16 : taux et intensité de la pauvreté à 50 % et à 40 %, en fonction de la part de RSA dans les revenus (2018)
 
 | Périmètre | Taux pauvreté à 50% | Taux pauvreté à 40% | Intensité de la pauvreté à 50% | Intensité de la pauvreté à 40% |
 | --- | --- | --- | --- | --- |
@@ -1847,9 +1734,9 @@ Tableau n° 16 : taux et intensité de la pauvreté à 50 % et à 40 %, en fonct
 | Entre 10 et 25% | 30,4 | 7,6 | 11,6 | 6,3 |
 | Entre 25 et 50% | 65,6 | 20,4 | 15,8 | 8,8 |
 | Au moins 50% | 94,0 | 43,9 | 18,8 | 14,1 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, individus vivant dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Juridictions financières d’après ERFS 2018
+- **Champ** : France métropolitaine, individus vivant dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Juridictions financières d’après ERFS 2018
+<!-- /tableau -->
 
 Le RSA assure donc une protection efficace contre la grande pauvreté monétaire, caractérisée par des niveaux de revenus inférieurs au seuil de 40% du revenu médian.
 
@@ -1860,7 +1747,6 @@ La plupart des travaux relatifs aux prestations perçues par les personnes pauvr
 L’étude Équinoxe, qui vise à évaluer la contribution de ces aides locales, a déjà donné lieu à deux publications en 2002 et 2009 (cf. chapitre IV ci-dessous). La troisième édition, mise à jour en 2021 dans le cadre de la présente évaluation, porte sur vingt communes et sept configurations familiales. Elle montre que les aides mises en place par les collectivités territoriales représentent potentiellement et selon la configuration familiale entre 6,5 % et 12,7 % de l’ensemble des ressources des ménages sans revenu d’activité.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA PERMET-IL DE SORTIR DE LA PAUVRETÉ ?
 
@@ -1878,7 +1764,6 @@ Ces modélisations reposent toutefois sur des hypothèses de valorisation de dis
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ## III - La reprise d’activité reste le moyen privilégié pour sortir de la pauvreté
 
@@ -1888,10 +1773,8 @@ Conformément à la philosophie du RSA, c’est la perception de revenus d’act
 
 Cette relation inverse est également très nette en fonction du poids de l’allocation dans l’ensemble de leurs revenus.
 
-###### Tableau n° 17 : taux et intensité de la pauvreté des ménages en fonction du poids du RSA dans leurs revenus (2018)
-
 <!-- tableau id=p088-t432 pages=88 -->
-Tableau n° 17 : taux et intensité de la pauvreté des ménages en fonction du poids du RSA dans leurs revenus (2018)
+- **Titre** : Tableau n° 17 : taux et intensité de la pauvreté des ménages en fonction du poids du RSA dans leurs revenus (2018)
 
 | Périmètre | Taux de pauvreté › à 60% | Taux de pauvreté › à 50% | Taux de pauvreté › à 40% | Intensité de la pauvreté › à 60% | Intensité de la pauvreté › à 50% | Intensité de la pauvreté › à 40% |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1904,14 +1787,13 @@ Tableau n° 17 : taux et intensité de la pauvreté des ménages en fonction du 
 | Entre 10 et 25% | 56,7 | 30,4 | 7,6 | 17,9 | 11,6 | 6,3 |
 | Entre 25 et 50% | 86,2 | 65,6 | 20,4 | 25,6 | 15,8 | 8,8 |
 | Au moins 50% | 99,5 | 94,0 | 43,9 | 31,8 | 18,8 | 14,1 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, individus vivant dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Juridictions financières d’après ERFS 2018
+- **Champ** : France métropolitaine, individus vivant dans un ménage dont le revenu déclaré est positif ou nul et dont la personne de référence n'est pas étudiante. Source : Juridictions financières d’après ERFS 2018
+<!-- /tableau -->
 
 Si le taux de pauvreté est de 99,5 % pour les bénéficiaires dont les revenus sont constitués à plus de 50 % de l’allocation RSA, il tombe à 39,6 % pour les bénéficiaires dont l’allocation pèse pour moins de 10 % dans les revenus. L’écart est encore plus important pour le seuil de pauvreté à 50 % du revenu médian : il passe de 94 % à 20 %. Plus la part prise par les revenus d’activité dans les revenus des foyers allocataires du RSA est importante, plus la probabilité d’être sous le seuil de pauvreté est faible.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA PERMET-IL DE SORTIR DE LA PAUVRETÉ ?
 
@@ -1931,7 +1813,6 @@ Le retour à l’emploi permet désormais dans plusieurs configurations familial
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1948,7 +1829,6 @@ La deuxième voie consiste à améliorer les conditions d’accès à l’emploi
 [^43]: 43 Insee Analyses n°50, janvier 2020, Effets d’une variation de transferts socio-fiscaux sur le niveau de vie et les inégalités.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Chapitre IV
 
@@ -1964,7 +1844,6 @@ La deuxième interrogation est celle de l’efficacité du dispositif dans son e
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ## I - Les incitations monétaires à l’emploi sont désormais assurées dans la plupart des situations
 
@@ -1979,7 +1858,6 @@ Avec le RMI, le risque de trappe à inactivité tenait à la conjonction de deux
 [^44]: 44 De nombreuses études se sont intéressé aux effets désincitatifs du RMI. On peut citer notamment Piketty (1998), qui met en évidence une baisse de l’emploi pour les parents isolés avec un ou deux enfants ainsi que pour les femmes seules (Piketty Thomas, L’impact des incitations financières au travail sur les comportements, individuels : une estimation pour le cas français, 1998, Économie & prévision, n° 132-133, p. 1-35) ou Bargain et Doorley (2011) pour les jeunes hommes non diplômés, autour de l’âge de 25 ans (Bargain Olivier et Doorley Karina, Caught in the trap? The disincentive effect of social assistance, 2011, Journal of Public Economics, vol. 956, n° 9-10, p. 1096-1110).
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2003,7 +1881,6 @@ En Espagne, le cumul est possible avec le « revenu minimum vital » (462 € po
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Les effets de cette « activation » du minimum social sur les comportements des ménages ont donné lieu à plusieurs études, menées sous l’égide du comité national d’évaluation créé en même temps que le RSA. Limitées dans leur champ compte tenu de la difficulté de l’exercice46, elles ont exploité la rupture créée par la mise en place du dispositif pour mettre en lumière ses effets, de manière prudente mais globalement positive :
 
@@ -2022,7 +1899,6 @@ Dans son rapport final de 2011, le comité d’évaluation du RSA concluait au v
 [^46]: 46 Les études relatives à la question des incitations créées par le RSA se heurtent à une difficulté principale : le RSA étant une prestation universelle, il n’existe pas de population témoin à laquelle peuvent être comparés ses bénéficiaires. 47 Bargain Olivier et Vicard Augustin. Le RMI et son successeur le RSA découragent-ils certains jeunes de travailler ? Une analyse sur les jeunes autour de 25 ans. In: Économie et statistique, n°467-468, 2014. pp. 61-89. 48 Simonnet Véronique, Danzin Elisabeth. L'effet du RSA sur le taux de retour à l'emploi des allocataires. Une analyse en double différence selon le nombre et l'âge des enfants. In: Économie et statistique, n°467-468, 2014. pp. 91-116. 49 Briard Philippe, Sautory Olivia, Évaluation de l’impact du revenu de solidarité active (RSA) sur l’offre de travail, document d’études Dares n°171, mars 2012.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2040,7 +1916,6 @@ Le rôle clé du RSA dans cette évolution est confirmé par Bargain, Carcillo, 
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Concernant l’augmentation des durées de travail pour les personnes en emploi, Sicsic (2018)52 montre lui aussi que les taux de prélèvement ont fortement baissé pour les bas salaires entre 1998 et 2014. Selon l’auteur, cette diminution « s’explique surtout par la mise en place de mécanismes d’incitation à l’emploi, et en particulier de la PPE en 2001 et du RSA activité en 2009 ».
 
@@ -2057,7 +1932,6 @@ Note : À partir d’environ 1,15 smic, la courbe de revenu disponible passe sou
 [^52]: 52 Sicsic, Michaël (2018). Financial Incentives to Work in France between 1998 and 2014. Économie et Statistique / Economics and Statistics, 503-504, 13–35.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2079,7 +1953,6 @@ Pour qu’une reprise d’emploi apporte un gain monétaire à celui qui l’occ
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### Graphique n° 12 : revenu net en fonction du revenu brut pour un couple avec deux enfants (2001)
 
@@ -2094,7 +1967,6 @@ Source : Anne et L’Horty, 2002
 [^54]: 54 Anne Denis et L’Horty Yannick. Aides sociales locales, revenu de solidarité active (RSA) et gains du retour à l’emploi. In: Économie et statistique, n°429-430, 2009. Bas salaires et marché du travail. pp. 129-157.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2114,7 +1986,6 @@ Ces évolutions touchent individuellement chacune des villes étudiées, mais un
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### Graphique n° 13 : revenu disponible par type de ménage à Paris (2020)
 
@@ -2133,7 +2004,6 @@ La première est qu’il demeure des configurations de désincitation causées p
 - la bi-activité des couples peut être découragée. Avec deux enfants, si le premier conjoint travaille à temps plein au Smic, les taux de prélèvement sont très élevés pour la reprise d’un emploi à mi-temps par le second ;
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2155,7 +2025,6 @@ L’importance de la lisibilité sur les comportements est également soulignée
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Ces constats conduisent à recommander d’intensifier avec une priorité particulière les mesures et dispositifs destinés à informer par avance les bénéficiaires, avec la plus grande précision possible, des conséquences financières – presque toujours positives – de l’accès à l’emploi, même pour de faibles quotités de temps de travail. Les investigations menées dans les territoires dans le cadre de la présente évaluation montrent que les conseillers en charge de l’accompagnement des personnes sont rarement en capacité de les renseigner sur ce plan et que les simulateurs mis à disposition épousent rarement avec assez de précision la situation concrète des personnes pour garantir la prévisibilité des conséquences de l’activité.
 
@@ -2170,7 +2039,6 @@ Le graphique ci-dessous permet de retracer les principales situations observées
 [^58]: 58 Base ENIACRAMS de la Drees, appariée aux données « tous actifs » de l’Insee Cohorte de 25 061 individus nouveaux entrants au RSA, suivis sur 7 ans (durée maximale qui a pu être étudiée compte tenu des contraintes des données disponibles).
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2192,7 +2060,6 @@ Les emplois occupés par les bénéficiaires du RSA sont par ailleurs relativeme
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Au total, l’emploi reste une situation minoritaire parmi les bénéficiaires du RSA, qui dépassent rapidement les plafonds d’éligibilité à l’allocation quand ils y accèdent. Les situations de cumul entre RSA et emploi sont donc difficiles à interpréter et relèvent presque toujours de situations précaires. Elles peuvent être vues de façon positive comme un indicateur de proximité entre certains bénéficiaires du RSA et l’emploi. Mais elles peuvent aussi être le symptôme plus négatif de situations précaires qui perdurent (emploi de courte durée, faibles rémunérations) et justifient le maintien de la qualité d’allocataire.
 
@@ -2207,23 +2074,20 @@ Une étude complémentaire des trajectoires individuelles par analyse de séquen
 Tous les profils ne sont au demeurant pas concernés de la même manière par la rareté des sorties et la présence durable dans le dispositif. Le halo concerne plus particulièrement les femmes seules avec enfant (qui connaissent également un taux de sortie du RSA plus faible que la moyenne, à 19 %) et les habitants en zone rurale, mais assez peu les jeunes (le taux de sortie des moins de 25 ans atteint 28 %). Les individus de plus de 50 ans restent également durablement au RSA, avec un taux de sortie annuel de 15 % seulement.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
 105
 
-###### Tableau n° 18 : halo des personnes continûment au RSA
-
 <!-- tableau id=p105-t198 pages=105 -->
-Tableau n° 18 : halo des personnes continûment au RSA
+- **Titre** : Tableau n° 18 : halo des personnes continûment au RSA
 
 | Global | Femme seule avec enfant | Résidant en zone rurale | Faible niveau de diplôme | Étranger | Jeune de moins de 25 ans | Jeune entre 25 et 29 ans |
 | --- | --- | --- | --- | --- | --- | --- |
 | 41 % | 47 % | 45 % | 40 % | 40 % | 40 % | 37 % |
-<!-- /tableau -->
 
-Source : Juridictions financières d’après ENIACRAMS
+- **Source** : Juridictions financières d’après ENIACRAMS
+<!-- /tableau -->
 
 ##### 3 - Quatre personnes sorties sur dix sont sans emploi
 
@@ -2239,7 +2103,6 @@ Phénomène moins significatif, la sortie du RSA sans emploi est concomitante d�
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ##### 4 - Des sorties en emploi qui restent peu fréquentes
 
@@ -2256,7 +2119,6 @@ S’agissant plus généralement des motifs de sortie des listes de Pôle emploi
 [^61]: 61 Comme indiqué précédemment, il s’agit d’un indicateur approché de la situation d’emploi. 62 Si l’on ajoute à ces chiffres les personnes qui sont au RSA et ont un emploi (8 %), c’est donc 42 % de la cohorte initiale qui est en emploi au bout de 7 ans.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2266,35 +2128,30 @@ les autres demandeurs d’emploi. A contrario, les autres motifs de sortie repr�
 
 De façon plus précise, des régressions portant sur les différentes caractéristiques disponibles des demandeurs d’emploi montrent que toutes choses égales par ailleurs, le fait d’être bénéficiaire du RSA est corrélé négativement avec la probabilité de sortir en emploi (-16 points de pourcentage). Comme le montre le tableau ci-dessous, la qualité de bénéficiaire du RSA est le paramètre le plus important parmi ceux qui ont un rôle négatif significatif vis-à-vis de la sortie en emploi, équivalent à la situation de travailleur handicapé.
 
-###### Tableau n° 19 : caractéristiques favorisant les sorties en emploi
-
 <!-- tableau id=p107-t356 pages=107 -->
-Tableau n° 19 : caractéristiques favorisant les sorties en emploi
+- **Titre** : Tableau n° 19 : caractéristiques favorisant les sorties en emploi
 
 | Facteurs ayant un impact positif | Facteurs ayant un impact négatif |
 | --- | --- |
 | Habiter en métropole + 9 points Niveau de formation élevé + 7 à 11 points Niveau de qualification élevé + 4 points Ancienneté de 6 mois à 1 an + 5 à 6 points | Bénéficiaire du RSA - 16 points Travailleur handicap - 15 points Avoir 50 ans ou plus - 6 points |
-<!-- /tableau -->
 
-Source : Juridictions financières, d’après l’enquête auprès des sortants des listes de Pôle emploi
+- **Source** : Juridictions financières, d’après l’enquête auprès des sortants des listes de Pôle emploi
+<!-- /tableau -->
 
 Le fait d’être bénéficiaire du RSA n’est en revanche pas significativement corrélé avec le délai de sortie en emploi – le seul effet significatif mis en évidence concerne les délais d’entrée en formation qui, toutes choses égales par ailleurs, sont allongés de 2 mois.
 
-###### Tableau n° 20 : caractéristiques favorisant les sorties en emploi parmi les bénéficiaires du RSA
-
 <!-- tableau id=p107-t570 pages=107 -->
-Tableau n° 20 : caractéristiques favorisant les sorties en emploi parmi les bénéficiaires du RSA
+- **Titre** : Tableau n° 20 : caractéristiques favorisant les sorties en emploi parmi les bénéficiaires du RSA
 
 | Facteurs ayant un impact positif | Facteurs ayant un impact négatif |
 | --- | --- |
 | Habiter en métropole + 5 points Niveau de formation élevé + 5 à 10 points Ancienneté de 6 mois à 1 an + 5 points | Avoir plus de 50 ans - 7 points Travailleur handicapé - 6 points Femme - 2 points |
-<!-- /tableau -->
 
-Source : Juridictions financières, d’après l’enquête auprès des sortants des listes de Pôle emploi
+- **Source** : Juridictions financières, d’après l’enquête auprès des sortants des listes de Pôle emploi
+<!-- /tableau -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 #### B - Les bénéficiaires du RSA accèdent à des emplois plus courts et plus précaires
 
@@ -2311,7 +2168,6 @@ Source : Juridictions financières d’après ENIACRAMS et enquêtes « tous act
 Ce premier constat permet d’approfondir avec intérêt la typologie des sorties du RSA établie précédemment : sur dix sorties du RSA, il avait été constaté que six étaient en situation d’emploi et quatre sans emploi. On retrouve cette proportion d’anciens bénéficiaires sans emploi, estimée ici à 33 % de l’échantillon. Les sorties en emploi peuvent quant à elle être divisées en deux : un tiers est en emploi quasi continument, et les deux tiers de façon plus épisodique.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2333,7 +2189,6 @@ L’instabilité des emplois auxquels les bénéficiaires du RSA peuvent accéde
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Quand ils reprennent une activité professionnelle, les anciens bénéficiaires du RSA occupent en majorité des emplois temporaires. 59 % des anciens bénéficiaires du RSA ont ainsi été en CDD au moins une fois pendant les cinq années de suivi, 40 % en emploi temporaire, occasionnel ou à l’acte et 23 % en contrat aidé. Les CDI ont concerné, au total, moins de 30 % des types de contrats recensés.
 
@@ -2343,22 +2198,19 @@ La nature de ces contrats a des conséquences sur la durabilité de l’accès �
 
 Une régression sur les principales caractéristiques des sortants permet de confirmer que ce constat reste valable toutes choses égales par ailleurs avec les données disponibles : parmi les sortants en emploi, le fait d’être bénéficiaire du RSA est corrélé négativement avec la probabilité d’accès à un emploi durable. Cette situation distingue nettement les bénéficiaires du RSA des travailleurs handicapés, qui constituent le seul public sensible accédant moins fréquemment à l’emploi que les bénéficiaires du RSA.
 
-###### Tableau n° 21 : caractéristiques favorisant les sorties en emploi durable
-
 <!-- tableau id=p110-t544 pages=110 -->
-Tableau n° 21 : caractéristiques favorisant les sorties en emploi durable
+- **Titre** : Tableau n° 21 : caractéristiques favorisant les sorties en emploi durable
 
 |  | Facteurs ayant un impact positif |  | Facteurs ayant un impact négatif |
 | --- | --- | --- | --- |
 | Avoir entre 25 et 30 ans + 12 à 18 points Niveau de formation élevé + 3 à 13 points Femme + 9 points Travailleur handicapé + 6 points |  | Bénéficiaire du RSA - 7 points Habiter en métropole - 8 points Habiter en ZUS - 5 points |  |
-<!-- /tableau -->
 
-Source : Juridictions financières, d’après l’enquête auprès des sortants des listes de Pôle emploi
+- **Source** : Juridictions financières, d’après l’enquête auprès des sortants des listes de Pôle emploi
+<!-- /tableau -->
 
 [^63]: 63 Les bénéficiaires du RSA sont par ailleurs moins fréquemment employés par les entreprises privées (36 % des cas contre 43 % pour les non bénéficiaires du RSA), mais davantage par les entreprises d’intérim (16 % contre 14 %) et surtout par les associations (12 % contre 6 %). Il n’y a pas de différence marquée pour l’État, les collectivités publiques et les entreprises publiques (18 % des bénéficiaires du RSA comme des non bénéficiaires du RSA).
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2378,7 +2230,6 @@ Alors que l’accès à l’emploi était l’un des enjeux majeurs de la transf
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -2395,7 +2246,6 @@ Ce dernier constat est un fait majeur : pour ces personnes, le RSA n’est plus 
 Ces difficultés particulières ne sont pas étonnantes en elles-mêmes compte tenu de la situation dégradée du marché du travail et de ses mutations récentes. Le chômage se situe à des niveaux durablement élevés : le taux de chômage était encore de 8,4 %, en 2019 après quatre années consécutives de baisse. Le chômage de longue durée s’est développé alors que dans le même temps, une part croissante de la population active est confrontée à une instabilité plus grande dans l’emploi, avec de fréquents allers-retours au chômage.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 DANS QUELLE MESURE LE RSA FACILITE-T-IL L’ACCÈS À L’EMPLOI ?
 
@@ -2412,7 +2262,6 @@ Mais plus fondamentalement, l’enjeu principal réside désormais dans l’amé
 De fait, l’accompagnement des bénéficiaires du RSA étant non seulement social mais aussi professionnel, le retour à l’emploi examiné dans ce chapitre doit aussi être lu comme un des résultats de l’accompagnement actuellement proposé. Celui-ci pourrait-il faire mieux ? C’est avec ce point d’attention qu’il convient d’aborder la dernière question évaluative, traitée dans le chapitre suivant.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Chapitre V
 
@@ -2428,7 +2277,6 @@ Les développements du présent chapitre sont largement consacrés à la premiè
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’appréciation de l’efficacité de l’accompagnement est donc abordée avec cette limite, à laquelle s’ajoute celle de la disponibilité des données. L’efficacité finale, c’est-à-dire les effets de l’accompagnement sur l’insertion des personnes, ne pourra être évoquée qu’avec prudence. En revanche, le critère de la cohérence de l’accompagnement par rapport aux besoins des personnes, qui constitue une condition nécessaire à l’efficacité, pourra apporter un éclairage supplémentaire.
 
@@ -2441,7 +2289,6 @@ Une fois achevée la phase d’instruction de la demande de RSA et obtenue l’o
 L’objectif de cette orientation est triple : permettre d’engager l’accompagnement le plus rapidement possible pour l’ensemble des personnes concernées ; proposer la modalité d’accompagnement la plus adaptée à la situation de la personne ; viser prioritairement le retour à l’emploi, comme le précise clairement le code de l’action sociale et des familles. Les trois principaux critères pour apprécier la phase d’orientation sont donc le pourcentage de personnes effectivement orientées parmi celles qui doivent l’être, le délai d’orientation à partir de l’ouverture de droits au RSA, et la qualité de l’orientation proposée, dont dépend la réalité puis la réussite de l’accompagnement.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2459,7 +2306,6 @@ Dans tous les départements ayant adopté ce mode d’organisation, les délais 
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Deux départements sur les neuf de l’échantillon ont fait le choix d’un système appuyé sur une procédure par algorithme, afin de mieux maîtriser les délais.
 
@@ -2472,7 +2318,6 @@ En Gironde, un système mixte a été mis en place fin 2017. À partir des crit�
 Le pourcentage des personnes orientées tel que recensé par la Drees fait apparaître un niveau d’orientation encore insuffisant dans de nombreux départements. Alors que la cible est de 100 % de personnes orientées parmi celles soumises aux droits et devoirs, le taux d’orientation s’établit en 2019 à 82 % au niveau national. Il est de 48 % pour les personnes allocataires depuis moins de six mois, de 75 % pour les personnes allocataires depuis six mois à un an et il atteint seulement 88 % pour les allocataires au RSA depuis cinq ans ou plus, révélant un socle de personnes durablement non orientées.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2480,10 +2325,8 @@ L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
 Dans les départements étudiés dans le cadre de la présente évaluation, quatre affichent en outre un pourcentage d’orientés parmi les nouveaux allocataires de l’année inférieur ou égal à 51 %.
 
-###### Tableau n° 22 : part des personnes primo-orientées au 31/12 parmi celles soumises à droits et devoirs, en %
-
 <!-- tableau id=p119-t258 pages=119 -->
-Tableau n° 22 : part des personnes primo-orientées au 31/12 parmi celles soumises à droits et devoirs, en %
+- **Titre** : Tableau n° 22 : part des personnes primo-orientées au 31/12 parmi celles soumises à droits et devoirs, en %
 
 | Taux orientation | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -2496,9 +2339,9 @@ Tableau n° 22 : part des personnes primo-orientées au 31/12 parmi celles soumi
 | Seine-Saint-Denis (93) | 78 | 80 | 83 |
 | Martinique (972) | ND | ND | 25 |
 | La Réunion (974) | 57 | 53 | 51 |
-<!-- /tableau -->
 
-Source : Juridictions financières, d’après Drees, OARSA 2017-2019
+- **Source** : Juridictions financières, d’après Drees, OARSA 2017-2019
+<!-- /tableau -->
 
 Les délais d’orientation, sont également très éloignés de l’objectif fixé. Selon le CASF, l’orientation doit être réalisée dans les deux mois à partir de la notification au Département de l’ouverture des droits par la CAF ou la MSA. Or, les délais observés atteignent 95 jours au niveau national d’après la Drees, et dépassent les 110 jours dans plus de la moitié des départements étudiés. Ils atteignent 129 jours dans l’Aude et 150 en Martinique. Ces chiffres ne sont toutefois pas exactement comparables à l’objectif fixé par le CASF. La Drees se place en effet du point de vue du bénéficiaire : elle fait démarrer le délai d’orientation à la date de la demande de RSA, et non à la date de notification d’ouverture des droits par la CAF ou la MSA. Les chiffres sont donc majorés, puisqu’ils intègrent les délais de traitement des caisses. Ils diffèrent donc des délais mentionnés précédemment, qui ne portent que sur la procédure interne à chaque département.
 
@@ -2508,7 +2351,6 @@ Au-delà des facteurs déjà évoqués, au premier rang desquels l’importance 
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 La première est le rythme, en général mensuel, de transmission des flux d’informations en provenance de la CAF et de la MSA. Une transmission plus régulière des données permettrait d’assurer une prise en charge plus rapide puisqu’aujourd’hui, il peut s’écouler jusqu’à 31 jours entre l’ouverture de droit et sa notification au Département pour enclencher le processus d’orientation.
 
@@ -2524,20 +2366,17 @@ La qualité de l’orientation est une dimension plus difficile à apprécier qu
 
 Le processus d’orientation aboutit à ce que globalement, au niveau national, 47 % des bénéficiaires du RSA orientés sont accompagnés par Pôle emploi ou un autre organisme du service public de l’emploi. Les autres bénéficiaires sont orientés vers un accompagnement de type social, assuré soit par les départements (31 %), soit par leurs délégataires (22 %).
 
-###### Tableau n° 23 : répartition des bénéficiaires du RSA entre opérateurs d’accompagnement (2019)
-
 <!-- tableau id=p120-t614 pages=120 -->
-Tableau n° 23 : répartition des bénéficiaires du RSA entre opérateurs d’accompagnement (2019)
+- **Titre** : Tableau n° 23 : répartition des bénéficiaires du RSA entre opérateurs d’accompagnement (2019)
 
 | Pôle emploi | Organisme du service public de l’emploi autre que Pôle emploi | Conseil départemental ou territorial | Partenaires du conseil départemental : CAF, CCAS, etc. |
 | --- | --- | --- | --- |
 | 41 % | 6 % | 31 % | 22 % |
+
+- **Source** : Juridictions financières d’après Drees, OARSA 2019
 <!-- /tableau -->
 
-Source : Juridictions financières d’après Drees, OARSA 2019
-
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2553,7 +2392,6 @@ L’importance respective de l’accompagnement professionnel et de l’accompag
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ##### 2 - La question de l’adéquation avec les besoins des personnes
 
@@ -2568,7 +2406,6 @@ Comme l’illustre la carte ci-dessous, l’importance prise par Pôle emploi se
 Source : Drees, OARSA 2018
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2588,7 +2425,6 @@ La faiblesse des réorientations se vérifie au niveau territorial. En Seine-Sai
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Le faible nombre de réorientations constitue donc un dysfonctionnement qui cloisonne l’accompagnement et qui conduit au maintien de personnes dans des parcours d’accompagnement inadaptés.
 
@@ -2605,7 +2441,6 @@ L’étude des conditions dans lesquelles se déploie l’accompagnement social 
 [^64]: 64 L’article L. 262-29 du code est très précis sur ce point : « Lorsqu'il apparaît que des difficultés tenant notamment aux conditions de logement, à l'absence de logement ou à son état de santé font temporairement obstacle à son engagement dans une démarche de recherche d'emploi, vers les autorités ou organismes compétents en matière d'insertion sociale. »
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2631,12 +2466,9 @@ L’analyse du contenu même des contrats met en évidence un défaut de substan
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-###### Tableau n° 24 : caractéristiques d’un échantillon de contrats dans neuf départements
 
 <!-- tableau id=p126-t210 pages=126 -->
-Tableau n° 24 : caractéristiques d’un échantillon de contrats dans neuf départements
+- **Titre** : Tableau n° 24 : caractéristiques d’un échantillon de contrats dans neuf départements
 
 |  | Nbre de BRSA | Taux de contrats observés | Durée moyenne du contrat | Taux de contrats périmés | Nombre moyen d’actions par contrat | % de contrats avec 1 action |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2660,7 +2492,6 @@ Selon la Drees, en 2019, 76 % des CER ne contiennent pas d’action visant à in
 [^66]: 66 On pourra citer un contrat consulté d’une durée de six mois, signé en 2015 et jamais renouvelé alors que la personne était encore au RSA au 2019. Il portait comme action à mener, classée dans la catégorie « autre », le fait d’accoucher.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2680,7 +2511,6 @@ Le système de sanction étant par ailleurs – et logiquement – très graduel
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Aussi n’est-il pas surprenant que, d’après l’enquête par sondage diligentée dans le cadre de la présente évaluation, 12 % des bénéficiaires et 32 % des anciens bénéficiaires ayant signé un contrat le jugent inadapté à leurs besoins, tandis que 19 % des bénéficiaires et 41 % des anciens bénéficiaires estiment qu’il ne constitue pas véritablement un engagement.
 
@@ -2701,7 +2531,6 @@ La comparaison de ces chiffres est difficile, puisqu’ils sont issus de méthod
 Il faut également souligner que, selon les choix des départements, les travailleurs sociaux peuvent être spécialisés ou au contraire exercer des missions polyvalentes, auquel cas ils ne sont pas uniquement chargés de l’accompagnement des bénéficiaires du RSA. Ils peuvent notamment assurer des permanences d’accueil social et être mobilisés pour la protection de l’enfance.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2721,7 +2550,6 @@ Les rares études réalisées par les départements mettent également en lumiè
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 En Gironde, le Département a effectué l’analyse d’un échantillon de dossiers de bénéficiaires du RSA suivis par ses services en 2019, qui a montré qu’en moyenne, deux entretiens sont programmés dans l’année pour chaque bénéficiaire, avec un absentéisme aux rendez-vous de 30% en moyenne, conduisant à un nombre d’entretiens effectivement réalisé de 1,4. 44 % des bénéficiaires du RSA ont un rendez-vous par an, 35 % ont deux rendez-vous par an et 10,5 % aucun rendez-vous.
 
@@ -2734,7 +2562,6 @@ En outre, une proportion très significative des personnes orientées vers un se
 Cette faiblesse de l’accompagnement apparaît en décalage avec le constat du nombre important de bénéficiaires qui sont dans le dispositif depuis de longues années : selon la Drees, fin 2019, 36 % des bénéficiaires du RSA le sont depuis plus de cinq ans, et 15% depuis plus de dix ans. Pour
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2756,7 +2583,6 @@ Cette situation a pour conséquence une forme de rigidité des parcours. Selon l
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Certains effets pervers de l’organisation des acteurs peuvent contribuer à expliquer le manque de réorientations observées localement. En Seine-Saint-Denis, un certain nombre de conseillers d’insertion ont signalé leur dilemme face aux profils de bénéficiaires les plus proches de l’emploi et leur hésitation à les réorienter vers Pôle Emploi. En effet, une réorientation systématique conduirait mécaniquement à augmenter la proportion d’allocataires au profil plus difficile à ramener vers l’emploi. La prise en charge de ces publics est plus difficile, et demande à la fois plus d’énergie, un suivi plus attentif et davantage de temps. Or le financement des délégataires du Département intègre une dimension de performance, puisqu’une partie de l’enveloppe allouée dépend des résultats en matière de retour à l’emploi. La tentation existe donc de limiter les propositions de réorientation pour ce type de public et à l’inverse, de proposer plus systématiquement des réorientations vers le service social départemental pour les publics souffrant de freins périphériques à l’emploi. Ce problème souligne la difficulté de faire cohabiter trois parcours d’accompagnement, la frontière entre accompagnement professionnel et accompagnement socio-professionnel n’étant pas toujours évidente.
 
@@ -2767,7 +2593,6 @@ Pour contourner cette difficulté, les conseils départementaux ont eu paradoxal
 Dans tous les départements étudiés dans le cadre de la présente évaluation, l’insuffisance des outils a été constatée. Le suivi des parcours n’est en effet que peu documenté et informatisé, ce qui ne permet pas de rendre compte, ou très imparfaitement, de la réalité et de la substance de l’accompagnement. Aucun référentiel de l’accompagnement social ou socio-professionnel, qui permettrait de rapporter les démarches à un standard, n’a par ailleurs été identifié.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2785,7 +2610,6 @@ Le CASF prévoit que l’accompagnement professionnel des bénéficiaires du RSA
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Au sein de Pôle emploi, les bénéficiaires du RSA sont considérés comme tous les autres demandeurs d’emploi. L’accompagnement qui leur est proposé n’est pas propre à leur statut, mais personnalisé en fonction de leurs besoins individuels : distance à l’emploi, degré d’autonomie, projet professionnel, etc.
 
@@ -2802,7 +2626,6 @@ Concernant les délais, l’objectif fixé par la convention tripartite liant P�
 On peut également noter que même si le CASF n’encadre pas le délai de signature du PPAE avec Pôle emploi, le délai de 21 jours est inférieur aux limites prévues par le code dans deux autres cas : celui de l’accompagnement social, pour lequel le contrat d’insertion est conclu « sous un délai de deux mois après [l’orientation » (article L. 262-36), et celui de l’accompagnement professionnel quand le référent n’est pas Pôle emploi, la limite étant alors fixée à un mois (article L. 262-35).
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2824,28 +2647,23 @@ Afin de mieux différencier l’accompagnement en fonction des situations indivi
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-###### Tableau n° 25 : nombre moyen de demandeurs d’emploi suivis par conseiller de Pôle emploi (2019)
 
 <!-- tableau id=p136-t210 pages=136 -->
-Tableau n° 25 : nombre moyen de demandeurs d’emploi suivis par conseiller de Pôle emploi (2019)
+- **Titre** : Tableau n° 25 : nombre moyen de demandeurs d’emploi suivis par conseiller de Pôle emploi (2019)
 
 | Type d’accompagnement | Suivi | Guidé | Renforcé | Global | Tous |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de demandeurs d’emploi suivis par conseiller | 363 | 211 | 97 | 59 | 194 |
-<!-- /tableau -->
 
-Source : Pôle emploi
+- **Source** : Pôle emploi
+<!-- /tableau -->
 
 Pour les personnes au RSA, la qualité d’allocataire de minimum social est souvent le résultat d’une situation ou d’une histoire difficile, qui fait, entre autres conséquences, qu’ils n’ont que peu ou pas cotisé à l’assurance chômage ou que leurs droits sont épuisés. Les bénéficiaires du RSA présentent ainsi, en moyenne, des difficultés plus importantes que les autres demandeurs d’emploi et une plus grande distance à l’emploi.
 
 Malgré cela, les bénéficiaires du RSA sont pour la plupart affectés dans des types d’accompagnement de faible intensité : fin 2019, près de 70 % d’entre eux sont en « suivi » ou en « guidé ». Ils sont certes plus souvent en « renforcé » ou en « global » que les autres : 23 % des bénéficiaires du RSA sont en « renforcé » contre 15 % des demandeurs d’emploi en moyenne ; 4 % sont en « global » contre 1 % en moyenne. Mais la part de ces deux types d’accompagnement dit « intensifs » reste faible. Au sein de l’échantillon de départements étudiés, les bénéficiaires du RSA en « renforcé » et en « global » sont ainsi entre 23 % et 32 %, avec un cas particulier pour La Réunion, où ils ne sont que 8 %.
 
-###### Tableau n° 26 : répartition des bénéficiaires du RSA entre types d’accompagnement de Pôle emploi (2019)
-
 <!-- tableau id=p136-t507 pages=136 -->
-Tableau n° 26 : répartition des bénéficiaires du RSA entre types d’accompagnement de Pôle emploi (2019)
+- **Titre** : Tableau n° 26 : répartition des bénéficiaires du RSA entre types d’accompagnement de Pôle emploi (2019)
 
 |  | Suivi | Guidé | Renforcé | Global | Autres | Tous |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2860,7 +2678,6 @@ Précisions méthodologiques : France entière, DEFM A à E, décembre 2019 La c
 Ces résultats mettent en lumière la faible différenciation entre types d’accompagnement au profit des bénéficiaires du RSA. Ce constat est encore plus net quand sont observés les demandeurs d’emploi cumulant un ou deux critères de difficulté supplémentaires (au sens statistique) : l’ancienneté au chômage et un faible niveau de formation.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2882,7 +2699,6 @@ Le premier entretien avec le conseiller référent intervient en revanche dans d
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Si l’on ajoute à ces délais internes à Pôle emploi les 95 jours qui avaient été auparavant nécessaires, selon la Drees, à l’orientation des bénéficiaires vers l’opérateur, six mois en moyenne s’écoulent entre l’ouverture des droits au RSA et le premier entretien avec le conseiller référent.
 
@@ -2895,7 +2711,6 @@ Sans qu’il soit nécessaire de prétendre fixer une norme ou une référence, 
 [^68]: 68 En 2019, les entretiens physiques représentent 57 % des contacts en moyenne, les entretiens téléphoniques 22 % et les échanges de courriels 21 %.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2905,10 +2720,8 @@ Deuxième constat que font apparaître ces indicateurs de volume, les bénéfici
 
 Dans ce panorama d’ensemble, seul le « global » est nettement à part et témoigne d’une réelle densification de l’accompagnement. Les actions d’accompagnement y sont deux à trois fois plus nombreuses qu’en « renforcé ». Les bénéficiaires du RSA y bénéficient d’environ quinze contacts par an avec leur conseiller, soit plus d’un par mois. Les prestations réalisées ne se chiffrent cependant qu’à 1,5 en moyenne par an. De même, le nombre de mises en contacts annuel avec des employeurs est d’un peu plus de cinq, soit moins d’une tous les deux mois. Mais il ne faut pas oublier qu’à toutes ces actions s’ajoutent celles des services sociaux du département, non retracées ici, où le bénéficiaire du RSA est accompagné en parallèle.
 
-###### Tableau n° 27 : nombre annuel moyen d’actions d’accompagnement par demandeur d’emploi (2019)
-
 <!-- tableau id=p139-t415 pages=139 -->
-Tableau n° 27 : nombre annuel moyen d’actions d’accompagnement par demandeur d’emploi (2019)
+- **Titre** : Tableau n° 27 : nombre annuel moyen d’actions d’accompagnement par demandeur d’emploi (2019)
 
 |  |  | Suivi | Guidé | Renforcé | Global | Tous |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2924,13 +2737,12 @@ Tableau n° 27 : nombre annuel moyen d’actions d’accompagnement par demandeu
 |  | BRSA | 2,5 | 2,0 | 2,5 | 5,4 | 2,3 |
 | › Mises en contact | Tous DE | 2,5 | 2,3 | 2,6 | 5,5 | 2,5 |
 |  | Écart | 0 % | - 12 % | - 7 % | - 2 % | - 6 % |
-<!-- /tableau -->
 
-Source : Pôle emploi Précisions méthodologiques : Entretiens et contacts : ensemble des entretiens physiques, téléphoniques et par courriel. Prestations proposées et réalisées : toutes les prestations et formations : ateliers, mises en situation en milieu professionnel, entrées en formation, actions d’aide à la réalisation de projet, actions de recherche d'emploi, etc. Mises en contact : propositions d’offres d’emploi par un conseiller de Pôle emploi, promotions du profil du demandeur d’emploi auprès d’un employeur, mises en relation entre le demandeur d’emploi et un employeur par le conseiller.
+- **Source** : Pôle emploi Précisions méthodologiques : Entretiens et contacts : ensemble des entretiens physiques, téléphoniques et par courriel. Prestations proposées et réalisées : toutes les prestations et formations : ateliers, mises en situation en milieu professionnel, entrées en formation, actions d’aide à la réalisation de projet, actions de recherche d'emploi, etc. Mises en contact : propositions d’offres d’emploi par un conseiller de Pôle emploi, promotions du profil du demandeur d’emploi auprès d’un employeur, mises en relation entre le demandeur d’emploi et un employeur par le conseiller.
+<!-- /tableau -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Enfin, troisième élément important : au plan territorial, le nombre d’actions dont bénéficient les bénéficiaires du RSA est nettement plus faible dans les départements qui sont pourtant les plus pauvres de l’échantillon étudié – et qui sont donc a priori ceux dont la population a les besoins les plus importants. Dans l’Aude, en Seine-Saint-Denis ou en Martinique, les actions dispensées aux bénéficiaires du RSA sont de 30 % à 50 % moins nombreuses qu’en moyenne nationale. Cet écart défavorable atteint 50 % à 70 % à La Réunion (sauf pour les mises en contact), département le plus pauvre de l’échantillon et l’un des plus pauvres de France.
 
@@ -2947,7 +2759,6 @@ La dimension temporelle est cruciale pour caractériser l’accompagnement. Les 
 L’observation des types d’accompagnement des bénéficiaires du RSA en fonction de leur ancienneté chez Pôle emploi montre que le niveau d’accompagnement décroît progressivement à mesure que la durée au chômage augmente. En effet, 63 % des bénéficiaires du RSA inscrits chez
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -2967,7 +2778,6 @@ Ces « stocks » sont au demeurant renforcés par les défauts du système d’o
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ##### 2 - Ancienneté au chômage et contenu de l’accompagnement
 
@@ -2975,10 +2785,8 @@ Le problème de prise en charge des bénéficiaires du RSA quand ceux-ci entrent
 
 Une part non négligeable de bénéficiaires du RSA ne bénéficie en effet d’aucun acte d’accompagnement pendant des périodes longues. Le tableau ci-dessous décrit cette situation sur une période de six mois.
 
-###### Tableau n° 28 : bénéficiaires du RSA sans acte d’accompagnement dans les six derniers mois (2019)
-
 <!-- tableau id=p142-t416 pages=142 -->
-Tableau n° 28 : bénéficiaires du RSA sans acte d’accompagnement dans les six derniers mois (2019)
+- **Titre** : Tableau n° 28 : bénéficiaires du RSA sans acte d’accompagnement dans les six derniers mois (2019)
 
 |  | Suivi | Guidé | Renforcé | Global | Autres | Tous |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2986,14 +2794,13 @@ Tableau n° 28 : bénéficiaires du RSA sans acte d’accompagnement dans les si
 | › Sans prestation proposée | 83 % | 74 % | 61 % | 38 % | 94 % | 72 % |
 | › Sans prestation réalisée | 91 % | 85 % | 75 % | 53 % | 98 % | 83 % |
 | › Sans mise en contact | 74 % | 74 % | 62 % | 48 % | 70 % | 71 % |
-<!-- /tableau -->
 
-Lecture : 32 % des bénéficiaires du RSA inscrits en accompagnement « suivi » n’ont eu ni entretien ni contact avec leur conseiller référent dans les six derniers mois (observation entre septembre 2019 et février 2020). Source : Pôle emploi. Cohortes observées sur la période septembre 2019-février 2020
+- **Lecture** : 32 % des bénéficiaires du RSA inscrits en accompagnement « suivi » n’ont eu ni entretien ni contact avec leur conseiller référent dans les six derniers mois (observation entre septembre 2019 et février 2020). Source : Pôle emploi. Cohortes observées sur la période septembre 2019-février 2020
+<!-- /tableau -->
 
 Mais plus fondamentalement, ces proportions augmentent avec l’ancienneté au chômage, dans chaque type d’accompagnement. Ainsi, concernant les contacts avec les conseillers par exemple, elle passe de 14 % pour les bénéficiaires du RSA de moins de 6 mois de chômage en « suivi », à 51 % quand l’ancienneté au chômage dépasse trois ans. En « guidé », la proportion passe de 11 % à 49 %, en « renforcé » de 6 % à 29 % et en « global » de 1 % à 3 %. Le même phénomène s’observe pour les autres actes d’accompagnement : l’absence de proposition de prestation est de plus en plus fréquente avec l’ancienneté au chômage, de même que l’absence de prestation réalisée et de mise en contact.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -3009,7 +2816,6 @@ Les indicateurs présentés plus haut concernant les actions d’accompagnement 
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### Les effets de la conditionnalité du crédit universel britannique
 
@@ -3021,10 +2827,8 @@ Selon une étude de la Dares de 2016, « les premiers résultats d’évaluation
 
 Les résultats de l’accompagnement des bénéficiaires du RSA par Pôle emploi sont ici présentés à travers deux indicateurs : le taux d’accès à l’emploi et l’ancienneté au chômage.
 
-###### Tableau n° 29 : taux mensuels moyens d’accès à l'emploi, selon le type d'accompagnement (2019)
-
 <!-- tableau id=p144-t490 pages=144 -->
-Tableau n° 29 : taux mensuels moyens d’accès à l'emploi, selon le type d'accompagnement (2019)
+- **Titre** : Tableau n° 29 : taux mensuels moyens d’accès à l'emploi, selon le type d'accompagnement (2019)
 
 |  | Suivi | Guidé | Renforcé | Global | Tous |
 | --- | --- | --- | --- | --- | --- |
@@ -3038,16 +2842,13 @@ Précisions méthodologiques : numérateur : nombre de reprises d’emploi (quel
 [^70]: 70 Department for Work and Pensions, Universal Credit Extended Gateway Evaluation, 2015, p. 40. 71 Dares (Pauline Gonthier), Fusion des minima sociaux : les défis du Universal Credit britannique, 2016.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
 145
 
-###### Tableau n° 30 : ancienneté au chômage des personnes accompagnées par Pôle emploi (fin 2019)
-
 <!-- tableau id=p145-t210 pages=145 -->
-Tableau n° 30 : ancienneté au chômage des personnes accompagnées par Pôle emploi (fin 2019)
+- **Titre** : Tableau n° 30 : ancienneté au chômage des personnes accompagnées par Pôle emploi (fin 2019)
 
 |  |  | Suivi | Guidé | Renforcé | Global | Autres | Tous |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3071,7 +2872,6 @@ Deuxième constat : la situation des bénéficiaires du RSA est en moyenne moins
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Enfin, troisième constat : il existe, pour les bénéficiaires du RSA, un phénomène d’inversion des résultats entre types d’accompagnement qui n’est pas observé pour les autres demandeurs d’emploi. L’accès à l’emploi est meilleur en « global », qu’en « renforcé », lui-même meilleur qu’en « guidé », même si ces écarts restent très faibles (et s’annulent en 2020).
 
@@ -3088,7 +2888,6 @@ L’orientation, première étape de la prise en charge des bénéficiaires dont
 [^73]: 73 Pôle emploi, L’accompagnement global des demandeurs d’emploi, une réponse adaptée aux besoins d’un public fragilisé, Éclairages et synthèses, novembre 2018
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 L’ACCOMPAGNEMENT EST-IL RÉEL ET EFFICACE ?
 
@@ -3103,7 +2902,6 @@ Conséquence des lacunes importantes des outils de suivi, les effets de l’acco
 De l’avis des bénéficiaires, l’accompagnement doit être amélioré : 35 % d’entre eux attendent un meilleur suivi (contre seulement 12 % une augmentation du montant de l’allocation RSA). Si la disponibilité et la compréhension du référent d’accompagnement sont largement soulignées, sa capacité d’intervention est jugée plus faible. Le niveau de satisfaction le plus faible concerne le contenu en actions de l’accompagnement.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Conclusion générale
 
@@ -3119,7 +2917,6 @@ L’éclatement de l’information est la première difficulté. Compte tenu de 
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Des lacunes importantes et des problèmes de fiabilité sont également à déplorer. Dans les neuf départements étudiés, les juridictions financières ont constaté que des informations de base relatives à l’accompagnement étaient souvent absentes : occurrence des rendez-vous de suivi et assiduité, actions prescrites et réalisées, niveau de qualification des personnes, etc.
 
@@ -3140,7 +2937,6 @@ Dans quelle mesure le RSA permet-il de sortir de la pauvreté ?
 Le RSA ne permet pas aux ménages de franchir le seuil de pauvreté fixé à 60 % du revenu médian, puisque son montant garanti est inférieur. Ce dispositif n’a pas été conçu en ce sens. Dans sa logique, seules les personnes exerçant une activité, même à temps incomplet, disposent avec le RSA et leurs revenus personnels de ressources supérieures à ce seuil. Il faut également noter que 51 % des allocataires sont pauvres en condition de vie. En revanche, le RSA permet de réduire nettement l’intensité de la grande pauvreté et de protéger efficacement contre la très grande pauvreté.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 CONCLUSION GÉNÉRALE
 
@@ -3164,7 +2960,6 @@ Ce n’est pas la conclusion à laquelle arrivent les juridictions financières.
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Conforter les départements dans leurs responsabilités et réformer
 
@@ -3183,7 +2978,6 @@ Il s’agit d’abord d’aller jusqu’au bout de ce que permettent les outils 
 Mais après de nombreuses années de difficultés et de tentatives mitigées d’amélioration, une étape supplémentaire doit être franchie, en expérimentant l’automatisation de la notification de l’éligibilité probable à l’allocation pour susciter la démarche de demande. Il s’agit de mesurer l’impact d’une telle réforme sur le non-recours et la qualité de service, et d’identifier les conditions préalables d’une éventuelle généralisation. La simplification et l’harmonisation des ressources prises en compte pour le RSA avec celles des autres prestations sociales constitue à cet égard une urgence signalée tant elle constitue le préalable nécessaire à de véritables progrès en matière d’accès aux droits et de prévisibilité pour les allocataires.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 CONCLUSION GÉNÉRALE
 
@@ -3203,14 +2997,12 @@ Des mesures complémentaires doivent également être prises afin que ces évolu
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Dans un contexte de chômage persistant et alors que les difficultés économiques consécutives à la crise de la covid 19 confrontent un grand nombre de personnes au risque de la précarité, il est impératif que le RSA remplisse pleinement ses objectifs et qu’il soit plus efficace dans la lutte contre la pauvreté, l’accès à l’emploi et l’insertion sociale.
 
 Si en particulier les acteurs échouent à diminuer le non-recours et à donner leur pleine application aux droits et devoirs des allocataires, l’ambition et la promesse du RSA risquent de finalement rester lettre morte. Le dispositif évoluera alors pour un nombre croissant de personnes vers une simple allocation de survie, temporaire pour les uns, définitive pour d’autres, comme l’était le RMI. Cet échec se ferait au détriment de tous.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Liste des abréviations
 
@@ -3218,17 +3010,13 @@ AAH ............. Allocation aux adultes handicapés ASPA ........... Allocation
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ENIACRAMS .. Échantillon national interrégimes d’allocataires de compléments de revenus d’activité et de minima sociaux ETP .............. Équivalent temps plein annuel FEDER  ........ Fonds européen de développement régional FMDI  ........... Fonds de mobilisation départementale pour l'insertion FSD .............. Fonds de solidarité départementale FSE ............... Fonds social européen FSL ............... Fonds de solidarité logement HCIEEE ....... Haut-commissariat à l'inclusion dans l'emploi et à l'engagement des entreprises IAE  .............. Insertion professionnelle par l’activité INSEE .......... Institut national de la statistique et des études économiques OARSA ........ Orientation et accompagnement des bénéficiaires du RSA PEC .............. Parcours emploi compétences PDI ............... Programme départemental d’insertion PPAE ............ Projet personnalisé d’accès à l’emploi QPV .............. Quartiers prioritaires de la politique de la ville RMI .............. Revenu minimum d’insertion RSA .............. Revenu de solidarité active RUA  ............ Revenu universel d’activité SPIE ............. Service public de l’insertion et de l’emploi TICPE .......... Taxe intérieure de consommation sur les produits énergétiques TIPP ............. Taxe intérieure sur les produits pétroliers
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-# Annexes
 
 <!-- tableau id=p157-t268 pages=157 -->
-Annexes
+- **Titre** : Annexes
 
 | Annexe n° 1 : | récapitulatif des acteurs du RSA .........................................158 |
 | --- | --- |
@@ -3240,12 +3028,9 @@ Annexes
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-### Annexe n° 1 : récapitulatif des acteurs du RSA
 
 <!-- tableau id=p158-t200 pages=158 -->
-Annexe n° 1 : récapitulatif des acteurs du RSA
+- **Titre** : Annexe n° 1 : récapitulatif des acteurs du RSA
 
 | Entité | Responsa-bilités | Stratégie | Leviers | Coordination | Mesure du résultat | Chantiers | Obs. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3258,12 +3043,11 @@ Annexe n° 1 : récapitulatif des acteurs du RSA
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ANNEXES
 
 <!-- tableau id=p159-t176 pages=159-160 -->
-159
+- **Titre** : 159
 
 | Entité | Responsa-bilités | Stratégie | Leviers | Coordination | Mesure du résultat | Chantiers | Obs. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3286,24 +3070,19 @@ ANNEXES
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 [^74]: 74 Haut-commissaire à l'inclusion dans l'emploi et à l'engagement des entreprises.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ANNEXES
 
 161
 
-### Annexe n° 2 : estimation de la dépense associée au RSA (hors dépenses de gestion et en M€)
-
 <!-- tableau id=p161-t216 pages=161 -->
-Annexe n° 2 : estimation de la dépense associée au RSA (hors dépenses de gestion et en M€)
+- **Titre** : Annexe n° 2 : estimation de la dépense associée au RSA (hors dépenses de gestion et en M€)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3323,12 +3102,9 @@ Annexe n° 2 : estimation de la dépense associée au RSA (hors dépenses de ges
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-### Annexe n° 3 : le parcours du bénéficiaire
 
 <!-- tableau id=p162-t208 pages=162 -->
-Annexe n° 3 : le parcours du bénéficiaire
+- **Titre** : Annexe n° 3 : le parcours du bénéficiaire
 
 | Phase | Rôle du bénéficiaire | Interlocuteurs | Observations |
 | --- | --- | --- | --- |
@@ -3358,12 +3134,11 @@ Annexe n° 3 : le parcours du bénéficiaire
 | ›› |  |  | Département « chef de file » |
 | ››› | Signature d’un contrat d’engagement réciproque (CER) |  |  |
 | ››› | Dont accompagnement socio-professionnel : Obligation de suivi de l’accompagnement Signature d’un contrat d’engagement réciproque (CER) | Services départementaux ou délégations éventuelles | Référent unique Département « chef de file » |
+
+- **Source** : Juridictions financières
 <!-- /tableau -->
 
-Source : Juridictions financières
-
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ANNEXES
 
@@ -3371,10 +3146,8 @@ ANNEXES
 
 ### Annexe n° 4 : éléments de comparaison au sein de l’Union Européenne
 
-###### Tableau n° 31 : classification du pilotage et du financement des dispositifs de revenu minimum dans les pays membres de l’UE (2020)
-
 <!-- tableau id=p163-t259 pages=163 -->
-Tableau n° 31 : classification du pilotage et du financement des dispositifs de revenu minimum dans les pays membres de l’UE (2020)
+- **Titre** : Tableau n° 31 : classification du pilotage et du financement des dispositifs de revenu minimum dans les pays membres de l’UE (2020)
 
 |  | Niveau du financement | Niveau du financement | Niveau du financement | Total pilotage |
 | --- | --- | --- | --- | --- |
@@ -3388,14 +3161,12 @@ Tableau n° 31 : classification du pilotage et du financement des dispositifs de
 | ››› Mixte |  |  |  |  |
 | ››› | 47,84 % de la population UE / 16 pays membres | 2,38 % de la population / 2 pays | 49,79 % de la population UE / 10 pays membres |  |
 | ››› Total financement |  |  |  |  |
+
+- **Source** : Juridictions financières d’après données MISSOC (fiches pays et tableaux comparatifs) et statistiques INED (populations)
 <!-- /tableau -->
 
-Source : Juridictions financières d’après données MISSOC (fiches pays et tableaux comparatifs) et statistiques INED (populations)
-
-###### Tableau n° 32 : classifications des pays selon l’interlocuteur premier des allocataires
-
 <!-- tableau id=p163-t512 pages=163 -->
-Tableau n° 32 : classifications des pays selon l’interlocuteur premier des allocataires
+- **Titre** : Tableau n° 32 : classifications des pays selon l’interlocuteur premier des allocataires
 
 | Interlocuteur premier | Pays | % de la population de l’UE ( à 28) | Taux de risque de pauvreté (AROPE) pondéré |
 | --- | --- | --- | --- |
@@ -3405,13 +3176,12 @@ Tableau n° 32 : classifications des pays selon l’interlocuteur premier des al
 | ›› Administration liée à l’emploi | Irlande, Rép. Tchèque, Royaume-Uni | 16,06 % | 21,58 % |
 | ›› Service social national | Belgique, Bulgarie, Pologne, Slovénie | 11,38 % | 20,05 % |
 | ›› Autres | Italie, Luxembourg, Slovaquie (mixte travail et social) | 12,89 % | 24,80 % |
-<!-- /tableau -->
 
-Source : Juridictions financières d’après données MISSOC (fiches pays et tableaux comparatifs) et statistiques INED (populations). Les pays en italique sont ceux ayant un pilotage central du dispositif
+- **Source** : Juridictions financières d’après données MISSOC (fiches pays et tableaux comparatifs) et statistiques INED (populations). Les pays en italique sont ceux ayant un pilotage central du dispositif
+<!-- /tableau -->
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ### Annexe n° 5 : composition du comité d’accompagnement
 
@@ -3450,12 +3220,10 @@ Eiffel et directeur de TEPP-CNRS ;
 - Monsieur Patrick AUBERT, sous-directeur de l'observation de la solidarité à la direction de la recherche, des études, de l’évaluation et des statistiques (Drees) du ministère des solidarités et de la santé
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 # Réponses des administrations et organismes concernés
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ### Sommaire
 
@@ -3480,12 +3248,9 @@ Eiffel et directeur de TEPP-CNRS ;
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
-
-### Destinataires n’ayant pas d’observation
 
 <!-- tableau id=p168-t204 pages=168 -->
-Destinataires n’ayant pas d’observation
+- **Titre** : Destinataires n’ayant pas d’observation
 
 |  |
 | --- |
@@ -3515,7 +3280,6 @@ Destinataires n’ayant pas d’observation
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -3533,7 +3297,6 @@ La Cour souligne les difficultés rencontrées par les usagers pour s’assurer 
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 La Cour recommande d’accélérer l’automatisation de la déclaration trimestrielle, et d’engager une expérimentation d’automatisation de l’information d’éligibilité probable à l’allocation. À cet égard, le Gouvernement a entrepris une réforme d’ampleur sur la modernisation de la délivrance de la prime d’activité et du RSA. Cette réforme vise précisément à simplifier, accélérer et sécuriser le versement de l’allocation par l’automatisation de la collecte des données relatives aux ressources des allocataires, en s’appuyant sur le dispositif de ressources mensuelles (DRM). Ce projet doit permettre, à moyen terme, d’acquérir automatiquement des données récentes, contemporaines lorsque cela est possible, sur la situation des allocataires, afin de calculer plus précisément et plus justement les montants des prestations à verser, tout en limitant le montant des indus résultant d’erreurs déclaratives. J’attire néanmoins votre attention sur le fait que, au vu du fonctionnement actuel du RSA, et notamment en raison de la complexité de sa base ressources et de sa familialisation, l’automatisation de la proposition d’ouverture des droits n’est pas envisageable à court terme. Sa mise en œuvre nécessitera des travaux d’expertise technique importants et ne pourra être envisagée qu’après la mise en œuvre de l’automatisation de la collecte des ressources via le DRM.
 
@@ -3542,7 +3305,6 @@ La Cour recommande d’accélérer l’automatisation de la déclaration trimest
 En matière d’accompagnement, je rejoins les constats faits par la Cour, notamment en ce qui concerne les délais d’orientation, les contrats d’engagement insuffisamment systématiques et trop lacunaires, ou encore les offres d’accompagnement inégales. C’est d’ailleurs pour répondre à ces enjeux que les actions sont entreprises dans le cadre de la stratégie pauvreté (accélération des délais d’orientation et renforcement de l’accompagnement, garantie d’activité), et que le service public de l’insertion et de l’emploi (SPIE) est mis en œuvre.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3558,7 +3320,6 @@ La Cour souligne par ailleurs l’importance des difficultés rencontrées par l
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 La Cour relève spécifiquement l’engagement de Pôle emploi au service des bénéficiaires du RSA. De fait, la structuration de l’offre de services de l’opérateur permet une contractualisation et un démarrage plus rapide de l’accompagnement. Elle reconnaît également l’impact positif de l’accompagnement global sur les trajectoires de retours à l’emploi, impact positif qui motive les efforts de l’État pour soutenir Pôle emploi et les conseils départementaux dans la montée en charge de ce dispositif dans les prochaines années et permettre la mobilisation des fonds REACT UE à cette fin.
 
@@ -3567,7 +3328,6 @@ Mis à part les effets positifs de l’accompagnement global, la Cour conclut en
 Ceci a pu être confirmé par l’expérimentation en cours réalisée à travers data.insertion (mentionnée supra) avec Pôle emploi et dix conseils départementaux volontaires à partir des données d’accompagnement de cet opérateur afin de repérer les personnes en rupture potentielle de parcours et de décider de manière conjointe d’une éventuelle action de remobilisation.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3589,7 +3349,6 @@ Par ailleurs, le plan d’action prévoit que pour les demandeurs d’emploi de 
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Cette mobilisation va dans le sens de la recommandation de la Cour des comptes en faveur d’une inscription systématique dans un parcours de formation ou d’emploi au plus tard deux ans après l’entrée dans le dispositif, en mobilisant au besoin toutes les formes d’emplois aidés, tout en tenant compte de la situation individuelle de chaque bénéficiaire du RSA.
 
@@ -3602,7 +3361,6 @@ Lorsque les difficultés sociales rencontrées par les allocataires du RSA sont 
 Je suis entièrement d’accord avec la Cour pour réaffirmer le rôle et l’importance du contrat d’engagements réciproques. Il apparaît effectivement nécessaire de passer d’une logique de formalité administrative à un principe d’effectivité du contrat d’engagements réciproques (CER) afin de rendre effectif le « droit à l’accompagnement ».
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3622,7 +3380,6 @@ Cette proposition de réforme se place en contradiction avec les règles du droi
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 i) La compensation des transferts de compétence obéit à des règles juridiques précises que l’État a toujours respectées et qui ont désormais valeur constitutionnelle
 
@@ -3637,7 +3394,6 @@ Le Gouvernement ne souhaite pas remettre en cause cette approche, protectrice de
 D’une part, juridiquement, le Conseil Constitutionnel, dans sa décision n°2011-142/145 QPC du 30 juin 2011, a estimé que l’évolution plus dynamique des charges de RMI et de RMA par rapport aux montants de compensation transférés par la loi du 18 décembre 2003 ne constituait pas un changement de circonstance justifiant un réexamen du dispositif de compensation. Il a en effet considéré que la compensation versée restait conforme au principe du coût historique fixé à l’article 72-2 de la Constitution, qu’il était constant que le mécanisme de garantie de non baisse de la fraction avait bien fonctionné et que la hausse de dépenses n’était pas telle qu’elle méconnaissait le principe de libre-administration des collectivités territoriales.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3661,7 +3417,6 @@ Cette fraction est complétée depuis 2006 par le versement aux départements du
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Par ailleurs, la réforme des revalorisations exceptionnelles du RSA entreprise dans le cadre du Pacte de confiance et de responsabilité a été entièrement compensée par la mise en place de compensations dynamiques : le dispositif de compensation péréquée (DCP), qui a significativement progressé depuis 2014 à raison de 190 millions d’euros pour atteindre un montant de 1,03 Md€ en 2021, la possibilité accordée aux conseils départementaux de relever le taux plafonds des droits de mutation à titre onéreux de 3,8% à 4,5% et la création du fonds de solidarité en faveur des départements (FSD), devenu depuis 2020 la 3ème enveloppe du fonds national de péréquation des DMTO.  La croissance du produit des DMTO, constatée depuis plusieurs années, et qui devrait atteindre un niveau record en 2021, traduit la dynamique de ces ressources de compensation. L’article 196 de la loi de finances pour 2020 a par ailleurs confirmé le caractère compensatoire de ces ressources.
 
@@ -3676,7 +3431,6 @@ Considérant les difficultés persistantes de certains départements, le Gouvern
 À l’issue de cette expérimentation, les conséquences financières et sociales qui pourront en être tirées viendront alimenter la réflexion sur les éventuelles adaptations à apporter à la gestion et au financement du dispositif d’aide.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3704,7 +3458,6 @@ Dans la continuité de mon courrier du 13 septembre 2021, je souhaite cependant 
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Les réserves formulées par la Cour à l’encontre de l’offre de services de Pôle emploi à l’attention des BRSA méritent d’être nuancées
 
@@ -3719,7 +3472,6 @@ La Cour, en se basant sur le nombre de contacts et de prestations en moyenne par
 La Cour formule un constat sur la faible différenciation entre les types d’accompagnement proposés aux BRSA que je ne partage pas. En effet, si 27 % des BRSA bénéficient d’une orientation vers une modalité d’accompagnement intensive, « renforcé » ou « global », cela représente en réalité une part plus importante de 11 points par rapport à celle de l’ensemble des demandeurs d’emploi qui sont en moyenne 16% à être orientés vers ces modalités.  Il s’agit, à mon sens, d’une différenciation notable. Ce constat est encore plus marqué pour les BRSA faiblement qualifiés, qui sont 30 % à bénéficier d’un accompagnement intensif, soit presque deux fois plus que l’ensemble des demandeurs d’emploi.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3743,7 +3495,6 @@ Contrairement à l’affirmation de la Cour, la répartition des conseillers Pô
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 \3. S’agissant du suivi des droits et de devoirs dans le cadre du Projet Personnalisé d’Accès à l’Emploi (PPAE)
 
@@ -3756,7 +3507,6 @@ Selon la Cour, le taux de retour à l’emploi et l’ancienneté au chômage d�
 [^75]: 75 Ipsos : « Enquête locale Demandeurs d’emploi « suivi » - 2020. Il s’agit du dispositif des enquêtes locales de Pôle emploi, menées avec Ipsos qui permet le calcul des indicateurs de satisfaction de la convention tripartite. Ce sont ainsi plus de 200 000 demandeurs d’emploi qui répondent chaque année à ces enquêtes de satisfaction (moyenne 2017-2019).
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3772,7 +3522,6 @@ La Cour recommande par ailleurs de « tirer parti d’une plus grande différenc
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Concernant le rappel de la Cour sur la nécessité de « réexaminer le diagnostic et l’orientation des personnes entre organismes d’accompagnement à chaque échéance de contrat (CER et PPAE), afin de mieux répondre aux besoins » (recommandation 7), je ne peux que la partager. En effet, concernant le processus d’orientation des BRSA vers Pôle emploi (auquel nous ne sommes pas toujours associés), source de difficultés et dysfonctionnements dans certains territoires, la mise en place progressive du Service Public de l’Insertion et de l’Emploi (SPIE) permet de créer les conditions d’un partenariat rapproché avec les Conseils départementaux, et plus globalement avec l’ensemble des acteurs de l’insertion et d’y répondre. De nombreuses initiatives locales sont développées dans ce cadre pour proposer des critères d’orientation et des modalités de diagnostic et un pilotage des parcours d’insertion plus partagé (la refonte de l’algorithme d’orientation des BRSA avec le Conseil Départemental de Seine-Saint-Denis ; le renforcement des échanges d’informations avec la Collectivité Européenne d’Alsace ; les travaux en cours avec la Collectivité Territoriale de la Martinique sur les circuits d’orientation et de réorientation dans l’objectif d’optimisation des délais et réflexion sur le modèle d’orientation à la Réunion dans le cadre de l’expérimentation sur le SPIE ; la mise en place de l’orientation par un algorithme confiée à la CAF à la Réunion).
 
@@ -3785,12 +3534,11 @@ Enfin, la Cour préconise de procéder à « une inscription systématique dans 
 Par ailleurs, Pôle emploi proposera, à partir de février 2022, un nouveau service « Parcours Emploi Santé », destiné aux demandeurs d’emploi qui expriment des difficultés de santé faisant obstacle à leur retour à l’emploi. Cette nouvelle prestation sera proposée prioritairement aux demandeurs d’emploi de longue durée, parmi lesquels certains sont BRSA.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
 <!-- tableau id=p185-t154 pages=185 -->
-185
+- **Titre** : 185
 
 |  |
 | --- |
@@ -3813,7 +3561,6 @@ Enfin, je souhaite porter à la connaissance de la Cour le « Revenu jeunes acti
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### RÉPONSE DU PRÉSIDENT DU CONSEIL DÉPARTEMENTAL DE L’ALLIER
 
@@ -3836,7 +3583,6 @@ Par ailleurs, la recentralisation du R.S.A., même si le projet de loi « 3DS »
 Il serait en effet un non-sens de recentraliser la dépense du Revenu de solidarité active alors que la collectivité départementale garderait la politique d'insertion.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3860,7 +3606,6 @@ Dans les éléments de contexte mis en avant dans le rapport, la Cour énonce le
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 - La loi confie par ailleurs la mise en œuvre du RSA aux départements.
 
@@ -3873,7 +3618,6 @@ La première conclusion qu’en tire le Département, c’est que cette loi, qui
 Le second point sur lequel une lecture autre s’impose, est la question de l’accompagnement des personnes. Nul ne contestera la faiblesse des indicateurs relatif à l’activité des référents RSA. Sur ce sujet, les départements ont en effet, des marges d’évolution à opérer. Celles-ci sont de deux ordres : améliorer les saisies dans les systèmes d’information et disposer d’outils de pilotage permettant un suivi régulier des indicateurs.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3895,7 +3639,6 @@ Réinterroger le dispositif est en effet aujourd’hui une nécessité. Le RSA e
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Le renforcement de l’accompagnement en amont pour éviter une bascule dans le RSA des demandeurs d’emploi, des jeunes suivis en mission locale, des personnes créant leur activité ainsi que des personnes porteuses de handicap doit aussi constituer un axe d’amélioration.
 
@@ -3912,7 +3655,6 @@ Pour l'essentiel, j'approuve vos principales orientations et recommandations qui
 En outre, s'agissant plus particulièrement de La Réunion, je me félicite que votre rapport acte la responsabilité principale, sinon exclusive, de la baisse des contrats aidés et des revalorisations successives de l'allocation, décidées par l'État, dans l'augmentation du nombre des bénéficiaires et de la dépense de RSA ces dix dernières années.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3936,7 +3678,6 @@ Il serait vain et même contreproductif d'orienter les bénéficiaires du RSA ve
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Reste que pour les bénéficiaires du RSA les plus éloignés de l'emploi, il est essentiel de renforcer l'accompagnement, notamment dans le cadre d'une approche globale prenant en compte tous les freins à la reprise d'une activité, de même que tous les leviers susceptibles d'être activés. C'est bien la voie sur laquelle nous sommes engagés.
 
@@ -3957,7 +3698,6 @@ Ces différents documents ont retenu toute mon attention et, d’une manière g�
 Etat qui définit le cadre réglementaire, des Caisses d’Allocations Familiales et Mutualité Sociale Agricole qui instruisent et des acteurs de droit commun comme Pôle Emploi qui interviennent dans l’accompagnement. Ce constat de dispersion et d’éclatement des rôles conduit à des difficultés de coordination et entraîne des dysfonctionnements notamment au regard du suivi des parcours des bénéficiaires du RSA,
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3977,7 +3717,6 @@ C’est également avec une ambition au service de la qualité que le déploieme
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Dans ce cadre, face au constat de chronicisation d’une partie du public, le Département, en étroite collaboration avec la Caisse d’Allocations Familiales et Pôle Emploi, mène une recherche action sur les échecs de parcours, de manière à en comprendre les raisons et aboutir à une adaptation de l’offre d’insertion, en se basant notamment sur un mode d’accompagner autrement par des méthodes novatrices faisant naître ou renaître la confiance en soi tout en s’attachant à lever progressivement les freins à l’insertion par un panel de réponses renouvelées. Les réflexions en cours conduisent également à modéliser les étapes clefs du parcours pour définir l’offre de service disponible et mobilisable des différents acteurs, de manière à permettre au bénéficiaire de progresser dans son parcours.
 
@@ -3986,7 +3725,6 @@ La question des systèmes d’information est un enjeu décisif. Les Départemen
 Enfin, la problématique de la compensation de l’allocation RSA demeure pénalisante pour l’équilibre des finances de l’institution départementale.  La recentralisation du RSA nous entraînerait dans une dérive comme vous l’indiquez, d’une organisation qui ne maîtrise plus aucun levier de la dépense. Seule une réelle prise en charge de l’allocation permettra au Département d’assurer pleinement sa légitimité, en renforçant son investissement dans l’accompagnement et l’insertion de manière à poursuivre ses engagements en faveur de l’accès à l’emploi des bénéficiaires du RSA.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -4002,7 +3740,6 @@ Plus généralement, la Cour semble manifestement faire prévaloir l'objectif «
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Je tiens également à attirer l'attention de la Cour sur un aspect essentiel du parcours d'un allocataire du RSA sur lequel l'analyse me semble lacunaire : le délai d'obtention du RSA. En effet, du fait du calcul de cette allocation sur les revenus cumulés des trois derniers mois, il s'écoule parfois un délai important entre la perte de ressources et l'ouverture des droits. Ce délai est une source d'inefficacité directe en matière de lutte contre la pauvreté comme en matière de retour à l'emploi, tant il est difficile de se lancer dans une recherche active d'emploi sans avoir l'assurance de pouvoir subvenir à ses besoins vitaux. Si les délais entre l'ouverture des droits et la mise en œuvre d'un réel accompagnement dans le retour à l'emploi sont essentiels, ils ne sauraient résumer la nécessaire analyse sur l'efficacité administrative du dispositif d'accompagnement, qui commence dès la naissance du besoin chez les usagers.
 
@@ -4011,7 +3748,6 @@ La Cour consacre, en deuxième lieu un cahier territorial à la Seine-Saint-Deni
 Face à ces réalités humaines, la Cour souligne le paradoxe suivant : « des moyens significatifs et en hausse constante » sont mis en œuvre par le Département (553 ME en 2020 pour la seule allocation) alors que les moyens consacrés collectivement à l'accompagnement des allocataires du RSA restent insuffisamment à la hauteur des besoins rencontrés. En cause, « les défaillances du dispositif de financement mis en place par l'État ». Les conclusions de la Cour concernant la non compensation par l'État du reste à charge au titre du RSA rejoignent ainsi mon intime conviction : faire reposer une dépense de solidarité nationale sur le contribuable local est un manquement majeur au principe d'égalité républicaine. C'est cette conviction qui m'a conduit, comme vous le mentionnez, à porter la candidature du département à la recentralisation du financement du RSA. L'accord trouvé avec l'État en septembre 2021 ne permet pas de revenir sur le 1,8 milliard d'euros qui a été directement assumé par le budget
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -4025,7 +3761,6 @@ Enfin, votre rapport souligne à juste titre l'importance d'une bonne coordinati
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 La recentralisation du financement du RSA a permis à la Seine-Saint-Denis de s'engager dans une démarche ambitieuse pour permettre à ses habitant.e.s un retour à l'emploi. Cette ambition ne doit pas faire oublier que le RSA reste encore un dispositif d'un montant insuffisant pour vivre dignement, contrairement aux objectifs fixés par la loi de 2008. Ce n'est qu'en tenant ensemble ces deux fragments de la réalité que nous pourrons construire des politiques publiques à la hauteur des enjeux de nos territoires, des crises contemporaines et des attentes de nos habitantes.
 
@@ -4044,7 +3779,6 @@ Recommandation 1 : Simplifier, accélérer et sécuriser le versement de l'alloc
 La branche Famille s'inscrit dans une démarche d'amélioration continue de ces outils en cherchant le plus possible à simplifier les démarches en ligne.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -4068,7 +3802,6 @@ La dématérialisation du traitement du RSA intègre par ailleurs une meilleure 
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Les demandes faites en ligne permettent une liquidation automatique des droits ce qui sécurise la demande et limite les erreurs de saisies éventuelles par un gestionnaire en Caf.
 
@@ -4085,7 +3818,6 @@ Ce mouvement technique peut être la clé d'une simplification des règles d'ass
 Recommandation 3 : Expérimenter l'automatisation de l’information d’éligibilité probable à l’allocation afin d’en mesurer l'impact sur le non-recours et la qualité de service, et d'identifier les conditions préalables d'une éventuelle généralisation. Réservé sur l'automatisation, favorable au développement de l'accès aux droits
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -4107,7 +3839,6 @@ Cela a aussi montré que les ressources issues du DRM n'étaient pas systématiq
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Des erreurs ou modifications peuvent survenir. En général corrigées avant la fin de l'année civile, elles peuvent avoir un effet non souhaité si des données ont un usage infra-annuel. Des travaux, pilotés par les tutelles, sont en cours à ce sujet.
 
@@ -4126,7 +3857,6 @@ Des travaux conduits en 2019 avec les départements et la DGCS ont permis de rev
 La mise en œuvre de cet algorithme est prévue en 2022
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -4150,7 +3880,6 @@ En complément du rôle de chef de file des départements en matière de politiq
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Ce partage doit pouvoir contribuer collectivement à mesurer de manière plus fine la pertinence des dispositifs et outils déployés pour proposer aux bénéficiaires un parcours adapté à leur profil et dresser un diagnostic partagé sur lequel pouvoir s'appuyer pour identifier les besoins d'ajustement.
 
@@ -4171,12 +3900,11 @@ Cette normalisation demandera beaucoup de temps et d'efforts pour modifier ces p
 Une fois construit ce nouveau référentiel, il sera nécessaire également d'harmoniser les outils afin de faciliter le recueil et d'éviter des problèmes de diversité de formats informatiques. Il sera indispensable d'utiliser le NIR comme donnée d'identification, ce qui suppose la réalisation de démarches exigeantes dans le cadre du règlement général sur la protection des données personnelles.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
 <!-- tableau id=p205-t154 pages=205 -->
-205
+- **Titre** : 205
 
 |  |
 | --- |
@@ -4205,7 +3933,6 @@ recours systématique aux allocations de solidarité, dont le RSA, alors qu’el
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 - Le système actuel peine à venir en aide aux personnes en situation de vulnérabilité et ce, en dépit des moyens colossaux déployés : cela concerne les allocataires du RSA et souvent leurs ayants droits, mais aussi nombre de jeunes adultes, de personnes en situation de handicap et de séniors aux faibles ressources. En misant trop sur le versement d’allocations de pauvreté et non sur l’accompagnement, on maintient souvent les personnes dans une situation d’assistanat alors que l’enjeu crucial est de les aider à se sortir de la précarité.
 
@@ -4222,7 +3949,6 @@ décentralisation du dispositif n’est pas totalement aboutie. Elle prend certe
 sans reprendre toutes leurs prérogatives, il conviendrait d’unifier le pilotage et la mise en œuvre des politiques sociales sur le territoire départemental sous la responsabilité d’un seul chef de file : le Conseil départemental. Les Départements et les CAF formeraient ainsi une nouvelle administration sociale de pointe, tournée vers la qualité de service. L’expertise de la CAF dans la gestion de prestations de masse et le soutien à la vie sociale viendrait conforter les compétences départementales davantage centré sur l’accompagnement personnalisé de proximité assis sur un travail en réseau.
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -4242,7 +3968,6 @@ L’article 12 du projet de loi de finances (PLF) pour 2022 propose aux Départe
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Si l’ADF n’a pas été associée aux discussions techniques bilatérales, elle sollicite cependant la résolution de deux difficultés présentées par le dispositif.
 
@@ -4259,7 +3984,6 @@ Concrètement, une partie du coût de la recentralisation du RSA pèsera sur l�
 Par conséquent, contrairement à ce qui est signifié dans l’exposé des motifs cette disposition n’est pas neutre sur la répartition du fonds national de péréquation des droits de mutation à titre onéreux, au contraire, elle en menace le fonctionnement, et l’adhésion de l’ensemble des Départements à la péréquation horizontale inter-départementale.
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -4291,7 +4015,6 @@ Je tiens tout d’abord à souligner que les remarques effectuées dans mon cour
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 ###### Sur le projet de synthèse des cahiers départementaux
 
@@ -4320,7 +4043,6 @@ Enfin, les orientations stratégiques de la Mutualité Sociale Agricole insisten
 Il semble tout d’abord important de préciser que le projet social de l’ADEPT (Association Départementale(s) pour la promotion et l’accès aux droits des Tsiganes et Gens du voyage), s’adresse depuis sa création en 1969 à un public spécifique « Gens du voyage », c’est ainsi que les personnes et familles accompagnées par l’ADEPT, notamment dans le cadre du RSA (et préalablement dans le cadre du RMI), sont toutes des Gens du voyage, qui y sont par ailleurs toutes domiciliées.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -4336,7 +4058,6 @@ En effet, pour les Gens du voyage, suivis ou non par l’ADEPT en Seine Saint-De
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 Nous avons remarqué sur cette question des conditions d’habitat, que l’item logement retenu dans l’analyse du taux de sortie du RSA en Seine Saint-Denis notamment, distingue logement autonome dans l’habitat collectif, logement autonome dans l’habitat individuel et logement temporaire ou d’urgence. Outre que cet item n’est renseigné que pour 34% des bénéficiaires (cf. tableau N°31), l’habitat caravane n’est pas retenu sauf à ce qu’il soit englobé à tort sous le terme « logement temporaire ». Ce mode d’habitat n’est également pas explicitement prévu dans le formulaire CERFA de demande de RSA, il peut certes faire l’objet d’une mention manuscrite, mais en tout état de cause cela contribue à la méconnaissance de ce public et de ses conditions de vie. On précisera que la seule mention « caravane » ne suffirait par ailleurs pas à appréhender la condition de logement, de très nombreux voyageurs étant en effet contraints à l’errance par déficit majeur de solutions adaptées, telles que celles prévues par la loi n°2000-614 du 5 juillet 2000 relative à l’accueil et l’habitat des Gens du voyage.
 
@@ -4349,7 +4070,6 @@ Au-delà des aides publiques dont ils ne peuvent pas bénéficier du fait de l�
 [^77]: 77 L’ADEPT domiciliait 629 adultes en 2020
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le revenu de solidarité active - janvier 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 

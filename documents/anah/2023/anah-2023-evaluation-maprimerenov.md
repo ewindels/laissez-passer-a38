@@ -32,7 +32,6 @@ Image de vectorjuice sur Freepik
 Margot HOCHÉ, Chargée d’études
 
 <!-- p. 2 -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 2 -->
 
 ## SOMMAIRE
 
@@ -45,14 +44,12 @@ Margot HOCHÉ, Chargée d’études
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 3 3 -->
 
 # 1. Méthodologie
 
 Image de vectorjuice sur Freepik
 
 <!-- p. 4 -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 4 -->
 
 ### NOTE TECHNIQUE
 
@@ -67,12 +64,9 @@ Echantillon redressé selon la structure du fichier de contact (32 091 derniers 
 -Région - Nature des travaux réalisés - Montant de la prime reçue
 
 <!-- p. 5 -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 5 -->
-
-### STRUCTURE DE L’ÉCHANTILLON
 
 <!-- tableau id=p005-t085 pages=5 -->
-STRUCTURE DE L’ÉCHANTILLON
+- **Titre** : STRUCTURE DE L’ÉCHANTILLON
 
 | Date de construction du logement | Date de construction du logement |
 | --- | --- |
@@ -116,14 +110,12 @@ STRUCTURE DE L’ÉCHANTILLON
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 6 -->
 
 # 2. Résultats détaillés
 
 Image de vectorjuice sur Freepik
 
 <!-- p. 7 -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 7 -->
 
 2.1
 
@@ -133,7 +125,6 @@ Image de vectorjuice sur Freepik
 
 <!-- p. 8 -->
 <!-- entete-page: SOURCE D’INFORMATION AYANT PERMIS DE CONNAÎTRE MA PRIME RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 8 -->
 
 Comment avez-vous connu MaPrimeRénov’ ? Base : Ensemble (7318 personnes)
 
@@ -209,7 +200,6 @@ Autre
 
 <!-- p. 9 -->
 <!-- entete-page: ANCIENNETÉ DE LA DEMANDE DE FINANCEMENT MA PRIME RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 9 -->
 
 Quand avez-vous effectué votre demande pour MaPrimeRenov' ? Base : Ensemble (7318 personnes)
 
@@ -237,7 +227,6 @@ Ne sait plus
 
 <!-- p. 10 -->
 <!-- entete-page: PERSONNES AYANT RÉALISÉ LES DÉMARCHES POUR BÉNÉFICIER DE MA PRIME RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 10 -->
 
 Les démarches pour obtenir MaPrimeRénov’ ont-elles été effectuées par...? Base : Ensemble (7318 personnes)
 
@@ -295,7 +284,6 @@ Autre
 
 <!-- p. 11 -->
 <!-- entete-page: ANCIENNETÉ DES TRAVAUX RÉALISÉS -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 11 -->
 
 Depuis quand les travaux effectués grâce à MaPrimeRénov’ ont-ils été réalisés ? Base : Ensemble (7318 personnes)
 
@@ -349,7 +337,6 @@ Ne sait plus
 
 <!-- p. 12 -->
 <!-- entete-page: PROVENANCE DES AIDES MA PRIME RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 12 -->
 
 Selon vous, par qui sont versées les aides de MaPrimeRénov’ ? Base : Ensemble (7318 personnes)
 
@@ -403,7 +390,6 @@ Ne se prononce pas
 
 <!-- p. 13 -->
 <!-- entete-page: RECOURS AUX CERTIFICATS D’ÉCONOMIE D’ÉNERGIE -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 13 -->
 
 Pour ces travaux, avez-vous bénéficié des certificats d'économie d'énergie (CEE) dits parfois "prime énergie" ? Base : Ensemble (7318 personnes)
 
@@ -455,7 +441,6 @@ Vous ne savez vraiment pas
 
 <!-- p. 14 -->
 <!-- entete-page: AIDES AU FINANCEMENT DES TRAVAUX -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 14 -->
 
 Pour financer vos travaux, en complément des différentes aides, avez-vous fait appel à… ? Base : Ensemble (7318 personnes)
 
@@ -513,7 +498,6 @@ Total supérieur à 100% car plusieurs réponses étaient possibles
 
 <!-- p. 15 -->
 <!-- entete-page: AIDES DES COLLECTIVITÉS LOCALES AU FINANCEMENT DES TRAVAUX -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 15 -->
 
 Et toujours pour ces travaux, avez-vous bénéficié d'aides financières de la part de collectivités territoriales (commune, Intercommunalité, département, région) ? Base : Ensemble (7318 personnes)
 
@@ -540,7 +524,6 @@ PACA : 13% Grand-Est : 10%
 Janvier 2023 : 91%
 
 <!-- p. 16 -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 16 16 -->
 
 2.2
 
@@ -550,7 +533,6 @@ Image de vectorjuice sur Freepik
 
 <!-- p. 17 -->
 <!-- entete-page: RELATION AVEC LES DIFFÉRENTS INTERLOCUTEURS -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 17 -->
 
 Au cours de vos démarches avec vos interlocuteurs (en ligne, par téléphone, en présentiel…), diriez-vous que vous avez été plutôt satisfait ou plutôt mécontent de chacun des éléments suivants ? Base : Ensemble (7318 personnes)
 
@@ -646,7 +628,6 @@ Très satisfait Assez satisfait Assez mécontent Très mécontent Non concerné
 
 <!-- p. 18 -->
 <!-- entete-page: RECOURS À UN CONSEILLER FRANCE RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 18 -->
 
 Et plus précisément, au cours de vos démarches, avez-vous eu recours à un conseiller France Rénov’ * ? Base : Ensemble (7318 personnes)
 
@@ -704,7 +685,6 @@ pas
 
 <!-- p. 19 -->
 <!-- entete-page: SIMPLICITÉ DU PARCOURS POUR BÉNÉFICIER DE MA PRIME RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 19 -->
 
 De manière générale, diriez-vous que votre parcours pour bénéficier de MaPrimeRénov’ a été… ? Base : Ensemble (7318 personnes)
 
@@ -735,7 +715,6 @@ Revenus de moins de 1200€ : 30% Ont effectué des travaux d’isolation : 29% 
 Très simple Assez simple Assez compliqué Très compliqué Ne sait pas
 
 <!-- p. 20 -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 20 20 -->
 
 2.3
 
@@ -745,7 +724,6 @@ Image de vectorjuice sur Freepik
 
 <!-- p. 21 -->
 <!-- entete-page: SATISFACTION GLOBALE À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 21 -->
 
 Dans l’ensemble, diriez-vous que vous êtes satisfait du dispositif MaPrimeRénov’ ? Base : Ensemble (7318 personnes)
 
@@ -789,12 +767,11 @@ Très satisfait Assez satisfait Plutôt pas satisfait Pas du tout satisfait Ne s
 
 <!-- p. 22 -->
 <!-- entete-page: RAISONS DE SATISFACTION À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 22 -->
 
 Et plus précisément, pourquoi êtes-vous satisfait du dispositif MaPrimeRénov’ ?
 
 <!-- tableau id=p022-t101 pages=22 -->
-Base : Répondants satisfaits du dispositif MaPrimeRénov’ (6412 personnes) - Question ouverte, total supérieur à 100%.
+- **Titre** : Base : Répondants satisfaits du dispositif MaPrimeRénov’ (6412 personnes) - Question ouverte, total supérieur à 100%.
 
 |  |  |
 | --- | --- |
@@ -832,12 +809,11 @@ Base : Répondants satisfaits du dispositif MaPrimeRénov’ (6412 personnes) - 
 
 <!-- p. 23 -->
 <!-- entete-page: RAISONS D’INSATISFACTION À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 23 -->
 
 Et plus précisément, pourquoi n’êtes-vous pas satisfait du dispositif MaPrimeRénov’ ?
 
 <!-- tableau id=p023-t104 pages=23 -->
-Base : Répondants insatisfaits du dispositif MaPrimeRénov’ (883 personnes) - Question ouverte, total supérieur à 100%.
+- **Titre** : Base : Répondants insatisfaits du dispositif MaPrimeRénov’ (883 personnes) - Question ouverte, total supérieur à 100%.
 
 |  |  |
 | --- | --- |
@@ -876,7 +852,6 @@ Base : Répondants insatisfaits du dispositif MaPrimeRénov’ (883 personnes) -
 
 <!-- p. 24 -->
 <!-- entete-page: SATISFACTION DÉTAILLÉE À L’ÉGARD DU DISPOSITIF MA PRIME RÉNOV -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 24 -->
 
 Et plus précisément êtes-vous satisfait vis-à-vis... ? Base : Ensemble (7318 personnes)
 
@@ -1028,7 +1003,6 @@ Très satisfait Assez satisfait Peu satisfait Pas du tout satisfait Vous ne save
 
 <!-- p. 25 -->
 <!-- entete-page: IMPACT DE L’AIDE MA PRIME RÉNOV’ SUR LES TRAVAUX -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 25 -->
 
 Diriez-vous que l’aide MaPrimeRenov’ vous a permis … Base : Ensemble (7318 personnes)
 
@@ -1094,7 +1068,6 @@ Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout Ne se prononce 
 
 <!-- p. 26 -->
 <!-- entete-page: SATISFACTION VIS-À-VIS DES TRAVAUX RÉALISÉS -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 26 -->
 
 Êtes-vous satisfait de chacun de ces aspects ? Base : Ensemble (7318 personnes)
 
@@ -1174,7 +1147,6 @@ Très satisfait Assez satisfait Peu satisfait Pas du tout satisfait Ne se pronon
 
 <!-- p. 27 -->
 <!-- entete-page: IMPACT DES TRAVAUX SUR LES DÉPENSES DE CHAUFFAGE -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 27 -->
 
 Avez-vous noté depuis les travaux une réduction de vos dépenses de chauffage ? Base : Ensemble (7318 personnes)
 
@@ -1226,7 +1198,6 @@ Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout Ne sait pas
 
 <!-- p. 28 -->
 <!-- entete-page: CAPACITÉ À RÉALISER LES TRAVAUX SANS L’OBTENTION DE MA PRIME RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 28 -->
 
 Auriez-vous réalisé les mêmes travaux même si vous n'aviez pas bénéficié d'aides publiques ? Base : Ensemble (7318 personnes)
 
@@ -1278,7 +1249,6 @@ Certainement Probablement Probablement pas Certainement pas Ne se prononce pas
 
 <!-- p. 29 -->
 <!-- entete-page: MONTANT DE L’AIDE PERÇU -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 29 -->
 
 Le montant de l'aide perçu correspondait-il globalement à ce vous envisagiez avant d’entamer la démarche ? Base : Ensemble (7318 personnes)
 
@@ -1334,7 +1304,6 @@ Ont effectué des travaux d’isolation : 50%
 
 <!-- p. 30 -->
 <!-- entete-page: NIVEAU DE RECOMMANDATION DU DISPOSITIF MA PRIME RÉNOV’ -->
-<!-- pied-page: Anah - Agence Nationale de l’Habitat - Evaluation du dispositif « MaPrimeRénov’ » auprès des bénéficiaires – Vague 5 30 -->
 
 Au final si un de vos proches envisageait de réaliser des travaux d’isolation, de chauffage, de ventilation ou d’audit énergétique à son domicile, lui conseilleriez-vous de réaliser les démarches pour tenter de bénéficier du dispositif MaPrimeRénov’ ? Base : Ensemble (7318 personnes)
 
@@ -1363,7 +1332,6 @@ Janvier 2023 : 91% Janvier 2023 : 7%
 Oui, tout à fait Oui, plutôt Non, plutôt pas Non, pas du tout Ne se prononce pas
 
 <!-- p. 31 -->
-<!-- pied-page: Viavoice est une SAS indépendante qui appartient à ses fondateurs. 9, rue Huysmans, 75 006 Paris. + 33 (0)1 40 54 13 71. 31 -->
 
 « La réalité ne pardonne pas qu’on la méprise. »
 

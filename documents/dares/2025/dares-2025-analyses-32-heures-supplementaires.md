@@ -68,7 +68,6 @@ Champ : France, hors Mayotte ; salariés à temps complet dont le temps de trava
 Sources : déclaration sociale nominative (DSN) à partir de 2019 ; enquête Acemo trimestrielle de 2013 à 2018, traitement Dares (données CVS).
 
 <!-- p. 2 -->
-<!-- pied-page: DARES ANALYSES N° 32 • JUIN 2025 2 -->
 
 # ENCADRÉ 1 Définitions et cadre législatif
 
@@ -105,7 +104,6 @@ En 2023, 8,8 millions de salariés effectuent des heures sup-plémentaires ré
 En 2023, 60 % des hommes salariés à temps complet aux heures dans le secteur privé effectuent au moins une heure supplémentaire rémunérée, contre 44 % des femmes (tableau 1). Quel que soit leur âge, les hommes sont davantage concernés par les heures supplémentaires que les femmes, avec un écart allant de 12 points pour les moins de 30 ans et les 60 ans ou plus, à 19 points pour les 30-39 ans (graphique 2). En outre, lorsqu’ils font des heures supplémentaires rémunérées, les hommes en accomplissent en moyenne davantage que les femmes (117, contre 79 heures, tableau 1). Entre 30 et 59 ans, l’intensité de la pratique varie peu. Plus de la moitié des salariés de cette tranche d’âge sont concernés, pour un peu plus de 110 heures en moyenne dans l’année. Les salariés les plus jeunes, tout comme les plus âgés, sont moins coutumiers du fait, respectivement 50 % et 44 % d’entre eux en effectuant.
 
 <!-- p. 3 -->
-<!-- pied-page: DARES ANALYSES N° 32 • JUIN 2025 3 -->
 
 Parmi les salariés à temps complet aux heures, les ouvriers sont proportionnellement les plus nombreux à effectuer des heures supplémentaires rémunérées : 69 % d’entre eux sont concernés, contre 50 % des employés, 46 % des professions intermédiaires et seulement 38 % des cadres. Toutefois, à la différence des autres salariés, dont le temps de travail est presque toujours décompté en heures, moins d’un cadre sur deux est soumis à ce régime horaire (tableau A en ligne), si bien que ceux effectuant des heures supplémentaires rémunérées ne représentent in fine que 19 % de l’ensemble des cadres à temps complet. Les écarts de recours aux heures supplémentaires rémunérées selon les catégories socioprofessionnelles ne reflètent pas les différences observées en matière de durée du travail effective, et en particulier celle élevée des cadres [3]. Cela est notamment lié au fait qu’a contrario, les cadres déclarent bien plus fréquemment que les autres salariés effectuer des heures supplémentaires non rétribuées, que leur temps de travail soit décompté en heures (éclairage 2) ou non.
 
@@ -190,7 +188,6 @@ les femmes, les employés et les jeunes de moins de 30 ans reçoivent pour leur
 [^2]: 2 La distribution prise comme référence est celle des salaires de base des salariés à temps complet aux heures effectuant des heures supplémentaires rémunérées en 2023.
 
 <!-- p. 4 -->
-<!-- pied-page: DARES ANALYSES N° 32 • JUIN 2025 4 -->
 
 ## Un usage des heures supplémentaires plus fréquent et intense dans les petites entreprises
 
@@ -201,7 +198,7 @@ Le recours aux heures supplémentaires rémunérées est plus répandu au sein d
 Plus généralement, le nombre d’ֽheures supplémentaires rémunérées par salarié en effectuant a tendance à décroître à mesure que la taille de l’entreprise augmente. Cela s’explique en partie par le fait que les petites entreprises conservent plus souvent que les autres une durée hebdomadaire collective de travail supérieure à la durée légale, depuis la réduction de cette dernière à 35 heures en 2002 [5]. De fait, dans ces entreprises, les heures supplémentaires structurelles, c’est-à-dire inscrites dans le contrat de travail, sont majoritaires (éclairage 3).
 
 <!-- tableau id=p004-t233 pages=4 -->
-TABLEAU 1 | Caractéristiques des salariés à temps complet effectuant des heures supplémentaires rémunérées en 2023
+- **Titre** : TABLEAU 1 | Caractéristiques des salariés à temps complet effectuant des heures supplémentaires rémunérées en 2023
 
 |  | Proportion de salariés effectuant des heures supplémentaires dans l’année (en %) | Nombre moyen d’heures supplémentaires dans l’année par salarié en effectuant | Rémunération brute annuelle moyenne des heures supplémentaires par salarié en effectuant (en euros) |
 | --- | --- | --- | --- |
@@ -251,17 +248,13 @@ TABLEAU 1 | Caractéristiques des salariés à temps complet effectuant des he
 | › Compris entre la médiane et le 3e quartile | 62 | 128 | 2 315 |
 | › Supérieur au 3e quartile | 48 | 120 | 2 965 |
 
-* Les quartiles pris comme références sont ceux de la distribution des salaires de base des salariés à temps complet aux heures effectuant des heures supplé-mentaires rémunérées en 2023.
+- **Note** : * Les quartiles pris comme références sont ceux de la distribution des salaires de base des salariés à temps complet aux heures effectuant des heures supplé-mentaires rémunérées en 2023.
+- **Lecture** : en 2023, parmi les salariés à temps complet dont le temps de travail est décompté en heures, 60 % des hommes effectuent au moins une heure supplémentaire rémunérée dans l’année.
+- **Champ** : France, hors Mayotte ; salariés à temps complet dont le temps de travail est décompté en heures du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d’intérim.
+- **Source** : DSN, traitement Dares.
 <!-- /tableau -->
 
-Lecture : en 2023, parmi les salariés à temps complet dont le temps de travail est décompté en heures, 60 % des hommes effectuent au moins une heure supplémentaire rémunérée dans l’année.
-
-Champ : France, hors Mayotte ; salariés à temps complet dont le temps de travail est décompté en heures du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d’intérim.
-
-Source : DSN, traitement Dares.
-
 <!-- p. 5 -->
-<!-- pied-page: DARES ANALYSES N° 32 • JUIN 2025 5 -->
 
 # ÉCLAIRAGE 1 Les heures complémentaires rémunérées des salariés à temps partiel
 
@@ -272,7 +265,7 @@ employés travaillent plus souvent à temps partiel que les autres salariés [8
 Les heures complémentaires sont plus souvent réalisées dans les entreprises de grande taille : 44 % des salariés à temps partiel des entreprises de 500 salariés ou plus effectuent au moins une heure complémentaire rémunérée dans l’année, contre 20 % de ceux des entreprises de moins de 10 salariés. L’hébergement-restauration, l’un des secteurs ayant le plus recours aux heures supplémentaires rémunérées, est également l’un de ceux où la pratique des heures complémentaires rémunérées est la plus fréquente (45 % des
 
 <!-- tableau id=p005-t224 pages=5 -->
-TABLEAU EC 1 | Caractéristiques des salariés à temps partiel effectuant des heures complémentaires rémunérées en 2023
+- **Titre** : TABLEAU EC 1 | Caractéristiques des salariés à temps partiel effectuant des heures complémentaires rémunérées en 2023
 
 |  | Proportion de salariés effectuant des heures complémentaires dans l’année (en %) | Nombre moyen d’heures complémentaires dans l’année, par salarié en effectuant | Rémunération brute annuelle moyenne des heures complémentaires par salarié en effectuant (en euros) |
 | --- | --- | --- | --- |
@@ -322,17 +315,13 @@ TABLEAU EC 1 | Caractéristiques des salariés à temps partiel effectuant des
 | › Compris entre la médiane et le 3e quartile | 43 | 33 | 538 |
 | › Supérieur au 3e quartile | 32 | 28 | 646 |
 
-* Les quartiles pris comme références sont ceux de la distribution des salaires de base des salariés à temps partiel effectuant des heures complémen-taires rémunérées en 2023.
+- **Note** : * Les quartiles pris comme références sont ceux de la distribution des salaires de base des salariés à temps partiel effectuant des heures complémen-taires rémunérées en 2023.
+- **Lecture** : en 2023, parmi les salariés à temps partiel, 32 % des hommes effectuent au moins une heure complémentaire rémunérée dans l’année.
+- **Champ** : France, hors Mayotte ; salariés à temps partiel du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d’intérim.
+- **Source** : DSN, traitement Dares.
 <!-- /tableau -->
 
-Lecture : en 2023, parmi les salariés à temps partiel, 32 % des hommes effectuent au moins une heure complémentaire rémunérée dans l’année.
-
-Champ : France, hors Mayotte ; salariés à temps partiel du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d’intérim.
-
-Source : DSN, traitement Dares.
-
 <!-- p. 6 -->
-<!-- pied-page: DARES ANALYSES N° 32 • JUIN 2025 6 -->
 
 ## ÉCLAIRAGE 1 (suite) Les heures complémentaires rémunérées des salariés à temps partiel
 
@@ -408,7 +397,6 @@ Dans le secteur de l’hébergement et de la restauration, 76 % des heures sup
 [^1]: 1 Une durée de travail supérieure à la durée légale peut être mise en place dans certaines professions et pour des emplois déterminés comportant des périodes d’inaction. Ce mode spécifique de détermination du temps de travail est appelé régime d'équivalence. Les heures supplémentaires ne sont alors décomptées qu’au-delà de la durée fixée par ce régime, et non dès la 36e heure hebdomadaire.
 
 <!-- p. 7 -->
-<!-- pied-page: DARES ANALYSES N° 32 • JUIN 2025 7 -->
 
 ## ÉCLAIRAGE 3 (suite) Heures supplémentaires aléatoires et heures supplémentaires
 
@@ -419,7 +407,7 @@ de contrats fixant une durée de 39 heures hebdomadaires expliquent cette fort
 (respectivement 80 % et 84 %). À l’opposé, les heures supplémentaires sont plus souvent aléatoires dans le secteur des industries extractives, de l’énergie, l’eau, la gestion des déchets et la dépollution (76 %) et dans l’enseignement, la santé humaine et l’action sociale privés (77 %).
 
 <!-- tableau id=p007-t165 pages=7 -->
-TABLEAU EC3 | Répartition des heures supplémentaires rémunérées selon leur nature en 2023
+- **Titre** : TABLEAU EC3 | Répartition des heures supplémentaires rémunérées selon leur nature en 2023
 
 |  | Heures supplémentaires aléatoires | Heures supplémentaires structurelles |
 | --- | --- | --- |
@@ -449,13 +437,11 @@ TABLEAU EC3 | Répartition des heures supplémentaires rémunérées selon leu
 | › Enseignement, santé humaine et action sociale | 77 | 23 |
 | › Autres activités de services | 46 | 54 |
 | › Ensemble | 44 | 56 |
+
+- **Lecture** : en 2023, 33 % des heures supplémentaires rémunérées effectuées dans les entreprises de moins de 10 salariés sont des heures supplémentaires aléatoires.
+- **Champ** : France, hors Mayotte ; salariés à temps complet dont le temps de travail est décompté en heures, qui font des heures supplémentaires rému-nérées, du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d’intérim.
+- **Source** : DSN, traitement Dares.
 <!-- /tableau -->
-
-Lecture : en 2023, 33 % des heures supplémentaires rémunérées effectuées dans les entreprises de moins de 10 salariés sont des heures supplémentaires aléatoires.
-
-Champ : France, hors Mayotte ; salariés à temps complet dont le temps de travail est décompté en heures, qui font des heures supplémentaires rému-nérées, du secteur privé, hors agriculture, particuliers employeurs et activités extraterritoriales, hors contrats d’intérim.
-
-Source : DSN, traitement Dares.
 
 # Plus d’heures supplémentaires rémunérées dans la construction, le transport et l’hébergement-restauration
 
@@ -468,7 +454,6 @@ Le recours aux heures supplémentaires rémunérées est étroitement lié à la
 [^3]: 3 Sexe, âge, catégorie socioprofessionnelle, quartiles de la distribution des salaires de base, taille de l’entreprise.
 
 <!-- p. 8 -->
-<!-- pied-page: DARES ANALYSES N° 32 • JUIN 2025 8 -->
 
 # ENCADRÉ 2 Sources
 

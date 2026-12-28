@@ -179,10 +179,8 @@ INTRODUCTION
 
 Source : APE, traitement Cour des comptes
 
-###### Graphique n° 1 : compte d’affectation spéciale Participations financières de l’État – recettes, dépenses et solde (exécution, en M€)
-
 <!-- tableau id=p013-t517 pages=13 -->
-Graphique n° 1 : compte d’affectation spéciale Participations financières de l’État – recettes, dépenses et solde (exécution, en M€)
+- **Titre** : Graphique n° 1 : compte d’affectation spéciale Participations financières de l’État – recettes, dépenses et solde (exécution, en M€)
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -218,10 +216,8 @@ Source : données APE. Solde au 31 décembre pour chaque année
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : évolution du solde comptable en 2024 (M€)
-
 <!-- tableau id=p014-t138 pages=14 -->
-Tableau n° 1 :  évolution du solde comptable en 2024 (M€)
+- **Titre** : Tableau n° 1 :  évolution du solde comptable en 2024 (M€)
 
 |  | Exécution (M€) |
 | --- | --- |
@@ -230,9 +226,9 @@ Tableau n° 1 :  évolution du solde comptable en 2024 (M€)
 | Solde budgétaire | - 1 475 |
 | Solde comptable d'entrée | 4 388 |
 | Solde comptable de sortie | 2 914 |
-<!-- /tableau -->
 
-Source : données APE
+- **Source** : données APE
+<!-- /tableau -->
 
 <!-- p. 15 -->
 
@@ -303,10 +299,8 @@ Note de lecture : en 2022, où le programme 732 représentait 1 885 M€, les d�
 
 Aux opérations décrites correspondent des financements qui peuvent prendre diverses formes, mais qui sont aujourd’hui très majoritairement de nature budgétaire.
 
-###### Tableau n° 2 : recettes prévues et exécutées du CAS PFE en 2024 (M€)
-
 <!-- tableau id=p017-t662 pages=17-18 -->
-Tableau n° 2 : recettes prévues et exécutées du CAS PFE en 2024 (M€)
+- **Titre** : Tableau n° 2 : recettes prévues et exécutées du CAS PFE en 2024 (M€)
 
 |  | Prévision | Exécution |
 | --- | --- | --- |
@@ -492,10 +486,8 @@ UN FINANCEMENT TOUJOURS TRES DEPENDANT DU BUDGET GENERAL
 
 23
 
-###### Tableau n° 3 : programmes abondant le CAS PFE
-
 <!-- tableau id=p023-t134 pages=23 -->
-Tableau n° 3 : programmes abondant le CAS PFE
+- **Titre** : Tableau n° 3 : programmes abondant le CAS PFE
 
 | N° programme | Intitulé programme | Destination dans le CAS |
 | --- | --- | --- |
@@ -508,9 +500,9 @@ Tableau n° 3 : programmes abondant le CAS PFE
 | ›› P. 422 | Valorisation de la recherche | Abondement PIA 3 Action « Démonstrateurs et territoires d’innovation de grande ambition » (fonds propres) - Volet « Territoires d’innovation de grande ambition » |
 | ›› P. 424 | Financement des investissements stratégiques | Abondement Plan France 2030 - Action « Grands Défis » - Volet « French Tech Souveraineté » |
 | ›› P. 425 | Financement structurel des écosystèmes d'innovation | Abondement Plan France 2030 Action « Aides à l'innovation "bottom-up" » (fonds propres) |
-<!-- /tableau -->
 
-Source : PAP 2024, APE
+- **Source** : PAP 2024, APE
+<!-- /tableau -->
 
 Alors que les années précédentes, les dépenses en faveur des banques multilatérales de développement étaient portées par le solde du CAS, le PAP annexé à la LFI pour 2024 prévoyait de mobiliser les reports du programme 367 pour le financement de ces opérations et du nouveau Fonds de soutien aux industries agroalimentaires via le programme 367. En exécution, les banques multilatérales de développement ont finalement été financées, comme les années précédentes par le solde du CAS, tandis qu’aucun versement n’a été réalisé pour le Fonds de soutien aux industries agroalimentaires (cf infra).
 
@@ -655,10 +647,8 @@ Les dispositifs des PIA et France 2030 sont financés par cinq programmes20, don
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 4 : dépenses prévisionnelles et exécution des fonds relevant des PIA et France 2030 (en M€)
-
 <!-- tableau id=p030-t148 pages=30 -->
-Tableau n° 4 :  dépenses prévisionnelles et exécution des fonds relevant des PIA et France 2030 (en M€)
+- **Titre** : Tableau n° 4 :  dépenses prévisionnelles et exécution des fonds relevant des PIA et France 2030 (en M€)
 
 | Action | Montant prévu en LFI pour 2024 | Montant exécuté en 2024 |
 | --- | --- | --- |
@@ -666,9 +656,9 @@ Tableau n° 4 :  dépenses prévisionnelles et exécution des fonds relevant des
 | Aides à l’innovation Bottom-up (France 2030 – programme 425) | 705 | 705 |
 | Accélération de la croissance - Volet French Tech Souveraineté recharge (France 2030 – programme 424) | 200 | 200 |
 | Total | 955 | 955 |
-<!-- /tableau -->
 
-Source : SGPI et APE, retraitement Cour des comptes
+- **Source** : SGPI et APE, retraitement Cour des comptes
+<!-- /tableau -->
 
 ###### 2 - Une sous-exécution persistante des fonds sectoriels du programme 358
 
@@ -678,19 +668,17 @@ En dehors du soutien au PIA 3 et France 2030, le CAS finance également des fond
 
 - l’État a également souscrit au Fonds Definvest, créé en 2017, pour lequel l’intégralité de la première souscription intervenue en 2018 à hauteur de 50 M€, a été libérée. Une nouvelle souscription à hauteur de 50 M€, autorisée en 2022, a donné lieu à un premier appel de fonds en 2023 pour 10 M€ et un deuxième en 2024, à hauteur de 10 M€ également.
 
-###### Tableau n° 5 : prévision et exécution des fonds sectoriels du CAS PFE en 2024 (en M€)
-
 <!-- tableau id=p030-t566 pages=30 -->
-Tableau n° 5 :  prévision et exécution des fonds sectoriels du CAS PFE en 2024 (en M€)
+- **Titre** : Tableau n° 5 :  prévision et exécution des fonds sectoriels du CAS PFE en 2024 (en M€)
 
 |  | Programme budgétaire de financement | LFI pour 2024 | Exécution 2024 | Écart |
 | --- | --- | --- | --- | --- |
 | Fonds innovation défense | 144 | 20 | 15 | -5 |
 | Definvest | 144 | 10 | 10 |  |
 | Total | - | 30 | 25 | -5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après l’APE
+- **Source** : Cour des comptes, d’après l’APE
+<!-- /tableau -->
 
 Le CAS a également continué à financer en 2024 à partir de reliquats du programme 358 - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire des fonds sectoriels mis en place en 2020 et en 2021 pour accompagner la sortie de
 
@@ -704,10 +692,8 @@ DES DEPENSES AU TITRE DES OPERATIONS CONFIDENTIELLES EN NET RECUL
 
 crise des filières industrielles de l’automobile et de l’aéronautique et leur restructuration, ainsi que la relance de la filière nucléaire, en intervenant au capital des PME et ETI sous-traitantes. La LFI pour 2024 prévoyait la poursuite du financement des prises de participation de l’État au Fonds Ace Aéro Partenaires, au Fonds France Nucléaire ainsi qu’au Fonds Avenir Automobile 2 (FAA2), lancés en 2020 et en 2021 en réponse à a crise22. Ces interventions, financées par le report du solde comptable du CAS précédemment abondé par le programme 358, ne nécessitaient pas d’ouverture de crédits supplémentaires en dépenses.
 
-###### Tableau n° 6 : financement par le solde du CAS PFE des fonds du programme 358 (en M€)
-
 <!-- tableau id=p031-t256 pages=31 -->
-Tableau n° 6 :  financement par le solde du CAS PFE des fonds du programme 358 (en M€)
+- **Titre** : Tableau n° 6 :  financement par le solde du CAS PFE des fonds du programme 358 (en M€)
 
 | Financements par le programme 358 | Prévision LFI pour 2024 | Exécution 2024 | En % |
 | --- | --- | --- | --- |
@@ -715,16 +701,14 @@ Tableau n° 6 :  financement par le solde du CAS PFE des fonds du programme 358 
 | Fonds Ace Aéro Partenaires (Tikehau Ace Capital) | 20 | 35,2 | 175 % |
 | Fonds Avenir Automobile n°2 (FAA 2) | 20 | 0 | 0 % |
 | Total | 80 | 54,2 | 68 % |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes
+- **Source** : APE, traitement Cour des comptes
+<!-- /tableau -->
 
 Le solde de crédits et de recettes affectés à ces opérations s’élève à 142,7 M€ en 2024. Ce montant correspond selon l’APE aux dépenses globales restant à financer en 2024 et au-delà au titre de souscriptions déjà effectives ou à venir23. Le gel en début d’année de ces crédits positionnés sur le solde du CAS, déjà recommandé par la Cour dans son analyse de l’exécution en 2022 et en 2023, est souhaitable. Il permettrait de mieux identifier et faciliter le suivi des fonds du programme 358, qui pourraient se poursuivre au-delà de 2024, compte tenu de sous-exécutions récurrentes. Seuls 54 M€ sur les 80 M€ de crédits prévus en LFI pour 2024 ont été consommés et les dépenses cumulées ne représentent encore que 60 % des souscriptions totales prévues, deux ans après l’extinction du programme 358.
 
-###### Tableau n° 7 : montant des paiements au titre des souscriptions à des fonds financées par le programme 358 (en M€)
-
 <!-- tableau id=p031-t538 pages=31 -->
-Tableau n° 7 :  montant des paiements au titre des souscriptions à des fonds financées par le programme 358 (en M€)
+- **Titre** : Tableau n° 7 :  montant des paiements au titre des souscriptions à des fonds financées par le programme 358 (en M€)
 
 |  | Montant déjà souscrit | Montant de souscription supplémentaire attendu en 2025 et au-delà | Souscription totale prévue | Dépenses effectuées | Dépenses effectuées en % de la souscription totale prévue | Total à dépenser en 2025 et au-delà |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -732,9 +716,9 @@ Tableau n° 7 :  montant des paiements au titre des souscriptions à des fonds f
 | FFN | 50 | 50 | 100 | 39 | 39 % | 61 |
 | Fonds Ace Aéro | 150 | 0 | 150 | 141,8 | 94,5 % | 8,2 |
 | Montant total | 305 | 50 | 355 | 212,3 | 59,8 % | 142,7 |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes
+- **Source** : APE, traitement Cour des comptes
+<!-- /tableau -->
 
 [^22]: 22 Le FAA2, lancé en novembre 2020 dans le contexte de la crise sanitaire, prend la suite du FAA opéré depuis 2009 par Bpifrance et qui avait été mis en place en réponse à la crise de 2008. 23 Une souscription complémentaire au Fonds France Nucléaire de 50 M€ pourrait être réalisée à l’avenir.
 
@@ -771,10 +755,8 @@ Le Fonds de Fonds France Relance État-régions a été mis en place sans étude
 
 Unique véhicule financier des opérations patrimoniales, le CAS PFE retrace également des dépenses récurrentes hors périmètre APE concernant l’AFD et les banques multilatérales de développement.
 
-###### Tableau n° 8 : opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
-
 <!-- tableau id=p033-t573 pages=33-34 -->
-Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
+- **Titre** : Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
 
 |  | Opérations | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -818,10 +800,8 @@ DES DEPENSES AU TITRE DES OPERATIONS CONFIDENTIELLES EN NET RECUL
 
 Soutenues depuis 2020 par les opérations liées à la crise sanitaire puis la nationalisation d’EDF en 2022 et en 2023, les dépenses du CAS au titre du périmètre APE sont en nette diminution en 2024, s’élevant à 1,64 Md€ contre 8,66 Md€ en 2022 et 6,62 Md€ en 2023, soit une baisse de 75 %. Cependant, le maintien d’un niveau élevé de ressources disponibles grâce aux reports accumulés sur le solde du compte a permis de financer une diversité d’opérations, qui ne sont pas toujours en lien avec l’objet du CAS (cf infra).
 
-###### Tableau n° 9 : opérations du périmètre APE en 2024 (en M€)
-
 <!-- tableau id=p035-t306 pages=35 -->
-Tableau n° 9 : opérations du périmètre APE en 2024 (en M€)
+- **Titre** : Tableau n° 9 : opérations du périmètre APE en 2024 (en M€)
 
 |  | Opérations | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -840,9 +820,9 @@ Tableau n° 9 : opérations du périmètre APE en 2024 (en M€)
 | SPPE | Augmentation de capital |  | 0,3 |
 | SOGEPA | Rémunération au titre du prêt d'actions Air France-KLM |  | 0 |
 | Total |  | 49 | 1 635,4 |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes. *L’achat de l’action de préférence de Bull SA (0,10 €) est arrondi à 0.
+- **Source** : APE, traitement Cour des comptes. *L’achat de l’action de préférence de Bull SA (0,10 €) est arrondi à 0.
+<!-- /tableau -->
 
 Ce fort recul ne s’est pas accompagné d’une amélioration de la capacité de prévision et de l’information budgétaires. En 2024 comme en 2023 les opérations confidentielles représentent la quasi-totalité des sollicitations de dépenses de la part de l’APE. Au sein du projet annuel de performance annexé au PLF pour 2024, la justification au premier euro faisait état de
 
@@ -851,10 +831,8 @@ Ce fort recul ne s’est pas accompagné d’une amélioration de la capacité d
 
 1,83 Md€ d’opérations confidentielles sur les 1,88 Md€ de dépenses envisagées. Sur le seul périmètre de l’APE, ce sont ainsi 97,4 % d’opérations dites confidentielles qui composaient la prévision de dépenses du CAS.
 
-###### Tableau n° 10 : part des opérations confidentielles dans les crédits du CAS PFE mentionnées au PLF (M€)
-
 <!-- tableau id=p036-t201 pages=36 -->
-Tableau n° 10 :  part des opérations confidentielles dans les crédits du CAS PFE mentionnées au PLF (M€)
+- **Titre** : Tableau n° 10 :  part des opérations confidentielles dans les crédits du CAS PFE mentionnées au PLF (M€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -862,9 +840,9 @@ Tableau n° 10 :  part des opérations confidentielles dans les crédits du CAS 
 | Prévision d’opérations du champ APE | 381,2 | 1 796 | 8 036 | 1 877 | 2 665 |
 | dont opérations confidentielles | 210 | 1 311 | 7 860 | 1 828 | 2 524 |
 | % d’opérations confidentielles | 55,1 % | 73 % | 97,8 % | 97,4 % | 94,7% |
-<!-- /tableau -->
 
-Source : programmes annuels de performance, traitement Cour des comptes
+- **Source** : programmes annuels de performance, traitement Cour des comptes
+<!-- /tableau -->
 
 Il est normal que l’APE ne puisse ni connaître ni annoncer la totalité des opérations à venir pour une année dès l’automne précédent, dans le PLF. Plusieurs versements sont notamment intervenus en 2024 au titre d’opérations d’augmentation de capital décidées en cours d’année (cf infra). Néanmoins, le caractère confidentiel des opérations devient en revanche injustifié lorsqu’il se rattache à des engagements antérieurs à la rédaction du programme annuel de performance.
 
@@ -936,10 +914,8 @@ L’article 125 de la loi de finances pour 2003 dispose que la Caisse de la dett
 
 À l’origine, ce programme 732 avait pour objectif, à partir d’une valorisation efficace des participations financières de l’État et de l’apport financier résultants de cessions, de contribuer au désendettement de l’État et de ses établissements publics. Ceci a été constaté lors des exercices précédents, lorsque des montants ont été affectés aux opérations de désendettement41. Depuis 2022, la logique est toute différente puisque les dotations à la CDP ont été financées intégralement par le budget général, et non par les ressources propres du CAS.
 
-###### Tableau n° 11 : couverture des opérations de désendettement par des produits de cessions (en M€)
-
 <!-- tableau id=p040-t484 pages=40 -->
-Tableau n° 11 : couverture des opérations de désendettement par des produits de cessions (en M€)
+- **Titre** : Tableau n° 11 : couverture des opérations de désendettement par des produits de cessions (en M€)
 
 |  | 2007 | 2008 | 2014 | 2015 | 2017 | 2018 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -952,9 +928,9 @@ Tableau n° 11 : couverture des opérations de désendettement par des produits 
 | Cumul désendettement |  |  |  |  |  |  |  |  | 21 113 |
 | + | 3 526 | 3 667 | 5 167 | 5 967 | 6 067 | 6 167 | 8 052 | 14 640 |  |
 | Dont État | 100 | 100 | 1 600 | 2 400 | 2 400 | 2 400 | 4 285 | 10 871 | 17 346 |
-<!-- /tableau -->
 
-Source : rapports annuels de performance, APE, traitement Cour des comptes
+- **Source** : rapports annuels de performance, APE, traitement Cour des comptes
+<!-- /tableau -->
 
 [^41]: 41 En 2007, l’ERAP a fait l’objet d’une opération de désendettement à hauteur de 3 386 M€ ainsi que Charbonnage de France pour 40 M€. En 2008, seul l’ERAP a fait l’objet d’une opération de désendettement par dotation. Enfin, en 2017 et 2018, le désendettement à hauteur de 200 M€ a fait l’objet d’une dotation au CEA depuis le programme 732.
 
@@ -1225,10 +1201,8 @@ ANNEXES
 
 53
 
-###### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p053-t159 pages=53 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

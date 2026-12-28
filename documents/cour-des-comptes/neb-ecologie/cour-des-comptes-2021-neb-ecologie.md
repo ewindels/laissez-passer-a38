@@ -190,10 +190,8 @@ S’agissant des années 2021 et 2022, il convient de souligner les interactions
 <!-- p. 11 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 11 -->
 
-###### Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2020 et 2021 (en M€)
-
 <!-- tableau id=p011-t209 pages=11 -->
-Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2020 et 2021 (en M€)
+- **Titre** : Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2020 et 2021 (en M€)
 
 | (en M€) | Autorisations d’engagements › LFI 2020 | Autorisations d’engagements › LFI 2021 | Autorisations d’engagements › Evol périmètre courant | Autorisations d’engagements › Evol périmètre constant | Crédits de paiement › LFI 2020 | Crédits de paiement › LFI 2021 | Crédits de paiement › Evol périmètre courant | Crédits de paiement › Evol périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -213,9 +211,9 @@ Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à p�
 | Total Mission | 13 198,40 | 21 264,57 | 61,11% | 2,53% | 13 246,01 | 20 729,40 | 56,50% | -0,30% |
 | dont HT2 | 10 464,85 | 18569,15 | 77,44% | 3.55% | 10 512,47 | 18 033,99 | 71,55% | -0,01% |
 | dont T2 | 2 733,55 | 2695,42 | -1,40% | -1,40% | 2 733,55 | 2 695,42 | -1,40% | -1,40% |
-<!-- /tableau -->
 
-Source : Cour des comptes – les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2020 au format 2021, en tenant compte des mesures de périmètre et des transferts observés en LFI 2021.
+- **Source** : Cour des comptes – les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2020 au format 2021, en tenant compte des mesures de périmètre et des transferts observés en LFI 2021.
+<!-- /tableau -->
 
 Le programme 113 – Paysages, eau et biodiversité connaît une hausse importante de 17,06 % en AE et 13,5 % en CP, après une hausse modérée en LFI 2020 de 0,86 % en CP. En l’absence de mesures de périmètre, cette hausse est notamment liée à la revalorisation de la SCSP de l’Office français de la biodiversité (+ 10 M€) et de certains dispositifs en matière de biodiversité, tels que la politique de la forêt et le renforcement des aires protégées.
 
@@ -267,10 +265,8 @@ Au total, la réserve initiale s’est élevée à 379,6 M€ en CP hors titre 2
 
 Rapporté à l’ensemble des crédits ouverts en LFI 2021 (P.355 inclus), le montant total des mises en réserve s’est élevé à 3,2 % en AE et 2,2 % en CP7. Le taux effectif de mise en réserve des crédits de titre 2 est au taux nominal, comme depuis 2018.
 
-###### Tableau n° 2 : Montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2013-2021)
-
 <!-- tableau id=p015-t321 pages=15 -->
-Tableau n° 2 : Montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2013-2021)
+- **Titre** : Tableau n° 2 : Montant et taux de mise en réserve initiale et de « surgel » par rapport aux crédits de LFI (2013-2021)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -284,9 +280,9 @@ Tableau n° 2 : Montant et taux de mise en réserve initiale et de « surgel » 
 | 2015 | 7,77 % | 7,74 % | 0,72 % |
 | 2014 | 7,70 % | 7,52 % | 0,86 % |
 | 2013 | 9,52 % | 9,17 % | 0,96 % |
-<!-- /tableau -->
 
-Source : Cour des comptes. A compter de 2021, le P.355 est intégré à l’assiette de calcul.
+- **Source** : Cour des comptes. A compter de 2021, le P.355 est intégré à l’assiette de calcul.
+<!-- /tableau -->
 
 [^6]: 6 Notamment pour le P.203, exonération totale des crédits destinés à SNCF Réseau et augmentation de la réserve sur une autre ligne du même programme (ligne de compensation fret) ; pour le P.205, atténuation de la mise en réserve des crédits destinés aux exonérations de charges aux armateurs de la flotte de commerce ; pour le P.217, exonération totale des loyers et des charges. 7 Un taux effectif de mise en réserve des crédits hors titre 2 de la mission est évalué à plus de 3,6 %, compte tenu des exonérations mentionnées plus haut.
 
@@ -295,10 +291,8 @@ Source : Cour des comptes. A compter de 2021, le P.355 est intégré à l’assi
 
 La totalité de la réserve (en CP) a été annulée ou libérée dans l’année, de façon semblable à 2019 et 2020. Un dégel de la réserve a notamment été mobilisé pour répondre au besoin du chèque énergie exceptionnel (P.174), au financement du congrès de l’UICN (P.113) ou dans le cadre des arbitrages de fin de gestion du P.203, en plus de financements complémentaires en LFR ; pour le P.345, le dégel intégral a permis de financer le dernier versement de la compensation CSPE aux opérateurs. Les 157 M€ d’AE restantes correspondent à la réserve sur financement du déficit des TET et ont été dégelées après la fin de gestion (cf. le paragraphe 1.2.2).
 
-###### Tableau n° 3 : Mouvements intervenus sur la réserve en 2021
-
 <!-- tableau id=p016-t333 pages=16 -->
-Tableau n° 3 : Mouvements intervenus sur la réserve en 2021
+- **Titre** : Tableau n° 3 : Mouvements intervenus sur la réserve en 2021
 
 | (En M€) | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -306,9 +300,9 @@ Tableau n° 3 : Mouvements intervenus sur la réserve en 2021
 | Total des annulations dans l’année | -33,11 | -73,03 | 0 |
 | Total des crédits libérés dans l’année | -403, 41 | -319,23 | -13,48 |
 | Total restant gelé | 157,23 | 0 | 0 |
-<!-- /tableau -->
 
-Source : MTE
+- **Source** : MTE
+<!-- /tableau -->
 
 #### B - Des reports principalement issus des fonds de concours
 
@@ -340,10 +334,8 @@ Les programmes de la mission ont été concernés par plusieurs décrets de tran
 
 #### D - Des ouvertures de crédits, en particulier pour le chèque énergie « exceptionnel »
 
-###### Tableau n° 4 : Annulations et ouvertures par programme en LFR
-
 <!-- tableau id=p018-t444 pages=18 -->
-Tableau n° 4 : Annulations et ouvertures par programme en LFR
+- **Titre** : Tableau n° 4 : Annulations et ouvertures par programme en LFR
 
 |  | Annulation ou ouverture (HT2) en M€ › AE | Annulation ou ouverture (HT2) en M€ › CP | Taux d'annulation ou d'ouverture / LFI (HT2) › AE | Taux d'annulation ou d'ouverture / LFI (HT2) › CP | Taux d’annulation ou d’ouverture › / crédits disponibles (HT2) › AE | Taux d’annulation ou d’ouverture › / crédits disponibles (HT2) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -359,9 +351,9 @@ Tableau n° 4 : Annulations et ouvertures par programme en LFR
 | Total 2021 | 590,41 | 489,57 | 2,78 % | 2,36 % | 1,91 % | 1,74 % |
 | Dont ouverture en LFR |  |  |  |  |  |  |
 |  | 663,11 | 565,50 | 3,12 % | 2,73 % | 2,15 % | 2,00 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 19 -->
@@ -467,10 +459,8 @@ En cours de gestion, hors report de crédits et fonds de concours, le principal 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 5 : évolution des crédits consommés à périmètre courant et à périmètre constant
-
 <!-- tableau id=p026-t209 pages=26 -->
-Tableau n° 5 : évolution des crédits consommés à périmètre courant et à périmètre constant
+- **Titre** : Tableau n° 5 : évolution des crédits consommés à périmètre courant et à périmètre constant
 
 |  | Crédits consommés 2020 (en M€) | Crédits consommés 2021 (en M€) | % évol 2020-2021 | % évol 2020-2021 › Périmètre › courant | % évol 2020-2021 › Périmètre › constant | Valeur évol 2020-2021 › (en M€) › Périmètre › courant | Valeur évol 2020-2021 › (en M€) › Périmètre › constant |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,9 +474,9 @@ Tableau n° 5 : évolution des crédits consommés à périmètre courant et à 
 | P 345 | 2 974,1 | 9 149,4 |  | 207,64% | 10,05% | 6175,3 | 299,0 |
 | P 355 | 400,0 | 688,8 |  | 72,20% | 72,20% | 288,8 | 288,8 |
 | Total Mission | 16 734,8 | 24 999,9 |  | 49,4% | 7,3% | 8 264,9 | 1 586,4 |
-<!-- /tableau -->
 
-Source : données Chorus : tableau Cour des comptes– les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2020 au format 2021, en tenant compte des mesures de périmètre et des transferts observés en LFI ou en exécution 2021
+- **Source** : données Chorus : tableau Cour des comptes– les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2020 au format 2021, en tenant compte des mesures de périmètre et des transferts observés en LFI ou en exécution 2021
+<!-- /tableau -->
 
 ##### 3. À périmètre constant, une augmentation des crédits due à une opération majeure
 
@@ -523,10 +513,8 @@ Les dépenses en crédits de paiement destinées aux entreprises11 représentent
 <!-- p. 29 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 29 -->
 
-###### Tableau n° 6 : répartition des dépenses d’intervention 2021 de la mission par catégorie
-
 <!-- tableau id=p029-t209 pages=29 -->
-Tableau n° 6 : répartition des dépenses d’intervention 2021 de la mission par catégorie
+- **Titre** : Tableau n° 6 : répartition des dépenses d’intervention 2021 de la mission par catégorie
 
 |  | AE › En M€ | AE › En % | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- |
@@ -538,9 +526,9 @@ Tableau n° 6 : répartition des dépenses d’intervention 2021 de la mission p
 | Transferts aux collectivités territoriales | 572,08 | 3% | 350,56 | 2% |
 | Transferts aux autres collectivités | 314,30 | 2% | 291,61 | 1% |
 | Total | 18 667,04 | 100% | 17 988,37 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 En raison du poids des transferts aux entreprises, la part des transferts aux ménages ne représente plus que 14 % des dépenses d’intervention de la mission, contre un quart en 2020. Ces derniers sont portés quasi-exclusivement par le programme 174 – Énergie, climat et après mines, et recoupent principalement cinq dispositifs : le bonus automobile (325,1 M€), la prime à la conversion (70,0 M€12), MaPrimeRénov’ (709,9 M€), le chèque énergie (1,10 Md€) et les prestations aux anciens mineurs et à leurs ayants-droit versées par l’ANGDM (249,3 M€).
 
@@ -557,18 +545,16 @@ Le montant des « transferts aux autres collectivités », de 314,3 M€ en AE e
 
 Le titre 2 représente 10,8 % des CP consommés de la mission. Les dépenses de personnel sont portées uniquement par deux des neuf programmes de la mission : le programme support 217 – Conduite et pilotage des politiques de l’écologie du développement et de la mobilité durables essentiellement et, dans une moindre mesure, le programme 181 – Prévention des risques, mais uniquement pour les emplois de l’Autorité de sûreté nucléaire (ASN).
 
-###### Tableau n° 7 : évolution 2019-2021 des crédits de personnel et des emplois de la mission
-
 <!-- tableau id=p030-t375 pages=30 -->
-Tableau n° 7 : évolution 2019-2021 des crédits de personnel et des emplois de la mission
+- **Titre** : Tableau n° 7 : évolution 2019-2021 des crédits de personnel et des emplois de la mission
 
 |  | Exécution 2019 | Exécution 2020 | LFI+ LFR 2021 transferts inclus | Exécution 2021 | % évol. 2020-2021 | % réalisation LFI-LFR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 (en M€) | 2798,93 | 2 773,99 |  | 2688,9 | -3,07 % | 99,1 % |
 | Emplois (en ETPT) | 38 865 | 38 350 | 36 438 | 36 289 | -5,37 % | 99,59 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données Ministère.
+- **Source** : Cour des comptes d’après Chorus et données Ministère.
+<!-- /tableau -->
 
 Le plafond d’emplois qui s’établit à 36 438 ETPT a été exécuté au même niveau qu’en 2020 (99,6 % au périmètre de gestion) et s’établit à 36 289 ETPT. L’écart entre le plafond d’emplois et son exécution représente moins de 1 % des emplois exécutés. Les crédits de masse salariale ont été totalement consommés.
 
@@ -588,10 +574,8 @@ Le plafond d’emplois du pôle ministériel a connu une diminution de 49 % depu
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 8 : évolution du plafond d’emplois entre 2017 et 2021
-
 <!-- tableau id=p032-t197 pages=32 -->
-Tableau n° 8 : évolution du plafond d’emplois entre 2017 et 2021
+- **Titre** : Tableau n° 8 : évolution du plafond d’emplois entre 2017 et 2021
 
 | en ETPT | 2017 | 2018 | 2019 | 2020 | 2021 | Evolution › 2020/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -599,9 +583,9 @@ Tableau n° 8 : évolution du plafond d’emplois entre 2017 et 2021
 | Transferts prévus en gestion | 667 | 242 | 30 | 1 146 | 235 | -911 |
 | Exécution du plafond d'emplois | 41 088 | 40 250 | 38 865 | 38 350 | 36 289 | -2 061 |
 | Ecart entre plafond et exécution | -970 | -320 | -538 | -151 | -149 |  |
-<!-- /tableau -->
 
-Source : Ministère. NB : Le tableau est présenté au format de gestion (soit P181+ P217+ P337 en 2015, 2016 et 2017, et P181+ P217 en 2018 à 2021). Les plafonds d’emplois résultent des LFI 2017, des LFR 2018, 2019 et 2020 et de la LFI 2021.
+- **Source** : Ministère. NB : Le tableau est présenté au format de gestion (soit P181+ P217+ P337 en 2015, 2016 et 2017, et P181+ P217 en 2018 à 2021). Les plafonds d’emplois résultent des LFI 2017, des LFR 2018, 2019 et 2020 et de la LFI 2021.
+<!-- /tableau -->
 
 Les principales raisons de la diminution du plafond d’emplois entre 2020 et 2021 (- 1 143 ETPT) sont les suivantes :
 
@@ -618,10 +602,8 @@ Le schéma d’emploi a pour sa part, évolué en cours de gestion 2021 et a ét
 <!-- p. 33 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 33 -->
 
-###### Tableau n° 9 : évolution du schéma d’emploi entre 2017 et 2021
-
 <!-- tableau id=p033-t197 pages=33 -->
-Tableau n° 9 : évolution du schéma d’emploi entre 2017 et 2021
+- **Titre** : Tableau n° 9 : évolution du schéma d’emploi entre 2017 et 2021
 
 | Schéma d'emploi en ETP | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -629,9 +611,9 @@ Tableau n° 9 : évolution du schéma d’emploi entre 2017 et 2021
 | dont sorties pour retraite | 1 671 | 1 524 | 1 417 | 1 328 | 1 465 | 1387 |
 | Entrées | 2 631 | 2 437 | 2 377 | 2 339 | 2 348 | 2740 |
 | Variation des ETP (entrées moins sorties totales) | -722 | -801 | -811 | -775 | -779 | -744 |
-<!-- /tableau -->
 
-Source : Ministère. NB : sur le programme 181 (porteur des effectifs de l’Autorité de sûreté nucléaire), l’exécution 2021 voit des sorties équilibrées par les entrées à 1 ETP près.
+- **Source** : Ministère. NB : sur le programme 181 (porteur des effectifs de l’Autorité de sûreté nucléaire), l’exécution 2021 voit des sorties équilibrées par les entrées à 1 ETP près.
+<!-- /tableau -->
 
 Depuis 2013, le ministère a toujours systématiquement respecté (voire sur-exécuté certaines années), les objectifs qui lui étaient assignés en matière de réduction d’effectifs.
 
@@ -639,10 +621,8 @@ Depuis 2013, le ministère a toujours systématiquement respecté (voire sur-ex�
 
 La déqualification de la structure des emplois (ou « dépyramidage », correspondant à un moindre recrutement d’agents de catégorie A que prévu et à des recrutements d’agents de catégorie B et C excédentaires), qui avait repris en 2020, s’est poursuivie en 2021, malgré un schéma d’emploi initial visant à limiter ce phénomène.
 
-###### Tableau n° 10 : réalisation du schéma d’emploi par catégorie d’emplois en 2021 (en ETP)
-
 <!-- tableau id=p033-t474 pages=33 -->
-Tableau n° 10 : réalisation du schéma d’emploi par catégorie d’emplois en 2021 (en ETP)
+- **Titre** : Tableau n° 10 : réalisation du schéma d’emploi par catégorie d’emplois en 2021 (en ETP)
 
 | Catégories | Schéma d’emploi initial | Exécution du schéma | Différence schéma exécuté/ initial |
 | --- | --- | --- | --- |
@@ -652,19 +632,17 @@ Tableau n° 10 : réalisation du schéma d’emploi par catégorie d’emplois e
 | TOTAL en ETP | -779 | -744 | 35 |
 <!-- /tableau -->
 
-###### Tableau n° 11 : écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2014-2021)
-
 <!-- tableau id=p033-t611 pages=33 -->
-Tableau n° 11 : écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2014-2021)
+- **Titre** : Tableau n° 11 : écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2014-2021)
 
 | Catégories | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Total 2014-21 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | -200 | -20 | -30 | -127 | -144 | 29 | -117 | -72 | -681 |
 | B | -128 | -108 | -25 | -37 | 71 | -59 | -14 | -44 | -344 |
 | C | 312 | 125 | 155 | 163 | 118 | 25 | 118 | 151 | 1167 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère.
+- **Source** : Cour des comptes, d’après ministère.
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -686,19 +664,17 @@ Les dépenses de fonctionnement courant représentent 3,2 % des AE et 3,5 % des 
 <!-- p. 35 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 35 -->
 
-###### Tableau n° 12 : répartition des dépenses de fonctionnement de la mission par catégories
-
 <!-- tableau id=p035-t210 pages=35 -->
-Tableau n° 12 : répartition des dépenses de fonctionnement de la mission par catégories
+- **Titre** : Tableau n° 12 : répartition des dépenses de fonctionnement de la mission par catégories
 
 |  | AE | AE › En M€ | AE | AE › En % | CP | CP › En M€ | CP | CP › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public | 1 476,54 |  | 65% |  | 1 476,17 |  | 63% |  |
 | Fonctionnement courant | 806,01 |  | 35% |  | 883,77 |  | 37% |  |
 | Total | 2 282,55 |  |  |  | 2 359,94 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 L’augmentation en AE est due principalement aux conséquences tirées de l’imputation des dépenses relatives au programme immobilier du ministère en titre 5 au sein du programme 217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables. Une baisse de 340,6 M€ avait été enregistrée sur le programme 217 en 2020 pour cette raison. En neutralisant cette baisse, les crédits en AE sont relativement similaires à la gestion précédente.
 
@@ -747,10 +723,8 @@ Le niveau reste donc maîtrisé. S’agissant du programme 203, le montant indiq
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2019 -2021
-
 <!-- tableau id=p038-t209 pages=38 -->
-Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2019 -2021
+- **Titre** : Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2019 -2021
 
 | En M € | 2019 › CAP auto. | 2019 › CAP compl. + suppl . | 2019 › Total CAP | 2020 › CAP auto. | 2020 › CAP compl. + suppl . | 2020 › Total CAP | 2021 (provisoire) › CAP auto. | 2021 (provisoire) › CAP compl. + suppl. | 2021 (provisoire) › Total CAP | Évolution 2021/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -764,9 +738,9 @@ Tableau n° 13 : Montant total des charges à payer automatiques, complémentair
 | P 345 | 2,55 | 396,32 | 398,88 | 0 | 486,7 | 486,7 | 0 | 0 | 0 | -100% |
 | P 355 | s.o. | s.o. | s.o. | s.o. | s.o. | s.o. | 0 | 0 | 0 | - |
 |  | 54,91 | 512,66 | 567,57 | 102,5 | 540,1 | 642,6 | 94 | 21,69 | 115,69 | -82% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MTE.
+- **Source** : Cour des comptes, d’après MTE.
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 39 -->
@@ -775,10 +749,8 @@ Source : Cour des comptes, d’après MTE.
 
 Fin 2021, les restes à payer (RAP) sont en hausse de 802 M€ (estimation) et atteignent 6,93 Md€, contre 6,15 Md€ en 2020 (+ 13 %).
 
-###### Tableau n° 14 : Évolution du montant des restes à payer (en M€)
-
 <!-- tableau id=p039-t273 pages=39 -->
-Tableau n° 14 : Évolution du montant des restes à payer (en M€)
+- **Titre** : Tableau n° 14 : Évolution du montant des restes à payer (en M€)
 
 | En M€ | 2020 | Evolution 2021 (est.) | 2021 (est.) | Evol. 2020-2021 en % | % de la mission | % de la LFI HT2 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -792,9 +764,9 @@ Tableau n° 14 : Évolution du montant des restes à payer (en M€)
 | P.345 | 38,28 | -38,28 | 0,00 | -100,0 % | 0,0 % | 0 % |
 | P.355 | - | - | - | - | - | - |
 | Total mission hors 355 | 6 124,61 | 932,47 | 7 057,08 | 15,2 % | 100,0 % | 35 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données MTE et PAP 2022, l’évaluation la plus récente pour l’année 2021 par programme étant retenue. * Une valeur de 429 M€ est présentée par le responsable de programme en appliquant un taux de chute de 208 M€ sur les campagnes du chèque énergie 2020 et 2021 ; cette appréciation n’est pas retenue à ce stade.
+- **Source** : Cour des comptes d’après les données MTE et PAP 2022, l’évaluation la plus récente pour l’année 2021 par programme étant retenue. * Une valeur de 429 M€ est présentée par le responsable de programme en appliquant un taux de chute de 208 M€ sur les campagnes du chèque énergie 2020 et 2021 ; cette appréciation n’est pas retenue à ce stade.
+<!-- /tableau -->
 
 Le programme 203 représente plus des deux tiers des restes à payer de la mission ; comme les années précédentes, ils excèdent les crédits de paiements ouverts en LFI ; la hausse observée reflète l’augmentation des engagements permis par le plan de relance (cf. 2.). Le programme 181 connaît une forte hausse qui reflète la rebudgétisation du FPRNM. L’évolution du programme 174 est toujours marquée par la conduite de programme dont le pilotage génère des restes à payer (dont le chèque énergie et MaPrimeRénov’). Le programme 345 ne présente plus de restes à payer car il a à la fois changé de périmètre et depuis le 1er janvier 2021 ne porte que des dépenses qui s’exécutent en autorisations d’engagement et crédits de paiement égaux.
 
@@ -960,10 +932,8 @@ Le gouvernement s’est appuyé sur ces dispositifs pour amplifier le soutien à
 <!-- p. 51 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 51 -->
 
-###### Tableau n° 15 : Synthèse sur les bonus et primes à la conversion en 2021, comparaison avec 2020, utilisation des crédits de paiement
-
 <!-- tableau id=p051-t209 pages=51 -->
-Tableau n° 15 : Synthèse sur les bonus et primes à la conversion en 2021, comparaison avec 2020, utilisation des crédits de paiement
+- **Titre** : Tableau n° 15 : Synthèse sur les bonus et primes à la conversion en 2021, comparaison avec 2020, utilisation des crédits de paiement
 
 | Prime à la conversion | Prévu 2021* | Réalisé 2021 (174, 362, ASP) | Variation prévue 2021/réalisé 2021 | Réalisé 2020 | Variation réalisé 2021/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -980,9 +950,9 @@ Tableau n° 15 : Synthèse sur les bonus et primes à la conversion en 2021, com
 | Dont 174 |  | 429 |  |  |  |
 | Dont trésorerie ASP |  | 53 |  |  |  |
 | Nombre bénéficiaires | 197 000 | 270 214 | 37 % | 117 196 | 131 % |
-<!-- /tableau -->
 
-Source : DGEC * en loi de finances initiales. NB 1 : la trésorerie ASP correspond à des crédits déjà délégués à l’ASP et mobilisés pour assurer les paiements. NB 2 : parmi l’ensemble de ces primes, 55 % des véhicules acquis sont des véhicules électriques ou hybrides rechargeables (26 % en 2020).
+- **Source** : DGEC * en loi de finances initiales. NB 1 : la trésorerie ASP correspond à des crédits déjà délégués à l’ASP et mobilisés pour assurer les paiements. NB 2 : parmi l’ensemble de ces primes, 55 % des véhicules acquis sont des véhicules électriques ou hybrides rechargeables (26 % en 2020).
+<!-- /tableau -->
 
 La prévision de dépenses sur ce dispositif est confrontée à la difficulté d’anticiper les évolutions du marché automobile et les réactions des consommateurs. Les mesures en direction des poids lourds et autobus électriques, innovantes et sur un marché encore à structurer, ont suscité peu de demandes à ce stade (moins de cinquante) mais représentent tout de même une dépense de près de 5 M€. Hors mesures liées à la crise, les montants collectés au titre du malus et les dépenses au titre des aides sont du même ordre.
 
@@ -1029,19 +999,17 @@ La LFI prévoyait des crédits à hauteur de 740 M€ en AE et en CP. Il faut to
 
 Les crédits consommés sont en nette augmentation par rapport à 2020 (+ 185,3 %), à la fois du fait de l’extinction du CITE et de l’extension des conditions d’éligibilité à la prime de transition énergétique ; sur le seul programme 174, l’augmentation est significative mais plus mesurée (+ 55,8 %).
 
-###### Tableau n° 16 : crédits consacrés à MaPrimeRénov’ au sein du budget général de l’État (2020-2021)
-
 <!-- tableau id=p054-t559 pages=54 -->
-Tableau n° 16 : crédits consacrés à MaPrimeRénov’ au sein du budget général de l’État (2020-2021)
+- **Titre** : Tableau n° 16 : crédits consacrés à MaPrimeRénov’ au sein du budget général de l’État (2020-2021)
 
 |  | LFI 2021 | Exécuté 2021 | Variation | Exécuté 2020 | Variation 2021/2020 |
 | --- | --- | --- | --- | --- | --- |
 | Montant (M€) | 1 855 | 1298 | -30,0 % | 455 | \+ 185,3 % |
 | Dont 174 | 740 | 709 | -4,2 % | 455 | \+ 55,8 % |
 | Dont 362 | 1 115 | 589 | -47,2 % | 0 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^37]: 37 S’agissant du P362, le ministère conteste ces chiffres, arguant d’une meilleure exécution (1,41 Md€ d’AE consommées pour 1,44 Md€ d’AE ouvertes en 2021), en contradiction avec les documents budgétaires, et sans apporter d’éléments étayant cette rectification.
 
@@ -1050,19 +1018,17 @@ Source : Cour des comptes
 
 Pour comparer les exercices 2020 et 2021, il faut toutefois ajouter la dépense fiscale du CITE, dont l’objet est le même que la prime de transition énergétique. On constate que l’accroissement est plus limité (+ 3,8 %), signe que l’augmentation des crédits affichée grâce au Plan de relance doit être fortement nuancée.
 
-###### Tableau n° 17 : crédits budgétaires et dépense fiscale consacrés à la rénovation énergétique (2020-2021)
-
 <!-- tableau id=p055-t281 pages=55 -->
-Tableau n° 17 : crédits budgétaires et dépense fiscale consacrés à la rénovation énergétique (2020-2021)
+- **Titre** : Tableau n° 17 : crédits budgétaires et dépense fiscale consacrés à la rénovation énergétique (2020-2021)
 
 | En M€ | Prévisionnel 2021 MPR + CITE | Prévisionnel 2020 MPR + CITE | Variation 2021/2020 |
 | --- | --- | --- | --- |
 | Montant | 1 598 | 1 539 | \+ 3,8 % |
 | Dont MPR | 1 298 | 455 |  |
 | Dont CITE | 300 | 1 084 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’articulation concrète entre les crédits communs et ceux du Plan de relance n’est pas claire. D’après les documents budgétaires et une convention entre l’Etat et l’ANAH du 20 avril 2021, la clé de répartition devait permettre une distinction entre les dépenses de rénovation pour les publics déjà bénéficiaires de MaPrimeRénov’ en 2020 (principalement les ménages modestes et très modestes), au titre des crédits de droit commun portés par le programme 174, et les dépenses pour les nouveaux publics, intégrés au sein du programme 362. Ce n’est que dans un second temps que les crédits « relance » pouvaient être destinés aux anciens bénéficiaires.
 
@@ -1087,10 +1053,8 @@ Le périmètre du programme a évolué de manière significative en 2021 avec la
 
 Les actions provenant du CAS TE ont été réparties comme suit entre le programme 345 et le programme 174 :
 
-###### Tableau n° 18 : répartition des dépenses auparavant portées par le CAS TE entre les programmes 174 et 345
-
 <!-- tableau id=p056-t580 pages=56 -->
-Tableau n° 18 : répartition des dépenses auparavant portées par le CAS TE entre les programmes 174 et 345
+- **Titre** : Tableau n° 18 : répartition des dépenses auparavant portées par le CAS TE entre les programmes 174 et 345
 
 |  | P. 174 | P. 345 |
 | --- | --- | --- |
@@ -1101,9 +1065,9 @@ Tableau n° 18 : répartition des dépenses auparavant portées par le CAS TE en
 | › Frais d’intermédiation compte TE |  | X |
 | ›› Développement des interconnexions | X |  |
 | ›› Etudes techniques, financières et juridiques préalables aux appels d’offres d’éoliennes en mer | X |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 57 -->
@@ -1624,10 +1588,8 @@ Février 2018, Rapport public annuel, tome 1 : Le regroupement immobilier des se
 
 88 COUR DES COMPTES
 
-#### Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p088-t202 pages=88 -->
-Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1637,7 +1599,7 @@ Annexe n° 2 Suivi des recommandations formulées au titre de l’exécution bud
 <!-- p. 89 -->
 
 <!-- tableau id=p089-t176 pages=89 -->
-MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 89
+- **Titre** : MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 89
 
 |  |  | S’agissant de l’AFITF, je tiens à vous préciser que les PAP et RAP actuels du P203 contiennent, au moins partiellement, les éléments demandés. En effet la partie « opérateur » des PAP et RAP donne un compte rendu des financements prévus (PAP) et mis en place (RAP) par l’agence. Le bilan détaillé de l’exercice pour l’AFITF est un document public disponible : https://www.afit-france.fr/rapports-dactivite-40. Par ailleurs, s’agissant des crédits fonds de concours du P203 versés par l’agence, les PAP et les RAP actuels donnent également des éléments de prévision et de réalisation. Enfin, en application de l’article 3.II de la Loi d’Orientation des Mobilités, un rapport annuel présentant ces éléments doit être élaboré et remis au Parlement. Pour 2021, ce rapport a été constitué par la DGITM et remis au Secrétariat Général du Gouvernement. Cependant afin de clarifier le rôle de l’AFITF dans le cadre de PAP/RAP, cette recommandation sera mise en œuvre pour le prochain RAP concernant l’année 2021. Dans la partie opérateur de l’AFITF un tableau de synthèse reprendra de façon exhaustive les investissements mis en place par l’agence. |  |  |
 | --- | --- | --- | --- | --- |
@@ -1657,7 +1619,7 @@ contrôlée des charges. Par ailleurs, bien qu’ayant annoncé réfléchir aux 
 <!-- p. 91 -->
 
 <!-- tableau id=p091-t176 pages=91 -->
-MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 91
+- **Titre** : MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 91
 
 |  |  | écart de 3Md€ entre les charges pour 2021 et pour 2022). Les dispositions actuelles ont en effet l’avantage de lisser les variations en gestion glissante avec, au besoin et conformément à l’interprétation de l’article R.121-31, des ajustements en LFR basés sur les reprévisions de la CRE. En effet, la DGEC tient à rappeler que l’ouverture de crédits en LFR 2020 de 470,4 M€ pour anticiper la hausse des charges payables en 2021 en raison de l’évolution à la baisse des prix de l’énergie fin 2019 et en 2020, a eu pour but légitime de limiter une dérive trop importante du report de charges et d’éviter de faire peser une trop lourde augmentation des charges sur la trésorerie d’EDF. A défaut de prise en compte en LFR, les sous-compensations au titre des années antérieures pouvaient impacter très sensiblement la soutenabilité des budgétisations LFI des années suivantes uniquement fondées sur une évaluation au titre des charges prévisionnelles de l’année considérée. A contrario, l’augmentation des prix de l’énergie en 2021 a engendré une baisse des charges. Toutefois, il a été jugé opportun d’annuler aucun crédit sur le P345 en LFR 2021 pour réduire le report de charges du dernier versement de 2021 en janvier 2022. |  |
 | --- | --- | --- | --- |
@@ -1667,7 +1629,7 @@ MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 91
 <!-- p. 92 -->
 
 <!-- tableau id=p092-t176 pages=92 -->
-92 COUR DES COMPTES
+- **Titre** : 92 COUR DES COMPTES
 
 |  | bonus-malus automobile et d’aide à la conversion à une étude d’impact et approfondir l’évaluation de l’efficacité environnementale des dispositifs. (Recommandation réitérée) |  | La Cour constate que le CGDD a conduit de façon répétée des travaux d’évaluation sur la prime à la conversion (2018, 2019 et 2020). Le comité d’évaluation du plan de relance vient de lancer un appel à projets pour approfondir cette évaluation et l’élargir au bonus. Cependant, l’appropriation des résultats de ces travaux dans le pilotage des dispositifs n’apparaît pas clairement. En outre, l’évaluation ex-ante des modifications répétées du dispositif reste indiscernable. |  |
 | --- | --- | --- | --- | --- |
@@ -1705,10 +1667,8 @@ Pour mémoire, la NEB relative au compte d’affectation spéciale « service na
 
 #### Annexe n° 4 Impact de la crise sanitaire en M€
 
-###### Tableau n° 19 : dépenses supplémentaires en M€
-
 <!-- tableau id=p097-t225 pages=97-98 -->
-Tableau n° 19 : dépenses supplémentaires en M€
+- **Titre** : Tableau n° 19 : dépenses supplémentaires en M€
 
 | Prog. | Intitulé de la dépense | CP 2020 | CP 2021 | Commentaire 2021 |
 | --- | --- | --- | --- | --- |
@@ -1737,10 +1697,8 @@ Tableau n° 19 : dépenses supplémentaires en M€
 
 Source : MTE, estimation Cour des comptes
 
-###### Tableau n° 20 : moindres dépenses en M€
-
 <!-- tableau id=p098-t531 pages=98-99 -->
-Tableau n° 20 : moindres dépenses en M€
+- **Titre** : Tableau n° 20 : moindres dépenses en M€
 
 | Programme | Intitulé de la dépense | CP 2020 | CP 2021 | Commentaire 2021 |
 | --- | --- | --- | --- | --- |
@@ -1768,10 +1726,8 @@ Source : MTE, estimation Cour des comptes
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
 
-#### Annexe n° 5 Répartition des transferts des crédits provenant du CAS Transition énergétique entre les programmes 345 et 174
-
 <!-- tableau id=p100-t230 pages=100 -->
-Annexe n° 5 Répartition des transferts des crédits provenant du CAS Transition énergétique entre les programmes 345 et 174
+- **Titre** : Annexe n° 5 Répartition des transferts des crédits provenant du CAS Transition énergétique entre les programmes 345 et 174
 
 |  | Actions du programme (exercice 2021) | Transfert en | Transfert en |
 | --- | --- | --- | --- |
@@ -1897,10 +1853,8 @@ Le troisième rapport du CGCSPE affine ces montants d’engagement. Il évalue l
 <!-- p. 107 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 107 -->
 
-###### Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 202074
-
 <!-- tableau id=p107-t209 pages=107 -->
-Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 202074
+- **Titre** : Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 202074
 
 | M€ (euros courants) | + | Scénario 56 › Total soutien | Scénario 56 › Reste à payer | Scénario 42 › Total soutien | Scénario 42 › Reste à payer |
 | --- | --- | --- | --- | --- | --- |
@@ -1917,9 +1871,9 @@ Tableau n° 21 : évaluation de l’impact financier des engagements existants �
 |  | TOTAL EnR électriques et cogénération | 141 959 | 97 116 | 159 016 | 114 173 |
 | Biométhane injecté |  | 11 411 | 10 983 | 12 625 | 12 197 |
 |  | TOTAL | 153 370 | 108 099 | 171 641 | 126 370 |
-<!-- /tableau -->
 
-Source : Rapport du Comité de gestion des charges de service public de l’énergie sur la gestion 2020. Base de données CRE et MTE.
+- **Source** : Rapport du Comité de gestion des charges de service public de l’énergie sur la gestion 2020. Base de données CRE et MTE.
+<!-- /tableau -->
 
 Les engagements pris par l’État au cours de l’année 2020 se situent entre 7,4 et 10,3 Md€ pour les énergies renouvelables électriques, tous dispositifs confondus, soit 1,4 à 1,8 Md€ de plus que ceux pris au cours de l’année précédente, et un peu moins de 4 Md€ pour le biométhane.
 
@@ -1952,10 +1906,8 @@ A – Des transferts entre programme 203 et domaine ferroviaire
 
 Les redevances d’accès au réseau versées au titre des trains express régionaux (TER) et au titre des Intercités ou « trains d’équilibre du territoire » (TET) et la compensation Fret constituent à elles seules 32 % des dépenses du programme 203 (recapitalisation de la SCNF comprise). Ces dépenses, obligatoires pour l’État, ont été intégralement payées en 2021. Le transfert entre concours TET et TER correspond à la prise en compte des transferts de lignes TET vers les TER.
 
-###### Tableau n° 22 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national) – montants en M€
-
 <!-- tableau id=p110-t377 pages=110 -->
-Tableau n° 22 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national) – montants en M€
+- **Titre** : Tableau n° 22 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national) – montants en M€
 
 | Domaine fonctionnel | LFI 2021 | Annu-lation | Transfert | Dépense 2021 | Taux/LFI 2021 | Dépense 2020 | Évolution 2021/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1963,9 +1915,9 @@ Tableau n° 22 : Principaux concours du programme 203 à la SNCF (hors subventio
 | 41-03 Subvention SNCF réseau (TET) | 260,5 | - | 260,3 | 520,8 | 199,92% | 253,1 | 105,77% |
 | 41-05 Compensation fret | 110,4 | - | 79,4 | 189,8 | 171,92% | 149,0 | 27,38% |
 | Total | 2 464,8 | 0 | 79,4 | 2 544,2 | 103,22% | 2332,2 | 9,09% |
-<!-- /tableau -->
 
-Source : MTE et Chorus
+- **Source** : MTE et Chorus
+<!-- /tableau -->
 
 Aux dépenses d’intervention suivies en 2020 s’ajoutent en 2021 d’autres dépenses qui renforcent le caractère « ferroviaire » du programme 203 :
 
@@ -1980,17 +1932,15 @@ Depuis 2017, le programme 203 sert de véhicule au reversement à SNCF Réseau d
 
 Elle prend la forme d’un fonds de concours, versé au programme 203, qui le reverse en intégralité à SNCF Réseau (Cf. NEB EDMD 2020 pour la critique de la Cour sur ce circuit).
 
-###### Tableau n° 23 : Subvention des investissements de régénération du réseau ferré national (provenant du dividende) en M€
-
 <!-- tableau id=p111-t260 pages=111 -->
-Tableau n° 23 : Subvention des investissements de régénération du réseau ferré national (provenant du dividende) en M€
+- **Titre** : Tableau n° 23 : Subvention des investissements de régénération du réseau ferré national (provenant du dividende) en M€
 
 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 (prévisions) |
 | --- | --- | --- | --- | --- | --- |
 | 295,70 | 274 | 537 | 762 | 0 | 111 |
-<!-- /tableau -->
 
-Source : Ministère des transports et JPE (justification au premier euro) 2022
+- **Source** : Ministère des transports et JPE (justification au premier euro) 2022
+<!-- /tableau -->
 
 B – Les investissements routiers dans le programme 203
 
@@ -2009,10 +1959,8 @@ Source : Cour des Comptes, d’après restitution Chorus. La modification de nom
 
 Les dépenses en entretien routier et en régénération routière, en titre 5, sont en légère hausse avec 533,0 M€ en AE et en CP à 491,1 M€ en CP. L’entretien routier (action 203-04-02) avec 325,0 M€ en CP (tous titres), connaît une hausse de 6% par rapport à 2020 mais reste en deçà de son niveau de 2019.
 
-###### Tableau n° 24 : dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
-
 <!-- tableau id=p112-t582 pages=112 -->
-Tableau n° 24 : dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
+- **Titre** : Tableau n° 24 : dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
 
 |  | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2022,18 +1970,16 @@ Tableau n° 24 : dépenses en faveur de la route, hors développement routier, t
 | › 5 | 488,9 | 508,9 | 504,9 | 515,6 | 505,4 | 469,2 | 533,0 | 491,1 |
 | › 6 | 6,7 | 6,7 | 5,7 | 6,1 | 5,5 | 5,5 | 10,6 | 9,8 |
 | › total | 812 | 814,4 | 869,3 | 838,7 | 866,8 | 802,1 | 916,2 | 871,5 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après restitution Chorus au 19/01/2022
+- **Source** : Cour des Comptes, d’après restitution Chorus au 19/01/2022
+<!-- /tableau -->
 
 <!-- p. 113 -->
 
 MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 113
 
-#### Annexe n° 10 État des lieux des contrats d’objectifs et de performance des opérateurs
-
 <!-- tableau id=p113-t202 pages=113 -->
-Annexe n° 10 État des lieux des contrats d’objectifs et de performance des opérateurs
+- **Titre** : Annexe n° 10 État des lieux des contrats d’objectifs et de performance des opérateurs
 
 | Programme Opérateurs P 217 Ecole nationale des Ponts et Chaussées (ENPC) Ecole nationale des travaux publics de l’Etat (ENTPE) P 203 Agence de financement des infrastructures de transport de France (AFITF ) Voies navigables de France (VNF) Etablissement public de sécurité ferroviaire (EPSF ) Société du Grand Paris (SGP) P 159 Institut national de l'information géographique et forestière (IGN) Météo-France Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (CEREMA) | Statut de l'établissement EPSCP EPSCP EPA EPIC EPA EPIC EPA EPA EPA | Existence d'un COP oui oui oui oui oui non Oui Oui non | Signature en 2020 X | Signature en 2021 X X | Commentaires En cours de renouvellement. | Financement Taxe affectée SCSP taxe affectée |
 | --- | --- | --- | --- | --- | --- | --- |

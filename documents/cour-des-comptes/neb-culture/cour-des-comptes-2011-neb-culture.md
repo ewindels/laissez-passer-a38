@@ -221,10 +221,8 @@ A périmètre constant (sur la base de la maquette budgétaire de 2011), la dota
 
 ##### Présentation synthétique des crédits de la mission Culture en 2011 (en
 
-##### AE)
-
 <!-- tableau id=p013-t233 pages=13 -->
-AE)
+- **Titre** : AE)
 
 | Programmes |  | Programmes | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- | --- |
@@ -242,10 +240,8 @@ AE)
 
 ##### Présentation synthétique des crédits de la mission Culture en 2011 (en
 
-##### CP)
-
 <!-- tableau id=p013-t481 pages=13 -->
-CP)
+- **Titre** : CP)
 
 | Programmes |  | Programmes | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › LFI | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Crédits de paiement (CP) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- | --- |
@@ -384,10 +380,8 @@ Concernant les charges à payer fin 2011, la fiabilité des informations s’est
 
 ##### Fin 2011, les charges à payer de la mission Culture se sont établies à 39,54 M€, en forte hausse par rapport à celles constatées fin 2010, dont le caractère incertain doit toutefois être rappelé.
 
-##### Les charges à payer de la mission Culture
-
 <!-- tableau id=p022-t264 pages=22 -->
-Les charges à payer de la mission Culture
+- **Titre** : Les charges à payer de la mission Culture
 
 | En millions d’euros | Fin 2010 | Fin 2011 |
 | --- | --- | --- |
@@ -544,10 +538,8 @@ Selon les données fournies par le ministère6, environ 60 % des reliquats (127,
 
 correspondent à des crédits non engagés et non reportables7. Au total, les AE reportables de droit ou faisant l’objet d’une demande de report sur 2012 représentent 148,33 M€, soit 69,3 % des AE non employées en 2011.
 
-##### Analyse détaillée des reliquats d’AE fin 2011
-
 <!-- tableau id=p030-t246 pages=30 -->
-Analyse détaillée des reliquats d’AE fin 2011
+- **Titre** : Analyse détaillée des reliquats d’AE fin 2011
 
 | En millions d’euros | P175 | P131 | P224 | Total mission |
 | --- | --- | --- | --- | --- |
@@ -592,7 +584,7 @@ La direction générale de la création artistique a rencontré en 2011, en part
 <!-- p. 33 -->
 
 <!-- tableau id=p033-t164 pages=33 -->
-MISSION CULTURE 33 Programmation et exécution des crédits en 2011 – Autorisations d’engagement (en M€)
+- **Titre** : MISSION CULTURE 33 Programmation et exécution des crédits en 2011 – Autorisations d’engagement (en M€)
 
 | AE en M€ › Mission Culture | LFI › Total | LFI › Dont titre 2 | Reports (dont AENE) › Total | Reports (dont AENE) › Dont titre 2 | LFR › Total | LFR › Dont titre 2 | Mouvements administratifs en gestion (transferts, virements, annulations) › Total | Mouvements administratifs en gestion (transferts, virements, annulations) › Dont titre 2 | Fonds de concours et attributions de produits › Total | Fonds de concours et attributions de produits › Dont titre 2 | Crédits ouverts › Total | Crédits ouverts › Dont titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,10 +598,8 @@ MISSION CULTURE 33 Programmation et exécution des crédits en 2011 – Autorisa
 
 ###### MISSION CULTURE 34
 
-##### Programmation et exécution des crédits en 2011 - Crédits de paiement (en M€)
-
 <!-- tableau id=p034-t182 pages=34 -->
-Programmation et exécution des crédits en 2011 - Crédits de paiement (en M€)
+- **Titre** : Programmation et exécution des crédits en 2011 - Crédits de paiement (en M€)
 
 | CP en M€ › Mission Culture | LFI › Total | LFI › Dont titre 2 | Reports › Total | Reports › Dont titre 2 | LFR › Total | LFR › Dont titre 2 | Mouvements administratifs en gestion (transferts, virements, annulations) › Total | Mouvements administratifs en gestion (transferts, virements, annulations) › Dont titre 2 | Fonds de concours et attributions de produits › Total | Fonds de concours et attributions de produits › Dont titre 2 | Crédits ouverts › Total | Crédits ouverts › Dont titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,10 +645,8 @@ Cette mesure annoncée en 2009 par le Président de la République a pris effet 
 
 ##### Compensation versées par le ministère au titre de la gratuité
 
-##### (en M€)
-
 <!-- tableau id=p036-t276 pages=36 -->
-(en M€)
+- **Titre** : (en M€)
 
 | Bénéficiaires | 2009 (8 mois) | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -764,10 +752,8 @@ Il peut être d’ores et déjà relevé que le PLF 2012 prévoit un rehaussemen
 
 L’impact de la règle de non-renouvellement d’un départ à la retraite sur deux au cours des trois exercices de la programmation budgétaire 2009-2011, celle-ci étant déterminée sur la base d’une estimation a priori10,  a été moins important qu’il n’aurait été le cas sur la base des départs effectivement réalisés. L’écart sur le triennat en faveur du ministère est de 198 ETP, comme le montre le tableau suivant.
 
-##### La règle du "1 sur 2" - Impact sur les effectifs
-
 <!-- tableau id=p041-t567 pages=41 -->
-La règle du "1 sur 2" - Impact sur les effectifs
+- **Titre** : La règle du "1 sur 2" - Impact sur les effectifs
 
 | Exécution du schéma d'emplois en ETP | 2009 | 2010 | 2011 | Triennal 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -788,18 +774,16 @@ La règle du "1 sur 2" - Impact sur les effectifs
 | Ecart | -107 | -71 | -93 | -271 |
 | "1 sur 2" théorique | -134 | -163 | -172 | -469 |
 | Ecart avec le "1 sur 2" théorique en ETP | 27 | 92 | 79 | 198 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données du ministère de la culture et de la communication
+- **Source** : Cour des comptes à partir des données du ministère de la culture et de la communication
+<!-- /tableau -->
 
 La note d’exécution budgétaire 2010 avait déjà relevé une sous-estimation récurrente des départs à la retraite depuis 2008, cette situation profitant au ministère puisque la règle du non-renouvellement ne s’applique qu’aux prévisions de départ à la retraite et non aux départs effectifs. Tout départ à la retraite au-delà du nombre prévu échappe de la sorte à l’application de la règle et est donc remplacé nombre pour nombre. Il convient de préciser que cette sous-estimation résulte de la méthode en vigueur pour l’estimation des départs à la retraite et non de la volonté du ministère de se soustraire à la règle.
 
 ##### Ce constat d’une sous-estimation récurrente des départs à la retraite s’applique également à 2011, pour 57 ETP, comme le fait apparaître le tableau suivant.
 
-##### Evolution 2009-2011 des départs à la retraite prévus et réalisés
-
 <!-- tableau id=p042-t450 pages=42 -->
-Evolution 2009-2011 des départs à la retraite prévus et réalisés
+- **Titre** : Evolution 2009-2011 des départs à la retraite prévus et réalisés
 
 | Départs à la retraite (en ETP) | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -821,10 +805,8 @@ D’un point de vue financier, la règle du « 1 sur 2 » a permis sur le trienn
 
 En 2011, les mesures catégorielles se sont élevées à 1,53 M€, soit un taux de retour de 28 %. Elles correspondent pour 1 M€ à des revalorisations indemnitaires, qui ont concerné cinq corps, et pour 0,42 M€ à des mesures en faveur des agents non titulaires.
 
-##### La règle du "1 sur 2" - Impact sur la masse salariale
-
 <!-- tableau id=p043-t312 pages=43 -->
-La règle du  "1 sur 2" - Impact sur la masse salariale
+- **Titre** : La règle du  "1 sur 2" - Impact sur la masse salariale
 
 | en M€ et en % | 2009 | 2010 | 2011 | Triennal 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -899,10 +881,8 @@ Sur la période 2009-2011, l’écart entre les dépenses de la mission et le pl
 
 Le tableau suivant tout d’abord montre qu’en AE la forte baisse des crédits prévue dans la programmation triennale, plus particulièrement en 2011, n’a pas eu lieu puisque les dépenses en 2011 sont supérieures à celles des deux années précédentes.
 
-##### Ecart avec l'exécution du budget triennal 2009-2011 (en AE)
-
 <!-- tableau id=p046-t246 pages=46 -->
-Ecart avec l'exécution du budget triennal 2009-2011 (en AE)
+- **Titre** : Ecart avec l'exécution du budget triennal 2009-2011 (en AE)
 
 | En M€ | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -919,10 +899,8 @@ Nota Bene : Pour 2011, le montant prévu dans la programmation triennale 2009-20
 
 En CP, les dépenses suivent une évolution comparable à celle prévue dans la programmation triennale 2009-2011, avec une baisse marquée en 2011, mais les dépenses se sont, chaque année, situées à un niveau supérieur à celui du plafond de crédits, comme le montre le tableau suivant.
 
-##### Ecart avec l'exécution du budget triennal 2009-2011 (en CP)
-
 <!-- tableau id=p046-t544 pages=46-47 -->
-Ecart avec l'exécution du budget triennal 2009-2011 (en CP)
+- **Titre** : Ecart avec l'exécution du budget triennal 2009-2011 (en CP)
 
 | En M€ | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -947,10 +925,8 @@ La programmation triennale 2011-2013 présentée dans le cadre du projet de loi 
 
 En dépit d’une programmation triennale plutôt favorable, les tableaux suivants font apparaître, dès la première année d’exécution de la programmation triennale, un dépassement du plafond de crédits en exécution, hors fonds de concours, tant en AE (+206,41 M€) qu’en CP (+20,53 M€, dont 0,53 M€ concernent les dépenses du titre 2). Ces dépassements en AE sont principalement imputables à l’abondement en gestion des crédits en faveur de l’INRAP et du projet de la Philharmonie de Paris.
 
-##### Ecart avec l'exécution du budget triennal 2011-2013 (en AE)
-
 <!-- tableau id=p047-t628 pages=47 -->
-Ecart avec l'exécution du budget triennal 2011-2013 (en AE)
+- **Titre** : Ecart avec l'exécution du budget triennal 2011-2013 (en AE)
 
 | En M€ | 2011 | 2012 | 2013 |  |
 | --- | --- | --- | --- | --- |
@@ -971,10 +947,8 @@ Ecart avec l'exécution du budget triennal 2011-2013 (en AE)
 
 ###### Source : Cour des comptes à partir des données du ministère de la culture et de la communication
 
-##### Ecart avec l'exécution du budget triennal 2011-2013 (en CP)
-
 <!-- tableau id=p048-t264 pages=48 -->
-Ecart avec l'exécution du budget triennal  2011-2013 (en CP)
+- **Titre** : Ecart avec l'exécution du budget triennal  2011-2013 (en CP)
 
 | En M€ | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -1029,10 +1003,8 @@ Le coût du dispositif de réduction d’impôt sur les sociétés pour les entr
 
 ##### Evolution 2007-2011 du nombre et du montant des dispositifs fiscaux
 
-##### rattachés à la mission Culture
-
 <!-- tableau id=p050-t463 pages=50 -->
-rattachés à la mission Culture
+- **Titre** : rattachés à la mission Culture
 
 |  | Dépenses fiscales principales › Nombre de dispositifs | Dépenses fiscales principales › Montant total (en M€) | Dépenses fiscales subsidiaires (3) › Nombre de dispositifs | Dépenses fiscales subsidiaires (3) › Montant total (en M€) | source |
 | --- | --- | --- | --- | --- | --- |
@@ -1139,10 +1111,8 @@ Depuis 2009, les crédits du titre 6 de la mission Culture ont progressé de 2 %
 
 ##### Evolution 2009-2011 des dépenses d’intervention (en M€ et en
 
-##### CP)
-
 <!-- tableau id=p055-t398 pages=55 -->
-CP)
+- **Titre** : CP)
 
 | Programmes | Dépenses 2009 | Dépenses 2010 | Dépenses 2011 | Evolution 2009-2011 (en %) | Evolution 2010-2011 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -1190,10 +1160,8 @@ Au sein de la mission Culture, les opérateurs représentent de manière réguli
 
 ##### Evolution 2007-2011 des subventions aux opérateurs (en M€ et
 
-##### en CP)
-
 <!-- tableau id=p057-t463 pages=57 -->
-en CP)
+- **Titre** : en CP)
 
 | Tous opérateurs de la mission | 2007 | 2008 | 2009 | 2010 | 2011 | Evol en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,10 +1194,8 @@ En 2011, les subventions avaient été prévues en LFI pour 2011 à hauteur de 8
 <!-- p. 59 -->
 <!-- entete-page: MISSION CULTURE 59 -->
 
-##### Evolution des subventions allouées à un échantillon d'opérateurs (CP) - Périmètre constant (en M€)
-
 <!-- tableau id=p059-t203 pages=59 -->
-Evolution des subventions allouées à un échantillon d'opérateurs (CP) - Périmètre constant (en M€)
+- **Titre** : Evolution des subventions allouées à un échantillon d'opérateurs (CP) - Périmètre constant (en M€)
 
 | Tous opérateurs de la mission | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1248,10 +1214,8 @@ Nota : Concernant le Centre Pompidou, le Louvre et la Cité de la musique, les s
 
 Les emplois sous plafond des opérateurs sont constitués, d’une part, des emplois du ministère affectés aux opérateurs et, d’autre part, des emplois sous plafond des opérateurs rémunérés sur leurs ressources propres. Ils représentent presque les trois quarts des emplois plafonnés au titre de la mission Culture.
 
-##### Evolution 2007-2011 des emplois des opérateurs
-
 <!-- tableau id=p059-t510 pages=59 -->
-Evolution 2007-2011 des emplois des opérateurs
+- **Titre** : Evolution 2007-2011 des emplois des opérateurs
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | Evol. en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1285,10 +1249,8 @@ Si les rapports annuels de performances (RAP) de la mission Culture présentent 
 
 En 2011, sur la base des chiffres disponibles, sur 26 168 emplois plafonnés dans le cadre de la loi de finances initiale, 6 884 (26,3 %) sont affectés dans l’administration centrale et les services déconcentrés du ministère. Les opérateurs bénéficient de 4 240 emplois « État » (16,2 %) qui leur sont affectés et de 15 044 emplois (57,5 %) sous plafond rémunérés sur leurs ressources propres (cf. tableau suivant).
 
-##### Les emplois au sein du ministère en 2011
-
 <!-- tableau id=p061-t312 pages=61 -->
-Les emplois au sein du ministère en 2011
+- **Titre** : Les emplois au sein du ministère en 2011
 
 |  | Plafond d'emploi ministériel › Emplois administrations centrales et déconcentrées | Plafond d'emploi ministériel › Emplois Etat affectés dans les opérateurs | Plafond d'emplois opérateurs › Emplois sous plafond rémunérés par les opérateurs | Total emplois sous plafond |
 | --- | --- | --- | --- | --- |
@@ -1319,10 +1281,8 @@ En 2011, la mise en réserve des crédits au sein de la mission Culture a finale
 
 ##### La régulation en gestion du montant total des subventions pour
 
-##### charges de service public en 2011
-
 <!-- tableau id=p062-t469 pages=62 -->
-charges de service public en 2011
+- **Titre** : charges de service public en 2011
 
 |  | En M€ | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -1412,10 +1372,8 @@ Recommandation n° 5 : Afin d’améliorer l’information budgétaire, établir
 
 ## V - ANNEXE
 
-##### Tableau de suivi des recommandations de la Cour au titre de l’exercice 2010
-
 <!-- tableau id=p067-t216 pages=67 -->
-Tableau de suivi des recommandations de la Cour au titre de l’exercice 2010
+- **Titre** : Tableau de suivi des recommandations de la Cour au titre de l’exercice 2010
 
 | Recommandations de la NEB 2010 | Observations du ministère et commentaires | Suites à donner |
 | --- | --- | --- |
@@ -1425,10 +1383,8 @@ Tableau de suivi des recommandations de la Cour au titre de l’exercice 2010
 
 <!-- p. 68 -->
 
-###### 68 COUR DES COMPTES
-
 <!-- tableau id=p068-t146 pages=68 -->
-68 COUR DES COMPTES
+- **Titre** : 68 COUR DES COMPTES
 
 | Recommandation n° 3 : Prendre en compte, s’agissant des hypothèses de prévision des emplois, des réalisations constatées au cours des années précédentes et non plus seulement des autorisations. Cette démarche pourrait impliquer, par exemple, de rapporter l’évolution du plafond d’emploi envisagé pour une année n non seulement à la prévision de l’année n-1, mais aussi à la réalisation de l’année n-2. | L’examen de l’exécution budgétaire 2011 montre que l’écart entre le plafond d’emplois exécuté et le plafond d’emplois prévu en LFI s’est réduit et que le plafond d’emplois retenu dans la LFI est cohérent avec l’exécution 2011. | Recommandation non réitérée compte tenu des progrès observés en 2011. |
 | --- | --- | --- |
@@ -1438,10 +1394,8 @@ Tableau de suivi des recommandations de la Cour au titre de l’exercice 2010
 
 <!-- p. 69 -->
 
-###### MISSION CULTURE 69
-
 <!-- tableau id=p069-t146 pages=69 -->
-MISSION CULTURE 69
+- **Titre** : MISSION CULTURE 69
 
 | Recommandation n° 6 : Faire apparaître de manière détaillée dans la justification au premier euro le coût des mesures de compensation au titre de la gratuité accordée aux 18-25 ans dans les musées. | Le ministère indique avoir régulièrement demandé l'inscription de ces crédits en mesure nouvelle au programme 175. | Recommandation non suivie d’effets lors de l’élaboration du PLF 2012 et reprise en tant que recommandation n°3 de la présente NEB. |
 | --- | --- | --- |

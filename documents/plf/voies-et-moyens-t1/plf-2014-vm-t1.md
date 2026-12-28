@@ -116,7 +116,7 @@ Dans le cadre de l’élaboration du projet de loi de finances, les prévisions 
 Pour les recettes non fiscales, de nature beaucoup plus variable, des données spécifiques sont nécessaires : hypothèses conjoncturelles dans certains cas (produits de participation, résultat de procédures gérées pour le compte de l’État), échéanciers conventionnels de versement, évolution du cadre juridique.
 
 <!-- tableau id=p007-t365 pages=7 -->
-Pour chacune des recettes, le document comprend deux parties : la révision de l’évaluation pour l’année 2013 et les prévisions associées au projet de loi de finances pour 2014.
+- **Titre** : Pour chacune des recettes, le document comprend deux parties : la révision de l’évaluation pour l’année 2013 et les prévisions associées au projet de loi de finances pour 2014.
 
 |  | PIB en valeur | PIB en volume | Moyenne annuelle des prix hors tabac (ne correspond pas au déflateur du PIB) |
 | --- | --- | --- | --- |
@@ -125,7 +125,7 @@ Pour chacune des recettes, le document comprend deux parties : la révision de l
 <!-- /tableau -->
 
 <!-- tableau id=p007-t458 pages=7 -->
-Globalement, les prévisions de recettes de l’État s’établissent comme suit dans le présent PLF:
+- **Titre** : Globalement, les prévisions de recettes de l’État s’établissent comme suit dans le présent PLF:
 
 | 2013 2014 | 2013 2014 | 2013 2014 |
 | --- | --- | --- |
@@ -344,7 +344,9 @@ Enfin, comme précédemment mentionné, l’instauration d’une cotisation sur 
 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
-<!-- tableau id=p013-t200 pages=13 unite="(en milliers d’euros)" -->
+<!-- tableau id=p013-t200 pages=13 -->
+- **Unité** : (en milliers d’euros)
+
 |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 43 357 | -1 797 032 |  | 143 000 | -1 610 675 |
@@ -390,7 +392,9 @@ Enfin, comme précédemment mentionné, l’instauration d’une cotisation sur 
 <!-- p. 14 -->
 <!-- entete-page: 14 Évaluation des recettes du budget général Voies et Moyens I TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT PLF 2014 -->
 
-<!-- tableau id=p014-t125 pages=14 unite="(en milliers d’euros)" -->
+<!-- tableau id=p014-t125 pages=14 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État |  |  |  |  | -871 | -871 |
@@ -467,7 +471,9 @@ Enfin, comme précédemment mentionné, l’instauration d’une cotisation sur 
 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p017-t198 pages=17 unite="(en millions d’euros)" -->
+<!-- tableau id=p017-t198 pages=17 -->
+- **Unité** : (en millions d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 358 997 | 394 780 | 375 577 | 15 826 | -5 329 | 2 161 | -1 611 | 386 624 |
@@ -531,7 +537,9 @@ Voies et moyens (par exemple, le renforcement de la lutte contre la fraude qui r
 
 ### IMPÔT NET SUR LE REVENU
 
-<!-- tableau id=p021-t198 pages=21 unite="(en milliers d’euros)" -->
+<!-- tableau id=p021-t198 pages=21 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur le revenu | 59 480 015 | 71 901 650 | 69 291 000 | 3 626 396 | 185 741 | 2 201 000 | 0 | 75 304 137 |
@@ -654,7 +662,7 @@ Enfin, le renforcement de la lutte contre la fraude permettra d’augmenter les 
 Le coût du quotient familial (QF) au titre des revenus 2011 avec la législation associée, obtenu en neutralisant les demi-parts supplémentaires au titre des enfants à charge, est estimé à 12,4 Md€ et concerne 7 775 021 foyers fiscaux. Il est rappelé qu’à l’occasion de la LFI 2013, le plafond du quotient familial a été abaissé de 2.336 € à 2.000 €, le rendement de cette mesure ayant été estimé à 490 M€. L’abaissement à 1 500 €, proposée au présent PLF, devrait générer 1,03 Md€ de recettes supplémentaires. Afin de simplifier l’analyse, le périmètre retenu comporte les demi-parts attribuées au titre des enfants mineurs à charge exclusive ou partagée, et celles au titre des enfants majeurs rattachés, y compris la majoration supplémentaire à compter du 3ème enfant et la majoration de 0,5 part dont bénéficie le parent isolé. L’incidence des demi-parts plus spécifiques, notamment au titre de l’invalidité des enfants, n’est pas prise en compte. Les tableaux suivants permettent d’apprécier la répartition du coût du quotient familial selon les revenus fiscaux de référence (RFR) des foyers bénéficiaires, ainsi que selon leur taux marginal d’imposition et le nombre d’enfants à charge déclarés.
 
 <!-- tableau id=p023-t596 pages=23 -->
-Répartition du coût du QF selon les RFR correspondant aux déciles de foyers fiscaux bénéficiaires
+- **Titre** : Répartition du coût du QF selon les RFR correspondant aux déciles de foyers fiscaux bénéficiaires
 
 | Borne inférieure du montant de RFR (en €) | Borne supérieure du montant de RFR (en €) | Nombre de foyers fiscaux bénéficiaires | Répartition du coût du QF › (en M€) |
 | --- | --- | --- | --- |
@@ -669,15 +677,15 @@ Répartition du coût du QF selon les RFR correspondant aux déciles de foyers f
 | 53 617 | 73 053 | 777 502 | 2 059 |
 | 73 053 |  | 777 502 | 3 795 |
 | TOTAL |  | 7 775 021 | 12 381 |
-<!-- /tableau -->
 
-source : ORISON, fichier définitif, revenu 2011, LF2012
+- **Source** : ORISON, fichier définitif, revenu 2011, LF2012
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2014 -->
 
 <!-- tableau id=p024-t128 pages=24 -->
-Répartition du coût du QF par nombre d’enfants à charge
+- **Titre** : Répartition du coût du QF par nombre d’enfants à charge
 
 | Nombre d'enfants à charge déclarés en cases F, J et H | Nombre de foyers fiscaux bénéficiaires | Répartition du coût du QF (en M€) |
 | --- | --- | --- |
@@ -689,8 +697,9 @@ Répartition du coût du QF par nombre d’enfants à charge
 | TOTAL | 7 775 021 | 12 381 |
 <!-- /tableau -->
 
-<!-- tableau id=p024-t262 pages=24-25 unite="(en milliers d'euros)" -->
-source : ORISON, fichier définitif, revenu 2011, LF2012
+<!-- tableau id=p024-t262 pages=24-25 -->
+- **Titre** : source : ORISON, fichier définitif, revenu 2011, LF2012
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -745,7 +754,7 @@ source : ORISON, fichier définitif, revenu 2011, LF2012
 égale aux montants des rémunérations n’excédant pas 2,5 SMIC versées au cours de l’année civile. Le taux est fixé à 4% au titre de l’année civile 2013, puis à 6%. La créance est utilisée pour le paiement de l’impôt dû au titre des trois années suivant celle au titre de laquelle elle est constatée. La fraction non utilisée est remboursée à l’expiration de cette période. La créance est immédiatement remboursée aux PME et aux entreprises nouvelles. Création des articles 244 quater C, 220 C et 199 ter C du CGI. Dispositions applicables aux rémunérations versées à compter du 1er janvier 2013.
 
 <!-- tableau id=p026-t191 pages=26-29 -->
-Mesures de loi de finances rectificative pour 2012 (II)
+- **Titre** : Mesures de loi de finances rectificative pour 2012 (II)
 
 |  |  |  |
 | --- | --- | --- |
@@ -818,10 +827,9 @@ Mesures de loi de finances rectificative pour 2012 (II)
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
-#### Prime pour l’emploi : 01
-
-<!-- tableau id=p030-t152 pages=30-31 unite="(en milliers d'euros)" -->
-Prime pour l’emploi : 01
+<!-- tableau id=p030-t152 pages=30-31 -->
+- **Titre** : Prime pour l’emploi : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -884,7 +892,9 @@ Mesures de la loi de finances pour 2000
 
 #### Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues : 01
 
-<!-- tableau id=p032-t301 pages=32 unite="(en milliers d'euros)" -->
+<!-- tableau id=p032-t301 pages=32 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 70 014 |
@@ -895,7 +905,9 @@ Mesures de la loi de finances pour 2000
 
 ### IMPÔT NET SUR LES SOCIÉTÉS
 
-<!-- tableau id=p033-t198 pages=33 unite="(en milliers d’euros)" -->
+<!-- tableau id=p033-t198 pages=33 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur les sociétés | 40 831 873 | 53 531 000 | 49 702 000 | 1 699 278 | -15 522 278 | 347 000 | 0 | 36 226 000 |
@@ -997,7 +1009,9 @@ Les mesures fiscales du PLF permettent au total d’accroître le rendement de l
 
 Enfin, l’intensification de la lutte contre la fraude et l’optimisation fiscale, qui bénéficiera non seulement des dispositions prévues au PLF 2014 concernant l’encadrement des prix de transfert afin d’éviter des optimisations fiscales abusives dans les opérations de réorganisations d’entreprises (business restructuring), mais aussi des mesures prises dans le cadre de la LFR 3 2012 (renforcement de l’efficacité des perquisitions informatiques, de la procédure de flagrance fiscale, etc.) et potentiellement des dispositions prévues dans le projet de loi relatif à la lutte contre la fraude fiscale et la grande délinquance économique et financière, devrait impacter l’impôt sur les sociétés à hauteur de 0,4 Md€.
 
-<!-- tableau id=p035-t725 pages=35-39 unite="(en milliers d'euros)" -->
+<!-- tableau id=p035-t725 pages=35-39 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée de l’IS brut |  | 6 779 567 |
@@ -1071,10 +1085,9 @@ Enfin, l’intensification de la lutte contre la fraude et l’optimisation fisc
 
 ### Remboursements et restitutions liés à la mécanique de l’impôt
 
-#### Impôts sur les sociétés : 01
-
-<!-- tableau id=p039-t410 pages=39 unite="(en milliers d'euros)" -->
-Impôts sur les sociétés : 01
+<!-- tableau id=p039-t410 pages=39 -->
+- **Titre** : Impôts sur les sociétés : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1086,10 +1099,9 @@ Impôts sur les sociétés : 01
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
-#### Impôt sur les sociétés : 03
-
-<!-- tableau id=p039-t609 pages=39-40 unite="(en milliers d'euros)" -->
-Impôt sur les sociétés : 03
+<!-- tableau id=p039-t609 pages=39-40 -->
+- **Titre** : Impôt sur les sociétés : 03
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1112,7 +1124,9 @@ Impôt sur les sociétés : 03
 
 #### Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues : 02
 
-<!-- tableau id=p040-t421 pages=40 unite="(en milliers d'euros)" -->
+<!-- tableau id=p040-t421 pages=40 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 50 000 |
@@ -1123,7 +1137,9 @@ Impôt sur les sociétés : 03
 
 ### CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
-<!-- tableau id=p041-t198 pages=41 unite="(en milliers d’euros)" -->
+<!-- tableau id=p041-t198 pages=41 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution sociale nette sur les bénéfices des sociétés | 187 873 | 1 132 000 | 1 110 000 | 6 000 |  |  |  | 1 116 000 |
@@ -1147,7 +1163,9 @@ La LFI 2013 prévoyait un montant brut de CSB revenant à l’État de 1 132 M�
 
 Une hypothèse d’évolution spontanée de 0,5 % est prise en compte dans le présent PLF, ce qui établit la prévision de CSB pour 2014 à 1 116 M€.
 
-<!-- tableau id=p041-t630 pages=41 unite="(en milliers d'euros)" -->
+<!-- tableau id=p041-t630 pages=41 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée de la CSB brute | 7 000 |
@@ -1164,7 +1182,9 @@ Effet de l'évolution spontanée 1 000
 
 ### CONTRIBUTION SUR L’EXCÉDENT BRUT D’EXPLOITATION DES ENTREPRISES
 
-<!-- tableau id=p042-t212 pages=42 unite="(en milliers d’euros)" -->
+<!-- tableau id=p042-t212 pages=42 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1303 Contribution sur l’excédent brut d’exploitation des entreprises |  |  | 0 | 0 | 0 | 2 480 000 | 0 | 2 480 000 |
@@ -1176,7 +1196,9 @@ Dans le cadre de la réforme de la fiscalité des entreprises du présent PLF, i
 
 Ainsi, il est proposé la création d’une contribution sur l’excédent brut d’exploitation (EBE) pour les entreprises réalisant un chiffre d’affaires supérieur à 50 M€, dont le produit, estimé à 2,48 Md€, est retracé au sein de la ligne budgétaire de recette 1303, créée dans le cadre du PLF 2014.
 
-<!-- tableau id=p042-t412 pages=42 unite="(en milliers d'euros)" -->
+<!-- tableau id=p042-t412 pages=42 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 |  | Mesures nouvelles, de périmètre ou de transfert | 2 480 000 |
@@ -1188,7 +1210,9 @@ Ainsi, il est proposé la création d’une contribution sur l’excédent brut 
 
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
-<!-- tableau id=p043-t212 pages=43 unite="(en milliers d’euros)" -->
+<!-- tableau id=p043-t212 pages=43 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure de consommation sur les produits énergétiques | 13 498 183 | 13 680 388 | 13 680 388 | -2 738 | 61 658 | 62 000 | -366 322 | 13 434 986 |
@@ -1239,7 +1263,7 @@ L’évolution spontanée de la TICPE devrait être nulle, en tenant compte des 
 - une stabilité de la consommation de fuel domestique et de gazole non routier par rapport à 2013.
 
 <!-- tableau id=p044-t297 pages=44 -->
-Au final, les prévisions de TICPE pour 2013 et pour 2014 se décomposent de la façon suivante :
+- **Titre** : Au final, les prévisions de TICPE pour 2013 et pour 2014 se décomposent de la façon suivante :
 
 | Gazole Fraction État Supercarburants Fraction État E 10 Fraction État FOD (État) État GNR (État) État | Quotités 2013 24,5 €/hl 33,3 €/hl 31,4 €/hl 5,7 €/hl 7,2 €/hl | Prévision de TICPE 2013 402,5 Mhl 9,9 Md€ 91,0 Mhl 3,0 Md€ 0,0 Mhl 0,0 Md€ 94,5 Mhl 0,5 Md€ 50,0 Mhl 0,4 Md€ | Prévision de TICPE 2014 à taux constants 406,5 Mhl 10,0 Md€ 88,3 Mhl 2,9 Md€ 0,0 Mhl 0,0 Md€ 95,5 Mhl 0,5 Md€ 50,0 Mhl 0,4 Md€ |
 | --- | --- | --- | --- |
@@ -1252,7 +1276,9 @@ Au final, les prévisions de TICPE pour 2013 et pour 2014 se décomposent de la 
 | Total État |  | 13,7 Md€ | 13,4 Md€ |
 <!-- /tableau -->
 
-<!-- tableau id=p044-t707 pages=44-45 unite="(en milliers d'euros)" -->
+<!-- tableau id=p044-t707 pages=44-45 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | -2 738 |
@@ -1280,7 +1306,9 @@ Au final, les prévisions de TICPE pour 2013 et pour 2014 se décomposent de la 
 
 ### TAXE NETTE SUR LA VALEUR AJOUTÉE
 
-<!-- tableau id=p046-t198 pages=46 unite="(en milliers d’euros)" -->
+<!-- tableau id=p046-t198 pages=46 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe nette sur la valeur ajoutée | 133 403 496 | 141 244 928 | 135 624 176 | 1 828 137 | 5 205 000 | -3 378 000 | 38 357 | 139 317 670 |
@@ -1366,7 +1394,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 - des mesures de périmètre pour 0,04 Md€, concernant notamment l’assujettissement à la TVA des collaborateurs occasionnels de la justice ;
 
-<!-- tableau id=p048-t189 pages=48 unite="(en milliers d'euros)" -->
+<!-- tableau id=p048-t189 pages=48 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée de la TVA brute |  | 3 889 137 |
@@ -1391,7 +1421,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 #### Taxe sur la valeur ajoutée : 02
 
-<!-- tableau id=p048-t576 pages=48 unite="(en milliers d'euros)" -->
+<!-- tableau id=p048-t576 pages=48 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 861 000 |
@@ -1399,10 +1431,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 ### Remboursements et dégrèvements liés à la gestion des produits de l’État
 
-#### Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
-
-<!-- tableau id=p048-t665 pages=48 unite="(en milliers d'euros)" -->
-Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
+<!-- tableau id=p048-t665 pages=48 -->
+- **Titre** : Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1414,7 +1445,9 @@ Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment 
 
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES
 
-<!-- tableau id=p049-t198 pages=49 unite="(en milliers d’euros)" -->
+<!-- tableau id=p049-t198 pages=49 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d’émission de rôles | 6 706 359 | 4 192 022 | 4 074 000 | 201 658 | -6 658 | 0 | -1 430 710 | 2 838 290 |
@@ -1450,8 +1483,9 @@ La prévision, tient également compte de l’impact de la réforme de la taxe p
 
 - le transfert aux départements de ressources pérennes pour le financement des allocations individuelles de solidarité dans le cadre des conclusions du pacte de confiance et de responsabilité établi le 16 juillet 2013 (-0,8 Md€)
 
-<!-- tableau id=p050-t243 pages=50 unite="(en milliers d'euros)" -->
-Au total, l’estimation pour 2014 s’établirait ainsi à 2,8 Md€, soit une évolution spontanée de +4,9%.
+<!-- tableau id=p050-t243 pages=50 -->
+- **Titre** : Au total, l’estimation pour 2014 s’établirait ainsi à 2,8 Md€, soit une évolution spontanée de +4,9%.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1469,7 +1503,9 @@ Au total, l’estimation pour 2014 s’établirait ainsi à 2,8 Md€, soit une 
 
 ### AUTRES RECETTES FISCALES NETTES
 
-<!-- tableau id=p051-t198 pages=51 unite="(en milliers d’euros)" -->
+<!-- tableau id=p051-t198 pages=51 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres recettes fiscales nettes | 15 074 866 | 12 883 554 | 14 103 855 | 471 077 | -1 691 512 | 360 000 | 14 000 | 13 257 420 |
@@ -1513,7 +1549,9 @@ Cette prévision est révisée dans le cadre du présent PLF, à 0,62 Md€, afi
 
 L’évaluation proposée pour 2014, d’un montant de 0,62 Md€, tient compte de l’impact anticipé des mesures proposées dans le présent PLF (réforme du régime fiscal et social des plus-values immobilières) sur la dynamique du marché immobilier en 2014 et donc de l’évolution spontanée de cette ligne.
 
-<!-- tableau id=p052-t349 pages=52 unite="(en milliers d'euros)" -->
+<!-- tableau id=p052-t349 pages=52 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 8 000 |
@@ -1533,7 +1571,9 @@ Dans le cadre du présent PLF, il est proposé de réviser l’évaluation pour 
 
 En 2014, une évolution spontanée de 3,3 % de la recette par rapport à 2013 a été retenue. La prévision tient également compte de l’impact en 2014 de la suppression du PFL (-0,7 Md€). Au total, les prévisions de recettes s’élèvent ainsi à 3,6 Md€.
 
-<!-- tableau id=p052-t668 pages=52 unite="(en milliers d'euros)" -->
+<!-- tableau id=p052-t668 pages=52 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 136 000 |
@@ -1559,8 +1599,9 @@ Toutefois, dans le cadre des procédures contentieuses relatives à ce précompt
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2014
 
-<!-- tableau id=p053-t354 pages=53 unite="(en milliers d'euros)" -->
-En 2014, les prévisions de recouvrement dans le cadre du contentieux précompte sont évaluées à 0,2 Md€.
+<!-- tableau id=p053-t354 pages=53 -->
+- **Titre** : En 2014, les prévisions de recouvrement dans le cadre du contentieux précompte sont évaluées à 0,2 Md€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1588,7 +1629,9 @@ En outre, la prévision intègre un renforcement des mesures de lutte contre la 
 <!-- p. 54 -->
 <!-- entete-page: 54 Recettes fiscales Voies et Moyens I AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES PLF 2014 -->
 
-<!-- tableau id=p054-t115 pages=54 unite="(en milliers d'euros)" -->
+<!-- tableau id=p054-t115 pages=54 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 496 252 |
@@ -1599,10 +1642,9 @@ En outre, la prévision intègre un renforcement des mesures de lutte contre la 
 | ♦ | Lutte contre la fraude. Accords internationaux | -90 000 |
 <!-- /tableau -->
 
-### Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de stockage (ligne 1407)
-
-<!-- tableau id=p054-t281 pages=54 unite="(en milliers d'euros)" -->
-Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de stockage (ligne 1407)
+<!-- tableau id=p054-t281 pages=54 -->
+- **Titre** : Taxe sur les locaux à usage de bureaux, les locaux commerciaux et de stockage (ligne 1407)
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1625,8 +1667,9 @@ La loi de finances initiale pour 2013 prévoyait un produit de 0,02 Md€ de cet
 
 Cette prévision est réévaluée à 0,05 Md€ dans le cadre du présent PLF, au regard des encaissements constatés à ce jour. L’ÉVALUATION PROPOSÉE POUR 2014
 
-<!-- tableau id=p054-t594 pages=54 unite="(en milliers d'euros)" -->
-En 2014, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2013.
+<!-- tableau id=p054-t594 pages=54 -->
+- **Titre** : En 2014, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2013.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1651,8 +1694,9 @@ Les prévisions initiales de recettes étaient nulles. Dans le cadre du présent
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2014
 
-<!-- tableau id=p055-t223 pages=55 unite="(en milliers d'euros)" -->
-En 2014, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2013.
+<!-- tableau id=p055-t223 pages=55 -->
+- **Titre** : En 2014, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2013.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1671,8 +1715,9 @@ Les recouvrements 2012 se sont élevés in fine élevés à 0,01 Md€, dans la 
 
 Les prévisions de la LFI 2013 estimaient un produit nul en 2013. Dans le cadre du présent PLF, au regard des encaissements constatés de restes à recouvrer perçus par l’État au titre des années antérieures, la cible est révisée à 0,01 Md€.
 
-<!-- tableau id=p055-t482 pages=55 unite="(en milliers d'euros)" -->
-En 2014, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2013.
+<!-- tableau id=p055-t482 pages=55 -->
+- **Titre** : En 2014, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2013.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1688,7 +1733,9 @@ En 2014, le produit de cette taxe devrait être nul, sous l’hypothèse que l�
 
 La recette de cotisation sur la valeur ajoutée des entreprises a été intégralement transférée aux collectivités territoriales en 2011, suite à la réforme de la taxe professionnelle. Les encaissements de recettes État sont donc nuls. Toutefois, en 2012, tout comme en 2013, des reliquats de restes à recouvrer au titre de l’année 2010 ont été perçus par l’État pour un montant de 1 M€ en 2012 et de 0,2 M€ en 2013. Ces reliquats devraient être nuls en 2014.
 
-<!-- tableau id=p055-t695 pages=55 unite="(en milliers d'euros)" -->
+<!-- tableau id=p055-t695 pages=55 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -185 |
@@ -1711,7 +1758,9 @@ En 2013, les recouvrements du millésime 2010 affectés à l’État sont estim�
 
 En 2014, les recouvrements du millésime 2010 affectés à l’État sont estimés à 0,04 Md€, des reliquats étant encore attendus.
 
-<!-- tableau id=p056-t356 pages=56 unite="(en milliers d'euros)" -->
+<!-- tableau id=p056-t356 pages=56 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 |  | Mesures antérieures au présent PLF | -40 000 |
@@ -1762,8 +1811,9 @@ L’estimation pour 2014 est de 3,9 Md€, l’évolution spontanée est de 0,6%
 
 - du contrecoup de l’adaptation aux SIIC de l’exonération de contribution additionnelle sur les sociétés sur les montants distribués, prévue pour les distributions opérées entre membre d’une même intégration fiscale (+0,05 Md€) et du renforcement de la taxe sur les logements vacants (+0,03 Md€).
 
-<!-- tableau id=p057-t309 pages=57 unite="(en milliers d'euros)" -->
-L’estimation tient également compte des mesures du présent PLF, précisées ci-dessous.
+<!-- tableau id=p057-t309 pages=57 -->
+- **Titre** : L’estimation tient également compte des mesures du présent PLF, précisées ci-dessous.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1786,7 +1836,9 @@ L’estimation tient également compte des mesures du présent PLF, précisées 
 
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
-<!-- tableau id=p058-t212 pages=58-59 unite="(en milliers d’euros)" -->
+<!-- tableau id=p058-t212 pages=58-59 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 17 110 213 | 20 703 045 | 18 890 264 | 949 014 | 120 890 | 240 000 | 134 000 | 20 334 168 |
@@ -1905,7 +1957,9 @@ Outre ces mesures nouvelles, les mesures de lutte contre la fraude permettent d�
 <!-- p. 61 -->
 <!-- entete-page: PLF 2014 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 61 -->
 
-<!-- tableau id=p061-t131 pages=61 unite="(en milliers d'euros)" -->
+<!-- tableau id=p061-t131 pages=61 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 657 670 |
@@ -1927,8 +1981,9 @@ La prévision initiale de la LFI 2013 s’établissait à 0,7 Md€. Dans le cad
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2014
 
-<!-- tableau id=p061-t445 pages=61 unite="(en milliers d'euros)" -->
-La prévision pour l’année 2014 s’établit à 0,6 Md€, soit une progression spontanée de 1,3 %.
+<!-- tableau id=p061-t445 pages=61 -->
+- **Titre** : La prévision pour l’année 2014 s’établit à 0,6 Md€, soit une progression spontanée de 1,3 %.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1951,7 +2006,9 @@ Dans le cadre du présent PLF, elle est révisée à 0,33 Md€ au regard des en
 
 En 2014, une prévision de 0,33 Md€ a été retenue, soit une évolution spontanée de 1,3 % par rapport à 2013.
 
-<!-- tableau id=p061-t668 pages=61 unite="(en milliers d'euros)" -->
+<!-- tableau id=p061-t668 pages=61 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 4 300 |
@@ -1976,7 +2033,9 @@ Cette estimation est révisée légèrement à la hausse, à 0,113 Md€ dans le
 
 Les recouvrements qui seront perçus en 2014 sont estimés à 0,12 Md€, soit une évolution spontanée de 2,3 %.
 
-<!-- tableau id=p062-t233 pages=62 unite="(en milliers d'euros)" -->
+<!-- tableau id=p062-t233 pages=62 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 2 599 |
@@ -1998,7 +2057,9 @@ Dans le présent PLF, cette prévision est révisée légèrement à la hausse (
 
 En 2014, le niveau des recettes devrait s’élever à 0,22 Md€, soit une évolution spontanée de 2,2 %. La prévision tient également compte des mesures de plafonnement de taxes affectées (ANTS, OFII) dans le cadre du présent PLF, et devraient majorer les recettes de timbre unique de 0,05 Md€.
 
-<!-- tableau id=p062-t496 pages=62 unite="(en milliers d'euros)" -->
+<!-- tableau id=p062-t496 pages=62 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 3 887 |
@@ -2023,7 +2084,9 @@ L’évaluation pour 2014 s’établit à 0,59 Md€, soit une évolution sponta
 <!-- p. 63 -->
 <!-- entete-page: PLF 2014 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 63 -->
 
-<!-- tableau id=p063-t131 pages=63 unite="(en milliers d'euros)" -->
+<!-- tableau id=p063-t131 pages=63 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 294 |
@@ -2059,7 +2122,9 @@ L’évaluation initiale pour 2013, d’un montant de 0,04 Md€, est révisée 
 
 En 2014, les recouvrements d’autres droits et recettes accessoires s’élèveraient à 0,04 Md€, soit le niveau habituellement constaté sur cette ligne de recette.
 
-<!-- tableau id=p063-t558 pages=63 unite="(en milliers d'euros)" -->
+<!-- tableau id=p063-t558 pages=63 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -60 000 |
@@ -2082,7 +2147,9 @@ En 2014, les recouvrements de taxe générale sur les activités polluantes s’
 <!-- p. 64 -->
 <!-- entete-page: 64 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2014 -->
 
-<!-- tableau id=p064-t153 pages=64 unite="(en milliers d'euros)" -->
+<!-- tableau id=p064-t153 pages=64 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 5 000 |
@@ -2110,8 +2177,9 @@ La prévision initiale pour 2013 s’élève à 2,0 Md€, soit une hausse de 0,
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2014
 
-<!-- tableau id=p064-t640 pages=64 unite="(en milliers d'euros)" -->
-En 2014, le produit des jeux exploités par la Française des jeux est attendu en légère augmentation par rapport à 2013 pour s’établir à 2,1 Md€.
+<!-- tableau id=p064-t640 pages=64 -->
+- **Titre** : En 2014, le produit des jeux exploités par la Française des jeux est attendu en légère augmentation par rapport à 2013 pour s’établir à 2,1 Md€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2137,7 +2205,9 @@ Dans le cadre du présent PLF, la prévision intègre, au regard des encaissemen
 
 Pour 2014, il est fait l’hypothèse d’une très légère croissance du produit brut des jeux entre 2012 et 2013, de 1,0%, ce qui porterait le prélèvement fiscal à 0,73 Md€.
 
-<!-- tableau id=p065-t203 pages=65 unite="(en milliers d'euros)" -->
+<!-- tableau id=p065-t203 pages=65 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 7 000 |
@@ -2171,7 +2241,9 @@ Les recouvrements en 2013 sont estimés à 0,140 Md€, soit une hausse par rapp
 
 La prévision pour 2014 est supérieure aux prévisions 2013, et s’élève à 0,149 Md€.
 
-<!-- tableau id=p065-t664 pages=65 unite="(en milliers d'euros)" -->
+<!-- tableau id=p065-t664 pages=65 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 9 000 |
@@ -2194,7 +2266,9 @@ Les recouvrements devraient s’établir en 2013 à 0,065 Md€, en très légè
 
 La prévision pour 2014 s’élève à 0,072 Md€, soit une évolution spontanée de 3,1 %. Elle tient compte de la rebudgétisation de la fraction de prélèvement sur les jeux de cercle en ligne auparavant affectée au CNDS.
 
-<!-- tableau id=p066-t233 pages=66 unite="(en milliers d'euros)" -->
+<!-- tableau id=p066-t233 pages=66 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 2 000 |
@@ -2214,8 +2288,9 @@ Pour 2013, les recouvrements devraient s’élever à 0,1 Md€, en très légè
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2014
 
-<!-- tableau id=p066-t488 pages=66 unite="(en milliers d'euros)" -->
-La prévision pour 2014 s’élève à 0,112 Md€, soit une évolution spontanée de 12 %.
+<!-- tableau id=p066-t488 pages=66 -->
+- **Titre** : La prévision pour 2014 s’élève à 0,112 Md€, soit une évolution spontanée de 12 %.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2239,7 +2314,9 @@ En 2014, les recettes de taxe sur les transactions financières devraient s’é
 <!-- p. 67 -->
 <!-- entete-page: PLF 2014 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 67 -->
 
-<!-- tableau id=p067-t131 pages=67 unite="(en milliers d'euros)" -->
+<!-- tableau id=p067-t131 pages=67 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 51 823 |
@@ -2259,8 +2336,9 @@ En loi de finances pour 2013, il avait été fait l’hypothèse de recouvrement
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2014
 
-<!-- tableau id=p067-t371 pages=67 unite="(en milliers d'euros)" -->
-En 2014, l’État ne devrait plus percevoir de recettes au titre des impositions forfaitaires sur les entreprises de réseaux.
+<!-- tableau id=p067-t371 pages=67 -->
+- **Titre** : En 2014, l’État ne devrait plus percevoir de recettes au titre des impositions forfaitaires sur les entreprises de réseaux.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2285,7 +2363,9 @@ Dans le cadre du présent PLF, il est proposé une révision en légère baisse 
 
 En 2014, les recouvrements devraient s’élever à 0,179 Md€, soit une évolution spontanée de 2,3 %. La prévision tient compte des écrêtements de taxes affectées prévues dans le présent PLF (ANDRA notamment), et devraient majorer les recettes de cette ligne de 0,1 Md€.
 
-<!-- tableau id=p067-t699 pages=67 unite="(en milliers d'euros)" -->
+<!-- tableau id=p067-t699 pages=67 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 2 415 |
@@ -2304,7 +2384,9 @@ En 2014, les recouvrements devraient s’élever à 0,179 Md€, soit une évolu
 
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
-<!-- tableau id=p069-t198 pages=69-70 unite="(en milliers d’euros)" -->
+<!-- tableau id=p069-t198 pages=69-70 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 Remboursements et dégrèvements d’impôts d’État | 79 093 009 | 85 240 591 | 76 064 525 | 8 731 402 | 6 063 057 | -236 000 | 0 | 90 622 984 |
@@ -2583,10 +2665,9 @@ Les remboursements et dégrèvements autres que ceux relatifs à l’IR, l’IS 
 
 ### Remboursements et restitutions liés à la mécanique de l’impôt
 
-#### Impôts sur les sociétés : 01
-
-<!-- tableau id=p074-t548 pages=74 unite="(en milliers d'euros)" -->
-Impôts sur les sociétés : 01
+<!-- tableau id=p074-t548 pages=74 -->
+- **Titre** : Impôts sur les sociétés : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2601,7 +2682,9 @@ Impôts sur les sociétés : 01
 
 #### Taxe sur la valeur ajoutée : 02
 
-<!-- tableau id=p075-t128 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t128 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 861 000 |
@@ -2625,7 +2708,9 @@ Mesures de la loi de finances rectificative pour 2011 (I)
 
 #### Autres remboursements et dégrèvements liés à la mécanique de l’impôt : 04
 
-<!-- tableau id=p075-t298 pages=75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p075-t298 pages=75 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 000 |
@@ -2633,10 +2718,9 @@ Mesures de la loi de finances rectificative pour 2011 (I)
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
-#### Prime pour l’emploi : 01
-
-<!-- tableau id=p075-t387 pages=75-78 unite="(en milliers d'euros)" -->
-Prime pour l’emploi : 01
+<!-- tableau id=p075-t387 pages=75-78 -->
+- **Titre** : Prime pour l’emploi : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2697,7 +2781,9 @@ Prime pour l’emploi : 01
 <!-- p. 78 -->
 <!-- entete-page: 78 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2014 -->
 
-<!-- tableau id=p078-t288 pages=78 unite="(en milliers d'euros)" -->
+<!-- tableau id=p078-t288 pages=78 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | -30 000 |
@@ -2726,7 +2812,9 @@ Prime pour l’emploi : 01
 
 #### Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues : 01
 
-<!-- tableau id=p079-t152 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t152 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 70 014 |
@@ -2734,7 +2822,9 @@ Prime pour l’emploi : 01
 
 #### Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues : 02
 
-<!-- tableau id=p079-t197 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t197 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 50 000 |
@@ -2742,7 +2832,9 @@ Prime pour l’emploi : 01
 
 #### Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues : 03
 
-<!-- tableau id=p079-t253 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t253 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 171 667 |
@@ -2750,7 +2842,9 @@ Prime pour l’emploi : 01
 
 #### Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
 
-<!-- tableau id=p079-t298 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t298 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 200 000 |
@@ -2758,7 +2852,9 @@ Prime pour l’emploi : 01
 
 #### Enregistrement, timbre, autres contributions et taxes directes - Dégrèvements et restitution de sommes indûment perçues : 05
 
-<!-- tableau id=p079-t355 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t355 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 14 860 |
@@ -2766,7 +2862,9 @@ Prime pour l’emploi : 01
 
 #### Autres remboursements et dégrèvements liés à la gestion des produits de l’État : 06
 
-<!-- tableau id=p079-t400 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t400 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 11 885 |
@@ -2774,7 +2872,9 @@ Prime pour l’emploi : 01
 
 #### Autres remboursements et dégrèvements liés à la gestion des produits de l’État- Admissions en non valeur- Créances liées aux impôts : 07
 
-<!-- tableau id=p079-t456 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t456 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 0 |
@@ -2782,7 +2882,9 @@ Prime pour l’emploi : 01
 
 #### Autres remboursements et dégrèvements liés à la gestion des produits de l’État- Dations en paiement, intérêts moratoires, remises de débets : 08
 
-<!-- tableau id=p079-t513 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t513 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 328 333 |
@@ -2828,10 +2930,9 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2014 
 
 ### Taxe professionnelle
 
-#### Autres dégrèvements : 01
-
-<!-- tableau id=p081-t168 pages=81 unite="(en milliers d'euros)" -->
-Autres dégrèvements : 01
+<!-- tableau id=p081-t168 pages=81 -->
+- **Titre** : Autres dégrèvements : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2851,7 +2952,9 @@ Autres dégrèvements : 01
 
 #### Autres dégrèvements : 01
 
-<!-- tableau id=p081-t463 pages=81 unite="(en milliers d'euros)" -->
+<!-- tableau id=p081-t463 pages=81 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 37 264 |
@@ -2859,10 +2962,9 @@ Autres dégrèvements : 01
 
 ### Taxe d’habitation
 
-#### Autres dégrèvements : 01
-
-<!-- tableau id=p081-t552 pages=81 unite="(en milliers d'euros)" -->
-Autres dégrèvements : 01
+<!-- tableau id=p081-t552 pages=81 -->
+- **Titre** : Autres dégrèvements : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2873,10 +2975,9 @@ Autres dégrèvements : 01
 
 ### Admission en non valeur d’impôt locaux
 
-#### Autres dégrèvements : 01
-
-<!-- tableau id=p081-t672 pages=81 unite="(en milliers d'euros)" -->
-Autres dégrèvements : 01
+<!-- tableau id=p081-t672 pages=81 -->
+- **Titre** : Autres dégrèvements : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2892,10 +2993,9 @@ Autres dégrèvements : 01
 <!-- p. 83 -->
 <!-- entete-page: PLF 2014 Recettes non fiscales Voies et Moyens I 83 -->
 
-##### TABLEAU RÉCAPITULATIF
-
-<!-- tableau id=p083-t186 pages=83 unite="(en milliers d’euros)" -->
-TABLEAU RÉCAPITULATIF
+<!-- tableau id=p083-t186 pages=83 -->
+- **Titre** : TABLEAU RÉCAPITULATIF
+- **Unité** : (en milliers d’euros)
 
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2965,7 +3065,9 @@ Les principaux facteurs d’évolution par rapport à 2013 sont les suivants :
 
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
-<!-- tableau id=p086-t198 pages=86 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t198 pages=86 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 4 641 671 | 7 000 000 | 6 379 796 | -1 305 796 |  |  | 5 074 000 |
@@ -2985,7 +3087,9 @@ Par rapport à l’exécution 2012, la hausse de 0,4 Md€ s’explique essentie
 
 En 2014, les résultats nets distribuables des entreprises conduit à retenir une prévision en augmentation à 1,9 Md€. Cette prévision intègre notamment un versement de la CDC de 0,5 Md€ et de la Banque de France de 1,3 Md€.
 
-<!-- tableau id=p086-t705 pages=86 unite="(en milliers d'euros)" -->
+<!-- tableau id=p086-t705 pages=86 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 377 000 |
@@ -3004,7 +3108,9 @@ La prévision pour 2013 s’établit à hauteur de 510 M€ et intègre une rég
 
 Pour 2014, la contribution de la Caisse des dépôts et consignations représentative de l’impôt sur les sociétés est fixée à un montant prévisionnel de 24 M€ afin de tenir compte d’un trop versé d’acompte 2013 estimé à 174 M€.
 
-<!-- tableau id=p087-t374 pages=87 unite="(en milliers d'euros)" -->
+<!-- tableau id=p087-t374 pages=87 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -486 000 |
@@ -3018,7 +3124,9 @@ La prévision pour 2013 actualisée est conforme avec les montants inscrits en L
 
 Pour 2014, les recettes retracées sur cette ligne devraient s’établir à 3,1 Md€, en baisse par rapport à 2013 car les entreprises tiendraient compte principalement d’anticipation de risques nécessitant un accroissement prévisionnel du besoin de provisions. Il est fait l’hypothèse qu’aucun versement de dividendes ne se fait sous forme de titres.
 
-<!-- tableau id=p087-t657 pages=87 unite="(en milliers d'euros)" -->
+<!-- tableau id=p087-t657 pages=87 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -1 196 796 |
@@ -3029,7 +3137,9 @@ Pour 2014, les recettes retracées sur cette ligne devraient s’établir à 3,1
 
 ### PRODUITS DU DOMAINE DE L’ÉTAT
 
-<!-- tableau id=p088-t198 pages=88 unite="(en milliers d’euros)" -->
+<!-- tableau id=p088-t198 pages=88 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l’État | 3 201 072 | 1 959 500 | 1 905 000 | 50 000 |  |  | 1 955 000 |
@@ -3062,7 +3172,9 @@ Cette ligne intègre des recettes issues notamment des produits des locations et
 
 Le montant des recettes attendues au titre de 2013 est revu à 120 M€ (175 M€ en LFI). Ce montant est porté à 122 M€ pour 2014.
 
-<!-- tableau id=p089-t138 pages=89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p089-t138 pages=89 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 2 000 |
@@ -3074,7 +3186,9 @@ Cette ligne comptabilise notamment des recettes liées à des loyers ou indemnit
 
 Le montant des recettes attendues au titre de 2013 est revu à 62 M€ (72 M€ en LFI). Ce montant est porté à 63 M€ pour 2014.
 
-<!-- tableau id=p089-t312 pages=89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p089-t312 pages=89 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 000 |
@@ -3123,7 +3237,9 @@ Depuis 2010, le dispositif est généralisé à tous les immeubles majoritaireme
 
 En 2013 comme en 2014, à cadre d’application inchangé, la prévision retenue se fonde sur la prise en compte de l’indexation des loyers. Elle conduit à maintenir pour 2013 le montant de recettes prévu en LFI, soit 1 128 M€, et à fixer le montant prévu pour 2014 à 1 165 M€, soit la même évolution qu’en 2013.
 
-<!-- tableau id=p090-t663 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t663 pages=90 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 37 000 |
@@ -3144,7 +3260,9 @@ L’évaluation pour 2013 est maintenue au niveau de la LFI à 83 M€.
 
 Le montant prévisionnel retenu pour 2014 de 88 M€ intègre la fraction des produits de cessions 2 sujette à reversement en RNF au titre du désendettement de l’État (Programme 721). Les recettes brutes de cessions d’éléments de patrimoine immobilier sont estimées à près de 0,47 Md€ en 2014 en tenant compte des prévisions de cessions faites par chacun des ministères.
 
-<!-- tableau id=p091-t258 pages=91 unite="(en milliers d'euros)" -->
+<!-- tableau id=p091-t258 pages=91 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 5 000 |
@@ -3169,7 +3287,9 @@ Le montant des recettes attendues au titre de 2013 est maintenu au niveau de la 
 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
-<!-- tableau id=p092-t198 pages=92 unite="(en milliers d’euros)" -->
+<!-- tableau id=p092-t198 pages=92 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 1 156 121 | 1 214 200 | 1 130 000 | 48 000 |  |  | 1 178 000 |
@@ -3189,7 +3309,9 @@ Le montant des recettes non fiscales reporté en ligne 2301 est déterminé à p
 
 Pour 2013, l’estimation des recettes de la ligne 2301 est ainsi révisée à 489 M€ (contre 533 M€ en LFI) pour tenir compte de la baisse constatée entre mars et juin. Pour 2014, le montant des remboursements prévu est fixé à 528 M€ selon l’hypothèse d’une reprise des échanges commerciaux.
 
-<!-- tableau id=p092-t692 pages=92 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t692 pages=92 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 39 000 |
@@ -3204,8 +3326,9 @@ Cette ligne retrace l’ensemble des frais d’assiette et de recouvrement perç
 
 La ligne 2303 comprend ainsi les frais d’assiette et de recouvrement de la redevance audiovisuelle, les prélèvements pour frais de perception de taxes additionnelles à certains droits d’enregistrement perçus au profit des communes et départements, les frais d’assiette et de recouvrement relatifs à des impositions de toutes natures affectées à des personnes morales autres que l’État (pour celles dont le recouvrement est confié à la DGFiP) ainsi que d’autres produits de même nature enregistrés auparavant au sein de l’ancienne ligne 2899.
 
-<!-- tableau id=p093-t301 pages=93 unite="(en milliers d'euros)" -->
-Le produit de cette recette est révisé à 497 M€ pour 2013 (507 M€ en LFI). En 2014, le montant prévu est fixé à 507 M€.
+<!-- tableau id=p093-t301 pages=93 -->
+- **Titre** : Le produit de cette recette est révisé à 497 M€ pour 2013 (507 M€ en LFI). En 2014, le montant prévu est fixé à 507 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3218,7 +3341,9 @@ Les sommes enregistrées sur cette ligne correspondent principalement à la rém
 
 À la suite de la parution du décret n° 2013-699 du 31 juillet 2013 portant attribution d’une partie de ces produits à la Direction générale des finances publiques par voie de fonds de concours au titre de l’intéressement prévu par ladite convention, le produit de cette recette est réévalué à 62 M€ pour 2013 (74 M€ en LFI). Le montant de 2014 est estimé à 60 M€.
 
-<!-- tableau id=p093-t524 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t524 pages=93 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -2 000 |
@@ -3239,8 +3364,9 @@ Cette ligne recueille notamment le produit des recettes des transports aériens 
 
 Le niveau des recettes enregistré sur cette ligne était affecté notamment par la réorientation des prestations d’ingénierie concurrentielle opérée par l’État et en considération des règles européennes. La prestation d’ingénierie dite « concurrentielle », qui s’exerçait dans le cadre des marchés publics, est définitivement supprimée au 1er janvier 2012. Cela conduit par exemple les collectivités territoriales à un moindre recours aux services de l’État pour se faire assister dans la maitrise d’ouvrage de leurs travaux de voirie.
 
-<!-- tableau id=p094-t265 pages=94 unite="(en milliers d'euros)" -->
-Pour 2013, le produit de la recette est maintenu au montant de LFI (65 M€). Pour 2014, la prévision s’établit à 66 M€.
+<!-- tableau id=p094-t265 pages=94 -->
+- **Titre** : Pour 2013, le produit de la recette est maintenu au montant de LFI (65 M€). Pour 2014, la prévision s’établit à 66 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3262,7 +3388,9 @@ Ce niveau est maintenu pour 2014.
 
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
-<!-- tableau id=p095-t212 pages=95 unite="(en milliers d’euros)" -->
+<!-- tableau id=p095-t212 pages=95 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 662 740 | 534 500 | 491 912 | 400 088 |  |  | 892 000 |
@@ -3297,7 +3425,9 @@ Pour 2013, il est prévu une recette sur cette ligne de 191 M€, contre 271 M�
 
 Pour 2014, la prévision s’élève à 589 M€ afin de tenir compte de la programmation des opérations de refinancement antérieurement reportées du Soudan, de la Somalie et du Zimbabwe avec renchérissement de leur coût, et de la programmation de l’opération de refinancement du Pakistan.
 
-<!-- tableau id=p096-t232 pages=96 unite="(en milliers d'euros)" -->
+<!-- tableau id=p096-t232 pages=96 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 398 088 |
@@ -3315,8 +3445,9 @@ Les intérêts retracés sur cette ligne sont relatifs aux produits des avances 
 
 A titre d’illustration ces opérations se répartissent actuellement entre les avances au BACEA (budget annexe de la mission Contrôle et exploitation aériens), à l’ASP (Agence de services et de paiement) au titre du préfinancement des aides communautaires versées aux agriculteurs et, plus ponctuellement, à divers organismes distincts de l’État et gérant des services publics.
 
-<!-- tableau id=p096-t595 pages=96 unite="(en milliers d'euros)" -->
-Le montant prévisionnel de la recette est maintenu au niveau de la LFI (38 M€). Pour 2014, le montant prévu est fixé à 41 M€.
+<!-- tableau id=p096-t595 pages=96 -->
+- **Titre** : Le montant prévisionnel de la recette est maintenu au niveau de la LFI (38 M€). Pour 2014, le montant prévu est fixé à 41 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3334,7 +3465,9 @@ Ces prêts sont pour l'essentiel décaissés (capital) par le compte de concours
 
 La prévision pour 2013 est révisée à 80 M€ contre 32 M€ en LFI pour tenir compte du niveau de recettes constaté depuis le début de l’année. La prévision des produits d’intérêts de cette ligne en 2014 s’établit à 82 M€.
 
-<!-- tableau id=p097-t149 pages=97 unite="(en milliers d'euros)" -->
+<!-- tableau id=p097-t149 pages=97 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 2 000 |
@@ -3344,8 +3477,9 @@ La prévision pour 2013 est révisée à 80 M€ contre 32 M€ en LFI pour teni
 
 Les avances remboursables permettent le financement d'une partie des dépenses, principalement de recherche et de développement, du secteur aéronautique. Le remboursement des avances dépend du volume des ventes d’aéronefs, de moteurs et d’équipements aéronautiques et s’effectue au même rythme que leurs livraisons. Les avances sont assurées à partir du programme 190 de la mission interministérielle Recherche et enseignement supérieur (MIRES), et les remboursements sont comptabilisés dans les recettes non fiscales du budget général.
 
-<!-- tableau id=p097-t349 pages=97 unite="(en milliers d'euros)" -->
-La prévision pour 2013 est réévaluée à 140 M€, en baisse de 3 M€ par rapport à la LFI. Pour 2014 la prévision s’établit à 136 M€.
+<!-- tableau id=p097-t349 pages=97 -->
+- **Titre** : La prévision pour 2013 est réévaluée à 140 M€, en baisse de 3 M€ par rapport à la LFI. Pour 2014 la prévision s’établit à 136 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3375,7 +3509,9 @@ Il s'agira ainsi (de façon non limitative) de remboursements relatifs aux prêt
 
 Au vu de l’exécution constatée, la prévision pour 2013 est révisée à hauteur de 20 M€ contre 30 M€ prévus en LFI. Pour 2014, la prévision s’établit à 21 M€.
 
-<!-- tableau id=p098-t285 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t285 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 000 |
@@ -3386,7 +3522,9 @@ Au vu de l’exécution constatée, la prévision pour 2013 est révisée à hau
 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
-<!-- tableau id=p099-t198 pages=99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p099-t198 pages=99 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 1 293 341 | 1 491 593 | 1 266 552 | 113 448 |  |  | 1 380 000 |
@@ -3411,7 +3549,9 @@ La prévision de recettes pour 2013 de cette ligne est légèrement révisée à
 
 Pour 2014, la prévision de recettes de la ligne 2501 est fixée à 454 M€.
 
-<!-- tableau id=p099-t710 pages=99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t710 pages=99 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -552 |
@@ -3424,8 +3564,9 @@ Pour 2014, la prévision de recettes de la ligne 2501 est fixée à 454 M€.
 
 Les recettes enregistrées sur cette ligne sont constituées par les diverses sanctions prononcées, dans le domaine de la concurrence, par des autorités nationales ou communautaires.
 
-<!-- tableau id=p100-t201 pages=100 unite="(en milliers d'euros)" -->
-La prévision pour 2013 est maintenue à 420 M€. La prévision pour 2014 est fixée à un montant de 400 M€.
+<!-- tableau id=p100-t201 pages=100 -->
+- **Titre** : La prévision pour 2013 est maintenue à 420 M€. La prévision pour 2014 est fixée à un montant de 400 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3436,8 +3577,9 @@ La prévision pour 2013 est maintenue à 420 M€. La prévision pour 2014 est f
 
 La ligne 2503 est complémentaire à la ligne 2502. Elle a, par conséquent, vocation à enregistrer l’ensemble des amendes prononcées par des autorités administratives intervenant dans des domaines «autres» que celui de la concurrence.
 
-<!-- tableau id=p100-t364 pages=100 unite="(en milliers d'euros)" -->
-La prévision pour 2013 est maintenu au niveau de la LFI (13 M€). Ce montant est porté à 14 M€ pour 2014.
+<!-- tableau id=p100-t364 pages=100 -->
+- **Titre** : La prévision pour 2013 est maintenu au niveau de la LFI (13 M€). Ce montant est porté à 14 M€ pour 2014.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3465,8 +3607,9 @@ Cette ligne doit également comprendre le reversement par l’Agence de gestion 
 <!-- p. 101 -->
 <!-- entete-page: PLF2014 AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES Voies et Moyens I Recettes non fiscales 101 -->
 
-<!-- tableau id=p101-t163 pages=101 unite="(en milliers d'euros)" -->
-Ainsi, la prévision pour 2013 est révisée à 300 M€, contre 460 M€ prévus en LFI. Pour 2014, la prévision est fixée à 423 M€.
+<!-- tableau id=p101-t163 pages=101 -->
+- **Titre** : Ainsi, la prévision pour 2013 est révisée à 300 M€, contre 460 M€ prévus en LFI. Pour 2014, la prévision est fixée à 423 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3477,8 +3620,9 @@ Ainsi, la prévision pour 2013 est révisée à 300 M€, contre 460 M€ prévu
 
 Cette ligne comprend l’ensemble des paiements de frais émis dans le cadre de l’action en recouvrement forcé des comptables publics sur les restes à recouvrer des créances de toute nature inscrites dans leurs comptes.
 
-<!-- tableau id=p101-t316 pages=101 unite="(en milliers d'euros)" -->
-La prévision pour 2013 est révisée à hauteur de 60 M€ (116 M€ en LFI) au vu des recettes à mi-année. La prévision pour 2014 s’établit à 70 M€.
+<!-- tableau id=p101-t316 pages=101 -->
+- **Titre** : La prévision pour 2013 est révisée à hauteur de 60 M€ (116 M€ en LFI) au vu des recettes à mi-année. La prévision pour 2014 s’établit à 70 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3508,7 +3652,9 @@ La prévision pour 2013 est maintenue à hauteur de la prévision prévue en LFI
 
 ### DIVERS
 
-<!-- tableau id=p102-t198 pages=102 unite="(en milliers d’euros)" -->
+<!-- tableau id=p102-t198 pages=102 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 3 154 721 | 2 008 800 | 2 709 752 | 300 248 | 300 000 | 0 | 3 310 000 |
@@ -3544,8 +3690,9 @@ La prévision pour 2013 est maintenue à hauteur de la prévision prévue en LFI
 
 Les prélèvements sur le solde de trésorerie du compte de l'État à Natixis font l'objet d'une évaluation en loi de finances.
 
-<!-- tableau id=p103-t213 pages=103 unite="(en milliers d'euros)" -->
-Le montant prévisionnel du prélèvement opéré en 2013 est révisé à zéro contre 50 M€ en LFI. Le montant du prélèvement 2014 s’établirait à 100 M€.
+<!-- tableau id=p103-t213 pages=103 -->
+- **Titre** : Le montant prévisionnel du prélèvement opéré en 2013 est révisé à zéro contre 50 M€ en LFI. Le montant du prélèvement 2014 s’établirait à 100 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3554,8 +3701,9 @@ Le montant prévisionnel du prélèvement opéré en 2013 est révisé à zéro 
 
 ### Reversements de la Compagnie française d’assurance pour le commerce extérieur (ligne 2602)
 
-<!-- tableau id=p103-t333 pages=103 unite="(en milliers d'euros)" -->
-L’évaluation du reversement prévue en LFI pour 2013 à hauteur de 400 M€ est révisée à 800 M€. Pour 2014, la prévision du reversement s’établit à 500 M€.
+<!-- tableau id=p103-t333 pages=103 -->
+- **Titre** : L’évaluation du reversement prévue en LFI pour 2013 à hauteur de 400 M€ est révisée à 800 M€. Pour 2014, la prévision du reversement s’établit à 500 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3574,7 +3722,9 @@ En 2013 et 2014, le résultat du fonds d’épargne devrait bénéficier d’une
 
 Ainsi, pour 2014, la prévision du prélèvement est fixée à un niveau de 1,1 Md€, la prise en compte de l’effet de la réforme constituant le principal déterminant de la revue à la hausse de la prévision de résultat du fonds d’épargne.
 
-<!-- tableau id=p103-t623 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t623 pages=103 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 100 000 |
@@ -3591,8 +3741,9 @@ Cette ligne retrace notamment la rémunération des garanties octroyées à la b
 <!-- p. 104 -->
 <!-- entete-page: 104 Recettes non fiscales Voies et Moyens I DIVERS PLF 2014 -->
 
-<!-- tableau id=p104-t149 pages=104 unite="(en milliers d'euros)" -->
-Pour 2013, la prévision s’établit à 311 M€ contre 344 M€ en LFI. Pour 2014, la prévision des produits de rémunération de la garantie de l’État s’établit à 141 M€.
+<!-- tableau id=p104-t149 pages=104 -->
+- **Titre** : Pour 2013, la prévision s’établit à 311 M€ contre 344 M€ en LFI. Pour 2014, la prévision des produits de rémunération de la garantie de l’État s’établit à 141 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3603,8 +3754,9 @@ Pour 2013, la prévision s’établit à 311 M€ contre 344 M€ en LFI. Pour 2
 
 Cette ligne de produits intègre des recettes issues d’une part de la délivrance des visas (composante principale), d’autre part d’autres recettes plus accessoires résultant de services rendus à l’étranger (traductions, actes d’état civil, actes notariaux,..). Le montant de ces dernières recettes pourrait évoluer à l’avenir, compte tenu des perspectives de dématérialisation.
 
-<!-- tableau id=p104-t323 pages=104 unite="(en milliers d'euros)" -->
-La prévision pour 2013 est révisée à 155 M€, contre un montant de 145 M€ prévu en LFI. La prévision pour 2014 s’élève à 165 M€.
+<!-- tableau id=p104-t323 pages=104 -->
+- **Titre** : La prévision pour 2013 est révisée à 155 M€, contre un montant de 145 M€ prévu en LFI. La prévision pour 2014 s’élève à 165 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3623,7 +3775,9 @@ Dans le cadre de la réforme des conservations des hypothèques et de leur trans
 
 Le prélèvement sur les salaires des derniers actes déposés en fin d’année 2012 taxés sous l’ancienne législation et qui n’a pu être comptabilisé sur 2012 est comptabilisé en 2013 à hauteur de 41 M€. Plus aucun montant de prélèvement ne devrait être constaté à partir de 2014.
 
-<!-- tableau id=p104-t741 pages=104 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t741 pages=104 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -40 752 |
@@ -3677,7 +3831,9 @@ Le secteur des prestations sociales est concerné par ce mécanisme de reverseme
 
 La prévision pour 2013 est révisée à 65 M€, contre 75 M€ prévu en LFI, pour tenir compte du niveau des encaissements. Le montant de récupération d’indus s’établit à 76 M€ pour 2014.
 
-<!-- tableau id=p106-t535 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t535 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 000 |
@@ -3689,7 +3845,9 @@ Les recettes enregistrées sur cette ligne correspondent aux recouvrements spont
 
 La prévision pour 2013 est ajustée à la baisse à 200 M€ contre 245 M€ en LFI afin de tenir compte du niveau des recettes constatées. Cette prévision est portée à 210 M€ pour 2014, soit l’évolution constatée en 2013.
 
-<!-- tableau id=p106-t745 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t745 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 10 000 |
@@ -3751,7 +3909,9 @@ En 2012, une recette exceptionnelle au titre des «culots d’émission» des vi
 
 Au vu du niveau des encaissements, la prévision de recettes accidentelles est révisée à 200 M€, contre 190 M€ prévu en LFI. La prévision de recettes accidentelles est fixée pour 2014 à un montant de 210 M€.
 
-<!-- tableau id=p108-t631 pages=108 unite="(en milliers d'euros)" -->
+<!-- tableau id=p108-t631 pages=108 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 10 000 |
@@ -3768,7 +3928,9 @@ Pour 2013, la LFI prévoyait un montant de recettes de 175 M€ qui intégrait, 
 
 Pour 2014, la prévision de produits divers est fixée à 335 M€ afin de tenir compte des deux prélèvements prévus par le présent PLF sur le fonds de roulement excédentaire du CNC et des Agences de l’eau respectivement à hauteur de 90 M€ et à hauteur de 210 M€.
 
-<!-- tableau id=p109-t175 pages=109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p109-t175 pages=109 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | -150 000 |
@@ -3787,7 +3949,9 @@ Elle accueille enfin le produit résultant des reversements d’aides d’État 
 
 Le montant prévisionnel de ces produits est réévalué à hauteur de 500 M€ contre 160 M€ prévu en LFI afin de tenir compte du niveau des encaissements. Cette réévaluation traduit l’évolution erratique de cette ligne avec des recouvrements exceptionnels et non anticipés survenus en 2013. Par prudence, ces montants ne sont pas reconduits en 2014. La prévision d’autres produits divers est donc fixée à 230 M€ pour 2014.
 
-<!-- tableau id=p109-t589 pages=109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p109-t589 pages=109 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -270 000 |
@@ -3804,7 +3968,9 @@ Le montant prévisionnel de ces produits est réévalué à hauteur de 500 M€ 
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p111-t212 pages=111-112 unite="(en milliers d’euros)" -->
+<!-- tableau id=p111-t212 pages=111-112 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 55 583 649 | 55 692 940 | 55 889 043 | -1 614 468 |  | 55 000 | -871 | 54 328 704 |
@@ -3848,8 +4014,9 @@ Le montant de la DGF pour 2014 a été calculé comme suit à partir du montant 
 
 Ce montant est ensuite minoré de 0,871 M€, afin de tenir compte de la mesure de périmètre relative à la recentralisation sanitaire dans les départements de l’Aveyron, de l’Allier et des Pyrénées-Atlantiques.
 
-<!-- tableau id=p112-t640 pages=112 unite="(en milliers d'euros)" -->
-Ainsi, en projet de loi de finances pour 2014, la DGF s’élève à 40 124 M€.
+<!-- tableau id=p112-t640 pages=112 -->
+- **Titre** : Ainsi, en projet de loi de finances pour 2014, la DGF s’élève à 40 124 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -3867,8 +4034,9 @@ Le montant de cette dotation, dissociée de la DGF depuis 1986, est corrigé cha
 
 Le montant révisé 2013 (23 M€), intègre une légère réévaluation à la hausse pour corriger une estimation en LFI 2013 (22 M€).
 
-<!-- tableau id=p113-t221 pages=113 unite="(en milliers d'euros)" -->
-Le montant de la DSI en PLF 2014 s’établit à 21 M€ et reflète le flux annuel de sortie du corps des instituteurs (- 2 M€ par rapport au révisé 2013).
+<!-- tableau id=p113-t221 pages=113 -->
+- **Titre** : Le montant de la DSI en PLF 2014 s’établit à 21 M€ et reflète le flux annuel de sortie du corps des instituteurs (- 2 M€ par rapport au révisé 2013).
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3883,8 +4051,9 @@ La suppression de la taxe professionnelle en 2010 a entraîné l’abrogation du
 
 L’article 78 de la loi de finances pour 2010 (n° 2009-1673 du 30 décembre 2009) modifié par l’article 44 de la loi n°2011-1978 de finances rectificative pour 2011, institue selon les mêmes principes un nouveau dispositif dégressif de compensation de pertes de ressources liées à la contribution économique territoriale, qui se substitue à la taxe professionnelle, en fonction des pertes de bases. Les premiers effets de ce dispositif sont constatés en 2012, par comparaison des bases de taxation 2012 et 2011.
 
-<!-- tableau id=p113-t536 pages=113 unite="(en milliers d'euros)" -->
-La dotation en PLF 2014 s’élève à 25 M€, en baisse par rapport à 2013, et comporte des régularisations au titre de 2013.
+<!-- tableau id=p113-t536 pages=113 -->
+- **Titre** : La dotation en PLF 2014 s’élève à 25 M€, en baisse par rapport à 2013, et comporte des régularisations au titre de 2013.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3908,7 +4077,9 @@ En effet, les dépenses réelles d'investissement prises en considération pour 
 
 - les collectivités (autres que les CC et CA) qui se sont engagées en 2009 et 2010 à accroître leurs dépenses d’investissement dans le cadre du dispositif de versement accéléré du FCTVA au titre du plan de relance pour l’économie et qui ont respecté leur engagement perçoivent, quant à elles, le FCTVA l’année suivant celle de la réalisation de la dépense. Le poids de cette exception est d’autant plus important que les dépenses d’investissement de ces collectivités représentent plus des deux tiers de l’ensemble des dépenses éligibles au FCTVA.
 
-<!-- tableau id=p114-t214 pages=114 unite="(en milliers d'euros)" -->
+<!-- tableau id=p114-t214 pages=114 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 111 681 |
@@ -3963,7 +4134,9 @@ Les dotations concernées sont, par impôt, les suivantes :
 
 - exonération dans les zones de redynamisation urbaine ;
 
-<!-- tableau id=p115-t263 pages=115 unite="(en milliers d'euros)" -->
+<!-- tableau id=p115-t263 pages=115 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -69 148 |
@@ -4031,7 +4204,9 @@ Au titre du PLF 2014, il est prévu un montant de 10 M€ comme en LFI 2013.
 <!-- p. 117 -->
 <!-- entete-page: PLF2014 PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES Voies et Moyens I Prélèvements sur les recettes de l'État 117 -->
 
-<!-- tableau id=p117-t137 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t137 pages=117 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 5 000 |
@@ -4051,7 +4226,9 @@ Néanmoins, un montant complémentaire de 78,6 M€ à été ouvert en LFR de d�
 
 La ligne a été maintenue dans le tableau supra pour retracer l’exécution 2012 et la prévision actualisée 2013 de ce PSR au titre de droits des années antérieures.
 
-<!-- tableau id=p117-t492 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t492 pages=117 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -77 018 |
@@ -4067,7 +4244,9 @@ Le révisé 2013 calculé à partir des données disponibles à mi-année 2013 s
 
 Le montant ouvert en PLF 2014 s’élève à 3 428,7 M€ comme en LFI 2013.
 
-<!-- tableau id=p117-t722 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t722 pages=117 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -17 000 |
@@ -4122,7 +4301,9 @@ Les composantes de ces dotations concernées par les ajustements sont celles rel
 
 - exonération dans les zones de redynamisation urbaine.
 
-<!-- tableau id=p118-t750 pages=118 unite="(en milliers d'euros)" -->
+<!-- tableau id=p118-t750 pages=118 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -26 278 |
@@ -4139,8 +4320,9 @@ L’article 125 de la loi de finances pour 2011 a également prévu le maintien,
 
 Le révisé 2013 (499 M€)  intègre la prévision de consommation d’un reliquat non exécuté en 2012 à hauteur de 69 M€
 
-<!-- tableau id=p119-t308 pages=119 unite="(en milliers d'euros)" -->
-Le montant ouvert en projet de loi de finances initiale pour 2014 s’élève lui à 430 M€ comme en LFI 2013.
+<!-- tableau id=p119-t308 pages=119 -->
+- **Titre** : Le montant ouvert en projet de loi de finances initiale pour 2014 s’élève lui à 430 M€ comme en LFI 2013.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4168,7 +4350,9 @@ Ce montant tient compte pour partie de l’évolution spontanée de la dotation 
 <!-- p. 120 -->
 <!-- entete-page: 120 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2014 -->
 
-<!-- tableau id=p120-t114 pages=120 unite="(en milliers d'euros)" -->
+<!-- tableau id=p120-t114 pages=120 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -54 511 |
@@ -4182,8 +4366,9 @@ Cette dotation est calculée à partir des seuls produits syndicaux fiscalisés 
 
 Ce dispositif venait compléter un mécanisme de dégrèvement transitoire au bénéfice des entreprises qui avaient subi une forte variation de produits syndicaux fiscalisés de cotisation foncière des entreprises mis à leur charge au titre des années 2010 et 2011 par rapport au niveau des produits syndicaux fiscalisés de TP qu’elles auraient payé en 2010 si cette taxe n’avait pas été supprimée.
 
-<!-- tableau id=p120-t437 pages=120 unite="(en milliers d'euros)" -->
-En PLF 2014, le montant de la DCPSF s’élève à 1,4 M€.
+<!-- tableau id=p120-t437 pages=120 -->
+- **Titre** : En PLF 2014, le montant de la DCPSF s’élève à 1,4 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4196,8 +4381,9 @@ Ce PSR complémentaire au PSR mentionné à la ligne 3124 supra a été instaur�
 
 Le révisé 2013 (2 003 M€)  correspond à la prévision de consommation d’un reliquat non exécuté en 2012.
 
-<!-- tableau id=p120-t620 pages=120 unite="(en milliers d'euros)" -->
-Il n’est pas prévu de dotation au titre de 2014.
+<!-- tableau id=p120-t620 pages=120 -->
+- **Titre** : Il n’est pas prévu de dotation au titre de 2014.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4221,7 +4407,9 @@ Cette dotation dont la création est proposée en PLF 2014, vise à assurer la s
 
 Elle est calibrée de façon à ce que la somme de recettes de fiscalité et du PSR soit égale en 2014 au niveau des recettes fiscales nettes du département en 2012, dernière année pour laquelle des données définitives sont disponibles. D’un montant de 55 M€ en PLF 2014, ce PSR sera réajusté une fois que sera connu le rendement de la fiscalité nouvellement applicable.
 
-<!-- tableau id=p121-t375 pages=121 unite="(en milliers d'euros)" -->
+<!-- tableau id=p121-t375 pages=121 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 |  | Mesures nouvelles, de périmètre ou de transfert | 55 000 |
@@ -4233,7 +4421,9 @@ Elle est calibrée de façon à ce que la somme de recettes de fiscalité et du 
 
 ### PRÉLÈVEMENT SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE
 
-<!-- tableau id=p122-t212 pages=122 unite="(en milliers d’euros)" -->
+<!-- tableau id=p122-t212 pages=122 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution › 2012 | Évaluation › initiale pour 2013 | Évaluation › révisée pour 2013 | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2013 et proposées pour 2014 › Mesures de périmètre et de transfert | Évaluation proposée pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l’État au profit de l’Union européenne | 19 051 579 | 20 435 474 | 22 213 459 | -2 069 386 |  |  |  | 20 144 073 |
@@ -4265,8 +4455,9 @@ Au total, ces différents mouvements induisent une baisse du PSR-UE de – 22 M�
 
 En second lieu, un budget rectificatif d’un montant de 11,2 Md€ a été proposé par la Commission européenne pour prendre en compte de façon exceptionnelle la hausse inattendue du besoin de crédits de paiement en 2013 liée à la fin de la programmation 2007-2013, ce qui devrait se traduire par une majoration exceptionnellement élevée du PSR-UE 2013 de + 1 800 M€.
 
-<!-- tableau id=p123-t238 pages=123 unite="(en M €)" -->
-Ventilation du prélèvement pour 2013
+<!-- tableau id=p123-t238 pages=123 -->
+- **Titre** : Ventilation du prélèvement pour 2013
+- **Unité** : (en M €)
 
 |  |  |
 | --- | --- |
@@ -4286,8 +4477,9 @@ Le projet de budget de la Commission pour 2014 présente une hausse significativ
 
 Le prélèvement sur recettes au profit de l’Union européenne est évalué à 20,1 milliards d’euros en 2014. Cette estimation du PSR-UE 2014 induit une baisse de - 291 millions d’euros par rapport à la LFI 2013 (soit - 1,4 %). Cette évolution s’explique pour une grande part par l’absence de paiement en 2014 de la contribution de la France aux corrections des autres États membres, hors chèque britannique, dans l’attente de l’entrée en vigueur de la nouvelle décision ressources propres.
 
-<!-- tableau id=p123-t587 pages=123 unite="(en M €)" -->
-Ventilation du prélèvement pour 2014
+<!-- tableau id=p123-t587 pages=123 -->
+- **Titre** : Ventilation du prélèvement pour 2014
+- **Unité** : (en M €)
 
 |  |  |  |
 | --- | --- | --- |
@@ -4478,7 +4670,7 @@ Les montants figurant dans les tableaux sont arrondis au million d’euros le pl
 <!-- entete-page: 132 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2014 -->
 
 <!-- tableau id=p132-t159 pages=132 -->
-Les symboles ou abréviations suivants signifient :
+- **Titre** : Les symboles ou abréviations suivants signifient :
 
 |  |  |  |
 | --- | --- | --- |
@@ -4528,7 +4720,7 @@ Par ailleurs, le Gouvernement a décidé que les taxes plafonnées seraient déc
 Enfin, l’article 12 de la loi de programmation des finances publiques pour les années 2012-2017 (LPFP) a défini des objectifs de réduction des plafonds de ressources par rapport à 2012 :
 
 <!-- tableau id=p134-t348 pages=134 -->
-Tableau : évolution des taxes affectées fixées dans la LPFP
+- **Titre** : Tableau : évolution des taxes affectées fixées dans la LPFP
 
 |  | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -4667,7 +4859,7 @@ Le tableau ci-après présente :
 ##### TABLEAU RÉCAPITULATIF
 
 <!-- tableau id=p142-t174 pages=142 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2012 | Prévision 2013 | Prévision 2014 |
 | --- | --- | --- | --- |
@@ -4713,7 +4905,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### ORGANISMES D’ADMINISTRATION CENTRALE
 
 <!-- tableau id=p143-t198 pages=143-154 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2012 | Prévision 2013 | Prévision 2014 |
 | --- | --- | --- | --- |
@@ -4840,7 +5032,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR SOCIAL
 
 <!-- tableau id=p155-t198 pages=155-161 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2012 | Prévision 2013 | Prévision 2014 |
 | --- | --- | --- | --- |
@@ -4921,7 +5113,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR LOCAL
 
 <!-- tableau id=p162-t198 pages=162-173 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2012 | Prévision 2013 | Prévision 2014 |
 | --- | --- | --- | --- |
@@ -5045,7 +5237,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### DIVERS
 
 <!-- tableau id=p174-t198 pages=174-179 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2012 | Prévision 2013 | Prévision 2014 |
 | --- | --- | --- | --- |
@@ -5150,8 +5342,9 @@ Ces dispositions sont classées en fonction de l’affectataire des recettes con
 
 Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son objet, la période pendant laquelle il est prévu de l’appliquer et son effet, pour l’année de son entrée en vigueur et les trois années suivantes, sur les recettes.
 
-<!-- tableau id=p181-t309 pages=181-182 unite="(en millions d’euros)" -->
-Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+<!-- tableau id=p181-t309 pages=181-182 -->
+- **Titre** : Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+- **Unité** : (en millions d’euros)
 
 | Mesure | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -5164,7 +5357,9 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 <!-- p. 182 -->
 <!-- entete-page: 182 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I PLF 2014 -->
 
-<!-- tableau id=p182-t270 pages=182 unite="(en millions d’euros)" -->
+<!-- tableau id=p182-t270 pages=182 -->
+- **Unité** : (en millions d’euros)
+
 | Mesure | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Impositions affectées à des personnes morales autres que l’État |  |  |  |  |  |
@@ -5207,10 +5402,8 @@ Il est précisé que :
 
 - les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
 
-##### 1. RÉSULTATS DU CONTRÔLE FISCAL (DROITS NETS ET PÉNALITÉS)
-
 <!-- tableau id=p186-t301 pages=186 -->
-\1. RÉSULTATS DU CONTRÔLE FISCAL (DROITS NETS ET PÉNALITÉS)
+- **Titre** : 1. RÉSULTATS DU CONTRÔLE FISCAL (DROITS NETS ET PÉNALITÉS)
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | Évolution 2012/ 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5397,7 +5590,7 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter-régions, dans l
 Les tableaux ci-après présentent les résultats par inter région. Les résultats des directions à compétence nationale sont ajoutées.
 
 <!-- tableau id=p191-t223 pages=191 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 | INTERRÉGION | SUD-OUEST | NORD | RHÔNE-ALPES BOURGOGNE | SUD-EST RÉUNION | EST |
 | --- | --- | --- | --- | --- | --- |
@@ -5433,7 +5626,7 @@ Les tableaux ci-après présentent les résultats par inter région. Les résult
 <!-- entete-page: 192 Résultats du contrôle fiscal Voies et Moyens I PLF 2014 -->
 
 <!-- tableau id=p192-t122 pages=192 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 | INTERRÉGION | CENTRE ANTILLES GUYANE | ÎLE DE FRANCE | OUEST | SUD-PYRÉNÉES | DIRECTIONS NATIONALES |
 | --- | --- | --- | --- | --- | --- |
@@ -5470,10 +5663,8 @@ Les tableaux ci-après présentent les résultats par inter région. Les résult
 <!-- p. 193 -->
 <!-- entete-page: PLF 2014 Résultats du contrôle fiscal Voies et Moyens I 193 -->
 
-##### 5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
-
 <!-- tableau id=p193-t169 pages=193 -->
-\5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
+- **Titre** : 5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
 
 | Département | Nombre d'opérations (vérifications de comptabilité et ESFP) | Total des droits nets (en millions d'euros) | Total des pénalités (en millions d'euros) |
 | --- | --- | --- | --- |
@@ -5509,8 +5700,9 @@ Les tableaux ci-après présentent les résultats par inter région. Les résult
 
 ##### 1. INDICATEUR DE RECOUVREMENT DES CRÉANCES DE CONTRÔLE SUR PLACE
 
-<!-- tableau id=p194-t241 pages=194 unite="(Montants en millions €)" -->
-Le tableau suivant restitue les taux de recouvrement au 31 décembre 2012 des impôts recouvrés par la DGFIP (1) au titre du contrôle sur place (droits et pénalités d’assiette).
+<!-- tableau id=p194-t241 pages=194 -->
+- **Titre** : Le tableau suivant restitue les taux de recouvrement au 31 décembre 2012 des impôts recouvrés par la DGFIP (1) au titre du contrôle sur place (droits et pénalités d’assiette).
+- **Unité** : (Montants en millions €)
 
 | Année de prise en charge | Sommes prises en charge IR, IS, TVA, autres impôts | Recouvrement effectif IR, IS, TVA, autres impôts | Taux commun de recouvrement (col. 3 / col. 2) x 100 |
 | --- | --- | --- | --- |
@@ -5522,10 +5714,8 @@ Le tableau suivant restitue les taux de recouvrement au 31 décembre 2012 des im
 
 ##### 2. IMPÔTS DIRECTS DES PARTICULIERS RECOUVRÉS PAR VOIE DE RÔLE
 
-##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2009-2010)
-
 <!-- tableau id=p194-t379 pages=194 -->
-LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2009-2010)
+- **Titre** : LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2009-2010)
 
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2011 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2012 | Autres impôts d’État * › Situation au 31/12/2011 | Autres impôts d’État * › Situation au 31/12/2012 | Total › Situation au 31/12/2011 | Total › Situation au 31/12/2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5545,7 +5735,7 @@ LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2009-2010)
 | E. Taux de recouvrement brut (C/A) [%] | 55,96 | 63,80 | 79,16 | 87,59 | 56,18 | 64,03 |
 | F. Taux de recouvrement net des prises en charge dont le recouvrement n’est pas légalement suspendu C/(A-B) [%] | 72,31 | 80,15 | 86,67 | 89,64 | 72,47 | 80,26 |
 
-* y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau Taux de recouvrement constatés au 31 décembre 2012 sur les années 2009 et 2010.
+- **Note** : * y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau Taux de recouvrement constatés au 31 décembre 2012 sur les années 2009 et 2010.
 <!-- /tableau -->
 
 Au cours de l'année 2012, le taux de recouvrement brut sur les émissions des années 2009 et 2010 a augmenté par rapport à l'année 2011 :
@@ -5582,7 +5772,7 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 #### Situation des restes à recouvrer sur les émissions de 2009 et 2010 au 31 décembre 2012 :
 
 <!-- tableau id=p195-t281 pages=195 -->
-Impôt sur le revenu et prélèvements sociaux Autres impôts d’État * Total
+- **Titre** : Impôt sur le revenu et prélèvements sociaux Autres impôts d’État * Total
 
 |  | % articles | % montant | % articles | % montant | % articles | % montant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5611,7 +5801,7 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 ##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2011 ET 2012
 
 <!-- tableau id=p196-t168 pages=196 -->
-♦ Les émissions de 2011 : Impôt sur le revenu et prélèvements sociaux Autres impôts d’État * Total
+- **Titre** : ♦ Les émissions de 2011 : Impôt sur le revenu et prélèvements sociaux Autres impôts d’État * Total
 
 |  | Situation au 31/12/2011 | Situation au 31/12/2012 | Situation au 31/12/2011 | Situation au 31/12/2012 | Situation au 31/12/2011 | Situation au 31/12/2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5653,7 +5843,7 @@ La proportion du montant des suspensions légales de poursuites représente 24,6
 - Les émissions de 2012 :
 
 <!-- tableau id=p197-t161 pages=197 -->
-Situation au 31/12/2012 Total
+- **Titre** : Situation au 31/12/2012 Total
 
 |  | Impôt sur le revenu et prélèvements sociaux | Autres impôts d'État * | Montant | En % |
 | --- | --- | --- | --- | --- |
@@ -5674,7 +5864,7 @@ Situation au 31/12/2012 Total
 | E. Taux de recouvrement effectif C1/(A-C2) (rapport entre les paiements effectifs et les prises en charge nettes des dégrèvements) [ %] | 20,05 | 52,99 |  | 20,59 |
 | F. Taux de recouvrement net des prises en charge dont le recouvrement n’est pas légalement suspendu C/(A-B) [ %] | 28,33 | 56,85 |  | 28,92 |
 
-* y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau
+- **Note** : * y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau
 <!-- /tableau -->
 
 Les prises en charge d’impôt sur le revenu et de prélèvements sociaux ont augmenté en 2012 par rapport à 2011 : 1 470 M€ contre 1 195 M€, soit une hausse de 23,1 %.
@@ -5697,7 +5887,7 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 - pour l’ensemble des émissions
 
 <!-- tableau id=p198-t215 pages=198 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -5727,7 +5917,7 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 - par catégorie d’impôt (impôt sur le revenu et prélèvements sociaux, autres impôts d’État).
 
 <!-- tableau id=p198-t538 pages=198 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -5750,8 +5940,9 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 
 Les résultats en matière de mise en recouvrement des créances issues du contrôle fiscal sur place comprennent les droits simples et les pénalités. Les créances concernées sont globales (brutes), elles comprennent celles faisant l’objet de procédures collectives (redressement ou liquidation judiciaires) ou contestées. RECOUVREMENT DES RECTIFICATIONS DE TAXES SUR LE CHIFFRE D'AFFAIRES SUITE À CONTRÔLE SUR PLACE (DROITS SIMPLES ET PÉNALITÉS)
 
-<!-- tableau id=p199-t242 pages=199 unite="(Montants en millions €)" -->
-Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2009 à 2012.
+<!-- tableau id=p199-t242 pages=199 -->
+- **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2009 à 2012.
+- **Unité** : (Montants en millions €)
 
 | Année de mise en recouvrement | Sommes mises en recouvrement | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › 2010 | Apurement a) encaissements b) admissions en non-valeurs › 2011 | Apurement a) encaissements b) admissions en non-valeurs › 2012 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5768,8 +5959,9 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 
 ##### RECOUVREMENT DES REHAUSSEMENTS D’IMPÔT SUR LES SOCIÉTÉS ET DE TAXE SUR LES SALAIRES SUITE À CONTRÔLE SUR PLACE (DROITS SIMPLES ET PÉNALITÉS)
 
-<!-- tableau id=p199-t524 pages=199 unite="(Montants en millions €)" -->
-Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2009 à 2012.
+<!-- tableau id=p199-t524 pages=199 -->
+- **Titre** : Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2009 à 2012.
+- **Unité** : (Montants en millions €)
 
 | Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › 2010 | Apurement a) encaissements b) admissions en non-valeurs › 2011 | Apurement a) encaissements b) admissions en non-valeurs › 2012 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5798,7 +5990,7 @@ La commission des infractions fiscales a examiné, au cours de l'année 2012, 1 
 ##### RÉPARTITION PAR NATURE D'INFRACTIONS
 
 <!-- tableau id=p200-t323 pages=200 -->
-Suivant leur nature, les infractions ayant motivé en 2012 l'engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2012 l'engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre | Part |
 | --- | --- | --- |
@@ -5811,8 +6003,9 @@ Suivant leur nature, les infractions ayant motivé en 2012 l'engagement de pours
 
 ##### RÉPARTITION PAR CATÉGORIE SOCIOPROFESSIONNELLE
 
-<!-- tableau id=p200-t469 pages=200 unite="(Montants en millions €)" -->
-Les 987 plaintes autorisées par la commission des infractions fiscales en 2012 sont réparties de la manière suivante :
+<!-- tableau id=p200-t469 pages=200 -->
+- **Titre** : Les 987 plaintes autorisées par la commission des infractions fiscales en 2012 sont réparties de la manière suivante :
+- **Unité** : (Montants en millions €)
 
 | Catégorie socioprofessionnelle | Nombre de plaintes | Pourcentage | Droits fraudés › Montants | Droits fraudés › Montants moyens |
 | --- | --- | --- | --- | --- |
@@ -5836,7 +6029,7 @@ Les 987 plaintes autorisées par la commission des infractions fiscales en 2012 
 ##### 2. DÉCISIONS DE JUSTICE RENDUES DEPUIS 2004
 
 <!-- tableau id=p201-t174 pages=201 -->
-La répartition des décisions de justice est présentée dans le tableau ci-dessous :
+- **Titre** : La répartition des décisions de justice est présentée dans le tableau ci-dessous :
 
 | Nature des décisions | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5864,7 +6057,7 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 Le nombre de plaintes pour escroquerie fiscale déposées depuis 2007 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
 
 <!-- tableau id=p202-t247 pages=202 -->
-Montants en millions €
+- **Titre** : Montants en millions €
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |

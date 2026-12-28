@@ -39,10 +39,8 @@ errata: []
 
 ## Programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières
 
-## Programme 755 – Désendettement de l’Etat
-
 <!-- tableau id=p002-t468 pages=2 -->
-Programme 755 – Désendettement de l’Etat
+- **Titre** : Programme 755 – Désendettement de l’Etat
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -273,7 +271,7 @@ Le compte d’affectation spéciale représente en LFI environ 2 % du volume des
 <!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t191 pages=14 -->
-LFI 2014 – crédits et structure (€ et %)
+- **Titre** : LFI 2014 – crédits et structure (€ et %)
 
 |  | AE | CP | Structure |
 | --- | --- | --- | --- |
@@ -286,9 +284,9 @@ LFI 2014 – crédits et structure (€ et %)
 | 754 Collectivités territoriales | 679 775 440 | 679 775 440 | 48,5 % |
 | 755 État | 452 063 239 | 452 063 239 | 32,2 % |
 | Total | 1 402 398 000 | 1 402 398 000 | 100 % |
-<!-- /tableau -->
 
-Source : LFI 2014
+- **Source** : LFI 2014
+<!-- /tableau -->
 
 #### 1 - Les recettes
 
@@ -302,7 +300,7 @@ La LFI, comme les années précédentes, ne donne pas de prévision de recettes 
 <!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 15 -->
 
 <!-- tableau id=p015-t191 pages=15 -->
-Produit des amendes – prévision et exécution (M€)
+- **Titre** : Produit des amendes – prévision et exécution (M€)
 
 |  | LFI | Exécution | En % |
 | --- | --- | --- | --- |
@@ -314,9 +312,9 @@ Produit des amendes – prévision et exécution (M€)
 | dont affecté au CAS | 993 | 906 | 57,9 |
 | Total affecté au CAS | 1 402 | 1 315 | 84,1 |
 | Produit total | 1 728 | 1 563 | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 Le produit des amendes forfaitaires issues du contrôle automatisé est en hausse de 6 % par rapport à 2013 (611,7 M€ contre 579,3 M€) sans atteindre cependant le niveau « record » de 2012 (620 M€). En revanche, le produit des amendes forfaitaires hors contrôle automatisé baisse de 7 % (527,5 M€ contre 568,3 M€) et celui des amendes forfaitaires majorées de 6 % (423,8 M€ contre 449,9 M€). L’ensemble du produit des amendes baisse de 2 %. Il avait diminué de 1,6 % entre 2012 et 2013. L’évolution des recettes est décrite plus en détail infra et en annexe.
 
@@ -328,7 +326,7 @@ En LFI, la prévision des recettes affectées au CAS s’établissait à 1 402 M
 <!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t191 pages=16 -->
-Produit des amendes affecté au CAS– prévision et exécution (M€)
+- **Titre** : Produit des amendes affecté au CAS– prévision et exécution (M€)
 
 |  | AF radars › LFI | AF radars › Exé cution | AF + AFM › LFI | AF + AFM › Exé-cution | Total › LFI | Total › Exé-cution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -340,9 +338,9 @@ Produit des amendes affecté au CAS– prévision et exécution (M€)
 | 754 -Collectivités territoriales | 170 | 170 | 509 | 463 | 679 | 633 |
 | 755 – État |  |  | 452 | 411 | 452 | 411 |
 | Totaux | 409 | 409 | 993 | 906 | 1 402 | 1 315 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DEPAFI et direction du budget
+- **Source** : Cour des comptes d’après DEPAFI et direction du budget
+<!-- /tableau -->
 
 #### 2 - Les dépenses
 
@@ -419,7 +417,7 @@ La baisse des recettes de la section 2 du CAS explique l’érosion progressive 
 <!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t209 pages=20 -->
-Autorisations d’engagement (M€)
+- **Titre** : Autorisations d’engagement (M€)
 
 |  | LFI | Crédits disponibles | Crédits réellement disponibles * | Crédits consommés | Crédits disponibles en fin d’exercice |
 | --- | --- | --- | --- | --- | --- |
@@ -430,11 +428,11 @@ Autorisations d’engagement (M€)
 | 755 -État | 452,06 | 457,06 | 489,15 | 414,75 | 74,40 |
 | Total | 1 402,40 | 2 030,07 | 2 016,16 | 1 343,43 | 672,57 |
 
-* Crédits disponibles au vu des recettes réellement encaissées et du reliquat de recettes de 2013 non versé en 2013 Source: DEPAFI, direction du budget
+- **Note** : * Crédits disponibles au vu des recettes réellement encaissées et du reliquat de recettes de 2013 non versé en 2013 Source: DEPAFI, direction du budget
 <!-- /tableau -->
 
 <!-- tableau id=p020-t466 pages=20 -->
-Crédits de paiement (en M€)
+- **Titre** : Crédits de paiement (en M€)
 
 |  | LFI | Crédits disponibles | Crédits réellement disponibles* | Crédits consommés | Crédits disponibles en fin d’exercice |
 | --- | --- | --- | --- | --- | --- |
@@ -445,7 +443,7 @@ Crédits de paiement (en M€)
 | 755 État | 452,06 | 457,06 | 489,15 | 414,75 | 74,40 |
 | Total | 1402,40 | 2 094,45 | 2 080,54 | 1 332,87 | 747,51 |
 
-* Crédits disponibles au vu des recettes réellement encaissées et du reliquat de recettes de 2013 non versé en 2013 Source: DEPAFI, direction du budget
+- **Note** : * Crédits disponibles au vu des recettes réellement encaissées et du reliquat de recettes de 2013 non versé en 2013 Source: DEPAFI, direction du budget
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -460,7 +458,7 @@ Le solde comptable, positif, s’élève à 754,8 M€. Il traduit les écarts c
 L’information sur le solde comptable figure à l’annexe « Développement des opérations constatées aux comptes spéciaux » au projet de loi de règlement du budget et d’approbation des comptes. Il serait souhaitable qu’elle soit également disponible dans le rapport annuel de performances du CAS Contrôle de la circulation et du stationnement routiers.
 
 <!-- tableau id=p021-t463 pages=21 -->
-Trésorerie du CAS (en M€)
+- **Titre** : Trésorerie du CAS (en M€)
 
 |  | 2014 |
 | --- | --- |
@@ -469,9 +467,9 @@ Trésorerie du CAS (en M€)
 | Dépenses (3) | 1 332,9 |
 | Solde de l’exercice (4) = (2) – (3) | - 17,6 |
 | Solde en fin d’exercice (1) + (4) | 754,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^16]: 16 Fraction destinée aux départements et répartie par le comité des finances locales du mois de novembre de l’année en cours.
 
@@ -582,10 +580,8 @@ La dotation versée à l’ANTAI au titre des dépenses liées au PVe, est confo
 
 ### B - Les dépenses par titre
 
-###### Exécution 2014 - CP par titre et action (M€)
-
 <!-- tableau id=p026-t392 pages=26 -->
-Exécution 2014 - CP par titre et action (M€)
+- **Titre** : Exécution 2014 - CP par titre et action (M€)
 
 |  | Titre 3 | Titre 5 | Titre 6 | Titre 7 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -598,9 +594,9 @@ Exécution 2014 - CP par titre et action (M€)
 | 754 Collectivités territoriales |  |  | 670,78 |  | 670,78 |
 | 755 État | 414,75 |  |  |  | 414,75 |
 | Total mission | 623,55 | 27,51 | 670,78 | 11,03 | 1 332,87 |
-<!-- /tableau -->
 
-Source : DEPAFI, direction du budget
+- **Source** : DEPAFI, direction du budget
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: COMPTE CIRCULATION ET DU STATIONNEMENT ROUTIERS D’AFFECTATION SPECIALE CONTROLE DE LA 27 -->
@@ -612,7 +608,7 @@ Source : DEPAFI, direction du budget
 Le poids total de l’ANTAI dans les dépenses de la mission (122,86 M€) est stable, à 9 %. Apprécié par rapport aux dépenses des seuls programmes opérationnels, il est de 49 %.
 
 <!-- tableau id=p027-t299 pages=27 -->
-Subventions versées à l’ANTAI de 2011 à 2014 (M€)
+- **Titre** : Subventions versées à l’ANTAI de 2011 à 2014 (M€)
 
 |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -620,10 +616,10 @@ Subventions versées à l’ANTAI de 2011 à 2014 (M€)
 | Imputée sur le programme 751-Radars | 92,37* | 64,70 | 92,34 | 91,30 |
 | Total | 113,59* | 108,05 | 121,34 | 122,86 |
 
+- **Source** : DEPAFI
+
 *Dont 28,55 M€ au titre d’une subvention exceptionnelle pour transferts de marchés qui n’a pas été reconduite en 2011
 <!-- /tableau -->
-
-Source : DEPAFI
 
 #### 2 - L’exercice de la tutelle et la gestion des crédits
 
@@ -786,10 +782,8 @@ La Cour formule, en 2014, les recommandations suivantes :
 
 ## Annexe
 
-##### Evolution des recettes et des dépenses (2009-2014)
-
 <!-- tableau id=p036-t225 pages=36 -->
-Evolution des recettes et des dépenses (2009-2014)
+- **Titre** : Evolution des recettes et des dépenses (2009-2014)
 
 | recettes en M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | Evol 2014/2013 | Evol 2014/2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -820,7 +814,7 @@ Evolution des recettes et des dépenses (2009-2014)
 | Solde BUDGETAIRE |  |  | 615,7 | -82,9 | 67,2 | -17,6 | -84,8 | -126% |
 | Pour mémoire Répartition recettes hors CAS (AFITF - FIPD - fonds emprunts toxiques en 2012)* | 1 270,0 | 1 267,3 | 216,0 | 331,4 | 215,2 | 247,7 | 32,5 | 15% |
 
+- **Source** : direction du budget
+
 *en 2009 et 2010 le section 2 du CAS n'avait pas été créée : les recettes des collectivités locales étaient versées sur le PSR "amendes" et les recettes de l'Etat étaient directement versées au BG
 <!-- /tableau -->
-
-Source : direction du budget

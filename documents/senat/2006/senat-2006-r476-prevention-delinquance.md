@@ -874,7 +874,7 @@ ORIENTATION PÉNALE DES PERSONNES PRESENTEES A LA JUSICE
 POUR USAGE DE STUPÉFIANTS (MAJEURS ET MINEURS)
 
 <!-- tableau id=p042-t551 pages=42 -->
-Échantillon francilien, année 2001
+- **Titre** : Échantillon francilien, année 2001
 
 |  | Nombre d’affaires | Ratio (en %) | Ratio (en %) |
 | --- | --- | --- | --- |
@@ -886,9 +886,9 @@ POUR USAGE DE STUPÉFIANTS (MAJEURS ET MINEURS)
 | Orientation vers une structure sanitaire ou sociale | 276 | 3,0 | 4,9 |
 | Autres | 316 | 3,4 | 5,6 |
 | Poursuite | 1 641 | 17,9 |  |
-<!-- /tableau -->
 
-Source : Ministère de la Justice
+- **Source** : Ministère de la Justice
+<!-- /tableau -->
 
 [^1]: 1 Rapport de l’OFDT sous la direction de MM. Michel Setbon, Olivier Guérin, Serge Karsenty et Pierre Kopp.
 
@@ -2130,7 +2130,7 @@ Le nouvel article 222-14-1 qui, aux termes du présent projet de loi, complèter
 <!-- entete-page: - 98 - -->
 
 <!-- tableau id=p098-t169 pages=98 -->
-Le tableau suivant permet de mettre en évidence la triple échelle de peine qui serait ainsi instituée selon la nature des infractions.
+- **Titre** : Le tableau suivant permet de mettre en évidence la triple échelle de peine qui serait ainsi instituée selon la nature des infractions.
 
 | Infraction | Peine encourue | Peine encourue | Peine encourue |
 | --- | --- | --- | --- |
@@ -4623,7 +4623,7 @@ Au bénéfice de l’ensemble de ces observations et sous réserve des amendemen
 TABLEAU COMPARATIF
 
 <!-- tableau id=p197-t124 pages=197 -->
-___
+- **Titre** : ___
 
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
 | --- | --- | --- |

@@ -358,19 +358,17 @@ Cette insuffisante prise en compte des retards dans l’installation des radars 
 
 L’ampleur sans précédent de la dégradation volontaire des radars en 2019 était difficile à anticiper. Néanmoins, différents indices étaient connus au moment de l’élaboration du PLF et surtout lors des débats parlementaires de fin d’année. Ils ont été utilisés pour l’anticipation du taux de transformation des avis d’infractions en avis de contravention, qui s’est révélée juste. Une diminution constante du taux de disponibilité des radars a été observée dès le début de l’année 2018 ; elle s’est fortement aggravée à compter du mois de novembre. L’amélioration constatée en septembre/octobre 2018 ne relevait toutefois pas d’une diminution du nombre des dégradations, mais du renforcement de l’organisation de la maintenance, afin de faire face à la hausse constatée et anticipée comme durable des dégradations. Dans ces conditions, le maintien d’une anticipation d’un taux de disponibilité des radars de 93 % en 2019, identique aux années antérieures, apparaît avoir été surestimé. Ce taux n’a d’ailleurs jamais été atteint. Il a oscillé entre 67,82 % (point le plus bas en mars 2019) et 82,27 % en décembre 2019, taux majoré qui ne reflète que partiellement la réalité, puisqu’il est calculé sur la base du nombre de radars sur site et n’inclut pas les radars endommagés et retirés du bord de la route.
 
-##### Tableau n° 1 : Taux mensuel de disponibilité des radars en 2019 (en %)
-
 <!-- tableau id=p024-t492 pages=24 -->
-Tableau n° 1 : Taux mensuel de disponibilité des radars en 2019 (en %)
+- **Titre** : Tableau n° 1 : Taux mensuel de disponibilité des radars en 2019 (en %)
 
 | Janvier | Février | Mars | Avril | Mai | Juin |
 | --- | --- | --- | --- | --- | --- |
 | 69,87 | 68,02 | 67,82 | 69,90 | 72,05 | 75,3 |
 | › Juillet | Août | Septembre | Octobre | Novembre | Décembre |
 | ›› 76,84 | 78,75 | 79,79 | 81,62 | 82,12 | 82,27 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 La faible disponibilité des radars explique que le nombre d’avis de contravention n’ait été que de 12,55 millions, chiffre inférieur de moitié à l’estimation budgétaire.
 
@@ -461,10 +459,8 @@ Les mouvements en LFR appellent trois observations :
 
 Les dépenses du comptes d’affectation spéciale ont diminué en 2019 de 5 % en AE et de 5,5 % en CP par rapport à 2018, dans la poursuite de l’évolution entamée l’année précédente dans le cadre de la réforme du stationnement payant, qui affecte le programme 754 – Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routière.
 
-##### Tableau n° 2 : Évolution de la consommation de crédits 2018-2019 en M€
-
 <!-- tableau id=p029-t504 pages=29 -->
-Tableau n° 2 : Évolution de la consommation de crédits 2018-2019 en M€
+- **Titre** : Tableau n° 2 : Évolution de la consommation de crédits 2018-2019 en M€
 
 |  | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -473,9 +469,9 @@ Tableau n° 2 : Évolution de la consommation de crédits 2018-2019 en M€
 | › P-753 | 26,2 | 26,2 | 26,2 | 26,2 | 0 | 0 |
 | › P-754 | 689,21 | 689,87 | 572,18 | 571,4 | -117,03 | -118,47 |
 | › P-755 | 486,57 | 486,57 | 495,3 | 495,3 | \+ 8,73 | \+8,73 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Tango au 24 janvier 2020
+- **Source** : Cour des comptes d’après données Tango au 24 janvier 2020
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -484,10 +480,8 @@ Source : Cour des comptes d’après données Tango au 24 janvier 2020
 
 Le tableau suivant décompose les crédits par titre au sein de chacun des programmes. Cette structure est similaire à celle des années antérieures et n’appelle pas de commentaires particuliers.
 
-##### Tableau n° 3 : Tableau n°7 : Exécution 2018 CP par titre en M€
-
 <!-- tableau id=p030-t250 pages=30 -->
-Tableau n° 3 : Tableau n°7 : Exécution 2018 CP par titre en M€
+- **Titre** : Tableau n° 3 : Tableau n°7 : Exécution 2018 CP par titre en M€
 
 |  | Titre 3 | Titre 5 | Titre 6 | Titre 7 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -496,9 +490,9 @@ Tableau n° 3 : Tableau n°7 : Exécution 2018 CP par titre en M€
 | P 754 |  |  | 571,4 |  | 571,4 |
 | P 755 | 495,34 |  |  |  | 495,34 |
 | Total CAS | 775,42 | 20,79 | 574,86 | 16 | 1387,07 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données DGCL, DB, DSR
+- **Source** : Cour des comptes, d’après données DGCL, DB, DSR
+<!-- /tableau -->
 
 ##### Schéma n° 2 : Dépenses par titre (2015-2019) en M€
 
@@ -509,10 +503,8 @@ L’analyse de la consommation des crédits souligne la spécificité du program
 <!-- p. 31 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 31 -->
 
-##### Tableau n° 4 : Crédits disponibles/crédits consommés 2019 en M€
-
 <!-- tableau id=p031-t191 pages=31 -->
-Tableau n° 4 : Crédits disponibles/crédits consommés 2019 en M€
+- **Titre** : Tableau n° 4 : Crédits disponibles/crédits consommés 2019 en M€
 
 |  | Crédits disponibles (1) › AE | Crédits disponibles (1) › CP | Crédits consommés (2) › AE | Crédits consommés (2) › CP | Rapport (2)/(1)2019 › AE | Rapport (2)/(1)2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -521,9 +513,9 @@ Tableau n° 4 : Crédits disponibles/crédits consommés 2019 en M€
 | › P-753 | 26,2 | 26,2 | 26,2 | 26,2 | 100,00 | 100,00 |
 | › P-754 | 997,8 | 997,9 | 572,18 | 571,4 | 57,3 | 57,3 |
 | › P-755 | 495,3 | 495,3 | 495,3 | 495,3 | 100,00 | 100,00 |
-<!-- /tableau -->
 
-Source : Cour des Compte-Chorus
+- **Source** : Cour des Compte-Chorus
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -536,10 +528,8 @@ Compte tenu de la particularité des programmes 753 et 755, seuls les programmes
 
 La consommation des crédits s’est élevée en 2019 à 326,6 M€ en AE et 294,1 M€ en CP, en augmentation par rapport à l’année précédente (292,17 M€ en AE et 263,75 M€ en CP en 2018). Cette augmentation, constatée sur trois des quatre actions du programme, est toutefois inférieure aux prévisions retenues en LFI.
 
-##### Tableau n° 5 : Consommation par programme en 2019
-
 <!-- tableau id=p032-t398 pages=32 -->
-Tableau n° 5 : Consommation par programme en 2019
+- **Titre** : Tableau n° 5 : Consommation par programme en 2019
 
 | Programme 751 (en M€) | Consommations en 2019 › en AE | Consommations en 2019 › en CP |
 | --- | --- | --- |
@@ -548,9 +538,9 @@ Tableau n° 5 : Consommation par programme en 2019
 | Action 3 | 21,46 | 12,47 |
 | Action 4 | 34,27 | 31,12 |
 | Total | 326,6 | 294,14 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le programme 751 comprend quatre actions.
 
@@ -601,10 +591,8 @@ En 2019, les dépenses se sont élevées à 572 183 490 € en AE et à 571 405 
 
 Ces dépenses 2019 sont résumées dans le tableau ci-dessous :
 
-##### Tableau n° 6 : Dépenses au titre du programme 754 en 2019 (en M€)
-
 <!-- tableau id=p035-t574 pages=35 -->
-Tableau n° 6 : Dépenses au titre du programme 754 en 2019 (en M€)
+- **Titre** : Tableau n° 6 : Dépenses au titre du programme 754 en 2019 (en M€)
 
 | Dépenses effectuées en 2019 | AE | CP |
 | --- | --- | --- |
@@ -622,7 +610,7 @@ Source DGCL.
 <!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t204 pages=36 -->
-Au 31 décembre 2019, les crédits non consommés et dus aux collectivités locales du programme 754 s’élevaient à 425 679 258 € en AE et à 426 553 749 € en CP, correspondant aux éléments suivants :
+- **Titre** : Au 31 décembre 2019, les crédits non consommés et dus aux collectivités locales du programme 754 s’élevaient à 425 679 258 € en AE et à 426 553 749 € en CP, correspondant aux éléments suivants :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -674,9 +662,9 @@ M€ 2015 2016 2017 2018 2019
 | Total dépenses | 1 286 | 1 342 | 1 362 | 1 466 | 1 387 |
 | Solde fin d’année | 43 | 79 | 166 | -4 | -41 |
 | Solde cumulé | 799 | 878 | 1 043 | 1039 | 999 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 ##### Schéma n° 3 : Soldes budgétaires 2019
 
@@ -691,10 +679,8 @@ Le solde cumulé, en diminution, reste par construction élevé, compte tenu des
 
 ### 3.3.2 Perspectives
 
-##### Tableau n° 8 : Évolution des recettes du CAS 2015-2019 (en M€)
-
 <!-- tableau id=p039-t220 pages=39 -->
-Tableau n° 8 : Évolution des recettes du CAS 2015-2019 (en M€)
+- **Titre** : Tableau n° 8 : Évolution des recettes du CAS 2015-2019 (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution 2019/2018 | Évolution 2019/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,9 +692,9 @@ Tableau n° 8 : Évolution des recettes du CAS 2015-2019 (en M€)
 | › AFM | 283,8 | 300,1 | 291,2 | 352,2 | 381,4 | 29,3 | 8,3% |
 | Ensemble recettes (AF radars et hors radars et AFM) | 1 607,7 | 1 817,9 | 1 978,2 | 1 750,9 | 1 649,1 | -101,9 | -5,8% |
 | Dont recettes affectées au CAS | 1 329,6 | 1 421,4 | 1 527,7 | 1 462,9 | 1 346,7 | -116 | -7,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 L’ensemble des recettes issues des amendes de circulation et de stationnement routier est en forte diminution en 2019 (- 5,8 % pour les amendes hors amendes forfaitaires radar et -18 % pour celles-ci).
 
@@ -766,10 +752,8 @@ Malgré des augmentations prévisionnelles en LFI, les dépenses de l’agence s
 <!-- p. 43 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 43 -->
 
-##### Tableau n° 9 : Évolution des dépenses de l’ANTAI (2015-2019) en M€
-
 <!-- tableau id=p043-t230 pages=43 -->
-Tableau n° 9 : Évolution des dépenses de l’ANTAI (2015-2019) en M€
+- **Titre** : Tableau n° 9 : Évolution des dépenses de l’ANTAI (2015-2019) en M€
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -777,9 +761,9 @@ Tableau n° 9 : Évolution des dépenses de l’ANTAI (2015-2019) en M€
 | Fonctionnement | 99,95 | 112,29 | 92,19 | 91,3 | 87,2 |
 | Investissement | 12,71 | 1,57 | 12,9 | 13,2 | 11,9 |
 | TOTAL | 113,4 | 115,42 | 108,17 | 107,6 | 103,1 |
-<!-- /tableau -->
 
-Source : DSR
+- **Source** : DSR
+<!-- /tableau -->
 
 ### 4.3.1 Les dépenses de fonctionnement et d’intervention : 87,2 M€ en CP
 
@@ -811,10 +795,8 @@ Il conviendra d’être vigilant pour que les nouvelles créations accordées en
 <!-- p. 45 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 45 -->
 
-##### Tableau n° 10 : Évolution du plafond d’emplois (2017-2020) en ETPT :
-
 <!-- tableau id=p045-t198 pages=45 -->
-Tableau n° 10 : Évolution du plafond d’emplois (2017-2020) en ETPT :
+- **Titre** : Tableau n° 10 : Évolution du plafond d’emplois (2017-2020) en ETPT :
 
 | EMPLOIS | 2018 | 2019 | 2020 |  |
 | --- | --- | --- | --- | --- |
@@ -835,11 +817,10 @@ Tableau n° 10 : Évolution du plafond d’emplois (2017-2020) en ETPT :
 | Exécution (ETP) | 11 | 1 |  |  |
 | › Plafond LFI | 6 | 0 |  |  |
 | › Hors plafond LFI (recettes propres) | 5 | 1 |  |  |
+
+- **Lecture** : en 2019, le plafond d’emplois LFI de 41 ETPT a été exécuté à hauteur de 38,7 ETPT. L’effectif réel au 31 décembre 2019 était de 40 ETP.
+- **Source** : ANTAI
 <!-- /tableau -->
-
-Lecture : en 2019, le plafond d’emplois LFI de 41 ETPT a été exécuté à hauteur de 38,7 ETPT. L’effectif réel au 31 décembre 2019 était de 40 ETP.
-
-Source : ANTAI
 
 Globalement, la masse salariale (dépense de personnel et dépenses de fonctionnement pour le remboursement des personnels rémunérés par d’autres administrations) a progressé de 6,2 % entre le 31 décembre 2018 et le 31 décembre 2019. Cette hausse résulte de la création d’un emploi supplémentaire hors plafond d’emplois en 2019, afin d’accompagner le développement de recettes propres (partenariat TRANSDEV), ainsi que de la prise en charge en année pleine des nouveaux recrutements (+ 11 ETP) intervenus dans le cadre du budget 2018.
 
@@ -880,10 +861,8 @@ COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEM
 
 48 COUR DES COMPTES
 
-#### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p048-t188 pages=48 -->
-Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -894,7 +873,7 @@ Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 49 -->
 
 <!-- tableau id=p049-t162 pages=49 -->
-COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 49
+- **Titre** : COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIER » 49
 
 |  | de recettes prenant mieux en compte les informations disponibles au moment du vote de la loi de finances initiale (réitérée). |  |  |  |
 | --- | --- | --- | --- | --- |

@@ -1047,7 +1047,6 @@ Christophe Euzet, ancien député, a été missionné par la Ministre en 2023 po
 
 <!-- p. 34 -->
 <!-- entete-page: 34 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: Ainsi, les enjeux de société identifiés par le Gouvernement font généralement l’objet de plans nationaux, -->
 
 ## 1. Les stratégies nationales de la recherche et de l’innovation
 
@@ -1085,7 +1084,6 @@ et le plan France 2030 sous l’autorité du Premier ministre. Ces plans contrib
 
 <!-- p. 35 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 35 -->
-<!-- pied-page: mensualisation des vacataires ; -->
 
 comportant un volet « recherche » dont la mise en œuvre effective s’opère notamment à travers les Programmes
 
@@ -1198,7 +1196,6 @@ Un rapport d’exécution a été transmis au Parlement chaque année, conformé
 
 <!-- p. 37 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 37 -->
-<!-- pied-page: dans le champ de la santé. -->
 
 ###### 1.1.3. Les grands chantiers de la recherche (sciences du vivant/ cancer/ recherche spatiale/ autres)
 
@@ -1423,7 +1420,6 @@ Le plan Innovation santé 2030 contient 7 mesures :
 
 <!-- p. 41 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 41 -->
-<!-- pied-page: et des engagements pris dans le cadre du Plan Innovation Santé 2030 et un redimensionnement ont été opérés. -->
 
 - soutenir l’industrialisation des produits de santé sur le territoire français et accompagner la croissance des entreprises du secteur ;
 
@@ -1455,7 +1451,6 @@ Courant mars 2024, en forte coordination interministérielle et avec l’ANR, un
 
 <!-- p. 42 -->
 <!-- entete-page: 42 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: pays européens, a porté auprès de la Commission européenne la proposition d’une action conjointe sur la -->
 
 Au bilan:
 
@@ -1501,7 +1496,6 @@ Au vu de la montée continue de l’AMR et du besoin de recherche associé, la F
 
 <!-- p. 43 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 43 -->
-<!-- pied-page: suivant les recommandations. -->
 
 AntiMicrobialResistance) a porté d’emblée une vision des différents réservoirs et constituants dans l’apparition et la propagation de l’AMR, dans un concept One health / Une seule santé. Ce JPI AMR a fait l’objet de soutiens par l’Europe par des ERA-nets, et a pu lancer des appels à projets dès 2012 et presque chaque année, pour lesquels le financement des laboratoires nationaux est assuré par l’ANR. Ce JPI AMR regroupe maintenant 28 pays.
 
@@ -1545,7 +1539,6 @@ Cette nouvelle feuille de route complète les approches sectorielles portées pa
 
 <!-- p. 44 -->
 <!-- entete-page: 44 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: européen. L’ANR a piloté les ERA-nets E-RARE, le réseau E-RARE lance des appels à projets internationaux annuels -->
 
 En parallèle, le JPI AMR a évolué vers un partenariat cofinancé selon les nouvelles modalités des instruments du programme Horizon Europe. Ce partenariat sera marqué par une ouverture forte vers à la fois une dimension
 
@@ -1729,7 +1722,6 @@ La Mission Cancer prévoit une mise en œuvre en plusieurs phases. Afin d’atte
 
 <!-- p. 49 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 49 -->
-<!-- pied-page: des projets : 1er septembre 2022 (phase de sélection en cours) ; -->
 
 - La création d’un European Patient Digital Center, pour permettre le partage de données de patients et survivants du cancer ;
 
@@ -1773,7 +1765,6 @@ Le reliquat des crédits alloués à cet AAP disponibles après la sélection de
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: recherche concernés (Universités, Organismes de recherche, Centres de lutte contre le cancer, CHU etc.), -->
 
 - appel à projets « modèles innovants en cancérologie pédiatrique ».
 
@@ -1811,7 +1802,6 @@ l’Inserm met en place un appel à manifestation d'intérêt ouvert à l'ensemb
 
 <!-- p. 51 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 51 -->
-<!-- pied-page: à l'organisation européenne pour l'exploitation des satellites météorologiques (Eumetsat) via Météo-France. -->
 
 Ces candidatures sont évaluées par un jury international ad hoc. L’ambition est de mobiliser 4 M€ pour 3 chaires d’excellence avec potentiellement 2 vagues d’engagements. L'objectif de ce programme serait d'accompagner à travers une chaire l'émergence de 3 nouvelles équipes de recherche en cancérologie pédiatrique, à travers le financement d'un poste de chercheur (85k€/an sur 5 ans) et d'un "package" (1 M€ pour les 5 ans) pour son équipe de recherche en émergence. Les chercheurs ainsi accompagnés auraient vocation à être ensuite stabilisés sur un poste de professeur des universités, de directeur de recherche ou de PU-PH (par exemple de classe exceptionnelle en fonction des profils) ;
 
@@ -1835,7 +1825,6 @@ Les financements du programme 193 abondent trois organismes : la majorité de la
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: micro-lanceurs et les infrastructures associées, le développement des nouveaux marchés et usages du secteur -->
 
 Le programme 193 s’articule autour de 3 objectifs :
 
@@ -1873,7 +1862,6 @@ Le CNES est également l’un des deux opérateurs du volet spatial du plan Fran
 
 <!-- p. 53 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 53 -->
-<!-- pied-page: la période 2021-2027, l’UE finance les programmes phares que sont aujourd’hui Copernicus (observation de la -->
 
 et dispositifs de commande publique par appel d’offres (dispenseur motorisé, surveillance de l’espace, service en orbite, hydrologie, etc.) ont été publiés. Plus de 850 M€ étaient engagés mi-2024.
 
@@ -1940,7 +1928,6 @@ La création d'agences de programme, axées sur des thématiques à fort enjeu e
 
 <!-- p. 55 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 55 -->
-<!-- pied-page: en cas de catastrophe pour l’un des continents les plus vulnérables au changement et à la variabilité -->
 
 Au niveau international, l’IPCC (International Panel for Climate Change) ou GIEC (Groupe intergouvernemental sur l’évolution du climat) est soutenu par la France. Il est constitué de 3 groupes :
 
@@ -2038,7 +2025,6 @@ Parmi les Programmes et équipements prioritaires de recherche exploratoires (PE
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: du Jaune la partie « Le plan Climat/Biodiversité ») : -->
 
 - OneWater – Eau Bien Commun est un programme qui ambitionne de proposer des solutions transformantes, concrètes et partagées pour une politique de gestion de l’eau capable de répondre aux nouveaux enjeux dans le contexte de changement global.
 
@@ -2084,7 +2070,6 @@ Plusieurs actions phares sont mises en œuvre dans le cadre de ce grand chantier
 
 <!-- p. 59 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 59 -->
-<!-- pied-page: de la promotion des actions concrètes favorisant le stockage du carbone dans les sols. -->
 
 - le plan Climat-biodiversité et transition écologique du MESR, piloté par le haut fonctionnaire au développement durable, a été publié et transmis aux opérateurs en février 2023. Ce plan prévoit 5 grands axes et inclut des volets : i) sensibilisation et formation aux enjeux écologiques, ii) acquisition de connaissances et innovations de rupture, iii) mobilisation de l’expertise scientifique en appui aux politiques publiques, iv) partage des avancées scientifiques pour conforter un dialogue science et société et v)
 
@@ -2130,7 +2115,6 @@ COP21 (2015), qui lie évolution des pratiques agricoles et atténuation du chan
 
 <!-- p. 60 -->
 <!-- entete-page: 60 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: ou des résultats de simulations numériques. -->
 
 ###### Biodiversité, Alimentation, transition écologique
 
@@ -2182,7 +2166,6 @@ l’environnement vise le traitement et l’analyse des données issues des syst
 
 <!-- p. 61 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 61 -->
-<!-- pied-page: d’accélération ont été lancées à la suite du PPR « Cultiver et Protéger autrement », avec un engagement de 877,5 -->
 
 - Les questions de biodiversité et de connectivité des aires marines protégées sont abordées via l’appel à projets
 
@@ -2226,7 +2209,6 @@ Pour répondre aux grands défis contemporains de l’agriculture et de nos syst
 
 <!-- p. 62 -->
 <!-- entete-page: 62 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: ➢ Au niveau européen, plusieurs partnerships viennent compléter ces initiatives : au-delà du partnership -->
 
 M€ sur 5 ans.
 
@@ -2395,7 +2377,6 @@ CEA, chargée de la coordination de l’ensemble des forces de recherche nationa
 
 <!-- p. 66 -->
 <!-- entete-page: 66 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: Energy and Mobility ») ou avec les dispositifs IPCEI (en anglais : Important Project of Common European -->
 
 DGRI s’exerce au travers des CPMO du plan France 2030, en lien notamment avec le SGPI, la DGE, la DGEC, le
 
@@ -2441,7 +2422,6 @@ EURATOM, dans lequel un « cluster » est entièrement dédié à cette thémati
 
 <!-- p. 67 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 67 -->
-<!-- pied-page: Axe H.16. Interfaces : mathématiques, sciences du numérique – sciences du système Terre et de -->
 
 Interest ; en français Projet Important d'Intérêt Européen Commun - PIIEC), qui visent à développer des champions européens dans un certain nombre de technologies ; on peut citer, soutenus par le plan France
 
@@ -2503,7 +2483,6 @@ sciences du numérique – sciences humaines et sociales.
 
 <!-- p. 68 -->
 <!-- entete-page: 68 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: l’enseignement supérieur et régions de France, la labellisation des datacenters en région est une première -->
 
 l’environnement
 
@@ -2535,7 +2514,6 @@ En complément, dans le cadre de la démarche de modernisation des infrastructur
 
 <!-- p. 69 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 69 -->
-<!-- pied-page: recherche), des actions de pré-maturation et maturation et de nouvelles offres de formation dédiées aux -->
 
 - Intelligence artificielle (IA)
 
@@ -2661,7 +2639,6 @@ Le programme pilote, appelé Access ERC créé en 2023 dans le département SHS 
 
 <!-- p. 72 -->
 <!-- entete-page: 72 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: recherches et l’accroissement de la connexion entre les chercheurs et les utilisateurs finaux (industriels, décideurs -->
 
 - Plan « Sciences Humaines et sociales » (SHS)
 
@@ -2754,7 +2731,6 @@ Grâce aux progrès technologiques et théoriques, le domaine de l’astronomie 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: référentiel international que constitue le Manuel de Frascati. 3 Taux porté à 50 % pour les dépenses éligibles à compter du 1er janvier 2015 pour les départements d’outre-mer. -->
 
 ###### Défis de la recherche astronomique française
 
@@ -2810,7 +2786,6 @@ Le crédit d’impôt recherche (CIR) tel que défini par l’art. 244 quater B 
 
 <!-- p. 75 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 75 -->
-<!-- pied-page: 4 Taux porté à 50 % pour les dépenses éligibles à compter du 1er janvier 2015 pour les départements d’outre-mer. -->
 
 De 2011 à 2019, la définition de l’assiette des dépenses de recherche éligibles aux CIR, issue des différentes lois de finances, est restée inchangée. À partir de 2020, cette assiette a été revue à la baisse : le taux forfaitaire de frais de fonctionnement appliqué aux dépenses de personnels (hors jeunes docteurs) s’établit à 43 %, au lieu de 50 % jusqu’alors.
 
@@ -2848,7 +2823,6 @@ Le taux est de 30 %4 ;
 
 <!-- p. 76 -->
 <!-- entete-page: 76 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: 6 Les exonérations de charges sociales du dispositif JEI et JEU ne sont pas comptabilisées ; elles ajouteraient 250 M€ en 2021. 7 60 % dans les départements d’Outre-mer, 35 % pour les moyennes entreprises de Corse et 40 % pour les petites entreprises de Corse. -->
 
 - le crédit d’impôt innovation (CII), créé en 2013, dont les dépenses éligibles correspondent à certaines dépenses d'innovation en faveur des entreprises qui répondent à la définition des PME communautaires.
 
@@ -2892,13 +2866,11 @@ au sens européen dans le cadre de leurs exploitations situées en Corse, le tau
 
 <!-- p. 77 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 77 -->
-<!-- pied-page: 8 Sans doublon avec les dépenses déclarées au CIR. -->
 
 entreprises par des organismes de recherche et de diffusion des connaissances dans le cadre d'un contrat de collaboration conclu entre le 1er janvier 2022 et le 31 décembre 20258. Son taux correspond à 50 % des dépenses éligibles retenues (dans la limite des 6 M€ de dépenses déclarées) pour les PME et à 40 % pour les entreprises de taille intermédiaires (ETI) et les grandes entreprises (GE), dans la limite des 6 M€ de dépenses déclarées.
 
 <!-- p. 78 -->
 <!-- entete-page: 78 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: 2024, les données CIR 2021 publiées seront plus complètes, elles deviendront semi-définitives. Enfin, ce sera au cours de l’année 2025 que le MESR publiera les données CIR 2021 définitives. -->
 
 ###### Graphique 2. CIR-recherche (*) et financements publics directs de la R&D des entreprises, en % de la DIRDE
 
@@ -2924,14 +2896,11 @@ CII – Crédit impôt innovation » à 359 M€ et le « CIC – Crédit impôt
 
 <!-- p. 79 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 79 -->
-<!-- pied-page: (http://cache.media.enseignementsup-recherche.gouv.fr/file/Rapports/85/7/1._Synthese_CIR_Publication_334857.pdf). 12 Plus de 90 % de l’assiette des dépenses déclarées concernent des dépenses de R&D au sens du Manuel de Frascati (OCDE, 2015). -->
 
 ###### Tableau 1. Entreprises déclarantes et bénéficiaires du CIR,
 
-###### dépenses et créances afférentes selon le type de dépenses déclarées en 2021
-
 <!-- tableau id=p079-t179 pages=79 -->
-dépenses et créances afférentes selon le type de dépenses déclarées en 2021
+- **Titre** : dépenses et créances afférentes selon le type de dépenses déclarées en 2021
 
 | Type de dépens es | Nombre de déclarants | Dépenses déclarées › (en M€) | % des dépense | Nombe de bénéficiair | Créance › (en M€) | % de créance |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2941,9 +2910,9 @@ dépenses et créances afférentes selon le type de dépenses déclarées en 202
 | Innovatio n | 10 333 | 1 783 | 7,0 | 10 062 | 359 | 5,0 |
 | Collectio n | 777 | 141 | 0,6 | 756 | 29 | 0,4 |
 | Ensemble | 28 810(a) | 25 577 | 100 | 23 069(a) | 7 247 | 100 |
-<!-- /tableau -->
 
-Source : MESR-DGRI-Sittar, juin 2023 (données provisoires).
+- **Source** : MESR-DGRI-Sittar, juin 2023 (données provisoires).
+<!-- /tableau -->
 
 (a) hors doubles comptes pour le nombre de déclarants et de bénéficiaires : le total est obtenu par la somme des lignes "Recherche", "Innovation uniquement", "Collection uniquement", à laquelle sont ajoutés le nombre d'entreprises ne déclarant que des dépenses d'innovation et de collection et le nombre d'entreprises qui ne déclarent pas de dépenses.
 
@@ -2957,10 +2926,8 @@ Cette différence est due au fait que les dépenses de recherche bénéficient d
 
 Le CIR est une mesure très accessible aux petites et moyennes entreprises puisque toute entreprise, quels que soient sa taille et son secteur d’activité, peut en bénéficier sur simple déclaration fiscale à la condition que les dépenses déclarées soient éligibles12.
 
-###### Tableau 2a. Distribution des dépenses et de la créance afférentes au CIR-recherche par catégorie d’entreprise bénéficiaire en 2021
-
 <!-- tableau id=p079-t732 pages=79 -->
-Tableau 2a. Distribution des dépenses et de la créance afférentes au CIR-recherche par catégorie d’entreprise bénéficiaire en 2021
+- **Titre** : Tableau 2a. Distribution des dépenses et de la créance afférentes au CIR-recherche par catégorie d’entreprise bénéficiaire en 2021
 
 | Catégorie | Nombre |  | Dépenses |  | Créance |  | Créance |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2975,7 +2942,6 @@ Tableau 2a. Distribution des dépenses et de la créance afférentes au CIR-rech
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
-<!-- pied-page: la catégorie des grandes entreprises (GE) est constituée des entreprises qui ne sont pas classées dans les catégories précédentes. -->
 
 <!-- tableau id=p080-t115 pages=80 -->
 |  | recherche |  | CIR-recherche |  |  |  |  |  |
@@ -2984,9 +2950,9 @@ Tableau 2a. Distribution des dépenses et de la créance afférentes au CIR-rech
 | ETI | 2 211 | 14% | 6 098 | 26% | 1 831 | 27% | 828 | 30% |
 | GE | 465 | 3% | 10 501 | 44% | 2 908 | 42% | 6 254 | 28% |
 | Total général | 16 341 | 100% | 23 652 | 100% | 6 859 | 100% | 420 | 29% |
-<!-- /tableau -->
 
-Source : MESR-DGRI-Sittar, juin 2023 (données provisoires) et Insee, répertoire
+- **Source** : MESR-DGRI-Sittar, juin 2023 (données provisoires) et Insee, répertoire
+<!-- /tableau -->
 
 Sirene. Champs : Dépenses de recherche au titre de l'année 2021.
 
@@ -3008,10 +2974,8 @@ Le CII ne concerne que les PME au sens communautaire et bénéficie, en 2021, à
 
 2,5 entre 2013 (4 100) et 2021 (10 333). La créance, elle, progresse d’environ 12 % en moyenne annuelle de 2017 à 2021, pour atteindre 359 M€ en 2021.
 
-###### Tableau 2b. Distribution des dépenses et de la créance afférentes au CII par taille des bénéficiaires en 2021
-
 <!-- tableau id=p080-t583 pages=80 -->
-Tableau 2b. Distribution des dépenses et de la créance afférentes au CII par taille des bénéficiaires en 2021
+- **Titre** : Tableau 2b. Distribution des dépenses et de la créance afférentes au CII par taille des bénéficiaires en 2021
 
 | Effectif salarié de l'entreprise | Nbre d'entrepris es bénéficaire | % des | Dépens es déclarée | % des | Créance (enM€) | % › De créance | Créance › Moyenne par bénéficiair | Ta ux m oy |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3040,9 +3004,9 @@ la catégorie des entreprises de taille intermédiaire (ETI) est constituée des
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100 à 249 salariés | 425 | 4% | 111 | 6% | 22 | 6% | 52,1 | 20% |
 | Total général | 10 062 | 100% | 1 783 | 100% | 359 | 100% | 35,7 | 20% |
-<!-- /tableau -->
 
-Source : MESR-DGRI-Sittar, juin 2023 (données provisoires) et Insee, répertoire Sirene.
+- **Source** : MESR-DGRI-Sittar, juin 2023 (données provisoires) et Insee, répertoire Sirene.
+<!-- /tableau -->
 
 Une grande partie des PME bénéficiaires du CII, 88 %, ont moins de cinquante salariés et génèrent 82 % des dépenses comme de la créance. La créance moyenne du CII, de 36 k€ pour l’ensemble des bénéficiaires, est supérieure à 50  000  € pour les entreprises de plus de 50 salariés.En 2021, 13,5 % des entreprises déclarant des dépenses d’innovation atteignent le plafond de dépenses de 400 k€. Cette proportion augmente sensiblement, elle était de 8,6 % en 2017. Parmi les PME déclarant des dépenses d’innovation, 40 % déclarent également des dépenses de recherche. À l’inverse, parmi les PME déclarant des dépenses de recherche, plus de trois sur 10 ont déclaré la même année des dépenses d’innovation (CII).
 
@@ -3108,10 +3072,8 @@ Sur l’année 2021, le taux moyen du CIR-recherche, 29 % en France métropolita
 
 35 % en Corse.
 
-###### Tableau 3. Distribution régionale du CIR-recherche et du CII, en 2021
-
 <!-- tableau id=p083-t403 pages=83 -->
-Tableau 3. Distribution régionale du CIR-recherche et du CII, en 2021
+- **Titre** : Tableau 3. Distribution régionale du CIR-recherche et du CII, en 2021
 
 |  | CIR-recherche (répartitions %) › Dépenses | CIR-recherche (répartitions %) › déclarées | CIR-recherche (répartitions %) › Nombre de | CIR-recherche (répartitions %) › bénéficiaires | CIR-recherche (répartitions %) › Créance | CIR-recherche (répartitions %) › Taux moyen | CIR-recherche (répartitions %) › observé | CI innovation (CII) (répartitions %) › Dépenses | CI innovation (CII) (répartitions %) › déclarées | CI innovation (CII) (répartitions %) › Nombre de | CI innovation (CII) (répartitions %) › bénéficiaires | CI innovation (CII) (répartitions %) › Créance | CI innovation (CII) (répartitions %) › Taux moyen | CI innovation (CII) (répartitions %) › observé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3132,9 +3094,9 @@ Tableau 3. Distribution régionale du CIR-recherche et du CII, en 2021
 | › ANTILLES - GUYANE | 0,1 |  | 0,2 |  | 0,0 | 50 |  | 0,2 |  | 0,2 |  | 0,3 | 36 |  |
 | › CORSE | 0,1 |  | 0,2 |  | 0,1 | 30 |  | 0,2 |  | 0,2 |  | 0,4 | 35 |  |
 | Total général | 100 |  | 100 |  | 100 | 29 |  | 100 |  | 100 |  | 100 | 20 |  |
-<!-- /tableau -->
 
-Source : MESR-DGRI-Sittar, juin 2023 (données provisoires) et Insee, répertoire Sirene.
+- **Source** : MESR-DGRI-Sittar, juin 2023 (données provisoires) et Insee, répertoire Sirene.
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
@@ -3298,10 +3260,8 @@ Le bilan des financements F.N.V. obtenus par chaque SATT depuis leur création e
 <!-- p. 89 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 89 -->
 
-###### Financement (en M€) obtenu par les SATT depuis leur création
-
 <!-- tableau id=p089-t135 pages=89 -->
-Financement (en M€) obtenu par les SATT depuis leur création
+- **Titre** : Financement (en M€) obtenu par les SATT depuis leur création
 
 | SATT Vague A | SATT Vague A |
 | --- | --- |
@@ -3360,10 +3320,8 @@ pour coordonner une démarche de transfert de technologies sur des filières cib
 
 Le financement accordé à ces différentes actions est présenté dans le tableau ci-après :
 
-###### Actions mutualisées financées dans le cadre de de l’AAP « Accélération des SATT »
-
 <!-- tableau id=p090-t150 pages=90 -->
-Actions mutualisées financées dans le cadre de de l’AAP « Accélération des SATT »
+- **Titre** : Actions mutualisées financées dans le cadre de de l’AAP « Accélération des SATT »
 
 | Nom de l’action | Chef de file | Montant financier accordé (M€) |
 | --- | --- | --- |
@@ -3387,7 +3345,7 @@ Sciences et Lettres ») et adapter les SATT qui présentent des difficultés de 
 Centre). L’évaluation en 2020, des expérimentations « Normandie valorisation » et « PSL valorisation
 
 <!-- tableau id=p090-t668 pages=90-91 -->
-» après deux années d’activité a été positive. Jusqu’en 2022, 23,25 M€ ont été alloués à 7 expérimentations par décision du Premier ministre (DPM).
+- **Titre** : » après deux années d’activité a été positive. Jusqu’en 2022, 23,25 M€ ont été alloués à 7 expérimentations par décision du Premier ministre (DPM).
 
 | Expérimentation complémentaires des SATT | Montant autorisé par DPM (M€) |
 | --- | --- |
@@ -3627,10 +3585,8 @@ Les aides fiscales accordées aux entreprises placées sous le régime de JEI ne
 
 La dépense fiscale relative aux jeunes entreprises innovantes (JEI et JEU) est estimée à 12 M€ en 2024, en faveur de 480 bénéficiaires (Source : Voie et Moyens Tome 2 - 2023).
 
-###### Dépenses fiscales relatives aux exonérations totale ou partielle des bénéfices réalisés par les JEI (existantes au 01/01/2004 ou créées entre le 01/01/2004 et le 31/12/2023) et les JEU
-
 <!-- tableau id=p097-t584 pages=97 -->
-Dépenses fiscales relatives aux exonérations totale ou partielle des bénéfices réalisés par les JEI (existantes au 01/01/2004 ou créées entre le 01/01/2004 et le 31/12/2023) et les JEU
+- **Titre** : Dépenses fiscales relatives aux exonérations totale ou partielle des bénéfices réalisés par les JEI (existantes au 01/01/2004 ou créées entre le 01/01/2004 et le 31/12/2023) et les JEU
 
 | Année | 200 4 | 2005 | 2006 | 2007 | 2008 | 200 9 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 202 1 | 2022 | 2023 | 2024 prev |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3638,9 +3594,9 @@ Dépenses fiscales relatives aux exonérations totale ou partielle des bénéfic
 | Nb de bénéficiaires |  |  |  |  |  |  |  |  |  | 55 |  |  |  |  |  |  |  | 48 |  |  |  |
 |  |  |  |  |  | 470 570 600 |  |  | 500 600 620 |  |  | 450 | 500 | 460 | 410 | 420 | 410 | 540 |  | 480 | 480 | 480 |
 |  |  |  |  |  |  |  |  |  |  | 0 |  |  |  |  |  |  |  | 0 |  |  |  |
-<!-- /tableau -->
 
-Source : ÉVALUATIONS DES VOIES ET MOYENS (Tome II Dépenses fiscales).
+- **Source** : ÉVALUATIONS DES VOIES ET MOYENS (Tome II Dépenses fiscales).
+<!-- /tableau -->
 
 Le dispositif s’applique aux entreprises créées jusqu’au 31 décembre 2025.
 
@@ -3667,19 +3623,17 @@ JEU constitue une catégorie de JEI. À ce titre, elle doit respecter toutes les
 
 Le tableau ci-dessous présente le nombre d’établissements, les effectifs concernés et les exonérations de charges sociales depuis 2009, date de mise en œuvre effective de la mesure.
 
-###### Jeunes entreprises universitaires (JEU) : bilan 2009 – 2023
-
 <!-- tableau id=p098-t451 pages=98 -->
-Jeunes entreprises universitaires (JEU) : bilan 2009 – 2023
+- **Titre** : Jeunes entreprises universitaires (JEU) : bilan 2009 – 2023
 
 | Statut de JEU | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'établissements | 4 | 5 | 49 | 84 | 104 | 51 | 55 | 53 | 35 | 58 | 60 | 56 | 66 | 76 | 64 |
 | Cotisations exonérées (en k€) | 24 | 61 | 767 | 1 791 | 1 905 | 1 217 | 1 123 | 914 | 940 | 1 368 | 2 006 | 2 205 | 2 455 | 2 971 | 3 157 |
 | Effectifs exonérés (fin d'année) | 34 | 16 | 128 | 199 | 294 | 126 | 122 | ND | ND | ND | ND | ND | ND | ND | ND |
-<!-- /tableau -->
 
-Source : ACOSS juin 2024, ND : non disponible. Les données 2023 sont provisoires.
+- **Source** : ACOSS juin 2024, ND : non disponible. Les données 2023 sont provisoires.
+<!-- /tableau -->
 
 Le dispositif JEU est rapidement monté en charge. Il a atteint son niveau le plus élevé en cinq ans, avec une centaine d’établissements et des cotisations exonérées de 1,9 M€ en 2013. De 2014 à 2020, le dispositif s’est stabilisé autour d’une cinquantaine d’établissements, mais depuis 2021 une tendance à la hausse se profile à nouveau. En 2023, le montant des cotisations exonérées atteint son niveau le plus élevé (3,2 M€), le nombre d’établissements augmente pour s’établir à provisoirement à 64 établissements), sans atteindre toutefois le niveau de 2013.
 
@@ -4429,7 +4383,7 @@ Les bourses sur critères sociaux (BCS) sont l’élément central du dispositif
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 125 -->
 
 <!-- tableau id=p125-t158 pages=125 -->
-Évolution du montant annuel des bourses sur critères sociaux
+- **Titre** : Évolution du montant annuel des bourses sur critères sociaux
 
 |  | 2012 2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4447,7 +4401,7 @@ Les bourses sur critères sociaux (BCS) sont l’élément central du dispositif
 En outre, suite aux décisions prises à l’occasion de la conférence Nationale du Handicap (CNH), les étudiants en situation de handicap ou aidants d’un proche en situation de handicap bénéficient d’une attribution de 4 points de charge supplémentaires depuis la rentrée 2023. Enfin, les étudiants boursiers ultramarins bénéficient de 30 € supplémentaires par mois depuis cette même rentrée.
 
 <!-- tableau id=p125-t634 pages=125 -->
-Évolution des effectifs BCS*
+- **Titre** : Évolution des effectifs BCS*
 
 | Types de bourses | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4457,9 +4411,9 @@ En outre, suite aux décisions prises à l’occasion de la conférence National
 | Taux 0bis |  | 54 651 153 |  |  |  |  |  |  |  | 231 620 | 213 214 | 212 665 |
 | + |  |  |  | 176 235 | 209 139 | 220 | 228 | 232 518 239 |  |  |  |  |
 | + |  |  | 040 |  |  | 269 | 023 |  | 945 |  |  |  |
-<!-- /tableau -->
 
-Source : MESR-SIES / Système d’information AGLAE, extraction 15/03- Champ : France (hors
+- **Source** : MESR-SIES / Système d’information AGLAE, extraction 15/03- Champ : France (hors
+<!-- /tableau -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
@@ -4504,7 +4458,7 @@ Au titre de l’année 2023, 4 183 allocations annuelles ont été accordées 
 5 456).
 
 <!-- tableau id=p127-t376 pages=127 -->
-Évolution du budget consacré aux bourses et aides de l'enseignement supérieur (en M€)
+- **Titre** : Évolution du budget consacré aux bourses et aides de l'enseignement supérieur (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6484,7 +6438,7 @@ Prévu à l’article L. 431-6 du Code de la recherche (article 9 de la LPR), c�
 Prévu à l’article L. 431-4 du Code de la recherche (article 10 de la LPR), ce type de contrat est ouvert aux EPIC de recherche (CEA-civil, CIRAD, CNES, Ifremer, ONERA) et aux Fondations reconnues d'utilité publique ayant pour activité principale la recherche publique (FRUP) (Instituts sans but lucratif ISBL : Pasteur et Curie).
 
 <!-- tableau id=p203-t567 pages=203 -->
-La situation des effectifs rémunérés fin 2023 sur les nouveaux types de contrats introduits par la LPR est la suivante :
+- **Titre** : La situation des effectifs rémunérés fin 2023 sur les nouveaux types de contrats introduits par la LPR est la suivante :
 
 |  |  | Effectif 2023 (en pers. physique au 31/12) | Part des femmes |
 | --- | --- | --- | --- |
@@ -6497,9 +6451,9 @@ La situation des effectifs rémunérés fin 2023 sur les nouveaux types de contr
 | EPIC / FRUP (2) : | Contrat de projet ou d’opération de recherche | 94 | 40 % |
 | CEA civil, Cirad, CNES, Ifremer, ONERA, Pasteur, | Contrat post doctoral | 253 | 36 % |
 | Curie | Contrat doctoral de droit privé | 1 803 | 31 % |
-<!-- /tableau -->
 
-Sources : 1 : DGRH-A1-1 ; 2 : SIES Commentaires :
+- **Source** : 1 : DGRH-A1-1 ; 2 : SIES Commentaires :
+<!-- /tableau -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Rapport sur les politiques nationales de recherche et de formations supérieures PLF 2025 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR -->
@@ -6609,10 +6563,8 @@ du doctorat via les mesures suivantes :
 
 - développement du nombre de contrats doctoraux de droit public financés par le MESR (cf tableau ci-dessous).
 
-###### Nombre par année de nouveaux contrats doctoraux de droit public financés par le MESR
-
 <!-- tableau id=p207-t392 pages=207 -->
-Nombre par année de nouveaux contrats doctoraux de droit public financés par le MESR
+- **Titre** : Nombre par année de nouveaux contrats doctoraux de droit public financés par le MESR
 
 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -7615,7 +7567,7 @@ La couverture en crédits de paiement des AE ouvertes représente un taux de 38,
 (94,26 M€ de CP mis en place depuis 2021) et 53,1 % sur le P231 (24,97 M€ de CP mis en place depuis
 
 <!-- tableau id=p240-t373 pages=240 -->
-2021).
+- **Titre** : 2021).
 
 | Exécution en M€ | P150 › AE | P150 › CP | P231 › AE | P231 › CP | TOTAL › AE |
 | --- | --- | --- | --- | --- | --- |
@@ -7894,10 +7846,8 @@ Le montant de 205,8 M€ est à rapprocher du montant de 365 M€ qui avait ét�
 <!-- p. 251 -->
 <!-- entete-page: LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET Rapport sur les politiques nationales de recherche et de formations supérieures D’ENSEIGNEMENT SUPERIEUR PLF 2025 251 -->
 
-###### Engagements des crédits CPER 2015-2020
-
 <!-- tableau id=p251-t154 pages=251 -->
-Engagements des crédits CPER 2015-2020
+- **Titre** : Engagements des crédits CPER 2015-2020
 
 | En millions d’euros | CPER 2015-2020* | AE 2015 | AE 2016 | AE 2017 | AE 2018 | AE 2019 (hors contrats de convergence et de transformation Outre-mer) | AE 2020 (hors contrats de convergence et de transformation Outre-mer) | Taux d’avancement en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7907,7 +7857,7 @@ Engagements des crédits CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p251-t376 pages=251 -->
-Par ailleurs, pour la programmation 2015-2020, les organismes de recherche ont indiqué un engagement au titre des CPER en complément du P172 DGRI, d’un montant prévisionnel global de 170 M€.
+- **Titre** : Par ailleurs, pour la programmation 2015-2020, les organismes de recherche ont indiqué un engagement au titre des CPER en complément du P172 DGRI, d’un montant prévisionnel global de 170 M€.
 
 | En millions d’euros | Contrats 2015-2020 | AE 2015 | AE 2016 | AE 2017 | AE 2018 | AE 2019 | AE 2020 | Taux d’avancement en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7918,10 +7868,8 @@ Par ailleurs, pour la programmation 2015-2020, les organismes de recherche ont i
 
 À compter du 1er janvier 2019, les CPER des régions Guadeloupe, Guyane, La Réunion, Mayotte et Martinique ont été intégrés dans les contrats de convergence et de transformation (CCT) 2019-2022 avec une année de prolongation en 2023.Le financement accordé en 2023 correspond à l’annuité de 2022. La finalisation et la signature des contrats de convergence et de transformation 2024-2027 sont en cours.
 
-###### Engagements des crédits CCT 2019-2022 et 2023
-
 <!-- tableau id=p251-t589 pages=251 -->
-Engagements des crédits CCT 2019-2022 et 2023
+- **Titre** : Engagements des crédits CCT 2019-2022 et 2023
 
 | En millions d’euros | CCT 2019-2022 | AE 2019 | AE 2020 | AE 2021 | AE 2022 | AE 2023 | Taux d’avancement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7952,7 +7900,7 @@ Dans les collectivités d’outre-mer (COM), des contrats de développement ont 
 <!-- /tableau -->
 
 <!-- tableau id=p252-t302 pages=252 -->
-Le contrat de développement a été renouvelé en septembre 2020, pour une période de 3 ans de 2021 à 2023 pour un montant de 0,5 M€, de façon à intégrer les mêmes temps de programmation que les CCT.
+- **Titre** : Le contrat de développement a été renouvelé en septembre 2020, pour une période de 3 ans de 2021 à 2023 pour un montant de 0,5 M€, de façon à intégrer les mêmes temps de programmation que les CCT.
 
 | En millions d’euros | Contrat 2021-2023 | AE 2021 | AE 2022 | AE 2023 | Taux d’avancement |
 | --- | --- | --- | --- | --- | --- |
@@ -7960,7 +7908,7 @@ Le contrat de développement a été renouvelé en septembre 2020, pour une pér
 <!-- /tableau -->
 
 <!-- tableau id=p252-t408 pages=252 -->
-En Nouvelle-Calédonie, le contrat de développement inter-collectivités 2017-2021 a été prolongé d’une année en 2022 et poursuivi en 2023. L’engagement financier de la DGRI est de 0,120 M€ par annuité.
+- **Titre** : En Nouvelle-Calédonie, le contrat de développement inter-collectivités 2017-2021 a été prolongé d’une année en 2022 et poursuivi en 2023. L’engagement financier de la DGRI est de 0,120 M€ par annuité.
 
 | En millions d’euros | Contrat 2017-2021 | AE 2017 | AE 2018 | AE 2019 | AE 2020 | AE 2021 | Taux d’avancement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7986,10 +7934,8 @@ Afin de poursuivre les relations partenariales entre l’État et les collectivi
 
 S’y ajoutent 3 M€ pour le CPIER Vallée de la Seine, finalement intégré au CPER de la région Normandie. Ces CPER permettent ainsi le renforcement du dialogue et le portage d’une vision stratégique partagée par l’État et les régions sur la thématique de l’ESRI, en opérant un effet de levier sur les fonds structurels. Les services déconcentrés de la DGRI ont fait remonter plus de 360 projets, dont plus de 240 projets évalués Très favorable / favorable pour un total en besoin de financement d’1,55 Md€.
 
-###### Engagements des crédits CPER 2021-2027
-
 <!-- tableau id=p253-t251 pages=253 -->
-Engagements des crédits CPER 2021-2027
+- **Titre** : Engagements des crédits CPER 2021-2027
 
 | En millions d’euros* | CPER 2021-2027 | AE 2021 | AE 2022 | AE 2023 | AE 2024 | AE 2025 | AE 2026 | AE 2027 | Taux d’avancement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8346,7 +8292,7 @@ Campus des métiers et des qualifications les plus innovants, les moyens de conf
 78,9 M€.
 
 <!-- tableau id=p270-t690 pages=270-271 -->
-Les Programmes prioritaires de recherche (PPR) regroupent un ensemble de programme permettant d’investir sur la structuration des moyens de la recherche française autour de grands enjeux.
+- **Titre** : Les Programmes prioritaires de recherche (PPR) regroupent un ensemble de programme permettant d’investir sur la structuration des moyens de la recherche française autour de grands enjeux.
 
 | PPR | Pilote scientifique | Montant total | Nb de projets financés | Montant engagé |
 | --- | --- | --- | --- | --- |
@@ -8446,7 +8392,7 @@ L’action Programmes de recherche comporte plusieurs volets, notamment le finan
 Programmes et équipements prioritaires de recherche (PEPR). Ceux-ci ont pour objectif de structurer les communautés scientifiques en confiant des responsabilités nouvelles à des établissements scientifiques nationaux, en tant que pilotes, chargés d’en assurer la conception, l’animation et l’exécution au terme d’une évaluation par des experts ou un jury scientifique de niveau international.
 
 <!-- tableau id=p273-t623 pages=273-274 -->
-27 PEPR ont été lancés pour un montant de 1,454 Md€. Fin mars 2024, 839 M€ étaient engagés.
+- **Titre** : 27 PEPR ont été lancés pour un montant de 1,454 Md€. Fin mars 2024, 839 M€ étaient engagés.
 
 | Thématique | PEPR | Pilote scientifique | Montant total | Nombre de projets financés | Montant engagé |
 | --- | --- | --- | --- | --- | --- |
@@ -8710,10 +8656,8 @@ Parallèlement, la part des entreprises continue de progresser pour le supérieu
 
 Quant aux ménages, leur contribution à la DIE se stabilise (10,4 % en 2023 après 10,3 % en 2022). Elle dépasse légèrement son niveau de 2019 (10,1 %) après avoir reculé durant la crise sanitaire car celle-ci avait contraint les dépenses d’hébergement-restauration.
 
-#### Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
-
 <!-- tableau id=p281-t544 pages=281 -->
-Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
+- **Titre** : Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
 
 | Financeur initial | Part dans le financement initial (en %) › 2018 | Part dans le financement initial (en %) › 2019 | Part dans le financement initial (en %) › 2020 | Part dans le financement initial (en %) › 2021 | Part dans le financement initial (en %) › 2022 | Part dans le financement initial (en %) › 2023p | Montants en millions d'euros prix 2023 › 2022 | Montants en millions d'euros prix 2023 › 2023p | Evolution 2022/2023 p (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8776,10 +8720,8 @@ Champ : France
 
 Source : DEPP, compte de l’éducation
 
-#### Tableau 2 : Evolution de la dépense moyenne par étudiant
-
 <!-- tableau id=p283-t426 pages=283 -->
-Tableau 2 : Evolution de la dépense moyenne par étudiant
+- **Titre** : Tableau 2 : Evolution de la dépense moyenne par étudiant
 
 | Année | Variation du prix du PIB (entre l'année considérée et 2023) (1) | Effectifs étudiants (**) (2) | DIE du supérieur (en millions d'euros courants) (3) | Dépense moyenne (en euros courants) (4) = (3) / (2) | DIE du supérieur (en millions d'euros au prix 2023) (5) = (3) * (1) | Dépense moyenne en euros constants (au prix 2023) (6) = (5) / (2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8837,10 +8779,8 @@ CPGE, la croissance de la dépense, plus modérée, accompagnait celle du nombre
 
 Les indicateurs ne sont pas diffusés à un niveau plus fin. En particulier, la dépense moyenne par étudiant en IUT (institut universitaire de technologie) n’est plus quantifiable de façon isolée depuis la mise en application de la LOLF (loi organique relative aux lois de finances), en raison de la globalisation des crédits des universités.
 
-#### Tableau 3 - Evolution de la dépense totale, du coût moyen et des effectifs du supérieur par formation des secteurs public et privé sous contrat du MENJ-MESR (*)
-
 <!-- tableau id=p285-t317 pages=285 -->
-Tableau 3 - Evolution de la dépense totale, du coût moyen et des effectifs du supérieur par formation des secteurs public et privé sous contrat du MENJ-MESR (*)
+- **Titre** : Tableau 3 - Evolution de la dépense totale, du coût moyen et des effectifs du supérieur par formation des secteurs public et privé sous contrat du MENJ-MESR (*)
 
 | Année | Dépense totale par filière (en millions d'euros constants aux prix 2023) Université STS CPGE s |  |  | Effectifs d'étudiants par filière Université STS CPGE s |  |  | Dépense moyenne par étudiant et par filière (en euros constants aux prix 2023) Université STS CPGE s |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8892,17 +8832,15 @@ Cet indicateur porte sur les publications les plus citées dans le monde, mais m
 
 ###### Tableau 1 : Part des publications dont des auteurs travaillent en France
 
-###### parmi les 10 % des publications scientifiques les plus citées à l’échelle mondiale*
-
 <!-- tableau id=p287-t507 pages=287 -->
-parmi les 10 % des publications scientifiques les plus citées à l’échelle mondiale*
+- **Titre** : parmi les 10 % des publications scientifiques les plus citées à l’échelle mondiale*
 
 |  | 2005 | 2010 | 2015 | 2017 | 2018 | 2019 | 2020 | 2021** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | France | 4,0 % | 3,9 % | 3,1 % | 2,7 % | 2,5 % | 2,3 % | 2,2 % | 2,1 % |
-<!-- /tableau -->
 
-Nb : Le périmètre des publications prises en compte a été élargi par la prise en compte de l’index Emerging
+- **Note** : Le périmètre des publications prises en compte a été élargi par la prise en compte de l’index Emerging
+<!-- /tableau -->
 
 Sources Citation Index (ESCI). Cela permet une meilleure couverture des publications en SHS ou qui ne sont pas en anglais à l’échelle mondiale. Cela a tendance à faire légèrement baisser la valeur de l’indicateur pour la France par rapport à un périmètre plus restreint (ce sera l’effet inverse pour les indicateurs d’impact présentés ci-dessous).
 
@@ -8922,15 +8860,15 @@ Cet indicateur témoigne de la contribution de la France à l’espace européen
 Tableau 2 : Nombre de projets lauréats au programme H2020 et Horizon Europe
 
 <!-- tableau id=p288-t200 pages=288 -->
-auxquels participe au moins une équipe française (MIRES), 2021 et 2022
+- **Titre** : auxquels participe au moins une équipe française (MIRES), 2021 et 2022
 
 |  | Nombre de projets H2020 | Nombre de projets Horizon Europe |
 | --- | --- | --- |
 | 2021 | 28 | 779 |
 | 2022 | - | 984 |
-<!-- /tableau -->
 
-Source : base e-Corda, Commission européenne, version juin 2023, calculs OST-Hcéres
+- **Source** : base e-Corda, Commission européenne, version juin 2023, calculs OST-Hcéres
+<!-- /tableau -->
 
 Les valeurs correspondant à la France entière, pour H2020 et Horizon Europe en 2021, ainsi que pour Horizon Europe en 2022 sont fournies au chapitre 11 (objectif 3).
 
@@ -8940,10 +8878,8 @@ La présence d’établissements d’enseignement supérieur, de recherche et d�
 
 QS) car chaque classement utilise son propre jeu de critères : suivre un seul de ces classements conduirait à un indicateur trop limité.
 
-###### Valeur en 2020 : 6 établissements classés dans les grands classements internationaux43
-
 <!-- tableau id=p288-t584 pages=288 -->
-Valeur en 2020 : 6 établissements classés dans les grands classements internationaux43
+- **Titre** : Valeur en 2020 : 6 établissements classés dans les grands classements internationaux43
 
 | ARWU THE LEIDEN² QS Regroupements Etablissements-composantes août-20 sept-20 juin-20 juin-20 | ARWU THE LEIDEN² QS Regroupements Etablissements-composantes août-20 sept-20 juin-20 juin-20 | ARWU THE LEIDEN² QS Regroupements Etablissements-composantes août-20 sept-20 juin-20 juin-20 | ARWU THE LEIDEN² QS Regroupements Etablissements-composantes août-20 sept-20 juin-20 juin-20 | ARWU THE LEIDEN² QS Regroupements Etablissements-composantes août-20 sept-20 juin-20 juin-20 | ARWU THE LEIDEN² QS Regroupements Etablissements-composantes août-20 sept-20 juin-20 juin-20 |
 | --- | --- | --- | --- | --- | --- |
@@ -8974,10 +8910,8 @@ Valeur en 2020 : 6 établissements classés dans les grands classements internat
 | Total nb établissements français classés | 4 | 3 | 2 | 4 |
 <!-- /tableau -->
 
-###### Valeur en 2022 : 5 établissements classés dans les grands classements internationaux
-
 <!-- tableau id=p289-t256 pages=289 -->
-Valeur en 2022 : 5 établissements classés dans les grands classements internationaux
+- **Titre** : Valeur en 2022 : 5 établissements classés dans les grands classements internationaux
 
 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 |
 | --- | --- | --- | --- | --- |
@@ -8989,10 +8923,8 @@ Valeur en 2022 : 5 établissements classés dans les grands classements internat
 | Total nb établissements français classés | 4 | 4 | 1 | 4 |
 <!-- /tableau -->
 
-###### Valeur en 2023 : 5 établissements classés dans les grands classements internationaux
-
 <!-- tableau id=p289-t400 pages=289 -->
-Valeur en 2023 : 5 établissements classés dans les grands classements internationaux
+- **Titre** : Valeur en 2023 : 5 établissements classés dans les grands classements internationaux
 
 | ARWU THE LEIDEN² QS Regroupements août-23 sept-23 juin-23 juin-23 | ARWU THE LEIDEN² QS Regroupements août-23 sept-23 juin-23 juin-23 | ARWU THE LEIDEN² QS Regroupements août-23 sept-23 juin-23 juin-23 |  | ARWU THE LEIDEN² QS Regroupements août-23 sept-23 juin-23 juin-23 |
 | --- | --- | --- | --- | --- |
@@ -9008,10 +8940,8 @@ Aucun établissement français n’est classé dans le Top 100 de Leiden en 2023
 
 Le premier établissement français classé est Université Paris Cité (106e).
 
-###### Valeur en 2024 : 5 établissements classés dans les grands classements internationaux
-
 <!-- tableau id=p289-t587 pages=289 -->
-Valeur en 2024 : 5 établissements classés dans les grands classements internationaux
+- **Titre** : Valeur en 2024 : 5 établissements classés dans les grands classements internationaux
 
 | ARWU THE LEIDEN² QS Regroupements août-24 oct-24 juil-24 juin-24 | ARWU THE LEIDEN² QS Regroupements août-24 oct-24 juil-24 juin-24 | ARWU THE LEIDEN² QS Regroupements août-24 oct-24 juil-24 juin-24 |  | ARWU THE LEIDEN² QS Regroupements août-24 oct-24 juil-24 juin-24 |
 | --- | --- | --- | --- | --- |
@@ -9144,10 +9074,8 @@ Le tableau 2 fournit la part mondiale de publications de la France par grande di
 
 2005 (par ordre décroissant de la part en 2022). En 2022, la part mondiale toutes disciplines de la France étant de 2,1 %. Elle est spécialisée dans les disciplines pour lesquelles sa part mondiale est supérieure à 2,1 %. C’est en mathématiques que la France reste la plus spécialisée, avec une part mondiale des publications de 3,6 %. Elle est aussi nettement spécialisée en physique et en biologie fondamentale. Sa spécialisation positive est plus modeste en sciences humaines et en sciences de la Terre et de l’univers. Elle est à la moyenne mondiale en informatique.
 
-###### Tableau 2 : Part mondiale des publications françaises par discipline, compte fractionnaire, en %
-
 <!-- tableau id=p294-t520 pages=294 -->
-Tableau 2 : Part mondiale des publications françaises par discipline, compte fractionnaire, en %
+- **Titre** : Tableau 2 : Part mondiale des publications françaises par discipline, compte fractionnaire, en %
 
 |  | 2005 | 2010 | 2015 | 2020 | 2022* |
 | --- | --- | --- | --- | --- | --- |
@@ -9164,10 +9092,10 @@ Tableau 2 : Part mondiale des publications françaises par discipline, compte fr
 | Chimie | 4,1 | 3,5 | 2,8 | 2 | 1,6 |
 | Sciences sociales | 2,1 | 2 | 1,8 | 1,6 | 1,5 |
 
+- **Source** : Base OST, Web of Science y compris l’index ESCI, calculs OST-Hcéres
+
 *Provisoire, calculé sur données complètes à 95 %
 <!-- /tableau -->
-
-Source: Base OST, Web of Science y compris l’index ESCI, calculs OST-Hcéres
 
 <!-- p. 295 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherches et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES 295 -->
@@ -9184,10 +9112,8 @@ L’indice d’impact des sciences sociales a sensiblement augmenté depuis le d
 
 Ces disciplines ont bénéficié d’importants investissements en matière de financement et de structuration depuis une décennie (40 % des financements de l’ANR en biologie-recherche médicale, plans récurrents d’accompagnement à la structuration de la recherche en sciences humaines et sociales, qui représentent 40 % des enseignants-chercheurs). Les autres disciplines enregistrent des baisses plus ou moins importantes. Il faut être particulièrement prudent concernant les mathématiques dans la mesure où les délais de citation sont plus longs dans cette discipline : un recul de 5 ans étant recommandé, les indices postérieurs à 2015 pourraient être ainsi légèrement modifiés lorsque des données plus récentes seront disponibles46.
 
-###### Tableau 3 : Indice d’impact des publications françaises par discipline, en compte fractionnaire
-
 <!-- tableau id=p295-t413 pages=295 -->
-Tableau 3 : Indice d’impact des publications françaises par discipline, en compte fractionnaire
+- **Titre** : Tableau 3 : Indice d’impact des publications françaises par discipline, en compte fractionnaire
 
 |  | 2005 | 2010 | 2015 | 2020 | 2021* |
 | --- | --- | --- | --- | --- | --- |
@@ -9204,7 +9130,7 @@ Tableau 3 : Indice d’impact des publications françaises par discipline, en co
 | Chimie | 1,08 | 1,12 | 0,97 | 0,83 | 0,77 |
 | Sciences humaines | 0,49 | 0,58 | 0,56 | 0,56 | 0,61 |
 
-* Cet indice est normalisé pour la discipline à un niveau fin et pour le type de publication. Il prend en compte toutes les citations depuis la publication en normalisant pour l’année de publication. Compte tenu de la dernière année de publication disponible (2022, année complète à 95 %), cette colonne doit être considérée comme provisoire car le délai de citation est inférieur à deux années complètes. Source: Base OST, Web of Science y compris l’index ESCI, calculs OST-Hcéres
+- **Note** : * Cet indice est normalisé pour la discipline à un niveau fin et pour le type de publication. Il prend en compte toutes les citations depuis la publication en normalisant pour l’année de publication. Compte tenu de la dernière année de publication disponible (2022, année complète à 95 %), cette colonne doit être considérée comme provisoire car le délai de citation est inférieur à deux années complètes. Source: Base OST, Web of Science y compris l’index ESCI, calculs OST-Hcéres
 <!-- /tableau -->
 
 #### Objectif n° 2 : contribuer à l’amélioration de la compétitivité de l’économie nationale par le transfert et la valorisation des résultats de la recherche en entreprise
@@ -9221,7 +9147,7 @@ Trois indicateurs permettent de rendre compte de la dynamique de valorisation et
 Indicateur 2-1 : indicateur de financement de la recherche publique par le secteur privé, exprimé par la part de la dépense intérieure de R&D des administrations (DIRDA) financée par les entreprises.
 
 <!-- tableau id=p296-t264 pages=296 -->
-Indicateur 2-1 : indicateur de financement de la recherche publique par le secteur privé, exprimé par la part de la dépense intérieure de R&D des administrations (DIRDA) financée par les entreprises.
+- **Titre** : Indicateur 2-1 : indicateur de financement de la recherche publique par le secteur privé, exprimé par la part de la dépense intérieure de R&D des administrations (DIRDA) financée par les entreprises.
 
 | Part de la DIRDA financée | 1995 | 2000 | 2005 | 2010 | 2011 | 2012 | 2013 | 2014(r) | 2015(r) | 2016 | 2017 | 2018 | 2019 | 2020(r) | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9292,10 +9218,8 @@ La part de la France au sein des dépôts de l’UE 27 à l’OEB est relativeme
 
 France par rapport à l’UE 27 est différent de son profil mondial dans la mesure où, par exemple, les États-Unis sont spécialisés en chimie-matériaux et la Chine en électronique-électricité.
 
-###### Tableau 4 : Part européenne (%) des dépôts français à l’OEB, par domaine
-
 <!-- tableau id=p299-t260 pages=299 -->
-Tableau 4 : Part européenne (%) des dépôts français à l’OEB, par domaine
+- **Titre** : Tableau 4 : Part européenne (%) des dépôts français à l’OEB, par domaine
 
 |  | 2010 | 2015 | 2020 | 2023* |
 | --- | --- | --- | --- | --- |
@@ -9306,10 +9230,9 @@ Tableau 4 : Part européenne (%) des dépôts français à l’OEB, par domaine
 | Machines-mécanique-transports | 15,1 | 15,8 | 15,7 | 14,5 |
 | Autres | 13,2 | 13,1 | 12,3 | 11,5 |
 
-* 2023 : donnée quasi-définitives
+- **Note** : * 2023 : donnée quasi-définitives
+- **Source** : base OST, OEB (Patstat) et OCDE (Regpat), calculs OST-Hcéres
 <!-- /tableau -->
-
-Source : base OST, OEB (Patstat) et OCDE (Regpat), calculs OST-Hcéres
 
 #### Objectif n° 3 : participer activement à la construction de l’espace européen de la recherche
 
@@ -9326,10 +9249,8 @@ L’indicateur 3-1 fournit le taux de participation aux projets de recherche fin
 <!-- p. 300 -->
 <!-- entete-page: 300 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA PLR DE LA MIRES PLF 2025 -->
 
-###### Tableau 5 : Taux de participation aux programmes*, France, Allemagne, Royaume-Uni, Espagne et Italie, %
-
 <!-- tableau id=p300-t279 pages=300 -->
-Tableau 5 : Taux de participation aux programmes*, France, Allemagne, Royaume-Uni, Espagne et Italie, %
+- **Titre** : Tableau 5 : Taux de participation aux programmes*, France, Allemagne, Royaume-Uni, Espagne et Italie, %
 
 | Pays, par ordre décroissant pour Horizon Europe | 5e PCRD | 6e PCRD | 7e PCRD | H2020 | Horizon Europe |
 | --- | --- | --- | --- | --- | --- |
@@ -9359,9 +9280,9 @@ L’indicateur 3-2 fournit le taux de coordination des projets de recherche fina
 | France | 13,1 | 13,0 | 10,6 | 9,4 | 10,9 |
 | Italie | 9,5 | 8,8 | 7,7 | 8,9 | 10,6 |
 | Royaume-Uni | 18,1 | 17,2 | 20,1 | 15,4 | 0,7 |
-<!-- /tableau -->
 
-Source : données Commission européenne - e-corda, version de juin 2023, calculs OST-Hcéres
+- **Source** : données Commission européenne - e-corda, version de juin 2023, calculs OST-Hcéres
+<!-- /tableau -->
 
 Le taux de coordination du Royaume-Uni était resté le plus élevé des pays sélectionnés pour
 
@@ -9375,20 +9296,18 @@ L’indicateur 3-3 (tableau 7) fournit la part des co-publications international
 
 France, traditionnellement bien insérée dans les réseaux européens de la recherche, a une part de co-publications intra-UE équivalente à celle de l’Allemagne en 2022. Depuis une dizaine d’années, elle reste à peu près stable, de l’ordre de 13%. En légère augmentation, celle de l’Allemagne la rejoint.
 
-###### Tableau 7 : Part des co-publications entre pays de l’UE 27 de la France et l’Allemagne, en %
-
 <!-- tableau id=p301-t577 pages=301 -->
-Tableau 7 : Part des co-publications entre pays de l’UE 27 de la France et l’Allemagne, en %
+- **Titre** : Tableau 7 : Part des co-publications entre pays de l’UE 27 de la France et l’Allemagne, en %
 
 |  | 2005 | 2010 | 2015 | 2018 | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | France | 11,7 | 12,9 | 13,4 | 13,0 | 13,0 | 13,1 | 12,7 | 12,9 |
 | Allemagne | 10,6 | 12,4 | 12,9 | 12,8 | 12,5 | 12,8 | 12,6 | 12,7 |
 
+- **Source** : Base OST, Web of Science y compris l’index ESCI, calculs OST-Hcéres
+
 *Provisoire, calculé sur données complètes à 95 %
 <!-- /tableau -->
-
-Source: Base OST, Web of Science y compris l’index ESCI, calculs OST-Hcéres
 
 <!-- p. 302 -->
 <!-- entete-page: 302 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2025 -->
@@ -9486,10 +9405,8 @@ Les dépenses de R&D des administrations ont été révisées en 2015. Dans le s
 
 En 2022, la rupture est due à la modification de la comptabilisation des subventions aux TGIR par le CNRS, à l’amélioration méthodologique du traitement de la non-réponse et l’élargissement du champ couvert (principalement des écoles hors tutelle du MESR). Les évolutions de la DIRDA entre 2021 et 2022 intègrent ces améliorations.
 
-## 13. Les activités de R&D dans le monde et la place de la France
-
 <!-- tableau id=p307-t494 pages=307 -->
-\13. Les activités de R&D dans le monde et la place de la France
+- **Titre** : 13. Les activités de R&D dans le monde et la place de la France
 
 | Dépenses de R&D et effectifs de chercheurs des principaux pays et zones économiques | Dépenses de R&D et effectifs de chercheurs des principaux pays et zones économiques › Dépenses intérieures de R&D › Année M$ (*) | Dépenses de R&D et effectifs de chercheurs des principaux pays et zones économiques › Dépenses intérieures de R&D › Effort de recherche (%) (**) | Dépenses de R&D et effectifs de chercheurs des principaux pays et zones économiques › Chercheurs › Année ETP (***) | Chercheurs › Pour mille emplois |
 | --- | --- | --- | --- | --- |
@@ -9515,9 +9432,9 @@ En 2022, la rupture est due à la modification de la comptabilisation des subven
 | Pologne | 2022 25 011 | 1,46 | 2022 141 243 d | 8,1 |
 | Suède | 2022 24 336 | 3,41 | 2022 90 142 | 17,4 |
 | Suisse | 2021 23 486 | 3,31 | 2021 52 222 | 10,2 |
-<!-- /tableau -->
 
-Sources : OCDE (PIST 2024-1), MESR-SIES.
+- **Source** : OCDE (PIST 2024-1), MESR-SIES.
+<!-- /tableau -->
 
 (*) A la parité des pouvoirs d'achat (PPA) courante.
 
@@ -9646,9 +9563,8 @@ En 2022, la dépense intérieure de recherche et développement expérimental (R
 | En % du PIB 0,79 0,83 | 0,79 | 0,78 | 0,76 | 0,76 0,75 0,78 | 0,76 | 0,75 | 0,75 |
 | Taux de croissance annuel en volume * (en %) 1,0 -0,5 | 0,5 | -0,3 | 0,5 | 1,3 0,5 -4,2 | 3,6 | 0,9 | 0,9 |
 
-Sources : MESR-SIES et Insee (PIB).
-
-* Calculé selon l'indice du prix du PIB. Les évolutions sont calculées à ruptures de séries constantes entre deux années consécutives.
+- **Source** : MESR-SIES et Insee (PIB).
+- **Note** : * Calculé selon l'indice du prix du PIB. Les évolutions sont calculées à ruptures de séries constantes entre deux années consécutives.
 <!-- /tableau -->
 
 (r1) Rupture de série en 2014 : meilleure prise en compte des personnels des CHU effectuant des travaux de R&D au sein de ces établissements (+ 8 500 ETP par rapport à 2013). En conséquence, la DIRD des administrations s’accroît de 1,0 Md€.
@@ -9967,7 +9883,7 @@ En raison de leurs compétences dans le domaine du développement économique, e
 #### 17.1. La R&D en France
 
 <!-- tableau id=p328-t199 pages=328 -->
-Financement et exécution de la R&D en France entre 1985 et 2022
+- **Titre** : Financement et exécution de la R&D en France entre 1985 et 2022
 
 |  | 1985 | 1990 | 1995 | 2000 | 2005 | 2010 | 2015 (r) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10000,9 +9916,9 @@ Financement et exécution de la R&D en France entre 1985 et 2022
 | › Exécution par les administrations (en M€ courants) (**) | 17 325 | 17 494 | 17 891 | 18 216 | 18 097 | 19 021 | 19 969 |
 | › Exécution par les entreprises (en M€ courants) | 32 326 | 33 019 | 34 023 | 35 237 | 34 625 | 36 478 | 38 965 |
 | › Exécution par les administrations (en % de la DIRD) | 34,9 | 34,6 | 34,5 | 34,1 | 34,3 | 34,3 | 33,9 |
-<!-- /tableau -->
 
-Sources : MESR-SIES et Insee (PIB).
+- **Source** : MESR-SIES et Insee (PIB).
+<!-- /tableau -->
 
 * : Evalué sur la base de l'évolution du prix du PIB, en moyenne annuelle par période de cinq ans entre 1985 et 2015. ** : Etat, enseignement supérieur et institution sans but lucratif.
 
@@ -10012,7 +9928,7 @@ Sources : MESR-SIES et Insee (PIB).
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 329 -->
 
 <!-- tableau id=p329-t127 pages=329 -->
-Principaux agrégats financiers de la R&D des entreprises par branche de recherche en 2022
+- **Titre** : Principaux agrégats financiers de la R&D des entreprises par branche de recherche en 2022
 
 |  | Dépenses intérieures de R&D en M€ en % du total | Dépenses extérieures de R&D en M€ en % du total | Financements publics › en M€ | Financements publics › en % du total |
 | --- | --- | --- | --- | --- |
@@ -10050,7 +9966,7 @@ Principaux agrégats financiers de la R&D des entreprises par branche de recherc
 | Autres activités non comprises ailleurs | 274 0,7 | s s | 12 | 0,3 |
 | Ensemble | 38 965 100 | 13 619 100 | 3 811 | 100 |
 
-Source : MESR-SIES.
+- **Source** : MESR-SIES.
 <!-- /tableau -->
 
 s : secret statistique.
@@ -10131,7 +10047,6 @@ La création d’un recrutement post-bac dans les écoles nationales vétérinai
 La direction générale de l’enseignement et de la recherche (DGER) du ministère chargé de l’agriculture assure la tutelle des établissements d’enseignement supérieur agricole public. L'exercice de la tutelle vise les objectifs suivants :
 
 <!-- p. 335 -->
-<!-- pied-page: • L'École nationale supérieure des sciences agronomiques de Bordeaux Aquitaine (Bordeaux Sciences Agro) ; -->
 
 PLF 2025 335
 
@@ -10280,7 +10195,6 @@ Les organismes de l’enseignement militaire supérieur de 2e et 3e niveau (Éco
 L'enseignement supérieur est organisé pour constituer un ensemble cohérent destiné à satisfaire les besoins des armées. L'enseignement est délivré à un effectif d'élèves correspondant strictement au format capacitaire, et ce, à toutes les étapes du parcours professionnel des cadres militaires ou ingénieurs.
 
 <!-- p. 339 -->
-<!-- pied-page: 57 À nuancer selon les écoles. -->
 
 PLF 2025 339
 
@@ -10326,7 +10240,6 @@ Les GEM, l’École de guerre (EDG) et le Centre des hautes études militaires (
 
 <!-- p. 340 -->
 <!-- entete-page: 340 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: (concours interne), l’École navale ne les distingue pas, dans ses objectifs de formation, des élèves issus du -->
 
 Des effectifs importants d’officiers-élèves des GEM françaises bénéficient aussi de périodes d’échanges de durée très variable (de deux mois à cinq ans pour les élèves en formation à l'École navale allemande par exemple).
 
@@ -10408,7 +10321,6 @@ En ce qui concerne la formation, chaque année, les élèves officiers intègren
 
 <!-- p. 342 -->
 <!-- entete-page: 342 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: concours (terre, marine, air, santé, armement). -->
 
 -cursus master – sciences de l’ingénieur, ouvert sur concours aux élèves en admission externe (après une classe préparatoire ou une licence scientifique) : formation initiale de l’officier délivrant un diplôme d’ingénieur valant grade de master à l'issue d'une scolarité de trois ans ;
 
@@ -10490,7 +10402,6 @@ Plus spécifiquement :
 
 <!-- p. 344 -->
 <!-- entete-page: 344 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: professionnel continu du service, agréé par l’Agence nationale du développement professionnel continu. -->
 
 À ces quatre écoles s’ajoute l’Institut Polytechnique de Paris (IP Paris). L’IP Paris est un établissement public expérimental regroupant en tant qu’établissements-composantes l’École polytechnique, l’ENSTA Paris, le
 
@@ -10527,7 +10438,6 @@ Le DDPC met en œuvre le développement professionnel continu (DPC) dans le SSA.
 Ceux-ci doivent valider un parcours DPC sur une période de trois ans, soit par l’intermédiaire de formations organisées par l’EVDG, soit dans le secteur civil. En effet, L’EVDG est l’organisme de développement
 
 <!-- p. 345 -->
-<!-- pied-page: qui permettaient un taux d’accès en 2e année du 1er cycle des études de santé supérieur à celui des étudiants -->
 
 PLF 2025 345
 
@@ -10569,7 +10479,6 @@ La formation universitaire est externalisée en secteur civil et réalisée par 
 
 <!-- p. 346 -->
 <!-- entete-page: 346 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: déployés. -->
 
 2020-2021 : à la première année commune des études de santé succède un accès diversifié soit par le parcours spécifique santé (PASS) soit par la licence avec accès santé (L.AS) : le choix a été fait de n’inscrire les élèves de l’ESA que dans la filière PASS pour leur première chance d’accès aux études en médecine, pharmacie ou odontologie, la deuxième chance pouvant être tentée en L.AS2.
 
@@ -10633,7 +10542,6 @@ Les six lycées de la Défense, communément appelés « lycées militaires », 
 
 <!-- p. 348 -->
 <!-- entete-page: 348 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: reposent sur une interaction constante entre les pratiques et recherches professionnelles menées au sein des -->
 
 #### Ministère de la Culture
 
@@ -10662,7 +10570,6 @@ Cette vision stratégique prend la forme de deux stratégies ministères complé
 La recherche est au cœur des missions fondamentales du ministère de la culture et concourt pleinement à leur accomplissement  : connaître, conserver et valoriser les patrimoines pour mieux les transmettre, soutenir et encourager la création, développer et promouvoir l’éducation artistique et culturelle, diffuser la culture au plus grand nombre. Les recherches menées et soutenues par le ministère de la culture et ses opérateurs se caractérisent par une interdisciplinarité affirmée – convoquant les sciences humaines et sociales comme les sciences et technologies   – et par une grande variété de sujets, d’objets, de techniques et de méthodes. Elles
 
 <!-- p. 349 -->
-<!-- pied-page: des procédures de sélection ou de « concours » d’entrée. -->
 
 PLF 2025 349
 
@@ -10824,10 +10731,8 @@ La procédure d’agrément des établissements au titre de leurs formations pr�
 
 ###### II. Les établissements d’enseignement supérieur culture
 
-###### 1. La structure juridique des établissements publics nationaux
-
 <!-- tableau id=p352-t538 pages=352 -->
-\1. La structure juridique des établissements publics nationaux
+- **Titre** : 1. La structure juridique des établissements publics nationaux
 
 | Programme | Opérateur | Statut | Direction de tutelle |
 | --- | --- | --- | --- |
@@ -10850,7 +10755,7 @@ PLF 2025 353
 Rapport sur les politiques nationales de recherche et de formations supérieures
 
 <!-- tableau id=p353-t105 pages=353 -->
-ANNEXES
+- **Titre** : ANNEXES
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -10897,7 +10802,6 @@ Très tôt intégrées dans le processus LMD, les 20 écoles d’architecture d�
 Les 30 écoles du spectacle vivant ne délivrent pas de diplômes conférant grade, mais le diplôme national supérieur d’artiste interprète est systématiquement délivré conjointement avec un diplôme universitaire. Quelques exceptions à noter : les conservatoires nationaux de musique et de danse de Paris (CNSMDP) et de Lyon (CNSMDL) s’ils délivrent un diplôme associé à une licence (préparée en partenariat avec Sorbonne université pour Paris et avec l’Université Lumière pour Lyon), proposent au 2e cycle un diplôme conférant à ses titulaires le grade de master. L’ensemble de ces dispositions confèrent aux étudiants de l’ESC des équivalences disciplinaires et internationales leur permettant de valoriser leur formation et leurs compétences en France et à l’étranger.
 
 <!-- p. 355 -->
-<!-- pied-page: contribue à développer des effets de réseaux tout au long de la carrière professionnelle des anciens élèves et permet -->
 
 PLF 2025 355
 
@@ -10939,7 +10843,6 @@ Enfin, le choix de rassembler des élèves fonctionnaires et des étudiants civi
 
 <!-- p. 356 -->
 <!-- entete-page: 356 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: Les chargés de recherche et directeurs de recherche font par ailleurs l’objet d’un processus d’évaluation interne au -->
 
 ###### La politique d’enseignement supérieur au sein du MTE
 
@@ -10972,7 +10875,6 @@ Conseil de l’évaluation de la recherche et de l’enseignement supérieur (HC
 Leurs recommandations alimentent les lettres d’objectifs annuelles des directeurs d’établissement et les contrats d’objectifs et de performance. Elles font l’objet d’un suivi de leur mise en œuvre.
 
 <!-- p. 357 -->
-<!-- pied-page: formation de leurs cadres techniques. -->
 
 PLF 2025 357
 
@@ -11034,14 +10936,11 @@ ENM), résultat de l’existence de liens historiques entre certaines directions
 
 <!-- p. 358 -->
 <!-- entete-page: 358 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: la formation (former les futurs décideurs à la durabilité) que de la recherche (construire une expertise sur le -->
 
 Les écoles d’enseignement supérieur du MTE forment des techniciens, des ingénieurs, mais également des étudiants dans des cursus de masters, de « mastères spécialisés » et des doctorants.
 
-###### L’activité des établissements : formations dispensées et diplômes délivrés (à caractère généraliste ou à finalité professionnelle, durée de la formation et niveau du diplôme, habilitation, etc.), évolutions significatives.
-
 <!-- tableau id=p358-t178 pages=358 -->
-L’activité des établissements : formations dispensées et diplômes délivrés (à caractère généraliste ou à finalité professionnelle, durée de la formation et niveau du diplôme, habilitation, etc.), évolutions significatives.
+- **Titre** : L’activité des établissements : formations dispensées et diplômes délivrés (à caractère généraliste ou à finalité professionnelle, durée de la formation et niveau du diplôme, habilitation, etc.), évolutions significatives.
 
 |  | École | Diplômes | Thématiques Débouchés professionnels |
 | --- | --- | --- | --- |
@@ -11063,7 +10962,6 @@ L’École nationale des ponts et chaussées (ENPC) est un grand établissement 
 Ceci conduit tout naturellement l'ENPC à placer le développement durable au cœur de sa stratégie tant au niveau de
 
 <!-- p. 359 -->
-<!-- pied-page: compte tenu de sa durée, d’être placé en situation réelle d’ingénieur débutant ; cette modalité optionnelle est choisie -->
 
 PLF 2025 359
 
@@ -11095,7 +10993,6 @@ L’alternance est un élément essentiel de la formation d’ingénieur à l’
 
 <!-- p. 360 -->
 <!-- entete-page: 360 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: Quatre orientations stratégiques sont proposées à partir des orientations de long terme de l’école et de l’impérieuse -->
 
 Au titre de 2023, l'ENPC a délivré 279 diplômes d’ingénieur, 165 masters, 517 soutenances de thèses, 304 mastères spécialisés et une centaine de MBA École des Ponts Business School. Les diplômes d’ingénieur ont été délivrés pour environ 55 % à des élèves entrés en 1re année de l’École, pour environ 15 % à des polytechniciens et enfin pour environ
 
@@ -11169,7 +11066,6 @@ Dans son projet stratégique 2021-2025, l’école s’est dotée d’une raison
 
 <!-- p. 362 -->
 <!-- entete-page: 362 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: Bachelor 3 14 17 -->
 
 -développer la compréhension, la modélisation et l’évaluation de l’ensemble des processus requis, avec une approche interdisciplinaire et multi-échelle ;
 
@@ -11200,7 +11096,7 @@ Depuis la rentrée universitaire 2023, faisant suite à la fermeture de l’ENTE
 Pour l’année universitaire 2023/2024, l’ENTPE a ainsi accueilli un total de 825 étudiants inscrits, dont 43 étudiants internationaux, au sein de différents cursus de formation :
 
 <!-- tableau id=p362-t553 pages=362 -->
-En cycle Ingénieur 34 internationaux (14 hommes, 20 femmes), en cycle Bachelor 1 étranger (1 homme)
+- **Titre** : En cycle Ingénieur 34 internationaux (14 hommes, 20 femmes), en cycle Bachelor 1 étranger (1 homme)
 
 | Inscrits en | Femmes | Hommes | Total |
 | --- | --- | --- | --- |
@@ -11216,7 +11112,6 @@ En cycle Ingénieur 34 internationaux (14 hommes, 20 femmes), en cycle Bachelor 
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- pied-page: formations post-concours ou recrutement pour les cadres ministériels, une offre de formation technique adossée à la -->
 
 PLF 2025 363
 
@@ -11266,7 +11161,6 @@ La dimension internationale fait partie intégrante des priorités de l’école
 39 % des doctorants en formation sont de nationalité étrangère (21 nationalités différentes) et 11 % des thèses en cours pour les doctorants inscrits à l’ENTPE sont en cotutelles à l’international.
 
 <!-- p. 365 -->
-<!-- pied-page: nationaux et internationaux ainsi que 28 ouvrages ou chapitres d’ouvrages. Elle donne également lieu à un flux régulier de docteurs : ainsi en 2023, 20 thèses ont été soutenues (8 femmes dont -->
 
 PLF 2025 365
 
@@ -11286,7 +11180,6 @@ L’activité s’appuie sur un nombre significatif de projets collaboratifs fin
 
 <!-- p. 366 -->
 <!-- entete-page: 366 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: En ce qui concerne l’enseignement supérieur, la loi n°2009-1503 du 8 décembre 2009 relative à l’organisation et à la -->
 
 2 étrangères et 12 hommes dont 5 étrangers) tandis que 23 ont démarré au cours de l’année universitaire 2023-2024. Le lien avec le monde économique s’opère, pour sa part, au travers d’une implication soutenue dans la gouvernance et les projets des pôles de compétitivité et clusters de la région Auvergne-Rhône-Alpes (AURA), sur le champ des territoires et de leur aménagement : CARA, Tenerrdis, Cluster Lumière, Groupe de Recherche Rhône-Alpes sur les Infrastructures et l'Eau L’activité 2023 a été fortement mobilisée autour des des programmes France relance dédié à l’emploi scientifique dans les entreprises, pour un montant au final atteignant 530 k€ ainsi que la conclusion d'une chaire d’enseignement et de recherche avec l’Entreprise KEOLIS. L’activité de recherche de l’ENTPE se poursuivra pour les années à venir dans plusieurs directions : son implication dans les projets portés dans le cadre du Collège d’ingénierie Lyon St.-Etienne, au premier rang desquels Easely-skills, lauréat des programmes ASDESR en 2023 et dédié aux projets européens, ainsi que son implication dans les Programmes et Equipements Prioritaires de Recherche Ville Durable et Bâtiments Innovants DI et Digitalisation et Décarbonation des Mobilités ainsi que dans le projet Prématuration Maturation Sci-Ty. Cette dynamique est assise sur le renouvellement générationnel de ses personnels de recherche, mais aussi au travers des recrutements intervenant dans le cadre de l’ouverture du bachelor « Transition écologique et Territoires ». Dans ce cadre l’école à recruter des enseignants-chercheurs sur un nouveau cadre d’emploi CDI permettant de renforcer le corps enseignant interne de l’école en l’absence d’un corps enseignant au sein de notre ministère de tutelle.
 
@@ -11307,7 +11200,6 @@ Une formation maritime de qualité est au centre des préoccupations du programm
 L’enseignement maritime français forme les équipages pour la flotte de commerce, la flotte de pêche, la plaisance professionnelle ainsi que pour certains métiers du génie maritime. A la suite du Fontenoy du maritime, l’école s’est engagée dans un projet d’ampleur visant à doubler les effectifs à l’horizon 2027 pour répondre à la demande du secteur.
 
 <!-- p. 367 -->
-<!-- pied-page: 58 Soit un passage de 222 à 446 entre 2021 et 2027 -->
 
 PLF 2025 367
 
@@ -11335,7 +11227,6 @@ Trois idées force ressortent de ce document. D’abord, il vient conforter une 
 
 <!-- p. 368 -->
 <!-- entete-page: 368 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: ressources humaines, le Centre de documentation, de recherche et d’expérimentations sur les pollutions -->
 
 La stratégie est répartie en quatre objectifs et un peu plus de 150 propositions dont quelques-unes sont présentées ici :
 
@@ -11358,7 +11249,6 @@ Le changement de nom de l’école par un arrêté du 4 janvier 2024 démontre l
 L’ESPMER coopère avec de nombreux partenaires (l’Agence européenne de sécurité maritime, l’Agence européenne de contrôle des pêches, l’Association internationale de signalisation maritime, l’École navale, l’École nationale supérieure maritime, l’Ecole Centrale de Nantes, l’Université du Havre, le Centre ministériel de valorisation des
 
 <!-- p. 369 -->
-<!-- pied-page: 2021 ; -->
 
 PLF 2025 369
 
@@ -11392,7 +11282,6 @@ Aujourd’hui, l’activité principale de l’ENSM reste la préparation aux m�
 
 <!-- p. 370 -->
 <!-- entete-page: 370 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
-<!-- pied-page: 59 Soit un passage de 222 à 446 entre 2021 et 2027 -->
 
 -pour sa part, la formation professionnelle joue un rôle important tout au long de la carrière des officiers de la marine marchande afin de leur permettre d’obtenir les brevets tant au pont qu’à la machine avec les prérogatives les plus importantes. Par ailleurs, les obligations internationales demandent aux titulaires de justifier du maintien de leurs compétences tous les cinq ans ce qui conduit les marins à venir se former de façon périodique ; - des stages de formation continue adaptée aux besoins de la profession maritime et conformes à la convention STCW 2010 sont proposés par l’ENSM.
 
@@ -11417,7 +11306,6 @@ La stratégie est répartie en quatre objectifs et un peu plus de 150 propositio
 L’ESPMER (anciennement ENSAM) a pour mission d’assurer la formation initiale des agents de tous corps, statuts et niveaux servant au sein de l’administration chargée de la mer et du littoral. L’ESPMER accueille par exemple des ingénieurs des travaux publics de l’État (ITPE) en 4e année de spécialisation afin d’obtenir l’habilitation d’inspecteur de la sécurité des navires et de la prévention des risques professionnels maritimes (ISNPRPM). La singularité de
 
 <!-- p. 371 -->
-<!-- pied-page: et à répondre aux enjeux de transformation du secteur aéronautique et de la société. Les grandes orientations qui lui -->
 
 PLF 2025 371
 
@@ -11489,7 +11377,6 @@ La formation en « ingénierie des systèmes électroniques de la navigation aé
 La formation en « Gestion de la Sécurité et Exploitation Aéronautique (GSEA) dont l’objectif est de former les techniciens supérieurs d’études et de l’exploitation de l’aviation civile (TSEEAC) de la DGAC : ces techniciens occupent des fonctions diverses au sein des services de la DGAC ou au sein d’opérateurs aéronautiques tels que les aéroports. Ils sont donc en capacité d’assurer des tâches très variées telles que le contrôle de la circulation des aéronefs en vol et au sol au sein de certains aérodromes, l’assistance aux opérateurs aéronautiques, et notamment les audits et le contrôle technique des opérateurs aériens, aéroportuaires et des aéronefs, l’information aéronautique aux usagers ou encore la surveillance et la certification des opérateurs aéronautiques. Depuis 2017, cette formation confère le grade de licence. En 2021, suite à l’évaluation de l’ENAC par le HCERES en 2019/2020, le grade de licence a été renouvelé pour la période 2021-2026.
 
 <!-- p. 373 -->
-<!-- pied-page: Des formations à finalité professionnelles : -->
 
 PLF 2025 373
 
@@ -11573,7 +11460,6 @@ Aux accréditations et certifications délivrées tant par des organismes franç
 Cela traduit la volonté d’excellence que l’ENAC poursuit dans tous ses domaines d’activité.
 
 <!-- p. 375 -->
-<!-- pied-page: en Afrique et à Madagascar Asecna). Un protocole d’accord a été signé en 2014 entre Météo-France et l’Organisation -->
 
 PLF 2025 375
 
@@ -12898,7 +12784,7 @@ Le niveau national répond aux politiques publiques, aux pratiques en environnem
 Le niveau régional, traduit l’activité formation de proximité élaborée avec les différents acteurs locaux ainsi qu’une adaptation aux besoins émergents, urgents et singuliers. Elle contribue fortement à la structuration des territoires.
 
 <!-- tableau id=p409-t721 pages=409 -->
-Représentativité en pourcentage des activités de formations relevant de la PNFO et de la PRFO en 2023 :
+- **Titre** : Représentativité en pourcentage des activités de formations relevant de la PNFO et de la PRFO en 2023 :
 
 |  |  | PNFO | PRFO | Total |
 | --- | --- | --- | --- | --- |
@@ -13027,10 +12913,8 @@ Les stagiaires des diplômes de la montagne sont toujours aussi nombreux, soit 5
 
 ### Enquête annuelle sur l'activité des établissements Formations aux diplômes de tous niveaux du ministère des sports, se déroulant dans les
 
-### établissements en 2023
-
 <!-- tableau id=p413-t262 pages=413 -->
-établissements en 2023
+- **Titre** : établissements en 2023
 
 | Établissements | Niveau 3 (CP JEPS) | Niveau 4 (BP JEPS) | Niveau post-bac (5 et 6/DE et DES JEPS) | CC/UCC/C S | Totaux |
 | --- | --- | --- | --- | --- | --- |
@@ -13041,9 +12925,9 @@ Les stagiaires des diplômes de la montagne sont toujours aussi nombreux, soit 5
 | INSEP | 0 | 0 | 4 | 0 | 4 |
 | Total écoles et instituts | 0 | 13 | 29 | 0 | 42 |
 | Total général | 47 | 4 609 | 1 958 | 135 | 6 702 |
-<!-- /tableau -->
 
-N.B : A ces 6 702 stagiaires, il convient de rajouter les 5 782 stagiaires des diplômes de la montagne (-DEMM- principalement des niveau 5 et 6) pour obtenir le chiffre des 12 484 stagiaires sur les diplômes d’Etat.
+- **Note** : A ces 6 702 stagiaires, il convient de rajouter les 5 782 stagiaires des diplômes de la montagne (-DEMM- principalement des niveau 5 et 6) pour obtenir le chiffre des 12 484 stagiaires sur les diplômes d’Etat.
+<!-- /tableau -->
 
 ###### Des perspectives et des enjeux
 
@@ -14808,10 +14692,8 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- p. 465 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 465 -->
 
-## Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2023 et prévision / LFI 2024
-
 <!-- tableau id=p465-t152 pages=465 -->
-Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2023 et prévision / LFI 2024
+- **Titre** : Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2023 et prévision / LFI 2024
 
 | Missions-Programmes | Exécution 2023 (M€) › AE | Exécution 2023 (M€) › CP | LFI 2024 (M€) › AE | LFI 2024 (M€) › CP | ETPT › 2023 | ETPT › 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14877,7 +14759,7 @@ Données non communiquées
 ## Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudiants
 
 <!-- tableau id=p467-t183 pages=467 -->
-2023-2024
+- **Titre** : 2023-2024
 
 | Missions | Secteur public | Secteur privé | Total |
 | --- | --- | --- | --- |
@@ -15189,10 +15071,8 @@ Données non communiquées
 <!-- p. 475 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 475 -->
 
-## Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
-
 <!-- tableau id=p475-t178 pages=475-476 -->
-Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
+- **Titre** : Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
 
 | Nom de l'établissement | Sigle | Statut |
 | --- | --- | --- |
@@ -15476,10 +15356,8 @@ Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les po
 <!-- p. 484 -->
 <!-- entete-page: 484 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2025 -->
 
-## Annexe 5 : Montant des droits d’inscription
-
 <!-- tableau id=p484-t169 pages=484 -->
-Annexe 5 : Montant des droits d’inscription
+- **Titre** : Annexe 5 : Montant des droits d’inscription
 
 | Panorama des droits d'inscription dans les formations d'enseignement supérieur Année 2024 - 2025 Textes de référence | Panorama des droits d'inscription dans les formations d'enseignement supérieur Année 2024 - 2025 Textes de référence | Panorama des droits d'inscription dans les formations d'enseignement supérieur Année 2024 - 2025 Textes de référence |
 | --- | --- | --- |
@@ -15559,10 +15437,8 @@ Par courrier conjoint en date du 14 avril 2021, le MESR et le Hcéres ont inform
 
 Les contrats des établissements de la vague D ont été prolongés d’une année (2024) et le dialogue contractuel entre le MESR et ces établissements se déroulera en 2025.
 
-###### SITES ET ETABLISSEMENTS PUBLICS
-
 <!-- tableau id=p490-t284 pages=490 -->
-SITES ET ETABLISSEMENTS PUBLICS
+- **Titre** : SITES ET ETABLISSEMENTS PUBLICS
 
 | Coordination territoriale Alliance Sorbonne Paris Cité (ASPC) | EPE Université Paris Cité Etablissement membre d’ASPC |
 | --- | --- |
@@ -15601,10 +15477,8 @@ SITES ET ETABLISSEMENTS PUBLICS
 | Etablissement Public Campus Condorcet |
 <!-- /tableau -->
 
-###### EESPIG
-
 <!-- tableau id=p491-t230 pages=491 -->
-EESPIG
+- **Titre** : EESPIG
 
 |  |
 | --- |
@@ -15881,10 +15755,8 @@ Les activités de recherche du programme 193 « Recherche spatiale » sont menti
 
 #### Annexe 8 : La liste des organismes de recherche (principaux organismes sous la tutelle du
 
-#### MESR)
-
 <!-- tableau id=p504-t168 pages=504 -->
-MESR)
+- **Titre** : MESR)
 
 | Nom de l’établissement | Sigle | Statut |
 | --- | --- | --- |
@@ -15913,9 +15785,9 @@ MESR)
 | ››› Institut de recherche pour le développement | IRD | EPST |
 | ››› Institut de radioprotection et de sureté nucléaire | IRSN | EPIC |
 | › Universcience |  | EPIC |
-<!-- /tableau -->
 
-NB : liste non exhaustive en l’absence de définition légale ou réglementaire de la notion d’organisme de recherche.
+- **Note** : liste non exhaustive en l’absence de définition légale ou réglementaire de la notion d’organisme de recherche.
+<!-- /tableau -->
 
 <!-- p. 505 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 505 -->
@@ -15929,10 +15801,8 @@ Pour cette liste, le critère principal retenu est le financement de la structur
 
 #### Composition de la Feuille de route nationale des infrastructures de recherche (édition
 
-#### 2021)
-
 <!-- tableau id=p506-t217 pages=506 -->
-2021)
+- **Titre** : 2021)
 
 | Domaine scientifique principal | Domaine(s) scientifique(s) secondaire(s) | Acronyme | Titre complet de l’infrastructure | Type | ESFRI |
 | --- | --- | --- | --- | --- | --- |
@@ -16124,10 +15994,8 @@ Plateforme pour les Activités de Recherche Appliquée et de Développement en I
 
 ## Glossaire des sigles
 
-## A
-
 <!-- tableau id=p520-t186 pages=520 -->
-A
+- **Titre** : A
 
 |  |  |
 | --- | --- |
@@ -16198,10 +16066,8 @@ BTS Brevet de technicien supérieur
 <!-- p. 521 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 521 -->
 
-## C
-
 <!-- tableau id=p521-t136 pages=521-522 -->
-C
+- **Titre** : C
 
 |  |  |
 | --- | --- |
@@ -16319,10 +16185,8 @@ C
 <!-- p. 523 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 523 -->
 
-## E
-
 <!-- tableau id=p523-t134 pages=523-524 -->
-E
+- **Titre** : E
 
 |  |  |
 | --- | --- |
@@ -16436,10 +16300,8 @@ E
 <!-- p. 525 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 525 -->
 
-## G
-
 <!-- tableau id=p525-t136 pages=525 -->
-G
+- **Titre** : G
 
 |  |  |
 | --- | --- |
@@ -16456,10 +16318,8 @@ G
 | › GPEC | Gestion prévisionnelle des emplois et des compétences |
 <!-- /tableau -->
 
-## H
-
 <!-- tableau id=p525-t308 pages=525 -->
-H
+- **Titre** : H
 
 |  |  |
 | --- | --- |
@@ -16570,10 +16430,8 @@ JPI AMR Joint Programming Initiative on AMR : programme de recherche conjoint au
 
 pour promouvoir le développement de la recherche dans le domaine des résistances antimicrobiennes
 
-## L
-
 <!-- tableau id=p527-t186 pages=527-528 -->
-L
+- **Titre** : L
 
 |  |  |
 | --- | --- |
@@ -16680,10 +16538,8 @@ L
 <!-- p. 529 -->
 <!-- entete-page: PLF 2025 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 529 -->
 
-## R
-
 <!-- tableau id=p529-t136 pages=529 -->
-R
+- **Titre** : R
 
 |  |  |
 | --- | --- |
@@ -16705,10 +16561,8 @@ R
 | › RTRS | Réseau thématique de recherche et de soin |
 <!-- /tableau -->
 
-## S
-
 <!-- tableau id=p529-t372 pages=529-530 -->
-S
+- **Titre** : S
 
 |  |  |
 | --- | --- |

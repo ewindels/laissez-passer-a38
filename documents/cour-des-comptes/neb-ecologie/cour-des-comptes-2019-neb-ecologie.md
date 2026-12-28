@@ -220,7 +220,7 @@ Par rapport à la LFI 2018, les crédits de la mission ont augmenté en 2019 de 
 Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à
 
 <!-- tableau id=p013-t376 pages=13 -->
-périmètre constant
+- **Titre** : périmètre constant
 
 | (en M€) | + | LFI 2019 | Autorisations d’engagements › LFI 2019 | Autorisations d’engagements › LFI 2018 | Autorisations d’engagements › Évolution › Périmètre › courant | Autorisations d’engagements › Évolution › Périmètre › constant | LFI 2019 | Crédits de paiement › LFI 2019 | Crédits de paiement › LFI 2018 | Crédits de paiement › Évolution › Périmètre › courant | Crédits de paiement › Évolution › Périmètre › constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -239,9 +239,9 @@ périmètre constant
 | Total Mission |  |  | 12 293,57 | 11 345,00 | 8,36 % | 3,30 % |  | 12 165,52 | 11 309,18 | 7,57 % | 2,49 % |
 | dont HT2 |  |  | 9 481,23 | 8 510,69 | 11,40 % | 4,66 % |  | 9 353,18 | 8 474,87 | 10,36 % | 3,59 % |
 | dont T2 |  |  | 2 812,34 | 2 834,30 | - 0,77 % | - 0,77 % |  | 2 812,34 | 2 834,30 | - 0,77 % | - 0,77 % |
-<!-- /tableau -->
 
-Source : Cour des comptes. La mission fait l’objet, en LFI pour 2019, d’une mesure appliquée à l’ensemble des ministères civils : la fin de la facturation des loyers budgétaires fait l’objet d’un débasage à hauteur de 16,9 M€ pour la mission.
+- **Source** : Cour des comptes. La mission fait l’objet, en LFI pour 2019, d’une mesure appliquée à l’ensemble des ministères civils : la fin de la facturation des loyers budgétaires fait l’objet d’un débasage à hauteur de 16,9 M€ pour la mission.
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -285,7 +285,7 @@ Le taux effectif de mise en réserve des crédits initiaux hors titre 2 de la mi
 Tableau n° 2 : Montant et taux de mise en réserve initiale et de
 
 <!-- tableau id=p016-t608 pages=16-17 -->
-« surgel » par rapport aux crédits de LFI (2013-2019)
+- **Titre** : « surgel » par rapport aux crédits de LFI (2013-2019)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -315,7 +315,7 @@ Source : Cour des comptes.
 Rapporté à l’ensemble des crédits ouverts de l’exercice, le montant total des mises en réserve s’est élevé à 1,80 % en AE et 1,90 % en CP.
 
 <!-- tableau id=p017-t372 pages=17 -->
-Tableau n° 3 : Mouvements intervenus sur la réserve en 2019
+- **Titre** : Tableau n° 3 : Mouvements intervenus sur la réserve en 2019
 
 | (En M€) | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -324,9 +324,9 @@ Tableau n° 3 : Mouvements intervenus sur la réserve en 2019
 | Total des annulations dans l’année | -232,65 | -212,47 | 0 |
 | Total des crédits libérés dans l’année | -119,25 | -52,96 | -14,06 |
 | Total restant gelé | 7,0 | 7,0 | 0 |
-<!-- /tableau -->
 
-Source : MTES
+- **Source** : MTES
+<!-- /tableau -->
 
 #### 1.2.2 Des volumes de reports de crédits en baisse en AE comme en CP
 
@@ -388,9 +388,9 @@ Les annulations en gestion en 2019 ont été portées par la LFR. Un décret de 
 | › Total 2019 | -78,41 M€ |  | -80,46 M€ |  | -0,8% |  | -0,9% |  | -0,6% |  | -0,7% |
 | Dont annulations en LFR |  |  |  |  |  |  |  |  |  |  |  |
 | › | -232,65 M€ |  | -212,47 M€ |  | -2,5% |  | -2,3% |  | -1,8% |  | -1,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Au total, le solde des ouvertures et des annulations en LFR s’élève à 78,4 M€ en AE et 80,4 M€ en CP hors titre 2, soit moins de 1 % des crédits disponibles. En tenant compte des autres ouvertures mentionnées plus haut (+ 70,69 M€ en AE et CP), le solde de tous les mouvements en gestion à l’échelle de la mission est presque nul.
 
@@ -485,7 +485,7 @@ Les risques de dépassement identifiés par la Cour des comptes dans le Rapport 
 Tableau n° 6 : Évolution des crédits consommés à périmètre courant
 
 <!-- tableau id=p027-t299 pages=27 -->
-et à périmètre constant
+- **Titre** : et à périmètre constant
 
 | Crédits de paiement (en M€) | Crédits consommés 2019 | Crédits consommés 2018 | % évol 2018-2019 | % évol 2018-2019 › Périmètre › courant | % évol 2018-2019 › Périmètre › constant | Valeur évol 2018-2019 › Périmètre › courant | Valeur évol 2018-2019 › Périmètre › constant |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,9 +498,9 @@ et à périmètre constant
 | Programme 217 | 2 991,20 | 3 025,17 |  | -1,1% | -0,7% | -33,97 | - 20,35 |
 | Programme 345 | 3 248,61 | 2 976,68 |  | 9,1% | 9,1% | 271,93 | 271,93 |
 | Total Mission | 14 324,89 | 13 542,42 |  | 5,8% | 3,4% | 782,47 | 477,38 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus. Les données 2018 du programme 181 sont retraitées du montant correspondant au rétablissement de crédits au titre du redéploiement PIA (25 M€).
+- **Source** : Cour des comptes, d’après Chorus. Les données 2018 du programme 181 sont retraitées du montant correspondant au rétablissement de crédits au titre du redéploiement PIA (25 M€).
+<!-- /tableau -->
 
 14 Les retraitements opérés pour établir un périmètre constant sont les suivants : - les crédits 2018 du programme 174 ont été majorés du montant dépensé en 2018 pour la prime à la conversion par le CAS Aide à l’acquisition de véhicules propres (365 M€), minoré du transfert de 38 M€ du programme 174 vers le CAS pour le financement de cette prime ; - les crédits 2018 des programmes 159, 203, 205 et 217 ont été minorés d’un montant de 16,9 M€ correspondant au débasage des loyers budgétaires en 2019 ; - les crédits 2018 des programmes 203 et 217 ont été minorés du montant de divers transferts sortants en 2019 pour 5,3 M€ (4,7 M€ du programme 203 vers le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements dans le cadre de la compensation aux régions de la redevance de quai ; 0,6 M€ correspondant à divers transferts sortants du programme 217) et majorés de deux transferts entrants pour un montant de 0,3 M€.
 
@@ -548,7 +548,7 @@ Les dépenses en crédits de paiement destinées aux entreprises16 représentent
 Tableau n° 7 : Répartition des dépenses d’intervention de la
 
 <!-- tableau id=p030-t274 pages=30 -->
-mission en 2019 par catégories
+- **Titre** : mission en 2019 par catégories
 
 |  | AE | AE › En M€ | AE › En % | CP | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -561,9 +561,9 @@ mission en 2019 par catégories
 | Transferts aux collectivités territoriales |  | 67,30 | 1% |  | 106,23 | 1% |
 | Transferts aux autres collectivités |  | 176,67 | 2% |  | 178,35 | 2% |
 | Total |  | 8 396,81 | 100% |  | 8 227,32 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 Sur le programme 203 – Infrastructures et services de transports, le paiement par l’État à SNCF Réseau de la redevance d’accès pour les circulations des trains express régionaux et des trains d’équilibre du territoire s’élève à 2,23 Md€ (64 % des dépenses de transfert aux entreprises du programme).
 
@@ -588,15 +588,15 @@ Le titre 2 représente 19,5 % des CP consommés de la mission. Les dépenses de 
 Tableau n° 8 : Évolution 2017-2019 des crédits de personnel et des
 
 <!-- tableau id=p032-t207 pages=32 -->
-emplois de la mission
+- **Titre** : emplois de la mission
 
 |  | Exécution 2017 | Exécution 2018 | LFI + LFR 2019 | Exécution 2019 | % évol. 2018-2019 | % réalisation LFI-LFR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 (en M€) | 2 812,30 | 2 823,84 | 2 812,34 | 2 798,93 | -0,88% | 99,5% |
 | Emplois (en ETPT) | 41 088 | 40 250 | 39 373 | 39 287 | -2,39% | 99,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données Ministère
+- **Source** : Cour des comptes d’après Chorus et données Ministère
+<!-- /tableau -->
 
 Le plafond d’emplois, qui s’établissait à 39 373 ETPT en loi de finances initiale, a été aussi bien exécuté qu’en 2018 (99,8 % au périmètre de gestion) et s’établit à 39 287 ETPT. L’écart entre le plafond d’emplois et son exécution représente moins de 1 % des emplois exécutés. Les crédits de masse salariale ont été consommés à 99 %.
 
@@ -614,7 +614,7 @@ Source : Cour des comptes. Pour les années 2015 à 2017 incluses, le plafond d�
 Le plafond d’emplois du pôle ministériel a connu une diminution de 46,8 % depuis 2008 (73 986 ETPT), en raison notamment d’importantes modifications de son périmètre d’intervention. En exécution, les effectifs ont diminué de 44,2 % et se sont toujours situés en-dessous de ce plafond. Cette baisse des effectifs s’explique à la fois par la contrainte pesant sur les effectifs de la fonction publique d’État et par les transferts ou les abandons de missions, principalement portés par les services déconcentrés21.
 
 <!-- tableau id=p033-t320 pages=33 -->
-Tableau n° 9 : Évolution du plafond d’emplois entre 2015 et 2019
+- **Titre** : Tableau n° 9 : Évolution du plafond d’emplois entre 2015 et 2019
 
 | (en ETPT) | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution 2018/2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -622,9 +622,9 @@ Tableau n° 9 : Évolution du plafond d’emplois entre 2015 et 2019
 | Transferts prévus en gestion | -5 | 638 | 667 | 242 | 29 | -212 |
 | Exécution du plafond d'emplois | 43 561 | 42 257 | 41 088 | 40 250 | 39 287 | -963 |
 | Écart entre plafond et exécution | -873 | -784 | -970 | -320 | -115 |  |
-<!-- /tableau -->
 
-Source : Ministère et RAP NB : Le tableau est présenté au format de gestion (soit P181+P217+P337 en 2015, 2016 et 2017, et P181+P217 en 2018 et 2019). Les plafonds d’emplois résultent des LFI 2015, 2016 et 2017, de la LFR 2018 et de la LFI 2019. Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
+- **Source** : Ministère et RAP NB : Le tableau est présenté au format de gestion (soit P181+P217+P337 en 2015, 2016 et 2017, et P181+P217 en 2018 et 2019). Les plafonds d’emplois résultent des LFI 2015, 2016 et 2017, de la LFR 2018 et de la LFI 2019. Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
+<!-- /tableau -->
 
 [^21]: 21 Fin de l’assistance technique fournie par l’État aux collectivités pour des raisons de solidarité et d’aménagement du territoire (ATESAT), retrait de la mise à disposition auprès des collectivités territoriales en matière d’application du droit des sols (ADS) – environ 2 130 ETP en tout –, abandon progressif des missions d’ingénierie publique concurrentielle (environ 1 660 ETP), mesures de décentralisation (environ 5 000 ETP), transfert des inspecteurs du permis de conduire et de la sécurité routière au ministère de l’intérieur (environ 1 330 ETP) et transfert des services de navigation à Voies navigables de France (pour plus de 4 300 ETPT) notamment.
 
@@ -659,7 +659,7 @@ D’abord fixé à - 811 ETP, l’objectif du schéma d’emploi et de recruteme
 Comme en 201825, le schéma d’emploi a été respecté puisque la diminution des effectifs atteint - 811 ETP, soit une sur-exécution de 5 ETP (4 en 2018).
 
 <!-- tableau id=p035-t341 pages=35 -->
-Tableau n° 10 : Évolution du schéma d’emploi entre 2015 et 2019
+- **Titre** : Tableau n° 10 : Évolution du schéma d’emploi entre 2015 et 2019
 
 | (en ETP) | Exéc. 2015 | Exéc. 2016 | Exéc. 2017 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -667,9 +667,9 @@ Tableau n° 10 : Évolution du schéma d’emploi entre 2015 et 2019
 | dont sorties pour retraite | 1 564 | 1 490 | 1 671 | 1 524 | 1 471 | 1 417 |
 | Entrées | 2 445 | 2 249 | 2 631 | 2 437 | 2 206 | 2 377 |
 | Variation des ETP (entrées moins sorties totales) | -828 | -890 | -722 | -801 | -806 | -811 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 Depuis 2013, le ministère a toujours systématiquement respecté (voire sur-exécuté certaines années), les objectifs qui lui étaient assignés en matière de réduction d’effectifs.
 
@@ -685,16 +685,16 @@ En 2019 comme en 2018, le ministère n’a recruté aucun ouvrier d’État. La 
 Tableau n° 11 : Déqualification de la structure des emplois du
 
 <!-- tableau id=p036-t395 pages=36 -->
-ministère (2014-2019)
+- **Titre** : ministère (2014-2019)
 
 | Catégories | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Total 2014-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | -200 | -20 | -30 | -127 | -144 | 29 | -492 |
 | B | -128 | -108 | -25 | -37 | 71 | -59 | -286 |
 | C | 312 | 125 | 155 | 163 | 118 | 25 | 898 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère. Note de lecture : les nombres mentionnés correspondent à l’écart entre la cible de schéma d’emploi initial et le schéma d’emploi réalisé par catégorie.
+- **Source** : Cour des comptes, d’après ministère. Note de lecture : les nombres mentionnés correspondent à l’écart entre la cible de schéma d’emploi initial et le schéma d’emploi réalisé par catégorie.
+<!-- /tableau -->
 
 En dépit de la légère amélioration constatée en 2019, le ministère a « détruit » 492 emplois de catégorie A au-delà des cibles entre 2014 et 2019 tandis qu’il « créait » 898 emplois de catégorie C, en contradiction avec les besoins exprimés par le ministère en personnels qualifiés.
 
@@ -727,16 +727,16 @@ Compte tenu de la particularité des emplois et de la masse salariale rattachés
 Tableau n° 12 : Répartition des dépenses de fonctionnement de la
 
 <!-- tableau id=p038-t261 pages=38 -->
-mission par catégories
+- **Titre** : mission par catégories
 
 |  | AE | AE › En M€ | AE › En % | CP | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  | 1 470,06 | 56% |  | 1 468,04 | 65% |
 | Fonctionnement courant |  | 1 146,93 | 44% |  | 791,71 | 35% |
 | Total |  | 2 616,99 |  |  | 2 259,75 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 ###### 1.3.2.3.1 Des dépenses de fonctionnement courant en baisse
 
@@ -868,7 +868,7 @@ Le montant total des charges à payer de la mission au titre de 2019 s’élève
 Tableau n° 13 : Montant total des charges à payer automatiques,
 
 <!-- tableau id=p045-t184 pages=45 -->
-complémentaires et supplémentaires 2018 -2019
+- **Titre** : complémentaires et supplémentaires 2018 -2019
 
 | En M€ | 2018 › CAP auto. | 2018 › CAP compl. +suppl. | 2018 › Total CAP | 2019 › CAP auto. | 2019 › CAP compl. +suppl. | 2019 › Total CAP | % des CAP totales 2019 | Évol. › 2018-2019 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -881,9 +881,9 @@ complémentaires et supplémentaires 2018 -2019
 | P 217 | 4,69 | 29,59 | 34,28 | 4,14 | 26,76 | 30,90 | 5,44% | -9,85% |
 | P 345 | 0,62 | 591,22 | 591,84 | 2,55 | 396,32 | 398,88 | 70,28% | -32,60% |
 | Total mission | 66,57 | 664,08 | 730,64 | 54,91 | 512,66 | 567,57 | 1,00 | -22,32% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM
+- **Source** : Cour des comptes, d’après CBCM
+<!-- /tableau -->
 
 ###### 1.4.1.2 Des restes à payer en augmentation
 
@@ -897,7 +897,7 @@ atteignent 5,81 Md€ contre 5,14 Md€ en 2018, soit une hausse de 13 % (après
 <!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t195 pages=46 -->
-Tableau n° 14 : Évolution du montant des restes à payer
+- **Titre** : Tableau n° 14 : Évolution du montant des restes à payer
 
 | En M€ | 2017 | 2018 | 2019 | Evol. 2018-2019 en % | Evol. 2018-2019 en valeur | % de la mission | % de la LFI HT2 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,9 +910,9 @@ Tableau n° 14 : Évolution du montant des restes à payer
 | P 217 | 809,377 | 754,82 | 716,26 | -5% | -38,56 | 12,32% | 331,85% |
 | P 345 | 1,14 | 120,60 | 686,96 | 470% | 566,35 | 11,82% | 3,63% |
 | Total mission | 5 621,57 | 5 138,32 | 5 813,67 | 13% | 675,34 | 100% | 54,94% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus.
+- **Source** : Cour des comptes d’après les données Chorus.
+<!-- /tableau -->
 
 Les programmes 217 et 345 représentent respectivement 12,3 % et 11,8 % des restes à payer de la mission. Si les restes à payer du programme 21742 diminuent, ceux du programme 345 augmentent fortement, en raison de la consommation de 407 M€ en AE pour la fermeture de Fessenheim sans consommation de CP en 2019.
 
@@ -992,7 +992,7 @@ Les redevances d’accès au réseau versées au titre des trains express régio
 Tableau n° 15 : Principaux concours du programme 203 à la SNCF
 
 <!-- tableau id=p051-t410 pages=51 -->
-(hors subvention à la régénération au réseau ferré national)
+- **Titre** : (hors subvention à la régénération au réseau ferré national)
 
 | Domaine fonctionnel | LFI | Annu-lation | Transfert | Dépense | Taux/LFI | Dépense 2018 | Évolution 2019/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1013,15 +1013,15 @@ Le concours fret n’a pas été versé en 2019 (comme de 2012 à 2017), à la d
 <!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t289 pages=52 -->
-Tableau n° 16 : Compensation fret, concours fret, évolution 2010-2019
+- **Titre** : Tableau n° 16 : Compensation fret, concours fret, évolution 2010-2019
 
 | (M€ TTC) | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concours fret | 515 | 353 | 63 | 0 | 0 | 0 | 0 | 0 | 10 | 0 |
 | Compensation fret | 230 | 224 | 257 | 137 | 136 | 37 | 90 | 62 | 77 | 98 |
-<!-- /tableau -->
 
-Source : MTES
+- **Source** : MTES
+<!-- /tableau -->
 
 2.1.2.2 Un transfert de dividendes record au profit de la régénération ferroviaire
 
@@ -1087,7 +1087,7 @@ L’examen de l’évolution des dépenses tous titres confondus confirme la hau
 Tableau n° 18 : Dépenses en faveur de la route, hors développement
 
 <!-- tableau id=p057-t291 pages=57 -->
-routier, tous titres confondus (en M€)
+- **Titre** : routier, tous titres confondus (en M€)
 
 | titre | 2018 | 2018 | 2019 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -1097,9 +1097,9 @@ routier, tous titres confondus (en M€)
 | › 5 | 488,9 | 508,9 | 504,9 (+16) | 515,6 (+6,7) |
 | › 6 | 6,7 | 6,7 | 5,7 (-1) | 6,1 (-0,6) |
 | Total | 812 | 814,4 | 869,3 (+57,3) | 838,7 (+24,3) |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après restitution Chorus au 15/01/2020
+- **Source** : Cour des Comptes, d’après restitution Chorus au 15/01/2020
+<!-- /tableau -->
 
 Les efforts entrepris depuis 2012 ne se traduisent toujours pas dans l’indicateur composite de l’état des chaussées du réseau routier national. L’inertie de cet indicateur a été signalée dans les NEB précédentes : l’absence d’évolution positive de cet indicateur doit interroger à la fois sur le niveau suffisant des crédits consacrés et leur bonne utilisation.
 
@@ -1109,14 +1109,14 @@ Les efforts entrepris depuis 2012 ne se traduisent toujours pas dans l’indicat
 Tableau n° 19 : Indicateur de l’état du réseau routier national
 
 <!-- tableau id=p058-t207 pages=58 -->
-(IQRN)
+- **Titre** : (IQRN)
 
 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 (P) | 2020 (P) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 16,4 | 16,2 | 16,3 | 16,26 | 16,17 | 16,06 | 16,05 | 15,95 | 15,9 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, PAP 2020 (pour les valeurs à compter de 2017)
+- **Source** : Cour des Comptes, PAP 2020 (pour les valeurs à compter de 2017)
+<!-- /tableau -->
 
 En conclusion, l’augmentation des moyens (+ 57,3 M€ en AE, hors développement) est liée aux engagements du GPI. Cet effort se répartit entre différents sujets routiers (entretien, régénération) et porte à la fois sur du titre 3 et du titre 5. Pour évaluer l’effet de l’investissement supplémentaire dans le cadre du GPI d’ici 2022, il conviendra de distinguer l’usage des moyens entre investissement pour le développement du réseau et pour son entretien – pour s’assurer de la poursuite de l’amélioration du réseau existant –, et de rechercher la mesure de son efficience sur le terrain.
 
@@ -1132,7 +1132,7 @@ La compensation des charges de service public de l’énergie est répartie entr
 Tableau n° 20 : Répartition des charges de service public entre le
 
 <!-- tableau id=p059-t184 pages=59 -->
-CAS TE et le programme 345
+- **Titre** : CAS TE et le programme 345
 
 | Charges de service public | P. 345 | CAS TE |
 | --- | --- | --- |
@@ -1277,15 +1277,15 @@ Ces mouvements ont été réalisés progressivement, le recours au programme 552
 Tableau n° 21 : Synthèse sur les primes à la conversion en 2019,
 
 <!-- tableau id=p067-t324 pages=67 -->
-comparaison avec 2018
+- **Titre** : comparaison avec 2018
 
 |  | Prévu 2019* | Réalisé 2019 | Variation | Réalisé 2018 | Variation 2019/18 |
 | --- | --- | --- | --- | --- | --- |
 | Montant (M€) | 739,5 | 820,1 | \+11% | 377,3 | \+117% |
 | Nombre bénéficiaires | 317 010 | 376 831 | \+19% | 208 559 | \+81% |
-<!-- /tableau -->
 
-Source : DGEC * données PLF. Le montant prévu en LFI (596 M€) est inférieur, tout en étant supérieur de 58% au montant constaté en 2018.
+- **Source** : DGEC * données PLF. Le montant prévu en LFI (596 M€) est inférieur, tout en étant supérieur de 58% au montant constaté en 2018.
+<!-- /tableau -->
 
 La prévision de dépense sur ce dispositif est confrontée à la difficulté d’anticiper les évolutions du marché automobile et des attentes des consommateurs. Néanmoins, comme souligné les années précédentes dans la NEB du CAS Aides à l’acquisition de véhicules propres auquel était rattachée initialement la prime à la conversion, la gestion de cette aide doit être améliorée, en stabilisant les conditions d’accès aux aides et en évaluant l’efficacité du dispositif.
 
@@ -1566,7 +1566,7 @@ Graphique n° 15 : Part des dépenses fiscales par programme entre
 0
 
 <!-- tableau id=p081-t366 pages=81 -->
-P 203 P 205 P 113 P 181 P 174 P 217
+- **Titre** : P 203 P 205 P 113 P 181 P 174 P 217
 
 |  |
 | --- |
@@ -1902,7 +1902,7 @@ S’agissant du Grand Plan d’Investissement, dans le cadre de la LPFP 2018-202
 Tableau n° 22 : Volets du Grand plan d’investissement relevant de la
 
 <!-- tableau id=p103-t419 pages=103-104 -->
-mission EDMD
+- **Titre** : mission EDMD
 
 | Initiative GPI | Mise en œuvre | Investissements attendus sur la période 2018-2022 |
 | --- | --- | --- |
@@ -2187,7 +2187,7 @@ Février 2015, Rapport public annuel, tome 1 : Les agences de l’eau et la poli
 <!-- p. 119 -->
 
 <!-- tableau id=p119-t176 pages=119 -->
-MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 119 Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 119 Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -2265,7 +2265,7 @@ géographique, de la météorologie et de l’expertise sur les risques, la mobi
 MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 125
 
 <!-- tableau id=p125-t162 pages=125 -->
-Tableau n° 23 : Évolution de la consommation de crédits de la mission 2009-2019 (CP, M€)
+- **Titre** : Tableau n° 23 : Évolution de la consommation de crédits de la mission 2009-2019 (CP, M€)
 
 | (en M€) | 2009 |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 |  | 2017 |  | 2018 |  | 2019 |  | à périmètre courant | Evol. 2009-2019 › à périmètre courant | Evol. 2009-2019 › à périmètre constant 2019 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2280,9 +2280,9 @@ Tableau n° 23 : Évolution de la consommation de crédits de la mission 2009-20
 | 345 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 1 955,47 |  | 2 543,86 |  | 2 976,68 |  | 3 248,61 |  |  |  |  |
 | 217 |  | 3 882,46 |  | 3 916,07 |  | 3 814,62 |  | 3 759,54 |  | 3 497,90 |  | 3 450,20 |  | 3 327,83 |  | 3 259,11 |  | 3 022,83 |  | 3 025,17 |  | 2 991,20 |  | -23% |  | -18% |
 | Total EDMD |  | 12 304,22 |  | 11 843,06 |  | 11 598,73 |  | 10 948,12 |  | 10 280,04 |  | 10 017,26 |  | 9 832,25 |  | 10 968,94 |  | 11 946,87 |  | 13 542,42 |  | 14 324,89 |  | 16% |  | -14% |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après les RAP de la mission et les données Chorus pour 2019. Crédits de paiement consommés, en M€, tous titres, hors PIA et après retraitement des redéploiements PIA opérés sur le programme 181
+- **Source** : Cour des comptes d'après les RAP de la mission et les données Chorus pour 2019. Crédits de paiement consommés, en M€, tous titres, hors PIA et après retraitement des redéploiements PIA opérés sur le programme 181
+<!-- /tableau -->
 
 Les retraitements suivants ont été opérés sur les crédits consommés en 2009 pour pouvoir calculer l’évolution à périmètre constant de 2019 :
 
@@ -2310,10 +2310,8 @@ MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 127 Du total des crédit
 
 COUR DES COMPTES 128
 
-##### Annexe n° 5 : Décomposition de l’évolution de la masse salariale du programme 217 entre 2018 et 2019
-
 <!-- tableau id=p128-t213 pages=128 -->
-Annexe n° 5 : Décomposition de l’évolution de la masse salariale du programme 217 entre 2018 et 2019
+- **Titre** : Annexe n° 5 : Décomposition de l’évolution de la masse salariale du programme 217 entre 2018 et 2019
 
 | (en M€) | Grands étapes | Prévisi on 2018 P 217 (PAP 2018) | Exécuti on 2018 P 217 (RAP 2018) | Prévisi on 2019 P 217 (PAP 2019) | Exécuti on 2019 P 217 (Donné es ministè re) |
 | --- | --- | --- | --- | --- | --- |
@@ -2349,9 +2347,9 @@ Annexe n° 5 : Décomposition de l’évolution de la masse salariale du program
 |  |  | dont autres |  |  |  |  | 20,2 |  | -1,0 |  | 5,0 |
 |  | 13 | Autres variations |  |  | -3,7 |  | 19,0 |  | -0,1 |  | 1,0 |
 | 14=1+4+7+8+11+1 2+13 |  | Masse salariale N |  |  | 1 871,0 |  | 1 894,4 |  | 1 865,6 |  | 1 873,13 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après PAP et RAP de la mission, et données ministère
+- **Source** : Cour des comptes, d’après PAP et RAP de la mission, et données ministère
+<!-- /tableau -->
 
 <!-- p. 130 -->
 

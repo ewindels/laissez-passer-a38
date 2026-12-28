@@ -147,7 +147,6 @@ délais de traitement des dossiers à l’OFPRA et à la CNDA afin de maîtriser
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 #### Introduction et présentation de la mission
 
@@ -182,12 +181,9 @@ Les tableaux qui suivent retracent en exécution les différents mouvements de c
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
-
-##### Tableau de synthèse de l’exécution en autorisations d’engagements
 
 <!-- tableau id=p010-t202 pages=10 -->
-Tableau de synthèse de l’exécution en autorisations d’engagements
+- **Titre** : Tableau de synthèse de l’exécution en autorisations d’engagements
 
 | Autorisations d'engagements (en M€) | Programme 104 | Programme 303 | Mission |
 | --- | --- | --- | --- |
@@ -204,14 +200,12 @@ Tableau de synthèse de l’exécution en autorisations d’engagements
 | Fonds de concours et att. Produits | 13 847 363,00 | 14 449 123,00 | 28 296 486,00 |
 | Total des crédits disponibles | 81 073 185,00 | 644 364 041,00 | 725 437 226,00 |
 | Crédits consommés | 79 475 743,27 | 635 790 433,64 | 715 266 176,91 |
+
+- **Source** : DEPAFI, février 2014 et CBCM, avril 2014
 <!-- /tableau -->
 
-Source : DEPAFI, février 2014 et CBCM, avril 2014
-
-##### Tableau de synthèse de l’exécution en crédits de paiement
-
 <!-- tableau id=p010-t462 pages=10 -->
-Tableau de synthèse de l’exécution en crédits de paiement
+- **Titre** : Tableau de synthèse de l’exécution en crédits de paiement
 
 | Crédits de paiement (en M€) | Programme 104 | Programme 303 | Mission |
 | --- | --- | --- | --- |
@@ -228,9 +222,9 @@ Tableau de synthèse de l’exécution en crédits de paiement
 | Fonds de concours et att. Produits | 13 847 363,00 | 14 449 123,00 | 28 296 486,00 |
 | Total des crédits disponibles | 76 747 691,00 | 645 444 318,00 | 722 192 009,00 |
 | Crédits consommés | 75 092 141,02 | 629 895 762,09 | 704 987 903,11 |
-<!-- /tableau -->
 
-Source : DEPAFI, février 2014et CBCM avril 2014
+- **Source** : DEPAFI, février 2014et CBCM avril 2014
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 11 -->
@@ -261,7 +255,6 @@ L’élaboration du budget 2013 a fait l’objet de quatre conférences tenues a
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 ##### Conférence technique du 9 mars 2012 :
 
@@ -278,26 +271,24 @@ La conférence de budgétisation, qui a précédé l’arbitrage du Premier mini
 ##### Conférence de répartition du 3 août 2012 :
 
 <!-- tableau id=p012-t498 pages=12 -->
-La conférence de répartition a validé le « rebasage » des crédits d’ATA à hauteur de 50,4 M€ et d’HU à hauteur de 34,1 M€.
+- **Titre** : La conférence de répartition a validé le « rebasage » des crédits d’ATA à hauteur de 50,4 M€ et d’HU à hauteur de 34,1 M€.
 
 |  | AE en M€ | CP en M€ |
 | --- | --- | --- |
 | LFI 2012 | 593,6 | 593,5 |
 | PLF 2013 | 662,5 | 670,9 |
 | Evolution 2013/2012 | \+ 11,6% | \+ 13 % |
-<!-- /tableau -->
 
-Source : DEPAFI, février 2014 On note une baisse très faible des crédits finalement votés et inscrits dans la LFI puisque la mission a été dotée de 662,2 M€ en AE et de 670,6 M€ en CP.
+- **Source** : DEPAFI, février 2014 On note une baisse très faible des crédits finalement votés et inscrits dans la LFI puisque la mission a été dotée de 662,2 M€ en AE et de 670,6 M€ en CP.
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 13 -->
 
 #### 2 - Les AE et CP prévus dans la LFI
 
-##### Répartition des crédits par programme et par action en M€
-
 <!-- tableau id=p013-t209 pages=13 -->
-Répartition des crédits par programme et par action en M€
+- **Titre** : Répartition des crédits par programme et par action en M€
 
 | Numéro et intitulé du programme et de l’action | + | AE 2013 | CP 2013 |
 | --- | --- | --- | --- |
@@ -312,9 +303,9 @@ Répartition des crédits par programme et par action en M€
 | 14 | Naturalisation et accès à la nationalité | 1,13 | 1,70 |
 | 15 | Actions d’intégration des réfugiés | 14,30 | 14,30 |
 |  | TOTAL DE LA MISSION | 662,2 | 670,6 |
-<!-- /tableau -->
 
-Source : DGEF,  2014 Des efforts de « rebasage » ont été entrepris en lien avec la direction du budget pour tenter de mieux calibrer les enveloppes budgétaires nécessaires au financement de l’ATA et de l’HU comme l’indique le tableau ci-après :
+- **Source** : DGEF, 2014 Des efforts de « rebasage » ont été entrepris en lien avec la direction du budget pour tenter de mieux calibrer les enveloppes budgétaires nécessaires au financement de l’ATA et de l’HU comme l’indique le tableau ci-après :
+<!-- /tableau -->
 
 <!-- tableau id=p013-t566 pages=13 -->
 | En M€ (CP) | LFI 2011 | LFI 2012 | écart 2012/2011 | LFI 2013 | écart 2013/2012 | écart 2013/2011 |
@@ -323,20 +314,17 @@ Source : DGEF,  2014 Des efforts de « rebasage » ont été entrepris en lien a
 | HU | 40,0 | 90,9 | 50,9 | 125,0 | 34,1 | 85,0 |
 | Total ATA/HU | 94,0 | 180,5 | 86,5 | 265 | 84,5 | 171 |
 | Total du programme 303 | 448,7 | 521,9 | 73,2 | 604,5 | 82,6 | 155,8 |
-<!-- /tableau -->
 
-Source : DGEF,  2014
+- **Source** : DGEF, 2014
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 #### 3 - Les écarts entre la LFI pour 2013 et la prévision triennale correspondante
 
-#### Programme 303
-
 <!-- tableau id=p014-t215 pages=14 -->
-Programme 303
+- **Titre** : Programme 303
 
 | En M € | LPFP 2013 | LFI 2013 | Exécuté 2013 | écart LFI/LPFP | écart exécuté/LFI | écart exécuté/LPFP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -345,21 +333,18 @@ Programme 303
 | Sous-total ATA-HU | 104 | 265 | 299,2 | 161 | 34,2 | 195,2 |
 | Total 303 | 433,2 | 604,5 | 619,8** | 171,3 | 15,3 | 186,6 |
 
-* Hors report de charges de 41,6 M€ pour 2014, mais incluant un report de charges de 2012 sur 2013 de 14,66 M€
-
-**  Hors fonds de concours Source : DGEF,  2014 Les rebasages intervenus en 2012 (+ 86,5 M€) puis en 2013 (+ 84,5 M€) sur les lignes budgétaires d’allocation temporaire d’attente et d’hébergement d’urgence n’ont pas suffi à combler l’insuffisance budgétaire. Les dépenses du programme 303 sont liées à l’évolution de la demande d’asile, elle-même difficilement prévisible d’une année sur l’autre, a fortiori à un horizon de trois ans, ce qui rend difficile l’exercice d’une programmation triennale.
+- **Note** : * Hors report de charges de 41,6 M€ pour 2014, mais incluant un report de charges de 2012 sur 2013 de 14,66 M€
+- **Note** : ** Hors fonds de concours Source : DGEF, 2014 Les rebasages intervenus en 2012 (+ 86,5 M€) puis en 2013 (+ 84,5 M€) sur les lignes budgétaires d’allocation temporaire d’attente et d’hébergement d’urgence n’ont pas suffi à combler l’insuffisance budgétaire. Les dépenses du programme 303 sont liées à l’évolution de la demande d’asile, elle-même difficilement prévisible d’une année sur l’autre, a fortiori à un horizon de trois ans, ce qui rend difficile l’exercice d’une programmation triennale.
 <!-- /tableau -->
 
-#### Programme 104
-
 <!-- tableau id=p014-t464 pages=14 -->
-Programme 104
+- **Titre** : Programme 104
 
 | En M€ | LPFP 2013 | LFI 2013 | Exécuté 2013 | écart LFI/LPFP | écart exécuté/LFI | écart exécuté/LPFP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total 104 | 70,8 | 66,2 | 60,5** | -4,6 | -5,7 | -10,3 |
 
-**  Hors fonds de concours Source : DGEF,  2014 Le plafond de dépenses de la LFI 2013 a été abaissé de 4,6 M€ par rapport à la LPFP dans le cadre des mesures d’économies transversales sur le budget de l’Etat. Le programme 104 a respecté ce nouveau plafond, ne sollicitant qu’un dégel de 1 M€ sur la mise en réserve.
+- **Note** : ** Hors fonds de concours Source : DGEF, 2014 Le plafond de dépenses de la LFI 2013 a été abaissé de 4,6 M€ par rapport à la LPFP dans le cadre des mesures d’économies transversales sur le budget de l’Etat. Le programme 104 a respecté ce nouveau plafond, ne sollicitant qu’un dégel de 1 M€ sur la mise en réserve.
 <!-- /tableau -->
 
 #### C - La gestion des crédits en cours d’exercice
@@ -395,7 +380,6 @@ La totalité de la réserve a fait l’objet d’un dégel en fin de gestion3 ta
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 #### 2 - Les éléments importants de la gestion des crédits pour le programme 104
 
@@ -436,22 +420,21 @@ Ainsi, les fonctions de pilotage stratégique (exemples : contrôle interne comp
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 #### B - Les autres dépenses de fonctionnement
 
 #### 1 - L’exécution 2013
 
 <!-- tableau id=p018-t266 pages=18 -->
-Dépenses de fonctionnement (catégorie 31) : évolution depuis 2011
+- **Titre** : Dépenses de fonctionnement (catégorie 31) : évolution depuis 2011
 
 |  | Exécution 2011 › AE | Exécution 2011 › CP | Exécution 2012 › AE | Exécution 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pg 303 | 79,84 | 82,11 | 84,59 | 88,12 | 73,38 | 89,70 | 81,09 | 74,68 |
 | Pg 104 | 2,27 | 2,19 | 1,95 | 2,03 | 1,14 | 1,70 | 6,31 | 1,93 |
-<!-- /tableau -->
 
-Sources : RAP, 2011, 2012 et 2013
+- **Source** : RAP, 2011, 2012 et 2013
+<!-- /tableau -->
 
 Comme le montre le tableau ci-dessus, le programme 303 présente un montant d’exécution stable tant en AE qu’en CP. Pour 2013, les crédits de la sous-direction des visas (SDV) prévus à hauteur de 1,5 M€ ont été exécuté à 0,5 M€ en AE et en CP. Cette différence est due à la difficulté de prévoir une dépense qui est assurée directement par le ministère des affaires étrangères.
 
@@ -465,16 +448,16 @@ Le programme 104 présente la même stabilité à l’exception de l’exécutio
 #### 2 - Le financement des opérateurs
 
 <!-- tableau id=p019-t239 pages=19 -->
-Le tableau qui suit présente les ressources (dont la subvention pour charges de service public) et les dépenses des deux opérateurs principaux :
+- **Titre** : Le tableau qui suit présente les ressources (dont la subvention pour charges de service public) et les dépenses des deux opérateurs principaux :
 
 | En € | OFII › Budget initial 2013 | OFII › Prévision d’exécution 2013 | OFPRA › Budget initial 2013 | OFPRA › Prévision d’exécution 2013 |
 | --- | --- | --- | --- | --- |
 | Subventions dont les subventions pour charge de service public (P104 pour l’OFII ; P303 pour l’OFPRA) | 12 690 000 | 11 022 071 | 37 100 000 | 37 100 000 |
 | Total des recettes de l’opérateur | 174 100 000 | 172 067 071 | 38 184 405 | 38 290 580 |
 | Total des dépenses de l’opérateur | 174 963 875 | 173 691 356 | 38 727 251 | 39 304 952 |
-<!-- /tableau -->
 
-Source : DEPAFI, février 2014 Le tableau ci-après montre que le montant des subventions pour charges de service public (SCSP) à l’OFII diminue fortement de 2011 à 2013. Celui de l’OFPRA augmente à proportion de l’embauche des officiers de protection chargés de l’instruction des demandes d’asile.
+- **Source** : DEPAFI, février 2014 Le tableau ci-après montre que le montant des subventions pour charges de service public (SCSP) à l’OFII diminue fortement de 2011 à 2013. Celui de l’OFPRA augmente à proportion de l’embauche des officiers de protection chargés de l’instruction des demandes d’asile.
+<!-- /tableau -->
 
 <!-- tableau id=p019-t482 pages=19 -->
 |  | Exécution 2011 | Exécution 2012 | LFI 2013 | Exécution 2013 |
@@ -483,9 +466,9 @@ Source : DEPAFI, février 2014 Le tableau ci-après montre que le montant des su
 | SCSP de l’OFPRA | 34,7 | 38,9 | 37,1 | 37,1 |
 | SCSP totales | 48,574 | 49,3 | 48,7 | 44,88 |
 | Taxes affectées de l’OFII | 141,31 | 148,52 | 147,8 | 144,5 |
-<!-- /tableau -->
 
-Source : DGEF, avril 2014
+- **Source** : DGEF, avril 2014
+<!-- /tableau -->
 
 Le montant de la subvention pour charges de service public versée à l’OFII par le programme 104 a été inférieur à celui prévu en PAP (11,6 M€). L’OFII devait bénéficier d’une subvention du ministère des affaires étrangères de 1,95 M€ (subvention pour charges d’intervention) et a finalement perçu 1,250 M€.
 
@@ -493,7 +476,6 @@ Le troisième opérateur, de moindre importance opérationnelle pour la mission,
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 #### 3 - Les taxes affectées
 
@@ -517,10 +499,8 @@ Les dépenses d’intervention de la mission Immigration, asile et intégration 
 
 MISSION IMMIGRATION, ASILE ET INTEGRATION 21
 
-##### Dépenses d'intervention par catégories (en CP)
-
 <!-- tableau id=p021-t161 pages=21 -->
-Dépenses d'intervention par catégories (en CP)
+- **Titre** : Dépenses d'intervention par catégories (en CP)
 
 | Catégorie | Liste | RAP 2011 | RAP 2012 | LFI 2013 | Exécution 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -549,7 +529,6 @@ Sur l’ATA, rappelons que les crédits ouverts (même après LFR ou décret d�
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 Les bénéficiaires de dépenses d’intervention sont principalement des associations, établissements publics, collectivités locales et particuliers. Le nombre de bénéficiaires, hors particuliers, est assez stable depuis 2011 (entre 1 000 et  1 300 pour le  programme 104, entre 250 et 300 pour le programme 303).
 
@@ -567,16 +546,16 @@ La Cour sera attentive aux résultats obtenus en matière de durée d’instruct
 #### D - Les dépenses d’investissement
 
 <!-- tableau id=p023-t223 pages=23 -->
-Dépenses d’investissement, en prévision et en exécution, en 2013
+- **Titre** : Dépenses d’investissement, en prévision et en exécution, en 2013
 
 | en Md€ | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP |
 | --- | --- | --- | --- | --- |
 | P104 | 0,00 | 0,00 | 0,00 | 0,00 |
 | P303 | 8,10 | 14,59 | 2,61 | 4,09 |
 | Total | 8,10 | 14,59 | 2,61 | 4,09 |
-<!-- /tableau -->
 
-Source : DEPAFI février 2014 Seul le programme 303 dispose de crédits en titre 5. Ils permettent de financer les dépenses d'investissement et d'entretien immobilier des centres de rétention administrative (CRA) sur l'action 3 Lutte contre l'immigration irrégulière et les dépenses informatiques. Il s'agit notamment des travaux de sécurisation et de mise aux normes ou de réparation en cas de sinistre. Les crédits d'investissement couvrent également un projet de plus grande ampleur, la construction d'un nouveau CRA à Mayotte pour lequel les dépenses s'étaleront sur plusieurs années. Prévue en AE à 8,1 M€, la consommation s’est élevée à 2,6 M€ en 2013. De même, les CP ont été calibrés à 14,5 M€ et consommées à hauteur de 4,1 M€.
+- **Source** : DEPAFI février 2014 Seul le programme 303 dispose de crédits en titre 5. Ils permettent de financer les dépenses d'investissement et d'entretien immobilier des centres de rétention administrative (CRA) sur l'action 3 Lutte contre l'immigration irrégulière et les dépenses informatiques. Il s'agit notamment des travaux de sécurisation et de mise aux normes ou de réparation en cas de sinistre. Les crédits d'investissement couvrent également un projet de plus grande ampleur, la construction d'un nouveau CRA à Mayotte pour lequel les dépenses s'étaleront sur plusieurs années. Prévue en AE à 8,1 M€, la consommation s’est élevée à 2,6 M€ en 2013. De même, les CP ont été calibrés à 14,5 M€ et consommées à hauteur de 4,1 M€.
+<!-- /tableau -->
 
 La faible consommation des CP est en partie liée aux retards des travaux prévus pour le CRA de Mayotte qui ont déjà fait l’objet d’observations critiques de la part de la Cour.
 
@@ -590,7 +569,6 @@ Ni les missions de l’OFII et de l’OFPRA et ni leur périmètre d’action re
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 Les versements réalisés au profit des opérateurs relevant de la tutelle de la DGEF ne comportent aucune dotation d’intervention. S’agissant donc de subventions pour charges de service public, leur suivi s’appréhende globalement avec le budget des établissements et s’opère donc dans le cadre de la tutelle exercée par la DGEF et la DEPAFI.
 
@@ -635,7 +613,6 @@ Conformément à l’annexe 4 de la circulaire du Premier ministre relative au p
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 2) Les objectifs complémentaires, notamment le délai de traitement des premières demandes en procédure normale, le délai de traitement des demandes de réexamen, l’âge du stock ;
 
@@ -684,7 +661,6 @@ Or ces deux subventions, qui ont eu pour but de financer des dispositifs d’hé
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 #### b) Une incapacité à prévoir le montant nécessaire au remboursement à Pôle emploi des prestations ATA
 
@@ -735,7 +711,6 @@ La maquette « objectifs/indicateurs » de la mission a connu peu de modificatio
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 Les mêmes remarques que dans la NAEB de l’année passée peuvent par conséquent être formulées : les indicateurs mesurent l’activité des services de façon purement quantitative plus que l’efficacité des politiques publiques mises en œuvre.
 
@@ -768,23 +743,23 @@ Ainsi, le besoin de financement complémentaire en 2012 pour ces deux postes s�
 | HU | 90,9 | 135 |
 | ATA | 89,6 | 149,8 |
 | TOTAL | 180,5 | 284,8 |
-<!-- /tableau -->
 
-Source : RAP 2012
+- **Source** : RAP 2012
+<!-- /tableau -->
 
 #### 2 - Le financement de l’HU et de l’ATA en 2013
 
 <!-- tableau id=p031-t438 pages=31 -->
-En conséquence, la LFI pour 2013 a ouvert 84,5 M€ supplémentaires sur ces deux dispositifs d’intervention : 34,1 M€ pour l’hébergement d’urgence et 50,4 M€ pour l’ATA.
+- **Titre** : En conséquence, la LFI pour 2013 a ouvert 84,5 M€ supplémentaires sur ces deux dispositifs d’intervention : 34,1 M€ pour l’hébergement d’urgence et 50,4 M€ pour l’ATA.
 
 | (en M€) | LFI 2011 | LFI 2012 | LFI 2013 |
 | --- | --- | --- | --- |
 | HU | 40 | 90,9 | 125 |
 | ATA | 54 | 89,6 | 140 |
 | TOTAL | 94 | 180,5 | 265 |
-<!-- /tableau -->
 
-Source : DEPAFI, février 2014
+- **Source** : DEPAFI, février 2014
+<!-- /tableau -->
 
 Par ailleurs, le plafond d’emploi de l’OFPRA a été relevé de 10 ETP et la subvention pour charge de service de public de l’opérateur augmentée de 2,8 M€.
 
@@ -794,19 +769,18 @@ Des besoins complémentaires importants sont donc identifiés sur ces deux poste
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 <!-- tableau id=p032-t221 pages=32 -->
-Le tableau ci-après retrace les dépenses constatées en exécution, pour l'HU et l'ATA depuis 2008 (en M€) :
+- **Titre** : Le tableau ci-après retrace les dépenses constatées en exécution, pour l'HU et l'ATA depuis 2008 (en M€) :
 
 | en M€ | 2008 › LFI | 2008 › Exe | 2009 › LFI | 2009 › Exe | 2010 › LFI | 2010 › Exe | 2011 › LFI | 2011 › Exe | 2012 › LFI | 2012 › Exe | 2013 › LFI | 2013 › Exe |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ATA | 28,0 | 47,5 | 30,0 | 68,4 | 53,0 | 105,0 | 54,0 | 157,8 | 89,7 | 149,8 | 140,0 | 149,2 |
 | HU | 35,3 | 53,1 | 30,0 | 72,8 | 30,0 | 112,1 | 40,0 | 134,3 | 90,9 | 135,1 | 125,0 | 150 |
 | TOTAL | 63,3 | 100,6 | 60,0 | 141,2 | 83,0 | 217,1 | 94,0 | 292,1 | 180,6 | 284,9 | 265,0 | 299,2 |
-<!-- /tableau -->
 
-Source : DGEF, février 2014
+- **Source** : DGEF, février 2014
+<!-- /tableau -->
 
 Pour l’exercice 2013, l’exécution de l’ATA s’est établie à 149,2 M€ (+ 41,6 M€ de report de charges sur 2014) et celle de l’HU à 150 M€.
 
@@ -824,9 +798,9 @@ La dépense relative aux CADA s’est exécutée à hauteur de la LFI. Au cours 
 | 2011 | 40,0 | 134,3 | 199,0 | 198,5 | 54,0 | 157,8 |
 | 2012 | 90,9 | 135,3 | 194,0 | 194,4 | 89,7 | 149,8 |
 | 2013 | 125,0 | 149,9 | 198,8 | 197,4 | 140,0 | 149,2 |
-<!-- /tableau -->
 
-Source : DEPAFI, février 2014
+- **Source** : DEPAFI, février 2014
+<!-- /tableau -->
 
 #### 3 - La budgétisation des dépenses d’intervention
 
@@ -847,7 +821,6 @@ De surcroît, le niveau de la dépense peut être aussi affecté, outre l’évo
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 #### 4 - Les prévisions permettant d’évaluer les crédits finançant les dépenses de l’asile
 
@@ -894,7 +867,6 @@ Les relations avec les services déconcentrés sont structurées par des dialogu
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 Au-delà des questions budgétaires, la situation de la demande d’asile locale est abordée, ainsi que, plus généralement, l’ensemble des problématiques liées à l’asile dans la région : modalités d’occupation des CADA, problématique de la sortie des centres et de l’articulation avec les dispositifs de droit commun.
 
@@ -933,7 +905,6 @@ Enfin, dans le cadre de la réforme de l’asile, la gestion de l’ATA devrait 
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Le présent document est destiné à recevoir les remarques des personnes destinataires. Il est provisoire et confidentiel. -->
 
 #### B - Récapitulatif des recommandations formulées au titre de la gestion 2013
 

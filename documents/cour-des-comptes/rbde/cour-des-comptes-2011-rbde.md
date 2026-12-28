@@ -34,7 +34,6 @@ EXERCICE EXERCICE EXERCICE EXERCICE 2011 2011 2011 2011
 (article 58 (article 58 (article 58 (article 58-4° de la loi 4° de la loi 4° de la loi 4° de la loi organique organique organique organique du 1er août 2001 relative aux du 1er août 2001 relative aux du 1er août 2001 relative aux du 1er août 2001 relative aux lois de finances) lois de finances) lois de finances) lois de finances)
 
 <!-- p. 2 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Sommaire
 
@@ -66,7 +65,6 @@ EXERCICE EXERCICE EXERCICE EXERCICE 2011 2011 2011 2011
 
 <!-- p. 3 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- sommaire -->
   - TROISIEME PARTIE LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 — p. 135
@@ -93,7 +91,6 @@ EXERCICE EXERCICE EXERCICE EXERCICE 2011 2011 2011 2011
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- sommaire -->
   - SOMMAIRE 5 Chapitre II Les relations entre le budget de l’Etat et la sécurité sociale . — p. 197
@@ -122,7 +119,6 @@ EXERCICE EXERCICE EXERCICE EXERCICE 2011 2011 2011 2011
 
 <!-- p. 5 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- sommaire -->
 - Les vérifications effectuées par la Cour des comptes — p. 277
@@ -141,7 +137,6 @@ EXERCICE EXERCICE EXERCICE EXERCICE 2011 2011 2011 2011
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Le rapport de la Cour des comptes sur les résultats et la gestion
 
@@ -170,7 +165,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 L’indépendance institutionnelle des juridictions financières et statutaire de leurs membres garantit que les contrôles effectués et les conclusions tirées le sont en toute liberté d’appréciation.
 
 <!-- p. 7 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 8 COUR DES COMPTES
 
@@ -195,7 +189,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 Les rapports de la Cour des comptes sur les résultats et la gestion budgétaire de l’Etat, comme ses autres rapports sur les finances publiques et les actes de certification des comptes de l’Etat, sont accessibles en ligne sur le site Internet de la Cour des comptes et des chambres régionales des comptes : www.ccomptes.fr . Ils sont diffusés par La documentation Française.
 
 <!-- p. 8 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Délibéré
 
@@ -219,7 +212,6 @@ Fait à la Cour, le 23 mai 2012.
 
 <!-- p. 9 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Le projet de rapport soumis à la chambre du conseil avait été préparé par une formation interchambres présidée par M. Babusiaux (jusqu’au 25 mars 2012), puis par M. Briet, présidents de chambre et composée MM. de Mourgues, Mayaud (jusqu’au 9 février 2012), Rémond (à compter du 4 juillet 2011), Monier, Lefas (jusqu’au 17 novembre 2011), Barbé (à compter du 2 mai 2012), Vermeulen, Charpy (depuis le 9 mars 2012), Lefebvre, Mme Trupin, M. Piolé (jusqu’au 9 mars 2012), Mme Briguet (jusqu’au 1er janvier 2012), M. Bourlanges (à compter du 19 septembre 2011), Mmes Bouygard (à compter du 9 mars 2012) et Vergnet et M. Lambert (à compter du 8 juillet 2011), conseillers maîtres. MM. Vallernaud, Feller, avocats généraux, représentaient le procureur général.
 
@@ -228,7 +220,6 @@ Le rapporteur était M. Giannesini, conseiller référendaire, assisté de M. Ma
 Le contre-rapporteur était M. Morin, conseiller maître.
 
 <!-- p. 10 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Le présent rapport sur les résultats et la gestion budgétaire de l’Etat pour l’exercice 2011 est accompagné des analyses par mission et par programme de l’exécution du budget de l’Etat.
 
@@ -237,7 +228,6 @@ Le présent rapport sur les résultats et la gestion budgétaire de l’Etat pou
 ## de la Cour des comptes www.ccomptes.fr
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Introduction
 
@@ -255,7 +245,6 @@ L’articulation de ces textes constitue en effet l’une des caractéristiques 
 
 <!-- p. 12 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Notamment, les lois de finances rectificatives et le décret d’avance intervenus au cours de la gestion ont eu pour objet et pour effet de maintenir, en dépit des aléas de l’exécution,  le budget de l’Etat dans la trajectoire tracée par la loi de programmation.
 
@@ -276,7 +265,6 @@ Corrélativement, l’augmentation du nombre de lois de finances rectificatives 
 La dimension de pilotage prise par les lois de finances rectificatives se matérialise aussi par une traduction plus explicite et plus transparente dans le budget des prévisions et révisions macro-économiques. Plusieurs des lois de finances rectificatives adoptées au
 
 <!-- p. 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 INTRODUCTION                                                                                                     15
 
@@ -286,10 +274,8 @@ Au cours des derniers exercices, ces ajustements ont été opérés plus fréque
 
 ##### Ajustement des prévisions de croissance du PIB dans les lois de
 
-##### finances rectificatives
-
 <!-- tableau id=p013-t306 pages=13 -->
-finances rectificatives
+- **Titre** : finances rectificatives
 
 |  | Prévision de croissance en LFI |  | Prévision de croissance revue | Croissance réalisée |
 | --- | --- | --- | --- | --- |
@@ -310,15 +296,14 @@ finances rectificatives
 | › |  | 3ème LFR | \+1,75 % |  |
 | › |  | 4ème LFR | \+1,75 % |  |
 | 2012 | \+1,00 % | 1ère LFR | \+0,50 % |  |
-<!-- /tableau -->
 
-Source: PLF, LFI et PLFR de 2008 à 2012
+- **Source** : PLF, LFI et PLFR de 2008 à 2012
+<!-- /tableau -->
 
 En 2011, le fait que la prévision de croissance figurant dans les deux derniers projets de loi de finances rectificative ait été relativement prudente explique pour partie que les prévisions de recettes fiscales aient été atteintes. De fait, il apparaît plus conforme à l’objectif d’une réduction du déficit et d’une maîtrise accrue des dépenses de l’Etat que la prévision de croissance retenue dans la loi de finances initiale ne s’écarte pas de la moyenne des prévisions internationales. Un tel principe de prudence budgétaire conduirait le gouvernement à programmer le niveau des dépenses au regard d’une prévision de recettes prudente, les éventuelles « bonnes surprises » contribuant alors directement à l’amélioration du solde.
 
 <!-- p. 14 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ##### - Les mesures fiscales intercalées en cours de gestion
 
@@ -330,10 +315,8 @@ L’exercice 2011 marque une amplification de ce phénomène, puisque les trois 
 
 ##### Mesures fiscales supérieures à 200 M€ introduites par des lois de
 
-##### finances rectificatives
-
 <!-- tableau id=p014-t487 pages=14 -->
-finances rectificatives
+- **Titre** : finances rectificatives
 
 |  | LFR | Dispositifs fiscaux supérieurs à 200 M€ | Incidence budgétaire totale (en M€) › année N | Incidence budgétaire totale (en M€) › année N+1 | Incidence budgétaire totale (en M€) › année N+2 |
 | --- | --- | --- | --- | --- | --- |
@@ -348,7 +331,6 @@ finances rectificatives
 NB. Le détail des dispositifs fiscaux introduits dans la loi de finances rectificative figure en annexe. Le tableau ci-dessus en constitue une synthèse.
 
 <!-- p. 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 INTRODUCTION                                                                                                     17
 
@@ -369,14 +351,12 @@ Ces développements débouchent sur 17 recommandations relatives à la prévisio
 A cet égard, la Cour présente pour la première fois, après sa conclusion générale sur l’exercice 2011, un suivi exhaustif des trente recommandations qu’elles avaient formulées au titre de l’exercice 2010.
 
 <!-- p. 16 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # PREMIERE PARTIE
 
 # Les résultats de l’exercice 2011
 
 <!-- p. 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Les résultats de l’exercice 2011
 
@@ -390,7 +370,6 @@ Le troisième résultat à prendre en compte est le résultat en trésorerie (ch
 
 <!-- p. 18 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ##### Trois approches des résultats de l’exercice
 
@@ -405,7 +384,6 @@ Le résultat en comptabilité générale est exprimé en droits constatés. Les 
 Le résultat du tableau de financement présente le montant total des besoins de financement de l’Etat en trésorerie sur l’exercice et la manière dont ceux-ci ont été financés.
 
 <!-- p. 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre I
 
@@ -425,7 +403,6 @@ La décrue du déficit en 2011 ne doit pas toutefois être analysée à périmè
 
 <!-- p. 20 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Si l’on neutralise l’effet sur les déficits 2009 et 2010 des éléments budgétaires exceptionnels (plan de relance, réforme de la taxe professionnelle, investissements d’avenir), le déficit 2011 est en repli de respectivement 15,30 et 14,09 Md€.
 
@@ -438,7 +415,6 @@ Source: Cour des comptes
 ils font l’objet d’une obligation de dépôt sur le compte du Trésor, ils n’ont pas donné lieu à un décaissement réel immédiat. L’impact sur la dette de l’Etat sera donc différé et se matérialisera au fur et à mesure que seront rémunérés les fonds non consommables (15,03 Md€ au taux de 3,15 %) et que seront attribués les subventions, participations, prêts et avances qui en constituent la part consommable (19,56 Md€).
 
 <!-- p. 21 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                25
 
@@ -454,14 +430,11 @@ Source: Cour des comptes
 
 <!-- p. 22 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Sur la période 2007-2011, les éléments de l’article d’équilibre se présentent ainsi :
 
-##### Décomposition du solde du budget de l’Etat 2007-2011 (en Md€)
-
 <!-- tableau id=p022-t227 pages=22 -->
-Décomposition du solde du budget de l’Etat 2007-2011 (en Md€)
+- **Titre** : Décomposition du solde du budget de l’Etat 2007-2011 (en Md€)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -476,9 +449,9 @@ Décomposition du solde du budget de l’Etat 2007-2011 (en Md€)
 | Solde hors comptes spéciaux | -38,19 | -56,99 | -129,90 | -150,80 | -90,09 |
 | Solde des comptes spéciaux | -0,21 | 0,72 | -8,12 | 2,00 | -0,63 |
 | Solde | -38,40 | -56,27 | -138,02 | -148,80 | -90,72 |
-<!-- /tableau -->
 
-Source: Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 A grands traits, ces chiffres montrent que le profil budgétaire de l’exercice 2011 tend à ressembler davantage à celui des exercices antérieurs à la crise (2007 et 2008) qu’aux derniers exercices (2009 et 2010). Les recettes nettes demeurent toutefois encore inférieures, par rapport à leurs niveaux de 2007 et 2008, de respectivement 31 Md€ et 20 Md€.
 
@@ -487,14 +460,11 @@ Cette difficulté à retrouver le niveau d’exécution atteint en 2008 avait é
 En effet, les prévisions de déficit formées par le gouvernement dans le rapport annexé à la loi de programmation des finances publiques du 30 décembre 2010, puis dans le programme de stabilité 2011-2014 communiqué à la Commission européenne en avril 2011, ont été respectées, les niveaux du déficit et du PIB ayant été tous deux légèrement inférieurs aux prévisions :
 
 <!-- p. 23 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                27
 
-##### Le niveau de déficit en regard des engagements pluriannuels
-
 <!-- tableau id=p023-t191 pages=23 -->
-Le niveau de déficit en regard des engagements pluriannuels
+- **Titre** : Le niveau de déficit en regard des engagements pluriannuels
 
 |  | Prévision de PIB (Md€) (a) | Déficit prévu en LFI (Md€) (b) | Déficit "brut" comptabilité budgétaire (a) / (b) |
 | --- | --- | --- | --- |
@@ -520,10 +490,9 @@ La décomposition suivante de l’article d’équilibre des exercices 2010 et 2
 
 <!-- p. 24 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p024-t191 pages=24 -->
-La formation du solde budgétaire de 2010 à 2011 (en Md€)
+- **Titre** : La formation du solde budgétaire de 2010 à 2011 (en Md€)
 
 | Recettes fiscales brutes Dont nouvelles taxes en compensation de la réforme TP Recettes non fiscales Prélèvements sur recettes dont dotation relais (réforme TP) Fonds de concours Recettes brutes disponibles (hors prélèvements) Remboursements et dégrèvements Recettes nettes | 2010 › 343,48 16,50 18,16 - 102,94 - 32,40 3,14 261,84 - 89,88 171,96 | 2010 hors événements exceptionnels › 326,98 18,16 -70,54 3,14 277,74 -89,88 187,86 | 2011 › 339,41 22,01 16,38 - 74,07 3,83 285,55 - 84,39 201,16 |
 | --- | --- | --- | --- |
@@ -538,16 +507,15 @@ La formation du solde budgétaire de 2010 à 2011 (en Md€)
 | comptes spéciaux |  | - 9,25 | - 0,63 |
 | Dont solde du compte d'avance aux collectivités territoriales | 10,25 |  |  |
 | Solde général | - 148,80 | - 104,81 | - 90,72 |
-<!-- /tableau -->
 
-Source: Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Selon cette décomposition, le solde 2011 par rapport à un solde 2010 pro forma se serait amélioré de 14,09 Md€ au total, à raison de 5,47 Md€ sur le budget général et de 8,62 Md€ sur les comptes spéciaux.
 
 Compte tenu des incertitudes évoquées ci-dessus au sujet des comptes spéciaux et en particulier du compte de concours financier Avances aux collectivités territoriales, c’est l’amélioration du solde du budget général qu’il convient de considérer à titre principal. Celle-ci est le fait de recettes nettes en hausse significative de 13,30 Md€ (cf. deuxième partie, chapitre I), qui ont permis de faire face à l’augmentation des dépenses nettes de 7,83 Md€, dont l’essentiel s’explique par l’augmentation des charges de la dette (5,72 Md€).
 
 <!-- p. 25 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                29
 
@@ -569,7 +537,6 @@ En effet, la Cour a procédé, en 2011 et au début de l’année 2012, à un ex
 
 <!-- p. 26 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Il en ressort que les hypothèses avancées en 2011 par l’administration fiscale pour expliquer le solde 2010 ne sont pas confirmées par les données figurant dans les applications des services fiscaux. Celles-ci font apparaître un taux d’auto-imputation de 64 % qui, pour être effectivement supérieur aux estimations initiales, n’atteint pas les 80 % avancés par les services du ministère chargé du budget.
 
@@ -588,16 +555,13 @@ Avec 90,72 Md€, le déficit général de l’Etat est inférieur de 0,91 Md€
 En volume, le facteur le plus important de l’écart entre la dernière prévision et l’exécution – qui est aussi celui qui explique le retour du solde exécuté à un niveau meilleur que celui de la loi de finances initiale – est le solde des comptes spéciaux, puisque celui-ci est passé d’un déficit prévisionnel de -3,42 Md€ dans la loi de finances initiale et rectificative (le solde des comptes spéciaux n’ayant quasiment pas été modifié par les quatre lois de finances rectificatives) à seulement -0,63 Md€ à la clôture de la gestion, soit un effet positif sur le solde général de 2,79 Md€.
 
 <!-- p. 27 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                31
 
 ##### Formation du solde budgétaire de la loi de finances initiale à
 
-##### l’exécution (en M€)
-
 <!-- tableau id=p027-t204 pages=27 -->
-l’exécution (en M€)
+- **Titre** : l’exécution (en M€)
 
 |  | LFI | Dernière LFR | Exécution | Ecart Exécution-LFI | Ecart Exécution-LFR4 |
 | --- | --- | --- | --- | --- | --- |
@@ -623,22 +587,19 @@ l’exécution (en M€)
 | Soldes comptes d'opérations monétaires | 57 | 57 | 59 | 2 | 2 |
 | Solde comptes spéciaux | - 3 425 | - 3 425 | - 626 | 2 799 | 2 799 |
 | Solde général | - 91 628 | - 95 330 | - 90 719 | 920 | 4 623 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de la LFI, des LFR et de la situation budgétaire et financière de l’Etat (SBFE) au 29 février 2012.
+- **Source** : Cour des comptes à partir de la LFI, des LFR et de la situation budgétaire et financière de l’Etat (SBFE) au 29 février 2012.
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Par rapport aux prévisions de la loi de finances initiale, les 0,91 Md€ d’amélioration du déficit résultent de deux effets distincts, l’un relatif au solde des comptes spéciaux, l’autre à la bonne tenue des recettes, auxquels s’ajoutent, pour des montants moins élevés, différents effets de sens contraire sur les grands postes du budget général.
 
 ##### Décomposition de l’écart entre le solde prévu en loi de finances
 
-##### initiale et le solde exécuté (en Md€)
-
 <!-- tableau id=p028-t293 pages=28 -->
-initiale et le solde exécuté (en Md€)
+- **Titre** : initiale et le solde exécuté (en Md€)
 
 |  |  |
 | --- | --- |
@@ -654,16 +615,15 @@ initiale et le solde exécuté (en Md€)
 | dont comptes de commerce | \+ 0,249 |
 | dont comptes d'opérations monétaires | \+ 0,002 |
 | Solde exécuté | - 90,72 |
-<!-- /tableau -->
 
-Source: Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Sur le budget général, l’effet positif de recettes brutes plus dynamiques a été annulé par des remboursements et dégrèvements plus importants, si bien que les recettes nettes disponibles pour couvrir les dépenses du budget général ont été finalement très proches de la prévision initiale (avec un écart négatif de -244 M€ seulement).
 
 Cette vision macrobudgétaire ne rend cependant pas totalement compte d’ajustements plus fins apportés en cours de gestion, et notamment du fait que les mesures fiscales introduites en cours d’exercice par les lois de finances rectificatives ont généré 1,3 Md€ de recettes dès 2011. C’est la première fois depuis le début des années 2000 que les ajustements fiscaux apportés en cours d’année contribuent à l’amélioration ou à une moindre détérioration du solde de l’exercice en cours (cf. deuxième partie, chapitre I), et participent ainsi au pilotage de l’exécution.
 
 <!-- p. 29 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                33
 
@@ -671,10 +631,8 @@ En sens inverse, bien que les dépenses aient été globalement maîtrisées en 
 
 L’écart sur les comptes spéciaux représente également 60 % de l’écart positif entre le solde d’exécution et la prévision de la dernière loi de finances rectificative.
 
-##### Décomposition de l’écart entre le dernier solde prévu dans la dernière loi de finances rectificative et le solde exécuté (en Md€)
-
 <!-- tableau id=p029-t354 pages=29 -->
-Décomposition de l’écart entre le dernier solde prévu dans la dernière loi de finances rectificative et le solde exécuté (en Md€)
+- **Titre** : Décomposition de l’écart entre le dernier solde prévu dans la dernière loi de finances rectificative et le solde exécuté (en Md€)
 
 |  |  |
 | --- | --- |
@@ -689,15 +647,14 @@ Décomposition de l’écart entre le dernier solde prévu dans la dernière loi
 | dont comptes de commerce | -0,094 |
 | dont comptes d'opérations monétaires | 0,002 |
 | Solde exécuté | -90,72 |
-<!-- /tableau -->
 
-Source: Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Que ce soit par rapport à la loi de finances initiale ou par rapport à la dernière loi de finances rectificative, ce sont donc les mêmes éléments qui expliquent les écarts constatés dans la formation du solde : le solde des comptes d’affectation spéciale ; le solde des comptes de concours financier ; et le montant des remboursements et dégrèvements, dont l’effet sur le solde est inversé selon que l’on rapporte l’exécution à la loi de finances initiale ou à la dernière loi de finances rectificative, celle-ci ayant surestimé leur coût.
 
 <!-- p. 30 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 #### 2 - Des remboursements et dégrèvements marqués par des inconnues et des risques de reports de charges sur 2012
 
@@ -718,7 +675,6 @@ Les moindres remboursements et dégrèvements par rapport à la dernière loi de
 [^5]: 5 Le premier projet de loi de finances rectificatives pour 2012 en date du 8 février évoquait, pour expliquer une partie du moindre déficit constaté en 2011, « le surcroît de recettes fiscales de l’État en 2011 ». Les recettes fiscales et non fiscales ont été légèrement inférieures aux prévisions formées par la dernière loi de finances rectificatives (-140,01 M€), et les prélèvements sur recettes ayant été eux aussi inférieurs à ce qui avait été anticipé (de 63,79 M€), les recettes totales nettes des prélèvements n’accusent qu’un écart négatif modeste avec les prévisions initiales (76,22 M€). Ce sont en réalité les remboursements et dégrèvements d’impôts, comptabilisés en dépenses du budget général qui ont été inférieurs de 1,538 Md€ aux évaluations, à raison de 1,31 Md€ au titre des impôts d’Etat et 0,227 Md€ au titre des impôts locaux.
 
 <!-- p. 31 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                35
 
@@ -738,7 +694,6 @@ Sur ce montant, seuls 150 M€ correspondant à l’écrêtement sur la CFE ont 
 
 <!-- p. 32 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Dans la première hypothèse, il y aurait nécessairement un report de charge sur l’exercice 2012, dont l’ordre de grandeur serait de 560 M€ (par différence entre la budgétisation en loi de finances initiale 2011 et l’exécution du seul écrêtement sur la CFE). Dans la seconde, il n’y aurait eu qu’un problème d’imputation de l’écrêtement sur la CVAE en 2011, sans impact sur le solde en 2012.
 
@@ -748,10 +703,8 @@ Faute de certitudes à cet égard, les services du ministère chargé du budget 
 
 Le solde des comptes d’affectation spéciale (CAS) est, en volume, l’élément le plus important dans la décomposition des écarts entre loi de finances initiale, dernière loi de finances rectificative et exécution avec un effet positif de +1,74 Md€.
 
-##### Solde des comptes d’affectation spéciale (en M€)
-
 <!-- tableau id=p032-t445 pages=32 -->
-Solde des comptes d’affectation spéciale (en M€)
+- **Titre** : Solde des comptes d’affectation spéciale (en M€)
 
 |  | Solde prévu en LFI | Solde en exécution |
 | --- | --- | --- |
@@ -770,12 +723,11 @@ Solde des comptes d’affectation spéciale (en M€)
 | Financement national du développement et de la modernisation de l'apprentissage | 0 |  |
 | + |  | 160,23 |
 | Total | - 200 | 1 537,88 |
+
+- **Source** : Cour des comptes à partir des données d’exécution
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
-
 <!-- p. 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                37
 
@@ -793,7 +745,6 @@ Le CAS Gestion et valorisation des ressources tirées de l'utilisation du spectr
 
 <!-- p. 34 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Au moment où était déposé le dernier projet de loi de finances rectificative de l’année (16 novembre 2011), le profil de l’exécution de ce compte était lui aussi connu, si bien que le maintien d’une prévision à l’équilibre ne correspondait pas à la totalité de l’information dont disposait le gouvernement à cette date.
 
@@ -801,10 +752,8 @@ Au moment où était déposé le dernier projet de loi de finances rectificative
 
 Les comptes de concours financiers (communément appelés comptes d’avance) affichent un solde d’exécution de - 2,44 Md€, apportant ainsi une contribution positive à hauteur de 0,81 et 1,15 Md€ à l’écart entre le solde d’exécution, et, respectivement, le solde prévu dans la loi de finances initiale (- 3,25 Md€) et en dernière loi de finances rectificative (- 3,59 Md€).
 
-##### Solde des comptes de concours financier (en M€)
-
 <!-- tableau id=p034-t512 pages=34 -->
-Solde des comptes de concours financier (en M€)
+- **Titre** : Solde des comptes de concours financier (en M€)
 
 |  | Solde prévu en LFI | Solde en exécution |
 | --- | --- | --- |
@@ -816,12 +765,11 @@ Solde des comptes de concours financier (en M€)
 | Prêts à des Etats étrangers | - 6 236,95 | - 6 790,04 |
 | Prêts et avances à des particuliers ou à des organismes privés | 1 986,00 | 3 940,56 |
 | Total | - 3 250,32 | - 2 439,78 |
+
+- **Source** : Cour des comptes à partir des données d’exécution
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
-
 <!-- p. 35 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                39
 
@@ -837,7 +785,6 @@ La plupart des ajustements aux agrégats de l’article d’équilibre rendus n�
 
 <!-- p. 36 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Ce qui constitue la singularité de l’exercice 2011 en matière d’écart à la prévision, à savoir les 4,62 Md€ de différence entre l’ultime prévision formée mi-novembre 2011 et l’exécution, appelle en revanche une appréciation plus critique. Les principaux postes qui expliquent cet écart peuvent être rangés en quatre catégories :
 
@@ -852,16 +799,13 @@ Ce qui constitue la singularité de l’exercice 2011 en matière d’écart à 
 Selon cette décomposition, sur les 4,62 Md€ d’écart, 2,34 Md€, soit la moitié, correspondent à des dépenses non effectuées en 2011 mais qui seront enregistrées sur 2012 et les exercices suivants.
 
 <!-- p. 37 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                41
 
 ##### Effets sur 2012 des écarts constatés entre l’exécution 2011 et la
 
-##### dernière loi de finances rectificative (en Md€)
-
 <!-- tableau id=p037-t203 pages=37 -->
-dernière loi de finances rectificative (en Md€)
+- **Titre** : dernière loi de finances rectificative (en Md€)
 
 |  | Ecart entre exécution et dernière LFR | Effet budgétaire sans impact réel | Acquis 2011 sans effet en base en 2012 | Effet durable | Report de dépense sur 2012 ou les exercices suivants |
 | --- | --- | --- | --- | --- | --- |
@@ -876,9 +820,9 @@ dernière loi de finances rectificative (en Md€)
 | CCF Prêts à des Etats étrangers | 0,969 |  | 0,508 |  | 0,461 |
 | Autres comptes spéciaux | -0,072 |  | -0,072 |  |  |
 | Total | 4,620 | 0,617 | 0,645 | 1,007 | 2,342 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### D - Les opérations effectuées après le 31 décembre 2011
 
@@ -886,7 +830,6 @@ La circulaire du 6 octobre 2011 relative aux dates limites de fin de gestion app
 
 <!-- p. 38 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 budgétaire ne pourrait plus être réalisée, ni en recettes, ni en dépenses, au-delà du 31 décembre 2011.
 
@@ -905,7 +848,6 @@ Ce montant est cependant habituel, puisqu’il comprend 6,54 Md€ de recettes s
 La seconde opération qui explique le volume des recettes enregistrées en janvier 2012 sur les comptes spéciaux tient aux avances à l’audiovisuel public, à hauteur de 492,59 M€. Là encore, il s’agit d’un mécanisme reconduit d’année en année, qui procède du choix de solder le
 
 <!-- p. 39 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                43
 
@@ -925,12 +867,10 @@ Les écarts constatés dans la formation du solde s’expliquent principalement 
 
 <!-- p. 40 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Cette évolution positive du résultat budgétaire doit être toutefois nuancée par le constat que les éléments d’amélioration ne correspondent pas tous à des éléments pérennes. Ainsi, sur les 4,62 Md€ d’écart positif avec la dernière loi de finances rectificative, 2,34 Md€ tiennent à des dépenses non effectuées en 2011 mais qui seront enregistrées en 2012 ou sur les exercices suivants.
 
 <!-- p. 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre II
 
@@ -946,7 +886,6 @@ Conformément à l’article 30 de la LOLF, le compte général de l’ensemble 
 
 <!-- p. 42 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Si la comptabilité des recettes et des dépenses budgétaires est déjà étroitement articulée avec la comptabilité générale, il n’en est pas de même pour la comptabilité des engagements, principalement en raison des limites de l’ancien système d’information financière et comptable de l’Etat, dit « palier LOLF ». La bascule des programmes budgétaires dans Chorus a permis en partie à la comptabilité des engagements de contribuer à la fiabilité des données de la comptabilité générale de l’Etat en apportant des éléments de probation et de confrontation avec les écritures et les opérations d’inventaire qui y sont enregistrées.
 
@@ -961,14 +900,11 @@ Le résultat patrimonial (ou solde des opérations de l’exercice) correspond �
 -les charges, nettes des produits hors impôt (c’est-à-dire par exemple les produits « commerciaux », les produits financiers ou les reprises de provisions), d’une part ; - et les produits régaliens (impôts, produits des jeux, amendes et autres pénalités issues d’infractions à une obligation légale ou réglementaire), nets des obligations fiscales et décisions qui remettent en cause le bien-fondé de la créance fiscale initialement comptabilisée, d’autre part.
 
 <!-- p. 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                47
 
-##### Le résultat patrimonial de l’Etat (en Md€)
-
 <!-- tableau id=p043-t191 pages=43 -->
-Le résultat patrimonial de l’Etat (en Md€)
+- **Titre** : Le résultat patrimonial de l’Etat (en Md€)
 
 | Au 31 décembre | 2009 retraité | 2010 retraité | 2011 | Variation | Variation |
 | --- | --- | --- | --- | --- | --- |
@@ -981,9 +917,9 @@ Le résultat patrimonial de l’Etat (en Md€)
 | Ressources propres (TVA et PNB) de l’Union européenne | - 18,3 | - 17,6 | - 18,2 | - 0,6 | - 3,6 % |
 | Produits régaliens nets | 241,2 | 253,9 | 267,4 | 13,5 | \+ 5,3 % |
 | Solde des opérations de l’exercice | - 100,7 | - 110,0 | - 86,5 | 23,5 | - 21,3 % |
-<!-- /tableau -->
 
-Source : compte général de l’Etat de 2011
+- **Source** : compte général de l’Etat de 2011
+<!-- /tableau -->
 
 Ce résultat s’améliore en 2011 après cinq années consécutives de détérioration, pour atteindre -86,5 Md€ en 2011, soit une amélioration de 23,5 Md€ par rapport à 2010 et de 14,2 Md€ par rapport à 20097. Cette évolution résulte de la diminution des charges nettes de -9,9 Md€ et d’une hausse des produits régaliens nets de +13,5 Md€.
 
@@ -999,7 +935,6 @@ Les charges de fonctionnement nettes augmentent de 3,7 Md€. Cette hausse provi
 
 <!-- p. 44 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les charges d’intervention nettes sont en baisse de 26,9 Md€ (soit - 16,1 %). Cette évolution est due à une baisse des charges d’intervention « brutes » (c’est-à-dire avant imputation des produits d’intervention) de 35,9 Md€ et une diminution des produits d’intervention de 9 Md€. Ce phénomène est lié à la réforme de la taxe professionnelle qui avait donné lieu à une compensation pour les collectivités territoriales par voie d’un prélèvement sur les recettes de l’Etat en 2010 (32,2 Md€) comptabilisé en charges et non reconduit en 2011. La baisse des dégrèvements afférents à cette réforme s’élève à 2,7 Md€ et explique également une partie de la baisse des charges d’intervention. La diminution des produits d’intervention est due pour sa part à la baisse des reprises sur provisions pour dépréciation des créances collectées pour le compte de tiers (4,9 Md€ en 2011 contre 12,4 Md€ en 2010, soit une baisse de 7,5 Md€) là aussi du fait de la réforme de la taxe professionnelle. Il y est revenu ci-dessous.
 
@@ -1014,7 +949,6 @@ Cette variation conjugue les effets de l’augmentation de l’impôt sur les so
 Les prélèvements au profit de l’Union européenne, au titre de la TVA et de la ressource fondée sur le revenu national brut, en hausse de 0,6 Md€ sur 2011, ne sont pas considérés comme des charges mais
 
 <!-- p. 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                49
 
@@ -1032,7 +966,6 @@ Le dispositif définitif inclut également l’attribution de ressources complé
 
 <!-- p. 46 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Enfin, le mécanisme transitoire de compensation-relais appliqué en 2010 est définitivement arrêté à compter du 1er janvier 2011, entraînant une diminution des charges de l’Etat de -32,2 Md€. Le coût des nouveaux systèmes de garantie des ressources mis en place sur l’exercice, tels que la dotation de compensation de la réforme de la taxe professionnelle (DCRTP), est évalué à 3,4 Md€, soit une économie globale de -28,8 Md€ pour l’Etat au titre des mécanismes de compensation par rapport à 2010.
 
@@ -1043,7 +976,7 @@ Enfin, le mécanisme transitoire de compensation-relais appliqué en 2010 est d�
 Dans le cadre de sa mission de certification des comptes de l’Etat, la Cour a audité en 2011, comme chaque année, le passage du solde budgétaire au résultat patrimonial et n’a constaté aucune anomalie.
 
 <!-- tableau id=p046-t377 pages=46 -->
-Solde budgétaire et résultat en comptabilité générale depuis 2006
+- **Titre** : Solde budgétaire et résultat en comptabilité générale depuis 2006
 
 | En Md€ | Solde budgétaire (hors FMI) | Résultat budgétaire (en exercice y compris FMI) | Résultat patrimonial |
 | --- | --- | --- | --- |
@@ -1053,16 +986,15 @@ Solde budgétaire et résultat en comptabilité générale depuis 2006
 | 2009 | - 138,03 | - 137,5 | - 100,7 |
 | 2010 | - 148,80 | - 148,7 | - 110,0 |
 | 2011 | - 90,72 | - 89,3 | - 86,5 |
-<!-- /tableau -->
 
-Sources : compte général de l’Etat publié et situation budgétaire et financière de l’Etat de 2006 à 2011.
+- **Source** : compte général de l’Etat publié et situation budgétaire et financière de l’Etat de 2006 à 2011.
+<!-- /tableau -->
 
 Le solde d’exécution des lois de finances et le solde des opérations de l’exercice en comptabilité générale correspondent à des concepts comptables différents. En effet, le fait générateur des charges et des produits intervient lors de la constatation des droits et des obligations de l’Etat en comptabilité générale, alors que celui des dépenses et des recettes budgétaires se rapporte aux mouvements de caisse, sauf exception8. Par ailleurs, certaines opérations du compte général de l’Etat n’ont pas d’impact sur le solde budgétaire (amortissements, provisions, dépréciations), parce qu’elles ne correspondent pas à des flux réels d’encaissements ou de décaissements.
 
 [^8]: 8 Notamment, les loyers budgétaires et les charges d’indexation des titres négociables à moyen et long terme.
 
 <!-- p. 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                51
 
@@ -1071,7 +1003,7 @@ Les principaux écarts sont présentés dans le tableau suivant :
 Passage du solde d’exécution des lois de finances au solde des opérations
 
 <!-- tableau id=p047-t226 pages=47 -->
-de l’exercice (en Md€)
+- **Titre** : de l’exercice (en Md€)
 
 |  | 2010 | 2011 |
 | --- | --- | --- |
@@ -1100,13 +1032,12 @@ de l’exercice (en Md€)
 | Prélèvement de l’Etat sur le compte COFACE comptabilisé en produit | - 0,9 | - 0,7 |
 | Autres éléments non ventilés | - 2,2 | - 4,1 |
 | Solde des opérations de l’exercice (résultat patrimonial) | - 112,0 | - 86,5 |
-<!-- /tableau -->
 
-Sources : Cour des comptes et CGE pour 2011 (a) variation de stocks, production stockée, dotations et reprises aux amortissements et aux provisions, charges à payer, charges constatées d’avance, produits à recevoir et produits constatés d’avance.
+- **Source** : Cour des comptes et CGE pour 2011 (a) variation de stocks, production stockée, dotations et reprises aux amortissements et aux provisions, charges à payer, charges constatées d’avance, produits à recevoir et produits constatés d’avance.
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## II - Les enseignements tirés de l’examen du bilan
 
@@ -1115,7 +1046,7 @@ Sources : Cour des comptes et CGE pour 2011 (a) variation de stocks, production 
 La comparaison des deux comptabilités implique d’examiner l’évolution du bilan puisque la situation financière de l’Etat se mesure en définitive à l’aune de l’évolution de son patrimoine. Le bilan ou tableau de la situation nette comprend des actifs qui sont des éléments de patrimoine ayant une valeur économique positive pour l’Etat et des passifs qui sont constitués des obligations à l’égard de tiers qui existent à la date de clôture et dont il est probable ou certain qu’elles entraîneront une sortie de ressources sans contrepartie attendue de leur part après la date de clôture.
 
 <!-- tableau id=p048-t362 pages=48 -->
-Le bilan synthétique comparatif (en Md€)
+- **Titre** : Le bilan synthétique comparatif (en Md€)
 
 | Au 31 décembre | 2009 retraité | 2010 retraité | 2011 | Variation 2011-2010 retraité | Variation 2011-2010 retraité |
 | --- | --- | --- | --- | --- | --- |
@@ -1132,12 +1063,11 @@ Le bilan synthétique comparatif (en Md€)
 | Compte de régularisation | 18,0 | 41,3 | 42,1 | \+0,7 | \+ 1,7 % |
 | Total Passif | 1 530,2 | 1 665,1 | 1 762,5 | \+ 97,4 | \+ 5,8 % |
 | Situation nette | -680,4 | - 764,3 | - 834,5 | - 70,2 |  |
+
+- **Source** : compte général de l’Etat pour 2011. Les comptes 2011 sont présentés avec deux exercices de comparaison retraités (2009 et 2010).
 <!-- /tableau -->
 
-Source : compte général de l’Etat pour 2011. Les comptes 2011 sont présentés avec deux exercices de comparaison retraités (2009 et 2010).
-
 <!-- p. 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                53
 
@@ -1169,7 +1099,6 @@ Les dettes non financières (152,6 Md€ au 31 décembre 2011) diminuent de 2,5 
 
 <!-- p. 50 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 La trésorerie passive augmente de 13,3 Md€ essentiellement en raison des comptes de dépôts des fonds au Trésor pour 12,1 Md€.
 
@@ -1190,7 +1119,6 @@ Certains engagements ne sont pas chiffrés. Parmi ceux qui le sont, les plus sig
 [^10]: 10 Selon le référentiel comptable applicable à l’Etat, « les passifs éventuels consistent : soit en une obligation potentielle de l'Etat à l'égard de tiers résultant d'événements dont l'existence ne sera confirmée que par la survenance, ou non, d'un ou plusieurs événements futurs incertains qui ne sont pas totalement sous le contrôle de l'Etat ; soit une obligation de l'Etat à l'égard de tiers dont il n'est pas probable ou certain qu'elle provoquera une sortie de ressources nécessaire à l’extinction de l’obligation. »
 
 <!-- p. 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                55
 
@@ -1207,7 +1135,6 @@ Le compte général de l’Etat arrête le résultat de l’exercice et permet d
 Enfin, l’analyse des passifs permet d’identifier les dépenses budgétaires futures, tant en matière d’intérêts de la dette financière que de dispositifs d’interventions qui font l’objet de provisions pour charges ou d’une présentation en hors bilan.
 
 <!-- p. 52 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre III
 
@@ -1223,7 +1150,6 @@ Le solde des opérations de trésorerie, négatif depuis l’exercice 2009, cont
 
 <!-- p. 53 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 qui permet de diminuer, toutes choses égales par ailleurs, l’appel au marché ainsi que le montant de la dette brute et, par conséquent, des intérêts payés, s’est accompagnée d’une augmentation des charges de trésorerie, une partie des dépôts étant rémunérée.
 
@@ -1233,10 +1159,8 @@ En application des articles 34 et 37 de la loi organique du 1er août 2001, le t
 
 Le tableau de financement fixe en outre le plafond de la variation nette, appréciée en fin d’année, de la dette négociable de l’Etat d’une durée supérieure à un an. Cette variation correspond aux émissions à moyen et long terme nettes des rachats diminuées de l’amortissement des dettes de l’Etat à moyen et long terme.
 
-##### Tableau de financement en exécution pour 2011 (en Md€)
-
 <!-- tableau id=p053-t467 pages=53 -->
-Tableau de financement en exécution pour 2011 (en Md€)
+- **Titre** : Tableau de financement en exécution pour 2011 (en Md€)
 
 | Besoin de financement (Md€) | Exécution 2010 | LFI 2011 | LFR du 29 juillet 2011 | LFR du 19 septembre 2011 | LFR du 2 novembre 2011 | LFR du 28 décembre 2011 | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1253,10 +1177,9 @@ Tableau de financement en exécution pour 2011 (en Md€)
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p054-t184 pages=54 -->
-LES RESULTATS DE L’EXERCICE 2011                                                                59
+- **Titre** : LES RESULTATS DE L’EXERCICE 2011                                                                59
 
 | Ressources de financement (Md€) | Exécution 2010 | LFI 2011 | LFR du 29 juillet 2011 | LFR du 19 septembre 2011 | LFR du 2 novembre 2011 | LFR du 29 déc. 2011 | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1268,9 +1191,9 @@ LES RESULTATS DE L’EXERCICE 2011                                              
 | Variation du compte unique du Trésor | 22,1 | 1,2 | 1,2 | 1,2 | 1,2 | 1,2 | - 3,9 |
 | Autres ressources de trésorerie | 10,6 | 3 | 3 | 4,5 | 5,6 | 5,6 | 6,1 |
 | Total | 236,9 | 189 | 189,7 | 190,9 | 190,9 | 190,7 | 188,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données d’exécution
+- **Source** : Cour des comptes, à partir des données d’exécution
+<!-- /tableau -->
 
 Dans son rapport sur les résultats et la gestion budgétaire de 2010, la Cour avait recommandé que le tableau de financement en exécution soit établi de manière à fournir une lecture directe du solde budgétaire en gestion. En effet, la ligne « Impact en trésorerie du solde de la gestion » est calculée comme un solde venant équilibrer ressources et charges de trésorerie au sein du tableau de financement12. Cette information n’émane pas du système budgétaire et comptable. Elle intègre en outre des éléments étrangers au solde budgétaire en gestion ou en caisse, comme par exemple le remboursement de la dette non négociable qui n’est pas isolé au sein du besoin de financement. Une ou plusieurs lignes retraçant les différents écarts entre le solde budgétaire et son impact en trésorerie renforcerait la lisibilité du tableau de financement, en faciliterait l’interprétation et attesterait la cohérence de la comptabilisation.
 
@@ -1280,7 +1203,6 @@ La Cour avait également souhaité que la charge d’indexation des obligations 
 
 <!-- p. 55 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 le besoin de financement de l’Etat ni le volume des ressources à mobiliser pour le couvrir. Seule l’indexation des emprunts arrivant à échéance dans l’année fait l’objet d’un versement aux détenteurs de titres, simultanément au remboursement du principal et à l’indexation au titre des années antérieures. La partie de cette charge qui est comptabilisée dans les lignes relatives aux amortissements de dette à moyen ou long terme apparaît ainsi deux fois dans le besoin de financement de l’année (0,3 Md€ en 2011).
 
@@ -1299,7 +1221,6 @@ Après avoir atteint un niveau exceptionnellement élevé au cours des deux ann�
 L’évolution du besoin de financement en 2011 tient à la forte diminution de « l’impact en trésorerie du déficit budgétaire » qui s’est établi à 93,1 Md€ après 149,6 Md€ en 2010. Cette diminution revêt un caractère largement optique dans la mesure où elle intègre le contrecoup mécanique du programme d’investissements d’avenir lancé en 2010, dont la majeure partie des 34,64 Md€ de crédits ouverts en 2010 à ce titre n’avait pas été décaissée, mais déposée par les opérateurs sur des comptes dédiés ouverts dans les livres du Trésor, constituant ainsi pour l’Etat une ressource de financement. En ne retenant dans l’impact en trésorerie du déficit que la partie réellement décaissée des fonds (soit 675 M€ en
 
 <!-- p. 56 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                61
 
@@ -1325,7 +1246,6 @@ Le programme de financement à moyen et long terme net des rachats a été fixé
 
 <!-- p. 57 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Dans son annonce au marché du 21 décembre 2010, l’Agence France Trésor avait indiqué que, compte tenu des dernières opérations de rachats réalisées en toute fin d’année 2010, les tombées d’emprunts à moyen et long terme s’élèveraient en 2011 à 94,8 Md€ au lieu de 96,8 Md€ inscrits dans la loi de finances initiale. En conséquence, les émissions à moyen et long terme nettes des rachats ont été ramenées de 186 Md€ à 184 Md€, sans modification du plafond de variation nette de dette à plus d’un an fixé par la loi de finances initiale.
 
@@ -1346,16 +1266,13 @@ La gestion de la dette s’est inscrite dans un environnement de marché turbule
 [^16]: 16 Versements du premier tiers provisionnel et des deux premières échéances mensualisées.
 
 <!-- p. 58 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                63
 
 française est restée soutenue. Le taux de couverture aux adjudications s’est établi en moyenne à 2,64 pour les BTF et 2,38 pour les OAT/BTAN.
 
-##### Taux moyen pondéré à l’émission
-
 <!-- tableau id=p058-t227 pages=58 -->
-Taux moyen pondéré à l’émission
+- **Titre** : Taux moyen pondéré à l’émission
 
 |  | Moins d’un an (BTF) | Moyen long terme (OAT et BTAN) |
 | --- | --- | --- |
@@ -1379,7 +1296,6 @@ Les variations du rythme d’inflation induisent une grande volatilité de la ch
 
 <!-- p. 59 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Cette variabilité est inhérente à l’émission d’emprunts indexés, la provision d’indexation devant être inscrite chaque année en charge budgétaire. L’encours actualisé des titres indexés sur l’inflation française (OATi et BTANi) s’élevant à 76 Md€ fin 2011 et celui des OAT€i à 90 Md€, un choc d’un point sur l’inflation spécifique à la France entraînerait mécaniquement une charge d’indexation supplémentaire de près de 1 Md€17. En cas de choc d’inflation commun à l’ensemble de la zone euro, le supplément d’indexation serait de 1,7 Md€.
 
@@ -1392,7 +1308,6 @@ La politique de rachats d’emprunts avant l’échéance vise principalement à
 [^17]: 17 Le poids de la France dans l’indice des prix à la consommation harmonisé (IPCH) de la zone euro étant de 20,8 %, un point d’inflation supplémentaire en France se traduit par 0,2 point sur l’indice européen.
 
 <!-- p. 60 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                65
 
@@ -1412,7 +1327,6 @@ Dans son rapport de l’an passé, la Cour avait recommandé de « continuer à 
 
 <!-- p. 61 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Trésor de fonds déposés sur des SICAV et de la trésorerie de certaines entités publiques, répond à cette recommandation.
 
@@ -1433,7 +1347,6 @@ La variation de la dette négociable à plus d’un an a été de 88,6 Md€ (18
 La poursuite de la politique de mutualisation des trésorerie publiques engagée en 2010 a permis d’augmenter les dépôts des correspondants du Trésor et de continuer à réduire l’encours de BTF. Celui-ci a diminué de 9,3 Md€ en 2011 et ne représente plus que 13,5 % de l’ensemble de la dette négociable fin 2011, contre 15,2 % fin 2010. L’encours de la dette à court terme a baissé de 36 Md€ par rapport à la fin
 
 <!-- p. 62 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RESULTATS DE L’EXERCICE 2011                                                                67
 
@@ -1453,7 +1366,6 @@ Par ailleurs, l’encours des dépôts des correspondants du Trésor a sensiblem
 
 <!-- p. 63 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 La Cour réitère deux de ses recommandations antérieures :
 
@@ -1462,14 +1374,12 @@ La Cour réitère deux de ses recommandations antérieures :
 − Recommandation n° 2 – Dans le tableau de financement, retirer la charge d’indexation des emprunts indexés de l’impact en trésorerie du solde budgétaire.
 
 <!-- p. 64 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # DEUXIEME PARTIE
 
 # L’exécution du budget 2011
 
 <!-- p. 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # L’exécution du budget 2011
 
@@ -1480,7 +1390,6 @@ Elle traite ensuite de la programmation et de la gestion des crédits (chapitre 
 Enfin, elle procède à une caractérisation du niveau et de l’évolution des dépenses (chapitre III), qui ont globalement respecté les normes définies par la loi de programmation des finances publiques du 28 décembre 2010 mais présentent une situation plus diversifiée, mission par mission, au regard des plafonds définis par les lois de programmation pour les périodes 2009-2011 et 2011-2013.
 
 <!-- p. 66 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre I
 
@@ -1488,10 +1397,8 @@ Enfin, elle procède à une caractérisation du niveau et de l’évolution des 
 
 En reprenant la présentation traditionnelle de l’article d’équilibre des lois de finances, les recettes fiscales nettes se sont élevées à 255,02 Md€, soit +1,43 Md€ par rapport à 2010, correspondant à des recouvrements bruts de 339,41 Md€, dont se déduisent 84,39 Md€ au titre des remboursements et dégrèvements. Les recettes non fiscales ont atteint 16,38 Md€ après 18,16 Md€ en 2010.
 
-##### Récapitulatif des recettes du budget général 2010-2011 (en Md€)
-
 <!-- tableau id=p066-t485 pages=66 -->
-Récapitulatif des recettes du budget général 2010-2011 (en Md€)
+- **Titre** : Récapitulatif des recettes du budget général 2010-2011 (en Md€)
 
 |  | 2007 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -1503,13 +1410,12 @@ Récapitulatif des recettes du budget général 2010-2011 (en Md€)
 | Montants nets pour le budget général | 228,61 | 168,81 | 197,33 |
 | Evaluation des fonds de concours et crédits correspondants | 3,832 | 3,14 | 3,83 |
 | Montants nets disponibles pour le budget général, y compris fonds de concours | 232,44 | 171,95 | 201,16 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
+- **Source** : Cour des comptes à partir des données d’exécution
+<!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les exercices 2008 à 2010 ayant été profondément marqués par les mesures fiscales du plan de relance et par la réforme de la taxe professionnelle – qui ont modifié l’ordre de grandeur des remboursements et dégrèvements pour le premier et les prélèvements sur recettes au profit des collectivités territoriales pour la seconde – le dernier exercice présentant un profil d’exécution susceptible d’être comparé à 2011 est l’exercice 2007. Pour autant, la comparaison des montants de recettes disponibles pour couvrir les dépenses du budget général entre ces deux exercices, soit 201,16 Md€ contre 232,44 Md€, montre que l’Etat est loin d’avoir retrouvé le niveau de recettes qui était le sien quatre ans auparavant.
 
@@ -1528,7 +1434,6 @@ Au total, avec un montant de 255,02 Md€, les recettes fiscales nettes des remb
 Comme il a été indiqué en première partie, le montant de ces recettes est présenté dans l’article d’équilibre du projet de loi de règlement en déduisant des recettes fiscales brutes totales l’ensemble des remboursements et dégrèvements y compris ceux qui concernent la
 
 <!-- p. 68 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        75
 
@@ -1536,10 +1441,8 @@ fiscalité locale (11,5 Md€), ce qui ne correspond pas à une image exacte des
 
 Toutefois, la comparaison entre l’année 2011 et 2010 n’a de sens que si sont déduites de l’année 2010 les nouvelles taxes crées en remplacement de la taxe professionnelle, qui ont été transitoirement encaissées par l’Etat et reversées aux collectivités territoriale par la voie d’un prélèvement sur les recettes.
 
-##### Evolution des recettes fiscales de 2008 à 2011 (en Md€)
-
 <!-- tableau id=p068-t330 pages=68 -->
-Evolution des recettes fiscales de 2008 à 2011 (en Md€)
+- **Titre** : Evolution des recettes fiscales de 2008 à 2011 (en Md€)
 
 |  | 2008 | 2009 | 2010 | 2010, après retraitement de la réforme TP | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1547,9 +1450,9 @@ Evolution des recettes fiscales de 2008 à 2011 (en Md€)
 | Remboursements et dégrèvements d'impôts | 92,2 | 111,7 | 89,9 | 84,8 | 84,4 |
 | Recettes fiscales nettes | 265,1 | 214,3 | 253,6 | 239,1 | 255,0 |
 | Recettes fiscales nettes des seuls impôts d’Etat* | 281,3 | 232,1 | 269,7 | 250,3 | 266,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
+- **Source** : Cour des comptes à partir des données d’exécution
+<!-- /tableau -->
 
 * Recettes fiscales nettes sans déduction des remboursements et dégrèvements d’impôts locaux.
 
@@ -1559,7 +1462,6 @@ L’impact de la réforme de la taxe professionnelle sur les recettes fiscales n
 
 <!-- p. 69 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ##### Evolution 2003-2011 des recettes fiscales brutes et nettes de l’Etat,
 
@@ -1582,7 +1484,6 @@ Il a été indiqué en introduction que les quatre lois de finances rectificativ
 [^21]: 21 La Cour a considéré que devaient être reclassées en mesures nouvelles trois mesures fiscales prises en loi de finances initiale de 2011 à hauteur de 1,2 Md€ (suppression du crédit d’impôt sur les dividendes, contribution supplémentaires de 1 % sur les hauts revenus, suppression du plafonnement de la quote-part pour frais et charges sur les dividendes) qui avaient été initialement rangées par le ministère chargé du budget parmi les mesures de périmètre.
 
 <!-- p. 70 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        77
 
@@ -1606,7 +1507,6 @@ Cette croissance est toutefois inégalement répartie selon les impôts, avec +2
 
 <!-- p. 71 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 d) Les mesures de périmètre et de transferts (-1,7 Md€)
 
@@ -1629,7 +1529,6 @@ Alors que la croissance spontanée des recettes nettes avait été évaluée à 
 L’exercice 2011 est le quatrième consécutif à accuser un écart significatif entre la prévision et l’exécution pour ce qui concerne la croissance spontanée des recettes fiscales à législation constante. En 2008
 
 <!-- p. 72 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        79
 
@@ -1637,10 +1536,8 @@ et 2009, cet écart pouvait s’expliquer par la révision à la baisse de la pr
 
 ##### Elasticité des recettes fiscales nettes issue de la croissance spontanée
 
-##### par rapport au PIB (chiffres provisoires)
-
 <!-- tableau id=p072-t300 pages=72 -->
-par rapport au PIB (chiffres provisoires)
+- **Titre** : par rapport au PIB (chiffres provisoires)
 
 | Exercice | Élasticité prévue par le PLF | Élasticité constatée |
 | --- | --- | --- |
@@ -1654,9 +1551,9 @@ par rapport au PIB (chiffres provisoires)
 | 2009 |  | Pas calculée car négative |
 | 2010 | 2,4 | 2 |
 | 2011 | 1,5 | Entre 1,3 et 1,4 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Cet écart négatif a d’abord été compensé par un moindre coût du dispositif de compensation de la réforme de la taxe professionnelle auprès des collectivités territoriales en 2011. Alors que son impact sur les recettes fiscales avait été estimé dans la loi de finances initiale à - 1,8 Md€, il a finalement été contenu à -0,1 Md€ seulement.
 
@@ -1666,7 +1563,6 @@ De surcroît, l’impact sur les recettes des autres mesures fiscales antérieur
 
 <!-- p. 73 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Mais l’exercice 2011 se distingue des autres exercices affectés par la crise en ceci que le gouvernement a été amené à proposer, au fur et à mesure de la dégradation économique, des mesures de redressement destinées à maintenir le niveau des recettes fiscales fixé initialement pour 2011 et 2012, avec notamment les « plans de redressement » communiqués les 24 août et 7 novembre 2011. Ces mesures, qui produiront l’essentiel de leurs effets en 2012, se sont traduites dès 2011 par un surcroît de recettes de 1,3 Md€, comme il a été indiqué ci-dessus.
 
@@ -1680,10 +1576,8 @@ Les recettes constatées impôt par impôt montrent que la bonne tenue des recet
 
 ##### Produit 2010-2011 des principaux impôts, nets des remboursements
 
-##### et dégrèvements sur chacun d’eux (en Md€)
-
 <!-- tableau id=p073-t520 pages=73 -->
-et dégrèvements sur chacun d’eux (en Md€)
+- **Titre** : et dégrèvements sur chacun d’eux (en Md€)
 
 |  | LFI › 2011 | 4ème LFR › 2011 | Exécution › 2010 | Exécution › 2011 | Evolution à périmètre › courant | Evolution à périmètre › constant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1693,12 +1587,11 @@ et dégrèvements sur chacun d’eux (en Md€)
 | TICPE (ex. TIPP) | 14,1 | 14 | 14,2 | 14,3 | 0,4 % | 1,5 % |
 | Taxe sur la valeur ajoutée | 130,9 | 132,3 | 127,3 | 131,9 | 3,6 % | 4,5 % |
 | Autres recettes fiscales nettes | 12,9 | 16,2 | 31,8 | 18,3 | -42,4 % | -41,2 % |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-Source : direction du budget
-
 <!-- p. 74 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        81
 
@@ -1712,7 +1605,6 @@ Les recettes de la part revenant à l’Etat de la taxe intérieure de consommat
 
 <!-- p. 75 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les autres recettes fiscales sont passées de 31,8 Md€ en 2010 à 18,3 Md€ en 2011, soit une baisse de 42,4 %. Toutefois, comme il a été indiqué, cette baisse n’est pas significative car les recettes de 2010 incluaient les nouvelles taxes crées à l’occasion de la réforme de la taxe professionnelle. Corrigées de cet effet, les autres recettes fiscales s’élevaient en 2010 à 15,3 Md€, si bien que la progression réelle de 2011 par rapport à 2010 atteint 3,0 Md€, imputable en totalité à la croissance spontanée, après deux années de baisse.
 
@@ -1725,14 +1617,11 @@ Ces « autres recettes fiscales » ont enregistré en exécution un produit plus
 L’article d’équilibre des lois de finances est fondé sur une séquence recettes et charges brutes / postes à soustraire / recettes et charges nettes qui aboutit à des « montants nets pour le budget général ». Les dépenses nettes s’obtiennent en soustrayant des dépenses brutes le montant des dépenses de la mission Remboursements et dégrèvements. Les recettes nettes, quant à elles, correspondent au montant des recettes brutes de l’Etat, déduction faite des mêmes remboursements et dégrèvements et des prélèvements sur recettes.
 
 <!-- p. 76 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        83
 
-##### Article d’équilibre de la loi de règlement 2011 (en M€)
-
 <!-- tableau id=p076-t192 pages=76 -->
-Article d’équilibre de la loi de règlement 2011 (en M€)
+- **Titre** : Article d’équilibre de la loi de règlement 2011 (en M€)
 
 |  | Ressources | Charges | Soldes |
 | --- | --- | --- | --- |
@@ -1759,13 +1648,12 @@ Article d’équilibre de la loi de règlement 2011 (en M€)
 | › Comptes d'opérations monétaires hors FMI | 269 | 210 | 59 |
 | › Solde pour les comptes spéciaux |  |  | - 626 |
 | › Solde général |  |  | - 90 719 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
+- **Source** : Cour des comptes à partir des données d’exécution
+<!-- /tableau -->
 
 <!-- p. 77 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 La soustraction du montant des remboursements et dégrèvements à la fois des recettes et des dépenses soulève des questions.
 
@@ -1780,7 +1668,6 @@ Faire apparaître un montant de « recettes nettes » qui procède à hauteur de
 Une présentation plus rigoureuse de l’article d’équilibre fondée sur les recettes et dépenses nettes relevant de l’Etat devrait donc ne considérer que les seuls remboursements et dégrèvements d’impôts d’Etat, en recettes comme en dépenses. Dans la loi de règlement, cette présentation aurait pour effet de majorer les « montants nets pour le budget de l’Etat » de 11,48 Md€, qui correspondent à la fois à des recettes et des dépenses effectives du budget général. Elle n’aurait en revanche d’effet, ni sur le solde, ni sur les comptes en comptabilité générale (les remboursements et dégrèvements étant déjà traités comme des charges), ni sur les agrégats de la comptabilité nationale dans lesquels sont exprimés les engagements européens.
 
 <!-- p. 78 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        85
 
@@ -1802,12 +1689,9 @@ A périmètre courant, les recettes non fiscales sont passées de 19,5 Md€ en 
 
 <!-- p. 79 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### Les recettes non fiscales par catégorie (périmètre courant)
 
 <!-- tableau id=p079-t192 pages=79 -->
-Les recettes non fiscales par catégorie (périmètre courant)
+- **Titre** : Les recettes non fiscales par catégorie (périmètre courant)
 
 | En millions d'euros | Exécution 2009 | Exécution 2010 | LFI 2011 | Exécution 2011 | Ecart à la prévision (2011) |
 | --- | --- | --- | --- | --- | --- |
@@ -1819,9 +1703,9 @@ Les recettes non fiscales par catégorie (périmètre courant)
 | Divers | 4 313 | 4 378 | 3 478 | 3 421 | - 1,60 % |
 | Total (y compris loyers budgétaires) | 19 452 | 18 156 | 16 873 | 16 378 | - 2,90 % |
 | Total (hors loyers budgétaires) | 18 787 | 17 060 | 15 742 | 15 293 | - 2,90 % |
-<!-- /tableau -->
 
-Source : Fascicule « Voies et moyens » et direction du budget
+- **Source** : Fascicule « Voies et moyens » et direction du budget
+<!-- /tableau -->
 
 Cette érosion est en réalité due à une modification de périmètre intervenue en 2010, avec la requalification en recettes fiscales de la rémunération de l’Etat pour « frais d’assiette et de recouvrement des impôts sur rôle établis au profit des collectivités locales ». La recette correspondante de plus de 4 Md€ était en effet comptabilisée en recettes non fiscales jusqu’en 2009 sous la rubrique « Produit de la vente de biens et services »24. Ne subsistent désormais plus, classés en recettes non fiscales, que les « autres frais d’assiette et de recouvrement », qui portent sur des taxes et sur des produits très divers recouvrés par l’Etat pour le compte d’autres bénéficiaires (collectivités territoriales, agence nationale pour la gestion des déchets radioactifs, CADES, conservatoire du littoral …).
 
@@ -1830,7 +1714,6 @@ A périmètre constant, en revanche, l’exécution 2011 se situe à un niveau c
 [^24]: 24 Diverses mesures de périmètre et de transfert avaient déjà réduit le champ des recettes non fiscales en 2009 à la suite du basculement en recettes fiscales du produit issu de la Française des jeux et des prélèvements sur le produit des jeux dans les casinos et sur le Pari mutuel, pour un montant total de -3,5 Md€.
 
 <!-- p. 80 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        87
 
@@ -1842,10 +1725,8 @@ Au contraire, l’exercice 2011 n’a pas enregistré de recettes non récurrent
 
 Les produits des établissements financiers se sont élevés à 2,8 Md€, en repli de 0,5 Md€ par rapport à la loi de finances initiale 2011 et à l’exécution 2010.
 
-##### Produits des participations dans les entreprises financières (en M€)
-
 <!-- tableau id=p080-t463 pages=80 -->
-Produits des participations dans les entreprises financières (en M€)
+- **Titre** : Produits des participations dans les entreprises financières (en M€)
 
 |  | Exécution 2010 | LFI 2011 | Exécution 2011 | Ecart exécution - LFI |
 | --- | --- | --- | --- | --- |
@@ -1856,15 +1737,14 @@ Produits des participations dans les entreprises financières (en M€)
 | Caisse centrale de réassurance | 55 | 30 | 0 | - 30 |
 | Autres | 10 | 6 | 14 | 8 |
 | Total | 3 284 | 3 329 | 2 808 | - 521 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Contrairement à ce qui était prévu en loi de finances initiale, la société de prise de participation de l’Etat (SPPE) n’a versé aucun dividende en 2011. Le remboursement anticipé de ses participations (hors 25 Cette décision a été infirmée par la Cour d’appel de Paris en février 2012.
 
 <!-- p. 81 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 actions DEXIA) est à l’origine de rémunérations inférieures à la prévision effectuée à l’été 2010. S’y ajoutent les effets de la dépréciation des titres DEXIA, achetés en 2008 pour 1 Md€, et qui ont dû faire l’objet de plusieurs provisions depuis dans les comptes de l’Etat (440 M€ en 2008, 237 M€ en 2010, et un montant quasiment identique en 2011).
 
@@ -1877,14 +1757,11 @@ Le dividende de la Caisse des dépôts et consignations (CDC) s’est élevé à
 [^26]: 26 Le prélèvement était initialement de 100 % du résultat net. Il est désormais de 75 % jusqu’à 75 M€ du résultat net puis de 50 % jusqu’à 140 M€.
 
 <!-- p. 82 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        89
 
-##### Versements effectués par la Caisse des dépôts et consignations
-
 <!-- tableau id=p082-t192 pages=82 -->
-Versements effectués par la Caisse des dépôts et consignations
+- **Titre** : Versements effectués par la Caisse des dépôts et consignations
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | LFI 2011 | exécution 2011 | Ecart LFI exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1892,16 +1769,14 @@ Versements effectués par la Caisse des dépôts et consignations
 | CRIS | 516 | 383 | 59 | 511 | 371 | 545 | 174 |
 | Gestion du fonds d'épargne | 923 | 743 | 0 | 742 | 1230 | 965 | -265 |
 | Total | 2822 | 2063 | 59 | 1913 | 2 901 | 2679 | -222 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Contrastant avec les résultats des entreprises financières, et à l’exception d’AREVA, les dividendes versés par les entreprises non financières, avec un montant de 4,4 Md€, sont en augmentation de 330 M€ (+8,1 %) par rapport à l’exercice précédent et supérieurs à la loi de finances initiale de 5,1 %. Ces recettes ne retrouvent cependant pas le niveau atteint avant la crise financière (5,6 Md€ en 2008).
 
-##### Recettes issues des entreprises non financières
-
 <!-- tableau id=p082-t446 pages=82 -->
-Recettes issues des entreprises non financières
+- **Titre** : Recettes issues des entreprises non financières
 
 | En M€ | 2008 | 2009 | 2010 | LFI 2011 | Exéc. 2011 | Ecart LFI-exéc. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1919,13 +1794,12 @@ Recettes issues des entreprises non financières
 | Renault | 160 | 0 | 0 | 0 | 13 | 13 |
 | Autres | 370 | 237 | 261 | 402 | 518 | 116 |
 | TOTAL | 5 580 | 3 284 | 4 085 | 4 200 | 4 415 | 215 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 83 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 En dehors des dividendes et recettes assimilées (7,8 Md€ en exécution), les autres recettes non fiscales se sont élevées à 8,6 Md€ en 2011, en retrait de 4 % par rapport à la loi de finances initiale (9,0 Md€). Le recul est plus fort par rapport à l’exercice précédent (10,3 Md€). L’absence de recettes exceptionnelles comparables à celles qui avaient été enregistrées en 2010 l’explique en grande partie.
 
@@ -1944,7 +1818,6 @@ Pour le ministère de la recherche et de l’enseignement supérieur, une contri
 En ce qui concerne la mission Ecologie, la recette exceptionnelle inscrite dans le contrat de concession de l’autoroute A63 (soit 400 M€),
 
 <!-- p. 84 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        91
 
@@ -1960,7 +1833,6 @@ Les recettes non fiscales se sont élevées à 16,38 Md€ en 2011 et représent
 
 <!-- p. 85 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 2,8 Md€, en repli de 0,5 Md€ par rapport à la loi de finances initiale 2011 et à l’exécution 2010.
 
@@ -1973,7 +1845,6 @@ La Cour formule la recommandation suivante :
 d’équilibre des lois de finances en ne déduisant que les seuls remboursements et dégrèvements d’impôts d’Etat des recettes brutes pour aboutir aux recettes nettes.
 
 <!-- p. 86 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre II
 
@@ -1986,14 +1857,11 @@ La loi de finances initiale pour 2011 a ouvert aux administrations un total de 3
 Le présent chapitre examine successivement la programmation des crédits, marquée par des sous-budgétisations récurrentes (I), puis la gestion des autorisations d’engagement qui présente encore des lacunes (II). Il analyse enfin la gestion de la réserve de précaution (III).
 
 <!-- p. 87 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 94 COUR DES COMPTES
 
-##### Evolution de la programmation des crédits 2009-2011
-
 <!-- tableau id=p087-t169 pages=87 -->
-Evolution de la programmation des crédits 2009-2011
+- **Titre** : Evolution de la programmation des crédits 2009-2011
 
 | En millions d'euros | 2009 › AE | 2009 › CP | 2010 › AE | 2010 › CP | 2011 › AE |  | 2011 › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2016,12 +1884,11 @@ Evolution de la programmation des crédits 2009-2011
 | Total des crédits disponibles | 428 661 | 409 063 | 423 917 | 415 953 |  | 403 628 |  | 379 575 |
 | Poids des mouvements de crédits (hors FDC) | 32 492 | 26 534 | 39 400 | 33 410 |  | 17 610 |  | 7 204 |
 | Poids des mouvements de crédits en % de la LFI (hors FDC) | 8,29% | 7,00% | 10,34% | 8,81% |  | 4,65% |  | 1,95% |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 88 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        95
 
@@ -2041,7 +1908,6 @@ Le cas le plus problématique en volume est l’abondement des crédits de rému
 
 <!-- p. 89 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 30 novembre 2011 à hauteur de 158 M€, soit la répétition quasiment à l’identique de l’ouverture de 162 M€ de crédits à laquelle avait procédé, au même moment, le décret d’avance du 30 novembre 2010.
 
@@ -2056,7 +1922,6 @@ Enfin, la mission Action extérieure de l’Etat a bénéficié de 15,30 M€ de
 [^27]: 27 70 M€ relevant d’un « déficit structurel » (selon les termes du ministère) lié notamment au glissement vieillesse technicité (GVT) et au repyramidage des effectifs identifié en 2010 ; 35 M€ liés au renforcement de la présence dans l’OTAN et à l’ouverture de la base d’Abu Dhabi, qui correspondent à l’exécution de décisions prises en 2008 ; et 22 M€ relevant de la « sous budgétisation de certains postes », notamment l’impact de la réforme des retraites et les mesures en faveur des personnels pacsés et des bas salaires Ces erreurs avaient du reste été relevées par le contrôleur budgétaire et comptable ministériel dès le mois d’avril 2011 puisqu’il avait refusé de viser le document prévisionnel de gestion des crédits du titre 2, relevant une insuffisance de financement d’au moins 108 M€ en supposant levée la réserve de précaution.
 
 <!-- p. 90 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        97
 
@@ -2068,19 +1933,17 @@ a) Les opérations extérieures de la France
 
 Au début des années 2000, la sous-évaluation des crédits destinés aux opérations extérieures de la France (OPEX) en loi de finances initiale relevait d’une stratégie délibérée consistant à ne financer ces opérations qu’au fur et à mesure de la matérialisation des dépenses. A partir de 2005, une autre stratégie budgétaire s’est lentement mise en place, consistant à rapprocher progressivement l’évaluation en loi de finances initiale d’une dotation, sinon plausible, du moins significative. Mais l’augmentation parallèle des dépenses liées aux opérations conduites en Afghanistan et en Côte d’Ivoire a été plus rapide que ce « rebasage », si bien que tous les ans, et encore en 2011, il a été nécessaire de pourvoir en gestion aux besoins nés des OPEX.
 
-##### La sous-budgétisation des opérations extérieures (en M€)
-
 <!-- tableau id=p090-t422 pages=90 -->
-La sous-budgétisation des opérations extérieures (en M€)
+- **Titre** : La sous-budgétisation des opérations extérieures (en M€)
 
 | Exercice | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 24 | 100 | 175 | 360 | 460 | 460 | 510 | 630 |
 | Exécution | 605 | 532 | 603 | 681 | 852 | 873 | 861 | 1 171 |
 | LFI / Exécution | 4,0 % | 18,8 % | 29,0 % | 52,9 % | 54,0 % | 52,7 % | 59,2 % | 53,8 % 74,9 % hors Libye |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2011, c’est le coût de l’opération Harmattan en Libye, estimé à 369,5 M€ en autorisations d’engagement et 293,5 M€ en crédits de paiement, qui explique la forte croissance des dépenses constatées entre 2010 et 2011. Cette opération ayant été déclenchée en mars 2011 pour s’achever à l’automne suivant, il est manifeste qu’elle ne pouvait être intégrée à la budgétisation en loi de finances initiale. Il convient toutefois de noter que même sans l’opération Harmattan, les crédits mis en place par la loi de finances initiale au titre des OPEX auraient été insuffisants en 2011 : hors-Harmattan, le coût des OPEX aura représenté 877 M€, contre 630 M€ mis en place en loi de finances initiale.
 
@@ -2088,7 +1951,6 @@ Les autres opérations, à l’inverse, étaient prévisibles dans leurs grandes
 
 <!-- p. 91 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 b) Les bourses de l’enseignement supérieur
 
@@ -2107,7 +1969,6 @@ De surcroît, comme les années précédentes, la gestion 2011 de la MIRES va se
 Depuis plusieurs exercices, la Cour critique les conditions de la budgétisation en loi de finances initiale des bourses de l’enseignement supérieur puisque tous les ans depuis 2008, la gestion se caractérise par de fortes tensions qui conduisent l’Etat à décaler le versement au CNOUS de la quatrième fraction de sa subvention annuelle et à différer l’instruction et le paiement de certains dossiers pour basculer sur l’exercice suivant.
 
 <!-- p. 92 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        99
 
@@ -2125,20 +1986,17 @@ Le programme 303–Immigration et asile aura bénéficié au cours de la gestion
 
 <!-- p. 93 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### Abondements de crédits sur le programme 303-Immigration et asile
 
 <!-- tableau id=p093-t191 pages=93 -->
-Abondements de crédits sur le programme 303-Immigration et asile
+- **Titre** : Abondements de crédits sur le programme 303-Immigration et asile
 
 |  | LFI AE CP | LFR du 29 juillet 2011 AE CP | ouvertures par décret d'avance AE CP | LFR de fin d'année AE CP |
 | --- | --- | --- | --- | --- |
 | 2010 2011 | 485,7 478,1 490,9 488,6 |  | \+ 60,0 + 60,0 + 45,0 + 45,0 | \+ 47,1 + 55,3 + 61,0 + 52,0 |
 |  |  | \+ 50,0 + 50,0 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 S’il est vrai que l’évolution de la demande d’asile est par nature difficile à prévoir, il est notable que pour la quatrième année consécutive, cette tendance a été très largement sous-estimée. La budgétisation en loi de finances initiale 2011 était manifestement insuffisante compte tenu des dossiers « en stock », qui déterminent largement la dépense de l’exercice suivant.
 
@@ -2149,7 +2007,6 @@ d) Les frais de justice
 La Cour avait observé dans son rapport sur les résultats et la gestion budgétaire pour 2010 que la loi de finances initiale pour 2011 avait vraisemblablement sous-estimé la dotation allouée aux frais de justice au regard notamment des effets conjugués de la LOPSI 2 et de la réforme de la médecine légale. L’exécution budgétaire 2011 confirme cette analyse puisque les dépenses de frais de justice atteignent 537 M€ pour une dotation initiale de 460 M€. A cet égard, leur budgétisation à hauteur de 470 M€ dans la loi de finances initiale pour 2012 laisse craindre que de nouveaux abondements ou redéploiements seront nécessaires.
 
 <!-- p. 94 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        101
 
@@ -2173,7 +2030,6 @@ La difficulté éprouvée à évaluer avec fiabilité les remboursements et dég
 
 <!-- p. 95 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 #### 3 - La garantie apportée par l’Etat dans l’affaire dite des « Frégates de Taïwan »
 
@@ -2188,7 +2044,6 @@ Interrogés sur l’articulation entre provision et budgétisation, les services
 Il doit être toutefois observé que dans le contentieux du précompte mobilier, évoqué dans la première partie, la provision pour risque et charge inscrite dans les comptes de l’Etat au titre de ce contentieux
 
 <!-- p. 96 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        103
 
@@ -2206,7 +2061,6 @@ L’année 2011 s’est caractérisée par l’amplification d’un phénomène 
 
 <!-- p. 97 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Hors remboursements et dégrèvements, ce sont ainsi près de 22 Md€ d’autorisations d’engagement qui n’ont pas été consommées en 2011 (contre 15,5 Md€ en 2010, et 11,2 Md€ en 2009). Il s’agit d’un des éléments les plus significatifs de la gestion 2011.
 
@@ -2219,7 +2073,6 @@ Les missions du budget général principalement responsables de ce fléchissemen
 Ce phénomène est auto-entretenu par les reports d’autorisations d’engagement, qui progressent trop vite pour que les administrations soient en mesure d’engager les montants ainsi disponibles en cours de gestion.
 
 <!-- p. 98 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        105
 
@@ -2237,7 +2090,6 @@ Bien que la loi organique ne pose aucune limitation de principe aux reports des 
 
 <!-- p. 99 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 A titre d’exemple, de 2007 à 2010, les lois de finances successives ont mis en place 149,1 M€ d’autorisations d’engagement au bénéfice de la Philharmonie de Paris, mais sur ce montant, 136,10 M€, soit 91 %, ont été redéployés par divers moyens au profit d’autres opérations (34,10 M€ pour les aides à la presse en 2009, 25,00 M€ en 2010 pour la carte musique et l’Institut national de recherche en archéologie préventive…). C’est ce qui explique qu’à la suite de la décision de relancer le chantier de la Philharmonie en novembre 2010, il a été nécessaire d’ouvrir 62,10 M€ d’autorisations d’engagement nouvelles par la loi de finances rectificative du 29 juillet 2011, en contradiction avec les plafonds affichés par la loi de programmation des finances publiques pour la mission Culture.
 
@@ -2252,7 +2104,6 @@ Depuis plusieurs exercices, la Cour rapporte des exemples précis qui témoignen
 Dans le cadre d’une opération d’investissement, la « tranche fonctionnelle » est définie par la loi organique, comme « un ensemble cohérent et de nature à être mis en service ou exécuté sans adjonction ». Les vérifications opérées par la Cour débouchent sur le constat de nombreux débats entre gestionnaires et contrôleurs budgétaires et comptables ministériels, les premiers ayant schématiquement tendance à « construire » des tranches fonctionnelles en fonction des montants d’autorisations d’engagement disponibles, lorsque les seconds tendent 30 Article 8 de la loi organique : « Pour une opération d'investissement, l'autorisation d'engagement couvre un ensemble cohérent et de nature à être mis en service ou exécuté sans adjonction. L'autorisation d'engagement afférente aux opérations menées en partenariat pour lesquelles l'Etat confie à un tiers une mission globale relative au financement d'investissements ainsi qu'à leur réalisation, leur maintenance, leur exploitation ou leur gestion couvre, dès l'année où le contrat est conclu, la totalité de l'engagement juridique. »
 
 <!-- p. 100 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        107
 
@@ -2268,7 +2119,6 @@ Cette gestion dérogatoire de la dépense entraîne un risque de sous-évaluatio
 
 <!-- p. 101 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Ces dérogations devraient cependant être amenées à diminuer à compter de l’exercice 2012.
 
@@ -2287,16 +2137,13 @@ D’après les services du ministère chargé du budget, cette réserve est appe
 En pratique, cette deuxième fonction l’emporte sur la première, puisque près des trois quarts de la réserve sont « dégelés » en cours de gestion, un quart seulement jouant un rôle d’amortisseur.
 
 <!-- p. 102 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        109
 
 Pour la gestion 2011, les conditions de mise en place de la réserve de précaution, précisées par une circulaire de la direction du budget en date du 6 décembre 2010, ont été globalement les mêmes qu’en 201032, à raison de 0,5 % sur les crédits de titre 2 et de 5 % sur les autres crédits. Au total, l’application de ces principes devait représenter environ 7,08 Md€ en autorisations d’engagements et 6,38 Md€ en crédits de paiement de crédits gelés. Compte tenu des diverses dispenses délivrées à tel ou tel programme, les montant mis en réserve en début de gestion ont atteint respectivement 6,29 Md€ et 5,59 Md€.
 
-##### Evolution de la réserve de précaution sur le budget général en 2011
-
 <!-- tableau id=p102-t312 pages=102 -->
-Evolution de la réserve de précaution sur le budget général en 2011
+- **Titre** : Evolution de la réserve de précaution sur le budget général en 2011
 
 | En M€ | Titre 2 | Titre 2 |  | Hors titre 2 › AE | Hors titre 2 | Hors titre 2 › CP |  | T2+HT2 › AE | T2+HT2 | T2+HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2311,9 +2158,9 @@ Evolution de la réserve de précaution sur le budget général en 2011
 | Annulations réalisées en LFR IV |  | - 8 |  | - 153 |  | - 182 |  | - 161 |  | - 190 |
 | Dégels: crédits rendus disponibles |  | - 552 |  | - 3 925 |  | - 3 595 |  | -4 477 |  | -4 147 |
 | Mise en réserve résiduelle (annulations) |  | 9 |  | 518 |  | 219 |  | 527 |  | 228 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Ces chiffres témoignent de l’usage qui est fait de la réserve de précaution, dont un cinquième seulement est employé en cours de gestion pour compenser des ouvertures de crédits par les lois de finances rectificative ou par décret d’avance, et dont seule une proportion résiduelle (10 % des autorisations d’engagement, 5 % des crédits de paiements) fait l’objet d’annulation en fin de gestion pour contribuer à l’amélioration du solde :
 
@@ -2321,21 +2168,18 @@ Ces chiffres témoignent de l’usage qui est fait de la réserve de précaution
 
 <!-- p. 103 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### Evolution de la réserve de précaution sur le budget général en 2011
 
 <!-- tableau id=p103-t197 pages=103 -->
-Evolution de la réserve de précaution sur le budget général en 2011
+- **Titre** : Evolution de la réserve de précaution sur le budget général en 2011
 
 |  | Autorisations d’engagement › En M€ | Autorisations d’engagement › En % | Crédits de paiement › En M€ | Crédits de paiement › En % |
 | --- | --- | --- | --- | --- |
 | Dégels en cours de gestion | 4 477 | 71 % | 4 147 | 74 % |
 | Annulations en LFR ou décret d’avance | 1 287 | 21 % | 1 212 | 22 % |
 | Réserve résiduelle en fin de gestion | 527 | 8 % | 228 | 4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Comme l’observe le ministère chargé du budget, les taux d’annulation de 21 et 22 % des crédits gelés en loi de finances rectificative ou par décret d’avance sont importants et participent au pilotage du solde puisqu’ils permettent que des dépenses nouvelles soient compensées par des annulations. Mais ils ne contribuent pas à une réduction nette des dépenses qui servirait à maintenir le solde budgétaire au niveau prévu en regard d’une diminution des recettes.
 
@@ -2346,7 +2190,6 @@ La première tient à la part de la réserve qui est mobilisée dans le cadre de
 La deuxième faiblesse tient au fait que la désignation préalable des programmes susceptibles de faire l’objet de décisions de libération de crédits est inopérante. En 2011, l’annexe 2 à la circulaire du 6 décembre 2010 ne désignait à cet égard que 13 programmes. En pratique, quasiment tous les programmes du budget général ont bénéficié de « dégels ». Par exemple, le gouvernement a annoncé dès le mois de janvier 2011 le « dégel des crédits de la culture », alors qu’aucun des programmes des
 
 <!-- p. 104 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        111
 
@@ -2368,7 +2211,6 @@ Depuis plusieurs exercices, la réserve de précaution est utilisée de cette fa
 
 <!-- p. 105 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 En l’état actuel des pratiques, la réserve de précaution ne peut donc pas être considérée comme un outil effectivement mobilisable pour faire face à une révision significative à la baisse de la prévision de croissance.
 
@@ -2385,7 +2227,6 @@ A cet égard, il apparaît indispensable que l’Etat dispose enfin d’un réf�
 Enfin, l’hypothèse d’une mobilisation de la réserve de précaution pour faire face à une dégradation imprévue du solde n’apparaît guère crédible, la réserve étant un instrument utile pour faire face à des aléas budgétaires, mais se révélant insuffisante vis-à-vis d’aléas économiques.
 
 <!-- p. 106 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        113
 
@@ -2400,7 +2241,6 @@ La Cour formule les recommandations suivantes :
 − Recommandation n° 7 - Fiabiliser les engagements budgétaires de l’Etat, notamment en utilisant toutes les potentialités de Chorus.
 
 <!-- p. 107 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre III
 
@@ -2408,10 +2248,8 @@ La Cour formule les recommandations suivantes :
 
 Le montant total des dépenses brutes exécutées sur le budget général s’élève à 380,17 Md€ en autorisations d’engagement et à 375,65 Md€ en crédits de paiements, soit respectivement une progression de 1,29 % et une réduction de 1,20 % par rapport à 2010, une fois ce dernier exercice corrigé des investissements d’avenir (32,44 Md€). En ne considérant que les dépenses nettes des remboursements et dégrèvements, qui représentent respectivement 295,78 et 291,25 Md€, l’exercice écoulé fait apparaître une progression des engagements de 3,62 % et des paiements de 0,32 %.
 
-##### Evolution des engagements de l’Etat 2010-2011 (en Md€)
-
 <!-- tableau id=p107-t521 pages=107 -->
-Evolution des engagements de l’Etat 2010-2011 (en Md€)
+- **Titre** : Evolution des engagements de l’Etat 2010-2011 (en Md€)
 
 |  | Exécution 2010 hors investissements d'avenir | LFI 2011 | Crédits disponibles | Exécution 2011 | Evolution d'exécution à exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -2420,18 +2258,15 @@ Evolution des engagements de l’Etat 2010-2011 (en Md€)
 | Budgets annexes | 2,10 | 2,19 |  | 2,24 | 6,7 % |
 | Comptes d'affectation spéciale | 58,47 | 60,57 | 63,97 | 55,37 | - 5,3 % |
 | Comptes de concours financiers | 87,28 | 99,10 | 99,35 | 95,46 | 9,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 108 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### Evolution des paiements de l’Etat 2010-2011 (en Md€)
 
 <!-- tableau id=p108-t191 pages=108 -->
-Evolution des paiements de l’Etat 2010-2011 (en Md€)
+- **Titre** : Evolution des paiements de l’Etat 2010-2011 (en Md€)
 
 |  | Exécution 2010 hors investissements d'avenir | LFI 2011 | Crédits disponibles | Exécution 2011 | Evolution d'exécution à exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -2440,29 +2275,26 @@ Evolution des paiements de l’Etat 2010-2011 (en Md€)
 | Budgets annexes | 2,30 | 2,19 | 2,19 | 2,18 | - 5,2 |
 | Comptes d'affectation spéciale | 58,66 | 60,57 | 64,31 | 55,47 | - 5,4 % |
 | Comptes de concours financiers | 74,56 | 105,04 | 106,97 | 102,46 | 37,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le seul élément caractéristique de l’exécution 2011 en termes de répartition des dépenses par nature tient à la poursuite de la baisse des dépenses d’investissements de l’Etat (titre 5). La consommation des crédits sur le titre 5 s’est élevée en 2011 à 11,59 Md€ en autorisations d’engagement et 11,18 Md€ en crédit de paiement. Alors que les dépenses d’investissement avaient connu une assez forte croissance en 2008 et 2009 sous l’effet du plan de relance, celles-ci se sont fortement réduites pour atteindre un niveau significativement plus bas que celui enregistré en 2007.
 
 Les dépenses d’investissement représentent désormais moins de 4 % des dépenses nettes du budget général. Même en tenant compte des dépenses effectuées hors du budget général (investissements d’avenir, « opération Campus »), la part de l’effort budgétaire consacré aux investissements demeure des plus réduites.
 
-##### Crédits d’investissement sur le budget général
-
 <!-- tableau id=p108-t581 pages=108 -->
-Crédits d’investissement sur le budget général
+- **Titre** : Crédits d’investissement sur le budget général
 
 | crédits titre 5 (en Md€) | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | 15,6 | 16,1 | 23,6 | 10,6 | 11,6 |
 | Crédits de paiement | 13,0 | 13,6 | 15,1 | 12,9 | 11,2 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 109 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        117
 
@@ -2484,7 +2316,6 @@ Cette double norme est un outil nécessaire de la maîtrise des dépenses de l�
 
 <!-- p. 110 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ### A - La norme de dépenses, outil de programmation de
 
@@ -2503,7 +2334,6 @@ Une fois le correctif de périmètre pris en compte, le dispositif de la loi est
 Tout d’abord, la norme de dépenses ne couvre pas les fonds de concours, qui ne figurent dans la loi de finances initiale que pour information : l’exécution des fonds de concours étant équilibrée en recettes et en dépenses, elle ne modifie pas le solde, mais les dépenses sur fonds de concours demeurent des dépenses de l’Etat (souvent équilibrées en recettes par des contributions des collectivités territoriales). En 2011, par exemple, le prélèvement d’un montant exceptionnel de 400 M€ sur le concessionnaire de l’autoroute A63 et son attribution à l’Agence de financement des infrastructures de transports de France (AFITF) sur un fonds de concours correspond à une forme de contournement de la norme de dépense dès lors que cette opération avait pour objectif de pallier l’insuffisance de la subvention d’équilibre inscrite sur la mission Ecologie.
 
 <!-- p. 111 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        119
 
@@ -2519,7 +2349,6 @@ En revanche, la Cour a observé dans son rapport du 30 novembre 2011 sur le déc
 
 <!-- p. 112 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Ces réserves tendent à montrer que la double norme est aujourd’hui stabilisée dans son usage au stade de la programmation de la loi de finances initiale et que son suivi en exécution progresse, mais qu’en tant que véritable plafond de dépenses, elle peut encore faire l’objet d’améliorations.
 
@@ -2533,21 +2362,18 @@ Le contrôle du respect de la double norme de dépense suppose une analyse déta
 
 D’après la définition des deux normes de dépenses, les plafonds prévus par la LPFP (donc avant mesures de périmètre) résultent de deux opérations : (i) la détermination des deux plafonds issus de la loi de finances initiale 2010 ; (ii) le report tel quel du même plafond pour le périmètre « 0 valeur » et l’actualisation du périmètre « 0 volume » au taux d’inflation prévu par la LPFP. A partir de ces derniers, ce sont les mesures de périmètre qui déterminent les plafonds de la loi de finances initiale à périmètre courant.
 
-##### Les plafonds de dépenses prévus par la LPFP (en Md€)
-
 <!-- tableau id=p112-t529 pages=112 -->
-Les plafonds de dépenses prévus par la LPFP (en Md€)
+- **Titre** : Les plafonds de dépenses prévus par la LPFP (en Md€)
 
 |  | LFI 2010 | Indice des prix appliqué | Plafond 2011 à périmètre 2010 | Mesures de périmètre et transferts | LFI 2011 |
 | --- | --- | --- | --- | --- | --- |
 | Périmètre "0 volume" : Dépenses nettes du BG +prélèvements sur recettes, hors FDC | 352,35 | 1,29% | 356,88 | 0,20 | 357,02 |
 | Périmètre "0 valeur" : dépenses nettes du BG +prélèvements sur recettes, hors dette, pensions et FDC | 274,84 |  | 274,84 | 0,81 | 275,65 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 113 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        121
 
@@ -2569,12 +2395,9 @@ Les paramètres de l’exécution 2011 qui permettent d’apprécier le respect 
 
 <!-- p. 114 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### L’exécution des dépenses 2011 sur les deux périmètres normés
 
 <!-- tableau id=p114-t191 pages=114 -->
-L’exécution des dépenses 2011 sur les deux périmètres normés
+- **Titre** : L’exécution des dépenses 2011 sur les deux périmètres normés
 
 |  | Exécution 2011 (en Md€) |
 | --- | --- |
@@ -2587,29 +2410,26 @@ L’exécution des dépenses 2011 sur les deux périmètres normés
 | Charges de la dette | 46,255 |
 | Contributions aux CAS Pensions hors attributions de produits | 35,796 |
 | Dépenses du périmètre "0 valeur" | 275,400 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Au regard de ces chiffres, le premier plafond a été légèrement dépassé tandis que le second a été respecté :
 
-##### L’exécution des dépenses 2011 par rapport aux deux plafonds
-
 <!-- tableau id=p114-t484 pages=114 -->
-L’exécution des dépenses 2011 par rapport aux deux plafonds
+- **Titre** : L’exécution des dépenses 2011 par rapport aux deux plafonds
 
 |  | Plafonds 2011 (en Md€) | Exécution 2011 (en Md€) | Ecart (en Md€) |
 | --- | --- | --- | --- |
 | Dépenses du périmètre "0 volume" | 357,02 | 357,45 | 0,43 |
 | Dépenses du périmètre "0 valeur" | 275,64 | 275,40 | -0,24 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour ce qui concerne le périmètre « 0 valeur », la gestion 2011 a été marquée par quelques accommodements, dont un substantiel : il s’agit de l’abondement de la subvention d’équilibre versée à l’AFITF à hauteur de 400 M€, évoquée précédemment. Si cette opération avait été inscrite sur le budget général (avec l’enregistrement d’une recette non fiscale et l’abondement du montant correspondant de la subvention d’équilibre inscrite sur la mission Ecologie), le plafond de dépenses du périmètre « 0 valeur » aurait été dépassé à due concurrence.
 
 <!-- p. 115 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        123
 
@@ -2631,7 +2451,6 @@ Diverses opérations de débudgétisation38 qui ont vu des opérateurs prendre e
 
 <!-- p. 116 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 #### 4 - Le respect des normes de dépenses sur des périmètres élargis
 
@@ -2652,14 +2471,11 @@ Ces deux plafonds auraient été respectés en 2011 (avec respectivement 371,374
 Ce résultat tend à montrer que la stabilisation des dépenses du budget général en 2011, pour la première fois, n’a pas été fragilisée par une progression parallèle d’une partie des dépenses fiscales, celles assimilables à des dépenses d’intervention, ou des dépenses sur des comptes spéciaux.
 
 <!-- p. 117 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        125
 
-##### Le respect des normes de dépense d’exécution à exécution
-
 <!-- tableau id=p117-t230 pages=117 -->
-Le respect des normes de dépense d’exécution à exécution
+- **Titre** : Le respect des normes de dépense d’exécution à exécution
 
 |  | Exécution 2010 corrigée des événements exceptionnels | Indice des prix à la consommation hors tabac | Plafonds actualisés | Mesures de périmètres | Plafonds à respecter en 2011 | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,19 +2483,16 @@ Le respect des normes de dépense d’exécution à exécution
 | Charges de la dette | 40,503 |  |  |  |  | 46,225 |
 | Contribution au CAS Pensions | 36,00 |  |  |  |  | 35,796 |
 | Dépenses du périmètre "0 valeur" | 277,743 |  | 277,743 | 0,81 | 278,55 | 275,43 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 118 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 126 COUR DES COMPTES
 
-##### Le respect des normes de dépense d’exécution à exécution sur des périmètres élargis
-
 <!-- tableau id=p118-t169 pages=118 -->
-Le respect des normes de dépense d’exécution à exécution sur des périmètres élargis
+- **Titre** : Le respect des normes de dépense d’exécution à exécution sur des périmètres élargis
 
 |  | Exécution 2010 corrigée des événements exceptionnels | Indice des prix à la consommation hors tabac | Plafonds actualisés | Mesures de périmètres | Plafonds à respecter en 2011 | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2697,12 +2510,11 @@ Le respect des normes de dépense d’exécution à exécution sur des périmèt
 | Intérêts versés sur les dotations des investissements d'avenir | 0,000 |  |  |  |  | 0,0465 |
 | Contribution au CAS Pensions | 36,000 |  |  |  |  | 35,796 |
 | Dépenses du périmètre "0 valeur" élargi | 291,650 |  | 291,650 | 0,870 | 292,520 | 289,307 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 119 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        127
 
@@ -2730,14 +2542,11 @@ L’exécution 2011 est marquée par un léger dépassement, d’un milliard d�
 
 <!-- p. 120 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ##### Programmation et exécution des dépenses des missions du budget
 
-##### général au regard du budget triennal 2009-2011 (en Md€)
-
 <!-- tableau id=p120-t252 pages=120 -->
-général au regard du budget triennal 2009-2011 (en Md€)
+- **Titre** : général au regard du budget triennal 2009-2011 (en Md€)
 
 | Crédits de paiement | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -2747,9 +2556,9 @@ général au regard du budget triennal 2009-2011 (en Md€)
 | Exécution | 241,38 | 245,11 | 248,35 |
 | écart entre exécution et annuité | -0,12 | 0,52 | 0,99 |
 | écart entre exécution et annuité hors charge de la dette | 4,75 | 4,22 | 2,36 |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir des données de la direction du budget)
+- **Source** : Cour des comptes (à partir des données de la direction du budget)
+<!-- /tableau -->
 
 La proximité du niveau d’exécution par rapport à la troisième annuité du budget triennal 2009-2011 tient en partie à une économie de 1,37 Md€ sur la charge de la dette. Hors charge de la dette, l’écart s’élève à 2,36 Md€, soit 1 % des dépenses totales.
 
@@ -2764,7 +2573,6 @@ En loi de finances initiale pour 2011, neuf missions sur 31 seulement respectaie
 Parmi elles, certaines se situaient même significativement en deçà de ce plafond, modifiant ainsi la trajectoire de dépense initialement
 
 <!-- p. 121 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        129
 
@@ -2786,7 +2594,6 @@ En exécution, le plafond global des dépenses prévu par le budget triennal 200
 
 <!-- p. 122 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Sur les 18 missions ayant dépassé les plafonds, dix accusent un dépassement supérieur à 5 %, signe de la difficulté qui s’attache, d’une part, à construire des trajectoires fiables à horizon de trois ans et, d’autre part, à maîtriser la dépense en exécution au sein des missions.
 
@@ -2799,7 +2606,6 @@ En revanche, d’autres missions dont les niveaux d’exécution étaient bien a
 Enfin, peu de missions enregistrent en 2011 des niveaux d’exécution en deçà des plafonds du budget triennal 2009-2011. Il s’agit en premier lieu les missions Défense (-0,47 Md€), Recherche et enseignement supérieur (-0,45 Md€) et, dans une moindre mesure, la mission Solidarité, insertion et égalité des chances (-0,19 Md€).
 
 <!-- p. 123 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        131
 
@@ -2811,10 +2617,8 @@ L’exercice 2011 constituait la première annuité du deuxième triennal 2011-2
 
 ##### Programmation et exécution des dépenses des missions du budget
 
-##### général au regard du budget triennal 2011-2013 (en Md€)
-
 <!-- tableau id=p123-t366 pages=123 -->
-général au regard du budget triennal 2011-2013 (en Md€)
+- **Titre** : général au regard du budget triennal 2011-2013 (en Md€)
 
 | Crédits de paiement | 2011 | 2012 |
 | --- | --- | --- |
@@ -2824,9 +2628,9 @@ général au regard du budget triennal 2011-2013 (en Md€)
 | Exécution | 250,26 |  |
 | écart entre exécution et annuité | 1,23 |  |
 | écart entre exécution et annuité hors charge de la dette | 0,36 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir des données de la direction du budget)
+- **Source** : Cour des comptes (à partir des données de la direction du budget)
+<!-- /tableau -->
 
 En exécution, le plafond global des dépenses de l’annuité du budget triennal 2011-2013 a été dépassé de 1,23 Md€ par les missions du budget général, dont les deux tiers s’expliquent par une charge de la dette plus importante que prévue initialement. C’est la raison pour laquelle la norme de dépense appliquée au périmètre « 0 valeur », qui ne comprend pas les charges de la dette, n’a été qu’à peine dépassé (cf. I ci-dessus), alors que l’ensemble des dépenses des missions du budget général accuse, lui, cet écart de 1,23 Md€.
 
@@ -2836,7 +2640,6 @@ Il s’agit, par ordre décroissant, des missions Immigration, asile et intégra
 
 <!-- p. 124 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ##### missions Santé (0,4 %), Recherche et enseignement supérieur (0,2 %), Enseignement scolaire (0,1 %) et Sécurité (0,1 %).
 
@@ -2865,7 +2668,6 @@ Cette situation illustre le fait que le principe d’auto-assurance joue aussi e
 [^42]: 42 Selon le rapport annexé à la loi de programmation, la non reconduction de la réserve de budgétisation s’explique par « l’ambition inédite du budget pluriannuel 2011-2013 en termes de maîtrise des dépenses […]. Cette contrainte plus élevée que par le passé ne permet pas de dégager des marges complémentaires. Elle doit à l’inverse conduire à donner au principe d’auto-assurance toute sa portée ».
 
 <!-- p. 125 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’EXECUTION DU BUDGET 2011                                                                        133
 
@@ -2887,12 +2689,10 @@ La Cour réitère la recommandation suivante :
 
 <!-- p. 126 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 − Recommandation n° 8 - Elargir le périmètre des normes de dépense à ceux des remboursements et dégrèvements qui procèdent de mesures de politiques publiques et à celles des dépenses des comptes spéciaux qui ne présentent pas de différence de nature avec celles du budget général.
 
 <!-- p. 127 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # TROISIEME PARTIE
 
@@ -2901,7 +2701,6 @@ La Cour réitère la recommandation suivante :
 # l’Etat en 2011
 
 <!-- p. 128 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Les grandes composantes du budget
 
@@ -2914,7 +2713,6 @@ La première est constituée des dépenses de personnel de l’Etat, qui ont rep
 Les trois composantes suivantes ont en commun d’être au cœur de la stratégie de maîtrise des dépenses de l’Etat développée dans le programme de stabilité communiqué à la commission européenne en avril 2011 et à l’appui de la loi de programmation, puisqu’elles ont toutes trois fait l’objet de prévisions à la baisse et, en principe, d’instruments de pilotage et de suivi rénovés. Il s’agit successivement des dépenses fiscales (chapitre II), des dépenses d’interventions (chapitre III) et des dépenses consacrées au financement des opérateurs de l’Etat (chapitre IV).
 
 <!-- p. 129 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre I
 
@@ -2930,12 +2728,9 @@ Cette diminution n’est toutefois qu’apparente car elle résulte du transfert
 
 <!-- p. 130 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### La masse salariale en valeur (en Md€)
 
 <!-- tableau id=p130-t191 pages=130 -->
-La masse salariale en valeur (en Md€)
+- **Titre** : La masse salariale en valeur (en Md€)
 
 | Année | Périmètre courant | Mesures de transfert et de périmètre | Périmètre de l’année précédente › Montant | Périmètre de l’année précédente › Évolution par rapport à l’année précédente à périmètre constant |
 | --- | --- | --- | --- | --- |
@@ -2945,37 +2740,32 @@ La masse salariale en valeur (en Md€)
 | › 2009 | 84,6 | 2,0 | 86,6 | \+ 0,97 % |
 | › 2010 | 82,5 | 2,7 | 85,2 | \+ 0,71 % |
 | 2011 | 81,4 | 1,6 | 82,9 | \+ 0,48 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Comme en 2009 et en 2010, la masse salariale, hors pensions, a dépassé le montant prévu en loi de finances initiale 2011 de 0,3 %.
 
-##### Masse salariale - écart entre exécution et loi de finances initiale
-
 <!-- tableau id=p130-t380 pages=130 -->
-Masse salariale - écart entre exécution et loi de finances initiale
+- **Titre** : Masse salariale - écart entre exécution et loi de finances initiale
 
 | Année | Loi de finances initiale Exécution Écart (en Md€) (en Md€) |
 | --- | --- |
 | 2006 2007 2008 2009 2010 2011 | 87,1 86,5 – 0,7 % 86,8 86,5 – 0,4 % 85,9 85,8 – 0,1 % 84,2 84,6 + 0,5 % 82,1 82,5 + 0,6 % 81,1 81,4 + 0,3 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ## I - La gestion des crédits de titre 2
 
 Sur l’ensemble du titre 2, les crédits consommés en 2011 (hors fonds de concours) sont très proches de ceux prévus dans la loi de finances initiale, avec un dépassement de seulement 25 M€.
 
 <!-- p. 131 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 141
 
-##### Crédits ouverts et crédits consommés en titre 2 en 2011 (en M€)
-
 <!-- tableau id=p131-t191 pages=131 -->
-Crédits ouverts et crédits consommés en titre 2 en 2011 (en M€)
+- **Titre** : Crédits ouverts et crédits consommés en titre 2 en 2011 (en M€)
 
 |  |  |
 | --- | --- |
@@ -2986,9 +2776,9 @@ Crédits ouverts et crédits consommés en titre 2 en 2011 (en M€)
 | Reports de crédits | 16 |
 | Crédits disponibles hors fonds de concours | 117 489 |
 | Crédits consommés hors fonds de concours | 117 148 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ce résultat recouvre cependant des situations contrastées selon les missions, plusieurs ayant nécessité des abondements en cours de gestion.
 
@@ -3002,7 +2792,6 @@ Le décret du 19 décembre 2011 portant transfert de crédits a donc organisé u
 
 <!-- p. 132 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Ce mouvement de transfert apparaît irrégulier au regard de l’article 12-II de la loi organique, dans la mesure où l’emploi des crédits transférés sur le programme 195 ne correspond pas à des actions des programmes d’origine46, comme le prescrit l’article 12-II de la loi organique relatif aux transferts.
 
@@ -3011,7 +2800,6 @@ En 2011, à défaut de relèvement des taux de contribution en cours d’année,
 [^44]: 44 Un abondement du CAS Pensions via le programme 195 avait déjà eu lieu en 2008, pour un montant de 145,5 M€. 45 Par exemple, dans la mission Enseignement scolaire, une partie des crédits de titre 2 destinés initialement au CAS pensions et non consommés a été utilisée pour couvrir le dépassement de 56,5 M€ sur les crédits hors CAS en fin de gestion. 46 Il y est revenu dans la cinquième partie (chapitre II – La régularité de l’exécution budgétaire).
 
 <!-- p. 133 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 143
 
@@ -3033,7 +2821,6 @@ Sur d’autres missions, l’écart peut être important entre le plafond d’em
 
 <!-- p. 134 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Ainsi, sur la mission Enseignement scolaire, le plafond d’emplois de 983 060 ETPT a été respecté, avec des effectifs de 973 729 ETPT au 31 décembre 2011. En ce qui concerne les programmes du ministère chargé de l’éducation, la réalisation du schéma d’emplois de 2011 a été supérieure à la prévision de 811 ETP. Les départs en retraite ont été supérieurs de 1 149 ETP, en particulier en raison du départ anticipé de nombreuses mères de trois enfants, si bien que le nombre total de sorties, toutes causes confondues, s’est révélé supérieur aux prévisions de 495 ETP. Quant aux entrées, elles sont inférieures de 316 ETP aux prévisions, essentiellement en raison d’un rendement moindre des concours de recrutement d’enseignants du second degré. Le taux de non remplacement d’un départ en retraite sur deux a été respecté pour les cinq programmes du ministère chargé de l’éducation, avec une réduction des effectifs de 16 924 pour 34 199 départs en retraite.
 
@@ -3046,7 +2833,6 @@ La loi de finances fixe deux types de plafonds d’emplois : un premier qui s’
 La Cour a déjà évoqué48 la situation particulière de certains personnels relevant de la mission interministérielle Enseignement scolaire, qui ne sont pas rémunérés sur le titre 2 et qui ne relèvent pas des 48 Notamment en novembre 2011 dans son rapport public thématique « La mise en œuvre de la loi organique relative aux lois de finances : un bilan pour de nouvelles perspectives »
 
 <!-- p. 135 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 145
 
@@ -3064,7 +2850,6 @@ Interrogés sur ces perspectives, le ministère chargé du budget a indiqué sou
 
 <!-- p. 136 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## III - La masse salariale
 
@@ -3072,10 +2857,8 @@ Le ralentissement de la progression de la masse salariale de l’Etat s’est po
 
 ##### Décomposition de l’évolution en 2011 de la masse salariale de
 
-##### l’Etat (y compris fonds de concours) en M€
-
 <!-- tableau id=p136-t298 pages=136 -->
-l’Etat (y compris fonds de concours) en M€
+- **Titre** : l’Etat (y compris fonds de concours) en M€
 
 |  |  |
 | --- | --- |
@@ -3100,7 +2883,6 @@ Le premier est le « retour catégoriel » accordé aux agents en contrepartie d
 Sur la mission Gestion des finances publiques et des ressources humaines, où le taux de non remplacement des départs en retraite a été de 64 % en 2011, le taux de retour catégoriel a ainsi atteint 55% en 2011 (après 64 % en 2010), pour un montant d’économies liées au schéma d’emplois en forte hausse en 2011, avec 167 M€, contre 125 M€ en 2010. Le retour catégoriel par ETPT est croissant : 659 € en 2011, contre 554 € en 2010 et 440 € en 2009.
 
 <!-- p. 137 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 147
 
@@ -3112,7 +2894,6 @@ Le second facteur qui explique le dépassement des prévisions de la loi de fina
 
 <!-- p. 138 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Ces différentes situations qui traduisent les difficultés à contenir la progression de la masse salariale conduisent à s’interroger sur les conditions dans lesquelles la trajectoire prévue par la programmation pluriannuelle pourra être respectée. La loi de programmation des finances publiques a prévu une hausse de 0,6 Md€ de la masse salariale en 2011, suivie d’une diminution de 1 Md€ à l’horizon 2013. La loi de finances initiale pour 2012 prévoit ainsi une diminution de 0,5 Md€ (à périmètre constant et hors pensions), qui constituerait une rupture avec la tendance à l’augmentation de la masse salariale observée traditionnellement. Mais cet objectif ne pourra être tenu que si ces deux facteurs, retour catégoriel et recours aux heures supplémentaires, sont maîtrisés à l’égal de la réduction des effectifs.
 
@@ -3127,7 +2908,6 @@ Globalement, le schéma d’emploi a été respecté en 2011 avec une diminution
 Le ralentissement de la croissance de la masse salariale tient pour beaucoup au faible impact de la valeur du point, qui s’est limité à l’effet report de la revalorisation du 1er juillet 2010. La progression de la masse salariale reste toutefois dynamique dans certaines missions (même en dehors de la contribution au CAS Pensions) à périmètre constant, alors même que les effectifs diminuent. Cette situation touche notamment la mission Défense, la mission Gestion des finances publiques et des
 
 <!-- p. 139 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 149
 
@@ -3140,7 +2920,6 @@ La Cour formule les deux recommandations suivantes :
 -Recommandation n° 10 - Intégrer dans le plafond d’emplois ministériel de la mission Enseignement scolaire les emplois permanents de l’Etat relevant de la vie scolaire.
 
 <!-- p. 140 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre II
 
@@ -3158,7 +2937,6 @@ L’orientation générale consistant à mieux évaluer et à réviser à la bai
 
 <!-- p. 141 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 - la première tentative de limitation du coût des dépenses fiscales engagée en 2008, construite autour d’une règle de gage de toute mesure nouvelle, n’a débouché sur aucun résultat tangible et s’est trouvée interrompue par le volet fiscal du plan de relance dès 2009.
 
@@ -3185,7 +2963,6 @@ L’annexe Voies et moyens de chaque projet de loi de finances initiale présent
 [^50]: 50 En 2009, en retraitant l’impact du plan de relance sur le calendrier d’exigibilité de la créance des entreprises au titre du crédit impôt recherche, de façon à conserver une méthode comparable de 2009 à 2011, le coût global des dépenses fiscales était de 69,1 milliards d’euros.
 
 <!-- p. 142 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 153
 
@@ -3205,7 +2982,6 @@ Le caractère réducteur de la liste des dépenses fiscales présentée dans l�
 
 <!-- p. 143 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ### B - Une diminution du coût des dépenses fiscales à peine
 
@@ -3215,10 +2991,8 @@ Le caractère réducteur de la liste des dépenses fiscales présentée dans l�
 
 Compte tenu de la méthodologie exposée par la Cour depuis son rapport public annuel pour 201153, le coût des dépenses fiscales aurait reculé en 2011 par rapport à 2010 de 800 M€ environ.
 
-##### Evaluation du coût des dépenses fiscales (en Md€)
-
 <!-- tableau id=p143-t319 pages=143 -->
-Evaluation du coût des dépenses fiscales (en Md€)
+- **Titre** : Evaluation du coût des dépenses fiscales (en Md€)
 
 |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -3226,9 +3000,9 @@ Evaluation du coût des dépenses fiscales (en Md€)
 | Correction plan de relance | -3,8 | -1,8 | \+1,5 |
 | Correction périmètre (TCA) | - | - | \+1,1 |
 | TOTAL | 69,1 | 70,9 | 70,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, RPA 2012
+- **Source** : Cour des comptes, RPA 2012
+<!-- /tableau -->
 
 Cette réduction peut être regardée comme la première manifestation d’une stratégie amorcée il y a plusieurs exercices.
 
@@ -3237,7 +3011,6 @@ En effet, huit mesures adoptées depuis 2009 ont plus particulièrement contribu
 Ces huit mesures, à elles seules, ont entraîné plus de 2,3 Md€ d’économies en 2011 par rapport à 2010. Mais l’impact global de ces mesures a été diminué par l’adoption de mesures nouvelles ou par l’évolution spontanée de dispositifs existants, et notamment des plus 53 Le tableau tient notamment compte de l’impact du plan de relance sur la chronique d’exigibilité de la créance du Crédit d’impôt recherche, et de l’exclusion de la TCA du champ des dépenses fiscales.
 
 <!-- p. 144 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 155
 
@@ -3245,10 +3018,8 @@ coûteux, ce qui explique in fine diminution à peine amorcée du coût total de
 
 De surcroît, l’évaluation à la baisse de ce coût en 2011 doit être considérée avec précaution. Elle s’appuie en effet sur des données prévisionnelles, dont l’expérience montre qu’elles sont corrigées selon un calendrier très tardif. Le tableau ci-dessous retrace ainsi l’évolution, pour un même millésime de dépenses, de l’évaluation publiée dans les documents budgétaires du coût du crédit impôt recherche (CIR). Il montre que les ajustements de l’évaluation en N+2 dépassent en général 10 % de la dépense évaluée initialement.
 
-##### Evaluation de la dépense liée au CIR dans les PAP (en M€)
-
 <!-- tableau id=p144-t330 pages=144 -->
-Evaluation de la dépense liée au CIR dans les PAP (en M€)
+- **Titre** : Evaluation de la dépense liée au CIR dans les PAP (en M€)
 
 |  | PAP 2008 | PAP 2009 | PAP 2010 | PAP 2011 | PAP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -3257,9 +3028,9 @@ Evaluation de la dépense liée au CIR dans les PAP (en M€)
 | 2010 |  |  | 4 000 | 4 500 | 4 900 |
 | 2011 |  |  |  | 2 100 | 2 275 |
 | 2012 |  |  |  | 2 100 | 2 300 |
-<!-- /tableau -->
 
-Source : Cour des compte
+- **Source** : Cour des compte
+<!-- /tableau -->
 
 Ces corrections tardives de l’évaluation des dépenses fiscales ne sont qu’un aspect des incertitudes entourant leur chiffrage. La Cour a détaillé, dans ses rapports publics précités, les limites et les failles – parfois inévitables – des méthodes d’évaluation utilisées. Le cas des seize dépenses fiscales rattachées à titre principal à la mission Santé en fournit une bonne illustration : deux de ces dépenses ne sont pas chiffrées, pour neuf d’entre elles, représentant au total 331 M€, le nombre de bénéficiaires est indéterminé, et pour dix d’entre elles, la fiabilité du chiffrage ne dépasse pas l’ordre de grandeur quoiqu’elles représentent un total de 1,78 Md€54.
 
@@ -3269,7 +3040,6 @@ De plus, l’évaluation de la dynamique du coût des dépenses fiscale est enco
 
 <!-- p. 145 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Ces difficultés d’évaluation soulignent le risque que représente le recours à la dépense fiscale. Non seulement son coût est difficile à réguler, mais il est mal connu des administrations, comme en attestent de surcroît de nombreux exemples de dispositifs instaurés sur la base d’une évaluation qui s’est avérée avec le temps très inférieure à la perte de recettes finalement supportée par les finances publiques.
 
@@ -3286,24 +3056,20 @@ En second lieu, d’autres dépenses fiscales ont un coût décalé dans le temp
 [^56]: 56 La créance fiscale correspond au montant du droit à réduction d’impôt obtenu par les entreprises pour une année n ; cette créance est imputée sur l’impôt sur les sociétés de l’entreprise pour l’année suivante ou les deux années qui suivent si l’imposition n’est pas d’un montant suffisant, le solde faisant l’objet d’une restitution de la part de l’Etat la quatrième année. La dépense fiscale d’une année n pour l’Etat correspond à la part des créances fiscales qui donnent lieu à une moindre rentrée d’impôt ou directement à une restitution financière durant cette année n.
 
 <!-- p. 146 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 157
 
-##### Evolution de la créance et de la dépense fiscales pour le CIR (en M€)
-
 <!-- tableau id=p146-t191 pages=146 -->
-Evolution de la créance et de la dépense fiscales pour le CIR (en M€)
+- **Titre** : Evolution de la créance et de la dépense fiscales pour le CIR (en M€)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Créance fiscale | 4 500 | 4 700 | 5 186 | 5 094 | 5 268 | 5 476 |
 | Dépense fiscale | 1 500 | 6 200 | 4 900 | 2 275* | 2 300* | n.d |
 
-* Projet de loi de finances initiale
+- **Note** : * Projet de loi de finances initiale
+- **Source** : ministère de l’enseignement supérieur et de la recherche
 <!-- /tableau -->
-
-Source : ministère de l’enseignement supérieur et de la recherche
 
 Pour l’exercice 2011, la discordance entre le niveau élevé de la créance fiscale et le niveau beaucoup plus bas de la dépense fiscale constitue un risque. En effet, les niveaux respectifs de la créance et de la dépense ne peuvent que se rejoindre. De fait, l’exécution 2011 fait apparaître un dépassement de plus de 575 M€ par rapport au montant évalué dans la loi de finances initiale (avec près de 2,8 Md€ de dépenses), qui a pourtant été reconduit dans le projet de loi de finances pour 2012. A l’horizon 2013 et 2014, la dépense fiscale liée au CIR en « régime de croisière » pourrait être supérieure d’environ 2 Md€ au niveau estimés dans les deux lois de finances initiales pour 2011 et 2012.
 
@@ -3317,7 +3083,6 @@ Les dépenses fiscales sont presque toujours conçues et gérées indépendammen
 
 <!-- p. 147 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ### A - Les dépenses fiscales demeurent encore étrangères à
 
@@ -3336,7 +3101,6 @@ Cette situation empêche la stratégie affichée par la loi de programmation de 
 [^57]: 57 Dépenses n° 800103, 800116 et 800403.
 
 <!-- p. 148 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 159
 
@@ -3360,7 +3124,6 @@ Depuis 2008, l’attention des pouvoirs publics et les travaux conduits par les 
 
 <!-- p. 149 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Cependant, en supposant que ce ratio est avéré, 7 % du coût total des dépenses fiscales résulteraient d’une multitude de dispositifs de très faible ampleur, tout en représentant un total de près de 5 milliards d’euros. L’enjeu d’une rationalisation de ces multiples dispositifs est donc substantiel, et les objectifs de réduction des dépenses fiscales gagneraient à s’appuyer davantage sur les dépenses jugées inefficaces, mêmes si leurs montants unitaires apparaissent faibles.
 
@@ -3377,7 +3140,6 @@ La Cour formule la recommandation suivante :
 Recommandation n° 11 - Améliorer l’évaluation de l’efficacité et du coût des dépenses fiscales en y associant davantage les responsables de programmes et tenir compte des résultats de cette évaluation dans la fixation des objectifs de réduction portés par les documents de programmation pluriannuelle.
 
 <!-- p. 150 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre III
 
@@ -3385,10 +3147,8 @@ Recommandation n° 11 - Améliorer l’évaluation de l’efficacité et du coû
 
 Les dépenses d’intervention imputées sur le titre 6 ont représenté en 2011 un total de 150,26 Md€ sur le budget général, comprenant 82,35 Md€ de remboursements et dégrèvements et 67,9 Md€ de dépenses nettes.
 
-##### Evolution des dépenses du titre 6 à champ courant (en Md€)
-
 <!-- tableau id=p150-t460 pages=150 -->
-Evolution des dépenses du titre 6 à champ courant (en Md€)
+- **Titre** : Evolution des dépenses du titre 6 à champ courant (en Md€)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3399,15 +3159,14 @@ Evolution des dépenses du titre 6 à champ courant (en Md€)
 | Appels en garantie | 0,3 | 0,2 | 0,2 | 0,1 | 0,6 |
 | Total du titre 6 | 143,2 | 154,3 | 184,1 | 167,5 | 150,3 |
 | Titre 6 hors remboursements et dégrèvements | 80,99 | 62,13 | 72,43 | 77,62 | 67,9 |
-<!-- /tableau -->
 
-Source : India-LOLF
+- **Source** : India-LOLF
+<!-- /tableau -->
 
 La construction du budget triennal 2011-2013 effectuée dans le cadre de la loi de programmation des finances publiques (LPFP) du 28 décembre 2010 s’est appuyée sur des règles transversales d’économies ambitieuses pour les dépenses d’intervention, autour d’un « réexamen systématique des dispositifs d’intervention, avec pour objectif le même effort de 10 % à horizon 2013 que sur le fonctionnement »59.
 
 <!-- p. 151 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Bien que l’objectif d’une réduction globale des dépenses de 10 % ait ainsi été explicitement affiché, les efforts déclinés par catégories de dépenses dans le rapport annexé à la loi de programmation des finances publiques 2011-2013 n’ont porté, en réalité, que sur un périmètre restreint aux dépenses classées dans les catégories dites « de guichet » et « discrétionnaires », soit une masse de 58,9 Md€ en loi de finances initiale 2011, avec une cible d’économies à trois ans de 2,4 Md€, soit une réduction de 4 % d’ici 2013 appliquée à ce périmètre.
 
@@ -3426,7 +3185,6 @@ Selon la définition posée à l’article 5 de la loi organique relative aux lo
 [^59]: 59 Rapport annexé à la loi de programmation des finances publiques 2011-2014.
 
 <!-- p. 152 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 163
 
@@ -3438,19 +3196,17 @@ Deux séries d’objectifs chiffrés ont été affichées pour les deux premièr
 
 ##### Objectifs de la loi de programmation des finances publiques pour les
 
-##### années 2011 à 2013 (en Md€)
-
 <!-- tableau id=p152-t324 pages=152 -->
-années 2011 à 2013 (en Md€)
+- **Titre** : années 2011 à 2013 (en Md€)
 
 |  | LFI 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Dépenses dites « de guichet » | 37,6 | 37,6 | 37,5 | 38,0 |
 | Dépenses discrétionnaires | 21,9 | 21,3 | 20,2 | 19,1 |
 | Total | 59,5 | 58,9 | 57,9 | 57,1 |
-<!-- /tableau -->
 
-Source : Rapport annexé à la LPFP
+- **Source** : Rapport annexé à la LPFP
+<!-- /tableau -->
 
 L’objectif d’économies nettes affiché par la loi de programmation représente ainsi un total de 2,4 Md€ en 2013 par rapport à la loi de finances initiale 2010 sur ce périmètre, soit une réduction de 4 % sur la période.
 
@@ -3466,7 +3222,6 @@ Les catégories construites par les services du ministère chargé du budget pou
 
 <!-- p. 153 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Le périmètre construit à partir des catégories de la loi de programmation (guichet, discrétionnaires, dotations normées) différant de celui du titre 6 hors dépenses remboursements et dégrèvements, des ajustements lui ont été appliqués par les services du ministère chargé du budget au titre du suivi de la loi de programmation, à la fois pour en exclure ou y intégrer tel ou tel dispositif.
 
@@ -3483,7 +3238,6 @@ En ce qui concerne les dépenses « discrétionnaires », le champ a été rédu
 Les services du ministère du budget n’ont pas été en mesure de communiquer l’intégralité des ajustements opérés entre les deux documents, mais le sens général de ces mouvements a conduit à basculer certaines dépenses dans la catégorie « dotations règlementées » non 60 A noter que le total des dépenses sorties du périmètre en 2011 est de 1,9 Md€ mais aucune explication n’a pu être fournie sur les 0,6 Md€ restants.
 
 <!-- p. 154 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 165
 
@@ -3495,10 +3249,8 @@ Cette réduction de périmètre illustre la difficulté pour la direction du bud
 
 Sur ce périmètre conventionnel, l’exécution 2011, avec 67,33 Md€, est globalement en ligne avec la prévision formée en loi de finances initiale (67,24 Md€). Les dépenses dites « de guichet » dépassent leur plafond de 125 M€, les dotations réglementées de 185 M€, alors que les dépenses discrétionnaires sont en retrait de 219 M€.
 
-##### Les résultats de l’exécution 2011 (en Md€)
-
 <!-- tableau id=p154-t475 pages=154 -->
-Les résultats de l’exécution 2011 (en Md€)
+- **Titre** : Les résultats de l’exécution 2011 (en Md€)
 
 |  | Guichet | Discrétionnaires | Dotations réglementées | Total |
 | --- | --- | --- | --- | --- |
@@ -3506,9 +3258,9 @@ Les résultats de l’exécution 2011 (en Md€)
 | LPFP objectifs 2011 | 37,6 | 21,3 | n.d. | n.s. |
 | LFI 2011 | 38,22 | 18,87 | 10,1 | 67,24 |
 | Exécution 2011 | 38,34 | 18,65 | 10,3 | 67,33 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les principaux écarts constatés sur les dépenses dites « de guichet » portent sur les aides personnelles au logement (+258 M€), la revalorisation des pensions (+107 M€), les bourses de l’enseignement supérieur (+139 M€) et les allocations temporaires d’attente et d’hébergement d’urgence (+195 M€) qu’a pu en partie compenser une sous-exécution des primes d’épargne logement (-420 M€) et du RSA-activité (-176 M€).
 
@@ -3516,12 +3268,9 @@ Mais en l’absence de données 2010 pro forma sur le périmètre qui a finaleme
 
 <!-- p. 155 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### La trajectoire des dépenses d’intervention en 2012 (en Md€)
 
 <!-- tableau id=p155-t316 pages=155 -->
-La trajectoire des dépenses d’intervention en 2012 (en Md€)
+- **Titre** : La trajectoire des dépenses d’intervention en 2012 (en Md€)
 
 |  | Guichet | Discrétionnaires | Dotations réglementées | Total |
 | --- | --- | --- | --- | --- |
@@ -3529,9 +3278,9 @@ La trajectoire des dépenses d’intervention en 2012 (en Md€)
 | LPFP objectifs 2011 | 37,6 | 21,3 | n.d. | n.s. |
 | LFI 2011 | 38,22 | 18,87 | 10,15 | 67,24 |
 | LFI 2012 | 37,83 | 17,98 | 10,11 | 65,92 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Au terme d’une première année de mise en œuvre de ce qui devait constituer un axe majeur du budget triennal 2011-2013 construit en application de la loi de programmation, il apparaît que les changements de périmètre opérés et l’absence d’explications détaillées sur les modifications effectuées, ont rendu impossible toute analyse de l’évolution des dépenses d’interventions au regard des objectifs chiffrés affichés à l’automne 2010.
 
@@ -3546,7 +3295,6 @@ Sur la période 2007-2011, les dépenses regroupées sur le titre 6 sont diffici
 Certaines dépenses du titre 6 présentent une forte sensibilité à la conjoncture du fait même de la nature des dispositifs.
 
 <!-- p. 156 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 167
 
@@ -3564,7 +3312,6 @@ Au vu des éléments rassemblés par la Cour dans le cadre de ses contrôles sur
 
 <!-- p. 157 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les sous-budgétisations dans la loi de finances initiale et les reports de charges en fin de gestion en sont un symptôme. Les exemples des bourses d’enseignement supérieur ou des aides à l’hébergement et l’allocation temporaire d’attente ont déjà été évoqués.
 
@@ -3581,7 +3328,6 @@ La maîtrise globale des dispositifs d’intervention, à peine entamée en 2011
 Les objectifs de maîtrise des dépenses d’intervention affichés par la loi de programmation des finances publiques et le budget triennal 2011-2013 sont ambigus. La trajectoire de réduction globale, annoncée à 10 %, s’applique en réalité à un périmètre restreint aux dépenses classées dans les catégories dites « de guichet » et « discrétionnaires »
 
 <!-- p. 158 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011 169
 
@@ -3598,7 +3344,6 @@ Recommandation n° 12 - Définir de manière précise le périmètre des disposi
 Recommandation n° 13 - Décliner les objectifs de réduction des dispositifs d’intervention en fonction de leur performance plutôt qu’en raison de leur plus ou moins forte rigidité.
 
 <!-- p. 159 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre IV
 
@@ -3618,7 +3363,6 @@ La liste des opérateurs varie beaucoup d’une année sur l’autre et a été 
 
 <!-- p. 160 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Deux tendances parallèles peuvent cependant être distinguées : globalement, une réduction du nombre d’opérateurs, puisque ceux-ci sont passés de 798 en 2007 à 584 en 2011 sous l’effet de déclassements et de mesures de recomposition ; et ministère par ministère, une utilisation croissante du mode de gestion par « agences », qui vise à confier à des opérateurs des pans de plus en plus importants des politiques publiques.
 
@@ -3641,14 +3385,11 @@ Les versements du budget de l’Etat aux opérateurs revêtent trois formes : le
 En s’en tenant aux prévisions d’exécution, en crédits de paiement, comme en autorisations d’engagement, le montant des versements aux opérateurs a doublé entre 2007 et 2011 pour atteindre un montant total de 39,22 Md€. Le rythme de cette progression est de l’ordre de 5 Md€ par an environ, et ne s’est pas infléchi en 2011.
 
 <!-- p. 161 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011              173
 
-##### Montant des versements aux opérateurs programmés en loi de finances initiale de 2007 à 2011
-
 <!-- tableau id=p161-t194 pages=161 -->
-Montant des versements aux opérateurs programmés en loi de finances initiale de 2007 à 2011
+- **Titre** : Montant des versements aux opérateurs programmés en loi de finances initiale de 2007 à 2011
 
 | En M€ | 2007 › AE | 2007 › CP | 2008 › AE | 2008 › CP | 2009 › AE | 2009 › CP | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3656,12 +3397,11 @@ Montant des versements aux opérateurs programmés en loi de finances initiale d
 | Dotations en fonds propres | 75 | 63 | 313 | 220 | 412 | 267 | 689 | 283 | 455 | 185 |
 | Transferts | 4 264 | 4 089 | 8 465 | 7 933 | 8 403 | 8 585 | 11 107 | 11 078 | 14 671 | 14 225 |
 | Total | 20 321 | 20 223 | 26 257 | 25 567 | 30 124 | 29 850 | 36 211 | 35 721 | 39 743 | 39 225 |
+
+- **Source** : Fascicules « Opérateurs de l’Etat » 2008-2012
 <!-- /tableau -->
 
-Source : Fascicules « Opérateurs de l’Etat » 2008-2012
-
 <!-- p. 162 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011              174
 
@@ -3674,25 +3414,22 @@ Très rares sont les missions où les versements aux opérateurs se sont réduit
 L’analyse des subventions pour charges de service public en 2010 et 2011, rapportées aux exercices précédents, ne montre aucun infléchissement de leur volume à périmètre courant. Au contraire, pour la première fois, leur montant a dépassé celui des dépenses de fonctionnement des administrations au sein du titre 3.
 
 <!-- p. 163 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011              175
 
 ##### Evolution des subventions pour charges de service public entre 2007
 
-##### et 2011 (exécution à périmètre courant)
-
 <!-- tableau id=p163-t203 pages=163 -->
-et 2011 (exécution à périmètre courant)
+- **Titre** : et 2011 (exécution à périmètre courant)
 
 | En Md€ | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution | Evolution depuis 2007 | Evolution par rapport à 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SCSP | 15,19 | 16,11 | 20,02 | 21,72 | 24,93 | 9,73 | 64 % | 14,80 % |
 | Total titre 3 | 36,19 | 37,04 | 44,94 | 47,92 | 47,68 | 11,49 | 32 % | - 0,50 % |
 | Part des SCSP dans le titre 3 | 41,9 % | 43,5 % | 44,5 % | 45,3 % | 52,3 % |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La part des subventions pour charges de service public aux opérateurs est ainsi passée de 42 % du titre 3 en 2007 à 52,3 % en 2011. Alors que l’ensemble des dépenses de fonctionnement (crédits de titre 3) se réduisaient légèrement entre 2010 et 2011, les subventions pour charge de service public ont continué de croître de 3,21 M€, soit de 15 % entre 2010 et 2011.
 
@@ -3704,22 +3441,19 @@ Depuis le 1er janvier 2009, les opérateurs sont soumis à un plafond d’emploi
 
 <!-- p. 164 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 A périmètre courant, les plafonds d’emplois des opérateurs ont considérablement augmenté entre 2009 et 2011, avec toutefois des tendances diverses selon les missions.
 
-##### Emplois sous plafond des opérateurs
-
 <!-- tableau id=p164-t234 pages=164 -->
-Emplois sous plafond des opérateurs
+- **Titre** : Emplois sous plafond des opérateurs
 
 |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
 | ETP | 266 061 | 338 879 | 365 928 |
 | var. (%) |  | \+ 27 % | \+ 8% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces plafonds sont toutefois loin de constituer des références aussi précises que le sont les plafonds d’emploi ministériels. Outre qu’à l’inverse de ces derniers, ils ne sont pas toujours construits à partir de données exprimées en équivalent-temps-plein-travaillés (ETPT) mais souvent en simples équivalent-temps-plein (ETP), ils sont affectés chaque année par différents mouvements entre les emplois rémunérés par l’Etat (donc sous plafond ministériel) mais affectés dans les opérateurs, et les emplois directement rémunérés par les opérateurs. Or, la croissance des premiers peut manifester la montée en puissance d’opérateurs sans que cela se traduise dans leur plafond d’emplois. Par exemple, sur la mission Culture, les évolutions observées depuis 2007 montrent à la fois une progression de 351 emplois « État » affectés dans les opérateurs (+9 %) et une progression de 616 emplois plafonnés rémunérés par les opérateurs (+ 4,3 %).
 
@@ -3728,7 +3462,6 @@ Les données d’exécution des plafonds d’emplois des opérateurs sont chaque
 Les dépassements pour d’autres missions ne sont pas rares, alors qu’une telle situation est devenue quasiment impossible pour les plafonds d’emploi ministériels. C’est ainsi l’absence d’outils de prévision et de suivi des emplois qui explique que l’Office français de l’immigration et de l’intégration (OFII) ait dépassé son plafond d’emplois autorisé de 15 ETP en 2011.
 
 <!-- p. 165 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011              177
 
@@ -3758,7 +3491,6 @@ La réduction des dépenses de personnel de 1,5 % correspond, de façon globale,
 
 <!-- p. 166 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 En premier lieu, les opérateurs de la mission interministérielle Recherche et enseignement supérieur, qui représentent 64 % des emplois sous plafond des opérateurs de l’Etat (233 142 sur 365 928), ont été dispensés de cette norme transversale. Il en a été de même des opérateurs de la mission Immigration et asile.
 
@@ -3773,7 +3505,6 @@ Les opérateurs de la mission Economie ont respecté, dans leur ensemble, la rè
 Sur la mission Défense, à périmètre constant, le plafond d’emplois de l’ensemble des opérateurs a été réduit de 8 équivalents temps plein, ce qui paraît très modeste. Outre le principe général du non remplacement d’un départ à la retraite sur deux, les objectifs prennent en effet en compte « des contraintes particulières, notamment les faibles marges de manœuvre des musées et le maintien des effectifs de l’Office national d’études et de recherche aérospatiales. » Cette approche revient donc à exonérer quatre opérateurs sur 10 de l’application de la règle.
 
 <!-- p. 167 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011              179
 
@@ -3793,12 +3524,9 @@ De surcroît, d'évolution des subventions est hétérogène entre les opérateu
 
 <!-- p. 168 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### Opérateurs selon l’évolution 2010 – 2011 des subventions
 
 <!-- tableau id=p168-t197 pages=168 -->
-Opérateurs selon l’évolution 2010 – 2011 des subventions
+- **Titre** : Opérateurs selon l’évolution 2010 – 2011 des subventions
 
 | Opérateurs dont les subventions se sont réduites | Opérateurs dont les subventions sont restées stables | Opérateurs dont les subventions ont progressé |
 | --- | --- | --- |
@@ -3814,7 +3542,6 @@ Au-delà de ces résultats modestes, certaines missions se sont sensiblement él
 Ainsi, pour la mission Santé, alors que le PLF 2011 affichait une baisse de 15,3 % des subventions allouées aux opérateurs par rapport à 2010, l’exécution montre au contraire une hausse de 6 %. Cet écart s’explique en partie par la nécessité de compléter en cours d’année les dotations des agences régionales de santé (ARS) du fait de leur assujettissement, en tant qu’opérateurs, à la taxe sur les salaires, qui n’avait pas été anticipé en loi de finances initiale.
 
 <!-- p. 169 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES GRANDES COMPOSANTES DU BUDGET DE L’ETAT EN 2011              181
 
@@ -3835,7 +3562,6 @@ La Cour formule à cet égard la recommandation suivante :
 Recommandation n° 14 – Améliorer et fiabiliser les instruments de suivi et de pilotage des opérateurs, notamment pour ce qui concerne la fixation et le contrôle des plafonds d’emplois.
 
 <!-- p. 170 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # QUATRIEME PARTIE
 
@@ -3844,7 +3570,6 @@ Recommandation n° 14 – Améliorer et fiabiliser les instruments de suivi et d
 # les autres entités publiques
 
 <!-- p. 171 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Les relations du budget de l’Etat avec
 
@@ -3861,7 +3586,6 @@ Les relations entre l’Etat et la sécurité sociale, évoquées au chapitre II
 Les relations budgétaires entre l’Etat et l’Union européenne (chapitre III) sont de nature différente puisqu’elles portent majoritairement sur des ressources appartenant en propre à l’Union, qui ne font que transiter par le budget ou la comptabilité de l’Etat. Depuis deux exercices, la participation de la France à l’Union prend une nouvelle dimension budgétaire et financière supplémentaire à travers la contribution aux politiques et instruments de stabilisation de la zone euro.
 
 <!-- p. 172 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre I
 
@@ -3881,7 +3605,6 @@ Afin que les collectivités territoriales contribuent à la stratégie de maîtr
 
 <!-- p. 173 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les prélèvements et dépenses constatés sur ce périmètre ont atteint 50,591 Md€ en exécution, pour une prévision de 50,562 Md€. La stabilisation en valeur prévue par la loi de programmation des finances publiques n’a donc pas été strictement respectée.
 
@@ -3889,10 +3612,8 @@ Les prélèvements et dépenses constatés sur ce périmètre ont atteint 50,591
 
 Ainsi que le montre le tableau ci-dessous, la réduction de 32 % de la charge budgétaire que représentent les prélèvements sur recettes et les dépenses du budget général résulte de la disparition de la compensation transitoire versée en 2010 du fait de la suppression de la taxe professionnelle (32,43 Md€) et de la réduction des dégrèvements induite par la réforme de la fiscalité locale (-4,76 Md€).
 
-##### Les concours de l’Etat aux collectivités territoriales
-
 <!-- tableau id=p173-t491 pages=173 -->
-Les concours de l’Etat aux collectivités territoriales
+- **Titre** : Les concours de l’Etat aux collectivités territoriales
 
 | en Md€ | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -3907,10 +3628,9 @@ Les concours de l’Etat aux collectivités territoriales
 [^61]: 61 Il s’agit de la dotation de compensation de la réforme de la taxe professionnelle et de la dotation de garantie des reversements des fonds départementaux de taxe professionnelle.
 
 <!-- p. 174 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p174-t173 pages=174 -->
-LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 189
+- **Titre** : LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 189
 
 | en Md€ | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -3921,9 +3641,9 @@ LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 189
 | Total des opérations budgétaires (A) | 73,78 | 80,88 | 108,04 | 72,97 |
 | Fiscalité transférée aux régions, aux départements et aux communes (B) | 20,24 | 19,34 | 21,79 | 27,32 |
 | Total général (A+B) | 94,02 | 100,22 | 129,83 | 100,29 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ### A - L’évolution des prélèvements sur recettes
 
@@ -3935,7 +3655,6 @@ L’analyse de la variation des prélèvements sur recettes entre 2010 et 2011 n
 
 <!-- p. 175 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Le tableau suivant présente l’exécution 2010 retraitée des effets de la réforme de la taxe professionnelle et de la sortie du produit des amendes de police du périmètre des prélèvements sur recettes.
 
@@ -3945,10 +3664,8 @@ S’agissant des prélèvements sur recettes compris dans l’enveloppe normée 
 
 ##### Evolution des prélèvements sur recettes 2010-2011 après retraitements des effets de périmètre et du régime transitoire de
 
-##### réforme de la taxe professionnelle
-
 <!-- tableau id=p175-t421 pages=175 -->
-réforme de la taxe professionnelle
+- **Titre** : réforme de la taxe professionnelle
 
 | En M€ (en AE=CP) | 2010 | retraitements | 2010 retraité | 2011 retraité | Ecart |
 | --- | --- | --- | --- | --- | --- |
@@ -3963,10 +3680,9 @@ réforme de la taxe professionnelle
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p176-t174 pages=176 -->
-LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 191
+- **Titre** : LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 191
 
 | En M€ (en AE=CP) | 2010 | retraitements | 2010 retraité | 2011 retraité | Ecart |
 | --- | --- | --- | --- | --- | --- |
@@ -3979,9 +3695,9 @@ LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 191
 | Produit des amendes de police de la circulation et des radars | 628 | -628 | 0 |  | 0 |
 | Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) | 6 159 | 0 | 6 159 | 5 387 | -772 |
 | TOTAL PSR | 85 332 | -29 082 | 56 250 | 55 629 | -621 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données direction du budget)
+- **Source** : Cour des comptes (données direction du budget)
+<!-- /tableau -->
 
 Les modifications de périmètre ont par ailleurs eu un effet positif sur le solde des comptes spéciaux et, par voie de conséquence, sur le solde global de l’Etat.
 
@@ -3993,16 +3709,13 @@ Hors dégrèvements d’impôts locaux, les dotations du budget général se son
 
 <!-- p. 177 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 (82,5 M€) porte sur le programme 122-Concours spécifiques et administration. En 2010, la loi de finances rectificative de fin d’année avait ouvert sur ce programme des crédits à hauteur de 75 M€ dans le cadre du fonds de soutien aux départements.
 
 ##### Dépenses de la mission Relations avec les collectivités territoriales en
 
-##### 2011 (crédits de paiements en M€)
-
 <!-- tableau id=p177-t264 pages=177 -->
-2011 (crédits de paiements en M€)
+- **Titre** : 2011 (crédits de paiements en M€)
 
 | Programmes | Dépenses 2010 | LFI 2011 | Dépenses 2011 |
 | --- | --- | --- | --- |
@@ -4011,18 +3724,16 @@ Hors dégrèvements d’impôts locaux, les dotations du budget général se son
 | 121 - Concours financiers aux régions | 898,12 | 894,68 | 899,28 |
 | 122 - Concours spécifiques et administration | 570,63 | 476,53 | 488,15 |
 | Mission Relations avec les collectivités territoriales | 2 709,42 | 2 638,84 | 2 603,54 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
+- **Source** : Cour des comptes à partir des données d’exécution
+<!-- /tableau -->
 
 D’autres transferts aux collectivités territoriales sont également portés par différentes missions du budget général. En 2011, leur montant total s’est élevé à 1,9 Md€, en recul de 17 % par rapport à 2010.
 
 ##### Subventions aux collectivités territoriales versées depuis d’autres
 
-##### missions du budget général 2011
-
 <!-- tableau id=p177-t515 pages=177 -->
-missions du budget général 2011
+- **Titre** : missions du budget général 2011
 
 | Missions | AE | CP |
 | --- | --- | --- |
@@ -4035,12 +3746,11 @@ missions du budget général 2011
 | Agriculture, pêche, alimentation, forêt et affaires rurales | 162,2 | 158,5 |
 | Autres | 292,1 | 292,1 |
 | TOTAL | 1994,5 | 1991,0 |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-Source : direction du budget
-
 <!-- p. 178 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 193
 
@@ -4064,12 +3774,9 @@ Enfin, de nouveaux transferts de TICPE (ex-TIPP) sont intervenus dans la loi de 
 
 <!-- p. 179 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### Fiscalité transférée aux collectivités locales (Exécution 2011 en Md€)
 
 <!-- tableau id=p179-t191 pages=179 -->
-Fiscalité transférée aux collectivités locales (Exécution 2011 en Md€)
+- **Titre** : Fiscalité transférée aux collectivités locales (Exécution 2011 en Md€)
 
 |  |  |
 | --- | --- |
@@ -4078,9 +3785,9 @@ Fiscalité transférée aux collectivités locales (Exécution 2011 en Md€)
 | dont taxe sur les conventions d’assurance | 6,306 |
 | dont taxe intérieure sur la consommation des produits énergétiques (TICPE, ex-TIPP) | 9,774 |
 | dont autres (cartes grises +TASCOM) | 2,528 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ## II - Les dotations de péréquation et le soutien à
 
@@ -4095,7 +3802,6 @@ Les dotations de péréquation des départements (dotation de fonctionnement min
 [^64]: 64 Il s’agit là des dotations de l’Etat assurant une péréquation dite « verticale ». Les mécanismes de péréquation horizontale entre collectivités d’une même catégorie ne sont pas pris en compte.
 
 <!-- p. 180 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 195
 
@@ -4113,12 +3819,10 @@ La fiscalité transférée aux collectivités locales enregistre quant à elle u
 
 <!-- p. 181 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Sur le périmètre des dépenses des collectivités territoriales soumis à une norme de stabilisation en valeur, la dépense s’est établie à 50,59 Md€, soit à un niveau légèrement supérieur au plafond fixé (50,56 Md€).
 
 <!-- p. 182 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre II
 
@@ -4140,7 +3844,6 @@ en faveur de zones géographiques et de publics particuliers dont la compensatio
 
 <!-- p. 183 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## I - Un exercice clos sans dettes de l’Etat à l’égard
 
@@ -4148,10 +3851,8 @@ en faveur de zones géographiques et de publics particuliers dont la compensatio
 
 En 2011, l’Etat a versé 25,6 Md€, contre 24,9 Md€ en 2010, aux organismes de sécurité sociale au titre des dispositifs dont il assure le financement et de la compensation de diverses exonérations de cotisations :
 
-##### Les versements de l’Etat aux organismes de sécurité sociale (en Md€)
-
 <!-- tableau id=p183-t302 pages=183 -->
-Les versements de l’Etat aux organismes de sécurité sociale (en Md€)
+- **Titre** : Les versements de l’Etat aux organismes de sécurité sociale (en Md€)
 
 | Dispositifs | Versements Etat 2010 | Versements Etat 2011 |
 | --- | --- | --- |
@@ -4176,12 +3877,11 @@ Les versements de l’Etat aux organismes de sécurité sociale (en Md€)
 | › Entreprises implantées dans les DOM | 1,1 | 1,0 |
 | Mission Régimes sociaux et de retraite | 5,5 | 6,4 |
 | SNCF | 3,1 | 3,2 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 184 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 199
 
@@ -4201,14 +3901,11 @@ La créance nette de 0,025 Md€ de l’Etat sur la sécurité sociale au 31 dé
 
 <!-- p. 185 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ##### Situation nette des relations Etat – sécurité sociale en fonction des
 
-##### dispositifs
-
 <!-- tableau id=p185-t209 pages=185 -->
-dispositifs
+- **Titre** : dispositifs
 
 | DISPOSITIFS | Situation nette au 31 décembre 2011 en M€ |
 | --- | --- |
@@ -4241,10 +3938,9 @@ dispositifs
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p186-t173 pages=186 -->
-LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 201
+- **Titre** : LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 201
 
 |  |  |
 | --- | --- |
@@ -4273,9 +3969,9 @@ LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 201
 | 5/ SUBVENTIONS | - 6,5 |
 | SNCF | - 6,5 |
 | TOTAL GENERAL | - 25,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### A - Les prestations
 
@@ -4283,7 +3979,6 @@ Au 31 décembre 2011, les dispositifs de prestations gérées par les régimes d
 
 <!-- p. 187 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 En effet, le programme 304-Lutte contre la pauvreté, au titre du RSA (activité, contrats aidés et prime de fin d’année), du RSTA et de la prime de retour à l’emploi attribuée dans le cadre de l’expérimentation du RSA, présente un excédent de financement (99,6 M€ soit près de 19 % des ouvertures de crédits budgétaires), sous l’effet d’une montée en charge du dispositif moins rapide que prévu s’agissant du RSA, de délais de traitement longs des demandes de RSTA et d’une créance non mobilisée au 31 décembre 2011 au titre du dispositif de prime de retour à l’emploi.
 
@@ -4300,7 +3995,6 @@ Sur le programme 183-Protection maladie, l’Etat détenait fin 2010 une créanc
 Le dispositif d’exonération des heures supplémentaires de la loi sur le travail, l’emploi et le pouvoir d’achat du 21 août 2007 (« TEPA ») présente une insuffisance de financement portant sur les deux années 2010 et 2011 (340,9 M€ au total à fin 2011). En effet, les lois de finances ne comportent pas d’ouvertures de crédits destinées à couvrir les insuffisances de financement de ce dispositif en trésorerie.
 
 <!-- p. 188 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 203
 
@@ -4320,7 +4014,6 @@ Par ailleurs, des insuffisances de financement peuvent être observées au titre
 
 <!-- p. 189 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ### C - Les subventions aux régimes spéciaux de retraite
 
@@ -4333,7 +4026,6 @@ Pour la première fois depuis 2009, la dépense budgétaire (6,4 Md€, contre 5
 Au 31 décembre 2011, l’Etat détient une créance nette de 25,6 M€ sur les régimes de sécurité sociale pris dans leur ensemble. Cette situation de quasi-équilibre résulte de la mobilisation en 2011 de la créance que détenait l’Etat fin 2010, à la suite d’un excès de financement de l’apurement des dettes de l’Etat vis-à-vis de la sécurité sociale. Pour autant, elle recouvre des situations contrastées d’insuffisances ou d’excédents de financement selon les dispositifs, notamment parce que l’Etat et les organismes éprouvent des difficultés à établir des prévisions budgétaires fiables.
 
 <!-- p. 190 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 205
 
@@ -4342,7 +4034,6 @@ La Cour formule la recommandation suivante :
 Recommandation n° 15 - Fiabiliser les prévisions budgétaires relatives aux dispositifs gérés par les organismes de sécurité sociale et financés par l’Etat et mettre en place des indicateurs d’alerte destinés à anticiper d’éventuels dépassements.
 
 <!-- p. 191 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre III
 
@@ -4362,37 +4053,32 @@ L’organisation des relations entre l’Etat et le budget de l’Union europée
 
 <!-- p. 192 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les tableaux ci-après résument la situation des flux observés, en 2011, dans chacune de ces deux catégories d’opérations :
 
-##### Les opérations apparaissant dans le budget de l’Etat
-
 <!-- tableau id=p192-t306 pages=192 -->
-Les opérations apparaissant dans le budget de l’Etat
+- **Titre** : Les opérations apparaissant dans le budget de l’Etat
 
 |  | Recettes (en Md€) |
 | --- | --- |
 | Frais de perception des ressources propres dites traditionnelles de l’UE | 0,5 |
 | Fonds de concours | 0,1 |
 | Prélèvement sur recettes au profit de l’UE (PSRUE) | - 18,2 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
-##### Les opérations apparaissant en comptabilité générale de l’Etat
-
 <!-- tableau id=p192-t434 pages=192 -->
-Les opérations apparaissant en comptabilité générale de l’Etat
+- **Titre** : Les opérations apparaissant en comptabilité générale de l’Etat
 
 |  | Recettes (en Md€) |
 | --- | --- |
 | Mise en œuvre de la PAC | 9,5 |
 | Fonds structurels | 1,5 |
 | Ressources propres traditionnelles (RPT) recouvrées au profit de l’Union européenne | 2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Deux autres rappels sont utiles avant d’en venir aux observations sur la gestion de l’exercice 2011 :
 
@@ -4403,7 +4089,6 @@ Deux autres rappels sont utiles avant d’en venir aux observations sur la gesti
 [^71]: 71 Dans le cas, notamment, des modifications apportées au calcul de la correction accordée au Royaume Uni (annexe 8, dernier tableau).
 
 <!-- p. 193 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 209
 
@@ -4425,7 +4110,6 @@ b) La structure des ressources à mettre à disposition de l’UE a sensiblement
 
 <!-- p. 194 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Il est à noter, toutefois, surtout dans ce contexte, qu’il y a eu, en 2011, c'est-à-dire avant que les montants à payer au titre des ressources TVA et RNB ne fassent, sur la base de calculs plus affinés, l’objet de corrections au titre des années antérieures, un recul temporaire de la place de la ressource RNB (moins de 71 % du total des ressources à recouvrer au profit de l’UE en 2011 contre plus de 73 % les deux années précédentes) et une augmentation de celle de la ressource TVA (19,1 % du total recouvré de l’année contre 18,2 % en 2009, première année d’application de la DRP en vigueur, et 16,8 % en 2010). Bien que l’on reste loin des niveaux atteints, avant les corrections de 2009, en 2007 (25,9 % de ressources TVA dans le montant total des ressources à collecter pour l’UE au cours de l’exercice) et en 2008 (23,6 %), il y a donc eu, en 2011, un ressaut temporaire de la place de la ressource TVA. Cette situation s’explique par le fait que les appels de fonds de 2011 ont été faits, comme toujours, sur la base de prévisions d’évolutions spontanées des RPT et des ressources TVA, toutes deux dynamiques dans les prévisions économiques du moment, et que, pour financer un budget communautaire 2011 prévu en augmentation de 2,9 %, il n’a pas été nécessaire, compte tenu de ces évolutions projetées, de faire grandement appel, pour équilibrer le budget de l’UE, à la ressource RNB. On s’attend, compte tenu des évolutions observées depuis lors, à ce qu’il y ait lieu à des régularisations, notamment pour la TVA, en 2012 et 2013 ;
 
@@ -4438,7 +4122,6 @@ La Cour ne peut que se féliciter de la consolidation, en 2011, du retour, déj�
 f) Au total, en 2011, l’Etat a recouvré 20,3 Md€ au profit du budget de la Communauté européenne (19,5 Md€ en 2010).
 
 <!-- p. 195 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 211
 
@@ -4454,7 +4137,6 @@ La France est engagée dans plusieurs mécanismes d’assistance financière aux
 
 <!-- p. 196 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les mécanismes d’assistance financière des Etats de la zone euro
 
@@ -4475,16 +4157,13 @@ La totalité des autorisations d’engagement (16,8 Md€), ouvertes par la loi 
 [^75]: 75 Décidé par le Conseil européen des 25 et 26 mars 2010, le premier plan d’aide à la Grèce s’élève à 110 Md€ sur trois ans, dont 80 Md€ au titre de l’Union européenne et 30 Md€ au titre du FMI.
 
 <!-- p. 197 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 213
 
 souverains. En 2011, les montants versés par la France au profit de la Grèce s’élèvent à 6,94 Md€ en crédits de paiement, correspondant au versement de quatre tranches du prêt bilatéral.
 
-##### Historique des versements de la France à la Grèce (En M€)
-
 <!-- tableau id=p197-t240 pages=197 -->
-Historique des versements de la France à la Grèce (En M€)
+- **Titre** : Historique des versements de la France à la Grèce (En M€)
 
 |  | Date de versement | Montant |
 | --- | --- | --- |
@@ -4499,9 +4178,9 @@ Historique des versements de la France à la Grèce (En M€)
 | › | 14/12 | 1 288 |
 | Sous total 2011 |  | 6 940 |
 | Total |  | 11 388 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 L’exercice a toutefois été marqué par des décalages calendaires qui sont venus modifier la programmation initiale des crédits. La troisième tranche de l’année 2010 (1,4 Md€), initialement prévue en décembre 2010, n’a été versée qu’en janvier 2011, en raison du retard pris dans la mise en œuvre des mesures d’ajustement économique. Et la quatrième tranche de l’année 2011 (estimée à 492 M€), initialement prévue en décembre, a été reportée à 2012, pour les mêmes raisons.
 
@@ -4513,7 +4192,6 @@ Le compte de concours financiers n’a pas été sollicité au titre des program
 
 <!-- p. 198 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Le programme 854 – Prêts à des Etats de l’Union européenne dont la monnaie est l’euro ne sera donc plus sollicité pour le versement des prêts à la Grèce. Le reliquat d’autorisations d’engagement (5,41 Md€ correspondant à la part française restant à verser au titre du premier programme) devra en conséquence être annulé dans la plus prochaine loi de finances de l’année 2012.
 
@@ -4532,7 +4210,6 @@ La loi de finances rectificative du 7 juin 2010 autorise le ministre chargé de 
 [^77]: 77 Ce montant est le produit de la quote-part de la France dans le capital de la BCE (21,88 %) corrigée de la sortie de la Grèce, de l’Irlande et du Portugal, augmenté d’une sur-garantie de 165 %.
 
 <!-- p. 199 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LES RELATIONS DU BUDGET DE L’ETAT AVEC LES AUTRES ENTITES PUBLIQUES 215
 
@@ -4552,14 +4229,12 @@ A ces flux budgétaires et financiers traditionnels entre la France et l’Union
 
 <!-- p. 200 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Au titre du premier plan d’aide à la Grèce décidé en mars 2010, la France s’est engagé à hauteur de 16,8 Md€ sous la forme d’un prêt bilatéral. Si la totalité des autorisations d’engagement a été consommée dès 2010, les versements en crédits de paiements se sont élevés à 4,45 Md€ en 2010, puis à 7,34 Md€ en 2011. En contrepartie, l’Etat a enregistré 409 M€ de recettes liées aux intérêts et aux commissions de tirage attachés aux tranches du prêt déjà versées.
 
 Les programmes d’aide empruntant désormais le vecteur du Fonds européen de stabilité financière (FESF), puis, à compter du 1er juillet 2012 celui du Mécanisme européen de stabilité financière, les aides de la France ne transiteront plus sur le compte de concours financiers Prêts à des Etats étrangers utilisé jusqu’à présent. Il est toutefois prévu par les conventions de prêt que l’Etat recouvre les intérêts versés par la Grèce et d’ici quinze ans, les remboursements en capital. Il convient enfin de souligner que le montant total des garanties accordées par l’Etat aux titres émis par le FESF a été revu à la hausse pour être porté à 159 Md€.
 
 <!-- p. 201 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # CINQUIEME PARTIE
 
@@ -4568,7 +4243,6 @@ Les programmes d’aide empruntant désormais le vecteur du Fonds européen de s
 # soutenabilité, régularité, performance
 
 <!-- p. 202 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # La gestion du budget de l’Etat :
 
@@ -4579,7 +4253,6 @@ L’article 58-4° de la loi organique dispose que le rapport de la Cour des com
 Pour l’exercice 2011, la juridiction a décidé de synthétiser ses observations sur chacune de ces missions et de ces comptes au regard de trois séries de critères : la soutenabilité des missions, qui exige que la programmation de leurs dépenses soit sincère, exhaustive et maitrisable dans le temps ; la régularité de l’exécution budgétaire, qui exige le respect des prescriptions de la loi organique ; et la performance, qui impose aux administrations d’intégrer la programmation et l’exécution budgétaires dans une logique d’objectifs et de résultats.
 
 <!-- p. 203 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre I
 
@@ -4595,7 +4268,6 @@ Les développements ci-dessous évoquent la soutenabilité des missions budgéta
 
 <!-- p. 204 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 De ce point de vue, les principaux paramètres susceptibles d’affecter la soutenabilité des missions budgétaires sont :
 
@@ -4614,7 +4286,6 @@ Installés auprès des ordonnateurs principaux de l'Etat et représentants du mi
 Le visa des CBCM permet la mise en place des crédits auprès des gestionnaires, c'est-à-dire des responsables des budgets opérationnels de programmes. Les cas de refus de visa ont été systématiquement analysés par la Cour dans le cadre de la préparation des analyses sur l’exécution budgétaire mission par mission.
 
 <!-- p. 205 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 223
 
@@ -4636,7 +4307,6 @@ Troisième exemple, le programme 183–Protection maladie, dont les dépenses on
 
 <!-- p. 206 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## II - Une couverture des engagements pluriannuels
 
@@ -4655,7 +4325,6 @@ Mais c’est au niveau des missions budgétaires elles-mêmes, par la comparaiso
 Dans son rapport sur les résultats et la gestion budgétaire pour l’exercice 2010, la Cour avait ainsi estimé que les missions Défense et Ecologie présentaient des risques d’insoutenabilité au vu de la progression des restes à payer, d’une part, et des retards déjà constatés dans la mise en œuvre de dépenses ou de chantiers déjà programmés
 
 <!-- p. 207 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 225
 
@@ -4669,7 +4338,6 @@ Initialement, l’AFITF devait couvrir une partie de son financement par l’aff
 
 <!-- p. 208 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ##### Évolution des engagements et des recettes de l’AFITF sur la période
 
@@ -4708,7 +4376,6 @@ Il convient à cet égard de rappeler que la Cour a déjà recommandé à plusie
 Enfin, la Cour s’est exprimée à plusieurs reprises sur la soutenabilité des investissements de la mission Culture, dont la politique des grands chantiers va exiger en 2012 et 2013 une croissance de ses crédits sur le titre 5 dont il n’est pas établi à ce jour qu’elle peut être réalisée à moyens budgétaires constants sur l’ensemble de la mission.
 
 <!-- p. 209 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 227
 
@@ -4723,7 +4390,6 @@ Les restes à payer, qui correspondent aux engagements antérieurs non couverts 
 Ce sont toujours les deux missions Défense et Ecologie, qui présentent les risques les plus importants en volume en matière de couverture des engagements déjà souscrits. A titre d’exemple, le montant total des restes à payer sur les engagements de l’AFITF a ainsi doublé en 2011 pour atteindre 14,17 Md€, ceci alors même que les recettes de cet établissement sont insuffisantes, faute de pouvoir bénéficier aujourd’hui du produit de la taxe poids lourd.
 
 <!-- p. 210 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre II
 
@@ -4743,7 +4409,6 @@ Le premier principe qui s’impose au gouvernement dans la construction et l’e
 
 <!-- p. 211 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Celui-ci est rappelé par l’article 32 de la loi organique, et a fait l’objet de diverses précisions par le conseil constitutionnel, qui a notamment jugé que « la sincérité se caractérise par l'absence d'intention de fausser les grandes lignes de l'équilibre déterminé par la loi de finances. »80.
 
@@ -4758,7 +4423,6 @@ Il en va ainsi de l’affichage d’un solde équilibré des comptes spéciaux C
 [^80]: 80 Décision 2009-585-DC du 6 août 2009 sur la loi de règlement 2008.
 
 <!-- p. 212 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 231
 
@@ -4786,7 +4450,6 @@ Les reports de crédits opérés depuis les programmes associés au plan de rela
 
 <!-- p. 213 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Par ailleurs, le décret en date du 19 décembre 2011, par lequel 155,744 M€ de crédits de titre 2 ont été transférés de 22 programmes répartis sur 12 missions du budget général en direction du programme 195-Régime de retraite des mines, de la SEITA et divers, afin que celui-ci puisse abonder le CAS Pensions à hauteur de 226,00 M€ (le complément de 70 M€ ayant été mis en place par la dernière loi de finances rectificative), a enfreint la règle posée par l’article 12-II de la loi organique qui réserve les transferts de crédits aux cas où l’emploi de ces derniers sur leurs programmes de destination « correspond à des actions des programmes d’origine ». Tel n’était pas le cas en l’espèce puisqu’aux termes de la loi organique, les actions correspondent à une nomenclature des crédits par destination, et non par nature : dès lors, le fait que ces crédits appartenaient tous au titre 2, mais relevaient de destinations distinctes, empêchait qu’ils fussent transférés en bloc sur le programme 195.
 
@@ -4803,7 +4466,6 @@ La plupart des irrégularités observées l’an passé ont persisté.
 En 2011, la direction générale de l’aviation civile (DGAC) a poursuivi le regroupement de ses agents et de ses moyens sur le budget annexe Contrôle et exploitation aériens (BACEA), avec le transfert de 219 ETPT et de la masse salariale correspondante, en provenance du programme 217-Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire
 
 <!-- p. 214 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 233
 
@@ -4825,7 +4487,6 @@ Le compte Avances au fonds d’aide à l’acquisition de véhicules propres s�
 
 <!-- p. 215 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 services et de paiement (ASP) pour le paiement du bonus écologique aux particuliers acquéreurs de véhicules non polluants. Or, les dotations versées à l’ASP ne peuvent être considérées comme des avances. Elles ne sont en effet pas consenties pour une durée déterminée et ne sont remboursées ni par les bénéficiaires de l’aide, ni par l’ASP. Quant aux recettes, elles proviennent de particuliers qui, par définition, ne bénéficient pas de ces « avances », puisqu’ils versent au contraire un « malus ». La Cour avait recommandé en conséquence que les crédits positionnés sur ce compte spécial soient inscrits au budget général de l’Etat, comme cela avait été le cas de la prime à la casse.
 
@@ -4834,7 +4495,6 @@ Ce mode de budgétisation a été revu par la loi de finances pour 2012 avec la 
 Le compte Avances à divers services de l’État ou organismes gérant des services publics contrevient sur l’un de ses programmes à la doctrine administrative de la notion d’avance. En effet, chaque année depuis 2006, l’Agence France Trésor a accordé, à partir du programme 824-Avances à des services de l’État des avances, ou réputées telles, au budget annexe Contrôle et exploitation aériens (BACEA). D’une maturité supérieure à 8 ans, ces « avances » assurent chaque année le financement des investissements du budget annexe ainsi que la charge de sa dette. Comme la Cour le relève depuis plusieurs exercices, ces « avances » ne répondent pas à la définition que la doctrine administrative en donne habituellement : elles ne couvrent ainsi pas un besoin imprévu ou accidentel, ne sont pas ponctuelles mais répétées chaque année, présentent une durée excédant celle d’une avance84 et ne sont pas réellement garanties par une ressource durable, pérenne et suffisante. Il s’agit donc en réalité de prêts. Une redénomination du programme et de la mission s’imposerait en conséquence afin qu’ils retracent la possibilité de 84 Selon les normes comptables de l’Etat, dont l’administration s’inspire pour préciser sa définition des avances en droit budgétaire, celles-ci sont accordées pour une durée maximale de deux ans, renouvelable une fois sur autorisation expresse.
 
 <!-- p. 216 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 235
 
@@ -4852,7 +4512,6 @@ La Cour a également constaté que le CAS Gestion du patrimoine immobilier de l�
 
 <!-- p. 217 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 #### 3 - Les comptes de commerce
 
@@ -4869,14 +4528,12 @@ Si les vérifications effectuées ne débouchent pas sur le constat d’un usage
 Par ailleurs, certaines irrégularités relatives aux mouvements de crédits en cours de gestion ont été au titre du report de crédits en provenance des programmes associés au plan de relance et à l’occasion du transfert de crédits de titre 2 destiné à abonder le programme 195, afin que celui-ci contribue à l’équilibre du CAS Pensions.
 
 <!-- p. 218 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 237
 
 Enfin, la plus grande partie des infractions aux principes et aux règles qui régissent les budgets annexes et comptes spéciaux observées en 2010 ont persisté en 2011. Des comptes de concours financier ont consenti des « avances » dont la qualification était sujette à caution, tandis que plusieurs CAS (au premier rang desquels le compte Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien) supportent des dépenses n’ayant qu’un lien très indirect avec les recettes qui leur sont affectées.
 
 <!-- p. 219 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Chapitre III
 
@@ -4890,7 +4547,6 @@ Or, au regard des constatations établies par la Cour mission budgétaire par mi
 
 <!-- p. 220 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## I - Des résultats décevants ou indéterminés sur la
 
@@ -4913,7 +4569,6 @@ Enfin, certains ensembles de dépenses ne sont couverts par aucun couple objecti
 Il arrive ainsi que ce soient certaines des actions principales d’une mission qui ne fassent l’objet d’aucune mesure de performance. Notamment, la performance de la mission Défense se mesure avec des
 
 <!-- p. 221 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 241
 
@@ -4939,14 +4594,11 @@ Quelques rares missions présentent des résultats qui s’améliorent réguliè
 
 <!-- p. 222 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 C’est notamment le cas de la mission Ecologie. Notamment, l’indicateur « Taux de collecte sélective de déchets d’équipements électriques et électroniques ménagers » s’améliore et atteint sa cible grâce à la mise en place de nombreux points de collecte (80 % de la population couverte par les déchèteries ; 18 000 points de collecte en distribution). Il en va de même des indicateurs « Taux d’acceptation des projets territoriaux de développement durable au regard des critères de reconnaissance des agendas 21 » et « Nombre total pondéré de contrôles des installations classées sur effectifs de l’inspection (en ETPT) ».
 
-##### Résultats des indicateurs « de mission » sur la mission Ecologie
-
 <!-- tableau id=p222-t312 pages=222 -->
-Résultats des indicateurs « de mission » sur la mission Ecologie
+- **Titre** : Résultats des indicateurs « de mission » sur la mission Ecologie
 
 | Indicateur |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -4960,9 +4612,9 @@ Résultats des indicateurs « de mission » sur la mission Ecologie
 |  | Cibles révisées (PAP 2011) | nd | 85,0% | 85,0% |
 | des critères de reconnaissance des |  |  |  |  |
 | › Agendas 21" | Résultat (RAP 2011) | 83,0% | 87,0% | 89,0% |
-<!-- /tableau -->
 
-Source : rapports annuels de performance 2009-2011
+- **Source** : rapports annuels de performance 2009-2011
+<!-- /tableau -->
 
 Ces résultats doivent toutefois être mis en perspective avec les objectifs et indicateurs « lourds » de la mission qui touchent notamment à l’état des milieux et à la biodiversité, ou à la mise en œuvre des engagements du Grenelle de l’environnement, dont la Cour a indiqué récemment au terme d’une enquête spécifique qu’ils étaient en retrait des ambitions formées en 200785.
 
@@ -4971,7 +4623,6 @@ La mission Sécurité présente également des résultats globalement satisfaisa
 [^85]: 85 Cf. Référé du 3 novembre 2011 au Premier ministre relatif à l’impact budgétaire et fiscal du « Grenelle de l’environnement », consultable sur le site Internet de la Cour des comptes.
 
 <!-- p. 223 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 243
 
@@ -4991,14 +4642,11 @@ La mission Justice présente à cet égard une situation critique. Sur les 17 ci
 
 <!-- p. 224 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les résultats de la mission Travail et emploi apparaissent eux aussi sur trajectoire descendante, avec un écart significatif par rapport aux cibles arrêtées en 2009 :
 
-##### Résultats des principaux indicateurs de la mission Travail et emploi
-
 <!-- tableau id=p224-t270 pages=224 -->
-Résultats des principaux indicateurs de la mission Travail et emploi
+- **Titre** : Résultats des principaux indicateurs de la mission Travail et emploi
 
 | Indicateur |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -5016,14 +4664,13 @@ Résultats des principaux indicateurs de la mission Travail et emploi
 | ››››› 111.5.1 "Part des contrôles portant sur le travail illégal" | Cibles initiales (PAP 2009) | 10,0 % | nd | 10,0 % |
 | ››››› | Cibles révisées (PAP 2011) | nd | 10,0 % | 11,0 % |
 | ›››› | Résultat (RAP 2011) | 10,7 % | 12,0 % | 11,5 % |
-<!-- /tableau -->
 
-Source : rapports annuels de performance 2009-2011
+- **Source** : rapports annuels de performance 2009-2011
+<!-- /tableau -->
 
 Le premier indicateur de la mission Relations avec les collectivités territoriales, se rapporte au soutien de l’Etat à l’investissement des collectivités par l’intermédiaire de la dotation d’équipement des territoires ruraux. Il est défini en fonction du « Pourcentage bénéficiant d’un taux de subvention compris entre 25 % et 35 % » et permet de vérifier l’effet de levier induit sur les projets d’investissement des communes. La cible a été portée de 60 à 65 % en 2010 et les résultats en demeurent néanmoins éloignés puisqu’en 2009 et 2010 ils ont à peine dépassé 55 % en ce qui concerne la DGE des communes et n’ont que rarement atteint 45 % pour l’une et l’autre des deux parts de la DDR.
 
 <!-- p. 225 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 245
 
@@ -5045,7 +4692,6 @@ Enfin, sur la période 2009-2011, environ 13 % des indicateurs de la mission Eco
 
 <!-- p. 226 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## II - Une articulation insuffisante entre gestion
 
@@ -5070,7 +4716,6 @@ Le ministère chargé du budget défend la position de principe selon laquelle l
 - les priorités politiques.
 
 <!-- p. 227 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 247
 
@@ -5088,7 +4733,6 @@ Par exemple, s’agissant des résultats de la recherche française suivis par l
 
 <!-- p. 228 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ### B - Le recours à la contractualisation permet de
 
@@ -5107,7 +4751,6 @@ Sur la mission Aide publique au développement, les résultats, qui dépendent s
 Le dialogue de gestion entre l’administration et les services des rectorats s’enrichit également d’année en année au sein de la mission Enseignement scolaire. En 2011, les constats ont été élaborés de manière conjointe afin de parvenir à un diagnostic partagé. Cette démarche va être poursuivie. Pour 2012, le ministère chargé de l’éducation nationale annonce ainsi l’entrée en contractualisation de sept académies (Versailles,
 
 <!-- p. 229 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 LA GESTION DU BUDGET DE L’ETAT : SOUTENABILITE, REGULARITE, PERFORMANCE 249
 
@@ -5129,7 +4772,6 @@ L’analyse des indicateurs des principales missions du budget de l’Etat débo
 
 <!-- p. 230 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 L’analyse de l’exercice 2011 montre que l’utilisation budgétaire des résultats se développe plus efficacement lorsque le dialogue de gestion s’inscrit dans une contractualisation pluriannuelle avec des entités extérieures à l’administration. Ainsi, le financement des opérateurs intègre de plus en plus la logique de performance dans la fixation de leurs priorités et l’allocation de leurs moyens, à travers la mise en œuvre de « contrats de performance ».
 
@@ -5140,7 +4782,6 @@ Recommandation n° 16 - Approfondir la démarche des « indicateurs de mission �
 Recommandation n° 17 - Poursuivre la mise en cohérence des indicateurs et objectifs triennaux des missions avec les documents contractuels (lettres de mission aux responsables administratifs, contrats d’objectifs et de moyens avec les opérateurs, les services déconcentrés et les prestataires).
 
 <!-- p. 231 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Conclusion générale
 
@@ -5158,7 +4799,6 @@ A périmètre constant, les rémunérations versées aux agents en activité ont
 
 <!-- p. 232 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Les dépenses de personnel dans leur ensemble, qui incluent les pensions, demeurent en revanche dynamiques puisqu’elles ont progressé de 2 Md€ en 2011 à périmètre constant, soit +1,72 %, et atteignent 117,7 Md€. A cet égard, l’épuisement prochain du solde cumulé du compte d’affectation spéciale Pensions après deux exercices marqués par une exécution en déficit appelle à brève échéance une augmentation du taux des contributions de l’Etat employeur allant au-delà de ce que nécessite le seul financement des pensions afin de reconstituer son fonds de roulement.
 
@@ -5169,7 +4809,6 @@ Le présent rapport souligne aussi la progression du niveau des restes à payer 
 Il doit enfin être observé qu’en 2011, comme en 2010, le solde des comptes spéciaux (2,8 Md€) a été significativement supérieur aux prévisions budgétaires. Par ailleurs, le recours croissant aux comptes d’affectation spéciale et aux comptes de concours financiers (qui sont aujourd’hui au nombre de 18 en loi de finances initiale pour 2012, contre 12 en 2006), que la loi organique relative aux lois de finances désigne pourtant comme des instruments dérogatoires, doit être critiqué dès lors que plusieurs d’entre eux prennent en charge des opérations qui ne se différencient pas de celles du budget général, qu’ils ne sont pas inclus
 
 <!-- p. 233 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 CONCLUSION GENERALE 253
 
@@ -5183,7 +4822,6 @@ Le deuxième domaine problématique est celui des dépenses d’intervention. Ce
 
 <!-- p. 234 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 10 % d’ici 2013 et rappelés par la loi de programmation des finances publiques ne pourront pas être atteints sur la totalité du périmètre des dépenses d’intervention. La réduction durable de ces dépenses exigerait une évaluation plus systématique et conclusive de l’efficacité des dispositifs compte tenu du caractère très limité des marges d’action des gestionnaires en l’absence de réformes règlementaires touchant notamment les conditions d’attribution des droits.
 
@@ -5192,7 +4830,6 @@ S’agissant, pour finir, des dépenses fiscales, à défaut de fixation d’une
 Plus largement, la loi organique relative aux lois de finances a introduit nombre d’instruments nouveaux de mesure de l’efficience des dépenses publiques dont les administrations se sont peu à peu saisies. Mais il est regrettable que les apports de la comptabilité générale, de la mesure de la performance, ou encore de la justification au premier euro restent déconnectés de l’allocation des moyens. La nécessaire maîtrise des dépenses budgétaires et fiscales commande d’appliquer, non seulement des règles transversales du type « norme de dépense » ou réductions forfaitaires, mais aussi ces instruments, faute de quoi les efforts de réduction des dépenses risquent d’être à la fois insuffisants en volume et de plus en plus éloignés de la logique de performance qui devrait les gouverner.
 
 <!-- p. 235 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Récapitulatif des recommandations
 
@@ -5226,7 +4863,6 @@ l’Etat, notamment en utilisant toutes les potentialités de Chorus*.
 
 <!-- p. 236 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 − Recommandation n° 8 - Elargir le périmètre des normes de dépense à
 
@@ -5255,7 +4891,6 @@ de mission » en les associant aux budgets triennaux afin de doter ceux-ci d’u
 indicateurs et objectifs triennaux des missions avec les documents contractuels (lettres de mission aux responsables administratifs, contrats d’objectifs et de moyens avec les opérateurs, les services déconcentrés et les prestataires).
 
 <!-- p. 237 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # Le suivi des recommandations formulées par la Cour des comptes au
 
@@ -5279,7 +4914,6 @@ Ces deux recommandations n’ont donc pas été suivies. La double norme de dép
 
 <!-- p. 238 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 − Présenter en loi de règlement, ou dans l’exposé des motifs qui
 
@@ -5298,7 +4932,6 @@ La recommandation a donc été suivie, et il peut être considéré que les inst
 le GVT (mission Enseignement scolaire en particulier). La direction du budget a indiqué poursuivre ses efforts en vue d’affiner les outils de calcul de la masse salariale. La circulaire 2BPSS-10-3139 du 22 février 2010, dont une annexe est consacrée au glissement vieillesse technicité (GVT), contient à cet égard une méthode d’évaluation des différents facteurs d’évolution de la masse salariale. La direction du budget a toutefois précisé que la mesure du GVT demeurait
 
 <!-- p. 239 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 259
 
@@ -5324,7 +4957,6 @@ afin d'opérer le rattachement des opérations réelles et d'ordre à l'année d
 
 <!-- p. 240 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 En l’état, la recommandation n’a donc pas été suivie même si elle pourrait à terme déboucher sur des démarches d’amélioration des applications de suivi des recettes.
 
@@ -5341,7 +4973,6 @@ Le projet de décret relatif à la gestion budgétaire et comptable publique pr�
 Les services du ministère chargé du budget ont également indiqué que des améliorations de Chorus avaient été apportées à travers le raccordement de certaines applications ministérielles et le développement de nouvelles fonctionnalités. Ces évolutions visent à faciliter la transmission aux centres de services partagés des informations nécessaires à la matérialisation des engagements juridiques dans Chorus.
 
 <!-- p. 241 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 261
 
@@ -5363,7 +4994,6 @@ budgétaires relatifs à des opérations pour lesquelles le service fait n’est
 
 <!-- p. 242 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Ces évolutions ne répondent pas à l’enjeu soulevé par la recommandation de la Cour, laquelle vise à améliorer l’information annexée au compte général sur la soutenabilité des engagements. Elle n’a donc pas été suivie à ce stade.
 
@@ -5380,7 +5010,6 @@ une information plus complète permettant d’apprécier correctement la situati
 Il est donc incontestable que des documents d’information existent, mais les plus précis sont ceux destinés aux parlementaires, du moins tant que la norme 7 ne débouchera pas dans le CGE sur une information plus
 
 <!-- p. 243 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 263
 
@@ -5408,7 +5037,6 @@ La recommandation de la Cour a ainsi été mise en œuvre dans de bonnes conditi
 
 <!-- p. 244 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 #### 5 - Les recommandations relatives à la clarté de l’information budgétaire
 
@@ -5429,7 +5057,6 @@ prévisions adoptées en loi de programmation des finances publiques pour le sol
 S’il est exact qu’un bilan annuel de la loi de programmation est utile en tant que tel, la recommandation de la Cour visait à compléter l’information portée par le PLR en considérant que toute exécution devait dorénavant être rapportée, principalement à la loi de finances initiale, mais aussi à la loi de programmation en vigueur dès lors que celle-ci est entrée dans l’ordre juridique budgétaire.
 
 <!-- p. 245 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 265
 
@@ -5455,7 +5082,6 @@ Le champ des interventions du CAS Gestion du patrimoine immobilier a été éten
 
 <!-- p. 246 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Des dépenses initialement programmées sur le CAS Gestion et valorisation des ressources tirées du spectre hertzien prévues dans la loi de finances initiales n’ont pas été supportées par le compte mais directement par la mission Défense sur le budget général, alors que le compte disposait déjà de recettes.
 
@@ -5480,7 +5106,6 @@ La recommandation peut donc être considérée comme mise en œuvre.
 imprévisibles afin de se soustraire à la procédure des décrets d’avances. La direction du budget a indiqué à la Cour souscrire à cette recommandation puisque d’après elle, le recours extraordinaire à une DDAI en 2010 était justifié par le fait qu’aucune autre procédure ne permettait de faire face dans les délais à une dépense inéluctable relative
 
 <!-- p. 247 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 267
 
@@ -5508,7 +5133,6 @@ précisément les économies résultant de la mutualisation. La direction du bud
 
 <!-- p. 248 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 La recommandation de la Cour ne peut donc pas être considérée comme mise en œuvre.
 
@@ -5529,7 +5153,6 @@ Sans méconnaître les efforts des administrations, il n’est donc pas possible
 - Enrichir l’information des PAP en y développant les hypothèses ayant servi à la budgétisation, particulièrement
 
 <!-- p. 249 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 269
 
@@ -5538,12 +5161,9 @@ pour ce qui concerne les prévisions démographiques retenues afin de détermine
 La recommandation de la Cour a donc été suivie pour ce qui concerne les pensions, étant observé que d’autres dépenses (notamment dans les dispositifs d’intervention sur titre 6) justifieraient une plus grande transparence de leurs paramètres de budgétisation.
 
 <!-- p. 250 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-#### Bilan de la mise en œuvre des recommandations formulées au titre de l’exercice 2010
 
 <!-- tableau id=p250-t164 pages=250 -->
-Bilan de la mise en œuvre des recommandations formulées au titre de l’exercice 2010
+- **Titre** : Bilan de la mise en œuvre des recommandations formulées au titre de l’exercice 2010
 
 | Recommandation… | … totalement mise en œuvre | … partiellement mise en œuvre | … non mise en œuvre | … devenue sans objet |
 | --- | --- | --- | --- | --- |
@@ -5558,10 +5178,9 @@ Bilan de la mise en œuvre des recommandations formulées au titre de l’exerci
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p251-t157 pages=251 -->
-SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 271
+- **Titre** : SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 271
 
 | Recommandation… | … totalement mise en œuvre | … partiellement mise en œuvre | … non mise en œuvre | … devenue sans objet |
 | --- | --- | --- | --- | --- |
@@ -5576,14 +5195,11 @@ SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXER
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 272
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p252-t159 pages=252 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | Recommandation… | … totalement mise en œuvre | … partiellement mise en œuvre | … non mise en œuvre | … devenue sans objet |
 | --- | --- | --- | --- | --- |
@@ -5598,10 +5214,9 @@ COUR DES COMPTES
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p253-t157 pages=253 -->
-SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 273
+- **Titre** : SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXERCICE  2010 273
 
 | Recommandation… | … totalement mise en œuvre | … partiellement mise en œuvre | … non mise en œuvre | … devenue sans objet |
 | --- | --- | --- | --- | --- |
@@ -5615,12 +5230,10 @@ SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR DES COMPTES AU TITRE DE L’EXER
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 # ANNEXES
 
 <!-- p. 255 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ANNEXES 277
 
@@ -5652,7 +5265,6 @@ La cohérence de ces chiffres a été vérifiée avec :
 
 <!-- p. 256 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 - Les données d’exécution retracées dans l’infocentre Farandole (utilisé par la direction du budget pour établir les rapports annuels de performance) ;
 
@@ -5679,7 +5291,6 @@ Les différences entre les résultats exprimés en comptabilité budgétaire et 
 Il est rendu compte de ces écarts dans le chapitre II de la première partie.
 
 <!-- p. 257 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ANNEXES 279
 
@@ -5695,7 +5306,6 @@ Divers contrôles et enquêtes de la juridiction ayant donné lieu à des observ
 
 <!-- p. 258 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## Annexe 2
 
@@ -5703,10 +5313,8 @@ Divers contrôles et enquêtes de la juridiction ayant donné lieu à des observ
 
 ## exercices
 
-##### Premiers PLFR de l’année (2000-2012)
-
 <!-- tableau id=p258-t328 pages=258 -->
-Premiers PLFR de l’année (2000-2012)
+- **Titre** : Premiers PLFR de l’année (2000-2012)
 
 |  | Premier PLFR de l'année | Principaux motifs du premier PLFR de l'année |
 | --- | --- | --- |
@@ -5728,14 +5336,11 @@ Premiers PLFR de l’année (2000-2012)
 Source PLFR de 2000 à 2012
 
 <!-- p. 259 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ANNEXES 281
 
-##### Effet sur le solde des LFR (2008-2011)
-
 <!-- tableau id=p259-t215 pages=259 -->
-Effet sur le solde des LFR (2008-2011)
+- **Titre** : Effet sur le solde des LFR (2008-2011)
 
 |  |  | Date de la LFR | Effet sur le solde |
 | --- | --- | --- | --- |
@@ -5754,12 +5359,9 @@ Source LFR de 2008 à 2012
 
 <!-- p. 260 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-##### Calendrier des décrets d’avance et des lois de finances rectificatives
 
 <!-- tableau id=p260-t197 pages=260 -->
-Calendrier des décrets d’avance et des lois de finances rectificatives
+- **Titre** : Calendrier des décrets d’avance et des lois de finances rectificatives
 
 |  | Décrets d'avance au cours de la gestion › Nombre de décrets | Décrets d'avance au cours de la gestion › Dates | LFR au cours de la gestion › Nombre de LFR | LFR au cours de la gestion › Dont avant le dernier décret d'avance |
 | --- | --- | --- | --- | --- |
@@ -5769,19 +5371,16 @@ Calendrier des décrets d’avance et des lois de finances rectificatives
 | 2008 | 3 | 27 juin, 24 octobre et 28 novembre 2008 | 2 | 1 |
 | 2007 | 3 | 6 avril, 25 octobre et 26 novembre 2007 | 1 | 0 |
 | 2006 | 4 | 27 mars, 1er août, 23 octobre et 6 décembre | 1 | 0 |
+
+- **Source** : PLF, LFI et PLFR de 2008 à 2011
 <!-- /tableau -->
 
-Source: PLF, LFI et PLFR de 2008 à 2011
-
 <!-- p. 261 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ANNEXES 283
 
-## Annexe 3 – Les prévisions de croissance du gouvernement et des autres organisations ou instituts
-
 <!-- tableau id=p261-t134 pages=261 -->
-Annexe 3 – Les prévisions de croissance du gouvernement et des autres organisations ou instituts
+- **Titre** : Annexe 3 – Les prévisions de croissance du gouvernement et des autres organisations ou instituts
 
 | PREVISIONS DE CROISSANCE › Prévision retenue par le gouvernement pour le PLF › Commission européenne (Prévisions économiques) › OCDE (Perspectives économiques) › FMI (Perspectives de l'économie mondiale) | PREVISIONS DE CROISSANCE › Prévision retenue par le gouvernement pour le PLF › Avant PLF Après PLF | 2012 › 1,75 % (28 sept 2011) Ramenée à 1 % (27 octobre 2011) › 2 % (mai 2011) 0,6 % (novembre 2011) › 2,1 % (juin 2011) 0,3 % (novembre 2011) › 1,9 % (juin 2011) -1,4% (septembre 2011) 0,2 % (janvier 2012) | 2011 › 2 % (29 sept 2010) › 1,5 % (mai 2010) 1,6 % (nov 2010) › 2 % (mai 2010) 1,6 % (déc. 2010) › 1,8 % (avril 2010) -1,6% (juillet 2010) 1,6 % (octobre 2010) | 2010 › 0,75 % (30 sept 2009) › -0,2 % (mai 2009) 1,2 % (nov 2009) › 0,2 % (juin 2009) 1,4 % (5 janv. 2010) › 0,4 % (juillet 2009) 1,4 % (janvier 2010) | 2009 autour de 1 % (26 sept 2008) › 1,4 % (mai 2008) 0 % (nov 2008) › 1,5 % (juin 2008) -0,4 % (nov 2008) › 1,4% (juillet 2008) -0,8 % (nov 2008) | 2008 › 2,25 % (26 sept 2007) › 2,3 % (mai 2007) 2 % (nov 2007) › 2,2 % (juin 2007) 1,8 % (déc. 2007) › 2,3 % (juillet 2007) 2 % (octobre 2007) | 2007 › 2 % -2,50 % (27 sept 2006) › 2 % (mai 2006) 2,3 % (nov 2006) › 2,2 % (juin 2006) 2,2 % (déc. 2006) › 2,1 % (avril 2006) 2,3 % (septembre 2006) | 2006 › 2% -2,50% (28 sept 2005) › 2,2 % (mai 2005) 1,8 % (nov 2005) › 2 % (juin 2005) 2,1 % (déc. 2005) › 2,2 % (avril 2005) 1,8 % (janvier 2006) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5791,16 +5390,13 @@ Annexe 3 – Les prévisions de croissance du gouvernement et des autres organis
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 284
 
 ###### COUR DES COMPTES
 
-## Annexe 4 – Les dispositifs fiscaux des projets de lois de finances rectificatives
-
 <!-- tableau id=p262-t164 pages=262 -->
-Annexe 4 – Les dispositifs fiscaux des projets de lois de finances rectificatives
+- **Titre** : Annexe 4 – Les dispositifs fiscaux des projets de lois de finances rectificatives
 
 | LFR | + | Dispositifs fiscaux supérieurs à 200 M€ | Dispositifs fiscaux supérieurs à 200 M€ |  | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) | Incidence budgétaire évaluée au stade des PLFR › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5821,7 +5417,6 @@ Annexe 4 – Les dispositifs fiscaux des projets de lois de finances rectificati
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- tableau id=p263-t125 pages=263 -->
 2011
@@ -5851,14 +5446,11 @@ ANNEXES 285
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 286
 
-###### COUR DES COMPTES
-
 <!-- tableau id=p264-t136 pages=264 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 | LFR | Dispositifs fiscaux supérieurs à 200 M€ | Incidence budgétaire (en millions d'euros) | Incidence budgétaire (en millions d'euros) | Incidence budgétaire (en millions d'euros) |
 | --- | --- | --- | --- | --- |
@@ -5873,7 +5465,6 @@ COUR DES COMPTES
 Source LFR et PLFR de 2008 à 2012
 
 <!-- p. 265 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ANNEXES 287
 
@@ -5882,7 +5473,7 @@ ANNEXES 287
 ## Solde des comptes spéciaux
 
 <!-- tableau id=p265-t186 pages=265 -->
-Exécution des comptes d’affectation spéciale
+- **Titre** : Exécution des comptes d’affectation spéciale
 
 |  | LFI 2011 › Recettes | LFI 2011 › Dépenses | Exécution 2011 › Recettes | Exécution 2011 › Dépenses | Ecart LFI - exécution › Recettes | Ecart LFI - exécution › Dépenses | Solde exécuté |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5896,21 +5487,18 @@ Exécution des comptes d’affectation spéciale
 | Services nationaux de transport conventionnés de voyageurs | 210,00 | 210,00 | 215,80 | 175,00 | 5,8 | -35,00 | 40,80 |
 | Financement national du développement et de la modernisation de l'apprentissage | 0 | 0 | 626,57 | 466,34 | 626,57 | 466,34 | 160,23 |
 | Total | 60 370,33 | 60 570,33 | 57 010,04 | 55 472,16 | -3 360,29 | -5 098,18 | 1 537,88 |
+
+- **Source** : Cour des comptes à partir des données d’exécution
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
-
 <!-- p. 266 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 288
 
 ###### COUR DES COMPTES
 
-##### Exécution des comptes de concours financier (en M€)
-
 <!-- tableau id=p266-t136 pages=266 -->
-Exécution des comptes de concours financier (en M€)
+- **Titre** : Exécution des comptes de concours financier (en M€)
 
 |  | LFI 2011 › Recettes | LFI 2011 › Dépenses | 4ème LFR › Recettes | 4ème LFR › Dépenses | Exécution 2011 › Recettes | Exécution 2011 › Dépenses | Ecart LFI - exécution › Recettes | Ecart LFI - exécution › Dépenses | Solde › Solde prévu | Solde › Solde exécuté |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5922,12 +5510,11 @@ Exécution des comptes de concours financier (en M€)
 | Prêts à des Etats étrangers | 644,04 | 6 881,00 | 694,04 | 8 453,50 | 817,19 | 7 607,23 | 173,14 | 726,23 | -6 236,95 | -6 790,04 |
 | Prêts et avances à des particuliers ou à des organismes privés | 2 116,77 | 130 770 | 4 116,77 | 130,77 | 4 071,38 | 130,82 | 1 954,61 | 55 | 1 986,00 | 3 940,56 |
 | Total | 101 794,03 | 105 044,35 | 103 059,03 | 106 651,85 | 100 018,35 | 102 458,13 | -1 775,68 | -2 586,23 | -3 250,32 | -2 439,78 |
+
+- **Source** : Cour des comptes à partir des données d’exécution
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
-
 <!-- p. 267 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ###### ANNEXES 289
 
@@ -5939,10 +5526,8 @@ Source : Cour des comptes à partir des données d’exécution
 
 L’exécution 2010 pro forma est déterminée en soustrayant des dépenses constatées celles afférentes à trois éléments exceptionnels (la fin du plan de relance et les investissements d’avenir, comptabilisés en dépenses en 2010 ; et la compensation relais de la taxe professionnelle, comptabilisée en 2010 dans les prélèvements sur recettes). En revanche, il convient d’y laisser les aides apportées à la Grèce sous forme de prêts dans la mesure où leur montant et leur échéancier ont été accru et prolongé jusqu’à 2012, si bien que chaque exercice, de 2010 à 2012, est impacté par ces aides.
 
-##### Construction des plafonds de la norme à partir de l’exécution 2010
-
 <!-- tableau id=p267-t402 pages=267 -->
-Construction des plafonds de la norme à partir de l’exécution 2010
+- **Titre** : Construction des plafonds de la norme à partir de l’exécution 2010
 
 |  | Exécution 2010 | Exécution 2010 hors événements exceptionnels |
 | --- | --- | --- |
@@ -5957,13 +5542,12 @@ Construction des plafonds de la norme à partir de l’exécution 2010
 | Charges de la dette | 40,503 | 40,503 |
 | Contributions aux CAS Pensions | 36,00 | 36,00 |
 | Dépenses du périmètre "0 valeur" | 346,051 | 277,743 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 268 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## Annexe 7
 
@@ -5977,10 +5561,8 @@ A ces subventions sont venues s’ajouter celles prévues par l’article L.2335
 
 En 2011, les crédits prévus au projet de loi de finances s’élevaient à 13,024 M€ en AE comme en CP répartis à raison de 2 M€ pour les subventions aux communes en difficultés, de 1,024 M€ pour les communes minières et de 10 M€ pour les communes touchées par les restructurations de la Défense.
 
-##### Les subventions exceptionnelles accordées aux communes
-
 <!-- tableau id=p268-t597 pages=268 -->
-Les subventions exceptionnelles accordées aux communes
+- **Titre** : Les subventions exceptionnelles accordées aux communes
 
 | En M€ | 2010 | 2011 |
 | --- | --- | --- |
@@ -5990,12 +5572,11 @@ Les subventions exceptionnelles accordées aux communes
 | Virements | -0,7 | 0 |
 | Total disponible | 19,6 | 27,251 |
 | Consommation | 6,2 | 5,716 |
+
+- **Source** : DGCL
 <!-- /tableau -->
 
-Source : DGCL
-
 <!-- p. 269 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ###### ANNEXES 291
 
@@ -6019,7 +5600,6 @@ Le budget primitif 2011 a cependant été réglé par le préfet en raison, d’
 
 <!-- p. 270 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Une subvention de 200 000 € a été versée à la commune de Salbris (Loir-et-Cher). En 2010, la collectivité avait, en effet, sollicité une aide exceptionnelle de 600 000 € sur trois ans, afin de rétablir sa situation financière dégradée.
 
@@ -6032,7 +5612,6 @@ Constatant l'absence de marge de manœuvre en matière de dépenses, les dépens
 Par délibération du 2 juillet 2011, le conseil municipal a suivi les propositions de la CRC en portant de 24,09 % à 61,03 % le taux de la taxe d'habitation et de 8,25 % à 25,93 % le taux de la taxe foncière sur les propriétés bâties. Le versement d'une aide exceptionnelle de 40 000 € doit permettre d'accélérer le rétablissement de l'équilibre budgétaire.
 
 <!-- p. 271 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ###### ANNEXES 293
 
@@ -6040,10 +5619,8 @@ Par délibération du 2 juillet 2011, le conseil municipal a suivi les propositi
 
 Au titre de l’exercice 2011, le montant total des subventions versées en application des dispositions de l’article L. 2335-2-1 du code général des collectivités territoriales s’est établi à 3 785 000 €.
 
-##### Les subventions allouées au titre du FSCT
-
 <!-- tableau id=p271-t277 pages=271 -->
-Les subventions allouées au titre du FSCT
+- **Titre** : Les subventions allouées au titre du FSCT
 
 | Communes | Nombre d’habitants | Montants |
 | --- | --- | --- |
@@ -6056,13 +5633,12 @@ Les subventions allouées au titre du FSCT
 | Arras | 42 049 | 600 000 |
 | Joigny | 10 353 | 150 000 |
 | Total | 209 354 | 3 785 000 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 <!-- p. 272 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## Annexe 8
 
@@ -6072,24 +5648,20 @@ Source : DGCL
 
 Depuis 2005, l’Etat ne reçoit plus aucun fonds de concours au titre des aides agricoles accordées dans le cadre de la politique agricole commune (PAC). Les fonds reçus à ce titre de l’UE (tableau 1) sont désormais en totalité versés aux établissements et offices agréés pour la gestion de ces aides. Ils sont comptabilisés par l’Etat en comptes de tiers.
 
-##### Versements de l’UE reçus par l’Etat au titre de la PAC
-
 <!-- tableau id=p272-t362 pages=272 -->
-Versements de l’UE reçus par l’Etat au titre de la PAC
+- **Titre** : Versements de l’UE reçus par l’Etat au titre de la PAC
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
 | FEAGA/FEADER87 (FEOGA garantie jusqu’à 2006) | 9 77788 | 9 208,7 | 9 824,8 | 9 545,1 | 9 504,6 |
-<!-- /tableau -->
 
-Source : DCM-MINEFE et Cour des comptes
+- **Source** : DCM-MINEFE et Cour des comptes
+<!-- /tableau -->
 
 Depuis 2006, s’agissant des fonds structurels, le budget de l’Etat n’enregistre comme fonds de concours que les fonds versés pour des projets dont il assure la maîtrise d’ouvrage (tableau 2). La très grande majorité des fonds structurels reçus par la France (tableau 3) est, elle aussi, comptabilisée par l’Etat en comptes de tiers et elle n’a donc pas d’incidence sur les recettes et les dépenses budgétaires.
 
-##### Fonds de concours de l’UE constituant des recettes de l’Etat
-
 <!-- tableau id=p272-t535 pages=272 -->
-Fonds de concours de l’UE constituant des recettes de l’Etat
+- **Titre** : Fonds de concours de l’UE constituant des recettes de l’Etat
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -6097,25 +5669,22 @@ Fonds de concours de l’UE constituant des recettes de l’Etat
 | Fonds structurels | 105,4 | 104,7 | 173,5 | 95,3 | 81,4 |
 | Autres | 59,1 | 122,4 | 63,0 | 65,1 | 33,9 |
 | Total | 164,5 | 227,1 | 236,5 | 160,4 | 115,3 |
-<!-- /tableau -->
 
-Source : DCM-MINEFE et Cour des comptes
+- **Source** : DCM-MINEFE et Cour des comptes
+<!-- /tableau -->
 
 [^87]: 87 Fonds européen agricole garantie et fonds agricole de développement rural.
 
 [^88]: 88 Dont 22 M€ compensés à la suite de notes de débit.
 
 <!-- p. 273 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ###### ANNEXES 295
 
 ##### Versements de l’UE reçus par l’Etat au titre
 
-##### des fonds structurels89
-
 <!-- tableau id=p273-t203 pages=273 -->
-des fonds structurels89
+- **Titre** : des fonds structurels89
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -6125,9 +5694,9 @@ des fonds structurels89
 | IFOP (pêche) | 43 | 39 | 1,5 | 0,03 | 0 |
 | Total | 2 323 | 2 216 | 1926,8 | 1 367,73 | 1 623,4 |
 | dont fonds de concours | 105,4 | 104,7 | 173,5 | 95,3 | 81,4 |
-<!-- /tableau -->
 
-Source : DCM-MINEFE et Cour des comptes
+- **Source** : DCM-MINEFE et Cour des comptes
+<!-- /tableau -->
 
 #### 2 - Prélèvement sur recettes au profit de l’UE et autres recettes recouvrées au profit de celle-ci
 
@@ -6141,7 +5710,6 @@ Ledit office a également reçu compétence, en application du § II de l’arti
 
 <!-- p. 274 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 Evolution du prélèvement sur recettes au profit de l’UE (PSRUE) et du
 
@@ -6166,9 +5734,9 @@ total des ressources propres recouvrées pour l’UE
 | Total recouvré pour l’UE | 17 175,896 | 18 700,4 | 19 994,4 | 19 532,5 | 20 292,7 |
 | Frais de perception (FP) | 443,5 | 519,9 | 416,7 | 484,05 | 514,9 |
 | Recouvrements nets des frais de perception | 16 732,3 | 18 180,5 | 19 577,7 | 19 048,4 | 19 777,8 |
-<!-- /tableau -->
 
-Source : DCM-MINEFE et Cour des comptes 90 Ressources douanières nettes du forfait Monaco (1,5 M€ en 2009 et 2008).
+- **Source** : DCM-MINEFE et Cour des comptes 90 Ressources douanières nettes du forfait Monaco (1,5 M€ en 2009 et 2008).
+<!-- /tableau -->
 
 91 Trop perçus remboursés par la DGDDI, administration chargée du recouvrement jusqu’à la fin 2006. L’ONIGC puis FranceAgriMer ont reçu ensuite cette compétence.
 
@@ -6183,14 +5751,11 @@ Source : DCM-MINEFE et Cour des comptes 90 Ressources douanières nettes du forf
 [^96]: 96 Ce total tient compte, en sus du prélèvement, des recouvrements de l’ONIGC traités en comptes de tiers (1 M€).
 
 <!-- p. 275 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ###### ANNEXES 297
 
-##### Evolution de l’évaluation du prélèvement 2011 au profit de l’UE ainsi que de l’évaluation des recouvrements de RPT
-
 <!-- tableau id=p275-t203 pages=275 -->
-Evolution de l’évaluation du prélèvement 2011 au profit de l’UE ainsi que de l’évaluation des recouvrements de RPT
+- **Titre** : Evolution de l’évaluation du prélèvement 2011 au profit de l’UE ainsi que de l’évaluation des recouvrements de RPT
 
 | En M€ | LFI 2011 | Prévision du PLF 2012 | Exécution 2011 | Ecarts sur LFI | Ecarts sur PLF 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -6203,20 +5768,17 @@ Evolution de l’évaluation du prélèvement 2011 au profit de l’UE ainsi que
 | Autres versements RNB |  | 6,7 | 7,5 | 7,5 | 0,8 |
 | Total du prélèvement | 18 235,5 | 18 231,6 | 18 230,9 | -4,6 | -0,7 |
 | Frais de perception RPT | 462,8 | 528,7 | 514,9 | 52,1 | -13,8 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 <!-- p. 276 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ##### Prélèvement au profit de l’UE : décomposition de l’écart observé
 
-##### entre LFI et exécution (en M€)
-
 <!-- tableau id=p276-t209 pages=276 -->
-entre LFI et exécution (en M€)
+- **Titre** : entre LFI et exécution (en M€)
 
 | Synthèse des écarts | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -6250,19 +5812,16 @@ entre LFI et exécution (en M€)
 | Total des écarts (du fait des arrondis) | 300 | 1 095 | -556 | -4,6 |
 | Exécution | 18 700 | 19 994 | 17 597,6 | 18 231 |
 | Ecart entre l’exécution et la prévision en LFI | \+1,63 % | \+5,79 % | -3,06 % | -0,02 % |
+
+- **Source** : Direction du budget et Cour des comptes
 <!-- /tableau -->
 
-Source : Direction du budget et Cour des comptes
-
 <!-- p. 277 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ###### ANNEXES 299
 
-#### 3 - Financement communautaire : rappel des règles applicables
-
 <!-- tableau id=p277-t204 pages=277 -->
-3 -  Financement communautaire : rappel des règles applicables
+- **Titre** : 3 -  Financement communautaire : rappel des règles applicables
 
 | Années › DRP applicable | 1999 à 2001 › DRP du 1/10/1994 | 2002 › DRP du 29/09/2000 | 2003 › DRP du 29/09/2000 | 2004 à 2008 › DRP du 29/09/2000 | depuis 2009 (avec effet rétroactif pour 2007 et 2008) › DRP du 7 juin 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -6279,7 +5838,6 @@ Source : Direction du budget et Cour des comptes
 
 <!-- p. 278 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## Annexe 9
 
@@ -6302,7 +5860,6 @@ Dans ce modèle, la session parlementaire de reddition des comptes débouche for
 En-dehors de la France, aucun de ces systèmes législatifs ne prévoit expressément l’obligation pour le Parlement d’examiner le projet de loi de règlement avant celui de la loi de finances pour l’année suivante, comme le prescrit en France l’article 41 de la LOLF, conçu pour créer les conditions d’un « chaînage vertueux ».
 
 <!-- p. 279 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ###### ANNEXES 301
 
@@ -6318,7 +5875,6 @@ Parmi ces États, le Royaume-Uni a été le dernier à produire des comptes publ
 
 <!-- p. 280 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ## II - La participation des institutions supérieures de
 
@@ -6339,7 +5895,6 @@ A l’exception de l’Union Européenne, aucun pays ne met en œuvre comme en F
 Les rapports annuels belge et allemand rassemblent en quelque sorte l’équivalent du Rapport sur les résultats et la gestion budgétaire et le Rapport public annuel de la Cour des comptes française. La Cour fédérale des comptes allemande a récemment mis en œuvre une corrélation plus étroite de son contrôle avec l’agenda du contrôle parlementaire en remettant au Parlement un rapport additionnel au printemps n+2 pour lui permettre de donner quitus au Gouvernement sur des données actualisées.
 
 <!-- p. 281 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 ###### ANNEXES 303
 
@@ -6352,12 +5907,9 @@ La responsabilité du contrôle de gestion budgétaire n’incombe pas à la seu
 Si les systèmes américains et canadiens semblent davantage évoluer vers un renforcement du contrôle interne et des dispositifs d’autocontrôle de gestion au sein de chaque agence centrale, le système britannique institue un contrôle prospectif de la gestion budgétaire dans une perspective de prévision macroéconomique. Depuis 2010, un nouvel organe de contrôle – l’OBR (Office for Budget Responsability) – est ainsi habilité à contrôler si les résultats d’un exercice correspondent aux objectifs budgétaires annuels ou s’ils ont au contraire un impact négatif sur la situation des finances publiques.
 
 <!-- p. 282 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
-
-# Glossaire
 
 <!-- tableau id=p282-t236 pages=282-283 -->
-Glossaire
+- **Titre** : Glossaire
 
 |  |  |
 | --- | --- |
@@ -6393,10 +5945,8 @@ Glossaire
 
 <!-- p. 283 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 <!-- p. 284 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 REPONSE DU MINISTRE DELEGUE AUPRES DU MINISTRE DE L’ECONOMIE, DES FINANCES ET DU COMMERCE EXTERIEUR,
 
@@ -6418,7 +5968,6 @@ A la lecture de certains constats de la Cour, j’appelle à poursuivre les éch
 
 <!-- p. 285 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Résultats et gestion budgétaire de l’État exercice 2011 – mai 2012 -->
 
 La Cour relève enfin plusieurs cas de sous-budgétisations, pour certaines récurrentes au cours des années récentes : masse salariale notamment au ministère de la Défense, provision pour opérations extérieures (OPEX), bourses dans l’enseignement supérieur, aide médicale d’Etat (AME), allocation temporaire d’attente (ATA). Même s’il apparaît qu’une part non négligeable des abondements auxquels il a été procédé en cours de gestion ont pu être couverts par redéploiement au sein des missions ou par la réserve de précaution, l’analyse de l’exécution permettra de déterminer si les montants de crédits inscrits en LFI 2012 ont permis de corriger ces sous-budgétisations. Sur la base de cette analyse, il conviendra de définir les moyens de mettre un terme à ces phénomènes récurrents, soit par des réformes des dispositifs en cause soit par ajustement des crédits à la réalité de l’exécution prévisible.
 

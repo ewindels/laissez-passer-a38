@@ -30,7 +30,6 @@ errata: []
 ##### Mai 2018
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Sommaire
 
@@ -64,7 +63,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 <!-- sommaire -->
 - IV - Des prévisions de recettes qui doivent encore gagner en transparence — p. 100
@@ -97,7 +95,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -114,7 +111,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Le rapport de la Cour des comptes sur le budget de l’État
 
@@ -138,7 +134,6 @@ L’indépendance institutionnelle des juridictions financières et statutaire d
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La contradiction implique que toutes les constatations et appréciations
 
@@ -149,7 +144,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 Le rapport de la Cour des comptes sur le budget de l’État, ainsi que les analyses par mission et par programme, sont accessibles en ligne sur le site Internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Le rapport est également diffusé par La documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Délibéré
 
@@ -167,7 +161,6 @@ Ont été entendus :
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Ͳ en ses conclusions, sans avoir pris part au délibéré, M. Johanet, Procureur général, accompagné de M. Kruger, premier avocat général.
 
@@ -176,7 +169,6 @@ M. Lefort, secrétaire général, assurait le secrétariat de la chambre du cons
 Fait à la Cour, le 17 mai 2018.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 DÉLIBÉRÉ
 
@@ -191,7 +183,6 @@ Le contre-rapporteur était M. Charpy, conseiller maître.
 Le projet de rapport a été examiné et approuvé, le 7 mai 2018, par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Migaud, Premier président, MM. Briet, Paul, rapporteur général du comité, Duchadeuil, Mme Moati, M. Morin, Mme de Kersauson, présidents de chambre, M. Maistre, président de section, et M. Johanet, Procureur général, entendu en ses avis.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Le présent rapport sur les résultats et la gestion du budget de l’État repose notamment sur 61 notes d’exécution budgétaire, qui constituent des analyses par mission et par programme de l’exécution des crédits ; trois analyses de l’exécution des recettes, fiscales, non fiscales et dépenses fiscales ; et deux analyses de l’exécution des prélèvements sur recettes au profit des collectivités territoriales et de l’Union européenne.
 
@@ -200,7 +191,6 @@ Ces documents contiennent une analyse approfondie de l’exécution budgétaire 
 Ces 66 analyses sont consultables sur le site internet de la Cour des comptes www.ccomptes.fr.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Synthèse
 
@@ -220,7 +210,6 @@ Ce déficit affiché ne tient cependant pas compte d’une recette de 1,5 Md€ 
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La progression rapide des dépenses traduit à la fois des choix opérés en loi de finances initiale et la nécessité de couvrir en cours d’année les risques, notamment de sous-budgétisation, relevés par la Cour dans son audit de juin 2017.
 
@@ -235,7 +224,6 @@ Sur les seuls budgets des ministères (hors dette et pensions), la hausse de la 
 Les dépenses de personnel augmentent de 3,9 % en 2017, soit plus qu’au cours des six dernières années cumulées, en raison de l’accroissement prévu en LFI des recrutements et du dynamisme des mesures générales et catégorielles. Les dépenses de fonctionnement sont en forte hausse par rapport à 2016 (+ 4,7 % à périmètre constant hors Areva), comme les dépenses d’intervention (+ 5,1 %). Les dépenses
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 SYNTHÈSE
 
@@ -255,7 +243,6 @@ L’annulation par la Cour de justice de l’Union européenne en mai, puis par 
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Les recettes non fiscales s’élèvent à 13,8 Md€, en retrait de 0,7 Md€ par rapport à la prévision. Comme relevé par la Cour dans l’audit, elles avaient été surestimées en LFI. La tendance à la baisse des dividendes versés par les entreprises non financières se confirme. Elle n’est que partiellement compensée par les recettes plus élevées que prévu tirées de la Banque de France et de la Caisse des dépôts.
 
@@ -270,7 +257,6 @@ Les dépenses fiscales ont atteint 93 Md€, en progression de 5,4 Md€ par rap
 La situation financière de l’État a continué à se détériorer en 2017. Sa dette financière nette atteint 1 686,1 Md€ fin 2017 (+ 65,5 Md€), de même que la situation nette figurant à son bilan (- 1 260,5 Md€) en dégradation de 50,2 Md€. En 2017, le maintien de taux d’intérêt bas a compensé l’effet de la hausse de l’encours de dette et de l’augmentation de l’inflation, la charge de la dette poursuivant le reflux constaté depuis le pic de 2012 (à 41,7 Md€ contre 46,3 Md€ en 2012). Toutefois, après 5 années d’économies importantes constatées en exécution, la charge de la dette a
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 SYNTHÈSE
 
@@ -292,7 +278,6 @@ Cette pratique de gels supplémentaires, plus ciblés, a contribué à des annul
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 D’autres entorses récurrentes aux grands principes budgétaires sont relevées, notamment le recours aux fonds sans personnalité juridique.
 
@@ -305,7 +290,6 @@ La faiblesse du pilotage par la performance, institué par la LOLF, découle aus
 Enfin, en dépit des progrès réalisés au cours des dernières années par un enrichissement de la documentation budgétaire et l’intervention du Haut Conseil des finances publiques sur la sincérité des prévisions macroéconomiques, il reste nécessaire d’améliorer l’information et la
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 SYNTHÈSE
 
@@ -318,7 +302,6 @@ transparence sur les méthodes de prévision de recettes fiscales et sur l’exp
 L’exécution du budget de l’État en 2017 n’a permis qu’une très faible réduction du déficit. La dette de l’État a continué à s’accroître, majorant les risques financiers associés à une éventuelle hausse des taux d’intérêt. Après une année 2017 de très forte croissance des dépenses des ministères, dont l’impact sur le solde a été plus que compensé par l’augmentation des recettes fiscales induite par l’accélération de l’activité économique, les perspectives de redressement des finances de l’État pour les années à venir dépendront de la capacité réelle à maîtriser la dépense conformément aux engagements de la loi de programmation des finances publiques.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Introduction
 
@@ -362,7 +345,6 @@ Le premier chapitre de ce rapport analyse les résultats de l’exécution du bu
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Le deuxième chapitre présente les recettes, fiscales et non fiscales, du budget général, les prélèvements sur recettes et les dépenses fiscales. Les recettes de l’État augmentent fortement, de 14,4 Md€ par rapport à 2016 et de 5,5 Md€ par rapport à la LFI, du fait de l’impact de la conjoncture favorable sur les recettes fiscales. Les prélèvements sur recettes au profit de l’Union européenne comme des collectivités territoriales sont en nette baisse. Les recettes non fiscales se situent à un niveau bas, après une année 2016 atypique. Les dépenses fiscales continuent en revanche leur progression.
 
@@ -375,7 +357,6 @@ Ces développements débouchent sur 10 recommandations formulées au long du rap
 [^3]: 3 Cour des comptes, Référé sur les recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances. 19 juillet 2017, 11 p. disponible sur www.ccomptes.fr.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Chapitre I
 
@@ -393,14 +374,11 @@ L’exécution du budget de l’État présente un déficit de 67,7 Md€ en 201
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 L’exercice a été marqué, d’une part, par la hausse importante des recettes consécutive à la reprise de la croissance économique et, d’autre part, par une « reprogrammation » des crédits à l’été et une hausse significative des dépenses.
 
-###### Tableau n° 1 : formation du solde budgétaire
-
 <!-- tableau id=p026-t313 pages=26 -->
-Tableau n° 1 : formation du solde budgétaire
+- **Titre** : Tableau n° 1 : formation du solde budgétaire
 
 | En M€ | LR 2016* | LFI 2017 | LFR 2017 | Exécution 2017 |
 | --- | --- | --- | --- | --- |
@@ -424,14 +402,13 @@ Tableau n° 1 : formation du solde budgétaire
 | Solde comptes d'opérations monétaires | 74 | 59 | 59 | 58 |
 | Solde comptes spéciaux | 6 795 | 5 412 | 5 209 | 5 529 |
 | Solde général | -69 056 | -69 320 | -74 107 | -67 668 |
-<!-- /tableau -->
 
-Source : loi de règlement 2016, LFI 2017, LFR n° 2 2017, direction du budget. * Soldes incluant la recapitalisation de l’Agence française du développement (AFD). R&D : remboursements et dégrèvements. PSR : prélèvements sur recettes. CAS : comptes d’affectation spéciale. CCF : comptes de concours financiers.
+- **Source** : loi de règlement 2016, LFI 2017, LFR n° 2 2017, direction du budget. * Soldes incluant la recapitalisation de l’Agence française du développement (AFD). R&D : remboursements et dégrèvements. PSR : prélèvements sur recettes. CAS : comptes d’affectation spéciale. CCF : comptes de concours financiers.
+<!-- /tableau -->
 
 [^5]: 5 Dans ces deux comptabilités, l’amélioration plus forte est aussi due à la prise en compte de 1,5 Md€ de recettes issues des droits de mutation, non intégrées à la comptabilité budgétaire.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -455,7 +432,6 @@ Les dépenses nettes du budget général sont en hausse de 4,1 Md€ par rapport
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### La recapitalisation d’Areva
 
@@ -474,7 +450,6 @@ En sens inverse, les dépenses du budget général se sont accrues de 11,9 Md€
 [^7]: 7 Cour des comptes, Rapport sur les crédits du budget de l’État ouverts par décret d’avance en 2017. Décembre 2017, disponible sur www.ccomptes.fr. 8 L’exécution 2016 du budget général intégrait 2,4 Md€ au titre de la recapitalisation de l’AFD, mesure exceptionnelle qui était globalement neutre sur le budget de l’État (une recette équivalent étant constatée sur les comptes spéciaux). Si on ne tient pas compte de cette mesure exceptionnelle, la hausse réelle des dépenses du budget général entre l’exécution 2016 et la LFI 2017 peut être estimée à 8,3 Md€ à périmètre constant.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -494,7 +469,6 @@ En effet, consécutivement à la mise en place en septembre 2017 d’une réform
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 En conséquence, une recette de 1,5 Md€ destinée à l’État et encaissée en 2017 n’a pas été prise en compte avant l’expiration de la période complémentaire prévue par l’article 28 de la LOLF9. Dès lors, l’administration a considéré qu’il n’était pas possible de tenir compte de cette recette dans la comptabilité budgétaire de 2017.
 
@@ -509,7 +483,6 @@ Ce dysfonctionnement a pour conséquences, d’une part, d’introduire un écar
 [^9]: 9 L’obligation d’inscrire toutes les dépenses et recettes et de solder les comptes d’imputation provisoire dans la limite de la période complémentaire de 20 jours avait été introduite dans la LOLF pour éviter des pratiques contestables critiquées par la Cour. 10 Notamment dès le rapport public annuel de la Cour des comptes de février 2015.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -557,7 +530,6 @@ Le caractère très limité du redressement se vérifie en retraitant le solde b
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 et de 2015 (- 74 Md€), soit une évolution peu différente du solde budgétaire non retraité.
 
@@ -574,7 +546,6 @@ Le déficit budgétaire (67,7 Md€) est resté trop élevé en 2017 pour empêc
 [^13]: 13 Les procédures déficitaires, (assurance prospection, risque exportateur, garantie de change) sont généralement compensées par l’assurance-crédit, plus souvent excédentaire. 14 Le rapport de la dette au PIB est stable si le taux de croissance de la dette est égal à celui du PIB en valeur. Le solde stabilisant la dette représente le déficit public, exprimé en part de PIB, qui conduirait à stabiliser le ratio de la dette publique au PIB, dans des conditions où la variation d’endettement est exactement égale au déficit public (pas de décalage comptable entre l’enregistrement du déficit et celui de l’endettement, pas d’achat ou de vente d’actifs, pas de différence liée aux primes et décotes).
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -598,7 +569,6 @@ L’exécution du budget de l’État peut être présentée selon trois référ
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 - la comptabilité générale, introduite par la LOLF, est également une comptabilité en droits constatés des opérations de l’État, qui permet par ailleurs d’identifier les évolutions de sa situation financière, au travers de son bilan et de ses engagements hors-bilan. Le résultat, dénommé « solde des opérations de l’exercice » s’établit à - 61,0 Md€ pour 2017.
 
@@ -615,7 +585,6 @@ En comptabilité nationale, selon les estimations provisoires notifiées à la C
 [^16]: 16 Le besoin de financement de l’État en comptabilité nationale (-64,3 Md€) se calcule en retraitant le résultat de l’exécution du budget général (-73,3 Md€) et des comptes spéciaux (+ 5,5 Md€).
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -633,7 +602,6 @@ Ces évolutions contrastées entre catégories d’administrations publiques con
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 b) Le résultat en comptabilité générale
 
@@ -648,7 +616,6 @@ L’amélioration significative du solde en comptabilité générale des opérat
 [^17]: 17 Cour des comptes, Rapport public annuel 2018, Tome I. La situation d’ensemble des finances publiques, p. 21-62. La Documentation française, février 2018, 624 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -668,7 +635,6 @@ Au plan économique, l’exercice a été marqué par l’important surcroît de
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ##### 1 - Une forte hausse des dépenses du budget général
 
@@ -687,7 +653,6 @@ L’année 2017 se distingue par l’ampleur des redéploiements réalisés en c
 [^18]: 18 Décision n° 2016-744 DC du 29 décembre 2016. 19 Dont 1,5 Md€ de crédits budgétaires et 0,2 Md€ d’économie sur le FCTVA.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -705,7 +670,6 @@ Compte tenu de l’ensemble de ces mesures, l’exécution des crédits des mini
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La hausse des dépenses du budget général est encore plus significative si l’on se réfère au niveau des dépenses exécutées en 2016. Les dépenses nettes du budget général s’élèvent à 322,6 Md€ en 2017 contre 310,7 Md€ en loi de règlement pour 201620. Compte tenu de 1,9 Md€ de mesures de périmètre, la dépense est en progression de 10 Md€, soit + 3,2 % à périmètre constant. Cette hausse se décompose en 5,9 Md€ de progression des crédits prévue dès la LFI 2017, et, en exécution, des dépenses supplémentaires de 1,5 Md€ au titre de l’opération Areva, 2,9 Md€ de hausse des dépenses des ministères, 0,1 Md€ sur la charge de la dette et - 0,4 Md€ sur le CAS pensions.
 
@@ -718,7 +682,6 @@ L’impact financier des contournements de la charte de budgétisation fixant le
 [^20]: 20 Y compris la recapitalisation de l’Agence française de développement.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -728,17 +691,15 @@ d) Un solde des comptes spéciaux à nouveau très élevé
 
 En 2017, le solde des comptes spéciaux s’élève à 5 529 M€, atteignant, comme en 2016, un niveau très élevé par rapport aux années précédentes et contribuant de façon significative à l’amélioration du solde budgétaire.
 
-###### Tableau n° 2 : solde des comptes spéciaux
-
 <!-- tableau id=p041-t283 pages=41 -->
-Tableau n° 2 : solde des comptes spéciaux
+- **Titre** : Tableau n° 2 : solde des comptes spéciaux
 
 | ĞŶDĚΦ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Solde des comptes spéciaux (hors budgets annexes) | 1,01 | 0,56 | 0,15 | 1,63 | 6,8 | 5,53 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’excédent important du solde des comptes spéciaux résulte de deux facteurs principaux :
 
@@ -754,7 +715,6 @@ En 2017, les comptes spéciaux ont contribué au désendettement à hauteur de 1
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 S’agissant du CAS Participations financières de l'État (100 M€), la
 
@@ -768,10 +728,8 @@ Les recettes nettes de l’État s’établissent en 2017 à 249,3 Md€, soit �
 
 Par rapport à 2016, les recettes fiscales augmentent de 11,5 Md€ et les prélèvements sur recettes diminuent de 5,3 Md€. En définitive, les recettes fiscales de l’État représentent 10,9 points de PIB contre 9,9 points en moyenne entre 2010 et 2016.
 
-###### Tableau n° 3 : recettes nettes de l’État en 2017
-
 <!-- tableau id=p042-t534 pages=42 -->
-Tableau n° 3 : recettes nettes de l’État en 2017
+- **Titre** : Tableau n° 3 : recettes nettes de l’État en 2017
 
 | Md€ | Exéc. 2016 | LFI 2017 | Exéc. 2017 | Exéc. 2017 / LFI 2017 | Exéc. 2017 / Exéc. 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -782,12 +740,11 @@ Tableau n° 3 : recettes nettes de l’État en 2017
 | Prélèvements sur recettes CT | - 46,5 | - 44,4 | - 43,8 | \+ 0,6 | \+ 2,7 |
 | Recettes nettes | 234,9 | 243,8 | 249,3 | \+ 5,5 | \+ 14,4 |
 | Dépenses fiscales | 87,6 | 89,9 | 93,0 | \+ 3,1 | \+ 5,4 |
+
+- **Source** : données direction du budget, synthèse Cour des comptes
 <!-- /tableau -->
 
-Source : données direction du budget, synthèse Cour des comptes
-
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -842,7 +799,6 @@ de la croissance
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Le produit de tous les grands impôts augmente, notamment la TVA nette (+ 8 Md€) et l’impôt sur les sociétés (+ 5,7 Md€), dont 4,9 Md€ au titre de la contribution exceptionnelle créée pour faire face au coût de l’invalidation par le Conseil constitutionnel de la taxe sur les dividendes. L’impôt sur le revenu et les autres recettes fiscales sont également en progression.
 
@@ -859,7 +815,6 @@ L’exécution 2017 en matière de recettes est marquée par l’invalidation pa
 [^22]: 22 C’est-à-dire la croissance des recettes hors effet des mesures nouvelles, antérieures ou de périmètre et transfert. 23 Cette estimation provisoire repose sur une hypothèse de croissance du PIB en volume de 2,2 % et en valeur de 2,8 %.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -881,7 +836,6 @@ Les prélèvements sur recettes au profit des collectivités territoriales s’�
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La baisse prévue en LFI 2017 au titre de la contribution demandée aux collectivités territoriales dans le cadre du redressement des finances publiques est amplifiée par le niveau de l’investissement local en 2016, plus faible qu’attendu, ce qui a conduit à une exécution du fonds de compensation de la taxe sur la valeur ajoutée (FCTVA) inférieure à la prévision (- 0,5 Md€). Les autres transferts financiers aux collectivités locales restent en croissance, le total s’établissant à 101,1 Md€ en 2017, en baisse de seulement 0,2 Md€ par rapport à 2016.
 
@@ -898,16 +852,13 @@ Les incertitudes sur les recettes sont associées, d’une part, à la multiplic
 L’année 2017 a mis en lumière, au travers de l’invalidation de la taxe sur les dividendes, les risques qui pèsent sur la norme fiscale et partant, sur les recettes de l’État. Cet évènement s’inscrit en réalité dans une tendance de moyen terme, avec l’émergence de plusieurs contentieux fiscaux de série qui fragilisent de manière durable les recettes fiscales.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
 47
 
-###### Tableau n° 4 : coût des principaux contentieux fiscaux de série
-
 <!-- tableau id=p047-t198 pages=47 -->
-Tableau n° 4 : coût des principaux contentieux fiscaux de série
+- **Titre** : Tableau n° 4 : coût des principaux contentieux fiscaux de série
 
 | (Md€) | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- |
@@ -918,7 +869,7 @@ Tableau n° 4 : coût des principaux contentieux fiscaux de série
 | › Taxe sur les dividendes | 0 | 5,25* |
 | Total | 1,15 | 6,22 |
 
-* : y compris intérêts moratoires Source : DGFiP
+- **Note** : * : y compris intérêts moratoires Source : DGFiP
 <!-- /tableau -->
 
 Le risque pesant sur l’État du fait des contentieux fiscaux de série est appréhendé dans le compte général de l’État au travers de la comptabilisation de provisions pour litiges qui s’établissent à 24,5 Md€ en 2017. Elles ont deux composantes : les provisions pour litiges liés à l’impôt, qui retracent les contentieux fiscaux (20,3 Md€), dont les contentieux fiscaux de série (10,5 Md€) ; et les provisions pour autres litiges (4,2 Md€), qui peuvent également concerner des contentieux de série mais non fiscaux. Le total de ces provisions est en diminution par rapport à 2016 notamment du fait de l’inscription en provisions pour charges des remboursements de la taxe sur les dividendes (4,5 Md€).
@@ -931,7 +882,6 @@ Source : DGFiP, compte général de l’État
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Le contentieux concernant la contribution au service public de
 
@@ -947,22 +897,19 @@ Les provisions pour litiges du compte général de l’État intègrent en 2017 
 
 En 2017, 442 dépenses fiscales ont minoré les recettes de l’État de 93 Md€, équivalant à 31 % des recettes fiscales nettes. Les dépenses fiscales équivalent à 4,1 points de PIB en 2017, contre 3,5 points en 2011.
 
-###### Tableau n° 5 : évolution du coût estimé des dépenses fiscales
-
 <!-- tableau id=p048-t612 pages=48 -->
-Tableau n° 5 : évolution du coût estimé des dépenses fiscales
+- **Titre** : Tableau n° 5 : évolution du coût estimé des dépenses fiscales
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72 | 72,2 | 72,1 | 78,3 | 85,1 | 87,6 | 93,0 |
 | dont hors CICE |  |  |  | 71,9 | 72,7 | 74,7 | 76,6 |
 | Coût (points de PIB) | 3,5 | 3,46 | 3,41 | 3,65 | 3,88 | 3,93 | 4,06 |
+
+- **Source** : chiffrage PLF n+2, * chiffrage PLF pour 2018
 <!-- /tableau -->
 
-Source : chiffrage PLF n+2, * chiffrage PLF pour 2018
-
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -988,7 +935,6 @@ Hors remboursement et dégrèvements d’impôts, les charges à payer (CAP) et 
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 10 : évolution et détail des charges à payer et factures non parvenues, hors remboursements et dégrèvements
 
@@ -1015,7 +961,6 @@ La fin de gestion 2017 a été marquée par un exercice inédit de levée quasi 
 [^25]: 25 L’année 2016 avait tenu compte de la réforme du service public de l’énergie, de la création de la prime d’activité et de la budgétisation des allocations de logement familiales.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -1091,7 +1036,6 @@ Sur le budget général, les restes à payer progressent à nouveau, de 9,5 Md�
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 12 : restes à payer (y compris fonds de concours)
 
@@ -1104,7 +1048,6 @@ La LPFP pour les années 2018 à 2022 prévoit dans son article 17 un plafonneme
 Les restes à payer ont augmenté de 3,4 % en 2017 (52,1 Md€), en raison des dépenses d’investissement et de la durée des engagements souscrits. Prévu dans le cadre du projet de loi de programmation militaire, le lancement de programmes à effet majeur, d’opérations d’infrastructure pouvant s’étaler sur plusieurs dizaines d’années et de contrats pluriannuels au titre du maintien en condition opérationnelle conduira à une augmentation des restes à payer. Le projet de loi de programmation militaire prévoit dans son rapport annexé que le plafond de la LPFP ne contraindra pas les investissements du ministère.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -1126,7 +1069,6 @@ Ces différentes zones de fragilité n’épuisent pas la question des risques p
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ## III - Une progression de la dette qui accroît l’exposition de l’État à la remontée des taux
 
@@ -1134,10 +1076,8 @@ L’article 3 de la loi de règlement approuve le bilan, le compte de résultat 
 
 Ce bilan à fin 2017 montre que la situation nette de l’État s’est encore dégradée par rapport à 2016 (- 50,2 Md€), en raison d’une hausse des dettes financières et non financières qui est loin d’être compensée par la hausse des immobilisations de toute nature.
 
-###### Tableau n° 6 : bilan de l’État à la fin de l’exercice
-
 <!-- tableau id=p054-t358 pages=54 -->
-Tableau n° 6 : bilan de l’État à la fin de l’exercice
+- **Titre** : Tableau n° 6 : bilan de l’État à la fin de l’exercice
 
 | En Md€ | 2016 (format 2017) | 2017 |
 | --- | --- | --- |
@@ -1158,16 +1098,15 @@ Tableau n° 6 : bilan de l’État à la fin de l’exercice
 | Ecarts de réévaluation et d'intégration | 341,5 | 350,8 |
 | Solde des opérations de l'exercice | -77,7 | -61,0 |
 | Situation nette | -1 210,3 | -1 260,5 |
-<!-- /tableau -->
 
-Source : compte général de l’État de l’exercice 2017
+- **Source** : compte général de l’État de l’exercice 2017
+<!-- /tableau -->
 
 Le poids de la dette s’aggrave également en comptabilité budgétaire : la nécessité de financer un déficit courant élevé et de rembourser les emprunts arrivés à échéance a conduit à maintenir, en 2017, un besoin de financement29 très élevé (183,1 Md€). La dette financière de l’État (1 686,1 Md€ fin 2017) a continué à progresser (+ 65,5 Md€) d’un montant
 
 [^29]: 29 Il s’agit ici du besoin de financement au sens du tableau de financement figurant dans le projet de loi de règlement. Il diffère du besoin de financement en comptabilité nationale qui correspond au solde en droits constatés, hors opérations financières.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -1189,12 +1128,9 @@ Ce besoin de financement a été couvert par les émissions de titres à moyen e
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 7 : tableau de financement de l’État
 
 <!-- tableau id=p056-t198 pages=56 -->
-Tableau n° 7 : tableau de financement de l’État
+- **Titre** : Tableau n° 7 : tableau de financement de l’État
 
 |  | Exéc. 2015 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -1211,16 +1147,15 @@ Tableau n° 7 : tableau de financement de l’État
 | Primes et décotes | 21,7 | 20,0 | 4,0 | 9,6 |
 | Autres ressources de trésorerie | 1,5 | -0,3 | 0,5 | 0,4 |
 | Total | 189,1 | 194,1 | 185,4 | 183,1 |
-<!-- /tableau -->
 
-Source : Agence France Trésor * Les disponibilités de l’État recouvrent le solde de son compte à la Banque de France et ses placements de trésorerie. Un signe négatif traduit une hausse de la trésorerie de l’État.
+- **Source** : Agence France Trésor * Les disponibilités de l’État recouvrent le solde de son compte à la Banque de France et ses placements de trésorerie. Un signe négatif traduit une hausse de la trésorerie de l’État.
+<!-- /tableau -->
 
 En exécution, le besoin de financement a été inférieur de 2,3 Md€ à celui prévu en LFI en raison notamment d’un déficit inférieur à la prévision.
 
 En 2017, l’État a racheté 28,1 Md€ de dette arrivant à échéance en 2018 et 2019 si bien que les émissions, en prenant en compte ces rachats, ont atteint 213,1 Md€. Il est resté le deuxième émetteur de la zone euro après l’Italie (260 Md€) mais devant l’Allemagne (160 Md€) et l’Espagne (130 Md€).
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -1242,19 +1177,16 @@ Bien qu’en recul par rapport à 2015 (22,7 Md€) et 2016 (20,8 Md€), un mon
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 8 : primes nettes des décotes à l’émission
 
 <!-- tableau id=p058-t194 pages=58 -->
-Tableau n° 8 : primes nettes des décotes à l’émission
+- **Titre** : Tableau n° 8 : primes nettes des décotes à l’émission
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (Md€) | 8,2 | 2,5 | 9,2 | 6,0 | 7,4 | 22,7 | 20,8 | 10,5 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 Des primes à l’émission sont reçues par l’État lorsque les investisseurs achètent des titres à un prix supérieur à leur valeur nominale (au-dessus du pair), c’est à dire lorsqu’ils portent un coupon supérieur au taux de marché. Dans le cas contraire, la différence entre le montant versé par l’investisseur et la valeur nominale du titre est une décote.
 
@@ -1262,26 +1194,23 @@ En 2017, 6,9 Md€ de primes, nettes des décotes, ont été encaissées lors d�
 
 Ces encaissements ont permis de réduire les émissions à court terme (l’encours des BTF33 a reculé de 7,5 Md€ en 2017) et, par là même, de freiner la progression de la dette à hauteur de 0,5 point de PIB. Cette trésorerie supplémentaire aura pour contrepartie des flux budgétaires34 d’intérêts majorés sur l’ensemble de la durée du titre.
 
-###### Tableau n° 9 : décomposition des primes et décotes à l’émission
-
 <!-- tableau id=p058-t468 pages=58 -->
-Tableau n° 9 : décomposition des primes et décotes à l’émission
+- **Titre** : Tableau n° 9 : décomposition des primes et décotes à l’émission
 
 | (Md€) | Souches de référence | Souches anciennes | Titres indexés | Primes nettes des décotes |
 | --- | --- | --- | --- | --- |
 | 2015 | 3,3 | 16,6 | 2,8 | 22,7 |
 | 2016 | 6,0 | 12,0 | 2,8 | 20,8 |
 | 2017 | 1,2 | 6,9 | 2,5 | 10,5 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 La baisse des primes, nettes des décotes, découle du repli des primes et décotes à l’émission sur souches de référence et sur souches anciennes35. Le premier facteur de recul (- 4,8 Md€ sur les titres de référence) provient
 
 [^32]: 32 Des titres appartiennent à une même souche lorsqu’ils sont de même maturité et portent le même taux de coupon. 33 Bons du Trésor à taux fixe et à intérêts précomptés. 34 Dans les comptabilités nationale comme générale, ce surcroît de dépenses sera compensé par un enregistrement de primes s’étalant sur toute la durée de vie du titre. 35 Les souches de référence, contrairement aux souches anciennes, sont les dernières créées sur des maturités de référence (2 ans, 5 ans, 10 ans, 15 ans, 20 ans, 30 ans et 50 ans).
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -1289,18 +1218,16 @@ LES RÉSULTATS
 
 quasi exclusivement d’un effet taux ( l’écart entre les taux de coupon moyens et les taux moyens à l’émission est passé de 0,30 % à 0,09 % entre 2016 et 2017). Le second facteur (- 5,1 Md€ sur les souches anciennes) résulte d’un effet taux (l’écart entre les taux de coupon moyens et les taux moyens à l’émission passés de 2,97 % à 2,16 %) mais également d’un effet volume (les montants émis ont baissé de 11 %). La part des émissions sur souches anciennes (17 %36) n’a, en effet, jamais été aussi faible depuis 2012.
 
-###### Tableau n° 10 : caractéristiques des émissions en 2016 et 2017
-
 <!-- tableau id=p059-t289 pages=59 -->
-Tableau n° 10 : caractéristiques des émissions en 2016 et 2017
+- **Titre** : Tableau n° 10 : caractéristiques des émissions en 2016 et 2017
 
 |  | Titres de référence › Volume émis (Md€) | Titres de référence › Écart de taux | Souches anciennes › Volume émis (Md€) | Souches anciennes › Écart de taux | Titres indexés › Volume émis (Md€) | Titres indexés › Écart de taux |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2016 | 156,8 | 0,30 % | 37,0 | 2,97 % | 20,5 | 1,10 % |
 | 2017 | 160,4 | 0,09 % | 32,8 | 2,16 % | 20,0 | 1,24 % |
-<!-- /tableau -->
 
-Source : Agence France Trésor Nota bene : les colonnes « écarts de taux » présentent la différence entre les taux de coupons moyens et les taux moyens à l’émission.
+- **Source** : Agence France Trésor Nota bene : les colonnes « écarts de taux » présentent la différence entre les taux de coupons moyens et les taux moyens à l’émission.
+<!-- /tableau -->
 
 Ces primes devraient à nouveau baisser dans les années à venir, avec le remplacement progressif des souches anciennes par des souches émises à des taux plus bas. Elles pourraient même à moyen terme laisser la place à des décotes nettes si le mouvement de hausse des taux à long terme entamé en 2016 se poursuit. Les primes, nettes des décotes, à l’émission perçues par l’ensemble des administrations publiques, ont sensiblement reculé dans la plupart des États de l’Union européenne en 2017, après avoir très fortement progressé en 2015 puis s’être stabilisées en 2016. Leur part dans le PIB est toutefois restée forte en 2017 en Espagne (0,8 %) et au Royaume-Uni (0,6 %). Le montant des primes, nettes des décotes, encaissées en France en 2017 (0,5 % du PIB) a excédé de 0,2 point la moyenne européenne (0,3 % du PIB)37.
 
@@ -1310,7 +1237,6 @@ Pour la première fois en 2017, le tableau de financement voté en LFI intégrai
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 #### B - Une charge d’intérêts amenée à s’alourdir du fait de la remontée probable des taux d’intérêt
 
@@ -1387,7 +1313,6 @@ Source : Agence France Trésor
 La baisse continue des taux d’intérêt a permis le maintien de charges d’intérêts réduites en dépit d’une progression continue de l’endettement. En 2017, malgré une petite hausse, le taux moyen à l’émission de l’OAT à dix ans est resté faible (0,83 % en moyenne annuelle) tandis que le taux des BTF a
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -1407,7 +1332,6 @@ En 2017, si les hypothèses de remontée des taux d’intérêt et de l’inflat
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 16 : écart entre l’inscription en LFI et l’exécution de la charge de la dette et de la trésorerie de l’État (avant swaps)
 
@@ -1449,7 +1373,6 @@ Le ralentissement du soutien à l’économie des banques centrales devrait pous
 Au-delà de 2018, la loi de programmation des finances publiques pour les années 2018 à 2022 a été construite sur la base d’une hypothèse de remontée des taux d’intérêt à moyen et long terme au rythme moyen de
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -1467,7 +1390,6 @@ Source : PAP du programme 117 – charge de la dette et trésorerie de l’État
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### ___________CONCLUSION ET RECOMMANDATION___________
 
@@ -1480,7 +1402,6 @@ La trajectoire budgétaire de l’État reste fragile, tant pour les recettes qu
 La dette de l’État continue à progresser et avec elle l’exposition de l’État à une remontée désormais probable des taux d’intérêts. La situation financière de l’État a donc continué de se détériorer en 2017. À la fin de l’année 2017, la dette de l’État représentait 80 % de la dette de l’ensemble
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RÉSULTATS
 
@@ -1493,7 +1414,6 @@ La Cour maintient la recommandation suivante :
 \1. faire figurer, en loi de finances initiale et en loi de règlement, la décomposition des soldes, structurel et conjoncturel de l’article liminaire pour l’État comme par sous-secteur d’administrations publiques (recommandation reconduite).
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Chapitre II
 
@@ -1501,10 +1421,8 @@ La Cour maintient la recommandation suivante :
 
 Les recettes nettes du budget général de l’État se sont élevées, avant prélèvement sur recettes, fonds de concours et attributions de produits, à 309,5 Md€ en 2017, dont 295,6 Md€ pour les recettes fiscales nettes et 13,8 Md€ pour les recettes non fiscales. Hors fonds de concours et attributions de produits et après prélèvements au profit des collectivités et de l’Union européenne, elles s’établissent à 249,3 Md€.
 
-###### Tableau n° 11 : recettes du budget général de l’État pour 2017
-
 <!-- tableau id=p067-t463 pages=67 -->
-Tableau n° 11 : recettes du budget général de l’État pour 2017
+- **Titre** : Tableau n° 11 : recettes du budget général de l’État pour 2017
 
 | (M€) | Exécution 2016 | LFI 2017 | LFR2 2017 | Exécution 2017 |
 | --- | --- | --- | --- | --- |
@@ -1518,14 +1436,12 @@ Tableau n° 11 : recettes du budget général de l’État pour 2017
 | PSR* au profit des collectivités territoriales | -46 461 | -44 374 | -44 436 | -43 781 |
 | Recettes nettes, après PSR, hors fonds de concours et attributions de produits | 234 878 | 243 789 | 243 966 | 249 290 |
 
-* PSR : prélèvement sur recettes.
+- **Note** : * PSR : prélèvement sur recettes.
+- **Source** : Cour des comptes (données direction du budget)
 <!-- /tableau -->
-
-Source : Cour des comptes (données direction du budget)
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Les recettes nettes sont supérieures de 5,5 Md€ à la prévision initiale, en raison d’un dynamisme des recettes fiscales plus fort que prévu (+ 3,3 Md€), de prélèvements sur recettes moins élevés que prévu (+ 2,9 Md€), en particulier le prélèvement au profit de l’Union européenne, et en dépit de recettes non fiscales initialement surestimées (- 0,7 Md€). Les dépenses fiscales continuent à augmenter. Les prévisions de recettes doivent être rendues plus transparentes.
 
@@ -1538,7 +1454,6 @@ Source : Direction du budget, retraitement Cour des comptes
 Les recettes fiscales nettes se sont élevées à un niveau supérieur aux prévisions, en raison d’une accélération de l’activité économique. Les recettes non fiscales ont en revanche été décevantes, les évaluations initiales ayant été surestimées. Les fonds de concours et attributions de produits, qui constituent une recette du budget général, sont exécutés plus favorablement que la prévision. Ils doivent être mieux suivis.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -1558,12 +1473,9 @@ L’écart entre la prévision initiale et l’exécution provient de rentrées 
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 12 : recettes fiscales nettes de l’État en 2017
 
 <!-- tableau id=p070-t198 pages=70 -->
-Tableau n° 12 : recettes fiscales nettes de l’État en 2017
+- **Titre** : Tableau n° 12 : recettes fiscales nettes de l’État en 2017
 
 | (Md€) | Exécution 2016 | LFI | LFR 1 | LFR2 | Exécution 2017 | Écart Exécution / LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1575,9 +1487,9 @@ Tableau n° 12 : recettes fiscales nettes de l’État en 2017
 | Taxe sur la valeur ajoutée nette | 144,4 | 149,3 | 150,5 | 151,4 | 152,4 | \+ 3,2 |
 | Autres recettes fiscales nettes | 22,0 | 30,0 | 23,0 | 23,3 | 23,4 | - 6,6 |
 | …dont remboursements taxe dividendes | - | - | -5,0 | - | -5,3 | - 5,3 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Les recettes fiscales nettes ont été réévaluées en fin d’année dans les deux LFR.
 
@@ -1586,7 +1498,6 @@ Dans la première LFR, le Gouvernement a revu à la baisse les prévisions de re
 Cet ajustement résultait, d’une part, de la prise en compte du coût des remboursements de la taxe sur les dividendes et de la création d’une nouvelle contribution à l’IS dont le rendement était estimé à 4,7 Md€ et, d’autre part, de la réévaluation du produit des différents impôts d’État. En particulier, les encaissements d’IS apparaissaient plus faibles que prévu et les recettes d’IS, hors surtaxe exceptionnelle, étaient estimées en moins-value de 0,7 Md€ par rapport à la LFI. L’IR était également réestimé en légère moins-value (- 0,8 Md€) en raison d’une croissance moindre qu’anticipé en LFI de la masse salariale et de moindres recettes de la lutte contre la fraude. La prévision de TVA était en revanche relevée de 1,2 Md€, compte tenu du dynamisme des encaissements constatés. La prévision des « autres recettes fiscales » était abaissée de 7 Md€, reflétant le coût des remboursements de taxe sur les dividendes alors estimé à 5,0 Md€, les moindres recettes de la lutte contre la fraude et le constat d’une base 2016 des autres recettes fiscales moins élevée que prévu.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -1594,10 +1505,8 @@ LES RECETTES
 
 L’accélération de l’activité, entraînant la hausse des recettes, n’a été prise en compte que partiellement dans la seconde loi de finances rectificative. La prévision de recettes fiscales nettes a été relevée de 1,7 Md€, traduisant notamment une réévaluation de la TVA (+ 0,9 Md€), de la TICPE (+ 0,5 Md€) et des autres recettes fiscales (+ 0,3 Md€).
 
-###### Tableau n° 13 : révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2017
-
 <!-- tableau id=p071-t283 pages=71 -->
-Tableau n° 13 : révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2017
+- **Titre** : Tableau n° 13 : révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2017
 
 |  | PIB en valeur | PIB en volume | Évolution spontanée | Élasticité |
 | --- | --- | --- | --- | --- |
@@ -1605,9 +1514,9 @@ Tableau n° 13 : révisions des hypothèses de croissance du PIB et d’évoluti
 | Programme de stabilité | 2,4 % | 1,5 % | 3,0 % | 1,3 |
 | Seconde LFR 2017 | 2,5 % | 1,7 % | 3,7 % | 1,5 |
 | Exécution | 2,8 % | 2,2 % | 5,0 % | 1,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : PLF 2017, programme de stabilité d’avril 2017, ministère de l’économie et des finances)
+- **Source** : Cour des comptes (données : PLF 2017, programme de stabilité d’avril 2017, ministère de l’économie et des finances)
+<!-- /tableau -->
 
 En définitive, l’écart entre l’exécution et la prévision de la seconde LFR résulte de recettes d’IS (+ 2,5 Md€), de TVA (+ 1,0 Md€) et d’IR (+ 0,5 Md€), meilleures qu’anticipées.
 
@@ -1623,7 +1532,6 @@ L’évolution spontanée a été finalement de 5,0 %, soit + 14,3 Md€ par rap
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Enfin, les mesures intervenues en 2017 ont réduit le rendement des recettes fiscales de 2,7 Md€, au lieu de 3,2 Md€ prévus. Le coût des mesures antérieures a été plus faible que la prévision (- 1,7 Md€ au lieu de - 2,3 Md€) en raison notamment d’un coût du CICE plus faible que prévu (- 1,1 Md€) et en dépit de recettes du service de traitement des déclarations rectificatives (STDR) moins élevées que prévu initialement (- 1,0 Md€ pour la part État). Les mesures de transfert et de périmètre ont été exécutées un peu plus favorablement que prévu (- 0,2 Md€ au lieu de - 0,6 Md€) en raison du prélèvement opéré sur le CAS Transition énergétique. Le coût des mesures nouvelles est plus élevé que prévu (- 0,8 Md€ au lieu de - 0,3 Md€), cet écart limité à la prévision initiale masquant des déviations importantes mais de sens contraire, en particulier la création d’une contribution additionnelle à l’IS (+ 4,9 Md€) pour compenser les remboursements et dégrèvements de taxe sur les dividendes (- 5,3 Md€).
 
@@ -1690,7 +1598,6 @@ ZĞĐĞƚƚĞƐĨŝƐĐĂůĞƐďƌƵƚĞƐ ZĞĐĞƚƚĞƐĨŝƐĐĂůĞƐŶĞ�
 Note : l’écart entre les recettes fiscales brutes et nettes correspond aux remboursements et dégrèvements, qui se sont élevés à 112,6 Md€ en 2017. Par ailleurs, les montants des recettes fiscales 2010 n’incluent pas 16,6 Md€ d’impôts locaux affectés transitoirement à l’État. Source : direction du budget
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -1698,10 +1605,8 @@ LES RECETTES
 
 Le produit de tous les grands impôts augmente par rapport à 2016 en particulier la TVA et l’IS, y compris hors effet de la contribution exceptionnelle prélevée en fin d’année. L’IR et les autres recettes fiscales sont également en légère progression.
 
-###### Tableau n° 14 : recettes fiscales nettes de l’État
-
 <!-- tableau id=p073-t266 pages=73 -->
-Tableau n° 14 : recettes fiscales nettes de l’État
+- **Titre** : Tableau n° 14 : recettes fiscales nettes de l’État
 
 | (Md€) | Exécution 2016 | Exécution 2017 | Écart |
 | --- | --- | --- | --- |
@@ -1712,9 +1617,9 @@ Tableau n° 14 : recettes fiscales nettes de l’État
 | Taxe sur la valeur ajoutée nette | 144,4 | 152,4 | \+ 8 |
 | Autres recettes fiscales | 22 | 23,4 | \+ 1,4 |
 | Recettes fiscales nettes | 284,1 | 295,6 | \+ 11,5 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 a) Une évolution spontanée forte de 5,0 % (+ 14,3 Md€)
 
@@ -1728,7 +1633,6 @@ La croissance spontanée des recettes fiscales résulte pour moitié de l’augm
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 20 : élasticité des recettes fiscales nettes (2001-2017)
 
@@ -1736,26 +1640,23 @@ Source : Rapport économique social et financier, Cour des comptes à partir des
 
 L’évolution spontanée de la TVA est particulièrement dynamique : elle atteindrait 4,9 % contre 1,9 % en 2016. La croissance des emplois taxables y contribue mais il subsiste une part inexpliquée dans l’évolution de la TVA qui peut résulter de changements de comportement des entreprises notamment de la propension à reporter les crédits de TVA.
 
-###### Tableau n° 15 : évolution spontanée de la TVA
-
 <!-- tableau id=p074-t483 pages=74 -->
-Tableau n° 15 : évolution spontanée de la TVA
+- **Titre** : Tableau n° 15 : évolution spontanée de la TVA
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Croissance spontanée des recettes de TVA au sens de la comptabilité nationale (champ État) | 1,6 % | 1,9 % | 4,9 % |
 | › dont croissance des emplois taxables y compris effets de structure | 0,6 % | 1,8 % | 3,2 % |
 | › dont « inexpliqué » par le modèle utilisé | 1,0 % | 0,0 % | 1,7 % |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 L’exercice 2017 se caractérise en effet par des niveaux de remboursements de crédits de TVA assez faibles. Ils représentent 24,8 % de la recette brute en 2017 au lieu de 26,1 % en moyenne entre 2008 et 2016.
 
 L’évolution spontanée de l’IS de 12,9 % s’explique par le dynamisme du bénéfice fiscal en 2016 dont la croissance aurait été de 7,2 % en 2016 au lieu de 4,2 % en 2015. L’évolution spontanée forte a été identifiée principalement en fin d’année, l’administration ayant constaté des versements importants d’acomptes au deuxième semestre. Ces derniers pourraient résulter
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -1769,17 +1670,15 @@ b) Un impact négatif des mesures fiscales
 
 Ensemble, les différentes mesures (de périmètre et transfert, anciennes et nouvelles) ont eu en 2017 un impact négatif sur les recettes fiscales de - 2,7 Md€.
 
-###### Tableau n° 16 : impact net des mesures sur les recettes fiscales (en m€)
-
 <!-- tableau id=p075-t390 pages=75 -->
-Tableau n° 16 : impact net des mesures sur les recettes fiscales (en m€)
+- **Titre** : Tableau n° 16 : impact net des mesures sur les recettes fiscales (en m€)
 
 | Mesures antérieures à la LFI | Mesures nouvelles LFI et LFR | Mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- |
 | - 1 731 | - 798 | - 201 | - 2 730 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les mesures de périmètre et de transfert ont un effet global limité de 0,2 Md€ mais traduisent d’importants mouvements de sens contraire. Des transferts de TICPE ont lieu (- 6,6 Md€) vers l’agence de financement des infrastructures de transport de France (AFITF) et le CAS Transition énergétique. La rebudgétisation de l’intégralité des recettes de taxe intérieure de consommation sur le gaz naturel (TICGN) et de taxe intérieure sur la consommation finale d’électricité (TICFE) augmente les recettes de l’État de 5,8 Md€. Les transferts concernant la TVA affectée aux organismes de sécurité sociale se soldent par un transfert positif de 0,7 Md€ pour l’État. + 0,5 Md€ de TICFE et de TICGN sont reversés au budget général du fait de l’extension en année pleine de la réforme de la CSPE.
 
@@ -1787,12 +1686,9 @@ Les mesures antérieures à la LFI ont conduit à abaisser les recettes de 1,7 M
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 17 : principales mesures antérieures
 
 <!-- tableau id=p076-t198 pages=76 -->
-Tableau n° 17 : principales mesures antérieures
+- **Titre** : Tableau n° 17 : principales mesures antérieures
 
 | Impôt |  | Mesures antérieures |  | Exécution › 2017 (Md€) |
 | --- | --- | --- | --- | --- |
@@ -1817,23 +1713,20 @@ Tableau n° 17 : principales mesures antérieures
 |  | Total des mesures antérieures sur les autres recettes fiscales |  |  | -0,3 |
 | Total des mesures antérieures sur la TVA |  |  |  | \+0,1 |
 |  | Total des mesures antérieures |  |  | -1,7 |
-<!-- /tableau -->
 
-Source : direction du budget - retraitement Cour des comptes
+- **Source** : direction du budget - retraitement Cour des comptes
+<!-- /tableau -->
 
 Les mesures nouvelles portant effet sur l’exercice 2017 ont un impact légèrement négatif de 0,8 Md€. La principale mesure nouvelle est la surtaxe d’IS décidée en fin d’année pour compenser les pertes de recettes résultant de l’invalidation de la taxe sur les dividendes.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
 77
 
-###### Tableau n° 18 : principales mesures nouvelles
-
 <!-- tableau id=p077-t196 pages=77 -->
-Tableau n° 18 : principales mesures nouvelles
+- **Titre** : Tableau n° 18 : principales mesures nouvelles
 
 | Impôt | Mesures nouvelles | Exécution › 2017 (Md€) |
 | --- | --- | --- |
@@ -1847,16 +1740,14 @@ Tableau n° 18 : principales mesures nouvelles
 | Autres recettes fiscales | Autre | \+0,4 |
 | Total des mesures nouvelles sur les autres recettes fiscales |  | -4,9 |
 | Total des mesures nouvelles |  | -0,8 |
-<!-- /tableau -->
 
-Source : direction du budget – retraitement Cour des comptes
+- **Source** : direction du budget – retraitement Cour des comptes
+<!-- /tableau -->
 
 Les encaissements (part État) du STDR en recettes fiscales ont diminué de 1,0 Md€ par rapport à 201639.
 
-###### Tableau n° 19 : encaissements du STDR depuis 2014
-
 <!-- tableau id=p077-t493 pages=77 -->
-Tableau n° 19 : encaissements du STDR depuis 2014
+- **Titre** : Tableau n° 19 : encaissements du STDR depuis 2014
 
 | Md€ | 2014 | 2015 | 2016 | 2017 | Total | en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1867,15 +1758,14 @@ Tableau n° 19 : encaissements du STDR depuis 2014
 | Amendes | 118 | 298 | 331 | 59 | 806 | 10 % |
 | Divers |  | 0,2 | 0,2 | 3 | 3,4 | 0 % |
 | Total | 1 914 | 2 654 | 2 476 | 1 315 | 8 359 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, direction du budget
+- **Source** : Cour des comptes, direction du budget
+<!-- /tableau -->
 
 [^39]: 39 Le STDR couvre un champ plus large que l’État, qui comprend également les prélèvements sociaux.
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Les recettes tirées du plafonnement de la fiscalité affectée
 
@@ -1890,7 +1780,6 @@ L’invalidation de la contribution sur les dividendes distribués a entraîné 
 [^40]: 40 En réalité, ce sont deux contributions exceptionnelles qui ont été mises en place, une contribution exceptionnelle sur l’impôt sur les sociétés, acquittée par les sociétés réalisant un chiffre d’affaires supérieur à 1 Md€ à 15 % du montant de l’impôt sur les sociétés, et une contribution additionnelle due par les seules sociétés réalisant un chiffre d’affaires égal ou supérieur à 3 Md€, égale à 15 % du montant de l’impôt sur les sociétés.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -1908,12 +1797,9 @@ En 2017, les recettes non fiscales se sont élevées à 13,8 Md€, en retrait d
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 20 : prévision et exécution des recettes non fiscales
 
 <!-- tableau id=p080-t193 pages=80 -->
-Tableau n° 20 : prévision et exécution des recettes non fiscales
+- **Titre** : Tableau n° 20 : prévision et exécution des recettes non fiscales
 
 | (Md€) | Exéc. 2016 | LFI 2017 | Exéc. 2017 | Ecart 2016-2017 | Ecart 2017 LFI – Exéc. |
 | --- | --- | --- | --- | --- | --- |
@@ -1924,9 +1810,9 @@ Tableau n° 20 : prévision et exécution des recettes non fiscales
 | Amendes, sanctions, pénalités et frais de poursuites | 2,3 | 2,5 | 1,9 | -0,4 | -0,6 |
 | Divers | 5,0 | 3,5 | 2,6 | -2,4 | -0,9 |
 | Total | 16,2 | 14,5 | 13,8 | -2,4 | -0,7 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les recettes non fiscales s’établissent à 13,8 Md€ contre 14,5 Md€ prévus en LFI et 14,8 Md€ prévus dans le programme de stabilité. L’audit des finances publiques avait identifié une surestimation d’environ 1 Md€, répartie entre les reversements au titre des garanties sur le commerce extérieur, les amendes prononcées par l’autorité de la concurrence et les recettes liées à la redevance d'usage des fréquences radioélectriques. La surévaluation sur ces lignes s’élève finalement à 1,6 Md€ mais est en partie atténuée par les versements de la CDC et de la Banque de France, plus élevés que prévu.
 
@@ -1988,7 +1874,6 @@ WĂƌƚĚĞƐZE&ĞŶйĚĞW/
 Source : synthèse Cour des comptes
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2014,12 +1899,9 @@ Les autres recettes non fiscales sont, dans l’ensemble, conformes aux prévisi
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 21 : dividendes et recettes assimilées 2016-2017
 
 <!-- tableau id=p082-t199 pages=82 -->
-Tableau n° 21 : dividendes et recettes assimilées 2016-2017
+- **Titre** : Tableau n° 21 : dividendes et recettes assimilées 2016-2017
 
 | (Md€) | Exécution 2016 | LFI 2017 | Première LFR | Seconde LFR | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -2029,9 +1911,9 @@ Tableau n° 21 : dividendes et recettes assimilées 2016-2017
 | Total dividendes et recettes assimilées | 4,0 | 4,6 | 5,1 | 5,1 | 5,4 |
 | Prélèvements sur les fonds d’épargne gérés par la Caisse des dépôts et consignations | 0,8 | 0,5 | 0,6 | 0,6 | 0,6 |
 | Total consolidé | 4,8 | 5,1 | 5,7 | 5,7 | 6,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 a) Une forte hausse des produits versés par la CDC
 
@@ -2044,7 +1926,6 @@ Cette hausse traduit tout d’abord une amélioration des résultats de la CDC e
 [^42]: 42 Dividendes, contribution de la Caisse des dépôts représentative de l’impôt sur les sociétés (CRIS) et prélèvement sur le fonds d’épargne. 43 En particulier, hausse des intérêts reçus sur les dépôts des établissements de crédits par application du taux négatif et augmentation des revenus sur les titres détenus dans le cadre de la politique monétaire.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2090,7 +1971,6 @@ Source : Direction du budget – retraitement Cour des comptes
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 En 2017, les dividendes en numéraire versés par les entreprises non financières s’élèvent à 1,5 Md€, contre 1,9 Md€ attendus en LFI et 1,8 Md€ constatés en 2016. Ces dividendes proviennent principalement de Engie (0,5 Md€) et, de manière plus marginale, d’Orange, Renault, ADP et La Poste. Les dividendes de ces cinq entreprises représentent 80 % des dividendes reçus par l’État en 2017.
 
@@ -2107,7 +1987,6 @@ En dépit de dépenses publiques massives effectuées en faveur du Programme d�
 Le prélèvement sur recettes au profit de l’Union européenne a été exceptionnellement faible en 2017, contrairement à la prévision. Celui réalisé au profit des collectivités locales a été plus faible qu’en 2016, conformément à la programmation prévue, mais a été compensé par d’autres transferts.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2149,7 +2028,6 @@ Le faible niveau du prélèvement européen résulte à titre principal d’un r
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Les nouvelles règles applicables à l’exécution de ces dépenses en ont encore ralenti la progression. En effet, jusqu’en 2014 si les crédits n’avaient pas été engagés au titre des dépenses de la cohésion au bout de 2 ans, l’autorisation de dépenses était annulée (règle dite du dégagement d’office N+2). Face à la lenteur de l’engagement de ces crédits, la règle a été modifiée dans le cadre financier pluriannuel actuel pour porter les dégagements d’office à 3 ans (N+3), ce qui a rendu moins urgent pour les bénéficiaires l’engagement des dépenses.
 
@@ -2166,25 +2044,22 @@ Les dépenses du cadre financier pluriannuel 2014-2020 étant orientées à la h
 Cette orientation est intégrée à la nouvelle LPFP pour les années 2018 à 2022, selon un échéancier prévisionnel du PSR UE révisé, qui prévoit une hausse très significative par rapport au niveau atteint en 2017.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
 87
 
-###### Tableau n° 22 : PSR UE dans la LPFP 2018-2022 et la LFI 2018
-
 <!-- tableau id=p087-t198 pages=87 -->
-Tableau n° 22 : PSR UE dans la LPFP 2018-2022 et la LFI 2018
+- **Titre** : Tableau n° 22 : PSR UE dans la LPFP 2018-2022 et la LFI 2018
 
 | (en CP, en Md€) | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
 | LPFP 2018-2022 | 19,9 | 23,3 | 24,1 |
 | LFI | 19,9 | - | - |
 | Écart | 0 % | - | - |
-<!-- /tableau -->
 
-Source : loi de programmation des finances publiques 2018-2022 et LFI 2018
+- **Source** : loi de programmation des finances publiques 2018-2022 et LFI 2018
+<!-- /tableau -->
 
 L’augmentation du PSR-UE entre 2018 et 2019 atteindrait 3,5 Md€. Après trois ans de sous-exécution du prélèvement européen, le budget de l’État devra probablement supporter, dans les trois ans à venir, une augmentation substantielle de sa contribution au budget de l’Union européenne principalement par effet de rattrapage de la politique de l’Union en matière de cohésion.
 
@@ -2196,7 +2071,6 @@ Les prévisions actualisées de décaissement des crédits de paiement du cadre 
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 24 : CP du cadre financier selon la Commission (2013 et révision 2016) en euros courants
 
@@ -2226,7 +2100,6 @@ Les transferts financiers de l’État, hors fiscalité transférée et hors app
 Le total des transferts financiers de l’État aux collectivités inclut la totalité des flux financiers de l’État vers les collectivités, y compris la
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2244,7 +2117,6 @@ Les autres transferts financiers de l’État aux collectivités poursuivant leu
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 25 : évolution des transferts aux collectivités territoriales
 
@@ -2254,20 +2126,17 @@ Source : Cour des comptes (données : direction du budget) - décomposition des 
 
 En application de la loi du 29 décembre 2014 de programmation des finances publiques pour 2014-2019, l’ensemble constitué des prélèvements sur recettes de l’État et des crédits de la mission Relations avec les collectivités territoriales du budget général devait diminuer successivement de 3,42 Md€ en 2015, 3,66 Md€ en 2016 et de 3,67 Md€ en 2017, soit au total de 10,75 Md€.
 
-###### Tableau n° 23 : évolution prévue des concours financiers de l’État (en M€)
-
 <!-- tableau id=p090-t657 pages=90 -->
-Tableau n° 23 : évolution prévue des concours financiers de l’État (en M€)
+- **Titre** : Tableau n° 23 : évolution prévue des concours financiers de l’État (en M€)
 
 | 2014 | 2015 | 2016 | 2017 | 2014/2017 |
 | --- | --- | --- | --- | --- |
 | 56,87 | 53,45 | 49,79 | 46,12 | - 10,75 |
+
+- **Source** : données de la loi de programmation des finances publiques
 <!-- /tableau -->
 
-Source : données de la loi de programmation des finances publiques
-
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2289,7 +2158,6 @@ La fiscalité transférée est quant à elle en hausse de 6 %, passant de 31,4 M
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 D’autres mesures favorables aux collectivités montent en charge depuis 2016. En 2017, les engagements de la mission Relations avec les collectivités territoriales ont ainsi progressé de 17 % (+ 646 M€) et les paiements de 20 % (+ 575 M€) par rapport à 2016 du fait, notamment, de la poursuite du dispositif de soutien à l’investissement local52.
 
@@ -2306,16 +2174,13 @@ Sur la base de ces informations, le poids des dépenses fiscales aurait augment�
 [^52]: 52 Majoration des crédits de la DETR et de la dotation politique de la ville (DPV) et dotation de soutien à l’investissement local, pérennisée par l’article 141 de la LFI 2017. 53 Définies selon le tome II de l’annexe Voies et moyens des projets de loi de finances, qui les présente et évalue leur coût, comme « les dispositions fiscales dérogatoires induisant un coût pour le budget de l’État ».
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
 93
 
-###### Tableau n° 24 : les 15 principales dépenses fiscales – PLF 2018 (M€)
-
 <!-- tableau id=p093-t198 pages=93 -->
-Tableau n° 24 : les 15 principales dépenses fiscales – PLF 2018 (M€)
+- **Titre** : Tableau n° 24 : les 15 principales dépenses fiscales – PLF 2018 (M€)
 
 | Impôt | Dispositif | Coût 2017 |
 | --- | --- | --- |
@@ -2334,9 +2199,9 @@ Tableau n° 24 : les 15 principales dépenses fiscales – PLF 2018 (M€)
 | IR | Exonération au titre des plans d'épargne salariale […] | 1 600 |
 | IR | Exonération ou réduction liées aux contrats d'assurance-vie […] | 1 475 |
 | TVA | Régime des départements (Guadeloupe, Martinique, la Réunion) | 1 450 |
-<!-- /tableau -->
 
-Source : PLF pour 2018
+- **Source** : PLF pour 2018
+<!-- /tableau -->
 
 Au cours de la période récente, le montant des dépenses fiscales a augmenté principalement sous l’effet du CICE. Son coût s’établirait selon les données d’exécution à 15,0 Md€ en 2017, contre 16,5 Md€ estimés par le PLF pour 2018. Les dernières prévisions de l’administration chiffrent son coût futur à 21,4 Md€ en 2018, 20,0 Md€ en 2019 et 10,6 Md€ en 2020.
 
@@ -2346,12 +2211,9 @@ Depuis 2015, le chiffrage du coût des dépenses fiscales figurant dans le fasci
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 25 : écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2015
 
 <!-- tableau id=p094-t210 pages=94 -->
-Tableau n° 25 : écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2015
+- **Titre** : Tableau n° 25 : écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2015
 
 | (en Md€) | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -2360,9 +2222,9 @@ Tableau n° 25 : écarts de chiffrage du coût des dépenses fiscales d’un PLF
 | Révision année n +2 | \+ 0,75 | \+ 1,86 | Nd |
 | Ecart total d’estimation | \+ 3,17 | \+ 4,25 | Nd |
 | Chiffrage final | 85,1 | 87,62 | Nd |
-<!-- /tableau -->
 
-Source : PLF pour 2015, 2016, 2017 et 2018
+- **Source** : PLF pour 2015, 2016, 2017 et 2018
+<!-- /tableau -->
 
 #### B - Des outils de maîtrise insuffisants, des objectifs de moins en moins ambitieux
 
@@ -2394,7 +2256,6 @@ Source : projets de loi de finances 2009 à 2018
 Les conférences fiscales conduites depuis 2013 ont pour objet de rationaliser les dépenses fiscales. Elles ont par ailleurs été intégrées dans le champ des revues de dépenses en 2014. Ces démarches n’ont pas eu d’effets en 2017. L’effort de maîtrise des dépenses fiscales se relâche dans le cadre de la programmation pluriannuelle des finances publiques.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2404,19 +2265,17 @@ LES RECETTES
 
 Sur les trois derniers exercices, le coût des dépenses fiscales a été systématiquement supérieur au plafond établi en LPFP 2014-2019.
 
-###### Tableau n° 26 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2014-2019
-
 <!-- tableau id=p095-t270 pages=95 -->
-Tableau n° 26 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2014-2019
+- **Titre** : Tableau n° 26 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2014-2019
 
 | (en Md€) | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Plafond LPFP 2014-2019 | 80,6 | 81,8 | 86,0 |
 | Coût des dépenses fiscales à méthode PLF 2013 calcul Voies et moyens | 83,3 | 83,9 | 89,2 |
 | Dépassement (Voies et moyens) | 2,7 | 2,1 | 3,2 |
-<!-- /tableau -->
 
-Source : DLF, retraitement Cour des comptes
+- **Source** : DLF, retraitement Cour des comptes
+<!-- /tableau -->
 
 Le plafond des crédits d’impôt voté en LPFP n’est pas non plus respecté en 2017. En dépit de ces dépassements consécutifs, aucune mesure correctrice n’a été adoptée. Au regard de ces éléments, la Cour renouvelle sa recommandation d’adopter des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôt, à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme.
 
@@ -2430,7 +2289,6 @@ Les trois dernières lois de programmation des finances publiques ont fixé des 
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La LPFP 2018-2022 consacrée aux dépenses fiscales est encore moins ambitieuse. Toute référence explicite à l’évaluation des dispositifs a disparu de la loi, le principe d’une évaluation n’étant plus mentionné qu’en annexe. Par ailleurs, elle fixe un nouveau plafond annuel aux dépenses fiscales mais qui traduit en réalité un relâchement de l’effort puisqu’il s’établit à un niveau si élevé qu’il n’est pas contraignant, au moins s’agissant des exercices 2018 et 2019 (cf. chapitre I).
 
@@ -2447,7 +2305,6 @@ Des modifications substantielles de certaines dépenses fiscales, adoptées dans
 [^54]: 54 Le Gouvernement était alors tenu de présenter au Parlement, au plus tard six mois avant l’expiration du délai pour lequel la mesure a été adoptée, une évaluation de celle-ci et, le cas échéant, de justifier son maintien pour une durée supplémentaire de trois années. 55 Quatre dépenses sont non chiffrées ou estimées à moins de 1M€.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2469,7 +2326,6 @@ L’objectif des dépenses fiscales relevant du programme 103 – Accompagnement
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 De même, l’annexe au PLF pour 2018 « Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements » dresse un examen succinct des dix principales dépenses fiscales (au montant cumulé de plus de 10 Md€) portées par le programme 135 – Urbanisme, territoires et amélioration de l'habitat mais n’analyse jamais leur efficacité.
 
@@ -2486,7 +2342,6 @@ Néanmoins, le coût moyen de ces dispositifs peut s’avérer important. C’es
 [^59]: 59 L’absence d’information relative aux bénéficiaires ne concerne pas seulement les dépenses les plus faibles. Ainsi, 47,6 % des mesures dont l’estimation de coût est comprise entre 10 M€ et 50 M€ n’en comporte pas. 60 Le nombre de bénéficiaires estimés dans le PLF de l’année n porte sur l’année n - 2.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2508,7 +2363,6 @@ Les dépenses fiscales liées aux remboursements ou taux réduits de TICPE pour 
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La Cour a également souligné l’empilement de dispositifs fiscaux, mal suivis et à l’efficience incertaine63 en matière de développement durable. Suite aux travaux de la Cour, le Commissariat général au développement durable (CGDD) a publié, en janvier 2017, un rapport indiquant que certains dispositifs « nuisent indirectement à l’environnement » et que « les dépenses fiscales défavorables sont presque trois fois plus coûteuses pour le budget de l’État que celles favorables : 7,1 Md€ contre 2,3 Md€ ».
 
@@ -2545,7 +2399,6 @@ Ces écarts concernant les prévisions de recettes sont la conséquence d’éca
 [^63]: 63 Cf. communication à la commission des finances du Sénat de septembre 2016.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2573,7 +2426,6 @@ Source : www.bmf.de et site de l’OBR et OECD Journal on budgeting, 2016
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 L’absence de regard extérieur au stade de l’élaboration des prévisions de recettes fiscales en France rend d’autant plus nécessaire une plus grande transparence de l’information fournie au Parlement a posteriori, afin de permettre l’auditabilité complète des prévisions retenues en loi de finances.
 
@@ -2596,7 +2448,6 @@ Ces progrès sont toutefois insuffisants pour assurer un degré de transparence 
 Enfin, plus généralement, les modèles de prévisions de recettes utilisés devraient être rendus publics.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES RECETTES
 
@@ -2618,7 +2469,6 @@ En dépit de progrès récents mais limités en termes de transparence, le proce
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La Cour formule les recommandations suivantes :
 
@@ -2641,7 +2491,6 @@ La Cour formule les recommandations suivantes :
 \6. réaliser, sur la période de la LPFP, une évaluation exhaustive des dépenses fiscales (recommandation reformulée).
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Chapitre III
 
@@ -2649,10 +2498,8 @@ La Cour formule les recommandations suivantes :
 
 Les dépenses nettes du budget général (322,6 Md€) ont été exécutées en hausse significative par rapport à la LFI (+ 4,1 Md€ soit + 1,3 %). Par rapport à 2016, les dépenses du budget général augmentent de 11,9 Md€, dont 1,9 Md€ au titre des mesures de périmètre, 5,9 Md€ de hausse des dépenses en LFI auxquelles s’ajoute le dépassement de 4,1 Md€ constaté en exécution.
 
-###### Tableau n° 27 : dépenses nettes du budget général
-
 <!-- tableau id=p105-t468 pages=105 -->
-Tableau n° 27 : dépenses nettes du budget général
+- **Titre** : Tableau n° 27 : dépenses nettes du budget général
 
 | En Md€ | Exec. 2016 | 2016 format 2017 | LFI 2017 | Exec. 2017 |
 | --- | --- | --- | --- | --- |
@@ -2668,13 +2515,12 @@ Tableau n° 27 : dépenses nettes du budget général
 | Dépenses nettes | 314,3 | 316,2 | 322,5 | 326,8 |
 | Fonds de concours et att. de produits | -3,6 | -3,6 | -3,9 | -4,1 |
 | Dépenses nettes hors fonds de concours et att. de produits | 310,7 | 312,6 | 318,5 | 322,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : direction du budget) NB : les fonds de concours ont été répartis entre le fonctionnement l’État et les subventions pour charges de service public au prorata de l’exécution de la LFI 2017.
+- **Source** : Cour des comptes (données : direction du budget) NB : les fonds de concours ont été répartis entre le fonctionnement l’État et les subventions pour charges de service public au prorata de l’exécution de la LFI 2017.
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Les dépenses de fonctionnement, hors dépenses de personnel et après retraitement des deux opérations exceptionnelles (AFD en 2016 et Areva en 2017), progressent de 4,7 %, les dépenses d’intervention de plus de 5 %, les dépenses de personnel de 3,9 %64 et les dépenses pour charges de service public de 3,2 %. Les dépenses d’investissement sont stables alors que la LFI 2017 anticipait une progression de 10 %.
 
@@ -2689,7 +2535,6 @@ Les risques de dépassement identifiés par la Cour dans son audit des finances 
 [^64]: 64 L’exécution des dépenses de personnel en 2016 de 123,2 Md€ est retraitée de mesures de périmètre et de dépenses atypiques, soit une exécution retraitée de 122,8 Md€.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -2711,7 +2556,6 @@ Par ailleurs le Gouvernement avait annoncé une réduction supplémentaire de la
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Un risque d’insoutenabilité des crédits était perceptible dès le début de l’année sur de nombreux programmes. Pourtant, pour un nombre significatif d’entre eux, ce constat n’a pas entraîné d’avis négatif du contrôleur budgétaire et comptable ministériel (CBCM) lors de l’examen des documents de programmation des programmes. Le système d’avis ne fournit donc pas une garantie suffisante de l’appréciation de la soutenabilité des crédits.
 
@@ -2724,7 +2568,6 @@ Dans un second temps, avant le 15 février, le CBCM rend un avis, par programme,
 [^67]: 67 Article 93 du décret de 2012 sur la gestion budgétaire et comptable publique (GBCP). 68 Il s’agit des programmes 178 – Préparation des forces ; 157 – Handicap et dépendance ; 303 – Immigration et asile ; 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables ; 102 – Accès retour à l’emploi ; 212 – Soutien de la politique de la défense. Des failles importantes de budgétisation, identifiées et répétées, n’ont pas mené au rejet de la programmation prévisionnelle. Le programme 304 – Inclusion sociale et protection des personnes, a également fait l’objet en 2017 d’un avis favorable avec réserve alors qu’il a fait l’objet ultérieurement d’ouvertures nettes très importantes (840 M€).
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -2748,7 +2591,6 @@ La Cour constate que ces écarts se sont bien matérialisés à hauteur de 6,4 M
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 28 : suivi des écarts identifiés par l’audit de juin 2017
 
@@ -2761,16 +2603,13 @@ b) Des besoins de financement concentrés sur certaines missions
 Les deux tiers des écarts confirmés portent sur quatre missions, à hauteur de plus d’un milliard d’euros pour chacune.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
 111
 
-###### Tableau n° 28 : écarts constatés sur les dépenses des ministères par rapport à l’audit de juin 2017 (en Md€) - détails en annexe
-
 <!-- tableau id=p111-t210 pages=111 -->
-Tableau n° 28 : écarts constatés sur les dépenses des ministères par rapport à l’audit de juin 2017 (en Md€) - détails en annexe
+- **Titre** : Tableau n° 28 : écarts constatés sur les dépenses des ministères par rapport à l’audit de juin 2017 (en Md€) - détails en annexe
 
 | D/^^/KE^;WϮϬϭϳͿ | ƵĚŝƚĚĞƐĨŝŶĂŶĐĞƐƉƵďůŝƋƵĞƐ | ƵĚŝƚĚĞƐĨŝŶĂŶĐĞƐƉƵďůŝƋƵĞƐ | ƵĚŝƚĚĞƐĨŝŶĂŶĐĞƐƉƵďůŝƋƵĞƐ | ĐĂƌƚƐĐŽŶĨŝƌŵĠƐĞŶĞǆĠĐƵƚŝŽŶ | ĐĂƌƚƐĐŽŶĨŝƌŵĠƐĞŶĞǆĠĐƵƚŝŽŶ |
 | --- | --- | --- | --- | --- | --- |
@@ -2792,9 +2631,9 @@ Tableau n° 28 : écarts constatés sur les dépenses des ministères par rappor
 | ›››››› ^ĂŶƚĠ | Ϭ͕ ϬϬ | Ϭ͕ ϭϬ | Ϭ͕ Ϭϱ | Ϭ͕ Ϭϰ | Ϭ͕ Ϭϵ |
 | ››››› ^ĠĐƵƌŝƚĠƐ | Ϭ͕ ϬϬ | Ϭ͕ ϭϬ | Ϭ͕ Ϭϱ | Ϭ͕ Ϭϯ | Ϭ͕ Ϭϯ |
 | ››››› dKd> | ϰ͕ ϱϱ | ϲ͕ ϲϬ | ϰ͕ ϮϬ | ϲ͕ ϰϭ | ϰ͕ ϯϱ |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les écarts les plus élevés sont constatés, comme anticipé, sur la mission Agriculture, alimentation, forêt et affaires rurales, à hauteur de 1,3 Md€, dont 721 M€ au titre des contentieux relatifs aux refus d’apurement communautaire70, de diverses sous-budgétisations et risques relatifs notamment au coût des exonérations de cotisations sociales et des conséquences de l’épidémie d’influenza aviaire. Le règlement des indemnités compensatoires de handicaps naturels (ICHN) a couvert un report de charges de 256 M€ provenant de la gestion 2016.
 
@@ -2802,7 +2641,6 @@ Les écarts les plus élevés sont constatés, comme anticipé, sur la mission A
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Les refus d’apurement communautaire
 
@@ -2817,7 +2655,6 @@ Les sous-budgétisations de la mission Solidarité, insertion, égalité des cha
 Les importantes sous-budgétisations de la mission Travail et emploi ont été contenues à un total de 1 Md€ grâce à une réorientation de certains dispositifs de la politique de l’emploi, notamment des contrats aidés (dépassement contenu à 300 M€ contre 600 M€ dans l’hypothèse haute de
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -2843,7 +2680,6 @@ Ces dégels ont aussi permis de couvrir certains dépassements à l’intérieur
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Ces redéploiements en cours d’année, au sein des programmes, ne sont pas visibles dans la comptabilité compte tenu de la fongibilité des crédits.
 
@@ -2860,7 +2696,6 @@ Les annulations totales réalisées en cours de gestion, pour l’essentiel sur 
 Elles sont significativement supérieures au niveau que la Cour avait estimé envisageable pour compenser le surcroît de dépenses prévues au moment de l’audit. Elle avait alors considéré, au regard des pratiques des exercices précédents, que le Gouvernement était en mesure de procéder à des annulations de 2 à 3 Md€ sans mettre en œuvre de contournement de la charte de budgétisation et sans accroître le report de charges sur l’exercice suivant.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -2880,7 +2715,6 @@ Près de la moitié des annulations des décrets du 20 juillet 2017 sont répart
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Le financement des OPEX / MISSINT du ministère des armées
 
@@ -2932,7 +2766,6 @@ Au total, le besoin de financement OPEX/MISSINT a été couvert à hauteur de 10
 En toute fin d’année 2017, un dégel de 700 M€ a permis la consommation de crédits de paiement reportés pour l’essentiel depuis 2015 (676 M€) ce qui réduit le montant restant finalement à la charge de la mission Défense en 2017 à 226 M€.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -2952,7 +2785,6 @@ Ouvrant 3 Md€ en crédits de paiement, le décret d’avance du 20 juillet 201
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 34 : ouvertures et annulations sur le budget général
 
@@ -2969,7 +2801,6 @@ La Cour a relevé que seule une partie des crédits ouverts dès le décret d’
 [^75]: 75 Cour des comptes, Rapport sur les crédits du budget de l’État ouverts par décret d’avance, décembre 2017, disponible sur www.ccomptes.fr.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -2989,7 +2820,6 @@ On constate en effet que la dépense totale exécutée sur le budget général a
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 #### C - Un budget exécuté significativement différent du budget voté
 
@@ -3004,7 +2834,6 @@ Budget général hors remboursements et dégrèvements, fonds de concours et att
 Les crédits disponibles sur le budget général se sont élevés à 324,3 Md€. Ils résultent des crédits ouverts en LFI de 318,5 Md€, auxquels sont venu s’ajouter 2,7 Md€ de crédits de reports et 3,1 Md€ d’ouvertures nettes de crédits. Les seuls crédits des ministères (hors dette et pensions) ont été exécutés en hausse de 2,9 Md€ par rapport à la LFI. Le montant des crédits non consommés en fin de gestion est de 1,6 Md€.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3026,12 +2855,9 @@ Pour d’autres missions, les dépenses ont été exécutées à un niveau très
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 29 : missions du budget général dont l’exécution s’écarte le plus de la LFI (en M€, hors T2)
 
 <!-- tableau id=p122-t206 pages=122 -->
-Tableau n° 29 : missions du budget général dont l’exécution s’écarte le plus de la LFI (en M€, hors T2)
+- **Titre** : Tableau n° 29 : missions du budget général dont l’exécution s’écarte le plus de la LFI (en M€, hors T2)
 
 | Missions - exécution supérieure à la LFI | LFI 2017 | Exécution 2017 | Écart (M€) | Écart (% LFI) |
 | --- | --- | --- | --- | --- |
@@ -3046,18 +2872,15 @@ Tableau n° 29 : missions du budget général dont l’exécution s’écarte le
 | Sécurités | 2 875 | 2 739 | -136 | -4,7% |
 | Justice | 3 224 | 3 093 | -131 | -4,1% |
 | Recherche et enseignement supérieur | 26 126 | 26 014 | -112 | -0,4% |
+
+- **Lecture** : missions du budget général dont l'écart de l'exécution hors crédits de personnel à la LFI est le plus élevé, respectivement en positif et en négatif (hors fonds de concours et attributions de produit).
+- **Source** : données Chorus
 <!-- /tableau -->
-
-Note de lecture : missions du budget général dont l'écart de l'exécution hors crédits de personnel à la LFI est le plus élevé, respectivement en positif et en négatif (hors fonds de concours et attributions de produit).
-
-Source : données Chorus
 
 Au-delà, des missions de plus petite taille ont été fortement touchées en pourcentage de leurs crédits votés, par exemple Politique des territoires (- 12,6 %), Administration générale et territoriale de l’État (- 6,2 %), Aide publique au développement (- 4,5 %), Culture (- 3,8 %), Outre-mer (- 3,4 %).
 
-###### Tableau n° 30 : Autres missions du budget général dont l’exécution s’écarte de la LFI (en M€ - hors T2)
-
 <!-- tableau id=p122-t511 pages=122 -->
-Tableau n° 30 : Autres missions du budget général dont l’exécution s’écarte de la LFI (en M€ - hors T2)
+- **Titre** : Tableau n° 30 : Autres missions du budget général dont l’exécution s’écarte de la LFI (en M€ - hors T2)
 
 | Autres missions - exécution inférieure à la LFI (en %) | LFI 2017 | Exécution 2017 | Écart (M€) | Écart (% LFI) |
 | --- | --- | --- | --- | --- |
@@ -3068,14 +2891,12 @@ Tableau n° 30 : Autres missions du budget général dont l’exécution s’éc
 | Culture | 2 215 | 2 131 | -84 | -3,8% |
 | Médias, livre et industries culturelles | 569 | 548 | -21 | -3,7% |
 | Outre-mer | 1 918 | 1 852 | -66 | -3,4% |
+
+- **Lecture** : autres missions du budget général dont l'écart de l'exécution hors crédits de personnel à la LFI est négatif et supérieur à 3% (hors fonds de concours et attributions de produit).
+- **Source** : données Chorus
 <!-- /tableau -->
 
-Note de lecture : autres missions du budget général dont l'écart de l'exécution hors crédits de personnel à la LFI est négatif et supérieur à 3% (hors fonds de concours et attributions de produit).
-
-Source : données Chorus
-
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3099,7 +2920,6 @@ Les normes de dépenses constituent des agrégats plus larges que les seules dé
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La norme de gestion (dite en « valeur »), qui comprend les dépenses du budget général de l’État, les prélèvements sur recettes, et les taxes affectées plafonnées, avait été fixée à 301,3 Md€, en hausse de 1,4 % par rapport à l’exécution 2016. Elle a été légèrement dépassée (de 354 M€), la hausse des dépenses du budget général (hors dette et pensions) (+ 2,9 Md€ par rapport à la LFI) et celle du plafond des taxes affectées (+ 0,4 Md€), ayant été presque compensées par les économies de constatation réalisées sur les prélèvements sur recettes destinés à l’Union européenne et aux collectivités territoriales (- 2,9 Md€). Par rapport à l’exécution de 2016, les dépenses sous norme de gestion ont progressé de 4,6 Md€ (+ 1,5 %), en dépit d’une baisse de 5,1 Md€ des prélèvements sur recettes. Hors prélèvements sur recettes, sur le périmètre des dépenses du budget général et des taxes affectées, la hausse constatée est de 9,9 Md€ (+ 4,2 %).
 
@@ -3107,10 +2927,8 @@ La norme de dépenses globale (dite en « volume ») qui ajoute à la norme en v
 
 Les deux normes de dépenses ne tiennent pas compte du coût de la recapitalisation d’Areva (soit 1,5 Md€ sur le budget général).
 
-###### Tableau n° 31 : évolution des dépenses sous normes
-
 <!-- tableau id=p124-t486 pages=124 -->
-Tableau n° 31 : évolution des dépenses sous normes
+- **Titre** : Tableau n° 31 : évolution des dépenses sous normes
 
 | En Md€ | LFI 2016 (format 2017) | Exéc. 2016 (format 2017) | LFI 2017 | Exéc. 2017 | Exéc. 2017 - LFI 2017 | évol. Exec 2016 à |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3122,12 +2940,11 @@ Tableau n° 31 : évolution des dépenses sous normes
 | Charge de la dette | 44,5 | 41,4 | 41,5 | 41,7 | 0,1 | 0,3 |
 | Contributions CAS pensions (État et opérateurs) | 46,2 | 46,0 | 48,0 | 47,6 | -0,4 | 1,6 |
 | Norme yc dette et pensions | 388,0 | 384,5 | 390,8 | 390,9 | 0,1 | 6,4 |
+
+- **Source** : Cour des comptes (données direction du budget)
 <!-- /tableau -->
 
-Source : Cour des comptes (données direction du budget)
-
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3153,7 +2970,6 @@ Le dynamisme de ces dépenses se décompose en trois étapes. Tout d’abord, la
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 En tenant compte du coût pour le budget général de la recapitalisation d’Areva, la dépense des ministères hors dette et pensions connait une hausse globale de 10,6 Md€ soit + 4,8 %.
 
@@ -3170,7 +2986,6 @@ La Cour identifie chaque année les contournements de la charte de budgétisatio
 [^83]: 83 L’évolution du budget de l’État comme des normes de dépenses s’apprécient à périmètre constant. Les dépenses à prendre en compte et les modalités de calcul du périmètre constant sont déterminées par une charte de budgétisation figurant dans le rapport annexé à la LPFP 2014-2019.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3178,10 +2993,8 @@ LES DÉPENSES
 
 nouvelles sans afficher de hausse de crédits ou sans les financer par des économies équivalentes. Ces accommodements avec la charte de budgétisation (dont le détail est présenté ci-dessous et en annexe), peuvent prendre différentes formes : mauvaise comptabilisation de mesures de périmètre ; affectations de recettes à des tiers à la place de dotations budgétaires ; irrégularités prenant notamment la forme de contractions de recettes et de dépenses.
 
-###### Tableau n° 32 : principaux contournements de la charte de budgétisation en 2017
-
 <!-- tableau id=p127-t313 pages=127 -->
-Tableau n° 32 : principaux contournements de la charte de budgétisation en 2017
+- **Titre** : Tableau n° 32 : principaux contournements de la charte de budgétisation en 2017
 
 | Mesure de contournement | Montant (en M€) |  | Montant (en M€) |
 | --- | --- | --- | --- |
@@ -3192,15 +3005,14 @@ Tableau n° 32 : principaux contournements de la charte de budgétisation en 201
 | Affectation de 150M€ de taxe sur les véhicules de société à la sécurité sociale, en contrepartie d'une nouvelle exonération pour les travailleurs indépendants à revenus modestes |  | 150 |  |
 | Autorisation donnée au STIF d'augmenter la TICPE pour financer ses investissements (affectation d'une recette fiscale au lieu d'une dotation) |  | 100 |  |
 | Fonds de soutien exceptionnel pour les départements à la situation financière dégradée, géré pour le compte de l'État par la CNSA, financé par un prélèvement de 100 M€ sur les ressources de la CNSA et non par le budget général |  | 100 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Certains contournements prennent la forme d’affectations de recettes à des tiers se substituant à des dépenses de l’État. Les bénéficiaires peuvent être des établissements publics, tel qu’Île-de-France Mobilité (ex-STIF), qui a été autorisé à augmenter le taux de la TICPE pour financer ses investissements à hauteur de 100 M€. Il peut également s’agir de la sécurité sociale, à laquelle a été affectée la taxe sur les véhicules de société (150 M€) en contrepartie d’une nouvelle exonération pour les travailleurs indépendants à revenus modestes. L’affectation de recette peut également s’opérer au bénéfice d’un compte d’affectation spéciale, comme celle qui a été mise en place à l’occasion de la réintégration des dépenses et des recettes relatives à la politique de transition énergétique au sein du budget général et d’un compte d’affectation spéciale, pour 1,3 Md€.
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Les dépenses de transition énergétique
 
@@ -3219,7 +3031,6 @@ Les contournements de la charte de budgétisation ont été légèrement moins n
 Ces contournements étaient, pour la très grande majorité (16 sur 20 représentant 2,8 Md€), présents dès la construction de la loi de
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3227,10 +3038,8 @@ LES DÉPENSES
 
 finances ou résultaient de décisions prises les années antérieures. Quatre résultent de décisions (législatives ou non) intervenues en cours de gestion pour près de 0,2 Md€.
 
-###### Tableau n° 33 : contournements de la norme de dépenses 2017
-
 <!-- tableau id=p129-t253 pages=129 -->
-Tableau n° 33 : contournements de la norme de dépenses 2017
+- **Titre** : Tableau n° 33 : contournements de la norme de dépenses 2017
 
 | Contournement | Montants en M€ | Nombre |
 | --- | --- | --- |
@@ -3238,9 +3047,9 @@ Tableau n° 33 : contournements de la norme de dépenses 2017
 | Mesures de périmètre | 643 | 5 |
 | Irrégularités | 383 | 3 |
 | Total | 3 008 | 20 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La réintégration de ces contournements dans l’appréciation de l’évolution des dépenses comprises dans la norme conduit à constater un dépassement de la norme de gestion ressortant à + 3,4 Md€ (et non + 0,4 Md€), et de la norme globale de 3,1 Md€ (et non 0,1 Md€).
 
@@ -3258,7 +3067,6 @@ Après plus de sept années de diminution, les effectifs de l’État augmentent
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 37 : schémas d’emplois observés de 2012 à 2017
 
@@ -3306,7 +3114,6 @@ La hausse des moyens votés au bénéfice de la mission Enseignement scolaire s�
 Ces créations de postes atteignent en effet 54 000 postes pour la mission Enseignement scolaire pour les exercices 2012 à 2017.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3314,10 +3121,8 @@ LES DÉPENSES
 
 Sur les 54 000 postes créés entre 2012 et 2017, 46 291 ont été effectivement pourvus. La sous-exécution du schéma d’emplois résulte d’une part d’une sous-estimation du nombre de sorties dans l’enseignement primaire, et d’autre part d’un niveau de recrutements inférieur aux prévisions dans l’enseignement secondaire.
 
-###### Tableau n° 34 : bilan des créations d’emplois sur la mission Enseignement scolaire depuis 2012
-
 <!-- tableau id=p131-t294 pages=131 -->
-Tableau n° 34 : bilan des créations d’emplois sur la mission Enseignement scolaire depuis 2012
+- **Titre** : Tableau n° 34 : bilan des créations d’emplois sur la mission Enseignement scolaire depuis 2012
 
 |  | Exercice | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3326,9 +3131,9 @@ Tableau n° 34 : bilan des créations d’emplois sur la mission Enseignement sc
 | Créations d'emplois entre la LFR-2 2012 et la LFI 2017 |  |  |  |  |  |  | 54 000 |
 | Reste à créer |  |  |  |  |  |  | 0 |
 | Réalisation du schéma d'emplois entre 2012 et 2017 |  |  |  |  |  |  | 46 291 |
-<!-- /tableau -->
 
-Source : RAP 2012 à 2016 et MEN pour 2017- données en ETP depuis la LFR 2 2012 Pour 2016, ce tableau intègre 2150 AED HT2 et donc hors plafond.
+- **Source** : RAP 2012 à 2016 et MEN pour 2017- données en ETP depuis la LFR 2 2012 Pour 2016, ce tableau intègre 2150 AED HT2 et donc hors plafond.
+<!-- /tableau -->
 
 La hausse des schémas d’emplois s’est poursuivie pour les ministères de la justice et de l’intérieur. Les ouvertures de postes prévues suite aux attentats de 2015 (dernière tranche de recrutement des plans de lutte antiterrorisme PLAT 1 et 2) ont été réalisées. Les schémas d’emploi ont été globalement respectés en 2017, en dépit de l’insuffisance des capacités de formation dans la police et la gendarmerie et des difficultés de recrutement et de fidélisation des personnels pénitentiaires.
 
@@ -3374,7 +3179,6 @@ Source : direction du budget - retraitement Cour des comptes
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ##### 2 - Une croissance de la masse salariale en 2017 supérieure à l’augmentation cumulée des six dernières années
 
@@ -3437,7 +3241,6 @@ Source : direction du budget - retraitement Cour des comptes
 [^84]: 84 Comme pour les précédents rapports sur le budget de l’État, le périmètre retenu pour l’analyse de la masse salariale est celui des ministères et exclut les budgets annexes. 85 L’écart entre les périmètres courant et constant s’explique par des mesures de transfert et de périmètre. Il s’est essentiellement creusé entre 2008 et 2011, du fait des transferts de personnels en lien avec la mise en œuvre de la loi sur l’autonomie des universités (2009 à 2011) et des mesures de décentralisation, qui correspondent pour l’essentiel à la décentralisation des personnels techniciens, ouvriers et de service (TOS) vers les collectivités territoriales (2008 et 2009).
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3497,7 +3300,6 @@ Les mesures catégorielles dans leur ensemble contribuent à l’augmentation de
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La montée en charge du protocole sur les parcours professionnels, les carrières et les rémunérations – PPCR - de novembre 201586 a conduit à accroître la masse salariale de l’État de 702 M€ en 2017, après une hausse de 17 M€ en 2016. Le report des mesures PPCR, introduit par voie d’amendement gouvernemental à l’article 114 de la LFI 2018, n’a quant à lui aucun impact en 2017, la mesure n’étant pas rétroactive87.
 
@@ -3518,7 +3320,6 @@ Le CAS Pensions retrace l’ensemble des recettes et des dépenses des régimes 
 [^86]: 86 Le protocole PPCR prévoit une refonte progressive des grilles indiciaires et l’incorporation dans le traitement principal (et donc la soumission aux cotisations sociales) de certaines primes. 87 Pour l’année 2018, l’économie résultant de la mesure de report de douze mois est estimée à 330 M€ sur le champ État, hors contributions au CAS Pensions.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3540,7 +3341,6 @@ Par ailleurs, alors que le nombre de départs à la retraite sur l’ensemble de
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 41 : contribution des ministères à l’évolution globale de la masse salariale de l’État entre 2015 et 2017
 
@@ -3597,7 +3397,6 @@ Le ministère de la justice a notamment bénéficié de son caractère prioritai
 [^88]: 88 Le document de gestion prévisionnelle des emplois et des compétences indique que les emplois de catégorie C sont précisément amenés à se raréfier du fait de l’essor du numérique et d’un besoin accru en expertise.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3623,7 +3422,6 @@ Le surcroît de dépenses de fonctionnement sur la mission Défense traduit le p
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Le dépassement constaté sur la mission Agriculture, alimentation, forêt et affaires rurales correspond pour l’essentiel au financement des refus d’apurement communautaire pour 721 M€ (cf. supra).
 
@@ -3642,7 +3440,6 @@ Le dépassement de 3 Md€ est réparti entre les missions suivantes : Solidarit
 [^91]: 91 Les mesures de périmètre, dont certaines jouent dans des sens contraires, ont majoré de 1,8 Md€ les dépenses d’intervention en LFI 2017. On peut toutefois considérer que le relèvement des crédits de la mission Agriculture, alimentation, forêt et affaires rurales de 480 M€ pour compenser la baisse des cotisations maladie des exploitants agricoles décidée en 2016 ne constitue pas réellement une mesure de périmètre mais une hausse de la dépense (cf. supra).
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3666,7 +3463,6 @@ La baisse constatée de 1,1 Md€ porte d’abord sur la mission Défense (-249 
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Écologie, développement et mobilité durables (-218 M€ soit 20 %) ; Sécurité (- 139 M€ soit 13 %) et Justice (-113 M€ soit 11 %).
 
@@ -3685,7 +3481,6 @@ Chaque année, on relève au sein du budget de l’État un nombre significatif 
 Un certain nombre de ces entorses sont ici présentées, à titre d’exemples : les programmes d’investissements d’avenir, l’usage des holdings et la comptabilisation des partenariats publics privés. L’analyse se concentre ensuite sur le recours croissant, pour des montants significatifs, aux fonds sans personnalité juridique, structures polymorphes qui permettent de contourner les principes d’universalité, d’annualité et de spécialité des crédits.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3717,7 +3512,6 @@ Présenté lors de sa création en 2010 comme une démarche exceptionnelle, le p
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 a) Un financement complexe qui déroge au droit budgétaire
 
@@ -3732,7 +3526,6 @@ Le versement des crédits fait intervenir de nombreux intervenants, qui varient 
 Cette complexité est d’autant plus forte que les PIA 1 et 2, en contradiction avec le principe d’annualité, ont été portés par des programmes budgétaires éphémères. Simples supports du versement des crédits vers les opérateurs, ces programmes ont été supprimés l’année de leur création, sans lien avec le rythme réel de décaissement des fonds vers les bénéficiaires finaux.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3756,7 +3549,6 @@ Le déploiement de trois programmes en sept ans s’écarte de la dimension exce
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Ni les caractéristiques des projets financés ni leurs modalités de sélection ne justifient les dérogations au droit budgétaire. Avec la mise en place en 2018 du Grand plan d’investissement (GPI), doté de 57 Md€ sur cinq ans97, les PIA constituent désormais une part minoritaire du financement de l’investissement public stratégique. Ils conservent pourtant des modalités de gestion dérogatoires du droit commun.
 
@@ -3773,7 +3565,6 @@ Pour pouvoir être inscrits au budget de l’État, les retours encaissés doive
 [^96]: 96 Le RBDE 2016 estimait ces actions de substitution ou hors doctrine d’emploi des PIA à 23 % des enveloppes des PIA 1 et 2 et, à fin 2016, à 36 % des décaissements effectués. 97 Les dotations du GPI incluent les crédits de la mission Investissements d’avenir. 98 Rémunération des actifs, sans prise en compte du remboursement du capital des prêts et des avances. 99 Budget général en tant que recettes non fiscales, compte d’affectation spéciale Participations financières de l’État ou compte de concours financier. 100 SGPI, direction du budget, DGFiP, direction générale du Trésor, APE, ministères concernés par les actions du PIA et leur CBCM.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3795,7 +3586,6 @@ En sens inverse, la réduction de capital de SOGEPA en 2017 à hauteur de 1,9 Md
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ##### 3 - Une comptabilisation incomplète des engagements au titre des partenariats public-privé
 
@@ -3808,7 +3598,6 @@ Cette carence peut notamment être relevée pour le montant de l’engagement pr
 [^103]: 103 À l’exception de la taxe sur les transactions financières. 104 Article 159 du décret 2012-1246 du 7 novembre 2012 : « les autorisations d'engagement sont consommées par la souscription des engagements à hauteur du montant ferme pour lequel l'État s'engage auprès d'un tiers. » 105 Les missions suivantes portent des PPP : Écologie ; Culture ; Recherche et enseignement supérieur ; Sport ; Action extérieur de l’État ; Défense ; Justice. 106 Cour des comptes, Rapport public thématique : La politique immobilière du ministère de la justice. Mettre fin à la fuite en avant. La Documentation française, décembre 2017, disponible sur www.ccomptes.fr.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3832,7 +3621,6 @@ Créés souvent par une loi, ils reçoivent des moyens financiers, qui peuvent �
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Schéma n° 3 : architecture de nombreux fonds sans personnalité juridique
 
@@ -3847,7 +3635,6 @@ L’enquête menée par la Cour sur les fonds sans personnalité juridique gér�
 Si cette forme de gestion existe de longue date pour les régimes de retraite ou de prévoyance ou pour les fonds de garantie (qui présentent l’avantage de provisionner dès le moment de leur octroi le coût des garanties), la motivation de leur création est diverse : recherche de visibilité pour un objectif de l’action publique, sanctuarisation de moyens, association de plusieurs sources de financement, externalisation de la gestion, et enfin volonté d’échapper aux contraintes de la gestion budgétaire et comptable publique. Les programmes d’investissements d’avenir (PIA) ont presque fait doubler le nombre de fonds.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3869,7 +3656,6 @@ La BPI héberge un total de 75 fonds de garantie, dont certains hérités de la 
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Parmi les fonds gérant des régimes de retraite ou de prévoyance,
 
@@ -3894,7 +3680,6 @@ Le montant total des recettes et des dépenses des FSPJ peut difficilement être
 - Enfin, l’enveloppe totale des trois vagues de PIA s’élève à 57 Md€, dont une part significative s’exécute dans le cadre de fonds sans personnalité juridique confiés à divers opérateurs.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3918,7 +3703,6 @@ Cette situation est source d’incertitudes sur la propriété de leurs ressourc
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 b) Un affranchissement des grands principes budgétaires et plus largement des contraintes de la gestion budgétaire
 
@@ -3933,7 +3717,6 @@ De fait, les fonds sont affranchis de la plupart des contraintes inhérentes à 
 -lorsque le fonds dispose de recettes affectées, celles-ci peuvent être immédiatement dépensées, sans dépendre d’une autorisation budgétaire donnée en loi de finances ou de procédures administratives comme les décrets de répartition, l’inscription de crédits à un compte d’affectation spéciale, le visa du contrôleur budgétaire et comptable ministériel, ou l’ouverture de crédits par voie de fonds de concours ;
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -3959,7 +3742,6 @@ L’amélioration des conditions de pilotage des fonds passe d’abord par celle
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Cette mesure devrait conduire, ainsi que la Cour l’a déjà recommandé113, à réintégrer nombre d’entre eux dans le périmètre de la norme de dépenses, ce qui est justifié tant par la nature de leurs dépenses que par le contrôle que conservent les administrations de l’État.
 
@@ -3980,7 +3762,6 @@ Pour les fonds gérant des régimes de retraite et de prévoyance financés par 
 [^113]: 113 Cour des comptes, Rapport sur le budget de l’État en 2015. La Documentation française, mai 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -4000,7 +3781,6 @@ En 2010, 2 Md€ de crédits PIA avaient été versés à la CDC au sein du Fond
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Pour les fonds qui ne seront pas réintégrés dans le budget de l’État, le transfert à un opérateur est une manière d’aller au bout de la logique d’autonomie qui préside à la constitution d’un fonds, notamment dans les cas où le gestionnaire prend les décisions d’emploi des ressources, ce qui est le cas de beaucoup de fonds de garantie de la BPI. À cette occasion, les missions des fonds pourraient évoluer pour trouver des synergies avec celles de l’organisme gestionnaire, notamment pour le fonds de prévention des risques naturels à la CCR. Enfin, le transfert à l’opérateur peut prévoir une individualisation des opérations du fonds dans son budget, ses comptes et ses rapports d’activité. La délégation à un opérateur devra éviter le recours, régulièrement critiqué par la Cour, à des établissements publics transparents, qui existent « sur le papier » mais n’ont ni services propres ni autonomie réelle.
 
@@ -4013,7 +3793,6 @@ L’enjeu de la remise en ordre des fonds sans personnalité juridique est subst
 L’inscription de la programmation et de l’exécution budgétaire dans une démarche de performance était l’une des principales ambitions de la LOLF, afin de passer d’une logique de moyens à une culture de résultats. Si la démarche de performance n’a pas atteint les résultats attendus, elle reste incontournable pour améliorer l’efficacité et l’efficience de l’action publique. Son utilisation pour l’évaluation des politiques publiques et dans la gestion de l’État doit être améliorée résolument, pour permettre la mise en place d’un véritable pilotage par la performance.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -4035,7 +3814,6 @@ Le délai nécessaire au calcul et à la publication des indicateurs peut égale
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ##### 2 - Une contribution des indicateurs de performance à l’information des citoyens et du Parlement qui reste très modeste
 
@@ -4048,7 +3826,6 @@ Le Parlement, dont la bonne information était l’une des ambitions initiales d
 [^118]: 118 Indicateur 4.1 « taux d’insertion dans l'emploi à l'issue du contrat d'apprentissage » pour lequel les données provisoires sont disponibles en mai de l'année N+1 et les données définitives en juillet de l'année n+1 ; indicateur 2.1 « taux de satisfaction des entreprises bénéficiaires d'actions mises en œuvre dans le cadre d'un accord ADEC » pour lequel la réalisation 2016 affichée est le résultat constaté en 2016 de l’enquête concernant les actions menées et terminées en 2015. 119 Loi n° 2016-1321 du 7 octobre 2016 pour une République numérique.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -4070,7 +3847,6 @@ L’absence de prise en compte de la performance dans les choix budgétaires ré
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Les limites de la conception et de l’utilisation des indicateurs de performance doivent être acceptées avec lucidité. Pour autant, la culture de résultat reste incontournable pour améliorer l’action publique.
 
@@ -4111,7 +3887,6 @@ Source : direction du budget
 La poursuite de l’amélioration du dispositif de performance, visant à couvrir l’ensemble des secteurs avec des objectifs clairs et un nombre proportionné d’indicateurs pertinents et renseignés, doit être encouragée.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -4129,7 +3904,6 @@ La pertinence de la définition des indicateurs, au regard de l’objectif auque
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 s’agissant de l’objectif de maîtrise du socle commun de connaissances par les élèves, emblématique de la mission Enseignement scolaire, les indicateurs excluent notamment la discipline « mathématiques ».
 
@@ -4144,7 +3918,6 @@ De même, les indicateurs du programme 178 – Préparation et emploi des forces
 [^124]: 124 Premier sous-indicateur de l’indicateur 5.1 « Niveau de réalisation des activités et de l’entraînement » du programme 178 – Préparation et emploi des forces. 125 Le nombre de journées de préparation opérationnelle réalisé en 2015 est de 64 jours et la cible 2019 du PLF 2018 est « entre 70 et 80 » jours alors que la norme minimale de préparation est de 90 jours.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -4166,7 +3939,6 @@ Ces exemples montrent que, même s’il n’est pas toujours possible d’établ
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Û
 
@@ -4179,7 +3951,6 @@ Dans son audit de juin 2017, la Cour avait identifié des éléments d’insinc�
 Les normes de dépenses ont été tenues grâce à des économies de constatation réalisées sur les prélèvements à destination de l’Union européenne et des collectivités locales sensiblement moindres que prévus (respectivement - 2,3 Md€ et - 0,6 Md€) et, pour la norme globale, grâce à la moindre exécution des charges de pensions (- 0,4 Md€). Toutefois, la progression des dépenses des ministères (hors dette, pensions et recapitalisation d’Areva) entre l’exécution 2016 et l’exécution 2017 atteint, à périmètre constant, 9,1 Md€ soit + 4,1 %, hausse sans précédent depuis 2007. En tenant compte de la recapitalisation d’Areva (1,5 Md€) et des contournements des normes (3 Md€), la progression réelle des dépenses est encore plus rapide, atteignant 13,6 Md€ soit + 6,2 % en une seule année.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LES DÉPENSES
 
@@ -4196,7 +3967,6 @@ La Cour maintient la recommandation suivante :
 \7. mettre en place un dispositif de suivi infra-annuel de la norme en rendant publique une prévision d’exécution de celle-ci à trois reprises en cours de gestion (présentation du programme de stabilité, débat d’orientation budgétaire et présentation du PLF de l’année suivante (recommandation reconduite).
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Chapitre IV
 
@@ -4214,7 +3984,6 @@ Les aléas doivent normalement être couverts au sein de chaque programme par la
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Les mises en réserve de crédits existaient déjà sous l’empire de l’ordonnance de 1959131. Le Parlement n’en était que très partiellement informé. En 2001, la LOLF a instauré une obligation d’information : « Tout acte, quel qu’en soit la nature, ayant pour objet ou pour effet de rendre des crédits indisponibles, est communiqué aux commissions de l’Assemblée nationale et du Sénat chargées des finances » (article 14 III).
 
@@ -4225,7 +3994,6 @@ Formalisée par la LOLF, la mise en réserve initiale de crédits pour couvrir d
 [^131]: 131 Elles étaient fixées par chapitre budgétaire, après une analyse de la dépense conduite en début d’année. Une « base taxable » était définie, sur laquelle un gel budgétaire était appliqué, le cas échéant après arbitrage, ce qui pouvait intervenir tard au printemps alors que la gestion était déjà engagée. Les dégels étaient actés par le ministre du budget. 132 Loi organique n° 2005-779 du 12 juillet 2005 modifiant la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. Nouveau 4 bis de l’article 51. 133 Qui portent à la fois sur les autorisations d’engagement et les crédits de paiement.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4247,7 +4015,6 @@ Source : Cour des comptes
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Bien que l’utilisation de cette dotation soit particulièrement souple (les crédits étant mis à disposition des gestionnaires en moins de 24h par un décret simple annulant des crédits sur la dotation et ouvrant à due concurrence sur la mission concernée), il y a été fait recours de façon de plus en plus marginale depuis 2006. Ainsi, entre 2006 et 2017, la dotation du programme correspondant a été fortement réduite, tout comme la consommation effective de crédits, avec une moyenne de 23 M€ sur la période.
 
@@ -4264,7 +4031,6 @@ Le Conseil constitutionnel a confirmé la faculté du Gouvernement de mettre en 
 [^134]: 134 Après 0,1 puis 0,15 % en 2006 et 2007. 135 De 564 M€ en 2008 à 636 M€ en 2017. 136 Avant la LOLF, le Conseil a considéré de façon constante « qu'il [était] loisible au Gouvernement de prévoir la mise en réserve, en début d'exercice, d'une faible fraction des crédits, ouverts afin de préserver une détérioration éventuelle de l'équilibre du budget ». Depuis la LOLF, il ne s’est prononcé qu’une seule fois : « l'indication jointe au projet de loi de finances du taux de mise en réserve pour les crédits limitatifs répond[ait] aux dispositions de l'article 51 de la loi organique du 1er août 2001 » (décision DC 2011-638).
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4290,7 +4056,6 @@ La répartition de cette réserve par le responsable de programme est l’objet 
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Ainsi, le gel est appliqué à certaines dépenses juridiquement obligatoires, pour lesquelles le service a été fait et certifié au cours de l’exercice précédent mais dont le paiement n’est pas encore intervenu, et que l’État devra obligatoirement payer durant l’exercice140. Il porte aussi sur des dépenses inéluctables141 qui devront être exécutées avec certitude en cours d’année et donc préalablement dégelées. Au-delà, ce gel transversal et homothétique est régulièrement pratiqué sur des crédits correspondant à des dépenses dont la remise en cause exigerait des décisions politiques qui ne sont pas envisagées par le Gouvernement, ou s’appliquant à des programmes caractérisés par une sous-budgétisation initiale conduisant à effectuer ultérieurement de façon certaine le dégel quasi intégral des crédits en question.
 
@@ -4301,7 +4066,6 @@ Pour certains programmes, l’ampleur du dégel est quasiment équivalente à ce
 [^140]: 140 Article 95 du même décret. 141 Les dépenses inéluctables incluent les restes à payer, les dépenses de personnel, les dépenses liées à la mise en œuvre des lois, règlements et accords internationaux. 142 Sur un nombre total de programmes compris entre 127 en 2008 et 107 en 2017 sur le périmètre de la présente enquête. Ces dix programmes sont : les programmes 109 – Aide à l'accès au logement, 157 – Handicap et dépendance, 178 – Préparation et emploi des forces, 102 – Aide et retour à l'emploi, 198 – Régimes sociaux et de retraite des transports terrestres, 169 – Reconnaissance et réparation en faveur du monde combattant, 231 – Vie étudiante, 304 – Lutte contre la pauvreté, 212 – Soutien de la politique de la défense et 195 – Régimes de retraite des mines, de la SEITA et divers.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4319,7 +4083,6 @@ La mise en réserve initiale transversale ayant une portée concrète limitée, 
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 #### A - Des gels supplémentaires permettant les annulations sur la réserve
 
@@ -4336,7 +4099,6 @@ Les gels supplémentaires ont très fortement augmenté : 100 M€ en 2006 et 20
 [^143]: 143 Les dépenses de personnel ont connu des surgels notables : en 2011 (142 M€), 2015 (162 M€), 2016 (117 M€) et 2017 (218 M€), essentiellement sur le CAS pensions. La réserve totale sur crédits de personnel a ainsi atteint 0,9 Md€ en 2017.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4354,7 +4116,6 @@ Une régulation budgétaire portant sur 10 % des crédits est d’autant plus pr
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 46 : annulations et taux effectif de gel
 
@@ -4369,7 +4130,6 @@ Ces annulations incluent l’annulation « de fait » en loi de règlement de la
 [^147]: 147 La correspondance entre gel résiduel et report est faible : de nombreux programmes font l’objet de reports supérieurs au gel résiduel tandis que sur d’autres programmes, les crédits encore gelés en fin d’année sont peu ou pas reportés. 148 Fin 2017, la réserve résiduelle sur les crédits hors titre 2 est limitée à 148 M€ et a été reportée en totalité.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4387,7 +4147,6 @@ La pratique des gels supplémentaires (« surgels ») a conduit à une plus gran
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 48 : moyenne de gel des programmes et taux global de gel
 
@@ -4398,7 +4157,6 @@ Entre 2015 et 2017, pour 11 programmes, le taux de gel global moyen a même ét�
 Consécutivement, la part des programmes dont plus de 10 % des crédits ont été annulés a progressivement augmenté, atteignant 20 % de l’ensemble des programmes budgétaires en 2016 et 2017, sans que cette hausse se retrouve dans le volume total des crédits annulés (cf. graphique infra). Il s’agit en particulier des programmes 104 – Intégration et accès à la nationalité française, 113 – Paysages, eau et biodiversité, 137 – Égalité entre les femmes et les hommes, 140 – Enseignement scolaire public du premier degré et 205 – Sécurité et affaires maritimes, pêche et aquaculture.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4420,7 +4178,6 @@ Cette accentuation est patente s’agissant de quatre programmes, qui ont fait e
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### Graphique n° 50 : dégels et ouvertures des programmes 157, 109, 178 et 102
 
@@ -4433,7 +4190,6 @@ La sous-budgétisation de ces quatre programmes s’est fortement aggravée entr
 Au-delà de ces quatre programmes, d’autres ont bénéficié sur la période récente de dégels et d’ouvertures importants entre 2015 et 2017. C’est notamment le cas de programmes portant des dépenses d’intervention sociale, par exemple celui qui porte les dépenses relatives à la prime d’activité, et ceux qui financent l’hébergement d’urgence et l’allocation temporaire d’attente et
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4457,7 +4213,6 @@ Par ailleurs, le programme 107 – Administration pénitentiaire a fait l’obje
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Enfin, certains programmes font l’objet d’annulations récurrentes car leur budgétisation ne reflète plus la réalité des politiques publiques effectivement portées, sans qu’elles soient pour autant revues en conséquence, comme le programme 145 – Épargne, qui finance des primes PEL, dont les crédits sont annulés chaque année depuis 2015 à hauteur d’au moins la moitié du budget initialement voté.
 
@@ -4476,7 +4231,6 @@ En application de la LOLF, le montant des crédits gelés et leur répartition p
 [^151]: 151 En 2015, le programme 146 a fait l’objet d’une mesure de périmètre qui s’est traduite par une ouverture de 2,1 Md€, transférés du CAS des fréquences hertziennes au programme 146. Cette opération ne constitue pas une réelle ouverture, les fréquences hertziennes vendues par le ministère de la défense finançant déjà les dépenses militaires via le CAS. Elle est donc retraitée ici. 152 Surgels portant sur les crédits de la LFI, donc hors gel transversal des reports.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4498,7 +4252,6 @@ Pour garantir la responsabilisation des gestionnaires souhaitée par la LOLF en 
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 La pratique large des sous-budgétisations a, en réalité, eu l’effet inverse, décourageant la recherche de solutions de financement internes au programme ou plus largement au ministère pour les mesures nouvelles et vidant de son sens le principe d’auto-assurance au sein d’un programme, d’une mission ou d’un ministère.
 
@@ -4517,7 +4270,6 @@ Une véritable maîtrise de l’exécution budgétaire passe davantage par une b
 La maîtrise de l’exécution budgétaire nécessite ainsi avant tout une budgétisation sincère du budget de l’État au stade du vote par le Parlement. Dès lors que les programmes sont dotés de crédits en cohérence avec les objectifs retenus par les politiques publiques qu’ils portent, la réserve de précaution peut retrouver sa justification fondamentale qui est de couvrir les véritables aléas apparaissant en cours d’année. La justification au premier euro des crédits présentée dans les projets annuels de performance retrouve alors également un sens.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4537,7 +4289,6 @@ La revalorisation du rôle de la dotation du programme 552 pourrait utilement s�
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 #### B - Pratiquer une mise en réserve utile et d’une d’ampleur modérée
 
@@ -4550,7 +4301,6 @@ En complément, comme la Cour l’avait notamment proposé en 2010161, l’assie
 [^160]: 160 La Cour avait proposé en 2008 de différencier les taux de mise en réserve de crédits dès le DRICE : « Les procédures de contrôle budgétaire devraient être rendues plus opérationnelles, par exemple en incitant à une différenciation plus forte des taux de mise en réserve des crédits », Rapport sur l’exécution budgétaire de l’État en 2008. La Documentation française, mai 2009, disponible sur www.ccompte.fr. 161 « Il ne serait cependant pas illogique d’envisager une extension de la mise en réserve à des crédits situés hors du budget général, par exemple sur les budgets annexes [...] ou sur certains comptes d’affectation spéciale dont les résultats ont, en tout état de cause, un impact sur le solde budgétaire », Rapport sur l’exécution du budget de l’État en 2010. La Documentation française, mai 2011, disponible sur www.ccomptes.fr.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 LA MISE EN RÉSERVE DE CRÉDITS
 
@@ -4570,7 +4320,6 @@ La fin de gestion 2017, la budgétisation prévue par la LFI 2018 et la LPFP pou
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Ces mesures sont le corollaire nécessaire à la baisse du taux de gel prévu en LFI sur les dépenses hors titre 2, désormais réduit à 3 %. Avec une réserve sensiblement réduite (passage d’une réserve initiale de 9,8 Md€ en 2017 à 3,7 Md€ en 2018), une plus grande adéquation entre les dotations des programmes et les dépenses prévues en application des politiques qu’ils portent est indispensable pour préserver la capacité à tenir effectivement le plafond des dépenses.
 
@@ -4585,7 +4334,6 @@ L’impératif premier est de budgétiser les dépenses de l’État dans des co
 \10. ne plus appliquer de mise en réserve initiale ou de régulation budgétaire sur les dépenses obligatoires ou inéluctables (dépenses de guichet, notamment) et moduler, dès la présentation du PLF, la mise en réserve sur les dépenses discrétionnaires en fonction de la nature des crédits.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Suivi des recommandations des années précédentes
 
@@ -4601,12 +4349,9 @@ L’analyse des suites données aux recommandations des RBDE pour 2015 et 2016 m
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-###### Tableau n° 35 : suivi des recommandations 2015 et 2016
 
 <!-- tableau id=p190-t198 pages=190 -->
-Tableau n° 35 : suivi des recommandations 2015 et 2016
+- **Titre** : Tableau n° 35 : suivi des recommandations 2015 et 2016
 
 | Recommandations | RBDE pour 2015 - suivi 2016 | RBDE pour 2015 - suivi 2017 | RBDE pour 2016 - suivi 2017 |
 | --- | --- | --- | --- |
@@ -4617,9 +4362,9 @@ Tableau n° 35 : suivi des recommandations 2015 et 2016
 | Refus | 2 | 3 | 4 |
 | Devenue sans objet | 0 | 0 | 0 |
 | Total | 10 | 10 | 13 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### A - Des avancées marquant une convergence sur des sujets importants
 
@@ -4630,7 +4375,6 @@ Il s’agit de nouvelles recommandations formulées en 2015 (n° 9 et 10) et rep
 La gestion du PIA 3 au sein d’une nouvelle mission pérenne, et l’échelonnement sur cinq ans du versement des crédits, constituent un progrès dans la mise en œuvre de la recommandation n° 10. La direction du budget expose que « la budgétisation 2018-2020 de la mission PIA repose sur une évaluation des besoins prévisionnels de décaissements des opérateurs en intégrant une marge de sécurité compte tenu des difficultés à apprécier finement le rythme de décaissement de ces programmes par essence
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 SUIVI DES RECOMMANDATIONS DES ANNÉES PRÉCÉDENTES
 
@@ -4656,7 +4400,6 @@ La direction du budget maintient sa position s’agissant de la présentation du
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Il en est de même pour la recommandation relative à la mise en place d’un dispositif de suivi infra-annuel de la norme (recommandation n° 8 dans le rapport de 2015, n° 9 dans le rapport de 2016). La direction du budget précise que « l'objet des prévisions d'exécution infra-annuelles de la direction est d'informer les ministres sur les tensions pouvant exister pour l'atteinte de l'objectif fixé en loi de finances initiale et, le cas échéant, de proposer les voies et moyens d'atteinte de l'objectif. Ces informations d'aide à la prise de décision n'ont ainsi pas vocation à être rendues publiques. »
 
@@ -4667,7 +4410,6 @@ Enfin, la recommandation formulée en 2015 (n° 1 - issue d’une recommandation
 Le Premier président a adressé le 19 juillet 2017 au ministre de l’action et des comptes publics un référé 2017-2207 relatif aux recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances, reprenant 50 recommandations des NEB, dont certaines assez anciennes. Ce référé identifiait des recommandations dont la mise en œuvre rapide était considérée comme accessible, excluant celles qui se heurtaient à des objections de principe. La Cour a décidé de suivre les recommandations du référé dans les NEB pendant trois ans.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 SUIVI DES RECOMMANDATIONS DES ANNÉES PRÉCÉDENTES
 
@@ -4677,10 +4419,8 @@ Le ministre de l’action et des comptes publics a répondu par courrier du 27 o
 
 En effet, sur les 50 recommandations, 3 sont totalement mises en œuvre, 13 sont en cours de mise en œuvre ou ont eu une mise en œuvre incomplète, mais 31 ne sont pas mises en œuvre, soit la majorité des recommandations du référé, chiffre trop élevé, bien qu’il ne traduise pas nécessairement des refus définitifs. On relève en effet seulement deux refus formalisés, et une recommandation devenue sans objet.
 
-###### Tableau n° 36 : suivi des recommandations issues du référé des 50 recommandations issues des NEB
-
 <!-- tableau id=p193-t429 pages=193 -->
-Tableau n° 36 : suivi des recommandations issues du référé des 50 recommandations issues des NEB
+- **Titre** : Tableau n° 36 : suivi des recommandations issues du référé des 50 recommandations issues des NEB
 
 | Recommandations | Référé 50 recommandations-suivi 2017 |
 | --- | --- |
@@ -4697,7 +4437,6 @@ Le délai entre l’envoi du référé, le 19 juillet 2017, et la finalisation d
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Chacune des recommandations du référé est étudiée de façon détaillée dans les notes d’exécution budgétaire dont elles relèvent.
 
@@ -4714,7 +4453,6 @@ Les recommandations dont la mise en œuvre est en cours ou incomplète traduisen
 Deux recommandations font l’objet d’un refus, dont la recommandation n° 8, portant sur la sincérité budgétaire en matière de prévisions de dépenses en matière d’allocations et de contrats aidés, ainsi que le financement des mesures nouvelles significatives décidées après l’élaboration du projet de loi de finances. L’administration avance que la contrainte de calendrier limite les possibilités d’actualisation des prévisions. La Cour estime cet argument peu recevable en 2017, la programmation des contrats aidés ayant par exemple été arbitrée courant décembre et le plan d'urgence pour l'emploi annoncé tout début janvier ont bien fait l'objet de chiffrages préalables. Leur coût prévisionnel était donc connu avant l'adoption de la LFI.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 SUIVI DES RECOMMANDATIONS DES ANNÉES PRÉCÉDENTES
 
@@ -4723,7 +4461,6 @@ SUIVI DES RECOMMANDATIONS DES ANNÉES PRÉCÉDENTES
 Enfin, la recommandation n° 13 proposant la déclaration en recette des intérêts générés par la trésorerie de la France auprès de l’OCCAr ou d’autres organismes et sociétés publics ou privés est devenue sans objet, le ministère des armées indiquant qu’« il n’y a pas eu de recettes perçues par le ministère des armées en 2016 et en 2017 ».
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Liste des recommandations de la Cour
 
@@ -4747,7 +4484,6 @@ Enfin, la recommandation n° 13 proposant la déclaration en recette des intér�
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 \4. à l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales et des crédits d’impôts soumis aux plafonds de la LPFP (« charte d’évaluation des dépenses fiscales et des crédits d’impôts ») (recommandation reconduite) ;
 
@@ -4768,12 +4504,9 @@ Enfin, la recommandation n° 13 proposant la déclaration en recette des intér�
 \10. ne plus appliquer de mise en réserve initiale ou de régulation budgétaire sur les dépenses obligatoires ou inéluctables (dépenses de guichet, notamment) et moduler, dès la présentation du PLF, la mise en réserve sur les dépenses discrétionnaires en fonction de la nature des crédits.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-# Liste des abréviations
 
 <!-- tableau id=p199-t289 pages=199-200 -->
-Liste des abréviations
+- **Titre** : Liste des abréviations
 
 |  |  |
 | --- | --- |
@@ -4813,10 +4546,8 @@ Liste des abréviations
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Annexes
 
@@ -4833,14 +4564,11 @@ Liste des abréviations
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ### Annexe n° 1 : la présentation des remboursements et dégrèvements d’impôts locaux
 
-###### Tableau n° 37 : présentation de l’article d’équilibre du budget général recommandée par la Cour (hors budgets annexes et comptes spéciaux)
-
 <!-- tableau id=p202-t274 pages=202 -->
-Tableau n° 37 : présentation de l’article d’équilibre du budget général recommandée par la Cour (hors budgets annexes et comptes spéciaux)
+- **Titre** : Tableau n° 37 : présentation de l’article d’équilibre du budget général recommandée par la Cour (hors budgets annexes et comptes spéciaux)
 
 |  | Dépenses 2017 | Recettes 2017 | Solde |
 | --- | --- | --- | --- |
@@ -4861,12 +4589,11 @@ Tableau n° 37 : présentation de l’article d’équilibre du budget général
 | › Fonds de concours (i) | 4 137 |  |  |
 | › Montant net des dépenses, y compris fonds de concours (j = h + i) | 339 439 |  |  |
 | Total du budget général, y compris fonds de concours | 339 439 | 266 091 | - 73 348 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
@@ -4898,13 +4625,12 @@ Les articles L. 2335-2 et D. 2335-3 du code général des collectivités territo
 | ››› Mayotte | Ouangani | 50 000,00 € |
 | ››› Mayotte | Pamandzi | 158 782,00 € |
 | Total |  | 2 440 000,00 € |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ### Annexe n° 3 : ouvertures et annulations depuis 2007
 
@@ -4913,7 +4639,6 @@ Source : DGCL
 ###### Tableau n° 39 : programmes les plus annulés (2015-2017)
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
@@ -4922,7 +4647,6 @@ ANNEXES
 ### Annexe n° 4 : tableau de suivi des écarts identifiés par l’audit de juin 2017
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
@@ -4930,12 +4654,9 @@ ANNEXES
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
-
-### Annexe n° 5 : contournements de la charte de budgétisation
 
 <!-- tableau id=p208-t226 pages=208 -->
-Annexe n° 5 : contournements de la charte de budgétisation
+- **Titre** : Annexe n° 5 : contournements de la charte de budgétisation
 
 | n° | Mesure de contournement › Attribution d'une fraction du dividende | Montant (en M€) | Commentaire › Il s'agit ici d'affecter une fraction du dividende d'une |
 | --- | --- | --- | --- |
@@ -4955,12 +4676,11 @@ Annexe n° 5 : contournements de la charte de budgétisation
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
 <!-- tableau id=p209-t176 pages=209-210 -->
-209
+- **Titre** : 209
 
 | n° | Mesure de contournement › Affectation de recettes non fiscales au | Montant (en M€) | Commentaire › L'affectation de recettes non fiscales devrait être prise en compte dans la norme de dépenses, car elle se substitue à des contributions des ministères pour |
 | --- | --- | --- | --- |
@@ -4990,10 +4710,8 @@ ANNEXES
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
@@ -5002,16 +4720,13 @@ ANNEXES
 ### Annexe n° 6 : suivi des recommandations formulées en 2015 et 2016
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
 213
 
-### Annexe n° 7 : suivi des nouvelles recommandations formulées en 2016
-
 <!-- tableau id=p213-t223 pages=213 -->
-Annexe n° 7 : suivi des nouvelles recommandations formulées en 2016
+- **Titre** : Annexe n° 7 : suivi des nouvelles recommandations formulées en 2016
 
 | N° 2016 | Recommandations 2016 | Appréciation 2017 du degré de mise en œuvre |
 | --- | --- | --- |
@@ -5023,38 +4738,32 @@ Annexe n° 7 : suivi des nouvelles recommandations formulées en 2016
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ### Annexe n° 8 : suivi des 50 recommandations formulées au sein du référé
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
 215
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
 217
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ANNEXES
 
 219
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 # Réponse du ministre de l’action et des comptes publics
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -5074,7 +4783,6 @@ De façon similaire, suite à la décision du Conseil constitutionnel rendue le 
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2017 – mai 2018 -->
 
 Au final, sur l’ensemble des administrations publiques, l’action du Gouvernement a permis un retour du déficit public en-dessous du seuil des 3 % en 2017. L’objectif d’un déficit de 2,9 % du PIB a été dépassé grâce à l’amélioration de la conjoncture économique qui a contribué à la hausse des recettes : le déficit a ainsi atteint 2,6 % en 2017 après 3,4 % en 2016, permettant la sortie de la procédure pour déficit excessif.
 

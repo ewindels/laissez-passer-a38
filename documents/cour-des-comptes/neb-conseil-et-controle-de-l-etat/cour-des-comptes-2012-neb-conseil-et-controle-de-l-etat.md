@@ -126,10 +126,8 @@ Il importe, enfin, de souligner qu’une véritable logique de performance s’e
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
-#### Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
-
 <!-- tableau id=p007-t254 pages=7 -->
-Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
+- **Titre** : Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
 
 |  |  | Programme 165 › AE | Programme 165 › CP | Programme 126 › AE | Programme 126 › CP | Programme 164 › AE | Programme 164 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -184,10 +182,8 @@ Quant aux écarts entre les crédits disponibles et la consommation, ils sont, e
 
 Pour ce qui est des écarts entre les crédits disponibles et la consommation, ils concernent principalement le titre 2 et s’expliquent essentiellement par le niveau relativement bas de la consommation du plafond d’emplois (1 783 ETPT pour un plafond de 1 840) et par la non consommation des reports de crédits sur fonds de concours. Il convient, par ailleurs, de noter que les ajustements opérés sur la ressource LFI dans le cadre des mouvements de fin de gestion ont conduit à l’annulation de 4,9 M€ au titre du hors CAS Pensions par décret d’avance du 30 novembre 2012.
 
-#### Evolution des crédits consommés en 2012 par rapport à 2011
-
 <!-- tableau id=p009-t505 pages=9 -->
-Evolution des crédits consommés en 2012 par rapport à 2011
+- **Titre** : Evolution des crédits consommés en 2012 par rapport à 2011
 
 | Exécution en M€ | + | Exécution AE 2011 | Exécution CP 2011 | Exécution AE 2012 | Exécution CP 2012 | Evolution AE | Evolution CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -281,10 +277,8 @@ Des dépenses non reconductibles ont été effectuées en fin d’exercice pour 
 
 ### A - La masse salariale et la gestion des emplois (titre 2)
 
-#### Tableau des emplois
-
 <!-- tableau id=p015-t282 pages=15 -->
-Tableau des emplois
+- **Titre** : Tableau des emplois
 
 |  |  | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -299,10 +293,8 @@ Tableau des emplois
 | › | Exécution du plafond d’emploi ministériel (ETPT) | 1 792 | 1 788 | 1 783 |
 <!-- /tableau -->
 
-#### Décomposition de l’évolution de la masse salariale
-
 <!-- tableau id=p015-t486 pages=15 -->
-Décomposition de l’évolution de la masse salariale
+- **Titre** : Décomposition de l’évolution de la masse salariale
 
 |  | Programme 165 | Programme 126 | Programme 164 |
 | --- | --- | --- | --- |
@@ -340,10 +332,8 @@ L’ensemble des programmes de la mission n’a pas été concerné par la rédu
 
 - Pour le programme 164, la Cour des comptes s’attache à maîtriser ses dépenses et à rénover ses outils et méthodes. Ainsi, la réforme des juridictions financières, accompagnée de l’accroissement de ses missions, en termes de certification des comptes d’entités publiques comme de renforcement du dispositif de suivi des recommandations, de mise en place des enquêtes d’évaluation et de missions d’assistance au Parlement et au gouvernement, s’effectuent à moyens constants. Au-delà des ajustements liés au CAS Pensions et à l’incidence conjoncturelle du coût de la réforme des CRC qui, à terme, à vocation à générer des économies en termes de gestion, la Cour s’efforce de réduire ses frais de fonctionnement. Elle le fait,notamment par un recours accru à la mutualisation des achats et par une politique active de réduction de son parc de véhicules, de ses impressions, de ses frais de réception, et par une renégociation des marchés (gardiennage, nettoyage).
 
-#### Tableau des dépenses de fonctionnement
-
 <!-- tableau id=p018-t366 pages=18 -->
-Tableau des dépenses de fonctionnement
+- **Titre** : Tableau des dépenses de fonctionnement
 
 | En M€ | LFI 2011 | Exec. 2011 | LFI 2012 | Exec. 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -372,10 +362,8 @@ Il s’agit d’une dépense discrétionnaire, s’inscrivant dans une trajectoi
 
 Sur l’ensemble de la mission, les dépenses d’investissement sont assez peu importantes (la moyenne sur les trois programmes est de 2,08 % des CP consommés). Elles concernent essentiellement des dépenses engagées dans le cadre d’opérations immobilières et, dans une moindre mesure, d’équipements informatiques.
 
-#### Tableau de la consommation des crédits AE/CP (en M€)
-
 <!-- tableau id=p019-t303 pages=19 -->
-Tableau de la consommation des crédits AE/CP (en M€)
+- **Titre** : Tableau de la consommation des crédits AE/CP (en M€)
 
 |  |  | LFI 2012 › AE | LFI 2012 › CP | Réalisation › AE | Réalisation › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -412,10 +400,8 @@ Les écarts entre les prévisions et la réalisation s’expliquent par le fait 
 
 Le montant des AE affectées non engagées à la fin de l’année 2012 est de 0,98 M€ et leur report a été demandé pour 2013. Enfin, le suivi des engagements en matière d’investissements est assuré par l’application Chorus, chaque opération d’investissement faisant l’objet d’une tranche fonctionnelle suivie dans l’outil. Par ailleurs, chaque responsable d’UO planifie et suit les engagements sur les investissements dont il a la responsabilité et pour lesquels il a été doté par le responsable de BOP.
 
-#### Tableau des restes à payer sur investissements (autorisations d’engagement)
-
 <!-- tableau id=p021-t294 pages=21 -->
-Tableau des restes à payer sur investissements (autorisations d’engagement)
+- **Titre** : Tableau des restes à payer sur investissements (autorisations d’engagement)
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 et au-delà | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -483,10 +469,8 @@ Pour ce qui est de l’association des objectifs les plus représentatifs et des
 
 L’ensemble des programmes de la mission ne présente pas de risque en termes de soutenabilité budgétaire et les différences, parfois importantes, pouvant apparaître entre l’annuité 2012 du triennal 2011-2013, les crédits ouverts en LFI 2012 et les dépenses exécutées en 2012 sont, notamment pour le programme 165, le fruit d’une volonté politique de faire progresser les crédits des juridictions administratives.
 
-#### Tableau de l’exécution du budget triennal
-
 <!-- tableau id=p025-t357 pages=25-26 -->
-Tableau de l’exécution du budget triennal
+- **Titre** : Tableau de l’exécution du budget triennal
 
 | En M€ | AE › 2011 | AE › 2012 | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- |

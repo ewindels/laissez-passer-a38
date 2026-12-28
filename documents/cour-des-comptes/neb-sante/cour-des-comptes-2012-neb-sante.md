@@ -232,10 +232,8 @@ La mission Santé présente ainsi trois caractéristiques essentielles :
 
 #### A - Une enveloppe de crédits initiale, amputée par des annulations, formellement respectée
 
-###### De la programmation à l’exécution 2012, en AE et CP
-
 <!-- tableau id=p013-t299 pages=13 -->
-De la programmation à l’exécution 2012, en AE et CP
+- **Titre** : De la programmation à l’exécution 2012, en AE et CP
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -265,10 +263,8 @@ Les chiffres de l’exécution du programme 183 semblent montrer de prime abord 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Programmation et exécution comparées 2011-2012 (CP)
-
 <!-- tableau id=p014-t221 pages=14 -->
-Programmation et exécution comparées 2011-2012 (CP)
+- **Titre** : Programmation et exécution comparées 2011-2012 (CP)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -326,10 +322,8 @@ La nouvelle mission transférée par la DGOS au CNG (gestion nationale des perso
 
 La construction du PLF 2012 a été réalisée dans le cadre de la loi n° 2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011 à 2014. La différence avec la loi de programmation s’élève à + 150,5 M€, soit le strict impact des modifications de périmètre examinées plus haut :
 
-###### Impact des changements de périmètre sur les crédits
-
 <!-- tableau id=p016-t288 pages=16 -->
-Impact des changements de périmètre sur les crédits
+- **Titre** : Impact des changements de périmètre sur les crédits
 
 | Etapes | Montant (en M€) |
 | --- | --- |
@@ -370,10 +364,8 @@ A la différence de 2011, l’exécution de chaque programme a été conduite en
 
 ##### 1 - Le programme 183
 
-###### Mouvements de crédits du programme 183
-
 <!-- tableau id=p018-t216 pages=18 -->
-Mouvements de crédits du programme 183
+- **Titre** : Mouvements de crédits du programme 183
 
 | en € | AE | CP |
 | --- | --- | --- |
@@ -384,16 +376,14 @@ Mouvements de crédits du programme 183
 | Crédits disponibles | 634 707 869 | 634 707 869 |
 | Crédits consommés | 634 490 433 | 634 490 506 |
 | Taux d’exécution | 99,97 % | 99,97 % |
-<!-- /tableau -->
 
-Source : Cour des comptes et données Chorus
+- **Source** : Cour des comptes et données Chorus
+<!-- /tableau -->
 
 Le montant de la réserve de précaution initiale (38,3 M€) a été calculé par application du taux de 6 % fixé par la circulaire DF-IBE-11-3146 du 2 décembre 2011 pour l’ensemble des dispositifs financés26. Seul en a été exonéré le dispositif de l’AME soins urgents (sous-action 2 de l’action 2, total 40 M€) au motif que la convention avec la CNAMTS prévoit le versement des crédits votés en LFI ; le montant de la réserve correspondante (2,4 M€) a été porté sur l’AME de droit commun).
 
-###### Evolution de la réserve du programme 183
-
 <!-- tableau id=p018-t469 pages=18 -->
-Evolution de la réserve du programme 183
+- **Titre** : Evolution de la réserve du programme 183
 
 | Réserve 183 | Mouvement | Solde |
 | --- | --- | --- |
@@ -402,9 +392,9 @@ Evolution de la réserve du programme 183
 | Annulations en LFR 14/03 | -295 131 | 39 284 869 |
 | Décret d'avance 30/11 | -3 000 000 | 36 284 869 |
 | Dégel fin d'exercice | -36 284 869 | 0 |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->
 
 Après la mise en réserve initiale, la LFR du 14 mars a annulé 295 131 € sur cette réserve (hors dispositif de droit commun). Le décret d’avance du 30 novembre 2012 a annulé les 3 M€ mis en réserve sur les crédits FIVA et la LFR du 29 décembre a dégelé toute la réserve restante pour l’AME.
 
@@ -440,10 +430,8 @@ Le fait que le PLF 2013, réalisé avec les mêmes données d’exécution 2012 
 
 ##### 2 - Le programme 204
 
-###### Mouvements de crédits du programme 204
-
 <!-- tableau id=p020-t360 pages=20 -->
-Mouvements de crédits du programme 204
+- **Titre** : Mouvements de crédits du programme 204
 
 | Programme 204 (en €) | AE | CP |
 | --- | --- | --- |
@@ -459,9 +447,9 @@ Mouvements de crédits du programme 204
 | Total mouvements | -3 106 442 | -1 913 990 |
 | Crédits disponibles | 684 795 689 | 685 988 141 |
 | Crédits consommés | 683 705 815 | 682 824 383 |
-<!-- /tableau -->
 
-Source : Cour des comptes et données Chorus
+- **Source** : Cour des comptes et données Chorus
+<!-- /tableau -->
 
 Le montant de la réserve de précaution initiale (36,9 M€ en AE=CP) a été calculé par application du taux de 6 % ou du taux réduit des opérateurs30. Seuls en ont été exonérés les frais de justice (UB3) du fait de leur caractère inéluctable ; le montant de la réserve correspondante (654 000 €) a été porté sur l’UB1 (politique de santé mise en œuvre en administration centrale) et l’UB6 (modernisation de l’offre de soins), respectivement pour 504 000 € et 150 000 €. Le montant ci-dessous inclut la réserve complémentaire de 10 000 € (AE=CP) pour la mise en œuvre du « fonds Etat exemplaire ».
 
@@ -485,10 +473,8 @@ Enfin, la LFR du 29 décembre a annulé le solde de la réserve de précaution, 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Evolution de la réserve du programme 204
-
 <!-- tableau id=p022-t191 pages=22 -->
-Evolution de la réserve du programme 204
+- **Titre** : Evolution de la réserve du programme 204
 
 | Réserve 204 | Mouvement | Solde |
 | --- | --- | --- |
@@ -498,18 +484,16 @@ Evolution de la réserve du programme 204
 | Surgel tamponné 16/07 | 6 800 000 | 24 273 647 |
 | Transfert Marseille 2013 décret 27/11 | -111 442 | 24 162 205 |
 | Annulation en LFR 29/12 | -24 162 205 | 0 |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->
 
 Au final les crédits (CP) disponibles du programme sont de 52,3 M€ inferieurs aux crédits votés et la consommation est encore inférieure de 3,2 M€, malgré les opérations réalisées en fin de gestion, notamment un versement complémentaire de 2 M€ au FIR34.
 
 ### II - Les grandes composantes de la dépense
 
-###### Dépenses 2012 par titres et catégories
-
 <!-- tableau id=p022-t439 pages=22 -->
-Dépenses 2012 par titres et catégories
+- **Titre** : Dépenses 2012 par titres et catégories
 
 | Titre | Titre | Catégorie | Catégorie | Objet | Objet | Montant (en M€) | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -521,9 +505,9 @@ Dépenses 2012 par titres et catégories
 |  |  |  | 64 |  | Transferts aux autres collectivités | 339,7 | 25,8% |
 | Total titre 6 |  |  |  |  |  | 974,1 | 73,9% |
 | Total mission |  |  |  |  |  | 1 317,3 | 100,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de Chorus
+- **Source** : Cour des comptes à partir de Chorus
+<!-- /tableau -->
 
 L’essentiel des dépenses de la mission concerne le titre 6 (74 %) et, au sein du titre 3, les subventions pour charges de service public (25 %). Le programme 124, rattaché à la mission Solidarité, insertion et égalité des chances portant les moyens de fonctionnement de la mission
 
@@ -534,17 +518,15 @@ L’essentiel des dépenses de la mission concerne le titre 6 (74 %) et, au sein
 
 Santé, les dépenses de la catégorie 31 sont budgétairement peu significatives (1,4 % des dépenses de la mission en 2012).
 
-###### Evolution de la catégorie 31 (dépenses de fonctionnement)
-
 <!-- tableau id=p023-t227 pages=23 -->
-Evolution de la catégorie 31 (dépenses de fonctionnement)
+- **Titre** : Evolution de la catégorie 31 (dépenses de fonctionnement)
 
 | En M€ | LFI 2010 | LFI 2011 | Exec. 2011 | LFI 2012 | Exec. 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 35,4 | 26,1 | 10,5 | 21,3 | 18,4 | 23,2 |
-<!-- /tableau -->
 
-Source : DAFIIS
+- **Source** : DAFIIS
+<!-- /tableau -->
 
 A cette catégorie se rattachent les marchés passés sur le programme 204 par la DGS (soutien des actions de prévention, veille et sécurité sanitaire) et, à un moindre titre, par la DGOS (conception des politiques d’offre de soins et actions de modernisation). L’augmentation des dépenses constatée entre 2011 et 2012, tient pour l’essentiel au financement des actions juridiques et contentieuses35.
 
@@ -563,10 +545,8 @@ Les transferts représentent 99,9 % des dépenses du programme 183 et près de l
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Part des transferts dans chacun des BOP
-
 <!-- tableau id=p024-t191 pages=24 -->
-Part des transferts dans chacun des BOP
+- **Titre** : Part des transferts dans chacun des BOP
 
 | Exécution 2012 (en €) | Mission (CP) | Titre 6 (CP) | Titre 6 / Mission |
 | --- | --- | --- | --- |
@@ -585,10 +565,8 @@ Source Cour des comptes à partir de Chorus
 
 Les bénéficiaires finaux des transferts du programme 183 sont pour l’essentiel les ménages, tandis que les dépenses imputées en titre 6 sur le programme 204 correspondent généralement à des subventions destinées à « d’autres collectivités » (FIR, établissements publics, associations).
 
-###### Part des différentes catégories dans les transferts de chaque programme
-
 <!-- tableau id=p024-t465 pages=24 -->
-Part des différentes catégories dans les transferts de chaque programme
+- **Titre** : Part des différentes catégories dans les transferts de chaque programme
 
 |  |  |  |
 | --- | --- | --- |
@@ -616,10 +594,8 @@ L’analyse en termes de rigidité ne recouvre pas exactement les catégories ci
 
 Sous cet angle, la répartition des dépenses d’intervention 2012 de la mission santé est la suivante :
 
-###### Répartition des transferts selon leur rigidité entre les programmes
-
 <!-- tableau id=p025-t372 pages=25 -->
-Répartition des transferts selon leur rigidité entre les programmes
+- **Titre** : Répartition des transferts selon leur rigidité entre les programmes
 
 | Dépenses titre 6 | Guichet | Discrétionnaires | Réglementées | Total |
 | --- | --- | --- | --- | --- |
@@ -646,10 +622,8 @@ Par ailleurs, les 5 M€ versés à l’ONIAM en 2011 sur le programme 183 pour 
 
 En incluant les PRS et en excluant l’ONIAM des dépenses d’intervention 2011, l’évolution entre 2011 et 2012 est la suivante :
 
-###### Evolution du titre 6 par programme à périmètre constant
-
 <!-- tableau id=p026-t379 pages=26 -->
-Evolution du titre 6 par programme à périmètre constant
+- **Titre** : Evolution du titre 6 par programme à périmètre constant
 
 | Titre 6 par programme (en M€) | 2011 | 2012 | Evolution |
 | --- | --- | --- | --- |
@@ -661,7 +635,7 @@ Evolution du titre 6 par programme à périmètre constant
 Source Cour des comptes à partir de Chorus
 
 <!-- tableau id=p026-t527 pages=26 -->
-Si l’on ajoutait aux dépenses 2011 et 2012 du programme 183 les sommes dues à la CNAMTS au titre de l’exercice43, le tableau serait modifié de la façon suivante :
+- **Titre** : Si l’on ajoutait aux dépenses 2011 et 2012 du programme 183 les sommes dues à la CNAMTS au titre de l’exercice43, le tableau serait modifié de la façon suivante :
 
 | Titre 6 par programme (en M€) | 2011 | 2012 | Evolution |
 | --- | --- | --- | --- |
@@ -677,10 +651,8 @@ Si l’on ajoutait aux dépenses 2011 et 2012 du programme 183 les sommes dues �
 
 ##### 3 - Les principaux dispositifs
 
-###### Evolution des cinq principaux dispositifs de la mission
-
 <!-- tableau id=p027-t216 pages=27 -->
-Evolution des cinq principaux dispositifs de la mission
+- **Titre** : Evolution des cinq principaux dispositifs de la mission
 
 | Dispositifs | Exécution 2011 (en M€) | Exécution 2012 (en M€) | Variation |
 | --- | --- | --- | --- |
@@ -735,7 +707,7 @@ Réexaminer avec la DB et la DGFIP toutes les dépenses fiscales qui sont ou ont
 <!-- p. 30 -->
 
 <!-- tableau id=p030-t146 pages=30 -->
-30 COUR DES COMPTES
+- **Titre** : 30 COUR DES COMPTES
 
 | Programme | N° DF | Mesure | Impôt concerné | Bénéficiaires | Chiffrage 2011 | Chiffrage 2012 | Score IGF |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -770,10 +742,8 @@ La mission Santé compte onze opérateurs en propre et un douzième, l’ANSèS,
 
 Le CBCM est particulièrement vigilant pour le respect des règles de mise en réserve53, ce qui a permis finalement de ramener les subventions pour charges de service public aux montants indiqués dans le tableau ci-dessous :
 
-###### Evolution des SCSP versées aux opérateurs de la mission
-
 <!-- tableau id=p031-t363 pages=31 -->
-Evolution des SCSP versées aux opérateurs de la mission
+- **Titre** : Evolution des SCSP versées aux opérateurs de la mission
 
 | Opérateurs de la mission | 2010 | 2011 | 2012 | 2012/2011 |
 | --- | --- | --- | --- | --- |
@@ -840,10 +810,8 @@ Les objectifs semblent stabilisés à un par action (neuf pour le programme 2046
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Objectifs, indicateurs et sous-indicateurs par programme
-
 <!-- tableau id=p034-t191 pages=34 -->
-Objectifs, indicateurs et sous-indicateurs par programme
+- **Titre** : Objectifs, indicateurs et sous-indicateurs par programme
 
 | Programme | BOP | Nombre d’objectifs | Nombre d’indicateurs | Nombre de sous-indicateurs |
 | --- | --- | --- | --- | --- |
@@ -851,9 +819,9 @@ Objectifs, indicateurs et sous-indicateurs par programme
 |  | DGOS | 2 | 2 |  |
 | 183 |  | 3 | 6 | 5 |
 | Total |  | 12 | 19 | 10 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du PAP 2012
+- **Source** : Cour des comptes à partir du PAP 2012
+<!-- /tableau -->
 
 Les indicateurs de mission, concernant tous le BOP DGS du programme 204, étaient au nombre de quatre en 2011 : séropositivités diagnostiquées au stade « sida », participation au dépistage organisé du cancer du sein, consommation annuelle d’alcool par habitant, prévalence du tabagisme quotidien chez les jeunes. Mais ce dernier, alors même que le tabagisme constitue un enjeu majeur de santé publique64, a été supprimé dans la liste des indicateurs de mission – et aussi dans celle des indicateurs du programme 204 du PAP 2012.
 
@@ -914,10 +882,8 @@ L’article 6 de la loi de programmation des finances publiques du 28 décembre 
 
 L’exécution 2011-2012 à périmètre constant est retracée dans les tableaux qui suivent, établis par le ministère.
 
-###### Programme 183
-
 <!-- tableau id=p037-t426 pages=37 -->
-Programme 183
+- **Titre** : Programme 183
 
 | 183 (en €) | AE › 2011 | AE › 2012 | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- |
@@ -937,10 +903,8 @@ En 2012, les crédits ouverts et consommés sont inférieurs de 3,5 M€ au plaf
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Programme 204
-
 <!-- tableau id=p038-t197 pages=38 -->
-Programme 204
+- **Titre** : Programme 204
 
 | 204 (en €) | AE › 2011 | AE › 2012 | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- |
@@ -955,10 +919,8 @@ L’économie de 36,1 M€ (en CP) réalisée en 2011 par rapport au plafond tri
 
 En 2012, une meilleure gestion des crédits (anticipant dès octobre le niveau des sommes dues à la CNAMTS fin décembre) aurait pu permettre, par une même mécanique compensatoire, d’éviter la dette cumulée de 38,8 M€ vis-à-vis de la CNAMTS au 31 décembre 2012.
 
-###### Mission Santé
-
 <!-- tableau id=p038-t430 pages=38 -->
-Mission Santé
+- **Titre** : Mission Santé
 
 | Mission (en €) | AE › 2011 | AE › 2012 | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- |
@@ -995,10 +957,8 @@ L’exécution 2012 et la programmation 2013 ont montré qu’aucune suite satis
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-### SUIVI DES RECOMMANDATIONS 2012 (NEB 2011)
-
 <!-- tableau id=p040-t084 pages=40 -->
-SUIVI DES RECOMMANDATIONS 2012 (NEB 2011)
+- **Titre** : SUIVI DES RECOMMANDATIONS 2012 (NEB 2011)
 
 | N° | RECOMMANDATION | REPONSE DU MINISTERE | COTATION |
 | --- | --- | --- | --- |
@@ -1041,7 +1001,7 @@ Recommandation 3 : Mettre en place une observation continue et partagée (notamm
 <!-- p. 42 -->
 
 <!-- tableau id=p042-t212 pages=42-44 -->
-SIGLES ET ACRONYMES UTILISES
+- **Titre** : SIGLES ET ACRONYMES UTILISES
 
 |  |  |
 | --- | --- |

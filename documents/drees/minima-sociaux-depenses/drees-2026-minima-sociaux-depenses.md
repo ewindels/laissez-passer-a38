@@ -24,7 +24,7 @@ errata: []
 # Sommaire
 
 <!-- tableau id=p001-t003 feuille=Sommaire plage=A3:B4 -->
-Minima sociaux et prime d'activité : données de dépenses par dispositif
+- **Titre** : Minima sociaux et prime d'activité : données de dépenses par dispositif
 
 |  |  |
 | --- | --- |
@@ -36,8 +36,9 @@ Minima sociaux et prime d'activité : données de dépenses par dispositif
 
 Tableau 1 Dépenses d’allocations des minima sociaux et de la prime d'activité depuis 2009
 
-<!-- tableau id=p002-t003 feuille="Tableau 1" plage=B3:S16 unite="En millions d'euros constants 2025" -->
-En millions d'euros constants 2025
+<!-- tableau id=p002-t003 feuille="Tableau 1" plage=B3:S16 -->
+- **Titre** : En millions d'euros constants 2025
+- **Unité** : En millions d'euros constants 2025
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -90,8 +91,9 @@ Sources : CNAM ; CNAF ; MSA ; DREES ; France Travail ; FSV ; CNAV, Caisse des d�
 
 Tableau 2 Dépenses moyennes mensuelles par allocataire pour les minima sociaux et la prime d'activité depuis 2009
 
-<!-- tableau id=p003-t003 feuille="Tableau 2" plage=B3:S15 unite="En euros constants 2025" -->
-En euros constants 2025
+<!-- tableau id=p003-t003 feuille="Tableau 2" plage=B3:S15 -->
+- **Titre** : En euros constants 2025
+- **Unité** : En euros constants 2025
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

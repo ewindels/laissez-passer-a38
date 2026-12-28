@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -123,18 +122,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Enseignement scolaire -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Enseignement scolaire -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -153,12 +148,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Enseignement scolaire -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7-8 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -231,16 +223,12 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Enseignement scolaire -->
-<!-- pied-page: 8 -->
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Mission : Enseignement scolaire -->
-<!-- pied-page: 9 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p009-t154 pages=9 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -295,7 +283,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 11 -->
 
 # Programme 140 :
 
@@ -303,16 +290,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 12 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p012-t244 pages=12 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -326,10 +310,8 @@ Autorisations d’engagement
 | Totaux |  | 15.689.910.051 | 51.506.952 | 25.996.098 | 15.767.413.101 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p012-t431 pages=12 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -345,14 +327,11 @@ Crédits de paiement
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 13 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p013-t174 pages=13 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -366,10 +345,8 @@ Autorisations d’engagement
 | Totaux | 14.522.954.628 | 58.962.373 | 31.865.585 | 14.613.782.586 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p013-t361 pages=13 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -385,12 +362,9 @@ Crédits de paiement
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 14 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p014-t131 pages=14 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -410,14 +384,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 15 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p015-t222 pages=15 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -449,7 +420,6 @@ Action n°07 (1,06%)
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 16 -->
 
 ### Présentation du programme
 
@@ -489,10 +459,8 @@ Des moyens importants sont mis en œuvre : tous les personnels bénéficient de 
 
 ###### Éléments de contexte
 
-###### L’école primaire en 2004-2005 (Public, FM+DOM)
-
 <!-- tableau id=p016-t357 pages=16 -->
-L’école primaire en 2004-2005 (Public, FM+DOM)
+- **Titre** : L’école primaire en 2004-2005 (Public, FM+DOM)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -518,7 +486,6 @@ Les conseils généraux, responsables des transports scolaires sont partenaires 
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 17 -->
 
 ###### Acteurs et pilotage du programme
 
@@ -567,7 +534,7 @@ langage acquis dépend pour l’essentiel la réussite de l’apprentissage de l
 ###### L’enseignement pré-élémentaire en 2004-2005
 
 <!-- tableau id=p017-t400 pages=17 -->
-(Public, FM+DOM, sauf détail par âge : FM)
+- **Titre** : (Public, FM+DOM, sauf détail par âge : FM)
 
 |  |  |  |
 | --- | --- | --- |
@@ -579,27 +546,26 @@ langage acquis dépend pour l’essentiel la réussite de l’apprentissage de l
 | › | Total FM | 2.192.300 |
 | › | Total FM + DOM | 2.285.100 |
 | Nombre d’écoles maternelles |  | 17.703 |
-<!-- /tableau -->
 
-Source : MEN-DEP Par le jeu et par des activités prenant progressivement une forme scolaire, l’envie d’apprendre, l’attention, la persévérance, la mémoire sont développées, de même que l’affirmation de soi et le respect des autres.
+- **Source** : MEN-DEP Par le jeu et par des activités prenant progressivement une forme scolaire, l’envie d’apprendre, l’attention, la persévérance, la mémoire sont développées, de même que l’affirmation de soi et le respect des autres.
+<!-- /tableau -->
 
 Les enfants acquièrent ainsi une première méthodologie de l’apprentissage ; c’est en ce sens que la scolarisation en maternelle prépare à l’école élémentaire, et non parce qu’elle exigerait de manière précoce, et prématurée pour la majorité des enfants, des acquisitions qui relèvent de la scolarité obligatoire.
 
 ###### Évolution des effectifs en pré-élémentaire
 
 <!-- tableau id=p017-t639 pages=17 -->
-(Public, FM+DOM, en milliers)
+- **Titre** : (Public, FM+DOM, en milliers)
 
 | Estimations › 2001 | Estimations › 2002 | Estimations › 2003 | Estimations › 2004 | Prévisions › 2005 | Prévisions › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 2 238,2 | 2 248,4 | 2 273,4 | 2 285,1 | 2 300,5 | 2 288,4 |
-<!-- /tableau -->
 
-Source : MEN-DEP
+- **Source** : MEN-DEP
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 18 -->
 
 - Finalités, organisation, activités caractéristiques et moyens mobilisés
 
@@ -608,15 +574,15 @@ L’école élémentaire correspond aux cinq premières années de la scolarisat
 Évolution des effectifs en élémentaire
 
 <!-- tableau id=p018-t180 pages=18 -->
-(yc CLIS et adaptation, en milliers)
+- **Titre** : (yc CLIS et adaptation, en milliers)
 
 | Estimations | Estimations | Estimations | Estimations | Prévisions | Prévisions |
 | --- | --- | --- | --- | --- | --- |
 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | 3.412,2 | 3.397,2 | 3.382,8 | 3.403,0 | 3.434,4 | 3.489,2 |
-<!-- /tableau -->
 
-Source : MEN-DEP Les exigences de l’école primaire ont changé de nature depuis qu’elle prépare tous ses élèves à devenir des collégiens ; il faut désormais qu’ils maîtrisent les outils du travail intellectuel qui sera demandé dans le second degré. C’est en particulier ce qui rend impérieuse l’exigence de maîtrise de la langue française.
+- **Source** : MEN-DEP Les exigences de l’école primaire ont changé de nature depuis qu’elle prépare tous ses élèves à devenir des collégiens ; il faut désormais qu’ils maîtrisent les outils du travail intellectuel qui sera demandé dans le second degré. C’est en particulier ce qui rend impérieuse l’exigence de maîtrise de la langue française.
+<!-- /tableau -->
 
 Les compétences-clés en vue de la scolarisation secondaire concernent tous les savoirs et savoir-faire qui constituent les bases et les conditions des acquisitions ultérieures. Il en va ainsi, depuis toujours, des domaines de la langue française (expression et compréhension orales, lecture et production d’écrit) et des mathématiques ; c’est en voie de le devenir pour la première langue vivante étrangère et pour les nouvelles technologies qui constituent, comme le français et les mathématiques, des domaines constitutifs du socle commun exigible en fin de scolarité obligatoire. Ce socle commun comprend par ailleurs des éléments appartenant aux autres disciplines, pour lesquelles les apprentissages de l’école élémentaire ne constituent pas stricto sensu des conditions des apprentissages ultérieurs. Ces acquisitions ont néanmoins une importance reconnue en tant que repères culturels et pour développer la curiosité, la mémoire et des attitudes méthodologiques favorables au travail intellectuel.
 
@@ -654,24 +620,21 @@ Les élèves sont inscrits dans les classes du cursus normal correspondant à le
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 19 -->
 
 Si le nombre d’élèves ne permet pas de constituer une CLIN, des cours intensifs de français (cours de rattrapage intégré - CRI) sont apportés par un enseignant itinérant qui intervient dans l’école.
 
 Les CLIN sont confiées à des enseignants volontaires, formés à l’enseignement du français langue seconde, formation et compétences qu’il est désormais possible de valider par une certification supplémentaire.
 
-###### La scolarisation des primo arrivants au cours des 4 dernières années
-
 <!-- tableau id=p019-t223 pages=19 -->
-La scolarisation des primo arrivants au cours des 4 dernières années
+- **Titre** : La scolarisation des primo arrivants au cours des 4 dernières années
 
 |  | 2001-2002 | 2002-2003 | 2003-2004 | 2004-2005 |
 | --- | --- | --- | --- | --- |
 | Nombre moyen d’élèves primo-arrivants | 15.967 | 18.071 | 18.432 | 19.375 |
 | › Effectifs d’élèves en CLIN et CRI |  | 13.600 | 13.676 | 14.628 |
-<!-- /tableau -->
 
-Sources : MEN-DEP/DESCO Une convention conclue entre la direction de l’enseignement scolaire, la direction des populations et des migrations et le FASILD) fournit le cadre national du partenariat mis en œuvre avec les responsables départementaux de l’accueil des immigrants et le FASILD.
+- **Source** : MEN-DEP/DESCO Une convention conclue entre la direction de l’enseignement scolaire, la direction des populations et des migrations et le FASILD) fournit le cadre national du partenariat mis en œuvre avec les responsables départementaux de l’accueil des immigrants et le FASILD.
+<!-- /tableau -->
 
 ###### 3.3 Scolarisation des élèves malades ou handicapés
 
@@ -713,7 +676,6 @@ Si la formation initiale des professeurs des écoles relève en grande partie de
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 20 -->
 
 Quant à la formation continue des enseignants du premier degré, elle s’effectue en totalité sur les moyens du présent programme.
 
@@ -779,23 +741,20 @@ et de l’intégration scolaires (personnel spécialisé du 1er degré (CAPA-SH)
 
 Ils bénéficient d’une indemnité de sujétion spéciale de remplacement (ISSR) pendant la durée du remplacement.
 
-###### Potentiel de remplacement : proportion des emplois affectés au remplacement
-
 <!-- tableau id=p020-t664 pages=20 -->
-Potentiel de remplacement : proportion des emplois affectés au remplacement
+- **Titre** : Potentiel de remplacement : proportion des emplois affectés au remplacement
 
 |  |  | 2002-2003 | 2003-2004 | 2004-2005 |
 | --- | --- | --- | --- | --- |
 | France métropolitaine + DOM |  | 8,02 % | 8,16 % | 8,12 % |
 | › Disparités | minimum | 7,06 % | 7,37 % | 7,41 % |
 | ›› académiques | maximum | 9,91 % | 9,74 % | 9,52 % |
-<!-- /tableau -->
 
-Sources : MEN-DEP/DESCO
+- **Source** : MEN-DEP/DESCO
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 21 -->
 
 ###### Politique réglementaire
 
@@ -821,10 +780,8 @@ Selon la taille de l’école maternelle ou élémentaire concernée, ces direct
 
 Sont regroupés ici, outre les rémunérations accessoires liées à leurs fonctions, la valorisation des durées de travail correspondant aux décharges des directeurs, qui sont fonction du nombre de classes de l’école.
 
-###### Décharges 2003-2004
-
 <!-- tableau id=p021-t607 pages=21 -->
-Décharges 2003-2004
+- **Titre** : Décharges 2003-2004
 
 |  |  |  |
 | --- | --- | --- |
@@ -832,9 +789,9 @@ Décharges 2003-2004
 | › % des différents taux de décharge | Quarts de décharge | 76 % |
 | ›› | Demi décharges | 19 % |
 | ›› | Décharges complètes | 5 % |
-<!-- /tableau -->
 
-Source : MEN-DESCO
+- **Source** : MEN-DESCO
+<!-- /tableau -->
 
 ###### Inspection et pilotage pédagogique
 
@@ -844,18 +801,16 @@ Les inspecteurs chargés d’une circonscription du premier degré représentent
 
 Les écoles n’ayant pas de personnalité juridique, l’inspecteur chargé d’une circonscription est l’interlocuteur institutionnel des maires et des élus locaux ainsi que des responsables des services de l’Etat impliqués dans les politiques éducatives territoriales. Pour mener à bien ces missions l’IEN-CCPD est assisté d’une équipe de circonscription composée de conseillers pédagogiques et d’un secrétariat.
 
-###### Potentiel de pilotage
-
 <!-- tableau id=p021-t419 pages=21 -->
-Potentiel de pilotage
+- **Titre** : Potentiel de pilotage
 
 |  | 2002-2003 | 2003-2004 | 2004-2005 |
 | --- | --- | --- | --- |
 | Nb d’Inspecteurs | 1.361 | 1.364 | 1.368 |
 | › Nb de Conseillers pédagogiques (ETP) | 3.370 | 3.394 | 3.415 |
-<!-- /tableau -->
 
-Sources : MEN-DEP/DESCO
+- **Source** : MEN-DEP/DESCO
+<!-- /tableau -->
 
 - Politique réglementaire
 
@@ -871,7 +826,6 @@ Inspecteurs de l’éducation nationale
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 22 -->
 
 ##### Action n° 07 : Personnels en situations diverses
 
@@ -899,18 +853,16 @@ La procédure pour les réemplois est nationale : les dossiers sont instruits pa
 
 Le réemploi concerne les enseignants inaptes définitivement à l’enseignement devant les élèves. Au terme d’une procédure mise en œuvre au niveau central, ils sont affectés au CNED, dans une fonction d’enseignement aménagée compatible avec la nature du handicap.
 
-###### Effectifs concernés 2004-2005
-
 <!-- tableau id=p022-t619 pages=22 -->
-Effectifs concernés 2004-2005
+- **Titre** : Effectifs concernés 2004-2005
 
 |  |  |  |
 | --- | --- | --- |
 | Enseignants du 1er degré | Réadaptation | 874 |
 | › | Réemploi | 186 |
-<!-- /tableau -->
 
-Source : MEN-DESCO
+- **Source** : MEN-DESCO
+<!-- /tableau -->
 
 ###### Références réglementaires
 
@@ -948,7 +900,6 @@ Les décharges d’activité et les autorisations spéciales d’absence pour l�
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 23 -->
 
 Le choix des objectifs de performance retenus pour le programme « Enseignement scolaire public du premier degré» et cohérents avec l'esprit et la lettre de la loi n°2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école, répond à une triple volonté :
 
@@ -994,7 +945,6 @@ Les actions correspondantes du programme sont plus précisément les actions 1 e
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 24 -->
 
 - ainsi que sur la maîtrise des technologies de l'information et de la communication.
 
@@ -1012,10 +962,8 @@ Il s'agit là d'approches nouvelles à plusieurs titres :
 
 - l'attestation du niveau 1 du B2i (Brevet informatique et internet) est délivrée après évaluation de chaque élève selon un protocole fixé au niveau national.
 
-###### Indicateur n° 1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
-
 <!-- tableau id=p024-t400 pages=24 -->
-Indicateur n° 1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
+- **Titre** : Indicateur n° 1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1044,12 +992,9 @@ L'interprétation des éventuelles évolutions de l'indicateur devra tenir compt
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 25 -->
-
-###### Indicateur n° 2 : Proportion d’élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p025-t099 pages=25 -->
-Indicateur n° 2 : Proportion d’élèves entrant en sixième avec au moins un an de retard
+- **Titre** : Indicateur n° 2 : Proportion d’élèves entrant en sixième avec au moins un an de retard
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1066,10 +1011,8 @@ Indicateur n° 2 : Proportion d’élèves entrant en sixième avec au moins un 
 
 Cet indicateur est construit à partir du flux d'entrants en 6ème l'année N dans les établissements publics et privés sous contrat pour évaluer la durée de leur parcours jusqu'à l'année N-1 dans les écoles publiques ; il est calculé ainsi : 100 x (entrants en 6ème, venant du public et ayant au moins un an de retard / entrants en 6ème et venant du public).
 
-###### Indicateur n° 3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
-
 <!-- tableau id=p025-t316 pages=25 -->
-Indicateur n° 3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
+- **Titre** : Indicateur n° 3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1093,10 +1036,8 @@ La mise en place du système de certification fondée sur le cadre européen de 
 
 Cet indicateur dont le calcul s'appuiera sur le système d'information du 1er degré en cours de construction, devrait être disponible pour le PLF 2010.
 
-###### Indicateur n° 4 : Proportion d’élèves apprenant l’allemand
-
 <!-- tableau id=p025-t638 pages=25 -->
-Indicateur n° 4 : Proportion d’élèves apprenant l’allemand
+- **Titre** : Indicateur n° 4 : Proportion d’élèves apprenant l’allemand
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1113,14 +1054,11 @@ Indicateur n° 4 : Proportion d’élèves apprenant l’allemand
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 26 -->
 
 Ces données sont recueillies actuellement par une enquête spécifique ; à terme, elles seront issues du système d’information du 1er degré en cours de construction : la mention des langues apprises par les élèves étant prévue dans la « base élèves » de ce futur système d’information.
 
-###### Indicateur n° 5 : Proportion d’élèves ayant atteint, à l’issue de leur scolarité primaire, le niveau 1 du Brevet Informatique et Internet (B2i)
-
 <!-- tableau id=p026-t156 pages=26 -->
-Indicateur n° 5 : Proportion d’élèves ayant atteint, à l’issue de leur scolarité primaire, le niveau 1 du Brevet Informatique et Internet (B2i)
+- **Titre** : Indicateur n° 5 : Proportion d’élèves ayant atteint, à l’issue de leur scolarité primaire, le niveau 1 du Brevet Informatique et Internet (B2i)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,12 +1098,9 @@ Les indicateurs retenus ont pour but de vérifier l’impact de l’action mise 
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 27 -->
-
-###### Indicateur n° 1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant les compétences de base en français et en mathématiques
 
 <!-- tableau id=p027-t109 pages=27 -->
-Indicateur n° 1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant les compétences de base en français et en mathématiques
+- **Titre** : Indicateur n° 1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant les compétences de base en français et en mathématiques
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1188,10 +1123,8 @@ Les deux indices dont la différence constitue l'indicateur seront assortis d'un
 
 Le commentaire de cet indicateur présentera l’évolution des valeurs moyennes en ZEP-REP et hors ZEP-REP ; l'interprétation de ses valeurs et de leurs éventuelles évolutions tiendra compte de l'importance des intervalles de confiance évoqués ci-dessus ainsi que d'éventuelles évolutions de la carte des ZEP et de leur composition sociale.
 
-###### Indicateur n° 2 : Rapport, entre ZEP-REP et hors ZEP-REP, des proportions d’élèves entrant en 6ème avec au moins un an de retard
-
 <!-- tableau id=p027-t472 pages=27 -->
-Indicateur n° 2 : Rapport, entre ZEP-REP et hors ZEP-REP, des proportions d’élèves entrant en 6ème avec au moins un an de retard
+- **Titre** : Indicateur n° 2 : Rapport, entre ZEP-REP et hors ZEP-REP, des proportions d’élèves entrant en 6ème avec au moins un an de retard
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1204,10 +1137,8 @@ Indicateur n° 2 : Rapport, entre ZEP-REP et hors ZEP-REP, des proportions d’�
 
 6ème l'année N dans les établissements publics et privés sous contrat pour évaluer la durée de leur parcours jusqu'à l'année N-1 dans les écoles publiques.
 
-###### Pour plus de lisibilité, cet écart entre ZEP-REP et hors ZEP-REP est calculé en rapport et, pour information, sont présentées ci-dessous les valeurs moyennes en ZEP-REP et hors ZEP-REP
-
 <!-- tableau id=p027-t647 pages=27 -->
-Pour plus de lisibilité, cet écart entre ZEP-REP et hors ZEP-REP est calculé en rapport et, pour information, sont présentées ci-dessous les valeurs moyennes en ZEP-REP et hors ZEP-REP
+- **Titre** : Pour plus de lisibilité, cet écart entre ZEP-REP et hors ZEP-REP est calculé en rapport et, pour information, sont présentées ci-dessous les valeurs moyennes en ZEP-REP et hors ZEP-REP
 
 | PROPORTIONS D'ÉLÈVES ENTRANT EN 6ÈME AVEC AU MOINS UN AN DE RETARD | 2002 | 2003 | 2004 |
 | --- | --- | --- | --- |
@@ -1225,12 +1156,9 @@ Pour plus de lisibilité, cet écart entre ZEP-REP et hors ZEP-REP est calculé 
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 28 -->
-
-###### Indicateur n° 3 : Ecart des taux d’encadrement (E/C) (nombre d’élèves par classe) en ZEP-REP et hors ZEP-REP.
 
 <!-- tableau id=p028-t099 pages=28 -->
-Indicateur n° 3 : Ecart des taux d’encadrement (E/C) (nombre d’élèves par classe) en ZEP-REP et hors ZEP-REP.
+- **Titre** : Indicateur n° 3 : Ecart des taux d’encadrement (E/C) (nombre d’élèves par classe) en ZEP-REP et hors ZEP-REP.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1185,8 @@ L'indicateur, à construire, présentera donc la différence entre les deux taux
 
 Une première estimation pourra être donnée pour le PLF 2007 à partir d'une enquête spécifique.
 
-###### Indicateur n° 4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
-
 <!-- tableau id=p028-t445 pages=28 -->
-Indicateur n° 4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
+- **Titre** : Indicateur n° 4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,10 +1208,8 @@ En outre, le mode d'enquête actuel (enquête Web) ne permet pas de distinguer l
 
 Le futur SI du 1er degré et sa possibilité de liaison avec le SI du second degré via les identifiant élèves permettront une meilleure connaissance des parcours de ces élèves. En attendant, la prochaine enquête Web sera affinée pour obtenir une première estimation de l'indicateur.
 
-###### Indicateur n° 5 : Proportion d’élèves handicapés parmi les élèves de l’école primaire.
-
 <!-- tableau id=p028-t706 pages=28 -->
-Indicateur n° 5 : Proportion d’élèves handicapés parmi les élèves de l’école primaire.
+- **Titre** : Indicateur n° 5 : Proportion d’élèves handicapés parmi les élèves de l’école primaire.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1296,7 +1220,6 @@ Indicateur n° 5 : Proportion d’élèves handicapés parmi les élèves de l�
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 29 -->
 
 - Source : MENSER - DEP.
 
@@ -1320,10 +1243,8 @@ La nature même de l’acte éducatif donne aux enseignants une importance primo
 
 Les indicateurs retenus concernent ces trois préoccupations.
 
-###### Indicateur n° 1 : Proportion d’enseignants inspectés au cours des cinq dernières années
-
 <!-- tableau id=p029-t491 pages=29 -->
-Indicateur n° 1 : Proportion d’enseignants inspectés au cours des cinq dernières années
+- **Titre** : Indicateur n° 1 : Proportion d’enseignants inspectés au cours des cinq dernières années
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1342,10 +1263,8 @@ Il est calculé comme suit : Nombre d’enseignants en activité ayant fait l’
 
 ###### Cette exploitation étant effectuée pour la première fois cette année, la valeur portée est à considérer comme une première estimation.
 
-###### Indicateur n° 2 : Part du volume de formation consacrée aux priorités nationales
-
 <!-- tableau id=p029-t715 pages=29 -->
-Indicateur n° 2 : Part du volume de formation consacrée aux priorités nationales
+- **Titre** : Indicateur n° 2 : Part du volume de formation consacrée aux priorités nationales
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1354,7 +1273,6 @@ Indicateur n° 2 : Part du volume de formation consacrée aux priorités nationa
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 30 -->
 
 ###### Précisions méthodologiques :
 
@@ -1370,10 +1288,8 @@ Cet indicateur permet d'apprécier la prise en compte du pilotage national par l
 
 Il est donc lié au nombre de priorités retenues chaque année au niveau national et surtout au poids accordé à chacune d’entre elles au niveau déconcentré.
 
-###### Indicateur n° 3 : Part des crédits de formation consacrée à la spécialisation des personnels d’adaptation et d’intégration scolaires (AIS)
-
 <!-- tableau id=p030-t301 pages=30 -->
-Indicateur n° 3 : Part des crédits de formation consacrée à la spécialisation des personnels d’adaptation et d’intégration scolaires (AIS)
+- **Titre** : Indicateur n° 3 : Part des crédits de formation consacrée à la spécialisation des personnels d’adaptation et d’intégration scolaires (AIS)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1392,10 +1308,8 @@ Cet indicateur est construit en rapportant le total des crédits consommés au t
 
 L'indicateur ne peut rendre compte des formations de spécialisation réalisées sans coût financier direct : ainsi les formations faites au bénéfice des enseignants des départements d’Île de France n'entraînent pas de frais de déplacement.
 
-###### Indicateur n° 4 : Taux de remplacement (congés pour maladie ou maternité).
-
 <!-- tableau id=p030-t545 pages=30 -->
-Indicateur n° 4 : Taux de remplacement (congés pour maladie ou maternité).
+- **Titre** : Indicateur n° 4 : Taux de remplacement (congés pour maladie ou maternité).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1414,12 +1328,9 @@ Il s'agit d'une moyenne annuelle qui ne rend pas compte des difficultés ponctue
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 31 -->
-
-###### Indicateur n° 5 : Taux de rendement du remplacement
 
 <!-- tableau id=p031-t099 pages=31 -->
-Indicateur n° 5 : Taux de rendement du remplacement
+- **Titre** : Indicateur n° 5 : Taux de rendement du remplacement
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1456,10 +1367,8 @@ L’Etat se doit d’assurer aux élèves des conditions d’enseignement compar
 
 Les indicateurs retenus portent sur ces deux dimensions de l’aménagement du territoire éducatif.
 
-###### Indicateur n° 1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée.
-
 <!-- tableau id=p031-t620 pages=31 -->
-Indicateur n° 1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée.
+- **Titre** : Indicateur n° 1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1478,7 +1387,6 @@ Le P/E constaté de chaque académie est confronté à un P/E théorique calcul�
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 32 -->
 
 ###### Pour ce faire sont utilisés des indicateurs externes au système scolaires : - critères territoriaux = indicateurs INSEE : population rurale, rurale isolée, densité des 2-6 ans au km² - critères sociaux : taux de RMI, taux de chômage, poids des catégories sociales défavorisées
 
@@ -1488,10 +1396,8 @@ Les académies pour lesquelles l'écart à la dotation théorique est supérieur
 
 Lorsque le nombre d'académies dont la dotation effective se situe entre – 2% et + 2% de la dotation théorique sera égal à 30, on pourra considérer que l'objectif d'équité est atteint, chaque académie étant dotée en fonction de ses besoins et de ses contraintes territoriales et sociales.
 
-###### Indicateur n° 2 : Part du potentiel enseignant en responsabilité d’une classe
-
 <!-- tableau id=p032-t263 pages=32 -->
-Indicateur n° 2 : Part du potentiel enseignant en responsabilité d’une classe
+- **Titre** : Indicateur n° 2 : Part du potentiel enseignant en responsabilité d’une classe
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1512,16 +1418,13 @@ Mais il ne rend pas compte ni de l'activité des maîtres remplaçants (remplace
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 33 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p033-t242 pages=33 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1539,10 +1442,8 @@ Mais il ne rend pas compte ni de l'activité des maîtres remplaçants (remplace
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p033-t510 pages=33 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1552,7 +1453,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Personnels d’encadrement |  | 1.488 | 1.479 | -9 | 120.208.683 |
 | Total |  | 335.393 | 335.398 | \+5 | 15.623.765.586 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -1565,7 +1466,6 @@ L’augmentation des moyens en personnel du programme à hauteur de 5 ETPT recou
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 34 -->
 
 - la transformation de mises à disposition d’enseignants auprès d’associations ou d’autres organismes en situations de détachement (-255 ETPT) ;
 
@@ -1589,10 +1489,8 @@ Ce programme regroupe les rémunérations des personnels intervenant au titre de
 
 Ces agents appartiennent pour plus de 81 % à un corps de catégorie A, 19% à un corps de catégorie B.
 
-##### HYPOTHÈSES D’ENTREES - SORTIES
-
 <!-- tableau id=p034-t377 pages=34 -->
-HYPOTHÈSES D’ENTREES - SORTIES
+- **Titre** : HYPOTHÈSES D’ENTREES - SORTIES
 
 | Catégorie | Entrées | Sorties | Solde |
 | --- | --- | --- | --- |
@@ -1621,7 +1519,6 @@ Le PLF 2006 a été construit avec l’hypothèse d’une valeur de point foncti
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 35 -->
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (taux 5,4%) est de 456,20 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement  (taux 0,1%) est de 8,88 M€. Le montant de la cotisation employeur au compte d’affectation spéciale des pensions est de 4 474,10 M€ (taux 50,2%).
 
@@ -1629,10 +1526,8 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 
 Intégration des instituteurs dans le corps des professeurs des écoles (20 735 transformations) pour un montant de 19,82 M€ avec une date d’effet le 1er septembre 2006, soit 59,46 M€ en année pleine. Depuis la création du corps de professeurs des écoles en 1990, le plan d’intégration des instituteurs dans le corps des professeurs des écoles est mis en œuvre à un rythme stabilisé depuis des années : 20 735 transformations annuelles dans l’enseignement public. Ce rythme  permettra l’extinction du corps des instituteurs en 2007. Amélioration des perspectives de promotion et du déroulement des carrières (avec une date d’effet le 1er septembre 2006) : 1,5 M€ sont prévus pour augmenter les possibilités de passage de professeurs des écoles à la hors classe. En effet, ce corps relativement jeune a intégré des instituteurs ayant déjà une certaine ancienneté dans leur carrière. L’accès à la hors classe qui représente encore moins de 2% de l’effectif du corps doit être ouvert de manière raisonnable à ses membres afin de préserver son attractivité. Amélioration de l’indemnisation  des enseignants de religion dans le premier degré en Alsace Moselle : 1,5 M€.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p035-t368 pages=35 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1668,7 +1563,6 @@ Les principales sont les suivantes (les montants indiqués correspondent à la p
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 36 -->
 
 - Heures supplémentaires d’enseignement : 16 M€
 
@@ -1712,16 +1606,13 @@ Par ailleurs, la loi de programmation pour l’outre-mer du 21 juillet 2003 pré
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 37 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Enseignement pré-élémentaire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p037-t181 pages=37 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1767,14 +1658,11 @@ Ils concernent la rémunération des instituteurs du cadre territorial de Mayott
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 38 -->
 
 ##### Action n° 02 : Enseignement élémentaire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p038-t159 pages=38 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1822,7 +1710,6 @@ Ils concernent la rémunération des instituteurs du cadre territorial de Mayott
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 39 -->
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -1830,10 +1717,8 @@ Les crédits d’intervention de cette action sont destinés à subventionner de
 
 ##### Action n° 03 : Besoins éducatifs particuliers
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p039-t226 pages=39 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1871,14 +1756,11 @@ Ils concernent la rémunération des instituteurs du cadre territorial de Mayott
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 40 -->
 
 ##### Action n° 04 : Formation des personnels enseignants
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p040-t149 pages=40 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1910,10 +1792,8 @@ Le nombre total de journées de formation suivies par les enseignants du 1er deg
 
 ##### Action n° 05 : Remplacement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p040-t651 pages=40 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1923,14 +1803,11 @@ Crédits demandés pour 2006
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 41 -->
 
 ##### Action n° 06 : Pilotage et encadrement pédagogique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p041-t149 pages=41 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1955,10 +1832,8 @@ Les dépenses portent sur les frais de déplacement des personnels d’inspectio
 
 ##### Action n° 07 : Personnels en situations diverses
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p041-t499 pages=41 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1966,10 +1841,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 0 | 166.488.418 |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p041-t621 pages=41 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1977,12 +1850,11 @@ Crédits demandés pour 2006
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 15.767.413.101 |  | 15.767.413.101 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 43 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2036,12 +1908,9 @@ RECHERCHE UNIVERSITAIRE
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 44 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p044-t109 pages=44 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2084,7 +1953,6 @@ Action « Personnels en situations diverses » . Cette action concerne les perso
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 140 : Enseignement scolaire public du premier degré -->
-<!-- pied-page: 45 -->
 
 - Ventilation des crédits de l’action « Pilotage et encadrement pédagogique » : Une première distinction est opérée entre les crédits consacrés aux missions des personnels d’inspection et les autres crédits. Au sein des crédits consacrés aux missions des inspecteurs de l’éducation nationale une distinction est ensuite opérée entre leurs missions d’inspection et leurs missions de formation continue ou relative à la carte scolaire. En effet, seules les missions d’inspection des inspecteurs de l’éducation nationale sont exercées à la fois dans l’enseignement public et dans l’enseignement privé. Une fois isolés, les crédits consacrés aux missions d’inspection sont ventilés au prorata des effectifs d’ETPT d’enseignants :
 
@@ -2102,7 +1970,6 @@ Les crédits restants sont ventilés au prorata des effectifs d’ETP d’enseig
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 47 -->
 
 # Programme 141 :
 
@@ -2110,16 +1977,13 @@ Les crédits restants sont ventilés au prorata des effectifs d’ETP d’enseig
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 48 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p048-t244 pages=48 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2142,12 +2006,9 @@ Autorisations d’engagement
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 49 -->
-
-#### Crédits de paiement
 
 <!-- tableau id=p049-t101 pages=49 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2170,14 +2031,11 @@ Crédits de paiement
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 50 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p050-t174 pages=50 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2198,10 +2056,8 @@ Autorisations d’engagement
 | Totaux |  | 24.594.127.714 | 59.283.936 | 166.953.163 | 24.820.364.813 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p050-t501 pages=50 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2224,12 +2080,9 @@ Crédits de paiement
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 52 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p052-t131 pages=52 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2250,24 +2103,21 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 53 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p053-t180 pages=53 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p053-t180 pages=53 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
 | 120110 Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 25 | 25 | 25 |
 <!-- /tableau -->
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p053-t301 pages=53 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p053-t301 pages=53 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -2279,14 +2129,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 54 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p054-t222 pages=54 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2339,7 +2186,6 @@ Action n°14 (0,50%)
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 55 -->
 
 ### Présentation du programme
 
@@ -2357,10 +2203,8 @@ Longtemps réservé à une minorité, le lycée s’est, au cours des vingt dern
 
 Cette démocratisation s’est traduite par le développement du baccalauréat professionnel qui a contribué, dans les années 1990, à la forte progression du taux de bacheliers.
 
-###### Taux de bacheliers dans une génération
-
 <!-- tableau id=p055-t609 pages=55 -->
-Taux de bacheliers dans une génération
+- **Titre** : Taux de bacheliers dans une génération
 
 | Années 50 | ≈10 % |
 | --- | --- |
@@ -2401,10 +2245,8 @@ La répartition des moyens entre les académies est critérisée et s’accompag
 
 - Établissements publics locaux d’enseignement (EPLE) : collèges, LEGT et LP et EREA (cf. action 6).
 
-###### Nombre d’EPLE (FM + DOM)
-
 <!-- tableau id=p055-t692 pages=55-56 -->
-Nombre d’EPLE (FM + DOM)
+- **Titre** : Nombre d’EPLE (FM + DOM)
 
 | Années | 2000-2001 | 2001-2002 | 2002-2003 | 2003-2004 | 2004-2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2414,21 +2256,18 @@ Nombre d’EPLE (FM + DOM)
 | LP | 1.108 | 1.096 | 1.083 | 1.072 | 1.061 |
 | Total | 7.829 | 7.842 | 7.862 | 7.873 | 7.886 |
 
-Source : MEN-DEP.
+- **Source** : MEN-DEP.
 <!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 56 -->
 
 ###### Éléments de contexte
 
 La baisse des effectifs d’élèves du second degré public constatée depuis 1994 s’est ralentie au début des années 2000, mais s’accentue à nouveau à la rentrée 2003 et 2004 ; elle devrait se poursuivre en 2005 et 2006.
 
-###### Évolution des effectifs du second degré dans les EPLE (en milliers)
-
 <!-- tableau id=p056-t214 pages=56 -->
-Évolution des effectifs du second degré dans les EPLE (en milliers)
+- **Titre** : Évolution des effectifs du second degré dans les EPLE (en milliers)
 
 | Constats (FM + DOM) | Constats (FM + DOM) › 1995 | Constats (FM + DOM) › 2000 | 2001 | 2002 | 2003 | 2004 | Prévisions › 2005 | Prévisions › 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2444,10 +2283,8 @@ Le premier cycle devrait enregistrer une baisse (-48.600 élèves en 2005 et - 3
 
 Source : MEN-DEP
 
-###### Les personnels enseignants du 2nd degré devant élèves dans les EPLE : répartition par corps des titulaires
-
 <!-- tableau id=p056-t479 pages=56 -->
-Les personnels enseignants du 2nd degré devant élèves dans les EPLE : répartition par corps des titulaires
+- **Titre** : Les personnels enseignants du 2nd degré devant élèves dans les EPLE : répartition par corps des titulaires
 
 | Corps | Collèges | EREA | LEGT | LP | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2459,9 +2296,9 @@ Les personnels enseignants du 2nd degré devant élèves dans les EPLE : répart
 | PLP | 3 479 | 806 | 13 152 | 45 324 | 62 761 |
 | autres titulaires | 6 498 | 507 | 5 | 9 | 7 019 |
 | Total | 190 156 | 1 653 | 144 065 | 49 472 | 385 346 |
-<!-- /tableau -->
 
-Source : MEN-bases relais - France métro + DOM - rentrée 2004
+- **Source** : MEN-bases relais - France métro + DOM - rentrée 2004
+<!-- /tableau -->
 
 - Présentation de la structuration en actions
 
@@ -2525,7 +2362,6 @@ Les cinq autres actions concernent le fonctionnement de l’appareil scolaire :
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 57 -->
 
 ### Présentation des actions
 
@@ -2579,12 +2415,9 @@ EPLE : collèges.
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 58 -->
-
-###### Le collège en 2004-2005 (FM + DOM, public)
 
 <!-- tableau id=p058-t101 pages=58 -->
-Le collège en 2004-2005 (FM + DOM, public)
+- **Titre** : Le collège en 2004-2005 (FM + DOM, public)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2606,9 +2439,9 @@ Le collège en 2004-2005 (FM + DOM, public)
 |  | entre 200 et 600 élèves | 63.1 % |
 | › | > 600 élèves | 30,4 % |
 | › Nombre d’enseignants devant élèves (titulaires et non titulaires en collèges) |  | 195 893 |
-<!-- /tableau -->
 
-Source : MEN-DEP.
+- **Source** : MEN-DEP.
+<!-- /tableau -->
 
 ##### Action n° 02 : Enseignement général et technologique en lycée
 
@@ -2616,17 +2449,15 @@ Source : MEN-DEP.
 
 L’enseignement général et technologique en lycées est sanctionné par le diplôme du baccalauréat (général ou technologique). Ces deux voies de formation ont pour mission principale de préparer les lycéens à une poursuite d’études dans l’enseignement supérieur. L’enseignement est organisé en deux cycles, la classe de seconde générale et technologique commune aux deux voies de formation et le cycle terminal de deux ans, diversifié en trois séries pour la voie générale et six séries pour la voie technologique.
 
-###### Évolution des effectifs du 2nd cycle GT
-
 <!-- tableau id=p058-t425 pages=58 -->
-Évolution des effectifs du 2nd cycle GT
+- **Titre** : Évolution des effectifs du 2nd cycle GT
 
 | Année scolaire nombre | 1990-1991 › 1.276. | 1995-1996 › 1.206. | 2000-2001 › 1.199. | 2001-2002 › 1.202. | 2002-2003 › 1.207. | 2003-2004 › 1.206. | 2004-2005 › 1.207. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | d’élèves | 700 | 600 | 400 | 300 | 000 | 600 | 600 |
-<!-- /tableau -->
 
-Champ : métropole + DOM - public. Source : MENESR-DEP. L’organisation et les contenus des enseignements visent à - accroître le nombre de lycéens atteignant les compétences attendues en fin de lycée et attestées par le baccalauréat ;
+- **Champ** : métropole + DOM - public. Source : MENESR-DEP. L’organisation et les contenus des enseignements visent à - accroître le nombre de lycéens atteignant les compétences attendues en fin de lycée et attestées par le baccalauréat ;
+<!-- /tableau -->
 
 - accroître le pourcentage d’élèves en filières scientifiques et technologiques industrielles en encourageant l’équilibre filles-garçons ;
 
@@ -2664,12 +2495,11 @@ Dans la voie technologique, des dispositifs d’adaptation accueillent des titul
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 59 -->
 
 ###### Le second cycle général et technologique en 2003-2004
 
 <!-- tableau id=p059-t102 pages=59 -->
-(FM + DOM, public)
+- **Titre** : (FM + DOM, public)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2691,9 +2521,9 @@ Dans la voie technologique, des dispositifs d’adaptation accueillent des titul
 | ›› | entre 200 et 600 élèves | 18,2 % |
 | ›› | > 600 élèves | 80,7 % |
 | › Nombre d’enseignants devant élèves (titulaires et non titulaires en LEGT) |  | 147.505 |
-<!-- /tableau -->
 
-Source : MEN-DEP.
+- **Source** : MEN-DEP.
+<!-- /tableau -->
 
 ##### Action n° 03 : Enseignement professionnel sous statut scolaire
 
@@ -2739,7 +2569,6 @@ EPLE : LP et LEGT ayant des sections d’enseignement professionnel.
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 60 -->
 
 <!-- tableau id=p060-t079 pages=60 -->
 |  |  |  |  |  |
@@ -2795,12 +2624,11 @@ L’Etat assure aux EPLE gestionnaires des centres une aide financière à leur 
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 61 -->
 
 ###### Répartition des apprentis en apprentissage public par type de formations suivies (en %)
 
 <!-- tableau id=p061-t112 pages=61 -->
-(Hors UFA - France Métro + DOM)
+- **Titre** : (Hors UFA - France Métro + DOM)
 
 | Type de formations suivies | 2002-2003 | 2003-2004 |
 | --- | --- | --- |
@@ -2814,9 +2642,9 @@ L’Etat assure aux EPLE gestionnaires des centres une aide financière à leur 
 | BTS | 7,96 | 7,64 |
 | DUT et autres diplômes de niveau III | 1,13 | 1,16 |
 | Total niveau III | 9,09 | 8,80 |
-<!-- /tableau -->
 
-Source : MEN-DEP.
+- **Source** : MEN-DEP.
+<!-- /tableau -->
 
 ###### Partenaires
 
@@ -2848,10 +2676,8 @@ L115-1 à L115-3 ; L116-1 à L116-8 ; L117-1 à L117-2 ; L117-3 à L117-11-1 ; L
 
 Les enseignements post-baccalauréat assurés dans les lycées sont organisés dans les sections de techniciens supérieurs et dans les classes préparatoires aux grandes écoles. L’accès à ces filières est de nature sélective et l’admission se fait sur dossier.
 
-###### Effectifs d’élèves en cursus post-bac dans les lycées
-
 <!-- tableau id=p061-t580 pages=61 -->
-Effectifs d’élèves en cursus post-bac dans les lycées
+- **Titre** : Effectifs d’élèves en cursus post-bac dans les lycées
 
 | Année scolaire | 1990-1991 | 1995-1996 | 2000-2001 | 2001-2002 | 2002-2003 | 2003-2004 | 2004-2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2877,7 +2703,6 @@ Les éléments caractéristiques des activités consistent en l’application d�
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 62 -->
 
 Aux activités traditionnelles d’enseignement s’ajoutent, dans la filière scientifique, les travaux d’initiative personnelle encadrée, dont l’objectif est de permettre à l’étudiant de développer des qualités et capacités d’ouverture d’esprit, d’initiative personnelle, d’esprit critique, d’aptitude à l’imagination expérimentale et à la collecte d’information pour l’analyser et la communiquer.
 
@@ -2939,7 +2764,6 @@ Les SEGPA (sections d'enseignement général et professionnel adapté) scolarise
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 63 -->
 
 Les EREA, établissements régionaux d'enseignement adapté, ont pour mission de prendre en charge des élèves en grande difficulté scolaire et sociale ou présentant un handicap.
 
@@ -2985,7 +2809,6 @@ On recensait en 2003-2004 plus de 27.000 jeunes handicapés intégrés dans des 
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 64 -->
 
 ###### 6.4 Enseignement à l’extérieur de l’EPLE
 
@@ -3033,7 +2856,6 @@ C’est un processus éducatif, porté par toute l’équipe éducative, qui doi
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 65 -->
 
 Dans les 588 Centres d’Information et d’Orientation (CIO) - dont une moitié sont gérés par l’Etat, l’autre moitié par les départements - les activités d’orientation se traduisent par l’accueil de tout public et en priorité des jeunes scolarisés et de leur famille, l’information sur les études, les formations professionnelles, les qualifications et les métiers, le conseil individuel, l’observation, l’analyse des transformations locales du système éducatif et des évolutions du marché du travail et la production de documents de synthèse à destination des équipes éducatives ou des élèves, enfin l’animation des échanges et des réflexions entre les partenaires du système éducatif, les parents, les jeunes, les décideurs locaux et les responsables économiques.
 
@@ -3087,7 +2909,6 @@ Depuis 2002, la VAE permet à toute personne ayant trois années d’expérience
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 66 -->
 
 Le dispositif de VAE connaît depuis sa mise en œuvre en 2002 une croissance importante des effectifs d’usagers qui en bénéficient. En 2003, 83.561 personnes ont été accueillies et informées par les DAVA, 15.162 ont bénéficié d’un conseil et d’un accompagnement personnalisé et 14.374 ont déposé une demande de validation des acquis. Près de la moitié d’entre elles ont obtenu un diplôme et près de 40 % une partie d’un diplôme.
 
@@ -3157,7 +2978,6 @@ Elle touche chaque année plus de 50 % des personnels concernés.
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 67 -->
 
 - Circulaire n° 2001-150 du 27 juillet 2001 relative à l’accompagnement de l’entrée dans le métier et à la formation continue des enseignants des premier et second degrés et des personnels d’éducation et d’orientation.
 
@@ -3213,12 +3033,9 @@ La conduite de la politique pédagogique au service de la réussite de tous les 
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 68 -->
-
-###### Les personnels de direction et d’administration des établissements
 
 <!-- tableau id=p068-t138 pages=68 -->
-Les personnels de direction et d’administration des établissements
+- **Titre** : Les personnels de direction et d’administration des établissements
 
 |  | 2002-2003 | 2003-2004 | 2004-2005 |
 | --- | --- | --- | --- |
@@ -3227,18 +3044,16 @@ Les personnels de direction et d’administration des établissements
 | › Personnels administratifs | 32.602 | 32.965 | 33.343 |
 | ›› dont CAT A. | 5.683 | 5.767 | 5.814 |
 | TOTAL | 45.599 | 46.157 | 46.635 |
-<!-- /tableau -->
 
-Source : MEN-DEP L’inspection du 2nd degré
+- **Source** : MEN-DEP L’inspection du 2nd degré
+<!-- /tableau -->
 
 En charge de l’encadrement pédagogique sur le territoire académique, les inspecteurs appartenant aux corps des inspecteurs d’académie - inspecteurs pédagogiques régionaux (IA-IPR) et à celui des inspecteurs de l’éducation nationale enseignement technique et général (IEN-ET/EG) remplissent trois missions principales. Ils participent au pilotage pédagogique, ils veillent à la qualité et à l’efficacité de l’enseignement et participent à la gestion individualisée des personnels.
 
 C’est l’observation directe des pratiques pédagogiques qui est au centre de leur activité ; elle est la condition de leur action de contrôle et d’évaluation et nourrit leur action de conseil et d’animation.
 
-###### Potentiel de pilotage
-
 <!-- tableau id=p068-t091 pages=68 -->
-Potentiel de pilotage
+- **Titre** : Potentiel de pilotage
 
 |  | 2003-2004 | 2004-2005 |
 | --- | --- | --- |
@@ -3246,9 +3061,9 @@ Potentiel de pilotage
 | Nb d’IEN (ET et EG) | 525 | 573 |
 | Nb d’IEN IO | 104 | 109 |
 | TOTAL | 1.631 | 1.704 |
-<!-- /tableau -->
 
-Source : MEN-DEP
+- **Source** : MEN-DEP
+<!-- /tableau -->
 
 - Politique réglementaire
 
@@ -3300,16 +3115,15 @@ Le réemploi concerne les enseignants inaptes définitivement à l’enseignemen
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 69 -->
 
 <!-- tableau id=p069-t078 pages=69 -->
 | Enseignants du 2nd degré | Effectifs concernés 2004-2005 | Effectifs concernés 2004-2005 |
 | --- | --- | --- |
 |  | Réadaptation | 1.175 |
 |  | Réemploi | 466 |
-<!-- /tableau -->
 
-Source : MEN-DEP
+- **Source** : MEN-DEP
+<!-- /tableau -->
 
 - Références réglementaires :
 
@@ -3329,9 +3143,9 @@ Les personnels exercent ces nouvelles fonctions en administration centrale, en s
 |  | 2004-2005 |
 | --- | --- |
 | Nombre d’enseignants du second degré mis à disposition | 323 |
-<!-- /tableau -->
 
-Source : MEN-DESCO
+- **Source** : MEN-DESCO
+<!-- /tableau -->
 
 Les fonctionnaires mis à disposition en application des articles 41 à 44 de la loi n° 84-16 du 11 janvier 1984 relèvent des dispositions du titre 1er du décret n° 85-986 du 16 septembre 1985 relatif au régime particulier de certaines positions des fonctionnaires de l’Etat.
 
@@ -3363,7 +3177,6 @@ L'ampleur et la complexité de ce programme ont conduit à définir huit objecti
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 70 -->
 
 Ces objectifs portent d'abord sur les prestations éducatives en elles-mêmes, leurs impacts, leurs caractéristiques, leurs débouchés :
 
@@ -3403,7 +3216,6 @@ Cet objectif implique toutes les étapes et structures de formation et se tradui
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 71 -->
 
 - en LP amener tous les élèves au premier niveau de formation / qualification reconnu (niveau V) et conduire au niveau bac (baccalauréat professionnel ou baccalauréat technologique) au moins 75 % des élèves de seconde professionnelle,
 
@@ -3419,10 +3231,8 @@ Une attention particulière est portée aux compétences acquises au terme de la
 
 Enfin, la prise en compte des engagements européens est intégrée à travers les indicateurs relatifs aux niveaux de formation atteint à l’issue de l’enseignement secondaire, de la progression de la formation scientifique et technique des filles et aux compétences acquises en langue étrangère.
 
-###### Indicateur n° 1 : Taux d’accès au baccalauréat
-
 <!-- tableau id=p071-t394 pages=71 -->
-Indicateur n° 1 : Taux d’accès au baccalauréat
+- **Titre** : Indicateur n° 1 : Taux d’accès au baccalauréat
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3448,12 +3258,9 @@ Cette déclinaison rend compte de la diversité des voies de formation emprunté
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 72 -->
-
-###### Indicateur n° 2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
 
 <!-- tableau id=p072-t097 pages=72 -->
-Indicateur n° 2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
+- **Titre** : Indicateur n° 2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3476,10 +3283,8 @@ Les origines sociales sont définies à partir de la nomenclature des PCS (Profe
 
 Cet indicateur conjoncturel mesure le taux d'accès d'une population fictive. Il ne s'agit pas du taux d'accès pour une véritable génération qui ne peut être calculé que lorsque les jeunes de cette génération ont atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès véritable d'une génération. En l'absence de bases de données par PCS, sont utilisées les données sur les élèves en 6ème sept ans auparavant. Les répartitions par PCS des différentes populations sont donc estimées par la répartition en 6ème. Il existe donc un biais si la structure des professions des parents évolue entre les classes de 6ème et de terminale.
 
-###### Indicateur n° 3 : Taux de sorties au niveaux VI et V bis.
-
 <!-- tableau id=p072-t468 pages=72 -->
-Indicateur n° 3 : Taux de sorties au niveaux VI et V bis.
+- **Titre** : Indicateur n° 3 : Taux de sorties au niveaux VI et V bis.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3504,12 +3309,9 @@ Les flux annuels de sortants calculés aux niveaux VI-Vbis sont, à l'échelle n
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 73 -->
-
-###### Indicateur n° 4 : Proportion d’une classe d’âge obtenant le brevet.
 
 <!-- tableau id=p073-t097 pages=73 -->
-Indicateur n° 4 : Proportion d’une classe d’âge obtenant le brevet.
+- **Titre** : Indicateur n° 4 : Proportion d’une classe d’âge obtenant le brevet.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3539,10 +3341,8 @@ Selon les dispositions de la loi d’orientation et de programme pour l’avenir
 
 Ces informations pourront être rapprochées des indications comparables au niveau européen.
 
-###### Indicateur n° 5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
-
 <!-- tableau id=p073-t464 pages=73 -->
-Indicateur n° 5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
+- **Titre** : Indicateur n° 5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3567,12 +3367,9 @@ Le principe d'appréciation via les épreuves du brevet des collèges des compé
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 74 -->
-
-###### Indicateur n° 6 : Proportion d’élèves ayant atteint dans une langue étrangère le niveau B1 du cadre européen commun de référence, en fin de collège.
 
 <!-- tableau id=p074-t107 pages=74 -->
-Indicateur n° 6 : Proportion d’élèves ayant atteint dans une langue étrangère le niveau B1 du cadre européen commun de référence, en fin de collège.
+- **Titre** : Indicateur n° 6 : Proportion d’élèves ayant atteint dans une langue étrangère le niveau B1 du cadre européen commun de référence, en fin de collège.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3596,10 +3393,8 @@ Cet indicateur rapportera donc le nombre d'élèves ayant obtenu en fin de coll�
 
 Les données seront extraites du système d'information du second degré, en cours d'actualisation (Sconet) ; l'indicateur devrait être disponible pour le PLF 2010.
 
-###### Indicateur n° 7 : Proportion d’élèves ayant obtenu, au terme de leur scolarité au collège, le niveau 2 du brevet informatique et internet (B2i)
-
 <!-- tableau id=p074-t446 pages=74 -->
-Indicateur n° 7 : Proportion d’élèves ayant obtenu, au terme de leur scolarité au collège, le niveau 2 du brevet informatique et internet (B2i)
+- **Titre** : Indicateur n° 7 : Proportion d’élèves ayant obtenu, au terme de leur scolarité au collège, le niveau 2 du brevet informatique et internet (B2i)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3621,10 +3416,8 @@ L'application Sconet (système d'information du 2nd degré) qui sera généralis
 
 Cet indicateur sera donc disponible en 2006 pour le PLF 2008 (1ère estimation sur enquête) puis à partir des systèmes d’information, fin 2007 pour le PLF 2009.
 
-###### Indicateur n° 8 : Taux de réussite au Brevet
-
 <!-- tableau id=p074-t722 pages=74 -->
-Indicateur n° 8 : Taux de réussite au Brevet
+- **Titre** : Indicateur n° 8 : Taux de réussite au Brevet
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3633,7 +3426,6 @@ Indicateur n° 8 : Taux de réussite au Brevet
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 75 -->
 
 ###### Précisions méthodologiques :
 
@@ -3643,10 +3435,8 @@ Indicateur n° 8 : Taux de réussite au Brevet
 
 - Il s'agit d'un indicateur provisoire destiné à pallier le manque d'information sur les niveau de compétences atteints en fin de collège mais compte tenu de la mobilité de nombreux élèves entre les systèmes public et privé, il ne peut être calculé que sur tous les candidats quelle que soit leur provenance. Il rapporte le nombre d'admis au diplôme national du brevet à l'effectif des candidats présents à l'examen (x100).
 
-###### Indicateur n° 9 : Pourcentage de jeunes en difficulté de lecture aux tests passés lors de la JAPD (journée d’appel de préparation à la défense).
-
 <!-- tableau id=p075-t231 pages=75 -->
-Indicateur n° 9 : Pourcentage de jeunes en difficulté de lecture aux tests passés lors de la JAPD (journée d’appel de préparation à la défense).
+- **Titre** : Indicateur n° 9 : Pourcentage de jeunes en difficulté de lecture aux tests passés lors de la JAPD (journée d’appel de préparation à la défense).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3672,10 +3462,8 @@ La fiabilité de l'indicateur est liée notamment à la fréquentation de la JAP
 
 A compter de janvier 2004, une nouvelle épreuve, élaborée par la DEP, a été mise en place afin de rendre les entretiens proposés aux jeunes mieux adaptés aux différents types de difficultés qu'ils rencontrent, et ceci avec le souci de proposer ces entretiens à une proportion plus importante de jeunes. La comparaison des résultats de 2004 avec les précédents n'a donc aucune validité.
 
-###### Indicateur n° 10 : Proportion d’élèves entrés en 2nde GT et obtenant un baccalauréat général ou technologique.
-
 <!-- tableau id=p075-t667 pages=75 -->
-Indicateur n° 10 : Proportion d’élèves entrés en 2nde GT et obtenant un baccalauréat général ou technologique.
+- **Titre** : Indicateur n° 10 : Proportion d’élèves entrés en 2nde GT et obtenant un baccalauréat général ou technologique.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3691,16 +3479,13 @@ o Champ : public, France métro + DOM.
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 76 -->
 
 Cet indicateur, qui cherche à mettre en évidence l’efficacité de la formation dispensée au cours de l’ensemble du second cycle du secondaire ne sera calculé que sur le champ public+privé, au bout de 3 ans au moins de suivi de cohorte, la distinction entre le secteur public et le secteur privé n’ayant pas de sens en raison des flux existants entre ces deux secteurs. Il est à créer ; son calcul au niveau national, lié à une fiabilisation du numéro de l’élève et à l’autorisation de la CNIL, n’ayant pu jusqu’alors être effectué.
 
 Une première estimation d’une valeur nationale de référence devrait être fournie pour le PLF 2008 à partir d’un travail avec les académies (qui calculent déjà ce type d’indicateur).
 
-###### Indicateur n° 11 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
-
 <!-- tableau id=p076-t207 pages=76 -->
-Indicateur n° 11 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
+- **Titre** : Indicateur n° 11 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3718,10 +3503,8 @@ Indicateur n° 11 : Proportion d’élèves de BEP obtenant le baccalauréat pro
 
 Une première estimation d’une valeur nationale de référence devrait pouvoir être fournie pour le PLF 2008 à partir d’un travail avec les académies (qui calculent déjà ce type d’indicateur).
 
-###### Indicateur n° 12 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel
-
 <!-- tableau id=p076-t434 pages=76 -->
-Indicateur n° 12 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel
+- **Titre** : Indicateur n° 12 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3742,10 +3525,8 @@ Après la terminale BEP, 55,4% des élèves choisissent de préparer un baccalau
 
 Indicateur disponible en janvier n pour l'année n-1. L’année 2004 correspond aux élèves inscrits en terminale BEP en 2003-2004 s’orientant à la rentrée 2004 vers le baccalauréat professionnel.
 
-###### Indicateur n° 13 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
-
 <!-- tableau id=p076-t725 pages=76 -->
-Indicateur n° 13 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
+- **Titre** : Indicateur n° 13 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3754,7 +3535,6 @@ Indicateur n° 13 : Proportion d’élèves en classes terminales des filières 
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 77 -->
 
 ###### Précisions méthodologiques :
 
@@ -3764,10 +3544,8 @@ Indicateur n° 13 : Proportion d’élèves en classes terminales des filières 
 
 - Il s’agit du rapport entre le nombre d’élèves inscrits dans les classes terminales des filières scientifiques et techniques de la voie générale (série S) et de la voie technologique (séries STI et STL) et les effectifs des classes de terminales générales et technologiques.
 
-###### Indicateur n° 14 : Proportion de filles en classes terminales des filières scientifiques et techniques.
-
 <!-- tableau id=p077-t224 pages=77 -->
-Indicateur n° 14 : Proportion de filles en classes terminales des filières scientifiques et techniques.
+- **Titre** : Indicateur n° 14 : Proportion de filles en classes terminales des filières scientifiques et techniques.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3784,10 +3562,8 @@ Indicateur n° 14 : Proportion de filles en classes terminales des filières sci
 
 Il est calculé en rapportant le nombre de filles inscrites dans les classes aux effectifs totaux (filles + garçons) de ces mêmes classes il est à interpréter en prenant également en compte la progression du poids des effectifs de ces classes dans l'ensemble des classes terminales.
 
-###### Indicateur n° 15 : Proportion d’élèves apprenant l’allemand
-
 <!-- tableau id=p077-t452 pages=77 -->
-Indicateur n° 15 : Proportion d’élèves apprenant l’allemand
+- **Titre** : Indicateur n° 15 : Proportion d’élèves apprenant l’allemand
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3817,7 +3593,6 @@ La mise à jour annuelle peut se faire en janvier suivant la rentrée. L'année 
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 78 -->
 
 ###### Objectif n° 2 (du point de vue du citoyen et de l’usager) : Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers.
 
@@ -3837,10 +3612,8 @@ Les indicateurs retenus ont pour but de vérifier l’impact de l’action mise 
 
 - scolariser des élèves présentant un handicap ou un trouble de la santé invalidant en aménageant les conditions de leur scolarité.
 
-###### Indicateur n° 1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques.
-
 <!-- tableau id=p078-t407 pages=78 -->
-Indicateur n° 1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques.
+- **Titre** : Indicateur n° 1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3861,10 +3634,8 @@ en français en mathématiques
 
 Pour aider à l'interprétation de cet indicateur, le commentaire présentera l’évolution des valeurs moyennes en ZEP-REP et hors ZEP-REP.
 
-###### Indicateur n° 2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-REP.
-
 <!-- tableau id=p078-t633 pages=78 -->
-Indicateur n° 2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-REP.
+- **Titre** : Indicateur n° 2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-REP.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3877,7 +3648,6 @@ Indicateur n° 2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-R
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 79 -->
 
 o Sources des données : MENESR - DEP.
 
@@ -3895,10 +3665,8 @@ Il est construit comme suit :
 
 Les pourcentages a et b ne peuvent  être calculés que pour les seuls candidats et admis sous statut scolaire.
 
-###### Indicateur n° 3 : Ecart des taux d’encadrement (E/D) en ZEP-REP et hors ZEP-REP.
-
 <!-- tableau id=p079-t300 pages=79 -->
-Indicateur n° 3 : Ecart des taux d’encadrement (E/D) en ZEP-REP et hors ZEP-REP.
+- **Titre** : Indicateur n° 3 : Ecart des taux d’encadrement (E/D) en ZEP-REP et hors ZEP-REP.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3919,10 +3687,8 @@ Il s’agit ici de rendre compte de l’effort de compensation fait en direction
 
 ###### L'indicateur est donc calculé par différence entre les taux d'encadrement (E/D) en ZEP/REP et hors ZEP/REP : a-b a : E/D = (nombre d'élèves en ZEP/REP / nombre de divisions en ZEP/REP )* 100 b : E/D = (nombre d'élèves hors ZEP/REP / nombre de divisions hors ZEP/REP )* 100
 
-###### Indicateur n° 4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
-
 <!-- tableau id=p079-t617 pages=79 -->
-Indicateur n° 4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
+- **Titre** : Indicateur n° 4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3940,7 +3706,6 @@ Indicateur n° 4 : Proportion d’élèves primo arrivants non francophones pass
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 80 -->
 
 Il s'agit d'un indicateur à construire à partir du système d’information du second degré en cours d’actualisation ; pour le moment, ces élèves et leur parcours sont difficilement repérables dans les bases actuelles.
 
@@ -3952,10 +3717,8 @@ Il s'agit d'un indicateur à construire à partir du système d’information du
 
 Cet indicateur devrait être renseigné à compter du PLF 2008.
 
-###### Indicateur n° 5 : Proportion d’élèves handicapés parmi les élèves du 2nd degré.
-
 <!-- tableau id=p080-t241 pages=80 -->
-Indicateur n° 5 : Proportion d’élèves handicapés parmi les élèves du 2nd degré.
+- **Titre** : Indicateur n° 5 : Proportion d’élèves handicapés parmi les élèves du 2nd degré.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3988,12 +3751,9 @@ Les indicateurs qui suivent ont été retenus pour mettre en relief l’impact d
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 81 -->
-
-###### Indicateur n° 1 : Proportion d’apprentis dans les formations en apprentissage des lycées.
 
 <!-- tableau id=p081-t097 pages=81 -->
-Indicateur n° 1 : Proportion d’apprentis dans les formations en apprentissage des lycées.
+- **Titre** : Indicateur n° 1 : Proportion d’apprentis dans les formations en apprentissage des lycées.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4016,10 +3776,8 @@ Recueil des données :
 
 - Dénominateur : Enquête DEP, situation au 31 décembre. Un questionnaire papier est envoyé à tous les CFA afin d'obtenir une répartition des apprentis par âge, diplôme préparé, origine scolaire. L’enquête DEP ,est actuellement en train d'être basculée en un système d'information individuel sur la formation des apprentis qui devrait permettre à terme de recenser l’ensemble des apprentis en EPLE.
 
-###### Indicateur n° 2 : Taux d’obtention d’une certification (CAP, BEP, Bac pro, BTS) à l’issue d’une formation par apprentissage.
-
 <!-- tableau id=p081-t365 pages=81 -->
-Indicateur n° 2 : Taux d’obtention d’une certification (CAP, BEP, Bac pro, BTS) à l’issue d’une formation par apprentissage.
+- **Titre** : Indicateur n° 2 : Taux d’obtention d’une certification (CAP, BEP, Bac pro, BTS) à l’issue d’une formation par apprentissage.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4039,10 +3797,8 @@ Champ : public, France métro + DOM.
 
 Indicateur à construire. Il sera disponible à compter du PLF 2008.
 
-###### Indicateur n° 3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
-
 <!-- tableau id=p081-t574 pages=81 -->
-Indicateur n° 3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
+- **Titre** : Indicateur n° 3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4061,14 +3817,11 @@ Indicateur n° 3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 82 -->
 
 - Taux de réussite = nombre d'admis / nombre de présents à l'examen *100 - Écart en points = taux de réussite des apprentis (%) - taux de réussite des scolaires (%).
 
-###### Indicateur n° 4 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI).
-
 <!-- tableau id=p082-t149 pages=82 -->
-Indicateur n° 4 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI).
+- **Titre** : Indicateur n° 4 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4110,16 +3863,13 @@ Quant à l’accès à l’enseignement supérieur, c’est la suite logique de 
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 83 -->
 
 L’enseignement supérieur court (STS, IUT) constituant une prolongation « naturelle » des formations technologiques du secondaire, ce quatrième objectif stratégique a pour objectif intermédiaire de donner aux détenteurs de baccalauréats technologiques une priorité d’accès aux sections de technicien supérieur mises en place dans les lycées.
 
 Les indicateurs qui suivent ont donc vocation à mettre en évidence les suites effectives de la scolarité secondaire.
 
-###### Indicateur n° 1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
-
 <!-- tableau id=p083-t176 pages=83 -->
-Indicateur n° 1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
+- **Titre** : Indicateur n° 1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4138,10 +3888,8 @@ Du fait des différentes sources exploitées, existent des risques de doubles co
 
 En juin 2005, le taux provisoire pour 2004 est de 81,7% .Les données du ministère de la santé et du ministère de l’agriculture n'étaient pas disponibles à cette date.
 
-###### Indicateur n° 2 : Taux de poursuite des bacheliers technologiques en STS.
-
 <!-- tableau id=p083-t419 pages=83 -->
-Indicateur n° 2 : Taux de poursuite des bacheliers technologiques en STS.
+- **Titre** : Indicateur n° 2 : Taux de poursuite des bacheliers technologiques en STS.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4162,10 +3910,8 @@ Indicateur n° 2 : Taux de poursuite des bacheliers technologiques en STS.
 
 pas disponible à cette date.
 
-###### Indicateur n° 3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
-
 <!-- tableau id=p083-t668 pages=83 -->
-Indicateur n° 3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
+- **Titre** : Indicateur n° 3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4180,7 +3926,6 @@ Indicateur n° 3 : Proportion de jeunes en situation d’emploi 7 mois après le
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 84 -->
 
 -L'indicateur est établi en rapportant le nombre des sortants de lycée en emploi (aidé ou non) à l'ensemble des sortants de lycée (hors ceux qui poursuivent des études), 7 mois après leur sortie du lycée.
 
@@ -4200,10 +3945,8 @@ L’éducation et la formation tout au long de la vie » sont à la fois une vol
 
 Le système éducatif, qui participe depuis longtemps à la formation continue des adultes, adapte et diversifie ses modes d’intervention en fonction de l’évolution des besoins et des droits des individus comme de celle des dispositifs définis par les départements ministériels compétents ; c’est pourquoi les deux indicateurs retenus approchent ce domaine d’action sous des angles complémentaires en s’intéressant, d’une, part à l’activité « classique » de formation du réseau des GRETA et, d’autre part, à l’impact de la contribution du système éducatif (accueil, information, accompagnement personnalisé) au dispositif de validation des acquis de l’expérience auquel les adultes ont de plus en plus recours.
 
-###### Indicateur n° 1 : Taux de certification des bénéficiaires du dispositif VAE.
-
 <!-- tableau id=p084-t411 pages=84 -->
-Indicateur n° 1 : Taux de certification des bénéficiaires du dispositif VAE.
+- **Titre** : Indicateur n° 1 : Taux de certification des bénéficiaires du dispositif VAE.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4231,7 +3974,6 @@ La nature même de l’acte éducatif donne aux enseignants une importance primo
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 85 -->
 
 ###### o suivre attentivement les enseignants dans leur exercice professionnel : c'est l'objet notamment des inspections qui
 
@@ -4247,10 +3989,8 @@ faire, renforcer l’efficience du potentiel de remplacement.
 
 Les indicateurs retenus concernent ces trois préoccupations.
 
-###### Indicateur n° 1 : Proportion d’enseignants inspectés au cours de cinq dernières années
-
 <!-- tableau id=p085-t250 pages=85 -->
-Indicateur n° 1 : Proportion d’enseignants inspectés au cours de cinq dernières années
+- **Titre** : Indicateur n° 1 : Proportion d’enseignants inspectés au cours de cinq dernières années
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4273,10 +4013,8 @@ Indicateur n° 1 : Proportion d’enseignants inspectés au cours de cinq derni�
 
 A partir de l’année scolaire 2004/2005, sont prévues une remontée des données académiques et une exploitation nationale.
 
-###### Indicateur n° 2 : Part du volume de formation consacrée aux priorités nationales.
-
 <!-- tableau id=p085-t528 pages=85 -->
-Indicateur n° 2 : Part du volume de formation consacrée aux priorités nationales.
+- **Titre** : Indicateur n° 2 : Part du volume de formation consacrée aux priorités nationales.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4299,12 +4037,9 @@ La valeur de cet indicateur est liée au nombre de priorités retenues chaque an
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 86 -->
-
-###### Indicateur n° 3 : Taux de remplacement (des congés pour maladie ou maternité)
 
 <!-- tableau id=p086-t097 pages=86 -->
-Indicateur n° 3 : Taux de remplacement (des congés pour maladie ou maternité)
+- **Titre** : Indicateur n° 3 : Taux de remplacement (des congés pour maladie ou maternité)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4319,10 +4054,8 @@ Indicateur n° 3 : Taux de remplacement (des congés pour maladie ou maternité)
 
 - Cet indicateur mesure le nombre de journées d’absence effectivement remplacées par rapport au nombre total de journées d’absence ayant fait l’objet d’une demande de remplacement (absences égales ou supérieures à 15 jours).
 
-###### Indicateur n° 4 : Taux de rendement du remplacement
-
 <!-- tableau id=p086-t268 pages=86 -->
-Indicateur n° 4 : Taux de rendement du remplacement
+- **Titre** : Indicateur n° 4 : Taux de rendement du remplacement
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4357,12 +4090,9 @@ Les indicateurs retenus portent sur ces différentes dimensions de l’aménagem
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 87 -->
-
-###### Indicateur n° 1 : Nombre d’académies bénéficiant d’une dotation équilibrée
 
 <!-- tableau id=p087-t097 pages=87 -->
-Indicateur n° 1 : Nombre d’académies bénéficiant d’une dotation équilibrée
+- **Titre** : Indicateur n° 1 : Nombre d’académies bénéficiant d’une dotation équilibrée
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4395,10 +4125,8 @@ Les académies pour lesquelles l'écart à la dotation théorique est supérieur
 
 Pour une plus grande équité entre les académies, l’objectif prioritaire est de ramener les écarts de dotation dans une fourchette de + ou – 2 %.
 
-###### Indicateur n° 2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
-
 <!-- tableau id=p087-t581 pages=87 -->
-Indicateur n° 2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
+- **Titre** : Indicateur n° 2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4419,14 +4147,11 @@ Indicateur n° 2 : Part du potentiel d’enseignement consacrée à l’activit�
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 88 -->
 
 en heures selon le rendement horaires des emplois constaté dans les bases académiques (« bases-relais »), les heures, heures supplémentaires effectives (HSE), sont exprimées en heures supplémentaires année (HSA).
 
-###### Indicateur n° 3 : Pourcentage d’heures d’enseignement non assurées
-
 <!-- tableau id=p088-t149 pages=88 -->
-Indicateur n° 3 : Pourcentage d’heures d’enseignement non assurées
+- **Titre** : Indicateur n° 3 : Pourcentage d’heures d’enseignement non assurées
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4454,10 +4179,8 @@ Les causes des heures d'enseignement non assurées sont :
 
 Le taux de réponse passe de 76% en 2003 à 84% en 2004, la structure des répondants respecte la structure de l'échantillon.
 
-###### Indicateur n° 4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
-
 <!-- tableau id=p088-t524 pages=88 -->
-Indicateur n° 4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
+- **Titre** : Indicateur n° 4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4479,7 +4202,6 @@ Cet indicateur est décomposé en deux sous indicateurs portant sur deux catégo
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 89 -->
 
 - La taille des EPLE, qui rentre dans l'élaboration du numérateur de l'indicateur, prend en compte l'intégralité des élèves sous statut scolaire (hors ceux de la MGI), qu'ils soient scolarisés dans l'EPLE lui-même, dans ses sections ou dans ses annexes (ainsi, les élèves de SEGPA entrent dans le calcul de la taille des collèges).
 
@@ -4489,10 +4211,8 @@ Ces sous indicateurs sont donc calculés comme suit  :
 
 b :  Nombre de LP de moins de 200 élèves/ nombre total de LP.
 
-###### Indicateur n° 5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de moins de dix élèves ou moins
-
 <!-- tableau id=p089-t208 pages=89 -->
-Indicateur n° 5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de moins de dix élèves ou moins
+- **Titre** : Indicateur n° 5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de moins de dix élèves ou moins
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4519,16 +4239,13 @@ La valeur moyenne gommant des disparités significatives des sous indicateurs so
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 90 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p090-t240 pages=90 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4553,10 +4270,8 @@ La valeur moyenne gommant des disparités significatives des sous indicateurs so
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p090-t628 pages=90 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4570,14 +4285,13 @@ Emplois exprimés en ETPT et répartis par catégorie
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 91 -->
 
 <!-- tableau id=p091-t078 pages=91 -->
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Total |  | 478.803 | 477.605 | -1.198 | 26.942.045.634 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -4610,10 +4324,8 @@ Ce programme regroupe les rémunérations des personnels intervenant au titre de
 
 Hormis les instituteurs et instituteurs spécialisés affectés à ce programme, tous les enseignants relèvent de la catégorie A. Pour les personnels non enseignants, 16% environ appartiennent à la catégorie A , 23% à la catégorie B et 61% à la catégorie C.
 
-##### HYPOTHÈSES D’ENTREES - SORTIES
-
 <!-- tableau id=p091-t594 pages=91 -->
-HYPOTHÈSES D’ENTREES - SORTIES
+- **Titre** : HYPOTHÈSES D’ENTREES - SORTIES
 
 | Catégorie | Entrées | Sorties | Solde |
 | --- | --- | --- | --- |
@@ -4629,10 +4341,9 @@ Ces estimations sont fondées sur les prévisions de départ en retraite et les 
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 92 -->
 
 <!-- tableau id=p092-t119 pages=92 -->
-Coût annuel (en euros) par catégories d’emplois (Valeur du point 2006)
+- **Titre** : Coût annuel (en euros) par catégories d’emplois (Valeur du point 2006)
 
 | Catégorie | Entrants | Sortants | Moyen |
 | --- | --- | --- | --- |
@@ -4675,16 +4386,13 @@ Cette mesure vise à augmenter les possibilités de passage d’enseignants dans
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 93 -->
 
 ###### Mise en œuvre de la loi école : 46 M€
 
 L’utilisation de cette enveloppe sera déterminée en fonction des décisions prises dans le cadre de la mise en œuvre de la loi d’orientation. Elle permettra de financer notamment le remplacement de courte durée des enseignants absents.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p093-t185 pages=93 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -4733,7 +4441,6 @@ Les principales sont les suivantes (les montants indiqués correspondent à la p
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 94 -->
 
 - Prestations familiales et sociales (congé longue durée, congé de fin d’activité, capital-décès, allocation d’invalidité temporaire, prise en charge des accidents de service ou du travail, prise en charge des trajets domicile travail) : 222 M€
 
@@ -4752,7 +4459,7 @@ La dotation globale versée au Territoire de la Polynésie française contribue 
 Elle concerne donc les actions 1 : enseignement en collège, 2 : enseignement général et technologique en lycée , 3 : enseignement professionnel et 5 : post-baccalauréat.
 
 <!-- tableau id=p094-t429 pages=94 -->
-Le montant prévu pour 2006 s’élève à 7,7 M€, justifié par un taux moyen par élève de 304 € pour 25 660 élèves.
+- **Titre** : Le montant prévu pour 2006 s’élève à 7,7 M€, justifié par un taux moyen par élève de 304 € pour 25 660 élèves.
 
 | Action | Montant programmé en 2006 |
 | --- | --- |
@@ -4775,10 +4482,9 @@ Le montant prévu par le projet de loi de finances s’élève à 11,8 M€. Les
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 95 -->
 
 <!-- tableau id=p095-t091 pages=95 -->
-Répartition par action
+- **Titre** : Répartition par action
 
 | Personnels | Nombre indemnisés | Montant par agent | Total |
 | --- | --- | --- | --- |
@@ -4796,10 +4502,8 @@ Répartition par action
 
 ##### Action n° 01 : Enseignement en collège
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p095-t372 pages=95 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4814,10 +4518,8 @@ Crédits demandés pour 2006
 | Action n° 02 : Enseignement général et technologique en lycée |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p095-t614 pages=95 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4827,7 +4529,6 @@ Crédits demandés pour 2006
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 96 -->
 
 <!-- tableau id=p096-t092 pages=96 -->
 | Justification des éléments de la dépense par nature |
@@ -4836,10 +4537,8 @@ Crédits demandés pour 2006
 | Action n° 03 : Enseignement professionnel sous statut scolaire |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p096-t257 pages=96 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4861,10 +4560,8 @@ Cf. coûts synthétiques transversaux.
 
 ##### Action n° 04 : Apprentissage
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p096-t575 pages=96 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4880,16 +4577,13 @@ Les dépenses d’intervention consacrées à l’apprentissage permettent de fi
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 97 -->
 
 Le montant total des moyens qui sont consacrés à cette action est de 2,4 M€, soit un montant moyen de 100 € par élève apprenti (pour 24 000 apprentis concernés).
 
 ##### Action n° 05 : Enseignement post-baccalauréat en lycée
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p097-t187 pages=97 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4904,10 +4598,8 @@ Crédits demandés pour 2006
 | Action n° 06 : Besoins éducatifs particuliers |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p097-t404 pages=97 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4937,7 +4629,6 @@ Ce sont des structures organisées hors des murs des collèges, financées en pa
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 98 -->
 
 Le nombre d’ateliers relais en 2004 était de 80 pour un effectif d’élèves accueillis de 1 360.
 
@@ -4945,10 +4636,8 @@ Le coût moyen par élève d’un dispositif relais est pour l’Etat de 1 390 �
 
 ##### Action n° 07 : Aide à l’insertion professionnelle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p098-t236 pages=98 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4965,7 +4654,7 @@ Le dispositif d’aide à l’insertion professionnelle a pour objectif de facil
 Dans ce cadre les établissements scolaires, au titre de leur mission d’insertion, proposent à ces jeunes des mesures de formation et d’accompagnement personnalisées leur permettant d’obtenir les bases d’une qualification qui les conduira vers un emploi.
 
 <!-- tableau id=p098-t490 pages=98 -->
-En 2003, près de 5 000 actions de formation ont été proposées à des élèves de plus de 16 ans ayant quitté le système éducatif sans qualification :
+- **Titre** : En 2003, près de 5 000 actions de formation ont été proposées à des élèves de plus de 16 ans ayant quitté le système éducatif sans qualification :
 
 |  | % de l’action dans le dispositif MGI | % d’élèves accueillis |
 | --- | --- | --- |
@@ -4984,7 +4673,6 @@ Le dispositif « IPE » consiste à détacher de leur entreprise dans des établ
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 99 -->
 
 Actuellement, environ soixante-dix ingénieurs sont affectés dans vingt-quatre académies. Parmi les entreprises qui contribuent à ce dispositif, on peut citer : Thomson, Air-France, l'Aérospatiale, la SNECMA, France télécom, Schneider.
 
@@ -4992,10 +4680,8 @@ Le montant des crédits versés à cette association est de 1,4 M€.
 
 ##### Action n° 08 : Information et orientation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p099-t236 pages=99 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5010,10 +4696,8 @@ Crédits demandés pour 2006
 | Action n° 09 : Formation continue des adultes et validation des acquis de l’expérience |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p099-t478 pages=99 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5031,7 +4715,6 @@ La validation des acquis de l’expérience : La  loi du 17 janvier 2002 relativ
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 100 -->
 
 Les dispositifs académiques de validation des acquis (DAVA) organisent, la plupart du temps en liaison avec les GIP académiques de formation continue, des actions d’information, de conseil et d’appui aux candidats à la validation des acquis de l’expérience.
 
@@ -5049,10 +4732,8 @@ Les crédits consacrés à la formation des adultes sont principalement alloués
 
 ##### Action n° 10 : Formation des personnels enseignants et d’orientation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p100-t486 pages=100 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5072,7 +4753,6 @@ les plans académiques de formation : les formations proposées aux personnels e
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 101 -->
 
 La formation continue constitue un levier stratégique pour accompagner les orientations prioritaires de la politique éducative et contribuer ainsi au pilotage de la pédagogie.
 
@@ -5086,10 +4766,8 @@ Le projet de loi de finances pour 2006 prévoit l’inscription d’une dotation
 
 ##### Action n° 11 : Remplacement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p101-t332 pages=101 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5099,10 +4777,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 12 : Pilotage, administration et encadrement pédagogique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p101-t453 pages=101 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5126,16 +4802,13 @@ Il est prévu en 2006 de rembourser à la collectivité de Mayotte 0,3 M€.
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 102 -->
 
 Le projet de loi de finances de 2006 finance l’impact de la hausse de la valeur du point sur les crédits de rémunérations couverts par ces subventions.
 
 ##### Action n° 13 : Personnels en situations diverses
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p102-t187 pages=102 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5145,10 +4818,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 14 : Subventions globalisées aux EPLE
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p102-t308 pages=102 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5184,7 +4855,6 @@ Les crédits pédagogiques imputés sur cette action concernent trois types d’
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 103 -->
 
 ###### Subventions aux collèges et aux établissements régionaux d’enseignement adapté (EREA):
 
@@ -5222,12 +4892,9 @@ En 2006, l’Etat finance 3,3 M€ à ce titre.
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 104 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p104-t125 pages=104 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5235,21 +4902,18 @@ En 2006, l’Etat finance 3,3 M€ à ce titre.
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 27.790.376.346 |  | 27.790.376.346 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 105 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-### Consolidation des emplois
-
 <!-- tableau id=p105-t250 pages=105 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -5262,10 +4926,8 @@ Consolidation des emplois
 
 Les données présentées concernent l’exercice 2003 car les seuls chiffres connus à ce jour sont ceux des comptes financiers 2003. Les emplois rémunérés par l’opérateur pour 2005 et 2006 sont estimatifs.
 
-#### Tableau des emplois des opérateurs – année 2003
-
 <!-- tableau id=p105-t434 pages=105 -->
-Tableau des emplois des opérateurs – année 2003
+- **Titre** : Tableau des emplois des opérateurs – année 2003
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -5291,7 +4953,6 @@ Ses missions sont notamment :
 
 <!-- p. 106 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 106 -->
 
 Le GIP est créé par convention constitutive entre ses membres, approuvée par le préfet du département et visée par le trésorier payeur général, pour une durée de six ans renouvelable.
 
@@ -5327,7 +4988,9 @@ Les GIP ne reçoivent pas de subventions pour charges de service public
 
 #### Exécution 2003
 
-<!-- tableau id=p106-t595 pages=106 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p106-t595 pages=106 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Exécution 2003
@@ -5337,8 +5000,9 @@ Exécution 2003
 | 26 111 | 18 460 | - | 27 574 | 72 145 |
 <!-- /tableau -->
 
-<!-- tableau id=p106-t695 pages=106 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p106-t695 pages=106 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -5347,12 +5011,9 @@ Dépenses de l’opérateur
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 107 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p107-t102 pages=107 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  |  | Exécution 2003 |
 | --- | --- | --- |
@@ -5365,7 +5026,6 @@ Les données présentées concernent l’exercice 2003 car seuls les chiffres co
 
 <!-- p. 108 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 108 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -5435,12 +5095,9 @@ LA RECHERCHE
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 109 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p109-t106 pages=109 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -5486,7 +5143,6 @@ Action « Information et orientation ». Cette action regroupe les crédits dest
 
 <!-- p. 110 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 110 -->
 
 Action « Remplacement ». Les moyens inscrits sur cette action ont pour objet de satisfaire dans les EPLE les besoins de remplacement à l’année (ou en cours d’année) correspondant à des postes d’enseignement non pourvus ainsi que les besoins de suppléance des professeurs temporairement absents.
 
@@ -5536,7 +5192,6 @@ Une fois isolés, les crédits consacrés aux missions d’inspection ont été 
 
 <!-- p. 111 -->
 <!-- entete-page: PLF 2006 Programme 141 : Enseignement scolaire public du second degré -->
-<!-- pied-page: 111 -->
 
 - des actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Post-baccalauréat en lycée » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du 2nd degré » ;
 
@@ -5558,7 +5213,6 @@ Les crédits destinés aux missions des personnels exerçant des fonctions admin
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 113 -->
 
 # Programme 230 :
 
@@ -5566,16 +5220,13 @@ Les crédits destinés aux missions des personnels exerçant des fonctions admin
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 114 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p114-t244 pages=114 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5587,10 +5238,8 @@ Autorisations d’engagement
 | Totaux |  | 4.230.650.840 | 50.409.604 | 1.624.762.415 | 5.905.822.859 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p114-t421 pages=114 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5604,14 +5253,11 @@ Crédits de paiement
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 115 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p115-t174 pages=115 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -5623,10 +5269,8 @@ Autorisations d’engagement
 | Totaux | 5.214.430.818 | 57.667.860 | 1.380.016.134 | 6.652.114.812 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p115-t351 pages=115 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -5640,12 +5284,9 @@ Crédits de paiement
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 116 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p116-t131 pages=116 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5666,14 +5307,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 117 -->
 
 #### Évaluation des dépenses fiscales2
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p117-t180 pages=117 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p117-t180 pages=117 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -5686,14 +5325,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 118 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 118 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p118-t222 pages=118 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5719,7 +5355,6 @@ Action n°05 (47,27%)
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 119 -->
 
 ### Présentation du programme
 
@@ -5789,12 +5424,9 @@ Prolongeant l’acte pédagogique assuré par l’enseignement mais contribuant 
 
 <!-- p. 120 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 120 -->
-
-###### Les personnels d'éducation
 
 <!-- tableau id=p120-t149 pages=120 -->
-Les personnels d'éducation
+- **Titre** : Les personnels d'éducation
 
 |  | 2002-2003 | 2003-2004 | 2004-2005 |
 | --- | --- | --- | --- |
@@ -5803,9 +5435,9 @@ Les personnels d'éducation
 | Maîtres d'internat - surveillants d'externats | 50.743 | 35.974 | 24.712 |
 | Aides-éducateurs | 55.770 | 28.190 | 14.782 |
 | TOTAL | 117.535 | 97.725 | 88.006 |
-<!-- /tableau -->
 
-Source : MEN-DEP Parallèlement, divers dispositifs sont mis en place pour apporter des réponses éducatives et prévenir les phénomènes de déviance ou contribuer à une meilleure insertion scolaire des élèves. L’objectif assigné par la nation est clair : l’école doit être un lieu duquel la violence est exclue.
+- **Source** : MEN-DEP Parallèlement, divers dispositifs sont mis en place pour apporter des réponses éducatives et prévenir les phénomènes de déviance ou contribuer à une meilleure insertion scolaire des élèves. L’objectif assigné par la nation est clair : l’école doit être un lieu duquel la violence est exclue.
+<!-- /tableau -->
 
 ###### École ouverte
 
@@ -5869,7 +5501,6 @@ charte et circulaire n° 2003-008 du 23-1-2003.
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 121 -->
 
 ##### Action n° 02 : Santé scolaire
 
@@ -5883,18 +5514,16 @@ La prise en compte de la santé des élèves concerne l’ensemble de la communa
 
 Elle s’appuie plus spécifiquement sur la mission de promotion de la santé qu’assurent les médecins et les infirmières de l’éducation nationale.
 
-###### Les personnels de santé
-
 <!-- tableau id=p121-t321 pages=121 -->
-Les personnels de santé
+- **Titre** : Les personnels de santé
 
 |  | 2001-2002 | 2002-2003 | 2003-2004 | 2004-2005 |
 | --- | --- | --- | --- | --- |
 | Médecins | 1.244 | 1.392 | 1.402 | 1.383 |
 | › Personnels infirmiers | 5.622 | 6.108 | 6.229 | 6.220 |
-<!-- /tableau -->
 
-Source : MEN-DEP L’action relative à la santé scolaire porte particulièrement sur les points suivants :
+- **Source** : MEN-DEP L’action relative à la santé scolaire porte particulièrement sur les points suivants :
+<!-- /tableau -->
 
 - repérage, dépistage, diagnostic pour une prévention précoce des troubles, notamment psychiques, susceptibles d’entraver les apprentissages, - facilitation de l’accès aux soins pour les élèves, - formation aux premiers secours des élèves et des personnels, - développement de l’éducation à la sexualité, - éducation nutritionnelle, éducation au goût et éducation à la consommation, - prévention des conduites à risque , - contribution à la protection de l’enfance en danger, - aide à l’intégration des élèves handicapés ou malades.
 
@@ -5944,7 +5573,6 @@ Dans chacun de ces domaines très sensibles, des repères sont indispensables au
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 122 -->
 
 ##### Action n° 03 : Accompagnement des élèves handicapés
 
@@ -6000,7 +5628,6 @@ politique sociale : bourses, fonds sociaux #…, - évaluation des situations à
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 123 -->
 
 ###### Du repérage à la prise en charge des élèves en difficultés sociales
 
@@ -6015,7 +5642,7 @@ Le service social en faveur des élèves est en outre conseiller de l’institut
 Les bourses de collège et de lycée sont une aide à la scolarité destinée aux familles les plus défavorisées pour leur permettre d’assurer les frais de scolarité de leurs enfants. Elles sont attribuées en fonction des ressources et des charges des familles.
 
 <!-- tableau id=p123-t368 pages=123 -->
-Les bourses en 2004-2005
+- **Titre** : Les bourses en 2004-2005
 
 | Bénéficiaires | Montant de la bourse | % de bénéficiaires |
 | --- | --- | --- |
@@ -6025,16 +5652,16 @@ Les bourses en 2004-2005
 <!-- /tableau -->
 
 <!-- tableau id=p123-t453 pages=123 -->
-Source : MEN-DESCO Différentes primes peuvent compléter les bourses des lycéens (de LP et de LEGT) en fonction de leur scolarité :
+- **Titre** : Source : MEN-DESCO Différentes primes peuvent compléter les bourses des lycéens (de LP et de LEGT) en fonction de leur scolarité :
 
 | Types de primes | Montant annuel |
 | --- | --- |
 | Primes d’entrée en classe de 2nde, 1ère ou terminale | 213,43 € |
 | › Primes à la qualification : préparation d’un CAP ou d’un BEP | 428,55 € |
 | › Prime d’équipement pour les boursiers de 1ère année de certaines formations | 336 € |
-<!-- /tableau -->
 
-Source : MEN-DESCO Bourses au mérite
+- **Source** : MEN-DESCO Bourses au mérite
+<!-- /tableau -->
 
 Depuis la rentrée 2000, des bourses au mérite peuvent venir compléter l’attribution d’une bourse de lycée. Elles ont permis en 2003-2004 à environ 30 000 élèves, boursiers pendant leur scolarité en collège et ayant eu de bons résultats au diplôme du brevet des collèges, de poursuivre, dans de bonnes conditions, une scolarité jusqu’au baccalauréat. Ce dispositif repose sur le double objectif d’aider des élèves et leurs familles et d’accompagner
 
@@ -6072,7 +5699,6 @@ apprentissages et facilitent le travail des élèves, notamment de ceux qui renc
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 124 -->
 
 Si la qualité de ces conditions de vie relève principalement de la responsabilité des collectivités locales, qui seront définitivement compétentes dans ce domaine en 2009, l’Etat y contribue encore dans les établissements publics locaux d’enseignement (EPLE) par la mise en place de personnels TOS et l’organisation de leurs activités :
 
@@ -6128,7 +5754,6 @@ Certains d'entre eux peuvent aussi être traduits et faire sens au niveau des é
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 125 -->
 
 Bien que très riches et diversifiés, l’appareil statistique, les outils d’évaluation et les systèmes d’information en vigueur ne permettent pas encore de disposer de tous les indicateurs retenus. Mais des évolutions sont d’ores et déjà amorcées pour rendre les informations disponibles au cours des prochaines années.
 
@@ -6148,10 +5773,8 @@ Pour sa part, afin de promouvoir et soutenir chez les élèves des comportements
 
 Les indicateurs retenus devraient permettre de vérifier l’évolution de deux types de non-respect de l’école aussi symboliques que concrètement significatifs : l’absentéisme et les manifestations de violence.
 
-###### Indicateur n° 1 : Taux d’absentéisme des élèves.
-
 <!-- tableau id=p125-t418 pages=125 -->
-Indicateur n° 1 : Taux d’absentéisme des élèves.
+- **Titre** : Indicateur n° 1 : Taux d’absentéisme des élèves.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6183,16 +5806,13 @@ Il s'agit de moyennes dont le niveau et l'évolution doivent être interprétés
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 126 -->
 
 Pour le second degré, ces sous indicateurs pourront être construits à partir de données exhaustives - incluant les DOM - (et éventuellement amélioré) après mise en place de SCONet et de logiciels de suivi des absences associés à SCONet dans l'ensemble des établissements publics du second degré.
 
 Le sous indicateur relatif au premier degré le sera en fonction de l’avancement de la mise en place du système d’information du 1er degré (en cours de construction).
 
-###### Indicateur n° 2 : Proportions d’actes de violence grave signalés.
-
 <!-- tableau id=p126-t186 pages=126 -->
-Indicateur n° 2 : Proportions d’actes de violence grave signalés.
+- **Titre** : Indicateur n° 2 : Proportions d’actes de violence grave signalés.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6238,16 +5858,13 @@ La loi (cf. Code de l’éducation article 541-1) fait obligation à l’institu
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 127 -->
 
 Diverses actions concourent à cette prévention, l'indicateur choisi porte sur l'une d'elles, l'opération "lycée non fumeur" développée en application des directives données pour la mise en œuvre du programme quinquennal de prévention et d'éducation relatif à la santé des élèves (Circulaire n°2003-210 du 1er décembre 2003 : BO n°46 du 11 décembre 2003) et rappelées dans la circulaire n° 2005-067 du 15-4-2005 : préparation de la rentrée scolaire 2005 (BO n° 18 du 5 mai 2005).
 
 Les deux indicateurs retenus, nécessairement partiels, ne peuvent évidemment pas rendre compte de toutes les composantes qualitatives des actions menées par les professionnels de la santé particulièrement mais aussi, souvent, avec le concours des équipes pédagogiques et/ou d'autres partenaires , au développement desquelles les responsables opérationnels comme les acteurs en contact avec les élèves doivent continuent à s'attacher  : au cœur des pratiques professionnelles des personnels de santé, elles peuvent aussi avoir toute leur place dans les projets d'école ou d'établissement.
 
-###### Indicateur n° 1 : Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année.
-
 <!-- tableau id=p127-t227 pages=127 -->
-Indicateur n° 1 : Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année.
+- **Titre** : Indicateur n° 1 : Proportion d’élèves ayant bénéficié du bilan de santé dans leur 6ème année.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6266,10 +5883,8 @@ Les données actuellement disponibles concernant le nombre d'élèves ayant bén
 
 Pour plus de fiabilité, cet Indicateur sera dès que possible reconstruit à partir du système d’information du premier degré en cours de mise au point. Les premières données, relatives à l’année 2006-2007, seront disponibles dans le PAP annexé au PLF 2008.
 
-###### Indicateur n° 2 : Pourcentage de lycées "non-fumeur".
-
 <!-- tableau id=p127-t483 pages=127 -->
-Indicateur n° 2 : Pourcentage de lycées "non-fumeur".
+- **Titre** : Indicateur n° 2 : Pourcentage de lycées "non-fumeur".
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6294,7 +5909,6 @@ Cette formation au sens des responsabilités qui contribue au développement de 
 
 <!-- p. 128 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 128 -->
 
 Les indicateurs retenus cherchent à cerner l’atteinte de cet objectif par deux angles d’approche complémentaires, nécessairement sélectifs puisque ne mettant en relief  # qu'une partie du champ des possibles ; ils s’intéressent :
 
@@ -6302,10 +5916,8 @@ Les indicateurs retenus cherchent à cerner l’atteinte de cet objectif par deu
 
 - d’autre part, au développement du sport scolaire qui participe de l’apprentissage et de l’exercice de la vie collective.
 
-###### Indicateur n° 1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS).
-
 <!-- tableau id=p128-t240 pages=128 -->
-Indicateur n° 1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS).
+- **Titre** : Indicateur n° 1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS).
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6327,10 +5939,8 @@ Les premières données devraient être disponibles pour le PLF 2008.
 
 Pour le PLF 2007, une enquête spécifique, plus exhaustive que l'actuelle pourra être conduite.
 
-###### Indicateur n° 2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
-
 <!-- tableau id=p128-t480 pages=128 -->
-Indicateur n° 2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
+- **Titre** : Indicateur n° 2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6359,7 +5969,6 @@ procède à la remontée des résultats des élections qui se sont déroulées d
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 129 -->
 
 Dénominateur = nombre de lycéens inscrits sur les listes électorales de l'ensemble des établissements publics pour chacune des 3 catégories (LEGT, LP, EREA, les lycées polyvalents étant comptabilisés avec les LEGT).
 
@@ -6369,10 +5978,8 @@ La comparaison des taux de participation permet tout de même de donner une indi
 
 Une légère augmentation globale des taux de participation aux élections des représentants lycéens aux CVL peut être notée depuis 2002 ; ce qui  témoigne d'une relative implantation de cette instance dans les établissements. Dans les lycées professionnels, malgré un léger tassement, cette participation est sensiblement plus importante que dans les lycées d'enseignement généraux et technologiques. En revanche, le faible taux de réponse des EREA ne permet pas d'affirmer que les résultats constatés sont significatifs et représentatifs.
 
-###### Indicateur n° 3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
-
 <!-- tableau id=p129-t281 pages=129 -->
-Indicateur n° 3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
+- **Titre** : Indicateur n° 3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6410,7 +6017,6 @@ Les indicateurs retenus soulignent donc des composantes particulièrement signif
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 130 -->
 
 - repérer et suivre les élèves en difficulté sociale (action 4) : si les personnels d'assistance sociale sont évidemment centraux dans le repérage et le suivi de ces élèves, l'étroitesse de leurs relations avec les autres membres des équipes pédagogiques est un facteur d'efficacité indéniable, d'où l'importance de l'insertion de ces personnels dans la vie des établissements.
 
@@ -6418,10 +6024,8 @@ Les indicateurs retenus soulignent donc des composantes particulièrement signif
 
 Les deux derniers indicateurs sont focalisés sur les ZEP et REP, compte tenu des proportions de populations défavorisées plus fortes dans les établissements qui en relèvent que dans les autres.
 
-###### Indicateur n° 1 : Proportion d’élèves handicapés bénéficiant d’un accompagnement par un auxiliaire de vie scolaire.
-
 <!-- tableau id=p130-t265 pages=130 -->
-Indicateur n° 1 : Proportion d’élèves handicapés bénéficiant d’un accompagnement par un auxiliaire de vie scolaire.
+- **Titre** : Indicateur n° 1 : Proportion d’élèves handicapés bénéficiant d’un accompagnement par un auxiliaire de vie scolaire.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6445,10 +6049,8 @@ Les élèves accompagnés par des AVS collectifs n’ayant pas été comptabilis
 
 Ces indicateurs pourront être à terme construits à partir des systèmes d’information en cours de rénovation pour le second degré et en cours de mise en place pour le premier degré.
 
-###### Indicateur n° 2 : Pourcentage des fonds sociaux utilisés par les établissements en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
-
 <!-- tableau id=p130-t600 pages=130 -->
-Indicateur n° 2 : Pourcentage des fonds sociaux utilisés par les établissements en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
+- **Titre** : Indicateur n° 2 : Pourcentage des fonds sociaux utilisés par les établissements en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6465,7 +6067,6 @@ Indicateur n° 2 : Pourcentage des fonds sociaux utilisés par les établissemen
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 131 -->
 
 - Cet indicateur, à construire, rapproche deux pourcentages :
 
@@ -6477,10 +6078,8 @@ A terme, les informations relatives à la consommation des crédits par les EPLE
 
 Les premières données seront disponibles pour le PLF 2007.
 
-###### Indicateur n° 3 : Proportion de personnels d’assistance sociale exerçant en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
-
 <!-- tableau id=p131-t260 pages=131 -->
-Indicateur n° 3 : Proportion de personnels d’assistance sociale exerçant en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
+- **Titre** : Indicateur n° 3 : Proportion de personnels d’assistance sociale exerçant en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6505,16 +6104,13 @@ Insatisfaisant tel qu'il peut être calculé actuellement, cet indicateur devrai
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 132 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p132-t240 pages=132 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6530,10 +6126,8 @@ Insatisfaisant tel qu'il peut être calculé actuellement, cet indicateur devrai
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p132-t483 pages=132 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6542,7 +6136,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Personnels administratif, technique et de service |  |  | 95.356 | 92.723 |  | -2.633 |  | 2.905.846.097 |
 |  | Total |  | 135.601 | 131.783 |  | -3.818 |  | 4.082.390.333 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -6559,7 +6153,6 @@ La diminution des moyens en personnel du programme à hauteur de 3 818 ETPT reco
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 133 -->
 
 - la transformation de mises à disposition de personnels auprès d’associations ou d’autres organismes en situations de détachement (-2 ETPT) ;
 
@@ -6588,7 +6181,7 @@ Ce programme regroupe les rémunérations des personnels titulaires, stagiaires,
 S’agissant des personnels de ce programme, les chiffres d’entrées-sorties sont peu significatifs. La mise en œuvre de la décentralisation confère aux collectivités locales la compétence en matière de recrutement des personnels ouvriers et de service des EPLE. Pour ce qui concerne les maîtres d’internat ou surveillants d’externat, qui sont des personnels contractuels, leurs départs sont remplacés par des assistants d’éducation recrutés par les EPLE, qui ne sont pas compris dans le périmètre des crédits de titre 2 du programme.
 
 <!-- tableau id=p133-t508 pages=133 -->
-Coût annuel (en euros) par catégories d’emplois (Valeur du point 2006)
+- **Titre** : Coût annuel (en euros) par catégories d’emplois (Valeur du point 2006)
 
 | Catégorie | Entrants | Sortants | Moyen |
 | --- | --- | --- | --- |
@@ -6604,7 +6197,6 @@ GVT solde du programme (progression de l’indice réel moyen ) : 0,25%. Les per
 
 <!-- p. 134 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 134 -->
 
 ##### Éléments salariaux
 
@@ -6630,10 +6222,8 @@ Amélioration des perspectives de promotion et du déroulement des carrières : 
 
 Cette mesure vise à augmenter les possibilités de passage dans les grades supérieurs des corps de fonctionnaires concernés.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p134-t547 pages=134 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -6653,7 +6243,6 @@ A titre indicatif, la décomposition des crédits de rémunération en 2006 devr
 
 <!-- p. 135 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 135 -->
 
 - Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) 2 513 M€
 
@@ -6689,10 +6278,8 @@ Les crédits de rémunérations du programme intègrent :
 
 Il est prévu une dotation de 5,3 M€ en 2006 pour prendre en charge les frais de déplacement des personnels itinérants de santé scolaire (action n° 02) et de l’action sociale (action n° 04) : médecins, infirmières, assistants sociaux et secrétaires médicaux. 9 440 agents itinérants sont concernés pour un coût moyen annuel de déplacement par agent de 565 € selon la répartition suivante :
 
-###### (en M€)
-
 <!-- tableau id=p135-t646 pages=135 -->
-(en M€)
+- **Titre** : (en M€)
 
 |  |  |
 | --- | --- |
@@ -6702,16 +6289,13 @@ Il est prévu une dotation de 5,3 M€ en 2006 pour prendre en charge les frais 
 
 <!-- p. 136 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 136 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Vie scolaire et éducation à la responsabilité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p136-t179 pages=136 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6750,7 +6334,6 @@ Créés par la loi 2003-400 du 30 avril 2003, les assistants d’éducation sont
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 137 -->
 
 Ils peuvent exercer leurs fonctions dans l’établissement qui les a recrutés, ou dans un ou plusieurs autres établissements ainsi que dans une ou plusieurs écoles. Depuis la mise en place de ce dispositif, les assistants d’éducation prennent progressivement le relais des maîtres d’internat et surveillants d’externat (MI-SE). Actuellement 37 000 assistants d’éducation sont présents dans les établissements scolaires. Ils sont affectés pour 10% dans les écoles et pour 90% dans les établissements de l’enseignement secondaire. Dans le second degré, le taux d’encadrement des élèves (hors élèves handicapés) à la rentrée 2006 sera de 5 assistants d’éducation ou MI-SE pour 1 000 élèves. Les assistants d’éducation sont rémunérés à l’indice minimum de la fonction publique 275.
 
@@ -6792,7 +6375,6 @@ Il convient d’ajouter également le coût d’indemnisation chômage des contr
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 138 -->
 
 ###### Subventions aux EPLE au titre de la vie collégienne et lycéenne (19,8 M€)
 
@@ -6826,10 +6408,8 @@ Sur l’action n° 01 du programme vie de l’élève, il est prévu de rembours
 
 ##### Action n° 02 : Santé scolaire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p138-t703 pages=138 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6839,7 +6419,6 @@ Crédits demandés pour 2006
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 139 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -6861,10 +6440,8 @@ En conséquence, l’Etat rembourse les prestations de santé scolaire dispensé
 
 ##### Action n° 03 : Accompagnement des élèves handicapés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p139-t500 pages=139 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6882,7 +6459,6 @@ Les crédits de formation des auxiliaires de vie scolaire (3,2M€) : La loi n°
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 140 -->
 
 ###### Les actions en faveur des élèves handicapés (20,1 M€) :
 
@@ -6900,10 +6476,8 @@ Le projet de loi de finances 2006 prévoit d’intégrer la revalorisation salar
 
 ##### Action n° 04 : Action sociale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p140-t483 pages=140 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6927,7 +6501,6 @@ Le code de l’éducation (articles L 531-1 et L531-4) prévoit l’attribution 
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 141 -->
 
 Bourses de collège : Attribuées en fonction des ressources et de la situation familiale, les bourses nationales de collège sont une aide destinée aux familles les plus défavorisées pour leur permettre d’assurer les frais de scolarité de leurs enfants (décret n°98-762 du 28 août 1998).
 
@@ -6963,7 +6536,6 @@ Remise de principe : Organisée par le décret n°63-629 du 26 juin 1963, la rem
 
 <!-- p. 142 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 142 -->
 
 Parallèlement aux aides attribuées sur critères définis nationalement, des enveloppes de fonds sociaux sont versées aux établissements pour apporter une aide exceptionnelle aux familles défavorisées qui en ont le plus besoin. Le chef d’établissement après consultation de la communauté éducative, décide des aides à accorder aux familles des élèves de son établissement.
 
@@ -6979,7 +6551,6 @@ Une subvention est versée aux Associations Régionales des Œuvres Educatives e
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 143 -->
 
 ###### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -6993,10 +6564,8 @@ Une subvention est versée aux Associations Régionales des Œuvres Educatives e
 
 ##### Action n° 05 : Accueil et service aux élèves
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p143-t262 pages=143 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7028,12 +6597,9 @@ Sur l’action 5 du programme vie de l’élève, il est prévu de rembourser en
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 144 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p144-t125 pages=144 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -7041,12 +6607,11 @@ Sur l’action 5 du programme vie de l’élève, il est prévu de rembourser en
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 5.905.822.859 |  | 5.905.822.859 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 145 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -7082,12 +6647,9 @@ Accueil et service aux élèves
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2006 Programme 230 : Vie de l’élève -->
-<!-- pied-page: 146 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p146-t106 pages=146 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -7118,7 +6680,6 @@ Ce programme se singularise dans la mesure où aucun de ses crédits n’est ven
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 147 -->
 
 # Programme 139 :
 
@@ -7126,16 +6687,13 @@ Ce programme se singularise dans la mesure où aucun de ses crédits n’est ven
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 148 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p148-t244 pages=148 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7154,10 +6712,8 @@ Autorisations d’engagement
 | Totaux |  | 6.076.165.810 | 2.170.331 | 967.359.565 | 7.045.695.706 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p148-t529 pages=148 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7178,14 +6734,11 @@ Crédits de paiement
 
 <!-- p. 149 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 149 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p149-t174 pages=149 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -7204,10 +6757,8 @@ Autorisations d’engagement
 | Totaux | 5.929.908.531 | 2.170.331 | 954.019.631 | 6.886.098.493 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p149-t459 pages=149 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -7228,12 +6779,9 @@ Crédits de paiement
 
 <!-- p. 150 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 150 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p150-t131 pages=150 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7254,14 +6802,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 151 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p151-t222 pages=151 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7308,7 +6853,6 @@ Action n°12 (3,81%)
 
 <!-- p. 152 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 152 -->
 
 ### Présentation du programme
 
@@ -7366,7 +6910,6 @@ trois autres s’intéressent au fonctionnement de l’appareil scolaire : fonct
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 153 -->
 
 ### Présentation des actions
 
@@ -7406,23 +6949,20 @@ Les enseignants peuvent exercer la fonction de directeur d’école, fonction re
 
 Selon la taille de l’école maternelle ou élémentaire concernée, ces directeurs bénéficient d’un quart de décharge (une journée par semaine), d’une demi-décharge ou d’une décharge complète.
 
-###### Evolution des effectifs en pré élementaire Privé sous contrat (FM+DOM, en milliers)
-
 <!-- tableau id=p153-t441 pages=153 -->
-Evolution des effectifs en pré élementaire Privé sous contrat (FM+DOM, en milliers)
+- **Titre** : Evolution des effectifs en pré élementaire Privé sous contrat (FM+DOM, en milliers)
 
 | Constats (*) › 2001 | Constats (*) › 2002 | Constats (*) › 2003 | Constats (*) › 2004 | Prévisions (*) › 2005 | Prévisions (*) › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 308,9 | 310,7 | 317,4 | 317,7 | 319,6 | 318, 0 |
-<!-- /tableau -->
 
-Source : MEN-DEP
+- **Source** : MEN-DEP
+<!-- /tableau -->
 
 Les compétences-clés en vue de la scolarisation secondaire concernent tous les savoirs et savoir-faire qui constituent les bases et les conditions des acquisitions ultérieures. Il en va ainsi, depuis toujours, des domaines de la langue française (expression et compréhension orales, lecture et production d’écrit) et des mathématiques ; c’est en voie de le devenir pour la première langue vivante étrangère et pour les nouvelles technologies qui constituent, comme le français et les mathématiques, des domaines constitutifs du socle commun exigible en fin de scolarité obligatoire. Ce socle commun comprend par ailleurs des éléments appartenant aux autres disciplines, pour lesquelles les apprentissages de l’école élémentaire ne constituent pas stricto sensu des conditions des apprentissages ultérieurs. Ces acquisitions ont néanmoins une importance reconnue en tant que repères culturels et pour développer la curiosité, la mémoire et des attitudes méthodologiques favorables au travail intellectuel.
 
 <!-- p. 154 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 154 -->
 
 L’école élémentaire prend en compte les difficultés et les rythmes d’apprentissage ; l’attention personnalisée portée à chaque élève permet d’organiser les adaptations nécessaires à ses progrès en particulier sous la forme d’un programme personnalisé de réussite éducative : à l’intérieur de la classe par un soutien adapté ou en relation avec un professionnel spécialisé si la nature et l’ampleur des difficultés requièrent des mesures spécifiques.
 
@@ -7460,17 +7000,15 @@ Ces enseignants peuvent exercer la fonction de directeur d’école, fonction re
 
 Selon la taille de l’école maternelle ou élémentaire concernée, ces directeurs bénéficient d’un quart de décharge (une journée par semaine), d’une demi-décharge ou d’une décharge complète.
 
-###### Evolution des effectifs en élementaire (Privé sous contrat, FM+DOM, en milliers)
-
 <!-- tableau id=p154-t223 pages=154 -->
-Evolution des effectifs en élementaire (Privé sous contrat, FM+DOM, en milliers)
+- **Titre** : Evolution des effectifs en élementaire (Privé sous contrat, FM+DOM, en milliers)
 
 | Constats (*) › 2001 | Constats (*) › 2002 | Constats (*) › 2003 | Constats (*) › 2004 | Prévisions (*) › 2005 | Prévisions (*) › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 559,1 | 557,4 | 562,1 | 563,7 | 569,3 | 577,8 |
-<!-- /tableau -->
 
-Source : MEN-DEP
+- **Source** : MEN-DEP
+<!-- /tableau -->
 
 Arrêté du 26 décembre 1996 relatif à l’organisation des enseignements du cycle d’orientation de collège (classe de troisième), modifié par l’arrêté du 2 juillet 2004 (applicable à partir de la rentrée scolaire 2005-2006) ;
 
@@ -7480,10 +7018,8 @@ Arrêté du 2 juillet 2004 relatif à l’organisation du cycle d’orientation 
 
 Les moyens mobilisés pour cette action, par l’Etat, sont uniquement des moyens d’enseignement (environ 41.700 ETP) donnant lieu à une dépense de rémunération.
 
-###### Le premier cycle privé sous contrat en 2004-2005 (FM + DOM)
-
 <!-- tableau id=p154-t557 pages=154 -->
-Le premier cycle privé sous contrat en 2004-2005 (FM + DOM)
+- **Titre** : Le premier cycle privé sous contrat en 2004-2005 (FM + DOM)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -7502,7 +7038,6 @@ Le premier cycle privé sous contrat en 2004-2005 (FM + DOM)
 
 <!-- p. 155 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 155 -->
 
 Source : MEN-DEP
 
@@ -7532,10 +7067,8 @@ Arrêté du 14 janvier 2004 modifié : organisation et horaires des classes de p
 
 Les moyens mobilisés pour cette action, par l’Etat, sont uniquement des moyens d’enseignement (environ 25.080 ETP) donnant lieu à une dépense de rémunération.
 
-###### Le second cycle général et technologique en 2004-2005 (FM + DOM, Privé sous contrat)
-
 <!-- tableau id=p155-t324 pages=155 -->
-Le second cycle général et technologique en 2004-2005 (FM + DOM, Privé sous contrat)
+- **Titre** : Le second cycle général et technologique en 2004-2005 (FM + DOM, Privé sous contrat)
 
 |  |  |  |
 | --- | --- | --- |
@@ -7552,9 +7085,9 @@ Le second cycle général et technologique en 2004-2005 (FM + DOM, Privé sous c
 | dont nombre de |  |  |
 | LEGT ayant des effectifs | entre 200 et 600 élèves | 455 |
 |  | > 600 élèves | 224 |
-<!-- /tableau -->
 
-Source : MEN-DEP
+- **Source** : MEN-DEP
+<!-- /tableau -->
 
 (1) Y compris 1ère BT et 1ère d’adaptation.
 
@@ -7570,7 +7103,6 @@ Elaborée en partenariat entre l’Etat et les régions, du plan régional de d�
 
 <!-- p. 156 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 156 -->
 
 Les formations de l’enseignement professionnel reposent sur une collaboration étroite avec les représentants des entreprises pour garantir leur professionnalité et faciliter l’insertion des élèves. Toutes comprennent des enseignements généraux qui s’articulent avec les enseignements professionnels, incluent des périodes en entreprise, privilégient la mise en projet et le travail en équipe dans le cadre de groupes à effectifs réduits, articulent formation et délivrance des diplômes grâce au contrôle en cours de formation.
 
@@ -7582,10 +7114,8 @@ Loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités loca
 
 Les moyens mobilisés pour cette action, par l’Etat, sont uniquement des moyens d’enseignement (environ 16.300 ETP) donnant lieu à une dépense de rémunération.
 
-###### Le second cycle professionnel en 2004-2005 (FM + DOM, privé sous contrat)
-
 <!-- tableau id=p156-t426 pages=156 -->
-Le second cycle professionnel en 2004-2005 (FM + DOM, privé sous contrat)
+- **Titre** : Le second cycle professionnel en 2004-2005 (FM + DOM, privé sous contrat)
 
 |  |  |  |
 | --- | --- | --- |
@@ -7613,9 +7143,9 @@ Le second cycle professionnel en 2004-2005 (FM + DOM, privé sous contrat)
 | › dont nombre de LP ayant des effectifs |  | < 200 élèves | 195 |
 | › |  | entre 200 et 600 élèves | 215 |
 | › |  | > à 600 élèves | 17 |
-<!-- /tableau -->
 
-Source : MEN-DEP
+- **Source** : MEN-DEP
+<!-- /tableau -->
 
 ##### Action n° 06 : Enseignement post-baccalauréat en lycée
 
@@ -7635,7 +7165,6 @@ Aux activités traditionnelles d’enseignement s’ajoutent, dans la filière s
 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 157 -->
 
 ###### Politique réglementaire
 
@@ -7661,10 +7190,8 @@ STS :
 
 Les moyens mobilisés pour cette action, par l’État, sont uniquement des moyens d’enseignement (environ 5.650 ETP) donnant lieu à une dépense de rémunération.
 
-###### Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
-
 <!-- tableau id=p157-t195 pages=157 -->
-Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
+- **Titre** : Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
 
 | Année scolaire | 1995 | 2000 - 2001 | 2001 - 2002 | 2002 - 2003 | 2003 - 2004 | 2004 - 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7672,9 +7199,9 @@ Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous cont
 | › dont CPGE | 10.181 | 9.508 | 9.719 | 9.901 | 10.171 | 10.100 |
 | › STS et assimilés (1) | 40.847 | 44.278 | 43.685 | 43.299 | 43.252 | 42.895 |
 | › Formations diverses post-bac (2) | 2.358 | 2.929 | 2.804 | 2.693 | 2.754 | 2.791 |
-<!-- /tableau -->
 
-Source : MEN-DEP - (France métropolitaine et DOM) (1) Section préparant aux BTS en 1an, BTS en 2 ans, BTS et DTS en 3 ans et DCESF, DMA et classes de mise à niveau.
+- **Source** : MEN-DEP - (France métropolitaine et DOM) (1) Section préparant aux BTS en 1an, BTS en 2 ans, BTS et DTS en 3 ans et DCESF, DMA et classes de mise à niveau.
+<!-- /tableau -->
 
 (2) DPECF, DECF, DNTS, DSAA, DESCF, préparations diverses post-bac, formations complémentaires post BTS.
 
@@ -7704,7 +7231,6 @@ Les SEGPA scolarisent des élèves – 4.002 élèves - dont les difficultés d�
 
 <!-- p. 158 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 158 -->
 
 ###### Intégration des primo arrivants
 
@@ -7754,7 +7280,6 @@ a) Forfait d’externat Les crédits alloués au titre du forfait d’externat (
 
 <!-- p. 159 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 159 -->
 
 60-745 du 28 juillet 1960 modifié relatif aux conditions financières de fonctionnement (personnel et matériel) des classes sous contrat d’association. Cette contribution, versée par élève et par an, est calculée par référence au coût d’un élève dans les classes correspondantes de l’enseignement public et majorée d’un pourcentage destiné à couvrir les charges sociales et fiscales afférentes à ce type de rémunérations.
 
@@ -7810,7 +7335,6 @@ L’article L. 914-1 du code de l’Education prévoit les dispositions suivante
 
 <!-- p. 160 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 160 -->
 
 L’obtention du diplôme de professorat des écoles est précédé d’une période de formation initiale dans un centre de formation pédagogique privé (CFPP).
 
@@ -7886,7 +7410,6 @@ Pour ce faire, les maîtres du privé sont pris en charge par le RETREP dès 55 
 
 <!-- p. 161 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 161 -->
 
 Le coût pour l’Etat de la prise en charge par le RETREP des maîtres du privé admis à la retraite a été, en 2004, de 240 M€.
 
@@ -7942,7 +7465,6 @@ Le choix de ces objectifs ne minimise pas l'intérêt des autres dimensions cons
 
 <!-- p. 162 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 162 -->
 
 Encore insuffisamment développés, les outils d’évaluation et les systèmes d’information en vigueur ne permettent pas de disposer de tous les indicateurs retenus. Mais des évolutions sont d’ores et déjà amorcées pour rendre les informations disponibles au cours des prochaines années.
 
@@ -7976,10 +7498,8 @@ Il s'agit là d'approches nouvelles à plusieurs titres :
 
 - l'attestation du niveau 1 du B2i (Brevet informatique et internet) est délivrée après évaluation de chaque élève selon un protocole fixé au niveau national.
 
-###### Indicateur n° 1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques.
-
 <!-- tableau id=p162-t658 pages=162 -->
-Indicateur n° 1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques.
+- **Titre** : Indicateur n° 1 : Proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et en mathématiques.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7994,7 +7514,6 @@ en français en mathématiques Précisions méthodologiques :
 
 <!-- p. 163 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 163 -->
 
 -Champ : privé sous contrat, France métro + DOM.
 
@@ -8008,10 +7527,8 @@ L'évaluation étant réalisée sur un échantillon d'élèves, sa valeur sera a
 
 L'interprétation des éventuelles évolutions de l'indicateur devra tenir compte de l'importance de l'intervalle de confiance évoqué ci-dessus.
 
-###### Indicateur n° 2 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard.
-
 <!-- tableau id=p163-t272 pages=163 -->
-Indicateur n° 2 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard.
+- **Titre** : Indicateur n° 2 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8032,10 +7549,8 @@ Les élèves du 1er degré pris en compte dans le calcul sont ceux inscrits dans
 
 Indicateur construit à partir du flux d’entrants en 6ème à la rentrée 2004 pour évaluer leur parcours en CM2 durant l’année scolaire 2003-2004. L’année 2003-2004 est rapportée dans le tableau à l’année 2004. L’indicateur est disponible en janvier.
 
-###### Indicateur n° 3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
-
 <!-- tableau id=p163-t585 pages=163 -->
-Indicateur n° 3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
+- **Titre** : Indicateur n° 3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8055,16 +7570,13 @@ Le principe de certification liée cadre européen de référence est encore plu
 
 <!-- p. 164 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 164 -->
 
 La mise en place du système de certification fondé sur le cadre européen de référence concernera d’abord les langues de l’Europe (allemand, anglais, basque, catalan, espagnol, italien, portugais), l'indicateur sera par conséquent calculé à partir des effectifs d'élèves apprenant par ces langues vivantes étrangères. Il sera calculé ainsi : Nombre d'élèves quittant l'école primaire avec une attestation du niveau A1 dans une des langues de l’Europe enseignées dans le 1er degré / nombre d'élèves quittant l'école primaire et ayant suivi l'enseignement d'une de ces langues au cycle 3 (x100).
 
 Cet indicateur dont le calcul s'appuiera sur le système d'information du 1er degré en cours de construction devrait être disponible pour le PLF 2010.
 
-###### Indicateur n° 4 : Proportion d’élèves apprenant l’allemand.
-
 <!-- tableau id=p164-t217 pages=164 -->
-Indicateur n° 4 : Proportion d’élèves apprenant l’allemand.
+- **Titre** : Indicateur n° 4 : Proportion d’élèves apprenant l’allemand.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8081,10 +7593,8 @@ Indicateur n° 4 : Proportion d’élèves apprenant l’allemand.
 
 Ces données sont recueillies actuellement par une enquête spécifique dont le taux de réponse est actuellement insuffisant, ce qui n’est pas sans conséquence sur la fiabilité des données recueillies. A terme, elles seront issues du système d’information du 1er degré en cours de construction : la mention des langues apprises par les élèves étant prévue dans la « base élèves » de ce futur système d’information.
 
-###### Indicateur n° 5 : Proportion d’élèves ayant atteint, à l’issue de la scolarité primaire, le niveau 1 du B2i (Brevet informatique et internet).
-
 <!-- tableau id=p164-t444 pages=164 -->
-Indicateur n° 5 : Proportion d’élèves ayant atteint, à l’issue de la scolarité primaire, le niveau 1 du B2i (Brevet informatique et internet).
+- **Titre** : Indicateur n° 5 : Proportion d’élèves ayant atteint, à l’issue de la scolarité primaire, le niveau 1 du B2i (Brevet informatique et internet).
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8108,7 +7618,6 @@ Dans un premier temps, cet indicateur sera calculé à partir des informations r
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 165 -->
 
 ###### Objectif n° 2 (du point de vue du citoyen) : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants.
 
@@ -8138,10 +7647,8 @@ Une attention particulière est portée aux compétences acquises au terme de la
 
 Enfin, la prise en compte des engagements européens est intégrée à travers les indicateurs relatifs aux niveaux de formation atteint à l’issue de l’enseignement secondaire, de la progression de la formation scientifique et technique des filles et aux compétences acquises en langue étrangère.
 
-###### Indicateur n° 1 : Taux d’accès au baccalauréat.
-
 <!-- tableau id=p165-t610 pages=165 -->
-Indicateur n° 1 : Taux d’accès au baccalauréat.
+- **Titre** : Indicateur n° 1 : Taux d’accès au baccalauréat.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8159,7 +7666,6 @@ Précisions méthodologiques :
 
 <!-- p. 166 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 166 -->
 
 - Il s'agit de la proportion de bacheliers dans une génération fictive de personnes qui auraient, à chaque âge, le taux de réussite observé l'année considérée. Ce nombre est obtenu en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d'âge sont différents selon la série de baccalauréat pour tenir compte de parcours scolaires différents.
 
@@ -8169,10 +7675,8 @@ Portant sur une classe d’âge, ce taux rend compte en fait des résultats de l
 
 Cette déclinaison rend compte de la diversité des voies de formation empruntées pour accéder à cette certification ainsi que des évolutions des équilibres entre elles. Exemple d'interprétation pour le baccalauréat général de la session 2004 en France métropolitaine : L'indicateur vaut 32%, cela signifie que si les taux de candidature et de réussite par âge observés à la session 2004 restaient inchangés à l'avenir, 32% de la génération des jeunes âgés de 15 ans en 2004 obtiendraient le baccalauréat général.
 
-###### Indicateur n° 2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
-
 <!-- tableau id=p166-t323 pages=166 -->
-Indicateur n° 2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
+- **Titre** : Indicateur n° 2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8195,10 +7699,8 @@ Les origines sociales sont définies à partir de la nomenclature des PCS (Profe
 
 Cet indicateur conjoncturel mesure le taux d'accès d'une population fictive. Il ne s'agit pas du taux d'accès pour une véritable génération qui ne peut être calculé que lorsque les jeunes de cette génération ont atteint 30 ans. En particulier si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d'accès véritable d'une génération. En l'absence de bases de données par PCS, sont utilisées les données sur les élèves en 6ème sept ans auparavant. Les répartitions par PCS des différentes populations sont donc estimées par la répartition en 6ème. Il existe donc un biais si la structure des professions des parents évolue entre les classes de 6ème et de terminale.
 
-###### Indicateur n° 3 : Taux de sorties aux niveaux VI et V bis.
-
 <!-- tableau id=p166-t694 pages=166 -->
-Indicateur n° 3 : Taux de sorties aux niveaux VI et V bis.
+- **Titre** : Indicateur n° 3 : Taux de sorties aux niveaux VI et V bis.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8211,7 +7713,6 @@ Indicateur n° 3 : Taux de sorties aux niveaux VI et V bis.
 
 <!-- p. 167 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 167 -->
 
 -Champ : formation secondaire sous statut d'apprenti et sous statut scolaire, sous tutelle du MENESR et du ministère de l'agriculture, public + privé, France métropolitaine + DOM.
 
@@ -8225,10 +7726,8 @@ Niveau VI : années intermédiaires du 1er cycle de l'enseignement secondaire (s
 
 Les flux annuels de sortants calculés aux niveaux VI-Vbis sont, à l'échelle nationale, de même ampleur que ceux fournis par l'enquête emploi et le panel d'élèves de la DEP, ce qui confirme la validité de cet indicateur.
 
-###### Indicateur n° 4 : Proportion d’une classe d’âge obtenant le brevet.
-
 <!-- tableau id=p167-t324 pages=167 -->
-Indicateur n° 4 : Proportion d’une classe d’âge obtenant le brevet.
+- **Titre** : Indicateur n° 4 : Proportion d’une classe d’âge obtenant le brevet.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8258,10 +7757,8 @@ Selon les dispositions de la Loi d’orientation et de programme pour l’avenir
 
 Ces informations pourront être rapprochées des indications comparables au niveau européen.
 
-###### Indicateur n° 5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mahématiques.
-
 <!-- tableau id=p167-t689 pages=167 -->
-Indicateur n° 5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mahématiques.
+- **Titre** : Indicateur n° 5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mahématiques.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8275,7 +7772,6 @@ Sources des données : MENESR – DEP.
 
 <!-- p. 168 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 168 -->
 
 Champ : privé sous contrat, France métro + DOM.
 
@@ -8287,10 +7783,8 @@ Le principe d’appréciation via les épreuves du brevet des collèges des comp
 
 Les premiers résultats seront donc disponibles pour le PLF 2009. Une première estimation sera tentée pour le PLF 2008.
 
-###### Indicateur n° 6 : Proportion d’élèves ayant atteint en langue étrangère le niveau B1 du cadre européen commun de référence en fin de collège .
-
 <!-- tableau id=p168-t260 pages=168 -->
-Indicateur n° 6 : Proportion d’élèves ayant atteint en langue étrangère le niveau B1 du cadre européen commun de référence en fin de collège .
+- **Titre** : Indicateur n° 6 : Proportion d’élèves ayant atteint en langue étrangère le niveau B1 du cadre européen commun de référence en fin de collège .
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8314,10 +7808,8 @@ Cet indicateur rapportera donc le nombre d'élèves ayant obtenu en fin de coll�
 
 Les données seront extraites du système d'information du second degré en cours d'actualisation (Sconet) ; l'indicateur devrait être disponible pour le PLF 2010.
 
-###### Indicateur n° 7 : Proportion d’élèves ayant obtenu au terme de leur scolarité au collège le niveau 2 du Brevet Informatique et Internet (B2i).
-
 <!-- tableau id=p168-t600 pages=168 -->
-Indicateur n° 7 : Proportion d’élèves ayant obtenu au terme de leur scolarité au collège le niveau 2 du Brevet Informatique et Internet (B2i).
+- **Titre** : Indicateur n° 7 : Proportion d’élèves ayant obtenu au terme de leur scolarité au collège le niveau 2 du Brevet Informatique et Internet (B2i).
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8337,7 +7829,6 @@ Indicateur n° 7 : Proportion d’élèves ayant obtenu au terme de leur scolari
 
 <!-- p. 169 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 169 -->
 
 calculé comme suit  : rapport (x100) du nombre d'élèves ayant, en fin de 3ème, une attestation du niveau 2 du B2i au nombre d'élèves de 3ème.
 
@@ -8345,10 +7836,8 @@ L'application Sconet (système d'information du 2nd degré) qui sera généralis
 
 Cet indicateur sera donc disponible en 2006 pour le PLF 2008 (1ère estimation sur enquête) puis à partir des systèmes d’information : fin 2007 pour le PLF 2009.
 
-###### Indicateur n° 8 : Proportion d’élèves entrés en 2nde GT et obtenant le baccalauréat général ou technologique.
-
 <!-- tableau id=p169-t202 pages=169 -->
-Indicateur n° 8 : Proportion d’élèves entrés en 2nde GT et obtenant le baccalauréat général ou technologique.
+- **Titre** : Indicateur n° 8 : Proportion d’élèves entrés en 2nde GT et obtenant le baccalauréat général ou technologique.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8372,10 +7861,8 @@ Indicateur à créer : ce calcul au niveau national lié à une autorisation de 
 
 Une première estimation d’une valeur nationale de référence devrait pouvoir être fournie pour le PLF 2008 à partir d’un travail avec les académies (qui calculent déjà ce type d’indicateur).
 
-###### Indicateur n° 9 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
-
 <!-- tableau id=p169-t462 pages=169 -->
-Indicateur n° 9 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
+- **Titre** : Indicateur n° 9 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8401,12 +7888,9 @@ Un travail avec les académies qui calculent déjà ce type d’indicateur pourr
 
 <!-- p. 170 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 170 -->
-
-###### Indicateur n° 10 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel (public+privé).
 
 <!-- tableau id=p170-t097 pages=170 -->
-Indicateur n° 10 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel (public+privé).
+- **Titre** : Indicateur n° 10 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel (public+privé).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8427,10 +7911,8 @@ Après la terminale BEP, 41,2% des élèves choisissent de préparer un baccalau
 
 Disponible en janvier n pour l'année n-1  ; l’année 2004 correspond aux élèves inscrits en terminale BEP en 2003-2004 s’orientant à la rentrée 2004 vers le baccalauréat professionnel.
 
-###### Indicateur n° 11 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
-
 <!-- tableau id=p170-t400 pages=170 -->
-Indicateur n° 11 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
+- **Titre** : Indicateur n° 11 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8445,10 +7927,8 @@ Indicateur n° 11 : Proportion d’élèves en classes terminales des filières 
 
 - Il s’agit du rapport entre le nombre d’élèves inscrits dans les classes terminales des filières scientifiques et techniques de la voie générale (série S) et de la voie technologique (séries STI et STL) et les effectifs des classes de terminales générales et technologiques.
 
-###### Indicateur n° 12 : Proportion de filles en classes terminales des filières scientifiques et techniques.
-
 <!-- tableau id=p170-t582 pages=170 -->
-Indicateur n° 12 : Proportion de filles en classes terminales des filières scientifiques et techniques.
+- **Titre** : Indicateur n° 12 : Proportion de filles en classes terminales des filières scientifiques et techniques.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8466,14 +7946,11 @@ o Sources des données : MENESR - DEP.
 
 <!-- p. 171 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 171 -->
 
 1b. Nombre de filles en classe de Terminale STI / Effectif des classes de Terminale STI 1c. Nombre de filles en classe de Terminale STL / Effectif des classes de Terminale STL Cet indicateur ne donne pas une image tout à fait exacte des choix d’orientation des élèves à cause de la perturbation liée aux taux de redoublement différents pour les garçons et pour les filles.
 
-###### Indicateur n° 13 : Proportion d’élèves apprenant l’allemand.
-
 <!-- tableau id=p171-t170 pages=171 -->
-Indicateur n° 13 : Proportion d’élèves apprenant l’allemand.
+- **Titre** : Indicateur n° 13 : Proportion d’élèves apprenant l’allemand.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8519,12 +7996,9 @@ Les indicateurs retenus ont pour but de vérifier l’impact de l’action mise 
 
 <!-- p. 172 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 172 -->
-
-###### Indicateur n° 1 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
 
 <!-- tableau id=p172-t107 pages=172 -->
-Indicateur n° 1 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
+- **Titre** : Indicateur n° 1 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8551,10 +8025,8 @@ En outre, le recensement de ces nouveaux élèves est difficile, dont certains n
 
 L’exploitation du système d’information du 2nd degré tel qu’il existe actuellement ne permet pas de mesurer précisément cet indicateur : seuls 5,7 % de primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge (plus ou moins deux ans) à l’issue d’un an au plus de scolarisation en structure spécifique pour l’année scolaire 2004-2005 sont repérés. Ceci s’explique en partie par le fait que de nombreux élèves ne sont pas accueillis en structure spécifique à temps plein. Ces derniers sont mal repérés dans le système d’information actuellement.
 
-###### Indicateur n° 2 : Proportion d’élèves handicapés intégrés parmi les élèves.
-
 <!-- tableau id=p172-t443 pages=172 -->
-Indicateur n° 2 : Proportion d’élèves handicapés intégrés parmi les élèves.
+- **Titre** : Indicateur n° 2 : Proportion d’élèves handicapés intégrés parmi les élèves.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8580,7 +8052,6 @@ Cet indicateur est donc construit comme suit : Nombre d’élèves handicapés (
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 173 -->
 
 Si la scolarité secondaire a pour objectif de donner à tous les élèves les moyens d’accéder à la culture et au savoir et de faciliter leur insertion professionnelle, elle doit aussi permettre aux jeunes soit de poursuivre leur formation, soit de s’insérer dans la vie active.
 
@@ -8594,10 +8065,8 @@ L’enseignement supérieur court (STS, IUT) constituant une prolongation « nat
 
 Les indicateurs qui suivent ont donc vocation à mettre en évidence les suites effectives de la scolarité secondaire.
 
-###### Indicateur n° 1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
-
 <!-- tableau id=p173-t266 pages=173 -->
-Indicateur n° 1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
+- **Titre** : Indicateur n° 1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8620,10 +8089,8 @@ Du fait des différentes sources exploitées, existent des risques de doubles co
 
 En juin 2005, le taux provisoire pour 2004 est de 81,7% : les données du ministère de la santé (DREES) et du ministère de l’agriculture n'étant pas disponibles à cette date.
 
-###### Indicateur n° 2 : Taux de poursuite des bacheliers technologiques en STS.
-
 <!-- tableau id=p173-t513 pages=173 -->
-Indicateur n° 2 : Taux de poursuite des bacheliers technologiques en STS.
+- **Titre** : Indicateur n° 2 : Taux de poursuite des bacheliers technologiques en STS.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8648,12 +8115,9 @@ En juin 2005, le taux provisoire pour 2004 est de 44.1 : les données des STS du
 
 <!-- p. 174 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 174 -->
-
-###### Indicateur n° 3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
 
 <!-- tableau id=p174-t107 pages=174 -->
-Indicateur n° 3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
+- **Titre** : Indicateur n° 3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8690,10 +8154,8 @@ suivre attentivement les enseignants dans leur exercice professionnel : c'est l'
 
 Les indicateurs retenus concernent ces deux préoccupations.
 
-###### Indicateur n° 1 : Proportion d’enseignants inspectés au cours des 5 dernières années.
-
 <!-- tableau id=p174-t608 pages=174 -->
-Indicateur n° 1 : Proportion d’enseignants inspectés au cours des 5 dernières années.
+- **Titre** : Indicateur n° 1 : Proportion d’enseignants inspectés au cours des 5 dernières années.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8711,12 +8173,9 @@ Indicateur n° 1 : Proportion d’enseignants inspectés au cours des 5 dernièr
 
 <!-- p. 175 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 175 -->
-
-###### Indicateur n° 2 : Taux de remplacement (des congés maladie ou maternité).
 
 <!-- tableau id=p175-t097 pages=175 -->
-Indicateur n° 2 : Taux de remplacement (des congés maladie ou maternité).
+- **Titre** : Indicateur n° 2 : Taux de remplacement (des congés maladie ou maternité).
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8736,16 +8195,13 @@ La construction de cet indicateur est liée à la mise en place actuelle d’une
 
 <!-- p. 176 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 176 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p176-t240 pages=176 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8768,10 +8224,8 @@ La construction de cet indicateur est liée à la mise en place actuelle d’une
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p176-t603 pages=176 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8780,12 +8234,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Enseignants stagiaires |  |  | 2.526 | 2.526 | 0 | 72.205.710 |
 |  | Total |  | 131.654 | 131.615 | -39 | 5.494.134.088 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 177 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 177 -->
 
 ##### Éléments sur les effets de structure
 
@@ -8800,7 +8253,7 @@ Ce programme regroupe les rémunérations des personnels enseignants intervenant
 - maîtres de l’enseignement privé (contractuels définitifs, provisoires, délégués auxiliaires ainsi que les professeurs de l’enseignement public exerçant dans les établissements privés)
 
 <!-- tableau id=p177-t283 pages=177 -->
-Coût annuel (en euros) par catégories d’emplois (Valeur du point 2006)
+- **Titre** : Coût annuel (en euros) par catégories d’emplois (Valeur du point 2006)
 
 | Catégorie | Entrants | Sortants | Moyen |
 | --- | --- | --- | --- |
@@ -8829,7 +8282,6 @@ Le montant de la cotisation employeur au compte d’affectation spéciale des pe
 
 <!-- p. 178 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 178 -->
 
 ##### PRINCIPALES MESURES CATÉGORIELLES
 
@@ -8849,10 +8301,8 @@ La mise en œuvre de cette enveloppe sera déterminée en fonction des décision
 
 Elle permettra de financer notamment le remplacement de courte durée des enseignants absents.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p178-t442 pages=178 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -8879,7 +8329,6 @@ A titre indicatif, la décomposition des crédits de rémunération en 2006 devr
 
 <!-- p. 179 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 179 -->
 
 - Rémunérations principales (traitement indiciaire, indemnité de résidence, bonification indiciaire, nouvelle bonification indiciaire, supplément familial de traitement, majoration DOM-TOM) : 3 860 M€
 - Indemnités dont les principales sont identiques à celles perçues par les personnels enseignants des 1er et 2nd degrés de l’enseignement public : 220 M€
@@ -8898,10 +8347,8 @@ Depuis le 1er septembre également, les mêmes maîtres et documentalistes bén�
 
 ##### Action n° 01 : Enseignement pré-élémentaire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p179-t486 pages=179 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8911,10 +8358,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 02 : Enseignement élémentaire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p179-t607 pages=179 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8924,10 +8369,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 03 : Enseignement en collège
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p179-t728 pages=179 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8937,14 +8380,11 @@ Crédits demandés pour 2006
 
 <!-- p. 180 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 180 -->
 
 ##### Action n° 04 : Enseignement général et technologique en lycée
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p180-t157 pages=180 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8954,10 +8394,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 05 : Enseignement professionnel sous statut scolaire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p180-t278 pages=180 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8967,10 +8405,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 06 : Enseignement post-baccalauréat en lycée
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p180-t399 pages=180 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8980,10 +8416,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 07 : Dispositifs spécifiques de scolarisation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p180-t520 pages=180 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8993,10 +8427,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 08 : Actions sociales en faveur des élèves
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p180-t642 pages=180 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -9006,7 +8438,6 @@ Crédits demandés pour 2006
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 181 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -9017,7 +8448,7 @@ Crédits demandés pour 2006
 Les élèves inscrits dans les collèges et lycées privés sous contrat bénéficient des dispositifs de bourses et de fonds sociaux dans les mêmes conditions que les élèves de l’enseignement public.
 
 <!-- tableau id=p181-t233 pages=181 -->
-Les crédits prévus pour 2006 s’élèvent à 62,4 M€ (AE = CP) au titre des bourses et à 5,6 M€ (AE = CP) au titre des fonds sociaux.
+- **Titre** : Les crédits prévus pour 2006 s’élèvent à 62,4 M€ (AE = CP) au titre des bourses et à 5,6 M€ (AE = CP) au titre des fonds sociaux.
 
 | Dispositif de bourses | Effectifs à la rentrée scolaire 2004-2005 | Montant | Coût prévisionnel 2006 |
 | --- | --- | --- | --- |
@@ -9044,14 +8475,11 @@ Les crédits prévus pour 2006 s’élèvent à 62,4 M€ (AE = CP) au titre des
 
 <!-- p. 182 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 182 -->
 
 ##### Action n° 09 : Fonctionnement des établissements
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p182-t147 pages=182 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -9101,7 +8529,6 @@ Le nombre d’emplois jeunes devrait passer de 600 à 400 entre le 1er janvier e
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 183 -->
 
 ###### Participation aux dépenses pédagogiques des établissements d’enseignement privés par parité avec les dépenses prévues dans l’enseignement public (15,5 M€)
 
@@ -9138,10 +8565,8 @@ La Polynésie française reçoit une subvention qui couvre la part « matériel 
 
 ##### Action n° 10 : Formation initiale et continue des enseignants
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p183-t604 pages=183 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -9157,7 +8582,6 @@ Crédits demandés pour 2006
 
 <!-- p. 184 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 184 -->
 
 L’article L 914-1 du code de l’éducation prévoit que les charges afférentes à la formation initiale et continue des maîtres de l’enseignement privé sont financées par l’État aux mêmes niveaux et dans les mêmes limites que ceux qui sont retenus pour la formation initiale et continue des maîtres de l’enseignement public.
 
@@ -9175,10 +8599,8 @@ Elle permettra de participer au financement des dépenses de fonctionnement et a
 
 ##### Action n° 11 : Remplacement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p184-t310 pages=184 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -9188,10 +8610,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 12 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p184-t431 pages=184 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -9213,12 +8633,9 @@ Une enveloppe de 2,2 M€ est prévue pour prendre en charge les frais de dépla
 
 <!-- p. 185 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 185 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p185-t125 pages=185 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -9226,12 +8643,11 @@ Une enveloppe de 2,2 M€ est prévue pour prendre en charge les frais de dépla
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 7.045.695.706 |  | 7.045.695.706 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 186 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 186 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -9287,12 +8703,9 @@ RECHERCHE UNIVERSITAIRE
 
 <!-- p. 187 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 187 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p187-t106 pages=187 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -9345,7 +8758,6 @@ Action « Soutien ». Cette action comprend les crédits destinés aux prestatio
 
 <!-- p. 188 -->
 <!-- entete-page: PLF 2006 Programme 139 : Enseignement privé du premier et du second degrés -->
-<!-- pied-page: 188 -->
 
 - Ventilation des crédits de l’action « Fonctionnement des établissements » : les crédits de cette action ont été ventilés au prorata du coût du forfait d’externat sur les actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Enseignement post-baccalauréat » et « Dispositifs spécifiques de scolarisation ».
 
@@ -9359,7 +8771,6 @@ Action « Soutien ». Cette action comprend les crédits destinés aux prestatio
 
 <!-- p. 189 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 189 -->
 
 # Programme 214 :
 
@@ -9367,16 +8778,13 @@ Action « Soutien ». Cette action comprend les crédits destinés aux prestatio
 
 <!-- p. 190 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 190 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p190-t244 pages=190 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9393,10 +8801,8 @@ Autorisations d’engagement
 | Totaux |  | 1.277.771.444 | 571.076.541 | 54.813.300 | 68.329.906 | 1.971.991.191 | 618.910 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p190-t495 pages=190 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9415,14 +8821,11 @@ Crédits de paiement
 
 <!-- p. 191 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 191 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p191-t174 pages=191 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9439,10 +8842,8 @@ Autorisations d’engagement
 | Totaux | 1.271.240.209 | 559.766.971 | 58.040.000 | 164.107.289 | 2.053.154.469 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p191-t424 pages=191 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9461,12 +8862,9 @@ Crédits de paiement
 
 <!-- p. 192 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 192 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p192-t131 pages=192 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9492,14 +8890,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 193 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 193 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p193-t222 pages=193 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9540,7 +8935,6 @@ Action n°10 (0,53%)
 
 <!-- p. 194 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 194 -->
 
 ### Présentation du programme
 
@@ -9618,7 +9012,6 @@ Ces actions sont les suivantes :
 
 <!-- p. 195 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 195 -->
 
 ### Présentation des actions
 
@@ -9672,7 +9065,6 @@ Cette action rassemble les crédits de rémunérations des inspections général
 
 <!-- p. 196 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 196 -->
 
 ##### Action n° 03 : Communication
 
@@ -9728,7 +9120,6 @@ Cette action regroupe les crédits de rémunération des personnels en charge de
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 197 -->
 
 -le développement d’une politique d'ouverture internationale des établissements scolaires et universitaires en œuvrant à la promotion de la mobilité et de l'enseignement international.
 
@@ -9780,7 +9171,6 @@ Les finalités de cette action sont de deux ordres :
 
 <!-- p. 198 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 198 -->
 
 -d’autre part, offrir aux établissements les conditions leur permettant d’exercer leurs missions.
 
@@ -9846,7 +9236,6 @@ Cette action regroupe les crédits d’organisation des examens de l’enseignem
 
 <!-- p. 199 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 199 -->
 
 ##### Action n° 10 : Transports scolaires
 
@@ -9898,7 +9287,6 @@ Dans la mesure où le programme soutien à la politique de l’éducation nation
 
 <!-- p. 200 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 200 -->
 
 Le premier objectif est d’éviter que des classes ne se retrouvent sans enseignant à la rentrée ou que des examens et concours soient annulés et reportés. Il s’agit de suivre le nombre de postes d’enseignants non pourvus à la rentrée scolaire et la durée moyenne de vacances de postes ainsi que le nombre d’épreuves d’examen et  concours annulées et reportées.
 
@@ -9906,10 +9294,8 @@ Par ailleurs, dans un souci de plus grande efficience, un objectif de maîtrise 
 
 Enfin, pour permettre la réalisation des grands rendez-vous de l’année scolaire, il est important que soit assurée une répartition équitable des moyens sur l’ensemble du territoire. Elle est mesurée par le taux de dispersion académique des emplois administratifs par rapport  à la moyenne nationale,  l’objectif étant de réduire les écarts de dotation entre académies compte tenu de leurs charges respectives.
 
-###### Indicateur n° 1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
-
 <!-- tableau id=p200-t234 pages=200 -->
-Indicateur n° 1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
+- **Titre** : Indicateur n° 1 : Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne de vacances de postes (enseignement public)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9927,10 +9313,8 @@ Indicateur n° 1 : Nombre de postes d’enseignants non pourvus à la rentrée s
 
 La durée moyenne de vacances de poste, exprimée en nombre de semaines, est le temps moyen nécessaire pour affecter un enseignant sur un poste non pourvu à la rentrée. Cet indicateur pour les enseignants du premier et du second degré est en cours de construction ; il sera disponible en 2006.
 
-###### Indicateur n° 2 : Nombre d’épreuves d’examens et de concours annulées et reportées et effectifs des candidats concernés
-
 <!-- tableau id=p200-t508 pages=200 -->
-Indicateur n° 2 : Nombre d’épreuves d’examens et de concours annulées et reportées et effectifs des candidats concernés
+- **Titre** : Indicateur n° 2 : Nombre d’épreuves d’examens et de concours annulées et reportées et effectifs des candidats concernés
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9950,14 +9334,11 @@ Indicateur n° 2 : Nombre d’épreuves d’examens et de concours annulées et 
 
 <!-- p. 201 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 201 -->
 
 - L’indicateur pour les examens du baccalauréat – toutes séries confondues – et pour les concours enseignants du premier degré n’est pas disponible. Pour les enseignants du second degré, l’indicateur porte sur les concours nationaux de recrutement, public et privé. Pour les personnels administratifs, il concerne les concours des corps à gestions nationale et déconcentrée. Indicateur renseigné par enquêtes.
 
-###### Indicateur n° 3 : Coût des examens des élèves et des concours de personnels par candidat présent
-
 <!-- tableau id=p201-t170 pages=201 -->
-Indicateur n° 3 : Coût des examens des élèves et des concours de personnels par candidat présent
+- **Titre** : Indicateur n° 3 : Coût des examens des élèves et des concours de personnels par candidat présent
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9979,10 +9360,8 @@ Indicateur n° 3 : Coût des examens des élèves et des concours de personnels 
 
 - Les dépenses constitutives du coût des concours comprennent l’indemnisation des frais de déplacement, la rémunération des membres de jury et les frais d’organisation. Données de l’enquête SICEC (système d’information relatif aux coûts des examens et concours) pour les examens des élèves et les concours des personnels enseignants. Pour les enseignants du second degré, l’indicateur mesure le coût, rapporté au nombre de candidats présents des concours des personnels enseignants, d’éducation et d’orientation, public et privé. La valeur cible tient compte des résultats de la gestion 2003 des examens et concours.
 
-###### Indicateur n° 4 : Dispersion académique des emplois administratifs par rapport à la moyenne nationale
-
 <!-- tableau id=p201-t521 pages=201 -->
-Indicateur n° 4 : Dispersion académique des emplois administratifs par rapport à  la moyenne nationale
+- **Titre** : Indicateur n° 4 : Dispersion académique des emplois administratifs par rapport à  la moyenne nationale
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10005,7 +9384,6 @@ L’écart type mesure les différences entre les dotations d’emplois administ
 
 <!-- p. 202 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 202 -->
 
 ###### Objectif n° 2 (du point de vue du citoyen et du contribuable) : Assurer l’adéquation des compétences aux qualifications requises.
 
@@ -10021,10 +9399,8 @@ Compte tenu de l’importance, tant du point de vue quantitatif que qualitatif, 
 
 - Une gestion dynamique des ressources humaines : le premier objectif est d’accroître l’efficacité de traitement des dossiers des agents. Cet objectif est mesuré par deux indicateurs : les effectifs de personnels gérés par gestionnaire et le délai de prise en charge des rémunérations des agents nouvellement nommés. Cet indicateur mesure la capacité d’une administration à organiser et maîtriser ses processus de gestion afin d’être en mesure de faire face, lors d’arrivées importantes de personnels en septembre, à leur prise en charge financière, dans les délais les plus brefs. Le ministère a pour second objectif une meilleure mobilisation de la ressource enseignante et une optimisation de son utilisation, selon trois axes : la mobilisation de tous les personnels soit en établissement, soit en remplacement, soit dans d’autres types d’activités pédagogiques ; l’optimisation de la répartition géographique de la ressource enseignante (calibrage du mouvement) ; la réduction des surnombres par une amélioration de la gestion prévisionnelle.
 
-###### Indicateur n° 1 : Taux de sélectivité des concours de personnels enseignants (public et privé)
-
 <!-- tableau id=p202-t490 pages=202 -->
-Indicateur n° 1 : Taux de sélectivité des concours de personnels enseignants (public et privé)
+- **Titre** : Indicateur n° 1 : Taux de sélectivité des concours de personnels enseignants (public et privé)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10044,12 +9420,9 @@ L’indicateur est en cours de construction pour le privé et sera disponible à
 
 <!-- p. 203 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 203 -->
-
-###### Indicateur n° 2 : Taux d’emploi de personnes handicapées recrutées par catégorie de personnels (enseignants, non enseignants)
 
 <!-- tableau id=p203-t107 pages=203 -->
-Indicateur n° 2 : Taux d’emploi de personnes handicapées recrutées par catégorie de personnels (enseignants, non enseignants)
+- **Titre** : Indicateur n° 2 : Taux d’emploi de personnes handicapées recrutées par catégorie de personnels (enseignants, non enseignants)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10064,10 +9437,8 @@ Indicateur n° 2 : Taux d’emploi de personnes handicapées recrutées par cat�
 
 - L’indicateur est en cours de construction (livraison prévue fin 2005). Les données actuellement disponibles portent sur un flux entrant par les voies du recrutement et du reclassement professionnel de 488 agents en 2004.
 
-###### Indicateur n° 3 : Stabilité des enseignants en établissement difficile
-
 <!-- tableau id=p203-t298 pages=203 -->
-Indicateur n° 3 : Stabilité des enseignants en établissement difficile
+- **Titre** : Indicateur n° 3 : Stabilité des enseignants en établissement difficile
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10080,10 +9451,8 @@ Indicateur n° 3 : Stabilité des enseignants en établissement difficile
 
 - Le pourcentage de stabilité des enseignants en établissement difficile est le rapport entre le nombre d’enseignants qui obtiennent une mutation après être restés moins de cinq ans en établissement difficile et le nombre total d’enseignants affectés depuis moins de cinq ans dans ces mêmes établissements.
 
-###### Indicateur n° 4 : Nombre de personnes gérées par gestionnaire de personnels des services académiques
-
 <!-- tableau id=p203-t466 pages=203 -->
-Indicateur n° 4 : Nombre de personnes gérées par gestionnaire de personnels des services académiques
+- **Titre** : Indicateur n° 4 : Nombre de personnes gérées par gestionnaire de personnels des services académiques
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10101,12 +9470,9 @@ Indicateur n° 4 : Nombre de personnes gérées par gestionnaire de personnels d
 
 <!-- p. 204 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 204 -->
-
-###### Indicateur n° 5 : Pourcentage d’agents nouvellement nommés à la rentrée scolaire ne percevant pas une rémunération complète en octobre
 
 <!-- tableau id=p204-t107 pages=204 -->
-Indicateur n° 5 : Pourcentage d’agents nouvellement nommés à la rentrée scolaire ne percevant pas une rémunération complète en octobre
+- **Titre** : Indicateur n° 5 : Pourcentage d’agents nouvellement nommés à la rentrée scolaire ne percevant pas une rémunération complète en octobre
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10123,10 +9489,8 @@ Indicateur n° 5 : Pourcentage d’agents nouvellement nommés à la rentrée sc
 
 - L’indicateur est construit par enquêtes annuelles faites auprès des services « payes » des rectorats. Il mesure le délai de prise en charge complète des personnels titulaires et stagiaires nouvellement nommés (mutés, réintégrés et nouveaux recrutés) à la rentrée scolaire. La date d’observation est le 31 octobre de chaque année.
 
-###### Indicateur n° 6 : Part des surnombres disciplinaires
-
 <!-- tableau id=p204-t351 pages=204 -->
-Indicateur n° 6 : Part des surnombres disciplinaires
+- **Titre** : Indicateur n° 6 : Part des surnombres disciplinaires
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10170,14 +9534,11 @@ Indicateur n° 6 : Part des surnombres disciplinaires
 
 <!-- p. 205 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 205 -->
 
 - Sont considérés comme surnombres disciplinaires les enseignants recensés au-delà des besoins d’enseignement et de remplacement pour une année scolaire donnée. Ce calcul s’effectue par académie. La part des surnombres est la somme, au niveau national, de ces surnombres rapportée au nombre total d’enseignants. Pour une année n, la date d’observation est en juin de l’année n + 1. Pour l’enseignement général et technique, ont été retenues les disciplines à plus forts effectifs.
 
-###### Indicateur n° 7 : Mobilisation des surnombres disciplinaires
-
 <!-- tableau id=p205-t170 pages=205 -->
-Indicateur n° 7 : Mobilisation des surnombres disciplinaires
+- **Titre** : Indicateur n° 7 : Mobilisation des surnombres disciplinaires
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10206,10 +9567,8 @@ Cet objectif se décline autour de deux axes principaux :
 
 S’agissant des moyens logistiques, l’objectif est d’optimiser leur utilisation dans un contexte de stabilisation de la dépense publique, notamment en matière d’achats effectués par l’administration centrale et les services déconcentrés. Le développement de l’administration électronique permet une accélération des procédures, tout en libérant les gestionnaires de tâches répétitives sans grande valeur ajoutée.
 
-###### Indicateur n° 1 : Dépense de fonctionnement par agent
-
 <!-- tableau id=p205-t546 pages=205 -->
-Indicateur n° 1 : Dépense de fonctionnement par agent
+- **Titre** : Indicateur n° 1 : Dépense de fonctionnement par agent
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10232,12 +9591,9 @@ La valeur cible pour les deux premiers sous-indicateurs est donnée en euros con
 
 <!-- p. 206 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 206 -->
-
-###### Indicateur n° 2 : Disponibilité des applications nationales
 
 <!-- tableau id=p206-t122 pages=206 -->
-Indicateur n° 2 : Disponibilité des applications nationales
+- **Titre** : Indicateur n° 2 : Disponibilité des applications nationales
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10262,10 +9618,8 @@ Application KHEOPS : gestion financière.
 
 Application OCEAN : gestion des examens et concours.
 
-###### Indicateur n° 3 : Economies réalisées sur les achats
-
 <!-- tableau id=p206-t402 pages=206 -->
-Indicateur n° 3 : Economies réalisées sur les achats
+- **Titre** : Indicateur n° 3 : Economies réalisées sur les achats
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10291,12 +9645,9 @@ Dans le domaine juridique, il s’agit de développer le conseil et l’expertis
 
 <!-- p. 207 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 207 -->
-
-###### Indicateur n° 1 : Pourcentage de résultats positifs de l’intervention du médiateur de l’éducation nationale
 
 <!-- tableau id=p207-t122 pages=207 -->
-Indicateur n° 1 : Pourcentage de résultats positifs de l’intervention du médiateur de l’éducation nationale
+- **Titre** : Indicateur n° 1 : Pourcentage de résultats positifs de l’intervention du médiateur de l’éducation nationale
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible supérieur |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10311,10 +9662,8 @@ Indicateur n° 1 : Pourcentage de résultats positifs de l’intervention du mé
 
 La légère baisse du taux observée en 2004 par rapport à 2003 résulte pour partie de l’incidence du nombre d’affaires classées faute de réponse de l’administration (143) d’une part, et  du nombre de médiations qui n’ont pas abouti (150) d’autre part, ces deux rubriques ayant été introduites en 2004.
 
-###### Indicateur n° 2 : Pourcentage de satisfaction des usagers et des personnels dans le règlement de leurs différents avec l’administration de l’éducation nationale
-
 <!-- tableau id=p207-t346 pages=207 -->
-Indicateur n° 2 : Pourcentage de satisfaction des usagers et des personnels dans le règlement de leurs différents avec l’administration de l’éducation nationale
+- **Titre** : Indicateur n° 2 : Pourcentage de satisfaction des usagers et des personnels dans le règlement de leurs différents avec l’administration de l’éducation nationale
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10328,10 +9677,8 @@ Indicateur n° 2 : Pourcentage de satisfaction des usagers et des personnels dan
 
 - L’indicateur est créé en 2005. Il est obtenu par sondage auprès d’un échantillon représentatif d’usagers et de personnels sur la base d’un questionnaire. Il doit permettre de mesurer, à travers les variations observées d’une année sur l’autre des personnes interrogées, leur degré de satisfaction dans le règlement de leurs différends avec l’administration de l’éducation nationale au sens large. L’indicateur sera renseigné en 2006.
 
-###### Indicateur n° 3 : Délai moyen de réponse de la direction des affaires juridiques aux demandes de consultation sur les projets de textes
-
 <!-- tableau id=p207-t535 pages=207 -->
-Indicateur n° 3 : Délai moyen de réponse de la direction des affaires juridiques aux demandes de consultation sur les projets de textes
+- **Titre** : Indicateur n° 3 : Délai moyen de réponse de la direction des affaires juridiques aux demandes de consultation sur les projets de textes
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10347,16 +9694,13 @@ Indicateur n° 3 : Délai moyen de réponse de la direction des affaires juridiq
 
 <!-- p. 208 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 208 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p208-t240 pages=208 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10377,10 +9721,8 @@ Indicateur n° 3 : Délai moyen de réponse de la direction des affaires juridiq
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p208-t562 pages=208 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10393,12 +9735,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Personnels des bibliothèques et des musées |  |  | 21 | 21 |  | 0 |  | 888.594 |
 |  | Total |  | 27.977 | 28.163 |  | \+186 |  | 1.109.496.456 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 209 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 209 -->
 
 ##### Éléments sur les effets de structure
 
@@ -10424,10 +9765,8 @@ Ce programme regroupe les rémunérations des personnels titulaires, stagiaires,
 
 Parmi ces personnels, 20% environ appartiennent à la catégorie A, 30% environ à la catégorie B et 50% environ à la catégorie C.
 
-##### HYPOTHÈSES D’ENTRÉES - SORTIES
-
 <!-- tableau id=p209-t432 pages=209 -->
-HYPOTHÈSES D’ENTRÉES - SORTIES
+- **Titre** : HYPOTHÈSES D’ENTRÉES - SORTIES
 
 | Catégorie | Entrées | Sorties | Solde |
 | --- | --- | --- | --- |
@@ -10439,7 +9778,7 @@ HYPOTHÈSES D’ENTRÉES - SORTIES
 Ces estimations sont fondées sur les prévisions de départ en retraite et les prévisions de recrutement. Elles ne comprennent pas les transferts.
 
 <!-- tableau id=p209-t629 pages=209 -->
-Coût annuel (en euros) par catégories d’emplois (Valeur du point 2006)
+- **Titre** : Coût annuel (en euros) par catégories d’emplois (Valeur du point 2006)
 
 | Catégorie | Entrants | Sortants | Moyen |
 | --- | --- | --- | --- |
@@ -10452,7 +9791,6 @@ Les coûts moyens correspondent au traitement indiciaire moyen de la catégorie,
 
 <!-- p. 210 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 210 -->
 
 Dans le cas des coûts « entrants » et « sortants », les indices retenus sont respectivement, les indices de recrutement et les indices que détiennent, en moyenne, les personnels partant en retraite.
 
@@ -10484,12 +9822,9 @@ Cette mesure vise à augmenter les possibilités de passage d’enseignants dans
 
 <!-- p. 211 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 211 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p211-t122 pages=211 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -10540,7 +9875,6 @@ Depuis le 1er juillet 2005, le service des prestations familiales aux agents aff
 
 <!-- p. 212 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 212 -->
 
 A cela s’ajoutent les dépenses de formation, d’examens et de concours et d’action sociale relevant du titre 2 qui sont décrites dans les actions correspondantes (action 6 : politique des ressources humaines, action 8 : logistique, système d’information, immobilier et action 9 : certification).
 
@@ -10548,10 +9882,8 @@ A cela s’ajoutent les dépenses de formation, d’examens et de concours et d�
 
 ##### Action n° 01 : Pilotage et mise en oeuvre des politiques éducatives et de recherche
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p212-t268 pages=212 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -10599,7 +9931,6 @@ Les subventions allouées aux principales associations soutenant et développant
 
 <!-- p. 213 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 213 -->
 
 Une convention pluriannuelle a été signée avec chacune de ces associations par le ministère de l’éducation nationale. Outre les grandes associations recevant des financements récurrents, un nombre important d‘associations (41 en 2005) reçoivent une subvention comprise entre 1000 € et 200 000 €.
 
@@ -10607,10 +9938,8 @@ Les crédits consacrés aux subventions aux associations sont de 33 902 964 € 
 
 ##### Action n° 02 : Évaluation et contrôle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p213-t197 pages=213 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -10642,10 +9971,8 @@ Au titre de ces opérations, les services du ministère sont chargés :
 
 ##### Action n° 03 : Communication
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p213-t609 pages=213 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -10655,7 +9982,6 @@ Crédits demandés pour 2006
 
 <!-- p. 214 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 214 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -10683,10 +10009,8 @@ Ils sont principalement destinés à financer :
 
 ##### Action n° 04 : Expertise juridique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p214-t500 pages=214 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -10710,7 +10034,6 @@ Les crédits de fonctionnement courant de cette action couvrent les dépenses re
 
 <!-- p. 215 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 215 -->
 
 - au règlement d’indemnités accordées à la suite d’accords amiables (dépenses 2004 : 0,33 M€) ;
 
@@ -10720,10 +10043,8 @@ Les crédits de fonctionnement dédiés aux dépenses juridiques sont de 8 155 3
 
 ##### Action n° 05 : Action internationale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p215-t220 pages=215 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -10763,12 +10084,11 @@ Le ministère de l’éducation nationale octroie des subventions aux associatio
 
 <!-- p. 216 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 216 -->
 
 En 2005, environ 64 projets ont été subventionnés pour une subvention moyenne de 36 400 € par projet.
 
 <!-- tableau id=p216-t124 pages=216 -->
-Les crédits d’intervention de cette action correspondent à 2 345 221 € en AE=CP.
+- **Titre** : Les crédits d’intervention de cette action correspondent à 2 345 221 € en AE=CP.
 
 | Subvention pour des actions internationales | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -10778,10 +10098,8 @@ Les crédits d’intervention de cette action correspondent à 2 345 221 € en 
 
 ##### Action n° 06 : Politique des ressources humaines
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p216-t263 pages=216 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -10815,7 +10133,6 @@ Les crédits de fonctionnement courant de cette action couvrent les frais de cha
 
 <!-- p. 217 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 217 -->
 
 2/ Les concours de recrutement des personnels : Les crédits prévus au titre de l’organisation des concours de recrutement de l’Éducation nationale sont imputées sur cette action. Ils s’élèvent à 44 591 194 € (AE = CP). Ces crédits couvrent les indemnités et les frais de déplacement des membres des jurys ainsi que les dépenses d’organisation. La répartition entre les dépenses indemnitaires relevant du titre 2 et les dépenses d’organisation relevant des autres titres est de 61,2 % pour les premières et 38,8 % pour les secondes. En ce qui concerne les dépenses de personnels (titre 2), 27 294 810 € (AE = CP) sont consacrés au règlement des vacations et des indemnités versées aux membres de jurys. Concernant les dépenses de fonctionnement, le coût de l’organisation des concours est estimé à 17 296 384€ en AE=CP. Il inclut les frais de déplacement des participants (indemnités journalières de déplacement et transports de personnel) et les frais d’organisation des concours (fournitures, matériels, locations de salles, frais d’impression des sujets et de routage). Les principaux concours organisés sont les suivants :
 
@@ -10826,7 +10143,7 @@ Les crédits de fonctionnement courant de cette action couvrent les frais de cha
 - concours du second degré (enseignants du 2nd degré, personnels d’encadrement et d’orientation, personnels de direction et d’inspection).
 
 <!-- tableau id=p217-t456 pages=217 -->
-Indicateurs : Synthèse du coût des concours (hors dépense de rémunération des personnels chargés de leur organisation) et coût par candidat inscrit. Chiffres de 2003.
+- **Titre** : Indicateurs : Synthèse du coût des concours (hors dépense de rémunération des personnels chargés de leur organisation) et coût par candidat inscrit. Chiffres de 2003.
 
 | Concours | Indemnités de vacation et de jury (1) | Frais d’organisation (2) | Coût global des concours (1+2) | Nombre de candidats inscrits (session 2003) | Coût par candidat inscrit (en €) |
 | --- | --- | --- | --- | --- | --- |
@@ -10852,7 +10169,6 @@ Les dépenses de formation peuvent être ventilées en deux catégories :
 
 <!-- p. 218 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 218 -->
 
 - les coûts liés à l’organisation des formations (locations de salles, fournitures, publications, documentations, achats de matériels pédagogiques et informatiques, études et recherches…).
 
@@ -10881,7 +10197,7 @@ Elle intervient en particulier dans les trois domaines suivants :
 En 2006, outre ses crédits de formation estimés à 1 600 000 €, l’ESEN devrait disposer d’une dotation de 1 580 000€ pour assurer son fonctionnement courant (fournitures administratives et pédagogiques, entretien immobilier, nettoyage, gardiennage, frais de télécommunications, informatiques, reprographie…). La dotation prévisionnelle destinée à l’ESEN s’élève à 3 180 000 € en AE=CP. Indicateurs :
 
 <!-- tableau id=p218-t477 pages=218 -->
-o coût moyen de la journée de formation ou stage : 100,4 € (chiffres de l’année scolaire 2004-2005). Indicateurs d’activité pour l’ESEN au titre de l’année scolaire 2004-2005
+- **Titre** : o coût moyen de la journée de formation ou stage : 100,4 € (chiffres de l’année scolaire 2004-2005). Indicateurs d’activité pour l’ESEN au titre de l’année scolaire 2004-2005
 
 |  | Stagiaires | Jours de formation | Heures de formation |
 | --- | --- | --- | --- |
@@ -10905,7 +10221,6 @@ Les prestations interministérielles sont les suivantes :
 
 <!-- p. 219 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 219 -->
 
 - aide à la garde des jeunes enfants (7 325 agents ont bénéficié de cette aide en 2003, montant de la dépenses 2003 : 1,03 M€) ;
 
@@ -10938,7 +10253,7 @@ Il existe quatre types d’aides qui sont :
 Indicateurs :
 
 <!-- tableau id=p219-t499 pages=219 -->
-Synthèse prévisionnelle des aides sociales qui seront attribuées en 2006
+- **Titre** : Synthèse prévisionnelle des aides sociales qui seront attribuées en 2006
 
 |  | Indicateurs | Estimation de la dépense 2006 | Coût moyen |
 | --- | --- | --- | --- |
@@ -10957,7 +10272,6 @@ Les crédits d’intervention dédiés à la réservation de logements sociaux s
 
 <!-- p. 220 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 220 -->
 
 <!-- tableau id=p220-t078 pages=220 -->
 | Action sociale | Titre 6 – catégorie 1 | Titre 6 – catégorie 4 | TOTAL |
@@ -10997,10 +10311,8 @@ Outre ces opérations, le ministère participe également au financement de proj
 
 ##### Action n° 07 : Établissements d’appui de la politique éducative
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p220-t636 pages=220 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -11010,7 +10322,6 @@ Crédits demandés pour 2006
 
 <!-- p. 221 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 221 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -11046,10 +10357,8 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 ##### Action n° 08 : Logistique, système d’information, immobilier
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p221-t618 pages=221 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -11059,7 +10368,6 @@ Crédits demandés pour 2006
 
 <!-- p. 222 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 222 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -11078,7 +10386,7 @@ Les crédits de fonctionnement dédiés aux frais de déplacement sont de 10 552
 Indicateurs :
 
 <!-- tableau id=p222-t348 pages=222 -->
-Coûts des frais de déplacement en administration centrale et en services déconcentrés
+- **Titre** : Coûts des frais de déplacement en administration centrale et en services déconcentrés
 
 |  | Nombre de missions prévues en 2005 | Coût moyen par mission | Coût total |
 | --- | --- | --- | --- |
@@ -11113,7 +10421,6 @@ Coût des charges (fluides, nettoyages, gardiennage…), de la maintenance et de
 
 <!-- p. 223 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 223 -->
 
 ##### DÉPENSES D’INFORMATIQUE
 
@@ -11167,7 +10474,6 @@ Les conventions de développement signées avec les collectivités territoriales
 
 <!-- p. 224 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 224 -->
 
 - Mayotte : engagement complémentaire 2003-2006, cet engagement a été prolongé jusqu’en 2009. Cette convention spécifique prévoit la construction de collèges, la rénovation et l’extension des lycées pour tenir compte de l’évolution de la démographie. Montant total de la convention : 103,82 M€.
 
@@ -11212,14 +10518,13 @@ Concernant la Polynésie française, une convention de développement 2000-2003 
 
 <!-- p. 225 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 225 -->
 
 Les crédits dédiés à ces contrats s’élèvent à 13 334 000 € en autorisations d’engagement et 18 452 000 € en crédits de paiement.
 
 Indicateurs :
 
 <!-- tableau id=p225-t156 pages=225 -->
-Synthèse des contrats en cours avec les collectivités d’Outre-mer
+- **Titre** : Synthèse des contrats en cours avec les collectivités d’Outre-mer
 
 |  | Nature du contrat | Montant total des contrats (en euros) | Taux d’exécution en AE au 31/12/2004 |
 | --- | --- | --- | --- |
@@ -11261,7 +10566,6 @@ Le coût global de ces travaux est chiffré à 12,38 M€ et sera financé sur 2
 
 <!-- p. 226 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 226 -->
 
 ###### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -11271,10 +10575,8 @@ Le coût global de ces travaux est chiffré à 12,38 M€ et sera financé sur 2
 
 ##### Action n° 09 : Certification
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p226-t230 pages=226 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -11316,12 +10618,11 @@ Les principaux examens organisés sont les suivants :
 
 <!-- p. 227 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 227 -->
 
 - concours d’entrée à l’École normale supérieure (ENS), l’École nationale supérieure d’arts et métiers (ENSAM) et les concours communs polytechniques (CCP) organisés par le Service interacadémique des examens et concours (SIEC).
 
 <!-- tableau id=p227-t161 pages=227 -->
-Synthèse du coût des examens et coût par candidat inscrit, hors dépense de rémunération des personnels chargés de l’organisation des examens en rectorats. (Chiffres de 2003 en euros).
+- **Titre** : Synthèse du coût des examens et coût par candidat inscrit, hors dépense de rémunération des personnels chargés de l’organisation des examens en rectorats. (Chiffres de 2003 en euros).
 
 | Examens | Frais de jury (1) | Frais d’organisation (2) | Coût global d’un examen (1+2) | Nombre de candidats inscrits | Coût par candidat inscrit |
 | --- | --- | --- | --- | --- | --- |
@@ -11343,10 +10644,8 @@ Synthèse du coût des examens et coût par candidat inscrit, hors dépense de r
 
 ##### Action n° 10 : Transports scolaires
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p227-t482 pages=227 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -11370,7 +10669,6 @@ L’État est compétent pour les transports scolaires à Wallis-et-Futuna alors
 
 <!-- p. 228 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 228 -->
 
 Indicateurs :
 
@@ -11381,7 +10679,7 @@ Effectifs 2004 : 44 843 élèves
 Coût moyen par élève : 198 €
 
 <!-- tableau id=p228-t189 pages=228 -->
-Indicateurs des coûts moyens des transports par élève selon le type de transport (chiffres de 2004)
+- **Titre** : Indicateurs des coûts moyens des transports par élève selon le type de transport (chiffres de 2004)
 
 |  | Transport aérien › Effectifs | Transport aérien › Coût moyen /élève | Transport maritime › Effectifs | Transport maritime › Coût moyen /élève | Transport terrestre › Effectifs | Transport terrestre › Coût moyen /élève |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11399,10 +10697,8 @@ Le chapitre III de la loi n°2004-809 du 13 août 2004 relative aux libertés et
 
 ###### Le montant du transfert a été évalué à 100 800 000 € en AE=CP.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p228-t531 pages=228 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -11410,21 +10706,18 @@ Le chapitre III de la loi n°2004-809 du 13 août 2004 relative aux libertés et
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 267.296.000 |  | 48.542.572 | 218.753.428 |
 |  | Total pour le programme | 2.239.287.191 |  | 1.967.941.541 | 271.345.650 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 229 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 229 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p229-t241 pages=229 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11433,10 +10726,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 166.255.386 | 166.213.386 | 167.466.494 | 167.424.494 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p229-t408 pages=229 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -11445,10 +10736,8 @@ Consolidation des emplois
 | Total général |  | 32.907 | 32.989 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2005
-
 <!-- tableau id=p229-t580 pages=229 -->
-Tableau des emplois des opérateurs – année 2005
+- **Titre** : Tableau des emplois des opérateurs – année 2005
 
 | Détail des emplois 2005 rémunérés par les opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -11462,7 +10751,6 @@ Tableau des emplois des opérateurs – année 2005
 
 <!-- p. 230 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 230 -->
 
 ### Présentation des principaux opérateurs
 
@@ -11496,10 +10784,8 @@ Le CEREQ, établissement public sous la double tutelle du ministère de l’édu
 
 Un contrat d’objectif, signé en 2004 entre le ministère et le CEREQ identifie, au sein de ses missions statutaires, les axes prioritaires à développer par l’opérateur jusqu’en 2007.
 
-#### Financements de l’État *
-
 <!-- tableau id=p230-t649 pages=230 -->
-Financements de l’État *
+- **Titre** : Financements de l’État *
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11512,14 +10798,13 @@ Financements de l’État *
 
 <!-- p. 231 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 231 -->
 
 #### Budget prévisionnel 2005
 
 (en milliers  d’euros)
 
 <!-- tableau id=p231-t154 pages=231 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -11530,10 +10815,8 @@ Ressources de l’opérateur
 | 6.506 3.011 163 9.680 |  |  |  |  |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p231-t320 pages=231 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -11562,7 +10845,6 @@ Le CIEP accueille ou organise des stages pour des membres de la communauté édu
 
 <!-- p. 232 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 232 -->
 
 Dans le domaine de l’ingénierie éducative, le CIEP mène des études et des missions d’expertise sur la demande des institutions dans des pays étrangers, et joue le rôle d’ensemblier de la réponse française aux appels d’offres dans le secteur de l’éducation.
 
@@ -11580,10 +10862,8 @@ Le CIEP, établissement public, sous tutelle du ministère de l’éducation nat
 
 Un contrat d’objectif, au sein de ses missions statutaires, signé en 2003 entre le ministère et le CIEP identifie les axes prioritaires à développer par l’opérateur sur trois ans. Le bilan de ce contrat et l’élaboration d’un nouveau contrat interviendront en 2006.
 
-#### Financements de l’État
-
 <!-- tableau id=p232-t370 pages=232 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action n° 05 : Action internationale › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n° 05 : Action internationale › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement › 9.027.618 9.027.618 | LFI 2005 › Crédits de paiement › 9.027.618 9.027.618 | 8 908 339 8 908 339 | PLF 2006 › Autorisations d’engagement › 8 908 339 8 908 339 | PLF 2006 › Crédits de paiement › 8 908 339 8 908 339 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11592,7 +10872,9 @@ Financements de l’État
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p232-t525 pages=232 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p232-t525 pages=232 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -11602,18 +10884,17 @@ Budget prévisionnel 2005
 | 9.028 | 111 |  | 4.801 | 13.940 |
 <!-- /tableau -->
 
-<!-- tableau id=p232-t609 pages=232 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p232-t609 pages=232 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 8.805 | 4.939 | 196 | 13.940 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p232-t707 pages=232 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -11624,7 +10905,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 233 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 233 -->
 
 La consolidation indicative des emplois porte sur les effectifs rémunérés par l’opérateur sur la subvention pour charges de service public et sur autres ressources.
 
@@ -11662,10 +10942,8 @@ L’ONISEP, établissement public sous tutelle du ministère de l’éducation n
 
 Dans le cadre d’un renforcement du dialogue de gestion avec l’établissement, le ministère de tutelle et l’ONISEP formaliseront en 2006 le premier contrat d’objectifs de l’opérateur qui fixera les axes prioritaires à développer pour les trois ans à venir.
 
-#### Financements de l’État
-
 <!-- tableau id=p233-t658 pages=233 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11676,14 +10954,13 @@ Financements de l’État
 
 <!-- p. 234 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 234 -->
 
 #### Budget prévisionnel 2005
 
 (en milliers  d’euros)
 
 <!-- tableau id=p234-t129 pages=234 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -11694,10 +10971,8 @@ Ressources de l’opérateur
 | 24.448 12.438 894 37.780 |  |  |  |  |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p234-t295 pages=234 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -11732,7 +11007,6 @@ L’établissement est rattaché à l’action n° 7 : Établissements d’appui
 
 <!-- p. 235 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 235 -->
 
 Le CNED est organisé de la manière suivante :
 
@@ -11744,20 +11018,17 @@ Le CNED, établissement public, sous tutelle du ministère de l’éducation nat
 
 Dans le cadre d’un renforcement du dialogue de gestion avec l’établissement, le ministère de tutelle et le CNED formaliseront en 2006 le premier contrat d’objectifs de l’opérateur, qui fixera les axes prioritaires à développer pour les trois ans à venir.
 
-#### Financements de l’État
-
 <!-- tableau id=p235-t244 pages=235 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action n° 07 : Établissements d’appui de la politique éducative › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n° 07 : Établissements d’appui de la politique éducative › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement › 28.021.107 28.021.107 | LFI 2005 › Crédits de paiement › 28.021.107 28.021.107 | 28 121 259 28 121 259 | PLF 2006 › Autorisations d’engagement › 28 121 259 28 121 259 | PLF 2006 › Crédits de paiement › 28 121 259 28 121 259 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total |  |  | 28.021.107 | 28.021.107 |  | 28 121 259 | 28 121 259 |
 <!-- /tableau -->
 
-#### Budget prévisionnel 2005
-
-<!-- tableau id=p235-t399 pages=235 unite="(en milliers  d’euros)" -->
-Budget prévisionnel 2005
+<!-- tableau id=p235-t399 pages=235 -->
+- **Titre** : Budget prévisionnel 2005
+- **Unité** : (en milliers d’euros)
 
 |  | Ressources de l’opérateur |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11768,17 +11039,15 @@ Budget prévisionnel 2005
 (en milliers  d’euros)
 
 <!-- tableau id=p235-t497 pages=235 -->
-Dépenses de l’opérateur
+- **Titre** : Dépenses de l’opérateur
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 60.191 | 39.292 | 9.697 | 109.180 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p235-t581 pages=235 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -11793,7 +11062,6 @@ La consolidation indicative des emplois porte sur les effectifs rémunérés par
 
 <!-- p. 236 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 236 -->
 
 ###### Présentation de l’opérateur
 
@@ -11827,10 +11095,8 @@ Du fait de sa nouvelle implantation à Chasseneuil-du-Poitou, la réorganisation
 
 Un premier contrat d’objectifs formalisera en 2006 les axes prioritaires qui seront à développer et constituera l’un des points forts du nouveau dialogue de gestion.
 
-#### Financements de l’État
-
 <!-- tableau id=p236-t576 pages=236 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11841,12 +11107,10 @@ Financements de l’État
 
 <!-- p. 237 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 237 -->
 
-#### Budget prévisionnel 2005
-
-<!-- tableau id=p237-t113 pages=237 unite="(en milliers  d’euros)" -->
-Budget prévisionnel 2005
+<!-- tableau id=p237-t113 pages=237 -->
+- **Titre** : Budget prévisionnel 2005
+- **Unité** : (en milliers d’euros)
 
 |  | Ressources de l’opérateur |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11857,17 +11121,15 @@ Budget prévisionnel 2005
 (en milliers  d’euros)
 
 <!-- tableau id=p237-t211 pages=237 -->
-Dépenses de l’opérateur
+- **Titre** : Dépenses de l’opérateur
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 98.683 | 54.583 | 4.252 | 157.518 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p237-t295 pages=237 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -11880,7 +11142,6 @@ La consolidation indicative des emplois porte sur les effectifs rémunérés par
 
 <!-- p. 238 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 238 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -11950,12 +11211,9 @@ RECHERCHE SPATIALE
 
 <!-- p. 239 -->
 <!-- entete-page: PLF 2006 Programme 214 : Soutien de la politique de l’éducation nationale -->
-<!-- pied-page: 239 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p239-t106 pages=239 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -12000,7 +11258,6 @@ un pôle pilotage qui comprend les actions : « Pilotage et mise en œuvre des p
 un pôle gestion des ressources humaines qui comprend l’ action : « Politique des ressources humaines »
 
 <!-- p. 240 -->
-<!-- pied-page: 240 -->
 
 un pôle logistique qui comprend les actions : « Logistique, systèmes d’information, immobilier » et « « Transports scolaires »
 
@@ -12024,7 +11281,6 @@ Les crédits restants relèvent exclusivement de la mission « Enseignement scol
 
 <!-- p. 241 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 241 -->
 
 # Programme 143 :
 
@@ -12032,16 +11288,13 @@ Les crédits restants relèvent exclusivement de la mission « Enseignement scol
 
 <!-- p. 242 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 242 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p242-t244 pages=242 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12053,10 +11306,8 @@ Autorisations d’engagement
 | Totaux |  | 867.945.275 | 10.353.427 | 170.000 | 380.735.772 | 1.259.204.474 | 2.800.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p242-t446 pages=242 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12070,14 +11321,11 @@ Crédits de paiement
 
 <!-- p. 243 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 243 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p243-t174 pages=243 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12089,10 +11337,8 @@ Autorisations d’engagement
 | Totaux | 810.930.125 | 11.167.503 | 800.000 | 375.299.325 | 1.198.196.953 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p243-t375 pages=243 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12106,12 +11352,9 @@ Crédits de paiement
 
 <!-- p. 244 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 244 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p244-t131 pages=244 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12137,14 +11380,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 245 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 245 -->
 
 #### Évaluation des dépenses fiscales5
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p245-t180 pages=245 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p245-t180 pages=245 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -12155,14 +11396,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 246 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 246 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p246-t222 pages=246 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12188,7 +11426,6 @@ Action n°05 (0,35%)
 
 <!-- p. 247 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 247 -->
 
 ### Présentation du programme
 
@@ -12238,7 +11475,6 @@ Ces moyens se répartissent en :
 
 <!-- p. 248 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 248 -->
 
 - Moyens d’ajustement entre les besoins résultant des référentiels de formation, des structures de classe et des effectifs et les moyens permanents effectivement disponibles et retracés ci-dessus ; ces moyens d’ajustement regroupent les agents contractuels d’enseignement régionaux, les heures supplémentaires, les vacations, les indemnités liées à des fonctions particulières et les remplacements.
 
@@ -12294,7 +11530,6 @@ Le coût d’un poste est déterminé, pour chaque filière de formation, par r�
 
 <!-- p. 249 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 249 -->
 
 ##### Action n° 03 : Aide sociale aux élèves (enseignement public et privé)
 
@@ -12340,7 +11575,6 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 
 <!-- p. 250 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 250 -->
 
 ##### Action n° 05 : Moyens communs à l’enseignement technique agricole, public et privé
 
@@ -12388,7 +11622,6 @@ La coopération et les échanges internationaux donnent lieu à la réalisation 
 
 <!-- p. 251 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 251 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Assurer un enseignement général, technologique et professionnel conduisant à la réussite scolaire et à une bonne insertion sociale et professionnelle.
 
@@ -12396,10 +11629,8 @@ L’efficacité socio-économique de l’enseignement agricole est mesurée pour
 
 Le renseignement du taux d’efficacité scolaire (nombre de jeunes ayant obtenu leur diplôme rapporté au nombre jeunes entrés dans le cycle de formation correspondant) est prévu pour mesurer la capacité de l’enseignement agricole à offrir un parcours de la réussite. Il nécessite le « suivi de cohortes » d’élèves et sa connexion avec le logiciel de gestion des examens. Or ce dispositif n’entre en fonction pour l’ensemble des élèves qu’à la rentrée 2005. Comme il est nécessaire de suivre pendant deux années et une année de redoublement éventuel ces élèves pour alimenter l’indicateur, celui-ci ne peut être renseigné pour la première fois qu’en mars 2009 pour le PAP 2010. Il est donc proposé de le remplacer jusqu’au PAP 2009 inclus par le taux de réussite aux examens pour les mêmes diplômes, disponible.
 
-###### Indicateur n° 1 : Taux de réussite aux examens
-
 <!-- tableau id=p251-t297 pages=251 -->
-Indicateur n° 1 : Taux de réussite aux examens
+- **Titre** : Indicateur n° 1 : Taux de réussite aux examens
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12421,10 +11652,8 @@ Indicateur n° 1 : Taux de réussite aux examens
 
 - Commentaires : La cible 2009 est celle prévue au schéma prévisionnel national 2005-2009 des formations de l’enseignement agricole.
 
-###### Indicateur n° 2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
-
 <!-- tableau id=p251-t629 pages=251 -->
-Indicateur n° 2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
+- **Titre** : Indicateur n° 2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12441,7 +11670,6 @@ Indicateur n° 2 : Taux d’insertion professionnelle 45 mois après l’obtenti
 
 <!-- p. 252 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 252 -->
 
 - Explications sur la construction de l’indicateur : Il s’agit d’apprécier le pourcentage de chaque cohorte de diplômés sortis de formation initiale scolaire ou par apprentissage, occupant un emploi 45 mois après la sortie (CDI ou CDD).
 
@@ -12451,10 +11679,8 @@ La moitié des diplômés est enquêtée alternativement chaque année : les tit
 
 Un taux d’insertion global est calculé par une moyenne des taux relatifs à chaque diplôme pondérée par la part des titulaires de chaque diplôme dans l’ensemble de la population enquêtée.
 
-###### Indicateur n° 3 : Pourcentage de jeunes en situation d’emploi 7 mois après la sortie de scolarité (hors ceux qui poursuivent des études)
-
 <!-- tableau id=p252-t262 pages=252 -->
-Indicateur n° 3 : Pourcentage de jeunes en situation d’emploi 7 mois après la sortie de scolarité (hors ceux qui poursuivent des études)
+- **Titre** : Indicateur n° 3 : Pourcentage de jeunes en situation d’emploi 7 mois après la sortie de scolarité (hors ceux qui poursuivent des études)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12484,12 +11710,9 @@ Enfin l’analyse du taux de satisfaction des usagers de l’enseignement agrico
 
 <!-- p. 253 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 253 -->
-
-###### Indicateur n° 1 : Dépense moyenne de formation par élève et par établissement public (crédits de l’Etat)
 
 <!-- tableau id=p253-t097 pages=253 -->
-Indicateur n° 1 : Dépense moyenne de formation par élève et par établissement public (crédits de l’Etat)
+- **Titre** : Indicateur n° 1 : Dépense moyenne de formation par élève et par établissement public (crédits de l’Etat)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12510,10 +11733,8 @@ Moyenne Ecart type
 
 L’indicateur est en cours de construction. Les premières données, relatives à l’année 2006, seront disponibles dans le PAP joint au PLF 2008.
 
-###### Indicateur n° 2 : Taux d’heures d’enseignement délivrées devant moins de 10 élèves (enseignement public)
-
 <!-- tableau id=p253-t345 pages=253 -->
-Indicateur n° 2 : Taux d’heures d’enseignement délivrées devant moins de 10 élèves (enseignement public)
+- **Titre** : Indicateur n° 2 : Taux d’heures d’enseignement délivrées devant moins de 10 élèves (enseignement public)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12531,10 +11752,8 @@ Indicateur n° 2 : Taux d’heures d’enseignement délivrées devant moins de 
 
 - Commentaires : il n’est pas possible dès maintenant de fixer une cible précise pour l’évolution du nombre de classes entières à faible effectif, car cela nécessite une analyse approfondie pour déterminer la pertinence de la suppression ou du maintien de chacune de ces classes. Un certain nombre doit en effet être maintenu soit parce qu’elles concernent une filière prioritaire avec un besoin non satisfait de main d’œuvre qualifiée, notamment dans les domaines de la production agricole et des industries agroalimentaires, priorités du Schéma prévisionnel national des formations de l’enseignement agricole 2005/2009, soit parce qu’elles se situent sur un territoire où il convient de maintenir de la proximité dans le recrutement. Ces réflexions seront prochainement conduites dans le cadre des nouvelles modalités de co-pilotage État région, concrétisées par la co-signature par les autorités académiques des conventions annuelles d’application des Plans régionaux de développement des formations professionnelles des jeunes et des adultes (PRDFPJ).
 
-###### Indicateur n° 3 : Taux de satisfaction des usagers de l’enseignement agricole (voie scolaire)
-
 <!-- tableau id=p253-t679 pages=253 -->
-Indicateur n° 3 : Taux de satisfaction des usagers de l’enseignement agricole (voie scolaire)
+- **Titre** : Indicateur n° 3 : Taux de satisfaction des usagers de l’enseignement agricole (voie scolaire)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12548,7 +11767,6 @@ Indicateur n° 3 : Taux de satisfaction des usagers de l’enseignement agricole
 
 <!-- p. 254 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 254 -->
 
 - Explications sur la construction de l’indicateur : une grille de questionnement en 6 domaines est proposée aux élèves et parents d’élèves. Chaque domaine est renseigné sur une échelle de 1 à 4 dans un diagramme polaire (totalement satisfait ; plutôt satisfait ; plutôt non satisfait ; pas du tout satisfait). Les 6 thèmes sont : l’accueil avant et au début de la formation ; l’information ; la prise en compte du projet de l’élève ; la formation ; la vie scolaire ; le suivi administratif et financier. Cette grille permet d’analyser la qualité perçue. La répartition des points entre les différents items donne un indice maximum de 100.
 
@@ -12562,10 +11780,8 @@ Le premier axe d’action du MAP pour atteindre cet objectif réside dans l’ad
 
 Les pratiques généralisées d’alternance et le développement de la validation des acquis de l’expérience, possibles pour tous les diplômes et titres du MAP, constituent, dans le cadre des partenariats avec les branches professionnelles, un deuxième axe pour la promotion de la formation tout au long de la vie.
 
-###### Indicateur n° 1 : Part des apprentis et adultes dans le flux d’inscription aux diplômes et titres délivrés par le MAP
-
 <!-- tableau id=p254-t406 pages=254 -->
-Indicateur n° 1 : Part des apprentis et adultes dans le flux d’inscription aux diplômes et titres délivrés par le MAP
+- **Titre** : Indicateur n° 1 : Part des apprentis et adultes dans le flux d’inscription aux diplômes et titres délivrés par le MAP
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12586,14 +11802,11 @@ Il s’agit d’optimiser l’efficacité socio-économique des moyens de l’É
 
 <!-- p. 255 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 255 -->
 
 En synergie avec la mission de formation et dans le cadre de conventions de partenariat avec des structures territoriales ou de recherche et développement, il s’agit de promouvoir toutes les formes d’action favorisant le développement économique, social ou culturel et débouchant sur l’emploi, l’innovation, la promotion des individus, la création ou le développement de services, la diffusion de nouvelles techniques ou encore l’initiation de nouvelles coopérations sur les territoires d’appartenance des établissements d’enseignement agricole.
 
-###### Indicateur n° 1 : Indice d’efficacité de la contribution de l’enseignement agricole au développement agricole et des territoires
-
 <!-- tableau id=p255-t217 pages=255 -->
-Indicateur n° 1 : Indice d’efficacité de la contribution de l’enseignement agricole au développement agricole et des territoires
+- **Titre** : Indicateur n° 1 : Indice d’efficacité de la contribution de l’enseignement agricole au développement agricole et des territoires
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12614,10 +11827,8 @@ L’indicateur sera renseigné à titre expérimental la première année afin d
 
 Il s’agit de permettre aux publics envoyés à l’étranger et accueillis dans l'enseignement agricole de connaître les réalités techniques, linguistiques, culturelles, économiques et sociales d'un pays étranger dans un réseau structuré d'opérateurs. Cet objectif doit bien entendu contribuer à une meilleure insertion sociale et professionnelle en améliorant le savoir être, l’autonomie et l’ouverture d’esprit.
 
-###### Indicateur n° 1 : Taux de satisfaction des bénéficiaires de stages à l’étranger
-
 <!-- tableau id=p255-t620 pages=255 -->
-Indicateur n° 1 : Taux de satisfaction des bénéficiaires de stages à l’étranger
+- **Titre** : Indicateur n° 1 : Taux de satisfaction des bénéficiaires de stages à l’étranger
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12632,7 +11843,6 @@ Indicateur n° 1 : Taux de satisfaction des bénéficiaires de stages à l’ét
 
 <!-- p. 256 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 256 -->
 
 - Commentaires : cet indicateur permet d’analyser la qualité perçue. A des fins d’amélioration du fonctionnement de l’établissement, une grille concernant la qualité « réelle » à partir d’éléments objectifs concernant les mêmes domaines sera renseignée parallèlement. Le rapprochement de ces deux grilles permettra une analyse des points faibles et des écarts entre le perçu et le réel, et la mise en œuvre de plans d’amélioration.
 
@@ -12640,16 +11850,13 @@ L’indicateur est en cours de construction. Les premières données, relatives 
 
 <!-- p. 257 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 257 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p257-t240 pages=257 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12665,10 +11872,8 @@ L’indicateur est en cours de construction. Les premières données, relatives 
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p257-t507 pages=257 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -12679,7 +11884,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Enseignants |  | 13.004 | 12.839 | -165 | 634.840.425 |
 | Total |  | 19.164 | 18.955 | -209 | 867.945.275 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -12688,14 +11893,13 @@ Remarque méthodologique : la ventilation des crédits par catégorie d’emploi
 
 <!-- p. 258 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 258 -->
 
 Le programme emploie 18.955 ETPT pour une masse salariale globale de 867.945.275 €. Sur les 200 suppressions d’ETPT de titulaires qui seront réalisées au niveau ministériel, 71 le seront dans le cadre de ce programme. La différence entre le solde des entrées-sorties et la variation des effectifs entre le PLF 2006 et le PLF 2005 (138 ETPT) s’explique par des transferts vers d’autres programmes.
 
 ##### HYPOTHÈSES DE SORTIES
 
 <!-- tableau id=p258-t162 pages=258 -->
-Ces sorties définitives se font à la date moyenne du 1er juillet.
+- **Titre** : Ces sorties définitives se font à la date moyenne du 1er juillet.
 
 |  | Départs en retraite | Autres sorties(1) | Total | Coût moyen indiciaire et indemnitaire hors charges sociales |
 | --- | --- | --- | --- | --- |
@@ -12712,7 +11916,7 @@ Ces sorties définitives se font à la date moyenne du 1er juillet.
 ##### HYPOTHÈSES D’ENTRÉES
 
 <!-- tableau id=p258-t388 pages=258 -->
-Les hypothèses de recrutements par concours ont été déterminées afin de permettre au ministère de réaliser les suppressions d’emplois prévues en 2006.
+- **Titre** : Les hypothèses de recrutements par concours ont été déterminées afin de permettre au ministère de réaliser les suppressions d’emplois prévues en 2006.
 
 |  | Recrutements par concours | Autres entrées(1) | Total | Coût moyen indiciaire et indemnitaire hors charges sociales |
 | --- | --- | --- | --- | --- |
@@ -12742,7 +11946,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 
 <!-- p. 259 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 259 -->
 
 Le montant de la cotisation employeur à la Fonds national d’aide au logement (taux 0,1%) est de 0,4 M€.
 
@@ -12756,10 +11959,8 @@ L’assujettissement de l’État à la cotisation au profit de l’association 
 
 Les mesures statutaires concernent principalement la réforme du statut des ingénieurs des travaux en liaison avec la fusion des trois corps d'ingénieur, la réforme du statut des attachés en liaison avec la fusion des trois corps d'attaché, la réforme de l'avancement de grade dans les administrations de l'Etat, ainsi que différents plans de requalification, notamment dans la filière administrative. Les mesures indemnitaires s'inscrivent dans la poursuite de la politique d'harmonisation qui vise notamment à réduire les écarts entre les filières administrative, technique et enseignante et entre l'administration centrale et les services déconcentrés.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p259-t320 pages=259 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -12793,7 +11994,6 @@ L’action 02 regroupe les personnels contractuels de droit public des établiss
 
 <!-- p. 260 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 260 -->
 
 ##### Autres éléments
 
@@ -12813,10 +12013,8 @@ L’action sociale de ce programme est prise en charge par l’action « moyens 
 
 ##### Action n° 01 : Mise en oeuvre de l’enseignement dans les établissements publics
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p260-t344 pages=260 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -12844,7 +12042,6 @@ Le Ministère de l’agriculture rembourse aux caisses de la Mutualité Sociale 
 
 <!-- p. 261 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 261 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -12888,14 +12085,11 @@ Moyens de fonctionnement des lycées agricoles des Collectivités d’Outre-Mer 
 
 <!-- p. 262 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 262 -->
 
 ##### Action n° 02 : Mise en oeuvre des enseignements dans les établissements privés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p262-t147 pages=262 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -12934,7 +12128,7 @@ Pour 2006, les hypothèses suivantes sont retenues :
 2 / actualisation des parts à l’élève.
 
 <!-- tableau id=p262-t661 pages=262 -->
-Soit total des subventions :
+- **Titre** : Soit total des subventions :
 
 |  | Taux 2006 | Effectifs | Montant |
 | --- | --- | --- | --- |
@@ -12948,7 +12142,6 @@ Soit total des subventions :
 
 <!-- p. 263 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 263 -->
 
 <!-- tableau id=p263-t078 pages=263 -->
 |  | Taux 2005 | Taux 2004 |
@@ -12970,7 +12163,7 @@ Les effectifs pris en compte sont ceux de la rentrée n-1 pour les 1er et 2ème 
 Pour 2006, l’hypothèse suivante est retenue : effectifs financés à la rentrée 2005, dans le cadre du plafond d’effectifs maxima aux contrats et sur la base du coût du formateur.
 
 <!-- tableau id=p263-t409 pages=263 -->
-Soit total des subventions :
+- **Titre** : Soit total des subventions :
 
 | Maisons familiales rurales (MFR) | 4ème 3ème | BEPA CAPA | Sde, Tale, BTA, BTSA | Total |
 | --- | --- | --- | --- | --- |
@@ -13000,10 +12193,9 @@ Soit total des subventions :
 
 <!-- p. 264 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 264 -->
 
 <!-- tableau id=p264-t107 pages=264 -->
-Evolution :
+- **Titre** : Evolution :
 
 | Effectifs | Maisons familiales | UNREP |
 | --- | --- | --- |
@@ -13040,10 +12232,8 @@ Pour 2006, la subvention prévue est de 2 215 000 €.
 
 ##### Action n° 03 : Aide sociale aux élèves (enseignement public et privé)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p264-t623 pages=264 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -13053,7 +12243,6 @@ Crédits demandés pour 2006
 
 <!-- p. 265 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 265 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -13111,7 +12300,6 @@ Le fonds social lycéen est destiné à faire face à des situations difficiles 
 
 <!-- p. 266 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 266 -->
 
 <!-- tableau id=p266-t313 pages=266 -->
 | Enseignement secondaire technique | Années scolaires 2005-2006 et 2006-2007 › Taux unitaire | Années scolaires 2005-2006 et 2006-2007 › Nb de bénéficiaires : enseignement public | Années scolaires 2005-2006 et 2006-2007 › Nb de bénéficiaires : enseignement privé | Années scolaires 2005-2006 et 2006-2007 › TOTAL |
@@ -13140,14 +12328,11 @@ Le fonds social lycéen est destiné à faire face à des situations difficiles 
 
 <!-- p. 267 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 267 -->
 
 ##### Action n° 04 : Évolution des compétences et dynamique territoriale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p267-t147 pages=267 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -13195,7 +12380,6 @@ Il est prévu un montant moyen de 7 000 € par établissement. Un cofinancement
 
 <!-- p. 268 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 268 -->
 
 ###### Moyens affectés aux missions spécifiques de l’enseignement agricole : insertion, adaptation pédagogique, animation et développement rural :
 
@@ -13227,10 +12411,8 @@ Le dispositif des échanges et de la coopération internationale fonctionne sur 
 
 ##### Action n° 05 : Moyens communs à l’enseignement technique agricole, public et privé
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p268-t536 pages=268 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -13250,7 +12432,6 @@ Les dépenses de cette action portent sur l’inspection de l’enseignement agr
 
 <!-- p. 269 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 269 -->
 
 Inspection de l’enseignement agricole : AE : 613 500 € CP : 613 500 €
 
@@ -13261,7 +12442,7 @@ Les crédits relatifs aux frais de déplacement des inspecteurs sont également 
 Organisation et gestion des examens : AE : 3 628 644 € CP : 3 628 644 € au titre des moyens de fonctionnement, il convient de distinguer, d’une part, les moyens attribués aux dépenses de logistique et, d’autre part, les frais de déplacement des membres des jurys d’examens.
 
 <!-- tableau id=p269-t236 pages=269 -->
-Dotation affectée aux moyens logistiques (centres interrégionaux des services des examens et centres d’examens)
+- **Titre** : Dotation affectée aux moyens logistiques (centres interrégionaux des services des examens et centres d’examens)
 
 | Forfait par session | Nombre de sessions | Coût unitaire | Total |
 | --- | --- | --- | --- |
@@ -13287,7 +12468,7 @@ Dotation affectée aux moyens logistiques (centres interrégionaux des services 
 Total 523 928
 
 <!-- tableau id=p269-t615 pages=269-270 -->
-Dotation affectée aux frais de déplacement des membres des jurys d’examens
+- **Titre** : Dotation affectée aux frais de déplacement des membres des jurys d’examens
 
 | Niveau de formation | Effectifs | Taux unitaire | Total |
 | --- | --- | --- | --- |
@@ -13306,7 +12487,6 @@ Dotation affectée aux frais de déplacement des membres des jurys d’examens
 
 <!-- p. 270 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 270 -->
 
 ##### AUTRES DÉPENSES
 
@@ -13320,10 +12500,8 @@ Il s’agit de crédits affectés à la réalisation des enquêtes d’insertion
 
 L’Observatoire National de l’Enseignement Agricole (ONEA) doit disposer dans le cadre de ses activités de moyens logistiques afin d’organiser des réunions régulières des membres de l’Observatoire (frais de déplacement), de réaliser des études sur des thématiques particulières et d’assurer la publication du rapport annuel.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p270-t423 pages=270 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -13331,21 +12509,18 @@ L’Observatoire National de l’Enseignement Agricole (ONEA) doit disposer dans
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.846.171 |  | 2.846.171 | 0 |
 |  | Total pour le programme | 1.262.050.645 |  | 1.259.470.974 | 2.579.671 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 271 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 271 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p271-t241 pages=271 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13354,10 +12529,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 4.195.217 | 5.941.917 | 3.356.000 | 3.356.000 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p271-t419 pages=271 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -13368,10 +12541,8 @@ Consolidation des emplois
 
 Les emplois rémunérés par les opérateurs sont des agents contractuels de droit public (83 %), d’anciens agents contractuels titularisés dans des corps de fonctionnaires à l’issue des plans de « déprécarisation » (9 %) et des agents contractuels de droit privé (8 %) recrutés dans le cadre de contrats aidés (contrats emploi-solidarité, contrats emploi-consolidé, emplois jeunes).
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p271-t613 pages=271 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -13384,7 +12555,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 272 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 272 -->
 
 ### Présentation des principaux opérateurs
 
@@ -13436,12 +12606,9 @@ L’activité des quatre établissements publics nationaux est organisée au tra
 
 <!-- p. 273 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 273 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p273-t103 pages=273 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13453,10 +12620,9 @@ Financements de l’État
 |  | Total |  |  | 92 000 | 3 392 700 | 3 246 000 | 3 246 000 |
 <!-- /tableau -->
 
-#### Budget prévisionnel de l’opérateur
-
-<!-- tableau id=p273-t320 pages=273 unite="(en milliers  d’euros)" -->
-Budget prévisionnel de l’opérateur
+<!-- tableau id=p273-t320 pages=273 -->
+- **Titre** : Budget prévisionnel de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 |  | Ressources de l’opérateur |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13467,17 +12633,15 @@ Budget prévisionnel de l’opérateur
 (en milliers  d’euros)
 
 <!-- tableau id=p273-t418 pages=273 -->
-Dépenses de l’opérateur
+- **Titre** : Dépenses de l’opérateur
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 5 762 | 6 568 | 3 035 | 15 365 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p273-t502 pages=273 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -13488,7 +12652,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 274 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 274 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -13526,12 +12689,9 @@ Moyens communs à l’enseignement technique agricole, public et privé
 
 <!-- p. 275 -->
 <!-- entete-page: PLF 2006 Programme 143 : Enseignement technique agricole -->
-<!-- pied-page: 275 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p275-t130 pages=275 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -13576,7 +12736,6 @@ C’est une action qui regroupe les moyens humains et financiers affectés à la
 Au sein de cette action, une partie des indemnités des membres de jurys d’examens a été affectée aux actions “mise en œuvre des enseignements dans les établissements privés” et  “évolution des compétences et dynamique territoriale” au prorata des inscrits aux examens de chacune des formations.
 
 <!-- p. 276 -->
-<!-- pied-page: 276 -->
 
 Par ailleurs une partie du personnel permanent a été affecté à l’action “évolution des compétences et dynamique territoriale” sur la base des ETP attribués à cette action par la DGER.
 

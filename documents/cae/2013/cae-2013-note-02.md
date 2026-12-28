@@ -39,7 +39,6 @@ en France que dans d’autres pays. Dans ce cadre, nous proposons de combiner de
 
 <!-- p. 2 -->
 <!-- entete-page: 2 Comment modérer les prix de l’immobilier ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 2 -->
 
 # Introduction1
 
@@ -127,7 +126,6 @@ Sources : European Mortgage Association et Eurostat.
 
 <!-- p. 3 -->
 <!-- entete-page: Février 2013 3 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 On peut dès lors considérer que les bénéfices d’une baisse des prix de l’immobilier en France (en termes d’accès au logement et de pouvoir d’achat) dépasseraient largement les inconvénients, en particulier si la baisse résultait d’une réo-rientation des politiques publiques qui devraient s’abstenir de soutenir les prix comme elles l’ont fait par le passé, à travers des politiques de subvention de la demande, sans s’occuper de l’offre. Nous proposons un ensemble de mesures visant à rétablir la neutralité entre la location et l’accession à la pro-priété, fluidifier le marché immobilier et encourager l’offre de logements et de terrains.
 
@@ -187,14 +185,11 @@ Pour expliquer la hausse des prix immobiliers sur la période 1996-2008, on peut
 
 <!-- p. 4 -->
 <!-- entete-page: 4 Comment modérer les prix de l’immobilier ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 2 -->
 
 sur la même période (source : Eurostat). De manière frap-pante, ces trois premiers facteurs favorables à une demande dynamique – la démographie, la hausse des patrimoines pri-vés et la hausse des revenus du travail – sont quasi absents en Allemagne, pays qui a connu une certaine stabilité des prix immobiliers au cours de cette période8.
 
-##### 1. Les facteurs d'augmentation des prix immobiliers en France, 1998-2008
-
 <!-- tableau id=p004-t215 pages=4 -->
-\1. Les facteurs d'augmentation des prix immobiliers en France, 1998-2008
+- **Titre** : 1. Les facteurs d'augmentation des prix immobiliers en France, 1998-2008
 
 | Demande | Demande | Demande | Demande | Demande | Demande | Offre | Offre | Offre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -206,18 +201,16 @@ sur la même période (source : Eurostat). De manière frap-pante, ces trois pr
 | › Assouplissement des condition de financement |  |  |  |  | s |  |  |  |
 | Demande étrangère dynamique |  |  |  |  |  |  |  |  |
 | Politiques de soutien à la demande |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Auteurs.
+- **Source** : Auteurs.
+<!-- /tableau -->
 
 Le quatrième facteur de demande – cette fois commun à toute la zone euro – est l’assouplissement des conditions de financement : baisse des taux d’intérêt et allongement de la durée des prêts. La part des emprunts immobiliers à 20 ans et plus est passée en France de 16 % du total des crédits en 2001 à 57 % en 2009, la durée moyenne augmentant de plus de 20 % au cours de cette période9. Selon le Centre d’ana-lyse stratégique10, l’assouplissement des conditions de finan-cement expliquerait plus de la moitié de la hausse des prix dans l’ancien. Même si elles restent fragiles, ces évaluations rejoignent celles obtenues pour d’autres pays11. Les condi-tions de financement ont joué d’autant plus en France que les ménages n’étaient pas encore très endettés au début de la hausse des prix12.
 
 Un cinquième facteur de demande est le dynamisme de la demande étrangère, à la fois pour des résidences secondaires et comme placement de valeur, voire avec une visée spécu-lative à Paris – l’une des villes les plus visitées au monde13. Le dernier facteur de demande, enfin, spécifique à la France, est la succession des plans de défiscalisations et d’incitation à l’acquisition (tableau 2). Au cours de la période, le gouver-nement fédéral allemand a, au contraire, fortement réduit les aides à la pierre.
 
-##### 2. Coût budgétaire en année pleine des dispositifs fiscaux immobiliers en millions d'euros
-
 <!-- tableau id=p004-t430 pages=4 -->
-\2. Coût budgétaire en année pleine des dispositifs fiscaux immobiliers en millions d'euros
+- **Titre** : 2. Coût budgétaire en année pleine des dispositifs fiscaux immobiliers en millions d'euros
 
 | Dispositif (validité) | Dispositif (validité) | Champ d'application | Champ d'application | Champ d'application | Champ d'application | 2011 | 2011 | 2012 | 2012 | 2013 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -233,9 +226,9 @@ Un cinquième facteur de demande est le dynamisme de la demande étrangère, à 
 | › Scellier intermédiaire (2008-2012) |  | Logements neufs ou anciens réhabilités |  |  |  | 120 |  | 225 |  |  | 310 |
 | › PTZ et PTZ+ (2005-…) |  | Première acquisition de la résidence principale |  |  |  | 1 100 |  | 1 340 |  | 1 370 4 340 |  |
 | › |  |  |  |  |  |  | 3 898 |  | 4 690 |  |  |
-<!-- /tableau -->
 
-Lecture : Les aides à la pierre en France datent de 1984 (dispositifs Quilès et Quilès-Méhaignerie). Certains dispositifs, comme le Périssol ou le Robien, ne sont plus accessibles mais ont encore un coût qui décroît progressivement. Pour une description détaillée des aides à la pierre en France, voir le Rapport du CAE n° 82 (2007) et le Rapport du ministère du Logement et de la Ville (février 2008). Note : (*) Prolongé jusqu’en 2009. Source : PLF (2013).
+- **Lecture** : Les aides à la pierre en France datent de 1984 (dispositifs Quilès et Quilès-Méhaignerie). Certains dispositifs, comme le Périssol ou le Robien, ne sont plus accessibles mais ont encore un coût qui décroît progressivement. Pour une description détaillée des aides à la pierre en France, voir le Rapport du CAE n° 82 (2007) et le Rapport du ministère du Logement et de la Ville (février 2008). Note : (*) Prolongé jusqu’en 2009. Source : PLF (2013).
+<!-- /tableau -->
 
 8  Selon les mêmes sources, les patrimoines privés sont passés en Allemagne de 350 % du PIB en 1998 à 400 % en 2008 ; les salaires horaires hors administrations ont augmenté de seulement 19 % entre 1997 et 2007, pour une inflation cumulée des prix à la consommation de 16 % sur la même période. Le lien entre dynamique des salaires et prix immobiliers est renforcé par l’observation des évolutions en Irlande et en Espagne avant la crise.
 
@@ -251,7 +244,6 @@ Lecture : Les aides à la pierre en France datent de 1984 (dispositifs Quilès e
 
 <!-- p. 5 -->
 <!-- entete-page: Février 2013 5 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 Ces six facteurs favorables à la demande se sont combinés à trois facteurs ayant pesé sur l’offre : l’insuffisante mobilisation des terrains en région parisienne, qui a débouché sur une pénurie chronique de logements14 ; de façon complémentaire, une mauvaise gestion de l’offre, du fait de la multiplicité des communes qui gèrent la politique immobilière et le foncier ; enfin, une hausse très forte du coût de la construction (+ 4 % par an au cours de la période). Les causes de cette hausse res-tent à étudier mais pourraient être liées à une organi sation trop peu concurrentielle du secteur qui conduit à ne pas répercuter aux acquéreurs les gains de productivité dans la construction.
 
@@ -323,7 +315,6 @@ Sources : INSEE pour le CAC40, Réserve fédérale de St. Louis pour l’or, Ré
 
 <!-- p. 6 -->
 <!-- entete-page: 6 Comment modérer les prix de l’immobilier ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 2 -->
 
 ## 2. Une comparaison France/Allemagne
 
@@ -375,7 +366,6 @@ L’insuffisance de l’offre est criante en Île-de-France. L’émiet-tement c
 
 <!-- p. 7 -->
 <!-- entete-page: Février 2013 7 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ##### tants apportent aussi des recettes fiscales), n’est pas favo-rable à des politiques ambitieuses de logement.
 
@@ -403,7 +393,6 @@ Toutes ces mesures relatives à la libération d’espaces de construction en su
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Comment modérer les prix de l’immobilier ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 2 -->
 
 2011 ; + 11 % en Allemagne sur la même période) mais par d’autres facteurs qui peuvent être liés à la productivité, à la prolifé ration des normes ou à des problèmes de concurrence (graphique 4). Certaines innovations techniques en chantier constituent une occasion très favorable de réduire ces coûts, à condition toutefois que les gains de productivité soient bien transmis dans les prix et non captés par la profession du fait d’un défaut de concurrence. Il serait souhaitable de confier à un groupe de travail technique le soin de sui vre attentivement les évolutions de prix dans le secteur de la construction, d’ef-fectuer les comparaisons internationales pertinentes et de repérer d’éventuelles prises de marge excessive.
 
@@ -479,7 +468,6 @@ Nous proposons de réduire, voire supprimer progressivement les mesures de défi
 
 <!-- p. 9 -->
 <!-- entete-page: Février 2013 9 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 #### Mettre progressivement un terme aux aides à la pierre
 
@@ -521,7 +509,6 @@ Pour les logements neufs, la taxe qui s’applique est la TVA (20 % à compter 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 Comment modérer les prix de l’immobilier ? -->
-<!-- pied-page: Les notes du conseil d’analyse économique, n° 2 -->
 
 La suppression des DMTO ferait perdre environ 9 milliards d’euros de recettes fiscales aux différentes collectivités publiques (chiffre 2011). Nous proposons de compenser cette perte par une réforme de la taxe foncière.
 
@@ -555,7 +542,6 @@ Lorsqu’un bien est taxé à sa valeur vénale, la plus-value latente est taxé
 
 <!-- p. 11 -->
 <!-- entete-page: Février 2013 11 -->
-<!-- pied-page: www.cae-eco.fr -->
 
 ## 3. Estimation de la valeur vénale des biens à partir des bases notariales
 

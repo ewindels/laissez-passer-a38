@@ -186,8 +186,9 @@ Les objectifs du CAS visent à rendre compte de la performance de la direction d
 
 ### ÉVOLUTION DES CRÉDITS
 
-<!-- tableau id=p010-t406 pages=10 unite="(en millions d'euros)" -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+<!-- tableau id=p010-t406 pages=10 -->
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+- **Unité** : (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -206,10 +207,9 @@ Le CAS « Gestion du patrimoine immobilier de l’État » ne porte pas de dépe
 
 En fonction de projets immobiliers, le CAS peut régulièrement contribuer, par des subventions d’investissement, au financement d'opérations immobilières d'opérateurs. Elles sont évaluées à 78 M€ en 2020.
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
-<!-- tableau id=p010-t688 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+<!-- tableau id=p010-t688 pages=10 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Unité** : (en millions d'euros)
 
 | Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -247,10 +247,8 @@ L’effort observé depuis plusieurs années, qui se traduit par une baisse tend
 
 Cet indicateur est décliné, par ailleurs, sur le périmètre d’une douzaine de programmes du budget général.
 
-### Indicateur : Rendement d'occupation des surfaces
-
 <!-- tableau id=p012-t150 pages=12 -->
-Indicateur : Rendement d'occupation des surfaces
+- **Titre** : Indicateur : Rendement d'occupation des surfaces
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -443,10 +441,8 @@ Aucun indicateur de performance n'est retenu pour ce programme.
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p021-t262 pages=21 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -454,10 +450,8 @@ Aucun indicateur de performance n'est retenu pour ce programme.
 | Total | 0 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t384 pages=21 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -470,20 +464,16 @@ Aucun indicateur de performance n'est retenu pour ce programme.
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t263 pages=22 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FDC et ADP prévus en 2019 |
 | --- | --- |
 | Total | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t363 pages=22 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | FDC et ADP prévus en 2019 |
 | --- | --- |
@@ -493,10 +483,8 @@ Aucun indicateur de performance n'est retenu pour ce programme.
 <!-- p. 23 -->
 <!-- entete-page: PLF 2020 Contribution des cessions immobilières au désendettement de l'État PRÉSENTATION STRATÉGIQUE Programme n° 721 23 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p023-t226 pages=23 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -524,20 +512,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p025-t252 pages=25 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | 0 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 0 | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 0 | Évaluation des engagements non couverts par des paiements au 31/12/2019 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p025-t360 pages=25 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2020 |  | CP 2021 |  | CP 2022 |  | CP au-delà 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,10 +533,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 Totaux 0 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p025-t576 pages=25 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -643,7 +625,7 @@ Les objectifs du programme 723 visent à rendre compte de la performance de la d
 ### INDICATEUR Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- tableau id=p030-t470 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -673,10 +655,8 @@ Les cibles annuelles ont été déterminées en fonction d'unune objectif de dim
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p031-t262 pages=31 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -687,10 +667,8 @@ Les cibles annuelles ont été déterminées en fonction d'unune objectif de dim
 | Total | 103 000 000 | 241 000 000 | 6 000 000 | 78 000 000 | 428 000 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t444 pages=31 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -706,10 +684,8 @@ Les cibles annuelles ont été déterminées en fonction d'unune objectif de dim
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p032-t263 pages=32 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -720,10 +696,8 @@ Les cibles annuelles ont été déterminées en fonction d'unune objectif de dim
 | Total | 107 000 000 | 244 286 587 | 40 000 000 | 391 286 587 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t444 pages=32 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -737,10 +711,8 @@ Les cibles annuelles ont été déterminées en fonction d'unune objectif de dim
 <!-- p. 33 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 33 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t226 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -793,10 +765,8 @@ La décomposition par action permet de ventiler l’utilisation des crédits du 
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p035-t256 pages=35 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -812,10 +782,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 447 000 000 | 214 000 000 | 53 130 000 | 13 870 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p035-t576 pages=35 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -842,10 +810,8 @@ La prévision de dépenses 2020 du programme n° 723 s’élève à 447 M€ e
 
 ### ACTION n° 11 62,6%
 
-### Opérations structurantes et cessions
-
 <!-- tableau id=p037-t218 pages=37 -->
-Opérations structurantes et cessions
+- **Titre** : Opérations structurantes et cessions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -871,10 +837,8 @@ Le responsable de programme privilégie, selon une approche globale et intermini
 
 Pour l’année 2020, 62,6% de l'enveloppe totale d'AE du programme sera consacrée aux opérations immobilières structurantes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t592 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -914,10 +878,8 @@ Les dépenses inscrites en titre 7 et plus particulièrement sur la ligne « dot
 
 - le projet Paris-Saclay, pour 4,45 M€ en 2020, qui vise à regrouper organismes de recherche, grandes écoles, universités et entreprises privées afin de créer un pôle d'excellence scientifique et technique de dimension internationale. Dans ce cadre, le produit de cession des biens mis à disposition d'établissements publics exerçant des missions d'enseignement supérieur ou de recherche contribue au financement par l'administration de tutelle de projets immobiliers situés dans le périmètre de l'opération d'intérêt national d'aménagement du plateau de Saclay.
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p038-t593 pages=38 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -932,10 +894,8 @@ Cette action participera à hauteur de 49% de son montant à la mise en œuvre d
 
 ### ACTION n° 12 5,1%
 
-### Contrôles règlementaires, audits, expertises et diagnostics
-
 <!-- tableau id=p039-t162 pages=39 -->
-Contrôles règlementaires, audits, expertises et diagnostics
+- **Titre** : Contrôles règlementaires, audits, expertises et diagnostics
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -963,10 +923,8 @@ Les audits, expertises et diagnostics peuvent être financés sur le programme d
 
 - de diagnostics préalables à des opérations lourdes devant permettre de juger de l’opportunité et de la faisabilité d’une opération donnée.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t612 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -988,10 +946,8 @@ Pour l’année 2020, 5,1% de l'enveloppe du programme seront consacrés à l'ac
 
 Le taux s’élève à 13,8% si l’on retient uniquement l’enveloppe du programme dédiée à l'entretien immobilier du propriétaire (hors action n° 11).
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p040-t237 pages=40 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1003,10 +959,8 @@ Cette action participera très marginalement à la mise en œuvre du grand plan 
 
 ### ACTION n° 13 10,5%
 
-### Maintenance à la charge du propriétaire
-
 <!-- tableau id=p040-t451 pages=40 -->
-Maintenance à la charge du propriétaire
+- **Titre** : Maintenance à la charge du propriétaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1031,10 +985,8 @@ Le taux s'élève à 28,1% de l’enveloppe dédiée à l'entretien du propriét
 <!-- p. 41 -->
 <!-- entete-page: PLF 2020 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 41 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t152 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1059,10 +1011,8 @@ Cette action ne contribue pas au GPI en ce qu'elle concerne avant tout la mainte
 
 ### ACTION n° 14 21,7%
 
-### Gros entretien, réhabilitation, mise en conformité et remise en état
-
 <!-- tableau id=p041-t600 pages=41 -->
-Gros entretien, réhabilitation, mise en conformité et remise en état
+- **Titre** : Gros entretien, réhabilitation, mise en conformité et remise en état
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1083,10 +1033,8 @@ Les travaux lourds à la charge du propriétaire, sont scindés en deux rubrique
 
 Pour l’année 2020, 21,7% de l'enveloppe totale du programme seront consacrés aux dépenses de gros entretien et de renouvellement. Le taux s'élève à 58,1% de l’enveloppe dédiée à l'entretien lourd du propriétaire (c'est-à-dire hors action n° 11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t280 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1126,10 +1074,8 @@ Une décision attributive de subvention a été signée au titre de 2019 par la 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2020 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 43 -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p043-t148 pages=43 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |

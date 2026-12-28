@@ -258,19 +258,17 @@ La réserve de précaution n’a pas été levée intégralement si on considèr
 <!-- p. 19 -->
 <!-- entete-page: MISSION « RÉGIMES SOCIAUX ET DE RETRAITE » 19 -->
 
-###### Tableau n° 1 : Mise en réserve et levée de réserve par programme (en €)
-
 <!-- tableau id=p019-t273 pages=19 -->
-Tableau n° 1 :  Mise en réserve et levée de réserve par programme (en €)
+- **Titre** : Tableau n° 1 :  Mise en réserve et levée de réserve par programme (en €)
 
 |  | Taux de mise en réserve | Montant mis en réserve | Levée de la réserve | Annulation de crédit en LFR | Dégel en gestion |
 | --- | --- | --- | --- | --- | --- |
 | P195 | 4 % | 45 948 578 | 18/11/21 | 18 646 963 * | 27 301 616 |
 | P197 | 3,97 % | 32 145 304 | 18/11/21 | 0 | 32 145 304 |
 | P198 | 4 % | 167 800 646 | 18/11/21 | 22 893 690 | 144 906 956 |
-<!-- /tableau -->
 
-Note : le dégel en gestion correspond au montant mis en réserve diminué de l’annulation de crédit en LFR 2 de fin de gestion (* y compris 2,4 M€ de crédits annulés dès juillet 2021 par la LFR 1 pour le programme 195). Sources : responsables de programme, CBCM.
+- **Note** : le dégel en gestion correspond au montant mis en réserve diminué de l’annulation de crédit en LFR 2 de fin de gestion (* y compris 2,4 M€ de crédits annulés dès juillet 2021 par la LFR 1 pour le programme 195). Sources : responsables de programme, CBCM.
+<!-- /tableau -->
 
 La Cour maintient ses réserves sur la pratique du gel de crédits sur la mission. L’annulation de crédits en LFR ne présuppose pas leur gel préalable.
 
@@ -330,10 +328,8 @@ Fin novembre 2020, entre la LFR de fin de gestion et l’arrêt des comptes, un 
 <!-- p. 25 -->
 <!-- entete-page: MISSION « RÉGIMES SOCIAUX ET DE RETRAITE » 25 -->
 
-###### Tableau n° 2 : Synthèse des crédits programmés et consommés 2018-2021 (en M€)
-
 <!-- tableau id=p025-t197 pages=25 -->
-Tableau n° 2 :  Synthèse des crédits programmés et consommés 2018-2021 (en M€)
+- **Titre** : Tableau n° 2 :  Synthèse des crédits programmés et consommés 2018-2021 (en M€)
 
 |  | P195 › AE | P195 › CP | P197 › AE | P197 › CP | P198 › AE | P198 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -348,17 +344,15 @@ Tableau n° 2 :  Synthèse des crédits programmés et consommés 2018-2021 (en 
 | LFR | -18,65 | -18,65 |  |  | -22,04 | -22,89 | -40,69 | -41,54 |
 | Total crédits consommés 2021 | 1 129,8 | 1 129,8 | 809,6 | 809,6 | 4 168,1 | 4 169,0 | 6 107,5 | 6 108,3 |
 | LFI 2022 | 1 095,8 | 1 095,8 | 802,0 | 802,0 | 4 204,5 | 4 204,5 | 6 102,4 | 6 102,4 |
-<!-- /tableau -->
 
-Note : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Sources : responsables de programme.
+- **Note** : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Sources : responsables de programme.
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Crédits autorisés et exécutés en 2021 par action (CP, en M€)
-
 <!-- tableau id=p026-t206 pages=26 -->
-Tableau n° 3 :  Crédits autorisés et exécutés en 2021 par action (CP, en M€)
+- **Titre** : Tableau n° 3 :  Crédits autorisés et exécutés en 2021 par action (CP, en M€)
 
 |  | LFI 2021 | Exécution 2021 | Exécution - LFI |
 | --- | --- | --- | --- |
@@ -379,9 +373,9 @@ Tableau n° 3 :  Crédits autorisés et exécutés en 2021 par action (CP, en M�
 | Total | 6 153,3 | 6 108,3 | -45,0 |
 | titre 3 - dépenses de fonctionnement | 10,2 | 10,2 | 0,0 |
 | titre 6 - dépenses d'intervention | 6 143,1 | 6 098,1 | -45,0 |
-<!-- /tableau -->
 
-Note : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Sources : responsables de programme.
+- **Note** : en raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Sources : responsables de programme.
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION « RÉGIMES SOCIAUX ET DE RETRAITE » 27 -->
@@ -433,23 +427,19 @@ Les subventions apportées par l’État financent la majeure partie des dépens
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2014-2021
-
 <!-- tableau id=p030-t216 pages=30 -->
-Tableau n° 4 : Rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2014-2021
+- **Titre** : Tableau n° 4 : Rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2014-2021
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CPRP SNCF | 62,3 % | 62,0 % | 62,0 % | 61,6 % | 62,1 % | 61,2 % | 63,4 % | 62,6 % |
 | › CRP RATP | 59,3 % | 58,4 % | 58,5 % | 60,5 % | 61,8 % | 58,2 % | 61,8 % | 60,9 % |
+
+- **Source** : Cour des comptes à partir des RAP et de l’exécution 2021.
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des RAP et de l’exécution 2021.
-
-###### Tableau n° 5 : Subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2021 (en M€)
-
 <!-- tableau id=p030-t351 pages=30 -->
-Tableau n° 5 :  Subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2021 (en M€)
+- **Titre** : Tableau n° 5 :  Subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2021 (en M€)
 
 |  | Dépenses de la branche vieillesse | Montant de la subvention de l'État | Montant des cotisations (prévision) | Cotisations rapportées aux dépenses | Subvention rapportée aux dépenses |
 | --- | --- | --- | --- | --- | --- |
@@ -458,9 +448,9 @@ Tableau n° 5 :  Subvention de l’État et cotisations en proportion des dépen
 | Retraite des marins | 1012,4 | 809,6 | 106,0 | 10,5 % | 80,0 % |
 | Retraite des mines | 1212,4 | 993,2 | 6,7 | 0,6 % | 81,9 % |
 | Total | 8705,8 | 5812,2 | 2521,8 | 29,0 % | 66,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données fournies par la direction du budget.
+- **Source** : Cour des comptes à partir des données fournies par la direction du budget.
+<!-- /tableau -->
 
 À l’exception de celles versées aux régimes de retraite des mines et des marins, pour lesquels l’État n’est pas juridiquement tenu d’équilibrer le solde annuel, ces subventions constituent des subventions d’équilibre25.
 
@@ -495,10 +485,8 @@ Les projections des caisses en euros constants mettent en évidence une décrois
 <!-- p. 33 -->
 <!-- entete-page: MISSION « RÉGIMES SOCIAUX ET DE RETRAITE » 33 -->
 
-###### Tableau n° 6 : Masse des pensions 2021-2030 (en M€ constants)
-
 <!-- tableau id=p033-t186 pages=33 -->
-Tableau n° 6 :  Masse des pensions 2021-2030 (en M€ constants)
+- **Titre** : Tableau n° 6 :  Masse des pensions 2021-2030 (en M€ constants)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,9 +494,9 @@ Tableau n° 6 :  Masse des pensions 2021-2030 (en M€ constants)
 | CRP RATP | 1 203 | 1 198 | 1 211 | 1 223 | 1 237 | 1 250 | 1 257 | 1 265 | 1 274 | 1 282 |
 | Retraite des marins | 991 | 982 | 971 | 960 | 944 | 929 | 913 | 898 | 884 | 870 |
 | Retraite des mines | 1 177 | 1 120 | 1 062 | 1 005 | 976 | 925 | 876 | 829 | 784 | 741 |
-<!-- /tableau -->
 
-Sources : responsables de programme, sauf pour le régime des mines (estimation de la Cour des comptes à partir des projections du Conseil d’orientation des retraites de 2017).
+- **Source** : responsables de programme, sauf pour le régime des mines (estimation de la Cour des comptes à partir des projections du Conseil d’orientation des retraites de 2017).
+<!-- /tableau -->
 
 La masse des cotisations diminuera dans le même temps dans les régimes fermés (elle va s’éteindre prochainement dans le régime des mines et les effets de la fermeture du régime seront progressifs à la CPRP SNCF). Elle diminuerait également dans le régime des marins mais devrait continuer à augmenter à la CRP RATP.
 
@@ -523,10 +511,8 @@ Selon les dernières projections de la CPRP SNCF prenant en compte le pacte ferr
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Financement de la CPRP SNCF 2021-2050 (en M€ constants)
-
 <!-- tableau id=p034-t257 pages=34 -->
-Tableau n° 7 :  Financement de la CPRP SNCF 2021-2050 (en M€ constants)
+- **Titre** : Tableau n° 7 :  Financement de la CPRP SNCF 2021-2050 (en M€ constants)
 
 |  | 2021 | 2025 | 2030 | 2035 | 2040 | 2045 | 2050 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,9 +521,9 @@ Tableau n° 7 :  Financement de la CPRP SNCF 2021-2050 (en M€ constants)
 | Moyens d’équilibre | 3 320 | 3 197 | 2 933 | 3 008 | 3 179 | 3 274 | 3 335 |
 | Part des pensions financées par les cotisations | 37,0 % | 35,4 % | 36,0 % | 31,6 % | 25,0 % | 18,3 % | 10,6 % |
 | Part des pensions financées par les moyens d’équilibre | 63,5 % | 65,1 % | 64,5 % | 68,9 % | 75,4 % | 82,2 % | 89,8 % |
-<!-- /tableau -->
 
-Note : les moyens d’équilibre représentent principalement la subvention de l’État (s’y ajoutent la compensation démographique et celle versée par la Cnav et l’Agirc-Arrco). Source : Cour des comptes à partir des données communiquées par la DGITM.
+- **Note** : les moyens d’équilibre représentent principalement la subvention de l’État (s’y ajoutent la compensation démographique et celle versée par la Cnav et l’Agirc-Arrco). Source : Cour des comptes à partir des données communiquées par la DGITM.
+<!-- /tableau -->
 
 La question des ressources de la CPRP SNCF est essentielle pour limiter la charge pour l’État. L’article 25 de la LFSS pour 2020 instaure dès 2020 une obligation de compensation du régime de la SNCF par les régimes de droit commun, dont le nombre des cotisants est augmenté par l’arrêt des recrutements sous le statut de la SNCF. En outre, il convient d’intégrer le complément financier que le régime devrait recevoir au titre de la compensation démographique inter-régimes. En effet, en fermant le statut de la SNCF, la loi pour un nouveau pacte ferroviaire influe sur la structure démographique du régime en accentuant le déséquilibre entre la population cotisante et la population retraitée du régime spécial. Or, ce déséquilibre est pour partie compensé par la compensation démographique inter-régimes.
 
@@ -556,10 +542,8 @@ Les valeurs 2020 et 2021 correspondent aux acomptes fixés par les trois régime
 
 ###### Tableau n° 8 : Compensation versée par la CNAV et l’AGIRC-
 
-###### ARRCO à la CPRP SNCF suite à la fermeture du statut SNCF (en M€ constants)
-
 <!-- tableau id=p035-t344 pages=35 -->
-ARRCO à la CPRP SNCF suite à la fermeture du statut SNCF (en M€ constants)
+- **Titre** : ARRCO à la CPRP SNCF suite à la fermeture du statut SNCF (en M€ constants)
 
 | En M€ constants | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -629,17 +613,15 @@ L’exécution du CFA s’établit à 137,6 M€, en retrait par rapport à la L
 
 Le nombre de nouveaux bénéficiaires du CFA a été très volatil jusqu’en 2018, sans que cette volatilité ne puisse être justifiée par une quelconque évolution réglementaire ou un élément de conjoncture particulier. Depuis, il est plus stable mais aurait augmenté en 2021 selon les dernières estimations fournies par le gestionnaire Klésia à la DGITM.
 
-###### Tableau n° 9 : Nombre d’entrées en CFA 2012-2021
-
 <!-- tableau id=p038-t488 pages=38 -->
-Tableau n° 9 :  Nombre d’entrées en CFA 2012-2021
+- **Titre** : Tableau n° 9 :  Nombre d’entrées en CFA 2012-2021
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Flux annuel | 1128 | 2025 | 1812 | 1142 | 1839 | 2599 | 2316 | 2341 | 2325 | 2474 |
-<!-- /tableau -->
 
-Source : PAP 2022 et DGITM pour les années 2020 et 2021.
+- **Source** : PAP 2022 et DGITM pour les années 2020 et 2021.
+<!-- /tableau -->
 
 Il est difficile de réconcilier ces données avec les évolutions des crédits consommés au titre du CFA. Pour cela, il serait utile de pouvoir disposer du nombre de bénéficiaires en moyenne annuelle, or cette donnée pour 2021 n’a pas été renseignée. L’âge moyen de départ en CFA serait un peu inférieur à 58 ans, ce qui conduirait à une durée moyenne en CFA d’un peu plus de quatre ans pour atteindre l’âge légal d’ouverture des droits à retraite de 62 ans. Les sorties de CFA en 2021 pourraient être notamment la contrepartie d’entrées en CFA en 2016, dont le nombre a été relativement faible par rapport à celui des entrées en 2021, mais cette explication mériterait d’être confirmée. En outre, dans le PAP annexé au PLF pour 2022, Klésia prévoyait une forte diminution du nombre de départs en CFA en 2021 (seulement 1880), compte tenu de l’accord du 17 juillet 2020 introduisant notamment une décote pour les départs en CFA avant 58 ans (cf. 1.3.1). Or, la dernière estimation du nombre de départs en CFA en 2021 est beaucoup plus élevée (2474, soit +32 % par rapport à la prévision), supérieure même au nombre de départs en 2020. L’explication avancée par la DGITM d’un rattrapage en 2021 du paiement des nouveaux dossiers reçus en 2020, avec la précipitation de dépôts de dossiers de demande de CFA fin 2020 et une gestion perturbée par la crise sanitaire, mériterait également d’être étayée.
 
@@ -763,10 +745,8 @@ L’ENIM gère l’ensemble de la protection sociale des marins (retraite, malad
 
 En 2021, les objectifs de la COG pour les différentes dépenses de fonctionnement de l’ENIM ont été respectés.
 
-###### Tableau n° 10 : Dépenses de fonctionnement de l’ENIM 2016-2021 (en M€ courants)
-
 <!-- tableau id=p044-t334 pages=44 -->
-Tableau n° 10 :  Dépenses de fonctionnement de l’ENIM 2016-2021 (en M€ courants)
+- **Titre** : Tableau n° 10 :  Dépenses de fonctionnement de l’ENIM 2016-2021 (en M€ courants)
 
 |  | Dépenses de personnel | 2016 › Dépenses de personnel | 2017 › Dépenses de personnel | 2018 › Dépenses de personnel | 2019 › Dépenses de personnel | 2020 › Dépenses de personnel | 2021 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,9 +761,9 @@ Tableau n° 10 :  Dépenses de fonctionnement de l’ENIM 2016-2021 (en M€ cou
 |  | Total dépenses de fonctionnement |  |  |  |  |  |  |  |
 | Objectif de la COG |  |  | 28,40 | 27,40 | 27,00 | 26,48 |  | 27,69 |
 | Exécution |  | 28,18 | 26,85 | 27,11 | 27,46 | 26,25 |  | 25,54 |
-<!-- /tableau -->
 
-Notes : toutes branches ; la COG ayant été signée tardivement, il n’y a pas eu de cadrage COG pour 2016 ; les données 2021 sont provisoires. Sources : DAM, ENIM.
+- **Note** : toutes branches ; la COG ayant été signée tardivement, il n’y a pas eu de cadrage COG pour 2016 ; les données 2021 sont provisoires. Sources : DAM, ENIM.
+<!-- /tableau -->
 
 Les pistes d’économies mises en œuvre dans le cadre de la trajectoire fixée par la COG ne peuvent avoir qu’un impact marginal pour le budget de l’État au regard du montant de la SCSP, qui vise à couvrir l’intégralité des dépenses de l’ENIM pour la gestion de la branche vieillesse.
 
@@ -796,19 +776,17 @@ Depuis la première COG couvrant 2013-2015, le nombre d’ETPT n’a cessé de d
 
 Le transfert du recouvrement à l’ACOSS avec le passage à la déclaration sociale nominative (DSN) a été initié en 2020 : une convention a été signée le 20 juillet 2020 relative à l’organisation des relations financières entre l’ACOSS et l’ENIM et plus de 80 % des employeurs utilisaient la DSN fin 202141.
 
-###### Tableau n° 11 : Plafond d’emplois de l’ENIM prévu et exécuté 2014-2021 (en ETPT)
-
 <!-- tableau id=p045-t367 pages=45 -->
-Tableau n° 11 :  Plafond d’emplois de l’ENIM prévu et exécuté 2014-2021 (en ETPT)
+- **Titre** : Tableau n° 11 :  Plafond d’emplois de l’ENIM prévu et exécuté 2014-2021 (en ETPT)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois (LFI) | 364 | 352 | 344 | 337 | 319 | 307 | 294 | 293 |
 | Exécution du plafond d'emplois | 363 | 352 | 344 | 326 | 314 | 301 | 288 | 278 |
 | Écart | -1 | 0 | 0 | -11 | -5 | -6 | -6 | -15 |
-<!-- /tableau -->
 
-Sources : DAM, ENIM.
+- **Source** : DAM, ENIM.
+<!-- /tableau -->
 
 Un programme de cessions immobilières a été initié en 2016. En 2021, un seul immeuble a été vendu pour un prix avoisinant 1 M€. En tout état de cause, les produits de cessions ne conduisent pas à une réduction du besoin de financement de l’ENIM : ils sont prioritairement affectés aux investissements, qui seraient alors autofinancés, ou servent à assurer le coût d’entretien du patrimoine immobilier.
 
@@ -821,18 +799,16 @@ Depuis 2012, l’État a ajusté sa subvention à l’ENIM en faisant appel à l
 
 Cette pratique a atteint ses limites en 2019 : pour reconstituer la trésorerie de la branche vieillesse, qui avait atteint un niveau très faible, un versement de 9,9 M€ depuis le programme 198 a dû être réalisé en 2019. Malgré la crise sanitaire, comme en 2020, la trésorerie de la branche vieillesse de l’ENIM a pu être maintenue à un niveau élevé fin 2021 sans versement complémentaire par rapport à la LFI, le résultat de la branche vieillesse étant positif (cf. 1.2.2).
 
-###### Tableau n° 12 : Résultat et trésorerie de l’ENIM branche vieillesse 2015-2021 (en M€ courants)
-
 <!-- tableau id=p046-t305 pages=46 -->
-Tableau n° 12 : Résultat et trésorerie de l’ENIM branche vieillesse 2015-2021 (en M€ courants)
+- **Titre** : Tableau n° 12 : Résultat et trésorerie de l’ENIM branche vieillesse 2015-2021 (en M€ courants)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat | -7 | -24 | -2,5 | -3 | 17 | 12 | 11,3 |
 | Trésorerie | 41,7 | 14,9 | 4,8 | 9,6 | 25,4 | 34,4 | 44 |
-<!-- /tableau -->
 
-Note : les données 2021 sont provisoires. Sources : DAM, ENIM.
+- **Note** : les données 2021 sont provisoires. Sources : DAM, ENIM.
+<!-- /tableau -->
 
 La révision en 2017 du profil de versement des subventions (la mensualité de janvier est désormais majorée afin de renforcer le niveau de trésorerie dès le début de l’année) montre néanmoins la mise sous tension de l’établissement. En cas de besoin, comme l’ENIM n’est pas autorisé à emprunter42, la trésorerie de la branche maladie contribue à assurer le paiement des pensions (comme par exemple début décembre 2020). Cela n’a pas été nécessaire en 2021.
 
@@ -845,10 +821,8 @@ Bien que relevant du titre 6, les subventions accordées par cette mission couvr
 <!-- p. 47 -->
 <!-- entete-page: MISSION « RÉGIMES SOCIAUX ET DE RETRAITE » 47 -->
 
-###### Tableau n° 13 : Coûts et ratio de gestion 2015-2022
-
 <!-- tableau id=p047-t185 pages=47 -->
-Tableau n° 13 :  Coûts et ratio de gestion 2015-2022
+- **Titre** : Tableau n° 13 :  Coûts et ratio de gestion 2015-2022
 
 |  |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,9 +834,9 @@ Tableau n° 13 :  Coûts et ratio de gestion 2015-2022
 | par la RATP) | Ratio de gestion (€) | 0,55 | 0,55 | 0,49 | 0,42 | 0,42 | 0,41 | 0,44 | 0,45 |
 | Régime de retraite | Coûts de gestion (M€ courants) | 8,8 | 8,6 | 8,5 | 9,3 | 9,6 | 9,5 | 9,6 | 9,6 |
 | des marins | Ratio de gestion (€) | NC | 0,81 | 0,82 | 0,90 | 0,94 | 0,95 | 0,96 | 0,97 |
-<!-- /tableau -->
 
-Note : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension ; prévisions pour 2021 et 2022. Sources : PAP successifs.
+- **Note** : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension ; prévisions pour 2021 et 2022. Sources : PAP successifs.
+<!-- /tableau -->
 
 Pour les quatre principaux régimes de retraite financés par la mission (RATP, SNCF, mines et marins), l’État est lié par une COG, qui prévoit un suivi des coûts de gestion. Bien que ces coûts soient très inférieurs aux charges de pension, ils constituent un des déterminants de la dépense auquel l’État doit veiller, ce déterminant étant le seul qui soit véritablement pilotable.
 
@@ -1055,10 +1029,8 @@ Rapport sur l’application des lois de financement de la sécurité sociale, ch
 
 MISSION « RÉGIMES SOCIAUX ET DE RETRAITE » 59
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p059-t194 pages=59 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1069,7 +1041,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 <!-- p. 60 -->
 
 <!-- tableau id=p060-t176 pages=60 -->
-60 COUR DES COMPTES
+- **Titre** : 60 COUR DES COMPTES
 
 |  |  | budget) en vue de la création d’indicateurs permettant d’évaluer la qualité de service des caisses ou la suppression de certains jugés peu efficaces. La DAM considère que la question des indicateurs pourra être utilement abordée dans le cadre de la révision de la COG. | (« pensions civiles et militaires de retraite et allocations temporaires d’invalidité ») : le rapport entre les coûts de gestion et les prestations servies n’est plus exprimé en %, mais en termes de dépenses de gestion pour 100 € de prestations servies. |  |
 | --- | --- | --- | --- | --- |

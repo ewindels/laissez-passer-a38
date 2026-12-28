@@ -53,7 +53,6 @@ Pour la présentation des crédits votés pour 2005 dans la nomenclature prévue
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -115,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
     - Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions — p. 177
@@ -178,7 +176,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 <!-- sommaire -->
   - Approvisionnement des armées en produits pétroliers — p. 329
@@ -201,18 +198,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Comptes spéciaux -->
-<!-- pied-page: 7 -->
 
 # Récapitulations
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Comptes spéciaux : récapitulations -->
-<!-- pied-page: 8 -->
-
-#### Solde des comptes spéciaux
 
 <!-- tableau id=p008-t150 pages=8 -->
-Solde des comptes spéciaux
+- **Titre** : Solde des comptes spéciaux
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -229,10 +222,8 @@ Solde des comptes spéciaux
 
 (+ : excédent ;   - : charge)
 
-#### Autorisations de découvert des comptes spéciaux
-
 <!-- tableau id=p008-t383 pages=8 -->
-Autorisations de découvert des comptes spéciaux
+- **Titre** : Autorisations de découvert des comptes spéciaux
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -243,12 +234,9 @@ Autorisations de découvert des comptes spéciaux
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Comptes spéciaux : récapitulations -->
-<!-- pied-page: 9 -->
-
-#### Recettes et crédits des comptes spéciaux pour 2006 ayant leur contrepartie au budget général
 
 <!-- tableau id=p009-t157 pages=9 -->
-Recettes et crédits des comptes spéciaux pour 2006 ayant leur contrepartie au budget général
+- **Titre** : Recettes et crédits des comptes spéciaux pour 2006 ayant leur contrepartie au budget général
 
 | Désignation des comptes | + | Recettes1 | Autorisations d’engagement2 |  | Crédits |
 | --- | --- | --- | --- | --- | --- |
@@ -269,18 +257,14 @@ Recettes et crédits des comptes spéciaux pour 2006 ayant leur contrepartie au 
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Comptes spéciaux -->
-<!-- pied-page: 11 -->
 
 # Comptes d’affectation spéciale
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Comptes d’affectation spéciale -->
-<!-- pied-page: 12 -->
-
-#### Récapitulation des recettes, crédits et soldes
 
 <!-- tableau id=p012-t139 pages=12 -->
-Récapitulation des recettes, crédits et soldes
+- **Titre** : Récapitulation des recettes, crédits et soldes
 
 | Désignation des comptes | Évaluation des recettes › LFI 2005 | Évaluation des recettes › PLF 2006 | Évaluation des crédits › LFI 2005 PLF 2006 Autorisations d’engagement Crédits de paiement |  | Solde › LFI 2005 | Solde › PLF 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -303,7 +287,6 @@ Récapitulation des recettes, crédits et soldes
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Cinéma, audiovisuel et expression radiophonique locale : synthèse -->
-<!-- pied-page: 13 -->
 
 ### CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE
 
@@ -337,7 +320,6 @@ Objet : Ce compte d’affectation spéciale est composé de trois sections :
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Cinéma, audiovisuel et expression radiophonique locale : synthèse -->
-<!-- pied-page: 14 -->
 
 La deuxième section retrace principalement :
 
@@ -355,14 +337,11 @@ La deuxième section retrace principalement :
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Cinéma, audiovisuel et expression radiophonique locale : synthèse -->
-<!-- pied-page: 15 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p015-t203 pages=15 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Section › Programme › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Section › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Section › Ministre intéressé › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES Industries cinématographiques Ministre de la culture et de la communication SECTION 2. INDUSTRIES AUDIOVISUELLES Industries audiovisuelles Ministre de la culture et de la communication SECTION 3. SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE Soutien à l’expression radiophonique Ministre de la culture et de la locale communication | Recettes › 263.761.000 231.770.000 23.750.000 | Crédits › Autorisations d’engagement Crédits de paiement › 263.761.000 263.761.000 263.761.000 231.770.000 231.770.000 231.770.000 23.750.000 23.750.000 23.750.000 |  | Solde › 0 0 0 |  | Solde › 0 0 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -373,12 +352,9 @@ La deuxième section retrace principalement :
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Cinéma, audiovisuel et expression radiophonique locale : synthèse -->
-<!-- pied-page: 16 -->
-
-##### Évaluation et justification des recettes, par section et ligne
 
 <!-- tableau id=p016-t136 pages=16 -->
-Évaluation et justification des recettes, par section et ligne
+- **Titre** : Évaluation et justification des recettes, par section et ligne
 
 | Section / Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -407,12 +383,9 @@ Justification des prévisions de recettes des sections n°s 1 et 2 : Ces recette
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Cinéma, audiovisuel et expression radiophonique locale : synthèse -->
-<!-- pied-page: 17 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p017-t136 pages=17 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Section Numéros et intitulés du programme et de l’action › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Autorisations d’engagement › Votées pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Demandées pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Votés pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Demandés pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -429,12 +402,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Cinéma, audiovisuel et expression radiophonique locale : synthèse -->
-<!-- pied-page: 18 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p018-t136 pages=18 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Section Numéro et intitulé du programme / Titre › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Autorisations d’engagement › Votées pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Demandées pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Autorisations d’engagement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Votés pour 2005 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |  | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Demandés pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Crédits de paiement › Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES | Fonds de concours attendus pour 2006 › SECTION 1. INDUSTRIES CINÉMATOGRAPHIQUES |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -451,7 +421,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 19 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 19 -->
 
 # Programme 711 :
 
@@ -459,16 +428,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 20 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 20 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p020-t244 pages=20 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -479,10 +445,8 @@ Autorisations d’engagement
 | Totaux |  | 12.133.000 | 251.628.000 | 263.761.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p020-t392 pages=20 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -495,14 +459,11 @@ Crédits de paiement
 
 <!-- p. 21 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 21 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p021-t174 pages=21 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -513,10 +474,8 @@ Autorisations d’engagement
 | Totaux | 12.266.000 | 254.380.000 | 266.646.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p021-t322 pages=21 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -529,12 +488,9 @@ Crédits de paiement
 
 <!-- p. 22 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 22 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p022-t131 pages=22 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -549,14 +505,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 23 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 23 -->
 
 ##### Évaluation des dépenses fiscales3
 
-##### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p023-t180 pages=23 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p023-t180 pages=23 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -569,14 +523,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 24 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 24 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p024-t222 pages=24 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -599,7 +550,6 @@ Action n°04 (4,60%)
 
 <!-- p. 25 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 25 -->
 
 #### Présentation du programme
 
@@ -619,7 +569,6 @@ Structuration en actions : Le programme se compose de quatre actions. Les trois 
 
 <!-- p. 26 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 26 -->
 
 #### Présentation des actions
 
@@ -645,7 +594,6 @@ Promotion du cinéma en France et à l’étranger : Le CNC apporte son soutien 
 
 <!-- p. 27 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 27 -->
 
 ###### Action n° 03 : Diffusion
 
@@ -669,7 +617,6 @@ L’action du ministère de la Culture et de la communication au titre du progra
 
 <!-- p. 28 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 28 -->
 
 Ces deux axes majeurs d’intervention, loin d’être antinomiques, sont étroitement liés. C’est bien la santé économique du secteur qui permet d’amortir le coût d’œuvres non rentables. En sens inverse, le renouvellement et la diversité de la création et de la diffusion garantissent la pérennité de l’industrie française et sa capacité à proposer une offre tantôt alternative, tantôt concurrente des cinématographies étrangères, en premier lieu américaine. L’originalité du système français est bien de faire jouer cette complémentarité entre les dimensions industrielle et artistique du cinéma. A la différence d’autres champs de la politique publique culturelle, l’action du CNC est uniquement dirigée vers des acteurs privés, dont l’activité est, dans la très grande majorité des cas, régie par les règles du marché. Elle revêt un caractère essentiellement incitatif. La mesure de son impact sur le comportement des professionnels et des consommateurs de cinéma est donc rendue difficile par le fait que ces comportements dépendent pour une large part de paramètres exogènes. De surcroît, ce secteur connaît des évolutions profondes et rapides : les modes de financement évoluent et se complexifient, l’environnement européen et international encadre de plus en plus strictement les politiques publiques de soutien au cinéma ; enfin et surtout, les mutations technologiques bouleversent les modes de production, de diffusion et de consommation des œuvres cinématographiques. Compte tenu de l’ensemble de ces paramètres, le choix des objectifs de performance du programme s’est fondé sur deux considérations :
 
@@ -687,10 +634,8 @@ Ces deux axes majeurs d’intervention, loin d’être antinomiques, sont étroi
 
 L’objectif premier de la politique en faveur du cinéma est d’assurer à la création d’initiative française l’audience en salle la plus large possible, en France comme à l’étranger. Le système de soutien public au cinéma contribue à ce succès, qui dépend cependant largement de paramètres exogènes (décisions économiques et artistiques des producteurs, comportements des consommateurs, qualité et succès des productions étrangères, etc.). Les indicateurs retenus sont fondés sur une approche quantitative, à l’exception de l’indicateur n° 3, qui mesure de façon indirecte l’impact de la politique générale de promotion de la création cinématographique française et la reconnaissance de sa qualité. L’évolution de l’indicateur n° 1 est à replacer dans une perspective chronologique de moyen terme : l’année 2001, exceptionnelle, mise à part, la part du marché du cinéma français s’est située, entre 1997 et 2003 (inclus), en-deçà de 35 %. Au regard de cette évolution, l’objectif visé en 2006 et 2007 est de consolider la performance remarquable réalisée en 2004.
 
-###### Indicateur n° 1 : Part de marché des films nationaux, en salle, au sein du marché domestique
-
 <!-- tableau id=p028-t636 pages=28 -->
-Indicateur n° 1 : Part de marché des films nationaux, en salle, au sein du marché domestique
+- **Titre** : Indicateur n° 1 : Part de marché des films nationaux, en salle, au sein du marché domestique
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -705,12 +650,9 @@ Source des données : CNC / Service des études, des statistiques et de la prosp
 
 <!-- p. 29 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 29 -->
-
-###### Indicateur n° 2 : Nombre de films français montrés en salle à l’étranger
 
 <!-- tableau id=p029-t097 pages=29 -->
-Indicateur n° 2 : Nombre de films français montrés en salle à l’étranger
+- **Titre** : Indicateur n° 2 : Nombre de films français montrés en salle à l’étranger
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -719,10 +661,8 @@ Indicateur n° 2 : Nombre de films français montrés en salle à l’étranger
 
 ###### Source des données : UNIFRANCE. Explications : ces données portent sur les films français au sens de l’agrément du CNC. Le CNC finance à hauteur de 75 % l’association UNIFRANCE qui a pour objet la promotion des films français sur les marchés étrangers.
 
-###### Indicateur n° 3 : Part des films français parmi les films montrés dans les principaux festivals internationaux
-
 <!-- tableau id=p029-t210 pages=29 -->
-Indicateur n° 3 : Part des films français parmi les films montrés dans les principaux festivals internationaux
+- **Titre** : Indicateur n° 3 : Part des films français parmi les films montrés dans les principaux festivals internationaux
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -733,10 +673,8 @@ Indicateur n° 3 : Part des films français parmi les films montrés dans les pr
 
 Source des données : CNC. Précision méthodologique : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarno, Toronto et San Sebastien. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »).
 
-###### Indicateur n° 4 : Part du chiffre d’affaires du cinéma français réalisée à l’étranger
-
 <!-- tableau id=p029-t357 pages=29 -->
-Indicateur n° 4 : Part du chiffre d’affaires du cinéma français réalisée à l’étranger
+- **Titre** : Indicateur n° 4 : Part du chiffre d’affaires du cinéma français réalisée à l’étranger
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -759,12 +697,9 @@ Le soutien au renouvellement de la création est un gage de qualité de la produ
 
 <!-- p. 30 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 30 -->
-
-###### Indicateur n° 1 : Part des premiers et deuxièmes films parmi l’ensemble des films ayant fait l’objet d’un avis favorable au titre de l’avance sur recettes avant réalisation
 
 <!-- tableau id=p030-t107 pages=30 -->
-Indicateur n° 1 : Part des premiers et deuxièmes films parmi l’ensemble des films ayant fait l’objet d’un avis favorable au titre de l’avance sur recettes avant réalisation
+- **Titre** : Indicateur n° 1 : Part des premiers et deuxièmes films parmi l’ensemble des films ayant fait l’objet d’un avis favorable au titre de l’avance sur recettes avant réalisation
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -775,10 +710,8 @@ Indicateur n° 1 : Part des premiers et deuxièmes films parmi l’ensemble des 
 
 Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective. Explications : cet indicateur mesure la part des premiers et deuxièmes films ayant reçu un avis favorable de la commission de l’avance sur recettes avant réalisation par rapport au nombre total de films ayant reçu un tel avis favorable.
 
-###### Indicateur n° 2 : Nombre de sélections et de prix obtenus dans les principaux festivals par les films ayant bénéficié de l’avance sur recettes
-
 <!-- tableau id=p030-t274 pages=30 -->
-Indicateur n° 2 : Nombre de sélections et de prix obtenus dans les principaux festivals par les films ayant bénéficié de l’avance sur recettes
+- **Titre** : Indicateur n° 2 : Nombre de sélections et de prix obtenus dans les principaux festivals par les films ayant bénéficié de l’avance sur recettes
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -788,10 +721,8 @@ Indicateur n° 2 : Nombre de sélections et de prix obtenus dans les principaux 
 
 Source des données : CNC / Direction du cinéma. Explications : les festivals retenus sont ceux de Cannes, Berlin, Venise, Locarno, Toronto et San Sebastien. Seules les sélections officielles des festivals sont prises en considération (pour Toronto, il s’agit de la sélection « Vision »).
 
-###### Indicateur n° 3 : Part des séances de projection de films recommandés "art et essai" dans les salles classées "art et essai" excédant le nombre minimal de séances de films recommandés "art et essai" requis pour l’obtention de ce classement
-
 <!-- tableau id=p030-t430 pages=30 -->
-Indicateur n° 3 : Part des séances de projection de films recommandés "art et essai" dans les salles classées "art et essai" excédant le nombre minimal de séances de films recommandés "art et essai" requis pour l’obtention de ce classement
+- **Titre** : Indicateur n° 3 : Part des séances de projection de films recommandés "art et essai" dans les salles classées "art et essai" excédant le nombre minimal de séances de films recommandés "art et essai" requis pour l’obtention de ce classement
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -800,10 +731,8 @@ Indicateur n° 3 : Part des séances de projection de films recommandés "art et
 
 Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective. Explications : le classement des salles dans la catégorie « art et essai » répond à plusieurs critères, dont la proportion de séances réalisées avec des films recommandés « art et essai » par rapport au total des séances offertes. L’application de ce dernier critère tient compte de la localisation de l’établissement et du nombre d’écrans. Il varie de 20 %, pour les établissements implantés dans une unité urbaine de moins de 20 000 habitants ou dans une commune située en zone rurale, à 65 %, pour les établissements implantés dans une commune-centre de plus de 100 000 habitants ou une unité urbaine de plus de 200 000 habitants. L’indicateur évalue l’effort de programmation de films « art et essai » réalisé par les exploitants au-delà du minimum imposé et mesure, par conséquent, leur contribution à la diversité de l’offre cinématographique.
 
-###### Indicateur n° 4 : Part des films d’animation, documentaires ou expérimentaux parmi les films de court métrage soutenus
-
 <!-- tableau id=p030-t595 pages=30 -->
-Indicateur n° 4 : Part des films d’animation, documentaires ou expérimentaux parmi les films de court métrage soutenus
+- **Titre** : Indicateur n° 4 : Part des films d’animation, documentaires ou expérimentaux parmi les films de court métrage soutenus
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -815,16 +744,13 @@ Source des données : CNC : Direction de la création, des territoires et des pu
 
 <!-- p. 31 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 31 -->
 
 ###### Objectif n° 3 (du point de vue du citoyen et du contribuable) : Contribuer à une répartition de l’offre cinématographique équilibrée sur l’ensemble du territoire.
 
 L’action du CNC contribue à assurer l’accès du plus grand nombre à une offre cinématographique diversifiée sur l’ensemble du territoire. L’indicateur n° 1 illustre cet objectif en mesurant la part de la fréquentation en zone rurale et dans les unités urbaines de moins de 30 000 habitants. Certains mécanismes influent indirectement sur les choix opérés par les acteurs privés : c’est le cas du soutien automatique à l’exploitation, dont la forte dégressivité du barème favorise les petites et moyennes exploitations, qui constituent l’essentiel du parc de salles dans les petites villes. D’autres dispositifs visent à remédier directement aux disparités territoriales de diffusion des films. Il en va ainsi de l’aide sélective à la création et à la modernisation des salles réservée aux zones insuffisamment équipées, en particulier dans les secteurs ruraux et dans la périphérie des grandes villes. L’indicateur n° 2 mesure l’effet de levier de ces aides sur les autres sources de financement des travaux effectués dans ces salles. C’est également l’une des finalités de l’action de l’Agence de développement régional du cinéma (ADRC), association subventionnée par le CNC, qui finance des tirages de copies supplémentaires de films destinées notamment à circuler dans les petites villes (indicateur n° 3).
 
-###### Indicateur n° 1 : Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants rapportée à la fréquentation totale
-
 <!-- tableau id=p031-t333 pages=31 -->
-Indicateur n° 1 : Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants rapportée à la fréquentation totale
+- **Titre** : Indicateur n° 1 : Fréquentation des salles en zone rurale et dans les unités urbaines de moins de trente mille habitants rapportée à la fréquentation totale
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -835,10 +761,8 @@ Indicateur n° 1 : Fréquentation des salles en zone rurale et dans les unités 
 
 Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective.
 
-###### Indicateur n° 2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants
-
 <!-- tableau id=p031-t494 pages=31 -->
-Indicateur n° 2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants
+- **Titre** : Indicateur n° 2 : Impact d’un euro d’aide sélective à l’exploitation sur les autres financements des travaux des salles de cinéma dans les zones rurales et les unités urbaines de moins de trente mille habitants
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -849,10 +773,8 @@ Indicateur n° 2 : Impact d’un euro d’aide sélective à l’exploitation su
 
 Source des données : CNC : Direction du cinéma / Service des études, des statistiques et de la prospective. Explication : le seuil de population retenu (30 000 habitants) correspond à l’un des seuils du dispositif d’aide sélective (qui revêt un caractère dégressif).
 
-###### Indicateur n° 3 : Impact d’un euro de subvention du dispositif de copies de films «petites villes» de l’Agence de développement régional du cinéma (ADRC), exprimé en nombre d’entrées pour les films diffusés par ce moyen
-
 <!-- tableau id=p031-t662 pages=31 -->
-Indicateur n° 3 : Impact d’un euro de subvention du dispositif de copies de films «petites villes» de l’Agence de développement régional du cinéma (ADRC), exprimé en nombre d’entrées pour les films diffusés par ce moyen
+- **Titre** : Indicateur n° 3 : Impact d’un euro de subvention du dispositif de copies de films «petites villes» de l’Agence de développement régional du cinéma (ADRC), exprimé en nombre d’entrées pour les films diffusés par ce moyen
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -864,7 +786,6 @@ Indicateur n° 3 : Impact d’un euro de subvention du dispositif de copies de f
 
 <!-- p. 32 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 32 -->
 
 Source des données : ADRC et CNC-Service des études, des statistiques et de la prospective. Explications : cet indicateur évalue l’impact de l’aide du CNC à l’ADRC pour le dispositif « petites villes » (villes dont le nombre d’entrées annuelles est inférieur à 35 000). Il mesure le nombre d’entrées générées par un euro de subvention au budget de tirage de copies. Le coefficient P permet de pondérer le résultat obtenu par les effets de l’évolution de la fréquentation globale ; P = fréquentation de l’année de référence (2001) / fréquentation de l’année n.
 
@@ -876,10 +797,8 @@ L’indicateur n° 1 mesure la capacité du dispositif à susciter une dynamique
 
 L’implication croissante de ces dernières dans le financement du cinéma participe d’un effort plus général de soutien à la localisation des tournages sur le territoire français. Cette politique repose en priorité sur le dispositif de crédit d’impôt mis en place en 2004, ainsi que sur les aides accordées aux industries techniques françaises. L’indicateur n° 2 vise à évaluer l’impact de ces mesures sur la part des dépenses dites « techniques » (frais facturés par les industries techniques) réalisées en France, en particulier leur capacité à contribuer à stopper le mouvement de délocalisation constaté au cours des années antérieures. L’objectif recherché dans un premier temps est la stabilisation du ratio, afin de stopper le mouvement croissant de délocalisation constaté les années antérieures. L’évolution constatée entre 2003 et 2004 ne donne qu’une image imparfaite de l’effet de localisation des dépenses techniques lié au crédit d’impôt (l’indicateur méritera d’être affiné l’année prochaine). Ainsi, le ratio entre le nombre de semaines de tournage réalisées en France et le nombre de semaines de tournage réalisées à l’étranger pour les films d’initiative française est passé de 1,39 en 2003 à 2,61 en 2004.
 
-###### Indicateur n° 1 : Impact, sur le soutien apporté par les collectivités territoriales au cinéma, d’un euro versé par le CNC aux fonds régionaux
-
 <!-- tableau id=p032-t528 pages=32 -->
-Indicateur n° 1 : Impact, sur le soutien apporté par les collectivités territoriales au cinéma, d’un euro versé par le CNC aux fonds régionaux
+- **Titre** : Indicateur n° 1 : Impact, sur le soutien apporté par les collectivités territoriales au cinéma, d’un euro versé par le CNC aux fonds régionaux
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -895,12 +814,9 @@ Source des données : CNC-Direction de la création, des territoires et des publ
 
 <!-- p. 33 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 33 -->
-
-###### Indicateur n° 2 : Dépenses techniques effectuées en France, rapportées aux dépenses techniques des films d’initiative française agréés
 
 <!-- tableau id=p033-t107 pages=33 -->
-Indicateur n° 2 : Dépenses techniques effectuées en France, rapportées aux dépenses techniques des films d’initiative française agréés
+- **Titre** : Indicateur n° 2 : Dépenses techniques effectuées en France, rapportées aux dépenses techniques des films d’initiative française agréés
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -919,10 +835,8 @@ La montée en puissance rapide du secteur de la vidéo, liée à l’« explosio
 
 - adapter ses aides financières au secteur de la vidéo (parallèlement, l’assiette de la taxe sur les ventes et les locations de vidéogrammes a été élargie le 1er juillet 2003 ; les services de vidéo à la demande sont assujettis à cette taxe depuis le 1er juillet 2004) ; l’indicateur n° 3 évalue ainsi la capacité du soutien sélectif à favoriser la diffusion de DVD à fort contenu culturel.
 
-###### Indicateur n° 1 : Part de marché des films français édités sur support vidéo
-
 <!-- tableau id=p033-t425 pages=33 -->
-Indicateur n° 1 : Part de marché des films français édités sur support vidéo
+- **Titre** : Indicateur n° 1 : Part de marché des films français édités sur support vidéo
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -931,10 +845,8 @@ Indicateur n° 1 : Part de marché des films français édités sur support vid�
 
 Source des données : Syndicat de l’édition vidéo (SEV) et CNC-Service des études, des statistiques et de la prospective.
 
-###### Indicateur n° 2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains
-
 <!-- tableau id=p033-t539 pages=33 -->
-Indicateur n° 2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains
+- **Titre** : Indicateur n° 2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -944,10 +856,8 @@ Indicateur n° 2 : Recettes générées par les films vidéo rapportées aux rec
 
 Source des données : Syndicat de l’édition vidéo (SEV) et CNC-Service des études, des statistiques et de la prospective.
 
-###### Indicateur n° 3 : Chiffre d’affaires généré par les vidéogrammes ayant bénéficié du soutien sélectif, rapporté à la dotation budgétaire
-
 <!-- tableau id=p033-t661 pages=33 -->
-Indicateur n° 3 : Chiffre d’affaires généré par les vidéogrammes ayant bénéficié du soutien sélectif, rapporté à la dotation budgétaire
+- **Titre** : Indicateur n° 3 : Chiffre d’affaires généré par les vidéogrammes ayant bénéficié du soutien sélectif, rapporté à la dotation budgétaire
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -959,16 +869,13 @@ Explication : l’indicateur est en cours de construction ; les premières donn�
 
 <!-- p. 34 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 34 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p034-t240 pages=34 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -983,10 +890,8 @@ Explication : l’indicateur est en cours de construction ; les premières donn�
 
 ###### Action n° 01 : Production et création
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p034-t477 pages=34 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1002,7 +907,6 @@ Ces dépenses correspondent : 1°/  aux aides dites « automatiques » aux produ
 
 <!-- p. 35 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 35 -->
 
 <!-- tableau id=p035-t078 pages=35 -->
 | Bénéficiaires | Nb | Moyenne unitaire | Montant global |
@@ -1012,10 +916,8 @@ Ces dépenses correspondent : 1°/  aux aides dites « automatiques » aux produ
 
 3°/  à l’abondement de fonds dotés par les collectivités territoriales, destinés à financer la production de films de long métrage et des aides à la création ; les règles régissant ces fonds imposent un rapport minimum de 1 € de financement de l’État pour 2 € des collectivités territoriales, dans un plafond, pour la contribution de l’État, de 1 million €. 4°/  au financement d’un fonds de garantie de crédits destinés au financement des productions cinématographiques de sociétés indépendantes, géré par l’Institut pour le financement du cinéma et des industries culturelles (IFCIC).
 
-###### Échéancier des crédits de paiement de l’action
-
 <!-- tableau id=p035-t194 pages=35 -->
-Échéancier des crédits de paiement de l’action
+- **Titre** : Échéancier des crédits de paiement de l’action
 
 | Production et création | Titre 6 – Transfert aux entreprises |
 | --- | --- |
@@ -1027,10 +929,8 @@ Ces dépenses correspondent : 1°/  aux aides dites « automatiques » aux produ
 
 ###### Action n° 02 : Distribution et promotion
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p035-t351 pages=35 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1062,12 +962,9 @@ Ces crédits sont destinés : 1°/  aux soutiens dits « automatiques » aux soc
 
 <!-- p. 36 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 36 -->
-
-###### Échéancier des crédits de paiement de l’action
 
 <!-- tableau id=p036-t186 pages=36 -->
-Échéancier des crédits de paiement de l’action
+- **Titre** : Échéancier des crédits de paiement de l’action
 
 | Distribution et promotion | Titre 6 – Transfert aux entreprises |
 | --- | --- |
@@ -1079,10 +976,8 @@ Ces crédits sont destinés : 1°/  aux soutiens dits « automatiques » aux soc
 
 ###### Action n° 03 : Diffusion
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p036-t343 pages=36 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1102,10 +997,8 @@ Le soutien du secteur de l’exploitation et de l’édition vidéographique op�
 | Exploitants | 747 | 14.700 € | 11.000.000 € |
 <!-- /tableau -->
 
-###### Échéancier des crédits de paiement de l’action
-
 <!-- tableau id=p036-t673 pages=36 -->
-Échéancier des crédits de paiement de l’action
+- **Titre** : Échéancier des crédits de paiement de l’action
 
 | Diffusion | Titre 6 – Transfert aux entreprises |
 | --- | --- |
@@ -1117,14 +1010,11 @@ Le soutien du secteur de l’exploitation et de l’édition vidéographique op�
 
 <!-- p. 37 -->
 <!-- entete-page: PLF Programme 711 : Industries cinématographiques -->
-<!-- pied-page: 37 -->
 
 ###### Action n° 04 : Fonction support
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p037-t147 pages=37 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1138,10 +1028,8 @@ Crédits demandés pour 2006
 
 Les crédits de fonctionnement courant couvrent les charges de gestion relatives au soutien des industries cinématographiques et audiovisuelles. Ils concourent notamment à la couverture des besoins en matériels et fournitures de bureau et des dépenses de télécommunications et d’informatique.
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p037-t430 pages=37 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1149,12 +1037,11 @@ Les crédits de fonctionnement courant couvrent les charges de gestion relatives
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 263.761.000 |  | 263.761.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 39 -->
 
 # Programme 712 :
 
@@ -1162,16 +1049,13 @@ Les crédits de fonctionnement courant couvrent les charges de gestion relatives
 
 <!-- p. 40 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 40 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p040-t244 pages=40 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1182,10 +1066,8 @@ Autorisations d’engagement
 | Totaux |  | 10.661.000 | 221.109.000 | 231.770.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p040-t408 pages=40 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1198,14 +1080,11 @@ Crédits de paiement
 
 <!-- p. 41 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 41 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p041-t174 pages=41 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -1216,10 +1095,8 @@ Autorisations d’engagement
 | Totaux | 10.318.000 | 213.998.000 | 224.316.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p041-t338 pages=41 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -1232,12 +1109,9 @@ Crédits de paiement
 
 <!-- p. 42 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 42 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p042-t131 pages=42 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1252,14 +1126,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 43 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 43 -->
 
 ##### Évaluation des dépenses fiscales4
 
-##### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p043-t180 pages=43 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p043-t180 pages=43 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -1271,14 +1143,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 44 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 44 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p044-t222 pages=44 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1301,7 +1170,6 @@ Action n°04 (4,60%)
 
 <!-- p. 45 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 45 -->
 
 #### Présentation du programme
 
@@ -1333,7 +1201,6 @@ Ces aides à la production (sélectives et automatiques) sont complétées par :
 
 <!-- p. 46 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 46 -->
 
 En 2005, un mécanisme de crédit d’impôt a été mis en place afin de favoriser l’investissement concernant la production de programmes audiovisuels en France.
 
@@ -1357,7 +1224,6 @@ Ce taux s’élève actuellement à 4,6 %.
 
 <!-- p. 47 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 47 -->
 
 ###### Objectifs et indicateurs
 
@@ -1379,10 +1245,8 @@ L’intervention du CNC dans le secteur audiovisuel vise l’industrie de progra
 
 Le soutien automatique est au cœur du système de soutien aux industries de programmes. Ce dispositif aux effets fortement structurants ne doit pas susciter une trop forte dispersion des aides ni une trop forte atomisation du secteur, alors même que le développement des diffuseurs (chaînes thématiques et locales) modifie en profondeur son environnement. C’est pourquoi la part des aides attribuées aux dix premières sociétés doit rester significative (indicateur n° 1). La consolidation de l’industrie de programmes passe également par un élargissement de ses débouchés sur les marchés extérieurs. C’est l’objet de l’indicateur n° 2.
 
-###### Indicateur n° 1 : Pourcentage du COSIP notifié aux dix premières sociétés
-
 <!-- tableau id=p047-t555 pages=47 -->
-Indicateur n° 1 : Pourcentage du COSIP notifié aux dix premières sociétés
+- **Titre** : Indicateur n° 1 : Pourcentage du COSIP notifié aux dix premières sociétés
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1393,12 +1257,9 @@ Source des données : CNC : Direction de l’audiovisuel / Service des études, 
 
 <!-- p. 48 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 48 -->
-
-###### Indicateur n° 2 : Chiffre d’affaires à l’export de l’industrie de programmes
 
 <!-- tableau id=p048-t097 pages=48 -->
-Indicateur n° 2 : Chiffre d’affaires à l’export de l’industrie de programmes
+- **Titre** : Indicateur n° 2 : Chiffre d’affaires à l’export de l’industrie de programmes
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1411,10 +1272,8 @@ Source des données : CNC : Direction de l’audiovisuel / Service des études, 
 
 Le CNC veille à ce que la production indépendante, dont l’absence de lien capitalistique avec les diffuseurs favorise la qualité des œuvres financées, soit destinataire d’une part prépondérante des aides du COSIP (indicateur n° 1). Parallèlement, le CNC peut orienter les aides en fonction des genres, afin de répondre le mieux possible aux besoins du secteur. L’un des objectifs de l’aménagement technique des règles du COSIP mis en œuvre en septembre 2004 est ainsi de recentrer le dispositif de soutien sur les œuvres à caractère patrimonial. Le CNC souhaite ainsi mettre l’accent sur l’animation et la fiction (indicateur n° 2).
 
-###### Indicateur n° 1 : Pourcentage en volume et en montant des aides attribuées aux producteurs indépendants rapportées à la production aidée totale
-
 <!-- tableau id=p048-t334 pages=48 -->
-Indicateur n° 1 : Pourcentage en volume et en montant des aides attribuées aux producteurs indépendants rapportées à la production aidée totale
+- **Titre** : Indicateur n° 1 : Pourcentage en volume et en montant des aides attribuées aux producteurs indépendants rapportées à la production aidée totale
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1424,10 +1283,8 @@ Indicateur n° 1 : Pourcentage en volume et en montant des aides attribuées aux
 
 Source des données : CNC : Direction de l’audiovisuel / Service des études, des statistiques et de la prospective. Explications : sont considérés comme producteurs dépendants ceux dont un actionnaire ou un groupe d’actionnaires qui détient au moins 15 % du capital social ou des droits de vote est également actionnaire d’un ou de plusieurs diffuseurs hertziens, du câble ou du satellite.
 
-###### Indicateur n° 2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
-
 <!-- tableau id=p048-t486 pages=48 -->
-Indicateur n° 2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
+- **Titre** : Indicateur n° 2 : Volume d’heures de production audiovisuelle aidée par genre rapporté au volume total d’heures de production audiovisuelle aidée
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,14 +1300,11 @@ Les collectivités territoriales, en particulier les régions, manifestent le so
 
 <!-- p. 49 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 49 -->
 
 L’implication croissante des collectivités territoriales dans le financement du secteur audiovisuel participe d’un effort plus général de soutien aux tournages sur le territoire français, qui repose sur les aides accordées aux industries techniques françaises. La mise en place en 2005 d’un crédit d’impôt a pour objectif de dynamiser cette politique en faveur de la relocalisation des prestations des industries techniques en France (indicateur n° 2). Il importe en outre que la part relative de ces dépenses techniques dans le coût total de production des œuvres ne décline pas significativement en raison de la progression des coûts artistiques.
 
-###### Indicateur n° 1 : Impact d’un euro versé par le CNC aux fonds régionaux sur le soutien des collectivités territoriales en faveur des programmes audiovisuels
-
 <!-- tableau id=p049-t182 pages=49 -->
-Indicateur n° 1 : Impact d’un euro versé par le CNC aux fonds régionaux sur le soutien des collectivités territoriales en faveur des programmes audiovisuels
+- **Titre** : Indicateur n° 1 : Impact d’un euro versé par le CNC aux fonds régionaux sur le soutien des collectivités territoriales en faveur des programmes audiovisuels
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1461,10 +1315,8 @@ Indicateur n° 1 : Impact d’un euro versé par le CNC aux fonds régionaux sur
 
 Source des données : CNC : Direction de l’audiovisuel /. Direction de la création, des territoires et des publics. Explications : les règles régissant les fonds régionaux imposent un rapport de 1 € de financement de l’État pour 2 € des collectivités territoriales, sous un plafond de 1 million €. L’indicateur mesure l’effort réalisé par les régions au-delà de cette obligation réglementaire. Il n’est renseigné qu’à compter de 2005, année de son entrée en vigueur.
 
-###### Indicateur n° 2 : Dépenses techniques effectuées en France rapportées au total des dépenses techniques relatives aux oeuvres de fiction audiovisuelle
-
 <!-- tableau id=p049-t346 pages=49 -->
-Indicateur n° 2 : Dépenses techniques effectuées en France rapportées au total des dépenses techniques relatives aux oeuvres de fiction audiovisuelle
+- **Titre** : Indicateur n° 2 : Dépenses techniques effectuées en France rapportées au total des dépenses techniques relatives aux oeuvres de fiction audiovisuelle
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1477,16 +1329,13 @@ Source des données : CNC. Explications : sont prises en compte les dépenses te
 
 <!-- p. 50 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 50 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p050-t240 pages=50 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1501,10 +1350,8 @@ Source des données : CNC. Explications : sont prises en compte les dépenses te
 
 ###### Action n° 01 : Production et création audiovisuelles
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p050-t493 pages=50 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1526,12 +1373,9 @@ Ces crédits de soutien des producteurs et créateurs d’œuvres audiovisuelles
 
 <!-- p. 51 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 51 -->
-
-###### Échéancier des crédits de paiement de l’action :
 
 <!-- tableau id=p051-t094 pages=51 -->
-Échéancier des crédits de paiement de l’action :
+- **Titre** : Échéancier des crédits de paiement de l’action :
 
 | Soutien automatique à la production audiovisuelle | Titre 6 – Transfert aux entreprises |
 | --- | --- |
@@ -1543,10 +1387,8 @@ Ces crédits de soutien des producteurs et créateurs d’œuvres audiovisuelles
 
 ###### Action n° 02 : Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p051-t272 pages=51 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1568,10 +1410,8 @@ TV France International (TVFI) participe à la promotion de la vente de programm
 | FIPA | 1 | 420.000 € | 420.000 € |
 <!-- /tableau -->
 
-###### Échéancier des crédits de paiement de l’action :
-
 <!-- tableau id=p051-t557 pages=51 -->
-Échéancier des crédits de paiement de l’action :
+- **Titre** : Échéancier des crédits de paiement de l’action :
 
 | Actions de promotion | Titre 6 – Transfert aux entreprises |
 | --- | --- |
@@ -1583,14 +1423,11 @@ TV France International (TVFI) participe à la promotion de la vente de programm
 
 <!-- p. 52 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 52 -->
 
 ###### Action n° 03 : Soutien aux industries techniques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p052-t157 pages=52 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1610,10 +1447,8 @@ La totalité des crédits concernés sont des crédits d’intervention destiné
 | Entreprises | 25 | 62.000 € | 1.550.000 € |
 <!-- /tableau -->
 
-###### Échéancier des crédits de paiement de l’action
-
 <!-- tableau id=p052-t394 pages=52 -->
-Échéancier des crédits de paiement de l’action
+- **Titre** : Échéancier des crédits de paiement de l’action
 
 |  | Aides à l’investissement des industries techniques audiovisuelles | Titre 6 – Transfert aux entreprises |
 | --- | --- | --- |
@@ -1625,10 +1460,8 @@ La totalité des crédits concernés sont des crédits d’intervention destiné
 
 ###### Action n° 04 : Fonction support
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p052-t578 pages=52 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1644,12 +1477,9 @@ Les crédits de fonctionnement courant de l’action couvrent les charges de ges
 
 <!-- p. 53 -->
 <!-- entete-page: PLF Programme 712 : Industries audiovisuelles -->
-<!-- pied-page: 53 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p053-t178 pages=53 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1657,12 +1487,11 @@ Les crédits de fonctionnement courant de l’action couvrent les charges de ges
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 231.770.000 |  | 231.770.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 55 -->
 
 # Programme 713 :
 
@@ -1670,16 +1499,13 @@ Les crédits de fonctionnement courant de l’action couvrent les charges de ges
 
 <!-- p. 56 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 56 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p056-t244 pages=56 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1688,10 +1514,8 @@ Autorisations d’engagement
 | Totaux |  | 95.000 | 23.655.000 | 23.750.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p056-t374 pages=56 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1702,14 +1526,11 @@ Crédits de paiement
 
 <!-- p. 57 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 57 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p057-t174 pages=57 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -1718,10 +1539,8 @@ Autorisations d’engagement
 | Totaux | 442.000 | 21.989.500 | 22.431.500 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p057-t304 pages=57 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -1732,12 +1551,9 @@ Crédits de paiement
 
 <!-- p. 58 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 58 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p058-t131 pages=58 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1752,14 +1568,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 59 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 59 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p059-t222 pages=59 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1776,7 +1589,6 @@ Action n°02 (0,40%)
 
 <!-- p. 60 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 60 -->
 
 #### Présentation du programme
 
@@ -1792,10 +1604,8 @@ Mise en œuvre : Dans le but de soutenir le secteur radiophonique local associat
 
 Au regard des différentes subventions distribuées, l’objectif poursuivi dans le cadre du programme de soutien à l’expression radiophonique locale est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social.
 
-#### Présentation des actions
-
 <!-- tableau id=p060-t532 pages=60 -->
-Présentation des actions
+- **Titre** : Présentation des actions
 
 |  |
 | --- |
@@ -1810,16 +1620,13 @@ ministre chargé de la communication, l’attribution des subventions.
 
 <!-- p. 61 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 61 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p061-t240 pages=61 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1832,10 +1639,8 @@ ministre chargé de la communication, l’attribution des subventions.
 
 ###### Action n° 01 : Soutien à l’expression radiophonique locale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p061-t460 pages=61 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1851,16 +1656,13 @@ Depuis sa création, en 1984, le FSER a permis la consolidation d’un secteur a
 
 <!-- p. 62 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 62 -->
 
 \1. Les différentes aides du fonds (subvention d’installation, subvention de fonctionnement, aide à l’équipement) représentent en moyenne plus d’un tiers de leurs ressources (plus de 50 % du budget pour 40 % des radios et, pour 15 % d’entre elles, jusqu’à 70 % et plus de leurs ressources). Les recettes publicitaires ne jouent guère de rôle que pour une soixantaine de radios pour lesquelles elles dépassent 10 % de leur chiffre d’affaires. 2. Les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par le CNASEA (principal bailleur public après le FSER), du Fonds d’action et de soutien pour l’intégration et la lutte contre les discriminations (FASILD), des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. La part des dons des communautés ou institutions religieuses est parfois considérable pour les radios confessionnelles. Le FSER est donc vital pour la pérennité des radios associatives. Le financement du fonds par un prélèvement fiscal sur les ressources commerciales des autres médias audiovisuels (régies des radios et télévisions) répond à une logique de redistribution des produits du marché publicitaire auquel les radios associatives n’ont que très peu accès pour le financement de leur activité, du fait de la limitation par la loi de la part de leurs recettes publicitaires à 20 % de leurs recettes totales. De fait, cette quasi-exclusion des radios associatives du marché publicitaire garantit aux médias commerciaux l’absence de concurrence des radios associatives auprès de leurs annonceurs nationaux ou locaux.
 
 ###### Action n° 02 : Fonction support
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p062-t364 pages=62 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1876,12 +1678,9 @@ Un arrêté du 22 décembre 2004, applicable en 2006, a fixé à 0,4 % du montan
 
 <!-- p. 63 -->
 <!-- entete-page: PLF Programme 713 : Soutien à l’expression radiophonique locale -->
-<!-- pied-page: 63 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p063-t147 pages=63 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1889,12 +1688,11 @@ Un arrêté du 22 décembre 2004, applicable en 2006, a fixé à 0,4 % du montan
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 23.750.000 |  | 23.750.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Contrôle et sanction automatisés des infractions au code de la route : synthèse -->
-<!-- pied-page: 65 -->
 
 ### CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE
 
@@ -1912,14 +1710,11 @@ Textes constitutifs : Projet de loi de finances pour 2006 : article portant cré
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Contrôle et sanction automatisés des infractions au code de la route : synthèse -->
-<!-- pied-page: 66 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p066-t203 pages=66 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1932,12 +1727,9 @@ Textes constitutifs : Projet de loi de finances pour 2006 : article portant cré
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Contrôle et sanction automatisés des infractions au code de la route : synthèse -->
-<!-- pied-page: 67 -->
-
-##### Évaluation et justification des recettes, par ligne
 
 <!-- tableau id=p067-t136 pages=67 -->
-Évaluation et justification des recettes, par ligne
+- **Titre** : Évaluation et justification des recettes, par ligne
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -1949,12 +1741,9 @@ Justification des recettes affectées : Le produit, perçu par la voie des syst�
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Contrôle et sanction automatisés des infractions au code de la route : synthèse -->
-<!-- pied-page: 68 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p068-t136 pages=68 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéros et intitulés du programme et de l’action |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1964,12 +1753,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Contrôle et sanction automatisés des infractions au code de la route : synthèse -->
-<!-- pied-page: 69 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p069-t136 pages=69 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Numéro et intitulé du programme / Titre |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1981,7 +1767,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 71 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 71 -->
 
 # Programme 751 :
 
@@ -1989,16 +1774,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 72 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 72 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p072-t244 pages=72 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2008,10 +1790,8 @@ Autorisations d’engagement
 | Totaux |  | 50.000.000 | 79.000.000 | 11.000.000 | 140.000.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p072-t387 pages=72 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2023,14 +1803,11 @@ Crédits de paiement
 
 <!-- p. 73 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 73 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p073-t174 pages=73 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  |
 | --- |
@@ -2042,12 +1819,9 @@ Autorisations d’engagement
 
 <!-- p. 74 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 74 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p074-t130 pages=74 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -2063,14 +1837,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 75 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 75 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p075-t222 pages=75 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2090,7 +1861,6 @@ Action n°03 (6,43%)
 
 <!-- p. 76 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 76 -->
 
 #### Présentation du programme
 
@@ -2122,7 +1892,6 @@ Ce dispositif de prêt (800, 1.000 ou 1.200 €), sera mis en place en septembre
 
 <!-- p. 77 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 77 -->
 
 ###### Action n° 03 : Fichier national du permis de conduire
 
@@ -2140,10 +1909,8 @@ Le Gouvernement a décidé d’automatiser le contrôle de certaines infractions
 
 ###### Objectif n° 1 (du point de vue du citoyen et de l’usager) : Assurer l’efficacité du système de contrôle-sanction, en termes de respect des règles du code de la route et en termes de gestion.
 
-###### Indicateur n° 1 : Évolution des vitesses moyennes
-
 <!-- tableau id=p077-t464 pages=77 -->
-Indicateur n° 1 : Évolution des vitesses moyennes
+- **Titre** : Indicateur n° 1 : Évolution des vitesses moyennes
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2152,10 +1919,8 @@ Indicateur n° 1 : Évolution des vitesses moyennes
 
 Source des données : Observatoire national interministériel de sécurité routière. Précisions méthodologiques : les données sont celles de la vitesse moyenne constatée, de jour et de nuit, sur l’ensemble du réseau routier (autoroutes, routes nationales, routes départementales, voies urbaines) ; le niveau de vitesse moyen constaté résulte de 200 000 mesures opérées chaque année, à partir de 362 points d’observation différents.
 
-###### Indicateur n° 2 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars
-
 <!-- tableau id=p077-t626 pages=77 -->
-Indicateur n° 2 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars
+- **Titre** : Indicateur n° 2 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2164,14 +1929,11 @@ Indicateur n° 2 : Pourcentage d’avis de contravention envoyés par rapport au
 
 <!-- p. 78 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 78 -->
 
 Source des données : Centre national de traitement. Précisions méthodologiques : il s’agit de l’écart entre le nombre d’infractions détectées par les flashs émis par les radars et le nombre d’avis de contravention envoyés aux contrevenants. Cet écart est aujourd’hui relativement important ; il est essentiellement dû à des difficultés d’identification du titulaire du certificat d’immatriculation (environ 50 %). S’ajoutent d’autres facteurs, tels que la qualité des photos et la lecture des plaques. Les processus de traitement font l’objet de constantes améliorations, afin de diminuer cet écart. Les véhicules immatriculés à l’étranger représentent par ailleurs plus de la moitié de cet écart. Ce problème, qui ne peut être réglé que par des accords bilatéraux entre États,  fait actuellement l’objet d’études et de concertation au niveau européen.
 
-###### Indicateur n° 3 : Coût moyen de la gestion d’un radar
-
 <!-- tableau id=p078-t222 pages=78 -->
-Indicateur n° 3 : Coût moyen de la gestion d’un radar
+- **Titre** : Indicateur n° 3 : Coût moyen de la gestion d’un radar
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,16 +1944,13 @@ Source des données : Centre national de traitement. Précisions méthodologique
 
 <!-- p. 79 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 79 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p079-t240 pages=79 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2205,10 +1964,8 @@ Source des données : Centre national de traitement. Précisions méthodologique
 
 ###### Action n° 01 : Radars
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p079-t480 pages=79 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2230,10 +1987,9 @@ FONCTIONNEMENT COURANT Fonctionnement des 1 500 radars :
 
 <!-- p. 80 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 80 -->
 
 <!-- tableau id=p080-t175 pages=80 -->
-Récapitulation :
+- **Titre** : Récapitulation :
 
 | Objet : | Quantités : | Coût unitaire (en €) : | Coût total (en €) : |
 | --- | --- | --- | --- |
@@ -2270,14 +2026,11 @@ Avenant au « marché des 1000 » : Il s’agit de nouveaux développements info
 
 <!-- p. 81 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 81 -->
 
 ###### Action n° 02 : Aide au financement du permis de conduire des jeunes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p081-t147 pages=81 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2294,7 +2047,7 @@ Le montant des crédits demandés au titre de ces dépenses est de 11 millions �
 Le « permis à un euro par jour » permet aux jeunes de seize à vingt-cinq ans d’étaler le coût de leur formation à la conduite sur plusieurs mois. Il s’agit d’un prêt à taux zéro accordé sans conditions de ressources, l’État prenant en charge les frais financiers en payant directement les intérêts aux banques. Trois montants de prêt sont proposés : 800, 1.000 et 1.200 €. Le taux d’intérêt établi par l’État est de 4,13 %. Le montant des intérêts à rembourser aux banques peut-être évalué en moyenne à 60 € par dossier. Plus de 160 000 jeunes seraient susceptibles de s'inscrire en 2006 dans ce dispositif, sur une classe de 700 000 jeunes susceptible de passer le permis de conduire chaque année à venir.
 
 <!-- tableau id=p081-t404 pages=81 -->
-Permis à 1€ par jour (récapitulation) :
+- **Titre** : Permis à 1€ par jour (récapitulation) :
 
 |  | Nombre de bénéficiaires | Montant d’intérêts par dossier (en €) | Coût total (en €) |
 | --- | --- | --- | --- |
@@ -2303,10 +2056,8 @@ Permis à 1€ par jour (récapitulation) :
 
 ###### Action n° 03 : Fichier national du permis de conduire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p081-t553 pages=81 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2322,12 +2073,9 @@ Le montant des crédits demandés au titre de ces dépenses est de 9 millions �
 
 <!-- p. 82 -->
 <!-- entete-page: PLF Programme 751 : Contrôle et sanction automatisés des infractions au code de la route -->
-<!-- pied-page: 82 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p082-t168 pages=82 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2335,12 +2083,11 @@ Le montant des crédits demandés au titre de ces dépenses est de 9 millions �
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 140.000.000 |  | 140.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Développement agricole et rural : synthèse -->
-<!-- pied-page: 83 -->
 
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
@@ -2352,14 +2099,11 @@ Textes constitutifs : Projet de loi de finances pour 2006 : article portant cré
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Développement agricole et rural : synthèse -->
-<!-- pied-page: 84 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p084-t203 pages=84 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Programme › Développement agricole et rural | Ministre intéressé › Ministre de l’agriculture et de la pêche | Recettes | Crédits › Autorisations d’engagement Crédits de paiement › 135.460.000 110.900.000 |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2370,12 +2114,9 @@ Textes constitutifs : Projet de loi de finances pour 2006 : article portant cré
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Développement agricole et rural : synthèse -->
-<!-- pied-page: 85 -->
-
-##### Évaluation et justification des recettes, par ligne
 
 <!-- tableau id=p085-t136 pages=85 -->
-Évaluation et justification des recettes, par ligne
+- **Titre** : Évaluation et justification des recettes, par ligne
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -2388,12 +2129,9 @@ Justifications des recettes affectées à la section : La taxe due par les agric
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Développement agricole et rural : synthèse -->
-<!-- pied-page: 86 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p086-t136 pages=86 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéros et intitulés du programme et de l’action | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2404,12 +2142,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Développement agricole et rural : synthèse -->
-<!-- pied-page: 87 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p087-t136 pages=87 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Numéro et intitulé du programme / Titre | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2420,7 +2155,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 89 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 89 -->
 
 # Programme 775 :
 
@@ -2428,16 +2162,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 90 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 90 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p090-t244 pages=90 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2448,10 +2179,8 @@ Autorisations d’engagement
 | Totaux |  | 500.000 | 134.960.000 | 135.460.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p090-t424 pages=90 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2464,14 +2193,11 @@ Crédits de paiement
 
 <!-- p. 91 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 91 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p091-t174 pages=91 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  |
 | --- |
@@ -2483,12 +2209,9 @@ Autorisations d’engagement
 
 <!-- p. 92 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 92 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p092-t130 pages=92 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -2501,14 +2224,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 93 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 93 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p093-t222 pages=93 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2525,7 +2245,6 @@ Action n°02 (0,37%)
 
 <!-- p. 94 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 94 -->
 
 #### Présentation du programme
 
@@ -2563,7 +2282,6 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 
 <!-- p. 95 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 95 -->
 
 - pour les instituts et centres techniques (ICT) : la production de référentiels et de données techniques mobilisables pour l’innovation ; les ICT constituent le maillon du développement entre la recherche d’amont et les agriculteurs ;
 
@@ -2581,10 +2299,8 @@ Afin d’accompagner l’évolution des exploitations agricoles vers le dévelop
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Orienter les structures chargées du conseil vers l’adaptation des agriculteurs aux risques et opportunités d’un marché plus ouvert, vers les exigences du développement durable et vers les enjeux du développement territorial.
 
-###### Indicateur n° 1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable
-
 <!-- tableau id=p095-t414 pages=95 -->
-Indicateur n° 1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable
+- **Titre** : Indicateur n° 1 : Nombre d’exploitations engagées dans une démarche d’agriculture durable
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2593,10 +2309,8 @@ Indicateur n° 1 : Nombre d’exploitations engagées dans une démarche d’agr
 
 Sources des données : données des services déconcentrés et du CNASEA, agrégées par la DPEI et la DGFAR / Enquête sur la structure des exploitations agricoles (SCEES). Explication sur la construction de l’indicateur : le nombre d’exploitations engagées dans une démarche de développement durable intègre les exploitations en agriculture biologique (converties et en phase de conversion), les exploitations ayant signé un contrat territorial d’exploitation (CTE), celles ayant signé un contrat d’agriculture durable (CAD) et celles engagées dans une démarche d’agriculture raisonnée.
 
-###### Indicateur n° 2 : Nombre d’agents de développement qualifiés rapporté au nombre total d’agents de développement des chambres d’agriculture et des instituts techniques
-
 <!-- tableau id=p095-t570 pages=95 -->
-Indicateur n° 2 : Nombre d’agents de développement qualifiés rapporté au nombre total d’agents de développement des chambres d’agriculture et des instituts techniques
+- **Titre** : Indicateur n° 2 : Nombre d’agents de développement qualifiés rapporté au nombre total d’agents de développement des chambres d’agriculture et des instituts techniques
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2612,12 +2326,9 @@ Diverses formes de partenariat relient aujourd'hui les acteurs du système reche
 
 <!-- p. 96 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 96 -->
-
-###### Indicateur n° 1 : Financements impliquant une unité mixte technologique (UMT), rapportés aux financements du programme "innovation et prospective"
 
 <!-- tableau id=p096-t358 pages=96 -->
-Indicateur n° 1 : Financements impliquant une unité mixte technologique (UMT), rapportés aux financements du programme "innovation et prospective"
+- **Titre** : Indicateur n° 1 : Financements impliquant une unité mixte technologique (UMT), rapportés aux financements du programme "innovation et prospective"
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2627,10 +2338,8 @@ Indicateur n° 1 : Financements impliquant une unité mixte technologique (UMT),
 
 Sources des données : DGER. Explication sur la construction de l’indicateur : le pourcentage exprimé rapporte le montant des financements de projets impliquant une UMT au montant total des financements du programme « innovation et prospective ». Commentaire : l’indicateur est en cours de construction. Le premier résultat sera connu début 2007, pour la préparation du projet annuel de performances annexé au projet de loi de finances pour 2008.
 
-###### Indicateur n° 2 : Financements impliquant un réseau mixte thématique (RMT), rapportés aux financements du programme "innovation et prospective"
-
 <!-- tableau id=p096-t506 pages=96 -->
-Indicateur n° 2 : Financements impliquant un réseau mixte thématique (RMT), rapportés aux financements du programme "innovation et prospective"
+- **Titre** : Indicateur n° 2 : Financements impliquant un réseau mixte thématique (RMT), rapportés aux financements du programme "innovation et prospective"
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2642,16 +2351,13 @@ Sources des données : DGER. Explication sur la construction de l’indicateur :
 
 <!-- p. 97 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 97 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p097-t240 pages=97 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2670,10 +2376,8 @@ Sources des données : DGER. Explication sur la construction de l’indicateur :
 | Action n° 01 : Développement agricole et rural |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p097-t568 pages=97 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2697,7 +2401,6 @@ Les crédits proposés sous la sous-action n° 1 : « Développement agricole et
 
 <!-- p. 98 -->
 <!-- entete-page: PLF Programme 775 : Développement agricole et rural -->
-<!-- pied-page: 98 -->
 
 - Programme d'innovation et de prospective : 9,55 millions € ;
 
@@ -2707,10 +2410,8 @@ Les crédits proposés à la sous-action n° 2 : « Développement agricole et r
 
 ###### Action n° 02 : Fonction support
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p098-t197 pages=98 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2726,10 +2427,8 @@ Crédits demandés pour 2006
 
 Les crédits de fonctionnement sont consacrés à la logistique de fonctionnement (frais de secrétariat, organisation de réunions, frais de déplacement de membres de jurys, etc.) ainsi qu’à l’ensemble des frais engagés pour les travaux d’évaluation des programmes et des projets et pour les contrôles de l’utilisation des crédits publics par des corps de contrôle de l’État. Ils doivent également permettre, en 2006, le développement d’une base de données informatique permettant le recensement et l’exploitation des travaux financés.
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p098-t478 pages=98 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2737,12 +2436,11 @@ Les crédits de fonctionnement sont consacrés à la logistique de fonctionnemen
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 135.460.000 |  | 110.900.000 | 24.560.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Gestion du patrimoine immobilier de l’État : synthèse -->
-<!-- pied-page: 99 -->
 
 ### GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
@@ -2782,14 +2480,11 @@ Dès lors que cette condition sur l’équilibre économique d’ensemble de l�
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Gestion du patrimoine immobilier de l’État : synthèse -->
-<!-- pied-page: 100 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p100-t203 pages=100 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2802,12 +2497,9 @@ Dès lors que cette condition sur l’équilibre économique d’ensemble de l�
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Gestion du patrimoine immobilier de l’État : synthèse -->
-<!-- pied-page: 101 -->
-
-##### Évaluation et justification des recettes, par ligne
 
 <!-- tableau id=p101-t136 pages=101 -->
-Évaluation et justification des recettes, par ligne
+- **Titre** : Évaluation et justification des recettes, par ligne
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -2829,12 +2521,9 @@ La conjonction de ces éléments devrait permettre d’identifier dès le début
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Gestion du patrimoine immobilier de l’État : synthèse -->
-<!-- pied-page: 102 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p102-t136 pages=102 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéros et intitulés du programme et de l’action |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2845,12 +2534,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Gestion du patrimoine immobilier de l’État : synthèse -->
-<!-- pied-page: 103 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p103-t136 pages=103 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Numéro et intitulé du programme / Titre |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2861,7 +2547,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 105 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 105 -->
 
 # Programme 721 :
 
@@ -2869,16 +2554,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 106 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 106 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p106-t244 pages=106 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2887,10 +2569,8 @@ Autorisations d’engagement
 | Totaux |  | 60.000.000 | 340.000.000 | 400.000.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p106-t374 pages=106 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2901,14 +2581,11 @@ Crédits de paiement
 
 <!-- p. 107 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 107 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p107-t174 pages=107 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  |
 | --- |
@@ -2920,12 +2597,9 @@ Autorisations d’engagement
 
 <!-- p. 108 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 108 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p108-t130 pages=108 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -2938,14 +2612,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 109 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 109 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p109-t222 pages=109 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2962,7 +2633,6 @@ Action n°02 (85,00%)
 
 <!-- p. 110 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 110 -->
 
 #### Présentation du programme
 
@@ -3004,7 +2674,6 @@ L’action n° 01 a pour objet d’assurer la contribution de cette politique, p
 
 <!-- p. 111 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 111 -->
 
 sera inférieur aux 85 % du produit réel de la cession alloués aux administrations. Ces crédits permettront également d’allouer des avances aux administrations, afin de leur permettre de financer des opérations de relocalisation, pour les montants qui auront été arrêtés par le ministre du budget et de la réforme de l’État sur le fondement des propositions des administrations.
 
@@ -3017,10 +2686,8 @@ sera inférieur aux 85 % du produit réel de la cession alloués aux administrat
 
 La réforme de l’action des Domaines donnera lieu, de la part ce service, à l’identification d’immeubles inadaptés aux besoins du service public ou mal utilisés. Le service des Domaines pourra prendre l’initiative de proposer au préfet la remise de ces biens en vue de leur cession ou de leur changement d’occupation. En particulier, un objectif de recensement de 100  immeubles répondant à ces caractéristiques sera fixé aux services des Domaines pour l’année 2006.
 
-###### Indicateur n° 1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle du service des Domaines
-
 <!-- tableau id=p111-t368 pages=111 -->
-Indicateur n° 1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle du service des Domaines
+- **Titre** : Indicateur n° 1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle du service des Domaines
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3031,16 +2698,13 @@ Indicateur n° 1 : Nombre d’immeubles dont la cession sera proposée grâce à
 
 <!-- p. 112 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 112 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p112-t240 pages=112 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Contribution au désendettement de l’État 02 Dépenses immobilières Total | 60.000.000 60.000.000 › 340.000.000 340.000.000 | Autorisations d’engagement › Titre 2 › 60.000.000 60.000.000 › 340.000.000 340.000.000 | Autorisations d’engagement › Autres titres › 60.000.000 60.000.000 › 340.000.000 340.000.000 | Autorisations d’engagement › Total › 60.000.000 60.000.000 › 340.000.000 340.000.000 | Crédits de paiement › 60.000.000 60.000.000 › 340.000.000 340.000.000 | Crédits de paiement › Titre 2 › 60.000.000 60.000.000 › 340.000.000 340.000.000 | Crédits de paiement › Autres titres › 60.000.000 60.000.000 › 340.000.000 340.000.000 | Crédits de paiement › Total › 60.000.000 60.000.000 › 340.000.000 340.000.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3051,10 +2715,8 @@ Indicateur n° 1 : Nombre d’immeubles dont la cession sera proposée grâce à
 
 ###### Action n° 01 : Contribution au désendettement de l’État
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p112-t460 pages=112 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3064,10 +2726,8 @@ Crédits demandés pour 2006
 
 ###### Action n° 02 : Dépenses immobilières
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p112-t581 pages=112 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3083,14 +2743,11 @@ Le montant des crédits demandés est lié à l’évaluation des recettes pour 
 
 <!-- p. 113 -->
 <!-- entete-page: PLF Programme 721 : Gestion du patrimoine immobilier de l’État -->
-<!-- pied-page: 113 -->
 
 Dans le tableau qui précède, la totalité des dépenses immobilières des ministères a été considérée comme relevant du titre 5. Dans les faits, ces crédits seront également utilisés pour des dépenses de fonctionnement, dans une proportion qui ne peut être évaluée a priori.
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p113-t228 pages=113 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3098,12 +2755,11 @@ Dans le tableau qui précède, la totalité des dépenses immobilières des mini
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 400.000.000 |  | 400.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2006 Participations financières de l’État : synthèse -->
-<!-- pied-page: 115 -->
 
 ### PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
@@ -3119,14 +2775,11 @@ Projet de loi de finances pour 2006 :
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2006 Participations financières de l’État : synthèse -->
-<!-- pied-page: 116 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p116-t203 pages=116 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Programme › Participations financières de l’État | Ministre intéressé › Ministre de l’économie, des finances et de l’industrie | Recettes | Crédits › Autorisations d’engagement Crédits de paiement › 14.000.000.000 14.000.000.000 |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3137,12 +2790,9 @@ Projet de loi de finances pour 2006 :
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2006 Participations financières de l’État : synthèse -->
-<!-- pied-page: 117 -->
-
-##### Évaluation et justification des recettes, par ligne
 
 <!-- tableau id=p117-t136 pages=117 -->
-Évaluation et justification des recettes, par ligne
+- **Titre** : Évaluation et justification des recettes, par ligne
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -3171,12 +2821,9 @@ Observation relative aux recettes et dépenses votées au profit de l'agence nat
 
 <!-- p. 118 -->
 <!-- entete-page: PLF 2006 Participations financières de l’État : synthèse -->
-<!-- pied-page: 118 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p118-t136 pages=118 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéros et intitulés du programme et de l’action | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3190,12 +2837,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2006 Participations financières de l’État : synthèse -->
-<!-- pied-page: 119 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p119-t136 pages=119 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Numéro et intitulé du programme / Titre | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3205,7 +2849,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 121 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 121 -->
 
 # Programme 731 :
 
@@ -3213,16 +2856,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 122 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 122 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p122-t244 pages=122 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -3234,10 +2874,8 @@ Autorisations d’engagement
 | Totaux |  | 14.000.000.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p122-t477 pages=122 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -3251,7 +2889,6 @@ Crédits de paiement
 
 <!-- p. 123 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 123 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -3301,12 +2938,9 @@ Totaux 4.517.000.000
 
 <!-- p. 124 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 124 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p124-t131 pages=124 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3318,14 +2952,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 125 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 125 -->
 
 ##### Évaluation des dépenses fiscales5
 
-##### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p125-t180 pages=125 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p125-t180 pages=125 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -3337,14 +2969,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 126 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 126 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p126-t222 pages=126 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3370,7 +2999,6 @@ Action n°05 (1,07%)
 
 <!-- p. 127 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 127 -->
 
 #### Présentation du programme
 
@@ -3394,7 +3022,6 @@ Structuration en actions : Cinq actions composent le programme :
 
 <!-- p. 128 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 128 -->
 
 #### Présentation des actions
 
@@ -3430,7 +3057,6 @@ naissance d’un lien durable, de nature patrimoniale et financière, avec cette
 
 <!-- p. 129 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 129 -->
 
 ###### Action n° 04 : Autres investissements financiers de nature patrimoniale
 
@@ -3464,7 +3090,6 @@ La finalité du programme est de contribuer à la meilleure valorisation possibl
 
 <!-- p. 130 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 130 -->
 
 ###### Objectif n° 1 (du point de vue du contribuable) : Veiller à l’augmentation de la valeur des participations financières de l’Etat.
 
@@ -3478,10 +3103,8 @@ En termes financiers, la variable clef pour un investisseur est l’évolution d
 
 - la soutenabilité de l’endettement rapporte la trésorerie dégagée par l’exploitation de ces entreprises à la dette nette de ces participations (dette brute diminuée des disponibilités et valeurs mobilières de placement).
 
-###### Indicateur n° 1 : Rentabilité opérationnelle des capitaux employés
-
 <!-- tableau id=p130-t407 pages=130 -->
-Indicateur n° 1 : Rentabilité opérationnelle des capitaux employés
+- **Titre** : Indicateur n° 1 : Rentabilité opérationnelle des capitaux employés
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3490,10 +3113,8 @@ Indicateur n° 1 : Rentabilité opérationnelle des capitaux employés
 
 Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : le résultat net et les capitaux employés sont ceux des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
 
-###### Indicateur n° 2 : Rentabilité financière des capitaux propres
-
 <!-- tableau id=p130-t551 pages=130 -->
-Indicateur n° 2 : Rentabilité financière des capitaux propres
+- **Titre** : Indicateur n° 2 : Rentabilité financière des capitaux propres
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3502,10 +3123,8 @@ Indicateur n° 2 : Rentabilité financière des capitaux propres
 
 Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : le résultat net et les capitaux propres « part du groupe » (comptes combinés) sont ceux des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
 
-###### Indicateur n° 3 : Marge opérationnelle
-
 <!-- tableau id=p130-t696 pages=130 -->
-Indicateur n° 3 : Marge opérationnelle
+- **Titre** : Indicateur n° 3 : Marge opérationnelle
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3514,14 +3133,11 @@ Indicateur n° 3 : Marge opérationnelle
 
 <!-- p. 131 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 131 -->
 
 Source des données : Comptes combinés (article 142-II de la loi sur les nouvelles régulations économiques) et agrégation des données budgétaires des entités entrant dans le périmètre de combinaison. Explication sur la construction de l’indicateur : les charges et produits d’exploitation sont ceux des entités contrôlées par l’État qui entrent dans le périmètre de combinaison des comptes des entreprises publiques (environ cinquante entités en 2005).
 
-###### Indicateur n° 4 : Soutenabilité de l’endettement
-
 <!-- tableau id=p131-t155 pages=131 -->
-Indicateur n° 4 : Soutenabilité de l’endettement
+- **Titre** : Indicateur n° 4 : Soutenabilité de l’endettement
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3534,10 +3150,8 @@ Source des données : Comptes combinés (article 142-II de la loi sur les nouvel
 
 La réalisation de cet objectif passe d’abord par une recherche de l’optimisation des produits de cessions des participations en répondant à cette double question : les cessions ont-elles été réalisées au meilleur moment de l’année et dans les meilleures conditions de coût pour l’État ? La recherche de la meilleure valorisation possible porte sur les transactions les plus importantes et son analyse peut être réalisée en s’appuyant sur les éléments objectifs que sont la valeur de l’entreprise, fixée par une commission indépendante (la Commission des Participations et des Transferts [CPT]), et sa valeur boursière. La recherche du meilleur coût repose en premier lieu sur une sélection, après une mise en concurrence transparente et systématique des prestataires dont l’État souhaite s’entourer pour mener à bien une opération de cession. Cet objectif est apprécié différemment selon que la cession est opérée par un placement direct accéléré auprès d’investisseurs (opération dite d’ABB : accelerated book building), qui est conduite dans un délai très bref, ou par la voie des placements plus traditionnels, auprès des investisseurs institutionnels ou de particuliers. Le succès des opérations de cessions résulte en second lieu de l’intérêt qu’elles suscitent parmi les investisseurs et plus particulièrement chez les particuliers. Les opérations de cessions, par l’État, de ses participations constituent un vecteur très important d’animation et d’attractivité du marché des actions ; elles sont par ailleurs susceptibles d’influencer l’orientation de l’épargne des ménages sur ce marché.
 
-###### Indicateur n° 1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
-
 <!-- tableau id=p131-t554 pages=131 -->
-Indicateur n° 1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
+- **Titre** : Indicateur n° 1 : Écarts entre les recettes de cessions et les valeurs intrinsèque et boursière des participations cédées
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3551,7 +3165,6 @@ Source des données : Avis publiés de la Commission des participations et des t
 
 <!-- p. 132 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 132 -->
 
 - pour 2003 : la cession secondaire de titres Renault (juillet) et de Thomson (novembre) ;
 
@@ -3561,10 +3174,8 @@ Source des données : Avis publiés de la Commission des participations et des t
 
 - pour 2004 : la cession secondaire de titres France Télécom (septembre) et la cession secondaire de titres Air France-KLM (décembre).
 
-###### Indicateur n° 2 : Taux des commissions versées par l’État à ses conseils
-
 <!-- tableau id=p132-t215 pages=132 -->
-Indicateur n° 2 : Taux des commissions versées par l’État à ses conseils
+- **Titre** : Indicateur n° 2 : Taux des commissions versées par l’État à ses conseils
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3588,14 +3199,11 @@ Commentaires : certaines entités, par exemple l’Établissement de public de f
 
 <!-- p. 133 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 133 -->
 
 Les deux indicateurs permettent de mesurer la contribution des dotations du programme à la diminution de la dette nette et de la charge d’intérêt nette des APU, qu’il s’agisse de l’État directement ou de participations du périmètre APU.
 
-###### Indicateur n° 1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
-
 <!-- tableau id=p133-t132 pages=133 -->
-Indicateur n° 1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
+- **Titre** : Indicateur n° 1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2014 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3656,10 +3264,8 @@ Evolution de la dette nette
 
 0
 
-###### Indicateur n° 2 : Réduction de la dette et des charges d’intérêts de l’État
-
 <!-- tableau id=p133-t605 pages=133 -->
-Indicateur n° 2 : Réduction de la dette et des charges d’intérêts de l’État
+- **Titre** : Indicateur n° 2 : Réduction de la dette et des charges d’intérêts de l’État
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | * cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3673,10 +3279,9 @@ Source des données : Bloomberg, Consensus Forecast et AFT. Explications sur la 
 
 <!-- p. 134 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 134 -->
 
 <!-- tableau id=p134-t132 pages=134 -->
-A titre d’information et en complément des deux indicateurs, la part des recettes du programme affectée au désendettement de l’État et d’établissements publics de l’État est la suivante :
+- **Titre** : A titre d’information et en complément des deux indicateurs, la part des recettes du programme affectée au désendettement de l’État et d’établissements publics de l’État est la suivante :
 
 |  | Unités | 2003 › Réalisation | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision |
 | --- | --- | --- | --- | --- | --- |
@@ -3685,16 +3290,13 @@ A titre d’information et en complément des deux indicateurs, la part des rece
 
 <!-- p. 135 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 135 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p135-t240 pages=135 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3710,10 +3312,8 @@ A titre d’information et en complément des deux indicateurs, la part des rece
 
 ###### Action n° 01 : Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p135-t573 pages=135 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3731,7 +3331,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 
 <!-- p. 136 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 136 -->
 
 - SNCF : deuxième et troisième versements au titre de la restructuration de l’activité fret de l’entreprise, opérée dans le cadre du plan validé par la Commission européenne ;
 
@@ -3741,10 +3340,8 @@ Ces opérations intéressent principalement les entreprises suivantes :
 
 ###### Action n° 02 : Désendettement de l’État ou d’établissements publics de l’État
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p136-t263 pages=136 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3766,10 +3363,8 @@ Les versements qui sont envisagés concernent :
 
 ###### Action n° 03 : Achats ou souscriptions de titres, parts ou droits de société
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p136-t593 pages=136 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3785,14 +3380,11 @@ Pour 2006, aucune opération relevant de cette action n’est envisagée en pré
 
 <!-- p. 137 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 137 -->
 
 ###### Action n° 04 : Autres investissements financiers de nature patrimoniale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p137-t167 pages=137 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3808,10 +3400,8 @@ Pour 2006, aucune dotation de fonds publics de capital-risque n’est envisagée
 
 ###### Action n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p137-t443 pages=137 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3827,12 +3417,9 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 
 <!-- p. 138 -->
 <!-- entete-page: PLF Programme 731 : Participations financières de l’État -->
-<!-- pied-page: 138 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p138-t125 pages=138 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3840,12 +3427,11 @@ Cette action intéresse essentiellement les commissions versées aux banques (co
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 14.000.000.000 |  | 14.000.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 139 -->
 
 ### PENSIONS
 
@@ -3889,14 +3475,11 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 140 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p140-t203 pages=140 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Section › Programme › SECTION 1. PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3916,12 +3499,9 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 141 -->
-
-##### Évaluation et justification des recettes, par section et ligne
 
 <!-- tableau id=p141-t136 pages=141-142 -->
-Évaluation et justification des recettes, par section et ligne
+- **Titre** : Évaluation et justification des recettes, par section et ligne
 
 | Section / Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -3958,7 +3538,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 
 <!-- p. 142 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 142 -->
 
 Justifications des recettes affectées à la section n° 1 : Lignes n°s 01 à 23 (sauf ligne n° 15) : Ces lignes correspondent à l’ancienne recette non fiscale n° 2501 relative aux retenues pour pensions civiles et militaires (part agent). La prévision 2006 est évaluée à partir des résultats de l’année 2004 (4.531,6 millions €, en exécution) et des hypothèses concernant l’évolution de la masse salariale de la fonction publique en 2005 et 2006. Il n’est pas possible de répartir finement ces recettes dès 2006, année de la création du compte d’affectation spéciale. Toutefois, au vu de l’exécution 2006, il sera à l’avenir possible de fournir une prévision répartie entre les différentes rubriques prévues.
 
@@ -3966,7 +3545,6 @@ Lignes n°s 15 et 39 : Ces deux lignes correspondent à l’ancienne ligne de re
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 143 -->
 
 Lignes n°s 26 et 29 : Ces deux lignes correspondent à la contribution de l’État employeur des personnels civils, en vertu de l’article L. 61 du code des pensions civiles et militaires de retraite (PCMR), pris en application des dispositions de l’article 63 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites. Cette contribution employeur est établie à partir d’un taux de cotisation fixé pour 2006 à 49,9 % du traitement indiciaire brut pour les personnels civils. Ce taux de cotisation a été calculé pour équilibrer (après prise en compte des autres recettes concernées) l’action « Fonctionnaires civils relevant du code des PCMR » du programme n° 741. Pour l’année 2006, année de création du présent compte d’affectation spéciale, il n’est pas possible d’effectuer une répartition des montants de recettes entre ces deux lignes. Aussi, la ligne 26 porte l’intégralité des recettes attendues à ce titre en 2006. Cette situation a vocation à évoluer dès le projet de loi de finances pour 2007, lorsque seront connus les premiers résultats d’exécution de l’année 2006.
 
@@ -3988,7 +3566,6 @@ Ligne n° 57 : Cette ligne concerne la contribution de La Poste aux charges de p
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 144 -->
 
 ###### Justifications des recettes affectées à la section n° 2 :
 
@@ -4016,7 +3593,6 @@ Lignes n°s 89 et 90 : Ces recettes correspondent à des versements inscrits en 
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 145 -->
 
 Ligne n° 91 : Cette recette se trouve inscrite en dépenses du programme du budget général n° 177 (« Politiques en faveur de l’inclusion sociale ») de la mission « Solidarité et intégration » ; la justification du versement s’y trouve présentée (dans la partie Projet annuel de performances : Justification des crédits).
 
@@ -4028,12 +3604,9 @@ Ligne n° 94 : Cette recette se trouve inscrite en dépenses du programme du bud
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 146 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p146-t136 pages=146 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Section Numéros et intitulés du programme et de l’action |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4050,12 +3623,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2006 Pensions : synthèse -->
-<!-- pied-page: 147 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p147-t136 pages=147 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Section Numéro et intitulé du programme / Titre |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4076,7 +3646,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 149 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 149 -->
 
 # Programme 741 :
 
@@ -4086,16 +3655,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 150 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 150 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p150-t244 pages=150 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4105,10 +3671,8 @@ Autorisations d’engagement
 | Totaux |  | 38.075.300.000 | 2.558.100.000 | 40.633.400.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p150-t403 pages=150 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4120,7 +3684,6 @@ Crédits de paiement
 
 <!-- p. 151 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 151 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -4154,12 +3717,9 @@ Total
 
 <!-- p. 152 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 152 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p152-t130 pages=152 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -4172,14 +3732,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 153 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 153 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p153-t222 pages=153 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4199,7 +3756,6 @@ Action n°03 (0,33%)
 
 <!-- p. 154 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 154 -->
 
 #### Présentation du programme
 
@@ -4219,7 +3775,6 @@ Pilotage et acteurs : Compte tenu du rôle central dévolu au ministère chargé
 
 <!-- p. 155 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 155 -->
 
 Structuration en actions : Le programme se décline en trois actions correspondant chacune à trois types de financement bien identifiés en recettes et dépenses, et équilibrées par trois taux de contribution employeur distincts. Cette structuration du programme permet une clarification des comptes afférents à chacun de ces ensembles ainsi qu’un pilotage et une gestion des crédits conformes aux finalités assignées au programme : identification et transparence des flux
 
@@ -4253,7 +3808,6 @@ Cette action a pour but le pilotage et la gestion des pensions des personnels ci
 
 <!-- p. 156 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 156 -->
 
 ###### Action n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
 
@@ -4295,7 +3849,6 @@ En revanche, les frais de gestion administrative liés aux coûts des services g
 
 <!-- p. 157 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 157 -->
 
 S’agissant des objectifs du présent programme, ils se définissent par rapport aux contraintes de son fonctionnement, relatives à sa gestion en équilibre ainsi qu’aux enjeux que constituent l’âge du départ en retraite et l’impact de la réforme des retraites sur les équilibres du programme ; trois objectifs ont été définis :
 
@@ -4309,10 +3862,8 @@ S’agissant des objectifs du présent programme, ils se définissent par rappor
 
 Les coûts de gestion des PCMR sont inscrits au programme « Gestion fiscale et financière de l’État et du secteur public local » du budget général, relevant de la mission « Gestion et contrôle des finances publiques ». L’indicateur donnant la mesure du respect de l’objectif rapporte, pour une année considérée, les frais de gestion du régime aux nouvelles concessions. Il consolide les données du Service des pensions (chargé du contrôle des droits, de leur liquidation et de la concession) avec celles relatives aux coûts supportés par les centres régionaux de pensions (CRP) du Trésor public, chargés du paiement.
 
-###### Indicateur n° 1 : Coût unitaire d’une primo-liquidation
-
 <!-- tableau id=p157-t361 pages=157 -->
-Indicateur n° 1 : Coût unitaire d’une primo-liquidation
+- **Titre** : Indicateur n° 1 : Coût unitaire d’une primo-liquidation
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4325,10 +3876,8 @@ Précisions méthodologiques : les données relatives au nombre de liquidations 
 
 Le besoin de financement du programme résulte de l’écart entre le montant total des recettes de la section 1 du compte d’affectation spéciale, à l’exception du produit de la cotisation versée par l’État employeur, et celui de l’ensemble des dépenses du programme, y compris les transferts. Il correspond donc au montant qui devra être versé par l’État au titre de la cotisation employeur, afin d’assurer l’équilibre financier du programme. Ce besoin de financement va certainement augmenter dans les prochaines années. En effet, les dépenses de pensions vont, en raison des nombreux départs en retraite attendus, croître plus rapidement que les recettes de cotisations salariales, dont le montant est étroitement lié au nombre d’actifs cotisants. Pour cette raison, l’évolution du besoin de financement du programme est étroitement liée à celle de la démographie du régime, mesurée par le rapport démographique pondéré. Celui-ci rapporte le nombre d’actifs cotisants au nombre de retraités de droit direct et de réversataires, le nombre de ces derniers étant pondéré par le taux de réversion (50%). L’effort contributif que devront fournir les actifs afin de financer les prestations versées aux pensionnés est d’autant plus important que ce rapport démographique est faible. L’évolution attendue de ce rapport est la suivante :
 
-###### Rapport démographique pondéré :
-
 <!-- tableau id=p157-t705 pages=157 -->
-Rapport démographique pondéré :
+- **Titre** : Rapport démographique pondéré :
 
 |  | 2003 | 2005 | 2010 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -4338,16 +3887,13 @@ Rapport démographique pondéré :
 
 <!-- p. 158 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 158 -->
 
 TOTAL 1,5 1,4 1,1 0,9
 
 La réforme du 21 août 2003 aura toutefois un impact favorable sur le besoin de financement du programme ; l’évaluation de cet impact est la suivante :
 
-###### Rendement de la réforme du 21 août 2003 (en Md€)
-
 <!-- tableau id=p158-t155 pages=158 -->
-Rendement de la réforme du 21 août 2003 (en Md€)
+- **Titre** : Rendement de la réforme du 21 août 2003 (en Md€)
 
 |  | 2005 | 2010 | 2020 |
 | --- | --- | --- | --- |
@@ -4362,10 +3908,8 @@ Deux indicateurs sont proposés, qui doivent permettre de mesurer l’effet dire
 
 - le second permet de mesurer la durée moyenne de cotisation ; il devrait, comme le premier, évoluer positivement.
 
-###### Indicateur n° 1 : Âge moyen à la date de radiation des cadres
-
 <!-- tableau id=p158-t324 pages=158 -->
-Indicateur n° 1 : Âge moyen à la date de radiation des cadres
+- **Titre** : Indicateur n° 1 : Âge moyen à la date de radiation des cadres
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4374,10 +3918,8 @@ Indicateur n° 1 : Âge moyen à la date de radiation des cadres
 
 Précisions méthodologiques : Cet indicateur est établi sur la base des seuls départs en retraite pour raison d’ancienneté. Sont donc exclus les départs pour invalidité ou les départs anticipés des parents de trois enfants. Il porte donc sur environ 80 % des départs en premiers droits. Les prévisions sont établies à l'aide d'un modèle de projection à court terme destiné à estimer l'évolution de l'âge moyen à la radiation des cadres due à l'allongement attendu de la durée de carrière. Source des données : Service des pensions.
 
-###### Indicateur n° 2 : Durée moyenne de cotisation
-
 <!-- tableau id=p158-t483 pages=158 -->
-Indicateur n° 2 : Durée moyenne de cotisation
+- **Titre** : Indicateur n° 2 : Durée moyenne de cotisation
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4388,16 +3930,13 @@ Précisions méthodologiques : l’indicateur est établi sur les mêmes bases d
 
 <!-- p. 159 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 159 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p159-t240 pages=159 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4433,7 +3972,6 @@ Action n° 02 : La charge des pensions militaires de retraite est estimée, en e
 
 <!-- p. 160 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 160 -->
 
 - de l'extension, sur l'année 2006, des entrants de 2005, à hauteur de + 133,7 millions € (pour les militaires, contrairement aux civils, la charge des entrants se répartit à peu près en parts égales entre le coût supporté au cours de l'année de départ et le supplément de charge supporté l'année suivante ; les pensions en cause sont payées tout au long de cette année suivante) ;
 
@@ -4455,10 +3993,8 @@ Action n° 03 : La charge liée aux allocations temporaires d'invalidité (ATI) 
 
 ###### Action n° 01 : Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p160-t467 pages=160 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4478,14 +4014,11 @@ Sont inscrits en dépenses d’intervention, sous cette action :
 
 <!-- p. 161 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 161 -->
 
 ###### Action n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p161-t147 pages=161 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4501,10 +4034,8 @@ Il s’agit de versements au régime général d’assurance vieillesse (CNAVTS)
 
 ###### Action n° 03 : Allocations temporaires d’invalidité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p161-t407 pages=161 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4518,12 +4049,9 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 <!-- p. 162 -->
 <!-- entete-page: PLF Programme 741 : Pensions civiles et militaires de retraite et allocations temporaires d’invalidité -->
-<!-- pied-page: 162 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p162-t168 pages=162 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4531,12 +4059,11 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 40.633.400.000 |  | 40.633.400.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 163 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 163 -->
 
 # Programme 742 :
 
@@ -4544,16 +4071,13 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 <!-- p. 164 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 164 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p164-t244 pages=164 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4565,10 +4089,8 @@ Autorisations d’engagement
 | Totaux |  | 1.696.140.000 | 8.200.000 | 1.000.000 | 1.705.340.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p164-t421 pages=164 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4582,7 +4104,6 @@ Crédits de paiement
 
 <!-- p. 165 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 165 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -4624,12 +4145,9 @@ Total
 
 <!-- p. 166 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 166 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p166-t130 pages=166 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -4645,14 +4163,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 167 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 167 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p167-t222 pages=167 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4678,7 +4193,6 @@ Action n°05 (3,46%)
 
 <!-- p. 168 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 168 -->
 
 #### Présentation du programme
 
@@ -4714,7 +4228,6 @@ Structuration en actions : Les cinq actions du programme permettent d’appréhe
 
 <!-- p. 169 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 169 -->
 
 - les recettes diverses, telles le remboursement par le Fonds de solidarité vieillesse (FSV) des majorations de pensions au titre du minimum vieillesse, la récupération des indus sur pensions et le versement de provisions par le ministère de la défense afin de financer le fonds des rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
@@ -4750,7 +4263,6 @@ La mesure de la performance et les objectifs présentés pour cette action doive
 
 <!-- p. 170 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 170 -->
 
 ###### Action n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
@@ -4778,10 +4290,8 @@ Ce programme poursuit des finalités qui sont réalisées de facto par l’exist
 
 Cet objectif intéresse principalement l’action n° 1. La loi organique impose une gestion équilibrée du programme, à la fois en terme d’écarts annuels entre recettes et dépenses mais également en trésorerie. Il est donc indispensable que la subvention d’équilibre provenant des différents programmes ministériels concernés assure l’équilibre du programme.
 
-###### Indicateur n° 1 : Dépenses de pensions vieillesse et invalidité des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution
-
 <!-- tableau id=p170-t603 pages=170 -->
-Indicateur n° 1 : Dépenses de pensions vieillesse et invalidité des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution
+- **Titre** : Indicateur n° 1 : Dépenses de pensions vieillesse et invalidité des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4793,16 +4303,13 @@ Sources des données : Budget prévisionnel émanant de l’organisme gestionnai
 
 <!-- p. 171 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 171 -->
 
 ###### Objectif n° 2 (du point de vue du contribuable) : Maîtriser le besoin de financement du programme.
 
 Le besoin de financement correspond au montant qui devra être versé par l’État au titre de la subvention d’équilibre du programme. Ce besoin de financement a vocation à augmenter dans les prochaines années. En effet, les dépenses de pensions vont, en raison des nombreux départs en retraite attendus, croître plus rapidement que les recettes de cotisations salariales, dont le montant est étroitement lié au nombre d’actifs cotisants. Et l’évolution du besoin de financement du programme est étroitement liée à celle de la démographie du régime, mesurée par le rapport démographique pondéré. Celui-ci est le ratio entre, d’une part, le nombre d’actifs cotisants et, d’autre part, la somme du nombre de retraités de droit direct et du nombre de réversataires pondéré par le taux de réversion (50 %). L’effort contributif que devront fournir les actifs pour financer les prestations versées aux pensionnés est d’autant plus important que ce rapport démographique est faible.
 
-###### Indicateur n° 1 : Âge moyen de la radiation des cadres
-
 <!-- tableau id=p171-t265 pages=171 -->
-Indicateur n° 1 : Âge moyen de la radiation des cadres
+- **Titre** : Indicateur n° 1 : Âge moyen de la radiation des cadres
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4811,10 +4318,8 @@ Indicateur n° 1 : Âge moyen de la radiation des cadres
 
 Précisions méthodologiques : seuls les départs à le retraite pour ancienneté sont pris en compte ; les départs pour invalidité ainsi que les départs par anticipation des parents de trois enfants ne sont pas pris en considération. Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
-###### Indicateur n° 2 : Durée moyenne de cotisation
-
 <!-- tableau id=p171-t376 pages=171 -->
-Indicateur n° 2 : Durée moyenne de cotisation
+- **Titre** : Indicateur n° 2 : Durée moyenne de cotisation
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4825,10 +4330,8 @@ La Caisse des dépôts et consignations n'effectue pas de prévision pour cet in
 
 ###### Objectif n° 3 (du point de vue du contribuable) : Maîtriser les coûts de la gestion administrative inclus dans la dépense totale.
 
-###### Indicateur n° 1 : Coût unitaire d’une primo-liquidation
-
 <!-- tableau id=p171-t575 pages=171 -->
-Indicateur n° 1 : Coût unitaire d’une primo-liquidation
+- **Titre** : Indicateur n° 1 : Coût unitaire d’une primo-liquidation
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4840,12 +4343,9 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE). Précision
 
 <!-- p. 172 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 172 -->
-
-###### Indicateur n° 2 : Rapport entre la rémunération versée par l’État et le montant des prestations servies
 
 <!-- tableau id=p172-t097 pages=172 -->
-Indicateur n° 2 : Rapport entre la rémunération versée par l’État et le montant des prestations servies
+- **Titre** : Indicateur n° 2 : Rapport entre la rémunération versée par l’État et le montant des prestations servies
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4858,10 +4358,8 @@ Source des données : comptabilité de la CDC.
 
 ###### Objectif n° 4 (du point de vue du contribuable) : Optimiser le taux de recouvrement.
 
-###### Indicateur n° 1 : Taux de récupération des indus et trop-versés
-
 <!-- tableau id=p172-t286 pages=172 -->
-Indicateur n° 1 : Taux de récupération des indus et trop-versés
+- **Titre** : Indicateur n° 1 : Taux de récupération des indus et trop-versés
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4873,16 +4371,13 @@ FSPOEIE Source des données : les données de la CDC ne sont pas encore disponib
 
 <!-- p. 173 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 173 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p173-t240 pages=173 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4908,7 +4403,6 @@ Action n° 05 : Les crédits demandés au titre de cette action correspondent au
 
 <!-- p. 174 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 174 -->
 
 <!-- tableau id=p174-t081 pages=174 -->
 | FSPOEIE : CHARGES 2006 (M€) |  | FSPOEIE : PRODUITS 2006 (M€) |  |
@@ -4934,10 +4428,8 @@ Action n° 05 : Les crédits demandés au titre de cette action correspondent au
 
 ###### Action n° 01 : Prestations vieillesse et invalidité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p174-t441 pages=174 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4951,10 +4443,8 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 ###### Action n° 02 : Cessations anticipées d’activité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p174-t683 pages=174 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4964,7 +4454,6 @@ Crédits demandés pour 2006
 
 <!-- p. 175 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 175 -->
 
 ###### TITRE 2
 
@@ -4972,10 +4461,8 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 ###### Action n° 03 : Autres dépenses spécifiques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p175-t256 pages=175 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4991,10 +4478,8 @@ Cette action regroupe les prestations diverses et les allocations supplémentair
 
 ###### Action n° 04 : Gestion du régime
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p175-t552 pages=175 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5010,14 +4495,11 @@ Les crédits demandés au titre de cette action correspondent aux dépenses dév
 
 <!-- p. 176 -->
 <!-- entete-page: PLF Programme 742 : Ouvriers des établissements industriels de l’État -->
-<!-- pied-page: 176 -->
 
 ###### Action n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p176-t159 pages=176 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5029,10 +4511,8 @@ Crédits demandés pour 2006
 
 Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la justification des crédits s’y rapportant est développée plus haut, sous la rubrique « Éléments transversaux au programme ».
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p176-t402 pages=176 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5040,12 +4520,11 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 1.705.340.000 |  | 1.705.340.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 177 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 177 -->
 
 # Programme 743 :
 
@@ -5055,16 +4534,13 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 <!-- p. 178 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 178 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p178-t244 pages=178 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5078,10 +4554,8 @@ Autorisations d’engagement
 | Totaux |  | 13.930.000 | 2.897.613.208 | 2.911.543.208 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p178-t464 pages=178 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5097,7 +4571,6 @@ Crédits de paiement
 
 <!-- p. 179 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 179 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -5147,12 +4620,9 @@ Total
 
 <!-- p. 180 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 180 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p180-t130 pages=180 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -5165,14 +4635,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 181 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 181 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p181-t222 pages=181 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5204,7 +4671,6 @@ Action n°07 (0,03%)
 
 <!-- p. 182 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 182 -->
 
 #### Présentation du programme
 
@@ -5246,7 +4712,6 @@ Cette retraite est cumulable avec une pension de base ou complémentaire à laqu
 
 <!-- p. 183 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 183 -->
 
 La retraite du combattant est indexée sur l’évolution de l’indice d’ensemble des traitements bruts de la fonction publique d’État fourni par l’INSEE. Les bénéficiaires de la retraite du combattant étaient au nombre de 1 300 000 au 31 décembre 2003 et 1 440 000 au 31 décembre 2005 (prévisions), pour un coût de 600 millions € (prévision de la loi de finances pour 2005).
 
@@ -5280,7 +4745,6 @@ leurs ayants cause. Les droits sont vérifiés et les pensions concédées, par 
 
 <!-- p. 184 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 184 -->
 
 Ce régime bénéficie à environ neuf cent personnes, pour un peu moins de mille cinq cents actifs. Les intéressés sont gérés et rémunérés par le ministère de l’Intérieur. Les pensions sont concédées par le Service des pensions (ministère des finances) et payées par le centre régional des pensions de Strasbourg (Trésor public).
 
@@ -5316,7 +4780,6 @@ A ce titre, un certain nombre d'avantages de pension, aujourd’hui gérés par 
 
 <!-- p. 185 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 185 -->
 
 l’APC. Au 30 juin 2004, quatre cent cinquante-cinq personnes bénéficient de ce dispositif, 242 ayants droit et 213 ayants cause.
 
@@ -5324,16 +4787,13 @@ Le financement de ces deux catégories de pensions s’effectue à partir de cr�
 
 <!-- p. 186 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 186 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p186-t240 pages=186 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5351,10 +4811,8 @@ Le financement de ces deux catégories de pensions s’effectue à partir de cr�
 
 ###### Action n° 01 : Reconnaissance de la Nation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p186-t547 pages=186 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5370,14 +4828,11 @@ Les crédits inscrits à cette action sont également retracés au programme du 
 
 <!-- p. 187 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 187 -->
 
 ###### Action n° 02 : Réparation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p187-t157 pages=187 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5392,10 +4847,8 @@ Crédits demandés pour 2006
 | Action n° 03 : Pensions d’Alsace-Lorraine |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p187-t401 pages=187 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5409,10 +4862,8 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 
 ###### Action n° 04 : Allocations de reconnaissance des anciens supplétifs
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p187-t643 pages=187 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5422,7 +4873,6 @@ Crédits demandés pour 2006
 
 <!-- p. 188 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 188 -->
 
 ###### Justification des éléments de la dépense par nature
 
@@ -5432,10 +4882,8 @@ Les crédits inscrits à cette action sont également retracés au programme du 
 
 ###### Action n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p188-t335 pages=188 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5451,10 +4899,8 @@ Les crédits inscrits à cette action sont également retracés au programme du 
 
 ###### Action n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p188-t644 pages=188 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5464,7 +4910,6 @@ Crédits demandés pour 2006
 
 <!-- p. 189 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 189 -->
 
 ###### Justification des éléments de la dépense par nature
 
@@ -5474,10 +4919,8 @@ Les crédits inscrits à cette action sont également retracés au programme du 
 
 ###### Action n° 07 : Pensions de l’ORTF
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p189-t335 pages=189 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5493,12 +4936,9 @@ Rentes d'accidents du travail : la prévision de dépenses pour 2005 s'élève �
 
 <!-- p. 190 -->
 <!-- entete-page: PLF Programme 743 : Pensions militaires d’invalidité et des victimes de guerre et autres pensions -->
-<!-- pied-page: 190 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p190-t160 pages=190 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5506,23 +4946,19 @@ Rentes d'accidents du travail : la prévision de dépenses pour 2005 s'élève �
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 2.911.543.208 |  | 2.911.543.208 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 191 -->
 <!-- entete-page: PLF 2006 Comptes spéciaux -->
-<!-- pied-page: 191 -->
 
 # Comptes de concours financiers
 
 <!-- p. 192 -->
 <!-- entete-page: PLF 2006 Comptes de concours financiers -->
-<!-- pied-page: 192 -->
-
-#### Récapitulation des recettes, crédits et soldes
 
 <!-- tableau id=p192-t139 pages=192 -->
-Récapitulation des recettes, crédits et soldes
+- **Titre** : Récapitulation des recettes, crédits et soldes
 
 | Désignation des comptes | Évaluation des recettes › LFI 2005 | Évaluation des recettes › PLF 2006 | Évaluation des crédits › LFI 2005 PLF 2006 Autorisations d’engagement Crédits de paiement |  | Solde › LFI 2005 | Solde › PLF 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5545,7 +4981,6 @@ Récapitulation des recettes, crédits et soldes
 
 <!-- p. 193 -->
 <!-- entete-page: PLF 2006 Accords monétaires internationaux : synthèse -->
-<!-- pied-page: 193 -->
 
 ### ACCORDS MONÉTAIRES INTERNATIONAUX
 
@@ -5557,14 +4992,11 @@ Textes constitutifs : Projet de loi de finances pour 2006 : article portant cré
 
 <!-- p. 194 -->
 <!-- entete-page: PLF 2006 Accords monétaires internationaux : synthèse -->
-<!-- pied-page: 194 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p194-t203 pages=194 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5577,12 +5009,9 @@ Textes constitutifs : Projet de loi de finances pour 2006 : article portant cré
 
 <!-- p. 195 -->
 <!-- entete-page: PLF 2006 Accords monétaires internationaux : synthèse -->
-<!-- pied-page: 195 -->
-
-##### Évaluation et justification des recettes, par ligne
 
 <!-- tableau id=p195-t136 pages=195 -->
-Évaluation et justification des recettes, par ligne
+- **Titre** : Évaluation et justification des recettes, par ligne
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -5595,12 +5024,9 @@ Justification du montant des recettes pour 2006 : La nature des opérations retr
 
 <!-- p. 196 -->
 <!-- entete-page: PLF 2006 Accords monétaires internationaux : synthèse -->
-<!-- pied-page: 196 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p196-t136 pages=196 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéros et intitulés du programme et de l’action |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5610,12 +5036,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2006 Accords monétaires internationaux : synthèse -->
-<!-- pied-page: 197 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p197-t136 pages=197 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Numéro et intitulé du programme / Titre |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5625,7 +5048,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 199 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 199 -->
 
 # Programme 811 :
 
@@ -5635,16 +5057,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 200 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 200 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p200-t244 pages=200 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -5652,10 +5071,8 @@ Autorisations d’engagement
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p200-t369 pages=200 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -5665,14 +5082,11 @@ Crédits de paiement
 
 <!-- p. 201 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 201 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p201-t174 pages=201 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  |
 | --- |
@@ -5684,12 +5098,9 @@ Autorisations d’engagement
 
 <!-- p. 202 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 202 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p202-t130 pages=202 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -5700,14 +5111,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 203 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 203 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p203-t222 pages=203 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5743,7 +5151,6 @@ Environnement : La France a conclu des accords avec les États membres de la Zon
 
 <!-- p. 204 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 204 -->
 
 Depuis mars 1965, une réunion des ministres des finances et des gouverneurs des banques centrales des États de la Zone franc se tient chaque semestre, quelques jours avant les assemblées annuelles et les comités de printemps du FMI et de la Banque mondiale. Ces réunions de ministres sont précédées de réunions de hauts fonctionnaires et d’experts de la Zone.
 
@@ -5773,7 +5180,6 @@ Mise en œuvre au plan budgétaire : En application des dispositions de la loi o
 
 <!-- p. 205 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 205 -->
 
 <!-- tableau id=p205-t078 pages=205 -->
 | « Charge de la dette et trésorerie de l’État », qui relève, au budget général, de la mission « Engagements financiers de l’État » ; › - aux termes de l’article 23 de la LOLF, les crédits correspondant à la garantie de non-dépréciation des avoirs extérieurs des banques centrales de la Zone franc continueront à être inscrits, le cas échéant, au compte | plus aucun versement n'a eu lieu au titre de la non-dépréciation. › En M€ › BCEAO BCEAO › En M€ | plus aucun versement n'a eu lieu au titre de la non-dépréciation. › 1994 › 59,8 1999 - 302,2 › 1994 | plus aucun versement n'a eu lieu au titre de la non-dépréciation. › 1995 › 168,1 2000 - 84,6 › 1995 | plus aucun versement n'a eu lieu au titre de la non-dépréciation. › 1996 › 110,6 2001 - 62,0 › 1996 | plus aucun versement n'a eu lieu au titre de la non-dépréciation. › 1997 › -14,3 2002 433,1 › 1997 | garantie de 1998 › 40,7 2003 935,8 › 1998 |
@@ -5791,16 +5197,13 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 
 <!-- p. 206 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 206 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p206-t240 pages=206 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Relations avec les banques centrales liées à la France par un accord international Total | 0 0 | Autorisations d’engagement › Titre 2 › 0 0 | Autorisations d’engagement › Autres titres › 0 0 | Autorisations d’engagement › Total › 0 0 | Crédits de paiement › 0 0 | Crédits de paiement › Titre 2 › 0 0 | Crédits de paiement › Autres titres › 0 0 | Crédits de paiement › Total › 0 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5811,10 +5214,8 @@ Les spécificités du programme rendent impossible la définition d’objectifs 
 
 ###### Action n° 01 : Relations avec les banques centrales liées à la France par un accord international
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p206-t455 pages=206 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -5830,12 +5231,9 @@ Crédits demandés pour 2006
 
 <!-- p. 207 -->
 <!-- entete-page: PLF Programme 811 : Relations avec les banques centrales liées à la France par un accord international -->
-<!-- pied-page: 207 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p207-t226 pages=207 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -5843,12 +5241,11 @@ Crédits demandés pour 2006
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 0 |  | 0 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 209 -->
 <!-- entete-page: PLF 2006 Avances à divers services de l’État ou organismes gérant des services publics : synthèse -->
-<!-- pied-page: 209 -->
 
 ### AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
@@ -5866,14 +5263,11 @@ Il est débité du montant des avances accordées et crédité des remboursement
 
 <!-- p. 210 -->
 <!-- entete-page: PLF 2006 Avances à divers services de l’État ou organismes gérant des services publics : synthèse -->
-<!-- pied-page: 210 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p210-t203 pages=210 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5886,12 +5280,9 @@ Il est débité du montant des avances accordées et crédité des remboursement
 
 <!-- p. 211 -->
 <!-- entete-page: PLF 2006 Avances à divers services de l’État ou organismes gérant des services publics : synthèse -->
-<!-- pied-page: 211 -->
-
-##### Évaluation et justification des recettes, par ligne
 
 <!-- tableau id=p211-t136 pages=211 -->
-Évaluation et justification des recettes, par ligne
+- **Titre** : Évaluation et justification des recettes, par ligne
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -5904,12 +5295,9 @@ Justification des prévisions de recettes : Ligne n° 01 : Le montant des recett
 
 <!-- p. 212 -->
 <!-- entete-page: PLF 2006 Avances à divers services de l’État ou organismes gérant des services publics : synthèse -->
-<!-- pied-page: 212 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p212-t136 pages=212 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéros et intitulés du programme et de l’action |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5919,12 +5307,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 213 -->
 <!-- entete-page: PLF 2006 Avances à divers services de l’État ou organismes gérant des services publics : synthèse -->
-<!-- pied-page: 213 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p213-t136 pages=213 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Numéro et intitulé du programme / Titre |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5934,7 +5319,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 215 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 215 -->
 
 # Programme 821 :
 
@@ -5944,7 +5328,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 216 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 216 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -5966,10 +5349,8 @@ financières
 
 Totaux 13.600.000.000
 
-##### Crédits de paiement
-
 <!-- tableau id=p216-t405 pages=216 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -5980,7 +5361,6 @@ Crédits de paiement
 
 <!-- p. 217 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 217 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -6010,12 +5390,9 @@ Total
 
 <!-- p. 218 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 218 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p218-t130 pages=218 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -6026,14 +5403,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 219 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 219 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p219-t222 pages=219 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6050,7 +5424,6 @@ Action n°02 (0,74%)
 
 <!-- p. 220 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 220 -->
 
 #### Présentation du programme
 
@@ -6078,7 +5451,6 @@ les secteurs des grandes cultures et de l’animal, doit être réalisé sans di
 
 <!-- p. 221 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 221 -->
 
 Ces avances sont donc réalisées chaque année pour une courte période.
 
@@ -6110,12 +5482,9 @@ La mise en œuvre de l'objectif s’analyse au moyen de deux indicateurs portant
 
 <!-- p. 222 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 222 -->
-
-###### Indicateur n° 1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 <!-- tableau id=p222-t169 pages=222 -->
-Indicateur n° 1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
+- **Titre** : Indicateur n° 1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6124,10 +5493,8 @@ Indicateur n° 1 : Respect de la règle de neutralité budgétaire des opératio
 
 Précision méthodologique : l'article 24 de la LOLF prévoit que la dérogation à la règle de neutralité budgétaire des avances du Trésor nécessite la prise d’un décret en Conseil d'État. L'indicateur identifie les avances opérées au moyen d’un tel décret. * : Comme il a déjà été indiqué dans la présentation de l’objectif, les avances octroyées en 2003, 2004 et 2005 ont, par anticipation, satisfait à la règle de neutralité budgétaire instaurée par la LOLF à compter de 2006. Source des données : DGTPE.
 
-###### Indicateur n° 2 : Respect des conditions de durée des avances du Trésor
-
 <!-- tableau id=p222-t324 pages=222 -->
-Indicateur n° 2 : Respect des conditions de durée des avances du Trésor
+- **Titre** : Indicateur n° 2 : Respect des conditions de durée des avances du Trésor
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6141,16 +5508,13 @@ Indicateur n° 2 : Respect des conditions de durée des avances du Trésor
 
 <!-- p. 223 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 223 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p223-t240 pages=223 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6163,10 +5527,8 @@ Indicateur n° 2 : Respect des conditions de durée des avances du Trésor
 
 ###### Action n° 01 : Avances du Trésor à l’Agence centrale des organismes d’intervention dans le secteur agricole (ACOFA)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p223-t504 pages=223 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6182,14 +5544,11 @@ Sur la base des montants des avances octroyées ces dernières années et compte
 
 <!-- p. 224 -->
 <!-- entete-page: PLF Programme 821 : Avances à divers services de l’État ou organismes gérant des services publics -->
-<!-- pied-page: 224 -->
 
 ###### Action n° 02 : Avances du Trésor à d’autres services de l’État ou organismes gérant des services publics
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p224-t171 pages=224 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6203,10 +5562,8 @@ Crédits demandés pour 2006
 
 Par nature, le niveau des opérations réalisées au titre de cette action sont difficilement prévisibles. Sur la base des montants des avances octroyées ces dernières années, il est proposé de retenir pour 2006 un montant de crédits de 100 millions €.
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p224-t456 pages=224 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -6214,12 +5571,11 @@ Par nature, le niveau des opérations réalisées au titre de cette action sont 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 13.600.000.000 |  | 13.600.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 225 -->
 <!-- entete-page: PLF 2006 Avances à l’audiovisuel public : synthèse -->
-<!-- pied-page: 225 -->
 
 ### AVANCES À L’AUDIOVISUEL PUBLIC
 
@@ -6239,14 +5595,11 @@ Il est crédité, d’une part des remboursements d’avances correspondant au p
 
 <!-- p. 226 -->
 <!-- entete-page: PLF 2006 Avances à l’audiovisuel public : synthèse -->
-<!-- pied-page: 226 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p226-t203 pages=226 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6259,12 +5612,9 @@ Il est crédité, d’une part des remboursements d’avances correspondant au p
 
 <!-- p. 227 -->
 <!-- entete-page: PLF 2006 Avances à l’audiovisuel public : synthèse -->
-<!-- pied-page: 227 -->
-
-##### Évaluation et justification des recettes, par ligne
 
 <!-- tableau id=p227-t136 pages=227 -->
-Évaluation et justification des recettes, par ligne
+- **Titre** : Évaluation et justification des recettes, par ligne
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -6276,12 +5626,9 @@ Justification des recettes affectées : Les taux de la redevance étant maintenu
 
 <!-- p. 228 -->
 <!-- entete-page: PLF 2006 Avances à l’audiovisuel public : synthèse -->
-<!-- pied-page: 228 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p228-t136 pages=228 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéros et intitulés du programme et de l’action |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6295,12 +5642,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 229 -->
 <!-- entete-page: PLF 2006 Avances à l’audiovisuel public : synthèse -->
-<!-- pied-page: 229 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p229-t136 pages=229 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Numéro et intitulé du programme / Titre |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6310,7 +5654,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 231 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 231 -->
 
 # Programme 822 :
 
@@ -6318,16 +5661,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 232 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 232 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p232-t244 pages=232 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -6339,10 +5679,8 @@ Autorisations d’engagement
 | Totaux |  | 2.720.540.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p232-t412 pages=232 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -6356,7 +5694,6 @@ Crédits de paiement
 
 <!-- p. 233 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 233 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -6382,10 +5719,8 @@ financières
 
 Totaux 2.641.820.000
 
-##### Crédits de paiement
-
 <!-- tableau id=p233-t342 pages=233 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 7 Prévisions Dépenses de fonds de d’opérations concours 2005 financières |
 | --- | --- |
@@ -6399,12 +5734,9 @@ Crédits de paiement
 
 <!-- p. 234 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 234 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p234-t131 pages=234 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6415,14 +5747,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 235 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 235 -->
 
 ##### Évaluation des dépenses fiscales6
 
-##### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p235-t180 pages=235 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p235-t180 pages=235 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -6433,14 +5763,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 236 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 236 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p236-t222 pages=236 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6466,7 +5793,6 @@ Action n°05 (2,84%)
 
 <!-- p. 237 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 237 -->
 
 #### Présentation du programme
 
@@ -6494,7 +5820,6 @@ En application de l’article 43-11 de la loi n° 86-1067 du 30 septembre 1986 r
 
 <!-- p. 238 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 238 -->
 
 ###### Action n° 02 : Arte France
 
@@ -6520,7 +5845,6 @@ Il est responsable du dépôt légal des documents sonores et audiovisuels radio
 
 <!-- p. 239 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 239 -->
 
 ###### Objectifs et indicateurs
 
@@ -6544,12 +5868,9 @@ Il est nécessaire de prendre en compte la performance des sociétés de télév
 
 <!-- p. 240 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 240 -->
-
-###### Indicateur n° 1 : Nombre de genres diffusés sur les chaînes du groupe France Télévisions entre 20h30 et 22h30
 
 <!-- tableau id=p240-t097 pages=240 -->
-Indicateur n° 1 : Nombre de genres diffusés sur les chaînes du groupe France Télévisions entre 20h30 et 22h30
+- **Titre** : Indicateur n° 1 : Nombre de genres diffusés sur les chaînes du groupe France Télévisions entre 20h30 et 22h30
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6558,10 +5879,8 @@ Indicateur n° 1 : Nombre de genres diffusés sur les chaînes du groupe France 
 
 Source des données : France Télévisions ;  validation IFOP. Précisions méthodologiques : la nomenclature utilisée pour l’indicateur a été établie par le CSA et compte dix-sept genres différents : œuvres cinématographiques de longue durée ; journaux et émissions d'information ; variétés et jeux ; émissions autres que de fiction majoritairement réalisées en plateau ; retransmissions sportives ; messages publicitaires ; télé-achat ; auto-promotion ; services de télétexte ; fiction télévisuelle (téléfilms, feuilletons, séries, œuvres d'animation, émissions scénarisées pour la jeunesse) ; œuvres d'animation autres que de fiction ; documentaires ; magazines minoritairement réalisés en plateau ; divertissements minoritairement réalisés en plateau ; vidéo-musiques ; œuvres cinématographiques de court métrage (durée inférieure à 60 minutes) ; concerts, adaptations et retransmissions de spectacles théâtraux, lyriques et chorégraphiques.
 
-###### Indicateur n° 2 : Part des chansons d’expression française dans la programmation de chansons de Radio France
-
 <!-- tableau id=p240-t270 pages=240 -->
-Indicateur n° 2 : Part des chansons d’expression française dans la programmation de chansons de Radio France
+- **Titre** : Indicateur n° 2 : Part des chansons d’expression française dans la programmation de chansons de Radio France
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6570,10 +5889,8 @@ Indicateur n° 2 : Part des chansons d’expression française dans la programma
 
 Source des données : CSA et Radio France. Précision méthodologique : volume de chansons d’expression française diffusé (en heures), rapporté au volume de chansons de variétés diffusées (en heures).
 
-###### Indicateur n° 3 : Part des nouveaux talents dans la programmation de chanson d’expression française de Radio France
-
 <!-- tableau id=p240-t392 pages=240 -->
-Indicateur n° 3 : Part des nouveaux talents dans la programmation de chanson d’expression française de Radio France
+- **Titre** : Indicateur n° 3 : Part des nouveaux talents dans la programmation de chanson d’expression française de Radio France
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6583,10 +5900,8 @@ Indicateur n° 3 : Part des nouveaux talents dans la programmation de chanson d�
 
 Source des données : CSA. Précision méthodologique : volume d’œuvres de nouveaux talents diffusées (en heures), rapporté au volume de programmes musicaux diffusés (en heures).
 
-###### Indicateur n° 4 : Évolution du budget d’approvisionnement en programmes de culture et de connaisssance, par le groupe France Télévisions, rapportée à l’évolution de la ressource publique affectée au groupe
-
 <!-- tableau id=p240-t536 pages=240 -->
-Indicateur n° 4 : Évolution du budget d’approvisionnement en programmes de culture et de connaisssance, par le groupe France Télévisions, rapportée à l’évolution de la ressource publique affectée au groupe
+- **Titre** : Indicateur n° 4 : Évolution du budget d’approvisionnement en programmes de culture et de connaisssance, par le groupe France Télévisions, rapportée à l’évolution de la ressource publique affectée au groupe
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6596,10 +5911,8 @@ Indicateur n° 4 : Évolution du budget d’approvisionnement en programmes de c
 
 Précision méthodologique : taux de progression du budget d’approvisionnement en programmes de culture et de connaissance, rapporté au taux de progression de la ressource publique affectée au groupe.
 
-###### Indicateur n° 5 : Part des programmes de France Télévisions et d’Arte France adaptée au public sourd et malentendant, hors publicité et habillage antenne
-
 <!-- tableau id=p240-t645 pages=240 -->
-Indicateur n° 5 : Part des programmes de France Télévisions et d’Arte France adaptée au public sourd et malentendant, hors publicité et habillage antenne
+- **Titre** : Indicateur n° 5 : Part des programmes de France Télévisions et d’Arte France adaptée au public sourd et malentendant, hors publicité et habillage antenne
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6611,12 +5924,9 @@ Source des données : audit indépendant et ARTE France. Précisions méthodolog
 
 <!-- p. 241 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 241 -->
-
-###### Indicateur n° 6 : Audience cumulée hebdomadaire de France Télévisions et d’Arte France
 
 <!-- tableau id=p241-t181 pages=241 -->
-Indicateur n° 6 : Audience cumulée hebdomadaire de France Télévisions et d’Arte France
+- **Titre** : Indicateur n° 6 : Audience cumulée hebdomadaire de France Télévisions et d’Arte France
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6629,10 +5939,8 @@ Indicateur n° 6 : Audience cumulée hebdomadaire de France Télévisions et d�
 
 Source des données : Médiamétrie. Précision méthodologique : pourcentage des téléspectateurs ayant regardé les chaînes publiques pendant au moins quinze minutes non consécutives dans la semaine (aucune donnée ne sera cependant disponible à court terme pour France 4, chaîne diffusée en numérique).
 
-###### Indicateur n° 7 : Audience cumulée en jour moyen du lundi au vendredi de Radio France
-
 <!-- tableau id=p241-t360 pages=241 -->
-Indicateur n° 7 : Audience cumulée en jour moyen du lundi au vendredi de Radio France
+- **Titre** : Indicateur n° 7 : Audience cumulée en jour moyen du lundi au vendredi de Radio France
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6658,12 +5966,9 @@ La loi n° 86-1067 du 30 septembre 1986 modifiée confie à l’Institut nationa
 
 <!-- p. 242 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 242 -->
-
-###### Indicateur n° 1 : Coût d’une heure de programme sauvegardé par l’INA
 
 <!-- tableau id=p242-t097 pages=242 -->
-Indicateur n° 1 : Coût d’une heure de programme sauvegardé par l’INA
+- **Titre** : Indicateur n° 1 : Coût d’une heure de programme sauvegardé par l’INA
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6672,10 +5977,8 @@ Indicateur n° 1 : Coût d’une heure de programme sauvegardé par l’INA
 
 Source des données : INA : rapport d’exécution du contrat d’objectifs et de moyens. Précision méthodologique : montants affectés au PSN (investissement et fonctionnement), rapportés au nombre d'heures sauvegardées par an.
 
-###### Indicateur n° 2 : Chiffre d’affaires de l’Institut national de l’audiovisuel (INA) résultant de l’exploitation de ses fonds patrimoniaux, rapporté à son chiffre d’affaires hors ressources publiques
-
 <!-- tableau id=p242-t219 pages=242 -->
-Indicateur n° 2 : Chiffre d’affaires de l’Institut national de l’audiovisuel (INA) résultant de l’exploitation de ses fonds patrimoniaux, rapporté à son chiffre d’affaires hors ressources publiques
+- **Titre** : Indicateur n° 2 : Chiffre d’affaires de l’Institut national de l’audiovisuel (INA) résultant de l’exploitation de ses fonds patrimoniaux, rapporté à son chiffre d’affaires hors ressources publiques
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6696,10 +5999,8 @@ La ressource publique affectée aux organismes du service public de l’audiovis
 
 - le coût de l’heure produite et diffusée par Radio France : la diminution du coût de l’heure diffusée par Radio France implique que l’ensemble des charges qui le composent, notamment les charges de personnels, soient maîtrisées, dans le cadre de leurs évolutions contractuelles.
 
-###### Indicateur n° 1 : Part du coût de grille (hors programmes d’information et de sports) dans les charges opérationnelles des chaînes du groupe France Télévisions
-
 <!-- tableau id=p242-t644 pages=242 -->
-Indicateur n° 1 : Part du coût de grille (hors programmes d’information et de sports) dans les charges opérationnelles des chaînes du groupe France Télévisions
+- **Titre** : Indicateur n° 1 : Part du coût de grille (hors programmes d’information et de sports) dans les charges opérationnelles des chaînes du groupe France Télévisions
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6710,12 +6011,9 @@ Source des données : audit indépendant. Précisions méthodologiques : coût d
 
 <!-- p. 243 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 243 -->
-
-###### Indicateur n° 2 : Part des dépenses de programmes dans les dépenses totales d’ARTE France
 
 <!-- tableau id=p243-t097 pages=243 -->
-Indicateur n° 2 : Part des dépenses de programmes dans les dépenses totales d’ARTE France
+- **Titre** : Indicateur n° 2 : Part des dépenses de programmes dans les dépenses totales d’ARTE France
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6724,10 +6022,8 @@ Indicateur n° 2 : Part des dépenses de programmes dans les dépenses totales d
 
 ###### Source des données : Arte.
 
-###### Indicateur n° 3 : Part des programmes propres dans le total des programmes télévisuels diffusés sur les télé-pays de RFO
-
 <!-- tableau id=p243-t186 pages=243 -->
-Indicateur n° 3 : Part des programmes propres dans le total des programmes télévisuels diffusés sur les télé-pays de RFO
+- **Titre** : Indicateur n° 3 : Part des programmes propres dans le total des programmes télévisuels diffusés sur les télé-pays de RFO
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6736,10 +6032,8 @@ Indicateur n° 3 : Part des programmes propres dans le total des programmes tél
 
 ###### Source des données : RFO.
 
-###### Indicateur n° 4 : Coût de l’heure produite et diffusée par Radio France
-
 <!-- tableau id=p243-t276 pages=243 -->
-Indicateur n° 4 : Coût de l’heure produite et diffusée par Radio France
+- **Titre** : Indicateur n° 4 : Coût de l’heure produite et diffusée par Radio France
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6756,10 +6050,8 @@ La maîtrise des coûts des organismes de l’audiovisuel public rend nécessair
 
 - l’évolution de la part de l’emploi intermittent sur l’emploi total : au cours de l’exercice 2004, le groupe France Télévisions s’est engagé, dans le cadre d’un plan d’action élaboré à la demande du ministre de la culture et de la communication, à réduire le ratio de l’emploi intermittent sur l’offre globale de travail des chaînes du groupe de 7 à 8 % par an, dans la perspective d’une diminution totale de 25 à 30 % entre 2004 et 2008. Cet indicateur, qui reprend l’objectif du plan d’action de France Télévisions, permet d’assurer que le groupe veille, dans le cadre de l’amélioration de sa gestion, à limiter son recours à l’intermittence.
 
-###### Indicateur n° 1 : Part des charges de personnel dans les charges d’exploitation (tous organismes)
-
 <!-- tableau id=p243-t563 pages=243 -->
-Indicateur n° 1 : Part des charges de personnel dans les charges d’exploitation (tous organismes)
+- **Titre** : Indicateur n° 1 : Part des charges de personnel dans les charges d’exploitation (tous organismes)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6779,12 +6071,9 @@ Source des données : organismes.
 
 <!-- p. 244 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 244 -->
-
-###### Indicateur n° 2 : Évolution de la part de l’emploi intermittent par rapport à l’emploi total
 
 <!-- tableau id=p244-t097 pages=244 -->
-Indicateur n° 2 : Évolution de la part de l’emploi intermittent par rapport à l’emploi total
+- **Titre** : Indicateur n° 2 : Évolution de la part de l’emploi intermittent par rapport à l’emploi total
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6798,16 +6087,13 @@ Source des données : comptes sociaux des sociétés. Précision méthodologique
 
 <!-- p. 245 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 245 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p245-t240 pages=245 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6823,10 +6109,8 @@ Source des données : comptes sociaux des sociétés. Précision méthodologique
 
 ###### Action n° 01 : France Télévisions
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p245-t489 pages=245 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6852,7 +6136,6 @@ La dotation de France Télévisions est fixée en 2006 à 1.833,68 millions €,
 
 <!-- p. 246 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 246 -->
 
 La dotation est également fondée sur le coût induit par le financement des priorités suivantes :
 
@@ -6876,10 +6159,8 @@ Les dépenses de personnel de France Télévisions sont évaluées à 758,7 mill
 
 ###### Action n° 02 : Arte France
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p246-t585 pages=246 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6895,7 +6176,6 @@ La dotation d’ARTE France est fixée, pour 2006, à 204,2 millions € hors ta
 
 <!-- p. 247 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 247 -->
 
 s’élève quant à elle à 48,13 millions €. Elle finance une partie des coûts de diffusion, de traduction, d’achat des programmes, ainsi que des frais de structure.
 
@@ -6909,10 +6189,8 @@ Par ailleurs, la dotation affectée à ARTE France tient compte de l’évolutio
 
 ###### Action n° 03 : Radio France
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p247-t360 pages=247 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6928,14 +6206,11 @@ La dotation de Radio France est fixée, pour 2006, à 495,09 millions € hors t
 
 <!-- p. 248 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 248 -->
 
 ###### Action n° 04 : Radio France Internationale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p248-t147 pages=248 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6951,10 +6226,8 @@ La dotation de RFI, pour 2006, est fixée à 55,86 millions € hors taxes. Elle
 
 ###### Action n° 05 : Institut national de l’audiovisuel
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p248-t518 pages=248 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6970,14 +6243,11 @@ La dotation de l’INA, pour 2006, s’élève à 75,75 millions € hors taxes.
 
 <!-- p. 249 -->
 <!-- entete-page: PLF Programme 822 : Avances aux organismes de l’audiovisuel public -->
-<!-- pied-page: 249 -->
 
 La dotation de l’INA contribuera en outre au financement de l’évolution contractuelle des charges de l’institut. Ces dernières devraient en effet progresser d’environ 2,7 %, l’institut assumant, par redéploiement de crédits, près de la moitié de cette évolution. Cette dotation tient enfin compte de l’évolution prévisionnelle des ressources propres de l’INA en 2006 (+ 4 %).
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p249-t239 pages=249 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -6985,12 +6255,11 @@ La dotation de l’INA contribuera en outre au financement de l’évolution con
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 2.720.540.000 |  | 2.720.540.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 251 -->
 <!-- entete-page: PLF 2006 Avances aux collectivités territoriales : synthèse -->
-<!-- pied-page: 251 -->
 
 ### AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
@@ -7014,14 +6283,11 @@ Projet de loi de finances pour 2006 : article de suppression de l’ensemble des
 
 <!-- p. 252 -->
 <!-- entete-page: PLF 2006 Avances aux collectivités territoriales : synthèse -->
-<!-- pied-page: 252 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p252-t203 pages=252 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Section › Programme › SECTION 1. AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7039,12 +6305,9 @@ Projet de loi de finances pour 2006 : article de suppression de l’ensemble des
 
 <!-- p. 253 -->
 <!-- entete-page: PLF 2006 Avances aux collectivités territoriales : synthèse -->
-<!-- pied-page: 253 -->
-
-##### Évaluation et justification des recettes, par section et ligne
 
 <!-- tableau id=p253-t136 pages=253 -->
-Évaluation et justification des recettes, par section et ligne
+- **Titre** : Évaluation et justification des recettes, par section et ligne
 
 | Section / Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -7066,12 +6329,9 @@ La prévision 2006 intègre une progression des émissions et recouvrements d’
 
 <!-- p. 254 -->
 <!-- entete-page: PLF 2006 Avances aux collectivités territoriales : synthèse -->
-<!-- pied-page: 254 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p254-t136 pages=254 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Section Numéros et intitulés du programme et de l’action | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7086,12 +6346,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 255 -->
 <!-- entete-page: PLF 2006 Avances aux collectivités territoriales : synthèse -->
-<!-- pied-page: 255 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p255-t136 pages=255 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Section Numéro et intitulé du programme / Titre | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7106,7 +6363,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 257 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 257 -->
 
 # Programme 832 :
 
@@ -7116,7 +6372,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 258 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 258 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -7164,7 +6419,6 @@ Totaux 6.800.000
 
 <!-- p. 259 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 259 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -7210,12 +6464,9 @@ Totaux 6.800.000
 
 <!-- p. 260 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 260 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p260-t131 pages=260 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7226,14 +6477,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 261 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 261 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p261-t222 pages=261 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7256,7 +6504,6 @@ Action n°04 (0,00%)
 
 <!-- p. 262 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 262 -->
 
 #### Présentation du programme
 
@@ -7300,7 +6547,6 @@ Mise en œuvre : En application de l'article 14 de la loi du 23 décembre 1946, 
 
 <!-- p. 263 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 263 -->
 
 Ces avances, qui doivent être remboursées sur le produit de l'emprunt réalisé et portent intérêt au taux de cet emprunt, sont devenues peu attractives depuis quelques années, par
 
@@ -7320,16 +6566,13 @@ Un nouveau protocole entre l'État et la Nouvelle-Calédonie, signé le 29 juin 
 
 <!-- p. 264 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 264 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p264-t240 pages=264 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7344,10 +6587,8 @@ Un nouveau protocole entre l'État et la Nouvelle-Calédonie, signé le 29 juin 
 
 ###### Action n° 01 : Avances de l’article 70 de la loi du 31 mars 1932 et de l’article L. 2336-1 du code général des collectivités territoriales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p264-t569 pages=264 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7363,16 +6604,13 @@ Les deux procédures d’octroi de ces avances expliquent les modalités de calc
 
 <!-- p. 265 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 265 -->
 
 \2. Procédure centralisée : Les avances supérieures à 45.735 € ne peuvent être accordées que par le ministre de l'économie, des finances et de l'industrie. Leur durée est identique à celle relative à la procédure déconcentrée. Le taux d'intérêt est généralement celui de la Caisse des dépôts et consignations pour les prêts à court terme, majoré de deux points en cas de renouvellement. Le solde de ces crédits, qui s'élève à 1.289.295 €, est réservé à la procédure centralisée. Ce montant est nécessaire en cas d'une éventuelle demande d'utilisation de ce dispositif par une ou plusieurs collectivités. Il offre une marge de manœuvre immédiate.
 
 ###### Action n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p265-t374 pages=265 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7388,10 +6626,8 @@ La provision inscrite en 2005 est reconduite, afin de pouvoir donner satisfactio
 
 ###### Action n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p265-t681 pages=265 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7401,7 +6637,6 @@ Crédits demandés pour 2006
 
 <!-- p. 266 -->
 <!-- entete-page: PLF Programme 832 : Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer -->
-<!-- pied-page: 266 -->
 
 ###### Justification des éléments de la dépense par nature
 
@@ -7411,10 +6646,8 @@ Crédits demandés pour 2006
 
 ###### Action n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p266-t300 pages=266 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7428,10 +6661,8 @@ Crédits demandés pour 2006
 
 (Aucun crédit n’est ouvert en 2006 au titre de cette action)
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p266-t581 pages=266 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -7439,12 +6670,11 @@ Crédits demandés pour 2006
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 6.800.000 |  | 6.800.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 267 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 267 -->
 
 # Programme 833 :
 
@@ -7452,16 +6682,13 @@ Crédits demandés pour 2006
 
 <!-- p. 268 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 268 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p268-t255 pages=268 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -7469,10 +6696,8 @@ Autorisations d’engagement
 | Totaux |  | 70.110.000.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p268-t394 pages=268 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -7482,14 +6707,11 @@ Crédits de paiement
 
 <!-- p. 269 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 269 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p269-t185 pages=269 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -7497,10 +6719,8 @@ Autorisations d’engagement
 | Totaux |  | 63.901.000.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p269-t324 pages=269 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -7510,12 +6730,9 @@ Crédits de paiement
 
 <!-- p. 270 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 270 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p270-t141 pages=270 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7526,14 +6743,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 271 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 271 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p271-t232 pages=271 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7561,7 +6775,6 @@ Dispositif : L’article 1641 - I- 1 du code général des impôts énumère les
 
 <!-- p. 272 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 272 -->
 
 Le périmètre de ce programme comprend d’une part les taxes et impositions émises au titre de l’année courante et,
 
@@ -7583,10 +6796,8 @@ Dans le but d’assurer des prestations de qualité au profit des collectivités
 
 Dans le cadre d’une démarche de qualité vis-à-vis des collectivités locales, plus précisément pour une optimisation de la gestion de leur trésorerie, l’objectif consiste à mettre à disposition les fonds à date certaine. L’article 34 de la loi n° 77-574 du 7 juin 1977 portant disposition d’ordre économique et financier prévoit que le premier versement de l’année soit effectué avant le 31 janvier. Il convient d’observer, qu’au titre d’un mois donné, les versements d’avances sont effectués normalement en une seule fois par le comptable, quelle que soit la collectivité. Il n’est donc pas nécessaire de suivre les dates de versement par collectivité.
 
-###### Indicateur n° 1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue
-
 <!-- tableau id=p272-t543 pages=272 -->
-Indicateur n° 1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue
+- **Titre** : Indicateur n° 1 : Pourcentage des opérations de versement réalisé par le comptable à la date prévue
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7601,12 +6812,9 @@ Pour ce qui concerne les impôts directs locaux, l’État supporte le risque de
 
 <!-- p. 273 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 273 -->
-
-###### Indicateur n° 1 : Différentiel entre les avances versées par l’État aux collectivités et les rôles émis
 
 <!-- tableau id=p273-t247 pages=273 -->
-Indicateur n° 1 : Différentiel entre les avances versées par l’État aux collectivités et les rôles émis
+- **Titre** : Indicateur n° 1 : Différentiel entre les avances versées par l’État aux collectivités et les rôles émis
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7629,10 +6837,8 @@ Dans le but d’assurer une gestion optimale du budget de l’État, il importe,
 
 La régularisation du compte 463.444 est habituellement opérée par prélèvement sur les avances mensuelles. Néanmoins, dans des cas exceptionnels, compte tenu notamment des sommes en jeu, un étalement des versements des collectivités locales pour apurer le compte de régularisation est envisageable au niveau local. Il convient toutefois de procéder à l’apurement desdits trop-perçus au plus tard à la fin de la gestion N+1 (N étant l’année de constatation dudit trop-perçu).
 
-###### Indicateur n° 1 : Pourcentage des trop-perçus constatés au cours de l’année n-1 et apurés au 31 décembre de l’année n
-
 <!-- tableau id=p273-t598 pages=273 -->
-Indicateur n° 1 : Pourcentage des trop-perçus constatés au cours de l’année n-1 et apurés au 31 décembre de l’année n
+- **Titre** : Indicateur n° 1 : Pourcentage des trop-perçus constatés au cours de l’année n-1 et apurés au 31 décembre de l’année n
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7643,16 +6849,13 @@ Source des données : DGCP / Comptabilité générale de l’État (Infocentre c
 
 <!-- p. 274 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 274 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p274-t251 pages=274 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7664,10 +6867,8 @@ Source des données : DGCP / Comptabilité générale de l’État (Infocentre c
 
 ###### Action n° 01 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p274-t485 pages=274 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7683,12 +6884,9 @@ Les crédits inscrits pour 2006 à cette action constituent le support budgétai
 
 <!-- p. 275 -->
 <!-- entete-page: PLF Programme 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes -->
-<!-- pied-page: 275 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p275-t179 pages=275 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -7696,12 +6894,11 @@ Les crédits inscrits pour 2006 à cette action constituent le support budgétai
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 70.110.000.000 |  | 70.110.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 277 -->
 <!-- entete-page: PLF 2006 Prêts à des États étrangers : synthèse -->
-<!-- pied-page: 277 -->
 
 ### PRÊTS À DES ÉTATS ÉTRANGERS
 
@@ -7737,14 +6934,11 @@ La première section est :
 
 <!-- p. 278 -->
 <!-- entete-page: PLF 2006 Prêts à des États étrangers : synthèse -->
-<!-- pied-page: 278 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p278-t203 pages=278 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Section › Programme › SECTION 1. PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS | Section | Section › Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7766,12 +6960,9 @@ La première section est :
 
 <!-- p. 279 -->
 <!-- entete-page: PLF 2006 Prêts à des États étrangers : synthèse -->
-<!-- pied-page: 279 -->
-
-##### Évaluation et justification des recettes, par section et ligne
 
 <!-- tableau id=p279-t136 pages=279 -->
-Évaluation et justification des recettes, par section et ligne
+- **Titre** : Évaluation et justification des recettes, par section et ligne
 
 | Section / Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -7789,12 +6980,9 @@ Justification des prévisions de recettes de la section n° 1 : Chaque protocole
 
 <!-- p. 280 -->
 <!-- entete-page: PLF 2006 Prêts à des États étrangers : synthèse -->
-<!-- pied-page: 280 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p280-t136 pages=280 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Section Numéros et intitulés du programme et de l’action | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7812,12 +7000,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 281 -->
 <!-- entete-page: PLF 2006 Prêts à des États étrangers : synthèse -->
-<!-- pied-page: 281 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p281-t136 pages=281 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Section Numéro et intitulé du programme / Titre | + | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7835,7 +7020,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 283 -->
 <!-- entete-page: PLF Programme 851 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure -->
-<!-- pied-page: 283 -->
 
 # Programme 851 :
 
@@ -7845,16 +7029,13 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 284 -->
 <!-- entete-page: PLF Programme 851 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure -->
-<!-- pied-page: 284 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p284-t255 pages=284 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -7863,10 +7044,8 @@ Autorisations d’engagement
 | Totaux |  | 300.000.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p284-t394 pages=284 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -7877,14 +7056,11 @@ Crédits de paiement
 
 <!-- p. 285 -->
 <!-- entete-page: PLF Programme 851 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure -->
-<!-- pied-page: 285 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p285-t185 pages=285 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -7893,10 +7069,8 @@ Autorisations d’engagement
 | Totaux |  | 90.000.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p285-t324 pages=285 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -7907,12 +7081,9 @@ Crédits de paiement
 
 <!-- p. 286 -->
 <!-- entete-page: PLF Programme 851 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure -->
-<!-- pied-page: 286 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p286-t141 pages=286 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7923,14 +7094,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 287 -->
 <!-- entete-page: PLF Programme 851 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure -->
-<!-- pied-page: 287 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p287-t232 pages=287 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7958,7 +7126,6 @@ l’environnement est évalué systématiquement, selon des procédures inspiré
 
 <!-- p. 288 -->
 <!-- entete-page: PLF Programme 851 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure -->
-<!-- pied-page: 288 -->
 
 ###### Objectifs et indicateurs
 
@@ -7966,10 +7133,8 @@ l’environnement est évalué systématiquement, selon des procédures inspiré
 
 Chaque engagement de financement pour un projet donne lieu à la signature d’un protocole de prêt entre la France et le pays bénéficiaire. Dans une étape ultérieure, l’ « imputation » du contrat matérialise l’accord intervenu entre les deux États parties prenantes afin d’utiliser les financements prévus pour la réalisation du projet de développement. L’indicateur ci-dessous rend compte de la mobilisation effective des fonds correspondant aux engagements de financement signés. Différents facteurs exogènes, indépendants de l’activité du programme (évolution de la conjoncture économique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.), conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets concernés.
 
-###### Indicateur n° 1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
-
 <!-- tableau id=p288-t360 pages=288 -->
-Indicateur n° 1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
+- **Titre** : Indicateur n° 1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
 
 |  | Unités | 2003 2004 › Réalisation Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7982,16 +7147,13 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 
 <!-- p. 289 -->
 <!-- entete-page: PLF Programme 851 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure -->
-<!-- pied-page: 289 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p289-t251 pages=289 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8003,10 +7165,8 @@ Source des données : Secrétariat du Comité interministériel d’examen des p
 
 ###### Action n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p289-t485 pages=289 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8022,7 +7182,6 @@ Cette action, unique, finance essentiellement des projets d’infrastructures do
 
 <!-- p. 290 -->
 <!-- entete-page: PLF Programme 851 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure -->
-<!-- pied-page: 290 -->
 
 Autorisations d’engagement (AE) : Pour 2006, 300 millions € sont prévus. Cet accroissement par rapport aux deux années précédentes se justifie par la montée en puissance des besoins de financement de projets d’infrastructure dans un grand nombre de pays émergents, tendance que l’on a déjà pu constater à partir de 2004. De même, les accords-cadres signés au niveau ministériel, en 2004, avec des pays d’Asie et du Maghreb devraient se traduire par de nouveaux engagements sur des grands projets. Dans le cadre d’une politique de concertation accrue avec les bailleurs de fond multilatéraux, se dessinent également des perspectives de financement parallèles avec des banques multilatérales (notamment en Asie, dans les secteurs des transports, de l’énergie, de l’environnement, etc.). Enfin il faut tenir compte des engagements officiels de la France au titre de la facilité pour les opérations de reconstruction « post-tsunami » en Asie du sud-est (enveloppe de 300 millions € de crédits très concessionnels sur trois ans, dont 100 millions € au titre de la RPE pour l’Indonésie et le Sri Lanka).
 
@@ -8032,10 +7191,8 @@ Crédits de paiement (CP) : Pour 2006, le montant de CP prévu est de 150 millio
 
 Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la concrétisation de décisions de financement liées à des interventions dans des États étrangers dépend fortement d’un certain nombre de facteurs exogènes (forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.) faisant peser un aléa sur les délais d’engagements et de tirages.
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p290-t475 pages=290 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -8043,12 +7200,11 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 300.000.000 |  | 150.000.000 | 150.000.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 291 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
-<!-- pied-page: 291 -->
 
 # Programme 852 :
 
@@ -8058,16 +7214,13 @@ Pour les AE comme pour les CP, il faut par ailleurs garder en mémoire que la co
 
 <!-- p. 292 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
-<!-- pied-page: 292 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p292-t244 pages=292 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -8075,10 +7228,8 @@ Autorisations d’engagement
 | Totaux |  | 314.060.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p292-t384 pages=292 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -8088,7 +7239,6 @@ Crédits de paiement
 
 <!-- p. 293 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
-<!-- pied-page: 293 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -8106,10 +7256,8 @@ financières
 
 Totaux 618.660.000
 
-##### Crédits de paiement
-
 <!-- tableau id=p293-t314 pages=293 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -8119,12 +7267,9 @@ Crédits de paiement
 
 <!-- p. 294 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
-<!-- pied-page: 294 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p294-t131 pages=294 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8135,14 +7280,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 295 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
-<!-- pied-page: 295 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p295-t222 pages=295 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8164,7 +7306,6 @@ Structuration en actions : Le programme comporte une seule action dont le texte 
 
 <!-- p. 296 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
-<!-- pied-page: 296 -->
 
 ###### Objectifs et indicateurs
 
@@ -8172,10 +7313,8 @@ La France, en tant que créancier public bilatéral important des pays en dével
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement.
 
-###### Indicateur n° 1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
-
 <!-- tableau id=p296-t375 pages=296 -->
-Indicateur n° 1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
+- **Titre** : Indicateur n° 1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8186,16 +7325,13 @@ Construction de l'indicateur : la soutenabilité de la dette à la date considé
 
 <!-- p. 297 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
-<!-- pied-page: 297 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p297-t240 pages=297 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France Total | 314.060.000 314.060.000 | Autorisations d’engagement › Titre 2 › 314.060.000 314.060.000 | Autorisations d’engagement › Autres titres › 314.060.000 314.060.000 | Autorisations d’engagement › Total › 314.060.000 314.060.000 | 314.060.000 314.060.000 | Crédits de paiement › Titre 2 › 314.060.000 314.060.000 | Crédits de paiement › Autres titres › 314.060.000 314.060.000 | Crédits de paiement › Total › 314.060.000 314.060.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8206,10 +7342,8 @@ Construction de l'indicateur : la soutenabilité de la dette à la date considé
 
 ###### Action n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p297-t483 pages=297 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8225,12 +7359,9 @@ La France met en œuvre des traitements de dette, en faveur des pays les moins a
 
 <!-- p. 298 -->
 <!-- entete-page: PLF Programme 852 : Prêts à des États étrangers pour consolidation de dettes envers la France -->
-<!-- pied-page: 298 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p298-t160 pages=298 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -8238,12 +7369,11 @@ La France met en œuvre des traitements de dette, en faveur des pays les moins a
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 314.060.000 |  | 314.060.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 299 -->
 <!-- entete-page: PLF Programme 853 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers -->
-<!-- pied-page: 299 -->
 
 # Programme 853 :
 
@@ -8253,16 +7383,13 @@ La France met en œuvre des traitements de dette, en faveur des pays les moins a
 
 <!-- p. 300 -->
 <!-- entete-page: PLF Programme 853 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers -->
-<!-- pied-page: 300 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 ##### Présentation par action et titre des crédits demandés pour 2006
 
-##### Autorisations d’engagement
-
 <!-- tableau id=p300-t255 pages=300 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -8270,10 +7397,8 @@ Autorisations d’engagement
 | Totaux |  | 474.600.000 |  |
 <!-- /tableau -->
 
-##### Crédits de paiement
-
 <!-- tableau id=p300-t394 pages=300 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -8283,7 +7408,6 @@ Crédits de paiement
 
 <!-- p. 301 -->
 <!-- entete-page: PLF Programme 853 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers -->
-<!-- pied-page: 301 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -8301,10 +7425,8 @@ financières
 
 Totaux 100.000.000
 
-##### Crédits de paiement
-
 <!-- tableau id=p301-t324 pages=301 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -8314,12 +7436,9 @@ Crédits de paiement
 
 <!-- p. 302 -->
 <!-- entete-page: PLF Programme 853 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers -->
-<!-- pied-page: 302 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p302-t141 pages=302 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8330,14 +7449,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 303 -->
 <!-- entete-page: PLF Programme 853 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers -->
-<!-- pied-page: 303 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p303-t232 pages=303 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8369,7 +7485,6 @@ Structuration en actions : Le présent programme comporte une action unique qui 
 
 <!-- p. 304 -->
 <!-- entete-page: PLF Programme 853 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers -->
-<!-- pied-page: 304 -->
 
 ###### Action n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
@@ -8389,16 +7504,13 @@ A l’analyse, il n’apparaît pas possible de distinguer, au niveau des action
 
 <!-- p. 305 -->
 <!-- entete-page: PLF Programme 853 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers -->
-<!-- pied-page: 305 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p305-t251 pages=305 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8410,10 +7522,8 @@ A l’analyse, il n’apparaît pas possible de distinguer, au niveau des action
 
 ###### Action n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p305-t485 pages=305 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8433,7 +7543,6 @@ Autorisations d'engagement (AE) : Cette action correspond à la mise à disposit
 
 <!-- p. 306 -->
 <!-- entete-page: PLF Programme 853 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers -->
-<!-- pied-page: 306 -->
 
 Outre ces 210 millions €, 220 millions € d’AE sont inscrits au budget général, à l’action « Aide économique et financière bilatérale » du programme « Aide économique et financière au développement », ce qui conduit, au titre des nouveaux projets, à un coût total pluriannuel, pour l’État, de 430 millions €, soit 380 millions € en actuariel. Cet accroissement du montant des engagements vise:
 
@@ -8447,10 +7556,8 @@ Crédits de paiement (CP) : Ces engagements ne se traduiront réellement en APD 
 
 - 3,5 millions € au titre des nouveaux engagements pour 2006.
 
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p306-t436 pages=306 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -8458,12 +7565,11 @@ Crédits de paiement (CP) : Ces engagements ne se traduiront réellement en APD 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 474.600.000 |  | 103.200.000 | 371.400.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 307 -->
 <!-- entete-page: PLF 2006 Prêts et avances à des particuliers ou à des organismes privés : synthèse -->
-<!-- pied-page: 307 -->
 
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
@@ -8475,14 +7581,11 @@ Projet de loi de finances pour 2006 : article de suppression de l’ensemble des
 
 <!-- p. 308 -->
 <!-- entete-page: PLF 2006 Prêts et avances à des particuliers ou à des organismes privés : synthèse -->
-<!-- pied-page: 308 -->
 
 ## Équilibre du compte, évaluation et justification des recettes et récapitulations des crédits
 
-##### Équilibre du compte pour 2006
-
 <!-- tableau id=p308-t203 pages=308 -->
-Équilibre du compte pour 2006
+- **Titre** : Équilibre du compte pour 2006
 
 |  | Programme | Ministre intéressé | Recettes | Crédits › Autorisations d’engagement Crédits de paiement |  | Solde |  | Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8495,12 +7598,9 @@ Projet de loi de finances pour 2006 : article de suppression de l’ensemble des
 
 <!-- p. 309 -->
 <!-- entete-page: PLF 2006 Prêts et avances à des particuliers ou à des organismes privés : synthèse -->
-<!-- pied-page: 309 -->
-
-##### Évaluation et justification des recettes, par ligne
 
 <!-- tableau id=p309-t136 pages=309 -->
-Évaluation et justification des recettes, par ligne
+- **Titre** : Évaluation et justification des recettes, par ligne
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -8516,12 +7616,9 @@ Justification des prévisions de recettes : Lignes n°s 01, 02 et 04 : Les monta
 
 <!-- p. 310 -->
 <!-- entete-page: PLF 2006 Prêts et avances à des particuliers ou à des organismes privés : synthèse -->
-<!-- pied-page: 310 -->
-
-##### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p310-t136 pages=310 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéros et intitulés du programme et de l’action |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Crédits de paiement › Votés pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8531,12 +7628,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 311 -->
 <!-- entete-page: PLF 2006 Prêts et avances à des particuliers ou à des organismes privés : synthèse -->
-<!-- pied-page: 311 -->
-
-##### Récapitulation des crédits par programme et titre
 
 <!-- tableau id=p311-t136 pages=311 -->
-Récapitulation des crédits par programme et titre
+- **Titre** : Récapitulation des crédits par programme et titre
 
 | Numéro et intitulé du programme / Titre |  | Votées pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus pour 2006 | Votés pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8546,7 +7640,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 313 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 313 -->
 
 # Programme 861 :
 
@@ -8554,7 +7647,6 @@ Récapitulation des crédits par programme et titre
 
 <!-- p. 314 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 314 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -8606,7 +7698,6 @@ Totaux 10.950.000
 
 <!-- p. 315 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 315 -->
 
 ##### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -8632,10 +7723,8 @@ financières
 
 Totaux 9.400.000
 
-##### Crédits de paiement
-
 <!-- tableau id=p315-t398 pages=315 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -8649,12 +7738,9 @@ Crédits de paiement
 
 <!-- p. 316 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 316 -->
-
-##### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p316-t131 pages=316 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8665,14 +7751,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 317 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 317 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-##### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p317-t222 pages=317 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8698,7 +7781,6 @@ Action n°05 (91,32%)
 
 <!-- p. 318 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 318 -->
 
 #### Présentation du programme
 
@@ -8732,7 +7814,6 @@ Dispositif : Les avances prévues dans ce cadre peuvent être consenties aux fon
 
 <!-- p. 319 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 319 -->
 
 ###### Action n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
 
@@ -8758,7 +7839,6 @@ La médiation entre l'entreprise et ses partenaires est la forme privilégiée d
 
 <!-- p. 320 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 320 -->
 
 Le prêt peut prendre la forme d'un prêt ordinaire ou d'un prêt participatif (article L. 313-13 et suivants du code monétaire et financier). Il est subordonné à des engagements précis de l'emprunteur en matière industrielle ou commerciale, ainsi qu'en matière financière. En gestion, un budget opérationnel de programme regroupera les crédits du fonds pour le développement économique et social. Il retracera les dépenses (versement des prêts) et les recettes (remboursement des prêts).
 
@@ -8774,10 +7854,8 @@ Ce programme a pour objectif de garantir à des particuliers ou à des organisme
 
 Afin de permettre aux agents de l’État affectés à l’étranger de prendre leurs fonctions au plus tôt et dans des conditions satisfaisantes, l’État leur octroie des avances pour leur permettre d’accélérer les délais de prise en location d’un logement. La qualité du dispositif et la réalisation de son objectif (prise de fonction rapide et dans de bonnes conditions) sont conditionnées par la rapidité de traitement des dossiers de demande. Les possibilités d’améliorer cette rapidité de traitement sont plus particulièrement vraies pour les dossiers traités directement par la DGCP sans être soumis à l’avis d’une commission spéciale saisie au-delà d’un certain montant du loyer (18.000 euros annuels). Dans ces conditions, la mesure de la performance du dispositif, pour ses bénéficiaires, peut s’évaluer en termes de délais de traitement. Le nombre des dossiers soumis à la formalité du passage en commission était de dix-sept en 2003 et huit en 2004. Le nombre de dossiers non soumis à la formalité du passage en commission était de vingt-six en 2003 et vingt-sept en 2004.
 
-###### Indicateur n° 1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
-
 <!-- tableau id=p320-t509 pages=320 -->
-Indicateur n° 1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
+- **Titre** : Indicateur n° 1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8787,7 +7865,7 @@ Indicateur n° 1 : Rapidité du traitement des dossiers de demande d’avance de
 Précision méthodologique : le délai de traitement des dossiers correspond au nombre de jours entre la date de réception de la demande et la date de validation de l’ordonnance par l’ordonnateur.
 
 <!-- tableau id=p320-t626 pages=320 -->
-Éléments d’information contribuant à la lecture de l’indicateur :
+- **Titre** : Éléments d’information contribuant à la lecture de l’indicateur :
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8799,7 +7877,6 @@ Précision méthodologique : le délai de traitement des dossiers correspond au 
 
 <!-- p. 321 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 321 -->
 
 ###### Objectif n° 2 (du point de vue de l’usager) : Appuyer les dispositifs de sauvegarde des entreprises.
 
@@ -8815,10 +7892,8 @@ Il est proposé de mesurer cette action par deux indicateurs :
 
 S’agissant des modalités de construction de l’indicateur relatif à la pérennité des entreprises, il convient d’observer qu’une décision d'attribution d'un prêt pour le développement économique et social implique une analyse du plan de restructuration de l'entreprise et de son plan d'affaires à n+3. Le taux de remboursement des prêts pour le développement économique et social accordé en n-3 permet d’apprécier la pertinence des analyses des comités.
 
-###### Indicateur n° 1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
-
 <!-- tableau id=p321-t297 pages=321 -->
-Indicateur n° 1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
+- **Titre** : Indicateur n° 1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8827,10 +7902,8 @@ Indicateur n° 1 : Effet de levier sur les capitaux privés d’un prêt pour le
 
 Mode de calcul : ratio  montant des prêts publics / montant des financements privés mobilisés. Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
-###### Indicateur n° 2 : Pérennité des entreprises soutenues, à n+3, mesurée par le biais du taux de remboursement des prêts pour le développement économique et social accordés en n-3
-
 <!-- tableau id=p321-t411 pages=321 -->
-Indicateur n° 2 : Pérennité des entreprises soutenues, à n+3, mesurée par le biais du taux de remboursement des prêts pour le développement économique et social accordés en n-3
+- **Titre** : Indicateur n° 2 : Pérennité des entreprises soutenues, à n+3, mesurée par le biais du taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8841,16 +7914,13 @@ Précisions méthodologiques : L'indicateur est élaboré sur la base du suivi d
 
 <!-- p. 322 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 322 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-#### Éléments transversaux au programme
-
 <!-- tableau id=p322-t240 pages=322 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8866,10 +7936,8 @@ Précisions méthodologiques : L'indicateur est élaboré sur la base du suivi d
 
 ###### Action n° 01 : Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p322-t554 pages=322 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8885,14 +7953,11 @@ Les crédits proposés pour 2006 sont très fortement réduits par rapport à ce
 
 <!-- p. 323 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 323 -->
 
 ###### Action n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p323-t147 pages=323 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8908,10 +7973,8 @@ L'évolution des avances allouées présentant une nette diminution depuis 2004,
 
 ###### Action n° 03 : Avances aux associations participant à des tâches d’intérêt général
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p323-t431 pages=323 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8927,14 +7990,11 @@ Depuis plusieurs années, au chapitre 03 de l’ancien compte d’avances n° 90
 
 <!-- p. 324 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 324 -->
 
 ###### Action n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p324-t147 pages=324 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8950,10 +8010,8 @@ Le nombre de dossiers traités relatifs pour cette action (chapitre 04 de l’an
 
 ###### Action n° 05 : Prêts pour le développement économique et social
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p324-t459 pages=324 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8975,12 +8033,9 @@ Le doublement de la dotation demandée pour 2006 ─ 10 millions € au lieu de 
 
 <!-- p. 325 -->
 <!-- entete-page: PLF Programme 861 : Prêts et avances à des particuliers ou à des organismes privés -->
-<!-- pied-page: 325 -->
-
-#### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p325-t172 pages=325 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -8988,23 +8043,19 @@ Le doublement de la dotation demandée pour 2006 ─ 10 millions € au lieu de 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 10.950.000 |  | 10.950.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 327 -->
 <!-- entete-page: PLF 2006 Comptes spéciaux -->
-<!-- pied-page: 327 -->
 
 # Comptes de commerce
 
 <!-- p. 328 -->
 <!-- entete-page: PLF 2006 Comptes de commerce -->
-<!-- pied-page: 328 -->
-
-#### Récapitulation des autorisations de découvert
 
 <!-- tableau id=p328-t145 pages=328 -->
-Récapitulation des autorisations de découvert
+- **Titre** : Récapitulation des autorisations de découvert
 
 | Désignation des comptes | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -9023,10 +8074,8 @@ Récapitulation des autorisations de découvert
 | Totaux | 1.958.609.800 | 17.391.609.800 |
 <!-- /tableau -->
 
-#### Récapitulation des recettes, dépenses et soldes
-
 <!-- tableau id=p328-t390 pages=328 -->
-Récapitulation des recettes, dépenses et soldes
+- **Titre** : Récapitulation des recettes, dépenses et soldes
 
 | Désignation des comptes | Évaluation des recettes › LFI 2005 | Évaluation des recettes › PLF 2006 | Évaluation des dépenses › LFI 2005 | Évaluation des dépenses › PLF 2006 | Solde › LFI 2005 | Solde › PLF 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9048,7 +8097,6 @@ Récapitulation des recettes, dépenses et soldes
 
 <!-- p. 329 -->
 <!-- entete-page: PLF 2006 Approvisionnement des armées en produits pétroliers -->
-<!-- pied-page: 329 -->
 
 ### APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS
 
@@ -9060,10 +8108,8 @@ Défense Objet : Ce compte de commerce retrace :
 
 - en dépenses, l’achat des produits pétroliers, le remboursement au budget de la défense des frais engagés pour des cessions à des gouvernements étrangers, et les charges d’exploitation de l’oléoduc Donges-Metz.
 
-##### Évaluation du solde
-
 <!-- tableau id=p329-t479 pages=329 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -9074,10 +8120,8 @@ Défense Objet : Ce compte de commerce retrace :
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p329-t610 pages=329 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal constaté en 2004 | Découvert autorisé par la LFI 2005 | Proposition de découvert autorisé en PLF 2006 |
 | --- | --- | --- |
@@ -9086,7 +8130,6 @@ Découvert
 
 <!-- p. 330 -->
 <!-- entete-page: PLF 2006 Approvisionnement des armées en produits pétroliers -->
-<!-- pied-page: 330 -->
 
 ##### Présentation générale
 
@@ -9100,10 +8143,8 @@ Le compte retrace les opérations financières relatives à :
 
 La loi de finances pour 2005 (article 76) a porté le découvert autorisé à 75 millions €, au lieu de 45,735 millions € en 2004, afin d’ajuster, dans un contexte de hausse des cours des produits pétroliers, les capacités d'achat du compte.
 
-##### Recettes
-
 <!-- tableau id=p330-t381 pages=330 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9116,10 +8157,8 @@ Recettes
 
 Ligne 11 : la prévision de recettes est portée à 480 millions € en raison de l’évolution des tarifs du marché, sur lesquels sont basés les tarifs de cession des produits pétroliers. Ligne 12 : le même motif conduit à estimer les recettes de cette ligne à 67 millions €.
 
-##### Dépenses
-
 <!-- tableau id=p330-t602 pages=330 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9135,22 +8174,18 @@ Dépenses
 
 <!-- p. 331 -->
 <!-- entete-page: PLF 2006 Approvisionnement des armées en produits pétroliers -->
-<!-- pied-page: 331 -->
 
 Ligne 31 : évolution à la hausse, de 20 %, pour le motif déjà évoqué. Ligne 34 : ces dépenses sont, pour partie, liées au prix des produits ; la hausse des tarifs constatée en 2005 y est prise en compte, ce qui conduit à une hausse prévisible de la dépense d’environ 15 %. Pour mémoire, il est rappelé que le compte de commerce reverse toujours au budget général de l'année N+1 les sommes perçues l'année N. Ligne 35 : ces dépenses sont portées à 12 millions € (+20 %) en raison de la hausse prévisible des primes relevant de la couverture des risques.
 
 <!-- p. 333 -->
 <!-- entete-page: PLF 2006 Couverture des risques financiers de l’État -->
-<!-- pied-page: 333 -->
 
 ### COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT
 
 Textes constitutifs : Projet de loi de finances pour 2006 : article portant création du compte nouveau. Ministère gestionnaire : Économie, finances et industrie Objet : Aux termes de l’article du projet de loi de finances créant le compte : « Ce compte de commerce retrace, sans préjudice des dispositions de l’article 86 de la loi de finances rectificative pour 2003, les opérations de couverture des risques financiers de l’État effectuées au moyen d’instruments financiers à terme dans le cadre de l’autorisation prévue chaque année en loi de finances, à l’exception de celles liées à la gestion de la dette négociable et non négociable et de la trésorerie de l’État. Le compte de commerce comporte, en recettes et en dépenses, la totalité des produits et des charges résultant de ces opérations. »
 
-##### Évaluation du solde
-
 <!-- tableau id=p333-t465 pages=333 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -9161,10 +8196,8 @@ Textes constitutifs : Projet de loi de finances pour 2006 : article portant cré
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p333-t597 pages=333 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal constaté en 2004 | Découvert autorisé par la LFI 2005 | Proposition de découvert autorisé en PLF 2006 |
 | --- | --- | --- |
@@ -9173,7 +8206,6 @@ Découvert
 
 <!-- p. 334 -->
 <!-- entete-page: PLF 2006 Couverture des risques financiers de l’État -->
-<!-- pied-page: 334 -->
 
 ##### Présentation générale
 
@@ -9197,10 +8229,8 @@ Le montant du découvert proposé pour 2006 s’élève à 433 millions €, qui
 
 - au versement des primes et au paiement des intérêts résultant de la rémunération des appels de marge liés aux opérations de couverture des achats de produits pétroliers (33 millions €).
 
-##### Recettes
-
 <!-- tableau id=p334-t572 pages=334 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9214,12 +8244,9 @@ Recettes
 
 <!-- p. 335 -->
 <!-- entete-page: PLF 2006 Couverture des risques financiers de l’État -->
-<!-- pied-page: 335 -->
-
-##### Dépenses
 
 <!-- tableau id=p335-t093 pages=335 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9233,7 +8260,6 @@ Dépenses
 
 <!-- p. 337 -->
 <!-- entete-page: PLF 2006 Exploitations industrielles des ateliers aéronautiques de l’État -->
-<!-- pied-page: 337 -->
 
 ### EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT
 
@@ -9241,10 +8267,8 @@ Textes constitutifs : Loi n° 52-1402 du 30 décembre 1952, article 25 ; Loi de 
 
 Défense Objet : Ce compte de commerce retrace les recettes et les dépenses afférentes aux réparations, modifications, fabrications et prestations diverses effectuées sur des matériels aériens par les ateliers industriels de l’aéronautique de l’État, ainsi que le produit des aliénations et transferts d’affectation de biens immobiliers et les aliénations et cessions de biens mobiliers et stockés affectés à l’exploitation de ces ateliers.
 
-##### Évaluation du solde
-
 <!-- tableau id=p337-t467 pages=337 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -9255,10 +8279,8 @@ Défense Objet : Ce compte de commerce retrace les recettes et les dépenses aff
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p337-t603 pages=337 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal | Découvert autorisé | Proposition de découvert |
 | --- | --- | --- |
@@ -9267,7 +8289,6 @@ Découvert
 
 <!-- p. 338 -->
 <!-- entete-page: PLF 2006 Exploitations industrielles des ateliers aéronautiques de l’État -->
-<!-- pied-page: 338 -->
 
 ##### Présentation générale
 
@@ -9293,10 +8314,8 @@ Les prévisions de recettes et de dépenses pour 2006 reposent sur :
 
 (Aucune autorisation de découvert n’est demandée pour 2006)
 
-##### Recettes
-
 <!-- tableau id=p338-t521 pages=338 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9317,7 +8336,6 @@ Lignes 11 et 12 : Les prises de commandes de 2004 se sont élevées à 318 milli
 
 <!-- p. 339 -->
 <!-- entete-page: PLF 2006 Exploitations industrielles des ateliers aéronautiques de l’État -->
-<!-- pied-page: 339 -->
 
 - Armée de l'air : 198,3 millions € ;
 
@@ -9343,10 +8361,8 @@ A ce montant s'ajoutent :
 
 Autres lignes : Les autres recettes, estimées à 3,5 millions € comprennent notamment la cession, à EDF, d’électricité produite par le système de cogénération de l'atelier de Clermont-Ferrand.
 
-##### Dépenses
-
 <!-- tableau id=p339-t368 pages=339 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9381,7 +8397,6 @@ Lignes 32 et 33 : Ces services, évalués à 32,27 M€ (hypothèse basse) corre
 
 <!-- p. 340 -->
 <!-- entete-page: PLF 2006 Exploitations industrielles des ateliers aéronautiques de l’État -->
-<!-- pied-page: 340 -->
 
 Ligne 34 :
 
@@ -9399,7 +8414,6 @@ Ligne 39 : Les paiements prévisibles (18,2 M€), soit au titre d'avances et ac
 
 <!-- p. 341 -->
 <!-- entete-page: PLF 2006 Gestion de la dette et de la trésorerie de l’État -->
-<!-- pied-page: 341 -->
 
 ### GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT
 
@@ -9411,12 +8425,9 @@ Textes constitutifs : Loi de finances rectificative pour 2004, n° 2004-1485 du 
 
 <!-- p. 342 -->
 <!-- entete-page: PLF 2006 Gestion de la dette et de la trésorerie de l’État -->
-<!-- pied-page: 342 -->
-
-##### Évaluation du solde
 
 <!-- tableau id=p342-t176 pages=342 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -9427,10 +8438,8 @@ Textes constitutifs : Loi de finances rectificative pour 2004, n° 2004-1485 du 
 
 (+ : excédent ;   - : charge)
 
-##### Découverts
-
 <!-- tableau id=p342-t309 pages=342 -->
-Découverts
+- **Titre** : Découverts
 
 |  | Découvert maximal constaté en 2004 | Découvert autorisé par la LFI 2005 | Proposition de découvert autorisé en PLF 2006 |
 | --- | --- | --- | --- |
@@ -9441,7 +8450,6 @@ Découverts
 
 <!-- p. 343 -->
 <!-- entete-page: PLF 2006 Gestion de la dette et de la trésorerie de l’État -->
-<!-- pied-page: 343 -->
 
 ##### Présentation générale
 
@@ -9457,16 +8465,13 @@ La seconde section qui retrace à ce stade les opérations d'échange de taux d'
 
 <!-- p. 344 -->
 <!-- entete-page: PLF 2006 Gestion de la dette et de la trésorerie de l’État -->
-<!-- pied-page: 344 -->
 
 ##### Justification de l’autorisation de découvert
 
 Pour l’année 2006, une autorisation de 15 milliards € est proposée. Ce montant prend en compte le rythme d'imputation des dépenses (dette négociable et non négociable, et gestion de trésorerie) au cours des deux dernières années. Ce rythme a été rapproché de la périodicité retenue pour l'abondement de cette section à partir du budget général soit trois fois par mois. Le niveau élevé de l'autorisation demandée résulte de la concentration des échéances d'intérêt sur l'année, en particulier aux mois d'avril et d'octobre, lors du règlement des coupons des OAT : en 2004, les charges ont ainsi dépassées 13 milliards € sur trois périodes d’abondement, pour atteindre 13,7 milliards € la 18e semaine de l’année. Pour ce qui est de la seconde section, si la politique de gestion de la durée de vie moyenne de la dette négociable via les swaps est suspendue depuis juillet 2002, en raison des conditions de marché, le plafond de cette section doit néanmoins être calibré pour faire face au scénario d’une reprise de cette politique, à la condition la plus défavorable où tous les coupons euribor 6 mois (swaps 10 ans/6 mois) seraient à payer avant de recevoir tous les coupons euribor 6 mois (swaps 2 ans/6 mois) et dans une situation de forte tension sur le marché obligataire. Considérant que cette section ne fait pas l'objet d'abondement en provenance du budget général, un plafond de 1,7 milliard €, identique à celui inscrit en 2005 sur le compte 904-22, apparaît nécessaire.
 
-##### Recettes
-
 <!-- tableau id=p344-t344 pages=344 -->
-Recettes
+- **Titre** : Recettes
 
 | Section / Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9494,16 +8499,13 @@ Section n° 1 : Le compte retrace tout d'abord les recettes liées à l'émissio
 
 <!-- p. 345 -->
 <!-- entete-page: PLF 2006 Gestion de la dette et de la trésorerie de l’État -->
-<!-- pied-page: 345 -->
 
 Le compte de commerce retrace en outre les recettes issues de la gestion active de trésorerie de l'État, lesquelles proviennent d’une part du résultat des opérations de placement réalisées par l'AFT et d’autre part de la rémunération, par la Banque de France, des avoirs présents sur le compte de l'État. L'évolution de ces recettes est étroitement liée au niveau des taux d'intérêts à court terme et aux niveaux des excédents de trésorerie pouvant faire l'objet de placement. Pour 2006, compte tenu d'une prévision de taux à 2,3 %, les recettes devraient atteindre 377 millions €.
 
 Section n° 2 : Le compte de commerce retrace enfin les recettes perçues au titre des contrats d’échange de taux d’intérêt, conclus dans le cadre de la politique de swaps. L’estimation de 2,185 milliards € résulte des prévisions de taux, ainsi que du portefeuille de swaps existants.
 
-##### Dépenses
-
 <!-- tableau id=p345-t234 pages=345 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Section / Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9543,7 +8545,6 @@ Lignes n°s 51 à 54 : La charge de la dette résulte, en premier lieu, du monta
 
 <!-- p. 346 -->
 <!-- entete-page: PLF 2006 Gestion de la dette et de la trésorerie de l’État -->
-<!-- pied-page: 346 -->
 
 - calendrier des émissions et des rachats ; comme indiqué supra, ce calendrier, du fait des effets de coupons courus, a notamment un effet direct sur le niveau de la charge de la dette en N.
 
@@ -9555,7 +8556,6 @@ Ligne n° 71 : Pour ce qui est de la gestion de trésorerie de l'État, le monta
 
 <!-- p. 347 -->
 <!-- entete-page: PLF 2006 Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes -->
-<!-- pied-page: 347 -->
 
 ### LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES
 
@@ -9563,10 +8563,8 @@ Textes constitutifs : Loi de finances rectificative pour 1964, n° 64-1278 du 23
 
 Économie, finances et industrie Objet : Ce compte de commerce retrace les opérations de recettes et de dépenses auxquelles donnent lieu l’octroi et le remboursement des avances prévues en application de l’article 5 de la loi n° 63-1293 du 21 décembre 1963 par les contrats conclus pour le lancement de certains matériels d’armement complexes. Le compte est débité du montant des avances consenties ; il est crédité des versements effectués par le budget général en couverture de ces opérations ainsi que du produit du remboursement en capital et intérêts par les entreprises bénéficiaires des avances dont il s’agit.
 
-##### Évaluation du solde
-
 <!-- tableau id=p347-t503 pages=347 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9576,10 +8574,8 @@ Textes constitutifs : Loi de finances rectificative pour 1964, n° 64-1278 du 23
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p347-t640 pages=347 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal | Découvert autorisé | Proposition de découvert |
 | --- | --- | --- |
@@ -9588,7 +8584,6 @@ Découvert
 
 <!-- p. 348 -->
 <!-- entete-page: PLF 2006 Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes -->
-<!-- pied-page: 348 -->
 
 ##### Présentation générale
 
@@ -9610,10 +8605,8 @@ Critères d’éligibilité : Toute entreprise du secteur ayant un projet de dé
 
 (Aucune autorisation de découvert n’est demandée pour 2006)
 
-##### Recettes
-
 <!-- tableau id=p348-t534 pages=348 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9627,12 +8620,9 @@ Les demandes de constat d’insuccès acceptées en 2004 par la commission conce
 
 <!-- p. 349 -->
 <!-- entete-page: PLF 2006 Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes -->
-<!-- pied-page: 349 -->
-
-##### Dépenses
 
 <!-- tableau id=p349-t136 pages=349 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9646,7 +8636,6 @@ Une centaine d’entreprises bénéficie de la procédure, se partageant plus de
 
 <!-- p. 351 -->
 <!-- entete-page: PLF 2006 Liquidation d’établissements publics de l’État et liquidations diverses -->
-<!-- pied-page: 351 -->
 
 ### LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES
 
@@ -9660,10 +8649,8 @@ Projet de loi de finances pour 2006 : modification de l’intitulé du compte (a
 
 - les liquidations résultant d’activités exercées par des services de l’État.
 
-##### Évaluation du solde
-
 <!-- tableau id=p351-t535 pages=351 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9673,10 +8660,8 @@ Projet de loi de finances pour 2006 : modification de l’intitulé du compte (a
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p351-t672 pages=351 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal | Découvert autorisé | Proposition de découvert |
 | --- | --- | --- |
@@ -9685,7 +8670,6 @@ Découvert
 
 <!-- p. 352 -->
 <!-- entete-page: PLF 2006 Liquidation d’établissements publics de l’État et liquidations diverses -->
-<!-- pied-page: 352 -->
 
 ##### Présentation générale
 
@@ -9695,10 +8679,8 @@ L’objet du compte a été défini à la page précédente ; actuellement, il n
 
 (Aucune autorisation de découvert n’est demandée pour 2006)
 
-##### Recettes
-
 <!-- tableau id=p352-t258 pages=352 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9712,10 +8694,8 @@ Recettes
 
 Les recettes encore constatées sur le compte, qui correspondent au recouvrement de créances détenues à l’égard de tiers, sont d’un montant négligeable ; elles concernent essentiellement la liquidation de l’activité d’épargne des trésoriers-payeurs généraux.
 
-##### Dépenses
-
 <!-- tableau id=p352-t482 pages=352 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9732,7 +8712,6 @@ Ligne 33 : Quelques paiements à l’URSSAF ainsi que des dépenses liées à la
 
 <!-- p. 353 -->
 <!-- entete-page: PLF 2006 Opérations à caractère industriel et commercial de la Documentation française -->
-<!-- pied-page: 353 -->
 
 ### OPÉRATIONS À CARACTÈRE INDUSTRIEL ET COMMERCIAL DE LA DOCUMENTATION FRANÇAISE
 
@@ -9742,10 +8721,8 @@ Services du Premier ministre Objet : Ce compte de commerce retrace les opératio
 
 - l’édition et la diffusion des études et des documents d’information générale et de vulgarisation ; la diffusion dans le public, sous toutes formes et sur tous supports, des documents et informations des administrations et services publics.
 
-##### Évaluation du solde
-
 <!-- tableau id=p353-t470 pages=353 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -9756,10 +8733,8 @@ Services du Premier ministre Objet : Ce compte de commerce retrace les opératio
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p353-t602 pages=353 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal constaté en 2004 | Découvert autorisé par la LFI 2005 | Proposition de découvert autorisé en PLF 2006 |
 | --- | --- | --- |
@@ -9768,7 +8743,6 @@ Découvert
 
 <!-- p. 354 -->
 <!-- entete-page: PLF 2006 Opérations à caractère industriel et commercial de la Documentation française -->
-<!-- pied-page: 354 -->
 
 ##### Présentation générale
 
@@ -9786,10 +8760,8 @@ Le compte de commerce a été créé par la loi de finances pour 1979 afin de re
 
 L’autorisation de découvert sur le compte a été portée à 3 millions € en loi de finances pour 2003. Son montant actuel permet de satisfaire le besoin de fonds de roulement indispensable au bon fonctionnement financier du compte. Le plan de consolidation prévoit, à terme, la suppression de cette autorisation, grâce à l’amélioration attendue de la trésorerie.
 
-##### Recettes
-
 <!-- tableau id=p354-t543 pages=354 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9805,12 +8777,9 @@ Les recettes commerciales pour 2006 seraient en légère baisse ; cette prévisi
 
 <!-- p. 355 -->
 <!-- entete-page: PLF 2006 Opérations à caractère industriel et commercial de la Documentation française -->
-<!-- pied-page: 355 -->
-
-##### Dépenses
 
 <!-- tableau id=p355-t148 pages=355 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9830,7 +8799,6 @@ Ligne n° 34 : Le montant de dépense prévu pour 2006 est stable par rapport à
 
 <!-- p. 357 -->
 <!-- entete-page: PLF 2006 Opérations commerciales des domaines -->
-<!-- pied-page: 357 -->
 
 ### OPÉRATIONS COMMERCIALES DES DOMAINES
 
@@ -9858,12 +8826,9 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 10 ; Loi n° 53-133
 
 <!-- p. 358 -->
 <!-- entete-page: PLF 2006 Opérations commerciales des domaines -->
-<!-- pied-page: 358 -->
-
-##### Évaluation du solde
 
 <!-- tableau id=p358-t092 pages=358 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -9874,10 +8839,8 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 10 ; Loi n° 53-133
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p358-t230 pages=358 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal | Découvert autorisé | Proposition de découvert |
 | --- | --- | --- |
@@ -9886,7 +8849,6 @@ Découvert
 
 <!-- p. 359 -->
 <!-- entete-page: PLF 2006 Opérations commerciales des domaines -->
-<!-- pied-page: 359 -->
 
 ##### Présentation générale
 
@@ -9898,10 +8860,8 @@ Ces subdivisions ont été décrites plus haut, sous la rubrique « Objet ».
 
 (Aucune autorisation de découvert n’est demandée pour 2006)
 
-##### Recettes
-
 <!-- tableau id=p359-t285 pages=359 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -9935,7 +8895,6 @@ Cette subdivision retrace les opérations — gestion ou organisation de la vent
 
 <!-- p. 360 -->
 <!-- entete-page: PLF 2006 Opérations commerciales des domaines -->
-<!-- pied-page: 360 -->
 
 L’augmentation escomptée des recettes prévisionnelles entre 2005 et 2006 résulte précisément du niveau des recettes liées au remboursement des dépenses d’aliénation des immeubles du domaine privé de l’État.
 
@@ -9961,12 +8920,9 @@ Ces recettes sont essentiellement constituées par le prix de cession des biens 
 
 <!-- p. 361 -->
 <!-- entete-page: PLF 2006 Opérations commerciales des domaines -->
-<!-- pied-page: 361 -->
-
-##### Dépenses
 
 <!-- tableau id=p361-t093 pages=361 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10010,7 +8966,6 @@ Ces dépenses correspondent aux reversements aux agences foncières pour la mise
 
 <!-- p. 362 -->
 <!-- entete-page: PLF 2006 Opérations commerciales des domaines -->
-<!-- pied-page: 362 -->
 
 Nonobstant d’éventuels décalages de trésorerie dont l’impact ne devrait être que marginal, les dépenses sont donc, pour chaque exercice, proches du montant des recettes ; en conséquence, les dépenses prévisionnelles pour 2006 sont établies au même niveau que les recettes, à savoir 4 millions €.
 
@@ -10020,7 +8975,6 @@ Ces dépenses sont essentiellement constituées par les frais d’entretien des 
 
 <!-- p. 363 -->
 <!-- entete-page: PLF 2006 Opérations industrielles et commerciales des directions départementales et régionales de l’équipement -->
-<!-- pied-page: 363 -->
 
 ### OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT
 
@@ -10034,12 +8988,9 @@ Transports, équipement, tourisme et mer Objet : Ce compte de commerce retrace, 
 
 <!-- p. 364 -->
 <!-- entete-page: PLF 2006 Opérations industrielles et commerciales des directions départementales et régionales de l’équipement -->
-<!-- pied-page: 364 -->
-
-##### Évaluation du solde
 
 <!-- tableau id=p364-t092 pages=364 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -10050,10 +9001,8 @@ Transports, équipement, tourisme et mer Objet : Ce compte de commerce retrace, 
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p364-t225 pages=364 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal constaté en 2004 | Découvert autorisé par la LFI 2005 | Proposition de découvert autorisé en PLF 2006 |
 | --- | --- | --- |
@@ -10062,7 +9011,6 @@ Découvert
 
 <!-- p. 365 -->
 <!-- entete-page: PLF 2006 Opérations industrielles et commerciales des directions départementales et régionales de l’équipement -->
-<!-- pied-page: 365 -->
 
 ##### Présentation générale
 
@@ -10078,10 +9026,8 @@ Il est proposé de reconduire en 2006 le découvert autorisé en 2005, compatibl
 
 La périodicité des versements vers le budget général au titre des rémunérations a été organisée en tenant compte des besoins de couverture a priori des dépenses de personnel et du montant du découvert.
 
-##### Recettes
-
 <!-- tableau id=p365-t461 pages=365 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -10095,12 +9041,9 @@ L’évaluation de 2005 est reconduite en 2006 en raison de l’hypothèse de st
 
 <!-- p. 366 -->
 <!-- entete-page: PLF 2006 Opérations industrielles et commerciales des directions départementales et régionales de l’équipement -->
-<!-- pied-page: 366 -->
-
-##### Dépenses
 
 <!-- tableau id=p366-t093 pages=366 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10136,7 +9079,6 @@ Le GVT pris en compte pour cette population est de 1,8 %.
 
 <!-- p. 367 -->
 <!-- entete-page: PLF 2006 Régie industrielle des établissements pénitentiaires -->
-<!-- pied-page: 367 -->
 
 ### RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES
 
@@ -10150,10 +9092,8 @@ Le compte supporte :
 
 - en recettes : le produit de la vente des objets fabriqués, le montant des travaux de bâtiment, des prestations de service et des opérations de négoce visés à l’alinéa précédent.
 
-##### Évaluation du solde
-
 <!-- tableau id=p367-t508 pages=367 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -10164,10 +9104,8 @@ Le compte supporte :
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p367-t640 pages=367 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal constaté en 2004 | Découvert autorisé par la LFI 2005 | Proposition de découvert autorisé en PLF 2006 |
 | --- | --- | --- |
@@ -10176,7 +9114,6 @@ Découvert
 
 <!-- p. 368 -->
 <!-- entete-page: PLF 2006 Régie industrielle des établissements pénitentiaires -->
-<!-- pied-page: 368 -->
 
 ##### Présentation générale
 
@@ -10190,10 +9127,8 @@ Le compte retrace les opérations relatives à la fabrication et à la vente d�
 
 L’autorisation de découvert est fixée à 609.800 €, comme en loi de finances pour 2005. Le niveau de cette autorisation continue de permettre le bon fonctionnement du compte.
 
-##### Recettes
-
 <!-- tableau id=p368-t388 pages=368 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10213,16 +9148,13 @@ Ligne n° 11 : Selon une procédure en cours d’écriture, le SEP-RIEP renforce
 
 <!-- p. 369 -->
 <!-- entete-page: PLF 2006 Régie industrielle des établissements pénitentiaires -->
-<!-- pied-page: 369 -->
 
 Ligne n° 12 : Une légère augmentation des recettes est prévue en raison notamment de l’obtention d'un nouveau marché avec l'Institut national de l'audiovisuel, activité pour laquelle le SEP-RIEP a ouvert deux ateliers supplémentaires.
 
 Ligne n° 13 : Le SEP-RIEP a initié fin 2004 une phase d'analyse de la clientèle privée de ses ateliers. Cette analyse poursuivie en 2005 conforte l'objectif pressenti, tendant à cibler une clientèle permettant de travailler sur des produits à rentabilité avérée et favorisant une production plus standardisée. Compte tenu de l'environnement de plus en plus concurrentiel et de l'incertitude quant au renforcement de l'équipe commerciale en 2006, les recettes prévisibles sont en baisse de 8 % par rapport à 2005.
 
-##### Dépenses
-
 <!-- tableau id=p369-t276 pages=369 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10255,7 +9187,6 @@ Ce secteur de dépenses est toujours le plus important du compte. Il est prévu 
 
 <!-- p. 370 -->
 <!-- entete-page: PLF 2006 Régie industrielle des établissements pénitentiaires -->
-<!-- pied-page: 370 -->
 
 ###### Ligne n° 35 :
 
@@ -10263,18 +9194,14 @@ La prévision de dépense est fixée au niveau constaté en 2004. Néanmoins le 
 
 <!-- p. 371 -->
 <!-- entete-page: PLF 2006 Comptes spéciaux -->
-<!-- pied-page: 371 -->
 
 # Comptes d’opérations monétaires
 
 <!-- p. 372 -->
 <!-- entete-page: PLF 2006 Comptes d’opérations monétaires -->
-<!-- pied-page: 372 -->
-
-#### Récapitulation des autorisations de découvert
 
 <!-- tableau id=p372-t145 pages=372 -->
-Récapitulation des autorisations de découvert
+- **Titre** : Récapitulation des autorisations de découvert
 
 | Désignation des comptes | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -10282,10 +9209,8 @@ Récapitulation des autorisations de découvert
 | Totaux |  | 400.000.000 |
 <!-- /tableau -->
 
-#### Récapitulation des recettes, dépenses et soldes
-
 <!-- tableau id=p372-t281 pages=372 -->
-Récapitulation des recettes, dépenses et soldes
+- **Titre** : Récapitulation des recettes, dépenses et soldes
 
 | Désignation des comptes | Évaluation des recettes › LFI 2005 | Évaluation des recettes › PLF 2006 | Évaluation des dépenses › LFI 2005 | Évaluation des dépenses › PLF 2006 | Solde › LFI 2005 | Solde › PLF 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10298,7 +9223,6 @@ Récapitulation des recettes, dépenses et soldes
 
 <!-- p. 373 -->
 <!-- entete-page: PLF 2006 Émission des monnaies métalliques -->
-<!-- pied-page: 373 -->
 
 ### ÉMISSION DES MONNAIES MÉTALLIQUES
 
@@ -10312,10 +9236,8 @@ Projet de loi de finances pour 2006 : modification de l’intitulé du compte (a
 
 - débité de la valeur nominale des pièces retirées de la circulation et du montant des sommes versées à l’administration des monnaies et médailles en règlement des dépenses de fabrication.
 
-##### Évaluation du solde
-
 <!-- tableau id=p373-t497 pages=373 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -10326,10 +9248,8 @@ Projet de loi de finances pour 2006 : modification de l’intitulé du compte (a
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p373-t634 pages=373 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal | Découvert autorisé | Proposition de découvert |
 | --- | --- | --- |
@@ -10338,7 +9258,6 @@ Découvert
 
 <!-- p. 374 -->
 <!-- entete-page: PLF 2006 Émission des monnaies métalliques -->
-<!-- pied-page: 374 -->
 
 ##### Présentation générale
 
@@ -10348,10 +9267,8 @@ La création du compte d'émission des monnaies métalliques, par la loi de fina
 
 (Aucune autorisation de découvert n’est demandée pour 2006)
 
-##### Recettes
-
 <!-- tableau id=p374-t304 pages=374 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10369,10 +9286,8 @@ Le compte enregistre par ailleurs la valeur faciale des monnaies de collection v
 
 Le compte recevait également jusqu'en 2005 le produit des ventes, au poids du métal et par appel d'offres de la Direction nationale d'intervention domaniale, des pièces démonétisées. L'essentiel des ventes de pièces en francs ayant été effectué en 2003, 2004 et 2005, il ne devrait pas y avoir de recettes à ce titre en 2006.
 
-##### Dépenses
-
 <!-- tableau id=p374-t584 pages=374 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10390,7 +9305,6 @@ Pour les départements d’outre-mer, les retours constatés durant les six prem
 
 <!-- p. 375 -->
 <!-- entete-page: PLF 2006 Émission des monnaies métalliques -->
-<!-- pied-page: 375 -->
 
 ###### 2° des frais de fabrication des monnaies courantes et des monnaies de collection :
 
@@ -10432,7 +9346,6 @@ La reprise des pièces en francs étant achevée depuis le 18 février 2005, auc
 
 <!-- p. 377 -->
 <!-- entete-page: PLF 2006 Opérations avec le Fonds monétaire international -->
-<!-- pied-page: 377 -->
 
 ### OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL
 
@@ -10456,10 +9369,8 @@ Solde
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p377-t598 pages=377 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal | Découvert autorisé | Proposition de découvert |
 | --- | --- | --- |
@@ -10468,7 +9379,6 @@ Découvert
 
 <!-- p. 378 -->
 <!-- entete-page: PLF 2006 Opérations avec le Fonds monétaire international -->
-<!-- pied-page: 378 -->
 
 ##### Présentation générale
 
@@ -10494,10 +9404,8 @@ Le solde consolidé des deux sections du compte présente l'évolution de la cr�
 
 (Aucune autorisation de découvert n’est demandée pour 2006)
 
-##### Recettes
-
 <!-- tableau id=p378-t482 pages=378 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10505,10 +9413,8 @@ Recettes
 | Totaux |  |  |  |
 <!-- /tableau -->
 
-##### Dépenses
-
 <!-- tableau id=p378-t613 pages=378 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10518,7 +9424,6 @@ Dépenses
 
 <!-- p. 379 -->
 <!-- entete-page: PLF 2006 Pertes et bénéfices de change -->
-<!-- pied-page: 379 -->
 
 ### PERTES ET BÉNÉFICES DE CHANGE
 
@@ -10532,10 +9437,8 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 20. Ministère gest
 
 - la prise en charge par le Trésor public du solde net des éventuelles opérations du Fonds de stabilisation des changes.
 
-##### Évaluation du solde
-
 <!-- tableau id=p379-t490 pages=379 -->
-Évaluation du solde
+- **Titre** : Évaluation du solde
 
 |  | LFI 2005 | PLF 2006 |
 | --- | --- | --- |
@@ -10546,10 +9449,8 @@ Textes constitutifs : Loi n° 49-310 du 8 mars 1949, article 20. Ministère gest
 
 (+ : excédent ;   - : charge)
 
-##### Découvert
-
 <!-- tableau id=p379-t622 pages=379 -->
-Découvert
+- **Titre** : Découvert
 
 | Découvert maximal constaté en 2004 | Découvert autorisé par la LFI 2005 | Proposition de découvert autorisé en PLF 2006 |
 | --- | --- | --- |
@@ -10558,7 +9459,6 @@ Découvert
 
 <!-- p. 380 -->
 <!-- entete-page: PLF 2006 Pertes et bénéfices de change -->
-<!-- pied-page: 380 -->
 
 ##### Présentation générale
 
@@ -10576,10 +9476,8 @@ Par définition, les évolutions constatées sur le marché des changes sont imp
 
 En revanche, notamment en cas de dépréciation de l'euro contre DTS, il est nécessaire de disposer d'une autorisation de découvert sur ce compte (établie à 400 millions €), qui assurera le respect par la France de ses engagements internationaux en la matière.
 
-##### Recettes
-
 <!-- tableau id=p380-t456 pages=380 -->
-Recettes
+- **Titre** : Recettes
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10589,10 +9487,8 @@ Recettes
 
 Le compte retrace les recettes liées à des bénéfices constatés dans les écritures du Trésor public en raison des fluctuations de change. Compte tenu du caractère imprévisible des fluctuations de change, le montant retenu est la moyenne arithmétique des recettes constatées sur les dix dernières années, soit 30 millions €.
 
-##### Dépenses
-
 <!-- tableau id=p380-t631 pages=380 -->
-Dépenses
+- **Titre** : Dépenses
 
 | Numéro et intitulé de ligne | + | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -10608,6 +9504,5 @@ Le compte retrace deux types de dépenses :
 
 <!-- p. 381 -->
 <!-- entete-page: PLF 2006 Pertes et bénéfices de change -->
-<!-- pied-page: 381 -->
 
 Sur la période récente, aucune opération n'a été menée au titre du Fonds de stabilisation des changes.

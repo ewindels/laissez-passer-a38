@@ -381,7 +381,7 @@ La répartition sectorielle des dépenses budgétaires et fiscales pour 2019 est
 <!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Lutte contre le changement climatique DPT 17 -->
 
 <!-- tableau id=p017-t152 pages=17 -->
-L’évolution interannuelle des dépenses budgétaires4 (avec et sans CSPE) et fiscales globales contribuant à la lutte contre le changement climatique est présentée dans le tableau ci-dessous.
+- **Titre** : L’évolution interannuelle des dépenses budgétaires4 (avec et sans CSPE) et fiscales globales contribuant à la lutte contre le changement climatique est présentée dans le tableau ci-dessous.
 
 | En millions d’euros | 2017 | 2018 | 2019 | Evolution 2019/2018 | Evolution 2019/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -529,7 +529,7 @@ Programme 174 : Énergie, climat et après-mines
 ### INDICATEUR 1.1 Emissions de gaz à effet de serre par habitant  [Programme 174]
 
 <!-- tableau id=p021-t707 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -615,7 +615,7 @@ L’ensemble de ces mesures ont vocation à la maîtrise de la consommation éne
 ### INDICATEUR 2.1 Part des dépenses énergétiques relatives au chauffage dans la consommation énergétique globale des logements [Programme 135]
 
 <!-- tableau id=p024-t531 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -676,7 +676,7 @@ Des mesures d’encouragement du co-voiturage sont également mises en place pou
 ### INDICATEUR 4.1 Émissions moyennes de CO2 des véhicules neufs [Programme 791]
 
 <!-- tableau id=p026-t593 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -701,7 +701,7 @@ Les adaptations continuelles du dispositif de bonus-malus automobile au marché 
 ### INDICATEUR 4.2 Évolution des vitesses moyennes [Programme 751]
 
 <!-- tableau id=p027-t272 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -738,7 +738,7 @@ Les actions mises en oeuvre par le programme 203 pour encourager l'utilisation d
 ### INDICATEUR 5.1 Part modale des transports non routiers [Programme 203]
 
 <!-- tableau id=p028-t348 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -824,7 +824,7 @@ Le développement de nouvelles énergies et l’amélioration de l’efficacité
 ### INDICATEUR 6.1 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN [Programme 190]
 
 <!-- tableau id=p030-t725 pages=30-31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,7 +860,7 @@ Sous-indicateur 4.1.4 (Ressources propres tirées de la valorisation de la reche
 ### INDICATEUR 6.2 Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle [Programme 190]
 
 <!-- tableau id=p031-t620 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -885,7 +885,7 @@ Cet indicateur a connu une forte hausse en 2017 en raison essentiellement de la 
 ### INDICATEUR 6.3 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche [Programme 190]
 
 <!-- tableau id=p032-t251 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -940,10 +940,8 @@ Mode de calcul : Part du financement des industriels dans le domaine des nouvell
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-### Sous indicateurs 2.1.1 et 2.1.2
-
 <!-- tableau id=p033-t322 pages=33 -->
-Sous indicateurs 2.1.1 et 2.1.2
+- **Titre** : Sous indicateurs 2.1.1 et 2.1.2
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1033,7 +1031,7 @@ Un levier majeur de la politique forestière en matière de lutte contre le chan
 ### INDICATEUR 7.1 Récolte de bois rapportée à la production biologique [Programme 149]
 
 <!-- tableau id=p036-t381 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1102,7 +1100,7 @@ Le fonds chaleur de l'ADEME (indicateur 9.1) permet de financer des projets de p
 ### INDICATEUR 9.1 Efficience du fonds chaleur renouvelable de l'ADEME [Programme 174]
 
 <!-- tableau id=p038-t609 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1169,7 +1167,7 @@ Une croissance du taux de recyclage est un objectif important de la politique de
 ### INDICATEUR 11.1 Efficacité du fonds déchets [Programme 181]
 
 <!-- tableau id=p040-t539 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1232,7 +1230,7 @@ Afin d’améliorer la connaissance des phénomènes climatiques et la compréhe
 ### INDICATEUR 12.1 Production et diffusion des connaissances scientifiques et techniques [Programme 159]
 
 <!-- tableau id=p043-t208 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,7 +1271,7 @@ Dans le contexte de l’augmentation de certains risques naturels à cause du ch
 ### INDICATEUR 15.1 Nombre de communes couvertes par un PPR [Programme 181]
 
 <!-- tableau id=p044-t439 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1294,7 +1292,7 @@ Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre d
 ### INDICATEUR 15.2 Prévention des inondations [Programme 181]
 
 <!-- tableau id=p045-t171 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1362,7 +1360,7 @@ Les défis du développement et du changement climatique sont également l’occ
 ### INDICATEUR 17.1 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme [Programme 172]
 
 <!-- tableau id=p047-t270 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1513,7 +1511,9 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p052-t237 pages=52-53 unite="(en millions d’euros)" -->
+<!-- tableau id=p052-t237 pages=52-53 -->
+- **Unité** : (en millions d’euros)
+
 | Dépenses fiscales concourant à la politique transversale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- |
 | 050204 Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM Taxe foncière sur les propriétés bâties Contribution à la politique transversale : Améliorer la performance énergétique des bâtiments Bénéficiaires 2017 : (nombre non déterminé)entreprises -Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Ordre de grandeur - Création : 2005 - Dernière modification : 2017 - Fin d'incidence budgétaire : dépense fiscale non-bornée - Fin du fait générateur : dépense fiscale non-bornée - CGI : 1391 E | 52 | nc | nc |
@@ -1542,10 +1542,8 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
-
 <!-- tableau id=p054-t278 pages=54 -->
-ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
+- **Titre** : ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE (105)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1593,10 +1591,8 @@ Au sein de la direction des Nations unies, des organisations internationales, de
 <!-- p. 56 -->
 <!-- entete-page: 56 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### ADMINISTRATION PÉNITENTIAIRE (107)
-
 <!-- tableau id=p056-t164 pages=56 -->
-ADMINISTRATION PÉNITENTIAIRE (107)
+- **Titre** : ADMINISTRATION PÉNITENTIAIRE (107)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1636,10 +1632,8 @@ Le tableau ci-dessous détaille les dépenses concourant à la politique de lutt
 | TOTAL | 54 759 352 | 26 762 347 | 35 222 956 | 19 929 250 | 60 830 955 | 23 124 401 |
 <!-- /tableau -->
 
-### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
-
 <!-- tableau id=p057-t351 pages=57 -->
-AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
+- **Titre** : AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1721,10 +1715,8 @@ En 2017, 128 M€ ont été engagés sous forme de prêt du Trésor concessionne
 <!-- p. 60 -->
 <!-- entete-page: 60 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT (135)
-
 <!-- tableau id=p060-t164 pages=60 -->
-URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT (135)
+- **Titre** : URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT (135)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1854,10 +1846,8 @@ L’action 4 contribue enfin au financement de l’ANAH. En effet, afin de mettr
 
 L’action 7 « Urbanisme et aménagement » a pour objectif de favoriser un aménagement de l’espace répondant aux attentes des collectivités territoriales et des usagers, dans le respect des domaines de compétence de l’État (environnement, sécurité et développement durable). En promouvant la planification, la connaissance et le développement des territoires, l’État impulse et veille au développement de stratégies d’adaptation au changement climatique et à la généralisation d’un aménagement plus économe en ressources foncières et énergétiques, et par conséquent moins émetteur en gaz à effet de serre.
 
-### COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE (149)
-
 <!-- tableau id=p063-t380 pages=63 -->
-COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE (149)
+- **Titre** : COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE (149)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2016,10 +2006,8 @@ De même, le MESRI souhaite que les établissements, indépendamment des actions
 <!-- p. 69 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 69 -->
 
-### GENDARMERIE NATIONALE (152)
-
 <!-- tableau id=p069-t164 pages=69 -->
-GENDARMERIE NATIONALE (152)
+- **Titre** : GENDARMERIE NATIONALE (152)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,10 +2045,8 @@ Il n’est pas tenu compte des travaux de petit entretien. Il n’est en effet p
 
 Le programme dispose d’une convention lui permettant de bénéficier du dispositif des certificats d’économies d’énergie pour ses opérations d’investissement. Toute opération immobilière, dont la finalité est compatible avec un objectif d’optimisation et de maîtrise des consommations énergétiques, est conduite en privilégiant des matériaux permettant la valorisation des travaux dans le cadre du dispositif des CEE. L’enveloppe de fonds de concours liée aux CEE est de 244 k€ en 2018. Ces trois dernières années, le volume constaté de CEE a représenté une moyenne annuelle de 196 000 MWh cumac. Afin de créer une dynamique vertueuse fondée sur l’intéressement, la ressource dégagée à ce titre par les régions sur leur budget de fonctionnement leur est intégralement reversée avec une obligation d’emploi pour des prestations de maîtrise de la demande énergétique qui généreront à leur tour de nouveaux CEE.
 
-### EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE (159)
-
 <!-- tableau id=p070-t288 pages=70 -->
-EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE (159)
+- **Titre** : EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE (159)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2112,10 +2098,8 @@ L’analyse détaillée de ces scénarios permet d’évaluer les impacts du cha
 <!-- p. 72 -->
 <!-- entete-page: 72 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### SÉCURITÉ CIVILE (161)
-
 <!-- tableau id=p072-t164 pages=72 -->
-SÉCURITÉ CIVILE (161)
+- **Titre** : SÉCURITÉ CIVILE (161)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,10 +2129,8 @@ Il n’est pas tenu compte des travaux de petit entretien. Il n’est en effet p
 <!-- p. 73 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 73 -->
 
-### JUSTICE JUDICIAIRE (166)
-
 <!-- tableau id=p073-t204 pages=73 -->
-JUSTICE JUDICIAIRE (166)
+- **Titre** : JUSTICE JUDICIAIRE (166)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2186,10 +2168,8 @@ La poursuite des marchés subséquents de fourniture « gaz » et « électricit
 <!-- p. 75 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique DPT 75 -->
 
-### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
-
 <!-- tableau id=p075-t164 pages=75 -->
-RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
+- **Titre** : RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2263,10 +2243,8 @@ L’action 17 « Recherches scientifiques et technologiques dans le domaine de l
 
 L’action 18 « Recherches scientifiques et technologiques dans le domaine de l'environnement » concerne les programmes de recherche de géochimie, géophysique, astronomie, astrophysique et les recherches fondamentales sur les problèmes environnementaux. Il s’agit de comprendre et de modéliser le fonctionnement du système « Terre » du centre de la planète jusqu’au comportement de l’écorce terrestre, des océans, de la biosphère et  de l’atmosphère. L’action subventionne le CNRS, le CEA ainsi que les organismes spécialisés (INRA, IRD, CIRAD, Ifremer, Irstea, BRGM), au titre de leurs recherches dans le domaine de la modélisation et de la compréhension du changement climatique, recherches de plus en plus orientées vers les études locales d’impacts. Elle subventionne également l’Institut Paul Emile Victor (GIP IPEV) assurant la logistique des recherches menées en milieu polaire et sub-polaire. L’action finance en outre deux organisations internationales : l’Observatoire européen austral et le Centre européen de prévision météorologique à moyen terme, qui contribuent à l’effort de compréhension du changement climatique. L’Alliance nationale de recherche pour l’environnement, AllEnvi, est un lieu de concertation promouvant la convergence programmatique des grands opérateurs dans ce domaine. Environ 220 M€ par an sont attribuables à la politique climatique.
 
-### ÉNERGIE, CLIMAT ET APRÈS-MINES (174)
-
 <!-- tableau id=p078-t490 pages=78 -->
-ÉNERGIE, CLIMAT ET APRÈS-MINES (174)
+- **Titre** : ÉNERGIE, CLIMAT ET APRÈS-MINES (174)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2352,10 +2330,8 @@ Depuis 2018, une nouvelle mission a été intégrée à l’action 5 pour la sur
 
 Les crédits s’inscrivent en hausse en 2019 sur cette action en raison notamment de la prise en charge des dépenses d’une mission de lutte contre la fraude aux Certificats d’Économies d’Énergie.
 
-### POLICE NATIONALE (176)
-
 <!-- tableau id=p080-t435 pages=80 -->
-POLICE NATIONALE (176)
+- **Titre** : POLICE NATIONALE (176)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2393,10 +2369,8 @@ Par ailleurs, en 2017, la Police Nationale a reconduit, pour une durée de 5 ans
 
 Parallèlement au protocole signé avec EDF, la Police Nationale a conclu, pour une durée d’un an reconductible, un partenariat avec la société Partager La Croissance (PLC) afin de couvrir les opérations à partir d’un volume de 150 000 Kwh cumac. Ces deux partenariats permettent de couvrir des opérations de tous volumes. 2017 a été une année transitoire, les dossiers portés en 2018 conduiront à apprécier l’efficience du dispositif pour les exercices à venir.
 
-### PRÉVENTION DES RISQUES (181)
-
 <!-- tableau id=p081-t434 pages=81 -->
-PRÉVENTION DES RISQUES (181)
+- **Titre** : PRÉVENTION DES RISQUES (181)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2448,10 +2422,8 @@ A partir de 2018, le financement public de l’ADEME est intégralement constitu
 
 « Chaleur renouvelable », « Bâtiment économe en énergie », « Démarches territoriales Énergie / Climat » et« Air et transport mobilités ».
 
-### RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (190)
-
 <!-- tableau id=p083-t241 pages=83 -->
-RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (190)
+- **Titre** : RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (190)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,10 +2543,8 @@ En 2018, la lutte contre le changement climatique (atténuation et adaptation) r
 
 L’action 14 « Recherche dans le domaine de l’aéronautique civile » relève intégralement, depuis 2018 et pour la durée du quinquennat, de l’action 18 du Grand Plan d’Investissement (GPI) « Soutenir les filières stratégiques ». L’un des trois objectifs de cette action du GPI est de promouvoir le développement de technologies améliorant sensiblement les performances environnementales des aéronefs (émissions gazeuses et acoustiques). L’un des indicateurs d’impact est la contribution de l’action à l’atteinte des objectifs de réduction des émissions fixés au niveau européen pour 205011. Cette stratégie est mise en œuvre avec les industriels du secteur aéronautique et les acteurs du transport aérien au sein d’un Conseil pour la recherche aéronautique civile (CORAC). La contribution de l’action 14 à la lutte contre le changement climatique correspond à 20 % de la dotation en CP prévue pour 2019.
 
-### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE (192)
-
 <!-- tableau id=p088-t456 pages=88 -->
-RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE (192)
+- **Titre** : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR EN MATIÈRE ÉCONOMIQUE ET INDUSTRIELLE (192)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2628,7 +2598,7 @@ La part « climat » par appel à projet est obtenue en réalisant le rapport en
 Dans le cadre du présent DPT, la part « climat » conventionnelle retenue pour les appels à projets n° 24 et 25 du Fonds Unique Interministériel (FUI) est de 7,3 %.
 
 <!-- tableau id=p089-t630 pages=89 -->
-La part climat annuelle est la moyenne des parts « climat » des appels à projets.
+- **Titre** : La part climat annuelle est la moyenne des parts « climat » des appels à projets.
 
 | Appel à projet | 2016 › 21e | 2016 › 22e | 2017 › 23e | 2018 › 24e | 2018 › 25e |
 | --- | --- | --- | --- | --- | --- |
@@ -2649,10 +2619,8 @@ Dans un objectif de simplification et de meilleure lisibilité du paysage des ai
 
 Ces financements sont en partie destinés à financer les projets des pôles de compétitivité. Au sein de cette enveloppe, 50 M€ seront fléchés annuellement vers les projets d’assiette inférieur à 4 M€ de dépenses, correspondant aux projets précédemment financés par le FUI. Une procédure spécifique sera mise en place pour permettre le cofinancement de ces projets par les régions.
 
-### RECHERCHE SPATIALE (193)
-
 <!-- tableau id=p090-t290 pages=90 -->
-RECHERCHE SPATIALE (193)
+- **Titre** : RECHERCHE SPATIALE (193)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2703,10 +2671,8 @@ Le programme européen « Copernicus » de surveillance mondiale pour l’enviro
 
 L'action 7 « Développement des satellites de météorologie » concerne la contribution française aux programmes de satellites météorologiques développés par l’Organisation européenne pour l'exploitation des satellites météorologiques (EUMETSAT), au sein de laquelle Météo-France représente la France. Ces opérations d’investissement lourdes sont ainsi partagées entre l’ensemble des membres d'Eumetsat. Les moyens mis en place sont coordonnés à l’échelle mondiale, principalement avec nos partenaires américains et japonais, ce qui permet d’avoir accès aux données recueillies par leurs satellites.
 
-### INFRASTRUCTURES ET SERVICES DE TRANSPORTS (203)
-
 <!-- tableau id=p092-t318 pages=92 -->
-INFRASTRUCTURES ET SERVICES DE TRANSPORTS (203)
+- **Titre** : INFRASTRUCTURES ET SERVICES DE TRANSPORTS (203)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2774,10 +2740,8 @@ L’action 43 « Ports » permet de financer la modernisation des ports et de d�
 
 L’action 45 « Transports combinés » favorise également le report modal en finançant les services d’autoroutes ferroviaires ainsi que le dispositif de soutien aux transports combinés qui consiste à accorder une aide financière aux transports par la route utilisant sur une partie de leur parcours un mode alternatif ferroviaire, fluvial ou portuaire.
 
-### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
-
 <!-- tableau id=p094-t666 pages=94 -->
-PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
+- **Titre** : PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2852,10 +2816,8 @@ En matière de santé des végétaux, l’action 1 « Prévention et gestion des
 
 En matière de santé animale, l’action 2 « Lutte contre les maladies animales et protection des animaux » comprend les actions de veille et de surveillance relatives aux maladies animales. Le dispositif français d’épidémiosurveillance en santé animale est déployé dans le cadre d’un partenariat qui associe, aux cotés de la DGAL, les professionnels de l’élevage et de la faune sauvage, ainsi que les scientifiques des laboratoires et de l'Anses. La plate-forme d'épidémiosurveillance en santé animale a pour objectifs de développer et d’évaluer les programmes de surveillance des dangers sanitaires sur le territoire national afin de détecter au plus tôt les phénomènes émergents, notamment liés aux changements climatiques. Elle s’appuie sur une veille internationale relative à ces dangers sanitaires.
 
-### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
-
 <!-- tableau id=p097-t699 pages=97 -->
-SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
+- **Titre** : SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2915,10 +2877,8 @@ Le soutien à la mise en œuvre des NDC de 15 pays d’Afrique, de PMA et de pet
 <!-- p. 100 -->
 <!-- entete-page: 100 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE (212)
-
 <!-- tableau id=p100-t164 pages=100 -->
-SOUTIEN DE LA POLITIQUE DE LA DÉFENSE (212)
+- **Titre** : SOUTIEN DE LA POLITIQUE DE LA DÉFENSE (212)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2959,10 +2919,8 @@ Le déploiement d’un outil de suivi des fluides (OSF), complété d’un dispo
 
 L’action 4 « Politique immobilière » regroupe les financements de construction, d’adaptation, de réhabilitation, d’entretien et de mise aux normes environnementales des infrastructures de défense 13. Actuellement le ministère des armées investit chaque année environ 100 M€ pour des constructions neuves et autant pour des rénovations, avec une part croissante de travaux de performance énergétique comprise entre 30 et 60 M€. Ces derniers concernent des travaux d’isolation inclus dans les opérations de rénovation, mais aussi le remplacement des équipements en fin de vie par des matériels plus performants (par exemple des chaudières au charbon par des chaudières biomasse combinées avec des chaudières gaz) et une optimisation des contrats d’exploitation et de maintenance des équipements producteurs d’énergie. En complément de ces actions permanentes, le ministère des armées déploie progressivement des contrats de performance énergétique (CPE). Sur la base de l’expérience acquise sur les sites de Chambéry et de La Valbonne, le ministère a notifié en 2017 un CPE pour la base aéronavale de Lann-Bihoué et travaille sur celui de la base aérienne d’Orléans dont la concrétisation est prévue en 2018. En 2019, il lancera un CPE dans l’un des grands camps, Mourmelon ou Sissonne, et envisage de passer deux CPE par an à partir de 2020. Le poids financier moyen d’un CPE d’emprise (caserne, base aérienne, camp) varie de 20 M€ à 30 M€, pour la part investissement.
 
-### SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE (214)
-
 <!-- tableau id=p101-t439 pages=101 -->
-SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE (214)
+- **Titre** : SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE (214)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3011,10 +2969,8 @@ Dans ce cadre, la contribution en crédits de paiement du programme 214 à la lu
 
 Pour 2019, les crédits comptabilisés au titre de la lutte contre le réchauffement climatique doublent quasiment par rapport à 2018, en raison de la programmation de plusieurs opérations immobilières importantes qui entreront dans leur phase d’études ou de travaux : regroupement des services du Rectorat de Nancy sur un site unique, remplacement des façades extérieures du Rectorat de Grenoble, construction du nouveau Rectorat de Créteil.
 
-### CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE (215)
-
 <!-- tableau id=p102-t596 pages=102 -->
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE (215)
+- **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE (215)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3084,10 +3040,8 @@ Le ministère renforce également la pratique de la mutualisation du parc automo
 
 Les crédits de l’action 4 sont comptabilisés dans l’action 14 du programme 723 depuis 2017 (anciennement 309) et concernent en majorité la rénovation thermique du site Lowendal.
 
-### CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (217)
-
 <!-- tableau id=p104-t438 pages=104 -->
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (217)
+- **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (217)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3188,10 +3142,8 @@ Le programme 302 est chargé de la mise en œuvre de mesures réglementaires « 
 
 Une part « climat » n’a pas pu être isolée en tant que telle pour les dépenses de fonctionnement portées par le programme 302. Aucun crédit ne lui est spécifiquement rattaché dans le DPT Climat 2019.
 
-### ADMINISTRATION TERRITORIALE (307)
-
 <!-- tableau id=p107-t266 pages=107 -->
-ADMINISTRATION TERRITORIALE (307)
+- **Titre** : ADMINISTRATION TERRITORIALE (307)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3221,10 +3173,8 @@ Dans ce cadre, la contribution en crédits de paiement du programme 307 à la lu
 <!-- p. 108 -->
 <!-- entete-page: 108 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS (348)
-
 <!-- tableau id=p108-t204 pages=108 -->
-RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS (348)
+- **Titre** : RÉNOVATION DES CITÉS ADMINISTRATIVES ET AUTRES SITES DOMANIAUX MULTI-OCCUPANTS (348)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3267,10 +3217,8 @@ Compte tenu du caractère non pérenne du programme au-delà de cinq ans et dans
 
 Compte tenu de la nature des dépenses éligibles à ce programme, la totalité des actions du programme 348 contribuent au grand programme d'investissement (GPI), y compris les études qui sont le préalable aux opérations d'investissement et qui permettent de retenir les options immobilières les plus à même de contribuer à l'atteinte des objectifs du GPI.
 
-### NAVIGATION AÉRIENNE (612)
-
 <!-- tableau id=p109-t606 pages=109 -->
-NAVIGATION AÉRIENNE (612)
+- **Titre** : NAVIGATION AÉRIENNE (612)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3330,10 +3278,8 @@ Par exemple, le développement d’un outil d’aide à la gestion anticipée de
 
 Des simulations Free route sont aussi menées afin de raccourcir les trajectoires des aéronefs en Europe.
 
-### TRANSPORTS AÉRIENS, SURVEILLANCE ET CERTIFICATION (614)
-
 <!-- tableau id=p111-t243 pages=111 -->
-TRANSPORTS AÉRIENS, SURVEILLANCE ET CERTIFICATION (614)
+- **Titre** : TRANSPORTS AÉRIENS, SURVEILLANCE ET CERTIFICATION (614)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3364,10 +3310,8 @@ Elle concourt aussi à l’insertion de l’aviation dans le système communauta
 
 L’action 1 comporte également les mesures qui contribuent à la modernisation des flottes d’avions fréquentant la France et donc indirectement à la politique climatique. Ainsi, les restrictions d’exploitation mises en place sur les principaux aéroports français pour limiter les nuisances sonores et la taxe sur les nuisances sonores aériennes (TNSA), très fortement modulée selon les performances environnementales des aéronefs, conduisent à utiliser les appareils de nouvelle génération, offrant un meilleur bilan environnemental.
 
-### OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT (723)
-
 <!-- tableau id=p112-t282 pages=112 -->
-OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT (723)
+- **Titre** : OPÉRATIONS IMMOBILIÈRES ET ENTRETIEN DES BÂTIMENTS DE L'ÉTAT (723)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3424,10 +3368,8 @@ Ce programme est constitué de quatre actions, dont trois contribuent à la poli
 <!-- p. 114 -->
 <!-- entete-page: 114 Lutte contre le changement climatique DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE (751)
-
 <!-- tableau id=p114-t164 pages=114 -->
-STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE (751)
+- **Titre** : STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE (751)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3454,10 +3396,8 @@ L’action 1 « Dispositifs de contrôle » recouvre l’ensemble des dépenses 
 
 L’action 2 « Centre national de traitement » recouvre l’ensemble des dépenses relatives au traitement automatisé des infractions constatées par un dispositif de contrôle.
 
-### SOUTIEN À LA TRANSITION ÉNERGÉTIQUE (764)
-
 <!-- tableau id=p114-t638 pages=114 -->
-SOUTIEN À LA TRANSITION ÉNERGÉTIQUE (764)
+- **Titre** : SOUTIEN À LA TRANSITION ÉNERGÉTIQUE (764)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3511,10 +3451,8 @@ L’action 2 « Soutien à l’effacement de consommation électrique » corresp
 
 L’action 3 « Soutien à l’injection de biométhane » représente actuellement moins de 1 % des crédits du programme. La filière d’injection de biométhane contribue pleinement aux objectifs de la transition énergétique pour la croissance verte, à savoir le développement des énergies renouvelables, la réduction des émissions de gaz à effet de serre, et l’essor d’une économie circulaire (avec la valorisation des digestats de la méthanisation). Le dispositif de soutien permet aux producteurs de biométhane injecté dans les réseaux de gaz naturel de bénéficier d’un tarif d’achat réglementé et garanti durant 15 ans, ce qui favorise le démarrage de cette filière. L'objectif de production de biométhane injecté dans les réseaux de gaz est de 8 TWh par an en 2023, contribuant à l’atteinte de l’objectif de consommation de 10% de gaz d’origine renouvelable en 2030 fixé par la loi relative à la transition énergétique pour la croissance verte.
 
-### DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE (775)
-
 <!-- tableau id=p116-t378 pages=116 -->
-DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE (775)
+- **Titre** : DÉVELOPPEMENT ET TRANSFERT EN AGRICULTURE (775)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3565,10 +3503,8 @@ Ces thématiques prioritaires sont réparties en plusieurs sous-thématiques :
 
 - 2.6 Valoriser les services écosystémiques de l'agriculture (dont la lutte contre le changement climatique).
 
-### RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE (776)
-
 <!-- tableau id=p117-t573 pages=117 -->
-RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE (776)
+- **Titre** : RECHERCHE APPLIQUÉE ET INNOVATION EN AGRICULTURE (776)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3636,7 +3572,7 @@ Le changement climatique figure en outre explicitement parmi les thèmes des app
 - METEOPREC : les apports de la météo de précision au service des agriculteurs, porté par l’ACTA, lauréat de l’appel à projets Recherche technologique 2018, subventionné à hauteur de 299 986 €.
 
 <!-- tableau id=p119-t327 pages=119 -->
-Dans l'ensemble, le programme 776 a donc prévu pour 2019 une contribution de 5,5 millions d'euros à la politique climatique.
+- **Titre** : Dans l'ensemble, le programme 776 a donc prévu pour 2019 une contribution de 5,5 millions d'euros à la politique climatique.
 
 |  | 2016 › AE | 2016 › CP | 2017 › AE | 2017 › CP | 2018 › CP | 2018 › AE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3645,10 +3581,8 @@ Dans l'ensemble, le programme 776 a donc prévu pour 2019 une contribution de 5,
 | Total | 4 779 835 | 4 879 868 | 5 000 000 | 4 700 000 | 5 500 000 | 5 200 000 |
 <!-- /tableau -->
 
-### EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS (785)
-
 <!-- tableau id=p119-t486 pages=119 -->
-EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS (785)
+- **Titre** : EXPLOITATION DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS (785)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3676,10 +3610,8 @@ L’action 2 de ce programme couvre le financement des dépenses relatives aux f
 
 Ces dépenses sont directement liées à l'exercice des responsabilités d'autorité organisatrice.
 
-### MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS (786)
-
 <!-- tableau id=p120-t386 pages=120 -->
-MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS (786)
+- **Titre** : MATÉRIEL ROULANT DES SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS (786)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3705,10 +3637,8 @@ L’action 1 « contribution au matériel roulant des services nationaux de tran
 
 L’action 2 de ce programme participait au financement d’études directement liées à l'exercice des responsabilités d'autorité organisatrice. Néanmoins l’ensemble des crédits consacrés aux études sont prélevés  sur l’action 2 du programme 785, y compris ceux concernant le matériel roulant, les marchés passés relevant le plus souvent de l’exploitation des TET mais aussi du matériel roulant.
 
-### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES (791)
-
 <!-- tableau id=p121-t360 pages=121 -->
-CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES (791)
+- **Titre** : CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES À L'ACQUISITION DE VÉHICULES PROPRES (791)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3737,10 +3667,8 @@ Le mécanisme incitatif d’aides à l’acquisition de véhicules propres du pr
 
 L’action 01 «Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres» regroupe la totalité des crédits du programme. Le montant brut des versements liés au bonus et celui des recettes liées au malus doivent permettre d'apprécier la proportion du marché automobile touchée par le dispositif. Ce dispositif de «bonus-malus écologique» constitue un levier structurant pour le développement de segments de marché encore peu développés.
 
-### CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS (792)
-
 <!-- tableau id=p122-t274 pages=122 -->
-CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS (792)
+- **Titre** : CONTRIBUTION AU FINANCEMENT DE L'ATTRIBUTION D'AIDES AU RETRAIT DE VÉHICULES POLLUANTS (792)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3769,10 +3697,8 @@ L’importance relative de ces deux objectifs peut être estimée à environ 60%
 <!-- p. 123 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Lutte contre le changement climatique 123 DPT -->
 
-### OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES (LIBELLÉ MODIFIÉ) (794)
-
 <!-- tableau id=p123-t188 pages=123 -->
-OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES (LIBELLÉ MODIFIÉ) (794)
+- **Titre** : OPÉRATIONS DE MAÎTRISE DE LA DEMANDE D’ÉLECTRICITÉ, DE PRODUCTION D’ÉLECTRICITÉ PAR DES ÉNERGIES RENOUVELABLES OU DE PRODUCTION DE PROXIMITÉ DANS LES ZONES NON INTERCONNECTÉES (LIBELLÉ MODIFIÉ) (794)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3813,10 +3739,8 @@ Le programme 794 a donné lieu à une très faible consommation de crédits en 2
 <!-- p. 126 -->
 <!-- entete-page: 126 Lutte contre le changement climatique DPT ANNEXES PLF 2019 -->
 
-### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
-
 <!-- tableau id=p126-t203 pages=126 -->
-TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
+- **Titre** : TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 
 | N° objectif du DPT | Axe / sous-axe Programme › Réduire les émissions de gaz à effet de serre | Code du programme | N° objectif du PAP |
 | --- | --- | --- | --- |
@@ -3992,7 +3916,7 @@ Les EIE constituent également un des socles du réseau des PRIS évoqué préc�
 - un questionnaire mesurant le passage à l'acte est envoyé à des particuliers qui ont contacté 1 an avant l'EIE.
 
 <!-- tableau id=p134-t412 pages=134 -->
-Les résultats sont automatiquement agrégés au niveau régional et national. Grâce à cet outil, nous pouvons mesurer en temps réel le taux de passage à l’acte ainsi que la contribution de l’EIE.
+- **Titre** : Les résultats sont automatiquement agrégés au niveau régional et national. Grâce à cet outil, nous pouvons mesurer en temps réel le taux de passage à l’acte ainsi que la contribution de l’EIE.
 
 | Année 2015 | Unité | Aide à l’investis-sement | Aide à la décision | Conseil EIE | Total |
 | --- | --- | --- | --- | --- | --- |

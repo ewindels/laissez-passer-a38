@@ -473,7 +473,9 @@ de l'effet de levier et concentration des fonds sur des projets structurants pou
 
 ##### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p019-t210 pages=19-21 unite="(en millions d'euros)" -->
+<!-- tableau id=p019-t210 pages=19-21 -->
+- **Unité** : (en millions d'euros)
+
 | Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2022 | Chiffrage 2023 | Chiffrage 2024 |
 | --- | --- | --- | --- | --- |
 | 710103 | Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit) Bénéficiaires 2022 : 76931 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Bonne - Création : 1966 - Dernière modification : 2000 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 296 | 1 530 | 1 430 | 1 530 |
@@ -597,7 +599,7 @@ L’indicateur compare la performance du dispositif ultramarin par rapport aux e
 #### DPT-Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p027-t466 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,7 +652,7 @@ L’action du SMA se caractérise par deux démarches complémentaires concouran
 #### DPT-Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p028-t709 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -715,7 +717,7 @@ Le SMA s’était fixé, comme objectif a minima 30 % de jeunes femmes parmi se
 #### DPT-Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p030-t260 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -765,7 +767,7 @@ Dans le but d’améliorer l’accès et le retour à l’emploi durable, une di
 #### DPT-Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat aidé
 
 <!-- tableau id=p031-t481 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -818,7 +820,7 @@ Pour l’apprentissage dans les territoires ultramarins, le Comité interminist�
 #### DPT-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
 <!-- tableau id=p033-t195 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -873,7 +875,7 @@ Des travaux sont également en cours pour élargir ces indicateurs à l’enseig
 #### DPT-Contrats d’apprentissage conclus au 31 décembre et part des apprentis préparant un diplôme de niveau 3 et 4
 
 <!-- tableau id=p034-t580 pages=34-35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,7 +932,7 @@ Si l’apprentissage s’est fortement développé dans l’enseignement supéri
 #### DPT-Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation (par tranche d'âge de : -26 ans, 26-45 ans, +45 ans)
 
 <!-- tableau id=p036-t189 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,7 +972,7 @@ Les contrats de professionnalisation sont, par ailleurs, de plus en plus utilis�
 #### PROGRAMME P138 – Emploi outre-mer
 
 <!-- tableau id=p037-t266 pages=37 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,7 +1033,7 @@ Depuis le 1er janvier 2018, conformément aux termes de l’article 71 de la loi
 #### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p038-t631 pages=38 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1079,7 +1081,7 @@ Au titre de l’année 2023, le ministère chargé des outre-mer a autorisé l�
 #### PROGRAMME P102 – Accès et retour à l'emploi
 
 <!-- tableau id=p040-t209 pages=40 -->
-Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1187,7 +1189,7 @@ L’augmentation du taux d’emploi des jeunes, priorité claire de ce quinquenn
 #### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- tableau id=p044-t624 pages=44 -->
-Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail et emploi Responsable du programme : Bruno LUCAS, Délégué général à l'emploi et à la formation professionnelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,7 +1351,7 @@ Une dotation de 2,9 M€ est prévue en PLF 2024.
 #### PROGRAMME P110 – Aide économique et financière au développement
 
 <!-- tableau id=p050-t472 pages=50 -->
-Mission : Aide publique au développement Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1370,7 +1372,7 @@ Depuis 2010, les nouveaux engagements au titre de la présente ligne relèvent d
 #### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
 <!-- tableau id=p051-t210 pages=51 -->
-Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Philippe Duclaud, Directeur général de la performance économique et environnementale des entreprises
+- **Titre** : Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Philippe Duclaud, Directeur général de la performance économique et environnementale des entreprises
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1479,7 +1481,7 @@ Les principales actions réalisées par l’ONF dans les DOM :
 #### PROGRAMME P220 – Statistiques et études économiques
 
 <!-- tableau id=p054-t190 pages=54 -->
-Mission : Économie Responsable du programme : Jean-Luc TAVERNIER, Directeur général de l'Insee
+- **Titre** : Mission : Économie Responsable du programme : Jean-Luc TAVERNIER, Directeur général de l'Insee
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1508,7 +1510,7 @@ Les écarts entre autorisations d’engagement et crédits de paiement au titre 
 #### PROGRAMME P305 – Stratégies économiques
 
 <!-- tableau id=p055-t190 pages=55 -->
-Mission : Économie Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
+- **Titre** : Mission : Économie Responsable du programme : Emmanuel MOULIN, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1580,7 +1582,7 @@ Enfin, le programme 305 finance le développement de pôles territoriaux de coop
 #### PROGRAMME P421 – Soutien des progrès de l'enseignement et de la recherche
 
 <!-- tableau id=p057-t274 pages=57 -->
-Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonnell, Secrétaire général pour l'investissement
+- **Titre** : Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonnell, Secrétaire général pour l'investissement
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1619,9 +1621,9 @@ Plus généralement, les territoires d’outre-mer peuvent bénéficier de finan
 | 987 Polynésie française | 2 | 12 175 240 |
 | 988 Nouvelle Calédonie | 2 | 3 557 062 |
 | Total général | 32 | 66 021 876 |
-<!-- /tableau -->
 
-Source : SGPI, données à fin mai 2023
+- **Source** : SGPI, données à fin mai 2023
+<!-- /tableau -->
 
 À titre d’illustration et de manière non exhaustive, parmi les lauréats de France 2030 :
 
@@ -1669,7 +1671,7 @@ Pour exemple, la Nouvelle-Calédonie fait partie des 24 lauréats de l’appel �
 #### PROGRAMME P422 – Valorisation de la recherche
 
 <!-- tableau id=p059-t473 pages=59 -->
-Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonnell, Secrétaire général à l’investissement
+- **Titre** : Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonnell, Secrétaire général à l’investissement
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1683,7 +1685,7 @@ Les programmes relevant de la mission « Investir pour la France de 2030 », s
 #### PROGRAMME P423 – Accélération de la modernisation des entreprises
 
 <!-- tableau id=p059-t685 pages=59 -->
-Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonnell, Secrétaire général à l’investissement
+- **Titre** : Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonnell, Secrétaire général à l’investissement
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1702,7 +1704,7 @@ Les programmes relevant de la mission « Investir pour la France de 2030 », s
 #### PROGRAMME P424 – Financement des investissements stratégiques
 
 <!-- tableau id=p060-t210 pages=60 -->
-Mission : Investir pour la France de 2030 Responsable du programme : Bruno BONNELL, Secrétaire général pour l'investissement
+- **Titre** : Mission : Investir pour la France de 2030 Responsable du programme : Bruno BONNELL, Secrétaire général pour l'investissement
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1716,7 +1718,7 @@ Les programmes relevant de la mission « Investir pour la France de 2030 », s
 #### PROGRAMME P425 – Financement structurel des écosystèmes d'innovation
 
 <!-- tableau id=p060-t430 pages=60 -->
-Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonnell, Secrétaire général pour l'investissement
+- **Titre** : Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonnell, Secrétaire général pour l'investissement
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1822,7 +1824,7 @@ L’ensemble de ces mesures, qui favorisent l’acquisition des savoirs fondamen
 #### DPT-Proportion d'élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p065-t195 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1876,7 +1878,7 @@ Les indicateurs de taux d’accès au baccalauréat mesurent la capacité des ly
 #### DPT-Taux d'accès au baccalauréat des élèves de seconde professionnelle par la voie scolaire
 
 <!-- tableau id=p066-t478 pages=66 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1920,7 +1922,7 @@ Les cibles fixées tiennent compte des réformes engagées et des dispositifs qu
 #### DPT-Taux d’accès à un bac général ou technologique des élèves de 2nde GT
 
 <!-- tableau id=p067-t337 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1978,7 +1980,7 @@ L’obligation de se former jusqu’à l’âge de 18 ans, ainsi que l’accompa
 #### DPT-Taux de poursuite des nouveaux bacheliers dans l'enseignement supérieur
 
 <!-- tableau id=p068-t530 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2050,7 +2052,7 @@ Les crédits déconcentrés alloués par l’Agence nationale du Sport (indicate
 #### DPT-Proportion des crédits déconcentrés de l’Agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p070-t553 pages=70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2089,7 +2091,7 @@ Au regard de la mise en place dès 2019 du dispositif relatif aux « projets sp
 #### DPT-Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
 <!-- tableau id=p071-t564 pages=71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2140,7 +2142,7 @@ La cible 2023 a été établie dans le DPT 2023. Les cibles 2024, 2025 et 2026 s
 #### PROGRAMME P138 – Emploi outre-mer
 
 <!-- tableau id=p073-t266 pages=73 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2208,7 +2210,7 @@ En 2022, 3,52 M€ en AE et 3,20 M€ en CP ont été consommés sur cette act
 #### PROGRAMME P137 – Égalité entre les femmes et les hommes
 
 <!-- tableau id=p075-t190 pages=75 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2353,7 +2355,7 @@ Pour 2023, la Guadeloupe, Mayotte, La Réunion, la Martinique et la Guyane ont v
 #### PROGRAMME P139 – Enseignement privé du premier et du second degrés
 
 <!-- tableau id=p080-t311 pages=80 -->
-Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Marine CAMIADE, Directrice des affaires financières
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2400,7 +2402,7 @@ La mise en œuvre du programme, placé sous la responsabilité de la directrice 
 #### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p081-t465 pages=81 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2471,7 +2473,7 @@ Enfin, une mission d’accompagnement de Mayotte, pilotée par un inspecteur gé
 #### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p084-t409 pages=84 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2570,7 +2572,7 @@ Enfin, une mission d’accompagnement de Mayotte, pilotée par un inspecteur gé
 #### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p087-t654 pages=87 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2628,7 +2630,7 @@ Le CUFR de Mayotte a élaboré un diplôme universitaire de préparation aux ét
 L’université de la Nouvelle-Calédonie (UNC), a été lauréate de l’appel à projet «  Nouveaux cursus universitaires » (NCU), « Trajectoires réussite pour les étudiants en Calédonie » (TREC), doté de 6 M€, qui a pour objectif de favoriser la réussite de chaque étudiant en personnalisant les parcours de formation. L’UNC a également mis en place des parcours personnalisés à destination des candidats admis sous condition « oui si ».
 
 <!-- tableau id=p089-t430 pages=89 -->
-Les vagues de contractualisation des établissements ultramarins sont :
+- **Titre** : Les vagues de contractualisation des établissements ultramarins sont :
 
 | Établissements | Vagues |
 | --- | --- |
@@ -2793,7 +2795,7 @@ Enfin, le dispositif « Santé Psy Étudiant », qui vise à offrir un accompa
 #### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p093-t655 pages=93 -->
-Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2914,7 +2916,7 @@ La PJJ Mayotte ambitionne de lancer un programme de chantiers d’insertion avec
 #### PROGRAMME P214 – Soutien de la politique de l'éducation nationale
 
 <!-- tableau id=p098-t314 pages=98 -->
-Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2998,7 +3000,7 @@ Au titre de 2022, la consommation du plafond d’emplois du programme 214 dans l
 Un plan de requalification ministériel de la filière administrative mis en œuvre à partir de 2021 permet l’évolution du pyramidage des emplois.
 
 <!-- tableau id=p100-t349 pages=100 -->
-Ainsi, 16 requalifications d’emplois en 2021 et 33 requalifications d’emplois en 2022 ont été réalisées dans les services déconcentrés en outre-mer.
+- **Titre** : Ainsi, 16 requalifications d’emplois en 2021 et 33 requalifications d’emplois en 2022 ont été réalisées dans les services déconcentrés en outre-mer.
 
 | Nb de requalifications | 2021 de C en B | 2022 › de C en B | 2022 › de C en A | 2022 › Total |
 | --- | --- | --- | --- | --- |
@@ -3026,7 +3028,7 @@ Cet effort se poursuit en 2023 avec la création de quatre emplois supplémentai
 #### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p101-t190 pages=101 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3143,7 +3145,7 @@ La majeure partie des formations spécifiques aux métiers du MIOM ainsi que les
 #### PROGRAMME P219 – Sport
 
 <!-- tableau id=p104-t451 pages=104 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Fabienne BOURDAIS, Directrice des sports
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3272,7 +3274,7 @@ En Outre-mer, 21 projets ont été soutenus pour une enveloppe globale de 250 0
 #### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p107-t544 pages=107 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3347,7 +3349,7 @@ Dans le cadre des mesures de sécurité aux abords des établissements scolaires
 #### PROGRAMME P231 – Vie étudiante
 
 <!-- tableau id=p110-t632 pages=110 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l'enseignement supérieur et de l'insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l'enseignement supérieur et de l'insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3503,7 +3505,7 @@ Pour apprécier l’atteinte de l’objectif, un nouveau sous-indicateur, prése
 #### DPT-Fluidité du parc de logements sociaux
 
 <!-- tableau id=p116-t536 pages=116 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3549,7 +3551,7 @@ L’objectif principal de l’action 08 du PITE consiste à réduire l’exposit
 #### Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché
 
 <!-- tableau id=p117-t674 pages=117 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3603,7 +3605,7 @@ L’indicateur mesure le nombre de personnes bénéficiant de l’amélioration 
 #### Nombre de personnes bénéficiant de l'amélioration du niveau d'équipement
 
 <!-- tableau id=p119-t190 pages=119 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3635,7 +3637,7 @@ Pour assurer la mission de protection du patrimoine, le ministère de la Culture
 #### DPT-Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p120-t204 pages=120 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3683,7 +3685,7 @@ L’objectif vise à rendre compte de l’amélioration de l’état de santé d
 #### DPT-Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans
 
 <!-- tableau id=p121-t357 pages=121 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3751,7 +3753,7 @@ Cette organisation rénovée doit contribuer à augmenter la participation de la
 #### DPT-Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus
 
 <!-- tableau id=p123-t171 pages=123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3798,7 +3800,7 @@ Pour la campagne 2023/2024, l’enjeu est de retrouver une dynamique de progress
 #### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p125-t266 pages=125 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3868,7 +3870,7 @@ Pour l’exercice 2023, au-delà des secteurs traditionnels d’intervention (cu
 #### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p127-t276 pages=127 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3901,7 +3903,7 @@ Environ un tiers des personnes bénéficiant de ce dispositif d’indemnisation 
 #### PROGRAMME P131 – Création
 
 <!-- tableau id=p128-t190 pages=128 -->
-Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
+- **Titre** : Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3991,7 +3993,7 @@ Dans le cadre des concertations organisées en lien avec l’Office national de 
 #### PROGRAMME P162 – Interventions territoriales de l'État
 
 <!-- tableau id=p130-t453 pages=130 -->
-Mission : Cohésion des territoires Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4093,7 +4095,7 @@ Dans le cadre de l’action 10 « fonds interministériel pour la transformatio
 #### PROGRAMME P175 – Patrimoines
 
 <!-- tableau id=p132-t706 pages=132 -->
-Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
+- **Titre** : Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4164,7 +4166,7 @@ Pour mener à bien les politiques publiques dont il a la charge dans les outre-m
 #### PROGRAMME P180 – Presse et médias
 
 <!-- tableau id=p135-t405 pages=135 -->
-Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4187,7 +4189,7 @@ Ainsi, au cours de l’année 2022, le programme 180 a pu contribuer à hauteur 
 ##### AIDES AU PLURALISME
 
 <!-- tableau id=p136-t296 pages=136 -->
-Aides au pluralisme de la presse d’outre-mer en 2022 (en €)
+- **Titre** : Aides au pluralisme de la presse d’outre-mer en 2022 (en €)
 
 | Territoires | AE | CP | Détail par dispositif | Nombre de bénéficiaires |
 | --- | --- | --- | --- | --- |
@@ -4224,7 +4226,7 @@ En 2022, cinq publications ultramarines ont pu bénéficier de cette aide pour u
 ##### AIDES À LA MODERNISATION DE LA PRESSE
 
 <!-- tableau id=p137-t219 pages=137 -->
-Aides à la modernisation de la presse d’outre-mer en 2022 (€)
+- **Titre** : Aides à la modernisation de la presse d’outre-mer en 2022 (€)
 
 | Territoires | AE | CP | Détail par dispositif | Nombre de bénéficiaires |
 | --- | --- | --- | --- | --- |
@@ -4262,7 +4264,7 @@ Enfin, 86 radios associatives locales d’outre-mer ont pu bénéficier d’une 
 <!-- entete-page: 138 Outre-mer DPT Valoriser les atouts et favoriser les conditions de vie en outre-mer PLF 2024 -->
 
 <!-- tableau id=p138-t128 pages=138 -->
-Subventions du FSER dans les outre-mer en 2022 (en €)
+- **Titre** : Subventions du FSER dans les outre-mer en 2022 (en €)
 
 | Territoires | Montant total | Radios bénéficiaires |
 | --- | --- | --- |
@@ -4281,7 +4283,7 @@ Subventions du FSER dans les outre-mer en 2022 (en €)
 #### PROGRAMME P193 – Recherche spatiale
 
 <!-- tableau id=p138-t437 pages=138 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4358,7 +4360,7 @@ Avec un vol inaugural d’Ariane 6 annoncé courant 2024, les exploitations de c
 #### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
 <!-- tableau id=p141-t579 pages=141 -->
-Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
+- **Titre** : Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4457,7 +4459,7 @@ L’Institut national du cancer alloue également une subvention aux registres d
 Dans le cadre de ses missions, l’Institut national du cancer mène des actions en faveur des territoires d’outre-mer, dans l’ensemble des domaines d’intervention (recherche, santé publique, observation et données, information et communication), en déclinaison de la stratégie décennale de lutte contre les cancers 2021 – 2030 ou dans le cadre du Contrat d’objectifs et de performance 2021 - 2025.
 
 <!-- tableau id=p144-t641 pages=144 -->
-Santé publique
+- **Titre** : Santé publique
 
 |  |  |
 | --- | --- |
@@ -4469,7 +4471,7 @@ Santé publique
 <!-- entete-page: PLF 2024 Valoriser les atouts et favoriser les conditions de vie en outre-mer Outre-mer 145 DPT -->
 
 <!-- tableau id=p145-t129 pages=145 -->
-Santé publique
+- **Titre** : Santé publique
 
 | Observation et données | particulières d’accès et d’organisation des soins. Les dispositifs proposés doivent avoir fait la preuve de leur efficacité et être réplicables sur d’autres territoires et contextes d’intervention. Sept projets ont été sélectionnés et seront financés sur une durée de 18 mois, dont trois dans les DOM, pour un montant d’environ 100 000 €. |
 | --- | --- |
@@ -4486,7 +4488,7 @@ L’INCa a construit un programme de chroniques radios et webradios dont les con
 #### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p145-t606 pages=145 -->
-Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
+- **Titre** : Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4646,7 +4648,7 @@ Cet objectif est transversal à plusieurs actions du programme, ayant pour objec
 #### DPT-Taux de réalisation des projets d'investissement du programme 123
 
 <!-- tableau id=p152-t458 pages=152 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4714,7 +4716,7 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 #### Efficacité du fonds économie circulaire
 
 <!-- tableau id=p153-t730 pages=153 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4748,7 +4750,7 @@ La cible de l’indicateur retenu pour les territoires ultramarins pour la péri
 La cible qui en résulte est donc de 80 kt / an pour la période 2021 – 2025, ce qui correspond à une cible ambitieuse puisque la moyenne constatée de cet indicateur est de 50 kt / an pour les années précédentes.
 
 <!-- tableau id=p154-t606 pages=154 -->
-Résultats des 3 dernières années en kilotonnes/an
+- **Titre** : Résultats des 3 dernières années en kilotonnes/an
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -4794,7 +4796,7 @@ Par ailleurs, pour le risque inondation, l’État assure la surveillance d’un
 #### Prévention des inondations
 
 <!-- tableau id=p156-t259 pages=156 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4836,7 +4838,7 @@ Renforcer la sécurité maritime dans le cadre des obligations internationales e
 #### Taux d'identification des sources à l'origine de rejets illicites et polluants en mer
 
 <!-- tableau id=p157-t471 pages=157 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4887,7 +4889,7 @@ S’agissant de l’année 2021, en raison d’un changement de méthode de calc
 #### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p159-t266 pages=159 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4961,7 +4963,7 @@ Les crédits du FCT en LFI 2023 permettent notamment de faire face à l’augmen
 #### PROGRAMME P112 – Impulsion et coordination de la politique d'aménagement du territoire
 
 <!-- tableau id=p161-t395 pages=161 -->
-Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5029,7 +5031,7 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 #### PROGRAMME P113 – Paysages, eau et biodiversité
 
 <!-- tableau id=p163-t618 pages=163 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l’aménagement, du logement et de la nature
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5128,7 +5130,7 @@ PNRun : le parc a déployé sa nouvelle stratégie éducative.
 ###### L’office français de la biodiversité (OFB)
 
 <!-- tableau id=p166-t168 pages=166 -->
-Le tableau ci-dessous récapitule les engagements alloués par l’OFB par dispositif d’intervention (hors plan de relance) :
+- **Titre** : Le tableau ci-dessous récapitule les engagements alloués par l’OFB par dispositif d’intervention (hors plan de relance) :
 
 | Programmes | Réalisé 2022 en AE (M€) |
 | --- | --- |
@@ -5175,7 +5177,7 @@ Plusieurs parcs ont enfin été aidés pour des travaux de restauration et d’a
 #### PROGRAMME P159 – Expertise, information géographique et météorologie
 
 <!-- tableau id=p167-t210 pages=167 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Thomas LESUEUR, Commissaire général au développement durable
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Thomas LESUEUR, Commissaire général au développement durable
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5305,7 +5307,7 @@ La rénovation thermique du bâtiment de Desaix, en Martinique, siège de la Dir
 #### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p171-t190 pages=171 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5429,7 +5431,7 @@ Ces trois organismes sont impliqués dans les trois projets mentionnés ci-dessu
 #### PROGRAMME P181 – Prévention des risques
 
 <!-- tableau id=p175-t432 pages=175 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5535,7 +5537,7 @@ L’ADEME mène des actions de sensibilisation aux actions d’économie d’én
 #### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p179-t190 pages=179 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Thierry COQUIL, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Thierry COQUIL, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5627,7 +5629,7 @@ Les dépenses de transport aérien sont essentiellement destinées :
 #### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
 <!-- tableau id=p181-t584 pages=181 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5797,7 +5799,7 @@ Concernant les dépenses d’intervention, le bureau des associations alloue cha
 #### PROGRAMME P343 – Plan France Très haut débit
 
 <!-- tableau id=p185-t613 pages=185 -->
-Mission : Économie Responsable du programme : Thomas COURBE, Directeur général des entreprises
+- **Titre** : Mission : Économie Responsable du programme : Thomas COURBE, Directeur général des entreprises
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5862,7 +5864,7 @@ Le conseil départemental de Mayotte a apporté de la fibre optique au cœur de 
 #### PROGRAMME P380 – Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- tableau id=p188-t483 pages=188 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l'aménagement, du logement et de la nature
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Philippe MAZENC, Directeur général de l'aménagement, du logement et de la nature
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5912,7 +5914,7 @@ Les opérateurs qui interviennent au titre du fonds vert sont les Agences de l�
 #### PROGRAMME P776 – Recherche appliquée et innovation en agriculture
 
 <!-- tableau id=p190-t445 pages=190 -->
-Mission : Développement agricole et rural Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Développement agricole et rural Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5993,7 +5995,7 @@ Dans le cadre du PNDAR 2022-2027, le ministère a confié à FranceAgriMer la mi
 #### PROGRAMME P793 – Électrification rurale
 
 <!-- tableau id=p193-t249 pages=193 -->
-Mission : Financement des aides aux collectivités pour l'électrification rurale Responsable du programme : Sophie MOURLON, Directrice générale de l'énergie et du climat
+- **Titre** : Mission : Financement des aides aux collectivités pour l'électrification rurale Responsable du programme : Sophie MOURLON, Directrice générale de l'énergie et du climat
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6033,7 +6035,7 @@ De la même façon pour les valeurs « PLF 2024 » les valeurs des sous-progra
 Le sous-programme relatif aux intempéries constitue un outil d’urgence. Sa programmation intervient le cas échéant en cours d’année consécutivement à des dégâts générés par des aléas climatiques. Aucun recensement d’un besoin résiduel résultant d’un aléa passé n’est quantifié. Suite aux dégâts de l’ouragan Irma survenu à Saint-Barthélémy en 2017, une demande de subvention complémentaire a été faite en 2022.
 
 <!-- tableau id=p194-t194 pages=194 -->
-Programme principal CAS FACE 793
+- **Titre** : Programme principal CAS FACE 793
 
 | € | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6161,7 +6163,7 @@ L’efficacité des dotations d’investissement de l’État aux collectivités
 #### Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p198-t429 pages=198 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6198,7 +6200,7 @@ Il s’agit de maintenir un objectif de deux ans pour solder l’opération afin
 #### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p200-t266 pages=200 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6257,7 +6259,7 @@ Au titre de l’exercice 2023, le FEI continue d’accompagner les collectivité
 #### PROGRAMME P119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
 <!-- tableau id=p201-t638 pages=201 -->
-Mission : Relations avec les collectivités territoriales Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Relations avec les collectivités territoriales Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6371,7 +6373,7 @@ La dotation de soutien à l’investissement des départements (DSID) a remplac�
 #### PROGRAMME P122 – Concours spécifiques et administration
 
 <!-- tableau id=p205-t190 pages=205 -->
-Mission : Relations avec les collectivités territoriales Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Relations avec les collectivités territoriales Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6411,10 +6413,8 @@ La dotation globale de construction et d’équipement des collèges en Nouvelle
 
 a été transférée du programme 122 sur le programme 123 « conditions de vie outre-mer », à compter du 1er janvier 2016.
 
-#### PRÉLÈVEMENT SUR RECETTES 3101 – Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement
-
 <!-- tableau id=p206-t406 pages=206 -->
-PRÉLÈVEMENT SUR RECETTES 3101 – Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3101 – Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6457,10 +6457,8 @@ Certains prélèvements sur recettes sont enfin propres à l’outre-mer : dota
 <!-- p. 208 -->
 <!-- entete-page: 208 Outre-mer DPT Relations avec les collectivités territoriales PLF 2024 -->
 
-#### PRÉLÈVEMENT SUR RECETTES 3108 – Dotation élu local
-
 <!-- tableau id=p208-t180 pages=208 -->
-PRÉLÈVEMENT SUR RECETTES 3108 – Dotation élu local
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3108 – Dotation élu local
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6469,10 +6467,8 @@ PRÉLÈVEMENT SUR RECETTES 3108 – Dotation élu local
 
 Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées au niveau du 3101-Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement.
 
-#### PRÉLÈVEMENT SUR RECETTES 3111 – Fonds de mobilisation départementale pour l'insertion
-
 <!-- tableau id=p208-t383 pages=208 -->
-PRÉLÈVEMENT SUR RECETTES 3111 – Fonds de mobilisation départementale pour l'insertion
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3111 – Fonds de mobilisation départementale pour l'insertion
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6481,10 +6477,8 @@ PRÉLÈVEMENT SUR RECETTES 3111 – Fonds de mobilisation départementale pour l
 
 Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées au niveau du 3101-Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement.
 
-#### PRÉLÈVEMENT SUR RECETTES 3112 – Dotation départementale d'équipement des collèges
-
 <!-- tableau id=p208-t594 pages=208 -->
-PRÉLÈVEMENT SUR RECETTES 3112 – Dotation départementale d'équipement des collèges
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3112 – Dotation départementale d'équipement des collèges
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6496,10 +6490,8 @@ Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées
 <!-- p. 209 -->
 <!-- entete-page: PLF 2024 Relations avec les collectivités territoriales Outre-mer 209 DPT -->
 
-#### PRÉLÈVEMENT SUR RECETTES 3113 – Dotation régionale d'équipement scolaire
-
 <!-- tableau id=p209-t180 pages=209 -->
-PRÉLÈVEMENT SUR RECETTES 3113 – Dotation régionale d'équipement scolaire
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3113 – Dotation régionale d'équipement scolaire
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6508,10 +6500,8 @@ PRÉLÈVEMENT SUR RECETTES 3113 – Dotation régionale d'équipement scolaire
 
 Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées au niveau du 3101-Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement.
 
-#### PRÉLÈVEMENT SUR RECETTES 3118 – Dotation globale de construction et d'équipement scolaire
-
 <!-- tableau id=p209-t391 pages=209 -->
-PRÉLÈVEMENT SUR RECETTES 3118 – Dotation globale de construction et d'équipement scolaire
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3118 – Dotation globale de construction et d'équipement scolaire
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6520,10 +6510,8 @@ PRÉLÈVEMENT SUR RECETTES 3118 – Dotation globale de construction et d'équip
 
 Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées au niveau du 3101-Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement.
 
-#### PRÉLÈVEMENT SUR RECETTES 3131 – Dotation de compensation liée au processus de départementalisation de Mayotte
-
 <!-- tableau id=p209-t602 pages=209 -->
-PRÉLÈVEMENT SUR RECETTES 3131 – Dotation de compensation liée au processus de départementalisation de Mayotte
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3131 – Dotation de compensation liée au processus de départementalisation de Mayotte
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6535,10 +6523,8 @@ Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées
 <!-- p. 210 -->
 <!-- entete-page: 210 Outre-mer DPT Relations avec les collectivités territoriales PLF 2024 -->
 
-#### PRÉLÈVEMENT SUR RECETTES 3136 – Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane
-
 <!-- tableau id=p210-t180 pages=210 -->
-PRÉLÈVEMENT SUR RECETTES 3136 – Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3136 – Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6547,10 +6533,8 @@ PRÉLÈVEMENT SUR RECETTES 3136 – Prélèvement sur les recettes de l’État 
 
 Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées au niveau du 3101-Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement.
 
-#### PRÉLÈVEMENT SUR RECETTES 3138 – Prélèvement sur les recettes de l'État au titre de la dotation globale d'autonomie de la Polynésie française
-
 <!-- tableau id=p210-t413 pages=210 -->
-PRÉLÈVEMENT SUR RECETTES 3138 – Prélèvement sur les recettes de l'État au titre de la dotation globale d'autonomie de la Polynésie française
+- **Titre** : PRÉLÈVEMENT SUR RECETTES 3138 – Prélèvement sur les recettes de l'État au titre de la dotation globale d'autonomie de la Polynésie française
 
 | Numéro et intitulé du PSR | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6583,7 +6567,7 @@ Cette annexe du document de politique transversale outre-mer fournit des éléme
 Effectifs au 31 décembre - DROM hors Mayotte
 
 <!-- tableau id=p212-t474 pages=212 -->
-2016 2017 2018 2019 2020 2021 Évolution 2020/2021
+- **Titre** : 2016 2017 2018 2019 2020 2021 Évolution 2020/2021
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6629,7 +6613,7 @@ Parmi les 6 400 enfants accueillis à l’ASE, 19 % d’entre eux ont été pl
 ##### Les dépenses nettes d’aide sociale départementale
 
 <!-- tableau id=p213-t429 pages=213 -->
-Dépenses en millions d’euros courants, évolution en euros courants
+- **Titre** : Dépenses en millions d’euros courants, évolution en euros courants
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Évolution 2020/2021 * |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6639,9 +6623,9 @@ Dépenses en millions d’euros courants, évolution en euros courants
 | Aide sociale au titre de l’insertion ** | 1 282 | 1 234 | 1 246 | 1 220 | 558 | 531 | -4,8 % |
 | - dont dépenses nettes d’allocation du RSA | 1 204 | 1 211 | 1 265 | 1 175 | 505 | 466 | -7,7 % |
 | Ensemble des dépenses *** | 2 095 | 2 088 | 2 105 | 2 123 | 1 487 | 1 545 | 3,9 % |
-<!-- /tableau -->
 
-Notes : Les dépenses d’allocation compensatrice pour tierce personne (ACTP) et de prestation de compensation du handicap (PCH) pour les personnes de 60 ans ou plus sont intégrées aux dépenses à destination des personnes handicapées.
+- **Note** : Les dépenses d’allocation compensatrice pour tierce personne (ACTP) et de prestation de compensation du handicap (PCH) pour les personnes de 60 ans ou plus sont intégrées aux dépenses à destination des personnes handicapées.
+<!-- /tableau -->
 
 Les dépenses d’aide sociale aux personnes âgées, aux personnes handicapées, d’aide sociale à l’enfance sont présentées hors dépenses de personnels, à l’exception des rémunérations des assistants familiaux en protection de l’enfance.
 
@@ -6777,14 +6761,14 @@ Dans ce cadre, pour un salarié rémunéré au niveau de 2 SMIC, l’aide financ
 | 3 | 5 036,85 € | 90,66 € | 90,66 € | - € | 90,66 € | - € | 550,19 € | 459,53 € |
 | 3,3 | 5 540,54 € | 99,73 € | 99,73 € | - € | 99,73 € | - € | 283,54 € | 183,81 € |
 | 3,5 | 5 876,33 € | 105,77 € | 105,77 € | - € | 105,77 € | - € | 105,77 € | - € |
-<!-- /tableau -->
 
-Source : Direction générale des outre-mer (DGOM)
+- **Source** : Direction générale des outre-mer (DGOM)
+<!-- /tableau -->
 
 Les dispositions présentées ci-dessus ne s’appliquent pas aux collectivités de Saint-Martin et Saint-Barthélemy. Ces deux territoires, qui ne bénéficiaient pas du CICE du fait de leur autonomie fiscale, ne pouvaient être impactées par sa suppression. Aussi et afin de ne pas contrarier les opérations de reconstructions en cours de réalisation, à la suite du passage de l’ouragan Irma en septembre 2017, le dispositif préexistant a été maintenu sur ces deux territoires et codifié à l’article L.752-3-3 du code de la sécurité sociale. Les barèmes en vigueur dans ces deux territoires sont précisés dans le tableau ci-après :
 
 <!-- tableau id=p217-t598 pages=217 -->
-Exonérations Saint-Martin/Saint-Barthélemy
+- **Titre** : Exonérations Saint-Martin/Saint-Barthélemy
 
 |  | Régime compétitivité droit commun(-11 salariés) | Régime « sectoriel » | Régime « compétitivité » |
 | --- | --- | --- | --- |
@@ -6855,7 +6839,7 @@ Les fonctionnaires civils et militaires de l’État en poste dans les départem
 Dans les DOM et dans les COM, en 2022, le coût de ces majorations et indexations de traitement est de
 
 <!-- tableau id=p220-t407 pages=220 -->
-1.304 M€. Le tableau ci-dessous présente les coefficients multiplicateurs(a) :
+- **Titre** : 1.304 M€. Le tableau ci-dessous présente les coefficients multiplicateurs(a) :
 
 |  |  |  |
 | --- | --- | --- |
@@ -6903,7 +6887,7 @@ L’indemnité d’éloignement (IE) est versée sur la base du séjour de deux 
 Elle est renouvelable une seule fois consécutivement.
 
 <!-- tableau id=p221-t316 pages=221 -->
-Le tableau suivant présente les taux en vigueur pour l’indemnité d’éloignement - IE et ceux de l’ISG à Mayotte, Saint-Barthélemy et Saint-Martin :
+- **Titre** : Le tableau suivant présente les taux en vigueur pour l’indemnité d’éloignement - IE et ceux de l’ISG à Mayotte, Saint-Barthélemy et Saint-Martin :
 
 | Indemnité de sujétion géographique | + | Indemnité d’éloignement | Indemnité d’éloignement |
 | --- | --- | --- | --- |
@@ -6956,10 +6940,8 @@ Selon les situations (article 41 du décret n° 98-844 du 22 septembre 1998), n
 <!-- p. 223 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 223 DPT -->
 
-##### Tableau A-Compléments de rémunération 2022 dans les DOM par missions et programmes
-
 <!-- tableau id=p223-t142 pages=223-224 -->
-Tableau A-Compléments de rémunération 2022 dans les DOM par missions et programmes
+- **Titre** : Tableau A-Compléments de rémunération 2022 dans les DOM par missions et programmes
 
 | Mission | Numéro et intitulé du programme | Numéro et intitulé du programme | Guadeloupe | Guyane | Martinique | Mayotte | Réunion | Total DOM |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7012,10 +6994,8 @@ Tableau A-Compléments de rémunération 2022 dans les DOM par missions et progr
 <!-- p. 224 -->
 <!-- entete-page: 224 Outre-mer DPT Annexes PLF 2024 -->
 
-##### Tableau B-Compléments de rémunération 2022 dans les COM par missions et programmes
-
 <!-- tableau id=p224-t581 pages=224-225 -->
-Tableau B-Compléments de rémunération 2022 dans les COM par missions et programmes
+- **Titre** : Tableau B-Compléments de rémunération 2022 dans les COM par missions et programmes
 
 | Mission | Numéro et intitulé du programme | Numéro et intitulé du programme | Nouvelle-Calédonie | Polynésie | Saint-Pierre-Et-Miquelon | Wallis-et-Futuna | Total COM |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7059,10 +7039,8 @@ Tableau B-Compléments de rémunération 2022 dans les COM par missions et progr
 <!-- p. 226 -->
 <!-- entete-page: 226 Outre-mer DPT Annexes PLF 2024 -->
 
-##### Tableau C-Compléments de rémunération 2022 dans les DOM/COM par nature
-
 <!-- tableau id=p226-t146 pages=226 -->
-Tableau C-Compléments de rémunération 2022 dans les DOM/COM par nature
+- **Titre** : Tableau C-Compléments de rémunération 2022 dans les DOM/COM par nature
 
 | en euros | MAJORATION TRAITEMENT | INDEXATION | PSI+IE+PSI | TOTAL |
 | --- | --- | --- | --- | --- |
@@ -7081,10 +7059,8 @@ Tableau C-Compléments de rémunération 2022 dans les DOM/COM par nature
 | TOTAL OUTRE-MER | 1 218 477 304 | 86 263 212 | 79 523 511 | 1 384 264 028 |
 <!-- /tableau -->
 
-##### Tableau D- Évolution des compléments de rémunération versés entre 2015 et 2022 par nature
-
 <!-- tableau id=p226-t421 pages=226 -->
-Tableau D- Évolution des compléments de rémunération versés entre 2015 et 2022 par nature
+- **Titre** : Tableau D- Évolution des compléments de rémunération versés entre 2015 et 2022 par nature
 
 | en euros | 2015 2016 2017 2018 | 2019 2020 2021 2022 |
 | --- | --- | --- |
@@ -7093,10 +7069,8 @@ Tableau D- Évolution des compléments de rémunération versés entre 2015 et 2
 | TOTAL | 1 195 784 697 1 220 088 223 1 268 102 217 1 284 234 138 | 1 294 873 649 1 313 064 936 1 354 275 123 1 384 264 028 |
 <!-- /tableau -->
 
-##### Tableau E-Évolution des compléments de rémunération versés entre 2015 et 2022 par territoire
-
 <!-- tableau id=p226-t531 pages=226 -->
-Tableau E-Évolution des compléments de rémunération versés entre 2015 et 2022 par territoire
+- **Titre** : Tableau E-Évolution des compléments de rémunération versés entre 2015 et 2022 par territoire
 
 | en euros | Exécution 2015 | Exécution 2016 | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7177,10 +7151,8 @@ Bases juridiques : décret n° 51-1185 du 11 octobre 1951, Décret n° 52-112
 
 Au 31 décembre 2022, les missions Défense et Anciens combattants comptabilisaient 6 562 ETP outre-mer.
 
-##### Tableau F-Évolution des compléments de rémunérations versés entre 2014 et 2022 par territoire
-
 <!-- tableau id=p228-t458 pages=228 -->
-Tableau F-Évolution des compléments de rémunérations versés entre 2014 et 2022 par territoire
+- **Titre** : Tableau F-Évolution des compléments de rémunérations versés entre 2014 et 2022 par territoire
 
 | en euros | Exécution 2014 | Exécution 2015 | Exécution 2016 | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7232,10 +7204,8 @@ En matière de pensions, le décret n° 52-1050 du 10 septembre 1952 a institu�
 
 Le dispositif a été modifié, en vue de sa mise en extinction, par l’article 137 de la loi de finances rectificative n° 2008-1443, complétée par les décrets n° 2009-114 du 30 janvier 2009 et n° 2009-290 du 13 mars 2009. Les pensionnés qui pouvaient prétendre à l’ITR avant le 13 octobre 2008 en conservent le bénéfice dans des conditions inchangées mais en se voyant appliquer un mécanisme progressif de plafonnement qui aboutit à un écrêtement de l’indemnité au-delà de 4 800 euros annuels au 1er janvier 2022 et au-delà de 4 000 euros annuels au 1er janvier 2023 pour l’ensemble des territoires. Au 1er juillet 2023, 33 685 personnes bénéficient d’une indemnité temporaire de retraite.
 
-##### Tableau G : Pensions de retraite versées en 2022 (exécution)* : 2 270 894 227 euros
-
 <!-- tableau id=p230-t331 pages=230 -->
-Tableau G : Pensions de retraite versées en 2022 (exécution)* : 2 270 894 227 euros
+- **Titre** : Tableau G : Pensions de retraite versées en 2022 (exécution)* : 2 270 894 227 euros
 
 | En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7252,16 +7222,14 @@ Tableau G : Pensions de retraite versées en 2022 (exécution)* : 2 270 894�
 | T.A.A.F. | nd | nd | nd | nd | nd | nd | nd |
 | soldes de réserve non ventilées |  | 130 000 |  |  |  |  |  |
 | TOTAL | 2 255 556 422 | 273 325 374 | 12 045 401 | 2 535 995 | 3 292 404 | 15 337 805 | 2 270 894 227 |
-<!-- /tableau -->
 
-Source : DGFIP, service des retraites de l’État nd : non disponible
+- **Source** : DGFIP, service des retraites de l’État nd : non disponible
+<!-- /tableau -->
 
 * : en raison du regroupement des centres gestionnaires en 2022 et 2023, une nouvelle méthode de calcul des dépenses est utilisée.
 
-##### Tableau H : Pensions de retraite versées en 2023 (prévision)* : 2 357 700 000 euros
-
 <!-- tableau id=p230-t660 pages=230-231 -->
-Tableau H : Pensions de retraite versées en 2023 (prévision)* : 2 357 700 000 euros
+- **Titre** : Tableau H : Pensions de retraite versées en 2023 (prévision)* : 2 357 700 000 euros
 
 | En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7287,10 +7255,8 @@ Source : DGFIP, service des retraites de l’État nd : non disponible ns : n
 
 * : en raison du regroupement des centres gestionnaires en 2022 et 2023, une nouvelle méthode de calcul des dépenses est utilisée.
 
-##### Tableau I : Pensions de retraite versées en 2024 (prévision)* : 2 392 390 000 euros
-
 <!-- tableau id=p231-t316 pages=231 -->
-Tableau I : Pensions de retraite versées en 2024 (prévision)* : 2 392 390 000 euros
+- **Titre** : Tableau I : Pensions de retraite versées en 2024 (prévision)* : 2 392 390 000 euros
 
 | En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7307,18 +7273,16 @@ Tableau I : Pensions de retraite versées en 2024 (prévision)* : 2 392 390�
 | T.A.A.F. | nd | nd | nd | nd | nd | nd | nd |
 | soldes de réserve non ventilées |  | nd |  |  |  |  |  |
 | TOTAL | 2 377 940 000 | 258 590 000 | 11 630 000 | 2 130 000 | 2 820 000 | 14 450 000 | 2 392 390 000 |
-<!-- /tableau -->
 
-Source : DGFIP, service des retraites de l’État nd : non disponible ns : non significatif, compte tenu de l’arrondi
+- **Source** : DGFIP, service des retraites de l’État nd : non disponible ns : non significatif, compte tenu de l’arrondi
+<!-- /tableau -->
 
 * : en raison du regroupement des centres gestionnaires en 2022 et 2023, une nouvelle méthode de calcul des dépenses est utilisée.
 
 ##### Tableau J : Évolution des montants de l’indemnité temporaire de retraite (ITR)
 
-##### Pensions civiles et militaires (Programme 741)
-
 <!-- tableau id=p231-t672 pages=231 -->
-Pensions civiles et militaires (Programme 741)
+- **Titre** : Pensions civiles et militaires (Programme 741)
 
 | En euros | Exécution 2022 | Prévision 2023* | Prévision 2024* | Évolution 2023/2022 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -7334,10 +7298,8 @@ Pensions civiles et militaires (Programme 741)
 <!-- p. 232 -->
 <!-- entete-page: 232 Outre-mer DPT Annexes PLF 2024 -->
 
-##### Pensions civiles et militaires (Programme 743)
-
 <!-- tableau id=p232-t145 pages=232 -->
-Pensions civiles et militaires (Programme 743)
+- **Titre** : Pensions civiles et militaires (Programme 743)
 
 | En euros | Exécution 2022 | Prévision 2023* | Prévision 2024* | Évolution 2023/2022 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -7349,10 +7311,8 @@ Pensions civiles et militaires (Programme 743)
 | TOTAL | 2 535 995 | 2 250 000 | 2 130 000 | -11,3 % | -5,3 % |
 <!-- /tableau -->
 
-##### Pensions civiles et militaires (Programmes 741 et 743)
-
 <!-- tableau id=p232-t293 pages=232 -->
-Pensions civiles et militaires (Programmes 741 et 743)
+- **Titre** : Pensions civiles et militaires (Programmes 741 et 743)
 
 | En euros | Exécution 2022 | Prévision 2023* | Prévision 2024* | Évolution 2023/2022 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -7363,16 +7323,14 @@ Pensions civiles et militaires (Programmes 741 et 743)
 | Saint-Pierre-et-Miquelon | 2 202 885 | 1 920 000 | 1 920 000 | -12,8 % | 0,0 % |
 | soldes de réserve non ventilées | 130 000 | nd | nd | nd | nd |
 | TOTAL | 275 861 368 | 265 740 000 | 260 720 000 | -3,7 % | -1,9 % |
-<!-- /tableau -->
 
-Source : DGFIP, service des retraites de l’État nd : non disponible ns : non significatif, compte tenu de l’arrondi
+- **Source** : DGFIP, service des retraites de l’État nd : non disponible ns : non significatif, compte tenu de l’arrondi
+<!-- /tableau -->
 
 * : en raison du regroupement des centres gestionnaires en 2022 et 2023, une nouvelle méthode de calcul des dépenses est utilisée.
 
-##### Tableaux K et L : évolution du nombre de pensions assorties de l’itr entre 2010 et le 1er juillet 2023
-
 <!-- tableau id=p232-t519 pages=232 -->
-Tableaux K et L : évolution du nombre de pensions assorties de l’itr entre 2010 et le 1er juillet 2023
+- **Titre** : Tableaux K et L : évolution du nombre de pensions assorties de l’itr entre 2010 et le 1er juillet 2023
 
 | Effectif au 31/12 (sauf pour 2023 : au 01/07) | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2023 › Nouvelle-Calédonie | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2023 › Polynésie française | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2023 › La Réunion | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2023 › Saint-Pierre-et-Miquelon | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2023 › Mayotte | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2023 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7412,16 +7370,13 @@ Tableaux K et L : évolution du nombre de pensions assorties de l’itr entre 2
 | 2021 | 25 707 | 7 268 | 1 292 | 34 267 |
 | 2022 | 25 699 | 7 178 | 1 243 | 34 120 |
 | 2023 | 25 393 | 7 076 | 1 216 | 33 685 |
+
+- **Source** : DGFIP, service des retraites de l’État
+- **Champ** : nombre de pensions civiles et militaires de retraite et de pensions militaires d’invalidité assorties de l’ITR
 <!-- /tableau -->
 
-Source : DGFIP, service des retraites de l’État
-
-Champ : nombre de pensions civiles et militaires de retraite et de pensions militaires d’invalidité assorties de l’ITR
-
-##### ANNEXE 1 - tableau récapitulatif des bases juridiques des sur rémunérations des fonctionnaires de l’État outre-mer :
-
 <!-- tableau id=p233-t424 pages=233-234 -->
-ANNEXE 1 - tableau récapitulatif des bases juridiques des sur rémunérations des fonctionnaires de l’État outre-mer  :
+- **Titre** : ANNEXE 1 - tableau récapitulatif des bases juridiques des sur rémunérations des fonctionnaires de l’État outre-mer  :
 
 | Territoires | Type de collecti-vité | Type d’avantage | Montant et condition durée | Loi(s) | Décret(s) | Arrêté(s) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7557,7 +7512,7 @@ Ensuite, chaque collectivité dispose de modalités spécifiques de répartition
 - S’agissant de Mayotte, la répartition du FPIC entre les ensembles intercommunaux est fonction de la population DGF.
 
 <!-- tableau id=p237-t529 pages=237 -->
-•
+- **Titre** : •
 
 |  | Population DGF 2023 | Contribution FPIC 2023 | Attribution FPIC 2023 | Solde FPIC 2023 |
 | --- | --- | --- | --- | --- |
@@ -7715,7 +7670,7 @@ Le dispositif se caractérise par l’application d’un abattement de droit com
 L’abattement majoré est octroyé d’une part aux entreprises situées en Guyane et à Mayotte et d’autre part aux entreprises situées dans les autres départements d’outre-mer qui exercent leurs activités dans les secteurs considérés comme prioritaires (recherche et développement, tourisme y compris le nautisme, la transformation du bois en matériaux destinés à la construction ainsi que la production pharmaceutique et cosmétique).
 
 <!-- tableau id=p243-t526 pages=243 -->
-Les taux d’abattement applicables sont les suivants :
+- **Titre** : Les taux d’abattement applicables sont les suivants :
 
 |  | Abattement normal | Abattement majoré |
 | --- | --- | --- |
@@ -7783,10 +7738,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- p. 246 -->
 <!-- entete-page: 246 Outre-mer DPT Annexes PLF 2024 -->
 
-### Le suivi des crédits liés aux contrats de convergence et de transformation
-
 <!-- tableau id=p246-t203 pages=246 -->
-Le suivi des crédits liés aux contrats de convergence et de transformation
+- **Titre** : Le suivi des crédits liés aux contrats de convergence et de transformation
 
 |  | Montant contractua-lisé État INITIAL * | Avenant de prolon-gation 2023 | Montant contractua-lisé État 2019-2023 | Exécution 2019 › AE | Exécution 2019 › CP | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2021 › AE | Exécution 2021 › CP | Exécution 2022 › AE | Exécution 2022 › CP | Montant budgé-taire prévu pour 2023 | ∑ 2019 - 2022 › AE | ∑ 2019 - 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7823,10 +7776,8 @@ Le suivi des crédits liés aux contrats de convergence et de transformation
 
 ### Effort budgétaire et financier de l’État dans les outre-mer
 
-##### SYNTHÈSE TOUS CRÉDITS - DPT OUTRE-MER 2024
-
 <!-- tableau id=p247-t226 pages=247-250 -->
-SYNTHÈSE TOUS CRÉDITS - DPT OUTRE-MER 2024
+- **Titre** : SYNTHÈSE TOUS CRÉDITS - DPT OUTRE-MER 2024
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7967,10 +7918,8 @@ SYNTHÈSE TOUS CRÉDITS - DPT OUTRE-MER 2024
 <!-- p. 250 -->
 <!-- entete-page: 250 Outre-mer DPT Annexes PLF 2024 -->
 
-##### GUADELOUPE
-
 <!-- tableau id=p250-t462 pages=250-253 -->
-GUADELOUPE
+- **Titre** : GUADELOUPE
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8111,10 +8060,8 @@ GUADELOUPE
 <!-- p. 253 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 253 DPT -->
 
-##### GUYANE
-
 <!-- tableau id=p253-t686 pages=253-257 -->
-GUYANE
+- **Titre** : GUYANE
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8255,10 +8202,8 @@ GUYANE
 <!-- p. 257 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 257 DPT -->
 
-##### MARTINIQUE
-
 <!-- tableau id=p257-t236 pages=257-260 -->
-MARTINIQUE
+- **Titre** : MARTINIQUE
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8399,10 +8344,8 @@ MARTINIQUE
 <!-- p. 260 -->
 <!-- entete-page: 260 Outre-mer DPT Annexes PLF 2024 -->
 
-##### LA RÉUNION
-
 <!-- tableau id=p260-t462 pages=260-263 -->
-LA RÉUNION
+- **Titre** : LA RÉUNION
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8543,10 +8486,8 @@ LA RÉUNION
 <!-- p. 263 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 263 DPT -->
 
-##### MAYOTTE
-
 <!-- tableau id=p263-t686 pages=263-267 -->
-MAYOTTE
+- **Titre** : MAYOTTE
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8687,10 +8628,8 @@ MAYOTTE
 <!-- p. 267 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 267 DPT -->
 
-##### NOUVELLE-CALÉDONIE
-
 <!-- tableau id=p267-t236 pages=267-270 -->
-NOUVELLE-CALÉDONIE
+- **Titre** : NOUVELLE-CALÉDONIE
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8831,10 +8770,8 @@ NOUVELLE-CALÉDONIE
 <!-- p. 270 -->
 <!-- entete-page: 270 Outre-mer DPT Annexes PLF 2024 -->
 
-##### POLYNÉSIE FRANÇAISE
-
 <!-- tableau id=p270-t462 pages=270-273 -->
-POLYNÉSIE FRANÇAISE
+- **Titre** : POLYNÉSIE FRANÇAISE
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8975,10 +8912,8 @@ POLYNÉSIE FRANÇAISE
 <!-- p. 273 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 273 DPT -->
 
-##### WALLIS-ET-FUTUNA
-
 <!-- tableau id=p273-t686 pages=273-277 -->
-WALLIS-ET-FUTUNA
+- **Titre** : WALLIS-ET-FUTUNA
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9119,10 +9054,8 @@ WALLIS-ET-FUTUNA
 <!-- p. 277 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 277 DPT -->
 
-##### SAINT-PIERRE-ET-MIQUELON
-
 <!-- tableau id=p277-t236 pages=277-280 -->
-SAINT-PIERRE-ET-MIQUELON
+- **Titre** : SAINT-PIERRE-ET-MIQUELON
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9263,10 +9196,8 @@ SAINT-PIERRE-ET-MIQUELON
 <!-- p. 280 -->
 <!-- entete-page: 280 Outre-mer DPT Annexes PLF 2024 -->
 
-##### SAINT-MARTIN
-
 <!-- tableau id=p280-t462 pages=280-283 -->
-SAINT-MARTIN
+- **Titre** : SAINT-MARTIN
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9407,10 +9338,8 @@ SAINT-MARTIN
 <!-- p. 283 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 283 DPT -->
 
-##### SAINT-BARTHÉLEMY
-
 <!-- tableau id=p283-t686 pages=283-287 -->
-SAINT-BARTHÉLEMY
+- **Titre** : SAINT-BARTHÉLEMY
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9551,10 +9480,8 @@ SAINT-BARTHÉLEMY
 <!-- p. 287 -->
 <!-- entete-page: PLF 2024 Annexes Outre-mer 287 DPT -->
 
-##### TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF)
-
 <!-- tableau id=p287-t236 pages=287-290 -->
-TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF)
+- **Titre** : TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF)
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9695,10 +9622,8 @@ TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF)
 <!-- p. 290 -->
 <!-- entete-page: 290 Outre-mer DPT Annexes PLF 2024 -->
 
-##### CRÉDITS NON RÉPARTIS
-
 <!-- tableau id=p290-t462 pages=290-293 -->
-CRÉDITS NON RÉPARTIS
+- **Titre** : CRÉDITS NON RÉPARTIS
 
 | MISSION / PROGRAMME | TOTAL EXÉCUTION 2022 AE | TOTAL EXÉCUTION 2022 CP | TOTAL LFI 2023 AE | TOTAL LFI 2023 CP | TOTAL PLF 2024 AE | TOTAL PLF 2024 CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10197,7 +10122,7 @@ française
 et Futuna
 
 <!-- tableau id=p303-t280 pages=303 -->
-St-Barth
+- **Titre** : St-Barth
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

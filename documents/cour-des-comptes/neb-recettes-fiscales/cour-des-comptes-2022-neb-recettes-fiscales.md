@@ -140,10 +140,8 @@ Les écarts entre les prévisions et l’exécution (partie 2) sont particulièr
 
 ###### Recettes fiscales de l’état
 
-###### Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2022
-
 <!-- tableau id=p010-t162 pages=10 -->
-Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2022
+- **Titre** : Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2022
 
 | Md€ | LFR II 2021 | Exéc. 2021 | PLF 2022 | LFI 2022 | LFR I 2022 | Révisé 2022 | LFR II 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -153,9 +151,9 @@ Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’Ét
 | Taxe sur la valeur ajoutée nette | 92,0 | 95,5 | 97,5 | 98,4 | 101.2 | 102.1 | 100,6 | 100,8 |
 | Autres recettes fiscales | 54,7 | 56,9 | 54,4 | 48,6 | 50.2 | 49.3 | 50,8 | 53,4 |
 | Recettes fiscales nettes | 277,6 | 295,7 | 292,0 | 287,6 | 311.6 | 315.1 | 315,8 | 323,3 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### Graphique n° 1 : ventilation des recettes fiscales nettes en 2022 (Md€)
 
@@ -274,10 +272,8 @@ TICPE qui pâtit de la hausse des prix des carburants et de certains impôts pat
 
 Les grands impôts autres que la TICPE croissent fortement. L’IR augmente de plus de 10 Md€, porté par l’emploi en progression et des salaires dynamiques. La progression des recettes d’IS s’explique d’une part par le rebond du bénéfice fiscal entre 2020 et 2021, qui impacte à la hausse les versements d’acomptes et de solde en 2022, et d’autre part par un cinquième acompte 2022 positif. Enfin, portées par un contexte inflationniste et le maintien de l’investissement des entreprises et de la consommation des ménages, les recettes de TVA augmentent mais dans une moindre mesure :  presque la moitié est en effet désormais affectée à des tiers autres que l’État, avec, en 2022, une nouvelle mesure de transfert à l’audiovisuel public.
 
-###### Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
-
 <!-- tableau id=p012-t306 pages=12 -->
-Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
+- **Titre** : Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
 
 | Md€ | Exécution 2021 | Exécution 2022 | Écart 2022-2021 |
 | --- | --- | --- | --- |
@@ -287,9 +283,9 @@ Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
 | Taxe sur la valeur ajoutée nette | 95,5 | 100,8 | \+5,3 |
 | Autres recettes fiscales (hors correction) | 56,9 | 53,4 | -3,6 |
 | Recettes fiscales nettes | 295,7 | 323,3 | \+27,5 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -373,10 +369,8 @@ Près de la moitié de la croissance spontanée des recettes fiscales en 2022 r�
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 3 : croissance des principaux impôts en 2022 (en Md€ sauf indication contraire)
-
 <!-- tableau id=p016-t147 pages=16 -->
-Tableau n° 3 : croissance des principaux impôts en 2022 (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 3 : croissance des principaux impôts en 2022 (en Md€ sauf indication contraire)
 
 |  | 2021 | Évolution spontanée › Md€ | Évolution spontanée › % | Mesures nouvelles | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -386,9 +380,9 @@ Tableau n° 3 : croissance des principaux impôts en 2022 (en Md€ sauf indicat
 | TVA | 95,5 | 8,7 | 9,1% | -3,4 | 100,8 |
 | Autres RFN | 56,9 | 1,8 | 3,1% | -5,3 | 53,4 |
 | Total | 295,7 | 36,1 | 12,2% | -8,6 | 323,3 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 ###### Graphique n° 6 : croissance spontanée des principaux impôts et du PIB (en %)
 
@@ -469,10 +463,8 @@ DES ENCAISSEMENTS ENCORE DYNAMIQUES EN 2022
 
 19
 
-###### Tableau n° 4 : mesures de périmètre et de transfert en 2022 (Md€)
-
 <!-- tableau id=p019-t138 pages=19 -->
-Tableau n° 4 : mesures de périmètre et de transfert en 2022 (Md€)
+- **Titre** : Tableau n° 4 : mesures de périmètre et de transfert en 2022 (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -483,9 +475,9 @@ Tableau n° 4 : mesures de périmètre et de transfert en 2022 (Md€)
 | › transfert | TICPE | Recentralisation du RSA | \+0,3 |
 |  | TICPE | Transferts aux collectivités | -0,6 |
 |  | Total |  | - 2,1 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 #### B - Un impact du bouclier tarifaire sur l’énergie beaucoup plus massif que les autres mesures nouvelles
 
@@ -526,10 +518,8 @@ DES ENCAISSEMENTS ENCORE DYNAMIQUES EN 2022
 
 Enfin, s’agissant de l’IR, la transformation du crédit d’impôt services à la personne en dispositif contemporain, qui devait initialement peser à hauteur de 1,1 Md€ sur les recettes d’IR, n’a finalement coûté que de 0,3 Md€ : contrairement à ce qui était envisagé au moment du premier chiffrage, l’adhésion au dispositif n’est pas automatique pour les bénéficiaires du CESU+ et nécessite une démarche de la part du contribuable. En contrepartie, la revalorisation du barème kilométrique dans le cadre du Plan Résilience (cf. encadré ci-dessous) diminue les recettes de -0,4 Md€.
 
-###### Tableau n° 5 : mesures nouvelles dans le champ des recettes fiscales nettes en 2022 (Md€)
-
 <!-- tableau id=p021-t275 pages=21 -->
-Tableau n° 5 : mesures nouvelles dans le champ des recettes fiscales nettes en 2022 (Md€)
+- **Titre** : Tableau n° 5 : mesures nouvelles dans le champ des recettes fiscales nettes en 2022 (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -547,9 +537,9 @@ Tableau n° 5 : mesures nouvelles dans le champ des recettes fiscales nettes en 
 |  | Autres | Bouclier tarifaire | -4,9 |
 |  | TVA | Effet sur la TVA du bouclier tarifaire | -0,9 |
 | Total |  |  | -6,5 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -621,10 +611,8 @@ L’écart entre la LFI et l’exécution s’explique principalement par une ex
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : prévision et exécution des recettes fiscales nettes en 2022 (Md€)
-
 <!-- tableau id=p024-t133 pages=24 -->
-Tableau n° 6 : prévision et exécution des recettes fiscales nettes en 2022 (Md€)
+- **Titre** : Tableau n° 6 : prévision et exécution des recettes fiscales nettes en 2022 (Md€)
 
 |  | PLF | LFI | LFR 1 | LFR 2 | Exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -634,9 +622,9 @@ Tableau n° 6 : prévision et exécution des recettes fiscales nettes en 2022 (M
 | Taxe sur la valeur ajoutée | 97,5 | 98,4 | 101,2 | 100,6 | 100,8 |
 | Autres recettes fiscales | 54,4 | 48,6 | 50,2 | 50,9 | 53,4 |
 | Total | 292,0 | 287,6 | 311,6 | 315,8 | 323,3 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Le contexte économique et géopolitique incertain a conduit le Gouvernement à modifier plusieurs fois ses prévisions pour 2022, et ce dès les débats du PLF, à l’automne 2021.
 
@@ -752,10 +740,8 @@ Les recettes fiscales en 2021 se sont élevées à 295,7 Md€, en hausse de 39,
 
 Les principaux écarts entre l’évaluation de LFR pour 2021 et l’exécution définitive de 2021 concernaient l’impôt sur les sociétés (+9,9 Md€) qui avait bénéficié de versements exceptionnels de 5ème acompte, et la taxe sur la valeur ajoutée (3,5 Md€). L’impact de cette sur-exécution a été intégré dès la première LFR de 2022.
 
-###### Tableau n° 7 : évaluation révisée en LFR et exécution définitive pour 2021 (Md€)
-
 <!-- tableau id=p028-t396 pages=28 -->
-Tableau n° 7 :  évaluation révisée en LFR et exécution définitive pour 2021 (Md€)
+- **Titre** : Tableau n° 7 :  évaluation révisée en LFR et exécution définitive pour 2021 (Md€)
 
 |  | Évaluation de LFR 2 pour 2021 | Exécution 2021 | Écart |
 | --- | --- | --- | --- |
@@ -765,9 +751,9 @@ Tableau n° 7 :  évaluation révisée en LFR et exécution définitive pour 202
 | TICPE | 17,5 | 18,3 | 0,9 |
 | Taxe sur la valeur ajoutée nette | 92,0 | 95,5 | 3,5 |
 | Autres recettes fiscales nettes | 54,7 | 56,9 | 2,2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 #### B - Une évolution spontanée sous-estimée en LFI et revue en LFR
 
@@ -783,10 +769,8 @@ DES RECETTES FISCALES DE NOUVEAU SENSIBLEMENT SUPÉRIEURES AUX PRÉVISIONS
 
 la croissance du bénéfice fiscal en 2021 connue (+41 %). De même, l’évolution spontanée de la TVA perçue par l’État, de +7,2 % en LFI 2022, a été relevée à plus de 10 % au cours de l’année, au regard des données macroéconomiques de consommation et d’investissement. En LFR 1 et LFR 2, l’élasticité des recettes fiscales au PIB valeur est donc forte, de 2,1 et 2,0, un peu plus faible que l’élasticité de 2,3 constatée en 2021 mais bien supérieure à sa valeur de long terme. Cette bonne élasticité en 2022 s’explique par la mécanique particulière du paiement de l’IS, dont la majeure partie des recouvrements en 2022 dépend d’agrégats macroéconomiques 2021.
 
-###### Tableau n° 8 : estimation par la Cour des révisions en 2022 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
-
 <!-- tableau id=p029-t272 pages=29 -->
-Tableau n° 8 :  estimation par la Cour des révisions en 2022 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
+- **Titre** : Tableau n° 8 :  estimation par la Cour des révisions en 2022 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
 
 |  | PIB vol. | PIB val. | évolution spontanée › Total RFN | évolution spontanée › IR net | évolution spontanée › IS net | évolution spontanée › TVA nette | évolution spontanée › TICPE | évolution spontanée › Autres RFN | Élas-ticité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,19 +781,17 @@ Tableau n° 8 :  estimation par la Cour des révisions en 2022 des hypothèses d
 | Révisé 2022 | 2,7% | 5,6% | 10,8% | 11,4% | 24,7% | -1,2% | 10,2% | 3,2% | 1,9 |
 | LFR 2 2022 | 2,7% | 5,6% | 11,0% | 12,2% | 24,7% | -1,2% | 8,6% | 6,1% | 2,0 |
 | Exéc. 2022 | 2,6% | 5,7% | 12,2% | 14,2% | 31,5% | -0,2% | 9,1% | 3,1% | 2,2 |
-<!-- /tableau -->
 
-Source : direction du budget, direction générale du Trésor et direction générale des finances publiques, Cour des comptes (notamment pour la LFR I), à partir des données des documents budgétaires
+- **Source** : direction du budget, direction générale du Trésor et direction générale des finances publiques, Cour des comptes (notamment pour la LFR I), à partir des données des documents budgétaires
+<!-- /tableau -->
 
 Jusqu’en 2016, l’élasticité des recettes fiscales nettes au PIB était inférieure à la prévision retenue en PLF. Depuis, l’élasticité a souvent été plus haute que les estimations initiales, avec un écart particulièrement marqué en 2017, 2021 et 2022. 2017 et 2021 sont deux années durant lesquelles la croissance a redémarré. L’écart entre prévision du PLF et exécution en 2022 s’explique surtout par l’IS : la confection du PLF a été réalisée avant le versement du 5ème acompte 2021, bien supérieur aux prévisions et qui implique mécaniquement des versements d’acomptes et de soldes très importants en 2022.
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2022
-
 <!-- tableau id=p030-t146 pages=30 -->
-Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2022
+- **Titre** : Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2022
 
 |  | PLF › PIB en valeur | PLF › Élasticité | Exécution › PIB en valeur | Exécution › Élasticité |
 | --- | --- | --- | --- | --- |
@@ -823,9 +805,9 @@ Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscale
 | 2020 | 2,6 % | 1,3 | -5,5 % | 1,5 |
 | 2021 | 8,3 % | 1,5 | 7,9 % | 2,3 |
 | 2022 | 5,5% | 1,1 | 5,7% | 2,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : projets de lois de finances n+2 pour les années 2013-2016 ; ministère de l’économie et des finances et Insee à partir de 2017)
+- **Source** : Cour des comptes (données : projets de lois de finances n+2 pour les années 2013-2016 ; ministère de l’économie et des finances et Insee à partir de 2017)
+<!-- /tableau -->
 
 #### C - Des mesures nouvelles votées en cours d’année qui dégradent les recettes
 
@@ -929,10 +911,8 @@ En revanche, les retenues à la source sur les revenus distribués ainsi que les
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 10 : produit des principales autres recettes fiscales nettes
-
 <!-- tableau id=p036-t133 pages=36 -->
-Tableau n° 10 :  produit des principales autres recettes fiscales nettes
+- **Titre** : Tableau n° 10 :  produit des principales autres recettes fiscales nettes
 
 |  | 2021 | 2021 | 2022 | 2022 |  | Évolution spontanée › Md€ | Évolution spontanée | Évolution spontanée › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -947,9 +927,9 @@ Tableau n° 10 :  produit des principales autres recettes fiscales nettes
 | Produits des jeux exploités par La Française des jeux (hors paris sportifs) | 2,7 |  | 2,8 |  | 0,2 |  | 6,0 % |  |
 | Prélèvements sur le produit des jeux dans les casinos | 0,4 |  | 0,9 |  | \+0,5 |  | \+121,7 % |  |
 | Total |  | 56,9 |  | 53,4 |  | 1,8 |  | \+3,1 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Par ailleurs, le coût des contentieux diminue en 2022 par rapport à 2021, compte-tenu de paiements moindres qu’anticipés au titre du contentieux OPCVM et de multiples saisines concernant le contentieux précompte, qui ont ralenti le traitement des dossiers (+1,0 Md€). La suppression de la contribution à l’audiovisuel public a entraîné la disparition du versement, depuis la mission « Remboursements et dégrèvements », de la subvention d’équilibre accordée aux organismes audiovisuels (+0,6 Md€).
 
@@ -991,32 +971,28 @@ La Cour formule les recommandations suivantes :
 
 ###### Annexe n° 1. l’impôt sur le revenu
 
-###### Tableau n° 11 : prévision et exécution de l’impôt sur le revenu en 2021 (Md€)
-
 <!-- tableau id=p040-t162 pages=40 -->
-Tableau n° 11 : prévision et exécution de l’impôt sur le revenu en 2021 (Md€)
+- **Titre** : Tableau n° 11 : prévision et exécution de l’impôt sur le revenu en 2021 (Md€)
 
 | Exéc. 2021 | PLF 2022 | LFI 2022 | LFR | LFR | Exéc. 2022 | Écart à la | En % | Écart à la | En % | Écart › 2022/202 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | I | II |  | LFI |  | LFR2 |  | 1 |  |
 | 78,7 | 82,4 | 82,4 | 85,3 | 87,4 | 89,0 | 6,6 | 8,0% | 1,6 | 1,9% | 10,3 | 13,1% |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 12 : décomposition de l’évolution de l’impôt sur le revenu en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p040-t285 pages=40 -->
-Tableau n° 12 : décomposition de l’évolution de l’impôt sur le revenu en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 12 : décomposition de l’évolution de l’impôt sur le revenu en 2021 en prévision et en exécution (Md€)
 
 | IR | 2021 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2021 | 77,0* | 6,5 | -1,2 | -1,2 | 0 | 82,4 |
 | Exécution | 78,7 | 11,2 | -0,8 | -0,8 | 0 | 89,0 |
 | Écart | 1,6 | 4,7 | \+0,4 | \+0,4 | 0 | 6,6 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+<!-- /tableau -->
 
 Tel que prévu en LFI 2022, le rendement de l’impôt sur le revenu devait s’accroître entre 2021 et 2022. Cette évolution reposait sur une croissance spontanée de l’IR net en forte hausse, de +6,5 Md€ soit +8,5 %, supérieure à l’évolution de la masse salariale en 2022 (+6,1 % prévue en RESF 2022, page 77). Le Gouvernement anticipait en effet un solde d’IR versé en 2022 au titre des revenus 2021 particulièrement dynamique car la retenue à la source et les acomptes n’ont crû que de +2,6 % entre 2020 et 2021, une évolution ainsi inférieure à la hausse anticipée de +6,1 % de la masse salariale 2021. Les prévisions d’IR tenaient compte également de l’impact négatif des mesures nouvelles, alors estimé à -1,2 Md€, en particulier de la transformation du crédit d’impôt services à la personne en dispositif contemporain (-1,1 Md€ en 2022), qui devait induire un doublement temporaire des dépenses. La prévision de la LFI intégrait aussi l’impact l’amortissement fiscal des fonds de commerce nouvellement acquis dans le Plan Indépendants (-0,1 Md€). Enfin, l’IR sur les revenus de capitaux devait se stabiliser.
 
@@ -1046,10 +1022,8 @@ Globalement cependant, le coût des crédits d’impôt a beaucoup augmenté ent
 
 Au total, les principales mesures nouvelles sont donc les suivantes :
 
-###### Tableau n° 13 : mesures nouvelles relatives à l’IR net en 2020 (Md€)
-
 <!-- tableau id=p042-t222 pages=42 -->
-Tableau n° 13 :  mesures nouvelles relatives à l’IR net en 2020 (Md€)
+- **Titre** : Tableau n° 13 :  mesures nouvelles relatives à l’IR net en 2020 (Md€)
 
 | Mesures | Montant |
 | --- | --- |
@@ -1057,9 +1031,9 @@ Tableau n° 13 :  mesures nouvelles relatives à l’IR net en 2020 (Md€)
 | Amortissement fiscal des fonds de commerce nouvellement acquis dans le cadre du Plan Indépendant | -0,1 |
 | Revalorisation du barème kilométrique dans le cadre du Plan Résilience | -0,4 |
 | Total | -0,8 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Les effets potentiels de l’inflation sur l’impôt sur le revenu
 
@@ -1134,31 +1108,27 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ###### Annexe n° 2. l’impôt sur les sociétés
 
-###### Tableau n° 14 : prévision et exécution de l’impôt sur les sociétés en 2021 (Md€)
-
 <!-- tableau id=p045-t162 pages=45 -->
-Tableau n° 14 :  prévision et exécution de l’impôt sur les sociétés en 2021 (Md€)
+- **Titre** : Tableau n° 14 :  prévision et exécution de l’impôt sur les sociétés en 2021 (Md€)
 
 | Exéc. 2021 | PLF 2022 | LFI 2022 | LFR › I | LFR › II | Exéc. 2022 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart 2022/2021 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 46,3 | 39,5 | 40,0 | 56,8 | 59,0 | 62,1 | 22,1 | 55,3% | 3,2 | 5,4% | 15,8 | 34,1% |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 15 : décomposition de l’évolution de l’impôt sur les sociétés en 2022 en prévision et en exécution (Md€)
-
 <!-- tableau id=p045-t290 pages=45 -->
-Tableau n° 15 :  décomposition de l’évolution de l’impôt sur les sociétés en 2022 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 15 :  décomposition de l’évolution de l’impôt sur les sociétés en 2022 en prévision et en exécution (Md€)
 
 | IS | 2021 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2022 | 36,4* | 2,6 | 1,0 | 1,0 | 0 | 40,0 |
 | Exécution | 46,3 | 14,6 | 1,2 | 1,2 | 0 | 62,1 |
 | › Écart | 9,9 | 12 | 0,2 | 0,2 | 0 | 22,1 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+<!-- /tableau -->
 
 La LFI pour 2022 anticipait une hausse de 3,1 Md€ des recettes de l’impôt sur les sociétés par rapport à l’évaluation de LFR 2 pour 2021. L’évolution du bénéfice fiscal, en PLF 2022, était prévue à +11,5 % en 2021 et +11,0 % en 2022. Les prévisions ont été légèrement réhaussées en cours de débat parlementaire (+0,5 Md€) pour tenir compte d’un scénario macroéconomique un peu meilleur qu’anticipé, avec des hypothèses de croissance de bénéfice fiscal sous-jacentes e +11,5 % pour 2021 et de +13 % pour 2022.
 
@@ -1175,10 +1145,8 @@ Enfin, le coût des crédits d’impôt sur les sociétés diminue en 2022 de -0
 
 Au total, l’IS 2022 s’établit ainsi à environ 62,1 Md€, soit plus de 22 Md€ que la prévision de la LFI 2022.
 
-###### Tableau n° 16 : mesures nouvelles à l’impôt sur les sociétés (Md€)
-
 <!-- tableau id=p046-t325 pages=46 -->
-Tableau n° 16 :  mesures nouvelles à l’impôt sur les sociétés (Md€)
+- **Titre** : Tableau n° 16 :  mesures nouvelles à l’impôt sur les sociétés (Md€)
 
 | Mesure nouvelle | PLF 2022 | Proposition |
 | --- | --- | --- |
@@ -1188,9 +1156,9 @@ Tableau n° 16 :  mesures nouvelles à l’impôt sur les sociétés (Md€)
 | Assouplissement des reports en arrière des déficits (« carry back ») | 1,0 | \+0,5 |
 | Autres | -0,1 | -0,1 |
 | Total | \+1,0 | \+1,2 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: ANNEXES 47 -->
@@ -1251,32 +1219,28 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ###### Annexe n° 3. la TICPE
 
-###### Tableau n° 17 : prévision et exécution de la TICPE en 2021 (Md€)
-
 <!-- tableau id=p049-t162 pages=49 -->
-Tableau n° 17 : prévision et exécution de la TICPE en 2021 (Md€)
+- **Titre** : Tableau n° 17 : prévision et exécution de la TICPE en 2021 (Md€)
 
 | Exéc. 2021 | PLF 2022 | LFI 2022 | LFR | LFR | Exéc. 2022 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart › 2022/202 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | I | II |  |  |  |  |  | 1 |  |
 | 18,3 | 18,4 | 18,2 | 18,1 | 18,0 | 18,0 | -0,2 | -1,2% | 0 | 0% | -0,3 | -1,8 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 18 : décomposition de l’évolution de la TICPE en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p049-t290 pages=49 -->
-Tableau n° 18 : décomposition de l’évolution de la TICPE en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 18 : décomposition de l’évolution de la TICPE en 2021 en prévision et en exécution (Md€)
 
 | TICPE | 2021 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2022 | 17,5* | 0,3 | 0,4 | 0,3 | 0,1 | 18,2 |
 | Exécution | 18,3 | 0 | - 0,3 | 0 | - 0,3 | 18,0 |
 | Écart | 0,8 | -0,3 | -0,7 | -0,3 | -0,4 | -0,2 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+<!-- /tableau -->
 
 Selon la LFI 2022, la TICPE devait augmenter de 0,7 Md€ pour la part État et de +1,3 Md€ pour la TICPE brute au sens de la comptabilité nationale pour toutes les administrations publiques, sous l’effet cumulé :
 
@@ -1297,10 +1261,8 @@ Les recettes de TICPE pâtissent toutefois d’un fort ralentissement des consom
 
 Ainsi, bien que la LFI 2022 prévoyait une croissance spontanée de l’ordre de 2,0 %, l’évolution spontanée in fine constatée est juste légèrement négative, de -0,2 % pour l’ensemble des administrations publiques, comme pour l’État.
 
-###### Tableau n° 19 : mesures nouvelles et de transfert de TICPE en 2022 (Md€)
-
 <!-- tableau id=p050-t236 pages=50 -->
-Tableau n° 19 :  mesures nouvelles et de transfert de TICPE en 2022 (Md€)
+- **Titre** : Tableau n° 19 :  mesures nouvelles et de transfert de TICPE en 2022 (Md€)
 
 |  | Mesure | Montant |
 | --- | --- | --- |
@@ -1309,9 +1271,9 @@ Tableau n° 19 :  mesures nouvelles et de transfert de TICPE en 2022 (Md€)
 | › Transferts | Impact du Plan de résilience | 0 |
 | › | Transferts aux collectivités territoriales | -0,6 |
 |  | Total | -0,3 |
-<!-- /tableau -->
 
-Note de lecture : les mesures nouvelles entre sous-secteurs sont calculées conventionnellement de façon à égaliser les évolutions spontanées de TICPE brute en comptabilité nationale entre sous-secteurs. L’écart entre le spontané 2022 de TICPE brute en comptabilité nationale tel que prévu par le PLF 2022 et l’estimation brute en comptabilité nationale 2022 explique ainsi les correctifs constatés. Source : ministère de l’économie, des finances et de la relance
+- **Lecture** : les mesures nouvelles entre sous-secteurs sont calculées conventionnellement de façon à égaliser les évolutions spontanées de TICPE brute en comptabilité nationale entre sous-secteurs. L’écart entre le spontané 2022 de TICPE brute en comptabilité nationale tel que prévu par le PLF 2022 et l’estimation brute en comptabilité nationale 2022 explique ainsi les correctifs constatés. Source : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 ###### Graphique n° 12 : part État de la TICPE – Recettes budgétaires depuis 2008 (Md€)
 
@@ -1358,31 +1320,27 @@ Source : documents budgétaires – synthèse Cour des comptes
 
 ###### Annexe n° 4. la TVA
 
-###### Tableau n° 20 : prévision et exécution de la TVA en 2021 (Md€)
-
 <!-- tableau id=p051-t162 pages=51 -->
-Tableau n° 20 : prévision et exécution de la TVA en 2021 (Md€)
+- **Titre** : Tableau n° 20 : prévision et exécution de la TVA en 2021 (Md€)
 
 | Exéc. 2021 | PLF 2022 | LFI 2022 | LFR I | LFR II | Exéc. 2022 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart 2022/2021 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 95,5 | 97,5 | 98,4 | 101,2 | 100,6 | 100,8 | 2,5 | 2,5% | 0,2 | 0,2% | 5,3 | 5,5 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 21 : décomposition de l’évolution de la TVA en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p051-t304 pages=51 -->
-Tableau n° 21 : décomposition de l’évolution de la TVA en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 21 : décomposition de l’évolution de la TVA en 2021 en prévision et en exécution (Md€)
 
 | TVA | 2021 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2022 | 92,0* | 6,7 | - 0,3 | - 0,2 | -0,1 | 98,4 |
 | Exécution | 95,5 | 8,7 | - 3,4 | - 0,9 | -2,5 | 100,8 |
 | Écart | 3,5 | 2,6 | -3,2 | -0,7 | -2,5 | 2,9 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+<!-- /tableau -->
 
 La LFI 2022 prévoyait une hausse des recettes de TVA nette affectée à l’État de +6,4 Md€ par rapport à la prévision de LFR II pour 2021, principalement liée :
 
@@ -1403,10 +1361,8 @@ Par ailleurs, l’évolution en volume des emplois taxables est restée positive
 
 En comptabilité nationale et pour l’ensemble des administrations publiques, la croissance spontanée (+10 % environ) et l’élasticité de la TVA à son assiette (1,1) et au PIB (1,8) est un peu supérieure.
 
-###### Tableau n° 22 : mesures nouvelles et de transfert relatives à la TVA en 2022 (Md€)
-
 <!-- tableau id=p052-t441 pages=52 -->
-Tableau n° 22 : mesures nouvelles et de transfert relatives à la TVA en 2022 (Md€)
+- **Titre** : Tableau n° 22 : mesures nouvelles et de transfert relatives à la TVA en 2022 (Md€)
 
 | Mesure | Montant |  |
 | --- | --- | --- |
@@ -1416,19 +1372,17 @@ Tableau n° 22 : mesures nouvelles et de transfert relatives à la TVA en 2022 (
 | Affectation d’une fraction de TVA au CCF « avances à l’audiovisuel public » en compensation de la suppression de la CAP |  | -3,6 |
 | Effet sur la TVA du bouclier tarifaire |  | -0,9 |
 | Total |  | -3,4 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 [^23]: 23 Comptes trimestriels de l’Insee du quatrième trimestre 2022. 24 Comptes trimestriels de l’Insee du quatrième trimestre 2022 : les hausses de prix de nombreuses matières premières, les contraintes d’approvisionnement, les perturbations dans les chaînes de valeur, pour partie déjà présentes début 2022 et renforcées par la guerre en Ukraine, sont autant de facteurs inflationnistes pour les prix de l’investissement, dont, d’après l’Insee, plus de 30 % est importé.
 
 <!-- p. 53 -->
 <!-- entete-page: ANNEXES 53 -->
 
-###### Tableau n° 23 : sous-jacents à la TVA
-
 <!-- tableau id=p053-t133 pages=53 -->
-Tableau n° 23 : sous-jacents à la TVA
+- **Titre** : Tableau n° 23 : sous-jacents à la TVA
 
 |  | LFI 2021 | Exécution 2021 |
 | --- | --- | --- |
@@ -1436,9 +1390,9 @@ Tableau n° 23 : sous-jacents à la TVA
 | › dont croissance des emplois taxables hors effets de structure | \+7,1 % | \+9,4 % |
 | ›› Effets de structure | 0 % | 0,6 % |
 | › dont « inexpliqué » par le modèle utilisé | \+0,6 % | \+0 % |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 ###### Graphique n° 13 : recettes budgétaires de TVA (Md€)
 
@@ -1479,31 +1433,27 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ###### Annexe n° 5. les autres recettes fiscales
 
-###### Tableau n° 24 : prévision et exécution des autres recettes fiscales en 2021
-
 <!-- tableau id=p054-t188 pages=54 -->
-Tableau n° 24 :  prévision et exécution des autres recettes fiscales en 2021
+- **Titre** : Tableau n° 24 :  prévision et exécution des autres recettes fiscales en 2021
 
 | Exéc. 2021 | PLF 2022 | LFI 2022 | LFR › I | LFR › II | Exéc. 2021 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart › 2021 › /2020 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 56,9 | 54,4 | 48,6 | 50,2 | 50,8 | 53,4 | 4,7 | 9,7% | 2,5 | 4,9 % | -3,6 | -6,2% |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 25 : décomposition de l’évolution des autres recettes fiscales nettes en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p054-t315 pages=54 -->
-Tableau n° 25 :  décomposition de l’évolution des autres recettes fiscales nettes en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 25 :  décomposition de l’évolution des autres recettes fiscales nettes en 2021 en prévision et en exécution (Md€)
 
 | Autres RFN | 2021 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2022 | 54,7* | 2,4 | -8,9 | -9,1 | 0,15 | 48,6 |
 | Exécution | 56,9 | 1,8 | -5,3 | -6,0 | 0,7 | 53,4 |
 | Écart | 2,2 | -0,4 | \+3,6 | \+3,1 | -0,55 | \+4,8 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR II pour 2021
+<!-- /tableau -->
 
 Les autres recettes fiscales devaient s’élever en 2022 à 48,6 Md€ selon la prévision de la LFI 2022. En effet, elles devaient augmenter sous l’effet d’une évolution spontanée modérée (+4,3 %) mais pâtir de mesures nouvelles dégradant leur rendement de 8,9 Md€. La budgétisation temporaire en 2021 de la TH sur les résidences principales a un contrecoup négatif de -2,8 Md€. Le volet fiscal du « bouclier tarifaire » adopté par amendement en débats parlementaires sur le PLF 2022 (article 29 de la LFI 2022) en réponse à la hausse des prix de l’énergie réduit les recettes de taxe intérieure de consommation finale d’électricité (TICFE) de -5,1 Md€ (sur un rendement total de 7,4 Md€ en 2021). Enfin, le coût des contentieux et notamment du contentieux précompte devait accroître les remboursements et dégrèvements de 1,4 Md€.
 
@@ -1529,10 +1479,8 @@ Enfin, deux nouveaux contentieux de série ont été identifiés en 2022, sans q
 
 2021, et tout particulièrement le contentieux TEOM 27(provision de 0,2 Md€ à fin 2022) et le contentieux IFER (provision de 0,2 Md€ à fin 2022)28.
 
-###### Tableau n° 26 : mesures nouvelles autres RFN (Md€)
-
 <!-- tableau id=p056-t175 pages=56 -->
-Tableau n° 26 :  mesures nouvelles autres RFN (Md€)
+- **Titre** : Tableau n° 26 :  mesures nouvelles autres RFN (Md€)
 
 | Mesure nouvelle | PLF 2022 | Proposition |
 | --- | --- | --- |
@@ -1549,9 +1497,9 @@ Tableau n° 26 :  mesures nouvelles autres RFN (Md€)
 | Baisse des impôts de production : effet dégrèvement barémique | \+0,1 | \+0,1 |
 | Baisse des impôts de production : abaissement du taux de plafonnement de la CET | \+0,6 | \+0,4 |
 | Total | -3,6 | -5,3 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Au total en exécution, les autres recettes fiscales nettes diminuent de 3,6 Md€ entre 2020 et 2021. Cette baisse résulte des mesures nouvelles et de transfert qui pèsent pour 5,3 Md€ sur ces autres impôts, tandis que leur croissance spontanée est globalement positive (+1,8 Md€, soit +3,1 %). Elle résulte d’évolutions en sens diverses.
 
@@ -1564,10 +1512,8 @@ A contrario, les droits de succession augmentent spontanément (+4,8 %), tirés 
 <!-- p. 57 -->
 <!-- entete-page: ANNEXES 57 -->
 
-###### Tableau n° 27 : principales autres recettes fiscales (en Md€ sauf indication contraire)
-
 <!-- tableau id=p057-t202 pages=57 -->
-Tableau n° 27 :  principales autres recettes fiscales (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 27 :  principales autres recettes fiscales (en Md€ sauf indication contraire)
 
 | Libellé | 2021 | 2021 | 2022 | 2022 |  | Évolution spontanée › En Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1584,19 +1530,17 @@ Tableau n° 27 :  principales autres recettes fiscales (en Md€ sauf indication
 | (hors paris sportifs) |  |  |  |  |  |  |  |  |
 | Prélèvements sur le produit des jeux dans les casinos |  | 0,4 |  | 0,9 |  | \+0,5 |  | \+121,7 % |
 | Total |  | 56,9 |  | 53,4 |  | 1,8 |  | \+3,1 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Enfin, les remboursements et dégrèvements d’impôts d’État diminuent sous l’effet de la baisse des remboursements opérés dans le cadre du contentieux de série Précompte et OPCVM.
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Tableau n° 28 : autres recettes fiscales nettes (en Md€ sauf indication contraire)
-
 <!-- tableau id=p058-t133 pages=58 -->
-Tableau n° 28 :  autres recettes fiscales nettes (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 28 :  autres recettes fiscales nettes (en Md€ sauf indication contraire)
 
 |  | 2021 | 2021 | 2022 | 2022 |  | Évolution › Md€ | Évolution | Évolution › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1604,9 +1548,9 @@ Tableau n° 28 :  autres recettes fiscales nettes (en Md€ sauf indication cont
 | Remboursements et dégrèvement des autres impôts d'État (2) | 8,1 |  | 7,5 |  | -0,6 |  | -7,3 % |  |
 | Remboursements et dégrèvement d'impôts locaux (3) | 8,1 |  | 7,0 |  | -1,1 |  | -13,8 % |  |
 | Autres recettes fiscales nettes = (1) - (2) - (3) |  | 56,9 |  | 53,4 |  | -3,6 |  | -6,2 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance Note bene : les remboursements et dégrèvements d’impôts d’État excluent les remboursements et dégrèvements sur la TVA, l’IR, l’IS et la TICPE.
+- **Source** : ministère de l’économie, des finances et de la relance Note bene : les remboursements et dégrèvements d’impôts d’État excluent les remboursements et dégrèvements sur la TVA, l’IR, l’IS et la TICPE.
+<!-- /tableau -->
 
 ###### Graphique n° 14 : recettes budgétaires tirées des « autres recettes fiscales » (Md€)
 

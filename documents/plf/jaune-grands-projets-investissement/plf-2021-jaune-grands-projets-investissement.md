@@ -354,10 +354,8 @@ Les projets peuvent être réalisés :
 
 - en maîtrise d’ouvrage publique (MOP), en substitution de plusieurs contrats de partenariat abandonnés en 2013 ; pour les sites bénéficiant d’une dotation non consomptible, le financement est assuré grâce à la souscription d’un emprunt auprès de la Banque européenne d’investissement et de la Caisse des dépôts et consignations.
 
-#### Tableau 1 : Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20214
-
 <!-- tableau id=p014-t473 pages=14 -->
-Tableau 1 : Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20214
+- **Titre** : Tableau 1 : Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20214
 
 | Mission › Défense Plan de relance Justice Sécurités Transformation et fonction publiques Culture Autres | CP ouverts en PLF 2021 Proportion des (Md€) investissements du BG › 12,95 71% 2,24 12% 0,96 5% 0,50 3% 0,34 2% 0,16 1% 1,0 4% |
 | --- | --- |
@@ -542,7 +540,7 @@ Les projets d’investissements ne concernent pas tous les ministères dans les 
 #### Tableau 2 : Nombre de projets d’investissement par ministère
 
 <!-- tableau id=p022-t282 pages=22 -->
-(Inventaire 2020 du SGPI)
+- **Titre** : (Inventaire 2020 du SGPI)
 
 | Ministère pilote | Nombre de fiches de l’inventaire › 2014 | Nombre de fiches de l’inventaire › 2015 | Nombre de fiches de l’inventaire › 2016 | Nombre de fiches de l’inventaire › 2017 | Nombre de fiches de l’inventaire › 2018 | Nombre de fiches de l’inventaire › 2019 | Nombre de fiches de l’inventaire › 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -581,7 +579,7 @@ L’interprétation des tableaux et graphiques qui suivent doit en effet intégr
 #### Tableau 3 : Nombre et coûts (en M€) des projets d’investissement par région et par domaine
 
 <!-- tableau id=p023-t142 pages=23 -->
-(Inventaire 2020 du SGPI)
+- **Titre** : (Inventaire 2020 du SGPI)
 
 |  | Coût total des projets (en M€) | Financement de l’Etat (en M€) | Nombre de projets | Aménagement | Autre immobilier | Culture | Energie | Hôpitaux | Immobilier ESR | Justice | Modernisation de l'Etat | Recherche | THD | transport | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -651,7 +649,7 @@ L’inventaire permet de repérer les évaluations disponibles en distinguant le
 #### Tableau 4 : Nombre de projets à l’étude bénéficiant d’une évaluation socio-économique
 
 <!-- tableau id=p025-t217 pages=25 -->
-(Inventaire 2020 du SGPI)
+- **Titre** : (Inventaire 2020 du SGPI)
 
 | Grand domaine | Evaluation socio-économique | Evaluation environnementale | Nombre de projets |
 | --- | --- | --- | --- |
@@ -722,7 +720,7 @@ Les autres secteurs présentent moins régulièrement des projets supérieurs à
 #### Tableau 5 : Répartition par domaine des contre-expertises réalisées 2013-2020
 
 <!-- tableau id=p028-t148 pages=28 -->
-(registre SGPI des contre-expertises)
+- **Titre** : (registre SGPI des contre-expertises)
 
 | Projets contre-expertisés | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2013-2020 | Montants (Mds €) | Dont financement Etat (Mds €) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -830,10 +828,8 @@ Le tableau 5 caractérise les projets dont l’évaluation socio-économique a d
 <!-- p. 31 -->
 <!-- entete-page: PLF 2021 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES DES PROJETS Évaluation des grands projets d’investissements publics 31 -->
 
-#### Tableau 6 : Les contre-expertises organisées par le SGPI de juillet 2018 à juillet 2019
-
 <!-- tableau id=p031-t134 pages=31 -->
-Tableau 6 : Les contre-expertises organisées par le SGPI de juillet 2018 à juillet 2019
+- **Titre** : Tableau 6 : Les contre-expertises organisées par le SGPI de juillet 2018 à juillet 2019
 
 | Nom du projet | Domaine | Dossier adressé au SGPI par : | Valeur actuelle nette (M€) | Coût total (M€) | Mode de réalisation | Financement Etat (M€) | Date de l'avis du SGPI | Avis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

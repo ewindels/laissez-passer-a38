@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# Pespectives éco_vue d'ensemble
-
 <!-- tableau id=p001-t002 feuille="Pespectives éco_vue d'ensemble" plage=B2:J70 -->
-Pespectives éco_vue d'ensemble
+- **Titre** : Pespectives éco_vue d'ensemble
 
 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2022 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2023 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › 2024 | Tableau 1 : Prévisions économiques 2023-2024 (variations annuelles en volume en % sauf indication contraire) › Cumul 2019/2024 |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -95,7 +93,7 @@ Pespectives éco_vue d'ensemble
 # Perspectives éco_Fiche1
 
 <!-- tableau id=p002-t003 feuille="Perspectives éco_Fiche1 " plage=B3:G15 -->
-Tableau 1 : Evolution du PIB (moyenne annuelle, en %)
+- **Titre** : Tableau 1 : Evolution du PIB (moyenne annuelle, en %)
 
 |  | 2021 › Observé | 2022 › Observé | 2023 › Prévisions | 2024 › Prévisions | Niveau 2024/2019 › Prévisions |
 | --- | --- | --- | --- | --- | --- |
@@ -123,7 +121,7 @@ Sources : FMI (Perspectives économiques mondiales, juillet 2023), Commission eu
 Tableau 1 : Principaux soldes du compte des transactions courantes
 
 <!-- tableau id=p003-t004 feuille="Perspectives éco_Fiche 4 " plage=B4:F17 -->
-de la balance des paiements (soldes, Md€ courants)
+- **Titre** : de la balance des paiements (soldes, Md€ courants)
 
 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -151,7 +149,7 @@ Sources : Banque de France, Douanes, prévisions PLF 2024.
 Tableau 1 : Prévisions d’emploi 2023-2024
 
 <!-- tableau id=p004-t004 feuille="Perspectives éco_Fiche 5 " plage=B4:F10 -->
-(en glissement annuel, en milliers)*
+- **Titre** : (en glissement annuel, en milliers)*
 
 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -161,14 +159,14 @@ Tableau 1 : Prévisions d’emploi 2023-2024
 | Total Salariés | 875 | 355 | 175 | 175 |
 | Non-salariés | 225 | 100 | 20 | 20 |
 | Emploi total | 1 100 | 455 | 195 | 195 |
-<!-- /tableau -->
 
-Sources : Estel (Insee), prévisions DG Trésor pour le PLF 2024. Champ France entière. *Les données d’emploi étant présentées en arrondi, la somme des lignes d’une colonne peut ne pas coïncider avec le total indiqué.
+- **Source** : Estel (Insee), prévisions DG Trésor pour le PLF 2024. Champ France entière. *Les données d’emploi étant présentées en arrondi, la somme des lignes d’une colonne peut ne pas coïncider avec le total indiqué.
+<!-- /tableau -->
 
 Tableau 2 : Prévisions d’emploi 2023-2024
 
 <!-- tableau id=p004-t015 feuille="Perspectives éco_Fiche 5 " plage=B15:F21 -->
-(en variation de moyenne annuelle, en milliers)*
+- **Titre** : (en variation de moyenne annuelle, en milliers)*
 
 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -178,16 +176,16 @@ Tableau 2 : Prévisions d’emploi 2023-2024
 | Total Salariés | 640 | 620 | 270 | 135 |
 | Non-salariés | 145 | 165 | 60 | 20 |
 | Emploi total | 780 | 780 | 330 | 155 |
-<!-- /tableau -->
 
-Sources : Estel (Insee), prévisions DG Trésor pour le PLF 2024. Champ France entière. *Les données d’emploi étant présentées en arrondi, la somme des lignes d’une colonne peut ne pas coïncider avec le total indiqué.
+- **Source** : Estel (Insee), prévisions DG Trésor pour le PLF 2024. Champ France entière. *Les données d’emploi étant présentées en arrondi, la somme des lignes d’une colonne peut ne pas coïncider avec le total indiqué.
+<!-- /tableau -->
 
 # Perspectives éco_Fiche 6
 
 Tableau 1 : Évolution de l'indice des prix
 
 <!-- tableau id=p005-t004 feuille="Perspectives éco_Fiche 6" plage=B4:G19 -->
-à la consommation par grands postes
+- **Titre** : à la consommation par grands postes
 
 | Moyenne annuelle (en %) | Moyenne 2010-2019 (en %) | 2022 | 2023 | 2024 | Pondération 2023 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -205,9 +203,9 @@ Tableau 1 : Évolution de l'indice des prix
 | Salaire moyen par tête (SPMT) « économique » dans les branches marchandes non agricoles (BMNA) | 3,7 | 5,1 | 3,1 |  |  |
 | Salaire moyen par tête (SPMT) « brut » dans les branches marchandes non agricoles (BMNA) | 5,6 | 5,3 | 3,1 |  |  |
 | Indice des prix à la consommation | 5,2 | 4,9 | 2,6 |  |  |
-<!-- /tableau -->
 
-Sources : Insee, prévisions PLF 2024.
+- **Source** : Insee, prévisions PLF 2024.
+<!-- /tableau -->
 
 # Perspectives éco_Fiche 7
 
@@ -316,7 +314,7 @@ Sources : Insee, prévisions PLF 2024.
 # Finances publiques
 
 <!-- tableau id=p007-t003 feuille="Finances publiques" plage=B3:E8 -->
-Tableau 1 : Solde public par sous-secteur
+- **Titre** : Tableau 1 : Solde public par sous-secteur
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -331,7 +329,7 @@ Tableau 1 : Solde public par sous-secteur
 *Y compris reprise de dette SNCF Réseau en 2022 (10 Md€), opération neutre pour les administrations publiques dans leur en-semble car en dépenses côté État et en miroir en recettes côté ODAC. Hors cette opération, en 2022, le solde de l’État serait de -5,3 % du PIB et le solde des ODAC serait de 0,1 %.
 
 <!-- tableau id=p007-t013 feuille="Finances publiques" plage=B13:E25 -->
-Tableau 2 : Solde structurel
+- **Titre** : Tableau 2 : Solde structurel
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -353,7 +351,7 @@ Tableau 2 : Solde structurel
 * en % du PIB nominal.
 
 <!-- tableau id=p007-t031 feuille="Finances publiques" plage=B31:G57 -->
-**Mesures nouvelles en PO, brutes des CI et hors mesures ponctuelles et temporaires.
+- **Titre** : **Mesures nouvelles en PO, brutes des CI et hors mesures ponctuelles et temporaires.
 
 | Tableau 3 : Chiffres-clés | Tableau 3 : Chiffres-clés | Tableau 3 : Chiffres-clés | Tableau 3 : Chiffres-clés |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -384,7 +382,7 @@ Tableau 2 : Solde structurel
 <!-- /tableau -->
 
 <!-- tableau id=p007-t064 feuille="Finances publiques" plage=B64:G67 -->
-Tableau 5 : Décomposition des mesures du plan France Relance entre 2020 et 2022
+- **Titre** : Tableau 5 : Décomposition des mesures du plan France Relance entre 2020 et 2022
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -395,7 +393,7 @@ Tableau 5 : Décomposition des mesures du plan France Relance entre 2020 et 2022
 <!-- /tableau -->
 
 <!-- tableau id=p007-t072 feuille="Finances publiques" plage=B72:F94 -->
-Tableau 6 : Impact sur le solde public des mesures de soutien pour faire face à l’inflation (en effet dépense, en Md€)
+- **Titre** : Tableau 6 : Impact sur le solde public des mesures de soutien pour faire face à l’inflation (en effet dépense, en Md€)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -427,7 +425,7 @@ Tableau 6 : Impact sur le solde public des mesures de soutien pour faire face à
 ** L’économie indiquée est en écart entre le niveau de charges de SPE à date et celui prévu par la CRE en juillet 2021, avant la mise en place des boucliers tarifaires (8,0 Md€ en 2021, 8,8 Md€ pour 2022, supposé constant en 2023 et 2024)
 
 <!-- tableau id=p007-t101 feuille="Finances publiques" plage=B101:I119 -->
-Tableau 7 : Trajectoire pluriannuelle de finances publiques
+- **Titre** : Tableau 7 : Trajectoire pluriannuelle de finances publiques
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -455,7 +453,7 @@ Tableau 7 : Trajectoire pluriannuelle de finances publiques
 * en % du PIB potentiel.
 
 <!-- tableau id=p007-t125 feuille="Finances publiques" plage=B125:H132 -->
-Tableau 8 : Scénario à législation et pratiques inchangées
+- **Titre** : Tableau 8 : Scénario à législation et pratiques inchangées
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -470,7 +468,7 @@ Tableau 8 : Scénario à législation et pratiques inchangées
 <!-- /tableau -->
 
 <!-- tableau id=p007-t137 feuille="Finances publiques" plage=B137:E149 -->
-Tableau 9 : Décomposition du solde public 2022-2024
+- **Titre** : Tableau 9 : Décomposition du solde public 2022-2024
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -494,7 +492,7 @@ Tableau 9 : Décomposition du solde public 2022-2024
 **Mesures nouvelles en PO, brutes des CI et hors mesures ponctuelles et temporaires.
 
 <!-- tableau id=p007-t157 feuille="Finances publiques" plage=B157:E165 -->
-Tableau 10 : Mesures retenues comme ponctuelles et temporaires
+- **Titre** : Tableau 10 : Mesures retenues comme ponctuelles et temporaires
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -507,14 +505,14 @@ Tableau 10 : Mesures retenues comme ponctuelles et temporaires
 | Dont intérêts des contentieux fiscaux de série | -0,2 | -0,1 | -0,2 |
 | Dont sinistralité des prêts garantis par l’État | -1,5 | -2,1 | -1,6 |
 | Dont sinistralité BEI | 0,0 | -0,3 | -0,2 |
-<!-- /tableau -->
 
-Note de lecture : L’inscription des montants dans ce tableau ne préjuge pas de l’issue des contentieux, mais reflète une volonté d’apurer le solde structurel de décisions de justice exceptionnelles et imprévisibles dans les projections pluriannuelles de finances publiques. En outre, les montants affichés sont susceptibles de changer avec les jugements définitifs.
+- **Lecture** : L’inscription des montants dans ce tableau ne préjuge pas de l’issue des contentieux, mais reflète une volonté d’apurer le solde structurel de décisions de justice exceptionnelles et imprévisibles dans les projections pluriannuelles de finances publiques. En outre, les montants affichés sont susceptibles de changer avec les jugements définitifs.
+<!-- /tableau -->
 
 (a) Voir l’annexe 3 du rapport annexé au projet de loi de programmation des finances publiques 2023-2027, qui expose la doctrine employée en matière de classification des mesures ponctuelles et temporaires.
 
 <!-- tableau id=p007-t172 feuille="Finances publiques" plage=B172:E182 -->
-Tableau 11 : Dépense publique hors crédits d’impôt
+- **Titre** : Tableau 11 : Dépense publique hors crédits d’impôt
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -532,7 +530,7 @@ Tableau 11 : Dépense publique hors crédits d’impôt
 <!-- /tableau -->
 
 <!-- tableau id=p007-t186 feuille="Finances publiques" plage=B186:E191 -->
-Tableau 12 :  Décomposition par sous-secteur de la dynamique de la dépense hors crédits d’impôts, à champ constant *
+- **Titre** : Tableau 12 :  Décomposition par sous-secteur de la dynamique de la dépense hors crédits d’impôts, à champ constant *
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -549,7 +547,7 @@ Tableau 12 :  Décomposition par sous-secteur de la dynamique de la dépense ho
 ** Hors transferts entre administrations publiques
 
 <!-- tableau id=p007-t197 feuille="Finances publiques" plage=B197:H200 -->
-Tableau 13 : Trajectoire des dépenses des administrations publiques
+- **Titre** : Tableau 13 : Trajectoire des dépenses des administrations publiques
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -561,7 +559,7 @@ Tableau 13 : Trajectoire des dépenses des administrations publiques
 *hors crédit d’impôt, hors transferts, à champ constant
 
 <!-- tableau id=p007-t205 feuille="Finances publiques" plage=B205:G215 -->
-Tableau 14 : Évolutions de l’agrégat de la règle en dépense défini par la Commission européenne
+- **Titre** : Tableau 14 : Évolutions de l’agrégat de la règle en dépense défini par la Commission européenne
 
 |  | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -580,7 +578,7 @@ Tableau 14 : Évolutions de l’agrégat de la règle en dépense défini par la
 *Prévisions sous-jacentes au projet de LPFP du Gouvernement mis à jour
 
 <!-- tableau id=p007-t220 feuille="Finances publiques" plage=B220:I282 -->
-Tableau 15 : Principales mesures en prélèvements obligatoires entre 2018 et 2024 **
+- **Titre** : Tableau 15 : Principales mesures en prélèvements obligatoires entre 2018 et 2024 **
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -654,7 +652,7 @@ Tableau 15 : Principales mesures en prélèvements obligatoires entre 2018 et 20
 ** Hors mesure de périmètre de France Compétences
 
 <!-- tableau id=p007-t288 feuille="Finances publiques" plage=B288:E302 -->
-Tableau 16 : Prélèvements obligatoires par sous-secteurs
+- **Titre** : Tableau 16 : Prélèvements obligatoires par sous-secteurs
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -675,7 +673,7 @@ Tableau 16 : Prélèvements obligatoires par sous-secteurs
 <!-- /tableau -->
 
 <!-- tableau id=p007-t306 feuille="Finances publiques" plage=B306:H313 -->
-Tableau 18 : Évolution du taux de prélèvements obligatoires en 2023
+- **Titre** : Tableau 18 : Évolution du taux de prélèvements obligatoires en 2023
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -690,7 +688,7 @@ Tableau 18 : Évolution du taux de prélèvements obligatoires en 2023
 <!-- /tableau -->
 
 <!-- tableau id=p007-t317 feuille="Finances publiques" plage=B317:H324 -->
-Tableau 19 : Évolution du taux de prélèvements obligatoires en 2024
+- **Titre** : Tableau 19 : Évolution du taux de prélèvements obligatoires en 2024
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -704,8 +702,9 @@ Tableau 19 : Évolution du taux de prélèvements obligatoires en 2024
 | - Mesures de transfert | 0,0 % | 0,0 % | 0,0 % | 0,0 % | 0,0 % | 0,0 % |
 <!-- /tableau -->
 
-<!-- tableau id=p007-t329 feuille="Finances publiques" plage=B329:H356 unite="(en Md€)" -->
-Tableau 20 : Impôts de production payés par les entreprises non financières (ENF) (2020-2022) *
+<!-- tableau id=p007-t329 feuille="Finances publiques" plage=B329:H356 -->
+- **Titre** : Tableau 20 : Impôts de production payés par les entreprises non financières (ENF) (2020-2022) *
+- **Unité** : (en Md€)
 
 | Valeur ajoutée brute (B1g) | (en Md€) › 2020 › 1 302,2 | (en Md€) › 2021 › 1 419,2 | (en Md€) › 2022 › 1 533,3 | (en % de la VA) › 2020 › 100 % | (en % de la VA) › 2021 › 100 % | (en % de la VA) › 2022 › 100 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -756,7 +755,7 @@ Résultats liasses 2019 à législation 2019
 par taille d'entreprise
 
 <!-- tableau id=p007-t366 feuille="Finances publiques" plage=B366:G383 -->
-(en points du résultat d'exploitation)
+- **Titre** : (en points du résultat d'exploitation)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -776,14 +775,14 @@ par taille d'entreprise
 | Crédit d'impôt recherche (CIR) | -2,5 | -3,6 | -3,9 | -5,4 | -4,3 |
 | Crédit d'impôt compétitivité emploi (CICE) | -20,5 | -13,4 | -8,5 | -6,2 | -9,8 |
 | TAUX IMPLICITE (toutes entreprises) après crédits d'impôt | 10,8 | 19,9 | 21,3 | 17,1 | 18,4 |
+
+- **Source** : déclarations fiscales 2019
+- **Lecture** : - Le taux implicite sur le champ des entreprises non financières bénéficiaires rapporte l’impôt sur les sociétés dû, calculé avant imputation de crédits d’impôts et des déficits passés, au résultat d’exploitation, sur le champ des seules entreprises dont le résultat d’exploitation est positif ; - Le taux implicite sur le champ de l’ensemble des entreprises non financières rapporte l’impôt sur les sociétés dû, calculé avant imputation de crédits d’impôts mais une fois tenu compte de l’imputation des déficits passés, au résultat d’exploitation, sur le champ de l’ensemble des entreprises non fi-nancières ; - La dernière ligne retrace le même agrégat mais après imputation et restitutions de CICE et de CIR.
 <!-- /tableau -->
 
-Source : déclarations fiscales 2019
-
-Note de lecture : -	Le taux implicite sur le champ des entreprises non financières bénéficiaires rapporte l’impôt sur les sociétés dû, calculé avant imputation de crédits d’impôts et des déficits passés, au résultat d’exploitation, sur le champ des seules entreprises dont le résultat d’exploitation est positif ; -	Le taux implicite sur le champ de l’ensemble des entreprises non financières rapporte l’impôt sur les sociétés dû, calculé avant imputation de crédits d’impôts mais une fois tenu compte de l’imputation des déficits passés, au résultat d’exploitation, sur le champ de l’ensemble des entreprises non fi-nancières ; -	La dernière ligne retrace le même agrégat mais après imputation et restitutions de CICE et de CIR.
-
-<!-- tableau id=p007-t391 feuille="Finances publiques" plage=B391:F418 unite="En Md€" -->
-Tableau 22 : Solde budgétaire
+<!-- tableau id=p007-t391 feuille="Finances publiques" plage=B391:F418 -->
+- **Titre** : Tableau 22 : Solde budgétaire
+- **Unité** : En Md€
 
 | En Md€ | Exécution 2022 | LFI 2023 | Révisé 2023 | PLF 2024 |
 | --- | --- | --- | --- | --- |
@@ -814,7 +813,7 @@ Tableau 22 : Solde budgétaire
 <!-- /tableau -->
 
 <!-- tableau id=p007-t425 feuille="Finances publiques" plage=B425:E431 -->
-Tableau 24 : Niveaux des recettes fiscales nettes
+- **Titre** : Tableau 24 : Niveaux des recettes fiscales nettes
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -825,12 +824,12 @@ Tableau 24 : Niveaux des recettes fiscales nettes
 | Taxe sur la valeur ajoutée nette | 100,8 | 96,3 | 100,4 |
 | Autre recettes fiscales nettes | 60,3 | 67,4 | 66,3 |
 | Recettes fiscales nettes | 330,3 | 332,1 | 349,4 |
+
+- **Note** : pour permettre la comparaison entre les différents exercices, l’exécution 2022 n’intègre pas les remboursements et dégrèvements d’impôts locaux (P201).
 <!-- /tableau -->
 
-Note : pour permettre la comparaison entre les différents exercices, l’exécution 2022 n’intègre pas les remboursements et dégrèvements d’impôts locaux (P201).
-
 <!-- tableau id=p007-t437 feuille="Finances publiques" plage=B437:D443 -->
-Tableau 25 : Mesures nouvelles et de transfert
+- **Titre** : Tableau 25 : Mesures nouvelles et de transfert
 
 |  |  |  |
 | --- | --- | --- |
@@ -844,7 +843,7 @@ Tableau 25 : Mesures nouvelles et de transfert
 <!-- /tableau -->
 
 <!-- tableau id=p007-t447 feuille="Finances publiques" plage=B447:E450 -->
-Tableau 26 : Élasticité des recettes fiscales nettes
+- **Titre** : Tableau 26 : Élasticité des recettes fiscales nettes
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -856,7 +855,7 @@ Tableau 26 : Élasticité des recettes fiscales nettes
 Tableau 27 : Contributions des principaux impôts à l’évolution
 
 <!-- tableau id=p007-t455 feuille="Finances publiques" plage=B455:E467 -->
-spontanée des recettes fiscales nettes
+- **Titre** : spontanée des recettes fiscales nettes
 
 |  | Niveau 2022 (en Md€) | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -876,7 +875,7 @@ spontanée des recettes fiscales nettes
 * Dont reprise de dette SNCF Réseau en 2022 (10,0 Md€), opération neutre pour les administrations publiques en raison d’une opération symétrique sur l’État
 
 <!-- tableau id=p007-t472 feuille="Finances publiques" plage=B472:G481 -->
-Tableau 29 : Dépenses des administrations publiques locales
+- **Titre** : Tableau 29 : Dépenses des administrations publiques locales
 
 |  | Niveaux 2021 › Md€ | % | Évolution › 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -895,7 +894,7 @@ Tableau 29 : Dépenses des administrations publiques locales
 ** Évolution des dépenses de fonctionnement des collectivités locales à champ constant, retraitées en 2022 et en 2023 de la recentralisation du RSA des départements volontaires (loi n°2022-217 du 21 février 2022 relative à la différenciation, la décen-tralisation, la déconcentration et portant diverses mesures de simplification de l'action publique locale).
 
 <!-- tableau id=p007-t487 feuille="Finances publiques" plage=B487:E492 -->
-Tableau 30 : Synthèse du compte des administrations de sécurité sociale (ASSO)
+- **Titre** : Tableau 30 : Synthèse du compte des administrations de sécurité sociale (ASSO)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -905,14 +904,14 @@ Tableau 30 : Synthèse du compte des administrations de sécurité sociale (ASS
 | dont évolution des prestations | 2,6 | 3,7 | 4,8 |
 | Évolution des recettes | 7,2 | 5,1 | 3,7 |
 | dont évolution des cotisations sociales | 6,6 | 5,4 | 3,9 |
-<!-- /tableau -->
 
-Note : Soldes, recettes et dépenses en comptabilité nationale
+- **Note** : Soldes, recettes et dépenses en comptabilité nationale
+<!-- /tableau -->
 
 L’évolution des cotisations sociales présentée ici est brute de la sinistralité mais inclut les cotisations sociales imputées.
 
 <!-- tableau id=p007-t498 feuille="Finances publiques" plage=B498:D519 -->
-Tableau 31 : Solde, recettes et dépenses des administrations de sécurité sociale (ASSO)
+- **Titre** : Tableau 31 : Solde, recettes et dépenses des administrations de sécurité sociale (ASSO)
 
 |  |  |  |
 | --- | --- | --- |
@@ -949,7 +948,7 @@ Notes de lecture :
 -         De même, les recettes et dépenses du RG+FSV ne sont pas consolidées (des transferts internes entre caisses du RG et FSV), contrairement, par exemple, à la CCSS. Ce retraitement, ou son absence, n’a cependant là non plus aucun effet sur le solde total RG+FSV.
 
 <!-- tableau id=p007-t527 feuille="Finances publiques" plage=B527:E535 -->
-Tableau 32 : Prévision d’évolution du ratio d’endettement des administrations publiques
+- **Titre** : Tableau 32 : Prévision d’évolution du ratio d’endettement des administrations publiques
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -962,12 +961,12 @@ Tableau 32 : Prévision d’évolution du ratio d’endettement des administrat
 | Écart au solde stabilisant le ratio d’endettement (5) = (3) - (4) | -1,1 | -2,2 | 0,2 |
 | Flux de créances (6) | 0,0 | 0,1 | -0,1 |
 | Variation du ratio d’endettement (7) = (5) +(6) | -1,1 | -2,1 | 0,1 |
+
+- **Lecture** : la variation de la dette en points de PIB résulte de deux contributions : d’une part, de l’écart entre le solde public effectif et le solde stabilisant la dette (5) et, d’autre part, des flux de créances de l’année (6), notamment des acquisitions nettes d’actifs telles que les prises de participation ou les prêts à des entités hors du secteur des administrations publiques, ou les variations de la trésorerie de l’État. Les concepts utilisés ici correspondent à ceux utilisés dans les traités européens : la dette est ainsi une dette brute, consolidée entre sous-secteurs, en valeur nominale.
 <!-- /tableau -->
 
-Lecture : la variation de la dette en points de PIB résulte de deux contributions : d’une part, de l’écart entre le solde public effectif et le solde stabilisant la dette (5) et, d’autre part, des flux de créances de l’année (6), notamment des acquisitions nettes d’actifs telles que les prises de participation ou les prêts à des entités hors du secteur des administrations publiques, ou les variations de la trésorerie de l’État. Les concepts utilisés ici correspondent à ceux utilisés dans les traités européens : la dette est ainsi une dette brute, consolidée entre sous-secteurs, en valeur nominale.
-
 <!-- tableau id=p007-t542 feuille="Finances publiques" plage=B542:E548 -->
-Tableau 33 : Prévision d’évolution du ratio d’endettement par sous-secteur des administrations publiques
+- **Titre** : Tableau 33 : Prévision d’évolution du ratio d’endettement par sous-secteur des administrations publiques
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -983,7 +982,7 @@ Tableau 33 : Prévision d’évolution du ratio d’endettement par sous-secteur
 Tableau 34 : Comparaison de la trajectoire avec les prévisions de printemps 2022
 
 <!-- tableau id=p007-t556 feuille="Finances publiques" plage=B556:E564 -->
-de la Commission européenne
+- **Titre** : de la Commission européenne
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1003,7 +1002,7 @@ de la Commission européenne
 Tableau 1 : Ressources et emplois de biens et services -
 
 <!-- tableau id=p008-t004 feuille="Annexe macro" plage=B4:F25 -->
-Produit intérieur brut et composantes
+- **Titre** : Produit intérieur brut et composantes
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1046,7 +1045,7 @@ Variation annuelle
 Variation annuelle
 
 <!-- tableau id=p008-t032 feuille="Annexe macro" plage=B32:E44 -->
-RESSOURCES
+- **Titre** : RESSOURCES
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1066,7 +1065,7 @@ RESSOURCES
 <!-- /tableau -->
 
 <!-- tableau id=p008-t048 feuille="Annexe macro" plage=B48:E59 -->
-Tableau 3 : Capacité de financement
+- **Titre** : Tableau 3 : Capacité de financement
 
 |  | 2022 en % PIB | 2023 en % PIB | 2024 en % PIB |
 | --- | --- | --- | --- |
@@ -1085,7 +1084,7 @@ Tableau 3 : Capacité de financement
 (*) Au sens de Maastricht.
 
 <!-- tableau id=p008-t064 feuille="Annexe macro" plage=B64:E72 -->
-Tableau 4 : Commerce extérieur de la France
+- **Titre** : Tableau 4 : Commerce extérieur de la France
 
 |  | 2022 › Niveau en Md€ | 2023 › Niveau en Md€ | 2024 › Niveau en Md€ |
 | --- | --- | --- | --- |
@@ -1099,7 +1098,7 @@ Tableau 4 : Commerce extérieur de la France
 <!-- /tableau -->
 
 <!-- tableau id=p008-t076 feuille="Annexe macro" plage=B76:F94 -->
-Tableau 5 : Sociétés non financières - Données détaillées
+- **Titre** : Tableau 5 : Sociétés non financières - Données détaillées
 
 |  | 2022 › Niveau en Md€ | 2022 › Variation annuelle | 2023 › Variation annuelle | 2024 › Variation annuelle |
 | --- | --- | --- | --- | --- |
@@ -1141,7 +1140,7 @@ Variation annuelle
 Variation annuelle
 
 <!-- tableau id=p008-t102 feuille="Annexe macro" plage=B102:F117 -->
-RESSOURCES
+- **Titre** : RESSOURCES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1162,7 +1161,7 @@ RESSOURCES
 <!-- /tableau -->
 
 <!-- tableau id=p008-t121 feuille="Annexe macro" plage=B121:F131 -->
-Tableau 7 : Ménages - Du revenu à la capacité de financement
+- **Titre** : Tableau 7 : Ménages - Du revenu à la capacité de financement
 
 |  | 2022 › Niveau en Md€ | 2022 › Variation annuelle | 2023 › Variation annuelle | 2024 › Variation annuelle |
 | --- | --- | --- | --- | --- |
@@ -1178,7 +1177,7 @@ Tableau 7 : Ménages - Du revenu à la capacité de financement
 <!-- /tableau -->
 
 <!-- tableau id=p008-t135 feuille="Annexe macro" plage=B135:E143 -->
-Tableau 8 : Environnement international – principaux chiffres
+- **Titre** : Tableau 8 : Environnement international – principaux chiffres
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -1193,7 +1192,7 @@ Tableau 8 : Environnement international – principaux chiffres
 <!-- /tableau -->
 
 <!-- tableau id=p008-t147 feuille="Annexe macro" plage=B147:F165 -->
-Tableau 9 : Environnement international – prévisions de croissance du PIB
+- **Titre** : Tableau 9 : Environnement international – prévisions de croissance du PIB
 
 |  | 2022 › Niveau * (Md USD) | 2022 › Variation annuelle | 2023 › Variation annuelle | 2024 › Variation annuelle |
 | --- | --- | --- | --- | --- |
@@ -1215,7 +1214,7 @@ Tableau 9 : Environnement international – prévisions de croissance du PIB
 <!-- /tableau -->
 
 <!-- tableau id=p008-t169 feuille="Annexe macro" plage=B169:F180 -->
-Tableau 11 : Marché du travail
+- **Titre** : Tableau 11 : Marché du travail
 
 |  | 2022 › Niveau | 2022 › Variation annuelle | 2023 › Variation annuelle | 2024 › Variation annuelle |
 | --- | --- | --- | --- | --- |
@@ -1238,7 +1237,7 @@ Tableau 11 : Marché du travail
 (3) Productivité par tête (Pib volume / Emploi total).
 
 <!-- tableau id=p008-t187 feuille="Annexe macro" plage=B187:E196 -->
-Tableau 12 : Croissance effective et croissance potentielle
+- **Titre** : Tableau 12 : Croissance effective et croissance potentielle
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -1256,7 +1255,7 @@ Tableau 12 : Croissance effective et croissance potentielle
 # Annexe finances publiques
 
 <!-- tableau id=p009-t002 feuille="Annexe finances publiques" plage=B2:F19 -->
-Tableau 13. Cibles budgétaires par sous-secteur
+- **Titre** : Tableau 13. Cibles budgétaires par sous-secteur
 
 |  | Code SEC | 2022 › % du PIB | 2023 › % du PIB | 2024 › % du PIB |
 | --- | --- | --- | --- | --- |
@@ -1280,7 +1279,7 @@ Tableau 13. Cibles budgétaires par sous-secteur
 *Un signe positif correspond à des mesures exceptionnelles réduisant le déficit
 
 <!-- tableau id=p009-t023 feuille="Annexe finances publiques" plage=B23:F32 -->
-Tableau 14 : Évolution de la dette publique
+- **Titre** : Tableau 14 : Évolution de la dette publique
 
 |  | Code SEC | 2022 › % du PIB | 2023 › % du PIB | 2024 › % du PIB |
 | --- | --- | --- | --- | --- |
@@ -1297,7 +1296,7 @@ Tableau 14 : Évolution de la dette publique
 *Le taux d’intérêt apparent sur la dette correspond à la charge d’intérêt de l’année N exprimée en pourcentage de la dette publique de l’année N.
 
 <!-- tableau id=p009-t036 feuille="Annexe finances publiques" plage=B36:F38 -->
-Tableau 15 A : Engagements contingents
+- **Titre** : Tableau 15 A : Engagements contingents
 
 |  | Code SEC | 2022 › % du PIB | 2023 › % du PIB | 2024 › % du PIB |
 | --- | --- | --- | --- | --- |
@@ -1319,7 +1318,7 @@ d'adoption
 garantie
 
 <!-- tableau id=p009-t045 feuille="Annexe finances publiques" plage=B45:E51 -->
-maximum
+- **Titre** : maximum
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1335,7 +1334,7 @@ maximum
 Tableau 16 : Effort structurel par sous-secteur
 
 <!-- tableau id=p009-t056 feuille="Annexe finances publiques" plage=B56:E61 -->
-Administration publiques centrales
+- **Titre** : Administration publiques centrales
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -1347,7 +1346,7 @@ Administration publiques centrales
 <!-- /tableau -->
 
 <!-- tableau id=p009-t063 feuille="Annexe finances publiques" plage=B63:E68 -->
-Administrations publiques locales
+- **Titre** : Administrations publiques locales
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -1359,7 +1358,7 @@ Administrations publiques locales
 <!-- /tableau -->
 
 <!-- tableau id=p009-t070 feuille="Annexe finances publiques" plage=B70:E75 -->
-Administrations de sécurité sociale
+- **Titre** : Administrations de sécurité sociale
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -1373,7 +1372,7 @@ Administrations de sécurité sociale
 *Mesures de périmètre et transferts entre sous-secteurs
 
 <!-- tableau id=p009-t080 feuille="Annexe finances publiques" plage=B80:E91 -->
-Tableau 17 : Décomposition de l'ajustement structurel et de l'effort structurel
+- **Titre** : Tableau 17 : Décomposition de l'ajustement structurel et de l'effort structurel
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -1393,7 +1392,7 @@ Tableau 17 : Décomposition de l'ajustement structurel et de l'effort structurel
 Tableau 18 : Prévisions de recettes et dépenses des administrations
 
 <!-- tableau id=p009-t096 feuille="Annexe finances publiques" plage=B96:F117 -->
-publiques à "politique inchangée"
+- **Titre** : publiques à "politique inchangée"
 
 | Administrations publiques (S.13) | Code SEC | 2022 › % du PIB | 2023 › % du PIB | 2024 › % du PIB |
 | --- | --- | --- | --- | --- |
@@ -1417,14 +1416,14 @@ publiques à "politique inchangée"
 | 2.6. Formation brute de capital fixe | P.51 | 3,7 | 4,0 | 4,0 |
 | 2.7. Transferts en capital | D.9 | 1,6 | 1,7 | 1,6 |
 | 2.8 Autres |  | 4,5 | 4,3 | 4,0 |
-<!-- /tableau -->
 
-Note : dépense et recettes en SEC 2010 (y.c. compris crédits d'impôts pour la dépense et recettes brutes).
+- **Note** : dépense et recettes en SEC 2010 (y.c. compris crédits d'impôts pour la dépense et recettes brutes).
+<!-- /tableau -->
 
 *Prélèvement obligatoires net des crédits d’impôts et non bruts
 
 <!-- tableau id=p009-t122 feuille="Annexe finances publiques" plage=B122:F143 -->
-Tableau 19 : Prévisions de recettes et dépenses des administrations publiques
+- **Titre** : Tableau 19 : Prévisions de recettes et dépenses des administrations publiques
 
 | Administrations publiques (S.13) | Code SEC | 2022 › % du PIB | 2023 › % du PIB | 2024 › % du PIB |
 | --- | --- | --- | --- | --- |
@@ -1448,9 +1447,9 @@ Tableau 19 : Prévisions de recettes et dépenses des administrations publiques
 | 2.6. Formation brute de capital fixe | P.51 | 3,7 | 3,9 | 3,9 |
 | 2.7. Transferts en capital | D.9 | 1,6 | 1,7 | 1,6 |
 | 2.8 Autres |  | 4,5 | 4,2 | 4,0 |
-<!-- /tableau -->
 
-Note : dépense et recettes en SEC 2010 (y.c. compris crédits d'impôts pour la dépense et recettes brutes).
+- **Note** : dépense et recettes en SEC 2010 (y.c. compris crédits d'impôts pour la dépense et recettes brutes).
+<!-- /tableau -->
 
 *Prélèvement obligatoires net des crédits d’impôts et non bruts
 
@@ -1472,8 +1471,9 @@ niveau
 
 % du PIB
 
-<!-- tableau id=p009-t152 feuille="Annexe finances publiques" plage=B152:F162 unite="en Md€" -->
-en Md€
+<!-- tableau id=p009-t152 feuille="Annexe finances publiques" plage=B152:F162 -->
+- **Titre** : en Md€
+- **Unité** : en Md€
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1488,14 +1488,14 @@ en Md€
 | 9. Effet des mesures discrétionnaires en recettes (brut des CI, hors mesures ponctuelles et temporaires) | -10,9 | -0,4 | -0,3 | 0,0 |
 | 10. Hausses de recettes automatiquement prévues par la loi | 0,0 | 0,0 | 0,0 | 0,0 |
 | 11. Agrégat net règle en dépense (= 8-9-10) | 1477,5 | 56,0 | 54,2 | 53,4 |
-<!-- /tableau -->
 
-Note : le volet préventif du pacte de stabilité prévoit que la croissance en volume de la dépense des administra-tions publiques, nette des mesures nouvelles en recettes, doit, en fonction de la position du pays par rapport à son objectif de moyen terme (OMT), "ne pas dépasser un taux de référence [ou un taux inférieur pour les pays qui n'ont pas atteint leur OMT] pour la croissance potentielle du PIB à moyen terme, sauf si ce dépassement est com-pensé par des mesures discrétionnaires en matière de recettes" (Règlement 1466/97 amendé). Cette règle, qui s'insère dans une évaluation globale prenant pour référence le solde structurel, permet de se concentrer sur les composantes directement pilotables par le législateur au sein de l'ajustement structurel. En particulier, le champ considéré est la dépense des administrations publiques, hors charges d'intérêt et dépenses conjoncturelles de chômage, et nette des mesures nouvelles en recettes
+- **Note** : le volet préventif du pacte de stabilité prévoit que la croissance en volume de la dépense des administra-tions publiques, nette des mesures nouvelles en recettes, doit, en fonction de la position du pays par rapport à son objectif de moyen terme (OMT), "ne pas dépasser un taux de référence [ou un taux inférieur pour les pays qui n'ont pas atteint leur OMT] pour la croissance potentielle du PIB à moyen terme, sauf si ce dépassement est com-pensé par des mesures discrétionnaires en matière de recettes" (Règlement 1466/97 amendé). Cette règle, qui s'insère dans une évaluation globale prenant pour référence le solde structurel, permet de se concentrer sur les composantes directement pilotables par le législateur au sein de l'ajustement structurel. En particulier, le champ considéré est la dépense des administrations publiques, hors charges d'intérêt et dépenses conjoncturelles de chômage, et nette des mesures nouvelles en recettes
+<!-- /tableau -->
 
 Tableau 21 : Ensemble des mesures nouvelles en prélèvements
 
 <!-- tableau id=p009-t169 feuille="Annexe finances publiques" plage=B169:E269 -->
-obligatoires sur la période 2021-2023
+- **Titre** : obligatoires sur la période 2021-2023
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -1602,7 +1602,7 @@ obligatoires sur la période 2021-2023
 <!-- /tableau -->
 
 <!-- tableau id=p009-t273 feuille="Annexe finances publiques" plage=B273:E284 -->
-Tableau 22 : Dépenses des administrations publiques par fonction*
+- **Titre** : Tableau 22 : Dépenses des administrations publiques par fonction*
 
 | En % PIB | Code COFOG | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -1638,7 +1638,7 @@ Code SEC
 % PIB
 
 <!-- tableau id=p009-t292 feuille="Annexe finances publiques" plage=B292:F316 -->
-Solde public
+- **Titre** : Solde public
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1686,8 +1686,9 @@ Année 2023
 
 2e trimestre
 
-<!-- tableau id=p009-t326 feuille="Annexe finances publiques" plage=B326:E333 unite="En Md€" -->
-Capacité (+) / besoin (-) de financement
+<!-- tableau id=p009-t326 feuille="Annexe finances publiques" plage=B326:E333 -->
+- **Titre** : Capacité (+) / besoin (-) de financement
+- **Unité** : En Md€
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1743,8 +1744,9 @@ locales
 
 sociale
 
-<!-- tableau id=p009-t351 feuille="Annexe finances publiques" plage=B351:G400 unite="en milliards d'euros" -->
-en milliards d'euros
+<!-- tableau id=p009-t351 feuille="Annexe finances publiques" plage=B351:G400 -->
+- **Titre** : en milliards d'euros
+- **Unité** : en milliards d'euros
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1798,9 +1800,9 @@ en milliards d'euros
 | › 2020 | -7,8 | 0,9 | -0,1 | -2,0 | -9,0 |
 | › 2021 | -5,7 | -0,1 | 0,0 | -0,7 | -6,5 |
 | › 2022 | -5,7 | 0,5 | 0,0 | 0,4 | -4,8 |
-<!-- /tableau -->
 
-Source : Insee, base 2014 des comptes nationaux
+- **Source** : Insee, base 2014 des comptes nationaux
+<!-- /tableau -->
 
 Tableau 2 : Capacité (+) ou besoin (-) de financement des administrations de sécurité sociale
 
@@ -1842,8 +1844,9 @@ du chômage
 
 (4)
 
-<!-- tableau id=p009-t411 feuille="Annexe finances publiques" plage=B411:I448 unite="(en milliards d'euros et en points de PIB)" -->
-En points de PIB
+<!-- tableau id=p009-t411 feuille="Annexe finances publiques" plage=B411:I448 -->
+- **Titre** : En points de PIB
+- **Unité** : (en milliards d'euros et en points de PIB)
 
 | 1999 | Base 2014 › 0,4 › Base 2014 | Base 1995 des comptes nationaux › 0,0 › Base 2000 des comptes nationaux | Base 1995 des comptes nationaux › 0,0 › Base 2000 des comptes nationaux | Base 1995 des comptes nationaux › 0,1 › Base 2000 des comptes nationaux | Base 1995 des comptes nationaux › 0,1 › Base 2000 des comptes nationaux | Base 1995 des comptes nationaux › 0,0 › Base 2000 des comptes nationaux | Base 1995 des comptes nationaux › 0,0 › Base 2000 des comptes nationaux |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1882,9 +1885,9 @@ En points de PIB
 | ››› 2020 | -45,8 | 2,1 | -36,2 | -18,0 | -3,6 | 12,7 | -2,4 |
 | ››› 2021 | -17,2 | 7,1 | -28,8 | -8,0 | 4,6 | 8,2 | 0,3 |
 | ››› 2022 | 10,0 | -0,5 | -19,6 | 3,6 | 8,5 | 17,9 | 0,4 |
-<!-- /tableau -->
 
-Source : Insee, bases 2014, 2010, 2005, 2000 et 1995 des comptes nationaux.
+- **Source** : Insee, bases 2014, 2010, 2005, 2000 et 1995 des comptes nationaux.
+<!-- /tableau -->
 
 (1) À l'occasion du passage à la base 2005, la Caisse d'amortissement de la dette sociales (Cades) et le Fonds de réserve pour les retraites (FRR), précédemment classés dans le sous-secteur des organismes divers d'administration centrale (ODAC), ont été reclassés dans le sous-secteur des administrations de sécurité sociale (Fonds spéciaux).
 
@@ -1976,8 +1979,9 @@ D63 partie)
 
 (D62 + D63 partie)
 
-<!-- tableau id=p009-t465 feuille="Annexe finances publiques" plage=B465:S499 unite="en milliards d'euros" -->
-en milliards d'euros
+<!-- tableau id=p009-t465 feuille="Annexe finances publiques" plage=B465:S499 -->
+- **Titre** : en milliards d'euros
+- **Unité** : en milliards d'euros
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2016,9 +2020,9 @@ en milliards d'euros
 | › 2020 | 61,3 | 5,3 | 13,1 | 28,7 | 1,3 | 3,7 | 24,4 | 1,1 | 5,6 | 1,1 | 4,3 | 11,6 | 2,2 | 3,6 | 2,1 | 28,6 | 21,7 |
 | › 2021 | 59,1 | 5,2 | 12,6 | 26,9 | 1,4 | 3,6 | 22,7 | 1,1 | 5,2 | 1,2 | 4,3 | 11,2 | 2,2 | 3,5 | 2,1 | 27,3 | 20,8 |
 | › 2022 | 58,3 | 5,2 | 12,4 | 25,8 | 1,9 | 3,7 | 23,1 | 1,2 | 5,2 | 1,7 | 4,2 | 11,2 | 2,2 | 3,5 | 2,2 | 26,7 | 20,2 |
-<!-- /tableau -->
 
-Source : Insee, base 2014 des comptes nationaux, calculs DG Trésor
+- **Source** : Insee, base 2014 des comptes nationaux, calculs DG Trésor
+<!-- /tableau -->
 
 Total des postes de l'État, des ODAC, des APUL et des ASSO consolidés au niveau des APU
 
@@ -2081,7 +2085,7 @@ sociales (6)
 ajoutée
 
 <!-- tableau id=p009-t512 feuille="Annexe finances publiques" plage=B512:T550 -->
-Niveau en milliards d'euros (base 2014)
+- **Titre** : Niveau en milliards d'euros (base 2014)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2124,9 +2128,9 @@ Niveau en milliards d'euros (base 2014)
 | › 2020 | 4,9 | 0,6 | 3,2 | 1,6 | 1,9 | 12,2 | 1,0 | 1,6 | 0,5 | 3,6 | 6,6 | 5,2 | 14,4 | 4,7 | 24,3 | 0,9 | 0,2 | 44,3 |
 | › 2021 | 3,8 | 0,7 | 3,2 | 1,8 | 2,8 | 12,3 | 0,6 | 1,4 | 0,1 | 4,4 | 6,5 | 5,3 | 14,5 | 4,8 | 24,5 | 0,7 | 0,2 | 44,3 |
 | › 2022 | 3,9 | 0,7 | 3,4 | 2,3 | 2,7 | 12,9 | 0,6 | 1,4 | 0,1 | 4,4 | 6,6 | 5,4 | 14,7 | 4,9 | 24,9 | 0,7 | 0,3 | 45,4 |
-<!-- /tableau -->
 
-Source : Insee, bases 2014, 2010, 2005 et 2000 des comptes nationaux, calculs DG Trésor.
+- **Source** : Insee, bases 2014, 2010, 2005 et 2000 des comptes nationaux, calculs DG Trésor.
+<!-- /tableau -->
 
 (1) Déduction faite des crédits d'impôts budgétaires ; (2) Déduction faite des transferts fiscaux de l'État aux collectivités locales et à la sécurité sociale et des impôts dus non recouvrables.
 
@@ -2134,8 +2138,9 @@ Source : Insee, bases 2014, 2010, 2005 et 2000 des comptes nationaux, calculs DG
 
 (5) Y.c. rendement du prélèvement au fil de l’eau de la part en euro des contrats d’assurance-vie multi-supports ; (6) Déduction faite des cotisations dues non recouvrables ; (7) Notamment TVA transférée, taxe sur les salaires et prélèvements sur tabacs et alcools.
 
-<!-- tableau id=p009-t561 feuille="Annexe finances publiques" plage=B561:X586 unite="En milliards d'euros" -->
-Tableau 5 : Dépenses et recettes des administrations publiques (en milliards d'euros et en points de PIB)
+<!-- tableau id=p009-t561 feuille="Annexe finances publiques" plage=B561:X586 -->
+- **Titre** : Tableau 5 : Dépenses et recettes des administrations publiques (en milliards d'euros et en points de PIB)
+- **Unité** : En milliards d'euros
 
 | Postes | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2166,8 +2171,9 @@ Tableau 5 : Dépenses et recettes des administrations publiques (en milliards d'
 | CAPACITÉ DE FINANCEMENT | -104,0 | -86,5 | -83,9 | -79,7 | -81,3 | -68,0 | -54,1 | -74,7 | -208,2 | -162,1 | -126,8 | -5,0 | -4,1 | -3,9 | -3,6 | -3,6 | -3,0 | -2,3 | -3,0 | -9,0 | -6,5 | -4,8 |
 <!-- /tableau -->
 
-<!-- tableau id=p009-t591 feuille="Annexe finances publiques" plage=B591:X617 unite="En milliards d'euros" -->
-Source : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
+<!-- tableau id=p009-t591 feuille="Annexe finances publiques" plage=B591:X617 -->
+- **Titre** : Source : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
+- **Unité** : En milliards d'euros
 
 | Postes | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En milliards d'euros | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB | Tableau 6 : Dépenses et recettes de l'État (en milliards d'euros et en points de PIB) › En points de PIB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2196,12 +2202,13 @@ Source : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
 | › Revenus de la propriété | 7,2 | 7,3 | 8,1 | 8,0 | 7,1 | 7,7 | 7,3 | 7,9 | 4,8 | 6,6 | 7,4 | 0,3 | 0,3 | 0,4 | 0,4 | 0,3 | 0,3 | 0,3 | 0,3 | 0,2 | 0,3 | 0,3 |
 | TOTAL DES RECETTES | 368,6 | 387,4 | 390,4 | 392,5 | 405,4 | 427,0 | 431,7 | 417,5 | 384,5 | 424,1 | 459,0 | 17,6 | 18,3 | 18,2 | 17,9 | 18,1 | 18,6 | 18,3 | 17,1 | 16,6 | 16,9 | 17,4 |
 | CAPACITÉ DE FINANCEMENT | -85,1 | -70,2 | -74,3 | -73,3 | -75,9 | -70,1 | -66,0 | -85,7 | -180,2 | -142,5 | -149,6 | -4,1 | -3,3 | -3,5 | -3,3 | -3,4 | -3,1 | -2,8 | -3,5 | -7,8 | -5,7 | -5,7 |
+
+- **Source** : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
 <!-- /tableau -->
 
-Source : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
-
-<!-- tableau id=p009-t622 feuille="Annexe finances publiques" plage=B622:X647 unite="En milliards d'euros" -->
-Tableau 7 : Dépenses et recettes des administrations de sécurité sociale (en milliards d'euros et en points de PIB)
+<!-- tableau id=p009-t622 feuille="Annexe finances publiques" plage=B622:X647 -->
+- **Titre** : Tableau 7 : Dépenses et recettes des administrations de sécurité sociale (en milliards d'euros et en points de PIB)
+- **Unité** : En milliards d'euros
 
 | Postes | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2230,12 +2237,13 @@ Tableau 7 : Dépenses et recettes des administrations de sécurité sociale (en 
 | › Revenus de la propriété | 4,1 | 3,8 | 3,6 | 3,6 | 3,5 | 3,6 | 3,9 | 3,8 | 3,2 | 3,6 | 3,9 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,2 | 0,1 | 0,1 | 0,1 |
 | TOTAL DES RECETTES | 537,7 | 553,5 | 566,8 | 573,7 | 582,8 | 601,6 | 620,5 | 636,2 | 614,9 | 665,5 | 714,3 | 25,7 | 26,1 | 26,4 | 26,1 | 26,1 | 26,2 | 26,3 | 26,1 | 26,5 | 26,6 | 27,1 |
 | CAPACITÉ DE FINANCEMENT | -12,7 | -9,1 | -7,4 | -3,8 | -2,2 | 4,9 | 11,7 | 14,5 | -45,8 | -17,2 | 10,0 | -0,6 | -0,4 | -0,3 | -0,2 | -0,1 | 0,2 | 0,5 | 0,6 | -2,0 | -0,7 | 0,4 |
+
+- **Source** : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
 <!-- /tableau -->
 
-Source : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
-
-<!-- tableau id=p009-t652 feuille="Annexe finances publiques" plage=B652:X677 unite="En milliards d'euros" -->
-Tableau 8 : Dépenses et recettes des organismes divers d'administration centrale (en milliards d'euros et en points de PIB)
+<!-- tableau id=p009-t652 feuille="Annexe finances publiques" plage=B652:X677 -->
+- **Titre** : Tableau 8 : Dépenses et recettes des organismes divers d'administration centrale (en milliards d'euros et en points de PIB)
+- **Unité** : En milliards d'euros
 
 | Postes | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2264,12 +2272,13 @@ Tableau 8 : Dépenses et recettes des organismes divers d'administration central
 | › Revenus de la propriété | 2,8 | 2,4 | 1,5 | 1,4 | 1,2 | 1,1 | 1,2 | 1,2 | 0,8 | 2,3 | 2,4 | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,1 | 0,1 | 0,0 | 0,1 | 0,1 |
 | TOTAL DES RECETTES | 80,0 | 86,4 | 90,5 | 87,6 | 74,7 | 76,9 | 76,5 | 86,4 | 120,0 | 105,7 | 123,8 | 3,8 | 4,1 | 4,2 | 4,0 | 3,3 | 3,3 | 3,2 | 3,5 | 5,2 | 4,2 | 4,7 |
 | CAPACITÉ DE FINANCEMENT | -2,6 | 1,3 | 2,6 | -2,5 | -6,2 | -4,4 | -2,6 | -2,4 | 21,0 | -1,5 | 12,0 | -0,1 | 0,1 | 0,1 | -0,1 | -0,3 | -0,2 | -0,1 | -0,1 | 0,9 | -0,1 | 0,5 |
+
+- **Source** : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
 <!-- /tableau -->
 
-Source : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
-
-<!-- tableau id=p009-t682 feuille="Annexe finances publiques" plage=B682:X765 unite="En milliards d'euros" -->
-Tableau 9 : Dépenses et recettes des administrations publiques locales (en milliards d'euros et en points de PIB)
+<!-- tableau id=p009-t682 feuille="Annexe finances publiques" plage=B682:X765 -->
+- **Titre** : Tableau 9 : Dépenses et recettes des administrations publiques locales (en milliards d'euros et en points de PIB)
+- **Unité** : En milliards d'euros
 
 | Postes | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En milliards d'euros | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB | En points de PIB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2355,9 +2364,9 @@ Tableau 9 : Dépenses et recettes des administrations publiques locales (en mill
 | › 2020 | 114,60 | 89,90 | 3,10 | 9,90 | 11,70 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › 2021 | 112,90 | 89,00 | 3,00 | 9,80 | 11,00 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › 2022 | 111,80 | 89,40 | 2,80 | 9,30 | 10,20 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
+- **Source** : Insee, base 2014 des comptes nationaux, calculs DG Trésor.
+<!-- /tableau -->
 
 (1) La dette au sens de Maastricht est la dette de l'ensemble des administrations publiques au sens de la comptabilité nationale. Il s'agit d'une dette brute. Elle diffère de la dette au sens de la comptabilité nationale à trois niveaux : il s'agit d'une dette consolidée, exprimée en valeur nominale et elle exclut certaines formes d'endettement (crédits commerciaux, décalages comptables).
 
@@ -2433,8 +2442,9 @@ nettes
 
 fiscales
 
-<!-- tableau id=p009-t780 feuille="Annexe finances publiques" plage=B780:M850 unite="(en milliards d'euros et en points de PIB)" -->
-Niveau en milliards d'euros
+<!-- tableau id=p009-t780 feuille="Annexe finances publiques" plage=B780:M850 -->
+- **Titre** : Niveau en milliards d'euros
+- **Unité** : (en milliards d'euros et en points de PIB)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2515,8 +2525,9 @@ Niveau en milliards d'euros
 
 Tableau 12 : Bilan de l'État en comptabilité générale (approche patrimoniale)
 
-<!-- tableau id=p009-t857 feuille="Annexe finances publiques" plage=B857:I893 unite="(En milliards d'euros)" -->
-(En milliards d'euros)
+<!-- tableau id=p009-t857 feuille="Annexe finances publiques" plage=B857:I893 -->
+- **Titre** : (En milliards d'euros)
+- **Unité** : (En milliards d'euros)
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2557,8 +2568,7 @@ Tableau 12 : Bilan de l'État en comptabilité générale (approche patrimoniale
 | Écarts de réévaluation et d’intégration | 346,9 | 349,5 | 367,8 | 376,9 | 376,3 | 396,0 | 460,7 |
 | Solde des opérations de l’exercice | -75,6 | -61,1 | -51,9 | -84,6 | -165,7 | -141,0 | -160,0 |
 | SITUATION NETTE (III = I – II) | -1202,9 | -1261,9 | -1295,6 | 1 371,2 | -1537,8 | -1661,2 | -1757,9 |
+
+- **Source** : Compte général de l'État (CGE), 2022 et précédents
+- **Note** : Le bilan de l’État est présenté sous la forme d’un tableau de la situation nette
 <!-- /tableau -->
-
-Source : Compte général de l'État (CGE), 2022 et précédents
-
-Note : Le bilan de l’État est présenté sous la forme d’un tableau de la situation nette

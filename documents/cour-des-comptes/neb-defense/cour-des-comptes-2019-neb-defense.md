@@ -176,10 +176,8 @@ Enfin, l’agrégat équipement7 est programmé à hauteur de 19,6 Mds€, soit 
 
 Conformément au second axe prioritaire de l’Ambition 2030 portée par la LPM, qui prévoit un « renouvellement des capacités opérationnelles des armées »9, les augmentations des crédits de paiement (CP) accordées en 2019 bénéficient en majorité à la dissuasion nucléaire et à l’équipement des forces. Les hausses attribuées aux opérations stratégiques Dissuasion, Entretien programmé des matériels (soit le maintien en condition opérationnelle - MCO) et Programmes à effet majeur (soit les grands programmes d’armement) représentent ainsi 61 % des crédits supplémentaires (voir tableau ci-après).
 
-###### Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de la mission Défense entre LFI 2018 et LFI 2019
-
 <!-- tableau id=p010-t504 pages=10 -->
-Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de la mission Défense entre LFI 2018 et LFI 2019
+- **Titre** : Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de la mission Défense entre LFI 2018 et LFI 2019
 
 |  | Opération stratégique, tout programme confondu | Augmentation LFI 2018-LFI 2019 (CP, en M€) |
 | --- | --- | --- |
@@ -191,9 +189,9 @@ Tableau n° 1 : décomposition de l’augmentation des crédits de paiement de l
 | Dépenses de personnel |  | 160 |
 | Fonctionnement |  | 60 |
 | TOTAL |  | 1 696 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données ministère des armées
+- **Source** : Cour des comptes à partir de données ministère des armées
+<!-- /tableau -->
 
 [^7]: 7 Soit les opérations stratégiques DIS, EAC, EPM, EPP, PEM, AOA et INFRA des programmes 144,146,178 et 212. 8 Rapport annexé à la LPM, p.60. 9 Rapport annexé à la LPM, p.32.
 
@@ -322,10 +320,8 @@ Le détail du schéma de financement des besoins additionnels est fourni dans le
 <!-- p. 17 -->
 <!-- entete-page: MISSION DÉFENSE 17 -->
 
-###### Tableau n° 2 : schéma de financement des besoins de financements additionnels OPEX-MISSINT en 2019
-
 <!-- tableau id=p017-t190 pages=17 -->
-Tableau n° 2 : schéma de financement des besoins de financements additionnels OPEX-MISSINT en 2019
+- **Titre** : Tableau n° 2 : schéma de financement des besoins de financements additionnels OPEX-MISSINT en 2019
 
 | Nature des redéploiements ou ouvertures de crédits | + |  | Montant (M€ de CP) |
 | --- | --- | --- | --- |
@@ -336,9 +332,9 @@ Tableau n° 2 : schéma de financement des besoins de financements additionnels 
 | TOTAL Redéploiements internes (I) |  |  | 192,1 |
 | Ouvertures de crédits gagées par des annulations sur la réserve de la mission (II) |  |  | 214 |
 | Total permettant de couvrir les besoins de financements additionnels OPEX-MISSINT (I+II) |  |  | 406,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données ministère des armées
+- **Source** : Cour des comptes à partir de données ministère des armées
+<!-- /tableau -->
 
 Sur moyenne période, se dégage une évolution assez nette de ce schéma de financement, qui transparaît dans le graphique n°6 ci-après :
 
@@ -446,10 +442,8 @@ La réserve ministérielle a finalement été annulée en loi de finances rectif
 <!-- p. 21 -->
 <!-- entete-page: MISSION DÉFENSE 21 -->
 
-###### Tableau n° 3 : événements intervenus en 2019 sur la réserve en CP de la mission Défense
-
 <!-- tableau id=p021-t190 pages=21 -->
-Tableau n° 3 : événements intervenus en 2019 sur la réserve en CP de la mission Défense
+- **Titre** : Tableau n° 3 : événements intervenus en 2019 sur la réserve en CP de la mission Défense
 
 | En M€ de CP | Crédits ouverts en LFI | Réserve de précaution | Taux de mise en réserve initial | Levée partielle de la réserve | Surgel | Dégel | Annulations LFR | % de la réserve annulée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -460,9 +454,9 @@ Tableau n° 3 : événements intervenus en 2019 sur la réserve en CP de la miss
 | P212 T2 | 20 551,9 | 102,8 | 0,5 % |  |  | 102,8 |  | 0 % |
 | Total | 44 354,2 | 809,8 | 1,8 % |  |  |  | 284,2 | 35 % |
 | Total HT2 | 23 802,3 | 707 | 3 % | 0 |  |  |  | 40 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir de données ministère des armées
+- **Source** : Cour des comptes, à partir de données ministère des armées
+<!-- /tableau -->
 
 Le montant des annulations du programme 146 – soit 167 M€ –, est nettement moindre que les années précédentes22. Le programme a même bénéficié d’un dégel de 281,5 M€, d’un montant supérieur aux annulations.
 
@@ -507,18 +501,16 @@ Le programme 146, qui continue néanmoins de représenter près de 70 % des rest
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 4 : trajectoire des restes à payer P146 et années de ressources futures nécessaires pour les couvrir
-
 <!-- tableau id=p024-t205 pages=24 -->
-Tableau n° 4 : trajectoire des restes à payer P146 et années de ressources futures nécessaires pour les couvrir
+- **Titre** : Tableau n° 4 : trajectoire des restes à payer P146 et années de ressources futures nécessaires pour les couvrir
 
 | Md€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Restes à payer P146 | 39 | 42 | 47 | 45 | 49 | 54 | 56 | 61 |
 | En années de ressources futures | 3,2 | 3,1 | 3,3 | 2,9 | 2,9 | 3 | 3 | 3,3 |
-<!-- /tableau -->
 
-Source : ministère des armées. Ressources futures comptabilisées en année de ressource moyenne [N+1, N+2 et N+3] ; en 2023 moyenne des ressources totales 24-25 ; en 2024 et 2025 en ressources totales 2025.
+- **Source** : ministère des armées. Ressources futures comptabilisées en année de ressource moyenne [N+1, N+2 et N+3] ; en 2023 moyenne des ressources totales 24-25 ; en 2024 et 2025 en ressources totales 2025.
+<!-- /tableau -->
 
 À ce jour, la cible du programme 146 est atteinte : le montant des restes à payer à fin 2019 (41,5 Mds€) est légèrement inférieur au niveau anticipé pour l’année (42 Mds€).
 
@@ -539,10 +531,8 @@ En outre, la maîtrise du report de charges, qui permet d’éviter qu’une par
 
 Le niveau constaté du report de charges au 31 décembre 2019 est conforme à cette cible, comme l’illustre le tableau ci-après.
 
-###### Tableau n° 5 : report de charges de la mission Défense hors titre 2
-
 <!-- tableau id=p025-t276 pages=25 -->
-Tableau n° 5 : report de charges de la mission Défense hors titre 2
+- **Titre** : Tableau n° 5 : report de charges de la mission Défense hors titre 2
 
 | En M€ | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -551,9 +541,9 @@ Tableau n° 5 : report de charges de la mission Défense hors titre 2
 | TOTAL report de charges | 3 404,1 | 3 888 |  |
 | En % de la mission Défense HT2 | 15,3 % | 16 % |  |
 | Objectif |  | 16 % | 15 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir de données du ministère des armées
+- **Source** : Cour des comptes, à partir de données du ministère des armées
+<!-- /tableau -->
 
 Selon le CBCM, l’augmentation des dettes fournisseurs est due en partie au recul de la date de fin d’ordonnancement (du 13 au 18 décembre), soit autant de jours par rapport à l'année précédente pour enregistrer et comptabiliser des demandes de paiement, et pour permettre une amélioration de la chaîne de traitement de la dépense.
 
@@ -702,10 +692,8 @@ Conformément à la recommandation de la Cour, le niveau de trésorerie françai
 <!-- p. 33 -->
 <!-- entete-page: MISSION DÉFENSE 33 -->
 
-###### Tableau n° 6 : niveau de trésorerie française à l’OCCAR
-
 <!-- tableau id=p033-t179 pages=33 -->
-Tableau n° 6 : niveau de trésorerie française à l’OCCAR
+- **Titre** : Tableau n° 6 : niveau de trésorerie française à l’OCCAR
 
 | Trésorerie OCCAR en M€ | Balance au 1er janvier | Contributions et autres encaissements | Décaissements | Balance au 31 décembre |
 | --- | --- | --- | --- | --- |
@@ -718,7 +706,7 @@ Tableau n° 6 : niveau de trésorerie française à l’OCCAR
 | 2018 | 830 | 790 | 916 | 704 |
 | 2019* | 704 | 1 107 | 1 303 | 508 |
 
-* Chiffres provisoires, dans l'attente des états financiers audités. Source : ministère des armées.
+- **Note** : * Chiffres provisoires, dans l'attente des états financiers audités. Source : ministère des armées.
 <!-- /tableau -->
 
 Selon la DGA, le niveau atteint à fin 2019 est proche du niveau optimal de trésorerie nécessaire aux besoins des programmes en cours de l’organisation.
@@ -1023,10 +1011,8 @@ La décomposition par catégorie de personnel est en revanche déséquilibrée, 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 7 : cibles de schéma d’emploi et réalisé (périmètre ministère des armées hors SIAé, service militaire volontaire et apprentis, 2019)
-
 <!-- tableau id=p046-t209 pages=46 -->
-Tableau n° 7 : cibles de schéma d’emploi et réalisé (périmètre ministère des armées hors SIAé, service militaire volontaire et apprentis, 2019)
+- **Titre** : Tableau n° 7 : cibles de schéma d’emploi et réalisé (périmètre ministère des armées hors SIAé, service militaire volontaire et apprentis, 2019)
 
 | En ETP | Cible LPM | Cible DPGECP | Cible SG1 | Réalisé | Sur/Sous effectifs |
 | --- | --- | --- | --- | --- | --- |
@@ -1041,9 +1027,9 @@ Tableau n° 7 : cibles de schéma d’emploi et réalisé (périmètre ministèr
 | Ouvriers d'État | -787,00 | -996,31 | -994,00 | -868,30 | \+125,70 |
 | Total civils | \+115,00 | \+193,08 | \+468,96 | \+754,95 | \+285,99 |
 | TOTAL | \+450,00 | \+574,08 | \+956,96 | \+1 028,95 | \+71,99 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 Outre les difficultés de recrutement et de fidélisation rencontrées notamment par les gestionnaires militaires et qui expliquent en grande partie les difficultés de réalisation des schémas d’emploi52, les modalités de définition de la trajectoire en effectifs de la LPM ne semblent pas optimales.
 
@@ -1298,10 +1284,8 @@ Rapport public annuel 2019, Tome I.
 
 58 COUR DES COMPTES
 
-#### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p058-t193 pages=58 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 › 1** | Recommandation formulée au sein de la note d’exécution budgétaire 2018 › Poursuivre l’amélioration de la programmation et de la gestion des financements OPEX-MISSINT afin d’assurer une couverture sincère des surcoûts associés. | Réponse de l’administration › La LPM y répond en augmentant la dotation prévisionnelle des OPEX. La dotation prévisionnelle des OPEX inscrite en LFI 2019 dans le budget de la mission « Défense » était de 850 M€, en augmentation de 200 M€ par rapport à la LFI 2018. Au PLF 2020, la dotation atteint le niveau prévu par l’art. 4 de la LPM, soit 1,1 Md€ auxquels s’ajoutent 100 M€ au profit de la masse salariale des MISSINT. Cette augmentation procède d’une volonté de rendre la dotation plus proche du niveau des dépenses constatées ces dernières années, compte tenu de la persistance d’un haut niveau d’activité sur les théâtres extérieurs. | Analyse de la Cour › La Cour considère cette recommandation comme en cours de mise en œuvre, du fait de l’augmentation de la provision en LPM. Toutefois, elle attire l’attention sur un point de vigilance particulier, à savoir la non-inclusion du titre 2 des MISSINT dans la provision prévue à l’article 4 de la LPM. Cette inclusion favoriserait une plus grande transparence de la couverture des surcoûts OPEX-MISSINT | Appréciation par la Cour du degré de mise en œuvre › Mise en œuvre en cours |
 | --- | --- | --- | --- | --- |
@@ -1311,7 +1295,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 59 -->
 
 <!-- tableau id=p059-t151 pages=59 -->
-MISSION DÉFENSE 59
+- **Titre** : MISSION DÉFENSE 59
 
 |  |  |  | chambre pour une estimation plus précise du niveau optimal de trésorerie. |  |
 | --- | --- | --- | --- | --- |

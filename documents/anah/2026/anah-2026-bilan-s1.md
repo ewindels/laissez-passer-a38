@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Agence nationale de l’habitat 1 Juillet 2026 -->
 
 # Bilan au 1er semestre 2026
 
@@ -27,7 +26,6 @@ errata: []
 ###### Janvier – juin 2026
 
 <!-- p. 2 -->
-<!-- pied-page: Agence nationale de l’habitat 2 Juillet 2026 -->
 
 ###### Cap maintenu pour améliorer durablement l'habitat
 
@@ -50,7 +48,6 @@ Dans le même temps, plus de 9 000 dossiers ont été rejetés à l'issue de leu
 Ces efforts ont permis une amélioration sensible de la situation et seront poursuivis les prochains mois afin d’apporter des réponses aux ménages qui les attendent. A ce titre, il est précisé que les délais d'instruction sont contrastés selon les territoires et la nature des projets. En moyenne, ils s’élèvent à 6 mois.
 
 <!-- p. 3 -->
-<!-- pied-page: Agence nationale de l’habitat 3 Juillet 2026 -->
 
 ###### 2/ MaPrimeRénov’ démontre son utilité
 
@@ -75,14 +72,12 @@ Depuis le début de l'année :
 Ce renforcement de la présence du service public de la rénovation de l’habitat au côté des ménages est essentiel pour améliorer durablement la qualité des rénovations financées, sécuriser les parcours et restaurer la confiance des ménages dans leur parcours de rénovation.
 
 <!-- p. 4 -->
-<!-- pied-page: Agence nationale de l’habitat 4 Juillet 2026 -->
 
 ## Bilan 1er semestre
 
 ###### Janvier – juin 2026.
 
 <!-- p. 5 -->
-<!-- pied-page: Agence nationale de l’habitat 5 Juillet 2026 -->
 
 #### Enquête de satisfaction MaPrimeRénov’
 
@@ -109,7 +104,6 @@ A la fin des travaux :
 Enquête de satisfaction réalisée en ligne du 13 mai au 9 juin 2026 par l’institut ViaVoice, auprès d’un échantillon représentatif de 7 142 bénéficiaires du dispositif MaPrimeRénov’.
 
 <!-- p. 6 -->
-<!-- pied-page: Agence nationale de l’habitat 6 Juillet 2026 -->
 
 La principale aide à la rénovation énergétique (chiffres à fin juin 2026, en cumulé depuis 2020)
 
@@ -160,7 +154,6 @@ DE TRAVAUX GÉNÉRÉS
 * Rénovations d’ampleur sur le périmètre des propriétaires occupants, bailleurs et logements en copropriétés
 
 <!-- p. 7 -->
-<!-- pied-page: Agence nationale de l’habitat 7 Juillet 2026 -->
 
 #### Bilan 2026 à la fin du 1er semestre 2026
 
@@ -181,7 +174,6 @@ DE SATISFACTION DES USAGERS
 MILLIARDS D’EUROS D’AIDES ACCORDÉES
 
 <!-- p. 8 -->
-<!-- pied-page: Agence nationale de l’habitat 8 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026
 
@@ -230,7 +222,6 @@ OCCUPANTS
 BAILLEURS
 
 <!-- p. 9 -->
-<!-- pied-page: Agence nationale de l’habitat 9 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026
 
@@ -291,7 +282,6 @@ Dynamiques de dépôts mensuelles
 [^10]: 10 000
 
 <!-- p. 10 -->
-<!-- pied-page: Agence nationale de l’habitat 10 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026 La rénovation par geste
 
@@ -342,7 +332,6 @@ NB : Les dossiers engagés peuvent avoir été déposés en 2025, notamment ceux
 * Uniquement en rénovation par geste
 
 <!-- p. 11 -->
-<!-- pied-page: Agence nationale de l’habitat 11 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026
 
@@ -382,7 +371,6 @@ LES REVENUS DES MÉNAGES
 + 20 dossiers accordés pour des ménages aux niveaux de ressources supérieurs en Outre-Mer
 
 <!-- p. 12 -->
-<!-- pied-page: Agence nationale de l’habitat 12 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026 La rénovation d’ampleur
 
@@ -421,7 +409,6 @@ DE MÉNAGES AUX REVENUS MODESTES
 NB : Les dossiers engagés peuvent avoir été déposés en 2025, et ont donc été instruits sous le régime d’aide en vigueur au moment de leur dépôt.
 
 <!-- p. 13 -->
-<!-- pied-page: Agence nationale de l’habitat 13 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026
 
@@ -443,7 +430,6 @@ POUR LA RÉNOVATION DES COPROPRIETES
 ###### LOGEMENTS EN COPROPRIETE
 
 <!-- p. 14 -->
-<!-- pied-page: Agence nationale de l’habitat 14 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026 Répartition géographique des dossiers MaPrimeRénov’ accordés en 2026
 
@@ -456,7 +442,6 @@ DOSSIERS MAPRIMERÉNOV’ ENGAGÉS EN OUTRE-MER
 NB : sont pris en compte ici les dossiers engagés du 1er janvier au 30 juin 2026, et les résultats sont affichés en nombre de logements
 
 <!-- p. 15 -->
-<!-- pied-page: Agence nationale de l’habitat 15 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026 Des délais moyens d’engagement très variables pour les dossiers de rénovation d’ampleur
 
@@ -465,7 +450,6 @@ NB : sont pris en compte ici les dossiers engagés du 1er janvier au 30 juin 202
 NB : sont pris en compte ici les dossiers engagés du 1er janvier au 30 juin 2026
 
 <!-- p. 16 -->
-<!-- pied-page: Agence nationale de l’habitat 15 Juillet 2026 -->
 
 #### Bilan à la fin du 1er semestre 2026
 
@@ -502,12 +486,10 @@ Certifié RGE Société de tiers financement
 Ces estimations ont été réalisées sur la base des ETP déclarés par les structures lors de leur demande d’agrément.
 
 <!-- p. 17 -->
-<!-- pied-page: Agence nationale de l’habitat 17 Juillet 2026 -->
 
 ## Annexes MPR
 
 <!-- p. 18 -->
-<!-- pied-page: Agence nationale de l’habitat 18 Juillet 2026 -->
 
 ###### TOP 3
 
@@ -563,12 +545,11 @@ CHAUFFE-EAU THERMODYNAMIQUE
 
 <!-- p. 19 -->
 <!-- entete-page: Détail des gestes de travaux -->
-<!-- pied-page: Agence nationale de l’habitat 19 Juillet 2026 -->
 
 ###### parmi les dossiers Ma Prime Rénov’ accordés au 1er semestre 2026
 
 <!-- tableau id=p019-t102 pages=19 -->
-PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
+- **Titre** : PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
 
 | pe de travaux | Plafond des dépenses éligibles MPR (à titre indicatif) | Nombre de gestes de travaux engagés | % en nombre de travaux engagés | Montants de travaux engagés | Montants de subventions engagées | Montants moyens des travaux | Montants moyens des subventions | Pourcentage de financement Anah (montant moyen des primes / montant moyen des travaux) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +580,6 @@ PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- pied-page: Agence nationale de l’habitat 20 Juillet 2026 -->
 
 ###### TOP 3
 
@@ -652,23 +632,19 @@ L’INTÉRIEUR
 2 414
 
 <!-- p. 21 -->
-<!-- pied-page: Agence nationale de l’habitat 21 Juillet 2026 -->
 
 ## Bilan 1er semestre
 
 ###### Janvier – juin 2026.
 
 <!-- p. 22 -->
-<!-- pied-page: Agence nationale de l’habitat 22 Juillet 2026 -->
 
 ### Bilan à la fin du 1er semestre 2026
 
 ###### L’adaptation des logements à la perte d’autonomie
 
-###### Suivi de l’activité 2026
-
 <!-- tableau id=p022-t166 pages=22 -->
-Suivi de l’activité 2026
+- **Titre** : Suivi de l’activité 2026
 
 | Bilan au 30/06/2026 | Propriétaires occupants | Locataires | Propriétaires bailleurs | Syndicats de copropriétaires | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -695,7 +671,6 @@ Suivi de l’activité 2026
 [^10]: 10 000
 
 <!-- p. 23 -->
-<!-- pied-page: Agence nationale de l’habitat 23 Juillet 2026 -->
 
 ### Bilan à la fin du 1er semestre 2026
 
@@ -732,7 +707,7 @@ Modestes
 Répartition par âge du bénéficiaire
 
 <!-- tableau id=p023-t395 pages=23 -->
-+ 100 dossiers engagés en Outre-Mer
+- **Titre** : + 100 dossiers engagés en Outre-Mer
 
 | Top 3 par région du nombre de dossiers engagés | Part des dossiers engagés en 2026 |
 | --- | --- |
@@ -760,14 +735,12 @@ Répartition par âge du bénéficiaire
 [^90]: 90 - 99 ans
 
 <!-- p. 24 -->
-<!-- pied-page: Agence nationale de l’habitat 24 Juillet 2026 -->
 
 ## Bilan 1er semestre
 
 ###### Janvier – juin 2026.
 
 <!-- p. 25 -->
-<!-- pied-page: Agence nationale de l’habitat 25 Juillet 2026 -->
 
 ### Bilan à la fin du 1er semestre 2026
 
@@ -792,7 +765,7 @@ Bailleurs
 d’office)
 
 <!-- tableau id=p025-t230 pages=25 -->
-Nombre de logements engagés 905 1 021 35 2 040 4 001
+- **Titre** : Nombre de logements engagés 905 1 021 35 2 040 4 001
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |

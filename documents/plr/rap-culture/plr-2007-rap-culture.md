@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 11:39:36
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -342,10 +341,8 @@ Conformément aux engagements de la lettre de mission de la ministre, le program
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -375,10 +372,8 @@ Conformément aux engagements de la lettre de mission de la ministre, le program
 <!-- p. 19 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 19 -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -410,10 +405,8 @@ Conformément aux engagements de la lettre de mission de la ministre, le program
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,10 +433,8 @@ Conformément aux engagements de la lettre de mission de la ministre, le program
 <!-- p. 21 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 21 -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -493,10 +484,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 23 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 23 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -523,10 +512,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p023-t673 pages=23 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -540,10 +527,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p024-t274 pages=24 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -554,20 +539,16 @@ DÉCRET DE TRANSFERT
 | Totaux |  | 3 237 187 |  | 2 114 187 | 77 282 | 1 900 000 | 77 282 | 700 000 |
 <!-- /tableau -->
 
-#### DÉCRET DE VIREMENT
-
 <!-- tableau id=p024-t427 pages=24 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/11/2007 |  |  |  |  |  | 1 673 000 |  | 6 270 366 |
 <!-- /tableau -->
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p024-t522 pages=24 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -576,10 +557,8 @@ DÉCRET D’AVANCE
 | Totaux |  |  |  |  |  | 2 679 985 |  | 912 239 |
 <!-- /tableau -->
 
-#### DÉCRET D’ANNULATION
-
 <!-- tableau id=p024-t651 pages=24 -->
-DÉCRET D’ANNULATION
+- **Titre** : DÉCRET D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -592,10 +571,8 @@ DÉCRET D’ANNULATION
 <!-- p. 25 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 175 Patrimoines 25 -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p025-t137 pages=25 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,10 +581,8 @@ ARRÊTÉ DE REPORT
 | Totaux |  | 242 769 664 |  | 84 033 509 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p025-t266 pages=25-26 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -687,10 +662,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 26 -->
 <!-- entete-page: 26 Patrimoines Programme n° 175 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t566 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,7 +679,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (12)
 
-<!-- tableau id=p027-t336 pages=27-28 unite="(En millions d’euros)" -->
+<!-- tableau id=p027-t336 pages=27-28 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100102 | Déduction des charges foncières afférentes aux monuments historiques | 10 | 10 | 10 |
@@ -782,10 +757,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p029-t236 pages=29 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -882,7 +855,7 @@ ACTION n° 08 : Acquisition et enrichissement des collections publiques
 #### INDICATEUR 1.1 : Amélioration des procédures de protection
 
 <!-- tableau id=p032-t262 pages=32 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -895,7 +868,7 @@ Commentaires techniques : Source des données : 1ère ligne : OPUS DRAC. Au 04/0
 #### INDICATEUR 1.2 : Part des crédits alloués à la conservation préventive par rapport aux crédits alloués à la restauration (monuments historiques)
 
 <!-- tableau id=p032-t575 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,7 +883,7 @@ Précisions méthodologiques : Sources des données : OPUS DRAC. Au 04/04/08, 22
 #### INDICATEUR 1.3 : Qualité de la maîtrise d’ouvrage Etat
 
 <!-- tableau id=p033-t154 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,7 +901,7 @@ Le ministère s’est engagé à améliorer la conservation des patrimoines et s
 #### INDICATEUR 2.1 : Accessibilité physique des collections au public
 
 <!-- tableau id=p034-t453 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -950,7 +923,7 @@ Mode de calcul de l’indicateur : 1ère ligne : Moyenne des taux d’ouverture 
 #### INDICATEUR 2.2 : Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p035-t368 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -978,7 +951,7 @@ Précisions méthodologiques : Sources des données : 1ère ligne : L’indicate
 #### INDICATEUR 2.3 : Fréquentation des sites Internet relatifs au patrimoine et à l’architecture (nombre de connexions)
 
 <!-- tableau id=p036-t166 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,7 +965,7 @@ Précisions méthodologiques : Sources des données : 1ère ligne : Vivre les vi
 #### INDICATEUR 2.4 : Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p036-t475 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,7 +991,7 @@ La fréquentation des sites Internet se développe. Toutefois les opérations de
 #### INDICATEUR 3.1 : Effet de levier de la participation financière de l’Etat dans les travaux de restauration des monuments historiques
 
 <!-- tableau id=p038-t354 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,7 +1003,7 @@ Précisions méthodologiques : Sources de données : OPUS DRAC. Au 04/04/08, 15 
 #### INDICATEUR 3.2 : Effet de levier de la participation financière de l’Etat dans l’acquisition de trésors nationaux
 
 <!-- tableau id=p038-t598 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,7 +1018,7 @@ Précisions méthodologiques : Sources des données : Direction des musées de F
 #### INDICATEUR 3.3 : Part des ressources propres des institutions patrimoniales dans le budget total
 
 <!-- tableau id=p039-t154 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,10 +1041,8 @@ Le résultat du CMN dépasse légèrement la prévision actualisée dans le cadr
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t221 pages=41 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1176,10 +1147,8 @@ L’écart important par rapport aux prévisions de flux résulte d’une part d
 <!-- p. 45 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p045-t150 pages=45 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1195,10 +1164,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 Les emplois du programme relèvent principalement de la direction des musées de France, de ses services à compétence nationale (SCN) et de ses opérateurs (action 3) et, dans une moindre mesure, de la direction des archives de France et de ses SCN (action 4) et de la direction de l'architecture et du patrimoine, de ses SCN et de l'un de ses opérateurs (actions 1 et 2).
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p045-t389 pages=45 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -1249,7 +1216,7 @@ AE affectées non engagées au 31/12/2007 (*)
 CP ouverts en 2007 (**)
 
 <!-- tableau id=p047-t349 pages=47 -->
-234 677 070 1 216 906 657
+- **Titre** : 234 677 070 1 216 906 657
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 (1) | AE engagées en 2007 (2) | Total des engagements réalisés au 31/12/2007 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -1301,10 +1268,8 @@ sur 2008
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Patrimoine monumental et archéologique
-
 <!-- tableau id=p048-t204 pages=48 -->
-ACTION n° 01 : Patrimoine monumental et archéologique
+- **Titre** : ACTION n° 01 : Patrimoine monumental et archéologique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1314,10 +1279,8 @@ ACTION n° 01 : Patrimoine monumental et archéologique
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p048-t353 pages=48 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1326,10 +1289,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 3 500 |  | 3 500 |  |
 <!-- /tableau -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p048-t471 pages=48 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1338,10 +1299,8 @@ DÉPENSES D’INVESTISSEMENT
 | FDC et ADP prévus | 15 200 000 |  | 150 700 000 |  |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t588 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1363,7 +1322,7 @@ L’action patrimoine monumental et archéologique est présentée depuis le PAP
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 49 -->
 
 <!-- tableau id=p049-t145 pages=49 -->
-TABLEAU GENERAL DES CREDITS CONSACRES A L’ENTRETIEN,  A LA REPARATION ET A LA RESTAURATION DES MONUMENTS HISTORIQUES
+- **Titre** : TABLEAU GENERAL DES CREDITS CONSACRES A L’ENTRETIEN,  A LA REPARATION ET A LA RESTAURATION DES MONUMENTS HISTORIQUES
 
 | M€ | Prévision 2007 › AE | Prévision 2007 › CP | Exécution 2007 › AE | Exécution 2007 › CP |
 | --- | --- | --- | --- | --- |
@@ -1461,10 +1420,8 @@ Dépenses de fonctionnement courant Les crédits de fonctionnement courant (6,85
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t180 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1479,7 +1436,7 @@ Deux types de dépenses ont été exécutés au sein de ce titre. Elles sont pri
 - la subvention versée à la Cité de l’architecture et du patrimoine (CAPA).
 
 <!-- tableau id=p053-t318 pages=53 -->
-Prévision 2007 Exécution 2007
+- **Titre** : Prévision 2007 Exécution 2007
 
 |  | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -1491,10 +1448,8 @@ Prévision 2007 Exécution 2007
 
 En matière d'études de secteurs sauvegardés, l'exécution est supérieure à la prévision en raison notamment d'une adaptation à la nomenclature comptable. En effet, les études qui accompagnent la mise en œuvre des secteurs sauvegardés ont été budgétées en investissement mais exécutées en fonctionnement. La CAPA a ouvert au public en septembre 2007. Définies dans le décret n°2004-683 du 9 juillet 2004, les missions de la CAPA consistent à conserver et à présenter au public des collections, à collecter et à valoriser des archives d’architecture, à diffuser la culture architecturale et patrimoniale, à développer des réseaux locaux, nationaux et internationaux autour de cet objet et à former des professionnels. Les phases de préfiguration ont permis à l'établissement d'accomplir dès l'ouverture ces missions.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p053-t556 pages=53 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1513,10 +1468,8 @@ Les crédits prévus en dépenses d’investissement en LFI 2007 financent des m
 <!-- p. 54 -->
 <!-- entete-page: 54 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p054-t150 pages=54 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1536,10 +1489,8 @@ Les dépenses d’intervention en administration centrale (1,28 M€ en AE=CP) r
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p054-t567 pages=54 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1556,7 +1507,7 @@ Elles ont permis le financement des dépenses de fonctionnement des services à 
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
 <!-- tableau id=p055-t139 pages=55 -->
-Les dépenses en faveur des SCN musées ont été réparties comme suit :
+- **Titre** : Les dépenses en faveur des SCN musées ont été réparties comme suit :
 
 | Destination des crédits (SCN musées) – en CP | Prévision | Exécution |
 | --- | --- | --- |
@@ -1604,7 +1555,7 @@ La consommation de crédits des SCN non musées se répartit ainsi : -2,01 M€ 
 De plus, 2,35 M€ de CP prévus en dépenses d’investissement ont été consommés en dépenses de fonctionnement courant en faveur de la restauration des SCN. Il est fréquent que les dépenses de restauration soient exécutées sur du fonctionnement lorsqu’il s’agit d’opérations infra-annuelles. Enfin, 1,11 M€ en AE=CP ont été rattachés en cours de gestion 2007, pour une prévision de 0,45 M€ en AE=CP. Ces recettes proviennent majoritairement de la Réunion des musées nationaux (RMN) au titre du reversement des recettes de billetterie et de mécénat tel que celui de L’Oréal ou Axa. Elles ont surtout abondé les budgets des SCN du musée du château de Compiègne et du musée du château de Fontainebleau. Subventions pour charges de service public Les crédits de subvention pour charge de service public ont été consommés de la façon suivante par les opérateurs du ministère de la culture et de la communication :
 
 <!-- tableau id=p056-t302 pages=56 -->
-Prévision Exécution
+- **Titre** : Prévision Exécution
 
 |  | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -1623,10 +1574,8 @@ Prévision Exécution
 
 L’écart entre la prévision de la LFI 2007 et la consommation des subventions pour charges de service public s’explique par l’impact de la réserve de précaution pour la plupart des opérateurs. Les cas du musée du quai Branly et de la Réunion des musées nationaux (RMN) sont cependant à noter. Le musée du Quai Branly enregistre une consommation de près de 3 M€ en deçà de la prévision LFI. Des crédits libérés à l’issue des décomptes globaux des dépenses d’investissement du musée ont en effet pu être redéployés vers les DRAC, principalement pour financer des charges à payer constatées au 31 décembre 2006 en région et devant être réglées en début d’exercice 2007. Par ailleurs, la RMN enregistre une consommation supérieure à la prévision de la LFI, à hauteur de 0,06 M€ en AE=CP. Cela est lié notamment à la compensation de la régulation budgétaire par la fongibilité asymétrique, à hauteur de 0,12 M€ en AE=CP au titre du départ de personnels mis à disposition de l’établissement par le ministère et aux crédits reçus par décret de virement depuis le programme 224 « Transmission des savoirs et démocratisation de la culture », pour 0,06 M€ pour le financement des charges locatives des Galeries Nationales du Grand Palais.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p056-t700 pages=56 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1639,10 +1588,8 @@ Les crédits exécutés en dépenses d’investissement ont permis de financer l
 <!-- p. 57 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 57 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t348 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1665,10 +1612,8 @@ En 2007, les crédits dépensés en DRAC au titre des interventions s’élèven
 <!-- p. 58 -->
 <!-- entete-page: 58 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### ACTION n° 04 : Patrimoine archivistique et célébrations nationales
-
 <!-- tableau id=p058-t160 pages=58 -->
-ACTION n° 04 : Patrimoine archivistique et célébrations nationales
+- **Titre** : ACTION n° 04 : Patrimoine archivistique et célébrations nationales
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1678,10 +1623,8 @@ ACTION n° 04 : Patrimoine archivistique et célébrations nationales
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t310 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1701,7 +1644,7 @@ Centre national microfilm
 monde du travail
 
 <!-- tableau id=p058-t608 pages=58 -->
-mer
+- **Titre** : mer
 
 | (CP) | Prévision | Exécution | Prévision | Exécution | Prévision | Exécution | Prévision | Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1717,10 +1660,8 @@ Par ailleurs, les crédits liés aux conditionnement des archives ont fait l’o
 <!-- p. 59 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 59 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p059-t150 pages=59 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1739,10 +1680,8 @@ Les crédits d’investissement ont permis de conduire les projets suivants en 2
 
 - le solde de l’enveloppe d’investissement (1,94 M€ en AE et 1,58 M€ en CP) a été consommé sur des travaux de plus faible importance dans les différents centres des archives. Par exemple, l’année 2007 a vu la poursuite des travaux de numérisation des documents d’archives avec trois marchés de numérisation en cours de clôture, ainsi que les travaux portant sur le système de sécurité incendie au centre des archives du monde du travail. Au sein de la même action, 4,10 M€ de CP ont été redéployés en cours de gestion en faveur des DRAC afin de financer à la fois les engagements pris par l’Etat en faveur de la construction ou de la rénovation des centres d’archives départementales et communales et le règlement de charges à payer correspondant à des opérations engagées antérieurement à 2007 (cf. infra). Les crédits prévus pour les archives nationales ont par ailleurs été fongibilisés à hauteur de près de 2 M€ en CP vers les dépenses de fonctionnement (cf. supra).
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t541 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1769,10 +1708,8 @@ Les crédits d’intervention centraux destinés aux commémorations et célébr
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t446 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1786,10 +1723,8 @@ Les crédits de fonctionnement courant ont concerné :
 
 - la subvention pour charges de service public versée à la Bibliothèque Nationale de France (BNF), à hauteur de 192,00 M€ en AE et 192,11 M€ en CP. L’écart avec la LFI 2007 reflète principalement l’impact de la régulation budgétaire en 2007. Cette consommation inclut cependant 0,15 M€ de crédits alloués par amendement parlementaire. Il faut noter par ailleurs qu’en 2007 la BNF a reçu 0,79 M€ en AE=CP par voie de fongibilité asymétrique au titre d’ajustements en faveur de dépenses liées au personnel, dont la charge a été transférée à l’opérateur.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t666 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1819,10 +1754,8 @@ Les crédits déconcentrés ont été consommés à hauteur de 2,52 M€ en AE e
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p061-t485 pages=61 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1832,10 +1765,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits consommés correspondent à la subvention pour charges de service public versée à la Cinémathèque française. Afin d’accompagner la fusion avec la bibliothèque française du film (BiFi), l’établissement a bénéficié de crédits complémentaires (0,49 M€ en AE=CP) par redéploiement au sein du programme « Patrimoines », venant compenser les mesures de régulation budgétaire appliquées en début de gestion 2007.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p061-t642 pages=61 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1847,10 +1778,8 @@ Les dépenses d’investissement ont permis d’achever l’opération de mise e
 <!-- p. 62 -->
 <!-- entete-page: 62 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t150 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1874,10 +1803,8 @@ Les crédits consommés sur cette action correspondent aux subventions versées 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t531 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1887,10 +1814,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Pour des raisons d’imputation comptable, 0,40 M€ en AE=CP, prévus initialement en dépenses d’intervention, ont été exécutés en dépenses de fonctionnement courant et subventions pour charges de service public.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p062-t665 pages=62 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1900,10 +1825,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 63 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p063-t150 pages=63 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1913,7 +1836,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p063-t258 pages=63 -->
-Les crédits consacrés au patrimoine linguistique ont été répartis ainsi en 2007 :
+- **Titre** : Les crédits consacrés au patrimoine linguistique ont été répartis ainsi en 2007 :
 
 | Domaines | Prévision (CP) | Exécution (CP) |
 | --- | --- | --- |
@@ -1936,10 +1859,8 @@ Ils ont permis notamment la valorisation et la diffusion des méthodes d’inter
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t688 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1953,7 +1874,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- entete-page: 64 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p064-t152 pages=64 -->
-Les subventions ont été réparties comme suit :
+- **Titre** : Les subventions ont été réparties comme suit :
 
 | Secteurs | + | Prévision (en investissement) › AE | Prévision (en investissement) › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1970,10 +1891,8 @@ Les subventions ont été réparties comme suit :
 | TOTAL (M€) |  | 5,25 | 5,25 | 6,81 | 6,59 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p064-t400 pages=64 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1982,10 +1901,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits exécutés en dépenses d’ investissement ont concerné le fonds du patrimoine, géré par la direction des musées de France. Les crédits ont bénéficié aux différents domaines d’intervention du programme (patrimoine monumental, archives, musées). NB : initialement prévus sur l’action 1.8 « Acquisitions et enrichissement des collections publiques » en LFI 2007, 2,28 M€ en AE=CP ont été exécutés en dépenses d’investissement sur l’action 1.3 « Patrimoine des musées de France » au titre des acquisitions de la Réunion des musées nationaux pour le compte des SCN.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t584 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1994,7 +1911,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p064-t682 pages=64-65 -->
-La consommation des crédits se répartit comme suit :
+- **Titre** : La consommation des crédits se répartit comme suit :
 
 | Secteurs | + | Prévision AE | CP | Exécution AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2019,10 +1936,8 @@ Les crédits prévus en dépenses d’intervention au titre du fonds du patrimoi
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p066-t221 pages=66 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2032,10 +1947,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 461 752 780 | 440 761 070 | 555 156 539 | 560 783 752 | 571 568 495 | 578 208 664 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p066-t396 pages=66 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 (RAP) | Prévision 2007 (Budget prévisionnel) | Réalisation 2007 (Compte financier) |
 | --- | --- | --- | --- |
@@ -2044,10 +1957,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETP) rémunérés par les opérateurs (hors plafond d’emplois du ministère) | 9 177 | 11 232 | 10 826 |
 <!-- /tableau -->
 
-#### EMPLOIS DES OPERATEURS
-
 <!-- tableau id=p066-t538 pages=66-67 -->
-EMPLOIS DES OPERATEURS
+- **Titre** : EMPLOIS DES OPERATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2093,10 +2004,9 @@ La Bibliothèque nationale de France (BnF) est un établissement public national
 
 La Bibliothèque nationale de France participe à la réalisation des objectifs de performance du programme Patrimoines (« accroître l’accès du public au patrimoine national », « élargir les sources d’enrichissement des patrimoines publics ») et à l’objectif « favoriser un accès équitable à la culture » du programme Transmission des savoirs et démocratisation de la culture. A ce titre elle contribue aux indicateurs suivants : accessibilité physique des collections au public (rapport entre le nombre d'ouvrages imprimés "dépôt légal" et le total de la production éditoriale commercialisée ; délai moyen de catalogage des ouvrages reçus en dépôt légal), fréquentation physique des salles de lecture, fréquentation des sites Internet, taux de satisfaction,  accessibilité des lieux culturels aux personnes en situation de handicap. Dans son programme d'action 2004-2007, la BnF a décliné treize objectifs prioritaires regroupés en trois axes : « approfondir les missions fondamentales », « accroître le rayonnement de la BnF » et « améliorer la gestion de l'établissement ». Chaque objectif est associé en interne à des indicateurs qui font l'objet d'un suivi régulier.
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p068-t671 pages=68-69 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p068-t671 pages=68-69 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2116,10 +2026,8 @@ Précisions méthodologiques :
 
 La différence entre 2006 et 2007 s’explique par le transfert, à compter du 1er janvier 2007, de 1677 emplois du titre 2 du ministère sur le budget de l’établissement. En 2006 et 2007, le périmètre s'entend hors complément de dotation de 150k€ attribué par le Parlement.
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p069-t310 pages=69 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2135,7 +2043,7 @@ Le poste « Autres subventions et dotations » comprend une  enveloppe de 2,198 
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p069-t582 pages=69 -->
-Prévision 2007 (budget prévisionnel) (En milliers d’euros)
+- **Titre** : Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | TOTAL |
 | --- | --- | --- | --- |
@@ -2145,7 +2053,7 @@ Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 Hors dotation aux amortissements (14,64 millions d’euros)
 
 <!-- tableau id=p069-t672 pages=69 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | TOTAL |
 | --- | --- | --- | --- |
@@ -2157,10 +2065,8 @@ Hors dotation aux amortissements ( 44,82 millions d’euros)
 <!-- p. 70 -->
 <!-- entete-page: 70 Patrimoines Programme n° 175 OPÉRATEURS PLR 2007 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p070-t141 pages=70 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -2201,10 +2107,9 @@ Le Centre national d’art et de culture Georges Pompidou participe à la réali
 <!-- p. 72 -->
 <!-- entete-page: 72 Patrimoines Programme n° 175 OPÉRATEURS PLR 2007 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p072-t173 pages=72 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p072-t173 pages=72 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2226,7 +2131,7 @@ Dotation initiale pour les acquisitions augmentée de 250 K€ du fonds du patri
 #### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p072-t443 pages=72 -->
-Prévision 2007 (En milliers d’euros)
+- **Titre** : Prévision 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -2236,7 +2141,7 @@ Prévision 2007 (En milliers d’euros)
 Total
 
 <!-- tableau id=p072-t506 pages=72 -->
-106 480 Exécution 2007 (En milliers d’euros)
+- **Titre** : 106 480 Exécution 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -2250,7 +2155,7 @@ Hors quote-part des subventions d’investissements virée au compte de résulta
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p072-t654 pages=72 -->
-Prévision 2007 (En milliers d’euros)
+- **Titre** : Prévision 2007 (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -2258,7 +2163,7 @@ Prévision 2007 (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p072-t727 pages=72 -->
-Hors dotation aux amortissements Exécution 2007 (En milliers d’euros)
+- **Titre** : Hors dotation aux amortissements Exécution 2007 (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -2272,10 +2177,8 @@ Hors dotation aux amortissements
 <!-- p. 73 -->
 <!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 175 Patrimoines 73 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p073-t141 pages=73 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -2320,10 +2223,9 @@ Le musée du Louvre participe à la réalisation des trois objectifs de performa
 <!-- p. 75 -->
 <!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 175 Patrimoines 75 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p075-t160 pages=75 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p075-t160 pages=75 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2336,10 +2238,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux | 124 516 | 110 463 | 124 284 | 125 494 | 120 687 | 121 836 |
 <!-- /tableau -->
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p075-t353 pages=75 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2348,10 +2248,8 @@ RESSOURCES DE L’OPÉRATEUR
 | › 122 336 | 149 |  | 272 730 | 395 215 |
 <!-- /tableau -->
 
-#### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p075-t518 pages=75 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision 2007 (budget prévisionnel) › Personnel | Prévision 2007 (budget prévisionnel) › Fonctionnement | Investissement | (En milliers d’euros) › Totaux |
 | --- | --- | --- | --- |
@@ -2363,10 +2261,8 @@ DÉPENSES DE L’OPÉRATEUR
 <!-- p. 76 -->
 <!-- entete-page: 76 Patrimoines Programme n° 175 OPÉRATEURS PLR 2007 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p076-t141 pages=76 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | Emplois (ETPT) rémunérés par l’opérateur | Réalisation 2006 › 1991 | Budget prévisionnel 2007 › 2053 | Réalisation 2007 › 2028 |
 | --- | --- | --- | --- |
@@ -2413,10 +2309,9 @@ L’opérateur est rattaché à l’action 1 « Patrimoine monumental et archéo
 
 Par ailleurs, cette année 2007 devait être marquée par la consolidation de l’effort de redressement financier entrepris depuis 2005, par une amélioration des outils de gestion et un renforcement des ressources propres. Ces différents objectifs sont également repris dans le projet d’établissement 2004-2008 du CMN, qui s’articule autour de 6 programmes actualisés: «  réussir une organisation déconcentrée de l’établissement », « conserver, restaurer, entretenir les monuments et les collections », valoriser et aménager pour mieux accueillir le public », « renouveler et diversifier la politique et l’offre culturelle », « améliorer les conditions de travail, faire évoluer le processus RH et renforcer le professionnalisme des agents », « moderniser le pilotage et la gestion de l’établissement, développer ses moyens d’actions et optimiser l’allocation de ses ressources ».
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p078-t271 pages=78 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p078-t271 pages=78 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2431,10 +2326,8 @@ Précisions méthodologiques :
 
 Le PLF intègre 152 K€ au titre des subventions liées à l’activité éditoriale. La subvention pour charges de service public 2007 de l’action n° 01 intègre une mesure nouvelle de compensation des effets de la décentralisation de 10 monuments pour 1,46 M€.
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p078-t487 pages=78 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -2450,7 +2343,7 @@ Hors quote-part des subventions d’investissement virées au compte de résulta
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p078-t700 pages=78 -->
-Prévision 2007 (budget prévisionnel) (En milliers d’euros)
+- **Titre** : Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -2463,7 +2356,7 @@ Hors dotation aux amortissements et valeur nette comptable des éléments d’ac
 <!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 175 Patrimoines 79 -->
 
 <!-- tableau id=p079-t126 pages=79 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -2472,10 +2365,8 @@ Exécution 2007 (En milliers d’euros)
 
 Hors dotation aux amortissements et valeur nette comptable des éléments d’actifs cédés
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p079-t232 pages=79 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -2576,10 +2467,8 @@ DE L’EQUIPEMENT
 <!-- p. 82 -->
 <!-- entete-page: 82 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2007 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p082-t147 pages=82 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2643,9 +2532,9 @@ La majorité des déversements internes à partir de l’action “ Acquisition 
 | Ventilation des dépenses de pilotage, de soutien et/ou de polyvalence vers (+) ou en provenance (-) d’autres programmes | -225 167 456 |
 | Soutien et pilotage des politiques de l’équipement (Mission « Transports ») | -7 680 700 |
 | Transmission des savoirs et démocratisation de la culture (Mission « Culture ») | -217 486 756 |
-<!-- /tableau -->
 
-NB : les modalités de déversement choisies ne diffèrent pas d’un programme à l’autre. Ces modalités seront donc décrites à partir des clés de répartition déterminées. Le ministère de la culture a déterminé 3 clés de répartition principales (affinées selon les besoins et les crédits à ventiler) : imputation au prorata du poids direct des actions imputation au prorata des effectifs imputation directe 1 - Les crédits de rémunérations Les rémunérations des agents comptabilisés en dépenses directes sur l’action “ Fonctions de soutien du ministère ” ont été re-ventilées sur l’ensemble des autres actions des programmes de la mission culture au prorata des effectifs par action. Ces effectifs exécutés, sont utilisés en ETPT et hors BCRD (Budget civil de recherche et de développement). La ventilation des effectifs des DRAC est établie en fonction de la réalité de l’activité des personnels de ces directions déconcentrées. Une fiabilisation des données sources a permis une ventilation plus fine cette année. Les ventilations a posteriori prennent donc en compte, pour le programme “ Transmission des savoirs et démocratisation de la culture ”, à la fois les effectifs d’administration centrale mais aussi les effectifs déconcentrés dans la perspective d’une analyse des coûts plus fine et pertinente. Un retro transfert est par ailleurs opéré entre le programme « soutien et pilotage des politiques de l’équipement » et les programmes « Patrimoines » et « Transmission des savoirs et démocratisation de la culture ». Ce rétro transfert concerne des personnels qui sont mis à disposition du ministère de la culture et de la communication dans les écoles d'architecture et dans les SDAP. Ces personnels sont imputés directement sur les actions 175.2 “ architecture ” et 224.1 “ Soutien aux établissements d’enseignement supérieur et insertion professionnelle “ en fonction de leur affectation réelle. 2- Les crédits de fonctionnement - Les crédits de formation, d’action sociale, d'études, de fonctionnement et d'entretien de l'administration centrale et des DRAC ainsi que les loyers budgétaires ont également été répartis au prorata des effectifs : effectifs globaux pour les crédits d’action sociale, les crédits informatiques et les loyers budgétaires, effectifs centraux pour les crédits de fonctionnement de l’administration centrale et pour les crédits de formation (dont le montant sur l’action “ Fonctions de soutien du ministère ” ne concerne que les personnels payés en centrale), effectifs des DRAC pour les crédits de fonctionnement des DRAC. Les crédits de formation ventilés ici correspondent aux crédits de formations généralistes, organisées par la DAG (direction de l'administration générale). Les formations spécifiques ou formations métiers sont intégrées dans les crédits directs des actions du programme.
+- **Note** : les modalités de déversement choisies ne diffèrent pas d’un programme à l’autre. Ces modalités seront donc décrites à partir des clés de répartition déterminées. Le ministère de la culture a déterminé 3 clés de répartition principales (affinées selon les besoins et les crédits à ventiler) : imputation au prorata du poids direct des actions imputation au prorata des effectifs imputation directe 1 - Les crédits de rémunérations Les rémunérations des agents comptabilisés en dépenses directes sur l’action “ Fonctions de soutien du ministère ” ont été re-ventilées sur l’ensemble des autres actions des programmes de la mission culture au prorata des effectifs par action. Ces effectifs exécutés, sont utilisés en ETPT et hors BCRD (Budget civil de recherche et de développement). La ventilation des effectifs des DRAC est établie en fonction de la réalité de l’activité des personnels de ces directions déconcentrées. Une fiabilisation des données sources a permis une ventilation plus fine cette année. Les ventilations a posteriori prennent donc en compte, pour le programme “ Transmission des savoirs et démocratisation de la culture ”, à la fois les effectifs d’administration centrale mais aussi les effectifs déconcentrés dans la perspective d’une analyse des coûts plus fine et pertinente. Un retro transfert est par ailleurs opéré entre le programme « soutien et pilotage des politiques de l’équipement » et les programmes « Patrimoines » et « Transmission des savoirs et démocratisation de la culture ». Ce rétro transfert concerne des personnels qui sont mis à disposition du ministère de la culture et de la communication dans les écoles d'architecture et dans les SDAP. Ces personnels sont imputés directement sur les actions 175.2 “ architecture ” et 224.1 “ Soutien aux établissements d’enseignement supérieur et insertion professionnelle “ en fonction de leur affectation réelle. 2- Les crédits de fonctionnement - Les crédits de formation, d’action sociale, d'études, de fonctionnement et d'entretien de l'administration centrale et des DRAC ainsi que les loyers budgétaires ont également été répartis au prorata des effectifs : effectifs globaux pour les crédits d’action sociale, les crédits informatiques et les loyers budgétaires, effectifs centraux pour les crédits de fonctionnement de l’administration centrale et pour les crédits de formation (dont le montant sur l’action “ Fonctions de soutien du ministère ” ne concerne que les personnels payés en centrale), effectifs des DRAC pour les crédits de fonctionnement des DRAC. Les crédits de formation ventilés ici correspondent aux crédits de formations généralistes, organisées par la DAG (direction de l'administration générale). Les formations spécifiques ou formations métiers sont intégrées dans les crédits directs des actions du programme.
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 Patrimoines Programme n° 175 ANALYSE DES COÛTS PLR 2007 -->
@@ -2800,10 +2689,8 @@ Au titre du programme Création, la lettre de mission de la ministre insiste plu
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p094-t254 pages=94 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2822,10 +2709,8 @@ Au titre du programme Création, la lettre de mission de la ministre insiste plu
 | Totaux des AE consommées |  |  | 55 570 682 | 314 482 546 | 6 557 334 | 412 343 585 | 788 954 147 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p094-t518 pages=94 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2849,10 +2734,8 @@ Au titre du programme Création, la lettre de mission de la ministre insiste plu
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p095-t255 pages=95 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2868,10 +2751,8 @@ Au titre du programme Création, la lettre de mission de la ministre insiste plu
 | Totaux des AE consommées |  |  | 49 114 732 | 313 071 948 | 17 881 100 | 408 590 773 |  | 788 658 553 |
 <!-- /tableau -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p095-t481 pages=95 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2909,10 +2790,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 97 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 131 Création 97 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p097-t237 pages=97 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2939,10 +2818,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p097-t665 pages=97 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2956,30 +2833,24 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p098-t274 pages=98 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 05/04/2007 |  |  |  |  | 29 899 |  | 29 899 |  |
 <!-- /tableau -->
 
-#### DÉCRET DE VIREMENT
-
 <!-- tableau id=p098-t369 pages=98 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/11/2007 |  | 1 521 201 |  | 6 118 567 |  |  |  |  |
 <!-- /tableau -->
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p098-t465 pages=98 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2988,10 +2859,8 @@ DÉCRET D’AVANCE
 | Totaux |  |  |  |  |  | 1 852 640 |  | 594 461 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p098-t594 pages=98 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3000,10 +2869,8 @@ ARRÊTÉ DE REPORT
 | Totaux |  | 5 475 282 |  | 651 667 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p098-t723 pages=98-99 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3044,20 +2911,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 99 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 131 Création 99 -->
 
-#### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p099-t554 pages=99 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 |  |  |  |  |  |  |  | 4 300 000 |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p099-t649 pages=99 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3073,7 +2936,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-<!-- tableau id=p100-t336 pages=100-101 unite="(En millions d’euros)" -->
+<!-- tableau id=p100-t336 pages=100-101 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110307 | Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale | nc | nc | nc |
@@ -3129,10 +2994,9 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- p. 101 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 131 Création 101 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p101-t439 pages=101 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p101-t439 pages=101 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -3162,10 +3026,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p103-t236 pages=103 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3236,7 +3098,7 @@ ACTION n° 04 : Économie des professions et des industries culturelles
 #### INDICATEUR 1.1 : Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État.
 
 <!-- tableau id=p106-t274 pages=106 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3248,7 +3110,7 @@ Précisions méthodologiques : Source des données : suivi annuel des bénéfici
 #### INDICATEUR 1.2 : Taux d’entrée et taux de sortie des compagnies et des ensembles dans les dispositifs d’aide.
 
 <!-- tableau id=p106-t510 pages=106 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3264,7 +3126,7 @@ Précisions méthodologiques : NC : Non concerné Sources des données : Applica
 #### INDICATEUR 1.3 : Taux de la création par rapport au nombre de fauteuils mis en vente.
 
 <!-- tableau id=p107-t154 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3276,7 +3138,7 @@ Précisions méthodologiques : Sources des données : enquête réalisée par la
 #### INDICATEUR 1.4 : Evolution du nombre total de nouveaux titres publiés dans les secteurs de vente lente.
 
 <!-- tableau id=p107-t354 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3295,7 +3157,7 @@ En termes d’offre artistique au cours de la saison 2006/2007, l’effort des �
 #### INDICATEUR 2.1 : Equilibre financier des structures
 
 <!-- tableau id=p108-t417 pages=108 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3309,7 +3171,7 @@ Précisions méthodologiques Compte tenu de la date d’approbation des comptes 
 #### INDICATEUR 2.2 : Place de la rémunération des artistes du spectacle vivant et des acquisitions en arts plastiques dans les structures subventionnées
 
 <!-- tableau id=p108-t722 pages=108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3325,7 +3187,7 @@ Précisions méthodologiques : NC : Non concerné Compte tenu de la date d’app
 #### INDICATEUR 2.3 : Part des structures bénéficiant d’une subvention de fonctionnement ayant signé une convention avec l’Etat
 
 <!-- tableau id=p109-t340 pages=109 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3342,7 +3204,7 @@ La garantie par l’Etat des conditions économiques de la production se traduit
 #### INDICATEUR 3.1 : Evolution de la fréquentation des lieux subventionnés par secteur.
 
 <!-- tableau id=p110-t636 pages=110 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3361,7 +3223,7 @@ Précisions méthodologiques : ND : non disponible Sources des données : Pour l
 #### INDICATEUR 3.2 : Taux de places vendues par rapport à la jauge mise en vente dans les lieux subventionnés.
 
 <!-- tableau id=p111-t289 pages=111 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3373,7 +3235,7 @@ Précisions méthodologiques : Sources des données : enquête réalisée par la
 #### INDICATEUR 3.3 : Part du public scolaire (en sorties scolaires) dans la fréquentation, par secteur.
 
 <!-- tableau id=p111-t487 pages=111 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3393,7 +3255,7 @@ La fréquentation payante au siège des institutions de spectacle subventionnée
 #### INDICATEUR 4.1 : Proportion des représentations hors ville-siège et des expositions hors les murs des structures de production et de diffusion.
 
 <!-- tableau id=p112-t718 pages=112 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3409,7 +3271,7 @@ Précisions méthodologiques : Sources des données : pour le spectacle vivant (
 #### INDICATEUR 4.2 : Evolution de la part de marché des commerces culturels indépendants
 
 <!-- tableau id=p113-t291 pages=113 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3422,7 +3284,7 @@ Précisions méthodologiques ND : non disponible NC : non concerné Sources des 
 #### INDICATEUR 4.3 : Efficacité du soutien à l’exportation des industries culturelles (livres et disques).
 
 <!-- tableau id=p113-t512 pages=113 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3439,10 +3301,8 @@ L’objectif consiste à améliorer la circulation des œuvres et des production
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p115-t221 pages=115 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3529,10 +3389,8 @@ L’écart important par rapport aux prévisions de flux résulte d’une part, 
 
 45 entrées ont été constatées pour la filière technique et d'enseignement, dont 35 recrutements externes à la date moyenne du 1er juillet. Le coût moyen des entrants est de 23 471 €. 1 entrée a été constatée pour la filière accueil, surveillance et magasinage, au titre d'un recrutement externe à la date moyenne du 1er juillet. Le coût moyen des entrants est de 22 715 €. 6 entrées ont été constatées pour la filière scientifique à la date moyenne du 1er juillet. Le coût moyen des entrants est de 49 005 €.
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p118-t238 pages=118 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -3546,10 +3404,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 Les emplois du programme sont majoritairement ceux de la délégation aux arts plastiques.
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p118-t416 pages=118 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -3587,10 +3443,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 <!-- p. 120 -->
 <!-- entete-page: 120 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p120-t170 pages=120 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3620,10 +3474,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p121-t204 pages=121 -->
-ACTION n° 01 : Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : ACTION n° 01 : Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3633,10 +3485,8 @@ ACTION n° 01 : Soutien à la création, à la production et à la diffusion du 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p121-t353 pages=121 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3645,7 +3495,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p121-t438 pages=121 -->
-Les dépenses de fonctionnement ont été exécutées comme suit :
+- **Titre** : Les dépenses de fonctionnement ont été exécutées comme suit :
 
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommés | CP › Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3682,10 +3532,8 @@ La subvention destinée au Centre National de la chanson, des Variétés et du J
 
 - à l’Opéra de Paris (- 4,73 M€ en AE et - 6,7 M€ en CP par rapport à la prévision budgétaire) : fin 2006, le ministère avait anticipé le versement de la subvention 2007 à l’établissement à hauteur de 3,8 M€ en AE et de 3,4 M€ en CP (subvention 2007 diminuée d’autant en début de gestion 2007) : cette mesure avait pour objectif d’optimiser la consommation de crédits en 2006, en raison de l’impossibilité technique en fin de gestion, de mettre en place certaines opérations d’investissement et de liquider un certain nombre de subventions de fonctionnement faute de pièces justificatives nécessaires ; enfin 0,93 M€ en AE et 3,3 M€ en CP correspondent au reliquat de gel pesant sur l’établissement.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p122-t456 pages=122 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3721,10 +3569,8 @@ Les crédits d’investissement ont été minorés de 4,18 M€ en AE et de 1,39
 | Total | 8,90 | 4,72 | -4,18 | 8,00 | 6,60 | -1,39 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p123-t317 pages=123 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3734,7 +3580,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p123-t427 pages=123 -->
-La consommation des 338,73 M€ en AE et des 343,69 M€ en CP de crédits d’intervention s’est répartie comme suit entre l’administration centrale et les services déconcentrés :
+- **Titre** : La consommation des 338,73 M€ en AE et des 343,69 M€ en CP de crédits d’intervention s’est répartie comme suit entre l’administration centrale et les services déconcentrés :
 
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommé | CP › s Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3870,10 +3716,8 @@ Entre la LFI 2007 (265,54 M€) et les crédits de fonctionnement consommés en 
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p126-t180 pages=126 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3882,10 +3726,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 1 796 000 |  | 1 796 000 |  |
 <!-- /tableau -->
 
-#### Dépenses de fonctionnement autres que celles de personnel
-
 <!-- tableau id=p126-t275 pages=126 -->
-Dépenses de fonctionnement autres que celles de personnel
+- **Titre** : Dépenses de fonctionnement autres que celles de personnel
 
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommés | CP › Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3924,10 +3766,8 @@ Les crédits de subventions pour charge de service public ont été majorés de 
 
 Enfin, des opérations intervenues en cours de gestion 2007, non budgétées au moment de l’élaboration du PLF 2007, comme les expositions « Kiefer 2007» et « Serra 2008 » au Grand Palais ont nécessité un abondement par redéploiement au sein du programme Création (0,5 M€ en AE=CP) : ces crédits ont été attribués au CNAP et à la RMN chargés de l’organisation des expositions. Par ailleurs, l’écart négatif entre la LFI et l’exécution des crédits pour le Jeu de Paume correspond  à l’application de la réserve de précaution ayant  porté sur la dotation de l’établissement.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p127-t211 pages=127 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3970,10 +3810,8 @@ Principalement pour des questions de ré-imputations comptables, les crédits d�
 <!-- p. 128 -->
 <!-- entete-page: 128 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p128-t150 pages=128 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3983,7 +3821,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p128-t260 pages=128 -->
-La consommation des 28,96 M€ en AE et des 26,12 M€ en CP de crédits d’intervention s’est répartie comme suit entre l’administration centrale et les services déconcentrés :
+- **Titre** : La consommation des 28,96 M€ en AE et des 26,12 M€ en CP de crédits d’intervention s’est répartie comme suit entre l’administration centrale et les services déconcentrés :
 
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommés | CP › Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4047,10 +3885,8 @@ Entre la LFI 2007 (17 M€) et les crédits de fonctionnement consommés en DRAC
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p129-t508 pages=129 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4059,10 +3895,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 La Bibliothèque Publique d’Information (BPI) a bénéficié de 98 % des crédits initialement prévus. L’écart de 0,12 M€ entre les crédits de la LFI et les crédits consommés s’explique d’une part par la régulation budgétaire (0,24 M€ en AE=CP) et d’autre part par l’exercice de la fongibilité depuis les crédits d’intervention pour certaines actions spécifiques de la BPI dans le cadre du Plan Livre (0,12 M€ en AE=CP). Sur les 6,75 M€ en AE=CP de subvention, 0,62 M€ auront été consacrés à des opérations d’investissement et 6,13 M€ au titre du fonctionnement de l’établissement.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p129-t691 pages=129 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4074,10 +3908,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 130 -->
 <!-- entete-page: 130 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### Crédits centraux
-
 <!-- tableau id=p130-t127 pages=130 -->
-Crédits centraux
+- **Titre** : Crédits centraux
 
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommés | CP › Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4138,10 +3970,8 @@ L’abondement de 2,35 M€ en CP sur les crédits d’investissement concerne l
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p131-t180 pages=131 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4150,10 +3980,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits destinés au Centre National du Livre (0,2 M€ en AE=CP) initialement intégrés aux crédits d’intervention sur l’action Livre et lecture ont fait l’objet d’un mouvement de fongibilité en faveur des crédits de fonctionnement sur l’action Industries culturelles. Par ailleurs, la subvention destinée au Centre National de la chanson, des Variétés et du Jazz (0,36 M€ en AE=CP) initialement intégrée en crédits de fonctionnement sur l’action Spectacle vivant a été exécutée sur l’action Industries culturelles. En raison de problèmes techniques rencontrés dans les outils comptables, seuls 0,13 M€ ont pu être versés fin 2007, le solde a été reporté sur 2008. Le PLF 2008 intègre ces modifications de nomenclature.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p131-t375 pages=131 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4163,7 +3991,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p131-t473 pages=131 -->
-Les crédits d’intervention ont été répartis comme suit entre l’administration centrale et les services déconcentrés :
+- **Titre** : Les crédits d’intervention ont été répartis comme suit entre l’administration centrale et les services déconcentrés :
 
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommés | CP › Ecart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4219,7 +4047,7 @@ Concernant les crédits Spectacle vivant, la consommation supérieure de 3,14 M�
 #### Crédits déconcentrés
 
 <!-- tableau id=p132-t600 pages=132 -->
-La consommation des 6,98 M€ en AE et des 7,32 M€ en CP en DRAC a été répartie comme suit entre le soutien à l’économie du livre, du cinéma et à l’industrie du disque : Livre
+- **Titre** : La consommation des 6,98 M€ en AE et des 7,32 M€ en CP en DRAC a été répartie comme suit entre le soutien à l’économie du livre, du cinéma et à l’industrie du disque : Livre
 
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommés | CP › Ecart | Nombre de bénéficiaires | Coût moyen unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4232,7 +4060,7 @@ La consommation des 6,98 M€ en AE et des 7,32 M€ en CP en DRAC a été répa
 <!-- /tableau -->
 
 <!-- tableau id=p132-t723 pages=132 -->
-Cinéma
+- **Titre** : Cinéma
 
 | En M€ | AE › LFI | AE › Consommés | AE › Ecart | CP › LFI | CP › Consommés | CP › Ecart | Nombre de bénéficiaires | Coût moyen unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4259,10 +4087,8 @@ Les crédits cinéma sont essentiellement consacrés :
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p134-t221 pages=134 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4272,10 +4098,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 306 841 719 | 312 361 116 | 299 909 144 | 300 409 488 | 308 192 695 | 305 146 210 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p134-t396 pages=134 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 (RAP) | Prévision 2007 (Budget prévisionnel) | Réalisation 2007 (Compte financier) |
 | --- | --- | --- | --- |
@@ -4284,10 +4108,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETP) rémunérés par les opérateurs (hors plafond d’emplois du ministère) | 3 544 | 3 663 | 3 597 |
 <!-- /tableau -->
 
-#### EMPLOIS DES OPERATEURS
-
 <!-- tableau id=p134-t538 pages=134-135 -->
-EMPLOIS DES OPERATEURS
+- **Titre** : EMPLOIS DES OPERATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4342,10 +4164,9 @@ Dans le cadre de ses missions statutaires, l’Opéra national de Paris a pour o
 
 - Proportion des représentations hors ville siège des structures de production et de diffusion subventionnées, - Part des établissements en conformité avec la charte d’accessibilité des personnes handicapées dans la fréquentation des établissements ouverts au public (programme 224).
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p137-t211 pages=137 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p137-t211 pages=137 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4355,10 +4176,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux | 111 808 | 111 808 | 113 302 | 113 902 | 108 574 | 107 207 |
 <!-- /tableau -->
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p137-t371 pages=137 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -4372,7 +4191,7 @@ Commentaires techniques : Hors quote-part de la subvention d’investissement vi
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p137-t576 pages=137 -->
-Prévision 2007 (budget prévisionnel) (En milliers d’euros)
+- **Titre** : Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement Totaux |
 | --- | --- | --- |
@@ -4382,7 +4201,7 @@ Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 Hors dotation aux amortissements et provisions (10,42 M€)
 
 <!-- tableau id=p137-t649 pages=137 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Personnel (1) | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -4394,10 +4213,8 @@ Hors dotation aux amortissements et provisions (11,527 M€) (1) Les dépenses d
 <!-- p. 138 -->
 <!-- entete-page: 138 Création Programme n° 131 OPÉRATEURS PLR 2007 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p138-t141 pages=138 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -4451,10 +4268,9 @@ Ces établissements développent plusieurs axes prioritaires dans le domaine du 
 <!-- p. 140 -->
 <!-- entete-page: 140 Création Programme n° 131 OPÉRATEURS PLR 2007 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p140-t160 pages=140 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p140-t160 pages=140 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4467,7 +4283,7 @@ FINANCEMENT DE L’ÉTAT
 #### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p140-t330 pages=140 -->
-Prévision 2007 (En milliers d’euros)
+- **Titre** : Prévision 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -4477,7 +4293,7 @@ Prévision 2007 (En milliers d’euros)
 Total
 
 <!-- tableau id=p140-t394 pages=140 -->
-88 997 Exécution 2007 (En milliers d’euros)
+- **Titre** : 88 997 Exécution 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -4493,7 +4309,7 @@ Total
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p140-t528 pages=140 -->
-Prévision 2007 (budget prévisionnel) (En milliers d’euros)
+- **Titre** : Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -4501,7 +4317,7 @@ Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p140-t581 pages=140 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Personnel (1) | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -4514,10 +4330,8 @@ Commentaires techniques :
 
 Lors de la rédaction de ce document, les comptes financiers 2007 qui présentent la réalisation effective des crédits ouverts ne sont pas encore tous disponibles. Le délai réglementaire de production des comptes d’une année N et de validation par le conseil d'administration est fixé au 30 avril de l’année N+1. Par conséquent, la dernière prévision budgétaire 2007 est indiquée pour les ressources et les dépenses de l’opérateur.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p140-t719 pages=140 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -4568,10 +4382,9 @@ Les orientations stratégiques identifiées dans le contrat de performance porte
 <!-- p. 143 -->
 <!-- entete-page: PLR 2007 OPÉRATEURS Programme n° 131 Création 143 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p143-t160 pages=143 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p143-t160 pages=143 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4587,7 +4400,7 @@ En 2006, la subvention pour charge de service public prend en compte les dépens
 #### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p143-t378 pages=143 -->
-Prévision 2007 (En milliers d’euros)
+- **Titre** : Prévision 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -4595,7 +4408,7 @@ Prévision 2007 (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p143-t442 pages=143 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -4606,10 +4419,8 @@ Commentaires techniques :
 
 La différence entre la subvention d’Etat inscrite au budget prévisionnel de l’établissement et le financement de l’Etat est due à la TVA Hors quote-part de subventions d'investissement virée au compte de résultat et neutralisation des amortissements
 
-#### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p143-t576 pages=143 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision 2007 (budget prévisionnel) › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Totaux |
 | --- | --- | --- | --- |
@@ -4625,10 +4436,8 @@ Le fonctionnement en exécution intègre 7 653K de comptes à code non ventilés
 <!-- p. 144 -->
 <!-- entete-page: 144 Création Programme n° 131 OPÉRATEURS PLR 2007 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p144-t141 pages=144 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -4663,10 +4472,9 @@ L’établissement a signé un contrat d'objectifs et de moyens pour la période
 
 L'objectif principal de l'année 2007 a été l’achèvement des travaux de rénovation de la Grande Halle et la réouverture du bâtiment en septembre. Cette opération s'inscrit dans le cadre des objectifs prioritaires fixés en commun avec les tutelles lors de la rédaction du contrat d’objectifs et de moyens. Elle va de pair avec l'objectif de renforcement et d'adaptation de l'offre culturelle de l'EPPGHV. L'élargissement de l'accès aux activités, grâce notamment à une connaissance approfondie des publics et une amélioration des outils de communication et de signalétique demeure  un objectif prioritaire pour  l'EPPGHV. Enfin, l'EPPGHV s'attache à améliorer la gouvernance de l'établissement, par le développement du contrôle de gestion, une maîtrise de ses charges fixes et une réflexion  sur ses investissements pluriannuels. L'EPPGHV est par ailleurs partie prenante de  l'objectif n°3 du Programme 131 : « Augmenter la fréquentation du public sur les lieux culturels sur l'ensemble du territoire » et l’objectif n°3 du Programme 224 « Favoriser un accès équitable à la culture ».
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p145-t510 pages=145 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p145-t510 pages=145 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4675,10 +4483,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux | 27 697 | 33 316 | 27 924 | 27 924 | 29 033 | 29 033 |
 <!-- /tableau -->
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p145-t657 pages=145 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -4696,10 +4502,8 @@ La différence entre la subvention d’Etat inscrite au budget prévisionnel de 
 
 Hors quote-part de subventions d'investissement virée au compte de résultat et neutralisation des amortissements
 
-#### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p146-t164 pages=146 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision 2007 (budget prévisionnel) › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Totaux |
 | --- | --- | --- | --- |
@@ -4710,10 +4514,8 @@ DÉPENSES DE L’OPÉRATEUR
 
 Hors dotation aux amortissements et provisions
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p146-t323 pages=146 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -4782,10 +4584,8 @@ Soutien à la création, à la production, à la diffusion et à la valorisation
 <!-- p. 149 -->
 <!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 131 Création 149 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p149-t184 pages=149 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -4815,10 +4615,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- p. 150 -->
 <!-- entete-page: 150 Création Programme n° 131 ANALYSE DES COÛTS PLR 2007 -->
 
-#### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p150-t143 pages=150 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4834,9 +4632,9 @@ DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 | --- | --- |
 | Ventilation des dépenses de pilotage, de soutien et/ou de polyvalence vers (+) ou en provenance (-) d’autres programmes | -57 413 581 |
 | Transmission des savoirs et démocratisation de la culture (Mission « Culture ») | -57 413 581 |
-<!-- /tableau -->
 
-NB : les modalités de déversement choisies ne diffèrent pas d’un programme à l’autre. Ces modalités seront donc décrites à partir de la nature des crédits ventilés. Le ministère de la culture a déterminé 3 clés de répartition principales (affinées selon les besoins et les crédits à ventiler) :
+- **Note** : les modalités de déversement choisies ne diffèrent pas d’un programme à l’autre. Ces modalités seront donc décrites à partir de la nature des crédits ventilés. Le ministère de la culture a déterminé 3 clés de répartition principales (affinées selon les besoins et les crédits à ventiler) :
+<!-- /tableau -->
 
 - imputation au prorata du poids direct des actions, - imputation au prorata des effectifs, - imputation directe. 1 - Les crédits de rémunérations Les rémunérations des agents comptabilisés en coûts directs sur l’action “ Fonctions de soutien du ministère ” ont été re-ventilées sur l’ensemble des autres actions des programmes de la mission culture au prorata des effectifs par action. Ces effectifs, exécutés en 2007, sont utilisés en ETPT et hors BCRD (Budget civil de recherche et de développement). L'ensemble des calculs réalisés au titre de la mission Culture a été fait hors crédits BCRD, en effet, la totalité de ces crédits concerne le programme 186 “ Recherche culturelle et culture scientifique ” de la mission “ Recherche et enseignement supérieur ”. Or, le ministère a retenu à ce stade, compte tenu de la faiblesse relative des sommes en jeu et en conformité avec l’avis du CIAP sur le sujet, de ne procéder à aucun déversement a posteriori entre la mission Culture et la mission Recherche culturelle et culture scientifique. La ventilation des effectifs des DRAC est établie en fonction de la réalité de l’activité des personnels de ces directions déconcentrées. Une fiabilisation des données sources a permis une ventilation plus fine cette année. Les ventilations a posteriori prennent donc en compte, pour le programme “ Transmission des savoirs et démocratisation de la culture ”, à la fois les effectifs directs mais aussi les effectifs déconcentrés dans la perspective d’une analyse des coûts plus fine et pertinente. 2- Les crédits de fonctionnement - Les crédits de formation, d’action sociale, d'études, de fonctionnement et d'entretien de l'administration centrale et des DRAC ainsi que les loyers budgétaires ont également été répartis au prorata des effectifs : effectifs globaux pour les crédits d’action sociale, les crédits informatiques et les loyers budgétaires, effectifs centraux pour les crédits de fonctionnement de l’administration centrale et pour les crédits de formation (dont le montant sur l’action “ Fonctions de soutien du ministère ” ne concerne que les personnels payés en centrale), effectifs des DRAC pour les crédits de fonctionnement des DRAC. Les crédits de formation ventilés ici correspondent aux crédits de formations généralistes, organisées par la DAG (direction de l'administration générale). Les formations spécifiques ou formations métiers étant intégrées dans les crédits directs des actions du programme.
 
@@ -5001,10 +4799,8 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p162-t254 pages=162 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5032,10 +4828,8 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- p. 163 -->
 <!-- entete-page: PLR 2007 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 163 -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p163-t254 pages=163 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5065,10 +4859,8 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 
 #### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-#### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p164-t255 pages=164 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5093,10 +4885,8 @@ part des crédits d’éducation artistique et culturelle dirigés vers les terr
 <!-- p. 165 -->
 <!-- entete-page: PLR 2007 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 165 -->
 
-#### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p165-t254 pages=165 lignes="Prévision LFI 2006|Consommation 2006" -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5143,10 +4933,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 167 -->
 <!-- entete-page: PLR 2007 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 167 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p167-t237 pages=167 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5174,10 +4962,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-#### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p167-t686 pages=167 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2006 | Autorisations d’engagement › Prévues en LFI pour 2007 | Autorisations d’engagement › Ouvertes en 2007 | Crédits de paiement › Ouverts en 2006 | Crédits de paiement › Prévus en LFI pour 2007 | Crédits de paiement › Ouverts en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5191,10 +4977,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-#### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p168-t274 pages=168 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5205,20 +4989,16 @@ DÉCRET DE TRANSFERT
 | Totaux |  | 4 937 |  | 4 937 | 17 342 384 |  | 17 342 384 |  |
 <!-- /tableau -->
 
-#### DÉCRET DE VIREMENT
-
 <!-- tableau id=p168-t427 pages=168 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/11/2007 |  | 151 799 |  | 151 799 |  |  |  |  |
 <!-- /tableau -->
 
-#### DÉCRET D’AVANCE
-
 <!-- tableau id=p168-t522 pages=168 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5227,10 +5007,8 @@ DÉCRET D’AVANCE
 | Totaux |  |  |  |  |  | 1 325 718 |  | 493 833 |
 <!-- /tableau -->
 
-#### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p168-t651 pages=168 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5242,10 +5020,8 @@ ARRÊTÉ DE REPORT
 <!-- p. 169 -->
 <!-- entete-page: PLR 2007 Transmission des savoirs et démocratisation de la culture CRÉDITS DU PROGRAMME Programme n° 224 169 -->
 
-#### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p169-t137 pages=169 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5283,20 +5059,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | Totaux | 41 047 | 2 563 206 | 41 047 | 2 563 206 |  |  |  |  |
 <!-- /tableau -->
 
-#### PROJET LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p169-t614 pages=169 -->
-PROJET LOI DE FINANCES RECTIFICATIVE
+- **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/12/2007 | 19 915 |  | 19 915 |  |  | 2 756 373 |  | 2 756 373 |
 <!-- /tableau -->
 
-#### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p169-t709 pages=169 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5308,10 +5080,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p170-t236 pages=170 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5372,7 +5142,7 @@ ACTION n° 07 : Fonctions de soutien du ministère
 #### INDICATEUR 1.1 : Taux d’insertion dans un emploi en rapport avec la formation reçue dans un établissement sous tutelle ou sous contrôle du ministère de la Culture et de la Communication, dans un délai de 3 ans après l’obtention du diplôme.
 
 <!-- tableau id=p172-t286 pages=172 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5399,7 +5169,7 @@ L’objectif est l’amélioration de l’adéquation entre formation et emploi 
 #### INDICATEUR 2.1 : Part des enfants et des jeunes d’âge scolaire ayant bénéficié d’une action éducative d’une structure subventionnée par le ministère de la Culture et de la Communication
 
 <!-- tableau id=p174-t394 pages=174 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5418,7 +5188,7 @@ La mise en œuvre du plan de relance de l’éducation artistique et culturelle 
 #### INDICATEUR 3.1 : Part des établissements en conformité avec la charte d’accessibilité des personnes handicapées dans la fréquentation des établissements ouverts au public.
 
 <!-- tableau id=p175-t549 pages=175 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5434,7 +5204,7 @@ Commentaires techniques : Ont été pris en compte, cette année, tous les étab
 #### INDICATEUR 3.2 : Effort de développement de l’éducation artistique et culturelle dans les territoires prioritaires : part des crédits d’éducation artistique et culturelle dirigés vers les territoires prioritaires par rapport à la proportion d’élèves scolarisés dans ces territoires.
 
 <!-- tableau id=p176-t178 pages=176 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5453,7 +5223,7 @@ L’augmentation des résultats de l’indicateur est due, outre l’augmentatio
 #### INDICATEUR 4.1 : Part d’étudiants européens et étrangers accueillis dans des institutions culturelles et des structures de formation en France subventionnées par le ministère.
 
 <!-- tableau id=p177-t657 pages=177 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5473,7 +5243,7 @@ La création d’un espace culturel européen est une des priorités du ministè
 #### INDICATEUR 5.1 : Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p178-t687 pages=178 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5490,7 +5260,7 @@ Le calcul du coût des fonctions de soutien, inclut la masse salariale des perso
 #### INDICATEUR 5.2 : Part des effectifs du ministère affectés à la gestion des ressources humaines
 
 <!-- tableau id=p179-t307 pages=179 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5506,10 +5276,8 @@ Le résultat de l’indicateur relatif au coût des fonctions de soutien par ETP
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p181-t221 pages=181 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5606,10 +5374,8 @@ L’écart important par rapport aux prévisions de flux résulte d’une part d
 
 9 entrées ont été constatées pour la filière accueil, surveillance et magasinage, dont 7 recrutements externes à la date moyenne du 1er juillet. Le coût moyen des entrants est de 25 451 €. 61 entrées ont été constatées pour la filière scientifique dont 42 recrutements externes à la date moyenne du 1er juillet. Le coût moyen des entrants est de 37 877 €.
 
-#### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p184-t213 pages=184 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -5625,10 +5391,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 Le transfert en gestion de 343 ETPT correspond aux personnels du ministère de l’équipement en fonction au ministère de la culture. Cette opération est effective depuis le transfert des services départementaux de l’architecture et du patrimoine et des écoles d’architectures du périmètre Équipement vers le périmètre Culture. Les emplois et les crédits sont inscrits sur le budget du ministère de la culture et de la communication, mais les agents concernés continuent à être rémunérés par le ministère de l’équipement. Par conséquent, le ministère de la culture rétrocède en fin d’année, la consommation de crédits et d’emplois liée à ces personnels. Les emplois transférés émargent pour moitié sur l’action 1 (« Soutien au établissements d’enseignement supérieur et insertion professionnelle ») en ce qui concerne les personnels des écoles d’architecture et pour l’autre moitié sur l’action 7 (« Fonctions de soutien du ministère ») en ce qui concerne les personnels des SDAP, ainsi que l’ensemble des personnels affectés dans les services déconcentrés du ministère de la culture. D’autre part, les écarts constatés s’expliquent par la vacance constatée au sein des services déconcentrés du ministère (DRAC mais surtout SDAP). Cette sous-consommation des ETPT sur l’action 7 notamment (« fonctions de soutien du ministère »), action dans laquelle sont décomptés l’intégralité des personnels déconcentrés) est analysée comme un déficit d’attractivité de ces postes en services déconcentrés, postes qui mériteraient un soutien indemnitaire conséquent, si le ministère disposait des crédits nécessaires à cette revalorisation.
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p184-t598 pages=184 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -5666,10 +5430,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 <!-- p. 186 -->
 <!-- entete-page: 186 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p186-t170 pages=186 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -5699,10 +5461,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p187-t204 pages=187 -->
-ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et insertion professionnelle
+- **Titre** : ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et insertion professionnelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5712,10 +5472,8 @@ ACTION n° 01 : Soutien aux établissements d’enseignement supérieur et inser
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p187-t353 pages=187 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5778,10 +5536,8 @@ La subvention pour charges de service public s’élève à 5,18 M€ en AE=CP d
 
 En ce qui concerne la valorisation des acquis de l’expérience (VAE), une partie de l’exécution des crédits s’est effectuée sous forme de dépenses d’intervention (cf. infra), les opérateurs de la VAE étant principalement des écoles territoriales d’art et des CEFEDEM à statut associatifs.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p188-t518 pages=188 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5798,7 +5554,7 @@ Les dépenses d’investissement s’élèvent à 8,44 M€ en AE et à 17,67 M�
 #### Les écoles d’architecture
 
 <!-- tableau id=p188-t726 pages=188-189 -->
-La répartition des crédits est la suivante :
+- **Titre** : La répartition des crédits est la suivante :
 
 | En M€ | Maîtrise d’ouvrage | LFI 2007 › AE | LFI 2007 › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -5824,7 +5580,7 @@ La répartition des crédits est la suivante :
 #### Les écoles d’art
 
 <!-- tableau id=p189-t576 pages=189 -->
-La répartition des crédits est la suivante :
+- **Titre** : La répartition des crédits est la suivante :
 
 | En M€ | LFI 2007 › AE | LFI 2007 › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -5843,10 +5599,8 @@ La répartition des crédits est la suivante :
 <!-- p. 190 -->
 <!-- entete-page: 190 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p190-t237 pages=190 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5947,10 +5701,8 @@ Les dépenses d’investissement s’élèvent à 1,85 M€ en CP et sont infér
 | TOTAL | 6,44 | 4,26 | nc | 1,85 |
 <!-- /tableau -->
 
-#### ACTION n° 02 : Soutien à l’éducation artistique et culturelle
-
 <!-- tableau id=p192-t550 pages=192 -->
-ACTION n° 02 : Soutien à l’éducation artistique et culturelle
+- **Titre** : ACTION n° 02 : Soutien à l’éducation artistique et culturelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5960,10 +5712,8 @@ ACTION n° 02 : Soutien à l’éducation artistique et culturelle
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p192-t700 pages=192 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5984,10 +5734,8 @@ Elles correspondent à l’organisation du premier symposium international de l�
 
 Les dépenses de fonctionnement correspondent à la subvention pour charge de service public du CNC. Celle-ci, une fois retirée la réserve de précaution de 5%, a bien été consommée dans sa quasi-globalité. Ces crédits financent la numérisation et la diffusion du catalogue «Images de la Culture», dispositif visant à soutenir la diffusion dans le secteur non commercial d’un catalogue de 2 000 œuvres documentaires.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p193-t301 pages=193 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6028,10 +5776,8 @@ Ces résultats sont cohérents avec les priorités budgétaires du ministère qu
 | Montant moyen par enfant consacré à l'éducation artistique et culturelle dans le temps scolaire (en euros) | 10,66 |
 <!-- /tableau -->
 
-#### ACTION n° 03 : Soutien aux établissements d’enseignement spécialisé
-
 <!-- tableau id=p194-t374 pages=194 -->
-ACTION n° 03 : Soutien aux établissements d’enseignement spécialisé
+- **Titre** : ACTION n° 03 : Soutien aux établissements d’enseignement spécialisé
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6041,10 +5787,8 @@ ACTION n° 03 : Soutien aux établissements d’enseignement spécialisé
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p194-t524 pages=194 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6055,7 +5799,7 @@ DÉPENSES D’INTERVENTION
 Les dépenses d’interventions sont réparties de la façon suivante :
 
 <!-- tableau id=p194-t634 pages=194 -->
-PLF 2007 LFI 2007 Exécution
+- **Titre** : PLF 2007 LFI 2007 Exécution
 
 |  | AE | CP | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6086,10 +5830,8 @@ Les crédits exécutés à hauteur de 32,25 M€ en AE et 40,57 M€ en CP ont p
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p195-t684 pages=195 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6112,10 +5854,8 @@ Elles s’élèvent en exécution à 6,50 M€ en AE et en CP. La Cité national
 
 - la poursuite du plan de restauration des films anciens, pour 2,20 M€ en AE et CP (en reconduction par rapport à 2006). 0,14 M€ ont été versés à la Cité de la Musique et au Théâtre national de Strasbourg pour financer leurs actions en faveur des nouvelles technologies et de la numérisation. 0,50 M€ ont été versés afin de soutenir diverses opérations en faveur des publics spécifiques et des nouvelles technologies.
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p196-t527 pages=196 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6124,7 +5864,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p196-t638 pages=196 -->
-CNHI : 0,28 M€ en AE et 1,5 M€ en CP. Echéancier prévisionnel en M€  (fin des travaux prévue en 2009) :
+- **Titre** : CNHI : 0,28 M€ en AE et 1,5 M€ en CP. Echéancier prévisionnel en M€  (fin des travaux prévue en 2009) :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6139,10 +5879,8 @@ Peu de nouveaux travaux ont été lancés en 2007 pour la CNHI (0,28 M€ en AE)
 
 Le reste des crédits prévus en LFI (0,92 M€ après application de la mise en réserve) a été déconcentré pour la réalisation de différents projets de numérisation, et exécuté par les directions régionales en catégories 63 et 64, cf. infra.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p197-t187 pages=197 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6213,10 +5951,8 @@ Au-delà des actions menées par les directions régionales dans le domaine du c
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p199-t661 pages=199 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6232,10 +5968,8 @@ Une partie des crédits a fait l’objet de mouvements de fongibilité vers d’
 
 - une analyse très fine de la nature des projets qui a conduit les services à affecter certains d’entre eux à d’autres actions du programme, notamment l’action 2 « éducation artistique et culturelle ». Ces crédits correspondent à une étude menée par la direction régionale des affaires culturelles d’Alsace en collaboration avec l’INSEE sur l'emploi culturel de la région.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p200-t213 pages=200 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6276,10 +6010,8 @@ Les crédits disponibles sur l'action « politiques territoriales » étaient de
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p201-t593 pages=201 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6292,20 +6024,16 @@ Les dépenses en faveur de l’action culturelle internationale s’élèvent à
 <!-- p. 202 -->
 <!-- entete-page: 202 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p202-t175 pages=202 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat |  | 4 557 |  |  |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p202-t272 pages=202 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6318,7 +6046,7 @@ La consommation des crédits d’intervention s’élèvent à 19,49 M€ en AE 
 #### Transferts aux autres collectivités
 
 <!-- tableau id=p202-t494 pages=202 -->
-En 2007, les dépenses d’intervention se sont élevées à 19,44 M€ en AE et 19,46 M€ en CP et sont réparties entre services centraux et services déconcentrés de la façon suivante :
+- **Titre** : En 2007, les dépenses d’intervention se sont élevées à 19,44 M€ en AE et 19,46 M€ en CP et sont réparties entre services centraux et services déconcentrés de la façon suivante :
 
 |  | Crédits centraux AE=CP › LFI | Crédits centraux AE=CP › Consommés | Crédits déconcentrés AE=CP › LFI | Crédits déconcentrés AE=CP › Consommés | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6362,10 +6090,8 @@ Le TARMAC de la Villette, théâtre du monde francophone a également reçu en 2
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p204-t373 pages=204 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6417,10 +6143,8 @@ Ces dépenses sont constituées de la subvention pour charges de service public 
 <!-- p. 206 -->
 <!-- entete-page: 206 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p206-t150 pages=206 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6471,10 +6195,8 @@ Les dépenses déconcentrées d’investissement s’élèvent à 3,72 M€ en A
 
 Les « autres opérations » d’investissement en DRAC sont, pour les plus significatives, la réfection de la toiture de la DRAC Centre à Orléans, la rénovation de l’hôtel Saint-Jean à Toulouse pour la DRAC Midi-Pyrénées, le relogement à Niort du SDAP des Deux-Sèvres, les travaux de restauration extérieure de la DRAC Bourgogne à Dijon et de la poursuite de la restructuration de l’immeuble de la DRAC Franche-Comté à Besançon.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p207-t435 pages=207 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6486,10 +6208,8 @@ DÉPENSES D’INTERVENTION
 
 ## OPÉRATEURS
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p208-t221 pages=208 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6499,10 +6219,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux | 168 874 527 | 167 322 824 | 175 416 182 | 175 794 126 | 175 564 577 | 177 289 545 |
 <!-- /tableau -->
 
-#### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p208-t396 pages=208 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2006 (RAP) | Prévision 2007 (Budget prévisionnel) | Réalisation 2007 (Compte financier) |
 | --- | --- | --- | --- |
@@ -6513,10 +6231,8 @@ CONSOLIDATION DES EMPLOIS
 
 Précisions méthodologiques : L'écart au niveau des emplois rémunérés par les opérateurs est essentiellement lié aux écoles d'architectures. En effet, outre des variations pouvant s’expliquer par le recours à des enseignants supplémentaires au moins de façon provisoire pour la mise en place de la réforme LMD, l’écart se justifie principalement par l’intégration depuis 2006 dans le plafond d’emploi des non permanents (notamment les enseignants vacataires) en ETPT. Les données n’ayant pas été disponibles pour l’ensemble des écoles au moment du PLF,la prévision 2007 était estimative. Les écoles n’étant pas encore totalement familiarisées avec ce système de décompte assez complexe, certaines réserves sont encore à émettre sur la précision de l’exécution 2007.
 
-#### EMPLOIS DES OPERATEURS
-
 <!-- tableau id=p208-t594 pages=208-209 -->
-EMPLOIS DES OPERATEURS
+- **Titre** : EMPLOIS DES OPERATEURS
 
 | Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6562,10 +6278,9 @@ Les trois établissements se sont engagés avec le ministère de la culture et d
 
 L'objectif prioritaire des deux CNSMD est la mise en place de la réforme LMD, qui instaure un cursus d'études à destination des musiciens d'une durée de 5 ans (contre 4 actuellement), validé par un diplôme reconnu au niveau grade de master. Les autres axes stratégiques concernent notamment l'insertion des diplômés, la promotion de la diversité culturelle, la formation d'artistes susceptibles d'aller à la rencontre de nouveaux publics, l'optimisation de la gestion des établissements. Au CNSAD, l'objectif prioritaire est l'inscription de l'enseignement dans la perspective de la délivrance du diplôme national supérieur professionnel de comédien (DNSCP), qui implique notamment un rapprochement avec l'université. Les trois Conservatoires participent aux deux objectifs suivants du programme 224 : « améliorer l'insertion professionnelle des diplômés de l'enseignement supérieur » et « promouvoir les échanges au sein de l'espace culturel européen dans un contexte de diversité culturelle ».
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p210-t611 pages=210 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p210-t611 pages=210 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6582,10 +6297,8 @@ Les transferts ou dotations concernent les bourses sociales aux étudiants. La r
 <!-- p. 211 -->
 <!-- entete-page: PLR 2007 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 211 -->
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p211-t140 pages=211 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -6598,10 +6311,8 @@ Commentaires techniques :
 
 Hors quote-part de subventions d'investissement virée au compte de résultat et neutralisation des amortissements
 
-#### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p211-t328 pages=211 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision 2007 (budget prévisionnel) › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Totaux |
 | --- | --- | --- | --- |
@@ -6614,10 +6325,8 @@ Commentaires techniques :
 
 Hors dotation aux amortissements et provisions Les prévisions  intègrent en fonctionnement les comptes à codes budgétaires (dépenses de production et de mise en situation professionnelle), ceux-ci n’étant pas reventilés, tandis que l’exécuté tient compte de la ventilation de ces même comptes sur le personnel et l’investissement.
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p211-t539 pages=211 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -6663,10 +6372,9 @@ S’agissant de l’ENSBA, les travaux menés au cours de l’année 2007 doiven
 
 Les écoles d’art sont rattachées  à l’action 1 « soutien des établissements d’enseignement supérieur et insertion professionnelle du programme 224 « transmission des savoirs et démocratisation de la culture » et participent ainsi aux objectifs suivants : -Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur ; -promouvoir les échanges au sein de l’espace culturel européen dans un contexte de diversité culturelle Par ses activités de recherche, elles participent également à l’action 2 du programme 186 « Recherche culturelle et culture scientifique »
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p213-t299 pages=213 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p213-t299 pages=213 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6685,7 +6393,7 @@ La ligne « transferts ou dotations » correspond au montant des bourses sociale
 #### RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p213-t522 pages=213 -->
-Prévision 2007 (En milliers d’euros)
+- **Titre** : Prévision 2007 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres |
 | --- | --- | --- | --- |
@@ -6707,7 +6415,7 @@ Total
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p213-t722 pages=213 -->
-Prévision 2007 (budget prévisionnel) (En milliers d’euros)
+- **Titre** : Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -6724,7 +6432,7 @@ Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 <!-- entete-page: 214 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p214-t126 pages=214 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -6733,10 +6441,8 @@ Exécution 2007 (En milliers d’euros)
 
 ** hors dotation aux amortissements et provisions et valeur nette des éléments d'actifs cédés (3 197 K€)
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p214-t219 pages=214 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -6784,10 +6490,9 @@ Les ENSA sont rattachées à l’action 1 « soutien des établissements d’ens
 <!-- p. 216 -->
 <!-- entete-page: 216 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2007 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p216-t160 pages=216 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p216-t160 pages=216 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6803,10 +6508,8 @@ Précisions méthodologiques :
 
 Les transferts ou dotations concernent les bourses sociales aux étudiants. Pour rappel, les crédits sont déconcentrés et versés directement aux étudiants par les trésoreries générales ; ils ne transitent donc pas par le budget des écoles.
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p216-t379 pages=216 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -6819,10 +6522,8 @@ Commentaires techniques :
 
 Hors quote-part des subventions d’investissements virées au compte de résultat, neutralisation des amortissements  et reprises sur amortissements et provisions (1.173 K€) A noter qu’au RAP 2006, une partie des subventions recherche versées sur le programme 186 a été indiquée dans « autres subventions » Source : dernière DM 2007.
 
-#### DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p216-t590 pages=216 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision 2007 (budget prévisionnel) › Personnel | Prévision 2007 (budget prévisionnel) › Fonctionnement | Investissement | (En milliers d’euros) › Totaux |
 | --- | --- | --- | --- |
@@ -6836,10 +6537,8 @@ Hors dotation aux amortissements et valeur nette comptable des éléments d’ac
 <!-- p. 217 -->
 <!-- entete-page: PLR 2007 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 217 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p217-t141 pages=217 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -6881,10 +6580,9 @@ Les objectifs du CNC sont décrits dans le projet annuel de performance des prog
 <!-- p. 219 -->
 <!-- entete-page: PLR 2007 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 219 -->
 
-#### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p219-t160 pages=219 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p219-t160 pages=219 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6907,10 +6605,8 @@ Précisions méthodologiques :
 
 La différence entre 2006 et 2007 s’explique par la prise en compte en 2006 des crédits versés à la Cinémathèque française, conformément à l’inscription qui figure au PAP 2007
 
-#### RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p219-t464 pages=219 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision 2007 › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -6926,7 +6622,7 @@ Hors reprise sur provisions ou amortissements (23,3 M€) et ressources affecté
 #### DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p219-t683 pages=219 -->
-Prévision 2007 (budget prévisionnel) (En milliers d’euros)
+- **Titre** : Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -6936,7 +6632,7 @@ Prévision 2007 (budget prévisionnel) (En milliers d’euros)
 Hors dotation aux amortissements et provisions (345,4 M€) et dépenses correspondant à des ressources affectées
 
 <!-- tableau id=p219-t755 pages=219 -->
-Exécution 2007 (En milliers d’euros)
+- **Titre** : Exécution 2007 (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- |
@@ -6948,10 +6644,8 @@ Hors dotation aux amortissements et provisions (26,5 M€) et dépenses correspo
 <!-- p. 220 -->
 <!-- entete-page: 220 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2007 -->
 
-#### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p220-t164 pages=220 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2006 | Budget prévisionnel 2007 | Réalisation 2007 |
 | --- | --- | --- | --- |
@@ -7051,10 +6745,8 @@ Fonctions de soutien du ministère
 <!-- p. 222 -->
 <!-- entete-page: 222 Transmission des savoirs et démocratisation de la culture Programme n° 224 ANALYSE DES COÛTS PLR 2007 -->
 
-#### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p222-t184 pages=222 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2007 Crédits directs y.c. FDC et ADP | LFI 2007 après ventilation interne | LFI 2007 après ventilation externe |
 | --- | --- | --- | --- |
@@ -7085,9 +6777,9 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Action culturelle internationale | 22 049 832 | \+1 464 599 | 23 514 431 | \+288 544 | \+2 043 582 |
 | Fonctions de soutien du ministère (libellé modifié) | 345 468 946 | -70 568 609 | 274 900 337 | -4 982 828 | -32 141 405 |
 | Total | 826 233 534 | 0 | 826 233 534 | -32 272 525 | \+4 777 912 |
-<!-- /tableau -->
 
-NB : les modalités de déversement choisies ne diffèrent pas d’un programme à l’autre. Ces modalités seront donc décrites à partir de la nature des crédits ventilés. Le ministère de la culture a déterminé 3 clés de répartition principales (affinées selon les besoins et les crédits à ventiler) :
+- **Note** : les modalités de déversement choisies ne diffèrent pas d’un programme à l’autre. Ces modalités seront donc décrites à partir de la nature des crédits ventilés. Le ministère de la culture a déterminé 3 clés de répartition principales (affinées selon les besoins et les crédits à ventiler) :
+<!-- /tableau -->
 
 - imputation au prorata du poids direct des actions, - imputation au prorata des effectifs, - imputation directe.
 

@@ -132,10 +132,8 @@ Les tableaux qui suivent retracent en exécution les différents mouvements de c
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
 
-##### Tableaux de synthèse de l’exécution en autorisations d’engagement (en M€)
-
 <!-- tableau id=p008-t203 pages=8 -->
-Tableaux de synthèse de l’exécution en autorisations d’engagement (en M€)
+- **Titre** : Tableaux de synthèse de l’exécution en autorisations d’engagement (en M€)
 
 |  | Programme 104 | Programme 303 | Mission |
 | --- | --- | --- | --- |
@@ -147,14 +145,12 @@ Tableaux de synthèse de l’exécution en autorisations d’engagement (en M€
 | Crédits consommés 2012 | 83,07 | 680,42 | 763,48 |
 | Crédits consommés 2011 | 78,14 | 646,66 | 724,80 |
 | Consommation 2012/2011 | \+4,93 | \+33,76 | \+38,69 |
+
+- **Source** : DEPAFI et SGII, restitutions CHORUS
 <!-- /tableau -->
 
-Source : DEPAFI et SGII, restitutions CHORUS
-
-##### Tableaux de synthèse de l’exécution en crédits de paiement (en M€)
-
 <!-- tableau id=p008-t392 pages=8 -->
-Tableaux de synthèse de l’exécution en crédits de paiement (en M€)
+- **Titre** : Tableaux de synthèse de l’exécution en crédits de paiement (en M€)
 
 |  | Programme 104 | Programme 303 | Mission |
 | --- | --- | --- | --- |
@@ -166,9 +162,9 @@ Tableaux de synthèse de l’exécution en crédits de paiement (en M€)
 | Crédits consommés en 2012 | 79,18 | 655,02 | 734,20 |
 | Crédits consommés en 2011 | 77,43 | 646,33 | 723.76 |
 | Consommation 2012/2011 | \+1,75 | \+8,69 | 10,44 |
-<!-- /tableau -->
 
-Source : DEPAFI et SGII, restitutions Chorus
+- **Source** : DEPAFI et SGII, restitutions Chorus
+<!-- /tableau -->
 
 Au total, les AE consommées ont été de 83 M€ (pour le programme 104) et 680 M€ (pour le programme 303) et les CP consommés de 79 M€ (pour le programme 104) et 655 M€ (pour le programme 303).
 
@@ -219,7 +215,7 @@ En dépit du « rebasage » précité opéré par la LFI 2012, des écarts impor
 Cette « sous-budgétisation » est récurrente. Le tableau ci-après montre les écarts importants sur la période 2005 à 2012, entre les crédits inscrits en LFI et ceux consommés s’agissant de l’hébergement d’urgence et surtout de l’ATA.
 
 <!-- tableau id=p010-t555 pages=10 -->
-Dotations initiales et dépenses liées au financement de l’asile
+- **Titre** : Dotations initiales et dépenses liées au financement de l’asile
 
 | En M€ › Année | Hébergement d’urgence › LFI | Hébergement d’urgence › Exécution | CADA › LFI | CADA › Exécution | ATA › LFI | ATA › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -231,9 +227,9 @@ Dotations initiales et dépenses liées au financement de l’asile
 | 2010 | 30,0 | 110,2 | 202,6 | 202,3 | 53,0 | 105,0 |
 | 2011 | 40,0 | 134,3 | 199,0 | 198,6 | 54,0 | 157,8 |
 | 2012 | 90,9 | 135,3 | 194,0 | 194,4 | 89,7 | 149,8 |
-<!-- /tableau -->
 
-Source : DEPAFI et SGII, février 2013
+- **Source** : DEPAFI et SGII, février 2013
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 11 -->
@@ -279,7 +275,7 @@ Les deux opérateurs principaux bénéficient de subventions pour charge de serv
 Les crédits prévus pour ces subventions ont été mis en réserve pour celle destinée à l’OFII ; en revanche, s’agissant de l’OFPRA, non seulement aucun crédit n’a été mis en réserve, mais leur montant a même été accru par une dotation complémentaire.
 
 <!-- tableau id=p013-t299 pages=13 -->
-Subventions pour charges de service public versées en 2012
+- **Titre** : Subventions pour charges de service public versées en 2012
 
 |  | Montants (en M€) | Dates des versements |
 | --- | --- | --- |
@@ -295,9 +291,9 @@ Subventions pour charges de service public versées en 2012
 | + | 0,81 | 28/06/2012 |
 | + | 0,81 | 08/11/2012 |
 | Total CNHI | 2,69 |  |
-<!-- /tableau -->
 
-Source : DEPAFI et SGII, février 2013
+- **Source** : DEPAFI et SGII, février 2013
+<!-- /tableau -->
 
 a) La subvention à l’OFII
 
@@ -340,7 +336,7 @@ Les dépenses « à guichet ouvert » représentent plus d’un quart des dépen
 <!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 15 -->
 
 <!-- tableau id=p015-t221 pages=15 -->
-Crédits de paiement consommés en 2012 (en M€)
+- **Titre** : Crédits de paiement consommés en 2012 (en M€)
 
 | Catégorie | Intitulés | Montants |
 | --- | --- | --- |
@@ -365,7 +361,7 @@ Crédits de paiement consommés en 2012 (en M€)
 <!-- /tableau -->
 
 <!-- tableau id=p015-t548 pages=15 -->
-Source : DEPAFI et SGII, février 2013
+- **Titre** : Source : DEPAFI et SGII, février 2013
 
 | Catégorie | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -373,9 +369,9 @@ Source : DEPAFI et SGII, février 2013
 | Dépenses discrétionnaires | 153,58 | 163,58 | 178,92 |
 | Dotations réglementées | 257,23 | 240,16 | 218,61 |
 | Total des dépenses d'intervention exécutées (CP consommé en M€) | 515,81 | 561,57 | 547,36 |
-<!-- /tableau -->
 
-Source : DEPAFI et SGII, février 2013
+- **Source** : DEPAFI et SGII, février 2013
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -479,10 +475,8 @@ Ainsi que le tableau ci-après le montre, la hausse du nombre de demandeurs d’
 <!-- p. 21 -->
 <!-- entete-page: MISSION IMMIGRATION ASILE ET INTEGRATION 21 -->
 
-##### Nombre de demandes d’asile
-
 <!-- tableau id=p021-t191 pages=21 -->
-Nombre de demandes d’asile
+- **Titre** : Nombre de demandes d’asile
 
 |  | 2009 | 2010 | 2011 | 2012 | évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -491,14 +485,14 @@ Nombre de demandes d’asile
 | dont réexamens | 5 568 | 4 687 | 5190 | 6 231 | \+ 20,1% |
 | dont mineurs accompagnants | 8 883 | 10 887 | 11 683 | 13 713 | \+17,4% |
 | Taux d’admission global (OFPRA + CNDA hors mineurs accompagnants) | 29,4 % | 27,5 % | 25,3 % | 21,6 % |  |
-<!-- /tableau -->
 
-Source : OFPRA, mars 2013 (données arrêtées au 31 décembre 2012)
+- **Source** : OFPRA, mars 2013 (données arrêtées au 31 décembre 2012)
+<!-- /tableau -->
 
 Or, pour estimer le nombre de demandeurs d’asile ayant droit à l’ATA, il faut non seulement tenir compte du flux des demandes nouvelles, certes difficile à anticiper exactement, mais aussi du stock des demandeurs en attente d’une décision, stock qui s’accroît d’autant plus, à nombre de demandes inchangé, que le délai de traitement s’allonge. Or il en a été ainsi ces dernières années comme le montre le tableau suivant :
 
 <!-- tableau id=p021-t434 pages=21 -->
-Délais de d’instruction des demandes d’asile (en nombre de jours)9
+- **Titre** : Délais de d’instruction des demandes d’asile (en nombre de jours)9
 
 | Années | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -506,9 +500,9 @@ Délais de d’instruction des demandes d’asile (en nombre de jours)9
 | Délais CNDA |  |  | 344 | 310 |
 | Délais cumulés (délais moyens constatés) |  |  | 518 | 491 |
 | Délais cumulés (délais moyens constatés) |  |  | 17 mois | 16 mois et 3 jours |
-<!-- /tableau -->
 
-Source : OFPRA, mars 2013 b) La LFI pour 2013
+- **Source** : OFPRA, mars 2013 b) La LFI pour 2013
+<!-- /tableau -->
 
 [^9]: 9 Les données de ce tableau sont en principe cohérentes, car selon un document transmis à la Cour, « un travail de clarification a été conduit entre l’OFPRA et la CNDA pour mettre en cohérence les modes de calculs des délais de traitement de la demande d’asile (l’OFPRA utilisait les délais moyens constatés alors que la CNDA utilisait les délais prévisionnels de jugement). Les données homogènes sont disponibles depuis 2011. »
 
@@ -519,19 +513,17 @@ Pour les deux dispositifs d’intervention (hébergement d’urgence et ATA), la
 
 Le tableau ci-dessous retrace l’évolution des dotations relatives au financement de l’hébergement d’urgence et de l’ATA dans les trois dernières lois de finances.
 
-##### Dotations relatives aux deux dispositifs d’intervention dans les LFI (en M€)
-
 <!-- tableau id=p022-t324 pages=22 -->
-Dotations relatives aux deux dispositifs d’intervention dans les LFI (en M€)
+- **Titre** : Dotations relatives aux deux dispositifs d’intervention dans les LFI (en M€)
 
 |  | LFI 2011 | LFI 2012 | LFI 2013 |
 | --- | --- | --- | --- |
 | Hébergement d’urgence | 40 | 90,9 | 125 |
 | Allocation temporaire d’attente | 54 | 89,6 | 140 |
 | Totaux | 94 | 180,5 | 265 |
-<!-- /tableau -->
 
-Source : DEPAFI et SGII, février 2013
+- **Source** : DEPAFI et SGII, février 2013
+<!-- /tableau -->
 
 Par ailleurs, le plafond d’emplois de l’OFPRA a été relevé de dix ETP et la subvention pour charge de service de public de l’opérateur augmentée de 2,8 M€. Ces moyens supplémentaires visent à permettre à l’OFPRA d’atteindre les objectifs qui lui sont assignés pour réduire les délais de traitement des  demandes d’asile (125 jours en 2013).
 

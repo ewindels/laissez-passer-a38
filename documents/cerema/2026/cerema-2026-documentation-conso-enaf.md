@@ -40,7 +40,6 @@ Ce guide est un guide technique renseignant sur le contenu, les limites et la ma
 Cette documentation, évolutive, peut cependant encore contenir des erreurs ou coquilles. Si vous relevez une erreur dans celle-ci, n’hésitez pas à nous en faire part par mail via la boite datafoncier@cerema.fr
 
 <!-- p. 3 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 1 / 131 -->
 
 ## Table des matières
 
@@ -89,7 +88,6 @@ Cette documentation, évolutive, peut cependant encore contenir des erreurs ou c
 ##### 3. Zonages spécifiques
 
 <!-- p. 4 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 2 / 131 -->
 
 ##### 4. Flux annuels de consommation d'espaces NAF
 
@@ -142,7 +140,6 @@ Cette documentation, évolutive, peut cependant encore contenir des erreurs ou c
 ##### 4. Nouvelles données disponibles
 
 <!-- p. 5 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 3 / 131 -->
 
 ##### 5. Ce qui ne change pas
 
@@ -151,7 +148,6 @@ Cette documentation, évolutive, peut cependant encore contenir des erreurs ou c
 ##### 7. Recommandations pour les utilisateurs existants
 
 <!-- p. 6 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 4 / 131 -->
 
 # Définition de la consommation d'espace
 
@@ -180,7 +176,6 @@ Type d’espaces ambigus
 Commentaires
 
 <!-- p. 7 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 5 / 131 -->
 
 <!-- tableau id=p007-t100 pages=7 -->
 | Aéroport ou aérodrome | Consommé | Certaines parcelles des aéroports peuvent changer de classement (passage à consommé) sans changement physique de la parcelle. Un retraitement manuel a été réalisé |
@@ -199,7 +194,6 @@ Commentaires
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 6 / 131 -->
 
 <!-- tableau id=p008-t099 pages=8 -->
 | Parkings (y compris végétalisés) |  |  |
@@ -230,7 +224,6 @@ Pour un aménagement, il peut ainsi se passer 5 ans entre la première et la der
 Le calcul de la consommation d’espaces naturels, agricoles et forestiers (ENAF) repose sur une source fiscale (les Fichiers fonciers retraités par le Cerema à partir des données MAJIC de la DGFiP au 1er janvier de chaque année) et non sur une photo-interprétation ou la mesure de l’emprise bâtie. À l’échelle de chaque parcelle cadastrale, l'espace est découpé en subdivisions fiscales (dites « suf ») auxquelles l’administration fiscale attribue l’une des 13 catégories de « nature de culture » (valeur locative). Ces 13 modalités sont regroupées en deux grands ensembles : les catégories non urbanisées / NAF (terres, prés/herbages, vergers, vignes, bois, landes/marais, ainsi que certaines eaux) et les catégories urbanisées (sols, terrains à bâtir, terrains d'agrément, jardins non agricoles, chemins de fer/canaux, carrières faisant l’objet d'un traitement dédié).
 
 <!-- p. 9 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 7 / 131 -->
 
 <!-- tableau id=p009-t141 pages=9 -->
 | Modalité | Catégorie retenue (NAF / Urbanisé) | Signification (cgrnumtxt) |
@@ -253,7 +246,6 @@ Le calcul de la consommation d’espaces naturels, agricoles et forestiers (ENAF
 La consommation d'espace est mesurée exclusivement sous la forme d’un flux, par comparaison différentielle entre deux millésimes consécutifs. Dès qu’une subdivision fiscale bascule d’une catégorie NAF vers une catégorie urbanisée, sa superficie est comptabilisée dans le champ « conso » (dès le premier mètre carré ou à partir de 50 m² pour les consommations isolées). Ce calcul intègre ainsi l’ensemble du terrain d’assiette reclassé (jardins, accès, cours) indépendamment de la surface strictement imperméabilisée ou construite, et s’applique partout où un flux fiscal est constaté, y compris au sein de l’enveloppe urbaine existante.
 
 <!-- p. 11 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 9 / 131 -->
 
 # La consommation des espaces et ses cousins : glossaire des notions proches
 
@@ -278,7 +270,6 @@ croissance démographique 4 . Ce terme est cependant, par abus, parfois utilisé
 La « périurbanisation » ne fait pas l'objet d'une définition unique. Dans sa première définition, elle s'intéresse aux ménages : il s'agit ainsi d'un mouvement de migration des ménages de la ville-centre vers sa périphérie et plus généralement de déconnexion entre lieu de vie et lieu de travail. Dans sa deuxième définition, il s'agit de l'extension des surfaces urbanisées dans les communes en périphérie des villes-centres.
 
 <!-- p. 12 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 10 / 131 -->
 
 1.
 
@@ -297,7 +288,6 @@ Décret n° 2022-763 du 29 avril 2022 relatif à la nomenclature de l'artificial
 http://www.annales.org/re/2008/re49/Sainteny.pdf ↩
 
 <!-- p. 13 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 11 / 131 -->
 
 # Guide synthétique
 
@@ -322,7 +312,6 @@ L'îlot est l'unité de travail homogène sur toute la période. Il regroupe les
 ##### Illustration — Identification des îlots : parcelles bleues = lot 1, parcelles vertes = lot 2
 
 <!-- p. 14 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 12 / 131 -->
 
 2024 2025
 
@@ -333,7 +322,6 @@ La méthode mesure la consommation d'espaces, pas la renaturation. Le flux inver
 flowchart TD subgraph USAGE["① Affectation de l'usage"] U1["Parcelles FF (tous millésimes)"] U2["Classement urbanisé / NAF"] U3["Affectation usage (habitat / activité / mixte)"] U1 --> U2 --> U3 end subgraph MULTI["② Table multi-millésime"] M1["Fichiers fonciers (millésimes N, N+1…)"] M2["DFI (Documents de Filiation)"] M3["Îlots stables multi-millésimes"] M1 & M2 --> M3 end subgraph CALC["③ Calcul des flux (étapes A– D)"] style CALC fill:#fff3e0 T1["Données bi-millésime (surfaces par usage)"] T2["Étape A — Flux conso d'espaces"] T3["Étape B — Flux d'usage"] T4["Étape C — Routes et fer"] T5["Étape D — Table multi-millésimes"] T1 --> T2 --> T3 --> T4 --> T5 end subgraph POST["④ Traitements complémentaires"] style POST fill:#e0f5e4 P1["Neutralisation < 2011"] P2["Redressement année de construction"] P3["Redressement RPG"] P4["Neutralisation PV"] P5["Suppression < 50 m²"] P6["Contrôle manuel (> 5 ha)"] P1 --> P2 --> P3 --> P4 --> P5 --> P6 end OUT1["Agrégation communale"] OUT2["Agrégation carroyée"] OUT3["Diffusion parcellaire"] U3 & M3 --> T1 T5 --> P1 P6 --> OUT1 & OUT2 & OUT3
 
 <!-- p. 15 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 13 / 131 -->
 
 ### Traitements appliqués
 
@@ -354,7 +342,6 @@ Les traitements décrits ci-dessous présentent l'ensemble de la chaîne de prod
 \7. Neutralisation des consommations antérieures à 2011. Des déclarations fiscales tardives portent sur des bâtiments construits avant 2011, hors périmètre ZAN. Ces rattrapages sont identifiés via l'année de construction du bâti et retirés de la série.
 
 <!-- p. 16 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 14 / 131 -->
 
 \8. Redressement temporel par l'année de construction. Une consommation peut être enregistrée plusieurs années après la construction effective, ce qui biaise la répartition annuelle. Le flux est réattribué à l'année réelle de construction : le cumul 2011–2025 reste identique, seule la chronologie est corrigée.
 
@@ -368,10 +355,8 @@ Les traitements décrits ci-dessous présentent l'ensemble de la chaîne de prod
 
 \13. L’indice de confirmation est un indicateur synthétique, compris entre 50 et 99, qui traduit le degré de certitude associé à chaque événement de consommation d’espaces identifié à l’échelle de l’îlot. Il est construit par sommation de quatre indicateurs de qualité indépendants, calculés à partir de signaux issus des Fichiers Fonciers et de Sitadel : l’évolution cadastrale entre l’année de départ et l’année d’arrivée (fusion, division), l’évolution du bâti (ajout ou apparition de bâtiments, signal fort de consommation effective), l’évolution de la propriété (un changement de propriétaire traduit une mutation foncière caractéristique d’un projet) et la présence d’une autorisation d’urbanisme (permis de construire ou d’aménager). Les scores bruts sont normalisés linéairement selon la formule : Indice_confirmation = 50 + 49 × (Score_brut / 13) . Un indice fort ne signifie pas que la consommation est avérée, mais elle est fort probable. Un indice faible ne signifie pas que la consommation n’est pas réelle, maisqu’elle peut faire l’objet de vérifications locales supplémentaires pour affiner la consommation de la collectivité.
 
-### Échelles de diffusion
-
 <!-- tableau id=p016-t704 pages=16-17 -->
-Échelles de diffusion
+- **Titre** : Échelles de diffusion
 
 | Échelle | Granularité | Accès |
 | --- | --- | --- |
@@ -381,7 +366,6 @@ Les traitements décrits ci-dessous présentent l'ensemble de la chaîne de prod
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 15 / 131 -->
 
 ### Principales évolutions du millésime 2011–2025 vs 2011–2024
 
@@ -406,7 +390,6 @@ Nouvelle couche parcellaire téléchargeable (ayants-droits FF), avec indice de 
 Les chiffres 2024–2025 sont structurellement sous-estimés : le redressement par l'année de construction ne peut pas encore bénéficier des reports des millésimes ultérieurs. La stabilisation complète de cette dernière année interviendra dans 2 à 3 millésimes. Elle ne doit donc pas être utilisée pour des comparaisons strictes avec les années précédentes.
 
 <!-- p. 18 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 16 / 131 -->
 
 # Guide complet
 
@@ -427,7 +410,6 @@ Pour la période 2021-2031, on raisonne en consommation d'espaces. La consommati
 À partir de 2031, on raisonne en artificialisation nette. L'artificialisation nette est définie comme « le solde de l'artificialisation et de la renaturation des sols constatées sur un périmètre et sur une période donnés. » (article L.101-2-1 du code de l'urbanisme). Au niveau national, elle est mesurée par l'occupation des sols à grande échelle (OCS GE), en cours d'élaboration, dont la production sera engagée sur l'ensemble du territoire national d'ici fin 2024.
 
 <!-- p. 19 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 17 / 131 -->
 
 ##### 1.1.1 Des données annuelles issues des Fichiers fonciers
 
@@ -458,7 +440,6 @@ et/ou de consulter le site internet consacré aux données foncières 2. Ce rapp
 L'exercice mené ici permet d'obtenir des données comparables à toutes les échelles de territoire. Il s'agit de données socles permettant aux territoires de se saisir de ces chiffres. L'apport de cette étude est donc de répondre à la question du « combien ».
 
 <!-- p. 20 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 18 / 131 -->
 
 Cependant, il s'agit ici d'une méthode nationale. Des méthodes d'observation locales complémentaires seront parfois mieux adaptées pour répondre aux spécificités des territoires.
 
@@ -479,7 +460,6 @@ L'illustration 1 retrace précisément ce processus.
 Illustration 1 - Résumé de la méthode ① Affectation de l'usage, ② Table multi-millésime, ③ Algorithme Krainbow (étapes A-D), ④ Nouveaux traitements post-production 2025. flowchart TD subgraph USAGE["① Affectation de l'usage (Section 5)"] U1["Parcelles FF\n(tous millésimes)"] U2["Classement urbanisé / NAF"] U3["Affectation usage\n(habitat / activité / mixte)"] U1 --> U2 --> U3 end subgraph MULTI["② Table multi-millésime (Section 4)"] M1["Fichiers fonciers\n(millésimes N, N+1…)"] M2["DFI\n(Documents de Filiation)"] M3["Îlots stables\nmulti-millésimes"] M1 & M2 --> M3 end subgraph KRAINBOW["③ Algorithme Krainbow (Section 2)"] style KRAINBOW fill:#fff3e0 T1["Données bi-millésime\n(surfaces par usage)"] T2["Étape A - Flux conso d'espaces"] T3["Étape B - Flux d'usage"] T4["Étape C - Routes et fer"] T5["Étape D - Table multi-millésimes"] T1 --> T2 --> T3 --> T4 --> T5 end subgraph POST["④ Nouveaux traitements (Section 3)"] style POST fill:#e0f5e4 P1["① Neutralisation < 2011"] P2["② Redressement jannat"] P3["③ Redressement RPG"] P4["④ Neutralisation PV"] P5["⑤ Suppression < 50 m²"] P6["⑥ Contrôle manuel (> 5 ha)"] P1 --> P2 --> P3 --> P4 --> P5 -->
 
 <!-- p. 21 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 19 / 131 -->
 
 ##### P6 end OUT1["Agrégation communale"] OUT2["Agrégation carroyée"] OUT3["Diffusion parcellaire"] U3 & M3 --> T1 T5 --> P1 P6 --> OUT1 & OUT2 & OUT3
 
@@ -506,7 +486,6 @@ Les données de consommation d'espaces sont produites depuis 2019 sur l'ensemble
 Suite aux retours terrains, le Cerema a affiné sa méthodologie de production des données. Dans ce contexte, chaque année, la production vient remplacer les données antérieures sur toute la période. Ainsi, les données 2009-20AA sont recalculées sur toute la période, et remplacent intégralement les données de la période précédente.
 
 <!-- p. 22 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 20 / 131 -->
 
 Ce présent rapport est une mise à jour du premier rapport produit en juin 2019. Il intègre ainsi une partie des réponses des utilisateurs sur la méthodologie, clarifie certains points, et surtout modifie la méthodologie sur les points ayant évolué.
 
@@ -539,7 +518,6 @@ Le rapport contient la méthode de calcul de la consommation d'espaces. Elle s'a
 l'affectation de l'usage de la parcelle (c'est-à-dire habitat, activité et mixte) à la parcelle (annexe 2),
 
 <!-- p. 23 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 21 / 131 -->
 
 l'établissement d'une table multi-millésime (annexe 1).
 
@@ -582,14 +560,13 @@ urbanisé à usage d'activité,
 urbanisé à usage d'activité extrapolé,
 
 <!-- p. 24 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 22 / 131 -->
 
 urbanisé à usage mixte,
 
 urbanisé à usage mixte extrapolé,
 
 <!-- tableau id=p024-t170 pages=24 -->
-urbanisé non affecté.
+- **Titre** : urbanisé non affecté.
 
 | îlot | Surf. parcelle 2011 | Surf. urbanisée 2011 | Surf. NAF 2011 | Surf. Act direct 2011 | Surf. Act extrapolé 2011 | Surf. Habitat 2011 | … | Surf. parcelle 2012 | … |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,7 +590,6 @@ Les deltas sont les différences de stock entre deux millésimes. Ainsi, si la s
 Les flux sont les transferts entre deux grandeurs et entre deux millésimes. Ainsi le flux NAF–Urba 2011-2012 est égal au nombre d'hectares qui étaient en NAF en 2011 et en urbanisé en 2012.
 
 <!-- p. 25 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 23 / 131 -->
 
 ##### 2.1.4 Objectif de la méthode
 
@@ -654,7 +630,6 @@ NAF vers Non cadastré,
 Non cadastré vers NAF.
 
 <!-- p. 26 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 24 / 131 -->
 
 ##### 2.2.2 Étape A-0 : traitement des parcelles problématiques
 
@@ -689,7 +664,6 @@ Tous les îlots dans lesquels apparaissent l'une de ces parcelles sont exclus de
 Le traitement s'est appuyé sur la base de données « Carma », créée par la DGALN et mise en œuvre par le BRGM. Cette base recense toutes les carrières à une échelle nationale. Ainsi, les parcelles intersectées par la base Carma sont exclues du calcul.
 
 <!-- p. 27 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 25 / 131 -->
 
 ###### 2.2.2.3 Traitement des surfaces mal renseignées
 
@@ -724,7 +698,6 @@ Cette normalisation permet d'éviter les changements de surface dus à un réarp
 ##### Illustrations 3 & 4 - Exemple de répartition avant et après correction flowchart LR A["Avant correction (Ill. 3) Urba: 1500 NAF: 800 Non cadastré: 0 Total FF: 2300
 
 <!-- p. 28 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 26 / 131 -->
 
 ##### Total géom: 2500"] B["Après correction (Ill. 4) Urba: 1500 NAF: 800 Non cadastré ajouté: 200 Total: 2500"] A -- "Kirouge" --> B
 
@@ -751,7 +724,6 @@ d'autres termes, on postule l'absence de flux circulaires 12.
 À ce stade, les données sont les suivantes :
 
 <!-- p. 29 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 27 / 131 -->
 
 <!-- tableau id=p029-t100 pages=29 -->
 | îlot | Urba N → NAF N+1 | NAF N → Urba N+1 | NC N → NAF N+1 | NAF N → NC N+1 | Urba N → NC N+1 | NC N → Urba N+1 | … |
@@ -802,7 +774,6 @@ transfert entre activité et habitat,
 transfert entre mixte et habitat,
 
 <!-- p. 30 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 28 / 131 -->
 
 transfert entre habitat et mixte,
 
@@ -831,7 +802,6 @@ Illustration 7 : Exemple de surface en entrée. Les cases vides correspondent à
 Il faut toutefois noter que le principe sera de ne pas calculer le changement d'affectation au sein de l'îlot. En d'autres termes, les données d'entrée sont l'évolution globale de la consommation d'espaces, et les évolutions de l'habitat, l'activité et le mixte. Les inconnues de l'équation sont les créations de consommation d'espaces pour l'habitat, l'activité et le mixte.
 
 <!-- p. 31 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 29 / 131 -->
 
 ##### 2.3.2 Étape B-1 : élimination du « non affecté » (algorithme Kejaune)
 
@@ -864,7 +834,6 @@ Logigramme Kejaune flowchart TD K0{"Non affecté\ndans un îlot ?"} K0 -- "Non" 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 30 / 131 -->
 
 Illustration 8 : Exemple de surface après application de Kejaune. Les données en gras ont été modifiées. Les cases vides = données égales à 0.
 
@@ -883,7 +852,6 @@ Nous souhaitons, en sortie, 9 flux : 3 flux de création et 6 flux de transfert 
 De plus, on étudie la stabilité de l'enveloppe, à savoir si la surface urbanisée de l'année N est égale à la surface urbanisée de l'année N+1.
 
 <!-- p. 33 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 31 / 131 -->
 
 ###### 2.3.3.1 Rappel : affectation directe et affectation extrapolée
 
@@ -920,7 +888,6 @@ Les routes et voies ferrées sont issues de la BD Topo V3. Le millésime utilis�
 Cependant, les données issues de la BD Topo (tables « tronçon de route » et « tronçon de voie ferrée ») sont représentées géomatiquement par des lignes. Il est donc nécessaire de leur appliquer un buffer égal à leur largeur pour les représenter en tant que polygone. Les buffers appliqués sont les suivants :
 
 <!-- p. 34 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 32 / 131 -->
 
 Buffer égal à la largeur de la chaussée + 4 m pour les routes. Les objets dont le champ « nature » est égal à 'Chemin', 'Escalier', 'Sentier', 'Route empierrée' et 'Piste cyclable' ont été exclus du total.
 
@@ -947,7 +914,6 @@ Nous avons donc tous les flux recherchés. Il s'agit, à ce stade, d'éliminer e
 On transforme ici des tables bi-millésime en table multi-millésime, dont l'unité est l'îlot. Ce processus est décrit dans l'annexe 1.
 
 <!-- p. 35 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 33 / 131 -->
 
 ##### 2.5.3 Étape D-2 : Suppression des îlots « rebond » (algorithme Kanbleu)
 
@@ -967,10 +933,8 @@ On repère ainsi les îlots qui ont fait l'objet de deux flux contraires sur 3 m
 
 Dans tous les cas, ce flux ne peut être inférieur à 0.
 
-###### Illustration 9 : Îlots avec rebond avant correction
-
 <!-- tableau id=p035-t491 pages=35 -->
-Illustration 9 : Îlots avec rebond avant correction
+- **Titre** : Illustration 9 : Îlots avec rebond avant correction
 
 | îlot | NAF-Urba 2011-12 | Urba-NAF 2011-12 | NAF-Urba 2012-13 | Urba-NAF 2012-13 | NAF-Urba 2013-14 | Urba-NAF 2013-14 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -979,10 +943,8 @@ Illustration 9 : Îlots avec rebond avant correction
 | îlot3 | 100 | 0 | 0 | 0 | 0 | 150 |
 <!-- /tableau -->
 
-###### Illustration 10 : Îlots avec rebond après correction
-
 <!-- tableau id=p035-t662 pages=35 -->
-Illustration 10 : Îlots avec rebond après correction
+- **Titre** : Illustration 10 : Îlots avec rebond après correction
 
 | îlot | NAF-Urba 2011-12 | Urba-NAF 2011-12 | NAF-Urba 2012-13 | Urba-NAF 2012-13 | NAF-Urba 2013-14 | Urba-NAF 2013-14 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -991,7 +953,6 @@ Illustration 10 : Îlots avec rebond après correction
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 34 / 131 -->
 
 îlot3 0 0 0 0 0 0
 
@@ -1030,7 +991,6 @@ Les données finales comportent les flux suivants :
 Ces flux sont présentés entre chaque bi-millésime.
 
 <!-- p. 37 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 35 / 131 -->
 
 ###### 2.6.1.4 Les données exogènes
 
@@ -1061,7 +1021,6 @@ Les flux partants ou provenant du non-cadastré sont pour leur part fiables, mai
 Enfin, les flux entre usages doivent encore être expertisés. En effet, il existe plusieurs cas où des changements théoriques d'usages ne sont en réalité que des redécoupages parcellaires. Des recherches sont en cours pour différencier les changements effectifs (requalification d'habitats en activité), des changements mineurs mais faisant changer le seuil (par exemple la transformation d'un local d'activité en habitat, qui pourrait faire passer l'intégralité de la parcelle en « activité ») ou les changements dus à la méthode.
 
 <!-- p. 38 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 36 / 131 -->
 
 Dans ce cadre, il est vivement recommandé de n'observer que les flux NAF vers urbanisé, ainsi que leur destination (habitat, activité, mixte, fer, route ou inconnu).
 
@@ -1070,7 +1029,6 @@ Dans ce cadre, il est vivement recommandé de n'observer que les flux NAF vers u
 Les cases en couleurs présentent les principales étapes, ainsi que les noms des algorithmes liés à cette étape. flowchart TB %% --- BLOC 1 : PRÉPARATION (Horizontal) --- subgraph PREP["Préparation des données"] direction LR IN["Données d'entrée (bi-millésime avec usage)"]:::in PRET["Prétraitement : Calcul des deltas"]:::proc FILTRE["Filtre des îlots concernés"]:::proc RECH["Recherche des parcelles problématiques (Krose)"]:::boxpink IN --> PRET --> FILTRE RECH -.->|golfs, terrains militaires...| FILTRE end %% --- BLOC 2 : CONSO (Horizontal) --- subgraph CONSO["Calcul des flux de consommation"] direction LR COR1["Correction de la surface non cadastrée (Kirouge)"]:::boxred COR2["Correction de la surface non cadastrée (Kirouge)"]:::boxgreen COR1 --> COR2 end %% --- BLOC 3 : USAGE (Horizontal) --- subgraph USAGE["Calcul des flux d'usage"] direction LR LIMIT["Limitation du non-classé (Kejaune)"]:::boxyellow TRANS_SIMP["Transferts entre usages (cas simples) (Korange)"]:::boxorange TRANS_CPLX["Transferts entre usages (cas complexes) (Kaounir)"]:::boxgray POST["Post-traitement (route / fer)"]:::proc LIMIT --> TRANS_SIMP --> TRANS_CPLX --> POST end %% --- BLOC 4 : FINAL (Horizontal) --- subgraph FINAL["Traitement final"] direction LR CREAT["Création table multi-millésime"]:::proc SUPP["Suppression des rebonds (Kanbleu)"]:::boxblue AGG["Agrégation à la commune et ajout des indicateurs"]:::final CREAT --> SUPP --> AGG end %% --- LIENS DE CONNEXION VERTICAUX (Entre les blocs) --- FILTRE --> COR1 COR2 --> LIMIT POST --> CREAT %% --- STYLES --- classDef in fill:#e8f6ff,stroke:#2b9bd1; classDef proc fill:#ffffff,stroke:#444,stroke-width:1px; classDef boxpink fill:#f4c6f1,stroke:#c05aa8; classDef boxred fill:#e76b6b,stroke:#7a2b2b; classDef boxgreen fill:#b6e6b6,stroke:#2f7a2f; classDef boxgray fill:#dcdcdc,stroke:#8a8a8a; classDef boxorange fill:#ffd3a6,stroke:#d07a2a; classDef boxyellow fill:#fff0b3,stroke:#b38a00;
 
 <!-- p. 39 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 37 / 131 -->
 
 ##### classDef boxblue fill:#bcd8ff,stroke:#2b6fb8; classDef final fill:#e6f0ff,stroke:#234f7a,stroke-width:1.5px;
 
@@ -1095,7 +1053,6 @@ Le traitement repose sur l'algorithme dit « jannat », qui exploite le champ ja
 Aucun bâtiment n'est déclaré sur les parcelles de l'îlot en n0 ( jannatmin = −1 , code conventionnel du FF pour « absence de bâti »). 1.
 
 <!-- p. 40 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 38 / 131 -->
 
 2.
 
@@ -1126,7 +1083,6 @@ Traitement des cas limites 2009–2010. Les îlots dont jannatmin vaut 2009 ou 2
 La comparaison millésimée des Fichiers Fonciers attribue toute consommation au premier millésime où la transformation fiscale est enregistrée. Or, un propriétaire peut déclarer tardivement l'achèvement de travaux effectués plusieurs années auparavant - phénomène de rattrapage fiscal. Cette distorsion temporelle concentre artificiellement de la consommation sur certains millésimes, notamment ceux suivant des campagnes de régularisation cadastrale ou des contrôles fiscaux. Le champ jannatmin du Fichier Foncier, qui enregistre l'année de construction déclarée, permet de corriger cette distorsion lorsque la date réelle de construction, postérieure à 2010, est antérieure à l'année de détection.
 
 <!-- p. 41 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 39 / 131 -->
 
 ##### 3.2.2 Modalités de mise en œuvre
 
@@ -1147,7 +1103,6 @@ La dernière année d'observation (ici 2024–2025) ne peut pas bénéficier de 
 Les chiffres de la dernière année ne doivent pas être utilisés pour des comparaisons strictes avec les années précédentes. Il convient d'attendre la consolidation des millésimes suivants avant d'interpréter cette année isolément.
 
 <!-- p. 42 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 40 / 131 -->
 
 ##### 3.3 Redressement temporel par le Registre Parcellaire Graphique (RPG)
 
@@ -1166,7 +1121,6 @@ Illustration 3 : Logique de traitement des intersections avec le Registre Parcel
 Lorsqu'un îlot est exclu temporairement (recouvrement total), il est réintégré à la première année où son contour n'est plus couvert par une déclaration RPG. Lorsque l'îlot est encore couvert au dernier millésime RPG disponible, il est retiré de la série jusqu'à ce qu'un millésime ultérieur confirme sa sortie du RPG. Le cumul de la consommation sur la période 2011–2025 est donc identique avant et après traitement : seule la date d'enregistrement est modifiée.
 
 <!-- p. 43 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 41 / 131 -->
 
 ##### 3.3.3 Résultats observés
 
@@ -1187,7 +1141,6 @@ Pour chaque îlot consommé, l'algorithme teste l'intersection spatiale avec les
 Lorsqu'un îlot consommé intersecte un parc photovoltaïque déclaré, la surface d'intersection est déduite de la consommation comptabilisée. Chaque îlot neutralisé reçoit un attribut de traçabilité dans les données parcellaires.
 
 <!-- p. 44 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 42 / 131 -->
 
 ##### 3.4.3 Résultats observés
 
@@ -1216,7 +1169,6 @@ Ce seuil ne s'applique qu'aux îlots isolés. Les îlots de surface inférieure 
 Les catégories de taille 0–5 m², 5–20 m² et 20–50 m² représentent, sur la période 2011–2025, une part importante du nombre total d'objets géographiques produits par la chaîne de détection. À titre d'illustration, les îlots supprimés constituent typiquement plus de la moitié des enregistrements en entrée de la table finale, pour un poids surfacique cumulé inférieur à 2 % de la consommation totale nationale. Cette répartition illustre un paradoxe caractéristique : les micro-consommations constituent un volume important d'objets géographiques, mais leur poids surfacique est négligeable. La suppression améliore significativement les performances de diffusion des fichiers parcellaires - en taille, en temps de rendu cartographique et en lisibilité - sans affecter matériellement les statistiques communales ou départementales.
 
 <!-- p. 45 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 43 / 131 -->
 
 ##### 3.6 Renforcement du contrôle manuel
 
@@ -1239,7 +1191,6 @@ Détection des opérations fragmentées : une opération d'aménagement dont auc
 Cohérence du contrôle : l'examinateur dispose du contexte spatial complet de l'opération, et non d'un unique îlot isolé de son environnement parcellaire.
 
 <!-- p. 46 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 44 / 131 -->
 
 Par ailleurs, les îlots faisant l'objet d'un redressement temporel (§3.2), d'une divergence avec le millésime précédent, ou d'un indice de confirmation insuffisant (calculé à partir de l'évolution parcellaire, bâtimentaire, de propriété et des autorisations SITADEL) sont également soumis au contrôle manuel, indépendamment de leur surface.
 
@@ -1270,7 +1221,6 @@ Quatre indicateurs sources
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 45 / 131 -->
 
 apparition bat Apparition de bâtiments sur des parcelles sans bâti en n0 5
 
@@ -1302,7 +1252,6 @@ L'indice est calculé par normalisation de la somme des quatre scores sur une pl
 Le dénominateur 13 est le score maximal théorique (4 + 5 + 1 + 3). L'indice vaut 50 en l'absence de tout signal de corroboration - plancher reflétant le fait qu'une consommation détectée par les FF présente déjà par construction une probabilité non nulle d'être réelle - et 99 lorsque tous les signaux sont présents simultanément.
 
 <!-- p. 48 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 46 / 131 -->
 
 ##### 3.6.5 Traçabilité des corrections
 
@@ -1319,7 +1268,6 @@ Illustration 4 : Séquence d'application des nouveaux traitements en fin de cha�
 Les étapes ① et ② partagent le même algorithme de détection (algorithme « jannat ») et sont réalisées conjointement dans un même modèle dbt, avant que le filtre de taille ⑤ ne soit appliqué. Les îlots appartenant à un cluster de grande consommation (voir §3.6.3) sont exemptés du filtre ⑤ afin de préserver la cohérence géographique des ensembles d'aménagement soumis au contrôle manuel ⑥.
 
 <!-- p. 49 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 47 / 131 -->
 
 ### 4. Annexe 1 : établissement d'une table multi-millésime des
 
@@ -1360,7 +1308,6 @@ du code INSEE de la commune sur les 5 premiers caractères,
 dans le cas d'une fusion de commune, les 3 derniers chiffres du code INSEE de la commune absorbée,
 
 <!-- p. 50 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 48 / 131 -->
 
 de la section cadastrale, généralement codée sur 2 lettres. Cependant, certaines sections peuvent comporter des chiffres (section « 0B » par exemple, ou sections cadastrales en Alsace-Moselle),
 
@@ -1391,7 +1338,6 @@ Par exemple, la parcelle 59 001 000 AA 0022 existe en 2012. En 2013, la commune 
 Illustration 12 - Fusion de communes (à gauche) et rétablissement de commune (à droite) flowchart LR subgraph FUSION["Fusion"] direction LR F1["Saint-Pol-sur-Mer\nInsee 59540"]:::commune F2["Dunkerque\nInsee 59183"]:::commune F3["Idpar\n59540 000 AB 0032"]:::idpar F4["Idpar\n59183 540 AB 0032"]:::idpar F1 -- "Fusion le\n09/12/2010" --> F2 F3 --> F4 end subgraph RETAB["Rétablissement"] direction LR R1["Val-de-Meuse\nInsee 52332"]:::commune R2["Avrecourt\nInsee 52033"]:::commune R3["Idpar\n52332 033 ZE 0001"]:::idpar R4["Idpar\n52033 000 ZE 0001"]:::idpar R1 --"Rétablissement\nle 01/01/2012" --> R2 R3 --> R4 end classDef commune
 
 <!-- p. 51 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 49 / 131 -->
 
 ##### fill:#f5a623,stroke:#c47d0e,color:#000 classDef idpar fill:#7ed957,stroke:#5aaa36,color:#000
 
@@ -1426,7 +1372,6 @@ en open data sur data.gouv.fr 20, mis à disposition par la DGFiP depuis janvier
 Le fichier contient donc, pour chaque département, l'historique des opérations qu'ont subi les parcelles depuis 1990 (hors modifications communales ou remembrements).
 
 <!-- p. 52 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 50 / 131 -->
 
 ###### 4.2.3.1 Forme et contenu des DFI
 
@@ -1445,7 +1390,7 @@ type de transformation.
 Chaque ligne contient un couple parcelle-mère / parcelle-fille. Un identifiant de DFI peut donc être présent sur plusieurs lignes. Par exemple, si la parcelle A se divise en 3 parcelles B, C et D, nous aurons les données présentées dans le tableau ci-dessous. Il s'agit donc du tableau représentatif d'un graphe.
 
 <!-- tableau id=p052-t399 pages=52 -->
-Par la suite, l'opération de transformation liée à un unique identifiant DFI sera nommée « filiation ».
+- **Titre** : Par la suite, l'opération de transformation liée à un unique identifiant DFI sera nommée « filiation ».
 
 | id_dfi | Parcelle_mère | Parcelle_fille | Date | Type |
 | --- | --- | --- | --- | --- |
@@ -1469,7 +1414,6 @@ transfert : une parcelle devient une autre parcelle (relation 1→1),
 extraction du domaine public : une parcelle est créée à partir du non-cadastré (relation 0→1),
 
 <!-- p. 53 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 51 / 131 -->
 
 transfert vers le domaine public : une parcelle passe en non-cadastré. Elle « disparaît » donc de la base (relation 1→0).
 
@@ -1504,12 +1448,11 @@ L'objectif du traitement est de réaliser l'appariement entre deux millésimes, 
 De faire une liaison entre une ou plusieurs parcelles du millésime N0 avec une ou plusieurs parcelles du millésime N1.
 
 <!-- p. 54 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 52 / 131 -->
 
 De faire l'agglomérat le plus petit possible entre les deux entités. Par exemple, si la parcelle A reste la parcelle A, il n'y a aucune raison de la réunir avec une autre parcelle.
 
 <!-- tableau id=p054-t166 pages=54 -->
-La base de données en sortie aura donc la forme suivante :
+- **Titre** : La base de données en sortie aura donc la forme suivante :
 
 | Parcelles N0 | Parcelles N1 | Commentaire |
 | --- | --- | --- |
@@ -1529,7 +1472,6 @@ fonciers avec les DFI 21, avec pour objectif de créer les liaisons entre parcel
 Illustrations 14 & 15 - État du parcellaire entre 2013 et 2014 (à gauche) et utilisation des DFI (à droite) flowchart LR subgraph FF["Fichiers fonciers (stock)"] direction TB subgraph M2014["2014"] C1["Parcelle C"]:::ff end subgraph M2013["2013"] A1["Parcelle A"]:::ff B1["Parcelle B"]:::ff end end subgraph DFI["DFI (flux)"] direction TB A2(["A"]):::dfi -- "DFI 001" --> B2(["B"]):::dfi A3(["A"]):::dfi -- "DFI 001" --> C2(["C"]):::dfi end classDef ff fill:#6baed6,stroke:#3182bd,color:#000 classDef dfi fill:#c2a5cf,stroke:#9970ab,color:#000 Illustration 16 - Réunion de parcelles : A et B (2013) se réunissent en C (2014) via DFI 001
 
 <!-- p. 55 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 53 / 131 -->
 
 ##### flowchart LR subgraph M2013["2013"] A["Parcelle A"]:::ff B["Parcelle B"]:::ff end subgraph M2014["2014"] C["Parcelle C"]:::ff end A -- "DFI 001" --> C B -- "DFI 001" --> C classDef ff fill:#6baed6,stroke:#3182bd,color:#000
 
@@ -1560,7 +1502,6 @@ La grande majorité des parcelles (99,1%) ne change pas entre deux millésimes. 
 Cette étape permet en outre de récupérer la liste des parcelles existantes dans le millésime N0 et absentes de N1 et inversement, qui seront ensuite traitées dans les étapes ultérieures.
 
 <!-- p. 56 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 54 / 131 -->
 
 ##### 4.4.2 Étape 2 : traitement des évolutions simples
 
@@ -1595,7 +1536,6 @@ Il peut potentiellement se passer plusieurs évolutions de DFI entre deux millé
 Dans l'exemple ci-dessous, les parcelles A et B sont présentes en 2013, et les parcelles D et E en 2014. Elles sont cependant liées par deux filiations qui passent par une parcelle C, qui n'aura pas le temps d'apparaître ni dans le millésime 2013, ni dans le millésime 2014 des Fichiers fonciers.
 
 <!-- p. 57 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 55 / 131 -->
 
 ##### Illustration 19 - Exemple d'évolution complexe : A et B (2013) transitent par C (intermédiaire) vers D et E (2014) flowchart LR subgraph M2013["2013"] A["Parcelle A"]:::ff B["Parcelle B"]:::ff end C["Parcelle C\n(intermédiaire)"]:::inter subgraph M2014["2014"] D["Parcelle D"]:::ff E["Parcelle E"]:::ff end A --> C B --> C C --> D C --> E classDef ff fill:#6baed6,stroke:#3182bd,color:#000 classDef inter fill:#bfbfbf,stroke:#808080,color:#000
 
@@ -1610,7 +1550,7 @@ Le détail de cet algorithme est présenté en annexe.
 On considère ainsi que les DFI sont liés entre eux à partir du moment où ils possèdent au
 
 <!-- tableau id=p057-t411 pages=57 -->
-moins un élément en commun 23.
+- **Titre** : moins un élément en commun 23.
 
 | Parcelle N0 | Parcelle N1 | Identifiant DFI |
 | --- | --- | --- |
@@ -1628,7 +1568,6 @@ moins un élément en commun 23.
 Illustration 20 : Tableau des filiations (à gauche) et correspondance sous forme de graphe (à droite). Toutes les parcelles se verront attribuer la même « couleur », témoignant de leur appartenance à un même lot.
 
 <!-- p. 58 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 56 / 131 -->
 
 graph LR A --> B A --> C B --> D B --> E NC(["Non Cadastré"]) --> F D --> G F --> G H --> J I --> J style A fill:#ffaaaa style B fill:#ffaaaa style C fill:#ffaaaa style D fill:#ffaaaa style E fill:#ffaaaa style F fill:#ffaaaa style G fill:#ffaaaa style NC fill:#cccccc style H fill:#aaaaff style I fill:#aaaaff style J fill:#aaaaff
 
@@ -1641,7 +1580,7 @@ Une fois que l'on a retracé les liaisons entre les arbres, on regarde les extr�
 On regarde ensuite si l'intégralité de ces extrémités sont présentes dans le millésime N0 ou N1 des Fichiers fonciers.
 
 <!-- tableau id=p058-t418 pages=58 -->
-Dans notre exemple précédent, si les extrémités sont présentes, on insérera les lignes suivantes dans notre résultat :
+- **Titre** : Dans notre exemple précédent, si les extrémités sont présentes, on insérera les lignes suivantes dans notre résultat :
 
 | Parcelle N0 | Parcelle N1 |
 | --- | --- |
@@ -1660,7 +1599,6 @@ Dans notre cas précédent, nous ne retrouvons pas la parcelle « G » dans le m
 À ce stade, nous avons traité la majeure partie des parcelles (99,85%). Il nous reste cependant, dans les deux millésimes N et N+1, des parcelles n'ayant pas réussi à s'unir, notamment pour des questions de « sauts de millésime ».
 
 <!-- p. 59 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 57 / 131 -->
 
 ###### 4.4.5.1 La problématique des sauts de millésime
 
@@ -1681,7 +1619,6 @@ Illustration 21 - Exemples de sauts de millésimes : saut simple (haut), saut av
 Lors de notre traitement, nous repérons la parcelle manquante, et nous la reportons artificiellement, avec ses caractéristiques, dans un autre millésime. Il a été fait le choix méthodologique de systématiquement reprendre les caractéristiques de la parcelle figurant dans le millésime suivant.
 
 <!-- p. 60 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 58 / 131 -->
 
 ##### Illustration 22 - Saut partiel avec modification, avant redressement (gauche) et après redressement (droite) flowchart LR subgraph AVT["Avant redressement"] direction LR A1["Parcelle A\n(2013)"]:::ff B1["Parcelle B\n(2014)"]:::ff --> B2["Parcelle B\n(2015)"]:::ff AB["Absence\n(2014)"]:::abs --> D1["Parcelle D\n(2015)"]:::ff A1 --> B1 A1 --> AB end
 
@@ -1704,7 +1641,7 @@ Dans l'étape 6, toutes les parcelles restantes de l'année N d'une commune sont
 Au niveau national, sur l'intégralité des millésimes disponibles lors de la rédaction de ce
 
 <!-- tableau id=p060-t622 pages=60-61 -->
-guide 24, cela revient à traiter 1 191 141 923 parcelles, réparties comme suit :
+- **Titre** : guide 24, cela revient à traiter 1 191 141 923 parcelles, réparties comme suit :
 
 | Étape | Nombre de parcelles traitées | Pourcentage |
 | --- | --- | --- |
@@ -1716,7 +1653,6 @@ guide 24, cela revient à traiter 1 191 141 923 parcelles, réparties comme suit
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 59 / 131 -->
 
 Cependant, il est nécessaire de rappeler que les phénomènes que l'on souhaite observer sont situés dans les parcelles qui suivent une évolution. Par exemple, les étapes 3 et 4 sont peu nombreuses par rapport au stock global des parcelles, mais concernent majoritairement des projets d'aménagement, pour lesquels l'observation est importante.
 
@@ -1731,7 +1667,7 @@ Il est donc nécessaire de pondérer les chiffres présents, en rappelant que le
 Lors de l'arrivée d'autres millésimes des Fichiers fonciers, la totalité de ces îlots sera donc recalculée.
 
 <!-- tableau id=p061-t492 pages=61 -->
-La table finale aura ainsi la structure suivante, après ajout des champs thématiques (cf. infra) :
+- **Titre** : La table finale aura ainsi la structure suivante, après ajout des champs thématiques (cf. infra) :
 
 | 2009 | 2011 | 2012 | nblocal 2012 | nblocal 2013 |
 | --- | --- | --- | --- | --- |
@@ -1749,7 +1685,6 @@ La table finale aura ainsi la structure suivante, après ajout des champs théma
 On transforme ces liaisons en une base de deux colonnes, mettant en lien deux parcelles. Une liaison entre les parcelles [G ; H] et [I ; J ; K] sera ainsi transformée en le tableau suivant :
 
 <!-- p. 62 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 60 / 131 -->
 
 <!-- tableau id=p062-t111 pages=62 -->
 | Colonne1 | Colonne2 |
@@ -1782,7 +1717,6 @@ On réalise sur ce tableau multi-millésime l'algorithme de recherche de graphes
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 61 / 131 -->
 
 ###### 4.5.2.3 Création de la table de correspondance
 
@@ -1813,7 +1747,6 @@ On réalise sur ce tableau multi-millésime l'algorithme de recherche de graphes
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 62 / 131 -->
 
 ##### 4.5.3 Signification thématique de l'îlot
 
@@ -1836,7 +1769,6 @@ Les évolutions cadastrales représentent un défi important dans l'exploitation
 À ce titre, il est ainsi possible de suivre, sur chacun de ces îlots, les évolutions physiques telles que présentées dans les Fichiers fonciers. Il est possible de suivre des opérations de construction au sein de ces mêmes îlots.
 
 <!-- p. 65 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 63 / 131 -->
 
 En parallèle de ce traitement, des champs thématiques présents dans les Fichiers fonciers pourront être inclus. En particulier, il est possible d'inclure des champs relatifs à la consommation des espaces naturels, agricoles et forestiers. Cette méthodologie a été notamment utilisée dans 2 études présentes sur le portail national de la consommation d'espaces :
 
@@ -1868,7 +1800,6 @@ Nos données sont stockées dans une base de données relationnelles, ce qui ent
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 64 / 131 -->
 
 I J
 
@@ -1892,10 +1823,8 @@ Si ce sommet a des liens avec des sommets non marqués, les marquer et recherche
 
 S'il existe, dans l'ensemble de la base, des sommets non marqués, reprendre à l'étape 1 et choisir une autre couleur. Sinon, stopper l'algorithme.
 
-##### Illustration 25 - Algorithme classique de recherche de composantes connexes
-
 <!-- tableau id=p066-t412 pages=66 -->
-Illustration 25 - Algorithme classique de recherche de composantes connexes
+- **Titre** : Illustration 25 - Algorithme classique de recherche de composantes connexes
 
 |  |  |
 | --- | --- |
@@ -1905,10 +1834,9 @@ Illustration 25 - Algorithme classique de recherche de composantes connexes
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 65 / 131 -->
 
 <!-- tableau id=p067-t151 pages=67 -->
-fill:#6baed6,stroke:#3182bd,color:#000 classDef white fill:#fff,stroke:#666,color:#000 class A,B,C,D blue class E,F white
+- **Titre** : fill:#6baed6,stroke:#3182bd,color:#000 classDef white fill:#fff,stroke:#666,color:#000 class A,B,C,D blue class E,F white
 
 |  |
 | --- |
@@ -1944,7 +1872,6 @@ Rechercher si l'arc est relié à un sommet déjà étiqueté.
 Si ce n'est pas le cas, lui assigner une nouvelle couleur (Cas 1).
 
 <!-- p. 68 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 66 / 131 -->
 
 4.
 
@@ -1977,7 +1904,6 @@ flowchart TD START(["Arc courant\n(sans couleur)"]) C1{"Sommets\ndéjà étiquet
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 67 / 131 -->
 
 ### 5. Annexe 2 : Affectation de l'usage aux parcelles des Fichiers fonciers
 
@@ -1994,7 +1920,6 @@ mixte.
 Pour rappel, le portail national contient deux autres usages (fer et routes). Ces deux usages sont cependant assignés via une méthodologie différente en post-traitement.
 
 <!-- p. 70 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 68 / 131 -->
 
 ##### 5.1.1 Contexte de l'étude
 
@@ -2027,7 +1952,6 @@ Cerema Nord-Picardie, Perrine Rutkowski, Martin Bocquet, Qualification de l'usag
 l'échelle de la commune, mars 2018 29
 
 <!-- p. 71 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 69 / 131 -->
 
 ##### 5.1.2 Principe de base et présentation du rapport
 
@@ -2044,7 +1968,6 @@ La deuxième partie se concentrera sur le processus d'affectation des espaces as
 Étape 1 : assignation des parcelles avec locaux selon leur usage. Les parcelles bleues sont les parcelles urbanisées, mais sans locaux (donc sans affectation)
 
 <!-- p. 72 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 70 / 131 -->
 
 Étape 2 : assignation de l’usage aux parcelles urbanisées ne portant pas de locaux
 
@@ -2071,7 +1994,6 @@ On assigne à chaque parcelle une typologie en fonction de l'usage déclaré des
 ###### activité,
 
 <!-- p. 73 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 71 / 131 -->
 
 mixte (parcelles contenant à la fois de l'activité et de l'habitat),
 
@@ -2112,7 +2034,6 @@ la valeur locative des locaux à usage d'activité.
 Ces différentes informations permettront ainsi de bâtir les critères permettant de repérer l'affectation dominante.
 
 <!-- p. 74 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 72 / 131 -->
 
 ###### 5.2.4.1 Exclusion de certains locaux d'activités
 
@@ -2153,7 +2074,6 @@ Le score « normal » correspond à un faisceau d'indices permettant de savoir s
 La prédominance permet de savoir si une variable est très présente par rapport aux autres. Il s'agit de seuils très discriminants (ex : la surface d'habitation est supérieure à 20 fois la surface d'activités).
 
 <!-- p. 75 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 73 / 131 -->
 
 Chaque parcelle aura ainsi un score entre 0 et 3 permettant de déterminer l'affectation. Si ce score normal ne suffit pas à déterminer de manière certaine l'affectation, on vérifiera le score de prédominance pour permettre quand même l'affectation.
 
@@ -2190,7 +2110,6 @@ test de surface : la surface des locaux résidentiels est fortement prépondéra
 test de valeur locative : la valeur locative liée aux locaux résidentiels est fortement prépondérante (la surface professionnelle représente plus de 95 % de la surface totale).
 
 <!-- p. 76 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 74 / 131 -->
 
 Les scores normaux et de prédominance sont ainsi utilisés et combinés en fonction des différents cas déterminés à l'étape 1.1.
 
@@ -2219,7 +2138,6 @@ Dans les autres cas, la parcelle est classée en « mixte ».
 Illustration 30 - Récapitulatif de l'affectation pour le cas n°1 graph TD A[Combien y a-t-il de logements sur la parcelle ?]:::question A --> B[1 logement]:::category A --> C[De 2 à 9 logements]:::category A --> D[+ de 10 logements]:::category B --> E{Score supérieur ou égal à 1 ?}:::score C --> F{Score supérieur ou égal à 2 ?}:::score D --> G{Score supérieur ou égal à 3 ?}:::score E -->|OUI| H[Activité]:::activity E -->|NON| I[Mixte]:::mixte F -->|
 
 <!-- p. 77 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 75 / 131 -->
 
 OUI| J[Activité]:::activity F -->|NON| K[Mixte]:::mixte G -->|OUI| L[Activité]:::activity G -->|NON| M{Prédominance forte de l'habitat ?}:::predom M -->|OUI| N[Mixte]:::mixte M -->|NON| O[Résidentiel]:::residentiel classDef question fill:#d6eaf8,stroke:#3498db,color:#2c3e50; classDef category fill:#fdebd0,stroke:#e67e22,color:#2c3e50; classDef score fill:#d5f5e3,stroke:#27ae60,color:#2c3e50; classDef activity fill:#d2b4de,stroke:#8e44ad,color:#2c3e50; classDef mixte fill:#f9e79f,stroke:#f1c40f,color:#2c3e50; classDef predom fill:#d5f5e3,stroke:#27ae60,color:#2c3e50; classDef residentiel fill:#c0392b,stroke:#922b21,color:#ffffff;
 
@@ -2242,7 +2160,6 @@ on classe en « mixte » sinon.
 Illustration 31 - Récapitulatif de l'affectation pour le cas n°2 graph TD A[Cas 2 présence d'un commerce avec boutique]:::title A --> B[Quel est le score de la parcelle ?]:::question B --> C{Score égal à 3}:::score C -->|OUI| D[Activité]:::activity C -->|NON| E{Prédominance forte de l'activité}:::predom E -->|OUI| F[Activité]:::activity E -->|NON| G[Mixte]:::mixte classDef title fill:#e0e0e0,stroke:#666666,color:#000000,font-weight:bold; classDef question fill:#d6eaf8,stroke:#3498db,color:#2c3e50; classDef score fill:#d5f5e3,stroke:#27ae60,color:#2c3e50; classDef activity fill:#d2b4de,stroke:#8e44ad,color:#2c3e50; classDef mixte fill:#f9e79f,stroke:#f1c40f,color:#2c3e50; classDef predom fill:#d5f5e3,stroke:#27ae60,color:#2c3e50;
 
 <!-- p. 78 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 76 / 131 -->
 
 ##### 5.2.9 Étape 1.3-cas3 : gestion des autres cas ambigus (cas 3)
 
@@ -2261,7 +2178,6 @@ Par rapport au cas 2, pour lequel le classement sera toujours au moins mixte, on
 Illustration 32 - Récapitulatif de l'affectation pour le cas n°3 graph TD A[Cas 3 autres cas]:::title A --> B[Quel est le score de la parcelle ?]:::question B --> C{Score égal à 3}:::score C -->|OUI| D[Activité]:::activity C -->|NON| E{Prédominance forte de l'activité}:::predom_act E -->|OUI| F[Activité]:::activity E -->|NON| G{Prédominance forte de l'habitat}:::predom_hab G -->|OUI| H[Résidentiel]:::residentiel G -->|NON| I[Mixte]:::mixte classDef title fill:#e0e0e0,stroke:#666666,color:#000000,font-weight:bold; classDef question fill:#d6eaf8,stroke:#3498db,color:#2c3e50; classDef score fill:#d5f5e3,stroke:#27ae60,color:#2c3e50; classDef activity fill:#d2b4de,stroke:#8e44ad,color:#2c3e50; classDef mixte fill:#f9e79f,stroke:#f1c40f,color:#2c3e50; classDef predom_act fill:#d5f5e3,stroke:#27ae60,color:#2c3e50; classDef predom_hab fill:#d5f5e3,stroke:#27ae60,color:#2c3e50; classDef residentiel fill:#c0392b,stroke:#922b21,color:#ffffff;
 
 <!-- p. 79 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 77 / 131 -->
 
 ##### 5.2.10 Correction des affectations pour le public
 
@@ -2292,7 +2208,6 @@ On considère ainsi toutes les parcelles publiques 41, qui croisent 42 un point 
 une partie bénéficie d'une affectation,
 
 <!-- p. 80 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 78 / 131 -->
 
 une partie est encore classée en non-bâti.
 
@@ -2315,21 +2230,18 @@ Parcelles multi-bâtiment - le local est sur une parcelle et les autres apparais
 Grandes surfaces sans locaux par nature - pistes d'aéroport, carrières, champs photovoltaïques.
 
 <!-- p. 82 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 80 / 131 -->
 
 ##### 5.3.2 Affectation des polygones « non affecté » par voisinage
 
 De nombreuses zones urbanisées sans local selon les Fichiers fonciers peuvent être affectées en étudiant les polygones affectés qui les entourent. Par exemple, un jardin non affecté entouré de parcelles résidentielles sera classé en « Résidentiel ». De la même manière, on pourra classer en « Activité » le parking d'une zone commerciale grâce au repérage des locaux commerciaux sur les parcelles environnantes.
 
 <!-- p. 83 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 81 / 131 -->
 
 ###### 5.3.2.1 Repérage des voisins
 
 Pour chaque polygone de type « non affecté », un buffer de 0,5 m est appliqué afin de repérer géomatiquement les polygones affectés immédiatement voisins intersectés par des polygones, tout en s'affranchissant des problèmes de topologie imparfaite. Les polygones voisins ont été préalablement groupés par typologie commune, si bien que pour un polygone non affecté étudié, il va être possible de hiérarchiser l'influence des différents types le voisinant. Par exemple, le fait d'avoir groupé les différents polygones « Résidentiel » voisins va permettre de s'apercevoir qu'ils sont majoritaires par rapport au voisin « Activité ».
 
 <!-- p. 84 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 82 / 131 -->
 
 ###### 5.3.2.2 Influence des voisins affectés
 
@@ -2360,7 +2272,6 @@ Dans un second temps, on considère que dans des cas limites (seuil de 65 % pas 
 On effectue donc une deuxième affectation pour la seule typologie « Mixte ». On affecte un polygone « non affecté » en « Mixte » dès lors que le voisin de type « Mixte » occupe entre 40 et 65 % du contour du polygone « non affecté » touché par des polygones affectés.
 
 <!-- p. 85 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 83 / 131 -->
 
 Les critères à vérifier sont donc les deux suivants :
 
@@ -2389,7 +2300,6 @@ Après cette étape, les polygones indéterminés restants ne seront que des pol
 Visuellement, on peut apprécier la disparition des surfaces « non affecté » au profit d’une typologie « logiquement » affectée, comme le montre la figure ci-dessous.
 
 <!-- p. 86 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 84 / 131 -->
 
 Comparaison de la carte avant l’étape 5 (à gauche) et après l’étape 5 (à droite).
 
@@ -2402,7 +2312,6 @@ Cependant, nous avons choisi de ne travailler que sur les parcelles urbanisées,
 Exemples de polygones urbanisés non affectés avec un buffer de 0,5 m.
 
 <!-- p. 87 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 85 / 131 -->
 
 ##### 5.3.3 Affectation plus lointaine
 
@@ -2431,7 +2340,6 @@ Le traitement est réalisé sur la totalité des millésimes, et sur la totalit�
 Identifiant parcellaire Surface totale Affectation Fiabilité
 
 <!-- p. 88 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 86 / 131 -->
 
 <!-- tableau id=p088-t100 pages=88 -->
 |  |  |  |  |
@@ -2456,10 +2364,8 @@ Un indicateur permet en outre de savoir à quelle étape la parcelle a été aff
 
 Au vu du nombre important de parcelles, le traitement est très gourmand en temps machine. Avec un serveur performant, il faut compter entre 30 et 40 heures par millésime (environ 3 semaines de traitement machine).
 
-##### 5.4.2 Contribution de chaque étape
-
 <!-- tableau id=p088-t542 pages=88 -->
-5.4.2 Contribution de chaque étape
+- **Titre** : 5.4.2 Contribution de chaque étape
 
 | Étape d'affectation | Nb parcelles | Surface (ha) | % parcelles | % surface |
 | --- | --- | --- | --- | --- |
@@ -2472,7 +2378,6 @@ Au vu du nombre important de parcelles, le traitement est très gourmand en temp
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 87 / 131 -->
 
 <!-- tableau id=p089-t099 pages=89 -->
 | Étape 2 (buffer 20 m) - Parcelles à moins de 20 m |  |  |  |  |
@@ -2502,7 +2407,6 @@ Il faut toutefois noter qu'une part encore importante des parcelles reste non af
 À ce stade, nous obtenons donc une liste des parcelles ainsi que de leur affectation. Cette liste permettra, dans un second temps, d'obtenir des informations sur l'affectation des parcelles urbanisées.
 
 <!-- p. 90 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 88 / 131 -->
 
 ### 6. Annexe 3 : description des algorithmes Kaver et Korange
 
@@ -2547,7 +2451,6 @@ On postule ainsi que pour un îlot donné, il ne peut y avoir deux flux contrair
 Dans notre utilisation, et au vu de la granulométrie fine des îlots, cette hypothèse est peu contraignante. Cependant, poser cette hypothèse n'aurait pas pu être possible dans le cas de travaux à la commune, pour lesquelles il peut y avoir une partie de la commune qui consomme des espaces pendant qu'une autre partie se renature.
 
 <!-- p. 91 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 89 / 131 -->
 
 Cela simplifie le problème ainsi :
 
@@ -2584,7 +2487,6 @@ zéro) 44.
 De manière plus thématique, il s'agit de dire qu'une catégorie qui gagne de la surface ne peut en perdre en même temps : il ne peut à la fois y avoir un transfert de NAF vers Urba, et de Urba vers le non cadastré.
 
 <!-- p. 92 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 90 / 131 -->
 
 Une autre manière de formuler consiste à dire qu'entre plusieurs hypothèses de transformation, on privilégie la plus simple, à savoir que la parcelle ne change pas d'usage (ou se modifie le moins possible).
 
@@ -2611,7 +2513,6 @@ En conséquence, l'algorithme Kaver calculera, en sortie, 6 flux, dont au moins 
 L'algorithme Korange est une version plus complexe de Kaver : nous avons en entrée 3 Deltas, mais leur somme n'est pas égale à 0. Ainsi, Korange est utilisé pour déterminer les transferts entre habitat, activité et mixte : il peut y avoir une augmentation de la consommation d'espaces de chacun des postes, ainsi que des transferts entre ceux-ci.
 
 <!-- p. 93 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 91 / 131 -->
 
 Dans ce contexte, nous devons déterminer 9 flux : 6 flux internes, sur le même modèle que Kaver, mais aussi 3 flux externes.
 
@@ -2652,7 +2553,6 @@ Cas 2 : un des deltas est positif, les deux autres sont négatifs, et le total e
 ##### Exemple de cas simple - un des deltas est positif graph TD %% Définition des nœuds H["Habitat (+600)"] A["Activité (-200)"] M["Mixte (-100)"] %% Définition des flux (flèches) A -- "200" --> H M -- "100" --> H Ext[" "] -- "300" --> H %% Styles pour ressembler à l'image style H fill:#f8d7da,stroke:#721c24,stroke-
 
 <!-- p. 94 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 92 / 131 -->
 
 ##### width:2px style A fill:#e2e3e5,stroke:#383d41,stroke-width:2px style M fill:#fff3cd,stroke:#856404,stroke-width:2px style Ext fill:none,stroke:none
 
@@ -2673,7 +2573,6 @@ Pour ce cas, il existe plusieurs solutions pouvant répondre au problème, tout 
 (+400)"] M1["Mixte (-200)"] Ext1[" "] Ext2[" "] Ext1 -- "250" --> H1 M1 -- "50" --> H1 M1 -- "150" --> A1 Ext2 --"250" --> A1 end %% --- BLOC DE DROITE --- subgraph D ["B"] direction TB H2["Habitat (+300)"] A2["Activité (+400)"] M2["Mixte (-200)"] Ext3[" "] Ext4[" "] Ext3 -- "200" --> H2 M2 -- "100" --> H2 Ext4 -- "300" --> A2 M2 --"100" --> A2 end %% --- L'ASTUCE : Lien invisible pour forcer la disposition horizontale --- G ~~~ D %% --- STYLES --- %% Styles pour le bloc de gauche style H1 fill:#fff,stroke:#a52a2a,stroke-width:2px style A1 fill:#fff,stroke:#add8e6,stroke-width:2px style M1 fill:#fff,stroke:#f0e68c,stroke-width:2px style Ext1 fill:none,stroke:none style Ext2 fill:none,stroke:none %% Styles pour le bloc de droite style H2 fill:#fff,stroke:#a52a2a,stroke-width:2px style A2 fill:#fff,stroke:#add8e6,stroke-width:2px style M2 fill:#fff,stroke:#f0e68c,stroke-width:2px style Ext3 fill:none,stroke:none style Ext4 fill:none,stroke:none %% Cacher
 
 <!-- p. 95 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 93 / 131 -->
 
 ##### les bordures des sous-graphes style G fill:none,stroke:none style D fill:none,stroke:none
 
@@ -2700,7 +2599,6 @@ L'algorithme prendra donc la somme des deltas, qu'il répartira équitablement e
 Le total des deltas est égal à 500, qui sont répartis équitablement entre les deux flux positifs (Habitat et activité). graph TD %% Définition des nœuds H["Habitat (+300)"] A["Activité (+400)"] M["Mixte (-200)"] %% Nœuds invisibles pour simuler les entrées externes (flèches bleues) ExtH[" "] ExtA[" "] %% Définition des flux ExtH -- "250" --> H ExtA -- "250" --> A M -- "50" --> H M -- "150" --> A %% Styles pour correspondre à l'image style H fill:#fff,stroke:#a52a2a,stroke-width:2px style A fill:#fff,stroke:#add8e6,stroke-width:2px style M fill:#fff,stroke:#f0e68c,stroke-width:2px %% Styles pour les entrées externes (invisibles) style ExtH fill:none,stroke:none style ExtA fill:none,stroke:none
 
 <!-- p. 96 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 94 / 131 -->
 
 ###### 6.2.3.2 Traitement des derniers cas particuliers
 
@@ -2717,7 +2615,6 @@ On considère donc que les flux externes ne peuvent excéder le delta de la cat�
 Répartition finale des flux entrants (cas particulier) Δ Hab = +100, Δ Act = +600, Δ Mix = −200, Σ = +500 graph TD %% Définition des nœuds H["Habitat (+100)"] A["Activité (+400)"] M["Mixte (-200)"] %% Nœuds invisibles pour les entrées externes (flèches bleues) ExtH[" "] ExtA[" "] %% Définition des flux ExtH -- "100" --> H ExtA -- "200" --> A M -- "200" --> A %% Styles pour correspondre à l'image style H fill:#fff,stroke:#a52a2a,stroke-width:2px style A fill:#fff,stroke:#add8e6,stroke-width:2px style M fill:#fff,stroke:#f0e68c,stroke-width:2px %% Styles pour les entrées externes (invisibles) style ExtH fill:none,stroke:none style ExtA fill:none,stroke:none
 
 <!-- p. 97 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 95 / 131 -->
 
 1.
 
@@ -2776,7 +2673,6 @@ C'est-à-dire que son flux NAF vers Urba est supérieur à zéro. ↩
 C'est-à-dire que son flux Urba vers NAF est supérieur à zéro. Cependant, le terme « renaturation » n'est pas ici bien utilisé, le flux Urba vers NAF n'étant pas à proprement parler de la renaturation (cf. infra). ↩
 
 <!-- p. 98 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 96 / 131 -->
 
 15.
 
@@ -2835,7 +2731,6 @@ Soient 2009 puis chaque année depuis 2011. ↩
 https://datafoncier.cerema.fr/usages/consommation-des-espaces-et-occupation-des-sols/enrichissement-ocsge-par-les-fichiers-fonciers ↩
 
 <!-- p. 99 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 97 / 131 -->
 
 29.
 
@@ -2902,7 +2797,6 @@ Il semblerait que cette condition soit équivalente à minimiser la somme des va
 Attention, cette condition est la conséquence du postulat, mais n'y est pas équivalente. ↩
 
 <!-- p. 100 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 98 / 131 -->
 
 45.
 
@@ -2913,7 +2807,6 @@ Ou alors un positif et deux négatifs. Cela est une conséquence directe du fait
 Cela est aussi valable pour le cas opposé. ↩
 
 <!-- p. 101 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 99 / 131 -->
 
 # Données à l'échelle communale
 
@@ -2926,7 +2819,7 @@ Vous trouverez ici une description des indicateurs mis à disposition dans le ca
 ### 1. Identification de la commune
 
 <!-- tableau id=p101-t640 pages=101 -->
-La première partie des champs a pour objectif de repérer la commune concernée et son appartenance administrative.
+- **Titre** : La première partie des champs a pour objectif de repérer la commune concernée et son appartenance administrative.
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -2936,7 +2829,6 @@ La première partie des champs a pour objectif de repérer la commune concernée
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 100 / 131 -->
 
 <!-- tableau id=p102-t100 pages=102 -->
 | idregtxt | Nom de la région | Chaîne |
@@ -2955,7 +2847,7 @@ Un EPCI (établissement public de coopération intercommunale) est un regroupeme
 ### 2. Contexte urbain - Aires d'attraction des villes (AAV)
 
 <!-- tableau id=p102-t539 pages=102 -->
-Ces champs décrivent le contexte urbain de la commune selon le zonage INSEE des aires d'attraction des villes. Les codes et libellés utilisés sont documentés sur le site de l'INSEE.
+- **Titre** : Ces champs décrivent le contexte urbain de la commune selon le zonage INSEE des aires d'attraction des villes. Les codes et libellés utilisés sont documentés sur le site de l'INSEE.
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -2968,12 +2860,11 @@ Ces champs décrivent le contexte urbain de la commune selon le zonage INSEE des
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 101 / 131 -->
 
 ### 3. Zonages spécifiques
 
 <!-- tableau id=p103-t176 pages=103 -->
-Ces champs indiquent l'appartenance de la commune à des zonages réglementaires ou de marché particuliers.
+- **Titre** : Ces champs indiquent l'appartenance de la commune à des zonages réglementaires ou de marché particuliers.
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -2987,7 +2878,7 @@ Ces champs indiquent l'appartenance de la commune à des zonages réglementaires
 Il s'agit du cœur des données produites : les flux de consommation d'espaces calculés à partir des Fichiers Fonciers, mesurant le passage de surfaces Naturelles, Agricoles ou Forestières (NAF) vers l'état urbanisé.
 
 <!-- tableau id=p103-t480 pages=103 -->
-Les flux sont disponibles année par année, de 2011-2012 à 2024-2025. La convention de nommage est la suivante :
+- **Titre** : Les flux sont disponibles année par année, de 2011-2012 à 2024-2025. La convention de nommage est la suivante :
 
 | Famille de champs ⭐ | Destinations couvertes | Unité |
 | --- | --- | --- |
@@ -3001,7 +2892,6 @@ Les flux sont disponibles année par année, de 2011-2012 à 2024-2025. La conve
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 102 / 131 -->
 
 Exemple : naf11art12 = flux total de consommation entre le 1er janvier 2011 et le 1er janvier 2012.
 
@@ -3011,10 +2901,8 @@ Ces 7 familles de champs sont répétées pour chaque année (AA de 11 à 24), s
 
 En complément des flux annuels, des cumuls préagrégés sont fournis pour les principales périodes d'analyse. Ces champs facilitent les comparaisons inter-territoriales sans nécessiter de calcul préalable.
 
-##### 5.1 Période longue 2011-2025 (période courante)
-
 <!-- tableau id=p104-t369 pages=104 -->
-5.1 Période longue 2011-2025 (période courante)
+- **Titre** : 5.1 Période longue 2011-2025 (période courante)
 
 | Champ | Description | Unité |
 | --- | --- | --- |
@@ -3027,10 +2915,8 @@ En complément des flux annuels, des cumuls préagrégés sont fournis pour les 
 | ›› art11inc25 | Destination inconnue 2011-2025 | Hectares |
 <!-- /tableau -->
 
-##### 5.2 Période 2011-2021 (période de référence ZAN)
-
 <!-- tableau id=p104-t670 pages=104 -->
-5.2 Période 2011-2021 (période de référence ZAN)
+- **Titre** : 5.2 Période 2011-2021 (période de référence ZAN)
 
 | Champ | Description | Unité |
 | --- | --- | --- |
@@ -3039,7 +2925,6 @@ En complément des flux annuels, des cumuls préagrégés sont fournis pour les 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 103 / 131 -->
 
 <!-- tableau id=p105-t100 pages=105 -->
 | art11act21 | Activité 2011-2021 | Hectares |
@@ -3050,10 +2935,8 @@ En complément des flux annuels, des cumuls préagrégés sont fournis pour les 
 | ›› art11inc21 | Destination inconnue 2011-2021 | Hectares |
 <!-- /tableau -->
 
-##### 5.3 Période récente 2021-2025
-
 <!-- tableau id=p105-t308 pages=105 -->
-5.3 Période récente 2021-2025
+- **Titre** : 5.3 Période récente 2021-2025
 
 | Champ | Description | Unité |
 | --- | --- | --- |
@@ -3069,7 +2952,7 @@ En complément des flux annuels, des cumuls préagrégés sont fournis pour les 
 ##### 5.4 Sous-périodes décennales (totaux et habitat)
 
 <!-- tableau id=p105-t650 pages=105 -->
-Ces champs permettent des comparaisons entre la première et la seconde partie de la décennie 2011-2022.
+- **Titre** : Ces champs permettent des comparaisons entre la première et la seconde partie de la décennie 2011-2022.
 
 | Champ | Description | Unité |
 | --- | --- | --- |
@@ -3078,7 +2961,6 @@ Ces champs permettent des comparaisons entre la première et la seconde partie d
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 104 / 131 -->
 
 <!-- tableau id=p106-t100 pages=106 -->
 | naf11art22 | Total 2011-2022 | Hectares |
@@ -3092,10 +2974,8 @@ Ces champs permettent des comparaisons entre la première et la seconde partie d
 
 Des éléments de connaissance sur la commune (population, ménages, emplois) sont fournis pour les dates de référence disponibles (recensements INSEE). Ces données servent notamment au calcul des indicateurs d'efficacité de l'artificialisation (section 7).
 
-##### 6.1 Population (source : INSEE - Recensement de la Population)
-
 <!-- tableau id=p106-t387 pages=106 -->
-6.1 Population (source : INSEE - Recensement de la Population)
+- **Titre** : 6.1 Population (source : INSEE - Recensement de la Population)
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -3107,10 +2987,8 @@ Des éléments de connaissance sur la commune (population, ménages, emplois) so
 | ›› pop1122 | Variation de population 2011-2022 pop22 − pop11 ) | Entier |
 <!-- /tableau -->
 
-##### 6.2 Ménages (source : INSEE - Recensement de la Population)
-
 <!-- tableau id=p106-t657 pages=106 -->
-6.2 Ménages (source : INSEE - Recensement de la Population)
+- **Titre** : 6.2 Ménages (source : INSEE - Recensement de la Population)
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -3119,7 +2997,6 @@ Des éléments de connaissance sur la commune (population, ménages, emplois) so
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 105 / 131 -->
 
 <!-- tableau id=p107-t100 pages=107 -->
 | men22 | Nombre de ménages 2022 | Entier |
@@ -3129,10 +3006,8 @@ Des éléments de connaissance sur la commune (population, ménages, emplois) so
 | ›› men1122 | Variation du nombre de ménages 2011-2022 men22 − men11 ) | Entier |
 <!-- /tableau -->
 
-##### 6.3 Emplois (source : INSEE - Recensement de la Population)
-
 <!-- tableau id=p107-t277 pages=107 -->
-6.3 Emplois (source : INSEE - Recensement de la Population)
+- **Titre** : 6.3 Emplois (source : INSEE - Recensement de la Population)
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -3151,12 +3026,11 @@ Ces indicateurs comparent les flux de consommation d'espaces aux dynamiques de d
 ⚠ Ces indicateurs sont calculés uniquement pour les communes ayant connu à la fois une variation positive de population/ménages/emplois et une consommation d'espaces positive sur la période considérée. Ils sont à interpréter avec précaution pour les petites communes où les effectifs sont faibles.
 
 <!-- p. 108 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 106 / 131 -->
 
 ##### 7.1 Ménages + emplois accueillis par hectare artificialisé
 
 <!-- tableau id=p108-t175 pages=108 -->
-Formule générale : 10 000 × (variation ménages + variation emplois) / consommation totale (ha)
+- **Titre** : Formule générale : 10 000 × (variation ménages + variation emplois) / consommation totale (ha)
 
 | Champ | Période |
 | --- | --- |
@@ -3168,7 +3042,7 @@ Formule générale : 10 000 × (variation ménages + variation emplois) / consom
 ##### 7.2 Ménages accueillis par hectare artificialisé à destination de l'habitat
 
 <!-- tableau id=p108-t382 pages=108 -->
-Formule générale : 10 000 × (variation ménages) / consommation habitat (ha)
+- **Titre** : Formule générale : 10 000 × (variation ménages) / consommation habitat (ha)
 
 | Champ | Période |
 | --- | --- |
@@ -3180,7 +3054,7 @@ Formule générale : 10 000 × (variation ménages) / consommation habitat (ha)
 ##### 7.3 Surface artificialisée par habitant supplémentaire (ha/hab)
 
 <!-- tableau id=p108-t588 pages=108 -->
-Formule générale : consommation totale (ha) / variation de population
+- **Titre** : Formule générale : consommation totale (ha) / variation de population
 
 | Champ | Période |
 | --- | --- |
@@ -3190,14 +3064,13 @@ Formule générale : consommation totale (ha) / variation de population
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 107 / 131 -->
 
 ##### 7.4 Part de la surface communale consommée 2011–2025 (%)
 
 Le champ artcom125 exprime la consommation d'espaces normalisée par rapport à la superficie totale de la commune. Il s'agit du flux total de consommation sur la période 2011-2025 rapporté à la surface communale, exprimé en pourcentage.
 
 <!-- tableau id=p109-t236 pages=109 -->
-Formule : artcom125 = (naf11art25 × 10 000) / surfcom2025 × 100 où naf11art25 est exprimé en hectares et surfcom2025 en m².
+- **Titre** : Formule : artcom125 = (naf11art25 × 10 000) / surfcom2025 × 100 où naf11art25 est exprimé en hectares et surfcom2025 en m².
 
 | Champ | Description | Unité |
 | --- | --- | --- |
@@ -3208,10 +3081,8 @@ Intérêt et limites de cet indicateur : Alors que le nombre d'hectares consomm�
 
 ⚠ Cet indicateur doit néanmoins être interprété avec précaution : l'impact écologique ou paysager d'un hectare artificialisé est identique quelle que soit la taille de la commune. Un taux faible dans une grande commune peut masquer une consommation absolue importante. Il est donc recommandé de croiser artcom125 avec naf11art25 pour une lecture complète.
 
-### 8. Surface et géométrie communale
-
 <!-- tableau id=p109-t593 pages=109 -->
-\8. Surface et géométrie communale
+- **Titre** : 8. Surface et géométrie communale
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -3220,7 +3091,6 @@ Intérêt et limites de cet indicateur : Alors que le nombre d'hectares consomm�
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 108 / 131 -->
 
 # Données à l'échelle carroyée (1 km²)
 
@@ -3243,7 +3113,6 @@ Le carreau est l'unité spatiale de base de cette couche. Il s'agit d'une cellul
 L'identifiant idcarreau est conforme aux spécifications de la directive Inspire et peut être utilisé comme clé de jointure avec d'autres données carroyées à 1 km (notamment les carroyages population de l'INSEE).
 
 <!-- p. 111 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 109 / 131 -->
 
 ### 2. Flux annuels de consommation d'espaces NAF
 
@@ -3268,12 +3137,9 @@ Exemple : naf11art12 = flux total de consommation localisé dans ce carreau entr
 En complément des flux annuels, des cumuls préagrégés sont fournis pour les principales périodes d'analyse, facilitant les comparaisons sans calcul préalable.
 
 <!-- p. 112 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 110 / 131 -->
-
-##### 3.1 Période longue 2011–2025 (période courante)
 
 <!-- tableau id=p112-t136 pages=112 -->
-3.1 Période longue 2011–2025 (période courante)
+- **Titre** : 3.1 Période longue 2011–2025 (période courante)
 
 | Champ | Description | Unité |
 | --- | --- | --- |
@@ -3286,10 +3152,8 @@ En complément des flux annuels, des cumuls préagrégés sont fournis pour les 
 | ›› art11inc25 | Destination inconnue 2011-2025 | Hectares |
 <!-- /tableau -->
 
-##### 3.2 Période 2011–2021 (ancienne période de référence ZAN)
-
 <!-- tableau id=p112-t436 pages=112 -->
-3.2 Période 2011–2021 (ancienne période de référence ZAN)
+- **Titre** : 3.2 Période 2011–2021 (ancienne période de référence ZAN)
 
 | Champ | Description | Unité |
 | --- | --- | --- |
@@ -3307,7 +3171,6 @@ En complément des flux annuels, des cumuls préagrégés sont fournis pour les 
 Champ Description Unité
 
 <!-- p. 113 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 111 / 131 -->
 
 <!-- tableau id=p113-t100 pages=113 -->
 | naf21art25 | Total toutes destinations 2021-2025 | Hectares |
@@ -3320,10 +3183,8 @@ Champ Description Unité
 | ›› art21inc25 | Destination inconnue 2021-2025 | Hectares |
 <!-- /tableau -->
 
-### 4. Géométrie
-
 <!-- tableau id=p113-t383 pages=113 -->
-\4. Géométrie
+- **Titre** : 4. Géométrie
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -3332,10 +3193,8 @@ Champ Description Unité
 
 La projection ETRS89 LAEA (EPSG:3035) est la projection de référence de la directive Inspire pour les données pan-européennes. Elle est équivalente en aire, ce qui garantit que la superficie apparente de chaque carreau est identique sur l'ensemble du territoire et rend les comparaisons de densités directement valides. Pour une utilisation dans un SIG, veillez à paramétrer votre projet dans ce système de projection afin d'éviter toute distorsion.
 
-### Ce que les données carroyées permettent (et ne permettent pas)
-
 <!-- tableau id=p113-t683 pages=113-114 -->
-Ce que les données carroyées permettent (et ne permettent pas)
+- **Titre** : Ce que les données carroyées permettent (et ne permettent pas)
 
 | Usage | Données carroyées | Données communales |
 | --- | --- | --- |
@@ -3348,10 +3207,8 @@ Ce que les données carroyées permettent (et ne permettent pas)
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 112 / 131 -->
 
 <!-- p. 115 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 113 / 131 -->
 
 # Données à l'échelle infra-communale (ayants-droits)
 
@@ -3368,7 +3225,6 @@ Vous trouverez ici une description des données parcellaires mises à dispositio
 Les données sont présentes au format GPKG avec une séparation des données de la France métropolitaine et de chaque DOM.
 
 <!-- p. 116 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 114 / 131 -->
 
 ### 1. Identification de l'enregistrement et rattachement administratif
 
@@ -3393,12 +3249,11 @@ Chaque enregistrement correspond à un événement de consommation d'espaces, id
 L'ensemble des champs administratifs idcom , iddep , epci25 …) est systématiquement recalé sur le Code Officiel Géographique (COG) millésime 2025, quelle que soit l'année de consommation de l'enregistrement. Ainsi, un événement de 2011 sera rattaché à la commune telle qu'elle existe en 2025 et non à celle qui existait à l'époque. Cela évite d'avoir à reconstituer manuellement les filiations de communes ayant fusionné, s'être séparées, ou les deux, entre 2011 et aujourd'hui, et garantit la cohérence des agrégations sur l'ensemble de la période 2011-2025 sans retraitement préalable.
 
 <!-- p. 117 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 115 / 131 -->
 
 ### 2. Datation et appartenance à une période de référence
 
 <!-- tableau id=p117-t301 pages=117 -->
-Ces champs permettent de situer l'événement de consommation dans le temps et dans les découpages réglementaires de la loi Climat et Résilience.
+- **Titre** : Ces champs permettent de situer l'événement de consommation dans le temps et dans les découpages réglementaires de la loi Climat et Résilience.
 
 | Champ | Description | Type | Modalités |
 | --- | --- | --- | --- |
@@ -3412,7 +3267,7 @@ Ces champs permettent de situer l'événement de consommation dans le temps et d
 ### 3. Filiation parcellaire (Fichiers Fonciers)
 
 <!-- tableau id=p117-t683 pages=117 -->
-Ces champs permettent de relier chaque événement de consommation aux parcelles cadastrales des Fichiers Fonciers, à l'année de départ (N0) et à l'année d'arrivée (N1) du flux.
+- **Titre** : Ces champs permettent de relier chaque événement de consommation aux parcelles cadastrales des Fichiers Fonciers, à l'année de départ (N0) et à l'année d'arrivée (N1) du flux.
 
 | Champ | Description | Type |
 | --- | --- | --- |
@@ -3420,7 +3275,6 @@ Ces champs permettent de relier chaque événement de consommation aux parcelles
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 116 / 131 -->
 
 l_idparn1 Liste des identifiants de parcelles Fichiers Fonciers à l'année d'arrivée (N1) Array
 
@@ -3437,7 +3291,7 @@ Les données parcellaires travaillent à l'échelle de l'îlot de consommation, 
 Il s'agit du cœur des données : la surface consommée pour chaque événement, ventilée par destination de l'espace artificialisé. Contrairement aux données communales et carroyées, les valeurs sont exprimées en m² (et non en hectares). La relation d'additivité suivante est vérifiée pour chaque enregistrement :
 
 <!-- tableau id=p118-t640 pages=118 -->
-conso = conso_hab + conso_act + conso_mix + conso_route + conso_fer + conso_inc
+- **Titre** : conso = conso_hab + conso_act + conso_mix + conso_route + conso_fer + conso_inc
 
 | Champ ⭐ | Description | Unité |
 | --- | --- | --- |
@@ -3447,7 +3301,6 @@ conso = conso_hab + conso_act + conso_mix + conso_route + conso_fer + conso_inc
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 117 / 131 -->
 
 <!-- tableau id=p119-t100 pages=119 -->
 | conso_mix | Consommation vers destination mixte | m² |
@@ -3472,7 +3325,7 @@ Indice_confirmation = 50 + 49 × (Score_brut / 13)
 La somme maximale possible vaut 13 (4 + 5 + 1 + 3), ce qui donne un plancher à 50, signifiant qu'aucun enregistrement n'est considéré comme infirmé, seulement plus ou moins confirmé.
 
 <!-- tableau id=p119-t596 pages=119-120 -->
-Le détail des scores bruts par indicateur et par modalité est le suivant :
+- **Titre** : Le détail des scores bruts par indicateur et par modalité est le suivant :
 
 | Indicateur | Modalité | Score brut | Justification |
 | --- | --- | --- | --- |
@@ -3491,10 +3344,9 @@ Le détail des scores bruts par indicateur et par modalité est le suivant :
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 118 / 131 -->
 
 <!-- tableau id=p120-t484 pages=120 -->
-Les seuils d'interprétation sont les suivants :
+- **Titre** : Les seuils d'interprétation sont les suivants :
 
 | Niveau | Seuil | Signification |
 | --- | --- | --- |
@@ -3505,42 +3357,33 @@ Les seuils d'interprétation sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 119 / 131 -->
-
-##### 5.2 Évolution du parcellaire entre N0 et N1
 
 <!-- tableau id=p121-t136 pages=121 -->
-5.2 Évolution du parcellaire entre N0 et N1
+- **Titre** : 5.2 Évolution du parcellaire entre N0 et N1
 
 | Champ | Description | Type | Modalités |
 | --- | --- | --- | --- |
 | qual_evolpar | Nature de l'évolution cadastrale entre l'année de départ et l'année d'arrivée | Chaîne | identique · fusion · division · modification identifiant |
 <!-- /tableau -->
 
-##### 5.3 Évolution du bâti entre N0 et N1
-
 <!-- tableau id=p121-t282 pages=121 -->
-5.3 Évolution du bâti entre N0 et N1
+- **Titre** : 5.3 Évolution du bâti entre N0 et N1
 
 | Champ | Description | Type | Modalités |
 | --- | --- | --- | --- |
 | qual_difnbat | Évolution du nombre de bâtiments entre l'année de départ et l'année d'arrivée | Chaîne | ajout de bâti · apparition de bâti · NULL |
 <!-- /tableau -->
 
-##### 5.4 Évolution de la propriété entre N0 et N1
-
 <!-- tableau id=p121-t428 pages=121 -->
-5.4 Évolution de la propriété entre N0 et N1
+- **Titre** : 5.4 Évolution de la propriété entre N0 et N1
 
 | Champ | Description | Type | Modalités |
 | --- | --- | --- | --- |
 | qual_evol_idprocte | Évolution de l'identifiant de propriété idprocpte ) entre l'année de départ et l'année d'arrivée | Chaîne | même propriétaire · changement de propriétaire · NULL |
 <!-- /tableau -->
 
-##### 5.5 Présence d'une autorisation d'urbanisme (Sitadel)
-
 <!-- tableau id=p121-t574 pages=121 -->
-5.5 Présence d'une autorisation d'urbanisme (Sitadel)
+- **Titre** : 5.5 Présence d'une autorisation d'urbanisme (Sitadel)
 
 | Champ | Description | Type | Modalités |
 | --- | --- | --- | --- |
@@ -3552,7 +3395,6 @@ Les seuils d'interprétation sont les suivants :
 La couche parcellaire propose trois champs géométriques répondant à des usages distincts.
 
 <!-- p. 122 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 120 / 131 -->
 
 <!-- tableau id=p122-t100 pages=122 -->
 | Champ | Description | Type | Remarque |
@@ -3575,14 +3417,11 @@ Les données sont fournies au format GPKG (GeoPackage), qui permet de stocker si
 Le fichier GPKG intègre également une analyse thématique permettant de visualiser l'indice de confirmation de chaque événement par un dégradé de couleurs : du blanc (50 %) pour les confirmations très faibles aux violet (99 %) pour les confirmations très élevées. Cette symbologie offre une lecture immédiate de la fiabilité et de la qualité de chaque événement directement sur la carte, sans nécessiter de calculs préalables. Cette approche
 
 <!-- p. 123 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 121 / 131 -->
 
 « multi-géométrie » avec symbologie thématique évite de multiplier les fichiers et permet au lecteur de la donnée d'adapter la représentation spatiale et l'analyse de la qualité à son contexte sans manipulations préalables.
 
-### Ce que les données parcellaires permettent (et ne permettent pas)
-
 <!-- tableau id=p123-t248 pages=123 -->
-Ce que les données parcellaires permettent (et ne permettent pas)
+- **Titre** : Ce que les données parcellaires permettent (et ne permettent pas)
 
 | Usage | Données parcellaires | Données communales | Données carroyées |
 | --- | --- | --- | --- |
@@ -3597,7 +3436,6 @@ Ce que les données parcellaires permettent (et ne permettent pas)
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 122 / 131 -->
 
 # Anciennes versions de la documentation
 
@@ -3608,7 +3446,6 @@ Le premier, Mesure de la consommation d'espaces à l'aide des Fichiers fonciers 
 Le second, Mesure de la consommation d'espaces à partir des Fichiers fonciers — Méthodologie nationale (V2, août 2023), décrit de façon exhaustive le traitement informatique des données, étape par étape. Il s'adresse aux techniciens et chercheurs souhaitant comprendre précisément comment les chiffres ont été construits.
 
 <!-- p. 125 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 123 / 131 -->
 
 # Evolution liées au millésime 2011-2025
 
@@ -3633,7 +3470,6 @@ Le champ EPCI est désormais calé sur le COG millésime 2025 (au lieu du COG 20
 Ancien nom (2011-2024) Nouveau nom (2011-2025) Note
 
 <!-- p. 126 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 124 / 131 -->
 
 <!-- tableau id=p126-t100 pages=126 -->
 | epci24 | epci25 | Millésime COG mis à jour |
@@ -3662,7 +3498,7 @@ La convention de nommage des flux annuels ( naf{AA}art{AA+1} , art{AA}hab{AA+1} 
 ##### 2.3 Champs de contexte urbain (Aires d'attraction des villes)
 
 <!-- tableau id=p126-t705 pages=126 -->
-Les champs AAV ont été enrichis et partiellement renommés :
+- **Titre** : Les champs AAV ont été enrichis et partiellement renommés :
 
 | Ancien nom (2011-2024) | Nouveau nom (2011-2025) | Note |
 | --- | --- | --- |
@@ -3670,7 +3506,6 @@ Les champs AAV ont été enrichis et partiellement renommés :
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 125 / 131 -->
 
 <!-- tableau id=p127-t100 pages=127 -->
 | aav2020_typo | cateaav2020 | Renommage |
@@ -3683,7 +3518,7 @@ Les champs AAV ont été enrichis et partiellement renommés :
 ##### 2.4 Données de contexte socio-économique - millésimes mis à jour
 
 <!-- tableau id=p127-t319 pages=127 -->
-Les millésimes de référence pour la population, les ménages et les emplois ont évolué, passant des recensements 2015 et 2021 aux recensements 2011, 2016 et 2022 :
+- **Titre** : Les millésimes de référence pour la population, les ménages et les emplois ont évolué, passant des recensements 2015 et 2021 aux recensements 2011, 2016 et 2022 :
 
 | Ancien nom (2011-2024) | Nouveau nom (2011-2025) | Description |
 | --- | --- | --- |
@@ -3703,12 +3538,11 @@ Les champs intermédiaires pop16 , men16 , emp16 et leurs variations ( pop1116 ,
 pop1622 , etc.) sont des ajouts par rapport au millésime précédent, qui ne proposait qu'un seul intervalle.
 
 <!-- p. 128 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 126 / 131 -->
 
 ##### 2.5 Indicateurs d'efficacité - périodes mises à jour
 
 <!-- tableau id=p128-t192 pages=128 -->
-Les périodes de calcul des indicateurs d'efficacité ont été mises à jour pour s'aligner sur les nouveaux millésimes socio-économiques, et trois périodes sont désormais disponibles au lieu d'une :
+- **Titre** : Les périodes de calcul des indicateurs d'efficacité ont été mises à jour pour s'aligner sur les nouveaux millésimes socio-économiques, et trois périodes sont désormais disponibles au lieu d'une :
 
 | Ancien nom (2011-2024) | Nouveaux noms (2011-2025) | Période(s) |
 | --- | --- | --- |
@@ -3717,10 +3551,8 @@ Les périodes de calcul des indicateurs d'efficacité ont été mises à jour po
 | ›› artpop1521 | artpop1116 , artpop1622 , artpop1122 | 2011-2016, 2016-2022, 2011-2022 |
 <!-- /tableau -->
 
-##### 2.6 Surface communale - millésime mis à jour
-
 <!-- tableau id=p128-t429 pages=128 -->
-2.6 Surface communale - millésime mis à jour
+- **Titre** : 2.6 Surface communale - millésime mis à jour
 
 | Ancien nom (2011-2024) | Nouveau nom (2011-2025) | Note |
 | --- | --- | --- |
@@ -3741,7 +3573,6 @@ Dans la couche parcellaire (nouvelle couche), les champs de surface consommée a
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 127 / 131 -->
 
 <!-- tableau id=p129-t100 pages=129 -->
 | art{AA}rou{AA+1} | conso_route (m²) | Routier |
@@ -3775,7 +3606,6 @@ Impact : redistribution temporelle des consommations entre années. Certaines an
 ⚠ Limite sur la dernière année d'observation : la dernière année de la série (2024-2025) ne peut pas bénéficier de reports d'années suivantes, ce qui conduit systématiquement à une sous-estimation temporaire. Il faut généralement attendre 2 à 3 millésimes pour que les chiffres de la dernière année se stabilisent.
 
 <!-- p. 130 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 128 / 131 -->
 
 ##### 3.3 Redressement temporel par le Registre Parcellaire Graphique (RPG)
 
@@ -3802,7 +3632,6 @@ Les consommations isolées inférieures à 50 m² par îlot sont désormais supp
 La suppression ne porte que sur 0,2 % des surfaces totales mais concerne 11 % des îlots, ce qui réduit significativement la volumétrie des fichiers parcellaires.
 
 <!-- p. 131 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 129 / 131 -->
 
 ##### 3.6 Renforcement du contrôle manuel
 
@@ -3839,7 +3668,6 @@ La série est étendue d'un pas de temps annuel : le flux 2024-2025 est désorma
 La méthode de base (algorithme Krainbow, Fichiers Fonciers) reste inchangée
 
 <!-- p. 132 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 130 / 131 -->
 
 Les conventions de nommage des champs de flux ( naf{AA}art{AA+1} , art{AA}hab{AA+1} …) sont identiques
 
@@ -3849,10 +3677,8 @@ La structure des fichiers (CSV, SHP, GeoParquet) est identique
 
 Le COG de référence pour les communes, départements et régions reste le même (seul l'EPCI passe de 2024 à 2025)
 
-### 6. Récapitulatif des impacts par couche
-
 <!-- tableau id=p132-t289 pages=132 -->
-\6. Récapitulatif des impacts par couche
+- **Titre** : 6. Récapitulatif des impacts par couche
 
 | Type d'impact | Données communales | Données carroyées | Données parcellaires |
 | --- | --- | --- | --- |
@@ -3872,7 +3698,6 @@ Le COG de référence pour les communes, départements et régions reste le mêm
 Mettre à jour les jointures sur le champ EPCI : remplacer epci24 / epci24txt par epci25 / epci25txt
 
 <!-- p. 133 -->
-<!-- pied-page: Documentation générée automatiquement à partir du site doc-datafoncier.cerema.fr le 26/11/2026 à 18:29 Page 131 / 131 -->
 
 Ne pas comparer directement les totaux du millésime 2011-2025 avec ceux du millésime 2011-2024 sur les années communes : des écarts sont attendus sur l'ensemble de la série du fait des retraitements rétroactifs
 

@@ -195,10 +195,8 @@ Ce rapport annuel de performance est donc l’occasion de constater que les inst
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t259 pages=14 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -211,10 +209,8 @@ Ce rapport annuel de performance est donc l’occasion de constater que les inst
 | Totaux y.c. FDC et ADP ouverts |  | 0 | 338 472 232 | 338 472 232 |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t468 pages=14 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -232,10 +228,8 @@ Ce rapport annuel de performance est donc l’occasion de constater que les inst
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -244,10 +238,8 @@ Ce rapport annuel de performance est donc l’occasion de constater que les inst
 | Totaux |  | 107 795 945 | 222 439 271 | 734 355 | 330 969 571 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t392 pages=15 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -293,10 +285,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 18 -->
 <!-- entete-page: 18 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -314,10 +304,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p018-t545 pages=18 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -331,20 +319,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE DÉPENSES ACCIDENTELLES
-
 <!-- tableau id=p019-t274 pages=19 -->
-DÉCRETS DE DÉPENSES ACCIDENTELLES
+- **Titre** : DÉCRETS DE DÉPENSES ACCIDENTELLES
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/11/2006 |  | 25 000 000 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p019-t369 pages=19 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -352,10 +336,8 @@ DÉCRETS D’AVANCE
 | 02/08/2006 |  |  |  |  |  | 1 415 057 |  | 1 433 364 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT
-
 <!-- tableau id=p019-t477 pages=19 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -363,10 +345,8 @@ ARRÊTÉS DE REPORT
 | 31/03/2006 |  | 35 000 000 |  | 35 000 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p019-t584 pages=19 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -382,7 +362,9 @@ Avertissement
 
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p020-t331 pages=20 unite="(En millions d’euros)" -->
+<!-- tableau id=p020-t331 pages=20 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 230403 | Déduction spéciale prévue en faveur des entreprises de presse | ε | 3 | ε |
@@ -391,10 +373,9 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 |  | Nombre de bénéficiaires 2005: 2.300 Entreprises |  |  |  |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p020-t476 pages=20 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p020-t476 pages=20 -->
+- **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
@@ -409,10 +390,8 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -482,10 +461,8 @@ L’indicateur retenu pour cet objectif (la pénétration commerciale par zone g
 
 ### OBJECTIF n° 2 : Veiller à l’efficacité de la gestion de l’AFP (du point de vue du citoyen)
 
-### INDICATEUR 2.1 : Résultat net de l’AFP.
-
 <!-- tableau id=p025-t187 pages=25 -->
-INDICATEUR 2.1 : Résultat net de l’AFP.
+- **Titre** : INDICATEUR 2.1 : Résultat net de l’AFP.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -494,10 +471,8 @@ INDICATEUR 2.1 : Résultat net de l’AFP.
 
 Précisions méthodologiques : les chiffres sur le réalisé sont donnés au taux de change réel. Les prévisions sont données au taux de change du COM et tiennent compte, pour 2007, des aménagements introduits par l’avenant au contrat initial. Cela explique les écarts entre les prévisions présentées dans les PAP 2006 et 2007. Le résultat net de 2006 tient compte de la cession de la filiale AFX News. Source des données : AFP, données certifiées par le commissaire aux comptes s’agissant du réalisé.
 
-### INDICATEUR 2.2 : Excédent brut d’exploitation (EBE) de l’AFP.
-
 <!-- tableau id=p025-t352 pages=25 -->
-INDICATEUR 2.2 : Excédent brut d’exploitation (EBE) de l’AFP.
+- **Titre** : INDICATEUR 2.2 : Excédent brut d’exploitation (EBE) de l’AFP.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -513,10 +488,8 @@ Les indicateurs de cet objectif s’appuient sur les données les plus significa
 
 ### OBJECTIF n° 3 : Contribuer au développement de la diffusion de la presse (du point de vue du citoyen)
 
-### INDICATEUR 3.1 : Diffusion des titres les plus aidés.
-
 <!-- tableau id=p026-t187 pages=26 -->
-INDICATEUR 3.1 : Diffusion des titres les plus aidés.
+- **Titre** : INDICATEUR 3.1 : Diffusion des titres les plus aidés.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -525,10 +498,8 @@ INDICATEUR 3.1 : Diffusion des titres les plus aidés.
 
 Précisions méthodologiques : L’indicateur présente l’évolution de la diffusion payée annuelle (France + étranger) entre 2004 et 2006 des titres qui ont bénéficié en 2004 de 75 % des aides directes allouées au secteur de la presse. Compte tenu de l’entrée en 2005 de l’aide au transport postal de la presse d’information politique et générale dans le programme presse, le périmètre des titres concernés a évolué entre le PAP 2006 et le PAP 2007. Les chiffres présentés ci-dessus sont calculés sur le périmètre du PAP 2006. Source des données : Tableaux de suivi des éditeurs - validation par l’OJD (organisme diffusion contrôle).
 
-### INDICATEUR 3.2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
-
 <!-- tableau id=p026-t388 pages=26 -->
-INDICATEUR 3.2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
+- **Titre** : INDICATEUR 3.2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -542,10 +513,8 @@ Pour cet objectif, les deux indicateurs visent à mesurer concrètement l’impa
 <!-- p. 27 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 27 -->
 
-### INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
-
 <!-- tableau id=p027-t246 pages=27 -->
-INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
+- **Titre** : INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -554,10 +523,8 @@ INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
 
 Précisions méthodologiques : Le nombre retenu est celui des publications d’information politique et générale au sens de l’article D.19-2 du code des postes et des communications électroniques qui bénéficient à ce titre d’un agrément spécifique délivré par la commission paritaire des publications et agences de presse (CPPAP). Aux termes de cet article, présentent un caractère d’information politique et générale les publications qui « apport(ent) de façon permanente sur l’actualité politique et générale, locale, nationale ou internationale, des informations et des commentaires tendant à éclairer le jugement des citoyens ». Source des données : Commission paritaire des publications et agences de presse (CPPAP).
 
-### INDICATEUR 4.2 : Nombre de quotidiens d’information politique et générale.
-
 <!-- tableau id=p027-t429 pages=27 -->
-INDICATEUR 4.2 : Nombre de quotidiens d’information politique et générale.
+- **Titre** : INDICATEUR 4.2 : Nombre de quotidiens d’information politique et générale.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -575,10 +542,8 @@ Le deuxième objectif assigné à la politique publique des aides directes à la
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p028-t252 pages=28 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +553,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p028-t402 pages=28 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -597,10 +562,8 @@ LOI DE FINANCES INITIALE
 | Totaux | 0 | 338 472 232 | 338 472 232 | 0 | 302 934 634 | 302 934 634 |
 <!-- /tableau -->
 
-### CONSOMMATION
-
 <!-- tableau id=p028-t553 pages=28 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -628,7 +591,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p029-t349 pages=29 -->
-302 934 634
+- **Titre** : 302 934 634
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -680,10 +643,8 @@ sur 2007
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Abonnement de l’État à l’AFP
-
 <!-- tableau id=p030-t204 pages=30 -->
-ACTION n° 01 : Abonnement de l’État à l’AFP
+- **Titre** : ACTION n° 01 : Abonnement de l’État à l’AFP
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -693,10 +654,8 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p030-t355 pages=30 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -714,10 +673,8 @@ Les autorisations d’engagement et les crédits de paiements ont été consomm�
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t658 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -795,10 +752,8 @@ Créé en 1998, le fonds d’aide à la modernisation de la presse quotidienne e
 
 (22 884 580 € correspondant à des engagements nouveaux et 68 235 473 € aux engagements anciens dont 225 894 € sur le titre 7). S’agissant du montant consommé des crédits de paiement, celui-ci, dépendant finalement du rythme de mise en œuvre des projets par les entreprises, atteint 17 685 634 € (dont 209 491€ sur le titre 7).
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p036-t225 pages=36 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -869,10 +824,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 253 420 750 |  | 253 420 750 | -25 225 372 |  |
 <!-- /tableau -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p038-t390 pages=38 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -976,10 +929,8 @@ Moyen Orient ; 100 % anglais au départ2, ce programme a vocation à être décr
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p043-t254 pages=43 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -995,10 +946,8 @@ Moyen Orient ; 100 % anglais au départ2, ce programme a vocation à être décr
 | Totaux y.c. FDC et ADP ouverts |  | 63 000 000 | 63 000 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t451 pages=43 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
@@ -1019,10 +968,8 @@ Moyen Orient ; 100 % anglais au départ2, ce programme a vocation à être décr
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t255 pages=44 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -1030,10 +977,8 @@ Moyen Orient ; 100 % anglais au départ2, ce programme a vocation à être décr
 | Totaux |  | 63 000 000 | 63 000 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t372 pages=44 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
@@ -1076,10 +1021,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 47 -->
 <!-- entete-page: PLR 2006 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 47 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p047-t237 pages=47 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1093,10 +1036,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p047-t475 pages=47 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1110,10 +1051,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p048-t274 pages=48 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,10 +1060,8 @@ DÉCRETS D’AVANCE
 | 02/08/2006 |  |  |  |  |  | 330 091 |  | 334 362 |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p048-t381 pages=48 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1136,10 +1073,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p049-t236 pages=49 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1196,10 +1131,8 @@ France 24 cible les 80 millions de foyers disposant d’une offre de télévisio
 
 - Roumanie : Max TV, INES - Suisse : Naxoo, Cablecom, DigiTV France 24 a également élargi sa zone de diffusion en parvenant à être distribuée sur le câble à Washington DC sur ComCast Digital (1,2 millions de foyers), et au siège de l’Organisation des Nations Unies à New York. OBJECTIF n° 2 : Développer la reprise des programmes de la CFII par les chaînes étrangères (du point de vue du citoyen)
 
-### INDICATEUR 2.1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
-
 <!-- tableau id=p052-t280 pages=52 -->
-INDICATEUR 2.1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
+- **Titre** : INDICATEUR 2.1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,10 +1143,8 @@ Source des données : FRANCE 24 ANALYSE DES RÉSULTATS
 
 Outre l’achat de programmes notamment à TF1, aux chaînes de France Télévisions et aux organismes de l’audiovisuel extérieur, France 24 développera elle-même des programmes, dont elle s’efforcera de céder les droits audiovisuels. Cependant cet indicateur apparaît moins pertinent, car France 24 est devenu membre du service d’Echanges d’Informations de l’Eurovision. Les programmes des membres sont ainsi mis gratuitement à disposition des autres membres : ces échanges ne donnent pas lieu à un versement de droits audiovisuels lorsqu’ils sont utilisés. France 24 n’a ainsi procédé à aucune cession de droits audiovisuels entre le 6 décembre 2006, date de son lancement, et le 31 décembre 2006. Cet indicateur sera donc modifié dans le PLF 2008. OBJECTIF n° 3 : Gérer efficacement les fonds publics (du point de vue du contribuable)
 
-### INDICATEUR 3.1 : Part de la masse salariale dans le budget total
-
 <!-- tableau id=p052-t676 pages=52 -->
-INDICATEUR 3.1 : Part de la masse salariale dans le budget total
+- **Titre** : INDICATEUR 3.1 : Part de la masse salariale dans le budget total
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1236,10 +1167,8 @@ L’indicateur « Part de la masse salariale dans le budget total » pour l’an
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### LOI DE FINANCES INITIALE
-
 <!-- tableau id=p054-t252 pages=54 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1248,7 +1177,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p054-t397 pages=54 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1186,8 @@ LOI DE FINANCES INITIALE
 | Totaux |  | 63 000 000 | 63 000 000 |  | 63 000 000 | 63 000 000 |
 <!-- /tableau -->
 
-### CONSOMMATION
-
 <!-- tableau id=p054-t549 pages=54 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,10 +1199,8 @@ CONSOMMATION
 <!-- p. 55 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 116 Chaîne française d’information internationale 55 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t174 pages=55 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1303,7 +1228,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 ### ACTION n° 01 : Chaîne d’information internationale
 
 <!-- tableau id=p056-t216 pages=56 -->
-Prévision Réalisation
+- **Titre** : Prévision Réalisation
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1314,10 +1239,8 @@ Prévision Réalisation
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p056-t355 pages=56 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1336,7 +1259,7 @@ Suite à la signature fin 2005 de l’ensemble des textes fondateurs de la chaî
 France 24
 
 <!-- tableau id=p057-t166 pages=57 -->
-COMPTE DE RESULTAT PAR NATURE
+- **Titre** : COMPTE DE RESULTAT PAR NATURE
 
 | Produits d'exploitation - Production vendue Chiffre d'affaires net | 31/12/06 › 169.000,00 169.000,00 | 31/12/05 | 31/12/04 |
 | --- | --- | --- | --- |
@@ -1396,7 +1319,7 @@ COMPTE DE RESULTAT PAR NATURE
 France 24
 
 <!-- tableau id=p058-t142 pages=58 -->
-BILAN
+- **Titre** : BILAN
 
 | ACTIF › A C T I F I M M O B I L I S E | ACTIF › Immobilisations incorporelles - - Immobilisations corporelles - Instal. Techn., matériel & outil. Ind. - materiel divers - Autres immobilisations corporelles Immobilisation financières - Titres de participation - Dépôts & Cautionnements | Brut › -22.932.164,31 6.414.469,64 15.401.171,18 1.116.523,49 469.375,91 37.000,00 432.375,91 | Amort. & Provisions › -363.573,14 61.701,91 283.106,83 18.764,40 - - - | Net au 31/12/06 › ---22.568.591,17 6.352.767,73 15.118.064,35 1.097.759,09 469.375,91 37.000,00 432.375,91 | Net au 31/12/05 › ------ | Net au 31/12/04 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1418,7 +1341,7 @@ au 31/12/2006
 Montant Montant Montant au au au 31/12/06 31/12/05 31/12/04
 
 <!-- tableau id=p059-t182 pages=59 -->
-PASSIF
+- **Titre** : PASSIF
 
 | C A P I T A U X P R O P R E | -Capital social - Réserve légale - Report à nouveau - Résultat en instance d'affectation - Résultat de l'exercice Situation nette - Subventions d'investissement - QP de subvention affectée au résultat | 37.000,00 - - - - 37.000,00 25.000.000,00 ( 363.573,14) | -------- | -------- |
 | --- | --- | --- | --- | --- |
@@ -1498,10 +1421,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 63 000 000 |  | 63 000 000 | -2 000 000 |  |
 <!-- /tableau -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p061-t378 pages=61 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |

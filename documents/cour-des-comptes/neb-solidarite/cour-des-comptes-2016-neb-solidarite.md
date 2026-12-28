@@ -213,17 +213,15 @@ Les prestations sociales représentent au total 690 Md€ de dépenses en 2014 (
 
 Les prestations sociales versées dans le champ de la solidarité constituent un sous-ensemble de ce total. Elles sont composées des prestations de pauvreté et d’exclusion sociale (6e risque), de handicap et invalidité (une partie du 1er risque) et de vieillesse-survie hors pensions de retraite (une partie du 2e risque). Elles représentent 77 Md€ en 2014, soit 11 % de l’ensemble des prestations sociales – cf. tableau ci-dessous.
 
-###### Tableau n° 1 : Montant des prestations de solidarité versées par institution et par domaine (en M€)
-
 <!-- tableau id=p012-t425 pages=12 -->
-Tableau n° 1 :  Montant des prestations de solidarité versées par institution et par domaine (en M€)
+- **Titre** : Tableau n° 1 :  Montant des prestations de solidarité versées par institution et par domaine (en M€)
 
 | En M€ › Pauvreté et exclusion État et collectivités locales État Collectivités locales Sécurité sociale Secteur privé › Handicap et invalidité État et collectivités locales Sécurité sociale Secteur privé › Vieillesse (hors pensions) État et collectivités locales Sécurité sociale Secteur privé › Total État et collectivités locales Sécurité sociale Secteur privé | 2010 2011 2012 2013 2014 › 17 857 18 221 18 687 19 149 20 142 15 454 15 729 16 103 16 458 17 437 5 720 5 510 5 431 4 866 4 993 9 734 10 219 10 672 11 592 12 444 51 29 55 54 59 2 351 2 463 2 529 2 637 2 646 › 31 970 33 862 35 721 37 042 38 287 9 871 10 565 11 376 11 831 12 122 6 989 7 376 7 894 8 160 8 586 15 111 15 921 16 451 17 051 17 578 › 17 779 17 879 18 124 18 333 18 470 7 939 8 069 8 314 8 365 8 505 4 652 4 793 4 794 4 695 4 606 5 188 5 017 5 016 5 273 5 359 › 67 606 69 962 72 532 74 524 76 898 33 264 34 363 35 793 36 654 38 064 11 692 12 198 12 743 12 909 13 251 22 650 23 401 23 996 24 961 25 583 | 10-14 › 13% 13% -13% 28% 16% 13% › 20% 23% 23% 16% › 4% 7% -1% 3% › 14% 14% 13% 13% |
 | --- | --- | --- |
 | Pour mémoire : total protection sociale | 617 571 635 248 656 603 674 719 689 830 | 12% |
-<!-- /tableau -->
 
-Source : DREES, La protection sociale en France et en Europe (édition 2016) Secteur privé : institutions sans but lucratif au service des ménages, régimes de la mutualité et de la prévoyance, autres régimes des sociétés financières et non financières.
+- **Source** : DREES, La protection sociale en France et en Europe (édition 2016) Secteur privé : institutions sans but lucratif au service des ménages, régimes de la mutualité et de la prévoyance, autres régimes des sociétés financières et non financières.
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 13 -->
@@ -236,19 +234,17 @@ Ces montants ne sont pas comparables à ceux du tableau précédent, dans la mes
 
 La mission Solidarité connaît une augmentation structurelle de son niveau de dépenses, équivalent à celui des prestations de solidarité (+10% entre 2010 et 2014). Entre 2009 et 2015, le montant total des dépenses, y compris dépenses fiscales, a augmenté de 23,5 Md€ à 30,2 Md€ (+28 %). Ces montants, à périmètre courant, comportent certes des modifications de périmètre, mais la dynamique n’en est pas moins structurelle.
 
-###### Tableau n° 2 : Évolution des crédits budgétaires et des dépenses fiscales de la mission Solidarité (en M€)
-
 <!-- tableau id=p013-t473 pages=13 -->
-Tableau n° 2 :  Évolution des crédits budgétaires et des dépenses fiscales de la mission Solidarité (en M€)
+- **Titre** : Tableau n° 2 :  Évolution des crédits budgétaires et des dépenses fiscales de la mission Solidarité (en M€)
 
 | En M€ | Prog. | 2009 2010 2011 2012 2013 2014 2015 2016 | 09-16 |
 | --- | --- | --- | --- |
 | Crédits budgétaires Inclusion sociale et protection des personnes Action en faveur des familles vulnérables Handicap et dépendance Égalité entre les femmes et les hommes Conduite et soutien des politiques | 304 106 157 137 214 | 11 464 12 593 12 354 12 783 13 423 14 323 16 275 19 076 441 1 481 519 239 400 1 010 2 847 5 460 911 406 242 236 245 248 9 036 9 488 10 068 10 807 11 247 11 530 11 912 12 116 27 28 20 20 23 23 23 23 1 049 1 190 1 505 1 481 1 507 1 512 1 493 1 478 | 66% 304% 34% -15% 41% |
 | Dépenses fiscales Inclusion sociale et protection des personnes Action en faveur des familles vulnérables Handicap et dépendance | 304 106 157 | 12 051 12 513 13 060 13 235 13 774 13 291 13 902 13 654 0 7 7 8 10 5 4 974 4 897 5 643 5 574 5 867 5 994 5 903 4 771 6 408 6 932 7 186 7 233 7 861 8 515 8 928 8 757 | 13% -13% 37% |
 | Total général |  | 23 515 25 106 25 414 26 018 27 197 27 614 30 177 32 730 | 39% |
-<!-- /tableau -->
 
-Sources : PLR 2009-2016, PLF 2016 et 2017, et direction du budget
+- **Source** : PLR 2009-2016, PLF 2016 et 2017, et direction du budget
+<!-- /tableau -->
 
 [^3]: 3 Ce montant présente des limites importantes de fiabilité – voir la partie 2.7.
 
@@ -276,10 +272,8 @@ Le programme 124 constitue le programme support de la mission Solidarité, et é
 
 Les dotations budgétaires de la mission sont de très inégale importance : le programme 157 est prépondérant, et représente à lui seul près des deux tiers des dépenses en 2016.
 
-###### Tableau n° 3 : Poids des différents programmes au sein de la mission
-
 <!-- tableau id=p015-t245 pages=15 -->
-Tableau n° 3 :  Poids des différents programmes au sein de la mission
+- **Titre** : Tableau n° 3 :  Poids des différents programmes au sein de la mission
 
 | Programme | Exécution 2016 (CP, en M€) | Poids au sein de la mission en % |
 | --- | --- | --- |
@@ -288,23 +282,21 @@ Tableau n° 3 :  Poids des différents programmes au sein de la mission
 | 137 | 23 | 0% |
 | 124 | 1 478 | 8% |
 | Total | 19 076 | 100% |
-<!-- /tableau -->
 
-Source : Chorus 2016
+- **Source** : Chorus 2016
+<!-- /tableau -->
 
 En définitive, le niveau de dépense de la mission et son évolution sont déterminés par un nombre restreint de dispositifs. Les quatre dispositifs les plus lourds budgétairement totalisent 83 % des crédits de la mission.
 
-###### Tableau n° 4 : Poids des principales dépenses budgétaires financées par la mission Solidarité (CP, en M€)
-
 <!-- tableau id=p015-t472 pages=15 -->
-Tableau n° 4 :  Poids des principales dépenses budgétaires financées par la mission Solidarité (CP, en M€)
+- **Titre** : Tableau n° 4 :  Poids des principales dépenses budgétaires financées par la mission Solidarité (CP, en M€)
 
 | En M€ (CP) › Allocation adultes handicapés (AAH) Prime d'activité Dotation globale ESAT Aide au poste GRTH Masse salariale Protection juridique des majeurs FNSA Subvention aux ARS Allocation supplémentaire d'invalidité (ASI) Autres dépenses | Prog. Titre › 157 6 304 6 157 6 157 6 124 2 304 6 304 6 124 3 157 6 | Exécution 2016 % › 9 052 47% 4 113 22% 1 469 8% 1 256 7% 724 4% 638 3% 631 3% 563 3% 242 1% 389 2% |
 | --- | --- | --- |
 | Total mission Solidarité |  | 19 076 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -327,19 +319,17 @@ Cet écart peut être décomposé de la façon suivante :
 
 - Des sous-budgétisations, pour 446 M€, sur les dispositifs de lutte contre le handicap.
 
-###### Tableau n° 5 : Synthèse de la budgétisation 2016 des crédits de la mission Solidarité (CP, en M€)
-
 <!-- tableau id=p016-t479 pages=16 -->
-Tableau n° 5 :  Synthèse de la budgétisation 2016 des crédits de la mission Solidarité (CP, en M€)
+- **Titre** : Tableau n° 5 :  Synthèse de la budgétisation 2016 des crédits de la mission Solidarité (CP, en M€)
 
 | En M€ | Mesures Mesures LFI 2015 Tendanciel Économies LFI 2016 périmètre nouvelles |
 | --- | --- |
 | Titre 2 T2 hors CAS CAS pensions | 727 3 731 522 2 525 205 1 206 |
 | › Hors titre 2 Programme 304 Programme 157 Programme 137 Programme 124 | 15 012 2 499 503 60 -446 17 627 2 631 2 494 -41 60 5 143 11 591 544 -446 11 690 25 2 28 764 5 -3 767 |
 | Total mission | 15 739 2 499 506 60 -446 18 358 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 17 -->
@@ -415,10 +405,8 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
 21
 
-###### Tableau n° 6 : Synthèse de la gestion des crédits de la mission Solidarité
-
 <!-- tableau id=p021-t204 pages=21 -->
-Tableau n° 6 :  Synthèse de la gestion des crédits de la mission Solidarité
+- **Titre** : Tableau n° 6 :  Synthèse de la gestion des crédits de la mission Solidarité
 
 | En € › LFI | Programme 304 AE CP › 5 143 182 243 5 143 182 243 | Programme 157 AE CP › 11 689 547 816 11 689 547 816 | Programme 137 AE CP › 27 631 060 27 631 060 | Programme 124 AE CP › 1 487 313 778 1 497 633 356 | Total AE CP › 18 347 674 897 18 357 994 475 |
 | --- | --- | --- | --- | --- | --- |
@@ -428,9 +416,9 @@ Tableau n° 6 :  Synthèse de la gestion des crédits de la mission Solidarité
 | Mise en réserve Gel initial Surgels Dégels en gestion Annulations de crédits gelés | 0 0 410 950 431 410 950 431 877 335 1 333 466 -411 827 766 -412 283 897 0 | 0 0 933 790 704 933 790 704 2 625 142 2 947 752 -930 919 857 -931 242 467 -5 495 989 -5 495 989 | 0 357 364 2 156 613 2 156 613 707 269 1 116 214 0 -2 863 882 -2 915 463 | 5 519 496 5 590 680 24 557 263 25 382 830 4 778 113 5 562 990 -23 815 880 -25 355 140 | 5 519 496 5 948 044 1 371 455 011 1 372 280 578 8 987 859 10 960 422 -1 342 747 623 -1 343 526 364 -32 175 751 -33 766 592 |
 | Crédits disponibles | 5 466 252 600 5 466 705 275 | 12 117 678 145 12 119 139 592 | 24 332 818 23 975 454 | 1 461 308 979 1 491 089 887 | 19 069 572 542 19 100 910 208 |
 | Crédits consommés | 5 460 738 023 5 460 107 266 | 12 117 135 139 12 115 877 720 | 23 570 672 22 677 974 | 1 452 499 229 1 477 825 591 | 19 053 943 063 19 076 488 552 |
-<!-- /tableau -->
 
-Source : Direction du budget ; retraitements Cour des comptes
+- **Source** : Direction du budget ; retraitements Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -447,9 +435,9 @@ Réserve en fin de
 | Autres surgels | Annulations gestion |
 | › Réserve initiale | Dégels en gestion |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le graphique ci-dessus illustre le fait que la mise en réserve des crédits de la mission Solidarité a été quasi-totalement dégelée en cours de gestion pour faire face aux dépenses.
 
@@ -573,10 +561,8 @@ Le tableau ci-dessous montre qu’à périmètre courant, le total des CP consom
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Comparaison exécution 2016/exécution 2015 (CP, M€)
-
 <!-- tableau id=p028-t194 pages=28 -->
-Tableau n° 7 :  Comparaison exécution 2016/exécution 2015 (CP, M€)
+- **Titre** : Tableau n° 7 :  Comparaison exécution 2016/exécution 2015 (CP, M€)
 
 | En M€ (CP) | Périmètre courant › Exécution 2015 | Périmètre courant › Exécution 2016 | Evol. 2016/2015 en % | Périmètre constant › Exécution 201510 | Périmètre constant › Exécution 2016 | Evol. 2016/2015 en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -585,25 +571,23 @@ Tableau n° 7 :  Comparaison exécution 2016/exécution 2015 (CP, M€)
 | Programme 137 | 23,43 | 22,68 | -3,2% | 23,41 | 22,64 | -3,3% |
 | Programme 124 | 1 482,16 | 1 477,83 | -0,3% | 1 482,18 | 1 467,28 | -1,1% |
 | Total | 16 250,03 | 19 076,49 | 17,4% | 18 743,52 | 19 050,91 | 1,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1.3.2 Le non-respect de la trajectoire définie en LPFP
 
 La loi de programmation des finances publiques (LPFP) 2014-2019 définit une norme pluriannuelle d’évolution des dépenses de l’État sur les années 2015 à 2017 et la décline par mission. Pour la mission Solidarité, cette trajectoire est croissante de 0,26 Md€ entre 2015 et 2016 (périmètre constant, hors CAS pensions).
 
-###### Tableau n° 8 : Trajectoire définie par la LPFP 2014-2019
-
 <!-- tableau id=p028-t431 pages=28 -->
-Tableau n° 8 :  Trajectoire définie par la LPFP 2014-2019
+- **Titre** : Tableau n° 8 :  Trajectoire définie par la LPFP 2014-2019
 
 | En Md€ | LFI 2014 2015 2016 2017 format 2015 |
 | --- | --- |
 | Norme LPFP 2014-2019 mission Solidarité | 15,38 15,53 15,79 15,98 |
-<!-- /tableau -->
 
-Source : LPFP 2014-2019
+- **Source** : LPFP 2014-2019
+<!-- /tableau -->
 
 Compte tenu des changements de périmètre intervenus depuis lors, la norme LPFP en format 2016 est de 18,29 Md€. La budgétisation initiale de la mission Solidarité, de 18,15 Md€ hors CAS pensions, prévoit donc de respecter la trajectoire pluriannuelle, avec un écart favorable de 0,14 Md€.
 
@@ -612,10 +596,8 @@ Compte tenu des changements de périmètre intervenus depuis lors, la norme LPFP
 <!-- p. 29 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 29 -->
 
-###### Tableau n° 9 : Comparaison LPFP – LFI 2016
-
 <!-- tableau id=p029-t194 pages=29 -->
-Tableau n° 9 :  Comparaison LPFP – LFI 2016
+- **Titre** : Tableau n° 9 :  Comparaison LPFP – LFI 2016
 
 | En CP (Md€) | 2016 |
 | --- | --- |
@@ -626,16 +608,14 @@ Tableau n° 9 :  Comparaison LPFP – LFI 2016
 | › Contribution de la mission au CAS pensions (d) | 0,21 |
 | LFI 2016 hors CAS pensions (II=c-d) | 18,15 |
 | Écart LFI-LPFP (III=I-II) | 0,14 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le respect de la norme LPFP affiché en LFI a cependant été obtenu au prix des sous-budgétisations identifiées sur le dispositif AAH (446 M€). Ainsi, en prenant en compte l’ensemble des facteurs d’exécution des crédits (sous-budgétisation de l’AAH, dépenses pérennes supplémentaires pour la prime d’activité, économies de constatation), le niveau d’exécution est de 18,85 Md€ hors CAS pensions et fonds de concours, soit un dérapage de 0,56 Md€ (3,1 %) par rapport à la norme LPFP.
 
-###### Tableau n° 10 : Comparaison LPFP – Exécution 2016
-
 <!-- tableau id=p029-t449 pages=29 -->
-Tableau n° 10 :  Comparaison LPFP – Exécution 2016
+- **Titre** : Tableau n° 10 :  Comparaison LPFP – Exécution 2016
 
 | En CP (Md€) | 2016 |
 | --- | --- |
@@ -647,9 +627,9 @@ Tableau n° 10 :  Comparaison LPFP – Exécution 2016
 | › Contribution de la mission au CAS pensions (e) | 0,20 |
 | Exécution 2016 hors fonds de concours et pensions (II=c-d-e) | 18,85 |
 | Écart Exécution-LPFP (III=I-II) | -0,56 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ce dérapage se compose de 446 M€ de sous-budgétisation de l’AAH, de 380 M€ de dépenses supplémentaires de prime d’activité, auxquelles il faut retrancher des économies de constatation pour 274 M€11.
 
@@ -671,10 +651,8 @@ En raison de la structure même des dépenses de la mission, constituées à plu
 <!-- p. 31 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 31 -->
 
-###### Tableau n° 11 : Charges à payer des programmes de la mission Solidarité (en €, au 31 décembre 2016)
-
 <!-- tableau id=p031-t206 pages=31 -->
-Tableau n° 11 :  Charges à payer des programmes de la mission Solidarité (en €, au 31 décembre 2016)
+- **Titre** : Tableau n° 11 :  Charges à payer des programmes de la mission Solidarité (en €, au 31 décembre 2016)
 
 | En € | 2015 | 2016 | Évolution 2015-2016 |
 | --- | --- | --- | --- |
@@ -683,9 +661,9 @@ Tableau n° 11 :  Charges à payer des programmes de la mission Solidarité (en 
 | Programme 137 | 18 376 | 634 238 | ns |
 | Programme 124 | 12 329 912 | 14 633 166 | 18,7% |
 | Total mission Solidarité | 1 332 498 103 | 1 975 055 774 | 48,2% |
-<!-- /tableau -->
 
-Source : CBCM des ministères sociaux et Cour des comptes
+- **Source** : CBCM des ministères sociaux et Cour des comptes
+<!-- /tableau -->
 
 L’augmentation globale des charges à payer entre 2015 et 2016 est de 643 M€ (+48,2 %) ; elle est principalement concentrée sur le programme 304 (+609 M€, soit +191 %). Cette évolution majeure est due à la mise en place de la prime d’activité, dont le versement s’effectue non en fin de mois, mais au début du mois suivant. Le mois de décembre 2016, versé en janvier 2017, est ainsi comptabilisé en charges à payer.
 
@@ -695,10 +673,8 @@ Le choix de ce calendrier de décaissement a donc conduit à minorer les dépens
 
 ###### 1.4.2.1 Des restes à payer en baisse
 
-###### Tableau n° 12 : Restes à payer sur les programmes de la mission Solidarité (en M€)
-
 <!-- tableau id=p031-t568 pages=31 -->
-Tableau n° 12 :  Restes à payer sur les programmes de la mission Solidarité (en M€)
+- **Titre** : Tableau n° 12 :  Restes à payer sur les programmes de la mission Solidarité (en M€)
 
 | En M€ | Restes à payer au 31 décembre (en M€) › 2015 | Restes à payer au 31 décembre (en M€) › 2016 |
 | --- | --- | --- |
@@ -707,9 +683,9 @@ Tableau n° 12 :  Restes à payer sur les programmes de la mission Solidarité (
 | Programme 137 | 0,1 | 1,0 |
 | Programme 124 | 211,7 | 185,6 |
 | Total mission | 214,5 | 190,9 |
-<!-- /tableau -->
 
-Source : PLR 2016
+- **Source** : PLR 2016
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -747,10 +723,8 @@ Source : Cour des comptes
 
 ##### 2.1.1 Un plafond d’emplois pleinement respecté
 
-###### Tableau n° 13 : Le plafond d’emplois 2014-2016
-
 <!-- tableau id=p034-t611 pages=34 -->
-Tableau n° 13 :  Le plafond d’emplois 2014-2016
+- **Titre** : Tableau n° 13 :  Le plafond d’emplois 2014-2016
 
 | en ETPT | 2014 | 2015 | 2016 | Évolution 2016/2015 |
 | --- | --- | --- | --- | --- |
@@ -758,9 +732,9 @@ Tableau n° 13 :  Le plafond d’emplois 2014-2016
 | Transferts prévus en gestion | 61 | 34 | 35 | 1 |
 | Exécution du plafond d'emplois | 10 570 | 10 326 | 10 137 | -189 |
 | Écart entre plafond + transferts / exécution | -49 | -13 | -127 | -114 |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères chargés des affaires sociales, DFAS
+- **Source** : secrétariat général des ministères chargés des affaires sociales, DFAS
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 35 -->
@@ -771,10 +745,8 @@ Le plafond d’emplois voté en LFI 2016 est fixé à 10 229 ETPT12, soit 76 ETP
 
 ##### 2.1.2 Un schéma d’emplois non respecté
 
-###### Tableau n° 14 : Le schéma d’emplois 2014-2016
-
 <!-- tableau id=p035-t375 pages=35 -->
-Tableau n° 14 :  Le schéma d’emplois 2014-2016
+- **Titre** : Tableau n° 14 :  Le schéma d’emplois 2014-2016
 
 | Schéma d'emplois en ETP | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 | Écart exécution 2016/LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -782,9 +754,9 @@ Tableau n° 14 :  Le schéma d’emplois 2014-2016
 | dont sorties pour retraite | 358 | 344 | 298 | 388 | 90 |
 | Entrées | 771 | 867 | 848 | 990 | 142 |
 | Variation des ETP (entrées-sorties totales) | -219 | -212 | -150 | -127 | \+23 |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères chargés des affaires sociales, DFAS
+- **Source** : secrétariat général des ministères chargés des affaires sociales, DFAS
+<!-- /tableau -->
 
 En 2015, le ministère chargé des affaires sociales a réalisé un schéma d’emplois de -212 ETP (prévision de -150 ETP). L’écart est justifié par le décalage sur 2016 du recrutement des inspecteurs de l’action sanitaire et sociale (IASS), dans le cadre de la réorganisation de leur scolarité à l’École des hautes études de santé publique (EHESP).
 
@@ -811,19 +783,17 @@ Même si le ministère des affaires sociales précise que les sorties sont inter
 
 Le tableau ci-dessous récapitule les crédits de titre II inscrits en loi de finances et les crédits consommés pour les années 2015 et 2016.
 
-###### Tableau n° 15 : Évolution des dépenses de personnel 2015-2016 (en M€, AE=CP)
-
 <!-- tableau id=p036-t588 pages=36 -->
-Tableau n° 15 :  Évolution des dépenses de personnel 2015-2016 (en M€, AE=CP)
+- **Titre** : Tableau n° 15 :  Évolution des dépenses de personnel 2015-2016 (en M€, AE=CP)
 
 | En M€ (AE=CP) | LFI 2015 | Exécution 2015 | LFI 2016 | Exécution 2016 | Exé. 2016 / exé. 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Total titre II | 727,38 | 725,05 | 730,81 | 723,59 | -0,2% |
 | dont crédits hors CAS Pensions | 522,47 | 519,98 | 524,78 | 522,44 | 0,5% |
 | dont crédits CAS Pensions | 204,91 | 205,07 | 206,03 | 201,16 | -1,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses relatives au personnel au titre de l’année 2016 s’élèvent à 723,6 M€ dont 201,2 M€ au titre du CAS Pensions et 522,4 M€ hors CAS Pensions (en 2015 ces dépenses atteignaient 725 M€ dont 520 M€ au titre des crédits hors CAS Pensions et 205 M€ au titre des crédits relatifs au CAS Pensions). Globalement, les dépenses du titre II ont diminué de 0,2 % entre 2015 et 2016.
 
@@ -832,10 +802,8 @@ Les dépenses relatives au personnel au titre de l’année 2016 s’élèvent �
 
 Les éléments relatifs à la décomposition de l’évolution de la masse salariale pour 2016 transmis par le ministère des affaires sociales sont détaillés dans le tableau ci-dessous :
 
-###### Tableau n° 16 : Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (M€)
-
 <!-- tableau id=p037-t310 pages=37 -->
-Tableau n° 16 : Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (M€)
+- **Titre** : Tableau n° 16 : Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (M€)
 
 | En M€ (CP) | 2015 | 2016 |
 | --- | --- | --- |
@@ -857,9 +825,9 @@ Tableau n° 16 : Principaux facteurs d’évolution de la masse salariale hors C
 | Prestations sociales et allocations diverses | -0,3 | 0 |
 | Autres | -7,3 | 4 |
 | Total | 520 | 522,4 |
-<!-- /tableau -->
 
-Source : PLR 2015 et 2016 et Secrétariat général du ministère des affaires sociales (DFAS)
+- **Source** : PLR 2015 et 2016 et Secrétariat général du ministère des affaires sociales (DFAS)
+<!-- /tableau -->
 
 L’évolution de la consommation des crédits de titre II hors CAS Pensions constatée entre 2015 et 2016 s’explique notamment par l’impact du schéma d’emploi, l’écart de GVT solde, l’augmentation de la valeur du point de la fonction publique (+ 0,6 % au 1er juillet 2016) et à la mise en place de la nouvelle indemnité spéciale versées aux conseillers techniques et sportifs (2,65 M€ sur la ligne « autres » de « autres variations des dépenses de personnel »).
 
@@ -876,17 +844,15 @@ En 2016, les crédits de titre II intègrent des transferts entrants à hauteur 
 
 ### 2.2 Les dépenses de fonctionnement de l’État
 
-###### Tableau n° 17 : Évolution des dépenses de fonctionnement de la mission (en M€ en AE/CP)
-
 <!-- tableau id=p038-t456 pages=38 -->
-Tableau n° 17 :  Évolution des dépenses de fonctionnement de la mission (en M€ en AE/CP)
+- **Titre** : Tableau n° 17 :  Évolution des dépenses de fonctionnement de la mission (en M€ en AE/CP)
 
 |  | LFI 2015 Exéc. 2015 | LFI 2016 Exéc. 2016 | Exéc. 15-16 |
 | --- | --- | --- | --- |
 | AE CP | 162,27 180,79 158,17 193,01 | 151,99 154,61 167,03 179,16 | -14% -7% |
-<!-- /tableau -->
 
-Source : Cour des comptes LFI 2016 (AE) reconstituée à partir du PAP 2016 des quatre programmes.
+- **Source** : Cour des comptes LFI 2016 (AE) reconstituée à partir du PAP 2016 des quatre programmes.
+<!-- /tableau -->
 
 En 2016, les AE et CP exécutés s’élèvent respectivement à 154,6 M€ et 179,2 M€. L’écart AE/CP s’explique essentiellement par les crédits liés aux baux de location immobilière, la budgétisation de ces derniers nécessitant des AE sur la durée ferme du bail.
 
@@ -910,18 +876,16 @@ Les dépenses de fonctionnement sont passées de 193 M€ en 2015 à 179,2 M€ 
 
 98,4 % des dépenses de fonctionnement sont portées par le programme 124. Celles-ci diminuent de -14,4 % en AE et -6,1 % en CP entre 2015 et 2016 comme le montre le tableau ci-dessous. Le seul poste dont les dépenses progressent est le poste « autres dépenses de personnel », qui porte les dépenses liées au remboursement des personnels mis à disposition par d’autres organismes. Cette augmentation s’explique par une mesure de périmètre de 5 M€ en AE/CP entre la sécurité sociale et l’État, permettant à ce dernier de rembourser les agents de la fonction publique hospitalière mis à disposition de la direction générale de l’offre de soins (DGOS), auparavant remboursés par des crédits de l’assurance maladie.
 
-###### Tableau n° 18 : Exécution des dépenses de fonctionnement (catégorie 31) sur le programme support de la mission
-
 <!-- tableau id=p040-t370 pages=40 -->
-Tableau n° 18 :  Exécution des dépenses de fonctionnement (catégorie 31) sur le programme support de la mission
+- **Titre** : Tableau n° 18 :  Exécution des dépenses de fonctionnement (catégorie 31) sur le programme support de la mission
 
 | En M€ | Exécution 2015 AE CP | Exécution 2016 AE CP | Évolution % AE CP |
 | --- | --- | --- | --- |
 | Fonctionnement des services Systèmes d'information Affaires immobilières Certification des formations16 Communication Affaires europ. et internationales Statistiques, études et recherche Autres dépenses de personnel | 20,0 20,6 45,2 51,9 75,9 81,3 1,8 1,8 5,2 5,0 0,4 0,5 8,4 7,4 20,2 19,2 | 17,4 18,5 45,6 43,3 48,7 79,0 0,0 0,0 5,0 5,0 0,4 0,4 7,8 6,8 26,7 23,3 | -13% -10% 1% -17% -36% -3% -100% -100% -5% 0% -4% -21% -6% -9% 32% 21% |
 | Total | 177,1 187,9 | 151,6 176,3 | -14% -6% |
-<!-- /tableau -->
 
-Source : Farandole et retraitement Cour des comptes
+- **Source** : Farandole et retraitement Cour des comptes
+<!-- /tableau -->
 
 Pour interpréter ces chiffres en termes d’économies, il est nécessaire de les corriger des principales évolutions suivantes :
 
@@ -940,10 +904,8 @@ Pour interpréter ces chiffres en termes d’économies, il est nécessaire de l
 
 Le total des dépenses de titre VI de la mission Solidarité, insertion et égalité des chances s’élève à 17 594,8 M€ en 2016 soit une progression de 19 % par rapport à 2015. 99,8 % de ces dépenses sont rattachées aux programmes 157 et 30417. Les dépenses d’intervention représentent à elles seules 92,1 % des dépenses totales de la mission.
 
-###### Graphique n° 6 : Exécution des programmes 304 et 157 en crédits d'intervention (titre VI) en M€
-
 <!-- tableau id=p041-t322 pages=41 -->
-Graphique n° 6 :  Exécution des programmes 304 et 157 en crédits d'intervention (titre VI) en M€
+- **Titre** : Graphique n° 6 :  Exécution des programmes 304 et 157 en crédits d'intervention (titre VI) en M€
 
 |  |  |
 | --- | --- |
@@ -972,19 +934,17 @@ Les dépenses d’intervention du programme 304 progressent fortement : elles pa
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 19 : Les principales dépenses d’intervention de la mission Solidarité (CP, en M€)
-
 <!-- tableau id=p042-t206 pages=42 -->
-Tableau n° 19 :  Les principales dépenses d’intervention de la mission Solidarité (CP, en M€)
+- **Titre** : Tableau n° 19 :  Les principales dépenses d’intervention de la mission Solidarité (CP, en M€)
 
 | En M€ (CP) › Programme 304 Prime d'activité FNSA Protection juridique des majeurs ARFS Certification professionnelle Aide alimentaire Mineurs isolés étrangers Autres › Programme 157 Allocation adulte handicapé (AAH) Dotation ESAT Aide au poste GRTH Allocation supplémentaire d'invalidité (ASI) MDPH18 INJS INJA Autres | Guichet Discr › G G G G G D D D › G G G G G D D | 2015 LFI Exécution › 2 627,5 2 842,8 2 329,1 2 525,3 241,3 239,2 3,6 4,2 33,6 44,7 9,5 20,0 19,8 › 11 601,1 11 907,5 8 513,0 8 831,0 1 468,7 1 462,4 1 276,2 1 268,2 249,6 248,7 66,3 68,0 16,1 16,0 11,2 13,2 | 2016 LFI Exécution › 5 138,4 5 449,0 3 938,0 4 113,0 426,0 631,0 637,4 637,6 60,0 0,0 4,6 5,4 42,7 38,8 14,0 16,5 15,7 6,7 › 11 699,3 12 113,3 8 605,5 9 051,7 1 477,2 1 469,3 1 274,9 1 255,9 247,3 242,0 68,0 68,8 16,4 13,8 10,1 11,8 | Exéc 2015 2016 › 91,7% -75,0% 166,5% 28,5% -13,3% 73,7% -66,3% › 1,7% 2,5% 0,5% -1,0% -2,7% 1,2% -13,8% -10,8% |
 | --- | --- | --- | --- | --- |
 | Programme 137 | D | 23,9 19,8 | 26,4 18,8 | -4,8% |
 | › Programme 124 | D | 5,6 5,6 | 8,1 13,8 | 144,0% |
 | › Total mission Dépenses de guichet Dépenses discrétionnaires | G D | 14 258,1 14 775,7 14 147,7 14 647,0 110,4 128,7 | 16 872,2 17 594,8 16 738,8 17 474,7 133,4 120,1 | 19,1% 19,3% -6,6% |
-<!-- /tableau -->
 
-Source : Ministère chargé des affaires sociales et Cour des comptes
+- **Source** : Ministère chargé des affaires sociales et Cour des comptes
+<!-- /tableau -->
 
 99,3 % des dépenses de titre VI en 2016 sont des dépenses de guichet (99,1 % en exécution 2015) comme le montre le tableau ci-dessus, ce qui laisse très peu de marge de manœuvre aux gestionnaires. Elles progressent de 19,3 % entre l’exécution 2015 et celle de 2016, les dépenses discrétionnaires diminuant quant à elles de 6,7 %.
 
@@ -1066,10 +1026,8 @@ Ses recettes sont composées d’une subvention d’équilibre versée par l’�
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 20 : Compte de résultat du FNSA
-
 <!-- tableau id=p046-t194 pages=46 -->
-Tableau n° 20 :  Compte de résultat du FNSA
+- **Titre** : Tableau n° 20 :  Compte de résultat du FNSA
 
 | en M€ | Prévisions 2016 | Dépenses 2016 |
 | --- | --- | --- |
@@ -1081,27 +1039,25 @@ Tableau n° 20 :  Compte de résultat du FNSA
 | Recettes | 640,3 | 845,3 |
 | Subvention de l'État | 426 | 631 |
 | Autres produits | 214,3 | 214,3 |
-<!-- /tableau -->
 
-Source : Direction générale de la cohésion sociale
+- **Source** : Direction générale de la cohésion sociale
+<!-- /tableau -->
 
 Les dépenses totales (845,3 M€) ont été largement inférieures aux prévisions (972 M€) en raison d’une baisse des dépenses d’aides exceptionnelles de fin d’année dite primes de Noël, et ce malgré la revalorisation du barème applicable à Mayotte.
 
 Globalement, le nombre de bénéficiaires de la prime de Noël a progressé de 1,3 % entre 2014 et 2016 mais, dans le même temps, le montant moyen de l’aide a baissé de 2,4 %, comme le montre le tableau ci-dessous :
 
-###### Tableau n° 21 : Évolution des déterminants des primes de Noël
-
 <!-- tableau id=p046-t453 pages=46 -->
-Tableau n° 21 :  Évolution des déterminants des primes de Noël
+- **Titre** : Tableau n° 21 :  Évolution des déterminants des primes de Noël
 
 |  | 2014 › Montant moyen | 2014 › Nbre de bénéficiaires | 2015 › Montant moyen | 2015 › Nbre de bénéficiaires | 2016 › Montant moyen | 2016 › Nbre de bénéficiaires | Evol. 2014/2016 › Montant moyen | Evol. 2014/2016 › Nbre de bénéficiaires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires RSA | 223,07 | 1 939 857 | 217 | 2 047 905 | 213,71 | 2 012 233 | -4,2% | 3,7% |
 | Bénéf. ASS, AER et ATS | 152,27 | 553 444 | 154,54 | 529 210 | 152,45 | 513 800 | 0,1% | -7,2% |
 | Total | 187,67 | 2 493 301 | 185,77 | 2 577 115 | 183,08 | 2 526 033 | -2,4% | 1,3% |
-<!-- /tableau -->
 
-Source : Direction générale de la cohésion sociale et Cour des comptes
+- **Source** : Direction générale de la cohésion sociale et Cour des comptes
+<!-- /tableau -->
 
 Dans le PLF 2016, les dépenses et les recettes prévues pour le FNSA s’élevaient à 626 M€. L’écart avec les dépenses constatées s’explique par le fait qu’il était prévu que la prime d’activité entre immédiatement en vigueur et que le RSA-Activité cesse d’exister concomitamment. Or, les dépenses de RSA-Activité au titre des droits constatés antérieurs à janvier 2016 ont engendré des versements sur les premiers mois de l’année 2016 (261 M€) ; par ailleurs, 84 M€ ont été remboursés au titre de de la dette de l’année 2015 vis-à-vis de la CNAF.
 
@@ -1169,18 +1125,16 @@ Les résultats 2016 ne doivent cependant pas masquer la forte dynamique de ces d
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 22 : Évolution du nombre de mesures et de la dépense relative à la protection juridique des majeurs
-
 <!-- tableau id=p050-t206 pages=50 -->
-Tableau n° 22 :  Évolution du nombre de mesures et de la dépense relative à la protection juridique des majeurs
+- **Titre** : Tableau n° 22 :  Évolution du nombre de mesures et de la dépense relative à la protection juridique des majeurs
 
 |  | 2010 2011 2012 2013 2014 2015 2016 | 2010-2016 |
 | --- | --- | --- |
 | Nombre de mesures Services mandataires judiciaires Mandataires individuels | 356 939 366 708 378 661 393 451 407 377 421 052 437 320 320 645 328 783 334 390 341 245 347 986 354 629 361 399 36 294 37 925 44 271 52 206 59 391 66 423 75 921 | 22,5% 12,7% 109,2% |
 | › Montant financement (en M€) État (y/c n-1) Départements Sécurité sociale | 520,3 536,6 556,8 570,8 595,6 620,5 639,2 211,2 209,4 217,4 224,8 231,6 239,3 637,3 5,7 4,1 4,0 3,0 1,6 1,7 1,9 303,4 323,1 335,4 343,0 362,4 379,5 0,0 | 22,9% 201,8% -66,7% -100,0% |
-<!-- /tableau -->
 
-Source : Direction générale de la cohésion sociale
+- **Source** : Direction générale de la cohésion sociale
+<!-- /tableau -->
 
 Le ministère des affaires sociales ne peut maîtriser cette dynamique, qui relève des prérogatives des juges. Le ministère constate que de plus en plus de décisions de tutelle ou curatelle sont prononcées, en raison du vieillissement de la population, de l’éloignement des familles et des décisions de protection des personnes âgées prises par les juges.
 
@@ -1209,17 +1163,15 @@ Créées en 2005, les MDPH sont chargées de l’accueil des personnes handicap�
 
 Les ministères sociaux contribuent au fonctionnement des MDPH en finançant 1 548 ETP, chiffre constant depuis plusieurs années. La subvention versée à ce titre est de 68,8 M€ en 2016, en hausse de 1% par rapport à 2015 et de 3% par rapport à 2013. L’écart avec la LFI correspond à la contribution de la CNSA, versée sous forme de fonds de concours, d’un montant de 10 M€, ainsi qu’aux transferts des programmes « support » 124 et 155.
 
-###### Tableau n° 23 : Subvention aux MDPH
-
 <!-- tableau id=p051-t531 pages=51 -->
-Tableau n° 23 :  Subvention aux MDPH
+- **Titre** : Tableau n° 23 :  Subvention aux MDPH
 
 | CP en M€ | 2013 2014 2015 2016 2016 Exécution Exécution Exécution LFI Exécution | 2013-2016 |
 | --- | --- | --- |
 | Subvention MDPH | 65,4 65,3 68,0 57,6 68,8 | 5% |
-<!-- /tableau -->
 
-Source : PLR 2013 à 2016 et direction générale de la cohésion sociale. Mise en forme Cour des comptes.
+- **Source** : PLR 2013 à 2016 et direction générale de la cohésion sociale. Mise en forme Cour des comptes.
+<!-- /tableau -->
 
 Cette participation de l’État justifie deux indicateurs de performance relatifs à la qualité de la décision au sein des MDPH. Ils n’atteignent pas leur cible :
 
@@ -1247,18 +1199,16 @@ Les dépenses d’AAH connaissent une très forte dynamique. Leur montant total 
 <!-- p. 53 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 53 -->
 
-###### Tableau n° 24 : Évolution de l’AAH et de ses déterminants
-
 <!-- tableau id=p053-t194 pages=53 -->
-Tableau n° 24 :  Évolution de l’AAH et de ses déterminants
+- **Titre** : Tableau n° 24 :  Évolution de l’AAH et de ses déterminants
 
 | Montant total AAH (en M€) AAH hors compléments AAH 1 AAH 2 Compléments | 2010 2011 2012 2013 2014 2015 2016 (constaté) (constaté) (constaté) (constaté) (constaté) (constaté) (prévision) › 6 596,8 7 167,0 7 769,6 8 193,1 8 502,5 8 838,2 9 140,4 6 288,0 6 845,6 7 439,1 7 857,9 8 162,5 8 492,5 8 786,5 4 022,2 4 285,5 4 542,8 4 703,9 4 793,6 4 871,3 4 900,9 2 265,8 2 560,1 2 896,4 3 153,9 3 368,9 3 621,3 3 885,6 308,8 321,4 330,4 335,2 339,9 345,6 353,9 | 2010-2016 › 39% 40% 22% 71% 15% |
 | --- | --- | --- |
 | Nbre bénéficiaires au 31/12 | 914 950 956 589 996 957 1 023 300 1 041 775 1 063 323 1 089 300 | 19% |
 | › Montant moyen mensuel (en €) AAH hors compléments Compléments | 601 624 649 667 680 693 699 573 596 622 640 653 666 672 28 28 28 27 27 27 27 | 16% 17% -4% |
-<!-- /tableau -->
 
-Source : Direction générale de la cohésion sociale et PLR 2016, d’après DREES. Mise en forme Cour des comptes.
+- **Source** : Direction générale de la cohésion sociale et PLR 2016, d’après DREES. Mise en forme Cour des comptes.
+<!-- /tableau -->
 
 Cette évolution résulte tant de l’augmentation du nombre de bénéficiaires (+19 % entre 2010 et 2016) que du montant moyen de la prestation (+17 % sur la même période).
 
@@ -1289,17 +1239,15 @@ Source : DREES, Minima sociaux et prestations sociales, édition 2016
 
 Les résultats de performance du programme 157 – Handicap et dépendance indiquent par ailleurs que les différences de taux départementaux d’attribution et de renouvellement de l’AAH, loin de se réduire, ont tendance à augmenter d’une année à l’autre.
 
-###### Tableau n° 25 : Écart type des taux départementaux d’attribution de l’AAH pour mille habitants de 20 à 59 ans
-
 <!-- tableau id=p054-t562 pages=54 -->
-Tableau n° 25 : Écart type des taux départementaux d’attribution de l’AAH pour mille habitants de 20 à 59 ans
+- **Titre** : Tableau n° 25 : Écart type des taux départementaux d’attribution de l’AAH pour mille habitants de 20 à 59 ans
 
 | En ‰ | 2012 2013 2014 2015 2016 | 2013-2016 |
 | --- | --- | --- |
 | Première attribution de l'AAH Renouvellement de l'AAH | 1,6 1,4 1,6 2,1 1,7 nc 2,6 3,0 3,8 3,8 | 0,3 1,2 |
-<!-- /tableau -->
 
-Source : PLR 2014 et 2015 ; PLF 2016 et 2017
+- **Source** : PLR 2014 et 2015 ; PLF 2016 et 2017
+<!-- /tableau -->
 
 Les initiatives prises par l’État dans le but de mieux maîtriser l’évolution de la prestation sont, de fait insuffisantes. Le pilotage de l’AAH lancé par la DGCS en 2010, qui a abouti à la constitution d’un réseau de référents AAH et à des rencontres annuelles de nombreux acteurs publics concernés par l’AAH (DGEFP, CNAF, CCMSA, CNSA notamment) donne des résultats peu satisfaisants. De nouvelles initiatives, du même ordre, sont prévues en 2017 : élaboration d’un guide pratique AAH afin d’harmoniser les pratiques, programme de formation de l’ensemble des acteurs intervenant dans l’attribution de l’AAH pour assurer une meilleure allocation de la prestation.
 
@@ -1314,17 +1262,15 @@ Entre 2008 et 2016, les crédits prévus en LFI sont systématiquement inférieu
 
 L’ampleur et le caractère systématique du dépassement sont constitutifs d’une sous-budgétisation des dépenses d’AAH qui remet en cause la sincérité de la budgétisation initiale de la mission Solidarité. Après une année de quasi résorption en 2013, la sous-budgétisation est repartie à la hausse, et atteint en 2016 son maximum depuis 2008 : 446 M€, nécessitant une ouverture de 424 M€ en LFR.
 
-###### Tableau n° 26 : Crédits relatifs à l’AAH (en M€, AE=CP)
-
 <!-- tableau id=p055-t450 pages=55 -->
-Tableau n° 26 :  Crédits relatifs à l’AAH (en M€, AE=CP)
+- **Titre** : Tableau n° 26 :  Crédits relatifs à l’AAH (en M€, AE=CP)
 
 | En M€ › LFI Exécution Écart | 2008 2009 2010 2011 2012 2013 2014 2015 2016 › 5 410,0 5 811,9 6 234,2 6 938,2 7 515,2 8 154,8 8 400,3 8 513,1 8 605,5 5 650,1 6 149,6 6 624,6 7 150,0 7 806,2 8 165,4 8 482,1 8 831,0 9 051,7 240,1 337,7 390,4 211,8 291,0 10,6 81,8 317,9 446,2 | 2008-2016 › 59% 60% 86% |
 | --- | --- | --- |
 | Ouverture LFR | 236,0 321,3 351,9 152,8 285,7 25,0 43,3 313,7 423,8 | 80% |
-<!-- /tableau -->
 
-Source : PLR 2008 à 2016, PLF 2016 et 2017.
+- **Source** : PLR 2008 à 2016, PLF 2016 et 2017.
+<!-- /tableau -->
 
 En 2016, la sous-budgétisation a deux causes principales.
 
@@ -1341,17 +1287,15 @@ Pour 2017, le montant prévu en LFI est de 9 052 M€, soit le niveau observé p
 
 Parallèlement à l’absence de maîtrise des coûts de l’AAH et à la sous-budgétisation récurrente, la cohérence de l’attribution de l’AAH et de l’incitation à l’activité professionnelle se dégrade, contrairement à l’objectif de performance retenu pour ce dispositif sur le programme 157 – Handicap et dépendance.
 
-###### Tableau n° 27 : Part des allocataires de l’AAH percevant une rémunération d’activité
-
 <!-- tableau id=p056-t397 pages=56 -->
-Tableau n° 27 : Part des allocataires de l’AAH percevant une rémunération d’activité
+- **Titre** : Tableau n° 27 : Part des allocataires de l’AAH percevant une rémunération d’activité
 
 | En % | 2012 2013 2014 2015 2016 | 2012-2016 |
 | --- | --- | --- |
 | En milieu protégé En milieu ordinaire | 12,0 12,0 13,1 10,2 10,1 10,8 10,8 11,8 9,1 9,0 | -1,9 -1,8 |
-<!-- /tableau -->
 
-Source : PLR 2014 et 2015 ; PLF 2016 et 2017.
+- **Source** : PLR 2014 et 2015 ; PLF 2016 et 2017.
+<!-- /tableau -->
 
 ###### L’allocation supplémentaire d’invalidité (ASI)
 
@@ -1372,31 +1316,27 @@ Cette évolution est ralentie par le recul de l’âge légal de départ à la r
 
 2016, notamment en raison des revalorisations annuelles. Depuis le 1er janvier 2016, ces revalorisations sont effectuées selon l’inflation constatée sur les 12 derniers mois, avec effet au 1er avril.
 
-###### Tableau n° 28 : Évolution de l’ASI et de ses déterminants
-
 <!-- tableau id=p057-t283 pages=57 -->
-Tableau n° 28 :  Évolution de l’ASI et de ses déterminants
+- **Titre** : Tableau n° 28 :  Évolution de l’ASI et de ses déterminants
 
 |  | 2010 2011 2012 2013 2014 2015 2016 | 2010-2016 |
 | --- | --- | --- |
 | Dépenses totales ASI (en M€) Nombre de bénéficiaires Montant mensuel moyen (en €) | 251,3 256,3 254,8 255,0 247,5 248,7 242,0 81 616 77 917 75 640 74 480 73 872 72 272 71 461 257 274 281 285 279 287 282 | -4% -12% 10% |
-<!-- /tableau -->
 
-Source : PLR 2008 à 2016, PLF 2016 et 2017 et direction générale de la cohésion sociale. Mise en forme Cour des comptes.
+- **Source** : PLR 2008 à 2016, PLF 2016 et 2017 et direction générale de la cohésion sociale. Mise en forme Cour des comptes.
+<!-- /tableau -->
 
 Depuis 2008, les crédits ouverts en LFI ont systématiquement couvert les dépenses constatées, sauf en 2013. La qualité de la prévision s’est globalement améliorée, même si l’excédent est un peu plus important en 2016, à 2% environ.
 
-###### Tableau n° 29 : Crédits relatifs à l’ASI (en M€, AE=CP)
-
 <!-- tableau id=p057-t455 pages=57 -->
-Tableau n° 29 :  Crédits relatifs à l’ASI (en M€, AE=CP)
+- **Titre** : Tableau n° 29 :  Crédits relatifs à l’ASI (en M€, AE=CP)
 
 | En M€ | 2008 2009 2010 2011 2012 2013 2014 2015 2016 | 2008-2016 |
 | --- | --- | --- |
 | LFI Exécution Écart | 308,0 298,9 290,0 270,0 254,9 250,0 247,5 249,6 247,3 290,8 272,7 251,3 256,3 254,8 255,0 247,5 248,7 242,0 -17,2 -26,2 -38,7 -13,7 -0,1 5,0 0,0 -0,9 -5,3 | -20% -17% |
-<!-- /tableau -->
 
-Source : PLR 2008 à 2016, PLF 2016 et 2017.
+- **Source** : PLR 2008 à 2016, PLF 2016 et 2017.
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1409,17 +1349,15 @@ Les ESAT sont des établissements médico-sociaux qui, sur décision d’orienta
 
 La dotation globale de fonctionnement prévue au budget de l’État est versée chaque année aux ESAT sous forme de revenus de la tarification de leur activité.
 
-###### Tableau n° 30 : Subvention aux ESAT
-
 <!-- tableau id=p058-t373 pages=58 -->
-Tableau n° 30 :  Subvention aux ESAT
+- **Titre** : Tableau n° 30 :  Subvention aux ESAT
 
 | Subvention ESAT (M€) Nombre de places Coût moyen / place (€) | 2013 2014 2015 2016 2016 Exécution Exécution Exécution LFI Exécution › 1 438,5 1 451,4 1 462,4 1 477,2 1 469,3 119 211 119 211 119 216 119 231 12 067 12 175 12 266 12 323 | 2013 2014 2015 2016 2016 Exécution Exécution Exécution LFI Exécution › 1 438,5 1 451,4 1 462,4 1 477,2 1 469,3 119 211 119 211 119 216 119 231 12 067 12 175 12 266 12 323 | 2013-2016 › 2% 0% 2% |
 | --- | --- | --- | --- |
 | Nombre ESAT au 31/12 | 1 349 1 353 1 359 | nc | nc |
-<!-- /tableau -->
 
-Source : PLR 2013 à 2016 et direction générale de la cohésion sociale. Mise en forme Cour des comptes.
+- **Source** : PLR 2013 à 2016 et direction générale de la cohésion sociale. Mise en forme Cour des comptes.
+<!-- /tableau -->
 
 En 2016, le montant prévu en LFI, de 1 477,2 M€, a été ramené à 1 469,3 M€ suite à l’annulation de 8 M€ en décret d’avance. Cette annulation a été intégrée « en base » dans l’arrêté du 12 août 2016 de la ministre des affaires sociales et de la santé fixant pour l'année 2016 le montant des dotations allouées aux agences régionales de santé au titre de l’aide à l'investissement des ESAT. Les tarifs ont donc été construits sur deux hypothèses :
 
@@ -1444,18 +1382,16 @@ Les personnes handicapées travaillant en ESAT bénéficient d’une rémunérat
 
 - une aide au poste financée par l’État, dont le montant, plafonné à 50 % du SMIC, varie en fonction de la part financée par l’ESAT.
 
-###### Tableau n° 31 : Subvention d’aide au poste (GRTH)
-
 <!-- tableau id=p059-t493 pages=59 -->
-Tableau n° 31 :  Subvention d’aide au poste (GRTH)
+- **Titre** : Tableau n° 31 :  Subvention d’aide au poste (GRTH)
 
 |  | 2013 2014 2015 2016 2016 Exécution Exécution Exécution LFI Exécution | 2013 2014 2015 2016 2016 Exécution Exécution Exécution LFI Exécution | 2013-2016 |
 | --- | --- | --- | --- |
 | Aide au poste (M€) | 1 246,6 1 253,3 1 268,2 1 274,9 1 256,0 |  | 1% |
 | › Part ESAT en % du SMIC | 10,95% 10,58% 10,78% | 10,78% | -2% |
-<!-- /tableau -->
 
-Source : PLR 2013 à 2016 et direction générale de la cohésion sociale. Mise en forme Cour des comptes.
+- **Source** : PLR 2013 à 2016 et direction générale de la cohésion sociale. Mise en forme Cour des comptes.
+<!-- /tableau -->
 
 La part servie par les ESAT à partir de la valeur ajoutée de production est relativement stable (10,78 % en 2016), de même que le nombre de places en établissement. Le montant de l’aide au poste, en exécution, progresse donc essentiellement depuis plusieurs années du fait de la revalorisation du SMIC et des cotisations patronales. En revanche, une baisse est constatée entre 2015 et 2016 (-12,2 M€, soit -1 %) : cette évolution est en cours d’expertise par la DGCS, qui estime à ce stade qu’il s’agit d’un retard de paiement (qui viendrait donc augmenter les charges à payer) et non d’un ralentissement du dispositif.
 
@@ -1495,10 +1431,8 @@ Le budget des ARS, d’un montant de 1,2 Md€ en 2015, est composé de trois ty
 
 - les charges d’intervention, liées à des financements fléchés, diminuent de 13 % entre 2013 et 2015. À partir de 2016, la gestion des crédits du fonds d’intervention régional (FIR), qui finance une partie importante des interventions des ARS, est présentée sur un budget annexe31. Ce changement de périmètre explique la diminution apparente des crédits d’intervention entre 2015 et 2016.
 
-###### Tableau n° 32 : Compte de résultat des ARS (hors budget annexe)
-
 <!-- tableau id=p061-t319 pages=61 -->
-Tableau n° 32 :  Compte de résultat des ARS (hors budget annexe)
+- **Titre** : Tableau n° 32 :  Compte de résultat des ARS (hors budget annexe)
 
 | En k€ | 2013 2014 2015 2016 | Évolution 2013-2015 |
 | --- | --- | --- |
@@ -1506,9 +1440,9 @@ Tableau n° 32 :  Compte de résultat des ARS (hors budget annexe)
 | › Produits Subventions de l'État dont SCSP dont transferts Autres subventions Autres produits | 1 252 647 1 190 313 1 206 208 839 226 713 476 724 432 571 922 564 923 584 490 576 802 568 128 563 128 128 986 147 630 3 794 1 795 524 128 444 106 612 350 255 146 15 043 21 775 21 936 19 154 | -4% -20% -3% -97% 17% 46% |
 | ›› Résultat | 7 652 21 193 15 244 32 211 |  |
 | ›› Fonds de roulement en jours de fctionmnt courant | 84 488 108 883 127 947 nc 40 51 60 nc | 51% 50% |
-<!-- /tableau -->
 
-Source : comptes financiers des ARS 2013 à 2016, retracés aux PLR 2013 à 2016 Les « autres subventions » sont issues de la Caisse nationale de solidarité pour l’autonomie (CNSA) et de l’Assurance maladie.
+- **Source** : comptes financiers des ARS 2013 à 2016, retracés aux PLR 2013 à 2016 Les « autres subventions » sont issues de la Caisse nationale de solidarité pour l’autonomie (CNSA) et de l’Assurance maladie.
+<!-- /tableau -->
 
 [^31]: 31 Institué par la loi de financement de la sécurité sociale de 2012, le FIR a été doté en 2016 de 3,2 Md€, financés à 94 % par l’Assurance maladie et à 6 % par l’État et la Caisse nationale de solidarité pour l’autonomie. La gestion du FIR sous forme de budget annexe à compter de 2016 a été décidé par la LFSS pour 2015 (article 56).
 
@@ -1538,17 +1472,15 @@ La subvention pour charge de service public versée aux ARS par la mission Solid
 <!-- p. 63 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 63 -->
 
-###### Tableau n° 33 : Subvention pour charge de service public aux ARS (en k€)
-
 <!-- tableau id=p063-t245 pages=63 -->
-Tableau n° 33 :  Subvention pour charge de service public aux ARS (en k€)
+- **Titre** : Tableau n° 33 :  Subvention pour charge de service public aux ARS (en k€)
 
 | En k€ | 2013 2014 2015 2016 2017 | 2013-2016 |
 | --- | --- | --- |
 | LFI Mise en réserve Disponible après MER Exécution Écart | 591 125 589 598 599 378 598 428 604 268 8 700 5 060 8 610 8 261 582 425 584 538 590 768 590 167 584 490 576 802 568 128 563 128 2 065 -7 736 -22 640 -27 039 | 1% -5% 1% -4% |
-<!-- /tableau -->
 
-Source : PLR 2013 à 2016 et secrétariat général des ministères chargés des affaires sociales, DFAS
+- **Source** : PLR 2013 à 2016 et secrétariat général des ministères chargés des affaires sociales, DFAS
+<!-- /tableau -->
 
 Ces régulations ne s’appuient pas sur des économies constatées ou prévues au sein des ARS. Elles ne posent pas pour autant de problème de soutenabilité globale, dans la mesure où le fonds de roulement total des ARS est de 105 M€ fin 2016, soit 50 jours de fonctionnement courant. Fin 2016, aucune ARS n’a de fonds de roulement inférieur à 15 jours, tandis que six ont un fonds de roulement supérieur à 60 jours.
 
@@ -1559,17 +1491,15 @@ fonctionnement hors charges calculées et hors dispositifs d’intervention se b
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-###### Tableau n° 34 : Fonds de roulement des ARS hors budget annexe FIR au 31/12/2016 (comptes financiers 2016)
-
 <!-- tableau id=p064-t206 pages=64 -->
-Tableau n° 34 : Fonds de roulement des ARS hors budget annexe FIR au 31/12/2016 (comptes financiers 2016)
+- **Titre** : Tableau n° 34 : Fonds de roulement des ARS hors budget annexe FIR au 31/12/2016 (comptes financiers 2016)
 
 | En € › Martinique Hauts de France Centre Val-de-Loire Bourgogne Franche-Comté Occitanie Bretagne Nouvelle Aquitaine Normandie Grand Est Auvergne-Rhône-Alpes Provence Alpes Côte d'Azur Guadeloupe Guyane Pays-de-la-Loire Ile-de-France Océan Indien Corse | en jours de FDR fonctmt structure courant › 884 047 21 3 356 524 21 1 441 904 20 2 415 724 22 3 232 977 17 610 157 7 6 935 156 35 2 584 536 27 2 738 960 16 2 364 164 11 2 350 692 17 862 983 21 452 267 23 1 274 369 13 -3 334 633 -11 465 047 5 564 694 20 | FDR intervention › 2 273 264 8 140 127 3 707 754 4 901 358 8 780 011 5 172 389 4 819 346 2 980 183 6 642 434 9 038 903 4 197 902 934 105 353 760 2 620 222 10 060 318 1 195 836 -63 386 | FDR global en jours de (structure + fonctmt intervention) courant › 3 157 311 74 11 496 651 73 5 149 658 70 7 317 082 65 12 012 988 63 5 782 546 62 11 754 502 59 5 564 718 58 9 381 395 53 11 403 067 53 6 548 594 46 1 797 088 43 806 028 41 3 894 591 38 6 725 685 22 1 660 883 19 501 309 18 |
 | --- | --- | --- | --- |
 | Total | 29 199 568 14 | 75 754 526 | 104 954 095 50 |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères chargés des affaires sociales, DFAS FDR structure : fonds de roulement relatif au fonctionnement courant : dépenses de personnel, de fonctionnement et d’investissement FDR intervention : fonds de roulement relatif aux dispositifs d’intervention, hors FIR, majoritairement financés par la CNSA
+- **Source** : secrétariat général des ministères chargés des affaires sociales, DFAS FDR structure : fonds de roulement relatif au fonctionnement courant : dépenses de personnel, de fonctionnement et d’investissement FDR intervention : fonds de roulement relatif aux dispositifs d’intervention, hors FIR, majoritairement financés par la CNSA
+<!-- /tableau -->
 
 ##### 2.5.2 La contribution à la maîtrise des emplois des opérateurs
 
@@ -1580,18 +1510,16 @@ De 2013 à 2015, le schéma d’emploi des ARS prévoit la suppression de plus d
 <!-- p. 65 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 65 -->
 
-###### Tableau n° 35 : Plafond d’emploi et schéma d’emploi des ARS
-
 <!-- tableau id=p065-t194 pages=65 -->
-Tableau n° 35 :  Plafond d’emploi et schéma d’emploi des ARS
+- **Titre** : Tableau n° 35 :  Plafond d’emploi et schéma d’emploi des ARS
 
 | En ETPT (ou ETP, cf. infra) | 2013 2014 2015 2016 2017 | 2013-2016 |
 | --- | --- | --- |
 | Plafond d'emploi année N-1 Schéma d'emploi Corrections et transferts Plafond d'emploi année N Exécution Écart | 9 281 9 038 8 888 8 788 8 717 -130 -150 -100 -100 -100 -113 -21 -21 9 038 8 888 8 788 8 717 8 596 8 754 8 671 8 592 8 410 -284 -217 -196 -307 | -4% -4% |
 | › Hors plafond | nc 46 200 167 |  |
-<!-- /tableau -->
 
-Source : PLR 2013 à 2015 et secrétariat général des ministères chargés des affaires sociales, DFAS. Précisions méthodologiques : le schéma d’emploi est exprimé en ETP ; le plafond d’emploi est quant à lui exprimé en ETP jusqu’en 2015, puis en ETPT à partir de 2016. Cette bascule est à l’origine de l’écart, dans le tableau ci-dessus, entre le plafond d’emploi de l’année 2016 et sa décomposition (plafond de l’année 2015, schéma d’emploi et transferts). Le nombre d’emplois hors plafond en 2014 ne prend en compte que les contrats aidés, contrairement aux chiffres 2015 et 2016 qui portent sur un périmètre exhaustif.
+- **Source** : PLR 2013 à 2015 et secrétariat général des ministères chargés des affaires sociales, DFAS. Précisions méthodologiques : le schéma d’emploi est exprimé en ETP ; le plafond d’emploi est quant à lui exprimé en ETP jusqu’en 2015, puis en ETPT à partir de 2016. Cette bascule est à l’origine de l’écart, dans le tableau ci-dessus, entre le plafond d’emploi de l’année 2016 et sa décomposition (plafond de l’année 2015, schéma d’emploi et transferts). Le nombre d’emplois hors plafond en 2014 ne prend en compte que les contrats aidés, contrairement aux chiffres 2015 et 2016 qui portent sur un périmètre exhaustif.
+<!-- /tableau -->
 
 Sur toute la période considérée, de 2013 à 2016, les ARS sous-exécutent leur plafond d’emploi de façon importante (-251 ETPT en moyenne, et -307 ETPT en 2016). En 2016, elles respectent également leur schéma d’emploi (-182 ETPT correspondant à -138 ETP) contrairement aux deux années précédentes, tout en enregistrant une diminution de leurs emplois hors plafond.
 
@@ -1610,17 +1538,15 @@ Avec 27 ETPT sous plafond en 2016, l’agence ne sature pas son plafond d’empl
 
 ###### Tableau n° 36 : Subvention (en k€) et plafond d’emploi (ETPT)
 
-###### de l’AFA
-
 <!-- tableau id=p066-t209 pages=66 -->
-de l’AFA
+- **Titre** : de l’AFA
 
 | LFI Exécution Écart › Plafond d'emploi Exécution Écart | 2013 2014 2015 2016 2017 › 3 059 2 933 2 774 2 703 2 563 2 979 2 844 2 631 2 437 -80 -89 -143 -266 › 33 32 31 31 31 25 27 28 27 -8 -5 -3 -4 | 2013-2016 › -12% -18% › -6% 8% |
 | --- | --- | --- |
 | Hors plafond | 9 11 11 12 | 33% |
-<!-- /tableau -->
 
-Source : PLR 2013 à 2016 et DGCS
+- **Source** : PLR 2013 à 2016 et DGCS
+<!-- /tableau -->
 
 En termes de pilotage, l’État a conclu avec l’AFA une convention d’objectifs et de gestion, qui couvre les années 2015 à 2017. Elle n’intègre pas de trajectoire financière pluriannuelle.
 
@@ -1630,10 +1556,8 @@ En 2016, 8,7 M€ ont été reçus par la mission Solidarité pour six projets a
 
 Ces six projets portent sur la gestion des données numériques dans le champ social.
 
-###### Tableau n° 37 : Financement par le PIA en 2016 (en €)
-
 <!-- tableau id=p066-t532 pages=66 -->
-Tableau n° 37 :  Financement par le PIA en 2016 (en €)
+- **Titre** : Tableau n° 37 :  Financement par le PIA en 2016 (en €)
 
 | Projet | Partenaire technique | Montant |
 | --- | --- | --- |
@@ -1644,9 +1568,9 @@ Tableau n° 37 :  Financement par le PIA en 2016 (en €)
 | Industrialisation du processus d'anonymisation des données d'assurance maladie dans le cadre d'un pôle d'expertise | CNRS SFIIS CNAMTS- | 235 000 |
 | Solutions d'échanges packagées sur les données sociales | GIP MDS | 220 000 |
 | Total |  | 8 721 000 |
-<!-- /tableau -->
 
-Source : secrétariat général des ministères chargés des affaires sociales, DFAS
+- **Source** : secrétariat général des ministères chargés des affaires sociales, DFAS
+<!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 67 -->
@@ -1690,10 +1614,8 @@ Les nouvelles prévisions communiquées en PLF 2017 remettent en cause cette év
 
 MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-###### Tableau n° 38 : Dépenses fiscales rattachées à la mission Solidarité (en M€)
-
 <!-- tableau id=p069-t136 pages=69 -->
-Tableau n° 38 : Dépenses fiscales rattachées à la mission Solidarité (en M€)
+- **Titre** : Tableau n° 38 : Dépenses fiscales rattachées à la mission Solidarité (en M€)
 
 | Impôt Intitulé dépense fiscale Identifiant | 69 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 Définitif Définitif Définitif Définitif Définitif Définitif Définitif Définitif Actualisé Initial | Evolution 08-17 Montant % |
 | --- | --- | --- |
@@ -1702,7 +1624,7 @@ Tableau n° 38 : Dépenses fiscales rattachées à la mission Solidarité (en M�
 | Total général | 11 590 12 051 12 513 13 060 13 235 13 774 13 291 13 902 13 654 13 928 | 2 338 20% |
 | Total des dépenses fiscales inscrites au budget de l'Etat | 65 876 72 877 71 684 72 007 72 191 72 088 78 337 85 090 85 764 89 880 | 24 004 36% |
 
-Source : PLR 2009 à 2015 et PLF 2010 à 2017, retraitements Cour des comptes. Légende : IR : impôt sur le revenu ; TF : taxe foncière sur les propriétés bâties ; TH : taxe d'habitation ; TVA : taxe sur la valeur ajoutée.
+- **Source** : PLR 2009 à 2015 et PLF 2010 à 2017, retraitements Cour des comptes. Légende : IR : impôt sur le revenu ; TF : taxe foncière sur les propriétés bâties ; TH : taxe d'habitation ; TVA : taxe sur la valeur ajoutée.
 <!-- /tableau -->
 
 <!-- p. 70 -->
@@ -1732,10 +1654,8 @@ n°110110 ; 390 M€ en 2008, 590 M€ en 2015), qui concerne 8 % de bénéficia
 
 MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
-###### Tableau n° 39 : Nombre de bénéficiaires de dix des treize plus grosses dépenses fiscales sur impôts d’État de la mission Solidarité et montant unitaire (en €) par bénéficiaire
-
 <!-- tableau id=p071-t134 pages=71 -->
-Tableau n° 39 :  Nombre de bénéficiaires de dix des treize plus grosses dépenses fiscales sur impôts d’État de la mission Solidarité et montant unitaire (en €) par bénéficiaire
+- **Titre** : Tableau n° 39 :  Nombre de bénéficiaires de dix des treize plus grosses dépenses fiscales sur impôts d’État de la mission Solidarité et montant unitaire (en €) par bénéficiaire
 
 | Impôt Intitulé dépense fiscale Identifiant | 2008 2009 2010 2011 2012 2013 2014 2015 | 71 Evolution 08-15 Montant % |
 | --- | --- | --- |
@@ -1743,7 +1663,7 @@ Tableau n° 39 :  Nombre de bénéficiaires de dix des treize plus grosses dépe
 | › Handicap et dépendance (programme 157) Montant des dépenses fiscales étudiées (en M€) Montant unitaire par bénéficiaire (en €) IR Abattement de 10 % sur le montant des pensions (y compris les pensio 120401 Montant unitaire par bénéficiaire TVA Taux de 5,5 % pour les ventes portant sur certains appareillages, ascens 730203 Montant unitaire par bénéficiaire TVA Taux de 5,5 % pour la fourniture de logement et de nourriture dans les é 730219 Montant unitaire par bénéficiaire IR Demi-part supplémentaire pour les contribuables invalides 110104 Montant unitaire par bénéficiaire IR Abattement en faveur des personnes âgées ou invalides de condition mo 100201 Montant unitaire par bénéficiaire IR Réduction d’impôt au titre des frais de dépendance et d’hébergement po 110213 Montant unitaire par bénéficiaire IR Exonération de l’allocation personnalisée d’autonomie (APA) 120205 Montant unitaire par bénéficiaire | 21 943 500 22 077 400 22 419 600 22 672 600 22 723 435 22 970 107 23 142 020 22 870 926 3 625 3 666 4 080 4 295 4 735 5 358 5 937 5 973 165 166 182 189 208 233 257 261 13 036 000 13 100 000 13 450 000 13 621 700 13 695 305 13 812 900 14 004 575 13 691 180 190 190 207 215 235 255 283 294 nc nc nc nc nc nc nc nc nc nc nc nc nc nc nc nc 2 400 2 400 2 600 2 600 2 600 2 900 2 900 2 900 141 667 162 500 163 462 176 923 184 615 224 138 241 379 251 724 1 398 000 1 392 000 1 390 000 1 382 000 1 370 000 1 373 280 1 375 280 1 365 390 232 259 245 246 263 259 313 297 6 094 000 6 166 000 6 110 000 6 140 000 6 085 200 6 155 860 5 997 025 6 035 940 39 29 43 44 54 69 63 60 298 100 320 000 331 000 351 300 370 330 404 367 431 260 444 536 470 503 529 527 594 650 719 693 1 115 000 1 097 000 1 136 000 1 175 000 1 200 000 1 220 800 1 330 980 1 330 980 90 77 88 94 108 119 113 105 | 927 426 4% 2 348 65% 96 58% 655 180 5% 104 55% nc nc nc nc 500 21% 110 057 78% -32 610 -2% 64 28% -58 060 -1% 20 51% 146 436 49% 223 48% 215 980 19% 15 17% |
 | Total nombre de bénéficiaires Montant des dépenses fiscales étudiées (en M€) Montant unitaire par bénéficiaire (en €) | 32 340 200 32 606 000 32 709 600 32 928 680 32 832 215 33 074 750 27 402 752 27 244 041 6 975 7 464 7 720 7 960 8 465 8 803 8 153 8 288 216 229 236 242 258 266 298 304 | -5 096 159 -16% 1 313 19% 89 41% |
 
-Source : PLR 2009 à 2015 et PLF 2010 à 2017, retraitements Cour des comptes. Légende : IR : impôt sur le revenu ; TVA : taxe sur la valeur ajoutée.
+- **Source** : PLR 2009 à 2015 et PLF 2010 à 2017, retraitements Cour des comptes. Légende : IR : impôt sur le revenu ; TVA : taxe sur la valeur ajoutée.
 <!-- /tableau -->
 
 <!-- p. 72 -->
@@ -1798,10 +1718,8 @@ c) Exonération de taxe d’habitation pour les personnes âgées, handicapées,
 
 74
 
-###### Tableau n° 40 : Prévisions successives des montants de dépense fiscale de la mission Solidarité (en M€)
-
 <!-- tableau id=p074-t133 pages=74 -->
-Tableau n° 40 :  Prévisions successives des montants de dépense fiscale de la mission Solidarité (en M€)
+- **Titre** : Tableau n° 40 :  Prévisions successives des montants de dépense fiscale de la mission Solidarité (en M€)
 
 | Impôt Intitulé dépense fiscale Identifiant | 2011 2012 2013 2014 COUR20 1D5ES COMPT20E16S Initial ActualiséDéfinitif Initial ActualiséDéfinitif Initial ActualiséDéfinitif Initial ActualiséDéfinitif Initial ActualiséDéfinitif Initial Actualisé | Ecart moyen Init-DéfValeur abs % |
 | --- | --- | --- |
@@ -1809,7 +1727,7 @@ Tableau n° 40 :  Prévisions successives des montants de dépense fiscale de la
 | › Handicap et dépendance (programme 157) Dépenses fiscales principales sur impôts d'Etat IR Abattement de 10 % sur le montant des pensions (y compris les pensio 120401 TVA Taux de 5,5 % pour les ventes portant sur certains appareillages, ascens 730203 TVA Taux de 5,5 % pour la fourniture de logement et de nourriture dans les é 730219 IR Demi-part supplémentaire pour les contribuables invalides 110104 IR Abattement en faveur des personnes âgées ou invalides de condition mo 100201 IR Réduction d’impôt au titre des frais de dépendance et d’hébergement po 110213 IR Exonération de l’allocation personnalisée d’autonomie (APA) 120205 IR Demi-part supplémentaire ou quart de part supplémentaire en cas de rés 110109 Autres < 125 M€ Dépenses fiscales principales sur impôts locaux, prises en charge par l'Etat TH Exonération en faveur des personnes âgées, handicapées ou de condition 070101 TF Exonération en faveur des personnes âgées ou de condition modeste 050101 Autres < 125 M€ | 6 915 7 049 7 186 7 340 7 449 7 233 7 831 7 467 7 861 7 802 8 365 8 515 8 761 8 819 8 928 8 611 8 757 5 225 5 502 5 639 5 726 5 902 5 679 6 214 5 968 6 362 6 283 6 889 7 010 7 254 7 183 7 086 7 268 7 117 2 700 2 880 2 930 3 040 3 100 3 215 3 280 3 430 3 520 3 600 3 950 3 967 4 220 4 110 4 030 4 180 4 090 1 050 1 050 1 100 1 100 1 150 700 1 200 700 740 750 760 800 760 800 825 800 850 390 440 460 455 420 480 430 480 650 520 680 700 690 700 730 710 740 340 350 340 350 350 360 350 375 355 390 400 430 425 460 405 460 395 245 270 270 270 280 330 290 340 425 350 375 380 375 370 360 370 315 175 190 185 190 230 220 285 260 263 280 310 310 365 305 308 305 300 90 100 110 100 110 130 110 130 145 130 145 150 145 150 140 150 140 100 90 100 90 100 96 100 105 110 110 115 120 120 130 130 130 125 135 132 144 131 162 148 169 148 154 153 154 153 154 158 158 163 162 1 690 1 547 1 547 1 614 1 547 1 554 1 617 1 499 1 499 1 519 1 476 1 505 1 507 1 636 1 842 1 343 1 640 1 376 1 237 1 237 1 304 1 274 1 281 1 344 1 255 1 255 1 275 1 273 1 273 1 275 1 450 1 595 1 157 1 385 244 240 240 240 203 203 203 174 174 174 133 133 133 87 152 87 158 70 70 70 70 70 70 70 70 70 70 70 99 99 99 95 99 97 | 227 866 11% 215 701 11% 164 240 7% -139 205 22% 107 107 20% 7 15 4% 47 53 17% -2 30 11% 20 22 18% 7 7 7% 3 21 14% 13 165 11% 13 115 9% -18 26 14% 18 24 31% |
 | Total général | 12 403 12 583 13 060 12 489 13 097 13 235 13 003 13 163 13 774 12 217 13 026 13 291 13 442 13 636 13 902 13 348 13 654 | 845 1 573 12% |
 
-Source : PLR 2009 à 2015 et PLF 2016 et 2017, retraitements Cour des comptes. Légende : IR : impôt sur le revenu ; TF : taxe foncière sur les propriétés bâties ; TH : taxe d'habitation ; TVA : taxe sur la valeur ajoutée. Valeur abs : valeur moyenne des écarts en valeur absolue.
+- **Source** : PLR 2009 à 2015 et PLF 2016 et 2017, retraitements Cour des comptes. Légende : IR : impôt sur le revenu ; TF : taxe foncière sur les propriétés bâties ; TH : taxe d'habitation ; TVA : taxe sur la valeur ajoutée. Valeur abs : valeur moyenne des écarts en valeur absolue.
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -1824,10 +1742,8 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES
 
 Les dépenses fiscales de la mission ne sont pas assorties d’objectifs de performance. À chacune est attaché formellement un objectif qui, en réalité, se borne à désigner le public bénéficiaire de la mesure fiscale. Il s’agit ainsi d’« aider les personnes âgées et modestes », « les personnes handicapées », « les personnes retraitées », « les anciens combattants », etc. Au total, les trente dépenses fiscales de la mission se répartissent entre vingt-deux « objectifs » largement redondants.
 
-###### Tableau n° 41 : « Objectifs » des dépenses fiscales de la mission
-
 <!-- tableau id=p075-t342 pages=75 -->
-Tableau n° 41 :  « Objectifs » des dépenses fiscales de la mission
+- **Titre** : Tableau n° 41 :  « Objectifs » des dépenses fiscales de la mission
 
 | Objectifs / publics bénéficiaires | Dépenses fiscales | Montant 2016 (actualisé) |
 | --- | --- | --- |
@@ -1857,9 +1773,9 @@ Tableau n° 41 :  « Objectifs » des dépenses fiscales de la mission
 | › Aider les personnes modestes âgées ou invalides | 100201, 150117 | 325 |
 | › Aider les personnes retraitées | 120401 | 4 090 |
 | Total général |  | 13 654 |
-<!-- /tableau -->
 
-Source : PLR 2009 à 2015 et PLF 2016 et 2017.
+- **Source** : PLR 2009 à 2015 et PLF 2016 et 2017.
+<!-- /tableau -->
 
 Les dépenses fiscales ne sont pas non plus rattachées aux objectifs de performance des programmes auxquels elles participent – ce rattachement serait au demeurant impossible en l’état, puisque les objectifs
 
@@ -2151,19 +2067,17 @@ De fait, la qualité du service rendu à l’usager n’est pas la priorité de 
 
 Trois recommandations avaient été formulées dans la NEB 2015 (deux reformulées et une maintenue par rapport à l’exercice 2014). Le tableau ci-dessous résume leur mise en œuvre :
 
-###### Tableau n° 42 : Le suivi des recommandations de la NEB 2015
-
 <!-- tableau id=p090-t341 pages=90 -->
-Tableau n° 42 :  Le suivi des recommandations de la NEB 2015
+- **Titre** : Tableau n° 42 :  Le suivi des recommandations de la NEB 2015
 
 | n° de la recommandation | Recommandations de la NEB 2015 | Cotation |
 | --- | --- | --- |
 | 1 | Pour la programmation des dépenses d’intervention de guichet, prendre en compte, tant en PLF, qu’en LFI et en gestion, les prévisions les plus récentes relatives au nombre de bénéficiaires et aux masses financières associées | Non mise en œuvre |
 | 2 | Établir et transmettre au Parlement le rapport annuel prescrit par l’article L.262-24 du code de l’action sociale et de la famille faisant état de l’équilibre du Fonds national des solidarités actives | Non mise en œuvre |
 | 3 | Évaluer régulièrement les dépenses fiscales attachées à la mission et supprimer celles dont l’efficacité et l’efficience apparaissent insuffisantes | Non mise en œuvre |
-<!-- /tableau -->
 
-Source : réponses de la Direction du budget et de la DGCS, traitement Cour des comptes
+- **Source** : réponses de la Direction du budget et de la DGCS, traitement Cour des comptes
+<!-- /tableau -->
 
 ###### Commentaires
 

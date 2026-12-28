@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 #### JANVIER 2024 N°06
 
@@ -49,7 +48,6 @@ Enfin, les dons des entreprises sont détaillés en fonction du type de structur
 [^3]: 3 Dix années pour les dons des particuliers mais cinq années pour les caractéristiques des entreprises donatrices, car les données des liasses des groupes d’entreprise intégrées fiscalement, et redevables à l’impôt sur les sociétés, antérieurs à 2015 nécessitent des traitements lourds hors du cadre de cette étude.
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 Entre 2011 et 2021, le montant des dons déclarés a fortement augmenté de 3,3 milliards à 5,9 milliards d’euros, soit une hausse de 79 % 4 , les réductions d’impôts correspondantes passant dans le même temps de 1,9 milliard à 3,0 milliards d’euros.
 
@@ -76,7 +74,6 @@ En 2021, les dons déclarés par les entreprises et les particuliers atteignent 
 [^6]: 6 Les unités de consommation sont une échelle d’équivalence (dite de l’OCDE) permettant de tenir compte des économies d’échelle au sein du foyer, les besoins d’un foyer ne s’accroissant pas en stricte proportion de sa taille.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ### Graphique 1 : Dons des entreprises et des particuliers entre 2011 et 2021, en milliards d’euros
 
@@ -123,7 +120,6 @@ de 133 000 au 1er janvier 2018 dans le cadre du passage de l’ISF à l’IFI, e
 [^7]: 7 Les dons des entreprises soumises à l’IR, c’est-à-dire des dons des particuliers déclarés au titre de leurs professions non salariées, sont négligeables dans l’ensemble, cette catégorie est confondue avec les dons des particuliers à l’IR. 8 Les effectifs de foyers fiscaux effectuant une déclaration de patrimoine sont passés de 356 000 foyers au 1er janvier 2017 à près
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 aux dons plus modestes. Le sursaut du don moyen en 2020, avec 25 900 euros (contre 23 900 euros en 2021) pourrait s’expliquer par l’élan de générosité lié à la crise sanitaire.
 
@@ -206,7 +202,6 @@ Note : Les dons aux partis politiques en 2011 et 2012 et les dons aux associatio
 En 2019, suite à l’incendie de la cathédrale Notre-Dame de Paris, un dispositif a été instauré pour favoriser les dons à destination d’organismes agréés pour sa restauration. La réduction d’IR prévue s’effectue à hauteur de 75 % du montant du don dans la limite de 1 000 euros. Plus de 120 000 foyers fiscaux ont déclaré avoir effectué un don dans ce cadre, pour un montant total de 30,6 millions d’euros, ce qui représente en moyenne 253 euros par foyer, mais seulement un tiers de ces dons sont supérieurs à 100 euros.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ### Encadré 1 : Les sources fiscales pour mesurer les dons et le mécénat
 
@@ -237,7 +232,6 @@ Le don moyen de ces foyers atteint près de 1 200 euros contre 500 euros chez ce
 [^9]: 9 Âge du premier déclarant du foyer fiscal
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ### Graphique 4 : Dons moyens et taux de recours aux dons par déciles de revenu fiscal de référence (RFR) par part, en 2021
 
@@ -362,7 +356,6 @@ Lecture : Les foyers fiscaux déclarant systématiquement des dons à l’IR cha
 [^10]: 10 Dans une certaine mesure, la hausse des plafonds de dons peut aussi expliquer la hausse des dons annuels moyens avec la fréquence de recours.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ### Encadré 2 : Les calculs des réductions d’impôt
 
@@ -385,7 +378,6 @@ Une entreprise mécène peut recevoir des contreparties de l’organisme bénéf
 Les dons déclarés par les entreprises ouvrent droit depuis 2020 à une réduction d’impôt égale à 60 % du montant des dons dans la limite de 2 millions d’euros de dons, puis égale à 40 % au-delà de 2 millions d’euros de dons. Auparavant, la réduction d’impôt était égale à 60 % des dons peu importe le montant du don. Les réductions d’impôt pour les dons des entreprises sont enfin plafonnées à 5 ‰ du chiffre d’affaires, ou à 20 000 euros pour les très petites entreprises (TPE) et les petites et moyennes entreprises (PME) dépassant ce plafond.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## 2.3. Des revenus élevés, l’imposition à l’IFI ou à l’IR favorisent le don
 
@@ -401,10 +393,8 @@ Dans le détail, le modèle confirme le rôle de l’âge et du revenu identifi�
 
 La situation maritale joue favorablement sur la générosité : un foyer marié aura plus tendance à donner qu’un foyer célibataire, et ce dernier aura plus tendance à donner qu’un foyer divorcé.
 
-### Tableau 2 : Résultats des modèles linéaires de pro-babilité de donner (variable binaire) des foyers fis-caux avec et sans retard en 2021
-
 <!-- tableau id=p008-t114 pages=8 -->
-Tableau 2 : Résultats des modèles linéaires de pro-babilité de donner (variable binaire) des foyers fis-caux avec et sans retard en 2021
+- **Titre** : Tableau 2 : Résultats des modèles linéaires de pro-babilité de donner (variable binaire) des foyers fis-caux avec et sans retard en 2021
 
 | Variables | Dons déclarés (oui ou non) › Modèle sans retard (1) | Dons déclarés (oui ou non) › Modèle avec retard (2) |
 | --- | --- | --- |
@@ -417,9 +407,9 @@ Tableau 2 : Résultats des modèles linéaires de pro-babilité de donner (varia
 | Imposé IR | 8,8 | 2,9 |
 | Constante | -8,3 | -19,9 |
 | 2 R | 0,103 | 0,569 |
-<!-- /tableau -->
 
-Note : Tous les coefficients sont significatifs au seuil de 1 %. Lecture : En 2021, selon le modèle avec retard, lorsqu’un foyer a déclaré un don en 2020, sa probabilité de donner augmente de 72,2 points pourcentage toutes choses égales par ailleurs. Champ : Ensemble des foyers fiscaux. Source :  Déclarations de revenus 2021 et 2020, DGFiP.
+- **Note** : Tous les coefficients sont significatifs au seuil de 1 %. Lecture : En 2021, selon le modèle avec retard, lorsqu’un foyer a déclaré un don en 2020, sa probabilité de donner augmente de 72,2 points pourcentage toutes choses égales par ailleurs. Champ : Ensemble des foyers fiscaux. Source : Déclarations de revenus 2021 et 2020, DGFiP.
+<!-- /tableau -->
 
 \3.  L’importance du mécénat dépend de la taille des entreprises et de leur secteur d’activité 3.1. La moitié des dons provient des grandes entreprises, même si ceux issus des TPE ont le plus progressé entre 2015 et 2021
 
@@ -432,7 +422,6 @@ Les dons des grandes entreprises (GE)12 représentent la ma-jorité du mécénat
 [^12]: 12 Les catégories d’entreprises (GE, ETI, PME et TPE) sont définies selon la notion d’entreprise établie par le décret n° 2008-1354 du 18 décembre 2008 de la loi de modernisation de l’économie.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Les autres catégories d’entreprises montent en puissance parmi les entreprises mécènes. En 2021, avec près de 48 % des ETI redevables de l’IS qui donnent, 20 % des PME et 3,5 % des TPE ; leurs effectifs de mécènes ont respective-ment augmenté de 46 %, 57 % et 100 % par rapport à 2015. Au total, entre 2015 et 2021, le montant donné par les ETI a quasi-doublé passant de 330 à 610 millions d’euros par rap-port à 2015, tout comme celui des PME qui a doublé pour atteindre près de 560 millions d’euros, alors que le montant des dons des TPE a triplé sur la période, passant de 60 mil-lions à 180 millions d’euros. Les TPE mécènes ont aussi donné 1 800 euros en moyenne en 2015 et 2 700 euros en moyenne en 2021 soit une augmentation de près de moitié sur la période13. Les PME et ETI ont donné en moyenne res-pectivement 14 000 et 170 000 euros en 2021, tous deux en hausse de 27 % par rapport à 2015. Les TPE apparaissent comme les plus généreuses lorsque leurs dons sont rappor-tés à leur chiffre d’affaires : ils représentent en moyenne 1 % de leur chiffre d’affaires, contre 0,2 % chez les petites et moyennes entreprises (PME), 0,1 % chez les entreprises de taille intermédiaire (ETI) et 0,06 % chez les GE.
 
@@ -472,10 +461,8 @@ En 2020 avec près de 1,5 milliard d’euros de dons, les grandes entreprises on
 
 En 2021, près de 36 % des mécènes exercent dans le secteur du commerce, qui est par ailleurs le secteur le plus repré-senté dans le montant total des dons avec 40 % [tableau 3]. À titre de comparaison, seulement 25 % des entreprises re-devables de l’IS exercent dans ce secteur. Près de 20 % des mécènes exercent dans le secteur des activités spécialisées et de soutien (activités juridiques, comptables, de conseil), mais donnent pour seulement 11 % du total des dons décla-rés. De même, le secteur de la construction a un recours élevé aux dons mais pour des montants relativement faibles. À l’inverse, plus de 16 % des dons proviennent tant du secteur de l’industrie que de celui des activités finan-cières et d’assurance, alors même qu’ils représentent res-pectivement 10,2 % et 5,8 % des effectifs. À eux cinq, ces secteurs représentent près de 90 % des entreprises mé-cènes et des dons déclarés en 2021, mais seulement la moi-tié des entreprises redevables de l’IS. Enfin, les activités fi-nancières et d‘assurances déclarent en moyenne les dons les plus élevés, à hauteur de 66 000 euros par entreprise mé-cène. Suivent le secteur de l’information et de la communi-cation avec 49 000 euros de dons en moyenne, et le secteur de l’industrie pour 39 000 euros. Ces montants moyens éle-vés s’expliquent par la surreprésentation de GE dans ces secteurs, à hauteur de 0,7 % des entreprises, alors même que les GE représentent moins de 0,3 % des entreprises mé-cènes.
 
-### Tableau 3 : Mécénat d’entreprise par secteur d’activité des entreprises, en 2021
-
 <!-- tableau id=p009-t497 pages=9 -->
-Tableau 3 : Mécénat d’entreprise par secteur d’activité des entreprises, en 2021
+- **Titre** : Tableau 3 : Mécénat d’entreprise par secteur d’activité des entreprises, en 2021
 
 | Secteurs d'activités | Effectifs d'entreprises mécènes › En milliers | Effectifs d'entreprises mécènes › Répartition | Dons › Montant total (en millions d'euros) | Dons › Répartition | Dons › Don moyen (en milliers d'euros) |
 | --- | --- | --- | --- | --- | --- |
@@ -490,25 +477,22 @@ Tableau 3 : Mécénat d’entreprise par secteur d’activité des entreprises, 
 | Autres activités de services | 3,0 | 2,7% | 25 | 1,0% | 8 415 |
 | Agriculture, sylviculture et pêche | 0,7 | 0,6% | 4 | 0,2% | 6 313 |
 | Total | 109,3 | 100% | 2 613 | 100% | 23 896 |
-<!-- /tableau -->
 
-Note : Sont représentées les sections de la nomenclature d’activité française ; révision 2 <. Dans le cas d’un groupe, le code activité correspond à celui de l'entreprise ou des entreprises du groupe avec la masse salariale dominante. Lecture : En 2021, 39 200 entreprises ayant le commerce comme activité principale ont donné près de 1,1 milliard d’euros de dons, soit 40 % du total des dons des entreprises. Champ : Ensemble des entreprises mécènes. Source :  Mouvements sur créances 2021, DGFiP.
+- **Note** : Sont représentées les sections de la nomenclature d’activité française ; révision 2 <. Dans le cas d’un groupe, le code activité correspond à celui de l'entreprise ou des entreprises du groupe avec la masse salariale dominante. Lecture : En 2021, 39 200 entreprises ayant le commerce comme activité principale ont donné près de 1,1 milliard d’euros de dons, soit 40 % du total des dons des entreprises. Champ : Ensemble des entreprises mécènes. Source : Mouvements sur créances 2021, DGFiP.
+<!-- /tableau -->
 
 d’affaires. Une TPE peut bénéficier d’une réduction d’impôt jusqu’à 20 000 euros de dons, même si ses dons excèdent 5 ‰ de son chiffre d’affaires.
 
 [^13]: 13 Les TPE ont eu récemment un plus grand intérêt fiscal à donner avec l’instauration en 2019 d’un plafond fixe de don ouvrant le droit à la réduction d’impôt à hauteur de 10 000 euros, puis son augmentation à 20 000 euros en 2020. Auparavant, le plafond était le même peu importe le montant du don, 5 ‰ du chiffre
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 ## 3.3. La fréquence des dons dépend fortement de la taille de l’entreprise
 
 Près de la moitié des entreprises mécènes n’a déclaré des dons qu’une seule année sur la période 2015-2021 [tableau 4] et un quart des entreprises mécènes a déclaré plus d’une année sur deux en moyenne. Dans le détail, la fréquence du recours augmente avec la taille des entreprises. Près d’un quart (24 %) des TPE a donné une seule fois, contre un dixième (11 %) des PME et 1 % des GE. À l’opposé, moins d’une TPE sur dix (9 %) a donné chaque année entre 2015 et 2021, contre un quart (25 %) des PME, près de la moitié (46 %) des ETI et les trois quarts (74 %) des GE. Cela explique aussi pourquoi les dons moyens augmentent avec la fré-quence du recours au mécénat. Celle-ci peut s’expliquer par la forte rotation et la faible durée de vie des TPE contraire-ment aux plus grandes.
 
-### Tableau 4 : Dons moyens et recours au mécénat selon la taille d’entreprise et le nombre d’années de don entre 2015 et 2021, en %
-
 <!-- tableau id=p010-t275 pages=10 -->
-Tableau 4 : Dons moyens et recours au mécénat selon la taille d’entreprise et le nombre d’années de don entre 2015 et 2021, en %
+- **Titre** : Tableau 4 : Dons moyens et recours au mécénat selon la taille d’entreprise et le nombre d’années de don entre 2015 et 2021, en %
 
 | Nombre d'années de don | Répartition | Don moyen (en milliers d'euros) | Répartition par taille d'entreprise › TPE | Répartition par taille d'entreprise › PME | Répartition par taille d'entreprise › ETI | Répartition par taille d'entreprise › GE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -520,9 +504,9 @@ Tableau 4 : Dons moyens et recours au mécénat selon la taille d’entreprise e
 | 6 | 5% | 21,2 | 9% | 15% | 14% | 7% |
 | 7 | 6% | 79,8 | 9% | 25% | 46% | 74% |
 | Total | 100% | 23,5 | 100% | 100% | 100% | 100% |
-<!-- /tableau -->
 
-Lecture : Les entreprises mécènes sont 6 % à donner chaque année de 2015 à 2021, et donnent 79 800 euros en moyenne chaque année. Champ : Ensemble des entreprises. Source : Mouvements sur créances 2015 à 2021, DGFiP.
+- **Lecture** : Les entreprises mécènes sont 6 % à donner chaque année de 2015 à 2021, et donnent 79 800 euros en moyenne chaque année. Champ : Ensemble des entreprises. Source : Mouvements sur créances 2015 à 2021, DGFiP.
+<!-- /tableau -->
 
 ## 3.4. La générosité personnelle des associés ou des actionnaires d’une entreprise augmente sa probabilité de donner
 
@@ -538,10 +522,8 @@ La localisation de l’entreprise (PME ou TPE dans notre champ) dans certains ty
 
 Tout comme la générosité des particuliers, la variance du recours au mécénat des entreprises l’année en cours est plus expliquée avec l’information du recours au mécénat en 2020. Ainsi, il existe d’autres caractéristiques idiosyncratiques comme possiblement la politique interne de l’entreprise, ou la recherche d’une plus grande responsabilité sociétale de l’entreprise.
 
-### Tableau 5 : Résultats des modèles linéaires de pro-babilité de donner (variable binaire) des TPE et PME avec et sans retard en 2021
-
 <!-- tableau id=p010-t409 pages=10 -->
-Tableau 5 : Résultats des modèles linéaires de pro-babilité de donner (variable binaire) des TPE et PME avec et sans retard en 2021
+- **Titre** : Tableau 5 : Résultats des modèles linéaires de pro-babilité de donner (variable binaire) des TPE et PME avec et sans retard en 2021
 
 | Variables | Dons déclarés (oui ou non) › Modèle sans retard (1) | Dons déclarés (oui ou non) › Modèle avec retard (2) |
 | --- | --- | --- |
@@ -556,14 +538,13 @@ Tableau 5 : Résultats des modèles linéaires de pro-babilité de donner (varia
 | Secteurs d'activité | Oui | Oui |
 | › Constante | -3,0 | -2,2 |
 | › R2 | 0,072 | 0,235 |
-<!-- /tableau -->
 
-Note : Tous les coefficients sont significatifs au seuil de 1 %, sauf la localisation en banlieue dans le modèle avec retard qui n’est pas significative. Les faibles coefficients valent 1 : 0,04 et 2 : 0,02 points de pourcentage. L’échantillon compte 1,05 million d’observations. Lecture : En 2021, selon le modèle avec retard, lorsqu’une entreprise a déclaré un don en 2020, sa probabilité de donner augmente de 30,1 points de pourcentage toutes choses égales par ailleurs. Champ : Ensemble des entreprises TPE et PME redevables à l’IS en 2021. Source : Mouvements sur créances 2021 et 2020, Liasses, Données actionnariales issues des liasses, Déclarations d’impôt sur le revenu, DGFiP.
+- **Note** : Tous les coefficients sont significatifs au seuil de 1 %, sauf la localisation en banlieue dans le modèle avec retard qui n’est pas significative. Les faibles coefficients valent 1 : 0,04 et 2 : 0,02 points de pourcentage. L’échantillon compte 1,05 million d’observations. Lecture : En 2021, selon le modèle avec retard, lorsqu’une entreprise a déclaré un don en 2020, sa probabilité de donner augmente de 30,1 points de pourcentage toutes choses égales par ailleurs. Champ : Ensemble des entreprises TPE et PME redevables à l’IS en 2021. Source : Mouvements sur créances 2021 et 2020, Liasses, Données actionnariales issues des liasses, Déclarations d’impôt sur le revenu, DGFiP.
+<!-- /tableau -->
 
 [^14]: 14 Suivant la typologie des unités urbaines pour rattacher des communes à des ensembles urbains.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 # 4. Les fondations d’entreprises sont les principales bénéficiaires des dons
 
@@ -582,7 +563,6 @@ Note : Seuls les flux supérieurs à 2,5 millions d’euros sont représentés i
 [^16]: 16 Il existe des dons perçus par une fondation d’entreprise provenant d’une autre entreprise, mais leurs montants restent marginaux.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 ### Encadré 3 : Catégorisation des bénéficiaires du mécénat
 
@@ -603,7 +583,6 @@ Note : Grandes entreprises (GE) ; Entreprises à taille intermédiaire (ETI) ; P
 [^17]: 17 Le répertoire national des associations (RNA) est un fichier recensant l’ensemble des informations sur les associations. Chaque association possède un numéro dit < RNA = qui lui est attribué lors de la déclaration de sa création.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Quant aux dons versés aux associations, près de 30 % d’entre eux vont à l’aide alimentaire et près de 40 % dans le domaine des autres solidarités, dont l’activité principale est distincte de l’aide alimentaire sans que la séparation soit toujours évidente. Enfin, parmi les dons aux établissements publics, 51 % sont destinés à la santé et 29 % à la culture qui regroupe, entre autres, les grands musées, les opéras, l’Insti-tut de France, ainsi que les organismes en charge de la réno-vation de la cathédrale Notre-Dame de Paris. Enfin le do-maine de l’environnement regroupe une large variété d’or-ganismes, allant de la préservation de la biodiversité à la pro-tection des animaux, mais ne représente que 1 % des dons des entreprises. Toutefois, d’autres catégories comme les fondations d’entreprise agissent et financent des actions dans ce domaine sans qu’elles y aient été affectées ici.
 
@@ -622,7 +601,6 @@ secteurs ont donné en moyenne moins de 10 000 euros, donc les détails de leurs
 [^18]: 18 Les autres secteurs d’activités moins donateurs, comme la construction ou les activités immobilières, ne représentent que 0,1 milliard d’euros sur les 1,8 milliard de dons catégorisés car ces
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 ### Encadré 4 : Eléments méthodologiques sur les modèles de probabilité linéaire
 

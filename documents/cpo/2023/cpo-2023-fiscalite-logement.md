@@ -24,7 +24,6 @@ errata: []
 Décembre 2023
 
 <!-- p. 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE III
 
@@ -45,7 +44,6 @@ Le CPO peut être chargé, à la demande du Premier ministre ou des commissions 
 Le CPO est indépendant. A cette fin, les membres du Conseil jouissent d’un mandat qui a été porté de deux à trois ans par la loi du 6 décembre 2021 portant diverses dispositions relatives au Haut Conseil des finances publiques et à l'information du Parlement sur les finances publiques, mandat
 
 <!-- p. 4 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -64,14 +62,11 @@ Chaque rapport est réalisé par un ou deux rapporteurs généraux, qui s’appu
 Le rapport général comme les rapports particuliers, sont rendus publics et sont consultables sur le site internet www.ccomptes.fr/CPO. Seul le rapport général engage le CPO.
 
 <!-- p. 5 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE V
 
-## Les rapports du Conseil des prélèvements obligatoires
-
 <!-- tableau id=p005-t240 pages=5 -->
-Les rapports du Conseil des prélèvements obligatoires
+- **Titre** : Les rapports du Conseil des prélèvements obligatoires
 
 |  |  |
 | --- | --- |
@@ -94,10 +89,9 @@ Les rapports du Conseil des prélèvements obligatoires
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p006-t177 pages=6 -->
-VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
+- **Titre** : VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
 |  |  |
 | --- | --- |
@@ -108,10 +102,8 @@ VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 | › Mars 2007 | La fraude aux prélèvements obligatoires et son contrôle |
 <!-- /tableau -->
 
-## Les études et avis à la demande du Parlement et du Gouvernement
-
 <!-- tableau id=p006-t393 pages=6 -->
-Les études et avis à la demande du Parlement et du Gouvernement
+- **Titre** : Les études et avis à la demande du Parlement et du Gouvernement
 
 |  |  |
 | --- | --- |
@@ -132,10 +124,9 @@ Note n° 6 – La TVA est-elle juste ? Note n° 5 - La fiscalité nutritionnelle
 ##### Juin 2023
 
 <!-- p. 7 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p007-t182 pages=7 -->
-POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE VII
+- **Titre** : POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE VII
 
 |  |  |
 | --- | --- |
@@ -144,10 +135,8 @@ POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE VII
 | › Juillet 2021 | Note n° 1 - Quel taux pour l’impôt sur les sociétés en France ? |
 <!-- /tableau -->
 
-## Les rapports du Conseil des impôts
-
 <!-- tableau id=p007-t386 pages=7 -->
-Les rapports du Conseil des impôts
+- **Titre** : Les rapports du Conseil des impôts
 
 |  |  |  |
 | --- | --- | --- |
@@ -167,10 +156,9 @@ Les rapports du Conseil des impôts
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p008-t179 pages=8 -->
-VIII CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
+- **Titre** : VIII CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
 |  |  |
 | --- | --- |
@@ -188,7 +176,6 @@ VIII CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE IX
 
@@ -233,7 +220,6 @@ En sont membres :
 -M. Jacques CREYSSEL, délégué national de la fédération des entreprises du commerce et de la distribution
 
 <!-- p. 10 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 X CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -278,7 +264,6 @@ Les études préliminaires au rapport (« rapports particuliers ») ont été ef
 -Mme Lili VESSEREAU, inspectrice des finances adjointe.
 
 <!-- p. 11 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE XI
 
@@ -308,7 +293,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 13 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 1 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 # Sommaire
 
@@ -335,7 +319,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 14 -->
 <!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ##### CHAPITRE II – UNE PLUS GRANDE NEUTRALITÉ
 
@@ -360,7 +343,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 3
 
@@ -377,7 +359,6 @@ Elle concerne toutes les étapes du cycle de vie du logement, de sa construction
 La réforme de la taxe d’habitation (2018-2022), aujourd’hui supprimée pour les résidences principales, a réduit la part de recettes qui revient aux collectivités territoriales et leur pouvoir de taux. La moitié des ressources fiscales des communes continue néanmoins à provenir de la fiscalité du logement. Pour autant, elle représente une faible part du coût du logement. Bien qu’elle pèse de façon prédominante sur les propriétaires, la part du revenu consacrée au logement reste plus élevée chez les locataires ou les accédants à la propriété. Surtout, au sein des propriétaires, comme le montrent des travaux réalisés par l’Insee pour le CPO dans le cadre de ce rapport, la taxe foncière est régressive en raison principalement
 
 <!-- p. 16 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 4 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -396,7 +377,6 @@ Or, si les effets de la fiscalité sur le marché du logement paraissent globale
 Surtout, les effets de la fiscalité du logement au regard des défis nouveaux du bâti (« zéro artificialisation nette », rénovation énergétique) sont encore mal pris en compte. Le CPO constate que certains dispositifs
 
 <!-- p. 17 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 5
 
@@ -413,12 +393,10 @@ Il est nécessaire également de traiter de manière homogène des situations co
 Une telle dynamique permettrait in fine non seulement de renforcer la cohérence de la fiscalité du logement avec les réalités économiques et les nouveaux défis environnementaux, mais aussi de sécuriser son rendement et le financement des services publics locaux et d’améliorer, plus largement, la progressivité globale du système socio-fiscal français.
 
 <!-- p. 18 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
 <!-- p. 19 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 7
 
@@ -443,7 +421,6 @@ Constat n° 7 : La fiscalité du logement en France est en partie déterminée p
 Constat n° 8 : La fiscalité foncière en France présente un profil régressif en fonction du niveau de vie des propriétaires, les patrimoines immobiliers les plus importants se situant dans les localités aux taux de taxe foncière plus faibles.
 
 <!-- p. 20 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -466,7 +443,6 @@ Constat n° 16 : Les droits pesant en France sur les transactions marchandes de 
 Constat n° 17 : Les différents régimes d’abattement pour durée de détention sur les plus-values immobilières alimentent des phénomènes de rétention de terrains et de biens immobiliers sous-utilisés.
 
 <!-- p. 21 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 9
 
@@ -495,7 +471,6 @@ Recommandation n° 7 : Rehausser le taux de TVA à 5,5 % sur la rénovation éne
 Recommandation n° 8 : Une fois le lien rétabli entre l’assiette de la taxe foncière et la valeur économique des logements taxés, engager une réflexion sur le niveau et l’affectation des droits de mutation à titre onéreux (DMTO) visant à moins taxer l’acquisition de logements et à compenser le manque à gagner pour les finances publiques par un relèvement des impôts portant sur leur détention.
 
 <!-- p. 22 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -505,7 +480,6 @@ Recommandation n° 10 : Rapprocher et unifier à terme les régimes fiscaux de l
 
 <!-- p. 23 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 11 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 # Introduction
 
@@ -519,7 +493,6 @@ Tout d’abord, les enjeux environnementaux contraignent fortement les évolutio
 
 <!-- p. 24 -->
 <!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Par ailleurs, la concentration du patrimoine immobilier, en nombre et en valeur, chez les ménages les plus aisés2 et dans le centre des grandes aires urbaines, est un fait majeur des vingt dernières années. Ces inégalités patrimoniales qui se transmettent entre générations posent la question des effets régressifs des prélèvements obligatoires liés au logement.
 
@@ -529,7 +502,6 @@ Enfin, les défis traditionnels d’adéquation entre l’offre et la demande de
 
 <!-- p. 25 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 13 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 1 : Les difficultés du marché du logement en 2023
 
@@ -541,7 +513,6 @@ Ils dessinent surtout un logement qui est désormais devenu un bien pluridimensi
 
 <!-- p. 26 -->
 <!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Pour ces différentes raisons, le CPO a choisi de se pencher en 2023 sur la fiscalité du logement. Si des travaux précédents ont abordé les questions d’imposition du patrimoine des ménages3 et la fiscalité locale dans le contexte de la transition écologique4, et si plusieurs des constats et propositions formulés alors restent valables, c’est la première fois qu’un tel objet est traité en tant que tel et que les interactions entre une politique publique et sa fiscalité sont étudiées par le CPO.
 
@@ -561,7 +532,6 @@ Ce chapitre donne des clés de lecture sur les taxes qui composent la fiscalité
 
 <!-- p. 27 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 15 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Chapitre II : au regard des enjeux socio-économiques et environnementaux auxquels est confronté le bâti en France, comment rendre la fiscalité du logement plus efficace ?
 
@@ -591,7 +561,6 @@ De plus, deux publications, rédigées dans le cadre de ce travail, appuient ég
 
 <!-- p. 28 -->
 <!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 # Chapitre I - Une fiscalité du logement à
 
@@ -609,7 +578,6 @@ Il n’existe pas de définition reconnue et partagée de la « fiscalité du lo
 
 <!-- p. 29 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 17 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 2 : Les règles européennes en matière de fiscalité du logement
 
@@ -625,7 +593,6 @@ Cette approche ne correspond pas entièrement à la « fiscalité du logement »
 
 <!-- p. 30 -->
 <!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 L’approche de la fiscalité peut être mieux définie autour des différentes étapes qui jalonnent la vie du logement5. Une telle vision avait déjà été esquissée par le Conseil des prélèvements obligatoires dans son rapport général de 2018 consacré aux prélèvements sur le capital des ménages. Ce « cycle de vie » du logement peut couvrir six étapes, distinctes tant du point de vue du moment temporel concerné que de l’acte effectué par l’utilisateur du logement :
 
@@ -647,7 +614,6 @@ L’approche de la fiscalité peut être mieux définie autour des différentes 
 
 <!-- p. 31 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 19 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 2 : Répartition des prélèvements fiscaux et leur rendement selon le « cycle de vie » du logement (2022)
 
@@ -659,7 +625,6 @@ La construction de logements correspond à la transformation d’un terrain nu e
 
 <!-- p. 32 -->
 <!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 3 : Les dispositifs quasi-fiscaux en matière de logement
 
@@ -671,7 +636,6 @@ L’acquisition correspond à l’achat ou à l’héritage d’un logement, si 
 
 <!-- p. 33 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 21 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 4 : Les « frais de notaire »
 
@@ -695,7 +659,6 @@ o taxe de publicité foncière, qui correspond à la part départementale, d’u
 
 <!-- p. 34 -->
 <!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Dans ce cas, le taux est toutefois réduit, respectivement à 10 % et à 5,5 %, pour un rendement d’environ 5,3 Md€ en 202210.
 
@@ -717,7 +680,6 @@ Les « quatre vieilles » désignent les quatre contributions directes mises en 
 
 <!-- p. 35 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 23 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Héritière également de contributions anciennes, la taxe d’habitation est aujourd’hui limitée aux résidences secondaires (THRS, 2,8 Md€) et aux logements vacants (THLV, env. 90 M€). Sur ces derniers pèse également une taxe sur les logements vacants (TLV, env. 80 M€), alternative à la THLV selon les territoires (cf. infra). Enfin, l’imposition sur la fortune immobilière (IFI, 2,1 Md€), qui a remplacé à partir de 2018 l’impôt de solidarité sur la fortune (ISF), est conçue comme un impôt non pas sur les « biens immobiliers » mais sur les « actifs immobiliers », inaugurant un terme nouveau pour la législation fiscale, à condition toutefois que leur valeur nette soit supérieure à 1,3 M€. En revanche, malgré ses liens avec la fiscalité foncière, la taxe d’enlèvement des ordures ménagères (TEOM) ne semble pas devoir être assimilée à une taxe sur le logement car elle se rapproche des taxes sur des services annexes au logement.
 
@@ -729,7 +691,6 @@ En dernier lieu, la cession est majoritairement soumise à l’imposition des pl
 
 <!-- p. 36 -->
 <!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Constat n° 1 : La fiscalité du logement désigne l’ensemble des impôts et dispositifs fiscaux reposant directement sur le logement ou affectés à ce secteur, et s’appliquant tout au long de son cycle de vie, de sa construction à sa cession, en passant par son acquisition, sa détention, sa rénovation et sa location. Selon ce périmètre retenu par le CPO, elle représente 92 Md€ en 2022, soit près de 8 % des prélèvements obligatoires en France.
 
@@ -769,7 +730,6 @@ Source : CPO (données : OCDE)
 
 <!-- p. 37 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 25 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 La fiscalité du logement13 en France est l’une des plus élevées de l’OCDE, mais ceci reflète moins une structure de la fiscalité défavorable au secteur qu’un poids global important des prélèvements obligatoires. La part de la fiscalité du logement dans les prélèvements obligatoires est ainsi inférieure par exemple à celle des Etats-Unis ou du Royaume-Uni
 
@@ -781,7 +741,6 @@ Source : CPO (données : OCDE). Note : la moyenne est celle de 34 pays de l’OC
 
 <!-- p. 38 -->
 <!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Elle reste en revanche supérieure à la moyenne des pays de l’OCDE et cet écart s’accroît sur longue période14. Les données disponibles permettent d’estimer cette part pour 23 pays de l’OCDE depuis 1965, en excluant toutefois l’imposition de la richesse nette15. La fiscalité du logement représente ainsi 5,9 % des prélèvements obligatoires en France en 2000, contre 4,9 % en moyenne dans ces pays de l’OCDE. En 2020, ces parts sont respectivement de 7,8 % et de 5,3 % (4,8% pour l’ensemble plus large des 33 autres pays de l’OCDE considéré au graphique n°4).
 
@@ -795,7 +754,6 @@ En prenant comme élément de référence les impôts récurrents sur la propri�
 
 <!-- p. 39 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 27 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Si l’on recentre sur les ménages la comparaison des impôts récurrents sur la propriété immobilière, en excluant les entreprises, l’écart de la France à la moyenne s’accroît : son système fiscal est centré aux deux tiers sur les ménages, contrairement à la Suède (45 %) ou à l’Allemagne (40 %).
 
@@ -809,7 +767,6 @@ Constat n° 2 : En comparaison internationale, la fiscalité du logement en Fran
 
 <!-- p. 40 -->
 <!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 6 : Les modèles de fiscalité du logement dans l’OCDE
 
@@ -831,14 +788,11 @@ Pour l’acquisition, il s’agit des dispositifs de solvabilisation des ménage
 
 <!-- p. 41 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 29 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 L’étape de rénovation est, comme dans les autres pays, concernée à titre principal par des dispositifs d’incitation fiscale plutôt que par des prélèvements obligatoires. Jusqu’en 2021, le crédit d’impôt transition énergétique (CITE) permettait ainsi de réduire la charge de l’impôt sur le revenu en cas d’amélioration énergétique du logement. En contrepartie de la suppression du CITE, les subventions du type « MaPrimeRénov’ » ont connu une augmentation continue ces trois dernières années. Aujourd’hui ne subsistent que les taux réduits de TVA18, la déductibilité des charges induites par des travaux de rénovation et l’éco-prêt à taux zéro19. Toutefois, en cas de rénovation lourde d’un logement, qui peut s’analyser dans les faits comme une opération de destruction-reconstruction d’un logement, la TVA sur la livraison d’immeubles neufs s’applique au taux de 20 %.
 
-###### Tableau n° 1 : Principales mesures dérogatoires en fonction du « cycle de vie » du logement
-
 <!-- tableau id=p041-t399 pages=41 -->
-Tableau n° 1 : Principales mesures dérogatoires en fonction du « cycle de vie » du logement
+- **Titre** : Tableau n° 1 : Principales mesures dérogatoires en fonction du « cycle de vie » du logement
 
 | Étape du cycle de vie | Mesure dérogatoire |
 | --- | --- |
@@ -856,7 +810,6 @@ Tableau n° 1 : Principales mesures dérogatoires en fonction du « cycle de vie
 
 <!-- p. 42 -->
 <!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p042-t176 pages=42 -->
 | Étape du cycle de vie | Mesure dérogatoire |
@@ -866,9 +819,9 @@ Tableau n° 1 : Principales mesures dérogatoires en fonction du « cycle de vie
 | › Détention | Exonérations et dégrèvements de TFPB |
 | › Cessions | Exonération des plus-values de cessions d’immeubles |
 | › | Exonération de DMTG des donations entre vifs de terrains à bâtir et d’immeubles |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 Pour la location le régime meublé permet de déduire des loyers perçus un abattement représentatif des charges20. Il s’y ajoute, pour la location meublée, la déduction au réel des amortissements dans certaines limites.
 
@@ -882,14 +835,11 @@ Ces dépenses fiscales, nombreuses21, représentent un coût important, estimé 
 
 <!-- p. 43 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 31 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Par ailleurs, un nombre important de mesures dérogatoires ne sont pas considérées comme des dépenses fiscales par l’administration (cf. tableau).
 
-###### Tableau n° 2 : Principales dépenses fiscales liées au logement non- considérées comme telles
-
 <!-- tableau id=p043-t363 pages=43 -->
-Tableau n° 2 : Principales dépenses fiscales liées au logement non- considérées comme telles
+- **Titre** : Tableau n° 2 : Principales dépenses fiscales liées au logement non- considérées comme telles
 
 | Impôt concerné › TFPB | Mesure dérogatoire › Exonération de TFPB de deux ans pour les constructions neuves (art. › 1383 du CGI) › Exonération de TFPB de trois ans des logements anciens qui ont fait | Coût estimé 2022 (Md€) › Non calculé |
 | --- | --- | --- |
@@ -901,9 +851,9 @@ Tableau n° 2 : Principales dépenses fiscales liées au logement non- considér
 | › | Réduction du taux de TVA appliquée à l’Association Foncière | Non calculé |
 | › | Logement (AFL23) |  |
 | IR | Non-taxation des loyers imputés |  |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 Par ailleurs, contrairement aux recommandations de la Cour des comptes24, les dépenses fiscales liées au logement n’ont, pour leur grande majorité, pas fait l’objet d’une évaluation, notamment au regard des enjeux environnementaux. L’évaluation est d’autant plus complexe que le bornage dans le temps des dépenses fiscales est déficient : la moitié d’entre elles ne sont pas d’une durée limitée.
 
@@ -911,7 +861,6 @@ Par ailleurs, contrairement aux recommandations de la Cour des comptes24, les d�
 
 <!-- p. 44 -->
 <!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Constat n° 3 : Les dépenses fiscales relatives au logement sont nombreuses, pour un coût élevé de 15 Md€ en 2022. Elles ne sont en majorité ni bornées dans le temps, ni systématiquement évaluées par l’administration.
 
@@ -927,7 +876,6 @@ Encadré 7 : La proposition de statut de propriétaire bailleur
 
 <!-- p. 45 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 33 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Le secteur de l’immobilier a repris à son compte la proposition émise par la Fédération française du bâtiment (FFB) de créer un statut fiscal du propriétaire bailleur privé, selon une forme juridique encore imprécise, en remplacement de l’ensemble des dépenses fiscales en faveur de l’investissement locatif, permettant l’amortissement du prix d’acquisition. Ce statut est proposé en contrepartie d’un plafonnement de loyers et de ressources, sur le modèle des dispositifs de défiscalisation pour le logement intermédiaire en zone tendue, type Pinel. Ce statut représenterait un coût budgétaire compris entre 3,8 et 4,2 Md€26 à sa mise en place selon les acteurs du secteur. Il engagerait toutefois les pouvoirs publics dans la durée pour des montants croissants et peu prévisibles.
 
@@ -943,7 +891,6 @@ Jusqu’en 1965, la France taxait les loyers « implicites » des propriétaires
 
 <!-- p. 46 -->
 <!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Dans une note publiée en décembre 201627, partant du constat que la fiscalité du logement favorisait le statut du propriétaire occupant, freinait la mobilité géographique en taxant lourdement les transactions et pénalisait les jeunes générations qui aspiraient à ce statut, France Stratégie proposait de simplifier la fiscalité du patrimoine immobilier, soit en supprimant la taxation des revenus locatifs et en refondant la taxe foncière, soit en supprimant la taxe foncière et en taxant les loyers implicites des propriétaires occupant. Elle proposait, en outre, de supprimer les droits de mutation à titre onéreux.
 
@@ -955,7 +902,6 @@ Toutefois, les inconvénients de la taxation des loyers imputés semblent l’em
 
 <!-- p. 47 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 35 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Le CPO consacrera prochainement à cette question qui revient de manière récurrente dans le débat public une note d’analyse technique qui dressera un état des lieux au regard des exemples étrangers.
 
@@ -967,7 +913,6 @@ La difficulté d’évaluer les dépenses fiscales est liée à une problématiq
 
 <!-- p. 48 -->
 <!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Les données relatives au marché immobilier sont également parcellaires et limitées. Les loyers ne sont connus que par les enquêtes « Loyers et charges » de l’Insee et par des enquêtes ponctuelles réalisées depuis 2015 par l’Observatoire des loyers, mais dans l’attente de la mise en place de la base dite GMBI32, il n’existe pas de source statistique détaillant les loyers à un niveau géographique fin. S’agissant des transactions, la base de référence DVF33 est incomplète car, en France hexagonale, elle ne couvre pas l’Alsace-Moselle ; un travail technique devrait être conduit entre la DGFiP et notamment l’établissement public d’exploitation du livre foncier informatisé (EPELFI), sous tutelle du ministère de la justice, auquel est historiquement rattaché le plan cadastral de ce territoire, pour pouvoir assurer l’exhaustivité de cette source statistique, qui devrait également faire l’objet d’une expertise approfondie pour en améliorer la qualité. Sur la vacance enfin, les bases FIDELI et FILOCOM présentent des divergences qui ne sont pas explicables.
 
@@ -983,7 +928,6 @@ Une expertise de certaines sources fiscales existantes relatives au logement, en
 
 <!-- p. 49 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 37 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 - dans quels délais ces données sont-elles disponibles ? sur quel pas de temps ?
 - le processus de collecte des données est-il bien documenté ? existe-t-il des contrôles qualité au moment de la collecte ?
@@ -1004,7 +948,6 @@ L’approche en « cycle de vie » du logement peut être croisée avec une appr
 
 <!-- p. 50 -->
 <!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 principaux. Le parc public, qui est géré directement par l’Etat ou les collectivités, n’est pas concerné par la fiscalité du logement, ou à un degré mineur. Le parc privé regroupe l’ensemble des logements dont le prix (à l’acquisition) ou le loyer (à la location) résultent d’un rapport entre offre disponible et demande solvable. Le parc social, enfin, désigne les logements qui appartiennent à des opérateurs particuliers, organismes d’habitation à loyer modéré (HLM) ou équivalents. Les loyers y sont encadrés et l’accès au parc est déterminé par les ressources du ménage. La réduction de loyer moyenne y était d’environ 225 € par mois en 2020. Le taux de rotation y est plus faible que dans le parc privé et a tendance à diminuer : s’il était de 10 % en 2011, il est de 8 % en 2020.
 
@@ -1020,7 +963,6 @@ Ces parcs voient coexister différents statuts d’occupation du logement qui d�
 
 <!-- p. 51 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 39 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 En 2022, il y avait en France pour les résidences principales 17,7 millions de propriétaires occupants, dont un tiers d’accédants (6,3 millions), et 13,3 millions de locataires, dont 5,6 millions dans le parc social et 800 000 logés à titre gratuit. La proportion de propriétaires est en légère augmentation depuis les années 1990, avec environ 46 % du parc de logements en 2022 contre 44 % en 1992, contre respectivement 34 % et 36 % pour les locataires. Les parts respectives des locataires du parc social (environ 15 %) et des résidences secondaires (environ 10 %) restent quant à elles stables sur les trente dernières années40.
 
@@ -1032,7 +974,6 @@ Certains individus possèdent plus d’un logement. Ces multipropriétaires sont
 
 <!-- p. 52 -->
 <!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 6 : Nombre de logements selon le niveau de vie (2021)
 
@@ -1060,7 +1001,6 @@ L’analyse des caractéristiques socio-économiques des propriétaires et locat
 
 <!-- p. 53 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 41 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 7 : Taux de détention de la résidence principale par classe d’âge (1986-2021)
 
@@ -1106,7 +1046,6 @@ En ce sens, la fiscalité du logement reflète les inégalités de situation, de
 
 <!-- p. 54 -->
 <!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Constat n° 4 : La fiscalité du logement repose majoritairement sur le propriétaire qui est plus souvent un couple, de 50 ans ou plus. Ces propriétaires sont en moyenne plus aisés que les locataires.
 
@@ -1114,10 +1053,8 @@ Toutefois, le redevable n’est pas nécessairement celui qui supporte la fiscal
 
 On constate en revanche une augmentation importante, depuis vingt ans, du poids du logement dans les revenus des ménages, ces derniers ayant moins progressé que les prix des logements47. Ce taux d’effort est supérieur chez les ménages modestes et les primo-accédants. Selon l’Insee, le taux d’effort net48 des ménages moyen est de 18 %. Il est plus élevé chez les locataires du parc privé (28 %), les accédants à la propriété (27 %) et les locataires du parc social (24 %). Dans tous les cas, le taux d’effort est négativement corrélé avec le niveau de vie : plus un ménage est aisé, plus son taux d’effort net en pourcentage du revenu disponible des ménages est faible. Les écarts sont même très importants : chez les propriétaires accédants, 57,1 % pour le 1er quartile contre 23 % pour le quatrième ; pour les locataires du parc privé, respectivement 41,8 % et 19,5 % ; pour les locataires du parc social, 28,7 % et 15 % ; pour les propriétaires non accédants, 21,7 % et 6,8 %.
 
-###### Tableau n° 3 : Taux d’effort des ménages selon le statut d’occupation et le quartile de revenus, après aides au logement (2020)
-
 <!-- tableau id=p054-t526 pages=54-55 -->
-Tableau n° 3 :  Taux d’effort des ménages selon le statut d’occupation et le quartile de revenus, après aides au logement (2020)
+- **Titre** : Tableau n° 3 :  Taux d’effort des ménages selon le statut d’occupation et le quartile de revenus, après aides au logement (2020)
 
 | En % | Quartile de revenu | Taux d'effort (en %) après aides au logement | Part des taxes en % du revenu |
 | --- | --- | --- | --- |
@@ -1141,17 +1078,14 @@ Tableau n° 3 :  Taux d’effort des ménages selon le statut d’occupation et 
 
 <!-- p. 55 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 43 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 <!-- p. 54 -->
 <!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 [^45]: 45 G. Fack, « Pourquoi les ménages à bas revenus paient-ils des loyers de plus en plus élevés ? », Économie et statistique, 2005 46 Une étude de Davidoff et Leigh en 2013 avait démontré que la hausse de DMTO était supportée par les vendeurs, si bien qu’elle faisait baisser les prix de l’immobilier. 47 J. Friggit, « Prix de l’immobilier d’habitation sur le long terme », IGEDD, octobre 2023. 48 C’est-à-dire après prise en compte des aides au logement.
 
 <!-- p. 55 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 43 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Source : Chiffres clés du logement – édition 2022, SDES.
 
@@ -1161,7 +1095,6 @@ Constat n° 5 : La fiscalité du logement représente une faible part du coût d
 
 <!-- p. 56 -->
 <!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ### B - Des collectivités territoriales toujours premières bénéficiaires, mais dans une moindre proportion qu’auparavant
 
@@ -1173,7 +1106,6 @@ Source : CPO.
 
 <!-- p. 57 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 45 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 La part de la fiscalité du logement dans le panier fiscal des collectivités a toutefois été réduite ces dernières années. Avec la réforme de la taxe d’habitation (cf. encadré), les prélèvements sur le logement sont passés de 42 % des ressources fiscales des collectivités en 2020 à 29 % en 2021. Cependant, il convient de remarquer que l’exposition à la réforme de la taxe d’habitation est différente selon les communes. Si en moyenne les foyers au sein d’une commune acquittaient environ 2,36 % de leurs revenus en taxe d’habitation, 25 % des communes avaient un effort des foyers représentant en moyenne 1,25 % de leurs revenus en taxe d’habitation et 25 % d’entre elles avaient un effort de 3,53 % de leurs revenus. La dispersion de cet effort dépendait notamment de la taille des unités urbaines, mais également de leur répartition géographique.
 
@@ -1194,7 +1126,6 @@ L’incidence de cette réforme a été différenciée en fonction des échelons
 
 <!-- p. 58 -->
 <!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 9 : Part de la fiscalité du logement dans les produits fiscaux des collectivités territoriales et par niveau de collectivités en 2021 (en %)
 
@@ -1228,7 +1159,6 @@ L’étude de l’IPP50 consacrée à la réforme de la taxe d’habitation à l
 
 <!-- p. 59 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 47 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 l’assiette de certaines impositions. Au-delà de leurs effets négatifs sur les politiques de la mobilité résidentielle et professionnelle (cf. chap. II), les DMTO, très dynamiques sur longue période, constituent néanmoins une ressource fiscale difficilement prévisible, à l’évolution contrastée selon les territoires et largement soumise à des retournements cycliques et à des chocs économiques annuels. Au regard des missions sociales contra-cycliques des départements à qui ils sont principalement affectés, qui exigent une plus grande stabilité des financements, la Cour des comptes avait ainsi proposé de transformer les DMTO en imposition nationale, affectée au bloc communal, en la répartissant en fonction des charges et non plus de la localisation des transactions immobilières51.
 
@@ -1246,7 +1176,6 @@ La participation des employeurs à l’effort de construction (PEEC), est couram
 
 <!-- p. 60 -->
 <!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Cette ressource est affectée au groupe Action Logement qui, à travers sa filiale Action Logement Services (ALS), en assure la collecte et l’utilise principalement pour la construction et la réhabilitation des logements sociaux. Pour le présent rapport, elle est assimilée à un prélèvement fiscal, bien qu’en comptabilité nationale elle soit regardée comme un prélèvement obligatoire ayant la nature d’une recette non fiscale. Le Fonds national des aides au logement (FNAL), instauré en 1977, est également financé par une cotisation des employeurs, pour 2,6 Md€ en 2021. C’est lorsque le taux est passé de 0,1 % de la masse salariale à 0,5 %, en 1991, que le « 1 % Logement » a été réduit en contrepartie. Autrefois financé en partie par la PEEC, le FNAL a vu ses circuits budgétaires rationalisés en 2022. Ses recettes, prélevées par les Urssaf, lui permettent de financer exclusivement des aides individuelles au logement. Du point de vue juridique et de la comptabilité nationale, la contribution au FNAL est bien considérée comme une imposition de toute nature52.
 
@@ -1266,7 +1195,6 @@ Dans l’immense majorité des cas européens, voire de l’OCDE, les impôts r�
 
 <!-- p. 61 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 49 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 - Les pays où les collectivités peuvent copiloter les taux de fiscalité foncière, l’administration centrale fixant en général un corridor d’imposition : Finlande, République tchèque, Espagne ; dans les pays fédéraux comme l’Allemagne, ou à dévolution comme le Royaume-Uni, ce copilotage fait intervenir différents échelons de collectivités ;
 
@@ -1282,7 +1210,6 @@ Avec la réforme de la TH, les pouvoirs de taux des impositions locales ont sign
 
 <!-- p. 62 -->
 <!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ## III - Les disparités territoriales croissantes en matière de fiscalité du logement appellent des aménagements
 
@@ -1298,7 +1225,6 @@ Ce profil régressif de la taxe foncière est dû à la conjonction de deux phé
 
 <!-- p. 63 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 51 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 10 : Taux d’imposition du patrimoine immobilier des ménages par millième de patrimoine immobilier brut
 
@@ -1308,7 +1234,6 @@ Il est également très différent en fonction de la zone géographique concern�
 
 <!-- p. 64 -->
 <!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 11 : Taux d’effort des ménages imposables en région parisienne, par lieu de résidence
 
@@ -1318,7 +1243,6 @@ Selon cette même étude, le taux d’imposition des logements varie de manière
 
 <!-- p. 65 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 53 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Constat n° 8 : La fiscalité foncière en France présente un profil régressif en fonction du niveau de vie des propriétaires, les patrimoines immobiliers les plus importants se situant dans les localités aux taux de taxe foncière plus faibles.
 
@@ -1330,7 +1254,6 @@ Depuis les années 1970, les écarts entre VLC et valeur locative réelle en Fra
 
 <!-- p. 66 -->
 <!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Surtout, la méthode de calcul même des VLC, c’est-à-dire les règles procédurales appliquées aux données estimées du niveau des loyers par zone, fondée sur une notation censée refléter l’état du bien et des aménités qu’il propose, tend à favoriser des zones aujourd’hui riches. Ainsi, pour Paris, qui présentait dans les années 1970 un habitat ancien dégradé, l’absence de révision des VLC n’a pas permis de prendre en compte les rénovations importantes intervenues depuis lors. À l’inverse, un département comme la Seine-Saint-Denis, où les grands ensembles étaient alors vus comme le parangon de la modernité, a une note plus basse, correspondant à un habitat de meilleure qualité (cf. cartes suivantes), ce qui alourdit la charge fiscale des contribuables qui y résident. L’augmentation des taxes foncières, tirée par la revalorisation nationale annuelle des bases des VLC en fonction de l'indice des prix à la consommation harmonisé, ne réduit pas cet écart.
 
@@ -1338,7 +1261,6 @@ Surtout, la méthode de calcul même des VLC, c’est-à-dire les règles procé
 
 <!-- p. 67 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 55 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Image n° 1 : Distribution des moyennes de notations VLC en France et en Île-de-France (2022)
 
@@ -1356,7 +1278,6 @@ La valeur locative cadastrale fait l’objet d’un calcul incrémental complexe
 
 <!-- p. 68 -->
 <!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Les VLC ont été actualisées en 1980 au niveau départemental, puis uniquement au niveau national au moyen d’un coefficient d’actualisation forfaitaire unique fixé chaque année. Depuis la loi de finances pour 2018, ce coefficient se réfère à l’indice des prix à la consommation harmonisé (IPCH) publié par l’Insee au mois de novembre précédant la taxation. En 2023, le coefficient de revalorisation forfaitaire a été fixé à 1,071, soit une hausse forfaitaire de 7,1 % de la base de calcul des propriétés bâties et non bâties (hors locaux professionnels).
 
@@ -1372,7 +1293,6 @@ Les valeurs locatives cadastrales doivent être revues depuis plusieurs années.
 
 <!-- p. 69 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 57 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 En parallèle, la révision des bases locatives cadastrales des locaux professionnels et commerciaux, décidée en 2010, a été mise en œuvre en sept ans : de nouveaux paramètres d’évaluation ont été définis pour les 3,6 millions de locaux concernés, accompagnés de mécanismes atténuateurs évitant une trop grande déstabilisation des contributions acquittées. Sur le modèle de la réforme des locaux professionnels, une nouvelle révision des valeurs locatives cadastrales des locaux d’habitation a été enclenchée par la loi de finances pour 2020, mais la réforme a été reportée de 2026 à 2028 par la loi de finances pour 202358 ce qui, selon la Cour, « fragilise les fondements des taxes foncières et nuit à l’équité de traitement entre contribuables »59. Les autres pays européens rencontrent des difficultés similaires pour réviser leurs bases cadastrales. Les contraintes d’acceptabilité, du fait de l’augmentation de la charge fiscale des contribuables, ont conduit le Danemark et l’Irlande à ne prendre en compte que graduellement les valeurs révisées, en parallèle d’une refonte globale de la propriété immobilière prévoyant la baisse concomitante des taux. En Allemagne, la révision a été plusieurs fois différée ; dans sa dernière mouture, elle prévoit dès 2025 une obligation de mise à jour de l’assiette sur la base de la valeur marchande des biens au 1er janvier 2022. Le rapport rendu lors de l’expérimentation de 2014-2015 permet de dégager trois principes majeurs pour une telle révision :
 
@@ -1386,7 +1306,6 @@ Les orientations retenues pour la révision des VLC ne semblent toutefois pas po
 
 <!-- p. 70 -->
 <!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 16 : Pistes de réflexion pour le choix d’une assiette foncière
 
@@ -1406,7 +1325,6 @@ Or, la suppression de la taxe d’habitation sur les résidences principales, qu
 
 <!-- p. 71 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 59 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 L’option de la taxation à la valeur vénale ne saurait cependant être complètement écartée, sauf à ce que des travaux techniques approfondis aient conclu à son absence de faisabilité ou à la supériorité objective de la taxation à la valeur locative. Les progrès accomplis par la DGFiP dans la déclaration préremplie de l’impôt sur le revenu et dans la fiabilisation des données physiques relatives aux biens immobiliers laissent entrevoir la possibilité pour l’administration fiscale de mener cette révision d’ampleur. Il faudrait toutefois, soit que les données DVF soient généralisées sur l’ensemble du territoire français (cf. supra), y compris DROM-COM, après expertise et fiabilisation, et associées à des règles cohérentes, soit que l’administration fiscale s’approprie un outil comme les modèles de valorisation automatisée des biens (dits « AVM ») permettant d’estimer les valeurs foncières, vénales ou locatives (cf. encadré).
 
@@ -1420,7 +1338,6 @@ Les modèles de valorisation automatisée des biens immobiliers, souvent décrit
 
 <!-- p. 72 -->
 <!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Les AVM présentent trois avantages principaux : leurs estimations, fondées sur les transactions observées, reflètent la réalité du marché immobilier ; leur précision et par voie de conséquence leur marge d’erreur, peuvent être mesurées ; les estimations réalisées peuvent être mises à jour facilement et à moindre coût. Toutefois, le fonctionnement interne complexe des AVM peut les rendre peu transparents. Par ailleurs, leur utilisation dépend de bases de données sur les transactions immobilières à la fois de bonne qualité et représentatives du marché immobilier.
 
@@ -1432,7 +1349,6 @@ Si la procédure de révision des bases cadastrales tend à conforter la taxatio
 
 <!-- p. 73 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 61 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Une méthodologie prenant davantage en compte le prix du terrain par rapport au bâti a été développée par l’Agence nationale pour l’information sur le logement (ANIL). Elle s’appuie sur une base de données recensant les loyers de plus de 7 millions de logements et des indicateurs permettant d’estimer, à l’échelle d’une commune, les loyers (charges comprises) par m2, selon la localisation et le type de bien immobilier ; il en résulte une estimation du prix des loyers par zone homogène, dont l’actualisation est plus aisée que celle des VLC actuelles.
 
@@ -1446,7 +1362,6 @@ L’existence de plusieurs zonages, permettant d’identifier la tension entre o
 
 <!-- p. 74 -->
 <!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 18 : Les zonages de la politique du logement en France
 
@@ -1462,12 +1377,9 @@ Trois principaux zonages existent : le zonage dit 123, le zonage dit ABC, et le 
 
 <!-- p. 75 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 63 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
-
-###### Tableau n° 4 : Éligibilité selon le zonage des dépenses fiscales liées à l’investissement immobilier
 
 <!-- tableau id=p075-t212 pages=75 -->
-Tableau n° 4 : Éligibilité selon le zonage des dépenses fiscales liées à l’investissement immobilier
+- **Titre** : Tableau n° 4 : Éligibilité selon le zonage des dépenses fiscales liées à l’investissement immobilier
 
 | Dispositif | A | A bis | B1 | B2 | C |
 | --- | --- | --- | --- | --- | --- |
@@ -1480,9 +1392,9 @@ Tableau n° 4 : Éligibilité selon le zonage des dépenses fiscales liées à l
 | Louer Abordable |  |  |  |  |  |
 | PTZ |  |  |  |  |  |
 | Denormandie |  |  |  |  |  |
-<!-- /tableau -->
 
-Note de lecture : en grisé si le dispositif est éligible dans la zone concernée, en blanc dans le cas contraire Source : CPO.
+- **Lecture** : en grisé si le dispositif est éligible dans la zone concernée, en blanc dans le cas contraire Source : CPO.
+<!-- /tableau -->
 
 Ces zonages sont peu cohérents par rapport aux territoires, et entre eux. Ils sont mis à jour de manière irrégulière, en 2005 et sur un territoire restreint pour le zonage 123, en 2022 de manière très partielle pour le zonage ABC. La coexistence de plusieurs notions de « zones tendues » est source de complexité : 3 669 communes, pourtant tendues, étaient exclues du décret n° 2013-392 et n’étaient donc pas concernées par la TLV.
 
@@ -1492,7 +1404,6 @@ Source : CPO
 
 <!-- p. 76 -->
 <!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 L’extension du décret TLV intervenue en 2023, portant le nombre de communes soumises à la TLV de 1 138 (11,7 millions de logements en 2019 dont 0,8 million vacants) à 3 697 (16,4 millions de logements dont 1,1 million vacants), n’a toutefois pas permis de résoudre toutes les incohérences entre zonage ABC et zonage TLV. Certaines communes classées A, comme Rambouillet ou Fontainebleau, sont hors du champ de la TLV. C’est le cas également d’une grande partie du Genevois français. Dans ces territoires, les communes ont la possibilité d’instituer la taxe d’habitation sur les logements vacants depuis plus de deux ans (THLV), appliquée aux cas de vacance volontaire.
 
@@ -1502,7 +1413,6 @@ Les effets de ces dispositifs sur la remise sur le marché des logements vacants
 
 <!-- p. 77 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 65 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 12 : Les taux de vacance de courte et longue durée selon la zone de tension (2011-2019)
 
@@ -1514,7 +1424,6 @@ Pour renforcer l’impact de la TLV dans la lutte contre la vacance, il pourrait
 
 <!-- p. 78 -->
 <!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Recommandation n° 4 : Étendre la liste des communes soumises à la taxe sur les logements vacants (TLV) en excluant les territoires en déprise et supprimer la possibilité pour les communes et établissements publics de coopération intercommunale (EPCI) d’instituer la taxe d’habitation sur les logements vacants (THLV).
 
@@ -1528,7 +1437,6 @@ En revanche, la fusion entre les taxes sur les logements vacants et la THRS semb
 
 <!-- p. 79 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 67 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 # Chapitre II – Une plus grande neutralité fiscale, gage d’efficacité et de cohérence de la politique publique du logement
 
@@ -1546,7 +1454,6 @@ La politique publique du logement vise à l’origine à fournir à chacun un lo
 
 <!-- p. 80 -->
 <!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Dans le cadre du présent rapport, on peut distinguer au sens strict trois objectifs principaux de la politique publique du logement, à savoir permettre :
 
@@ -1572,7 +1479,6 @@ Du fait de ses caractéristiques propres, le logement et son marché ne respecte
 
 <!-- p. 81 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 69 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Ces différents segments de l’immobilier interagissent à des degrés divers, mais de manière territorialisée, si bien que les prix diffèrent largement selon les caractéristiques des territoires : les aménités et la densité du bâti, mais également le niveau de vie médian de la population, la densité d’emploi et le pourcentage de catégories socio-professionnelles favorisées dans la commune. Ces différences peuvent jouer au sein même des communes, suivant les caractéristiques du bien, son emplacement et le moment de la vente. Les zones les plus chères pour l’acquisition d’un logement sont également les plus chères pour la location (cf. cartes A et B).
 
@@ -1584,7 +1490,6 @@ Source : IGN, ministère de l’économie et des finances.
 
 <!-- p. 82 -->
 <!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Les périodes de recul ou de « crise » de l’immobilier sont largement influencées par la conjoncture économique, tant le marché du logement dépend d’autres marchés, comme ceux du travail et du crédit, avec lesquels il est en interaction constante. À court terme, les projets immobiliers des ménages sont conditionnés par leurs anticipations de revenus. À plus long terme, l’évolution de la localisation des emplois agit sur les zones d’habitation, bien que la numérisation de l’économie et l’augmentation du télétravail puissent nuancer cet état de fait.
 
@@ -1596,7 +1501,6 @@ Le marché « bâtiments-travaux publics », ou « BTP », est en situation de c
 
 <!-- p. 83 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 71 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Constat n° 10 : Compte tenu de la rigidité du marché français du logement, la hausse des taux d’intérêt s’est traduite jusqu’à présent par une baisse limitée des prix et beaucoup plus forte des transactions. L’activité du secteur du BTP résiste néanmoins à ce stade grâce aux chantiers lancés avant 2022, au dynamisme des rénovations et à la baisse de l’impôt sur les sociétés et des impôts de production.
 
@@ -1612,7 +1516,6 @@ Partant du constat que les besoins en construction sont mal connus, le Conseil n
 
 <!-- p. 84 -->
 <!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Image n° 4 : Représentation simplifiée des interactions des différents marchés avec le marché de l’immobilier
 
@@ -1628,7 +1531,6 @@ Plusieurs dispositifs fiscaux vont à l’encontre de l’objectif de permettre,
 
 <!-- p. 85 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 73 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Au-delà, certains dispositifs qui visent à favoriser l’accession à la propriété peuvent avoir des effets ambigus : c’est le cas du prêt à taux zéro (PTZ). Prêt sans intérêt consenti par une banque aux termes d’une convention passée avec l’État, il permet de couvrir une partie du coût de l’accès à la propriété, en échange depuis 2005 d’un crédit d’impôt sur les sociétés en faveur de l’établissement bancaire, pour un coût de 877 M€ en 2022 et de 783 M€ en 2023. Existant selon trois tranches et ouvert sous conditions de ressources, il aide davantage les revenus inférieurs. Ce dispositif a connu des modifications importantes depuis sa création en 1995, notamment au regard de la localisation des logements éligibles, traduisant une hésitation : sa suppression pour les logements neufs dans les zones détendues, prévue pour 2019, a ainsi été annulée avant même d’avoir reçu un début d’application.
 
@@ -1638,7 +1540,6 @@ Au regard de ses différents objectifs, l’efficacité de ce dispositif n’est
 
 <!-- p. 86 -->
 <!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Dans un contexte de hausse des taux, l’effet déclencheur du PTZ pourrait être plus élevé que celui relevé dans les études réalisées avant 2022. Les taux d’aide sont en effet fortement liés au niveau des taux d’intérêt de marché. Ils étaient ainsi au plus bas au 1er trimestre 2022 (entre 1,9 % et 7,6 %). Ils avaient sensiblement doublé au 2e trimestre 2023 (entre 4,1 % et 15,7 %) sous l’effet de la remontée des taux directeurs de la BCE. L’augmentation de l’avantage financier du PTZ a ainsi compensé partiellement l’impact de la hausse des taux sur le pouvoir d’achat immobilier pour les primo-accédants qui en bénéficient.
 
@@ -1652,7 +1553,6 @@ La fiscalité du logement et les dispositifs incitatifs qui y sont attachés ont
 
 <!-- p. 87 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 75 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 La suppression de la taxe d’habitation aurait aussi été répercutée dans les prix de l’immobilier, à l’achat comme à la location, mais de manière limitée.
 
@@ -1668,7 +1568,6 @@ Les dépenses fiscales liées à l’investissement locatif peuvent également a
 
 <!-- p. 88 -->
 <!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Il a été modifié et recentré à quatre reprises depuis 2016. En parallèle de la mise en place à partir du 1er janvier 2023 de la dégressivité des déductions d’impôt pour le Pinel classique85, les conditions précédentes du Pinel continuent de s’appliquer pour les quartiers de politique de la ville, dits « QPV », et les logements qui respectent des critères de qualité et de performance énergétique, au sein du « Pinel + ».
 
@@ -1684,7 +1583,6 @@ D’après le PLF 2024, le dispositif du Pinel ne devrait pas être reconduit ap
 
 <!-- p. 89 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 77 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Recommandation n° 5 : Confirmer la non-reconduction du dispositif « Pinel » et l’absence de dispositif équivalent en remplacement.
 
@@ -1692,10 +1590,8 @@ D’après le PLF 2024, le dispositif du Pinel ne devrait pas être reconduit ap
 
 L’un des objectifs de la politique publique du logement est de développer l’offre du secteur du logement social. Ce dernier, du fait de sa classification de « service d’intérêt économique général » (SIEG), bénéficie d’un régime spécifique favorable, les trois principales dépenses concernées représentant en 2022 un coût d’environ 3,2 Md€ (cf. tableau).
 
-###### Tableau n° 5 : Les trois principales dépenses fiscales en faveur du logement social
-
 <!-- tableau id=p089-t462 pages=89 -->
-Tableau n° 5 : Les trois principales dépenses fiscales en faveur du logement social
+- **Titre** : Tableau n° 5 : Les trois principales dépenses fiscales en faveur du logement social
 
 | Numéro | Intitulé de la dépense fiscale | Réalisation 2022 (Md€) |
 | --- | --- | --- |
@@ -1704,15 +1600,13 @@ Tableau n° 5 : Les trois principales dépenses fiscales en faveur du logement s
 |  | lorsqu’ils relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain |  |
 | 730210 | Taux de 10 % dans le secteur du logement locatif social pour les opérations qui ne sont pas éligibles au | 1,0 |
 |  | taux réduit de 5,5 % |  |
+
+- **Note** : Le coût des taux réduits de TVA est estimé à un montant double du coût pour l’État présenté dans le PLF 2024, compte tenu de l’affectation de la moitié de la TVA aux collectivités territoriales et aux administrations de sécurité sociale.
+- **Source** : CPO.
 <!-- /tableau -->
-
-Note : Le coût des taux réduits de TVA est estimé à un montant double du coût pour l’État présenté dans le PLF 2024, compte tenu de l’affectation de la moitié de la TVA aux collectivités territoriales et aux administrations de sécurité sociale.
-
-Source : CPO.
 
 <!-- p. 90 -->
 <!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 La Cour des comptes avait déjà eu l’occasion de noter la faible efficacité de dépenses fiscales en faveur du logement social89. Les dispositifs qu’elle recommandait de supprimer ont été maintenus. Ainsi, l’exonération d’IS pour les organismes de logement social, au coût de près d’1 Md€90, n’apparaît pas liée à l’effort en faveur du développement de l’offre sociale et favorise les organismes aux résultats élevés, qui construisent peu ou hébergent des ménages en moyenne plus aisés.
 
@@ -1724,7 +1618,6 @@ Les taux réduits de TVA dans le secteur du logement social, sur les acquisition
 
 <!-- p. 91 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 79 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 13 : Évolution du nombre de logements sociaux en France et réforme des taux de TVA (2012-2022)
 
@@ -1738,7 +1631,6 @@ Au-delà des objectifs stricts de la politique du logement, l’efficacité de l
 
 <!-- p. 92 -->
 <!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ### A - Répondre aux inégalités liées au logement passe davantage par une sécurisation des recettes que par une modification de la fiscalité
 
@@ -1756,7 +1648,6 @@ L’IFI est un impôt déclaratif et progressif auquel sont assujetties les pers
 
 <!-- p. 93 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 81 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 L’ISF connaissait une vingtaine de dépenses fiscales, excluant de son assiette les biens professionnels, les objets d’art et d’antiquité ainsi que les investissements dans les PME. Il faisait en outre l’objet d’un plafonnement. D’après les dernières conclusions de France Stratégie96, la suppression de l’ISF a réduit le nombre de départs à l’étranger de foyers résidents en France. L’institution de l’IFI n’aurait pour sa part pas conduit, entre 2018 et 2021, à une baisse de l’investissement immobilier. Le coût budgétaire de cette réforme représenterait toutefois 4,5 Md€ en 202297. Ce type d’imposition du patrimoine est minoritaire en Europe, où la taxation de la richesse nette concerne davantage les entreprises (Allemagne, Belgique, Italie par exemple). Il existe toutefois en Espagne, avec une assiette plus étroite et des taux plus élevés qu’en France, ainsi qu’en Suisse et en Norvège, où les assiettes sont très larges98 et les taux bas et faiblement progressifs.
 
@@ -1768,7 +1659,6 @@ L’acceptation de ces prélèvements suppose, en revanche, qu’ils soient acqu
 
 <!-- p. 94 -->
 <!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ### B - La réorientation des dispositifs fiscaux pour lutter contre l’artificialisation des sols est utile mais non- suffisante
 
@@ -1780,7 +1670,6 @@ En premier lieu, il est nécessaire de mieux prendre en compte les effets artifi
 
 <!-- p. 95 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 83 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Graphique n° 14 : Répartition des PTZ selon une grille de densité, comparée à l’artificialisation des sols
 
@@ -1802,7 +1691,6 @@ Il est toutefois étonnant d’avoir choisi d’exclure du champ du PTZ les prim
 
 <!-- p. 96 -->
 <!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### Recommandation n° 6 : Ouvrir à nouveau le prêt à taux zéro (PTZ) au logement ancien avec travaux dans les zones tendues pour le rendre plus cohérent avec les enjeux environnementaux.
 
@@ -1816,7 +1704,6 @@ En second lieu, comme la lutte contre l’artificialisation des sols passe par l
 
 <!-- p. 97 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 85 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 24 : Le sous-peuplement en France
 
@@ -1828,7 +1715,6 @@ De même, la taxation de la sous-densité n’est pas non plus entièrement effi
 
 <!-- p. 98 -->
 <!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Encadré 25 : Le versement pour sous-densité
 
@@ -1846,7 +1732,6 @@ Enfin, les modalités récemment mises en place pour renchérir le coût des ré
 
 <!-- p. 99 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 87 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ### C - La rénovation énergétique des logements doit mobiliser avant tout l’outil réglementaire et les aides budgétaires ciblées
 
@@ -1865,7 +1750,6 @@ L’outil fiscal est peu utilisé en Europe pour le financement de la rénovatio
 
 <!-- p. 100 -->
 <!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 L’Italie a mis en place un dispositif original de crédit transférable appelé « super bonus », permettant aux ménages de céder leur crédit d’impôt à des entreprises, mais pour une déresponsabilisation forte sur le montant des travaux (le taux de prise en charge pouvant atteindre 110 %) et une fraude importante. Les autres pays européens ont davantage recours à des dispositifs non-fiscaux : contrats de performance énergétique, aides budgétaires directes, normes et outil réglementaire.
 
@@ -1879,7 +1763,6 @@ Pour compléter la fiscalité, d’autres outils existent, bien que leur efficac
 
 <!-- p. 101 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 89 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 de recourir à la fiscalité existante pour encourager la rénovation du bâti, par une hausse des droits de mutation ou de la taxe foncière, ne sont pas satisfaisantes. D’une part, instaurer ce type de « malus incitatif », en taxant davantage le bien énergivore pour pousser son propriétaire à le rénover, nécessiterait d’augmenter significativement les DMTO ou la TFPB117 et se heurterait vraisemblablement à une opposition sociale forte. D’autre part, ce type de modulation dépend des DPE, qui ne sont pour l’instant ni fiables, ni généralisés118.
 
@@ -1891,7 +1774,6 @@ En outre, la coexistence de plusieurs taux réduits de TVA en faveur de l’amé
 
 <!-- p. 102 -->
 <!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 ###### rénovation énergétique. Enfin, le CPO a déjà eu l’occasion de rappeler que les dépenses fiscales liées à la TVA ne sont pas des outils efficaces pour relever les défis socio-économiques et environnementaux120.
 
@@ -1907,7 +1789,6 @@ De manière générale, doivent en priorité être actionnés des leviers extra-
 
 <!-- p. 103 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 91 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Constat n° 15 : Pour permettre l’atteinte de la norme « bâtiment basse consommation » ou équivalent pour les logements d’ici 2050, l’outil fiscal n’est pas le levier le plus efficient par rapport aux aides budgétaires ciblées, aux mesures réglementaires et à une politique visant à lever les obstacles à la rénovation énergétique.
 
@@ -1923,7 +1804,6 @@ Cette neutralité implique, en premier lieu, de taxer davantage la détention de
 
 <!-- p. 104 -->
 <!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Les droits de mutation à titre onéreux en France présentent des avantages significatifs pour les finances publiques. L’assiette fiscale est aisée à définir et à mesurer et peut difficilement faire l’objet de sous-déclaration. Leur coût de collecte est réduit pour les pouvoirs publics, qui le délèguent aux notaires (cf. supra). Ils sont enfin relativement bien acceptés par la population.
 
@@ -1941,7 +1821,6 @@ La France se distingue par une fiscalité lourde sur les transactions de biens i
 
 <!-- p. 105 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 93 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 - droits différenciés selon qu’il s’agit de la résidence principale ou non : Italie par exemple ;
 - déductions fiscales sur les droits de mutation par une exonération totale ou partielle en-dessous d’un certain seuil (Israël, Australie pour les primo-accédants) ,
@@ -1957,7 +1836,6 @@ Il existe ainsi un consensus assez large sur la nécessité de réduire les DMTO
 
 <!-- p. 106 -->
 <!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 La bascule des droits de mutation vers la taxe foncière, de manière progressive et en préservant les ressources des collectivités territoriales, a déjà été proposée par le CPO en 2018. Elle nécessiterait une compensation par l’État des pertes fiscales pour les départements et une réflexion plus globale sur les circuits de financement des collectivités, qui pourrait par ailleurs permettre de fournir aux départements des recettes plus stables et moins liées au cycle immobilier (cf. chap. I).
 
@@ -1973,7 +1851,6 @@ Recommandation n° 8 : Une fois le lien rétabli entre l’assiette de la taxe f
 
 <!-- p. 107 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 95 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 limiter les effets de rétention, tout en renforçant la lutte contre l’artificialisation des sols.
 
@@ -1985,7 +1862,6 @@ Pour les autres biens immobiliers, plusieurs mécanismes d’abattement pour dur
 
 <!-- p. 108 -->
 <!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 C’est le cas également pour les plus-values sur les terrains nus rendus constructibles. Ce type de terrain prend soudainement de la valeur du fait d’une décision administrative de modification du plan local d’urbanisme : alors qu’une terre agricole vaut en moyenne 1 €/m2, ce prix n’est quasiment jamais inférieur à 50 €/m2 pour un terrain à bâtir. Si le régime fiscal complexe qui s’applique aux plus-values peut alors représenter plus de la moitié du montant (cf. encadré), un nombre significatif d’abattements viennent de fait réduire la charge fiscale, en fonction de la durée de détention (cf. graphique).
 
@@ -2003,7 +1879,6 @@ La taxation des plus-values de cession sur terrains nus devenus constructibles d
 
 <!-- p. 109 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 97 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 - Les prélèvements sociaux et fiscaux applicables de droit aux plus-values immobilières : impôt sur le revenu (19 %) ; prélèvements sociaux dont CSG (17,2 %). La plus-value en est exonérée partiellement à partir de la 6e année de détention, et totalement à partir de la 22e et de la 30e année de détention respectivement.
 
@@ -2041,7 +1916,6 @@ Source : CPO.
 
 <!-- p. 110 -->
 <!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Pour éviter les comportements de rétention foncière issus de ce système, il serait possible de revoir le régime fiscal des plus-values immobilières dans une logique de neutralisation dans le temps. Tous les abattements pour durée de détention seraient remplacés par la prise en compte de l’évolution des prix de la construction et des travaux d’amélioration réalisés par le propriétaire.
 
@@ -2057,12 +1931,9 @@ Enfin, les différents statuts d’occupation des logements pourraient être ég
 
 <!-- p. 111 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 99 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
-
-###### Tableau n° 6 : Imposition des régimes de location vide et meublée au titre des revenus locatifs
 
 <!-- tableau id=p111-t339 pages=111 -->
-Tableau n° 6 : Imposition des régimes de location vide et meublée au titre des revenus locatifs
+- **Titre** : Tableau n° 6 : Imposition des régimes de location vide et meublée au titre des revenus locatifs
 
 | Régime | Location vide › Micro-foncier (loyers inférieurs à 15 000 € par an) ou foncier réel | - Location meublée › Loueur en meublé non professionnel (LMNP) ›<br>- régime micro-BIC : chiffre d’affaires | Location meublée › Loueur en meublé professionnel (LMP) › Régime réel (normal ou simplifié) |
 | --- | --- | --- | --- |
@@ -2079,15 +1950,14 @@ Tableau n° 6 : Imposition des régimes de location vide et meublée au titre de
 | ›› Taux IR | Taux marginal d’imposition |  |  |
 | ›› Taux prélèvements sociaux |  |  | 35 %143 |
 | › | 17,2 % |  |  |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 [^142]: 142 Hors intérêts d’emprunt, et dans la limite de 10 700 €. 143 Au titre des cotisations sociales dues pour la sécurité sociale des indépendants (SSI).
 
 <!-- p. 112 -->
 <!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Cette distinction, qui est une particularité française en Europe144, apparaît largement datée. La différence de régime fiscal est peu lisible, avec une différence d’abattement entre la location vide (30 %) et la location meublée (50 %) qui est trop importante pour couvrir l’ameublement. Le double privilège dont disposent les revenus des meublés de tourisme par rapport aux locations nues, au titre du régime des BIC et du fait de l’abattement majoré de 71 %, héritage du XIXe siècle où la location meublée était principalement composée de chambres d’hôtel, ne se comprend plus. Il tend à encourager la location meublée de courte durée, donc à réduire le nombre de biens disponibles sur le marché du logement et éventuellement la mobilité résidentielle. Du reste, cet avantage s’applique, dans le cas du régime micro-BIC, à un seuil de revenus élevé pour une activité non-professionnelle145. Pour un particulier, alors que le choix du régime réel permettrait d’inciter à l’amélioration du bien146, l’incitation en faveur du micro-BIC limite aussi la rénovation du parc. Enfin, ces différences de régimes représentent un coût significatif pour les finances publiques : le régime micro-BIC applicable aux LMNP est responsable d’un manque à gagner d’au moins 330 M€ par an147.
 
@@ -2099,14 +1969,11 @@ Dans un premier temps, il s’agirait de mettre fin aux conditions favorables po
 
 <!-- p. 113 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 101 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Dans un second temps, après avoir mené une étude d’impact, prévoir une unification des différents systèmes autour de deux régimes (cf. tableau récapitulatif) : d’une part, le régime micro-foncier dans lequel le seuil maximal pourrait être conservé à 15 000 € et la différence d’abattement pourrait être réduite à 10 points (30 % pour la location vide, 40 % pour la location meublée), avant de mettre fin à la distinction entre location nue et location meublée ; d’autre part, le régime réel, permettant l’imputation des charges selon le régime de droit commun.
 
-###### Tableau n° 7 : Réforme de la fiscalité des revenus locatifs autour de deux régimes, unifiés pour la location vide et meublée
-
 <!-- tableau id=p113-t387 pages=113 -->
-Tableau n° 7 : Réforme de la fiscalité des revenus locatifs autour de deux régimes, unifiés pour la location vide et meublée
+- **Titre** : Tableau n° 7 : Réforme de la fiscalité des revenus locatifs autour de deux régimes, unifiés pour la location vide et meublée
 
 | Revenus locatifs bruts | Micro-foncier › Inférieurs à 15 000 € par an › 30 % (éventuellement 40 % pour un meublé) | Réel › Supérieurs à 15 000 € par an › Charges déductibles standard › Déficit foncier imputable (hors |
 | --- | --- | --- |
@@ -2116,9 +1983,9 @@ Tableau n° 7 : Réforme de la fiscalité des revenus locatifs autour de deux r�
 | › |  | revenu global dans la limite de |
 |  |  | 10 700 € |
 | › Amortissement | Frais de notaires, travaux et ameublement |  |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 ###### Recommandation n° 10 : Rapprocher et unifier à terme les régimes fiscaux de la location meublée et de la location nue.
 
@@ -2126,7 +1993,6 @@ Source : CPO.
 
 <!-- p. 114 -->
 <!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 # Conclusion
 
@@ -2142,6 +2008,5 @@ La part de l’acquisition serait réduite, du fait de la baisse, voire de la su
 
 <!-- p. 115 -->
 <!-- entete-page: POUR UNE FISCALITÉ DU LOGEMENT PLUS COHÉRENTE 103 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Pour une fiscalité du logement plus cohérente - décembre 2023 Conseil des prélèvements obligatoires -->
 
 Le CPO rappelle qu’il serait nécessaire, pour une réforme de cette ampleur, de lisser ses effets dans le temps et de ménager la possibilité d’appliquer une clause d’antériorité pour prendre en compte la situation légitime de particuliers ayant effectué un investissement sous l’empire d’un précédent régime fiscal.

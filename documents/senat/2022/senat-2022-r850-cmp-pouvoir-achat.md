@@ -1138,7 +1138,7 @@ V bis (nouveau). – À l’article L. 3345-3 du code du travail, les mots : « 
 V ter (nouveau). – L’article L. 3345-4 du code du travail est ainsi modifié :
 
 <!-- tableau id=p041-t387 pages=41 -->
-1° Après le premier alinéa, il est inséré un alinéa ainsi rédigé :
+- **Titre** : 1° Après le premier alinéa, il est inséré un alinéa ainsi rédigé :
 
 |  |  |  |  | « Le délai mentionné | au premier alinéa ne peut |
 | --- | --- | --- | --- | --- | --- |

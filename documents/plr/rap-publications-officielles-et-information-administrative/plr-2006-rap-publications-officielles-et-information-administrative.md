@@ -123,10 +123,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## RECETTES CONSTATÉES
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p008-t187 pages=8 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -142,10 +140,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux recettes de fonctionnement |  | 170 537 304 | 161 853 134 | -8 684 170 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p008-t400 pages=8 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- | --- |
@@ -176,7 +172,7 @@ Totaux recettes nettes y.c. FDC et ADP 171 181 902 161 863 686 -9 318 216 L’ex
 Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces légales obligatoires) ne se sont pas réalisées, ceci est dû notamment au changement de mode de tarification dans le cadre et la saisie du nombre de lignes facturées (-50%) en lien avec le numérisation de cette publication. Les produits exceptionnels (7,7 millions d’euros) correspondent à 3,3 millions d’euros de produits ayant un caractère non renouvelable (remboursement de TVA de la SACI-JO notamment) et à 4,4 millions d’euros de produits courants dont l’imputation n’a pu être identifiée avant la clôture de l’exercice (produits d’annonces, frais de port…). Globalement la réalisation 2006 (161,8 millions d’euros) est en diminution de 8,7 millions d’euros sur les recettes estimées (170,5 millions d’euros).
 
 <!-- tableau id=p009-t261 pages=9 -->
-TABLEAU DES RECETTES
+- **Titre** : TABLEAU DES RECETTES
 
 | n° de compte | LIBELLE compte 70.00 | Réel 2005 (constaté) | LFI 2005 | LFI 2006 | Réel 2006 (encaissements) |
 | --- | --- | --- | --- | --- | --- |
@@ -227,10 +223,8 @@ TABLEAU DES RECETTES
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p010-t537 pages=10 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme et section | Autorisations d’engagement › Exécution 2005 | Autorisations d’engagement › Exécution 2006 | Crédits de paiement › Exécution 2005 | Crédits de paiement › Exécution 2006 |
 | --- | --- | --- | --- | --- |
@@ -238,10 +232,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation |  | 130 980 562 |  | 125 964 661 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p010-t652 pages=10 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme et section | Autorisations d’engagement › Exécution 2005 | Autorisations d’engagement › Exécution 2006 | Crédits de paiement › Exécution 2005 | Crédits de paiement › Exécution 2006 |
 | --- | --- | --- | --- | --- |
@@ -270,10 +262,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## PRÉSENTATION DES CRÉDITS CONSOMMÉS SELON LA NOMENCLATURE COMPTABLE
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p012-t245 pages=12 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -291,10 +281,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation | 130 980 562 | 125 964 661 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p012-t470 pages=12 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -363,10 +351,8 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -384,10 +370,8 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 | Totaux y.c. FDC et ADP ouverts | 58 203 739 | 115 346 273 | 173 550 012 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t520 pages=18 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -410,10 +394,8 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -423,10 +405,8 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 | Totaux hors résultat d’exploitation et variation du fonds de roulement |  | 130 980 562 | 7 528 794 | 138 509 356 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t434 pages=19 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- | --- |
@@ -441,10 +421,8 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 
 ## PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-## SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p020-t252 pages=20 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -460,10 +438,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP prévus |  | 158 931 544 | 130 980 562 |  | 158 931 544 | 125 964 661 |
 <!-- /tableau -->
 
-## SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p020-t490 pages=20 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -475,10 +451,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- p. 21 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 621 Journaux officiels 21 -->
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p021-t237 pages=21 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -492,10 +466,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p022-t274 pages=22 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -507,10 +479,8 @@ ARRÊTÉS DE REPORT
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p023-t236 pages=23 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -564,10 +534,8 @@ Commentaires techniques : Des avancées marquantes en matière de saisie à la s
 
 - progression quantitative également en ce qui concerne les MAPA (marchés à procédures allégées). Toutefois, deux importants projets d’automatisation de la saisie des données et de leur traitement (SOLON pour le Journal Officiel « Lois et décrets » et WALDECK pour les publications concernant les associations) ont connu certains retards de calendrier par suite des difficultés de mise en place de nouvelles procédures dans les ministères intéressés. La cible fixée de 95 % de taux de saisie à la source pour 2008 reste cependant visée pour cet indicateur, qui devrait être abandonné en 2009.
 
-## INDICATEUR 1.2 : Délai moyen de traitement d’une demande de publication d’une annonce.
-
 <!-- tableau id=p025-t477 pages=25 -->
-INDICATEUR 1.2 : Délai moyen de traitement d’une demande de publication d’une annonce.
+- **Titre** : INDICATEUR 1.2 : Délai moyen de traitement d’une demande de publication d’une annonce.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -576,10 +544,8 @@ INDICATEUR 1.2 : Délai moyen de traitement d’une demande de publication d’u
 
 Commentaires techniques : La cible étant atteinte et même dépassée dès 2006, la disparition de cet indicateur a été prévue pour 2007. A sa place est suivi le pourcentage d’annonces (au BOAMP) paraissant en moins de 5 jours, alors que le délai légal à respecter est de 6 jours, ce critère semblant plus révélateur de la volonté de performance de la DJO.
 
-## INDICATEUR 1.3 : Coût moyen de traitement de la page publiée.
-
 <!-- tableau id=p025-t622 pages=25 -->
-INDICATEUR 1.3 : Coût moyen de traitement de la page publiée.
+- **Titre** : INDICATEUR 1.3 : Coût moyen de traitement de la page publiée.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -595,10 +561,8 @@ Commentaires techniques : Cet indicateur permet de suivre le coût des textes é
 
 Objectif rattaché à l’action n° 02 : Diffusion des données.
 
-## INDICATEUR 2.1 : nombre de visiteurs uniques sur les sites
-
 <!-- tableau id=p026-t220 pages=26 -->
-INDICATEUR 2.1 : nombre de visiteurs uniques sur les sites
+- **Titre** : INDICATEUR 2.1 : nombre de visiteurs uniques sur les sites
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,10 +572,8 @@ INDICATEUR 2.1 : nombre de visiteurs uniques sur les sites
 
 Commentaires techniques : La réalisation pour 2006 dépasse les prévisions et tend à montrer l’intérêt trouvé par le public à ces deux sites. Pour 2007, la DJO a proposé en conséquence de faire évoluer cet indicateur, en rapportant le nombre de visiteurs au coût du site, ce qui permet un éclairage économique complémentaire.
 
-## INDICATEUR 2.2 : satisfaction des visiteurs des sites
-
 <!-- tableau id=p026-t374 pages=26 -->
-INDICATEUR 2.2 : satisfaction des visiteurs des sites
+- **Titre** : INDICATEUR 2.2 : satisfaction des visiteurs des sites
 
 | Site Legifrance | Unité › % | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -620,10 +582,8 @@ INDICATEUR 2.2 : satisfaction des visiteurs des sites
 
 Commentaires techniques : Pour le site Légifrance, cet indicateur n’est pas suivi. En effet, le comité de service public de la diffusion du droit par l’internet (SPDDI) considère, au vu de la spécialité de Légifrance, service public de diffusion gratuite du droit sur internet, qu’une enquête de satisfaction n’aboutirait pas à des éléments significatifs et propose plutôt de retenir des chiffres exhaustifs sur l’ampleur quantitative du service.
 
-## INDICATEUR 2.3 : nombre de publications diffusées
-
 <!-- tableau id=p026-t527 pages=26 -->
-INDICATEUR 2.3 : nombre de publications diffusées
+- **Titre** : INDICATEUR 2.3 : nombre de publications diffusées
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -632,10 +592,8 @@ INDICATEUR 2.3 : nombre de publications diffusées
 
 Commentaires techniques : A partir de 2006 a été mis en place un accord de diffusion avec la Direction de la Documentation Française. Les difficultés liées à la mise en place de cette réorganisation des modalités de diffusion, conjuguées avec l’engouement du public pour les services en ligne gratuits, expliquent la baisse en réalisation sur 2006, par rapport à 2005. Le suivi de cet indicateur à partir de 2007 ne semble plus pertinent au niveau de  la DJO.
 
-## INDICATEUR 2.4 : nombre d’abonnés aux éditions législatives et réglementaire.
-
 <!-- tableau id=p026-t692 pages=26 -->
-INDICATEUR 2.4 : nombre d’abonnés aux éditions législatives et réglementaire.
+- **Titre** : INDICATEUR 2.4 : nombre d’abonnés aux éditions législatives et réglementaire.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -647,10 +605,8 @@ Commentaires techniques : Le suivi de cet indicateur à partir de 2007 ne semble
 <!-- p. 27 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Journaux officiels 27 -->
 
-## INDICATEUR 2.5 : coût de diffusion.
-
 <!-- tableau id=p027-t154 pages=27 -->
-INDICATEUR 2.5 : coût de diffusion.
+- **Titre** : INDICATEUR 2.5 : coût de diffusion.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +617,8 @@ Commentaires techniques : Cet indicateur fait état du coût global de fabricati
 
 Objectif rattaché à l’action n° 03 : Soutien technique, administratif et commercial.
 
-## INDICATEUR 3.1 : Coût global de soutien.
-
 <!-- tableau id=p027-t373 pages=27 -->
-INDICATEUR 3.1 : Coût global de soutien.
+- **Titre** : INDICATEUR 3.1 : Coût global de soutien.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -676,10 +630,8 @@ Commentaires techniques : Cet indicateur reprend l’ensemble des coûts des ser
 <!-- p. 28 -->
 <!-- entete-page: 28 Journaux officiels Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-# JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p028-t127 pages=28 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -701,10 +653,8 @@ JUSTIFICATION AU PREMIER EURO
 
 A fin 2006, les effectifs réalisés à la Direction des Journaux officiels s’établissent à 565 ETPT toutes catégories d’emplois confondues (hors CDD, étudiants et apprentis).
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p028-t509 pages=28 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -712,9 +662,9 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 | 02 | Diffusion des données | 294 |  | 256 |
 | 03 | Soutien technique, administratif et commercial | 147 |  | 162 |
 | Totaux |  | 574 |  | 565 |
-<!-- /tableau -->
 
-NB : Les chiffres ci-dessus n’incluent pas les CDD, étudiants et apprentis, non intégrés dans le plafond d’emplois au PLF 2006 mais pris en compte dans le plafond d’emplois du PLF 2007. Compte tenu des CDD, étudiants et apprentis, la réalisation est de 586 ETPT, à comparer à une prévision de 619 ETPT. Suite aux préconisations de l’audit de la société de conseil CSC mené en 2005, les services financiers et comptables ont été réorganisés conduisant  à répartir les effectifs au sein de deux entités : les services financiers et le service budget gestion économique et pilotage.
+- **Note** : Les chiffres ci-dessus n’incluent pas les CDD, étudiants et apprentis, non intégrés dans le plafond d’emplois au PLF 2006 mais pris en compte dans le plafond d’emplois du PLF 2007. Compte tenu des CDD, étudiants et apprentis, la réalisation est de 586 ETPT, à comparer à une prévision de 619 ETPT. Suite aux préconisations de l’audit de la société de conseil CSC mené en 2005, les services financiers et comptables ont été réorganisés conduisant à répartir les effectifs au sein de deux entités : les services financiers et le service budget gestion économique et pilotage.
+<!-- /tableau -->
 
 ## ÉLÉMENTS SALARIAUX
 
@@ -728,10 +678,8 @@ b) autres éléments financiers : Le principe de l’adhésion aux régimes de r
 <!-- p. 30 -->
 <!-- entete-page: 30 Journaux officiels Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t170 pages=30 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -764,10 +712,8 @@ Les CP consommés en 2006 pour couvrir des engagements juridiques antérieurs à
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Intégration et édition des données
-
 <!-- tableau id=p031-t204 pages=31 -->
-ACTION n° 01 : Intégration et édition des données
+- **Titre** : ACTION n° 01 : Intégration et édition des données
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -777,10 +723,8 @@ ACTION n° 01 : Intégration et édition des données
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p031-t376 pages=31 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › En LFI | Autorisations d’engagement › consommées | Crédits de paiement › En LFI | Crédits de paiement › consommés |
 | --- | --- | --- | --- | --- |
@@ -799,10 +743,8 @@ Les crédits d’équipement de cette action ont couvert, conformément à la pr
 <!-- p. 32 -->
 <!-- entete-page: 32 Journaux officiels Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## ACTION n° 02 : Diffusion des données
-
 <!-- tableau id=p032-t173 pages=32 -->
-ACTION n° 02 : Diffusion des données
+- **Titre** : ACTION n° 02 : Diffusion des données
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -812,10 +754,8 @@ ACTION n° 02 : Diffusion des données
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p032-t346 pages=32 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › En LFI | Autorisations d’engagement › consommées | Crédits de paiement › En LFI | Crédits de paiement › consommés |
 | --- | --- | --- | --- | --- |
@@ -834,10 +774,8 @@ Les dépenses d’investissement  (482 959 € en AE et 2 538 343 € en CP) ont
 <!-- p. 33 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 621 Journaux officiels 33 -->
 
-## ACTION n° 03 : Soutien technique, administratif et commercial
-
 <!-- tableau id=p033-t173 pages=33 -->
-ACTION n° 03 : Soutien technique, administratif et commercial
+- **Titre** : ACTION n° 03 : Soutien technique, administratif et commercial
 
 | (y.c. FDC et ADP) | Prévision › Dépenses de personnel | Prévision › Autres dépenses | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -847,10 +785,8 @@ ACTION n° 03 : Soutien technique, administratif et commercial
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p033-t346 pages=33 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › En LFI | Autorisations d’engagement › consommées | Crédits de paiement › En LFI | Crédits de paiement › consommés |
 | --- | --- | --- | --- | --- |

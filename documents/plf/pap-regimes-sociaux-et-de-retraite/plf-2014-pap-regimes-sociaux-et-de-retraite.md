@@ -122,32 +122,30 @@ L’État doit cependant s’assurer de la bonne gestion des différents disposi
 
 ### ÉVOLUTION DES CRÉDITS POUR 2014
 
-### RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
-
-<!-- tableau id=p008-t654 pages=8 unite="(en millions d’euros)" -->
-RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+<!-- tableau id=p008-t654 pages=8 -->
+- **Titre** : RAPPEL DE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2013 (*) | LPFP 2014 (*) | LPFP 2015 (*) |
 | --- | --- | --- | --- |
 | Plafond des crédits de paiement | 6 543 | 6 755 | 6 842 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Régimes sociaux et de retraite 9 -->
 
-### PLAFONDS DE LA MISSION
-
-<!-- tableau id=p009-t147 pages=9 unite="(en millions d’euros)" -->
-PLAFONDS DE LA MISSION
+<!-- tableau id=p009-t147 pages=9 -->
+- **Titre** : PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | PLF 2014 au format LPFP (1) (*) | PLF 2014 (*) | PLF 2014 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement |  | 6 534 | 6 534 |
 | Plafond des crédits de paiement | 6 630 | 6 534 | 6 534 |
 
-* hors contributions de l’État au CAS Pensions
+- **Note** : * hors contributions de l’État au CAS Pensions
 <!-- /tableau -->
 
 (1) Ce montant correspond aux autorisations de crédits pour 2014 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques.
@@ -156,10 +154,8 @@ PLAFONDS DE LA MISSION
 
 ### OBJECTIF : Optimiser la gestion des régimes
 
-### Indicateur : Coût unitaire d’une primo liquidation de pensions de retraite
-
 <!-- tableau id=p009-t361 pages=9 -->
-Indicateur : Coût unitaire d’une primo liquidation de pensions de retraite
+- **Titre** : Indicateur : Coût unitaire d’une primo liquidation de pensions de retraite
 
 | Sous-indicateur | Unité | 2010 | 2011 | 2012 | Prévision 2013 actualisées | Prévision 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -298,7 +294,7 @@ Cet accord renvoie par ailleurs la réforme du congé de fin d'activité à un a
 ### INDICATEUR 1.1 : Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p016-t620 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -327,7 +323,7 @@ La caisse de prévoyance et de retraite du personnel de la SNCF est un organisme
 ### INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p017-t490 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -374,7 +370,7 @@ La liquidation d’une pension se déroule en trois temps : reconstitution de la
 ### INDICATEUR 2.3 : Taux de récupération des "indus"
 
 <!-- tableau id=p018-t398 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -406,7 +402,7 @@ La Caisse de retraites du personnel de la RATP est un organisme de sécurité so
 ### INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p019-t148 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -450,7 +446,7 @@ L’augmentation du coût unitaire d’une primo liquidation est essentiellement
 ### INDICATEUR 3.3 : Taux de récupération des "indus"
 
 <!-- tableau id=p019-t701 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -482,10 +478,8 @@ Le montant des indus récupérés en 2012 (39 389 euros) est le double de celui 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -495,10 +489,8 @@ Le montant des indus récupérés en 2012 (39 389 euros) est le double de celui 
 | Total |  | 4 152 039 599 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t413 pages=21 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -513,10 +505,8 @@ Le montant des indus récupérés en 2012 (39 389 euros) est le double de celui 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
@@ -526,10 +516,8 @@ Le montant des indus récupérés en 2012 (39 389 euros) est le double de celui 
 | Total |  | 4 184 360 969 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t413 pages=22 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- |
@@ -542,10 +530,8 @@ Le montant des indus récupérés en 2012 (39 389 euros) est le double de celui 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 198 Régimes sociaux et de retraite des transports terrestres 23 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -560,10 +546,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p024-t221 pages=24 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,10 +557,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  |  | 4 152 039 599 | 4 152 039 599 |  | 4 152 039 599 | 4 152 039 599 |
 <!-- /tableau -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p024-t386 pages=24 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2013 | PLF 2014 |
 | --- | --- | --- |
@@ -593,10 +575,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2013
-
 <!-- tableau id=p025-t196 pages=25 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2013
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2013
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
@@ -645,10 +625,8 @@ au-delà de 2016 sur AE nouvelles en 2014
 
 Totaux 4 152 039 599 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p025-t529 pages=25 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -663,7 +641,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 ### ACTION n° 03 Régime de retraite du personnel de la SNCF
 
 <!-- tableau id=p026-t213 pages=26 -->
-81 %
+- **Titre** : 81 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -688,7 +666,7 @@ Ses ressources se composent des cotisations des salariés et de l’employeur et
 <!-- /tableau -->
 
 <!-- tableau id=p026-t718 pages=26 -->
-Le rapport entre les années validées et les années cotisées s’établit en 2012 à :
+- **Titre** : Le rapport entre les années validées et les années cotisées s’établit en 2012 à :
 
 |  |  |
 | --- | --- |
@@ -703,7 +681,7 @@ Le rapport entre les années validées et les années cotisées s’établit en 
 <!-- entete-page: PLF 2014 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 <!-- tableau id=p027-t143 pages=27 -->
-Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2012 :
+- **Titre** : Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2012 :
 
 |  |  |
 | --- | --- |
@@ -725,7 +703,7 @@ La durée moyenne d'activité comprend l’ancien service militaire. Les donnée
 La justification au premier euro d’une subvention à un régime de retraite démographiquement déficitaire, comme celui de la SNCF, se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens qui y sont consacrés par le budget de l’État. Les éléments présentés ci-dessous ont, à ce stade de l’année et de la préparation du budget 2014 de la caisse, un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État.
 
 <!-- tableau id=p027-t488 pages=27 -->
-Compte de résultat de la caisse de prévoyance et de retraite de la SNCF - Partie vieillesse
+- **Titre** : Compte de résultat de la caisse de prévoyance et de retraite de la SNCF - Partie vieillesse
 
 | CHARGES | Prévisions 2013 | PLF 2014 | PRODUITS | Prévisions 2013 | PLF 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -748,7 +726,7 @@ Le régime comptait environ 278 800 pensionnés affiliés au 31 décembre 2012 (
 ### ACTION n° 04 Régime de retraite du personnel de la RATP
 
 <!-- tableau id=p028-t159 pages=28 -->
-15,3 %
+- **Titre** : 15,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -773,7 +751,7 @@ Les ressources de la caisse se composent des cotisations des salariés et de l�
 <!-- /tableau -->
 
 <!-- tableau id=p028-t569 pages=28 -->
-Le rapport entre les années validées et les années cotisées s’établit en 2012 à :
+- **Titre** : Le rapport entre les années validées et les années cotisées s’établit en 2012 à :
 
 |  |  |
 | --- | --- |
@@ -783,7 +761,7 @@ Le rapport entre les années validées et les années cotisées s’établit en 
 <!-- /tableau -->
 
 <!-- tableau id=p028-t656 pages=28 -->
-(*) dont bonifications propres au régime de retraite RATP Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2012 :
+- **Titre** : (*) dont bonifications propres au régime de retraite RATP Le rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension est le suivant pour 2012 :
 
 |  |  |
 | --- | --- |
@@ -797,10 +775,8 @@ La durée moyenne d’activité est égale à la durée moyenne d’années coti
 <!-- p. 29 -->
 <!-- entete-page: PLF 2014 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t149 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -812,7 +788,7 @@ La durée moyenne d’activité est égale à la durée moyenne d’années coti
 La justification au premier euro d’une subvention à un régime de retraite démographiquement déficitaire, comme celui de la RATP, se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens qui y sont consacrés par le budget de l’État. Les éléments présentés ci-dessous ont, à ce stade de l’année et de la préparation du budget 2014 de la caisse, un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État au régime de retraite.
 
 <!-- tableau id=p029-t350 pages=29 -->
-Compte de résultat de la caisse de retraite et de prévoyance de la RATP - Partie vieillesse
+- **Titre** : Compte de résultat de la caisse de retraite et de prévoyance de la RATP - Partie vieillesse
 
 |  | Prévisions 2013 | PLF 2014 |  | Prévisions 2013 | PLF 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -825,7 +801,7 @@ Compte de résultat de la caisse de retraite et de prévoyance de la RATP - Part
 Le régime contribue au financement du mécanisme de compensation inter-régime généralisée. Les charges de gestion sont encadrées par la convention d’objectifs et de gestion. Le régime comptait 47 750 pensionnés affiliés au 31 décembre 2012 (environ 47 800 au 31 décembre 2011) pour près de 42 300 cotisants (près de 43 150 au 31 décembre 2011). ACTION n° 05 Autres régimes
 
 <!-- tableau id=p029-t595 pages=29 -->
-3,7 %
+- **Titre** : 3,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -846,10 +822,8 @@ L’État subventionne, par ailleurs, deux dispositifs d’aide au départ à la
 <!-- p. 30 -->
 <!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t149 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -953,10 +927,8 @@ Par ailleurs, l’ENIM développe une action sanitaire et sociale en direction d
 
 L’ENIM est enfin en charge du recouvrement des cotisations des marins et armateurs.
 
-### Indicateurs de contexte (source : ENIM)
-
 <!-- tableau id=p035-t234 pages=35 -->
-Indicateurs de contexte (source : ENIM)
+- **Titre** : Indicateurs de contexte (source : ENIM)
 
 | Situation des effectifs | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -969,7 +941,7 @@ Indicateurs de contexte (source : ENIM)
 ### Présentation de la branche vieillesse (source : ENIM)
 
 <!-- tableau id=p035-t384 pages=35 -->
-Rapport nombre de marins en activité/nombre de pensionnés (y compris réversions)
+- **Titre** : Rapport nombre de marins en activité/nombre de pensionnés (y compris réversions)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -998,7 +970,7 @@ Les prévisions relatives au nombre de pensions ont été établies en tenant co
 <!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 <!-- tableau id=p036-t129 pages=36 -->
-Caisse de retraites des marins: flux des pensions de droit direct concédées
+- **Titre** : Caisse de retraites des marins: flux des pensions de droit direct concédées
 
 | Années | Nombre de pensions concédées de droit direct | dont pensions spéciales* › Nombre | dont pensions spéciales* › Soit en proportion du total | Âge moyen de départ à la retraite |
 | --- | --- | --- | --- | --- |
@@ -1014,10 +986,8 @@ Caisse de retraites des marins: flux des pensions de droit direct concédées
 
 Le montant des engagements portés par l’ENIM au 31 décembre 2012, c’est-à-dire le montant des pensions (en euros constants) à payer dans l’hypothèse où cesserait toute cotisation, et donc tout droit nouveau à cette date, est estimé à 27,8 milliards d’euros. Le taux d’actualisation appliqué est de 0,35 %  (taux de rendement de l’OATi 2029 au 31/12/2012).
 
-### Rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension
-
 <!-- tableau id=p036-t398 pages=36 -->
-Rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension
+- **Titre** : Rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension
 
 | Année de liquidation de la retraite | Durée moyenne (en années) retenue à la liquidation de la pension (1) | Durée moyenne (en années) de service de la pension (2) | Ratio (1) / (2) |
 | --- | --- | --- | --- |
@@ -1111,7 +1081,7 @@ La diminution des dépenses de personnel permet de compenser la baisse prévisib
 ### INDICATEUR 1.2 : Dépenses de gestion pour 1 € de pension
 
 <!-- tableau id=p039-t246 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,7 +1103,7 @@ Les prévisions de dépenses des pensions ont été estimées sur la base des te
 ### INDICATEUR 1.3 : Taux de recouvrement « global »
 
 <!-- tableau id=p039-t519 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,10 +1128,8 @@ Mode de calcul : le taux de recouvrement (à 3 mois et à 1 an) est apprécié p
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t254 pages=40 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1169,10 +1137,8 @@ Mode de calcul : le taux de recouvrement (à 3 mois et à 1 an) est apprécié p
 | Total |  | 10 788 170 | 814 709 373 | 825 497 543 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t380 pages=40 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1185,10 +1151,8 @@ Mode de calcul : le taux de recouvrement (à 3 mois et à 1 an) est apprécié p
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t255 pages=41 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1197,10 +1161,8 @@ Mode de calcul : le taux de recouvrement (à 3 mois et à 1 an) est apprécié p
 | Total |  | 11 782 000 | 828 218 000 | 840 000 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p041-t393 pages=41 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | Prévisions FDC et ADP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1212,10 +1174,8 @@ Mode de calcul : le taux de recouvrement (à 3 mois et à 1 an) est apprécié p
 <!-- p. 42 -->
 <!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p042-t237 pages=42 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1231,10 +1191,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p043-t221 pages=43 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,20 +1203,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 44 -->
 <!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p044-t170 pages=44 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 |  |  | 840 000 000 | 840 000 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p044-t311 pages=44 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -1271,10 +1225,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 825 497 543 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p044-t533 pages=44 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -1286,10 +1238,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Régimes de retraite et de sécurité sociale des marins
-
 <!-- tableau id=p045-t213 pages=45 -->
-ACTION n° 01 Régimes de retraite et de sécurité sociale des marins
+- **Titre** : ACTION n° 01 Régimes de retraite et de sécurité sociale des marins
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -1309,10 +1259,8 @@ En tant que régime de retraite des marins du commerce et de la pêche, l’ENIM
 | Total | 825 497 543 | 825 497 543 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t637 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1331,10 +1279,8 @@ La décomposition de ces 10,79 M€ est la suivante :
 
 -7,36 M€ de charges de personnel ; - 1,15 M€ de dépenses informatiques ; - 1,32 M€ de dépenses de logistique ; - 0,96 M€ pour les dotations aux amortissements et provisions. Les dépenses de personnel prennent en compte une diminution en 2014 de 20 ETP sur l’ensemble des effectifs de l’ENIM, soit une baisse totale des emplois autorisés entre fin 2011 et fin 2014 de 11,3 %, ceux-ci passant de 440 ETP à 390 ETP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t266 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1402,10 +1348,8 @@ Dans le cadre de son action sanitaire et sociale, l’ENIM subventionne :
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p048-t203 pages=48 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1417,10 +1361,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p048-t405 pages=48 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1433,10 +1375,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p048-t586 pages=48 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETP |
 | --- | --- |
@@ -1467,10 +1407,8 @@ La première convention d’objectifs et de gestion (COG) 2013- 2015 de l’ENIM
 
 -l’amélioration du service rendu à l’assuré dans un cadre financier sécurisé ; - le développement de partenariats avec les autres organismes de sécurité sociale qu’il s’agisse d’un partenariat fonctionnel ou en matière informatique ; - la mise en œuvre des politiques générales de l’État (réduction des frais de gestion, lutte contre la fraude, amélioration de la performance écologique de l’ENIM).
 
-### PRÉSENTATION SOMMAIRE DE LA SECTION DE FONCTIONNEMENT DU BUDGET 2013 (PRÉVISIONS D’EXÉCUTION) ET DU PROJET DE BUDGET 2014 (À TITRE INDICATIF) DE L’ENIM
-
 <!-- tableau id=p049-t578 pages=49 -->
-PRÉSENTATION SOMMAIRE DE LA SECTION DE FONCTIONNEMENT DU BUDGET 2013 (PRÉVISIONS D’EXÉCUTION) ET DU PROJET DE BUDGET 2014 (À TITRE INDICATIF) DE L’ENIM
+- **Titre** : PRÉSENTATION SOMMAIRE DE LA SECTION DE FONCTIONNEMENT DU BUDGET 2013 (PRÉVISIONS D’EXÉCUTION) ET DU PROJET DE BUDGET 2014 (À TITRE INDICATIF) DE L’ENIM
 
 | En € | Nature des dépenses | Prévision d'exécution 2013 | Projet de budget 2014 |
 | --- | --- | --- | --- |
@@ -1506,7 +1444,7 @@ PRÉSENTATION SOMMAIRE DE LA SECTION DE FONCTIONNEMENT DU BUDGET 2013 (PRÉVISIO
 <!-- /tableau -->
 
 <!-- tableau id=p050-t390 pages=50 -->
-La ventilation prévisionnelle par branche est reprise dans les deux tableaux ci-après. Branche vieillesse
+- **Titre** : La ventilation prévisionnelle par branche est reprise dans les deux tableaux ci-après. Branche vieillesse
 
 | En M€ | Nature des dépenses | Projet de budget 2014 |
 | --- | --- | --- |
@@ -1535,10 +1473,8 @@ La part des cotisations versées par les armateurs et les salariés représente 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2014 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 51 -->
 
-#### Branche maladie (pour information)
-
 <!-- tableau id=p051-t140 pages=51 -->
-Branche maladie (pour information)
+- **Titre** : Branche maladie (pour information)
 
 | En M€ | Nature des dépenses | Projet de budget 2014 |
 | --- | --- | --- |
@@ -1562,10 +1498,9 @@ Branche maladie (pour information)
 |  | TOTAL DES RECETTES | 466 |
 <!-- /tableau -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p051-t512 pages=51 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p051-t512 pages=51 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1589,7 +1524,7 @@ Les transferts du programme 103 correspondent à la compensation par l’État d
 ### BUDGET PRÉVISIONNEL 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p052-t168 pages=52 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2012 (1) | Budget prévisionnel 2013 | Produits | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1606,7 +1541,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p052-t358 pages=52 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2012 (1) | Budget prévisionnel 2013 | Ressources | Compte financier 2012 (1) | Budget prévisionnel 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1622,8 +1557,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p052-t619 pages=52 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p052-t619 pages=52 -->
+- **Titre** : Avertissement : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1635,10 +1571,8 @@ Avertissement : Les dépenses 2013 présentées par destination n’incluent pas
 <!-- p. 53 -->
 <!-- entete-page: PLF 2014 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 53 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p053-t137 pages=53 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | LFI 2013 (2) › ETP | LFI 2013 (2) › ETPT | PLF 2014 › ETP | PLF 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1730,7 +1664,7 @@ Les prévisions de cet indicateur sont le reflet des prévisions démographiques
 ### INDICATEUR 1.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
 
 <!-- tableau id=p057-t698 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1755,7 +1689,7 @@ Les baisses conjuguées de la rémunération de la Caisse des dépôts et de la 
 ### INDICATEUR 1.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
 <!-- tableau id=p058-t246 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1787,7 +1721,7 @@ Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés 
 ### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- tableau id=p058-t685 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1819,10 +1753,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t254 pages=60 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -1837,10 +1769,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | Total |  | 1 556 752 232 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t519 pages=60 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
@@ -1860,10 +1790,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p061-t255 pages=61 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
@@ -1878,10 +1806,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 | Total |  | 1 518 927 830 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p061-t520 pages=61 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
@@ -1899,10 +1825,8 @@ Dans le cadre des mesures prises par les deux régimes afin de maîtriser leurs 
 <!-- p. 62 -->
 <!-- entete-page: 62 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p062-t237 pages=62 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Demandées pour 2014 | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Demandés pour 2014 |
 | --- | --- | --- | --- | --- |
@@ -1916,10 +1840,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p063-t221 pages=63 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,20 +1858,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- p. 64 -->
 <!-- entete-page: 64 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p064-t170 pages=64 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 (RAP 2012) | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Engagements sur années antérieures non couverts par des paiements au 31/12/2012 y.c. travaux de fin de gestion postérieurs au RAP 2012 | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › AE LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › CP LFI 2013 + reports 2012 vers 2013 + prévision de FDC et ADP | ESTIMATION DES RESTES À PAYER AU 31/12/2013 › Évaluation des engagements non couverts par des paiements au 31/12/2013 |
 | --- | --- | --- | --- | --- |
 | 63 000 |  | 1 519 077 830 | 1 519 077 830 |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p064-t311 pages=64 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
@@ -1962,10 +1880,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 1 556 752 232 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
-
 <!-- tableau id=p064-t533 pages=64 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
 | CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
@@ -2012,7 +1928,7 @@ La justification au premier euro d’une subvention à un régime de retraite d�
 <!-- entete-page: 66 Régimes de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p066-t128 pages=66 -->
-Compte de résultat du régime de retraite des mines en M€
+- **Titre** : Compte de résultat du régime de retraite des mines en M€
 
 |  | Prévision 2013 | PLF 2014 |  | Prévision 2013 | PLF 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2035,7 +1951,7 @@ La décroissance des effectifs de pensionnés découle de l’extinction de 15 2
 Ces prestations légales (pensions) sont complétées par les prestations extralégales servies par le régime principalement constituées d’une aide à domicile. Les hypothèses retenues pour 2014 conduisent à fixer l’enveloppe prévisionnelle à 27 M€ équivalente à 2013. ACTION n° 02 Régime de retraite de la SEITA
 
 <!-- tableau id=p066-t506 pages=66 -->
-10,8 %
+- **Titre** : 10,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -2056,10 +1972,8 @@ La gestion opérationnelle du régime de retraite de la SEITA est confiée à l�
 <!-- p. 67 -->
 <!-- entete-page: PLF 2014 Régimes de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 67 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t149 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2070,10 +1984,8 @@ La gestion opérationnelle du régime de retraite de la SEITA est confiée à l�
 
 La justification au premier euro d’une subvention à un régime de retraite démographiquement déficitaire, comme celui de la SEITA, se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens qui y sont consacrés par le budget de l’État.
 
-### Compte de résultat du régime de retraite de la SEITA
-
 <!-- tableau id=p067-t308 pages=67 -->
-Compte de résultat du régime de retraite de la SEITA
+- **Titre** : Compte de résultat du régime de retraite de la SEITA
 
 | CHARGES en M€ | PLF 2013 | PLF 2014 | PRODUITS en M€ | PLF 2013 | PLF 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2085,7 +1997,7 @@ Compte de résultat du régime de retraite de la SEITA
 ### ACTION n° 03 Caisse des retraites de l’Imprimerie nationale
 
 <!-- tableau id=p067-t438 pages=67 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -2106,7 +2018,7 @@ La participation de l’État au régime de retraite de l’Imprimerie nationale
 ### ACTION n° 04 Caisse des retraites des régies ferroviaires d’outre-mer
 
 <!-- tableau id=p067-t746 pages=67 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |
@@ -2128,7 +2040,7 @@ La participation de l’État au régime de retraite des régies ferroviaires d�
 ### ACTION n° 07 Versements liés à la liquidation de l’ORTF
 
 <!-- tableau id=p068-t362 pages=68 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- |

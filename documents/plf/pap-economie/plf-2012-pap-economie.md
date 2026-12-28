@@ -35,7 +35,6 @@ errata: []
 # ÉCONOMIE
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -150,17 +149,18 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » du budget pluriannuel votés dans la loi n°2010-1645 de programmation des finances publiques pour la période 2011 à 2014 du 28 décembre 2010 (LPFP), en intégrant les conséquences du débat parlementaire sur le PLF 2011, ainsi que l’actualisation des transferts et mesures de périmètre pris en compte dans la LPFP.
 
-<!-- tableau id=p009-t376 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t376 pages=9 -->
+- **Unité** : (en millions d’euros)
+
 |  | LFI 2011 hors CAS Pensions | LPFP 2012 hors CAS Pensions | LPFP 2013 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 1 831 | 1 800 | 1 771 |
 | Plafond des crédits de paiement | 1 837 | 1 811 | 1 779 |
 <!-- /tableau -->
 
-### 2012 / PLAFONDS DE LA MISSION
-
-<!-- tableau id=p009-t500 pages=9 unite="(en millions d’euros)" -->
-2012 / PLAFONDS DE LA MISSION
+<!-- tableau id=p009-t500 pages=9 -->
+- **Titre** : 2012 / PLAFONDS DE LA MISSION
+- **Unité** : (en millions d’euros)
 
 |  | LPFP 2012 hors CAS Pensions | PLF 2012 au format LPFP (1) hors CAS Pensions | PLF 2012 (2) hors CAS Pensions | PLF 2012 |
 | --- | --- | --- | --- | --- |
@@ -235,10 +235,8 @@ La réalisation de la collecte, puis du traitement des données dans les délais
 
 ### OBJECTIF : Renforcer l’efficacité des aides aux entreprises
 
-### Indicateur 134-1.2 : Taux de pérennité à 3 ans des entreprises aidées
-
 <!-- tableau id=p012-t449 pages=12 -->
-Indicateur 134-1.2 : Taux de pérennité à 3 ans des entreprises aidées
+- **Titre** : Indicateur 134-1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 134) a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | Prévision 2012 › ≥ 10 |
 | --- | --- | --- |
@@ -247,10 +245,8 @@ Indicateur 134-1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
 ### OBJECTIF : Traiter l’enquête de recensement dans les délais qui assurent la qualité
 
-### Indicateur 220-2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
-
 <!-- tableau id=p012-t599 pages=12 -->
-Indicateur 220-2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
+- **Titre** : Indicateur 220-2.1 : Pourcentage de communes pour lesquelles l’enquête de recensement a été traitée dans les délais prescrits
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 220) | Unité | Prévision 2012 |
 | --- | --- | --- |
@@ -415,10 +411,8 @@ Dans le cadre de l’internationalisation des problématiques de consommation, c
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -441,10 +435,8 @@ Dans le cadre de l’internationalisation des problématiques de consommation, c
 <!-- p. 21 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et de l’emploi 21 -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -469,10 +461,8 @@ Dans le cadre de l’internationalisation des problématiques de consommation, c
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -495,10 +485,8 @@ Dans le cadre de l’internationalisation des problématiques de consommation, c
 <!-- p. 23 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et de l’emploi 23 -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t254 pages=23 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -521,10 +509,8 @@ Dans le cadre de l’internationalisation des problématiques de consommation, c
 <!-- p. 24 -->
 <!-- entete-page: 24 Développement des entreprises et de l’emploi Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p024-t237 pages=24 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -555,10 +541,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (73)
-
-<!-- tableau id=p025-t342 pages=25-34 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (73)
+<!-- tableau id=p025-t342 pages=25-34 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (73)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -965,10 +950,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (73)
 <!-- p. 34 -->
 <!-- entete-page: 34 Développement des entreprises et de l’emploi Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (1)
-
-<!-- tableau id=p034-t395 pages=34 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+<!-- tableau id=p034-t395 pages=34 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -980,10 +964,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 | Coût total des dépenses fiscales |  | 3 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (3)
-
-<!-- tableau id=p034-t559 pages=34-35 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
+<!-- tableau id=p034-t559 pages=34-35 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -1017,10 +1000,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
 <!-- p. 35 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 134 Développement des entreprises et de l’emploi 35 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (1)
-
-<!-- tableau id=p035-t294 pages=35 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+<!-- tableau id=p035-t294 pages=35 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -1037,10 +1019,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉT
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p036-t236 pages=36 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1452,7 +1432,7 @@ Cet objectif porte sur l’efficacité des aides aux entreprises distribuées pa
 ### INDICATEUR 1.1 : Ecart entre le taux de croissance des entreprises aidées par OSEO et celui des entreprises comparables
 
 <!-- tableau id=p052-t526 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1534,7 +1514,7 @@ Les évolutions par rapport à l’ancienne méthodologie portent principalement
 ### INDICATEUR 1.3 : Suivi des engagements du "contrat d’avenir pour la restauration" dans le cadre de la baisse de la TVA
 
 <!-- tableau id=p054-t257 pages=54 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1574,7 +1554,7 @@ Il prend en compte :
 ### INDICATEUR 2.1 : Efficience du dispositif du développement international des entreprises françaises
 
 <!-- tableau id=p055-t366 pages=55 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1603,7 +1583,7 @@ La mise en œuvre de mesures de simplifications administratives en direction des
 ### INDICATEUR 3.1 : Complexité administrative ressentie au moment de la création d’entreprise
 
 <!-- tableau id=p056-t388 pages=56 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1624,7 +1604,7 @@ La DGCCRF, avec le relais des enquêteurs en fonction dans les services déconce
 ### INDICATEUR 4.1 : Taux de suite opérationnelle des indices de pratiques anticoncurrentielles transmis aux services spécialisés (BIEC)
 
 <!-- tableau id=p057-t306 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1638,7 +1618,7 @@ L’indicateur est le taux de suite opérationnelle des indices transmis par les
 ### INDICATEUR 4.2 : Pourcentage d’enquêtes suite à plainte traitées dans le délai de 2 mois
 
 <!-- tableau id=p057-t483 pages=57 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1652,7 +1632,7 @@ Pour les dossiers d’enquête, de type « enquête sur plainte », le délai es
 ### INDICATEUR 4.3 : Temps consacré aux enquêtes rapporté au temps total travaillé (DGCCRF)
 
 <!-- tableau id=p057-t634 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1673,7 +1653,7 @@ Les trois autorités administratives indépendantes (Autorité de régulation de
 ### INDICATEUR 5.1 : Délai moyen de réponse aux demandes d’avis
 
 <!-- tableau id=p058-t403 pages=58 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1696,7 +1676,7 @@ Certains avis sont soumis à délais tandis que les autres ne sont pas encadrés
 ### INDICATEUR 5.2 : Délai de traitement des différends et plaintes
 
 <!-- tableau id=p058-t677 pages=58 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1723,10 +1703,8 @@ Le traitement de certains différends et plaintes est soumis à délais tandis q
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p060-t221 pages=60 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,10 +1723,8 @@ Le traitement de certains différends et plaintes est soumis à délais tandis q
 | Total |  | 415 771 739 | 584 361 633 | 1 000 133 372 | 415 771 739 | 596 704 050 | 1 012 475 789 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p060-t626 pages=60 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -1771,10 +1747,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 2 402 744 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p061-t236 pages=61 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p061-t236 pages=61 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1811,10 +1786,8 @@ Pour 2012, le plafond d’emplois du programme s’élève à 5 635 ETPT avant t
 
 Pour l’année 2012, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
-### HYPOTHÈSES DE SORTIES
-
 <!-- tableau id=p062-t177 pages=62 -->
-HYPOTHÈSES DE SORTIES
+- **Titre** : HYPOTHÈSES DE SORTIES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1827,10 +1800,8 @@ HYPOTHÈSES DE SORTIES
 
 Toutes catégories confondues, 538 départs sont prévus dont 216 au titre des départs en retraite, 315 au titre des autres départs définitifs et 7 au titre des autres départs. Les autres départs définitifs comportent les radiations, les décès, les départs en dehors du ministère des agents d’un autre ministère ou d’une autre administration qui avaient été accueillis en détachement, les démissions d’agents titulaires, les démissions d’agents contractuels et les fins de contrat non suivies d’un renouvellement. Les autres départs comportent notamment les départs en détachement des agents du ministère, les départs dans le cadre d’une mobilité interne au ministère induisant un changement de programme, les départs en congé de longue durée (CLD), en congé formation, en congé parental, en disponibilité. Les dates moyennes de sortie sont estimées au 10 juillet pour les agents de catégorie A+, au 29 juin pour les agents de catégorie A, au 14 juin pour les agents de catégorie B et au 13 juin pour les agents de catégorie C.
 
-### HYPOTHÈSES D’ENTRÉES
-
 <!-- tableau id=p062-t486 pages=62 -->
-HYPOTHÈSES D’ENTRÉES
+- **Titre** : HYPOTHÈSES D’ENTRÉES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1847,10 +1818,8 @@ Toutes catégories confondues, 396 entrées sont prévues dont 238 par voie de c
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p063-t162 pages=63 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -1867,10 +1836,8 @@ La majorité des effectifs du programme 134 se trouve dans les services déconce
 
 Les emplois répertoriés dans les services à l’étranger correspondent aux agents contractuels de la DGCIS chargés à l’international de la promotion du tourisme français et du développement de l’attractivité de la destination France. Ces personnels sont le plus souvent localisés au sein des ambassades pour exercer leurs missions.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p063-t473 pages=63 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1894,10 +1861,8 @@ Le programme comprend 5 613 ETPT. Les effectifs des actions n° 02 et 03 constit
 
 L’action n° 08 « Expertise, conseil et inspection » comporte 166 ETPT (soit 3 % des ETPT du programme) correspondant aux emplois du Conseil général de l’industrie, de l’énergie et technologies. L’évolution par rapport au plafond d’emplois 2011 (168 ETPT soit -2 ETPT) est liée au transfert de 2 ETPT vers le programme 218 « Conduite et pilotage des politiques économique et financière », programme support ministériel. L’action n° 13 « Régulation des communications électroniques et des postes » comporte 174 ETPT (soit 3 % des ETPT du programme) correspondant aux emplois de l’Autorité de régulation des communications électroniques et des postes (ARCEP). Ce plafond d’emplois est stable par rapport à 2011. L’action n° 14 « Régulation et contrôle des marchés de l’énergie » (CRE) comporte 131 ETPT (soit 2 % des ETPT du programme) correspondant aux emplois de la Commission de régulation de l’énergie (CRE). Ce plafond d’emplois est stable par rapport à 2011. L’action n° 15 « Mise en œuvre du droit de la concurrence » comporte 187 ETPT (soit 3 % des ETPT du programme) correspondant aux emplois de l’Autorité de la concurrence, plafond d’emplois stable par rapport à 2011. Les actions n°16, 17 et 18 (« Régulation concurrentielle des marchés », « Protection économique du consommateur » et « Sécurité du consommateur ») correspondent aux activités d’enquête sur les opérateurs économiques menées par la DGCCRF. Elles comportent au total 3 053 ETPT, soit 54 % de l’ensemble des ETPT du programme, et enregistrent une diminution de 96 ETPT par rapport à 2011. L’action n° 19 « Moyens de la politique de l’emploi et de la formation professionnelle » comporte 263 ETPT (soit 5 % des ETPT du programme) correspondant aux emplois de la DGEFP, plafond d’emplois stable par rapport à 2011.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p064-t463 pages=64 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -1910,7 +1875,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- /tableau -->
 
 <!-- tableau id=p064-t611 pages=64 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement, en MAD) | gérés pour un autre ministère | gérés pour des organismes autres que les ministères | gérés pour le ministère (CLD, CFA) |
 | --- | --- | --- | --- | --- |
@@ -1920,10 +1885,8 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 <!-- p. 65 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 65 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p065-t137 pages=65 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -1953,10 +1916,8 @@ Les principales dépenses reprises dans la rubrique « Autres » concernent nota
 
 - les dépenses non liées au PEA pour un montant de 0,7 M€. Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit. Ces coûts s’entendent hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p065-t505 pages=65 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1975,10 +1936,8 @@ Le PLF 2012 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- p. 66 -->
 <!-- entete-page: 66 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p066-t135 pages=66 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2018,10 +1977,8 @@ Un glissement vieillesse technicité (GVT) négatif de -3,2 M€ est prévu au t
 
 Le GVT solde du programme s’établit donc à 244 315 €.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p067-t189 pages=67 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -2039,10 +1996,8 @@ S’agissant des cotisations sociales employeur :
 
 - le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est de 0,9 M€. Le montant de la contribution employeur au compte d’affectation spéciale « pensions » est estimée à 106,3 M€ au titre des pensions des personnels civils (taux de 68,59 %), des personnels militaires (taux de 121,55 %) et de l’allocation temporaire d’invalidité (taux de 0,33%). Le montant prévisionnel de la cotisation versée au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est de 1,3 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p067-t482 pages=67 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -2070,7 +2025,7 @@ L’action sociale ministérielle et interministérielle (aide aux familles, log
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p068-t195 pages=68 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2011 | CP réalisés au 31/12/2011 | AE demandées pour 2012 | CP demandés pour 2012 | CP sur engage-ments à couvrir après 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2079,7 +2034,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p068-t286 pages=68 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2012 | CP sur engagements à couvrir après 2012 |  |
 | --- | --- | --- |
@@ -2091,10 +2046,8 @@ Les montants indiqués tiennent compte du transfert décidé par le comité inte
 <!-- p. 69 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 69 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p069-t173 pages=69 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2120,9 +2073,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 40 151 218 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 38 338 279 |
 | + |  | 38 338 279 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Au 31 décembre 2012, les engagements non couverts par des CP correspondent essentiellement :
 
@@ -2137,10 +2090,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 02 : Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales
-
 <!-- tableau id=p070-t219 pages=70 -->
-ACTION n° 02 : Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales
+- **Titre** : ACTION n° 02 : Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2148,10 +2099,8 @@ ACTION n° 02 : Moyens des politiques du tourisme et actions en faveur des PME, 
 | Crédits de paiement | 33 936 441 | 103 451 000 | 137 387 441 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p070-t321 pages=70 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Catégorie d’emplois | ETPT |
 | --- | --- | --- |
@@ -2168,10 +2117,8 @@ Ils définissent par ailleurs les orientations de la tutelle de l'État sur les 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p070-t627 pages=70 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2196,10 +2143,8 @@ Les dépenses de fonctionnement autres que celles de personnel s’élèvent à 
 
 Les moyens alloués à l’Agence assurent son fonctionnement courant et permettent notamment la mise en œuvre d’actions de professionnalisation et de certification du secteur des services à la personne.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t418 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2294,10 +2239,8 @@ Pour mémoire, le groupe Oséo a par ailleurs été bénéficiaire de crédits i
 <!-- p. 75 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 75 -->
 
-### ACTION n° 03 : Actions en faveur des entreprises industrielles
-
 <!-- tableau id=p075-t151 pages=75 -->
-ACTION n° 03 : Actions en faveur des entreprises industrielles
+- **Titre** : ACTION n° 03 : Actions en faveur des entreprises industrielles
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2305,10 +2248,8 @@ ACTION n° 03 : Actions en faveur des entreprises industrielles
 | Crédits de paiement | 93 766 726 | 126 771 255 | 220 537 981 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p075-t253 pages=75 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Catégorie d’emplois | ETPT |
 | --- | --- | --- |
@@ -2325,10 +2266,8 @@ Le pilotage, l'animation et l'activité du réseau des directions régionales de
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p075-t542 pages=75 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2361,10 +2300,8 @@ La subvention pour charges de service public du Laboratoire national de métrolo
 
 En 2012, le Laboratoire reçoit une dotation de 15 600 000 € à partir du programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » au titre de son activité « Recherche ». Des éléments de justification complémentaires figurent dans la partie « Opérateurs ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t666 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2464,7 +2401,7 @@ Pour ces subventions ou pour les actions ponctuelles d’une durée infra-annuel
 <!-- /tableau -->
 
 <!-- tableau id=p079-t635 pages=79 -->
-Pour 2012, les crédits de paiements devront couvrir, d'une part, des opérations engagées jusqu'au 31 décembre 2011 et, d'autre part, les opérations qui seront engagées en 2012.
+- **Titre** : Pour 2012, les crédits de paiements devront couvrir, d'une part, des opérations engagées jusqu'au 31 décembre 2011 et, d'autre part, les opérations qui seront engagées en 2012.
 
 | CP titre 6 en M€ | Sur des AE engagées antérieurement à 2012 | Sur des AE 2012 | Total CP |
 | --- | --- | --- | --- |
@@ -2525,10 +2462,8 @@ Ces dotations recouvrent :
 <!-- p. 81 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 81 -->
 
-### ACTION n° 04 : Développement des télécommunications, des postes et de la société de l’information
-
 <!-- tableau id=p081-t177 pages=81 -->
-ACTION n° 04 : Développement des télécommunications, des postes et de la société de l’information
+- **Titre** : ACTION n° 04 : Développement des télécommunications, des postes et de la société de l’information
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2538,10 +2473,8 @@ ACTION n° 04 : Développement des télécommunications, des postes et de la soc
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p081-t316 pages=81 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2552,10 +2485,8 @@ Le montant des subventions pour charges de service public (catégorie 32) est de
 
 Ces crédits correspondent à la subvention pour charges de service public (catégorie 32) versée par l’État à l’Agence nationale des fréquences (ANFR), opérateur principal de l’action. Les missions de l’ANFR sont très majoritairement régaliennes (planification du spectre et négociations internationales, contrôle et police sur les fréquences, ordonnancement des redevances au profit du budget général, etc.). Les crédits couvrent l’ensemble des activités de l’agence. L’ANFR fait l’objet d’une présentation plus détaillée dans la partie « Opérateurs » du PAP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p081-t494 pages=81 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2604,10 +2535,8 @@ Ces associations interviennent aussi bien en tant que relais ou complément de l
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t560 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2625,10 +2554,8 @@ Pour l’ensemble de ses activités prévues en 2012, l’EPIC recevra une subve
 
 L’Agence française pour les investissements internationaux (AFII) bénéficie en 2012 d’une subvention pour charges de service public de 14,88 M€ en AE et en CP, destinée à financer la prospection et l’accompagnement des investisseurs internationaux, la promotion de l’image de la France à l’étranger et le fonctionnement de l’agence. L’AFII perçoit également une subvention pour charges de service public à partir du programme « Aménagement du territoire » piloté par la DATAR.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p083-t226 pages=83 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2649,10 +2576,8 @@ Ces crédits financent pour l’essentiel la subvention à l’association « Pa
 | Crédits de paiement | 19 476 789 | 0 | 19 476 789 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p083-t619 pages=83 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Catégorie d’emplois | ETPT |
 | --- | --- | --- |
@@ -2695,10 +2620,8 @@ Le Conseil effectue également des missions d’inspection de services centraux 
 | Crédits de paiement | 15 957 420 | 7 358 144 | 23 315 564 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p084-t504 pages=84 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Catégorie d’emplois | ETPT |
 | --- | --- | --- |
@@ -2711,10 +2634,8 @@ EFFECTIFS
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t673 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2751,10 +2672,8 @@ Les dépenses de logistique concernent les dépenses relatives aux achats de mob
 | Crédits de paiement | 12 318 042 | 7 450 120 | 19 768 162 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p085-t662 pages=85 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Catégorie d’emplois | ETPT |
 | --- | --- | --- |
@@ -2770,10 +2689,8 @@ Les effectifs de catégorie A représentent 90 % des emplois de la CRE. Pour ses
 <!-- p. 86 -->
 <!-- entete-page: 86 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p086-t235 pages=86 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2793,10 +2710,8 @@ Les dépenses informatiques de la CRE (hors consommables liés à la bureautique
 <!-- p. 87 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 87 -->
 
-### ACTION n° 15 : Mise en oeuvre du droit de la concurrence (Autorité de la concurrence)
-
 <!-- tableau id=p087-t151 pages=87 -->
-ACTION n° 15 : Mise en oeuvre du droit de la concurrence (Autorité de la concurrence)
+- **Titre** : ACTION n° 15 : Mise en oeuvre du droit de la concurrence (Autorité de la concurrence)
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2807,7 +2722,7 @@ ACTION n° 15 : Mise en oeuvre du droit de la concurrence (Autorité de la concu
 ### EFFECTIFS
 
 <!-- tableau id=p087-t266 pages=87 -->
-Catégorie d’emplois ETPT
+- **Titre** : Catégorie d’emplois ETPT
 
 |  |  |
 | --- | --- |
@@ -2820,10 +2735,8 @@ Catégorie d’emplois ETPT
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p087-t422 pages=87 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2847,10 +2760,8 @@ Les frais de déplacement (transport et indemnités) sont liés à l’activité
 
 Ce poste regroupe les dépenses de fonctionnement courant (achats de mobilier, de fournitures et de matériels), les prestations de service externalisées (frais de correspondance, travaux d’impression) et les recrutements temporaires destinés à faire face à des augmentations ponctuelles d’activité.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p088-t300 pages=88 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2860,7 +2771,7 @@ DÉPENSES D’INVESTISSEMENT
 ### Dépenses pour immobilisations incorporelles de l’État : 50 000 € (AE=CP)
 
 <!-- tableau id=p088-t471 pages=88 -->
-Ces dépenses correspondent à des acquisitions de logiciels et licences au-delà du seuil par lot de 10 000 €  TTC. ACTION n° 16 : Régulation concurrentielle des marchés
+- **Titre** : Ces dépenses correspondent à des acquisitions de logiciels et licences au-delà du seuil par lot de 10 000 €  TTC. ACTION n° 16 : Régulation concurrentielle des marchés
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2868,10 +2779,8 @@ Ces dépenses correspondent à des acquisitions de logiciels et licences au-del�
 | Crédits de paiement | 64 558 910 | 2 909 076 | 67 467 986 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p088-t573 pages=88 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Catégorie d’emplois | ETPT |
 | --- | --- | --- |
@@ -2893,10 +2802,8 @@ La caractéristique de cette action réside en la prépondérance des agents de 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p089-t197 pages=89 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2905,10 +2812,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 En 2011, à la suite de la mise en place de la nouvelle organisation territoriale de l'État, les crédits de fonctionnement courant des directions départementales interministérielles et les crédits immobiliers à la charge de l'occupant (loyers externes et budgétaires, petit entretien, fluides…) des directions départementales interministérielles, des préfectures, des SGAR et sous-préfectures, de certaines directions régionales (DREAL, DRAAF, DIRECCTE, DRJSCS, DRAC et DIRM) de leurs unités départementales et des rectorats pour la partie de leurs services installés en cité administrative ont été regroupés au sein du nouveau programme 333, rattaché aux services du Premier ministre. Seuls demeurent sur le programme 134 les crédits de fonctionnement de l'administration centrale, des services à compétence nationale qui lui sont rattachés (service informatique, Ecole nationale et service national d'enquêtes) et des DIRECCTE. Cette structuration budgétaire reste en vigueur en 2012. Ces crédits d’un montant total de 7 068 665 € en AE et 7 061 509 € en CP sur l’ensemble des actions 16, 17 et 18 correspondent essentiellement à la formation, à la communication, à l’informatique et au pilotage, ainsi qu'au fonctionnement courant et aux frais de déplacement des agents affectés en DIRECCTE. Ils participent à la mise en œuvre des trois actions "régulation concurrentielle des marchés", "protection économique du consommateur" et "sécurité du consommateur" et ont donc été répartis sur la base des effectifs affectés à chacune des actions, ce qui conduit aux montants de 2,24 M€ en AE et 2,23 M€ en CP présentés sur l’action 16.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p089-t506 pages=89 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2927,10 +2832,8 @@ Ces crédits d’un montant total de 2 132 789 € en AE=CP sur l’ensemble des
 <!-- p. 90 -->
 <!-- entete-page: 90 Développement des entreprises et de l’emploi Programme n° 134 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### EFFECTIFS
-
 <!-- tableau id=p090-t160 pages=90 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | CATEGORIE D’EMPLOIS | ETPT |
 | --- | --- | --- |
@@ -2947,10 +2850,8 @@ Cette action comporte des crédits de rémunération, de fonctionnement, d'inves
 
 La ventilation des catégories d'emploi tient compte de la polyvalence des agents, adaptée aux finalités de l'action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p090-t422 pages=90 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2959,10 +2860,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de fonctionnement de la DGCCRF sont répartis entre les trois actions "Régulation concurrentielle des marchés", "Protection économique du consommateur" et "Sécurité du consommateur". Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions. La présentation est détaillée dans l'action 16.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p090-t558 pages=90 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2971,10 +2870,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d'investissement de la DGCCRF sont répartis entre les trois actions "Régulation concurrentielle des marchés", "Protection économique du consommateur" et "Sécurité du consommateur". Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions. La présentation est détaillée dans l'action 16.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p090-t694 pages=90 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3001,10 +2898,8 @@ Le CREDOC, association régie par la loi de 1901, est un organisme de recherche 
 | Crédits de paiement | 39 237 289 | 2 088 627 | 41 325 916 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p091-t686 pages=91 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | CATEGORIE D’EMPLOIS | ETPT |
 | --- | --- | --- |
@@ -3024,10 +2919,8 @@ Cette action comporte des crédits de rémunération, de fonctionnement et d'inv
 
 La part des agents de catégories A et B est sensiblement équivalente. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p092-t279 pages=92 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3036,10 +2929,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de fonctionnement de la DGCCRF sont répartis entre les trois actions "Régulation concurrentielle des marchés", "Protection économique du consommateur" et "Sécurité du consommateur". Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions. La présentation est détaillée dans l'action 16.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p092-t418 pages=92 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3048,10 +2939,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d'investissement de la DGCCRF sont répartis entre les trois actions "Régulation concurrentielle des marchés", "Protection économique du consommateur" et "Sécurité du consommateur". Cette répartition a été effectuée sur la base des effectifs affectés à chacune des missions. La présentation est détaillée dans l'action 16.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p092-t554 pages=92 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3070,10 +2959,8 @@ Les crédits inscrits à l'action 18 correspondent à la dotation de la commissi
 <!-- p. 93 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 134 Développement des entreprises et de l’emploi 93 -->
 
-### EFFECTIFS
-
 <!-- tableau id=p093-t160 pages=93 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Catégorie d’emplois | ETPT |
 | --- | --- | --- |
@@ -3090,10 +2977,8 @@ Elle anime les différents réseaux qui composent le service public de l'emploi 
 
 La DGEFP prépare, organise et anime les travaux des différentes instances de concertation dans le domaine de l'emploi et de la formation professionnelle continue. Rassemblant les partenaires sociaux et les départements ministériels concernés, ces instances sont régulièrement consultées sur les orientations et la mise en œuvre de la politique en faveur de l'emploi et du développement de la formation professionnelle continue. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p093-t501 pages=93 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3109,10 +2994,8 @@ Il s’agit des crédits permettant le remboursement des rémunérations des age
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p094-t203 pages=94 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3124,10 +3007,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les crédits de titre 6 versés en 2012 à des opérateurs depuis le programme 134 correspondent aux dotations d’intervention d’Ubifrance (26,4 M€) dédiées au soutien des PME souhaitant exporter ou s’installer à l’étranger, ainsi qu’aux crédits versés depuis l’action 2 à l’Agence de service et de paiements (ASP) (2,5 M€, contre 3 M€ en 2011) permettant de financer les prestations de formation proposées à des entrepreneurs par les réseaux consulaires. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p094-t452 pages=94 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3159,10 +3040,9 @@ L’Agence française pour les investissements internationaux (AFII) est un éta
 <!-- p. 96 -->
 <!-- entete-page: 96 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLF 2012 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p096-t144 pages=96 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p096-t144 pages=96 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,7 +3057,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p096-t355 pages=96 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3194,7 +3074,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p096-t545 pages=96 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3213,8 +3093,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p097-t182 pages=97 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p097-t182 pages=97 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3225,10 +3106,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 | Total | 12 930 | 9 156 |  | 500 | 22 586 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p097-t331 pages=97 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3257,10 +3136,9 @@ A cette fin, l’Agence :
 
 L’ANFR inscrit son activité dans le cadre de la circulaire du Premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs. France Domaine a approuvé le schéma pluriannuel de stratégie immobilière (2011-2015) qui prévoit le désengagement de l’Agence de certaines de ses surfaces et l’étude de la mutualisation des autres surfaces. La rationalisation des achats a été engagée par la signature d’une convention avec l’UGAP le 11 octobre 2010. Le rajeunissement du parc automobile et sa réduction se poursuivent en 2012.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p098-t243 pages=98 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p098-t243 pages=98 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3272,7 +3150,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p098-t404 pages=98 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3289,7 +3167,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p098-t594 pages=98 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3316,18 +3194,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p099-t332 pages=99 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p099-t332 pages=99 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Gestion des fréquences | 24 692 | 7 551 |  | 4 250 | 36 493 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p099-t417 pages=99 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3357,10 +3234,9 @@ Par ses actions, l’Agence contribue à la croissance continue du nombre d’he
 
 L’ANSP est sous la tutelle du ministre chargé des services et du ministre chargé de l'emploi. Le contrat d’objectifs et de moyens (COM) signé entre l’Agence et l’État le 29 mars 2010 fixe les objectifs stratégiques de l’Agence au cours de la période 2010-2012 et précise les moyens mobilisés ainsi que les modalités de suivi et d’évaluation. Des indicateurs ont ainsi été mis en place afin de mesurer les résultats obtenus au regard des objectifs poursuivis. Deux réunions du comité de suivi du COM sont organisées annuellement. L’ANSP publie un rapport annuel d’activités qui présente ses actions en matière de développement du secteur des services à la personne et dresse un tableau statistique de l’évolution du secteur en termes de création de structures, de création d’emplois et d’évolution du nombre d’heures travaillées et de la valeur ajoutée du secteur. L’Agence a présenté au conseil d’administration du 19 mai 2011 les éléments de son schéma pluriannuel de stratégie immobilière. Pour contribuer à la rationalisation des fonctions supports, l’ANSP veille à une gestion stricte des moyens matériels.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p100-t575 pages=100 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p100-t575 pages=100 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3375,7 +3251,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p101-t155 pages=101 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3392,7 +3268,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p101-t345 pages=101 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3408,18 +3284,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p101-t561 pages=101 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p101-t561 pages=101 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | ANSP | 2 043 | 4 070 | 15 077 |  | 21 190 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p101-t647 pages=101 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3462,10 +3337,9 @@ Le plan stratégique couvrant la période 2010-2013 de l’Agence a été valid�
 <!-- p. 103 -->
 <!-- entete-page: PLF 2012 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 103 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p103-t157 pages=103 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p103-t157 pages=103 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3477,7 +3351,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p103-t326 pages=103 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3494,7 +3368,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p103-t516 pages=103 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3510,8 +3384,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p103-t733 pages=103 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p103-t733 pages=103 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3521,10 +3396,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 <!-- p. 104 -->
 <!-- entete-page: 104 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLF 2012 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p104-t137 pages=104 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3554,10 +3427,9 @@ Les orientations stratégiques fixées par l’EPARECA pour la période 2009-201
 <!-- p. 105 -->
 <!-- entete-page: PLF 2012 Développement des entreprises et de l’emploi OPÉRATEURS Programme n° 134 105 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p105-t144 pages=105 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p105-t144 pages=105 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3569,7 +3441,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p105-t314 pages=105 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3586,7 +3458,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p105-t504 pages=105 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3602,8 +3474,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p105-t720 pages=105 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p105-t720 pages=105 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3613,10 +3486,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 <!-- p. 106 -->
 <!-- entete-page: 106 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLF 2012 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p106-t137 pages=106 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3643,7 +3514,7 @@ Le budget prévisionnel du Fonds s’élève en 2011 à 9,91 M€. Le FNPCA est 
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p107-t155 pages=107 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3660,7 +3531,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p107-t345 pages=107 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3674,10 +3545,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 (1) voté
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p107-t516 pages=107 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3726,7 +3595,7 @@ France : 15,7 % - annuités, contributions (Office européen des brevets, Organi
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p109-t179 pages=109 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3743,7 +3612,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p109-t369 pages=109 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3765,8 +3634,9 @@ Prestations de service : 5,38M€ Produits financiers : 0,67M€ Reprises sur pr
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p109-t742 pages=109 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p109-t742 pages=109 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3776,10 +3646,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 <!-- p. 110 -->
 <!-- entete-page: 110 Développement des entreprises et de l’emploi Programme n° 134 OPÉRATEURS PLF 2012 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p110-t150 pages=110 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3818,10 +3686,9 @@ Les orientations stratégiques fixées au LNE pour la période 2009-2012 font l�
 
 Le LNE a transmis à France Domaine son schéma prévisionnel de stratégie immobilière (SPSI) qui est en cours de validation. La rationalisation des achats se poursuit, par un suivi strict des engagements et l’identification des postes de charges générateurs d’économies, ainsi que par la renégociation de certains contrats.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p111-t207 pages=111 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p111-t207 pages=111 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3836,7 +3703,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p111-t410 pages=111 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3853,7 +3720,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p111-t600 pages=111 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3876,18 +3743,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p112-t296 pages=112 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p112-t296 pages=112 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | LNE | 50 300 | 23 820 | 5 400 | 10 700 | 90 220 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p112-t381 pages=112 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -3917,10 +3783,9 @@ La performance de l’Agence est évaluée par un indicateur mesurant l’effici
 
 Ubifrance inscrit son activité dans le cadre de la circulaire du Premier ministre du 26 mars 2010 relative au pilotage stratégique des opérateurs dont les directives ont été reprises au cœur du nouveau contrat d’objectifs et de performance. En particulier, l’Agence développe des outils visant à une meilleure maîtrise des risques et à la mise en place d’un système de contrôle interne. La politique de ressources humaines sera optimisée par la mise en place d’une gestion prévisionnelle des emplois et des compétences et le respect des objectifs fixés pour la fonction publique d’État en matière d’emploi des personnes handicapées. Par ailleurs, l’organisation chargée de la gestion des achats sera renforcée y compris dans le sens d’une meilleure mutualisation avec l’Agence française des investissements internationaux (AFII). La stratégie immobilière de l’Agence en France et à l’international fera l’objet d’un schéma pluriannuel dont la négociation a été initiée.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p113-t602 pages=113 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p113-t602 pages=113 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3941,7 +3806,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p114-t179 pages=114 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3958,7 +3823,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p114-t369 pages=114 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3989,20 +3854,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p115-t182 pages=115 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p115-t182 pages=115 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 77 098 | 35 679 | 56 498 | 7 385 | 176 660 |
+
+- **Note** : les dépenses 2011 présentées par destination incluent les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 <!-- /tableau -->
 
-Avertissement : les dépenses 2011 présentées par destination incluent les charges non décaissables comme les amortissements et les dépréciations d’actifs.
-
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p115-t300 pages=115 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -4192,10 +4056,8 @@ SERVICES DU PREMIER MINISTRE
 <!-- p. 117 -->
 <!-- entete-page: PLF 2012 Développement des entreprises et de l’emploi ANALYSE DES COÛTS Programme n° 134 117 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p117-t168 pages=117 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4350,10 +4212,8 @@ Au-delà des dotations budgétaires du programme, plusieurs mesures fiscales tra
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p124-t254 pages=124 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -4363,10 +4223,8 @@ Au-delà des dotations budgétaires du programme, plusieurs mesures fiscales tra
 | Total |  | 34 909 740 | 8 290 260 | 43 200 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p124-t429 pages=124 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -4381,10 +4239,8 @@ Au-delà des dotations budgétaires du programme, plusieurs mesures fiscales tra
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p125-t255 pages=125 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -4394,10 +4250,8 @@ Au-delà des dotations budgétaires du programme, plusieurs mesures fiscales tra
 | Total |  | 38 224 527 | 14 649 885 | 52 874 412 |  |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p125-t429 pages=125 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -4410,10 +4264,8 @@ Au-delà des dotations budgétaires du programme, plusieurs mesures fiscales tra
 <!-- p. 126 -->
 <!-- entete-page: 126 Tourisme Programme n° 223 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p126-t237 pages=126 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -4436,10 +4288,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p127-t342 pages=127-128 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p127-t342 pages=127-128 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -4488,10 +4339,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- p. 128 -->
 <!-- entete-page: 128 Tourisme Programme n° 223 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p128-t302 pages=128 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p128-t302 pages=128 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -4513,10 +4363,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p129-t236 pages=129 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4630,7 +4478,7 @@ Le ministère chargé du tourisme met en œuvre sa politique en partenariat avec
 ### INDICATEUR 1.1 : Part du partenariat dans le budget d’Atout France
 
 <!-- tableau id=p134-t416 pages=134 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4651,7 +4499,7 @@ L’indicateur n° 2.1 associé à cet objectif s’attache plus particulièreme
 ### INDICATEUR 2.1 : Corrélation entre l’action sur l’offre et la satisfaction de la clientèle
 
 <!-- tableau id=p135-t247 pages=135 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4701,7 +4549,7 @@ La politique de promotion et de développement du tourisme mise en œuvre dans l
 ### INDICATEUR 3.1 : Impact des politiques sociales de l’ANCV
 
 <!-- tableau id=p136-t399 pages=136 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4725,10 +4573,8 @@ Source des données : ANCV (direction des politiques sociales).
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p137-t221 pages=137 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4743,7 +4589,7 @@ Source des données : ANCV (direction des politiques sociales).
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p137-t468 pages=137 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2011 | CP réalisés au 31/12/2011 | AE demandées pour 2012 | CP demandés pour 2012 | CP sur engage-ments à couvrir après 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4754,7 +4600,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p137-t616 pages=137 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2012 | CP sur engagements à couvrir après 2012 |  |
 | --- | --- | --- |
@@ -4789,10 +4635,8 @@ Pour les huit régions dans lesquelles un volet « tourisme » n’est pas inclu
 <!-- p. 139 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 139 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p139-t173 pages=139 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -4818,9 +4662,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 3 700 000 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 5 104 387 |
 | + |  | 5 104 387 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les autorisations d’engagement non couvertes fin 2011 représentent essentiellement des autorisations résultant de nouvelles contractualisations dans le cadre des CPER 2007-2013 ou de dispositifs contractuels spécifiques (HCPER). Une partie des autorisations non couvertes fin 2011 correspond également à des autorisations engagées les années précédentes dans le cadre de marchés triennaux passés pour des études (cf. action n° 2).
 
@@ -4829,10 +4673,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Promotion de l’image touristique de la France et de ses savoir-faire
-
 <!-- tableau id=p140-t207 pages=140 -->
-ACTION n° 01 : Promotion de l’image touristique de la France et de ses savoir-faire
+- **Titre** : ACTION n° 01 : Promotion de l’image touristique de la France et de ses savoir-faire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4842,10 +4684,8 @@ ACTION n° 01 : Promotion de l’image touristique de la France et de ses savoir
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p140-t346 pages=140 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4867,10 +4707,8 @@ L’intégralité des crédits de fonctionnement de l’action n° 1 est versée
 
 Dans une logique de complémentarité avec la promotion de la destination touristique française, le GIE poursuivra le développement de son plan stratégique de renouvellement et d’adaptation de l’offre touristique française à la demande nationale et internationale. Au titre des missions confiées par la loi de modernisation et de développement des services touristiques du 22 juillet 2009, le GIE Atout-France pilote la réforme du classement des hébergements touristiques, en partenariat avec les opérateurs privés. Cette importante réforme remettra à niveau notre parc d’hébergement conformément aux standards internationaux et vise à rendre plus compétitifs les établissements hôteliers dans un secteur fortement concurrentiel. En outre, Atout-France reprend en gestion la tenue des registres des opérateurs de voyage et d’immatriculation des véhicules et exploitants de grande remise. Ces activités s’avèrent indispensables pour la connaissance et l’encadrement des professionnels en vue de mieux répondre à leurs attentes et à celles des touristes. Au-delà de la subvention inscrite sur l’action n° 1 « Promotion de l’image touristique de la France et de ses savoir-faire », qui regroupe les financements accordés au groupement, le GIE contribue également à l’action n° 2 « Économie du tourisme et développement de l’attractivité touristique », notamment au titre des activités précitées de classement.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p141-t366 pages=141 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4895,10 +4733,8 @@ Unies et principale organisation internationale dans son domaine de compétence.
 <!-- p. 142 -->
 <!-- entete-page: 142 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 02 : Économie du tourisme et développement de l’activité touristique
-
 <!-- tableau id=p142-t151 pages=142 -->
-ACTION n° 02 : Économie du tourisme et développement de l’activité touristique
+- **Titre** : ACTION n° 02 : Économie du tourisme et développement de l’activité touristique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4908,10 +4744,8 @@ ACTION n° 02 : Économie du tourisme et développement de l’activité tourist
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p142-t290 pages=142 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4937,10 +4771,8 @@ Les champs d’étude abordés portent notamment sur les tendances de la consomm
 <!-- p. 143 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 223 Tourisme 143 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p143-t168 pages=143 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4974,10 +4806,8 @@ Les éléments de justification de ces dépenses d’intervention figurent dans 
 <!-- p. 144 -->
 <!-- entete-page: 144 Tourisme Programme n° 223 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 03 : Politiques favorisant l’accès aux vacances
-
 <!-- tableau id=p144-t164 pages=144 -->
-ACTION n° 03 : Politiques favorisant l’accès aux vacances
+- **Titre** : ACTION n° 03 : Politiques favorisant l’accès aux vacances
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4987,10 +4817,8 @@ ACTION n° 03 : Politiques favorisant l’accès aux vacances
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p144-t303 pages=144 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5020,10 +4848,8 @@ Les éléments de justification de ces dépenses d’intervention figurent dans 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p145-t221 pages=145 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5035,10 +4861,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 La dotation du GIE Atout-France s’élève à 34,1 M€ en 2012. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p145-t447 pages=145 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5073,10 +4897,9 @@ Dans le cadre de la loi de développement et de modernisation des services touri
 
 - l’immatriculation des opérateurs de voyage et des exploitants de voiture de tourisme avec chauffeur. Pour poursuivre les objectifs fixés et mettre en œuvre ces missions, les bureaux du réseau international jouent un rôle capital, notamment en accompagnant leurs partenaires étrangers dans la conduite de leurs projets sur le plan de l'ingénierie et de l’assistance à maîtrise d’ouvrage, mais aussi en apportant une assistance à l’exportation du savoir-faire des opérateurs du tourisme français, dans une démarche partenariale. Le groupement s’attache par ailleurs à la promotion de projets structurants et innovants pour le maillage du territoire français en équipements touristiques.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p146-t670 pages=146 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p146-t670 pages=146 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | PLF 2012 › Autorisations d’engagement | PLF 2012 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5092,7 +4915,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p147-t168 pages=147 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2010 (1) | Budget prévisionnel 2011 | Produits | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -5109,7 +4932,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p147-t358 pages=147 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2010 (1) | Budget prévisionnel 2011 | Ressources | Compte financier 2010 (1) | Budget prévisionnel 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -5125,18 +4948,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p147-t574 pages=147 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p147-t574 pages=147 -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Action 1 : Promotion de la France et de ses savoir faire | 23 718 | 7 543 | 44 374 |  | 75 635 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p147-t668 pages=147 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | LFI 2011 | PLF 2012 |
 | --- | --- | --- | --- |
@@ -5212,10 +5034,8 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p148-t567 pages=148 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5346,10 +5166,8 @@ Enfin, la mutualisation nationale des fonctions support se poursuivra en 2012 av
 <!-- p. 154 -->
 <!-- entete-page: 154 Statistiques et études économiques Programme n° 220 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p154-t150 pages=154 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -5372,10 +5190,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p155-t254 pages=155 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5387,10 +5203,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 374 803 831 | 46 645 839 | 955 040 | 25 700 000 | 448 104 710 | 17 020 000 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p155-t438 pages=155 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5407,10 +5221,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p156-t255 pages=156 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5422,10 +5234,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 367 322 803 | 47 842 794 | 901 070 | 21 830 000 | 437 896 667 | 17 020 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p156-t438 pages=156 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | Prévisions FDC et ADP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5440,10 +5250,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 157 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 220 Statistiques et études économiques 157 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p157-t237 pages=157 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -5468,10 +5276,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p158-t236 pages=158 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -5628,7 +5434,7 @@ Les données économiques globales issues de la comptabilité nationale et les i
 ### INDICATEUR 1.1 : Nombre de jours de retard cumulés entre les dates de diffusion et les dates prévues dans les engagements européens
 
 <!-- tableau id=p164-t586 pages=164 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5681,7 +5487,7 @@ En 2009, la refonte des statistiques structurelles réalisée par le programme R
 ### INDICATEUR 3.1 : Mesure du temps médian consacré par les entreprises pour répondre aux questionnaires des Enquêtes Sectorielles Annuelles (ESA)
 
 <!-- tableau id=p166-t320 pages=166 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5700,7 +5506,7 @@ Compte tenu des difficultés croissantes rencontrées dans la réalisation des e
 ### INDICATEUR 4.1 : Indice d’évolution du coût unitaire de la collecte régulière de l’Enquête Emploi en Continu depuis 2006 (base 100 en 2006)
 
 <!-- tableau id=p167-t160 pages=167 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5716,7 +5522,7 @@ La statistique sociale a reçu un nouvel élan avec la mise en œuvre des recomm
 ### INDICATEUR 5.1 : Nombre cumulé de nouvelles contributions de l’Insee répondant aux recommandations du rapport Stiglitz-Sen-Fitoussi
 
 <!-- tableau id=p167-t725 pages=167 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5755,10 +5561,8 @@ L’indicateur est basé sur la réalisation d’actions en termes de production
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p169-t221 pages=169 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5770,10 +5574,8 @@ L’indicateur est basé sur la réalisation d’actions en termes de production
 | Total |  | 374 803 831 | 73 300 879 | 448 104 710 | 374 803 831 | 70 700 879 | 445 504 710 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p169-t417 pages=169 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -5800,10 +5602,9 @@ Les crédits demandés au titre des dépenses de personnel s’élèvent à 374,
 <!-- p. 170 -->
 <!-- entete-page: 170 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p170-t149 pages=170 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p170-t149 pages=170 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5832,10 +5633,8 @@ Le plafond d’emplois du programme pour 2012 s’élève à 5 140 ETPT, dont 6,
 
 Pour l’année 2012, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
-### HYPOTHÈSES DE SORTIE
-
 <!-- tableau id=p170-t682 pages=170 -->
-HYPOTHÈSES DE SORTIE
+- **Titre** : HYPOTHÈSES DE SORTIE
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5851,10 +5650,8 @@ HYPOTHÈSES DE SORTIE
 
 Toutes catégories confondues, 368 départs sont prévus, dont 291 au titre des départs en retraite, 58 au titre des autres départs définitifs et 19 au titre des autres départs. Les autres départs définitifs comportent les radiations, les décès, les départs en dehors du ministère d’agents d’un autre ministère ou d’une autre administration qui avaient été accueillis en détachement, les démissions d’agents titulaires, les démissions d’agents contractuels et les fins de contrat non suivies d’un renouvellement. Les 19 autres départs sont relatifs aux départs en détachement d’agents du ministère, aux départs effectués dans le cadre d’une mobilité interne au ministère induisant un changement de programme, aux départs en congé de longue durée (CLD), en congé formation,  en congé parental et en disponibilité. Les dates moyennes de sortie sont estimées au 30 juin pour toutes les catégories.
 
-### HYPOTHÈSES D’ENTRÉES
-
 <!-- tableau id=p171-t328 pages=171 -->
-HYPOTHÈSES D’ENTRÉES
+- **Titre** : HYPOTHÈSES D’ENTRÉES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5868,10 +5665,8 @@ Toutes catégories confondues, 297 entrées sont prévues dont 172 par voie de c
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p171-t618 pages=171 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 |  | Service | ETPT |
 | --- | --- | --- |
@@ -5887,10 +5682,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- p. 172 -->
 <!-- entete-page: 172 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p172-t135 pages=172 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -5902,10 +5695,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total |  | 5 140 |
 <!-- /tableau -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p172-t291 pages=172 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -5920,7 +5711,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 Le ratio effectifs gestionnaires / effectifs gérés est en augmentation d’un point par rapport au PAP 2011 notamment du fait de sa composante « administrant et gérant » en lien avec la mise en place du centre de service des ressources humaines à Metz, laquelle nécessite un accroissement provisoire des effectifs en charge de la gestion administrative.
 
 <!-- tableau id=p172-t489 pages=172 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement, en MAD) | gérés pour un autre ministère | gérés pour des organismes autres que les ministères | gérés pour le ministère (CLD, CFA) |
 | --- | --- | --- | --- | --- |
@@ -5955,10 +5746,8 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 Les 275,4 M€ de masse salariale -hors CAS Pensions- se décomposent en 254,3 M€ de crédits liés au PEA et 21,1 M€ de rémunérations des enquêteurs non liées au PEA dont 1 M€ au titre de la réforme du statut des enquêteurs de l’Insee. La ligne « Autres » recouvre la dotation pour la réforme du statut des enquêteurs (1M€) et les primes de restructuration (0,8 M€) au titre de l’implantation du centre de statistiques à Metz. Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit. Ces coûts s’entendent hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p173-t384 pages=173 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -5977,10 +5766,8 @@ Le PLF 2012 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- p. 174 -->
 <!-- entete-page: 174 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p174-t135 pages=174 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6003,10 +5790,8 @@ Une enveloppe de 4,02 M€ a été prévue pour le programme au titre des mesure
 
 Un glissement vieillesse technicité (GVT) négatif de 4,56 M€ est prévu au titre de l’économie naturelle due à l’écart de rémunération entre les effectifs sortants et entrants, soit une diminution de 1,65 % de la masse salariale 2011. Seule la population remplacée a été valorisée. Les personnels du programme connaissent une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents a été provisionnée pour 4,18 M€ représentant 1,52 % de progression de masse salariale. Le GVT solde du programme s’établit donc à -0,4 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p174-t614 pages=174 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -6031,10 +5816,8 @@ S’agissant des cotisations sociales employeur :
 
 - la contribution versée au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est prévue à hauteur de 45 445 €.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p175-t188 pages=175 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -6069,10 +5852,8 @@ L’INSEE perçoit également par voie de fonds de concours des contributions de
 <!-- p. 176 -->
 <!-- entete-page: 176 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p176-t173 pages=176 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -6098,9 +5879,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 3 757 510 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 0 |
 | + |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements non couverts par des paiements à fin 2012 comprennent, notamment, des charges à payer de l’ordre de 5 M€ et 3 M€ de restes à payer correspondants aux engagements passés en fin d'année 2012 pour amorçer dans de bonnes conditions la gestion de certaines missions de l'Institut au début de l’année 2013, en particulier les opérations de recensement de la population et les marchés informatiques de droit d’usage de logiciels et de maintenance des infrastructures (serveurs, réseaux).
 
@@ -6109,10 +5890,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Infrastructure statistique
-
 <!-- tableau id=p177-t207 pages=177 -->
-ACTION n° 01 : Infrastructure statistique
+- **Titre** : ACTION n° 01 : Infrastructure statistique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6120,10 +5899,8 @@ ACTION n° 01 : Infrastructure statistique
 | Crédits de paiement | 111 409 429 | 36 320 879 | 147 730 308 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p177-t307 pages=177 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -6136,10 +5913,8 @@ EFFECTIFS
 
 Les personnels rattachés à cette action concourent aux activités à caractère régalien ou normatif de l'Institut : recensement de la population, tenue de la comptabilité nationale, des registres relatifs aux personnes physiques (état civil et fichier électoral) et du répertoire SIRENE des entreprises et des établissements, conception des normes et de la méthodologie statistique notamment. Les activités de mise à disposition externe de l'information économique statistique ainsi que la coordination statistique nationale et la coopération européenne ou internationale figurent également dans cette action. Au titre des dépenses de personnel rattachées à cette action, il est notamment prévu un montant de 5,53 M€ pour la rémunération des enquêteurs de l’Insee dont 3,26 M€ pour la collecte de l’indice des prix à la consommation et 2,27 M€ pour des opérations liées au recensement de la population. Ces 2,27 M€ résultent pour 1,57 M€ des rémunérations perçues par les enquêteurs qui réalisent les opérations suivantes : le recensement auprès des personnes vivant en communautés (internats, maisons de retraite, communautés religieuses, prisons), des enquêtes permettant de contrôler la bonne réalisation du recensement, des enquêtes de mises à jour du Répertoire d’immeubles localisés qui sert à l’identification des adresses à recenser dans les communes de plus de 10 000 habitants pour lesquelles le recensement est réalisé par sondage et des enquêtes cartographiques spécifiques Dom. Le solde de 0,7M€ correspond à la rémunération d’environ 80 superviseurs externes spécifiquement recrutés pendant trois mois en qualité d’interlocuteurs de l‘Insee dans le communes réalisant le recensement ainsi qu’aux primes versées aux superviseurs internes. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p177-t702 pages=177 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6182,10 +5957,8 @@ Les dépenses de fonctionnement associées à la comptabilité nationale, à la 
 
 - 0,3 M€ en frais de traduction, de subventions à des associations, d’impression et d’organisation de colloques comme les « Journées Méthodologiques de la Statistique », programmées début 2012, - 0,1 M€ couvrant les frais généraux (mobilier, fournitures, maintenance d’application telle que le site Web du CNIS).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p179-t205 pages=179 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6210,10 +5983,8 @@ Le coût du recensement à Mayotte représente 1 M€ dont 0,72 M€ en dépense
 <!-- p. 180 -->
 <!-- entete-page: 180 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### ACTION n° 02 : Information sur les entreprises et synthèses économiques
-
 <!-- tableau id=p180-t151 pages=180 -->
-ACTION n° 02 : Information sur les entreprises et synthèses économiques
+- **Titre** : ACTION n° 02 : Information sur les entreprises et synthèses économiques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -6221,10 +5992,8 @@ ACTION n° 02 : Information sur les entreprises et synthèses économiques
 | Crédits de paiement | 54 362 044 | 1 700 000 | 56 062 044 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p180-t251 pages=180 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -6237,10 +6006,8 @@ EFFECTIFS
 
 Les personnels concourant à cette action assurent les activités spécifiques de l'Insee dans les domaines des statistiques structurelles d'entreprises (notamment enquêtes structurelles et exploitation de données administratives), le domaine des statistiques conjoncturelles d'entreprises (incluant les indices de prix, d'activité et le domaine de la démographie des entreprises), et dans le domaine des études et synthèses économiques (avec les enquêtes de conjoncture, les synthèses et publications conjoncturelles, les études économiques). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p180-t491 pages=180 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6269,10 +6036,8 @@ S’ajoutent  d’autres dépenses pour un montant de 1,3 M€ en AE = CP :
 | Crédits de paiement | 55 486 777 | 2 890 000 | 58 376 777 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p181-t365 pages=181 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -6295,10 +6060,8 @@ A ce coût des enquêtes pérennes s’ajoutent 5,48 M€ destinés :
 
 réalisant les enquêtes auprès des ménages. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p181-t738 pages=181 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6331,10 +6094,8 @@ Enfin, les autres frais de fonctionnement courant comme les frais d’abonnement
 | Crédits de paiement | 101 058 091 | 28 790 000 | 129 848 091 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p182-t563 pages=182 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -6352,10 +6113,8 @@ Les effectifs correspondant à cette action assurent les missions de direction (
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p183-t197 pages=183 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6389,10 +6148,8 @@ Les dépenses de fonctionnement courant (1,1 M€ en AE et en CP)  se décompose
 
 - 0,25 M€ pour le centre de services en ressources humaines (CSRH), - 0,17 M€ pour le centre de statistiques locales et sociales - 0,68 M€ pour les dépenses transversales (mobilier, postes de travail, réseaux, téléphonie, indemnité de déménagement, entretien). Les dépenses informatiques du centre statistique de Metz sont estimées à 3,4 M€ en AE et 2,9 M€ en CP. Elles sont, pour près de la moitié, consacrées à l’achat de serveurs. Ces derniers sont destinés au projet HOMERE de collecte des bulletins individuels du recensement par Internet qui doit démarrer lors de l’enquête de recensement de début 2013. Les autres dépenses informatiques seront consacrées pour un peu moins de la moitié (1 M€) à la passation de prestations d’assistance pour la mise à niveau des applications qui seront gérées en production sur le site de Metz.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p184-t512 pages=184 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6418,7 +6175,7 @@ Les dépenses d’investissement sont destinées :
 ### EFFECTIFS
 
 <!-- tableau id=p185-t180 pages=185 -->
-ETPT
+- **Titre** : ETPT
 
 |  |  |
 | --- | --- |
@@ -6431,10 +6188,8 @@ ETPT
 
 Les effectifs de l’action n°06 « Action régionale » correspondent à deux types d’activités à destination des utilisateurs régionaux : la production et les analyses d’informations locales d’une part, les études et collaborations avec les acteurs publics en région d’autre part. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p185-t386 pages=185 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6504,10 +6259,8 @@ Action régionale
 
 Action régionale
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p186-t570 pages=186 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6634,10 +6387,8 @@ L'exercice 2012 verra en particulier la poursuite de la modernisation du cadre d
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p191-t254 pages=191 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6647,10 +6398,8 @@ L'exercice 2012 verra en particulier la poursuite de la modernisation du cadre d
 | Total |  | 148 695 211 | 354 578 020 | 1 941 885 | 1 600 000 | 506 815 116 | 1 570 000 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p191-t429 pages=191 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6665,10 +6414,8 @@ L'exercice 2012 verra en particulier la poursuite de la modernisation du cadre d
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p192-t255 pages=192 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6678,10 +6425,8 @@ L'exercice 2012 verra en particulier la poursuite de la modernisation du cadre d
 | Total |  | 146 197 740 | 336 735 030 | 2 097 071 | 200 000 | 485 229 841 | 1 600 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p192-t429 pages=192 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6694,10 +6439,8 @@ L'exercice 2012 verra en particulier la poursuite de la modernisation du cadre d
 <!-- p. 193 -->
 <!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 305 Stratégie économique et fiscale 193 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p193-t237 pages=193 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Demandées pour 2012 | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Demandés pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -6725,10 +6468,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2012 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2012. L'impact des dispositions fiscales de ce dernier sur les recettes 2012 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p194-t342 pages=194 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p194-t342 pages=194 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2010 | Chiffrage › pour 2011 | Chiffrage › pour 2012 |
 | --- | --- | --- | --- | --- |
@@ -6761,10 +6503,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p195-t236 pages=195 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6926,7 +6666,7 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 ### INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture
 
 <!-- tableau id=p202-t442 pages=202 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6954,7 +6694,7 @@ La présentation de l’indicateur a été modifiée en PAP 2010 de façon à fa
 ### INDICATEUR 1.2 : Fiabilité des prévisions de recettes fiscales
 
 <!-- tableau id=p203-t273 pages=203 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6975,7 +6715,7 @@ Le second sous-indicateur retient le pourcentage de textes d’application publi
 ### INDICATEUR 2.1 : Délais de codification et de production des textes d’application
 
 <!-- tableau id=p203-t698 pages=203 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | Date d’achèvement du code applicable au 1er janvier | Unité › Date | 2009 Réalisation › 7 avril 2009 | 2010 Réalisation › 27 avril 2010 | 2011 Prévision PAP 2011 › 1er avril 2011 | 2011 Prévision actualisée › 9 juin 2011 | 2012 Prévision › 1er avril 2012 | 2013 Cible › 1er avril 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6994,7 +6734,7 @@ Les normes européennes contribuent à renforcer l’harmonisation des règles �
 ### INDICATEUR 3.1 : Performance des services pour la transposition des directives sous la responsabilité de la Direction générale du Trésor
 
 <!-- tableau id=p204-t482 pages=204 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7030,7 +6770,7 @@ L’objectif est de rendre plus efficace le réseau national et international de
 ### INDICATEUR 4.1 : Taux de satisfaction sur les demandes de veilles sectorielles et d’analyses comparatives internationales
 
 <!-- tableau id=p205-t390 pages=205 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7056,7 +6796,7 @@ L’indicateur proposé à compter du PAP 2012 vise à mesurer la capacité de l
 ### INDICATEUR 5.1 : Capacité de la Banque de France à traiter dans les meilleurs délais un dossier de surendettement
 
 <!-- tableau id=p206-t248 pages=206 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision actualisée | 2012 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7075,10 +6815,8 @@ Source des données : Banque de France
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p207-t221 pages=207 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7088,10 +6826,8 @@ Source des données : Banque de France
 | Total |  | 148 695 211 | 358 119 905 | 506 815 116 | 148 695 211 | 358 119 905 | 506 815 116 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p207-t424 pages=207 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -7111,10 +6847,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 944 512 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p207-t681 pages=207 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p207-t681 pages=207 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7149,10 +6884,8 @@ Pour 2012, le schéma d’emplois correspond à une réduction de 27 ETP. Le pla
 
 Dix pays sont concernés par la 5ème vague de dévolution à l’opérateur UBIFRANCE, pour un total de 50 ETPT : l’Angola, la Bulgarie, le Cameroun, la Colombie, la Côte d’Ivoire, le Kazakhstan, le Liban, la Libye, la Lettonie et les Philippines. Pour l’année 2012, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
-### HYPOTHÈSES DE SORTIES
-
 <!-- tableau id=p208-t538 pages=208 -->
-HYPOTHÈSES DE SORTIES
+- **Titre** : HYPOTHÈSES DE SORTIES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7167,10 +6900,8 @@ Toutes catégories confondues, 288 départs sont prévus dont 19 au titre des d�
 <!-- p. 209 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 209 -->
 
-### HYPOTHÈSES D’ENTRÉES
-
 <!-- tableau id=p209-t148 pages=209 -->
-HYPOTHÈSES D’ENTRÉES
+- **Titre** : HYPOTHÈSES D’ENTRÉES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7184,10 +6915,8 @@ Toutes catégories confondues, 174 recrutements sont prévus par voie de concour
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p209-t405 pages=209 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -7202,10 +6931,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les 175 ETPT inscrits dans la ligne « Autres » correspondent aux effectifs de l’Agence des Participations de l’État (APE), service à compétence nationale rattaché au ministre en charge de l'Économie, et aux trois services à compétence nationale rattachés à la direction générale du Trésor : l’Agence de gestion du réseau international des finances (RESINTER), l’Agence France Trésor (AFT) et, à compter de 2012, la Mission d'appui aux partenariats public-privé (MAPPP), dont les emplois (11 ETPT) étaient rattachés jusqu’à présent au programme 218 « Conduite et pilotage des politiques économique et financière ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p209-t638 pages=209 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -7222,10 +6949,8 @@ Le programme comprend 1 938 ETPT. L’action n°01 « Définition et mise en œu
 
 Les effectifs se répartissent de la façon suivante : 37,8 % en catégorie A+, 23,8 % en catégorie A, 18,1 % en catégorie B et 20,3 % en catégorie C. La prédominance des catégories A et A+ s’explique par la nature des missions d’état-major exercées par l’administration centrale de la direction générale du Trésor et les services à compétence nationale rattachés à cette action. En outre, en 2012, les effectifs rattachés à cette action ont été majorés de 11 ETPT, dont 10 de catégorie A+, par le transfert de la mission d’appui aux partenariats publics-privé (MAPPP) au programme 305. L’action n°02 « Développement international de l’économie française », mise en œuvre par le réseau de la DG Trésor, comporte 1 037 ETPT qui correspondent à 53,5 % du plafond d’emplois du programme. Les effectifs se répartissent de la façon suivante : 8,5 % en catégorie A+, 24,7 % en catégorie A, 9 % en catégorie B et 57,8 % en catégorie C, catégorie qui regroupe les agents de catégorie C à proprement parler (5,6 %), les volontaires internationaux en administration (10,3 %) et les agents de droit local (41,9 %). L’action n°03 « Élaboration de la législation fiscale », mise en œuvre par la direction de la législation fiscale, comporte 192 ETPT qui correspondent à 9,9 % du plafond d’emplois du programme. Les effectifs se répartissent de la façon suivante : 12 % en catégorie A+, 66,1%  en catégorie A, 6,3 % en catégorie B et 15,6 % en catégorie C. Ces agents fournissent des expertises juridiques et budgétaires afin de déterminer et mettre en œuvre la politique fiscale du gouvernement. Ils rédigent et mettent en œuvre les textes d’application de la loi fiscale.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p210-t413 pages=210 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -7238,7 +6963,7 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 <!-- /tableau -->
 
 <!-- tableau id=p210-t548 pages=210 -->
-Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
+- **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 
 | intégralement gérés | partiellement gérés (agents en détachement, en MAD) | gérés pour un autre ministère | gérés pour des organismes autres que les ministères | gérés pour le ministère (CLD, CFA) |
 | --- | --- | --- | --- | --- |
@@ -7256,10 +6981,8 @@ Les effectifs hors plafond d’emplois recouvrent 37 MAD entrantes, la gestion d
 
 Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les effectifs de la partie « réseau » de la DG Trésor, dans la mesure où ceux de la partie centrale sont inclus dans le ratio du programme 218 «Conduite et pilotage des politiques économique et financière ».
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p211-t200 pages=211 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -7283,10 +7006,8 @@ Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les ef
 
 La ligne « Autres » recouvre notamment une prévision à la baisse (-1,2 M€) des indemnités liées au « Réseau » qui se décompose de la manière suivante : -0,4 M€ au titre des indemnités de fin de fonction des agents de droit local (ADL), -0,7 M€ au titre du pécule et -0,1 M€ au titre du coût de la vie. Les coûts moyens d’entrée et de sortie en année pleine sont estimés comme suit. Ces coûts s’entendent hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p211-t540 pages=211 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -7305,10 +7026,8 @@ Le PLF 2012 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- p. 212 -->
 <!-- entete-page: 212 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p212-t135 pages=212 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2012 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7327,10 +7046,8 @@ MESURES CATÉGORIELLES
 
 Un glissement vieillesse technicité (GVT) négatif de -1 M€ est prévu au titre de l’économie naturelle due à l’écart des rémunérations entre les effectifs sortants et entrants, soit une diminution de 0,79 % de la masse salariale 2011. Ce chiffre correspond à la valorisation, au sein des personnels sortants, des seuls agents remplacés. Les personnels du programme connaissent une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents a été provisionnée pour 1,72 M€ représentant 1,35 % de progression de masse salariale. Le GVT solde du programme s’établit donc à 0,72 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p212-t542 pages=212 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2011 | PLF 2012 |
 | --- | --- | --- |
@@ -7351,10 +7068,8 @@ S’agissant des cotisations sociales employeur :
 <!-- p. 213 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 213 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p213-t150 pages=213 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -7377,10 +7092,8 @@ L’action sociale ministérielle (aides aux familles, logement, restauration, s
 <!-- p. 214 -->
 <!-- entete-page: 214 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p214-t173 pages=214 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -7406,9 +7119,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 0 |
 | Estimation du montant maximal de CP nécessaires après 2014 pour couvrir les engagements non couverts au 31/12/2012 *** | (11) = (8) - (9) - (10) | 0 |
 | + |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. En principe, la consommation des crédits sur le programme 305 se fait en AE=CP. Il peut néanmoins survenir dans le règlement de certains marchés un différé, généralement d’un exercice budgétaire, susceptible d’introduire un décalage dans l’imputation des crédits du programme. C’est essentiellement le cas pour plusieurs marchés de prestations intellectuelles passés par l’Agence des participations de l’État, pour un montant estimé annuellement à environ 1,3 M€. Au 31/12/2011, le montant des engagements non couverts par des crédits de paiements est ainsi estimé à 1,3 M€, couvert en 2012. Le solde de 6,7 M€ correspond à des opérations abandonnées et devra faire l’objet de retraits d’engagements.
 
@@ -7417,10 +7130,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
-
 <!-- tableau id=p215-t219 pages=215 -->
-ACTION n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
+- **Titre** : ACTION n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7428,10 +7139,8 @@ ACTION n° 01 : Définition et mise en oeuvre de la politique économique et fin
 | Crédits de paiement | 59 671 836 | 337 850 499 | 397 522 335 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p215-t321 pages=215 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie d’emplois | Effectifs |
 | --- | --- |
@@ -7459,10 +7168,8 @@ L’action n°01 « Définition et mise en œuvre de la politique économique et
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p216-t197 pages=216 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7511,10 +7218,8 @@ Ce montant de 200 K€ correspond aux honoraires de commissariat aux comptes sur
 
 L’ordonnance n° 2009-79 du 22 janvier 2009 créant l'Autorité des normes comptables (ANC) a fusionné le Conseil national de la comptabilité (CNC) et le Comité de la réglementation comptable (CRC) dans un objectif de simplification du processus d'adoption de la réglementation comptable ainsi que de consolidation des compétences face aux instances internationales. En accord avec les entreprises et la profession comptable française, l’ANC est notamment chargée d’apporter la part française de financement des organismes internationaux de normalisation comptable (International Accounting Standards Committee Foundation, European Financial Reporting Advisory Group) et de conduire des projets de recherche en matière comptable. Pour financer ces deux activités, l’ANC bénéficie d’un fonds de concours alimenté par des contributions volontaires des sociétés françaises. En 2012, il est prévu un rattachement de 1,5 M€.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p218-t476 pages=218 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7530,10 +7235,8 @@ Le montant correspond au niveau prévisionnel de la subvention annuelle que l’
 <!-- p. 219 -->
 <!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 305 Stratégie économique et fiscale 219 -->
 
-### ACTION n° 02 : Développement international de l’économie française
-
 <!-- tableau id=p219-t151 pages=219 -->
-ACTION n° 02 : Développement international de l’économie française
+- **Titre** : ACTION n° 02 : Développement international de l’économie française
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7541,10 +7244,8 @@ ACTION n° 02 : Développement international de l’économie française
 | Crédits de paiement | 73 350 529 | 20 269 406 | 93 619 935 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p219-t253 pages=219 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie d’emplois | Effectifs |
 | --- | --- |
@@ -7557,10 +7258,8 @@ EFFECTIFS
 
 Le réseau international de la direction générale du Trésor comprend les services économiques dont la mission est d'informer l'État, les collectivités publiques et les entreprises sur l'ensemble des questions économiques, commerciales et financières internationales, de défendre et promouvoir dans ces domaines les intérêts de la France à l'étranger et de contribuer en particulier à l’exercice des missions de la direction générale du Trésor. Ces services peuvent également être sollicités, en tant que de besoin, par les autres ministères et administrations ayant vocation à connaître de questions à caractère économique. Les services économiques exercent leur mission d’appui aux entreprises dans le respect des dispositions du décret relatif aux attributions d’UBIFRANCE et peuvent représenter l’agence dans les pays où elle ne dispose pas de bureau, pour l’accomplissement de ses missions à l’étranger. Les agents en poste dans les services économiques sont issus des corps des conseillers économiques et des attachés économiques ou bien sont en position de détachement dans l’un des corps en provenance d’autres directions du MINEFI ou d’autres ministères (principalement MAEE, MEDDTL, MAAPRAT). Des agents contractuels de catégorie A, B ou C (en CDD ou en CDI), des fonctionnaires détachés sur contrat (en catégorie B et C), des volontaires internationaux en administration (VIA) et des agents de droit local (ADL) sont également employés au sein des services économiques. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p219-t621 pages=219 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7614,10 +7313,8 @@ Le décret n° 2006-1004 du 10 août 2006 portant attribution du produit des ces
 <!-- p. 222 -->
 <!-- entete-page: 222 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p222-t150 pages=222 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7633,10 +7330,8 @@ Le total des dépenses prévues en 2012 s’élève à 1,94 M€. Ces crédits s
 | Crédits de paiement | 15 672 846 | 0 | 15 672 846 |
 <!-- /tableau -->
 
-### EFFECTIFS
-
 <!-- tableau id=p222-t505 pages=222 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie d’emplois | Effectifs |
 | --- | --- |
@@ -7755,10 +7450,8 @@ AIDE ECONOMIQUE ET FINANCIERE AU DEVELOPPEMENT
 <!-- p. 224 -->
 <!-- entete-page: 224 Stratégie économique et fiscale Programme n° 305 ANALYSE DES COÛTS PLF 2012 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p224-t171 pages=224 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

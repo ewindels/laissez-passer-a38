@@ -239,18 +239,16 @@ La loi « Pacte » et le décret du 22 octobre 2019 autorisent désormais l’É
 
 L’APE compte 6 holdings (dont 5 transparentes5) au sein de son périmètre : CGMF, FDPITMA, Sogepa, TSA, FSI Equation et Giat Industries, cf. tableau ci-dessous. Aucune évolution n’est intervenue depuis l’exercice 2018, si ce n’est une légère diminution du taux de détention d’actions Eramet pour FSI Equation (25,57 % au lieu de 25,66 %) en raison d’un nombre total d’actions Eramet qui a légèrement évolué, au gré des rachats d’actions notamment.
 
-###### Tableau n° 2 : Holdings dans le périmètre de l’APE
-
 <!-- tableau id=p018-t364 pages=18 -->
-Tableau n° 2 : Holdings dans le périmètre de l’APE
+- **Titre** : Tableau n° 2 : Holdings dans le périmètre de l’APE
 
 |  | CGMF (SAS) | FDPITMA | SOGEPA | TSA | FSI Équation | GIAT Industries |
 | --- | --- | --- | --- | --- | --- | --- |
 | % de détention par l’État | 100 % | EPA | 100 % | 1 action de préférence | 100 % | 100 % |
 | › Détient | 25% de SNCM6 | 99,9 % de SFTRF et 67,3 % d’ATMB | 11 % d’Airbus | 26 % de Thales | 25,66 % d’Eramet | 50 % de KNDS et 100 % de SNPE |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Le recours à une holding peut conduire à s’affranchir de la séparation entre opérations en capital et dividendes. En novembre 2019, la holding SOGEPA a intégré une partie de son report à nouveau dans son capital social. En décembre 2019, la SOGEPA a réduit son capital social, du montant de l’augmentation de novembre7. Cette opération a généré une recette de 350 M€ pour le CAS alors qu’une distribution en dividendes aurait abondé le budget général.
 
@@ -369,10 +367,8 @@ EDF (dividende en titres de 665 M€9) et ENGIE (dividende en numéraire de 433 
 
 Source : Cour des comptes d’après APE
 
-###### Tableau n° 3 : Répartition des dividendes en 2019
-
 <!-- tableau id=p027-t442 pages=27 -->
-Tableau n° 3 : Répartition des dividendes en 2019
+- **Titre** : Tableau n° 3 : Répartition des dividendes en 2019
 
 | 2019 - en M€ | Versement en numéraire | Versement en titres | Total |
 | --- | --- | --- | --- |
@@ -388,9 +384,9 @@ Tableau n° 3 : Répartition des dividendes en 2019
 | ADP | 185 |  | 185 |
 | Autres | 114 |  | 114 |
 | Total | 1 698 | 665 | 2 363 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DB
+- **Source** : Cour des comptes d’après DB
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -414,10 +410,8 @@ Dans le périmètre de l’APE, diverses opérations d’apport en capitalont é
 
 Société Le Nickel) et achat d’obligations convertibles (71 M€ à Air France KLM). Le cumul de ces concours financiers est de 442 M€.
 
-###### Tableau n° 4 : Détail des dépenses en 2019
-
 <!-- tableau id=p029-t244 pages=29 -->
-Tableau n° 4 : Détail des dépenses en 2019
+- **Titre** : Tableau n° 4 : Détail des dépenses en 2019
 
 | Périmètre | Objet | Objet | montant € |
 | --- | --- | --- | --- |
@@ -442,9 +436,9 @@ Tableau n° 4 : Détail des dépenses en 2019
 | › |  | Institut pour le Financement du Cinéma et des Industries Culturelles | 1 892 875 |
 | + |  | souscription au capital de la société "pass culture" | 350 000 |
 | › |  | Libération de la souscription à l’augmentation de capital de la SCIC #APTIC | 125 000 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après APE
+- **Source** : Cour des comptes d’après APE
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -505,11 +499,10 @@ Tableau n° 5 : Etapes et produits de l’opération de cessions des titres de F
 | Produit Brut € | 887 967 790 | 712 142 613 | 225 865 557 |  | 61 938 377 | 1 887 914 337 |
 | Commission € | 2 219 919 | 6 409 284 | 564 664 | 5 569 167 |  | 14 763 034 |
 | Produit Net € | 885 747 871 | 705 733 329 | 225 300 893 | -5 569 167 | 61 938 377 | 1 873 151 303 |
+
+- **Note** : Le total des actions cédés par l’État représentera in fine 99,3 millions de titres = 95,7 millions de titres cédés fin 2019 + au maximum 3,6 millions de titres cédés au printemps 2021, soit 18 mois après la 1ère cotation pour les particuliers bénéficiant de l’avantage d’1 action gratuite pour 10 actions souscrites.
+- **Source** : Cour des comptes à partir des données APE
 <!-- /tableau -->
-
-Note : Le total des actions cédés par l’État représentera in fine 99,3 millions de titres = 95,7 millions de titres cédés fin 2019 + au maximum 3,6 millions de titres cédés au printemps 2021, soit 18 mois après la 1ère cotation pour les particuliers bénéficiant de l’avantage d’1 action gratuite pour 10 actions souscrites.
-
-Source : Cour des comptes à partir des données APE
 
 Dans le détail, les produits de cessions FDJ se décomposent en trois catégories principales de souscripteurs :
 
@@ -526,19 +519,17 @@ Le produit total net de cette cession se situe à 1 873,1 M€, déduction faite
 
 Ce taux de commissionnement est nettement plus important que les taux constatés lors des cessions de titres effectuées les années précédentes et recensées sur le CAS PFE. L’indicateur 2.2 Taux des commissions versées par l’État à ses conseils (lors d’opérations de marchés) indique les résultats suivants :
 
-###### Tableau n° 6 : Taux des commissions versées par l’État à ses conseils
-
 <!-- tableau id=p033-t423 pages=33 -->
-Tableau n° 6 :   Taux des commissions versées par l’État à ses conseils
+- **Titre** : Tableau n° 6 :   Taux des commissions versées par l’État à ses conseils
 
 | Conseils + commissions | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | % | 0,008 | 0,1 | 0,007 | 0,78 |
 | Opérations de cessions | Safran | EDF, Renault | Safran | FDJ |
 |  |  | ENGIE |  |  |
-<!-- /tableau -->
 
-Source : RAP 2019 du CAS PFE – Indicateur 2.2 (résultats 2016 – 2018) / estimation Cour des comptes (opération FDJ en 2019)
+- **Source** : RAP 2019 du CAS PFE – Indicateur 2.2 (résultats 2016 – 2018) / estimation Cour des comptes (opération FDJ en 2019)
+<!-- /tableau -->
 
 Le taux de commissionnement de l’opération FDJ est in fine largement supérieur aux opérations conduites ces dernières années par l’APE , mais il s’agissait d’opérations de cessions plus simples, de petite taille et effectuées par blocs de titres avec constitution de livre d’ordres sur une période de temps très courte. À l’inverse, l’opération FDJ est une introduction en bourse complète (« initial public offering » – IPO) plus complexe  (première introduction en Bourse, plusieurs catégories de souscripteurs, plusieurs étapes de placement y compris pour les investisseurs institutionnels…) qui a nécessité une mobilisation de l’ensemblete des banques françaises  de détail, s’agissant d’un placement auprès du grand public. L’État a versé à ses différents intermédiaires via Caceis (filiale du Crédit agricole) la somme de 6,4 M€ et via la Société générale la somme de 8,4 M€, soit un montant total de 14,8 M€ enregistrées en dépenses 2019 du CAS PFE.
 
@@ -617,17 +608,15 @@ Trois indicateurs relèvent de l’objectif n° 1 « Veiller à l’augmentation
 
 ###### Objectif n° 1 « Veiller à l’augmentation de la valeur des participations financières de l’État »
 
-###### Tableau n° 7 : Indicateur de rentabilité opérationnelle des capitaux employés (ROCE) –en %
-
 <!-- tableau id=p038-t544 pages=38 -->
-Tableau n° 7 : Indicateur de rentabilité opérationnelle des capitaux employés (ROCE) –en %
+- **Titre** : Tableau n° 7 : Indicateur de rentabilité opérationnelle des capitaux employés (ROCE) –en %
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Résultat opérationnel/capitaux employés | 4,60 | -2,10 | 5,20 | 5,10 | 4,60 | à renseigner |
-<!-- /tableau -->
 
-Source : PAP 2017, 2018, 2019, 2020 et RAP2019
+- **Source** : PAP 2017, 2018, 2019, 2020 et RAP2019
+<!-- /tableau -->
 
 L’indicateur ROCE porte sur les 62 entreprises du périmètre des comptes combinés de l’APE15. Sa diminution en 2018 est justifiée par la baisse du résultat opérationnel, en dépit d’une amélioration de l’EBITDA, qui s’explique par un accroissement des dotations aux amortissements et de moindres produits de cessions sur immobilisations. Comme l’indique le
 
@@ -638,26 +627,22 @@ L’indicateur ROCE porte sur les 62 entreprises du périmètre des comptes comb
 
 PAP, la détermination d’une cible pour les années futures est délicate du fait de la grande hétérogénéité des entreprises et des secteurs où elles opèrent, ce qui montre les limites de ce type d’indicateurs globaux pour un portefeuille comme celui de l’APE composé d’entreprises dont les performances peuvent être influencées dans des sens opposés par les grands agrégats économiques mondiaux (par exemple, le prix de l’énergie pour les entreprises du secteur énergétique et pour celles du secteur des transports, deux des principaux secteurs du portefeuille APE).
 
-###### Tableau n° 8 : Indicateurs de suivi et de maîtrise de l’endettement
-
 <!-- tableau id=p039-t316 pages=39 -->
-Tableau n° 8 : Indicateurs de suivi et de maîtrise de l’endettement
+- **Titre** : Tableau n° 8 : Indicateurs de suivi et de maîtrise de l’endettement
 
 |  | 2014 | 2015 | 2016 |  | 2017 | 2018 |  | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poids de la dette (ratio dette nette/capitaux propres) | 1,22 | 1,5 | 1,5 | 1,06 |  | 1,03 | à renseigner |  |
 | Soutenabilité de l'endettement (ratio dette nette/EBITDA) | 4,27 | 4,41 | 5,17 | 4,42 |  | 4,48 | à renseigner |  |
 | Dynamique de la dette sur 4 ans en % | \+0,22 | \+30,0 | \+17,6 | \+3,3 |  | \+5,9 | à renseigner |  |
-<!-- /tableau -->
 
-Source : PAP 2017, 2018, 2019, 2020 et RAP 2019
+- **Source** : PAP 2017, 2018, 2019, 2020 et RAP 2019
+<!-- /tableau -->
 
 La diminution sensible de l’indicateur de poids de la dette en 2018 résulte d’une augmentation des capitaux propres (grâce au résultat) plus forte que l’endettement. De même, ce dernier a progressé moins vite que l’EBITDA, ce qui conduit à une amélioration de l’indicateur de soutenabilité de la dette. L’endettement a repris une dynamique un peu plus rapide en 2018, du fait d’un niveau d’investissement insuffisamment couvert par la capacité de financement.
 
-###### Tableau n° 9 : Indicateur TSR – évolution en %
-
 <!-- tableau id=p039-t537 pages=39 -->
-Tableau n° 9 : Indicateur TSR – évolution en %
+- **Titre** : Tableau n° 9 : Indicateur TSR – évolution en %
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -676,18 +661,16 @@ L’indicateur TSR (total share return ou rentabilité totale intégrant la plus
 
 ###### Objectif n° 2 « Assurer le succès des opérations de cession des participations financières »
 
-###### Tableau n° 10 : Écart entre les recettes de cessions et la valeur boursière des participations cédées
-
 <!-- tableau id=p040-t436 pages=40 -->
-Tableau n° 10 : Écart entre les recettes de cessions et la valeur boursière des participations cédées
+- **Titre** : Tableau n° 10 : Écart entre les recettes de cessions et la valeur boursière des participations cédées
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre les recettes de cessions et la valeur boursière moyenne sur les 6 mois de bourse précédant et suivant chaque opération (en M€) | \+100,0 | \+127,0 | -14,1 | \+22,0 | \+123,0 | à renseigner |
 | Ratio écart/recettes de cession | \+3,0% | \+6,4% | -3,9% | \+0,4% | \+9,9% | à renseigner |
-<!-- /tableau -->
 
-Source : PAP 2019 et 2020, RAP 2019
+- **Source** : PAP 2019 et 2020, RAP 2019
+<!-- /tableau -->
 
 Cet indicateur permet de mesurer la capacité de l’APE à procéder aux cessions au bon moment. Il donne une indication intéressante, mais il doit être interprété avec prudence, dans la mesure où le calendrier des cessions subit également des contraintes de différentes natures qui ne relèvent pas de l’APE. Par ailleurs, il serait utile de compléter cet indicateur par une information figurant dans le compte général de l’État sur les plus-values (ou le cas échéant les moins-values) de cession.
 
@@ -696,17 +679,15 @@ Cet indicateur permet de mesurer la capacité de l’APE à procéder aux cessio
 <!-- p. 41 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 41 -->
 
-###### Tableau n° 11 : Taux des commissions versées par l’État à ses conseils en %
-
 <!-- tableau id=p041-t216 pages=41 -->
-Tableau n° 11 : Taux des commissions versées par l’État à ses conseils en %
+- **Titre** : Tableau n° 11 : Taux des commissions versées par l’État à ses conseils en %
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rémunération des conseils de l’État lors d’opérations de marché | 0,030 | 0,030 | 0,008 | 0,100 | 0,007 | 0,831 |
-<!-- /tableau -->
 
-Source : PAP pour 2017, 2018, 2019 pour les données 2014 à 2018, RAP 2019 pour 2019
+- **Source** : PAP pour 2017, 2018, 2019 pour les données 2014 à 2018, RAP 2019 pour 2019
+<!-- /tableau -->
 
 Les coûts incluent les frais de conseils pour le compte de l’État préalablement à une opération de marché et les commissions versées par l’État dans le cadre des syndicats constitués pour la conduite des opérations de marché sur ses participations. Le ratio est calculé en rapportant le montant total des coûts et le montant total des recettes de cessions.
 
@@ -962,17 +943,15 @@ Les crédits PIA 3 représentent 31,2 % des dépenses exécutées sur la mission
 
 Des retours financiers des PIA (remboursements de fonds propres ou quasi-fonds propres, revenus d’intérêt) avaient été enregistrés dans les recettes du CAS PFE pour la première fois en 2018, à hauteur de 105 M€. En 2019, les retours financiers sont plus limités et représentent un montant total de 29,5 M€. Cette situation s’explique par l’existence en 2018 d’importants reversements de fonds financés par le PIA « développement de l’économie numérique et le PIA « économie sociale et solidaires » qui ne se sont pas reproduits en 2019.
 
-###### Tableau n° 13 : Retours financiers des PIA au bénéfice du CAS PFE en 2019 – en M€
-
 <!-- tableau id=p053-t430 pages=53 -->
-Tableau n° 13 : Retours financiers des PIA au bénéfice du CAS PFE en 2019 – en M€
+- **Titre** : Tableau n° 13 : Retours financiers des PIA au bénéfice du CAS PFE en 2019 – en M€
 
 | PIA 1-2 | PIA 3 | Fonds national d'amorçage | Fonds de fonds technologique 3 | Fonds de promotion pour le capital-risque | Total |
 | --- | --- | --- | --- | --- | --- |
 | 0 | 8,698 | 13,999 | 6,622 | 0,171, | 29,491 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Le circuit d’imputation des produits rattachés à des dépenses effectuées à partir du CAS PFE n’a pas évolué depuis la NEB 2018. Conformément à la note du ministre chargé du budget du 8 janvier 2014, les revenus de prêts, d’intérêts versés au titre d’avances d’actionnaire, ou les revenus liés à des titres de participation  sont imputés sur le budget général ; les retours sur investissements en fonds propres ou quasi-fonds propres, tels que les remboursements en principal de prêts participatifs, d’avances d’actionnaires, d’obligations convertibles en actions ou encore de tout produit lié à la cession d’éléments d’actifs sont imputés sur le CAS PFE. Pour mémoire, dans le cadre du traitement comptable et budgétaire des recettes imputées sur un compte d’imputation provisoire au titre de diverses conventions relatives aux investissements d’avenir dans les comptes de l’État, l’APE et le service des immobilisations financières (SIF) mènent de manière concertée une expertise de ces recettes afin de pouvoir proposer au contrôleur budgétaire et comptable ministériel leur régularisation par une imputation soit sur le budget général, soit sur le CAS PFE.
 
@@ -1111,10 +1090,8 @@ https://www.ccomptes.fr/system/files/2019-11/20191112-refere-S2019-1799-societes
 
 COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 63
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p063-t203 pages=63 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1125,7 +1102,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 64 -->
 
 <!-- tableau id=p064-t177 pages=64 -->
-64 COUR DES COMPTES
+- **Titre** : 64 COUR DES COMPTES
 
 |  | le CAS PFE, en recettes comme en dépenses, selon qu’elles relèvent ou non du périmètre de l’État actionnaire. | travers les documents budgétaires établis en gestion annuelle à l’attention du Contrôleur Budgétaire et Comptable Ministériel (Document Prévisionnel de Gestion, Comptes rendus de gestion). |  |  |
 | --- | --- | --- | --- | --- |

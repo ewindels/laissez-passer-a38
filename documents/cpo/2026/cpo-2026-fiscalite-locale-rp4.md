@@ -75,7 +75,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 3 -->
-<!-- pied-page: - 3 - -->
 
 <!-- sommaire -->
     - 1.5.3. Niveau 2 : les évolutions par voie de loi organique — p. 50
@@ -102,7 +101,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 4 - -->
 
 <!-- sommaire -->
   - 4.2. La dépense d’atténuation ne se réduit pas mécaniquement en simplifiant le panier fiscal : les réformes et les incidents de gestion en maintiennent le niveau ... 103 4.3. Les dégrèvements et exonérations préservent les budgets locaux au détriment de la lisibilité fiscale et de l'équilibre des charges entre État et collectivités — p. 105
@@ -133,7 +131,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 5 -->
-<!-- pied-page: - 5 - -->
 
 # SYNTHÈSE
 
@@ -151,7 +148,6 @@ Le bloc communal conserve l’essentiel du pouvoir fiscal local, principalement 
 
 <!-- p. 6 -->
 <!-- entete-page: 6 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 6 - -->
 
 La concentration du levier fiscal sur le foncier constitue l’une des principales conséquences de cette recomposition. La taxe foncière sur les propriétés bâties est devenue l’impôt pivot de la fiscalité locale directe. Elle offre aux communes une ressource relativement robuste, lisible et territorialisée. Toutefois, elle est régressive et son rendement dépend largement de paramètres nationaux, en particulier de la revalorisation des valeurs locatives cadastrales, ainsi que de l’évolution physique du parc immobilier. La progression du produit foncier ne traduit donc pas toujours un choix local d’augmentation de la pression fiscale. Par ailleurs, la concentration du pouvoir fiscal sur le foncier soulève des questions d’équité entre contribuables, de répartition territoriale des bases et de soutenabilité politique de l’impôt.
 
@@ -163,13 +159,11 @@ Les comparaisons internationales confirment qu’il n’existe pas de modèle si
 
 <!-- p. 7 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 7 -->
-<!-- pied-page: - 7 - -->
 
 Le rapport invite, en conséquence, à dépasser la seule lecture organique de l’autonomie financière. Le ratio de ressources propres demeure utile : il constitue une garantie minimale contre une substitution excessive de dotations budgétaires à des ressources localisées. Toutefois, il ne suffit plus à mesurer l’autonomie réelle des collectivités. Il pourrait être complété par des indicateurs portant sur la part des recettes effectivement modulables, le degré de pouvoir local sur les taux et les assiettes, la part des ressources nationales affectées, l’exposition aux cycles économiques ou immobiliers, ainsi que la lisibilité du financement pour les contribuables. L’enjeu n’est pas seulement technique : il touche à la conception même de la décentralisation. Une collectivité territoriale n’est pas uniquement un échelon de mise en œuvre de politiques publiques financé par des ressources attribuées. Elle est une institution responsable devant les habitants, appelée à arbitrer entre niveau de service, niveau de prélèvement, investissement et solidarité. La manière dont elle est financée conditionne donc la portée réelle de sa libre administration. Le rapport montre que l’autonomie financière française demeure protégée en droit, mais qu’elle doit désormais être appréciée de manière plus exigeante, à partir de la capacité concrète des collectivités à comprendre, mobiliser, expliquer et assumer leurs ressources.
 
 <!-- p. 8 -->
 <!-- entete-page: 8 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 8 - -->
 
 ## LISTE DES PROPOSITIONS
 
@@ -191,7 +185,6 @@ o Scénario 2.1 : la restriction de la définition des ressources propres o Scé
 
 <!-- p. 9 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 9 -->
-<!-- pied-page: - 9 - -->
 
 # INTRODUCTION
 
@@ -207,7 +200,6 @@ La difficulté tient d’abord à l’ambivalence de la notion même d’autonom
 
 <!-- p. 10 -->
 <!-- entete-page: 10 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 10 - -->
 
 Cette dissociation s’est accentuée sous l’effet des grandes réformes fiscales intervenues depuis 2010. La suppression de la taxe professionnelle a transformé le lien entre fiscalité économique et territoire. La suppression de la taxe d’habitation sur les résidences principales a recentré la fiscalité communale sur le foncier bâti, tout en substituant des fractions de TVA à certaines ressources antérieures des intercommunalités et des départements. La disparition progressive de la cotisation sur la valeur ajoutée des entreprises comme ressource locale a poursuivi ce mouvement de remplacement d’impôts territorialisés par des recettes nationales affectées. Ces réformes ont souvent répondu à des objectifs légitimes : réduire les effets économiques défavorables de certains impôts, alléger la charge pesant sur les ménages ou les entreprises, préserver les ressources des collectivités, stabiliser leur financement. Toutefois, elles ont déplacé le centre de gravité du système : la ressource locale est de moins en moins souvent le produit d’un impôt local dont les paramètres essentiels sont débattus et votés localement.
 
@@ -221,7 +213,6 @@ Le sujet présente aussi un intérêt particulier dans le contexte actuel des fi
 
 <!-- p. 11 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 11 -->
-<!-- pied-page: - 11 - -->
 
 Le rapport est organisé en cinq parties.
 
@@ -237,7 +228,6 @@ La cinquième partie consiste en plusieurs comparaisons internationales destiné
 
 <!-- p. 12 -->
 <!-- entete-page: 12 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 12 - -->
 
 ### 1. Le cadre juridique de l’autonomie financière des collectivités territoriales
 
@@ -263,7 +253,6 @@ L'initiative sénatoriale de juin 2000 s'inscrit dans une séquence de suppressi
 
 <!-- p. 13 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 13 -->
-<!-- pied-page: - 13 - -->
 
 -suppression de la taxe additionnelle régionale aux droits de mutation à titre onéreux (soit plus de 10 % des recettes fiscales totales des régions) et réduction des droits de mutation à titre onéreux des départements2 ;
 
@@ -285,7 +274,6 @@ Le 22 juin 2000, le président du Sénat Christian Poncelet dépose, conjointeme
 
 <!-- p. 14 -->
 <!-- entete-page: 14 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 14 - -->
 
 ### 1.1.1.3. Une proposition ambitieuse dans sa portée
 
@@ -307,7 +295,6 @@ Ce projet reste toutefois inachevé : une fois adoptée par le Sénat le 26 octo
 
 <!-- p. 15 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 15 -->
-<!-- pied-page: - 15 - -->
 
 ### 1.1.2. La révision constitutionnelle du 28 mars 2003 : le glissement d’une part « prépondérante » à une part « déterminante »
 
@@ -331,7 +318,6 @@ Le Gouvernement défend quant à lui une position de souplesse, faisant valoir q
 
 <!-- p. 16 -->
 <!-- entete-page: 16 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 16 - -->
 
 « déterminante » est présenté comme la solution permettant de conserver une exigence constitutionnelle, sans pour autant verrouiller le financement futur des collectivités.
 
@@ -357,7 +343,6 @@ La loi organique n° 2004-758 du 29 juillet 2004, prise en application de l'arti
 
 <!-- p. 17 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 17 -->
-<!-- pied-page: - 17 - -->
 
 ### 1.1.3.1. Premier débat : la définition des ressources propres et le compromis Fréville
 
@@ -375,7 +360,6 @@ Ce raisonnement a d’ailleurs été repris dans le commentaire aux cahiers de l
 
 <!-- p. 18 -->
 <!-- entete-page: 18 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 18 - -->
 
 -Le principe de subsidiarité (art. 72, deuxième alinéa) conduit à transférer aux collectivités territoriales des compétences exercées jusque-là par l'Etat mais dont la mise en œuvre serait mieux assurée à l'échelon local ;
 
@@ -399,7 +383,6 @@ Saisi du texte définitivement adopté, le Conseil constitutionnel, dans sa déc
 
 <!-- p. 19 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 19 -->
-<!-- pied-page: - 19 - -->
 
 Cette décision présente une triple portée. D'une part, elle confirme que l'article 72-2 exige un ratio chiffré : il n'est pas possible, sans révision constitutionnelle, de supprimer toute traduction quantitative de la garantie. D'autre part, le Conseil se réserve expressément la possibilité de censurer une loi « ayant pour conséquence nécessaire de porter atteinte au caractère déterminant de la part des ressources propres »19 (le Conseil constitutionnel ne s’est toutefois jamais saisi jusqu’ici de cette faculté). Enfin, le Conseil ne précise pas le critère d’analyse qu’il retient pour affirmer que les seuils retenus par la loi organique sont conformes à l’article 72-2 de la Constitution : s’il valide le choix fait par le législateur organique d’avoir retenu les seuils observés en 2003, il n’est pas exclu que d’autres seuils auraient pu être retenus par le législateur organique sans méconnaître la Constitution. Cette indétermination laisse au législateur organique une marge d'appréciation dont il ne s’est jusqu’ici pas saisi.
 
@@ -421,7 +404,6 @@ Or, comme le souligne l'avis Mercier, le ratio organique ne mesure que la troisi
 
 <!-- p. 20 -->
 <!-- entete-page: 20 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 20 - -->
 
 Michel Mercier observe que « la difficile réforme de la fiscalité locale ne rend pas moins nécessaire la garantie de l'autonomie fiscale des collectivités territoriales » et que cette garantie « pourrait emprunter de nouvelles voies ». Il évoque la possibilité d'un partage de grands impôts nationaux – impôt sur le revenu, taxe sur la valeur ajoutée, impôt sur les sociétés – assorti d'une modulation locale limitée, sur le modèle des dispositifs en vigueur dans certains États fédéraux, tout en soulignant la difficulté pratique de mettre en œuvre un tel partage du fait du mode de calcul de ces impôts. Cette piste sera reprise par le rapport du CPO de 2010 dans une perspective comparative. Elle s'est, depuis lors, partiellement concrétisée par l'affectation aux collectivités de fractions de TVA, mais sans modulation locale, ce qui ne participe donc pas de leur autonomie fiscale.
 
@@ -447,7 +429,6 @@ D’une part, la substitution lexicale opérée en 2003 entre la proposition sé
 
 <!-- p. 21 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 21 -->
-<!-- pied-page: - 21 - -->
 
 D’autre part, l'article LO. 1114-2 du CGCT traite à parité deux catégories de ressources : celles dont les collectivités fixent l'assiette, le taux ou le tarif (autonomie fiscale au sens propre) et celles dont la loi se borne à déterminer, par collectivité, le taux ou une part locale d'assiette (localisation formelle d'un impôt national). En fait, ces deux catégories ne procèdent pas du même registre juridique : la première traduit un pouvoir fiscal des collectivités ; la seconde se borne à individualiser le bénéficiaire d'une fraction d'impôt national, sans transférer de capacité de modulation. Cette assimilation, contestée dès 2004 lors des débats parlementaires, a ouvert la voie au décompte progressif, dans les ressources propres, de la part départementale de l’accise sur les énergies, de la taxe spéciale sur les conventions d'assurances (TSCA), de la cotisation sur la valeur ajoutée des entreprises (CVAE), puis des fractions de TVA. Or aucune de ces ressources ne confère aux collectivités un pouvoir de modulation au sens propre.
 
@@ -469,7 +450,6 @@ L'article 72-2 de la Constitution, tel qu’il résulte de la loi constitutionne
 
 <!-- p. 22 -->
 <!-- entete-page: 22 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 22 - -->
 
 Cet alinéa s'articule avec les autres alinéas de l'article 72-2. Le premier alinéa pose le principe de la libre disposition des ressources des collectivités territoriales « dans les conditions fixées par la loi ». L'alinéa 2 prévoit que les collectivités « peuvent recevoir tout ou partie du produit des impositions de toutes natures » et que la loi peut les autoriser à en fixer l'assiette et le taux « dans les limites qu'elle détermine ». L'alinéa 4 prévoit que tout transfert de compétences entre l'État et les collectivités s'accompagne de l'attribution de ressources équivalentes à celles qui étaient consacrées à leur exercice. L'alinéa 5 dispose que la loi prévoit des dispositifs de péréquation destinés à favoriser l'égalité entre collectivités.
 
@@ -493,7 +473,6 @@ Le rapport annuel du Gouvernement au Parlement, transmis en application de l'art
 
 <!-- p. 23 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 23 -->
-<!-- pied-page: - 23 - -->
 
 Le rapport est élaboré par la DGCL à partir des données issues des comptes de gestion des collectivités, retraitées selon une méthodologie exposée infra. Il comporte, dans sa version la plus récente – relative à l'exercice 2023, transmise en 2025 – une partie principale présentant les ratios par catégorie, plusieurs annexes méthodologiques, ainsi qu'une mise en perspective historique depuis 2003. Bien que ce rapport n’ait pas, en lui-même, de portée normative (il constitue seulement un document d'information du Parlement), sa fonction est néanmoins essentielle, dès lors qu’il fournit la traduction chiffrée de l'exigence constitutionnelle de « part déterminante » et que c’est à partir du constat qu’il opère ou non du franchissement du seuil organique que le mécanisme correcteur est déclenché.
 
@@ -519,7 +498,6 @@ La seconde composante fiscale, dite « localisée », recouvre les impositions �
 
 <!-- p. 24 -->
 <!-- entete-page: 24 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 24 - -->
 
 À la date de l'adoption de la loi organique en 2004, deux ressources entraient notamment dans cette catégorie : la taxe intérieure sur les produits pétroliers (TIPP, devenue taxe intérieure de consommation sur les produits énergétiques, TICPE, puis accise sur les produits pétroliers) affectée aux départements puis aux régions au titre de la compensation des transferts de compétences de l'« acte II » de la décentralisation, et la taxe spéciale sur les conventions d'assurance (TSCA) affectée aux départements. Plusieurs autres ressources sont, depuis 2010, comptabilisées dans cette catégorie selon la même qualification juridique : la cotisation sur la valeur ajoutée des entreprises (CVAE) jusqu'à sa suppression progressive, les impositions forfaitaires sur les entreprises de réseaux (IFER), ainsi que les fractions de TVA affectées aux collectivités à compter de 2018. On retrouve également dans cette catégorie des impositions comme la redevance des mines, dont la part locale d’assiette est la quantité de substances minérales extraites ou livrées sur le territoire de la commune ou du département. Il en est de même de l'imposition forfaitaire sur les pylônes électriques dont le tarif par pylône est fixé par arrêté.
 
@@ -545,7 +523,6 @@ Sont exclues du périmètre des ressources propres trois catégories de ressourc
 
 <!-- p. 25 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 25 -->
-<!-- pied-page: - 25 - -->
 
 ### 1.2.3. Le dénominateur : la définition juridique de l'« ensemble des ressources »
 
@@ -577,7 +554,6 @@ La Nouvelle-Calédonie n’est pas concernée par l’application de l’article
 
 <!-- p. 26 -->
 <!-- entete-page: 26 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 26 - -->
 
 ### 1.2.4.2. La portée de l’agrégation par catégorie
 
@@ -603,7 +579,6 @@ L'article LO. 1114-3 du CGCT traduit l'exigence constitutionnelle de « part dé
 
 <!-- p. 27 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 27 -->
-<!-- pied-page: - 27 - -->
 
 ### 1.2.5.1. La fixation des seuils par référence à l'année 2003
 
@@ -641,7 +616,6 @@ Le ratio est calculé annuellement par la DGCL à partir des comptes de gestion 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 28 - -->
 
 Cette méthodologie est précisée dans les annexes du rapport annuel transmis au Parlement. Elle a fait l'objet d'ajustements ponctuels au fil des évolutions législatives, notamment lors de l'intégration des nouvelles ressources qualifiées de propres (CVAE à partir de 2010, IFER à partir de 2010, fractions de TVA à partir de 2018) et lors de la prise en compte des collectivités à statut particulier nouvellement créées (Métropole de Lyon, collectivité de Corse, etc.).
 
@@ -649,25 +623,22 @@ Cette méthodologie est précisée dans les annexes du rapport annuel transmis a
 
 L'évolution des ratios sur la période 2003-2023, telle qu'elle ressort des rapports annuels successifs du Gouvernement au Parlement, est synthétisée au tableau suivant.
 
-#### Tableau n° 1 : Évolution du ratio d'autonomie financière des collectivités territoriales par catégorie, 2003-2023
-
 <!-- tableau id=p028-t265 pages=28 -->
-Tableau n° 1 : Évolution du ratio d'autonomie financière des collectivités territoriales par catégorie, 2003-2023
+- **Titre** : Tableau n° 1 : Évolution du ratio d'autonomie financière des collectivités territoriales par catégorie, 2003-2023
 
 | Catégorie | Ratio 2003 (seuil plancher) | Ratio 2023 | Écart |
 | --- | --- | --- | --- |
 | Bloc communal | 60,8 % | 72,5 % | \+11,7 points |
 | › Départements | 58,6 % | 74,1 % | \+15,5 points |
 | › Régions | 41,7 % | 71,6 % | \+29,9 points |
-<!-- /tableau -->
 
-Source : Rapporteurs, à partir du rapport du Gouvernement au Parlement pris en application de l’article 5 de la loi organique n° 2004-758 du 29 juillet 2004 et relatif à l’autonomie financière des collectivités territoriales Note de lecture : Pour la catégorie des régions, le ratio d'autonomie financière est passé de 41,7 % en 2003 à 71,6 % en 2023, soit un écart de 29,9 points par rapport au plancher organique. Cette évolution traduit l'effet cumulé des transferts de ressources fiscales et de fractions d'impositions nationales intervenus depuis 2004.
+- **Source** : Rapporteurs, à partir du rapport du Gouvernement au Parlement pris en application de l’article 5 de la loi organique n° 2004-758 du 29 juillet 2004 et relatif à l’autonomie financière des collectivités territoriales Note de lecture : Pour la catégorie des régions, le ratio d'autonomie financière est passé de 41,7 % en 2003 à 71,6 % en 2023, soit un écart de 29,9 points par rapport au plancher organique. Cette évolution traduit l'effet cumulé des transferts de ressources fiscales et de fractions d'impositions nationales intervenus depuis 2004.
+<!-- /tableau -->
 
 L'évolution se traduit, pour les trois catégories de collectivités, par un écart positif et globalement croissant entre le ratio constaté et le seuil plancher de 2003. Pour le bloc communal, l'écart s'établit en 2023 à 11,7 points. Pour les départements, il atteint 15,5 points. Pour les régions, il s'élève à 29,9 points.
 
 <!-- p. 29 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 29 -->
-<!-- pied-page: - 29 - -->
 
 #### Graphique n° 1 : Évolution du ratio d'autonomie financière des collectivités territoriales par catégorie, 2003-2023
 
@@ -695,7 +666,6 @@ L'analyse est conduite en quatre temps. Une première section restitue, à titre
 
 <!-- p. 30 -->
 <!-- entete-page: 30 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 30 - -->
 
 ### 1.3.1. Le point de départ : la jurisprudence antérieure à la révision constitutionnelle de 2003
 
@@ -717,7 +687,6 @@ L'entrée en vigueur de l'article 72-2 alinéa 3 et de la loi organique du 29 ju
 
 <!-- p. 31 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 31 -->
-<!-- pied-page: - 31 - -->
 
 ### 1.3.2. La décision fondatrice n° 2004-500 DC du 29 juillet 2004 : le cadre interprétatif du dispositif organique
 
@@ -739,7 +708,6 @@ Le Conseil constitutionnel s'est prononcé, dans la même décision, sur la déf
 
 <!-- p. 32 -->
 <!-- entete-page: 32 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 32 - -->
 
 Au considérant 10 de la décision, le Conseil constitutionnel a indiqué que « les recettes fiscales qui entrent dans la catégorie des ressources propres des collectivités territoriales s'entendent, au sens de l'article 72-2 de la Constitution, du produit des impositions de toutes natures non seulement lorsque la loi autorise ces collectivités à en fixer l'assiette, le taux ou le tarif, mais encore lorsqu'elle en détermine, par collectivité, le taux ou une part locale d'assiette ». Le commentaire aux cahiers de cette décision éclaire la portée d’une telle formulation de la décision du Conseil constitutionnel en relevant que cela désigne « des impôts nationaux dont la loi ‘localise’ une part locale d'assiette ou le taux, de manière à en répartir le montant entre collectivités selon une clé préétablie et stable » et ajoute que cette définition garantit que « la ventilation des produits fiscaux en cause [soit] ainsi mise à l'abri de décisions exogènes arbitraires ou contingentes ».
 
@@ -759,7 +727,6 @@ Depuis l'entrée en vigueur de l'article 72-2 alinéa 3, le Conseil constitution
 
 <!-- p. 33 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 33 -->
-<!-- pied-page: - 33 - -->
 
 ### 1.3.3.1. La décision n° 2009-599 DC du 29 décembre 2009 : la suppression de la taxe professionnelle
 
@@ -779,7 +746,6 @@ En deuxième lieu, le Conseil constitutionnel a refusé d'examiner la réforme a
 
 <!-- p. 34 -->
 <!-- entete-page: 34 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 34 - -->
 
 En troisième lieu, le Conseil, au paragraphe 16 de sa décision, a précisé l'extension de la définition des ressources propres aux fractions d'impositions nationales individualisées par catégorie de collectivités. Aux termes de la décision, sont notamment qualifiées de ressources propres les impositions de toutes natures lorsque la loi « procède à une répartition de ces recettes fiscales au sein d'une catégorie de collectivités territoriales »34. Cette précision, qui a été commentée comme un enrichissement de la définition issue de la décision n° 2004-500 DC, a sécurisé par la suite la qualification de ressource propre des fractions de TVA dont l'individualisation par collectivité repose sur une clé de répartition légale.
 
@@ -799,7 +765,6 @@ D’autre part, s’agissant du remplacement de la part départementale de taxe 
 
 <!-- p. 35 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 35 -->
-<!-- pied-page: - 35 - -->
 
 ### 1.3.3.4. La décision n° 2025-874 DC du 13 février 2025 : le gel des fractions de TVA et le dispositif de lissage conjoncturel
 
@@ -815,7 +780,6 @@ S’agissant du dispositif de lissage conjoncturel, le Conseil constitutionnel e
 
 <!-- p. 36 -->
 <!-- entete-page: 36 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 36 - -->
 
 ### 1.4. L’analyse comparée des notions d’autonomie financière, autonomie fiscale et autonomie de gestion des collectivités locales
 
@@ -839,7 +803,6 @@ Cette typologie, élaborée dans le cadre des travaux préparatoires de la loi o
 
 <!-- p. 37 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 37 -->
-<!-- pied-page: - 37 - -->
 
 ### 1.4.1.2. La grille d'analyse de l'OCDE : la classification des pouvoirs de prélèvement
 
@@ -867,7 +830,6 @@ L’apport de cette grille d’analyse est essentiellement de nature comparative
 
 <!-- p. 38 -->
 <!-- entete-page: 38 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 38 - -->
 
 ### 1.4.1.3. Les indicateurs multidimensionnels de France Stratégie (note d'analyse n° 80, juillet 2019)
 
@@ -903,7 +865,6 @@ Cette grille d’analyse est centrée sur l’autonomie, c’est-à-dire les mar
 
 <!-- p. 39 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 39 -->
-<!-- pied-page: - 39 - -->
 
 ### 1.4.2. L'autonomie fiscale : pouvoir de taux, pouvoir d'assiette, pouvoir de tarif
 
@@ -929,7 +890,6 @@ La mesure de l'autonomie fiscale au sens strict procède d'une démarche analyti
 
 <!-- p. 40 -->
 <!-- entete-page: 40 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 40 - -->
 
 -au sens strict : seules les impositions dont l’assiette est territorialisée et le taux fixé par les assemblées délibérantes des collectivités sont retenues (soit TFPB, TFNB, CFE, TH, taxe de séjour, taxe d’aménagement, TASCOM, TCFE et taxe sur les certificats d’immatriculation) ;
 
@@ -939,10 +899,8 @@ La mesure de l'autonomie fiscale au sens strict procède d'une démarche analyti
 
 Cela aboutissait aux niveaux d’autonomie fiscale détaillés dans le tableau n°2 ci-dessous.
 
-#### Tableau n° 2 : Projection du ratio d’autonomie fiscale des collectivités territoriales en 2022, après suppression de la taxe d’habitation
-
 <!-- tableau id=p040-t324 pages=40 -->
-Tableau n° 2 : Projection du ratio d’autonomie fiscale des collectivités territoriales en 2022, après suppression de la taxe d’habitation
+- **Titre** : Tableau n° 2 : Projection du ratio d’autonomie fiscale des collectivités territoriales en 2022, après suppression de la taxe d’habitation
 
 | Taux d’autonomie fiscale | Bloc communal | Départements | Régions |
 | --- | --- | --- | --- |
@@ -961,21 +919,18 @@ La reproduction de ce calcul à partir des données de l’année 2024 aboutit �
 
 <!-- p. 41 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 41 -->
-<!-- pied-page: - 41 - -->
-
-#### Tableau n° 3 : Projection du ratio d’autonomie fiscale des collectivités territoriales en 2024
 
 <!-- tableau id=p041-t108 pages=41 -->
-Tableau n° 3 : Projection du ratio d’autonomie fiscale des collectivités territoriales en 2024
+- **Titre** : Tableau n° 3 : Projection du ratio d’autonomie fiscale des collectivités territoriales en 2024
 
 | Taux d’autonomie fiscale | Bloc communal | Départements | Régions |
 | --- | --- | --- | --- |
 | Au sens strict | 36,3 % | 0,6 % | 7,6 % |
 | › Au sens intermédiaire | 39,1 % | 21,5 % | 27,9 % |
 | › Au sens large | 40,8 % | 23,2 % | 30,1 % |
-<!-- /tableau -->
 
-Source : Rapporteurs à partir des données OFGL 2024.
+- **Source** : Rapporteurs à partir des données OFGL 2024.
+<!-- /tableau -->
 
 ### 1.4.3. L'autonomie financière au sens organique : la notion juridique en vigueur
 
@@ -999,7 +954,6 @@ Cette dimension articule deux composantes :
 
 <!-- p. 42 -->
 <!-- entete-page: 42 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 42 - -->
 
 -la stabilité ex post, c'est-à-dire l'absence de variations brutales du volume des recettes effectivement perçues par rapport aux prévisions ou par rapport aux exercices antérieurs.
 
@@ -1023,7 +977,6 @@ Ces deux dispositifs portent directement sur l'autonomie de la ressource au sens
 
 <!-- p. 43 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 43 -->
-<!-- pied-page: - 43 - -->
 
 Par ailleurs, il peut être relevé que certaines assiettes fiscales locales – notamment les DMTO pour les départements et la CVAE pour les régions et le bloc communal jusqu'à sa suppression progressive – présentent une forte sensibilité à la conjoncture économique et immobilière. La volatilité des recettes correspondantes peut affecter la stabilité ex post du volume des ressources, indépendamment du pouvoir de modulation des collectivités. Il en va de même du produit de la TVA dont une partie est désormais affectée aux collectivités territoriales et dont l’exécution s’est parfois récemment écartée du niveau de la prévision. Ainsi, la prévision du PLF 2024 à l'automne 2023 a surestimé les recettes de TVA (toutes administrations confondues) de 5,5 %, soit environ 11 milliards d'euros d'écart par rapport à l'exécution. À l’inverse, la prévision pour l’année 2021 s’est avérée inférieure de 11,7 % (soit 10 Md€) aux résultats effectifs.
 
@@ -1051,7 +1004,6 @@ Une part substantielle des budgets des collectivités est consacrée à des dép
 
 <!-- p. 44 -->
 <!-- entete-page: 44 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 44 - -->
 
 Le revenu de solidarité active (RSA). Le RSA, dont la gestion a été transférée aux départements en 2009, est une prestation dont le montant unitaire et les conditions d'attribution sont fixés par l'État. Les départements ne disposent d'aucun pouvoir de modulation sur ces paramètres ; ils assument toutefois la charge financière du versement de la prestation, dans la limite de la compensation financière prévue par l'article 72-2 alinéa 4 de la Constitution. La compensation initiale a été calculée sur la base des dépenses constatées au moment du transfert ; l'évolution ultérieure des dépenses, sous l'effet de la dynamique de la prestation, n'a pas été intégralement compensée par l'État, ce qui a fait l'objet de débats récurrents et de mécanismes correcteurs successifs45.
 
@@ -1073,7 +1025,6 @@ Les normes applicables à la fonction publique territoriale. Les règles statuta
 
 <!-- p. 45 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 45 -->
-<!-- pied-page: - 45 - -->
 
 Les normes techniques sectorielles. Plusieurs domaines de compétence décentralisée font l'objet de normes techniques fixées par l'État : normes de construction et d'accessibilité des bâtiments scolaires (compétence du bloc communal pour les écoles, des départements pour les collèges, des régions pour les lycées), normes de qualité des services de transport (compétence des régions pour les transports régionaux), normes environnementales applicables à la gestion des déchets (compétence des EPCI).
 
@@ -1099,7 +1050,6 @@ L'autonomie de gestion ne fait pas l'objet d'une garantie organique en droit fra
 
 <!-- p. 46 -->
 <!-- entete-page: 46 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 46 - -->
 
 ### 1.4.6. Analyse croisée des quatre dimensions de l’autonomie financière
 
@@ -1137,7 +1087,6 @@ Pour chaque scénario examiné dans la présente partie, le rapport retient une 
 
 <!-- p. 47 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 47 -->
-<!-- pied-page: - 47 - -->
 
 -Le véhicule normatif requis.
 
@@ -1175,7 +1124,6 @@ Ces scénarios n'apportent pas, en eux-mêmes, de protection accrue contre des �
 
 <!-- p. 48 -->
 <!-- entete-page: 48 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 48 - -->
 
 ### 1.5.2.1. Scénario 1.1 : la création d'un indicateur complémentaire d'autonomie fiscale par voie de loi ordinaire
 
@@ -1203,7 +1151,6 @@ Contenu du scénario. Ce scénario consisterait à enrichir le contenu du rappor
 
 <!-- p. 49 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 49 -->
-<!-- pied-page: - 49 - -->
 
 Le scénario pourrait s'appuyer sur les éléments déjà publiés par la DGCL dans les annexes méthodologiques du rapport annuel en les systématisant et en les complétant. Il s'inscrit dans la logique de la réserve d'interprétation de la décision n° 2004-500 DC précitée, qui a imposé au législateur organique de mettre le Parlement à même de connaître la part des ressources propres pour chaque collectivité.
 
@@ -1241,7 +1188,6 @@ Contenu du scénario. Le scénario consisterait à imposer la publication d’un
 
 <!-- p. 50 -->
 <!-- entete-page: 50 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 50 - -->
 
 #### Analyse selon la grille de critères :
 
@@ -1273,7 +1219,6 @@ Contenu du scénario. Le scénario consisterait à modifier l'article LO. 1114-2
 
 <!-- p. 51 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 51 -->
-<!-- pied-page: - 51 - -->
 
 - Effet attendu sur l'indicateur d'autonomie financière : effet à la baisse, mécaniquement et significativement. À défaut de modification simultanée des seuils planchers de l'article LO. 1114-3 du CGCT (voir scénario suivant), ce scénario entraînerait un franchissement à la baisse du seuil pour l'ensemble des catégories de collectivités. Le franchissement déclencherait, en application de l'article LO. 1114-4 du CGCT, l'obligation pour le législateur de prendre des dispositions correctrices en LFI à N+2.
 
@@ -1299,7 +1244,6 @@ Contenu du scénario. Le scénario consisterait à combiner la restriction de la
 
 <!-- p. 52 -->
 <!-- entete-page: 52 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 52 - -->
 
 ### 1.5.3.3. Scénario 2.3 : l'introduction d'un double indicateur dans la loi organique
 
@@ -1335,7 +1279,6 @@ Contenu du scénario. Le scénario consisterait à modifier l'alinéa 3 de l'art
 
 <!-- p. 53 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 53 -->
-<!-- pied-page: - 53 - -->
 
 -une exigence relative à la part des « ressources propres » au sens élargi (incluant les fractions d'impositions nationales individualisées par collectivité et les redevances) dans les ressources totales.
 
@@ -1371,13 +1314,11 @@ Contenu du scénario. Le scénario consisterait à supprimer l'alinéa 3 de l'ar
 
 <!-- p. 54 -->
 <!-- entete-page: 54 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 54 - -->
 
 - Cohérence avec les principes du dispositif actuel : faible. Le scénario revient sur l'équilibre central de la révision de 2003. Cette révision peut toutefois être justifiée pour les départements et les régions qui ont perdu la compétence générale en 2015 et dont les compétences s’exercent dans un cadre largement déterminé au niveau national.
 
 <!-- p. 55 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 55 -->
-<!-- pied-page: - 55 - -->
 
 ### 2. Les ressources propres des collectivités territoriales ont connu une transformation structurelle profonde, qui en a modifié la nature, la composition et la dynamique
 
@@ -1395,13 +1336,11 @@ Sous cet angle, la période ouverte en 2010 constitue un tournant majeur. La sup
 
 <!-- p. 56 -->
 <!-- entete-page: 56 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 56 - -->
 
 [^53]: 53 Loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, art. 2, supprimant la taxe professionnelle et instituant la contribution économique territoriale. 54 Loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, art. 78, instituant la DCRTP et le FNGIR pour assurer la neutralité de la réforme.
 
 <!-- p. 57 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 57 -->
-<!-- pied-page: - 57 - -->
 
 Encadré n°1 : la réforme de la taxe professionnelle
 
@@ -1417,7 +1356,6 @@ En effet, la réforme a fragmenté ce qui était jusque-là un impôt économiqu
 
 <!-- p. 58 -->
 <!-- entete-page: 58 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 58 - -->
 
 Le mouvement a été amplifié par la spécialisation croissante des impôts locaux selon les catégories de collectivités. Présentée comme un vecteur de simplification et de responsabilisation, cette spécialisation a conduit à concentrer l'autonomie fiscale résiduelle dans le bloc communal, tandis que les départements et les régions s'orientaient progressivement vers un financement plus dépendant de taxes partagées, de fractions d'impôts nationaux ou de compensations budgétaires. La recomposition du périmètre des ressources propres a ainsi redistribué inégalement, entre catégories de collectivités, les leviers de taux et les assiettes véritablement territorialisées. Cette redistribution est cependant cohérente avec la perte de la compétence générale par les départements et les régions depuis 2015.
 
@@ -1431,7 +1369,6 @@ Ce recentrage a plusieurs conséquences. D’abord, la compensation communale de
 
 <!-- p. 59 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 59 -->
-<!-- pied-page: - 59 - -->
 
 La troisième étape de cette recomposition a été la disparition de la CVAE comme ressource locale à compter de 2023, puis le rééchelonnement de sa suppression pour les entreprises jusqu’en 2030. La loi de finances pour 202561 a confirmé ce report et institué, pour 2025, une contribution complémentaire temporaire assise sur la CVAE, au taux de 47,4 %, avant une extinction progressive d’ici 2030. Le taux effectif maximal de la CVAE s’élève à 0,19 % en 2025, à 0,28 % en 2026 et 2027, à 0,19 % en 2028, puis à 0,09 % en 2029, avant disparition prévue en 2030. Toutefois, le basculement a déjà eu lieu pour les collectivités : depuis 2023, la compensation de la perte de CVAE s’effectue par l’attribution d’une fraction de TVA. Les notices fiscales adressées par la DGFiP aux communes62 et aux EPCI63 montrent que cette compensation comprend une part fixe correspondant à la moyenne des produits de CVAE perçus entre 2020 et 2023 et une part dynamique adossée à la TVA nationale, répartie via un fonds national d’attractivité économique.
 
@@ -1443,7 +1380,6 @@ Les effets de ces réformes se lisent désormais clairement dans la structure de
 
 <!-- p. 60 -->
 <!-- entete-page: 60 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 60 - -->
 
 Le périmètre des ressources propres n'a pas été réduit mais déplacé au cours des quinze dernières années. Le droit organique a permis d’absorber des réformes fiscales massives sans rupture du ratio constitutionnel d’autonomie financière. Le prix de cette résilience juridique a toutefois été une modification profonde de la substance de l’autonomie locale. À mesure que les impôts proprement locaux ont été supprimés, spécialisés, compensés ou remplacés, les ressources des collectivités locales se sont  éloignées de la décision locale. Le système actuel repose davantage qu’auparavant sur des recettes affectées et dynamiques, mais dont les collectivités ne maîtrisent ni l’assiette ni le taux. La notion de ressources propres, qui avait été conçue en 2004 comme un instrument de garantie, est ainsi devenue le support d’un paradoxe : elle protège la part des ressources affectées aux collectivités locales dans l’ensemble des recettes, sans garantir pour autant le maintien d’un véritable pouvoir fiscal local, conformément à l’intention initiale du législateur.
 
@@ -1457,7 +1393,6 @@ La recomposition des ressources locales engagée depuis 2010 a eu pour effet pri
 
 <!-- p. 61 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 61 -->
-<!-- pied-page: - 61 - -->
 
 Stabilité et autonomie doivent également être soigneusement distinguées. Le foncier constitue une assiette relativement prévisible : les bases sont adossées à des valeurs locatives cadastrales, réévaluées selon des règles nationales, et l’évolution annuelle du produit dépend ensuite, pour l’essentiel, de la combinaison entre cette revalorisation forfaitaire, les créations physiques de locaux et, le cas échéant, les décisions locales sur les taux. Cette architecture explique que la progression du produit de taxe foncière ne reflète pas mécaniquement un choix local d’augmentation de la pression fiscale. La DGCL souligne ainsi que la progression des impôts locaux ne dépend pas toujours des décisions communales, car elle peut résulter d’abord de la revalorisation annuelle des valeurs locatives. L’effet base a nettement dominé l’effet taux dans la progression récente de la TFPB pour les communes68. La fiscalité foncière est dynamique, mais son élasticité à la croissance en volume est faible. Elle réagit bien davantage à l’inflation et à l’évolution du parc immobilier qu’aux fluctuations immédiates de l’activité ou de l’emploi, comme l’illustrent les trois dernières années.
 
@@ -1473,7 +1408,6 @@ Cette faible élasticité conjoncturelle ne signifie pas que les collectivités 
 
 <!-- p. 62 -->
 <!-- entete-page: 62 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 62 - -->
 
 Dans cet ensemble, la CFE occupe une position intermédiaire. Elle demeure un impôt économique local, assis lui aussi sur des valeurs locatives foncières, ce qui la rapproche davantage d’une fiscalité immobilière appliquée aux entreprises que d’un véritable impôt local sur l’activité. En 2023, alors même que le produit global des impôts économiques chutait de 45 % du fait de la disparition de la part locale de CVAE, la CFE progressait de 7,1 %, passant de 7,1 Md€ à 7,6 Md€. Cette hausse provenait d’abord de celle des bases (+3,4 %), tandis que le taux moyen intercommunal progressait légèrement, à 26,71 %74 contre 26,55 % en 2022. En 2024, la progression se poursuit à un rythme plus faible : les bases de CFE n’augmentent plus que de 1,2 % et le taux moyen intercommunal atteint 26,86 %, ce qui confirme que le rendement de la CFE, lui aussi, est davantage soutenu par l’évolution de l’assiette que par une stratégie active de relèvement des taux75. Selon les données de la DGCL (2026)76, la CFE intercommunale a progressé de 4,4 % en 2025, témoignant d'une légère accélération après le ralentissement de 2024, sans pour autant que les données disponibles permettent à ce stade de distinguer un effet base et un effet taux pour cet exercice. La CFE conserve donc une dimension économique, mais sa dynamique est moins celle d’un impôt sensible au cycle que celle d’une base foncière professionnelle.
 
@@ -1485,7 +1419,6 @@ Enfin, la recomposition a des effets sur la répartition de la charge fiscale et
 
 <!-- p. 63 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 63 -->
-<!-- pied-page: - 63 - -->
 
 Cette évolution est également susceptible de soulever des difficultés particulières dans les communes où la progression de la population résidente repose principalement sur l’augmentation du nombre de locataires plutôt que de propriétaires occupants. Dans ces territoires, la demande de services publics locaux (équipements scolaires, action sociale, propreté, voirie, sécurité, animation culturelle ou sportive) peut croître sans que les ménages qui en bénéficient contribuent directement, à due proportion, à leur financement par la fiscalité directe locale. En effet, la concentration croissante de cette dernière sur les impositions foncières fait peser l’effort fiscal principalement sur les propriétaires, tandis que les locataires ne participent qu’indirectement à cette charge, notamment à travers les loyers ou certaines taxes résiduelles. Il en résulte un décalage croissant entre les bénéficiaires des services publics communaux et les contribuables appelés à en supporter le coût, situation qui peut restreindre les marges de manœuvre fiscales des élus locaux et fragiliser la lisibilité du lien entre fiscalité locale, usage des services et responsabilité politique.
 
@@ -1497,7 +1430,6 @@ La recomposition des finances locales s’est traduite par un déplacement du po
 
 <!-- p. 64 -->
 <!-- entete-page: 64 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 64 - -->
 
 #### Graphique n° 2 : Principales ressources locales à déterminants exogènes en 2024 (en Md€)
 
@@ -1552,7 +1484,6 @@ Source : Rapporteurs, d’après les données OFGL, Les finances des collectivit
 
 <!-- p. 65 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 65 -->
-<!-- pied-page: - 65 - -->
 
 La montée en puissance des fractions de TVA constitue la principale transformation au cours des dernières années. En 2024, elles représentent 52,487 Md€, en hausse de 3,3 % après deux exercices beaucoup plus dynamiques, marqués par la compensation de la suppression de la CVAE et par la poursuite des effets de la réforme de la taxe d’habitation. La répartition par niveau de collectivités montre l’ampleur de cette bascule : 13,96 Md€ sont attribués aux groupements à fiscalité propre, 20,69 Md€ aux départements et 16,41 Md€ aux régions et collectivités territoriales uniques. Les communes perçoivent 1,42 Md€ au titre de dispositifs plus spécifiques81. L’OFGL souligne que cette ressource est devenue « la plus importante » du système fiscal local et qu’elle a profondément bouleversé l’équilibre des recettes, en particulier pour les régions, pour lesquelles les concours financiers de l’État sont désormais marginaux depuis la substitution de TVA à la DGF82.
 
@@ -1566,7 +1497,6 @@ Le second facteur de vulnérabilité conjoncturelle réside dans les droits de m
 
 <!-- p. 66 -->
 <!-- entete-page: 66 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 66 - -->
 
 DGCL souligne que cette contraction a eu plusieurs conséquences financières88 : l'épargne brute des départements a chuté de 32,2 % en 2024 et le délai de désendettement a progressé de 4,2 à 6,7 ans.
 
@@ -1580,7 +1510,6 @@ Le versement mobilité relève aussi d’une logique d’ajustement de la ressou
 
 <!-- p. 67 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 67 -->
-<!-- pied-page: - 67 - -->
 
 Les recettes tarifaires et domaniales, enfin, occupent une place plus modeste mais significative dans cette transformation du profil de risque des finances locales. L’OFGL relève qu’en 2024 les ventes de biens et services, c’est-à-dire les redevances, recettes tarifaires ou domaniales, progressent de 6,3 % pour atteindre près de 13 Md€, soit un niveau supérieur d’environ un quart à celui de 2019 ; elles ne représentent toutefois encore que 5,4 % des recettes de fonctionnement des collectivités locales98. Derrière ce total agrégé, les composantes sont diverses. Les droits de stationnement et locations atteignent ainsi 1,06 Md€ (+9,0 %), les recettes de redevance de stationnement et de post-stationnement 1,07 Md€ (+14,5 %), les recettes de transport 1,25 Md€ (+9,0 %), tandis que les revenus des immeubles s’élèvent à 2,94 Md€ (+5,6 %)99. Ces ressources sont dépendantes, soit de la conjoncture économique et touristique, soit des comportements d’usage, ou encore de la possibilité de répercuter dans les tarifs la hausse des coûts de service. Les travaux récents de l’OFGL sur le renouvellement du patrimoine communal confirment que ces recettes de service et les ressources domaniales sont sollicitées pour répondre aux besoins d’investissement. Sur un échantillon de 34 913 communes, il estime le taux de vétusté moyen du patrimoine communal et intercommunal à 44,6 % fin 2024100.
 
@@ -1590,7 +1519,6 @@ La montée des ressources affectées et la progression des recettes tarifaires o
 
 <!-- p. 68 -->
 <!-- entete-page: 68 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 68 - -->
 
 ### 3. L'usage du pouvoir de taux reste contraint par des règles de liaison strictes, même si les collectivités conservent des marges de manœuvre différenciées selon leur catégorie
 
@@ -1608,7 +1536,6 @@ Les données disponibles pour les années récentes corroborent ce constat d’u
 
 <!-- p. 69 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 69 -->
-<!-- pied-page: - 69 - -->
 
 #### Graphique n° 4 : Comportements de vote sur le taux de TFPB communale (% des communes)
 
@@ -1662,7 +1589,6 @@ Ce diagnostic doit être complété par une lecture en population plutôt qu’e
 
 <!-- p. 70 -->
 <!-- entete-page: 70 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 70 - -->
 
 #### Graphique n° 5 : Communes ayant augmenté leur taux de TFPB - poids en population (%)
 
@@ -1715,7 +1641,6 @@ La situation est différente pour la THRS. Depuis 2023, après la période de ge
 
 <!-- p. 71 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 71 -->
-<!-- pied-page: - 71 - -->
 
 En 2024, le périmètre des communes éligibles a été considérablement élargi, passant de 1 136 à 3 697 communes. Sur ce total, 1 461 communes, soit 40 %, ont institué une majoration, contre 308 communes l’année précédente ; 539 d’entre elles ont retenu le taux maximal de 60 %. Le produit de la majoration est ainsi passé de 286 M€ en 2023 à 436 M€ en 2024107. Cette dynamique confirme l’existence d’un usage concentré sur le plan géographique du levier fiscal, adossé à un motif spécifique de politique du logement. La THRS illustre ainsi une tendance plus générale : les instruments fiscaux restant mobilisables en dehors du foncier principal sont employés de façon sélective, dans des territoires ou des contextes particuliers, plutôt que comme des variables d’ajustement d’ensemble.
 
@@ -1729,7 +1654,6 @@ La question des « profils mobilisateurs » doit, dès lors, être abordée avec
 
 <!-- p. 72 -->
 <!-- entete-page: 72 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 72 - -->
 
 L’analyse des comportements fiscaux locaux sur la période récente fait ressortir trois tendances. D’abord, l’usage du pouvoir de taux demeure globalement prudent : la reconduction des taux reste majoritaire pour la TFPB comme pour la THRS, et la stabilité domine également pour la CFE au niveau intercommunal. Ensuite, lorsque le levier est actionné, il se concentre principalement sur la TFPB, impôt le plus productif et le plus immédiatement mobilisable depuis la réforme de la taxe d’habitation. Enfin, les autres leviers apparaissent plus ciblés : la THRS dans les territoires de tension immobilière, la CFE dans un cadre intercommunal plus contraint, souvent marqué par la convergence des taux en FPU. Une telle analyse, fondée sur les données du REI111 croisées avec les indicateurs socio-économiques territoriaux, permettrait d'objectiver les caractéristiques des collectivités qui mobilisent effectivement leur pouvoir fiscal et celles qui, au contraire, absorbent les tensions budgétaires par d'autres voies.
 
@@ -1743,7 +1667,6 @@ Le mécanisme de droit commun repose sur une alternative simple en apparence. Le
 
 <!-- p. 73 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 73 -->
-<!-- pied-page: - 73 - -->
 
 Cette architecture a des conséquences directes sur les marges de manœuvre des assemblées délibérantes. Lorsqu’une collectivité souhaite relever la CFE ou la THRS, elle ne peut généralement le faire qu’en acceptant un mouvement parallèle sur la TFPB, ou sur le taux moyen pondéré des taxes foncières. Le système ne rend pas impossible une différenciation, mais en borne étroitement l’ampleur. La liaison des taux constitue donc moins une simple technique de calcul qu’un principe de répartition implicite de l’effort fiscal entre assiettes. Elle oriente les choix budgétaires vers le foncier, non seulement parce que celui-ci est devenu la principale base territorialisée mais aussi parce qu’il conditionne juridiquement l’usage des autres leviers. Cette logique explique que, même lorsque la collectivité entend accroître prioritairement la fiscalité économique ou la fiscalité sur les résidences secondaires, le système l’incite de facto à mobiliser d’abord ou en parallèle, le pivot foncier114.
 
@@ -1755,7 +1678,6 @@ Une deuxième soupape réside dans la majoration spéciale de CFE. Pour les comm
 
 <!-- p. 74 -->
 <!-- entete-page: 74 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 74 - -->
 
 Un mécanisme voisin existe pour les EPCI soumis à la fiscalité professionnelle unique. Le 5 du I de l’article 1636 B sexies autorise l’EPCI à fixer son taux de CFE lorsqu’il est inférieur à 75 % de la moyenne des EPCI de sa catégorie, sans que l’augmentation soit supérieure à 5 %. Les EPCI concernés sont ceux dont le taux de FPU ou de zone de l’année précédente est inférieur à 75 % de la moyenne nationale de leur catégorie118. Pour 2026, le taux moyen de CFE à ne pas dépasser est de 26,95 %. La majoration spéciale maximale atteint 1,35 point. Là encore, il s’agit moins d’un pouvoir autonome de fixation que d’un mécanisme de rattrapage encadré vers une norme nationale de référence. En pratique, ce dispositif améliore les marges des EPCI à FPU faiblement imposés, mais dans des bornes qui restent étroites et qui ne desserrent qu’à la marge la contrainte générale de liaison.
 
@@ -1769,7 +1691,6 @@ Les évolutions récentes n'ont pas changé la philosophie générale du systèm
 
 <!-- p. 75 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 75 -->
-<!-- pied-page: - 75 - -->
 
 L'usage du levier fiscal demeure ainsi structurellement contraint. Une réforme plus large de la liaison des taux pourrait ouvrir des marges de différenciation accrues, par exemple en autorisant une hausse plus franche de la THRS sans mouvement concomitant sur la TFPB dans les communes touristiques, ou en permettant à certaines intercommunalités d’utiliser plus librement la CFE comme instrument d’attractivité. Une telle évolution modifierait toutefois profondément l’équilibre actuel du système : elle permettrait de concentrer plus nettement l’effort fiscal sur certaines catégories de contribuables ou, inversement, d’alléger certaines assiettes au prix d’un transfert plus explicite vers d’autres. Si l’architecture actuelle peut être critiquée pour sa rigidité, elle a néanmoins pour fonction de limiter ces décrochages et de préserver une certaine comparabilité des structures fiscales locales. Toute réforme de la liaison des taux dépasserait donc le seul angle de la liberté locale. Elle renverrait également à des enjeux d’acceptabilité politique, de répartition de la charge fiscale et de cohérence de l’impôt local. Dans ces conditions, les rapporteurs ne proposent pas une déliaison des taux.
 
@@ -1787,7 +1708,6 @@ La TFPB représente, en 2024, un produit de 41,9 Md€ au profit du bloc communa
 
 <!-- p. 76 -->
 <!-- entete-page: 76 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 76 - -->
 
 ### 3.3.1.1.1. Une dispersion territoriale marquée de la taxe foncière sur les propriétés bâties
 
@@ -1807,16 +1727,13 @@ Enfin, les queues hautes des distributions atteignent des niveaux significatifs.
 
 <!-- p. 77 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 77 -->
-<!-- pied-page: - 77 - -->
 
 ### 3.3.1.1.2. Un foisonnement d’exonérations facultatives
 
 Le corpus des exonérations et abattements facultatifs sur les impôts locaux est d'une densité exceptionnelle : il en existe plus d'une vingtaine sur la seule TFPB (voir le tableau n°4 ci-dessous), couvrant des objectifs aussi hétérogènes que le logement social, l'investissement locatif intermédiaire, l'agriculture biologique, les économies d'énergie, la prévention des risques naturels ou l'installation de nouvelles entreprises.
 
-#### Tableau n° 4 : Exonérations et abattements facultatifs pouvant être adoptés par les communes et EPCI pour la TFPB
-
 <!-- tableau id=p077-t192 pages=77-79 -->
-Tableau n° 4 : Exonérations et abattements facultatifs pouvant être adoptés par les communes et EPCI pour la TFPB
+- **Titre** : Tableau n° 4 : Exonérations et abattements facultatifs pouvant être adoptés par les communes et EPCI pour la TFPB
 
 | Objet | Références | Observations |
 | --- | --- | --- |
@@ -1850,7 +1767,6 @@ Tableau n° 4 : Exonérations et abattements facultatifs pouvant être adoptés 
 
 <!-- p. 79 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 79 -->
-<!-- pied-page: - 79 - -->
 
 Cette prolifération d’exonérations possibles pose deux problèmes. D'une part, les collectivités disposent rarement des outils d'évaluation permettant de mesurer le rapport coût-efficacité de chaque exonération, ce qui conduit à maintenir des délibérations par inertie institutionnelle. D'autre part, la multiplication des exonérations réduit mécaniquement la base taxable, obligeant à relever les taux pour maintenir le niveau de recettes, au détriment des contribuables non éligibles.
 
@@ -1872,7 +1788,6 @@ La taxe foncière sur les propriétés non bâties communale représente, en 202
 
 <!-- p. 80 -->
 <!-- entete-page: 80 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 80 - -->
 
 Cette dispersion traduit l'absence de fait d’une forte discipline locale sur ce taux. À cet égard, il peut être relevé que si la TFPNB est soumise aux règles de liaison de taux avec la TFPB126, celles-ci ne contraignent que les évolutions, non les niveaux en valeur absolue. Une commune peut donc maintenir un taux historiquement très élevé sans contradiction avec le cadre juridique.
 
@@ -1892,7 +1807,6 @@ Source : Rapporteurs, à partir du fichier REI 2024.
 
 <!-- p. 81 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 81 -->
-<!-- pied-page: - 81 - -->
 
 Le coefficient de Gini129 du produit de THRS atteint 0,861, un niveau particulièrement élevé par rapport aux autres impôts directs locaux. À titre de comparaison, l’indice de Gini du produit de TFPB est de 0,68 et celui du produit TFPNB est de 0,72. Concrètement, les 1 % des communes recevant le produit le plus important de cette taxe captent plus de 50 % du produit national et cette part s’élève à plus de 80 % si l’on retient le top 5 % des communes. À l’inverse, la moitié inférieure des communes contribue à moins de 1,5 % du produit total de cet impôt.
 
@@ -1916,7 +1830,6 @@ Source : Rapporteurs, à partir du fichier REI 2024.
 
 <!-- p. 82 -->
 <!-- entete-page: 82 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 82 - -->
 
 Le pouvoir de taux sur la THRS a été progressivement contraint par l'extension à celle-ci des règles de liaison initialement conçues pour la TH (art. 1636 B sexies CGI) : le taux de THRS ne peut notamment pas évoluer plus rapidement que celui de la TFB. Cette règle de liaison a fait l'objet d'amendements répétés au PLF 2024, 2025 puis 2026, traduisant la pression des élus locaux (notamment parisiens) pour une déliaison complète.
 
@@ -1944,7 +1857,6 @@ Cette architecture duale présentait trois défauts identifiés de longue date p
 
 <!-- p. 83 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 83 -->
-<!-- pied-page: - 83 - -->
 
 ### 3.3.1.4.2. La création de la TVLH par la LFI 2026 : une rationalisation structurelle
 
@@ -1974,7 +1886,6 @@ L'article 1594 D du code général des impôts (CGI) confie aux conseils départ
 
 <!-- p. 84 -->
 <!-- entete-page: 84 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 84 - -->
 
 Encadré n°2 : Le relèvement du plafond départemental par la LFI 2025
 
@@ -1998,10 +1909,8 @@ Vague 2 (printemps 2025) : convergence vers 5,00 %. Le relèvement du plafond pa
 
 Si la mobilisation du levier de taux est ample et rapide, son efficacité budgétaire est en revanche structurellement amoindrie par la volatilité de l'assiette à laquelle il s'applique. Les DMTO sont, par construction, indexés sur le nombre et le prix des transactions immobilières, deux variables fortement procycliques. L'analyse des séries produites par l’OFGL fait apparaître une amplitude d'oscillation considérable du produit des DMTO départementaux sur le seul exercice quinquennal récent.
 
-#### Tableau n° 5 : Evolution du produit des DMTO départementaux 2019-2024 (Md€)
-
 <!-- tableau id=p084-t749 pages=84-85 -->
-Tableau n° 5 :  Evolution du produit des DMTO départementaux 2019-2024 (Md€)
+- **Titre** : Tableau n° 5 :  Evolution du produit des DMTO départementaux 2019-2024 (Md€)
 
 | Année | Produit de DMTO (Md€) | Variation annuelle (%) |
 | --- | --- | --- |
@@ -2015,7 +1924,6 @@ Tableau n° 5 :  Evolution du produit des DMTO départementaux 2019-2024 (Md€)
 
 <!-- p. 85 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 85 -->
-<!-- pied-page: - 85 - -->
 
 Source : DGCL, BIS n°190 (novembre 2024) « Les DMTO en 2023 » ; OFGL, base « Comptes des départements ». Note de lecture : Le rendement des DMTO départementaux était de 11,2 Md€ en 2024, soit une baisse de 13,5 %
 
@@ -2029,7 +1937,6 @@ Source : DGCL, Bulletin d’information statistique (BIS) n° 190, novembre 2024
 
 <!-- p. 86 -->
 <!-- entete-page: 86 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 86 - -->
 
 ### 3.3.2.4. La fiscalité communale additionnelle aux DMTO
 
@@ -2053,7 +1960,6 @@ Le versement mobilité est régi par les articles L. 2333-64 à L. 2333-75 du co
 
 <!-- p. 87 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 87 -->
-<!-- pied-page: - 87 - -->
 
 Trois traits particuliers gouvernent la mobilisation du levier. D'abord, depuis la loi PACTE136 du 22 mai 2019, le franchissement à la hausse du seuil de onze salariés est neutralisé pendant cinq années civiles consécutives, ce qui retarde l'assujettissement effectif des entreprises en croissance. Ensuite, depuis la loi d’orientation des mobilités137, l'institution du VM est conditionnée à l'organisation effective d'un service régulier de transport public de personnes sur le ressort de l'AOM : une communauté de communes qui prend la compétence sans organiser de service régulier ne peut pas lever le VM. Enfin, le taux est unique sur l'ensemble du ressort territorial d'une AOM constituée en EPCI à fiscalité propre (communauté de communes, communauté d'agglomération, communauté urbaine, métropole) : toute modulation interne par EPCI n'est juridiquement possible que dans le cas particulier des syndicats mixtes.
 
@@ -2067,12 +1973,9 @@ Cette architecture distingue clairement le versement mobilité des impôts direc
 
 <!-- p. 88 -->
 <!-- entete-page: 88 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 88 - -->
-
-#### Tableau n° 6 : Plafonds du versement mobilité par catégorie d'AOM (en vigueur au 1ᵉʳ janvier 2026)
 
 <!-- tableau id=p088-t096 pages=88 -->
-Tableau n° 6 : Plafonds du versement mobilité par catégorie d'AOM (en vigueur au 1ᵉʳ janvier 2026)
+- **Titre** : Tableau n° 6 : Plafonds du versement mobilité par catégorie d'AOM (en vigueur au 1ᵉʳ janvier 2026)
 
 | Catégorie d'AOM | + | Taux plafond de base | Taux plafond de base | Majoration TCSP | Majoration TCSP | Cumul maximum | Cumul maximum |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2087,11 +1990,10 @@ Tableau n° 6 : Plafonds du versement mobilité par catégorie d'AOM (en vigueur
 | ›› | Versement mobilité additionnel | 0,50 % |  | – |  | 0,50 % |  |
 | ›› | (syndicat mixte SRU) |  |  |  |  |  |  |
 | › Versement mobilité régional et rural (VMRR) |  |  | 0,15 % |  | – |  | 0,15 % |
+
+- **Source** : article L. 2333-67 du CGCT (province) ; article L. 2531-4 du CGCT (Île-de-France) ; article 139 de la LFI 2024 ; loi de finances pour 2025 (art. 118) pour le VMRR.
+- **Lecture** : une AOM de plus de 100 000 habitants ayant décidé la réalisation d'un TCSP peut porter son taux jusqu'à 1,75 %, plafond porté à 1,80 % si l'AOM est un EPCI à fiscalité propre, et à 2,00 % en présence d'une commune touristique. Les bonus de 0,05 % (EPCI) et 0,20 % (commune touristique) sont cumulatifs.
 <!-- /tableau -->
-
-Source : article L. 2333-67 du CGCT (province) ; article L. 2531-4 du CGCT (Île-de-France) ; article 139 de la LFI 2024 ; loi de finances pour 2025 (art. 118) pour le VMRR.
-
-Note de lecture : une AOM de plus de 100 000 habitants ayant décidé la réalisation d'un TCSP peut porter son taux jusqu'à 1,75 %, plafond porté à 1,80 % si l'AOM est un EPCI à fiscalité propre, et à 2,00 % en présence d'une commune touristique. Les bonus de 0,05 % (EPCI) et 0,20 % (commune touristique) sont cumulatifs.
 
 ### 3.3.3.1.3. La règle des trois plafonds en Île-de-France
 
@@ -2101,7 +2003,6 @@ Le relèvement opéré par la LFI 2024 trouve son origine dans le protocole de f
 
 <!-- p. 89 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 89 -->
-<!-- pied-page: - 89 - -->
 
 ### 3.3.3.2. Niveaux de taux et géographie de la mobilisation
 
@@ -2121,7 +2022,6 @@ Le trait le plus saillant de la mobilisation du versement mobilité (hors Île-d
 
 <!-- p. 90 -->
 <!-- entete-page: 90 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 90 - -->
 
 La concentration du produit national est, en conséquence, très élevée. Selon les données 2021 du rapport sénatorial précité, environ deux tiers du produit du VM hors Île-de-France bénéficient aux vingt-huit agglomérations dotées d'un TCSP lourd (métro, tramway, BHNS structurant) ; la moitié bénéficie aux agglomérations de plus de 400 000 habitants. À cette concentration géographique s'ajoute une concentration verticale : Île-de-France Mobilités à elle seule capte un peu plus de 40 % du produit national.
 
@@ -2141,7 +2041,6 @@ Cette articulation soulève également la question de la pertinence territoriale
 
 <!-- p. 91 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 91 -->
-<!-- pied-page: - 91 - -->
 
 ### 3.3.4. La TEOM : une fiscalité sous contrainte de coût
 
@@ -2189,25 +2088,22 @@ Ce graphique révèle un gradient décroissant très net selon le degré d'inté
 
 <!-- p. 92 -->
 <!-- entete-page: 92 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 92 - -->
 
 ### 3.3.4.2. La mobilisation du pouvoir de taux
 
 La mobilisation du pouvoir de taux peut être appréciée à partir des niveaux de TEOM observés selon les différents modes de financement et de gouvernance du service public de prévention et de gestion des déchets. La comparaison des taux moyens, médians et de leur dispersion permet d’identifier dans quelle mesure la forme d’organisation du service (intercommunalité, syndicat mixte ou commune isolée recourant à un prestataire) se traduit par des écarts significatifs de pression fiscale. Le tableau ci-dessous présente ainsi les principaux indicateurs statistiques relatifs aux taux de TEOM constatés.
 
-#### Tableau n° 7 : Modes de financement du service public de prévention et de gestion des déchets en %
-
 <!-- tableau id=p092-t247 pages=92 -->
-Tableau n° 7 :  Modes de financement du service public de prévention et de gestion des déchets en %
+- **Titre** : Tableau n° 7 :  Modes de financement du service public de prévention et de gestion des déchets en %
 
 | Moyenne | Moyenne | Écart-type | Médiane | Q1 | Q3 | Min | Max |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Intercommunalité | 12,3 | 3,3 | 12,1 | 10,0 | 14,4 | 1,5 | 36,9 |
 | Syndicat mixte | 12,6 | 4,3 | 13,0 | 9,6 | 15,5 | 2,5 | 34,2 |
 | Prestataire (commune isolée) | 15,0 | 6,3 | 13,6 | 11,2 | 15,8 | 1,3 | 31,6 |
-<!-- /tableau -->
 
-Source : Rapporteurs, à partir des données REI 2024. Note de lecture : lorsque la TEOM est attribuée à une intercommunalité, la moyenne du taux s’établit à 12,3 %.
+- **Source** : Rapporteurs, à partir des données REI 2024. Note de lecture : lorsque la TEOM est attribuée à une intercommunalité, la moyenne du taux s’établit à 12,3 %.
+<!-- /tableau -->
 
 L'examen de ce tableau appelle deux remarques. D'une part, on observe une relative homogénéité des médianes entre les différentes formes de gouvernance, toutes comprises entre 12 et 14 points. Ce resserrement suggère que le niveau de la TEOM obéit moins à des arbitrages politiques sur le taux qu'à une logique de couverture du coût du service : la collecte et le traitement des déchets déterminent en pratique le niveau du prélèvement, conformément au cadre légal qui plafonne le produit de la taxe au montant des dépenses du service de prévention et de gestion des déchets (article 1520 du CGI).
 
@@ -2219,12 +2115,9 @@ Le financement du service public de prévention et de gestion des déchets ména
 
 <!-- p. 93 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 93 -->
-<!-- pied-page: - 93 - -->
-
-#### Tableau n° 8 : Statistiques descriptives du taux de TEOM par type de bénéficiaire
 
 <!-- tableau id=p093-t087 pages=93 -->
-Tableau n° 8 :  Statistiques descriptives du taux de TEOM par type de bénéficiaire
+- **Titre** : Tableau n° 8 :  Statistiques descriptives du taux de TEOM par type de bénéficiaire
 
 | Mode de financement | Part des communes | Régime juridique |
 | --- | --- | --- |
@@ -2245,7 +2138,6 @@ La modulation par zones tarifaires – qui permet d'appliquer des taux différen
 
 <!-- p. 94 -->
 <!-- entete-page: 94 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 94 - -->
 
 La TEOM incitative, créée par la loi Grenelle II de 2010138 et montée en puissance à la faveur de la loi relative à la transition énergétique pour la croissance verte du 17 août 2015139, constitue l'instrument le plus ambitieux de cette évolution : elle permet d'adosser à la TEOM classique une part incitative calculée sur la base des quantités réelles de déchets produits par chaque foyer, mesurées par des systèmes de pesée embarquée ou d'identification des levées de bacs. Toutefois, alors que la loi relative à la transition énergétique pour la croissance verte a fixé l'objectif que la TEOM incitative couvre 25 millions d'habitants à horizon 2025, celui-ci n'a pas été atteint. D'après les données ADEME (recensement annuel), environ 75 à 80 collectivités avaient adopté une TEOM-i à fin 2024, pour une population couverte estimée à 8 à 10 millions d'habitants, soit environ 35 à 40 % de l'objectif légal. Le retard est structurel : la TEOM-i exige des investissements lourds en équipements de pesée (bacs pucés, véhicules équipés), une refonte des systèmes d'information de facturation, et une conduite du changement en direction des ménages qui s'avère complexe dans les habitats collectifs denses.
 
@@ -2283,7 +2175,6 @@ Source : Rapporteurs, à partir des données REI 2024.
 
 <!-- p. 95 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 95 -->
-<!-- pied-page: - 95 - -->
 
 ### 3.3.5.2. Une mobilisation en hausse
 
@@ -2317,7 +2208,6 @@ La taxe de séjour est régie par les articles L. 2333-26 à L. 2333-47 du CGCT.
 
 <!-- p. 96 -->
 <!-- entete-page: 96 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 96 - -->
 
 <!-- tableau id=p096-t064 pages=96 -->
 | Catégorie d’hébergement | Tarif plancher (€) | Tarif plafond (€) |
@@ -2330,9 +2220,9 @@ La taxe de séjour est régie par les articles L. 2333-26 à L. 2333-47 du CGCT.
 | Hôtels, résidences de tourisme et meublés de tourisme 1 étoile, villages de vacances 1,2 et 3 étoiles, chambres d'hôtes, auberges collectives | 0,20 | 0,80 |
 | Terrains de camping et terrains de caravanage classés en 3,4 et 5 étoiles et tout autre terrain d'hébergement de plein air de caractéristiques équivalentes, emplacements dans des aires de camping-cars et des parcs de stationnement touristiques par tranche de 24 heures. | 0,20 | 0,60 |
 | Terrains de camping et terrains de caravanage classés en 1 et 2 étoiles et tout autre terrain d'hébergement de plein air de caractéristiques équivalentes, ports de plaisance | 0,20 |  |
-<!-- /tableau -->
 
-Source : Article L. 2333-30 du CGCT, calculs DGCL pour l’ajustement du plafond sur l’inflation
+- **Source** : Article L. 2333-30 du CGCT, calculs DGCL pour l’ajustement du plafond sur l’inflation
+<!-- /tableau -->
 
 ### 3.3.6.2. Une croissance soutenue, portée par la numérisation
 
@@ -2344,7 +2234,6 @@ Facteur 2 : l'extension territoriale. Le nombre de collectivités ayant institu�
 
 <!-- p. 97 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 97 -->
-<!-- pied-page: - 97 - -->
 
 Facteur 3 : la progression des tarifs. Le barème 2019, en relevant les plafonds (notamment pour les palaces, portés de 1,50 à 4,90 €/nuit), a permis une montée en charge tarifaire. L'analyse du fichier DELTA confirme que les collectivités se situent en médiane à 74 % du plafond pour les catégories supérieures.
 
@@ -2370,7 +2259,6 @@ Le clivage géographique est particulièrement élevé : les départements les p
 
 <!-- p. 98 -->
 <!-- entete-page: 98 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 98 - -->
 
 ### 4. La fiscalité transférée consolide les ressources locales au détriment de l'autonomie fiscale, tandis que la dépense d'atténuation demeure exposée aux réformes et aux aléas de gestion
 
@@ -2390,7 +2278,6 @@ Les départements ont, eux aussi, vu leur financement progressivement recentré 
 
 <!-- p. 99 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 99 -->
-<!-- pied-page: - 99 - -->
 
 Le cas des régions illustre une stratification comparable. La DGF des régions a été supprimée en 2018 et remplacée par une fraction de TVA. L’OFGL146 souligne que cette substitution représentait déjà plus de 4 Md€ à l’origine. À cette première fraction s’en est ajoutée une seconde en 2021, lorsque la part régionale de CVAE a été supprimée et compensée par une nouvelle fraction de TVA. Le résultat est un système où les régions perçoivent désormais une part importante de leurs recettes fiscales sous forme de TVA affectée, mais au titre de deux logiques distinctes : la première en substitution à un concours de l’État, la seconde en substitution à un impôt économique localisé. Le projet de loi de règlement pour 2025147 montre d’ailleurs que la « TVA des régions (ex-DGF) » continue d’être identifiée séparément dans les documents budgétaires nationaux. La fiscalité transférée régionale illustre de la manière la plus marquée la dissociation entre recette propre au sens organique et pouvoir fiscal effectif.
 
@@ -2404,7 +2291,6 @@ Ainsi, les mécanismes et clefs de répartition de la fiscalité transférée on
 
 <!-- p. 100 -->
 <!-- entete-page: 100 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 100 - -->
 
 ### 4.1.2. Les fractions de TVA sont devenues la première ressource locale, au prix d’une déterritorialisation croissante de la fiscalité locale
 
@@ -2434,7 +2320,6 @@ Source : OFGL, Les finances des collectivités locales, édition 2025, annexe 8,
 
 <!-- p. 101 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 101 -->
-<!-- pied-page: - 101 - -->
 
 Ce déplacement se lit également dans les relations financières entre l’État et les collectivités. Dans la loi de finances pour 2025, les transferts financiers de l’État vers les collectivités territoriales s’élèvent à 104,5 Md€, dont 39,8 Md€ de fiscalité transférée, soit 38 % du total. Les concours financiers de l’État au sens strict représentent 54,7 Md€150. À ce niveau agrégé, la fiscalité transférée n’apparaît plus comme un mécanisme accessoire de compensation, mais comme l’un des deux grands piliers de l’architecture financière locale. La TVA affectée en constitue la composante la plus visible, en raison de sa montée en charge progressive depuis 2018 pour les régions, puis depuis 2021 et 2023 pour les autres catégories de collectivités.
 
@@ -2448,7 +2333,6 @@ Cependant cette robustesse doit être nuancée. D’une part, la dynamique obser
 
 <!-- p. 102 -->
 <!-- entete-page: 102 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 102 - -->
 
 #### Graphique n° 14 : Part des impôts territorialisés dans les recettes de fonctionnement (2020–2023)
 
@@ -2497,7 +2381,6 @@ Cette configuration a enfin des conséquences en matière de lisibilité et de r
 
 <!-- p. 103 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 103 -->
-<!-- pied-page: - 103 - -->
 
 Le poids croissant des fractions de TVA a produit un effet ambivalent. D'un côté, il a sécurisé les masses financières locales et permis au législateur de compenser des réformes fiscales de grande ampleur sans rupture brutale des équilibres budgétaires. De l'autre, il a accentué la déterritorialisation de la ressource, affaibli l'effet incitatif des anciennes recettes économiques locales et accru la dépendance des collectivités à la conjoncture nationale et aux arbitrages de l'État. La TVA a consolidé l'autonomie financière au sens organique, mais au prix d'un recul de l'autonomie fiscale effective et d'une moindre lisibilité du financement local.
 
@@ -2511,7 +2394,6 @@ Sur la période récente, cette dépense a connu une inflexion nette. Après la 
 
 <!-- p. 104 -->
 <!-- entete-page: 104 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 104 - -->
 
 Les données d’exécution confirment l’ampleur de ce choc sur la taxe d’habitation. La Cour (2025)160 relève que, alors même que la suppression de la TH sur les résidences principales devait réduire durablement les dégrèvements correspondants, les dégrèvements de taxe d’habitation ont presque doublé en 2024 (+80,6 %), sous l’effet des erreurs d’assujettissement liées à GMBI. Elle précise que ces dégrèvements ont représenté 1,3 Md€ en 2024 contre 0,7 Md€ en 2023, dont 995 M€ au titre de la TH sur les résidences secondaires et 59 M€ au titre de la TH sur les logements vacants. Ils représentaient 28,3 % des recettes totales de TH en 2024. L’année 2025 marque une amélioration, mais non un retour complet à la normale : la Cour (2026)161  observe une diminution de 40 % des dégrèvements de taxe d’habitation, ramenés à 0,8 Md€, tout en soulignant qu’ils restent à un niveau élevé au regard de la trajectoire attendue après la suppression de la THRP.
 
@@ -2541,7 +2423,6 @@ Sources : Cour des comptes, note d'exécution budgétaire 2025, avril 2026 ; Pro
 
 <!-- p. 105 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 105 -->
-<!-- pied-page: - 105 - -->
 
 Cette évolution appelle trois observations. La dépense d'atténuation demeure d'abord fortement tributaire des réformes successives de la fiscalité locale : la suppression de la THRP et le transfert de la CVAE à l'État ont profondément modifié la structure du programme 201, certains postes ayant pris une importance relative plus grande, notamment les dégrèvements de CFE et les taxes foncières. L'épisode GMBI a montré ensuite qu'un aléa de gestion peut, en pratique, neutraliser ou renverser temporairement l'effet budgétaire attendu d'une réforme. Cette dépense présente enfin un caractère asymétrique : même lorsque le produit des collectivités est préservé, le coût budgétaire pour l'État peut augmenter fortement, ce qui confère à la qualité de l'administration fiscale locale une portée macro-budgétaire plus importante qu'auparavant.
 
@@ -2559,7 +2440,6 @@ Pour l’État, l’effet budgétaire est direct. Les dégrèvements d’impôts
 
 <!-- p. 106 -->
 <!-- entete-page: 106 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 106 - -->
 
 #### Graphique n° 16 : Évolution du programme 201 et des dégrèvements de taxe d'habitation (2023–2025)
 
@@ -2601,7 +2481,6 @@ Cette dissociation a un effet économique et institutionnel plus large : elle af
 
 <!-- p. 107 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 107 -->
-<!-- pied-page: - 107 - -->
 
 Les exonérations produisent un effet voisin, mais selon un circuit budgétaire différent. Les guides budgétaires M57 de la DGCL distinguent clairement, dans les budgets locaux, les compensations versées par l’État au titre des exonérations décidées par la loi, par exemple en matière de taxes foncières ou de taxe d’habitation. Les comptes 74833 et 74834 enregistrent ainsi les pertes de ressources résultant des exonérations légales et compensées par l’État168. Ici encore, l’effet immédiat sur la collectivité est protecteur : la mesure d’allègement bénéficie au contribuable, mais la perte de produit est en principe compensée. Pour l’État, en revanche, la dépense est réelle, même si elle n’apparaît pas toujours dans les mêmes agrégats que les dégrèvements du programme 201. L’architecture budgétaire française externalise ainsi vers l’État une partie du coût politique et financier des allègements, tout en maintenant localement le bénéfice du produit.
 
@@ -2613,7 +2492,6 @@ Les dégrèvements et exonérations affectent le partage de la charge fiscale et
 
 <!-- p. 108 -->
 <!-- entete-page: 108 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 108 - -->
 
 ### 5. Les comparaisons internationales montrent qu’il n’existe pas de modèle simple d’autonomie locale et qu’aucune réforme française ne peut être pensée isolément de ses contreparties institutionnelles
 
@@ -2637,7 +2515,6 @@ Toutefois, ce périmètre comporte deux limites principales. Les pays retenus ap
 
 <!-- p. 109 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 109 -->
-<!-- pied-page: - 109 - -->
 
 Les études de cas préparées par les rapporteurs ont fait l’objet d’une relecture et de compléments des services économiques de la direction générale du Trésor au cours du premier semestre 2026. Elles figurent en annexe n°2.
 
@@ -2655,7 +2532,6 @@ La liberté fiscale locale désigne ici la capacité effective des collectivité
 
 <!-- p. 110 -->
 <!-- entete-page: 110 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 110 - -->
 
 La stabilité des ressources renvoie à la capacité d’un système à protéger les budgets locaux contre les fluctuations conjoncturelles, immobilières ou contentieuses. Les ressources les plus stables sont en général adossées à des bases larges et peu volatiles, comme le foncier ou, sous certaines conditions, le revenu des ménages. À l’inverse, les impôts liés à l’activité économique, aux bénéfices des entreprises ou aux transactions immobilières sont plus sensibles aux retournements de cycle. Cette distinction apparaît nettement dans les études de cas réalisées pour les besoins de ce rapport : la Gewerbesteuer allemande est exposée à la conjoncture économique, la plusvalía espagnole et certaines recettes italiennes liées à l’immobilier ou au recouvrement présentent également une forte variabilité. De même, les quotes-parts d’impôts nationaux peuvent stabiliser les ressources locales, mais au prix d’une moindre maîtrise locale.
 
@@ -2671,7 +2547,6 @@ Le cas anglais se situe à l’autre extrémité du spectre. Il montre qu’un s
 
 <!-- p. 111 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 111 -->
-<!-- pied-page: - 111 - -->
 
 La Pologne illustre une autre manière de combiner ces contraintes. Les collectivités territoriales y disposent de ressources propres significatives, mais celles-ci proviennent largement de quotes-parts de PIT et de CIT, complétées par des impôts locaux dont les taux sont plafonnés nationalement. Ce système associe ainsi une ressource relativement dynamique, liée aux impôts sur le revenu, à une fiscalité immobilière plus stable. Il ne garantit toutefois qu’une autonomie fiscale étroite, car les budgets locaux dépendent fortement des décisions nationales relatives aux impôts partagés et aux mécanismes de redistribution. La réforme de 2024 a précisément cherché à stabiliser et à rationaliser cet ensemble, mais au prix d’une technicité accrue des règles de calcul. Là encore, la stabilité relative des ressources et la recherche d’équité territoriale s’obtiennent au prix d’un encadrement national fort et d’une péréquation peu lisible.
 
@@ -2683,7 +2558,6 @@ En Espagne, la centralité de l’IBI procure une certaine stabilité budgétair
 
 <!-- p. 112 -->
 <!-- entete-page: 112 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 112 - -->
 
 Le système italien repose sur une diversification des assiettes plutôt que sur un grand impôt local unique. Les communes y mobilisent principalement l’IMU, la TARI et l’addizionale comunale IRPEF. Cette combinaison permet de répartir le risque entre une fiscalité patrimoniale relativement stable, une fiscalité de service adossée aux coûts des déchets et une surtaxe sur le revenu plus dynamique mais aussi plus sensible à la conjoncture. Ce choix améliore la résilience d’ensemble du système, mais il ne fait pas disparaître les difficultés. Les marges locales demeurent étroitement encadrées par la législation nationale. La TARI est de plus en plus conditionnée par une régulation sectorielle. Enfin, la qualité du recouvrement varie fortement selon les territoires. Dès lors, l’autonomie locale italienne reste indissociable d’une péréquation sophistiquée, centrée sur le Fondo di solidarietà comunale (FSC), et de débats récurrents sur l’articulation entre les besoins des collectivités, les capacités fiscales ou encore les compensations historiques. La péréquation du FSC et le FELS (Fonds spécial pour l’équité du niveau des services, créé en 2024) représentent environ 2,5 % des ressources totales des collectivités et constituent une sous-composante des transferts171.
 
@@ -2703,7 +2577,6 @@ La Pologne offre un cas voisin, dans un cadre juridique différent. Les collecti
 
 <!-- p. 113 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 113 -->
-<!-- pied-page: - 113 - -->
 
 L’Angleterre illustre une autre variante de cette dissociation. Les collectivités y perçoivent bien des ressources locales, en particulier la Council Tax et une part des business rates. Toutefois, le pouvoir local sur ces ressources est fortement encadré : les hausses de Council Tax au-delà des seuils fixés nationalement doivent, en principe, être soumises à référendum, tandis que l’assiette et le multiplicateur des business rates relèvent largement du niveau central. En parallèle, le système local repose largement sur des grants et sur des mécanismes de rétention et de redistribution définis nationalement. Le cadre anglais montre ainsi qu’un système peut organiser une responsabilité budgétaire locale réelle, sans reconnaître pour autant un pouvoir fiscal local étendu. Là encore, autonomie financière et autonomie fiscale ne se superposent pas.
 
@@ -2719,7 +2592,6 @@ Depuis 1999, la comparaison internationale de l'autonomie financière locale fai
 
 <!-- p. 114 -->
 <!-- entete-page: 114 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 114 - -->
 
 Encadré n°7 : la classification de l'autonomie fiscale infranationale selon l'OCDE
 
@@ -2753,7 +2625,6 @@ Cette grille ne peut toutefois être retenue telle quelle comme cadre d'analyse 
 
 <!-- p. 115 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 115 -->
-<!-- pied-page: - 115 - -->
 
 C'est pourquoi le présent rapport retient une approche analytique complémentaire, fondée sur une évaluation ressource par ressource des leviers effectivement accessibles à chaque catégorie de collectivités : vote du taux, maîtrise de l'assiette, modulation des allègements, sensibilité du rendement aux décisions locales et exposition aux décisions du législateur national. Cette approche permet de rendre compte des situations hybrides174 que la nomenclature OCDE, par construction, ne peut distinguer. Elle permet également d'articuler l'analyse comparative avec les notions utilisées en droit interne français, notamment la définition des ressources propres issue de la loi organique du 29 juillet 2004, dont le périmètre ne coïncide pas avec les catégories a et b de la grille OCDE. À cet égard, les six cas étudiés dans le cadre de ce rapport (voir le tableau n°11 ci-dessous) permettent de distinguer cinq configurations principales.
 
@@ -2763,10 +2634,8 @@ Les données mobilisées doivent toutefois être interprétées avec prudence. L
 
 <!-- p. 116 -->
 
-#### Tableau n°11 : Tableau comparatif des grandes configurations d’autonomie financière
-
 <!-- tableau id=p116-t115 pages=116 -->
-Tableau n°11 : Tableau comparatif des grandes configurations d’autonomie financière
+- **Titre** : Tableau n°11 : Tableau comparatif des grandes configurations d’autonomie financière
 
 | Pays | Instruments principaux | Forme dominante d’autonomie locale | Liberté de taux | Liberté d’assiette / de paramétrage | Place des impôts partagés ou ressources attribuées | Mode dominant de péréquation / correction | Principal avantage | Principale limite |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2790,7 +2659,6 @@ Le cas espagnol appelle plusieurs précisions. D’une part, l’analyse doit di
 
 <!-- p. 118 -->
 <!-- entete-page: 118 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 118 - -->
 
 Encadré n°8 : Autonomie financière, autonomie fiscale et autonomie d’emploi des ressources
 
@@ -2804,7 +2672,6 @@ La troisième configuration est celle d’une autonomie financière principaleme
 
 <!-- p. 119 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 119 -->
-<!-- pied-page: - 119 - -->
 
 La réforme polonaise du 1er octobre 2024 constitue un exemple récent de renforcement de l’autonomie financière sans véritable extension de l’autonomie fiscale. Elle accroît le rôle des recettes attribuées aux collectivités, notamment à travers les participations au PIT et au CIT, mais les paramètres fondamentaux de ces impôts demeurent nationaux. En 2024, les recettes totales des collectivités polonaises atteignaient 431,4 Md PLN : les ressources propres représentaient 50,4 % des recettes, la subvention générale 27,8 % et les dotations 21,8 %. Cette structure confirme le caractère hybride du modèle polonais : les collectivités disposent de ressources propres significatives au sens comptable, mais une grande partie correspond à des quotes-parts d’impôts nationaux dont les paramètres sont arrêtés par le législateur central. Le cas polonais est ainsi particulièrement utile pour la France : il montre qu’une ressource peut être propre au sens juridique ou comptable sans être localement pilotable. Les fonds de l’Union européenne jouent par ailleurs un rôle non négligeable dans la capacité d’investissement local. Ils ne relèvent ni de l’autonomie fiscale ni des dotations nationales ordinaires et constituent une troisième catégorie de ressources externes.
 
@@ -2816,7 +2683,6 @@ La cinquième configuration est celle d’une autonomie de taux sur un impôt lo
 
 <!-- p. 120 -->
 <!-- entete-page: 120 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 120 - -->
 
 Cette typologie appelle deux observations. D’une part, l’existence d’un vote local de taux ne suffit pas, à elle seule, à qualifier la nature de l’autonomie locale. L’Allemagne et la Suède permettent toutes deux une décision locale sur un levier central, mais les implications budgétaires et redistributives sont très différentes selon que l’impôt porte sur l’activité économique ou sur le revenu des ménages. De même, les modèles espagnol et italien relèvent tous deux d’une logique d’autonomie de taux sur base nationale, même si la structure de leurs paniers de ressources diffère sensiblement. D’autre part, la forme d’autonomie retenue conditionne directement le type de péréquation requis. En effet, plus la ressource est territorialisée et pilotable localement, plus les écarts de bases fiscales deviennent importants. À l’inverse, lorsque l’autonomie repose davantage sur des ressources partagées ou sur des paramètres nationaux, la péréquation tend à être intégrée en amont dans les clefs de répartition ou dans les règles de gestion du système.
 
@@ -2832,7 +2698,6 @@ Le troisième est qu’aucun renforcement de l’autonomie fiscale locale n’es
 
 <!-- p. 121 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 121 -->
-<!-- pied-page: - 121 - -->
 
 ### 5.3.1. Le premier enseignement est que la protection normative de l’autonomie financière des collectivités territoriales, même lorsqu’elle est constitutionnelle, ne garantit pas à elle seule un pouvoir fiscal local étendu, stable et réellement mobilisable.
 
@@ -2850,7 +2715,6 @@ En Italie, l’IMU offre aux communes une autonomie de taux réelle, mais celle-
 
 <!-- p. 122 -->
 <!-- entete-page: 122 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 122 - -->
 
 En Angleterre, les business rates sont au contraire adossés à des réévaluations périodiques des rateable values, désormais appelées à devenir triennales, afin de rapprocher davantage l’assiette fiscale des conditions économiques effectives du marché immobilier professionnel. Ces exemples montrent que l’autonomie fiscale effective ne dépend pas seulement de l’existence d’un taux local, mais aussi de la capacité du système fiscal à maintenir dans le temps des bases représentatives de la valeur réelle de biens immobiliers, acceptées par les contribuables.
 
@@ -2864,7 +2728,6 @@ La comparaison internationale montre que l’autonomie locale ne peut être appr
 
 <!-- p. 123 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 123 -->
-<!-- pied-page: - 123 - -->
 
 Encadré n°9 :  la collecte nationale est compatible avec l’autonomie locale
 
@@ -2880,7 +2743,6 @@ L’Allemagne présente une situation intermédiaire. Les communes disposent d�
 
 <!-- p. 124 -->
 <!-- entete-page: 124 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 124 - -->
 
 À l’inverse, les systèmes dans lesquels les ressources locales reposent davantage sur des quotes-parts d’impôts nationaux, sur des compensations ou sur des dispositifs de répartition complexes tendent à brouiller le lien entre l’impôt acquitté et la décision locale. La Pologne en fournit une illustration : les collectivités y perçoivent des ressources importantes issues du PIT et du CIT partagés, mais le contribuable identifie difficilement le rapport entre les choix fiscaux locaux, les montants perçus par sa collectivité et les prélèvements qu’il acquitte effectivement. L’Italie présente, sous une autre forme, une difficulté comparable : la coexistence de l’IMU, de la TARI, de l’addizionale comunale IRPEF et des mécanismes de péréquation rend le système plus riche en leviers, mais aussi plus hétérogène et moins aisément lisible dans son ensemble, d’autant que les performances de recouvrement peuvent varier fortement d’un territoire à l’autre. En Espagne, l’IBI constitue un impôt foncier lisible, mais la place d’autres recettes plus cycliques ou plus contentieuses, comme la plusvalía, ainsi que l’articulation avec la participation aux ressources de l’État, complexifient également la lecture d’ensemble du financement local.
 
@@ -2896,7 +2758,6 @@ En France, le débat sur l’autonomie fiscale est souvent formulé en termes de
 
 <!-- p. 125 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 125 -->
-<!-- pied-page: - 125 - -->
 
 Plus largement, les comparaisons internationales conduisent à écarter l’idée d’un modèle idéal d’autonomie locale. Aucun des six pays étudiés ne parvient à combiner simultanément une liberté fiscale élevée, une stabilité complète des ressources, une péréquation simple et une parfaite lisibilité démocratique. Chaque système privilégie une combinaison particulière entre responsabilité locale, sécurité budgétaire et solidarité territoriale. L’Allemagne et la Suède montrent que l’autonomie fiscale réelle suppose des mécanismes puissants de correction des écarts de bases ou de charges. L’Angleterre montre qu’un pilotage central étroit peut améliorer la prévisibilité budgétaire, mais au prix d’une autonomie fiscale limitée. L’Espagne et l’Italie illustrent les potentialités et les limites d’une autonomie de taux sur base nationale, notamment lorsque les bases cadastrales sont discutées, les impôts exposés au contentieux ou le recouvrement inégal. La Pologne montre qu’une réforme peut renforcer l’autonomie financière apparente par des ressources attribuées sans conférer aux collectivités un pouvoir fiscal substantiel.
 
@@ -2918,7 +2779,6 @@ L’enjeu est dès lors moins de restaurer un modèle ancien que de clarifier le
 
 <!-- p. 128 -->
 <!-- entete-page: 128 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 128 - -->
 
 ## ANNEXE 1 – LISTE DES INTERLOCUTEURS RENCONTRÉS
 
@@ -2936,7 +2796,6 @@ L’enjeu est dès lors moins de restaurer un modèle ancien que de clarifier le
 
 <!-- p. 129 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 129 -->
-<!-- pied-page: - 129 - -->
 
 ### Direction de la législation fiscale :
 
@@ -2956,14 +2815,11 @@ L’enjeu est dès lors moins de restaurer un modèle ancien que de clarifier le
 
 <!-- p. 130 -->
 <!-- entete-page: 130 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 130 - -->
 
 # ANNEXE 2 – ETUDES DE CAS INTERNATIONALES
 
-### Etude de cas n°1 : Allemagne
-
 <!-- tableau id=p130-t131 pages=130 -->
-Etude de cas n°1 : Allemagne
+- **Titre** : Etude de cas n°1 : Allemagne
 
 |  | Part des recettes locales dans les | Poids des recettes locales dans le PIB (%) | Dotations | Décomposition des ressources des collectivités territoriales | Décomposition des ressources des collectivités territoriales › Impôts locaux | Décomposition des ressources des collectivités territoriales › Part d’impôts nationaux | Décomposition des ressources des collectivités territoriales › Autres | Décomposition des ressources des collectivités territoriales › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2980,7 +2836,6 @@ Le régime allemand d’autonomie financière locale repose sur un double socle 
 
 <!-- p. 131 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 131 -->
-<!-- pied-page: - 131 - -->
 
 Dans ce cadre multiniveaux, l’autonomie fiscale des communes se concentre sur la capacité à ajuster les multiplicateurs communaux (Hebesätze), tandis que l’autonomie de ressources est soutenue par des recettes dont la dynamique dépend de l’économie nationale. La part de la Gewerbesteuer et de la Grundsteuer dans les recettes des collectivités locales doit toutefois être relativisée : elle représente certes près de 60 % des recettes fiscales des communes, mais moins de 20 % des recettes fiscales de l’ensemble regroupant communes et Länder, dans la mesure où les recettes fiscales des Länder sont beaucoup plus importantes et centrées sur des réaffectations d’impôts fédéraux. Les Länder étant par ailleurs responsables des finances publiques de leurs communes et donc des équilibres financiers à travers le territoire régional, la situation des communes est in fine largement tributaire de la situation du Land lui-même, et donc des modalités de la péréquation.
 
@@ -3002,7 +2857,6 @@ La Grundsteuer offre, à l’inverse, un profil de rendement généralement plus
 
 <!-- p. 132 -->
 <!-- entete-page: 132 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 132 - -->
 
 Le législateur fédéral et les administrations publiques ont mis en avant un objectif de neutralité de rendement agrégé, supposant que les communes ajustent leurs Hebesätze pour que la réforme modifie surtout la répartition de la charge fiscale plutôt que son niveau global. En pratique, cette neutralité agrégée n’empêche pas des effets redistributifs entre catégories de biens (logements, bureaux, commerces) et entre territoires, variables selon le modèle retenu par le Land et la structure des bases locales. La réforme reposant sur des déclarations et des paramètres nouveaux, un accompagnement pédagogique des contribuables demeure nécessaire.
 
@@ -3016,7 +2870,6 @@ Au-delà des impôts locaux « votés », les communes perçoivent des quotes-pa
 
 <!-- p. 133 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 133 -->
-<!-- pied-page: - 133 - -->
 
 Le système fiscal allemand se compose de quatre catégories de prélèvements : les taxes fédérales (environ 11 % des recettes fiscales totales en 2024), comprenant les taxes sur les produits énergétiques, les accises, la taxe sur les assurances et le « prélèvement de solidarité » (Solidaritätszuschlag, dit « Soli »)185, les taxes régionales (3 %) comprenant notamment les droits de mutation ; les taxes communales (10 %), constituées principalement de la Gewerbesteuer et des taxes foncières186  et enfin les taxes « partagées » (76 %), rassemblant l’impôt sur le revenu, la TVA, l’impôt sur les sociétés et l’impôt sur les revenus du capital, dont les modalités sont fixées au niveau fédéral mais dont le produit est réparti entre les différents échelons d’administration selon des clefs propres à chaque impôt187. Après péréquation fiscale, les Länder et les communes recueillent in fine près de 60 % du total des recettes fiscales (Destatis, série 71211‑0002). L’autonomie fiscale effective des collectivités territoriales résulte ainsi essentiellement du pouvoir de taux dont disposent les communes sur la Gewerbesteuer et les taxes foncières, sous réserve d’un plancher légal fédéral pour la Gewerbesteuer (200 %), les autres paramètres de ces taxes étant fixés par la loi fédérale188. Au niveau des Länder, plus de 90 % des recettes fiscales proviennent d’impôts partagés ou de la péréquation. Leur autonomie fiscale propre est, en pratique, très limitée. Pour les communes, la fiscalité locale représente environ 60 % des recettes fiscales, mais les transferts des Länder (139 Md€ en 2024) représentent une part comparable de leurs recettes totales, ce qui relativise la portée de l’autonomie fiscale locale dans la structure d’ensemble des finances communales.
 
@@ -3028,7 +2881,6 @@ La péréquation (Finanzausgleich) est, quant à elle, structurée principalemen
 
 <!-- p. 134 -->
 <!-- entete-page: 134 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 134 - -->
 
 Au-delà de la réforme de la Grundsteuer entrée en vigueur le 1er janvier 2025, la réforme de la Loi fondamentale de mars 2025 portant sur le cadre budgétaire fédéral concerne également les échelons locaux. D’une part, elle prévoit la création d’un fonds spécial extra-budgétaire de 500 Md€ sur 12 ans. Sur ce total, 100 Md€ sont directement fléchés aux Länder au titre des infrastructures et de la transition climatique. D’autre part, elle prévoit un relèvement du plafond de déficit structurel autorisé pour les Länder au titre du « frein à la dette », de 0,0 % à 0,35 % du PIB, alignant ainsi le plafond régional sur le plafond fédéral190.
 
@@ -3042,19 +2894,17 @@ Ce modèle comporte toutefois plusieurs limites. La cyclicité de la Gewerbesteu
 
 <!-- p. 135 -->
 
-### Etude de cas n°2 : Italie
-
 <!-- tableau id=p135-t109 pages=135 -->
-Etude de cas n°2 : Italie
+- **Titre** : Etude de cas n°2 : Italie
 
 | Part des recettes locales dans les recettes | Poids des recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales › Dotations et transferts (%) | Décomposition des ressources des collectivités territoriales › Impôts locaux (%) | Décomposition des ressources des collectivités territoriales › Part d'impôts nationaux partagés (%) | Décomposition des ressources des collectivités territoriales › Autres (redevances, patrimoine) (%) | Décomposition des ressources des collectivités territoriales › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- | --- |
 | publiques totales |  |  |  |  |  |  |
 | (%) |  |  |  |  |  |  |
 | 32,2 % | 13 % | 45 % | 30 % | n.d. (voir note de lecture ci-dessous) | 13 % | Sous-composante des transferts (voir note de lecture ci-dessous). |
-<!-- /tableau -->
 
-Source : World Observatory on Subnational Government Finance and Investment (SNG-WOFI), profil Italie, 3e édition, OCDE, avril 2022.
+- **Source** : World Observatory on Subnational Government Finance and Investment (SNG-WOFI), profil Italie, 3e édition, OCDE, avril 2022.
+<!-- /tableau -->
 
 Notes de lecture :
 
@@ -3076,7 +2926,6 @@ des quotes-parts élevées de l'ensemble des impôts d'État collectés sur leur
 
 <!-- p. 136 -->
 <!-- entete-page: 136 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 136 - -->
 
 o les fonds européens (2-3 %). Les fonds européens (FEDER, FSE …) transitant par les
 
@@ -3096,7 +2945,6 @@ L’article 119 de la Constitution italienne consacre, pour les communes, provin
 
 <!-- p. 137 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 137 -->
-<!-- pied-page: - 137 - -->
 
 #### 2. Le premier pilier de la fiscalité municipale italienne est l’IMU (imposta municipale propria), impôt foncier communal.
 
@@ -3112,7 +2960,6 @@ La TARI est juridiquement une taxe municipale, mais son fonctionnement dépend a
 
 <!-- p. 138 -->
 <!-- entete-page: 138 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 138 - -->
 
 Cette caractéristique a des effets ambivalents sur l’autonomie financière. D’un côté, la TARI améliore la traçabilité du lien entre prélèvement et service rendu, ce qui renforce la lisibilité pour l’usager-contribuable et peut favoriser une meilleure responsabilisation locale sur les coûts. De l’autre, elle réduit la latitude politique des conseils municipaux et expose les budgets communaux aux difficultés de recouvrement. La littérature récente et les travaux de l’UPB (Ufficio parlamentare di bilancio)198 soulignent en particulier la question de la collecte effective. La TARI est structurellement sensible au « tax gap » et aux écarts de performance administrative entre territoires, ce qui nourrit des écarts persistants entre recettes théoriques et encaissements effectifs. Ainsi, une autonomie formelle de prélèvement ne produit pas les mêmes effets budgétaires selon la capacité de gestion de la chaîne d’émission, de recouvrement et de contrôle.
 
@@ -3126,7 +2973,6 @@ Cette combinaison IMU–TARI–addizionale IRPEF constitue un exemple de diversi
 
 <!-- p. 139 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 139 -->
-<!-- pied-page: - 139 - -->
 
 #### 5. La péréquation municipale italienne s’organise principalement autour du Fondo di solidarietà comunale (FSC)
 
@@ -3140,7 +2986,6 @@ La loi n° 56 du 7 avril 2014 (loi Delrio) a supprimé l’élection directe d
 
 <!-- p. 140 -->
 <!-- entete-page: 140 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 140 - -->
 
 #### 7. La réforme de l’autonomie différenciée a été partiellement invalidée avant d’entrer en vigueur.
 
@@ -3156,18 +3001,14 @@ La Corte costituzionale intervient de façon régulière sur les questions de r�
 
 <!-- p. 141 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 141 -->
-<!-- pied-page: - 141 - -->
 
 Le cas italien met en évidence une autonomie financière locale qui n’est ni purement nominale, ni pleinement discrétionnaire. Les communes italiennes disposent de leviers réels sur les taux de l’IMU et de l’addizionale IRPEF, ainsi que sur les modalités locales de mise en œuvre de la TARI, mais ces leviers s’exercent dans un cadre central fortement encadré (assiettes, plafonds, méthode tarifaire, péréquation). L’Italie apparaît ainsi comme un modèle intermédiaire par rapport aux autres pays européens. Elle est plus autonome que les systèmes très centralisés à impôts locaux quasi administrés, mais moins autonome qu’un modèle de liberté de taux et de large pouvoir d’assiette.  Quinze ans après la dernière grande réforme de l’autonomie fiscale, l’Italie n’a pas achevé sa transition. La suspension de la réforme cadastrale (dernière révision générale en 1990) conditionne l’équité de l’IMU et la fiabilité du système de péréquation. Des fonds de correction reconduits d’année en année neutralisent partiellement les effets redistributifs de la péréquation. Selon l’UPB, c’est moins l’architecture fiscale que sa réformabilité qui constitue le véritable défi de l’autonomie fiscale locale italienne : les réformes nécessaires (révision cadastrale, clarification de l’autonomie différenciée, consolidation financière des provinces) sont précisément celles dont le coût politique est le plus élevé, chacune rouvrant des lignes de fracture territoriale que le statu quo institutionnel a pour fonction de contenir.
 
 <!-- p. 142 -->
 <!-- entete-page: 142 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 142 - -->
-
-### Etude de cas n°3 : Royaume-Uni (Angleterre)
 
 <!-- tableau id=p142-t090 pages=142 -->
-Etude de cas n°3 : Royaume-Uni (Angleterre)
+- **Titre** : Etude de cas n°3 : Royaume-Uni (Angleterre)
 
 |  | Part des recettes locales dans les | Poids des recettes locales dans le PIB (%) | Dotations | Décomposition des ressources des collectivités territoriales203 | Décomposition des ressources des collectivités territoriales203 › Impôts locaux | Décomposition des ressources des collectivités territoriales203 › Part d’impôts nationaux | Décomposition des ressources des collectivités territoriales203 › Autres | Décomposition des ressources des collectivités territoriales203 › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3186,7 +3027,6 @@ La Council Tax (taxe d’habitation) constitue l’impôt local acquitté par le
 
 <!-- p. 143 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 143 -->
-<!-- pied-page: - 143 - -->
 
 La Council Tax est, du point de vue de la lisibilité pour le contribuable particulier, le principal vecteur de responsabilisation locale. Les données officielles du ministère indiquent qu’en 2025-2026 le montant moyen de la Council Tax pour un logement de référence (Band D) atteint 2 280 £ en Angleterre, en hausse de 5,0 % par rapport à l’exercice précédent209. Les écarts territoriaux demeurent marqués : le même indicateur s’établit à 1 982 £ à Londres. La pression fiscale locale dépend donc des structures de bases, des besoins de dépenses et de l’architecture des prélèvements additionnels (precepts) décidés par les différentes autorités locales et préceptrices. La présentation de la taxe au contribuable demeure relativement lisible. L’avis d’imposition de Council Tax peut agréger plusieurs composantes correspondant à des autorités distinctes, ce qui permet de mieux identifier l’origine institutionnelle des prélèvements, sans supprimer pour autant la complexité du système local anglais.
 
@@ -3202,7 +3042,6 @@ Par ailleurs, le Budget 2025 (loi de finances britannique) a introduit, une High
 
 <!-- p. 144 -->
 <!-- entete-page: 144 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 144 - -->
 
 #### 2. Les business rates, second pilier du système, offrent un autre visage de l’autonomie locale, plus centralisé sur le plan fiscal, mais plus incitatif sur le plan financier.
 
@@ -3216,7 +3055,6 @@ Des spécificités s’appliquent à certains territoires. Londres bénéficie d
 
 <!-- p. 145 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 145 -->
-<!-- pied-page: - 145 - -->
 
 Le BRRS introduit une logique d’incitation au développement local, les collectivités peuvent bénéficier d’une partie de la croissance des recettes, tout en maintenant une correction redistributive forte via les paramètres nationaux du dispositif. Cette logique est confirmée par les réformes en cours. En effet, le ministère a publié à l’automne 2025 un document de politique publique sur la réinitialisation (reset) du BRRS à compter du 1er avril 2026, dans le cadre du Fair Funding Review 2.0, avec l’objectif de réaligner la distribution des ressources sur les besoins et les capacités fiscales214. Le modèle anglais confirme ainsi que l’autonomie locale y est pensée moins comme la liberté de fixer l’impôt que comme une combinaison entre responsabilité locale, incitation et recalibrage périodique par l’État.
 
@@ -3232,7 +3070,6 @@ Les projections de l’Office for Budget Responsibility (OBR) éclairent la traj
 
 <!-- p. 146 -->
 <!-- entete-page: 146 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 146 - -->
 
 #### 4. Du point de vue de la gouvernance, l’Angleterre se distingue par la place de la programmation nationale et des règlements financiers pluriannuels.
 
@@ -3248,7 +3085,6 @@ Il n’existe pas de constitution codifiée au Royaume-Uni et, de fait, de garan
 
 <!-- p. 147 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 147 -->
-<!-- pied-page: - 147 - -->
 
 #### 6. Plusieurs débats de fond traversent le système et pourraient modifier à terme l’équilibre entre centralisation et autonomie locale.
 
@@ -3260,18 +3096,15 @@ Le cas anglais combine une autonomie de gestion réelle, un levier fiscal local 
 
 <!-- p. 148 -->
 <!-- entete-page: 148 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 148 - -->
-
-### Etude de cas n°4 : Pologne
 
 <!-- tableau id=p148-t090 pages=148 -->
-Etude de cas n°4 : Pologne
+- **Titre** : Etude de cas n°4 : Pologne
 
 | Part des recettes locales dans les recettes publiques totales (%) | Poids des recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales* › Dotations | Décomposition des ressources des collectivités territoriales* › Impôts locaux | Décomposition des ressources des collectivités territoriales* › Part d’impôts nationaux | Décomposition des ressources des collectivités territoriales* › Autres | Décomposition des ressources des collectivités territoriales* › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 34,85 (2024, GUS - Office des statistiques) | 15,00 (2024, GUS) | 31,8% (148,8 Mds PLN) | 9,7% (45,63 Mds PLN) | 43,3% (202,7 Mds PLN) | 15,2% (71,07 Mds PLN) | NC |
 
-* données 2025, MF, exécution
+- **Note** : * données 2025, MF, exécution
 <!-- /tableau -->
 
 Le cas polonais illustre un modèle dans lequel l’autonomie locale est expressément reconnue par la Constitution, tout en demeurant fortement encadrée par la loi nationale. Il constitue un système hybride, fondé à la fois sur des impôts et taxes locaux, sur des quotes-parts d’impôts nationaux partagés et sur des mécanismes de redistribution importants. L’exemple polonais est ainsi utile pour apprécier concrètement l’écart entre la reconnaissance juridique de l’autonomie financière et l’étendue réelle des marges de manœuvre laissées aux collectivités dans la détermination et le pilotage de leurs ressources.
@@ -3286,7 +3119,6 @@ La loi du 1er octobre 2024220 sur les revenus des unités de l’autonomie terri
 
 <!-- p. 149 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 149 -->
-<!-- pied-page: - 149 - -->
 
 La réforme de 2024 visait néanmoins à renforcer l'autonomie financière des collectivités territoriales (notamment les powiats-villes dont le potentiel économique et financier ne cesse d'augmenter), en leur assurant des recettes propres plus conséquentes (PIT redistribué) tout en diminuant en parallèle la partie des subventions et dotations. Il s'agit donc d'un net revirement par rapport à la réforme « Polski Lad » du gouvernement conservateur-nationaliste précédent (PiS) axée sur un mécanisme de centralisation mitigé par des instruments ciblés, tel que le FIIS (Fonds d'investissements stratégiques) censé financer des projets d'investissement de collectivités en zones rurales et périphériques qui correspondaient pour l'essentiel à sa base électorale. Ainsi, dans une géographie électorale très clivée, la question des finances des collectivités locales est influencée par la majorité politique au parlement national.
 
@@ -3302,7 +3134,6 @@ Le rapport annuel d’exécution budgétaire des JST pour 2024 publié par le mi
 
 <!-- p. 150 -->
 <!-- entete-page: 150 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 150 - -->
 
 Le rapport identifie 96,8 Md PLN de recettes liées au PIT partagé et 22,4 Md PLN au CIT partagé, ainsi qu’un produit de taxe foncière (podatek od nieruchomości) de 31,5 Md PLN, très supérieur aux autres impôts strictement locaux (en particulier la taxe sur les véhicules, environ 1,4 Md PLN, la taxe agricole environ 2,16 Md PLN et la taxe forestière environ 0,38 Md PLN)226. Ainsi, les ressources locales polonaises sont d’abord portées par les quotes-parts d’impôts nationaux sur le revenu, puis par une fiscalité immobilière communale relativement stable.
 
@@ -3310,10 +3141,8 @@ Selon le rapport préliminaire d’exécution budgétaire 2025 publié par le mi
 
 La répartition des principales recettes par types de collectivité est détaillée dans le tableau ci-dessous :
 
-#### Recettes des collectivités locales en Pologne en 2025 (Mds PLN)
-
 <!-- tableau id=p150-t282 pages=150 -->
-Recettes des collectivités locales en Pologne en 2025 (Mds PLN)
+- **Titre** : Recettes des collectivités locales en Pologne en 2025 (Mds PLN)
 
 |  | Communes (gminy) | Powiats | Villes-powiats | Voïvodies |
 | --- | --- | --- | --- | --- |
@@ -3324,9 +3153,9 @@ Recettes des collectivités locales en Pologne en 2025 (Mds PLN)
 | Taxe forestière | 0,4 | 0 | 0 | 0 |
 | Taxe sur les moyens de transport | 1,1 | 0 | 0,4 | 0 |
 | Taxe sur les actes juridiques civils | 2,1 | 0 | 2 | 0 |
-<!-- /tableau -->
 
-Source : Ministère des Finances, exécution provisoire
+- **Source** : Ministère des Finances, exécution provisoire
+<!-- /tableau -->
 
 #### 3. Les marges de liberté fiscale des collectivités existent, mais elles demeurent strictement limitées par la loi.
 
@@ -3336,7 +3165,6 @@ L’autonomie fiscale locale est réelle, mais juridiquement étroite au regard 
 
 <!-- p. 151 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 151 -->
-<!-- pied-page: - 151 - -->
 
 Pour les impôts et taxes communaux, la loi sur les impôts et taxes locales prévoit un système de plafonds nationaux revalorisés annuellement. Son article 20 dispose que les plafonds de taux (notamment pour la taxe foncière et la taxe sur les véhicules) sont ajustés chaque année sur la base de l’indice des prix à la consommation du premier semestre, et que le ministre chargé des finances publie chaque année les plafonds applicables par voie d’avis au Monitor Polski. Cette architecture encadre fortement la liberté de taux. En effet, les conseils communaux peuvent moduler les taux sous plafond, mais ne peuvent ni créer un nouvel impôt, ni dépasser les maxima légaux. À titre d’exemple, le ministère des finances a publié le 1er août 2025 les plafonds applicables pour 2026228, en prévoyant notamment des plafonds revalorisés pour la taxe foncière sur les immeubles résidentiels et sur les immeubles liés à l’activité économique229.
 
@@ -3352,7 +3180,6 @@ L’exercice budgétaire 2025 a été le premier à appliquer la réforme du PIT
 
 <!-- p. 152 -->
 <!-- entete-page: 152 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 152 - -->
 
 Parallèlement, pour tenir compte d'un rebond des recettes des collectivités à la suite de la modification du mécanisme de répartition du PIT, le gouvernement a opéré une réduction des subventions générales adressées aux collectivités, en 2025 leur montant a atteint 49,4 Mds PLN, soit une diminution de -58,1% par rapport à 2024 (117,9 Mds PLN). Pour 2026, le montant total de la subvention générale a été fixé à 52,7 Mds PLN, soit une augmentation de 6,7%.
 
@@ -3370,18 +3197,14 @@ Le modèle polonais présente trois forces principales. Premièrement, son ancra
 
 <!-- p. 153 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 153 -->
-<!-- pied-page: - 153 - -->
 
 Toutefois, l’autonomie financière des collectivités territoriales polonaises ne se confond pas avec l’autonomie fiscale. Une part importante des ressources est juridiquement déterminée au niveau national, et les collectivités disposent de marges de manœuvre réduites sur les assiettes, les barèmes et la création de prélèvements. Cette dépendance au cadre national rend les budgets locaux sensibles aux décisions de politique fiscale de l’État, notamment sur le PIT et le CIT, même lorsque les collectivités conservent un droit théorique sur une part de ces recettes. Par ailleurs, la sophistication du système de subvention et de correction de richesse, si elle est justifiée par l’objectif d’équité territoriale, nuit à la lisibilité pour les élus locaux et, plus encore, pour le contribuable, qui perçoit difficilement le lien entre l’impôt acquitté et le financement local effectif. Enfin, la sensibilité à la conjoncture reste élevée. Les recettes liées au revenu et à l’activité (PIT/CIT, droits de mutation) réagissent rapidement aux cycles économiques, alors que la fiscalité foncière, plus stable, demeure encadrée par des plafonds nationaux et par la capacité politique locale à relever les taux.
 
 <!-- p. 154 -->
 <!-- entete-page: 154 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 154 - -->
-
-### Etude de cas n°5 : Espagne
 
 <!-- tableau id=p154-t090 pages=154 -->
-Etude de cas n°5 : Espagne
+- **Titre** : Etude de cas n°5 : Espagne
 
 | Part des recettes locales dans les recettes publiques totales (%)231 | Poids des recettes locales dans le PIB (%)232 | Décomposition des ressources des collectivités territoriales (2023)233 › Dotations | Décomposition des ressources des collectivités territoriales (2023)233 › Part Impôts d’impôts locaux nationaux | Décomposition des ressources des collectivités territoriales (2023)233 › Autres | Décomposition des ressources des collectivités territoriales (2023)233 › Part de la péréquation dans les recettes totales (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -3398,7 +3221,6 @@ D’un point de vue institutionnel, l’Espagne compte trois niveaux administrat
 
 <!-- p. 155 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 155 -->
-<!-- pied-page: - 155 - -->
 
 Le cadre de référence est principalement déterminé par le texte refondu de la loi régulatrice des finances locales (Texto Refundido de la Ley Reguladora de las Haciendas Locales, TRLRHL), approuvé par le Real Decreto Legislativo 2/2004235. Ce texte définit le panier des ressources locales (impôts, taxes et redevances, patrimoine, transferts et partages) et précise, pour chaque impôt local, les caractéristiques de l’assiette, les marges de taux et les mécanismes de gestion et de contrôle. Il s’articule avec la loi-cadre sur le régime local236, qui consacre l’autonomie locale en matière de prélèvements dans les conditions prévues par la législation de l’État et, dans certains cas, des Communautés autonomes.
 
@@ -3412,7 +3234,6 @@ Les finances locales espagnoles reposent sur un ensemble relativement diversifi�
 
 <!-- p. 156 -->
 <!-- entete-page: 156 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 156 - -->
 
 Au sein des ressources fiscales municipales, l’impôt foncier (Impuesto sobre Bienes Inmuebles – IBI) occupe une place centrale. En 2023, l’IBI représente environ 14,8 Md€, soit près des deux tiers des impôts municipaux de rendement (23,1 % de l’ensemble des recettes municipales et 61,2 % des recettes fiscales en 2023), loin devant l’impôt sur les véhicules (Impuesto sobre Vehículos de Tracción Mecánica – IVTM, 2,4 Md€), la taxe sur l’augmentation de valeur des terrains urbains (Impuesto sobre el Incremento de Valor de los Terrenos de Naturaleza Urbana – IIVTNU, dite « plusvalía municipal », 1,7 Md€) et l’impôt sur les activités économiques (Impuesto sobre Actividades Económicas – IAE, 1,7 Md€). Selon les données du ministère des Comptes publics, l’IVTM représente 9,9 % des recettes fiscales et 3,8 % du total des recettes en 2023, tandis que l’IAE représente 7,0 % des recettes fiscales et 2,6 % du total des recettes239. À ces recettes s’ajoutent des taxes et redevances pour services, qui financent des politiques locales à coûts croissants (déchets, eau, voirie), ainsi que des produits patrimoniaux.
 
@@ -3428,7 +3249,6 @@ L’IBI est un impôt local de base, adossé au cadastre. Les municipalités dis
 
 <!-- p. 157 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 157 -->
-<!-- pied-page: - 157 - -->
 
 Les majorations de taux sont admises dans des cas limités : si la commune est capitale de province ou de communauté autonome (+0,07 point de pourcentage pour les immeubles urbains), si elle fournit des services de transport en commun de surface (+0,07 point) ou d’autres services publics supplémentaires au titre de la Loi 7/1985 (+0,06 point). Des abattements obligatoires s’imposent par ailleurs : jusqu’à 50 % du montant net pour les logements sociaux, de 50 % à 90 % pour les immeubles affectés à des opérations d’urbanisation, de construction ou de promotion immobilière. Des abattements facultatifs permettent également aux communes de réduire la charge jusqu’à 95 % pour certains organismes d’enseignement ou de recherche. Enfin, les communes peuvent appliquer une surtaxe jusqu’à 50 % du montant net sur les propriétés résidentielles inoccupées de manière permanente, et établir des taux différenciés selon l’usage des biens urbains (hors usage résidentiel), dans la limite de 10 % des biens ayant la valeur cadastrale la plus élevée pour chaque usage.
 
@@ -3448,7 +3268,6 @@ L’IIVTNU (plusvalía) est un impôt municipal emblématique parce qu’il met 
 
 <!-- p. 158 -->
 <!-- entete-page: 158 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 158 - -->
 
 Les décisions successives du Tribunal constitutionnel ont profondément structuré cet impôt. La STC 59/2017243 a jugé inconstitutionnels certains mécanismes lorsqu’ils conduisent à imposer des situations sans accroissement de valeur, au regard du principe de capacité économique. La STC 126/2019244 a prolongé cette logique en censurant le dispositif lorsque la charge devient confiscatoire, c’est-à-dire disproportionnée par rapport au gain. Enfin, la STC 182/2021245 a censuré l’architecture d’un système objectif et obligatoire de détermination de la base imposable, ce qui a conduit à une période d’incertitude et à une réforme rapide du cadre légal.
 
@@ -3462,7 +3281,6 @@ Le TRLRHL organise, au-delà des impôts locaux, la participation des entités l
 
 <!-- p. 159 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 159 -->
-<!-- pied-page: - 159 - -->
 
 La péréquation repose ainsi sur une combinaison d’instruments tels que des transferts courants (dont le poids atteint 28,5 Md€ en 2023 au niveau local agrégé), des mécanismes de partage, et des dispositifs spécifiques247. Du point de vue de l’autonomie financière, le niveau des transferts est aussi important que leur pilotage, notamment les critères employés, la transparence, et la prévisibilité des transferts, ainsi que leur articulation avec les décisions locales de taux. En pratique, les communes arbitrent entre l’usage d’un levier fiscal stable (IBI) et l’attente de compensations ou d’ajustements nationaux, ce qui peut atténuer la responsabilité fiscale locale.
 
@@ -3478,7 +3296,6 @@ Un phénomène complémentaire mérite d’être signalé pour apprécier l’au
 
 <!-- p. 160 -->
 <!-- entete-page: 160 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 160 - -->
 
 Au niveau régional, le débat sur l’autonomie fiscale est marqué par deux dynamiques distinctes. La première concerne la concurrence fiscale entre régions : depuis 2003, la Communauté de Madrid mène une politique systématique de réduction des impôts cédés (exonération totale de l’impôt sur le patrimoine, abattements quasi intégraux sur les successions et donations, taux marginaux d’IRPP inférieurs aux taux nationaux), citée par plusieurs présidents de région comme source d’effet d’aubaine pour les hauts revenus et les grands patrimoines. Cette situation a conduit, en 2022, à la création d’un impôt minimal temporaire sur le patrimoine au niveau national pour prévenir les arbitrages fiscaux interrégionaux. La seconde dynamique concerne la réforme du système de financement régional de 2009, dont la révision prévue en 2014 n’a pas été menée à bien : plusieurs régions contestent leur niveau de financement par habitant et la Catalogne revendique un système spécifique. Le ministère des Comptes publics a formulé début 2026 une proposition de révision renforçant les ressources régionales, dont l’aboutissement paraît incertain au regard des équilibres politiques actuels.
 
@@ -3488,12 +3305,9 @@ L’exemple de la plusvalía illustre enfin le rôle des juridictions constituti
 
 <!-- p. 161 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 161 -->
-<!-- pied-page: - 161 - -->
-
-### Etude de cas n°6 : Suède
 
 <!-- tableau id=p161-t090 pages=161 -->
-Etude de cas n°6 : Suède
+- **Titre** : Etude de cas n°6 : Suède
 
 | Part des recettes locales dans les recettes publiques totales (%) | Poids des recettes locales dans le PIB (%) | Décomposition des ressources des collectivités territoriales (en %) › Transferts/dotations générales et péréquations | Décomposition des ressources des collectivités territoriales (en %) › Impôts locaux | Décomposition des ressources des collectivités territoriales (en %) › Recettes d’exploitation (incluant transferts/dotations spécifiques) | Décomposition des ressources des collectivités territoriales (en %) › Part d’impôts nationaux |
 | --- | --- | --- | --- | --- | --- |
@@ -3516,7 +3330,6 @@ La principale ressource des collectivités suédoises est l’impôt local sur l
 
 <!-- p. 162 -->
 <!-- entete-page: 162 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 162 - -->
 
 La base fiscale correspond au revenu d’activité imposable des personnes physiques. Cette caractéristique distingue le modèle suédois de systèmes davantage adossés à la fiscalité immobilière locale. En effet, la ressource locale ordinaire est d’abord une fiscalité sur le revenu, appliquée à une assiette définie nationalement.
 
@@ -3538,7 +3351,6 @@ L’autonomie financière des collectivités suédoises est d’abord une libert
 
 <!-- p. 163 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 163 -->
-<!-- pied-page: - 163 - -->
 
 En revanche, l’autonomie d’assiette est plus limitée. La base fiscale locale repose sur le revenu imposable des personnes physiques selon des règles nationales. La base retenue pour les statistiques et le calcul des capacités fiscales est celle des revenus imposables observés avec un décalage temporel (tax base de l’année fiscale n-2 pour le taux local de l’année n). La loi sur la péréquation renvoie elle-même à la décision fiscale définitive établie au titre de la législation fiscale nationale pour déterminer les revenus imposables pris en compte dans les calculs de péréquation. En pratique, les collectivités disposent donc d’une autonomie de taux, mais non d’une maîtrise large de l’assiette fiscale. De même, les déductions, allègements fiscaux et exemptions relèvent exclusivement de l’État : le secteur communal ne dispose d’aucun pouvoir pour accorder des abattements ou exonérations à ses contribuables.
 
@@ -3558,7 +3370,6 @@ La péréquation suédoise est indispensable mais techniquement exigeante. Dans 
 
 <!-- p. 164 -->
 <!-- entete-page: 164 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 164 - -->
 
 #### 5. Le contrôle des finances locales suédoises repose sur un ensemble d’institutions d’audit, de révision et de contrôle juridictionnel.
 
@@ -3578,16 +3389,13 @@ La deuxième force est la robustesse du financement courant. En effet, la fiscal
 
 <!-- p. 165 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 165 -->
-<!-- pied-page: - 165 - -->
 
 Pour les contribuables, le prélèvement local est visible, avec un taux communal et un taux régional clairement affichés, ce qui favorise la responsabilité politique locale. En revanche, l’architecture de redistribution (péréquation de revenus, de coûts, subventions structurelles, ajustements) est techniquement complexe et suppose un fort pilotage national pour rester compréhensible. Cette tension entre autonomie fiscale locale et cohérence de la politique fiscale nationale a conduit le gouvernement à saisir en août 2025 une commission d’enquête sur l’encadrement des taux locaux. Les propositions présentées en mars 2026 envisagent un mécanisme de bonus-malus : une prime temporaire en cas de baisse de taux et une contribution financière en cas de hausse, sur une période de trois ans. Elles prévoient également l’obligation pour les élus locaux de motiver toute augmentation de prélèvements. Si elles étaient adoptées par le Riksdag, dans un contexte d’incertitude lié aux élections législatives de septembre 2026, ces dispositions marqueraient une évolution notable de l’équilibre entre autonomie fiscale locale et pilotage étatique, sans remettre en cause le principe constitutionnel d’autonomie. Leur entrée en vigueur est envisagée à partir de juin 2027.
 
 <!-- p. 166 -->
 
-# ANNEXE 3 – RECAPITULATIF DES IMPOTS LOCAUX A POUVOIR DE TAUX OU D'ASSIETTE
-
 <!-- tableau id=p166-t126 pages=166-170 -->
-ANNEXE 3 – RECAPITULATIF DES IMPOTS LOCAUX A POUVOIR DE TAUX OU D'ASSIETTE
+- **Titre** : ANNEXE 3 – RECAPITULATIF DES IMPOTS LOCAUX A POUVOIR DE TAUX OU D'ASSIETTE
 
 | Impôt / Taxe | Bénéficiaire principal | Obligatoire / Facultatif | Pouvoir de taux | Plafond / Liaison | Pouvoir d’assiette | Produit national (2025, Md€)261 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3623,7 +3431,6 @@ ANNEXE 3 – RECAPITULATIF DES IMPOTS LOCAUX A POUVOIR DE TAUX OU D'ASSIETTE
 
 <!-- p. 170 -->
 <!-- entete-page: 170 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 170 - -->
 
 <!-- p. 166 -->
 
@@ -3675,7 +3482,6 @@ ANNEXE 3 – RECAPITULATIF DES IMPOTS LOCAUX A POUVOIR DE TAUX OU D'ASSIETTE
 
 <!-- p. 172 -->
 <!-- entete-page: 172 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 172 - -->
 
 - Lascombe, Michel. « L’autonomie financière des collectivités locales, cause perdue ou combat permanent ? Nouveaux regards ». Gestion & Finances Publiques, vol. 104, n° 2, 2024.
 
@@ -3731,7 +3537,6 @@ ANNEXE 3 – RECAPITULATIF DES IMPOTS LOCAUX A POUVOIR DE TAUX OU D'ASSIETTE
 
 <!-- p. 173 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 173 -->
-<!-- pied-page: - 173 - -->
 
 - Conseil des prélèvements obligatoires. Tracer un cadre fiscal et social pluriannuel pour l’industrie française. Septembre 2025.
 
@@ -3779,7 +3584,6 @@ ANNEXE 3 – RECAPITULATIF DES IMPOTS LOCAUX A POUVOIR DE TAUX OU D'ASSIETTE
 
 <!-- p. 174 -->
 <!-- entete-page: 174 L’autonomie financière des collectivités territoriales -->
-<!-- pied-page: - 174 - -->
 
 - Assemblée nationale. Rapport d’information sur un nouvel acte de décentralisation, David Valence, avril 2024.
 
@@ -3821,7 +3625,6 @@ ANNEXE 3 – RECAPITULATIF DES IMPOTS LOCAUX A POUVOIR DE TAUX OU D'ASSIETTE
 
 <!-- p. 175 -->
 <!-- entete-page: L’autonomie financière des collectivités territoriales 175 -->
-<!-- pied-page: - 175 - -->
 
 - Dougherty, Sean, Harding, Michelle, et Reschovsky, Andrew. « Twenty years of tax autonomy across levels of government: measurement and applications ». OECD Working Papers on Fiscal Federalism, n° 29. OCDE, décembre 2019.
 

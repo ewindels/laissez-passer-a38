@@ -167,10 +167,8 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t255 pages=15-16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -217,10 +215,8 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t255 pages=17-19 -->
-2006/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2006/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -281,10 +277,8 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- p. 20 -->
 <!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -299,10 +293,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -425,22 +417,18 @@ Cette action retrace diverses opérations de dépenses budgétaires dont la natu
 
 L’objectif est d’améliorer le service à l’usager en réduisant le délai entre le dépôt de la déclaration, de la demande ou de la réclamation, et la mise à disposition de l’usager de la restitution afférente. Cet objectif doit être mis en perspective avec les travaux effectués en amont de ce programme et dépendant du programme « gestion fiscale et financière de l’État et du secteur public local » qui visent à faire diminuer le volume des réclamations contentieuses par des actions préventives (meilleure information dispensée aux contribuables…). S’agissant des demandes de remboursement de crédits de TVA, l’objectif est de concilier les intérêts des entreprises, qui doivent disposer de leurs fonds le plus rapidement possible, et ceux du Trésor, en luttant efficacement contre la fraude. La réalisation de cet objectif s’appuie sur la bonne orientation, dès réception, des demandes grâce à un dispositif d’analyse-risque, sur le traitement efficace des demandes, et sur la généralisation des restitutions par virement.
 
-## INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours.
-
 <!-- tableau id=p026-t475 pages=26 -->
-INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours.
+- **Titre** : INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôts sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | TVA+IS** | % | 61 | 80 | 83,9 | 80 | 80 | 80* |
 
-** Jusqu’en 2005 l’indicateur ne concerne que les remboursements de TVA ; il est étendu à partir de 2006 aux restitutions d’IS. Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pourcentage d’entreprises ayant obtenu le remboursement d’un crédit de TVA, et à partir de 2006, d’une restitution d’impôt sur les sociétés dans les trente jours qui suivent le dépôt de leur demande auprès de leur service des impôts, hors délai bancaire. Il comprend au numérateur le nombre de demandes déposées dans l’année ayant donné lieu à admission totale ou partielle remboursées dans un délai inférieur ou égal à 30 jours et au dénominateur le nombre total de demandes déposées dans l’année ayant donné lieu à une admission totale ou partielle remboursées. Enfin, il est précisé que les demandes admises totalement ou partiellement représentent 95% du total des demandes. Le délai de traitement des 5% de cas qui se concluent par un rejet ne peut répondre au même objectif en raison des anomalies et des complexités que ces cas présentent. Sources des données : Les résultats de l’indicateur seront collectés à partir des applications informatiques de la DGI et de la DGCP.
+- **Note** : ** Jusqu’en 2005 l’indicateur ne concerne que les remboursements de TVA ; il est étendu à partir de 2006 aux restitutions d’IS. Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pourcentage d’entreprises ayant obtenu le remboursement d’un crédit de TVA, et à partir de 2006, d’une restitution d’impôt sur les sociétés dans les trente jours qui suivent le dépôt de leur demande auprès de leur service des impôts, hors délai bancaire. Il comprend au numérateur le nombre de demandes déposées dans l’année ayant donné lieu à admission totale ou partielle remboursées dans un délai inférieur ou égal à 30 jours et au dénominateur le nombre total de demandes déposées dans l’année ayant donné lieu à une admission totale ou partielle remboursées. Enfin, il est précisé que les demandes admises totalement ou partiellement représentent 95% du total des demandes. Le délai de traitement des 5% de cas qui se concluent par un rejet ne peut répondre au même objectif en raison des anomalies et des complexités que ces cas présentent. Sources des données : Les résultats de l’indicateur seront collectés à partir des applications informatiques de la DGI et de la DGCP.
 <!-- /tableau -->
 
-## INDICATEUR 1.2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
-
 <!-- tableau id=p026-t674 pages=26 -->
-INDICATEUR 1.2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
+- **Titre** : INDICATEUR 1.2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -454,10 +442,8 @@ Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pource
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27-28 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -504,10 +490,8 @@ Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pource
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Prime pour l’emploi
-
 <!-- tableau id=p029-t231 pages=29 -->
-ACTION n° 01 : Prime pour l’emploi
+- **Titre** : ACTION n° 01 : Prime pour l’emploi
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -517,10 +501,8 @@ ACTION n° 01 : Prime pour l’emploi
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p029-t366 pages=29 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -589,7 +571,7 @@ Les crédits du programme sont classés en dépenses d’intervention. La prime 
 Nombre de foyers bénéficiaires Montant moyen de l'aide
 
 <!-- tableau id=p030-t494 pages=30 -->
-(1)Résultats partiels du fait du décalage de la campagne impôt sur le revenu ACTION n° 02 : Impôt sur le revenu
+- **Titre** : (1)Résultats partiels du fait du décalage de la campagne impôt sur le revenu ACTION n° 02 : Impôt sur le revenu
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -599,10 +581,8 @@ Nombre de foyers bénéficiaires Montant moyen de l'aide
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t632 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -625,10 +605,8 @@ Le reste des dépenses de cette action est consécutif aux opérations de dégr�
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t403 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -668,10 +646,8 @@ Les crédits du programme sont classés en dépenses d’intervention. Les rembo
 
 Restitutions hors transfert d'acomptes Transferts d'acomptes Opérations exceptionne
 
-## ACTION n° 04 : Taxe sur la valeur ajoutée
-
 <!-- tableau id=p032-t418 pages=32 -->
-ACTION n° 04 : Taxe sur la valeur ajoutée
+- **Titre** : ACTION n° 04 : Taxe sur la valeur ajoutée
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -681,10 +657,8 @@ ACTION n° 04 : Taxe sur la valeur ajoutée
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p032-t556 pages=32 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -740,10 +714,8 @@ Les crédits du programme sont classés en dépenses d’intervention. Les rembo
 
 Nombre de demandes (stats recalées) Montant moyen
 
-## ACTION n° 05 : Autres produits directs indirects et divers
-
 <!-- tableau id=p033-t459 pages=33 -->
-ACTION n° 05 : Autres produits directs indirects et divers
+- **Titre** : ACTION n° 05 : Autres produits directs indirects et divers
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -753,10 +725,8 @@ ACTION n° 05 : Autres produits directs indirects et divers
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p033-t597 pages=33 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -818,10 +788,8 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t255 pages=39 -->
-2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -837,10 +805,8 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t255 pages=40 -->
-2006/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
+- **Titre** : 2006/ AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -854,10 +820,8 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- p. 41 -->
 <!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 41 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p041-t237 pages=41 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -872,10 +836,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p042-t236 pages=42 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1015,16 +977,14 @@ Cette action concerne les trois taxes locales (TP, TH, et TF), le mode actuel de
 
 L’objectif est d’améliorer le service à l’usager en réduisant le délai entre le dépôt d’une contestation de la taxe mise à sa charge et la disposition par l’usager de la restitution afférente. Cet objectif s’inscrit de manière corrélative à l’ensemble des travaux dépendant du programme « gestion fiscale et financière de l’État et du secteur public local » et qui visent à faire diminuer le volume des réclamations contentieuses par des actions préventives (meilleure information dispensée aux contribuables…) La réalisation de cet objectif s’appuie sur le traitement efficace des déclarations, demandes ou réclamations et sur un développement des modalités de restitution par virement. L’indicateur porte sur les délais de traitement de réclamations contentieuses relatives à la taxe d’habitation (TH).
 
-## INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
-
 <!-- tableau id=p049-t412 pages=49 -->
-INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
+- **Titre** : INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 95,1 |  | 96,1 | 94* | 94,5* | 94,9* |
 
-*   hors effets du contentieux de la redevance audiovisuelle collectée sur les avis de taxe d’habitation à partir de 2005. Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contentieuses, en matière de taxe d’habitation, traitées dans le délai d’un mois. Il comprend au numérateur le nombre de réclamations contentieuses traitées dans le délai d’un mois et au dénominateur le nombre de réclamations traitées sur l’année. Les résultats de l’indicateur seront collectés à partir des applications informatiques des services concernés.
+- **Note** : * hors effets du contentieux de la redevance audiovisuelle collectée sur les avis de taxe d’habitation à partir de 2005. Précisions méthodologiques : Exprimé en taux, cet indicateur mesure le pourcentage de réclamations contentieuses, en matière de taxe d’habitation, traitées dans le délai d’un mois. Il comprend au numérateur le nombre de réclamations contentieuses traitées dans le délai d’un mois et au dénominateur le nombre de réclamations traitées sur l’année. Les résultats de l’indicateur seront collectés à partir des applications informatiques des services concernés.
 <!-- /tableau -->
 
 <!-- p. 50 -->
@@ -1032,10 +992,8 @@ INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’ha
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p050-t221 pages=50 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +1009,8 @@ INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’ha
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Taxe professionnelle
-
 <!-- tableau id=p051-t231 pages=51 -->
-ACTION n° 01 : Taxe professionnelle
+- **Titre** : ACTION n° 01 : Taxe professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1064,10 +1020,8 @@ ACTION n° 01 : Taxe professionnelle
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p051-t369 pages=51 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1088,10 +1042,8 @@ Les crédits du programme sont classés en dépenses d’intervention. Les dégr
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p052-t171 pages=52 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1110,10 +1062,8 @@ Les crédits du programme sont classés en dépenses d’intervention. Les dégr
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p052-t524 pages=52 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1125,10 +1075,8 @@ Les crédits du programme sont classés en dépenses d’intervention. Les dégr
 <!-- p. 53 -->
 <!-- entete-page: PLF 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 53 -->
 
-## ACTION n° 04 : Admission en non valeur d’impôts locaux
-
 <!-- tableau id=p053-t151 pages=53 -->
-ACTION n° 04 : Admission en non valeur d’impôts locaux
+- **Titre** : ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1138,10 +1086,8 @@ ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p053-t289 pages=53 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1172,10 +1118,8 @@ Années
 <!-- p. 54 -->
 <!-- entete-page: 54 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t147 pages=54 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |

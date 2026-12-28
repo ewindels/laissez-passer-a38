@@ -34,7 +34,6 @@ errata: []
 #### Avril 2024
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -55,7 +54,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédure et méthodes
 
@@ -80,7 +78,6 @@ L’acte de certification des comptes de l’État est accessible en ligne sur l
 Il est également diffusé par La Documentation française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -100,7 +97,6 @@ Ont été entendus :
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Mme Loisey, experte de certification, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Fulachier, conseiller maître, contre-rapporteur devant cette même formation ;
 
@@ -111,7 +107,6 @@ Mme de Castries, secrétaire générale adjointe, assurait le secrétariat de la
 Fait à la Cour, le 10 avril 2024.
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Opinion avec réserve sur le compte
 
@@ -124,7 +119,6 @@ La Cour certifie que, sous réserve des incidences des problèmes décrits dans 
 En outre, la Cour constate que, tout en étant affectés des mêmes problèmes que le compte lui-même, le rapport de présentation, celui sur le contrôle interne et la plaquette de communication financière ne comportent pas de discordance significative avec le compte général de l’État.
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Fondements de l’opinion avec réserve
 
@@ -148,7 +142,6 @@ Une anomalie est un écart entre :
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - La sous-évaluation des provisions et dépréciations liées aux matériels militaires
 
@@ -175,7 +168,6 @@ Pour certains matériels militaires dont les performances opérationnelles sont 
 La participation de l’État au capital d’Électricité de France (EDF) figure dans ses comptes pour une valeur, dite d’équivalence, de 60,3 Md€. Elle correspond au montant des capitaux propres consolidés (part
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -209,7 +201,6 @@ Cependant, l’État exerce des pouvoirs de contrôle importants :
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le contrôle exercé par l’État sur la section générale de la CDC devrait conduire à inscrire cette dernière à l’actif du bilan de l’État pour sa valeur d’équivalence, soit 52,0 Md€ au 31 décembre 2023, et non pour la valeur historique de 23,9 Md€ établie au 1er janvier 2006.
 
@@ -234,7 +225,6 @@ Cependant, les comptes de l’État n’en font pas mention. Il en résulte que 
 Par ailleurs, l’engagement pris par l’État, en 2012 et de nouveau en 2020, de préserver à tout moment la viabilité financière de l’établissement de crédit SFIL et de sa filiale, la Caisse française de financement local (CAFFIL), en cas de défaillance de la Caisse des dépôts et consignations, n’est pas mentionné dans ses comptes.
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -260,7 +250,6 @@ L’État inscrit à l’actif de son bilan les terrains et bâtiments qu’il c
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Plusieurs difficultés pratiques affectent cependant la fiabilité des valeurs figurant dans le compte général de l’État à ce titre.
 
@@ -279,7 +268,6 @@ Les normes comptables applicables à l’État prévoient que ces infrastructure
 [^5]: 5 Bâtiments techniques, sanitaires et sociaux, d’enseignement ou à usage sportif. 6 Il est rappelé que les biens historiques et culturels identifiés jusqu’à l’entrée en vigueur, le 1er janvier 2013, de la norme comptable qui leur est applicable ont été comptabilisés, soit, dans un nombre limité de cas, pour une valeur non révisable et non amortissable, soit, dans tous les autres cas, à l’euro symbolique (car réputés incessibles).
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -311,7 +299,6 @@ Dans le cas des infrastructures routières non concédées, une dépréciation a
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 3 - La valeur des actifs liés aux programmes d’armement
 
@@ -332,7 +319,6 @@ Les entités contrôlées par l’État relèvent de statuts juridiques variés 
 [^8]: 8 Cour des comptes, L’entretien des routes nationales et départementales, rapport public thématique, mars 2022.
 
 <!-- p. 19 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -362,7 +348,6 @@ Les stocks militaires représentent une valeur nette de 27,9 Md€ dans les comp
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, dans la mesure où l’état physique des stocks du ministère des armées ne fait pas l’objet d’une évaluation régulière, il existe une incertitude sur la fiabilité des dépréciations comptabilisées.
 
@@ -383,7 +368,6 @@ S’agissant des créances détenues par l’État sur des particuliers, la conn
 Dans les deux cas, enfin, l’information nécessaire pour identifier les créances fiscales faisant l’objet d’un litige est indisponible en comptabilité. Dès lors, les créances sont dépréciées pour prendre en compte le seul risque d’insolvabilité des redevables. Elles devraient l’être aussi lorsque la probabilité est forte que des contentieux avec des redevables, par ailleurs solvables, connaissent une issue défavorable pour l’État.
 
 <!-- p. 21 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -409,7 +393,6 @@ Dans les comptes de l’État de 2023, les charges nettes des reprises de provis
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - des provisions pour charges ont été comptabilisées fin 2023 à hauteur de 26,4 Md€ en se fondant sur des hypothèses de consommation et de prix arrêtées au 30 juin 2023, ce qui pourrait conduire à une surévaluation de cette provision ;
 
@@ -432,7 +415,6 @@ Des insuffisances similaires sont aussi susceptibles d’affecter les montants p
 [^11]: 11 Les fournisseurs d’électricité concernés bénéficiant d’un tarif minimum et suffisant pour couvrir leurs surcoûts. 12 Compte tenu de la taille de l’échantillon, le taux d’incidence financière des anomalies est compris entre 8,7 % et 11,8 % du montant des prestations versées, soit respectivement 3,1 Md€ et 4,2 Md€, avec une probabilité de 95 %.
 
 <!-- p. 23 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -462,7 +444,6 @@ Par ailleurs, suite à la réforme qui a conduit en 2023 à remplacer la cotisat
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - la fraction de TVA d’environ 4,7 Md€ qui a été versée en janvier 2024 aux collectivités territoriales au titre des déclarations du mois de décembre 2023 n’a pas été enregistrée en dettes au 31 décembre 2023 ;
 
@@ -477,7 +458,6 @@ De son côté, pour estimer le risque de sinistralité sur ces prêts, la Banque
 Les éléments portés à la connaissance de la Cour ne lui ont pas permis de réconcilier ces deux montants.
 
 <!-- p. 25 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Compte rendu des vérifications
 
@@ -499,7 +479,6 @@ Dans le domaine de la certification des comptes, les normes ISSAI sont, au 31 d�
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Conformément à l’arrêté du Premier président n° 24-205 du 25 mars 2024 portant sur les normes professionnelles de la Cour des comptes et des chambres régionales et territoriales des comptes, pris en application de l’article L. 120-4 du code des juridictions financières (CJF), la Cour des comptes applique les normes ISA et la norme ISQC 1 dans la mesure de leur compatibilité avec la nature particulière de ses missions de certification ainsi qu’avec les dispositions du CJF.
 
@@ -520,7 +499,6 @@ Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 
 - ISA 800 « Aspects particuliers : audits d’états financiers établis conformément à des référentiels à caractère spécifique », ISA 805 « Aspects particuliers : audits d’états financiers pris isolément et d’éléments, de comptes ou de rubriques spécifiques d’un état financier » et ISA 810 « Missions ayant pour but d’émettre un rapport sur des états financiers résumés », ces trois normes concernant des missions sans équivalent dans le cadre de la certification des comptes de l’État.
 
 <!-- p. 27 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -550,7 +528,6 @@ En raison des limites inhérentes à cette démarche, le risque que certaines an
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Caractéristiques des comptes annuels
 
@@ -573,7 +550,6 @@ Le CGE est accompagné d’un rapport de présentation, qui expose les faits mar
 Ces documents sont joints, avec le présent acte de certification, au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l’année écoulée. Ils contribuent à informer les citoyens et leurs représentants sur la situation financière de l’État.
 
 <!-- p. 29 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -603,7 +579,6 @@ En particulier :
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - un service de la direction générale des finances publiques (DGFiP)
 
@@ -628,7 +603,6 @@ S’agissant de Chorus, des facteurs de risque pèsent sur la fiabilité des enr
 [^17]: 17 Soit 2 % environ du nombre total des enregistrements, mais 10 % des montants des mouvements comptables qu’ils entraînent.
 
 <!-- p. 31 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -654,7 +628,6 @@ En 2023, après avoir examiné le contrôle interne de la rémunération des age
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - des tests d’efficacité des contrôles internes se rencontrent surtout dans la sphère comptable, de manière non systématique et, le cas échéant, selon des modalités qui ne permettent pas de déterminer des taux d’erreurs résiduelles représentatifs ;
 
@@ -675,7 +648,6 @@ Pour réaliser ses diligences, la Cour porte une attention particulière à la c
 [^20]: 20 Les assertions - ou critères - sont précisées par la norme ISA 315 « Identification et évaluation des risques d’anomalies significatives » pour les flux d’opérations (réalité, exhaustivité, exactitude, séparation des périodes, classification, présentation) et les soldes des comptes (existence, droits et obligations, exhaustivité, exactitude, classement, présentation).
 
 <!-- p. 33 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -713,7 +685,6 @@ La Cour a revu les informations contenues dans les notes de l’annexe des compt
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour a aussi examiné la présentation, dans le compte général de l’État de 2023, du solde des opérations des exercices 2021 et 2022, non affectés au report à nouveau des exercices antérieurs (cf. § B.1. supra).
 
@@ -736,7 +707,6 @@ La Cour réalise des vérifications dites « intermédiaires » puis des vérifi
 Les vérifications intermédiaires se sont déroulées de juin à novembre 2023, principalement au sein des 17 ministères (au sens de la loi de finances initiale pour 2023). Elles ont eu pour objet d’évaluer le risque
 
 <!-- p. 35 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -765,7 +735,6 @@ Les anomalies détectées dans les comptes dont le montant individuel était inf
 Il en a été de même des désaccords déjà relevés les années précédentes pour lesquels la Cour n’a pas eu connaissance d’éléments nouveaux.
 
 <!-- p. 37 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -790,7 +759,6 @@ LOLF ............. Loi organique relative aux lois de finances.
 TICFE ........... Taxe intérieure sur la consommation finale d’électricité.
 
 <!-- p. 39 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexe
 
@@ -798,14 +766,11 @@ Annexe : résumé du CGE pour 2023 .............................................
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexe : résumé du CGE pour 2023
 
-##### Tableau n° 1 : bilan
-
 <!-- tableau id=p040-t234 pages=40 -->
-Tableau n° 1 : bilan
+- **Titre** : Tableau n° 1 : bilan
 
 |  | 31/12/2023 › Brut | 31/12/2023 › Amortissement Dépréciations | 31/12/2023 › s Net | 31/12/2022 Retraité Net | Variation |
 | --- | --- | --- | --- | --- | --- |
@@ -860,7 +825,6 @@ Tableau n° 1 : bilan
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXE
 
@@ -869,7 +833,7 @@ ANNEXE
 ##### Tableau n° 2 : compte de résultat
 
 <!-- tableau id=p041-t209 pages=41 -->
-2023 2022 retraité Variation
+- **Titre** : 2023 2022 retraité Variation
 
 | Charges de personnel Achats, variations de stocks et prestations externes NETTES Dotations aux amortissements, aux provisions et aux dépréciations Autres charges de fonctionnement direct FONCTIONNEMENT Total des charges de fonctionnement direct (I) Subventions pour charges de service public Autres charges de fonctionnement indirect Total des charges de fonctionnement indirect (II) Total des charges de fonctionnement (III = I + II) DE Ventes de produits et prestations de service CHARGES Production stockée et immobilisée Reprises sur provisions et sur dépréciations Autres produits de fonctionnement Total des produits de fonctionnement (IV) | 164 157 32 055 63 213 9 305 268 729 36 121 582 36 702 | 157 480 6 677 28 765 3 290 73 212 -9 999 8 591 714 268 048 682 36 848 -727 569 12 37 417 -714 |
 | --- | --- | --- |
@@ -890,10 +854,9 @@ ANNEXE
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p042-t187 pages=42 -->
-2023 2022 retraité Variation
+- **Titre** : 2023 2022 retraité Variation
 
 | Impôt sur le revenu Impôt sur les sociétés Taxe intérieure de consommation sur les produits énergétiques Taxe sur la valeur ajoutée Enregistrement, timbre, autres contributions et taxes indirectes Autres produits de nature fiscale et assimilés | 89 503 59 879 16 604 96 209 33 292 33 318 | 89 516 -13 63 337 -3 458 18 054 -1 450 100 198 -3 989 30 827 2 465 28 814 4 504 |
 | --- | --- | --- |
@@ -905,7 +868,7 @@ ANNEXE
 <!-- /tableau -->
 
 <!-- tableau id=p042-t308 pages=42 -->
-2023 2022 retraité Variation
+- **Titre** : 2023 2022 retraité Variation
 
 | Charges de fonctionnement nettes (V) Charges d'intervention nettes (VIII) Charges financières nettes (XI) | 217 728 193 493 29 594 | 225 924 -8 196 197 748 -4 255 51 201 -21 607 |
 | --- | --- | --- |
@@ -916,16 +879,13 @@ ANNEXE
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXE
 
 43
 
-##### Tableau n° 3 : principaux engagements hors bilan
-
 <!-- tableau id=p043-t198 pages=43 -->
-Tableau n° 3 : principaux engagements hors bilan
+- **Titre** : Tableau n° 3 : principaux engagements hors bilan
 
 | ENGAGEMENTS DONNÉS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS DONNÉS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS DONNÉS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS DONNÉS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité |
 | --- | --- | --- | --- |
@@ -951,7 +911,6 @@ Tableau n° 3 : principaux engagements hors bilan
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État, exercice 2023 - avril 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p044-t176 pages=44 -->
 | ENGAGEMENTS RECUS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2023 31/12/2022 Variation exprimés en M€ retraité |
@@ -971,6 +930,6 @@ Tableau n° 3 : principaux engagements hors bilan
 | Dispositifs fiscaux | 29 783 | 25 156 | 4 627 |
 | Plus-values en report et sursis d'imposition | 19 000 | 15 600 | 3 400 |
 | Autres | 10 783 | 9 556 | 1 227 |
-<!-- /tableau -->
 
-Source : compte général de l’État pour 2023
+- **Source** : compte général de l’État pour 2023
+<!-- /tableau -->

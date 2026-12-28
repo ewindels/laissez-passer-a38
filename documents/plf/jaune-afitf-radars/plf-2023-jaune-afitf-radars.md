@@ -28,14 +28,12 @@ errata: []
 # UTILISATION PAR L’AFITF ET PAR LES COLLECTIVITÉS TERRITORIALES DES RECETTES ISSUES DU COMPTE D’AFFECTATION SPÉCIALE « CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS »
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 L’article 179 de la LOI n° 2019-1479 du 28 décembre 2019 de finances pour 2020 dispose en son 19° que le Gouvernement présente, en annexe générale au projet de loi de finances de l'année un rapport précisant pour le dernier exercice budgétaire clos, l'exercice en cours et l'exercice à venir, l'utilisation par l'Agence de financement des infrastructures de transport de France et par les collectivités territoriales des recettes du compte d'affectation spéciale « Contrôle de la circulation et du stationnement routiers ».
 
 Cet article est la traduction législative de la mesure D24 adoptée lors du comité interministériel de sécurité routière (CISR) présidé par le Premier ministre le 2 octobre 2015.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # SOMMAIRE
 
@@ -66,7 +64,6 @@ Cet article est la traduction législative de la mesure D24 adoptée lors du com
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
 - ANNEXE 3 : QUATRE EXEMPLES DE DECISIONS DEPARTEMENTALES D’AFFECTATION DES RECETTES DES AMENDES DE LA POLICE DE CIRCULATION — p. 43
@@ -77,7 +74,6 @@ Cet article est la traduction législative de la mesure D24 adoptée lors du com
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # INTRODUCTION : les recettes du contrôle automatisé et des autres
 
@@ -98,7 +94,6 @@ En 2008, les règles de répartition ont été modifiées. Si le déploiement du
 1 Cf. Annexe 1 2 La distinction entre amende forfaitaire et amende forfaitaire majorée est explicitée en annexe 4. 3 La police de la circulation, partie intégrante de la police de l'ordre public, vise à assurer la sécurité et la commodité de passage sur les voies publiques. Elle relève du code de la route et du code général des collectivités territoriales. Elle est de la compétence du maire, du président de la communauté de communes (ou d'agglomération), du président du conseil général ou du préfet suivant le type de voirie concernée et la localisation, en ou hors agglomération. Elle comprend notamment la police du stationnement. 4 Loi n°2003-945 du 12 juin 2003 renforçant la lutte contre la violence routière – article 9.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 194 M€, les collectivités territoriales devenaient le second affectataire des recettes pour 100 M€5, le solde étant reversé à l’AFITF.
 
@@ -113,7 +108,6 @@ Conformément à l’article 89 de la loi n°2018-1317 du 28 décembre 2018 de f
 5 100 M€ en 2008, puis 160 M€ en 2011, 170 M€ en 2013, 75 M€ en 2018, 21 M€ en 2019, 39 M€ en 2020. 6 Loi n°2010-1657 du 29 décembre 2010.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 reconduits pour la campagne 2022 qui dispose d’une enveloppe de 52 M€. 26,54 M€ sont mobilisés au sein de cette enveloppe afin de financer les projets retenus. L’utilisation de ces crédits est présentée en troisième partie de ce rapport.
 
@@ -136,7 +130,6 @@ La majeure partie de l’effort financier de l’État en faveur de la sécurit�
 *
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 En 2021, le montant total des recouvrements de ces amendes a été de 1 709 M€. La répartition du produit des amendes entre contrôle automatisé et autres amendes de la police de circulation est la suivante pour 2021 :
 
@@ -165,19 +158,16 @@ En 2021, le montant total des recouvrements de ces amendes a été de 1 709 M€
 - au désendettement de l’État.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 En 2021, la répartition des recettes entre ces cinq destinataires a été la suivante :
 
 I.2. Les amendes majorées issues du contrôle automatisé (204 M€) se répartissent entre les collectivités territoriales (53 % soit 108 M€ en 2021) et l’État afin de participer à son désendettement (47 % soit 96 M€ en 2021). Ainsi, en 2021, la répartition des amendes forfaitaires et des amendes forfaitaires majorées issues du contrôle automatisé (859 M€) est la suivante :
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 88,5 % des recettes issues des radars automatiques sont affectées directement à la mission de lutte contre l’insécurité routière ou à ses conséquences, par l’intermédiaire de la DSR, de l’AFITF, des collectivités territoriales ou du FMIS (ex fonds de modernisation des établissements de santé public ou privé (FMESPP)). La part des amendes issues du contrôle automatisé qui contribue au désendettement de l’État est de 11,5 %, soit près de 99 M€ en 2021. Pour mémoire, la dette publique française s’établit, selon l’institut national de la statistique et des études économiques, à 2 562,6 milliards d’euro à la fin du premier trimestre 2022. Pour la troisième année, 26 M€ provenant des amendes issues du contrôle automatisé sont réservés aux établissements de santé pour la prise en charge des blessés de la route conformément à la mesure n°4 du CISR de 2018. Ces crédits représentent 3 % des recettes issues des radars automatiques. Comme le démontre le graphique ci-dessous, l’effort financier de l’État en faveur de la sécurité routière (3,7 milliards d’euros par an selon le document de politique transversale « Sécurité routière ») est plus de quatre fois supérieur aux recettes des radars automatiques (859 M€ en 2021).
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 II. L’affectation des autres amendes de la police de circulation (850 M€) Les autres amendes de la police de circulation sont affectées de la façon suivante :
 
@@ -190,12 +180,11 @@ prélevée initialement au profit de l’Agence nationale pour l’Égalité des
 territoriales pour 53 % des recettes (413 M€) et l’État pour 47 % des recettes afin de contribuer à son désendettement (366 M€). Ainsi, l’affectation des autres amendes de la police de circulation a été la suivante pour l’année 2021 :
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 # III. L’affectation de l’ensemble des recettes
 
 <!-- tableau id=p012-t120 pages=12 -->
-L’affectation de l’ensemble des recettes recouvrées en 2021 (radars et hors radars) est retracée dans le tableau et le graphe ci-dessous :
+- **Titre** : L’affectation de l’ensemble des recettes recouvrées en 2021 (radars et hors radars) est retracée dans le tableau et le graphe ci-dessous :
 
 | ensemble des recettes du CAS | 2021 | Part du total |
 | --- | --- | --- |
@@ -212,7 +201,6 @@ L’affectation de l’ensemble des recettes recouvrées en 2021 (radars et hors
 En M€ Les crédits affectés à l’AFITF et aux collectivités territoriales s’élèvent à 830 M€ en 2021 et représentent 48,6 % des recettes totales (amendes liées au contrôle automatisé et autres amendes de la police de circulation).
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 # PARTIE I : Les recettes affectées à l’ AFTIF
 
@@ -237,7 +225,6 @@ application de l'article 302 bis ZB du code général des impôts (561 M€ en 2
 automatisés (278 M€ en 2021) ; - 48 M€ de recettes exceptionnelles ; - 60 M€ de contribution volontaire exceptionnelle versée par les SCA au titre du Protocole signé avec l’État le 9 avril 2015 ; - 230 M€ de contribution du secteur aérien ; - 549 M€ de dotation budgétaire dans le cadre de la mission Relance.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Les recettes exécutées en 2021 ont finalement été les suivantes : - 1 285 M€ au titre de la TICPE ; - 561 M€ au titre de la SCA ; - 336 M€ au titre de redevances domaniales ; - 273 M€ émanant du produit des amendes radars automatiques ; - 599 M€ de dotations budgétaires dans le cadre du plan de relance ; - 100 M€ de dotations budgétaires exceptionnelles. L’année 2021 se caractérise notamment par un renforcement des moyens en termes d’AE lié au commencement de la mise en œuvre du Plan de relance (430 M€ se répartissant en 85 M€ sur le routier, 85 M€ sur le ferroviaire, 30 M€ sur le portuaire et 230 M€ sur les transports collectifs en Ile-de-France). La part des recettes affectée à l’AFTIF est constituée du solde des amendes forfaitaires issues du contrôle automatisé après affectation à la délégation à la sécurité routière pour l’entretien et la maintenance des radars automatiques et après affectation aux collectivités territoriales (36 M€) et au désendettement de l’État (3 M€). S’élevant à 273 M€ en 2021, les recettes perçues par l’AFITF représentaient :
 
@@ -256,12 +243,9 @@ Les recettes exécutées en 2021 ont finalement été les suivantes : - 1 285 M�
 - 172 M€ en 2020. Les recettes totales de l’agence se sont élevées en 2021 à 3 152 M€ contre 2 824 M€ en 2020 et 2 041 M€ en 2019. L’agence contribue de façon significative à la lutte contre l’insécurité routière par les investissements qu’elle finance, bien au-delà des recettes issues du contrôle automatisé.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
-
-## Les dépenses de l’agence réalisées en 2021 afin d’améliorer le réseau routier existant et sa sécurité se synthétisent de la façon suivante :
 
 <!-- tableau id=p015-t108 pages=15 -->
-Les dépenses de l’agence réalisées en 2021 afin d’améliorer le réseau routier existant et sa sécurité se synthétisent de la façon suivante :
+- **Titre** : Les dépenses de l’agence réalisées en 2021 afin d’améliorer le réseau routier existant et sa sécurité se synthétisent de la façon suivante :
 
 |  | CP consommés 2021 |
 | --- | --- |
@@ -282,7 +266,6 @@ Les dépenses de l’agence réalisées en 2021 afin d’améliorer le réseau r
 et faune) – Auvergne-Rhône-Alpes ; - A 75 nord – viaduc de Raza Crouzy et Alagnonette) – Auvergne-Rhône-Alpes ; - A31 entre Nancy et Metz – Grand Est ; - A31 – plusieurs réparations d’ouvrage – Grand Est ; - RN4, RN19 – Ile-de-France/Grand Est ; - A21, A22, A23, A16, RN31, RN2- Normandie/Hauts-de-France ; - RN12 – Ile-de-France/Normandie ; - A84, RN12, RN165, RN137 – Bretagne ; - RN13, RN814, viaduc de Calix – Normandie ; - RN1, RN2 – Guyane ; - A55 viaduc de Caronte – PACA ; 7 Opérations engagées en 2021. Les montants indiqués au A et B sont des autorisations d’engagement, le paiement des opérations est effectué par l’AFITF au fur et à mesure de l’avancement des opérations, certaines d’entre elles se déroulant sur plusieurs années.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 -A64-VRU Toulouse – Occitanie ; - N116 – Occitanie ; - RN21, RN88 – Occitanie ; - les bassins du réseau de la DIR Méditerranée - Provence-Alpes-Côte d’Azur, Rhône-
 
@@ -321,7 +304,6 @@ hors VRTC (0,8 M€) ; - le démarrage des travaux de régulation des vitesses e
 covoiturage sur la 1 à Lille (3 M€) ; - l’évolution en cours des systèmes d’aide à la gestion du trafic des DIR (3 M€) ;
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 -la poursuite de la modernisation et de la sécurisation du système d’information et
 
@@ -350,7 +332,6 @@ sectionnement. E) Autres actions financées dans le cadre de conventions spécif
 - Branche sud - Clermain - Sainte Cécile : 0,636 M€ d’AE affectées. Le programme d’intervention territorial de l’État (PITE) action Guyane comporte un volet routier. F) Le PITE action Guyane : En 2021, le PITE Guyane a disposé de 146,29 M€ en AE (dont 31,84 M€ dans le cadre de la mise en œuvre du plan de relance) et de 12,81 M€ en CP. La consommation 2021 s’est élevée à 24,91 M€ en AE et 2,73 M€ en CP pour les investissements routiers. Ces crédits ont notamment été engagés à hauteur de 15,79 M€ pour le développement du réseau routier national (aménagement de la RN2 entre le carrefour de Balata et le palais régional omnisport George Théolade, rectification des virages à proximité du pont sur la Comté). Le reliquat d’AE a été affecté sur tranche fonctionnelle en l’attente de crédits complémentaires, versés début 2022, pour l’engagement des travaux de doublement du pont du Larivot.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Au-delà de ces opérations sur le réseau existant ou de ces opérations particulières, l’AFTIF contribue au financement des contrats de plan État-Région dans leur volet routier. G) Les principales opérations, financées au titre de l’exercice 2021 dans le cadre du
 
@@ -383,7 +364,6 @@ en crédits relance, démarrage d’une phase fonctionnelle de travaux ; - RN122
 21,164 M€ (État), poursuite des travaux ;
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 -RN19 – Déviation de Port-sur-Saône (région Bourgogne-Franche-Comté) : 11,25 M€
 
@@ -432,7 +412,6 @@ Limoges (Région Nouvelle-Aquitaine) ; - A63 – études de concession autorouti
 (Région Nouvelle-Aquitaine) ; - Les opérations de la RN7 dans la Loire et l’Allier (Région Auvergne-Rhône-Alpes) ; - Les opérations de la RN122 (Région Auvergne-Rhône-Alpes) ;
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 -RN19/RN57 : suite de l’abandon du contournement de Vesoul (région Bourgogne-
 
@@ -445,7 +424,6 @@ Franche-Comté) ; - RN19 : Héricourt – Sévenans (région Bourgogne Franche-C
 Les principales opérations financées, au titre de l’exercice 2021, dans le cadre de la sécurité des transports ferroviaires et guidés (passages à niveau et tunnels) ont notamment permis de poursuivre les études et la suppression des passages à niveau (PN) les plus dangereux par la construction d'ouvrages d'art et d’améliorer la sécurité par l’étude et la mise en place d’équipements supplémentaires permettant une meilleure perception de leur approche.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 Pour les PN du réseau routier national, des engagements ont été réalisés notamment pour supprimer les PN suivants :
 
@@ -476,12 +454,10 @@ En outre, le « fonds mobilités actives », est financé par l’AFTIF et est d
 ***
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 Des crédits ont par ailleurs été mis à disposition par l’AFTIF afin de financer le programme exceptionnel d’investissement pour la Corse (PEI Corse) à hauteur de 20 M€ en AE et 20,7 M€ en CP en 2021. Les principales mesures ont concerné la reconstruction du pont sur la Casaluna en Haute-Corse, le désamiantage des chaussées du tunnel de Bastia et le contournement d’Ajaccio.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 # PARTIE II : Les recettes affectées aux collectivités territoriales
 
@@ -492,7 +468,6 @@ Conformément à l’article 49 de la loi de finances n°2005-1719 du 30 décemb
 8 Cf. annexe 2
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 - en Île-de-France, il est retranché de ces sommes une contribution IDF Mobilités (IDFM) / Région Ile-de-France (RIF) strictement égale aux montants déduits du montant reversés à la commune en 2018, à ces deux bénéficiaires, et qui correspondaient à 50 % et 25 % du produit des amendes de police dressées sur le territoire de la commune. Ces contributions sont donc d’un montant fixe (138 776 114 € pour IDFM et 69 388 057 € pour la RIF) et correspondent exactement à la minoration déjà appliquée actuellement et ce afin de garantir la stabilité des recettes de ces deux entités. Conformément aux dispositions de l’article L.2334-25-1 du CGCT, lorsque la contribution à IDFM et à la RIF est supérieure au montant versé, la différence est prélevée sur les douzièmes de fiscalité (pour les communes de plus de 10 000 habitants) ou sur la part du CAS distribuée au profit des conseils départementaux. La population prise en compte pour l’application de la règle de seuil mentionnée ci-dessus est celle définie à l’article L. 2334-2 du CGCT. Il s’agit de la population dite « DGF ». 643,31 M€ étaient inscrits dans la loi de finances initiale 2021 sur le programme 754. S'agissant du produit des amendes rétrocédé aux collectivités locales, ce montant se décomposait de la manière suivante : 572,31 M€ au titre du produit des amendes forfaitaires et amendes forfaitaires majorées de la police de la circulation et 71 M€ au titre des amendes de police dressées par voie de radars automatiques (en vertu de l’article 67 de la loi de finances pour 2013 – 64 M€ sont destinés aux départements). Le montant inscrit au titre des amendes radars est passé de 170 M€ en 2017 à 71 M€ en 2018 afin de compenser les pertes nettes de recettes de l’État à la suite de la décentralisation du stationnement payant, conformément à l’article 49 modifié de la loi de finances pour 2006. Cette compensation, déterminée à 99 M€, minore d’autant les crédits des amendes du contrôle automatisé affectés sur le programme 754. Ce montant prévu en LFI 2020 doit être ajusté pour tenir compte de plusieurs éléments :
 
@@ -509,7 +484,6 @@ une minoration supplémentaire des crédits du programme 754 de 21,55 M€ ;
 en réserve et inutilisés en 2020, ainsi que la constitution d’une réserve pour rectification au titre de 2021. Durant l’année 2020, une réserve initiale de 800 000 € a été constituée. Au 31 décembre 2020, les crédits inutilisés de cette réserve s’établissent à 799 482 €. Au titre de la gestion 2021, il est proposé de porter cette réserve à 800 000 €.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Compte tenu de l’ensemble de ces éléments, le produit des amendes forfaitaires pour 2021 à répartir par le comité des finances locales s’établissait ainsi à 556,86 M€ dont 64 M€ au profit des départements et 492,86 M€ au profit des communes et EPCI. C’est le comité des finances locales (CFL), instance composée de 64 membres élus titulaires et suppléants (assemblées parlementaires et collectivités territoriales) et de 11 représentants de l’État et leurs suppléants, qui procède chaque année à la répartition du produit des amendes de la police de circulation conformément aux textes en vigueur. Deux répartitions sont effectuées :
 
@@ -522,21 +496,18 @@ circulation affecté aux collectivités territoriales, proportionnelle au nombre
 - 25 % de cette part revient aux communes d’Ile-de-France, - 25 % de cette part est versée à la région Ile-de-France, - 50 % est attribuée à IDFM. Conformément à ces dispositions, le comité des finances locales, lors des réunions du 30 novembre 2021 et du 17 mai 2022, a procédé à la répartition suivante pour le produit des amendes de la police de circulation de 2021 revenant aux collectivités territoriales :
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 # II. L’utilisation par les collectivités territoriales du produit des amendes de
 
 la circulation L’utilisation par les collectivités territoriales du produit des amendes de la circulation est encadrée, pour les communes et EPCI, par l’article R. 2334-12 du code général des collectivités territoriales qui dispose : « Les sommes allouées en application des articles R. 2334-10 et R. 2334-11 sont utilisées au financement des opérations suivantes : 1° Pour les transports en commun : a) Aménagements et équipements améliorant la sécurité des usagers, l'accueil du public, l'accès aux réseaux, les liaisons entre réseaux et avec les autres modes de transport ; b) Aménagements de voirie, équipements destinés à une meilleure exploitation des réseaux ; c) Equipements assurant l'information des usagers, l'évaluation du trafic et le contrôle des titres de transport. 2° Pour la circulation routière : a) Etude et mise en œuvre de plans de circulation ; b) Création de parcs de stationnement ; c) Installation et développement de signaux lumineux et de la signalisation horizontale ; d) Aménagement de carrefours ; e) Différenciation du trafic ; f) Travaux commandés par les exigences de la sécurité routière ; g) Etudes et mise en œuvre de zones à circulation restreinte prévues à l'article L. 2213-4-1 du code général des collectivités territoriales. » h) Réalisation, aménagement, rénovation et sécurisation d’itinéraires cyclables ou piétons. Pour les départements et métropoles bénéficiaires, le produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction est destiné, aux termes du décret du 30 janvier 2009 relatif aux investissements susceptibles d'être financés par le produit des amendes de police perçues par la voie de systèmes automatiques de contrôle et de sanction versé aux départements en application de l'article 40 de la loi n° 2007-1822 du 24 décembre 2007 de finances pour 2008 l’article 9 de la loi n°2005-1719 du 30 décembre 2005 pour 2006, au financement des investissements suivants : « a) Aménagements et équipements améliorant la sécurité des usagers et l'accès aux réseaux de transport en commun, y compris la création, l'amélioration ou l'aménagement de points d'arrêt pour les usagers ; b) Aménagements de sécurisation des infrastructures et de leurs équipements, aménagement de carrefours, différenciation du trafic ; c) Equipements assurant l'information des usagers et la gestion du trafic ; d) Réalisation, aménagement, rénovation et sécurisation d'itinéraires cyclables ou piétons. » Le décret n°2021-1291 du 4 octobre 2021 relatif aux dotations de l’État aux collectivités territoriales et à la péréquation des ressources fiscales a rajouté dans cette liste la
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 « réalisation, aménagement, rénovation et sécurisation d’itinéraires cyclables ou piétons ». Les investissements réalisables portent donc sur les aménagements et équipements améliorant la sécurité des usagers et l’accès aux réseaux de transport en commun, mais également les aménagements de sécurisation des infrastructures et de leurs équipements, les aménagements de carrefours, les équipements assurant l’information des usagers et la gestion du trafic ainsi que les aménagements d’itinéraires cyclables ou piétons. L’intégralité de ces opérations participe à l’objectif global de lutte contre l’insécurité routière. En application des dispositions du décret n°94-336 du 10 mai 1994, Ile-de-France Mobilités perçoit 50 % du produit des amendes de circulation collectées en Ile-de-France. L’ancien Syndicat du transport d’Ile-de-France (STIF) devenu Ile-de-France Mobilités (IDFM) a ainsi perçu 138,775 M€ en 2021 au titre du produit des amendes de circulation. Ces crédits ont été exécutés à hauteur de 129,095 M€, soit un taux d’exécution de 93%. Cette dotation exécutée représente 4,18 % des recettes d’investissement d’IDFM en 20219. Elle a été utilisée en 2021 pour le financement des opérations définies aux articles R 2334-12 et R 4414-2 du code des collectivités territoriales, à savoir des opérations d'aménagement et d'équipement concourant notamment à l'amélioration de la sécurité, l'accueil des voyageurs, l'accès aux réseaux, ainsi que le financement du matériel roulant. Les dépenses effectuées par IDFM en matière d’intermodalité et de matériel roulant bus participent notamment aux aménagements et équipements qui permettent d’améliorer la sécurité des usagers et l’accès aux réseaux de transport en commun. IDFM a notamment réalisé des investissements à hauteur de 3,33 Md€. Près de 85 % de ces dépenses, soit 2,83 Md€, correspond à des dépenses liées aux grands projets de matériels roulants, qualité de service et infrastructures. Ces dépenses consacrées aux  transports en commun dépassent bien largement la part accordée par le programme 754. Elles sont présentées en annexe de ce rapport et sont par ailleurs détaillées dans le rapport financier 2021 d’IDFM. La région Île-de-France a également perçu en 2021 une part du produit des amendes de police correspondante à 25 % du produit des amendes de circulation collectées en Ile-de-France, soit 69,39 M€10. Les dépenses réalisées à partir de ces recettes sont inscrites dans le compte administratif (annexe 5). Plus largement, le compte administratif de la Région précise que plus de 1,64 Md€ ont été consacrés au transport dont 777 M€ pour l’investissement, parmi lesquelles des opérations régionales de sécurité routière sont mises en œuvre dépassant largement la contribution du programme 754 à la collectivité territoriale. L’affectation par les collectivités territoriales des recettes issues de la répartition des amendes de la police de circulation pour 2021 n’est pas encore connue. En revanche, l’affectation du produit des amendes de police pour l’exercice 2020 a été déjà été réalisée. Les produits destinés aux conseils départementaux, aux communes de plus de 10 000 habitants et aux groupements éligibles leur sont versés directement. En revanche, comme indiqué supra, les produits destinés aux communes de moins de 10 000 habitants sont attribués par les conseils
 
 9 Rapport n° 20220525-062 à 20220525-064 76 d’IDFM relatif au compte administratif et au compte financier 2021 – Volets budgétaire et comptable (séance du 25 mai 2022). 10 Délibération n° CR 2022-022 du 19 mai 2022 relatif au compte administratif 2021 du Conseil régional d’Ile-de-France.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 départementaux qui arrêtent la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l'urgencee et du coût des opérations à réaliser. L’étude des délibérations d’attribution des conseils départementaux permet donc d’avoir une vision fine de l’utilisation que les communes ont faite du produit des amendes de la circulation routière. Ce sont près de 6 650 opérations qui sont financées par ce biais. La répartition par nature de dépense (en dehors des opérations liées aux transports en commun) est retracée dans le graphique ci-dessous11 :
 
@@ -549,14 +520,12 @@ Source : délibérations des départements au titre de la répartition du produi
 11 Cette répartition est estimée à partir de 78 remontées effectuées par les préfectures des délibérations des départements au titre de la répartition des amendes de la circulation pour les communes de moins de 10 000 habitants. 12 Surélévateur de chaussée utilisé pour faire respecter les limitations de vitesse aux automobilistes, notamment les zones 30. Compte tenu de ses dimensions et de sa forme trapézoïdale, le coussin berlinois ne gêne
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 Ainsi, ce sont près de 550 opérations d’installation de radars pédagogiques qui ont été financées, 370 opérations d’aménagement de carrefours, 385 opérations d’aménagement en zone scolaire, 750 opérations d’installation et développement de signaux, 485 opérations d’aménagement de parcs de stationnement et 760 opérations d’aménagement de cheminement piétonnier. S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observatoire des finances et de la gestion publique locales (OFGL), publié au mois de juillet 2022 ne permet pas de savoir combien les communes de 10 000 habitants ou plus ont consacré en 2021 dans l’investissement relatif aux voiries et aux routes. Toutefois, ce rapport précise que les communes de 3 500 habitants ou plus ont consacré en 2021 plus de 2 039 M€ dans l’investissement relatif aux voiries et aux routes, soit 71 euros par habitant. A l’instar de l’AFTIF, ces collectivités ont donc investi dans l’amélioration et la sécurisation du réseau routier largement plus que les recettes perçues au titre de la police de la circulation. Il s’agit de multiples opérations de sécurisation quotidienne décidées au niveau local, d’ampleur financière parfois modeste. Les niveaux communaux et départementaux sont les plus à même de déterminer les besoins les plus prégnants en raison de leur connaissance des réseaux acquise en tant que gestionnaire de voirie. Plusieurs exemples d’opérations financées par les collectivités sont produits en annexe 3.
 
 pas les bus, ni les motards, ni les cyclistes. Le coussin est dit « berlinois » car il a été testé pour la première fois à Berlin.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 # PARTIE III: Les recettes affectées aux établissements de santé.
 
@@ -575,17 +544,14 @@ L'enveloppe de 26 millions d'euros a été reconduite en 2020 et en 2021. Cepend
 Un nouvel appel à projets a été lancé 17 juin 2021.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 III) 130 projets ont été retenus en 2022 : 130 projets ont été retenus pour un montant total de 26,54 M€ sur l’enveloppe disponible de 52 M€. Les établissements de santé qui ont bénéficié des versements les plus élevés sont notamment le CHU de Nantes qui a bénéficié près de 2 M€ pour le financement de ses équipements (exosquelette, matériels de rééducation, thérapie miroir, simulateur de conduite, véhicule auto-école adapté…), le pôle Saint-Hélier qui a bénéficié d’environ 0,8 M€ afin de financer la construction d’une balnéothérapie et d’une nouvelle unité de soins de 12 lits d’hospitalisation de neuro lourd, et le groupe Rainbow Guyane qui a également bénéficié d’un peu moins de 0,8 M€ pour le financement de travaux et d’équipements. Les projets sélectionnés sont détaillés dans ce rapport en annexe. Un nouvel appel à projet a été lancé le 22 juin 2022 dont les résultats seront communiqués dans le rapport en annexe du PLF 2024.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 # ANNEXES
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 # ANNEXE 1 : Article 49 loi n° 2005-1719 du 30 décembre 2005 de finances
 
@@ -616,7 +582,6 @@ a) Une fraction du produit des amendes forfaitaires perçues par la voie de syst
 b) Le produit des autres amendes forfaitaires et des amendes forfaitaires majorées de la police de la circulation. Ce produit est minoré d'une fraction de 45 millions d'euros ;
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 2° En dépenses :
 
@@ -637,7 +602,6 @@ II.-Le produit des amendes forfaitaires perçues par la voie de systèmes automa
 Le solde de ce produit est affecté successivement au fonds pour la modernisation et l'investissement en santé mentionné à l'article 40 de la loi de financement de la sécurité sociale pour 2001 (n° 2000-1257 du 23 décembre 2000) à hauteur de 26 millions d'euros, puis à l'Agence de financement des infrastructures de transport de France.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 # ANNEXE 2 : Articles du code général des collectivités territoriales relatifs
 
@@ -662,7 +626,6 @@ Ce décret fixe les modalités de répartition de ces recettes ainsi que les tra
 Les pertes nettes de recettes résultant des I à V de l'article 63 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles sont compensées pour l'État et pour les collectivités territoriales de moins de 10 000 habitants définies au 2° de l'article R. 2334-10. A compter du 1er janvier 2019, les sommes allouées en application du second alinéa de l'article R. 2334-11 sont, pour chaque département, au moins égales à la moyenne des sommes allouées au titre des trois derniers exercices. Pour les départements d'Ile-de-France, des prélèvements fixés respectivement à 50 % et 25 % des sommes calculées conformément à l'article R. 2334-10 en 2018 sont opérés au bénéfice du Syndicat des transports d'Ile-de-France et de la région d'Ile-de-France. Si, pour un département, la minoration excède le montant perçu au titre du second alinéa de l'article R. 2334-11, la différence est prélevée sur le produit des amendes mentionnées au a du 1° du B du I de l'article 49 de la loi n° 2005-1719 du 30 décembre 2005 précitée.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 A compter du 1er janvier 2019, pour les communes et les groupements de la région d'Ile-de-France mentionnés au 1° de l'article R. 2334-10, des prélèvements fixés respectivement à 50 % et 25 % des sommes calculées conformément au même article R. 2334-10 en 2018 sont opérés au bénéfice du Syndicat des transports d'Ile-de-France et de la région d'Ile-de-France. Si, pour une commune ou un groupement, la minoration excède le montant perçu au titre du premier alinéa de l'article R. 2334-11, la différence est prélevée sur les douzièmes prévus à l'article L. 2332-2.
 
@@ -683,7 +646,6 @@ III.-Pour l'application de la présente section, la population à prendre en com
 Sous réserve des dispositions des articles R. 4414-1 et R. 4414-2, les sommes revenant aux établissements publics de coopération intercommunale à fiscalité propre comptant au moins 10 000 habitants ainsi qu'aux communes de 10 000 habitants et plus visés au 1° du I de l'article R. 2334-10 leur sont versées directement. Une commune de 10 000 habitants et plus membre d'un groupement de collectivités territoriales qui ne remplit pas les conditions énoncées au 1° du I de l'article R. 2334-10, et ce groupement peuvent convenir d'un versement à ce groupement de sommes réparties au bénéfice de la commune, suivant une clé de répartition exprimée en pourcentage de ces sommes et qui est définie par délibérations concordantes des deux collectivités. Ces délibérations peuvent être pluriannuelles. Pour être applicables, ces délibérations doivent avoir été adoptées lors de l'année civile précédant celle de la répartition ou au plus tard avant le 15 avril de l'année de la répartition. Si ces délibérations ont été adoptées dans les conditions précitées, le préfet procède à la notification des attributions revenant respectivement à la commune et au groupement conformément à la clé de répartition précitée.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 Les sommes revenant aux groupements de moins de 10 000 habitants ainsi qu'aux communes de moins de 10 000 habitants sont d'abord partagées entre les départements proportionnellement au nombre de contraventions dénombrées l'année précédente sur le territoire de ces communes et groupements, puis réparties dans chaque département entre les communes et groupements qui ont à faire face à des travaux mentionnés à l'article R. 2334-12. La répartition est faite par le conseil départemental qui arrête la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l'urgence et du coût des opérations à réaliser. La liste des bénéficiaires peut également comprendre des groupements ne remplissant pas les conditions énoncées au 2° du I à l'article R. 2334-10 pour la réalisation d'opérations sur le territoire des communes et groupements mentionnés à ce 2°. Si le conseil départemental n'a pas arrêté de liste de bénéficiaires dans les conditions énoncées au présent alinéa ni au cours de l'année civile précédant celle de la répartition au plus tard au 1er septembre de l'année de la répartition, le préfet peut arrêter cette liste pour l'ensemble des crédits restant à attribuer.
 
@@ -718,7 +680,6 @@ g) Etudes et mise en œuvre de zones à circulation restreinte prévues à l'art
 h) Réalisation, aménagement, rénovation et sécurisation d'itinéraires cyclables ou piétons.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 ## Article R. 4414-1
 
@@ -729,14 +690,12 @@ Les sommes allouées en application de l'article R. 4414-1 sont utilisées au fi
 Ile-de-France Mobilités peut en outre utiliser ces sommes pour subventionner l'acquisition et la rénovation de matériel roulant des transporteurs.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 # ANNEXE 3 : QUATRE EXEMPLES DE DECISIONS DEPARTEMENTALES D’AFFECTATION DES RECETTES DES
 
 # AMENDES DE LA POLICE DE CIRCULATION
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 # ANNEXE 4 : DEPENSES D’INVESTISSEMENT 2021 REALISEES PAR ILE-DE-FRANCE-MOBILITES
 
@@ -777,7 +736,6 @@ Les infractions aux règles de la circulation et du stationnement sont, dans la 
 - 33€ au lieu de 11€ ou 17€ pour les autres contraventions de 1ère classe ;
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 - 75€ au lieu de 35€ pour les contraventions de 2nde classe ;
 
@@ -794,7 +752,6 @@ Les infractions aux règles de la circulation et du stationnement sont, dans la 
 - 300€ au lieu de 375€ pour les contraventions de 4ème classe.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 # ANNEXE 7 : DÉTAIL PAR ÉTABLISSEMENT ET PROJET DES FONDS
 

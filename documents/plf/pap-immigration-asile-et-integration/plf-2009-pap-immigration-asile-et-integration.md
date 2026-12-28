@@ -37,7 +37,6 @@ errata: []
 Version du 29/09/2008 à 17:22:53
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -177,7 +176,7 @@ Deux réformes principales seront mises en œuvre sur la période au titre de la
 Avertissement
 
 <!-- tableau id=p011-t272 pages=11 -->
-La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
+- **Titre** : La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
 
 | Mission / Programme |  | PLF 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -319,10 +318,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -333,10 +330,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 | Totaux |  | 35 978 419 | 113 430 417 | 15 230 000 | 268 600 000 | 433 238 836 | 8 728 000 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t434 pages=18 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -352,10 +347,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -366,10 +359,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 | Totaux |  | 31 523 200 | 114 337 615 | 13 000 000 | 272 703 145 | 431 563 960 | 3 540 000 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t434 pages=19 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2008 | Prévisions FDC et ADP 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -383,10 +374,8 @@ L’immigration est un sujet central pour la société française depuis plusieu
 <!-- p. 20 -->
 <!-- entete-page: 20 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -413,10 +402,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -590,7 +577,7 @@ Le programme participe à la régulation des migrations principalement par les a
 ### INDICATEUR 1.1 : Durée moyenne d’instruction des dossiers de recours hiérarchique visant des décisions de refus d’autorisation de travail traités dans l’année
 
 <!-- tableau id=p029-t459 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,13 +594,13 @@ Précisions méthodologiques : Les nouvelles fonctionnalités de l'application i
 ### INDICATEUR 1.2 : Pourcentage des étrangers admis au séjour au titre de l’immigration de travail (hors nouveaux Etats membres de l’UE)
 
 <!-- tableau id=p030-t156 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des étrangers admis au séjour au titre de l’immigration de travail (hors nouveaux Etats membres de l’UE) | % | 10,4 | 13,3* |  | 20 | 25 | 50 |
 
-* données provisoires. Les données définitives de l'année n sont arrêtées au 31/12 de l'année n+1 Précisions méthodologiques : 1. Utilité Cet indicateur est obtenu à partir de deux sources administratives : AGDREF application du ministère de l’intérieur traitant les admissions au séjour ; IMMI2, application de l’ANAEM traitant les visites médicales. Il permet de mesurer la part du flux annuel de l'immigration au motif "économique" dans l'ensemble de l'immigration dite "durable". Il ne permet pas, cependant, de mesurer la part d'actifs dans la population étrangère. Cette dernière mesure fait appel à d'autres informations, notamment celles tirées des résultats annualisés de l'enquête Emploi en continu et/ou des résultats des enquêtes annuelles du recensement de la population. Les entrées indirectes et différées sur le marché du travail représentent une part significative du flux migratoire admis au séjour pour tout autre motif (famille, asile…). 2. Quantification. 2.1. Définition du dénominateur : la mesure de l'immigration dite "durable" s'obtient en additionnant tous les premiers titres de séjour, quel que soit leur motif juridique, excepté les étudiants et stagiaires non rémunérés. À ce chiffre, il convient d'ajouter le nombre des renouvellements de titre de séjour octroyés pour tout motif excepté celui d'étudiant lorsqu'il y a changement de statut, le statut antérieur étant celui d'étudiant. Le flux annuel des étudiants n'est donc pas retenu dans la mesure de l'immigration durable. En effet, un titre de séjour "étudiant" ne donne pas droit à une installation permanente. 2.2. Définition du numérateur : la mesure de l'immigration économique s'obtient en additionnant tous les premiers titres de séjour octroyés pour des motifs professionnels et les changements de statut d'étudiant en tout motif d'activité professionnelle. Cette mesure conduit notamment à rapprocher les données de l'ANAEM avec celles du ministère de l’intérieur (AGDREF). Cela inclut la prise en compte des délivrances d'autorisation de travail et l'analyse de la codification de la CSP, en particulier pour les étrangers admis au séjour au motif "visiteurs"1. La population des demandeurs d'asile et des saisonniers n'apparaît pas dans ce ratio. Toutefois, compte tenu des nouvelles mesures prévues dans le CESEDA pour les saisonniers, les étrangers attributaires d'une carte triennale au motif "saisonnier" seront comptabilisés au numérateur et au dénominateur de ce ratio. 2.3. Champ de la mesure : l'indicateur est calculé sur la population des ressortissants des pays tiers à l'UE-27. Sources des données : MIIINDS - SST - DSED OBJECTIF n° 2 : Améliorer la prise en charge sociale des demandeurs d’asile
+- **Note** : * données provisoires. Les données définitives de l'année n sont arrêtées au 31/12 de l'année n+1 Précisions méthodologiques : 1. Utilité Cet indicateur est obtenu à partir de deux sources administratives : AGDREF application du ministère de l’intérieur traitant les admissions au séjour ; IMMI2, application de l’ANAEM traitant les visites médicales. Il permet de mesurer la part du flux annuel de l'immigration au motif "économique" dans l'ensemble de l'immigration dite "durable". Il ne permet pas, cependant, de mesurer la part d'actifs dans la population étrangère. Cette dernière mesure fait appel à d'autres informations, notamment celles tirées des résultats annualisés de l'enquête Emploi en continu et/ou des résultats des enquêtes annuelles du recensement de la population. Les entrées indirectes et différées sur le marché du travail représentent une part significative du flux migratoire admis au séjour pour tout autre motif (famille, asile…). 2. Quantification. 2.1. Définition du dénominateur : la mesure de l'immigration dite "durable" s'obtient en additionnant tous les premiers titres de séjour, quel que soit leur motif juridique, excepté les étudiants et stagiaires non rémunérés. À ce chiffre, il convient d'ajouter le nombre des renouvellements de titre de séjour octroyés pour tout motif excepté celui d'étudiant lorsqu'il y a changement de statut, le statut antérieur étant celui d'étudiant. Le flux annuel des étudiants n'est donc pas retenu dans la mesure de l'immigration durable. En effet, un titre de séjour "étudiant" ne donne pas droit à une installation permanente. 2.2. Définition du numérateur : la mesure de l'immigration économique s'obtient en additionnant tous les premiers titres de séjour octroyés pour des motifs professionnels et les changements de statut d'étudiant en tout motif d'activité professionnelle. Cette mesure conduit notamment à rapprocher les données de l'ANAEM avec celles du ministère de l’intérieur (AGDREF). Cela inclut la prise en compte des délivrances d'autorisation de travail et l'analyse de la codification de la CSP, en particulier pour les étrangers admis au séjour au motif "visiteurs"1. La population des demandeurs d'asile et des saisonniers n'apparaît pas dans ce ratio. Toutefois, compte tenu des nouvelles mesures prévues dans le CESEDA pour les saisonniers, les étrangers attributaires d'une carte triennale au motif "saisonnier" seront comptabilisés au numérateur et au dénominateur de ce ratio. 2.3. Champ de la mesure : l'indicateur est calculé sur la population des ressortissants des pays tiers à l'UE-27. Sources des données : MIIINDS - SST - DSED OBJECTIF n° 2 : Améliorer la prise en charge sociale des demandeurs d’asile
 <!-- /tableau -->
 
 Longtemps premier pays destinataire de demandeurs d’asile dans l’Union européenne, la France est passée en 2007 au deuxième rang après la Suède. La demande d’asile diminue d’ailleurs dans la majorité des pays industriels. Une tendance à la baisse est enregistrée depuis 2005 ; elle a été très marquée en 2006 (- 38,3 %) puis plus faible en 2007 (- 5,2 %). L’Île-de-France demeure la première région d’arrivée des demandeurs d’asile (43,4 % de la demande globale en 2007) même si, en valeur absolue, le nombre de demandeurs d’asile primo-arrivants a baissé dans cette région. La demande d’asile tend, par ailleurs, à se féminiser : 36,5 % de la demande globale en 2007 contre 29,6 % en 2001. Il convient de souligner à cet égard la progression de l’octroi de la protection subsidiaire (+ 27 %), pour laquelle les femmes sont majoritaires (56 %). Par ailleurs, le nombre de mineurs accompagnants a connu une nouvelle augmentation au cours de l’année 2007 (+ 19 %). Si cette tendance à la baisse des flux doit être relativisée au regard des chiffres du premier semestre 2008, elle doit néanmoins permettre, conjuguée avec la forte hausse du nombre de places d’hébergement en CADA ces dernières années, d’optimiser les moyens dédiés à la prise en charge des demandeurs d’asile. La prise en charge sociale des demandeurs d’asile, que l’État est tenu d’assurer, intervient sous la forme d’un hébergement accompagné en centre d’accueil pour demandeurs d’asile (CADA) ou, à défaut de place disponible en CADA, sous la forme du versement d’une prestation financière, l’allocation temporaire d’attente (ATA) et, le cas échéant et en l’absence de toute autre solution, d’un hébergement dans des structures d’urgence. L’hébergement dans les CADA répond mieux que d'autres modes de prise en charge (accueil collectif, hôtels) aux normes minimales d’accueil prévues par la réglementation européenne. Aussi, l’objectif est-il d’augmenter le taux d’hébergement dans ces centres en diminuant la durée moyenne de séjour en CADA d’une part par la réduction des délais d’instruction des demandes d’asile et, d’autre part, par des progrès en matière d’organisation de la sortie de ces centres des déboutés et des réfugiés. La réalisation des objectifs affichés dans ce domaine, dont un déterminant externe est l’évolution de la demande d’asile adressée à la France, résultera de la conjugaison de plusieurs actions coordonnées :
@@ -630,7 +617,7 @@ Longtemps premier pays destinataire de demandeurs d’asile dans l’Union europ
 ### INDICATEUR 2.1 : Pourcentages d’hébergement en CADA des demandeurs d’asile en cours de procédure
 
 <!-- tableau id=p031-t685 pages=31 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -654,7 +641,7 @@ Précisions méthodologiques : Le taux est apprécié sur la population présent
 ### INDICATEUR 2.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile en cours de procédure
 
 <!-- tableau id=p032-t543 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -673,7 +660,7 @@ La mise en œuvre de la réforme de l’asile, depuis 2004, vise à faciliter l�
 ### INDICATEUR 3.1 : Nombre, délai et coût de l’examen d’une demande d’asile par l’OFPRA
 
 <!-- tableau id=p033-t493 pages=33 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,7 +669,7 @@ La mise en œuvre de la réforme de l’asile, depuis 2004, vise à faciliter l�
 | Nombre d’agents instructeurs en équivalent temps plein (ETP) | ETP | 111 | 106 |  | 101 | 110 | 124 |
 | Coût de l’examen d’une demande d’asile par l’OFPRA | € | 663 | 540 |  | 500 | 500 | 550 |
 
-* Comptage en jours calendaires. Cet indicateur mesure le nombre de jours écoulés entre le dépôt d’une demande et la prise de décision la concernant. La baisse de la demande d’asile s’est poursuivie, quoiqu’à un rythme plus lent, en 2007, l’Office ayant reçu 35 520 demandes (mineurs et demandes de réexamens compris), soit une baisse de 9,7 % par rapport à 2006. Dans le même temps, le nombre de décisions prises par l’OFPRA en 2007 a marqué une décrue de 22 % avec 37 589 décisions (hors mineurs accompagnant) contre 47 634 en 2006. L’établissement a décidé, en 2006 puis en 2007, de mettre davantage l’accent sur la qualité des décisions et de traiter des dossiers anciens souvent plus complexes. L’augmentation du nombre d’agents sur le traitement des dossiers s’effectue, à base constante, par redéploiement interne. Pour la réalisation de l’objectif « Garantir l’examen des demandes d’asile conformément aux textes en vigueur », trois sous-objectifs ont été définis et fixés par le responsable de programme, s’agissant du traitement des dossiers de l’OFPRA :
+- **Note** : * Comptage en jours calendaires. Cet indicateur mesure le nombre de jours écoulés entre le dépôt d’une demande et la prise de décision la concernant. La baisse de la demande d’asile s’est poursuivie, quoiqu’à un rythme plus lent, en 2007, l’Office ayant reçu 35 520 demandes (mineurs et demandes de réexamens compris), soit une baisse de 9,7 % par rapport à 2006. Dans le même temps, le nombre de décisions prises par l’OFPRA en 2007 a marqué une décrue de 22 % avec 37 589 décisions (hors mineurs accompagnant) contre 47 634 en 2006. L’établissement a décidé, en 2006 puis en 2007, de mettre davantage l’accent sur la qualité des décisions et de traiter des dossiers anciens souvent plus complexes. L’augmentation du nombre d’agents sur le traitement des dossiers s’effectue, à base constante, par redéploiement interne. Pour la réalisation de l’objectif « Garantir l’examen des demandes d’asile conformément aux textes en vigueur », trois sous-objectifs ont été définis et fixés par le responsable de programme, s’agissant du traitement des dossiers de l’OFPRA :
 <!-- /tableau -->
 
 Réduction de l’âge moyen des dossiers : L’importante opération de résorption des dossiers anciens conduite en 2006 a permis d’en réduire le nombre significativement. Le stock a de nouveau baissé en 2007, mais de façon plus marginale (- 1,9 %). Par conséquent, la part des dossiers de plus de deux mois a augmenté de 3,9 % entre le 31 décembre 2006 et le 31 décembre 2007. En revanche, les dossiers dont l’ancienneté est supérieure à un an ne constituent plus que 2,7 % du stock au 31/12/07 (contre 3 % au 31/12/2007). Les efforts engagés dans ce sens doivent être maintenus pour les années 2009 à 2011.
@@ -699,7 +686,7 @@ L'existence du nouveau ministère en charge des politiques de contrôle des flux
 ### INDICATEUR 4.1 : Coût moyen d’une reconduite à la frontière
 
 <!-- tableau id=p034-t567 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,7 +705,7 @@ Précisions méthodologiques : Entrent dans le mode de calcul de l'indicateur "c
 ### INDICATEUR 4.2 : Nombre de mesures de reconduites effectives à la frontière
 
 <!-- tableau id=p035-t154 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -730,7 +717,7 @@ Précisions méthodologiques : Sont comptabilisés pour cet indicateur les étra
 ### INDICATEUR 4.3 : Nombre d’interpellations d’"aidants"
 
 <!-- tableau id=p035-t357 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -742,7 +729,7 @@ Précisions méthodologiques : Indicateur construit à partir des données de l�
 ### INDICATEUR 4.4 : Nombre de personnes mises en cause pour infraction à la législation relative à l’entrée, au séjour ou à l’emploi des étrangers sans titre de travail
 
 <!-- tableau id=p035-t535 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -766,7 +753,7 @@ L’indicateur d’efficience bureautique mesure le coût complet de la bureauti
 ### INDICATEUR 5.1 : Ratio d’efficience bureautique
 
 <!-- tableau id=p036-t326 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -780,10 +767,8 @@ Précisions méthodologiques : Indicateur construit par le coût complet de la b
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p037-t221 pages=37 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,10 +779,8 @@ Précisions méthodologiques : Indicateur construit par le coût complet de la b
 | Totaux |  | 35 978 419 | 397 260 417 | 433 238 836 | 35 978 419 | 400 060 417 | 436 038 836 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p037-t424 pages=37 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -821,7 +804,7 @@ Le programme 303 du MIIINDS comprend 613 ETPT dont 48 ETPT de catégorie A+, 147
 <!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p038-t157 pages=38 -->
-L'âge moyen des agents du programme est 46 ans.
+- **Titre** : L'âge moyen des agents du programme est 46 ans.
 
 |  | Catégorie | Age moyen |
 | --- | --- | --- |
@@ -832,7 +815,7 @@ L'âge moyen des agents du programme est 46 ans.
 <!-- /tableau -->
 
 <!-- tableau id=p038-t264 pages=38 -->
-Le coût moyen indiciaire et indemnitaire (hors CAS pensions et prestations sociales) retenu est de :
+- **Titre** : Le coût moyen indiciaire et indemnitaire (hors CAS pensions et prestations sociales) retenu est de :
 
 | Catégorie d’emplois | Cat. 21 | Cat. 22 | Coût annuel moyen |
 | --- | --- | --- | --- |
@@ -851,7 +834,7 @@ Après la forte montée en puissance des effectifs au cours de l'année 2008 jus
 ### HYPOTHÈSES D'ENTRÉES
 
 <!-- tableau id=p038-t558 pages=38 -->
-Sorties exprimées en ETPT Entrées exprimées en ETPT
+- **Titre** : Sorties exprimées en ETPT Entrées exprimées en ETPT
 
 | Catégorie d’emplois | Prévues (définitives) | Plafond autorisé pour 2008 | Prévues | Dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
@@ -864,10 +847,8 @@ Sorties exprimées en ETPT Entrées exprimées en ETPT
 
 Les 299 ETPT affichés au titre des entrées comprennent le mouvement des 239 ETPT du programme 104 vers le 303 et 60 ETPT liés aux flux naturels d'effectifs, aux mesures de transfert détaillées ci-après et au redéploiement interne entre catégories d'emplois inscrits en LFI 2008 pour répondre aux besoins fonctionnels de l'état major du ministère.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p038-t759 pages=38 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -882,10 +863,8 @@ Plusieurs mesures de transfert impactent le niveau des emplois :
 
 -diminution de 8 ETPT de catégorie C transférés vers la cour nationale du droit d'asile (CNDA) sur le programme 165 de la mission "Conseil et Contrôle de l’État"; - transfert sur le programme 303 de 6 ETPT de catégorie A, de 1 ETPT de catégorie B et de 3 ETPT de catégorie C de la commission de recours contre les décisions de refus de visa d'entrée en France (CRRV) en provenance du programme 151 de la mission « action extérieure de l’État » ; - transfert de 2 ETPT de catégorie A et 1 ETPT de catégorie C de la commission interministérielle pour le logement des personnels immigrés (CILPI) en provenance du programme 124 de la mission « solidarité, insertion et égalité des chances ».
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p039-t287 pages=39 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
 | --- | --- | --- | --- |
@@ -933,10 +912,8 @@ Le montant de la contribution employeur à la Caisse nationale d’allocations f
 <!-- p. 41 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 41 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t173 pages=41 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -952,7 +929,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) |  |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Compte tenu de la création de la mission « Immigration, asile et intégration » et du programme 303 « Immigration et asile », ainsi que des modifications du programme 104 « Intégration et accès à la nationalité française », le renseignement de cet échéancier ne peut être réalisé dans le PAP 2009. Il sera complété dans le cadre du rapport annuel de performance (RAP) pour 2008 après retraitement des données de la gestion 2008.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Compte tenu de la création de la mission « Immigration, asile et intégration » et du programme 303 « Immigration et asile », ainsi que des modifications du programme 104 « Intégration et accès à la nationalité française », le renseignement de cet échéancier ne peut être réalisé dans le PAP 2009. Il sera complété dans le cadre du rapport annuel de performance (RAP) pour 2008 après retraitement des données de la gestion 2008.
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -960,10 +937,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Circulation des étrangers et politique des visas
-
 <!-- tableau id=p042-t207 pages=42 -->
-ACTION n° 01 : Circulation des étrangers et politique des visas
+- **Titre** : ACTION n° 01 : Circulation des étrangers et politique des visas
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -973,10 +948,8 @@ ACTION n° 01 : Circulation des étrangers et politique des visas
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t346 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -985,10 +958,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Fonctionnement de l’administration des visas : La prévision de crédits au titre du développement du système d’information Réseau Mondial Visa pour 2009 est de 1,6 M€ en AE = CP. Ces crédits sont transférés du programme 151 « Français à l’étranger et étrangers en France » de la mission « Action extérieure de l’État ». Outre le fonctionnement courant de la sous-direction des visas, ces crédits sont notamment destinés à la formation des agents, à l’achat et au renouvellement des stations de travail et du parc des imprimantes affectées à l’impression des visas. Autorisations d’engagement : 1 600 000€ Crédits de paiement : 1 600 000€
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p042-t573 pages=42 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1000,10 +971,8 @@ Ces crédits, transférés du programme 151 de la mission « Action extérieure 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 43 -->
 
-### ACTION n° 02 : Garantie de l’exercice du droit d’asile
-
 <!-- tableau id=p043-t151 pages=43 -->
-ACTION n° 02 : Garantie de l’exercice du droit d’asile
+- **Titre** : ACTION n° 02 : Garantie de l’exercice du droit d’asile
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1013,10 +982,8 @@ ACTION n° 02 : Garantie de l’exercice du droit d’asile
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t290 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1029,10 +996,8 @@ Afin de donner les moyens à l’OFPRA de mener plus efficacement sa mission et,
 
 - rémunération des agents : 20,5 M€ - fonctionnement et investissements : 8,5 M€ La présentation de l’Office est détaillée dans la partie « Opérateurs ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t560 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1159,10 +1124,8 @@ Le montant des crédits prévu est donc de : 28 969 416 + 1 030 811 (frais de ge
 <!-- p. 49 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 49 -->
 
-### ACTION n° 03 : Lutte contre l’immigration irrégulière
-
 <!-- tableau id=p049-t151 pages=49 -->
-ACTION n° 03 : Lutte contre l’immigration irrégulière
+- **Titre** : ACTION n° 03 : Lutte contre l’immigration irrégulière
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1172,10 +1135,8 @@ ACTION n° 03 : Lutte contre l’immigration irrégulière
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p049-t290 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1191,10 +1152,8 @@ Ces dépenses regroupent deux catégories de crédits relatifs au fonctionnement
 
 Autorisations d’engagement : 42 000 000 € Crédits de paiement : 42 000 000 € Ces crédits constituent des dépenses de fonctionnement autres que celles de personnel.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t472 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1221,10 +1180,8 @@ Autorisations d’engagement : 5 000 000 € Crédits de paiement 5 000 000 €.
 <!-- p. 53 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 53 -->
 
-### ACTION n° 04 : Soutien
-
 <!-- tableau id=p053-t151 pages=53 -->
-ACTION n° 04 : Soutien
+- **Titre** : ACTION n° 04 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1234,10 +1191,8 @@ ACTION n° 04 : Soutien
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t290 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1253,20 +1208,16 @@ Cette action se décompose en 2 rubriques : 1/ Frais d’étude : développement
 
 - 5,7 M€ pour le fonctionnement des services dont 0,5 M€ pour l'achat de papier fiduciaire, 0,5 M€ pour l'aide à la lutte contre la fraude documentaire et 0,1 M€ pour les frais de justice (mise en œuvre des tests ADN conformément à la loi de novembre 2007 et condamnations éventuelles en dernières instances ou en cassation de l'État au titre des droits des étrangers) Enfin, il est à noter que cette action a contribué aux financements respectifs du Service d’Information du Gouvernement (80 000 €) et du nouveau programme 309 « Entretien des bâtiments de l’État » créé en 2009 (410 511 €). Autorisations d’engagement : 11 130 417 € Crédits de paiement : 11 130 417 € Ces crédits constituent des dépenses de fonctionnement autre que celles de personnel
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p054-t329 pages=54 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations incorporelles de l’État | 14 230 000 | 17 030 000 |
 <!-- /tableau -->
 
-### GREGOIRE ET EURODAC
-
 <!-- tableau id=p054-t414 pages=54 -->
-GREGOIRE ET EURODAC
+- **Titre** : GREGOIRE ET EURODAC
 
 | Consommations hors titre 2 (En millions d'euros) | 2007 et avant (réalisé) | 2008 | 2009 | 2010 | 2011 | 2012 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,10 +1246,8 @@ Le Ministère assure la maîtrise d’ouvrage du projet. La maîtrise d’œuvre
 
 Le Ministère a entamé une analyse de la valeur selon la méthode MAREVA, dont les résultats ne seront disponibles qu’à l’automne 2008, à l’issue de la procédure d’appel d’offres qui permettra de préciser les coûts d’investissement à supporter par le projet. Entre 2002 et fin 2008, 42 bornes du système EURODAC auront été installées dans les préfectures, afin d’assurer la prise d’empreintes digitales des demandeurs d’asiles. La prévision de crédits est de 0,4 M€ en 2009, en AE = CP. Elle sera équivalente en 2010 et 2011. La dépense couvre la maintenance du système existant et la mise en place de 5 bornes supplémentaires pour un coût unitaire de 0,08 M€ par borne.
 
-### RÉSEAU MONDIAL VISA (RMV)
-
 <!-- tableau id=p055-t277 pages=55 -->
-RÉSEAU MONDIAL VISA (RMV)
+- **Titre** : RÉSEAU MONDIAL VISA (RMV)
 
 | Consommations hors titre 2 (En millions d'euros) | 2007 et avant (réalisé) | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1312,10 +1261,8 @@ Le CMMP du 11 juin 2008 confie au ministère la responsabilité de mise en œuvr
 
 - 0,6 M€ pour mettre en place l’interface avec le « Visa Information System » européen, conformément à la décision du Conseil 2004/512/CE du 8 juin 2004. L’ensemble de ces dispositions répond aux mesures annoncées lors du CMPP du 4 avril 2008 qui confie au ministère en charge de l'immigration, la modernisation et l’organisation de la cohérence des systèmes d'information des politiques de son ressort.
 
-### AUTRES SYSTÈMES D’INFORMATION
-
 <!-- tableau id=p055-t623 pages=55 -->
-AUTRES SYSTÈMES D’INFORMATION
+- **Titre** : AUTRES SYSTÈMES D’INFORMATION
 
 | Consommations hors titre 2 (En millions d'euros) | 2007 et avant (réalisé) | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1339,10 +1286,8 @@ La prévision de crédits du fonds "retour" pour 2009 au titre de l'action 4 est
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p057-t221 pages=57 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1357,7 +1302,7 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 Avertissement
 
 <!-- tableau id=p057-t427 pages=57 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -1368,15 +1313,13 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 633 | 412 |
 | dont hors plafond d'emplois opérateurs |  |  |  |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p057-t648 pages=57 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1405,10 +1348,9 @@ Le ministère a prévu de relancer au titre des décisions du CMPP du 4 avril 20
 
 - le développement de la qualité de l’instruction. Au premier semestre 2008, le délai moyen d’instruction constaté est de 105 jours pour l’OFPRA.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p058-t639 pages=58 unite="(En milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p058-t639 pages=58 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1425,7 +1367,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p059-t155 pages=59 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1440,7 +1382,7 @@ Compte de résultat (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p059-t332 pages=59 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1452,10 +1394,8 @@ Tableau de financement abrégé (En milliers d’euros)
 | Apport au fonds de roulement |  |  | Prélèvement sur le fonds de roulement | 477 | 4 761 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p059-t490 pages=59 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -1466,7 +1406,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | dont emplois rémunérés par l'État par le programme | 31 | 31 | 23 |
 | dont emplois rémunérés par l'État par les autres programmes de rattachement | 10 | 10 |  |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 <!-- p. 60 -->
@@ -1575,10 +1515,8 @@ MIGRATIONS
 <!-- p. 61 -->
 <!-- entete-page: PLF 2009 ANALYSE DES COÛTS Programme n° 303 Immigration et asile 61 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p061-t184 pages=61 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1698,10 +1636,8 @@ L’immigration est un sujet important pour la société française depuis plusi
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p068-t254 pages=68 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1713,10 +1649,8 @@ L’immigration est un sujet important pour la société française depuis plusi
 | Totaux |  | 19 800 000 | 58 000 000 | 77 800 000 | 10 837 500 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t450 pages=68 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1733,10 +1667,8 @@ L’immigration est un sujet important pour la société française depuis plusi
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2008 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p069-t255 pages=69 -->
-2008 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2008 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1748,10 +1680,8 @@ L’immigration est un sujet important pour la société française depuis plusi
 | Totaux |  | 54 983 800 | 124 340 569 | 179 324 369 | 7 465 000 |
 <!-- /tableau -->
 
-### 2008 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t450 pages=69 -->
-2008 / CRÉDITS DE PAIEMENT
+- **Titre** : 2008 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1766,10 +1696,8 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- p. 70 -->
 <!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2009 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p070-t237 pages=70 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 retraitée | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 retraitée | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,10 +1723,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2009 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2009. L'impact des dispositions fiscales de ce dernier sur les recettes 2009 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p071-t342 pages=71 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p071-t342 pages=71 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2007 | Chiffrage › pour 2008 | Chiffrage › pour 2009 |
 | --- | --- | --- | --- | --- |
@@ -1817,10 +1744,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p072-t236 pages=72 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1973,7 +1898,7 @@ La réussite de l’accueil des étrangers en France est une condition primordia
 ### INDICATEUR 1.1 : Taux d’étrangers (non francophones) bénéficiaires d’une formation linguistique dans le cadre du contrat d’accueil d’intégration qui obtiennent le DILF
 
 <!-- tableau id=p079-t156 pages=79 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1995,7 +1920,7 @@ Un outil similaire est en cours d'élaboration à destination des tribunaux d'in
 ### INDICATEUR 2.1 : Nombre de dossiers de demande de naturalisation ayant fait l’objet d’une décision par ETP d’agent instructeur
 
 <!-- tableau id=p080-t290 pages=80 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2010,10 +1935,8 @@ Précisions méthodologiques : Le nombre de dossiers traités annuellement (déc
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p081-t221 pages=81 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2027,10 +1950,8 @@ Précisions méthodologiques : Le nombre de dossiers traités annuellement (déc
 <!-- p. 82 -->
 <!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p082-t173 pages=82 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2046,7 +1967,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Compte tenu de la création de la mission « Immigration, asile et intégration » et du programme 303 « Immigration et asile », ainsi que des modifications du programme 104 « Intégration et accès à la nationalité française », le renseignement de cet échéancier ne peut être réalisé dans le PAP 2009. Il sera complété dans le cadre du rapport annuel de performance (RAP) pour 2008 après retraitement des données de la gestion 2008.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Compte tenu de la création de la mission « Immigration, asile et intégration » et du programme 303 « Immigration et asile », ainsi que des modifications du programme 104 « Intégration et accès à la nationalité française », le renseignement de cet échéancier ne peut être réalisé dans le PAP 2009. Il sera complété dans le cadre du rapport annuel de performance (RAP) pour 2008 après retraitement des données de la gestion 2008.
 <!-- /tableau -->
 
 <!-- p. 83 -->
@@ -2054,10 +1975,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 11 : Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française
-
 <!-- tableau id=p083-t207 pages=83 -->
-ACTION n° 11 : Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française
+- **Titre** : ACTION n° 11 : Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2067,10 +1986,8 @@ ACTION n° 11 : Accueil, intégration des étrangers primo-arrivants et apprenti
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p083-t346 pages=83 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2108,10 +2025,8 @@ La prévision de crédits du FEI pour l'ANAEM puis l'OFII en 2009 est de 5,37 M�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p085-t740 pages=85 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2125,10 +2040,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 La prévision de crédits pour 2009 est de 3 M€ en AE = CP La “Cité nationale de l'histoire de l'immigration” (CNHI) est un établissement public administratif créé par le décret n° 2006-1388 du 16 novembre 2006, sous tutelle des ministères chargés de la culture, de l'intégration, de l'éducation nationale et de la recherche. S'agissant d'un établissement de type culturel, le programme « chef de file » relève de la mission "Culture" (programme 224 « Transmission des savoirs et démocratisation de la culture » sous l’autorité du ministère de la culture). Pour autant, les missions qui lui sont confiées au titre de l'intégration des personnes migrantes et issues de l'immigration justifient l'intervention politique et financière du programme 104. En effet, institution culturelle d’une conception inédite, la Cité associe un site central à Paris et un réseau de partenaires. Ce réseau a pour dessein de regrouper des associations, des institutions culturelles, des entreprises, des chercheurs et des collectivités locales en France et à l’étranger pour contribuer à l'évolution des représentations sur l’immigration et, ainsi, à la cohésion sociale. La CNHI a été désignée opérateur de l'année européenne du dialogue interculturel en 2007. Pour 2008, elle a prévu la réalisation de deux grandes expositions temporaires, mais également, de développer la médiathèque, la recherche et l'accès à de nouveaux publics. Les projets d'activité pour 2009 portent essentiellement sur le développement de l'offre culturelle, la montée en puissance du centre de ressources (dont la médiathèque), et la consolidation du réseau des associations et organismes partenaires, élément essentiel de la politique d'intégration. En 2008, les effectifs de l'établissement devraient atteindre 78 ETPT et son budget prévisionnel de fonctionnement est estimé à 7,375 M€. Explications des prévisions pour 2009 : La prévision de subvention pour charge de service public de la CNHI inscrite au programme 104 pour 2009 est d’un montant de 3 000 000 €. L'arrondi à 3 M€, contre 3,04 M€ en LFI 2008, vise d'une part à prendre en compte l'augmentation attendue des recettes propres de la CNHI (droits d'entrée, mécénat, locations d'espace, coproductions), d'autre part à faire participer l'établissement à la maîtrise des dépenses du programme. Il convient de rappeler que cet établissement public culturel bénéficie de financements venant d'autres ministères dont le ministère de la culture, important contributeur et chef de file de la tutelle. Ces dépenses sont des dépenses de fonctionnement hors titre 2. Autorisations d’engagement : 3 000 000 € Crédits de paiement : 3 000 000 € Ces crédits constituent une subvention pour charge de service public
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p086-t629 pages=86 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2220,10 +2133,8 @@ Explications des prévisions pour 2009 : Le montant des dépenses engagées sur 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p091-t490 pages=91 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2237,10 +2148,8 @@ La prévision de crédits pour 2009 est de 1,5 M€ en AE = CP. L'article 58 de 
 <!-- p. 92 -->
 <!-- entete-page: 92 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### ACTION n° 14 : Naturalisation et accès à la nationalité
-
 <!-- tableau id=p092-t177 pages=92 -->
-ACTION n° 14 : Naturalisation et accès à la nationalité
+- **Titre** : ACTION n° 14 : Naturalisation et accès à la nationalité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2250,10 +2159,8 @@ ACTION n° 14 : Naturalisation et accès à la nationalité
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p092-t316 pages=92 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2267,10 +2174,8 @@ Fonctionnement du service chargé des naturalisations : La prévision de crédit
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p093-t221 pages=93 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2287,7 +2192,7 @@ Les crédits du PLF 2009 (AE = CP) dédiés aux opérateurs sont répartis comme
 Avertissement
 
 <!-- tableau id=p093-t492 pages=93 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2298,7 +2203,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 | dont sous plafond d'emplois opérateurs |  | 920 | 890 |
 | dont hors plafond d'emplois opérateurs |  |  |  |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009.
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -2306,10 +2211,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p094-t165 pages=94 -->
-EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2354,7 +2257,7 @@ Le conseil de modernisation des politiques publiques a, le 4 avril 2008, demand�
 ### BUDGET PRÉVISIONNEL 2008 DE L’OPÉRATEUR
 
 <!-- tableau id=p096-t442 pages=96 -->
-Compte de résultat (En milliers d’euros)
+- **Titre** : Compte de résultat (En milliers d’euros)
 
 | Dépenses | Exécution 2007 | Budget prévisionnel 2008 | Recettes | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2371,7 +2274,7 @@ Compte de résultat (En milliers d’euros)
 Le budget prévisionnel 2008 est celui de l’ANAEM. Les subventions de l'Etat inscrites au BP 2008 de l'ANAEM comprennent 41 932 164 € de charge de service public et 2 820 000 € (aide au retour et  à la réinsertion) au titre du programme 104 et 4 700 000 € au titre du programme 301 (actions de réinsertion et co-développement), soit les dotations inscrites aux programmes 104, 303 et 301 en LFI pour 2008, réduites de la mise en réserve de précaution.
 
 <!-- tableau id=p096-t681 pages=96 -->
-Tableau de financement abrégé (En milliers d’euros)
+- **Titre** : Tableau de financement abrégé (En milliers d’euros)
 
 | Emplois | Exécution 2007 | Budget prévisionnel 2008 | Ressources | Exécution 2007 | Budget prévisionnel 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -2386,10 +2289,8 @@ Tableau de financement abrégé (En milliers d’euros)
 <!-- p. 97 -->
 <!-- entete-page: PLF 2009 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 97 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p097-t150 pages=97 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2007 | Budget prévisionnel 2008 * | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2397,7 +2298,7 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 | Emplois (ETP) rémunérés par l'opérateur |  | 920 | 890 |
 | dont emplois sous plafond opérateurs |  | 920 | 890 |
 
-* Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. L’opérateur est l’ANAEM jusqu’au 31 décembre 2008, puis l’OFII à compter du 1er janvier 2009.
+- **Note** : * Les emplois rémunérés par les opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour 2009. L’opérateur est l’ANAEM jusqu’au 31 décembre 2008, puis l’OFII à compter du 1er janvier 2009.
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -2466,10 +2367,8 @@ IMMIGRATION ET ASILE
 <!-- p. 99 -->
 <!-- entete-page: PLF 2009 Intégration et accès à la nationalité française ANALYSE DES COÛTS Programme n° 104 99 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p099-t184 pages=99 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

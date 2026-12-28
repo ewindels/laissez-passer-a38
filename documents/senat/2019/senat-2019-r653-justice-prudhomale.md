@@ -469,7 +469,7 @@ On peut noter à cet égard que la Belgique, qui était proche du modèle franç
 Tableau comparatif de l’organisation du contentieux du travail
 
 <!-- tableau id=p022-t144 pages=22-23 -->
-dans plusieurs pays européens
+- **Titre** : dans plusieurs pays européens
 
 | Pays | Juridictions compétentes en droit du travail | Composition des formations de jugement | Modalités de désignation des juges non professionnels |
 | --- | --- | --- | --- |
@@ -876,14 +876,14 @@ En 2018, la durée moyenne des affaires terminées devant les CPH (hors référ�
 Aux difficultés propres aux CPH s’ajoutent celles de la justice professionnelle. Les délais moyens dépassent ainsi 30 mois lorsqu’un juge départiteur doit intervenir et les délais de jugement devant les chambres sociales des cours d’appel sont eux aussi préoccupants, dépassant 20 mois en 2017.
 
 <!-- tableau id=p037-t462 pages=37 -->
-Durée moyenne des affaires terminées en 2018 (en mois)
+- **Titre** : Durée moyenne des affaires terminées en 2018 (en mois)
 
 | CPH › hors référés | CPH › référés | CPH › départage1 | Tribunaux d’instance | Tribunaux de commerce | Tribunaux de grande instance | Cours d’appel |
 | --- | --- | --- | --- | --- | --- | --- |
 | 16,3 | 2,2 | 32,1 | 5,9 | 8,8 | 12,6 | 15,2 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Surtout, les délais de jugements ne semblent pas encore, au niveau national du moins, se réduire malgré la baisse du nombre de saisines. Cela pourrait s’expliquer en partie par le fait que, les ruptures de contrat les plus consensuelles étant désormais effectuées par voie conventionnelle, seuls les cas les plus conflictuels et donc les plus longs à traiter sont soumis aux CPH. En outre, la coexistence dans le stock des CPH d’affaires introduites avant la réforme de 2015-2016 et d’affaires traitées selon les nouvelles règles de procédure a pu constituer une difficulté pendant la période de transition.
 
@@ -900,9 +900,9 @@ Durée des affaires terminées en mois (hors référés)
 |  |
 | --- |
 | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 b) Des délais excessifs qui exposent l’État à des condamnations
 
@@ -955,8 +955,9 @@ Nombre d’affaires nouvelles et durée moyenne des affaires terminées
 
 pour les 20 CPH ayant les délais de jugement les plus courts
 
-<!-- tableau id=p039-t495 pages=39-40 unite="(en 2017)" -->
-et les 20 CPH ayant les délais de jugement les plus longs
+<!-- tableau id=p039-t495 pages=39-40 -->
+- **Titre** : et les 20 CPH ayant les délais de jugement les plus longs
+- **Unité** : (en 2017)
 
 | 20 CPH ayant les délais les plus longs › CPH | 20 CPH ayant les délais les plus longs › Nombre d’affaires nouvelles | 20 CPH ayant les délais les plus longs › Durée moyenne des affaires terminées | 20 CPH ayant les délais les plus courts › CPH | 20 CPH ayant les délais les plus courts › Nombre d’affaires nouvelles | 20 CPH ayant les délais les plus courts › Durée moyenne des affaires terminées |
 | --- | --- | --- | --- | --- | --- |

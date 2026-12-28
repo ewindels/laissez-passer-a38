@@ -35,10 +35,8 @@ errata: []
 
 # Provisions
 
-### - Dotation pour dépenses accidentelles destinée à faire face à des calamités et pour dépenses imprévisibles - Dotation pour mesures générales en matière de rémunérations
-
 <!-- tableau id=p002-t338 pages=2 -->
-\- Dotation pour dépenses accidentelles destinée à faire face à des calamités et pour dépenses imprévisibles - Dotation pour mesures générales en matière de rémunérations
+- **Titre** : - Dotation pour dépenses accidentelles destinée à faire face à des calamités et pour dépenses imprévisibles - Dotation pour mesures générales en matière de rémunérations
 
 | En M€ | PLF | LFI | Crédits ouverts | Exécution |
 | --- | --- | --- | --- | --- |
@@ -106,10 +104,8 @@ Les crédits consommés sur la dotation « Dépenses accidentelles et imprévisi
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
 
-#### Tableau n°1 : Crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
-
 <!-- tableau id=p006-t234 pages=6 -->
-Tableau n°1 : Crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
+- **Titre** : Tableau n°1 : Crédits ouverts et consommés depuis 2006 sur la dotation pour dépenses accidentelles et imprévisibles (en M€)
 
 | Année | Source | Autorisations d’engagement | Crédits de paiement | Taux de consommati on des CP ouverts en LFI |
 | --- | --- | --- | --- | --- |
@@ -128,10 +124,8 @@ En AE comme en CP, l’exécution 2014 correspond au plus haut taux de consommat
 
 Comme l’indique le tableau n°2 ci-dessous, neuf mouvements réglementaires ont été effectués en 2014 à partir de la dotation.
 
-#### Tableau 2 : Les décrets de 2014 de consommation des crédits de la mission Provisions
-
 <!-- tableau id=p006-t501 pages=6-7 -->
-Tableau 2 : Les décrets de 2014 de consommation des crédits de la mission Provisions
+- **Titre** : Tableau 2 : Les décrets de 2014 de consommation des crédits de la mission Provisions
 
 | Décrets concernés en 2014 | Montant des crédits | Programmes bénéficiaires | Actions urgentes justifiant le décret |
 | --- | --- | --- | --- |

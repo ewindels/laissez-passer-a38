@@ -73,7 +73,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -100,18 +99,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Régimes sociaux et de retraite -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Régimes sociaux et de retraite -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits par programme
+- **Titre** : Récapitulation des crédits par programme
 
 | Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -124,12 +119,9 @@ Récapitulation des crédits par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Régimes sociaux et de retraite -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -156,12 +148,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Régimes sociaux et de retraite -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -185,7 +174,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 9 -->
 
 # Programme 198 :
 
@@ -193,16 +181,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -211,10 +196,8 @@ Autorisations d’engagement
 | Totaux |  | 3.001.040.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t382 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -225,14 +208,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -241,10 +221,8 @@ Autorisations d’engagement
 | Totaux | 2.679.640.300 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t312 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -255,12 +233,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -272,14 +247,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -296,7 +268,6 @@ Action n°02 (96,87%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -358,7 +329,6 @@ L’Etat a mis en place à compter du 1er janvier 2005 une aide d’un montant d
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 15 -->
 
 ##### Action n° 02 : Régimes de retraite des transports terrestres
 
@@ -408,7 +378,6 @@ L’Etat garantit les pensions des anciens agents des chemins de fer d’Afrique
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 16 -->
 
 voyageurs (Association pour la gestion du congé de fin d’activité), pour le régime de retraite des agents de la SNCF, à travers l’article 30 du cahier des charges de l’entreprise et pour celui des agents de la RATP à travers l’article 39 de la loi du 13 août 2004 relative aux responsabilités et aux libertés locales. La pénibilité de l’activité des conducteurs routiers et le déséquilibre démographique du régime de retraite des agents de la SNCF (presque 1,7 retraités pour 1 actif) et le déficit du régime de retraite de la RATP (472 M€ en 2005) sont compensés par la solidarité nationale au travers du présent programme. Le programme compense aussi l’absence d’agents en activité  pour les régimes de retraite d’anciens agents des chemins de fer et des transports urbains d’Afrique du Nord et d’outre-mer, dont l’abondement budgétaire (81 M€ en 2004 et 80,3 M€ en 2005 et 74,1 M€ prévus en 2006) est en décroissance et ne représente qu’une partie réduite du coût budgétaire du programme.
 
@@ -428,10 +397,8 @@ Le congé de fin d’activité (CFA) est géré par un fonds paritaire (employeu
 
 En 2004, le montant de la subvention de l’Etat au financement du CFA, qui ne couvre d’ailleurs pas les frais de gestion, s’est élevé à 74,9 millions d’€, soit un taux de participation de l’Etat de 52 % par rapport au montant total des allocations.
 
-###### Indicateur n° 1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
-
 <!-- tableau id=p016-t583 pages=16 -->
-Indicateur n° 1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
+- **Titre** : Indicateur n° 1 : Pourcentage d’allocations de congé de fin d’activité (CFA) payées aux retraités à l’échéance ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -442,12 +409,9 @@ Indicateur n° 1 : Pourcentage d’allocations de congé de fin d’activité (C
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 17 -->
-
-###### Indicateur n° 2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
 
 <!-- tableau id=p017-t097 pages=17 -->
-Indicateur n° 2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
+- **Titre** : Indicateur n° 2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -472,10 +436,8 @@ Cet objectif est rattaché à l’action « Régime de retraite des transports t
 
 Le montant de la subvention de l’Etat, qui s’est élevée en 2004 à 2,431 milliards d’€, soit 52,8 % du coût total du régime, correspond à la compensation démographique du régime de retraite de la SNCF, le nombre de retraités et le nombre d’actifs étant respectivement de 309 300 et 172 000.
 
-###### Indicateur n° 1 : Dépenses de gestion pour 1 € de prestations servies.
-
 <!-- tableau id=p017-t516 pages=17 -->
-Indicateur n° 1 : Dépenses de gestion pour 1 € de prestations servies.
+- **Titre** : Indicateur n° 1 : Dépenses de gestion pour 1 € de prestations servies.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,22 +452,17 @@ L’indicateur n° 1 est le rapport entre les frais de gestion et le total des p
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 18 -->
-
-###### Indicateur n° 2 : Coût unitaire d’une primo liquidation de pensions retraite
 
 <!-- tableau id=p018-t097 pages=18 -->
-Indicateur n° 2 : Coût unitaire d’une primo liquidation de pensions retraite
+- **Titre** : Indicateur n° 2 : Coût unitaire d’une primo liquidation de pensions retraite
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € |  | 804 |  | 800 | 800 | 800 |
 <!-- /tableau -->
 
-###### Indicateur n° 3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
-
 <!-- tableau id=p018-t185 pages=18 -->
-Indicateur n° 3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
+- **Titre** : Indicateur n° 3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -514,10 +471,8 @@ Indicateur n° 3 : Pourcentage de pensions payées aux retraités suivant la dat
 | Dans le délai de deux mois suivant l’échéance | % |  |  | 99 | 99.5 | 99.5 | 99.5 |
 <!-- /tableau -->
 
-###### Indicateur n° 4 : Taux de récupération des "indus"
-
 <!-- tableau id=p018-t324 pages=18 -->
-Indicateur n° 4 : Taux de récupération des "indus"
+- **Titre** : Indicateur n° 4 : Taux de récupération des "indus"
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -530,16 +485,13 @@ Indicateur n° 4 : Taux de récupération des "indus"
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 19 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p019-t240 pages=19 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Régimes sociaux des transports terrestres 02 Régimes de retraite des transports terrestres Total | 93.880.285 93.880.285 › 2.907.159.715 2.907.159.715 | Autorisations d’engagement › Titre 2 › 93.880.285 93.880.285 › 2.907.159.715 2.907.159.715 | Autorisations d’engagement › Autres titres › 93.880.285 93.880.285 › 2.907.159.715 2.907.159.715 | Autorisations d’engagement › Total › 93.880.285 93.880.285 › 2.907.159.715 2.907.159.715 | 93.880.285 93.880.285 › 2.907.159.715 2.907.159.715 | Crédits de paiement › Titre 2 › 93.880.285 93.880.285 › 2.907.159.715 2.907.159.715 | Crédits de paiement › Autres titres › 93.880.285 93.880.285 › 2.907.159.715 2.907.159.715 | Crédits de paiement › Total › 93.880.285 93.880.285 › 2.907.159.715 2.907.159.715 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -559,10 +511,8 @@ Les emplois qui concourent à la réalisation du programme sont rattachés sur l
 
 ##### Action n° 01 : Régimes sociaux des transports terrestres
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p019-t667 pages=19 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -572,14 +522,11 @@ Crédits demandés pour 2006
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 20 -->
 
 ##### Justification des éléments de la dépense par nature
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p020-t174 pages=20 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 |  | Subventions AGECFA-FONGECVA | Titre 6 – catégorie 4 |
 | --- | --- | --- |
@@ -614,7 +561,6 @@ Compte tenu de la spécificité de l’activité et de ses conditions d’exploi
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 21 -->
 
 <!-- tableau id=p021-t078 pages=21 -->
 |  | Autres contributions à des régimes spécifiques | Titre 6 – catégorie 4 |
@@ -630,10 +576,8 @@ La Caisse Nationale d’ Assurance-Vieillesse verse les pensions aux agents de l
 
 ##### Action n° 02 : Régimes de retraite des transports terrestres
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p021-t317 pages=21 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -643,10 +587,8 @@ Crédits demandés pour 2006
 
 ##### Justification des éléments de la dépense par nature
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p021-t465 pages=21 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 |  | Subvention d’équilibre au régime de retraite SNCF | Titre 6 – catégorie 2 |
 | --- | --- | --- |
@@ -671,7 +613,6 @@ Ainsi, le montant de la contribution de l’Etat pour les charges de retraite de
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 198 : Régimes sociaux et de retraite des transports terrestres -->
-<!-- pied-page: 22 -->
 
 <!-- tableau id=p022-t078 pages=22 -->
 | Subvention d’équilibre au régime de retraite RATP | Titre 6 – catégorie 4 |
@@ -694,7 +635,7 @@ Le STIF est transformé en établissement public territorial à compter du 1er j
 L’Etat garantit des pensions aux anciens agents des chemins de fer et des transports urbains d’Afrique du nord et d’outre-mer. Les pensions des agents des chemins de fer d’Afrique du Nord et du Niger-Méditerranée sont gérées par la SNCF. Les pensions des agents des transports urbains tunisiens et marocains sont gérées par la RATP. Les pensions des agents du chemin de fer franco-éthiopien sont gérées par la Caisse des Dépôts et de Consignations.
 
 <!-- tableau id=p022-t441 pages=22 -->
-La dotation se décompose de la façon suivante :
+- **Titre** : La dotation se décompose de la façon suivante :
 
 | Régime | Bénéficiaires | Coût |
 | --- | --- | --- |
@@ -703,10 +644,8 @@ La dotation se décompose de la façon suivante :
 | Réseau Franco-éthiopien | 33 | 130 000 € |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p022-t585 pages=22 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -714,12 +653,11 @@ La dotation se décompose de la façon suivante :
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 3.001.040.000 |  | 3.001.040.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 23 -->
 
 # Programme 197 :
 
@@ -727,16 +665,13 @@ La dotation se décompose de la façon suivante :
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 24 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p024-t244 pages=24 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -746,10 +681,8 @@ Autorisations d’engagement
 | Totaux |  | 684.180.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p024-t379 pages=24 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -761,14 +694,11 @@ Crédits de paiement
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 25 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p025-t174 pages=25 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -778,10 +708,8 @@ Autorisations d’engagement
 | Totaux | 822.000.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p025-t309 pages=25 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -793,12 +721,9 @@ Crédits de paiement
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 26 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p026-t131 pages=26 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -809,14 +734,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 27 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p027-t222 pages=27 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -836,7 +758,6 @@ Action n°03 (1,32%)
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 28 -->
 
 ### Présentation du programme
 
@@ -900,7 +821,6 @@ Les moyens financiers concourent au financement de toutes les pensions de marins
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 29 -->
 
 L’ENIM paye environ 128.000 pensions par mois dont 117.000 pensions de retraite et 11.000 pensions d’invalidité.
 
@@ -942,7 +862,6 @@ En 2006, l’ENIM sera adossé financièrement au régime général et, à ce ti
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 30 -->
 
 ###### Finalités
 
@@ -984,7 +903,6 @@ En revanche, comme tout service public, l’ENIM peut et doit optimiser les moye
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 31 -->
 
 Dans le cadre de traitements de masse et de coûts obligatoires dont l’évolution n’est pas directement maîtrisable, la qualité de service à l’usager doit rester le principal but vis-à-vis des bénéficiaires et cotisants qui doivent être payés ou remboursés dans les délais les plus brefs possibles tout en garantissant la qualité comptable de ce paiement. L’adaptation des outils et procédures suivies, la sensibilisation et la qualification des personnels sont les principaux leviers qu’il est possible d’actionner pour atteindre ces objectifs.
 
@@ -1012,12 +930,9 @@ Enfin, la réponse aux situations de détresse, de fragilité et/ou d’urgence 
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 32 -->
-
-###### Indicateur n° 1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
 
 <!-- tableau id=p032-t107 pages=32 -->
-Indicateur n° 1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
+- **Titre** : Indicateur n° 1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1025,10 +940,8 @@ Indicateur n° 1 : Pourcentage de pensions payées aux marins : dans le délai d
 | Dans le délai de deux mois suivant l’échéance | % | 53,97 | 55,6 | 53,61 | 54 | 55 | 70 |
 <!-- /tableau -->
 
-###### Indicateur n° 2 : Délai moyen de traitement d’une feuille de soins " papier "
-
 <!-- tableau id=p032-t225 pages=32 -->
-Indicateur n° 2 : Délai moyen de traitement d’une feuille de soins " papier "
+- **Titre** : Indicateur n° 2 : Délai moyen de traitement d’une feuille de soins " papier "
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,10 +958,8 @@ Le taux de pensions payées est obtenu en extrayant de l’application informati
 
 Le délai de traitement des feuilles est obtenu sur la base des informations fournies par les centres de liquidation des prestations de l’ENIM qui enregistrent les feuilles de soins à leur arrivée et notent la date de leur fin de traitement. Le délai moyen de chaque centre est pondéré par le volume de feuilles qu’il doit traiter, puis les trois délais moyens pondérés sont fondus en un seul délai moyen global.
 
-###### Indicateur n° 3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
-
 <!-- tableau id=p032-t477 pages=32 -->
-Indicateur n° 3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
+- **Titre** : Indicateur n° 3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,16 +986,13 @@ La mesure de l’efficacité du recouvrement (hors départements d’outre-mer) 
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 33 -->
 
 1) le taux de recouvrement global, qui met en évidence la différence entre les recettes potentielles et les recettes réelles de l’établissement, tout en indiquant l’efficacité globale des services chargés de collecter les recettes ;
 
 2) à l’intérieur de ce total, la part du recouvrement non contentieux (amiable) est intéressante ; d’abord, plus la part du recouvrement amiable est élevée, moins les frais de recouvrement sont élevés ; ensuite, elle constitue une incitation au développement d’une relation de qualité avec le redevable comme l’illustre le système de la déclaration informatisée mis en place pour les grands armateurs.
 
-###### Indicateur n° 1 : Taux de recouvrement « global ».
-
 <!-- tableau id=p033-t180 pages=33 -->
-Indicateur n° 1 : Taux de recouvrement « global ».
+- **Titre** : Indicateur n° 1 : Taux de recouvrement « global ».
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1092,10 +1000,8 @@ Indicateur n° 1 : Taux de recouvrement « global ».
 | Echéance : 1 an | % | 89 | 90 | 91 | 92 | 93 | 96 |
 <!-- /tableau -->
 
-###### Indicateur n° 2 : Taux de recouvrement « amiable » (sans action contentieuse).
-
 <!-- tableau id=p033-t279 pages=33 -->
-Indicateur n° 2 : Taux de recouvrement « amiable » (sans action contentieuse).
+- **Titre** : Indicateur n° 2 : Taux de recouvrement « amiable » (sans action contentieuse).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,22 +1034,17 @@ Pour ces deux indicateurs, les prévisions des coûts de soutien se basent sur l
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 34 -->
-
-###### Indicateur n° 1 : Coût unitaire d’une primo liquidation de pension retraite.
 
 <!-- tableau id=p034-t097 pages=34 -->
-Indicateur n° 1 : Coût unitaire d’une primo liquidation de pension retraite.
+- **Titre** : Indicateur n° 1 : Coût unitaire d’une primo liquidation de pension retraite.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | 1377 | 1481 | 1423 | 1513 | 1413 | 1100 |
 <!-- /tableau -->
 
-###### Indicateur n° 2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies professionnelles, action sanitaire et sociale.
-
 <!-- tableau id=p034-t185 pages=34 -->
-Indicateur n° 2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies  professionnelles, action sanitaire et sociale.
+- **Titre** : Indicateur n° 2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies  professionnelles, action sanitaire et sociale.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1164,16 +1065,13 @@ Indicateurs construits pour la première fois en 2003.
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 35 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p035-t240 pages=35 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1187,10 +1085,8 @@ Indicateurs construits pour la première fois en 2003.
 
 ##### Action n° 01 : Pensions de retraite des marins
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p035-t472 pages=35 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1205,10 +1101,8 @@ Crédits demandés pour 2006
 | Action n° 02 : Prévoyance des marins |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p035-t689 pages=35 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1218,7 +1112,6 @@ Crédits demandés pour 2006
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 36 -->
 
 <!-- tableau id=p036-t092 pages=36 -->
 | Justification des éléments de la dépense par nature |
@@ -1227,10 +1120,8 @@ Crédits demandés pour 2006
 | Action n° 03 : Action sanitaire et sociale des marins |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p036-t242 pages=36 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1244,10 +1135,8 @@ Crédits demandés pour 2006
 
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p036-t460 pages=36 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1255,21 +1144,18 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 684.180.000 |  | 684.180.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 37 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p037-t241 pages=37 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1278,10 +1164,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 822.000.000 | 822.000.000 | 684.180.000 | 684.180.000 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p037-t408 pages=37 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1292,10 +1176,8 @@ Consolidation des emplois
 
 L’augmentation des emplois entre 2004 et 2005 est due au recrutement  conjoncturel de contrôleurs des affaires maritimes par voie de concours. Ce recrutement  de 14 agents de catégorie B, prévu depuis 2003, correspond à l’évolution des métiers dans les centres de liquidation des prestations, induite par la démarche de modernisation de l’ENIM et d’adossement à la CNAM. Ces nouveaux agents ont été affectés au cours du dernier trimestre 2004 et  compensent une partie de la baisse des emplois de catégorie C sur 2005. Il en sera de même en 2006.
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p037-t644 pages=37 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -1305,7 +1187,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 38 -->
 
 ### Présentation des principaux opérateurs
 
@@ -1351,12 +1232,9 @@ Ces recettes couvrent les dépenses de l’ENIM (1546,7 M€ base budget primiti
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 39 -->
-
-###### Présentation sommaire du projet de budget 2006 de l’ENIM (à titre indicatif) :
 
 <!-- tableau id=p039-t094 pages=39 -->
-Présentation sommaire du projet de budget 2006 de l’ENIM (à titre indicatif) :
+- **Titre** : Présentation sommaire du projet de budget 2006 de l’ENIM (à titre indicatif) :
 
 |  | DEPENSES | Projet de budget 2006 |  |  | % Variation › 2006/2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -1378,10 +1256,8 @@ Présentation sommaire du projet de budget 2006 de l’ENIM (à titre indicatif)
 | TOTAL RECETTES |  |  | 1 561 504 000 | 0 ,96 |  |
 <!-- /tableau -->
 
-#### Financements de l’État
-
 <!-- tableau id=p039-t500 pages=39 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | En millions d’€ › Action du programme | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiemen | t |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,12 +1274,11 @@ Financements de l’État
 | Programme Sécurité et affaires maritimes |  |  |  | 0 |  |  |  | 38 38** |  |  |
 |  | Total programme |  |  |  |  | 822 |  |  | 722 | 722 |
 
-* : Prise en charge de la part de la subvention correspondant à l’action prévoyance des marins par le régime général à partir du PLF 2006 (174 millions d’euros pour 2006)
+- **Note** : * : Prise en charge de la part de la subvention correspondant à l’action prévoyance des marins par le régime général à partir du PLF 2006 (174 millions d’euros pour 2006)
 <!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 40 -->
 
 ** : Prise en charge par le programme Sécurité et affaires maritimes des compensations d’exonérations de cotisations prévues par la loi n°2005-412 du 3 mai 2005 relative à la création du registre international français
 
@@ -1428,10 +1303,8 @@ Budget prévisionnel de l’opérateur (budget 2005 voté) (en millions d’euro
 | Total | 21,7 | 1 518,3 | 4,0 | 1 544,0 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p040-t491 pages=40 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1444,7 +1317,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 41 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1494,10 +1366,8 @@ Action sanitaire et sociale des marins
 
 Action sanitaire et sociale des marins
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p041-t573 pages=41 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1517,7 +1387,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 197 : Régimes de retraite et de sécurité sociale des marins -->
-<!-- pied-page: 42 -->
 
 ##### Observations
 
@@ -1545,7 +1414,6 @@ Le montant total de ce déversement est de 0,46 M€.
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 43 -->
 
 # Programme 195 :
 
@@ -1553,7 +1421,6 @@ Le montant total de ce déversement est de 0,46 M€.
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 44 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1579,10 +1446,8 @@ Numéro et intitulé de l’action / sous-action
 
 Totaux 806.240.000
 
-#### Crédits de paiement
-
 <!-- tableau id=p044-t454 pages=44 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -1596,7 +1461,6 @@ Crédits de paiement
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 45 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1620,10 +1484,8 @@ Numéro et intitulé de l’action / sous-action
 
 Totaux 699.331.551
 
-#### Crédits de paiement
-
 <!-- tableau id=p045-t384 pages=45 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
@@ -1637,12 +1499,9 @@ Crédits de paiement
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 46 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p046-t131 pages=46 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1653,14 +1512,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 47 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p047-t222 pages=47 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1686,7 +1542,6 @@ Action n°07 (0,10%)
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 48 -->
 
 ### Présentation du programme
 
@@ -1728,7 +1583,6 @@ La gestion opérationnelle du régime de sécurité sociale dans les mines a ét
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 49 -->
 
 ##### Action n° 02 : Régime de retraite de la SEITA
 
@@ -1762,7 +1616,6 @@ Les objectifs relatifs au régime de retraite des Mines sont définis avec la Ca
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 50 -->
 
 Cette performance peut être notamment mesurée au travers d’indicateurs axés sur la rapidité de traitement des dossiers de pensionnés.
 
@@ -1774,10 +1627,8 @@ Les indicateurs sont définis parallèlement aux objectifs, en partenariat avec 
 
 Une préoccupation majeure des usagers, au moment de la liquidation de leurs droits, est d’éviter une rupture de leurs ressources entre leur départ de la vie active et le versement du revenu de remplacement. L’indicateur porte, en conséquence, sur la rapidité d’intervention des paiements.
 
-###### Indicateur n° 1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
-
 <!-- tableau id=p050-t290 pages=50 -->
-Indicateur n° 1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
+- **Titre** : Indicateur n° 1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,10 +1637,8 @@ Indicateur n° 1 : Pourcentage de pensions payées aux retraités des mines (dro
 | % à deux mois | % | 87,5 | ND | 94,4 | ND | ND | ND |
 <!-- /tableau -->
 
-###### Indicateur n° 2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
-
 <!-- tableau id=p050-t411 pages=50 -->
-Indicateur n° 2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
+- **Titre** : Indicateur n° 2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1798,10 +1647,8 @@ Indicateur n° 2 : Pourcentage de pensions payées aux retraités des mines (dro
 | % à deux mois | % | 95,7 | ND | 98,3 | ND | ND | ND |
 <!-- /tableau -->
 
-###### Indicateur n° 3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
-
 <!-- tableau id=p050-t532 pages=50 -->
-Indicateur n° 3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
+- **Titre** : Indicateur n° 3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1821,7 +1668,6 @@ Les paiements intervenant toujours à terme échu et les dates d’entrée en jo
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 51 -->
 
 L'intégration d'un système unique permettra en outre d'inclure les services de Metz dans la réalisation de l'objectif à compter de 2007, ces services étant pourvus de systèmes informatiques différents au moment du transfert à la CDC. Les sous-indicateurs au jour du paiement et à deux mois ne seront alimentés qu’après l’intégration complète du système d’information de la CDC et seront disponibles pour le projet de loi de finances 2007.
 
@@ -1837,10 +1683,8 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 
 Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés ou disposant de très peu de cotisants actifs, l’optimisation du taux de recouvrement des cotisations ne constitue pas un enjeu aussi majeur que dans d’autres régimes. Dès lors qu’en revanche ces régimes ont pour activité principale de verser des prestations et que cette activité est potentiellement génératrice d’indus et de trop versés aux assurés, il importe de mesurer l’efficience du régime dans la récupération des sommes qui auraient pu, pour diverses raisons, être liquidées et versées à tort.
 
-###### Indicateur n° 1 : Taux de récupération des indus et trop versés
-
 <!-- tableau id=p051-t343 pages=51 -->
-Indicateur n° 1 : Taux de récupération des indus et trop versés
+- **Titre** : Indicateur n° 1 : Taux de récupération des indus et trop versés
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,10 +1706,8 @@ L’activité principale de ces régimes est le service de prestations et de pen
 
 Par ailleurs, le régime des mines et celui de la SEITA ont délégué par conventions la gestion de leur activité retraite respectivement à la Caisse des dépôts et consignations (CDC) et à l’association pour la prévoyance collective. En contrepartie, les régimes versent une rémunération aux institutions mandataires. La maîtrise des coûts de gestion de ces régimes s’appréciera donc au regard du ratio rémunération versée à l’institution gestionnaire/masse des prestations servies, qui permettra par déduction de connaître le coût de gestion administrative pour un euro de prestations servies. La diminution ou la stabilisation (lorsqu’il est déjà bas comme pour la SEITA) de ce ratio contribue à la performance en ce qu’elle limite la contribution de l’Etat à l’équilibre du régime.
 
-###### Indicateur n° 1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
-
 <!-- tableau id=p051-t710 pages=51 -->
-Indicateur n° 1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
+- **Titre** : Indicateur n° 1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1875,7 +1717,6 @@ Indicateur n° 1 : Coût unitaire d’une primoliquidation de pensions (tous dro
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 52 -->
 
 ###### Précisions méthodologiques :
 
@@ -1883,10 +1724,8 @@ Source des données : ces données seront issues des documents comptables de  la
 
 Mode de calcul : montant des rémunérations versées à l’institution gestionnaire rapporté au nombre de dossiers  de primoliquidation de pension traités.
 
-###### Indicateur n° 2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
-
 <!-- tableau id=p052-t208 pages=52 -->
-Indicateur n° 2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
+- **Titre** : Indicateur n° 2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1895,10 +1734,8 @@ Indicateur n° 2 : Rapport entre la rémunération versée par l’Etat et la ma
 | Ratio % | % | ND | 1,6 | 1,53 | 1,53 | 1,51 | 1,19 |
 <!-- /tableau -->
 
-###### Indicateur n° 3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
-
 <!-- tableau id=p052-t329 pages=52 -->
-Indicateur n° 3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
+- **Titre** : Indicateur n° 3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1917,16 +1754,13 @@ Par ailleurs, il faut noter, pour le régime SEITA, que le coût unitaire de la 
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 53 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p053-t240 pages=53 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1942,10 +1776,8 @@ Par ailleurs, il faut noter, pour le régime SEITA, que le coût unitaire de la 
 
 ##### Action n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p053-t549 pages=53 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1963,10 +1795,9 @@ Les éléments prospectifs présentés ci-dessous ont à ce stade de l’année 
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 54 -->
 
 <!-- tableau id=p054-t088 pages=54 -->
-REGIME DE RETRAITE DES MINES (en M€)
+- **Titre** : REGIME DE RETRAITE DES MINES (en M€)
 
 | CHARGES 2006 | CHARGES 2006 | PRODUITS 2006 | PRODUITS 2006 |
 | --- | --- | --- | --- |
@@ -1986,10 +1817,8 @@ REGIME DE RETRAITE DES MINES (en M€)
 
 ##### Action n° 02 : Régime de retraite de la SEITA
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p054-t433 pages=54 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2007,10 +1836,9 @@ Les hypothèses de construction de l’équilibre du régime en 2006 sont tradui
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 55 -->
 
 <!-- tableau id=p055-t078 pages=55 -->
-REGIME DE RETRAITE DE LA SEITA (en M€)
+- **Titre** : REGIME DE RETRAITE DE LA SEITA (en M€)
 
 | CHARGES 2006 | CHARGES 2006 | PRODUITS 2006 | PRODUITS 2006 |
 | --- | --- | --- | --- |
@@ -2028,10 +1856,8 @@ REGIME DE RETRAITE DE LA SEITA (en M€)
 
 ##### Action n° 03 : Caisse des retraites de l’Imprimerie nationale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p055-t386 pages=55 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2046,10 +1872,8 @@ Crédits demandés pour 2006
 | Action n° 04 : Caisse des retraites des régies ferroviaires d’outre-mer |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p055-t614 pages=55 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2065,14 +1889,11 @@ Les crédits demandés au titre de cette action correspondent aux pensions encor
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 195 : Régime de retraite des mines, de la SEITA et divers -->
-<!-- pied-page: 56 -->
 
 ##### Action n° 07 : Versements liés à la liquidation de l’ORTF
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p056-t160 pages=56 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2086,10 +1907,8 @@ Crédits demandés pour 2006
 
 Les crédits demandés au titre de cette action correspondent aux rentes d’accidents du travail et allocations complémentaires de retraite encore servies dans ce régime éteint qui ne compte plus que 446 bénéficiaires au 31/12/2004.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p056-t388 pages=56 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2097,5 +1916,5 @@ Les crédits demandés au titre de cette action correspondent aux rentes d’acc
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 806.240.000 |  | 806.240.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Dans le cadre de ce programme destiné à assurer l’équilibre financier de régimes de retraite, autorisations d’engagement  et crédits de paiement se confondent  puisque la justification des crédits repose sur le résultat prévisionnel de chaque régime. Les crédits sont ordonnancés trimestriellement en fonction des prévisions de trésorerie que les régimes de retraite communiquent au ministère de l’économie, des finances et de l’industrie.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Dans le cadre de ce programme destiné à assurer l’équilibre financier de régimes de retraite, autorisations d’engagement et crédits de paiement se confondent puisque la justification des crédits repose sur le résultat prévisionnel de chaque régime. Les crédits sont ordonnancés trimestriellement en fonction des prévisions de trésorerie que les régimes de retraite communiquent au ministère de l’économie, des finances et de l’industrie.
 <!-- /tableau -->

@@ -611,10 +611,8 @@ Le nombre d’équipements (4 700) et leur taux de disponibilité (93 %) sont st
 
 La stabilité des hypothèses d’évolution des recettes, synthétisées dans le tableau n° 1, comparée à la volatilité des recettes exécutées, conduisent à douter de la fiabilité des méthodes d’estimation employées par la DSR à l’occasion du PLF (cf. infra).
 
-###### Tableau n° 1 : hypothèses de recettes des amendes forfaitaires radars non majorées retenues dans le projet de loi de finances entre 2021 et 2025
-
 <!-- tableau id=p026-t316 pages=26 -->
-Tableau n° 1 :  hypothèses de recettes des amendes forfaitaires radars non majorées retenues dans le projet de loi de finances entre 2021 et 2025
+- **Titre** : Tableau n° 1 :  hypothèses de recettes des amendes forfaitaires radars non majorées retenues dans le projet de loi de finances entre 2021 et 2025
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -627,9 +625,9 @@ Tableau n° 1 :  hypothèses de recettes des amendes forfaitaires radars non maj
 | Taux de paiement ACO immatriculations étrangères | 65 % | 73 % | 77 % | 68 % | 71 % |
 | Total de recettes prévisionnelles en M€ | 809 | 714,1 | 754,8 | 769,3 | 790 |
 | Évolution | 11 % | -12 % | 6 % | 2 % | 3 % |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Toutefois, ces prévisions n’ont en principe que peu d’effet sur les dépenses du CAS et notamment les programmes gérés par la DSR, puisque, selon la loi, c’est l’AFITF qui sert de variable d’ajustement une fois les crédits attribués aux programmes 751 (337 M€), 754 et 755 (170 M€), au FMIS (26 M€) et à l’ANTAI (13 M€).
 
@@ -645,18 +643,16 @@ Les recettes des amendes forfaitaires hors radars et des amendes forfaitaires ma
 
 La LFI 2025 prévoit des recettes en hausse de 17% par rapport à la prévision de la LFI 2024. Cette hausse traduit en réalité une sous-estimation des recettes d’amendes de la police de la circulation en 2024 (les recettes, en exécution 2024, ont atteint 1 412 M€ soit + 217 M€ par rapport à l’estimation en LFI), sous-estimation qui a été corrigée en LFI 2025.
 
-###### Tableau n° 2 : recettes votées en loi de finances initiale autres que les amendes forfaitaires radars entre 2021 et 2025
-
 <!-- tableau id=p027-t318 pages=27 -->
-Tableau n° 2 :  recettes votées en loi de finances initiale autres que les amendes forfaitaires radars entre 2021 et 2025
+- **Titre** : Tableau n° 2 :  recettes votées en loi de finances initiale autres que les amendes forfaitaires radars entre 2021 et 2025
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Total en M€ | 1 151 | 1 070 | 1 176 | 1 195 | 1 402 |
 | Évolution | 4 % | -7 % | 10 % | 2 % | 17 % |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -767,10 +763,8 @@ Malgré cela, la DSR continue de construire ses hypothèses de recettes sur la b
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 3 : comparaison, de 2021 à 2025, entre le nombre prévisionnel d’équipements de contrôle installés et leur disponibilité prévisionnelle, et l’exécuté.
-
 <!-- tableau id=p030-t150 pages=30 -->
-Tableau n° 3 :  comparaison, de 2021 à 2025, entre le nombre prévisionnel d’équipements de contrôle installés et leur disponibilité prévisionnelle, et l’exécuté.
+- **Titre** : Tableau n° 3 :  comparaison, de 2021 à 2025, entre le nombre prévisionnel d’équipements de contrôle installés et leur disponibilité prévisionnelle, et l’exécuté.
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -778,9 +772,9 @@ Tableau n° 3 :  comparaison, de 2021 à 2025, entre le nombre prévisionnel d�
 | Nombre d'équipements de contrôle constatés au 31.12 | 4 422 | 4 530 | 4 661 | 4 753 | 4 819 |
 | Taux de disponibilité des équipements de contrôle (prévisionnel PLF) | 93,0 % | 93,0 % | 93,0 % | 93,0 % | 93,0 % |
 | Taux de disponibilité constatée des équipements de contrôle | 86,9 % | 87,3 % | 90,6 % | 85,8 % | 83,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La délégation à la sécurité routière, qui a utilisé les mêmes hypothèses de taux de disponibilité pour construire le PLF 2026, devrait donc affiner ses hypothèses de prévision de recettes d’amendes forfaitaires radars, afin de mieux respecter le principe de sincérité budgétaire.
 
@@ -1020,10 +1014,8 @@ En application des clés de répartition du CAS (53% des amendes forfaitaires ho
 
 Contrairement au programme 755, les décaissements du programme 754 vers les budgets des collectivités sont effectués en grande partie sur la base des amendes collectées en année n-1, c’est-à-dire en 2024. Les montants effectivement versés aux collectivités en 2025 sont de 778 M€ en CP (+1 M€ par rapport à la prévision en LFI), en hausse de 43 M€ (+5,8%), du fait du dynamisme des recettes d’amendes de la circulation entre 2023 et 2024.
 
-###### Tableau n° 4 : évolution des dépenses du CAS par programme 2021-2025 (CP en M€)
-
 <!-- tableau id=p036-t372 pages=36 -->
-Tableau n° 4 :  évolution des dépenses du CAS par programme 2021-2025 (CP en M€)
+- **Titre** : Tableau n° 4 :  évolution des dépenses du CAS par programme 2021-2025 (CP en M€)
 
 | CAS | CP 2021 | CP 2022 | CP 2023 | CP 2024 | CP 2025 | Evol. 24/25 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,9 +1024,9 @@ Tableau n° 4 :  évolution des dépenses du CAS par programme 2021-2025 (CP en 
 | P754 | 413,7 | 555,7 | 646,3 | 735,7 | 778,3 | 5,8 % |
 | P755 | 459,0 | 611,7 | 690,8 | 715,1 | 728,8 | 1,9 % |
 | Total CAS | 1 232,9 | 1 526,4 | 1 729,3 | 1 818,2 | 1 863,9 | 2,5 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -1054,10 +1046,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Le résultat du CAS pour 2025 (différence entre les recettes et les dépenses du CAS) est positif, et est arrêté à + 38 M€. Le solde cumulé depuis la création du CAS au 31 décembre 2025 est de de +1,2 Md€, et devrait être reporté à la gestion 2026.
 
-###### Tableau n° 5 : soldes budgétaires et comptables du CAS 2021-2025 (en M€)
-
 <!-- tableau id=p037-t196 pages=37 -->
-Tableau n° 5 :  soldes budgétaires et comptables du CAS 2021-2025 (en M€)
+- **Titre** : Tableau n° 5 :  soldes budgétaires et comptables du CAS 2021-2025 (en M€)
 
 | En M€ | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1065,9 +1055,9 @@ Tableau n° 5 :  soldes budgétaires et comptables du CAS 2021-2025 (en M€)
 | Total dépenses du CAS | 1 233 | 1 526 | 1 729 | 1 818 | 1 864 |
 | Solde budgétaire | 149 | 99 | 65 | 59 | 38 |
 | Solde comptable | 966 | 1 065 | 1 131 | 1 189 | 1 227 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 #### B - Des perspectives de recettes dynamiques liées à la croissance rapide du parc de radars
 
@@ -1180,10 +1170,8 @@ Le programme 751 est composé de 4 actions :
 
 Le programme 751 est plafonné à 336,7 M€ par l’article 49 de la loi de finances pour 2006 modifié par la loi de finances pour 2025, et à 340 M€ par la LOPMI. La loi de finances pour 2025 a cependant prévu un montant de 336,3 M€ de crédits disponibles. Les dépenses de ce programme ont par ailleurs été affectées par un mouvement réglementaire de report19 de 1,6 M€ de CP, portant le montant disponible à 338 M€.
 
-###### Tableau n° 6 : LFI / Exécution (2025)
-
 <!-- tableau id=p041-t564 pages=41 -->
-Tableau n° 6 : LFI / Exécution (2025)
+- **Titre** : Tableau n° 6 : LFI / Exécution (2025)
 
 |  | LFI › AE | LFI › CP | Exécuté › AE | Exécuté › CP | taux d'exé. › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1192,9 +1180,9 @@ Tableau n° 6 : LFI / Exécution (2025)
 | Action 3 | 3,80 | 3,80 | 6,10 | 6,94 | 182,6 % |
 | Action 4 | 37,70 | 37,70 | 41,89 | 38,79 | 102,9 % |
 | Total | 336,34 | 336,34 | 331,72 | 330,63 | 98,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^19]: 19 Arrêté du 10 mars 2025 portant report de crédits - Légifrance
 
@@ -1203,10 +1191,8 @@ Source : Cour des comptes
 
 Les crédits de la LFI ont été consommés à hauteur de 98,6 % en AE et 98,3 % CP, les AE non consommées correspondant à des gels mis en œuvre par le CBCM.
 
-###### Tableau n° 7 : évolution des dépenses du programme 751 (2022-2025)
-
 <!-- tableau id=p042-t183 pages=42 -->
-Tableau n° 7 :  évolution des dépenses du programme 751 (2022-2025)
+- **Titre** : Tableau n° 7 :  évolution des dépenses du programme 751 (2022-2025)
 
 |  | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | Evol 24/25 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1215,9 +1201,9 @@ Tableau n° 7 :  évolution des dépenses du programme 751 (2022-2025)
 | Action 3 | 6,6 | 8,1 | 9,4 | 8,5 | 6,1 | 6,9 | -18,1 % |
 | Action 4 | 57,6 | 57,5 | 43,3 | 46,6 | 41,9 | 38,8 | -16,8 % |
 | Total | 339,8 | 366,0 | 339,7 | 341,2 | 331,7 | 330,6 | -3,1 % |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 #### A - Des dépenses en baisse du fait des difficultés rencontrées dans l’exploitation des radars
 
@@ -1239,10 +1225,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 43
 
-###### Tableau n° 8 : nombre de radars par type et évolution 2021-2025
-
 <!-- tableau id=p043-t136 pages=43 -->
-Tableau n° 8 :  nombre de radars par type et évolution 2021-2025
+- **Titre** : Tableau n° 8 :  nombre de radars par type et évolution 2021-2025
 
 | Types de radars | Nombre de radars par type › 2021 | Nombre de radars par type › 2022 | Nombre de radars par type | Nombre de radars par type › 2023 | Nombre de radars par type › 2024 | Nombre de radars par type › 2025 | Evol 24-25 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1256,16 +1240,14 @@ Tableau n° 8 :  nombre de radars par type et évolution 2021-2025
 | Radars "vitesse moyenne" | 97 | 80 |  | 74 | 69 | 66 | -3 |
 | Radars chantiers | 308 | 340 |  | 444 | 396 | 474 | 78 |
 | Total | 4 422 | 4 530 | 4 661 |  | 4 753 | 4 819 | 66 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Concernant la conduite de voiture radars, le dispositif d’externalisation a été étendu, dès le début de l’année 2025, à trois nouvelles régions : Provence-Alpes-Côte-D’azur, Auvergne-Rhône-Alpes et Occitanie. Les contrôles (verbalisation effective) se sont échelonnés entre mai et novembre 2025 dans les 31 départements concernés, territoires qui s’ajoutent aux 55 départements déjà couverts par les marchés existants20.
 
-###### Tableau n° 9 : coûts moyens de maintenance par type de radars en € (2021-2025)
-
 <!-- tableau id=p043-t470 pages=43 -->
-Tableau n° 9 :  coûts moyens de maintenance par type de radars en € (2021-2025)
+- **Titre** : Tableau n° 9 :  coûts moyens de maintenance par type de radars en € (2021-2025)
 
 | Types de radars | Coût de maintenance unitaire moyen › 2021 | Coût de maintenance unitaire moyen › 2022 | Coût de maintenance unitaire moyen › 2023 | Coût de maintenance unitaire moyen › 2024 | Coût de maintenance unitaire moyen › 2025 | Evol 24-25 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1278,9 +1260,9 @@ Tableau n° 9 :  coûts moyens de maintenance par type de radars en € (2021-20
 | ›› Radars "passage à niveaux" | 2 683 € | 3 128 € | 3 216 € | 3 475 € | 3 913 € | 13 % |
 | › Radars "vitesse moyenne" | 13 652 € | 17 761 € | 18 123 € | 16 853 € | 17 940 € | 6 % |
 | › Radars chantiers | 5 544 € | 7 933 € | 8 237 € | 9 340 € | 11 580 € | 24 % |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Les coûts de maintenance des radars s’élèvent à 50 M€ en 2025, et sont en forte évolution par rapport à 2024 (45 M€, soit +10 % en un an), alors qu’ils s’élevaient à 35,4 M€ en 2021.
 
@@ -1348,10 +1330,8 @@ Plusieurs répartitions de crédits sont mises en œuvre au cours d’un même e
 
 L’exécution des dépenses en 2025 s’élève à 778 M€ (dont 64 M€ au bénéfice des départements), contre 736 M€ en 2024. Du fait des modalités de gestion du programme, les reports de 2024 sur 2025 se sont élevés à 447 M€ de CP (crédits non consommés au titre des exercices antérieurs).
 
-###### Tableau n° 10 : dépenses 2025 du programme 754 en M€
-
 <!-- tableau id=p046-t236 pages=46 -->
-Tableau n° 10 :  dépenses 2025 du programme 754 en M€
+- **Titre** : Tableau n° 10 :  dépenses 2025 du programme 754 en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1363,16 +1343,14 @@ Tableau n° 10 :  dépenses 2025 du programme 754 en M€
 | Crédits restitués et réutilisés en 2025 | 0,1 | 0,1 |
 | Autres- Dépenses au titre des AE 2024 basculés en 2025 | 1,8 | - |
 | Total | 780,8 | 778,5 |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales
+- **Source** : direction générale des collectivités locales
+<!-- /tableau -->
 
 Au 31 décembre 2025, les crédits non consommés et dus aux collectivités locales du programme 754 s’élevaient à 443,3 M€ en AE et 445,6 M€ en CP, répartis de la manière suivante :
 
-###### Tableau n° 11 : crédits non consommés et dus aux collectivités territoriales du programme 754
-
 <!-- tableau id=p046-t534 pages=46 -->
-Tableau n° 11 :  crédits non consommés et dus aux collectivités territoriales du programme 754
+- **Titre** : Tableau n° 11 :  crédits non consommés et dus aux collectivités territoriales du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1381,9 +1359,9 @@ Tableau n° 11 :  crédits non consommés et dus aux collectivités territoriale
 | Crédits dus au titre de la répartition 2025 des amendes de radars | 0,8 | 1,3 |
 | Crédits disponibles pour la répartition au titre de 2025, à effectuer en 2026 | 430,3 | 430,3 |
 | Total | 443,3 | 445,6 |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales
+- **Source** : direction générale des collectivités locales
+<!-- /tableau -->
 
 Ce montant de 443,3 M€ en AE et 445,6 M€ en CP comprend néanmoins 36,7 M€ de recettes 2024 prévues mais finalement non constatées, et qui n’ont pas fait l’objet d’une annulation en 2025 en loi de finances de fin de gestion ou en loi de règlement. La DGCL indique que la demande de reports sera donc minorée de ce montant. Le montant total des crédits demandés en report sur 2026 s’élève ainsi à 406,6 M€ en AE et 408,9 M€ en CP.
 
@@ -1426,10 +1404,8 @@ En second lieu, l’ANTAI a bénéficié d’un prélèvement sur recettes de 13
 
 Les financements publics sont complétés par une subvention de 1 M€ de la direction générale des infrastructures, des transports et des mobilités (DGITM) (contre 4 M€ en 2024) pour financer le dispositif de contrôle des ZFE-m (cf. infra).
 
-###### Tableau n° 12 : évolution des recettes de l’ANTAI (2022- 2025)
-
 <!-- tableau id=p048-t497 pages=48 -->
-Tableau n° 12 :  évolution des recettes de l’ANTAI (2022- 2025)
+- **Titre** : Tableau n° 12 :  évolution des recettes de l’ANTAI (2022- 2025)
 
 | CP, en M€ | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1438,9 +1414,9 @@ Tableau n° 12 :  évolution des recettes de l’ANTAI (2022- 2025)
 | Autres recettes propres (c) | 5,2 | 3,1 | 3,5 | 2,3 |
 | TOTAL recettes | 134,1 | 138,1 | 148,5 | 167,0 |
 | Évolution |  | 3 % | 8 % | 12 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, délégation à la sécurité routière
+- **Source** : Cour des comptes, délégation à la sécurité routière
+<!-- /tableau -->
 
 Au total, les financements publics sont en hausse de près de 20 M€, et l’augmentation de la subvention du P751 (+8,8 M€) ainsi que le prélèvement de recettes (13 M€) figurent à nouveau dans le PLF 2026.
 
@@ -1458,10 +1434,8 @@ L’exécution 2025 fait ressortir un niveau de dépenses (145,6 M€) inférieu
 
 Cette sous-exécution résulte, d’une part, de moindres dépenses sur l’éditique et le centre d’appels liées à une baisse d’activité au cours du premier semestre 2025 (liée directement au faible taux de disponibilité) et, d’autre part, du décalage de facturations sur les dépenses informatiques et la gestion du CNT. Par ailleurs, la participation de l’ANTAI au financement des frais de location et de fonctionnement des terminaux NEO au titre du PVe n’a pas pu être versée à la DGPN et à la DGGN, la nouvelle convention validée par le CA du 27 novembre 2025 n’ayant pu être signée dans les délais.
 
-###### Tableau n° 13 : évolution des dépenses de l’ANTAI (2022-2025)
-
 <!-- tableau id=p049-t320 pages=49 -->
-Tableau n° 13 :  évolution des dépenses de l’ANTAI (2022-2025)
+- **Titre** : Tableau n° 13 :  évolution des dépenses de l’ANTAI (2022-2025)
 
 | En CP, en M€ | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1470,9 +1444,9 @@ Tableau n° 13 :  évolution des dépenses de l’ANTAI (2022-2025)
 | Investissement | 19,3 | 21,7 | 26,1 | 37,5 |
 | Total dépenses | 123,6 | 148,6 | 148,4 | 145,6 |
 | Solde budgétaire | 10,5 | - 10,5 | 0,1 | 21,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, délégation à la sécurité routière
+- **Source** : Cour des comptes, délégation à la sécurité routière
+<!-- /tableau -->
 
 En termes de volumétrie, le niveau global de l’activité de l’année 2025 augmente légèrement par rapport à l’année 2024 (+2 %) et dépasse le niveau record de 2023 :
 
@@ -1491,10 +1465,8 @@ En termes de volumétrie, le niveau global de l’activité de l’année 2025 a
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 14 : évolution de l’activité des quatre chaînes de traitement (2022-2025)
-
 <!-- tableau id=p050-t136 pages=50 -->
-Tableau n° 14 :  évolution de l’activité des quatre chaînes de traitement (2022-2025)
+- **Titre** : Tableau n° 14 :  évolution de l’activité des quatre chaînes de traitement (2022-2025)
 
 | Activité d'émission (en millions) | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1505,9 +1477,9 @@ Tableau n° 14 :  évolution de l’activité des quatre chaînes de traitement 
 | Délits forfaitisés | 0,3 | 0,4 | 0,5 | 0,6 |
 | Total | 43,0 | 44,2 | 43,8 | 44,8 |
 | Évolution de l'activité des chaînes de traitement d'infractions |  | 3% | -1% | 2% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la délégation à la sécurité routière
+- **Source** : Cour des comptes, d’après les données de la délégation à la sécurité routière
+<!-- /tableau -->
 
 ###### 1 - Des dépenses de de fonctionnement et d’intervention en baisse pour la deuxième année consécutive (100,6 M€ en CP contre 115,5 M€ en 2024)
 
@@ -1541,18 +1513,16 @@ La très forte augmentation des dépenses de personnel ces trois dernières ann�
 
 L’exécution 2025 fait apparaître un solde budgétaire de +21,4 M€, portant le niveau de trésorerie de l’ANTAI au 31 décembre 2025 à 82,2 M€24, ce qui correspond à un ratio de près de sept mois d’activité, bien au-dessus de ratio de deux mois inscrit dans les objectifs du COP 2024-2027 et de la cible d’un mois fixée par la circulaire du Premier ministre du 23 avril 2025 relative à la gestion budgétaire.
 
-###### Tableau n° 15 : fonds de roulement et trésorerie de l’ANTAI 2022-2025 (en M€)
-
 <!-- tableau id=p051-t490 pages=51 -->
-Tableau n° 15 :  fonds de roulement et trésorerie de l’ANTAI 2022-2025 (en M€)
+- **Titre** : Tableau n° 15 :  fonds de roulement et trésorerie de l’ANTAI 2022-2025 (en M€)
 
 | Eléments de bilan de l'ANTAI au 31 décembre | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | Niveau du fonds de roulement | 76,1 | 70,1 | 69,8 | 92,2 |
 | Niveau de la trésorerie | 71,7 | 61,1 | 61,1 | 82,2 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Cette trésorerie très confortable résulte de deux années de forte sous-exécution des dépenses directement liées à la baisse d’activité sur l’éditique (du fait de la relative indisponibilité des radars en 2025).
 
@@ -1643,10 +1613,8 @@ ANNEXES
 
 57 57
 
-##### Annexe n°2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p057-t161 pages=57 -->
-Annexe n°2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n°2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |

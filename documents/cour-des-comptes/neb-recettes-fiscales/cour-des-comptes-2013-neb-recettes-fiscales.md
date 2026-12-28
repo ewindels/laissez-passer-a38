@@ -187,17 +187,15 @@ Note : les recettes de l’année 2010 ont été réduites de 16,6 Md€, montan
 
 Le taux de croissance des recettes fiscales nettes a été de 5,8 % en 2013, un peu supérieur à celui de 2012 (5,3 %) mais inférieur à ceux de 2010 et 2011. L’année 2010 avait notamment bénéficié du contrecoup (+14,5 Md€) de baisses de recettes appliquées en 2009 dans le cadre du plan de relance. Et l’année 2011 avait connu une évolution spontanée dynamique (+11 Md€), grâce à une croissance du PIB soutenue (+3,3 % en valeur). En 2012 et 2013, la croissance des recettes a été portée par les mesures nouvelles alors que l’évolution spontanée (à législation constante) a été négative.
 
-##### Taux de croissance des recettes fiscales 2004-2013
-
 <!-- tableau id=p008-t600 pages=8 -->
-Taux de croissance des recettes fiscales 2004-2013
+- **Titre** : Taux de croissance des recettes fiscales 2004-2013
 
 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10,8% | 2,6% | -1,4% | -0,2% | -2,6% | -19,2% | 10,6% | 7,6% | 5,3% | 5,8% |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes
+- **Source** : calculs Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 9 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ETAT 7 -->
@@ -230,17 +228,15 @@ Avec une évolution spontanée de -1,7 % en 2013, l’élasticité des recettes 
 <!-- p. 11 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ETAT 9 -->
 
-##### Elasticité des recettes sur la période 2001-2013
-
 <!-- tableau id=p011-t191 pages=11 -->
-Elasticité des recettes sur la période 2001-2013
+- **Titre** : Elasticité des recettes sur la période 2001-2013
 
 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1,7 | -0,1 | 0,1 | 1,7 | 1,2 | 1,9 | 1,2 | 1,2 | 3,9 | 1,4 | 1,5 | -0,29 | -1,3 |
-<!-- /tableau -->
 
-Sources : RESF annexés aux PLF, direction du budget ; l’élasticité de 3,9 constatée en 2009 a une signification très particulière : le PIB en valeur a diminué et les recettes fiscales nettes ont encore plus baissé à législation constante.
+- **Source** : RESF annexés aux PLF, direction du budget ; l’élasticité de 3,9 constatée en 2009 a une signification très particulière : le PIB en valeur a diminué et les recettes fiscales nettes ont encore plus baissé à législation constante.
+<!-- /tableau -->
 
 Au cours de la période 2004-2011, le taux de croissance spontanée des recettes fiscales nettes a été relativement proche de la croissance du PIB en valeur. Seule l’année 2009 s’était distinguée avec une différence nette entre les deux taux de croissance négatifs (et une élasticité proche de 4), mais elle était particulière puisque c’était une année de forte récession. L’année 2012, avec une croissance spontanée des recettes fiscales (-0,3%) très inférieure à la croissance du PIB en valeur (1,5 %), et donc une élasticité de -0,2, s’était rapprochée des années 2002 et 2003 ou du début des années 1990 au cours desquelles l’élasticité avait connu des valeurs proches de 0 voire négatives. L’année 2013, avec une élasticité de -1,3, s’éloigne encore plus des niveaux moyens.
 
@@ -330,10 +326,8 @@ La LFI pour 2013 prévoyait une progression importante des recettes en 2013 ‒ 
 <!-- p. 15 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ETAT 13 -->
 
-##### Recettes fiscales nettes prévues en LFI 2013 (en Md€)
-
 <!-- tableau id=p015-t191 pages=15 -->
-Recettes fiscales nettes prévues en LFI 2013 (en Md€)
+- **Titre** : Recettes fiscales nettes prévues en LFI 2013 (en Md€)
 
 | en Md€ | Prévision révisée pour 2012 | Evolution spontanée | Mesures antérieures | Mesures nouvelles de la LFI | Mesures de périmètre et de transfert | Prévision pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -343,21 +337,19 @@ Recettes fiscales nettes prévues en LFI 2013 (en Md€)
 | TVA | 136,7 | 3,1 | 0,1 | 0,1 | 1,2 | 141,2 |
 | Autres recettes fiscales | 20,7 | -0,8 | -0,3 | 0,0 | -1,3 | 18,3 |
 | Total des recettes fiscales nettes | 270,3 | 7,0 | 2,9 | 15,8 | 2,6 | 298,6 |
+
+- **Source** : PLF et LFI 2013. Note : certaines mesures ont été reclassées conformément au classement de l’administration pour la présentation de l’exécution (liste en annexe).
 <!-- /tableau -->
 
-Source : PLF et LFI 2013. Note : certaines mesures ont été reclassées conformément au classement de l’administration pour la présentation de l’exécution (liste en annexe).
-
-##### Décomposition du taux de croissance des recettes fiscales en 2013 dans la LFI 2013 (en %)
-
 <!-- tableau id=p015-t418 pages=15 -->
-Décomposition du taux de croissance des recettes fiscales en 2013 dans la LFI 2013 (en %)
+- **Titre** : Décomposition du taux de croissance des recettes fiscales en 2013 dans la LFI 2013 (en %)
 
 | Evolution spontanée | Mesures antérieures | Mesures nouvelles de la LFI | Mesures de périmètre et de transfert | Prévision de croissance des recettes pour 2013 |
 | --- | --- | --- | --- | --- |
 | 2,6 % | 1,1 % | 5,8 % | 1,0 % | 10,5 % |
-<!-- /tableau -->
 
-Source : LFI 2013 ; calculs Cour des comptes.
+- **Source** : LFI 2013 ; calculs Cour des comptes.
+<!-- /tableau -->
 
 #### 1 - Une hypothèse d’évolution spontanée trop optimiste
 
@@ -378,10 +370,8 @@ Le scénario économique de la LFI 2013 supposait une élasticité des recettes 
 
 L’analyse détaillée de la croissance spontanée par impôt indique néanmoins que cette prévision manquait de prudence, comme la Cour l’avait déjà souligné dans son rapport public annuel en février 2013.
 
-##### Taux de croissance spontanée par impôt
-
 <!-- tableau id=p016-t396 pages=16 -->
-Taux de croissance spontanée par impôt
+- **Titre** : Taux de croissance spontanée par impôt
 
 | Impôt | Prévision révisée pour 2012 | Hypothèse pour 2013 (LFI 2013) |
 | --- | --- | --- |
@@ -391,9 +381,9 @@ Taux de croissance spontanée par impôt
 | › TVA | \+1,6% | 2,3% |
 | › ARF | -0,2% | -4,4% |
 | Total recettes fiscales | 1,2% | 2,6 % |
-<!-- /tableau -->
 
-Source : Voies et moyens 2013 tome 1 ; calculs Cour des comptes
+- **Source** : Voies et moyens 2013 tome 1 ; calculs Cour des comptes
+<!-- /tableau -->
 
 La croissance spontanée de l’impôt sur les revenus en 2013 (4,2 %) était supposée voisine de celle prévue en 2012 (4,5 %). Cette hypothèse pouvait paraître élevée : le ralentissement de l’économie en 2012, avec une croissance du PIB en valeur de 1,5 %, après 3,3 % en 2011, devait inévitablement se traduire par une moindre progression des revenus en 2012 (qui constituent l’assiette de l’IR 2013).
 
@@ -433,10 +423,8 @@ Les mesures des lois antérieures à la deuxième loi de finances rectificative 
 
 -la baisse du plafond de la demi-part supplémentaire pour les personnes seules ayant élevé un enfant (0,66 Md€).
 
-##### Impact des lois antérieures sur les recettes fiscales 2013 (Md€)
-
 <!-- tableau id=p018-t282 pages=18 -->
-Impact des lois antérieures sur les recettes fiscales 2013 (Md€)
+- **Titre** : Impact des lois antérieures sur les recettes fiscales 2013 (Md€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -457,9 +445,9 @@ Impact des lois antérieures sur les recettes fiscales 2013 (Md€)
 | LFR2 2008 | -1,80 | "contrecoup positif" du remboursement anticipé en 2009 des créances de CIR 2005, 2006, 2007 et 2008 |
 | Autres | 0,30 |  |
 | Total | 2,92 |  |
-<!-- /tableau -->
 
-Source : PLF 2013, Voies et moyens - tome 1
+- **Source** : PLF 2013, Voies et moyens - tome 1
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ETAT 17 -->
@@ -561,10 +549,8 @@ Les recettes fiscales constatées pour 2013 ont été de 284,0 Md€, soit 14,6 
 <!-- p. 23 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ETAT 21 -->
 
-##### Recettes fiscales nettes prévues et exécutées en 2013 (Md€)
-
 <!-- tableau id=p023-t222 pages=23 -->
-Recettes fiscales nettes prévues et exécutées en 2013 (Md€)
+- **Titre** : Recettes fiscales nettes prévues et exécutées en 2013 (Md€)
 
 | En Md€ | Exéc. 2012 | LFI 2013 | LFR 2013 | Exéc. 2013 | Ecart exéc. - LFI | Ecart exéc. - LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -574,18 +560,16 @@ Recettes fiscales nettes prévues et exécutées en 2013 (Md€)
 | › TICPE | 13,5 | 13,7 | 13,6 | 13,8 | 0,1 | 0,1 |
 | › TVA | 133,4 | 141,2 | 135,6 | 136,3 | -5,0 | 0,6 |
 | › Autres recettes fiscales | 21,2 | 18,3 | 19,7 | 19,9 | 1,6 | 0,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’écart entre la prévision initiale et l’exécution s’explique presque uniquement par l’évolution spontanée fortement négative des recettes fiscales, en retrait de 11,6 Md€ par rapport à ce qui était prévu en LFI. L’écart s’explique également, mais dans une moindre mesure, par une perte « en base », l’exécution des recettes en 2012 ayant été inférieure de 1,9 Md€ à la prévision révisée de la LFI. Et sur les différentes catégories de mesures (antérieures, nouvelles, périmètre et transfert), l’exécution est légèrement inférieure à la prévision (-1,1 Md€).
 
 Toutefois, ce rendement des mesures intègre une recette exceptionnelle de 2,2 Md€. Et les dépenses au titre des contentieux communautaires ont été inférieures de 3,8 Md€ à celles qui étaient prévues en LFI.
 
-##### Décomposition de l’évolution des recettes en LFI 2013 et en exécution (Md€)
-
 <!-- tableau id=p023-t594 pages=23 -->
-Décomposition de l’évolution des recettes en LFI 2013 et en exécution (Md€)
+- **Titre** : Décomposition de l’évolution des recettes en LFI 2013 et en exécution (Md€)
 
 | Recettes fiscales 2012 | Evolution spontanée | Mesures antérieures | Mesures nouvelles | Mesures de périmètre | Recette exception-nelle | Recettes fiscales 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -595,9 +579,9 @@ Décomposition de l’évolution des recettes en LFI 2013 et en exécution (Md�
 | › 268,4 | -4,6 | 2,9 | 13,0 | 2,1 | 2,2 | 284,0 |
 | Ecart exécution/LFI |  |  |  |  |  |  |
 | › -1,9 | -11,6 | 0,0 | -2,8 | -0,5 | 2,2 | -14,6 |
-<!-- /tableau -->
 
-Source : direction du Budget
+- **Source** : direction du Budget
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -617,19 +601,17 @@ Le ministère des finances estime que le rendement total des mesures (antérieur
 <!-- p. 25 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ETAT 23 -->
 
-##### Rendement des mesures en 2013 (Md€)
-
 <!-- tableau id=p025-t246 pages=25 -->
-Rendement des mesures en 2013 (Md€)
+- **Titre** : Rendement des mesures en 2013 (Md€)
 
 |  | Mesures antérieures | Mesures nouvelles | Mesures de périmètre | Total mesures | Recette exceptionnelle |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | 2,9 | 15,8 | 2,6 | 21,3 |  |
 | Exécution | 2,9 | 13,0 | 2,1 | 18,0 | 2,2 |
 | Ecart exécution/LFI | 0,0 | -2,8 | -0,5 | -3,3 | 2,2 |
-<!-- /tableau -->
 
-Source : LFI 2013 ; direction du budget ; calcul Cour des comptes
+- **Source** : LFI 2013 ; direction du budget ; calcul Cour des comptes
+<!-- /tableau -->
 
 Les mesures antérieures ont contribué pour 2,9 Md€ aux recettes de l’année 2013, comme prévu en LFI. Les écarts constatés sur certaines mesures entre rendement prévu et exécuté se sont globalement compensés.
 
@@ -669,10 +651,8 @@ L’évolution spontanée des recettes fiscales nettes concentre l’essentiel d
 <!-- p. 27 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ETAT 25 -->
 
-##### Evolution spontanée des recettes fiscales nettes en 2013
-
 <!-- tableau id=p027-t191 pages=27 -->
-Evolution spontanée des recettes fiscales nettes en 2013
+- **Titre** : Evolution spontanée des recettes fiscales nettes en 2013
 
 |  | LFI | Exécution |
 | --- | --- | --- |
@@ -680,9 +660,9 @@ Evolution spontanée des recettes fiscales nettes en 2013
 | Taux croissance spontanée des recettes fiscales | 2,6 % | -1,7% |
 | Croissance du PIB en valeur | 2,6 % | 1,4 % |
 | › Elasticité | 1,0 | -1,3 |
-<!-- /tableau -->
 
-Source : direction du budget, calculs Cour des comptes.
+- **Source** : direction du budget, calculs Cour des comptes.
+<!-- /tableau -->
 
 La perte de croissance spontanée (-11,6 Md€) résulte pour un peu plus d’un quart (-3,2 Md€) du ralentissement de la croissance du PIB en valeur  et pour les trois quarts (-8,4 Md€) de la révision à la baisse de l’élasticité.
 
@@ -713,33 +693,29 @@ Les développements qui suivent présentent une analyse détaillée des évoluti
 
 Le rendement net de l’impôt sur le revenu en 2013 a été inférieur de 4,9 Md€ à la prévision en LFI.
 
-##### Recettes nettes d’impôt sur le revenu en prévision et exécution en 2013 (Md€)
-
 <!-- tableau id=p028-t409 pages=28 -->
-Recettes nettes d’impôt sur le revenu en prévision et exécution en 2013 (Md€)
+- **Titre** : Recettes nettes d’impôt sur le revenu en prévision et exécution en 2013 (Md€)
 
 | LFI 2013 | LFR 2013 | Exécution 2013 | Ecart avec la LFI | Ecart avec la LFR |
 | --- | --- | --- | --- | --- |
 | 71,9 | 68,8 | 67,0 | -4,9 | -1,8 |
-<!-- /tableau -->
 
-Source : direction du budget ; Cour des comptes.
+- **Source** : direction du budget ; Cour des comptes.
+<!-- /tableau -->
 
 Alors que le rendement en 2012 a été supérieur de 0,5 Md€ à ce qui était attendu en LFI 2013, l’évolution spontanée de 2013 et le rendement des mesures nouvelles ont été inférieurs aux prévisions initiales, respectivement de 2,6 Md€ et de 2,8 Md€.
 
-##### Décomposition de l’évolution de l’impôt sur le revenu (Md€)
-
 <!-- tableau id=p028-t546 pages=28 -->
-Décomposition de l’évolution de l’impôt sur le revenu (Md€)
+- **Titre** : Décomposition de l’évolution de l’impôt sur le revenu (Md€)
 
 | IR | Base 2012 | Evolution spontanée | Mesures | Montant 2013 |
 | --- | --- | --- | --- | --- |
 | LFI 2013 | 59,0 | 2,5 | 10,4 | 71,9 |
 | Exécution 2013 | 59,5 | -0,1 | 7,6 | 67,0 |
 | Ecart | 0,5 | -2,6 | -2,8 | -4,9 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes.
+- **Source** : direction du budget ; calculs Cour des comptes.
+<!-- /tableau -->
 
 L’évolution spontanée de l’impôt sur le revenu en 2013 a été négative de -0,1 Md€, soit une évolution de -0,1 %. La révision à la baisse par rapport à la LFI résulte principalement des facteurs suivants :
 
@@ -754,19 +730,17 @@ L’évolution spontanée de l’impôt sur le revenu en 2013 a été négative 
 
 Le rendement total des mesures a, quant à lui, été inférieur de 2,8 Md€ à la prévision de la LFI.
 
-##### Rendement des mesures relatives à l’IR en 2013 (Md€)
-
 <!-- tableau id=p029-t445 pages=29 -->
-Rendement des mesures relatives à l’IR en 2013 (Md€)
+- **Titre** : Rendement des mesures relatives à l’IR en 2013 (Md€)
 
 |  | Mesures antérieures | Mesures nouvelles | Mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- | --- |
 | LFI 2013 | 4,2 | 6,2 | 0,0 | 10,4 |
 | Exécution | 3,5 | 4,5 | -0,5 | 7,6 |
 | Ecart | -0,7 | -1,7 | -0,5 | -2,8 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes
+- **Source** : direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 Trois éléments principaux expliquent ce moindre rendement :
 
@@ -796,33 +770,29 @@ Si les informations sur les revenus du capital et les plus-values immobilières 
 
 Le rendement de l’impôt sur les sociétés a été de 47,2 Md€ en 2013, soit 6,4 Md€ de moins que la prévision de la LFI 2013.
 
-##### Recettes nettes d’impôt sur les sociétés en prévision et exécution en 2013 (Md€)
-
 <!-- tableau id=p031-t321 pages=31 -->
-Recettes nettes d’impôt sur les sociétés en prévision et exécution en 2013 (Md€)
+- **Titre** : Recettes nettes d’impôt sur les sociétés en prévision et exécution en 2013 (Md€)
 
 | LFI 2013 | LFR 2013 | Exécution 2013 | Ecart avec la LFI | Ecart avec la LFR |
 | --- | --- | --- | --- | --- |
 | 53,5 | 49,7 | 47,2 | -6,4 | -2,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Cette perte de rendement par rapport à la prévision initiale s’explique par une évolution spontanée de l’IS fortement négative, alors que l’exécution 2012 et le rendement total des mesures ont été légèrement plus élevés que prévu, en incluant la recette exceptionnelle de 2,2 Md€.
 
-##### Décomposition de l’évolution de l’impôt sur les sociétés (Md€)
-
 <!-- tableau id=p031-t458 pages=31 -->
-Décomposition de l’évolution de l’impôt sur les sociétés (Md€)
+- **Titre** : Décomposition de l’évolution de l’impôt sur les sociétés (Md€)
 
 |  | Base 2012 | Evolution spontanée | Mesures | Recette exceptionnelle | Montant 2013 |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | 40,3 | 2,4 | 10,8 |  | 53,5 |
 | Exécution | 40,8 | -5,3 | 9,4 | 2,2 | 47,2 |
 | Ecart | 0,5 | -7,7 | -1,4 | 2,2 | -6,4 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes
+- **Source** : direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 L’évolution spontanée de l’IS a été de -5,3 Md€ en 2013. Plusieurs éléments peuvent expliquer cette évolution (ces explications restent provisoires) :
 
@@ -837,19 +807,17 @@ L’évolution spontanée de l’IS a été de -5,3 Md€ en 2013. Plusieurs él
 
 -un effet 5ème acompte net 2013 : le 5ème acompte 2013 a été notablement inférieur aux prévisions du PLF pour 2014, ce qui pourrait traduire une surestimation de la croissance du bénéfice fiscal 2013 ou un effet de composition défavorable aux recettes de 5ème acompte 201326. L’explication sera affinée au vu des acomptes du premier semestre 2014 dans un premier temps, puis des déclarations individuelles (en 2015). La moins-value sur le 5ème acompte explique l’essentiel de l’écart entre l’exécution et la prévision de la LFR 2013.
 
-##### Rendement des mesures relatives à l’IS en 2013 (Md€)
-
 <!-- tableau id=p032-t360 pages=32 -->
-Rendement des mesures relatives à l’IS en 2013 (Md€)
+- **Titre** : Rendement des mesures relatives à l’IS en 2013 (Md€)
 
 |  | Mesures antérieures | Mesures nouvelles | Mesures de périmètre et de transfert | Total des mesures | Recette exceptionnelle |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | -1,1 | 9,2 | 2,7 | 10,8 |  |
 | Exécution | -1,1 | 8,9 | 1,7 | 9,4 | 2,2 |
 | Ecart | 0,0 | -0,4 | -1,0 | -1,4 | 2,2 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes.
+- **Source** : direction du budget ; calculs Cour des comptes.
+<!-- /tableau -->
 
 Le rendement de l’IS en 2013 a bénéficié d’un versement de 2,2 Md€ dans le cadre d’un redressement d’IS27. L’administration n’a pas voulu classer cette recette en évolution spontanée, afin de ne pas en fausser la mesure ; néanmoins cette recette ne peut pas non plus être considérée comme une mesure nouvelle, puisqu’elle ne résulte pas d’une disposition de la loi de finances et qu’elle est exceptionnelle. La Cour a choisi de la présenter comme une recette exceptionnelle.
 
@@ -870,19 +838,17 @@ S’agissant des mesures de périmètre, la moins-value concerne une simple opé
 
 Le rendement de la TVA en 2013 a été sensiblement inférieur à ce qui était prévu en LFI, de 5,0 Md€.
 
-##### Décomposition de l’évolution de la TVA en 2013
-
 <!-- tableau id=p033-t472 pages=33 -->
-Décomposition de l’évolution de la TVA en 2013
+- **Titre** : Décomposition de l’évolution de la TVA en 2013
 
 |  | Base 2012 | Evolution spontanée | Mesures | Montant 2013 | Croissance |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | 136,7 | 3,1 | 1,4 | 141,2 | 3,3% |
 | Exécution 2013 | 133,4 | 1,4 | 1,5 | 136,3 | 2,1% |
 | Ecart | -3,3 | -1,7 | 0,1 | -5,0 |  |
-<!-- /tableau -->
 
-Source : LFI 2013 ; direction du budget ; calculs Cour des comptes
+- **Source** : LFI 2013 ; direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 Les deux tiers de la moins-value sont liés à la base 2012, puisque l’exécution 2012 a été inférieure de 3,3 Md€ à la prévision qui avait été retenue dans la LFI 2013. Cette moins-value provenait d’une évolution spontanée négative de la TVA, qui n’avait pas été anticipée. Cette évolution spontanée négative s’expliquait par une croissance ralentie des emplois taxables, une contribution négative de l’effet de structure (augmentation dans la consommation de la proportion des produits taxés à taux réduit), une accélération des demandes de remboursements de crédits de TVA par les entreprises. A ces effets liés à des causes économiques s’ajoutaient une correction négative liée au décalage entre l’activité économique et les encaissements (la « clé de passage » de la comptabilité nationale à la comptabilité budgétaire28). Une part de l’évolution spontanée négative restait toutefois inexpliquée, pour 1 Md€.
 
@@ -891,10 +857,8 @@ Les deux tiers de la moins-value sont liés à la base 2012, puisque l’exécut
 
 En 2013, l’évolution spontanée de la TVA (+1,1 %), a été inférieure à celle qui était prévue (2,3 %), mais supérieure à celle constatée en 2012 (-1,2 %).La faiblesse de l’évolution spontanée en 2013 peut également s’expliquer par la faible progression des emplois taxables (consommation des ménages peu dynamique et progression des prix limitée à 0,7 %) et la poursuite d’un effet de structure négatif. A ce stade de l’analyse, aucun effet lié au rythme des remboursements de crédits de TVA n’est pris en compte, et le décalage entre les comptabilités joue positivement sur la comptabilité budgétaire. La composante non expliquée de la croissance spontanée de la TVA en 2013 est positive (+0,5 %), contrairement à 2012.
 
-##### Décomposition de la croissance spontanée de la TVA
-
 <!-- tableau id=p034-t360 pages=34 -->
-Décomposition de la croissance spontanée de la TVA
+- **Titre** : Décomposition de la croissance spontanée de la TVA
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -905,9 +869,9 @@ Décomposition de la croissance spontanée de la TVA
 | ›› Dont « inexpliqué » | -0,6% | -0,9% | \+0,5% |
 | ›› Passage de la comptabilité nationale à la comptabilité budgétaire | \+0,8% | -0,9% | \+0,3% |
 | › Croissance spontanée des recettes budgétaires de TVA (champ État) | \+3,6% | -1,2% | \+1,1% |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 [^28]: 28 Le rendement de la TVA en comptabilité budgétaire retrace les encaissements de TVA au cours d’un exercice. Puisque la TVA est perçue par l’Etat au cours du mois qui suit la transaction, la TVA « budgétaire » est en retard d’un mois par rapport à la TVA « économique ». Sur un exercice donné, ce décalage rend logiquement la TVA budgétaire légèrement inférieure à la TVA en comptabilité nationale. Mais à ce décalage d’un mois peuvent s’ajouter des phénomènes d’accélération ou de ralentissement des encaissements induisant un écart entre les taux de croissance des deux TVA.
 
@@ -918,19 +882,17 @@ Source : direction du budget.
 
 Le rendement de la TICPE en 2013, de 13,8 Md€, a été très proche de la prévision de la LFI 2013 (13,7 Md€).
 
-##### Décomposition de l’évolution de la TICPE en 2013
-
 <!-- tableau id=p035-t242 pages=35 -->
-Décomposition de l’évolution de la TICPE en 2013
+- **Titre** : Décomposition de l’évolution de la TICPE en 2013
 
 |  | Base 2012 | évolution spontanée | mesures | Montant 2013 | croissance |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | 13,6 | -0,2 | 0,3 | 13,7 | 0,6% |
 | Exécution 2013 | 13,5 | -0,1 | 0,4 | 13,8 | 1,9% |
 | Ecart | -0,1 | 0,1 | 0,1 | 0,1 |  |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes
+- **Source** : direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 L’exécution 2012 a été légèrement inférieure à la prévision retenue dans la LFI 2013, en raison d’un surcoût de 0,1 Md€ de la baisse de 3 centimes par litre mise en œuvre à partir du 29 août 2012 et jusqu’au 10 janvier 2013. Ce surcoût se retrouve en augmentation du rendement des mesures en 2013, qui comprennent le contrecoup de la baisse des prix. L’évolution spontanée est quant à elle légèrement moins négative que prévu.
 
@@ -938,17 +900,15 @@ L’exécution 2012 a été légèrement inférieure à la prévision retenue da
 
 Le rendement des autres recettes fiscales en 2013 a atteint 19,9 Md€, soit 1,6 Md€ de plus que la prévision initiale.
 
-##### Autres recettes fiscales nettes en 2013 (Md€)
-
 <!-- tableau id=p035-t505 pages=35 -->
-Autres recettes fiscales nettes en 2013 (Md€)
+- **Titre** : Autres recettes fiscales nettes en 2013 (Md€)
 
 | Exécution 2012 | LFI 2013 | P. stab 2013 | Prévision révisée (PLF 2014) | LFR 2013 | Exécution 2013 | Ecart avec la LFI | Ecart avec la LFR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21,2 | 18,3 | 18,1 | 20,0 | 19,7 | 19,9 | 1,6 | 0,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Les autres recettes fiscales rassemblent un grand nombre de recettes de nature diverse. Elles regroupent également, en moindres recettes, les remboursements et dégrèvements sur les impôts d’Etat autres que l’IR, l’IS et la TVA, ainsi que l’ensemble des remboursements et dégrèvements sur les impôts locaux. Les dépenses relatives aux contentieux communautaires (précompte, OPCVM), qui sont rattachées aux remboursements et dégrèvements, viennent ainsi en déduction des autres recettes fiscales.
 
@@ -957,26 +917,22 @@ Les autres recettes fiscales rassemblent un grand nombre de recettes de nature d
 
 Ces dépenses au titre des contentieux communautaires ont sensiblement amélioré l’exécution par rapport à la prévision initiale, puisqu’une dépense totale de 3,95 Md€ était intégrée dans la programmation initiale, alors qu’en exécution la dépense (nette d’un encaissement de 0,2 Md€ sur le contentieux précompte) s’est limitée à 0,13 Md€. Le gain total par rapport à la prévision initiale a donc été de 3,82 Md€29.
 
-##### Impact des contentieux sur les recettes (Md€)
-
 <!-- tableau id=p036-t282 pages=36 -->
-Impact des contentieux sur les recettes (Md€)
+- **Titre** : Impact des contentieux sur les recettes (Md€)
 
 |  | OPCVM | Opérateurs Internet | Précompte | Montant 2013 |
 | --- | --- | --- | --- | --- |
 | LFI | -1,75 | -1,30 | -0,90 | -3,95 |
 | Exécution | -0,33 | 0,00 | \+0,20 | -0,13 |
 | Ecart | 1,42 | 1,30 | \+1,10 | 3,82 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes
+- **Source** : direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 Ce gain de 3,8 Md€ a été compensé par des pertes nettes sur les autres dépenses, d’un montant global de 2,2 Md€, qui réduisent l’écart par rapport à la LFI à +1,6 Md€.
 
-##### Autres recettes fiscales par catégories en 2013
-
 <!-- tableau id=p036-t443 pages=36 -->
-Autres recettes fiscales par catégories en 2013
+- **Titre** : Autres recettes fiscales par catégories en 2013
 
 |  | LFI 2013 | Réalisé 2013 |
 | --- | --- | --- |
@@ -989,9 +945,9 @@ Autres recettes fiscales par catégories en 2013
 | Remboursement et dégrèvements d'impôts locaux | 10,9 | 11,6 |
 | TOTAL des remboursements et dégrèvements | 20,7 | 18,0 |
 | Autres recettes fiscales nettes | 18,3 | 19,9 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les principaux écarts sont les suivants :
 
@@ -1044,10 +1000,8 @@ Réaliser et publier, dans l’annexe Voies et moyens du projet de loi de financ
 <!-- p. 39 -->
 <!-- entete-page: LES RECETTES FISCALES DE L’ETAT 37 -->
 
-#### Annexe : reclassement de mesures en exécution
-
 <!-- tableau id=p039-t201 pages=39 -->
-Annexe : reclassement de mesures en exécution
+- **Titre** : Annexe : reclassement de mesures en exécution
 
 | description › Suppression des exonérations sociales des heures supplémentaires : retour à l’Etat du panier fiscal compensatoire - impact sur la contribution sociale sur | source › LFR2 2012 | classement PLF/LFI antérieures | classement en exécution transfert | Impact sur les recettes (M€) |
 | --- | --- | --- | --- | --- |
@@ -1155,10 +1109,8 @@ Les recettes non fiscales sont essentiellement composées des dividendes des ent
 
 Par rapport à la LFI, les moindres recettes se concentrent pour l’essentiel sur les Dividendes et recettes assimilées, pour -0,7 Md€ (I). Les autres recettes non fiscales sont globalement stables (II).
 
-#### Tableau n° 1 : Présentation des recettes non fiscales, fonds de concours et attributions de produits
-
 <!-- tableau id=p045-t414 pages=45 -->
-Tableau n° 1 : Présentation des recettes non fiscales, fonds de concours et attributions de produits
+- **Titre** : Tableau n° 1 : Présentation des recettes non fiscales, fonds de concours et attributions de produits
 
 | en Md€ | Exec. 2012 | LFI 2013 | LFR 2013 | Exec. 2013 | Ecart exéc. 2013 / LFI | Ecart exéc. 2013 / 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,9 +1122,9 @@ Tableau n° 1 : Présentation des recettes non fiscales, fonds de concours et at
 | Divers | 3,2 | 2,0 | 2,7 | 2,9 | 0,9 | -0,2 |
 | Total | 14,1 | 14,2 | 13,9 | 13,7 | -0,5 | -0,4 |
 | Total hors loyers budgétaires | 13,0 | 13,1 | 12,8 | 12,6 | -0,5 | -0,4 |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances.
+- **Source** : ministère de l’économie et des finances.
+<!-- /tableau -->
 
 Par ailleurs, les fonds de concours et attributions de produits ont atteint 3,9 Md€ en AE et 3,5 Md€ en CP en 2013 (contre 2,9 Md€ en AE et 3,3 md€ en CP en LFI) (III).
 
@@ -1183,17 +1135,15 @@ Par ailleurs, les fonds de concours et attributions de produits ont atteint 3,9 
 
 Les principales recettes non fiscales sont les dividendes et recettes assimilées, constituées des dividendes des entreprises non financières, des dividendes reçus des entreprises financières et de la contribution de la Caisse des dépôts et consignations (CDC) représentative de l’impôt sur les sociétés (CRIS).
 
-#### Tableau n° 2 : Les dividendes et recettes assimilées
-
 <!-- tableau id=p046-t331 pages=46 -->
-Tableau n° 2 : Les dividendes et recettes assimilées
+- **Titre** : Tableau n° 2 : Les dividendes et recettes assimilées
 
 | en M€ 2012 Exéc. › Dividendes et recettes assimilées 4 642 › Produits des participations de l'Etat dans des entreprises non financières et bénéfices des 3 200 établissements publics non financiers › Produits des participations de l'Etat dans des 1 114 entreprises financières | 2013 LFI LFR Exéc. 2013 2013 › 7 000 6 380 6 286 › 4 300 4 320 4 221 › 2 332 1 550 1 556 |
 | --- | --- |
 | Contribution de la Caisse des dépôts (CDC) 328 représentative de l'impôt sur les sociétés (IS) | 368 510 510 |
-<!-- /tableau -->
 
-Source : Voies et Moyens tome 1 associé au PLF 2014 et direction du budget
+- **Source** : Voies et Moyens tome 1 associé au PLF 2014 et direction du budget
+<!-- /tableau -->
 
 ### A - Les dividendes des entreprises non financières sont proches de la LFI et en hausse par rapport à 2012
 
@@ -1204,10 +1154,8 @@ En 2013 comme en 2012, les entreprises ayant versé le plus de dividendes à l�
 <!-- p. 47 -->
 <!-- entete-page: LES RECETTES NON FISCALES DE L’ETAT 7 -->
 
-#### Tableau n° 3 : Les dividendes et recettes assimilées des entreprises non financières
-
 <!-- tableau id=p047-t208 pages=47 -->
-Tableau n° 3 : Les dividendes et recettes assimilées des entreprises non financières
+- **Titre** : Tableau n° 3 : Les dividendes et recettes assimilées des entreprises non financières
 
 | Exéc. en M€ 2012 | Exéc. en M€ 2012 | LFI 2013 | Exéc. 2013 |
 | --- | --- | --- | --- |
@@ -1226,7 +1174,7 @@ Tableau n° 3 : Les dividendes et recettes assimilées des entreprises non finan
 | Autres | 503*** | 277 | 273 |
 | Total Total hors dividendes en actions | 4 604 3 208 | 4 300 4 300 | 4 390 4 233 |
 
-* : dont 156 M€ de dividendes sous formes d’action en 2013 ; ** : dont 1 244 M€ de dividendes sous formes d’action en 2012 ; *** : dont 152 M€ de dividendes sous formes d’action en 2012 de la part du FSI. Source : ministère de l’économie et des finances, Cour des comptes.
+- **Note** : * : dont 156 M€ de dividendes sous formes d’action en 2013 ; ** : dont 1 244 M€ de dividendes sous formes d’action en 2012 ; *** : dont 152 M€ de dividendes sous formes d’action en 2012 de la part du FSI. Source : ministère de l’économie et des finances, Cour des comptes.
 <!-- /tableau -->
 
 De la même manière qu’en 2012, mais pour un montant bien moindre, une partie des dividendes versés en 2013 l’a été sous forme d’actions. Ainsi, 156 M€ de dividendes ont été versés en 2013 sous forme d’actions par EDF, ce versement résultant d’un relèvement de l’objectif de dividendes1.
@@ -1264,10 +1212,8 @@ Les dividendes des entreprises financières sont essentiellement composés des d
 <!-- p. 50 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-#### Tableau n° 4 : Dividendes et recettes assimilées des entreprises financières
-
 <!-- tableau id=p050-t208 pages=50 -->
-Tableau n° 4 : Dividendes et recettes assimilées des entreprises financières
+- **Titre** : Tableau n° 4 : Dividendes et recettes assimilées des entreprises financières
 
 | en M€ | Exéc. 2012 | LFI 2013 | Exéc. 2013 |
 | --- | --- | --- | --- |
@@ -1278,9 +1224,9 @@ Tableau n° 4 : Dividendes et recettes assimilées des entreprises financières
 | Caisse centrale de réassurance | 75 | 75 | 100 |
 | Autres | 4 | 10 | 6 |
 | Total des entreprises financières | 1 114 | 2 332 | 1 556 |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances
+- **Source** : ministère de l’économie et des finances
+<!-- /tableau -->
 
 #### 1 - La rétrocession par la Banque de France des revenus perçus sur des titres grecs a limité le dividende versé à l’Etat
 
@@ -1322,10 +1268,8 @@ Au total, le budget de l’Etat a supporté, toutes choses égales par ailleurs,
 
 Les prélèvements effectués par l’Etat sur la CDC s’élèvent en exécution à 510 M€ contre 1 062 M€ prévus en LFI (soit - 552 M€). Ils se composent d’un versement sur le résultat de la CDC, du prélèvement sur le Fonds d’épargne au titre de la rémunération de la garantie de l’Etat (classé en produits « divers » dans la nomenclature des recettes non fiscales) et de la Contribution de la Caisse des dépôts représentative de l'impôt sur les sociétés (CRIS).
 
-#### Tableau n° 5 : Versements de la part de la CDC à l’Etat
-
 <!-- tableau id=p052-t478 pages=52 -->
-Tableau n° 5 : Versements de la part de la CDC à l’Etat
+- **Titre** : Tableau n° 5 : Versements de la part de la CDC à l’Etat
 
 | en M€ | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 | Ecart exéc. 2013 / LFI | Ecart exéc. 2013 / 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1333,9 +1277,9 @@ Tableau n° 5 : Versements de la part de la CDC à l’Etat
 | Contribution de la Caisse des dépôts représentative de l'impôt sur les sociétés | 545 | 328 | 368 | 510 | 142 | 182 |
 | Prélèvements sur le Fonds d'épargne géré par la Caisse des dépôts et consignations | 965 | 0 | 0 | 0 | 0 | 0 |
 | TOTAL | 2 679 | 431 | 1 062 | 510 | -552 | 79 |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances
+- **Source** : ministère de l’économie et des finances
+<!-- /tableau -->
 
 Dans le détail, chacune des trois composantes a évolué de manière distincte :
 
@@ -1396,10 +1340,8 @@ Comme le montre le tableau suivant, les recettes non fiscales hors dividendes so
 <!-- p. 57 -->
 <!-- entete-page: LES RECETTES NON FISCALES DE L’ETAT 17 -->
 
-#### Tableau n° 6 : Variation des recettes non fiscales hors dividendes et recettes exceptionnelles
-
 <!-- tableau id=p057-t207 pages=57 -->
-Tableau n° 6 : Variation des recettes non fiscales hors dividendes et recettes exceptionnelles
+- **Titre** : Tableau n° 6 : Variation des recettes non fiscales hors dividendes et recettes exceptionnelles
 
 | Nom de la ligne | Origine de l'écart entre l'exécution de 2013 et de 2012 | Exécution 2013 | Ecart Exéc. 2013 – exéc. 2012 |
 | --- | --- | --- | --- |
@@ -1410,9 +1352,9 @@ Tableau n° 6 : Variation des recettes non fiscales hors dividendes et recettes 
 | 2699. Autres produits divers | Imputation sur le budget général d'opérations de compte de tiers (cf. ci-dessous) | 0,6 | 0,4 |
 |  | TOTAL des lignes précédentes | 4,6 | 0,2 |
 |  | Ecarts (exéc. 2013 – exéc. 2012) des recettes hors dividendes et hors recettes exceptionnelles13 | 7,4 | 0,3 |
-<!-- /tableau -->
 
-Source : données du ministère de l’économie et des finances, calcul Cour des comptes.
+- **Source** : données du ministère de l’économie et des finances, calcul Cour des comptes.
+<!-- /tableau -->
 
 Les moindres recettes diverses de 2013 par rapport à 2012, sur les produits du domaine de l’Etat, de la vente de biens et services et des amendes prononcées par les autorités de la concurrence, ont été plus que compensées par un accroissement des reversements de la COFACE et des « autres produits divers » (cf. ci-dessous).
 
@@ -1425,10 +1367,8 @@ Le surcroît de 0,2 Md€ de recettes non fiscales par rapport à la LFI est dû
 <!-- p. 58 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-#### Tableau n° 7 : Explication de la variation entre la LFI et l’exécution 2013 des recettes non fiscales
-
 <!-- tableau id=p058-t237 pages=58 -->
-Tableau n° 7 :  Explication de la variation entre la LFI et l’exécution 2013 des recettes non fiscales
+- **Titre** : Tableau n° 7 :  Explication de la variation entre la LFI et l’exécution 2013 des recettes non fiscales
 
 | Nom de la ligne | Origine de l'écart entre l'exécution et la LFI | Exécution 2013 | Ecart Exéc - LFI |
 | --- | --- | --- | --- |
@@ -1441,9 +1381,9 @@ Tableau n° 7 :  Explication de la variation entre la LFI et l’exécution 2013
 | 2699. Autres produits divers | Imputation sur le budget général d'opérations de compte de tiers (cf. ci-dessous) | 0,6 | 0,4 |
 |  | TOTAL | 5,0 | 0,2 |
 |  | Ecarts (exéc. 2013 – LFI 2013) des recettes hors dividendes14 | 7,4 | 0,2 |
-<!-- /tableau -->
 
-Source : données du ministère de l’économie et des finances, calcul Cour des comptes.
+- **Source** : données du ministère de l’économie et des finances, calcul Cour des comptes.
+<!-- /tableau -->
 
 #### 3 - Les recettes en provenance de la COFACE et de NATIXIS sont supérieures de plus de 0,4 M€ à la LFI
 
@@ -1540,10 +1480,8 @@ L’ensemble des pénalités de toute nature classées en recettes fiscales repr
 <!-- p. 63 -->
 <!-- entete-page: LES RECETTES NON FISCALES DE L’ETAT 23 -->
 
-#### Tableau n° 8 : Principales pénalités fiscales enregistrées budgétairement en recettes fiscales27 en 2012
-
 <!-- tableau id=p063-t205 pages=63 -->
-Tableau n° 8 : Principales pénalités fiscales enregistrées budgétairement en recettes fiscales27 en 2012
+- **Titre** : Tableau n° 8 : Principales pénalités fiscales enregistrées budgétairement en recettes fiscales27 en 2012
 
 | Impôts sources de la pénalité | Code R1728 de MEDOC | Montant 2012 en M€ |
 | --- | --- | --- |
@@ -1554,9 +1492,9 @@ Tableau n° 8 : Principales pénalités fiscales enregistrées budgétairement e
 | Pénalité de taxes sur les achats de viandes | D189 | 69 |
 | Autres pénalités | Environ 80 codes R17 | 130 |
 | TOTAL |  | 923 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données DGFiP (tables R15 et R90 pour l’application MEDOC)
+- **Source** : Cour des comptes, à partir des données DGFiP (tables R15 et R90 pour l’application MEDOC)
+<!-- /tableau -->
 
 Réciproquement, certaines recettes, représentant 100 à 200 M€, aujourd’hui classées en recettes non fiscales pourraient être reclassées en recettes fiscales. Il s’agit notamment :
 
@@ -1589,10 +1527,8 @@ Les fonds de concours et attributions de produits s’élèvent en 2013 à 3,5 M
 
 L’augmentation des fonds de concours et attributions de produits en CP est de 0,2 Md€ par rapport à la LFI et de 0,1 Md€ par rapport à l’exercice 2012. Quelques missions concentrent l’essentiel des variations par rapport à la LFI 2013 et à 2012 (cf. tableau ci-dessous).
 
-#### Tableau n° 9 : Fonds de concours et attributions de produits en 2013 (en M€)
-
 <!-- tableau id=p064-t512 pages=64 -->
-Tableau n° 9 : Fonds de concours et attributions de produits en 2013 (en M€)
+- **Titre** : Tableau n° 9 : Fonds de concours et attributions de produits en 2013 (en M€)
 
 | CP | CP 2012 en exéc. | CP en LFI 2013 | CP 2013 en exéc. | Ecart LFI - exéc. | Ecart 2013-12 |
 | --- | --- | --- | --- | --- | --- |
@@ -1602,9 +1538,9 @@ Tableau n° 9 : Fonds de concours et attributions de produits en 2013 (en M€)
 | dont mission Égalité des territoires, logement et ville | 80 | 22 | 129 | 107 | 48 |
 | dont mission Défense | 789 | 745 | 783 | 38 | -5 |
 | dont autres | 700 | 637 | 761 | 124 | 61 |
-<!-- /tableau -->
 
-Source : Chorus et ministère de l’économie et des finances. 31 Conseil Constitutionnel - Décision n°89-268 DC du 29 décembre 1989 : «  Le versement de la fraction du résultat net […] n’a pas le caractère d’une imposition. »
+- **Source** : Chorus et ministère de l’économie et des finances. 31 Conseil Constitutionnel - Décision n°89-268 DC du 29 décembre 1989 : « Le versement de la fraction du résultat net […] n’a pas le caractère d’une imposition. »
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: LES RECETTES NON FISCALES DE L’ETAT 25 -->
@@ -1628,10 +1564,8 @@ Les fonds de concours et attributions de produits représentent environ  3,5 Md�
 
 Les attributions de produits, celles-ci sont essentiellement composées de rémunérations de services rendus en 2013, et plus marginalement de cessions d’actifs mobiliers et d’autres ressources, comme l’indique le tableau ci-dessous.
 
-#### Tableau n° 10 : Répartition par catégorie d’attributions de produits (données partielles au 31/07/2013)
-
 <!-- tableau id=p066-t307 pages=66 -->
-Tableau n° 10 : Répartition par catégorie d’attributions de produits (données partielles au 31/07/2013)
+- **Titre** : Tableau n° 10 : Répartition par catégorie d’attributions de produits (données partielles au 31/07/2013)
 
 | Type d’attributions de produits | En % |
 | --- | --- |
@@ -1642,9 +1576,9 @@ Tableau n° 10 : Répartition par catégorie d’attributions de produits (donn�
 | ›› Délivrance de documents, publications et études | 2% |
 | ›› Locations immobilières | 1% |
 | › Attributions de produits reversées | 2% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du jaune annexé au PLF 2014, état récapitulatif des crédits de fonds de concours et attributions de produits (2012/2013), sur échantillon de dépenses au 31 juillet 2013.
+- **Source** : Cour des comptes à partir du jaune annexé au PLF 2014, état récapitulatif des crédits de fonds de concours et attributions de produits (2012/2013), sur échantillon de dépenses au 31 juillet 2013.
+<!-- /tableau -->
 
 ### B - Une procédure de report manquant de clarté par défaut de suivi de la dépense sous forme de fonds de concours
 

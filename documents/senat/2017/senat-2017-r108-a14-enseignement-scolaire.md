@@ -157,8 +157,9 @@ Ces mesures s’accompagneront en outre d’une démarche d’évaluation, qui a
 
 # I. ÉVOLUTION DES CRÉDITS DE LA MISSION « ENSEIGNEMENT SCOLAIRE »
 
-<!-- tableau id=p007-t209 pages=7 unite="(en millions d’euros)" -->
-Évolution des crédits de la mission « Enseignement scolaire » entre 2017 et 2018
+<!-- tableau id=p007-t209 pages=7 -->
+- **Titre** : Évolution des crédits de la mission « Enseignement scolaire » entre 2017 et 2018
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé du programme et de l'action | AE › Ouvertes en LFI pour 2017 | AE › Demandées pour 2018 | AE › FDC et ADP attendus en 2018 | AE › Évolution (en pourcentage) | AE › Évolution (en valeur) | CP › Ouverts en LFI pour 2017 | CP › Demandés pour 2018 | CP › FDC et ADP attendus en 2018 | CP › Évolution (en pourcentage) | CP › Évolution (en valeur) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -222,9 +223,9 @@ Ces mesures s’accompagneront en outre d’une démarche d’évaluation, qui a
 | 04 – Évolution des compétences et dynamique territoriale | 3 | 3 | 0 | % | 0 | 3 | 3 | 0 | % | 0 |
 | 05 – Moyens communs à l'enseignement technique agricole, public et privé | 6 | 6 | 0 | % | 0 | 6 | 6 | 0 | % | 0 |
 | Mission « Enseignement scolaire » | 70 072 | 71 601 | 42 | % | 1 529 | 70 012 | 71 531 | 42 | % | 1 519 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 8 -->
 <!-- entete-page: - 8 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
@@ -612,17 +613,18 @@ En 2014, 2015 et 2016, les dépenses de la mission « Enseignement scolaire » o
 
 Écart au plafond triennal fixé par la loi de programmation
 
-<!-- tableau id=p013-t150 pages=13 unite="(en milliards d’euros)" -->
-des finances publiques pour les années 2014 à 2019
+<!-- tableau id=p013-t150 pages=13 -->
+- **Titre** : des finances publiques pour les années 2014 à 2019
+- **Unité** : (en milliards d’euros)
 
 |  | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
 | LPFP 2014-2019 | 46,3 | 47,47 | 47,87 |
 | › Exécution | 46,57 | 47,6 | 48,65 |
 | › Écart | 0,27 | 0,13 | 0,78 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après des données Cour des comptes
+- **Source** : commission des finances du Sénat, d’après des données Cour des comptes
+<!-- /tableau -->
 
 Au total, sur la période 2014-2016, le dépassement par rapport à la programmation s’élève à 1,18 milliard d’euros.
 
@@ -765,8 +767,9 @@ La loi de refondation de l’école de la République1 prévoyait la création d
 
 Répartition des 55 000 créations de postes de la mission
 
-<!-- tableau id=p016-t150 pages=16 unite="(en ETP)" -->
-« Enseignement scolaire »
+<!-- tableau id=p016-t150 pages=16 -->
+- **Titre** : « Enseignement scolaire »
+- **Unité** : (en ETP)
 
 |  |  |
 | --- | --- |
@@ -784,9 +787,9 @@ Répartition des 55 000 créations de postes de la mission
 | Accompagnement des élèves en situation de handicap, conseillers principaux d’éducation, personnels administratifs, médico- sociaux, vie scolaire | 6 000 |
 | Enseignement technique agricole | 1 000 |
 | TOTAL | 55 000 |
-<!-- /tableau -->
 
-Source : rapport annexé à la loi d’orientation et de programmation pour la refondation de l’école de la République
+- **Source** : rapport annexé à la loi d’orientation et de programmation pour la refondation de l’école de la République
+<!-- /tableau -->
 
 D’après les réponses du ministère de l’éducation nationale au questionnaire budgétaire de votre rapporteur spécial, l’ensemble des créations de postes budgétaires prévues dans la loi de refondation ont été réalisées entre 2012 et 2017.
 
@@ -979,7 +982,7 @@ Pourtant, malgré des seuils d’admissibilité et d’admission très faibles, 
 <!-- entete-page: - 20 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
 
 <!-- tableau id=p020-t119 pages=20 -->
-Postes pourvus au Capes 2017
+- **Titre** : Postes pourvus au Capes 2017
 
 | Sections et options | Postes | Admis | Écart |
 | --- | --- | --- | --- |
@@ -1010,9 +1013,9 @@ Postes pourvus au Capes 2017
 | Sciences de la vie et de la Terre | 424 | 424 | 0 |
 | Sciences économiques et sociales | 113 | 113 | 0 |
 | Tahitien | 1 | 1 | 0 |
-<!-- /tableau -->
 
-Source : ministère de l’éducation nationale
+- **Source** : ministère de l’éducation nationale
+<!-- /tableau -->
 
 Comme le montre le tableau ci-dessous, les faibles rendements aux concours de recrutements dans certaines disciplines nécessitent d’avoir recours à des personnels contractuels.
 
@@ -1022,7 +1025,7 @@ Comme le montre le tableau ci-dessous, les faibles rendements aux concours de re
 Principales disciplines de recrutement de contractuels
 
 <!-- tableau id=p021-t132 pages=21 -->
-(année 2016-2017)
+- **Titre** : (année 2016-2017)
 
 | Discipline de l’enseignement général et technologique | ETPA | Discipline de l’enseignement professionnel | ETPA |
 | --- | --- | --- | --- |
@@ -1046,9 +1049,9 @@ Principales disciplines de recrutement de contractuels
 | Eco Et Gest. Option Comm, Org, Grh | 275,53 | Horticulture | 162,33 |
 | Eco-Gest. Option Marketing | 271,78 | Hôtellerie Opt techniques culinaires | 146,79 |
 | Italien | 162,61 | Génie électrique : électronique | 134,92 |
-<!-- /tableau -->
 
-Source : réponse au questionnaire budgétaire
+- **Source** : réponse au questionnaire budgétaire
+<!-- /tableau -->
 
 Or, comme le notaient l’inspection générale de l’éducation et l’inspection générale de l’administration de l’éducation nationale et de la recherche dans un rapport de 20141, le recours accru aux personnels contractuels présente d’importantes limites : lacunes du processus de recrutement, pouvant se limiter à un simple entretien téléphonique, faiblesse voire absence de formation des enseignants recrutés, inadéquation des profils aux disciplines, etc.
 
@@ -1082,8 +1085,9 @@ Au total, les schémas d’emplois des programmes 140 « Enseignement scolaire p
 
 Le plafond d’emplois de la mission « Enseignement scolaire » devrait ainsi progresser de 14 223 ETPT par rapport à 2017. Cette hausse sera principalement portée par l’extension en année pleine du schéma d’emplois 2017, à hauteur de + 7 871 ETPT, ainsi que par une mesure de périmètre, 6 400 ETPT résultant de la transformation de contrats aidés en contrats d’accompagnement d’élèves en situation de handicap (AESH).
 
-<!-- tableau id=p023-t287 pages=23 unite="(en ETPT)" -->
-Évolution du plafond d’emplois
+<!-- tableau id=p023-t287 pages=23 -->
+- **Titre** : Évolution du plafond d’emplois
+- **Unité** : (en ETPT)
 
 | Catégorie d’emplois | Plafond autorisé pour 2017 | Effet des mesures de périmètre pour 2018 | Effet des mesures de transfert pour 2018 | Effet des corrections techniques pour 2018 | Impact des schémas d’emplois pour 2018 | dont extension en année pleine des schémas d'emplois 2017 sur 2018 | dont impact des schémas d'emplois 2018 sur 2018 | Plafond demandé pour 2018 | Évolution 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,9 +1126,9 @@ Le plafond d’emplois de la mission « Enseignement scolaire » devrait ainsi p
 | Enseignants | 12747 |  |  |  | 80 | 91 | -11 | 12827 | 80 |
 | Total 143 | 15 274 |  |  |  | 81 | 97 | -16 | 15 355 | 81 |
 | Total mission | 1 022 853 | 6 400 | -36 | 4 | 7 855 | 7 871 | -16 | 1 037 076 | 14 223 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: - 24 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
@@ -1140,16 +1144,15 @@ Votre rapporteur spécial ne peut par conséquent qu’approuver les mesures mis
 Ainsi, en 2018, seul le programme 140 « Enseignement scolaire public du premier degré » bénéficiera de créations de postes. La diminution du nombre d’élèves prévue dans les années à venir devra permettre, à effectifs quasi constants, de poursuivre cet effort de rééquilibrage.
 
 <!-- tableau id=p024-t449 pages=24 -->
-Évolution des effectifs d’élèves du premier degré
+- **Titre** : Évolution des effectifs d’élèves du premier degré
 
 | 2018 | 2019 | 2020 |
 | --- | --- | --- |
 | - 30 100 | - 53 500 | - 39 800 |
+
+- **Champ** : écoles publiques et privées (sous et hors contrat)
+- **Source** : réponse au questionnaire budgétaire
 <!-- /tableau -->
-
-Champ : écoles publiques et privées (sous et hors contrat)
-
-Source : réponse au questionnaire budgétaire
 
 Par ailleurs, les crédits du programme 140 progresseront de 2,3 % en AE comme en CP, alors que ceux du programme 141 n’augmenteront que de 0,9 %.
 
@@ -1163,7 +1166,7 @@ Entre 1980 et 2016, la DIE a été multipliée par cinq en euros courants, passa
 <!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 25 - -->
 
 <!-- tableau id=p025-t119 pages=25 -->
-Évolution de la dépense intérieure d’éducation
+- **Titre** : Évolution de la dépense intérieure d’éducation
 
 |  | 1980 | 2000 | 2014 | 2015 | 2016p** |
 | --- | --- | --- | --- | --- | --- |
@@ -1174,25 +1177,25 @@ Entre 1980 et 2016, la DIE a été multipliée par cinq en euros courants, passa
 | › Dépense moyenne par élève |  |  |  |  |  |
 | › aux prix courants (en €) | 1 810 | 6 250 | 8 370 | 8 410 | 8 480 |
 | › aux prix 2016 (en €) | 4 720 | 7 830 | 8 500 | 8 440 | 8 480 |
-<!-- /tableau -->
 
-Source : réponse au questionnaire budgétaire
+- **Source** : réponse au questionnaire budgétaire
+<!-- /tableau -->
 
 La loi de refondation de l’école de la République se fixait pour objectif une priorité accordée au premier degré. Or, comme le montre le tableau ci-dessous, force est de constater que, malgré une progression de la dépense en faveur du premier degré, celle-ci demeure très significativement inférieure à celle consacrée au second degré et à l’enseignement supérieur.
 
 En 2016, la dépense par élève atteignait ainsi 6 300 euros dans le premier degré (6 230 euros en 2014), contre 9 720 dans le second degré (9 700 euros en 2014) et 11 510 euros dans le supérieur (11 930 euros en 2014).
 
 <!-- tableau id=p025-t558 pages=25 -->
-Répartition de la dépense intérieure d’éducation par niveau d’enseignement
+- **Titre** : Répartition de la dépense intérieure d’éducation par niveau d’enseignement
 
 |  | Primaire › Total Md€ | Primaire › par élève (€) | Secondaire › Total Md€ | Secondaire › par élève (€) | Supérieur › Total Md€ | Supérieur › par élève (€) | Total › Total Md€ | Total › par élève (€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2014 | 42,6 | 6 230 | 58,2 | 9 700 | 30,2 | 11 930 | 131,1 | 8 500 |
 | 2015 | 42,9 | 6 250 | 58 | 9 650 | 30 | 11 640 | 130,9 | 8 440 |
 | 2016p* | 43,3 | 6 300 | 58,7 | 9 720 | 30,3 | 11 510 | 132,4 | 8 480 |
-<!-- /tableau -->
 
-Source : réponse au questionnaire budgétaire
+- **Source** : réponse au questionnaire budgétaire
+<!-- /tableau -->
 
 Au niveau international, si la dépense par élève du premier degré de la France se situe au-dessous de la moyenne de l’OCDE, avec, en 2014, une dépense s’élevant à 7 400 PPA dollars (parité de pouvoir d’achat) contre 8 730 PPA dollars en moyenne, sa dépense par élève du second degré est supérieure à la moyenne (11 820 PPA dollars contre 10 090 PPA dollars), en particulier dans le second cycle du secondaire (lycée).
 
@@ -1229,16 +1232,16 @@ L’indicateur 2.2 du programme 140 « Enseignement scolaire public du premier d
 Écarts de taux d’encadrement à l’école primaire entre éducation prioritaire (EP) et
 
 <!-- tableau id=p027-t547 pages=27 -->
-hors EP et proportion d’enseignants avec 5 ans et plus d’ancienneté en EP
+- **Titre** : hors EP et proportion d’enseignants avec 5 ans et plus d’ancienneté en EP
 
 |  | Unité | 2015 › Réalisation | 2016 › Réalisation | 2017 › Prévision PAP 2017 | 2017 › Prévision actualisée | 2018 › Prévision | 2020 › Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | écart entre REP+ et hors REP+/REP | élèves par classe | - 1,47 | - 1,56 | - 2 | - 3,7 | - 3,7 | - 5,5 |
 | écart entre REP et hors REP+/REP | élèves par classe | - 1,23 | - 1,32 | - 1,5 | - 1,3 | - 3,6 | - 5,4 |
 | Proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire | % | 35,6 | 35,1 | 38,5 | 38,5 | 39 | 40 |
-<!-- /tableau -->
 
-Source : projet annuel de performances pour 2018
+- **Source** : projet annuel de performances pour 2018
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: - 28 - PROJET DE LOI DE FINANCES POUR 2018 MISSION « ENSEIGNEMENT SCOLAIRE » -->
@@ -1305,7 +1308,7 @@ Par ailleurs, la proportion d’élèves qui maîtrisaient les deux compétences
 Proportion d’élèves de sixième qui maîtrisent les compétences 1 et 3
 
 <!-- tableau id=p031-t132 pages=31 -->
-du socle commun en vigueur en novembre 2015
+- **Titre** : du socle commun en vigueur en novembre 2015
 
 | En compétence 1, environ 82,1 % des élèves de début de 6e maî trisent les éléments suivants : | En compétence 1, environ 82,1 % des élèves de début de 6e maî trisent les éléments suivants : | En compétence 1, environ 82,1 % des élèves de début de 6e maî trisent les éléments suivants : |
 | --- | --- | --- |
@@ -1318,9 +1321,9 @@ du socle commun en vigueur en novembre 2015
 | ›› Organisation et gestion de données |  | Lire, interpréter tableaux et graphiques, résoudre un problème mettant en jeu une situation de proportionnalité simple. |
 | ›› Culture scientifique et technologique |  | Maîtriser des connaissances dans divers domaines scientifiques (le ciel et la Terre, la matière, l’énergie, l’unité et la diversité du vivant, le fonctionnement du vivant, le fonctionnement du corps humain et la santé, les êtres vivants dans leur environnement, les objets techniques, environnement et développement durable). |
 |  | 69,3% Compétence 1 Compétence 3 Ensemble 82,1% 71,6% Garçons 78,4% 71,9% Filles 86,0% 71,2% « À l’heure » 87,8% 77,8% En retard 48,1% 33,9% Secteur public 80,4% 69,3% Secteur public hors EP 83,2% 73,1% REP PLUS 59,8% 44,0% REP 71,8% 56,2% Secteur privé 89,0% 80,4% |  |
-<!-- /tableau -->
 
-Source : réponses au questionnaire budgétaire
+- **Source** : réponses au questionnaire budgétaire
+<!-- /tableau -->
 
 Or ces écarts liés à des déterminismes sociaux se retrouvent dans le second degré. L’édition 2015 de Pisa (programme international pour le suivi des acquis des élèves), qui vise à évaluer dans quelle mesure les jeunes de 15 ans sont « préparés à relever les défis de la société de connaissance », souligne ainsi que parmi les pays de l’OCDE, la France est le pays où les résultats sont le plus fortement corrélés avec le niveau socio-économique et culturel des parents.
 
@@ -1743,8 +1746,9 @@ Le programme 214 « Soutien de la politique de l’éducation nationale » est �
 <!-- p. 43 -->
 <!-- entete-page: II. LES OBSERVATIONS DU RAPPORTEUR SPÉCIAL - 43 - -->
 
-<!-- tableau id=p043-t137 pages=43 unite="(en milliers d’euros et en ETPT)" -->
-Évolution des crédits et des effectifs des opérateurs
+<!-- tableau id=p043-t137 pages=43 -->
+- **Titre** : Évolution des crédits et des effectifs des opérateurs
+- **Unité** : (en milliers d’euros et en ETPT)
 
 |  | 2016 › Subvention pour charge de service public | 2016 › ETPT | LFI 2017 › Subvention pour charge de service public | LFI 2017 › Évolution (en valeur) | LFI 2017 › Évolution (en %) | LFI 2017 › ETPT | LFI 2017 › Évolution (en valeur) | LFI 2017 › Évolution (en %) | PLF 2018 › Subvention pour charge de service public | PLF 2018 › Évolution (en valeur) | PLF 2018 › Évolution (en %) | PLF 2018 › ETPT | PLF 2018 › Évolution (en valeur) | PLF 2018 › Évolution (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1771,9 +1775,9 @@ Le programme 214 « Soutien de la politique de l’éducation nationale » est �
 | + |  | 1 581 |  |  |  | 1 702 | 121 | 7,7% |  |  |  | 1 682 | -20 | -1,2% |
 | dont P. 214 | 91 010 |  | 90 057 | -953 | -1,0% |  |  |  | 89 655 | -402 | -0,4% |  |  |  |
 | Total | 158 374 | 4 559 | 158 330 | -44 | 0,0% | 4 796 | 237 | 5,2% | 160 739 | 2 409 | 1,5% | 4 788 | -8 | -0,2% |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 En 2018, le montant des subventions pour charges de service public versées aux opérateurs s’élèvera à 160,7 millions d’euros, en augmentation de 2,4 millions d’euros par rapport à 2017.
 
@@ -2248,10 +2252,8 @@ Réunie à nouveau le jeudi 23 novembre 2017, sous la présidence de M. Vincent 
 <!-- p. 75 -->
 <!-- entete-page: ANNEXE - 75 - -->
 
-# ANNEXE
-
 <!-- tableau id=p075-t122 pages=75 -->
-ANNEXE
+- **Titre** : ANNEXE
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

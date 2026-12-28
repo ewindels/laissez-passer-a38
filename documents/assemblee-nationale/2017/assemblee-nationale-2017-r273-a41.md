@@ -294,8 +294,9 @@ Le programme Inclusion sociale et protection des personnes soutient des actions 
 <!-- p. 12 -->
 <!-- entete-page: — 12 — -->
 
-<!-- tableau id=p012-t093 pages=12 unite="(en millions euros)" -->
-ÉVOLUTION DES CRÉDITS DU PROGRAMME 304
+<!-- tableau id=p012-t093 pages=12 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 304
+- **Unité** : (en millions euros)
 
 |  | LFI 2017 | PLF 2018 | Variation (en %) |
 | --- | --- | --- | --- |
@@ -391,17 +392,18 @@ CRÉDITS DU HANDICAP
 
 Le tableau suivant retrace les dépenses qui entrent dans le champ de ce programme.
 
-<!-- tableau id=p016-t422 pages=16 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DE PAIEMENT DU PROGRAMME 157
+<!-- tableau id=p016-t422 pages=16 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DE PAIEMENT DU PROGRAMME 157
+- **Unité** : (en millions d’euros)
 
 | Action | Intitulé de l’action | LFI 2017 | PLF 2018 | Variation |
 | --- | --- | --- | --- | --- |
 | 12 | Allocations et aides en faveur des personnes handicapées | 10 577,68 | 11 317,45 | \+ 7 % |
 | 13 | Pilotage du programme et animation des politiques inclusives | 28,44 | 23,84 | – 16,2 % |
 | Total |  | 10 606,03 | 11 341,29 | \+ 6,9 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après les documents budgétaires.
+- **Source** : commission des finances d’après les documents budgétaires.
+<!-- /tableau -->
 
 La politique mise en œuvre dans le champ du handicap est loin de se résumer aux crédits inscrits dans ce programme 157 Handicap et dépendance. Le programme de qualité et d’efficience « invalidité et dispositifs gérés par la CNSA » annexé au projet de loi de financement de la sécurité sociale pour 2018 retrace les dépenses de l’État, de la Caisse nationale de solidarité pour l’autonomie (CNSA), des branches maladie et famille de la sécurité sociale, des départements et des fonds AGEFIPH (association de gestion du fonds pour l’insertion des personnes handicapées) et FIPHFP (fonds pour l’insertion des personnes handicapées dans la fonction publique) (2). Le secrétariat d’État chargé des personnes handicapées, placé auprès du Premier ministre, bénéficie d’une position interministérielle, permettant de valoriser la transversalité de cette politique.
 
@@ -464,8 +466,9 @@ Votre Rapporteure spéciale tient également à souligner que la féminisation d
 
 Néanmoins, malgré cette avancée, votre Rapporteure constate qu’il reste beaucoup à faire, tant en matière de parité dans les représentations, qu’en matière d’égalité salariale ou de lutte contre les violences. Compte tenu des enjeux, la qualification de « grande cause du quinquennat » est tout à fait justifiée.
 
-<!-- tableau id=p019-t600 pages=19 unite="(en euros)" -->
-ÉVOLUTION DES AE ET CP DEMANDÉS SUR LE PROGRAMME 137
+<!-- tableau id=p019-t600 pages=19 -->
+- **Titre** : ÉVOLUTION DES AE ET CP DEMANDÉS SUR LE PROGRAMME 137
+- **Unité** : (en euros)
 
 |  | LFI 2017 | PLF 2018 | Variation (%) |
 | --- | --- | --- | --- |
@@ -474,9 +477,9 @@ Néanmoins, malgré cette avancée, votre Rapporteure constate qu’il reste bea
 | Action 13 – Soutien du programme égalité entre les femmes et les hommes | 1,0 | 1,5 | \+ 50 |
 | Action 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | 6,8 | 5,0 | – 26,5 |
 | Total | 29,8 | 29,9 | \+ 0,3 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires.
+- **Source** : commission des finances, d’après les documents budgétaires.
+<!-- /tableau -->
 
 (1) Au 29 octobre 2018, 226 femmes siègent à l’Assemblée nationale, alors qu’elles n’étaient que 151 lors de la législature précédente.
 
@@ -489,8 +492,9 @@ Les crédits de fonctionnement et de masse salariale du secrétariat d’État s
 
 Les dotations des actions 11 et 12 du programme 137 sont essentiellement destinées à soutenir des associations œuvrant dans le champ du secrétariat d’État.
 
-<!-- tableau id=p020-t347 pages=20 unite="(en euros)" -->
-PROGRAMMATION DES SUBVENTIONS NATIONALES POUR 2017
+<!-- tableau id=p020-t347 pages=20 -->
+- **Titre** : PROGRAMMATION DES SUBVENTIONS NATIONALES POUR 2017
+- **Unité** : (en euros)
 
 | Associations financée | Montant de subvention 2017 | Nature de la subvention |
 | --- | --- | --- |
@@ -536,9 +540,9 @@ PROGRAMMATION DES SUBVENTIONS NATIONALES POUR 2017
 | Mouvement du nid | 150 000 | CPO 2016-2018 |
 | Total action 15 | 515 000 | - |
 | TOTAL | 4 457 300 | - |
-<!-- /tableau -->
 
-Source : secrétariat d’Etat chargé de l’égalité entre les femmes et les hommes.
+- **Source** : secrétariat d’Etat chargé de l’égalité entre les femmes et les hommes.
+<!-- /tableau -->
 
 Pour 2018, 2,1 millions d’euros sont destinés à soutenir des actions en faveur de la mixité professionnelle (élargir les choix professionnels des jeunes filles, promouvoir l’accès des femmes et des hommes aux secteurs d’activité peu mixtes) et de l’entrepreneuriat féminin. 1,6 million d’euros visent à soutenir les centres d’information sur les droits des femmes et des familles (CIDFF) et les associations œuvrant en faveur de la mixité professionnelle, politique, sociale, culturelle et sportive.
 
@@ -593,8 +597,9 @@ programme, que la Rapporteure spéciale a rencontrée, les synergies ont permis 
 
 Désormais, hors subventions aux agences régionales de santé (595 millions d’euros) et crédits du titre 2 (730,4 millions d’euros), les possibilités de diminution des moyens sont modestes sur les 192 millions d’euros de dépenses de fonctionnement. Si l’on comprend la volonté d’économie budgétaire, cette dynamique de mutualisation rend également la gestion complexe.
 
-<!-- tableau id=p024-t273 pages=24 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DE PAIEMENT DU PROGRAMME 124
+<!-- tableau id=p024-t273 pages=24 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DE PAIEMENT DU PROGRAMME 124
+- **Unité** : (en millions d’euros)
 
 | Intitulé de l’action | 2013 | 2014 | 2015 | 2016 | LFI 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -613,9 +618,9 @@ Désormais, hors subventions aux agences régionales de santé (595 millions d�
 | 22 - Personnels transversaux et de soutien | 129,44 | 131,46 | 123,99 | 127,75 | 121,53 | 132,19 |
 | 23 - Autres dépenses de personnel | 23,53 | 20,44 | 19,57 | 23,42 | 24,34 | 23,01 |
 | Total | 1 506,86 | 1 511,87 | 1 493,22 | 1 477,81 | 1 507,81 | 1 517,90 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires.
+- **Source** : commission des finances, d’après les documents budgétaires.
+<!-- /tableau -->
 
 L’augmentation des crédits de la mission pour 2018 résulte d’une mesure de périmètre : un transfert de 24,7 millions d’euros en AE et de 36,8 millions d’euros en CP provient du programme 155 Conception, gestion et évaluation des politiques de l’emploi et du travail, regroupant les dépenses de fonctionnement courant, bureautique, informatique et projets de maintenance du ministère chargé du travail. Chaque année depuis 2014, le ministère du budget autorise un transfert en gestion du programme 155 à destination du programme 124 pour permettre cette mutualisation. Ainsi, les dépenses budgétées sur le programme 155 en loi de finances initiale sont traduites en exécution sur le programme 124 en loi de règlement. Compte tenu de ces difficultés de gestion, il a été décidé de pérenniser cette pratique par un transfert en base dès le projet de loi de finances.
 
@@ -627,7 +632,7 @@ L’augmentation des crédits de la mission pour 2018 résulte d’une mesure de
 Le plafond d’emplois est fixé à 9 938 ETPT, soit une baisse de 287 ETPT par rapport à la loi de finances initiale pour 2018 (1). Les crédits de titre 2 s’élèvent à 730,4 millions d’euros pour 2018, soit près de 13 millions d’euros de moins qu’en 2017. Or l’exécution est très largement contrainte, puisqu’en 2016, 99,9 % des crédits de titre 2 ont été exécutés.
 
 <!-- tableau id=p025-t284 pages=25 -->
-ÉVOLUTION DES PLAFONDS D’EMPLOIS PAR ACTION
+- **Titre** : ÉVOLUTION DES PLAFONDS D’EMPLOIS PAR ACTION
 
 |  | PLF 2017 | PLF 2018 | Variation |
 | --- | --- | --- | --- |
@@ -637,9 +642,9 @@ Le plafond d’emplois est fixé à 9 938 ETPT, soit une baisse de 287 ETPT par 
 | 21 - Personnel mettant en œuvre les politiques de la ville, du logement et de l’hébergement | 618 | 758 | \+ 140 |
 | 22 - Personnels transversaux et de soutien | 1 659 | 1 887 | \+ 228 |
 | Total | 10 225 | 9 938 | – 287 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires.
+- **Source** : commission des finances, d’après les documents budgétaires.
+<!-- /tableau -->
 
 Sans révision des missions, il est difficile de rendre soutenable une telle trajectoire.
 
@@ -656,8 +661,9 @@ En exécution 2017, les ARS se sont vues notifier une annulation de 39 millions 
 <!-- p. 26 -->
 <!-- entete-page: — 26 — -->
 
-<!-- tableau id=p026-t096 pages=26 unite="(en millions d’euros)" -->
-RECETTES DE FONCTIONNEMENT DES ARS
+<!-- tableau id=p026-t096 pages=26 -->
+- **Titre** : RECETTES DE FONCTIONNEMENT DES ARS
+- **Unité** : (en millions d’euros)
 
 |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -665,9 +671,9 @@ RECETTES DE FONCTIONNEMENT DES ARS
 | Contribution de l’assurance maladie | 162 | 164 | 163,5 | 163,5 |
 | Ressources propres | 5,6 | 6,2 | 7,7 | 6,4 |
 | Total | 760,5 | 772,8 | 769,6 | 774,2 |
-<!-- /tableau -->
 
-Source : réponse au questionnaire budgétaire.
+- **Source** : réponse au questionnaire budgétaire.
+<!-- /tableau -->
 
 Les ARS bénéficient de quelques crédits d’intervention, notamment de la CNSA. Le projet de loi de financement de la sécurité sociale pour 2018 prévoit ainsi une contribution à hauteur de 131,7 millions d’euros pour financer spécifiquement les groupements d’entraide mutuelle dans le cadre du plan Santé mentale et les maisons pour l’intégration et l’autonomie des malades d’Alzheimer. Ces crédits fléchés se décaissent assez mal et font grossir le fonds de roulement alors qu’ils ne peuvent pas financer le fonctionnement courant.
 
@@ -907,7 +913,7 @@ Les dépenses d’AAH connaissent une très forte dynamique. Leur montant total 
 ÉVOLUTION DU NOMBRE DE BÉNÉFICIAIRES DE L’AAH ET DES CRÉDITS
 
 <!-- tableau id=p038-t308 pages=38 -->
-CORRESPONDANTS
+- **Titre** : CORRESPONDANTS
 
 | Années | Nombre de bénéficiaires (au 31/12) | Montant moyen de l’allocation | Dépenses effectives |
 | --- | --- | --- | --- |
@@ -923,9 +929,9 @@ CORRESPONDANTS
 | 2016 | 1 089 300 | 666 € | 9 051,7 |
 | 2017 | 1 113 000 | 675 € | 9 032,06 (PLF 2017) |
 | 2018 | nc | nc | 9 734,83 (PLF 2018) |
-<!-- /tableau -->
 
-Source : ministère des solidarités et de la santé et documents budgétaires.
+- **Source** : ministère des solidarités et de la santé et documents budgétaires.
+<!-- /tableau -->
 
 Cette évolution résulte de deux facteurs : l’augmentation du nombre de bénéficiaires (+ 19 % entre 2010 et 2016) et du montant moyen de la prestation (+ 17 % sur la même période).
 
@@ -1003,7 +1009,7 @@ Le montant et les modalités de calcul de la prestation sont favorables par rapp
 Les ressources prises en compte sont l’ensemble des revenus nets catégoriels N-2 de la personne en situation de handicap et de son/sa conjoint/e. Les plafonds de ressources correspondent au montant de la prestation à taux plein, soit, depuis le 1er avril 2017, 810,89 euros pour une personne seule et 1 621,78 euros pour un couple. Ces plafonds sont majorés de 405,45 euros par enfant à charge.
 
 <!-- tableau id=p041-t478 pages=41 -->
-PLAFOND DE RESSOURCES POUR BÉNÉFICIER DE L’AAH
+- **Titre** : PLAFOND DE RESSOURCES POUR BÉNÉFICIER DE L’AAH
 
 | Nombre d’enfants à charge | Personne seule | En couple |
 | --- | --- | --- |
@@ -1029,17 +1035,18 @@ Ainsi, en novembre 2019, la formule de calcul de l’AAH serait la suivante : AA
 
 La modification des conditions d’obtention de l’AAH pour un couple intervenant au même moment que la revalorisation de l’allocation, le nombre de perdants serait limité.
 
-<!-- tableau id=p042-t290 pages=42 unite="(en euros)" -->
-MODIFICATION DU TAUX DE PLAFOND DE RESSOURCES POUR UN COUPLE
+<!-- tableau id=p042-t290 pages=42 -->
+- **Titre** : MODIFICATION DU TAUX DE PLAFOND DE RESSOURCES POUR UN COUPLE
+- **Unité** : (en euros)
 
 |  | Montant de l’AAH à taux plein | Taux de plafond pour un couple | Montant plafond pour un couple |
 | --- | --- | --- | --- |
 | Situation actuelle | 810,89 | 2 | 1 621,78 |
 | Modifications pour 2018 (1er novembre) | 860 | 1,9 | 1 634 |
 | Modifications pour 2019 | 900 | 1,8 | 1 620 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Compte tenu de la revalorisation de l’allocation pour 2018, la modification du plafond pour un couple ne fera pas de perdants puisqu’elle devrait être mise en œuvre par voie réglementaire au même moment. En revanche, la revalorisation prévue pour 2019 étant moins importante, la modification du plafond aurait des conséquences pour les bénéficiaires. D’après les éléments transmis à votre Rapporteure spéciale, sur les 1,1 million d’allocataires de l’AAH, 76 000 ménages pourraient perdre 1 à 2 euros par allocation, en tenant compte à la fois des revalorisations et des modifications du calcul pour un couple en 2019. Aussi, certains ménages qui seraient rendus éligibles à l’allocation en 2018 pourraient en perdre le bénéfice en 2019 ; d’autres verraient leur prestation augmenter pour un an puis retomber en dessous du niveau actuel.
 
@@ -1155,8 +1162,9 @@ Cette dotation permet de financer les mesures de protection. La détermination d
 
 des services mandataires par le total de points. Le nombre de points correspond à la charge de travail des services mandataires.
 
-<!-- tableau id=p049-t139 pages=49 unite="(en millions d’euros)" -->
-COÛT GLOBAL DU DISPOSITIF
+<!-- tableau id=p049-t139 pages=49 -->
+- **Titre** : COÛT GLOBAL DU DISPOSITIF
+- **Unité** : (en millions d’euros)
 
 | Nombre de mesures | Avant la réforme › 2006 › 304 01 | Avant la réforme › 2007 › 325 59 | Avant la réforme › 2008 › 344 39 | Dispositif réformé › 2009 › 351 29 | Dispositif réformé › 2010 › 356 93 | Dispositif réformé › 2011 › 366 70 | Dispositif réformé › 2012 › 378 66 | Dispositif réformé › 2013 › 392 47 | Dispositif réformé › 2014 › 407 37 | Dispositif réformé › 2015 › 420 87 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,9 +1178,9 @@ COÛT GLOBAL DU DISPOSITIF
 | › Conseils dép. | 17,9 | 19,6 | 21,9 | 5,8 | 5,7 | 4,1 | 4,0 | 3,0 | 1,7 | 1,7 |
 | Part du financement public | 84 % | 83 % | 82 % | 80 % | 80 % | 81 % | 80 % | 80 % | 79 % | 80 % |
 | Coût moyen (en euros) | 1 400 | 1 447 | 1 476 | 1 771 | 1 827 | 1 819 | 1 834 | 1 828 | 1 840 | 1 852 |
-<!-- /tableau -->
 
-Source : ministère des affaires sociales et de la santé, direction générale de la cohésion sociale, cité par la Cour des comptes dans son rapport.
+- **Source** : ministère des affaires sociales et de la santé, direction générale de la cohésion sociale, cité par la Cour des comptes dans son rapport.
+<!-- /tableau -->
 
 Le montant total des crédits inscrits pour l’action 16 Protection juridique des majeurs s’élève à 647,2 millions d’euros dans le projet de loi de finances pour 2018, en légère baisse par rapport à 2017 malgré l’augmentation du nombre de majeurs protégés.
 
@@ -1183,7 +1191,7 @@ B.  LA MODIFICATION DES BARÈMES PRÉVUE POUR 2018
 Le financement du dispositif professionnel des majeurs protégés est assuré en grande partie par une participation des majeurs, calculé selon un barème progressif établi en fonction de leurs ressources. Les populations les plus fragiles, dont le niveau de ressources est inférieur ou égal à celui de l’AAH, sont exonérées. En outre, conformément à la décision du Conseil d’État de février 2011, la participation de la personne ne peut pas excéder le coût de sa mesure ; des tarifs plafonds de participation sont donc fixés.
 
 <!-- tableau id=p049-t700 pages=49 -->
-BARÈME DE PRISE EN CHARGE DES MESURES DE PROTECTION PAR LES MAJEURS
+- **Titre** : BARÈME DE PRISE EN CHARGE DES MESURES DE PROTECTION PAR LES MAJEURS
 
 | Tranches de revenus | Barème actuel |
 | --- | --- |

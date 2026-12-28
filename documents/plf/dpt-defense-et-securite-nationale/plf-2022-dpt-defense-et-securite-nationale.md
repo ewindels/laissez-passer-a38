@@ -245,7 +245,7 @@ OBJECTIF P178-10022 : Assurer la fonction stratégique intervention
 ## INDICATEUR P178-170-169
 
 <!-- tableau id=p012-t419 pages=12 -->
-Niveau de réalisation des activités et de l'entraînement (du point de vue du citoyen)
+- **Titre** : Niveau de réalisation des activités et de l'entraînement (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -339,7 +339,7 @@ Cyber : l’activité de préparation opérationnelle des entraînements cyber d
 ## INDICATEUR P178-170-168
 
 <!-- tableau id=p014-t418 pages=14 -->
-Disponibilité des matériels par rapport aux exigences des contrats opérationnels (du point de vue du citoyen)
+- **Titre** : Disponibilité des matériels par rapport aux exigences des contrats opérationnels (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -452,7 +452,7 @@ L’évolution de la prévision 2021 des systèmes de défense sol-air résulte 
 ## INDICATEUR P146-200-3286
 
 <!-- tableau id=p017-t245 pages=17 -->
-Taux de réalisation des équipements (du point de vue du citoyen)
+- **Titre** : Taux de réalisation des équipements (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,7 +494,7 @@ Le management des risques du programme 146 passe par un contrôle systématique 
 ## INDICATEUR P178-179-179
 
 <!-- tableau id=p018-t248 pages=18 -->
-Coût de la fonction maintien en condition opérationnelle par milieu (du point de vue du contribuable)
+- **Titre** : Coût de la fonction maintien en condition opérationnelle par milieu (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,7 +573,7 @@ La maîtrise du coût à l’heure de vol dans la durée sur le périmètre du M
 ## INDICATEUR P191-691-690
 
 <!-- tableau id=p019-t615 pages=19 -->
-Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées (du point de vue du citoyen)
+- **Titre** : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,7 +608,7 @@ En ce qui concerne la prévision 2022, elle reflète la poursuite du recentrage 
 ## INDICATEUR P144-2033-2033
 
 <!-- tableau id=p020-t284 pages=20 -->
-Taux de progression des technologies spécifiques nécessaires à la défense (du point de vue du citoyen)
+- **Titre** : Taux de progression des technologies spécifiques nécessaires à la défense (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -649,7 +649,7 @@ La prévision fixée pour 2022 (80 %) prend en compte le fait que les études am
 ## INDICATEUR P144-2030-3013
 
 <!-- tableau id=p021-t449 pages=21 -->
-Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits (du point de vue du citoyen)
+- **Titre** : Taux des sites du domaine militaire et des sites industriels et économiques liés à la défense inspectés dans les délais prescrits (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,7 +688,7 @@ De plus, après avoir augmenté les effectifs d’inspecteurs entre 2016 et 2020
 ## INDICATEUR P178-11022-11305
 
 <!-- tableau id=p022-t226 pages=22 -->
-Taux de satisfaction de la fonction stratégique connaissance - anticipation (du point de vue du citoyen)
+- **Titre** : Taux de satisfaction de la fonction stratégique connaissance - anticipation (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -742,7 +742,7 @@ La mission de la direction du renseignement militaire est de satisfaire les beso
 ## INDICATEUR P178-176-11309
 
 <!-- tableau id=p023-t387 pages=23 -->
-Efficacité du pré-positionnement des forces (du point de vue du citoyen)
+- **Titre** : Efficacité du pré-positionnement des forces (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,7 +786,7 @@ L’atteinte de la cible initialement prévue en 2020 (98 %) et remise en cause
 ## INDICATEUR P144-2035-2037
 
 <!-- tableau id=p024-t237 pages=24 -->
-Délai de traitement des dossiers d'exportation de matériels de guerre (du point de vue de l'usager)
+- **Titre** : Délai de traitement des dossiers d'exportation de matériels de guerre (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -825,7 +825,7 @@ La question des délais de traitement reste sous surveillance mais ne fait plus 
 ## INDICATEUR P178-171-11308
 
 <!-- tableau id=p025-t419 pages=25 -->
-Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection (du point de vue du citoyen)
+- **Titre** : Taux de satisfaction des contrats opérationnels permettant d'assurer la fonction stratégique de protection (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,7 +909,7 @@ La disponibilité technique, la seule mesurée à ce jour, demeure à un niveau 
 ## INDICATEUR P105-7-11541
 
 <!-- tableau id=p027-t158 pages=27 -->
-Veiller à la sécurité des Français à l'étranger (du point de vue du citoyen)
+- **Titre** : Veiller à la sécurité des Français à l'étranger (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,7 +974,7 @@ Le retour d’expérience a incité le CDCS à s’engager dans une réflexion d
 ## INDICATEUR P205-857-860
 
 <!-- tableau id=p028-t455 pages=28 -->
-Contrôle des navires (du point de vue du citoyen)
+- **Titre** : Contrôle des navires (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,7 +1006,7 @@ Pour la cible 1.3-b, le taux 2018 est de 10/628, soit 10 transmissions au parque
 ## INDICATEUR P152-2208-2208
 
 <!-- tableau id=p029-t237 pages=29 -->
-Engagement des forces mobiles (du point de vue du citoyen)
+- **Titre** : Engagement des forces mobiles (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1058,7 +1058,7 @@ L’analyse de 2021 permettra d’identifier les secteurs à privilégier pour 2
 ## INDICATEUR P161-11332-12609
 
 <!-- tableau id=p030-t238 pages=30 -->
-Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD) (du point de vue de l'usager)
+- **Titre** : Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD) (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1110,7 +1110,7 @@ Sur le premier semestre, les résultats sont conformes aux objectifs.
 ## INDICATEUR P129-3581-4372
 
 <!-- tableau id=p031-t222 pages=31 -->
-Niveau de sécurité des systèmes d'information de l'État (du point de vue de l'usager)
+- **Titre** : Niveau de sécurité des systèmes d'information de l'État (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1197,7 +1197,7 @@ Ce taux tient compte du déploiement planifié ou non de nouveaux équipements (
 ## INDICATEUR P178-10022-10044
 
 <!-- tableau id=p034-t425 pages=34 -->
-Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France (du point de vue du citoyen)
+- **Titre** : Capacité des armées à intervenir dans une situation mettant en jeu la sécurité de la France (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1293,7 +1293,7 @@ Son remplacement dans le cadre du programme Descartes fait l'objet d’un suivi 
 ## INDICATEUR P178-10022-164
 
 <!-- tableau id=p036-t298 pages=36 -->
-Capacité à réaliser les contrats opérationnels permettant de gérer les crises (du point de vue du citoyen)
+- **Titre** : Capacité à réaliser les contrats opérationnels permettant de gérer les crises (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1479,10 +1479,8 @@ La prévision globale affichée de 99 % répond au niveau de disponibilité req
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p042-t269 pages=42 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1564,10 +1562,8 @@ Créé en 2021, le service de vigilance et de protection contre les ingérences 
 
 Dans le domaine des enseignements de défense et de sécurité, le secrétaire général de la défense et de la sécurité nationale assure, par délégation du Premier ministre, la tutelle de l’Institut des hautes études de défense nationale (IHEDN).
 
-## P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
-
 <!-- tableau id=p044-t451 pages=44 -->
-P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
+- **Titre** : P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,10 +1686,8 @@ Pour sa part, la subvention pour charges de service public de l’INI est porté
 <!-- p. 48 -->
 <!-- entete-page: 48 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
-
 <!-- tableau id=p048-t152 pages=48 -->
-P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
+- **Titre** : P144 ENVIRONNEMENT ET PROSPECTIVE DE LA POLITIQUE DE DÉFENSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,10 +1780,8 @@ Ces organismes forment simultanément des ingénieurs militaires des corps de l'
 
 Pour réaliser ces missions, un décret du 31 mai 2019 crée l’Institut polytechnique de Paris qui regroupe, en tant qu'écoles-membres, l'École polytechnique, l'ENSTA Paris, l'ENSAE Paris, Télécom Paris et Télécom SudParis.
 
-## P146 ÉQUIPEMENT DES FORCES
-
 <!-- tableau id=p051-t401 pages=51 -->
-P146 ÉQUIPEMENT DES FORCES
+- **Titre** : P146 ÉQUIPEMENT DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1863,10 +1855,8 @@ Les principales commandes concernent :
 
 - concernant le système de forces « Engagement et combat », le programme Scorpion (50 rénovations Leclerc, 88 Jaguar, 272 Griffon, 54 MEPAC et 36 Serval supplémentaires) et les infrastructures dédiés dans 9 régiments, les véhicules des forces spéciales (80 véhicules légers, 50 poids lourds et 180 fardiers aéro-largables) et 12 000 AIF.
 
-## P178 PRÉPARATION ET EMPLOI DES FORCES
-
 <!-- tableau id=p053-t363 pages=53 -->
-P178 PRÉPARATION ET EMPLOI DES FORCES
+- **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2016,10 +2006,8 @@ En outre, l’École navale dispense des formations aux personnels civils et mil
 
 Enfin, dans son domaine de compétence, l’École navale conduit des travaux de recherche scientifique, de développement technologique et dispense des formations doctorales. Centre d’innovation, elle développe des activités de recherche en cohérence avec les domaines d’intérêt de la Marine nationale.
 
-## P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p057-t495 pages=57-58 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2191,10 +2179,8 @@ La communication transversale interne et externe du ministère est pilotée par 
 
 Établissement public de l’État à caractère administratif sous tutelle du ministère des armées, le SHOM a pour mission de connaître et de décrire l'environnement physique marin dans ses relations avec l'atmosphère, les fonds marins et les zones littorales, d'en prévoir l'évolution et d'assurer la diffusion des informations correspondantes.
 
-## P191 RECHERCHE DUALE (CIVILE ET MILITAIRE)
-
 <!-- tableau id=p062-t462 pages=62 -->
-P191 RECHERCHE DUALE (CIVILE ET MILITAIRE)
+- **Titre** : P191 RECHERCHE DUALE (CIVILE ET MILITAIRE)
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2240,10 +2226,8 @@ Le responsable du programme est le délégué général pour l’armement. Les o
 
 - le CEA pour les actions « Recherche duale en sciences du vivant », « Recherche duale en sciences et techniques de l’information et de la communication » et « Autres recherches et développement technologiques duaux ». Une partie de la contribution dont bénéficie le CEA assure le financement du programme de recherche interministériel contre la menace nucléaire, radiologique, biologique et chimique (NRBC).
 
-## P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
-
 <!-- tableau id=p063-t521 pages=63 -->
-P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
+- **Titre** : P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2355,10 +2339,8 @@ Le Centre de crise et de soutien (CDCS) du MEAE, a vocation à coordonner et à 
 
 Les 162 ambassades et 16 représentations permanentes du réseau permettent de relayer l’action du MEAE en matière de défense et de sécurité nationale, en accueillant notamment les attachés de défense et d’armement du ministère des armées et les attachés de sécurité intérieure (ASI) du service de coopération technique internationale de police (SCTIP) du ministère de l’intérieur. Mais c’est surtout par l’intermédiaire des représentations permanentes et des délégations françaises auprès d’organisations internationales que la politique française de défense et de sécurité nationale est exprimée.
 
-## P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
-
 <!-- tableau id=p068-t509 pages=68 -->
-P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
+- **Titre** : P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2435,10 +2417,8 @@ L'Office des Nations unies contre la drogue et le crime (ONUDC) est un organe du
 
 À la suite des conclusions du Livre blanc sur la défense et la sécurité nationale et du Livre blanc sur la politique étrangère et européenne de la France, la coopération en matière de sécurité intérieure et de sécurité civile, est mise en œuvre depuis 2010 par la direction de la coopération de sécurité de défense (DCSD), laquelle relève de la direction générale des affaires politiques et de sécurité (DGP). Sa mise en œuvre est réalisée par son réseau d’experts techniques internationaux (ETI) et de coopérants militaires, en concertation avec les réseaux propres aux ministères techniques concernés (intérieur…). Selon la nature des projets, la DCSD fait par ailleurs appel aux opérateurs suivants : Expertise France, Campus France et Civipol.
 
-## P205 AFFAIRES MARITIMES
-
 <!-- tableau id=p070-t642 pages=70 -->
-P205 AFFAIRES MARITIMES
+- **Titre** : P205 AFFAIRES MARITIMES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2480,10 +2460,8 @@ Outre la DAM, les services déconcentrés, les CROSS, les CSN ainsi que l’asso
 <!-- p. 72 -->
 <!-- entete-page: 72 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P181 PRÉVENTION DES RISQUES
-
 <!-- tableau id=p072-t152 pages=72 -->
-P181 PRÉVENTION DES RISQUES
+- **Titre** : P181 PRÉVENTION DES RISQUES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2528,10 +2506,8 @@ Des établissements publics sous tutelle ou co-tutelle du ministère de la trans
 
 - l’Institut national de l’environnement industriel et des risques (INERIS) contribue en particulier à la prévention des risques et des pollutions générées par les installations classées, la prévention des risques du sol et du sous-sol, la gestion des risques chroniques et l’évaluation des substances et produits chimiques.
 
-## P218 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
-
 <!-- tableau id=p073-t512 pages=73 -->
-P218 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
+- **Titre** : P218 CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUES ET FINANCIÈRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2592,10 +2568,8 @@ Grâce à ses capteurs financiers et aux techniques de renseignement auxquelles 
 
 - le haut fonctionnaire de défense et de sécurité met en œuvre au sein du ministère de l’économie, des finances et de la relance et du ministère de la transformation et de la fonction publiques les politiques de sécurité et de défense définies par le SGDSN (sécurité des infrastructures et des activités d’importance vitale dans les secteurs de la finance, de l’industrie et des communications électroniques, de l’audiovisuel et de l’information ; protection du potentiel scientifique et technique ; sécurité des systèmes d’information ; protection du secret de la défense nationale ; gestion de crises majeures ; continuité d’activités lors de crises majeures…).
 
-## P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p075-t309 pages=75 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2632,10 +2606,8 @@ Il s’agit principalement pour le CCED de rembourser selon le principe de la ju
 
 Le financement de ce type de frais par le CCED est réalisé sur la base de conventions-cadres financières signées avec les opérateurs de communications électroniques (métropole, DROM et COM).
 
-## P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- tableau id=p076-t414 pages=76 -->
-P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
+- **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2718,10 +2690,8 @@ En parallèle de son action sur les flux d'argent liquide, la douane est l'autor
 
 Les missions de contrôle et de surveillance des voyageurs et des flux de marchandises, missions classiques de lutte contre la fraude, contribuent à la sécurisation du territoire et permettent également d’illustrer la participation de la douane à la lutte contre le terrorisme.
 
-## P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- tableau id=p078-t611 pages=78 -->
-P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
+- **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2773,10 +2743,8 @@ La mise en œuvre de la politique de sécurité sanitaire est assurée, sous l�
 
 Le directeur général de la santé agit en étroite concertation avec d’autres départements ministériels (direction générale de l’alimentation, direction générale du travail, direction générale de la prévention des risques, direction de l’eau, direction générale de la concurrence, de la consommation et de la répression des fraudes, direction des études économiques et de l’évaluation environnementale, etc.) et la Caisse nationale d’assurance maladie (CNAM). Il s’appuie en outre sur l’expertise du Haut conseil de la santé publique (HCSP), du réseau des centres nationaux de référence, des agences régionales de santé (ARS) ainsi que celle d’agences nationales de sécurité sanitaire telles que l’Agence nationale de sécurité du médicament et des produits de santé (ANSM), l’Agence nationale de sécurité de l’alimentation, de l’environnement et du travail (ANSES) et de l’Agence nationale de santé publique (ANSP).
 
-## P176 POLICE NATIONALE
-
 <!-- tableau id=p080-t337 pages=80 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2981,9 +2949,9 @@ Travaillant en coopération avec la DGSI, la DRPJ de Paris, le SCPTS, EUROPOL, I
 | 2020 | 55 | 113 | 32 | 17 | 23 |
 | 2021 (au 31.06) | 26 | 38 | 9 | 7 | 2 |
 | TOTAL | 434 | 722 | 277 | 95 | 200 |
-<!-- /tableau -->
 
-Source : DCPJ
+- **Source** : DCPJ
+<!-- /tableau -->
 
 - La sous-direction de la lutte contre la cybercriminalité (SDLC) fournit un appui technique et opérationnels aux services.
 
@@ -3058,10 +3026,8 @@ Il a été observé une hausse importante des heures fonctionnaires (H/F) dédi�
 
 Si la mobilisation des effectifs sur la voie publique dans le cadre des « gilets jaunes » depuis le 17 novembre 2018 a impliqué nombre de policiers de la sécurité publique dans la sécurisation des manifestations, la crise sanitaire a modifié considérablement les missions de maintien de l’ordre sur la voie publique, avec une diminution de 48,59  %. Il en est de même pour les services d’ordre : - 61,22 %. En 2020, la mobilisation des effectifs de voie publique a considérablement diminué : près de 777 832 H/F ont été consacrées à 7 863 actions de maintien de l’ordre et à la gestion de 8 347 services d’ordre.
 
-## P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p088-t539 pages=88 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3238,10 +3204,8 @@ En matière de participation aux missions multilatérales, la gendarmerie engage
 
 - Mission « Lynx » dans les pays baltes (le détachement prévôtal – deux militaires – est inséré au sein du contingent français déployé)
 
-## P161 SÉCURITÉ CIVILE
-
 <!-- tableau id=p095-t521 pages=95 -->
-P161 SÉCURITÉ CIVILE
+- **Titre** : P161 SÉCURITÉ CIVILE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3421,10 +3385,8 @@ Véritable réseau d’expertise, le CNCMFE structure son action sur tout le ter
 
 Enfin, la sous-direction des moyens nationaux (SDMN) de la DGSCGC, par son activité opérationnelle, participe pleinement à la politique de défense et de sécurité nationale. Les services de déminage sont à ce titre particulièrement sollicités dans le contexte actuel de menace terroriste.
 
-## P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
-
 <!-- tableau id=p100-t235 pages=100 -->
-P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
+- **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3485,7 +3447,9 @@ Une partie de la contribution financière du programme à la politique transvers
 
 ## PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p102-t235 pages=102 unite="(en millions d'euros)" -->
+<!-- tableau id=p102-t235 pages=102 -->
+- **Unité** : (en millions d'euros)
+
 | Dépenses fiscales concourant à la politique transversale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération des pensions servies en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, de la retraite du combattant et des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, ainsi que de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits Bénéficiaires 2020 : 1468870 Menages - Méthode de chiffrage : Reconstitution de base taxable à partir de données autres que fiscales - Fiabilité : Ordre de grandeur - Création : 1934 - Dernière modification : 2015 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 81-4° (a, b et c), 81-12° | 155 | 150 | 145 |

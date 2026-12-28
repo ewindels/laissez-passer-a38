@@ -40,7 +40,6 @@ errata: []
 # PLFSS 2025
 
 <!-- p. 5 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 3 -->
 
 # SOMMAIRE
 
@@ -72,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: 6 • PLFSS 2025 - Annexe 9 -->
 
 # Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base
 
@@ -85,7 +83,7 @@ errata: []
 Les modalités de calcul de la retraite de base des non-salariés agricoles (NSA) différent sensiblement de celles de la retraite des assurés des régimes alignés (régime général et régime des salariés agricoles). La pension de base des NSA est composée d’une pension forfaitaire, qui renforce le caractère redistributif du régime, et d’une pension proportionnelle calculée sur la base des points acquis en fonction des revenus tout au long de la carrière d’exploitant. En comparaison, la pension servie par les régimes alignés est calculée sur la base des 25 meilleures années de revenus et ne comprend pas de base forfaitaire.
 
 <!-- tableau id=p008-t314 pages=8 -->
-Pour le financement des prestations de retraite, les NSA sont ainsi redevables de cotisations dont le niveau est sensiblement inférieur à celui dû par des assurés des régimes alignés :
+- **Titre** : Pour le financement des prestations de retraite, les NSA sont ainsi redevables de cotisations dont le niveau est sensiblement inférieur à celui dû par des assurés des régimes alignés :
 
 | Taux de cotisations | Chef d’exploitation à titre principal ou exclusif | Chef d’exploitation à titre secondaire | Collaborateur et membre de famille à titre principal ou exclusif | Collaborateur et membre de famille à titre secondaire | Travailleur indépendant au régime général |
 | --- | --- | --- | --- | --- | --- |
@@ -105,7 +103,6 @@ du 5 juillet 2024 fixant les modalités de calcul des cotisations et contributio
 
 <!-- p. 9 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 7 -->
 
 Pour répondre à ces enjeux, l’article L. 732-24-1 du code rural et de la pêche maritime dispose que : « La Nation se fixe pour objectif de déterminer, à compter du 1er janvier 2026, le montant de la pension de base des non-salariés des professions agricoles en fonction des vingt-cinq années civiles d'assurance les plus avantageuses. » La transition de l’architecture actuelle vers des règles de calcul adossées sur celles du régime général, prenant en compte les 25 meilleures années de revenus, s’inscrit par ailleurs dans les solutions préconisées par les rapports d’inspections publiés ces dernières années.
 
@@ -143,7 +140,6 @@ Ainsi, cette mesure se traduira par :
 
 <!-- p. 10 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: 8 • PLFSS 2025 - Annexe 9 -->
 
 - actuellement : 3,32 % au titre de l’assurance vieillesse individuelle (AVI) pour la retraite forfaitaire + 13,91 % au titre de l’assurance vieillesse agricole (AVA) pour la retraite proportionnelle (dont 11,55 % pour l’AVA plafonnée et 2,36 % pour l’AVA déplafonnée1) soit 17,23 % jusqu’au PASS, puis 2,36 % au-delà ;
 
@@ -167,10 +163,8 @@ Cette assiette harmonisée sera appliquée concomitamment à la réforme du mode
 
 L’alignement des taux de cotisations de retraite de base applicables aux non-salariés agricoles sur ceux applicables aux travailleurs indépendants affiliés au régime général se fera de manière progressive, jusqu’au 1er janvier 2029, pour les chefs d’exploitation et d’entreprise exerçant à titre secondaire, ainsi que les collaborateurs d’exploitation et les membres de famille. Cet alignement progressif permettra de lisser les effets de la hausse de cotisations qui résulte de la réforme.
 
-###### Scénario d’évolution progressive des taux de cotisations de retraite de base des NSA
-
 <!-- tableau id=p010-t568 pages=10 -->
-Scénario d’évolution progressive des taux de cotisations de retraite de base des NSA
+- **Titre** : Scénario d’évolution progressive des taux de cotisations de retraite de base des NSA
 
 |  | Chef d’exploitation à titre principal ou exclusif | Chef d’exploitation à titre secondaire | Collaborateur et membre de famille à titre principal ou exclusif | Collaborateur et membre de famille à titre secondaire |
 | --- | --- | --- | --- | --- |
@@ -186,7 +180,6 @@ Scénario d’évolution progressive des taux de cotisations de retraite de base
 
 <!-- p. 11 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 9 -->
 
 ##### c) Autres options possibles
 
@@ -228,7 +221,6 @@ Il n’existe pas de règlements ou de jurisprudences s’appliquant spécifique
 
 <!-- p. 12 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: 10 • PLFSS 2025 - Annexe 9 -->
 
 #### 2. Introduction de la mesure dans l’ordre juridique interne
 
@@ -247,7 +239,7 @@ Les cotisations sociales des non-salariés agricoles en Guadeloupe, en Guyane, �
 Dans le cadre de la réforme de l’assiette sociale des travailleurs indépendants prévue par la LFSS pour 2024, une habilitation à légiférer par la voie d’une ordonnance, dans un délai de 18 mois permettra de réformer l’assiette sociale des NSA ultramarins, afin que leurs cotisations et contributions sociales soient à l’avenir assises sur leurs revenus professionnels comme en métropole. Cette réforme est un préalable indispensable à l’extension en outre-mer de la réforme du calcul de la retraite de base sur la règle des 25 meilleures années qui sera opérée par ordonnance dans le cadre de l’habilitation prévue à l’article 26  du présent projet de loi.
 
 <!-- tableau id=p012-t326 pages=12 -->
-Dans l’attente de cette extension, la mesure prévoit que les dispositions relatives aux cotisations de retraite de base des NSA actuellement en vigueur resteront applicables aux NSA ultramarins.
+- **Titre** : Dans l’attente de cette extension, la mesure prévoit que les dispositions relatives aux cotisations de retraite de base des NSA actuellement en vigueur resteront applicables aux NSA ultramarins.
 
 | Collectivités d'outre-mer | Collectivités d'outre-mer |
 | --- | --- |
@@ -265,7 +257,7 @@ Dans l’attente de cette extension, la mesure prévoit que les dispositions rel
 La fusion des cotisations d’assurance vieillesse de base des NSA et l’alignement progressif des taux sur ceux applicables au régime général entraine un gain pour le régime de 19,7 M€ en 2026. A la fin de la montée en charge en 2029, ce gain sera de +38 M€ par an. Ces estimations tiennent compte des évolutions de la population de cotisants de non-salariés agricoles, ainsi que des évolutions du SMIC.
 
 <!-- tableau id=p012-t650 pages=12 -->
-Cette augmentation des recettes du régime est à mettre en regard du coût de la réforme du mode de calcul des pensions présenté à la fiche d’évaluation de l’article 26.
+- **Titre** : Cette augmentation des recettes du régime est à mettre en regard du coût de la réforme du mode de calcul des pensions présenté à la fiche d’évaluation de l’article 26.
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) |
 | --- | --- | --- | --- | --- | --- |
@@ -277,7 +269,6 @@ Cette augmentation des recettes du régime est à mettre en regard du coût de l
 
 <!-- p. 13 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 11 -->
 
 <!-- tableau id=p013-t054 pages=13 -->
 | - Famille |  |  |  |
@@ -333,7 +324,6 @@ La mesure sera gérée dans le cadre des moyens existants.
 
 <!-- p. 14 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: 12 • PLFSS 2025 - Annexe 9 -->
 
 ### V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -355,12 +345,9 @@ Cette mesure donnera lieu au suivi habituel en matière budgétaire et comptable
 
 <!-- p. 15 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 13 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p015-t098 pages=15 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L. 731-10 du code rural et de la pêche maritime |  | Article L. 731-10 du code rural et de la pêche maritime |
 | --- | --- | --- | --- |
@@ -382,7 +369,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 16 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: 14 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p016-t054 pages=16 -->
 | b) Une cotisation due pour chaque aide familial défini au 2° de l'article L. 722-10 à partir de l'âge de seize ans ainsi qu'une cotisation due pour le collaborateur d'exploitation ou d'entreprise défini à l'article L. 321-5 ; l'assiette de ces cotisations est déterminée forfaitairement dans des conditions fixées par décret ; 3° Une cotisation à la charge de chaque chef d'exploitation ou d'entreprise, calculée sur la totalité de l'assiette déterminée en application des articles L. 731-15, L. 731-16 et L. 731-22. Les taux des cotisations mentionnées aux 1° à 3° ci-dessus sont fixés par décret. | + | b) Une cotisation due pour chaque aide familial défini au 2° de l'article L. 722-10 à partir de l'âge de seize ans ainsi qu'une cotisation due pour le collaborateur d'exploitation ou d'entreprise défini à l'article L. 321-5 ; l'assiette de ces cotisations est déterminée forfaitairement dans des conditions fixées par décret ; 3° Une cotisation à la charge de chaque chef d'exploitation ou d'entreprise, calculée sur la totalité de l'assiette déterminée en application des articles L. 731-15, L. 731-16 et L. 731-22. Les taux des cotisations mentionnées aux 1° à 3° ci-dessus sont fixés par décret. 1° Pour chaque chef d’exploitation ou d’entreprise, une cotisation calculée pour partie sur l’assiette déterminée en application des articles L. 731-15, L. 731-16 et L. 731-22 retenue dans la limite du plafond mentionné au premier alinéa de l’article L. 241-3 du code de la sécurité sociale et pour partie sur la totalité de cette assiette. Cette cotisation ne peut être inférieure à un montant fixé par décret. Les taux applicables à chacune de ces deux parts sont identiques à ceux déterminés en application de l’article L. 633-1 du même code ; 2° Pour chaque personne mentionnée au 2° de l’article L. 722-10 du présent code à partir de l’âge de seize ans et pour chaque collaborateur d’exploitation ou d’entreprise mentionné à l’article L. 321-5, une cotisation calculée sur une assiette forfaitaire fixée par décret. Le taux de cette cotisation est égal à la somme des taux de la cotisation mentionnée au 1°. | b) Une cotisation due pour chaque aide familial défini au 2° de l'article L. 722-10 à partir de l'âge de seize ans ainsi qu'une cotisation due pour le collaborateur d'exploitation ou d'entreprise défini à l'article L. 321-5 ; l'assiette de ces cotisations est déterminée forfaitairement dans des conditions fixées par décret ; 3° Une cotisation à la charge de chaque chef d'exploitation ou d'entreprise, calculée sur la totalité de l'assiette déterminée en application des articles L. 731-15, L. 731-16 et L. 731-22. Les taux des cotisations mentionnées aux 1° à 3° ci-dessus sont fixés par décret. 1° Pour chaque chef d’exploitation ou d’entreprise, une cotisation calculée pour partie sur l’assiette déterminée en application des articles L. 731-15, L. 731-16 et L. 731-22 retenue dans la limite du plafond mentionné au premier alinéa de l’article L. 241-3 du code de la sécurité sociale et pour partie sur la totalité de cette assiette. Cette cotisation ne peut être inférieure à un montant fixé par décret. Les taux applicables à chacune de ces deux parts sont identiques à ceux déterminés en application de l’article L. 633-1 du même code ; 2° Pour chaque personne mentionnée au 2° de l’article L. 722-10 du présent code à partir de l’âge de seize ans et pour chaque collaborateur d’exploitation ou d’entreprise mentionné à l’article L. 321-5, une cotisation calculée sur une assiette forfaitaire fixée par décret. Le taux de cette cotisation est égal à la somme des taux de la cotisation mentionnée au 1°. |
@@ -399,7 +385,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 17 -->
 <!-- entete-page: Article 3 – Alignement de l’effort contributif des non-salariés agricoles (NSA) sur celui des travailleurs indépendants dans le cadre de la réforme du mode de calcul de la pension de retraite de base -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 15 -->
 
 <!-- tableau id=p017-t054 pages=17 -->
 | La cotisation prévue au 1° de l'article L. 731-42 varie en fonction de la superficie pondérée de l'exploitation. Un décret fixe les modalités de calcul de cette cotisation. Les modalités de calcul et les taux des cotisations prévues au 2° de l'article L. 731-42 sont fixés par décret. Les personnes morales de droit privé exploitant des terres sont assujetties au paiement de cette cotisation. | La cotisation prévue au 1° de l'article L. 731-42 dans sa rédaction antérieure à celle issue de la loi n° … de financement de la sécurité sociale pour 2025 varie en fonction de la superficie pondérée de l'exploitation. Un décret fixe les modalités de calcul de cette cotisation. Les modalités de calcul et les taux des cotisations prévues au 2° de l'article L. 731-42 dans sa rédaction antérieure à celle issue de la loi n° … de financement de la sécurité sociale pour 2025 sont fixés par décret. Les personnes morales de droit privé exploitant des terres sont assujetties au paiement de cette cotisation. |
@@ -409,7 +394,6 @@ Annexe : version consolidée des articles modifiés
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- pied-page: 16 • PLFSS 2025 - Annexe 9 -->
 
 # Article 4 – Pérennisation du dispositif d’exonération de cotisations patronales lié à l’emploi des travailleurs occasionnels et demandeurs d’emploi (TO-DE) et relèvement du plafond d’exonération totale de 1,20 SMIC à 1,25 SMIC
 
@@ -451,7 +435,6 @@ Si des dispositifs de subvention en soutien au secteur de la production agricole
 
 <!-- p. 19 -->
 <!-- entete-page: Article 4 – Pérennisation du dispositif d’exonération de cotisations patronales lié à l’emploi des travailleurs occasionnels et demandeurs d’emploi (TO-DE) et relèvement du plafond d’exonération totale de 1,20 SMIC à 1,25 SMIC -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 17 -->
 
 #### 2. Justification de la place en loi de financement de la sécurité sociale
 
@@ -495,10 +478,8 @@ La présente mesure modifie l’article L.741-16 du code rural et de la pêche m
 
 La mesure supprime le 4° du III de l’article 8 de la loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019.
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre mer
-
 <!-- tableau id=p019-t746 pages=19-20 -->
-c) Application de la mesure envisagée dans les collectivités d’outre mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 | Collectivités d'outre mer |  |
 | --- | --- |
@@ -511,7 +492,6 @@ c) Application de la mesure envisagée dans les collectivités d’outre mer
 
 <!-- p. 20 -->
 <!-- entete-page: Article 4 – Pérennisation du dispositif d’exonération de cotisations patronales lié à l’emploi des travailleurs occasionnels et demandeurs d’emploi (TO-DE) et relèvement du plafond d’exonération totale de 1,20 SMIC à 1,25 SMIC -->
-<!-- pied-page: 18 • PLFSS 2025 - Annexe 9 -->
 
 Les salariés agricoles dans les départements et régions d'outre-mer sont affiliés au régime général. L'exonération TO-DE, propre au régime agricole, ne leur est donc pas applicable.
 
@@ -549,7 +529,6 @@ Les dispositifs d’exonération ne conduisent pas à obérer les droits sociaux
 
 <!-- p. 21 -->
 <!-- entete-page: Article 4 – Pérennisation du dispositif d’exonération de cotisations patronales lié à l’emploi des travailleurs occasionnels et demandeurs d’emploi (TO-DE) et relèvement du plafond d’exonération totale de 1,20 SMIC à 1,25 SMIC -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 19 -->
 
 ###### Impact sur les jeunes
 
@@ -601,12 +580,9 @@ Cette mesure donnera lieu au suivi habituel en matière budgétaire et comptable
 
 <!-- p. 22 -->
 <!-- entete-page: Article 4 – Pérennisation du dispositif d’exonération de cotisations patronales lié à l’emploi des travailleurs occasionnels et demandeurs d’emploi (TO-DE) et relèvement du plafond d’exonération totale de 1,20 SMIC à 1,25 SMIC -->
-<!-- pied-page: 20 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p022-t098 pages=22 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L.741-16 du code rural et de la pêche maritime avant |  | Article L.741-16 du code rural et de la pêche maritime |
 | --- | --- | --- | --- |
@@ -619,7 +595,6 @@ Annexe : version consolidée des articles modifiés
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 21 -->
 
 # Article 5 – Cumul de l’exonération applicable aux jeunes agriculteurs (JA) et des taux réduits de droit commun des cotisations maladie et famille
 
@@ -657,7 +632,6 @@ Une autre option consisterait à maintenir la législation actuelle mais cette o
 
 <!-- p. 24 -->
 <!-- entete-page: Article 5 – Cumul de l’exonération applicable aux jeunes agriculteurs (JA) et des taux réduits de droit commun des cotisations maladie et famille -->
-<!-- pied-page: 22 • PLFSS 2025 - Annexe 9 -->
 
 #### 2. Justification de la place en loi de financement de la sécurité sociale
 
@@ -703,7 +677,6 @@ Les réductions des taux maladie et famille de droit commun sont calculées en f
 
 <!-- p. 25 -->
 <!-- entete-page: Article 5 – Cumul de l’exonération applicable aux jeunes agriculteurs (JA) et des taux réduits de droit commun des cotisations maladie et famille -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 23 -->
 
 <!-- tableau id=p025-t054 pages=25 -->
 | Collectivités d'outre mer | Collectivités d'outre mer |
@@ -751,7 +724,6 @@ Cette mesure contribuera à l’accompagnement des besoins d’investissement de
 
 <!-- p. 26 -->
 <!-- entete-page: Article 5 – Cumul de l’exonération applicable aux jeunes agriculteurs (JA) et des taux réduits de droit commun des cotisations maladie et famille -->
-<!-- pied-page: 24 • PLFSS 2025 - Annexe 9 -->
 
 ###### Impact sur les personnes en situation de handicap
 
@@ -801,12 +773,9 @@ Cette mesure donnera lieu au suivi habituel en matière budgétaire et comptable
 
 <!-- p. 27 -->
 <!-- entete-page: Article 5 – Cumul de l’exonération applicable aux jeunes agriculteurs (JA) et des taux réduits de droit commun des cotisations maladie et famille -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 25 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p027-t098 pages=27 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L. 613-1 du code de la sécurité sociale avant |  | Article L. 613-1 du code de la sécurité sociale après |
 | --- | --- | --- | --- |
@@ -823,14 +792,12 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 28 -->
 <!-- entete-page: Article 5 – Cumul de l’exonération applicable aux jeunes agriculteurs (JA) et des taux réduits de droit commun des cotisations maladie et famille -->
-<!-- pied-page: 26 • PLFSS 2025 - Annexe 9 -->
 
 Les taux d'exonération, le plafond des exonérations, le montant minimal de cotisations dont les jeunes chefs d'exploitation ou d'entreprise agricole sont redevables et les modalités d'exercice de l'option prévue au troisième alinéa du présent article sont déterminés par décret.
 
 Les taux d'exonération, le plafond des exonérations, et le montant minimal de cotisations dont les jeunes chefs d'exploitation ou d'entreprise agricole sont redevables et les modalités d'exercice de l'option prévue au troisième alinéa du présent article sont déterminés par décret.
 
 <!-- p. 29 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 27 -->
 
 # Article 6 – Réforme des allègements généraux de cotisations patronales
 
@@ -866,7 +833,6 @@ générale, reproduire les caractéristiques du CICE pour la réduction de cotis
 
 <!-- p. 30 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: 28 • PLFSS 2025 - Annexe 9 -->
 
 d’allocations familiales à leurs niveaux de fin 2023. En 2024, ces dispositifs ne s’appliquent donc plus qu’aux rémunérations inférieures à 2,5 et 3,5 fois le niveau du SMIC applicable au 31 décembre 2023.
 
@@ -909,7 +875,6 @@ En outre, les primes de partage de la valeur (PPV) versées à compter du 10 oct
 
 <!-- p. 31 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 29 -->
 
 (𝟏, 𝟔∗(𝑺𝑴𝑰𝑪 𝒂𝒖 𝟏𝒆𝒓 𝒋𝒂𝒏𝒗𝒊𝒆𝒓 𝟐𝟎𝟐𝟒)/(𝑺𝑴𝑰𝑪 𝒅𝒆 𝒍′𝒂𝒏𝒏é𝒆 𝒆𝒏 𝒄𝒐𝒖𝒓𝒔)) ∗𝐒𝐌𝐈𝐂 𝐝𝐞 𝐥′𝐚𝐧𝐧é𝐞 𝐞𝐧 𝐜𝐨𝐮𝐫𝐬)
 
@@ -955,7 +920,6 @@ Ces modifications seront complétées en 2026 par la suppression des dispositifs
 
 <!-- p. 32 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: 30 • PLFSS 2025 - Annexe 9 -->
 
 T * 𝟏 𝟑−𝟏  ∗[ 𝟑 ∗𝑺𝑴𝑰𝑪 𝒅𝒆 𝒍′𝒂𝒏𝒏é𝒆 𝒆𝒏 𝒄𝒐𝒖𝒓𝒔
 
@@ -987,7 +951,6 @@ Aussi, une phase d’instruction spécifique ainsi que de concertation avec les 
 
 <!-- p. 33 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 31 -->
 
 En 2026, la suppression des réductions proportionnelles des taux de cotisations d’assurance maladie et d’allocations familiales avec lesquelles elles se cumulent, la diminution supplémentaire du taux d’exonération maximal au niveau du SMIC, et la modification de la dégressivité de la réduction générale, affecteront également l’ensemble des employeurs appliquant ces dispositifs spécifiques pour tout ou partie de leurs salariés.
 
@@ -1029,7 +992,6 @@ Il n’existe pas de règlement ou de jurisprudence s’appliquant spécifiqueme
 
 <!-- p. 34 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: 32 • PLFSS 2025 - Annexe 9 -->
 
 #### 2. Introduction de la mesure dans l’ordre juridique interne
 
@@ -1041,10 +1003,8 @@ Les articles L. 241-2-1, L. 241-6-1, L. 241-13 et L. 243-6-2 du code de la sécu
 
 Sans objet.
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p034-t206 pages=34 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'outre-mer | Collectivités d'outre-mer |
 | --- | --- |
@@ -1082,7 +1042,6 @@ L’économie réalisée en 2025 résulte de la baisse du taux maximum d’exon�
 
 <!-- p. 35 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 33 -->
 
 <!-- tableau id=p035-t063 pages=35 -->
 |  |  |  |
@@ -1150,7 +1109,6 @@ Son application au 1er janvier 2025 pourrait conduire au total à augmenter le v
 
 <!-- p. 36 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: 34 • PLFSS 2025 - Annexe 9 -->
 
 ##### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations, etc.)
 
@@ -1180,12 +1138,9 @@ Le dispositif est notamment suivi dans le cadre de l’annexe 4 au PLFSS et de l
 
 <!-- p. 37 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 35 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p037-t098 pages=37 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L. 241-2-1 du code de la sécurité sociale avant |  | Article L. 241-2-1 du code de la sécurité sociale après |
 | --- | --- | --- | --- |
@@ -1201,7 +1156,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 38 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: 36 • PLFSS 2025 - Annexe 9 -->
 
 l'article L. 14-10-4 du code de l'action sociale et des familles et les contributions à la charge de l'employeur dues au titre de l'assurance chômage prévues au 1° de l'article L. 5422-9 du code du travail, à hauteur d'un taux ne tenant pas compte de l'application des dispositions prévues aux deuxième à dernier alinéas de l'article L. 5422-12 du même code qui sont assises sur les rémunérations ou gains inférieurs au salaire minimum de croissance majoré de 60 % font l'objet d'une réduction dégressive. II.-Cette réduction est appliquée aux revenus d'activité tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1 versés aux salariés au titre desquels l'employeur est soumis à l'obligation édictée par l'article L. 5422-13 du code du travail et aux salariés mentionnés au 3° de l'article L. 5424-1 du même code, à l'exception des revenus d'activité versés par les particuliers employeurs. Elle s'applique également aux gains et rémunérations des apprentis pour lesquels l'employeur n'est pas éligible à l'exonération prévue à l'article L. 6227-8-1 dudit code. Cette réduction n'est pas applicable aux revenus d'activité tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1 versés par les employeurs relevant des dispositions du titre Ier du livre VII du présent code, à l'exception des employeurs relevant des régimes spéciaux de sécurité sociale des marins, des mines et des clercs et employés de notaires. III.-Le montant de la réduction est calculé chaque année civile, pour chaque salarié et pour chaque contrat de travail, selon des modalités fixées par décret. Il est égal au produit des revenus d'activité de l'année tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1 et d'un coefficient. Ce coefficient est déterminé par application d'une formule fixée par décret. Il est fonction du rapport entre les revenus d'activité de l'année tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie au quatrième alinéa du présent III et le salaire minimum de croissance calculé pour un an sur la base de la durée légale du travail augmentée, le cas échéant, du nombre d'heures complémentaires ou supplémentaires, sans prise en compte des majorations auxquelles elles donnent lieu. Pour les salariés qui ne sont pas employés à temps plein ou qui ne sont pas employés sur toute l'année, le salaire minimum de croissance pris en compte est celui qui correspond à la durée de travail prévue au contrat au titre de la période pendant laquelle ils sont présents dans l'entreprise. La valeur maximale du coefficient est fixée par décret, à hauteur des taux des cotisations et contributions incluses dans le périmètre de la réduction, tels qu'ils sont définis au I du présent article. La valeur du coefficient décroît en fonction du rapport mentionné au deuxième alinéa du présent III et devient nulle lorsque ce rapport est égal à 1,6. La rémunération prise en compte pour la détermination du coefficient est celle définie à l'article L. 242-1. Toutefois, elle ne tient compte des déductions au titre de frais professionnels calculées forfaitairement en pourcentage de cette rémunération que dans des limites et conditions fixées par arrêté.
 
@@ -1222,7 +1176,6 @@ Cette réduction n'est pas applicable aux revenus d'activité tels qu'ils sont p
 
 <!-- p. 39 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 37 -->
 
 Un décret précise les modalités de calcul de la réduction dans le cas des salariés dont le contrat de travail est suspendu avec maintien de tout ou partie de la rémunération. IV.-Le rapport ou le coefficient mentionné au deuxième alinéa du III est corrigé, dans des conditions fixées par décret, d'un facteur déterminé en fonction des stipulations légales ou conventionnelles applicables : 1° Aux salariés soumis à un régime d'heures d'équivalences payées à un taux majoré en application d'une convention ou d'un accord collectif étendu en vigueur au 1er janvier 2010 ; 2° Aux salariés auxquels l'employeur est tenu de verser une indemnité compensatrice de congé payé en application de l'article L. 1251-19 du code du travail ; 3° Aux salariés des professions dans lesquelles le paiement des congés et des charges sur les indemnités de congés est mutualisé entre les employeurs affiliés aux caisses de congés mentionnées à l'article L. 3141-32 du même code. La réduction prévue au présent article n'est pas applicable aux cotisations dues par ces caisses au titre de ces indemnités. V.-Les modalités selon lesquelles les cotisations dues au titre des rémunérations versées au cours d'un mois civil tiennent compte de cette réduction ainsi que les modalités de régularisation du différentiel éventuel entre la somme des montants de la réduction appliquée au cours de l'année et le montant calculé pour l'année sont précisées par décret. VI.-Le bénéfice des dispositions du présent article est cumulable avec les déductions forfaitaires prévues à l'article L. 241-18. Le bénéfice des dispositions du présent article ne peut être cumulé, à l'exception du cas prévus à l'alinéa précédent, avec celui d'une autre exonération totale ou partielle de cotisations patronales ou l'application de taux spécifiques, d'assiettes ou de montants forfaitaires de cotisations. VII.-Le montant de la réduction est imputé, lors de leur paiement, sur les cotisations et contributions mentionnées au I déclarées, d'une part, aux organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-4 et, d'autre part, aux institutions mentionnées à l'article L. 922-4 du présent code et à l'article L. 6527-2 du code des transports en fonction de la part que représente le taux de ces cotisations et contributions, tel que retenu pour l'établissement de la réduction, dans la valeur maximale fixée par le décret mentionné au troisième alinéa du III du présent article. Pour les salariés expatriés mentionnés au a de l'article L. 5427-1 du code du travail et les salariés mentionnés au e du même article L. 5427-1, le montant de la réduction s'impute en outre, selon les mêmes règles, sur les cotisations recouvrées par l'institution mentionnée à l'article L. 5312-1 du même code.
 
@@ -1230,7 +1183,6 @@ III.-Le montant de la réduction est calculé chaque année civile, pour chaque 
 
 <!-- p. 40 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: 38 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p040-t054 pages=40 -->
 | Pour les salariés mentionnés à l'article L. 133-9 du présent code, le montant de la réduction s'impute en outre, selon les mêmes règles, sur les cotisations recouvrées par l'organisme de recouvrement habilité par l'Etat en application du même article L. 133-9. VIII.-(Abrogé) | + | mutualisé entre les employeurs affiliés aux caisses de congés mentionnées à l'article L. 3141-32 du même code. La réduction prévue au présent article n'est pas applicable aux cotisations dues par ces caisses au titre de ces indemnités. V.-Les modalités selon lesquelles les cotisations dues au titre des rémunérations versées au cours d'un mois civil tiennent compte de cette réduction ainsi que les modalités de régularisation du différentiel éventuel entre la somme des montants de la réduction appliquée au cours de l'année et le montant calculé pour l'année sont précisées par décret. VI.-Le bénéfice des dispositions du présent article est cumulable avec les déductions forfaitaires prévues aux articles L. 241-18 et L. 241-18-1. Le bénéfice des dispositions du présent article ne peut être cumulé, à l'exception du cas prévus à l'alinéa précédent, avec celui d'une autre exonération totale ou partielle de cotisations patronales ou l'application de taux spécifiques, d'assiettes ou de montants forfaitaires de cotisations. VII.-Le montant de la réduction est imputé, lors de leur paiement, sur les cotisations et contributions mentionnées au I déclarées, d'une part, aux organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-4 et, d'autre part, aux institutions mentionnées à l'article L. 922-4 du présent code et à l'article L. 6527-2 du code des transports en fonction de la part que représente le taux de ces cotisations et contributions, tel que retenu pour l'établissement de la réduction, dans la valeur maximale fixée par le décret mentionné au troisième alinéa du III du présent article. Pour les salariés expatriés mentionnés au a de l'article L. 5427-1 du code du travail et les salariés mentionnés au e du même article L. 5427-1, le montant de la réduction s'impute en outre, selon les mêmes règles, sur les cotisations recouvrées par l'institution mentionnée à l'article L. 5312-1 du même code. Pour les salariés mentionnés à l'article L. 133-9 du présent code, le montant de la réduction s'impute en outre, selon les mêmes règles, sur les cotisations recouvrées par l'organisme de recouvrement habilité par l'Etat en application du même article L. 133-9. VIII.-(Abrogé) | mutualisé entre les employeurs affiliés aux caisses de congés mentionnées à l'article L. 3141-32 du même code. La réduction prévue au présent article n'est pas applicable aux cotisations dues par ces caisses au titre de ces indemnités. V.-Les modalités selon lesquelles les cotisations dues au titre des rémunérations versées au cours d'un mois civil tiennent compte de cette réduction ainsi que les modalités de régularisation du différentiel éventuel entre la somme des montants de la réduction appliquée au cours de l'année et le montant calculé pour l'année sont précisées par décret. VI.-Le bénéfice des dispositions du présent article est cumulable avec les déductions forfaitaires prévues aux articles L. 241-18 et L. 241-18-1. Le bénéfice des dispositions du présent article ne peut être cumulé, à l'exception du cas prévus à l'alinéa précédent, avec celui d'une autre exonération totale ou partielle de cotisations patronales ou l'application de taux spécifiques, d'assiettes ou de montants forfaitaires de cotisations. VII.-Le montant de la réduction est imputé, lors de leur paiement, sur les cotisations et contributions mentionnées au I déclarées, d'une part, aux organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-4 et, d'autre part, aux institutions mentionnées à l'article L. 922-4 du présent code et à l'article L. 6527-2 du code des transports en fonction de la part que représente le taux de ces cotisations et contributions, tel que retenu pour l'établissement de la réduction, dans la valeur maximale fixée par le décret mentionné au troisième alinéa du III du présent article. Pour les salariés expatriés mentionnés au a de l'article L. 5427-1 du code du travail et les salariés mentionnés au e du même article L. 5427-1, le montant de la réduction s'impute en outre, selon les mêmes règles, sur les cotisations recouvrées par l'institution mentionnée à l'article L. 5312-1 du même code. Pour les salariés mentionnés à l'article L. 133-9 du présent code, le montant de la réduction s'impute en outre, selon les mêmes règles, sur les cotisations recouvrées par l'organisme de recouvrement habilité par l'Etat en application du même article L. 133-9. VIII.-(Abrogé) |
@@ -1242,7 +1194,6 @@ III.-Le montant de la réduction est calculé chaque année civile, pour chaque 
 
 <!-- p. 41 -->
 <!-- entete-page: Article 6 – Réforme des allègements généraux de cotisations patronales -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 39 -->
 
 interprétation différente de celle admise par l'administration. II.-Le présent article s'applique aux organismes mentionnés aux articles L. 922-1 et L. 922-4 en tant que l'interprétation admise par les instructions et circulaires mentionnées au I du présent article porte sur la législation relative à la détermination de l'assiette prévue à l'article L. 242-1, au calcul du plafond prévu à l'article L. 241-3 ou à la réduction dégressive de cotisations sociales mentionnée à l'article L. 241-13, sur les articles L. 241-10 et L. 752-3-2 ou sur tout point de droit dont l'application est susceptible d'avoir une incidence sur le calcul du plafond ou les allègements portant sur les cotisations à la charge de l'employeur dues au titre des régimes de retraite complémentaire légalement obligatoires mentionnés à l'article L. 921-4. III.-A compter du 1er janvier 2019, un site internet présente l'ensemble des instructions et circulaires relatives à la législation applicable en matière d'allègements et de réductions de cotisations et contributions sociales mises à disposition des cotisants.
 
@@ -1251,7 +1202,6 @@ réaliser une rectification ou, lors d'un contrôle, procéder à aucun redresse
 III.-A compter du 1er janvier 2019, un site internet présente l'ensemble des instructions et circulaires relatives à la législation applicable en matière d'allègements et de réductions de cotisations et contributions sociales mises à disposition des cotisants.
 
 <!-- p. 42 -->
-<!-- pied-page: 40 • PLFSS 2025 - Annexe 9 -->
 
 # Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance
 
@@ -1285,7 +1235,6 @@ L’exonération de cotisations patronales jeunes entreprises innovantes (JEI) e
 
 <!-- p. 43 -->
 <!-- entete-page: Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 41 -->
 
 Le 1er juin 2024 a été étendu ce régime social à une nouvelle catégorie, les jeunes entreprises de croissances (JEC), pour encourager le développement de startup dont la caractéristique est une croissance rapide.
 
@@ -1333,7 +1282,6 @@ Un scénario alternatif pour le même effet budgétaire prévisionnel aurait ét
 
 <!-- p. 44 -->
 <!-- entete-page: Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance -->
-<!-- pied-page: 42 • PLFSS 2025 - Annexe 9 -->
 
 ###### Mesure n°3 relative aux JEI/JEC
 
@@ -1371,10 +1319,8 @@ L’article L.136-1-1 du code de la sécurité sociale, l’article L. 5553-11 d
 
 Sans objet.
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p044-t641 pages=44 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'outre-mer | Collectivités d'outre-mer |
 | --- | --- |
@@ -1387,14 +1333,11 @@ c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 <!-- p. 45 -->
 <!-- entete-page: Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 43 -->
 
 ### IV. Évaluation des impacts
 
-#### 1. Impact financier global
-
 <!-- tableau id=p045-t118 pages=45 -->
-\1. Impact financier global
+- **Titre** : 1. Impact financier global
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2024 (rectificatif) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2027 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2028 |
 | --- | --- | --- | --- | --- | --- |
@@ -1435,7 +1378,6 @@ La limitation de l’exonération de cotisations patronales maladie, vieillesse,
 
 <!-- p. 46 -->
 <!-- entete-page: Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance -->
-<!-- pied-page: 44 • PLFSS 2025 - Annexe 9 -->
 
 La suppression de l’exonération des cotisations patronales pour ces entreprises spécifiques augmenterait le coût du travail pour cette catégorie de personnel qualifié, dont la sensibilité au coût du travail est néanmoins moindre que pour le reste des salariés.
 
@@ -1491,7 +1433,6 @@ Les organismes concernés devront garantir l’information des cotisants concern
 
 <!-- p. 47 -->
 <!-- entete-page: Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 45 -->
 
 ##### d) Suivi de la mise en œuvre
 
@@ -1499,12 +1440,9 @@ Le dispositif est notamment suivi dans le cadre de l’annexe 4 au PLFSS et de l
 
 <!-- p. 48 -->
 <!-- entete-page: Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance -->
-<!-- pied-page: 46 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p048-t098 pages=48-49 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Article L. 136-1-1 du code de la sécurité sociale avant modification (apprentis) | + | Article L. 136-1-1 du code de la sécurité sociale après modification (apprentis) | Article L. 136-1-1 du code de la sécurité sociale après modification (apprentis) |
 | --- | --- | --- | --- |
@@ -1516,11 +1454,9 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 49 -->
 <!-- entete-page: Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 47 -->
 
 <!-- p. 50 -->
 <!-- entete-page: Article 7 – Rationalisation des exonérations sociales pour les contrats d’apprentissage, les entreprises d’armement maritime, les jeunes entreprises innovantes et les jeunes entreprises de croissance -->
-<!-- pied-page: 48 • PLFSS 2025 - Annexe 9 -->
 
 ###### Article 131 de la loi n° 2003-1311 du 30 décembre 2003 de
 
@@ -1541,7 +1477,6 @@ I.-Les revenus d'activité tels qu'ils sont pris en compte pour la déterminatio
 …
 
 <!-- p. 51 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 49 -->
 
 # Article 8 – Transferts financiers au sein des administrations de sécurité sociale
 
@@ -1577,7 +1512,6 @@ Le présent article prévoit la possibilité d’affecter à la branche vieilles
 
 <!-- p. 52 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: 50 • PLFSS 2025 - Annexe 9 -->
 
 Le plafonnement de la compensation à l’UNEDIC du coût de la réduction générale de cotisations patronales mis en place dans la LFSS pour 2024 n’a pas été pris en compte dans le calcul du taux de réfaction au titre du risque de non-recouvrement appliqué aux sommes reversées par les URSSAF à l’Unedic. Il en résulte que cette réfaction s’applique désormais y compris à des sommes qui ne sont plus versées à l’Unedic. Il est cependant plus juste de n’appliquer cette réfaction que sur les seules sommes effectivement dues à l’attributaire. Il est donc proposé d’apporter une précision en ce sens.
 
@@ -1619,7 +1553,6 @@ Il est de jurisprudence constante par la CJUE qu’il appartient ainsi à la lé
 
 <!-- p. 53 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 51 -->
 
 -de déterminer les conditions du droit ou de l'obligation de s'affilier à un régime de sécurité sociale ou à telle ou telle branche de pareil régime ;
 
@@ -1647,10 +1580,8 @@ Aucune.
 
 ### IV. Évaluation des impacts
 
-#### 1. Impact financier global
-
 <!-- tableau id=p053-t448 pages=53 -->
-\1. Impact financier global
+- **Titre** : 1. Impact financier global
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2027 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2028 |
 | --- | --- | --- | --- | --- | --- |
@@ -1669,7 +1600,6 @@ Concernant l’impact financier présenté pour la branche maladie, celui-ci ré
 
 <!-- p. 54 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: 52 • PLFSS 2025 - Annexe 9 -->
 
 -Le transfert réalisé de la branche maladie vers la branche famille (- 11,1 M€) au titre de la compensation du coût de la mesure de cumul de l’exonération « Jeunes agriculteurs » et de la réduction générale dégressive sur les cotisations de la branche famille et maladie ; la branche Maladie étant au total affectataire de 25 M€ au titre de la compensation de cette mesure, le montant de la compensation reçue, net de la rétrocession à la branche Famille, s’élèvera donc à 14 M€ ;
 
@@ -1721,7 +1651,6 @@ Sans objet.
 
 <!-- p. 55 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 53 -->
 
 ##### b) Impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations, etc.)
 
@@ -1751,12 +1680,9 @@ L’affectation des recettes aux branches de la sécurité sociale est retracée
 
 <!-- p. 56 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: 54 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p056-t098 pages=56 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Article L. 131-8 du code de la sécurité sociale avant modification | Article L. 131-8 du code de la sécurité sociale après modification |
 | --- | --- |
@@ -1765,7 +1691,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 57 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 55 -->
 
 la contribution sur les revenus d'activité ou, pour la contribution assise sur les autres revenus, à la Caisse nationale de l'assurance maladie ou, lorsqu'un régime n'est pas intégré financièrement au sens de l'article L. 134-4, à ce même régime, dans des conditions fixées par décret et pour la part correspondant à un taux de :
 
@@ -1825,7 +1750,6 @@ b) A la Caisse d'amortissement de la dette sociale, pour la part correspondant �
 
 <!-- p. 58 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: 56 • PLFSS 2025 - Annexe 9 -->
 
 c) A la Caisse nationale de solidarité pour l'autonomie, pour la part correspondant à un taux de 2,08 % ;
 
@@ -1885,7 +1809,6 @@ b) Du financement du fonds mentionné à l'article L. 815-26, à hauteur de ses 
 
 <!-- p. 59 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 57 -->
 
 c) A hauteur du solde du produit résultant des affectations mentionnées aux a et b du présent 8°, du financement des charges de la branche mentionnée au 1° de l'article L. 200-2 ;
 
@@ -1925,7 +1848,6 @@ La couverture des charges de l'assurance vieillesse et de l'assurance veuvage es
 
 <!-- p. 60 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: 58 • PLFSS 2025 - Annexe 9 -->
 
 Ces cotisations dont le taux est fixé par décret, sont pour partie à la charge de l'employeur et pour partie à la charge du salarié. La couverture des charges de l'assurance vieillesse et de l'assurance veuvage est également assurée par des cotisations à la charge des employeurs et des salariés et assises sur la totalité des revenus d'activité tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1 perçus par les travailleurs salariés ou assimilés. Le taux de ces cotisations est fixé par décret. La couverture des charges de l'assurance vieillesse et de l'assurance veuvage est également assurée par : 1° Le produit des contributions mentionnées aux articles L. 137-10, L. 137-11, L. 137-11-1, L. 137-11-2, L. 137-12, L. 137-15 et L. 137-30 du présent code ; 2° Les sommes issues de l'application du livre III de la troisième partie du code du travail et reçues en consignation par la Caisse des dépôts et consignations ou résultant de la liquidation des parts de fonds communs de placement par les organismes gestionnaires, des titres émis par des sociétés d'investissement à capital variable, des actions émises par les sociétés créées par les salariés en vue de la reprise de leur entreprise ou des actions ou coupures d'action de l'entreprise et n'ayant fait l'objet de la part des ayants droit d'aucune opération ou réclamation depuis trente ans ; 3° Les sommes versées par les employeurs au titre de l'article L. 2242-5-1 du même code ; 4° Les sommes acquises à l'État en application du 5° de l'article L. 1126-1 du code général de la propriété des personnes publiques ; 5° Le produit des parts fixes des redevances dues au titre de l'utilisation des fréquences 1 900-1 980 mégahertz et 2 110-2 170 mégahertz attribuées pour l'exploitation d'un réseau mobile en métropole en application du code des postes et des communications électroniques ; 6° Une fraction égale à 35 % du produit de l'ensemble des parts variables des redevances payées chaque année au titre de l'utilisation des fréquences 880-915 mégahertz, 925-960 mégahertz, 1 710-1 785 mégahertz, 1 805-1 880 mégahertz, 1 900-1 980 mégahertz et 2 110-2 170 mégahertz attribuées pour l'exploitation d'un réseau mobile en métropole en application du code des postes et des communications électroniques ; 7° Une contribution des régimes de retraite complémentaire mentionnés à l'article L. 921-4 du présent code, dont le montant est fixé par une convention entre ces régimes et le régime général approuvée par arrêté conjoint des ministres chargés de la sécurité sociale, du travail et du budget, pour participer à l'équilibre des régimes spéciaux mis en extinction. A défaut de fixation par une telle convention, au 30 juin de l'exercice en cours, de la contribution due par les régimes de retraite complémentaire pour tenir compte des conséquences financières, pour chacun des organismes, de la fermeture des régimes spéciaux mentionnés aux a à f du 3° de l'article L. 134-3, un décret fixe le montant de la contribution due au titre de cet exercice. Le recouvrement des cotisations mentionnées au présent article est assuré pour le compte de la caisse nationale d'assurance vieillesse par les unions de recouvrement. Le contrôle et le contentieux du recouvrement sont également exercés par ces unions.
 
@@ -1933,7 +1855,6 @@ Ces cotisations dont le taux est fixé par décret, sont pour partie à la charg
 
 <!-- p. 61 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 59 -->
 
 <!-- tableau id=p061-t054 pages=61 -->
 |  |  | contrôle et le contentieux du recouvrement sont également exercés par ces unions. | contrôle et le contentieux du recouvrement sont également exercés par ces unions. |
@@ -1945,7 +1866,6 @@ Ces cotisations dont le taux est fixé par décret, sont pour partie à la charg
 
 <!-- p. 62 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: 60 • PLFSS 2025 - Annexe 9 -->
 
 2 de la loi n° 84-53 du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale ainsi que pour la majoration mentionnée à l'article 12-2-1 de la même loi ; e) Pour la contribution mentionnée au 1° du I et, le cas échéant, la contribution mentionnée au III de l'article L. 2135-10 du code du travail ; f) Pour les cotisations ou contributions autres que celles d'origine légale ou conventionnelle prévues par la loi mentionnées au 1° de l'article L. 133-5-7 du présent code. Le taux mentionné au troisième alinéa du présent 5° est fixé par attributaire ou catégorie d'attributaires, dans des conditions fixées par décret en Conseil d'État, par arrêté des ministres chargés de la sécurité sociale et du budget dans la limite, pour les cotisations ou contributions dont le recouvrement est transféré aux organismes mentionnés aux articles L. 213-1 et L. 752-4 du présent code à compter du 1er janvier 2020, du taux moyen de non recouvrement de ces cotisations ou contributions observé l'année précédant celle du transfert de compétence. (1) Sans préjudice de l'application des troisième à dixième alinéas du présent 5°, l'Agence centrale des organismes de sécurité sociale applique sur les sommes recouvrées par les organismes mentionnés aux articles L. 213-1 et L. 752-4 des frais de gestion déterminés dans des conditions prévues par décret en Conseil d'État. Les modalités selon lesquelles l'Agence centrale des organismes de sécurité sociale met à disposition des attributaires les informations nécessaires à l'exercice de leurs missions sont définies par décret en Conseil d'État. 5° bis De recevoir le produit global des impôts et taxes mentionnés à l'article L. 131-8 pour le compte des régimes et des fonds concernés et de le répartir entre ces régimes et ces fonds en application du même article L. 131-8 ; 6° De contrôler les opérations immobilières des unions de recouvrement et la gestion de leur patrimoine immobilier. 7° De compenser la perte de cotisations sociales effectivement recouvrées résultant, pour les régimes mentionnés à l'article L. 921-4, du présent code et à l'article L. 6527-1 du code des transports, du dispositif de réduction dégressive prévu à l'article L. 241-13 du présent code applicable sur les cotisations dues à ces régimes par les employeurs relevant des organismes mentionnés aux articles L. 213-1 et L. 752-1 ainsi que des organismes de recouvrement mentionnés à l'article L. 723-1 du code rural et de la pêche maritime et à l'article L. 6527-2 du code des transports ; 7° bis De compenser, dans la limite d'un montant fixé par arrêté des ministres chargés du travail, de la sécurité sociale et du budget, la perte de cotisations résultant, pour l'organisme mentionné au premier alinéa de l'article L. 5427-1 du code du travail, du dispositif de réduction dégressive prévu à l'article L. 241-13 du présent code, applicable aux cotisations dues à cet organisme par les employeurs relevant des organismes de recouvrement mentionnés aux articles L. 133-9, L. 213-1 et L. 752-1 du présent code ainsi qu'à ceux mentionnés aux a à f de l'article L. 5427-1 du code du travail ;
 
@@ -1953,14 +1873,12 @@ Ces cotisations dont le taux est fixé par décret, sont pour partie à la charg
 
 <!-- p. 63 -->
 <!-- entete-page: Article 8 – Transferts financiers au sein des administrations de sécurité sociale -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 61 -->
 
 8° D'assurer, en matière de marchés publics de services bancaires, la fonction de centrale d'achat, au sens de l'article 26 de l'ordonnance n° 2015-899 du 23 juillet 2015, pour le compte des caisses nationales et des organismes locaux du régime général.
 
 ce montant ne peuvent se voir appliquer le taux forfaitaire prévu au troisième alinéa du 5° du présent article. 8° D'assurer, en matière de marchés publics de services bancaires, la fonction de centrale d'achat, au sens de l'article 26 de l'ordonnance n° 2015-899 du 23 juillet 2015, pour le compte des caisses nationales et des organismes locaux du régime général.
 
 <!-- p. 64 -->
-<!-- pied-page: 62 • PLFSS 2025 - Annexe 9 -->
 
 # Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z
 
@@ -2004,7 +1922,6 @@ Pour les médicaments dispensés en rétrocession, il existe en 2024 des codes p
 
 <!-- p. 65 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 63 -->
 
 Cependant, l’appel de la clause de sauvegarde en année n impose de disposer de l’ensemble du périmètre de dépenses remboursées par laboratoire pour l’année n-1 afin de calculer la part « croissance » de la clause. Or il subsistera, pour 2024, des dépenses de médicaments remboursés relevant de codes prestations non affinés qui ne pourront pas être imputées à un laboratoire. Si les montants en jeu restent modérés (moins de 200M€) par rapport à l’ensemble de l’assiette (pour rappel M 2024 a été fixé à 26,4 Md€), il est nécessaire d’adopter une mesure visant à sécuriser la méthodologie de calcul de la contribution en montants remboursés lors de cette phase transitoire pour permettre la mise en œuvre de cette réforme.
 
@@ -2048,7 +1965,6 @@ Par ailleurs, il est proposé de toiletter et simplifier certaines dispositions 
 
 <!-- p. 66 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: 64 • PLFSS 2025 - Annexe 9 -->
 
 Enfin, il est proposé de supprimer du code de la sécurité sociale les dispositions désormais obsolètes concernant l’hépatite C.
 
@@ -2088,7 +2004,6 @@ L'article 48 du Traité sur le fonctionnement de l’Union européenne (TFUE) se
 
 <!-- p. 67 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 65 -->
 
 Il est de jurisprudence constante de la Cour de justice de l’Union européenne (CJJUE) qu’il appartient ainsi à la législation de chaque État membre :
 
@@ -2110,10 +2025,8 @@ Concernant la clause de sauvegarde relative au dispositif médical des modificat
 
 La présente mesure propose d’abroger la section 3 relative aux médicaments destinés au traitement de l’hépatite C (articles L. 138-19-1 à L.138-19-7 du CSS).
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p067-t408 pages=67 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'outre-mer | Collectivités d'outre-mer |
 | --- | --- |
@@ -2140,7 +2053,6 @@ L’impact de cette mesure se fera à rendement constant de la clause de sauvega
 
 <!-- p. 68 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: 66 • PLFSS 2025 - Annexe 9 -->
 
 -Famille
 
@@ -2198,7 +2110,6 @@ Un décret viendra préciser les modalités de transmission des données relativ
 
 <!-- p. 69 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 67 -->
 
 ##### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -2214,12 +2125,9 @@ Le suivi de la mise en œuvre de la mesure sera réalisé dans le cadre du suivi
 
 <!-- p. 70 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: 68 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p070-t098 pages=70 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Article L. 138-10 du code de la sécurité sociale avant modification | Article L. 138-10 du code de la sécurité sociale après modification |
 | --- | --- |
@@ -2229,7 +2137,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 71 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 69 -->
 
 <!-- tableau id=p071-t054 pages=71 -->
 | I.-Le montant total de la contribution prévue à l'article L. 138-10 est égal à 90 % de la différence entre le montant remboursé par l'assurance maladie et le montant M définis au I du même article L. 138-10. II.-Le montant de la contribution due par chaque entreprise mentionnée au I de l'article L. 138-10 est déterminé : 1° A concurrence de 70 %, au prorata du montant remboursé par l'assurance maladie au titre des médicaments qu'elle exploite, importe ou distribue au sein du montant total remboursé par l'assurance maladie défini au même I ; 2° A concurrence de 30 %, en fonction de la progression du montant remboursé par l'assurance maladie au titre des médicaments que l'entreprise exploite, importe ou distribue par rapport à l'année précédente défini audit I. III.-Le montant de la contribution est minoré, le cas échéant, des remises versées au titre de l'article L. 138 13. Les entreprises créées depuis moins d'un an ne sont pas redevables de la part mentionnée au 2° du II du présent article, sauf si la création résulte de la scission ou de la fusion d'une entreprise ou d'un groupe. Le montant de la contribution due par chaque entreprise redevable ne peut excéder 12 % du montant total remboursé par l'assurance maladie selon les modalités définies à l'article L. 138-10 au titre des médicaments que cette entreprise exploite, importe ou distribue. | + | I.-Le montant total de la contribution prévue à l'article L. 138-10 est égal à 90 % de la différence entre le montant remboursé par l'assurance maladie et le montant M définis au I du même article L. 138-10. II.-Le montant de la contribution due par chaque entreprise mentionnée au I de l'article L. 138-10 est déterminé : 1° A concurrence de 70 %, au prorata du montant remboursé par l'assurance maladie au titre des médicaments qu'elle exploite, importe ou distribue au sein du montant total remboursé par l'assurance maladie défini au même I ; 2° A concurrence de 30 %, en fonction de la progression du montant remboursé par l'assurance maladie au titre des médicaments que l'entreprise exploite, importe ou distribue par rapport à l'année précédente défini audit I. III.-Le montant de la contribution est minoré, le cas échéant, des remises versées au titre de l'article L. 138 13. III. - Par dérogation au II : 1° Lorsque le montant remboursé par l’assurance maladie aux assurés sociaux au titre d’un ou plusieurs médicaments mentionnés au II de l’article L. 138-10 dont une entreprise exploite, assure la distribution ou l’importation parallèle, minoré des marges, honoraires de dispensation et taxes mentionnés au I du même article, est inférieur au montant des remises déductibles mentionnées au même I cette entreprise est redevable, le montant de la contribution due par celle-ci est nul ; 2° Les entreprises créées depuis moins d'un an ne sont pas redevables de la part mentionnée au 2° du II du présent article, sauf si la création résulte de la scission ou de la fusion d'une entreprise ou d'un groupe dans les conditions mentionnées à l’article L. 138-14. IV. - Lorsque l’entreprise exploitant une spécialité mentionnée au II de l’article L. 138 10 cesse l’exploitation de cette spécialité et la transfère à une autre entreprise, la date d’entrée en vigueur de l’arrêté déterminant le changement d’exploitant publié au Journal officiel de la République française, est retenue comme date de référence pour le calcul des montants remboursés par l’assurance maladie imputés à chaque entreprise, au titre de la spécialité concernée. V. - Le montant de la contribution due par chaque entreprise redevable, déterminé conformément aux II à IV du présent article, ne peut excéder 12 % du montant total remboursé par l'assurance maladie au titre des médicaments que cette entreprise exploite, importe ou distribue, calculé selon les modalités définies à l'article L. 138-10. | I.-Le montant total de la contribution prévue à l'article L. 138-10 est égal à 90 % de la différence entre le montant remboursé par l'assurance maladie et le montant M définis au I du même article L. 138-10. II.-Le montant de la contribution due par chaque entreprise mentionnée au I de l'article L. 138-10 est déterminé : 1° A concurrence de 70 %, au prorata du montant remboursé par l'assurance maladie au titre des médicaments qu'elle exploite, importe ou distribue au sein du montant total remboursé par l'assurance maladie défini au même I ; 2° A concurrence de 30 %, en fonction de la progression du montant remboursé par l'assurance maladie au titre des médicaments que l'entreprise exploite, importe ou distribue par rapport à l'année précédente défini audit I. III.-Le montant de la contribution est minoré, le cas échéant, des remises versées au titre de l'article L. 138 13. III. - Par dérogation au II : 1° Lorsque le montant remboursé par l’assurance maladie aux assurés sociaux au titre d’un ou plusieurs médicaments mentionnés au II de l’article L. 138-10 dont une entreprise exploite, assure la distribution ou l’importation parallèle, minoré des marges, honoraires de dispensation et taxes mentionnés au I du même article, est inférieur au montant des remises déductibles mentionnées au même I cette entreprise est redevable, le montant de la contribution due par celle-ci est nul ; 2° Les entreprises créées depuis moins d'un an ne sont pas redevables de la part mentionnée au 2° du II du présent article, sauf si la création résulte de la scission ou de la fusion d'une entreprise ou d'un groupe dans les conditions mentionnées à l’article L. 138-14. IV. - Lorsque l’entreprise exploitant une spécialité mentionnée au II de l’article L. 138 10 cesse l’exploitation de cette spécialité et la transfère à une autre entreprise, la date d’entrée en vigueur de l’arrêté déterminant le changement d’exploitant publié au Journal officiel de la République française, est retenue comme date de référence pour le calcul des montants remboursés par l’assurance maladie imputés à chaque entreprise, au titre de la spécialité concernée. V. - Le montant de la contribution due par chaque entreprise redevable, déterminé conformément aux II à IV du présent article, ne peut excéder 12 % du montant total remboursé par l'assurance maladie au titre des médicaments que cette entreprise exploite, importe ou distribue, calculé selon les modalités définies à l'article L. 138-10. |
@@ -2241,7 +2148,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 72 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: 70 • PLFSS 2025 - Annexe 9 -->
 
 médicaments mentionnés à l'article L. 138-10 bénéficiant d'une autorisation ou d'un cadre de prescription compassionnelle mentionnés aux articles L. 5121-12 et L. 5121-12-1 du code de la santé publique et de la prise en charge associée mentionnée aux articles L. 162-16-5-1 et L. 162-16-5-2 du présent code, d'une prise en charge au titre de l'article L. 162-16-5-1-2 ou du dispositif de prise en charge d'accès direct prévu à l'article 62 de la loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022, dont le syndicat représentatif est signataire de l'accord mentionné au premier alinéa de l'article L. 162-17-4, peuvent également signer avec le comité un accord prévoyant le versement d'une remise. Une entreprise signataire d'un tel accord est exonérée de la contribution si la remise qu'elle verse en application de l'accord est supérieure ou égale à 95 % du montant dont elle est redevable au titre de la contribution. Par dérogation au deuxième alinéa, pour une entreprise redevable de la contribution qui a accepté, par convention conclue avec le Comité économique des produits de santé au titre des articles L. 162-16-4, L. 162-16-4-1, L. 162-16-5 ou L. 162-16-6, une baisse du prix net d'une ou plusieurs spécialités qu'elle exploite, prenant effet au cours de l'année au titre de laquelle la contribution est due, le taux mentionné au deuxième alinéa du présent article peut être fixé entre 80 % et 95 %. Le taux mentionné à la première phrase du présent alinéa applicable à chaque entreprise est déterminé selon un barème fixé par arrêté des ministres chargés de la santé et de la sécurité sociale en fonction du montant des économies réalisées par l'assurance maladie du fait de la baisse du prix net de ces spécialités pour l'année au titre de laquelle la contribution est due ainsi que du montant remboursé par l'assurance maladie au titre des médicaments que l'entreprise exploite, calculé selon les modalités prévues au I de l'article L. 138-10. Le prix net mentionné au troisième alinéa du présent article est calculé en défalquant les remises mentionnées aux articles L. 162-17-5, L. 162-18 et L. 162-22-7-1 du prix de vente au public mentionné aux articles L. 162-16-4 et L. 162-16-4-1, minoré des marges prévues par la décision mentionnée à l'article L. 162-38 et des taxes en vigueur, du prix de cession au public mentionné à l'article L. 162-16-5 ou du tarif de responsabilité mentionné à l'article L. 162-16-6.
 
@@ -2268,7 +2174,6 @@ I. - Avant le 15 juin juillet de l'année suivant celle pour laquelle la contrib
 
 <!-- p. 73 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 71 -->
 
 <!-- tableau id=p073-t054 pages=73 -->
 | L'agence centrale des organismes de sécurité sociale communique sans délai aux entreprises redevables concernées la liste des médicaments pris en compte dans le calcul du montant total remboursé par l'assurance maladie au titre des médicaments qu'elles exploitent, importent ou distribuent. II. - Au plus tard le 1er octobre de l'année suivant l'année au titre de laquelle la contribution est due, les organismes chargés du recouvrement de la contribution notifient à chaque entreprise le montant de la contribution dont elle est redevable. III. - La contribution est intégralement versée par chaque entreprise redevable au plus tard le 1er novembre de l'année suivant celle au titre de laquelle la contribution est due. IV. - Lorsque l'entreprise redevable méconnaît le délai de rectification mentionné au dernier alinéa du même I, l'organisme chargé du recouvrement de la contribution met à sa charge une majoration forfaitaire pour correction tardive. Cette majoration forfaitaire est égale à 0,05 % du montant total remboursé par l'assurance maladie au titre des médicaments que l'entreprise exploite, importe ou distribue, par période de quinze jours de retard, sans pouvoir être inférieure à 2 000 euros ni supérieure à 100 000 euros. Son produit est affecté selon les modalités prévues à l'article L. 162-37. | + | L'agence centrale des organismes de sécurité sociale communique sans délai aux entreprises redevables concernées la liste des médicaments pris en compte dans le calcul du montant total remboursé par l'assurance maladie au titre des médicaments qu'elles exploitent, importent ou distribuent. L'Agence centrale des organismes de sécurité sociale communique sans délai aux entreprises assujetties concernées la liste des médicaments pris en compte dans le calcul du montant total remboursé par l'assurance maladie au titre des médicaments qu'elles exploitent, importent ou distribuent. Les entreprises concernées sont réputées avoir accepté cette liste en l’absence de demande de rectification de leur part dans un délai de vingt jours. Avant le 31 juillet, le comité économique des produits de santé communique à l'organisme mentionné au deuxième alinéa, pour chaque assujetti, le montant des remises mentionnées aux articles L. 162-16-5-1-1, L. 162-16-5-2, L. 162-17-5, L. 162-18, L. 162-18-1, L. 162-18-2 et L. 162-22-7-1. II. - Au plus tard le 1er octobre de l'année suivant l'année au titre de laquelle la contribution est due, les organismes chargés du recouvrement de la contribution notifient à chaque entreprise le montant de la contribution dont elle est redevable. III. - La contribution est intégralement versée par chaque entreprise redevable au plus tard le 1er novembre de l'année suivant celle au titre de laquelle la contribution est due. IV. – Lorsque la date du 15 juin mentionnée au I ne peut être respectée du fait d’un défaut ou d’une absence de transmission des données, la date de notification mentionnée au II est retardée à due concurrence et la date de versement de la contribution mentionnée au III est reportée un mois après cette notification. IV. - Lorsque l'entreprise redevable méconnaît le délai de rectification mentionné au dernier alinéa du même I, l'organisme chargé du recouvrement de la contribution met à sa charge une majoration forfaitaire pour correction tardive. Cette majoration forfaitaire est égale à 0,05 % du montant total remboursé par l'assurance maladie au titre des médicaments que l'entreprise exploite, importe ou distribue, par période de quinze jours de retard, sans pouvoir être inférieure à 2 000 euros ni supérieure à 100 000 euros. Son produit est affecté selon les modalités prévues à l'article L. 162-37. |
@@ -2282,7 +2187,6 @@ I. - Avant le 15 juin juillet de l'année suivant celle pour laquelle la contrib
 
 <!-- p. 74 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: 72 • PLFSS 2025 - Annexe 9 -->
 
 La prise en charge des produits et prestations mentionnés à l'article L. 165-1 en sus des prestations d'hospitalisation conformément à l'article L. 162-22-7 et la prise en charge transitoire mentionnée à l'article L. 165-1-5 sont subordonnées à l'assujettissement des dépenses remboursées afférentes à ces produits et prestations à la contribution prévue au présent article.
 
@@ -2332,7 +2236,6 @@ L'assiette de la contribution définie à l'article L. 138-19-8 est égale au mo
 
 <!-- p. 75 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 73 -->
 
 figurant sur la liste mentionnée au second alinéa de l'article L. 138-19-1 dont le chiffre d'affaires hors taxes correspondant est inférieur à 45 millions d'euros. Pour les médicaments bénéficiant d'une autorisation prévue à l'article L. 5121-12 du code de la santé publique ou pris en charge en application de l'article L. 162-16-5-2 du présent code et dont le prix ou le tarif de remboursement n'a pas encore été fixé en application des articles L. 162-16-4, L. 162-16-5 ou L. 162-16-6, un montant prévisionnel de la remise due en application de l'article L. 162-16-5-1 est calculé pour la détermination de l'assiette de la contribution. Ce montant prévisionnel est égal au nombre d'unités déclarées sur l'année considérée par l'entreprise concernée au Comité économique des produits de santé en application du deuxième alinéa du même article L. 162-16-5-1, multiplié par un montant correspondant à 30 % de l'indemnité maximale déclarée en application du premier alinéa dudit article.
 
@@ -2349,10 +2252,8 @@ figurant sur la liste mentionnée au second alinéa de l'article L. 138-19-1 don
 
 ###### Article L.138-19-3 du code de la sécurité sociale après
 
-###### modification
-
 <!-- tableau id=p075-t301 pages=75 -->
-modification
+- **Titre** : modification
 
 | Le montant total de la contribution est calculé comme suit : › MONTANT DU CHIFFRE D'AFFAIRES de l'ensemble des entreprises redevables (S) | Le montant total de la contribution est calculé comme suit : › TAUX DE LA CONTRIBUTION (exprimé en % de la part du chiffre d'affaires concernée) | Le montant total de la contribution est calculé comme suit : MONTANT DU CHIFFRE TAUX DE LA › D'AFFAIRES de l'ensemble des entreprises redevables (S) | Le montant total de la contribution est calculé comme suit : MONTANT DU CHIFFRE TAUX DE LA › CONTRIBUTION (exprimé en % de la part du chiffre d'affaires concernée) |
 | --- | --- | --- | --- |
@@ -2375,7 +2276,6 @@ Le montant cumulé des contributions mentionnées aux articles L. 138-10 et L. 1
 
 <!-- p. 76 -->
 <!-- entete-page: Article 9 – Clarifier les modalités d’appel et de calcul des clauses de sauvegarde M et Z -->
-<!-- pied-page: 74 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p076-t054 pages=76 -->
 |  | Article L.138-19-5 du code de la sécurité sociale avant |  | Article L.138-19-5 du code de la sécurité sociale après |
@@ -2391,7 +2291,6 @@ Le montant cumulé des contributions mentionnées aux articles L. 138-10 et L. 1
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 75 -->
 
 # Article 13 – Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes et allongement de la durée des ressources permanentes auxquelles l’ACOSS peut recourir
 
@@ -2429,7 +2328,6 @@ Ces plafonds sont significativement relevés en 2025 pour l’ACOSS et la CNRACL
 
 <!-- p. 78 -->
 <!-- entete-page: Article 13 – Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes et allongement de la durée des ressources permanentes auxquelles l’ACOSS peut recourir -->
-<!-- pied-page: 76 • PLFSS 2025 - Annexe 9 -->
 
 S’agissant des deux autres plafonds prévus respectivement pour la Caisse de prévoyance et de retraite du personnel ferroviaire (CPRPF) et de la Caisse autonome nationale de sécurité sociale dans les mines (CANSSM), ils permettront respectivement, comme chaque année, de faire face au décalage de versement de la dotation d’équilibre à la CPRPF et de financer les reports à nouveau négatifs de la CANSSM1.
 
@@ -2443,7 +2341,6 @@ dotation ne permet pas de faire disparaître les besoins de trésorerie structur
 
 <!-- p. 79 -->
 <!-- entete-page: Article 13 – Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes et allongement de la durée des ressources permanentes auxquelles l’ACOSS peut recourir -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 77 -->
 
 ###### Mesure n°2 - Permettre à l’ACOSS de recourir à des ressources non permanentes d’une durée inférieure à 24 mois
 
@@ -2453,7 +2350,6 @@ Cependant, même si le cadre juridique permet de contracter des emprunts d’une
 
 <!-- p. 80 -->
 <!-- entete-page: Article 13 – Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes et allongement de la durée des ressources permanentes auxquelles l’ACOSS peut recourir -->
-<!-- pied-page: 78 • PLFSS 2025 - Annexe 9 -->
 
 Si un redressement à moyen terme de la trajectoire de la sécurité sociale, engagé par le projet de loi de financement, est la seule mesure de nature à garantir la pérennité globale du système de financement, la sécurisation des conditions de gestion de la trésorerie de la sécurité sociale demeure nécessaire.
 
@@ -2493,7 +2389,6 @@ L'article 48 du Traité sur le fonctionnement de l’Union européenne (TFUE) se
 
 <!-- p. 81 -->
 <!-- entete-page: Article 13 – Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes et allongement de la durée des ressources permanentes auxquelles l’ACOSS peut recourir -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 79 -->
 
 Il est de jurisprudence constante de la Cour de justice de l’Union européenne (CJJUE) qu’il appartient ainsi à la législation de chaque État membre :
 
@@ -2543,7 +2438,6 @@ Sans objet
 
 <!-- p. 82 -->
 <!-- entete-page: Article 13 – Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes et allongement de la durée des ressources permanentes auxquelles l’ACOSS peut recourir -->
-<!-- pied-page: 80 • PLFSS 2025 - Annexe 9 -->
 
 ##### b) impacts sociaux
 
@@ -2599,12 +2493,9 @@ La politique de financement de l’ACOSS est approuvée par les ministres charg�
 
 <!-- p. 83 -->
 <!-- entete-page: Article 13 – Liste et plafonds de trésorerie des régimes et organismes habilités à recourir à des ressources non permanentes et allongement de la durée des ressources permanentes auxquelles l’ACOSS peut recourir -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 81 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p083-t098 pages=83 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L.139-3 du code de la sécurité sociale avant |  | Article L.139-3 du code de la sécurité sociale après |
 | --- | --- | --- | --- |
@@ -2613,7 +2504,6 @@ Annexe : version consolidée des articles modifiés
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- pied-page: 82 • PLFSS 2025 - Annexe 9 -->
 
 # Article 15 – Régulation des dépenses dans le champ conventionnel
 
@@ -2653,7 +2543,6 @@ Enfin, il a été envisagé de recourir à la procédure de règlement arbitral 
 
 <!-- p. 85 -->
 <!-- entete-page: Article 15 – Régulation des dépenses dans le champ conventionnel -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 83 -->
 
 #### 2. Justification de la place en loi de financement de la sécurité sociale
 
@@ -2695,10 +2584,8 @@ La mesure pourrait trouver sa place au sein de la section 2.2. du chapitre 2 du 
 
 Sans objet
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p085-t730 pages=85-86 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'outre-mer |  |
 | --- | --- |
@@ -2711,7 +2598,6 @@ c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 <!-- p. 86 -->
 <!-- entete-page: Article 15 – Régulation des dépenses dans le champ conventionnel -->
-<!-- pied-page: 84 • PLFSS 2025 - Annexe 9 -->
 
 ### IV. Évaluation des impacts
 
@@ -2722,7 +2608,7 @@ Le cadre juridique proposé pour la signature d’accords de maîtrise des dépe
 S’agissant de la biologie, le protocole existe déjà et comporte des économies sous-jacentes intégrées dans la construction de l’ONDAM.
 
 <!-- tableau id=p086-t312 pages=86 -->
-S’agissant en revanche de l’imagerie, le protocole pourrait permettre de réaliser une économie de l’ordre de 100 M€ par an au cours des trois prochaines années.
+- **Titre** : S’agissant en revanche de l’imagerie, le protocole pourrait permettre de réaliser une économie de l’ordre de 100 M€ par an au cours des trois prochaines années.
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2024 (rectificatif) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2027 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2028 |
 | --- | --- | --- | --- | --- | --- |
@@ -2755,7 +2641,6 @@ Sans objet
 
 <!-- p. 87 -->
 <!-- entete-page: Article 15 – Régulation des dépenses dans le champ conventionnel -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 85 -->
 
 ##### c) impacts sur l’environnement
 
@@ -2799,12 +2684,9 @@ Le suivi de la mesure sera réalisé dans le cadre du suivi de l’évolution de
 
 <!-- p. 88 -->
 <!-- entete-page: Article 15 – Régulation des dépenses dans le champ conventionnel -->
-<!-- pied-page: 86 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p088-t098 pages=88 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Titre 2.2. du chapitre II du titre VI du livre Ier de la partie législative du code de la sécurité sociale « Accords de bon usage et contrats de bonne pratique des soins » avant modification | Titre 2.2. du chapitre II du titre VI du livre Ier de la partie législative du code de la sécurité sociale « Accords de maîtrise des dépenses, accords de bon usage et contrats de bonne pratique des soins » après modification |
 | --- | --- |
@@ -2817,7 +2699,6 @@ Annexe : version consolidée des articles modifiés
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 87 -->
 
 # Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions
 
@@ -2851,7 +2732,6 @@ Si l’examen prescrit est réalisé malgré l’absence de formulaire ou lorsqu
 
 <!-- p. 90 -->
 <!-- entete-page: Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions -->
-<!-- pied-page: 88 • PLFSS 2025 - Annexe 9 -->
 
 -le biologiste est tenu d’informer le patient du caractère non remboursable de cet acte, de lui demander son accord pour le réaliser et de mentionner cet examen non remboursable sur la feuille de soins.
 
@@ -2897,7 +2777,6 @@ Il n’existe pas de règlement ou de jurisprudence s’appliquant spécifiqueme
 
 <!-- p. 91 -->
 <!-- entete-page: Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 89 -->
 
 #### 2. Introduction de la mesure dans l’ordre juridique interne
 
@@ -2911,10 +2790,8 @@ Le nouvel article L. 162-1-7-1 proposé inclut l’accompagnement à la prescrip
 
 ##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
-###### Collectivités d'outre-mer
-
 <!-- tableau id=p091-t239 pages=91 -->
-Collectivités d'outre-mer
+- **Titre** : Collectivités d'outre-mer
 
 |  |  |
 | --- | --- |
@@ -2949,7 +2826,6 @@ La mesure présentée dans ce PLFSS se déploierait dans un premier temps auprè
 
 <!-- p. 92 -->
 <!-- entete-page: Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions -->
-<!-- pied-page: 90 • PLFSS 2025 - Annexe 9 -->
 
 - Concernant la clarification sur le champ du dispositif médical, le niveau d’économie généré dépendrait du champ d’application défini.
 
@@ -2957,7 +2833,6 @@ Un exemple de mésusage est celui des capteurs de glycémie (mesure en continue 
 
 <!-- p. 93 -->
 <!-- entete-page: Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 91 -->
 
 <!-- tableau id=p093-t054 pages=93 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2024 (rectificatif) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2027 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2028 |
@@ -3012,7 +2887,6 @@ L’introduction de nouveaux actes et prestations dans les dispositions d’acco
 
 <!-- p. 94 -->
 <!-- entete-page: Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions -->
-<!-- pied-page: 92 • PLFSS 2025 - Annexe 9 -->
 
 ##### c) impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques
 
@@ -3042,12 +2916,9 @@ L’évolution des dépenses de biologie et de transports sanitaires fera l’ob
 
 <!-- p. 95 -->
 <!-- entete-page: Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 93 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p095-t098 pages=95 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L.162-1-7-1 avant modification |  | Article L. 162-1-7-1 après modification |
 | --- | --- | --- | --- |
@@ -3058,7 +2929,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 96 -->
 <!-- entete-page: Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions -->
-<!-- pied-page: 94 • PLFSS 2025 - Annexe 9 -->
 
 un autre professionnel de santé dans des conditions fixées par voie réglementaire.
 
@@ -3124,7 +2994,6 @@ Lorsqu'une anomalie est constatée par la caisse ou le service médical, ceux-ci
 
 <!-- p. 97 -->
 <!-- entete-page: Article 16 – Extension du champ de l’accompagnement à la pertinence des prescriptions -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 95 -->
 
 <!-- tableau id=p097-t054 pages=97 -->
 | Article 20-5-6 de l’ordonnance n°96-1122 du 20 décembre 1996 avant modification | Article 20-5-6 de l’ordonnance n°96-1122 du 20 décembre 1996 après modification |
@@ -3133,7 +3002,6 @@ Lorsqu'une anomalie est constatée par la caisse ou le service médical, ceux-ci
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- pied-page: 96 • PLFSS 2025 - Annexe 9 -->
 
 # Article 17 – Améliorer l’efficience des dépenses de transports de patients
 
@@ -3171,7 +3039,6 @@ Il n’existe pas d’autre option possible, le cadre législatif actuel ne perm
 
 <!-- p. 99 -->
 <!-- entete-page: Article 17 – Améliorer l’efficience des dépenses de transports de patients -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 97 -->
 
 #### 2. Justification de la place en loi de financement de la sécurité sociale
 
@@ -3211,10 +3078,8 @@ La mesure nécessite une modification de l’article L. 322-5 du code de la séc
 
 Sans objet.
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p099-t686 pages=99 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'outre-mer |  |
 | --- | --- |
@@ -3226,7 +3091,6 @@ c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 <!-- p. 100 -->
 <!-- entete-page: Article 17 – Améliorer l’efficience des dépenses de transports de patients -->
-<!-- pied-page: 98 • PLFSS 2025 - Annexe 9 -->
 
 Autres (Polynésie française, Nouvelle-Calédonie, Wallis-et-Futuna, TAAF) Mesure non applicable
 
@@ -3278,7 +3142,6 @@ Sans objet.
 
 <!-- p. 101 -->
 <!-- entete-page: Article 17 – Améliorer l’efficience des dépenses de transports de patients -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 99 -->
 
 #### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -3312,10 +3175,8 @@ Aucune information n’est à prévoir.
 
 Sans objet.
 
-## Annexe : version consolidée des articles modifiés
-
 <!-- tableau id=p101-t534 pages=101 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Article L. 322-5 du code de la sécurité sociale avant |  | Article L. 322-5 du code de la sécurité sociale après |
 | --- | --- | --- |
@@ -3327,7 +3188,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 102 -->
 <!-- entete-page: Article 17 – Améliorer l’efficience des dépenses de transports de patients -->
-<!-- pied-page: 100 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p102-t057 pages=102 -->
 | charge après application au prix facturé d'un coefficient de minoration. Les frais d'un transport effectué par une entreprise de taxi ne peuvent donner lieu à remboursement que si cette entreprise a préalablement conclu une convention avec un organisme local d'assurance maladie. Cette convention, conclue pour une durée au plus égale à cinq ans, conforme à une convention type établie par décision du directeur général de l'Union nationale des caisses d'assurance maladie après avis des organisations professionnelles nationales les plus représentatives du secteur, détermine, pour les prestations de transport par taxi, les tarifs de responsabilité. A l'exception de la tarification des transports partagés, ces tarifs de responsabilité ne peuvent excéder les tarifs des courses de taxis résultant de la réglementation des prix applicable à ce secteur. Cette convention définit les conditions dans lesquelles l'assuré peut être dispensé de l'avance des frais. Elle peut également prévoir la possibilité de subordonner le conventionnement à une durée d'existence préalable de l'autorisation de stationnement. | ses frais de transport sont pris en charge après application au prix facturé d'un coefficient de minoration. Les frais d'un transport effectué par une entreprise de taxi ne peuvent donner lieu à remboursement que si cette entreprise a préalablement conclu une convention avec un organisme local d'assurance maladie. Cette convention, conclue pour une durée au plus égale à cinq ans est conforme à une convention-type établie par décision du directeur général de l'Union nationale des caisses d'assurance maladie après avis des organisations professionnelles nationales les plus représentatives du secteur,. pour les prestations de transport par taxi, les tarifs de responsabilité. A l'exception de la tarification des transports partagés, ces tarifs de responsabilité ne peuvent excéder les tarifs des courses de taxis résultant de la réglementation des prix applicable à ce secteur. Cette convention définit les conditions dans lesquelles l'assuré peut être dispensé de l'avance des frais. Elle peut également prévoir la possibilité de subordonner le conventionnement à une durée d'existence préalable de l'autorisation de stationnement. Les frais d'un transport effectué par une entreprise de taxi ne peuvent donner lieu à remboursement que si cette entreprise a préalablement conclu une convention avec un |
@@ -3351,7 +3211,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 103 -->
 <!-- entete-page: Article 17 – Améliorer l’efficience des dépenses de transports de patients -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 101 -->
 
 <!-- tableau id=p103-t057 pages=103 -->
 | conventionnement à une durée d'existence préalable de l'autorisation de stationnement. convention-cadre nationale, |
@@ -3367,7 +3226,6 @@ Annexe : version consolidée des articles modifiés
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- pied-page: 102 • PLFSS 2025 - Annexe 9 -->
 
 # Article 18 – Plafonnement des rémunérations des personnels non médicaux exerçant en intérim
 
@@ -3384,9 +3242,9 @@ Cette mesure s’inscrit dans un contexte de forte augmentation des dépenses d�
 | --- | --- | --- | --- | --- | --- |
 | Dépenses d’intérim paramédical en EPS | 133 923 585 € | 181 904 738 € | 225 046 131 € | 337 839 072 € | 462 033 112 € |
 | › Dépenses d’intérim paramédical et médical en EPSMS | 16 742 500 € | 21 197 327 € | 30 021 631 € | 45 982 854 € | 50 621 777 € |
-<!-- /tableau -->
 
-Source : DGFiP, traitement ARS, traitements DGOS, au 31/12 de chaque année. Les comptes utilisés sont ceux présents dans la M21 et la M22 sous le numéro 6211- Personnel intérimaire.
+- **Source** : DGFiP, traitement ARS, traitements DGOS, au 31/12 de chaque année. Les comptes utilisés sont ceux présents dans la M21 et la M22 sous le numéro 6211- Personnel intérimaire.
+<!-- /tableau -->
 
 Les dépenses d’intérim sont en constante augmentation depuis 10 ans dans les établissements publics de santé et les établissements publics sociaux et médico-sociaux. La dynamique est largement portée par les personnels non-médicaux. Ainsi, dans les établissements publics de santé, entre 2014 et 2023, les dépenses en intérim ont plus que doublé pour le personnel médical (+160 %) et ont été multipliées par six pour le personnel paramédical (+547 %). Les dépenses en intérim pour le personnel médical et paramédical dans les établissements publics sociaux et médico-sociaux ont triplé entre 2014 et 2023 (+254 %). Au global, sur cette période, les dépenses d’intérim ont quadruplé dans les établissements publics de santé et les établissements publics sociaux et médico-sociaux (+300 %).
 
@@ -3406,7 +3264,6 @@ Sans passer par la loi, il aurait été possible de s’accorder avec la branche
 
 <!-- p. 105 -->
 <!-- entete-page: Article 18 – Plafonnement des rémunérations des personnels non médicaux exerçant en intérim -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 103 -->
 
 #### 2. Justification de la place en loi de financement de la sécurité sociale
 
@@ -3450,7 +3307,6 @@ Sans objet.
 
 <!-- p. 106 -->
 <!-- entete-page: Article 18 – Plafonnement des rémunérations des personnels non médicaux exerçant en intérim -->
-<!-- pied-page: 104 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p106-t062 pages=106 -->
 |  |  |
@@ -3467,14 +3323,14 @@ Sans objet.
 #### 1. Impact financier global
 
 <!-- tableau id=p106-t265 pages=106 -->
-L’évolution des dépenses d’intérim non-médical sur les cinq dernières années témoignent d’une augmentation significative de ce poste de dépenses pour les établissements sanitaires :
+- **Titre** : L’évolution des dépenses d’intérim non-médical sur les cinq dernières années témoignent d’une augmentation significative de ce poste de dépenses pour les établissements sanitaires :
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses d’intérim paramédical en EPS | 96 200 277 € | 133 923 585 € | 181 904 738 € | 225 046 131 € | 335 954 247 € |
-<!-- /tableau -->
 
-Source : M21 – la M22 confond l’intérim médical et paramédical
+- **Source** : M21 – la M22 confond l’intérim médical et paramédical
+<!-- /tableau -->
 
 Pour autant, cette augmentation ne résulte pas uniquement d’un effet prix lié à une potentielle augmentation du tarif des prestations d’intérim. Elle tient en partie à un effet volume, lié au recours accru à l’intérim paramédical au regard de la proportion importante de postes vacants.
 
@@ -3500,7 +3356,6 @@ La mesure vise à limiter les dépenses d’intérim non-médicales, au profit d
 
 <!-- p. 107 -->
 <!-- entete-page: Article 18 – Plafonnement des rémunérations des personnels non médicaux exerçant en intérim -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 105 -->
 
 ##### b) impacts sociaux
 
@@ -3556,7 +3411,6 @@ Sans objet.
 
 <!-- p. 108 -->
 <!-- entete-page: Article 18 – Plafonnement des rémunérations des personnels non médicaux exerçant en intérim -->
-<!-- pied-page: 106 • PLFSS 2025 - Annexe 9 -->
 
 ##### d) Suivi de la mise en œuvre
 
@@ -3564,7 +3418,6 @@ Sans objet.
 
 <!-- p. 109 -->
 <!-- entete-page: Article 18 – Plafonnement des rémunérations des personnels non médicaux exerçant en intérim -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 107 -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -3602,7 +3455,6 @@ Lorsque le comptable public constate, lors du contrôle qu'il exerce sur la rém
 
 <!-- p. 110 -->
 <!-- entete-page: Article 18 – Plafonnement des rémunérations des personnels non médicaux exerçant en intérim -->
-<!-- pied-page: 108 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p110-t054 pages=110 -->
 |  | conditions fixées par la réglementation. |
@@ -3612,7 +3464,6 @@ Lorsque le comptable public constate, lors du contrôle qu'il exerce sur la rém
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 109 -->
 
 # Article 19 – Mesures de lutte contre les pénuries de produits de santé
 
@@ -3656,7 +3507,6 @@ L’ANSM évolue dans son approche et renforce ses sanctions en cas de non-respe
 
 <!-- p. 112 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: 110 • PLFSS 2025 - Annexe 9 -->
 
 560 000 €. Le 24 septembre 2024, l'ANSM a prononcé 8,2 M€ de sanctions financières à l'encontre de 11 laboratoires pharmaceutiques qui n'ont pas respecté leurs 4 mois de stock de sécurité.
 
@@ -3698,7 +3548,6 @@ La mesure relève de la seule compétence de la France. Si le régime d’autori
 
 <!-- p. 113 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 111 -->
 
 ##### b) La mesure est-elle compatible avec le droit européen (dispositions de règlement ou de directive), tel qu’éclairé par la jurisprudence de la CJUE) : règles relatives à la concurrence, à l’égalité de traitement, …et/ou avec celle de la Cour européenne des droits de l’homme (CEDH) ?
 
@@ -3714,10 +3563,8 @@ Les dispositions sont insérées dans le code de la santé publique et dans le c
 
 Sans objet.
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p113-t298 pages=113 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'outre-mer | Collectivités d'outre-mer |
 | --- | --- |
@@ -3748,7 +3595,6 @@ L’économie attendue avec l’obligation de DAU d’amoxicilline et amoxicilli
 
 <!-- p. 114 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: 112 • PLFSS 2025 - Annexe 9 -->
 
 Il est possible d’illustrer le risque en prenant l’exemple – rétrospectif – d’achats publics dans le cadre de la lutte contre les infections à VRS, pour lesquels un produit comme un médicament préventif a pu fait l’objet d’achat public. Pour un stock permettant d’immuniser 80 % des nouveaux nés d'une classe d'âge, la valeur totale du stock pourrait atteindre environ 190 M€ (680 000 x 80 % x 350 € - à titre d'exemple). Faute de disposition organisant dans le temps une campagne d’immunisation, toute prise en charge d'un produit mis sur le marché en sus du stock public représenterait une double dépense pour les finances publiques. Dans l'exemple ci-dessus, si 20 % des immunisations annuelles étaient réalisées avec des produits hors stock Etat au même tarif, le surcoût pour les finances de l’assurance maladie serait de 11,4 M€ (avec l’hypothèse d’un taux de prise en charge de 30% par l’assurance maladie).
 
@@ -3789,7 +3635,6 @@ Sans objet.
 
 <!-- p. 115 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 113 -->
 
 ##### c) Impacts sur l’environnement
 
@@ -3833,7 +3678,6 @@ L’application de ces mesures fera l’objet d’un suivi dans le cadre de la c
 
 <!-- p. 116 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: 114 • PLFSS 2025 - Annexe 9 -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -3869,7 +3713,6 @@ Un arrêté des ministres chargés de la santé et de la sécurité sociale pré
 
 <!-- p. 117 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 115 -->
 
 <!-- tableau id=p117-t054 pages=117-118 -->
 | médicales dans lesquelles la substitution peut être effectuée par le pharmacien au sein d'un groupe hybride. III.-Lorsque le pharmacien délivre par substitution à la spécialité prescrite une spécialité du même groupe générique ou du même groupe hybride, il doit inscrire le nom de la spécialité qu'il a délivrée. Il en est de même lorsque le pharmacien délivre une spécialité au vu d'une prescription libellée en dénomination commune. La prescription libellée en dénomination commune est obligatoire pour les spécialités figurant dans un groupe générique mentionné au 5° de l'article L. 5121-1. IV.-Lorsqu'un traitement est prescrit pour une durée d'au moins trois mois, y compris au moyen du renouvellement multiple d'un traitement mensuel, et qu'un grand conditionnement est disponible pour le médicament concerné ou pour sa forme générique, le pharmacien doit délivrer ledit conditionnement. V.-Par dérogation au I, le pharmacien peut, en cas de rupture de stock d'un médicament d'intérêt thérapeutique majeur mentionné sur la liste prévue à l'article L. 5121-30, remplacer le médicament prescrit par un autre médicament conformément à la recommandation établie, après consultation des professionnels de santé et des associations d'usagers du système de santé agréées, par l'Agence nationale de sécurité du médicament et des produits de santé et publiée sur son site internet. L'agence informe sans délai les ministres chargés de la santé et de la sécurité sociale de la publication de chaque recommandation. Lorsque le pharmacien procède au remplacement du médicament prescrit dans les conditions prévues au premier alinéa du présent V, il inscrit le nom du médicament qu'il a délivré sur l'ordonnance et informe le prescripteur de ce remplacement. | + | médicales dans lesquelles la substitution peut être effectuée par le pharmacien au sein d'un groupe hybride. III.-Lorsque le pharmacien délivre par substitution à la spécialité prescrite une spécialité du même groupe générique ou du même groupe hybride, il doit inscrire le nom de la spécialité qu'il a délivrée. Il en est de même lorsque le pharmacien délivre une spécialité au vu d'une prescription libellée en dénomination commune. La prescription libellée en dénomination commune est obligatoire pour les spécialités figurant dans un groupe générique mentionné au 5° de l'article L. 5121-1. IV.-Lorsqu'un traitement est prescrit pour une durée d'au moins trois mois, y compris au moyen du renouvellement multiple d'un traitement mensuel, et qu'un grand conditionnement est disponible pour le médicament concerné ou pour sa forme générique, le pharmacien doit délivrer ledit conditionnement. V.-Par dérogation au I, le pharmacien peut, en cas de rupture de stock d'un médicament d'intérêt thérapeutique majeur mentionné sur la liste prévue à l'article L. 5121-30, remplacer le médicament prescrit lorsque le médicament prescrit figure sur la liste mentionnée à l'article L. 5121-30, le remplacer par un autre médicament conformément à la recommandation établie, après consultation des professionnels de santé et des associations d'usagers du système de santé agréées, par l'Agence nationale de sécurité du médicament et des produits de santé et publiée sur son site internet. L'agence informe sans délai les ministres chargés de la santé et de la sécurité sociale de la publication de chaque recommandation. Lorsque le pharmacien procède au remplacement du médicament prescrit dans les conditions prévues au premier alinéa du présent V, il inscrit le nom du médicament qu'il a délivré sur l'ordonnance et informe le prescripteur de ce remplacement. | médicales dans lesquelles la substitution peut être effectuée par le pharmacien au sein d'un groupe hybride. III.-Lorsque le pharmacien délivre par substitution à la spécialité prescrite une spécialité du même groupe générique ou du même groupe hybride, il doit inscrire le nom de la spécialité qu'il a délivrée. Il en est de même lorsque le pharmacien délivre une spécialité au vu d'une prescription libellée en dénomination commune. La prescription libellée en dénomination commune est obligatoire pour les spécialités figurant dans un groupe générique mentionné au 5° de l'article L. 5121-1. IV.-Lorsqu'un traitement est prescrit pour une durée d'au moins trois mois, y compris au moyen du renouvellement multiple d'un traitement mensuel, et qu'un grand conditionnement est disponible pour le médicament concerné ou pour sa forme générique, le pharmacien doit délivrer ledit conditionnement. V.-Par dérogation au I, le pharmacien peut, en cas de rupture de stock d'un médicament d'intérêt thérapeutique majeur mentionné sur la liste prévue à l'article L. 5121-30, remplacer le médicament prescrit lorsque le médicament prescrit figure sur la liste mentionnée à l'article L. 5121-30, le remplacer par un autre médicament conformément à la recommandation établie, après consultation des professionnels de santé et des associations d'usagers du système de santé agréées, par l'Agence nationale de sécurité du médicament et des produits de santé et publiée sur son site internet. L'agence informe sans délai les ministres chargés de la santé et de la sécurité sociale de la publication de chaque recommandation. Lorsque le pharmacien procède au remplacement du médicament prescrit dans les conditions prévues au premier alinéa du présent V, il inscrit le nom du médicament qu'il a délivré sur l'ordonnance et informe le prescripteur de ce remplacement. |
@@ -3885,11 +3728,9 @@ Un arrêté des ministres chargés de la santé et de la sécurité sociale pré
 
 <!-- p. 118 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: 116 • PLFSS 2025 - Annexe 9 -->
 
 <!-- p. 119 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 117 -->
 
 ###### La durée mentionnée à l’alinéa précédent peut être réduite par l’agence dans des conditions définies par décret en Conseil d’Etat.
 
@@ -3923,7 +3764,6 @@ II. – non modifié
 
 <!-- p. 120 -->
 <!-- entete-page: Article 19 – Mesures de lutte contre les pénuries de produits de santé -->
-<!-- pied-page: 118 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p120-t054 pages=120 -->
 | 5° Les montants remboursés, prévus ou constatés, par l'assurance maladie obligatoire pour le médicament concerné et ceux à même visée thérapeutique ; 6° L'existence de prix ou de tarifs inférieurs, déduction faite des différentes remises ou taxes en vigueur, dans d'autres pays européens présentant une taille totale de marché comparable et dont la liste est fixée par décret ; 7° Le médicament fait l'objet d'une importation parallèle au sens de l'article L. 5124-13 du code de la santé publique ou d'une distribution parallèle au sens de l'article L. 5124-13-2 du même code. III. – Un décret en Conseil d'Etat détermine les conditions d'application du présent article, et notamment les procédures et délais de fixation des prix. IV. – Sont constatées et poursuivies, dans les conditions prévues au titre V du livre IV du code de commerce, les infractions aux conventions et arrêtés mentionnés ci-dessus. V. – Le cadre des conventions mentionnées aux I et II du présent article peut être, le cas échéant, précisé par l'accord mentionné à l'article L. 162-17-4. |  |
@@ -3933,7 +3773,6 @@ II. – non modifié
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 119 -->
 
 # Article 20 – Assurer une meilleure pertinence dans la prise en charge des dispositifs médicaux attestant d’une utilisation effective par le patient
 
@@ -3971,7 +3810,6 @@ L’application opérationnelle de la mesure nécessitera des modifications des 
 
 <!-- p. 122 -->
 <!-- entete-page: Article 20 – Assurer une meilleure pertinence dans la prise en charge des dispositifs médicaux attestant d’une utilisation effective par le patient -->
-<!-- pied-page: 120 • PLFSS 2025 - Annexe 9 -->
 
 ##### c) Autres options possibles
 
@@ -4023,7 +3861,6 @@ Guadeloupe, Guyane, Martinique, La Réunion Mesure applicable
 
 <!-- p. 123 -->
 <!-- entete-page: Article 20 – Assurer une meilleure pertinence dans la prise en charge des dispositifs médicaux attestant d’une utilisation effective par le patient -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 121 -->
 
 <!-- tableau id=p123-t062 pages=123 -->
 |  |  |
@@ -4064,7 +3901,6 @@ Par ailleurs, la mise en place d’un système de vérification par l’assuranc
 
 <!-- p. 124 -->
 <!-- entete-page: Article 20 – Assurer une meilleure pertinence dans la prise en charge des dispositifs médicaux attestant d’une utilisation effective par le patient -->
-<!-- pied-page: 122 • PLFSS 2025 - Annexe 9 -->
 
 #### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -4114,7 +3950,6 @@ La Haute Autorité de Santé devra veiller à intégrer ces aspects dans son év
 
 <!-- p. 125 -->
 <!-- entete-page: Article 20 – Assurer une meilleure pertinence dans la prise en charge des dispositifs médicaux attestant d’une utilisation effective par le patient -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 123 -->
 
 ### V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -4138,12 +3973,9 @@ Le suivi de la mise en œuvre de la mesure sera réalisé dans le cadre du suivi
 
 <!-- p. 126 -->
 <!-- entete-page: Article 20 – Assurer une meilleure pertinence dans la prise en charge des dispositifs médicaux attestant d’une utilisation effective par le patient -->
-<!-- pied-page: 124 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p126-t098 pages=126 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article L. 165-1-3 du code de la sécurité sociale avant |  | Article L. 165-1-3 du code de la sécurité sociale après |
 | --- | --- | --- | --- |
@@ -4153,7 +3985,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 127 -->
 <!-- entete-page: Article 20 – Assurer une meilleure pertinence dans la prise en charge des dispositifs médicaux attestant d’une utilisation effective par le patient -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 125 -->
 
 les données collectées pouvant, le cas échéant, donner lieu à une modulation du tarif de responsabilité ou du prix, notamment au regard du bon usage des produits ou prestations concernés. Cette modulation du tarif de responsabilité ou du prix des produits et prestations mentionnés audit article L. 165-1 ne peut avoir d'incidence sur la qualité de la prise en charge du patient par les prestataires distributeurs au détail. Une moindre utilisation du dispositif médical ne peut en aucun cas conduire à une augmentation de la participation de l'assuré mentionnée au I de l'article L. 160-13 aux frais afférents à ce dispositif et à ses prestations associées.
 
@@ -4162,7 +3993,6 @@ Lorsque le distributeur au détail recueille l’accord du patient pour la trans
 Les modalités d'application du présent article sont définies par décret en Conseil d'Etat.
 
 <!-- p. 128 -->
-<!-- pied-page: 126 • PLFSS 2025 - Annexe 9 -->
 
 # Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD)
 
@@ -4192,7 +4022,6 @@ Afin de déroger au plafond de 20 départements actuellement fixé par la loi, i
 
 <!-- p. 129 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 127 -->
 
 Il est proposé d’adapter le calcul du montant de concours perçu par les départements expérimentateurs au titre de l’APA sur la durée de l’expérimentation. Les modalités de calcul seront précisées par voie réglementaire.
 
@@ -4242,16 +4071,13 @@ Néant.
 
 <!-- p. 130 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: 128 • PLFSS 2025 - Annexe 9 -->
 
 ##### b) Abrogation de dispositions obsolètes
 
 Néant.
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p130-t137 pages=130 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'outre-mer | Collectivités d'outre-mer |
 | --- | --- |
@@ -4288,7 +4114,6 @@ o 10 M€ en 2026 et 20M€ en 2027 au titre de la dynamique des recettes repris
 
 <!-- p. 131 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 129 -->
 
 Ces estimations ne comprennent pas l’impact financier lié à la fixation d’une participation forfaitaire des résidents aux dépenses d’entretien de l’autonomie, dont le montant sera fixé par décret.
 
@@ -4297,7 +4122,7 @@ Comme indiqué supra, les coûts estimés découlent des dépenses d’APA-E des
 La trajectoire de la branche autonomie sera modifiée pour intégrer le coût net de la mesure, en sus des engagements déjà pris lors de la loi de financement de la sécurité sociale pour 2024.
 
 <!-- tableau id=p131-t188 pages=131 -->
-Le coût brut total de 234 M€ (2025) pour 23 départements se décompose donc comme suit :
+- **Titre** : Le coût brut total de 234 M€ (2025) pour 23 départements se décompose donc comme suit :
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2023 (rectificatif) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2024 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2025 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2026 | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -4327,7 +4152,6 @@ Le coût brut total de 234 M€ (2025) pour 23 départements se décompose donc 
 
 <!-- p. 132 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: 130 • PLFSS 2025 - Annexe 9 -->
 
 #### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -4381,7 +4205,6 @@ Ces dispositions sont mises en œuvre à moyens constants.
 
 <!-- p. 133 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 131 -->
 
 ### V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -4403,12 +4226,9 @@ Suivi inter-administratif s’appuyant notamment sur les systèmes d’informati
 
 <!-- p. 134 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: 132 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p134-t098 pages=134 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Article 79 de la loi n°2023-1250 du 26 décembre 2023 | Article 79 de la loi n°2023-1250 du 26 décembre 2023 |
 | --- | --- |
@@ -4466,7 +4286,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 135 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 133 -->
 
 3° Financer des actions de prévention ou des mesures de revalorisation salariale des personnels dont les rémunérations sont financées, en tout ou partie, par les tarifs journaliers afférents à l’hébergement mentionnés au 3° du I de l’article L. 314-2 du même code.
 
@@ -4494,7 +4313,6 @@ G.-Le II de l’article L. 232-8 du code de l’action sociale et des familles e
 
 <!-- p. 136 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: 134 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p136-t054 pages=136 -->
 | établissement situé dans un département qui ne | établissement situé dans un département qui ne |
@@ -4564,7 +4382,6 @@ G.-Le II de l’article L. 232-8 du code de l’action sociale et des familles e
 
 <!-- p. 137 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 135 -->
 
 4° L’article L. 174-5 est ainsi modifié :
 
@@ -4610,7 +4427,6 @@ III.-Chaque département participant à l'expérimentation mentionnée au A du I
 
 <!-- p. 138 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: 136 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p138-t054 pages=138 -->
 | montant du concours versé au département en application du a du 3° de l’article L. 223-8 du code de la sécurité sociale. Chaque département participant à l’expérimentation transmet à la Caisse nationale de solidarité pour l’autonomie les informations mentionnées aux 1° et 2° du présent III ainsi que l’ensemble des données utilisées, dans le cadre du régime antérieur, pour fixer les forfaits globaux mentionnés au 2° du I de l’article L. 314-2 du code de l’action sociale et des familles de chaque établissement d’hébergement pour personnes âgées dépendantes ainsi que des établissements de santé autorisés à dispenser des soins de longue durée, selon des modalités fixées par décret. IV.-Les départements peuvent se porter candidats à l’expérimentation mentionnée au A du I du présent article par décision de leur assemblée délibérante. La délibération est transmise au représentant de l’Etat dans le département au plus tard le 30 avril 2024 pour une première vague de l’expérimentation, à compter du 1er janvier 2025, ou entre cette date et le 30 avril 2025 pour une seconde vague de l’expérimentation, à compter du 1er janvier 2026. Un décret fixe la liste des départements retenus pour mener l’expérimentation. V.-Dans les départements participant à l’expérimentation mentionnée au A du I du présent article, le directeur général de l’agence régionale de santé se substitue, au nom de l’Etat, au président du conseil départemental pour l’exécution des engagements des départements inscrits dans les contrats mentionnés au IV ter de l’article L. 313-12 du code de l’action sociale et des familles au titre du forfait global relatif à la dépendance défini à l’article L. 314-2 du même code, à l’exception de ceux relatifs à la pluriannualité budgétaire ou rattachables à l’hébergement. Dans le même cas, pour les conventions pluriannuelles mentionnées au premier alinéa du IV bis de l’article L. 313-12 dudit code, dans sa rédaction antérieure à l’ordonnance n° 2020-1407 du 18 novembre 2020 relative aux missions des agences régionales de santé, ou pour l'annexe relative aux soins de longue durée du contrat pluriannuel d’objectifs et de moyens mentionnée à | Cette somme peut être imputée Ce montant est imputé |
@@ -4629,7 +4445,6 @@ III.-Chaque département participant à l'expérimentation mentionnée au A du I
 
 <!-- p. 139 -->
 <!-- entete-page: Article 21 – Réforme du modèle de financement des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 137 -->
 
 l’article L. 6114-1-2 du code de la santé publique, le directeur général de l’agence régionale de santé se substitue au président du conseil départemental pour l’exécution des engagements prévus au titre des prestations relatives à la dépendance prévues au IV bis de l’article L. 313-12 du code de l’action sociale et des familles.
 
@@ -4660,7 +4475,6 @@ a) Les mots : « deux médecins mentionnés » sont remplacés par les mots : «
 b) Les mots : « médecins chargés » sont remplacés par les mots : « personnes chargées ».
 
 <!-- p. 140 -->
-<!-- pied-page: 138 • PLFSS 2025 - Annexe 9 -->
 
 # Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général
 
@@ -4690,7 +4504,6 @@ personnelle de NSA au taux plein. Au 1er janvier 2024, la PMR porte la pension d
 
 <!-- p. 141 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 139 -->
 
 2027, des rappels de pension seront versés et le montant calculé en 2028 sera retenu pour l’avenir. A l’inverse, si le calcul effectué en 2028 aboutissait à un montant inférieur au montant calculé en 2026 ou en 2027, le montant de la pension ne serait pas révisé et le montant issu du calcul initial serait conservé à titre définitif.
 
@@ -4732,7 +4545,6 @@ Cette mesure aura un effet sur les prestations versées par le régime d’assur
 
 <!-- p. 142 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 140 • PLFSS 2025 - Annexe 9 -->
 
 ### II. Consultations obligatoires
 
@@ -4766,10 +4578,8 @@ Les dispositions de la section 3 du chapitre II du titre III du livre VII du cod
 
 ##### b) Application de la mesure envisagée dans les collectivités d’outre-mer
 
-###### Collectivités d'outre-mer
-
 <!-- tableau id=p142-t611 pages=142 -->
-Collectivités d'outre-mer
+- **Titre** : Collectivités d'outre-mer
 
 |  |  |
 | --- | --- |
@@ -4782,7 +4592,6 @@ Collectivités d'outre-mer
 
 <!-- p. 143 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 141 -->
 
 ### IV. Évaluation des impacts
 
@@ -4812,7 +4621,6 @@ Pour les non-salariés agricoles mono-pensionnés qui perçoivent le CD-RCO, la 
 
 <!-- p. 144 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 142 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p144-t054 pages=144 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier 1en droits constatés (en M€ courants) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier 1en droits constatés (en M€ courants) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier 1en droits constatés (en M€ courants) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier 1en droits constatés (en M€ courants) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier 1en droits constatés (en M€ courants) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) |
@@ -4857,7 +4665,6 @@ d’écrêtement de la PMR mais d’une application différée des autres dispos
 
 <!-- p. 145 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 143 -->
 
 #### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -4899,12 +4706,9 @@ Un suivi de la mise en œuvre de cette mesure sera assuré par la CCMSA dans le 
 
 <!-- p. 146 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 144 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p146-t094 pages=146-151 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Code rural et de la pêche maritime | Code rural et de la pêche maritime | Code rural et de la pêche maritime | Code rural et de la pêche maritime |
 | --- | --- | --- | --- |
@@ -4952,11 +4756,9 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 151 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 149 -->
 
 <!-- p. 152 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 150 • PLFSS 2025 - Annexe 9 -->
 
 commencé leur activité avant un des quatre âges, dont le plus élevé ne peut excéder vingt et un ans, et dans des conditions déterminés par décret et ont accompli une durée totale d'assurance et de périodes reconnues équivalentes dans le régime d'assurance vieillesse des personnes non salariées des professions agricoles et, le cas échéant, dans un ou plusieurs autres régimes obligatoires, au moins égale à un seuil défini par décret, qui ne peut être supérieure à la durée d'assurance mentionnée au deuxième alinéa de l'article L. 161-17-3 du code de la sécurité sociale, tout ou partie de cette durée totale ayant donné lieu à cotisations à la charge de l'assuré. Un décret précise les modalités d'application du présent article. Il indique notamment les modalités selon lesquelles peuvent être réputées avoir donné lieu au versement de cotisations à la charge de l'assuré une partie des périodes de service national et certaines périodes d'assurance validées en application de l'article L. 351-3 du code de la sécurité sociale ou de dispositions légales ou réglementaires ayant le même objet, applicables à des régimes obligatoires de base d'assurance vieillesse, selon les conditions propres à chacun de ces régimes, ainsi que les périodes validées en application des articles L. 381-1 et L. 381-2 du même code et les périodes pendant lesquelles les fonctionnaires, les magistrats et les militaires vérifiaient les conditions d'affiliation à l'assurance vieillesse du régime général mentionnées aux mêmes articles L. 381-1 et L. 381-2, mais étaient affiliés à un régime spécial.
 
@@ -4978,7 +4780,6 @@ III. ― Lorsque l'assuré justifie d'une incapacité permanente d'un taux infé
 
 <!-- p. 153 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 151 -->
 
 <!-- tableau id=p153-t054 pages=153 -->
 | 752-2 ou au titre d'un accident de travail mentionné au premier alinéa du même article L. 752-2, la condition d'âge prévue à l'article L. 732-18 est abaissée de deux ans et le II du présent article s'applique, sous réserve : 1° Que le taux d'incapacité permanente de l'assuré soit au moins égal à un taux déterminé par décret ; 2° Que l'assuré ait été exposé, pendant un nombre d'années déterminé par décret, à un ou plusieurs facteurs de risques professionnels mentionnés à l'article L. 4161-1 du code du travail ; 3° Qu'il puisse être établi que l'incapacité permanente dont est atteint l'assuré est directement liée à l'exposition à ces facteurs de risques professionnels. Une commission pluridisciplinaire dont l'avis s'impose à l'organisme débiteur de la pension de retraite est chargée de valider les modes de preuve apportés par l'assuré et d'apprécier l'effectivité du lien entre l'incapacité permanente et l'exposition aux facteurs de risques professionnels. La composition, le fonctionnement et le ressort territorial de cette commission ainsi que les éléments du dossier au vu desquels elle rend son avis sont fixés par décret. Les conditions prévues aux 2° et 3° ne sont pas applicables lorsque l'incapacité permanente est reconnue au titre d'une maladie professionnelle consécutive à un ou des facteurs de risques mentionnés au 1° et au a du 2° de l'article L. 4161-1 du code du travail. Un arrêté fixe la liste des maladies professionnelles concernées. L'avis de la commission pluridisciplinaire mentionnée à l'avant dernier alinéa n'est dans ce cas pas requis. | + | 2 ou au titre d'un accident de travail mentionné au premier alinéa du même article L. 752-2, la condition d'âge prévue à l'article L. 732-18 est abaissée de deux ans et le II du présent article s'applique, sous réserve : 1° Que le taux d'incapacité permanente de l'assuré soit au moins égal à un taux déterminé par décret ; 2° Que l'assuré ait été exposé, pendant un nombre d'années déterminé par décret, à un ou plusieurs facteurs de risques professionnels mentionnés à l'article L. 4161-1 du code du travail ; 3° Qu'il puisse être établi que l'incapacité permanente dont est atteint l'assuré est directement liée à l'exposition à ces facteurs de risques professionnels. Une commission pluridisciplinaire dont l'avis s'impose à l'organisme débiteur de la pension de retraite est chargée de valider les modes de preuve apportés par l'assuré et d'apprécier l'effectivité du lien entre l'incapacité permanente et l'exposition aux facteurs de risques professionnels. La composition, le fonctionnement et le ressort territorial de cette commission ainsi que les éléments du dossier au vu desquels elle rend son avis sont fixés par décret. Les conditions prévues aux 2° et 3° ne sont pas applicables lorsque l'incapacité permanente est reconnue au titre d'une maladie professionnelle consécutive à un ou des facteurs de risques mentionnés au 1° et au a du 2° de l'article L. 4161-1 du code du travail. Un arrêté fixe la liste des maladies professionnelles concernées. L'avis de la commission pluridisciplinaire mentionnée à l'avant dernier alinéa n'est dans ce cas pas requis. | 2 ou au titre d'un accident de travail mentionné au premier alinéa du même article L. 752-2, la condition d'âge prévue à l'article L. 732-18 est abaissée de deux ans et le II du présent article s'applique, sous réserve : 1° Que le taux d'incapacité permanente de l'assuré soit au moins égal à un taux déterminé par décret ; 2° Que l'assuré ait été exposé, pendant un nombre d'années déterminé par décret, à un ou plusieurs facteurs de risques professionnels mentionnés à l'article L. 4161-1 du code du travail ; 3° Qu'il puisse être établi que l'incapacité permanente dont est atteint l'assuré est directement liée à l'exposition à ces facteurs de risques professionnels. Une commission pluridisciplinaire dont l'avis s'impose à l'organisme débiteur de la pension de retraite est chargée de valider les modes de preuve apportés par l'assuré et d'apprécier l'effectivité du lien entre l'incapacité permanente et l'exposition aux facteurs de risques professionnels. La composition, le fonctionnement et le ressort territorial de cette commission ainsi que les éléments du dossier au vu desquels elle rend son avis sont fixés par décret. Les conditions prévues aux 2° et 3° ne sont pas applicables lorsque l'incapacité permanente est reconnue au titre d'une maladie professionnelle consécutive à un ou des facteurs de risques mentionnés au 1° et au a du 2° de l'article L. 4161-1 du code du travail. Un arrêté fixe la liste des maladies professionnelles concernées. L'avis de la commission pluridisciplinaire mentionnée à l'avant dernier alinéa n'est dans ce cas pas requis. |
@@ -4994,7 +4795,6 @@ III. ― Lorsque l'assuré justifie d'une incapacité permanente d'un taux infé
 
 <!-- p. 154 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 152 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p154-t054 pages=154-156 -->
 | L'interruption d'activité résultant de maladie ou d'infirmité graves empêchant toute activité professionnelle ne prive pas l'intéressé de droit à la pension de retraite, composée des pensions de retraite forfaitaire et de retraite proportionnelle dans les conditions prévues aux 1° et 2° de l'article L. 732-24. Les modalités de calcul de la pension sont fixées par décret. Toute période de service national légal, de mobilisation ou de captivité est, sans condition préalable, assimilée à une période d'assurance pour l'ouverture du droit à la liquidation des avantages vieillesse. Sauf dans la mesure où elle s'impute sur la durée de la peine, toute période de détention provisoire accomplie par une personne qui, au moment de son incarcération, relevait de l'assurance prévue à la présente sous-section est également prise en considération pour l'ouverture du droit à pension. Les périodes pendant lesquelles l'assuré a bénéficié de l'allocation mentionnée à l'article L. 5424-25 du code du travail sont prises en considération pour l'ouverture du droit à pension, dans des conditions fixées par décret. | + | Transféré au paragraphe 2 | Transféré au paragraphe 2 |
@@ -5022,11 +4822,9 @@ III. ― Lorsque l'assuré justifie d'une incapacité permanente d'un taux infé
 
 <!-- p. 156 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 154 • PLFSS 2025 - Annexe 9 -->
 
 <!-- p. 157 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 155 -->
 
 articles L. 351-4 ou L. 351-4-1 du code de la sécurité sociale étendues au régime d'assurance vieillesse des non-salariés des professions agricoles en application de l'article L. 732-38 du présent code, la durée d'assurance ayant donné lieu à cotisations à la charge du chef d'exploitation ou d'entreprise agricole ou de l'assuré, accomplie l'année précédant l'âge mentionné à l'article L. 161-17-2 du code de la sécurité sociale, lorsque celui-ci est égal ou supérieur à soixante-trois ans, et au delà de la durée minimale mentionnée à l'article L. 732-25 du présent code ouvre droit à une majoration de pension dans les mêmes conditions que celles prévues au premier alinéa de l'article L. 732-25-1, sous réserve de l'application du second alinéa du même article L. 732-25-1. Un décret en Conseil d'Etat détermine les conditions dans lesquelles le présent article s'applique aux assurés affiliés à plusieurs régimes légaux ou rendus légalement obligatoires d'assurance vieillesse, afin que soient pris en compte, pour le bénéfice de la majoration de pension mentionnée au premier alinéa du présent article, des trimestres de majoration de durée d'assurance ou de bonification accordés à l'assuré au même titre que ceux mentionnés au même premier alinéa par les autres régimes.
 
@@ -5060,7 +4858,6 @@ Article L. 732-28 Article L. 732-28 (abrogé) Les personnes ayant exercé, concu
 
 <!-- p. 158 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 156 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p158-t054 pages=158 -->
 |  |  | caractère accessoire peuvent seulement prétendre à la pension de retraite proportionnelle. | caractère accessoire peuvent seulement prétendre à la pension de retraite proportionnelle. |
@@ -5077,7 +4874,6 @@ Article L. 732-28 Article L. 732-28 (abrogé) Les personnes ayant exercé, concu
 
 <!-- p. 159 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 157 -->
 
 <!-- tableau id=p159-t054 pages=159 -->
 | Les personnes mentionnées au premier alinéa du présent I peuvent, pour les périodes antérieures au 1er janvier 1999, qui seront définies par décret, pendant lesquelles elles ont cotisé et acquis des droits en qualité de conjoint au régime d'assurance vieillesse des personnes non salariées des professions agricoles en application de l'article L. 732-34 et du 1° de l'article L. 731-42, acquérir des droits à la pension de retraite proportionnelle moyennant le versement de cotisations afférentes à ces périodes. Les conditions d'application du présent alinéa sont fixées par un décret qui précise notamment le mode de calcul des cotisations et le nombre maximum d'années pouvant faire l'objet du rachat. II.-Les chefs d'exploitation ou d'entreprise agricole ainsi que les aides familiaux qui ont participé aux travaux de l'exploitation ou de l'entreprise en qualité de conjoint peuvent également acquérir des droits à la retraite proportionnelle au titre de cette période, dans les conditions prévues au dernier alinéa du I du présent article. | + |  |  |
@@ -5094,13 +4890,11 @@ Article L. 732-28 Article L. 732-28 (abrogé) Les personnes ayant exercé, concu
 
 <!-- p. 160 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 158 • PLFSS 2025 - Annexe 9 -->
 
 du code de la sécurité sociale ou d'une pension de vieillesse liquidée postérieurement au 30 juin 1984 dans un régime d'assurance vieillesse des professions artisanales, industrielles et commerciales. III. - Par dérogation au I, et sous réserve que l'assuré ait liquidé ses pensions de vieillesse personnelles auprès de la totalité des régimes légaux ou rendus légalement obligatoires, de base et complémentaires, français et étrangers, ainsi que des régimes des organisations internationales dont il a relevé, une pension de vieillesse peut être entièrement cumulée avec une activité donnant lieu à assujettissement au régime de protection sociale des non-salariés des professions agricoles dans les conditions mentionnées au 2° du I de l'article L. 722-5 ou en fonction de coefficients d'équivalence fixés pour les productions hors sol mentionnés au 1° de ce même I : a) A partir de l'âge prévu au 1° de l'article L. 351-8 du code de la sécurité sociale ; b) A partir de l'âge prévu au premier alinéa de l'article L. 351-1 du même code, lorsque l'assuré justifie d'une durée d'assurance et de périodes reconnues équivalentes mentionnée au deuxième alinéa du même article au moins égale à la limite mentionnée au même alinéa. Par dérogation au I du présent article et sous réserve que l'assuré ait liquidé ses pensions de vieillesse personnelles auprès de la totalité des régimes légaux ou rendus légalement obligatoires, de base et complémentaires, français et étrangers, ainsi que des régimes des organisations internationales dont il a relevé, les personnes mentionnées à l'article L. 321-5 et au 2° de l'article L. 722-10 du présent code qui justifient des conditions fixées aux a et b du présent III peuvent cumuler leur pension de vieillesse non salariée agricole avec une activité professionnelle non salariée agricole exercée sur une exploitation ou entreprise agricole donnant lieu à assujettissement du chef d'exploitation ou d'entreprise agricole. La pension due par un régime de retraite légalement obligatoire dont l'âge d'ouverture des droits, le cas échéant sans minoration, est supérieur à l'âge prévu à l'article L. 161-17-2 du code de la sécurité sociale n'est pas retenue pour apprécier la condition de liquidation de l'ensemble des pensions de retraite, et ce jusqu'à ce que l'assuré ait atteint l'âge à partir duquel il peut liquider cette pension ou, en cas de minoration, l'âge auquel celles-ci prennent fin. IV. - Le I du présent article ne fait obstacle à l'exercice des activités énumérées aux 1°, 2°, 3°, 4°, 5°, 7° et 9° de l'article L. 161-22 du code de la sécurité sociale. V. - L'arrêté mentionné à l'article L. 722-5-1 détermine, dans la limite maximale des deux cinquièmes de la surface minimale d'assujettissement, la superficie dont un agriculteur est autorisé à poursuivre l'exploitation ou la mise en valeur sans que cela fasse obstacle au service des prestations d'assurance vieillesse liquidées par un régime obligatoire. Le présent article n'est pas applicable à l'assuré qui demande ou qui bénéficie d'une pension au titre de l'article L. 732-29 du présent code, de l'article L. 89 bis du code des pensions civiles
 
 <!-- p. 161 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 159 -->
 
 <!-- tableau id=p161-t054 pages=161 -->
 | et militaires de retraite ou de l'article L. 161-22-1-5 du code de la sécurité sociale. VI. - L'article L. 161-22 du code de la sécurité sociale ne s'applique pas aux personnes relevant du présent article. La poursuite ou la reprise d'une activité par les personnes mentionnées au III du présent article et, sous réserve du respect des conditions prévues aux deux derniers alinéas du même III, par les personnes mentionnées au IV donne lieu à la constitution de nouveaux droits à pension dans les conditions prévues à l'article L. 161-22-1-1 du code de la sécurité sociale. | + |  |  |
@@ -5116,7 +4910,6 @@ du code de la sécurité sociale ou d'une pension de vieillesse liquidée posté
 
 <!-- p. 162 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 160 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p162-t069 pages=162 -->
 | Article L. 732-42 | Article L. 732-42 (abrogé) |
@@ -5144,7 +4937,6 @@ I.-En cas de décès d'un chef d'exploitation ou d'entreprise agricole, son conj
 
 <!-- p. 163 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 161 -->
 
 <!-- tableau id=p163-t054 pages=163 -->
 | II.-Le conjoint survivant des personnes mentionnées au premier alinéa de l'article L. 732-34 a droit, dans les conditions énoncées au premier alinéa du I, à une pension de réversion qui se compose de la pension de retraite forfaitaire et, le cas échéant, d'un pourcentage fixé par décret de la pension de retraite proportionnelle dont bénéficiait ou eût bénéficié l'assuré. III.-Le conjoint survivant des personnes mentionnées à l'article L. 732-28 a droit, s'il n'est pas lui-même bénéficiaire d'un avantage au titre d'un régime de sécurité sociale, et s'il satisfait à des conditions d'âge, de ressources personnelles et de durée du mariage fixées par décret, à une pension de réversion dont le montant est égal à un pourcentage fixé par voie réglementaire de la pension de retraite proportionnelle dont bénéficiait ou aurait pu bénéficier l'assuré. Toutefois, dans le cas où l'avantage personnel non cumulable est d'un montant inférieur à la pension de réversion susceptible d'être accordée, celle-ci est servie sous forme de complément différentiel. IV.-Une majoration est applicable dans les conditions fixées par décret aux pensions servies au titre de l'assurance vieillesse aux conjoints survivants, bénéficiaires ou susceptibles de bénéficier d'un avantage personnel de vieillesse ou d'invalidité. V.-Par dérogation aux dispositions des I, II et III, les conjoints survivants âgés de moins de soixante ans au 1er janvier 1995 peuvent, dans les conditions fixées par décret, demander à bénéficier des dispositions de l'article L. 732-41, à compter du premier jour du mois qui suit la date à laquelle ils bénéficient ou sont susceptibles de bénéficier d'un avantage personnel de vieillesse ou d'invalidité. | II.-Le conjoint survivant des personnes mentionnées au premier alinéa de l'article L. 732-34 a droit, dans les conditions énoncées au premier alinéa du I, à une pension de réversion qui se compose de la pension de retraite forfaitaire et, le cas échéant, d'un pourcentage fixé par décret de la pension de retraite proportionnelle dont bénéficiait ou eût bénéficié l'assuré. III.-Le conjoint survivant des personnes mentionnées à l'article L. 732-28 a droit, s'il n'est pas lui-même bénéficiaire d'un avantage au titre d'un régime de sécurité sociale, et s'il satisfait à des conditions d'âge, de ressources personnelles et de durée du mariage fixées par décret, à une pension de réversion dont le montant est égal à un pourcentage fixé par voie réglementaire de la pension de retraite proportionnelle dont bénéficiait ou aurait pu bénéficier l'assuré. Toutefois, dans le cas où l'avantage personnel non cumulable est d'un montant inférieur à la pension de réversion susceptible d'être accordée, celle-ci est servie sous forme de complément différentiel. IV.-Une majoration est applicable dans les conditions fixées par décret aux pensions servies au titre de l'assurance vieillesse aux conjoints survivants, bénéficiaires ou susceptibles de bénéficier d'un avantage personnel de vieillesse ou d'invalidité. V.-Par dérogation aux dispositions des I, II et III, les conjoints survivants âgés de moins de soixante ans au 1er janvier 1995 peuvent, dans les conditions fixées par décret, demander à bénéficier des dispositions de l'article L. 732-41, à compter du premier jour du mois qui suit la date à laquelle ils bénéficient ou sont susceptibles de bénéficier d'un avantage personnel de vieillesse ou d'invalidité. | II.-Le conjoint survivant des personnes mentionnées au premier alinéa de l'article L. 732-34 a droit, dans les conditions énoncées au premier alinéa du I, à une pension de réversion qui se compose de la pension de retraite forfaitaire et, le cas échéant, d'un pourcentage fixé par décret de la pension de retraite proportionnelle dont bénéficiait ou eût bénéficié l'assuré. III.-Le conjoint survivant des personnes mentionnées à l'article L. 732-28 a droit, s'il n'est pas lui-même bénéficiaire d'un avantage au titre d'un régime de sécurité sociale, et s'il satisfait à des conditions d'âge, de ressources personnelles et de durée du mariage fixées par décret, à une pension de réversion dont le montant est égal à un pourcentage fixé par voie réglementaire de la pension de retraite proportionnelle dont bénéficiait ou aurait pu bénéficier l'assuré. Toutefois, dans le cas où l'avantage personnel non cumulable est d'un montant inférieur à la pension de réversion susceptible d'être accordée, celle-ci est servie sous forme de complément différentiel. IV.-Une majoration est applicable dans les conditions fixées par décret aux pensions servies au titre de l'assurance vieillesse aux conjoints survivants, bénéficiaires ou susceptibles de bénéficier d'un avantage personnel de vieillesse ou d'invalidité. V.-Par dérogation aux dispositions des I, II et III, les conjoints survivants âgés de moins de soixante ans au 1er janvier 1995 peuvent, dans les conditions fixées par décret, demander à bénéficier des dispositions de l'article L. 732-41, à compter du premier jour du mois qui suit la date à laquelle ils bénéficient ou sont susceptibles de bénéficier d'un avantage personnel de vieillesse ou d'invalidité. | II.-Le conjoint survivant des personnes mentionnées au premier alinéa de l'article L. 732-34 a droit, dans les conditions énoncées au premier alinéa du I, à une pension de réversion qui se compose de la pension de retraite forfaitaire et, le cas échéant, d'un pourcentage fixé par décret de la pension de retraite proportionnelle dont bénéficiait ou eût bénéficié l'assuré. III.-Le conjoint survivant des personnes mentionnées à l'article L. 732-28 a droit, s'il n'est pas lui-même bénéficiaire d'un avantage au titre d'un régime de sécurité sociale, et s'il satisfait à des conditions d'âge, de ressources personnelles et de durée du mariage fixées par décret, à une pension de réversion dont le montant est égal à un pourcentage fixé par voie réglementaire de la pension de retraite proportionnelle dont bénéficiait ou aurait pu bénéficier l'assuré. Toutefois, dans le cas où l'avantage personnel non cumulable est d'un montant inférieur à la pension de réversion susceptible d'être accordée, celle-ci est servie sous forme de complément différentiel. IV.-Une majoration est applicable dans les conditions fixées par décret aux pensions servies au titre de l'assurance vieillesse aux conjoints survivants, bénéficiaires ou susceptibles de bénéficier d'un avantage personnel de vieillesse ou d'invalidité. V.-Par dérogation aux dispositions des I, II et III, les conjoints survivants âgés de moins de soixante ans au 1er janvier 1995 peuvent, dans les conditions fixées par décret, demander à bénéficier des dispositions de l'article L. 732-41, à compter du premier jour du mois qui suit la date à laquelle ils bénéficient ou sont susceptibles de bénéficier d'un avantage personnel de vieillesse ou d'invalidité. |
@@ -5161,7 +4953,6 @@ I.-En cas de décès d'un chef d'exploitation ou d'entreprise agricole, son conj
 
 <!-- p. 164 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 162 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p164-t054 pages=164 -->
 | Elle est revalorisée suivant les modalités prévues par l'article L. 351-11 du code de la sécurité sociale. Le bénéfice de cette majoration est supprimé lorsque l'une des conditions mentionnées au premier alinéa cesse d'être remplie, à l'exception de la condition d'âge exigée du titulaire. Les dispositions du présent article s'appliquent également aux conjoints mentionnés aux articles L. 732-47 et L. 732-49. | Elle est revalorisée suivant les modalités prévues par l'article L. 351-11 du code de la sécurité sociale. Le bénéfice de cette majoration est supprimé lorsque l'une des conditions mentionnées au premier alinéa cesse d'être remplie, à l'exception de la condition d'âge exigée du titulaire. Les dispositions du présent article s'appliquent également aux conjoints mentionnés aux articles L. 732-47 et L. 732-49. | Elle est revalorisée suivant les modalités prévues par l'article L. 351-11 du code de la sécurité sociale. Le bénéfice de cette majoration est supprimé lorsque l'une des conditions mentionnées au premier alinéa cesse d'être remplie, à l'exception de la condition d'âge exigée du titulaire. Les dispositions du présent article s'appliquent également aux conjoints mentionnés aux articles L. 732-47 et L. 732-49. | Elle est revalorisée suivant les modalités prévues par l'article L. 351-11 du code de la sécurité sociale. Le bénéfice de cette majoration est supprimé lorsque l'une des conditions mentionnées au premier alinéa cesse d'être remplie, à l'exception de la condition d'âge exigée du titulaire. Les dispositions du présent article s'appliquent également aux conjoints mentionnés aux articles L. 732-47 et L. 732-49. |
@@ -5184,7 +4975,6 @@ I.-En cas de décès d'un chef d'exploitation ou d'entreprise agricole, son conj
 
 <!-- p. 165 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 163 -->
 
 l'article L. 161-23-1 du code de la sécurité sociale. Lorsque la durée d'activité a été inférieure à cette durée minimale, le montant de la retraite est calculé proportionnellement à cette durée ;
 
@@ -5208,7 +4998,6 @@ II. – Pour les assurés qui ne justifient pas, ni dans le régime institué pa
 
 <!-- p. 166 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 164 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p166-t054 pages=166-168 -->
 |  |  | n’est pas applicable aux assurés mentionnés, sous réserve de l’exclusion prévue à l’article L. 732-23 du présent code, à l’article L. 351-8 du code de la sécurité sociale ou qui ont liquidé leur pension en application de l’article L. 351-1-4 du même code. III. – Le montant prévu au I ne peut excéder la moitié du plafond prévu à l’article L. 241-3 du code de la sécurité sociale. IV. – Les modalités d’application des dispositions du présent article sont fixées par décret en Conseil d’Etat. | n’est pas applicable aux assurés mentionnés, sous réserve de l’exclusion prévue à l’article L. 732-23 du présent code, à l’article L. 351-8 du code de la sécurité sociale ou qui ont liquidé leur pension en application de l’article L. 351-1-4 du même code. III. – Le montant prévu au I ne peut excéder la moitié du plafond prévu à l’article L. 241-3 du code de la sécurité sociale. IV. – Les modalités d’application des dispositions du présent article sont fixées par décret en Conseil d’Etat. |
@@ -5240,11 +5029,9 @@ II. – Pour les assurés qui ne justifient pas, ni dans le régime institué pa
 
 <!-- p. 168 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 166 • PLFSS 2025 - Annexe 9 -->
 
 <!-- p. 169 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 167 -->
 
 ###### des organisations internationales dont il a relevé justifie des
 
@@ -5257,7 +5044,6 @@ II. – Pour les assurés qui ne justifient pas, ni dans le régime institué pa
 
 <!-- p. 170 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 168 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p170-t054 pages=170-172 -->
 |  |  | poursuite ou la reprise d'une activité par les personnes mentionnées au III du présent article et, sous réserve du respect des conditions prévues aux deux derniers alinéas du au même III, par les personnes mentionnées au IV donne lieu à la constitution de nouveaux droits à pension dans les conditions prévues à l'article L. 161-22-1-1 du code de la sécurité sociale. | poursuite ou la reprise d'une activité par les personnes mentionnées au III du présent article et, sous réserve du respect des conditions prévues aux deux derniers alinéas du au même III, par les personnes mentionnées au IV donne lieu à la constitution de nouveaux droits à pension dans les conditions prévues à l'article L. 161-22-1-1 du code de la sécurité sociale. |
@@ -5298,11 +5084,9 @@ II. – Pour les assurés qui ne justifient pas, ni dans le régime institué pa
 
 <!-- p. 172 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 170 • PLFSS 2025 - Annexe 9 -->
 
 <!-- p. 173 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 171 -->
 
 ###### Le plafond prévu à l’alinéa précédent est :
 
@@ -5328,7 +5112,6 @@ Le reste sans changement Article L. 732-63 (transféré) I. ― Peuvent bénéfi
 
 <!-- p. 174 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 172 • PLFSS 2025 - Annexe 9 -->
 
 2° A compter du 1er janvier 1997, qui liquident leur pension à taux plein dans le régime d'assurance vieillesse des personnes non salariées des professions agricoles et qui justifient de périodes minimales d'assurance accomplies en qualité de chef d'exploitation ou d'entreprise agricole, à titre exclusif ou principal. Sont prises en compte au titre de ces périodes :
 
@@ -5352,7 +5135,6 @@ Les personnes mentionnées au présent I ne peuvent bénéficier d'un complémen
 
 <!-- p. 175 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 173 -->
 
 <!-- tableau id=p175-t054 pages=175 -->
 | Les modalités d'application du présent article sont fixées par décret. | Les modalités d'application du présent article sont fixées par décret. | Les modalités d'application du présent article sont fixées par décret. | Les modalités d'application du présent article sont fixées par décret. |
@@ -5375,7 +5157,6 @@ Les personnes mentionnées au présent I ne peuvent bénéficier d'un complémen
 
 <!-- p. 176 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 174 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p176-t057 pages=176 -->
 | Article L. 161-20 | Article L. 161-20 |
@@ -5438,7 +5219,6 @@ Les personnes mentionnées au présent I ne peuvent bénéficier d'un complémen
 
 <!-- p. 177 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 175 -->
 
 <!-- tableau id=p177-t054 pages=177 -->
 | l'article L. 732-54-2 du code rural et de la pêche maritime sont attribuées lors de la liquidation provisoire si les conditions en sont remplies ou, à défaut, lors de la liquidation ultérieure de la pension complète si les conditions en sont remplies à cette date. Lorsqu'elles sont attribuées lors de la liquidation provisoire, elles sont révisées lors de la liquidation de la pension complète. (…) | + | l'article L. 732-54-2 L. 732-54-1 du code rural et de la pêche |
@@ -5476,12 +5256,11 @@ Les personnes mentionnées au présent I ne peuvent bénéficier d'un complémen
 
 <!-- p. 178 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 176 • PLFSS 2025 - Annexe 9 -->
 
 Le premier alinéa du présent article n'est pas applicable aux personnes mentionnées à l'article L. 161-22-1-5 du présent code et à l'article L. 732-29 du code rural et de la pêche maritime.
 
 <!-- tableau id=p178-t102 pages=178 -->
-Le premier alinéa du présent article n'est pas applicable aux personnes mentionnées à l'article L. 161-22-1-5 du présent code et à l'article L. 732-29 du code rural et de la pêche maritime.
+- **Titre** : Le premier alinéa du présent article n'est pas applicable aux personnes mentionnées à l'article L. 161-22-1-5 du présent code et à l'article L. 732-29 du code rural et de la pêche maritime.
 
 | Article L. 341-14-1 | Article L. 341-14-1 |
 | --- | --- |
@@ -5525,7 +5304,6 @@ Article L. 351-4 Article L. 351-4 (…) IX.-Pour les enfants nés ou adoptés à
 
 <!-- p. 179 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 177 -->
 
 <!-- tableau id=p179-t054 pages=179 -->
 | d'assurance mentionnée au troisième alinéa du même article L. 351-1. Les trimestres acquis au titre de cette majoration sont, en outre, réputés avoir donné lieu à cotisation pour le bénéfice de l'article L. 351-1-1 du présent code, du II des articles L. 643-3 et L. 653-2 du même code, de l'article L. 732-18-1 du code rural et de la pêche maritime et de l'article L. 25 bis du code des pensions civiles et militaires de retraite. | + |  | d'assurance mentionnée au troisième alinéa du même article L. |
@@ -5553,7 +5331,6 @@ Article L. 351-4 Article L. 351-4 (…) IX.-Pour les enfants nés ou adoptés à
 
 <!-- p. 180 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 178 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p180-t068 pages=180 -->
 | 2° Au titre de la solidarité nationale : | 2° Au titre de la solidarité nationale : |
@@ -5587,7 +5364,6 @@ Article L. 634-2-1 Article L. 634-2-1 (…) Les trimestres validés au titre du 
 
 <!-- p. 181 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 179 -->
 
 <!-- tableau id=p181-t054 pages=181 -->
 | Code du travail | Code du travail | Code du travail | Code du travail |
@@ -5604,7 +5380,6 @@ Article L. 634-2-1 Article L. 634-2-1 (…) Les trimestres validés au titre du 
 
 <!-- p. 182 -->
 <!-- entete-page: Article 22 – Aligner le mode de calcul de la pension de retraite de base des non-salariés agricoles (NSA) sur le régime général -->
-<!-- pied-page: 180 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p182-t057 pages=182 -->
 | bénéficiaire de l'élément de la prestation relevant du 1° de l'article L. 245-3 du code de l'action sociale et des familles. IV. ― Par dérogation aux dispositions des articles L. 732-25 et L. 762-30 du code rural et de la pêche maritime, l'âge mentionné auxdits articles est fixé à soixante-cinq ans pour les assurés nés entre le 1er juillet 1951 et le 31 décembre 1955 inclus qui remplissent les conditions prévues aux 1° à 3° du IV de l'article 20. V. ― Par dérogation aux dispositions des articles L. 732-25 et L. 762-30 du même code, l'âge mentionné auxdits articles est fixé à soixante-cinq ans pour les assurés ayant interrompu leur activité professionnelle pour s'occuper d'un membre de leur famille en raison de leur qualité d'aidant familial dans des conditions déterminées par décret en Conseil d'Etat. VI.-Par dérogation aux dispositions des articles L. 732-25 et L. 762-30 du même code, l'âge mentionné auxdits articles est, pour les assurés justifiant d'une incapacité permanente au moins égale à un taux fixé par décret, celui prévu à l'article L. | l'élément de la prestation relevant du 1° de l'article L. 245-3 du code de l'action sociale et des familles. IV. ― Par dérogation aux dispositions des articles L. 732-25 et L. 762-30 du code rural et de la pêche maritime, l'âge mentionné auxdits articles est fixé à soixante-cinq ans pour les assurés nés entre le 1er juillet 1951 et le 31 décembre 1955 inclus qui remplissent les conditions prévues aux 1° à 3° du IV de l'article 20. V. ― Par dérogation aux dispositions des articles L. 732-25 et L. 762-30 du même code, l'âge mentionné auxdits articles est fixé à soixante-cinq ans pour les assurés ayant interrompu leur activité professionnelle pour s'occuper d'un membre de leur famille en raison de leur qualité d'aidant familial dans des conditions déterminées par décret en Conseil d'Etat. VI.-Par dérogation aux dispositions des articles L. 732-25 et L. 762-30 du même code, l'âge mentionné auxdits articles est, pour les assurés justifiant d'une incapacité permanente au moins égale à un taux fixé par décret, celui prévu à l'article L. 161-17-2 |
@@ -5623,7 +5398,6 @@ Article 11 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence 
 I. - Le premier alinéa de l'article L. 161-22-1 A du code de la sécurité sociale ne fait pas obstacle à la constitution de droits auprès du régime mentionné à l'article L. 921-2-1 du même code au titre des indemnités mentionnées à l'article L. 382-31 dudit code. II. - Les droits en cours de constitution auprès du régime mentionné à l'article L. 921-2-1 du code de la sécurité sociale au titre des indemnités mentionnées à l'article L. 382-31 du même code ne sont pas pris en compte pour l'application de l'article L. 351-10-1 et du second alinéa de l'article L. 353-6 dudit code, du second alinéa de l'article L. 732-51-1 du code rural et de la pêche maritime, du dernier alinéa de l'article L. 732-54-1 du même code du code rural et de la pêche maritime et du dernier alinéa du I de l'article L. 732-63 dudit code.
 
 <!-- p. 183 -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 181 -->
 
 # Article 23 – Décalage de la revalorisation des prestations d’assurance vieillesse au 1er juillet
 
@@ -5659,7 +5433,6 @@ Conformément à l’article 1er de la loi du 14 mars 2022 relative aux lois de 
 
 <!-- p. 184 -->
 <!-- entete-page: Article 23 – Décalage de la revalorisation des prestations d’assurance vieillesse au 1er juillet -->
-<!-- pied-page: 182 • PLFSS 2025 - Annexe 9 -->
 
 ### III. Aspects juridiques
 
@@ -5693,10 +5466,8 @@ Sans objet.
 
 ##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
-###### Collectivités d'outre-mer
-
 <!-- tableau id=p184-t559 pages=184 -->
-Collectivités d'outre-mer
+- **Titre** : Collectivités d'outre-mer
 
 |  |  |
 | --- | --- |
@@ -5715,7 +5486,6 @@ En 2021, le montant des pensions de retraite (des régimes obligatoires de base 
 
 <!-- p. 185 -->
 <!-- entete-page: Article 23 – Décalage de la revalorisation des prestations d’assurance vieillesse au 1er juillet -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 183 -->
 
 Le décalage de 6 mois de la revalorisation des pensions de retraite de base, qui conduirait, au vu des prévisions d’évolution de l’inflation sous-jacentes au présent projet de loi à une revalorisation de 1,8 % en juillet 2025, correspondrait à une économie nette de l’ordre de 2,9 Md€ en 2025 (y compris effet retour en CSG) pour la Sécurité sociale. Cet impact se stabiliserait autour de 3 Md€ en 2026 et 2027. A cet effet sur le solde des régimes obligatoires de base, s’ajoute l’effet sur les retraites dans les régimes compensés par l’Etat, notamment sur les retraites des fonctionnaires de l’État. Ce régime étant intégré au budget de l’Etat, les moindres dépenses de pension de ces derniers sont compensées par une baisse des recettes de ce régime et l’économie se traduit par une amélioration du solde de ce dernier. Au global, l’effet total net de CSG serait de 3,9 Md€ en 2025 (dont 2,9 Md€ hors fonctionnaires de l’État et 1 Md€ pour ces derniers).
 
@@ -5761,7 +5531,6 @@ Sans objet.
 
 <!-- p. 186 -->
 <!-- entete-page: Article 23 – Décalage de la revalorisation des prestations d’assurance vieillesse au 1er juillet -->
-<!-- pied-page: 184 • PLFSS 2025 - Annexe 9 -->
 
 #### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -5809,12 +5578,9 @@ L’impact de cette mesure sera suivi, s’agissant des pensions de retraite, pa
 
 <!-- p. 187 -->
 <!-- entete-page: Article 23 – Décalage de la revalorisation des prestations d’assurance vieillesse au 1er juillet -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 185 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p187-t098 pages=187 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -5830,7 +5596,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 188 -->
 <!-- entete-page: Article 23 – Décalage de la revalorisation des prestations d’assurance vieillesse au 1er juillet -->
-<!-- pied-page: 186 • PLFSS 2025 - Annexe 9 -->
 
 d'indemnisation visant à la réparation intégrale des préjudices subis dans la limite des plafonds de garantie des contrats d'assurance. Cette offre indique l'évaluation retenue, le cas échéant à titre provisionnel, pour chaque chef de préjudice ainsi que le montant des indemnités qui reviennent à la victime, ou à ses ayants droit, déduction faite des prestations énumérées à l'article 29 de la loi n° 85-677 du 5 juillet 1985 tendant à l'amélioration de la situation des victimes d'accidents de la circulation et à l'accélération des procédures d'indemnisation, et plus généralement des indemnités de toute nature reçues ou à recevoir d'autres débiteurs du chef du même préjudice. Les prestations et indemnités qui font l'objet d'une déduction du montant de l'offre sont remboursées directement par l'assureur du responsable du dommage aux débiteurs concernés. Lorsque l'offre prévoit le versement d'une rente à la victime, cette rente est revalorisée dans les conditions prévues à l'article L. 351-11 du code de la sécurité sociale. (…)
 
@@ -5847,7 +5612,6 @@ Lorsque la commission régionale estime que le dommage est indemnisable au titre
 
 <!-- p. 189 -->
 <!-- entete-page: Article 23 – Décalage de la revalorisation des prestations d’assurance vieillesse au 1er juillet -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 187 -->
 
 <!-- tableau id=p189-t054 pages=189 -->
 |  |  |  | Article L. 653-7-1 (nouveau) |
@@ -5859,7 +5623,6 @@ Lorsque la commission régionale estime que le dommage est indemnisable au titre
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- pied-page: 188 • PLFSS 2025 - Annexe 9 -->
 
 # Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel
 
@@ -5891,7 +5654,6 @@ du contentieux de la réparation du dommage corporel.
 
 <!-- p. 191 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 189 -->
 
 Du fait de ces dispositions, le déficit fonctionnel permanent étant désormais couvert par la rente, il ne peut plus faire l’objet d’une réparation intégrale auprès du juge judiciaire en vertu de l’article L. 452-3, comme cela était possible depuis janvier 2023. De plus, la victime aura toujours droit à une réparation intégrale de tous les préjudices non couverts par la rente.
 
@@ -5917,7 +5679,6 @@ résultant de l’accident ainsi que l’établissement par poste de préjudice 
 
 <!-- p. 192 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: 190 • PLFSS 2025 - Annexe 9 -->
 
 La mesure ayant un effet sur les dépenses de la branche ATMP du régime général, ainsi que sur celles du régime agricole et des régimes spéciaux, elle a sa place en LFSS conformément aux dispositions du 1° de l’article LO 111-3-8 dans la version de la LO en vigueur à compter du 1er septembre 2022.
 
@@ -5957,10 +5718,8 @@ Le texte sera codifié dans le code de la sécurité sociale.
 
 Sans objet.
 
-##### c) Application de la mesure envisagée dans les collectivités d’outre-mer
-
 <!-- tableau id=p192-t731 pages=192-193 -->
-c) Application de la mesure envisagée dans les collectivités d’outre-mer
+- **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 | Collectivités d'outre-mer |  |
 | --- | --- |
@@ -5973,7 +5732,6 @@ c) Application de la mesure envisagée dans les collectivités d’outre-mer
 
 <!-- p. 193 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 191 -->
 
 ### IV. Évaluation des impacts
 
@@ -5989,10 +5747,9 @@ professionnel, réduit de 30% pour le préjudice fonctionnel, application du ré
 
 <!-- p. 194 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: 192 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p194-t074 pages=194 -->
-Compte tenu de l’entrée en vigueur de la mesure, son impact financier ne serait effectif qu’à partir de juin 2026.
+- **Titre** : Compte tenu de l’entrée en vigueur de la mesure, son impact financier ne serait effectif qu’à partir de juin 2026.
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Économie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) |
 | --- | --- | --- | --- | --- | --- |
@@ -6036,7 +5793,6 @@ Sans objet.
 
 <!-- p. 195 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 193 -->
 
 #### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -6078,12 +5834,9 @@ Le suivi de la mise en œuvre sera effectué statistiquement par la CNAM (direct
 
 <!-- p. 196 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: 194 • PLFSS 2025 - Annexe 9 -->
-
-## Annexe : version consolidée des articles modifiés
 
 <!-- tableau id=p196-t098 pages=196 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 |  | Article avant modification |  | Article après modification |
 | --- | --- | --- | --- |
@@ -6095,7 +5848,6 @@ Annexe : version consolidée des articles modifiés
 
 <!-- p. 197 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 195 -->
 
 Lorsque l'incapacité permanente est égale ou supérieure à un taux minimum, la victime a droit à une rente égale au salaire annuel multiplié par le taux d'incapacité qui peut être réduit ou augmenté en fonction de la gravité de celle-ci.
 
@@ -6121,7 +5873,6 @@ IV Lorsque l'état d'incapacité apprécié conformément aux dispositions du pr
 
 <!-- p. 198 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: 196 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p198-t054 pages=198 -->
 |  |  | applicable si la victime est déjà titulaire d'une pension d'invalidité des assurances sociales. Les victimes titulaires d'une rente sont informées, selon des modalités prévues par décret, des dispositions prévues à l'article L. 351-1-4 avant un âge fixé par décret. |
@@ -6136,7 +5887,6 @@ IV Lorsque l'état d'incapacité apprécié conformément aux dispositions du pr
 
 <!-- p. 199 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: PLFSS 2025 - Annexe 9 • 197 -->
 
 Lorsqu'une rente a été attribuée à la victime, le montant de la majoration est fixé de telle sorte que la rente majorée allouée à la victime ne puisse excéder, soit la fraction du salaire annuel correspondant à la réduction de capacité, soit le montant de ce salaire dans le cas d'incapacité totale.
 
@@ -6172,7 +5922,6 @@ La réparation de ces préjudices est versée directement aux bénéficiaires pa
 
 <!-- p. 200 -->
 <!-- entete-page: Article 24 – Améliorer l’indemnisation en cas d’accident de travail ou de maladie professionnelle et mieux prendre en compte le préjudice personnel -->
-<!-- pied-page: 198 • PLFSS 2025 - Annexe 9 -->
 
 <!-- tableau id=p200-t078 pages=200 -->
 |  |

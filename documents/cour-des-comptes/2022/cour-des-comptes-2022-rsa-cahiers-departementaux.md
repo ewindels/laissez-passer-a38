@@ -130,10 +130,8 @@ RSA est trois fois supérieure à la moyenne nationale (Martinique et Réunion) 
 
 RSA moyen ou faible mais aussi de profondes disparités à l’échelle infra-départementale (Gironde, Bas-Rhin, Ille-et-Vilaine).
 
-###### Tableau n° 1 : les adultes bénéficiaires du RSA
-
 <!-- tableau id=p008-t247 pages=8 -->
-Tableau n° 1 : les adultes bénéficiaires du RSA
+- **Titre** : Tableau n° 1 : les adultes bénéficiaires du RSA
 
 | Départements | Population 15-69 ans au 01/01/02020 (a) | Adultes bénéficiaires du RSA au 31/12/2019 (b) | en % de la population (b)/(a) | Taux de chômage en moyenne annuelle en 2020 |
 | --- | --- | --- | --- | --- |
@@ -190,10 +188,8 @@ La Gironde présente une forte hétérogénéité de territoires en matière de 
 
 La part relative des allocataires du RSA dans la population totale est en grande partie corrélée au taux de chômage du département. En revanche, en dépit des spécificités propres à chaque territoire, les allocataires du RSA présentent un profil relativement homogène.
 
-###### Tableau n° 2 : profil des allocataires RSA (moyenne 2016-2019)
-
 <!-- tableau id=p010-t454 pages=10 -->
-Tableau n° 2 : profil des allocataires RSA (moyenne 2016-2019)
+- **Titre** : Tableau n° 2 : profil des allocataires RSA (moyenne 2016-2019)
 
 | Caractéristiques | + | Allier | Bas-Rhin | Seine-Saint-Denis | Martinique |
 | --- | --- | --- | --- | --- | --- |
@@ -211,9 +207,9 @@ Tableau n° 2 : profil des allocataires RSA (moyenne 2016-2019)
 | ›››› Ancienneté | 1 à 2 ans | ND | 15 % | 13 % | 10 % |
 | ›››› 2020 | 2 à 5 ans | ND | 26 % | 26 % | 22 % |
 | ›› | > 5 ans | ND | 38 % | 43 % | 57 % |
-<!-- /tableau -->
 
-Source : Juridictions financières à partir des bases départementales
+- **Source** : Juridictions financières à partir des bases départementales
+<!-- /tableau -->
 
 <!-- p. 11 -->
 
@@ -332,10 +328,8 @@ Cette tendance, dont les ressorts sont explicités dans les différents cahiers 
 
 Entre 2010 et 2019, le nombre d’allocataires du RSA recensés au 31 décembre a crû de 12 % dans le Pas-de-Calais, de 21 % en Martinique et dans le Bas-Rhin, de 32 % en Seine-Saint-Denis et dans l’Allier.
 
-###### Tableau n° 3 : allocations RSA-RSO nettes (M€)
-
 <!-- tableau id=p018-t246 pages=18 -->
-Tableau n° 3 : allocations RSA-RSO nettes (M€)
+- **Titre** : Tableau n° 3 : allocations RSA-RSO nettes (M€)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -349,9 +343,9 @@ Tableau n° 3 : allocations RSA-RSO nettes (M€)
 | Seine-St-Denis | 318,4 | 517,0 | 198,5 | 62 % |
 | Martinique | 155,4 | 212,1 | 56,7 | 36 % |
 | Réunion | 385,9 | 657,4 | 271,6 | 70 % |
-<!-- /tableau -->
 
-Source : Juridictions financières d’après les données des départements
+- **Source** : Juridictions financières d’après les données des départements
+<!-- /tableau -->
 
 Au sein de l’échantillon, le RSA représente environ la moitié des dépenses d’allocations individuelles de solidarité4 (AIS), à l’exception des départements de la Seine-Saint-Denis, de La Martinique et de La Réunion où sa part est plus élevée (71 %, 72 % et 80 % respectivement en 2019).
 
@@ -375,10 +369,8 @@ Source : Juridictions financières
 
 Rapportées au nombre moyen de foyers, les dépenses nettes de RSA s’avèrent moins disparates. En 2019, celles-ci varient de 462 € en Ille-et-Vilaine à 573 € dans l’Allier. Les modalités de calcul étant identiques dans chaque département et aucune des collectivités de l’échantillon n’ayant fait usage de sa capacité à en majorer le montant forfaitaire, ces écarts sont le reflet des différences sociodémographiques entre foyers allocataires (nombre moyen de mois au RSA au cours de l’année, montant des revenus venant en déduction de l’allocation, nombre de personnes à charge, vie conjugale ou non).
 
-###### Tableau n° 4 : allocation mensuelle RSA-RSO par foyer (2019)
-
 <!-- tableau id=p019-t517 pages=19 -->
-Tableau n° 4 : allocation mensuelle RSA-RSO par foyer (2019)
+- **Titre** : Tableau n° 4 : allocation mensuelle RSA-RSO par foyer (2019)
 
 |  | M€ | Foyers | €/foyer/mois |
 | --- | --- | --- | --- |
@@ -391,9 +383,9 @@ Tableau n° 4 : allocation mensuelle RSA-RSO par foyer (2019)
 | Seine-Saint-Denis | 516,96 | 84 331 | 511 |
 | La Martinique | 212,13 | 36 700 | 482 |
 | La Réunion | 657,43 | 100 827 | 543 |
-<!-- /tableau -->
 
-Source : Juridictions financières
+- **Source** : Juridictions financières
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -693,10 +685,8 @@ LA DÉPENSE ENGAGÉE AU TITRE DU RSA ET SON FINANCEMENT
 
 2019, ce dernier varie en effet du simple au triple entre l’Allier et La Réunion (45 € et 161 € respectivement).
 
-###### Tableau n° 5 : reste à charge hors DMTO par habitant (2019)
-
 <!-- tableau id=p035-t242 pages=35 -->
-Tableau n° 5 : reste à charge hors DMTO par habitant (2019)
+- **Titre** : Tableau n° 5 : reste à charge hors DMTO par habitant (2019)
 
 |  | RAC en M€ | Habitants | RAC €/hab |
 | --- | --- | --- | --- |
@@ -709,9 +699,9 @@ Tableau n° 5 : reste à charge hors DMTO par habitant (2019)
 | Aude | 34,5 | 371 822 | 93 |
 | Seine-Saint-Denis | 203,6 | 1 654 892 | 123 |
 | La Réunion | 137,8 | 857 961 | 161 |
-<!-- /tableau -->
 
-Source : Juridictions financières
+- **Source** : Juridictions financières
+<!-- /tableau -->
 
 Pour les départements dont la situation financière est déjà fragile, ce reste à charge vient réduire en partie les marges de manœuvre en matière d’investissement. Ainsi, la faible capacité d’autofinancement brute de La Réunion, qui s’élève à 3 % des produits de gestion (contre 15 % en Ille-et-Vilaine et dans le Bas-Rhin), s’explique notamment par le poids substantiel du reste à charge hors DMTO en 2019 (ce dernier représentant 9 % des produits de gestion de la collectivité).
 
@@ -763,10 +753,8 @@ Les difficultés liées à l’instruction des demandes de RSA ont une incidence
 
 Dans plusieurs départements de l’échantillon, le délai nécessaire à l’ouverture des droits dépasse 20 jours et s’est avéré fluctuant selon la conjoncture économique ou l’évolution des règles en vigueur en matière de liquidation des droits (incidence de l’augmentation ou de l’élargissement de la prime d’activité par exemple).
 
-###### Tableau n° 6 : délais moyens entre demande et attribution du RSA par la CAF, en jours
-
 <!-- tableau id=p038-t484 pages=38 -->
-Tableau n° 6 : délais moyens entre demande et attribution du RSA par la CAF, en jours
+- **Titre** : Tableau n° 6 : délais moyens entre demande et attribution du RSA par la CAF, en jours
 
 |  | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -774,9 +762,9 @@ Tableau n° 6 : délais moyens entre demande et attribution du RSA par la CAF, e
 | Ille-et-Vilaine | 20,9 | 39,4 | 23,7 |
 | Seine-Saint-Denis | NC | 23,5 | 32,4 |
 | La Réunion | 14,9 | 19,1 | 23,8 |
-<!-- /tableau -->
 
-Source : Juridictions financières d’après données CAF
+- **Source** : Juridictions financières d’après données CAF
+<!-- /tableau -->
 
 #### B - La gestion financière de l’allocation
 
@@ -909,10 +897,8 @@ La faiblesse des taux d’orientation des primo-entrants indique en outre que le
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 7 : part des personnes primo-orientées au 31/12 (en %)
-
 <!-- tableau id=p046-t198 pages=46 -->
-Tableau n° 7 : part des personnes primo-orientées au 31/12 (en %)
+- **Titre** : Tableau n° 7 : part des personnes primo-orientées au 31/12 (en %)
 
 |  | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -925,9 +911,9 @@ Tableau n° 7 : part des personnes primo-orientées au 31/12 (en %)
 | Seine-Saint-Denis | 78 | 80 | 83 |
 | Martinique | 57 | ND | 25 |
 | La Réunion | ND | 53 | 51 |
-<!-- /tableau -->
 
-Source : Juridictions financières d’après Drees, OARSA Note : Dans le Bas-Rhin, la faiblesse du taux d’orientation en flux s’explique notamment par l’absence de données relatives aux allocataires du RSA vivant à Strasbourg, lesquels représentent plus de la moitié des effectifs départementaux.
+- **Source** : Juridictions financières d’après Drees, OARSA Note : Dans le Bas-Rhin, la faiblesse du taux d’orientation en flux s’explique notamment par l’absence de données relatives aux allocataires du RSA vivant à Strasbourg, lesquels représentent plus de la moitié des effectifs départementaux.
+<!-- /tableau -->
 
 Cette faiblesse des taux d’orientation s’explique par des délais insatisfaisants. Selon le CASF, l’orientation doit être réalisée dans les deux mois à partir de la notification au département de l’ouverture des droits par la CAF ou la MSA. Or, les délais observés atteignent 95 jours au niveau national d’après la Drees et dépassent les 110 jours dans plus de la moitié des départements étudiés. Ils atteignent 129 jours dans l’Aude et 150 en Martinique16.
 
@@ -944,10 +930,8 @@ La première est le rythme, en général mensuel, de transmission des flux d’i
 
 La qualité des informations transmises dans les flux informatiques fait également l’objet de critiques récurrentes, à commencer par celle des données de contacts les plus simples (téléphone, adresse) qui ne permettent pas toujours de nouer un premier lien avec les nouveaux allocataires, ou des données de situation socio-professionnelle, dont la qualité est pourtant essentielle, notamment dans les départements qui ont mis en place une orientation automatisée.
 
-###### Tableau n° 8 : délais moyens d’orientation pour les primo orientés, en jours
-
 <!-- tableau id=p047-t385 pages=47 -->
-Tableau n° 8 : délais moyens d’orientation pour les primo orientés, en jours
+- **Titre** : Tableau n° 8 : délais moyens d’orientation pour les primo orientés, en jours
 
 |  | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -960,9 +944,9 @@ Tableau n° 8 : délais moyens d’orientation pour les primo orientés, en jour
 | Seine-St-Denis | 60 | 62 | 62 |
 | Martinique | ND | ND | 150 |
 | La Réunion | 109 | 110 | 115 |
-<!-- /tableau -->
 
-Source : Juridictions financières d’après Drees, OARSA
+- **Source** : Juridictions financières d’après Drees, OARSA
+<!-- /tableau -->
 
 L’allongement des délais d’orientation au-delà des plafonds fixés par le CASF constitue un facteur potentiel de démobilisation des allocataires du RSA, lesquels, parce qu’ils se trouvent temporairement privés de leurs droits à l’accompagnement, peuvent se détourner de leurs obligations contractuelles et ne plus respecter certains des devoirs consubstantiels au versement de cette allocation. Dans les départements dont les délais sont les plus importants, les entretiens d’orientation destinés à évaluer la situation de chaque allocataire sont d’ailleurs marqués par un taux d’absentéisme élevé :  35 % à La Réunion et 47 % dans le Bas-Rhin.
 
@@ -1007,10 +991,8 @@ Le faible nombre de réorientations constitue un dysfonctionnement qui cloisonne
 
 Au 31 décembre 2019, 181 795 bénéficiaires du RSA sont suivis et accompagnés par Pôle emploi dans les neuf départements étudiés.
 
-###### Tableau n° 9 : allocataires inscrits à Pôle emploi (2019)
-
 <!-- tableau id=p050-t454 pages=50 -->
-Tableau n° 9 : allocataires inscrits à Pôle emploi (2019)
+- **Titre** : Tableau n° 9 : allocataires inscrits à Pôle emploi (2019)
 
 |  | Allocataires RSA | Total des DEFM | Part des allocataires |
 | --- | --- | --- | --- |
@@ -1023,9 +1005,9 @@ Tableau n° 9 : allocataires inscrits à Pôle emploi (2019)
 | Seine-St-Denis | 28 920 | 180 331 | 16 % |
 | Martinique | 15 678 | 53 760 | 29 % |
 | La Réunion | 61 833 | 177 709 | 35 % |
-<!-- /tableau -->
 
-Source : Pôle emploi (Précisions méthodologiques : DEFM A à E, décembre 2019)
+- **Source** : Pôle emploi (Précisions méthodologiques : DEFM A à E, décembre 2019)
+<!-- /tableau -->
 
 En dépit de son poids institutionnel, Pôle emploi n’est pas représenté de façon homogène dans les différentes instances départementales chargées d’arrêter l’orientation des allocataires du RSA. À La Réunion, Pôle emploi n’est ainsi pas associé aux décisions d’orientation ; en Seine-Saint-Denis, il y est associé depuis 2020 seulement.
 
@@ -1150,10 +1132,8 @@ Les résultats de l’accompagnement des allocataires RSA par Pôle emploi sont 
 <!-- p. 57 -->
 <!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 57 -->
 
-###### Tableau n° 10 : taux mensuels moyens d’accès à l’emploi (2019)
-
 <!-- tableau id=p057-t198 pages=57 -->
-Tableau n° 10 : taux mensuels moyens d’accès à l’emploi (2019)
+- **Titre** : Tableau n° 10 : taux mensuels moyens d’accès à l’emploi (2019)
 
 |  | Suivi | Guidé | Renforcé | Global | Tous |
 | --- | --- | --- | --- | --- | --- |
@@ -1187,9 +1167,9 @@ Tableau n° 10 : taux mensuels moyens d’accès à l’emploi (2019)
 | › Réunion - BRSA | 2,5 % | 1,8 % | 2,3 % | 2,9 % | 1,9 % |
 | › Autres DE | 6,4 % | 4,4 % | 5,4 % | 3,4 % | 5,0 % |
 | › Écart | - 62 % | - 60 % | - 57 % | - 14 % | - 62 % |
-<!-- /tableau -->
 
-Source : Pôle emploi Précisions méthodologiques : ratio du nombre de reprises d'emploi entre octobre de l'année N-1 et septembre de l'année N par le nombre de personnes inscrites en catégorie A et B à la fin du mois qui précède le mois d'accès à l'emploi
+- **Source** : Pôle emploi Précisions méthodologiques : ratio du nombre de reprises d'emploi entre octobre de l'année N-1 et septembre de l'année N par le nombre de personnes inscrites en catégorie A et B à la fin du mois qui précède le mois d'accès à l'emploi
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1221,10 +1201,8 @@ Les enquêtes annuelles sur l’orientation et l’accompagnement des bénéfici
 
 Le délai de contractualisation prévu par le code de l’action sociale et des familles semble globalement respecté dans les départements de l’échantillon pour lesquels les données sont disponibles.
 
-###### Tableau n° 11 : délais moyen entre l’orientation et la signature des contrats CER
-
 <!-- tableau id=p059-t442 pages=59 -->
-Tableau n° 11 : délais moyen entre l’orientation et la signature des contrats CER
+- **Titre** : Tableau n° 11 : délais moyen entre l’orientation et la signature des contrats CER
 
 |  | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -1237,19 +1215,17 @@ Tableau n° 11 : délais moyen entre l’orientation et la signature des contrat
 | Seine-Saint-Denis | 57 | 57 | 64 |
 | Martinique | ND | ND | 42 |
 | La Réunion | 76 | 69 | 62 |
-<!-- /tableau -->
 
-Source : Drees, vagues 2017 à 2019 de l'enquête OARSA
+- **Source** : Drees, vagues 2017 à 2019 de l'enquête OARSA
+<!-- /tableau -->
 
 En computant les délais successifs nécessaires à l’instruction, à l’orientation et à la contractualisation, la prise en charge des allocataires du RSA dans un parcours d’insertion n’est finalement effective qu’au bout de cinq à six mois : 126 jours en Seine-Saint-Denis, 135 jours dans l’Allier et le Bas-Rhin, 177 jours à La Réunion et 192 en Martinique.
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 12 : délais de procédure par phase (2019)
-
 <!-- tableau id=p060-t198 pages=60 -->
-Tableau n° 12 : délais de procédure par phase (2019)
+- **Titre** : Tableau n° 12 : délais de procédure par phase (2019)
 
 |  | Délai moyen (en jours) entre la date d'entrée dans le RSA et la date de primo-orientation, pour les personnes entrées dans le RSA au cours de l'année et soumises aux droits et devoirs et primo-orientées au 31/12/2019 | Délai moyen (en jours), entre la date de primo-orientation vers un organisme autre que Pôle emploi et la date de signature du primo-CER, pour les personnes entrées dans le RSA au cours de l'année et soumises aux droits et devoirs, primo-orientées vers un organisme autre que Pôle emploi et ayant un primo-CER au 31/12/2019 |
 | --- | --- | --- |
@@ -1263,16 +1239,14 @@ Tableau n° 12 : délais de procédure par phase (2019)
 | Martinique | 150 | 42 |
 | La Réunion | 115 | 62 |
 | France entière | 95 | 53 |
-<!-- /tableau -->
 
-Source : Drees, vague 2019 de l'enquête OARSA
+- **Source** : Drees, vague 2019 de l'enquête OARSA
+<!-- /tableau -->
 
 En matière de taux de contractualisation, les situations divergent selon les territoires de l’échantillon : cinq des départements étudiés n’atteignent pas la barre des 50 %. Ces données ne sont toutefois pas nécessairement concordantes avec les constats faits sur place lors de l’évaluation du fait, entre autres raisons, des carences mentionnées en matière de systèmes d’information et de bases de données.
 
-###### Tableau n° 13 : taux de contractualisation (en %)
-
 <!-- tableau id=p060-t539 pages=60 -->
-Tableau n° 13 : taux de contractualisation (en %)
+- **Titre** : Tableau n° 13 : taux de contractualisation (en %)
 
 |  | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -1285,9 +1259,9 @@ Tableau n° 13 : taux de contractualisation (en %)
 | Seine-Saint-Denis | 26 | 20 | 19 |
 | Martinique |  |  | 14 |
 | La Réunion | 41 | 44 | 46 |
-<!-- /tableau -->
 
-Source : Drees, enquête OARSA
+- **Source** : Drees, enquête OARSA
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 61 -->
@@ -1300,10 +1274,8 @@ Selon ces travaux, le taux de contractualisation est un indicateur ne permettant
 
 L’analyse du contenu même des contrats met par ailleurs en évidence un défaut de substance qui laisse penser que le CER n’est qu’une formalité et qu’il n’est pas mobilisé pour servir véritablement de feuille de route et d’outil de suivi de l’accompagnement. La durée moyenne des contrats est inférieure à une année, le nombre d’actions est très faible (souvent moins de deux actions par contrat), les actions proposées sont peu engageantes et ne présentent que rarement les caractéristiques d’une démarche susceptible d’aider le bénéficiaire de manière concrète.
 
-###### Tableau n° 14 : caractéristiques d’un échantillon de contrats dans neuf départements
-
 <!-- tableau id=p061-t454 pages=61 -->
-Tableau n° 14 : caractéristiques d’un échantillon de contrats dans neuf départements
+- **Titre** : Tableau n° 14 : caractéristiques d’un échantillon de contrats dans neuf départements
 
 |  | Nbr de BRSA | Taux de contrats observés | Durée moyenne du contrat | Taux de contrats périmés | Nombre moyen d’actions par contrat | % de contrats avec 1 action |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1455,10 +1427,8 @@ Les trajectoires d’accompagnement et de sortie du RSA sont calculées pour la 
 
 - les perspectives d’insertion connaissent un « tassement » après quatre années d’inscription au RSA : les taux de sortie à 4 ans et à 6 ans sont proches dans le Bas-Rhin (75 % et 78 % respectivement) ou en Gironde (80 % et 83 % respectivement).
 
-###### Tableau n° 15 : taux de sortie des allocataires entrés au premier trimestre 2014 (par intervalle de durée depuis l’entrée)
-
 <!-- tableau id=p070-t375 pages=70 -->
-Tableau n° 15 : taux de sortie des allocataires entrés au premier trimestre 2014 (par intervalle de durée depuis l’entrée)
+- **Titre** : Tableau n° 15 : taux de sortie des allocataires entrés au premier trimestre 2014 (par intervalle de durée depuis l’entrée)
 
 |  | 6 mois | 1 an | 2 ans | 4 ans | 6 ans |
 | --- | --- | --- | --- | --- | --- |
@@ -1470,9 +1440,9 @@ Tableau n° 15 : taux de sortie des allocataires entrés au premier trimestre 20
 | › Seine-Saint-Denis | 33% | 36% | 51% | 68% | 74% |
 | › Martinique | 10% | 20% | 35% | 55% | 66% |
 | › La Réunion | 13% | 27% | 37% | 60% | 61% |
-<!-- /tableau -->
 
-Source : d’après bases de données départementales
+- **Source** : d’après bases de données départementales
+<!-- /tableau -->
 
 Les données renseignées par les services départementaux ne permettent toutefois pas d’apprécier pleinement les motifs de sortie des allocataires du RSA et donc la « qualité » de ces sorties. Les sorties peuvent en effet correspondre à des situations aussi diverses qu’un passage à un autre minima social (vers l’Allocation adulte handicapé par exemple), qu’une sanction administrative avec suspension des droits ou qu’un retour vers l’emploi (dont la durée et la nature du contrat ne sont en outre pas précisées).
 

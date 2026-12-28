@@ -25,7 +25,6 @@ errata: []
 ###### Gestion administrative, comptable et financière
 
 <!-- p. 3 -->
-<!-- pied-page: 2 sur 70 -->
 
 ## LE MOT DE LA DIRECTRICE DES POLITIQUES SOCIALES
 
@@ -46,7 +45,6 @@ Tout ceci n’a été rendu possible que grâce au formidable investissement de 
 Marianne Kermoal-Berthomé Directrice des politiques sociales de la Caisse des Dépôts
 
 <!-- p. 4 -->
-<!-- pied-page: 3 sur 70 -->
 
 ## LE MOT DU DELEGUE GENERAL A L’EMPLOI ET A LA FORMATION PROFESSIONNELLE
 
@@ -65,7 +63,6 @@ J’ai enfin une pensée pour mon prédécesseur Bruno Lucas, dont la vision et 
 Jérôme Marchand-Arvier Délégué général à l'emploi et à la formation professionnelle
 
 <!-- p. 5 -->
-<!-- pied-page: 4 sur 70 -->
 
 ## TABLE DES MATIERES
 
@@ -108,7 +105,6 @@ Jérôme Marchand-Arvier Délégué général à l'emploi et à la formation pro
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 5 sur 70 -->
 
 <!-- sommaire -->
 - 3 LA POURSUITE DE L’AMELIORATION DU DISPOSITIF DU COMPTE PERSONNEL DE FORMATION PAR LA CAISSE DES DEPOTS — p. 37
@@ -131,7 +127,6 @@ Jérôme Marchand-Arvier Délégué général à l'emploi et à la formation pro
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 6 sur 70 -->
 
 ## INTRODUCTION
 
@@ -148,7 +143,6 @@ D’autre part, au cours de l’année 2023, la Caisse des Dépôts a investi be
 Qualifié par de nombreux observateurs comme véritable révolution du marché du travail, le CPF permet à ses usagers de s’adapter aux mutations du monde professionnel et de les rapprocher des métiers en tension. Au 31 décembre 2023, 4,7 millions de personnes ont ainsi bénéficié du dispositif depuis son lancement.
 
 <!-- p. 8 -->
-<!-- pied-page: 7 sur 70 -->
 
 ### 1 Le Compte personnel de formation : un dispositif pleinement inscrit dans la politique publique de la formation professionnelle et des compétences
 
@@ -158,10 +152,8 @@ Qualifié par de nombreux observateurs comme véritable révolution du marché d
 
 Après une année 2022 marquée par de nombreuses évolutions réglementaires ayant permis de réguler le fonctionnement du Compte personnel de formation (CPF) et de lutter contre la fraude, l’offre disponible sur le catalogue reste diversifiée en 2023 et présente un volume de 192 000 offres de formation proposées par 15 000 organismes. Si les campagnes de contrôle et l’accélération des sanctions ont entrainé une baisse de plus de 1 000 organismes par rapport à fin 2022, le nombre de formations et de certifications disponibles reste relativement stable.
 
-###### Chiffres clés du catalogue Mon Compte Formation (MCF) à fin 20231
-
 <!-- tableau id=p008-t315 pages=8 -->
-Chiffres clés du catalogue Mon Compte Formation (MCF) à fin 20231
+- **Titre** : Chiffres clés du catalogue Mon Compte Formation (MCF) à fin 20231
 
 | Organismes de formation | Formations | Certifications | Prix moyen2 | Durée moyenne² |
 | --- | --- | --- | --- | --- |
@@ -175,7 +167,6 @@ Top 10 des domaines de formation proposés au catalogue
 [^1]: 1 Données observées au 02/01/2024. 2 Une formation peut comporter plusieurs sessions de formation avec des durées et des prix différents.
 
 <!-- p. 9 -->
-<!-- pied-page: 8 sur 70 -->
 
 Le prix moyen des formations proposées au catalogue est de 2 260 € pour une durée moyenne de 113 heures. Ces valeurs moyennes varient fortement d’un domaine à l’autre. Si elles s’élèvent à 480 € et 7 heures pour le développement des capacités comportementales et relationnelles, elles affichent plus de 10 950 € et 977 heures pour le domaine des spécialités pluritechnologiques mécanique-électricité intégrant des formations hautement diplômantes (BTS, ingénieur, licence professionnelle…).
 
@@ -190,7 +181,6 @@ Top 10 des certifications proposées au catalogue
 A la suite du lancement, en 2019, de la plateforme Mon Compte Formation, le recours au Compte personnel de formation a connu une progression fulgurante. Le nombre de dossiers validés est passé de 1 million en 2020 à 2,1 millions en 2021. À partir du printemps 2022, le CPF a connu plusieurs campagnes d’ajustements visant à réguler le dispositif. Ces mesures ont eu des effets quasi-immédiats sur la consommation, entrainant de fortes variations au fil des mois. Ainsi, le nombre de dossiers MCF validés sur une année a chuté à 1,8 million en 2022 puis à 1,3 million en 20233.
 
 <!-- p. 10 -->
-<!-- pied-page: 9 sur 70 -->
 
 En 2023, plus de deux formations sur trois ont été réalisées par des personnes non inscrites à France Travail4 (salariés, travailleurs indépendants…). Un peu plus de 30 % d’entre elles ont ainsi été suivies par un demandeur d’emploi, ce qui est en légère hausse par rapport à 2022.
 
@@ -203,16 +193,13 @@ Volume mensuel de dossiers MCF validés en 2023 selon le type de bénéficiaires
 [^3]: 3 Hors annulations, données observées pour 2023 au 14/02/2024. 4 Pôle emploi est devenu France Travail le 1er janvier 2024.
 
 <!-- p. 11 -->
-<!-- pied-page: 10 sur 70 -->
 
 ###### 1.1.3 Caractéristiques des usagers de Mon Compte Formation : demandeurs d’emploi et salariés
 
 En 2023, les hommes sont légèrement plus nombreux à utiliser le dispositif avec des répartitions équivalentes pour les catégories « demandeurs d’emploi » et « salariés et autres ». L’âge moyen pour l’ensemble des usagers de MCF est de 38,6 ans (chiffre relativement stable par rapport à 2022). Il est, plus précisément, de 37,4 ans pour les demandeurs d’emploi et de 39,2 ans pour les salariés et autres. Le nombre d’entrants en formation de moins de 25 ans est d’un peu plus de 10 %, quand celui des plus de 50 ans se situe juste au-dessus de 20 %. La part des moins diplômés a diminué au profit des plus diplômés (bac+2 et plus) qui sont désormais 38,1 % contre 35,5 % en 2022. Les demandeurs d’emploi, qui représentent un utilisateur sur trois, sont en moyenne plus jeunes et moins diplômés que les salariés.
 
-###### Principales caractéristiques des usagers de MCF en 2023
-
 <!-- tableau id=p011-t244 pages=11 -->
-Principales caractéristiques des usagers de MCF en 2023
+- **Titre** : Principales caractéristiques des usagers de MCF en 2023
 
 | 2023 | Ensemble |  | Demandeurs d’emploi |  | Salariés et autres |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -239,10 +226,8 @@ En 2023, le coût moyen des formations validées est de 1 560 € pour 61 heures
 
 Des disparités sont observées entre la population des demandeurs d’emploi et celle des salariés et autres. Si le coût moyen des formations dispensées aux demandeurs d’emploi est moins élevé que celui des formations suivies par les salariés et autres (1 430 € contre 1 620 €), la durée moyenne des formations est, quant à elle, plus élevée pour les demandeurs d’emploi (89 heures contre 49 heures).
 
-###### Caractéristiques des formations souscrites selon l’année de validation et le type de bénéficiaires
-
 <!-- tableau id=p011-t682 pages=11 -->
-Caractéristiques des formations souscrites selon l’année de validation et le type de bénéficiaires
+- **Titre** : Caractéristiques des formations souscrites selon l’année de validation et le type de bénéficiaires
 
 |  | 2022 › Coût moyen | 2022 › Durée moyenne | 2023 › Coût moyen | 2023 › Durée moyenne |
 | --- | --- | --- | --- | --- |
@@ -252,7 +237,6 @@ Caractéristiques des formations souscrites selon l’année de validation et le
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- pied-page: 11 sur 70 -->
 
 Par ailleurs, les salariés et les demandeurs d’emplois recourent à des modalités de formation différentes.
 
@@ -303,7 +287,6 @@ Au global, la consommation des formations ACRE a enregistré la baisse la plus i
 [^5]: 5 Permis B, C et D.
 
 <!-- p. 13 -->
-<!-- pied-page: 12 sur 70 -->
 
 Typologie des formations souscrites selon l’année de validation
 
@@ -366,7 +349,7 @@ Les formations hors répertoires nationaux, à l’image du bilan de compétence
 En dehors du permis de conduire, ces formations hors répertoires nationaux ont un coût moyen horaire plus élevé que les certifications inscrites au RS ou RNCP.
 
 <!-- tableau id=p013-t526 pages=13 -->
-Répartition des types de formation selon le volume de dossiers validés en 2023 et le coût moyen horaire
+- **Titre** : Répartition des types de formation selon le volume de dossiers validés en 2023 et le coût moyen horaire
 
 |  |  |  |
 | --- | --- | --- |
@@ -408,7 +391,6 @@ Volume de dossiers
 [^6]: 6 Permis B, C et D.
 
 <!-- p. 14 -->
-<!-- pied-page: 13 sur 70 -->
 
 ###### 1.1.5 Dans l’ensemble, une offre en adéquation avec la consommation de formations
 
@@ -427,7 +409,6 @@ Top 10 des certifications demandées en 2023
 Si les hommes sont majoritairement représentés au sein des certifications inscrites au Répertoire spécifique, les femmes le sont davantage au sein des certifications enregistrées au RNCP et des formations liées à l’accompagnement d’un projet professionnel (bilan de compétences, ACRE et VAE). Les permis de conduire sont représentés de manière équivalente entre hommes et femmes. Pour autant, au regard des certifications demandées en 2023, les femmes privilégient quasi exclusivement le permis de catégorie B alors que le choix est légèrement plus diversifié chez les hommes avec notamment les permis poids lourd. Si les quatre premières certifications demandées en 2023 sont les mêmes pour les deux sexes (mais dans un ordre différent), des disparités apparaissent ensuite avec des formations plus axées sur la conduite pour les hommes (conducteur VTC et transports de marchandises) et des formations plus axées sur l’esthétique ou la certification professionnelle (VAE et tableur Excel) pour les femmes.
 
 <!-- p. 15 -->
-<!-- pied-page: 14 sur 70 -->
 
 Typologie des formations souscrites en 2023 selon le sexe
 
@@ -438,7 +419,6 @@ Parmi les formations souscrites en 2023, 83 % sont concentrées dans le top dix 
 Top 10 des formations souscrites par domaines en 2023
 
 <!-- p. 16 -->
-<!-- pied-page: 15 sur 70 -->
 
 ##### 1.2 Les volumes financiers
 
@@ -461,7 +441,6 @@ Le présent rapport porte sur le périmètre France compétences.
 7 Les abondements automatisés Uniformation-UCANSS ciblent les salariés de la Branche avec un abondement plus ou moins important selon le public jugé prioritaire (moins qualifié). Les abondements concernent des formations du RNCP et du RS ainsi que les accompagnements VAE, Cléa numérique et bilans de compétences avec des montants moins élevés d’abondements pour le RS, Cléa, les bilans de compétences et la VAE.
 
 <!-- p. 17 -->
-<!-- pied-page: 16 sur 70 -->
 
 ###### 1.2.2 Les montants financiers sur l’année 2023
 
@@ -482,7 +461,6 @@ Les frais de gestion facturés au titre de l’année 2023 s’établissent à 5
 ###### Evolution du fonds et des frais de gestion en M€
 
 <!-- p. 18 -->
-<!-- pied-page: 17 sur 70 -->
 
 ###### 1.2.3 Le bilan depuis l’ouverture du dispositif
 
@@ -491,7 +469,6 @@ Les frais de gestion facturés au titre de l’année 2023 s’établissent à 5
 Afin de conférer davantage de profondeur aux données, les indicateurs détaillés ci-après sont présentés à compter du démarrage de Mon Compte Formation, soit le 21 novembre 2019. Au 31 décembre 2023, le nombre de dossiers validés (déduction faite des annulations) par 4,7 millions d’usagers est de 6,2 millions depuis le lancement de la plateforme.
 
 <!-- p. 19 -->
-<!-- pied-page: 18 sur 70 -->
 
 Depuis l’ouverture du dispositif, le montant total engagé atteint 8 744,96 millions d’euros, dont 8 115,23 millions d’euros financés par France compétences.
 
@@ -500,7 +477,6 @@ Depuis l’ouverture du dispositif, le montant total engagé atteint 8 744,96 mi
 Le montant total des décaissements intervenus entre le lancement du dispositif et le 31 décembre 2023 se chiffre à 7 378,43 millions d’euros tous financeurs confondus. La part des décaissements relevant plus spécifiquement de France compétences se monte à 6 908,94 millions d’euros.
 
 <!-- p. 20 -->
-<!-- pied-page: 19 sur 70 -->
 
 Les factures payées aux organismes de formation atteignent 6 721,99 millions d’euros.
 
@@ -515,7 +491,6 @@ Pour l’année 2023, les ressources disponibles présentées dans le tableau ci
 ###### Bilan de trésorerie au 31 décembre 2023
 
 <!-- p. 21 -->
-<!-- pied-page: 20 sur 70 -->
 
 Compte tenu des paiements effectués, le solde en trésorerie était, au 31 décembre 2023, de 128,05 millions d’euros. Ce solde positif doit permettre de payer les premières factures du mois de janvier 2024 dans l’attente du versement du prochain appel de fonds auprès de France compétences.
 
@@ -542,7 +517,6 @@ La Caisse des Dépôts met de nombreux services à la disposition des financeurs
 [^8]: 8 Ce budget a été abaissé à 2 055 millions d’euros fin mai 2024 avec l’application des nouvelles mesures intervenues courant du 1er semestre 2024, notamment l’impact de la participation financière obligatoire. 9 Fourchette énoncée au 31/12/23
 
 <!-- p. 22 -->
-<!-- pied-page: 21 sur 70 -->
 
 ###### 1.3.1 Les dotations entreprises
 
@@ -560,10 +534,8 @@ Une fois habilités sur la plateforme, le parcours d’attribution de la dotatio
 
 ###### Bilan des dotations depuis la mise en place de cette fonctionnalité en 2020 jusqu’au 31 décembre 2023
 
-###### Dotations versées sur les compteurs
-
 <!-- tableau id=p022-t550 pages=22 -->
-Dotations versées sur les compteurs
+- **Titre** : Dotations versées sur les compteurs
 
 | Entreprises › Nombre d'établissements habilités | Entreprises › Nombre d'établissements ayant versé | Nombre de dotations effectivement versées | Dotations | Dotations › Montant des dotations en excluant les annulations | Bénéficiaires › Nombre |
 | --- | --- | --- | --- | --- | --- |
@@ -573,7 +545,6 @@ Dotations versées sur les compteurs
 [^10]: 10 Espace des employeurs et des financeurs (EDEF) : il s’agit de l’espace sécurisé accessible par la saisie d’un identifiant et d’un mot de passe, dont disposent les financeurs, et notamment les employeurs de droit privé, pour verser des dotations sur les comptes des titulaires, régulariser les données qu’ils ont déclarées dans le cadre de la déclaration sociale nominative et qui servent au calcul et à l’inscription des droits des titulaires des comptes. Cet espace permet également d’accéder à un reporting sur les dossiers de formation financés dans le cadre d’Agora.
 
 <!-- p. 23 -->
-<!-- pied-page: 22 sur 70 -->
 
 Entre 2020 et 2023, 249 989 114 € de dotations ont été versés, dont 70 % de dotations correctives.
 
@@ -612,10 +583,9 @@ De 2020 à 2023, les dotations volontaires représentent 23,9 % de l’alimentat
 [^11]: 11 Les montants présentés ici s’entendent « hors annulations ».
 
 <!-- p. 24 -->
-<!-- pied-page: 23 sur 70 -->
 
 <!-- tableau id=p024-t057 pages=24 -->
-Consommation - dotations - hors annulations
+- **Titre** : Consommation - dotations - hors annulations
 
 |  | Date Accord Titulaire › 2020 | Date Accord Titulaire › 2021 | Date Accord Titulaire › 2022 | Date Accord Titulaire › 2023 | Date Accord Titulaire › Total général |
 | --- | --- | --- | --- | --- | --- |
@@ -631,7 +601,6 @@ Consommation - dotations - hors annulations
 ###### Suivi de l’évolution des validations de dotations par type
 
 <!-- p. 25 -->
-<!-- pied-page: 24 sur 70 -->
 
 ###### Utilisation des dotations entreprises par catégorie de formation
 
@@ -672,16 +641,13 @@ La décision de France Travail d’accorder ou non ce financement complémentair
 Les demandeurs d’emploi peuvent réaliser leur parcours d’achat de formation sur Mon Compte Formation en autonomie ou en bénéficiant d’un abondement de France Travail. Depuis l’ouverture du CPF, plus de 2,2 millions de dossiers de formation ont été validés par des demandeurs d’emploi pour un montant pédagogique total de 2,8 milliards d’euros.
 
 <!-- p. 26 -->
-<!-- pied-page: 25 sur 70 -->
 
 Sur ces 2,2 millions de dossiers, 135 500 dossiers ont été abondés par France Travail, pour un montant total de 228 550 089 d’euros (y compris les annulations), soit un montant moyen pris en charge par France Travail à hauteur de 1 687 euros. Sur l’année 2023, plus de 26 000 dossiers ont été abondés par France Travail.
 
 Volume des dossiers France Travail par statut (en cumulé depuis juillet 2021)
 
-###### Répartition des formations validées par France Travail 12
-
 <!-- tableau id=p026-t365 pages=26 -->
-Répartition des formations validées par France Travail 12
+- **Titre** : Répartition des formations validées par France Travail 12
 
 | Index | Libellé Formacode | Nombre de dossiers | Cout pédagogique moyen | CPF moyen | Montant abondement FT engagé moyen |
 | --- | --- | --- | --- | --- | --- |
@@ -711,7 +677,6 @@ Répartition des formations validées par France Travail 12
 [^12]: 12 Par Formacode avec les montants moyens.
 
 <!-- p. 27 -->
-<!-- pied-page: 26 sur 70 -->
 
 ###### Les motifs de refus de financement par France Travail
 
@@ -738,7 +703,6 @@ La Caisse des Dépôts paramètre les critères de chaque financeur dans le syst
 [^13]: 13 Programme Régional de Formation
 
 <!-- p. 28 -->
-<!-- pied-page: 27 sur 70 -->
 
 En 2023, huit nouvelles conventions d’abondements automatisés ont été signées. Elles se répartissent en cinq conventions régionales et trois conventions avec des branches professionnelles ou des opérateurs de compétences. À ces conventions s’ajoutent douze renouvellements par avenants.
 
@@ -757,7 +721,6 @@ La Caisse des Dépôts s'est engagée dans la transformation écologique, un axe
 Une aide financière conséquente est mise en place pour compléter les droits CPF des demandeurs d'emploi résidant dans la Région Pays de la Loire. Cette assistance prend la forme d'un abondement, pouvant aller jusqu'à 90 % du reste à charge, dans la limite de 10 000 €. Elle apporte un soutien crucial à ceux qui désirent se reconvertir ou se spécialiser dans des domaines essentiels en lien avec l'eau, l'énergie, la biodiversité ou la gestion des déchets. L'enveloppe budgétaire allouée à cette initiative s'élève à 1,2 million d'euros. L'objectif, clair et ambitieux, est d'accompagner les demandeurs d'emploi dans leur parcours de formation, contribuant ainsi à renforcer des compétences indispensables à la transition écologique. Pour bénéficier de ce financement, il convient de remplir les trois critères suivants : résider en Pays de la Loire, être demandeur d'emploi inscrit à France Travail et choisir une formation orientée vers la transition écologique.
 
 <!-- p. 29 -->
-<!-- pied-page: 28 sur 70 -->
 
 Cette démarche s'inscrit dans la vision stratégique de la Caisse des Dépôts, qui considère la transition écologique comme un enjeu majeur pour le monde de demain. En participant activement à ce dispositif, elle démontre son engagement en faveur d'une société plus durable et responsable.
 
@@ -782,7 +745,6 @@ L’Interbranches des Établissements d’Enseignement Privés comprend :
 - La Branche de l’enseignement privé agricole qui recense 180 établissements et 6 500 personnels de droit privé.
 
 <!-- p. 30 -->
-<!-- pied-page: 29 sur 70 -->
 
 L’Interbranches a défini une politique d’abondement financée à hauteur de 2 millions d’euros, avec un critère financier unique : une prise en charge d’un montant plafonné à 3 000 € pour des dossiers de formation menant à une des certifications identifiées comme prioritaires. Cet abondement est ouvert à l’ensemble des salariés du secteur.
 
@@ -811,7 +773,6 @@ Afin d’encadrer la mise en œuvre dans Mon Compte Formation de cette politique
 Enfin, il est important de préciser que cette convention dite « financière » a fait l’objet de deux avenants début 2024 pour préciser notamment la politique d’abondement.
 
 <!-- p. 31 -->
-<!-- pied-page: 30 sur 70 -->
 
 ###### 1.3.4 Les conventions de partenariats
 
@@ -840,7 +801,6 @@ Au-delà des objectifs généraux décrits plus haut, il vise à accompagner la 
 Ces dispositions permettent à un employeur de financer des abondements en droits complémentaires pour ses salariés dans le cadre des formations éligibles au Compte personnel de formation mentionnées à l’article L. 6323-6 du Code du travail. Il est ainsi autorisé à prendre en charge l’ensemble des frais liés à la réalisation de ces formations et à demander, à posteriori, le remboursement des sommes correspondant au montant des droits inscrits sur les comptes personnels de formation de ses salariés à la Caisse des Dépôts. Un accord a été conclu avec la Société Générale, un autre avec Schneider Electric France et un troisième avec Lactalis (LGPO). Au total, ce sont trois conventions de remboursement sur accords collectifs qui sont actuellement actives.
 
 <!-- p. 32 -->
-<!-- pied-page: 31 sur 70 -->
 
 ### 2 Des mesures de régulation visant à améliorer la qualité de l’offre de formation sur Mon Compte Formation
 
@@ -873,7 +833,6 @@ Enfin, si FranceConnect+ sécurise davantage encore la plateforme, ce dispositif
 [^14]: 14 A compter du 11 juillet 2024 de nouveaux fournisseurs proposeront une identité numérique.
 
 <!-- p. 33 -->
-<!-- pied-page: 32 sur 70 -->
 
 ###### 2.1.2 Le traitement des signalements
 
@@ -902,7 +861,6 @@ La Caisse des Dépôts effectue une veille et une vérification des catalogues d
 En ce qui concerne plus particulièrement les titres professionnels du ministère du Travail, la Caisse des Dépôts poursuit les échanges engagés avec la DGEFP en vue d’une évolution du contrôle du réseau des organismes formateurs.
 
 <!-- p. 34 -->
-<!-- pied-page: 33 sur 70 -->
 
 D’autre part, la loi n° 2023-451 du 9 juin 2023 visant à encadrer l'influence commerciale et à lutter contre les dérives des influenceurs sur les réseaux sociaux renforce les obligations des plateformes en ligne à l’instar de la plateforme Mon Compte Formation. Cette loi, institue, notamment, l’obligation pour les plateformes de se conformer au règlement européen sur les services numériques. À cet égard, elles doivent :
 
@@ -929,7 +887,6 @@ Les motifs de rejet sont variés. Ils découlent, dans 71 % des cas, de la non-c
 [^15]: 15 Donnée relative au dernier trimestre 2023. 16 Donnée relative au dernier trimestre 2023. 17 Elle se situe à un niveau inférieur à 2 % sur le quatrième trimestre 2023. 18 Cumul chiffré depuis le 6 octobre 2022.
 
 <!-- p. 35 -->
-<!-- pied-page: 34 sur 70 -->
 
 Les autres motifs de rejet19 à l’issue du contrôle d’éligibilité de la demande portent essentiellement sur trois motifs : l’absence de respect des conditions d’éligibilité et de référencement de l’organisme ou de son offre (68 %), la saisie d’informations inexactes dans le formulaire (22 %) ou des pratiques non conformes à la règlementation en vigueur (10 %).
 
@@ -948,7 +905,6 @@ Ce sont au total 500 organismes de formation qui ont fait l’objet d’un contr
 [^19]: 19 Au nombre de 2 893 sur l’année 2023.
 
 <!-- p. 36 -->
-<!-- pied-page: 35 sur 70 -->
 
 ###### 2.2.4 Le contrôle du service fait
 
@@ -979,7 +935,6 @@ Au terme de l’année 2023, une hausse du nombre de demandes de droit de commun
 -des services de la DGCCRF (12 %).
 
 <!-- p. 37 -->
-<!-- pied-page: 36 sur 70 -->
 
 La Caisse des Dépôts poursuit son engagement afin d’apporter une réponse sous un délai inférieur à un mois.
 
@@ -1000,7 +955,6 @@ Un important travail partenarial a été entrepris pour déployer des actions de
 Des actions ont été conduites pour sensibiliser les services d’enquête au mode de fonctionnement et à l’objet du Compte personnel de formation, ainsi qu’aux typologies de fraudes et aux modes opératoires détectés à ce jour.
 
 <!-- p. 38 -->
-<!-- pied-page: 37 sur 70 -->
 
 Des collaborations étroites ont également été mises en place avec la brigade de lutte contre la cybercriminalité de la police judiciaire de Paris et le Service Central de Renseignement Criminel de la Gendarmerie nationale. Des échanges réguliers se tiennent aussi avec l’Autorité judiciaire, en particulier le parquet de Paris.
 
@@ -1025,7 +979,6 @@ Afin d’assurer la bonne compréhension de ce dispositif, une communication dé
 L’ensemble des éléments ont été conçus en 2023 puis déployé au moment de la mise en œuvre de cette participation forfaitaire obligatoire, début mai 2024.
 
 <!-- p. 39 -->
-<!-- pied-page: 38 sur 70 -->
 
 ###### 3.1.2 Mise en conformité
 
@@ -1052,7 +1005,6 @@ Ces migrations permettent :
 [^20]: 20 Référentiel général d’amélioration de l’accessibilité. 21 Règlement général sur la protection des données. 22 Faculté d'un produit informatique à s'adapter aux fluctuations de la demande en conservant ses différentes fonctionnalités.
 
 <!-- p. 40 -->
-<!-- pied-page: 39 sur 70 -->
 
 ##### 3.2 L’enrichissement de Mon Compte Formation
 
@@ -1079,7 +1031,6 @@ L’intégration des données relatives à la carrière est également prévue p
 La loi du 2 août 2021 pour renforcer la prévention en santé au travail prévoit la mise en place d’un Passeport de prévention. Ce passeport vise à prévenir les risques en santé et sécurité des travailleurs en favorisant leur formation et en optimisant la gestion des risques par les employeurs. Il répertorie les attestations de formation, les certificats et diplômes obtenus en matière de santé et sécurité au travail et permet d’attester de l’acquisition des compétences. C’est un service à l’usage des travailleurs et des actifs en recherche d'emploi, ainsi que des employeurs et des organismes de formation qui l’alimentent.
 
 <!-- p. 41 -->
-<!-- pied-page: 40 sur 70 -->
 
 Géré par la Caisse des Dépôts, mandatée par l'État et les partenaires sociaux, le Passeport de prévention est accessible aux travailleurs via un espace personnel en ligne. Pour que son employeur puisse élaborer le plan de formation en santé et sécurité au travail adapté à son activité, le travailleur peut partager via une attestation les certifications professionnelles et formations du domaine santé et sécurité au travail dont il dispose, en s’appuyant sur des données dont l’origine est garantie.
 
@@ -1108,7 +1059,6 @@ Agora est la plateforme numérique de référence pour la centralisation des don
 Agora repose sur les décrets, n° 2019-1386 du 17 décembre 2019, relatif à l'information des organismes financeurs de la formation professionnelle par les organismes de formation sur les entrées et les sorties de formation, ainsi que le décret en Conseil d’État, pris après avis de la CNIL, n° 2017-772 du 4 mai 2017, relatif à l'organisation de l'échange de données dématérialisées relatives à la formation professionnelle, qui précise les modalités du partage des données ainsi que leur nature.
 
 <!-- p. 42 -->
-<!-- pied-page: 41 sur 70 -->
 
 Ce data-hub de la formation professionnelle agrège en temps réel des données puisées dans les principales sources, applications et référentiels de l’emploi et de la formation professionnelle.
 
@@ -1135,7 +1085,6 @@ Agora permet donc aux organismes financeurs de partager entre eux leurs informat
 \2. Les jeux de données « Partenaires » (modalité 2) : des jeux de données sous forme de tableaux utilisables dans Excel, restreints pour chaque partenaire aux dossiers qui le concernent (dès lors qu’il contribue à hauteur d’au moins un euro sur le financement d’un dossier de formation), enrichis des données des autres opérateurs intervenus sur ces dossiers.
 
 <!-- p. 43 -->
-<!-- pied-page: 42 sur 70 -->
 
 \3. La copie intégrale du SI Agora (modalité 1) : uniquement à destination de la DGEFP et de la Dares, qui contient l’exhaustivité des données de la plateforme Agora. Ce compte-rendu est envoyé sous forme de fichiers sur un serveur à la DGFEP et à la Dares, en leur qualité d’autorités de contrôle.
 
@@ -1166,7 +1115,6 @@ L’année 2024 marquera l’officialisation d’Agora comme source de données 
 Concernant le volet transactionnel du Hub Agora, une extension est prévue à 4 autres régions et un OPCO pour l’année 2024.
 
 <!-- p. 44 -->
-<!-- pied-page: 43 sur 70 -->
 
 ## CONCLUSION
 
@@ -1185,7 +1133,6 @@ La Caisse des Dépôts poursuit la mise en œuvre de mesures de régulation visa
 Si les actions menées collectivement en 2023 se poursuivront au cours de l’année 2024, cette nouvelle année sera également marquée par l’entrée en vigueur du décret du 28 décembre 2023 visant à lutter contre la fraude au Compte personnel de formation et à interdire le démarchage de ses titulaires. Il prévoit notamment d’encadrer le recours à la sous-traitance pour les organismes de formation inscrits sur la plateforme dans une exigence de transparence renforcée à l’égard des bénéficiaires.
 
 <!-- p. 45 -->
-<!-- pied-page: 44 sur 70 -->
 
 Enfin, le catalogue des formations éligibles au Compte personnel de formation sera élargi à l’ensemble des permis de conduire pour les véhicules terrestres à moteur dès janvier 2024, dans l’optique de favoriser la réalisation du projet professionnel et du maintien dans l’emploi des usagers, avec un encadrement précisé par décret qui interviendra en mai 2024.
 
@@ -1194,7 +1141,6 @@ L’ensemble des actions conduites en 2023 et celles dans lesquelles la Caisse d
 [^23]: 23 Citation d’Éric Lombard, directeur général de la Caisse des Dépôts
 
 <!-- p. 46 -->
-<!-- pied-page: 45 sur 70 -->
 
 ## GLOSSAIRE
 
@@ -1216,7 +1162,6 @@ PRIC : Pactes régionaux d’investissement dans les compétences Qualiopi : ré
 
 <!-- p. 49 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 48 sur 70 -->
 
 61, quai de Paludate 33800 Bordeaux
 
@@ -1230,7 +1175,6 @@ Forvis Mazars Société anonyme d'expertise comptable et de commissariat aux com
 
 <!-- p. 50 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 49 sur 70 -->
 
 COMPTE PERSONNEL DE FORMATION (CPF)
 
@@ -1264,7 +1208,6 @@ Rapport d’audit du commissaire aux comptes sur les comptes du fonds CPF Exerci
 
 <!-- p. 51 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 50 sur 70 -->
 
 ## Responsabilités de la direction et des personnes constituant le gouvernement d’entreprise relatives aux comptes
 
@@ -1292,7 +1235,6 @@ Dans le cadre d’un audit réalisé conformément aux normes d’exercice profe
 
 <!-- p. 52 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 51 sur 70 -->
 
 - il apprécie le caractère approprié des méthodes comptables retenues et le caractère raisonnable des estimations comptables faites par la direction, ainsi que les informations les concernant fournies dans les comptes ;
 
@@ -1318,7 +1260,6 @@ Associée
 
 <!-- p. 53 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 52 sur 70 -->
 
 # Compte Personnel de Formation Comptes annuels 2023
 
@@ -1326,7 +1267,6 @@ Associée
 
 <!-- p. 54 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 53 sur 70 -->
 
 # Sommaire
 
@@ -1356,7 +1296,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 
 <!-- p. 55 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 54 sur 70 -->
 
 # ETATS FINANCIERS
 
@@ -1421,12 +1360,9 @@ Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 56 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 55 sur 70 -->
-
-### COMPTE DE RESULTAT (en euros)
 
 <!-- tableau id=p056-t179 pages=56 -->
-COMPTE DE RESULTAT (en euros)
+- **Titre** : COMPTE DE RESULTAT (en euros)
 
 |  | 31/12/2023 | 31/12/2022 › 2 578 388 292 -19,1% | Variation › 2 578 388 292 -19,1% |
 | --- | --- | --- | --- |
@@ -1489,7 +1425,7 @@ Charges financières 0 0 N/A
 Produits exceptionnels 0 0 N/A
 
 <!-- tableau id=p056-t650 pages=56 -->
-Charges exceptionnelles 0 0 N/A
+- **Titre** : Charges exceptionnelles 0 0 N/A
 
 |  |  |
 | --- | --- |
@@ -1510,7 +1446,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 
 <!-- p. 57 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 56 sur 70 -->
 
 # ANNEXE AUX COMPTES
 
@@ -1538,7 +1473,6 @@ Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 58 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 57 sur 70 -->
 
 Des contrôles au sein du dispositif ont permis de vérifier, au fil de l’eau, les offres de formation (1065 organismes de formation déréférencés en 2023) et les conditions d’éligibilité (450 contrôles lancés fin 2023). La vérification de 1,3 million de dossiers a permis de réaliser des contrôles de service fait et du recouvrement amiable avec, en perspective pour 2024, le lancement des procédures de recouvrement forcé.
 
@@ -1570,7 +1504,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 
 <!-- p. 59 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 58 sur 70 -->
 
 La prise en compte des opérations comptables au titre de l’exercice auquel elles se rattachent se fait donc indépendamment de leur date de paiement ou d’encaissement.
 
@@ -1590,7 +1523,6 @@ Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 60 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 59 sur 70 -->
 
 #### NOTE DE L’ANNEXE RELATIVE AUX COMPTES
 
@@ -1640,7 +1572,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 
 <!-- p. 61 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 60 sur 70 -->
 
 Note 2.4 : Autres créances
 
@@ -1682,7 +1613,7 @@ Note 2.4 Antériorité Autres créances (en euros)
 Note 2.6 : Disponibilités
 
 <!-- tableau id=p061-t664 pages=61 -->
-Les disponibilités s’élèvent à 483 409 970 euros au 31 décembre 2023 et sont relatives au solde du compte bancaire du fonds.
+- **Titre** : Les disponibilités s’élèvent à 483 409 970 euros au 31 décembre 2023 et sont relatives au solde du compte bancaire du fonds.
 
 | Note 2.6 Disponibilités (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
@@ -1696,7 +1627,6 @@ Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 62 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 61 sur 70 -->
 
 Note 3 : Fonds propres
 
@@ -1717,7 +1647,7 @@ Fonds propres 183 899 265 - - -5 792 144 178 107 121
 Note 5.3 : Charges à payer pour engagements de financement de formation
 
 <!-- tableau id=p062-t321 pages=62 -->
-Les charges à payer pour engagements de financement de formation s’élèvent à 811 605 031 euros au 31 décembre 2023 contre 859 245 366 euros au 31 décembre 2022.
+- **Titre** : Les charges à payer pour engagements de financement de formation s’élèvent à 811 605 031 euros au 31 décembre 2023 contre 859 245 366 euros au 31 décembre 2022.
 
 | Note 5.3 Charges à payer pour engagements de financement de formation (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
@@ -1732,7 +1662,7 @@ La modalité d’estimation des charges à payer pour engagement de financement 
 COMPTE PERSONNEL DE FORMATION : CPF
 
 <!-- tableau id=p062-t512 pages=62 -->
-Tableau de suivi des engagements de financement de formation
+- **Titre** : Tableau de suivi des engagements de financement de formation
 
 | Tableau de suivi du restant à financer par millésime | 2020 | 2021 | 2022 | 2023 | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -1752,7 +1682,7 @@ Suivi de la charge à payer pour engagements de financement de formation par mil
 2020 2021 2022 2023 TOTAL
 
 <!-- tableau id=p062-t628 pages=62 -->
-H Charges à payer pour engagements de financement de formation à l'ouverture de l'exercice 32 335 154 175 019 961 846 581 852
+- **Titre** : H Charges à payer pour engagements de financement de formation à l'ouverture de l'exercice 32 335 154 175 019 961 846 581 852
 
 |  |  |
 | --- | --- |
@@ -1782,12 +1712,11 @@ Comptes annuels 2023 –Compte Personnel de Formation
 
 <!-- p. 63 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 62 sur 70 -->
 
 Note 5.4 : Dettes fournisseurs et comptes rattachés
 
 <!-- tableau id=p063-t129 pages=63 -->
-Les dettes fournisseurs et comptes rattachés s’élèvent à 353 648 126 au 31 décembre 2023 contre 317 209 656 euros au 31 décembre 2022.
+- **Titre** : Les dettes fournisseurs et comptes rattachés s’élèvent à 353 648 126 au 31 décembre 2023 contre 317 209 656 euros au 31 décembre 2022.
 
 | Note 5.4 Dettes fournisseurs et comptes rattachés (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
@@ -1803,7 +1732,7 @@ Ces dettes sont constituées des éléments suivants :
 Note 5.6 : Autres dettes
 
 <!-- tableau id=p063-t342 pages=63 -->
-Les autres dettes s’élèvent à 52 237 285 euros au 31 décembre 2023 contre 50 812 458 euros au 31 décembre 2022.
+- **Titre** : Les autres dettes s’élèvent à 52 237 285 euros au 31 décembre 2023 contre 50 812 458 euros au 31 décembre 2022.
 
 | Note 5.6 Autres dettes (en euros) 2023 2022 Dettes sur France Compétences - - | Variation 2023/2022 N/A |
 | --- | --- |
@@ -1833,7 +1762,6 @@ Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 64 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 63 sur 70 -->
 
 Note 6.1 : Concours de France Compétences
 
@@ -1848,7 +1776,7 @@ Concours de France compétence 1 838 615 741 2 165 785 587 -15,1%
 Note 6.2 : Contributions supplémentaires
 
 <!-- tableau id=p064-t280 pages=64 -->
-Les contributions supplémentaires pour le financement des formations s’élèvent au 31 décembre 2023 à 148 659 286 euros contre 292 650 921 euros en 2022.
+- **Titre** : Les contributions supplémentaires pour le financement des formations s’élèvent au 31 décembre 2023 à 148 659 286 euros contre 292 650 921 euros en 2022.
 
 | Note 6.2 Contributions supplémentaires (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
@@ -1882,12 +1810,11 @@ Comptes annuels 2023 –Compte Personnel de Formation
 
 <!-- p. 65 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 64 sur 70 -->
 
 Note 7.1 : Charges de formation
 
 <!-- tableau id=p065-t129 pages=65 -->
-Les formations réalisées par les bénéficiaires au titre de l’exercice 2023 s’élèvent à 1 780 560 382 euros contre 2 235 154 624 euros en 2022.
+- **Titre** : Les formations réalisées par les bénéficiaires au titre de l’exercice 2023 s’élèvent à 1 780 560 382 euros contre 2 235 154 624 euros en 2022.
 
 | Note 7.1 Charges de formation (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
@@ -1915,7 +1842,7 @@ Les dotations aux provisions pour dépréciation de créances s’élèvent à 2
 Note 9.1 : Autres achats et charges externes
 
 <!-- tableau id=p065-t524 pages=65 -->
-Les autres achats et charges externes s’élèvent à 66 259 986 euros en 2023 contre 60 438 147 euros en 2022.
+- **Titre** : Les autres achats et charges externes s’élèvent à 66 259 986 euros en 2023 contre 60 438 147 euros en 2022.
 
 | Note 9.1 Autres achats et charges externes (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
@@ -1932,7 +1859,6 @@ Comptes annuels 2023 – Compte Personnel de Formation
 
 <!-- p. 66 -->
 <!-- entete-page: DocuSign Envelope ID: BBA13D07-17EA-43AC-8E2F-054CB7F9E672 -->
-<!-- pied-page: 65 sur 70 -->
 
 #### EVENEMENTS POSTERIEURS A LA CLOTURE
 
@@ -1957,7 +1883,6 @@ Comptes annuels 2023 –Compte Personnel de Formation
 13
 
 <!-- p. 67 -->
-<!-- pied-page: 66 sur 70 -->
 
 ETABLISSEMENT PUBLIC DIRECTION DES POLITIQUES SOCIALES SECRETARIAT GENERAL DPS CONTROLE DE GESTION ET PERFORMANCE ECONOMIQUE
 
@@ -1971,10 +1896,8 @@ Le mandat Mon Compte Formation a été confié à la Caisse des Dépôts dans le
 
 Une nouvelle convention couvrant la période 2023 à 2025 a été signée le 30 juin 2023 avec un effet rétroactif au 1er janvier 2023. Le périmètre des chiffres présentés ici comprend MCF, Passeport Compétences et Agora.
 
-###### Prévisionnel 2023 :
-
 <!-- tableau id=p067-t571 pages=67 -->
-Prévisionnel 2023 :
+- **Titre** : Prévisionnel 2023 :
 
 |  | (k€) | 2023 Prévisionnel |
 | --- | --- | --- |
@@ -2009,10 +1932,8 @@ Les données concernant les ETP, les autres charges de fonctionnement et les cha
 
 S’ajoutent à cela les charges évaluatives composées de coûts liés aux activités de contentieux, à l’achat de données sociales et aux coûts induits par l’authentification sécurisée.
 
-###### Présentation du réalisé 2023 :
-
 <!-- tableau id=p068-t498 pages=68 -->
-Présentation du réalisé 2023 :
+- **Titre** : Présentation du réalisé 2023 :
 
 | (k€) | 2023 Prévisionnel | 2023 Réalisé |
 | --- | --- | --- |
@@ -2028,7 +1949,6 @@ Présentation du réalisé 2023 :
 [^67]: 67 sur 70
 
 <!-- p. 69 -->
-<!-- pied-page: 68 sur 70 -->
 
 ###### 1) Volet métier :
 
@@ -2081,7 +2001,6 @@ Les coûts externes englobent notamment les dépenses suivantes :
 - Enquêtes diverses.
 
 <!-- p. 70 -->
-<!-- pied-page: 69 sur 70 -->
 
 Certaines de ces prestations sont immobilisables, telles que les études et prestations. La durée retenue est de 3 ans. Les immobilisations intellectuelles de l’année N sont refacturés dès N selon le principe des dotations calculées.
 
@@ -2122,7 +2041,6 @@ client) ; ⇨7 ans pour les projets de back office.
 Ainsi les engagements financiers des mandants résultant de ces amortissements se poursuivent au-delà de la durée de la COP.
 
 <!-- p. 71 -->
-<!-- pied-page: 70 sur 70 -->
 
 ###### 4) Charges évaluatives
 
@@ -2149,7 +2067,6 @@ Les données sociales sont achetées par la CDC auprès d’organismes tiers afi
 Depuis le 25 octobre 2022, le service Mon Compte Formation est adossé à la solution FranceConnect+ qui permet une authentification sécurisée à la plateforme et diminue le risque de fraude.
 
 <!-- p. 72 -->
-<!-- pied-page: Août 2024 — Caisse des Dépôts – Politiques sociales - Réalisation : - Impression : Imprimerie Caisse des Dépôts -->
 
 Rendez-vous sur : moncompteformation.gouv.fr of.moncompteformation.gouv.fr financeurs.moncompteformation.gouv.fr politiques-sociales.caissedesdepots.fr
 

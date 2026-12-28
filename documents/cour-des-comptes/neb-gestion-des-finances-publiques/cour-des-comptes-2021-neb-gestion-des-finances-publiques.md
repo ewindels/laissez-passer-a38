@@ -186,10 +186,8 @@ Le périmètre de cette mission a connu une évolution notable entre la LFI pour
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2021 par programme
-
 <!-- tableau id=p014-t293 pages=14 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2021 par programme
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2021 par programme
 
 | En M€ | AE | Évolution LFI 2021/LFI 2020 | CP | Évolution LFI 2021/LFI 2020 |
 | --- | --- | --- | --- | --- |
@@ -197,9 +195,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2021 par programme
 | Programme 218 | 942,7 | \+ 1,4 % | 939 | - 0,9 % |
 | Programme 302 | 1 572,6 | - 0,8 % | 1 564,9 | - 1,5 % |
 | Mission | 10 167,2 | - 1,2 % | 10 095,3 | - 1,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^8]: 8 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales (direction du budget, crédits de titre 2 de la DGAFP, agence pour l'informatique financière de l'État (AIFE), centre interministériel de services informatiques relatifs aux ressources humaines (CISIRH), direction des achats de l’État), inspection générale des finances (IGF), délégation interministérielle à la transformation publiques (DITP), contrôle général économique et financier (CGEFi) et plusieurs autres directions et entités : direction des affaires juridiques (DAJ) à laquelle est désormais rattachée la mission d’appui au patrimoine immatériel de l’État (APIE), service commun des laboratoires (SCL), autorité de régulation des jeux (ANJ), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, mission interministérielle de coordination anti-fraude (MICAF), médiateur des ministères économiques et financiers et agence française anti-corruption (AFA).
 
@@ -430,10 +428,8 @@ LFI (contre 397 ETP de plus en 2020, 135 ETP de plus en 2019 et 452 ETP de plus 
 
 Les flux d’entrées et de sorties observés sont plus importants que ceux prévus en LFI. Le flux d’entrée est supérieur de 7,5 % à la prévision tandis que le flux de sortie ne l’est que de 4,9 %. Les départs à la retraite sont également bien plus importants que prévus (+ 6 %).
 
-###### Tableau n° 2 : schéma d’emplois 2021 de la mission GFP (périmètre courant, en ETP)
-
 <!-- tableau id=p029-t298 pages=29 -->
-Tableau n° 2 : schéma d’emplois 2021 de la mission GFP (périmètre courant, en ETP)
+- **Titre** : Tableau n° 2 : schéma d’emplois 2021 de la mission GFP (périmètre courant, en ETP)
 
 | En ETP | Exécution 2019 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- |
@@ -441,9 +437,9 @@ Tableau n° 2 : schéma d’emplois 2021 de la mission GFP (périmètre courant,
 | dont sorties pour retraite | 4 923 | 4 836 | 4 895 | 5 189 |
 | Entrées | 5 894 | 5 655 | 5 845 | 6 285 |
 | Variation des ETP (entrées moins sorties totales) | -2 082 | -2 050 | -2 033 | -1 981 |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFR
+- **Source** : secrétariat général du MEFR
+<!-- /tableau -->
 
 L’écart à la programmation se décompose comme suit : les programme 156 et 218 ont supprimé respectivement 22 et 30 ETP de moins que prévu, tandis que le programme 302 a réalisé à l’ETP près le schéma d’emplois prévu.
 
@@ -604,10 +600,8 @@ Les charges à payer, qui résultent des engagements ayant donné lieu à la con
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 3 : charges à payer par programme (en M€)
-
 <!-- tableau id=p040-t194 pages=40 -->
-Tableau n° 3 : charges à payer par programme (en M€)
+- **Titre** : Tableau n° 3 : charges à payer par programme (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -617,9 +611,9 @@ Tableau n° 3 : charges à payer par programme (en M€)
 | 148 | 2,3 | 1,9 | 2,2 | / |
 | Total | 67,6 | 61,9 | 78,8 | 73,7 |
 | Total hors P 148 | 65,3 | 60 | 76,6 | 73,7 |
-<!-- /tableau -->
 
-Source : Secrétariat général du MEFR
+- **Source** : Secrétariat général du MEFR
+<!-- /tableau -->
 
 ##### B. Restes à payer
 
@@ -628,10 +622,8 @@ L’état des engagements non couverts par des paiements en fin d’exercice a a
 <!-- p. 41 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 41 -->
 
-###### Tableau n° 4 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p041-t194 pages=41 -->
-Tableau n° 4 : restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 4 : restes à payer en fin d’exercice (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -641,9 +633,9 @@ Tableau n° 4 : restes à payer en fin d’exercice (en M€)
 | 148 | 27 | 31,6 | 33,5 |  |
 | Total | 928,1 | 1 034,4 | 1 119,3 | 1 125 |
 | Total hors P 148 | 901,1 | 1 002,8 | 1 085,8 | 1 128,3 |
-<!-- /tableau -->
 
-Source : Secrétariat général du MEFR
+- **Source** : Secrétariat général du MEFR
+<!-- /tableau -->
 
 ##### C. La soutenabilité à court et moyen termes
 
@@ -870,10 +862,8 @@ En conséquence, le coût global de ces dépenses fiscales a connu une augmentat
 <!-- p. 53 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES 53 -->
 
-###### Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la mission 2017-2021 (M€)
-
 <!-- tableau id=p053-t206 pages=53 -->
-Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la mission 2017-2021 (M€)
+- **Titre** : Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la mission 2017-2021 (M€)
 
 | Dépense fiscale | Objectif | 2017 | 2018 | 2019 | 2020 | 2021* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -881,9 +871,9 @@ Tableau n° 5 : coût budgétaire des dépenses fiscales rattachées à la missi
 | DF 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | Orienter certains contribuables vers les centres de gestion ou une association agréés (art. 199 quater B du CGI) | 45 | 80 | 91 | 102 | 110 |
 | DF 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion | Exclure de la base d’imposition de la TVA les marges commerciales postérieures à la fabrication ou à l’importation des tabacs manufacturés dans les départements d’outre-mer (art. 298 sexdecies du CGI) | // | // | 75 | 80 | 85 |
 | TOTAL |  | 59 | 94 | 166 | 182 | 195 |
-<!-- /tableau -->
 
-Source : Annexe au PLF pour 2022, Évaluation des voies et moyens (tome 2) * 2021 : Données provisoires
+- **Source** : Annexe au PLF pour 2022, Évaluation des voies et moyens (tome 2) * 2021 : Données provisoires
+<!-- /tableau -->
 
 ### II. Les opérateurs et les taxes affectées
 
@@ -925,10 +915,8 @@ Source : Cour des comptes
 
 COUR DES COMPTES
 
-##### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p056-t202 pages=56 -->
-Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -940,7 +928,7 @@ Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution b
 MISSION GESTION DES FINANCES PUBLIQUES
 
 <!-- tableau id=p057-t179 pages=57 -->
-57
+- **Titre** : 57
 
 |  |  |
 | --- | --- |
@@ -985,7 +973,7 @@ Enfin, il est souligné par l’administration que le transfert de l’ensemble 
 MISSION GESTION DES FINANCES PUBLIQUES
 
 <!-- tableau id=p059-t179 pages=59 -->
-59
+- **Titre** : 59
 
 |  |  |
 | --- | --- |

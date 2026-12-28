@@ -81,10 +81,8 @@ MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 3
 
 MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 7
 
-# Synthèse
-
 <!-- tableau id=p007-t216 pages=7 -->
-Synthèse
+- **Titre** : Synthèse
 
 | (Md€) | LFI AE : 46,93 ; CP : 46,93 ; |
 | --- | --- |
@@ -237,10 +235,8 @@ Les écarts entre la prévision de la LFI et l’exécution ainsi que les mouvem
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-##### Exécution des crédits de la mission (AE=CP)
-
 <!-- tableau id=p014-t191 pages=14 -->
-Exécution des crédits de la mission (AE=CP)
+- **Titre** : Exécution des crédits de la mission (AE=CP)
 
 | Programme (en €) | + | LFI | Crédits ouverts | Dépenses |
 | --- | --- | --- | --- | --- |
@@ -249,9 +245,9 @@ Exécution des crédits de la mission (AE=CP)
 | n° 145 | Epargne | 1 121 513 783 | 738 682 474 | 696 968 388 |
 | n° 168 | Majoration de rentes | 195 094 3011 | 194 722 957 | 194 722 957 |
 | Mission Engagements financiers de l’Etat |  | 46 925 908 084 | 47 990 705 431 | 47 745 919 744 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor, SCBCM
+- **Source** : Direction générale du Trésor, SCBCM
+<!-- /tableau -->
 
 b) L’exécution au regard du budget triennal 2009-2011
 
@@ -260,7 +256,7 @@ En cumulé sur la période 2009-2011, l’écart entre l’exécution et les pr�
 ##### Exécution du budget triennal 2009-2011 (AE=CP)
 
 <!-- tableau id=p014-t478 pages=14 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -271,9 +267,9 @@ En Md€
 | Ecart dépenses - triennal | -5,45 | -4,59 | -1,44 |
 | Ecart cumulé dépenses - triennal | -5,45 | -10,04 | -11,48 |
 | Dont Programme 117-Charges de la dette | -5,35 | -10,04 | -11,41 |
-<!-- /tableau -->
 
-Source : Cour des comptes, LPFP (a), AFT (b)
+- **Source** : Cour des comptes, LPFP (a), AFT (b)
+<!-- /tableau -->
 
 [^1]: 1 Sur le programme 168, les crédits s’élèvent en LFI pour 2011 à 195 094 301 en AE et 195 010 848 en CP.
 
@@ -315,10 +311,8 @@ prévisions en raison d’une réduction de l’encours plus forte qu’anticip�
 
 prévu de 0,2 Md€. Le solde de trésorerie s’établit à -474 M€ en 2011 après -269 M€ en 2010. La dégradation s’explique intégralement par la montée en charge de la rémunération des fonds non consommables destinés au financement des investissements d’avenir et du plan Campus. Toutefois, en raison de la suppression de la période complémentaire, l’exercice 2011 ne comptabilise que trois trimestres d’intérêts au lieu de quatre, ce qui a eu pour effet de maintenir la charge nette de trésorerie en deçà des prévisions de la LFI. La rémunération due au titre du 4e trimestre et versée début 2012 (156 M€) sera comptabilisée sur l’exercice 2012.
 
-##### Aperçu général de l'exécution 2011 (AE=CP) en €
-
 <!-- tableau id=p016-t402 pages=16 -->
-Aperçu général de l'exécution 2011 (AE=CP) en €
+- **Titre** : Aperçu général de l'exécution 2011 (AE=CP) en €
 
 | Action | + | LFI | Crédits ouverts | Dépenses |
 | --- | --- | --- | --- | --- |
@@ -326,9 +320,9 @@ Aperçu général de l'exécution 2011 (AE=CP) en €
 | n°2 | Dette non négociable | 3 000 000 |  | 1 157 917 |
 | n°3 | Trésorerie | 661 000 000 |  | 473 644 903 |
 | Programme Charge de la dette et trésorerie de l'Etat |  | 45 382 000 000 | 46 396 000 000 | 46 255 585 969 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 Les dépenses et les recettes du programme sont analysées dans la NEB du compte de commerce Gestion de la dette et trésorerie de l’Etat.
 
@@ -351,10 +345,8 @@ Le dispositif d’analyse de la performance qui a été d’une assez grande sta
 
 MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 18
 
-##### Les indicateurs de performance du programme
-
 <!-- tableau id=p018-t175 pages=18 -->
-Les indicateurs de performance du programme
+- **Titre** : Les indicateurs de performance du programme
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2009 | Cibles › 2010 | Cibles › 2011 | Résultats › 2009 | Résultats › 2010 | Résultats › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,9 +493,9 @@ Le programme 114-Appels en garantie de l’Etat présente les dépenses budgéta
 | Action n° 4 – Développement international de l’économie française | 67,90 | 82,50 | 122,50 | 99,60 |
 | Action n° 5 – Autres garanties | 83,14 | 0,47 | 74,90 | 461,75 |
 | Total Programme 114 | 189,93 | 111,08 | 227,30 | 598,64 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 a) Un évènement exceptionnel : l’appel de la garantie « Taïwan »
 
@@ -565,16 +557,16 @@ L’action n° 3 « Financement des entreprises et industrie » finance les appe
 ##### Appels en garantie de l’action n° 3 (2009-2011)
 
 <!-- tableau id=p028-t354 pages=28 -->
-En M€
+- **Titre** : En M€
 
 |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
 | Encours au 1er janvier | 53,7 | 26,0 | 15,9 |
 | Crédits inscrits en LFI | 16 | 0 | 0 |
 | Dépenses effectives | 15,9 | 2,8 | 10 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 Aucun crédit n’était inscrit pour cette action en LFI pour 2011. Pourtant, une dépense de 10 M€ a été constatée en exécution. Elle correspond à la couverture par l’Etat des derniers sinistres, c’est-à-dire les défauts de paiement enregistrés dans le cadre de la procédure d’assurance-crédit CAP+ géré par le Fonds de sécurisation du crédit interentreprises (FSCI)13. Ce versement procède d’une garantie accordée par l’Etat dans la limite d’un plafond de 10 Md€ à la Caisse centrale de réassurance (CCR) – gestionnaire du FSCI – par la loi du 30 décembre 2008 de finances rectificative pour 2008 au titre de ses opérations de risques d’assurance-crédit portant sur des petites et moyennes entreprises et sur des entreprises de taille intermédiaire situées en France. Cette garantie n’est pas mentionnée dans le PAP mais dans l’annexe au compte général de l’Etat (CGE).
 
@@ -607,9 +599,9 @@ L’action n° 4 «  Développement international de l’économie française »
 | Garantie de taux d’intérêt | 0 | 0 | 0 | 0 | 0 |
 | Garantie du risque exportateur | 6,8 | 6,4 | 19,6 | 0,4 | 14,3 |
 | Total | 67,9 | 82,5 | 122,5 | 99,6 | 130,5 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 ###### Des coûts budgétaires en augmentation depuis 2009
 
@@ -659,10 +651,8 @@ La LFI pour 2011 avait prévu 6,6 M€ au titre de la garantie de l’Etat de la
 
 Une garantie a toutefois été appelée à hauteur de 27,86 M€ en contrepartie d’une avance de trésorerie à la société anonyme de la raffinerie des Antilles (SARA).
 
-##### Dépenses au titre des autres garanties en 2011
-
 <!-- tableau id=p031-t598 pages=31-32 -->
-Dépenses au titre des autres garanties en 2011
+- **Titre** : Dépenses au titre des autres garanties en 2011
 
 | En M€ | Exécution 2009 | Exécution 2010 | LFI 2011 | Exécution 2011 | LFI 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -733,10 +723,8 @@ Ce schéma de gouvernance devra être assorti d’un outil de suivi et de recens
 
 Les objectifs et les indicateurs de performance du programme 114 portent uniquement sur l’action n° 4. Plus précisément, trois procédures seulement sont concernées au sein de cette action : l’assurance crédit, la garantie de change et l’assurance prospection.
 
-##### Performance du programme 114
-
 <!-- tableau id=p034-t583 pages=34-35 -->
-Performance du programme 114
+- **Titre** : Performance du programme 114
 
 | Objectifs | Indicateurs | Cible | Résultat |
 | --- | --- | --- | --- |
@@ -774,7 +762,7 @@ Deux indicateurs de réalisation de l’objectif de performance sont associés �
 ##### Compte de l’Etat à la Coface
 
 <!-- tableau id=p036-t272 pages=36 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Récupérations | Solde de trésorerie | Prélèvement budgétaire |
 | --- | --- | --- | --- |
@@ -782,9 +770,9 @@ En Md€
 | 2010 | 0,5 | 4,6 | 0,9 |
 | 2009 | 0,97 | 4,6 | 1,0 |
 | 2008 | 2,4 | 4,5 | 2,5 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 Les prélèvements budgétaires réalisés sur le compte de l’assurance-crédit sont en diminution chaque année, du fait de la baisse des excédents de cette activité. Ils sont dimensionnés pour maintenir le niveau de trésorerie en fin d’année autour de 4,5 Md€. Le prélèvement a été de 865 M€ en 2010 et de 450 M€ en 2011.
 
@@ -851,19 +839,17 @@ Les dépenses nettes du programme s’élèvent, pour l’année 2011, à 697 M�
 <!-- p. 39 -->
 <!-- entete-page: 39 -->
 
-##### Consommation des crédits du programme
-
 <!-- tableau id=p039-t203 pages=39 -->
-Consommation des crédits du programme
+- **Titre** : Consommation des crédits du programme
 
 | (AE=CP) en M€ | LFI 2011 | Crédits disponibles | Dépenses nettes |
 | --- | --- | --- | --- |
 | Action n° 1 : Epargne-logement | 1 116,54 | 733,70 | 692,64 |
 | Action n° 2 : Instruments de financement du logement | 4,98 | 4,98 | 4,33 |
 | Total | 1 121,51 | 738,68 | 696,97 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 Outre la réserve réglementaire de 6 %, le programme a fait l’objet de 382,83 M€ d’annulations de crédits, au titre des taxations sur les crédits disponibles (82,56 M€), du décret d’avance (247,98 M€) et de la LFR du 28 décembre 2011 (52,29 M€).
 
@@ -884,18 +870,16 @@ a) L’Etat est redevenu créditeur auprès du CFF
 
 La LFI pour 2011 ouvrait 1 116,53 M€ sur l’action n° 1 dont 1 115,67 M€ au titre du versement des provisions au CFF et 866 244 € aux fins de rémunération des prestations du CFF.
 
-##### Financement des dépenses d’épargne-logement
-
 <!-- tableau id=p040-t294 pages=40 -->
-Financement des dépenses d’épargne-logement
+- **Titre** : Financement des dépenses d’épargne-logement
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
 | Montant des primes versées | 1 476 | 1 588 | 907 | 627 | 669 |
 | Financement extrabudgétaire Solde du compte du Trésor | -622 | -963 | -719 | -16,5 | \+5,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La consommation des crédits pour l’année 2011 s’élève à 692,64 M€ dont 692 M€ au titre du versement des provisions au CFF aux fins de versement des primes d’épargne-logement. Le montant des primes effectivement versé en 2011 étant de 669 M€, l’Etat est devenu pour la première fois depuis plusieurs années créditeur vis-à-vis du CFF. En raison d’un sous-financement persistant les années précédentes, l’Etat avait été débiteur auprès du CFF jusqu’à 963 M€ en 2008.
 
@@ -907,7 +891,7 @@ La suppression du découvert de l’Etat s’explique en partie par le retour à
 ##### Evolution du montant des primes versées
 
 <!-- tableau id=p041-t203 pages=41 -->
-En M€
+- **Titre** : En M€
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,9 +899,9 @@ En M€
 | CEL | 34,4 | 48,5 | 63,3 | 54,7 | 36,0 | 29,2 | 35,0 |
 | PEL | 1 749,9 | 1 427,3 | 1 524,9 | 851,7 | 591,6 | 640,5 | 733,7 |
 | Total | 1 784,3 | 1 475,8 | 1 588,2 | 907,4 | 627,6 | 669,7 | 768,7 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 Parallèlement, les PEL ouverts après le 12 décembre 2002 enregistrent un taux de clôture relativement stable, avec une augmentation de 2,4 points. Deux séries de facteurs permettent d’expliquer ce taux de clôture :
 
@@ -936,19 +920,17 @@ Les engagements de l’Etat au titre des dispositifs d’épargne-logement donne
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-##### Evolution des comptes et plans d’épargne-logement
-
 <!-- tableau id=p042-t191 pages=42 -->
-Evolution des comptes et plans d’épargne-logement
+- **Titre** : Evolution des comptes et plans d’épargne-logement
 
 |  | 2008 › Nombre (millions) | 2008 › Encours (M€) | 2009 › Nombre (millions) | 2009 › Encours (M€) | 2010 › Nombre (millions) | 2010 › Encours (M€) | 2011 › Nombre (millions) | 2011 › Encours (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CEL | 9,69 | 37,07 | 9,58 | 36,81 | 9,47 | 36,39 | 9,41 millions | 36,39 |
 | PEL | 11,04 | 172,09 | 11,41 | 176,14 | 11,97 | 185,32 | 12,27 millions | 185,84 |
 | Total | 20,73 | 209,16 | 21,01 | 212,95 | 21,44 | 221,71 | 21,68 | 221,78 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 Sur longue période, la dépense de l’Etat au titre de l’épargne-logement devrait mécaniquement diminuer dans la mesure où le versement des primes pour les PEL a été conditionné à la souscription d’un prêt épargne-logement pour tous les plans souscrits à compter du 12 décembre 2002.
 

@@ -30,7 +30,6 @@ errata: []
 ## Michaël OHIER Louise ANFRAY Prosper POT
 
 <!-- p. 3 -->
-<!-- pied-page: PUBLIÉ -->
 
 ##### Inspection générale
 
@@ -76,7 +75,6 @@ et du développement durable
 
 <!-- p. 5 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 1 - -->
 
 ## SYNTHÈSE
 
@@ -96,7 +94,6 @@ En multipliant cet effort par le déficit moyen des opérations en renouvellemen
 
 <!-- p. 6 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 2 - -->
 
 Ces coûts supplémentaires s’inscrivent dans un contexte de disparités territoriales en termes de marchés immobiliers et de capacités d’ingénierie, aussi bien stratégique (élaboration des documents d’urbanisme, mise en place d’une stratégie foncière, etc.) que technique (montage de projets, portage foncier, etc.), qui complexifient la mise en œuvre de la trajectoire de sobriété foncière sur l’ensemble du territoire.
 
@@ -120,7 +117,6 @@ S’agissant des recettes qui pourraient être affectées au fonds, la mise en �
 
 <!-- p. 7 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 3 - -->
 
 ## SYNTHÈSE DES PROPOSITIONS
 
@@ -128,12 +124,10 @@ Proposition n° 1 :  Procéder à la mise à jour régulière (par exemple tous 
 
 <!-- p. 8 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 4 - -->
 
 Proposition n° 13 :  Modifier l’article L. 512-17 du code de l’environnement en supprimant ou allégeant le critère de « faute caractérisée » pour engager la responsabilité de la maison-mère lorsque le dernier exploitant de l’installation n’est pas en mesure de financer les mesures de réhabilitation. Proposition n° 14 :  Pérenniser la mesure de recyclage des friches du fonds vert, en la ciblant sur des projets de proto-aménagement. Proposition n° 15 :  Achever la couverture du territoire par les établissements publics fonciers. Proposition n° 16 :  Modifier le code général des collectivités territoriales pour permettre aux intercommunalités de prendre des participations dans des sociétés commerciales dont l’objet serait le portage de long terme de foncier. Proposition n° 17 :  Constituer des « task force » d’ingénierie territoriale à destination des territoires en déficit d’ingénierie, coordonnées par le préfet de département. Proposition n° 18 :  Procéder à la refonte du document de politique transversale relatif à l’aménagement du territoire, en y intégrant explicitement les objectifs et leviers de la trajectoire ZAN et obligatoire la prise en compte de la dimension de sobriété foncière dans les études d’impact des lois dès lors que les évolutions législatives touchent à la problématique du foncier.
 
 <!-- p. 9 -->
-<!-- pied-page: PUBLIÉ -->
 
 ## SOMMAIRE
 
@@ -158,7 +152,6 @@ Proposition n° 13 :  Modifier l’article L. 512-17 du code de l’environnemen
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- pied-page: PUBLIÉ -->
 
 <!-- sommaire -->
 - 2.1.2. La mission recommande la création d’un « fonds de soutien à la sobriété foncière », dont la gouvernance serait confiée au Comité des finances 2.2. L’optimisation de l’usage des fonciers déjà artificialisés permet de répondre à locales — p. 19
@@ -183,7 +176,6 @@ Proposition n° 13 :  Modifier l’article L. 512-17 du code de l’environnemen
 
 <!-- p. 11 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 1 - -->
 
 ## INTRODUCTION
 
@@ -207,7 +199,6 @@ Les outils proposés répondent avant tout aux enjeux de la décennie actuelle, 
 
 <!-- p. 12 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 2 - -->
 
 Le présent rapport est accompagné de cinq annexes :
 
@@ -223,7 +214,6 @@ Le présent rapport est accompagné de cinq annexes :
 
 <!-- p. 13 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 3 - -->
 
 ### 1. En modifiant le modèle de l’aménagement, le ZAN n’a pas d’effet notable sur les recettes des collectivités territoriales mais engendre des coûts supplémentaires
 
@@ -253,7 +243,6 @@ Du fait de l’absence de contrainte sur la disponibilité du foncier non équip
 
 <!-- p. 14 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 4 - -->
 
 Le modèle économique de l’extension urbaine est structuré autour de l’écart de valorisation entre la valeur d’achat de terrains non équipés et le prix de revente de programmes immobiliers construits (cf. graphique 1) :
 
@@ -277,7 +266,6 @@ Cet écart permet de couvrir les coûts liés à l’équipement des terrains, �
 
 <!-- p. 15 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 5 - -->
 
 Graphique 1 : Décomposition des étapes de valorisation d’un projet d’aménagement en extension (représentation schématique)
 
@@ -285,7 +273,6 @@ Note de lecture : les valeurs des rectangles verts et gris ne sont pas à l’é
 
 <!-- p. 16 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 6 - -->
 
 1.1.2. Cette absence de contrainte sur le foncier a conduit à un rythme de consommation de plus de 20 000 hectares d’espaces naturels, agricoles et forestiers (ENAF) par an depuis 2015, résultant en large partie de choix urbanistiques, les communes rurales étant les plus consommatrices d’ENAF
 
@@ -339,7 +326,6 @@ Rapportée au nombre d’habitants, la surface artificialisée est plus élevée
 
 <!-- p. 17 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 7 - -->
 
 Ce rythme de consommation résulte en large partie de choix urbanistiques. Sur la période 2009-2020, plus de la moitié (51 %) de la consommation d’espaces est portée par des opérations de moins de 8 logements à l’hectare, qui n’ont contribué qu’à 19 % de la production de logements sur la même période. Les opérations les plus denses (plus de 20 logements à l’hectare), qui ont contribué à 44 % de la production de logements sur cette période, ne représentent que 12 % de la consommation d’ENAF13. Dans certains territoires, majoritairement ruraux (centre de la France, Sud-Ouest), les densités très faibles constituent le mode de production principal des logements (cf. annexe I).
 
@@ -405,7 +391,6 @@ Avec la loi « Climat et résilience », le foncier est désormais appréhendé 
 
 <!-- p. 18 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 8 - -->
 
 Les conséquences de l’extension urbaine sont à la fois écologiques (érosion de la biodiversité aggravation du risque d’inondation, limitation du stockage carbone), mais aussi socioéconomiques (coûts des équipements publics, augmentation des temps de déplacement, dévitalisation des territoires en déprise, diminution du potentiel de production agricole etc.). La France s’est par conséquent fixée, dans le cadre de la loi « Climat et résilience », une trajectoire de sobriété foncière visant le « zéro artificialisation nette » (ZAN) d’ici 2050. La loi Climat et résilience prévoit également un jalon intermédiaire de réduction par deux de la consommation d’ENAF entre 2021 et 2031 par rapport à la période 2011-2021. L’artificialisation désigne l'altération durable des fonctions écologiques d’un sol (biologiques, hydriques, climatiques ou agronomiques) due à son occupation ou usage. L’artificialisation nette est le solde entre artificialisation et renaturation sur un périmètre et une période donnés. L’article 206 de la loi prévoit la création d’un référentiel national – la base de données « occupation du sol à grande échelle » (OCSGE) – qui permettra à chaque commune, à partir de 2031 (date prévue par la loi) de mesurer l’artificialisation de son territoire. Une première version de cette base, produite par l’IGN en partenariat avec le Cerema, sera disponible dès septembre 2025 ; la base sera mise à jour tous les trois ans. Jusqu’en 2031, c’est la consommation d’ENAF qui est mesurée : il s’agit d’une notion voisine de celle d’artificialisation, qui désigne la transformation d’ENAF en zones urbanisées ; sa mesure ne repose toutefois pas sur des données physiques mais sur des données fiscales, issues de la base de données des « fichiers fonciers », produite par le Cerema à partir des données transmises par l’administration fiscale. La loi du 20 juillet 2023 a apporté des ajustements pour concilier sobriété foncière et développement territorial : délais prolongés pour l’intégration dans les documents d’urbanisme, enveloppe foncière de 12 500 ha pour les projets d’envergure nationale ou européenne (PENE) – dont 2 500 ha sont sortis de la trajectoire ZAN, et 10 000 ha répartis entre les régions –  et garantie d’au moins un hectare de consommation pour chaque commune entre 2021 et 2031.
 
@@ -425,7 +410,6 @@ La maîtrise de l’étalement urbain repose sur la mobilisation de deux leviers
 
 <!-- p. 19 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 9 - -->
 
 Le graphique 4 présente de manière schématique :
 
@@ -456,7 +440,6 @@ Plus de dix ans avant le ZAN, le taux de construction en renouvellement urbain �
 
 <!-- p. 20 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 10 - -->
 
 Graphique 4 : Représentation simplifiée du modèle historique d’extension et des nouvelles formes d’aménagement (renouvellement et densification)
 
@@ -464,7 +447,6 @@ Source : Mission.
 
 <!-- p. 21 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 11 - -->
 
 Du point de vue des opérateurs de l’aménagement, qui ont progressivement intégré cette évolution, la transition vers ce nouveau modèle ne s’apparente pas à une rupture brutale. Les opérations d’aménagement s’inscrivent en effet dans un temps long, souvent compris entre 10 et 20 ans - en tenant compte de la durée des procédures règlementaires et de la réalisation des études et des travaux - de sorte que les effets ne sont pas immédiatement perceptibles. Ce temps long est compatible avec les échéances - elles-mêmes de long terme - fixées par la trajectoire ZAN.
 
@@ -484,7 +466,6 @@ La limitation des possibilités d’extension urbaine ne doit pas être confondu
 
 <!-- p. 22 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 12 - -->
 
 Le ZAN ne limite pas la production de logements ou d’activités économiques en tant que telle, mais oriente en revanche la production de ces nouvelles surfaces de plancher dans les zones urbaines existantes plutôt qu’en extension. Ce sont donc les conditions d’occupation de l’espace - et non les surfaces de construction - qui sont modifiées par le ZAN.
 
@@ -510,7 +491,6 @@ Certaines activités ne sont d’ailleurs pas ou peu soumises au ZAN, comme l’
 
 <!-- p. 23 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 13 - -->
 
 Selon une première étude23, à l’échelle nationale, les recettes fiscales liées aux nouveaux locaux construits en extension (hors des tissus urbains et des zones d’activité) sont limitées : elles représentent 0,2 % des recettes annuelles de la TFPB (par an sur la période 2011-2021), qui elle-même ne représente que 42 % des recettes de fonctionnement du bloc communal. La part des recettes potentielles liées aux nouveaux locaux dans les recettes de fonctionnement varie cependant selon les territoires (cf. annexe I).
 
@@ -542,7 +522,6 @@ Le déficit moyen est d’environ 750 k€/ha (cf. annexe II).
 
 <!-- p. 24 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 14 - -->
 
 (ii) Les recettes opérationnelles - en extension comme en renouvellement - sont quant à elles fortement contraintes par les dynamiques des marchés immobiliers, et ne peuvent donc pas s’ajuster librement au niveau des dépenses engagées. En effet, le prix de cession du foncier aménagé dépend directement du prix de sortie de l’immobilier, c’est-à-dire du prix auquel les logements ou locaux produits pourront être commercialisés. Or, ce prix de sortie est lui-même déterminé par la capacité financière des acquéreurs, qui constitue une limite indépassable.
 
@@ -564,7 +543,6 @@ Dans les marchés immobiliers dynamiques, généralement situés dans des territ
 
 <!-- p. 25 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 15 - -->
 
 Des efforts significatifs ont été engagés ces dernières années par les opérateurs pour améliorer l’équilibre économique des opérations d’aménagement (densification des programmes de construction, cession des charges foncières sous forme de macro-lots, mise en place de montages en dissociation foncier/bâti, etc. cf. annexe II). Des marges de progression demeurent, notamment en matière de rationalisation des coûts d’ingénierie (réduction des doublons d’études ou de maîtrise d’œuvre) et d’allègement des coûts de construction (via des procédés industrialisés, la simplification des équipements ou la standardisation de certains composants).
 
@@ -580,7 +558,6 @@ Source : Mission.
 
 <!-- p. 26 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 16 - -->
 
 1.3.3. La mission a simulé plusieurs scénarios, qui permettent d’approcher le niveau des coûts devant être absorbés pour respecter la trajectoire de sobriété foncière en fonction du niveau de densification des opérations en extension et en renouvellement
 
@@ -596,12 +573,11 @@ Le résultat de ces simulations est présenté dans le tableau 2.
 
 <!-- p. 27 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 17 - -->
 
 Tableau 1 : Evaluation de l’effort supplémentaire de renouvellement urbain nécessaire pour
 
 <!-- tableau id=p027-t110 pages=27 -->
-atteindre le jalon intermédiaire de 2031 (en ha/an)
+- **Titre** : atteindre le jalon intermédiaire de 2031 (en ha/an)
 
 |  |  |  |
 | --- | --- | --- |
@@ -611,9 +587,9 @@ atteindre le jalon intermédiaire de 2031 (en ha/an)
 | Tableau 2 : Evaluation de l’effort financier induit par le renouvellement urbain supplémentaire nécessaire pour atteindre le jalon intermédiaire de 2031 (en M€/an) |  |  |
 | › Coût supplémentaire estimé (en M€/an) | Effort de densification en extension × 1 (densité × 2 × 3 inchangée) |  |
 | ›› × 1 (densité en renouvellement inchangée) de densification Effort × 1,1 (+10 %) × 1,2 (+20 %) | 3 430 1 905 2 309 783 1 187 0 | 379 0 0 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ##### À densité inchangée des opérations en renouvellement et en extension, l’effort de renouvellement urbain supplémentaire représente un surcoût de 3,4 Md€ par an sur la période 2025-2031.
 
@@ -623,7 +599,6 @@ Ces hypothèses de densification sont accessibles. En renouvellement urbain, où
 
 <!-- p. 28 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 18 - -->
 
 ### 2. Face à ces surcoûts, plusieurs leviers peuvent être mobilisés pour faciliter la mise en œuvre du ZAN
 
@@ -655,7 +630,6 @@ Par ailleurs, afin de ne pas accroître inutilement et de manière inappropriée
 
 <!-- p. 29 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 19 - -->
 
 La problématique de la compensation par renaturation est à apprécier non pas à l’échelle des projets mais à celle de la planification territoriale (cf. annexe IV) et ne nécessite pas la mise en place d’un d’outil spécifique au cours de la présente décennie : il est en effet possible de respecter le jalon intermédiaire de 2031 (division par deux du rythme de consommation d’ENAF) sans avoir besoin de renaturer des espaces artificialisés. Elle ne fait par conséquent l’objet d’aucune proposition.
 
@@ -681,7 +655,6 @@ Ces enveloppes régionales comporteraient trois sous-enveloppes :
 
 <!-- p. 30 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 20 - -->
 
 La distinction entre deux sous-enveloppes en fonction de la densité permettrait d’éviter que l’entièreté du fonds finance les projets des communes les plus actives et les mieux outillées (les communes urbaines). Les communes rurales auront un effort important à faire en matière de renouvellement ; la garantie communale introduite par la loi du 20 juillet 202326 ne suffira pas à couvrir leur rythme passé de consommation d’ENAF (cf. annexe IV).
 
@@ -706,12 +679,11 @@ Certaines de ces recettes seraient amenées à décroître dans le temps car ell
 
 <!-- p. 31 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 21 - -->
 
 Tableau 3 : Estimation des recettes supplémentaires générées par la mise en œuvre des
 
 <!-- tableau id=p031-t101 pages=31 -->
-mesures fiscales proposées par la mission
+- **Titre** : mesures fiscales proposées par la mission
 
 | Propositions | Recettes supplémentaires estimées (en M€/an) |
 | --- | --- |
@@ -730,7 +702,6 @@ Source : Mission.
 
 <!-- p. 32 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 22 - -->
 
 Graphique 7 : Présentation du fonctionnement du fonds de soutien à la sobriété foncière
 
@@ -738,7 +709,6 @@ Source : Mission.
 
 <!-- p. 33 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 23 - -->
 
 #### 2.2. L’optimisation de l’usage des fonciers déjà artificialisés permet de répondre à une partie des besoins en logements et en activités économiques sans consommer de nouveaux espaces
 
@@ -762,7 +732,6 @@ En 2021, la France (hors Mayotte) comptait 3,1 millions de logements vacants, so
 
 <!-- p. 34 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 24 - -->
 
 Le régime actuel d’imposition des logements vacants repose sur un système dual. Deux dispositifs coexistent, qui s’appliquent selon la localisation du bien (cf. annexe I) :
 
@@ -786,7 +755,6 @@ Proposition n° 4 : Fusionner les deux taxes pesant sur la vacance en créant un
 
 <!-- p. 35 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 25 - -->
 
 ##### 2.2.3. La généralisation de la taxe sur les friches commerciales permettrait de générer environ 70 M€/an de recettes supplémentaires pouvant être affectées au fonds de soutien à la sobriété foncière
 
@@ -816,7 +784,6 @@ L’emprise foncière des zones commerciales de périphérie peut être jusqu’
 
 <!-- p. 36 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 26 - -->
 
 La taxe sur les surfaces commerciales (Tascom), due par les exploitants de surfaces commerciales de plus de 400 m² et dont le chiffre d’affaires annuel dépasse 460 000 € hors taxes, ne porte que sur les surfaces de vente ouvertes au public. Elle a généré 935 M€ de recettes en 2023.
 
@@ -842,7 +809,6 @@ Pour renforcer la taxation du foncier commercial, deux leviers, pesant sur des r
 
 <!-- p. 37 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 27 - -->
 
 Proposition n° 7 : Appliquer un prélèvement supplémentaire, affecté au fonds de soutien à la sobriété foncière, aux sociétés immobilières qui bénéficient sur moyen et long terme de la raréfaction et de la hausse des prix du foncier commercial. Celui-ci pourrait prendre la forme d’une surtaxe de TFPB (option 1 sur un « champ large »), ou d’une quote-part imposable d’IS sur la dépense fiscale applicable aux SIIC (option 2 sur un « champ ciblé »).
 
@@ -866,7 +832,6 @@ Cette dotation contribuant à la compensation des charges résultant de l’entr
 
 <!-- p. 38 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 28 - -->
 
 ##### 2.3.3. Un allègement de taxe foncière sur les propriétés non bâties (TFPNB) permettrait de diminuer la pression fiscale sur les propriétaires de foncier agricole mais pèserait sur les ressources financières des communes rurales
 
@@ -928,7 +893,6 @@ La différence de valeur entre un terrain agricole non constructible et un terra
 
 <!-- p. 39 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 29 - -->
 
 La taxation de la première cession à titre onéreux de terrains nus rendus constructibles fait aujourd’hui l’objet de deux taxes, pouvant s’appliquer cumulativement, en plus de la taxation de la plus-value au titre de l’imposition sur le revenu ou sur les sociétés (cf. annexe I) :
 
@@ -962,7 +926,6 @@ Proposition n° 9 :  Fusionner les deux taxes sur les cessions de terrains nus r
 
 <!-- p. 40 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 30 - -->
 
 2.3.5. L’application d’une surtaxe de taxe d’aménagement sur les opérations en extension permettrait de rééquilibrer la fiscalité en faveur du renouvellement et de générer près de 170 M€ de recettes sur les premières années, pouvant être affectées au fonds de soutien à la sobriété foncière
 
@@ -988,7 +951,6 @@ Le droit de préemption urbain (DPU) peut être renforcé pour réguler le prix 
 
 <!-- p. 41 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 31 - -->
 
 En l’état du droit, la régulation foncière n’est pas un motif en tant que tel qui peut justifier le recours au DPU, qui n’est justifié qu'en présence d'un projet d’aménagement. L’article 3 du projet de loi relatif au développement de l'offre de logements abordables36 proposait la création d’un DPU ayant pour objet la régulation des marchés du foncier et de l’immobilier bâti. Pendant sept ans, les maires pourraient préempter les terrains vendus trop chers, comme cela se pratique déjà pour les terrains agricoles via les sociétés d’aménagement foncier et d’établissement rural (SAFER).
 
@@ -1018,7 +980,6 @@ Proposition n° 13 :  Modifier l’article L. 512-17 du code de l’environnemen
 
 <!-- p. 42 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 32 - -->
 
 Le soutien de l’État au recyclage des friches, par le biais du fonds vert, doit être pérennisé tout en étant recentré sur des projets de proto-aménagement, i.e. de remise en état du foncier.
 
@@ -1046,7 +1007,6 @@ Le recours à des prêts à taux bonifiés, qui pourraient par exemple être oct
 
 <!-- p. 43 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 33 - -->
 
 En outre la couverture de la France métropolitaine par les EPF reste incomplète (cf. annexe IV), malgré des extensions récentes de périmètres dans le Grand-Est et en de Hauts-de-France, notamment dans les régions Centre-Val de Loire et Bourgogne-Franche, ce qui prive ces territoires des capacités d’actions offertes par l’outil EPF.
 
@@ -1072,7 +1032,6 @@ La compétence en aménagement relève principalement des collectivités du bloc
 
 <!-- p. 44 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 34 - -->
 
 Il appartient donc en priorité aux collectivités et à leurs structures associées (agences d’urbanisme, entreprises publiques locales) de mettre en œuvre les politiques d’aménagement, notamment en matière de sobriété foncière. L’État doit, pour sa part, définir le cadre réglementaire et technique, veiller à la cohérence des politiques sectorielles, favoriser le déploiement de l’ingénierie sur l’ensemble du territoire et assurer la diffusion de bonnes pratiques auprès des différents acteurs.
 
@@ -1104,7 +1063,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 45 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 35 - -->
 
 ##### 2.5.2. Le pilotage de la politique publique doit être renforcé au niveau national
 
@@ -1124,7 +1082,6 @@ Proposition n° 18 :  Procéder à la refonte du document de politique transvers
 
 <!-- p. 46 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 36 - -->
 
 À Paris, le 28 juillet 2025
 
@@ -1163,12 +1120,10 @@ Michaël Ohier
 Hanitra Rakotoarison
 
 <!-- p. 47 -->
-<!-- pied-page: PUBLIÉ -->
 
 # ANNEXES ET PIÈCE JOINTE
 
 <!-- p. 49 -->
-<!-- pied-page: PUBLIÉ -->
 
 ## LISTE DES ANNEXES ET DE LA PIÈCE JOINTE
 
@@ -1185,7 +1140,6 @@ ANNEXE III : LEVIERS RÈGLEMENTAIRES ET BUDGÉTAIRES DE FACILITATION DE LA MISE 
 ##### PIÈCE JOINTE : LETTRE DE MISSION
 
 <!-- p. 51 -->
-<!-- pied-page: PUBLIÉ -->
 
 # ANNEXE I
 
@@ -1194,7 +1148,6 @@ ANNEXE III : LEVIERS RÈGLEMENTAIRES ET BUDGÉTAIRES DE FACILITATION DE LA MISE 
 # sols
 
 <!-- p. 53 -->
-<!-- pied-page: PUBLIÉ -->
 
 ## SOMMAIRE
 
@@ -1220,7 +1173,6 @@ ANNEXE III : LEVIERS RÈGLEMENTAIRES ET BUDGÉTAIRES DE FACILITATION DE LA MISE 
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- pied-page: PUBLIÉ -->
 
 <!-- sommaire -->
   - 4.2.4. Les deux prélèvements obligatoires qui s’appliquent respectivement aux surfaces et aux friches commerciales peuvent avoir un impact sur 4.3. Parmi les prélèvements obligatoires dont le fait générateur est lié à aux l’artificialisation — p. 36
@@ -1242,7 +1194,6 @@ ANNEXE III : LEVIERS RÈGLEMENTAIRES ET BUDGÉTAIRES DE FACILITATION DE LA MISE 
 
 <!-- p. 55 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 1 - -->
 
 ### 1. La grille communale de densité de l’Insee fournit une clé d’analyse pertinente de l’artificialisation
 
@@ -1282,10 +1233,9 @@ La carte présentée ci-dessous met en évidence la répartition géographique d
 
 <!-- p. 56 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 2 - -->
 
 <!-- tableau id=p056-t089 pages=56 -->
-Tableau 1 : Communes du territoire hexagonal, par niveau de densité Insee
+- **Titre** : Tableau 1 : Communes du territoire hexagonal, par niveau de densité Insee
 
 | Niveau de densité Insee | Densité moyenne (hab / ha) | Communes › Nombre | Communes › Part du total | Superficie › Total › (en Mha) | Superficie › Part du total | Population › Nombre › (en M) | Population › Part du total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1297,9 +1247,9 @@ Tableau 1 : Communes du territoire hexagonal, par niveau de densité Insee
 | Rural à habitat dispersé | 0,4 | 18 365 | 53 % | 26,1 | 48 % | 9,9 | 15 % |
 | Rural à habitat très dispersé | 0,1 | 7 261 | 21 % | 12,4 | 23 % | 1,7 | 3 % |
 | Total | 1,2 | 34 816 | 100 % | 54,9 | 100 % | 65,3 | 100 % |
-<!-- /tableau -->
 
-Source : Grille communale de densité à sept niveaux au 1er janvier 2023, Insee. Légende : habitant (hab) ; million d’hectare (Mha).
+- **Source** : Grille communale de densité à sept niveaux au 1er janvier 2023, Insee. Légende : habitant (hab) ; million d’hectare (Mha).
+<!-- /tableau -->
 
 Graphique 1 : Nombre de communes par
 
@@ -1323,7 +1273,6 @@ Source : Grille communale de densité à sept niveaux au 1er janvier 2023, Insee
 
 <!-- p. 57 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 3 - -->
 
 Figure 1 : Carte de la grille communale de densité à sept niveaux au 1er janvier 2023
 
@@ -1348,7 +1297,6 @@ Les zones caractérisées par un déséquilibre entre l’offre et la demande de
 
 <!-- p. 58 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 4 - -->
 
 En 2024, 18 % des communes du territoire hexagonal sont situées dans des zones dites « tendues » au sens de l’article 18-0 bis C du CGI (8,7 % en zones A bis, A et B1). 82 % du territoire hexagonal est situé en zone non tendue (cf. figure 2 et tableau 2).
 
@@ -1357,7 +1305,7 @@ Figure 2 : Carte du zonage ABC en vigueur depuis le 5 juillet 2024
 Source : Direction générale de l’aménagement, du logement et de la nature (DGALN).
 
 <!-- tableau id=p058-t546 pages=58 -->
-Tableau 2 : Communes du territoire hexagonal, par zonage « ABC » révisé en date du 5 juillet 2024
+- **Titre** : Tableau 2 : Communes du territoire hexagonal, par zonage « ABC » révisé en date du 5 juillet 2024
 
 | Zonage | Communes › Nombre | Communes › Part du total | Population › Nombre › (en M) | Population › Part du total | Superficie › Total › (en Mha) | Superficie › Part du total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1367,13 +1315,12 @@ Tableau 2 : Communes du territoire hexagonal, par zonage « ABC » révisé en d
 | B2 | 3 156 | 9 % | 8,4 | 13 % | 4,2 | 8 % |
 | C | 28 623 | 82 % | 21,2 | 32 % | 45,3 | 83 % |
 | Total | 34 806 | 100 % | 65,3 | 100 % | 54,9 | 100 % |
-<!-- /tableau -->
 
-Source : Arrêté du 5 juillet 2024 modifiant l'arrêté du 1er août 2014 pris en application de l'article D. 304-1 du code de la construction et de l'habitation.
+- **Source** : Arrêté du 5 juillet 2024 modifiant l'arrêté du 1er août 2014 pris en application de l'article D. 304-1 du code de la construction et de l'habitation.
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 5 - -->
 
 #### 1.2. Le taux d’artificialisation des grands centres urbains est de 58 %, et ce taux décroît lorsque la densité de la commune diminue
 
@@ -1382,7 +1329,7 @@ Les fichiers fonciers constituent une base de données produite par le Cerema à
 Le Cerema a alors défini une catégorisation des subdivisions fiscales, testée par les acteurs du territoire depuis 2014, et réutilisée dans le cadre d’études locales (cf. tableau 3).
 
 <!-- tableau id=p059-t237 pages=59 -->
-Tableau 3 : Classification des subdivisions fiscales en fonction de leur usage
+- **Titre** : Tableau 3 : Classification des subdivisions fiscales en fonction de leur usage
 
 | Catégorie de la subdivision fiscale | Signification | Classification |
 | --- | --- | --- |
@@ -1399,9 +1346,9 @@ Tableau 3 : Classification des subdivisions fiscales en fonction de leur usage
 | 11 | Terrains d’agréments | Artificialisé |
 | 12 | Chemin de fer | Artificialisé |
 | 13 | Sol | Artificialisé |
-<!-- /tableau -->
 
-Source : Mesure de l’artificialisation à l’aide des Fichiers fonciers : définition, limites et comparaison avec d’autres sources, Cerema Nord-Picardie, juin 2019.
+- **Source** : Mesure de l’artificialisation à l’aide des Fichiers fonciers : définition, limites et comparaison avec d’autres sources, Cerema Nord-Picardie, juin 2019.
+<!-- /tableau -->
 
 Sur la base des fichiers fonciers bruts et de cette classification, et en suivant une méthodologie proposée par le Cerema Nord-Picardie2, il est possible de comptabiliser, par commune, la surface d’espaces naturels, agricoles et forestiers (ENAF) et la surface artificialisée, entendue au sens de la consommation d’ENAF (cf. encadré 2).
 
@@ -1415,7 +1362,6 @@ Dans le cadre législatif lié à l’objectif de « zéro artificialisation net
 
 <!-- p. 60 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 6 - -->
 
 La notion d’artificialisation des sols est définie à l’article L. 101-2-1 du code de l’urbanisme « comme l’altération durable de tout ou partie des fonctions écologiques d’un sol, en particulier de ses fonctions biologiques, hydriques et climatiques, ainsi que de son potentiel agronomique par son occupation ou son usage ». Le même article définit en outre la notion de désartificialisation ou renaturation des sols artificialisés « actions ou opérations de restauration ou d’amélioration de la fonctionnalité d’un sol, ayant pour effet de transformer un sol artificialisé et un sol non artificialisé ». L’artificialisation nette est alors définie comme le solde de l’artificialisation et de la renaturation des sols constatées sur un périmètre et une période donnée. À compter de 2031, le bilan surfacique de l’artificialisation nette des sols s’effectue à l’échelle des documents de planification et d’urbanisme, régionaux et locaux et non à l’échelle des projets. Ce bilan sera mesuré par le dispositif d’occupation des sols à grande échelle (OCSGE), en cours de production par l’Institut national de l’information géographique forestière (IGN). Cette seconde nomenclature entrant en vigueur à partir de 2031, et les outils associés étant encore en cours de production, la mission a fait le choix, pour l’ensemble de ses analyses, de se concentrer sur la notion de consommation d’ENAF, mesurée sur la base des fichiers fonciers bruts, ou retraités par le Cerema.
 
@@ -1485,7 +1431,6 @@ Source : Fichiers fonciers 2023, retraités par la mission.
 
 <!-- p. 61 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 7 - -->
 
 L’analyse de l’artificialisation moyenne par commune, en volume et par niveau de densité Insee (cf. graphique 5) met en évidence que :
 
@@ -1547,7 +1492,6 @@ Sources : Fichiers fonciers 2023, grille communale de densité à sept niveaux a
 
 <!-- p. 62 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 8 - -->
 
 #### 1.3. Le rythme de consommation d’espaces naturels, agricoles et forestiers (ENAF) sur le territoire hexagonal a diminué de 38 % entre 2009 et 2023, et est stable à un rythme d’environ 20 000 ha par an depuis 2015
 
@@ -1593,7 +1537,6 @@ Sur la période 2009-2019, la proportion de consommation de foncier à destinati
 
 <!-- p. 63 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 9 - -->
 
 Graphique 8 : Évolution de la destination de la consommation d’ENAF sur le territoire hexagonal
 
@@ -1642,7 +1585,7 @@ La répartition de la consommation annuelle d’ENAF est stable entre les diffé
 Graphique 9 : Évolution de la consommation annuelle d’ENAF sur le territoire hexagonal
 
 <!-- tableau id=p063-t538 pages=63 -->
-entre 2009 et 2023 (en ha), par niveau de densité Insee
+- **Titre** : entre 2009 et 2023 (en ha), par niveau de densité Insee
 
 |  |
 | --- |
@@ -1674,7 +1617,6 @@ Source : Consommation d'espaces naturels, agricoles et forestiers du 1er janvier
 
 <!-- p. 64 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 10 - -->
 
 Le croisement de l’analyse par destination et par niveau de densité met en évidence que les différents types de commune diffèrent dans leurs choix d’aménagement
 
@@ -1768,7 +1710,6 @@ Source : Consommation d'espaces naturels, agricoles et forestiers du 1er janvier
 
 <!-- p. 65 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 11 - -->
 
 L’étalement semble ainsi reposer davantage sur des choix urbanistiques que sur l’augmentation des besoins. Ceci est confirmé par l’analyse croisée de la consommation d’ENAF et de l’évolution démographique entre le 1er janvier 2009 et le 1er janvier 20225.
 
@@ -1840,12 +1781,11 @@ Source : Consommation d'espaces naturels, agricoles et forestiers du 1er janvier
 
 <!-- p. 66 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: PUBLIÉ - 12 - -->
 
 Le Cerema a étudié la densité des opérations d’aménagement consommant des ENAF (les opérations en renouvellement urbain étant exclues de l’étude) : 51 % de la consommation d’espaces est portée par des opérations de moins de 8 log/ha, ces opérations ne produisant que 18 % du total de logement (cf. tableau 4). Le Cerema conclut : « à un niveau local, les opérations entre 1 et 5 log/ha ne sont majoritaires pour la consommation d’espaces que pour 11 040 communes au niveau national, présentant un caractère rural. A l’inverse, les opérations de plus de 20 log/ha sont les plus consommatrices pour 2 979 communes, comprenant très majoritairement les communes urbaines et leur couronne proche ». Dans certains territoires, majoritairement très ruraux (centre de la France, Sud-Ouest), les densités très faibles constituent le mode de production principal des logements.
 
 <!-- tableau id=p066-t230 pages=66 -->
-Tableau 4 : Analyse des opérations d’aménagement consommant de l’espace
+- **Titre** : Tableau 4 : Analyse des opérations d’aménagement consommant de l’espace
 
 | Classe de densité | Part dans la production de logements | Nombre de logements produits | Part dans la consommation d’espaces | Nombre d’hectares consommés | Nombre d’opérations concernées |
 | --- | --- | --- | --- | --- | --- |
@@ -1854,9 +1794,9 @@ Tableau 4 : Analyse des opérations d’aménagement consommant de l’espace
 | Entre 8 et 12 log /ha | 16,9 % | 198 295 | 20,7 % | 20 150 | 79 584 |
 | Entre 12 et 20 log /ha | 19,8 % | 231 686 | 15,8 % | 15 346 | 57 129 |
 | Plus de 20 log/ha | 44,3 % | 519 196 | 12,0 % | 11 699 | 66 337 |
-<!-- /tableau -->
 
-Source : Rapport d’étude, La densité de logement dans les opérations d’aménagement en extension urbaine, juin 2022, Cerema.
+- **Source** : Rapport d’étude, La densité de logement dans les opérations d’aménagement en extension urbaine, juin 2022, Cerema.
+<!-- /tableau -->
 
 Le Cerema fournit en outre une analyse7 de la consommation d’ENAF en fonction du zonage « ABC » (cf. 1.1). 61 % de la consommation est localisée dans des communes dites détendues, c’est-à-dire relevant de la zone C, soit 32 % de la population. Le Cerema analyse cette consommation d’espace comme « une somme de petites opérations (entre deux et trois hectares sur dix ans), qui, mises bout à bout, contribuent fortement à la consommation nationale ».
 
@@ -1875,7 +1815,6 @@ Le total des ressources de l’ensemble des collectivités (communes, groupement
 
 <!-- p. 67 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: - 13 - -->
 
 - les concours financiers de l’État (hors investissement) ont représenté 37,9 Md€, soit 15 % des recettes de fonctionnement et 13 % du total des ressources ;
 - les autres recettes de fonctionnement s’établissent à 47,0 Md€, soit 19 % des recettes de fonctionnement et 16 % du total des ressources ;
@@ -1931,10 +1870,9 @@ Source : Les collectivités locales en chiffres 2016 et 2024.
 
 <!-- p. 68 -->
 <!-- entete-page: Annexe I -->
-<!-- pied-page: - 14 - -->
 
 <!-- tableau id=p068-t098 pages=68 -->
-Tableau 5 : Consolidation des budgets principaux des différentes strates territoriales (montants exprimés en Md€)
+- **Titre** : Tableau 5 : Consolidation des budgets principaux des différentes strates territoriales (montants exprimés en Md€)
 
 | Budgets | 2013 › Communes | 2013 › GFP | 2013 › Départe ments | 2013 › Régions | 2013 › Total | 2023 › Communes | 2023 › GFP | 2023 › Départ ements | 2023 › Régions et CTU | 2023 › Syndicats | 2023 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1948,13 +1886,12 @@ Tableau 5 : Consolidation des budgets principaux des différentes strates territ
 | › Autres recettes d'investissement | 3,5 | 1,0 | 0,7 | 0,4 | 5,5 | 2,6 | 1,1 | 0,3 | 0,6 | 0,7 | 5,3 |
 | EMPRUNTS | 7,3 | 2,6 | 3,8 | 3,1 | 16,8 | 6,5 | 3,2 | 2,9 | 3,5 | 1,8 | 17,9 |
 | TOTAL DES RECETTES | 98,6 | 40,8 | 71,9 | 28,4 | 239,7 | 113,2 | 46,7 | 76,7 | 39,8 | 19,3 | 295,7 |
-<!-- /tableau -->
 
-Source : Les collectivités locales en chiffres 2016 et 2024, chapitre 4. Légende : Groupements à fiscalité propre (GFP) ; collectivités territoriales uniques (CTU) ; dotation globale de fonctionnement (DGF) ; fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA).
+- **Source** : Les collectivités locales en chiffres 2016 et 2024, chapitre 4. Légende : Groupements à fiscalité propre (GFP) ; collectivités territoriales uniques (CTU) ; dotation globale de fonctionnement (DGF) ; fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA).
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: Annexe I 15 -->
-<!-- pied-page: - 15 - -->
 
 #### 2.2. La fiscalité directe locale a représenté 65,2 Md€ en 2023 et est fléchée vers les communes à 66 %
 
@@ -1980,16 +1917,16 @@ Encadré 3 : Définition de la fiscalité directe locale
 Source : Les collectivités locales en chiffres 2024.
 
 <!-- tableau id=p069-t452 pages=69 -->
-Graphique 14 : Répartition du produit de la fiscalité directe locale en 2023
+- **Titre** : Graphique 14 : Répartition du produit de la fiscalité directe locale en 2023
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | 0,4 Md€ |  |
 | 43,0 Md€ |  |  | 0,8 | Md€ | 20,2 Md€ |  |  |
 | Communes | Syndicats | GFP | Départements |  | Régions et CTU |  | 0,8 Md€ |
-<!-- /tableau -->
 
-Source : Les collectivités locales en chiffres 2024, chapitre 5. Légende : Groupements à fiscalité propre (GFP) ; Collectivités territoriales uniques (CTU).
+- **Source** : Les collectivités locales en chiffres 2024, chapitre 5. Légende : Groupements à fiscalité propre (GFP) ; Collectivités territoriales uniques (CTU).
+<!-- /tableau -->
 
 ##### La part de la fiscalité directe locale dans les recettes de fonctionnement des collectivités est de :
 
@@ -2005,7 +1942,6 @@ Dans son analyse des effets des liens entre fiscalité et artificialisation et d
 
 <!-- p. 70 -->
 <!-- entete-page: 16 Annexe I -->
-<!-- pied-page: - 16 - -->
 
 Sur la base des comptes détaillés des communes, il est possible de déterminer, par commune en moyenne, la part de la fiscalité directe locale dans les recettes de fonctionnement en fonction des niveaux de densité Insee (cf. graphique 15) :
 
@@ -2071,7 +2007,6 @@ Si ces différentes fiscalités ont subi un certain nombre de modifications et d
 
 <!-- p. 71 -->
 <!-- entete-page: Annexe I 17 -->
-<!-- pied-page: - 17 - -->
 
 - la taxe foncière :
 - sur les propriétés bâties (TFPB) est fondée sur la valeur locative cadastrale des biens immobiliers bâtis. Elle est payée par les propriétaires, y compris bailleurs sociaux et investisseurs privés ;
@@ -2091,7 +2026,6 @@ A contrario, la taxe communale forfaitaire sur la cession à titre onéreux de t
 
 <!-- p. 72 -->
 <!-- entete-page: 18 Annexe I -->
-<!-- pied-page: - 18 - -->
 
 Enfin, la littérature identifie également certains prélèvements obligatoires créés dans un objectif de sobriété foncière11. Le versement pour sous-densité (créé en 2010 et abrogé par la loi de finances pour 2021) et, dans une moindre mesure, la taxe d’aménagement et la majoration de taxe foncière sur les propriétés non bâties12 sont qualifiés comme tels par l’ESPI, soit un total de 3 taxes sur 29 analysées. A ces trois taxes s’ajoutent deux prélèvements obligatoires applicables à l’impôt sur le revenu, qui ne font cependant pas partie du périmètre des prélèvements obligatoires étudiés par la mission : la réorientation du dispositif de réduction d’impôt « Pinel »13 et la réduction d’impôt « Denormandie »14.
 
@@ -2115,7 +2049,6 @@ En théorie, cela ne signifie en revanche pas que le ZAN aura des effets signifi
 
 <!-- p. 73 -->
 <!-- entete-page: Annexe I 19 -->
-<!-- pied-page: - 19 - -->
 
 Afin de mesurer la pertinence de ces anticipations, deux équipes de chercheurs ont construit des démarches quantitatives assez proches dans leur méthode et dans leurs résultats :
 
@@ -2126,7 +2059,7 @@ Afin de mesurer la pertinence de ces anticipations, deux équipes de chercheurs 
 - les nouveaux locaux d’activité se partagent de manière plus équilibrée entre tissus urbains discontinus (45,5 %), zones d’activité (22,5 %) et autres espaces (25,1 %).
 
 <!-- tableau id=p073-t364 pages=73 -->
-Tableau 6 : Les bases des nouveaux locaux en fonction de leur environnement géographique
+- **Titre** : Tableau 6 : Les bases des nouveaux locaux en fonction de leur environnement géographique
 
 |  | Locaux d’habitation › Maisons | Locaux d’habitation › Immeubles | Locaux d’habitation › Ensemble | Locaux à usage d’activité | Total général |
 | --- | --- | --- | --- | --- | --- |
@@ -2134,9 +2067,9 @@ Tableau 6 : Les bases des nouveaux locaux en fonction de leur environnement géo
 | › Tissu urbain discontinu | 56,1 % | 66,5 % | 60,8 % | 25,1 % | 45,5 % |
 | ›› Zones industrielles et commerciales | 1,9 % | 11,9 % | 6,4 % | 44,1 % | 22,5 % |
 | › Autres | 41,3 % | 11,0 % | 27,7 % | 21,8 % | 25,1 % |
-<!-- /tableau -->
 
-Source : Les recettes fiscales de l’artificialisation avant le ZAN (2011-2021) : quelles retombées et quelles inégalités entre territoires territoriaux ?
+- **Source** : Les recettes fiscales de l’artificialisation avant le ZAN (2011-2021) : quelles retombées et quelles inégalités entre territoires territoriaux ?
+<!-- /tableau -->
 
 L’étude montre ensuite que, à l’échelle nationale, les recettes fiscales potentielles liées aux nouveaux locaux construits hors des tissus urbains et des zones d’activité sont limitées : sur la période de dix ans observée, elles représentent en cumul l’équivalent de 2,4 % des recettes totales de la taxe sur le foncier bâti17. C’est, par exemple, un niveau de croissance qui reste inférieur à celui généré par la seule revalorisation annuelle nationale des valeurs locatives (cf. figure 3).
 
@@ -2148,7 +2081,6 @@ L’étude montre ensuite que, à l’échelle nationale, les recettes fiscales 
 
 <!-- p. 74 -->
 <!-- entete-page: 20 Figure 3 : Part de la taxe foncière sur les propriétés bâties provenant de l’artificialisation en 2022 Annexe I -->
-<!-- pied-page: - 20 - -->
 
 Source : Les recettes fiscales de l’artificialisation avant le ZAN (2011-2021) : quelles retombées et quelles inégalités entre territoires territoriaux ?
 
@@ -2166,7 +2098,6 @@ Par ailleurs, sur un plan théorique, selon les auteurs de l’étude, « une co
 
 <!-- p. 75 -->
 <!-- entete-page: Annexe I 21 -->
-<!-- pied-page: - 21 - -->
 
 Elle permet également de mieux appréhender les effets territorialisés de l’artificialisation en fonction du profil des communes, classifiées en fonction du niveau de densité défini par l’Insee (analyse également considérée comme la plus pertinente par la mission) (cf. tableau 7).
 
@@ -2175,7 +2106,7 @@ L’étude montre ainsi que la sensibilité des finances communales au ZAN est s
 Les auteurs en concluent qu’à sensibilité comparable, il existe dans les faits différentes trajectoires d’artificialisation des sols, beaucoup plus liées à des choix d’efficacité (ou non) de l’artificialisation qu’à la question de la fiscalité et des finances locales. Même si les communes des ceintures urbaines semblent plus particulièrement concernées, la question des effets de l’artificialisation renvoie plus à un modèle de développement urbain, et à des choix politiques sous-jacents, qu’à un enjeu de recettes fiscales.
 
 <!-- tableau id=p075-t280 pages=75 -->
-Tableau 7 : Élasticité des recettes communales à la construction résidentielle et dynamiques d'artificialisation des sols pour l'habitat
+- **Titre** : Tableau 7 : Élasticité des recettes communales à la construction résidentielle et dynamiques d'artificialisation des sols pour l'habitat
 
 | Nombre de communes | Haute-Garonne | Grands centres urbains | Centres urbains interm. et petites villes | Ceintures urbaines | Bourgs ruraux | Rural à habitat dispersé | Rural à habitat très dispersé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,9 +2115,9 @@ Tableau 7 : Élasticité des recettes communales à la construction résidentiel
 | Part de la construction neuve dans le stock20 | 1,81 % | 1,60 % | 1,48 % | 3,23 % | 2,06 % | 1,42 % | 0,66 % |
 | Part du territoire artificialisé pour l’habitat21 | 0,06 % | 0,13 % | 0,06 % | 0,16 % | 0,10 % | 0,04 % | 0,01 % |
 | Efficacité de l’artificialisation22 | 0,29 | 1,17 | 0,41 | 0,33 | 0,15 | 0,12 | 0,08 |
-<!-- /tableau -->
 
-Source : « Quelle sensibilité des finances locales à la construction résidentielle ? ». Rapport de mai 2025, page 24.
+- **Source** : « Quelle sensibilité des finances locales à la construction résidentielle ? ». Rapport de mai 2025, page 24.
+<!-- /tableau -->
 
 [^20]: 20 Indicateur : nombre de logements autorisés dans les permis de construire par rapport au nombre de logements existants dans le territoire - Sources : Recensement (Insee, 2023), Sitadel (SDES, 2023). Moyenne 2021-2022.
 
@@ -2196,7 +2127,6 @@ Source : « Quelle sensibilité des finances locales à la construction résiden
 
 <!-- p. 76 -->
 <!-- entete-page: 22 Annexe I -->
-<!-- pied-page: - 22 - -->
 
 ### 4. Parmi les 18 prélèvements obligatoires analysés par la mission, plusieurs sont susceptibles d’avoir un effet sur l’artificialisation et font cinq l’objet de propositions
 
@@ -2220,7 +2150,6 @@ Parmi les outils fiscaux relevant du périmètre de la mission (cf. tableau 8), 
 
 <!-- p. 77 -->
 <!-- entete-page: groupements à fiscalité propre) pour les prélèvements obligatoires étudiés par la mission Tableau 8 : Produits perçus en 2023 par le bloc communal (communes, syndicats et Annexe I 23 -->
-<!-- pied-page: - 23 - -->
 
 <!-- tableau id=p077-t101 pages=77 -->
 | Nom du prélèvement obligatoire | Montant (en M€) |
@@ -2246,9 +2175,9 @@ Parmi les outils fiscaux relevant du périmètre de la mission (cf. tableau 8), 
 | Taxe d'aménagement | 1 656 |
 | Taxe forfaitaire sur les plus-values de cession de terrains nus rendus constructibles (TFTC) | 50 |
 | Taxe sur les plus-values de cession de terrains nus rendus constructibles (LMA) | 50 |
-<!-- /tableau -->
 
-Source : Les collectivités locales en chiffres 2024 ; note pour le ministre de la Direction de la législation fiscale (DLF) relative à la réforme de la taxe forfaitaire sur les terrains devenus constructibles et de la taxe dite « LMA » en date du 14 novembre 2023 ; note pour les ministres de la Direction générale du Trésor et de la DLF relative aux droits de mutation à titre onéreux, en date du 20 décembre 2024 ; note pour les ministères de la DLF relative à la proposition de refonte des taxes locales sur les logements vacants dans le cadre du projet de loi de finances (PLF) pour 2026, en date du 23 mai 2025 ; fiche d’évaluation de la Direction générale du Trésor dans le cadre des conférence fiscales pour le PLF 2026, relative à la fusion des taxes sur les plus-values sur les cessions de terrains devenus constructibles ; données DGFiP ; données DLF.
+- **Source** : Les collectivités locales en chiffres 2024 ; note pour le ministre de la Direction de la législation fiscale (DLF) relative à la réforme de la taxe forfaitaire sur les terrains devenus constructibles et de la taxe dite « LMA » en date du 14 novembre 2023 ; note pour les ministres de la Direction générale du Trésor et de la DLF relative aux droits de mutation à titre onéreux, en date du 20 décembre 2024 ; note pour les ministères de la DLF relative à la proposition de refonte des taxes locales sur les logements vacants dans le cadre du projet de loi de finances (PLF) pour 2026, en date du 23 mai 2025 ; fiche d’évaluation de la Direction générale du Trésor dans le cadre des conférence fiscales pour le PLF 2026, relative à la fusion des taxes sur les plus-values sur les cessions de terrains devenus constructibles ; données DGFiP ; données DLF.
+<!-- /tableau -->
 
 ##### Compte tenu des délais, et d’une première analyse effectuée par la mission, plusieurs prélèvements obligatoires ont été écartés de l’étude :
 
@@ -2264,7 +2193,6 @@ Source : Les collectivités locales en chiffres 2024 ; note pour le ministre de 
 
 <!-- p. 78 -->
 <!-- entete-page: 24 Annexe I -->
-<!-- pied-page: - 24 - -->
 
 #### 4.2. Parmi les prélèvements obligatoires dont le fait générateur est lié à la détention de foncier, les taxes portant sur la vacance sont susceptibles de constituer un levier de lutte contre l’artificialisation
 
@@ -2292,7 +2220,6 @@ Source : Les collectivités locales en chiffres 2009 – 2024.
 
 <!-- p. 79 -->
 <!-- entete-page: communal (communes, syndicats et groupements à fiscalité propre) en k€ constants 2023 Graphique 17 : Évolution des recettes de TFPNB entre 2009 et 2023 pour le bloc Annexe I 25 -->
-<!-- pied-page: - 25 - -->
 
 1 300
 
@@ -2374,7 +2301,6 @@ Source : Comptes individuels des communes 2023, fichier de recensement des élé
 
 <!-- p. 80 -->
 <!-- entete-page: 26 Annexe I -->
-<!-- pied-page: - 26 - -->
 
 ##### 4.2.1.1. La taxe foncière sur les propriétés bâties a généré 37,3 Md€ de recettes pour les communes en 2023, et constitue leur principale ressource fiscale
 
@@ -2412,7 +2338,6 @@ Certaines exonérations partielles ou temporaires s’appliquent également pour
 
 <!-- p. 81 -->
 <!-- entete-page: Annexe I 27 -->
-<!-- pied-page: - 27 - -->
 
 Les propriétés non bâties sont classées en treize catégories selon les types d’occupation du sol32. La base d’imposition de la TFPNB est constituée par la VLC de ces propriétés, diminuée d’un abattement forfaitaire pour frais de 20 %. Le montant de la taxe s’obtient en multipliant la VLC par les taux fixés par les collectivités bénéficiaires.
 
@@ -2438,7 +2363,6 @@ En 2023, la CFE a généré 7,6 Md€ pour le bloc communal (communes, syndicats
 
 <!-- p. 82 -->
 <!-- entete-page: 28 Annexe I -->
-<!-- pied-page: - 28 - -->
 
 ##### 4.2.1.4. La fiscalité sur le foncier ne semble pas avoir d’effet sur l’artificialisation, à l’exception de la TFPNB, qui n’a pas fait l’objet de proposition en raison de la dépendance des communes les plus rurales à cette ressource fiscale
 
@@ -2458,7 +2382,6 @@ Même si les preuves de cet effet sont fragiles compte-tenu des écarts importan
 
 <!-- p. 83 -->
 <!-- entete-page: Graphique 20 : Part des recettes de taxe foncière sur les propriétés non bâties dans les recettes totales de la commune, en fonction de son pourcentage d’artificialisation Annexe I 29 -->
-<!-- pied-page: - 29 - -->
 
 70 %
 
@@ -2574,7 +2497,6 @@ La vacance d’un logement peut être taxée par deux prélèvements obligatoire
 
 <!-- p. 84 -->
 <!-- entete-page: 30 Annexe I -->
-<!-- pied-page: - 30 - -->
 
 Une même détention ne peut être soumise aux deux impositions. Une collectivité ne peut décider d'instaurer une THLV36 qu’à la condition que la TLV ne s’applique pas sur son territoire.
 
@@ -2612,7 +2534,6 @@ L’assiette de la taxe est constituée par la valeur locative du logement. Le t
 
 <!-- p. 85 -->
 <!-- entete-page: Annexe I 31 -->
-<!-- pied-page: - 31 - -->
 
 Jusqu’en 2021, le produit de la TLV était reversé à l'Agence nationale de l’habitat (Anah), dans la limite d’un plafond prévu au I de l'article 46 de la loi de finances pour 2012. Le produit annuel excédant ce plafond était, quant à lui, versé au budget général de l'État. À compter de la loi de finances pour 2022, l’affectation de la TLV à l’Anah a été supprimée et compensée pour l'Anah par une hausse du plafond des recettes issues de la mise aux enchères des « quotas carbone », également affectées à l’Anah.
 
@@ -2650,7 +2571,6 @@ De plus, l'augmentation du nombre d'avis cumulé de TLV et de THLV entre 2023 et
 
 <!-- p. 86 -->
 <!-- entete-page: 32 Graphique 22 : Montants de TLV et de THLV en 2023 et 2024 Annexe I -->
-<!-- pied-page: - 32 - -->
 
 2023
 
@@ -2748,7 +2668,6 @@ Source : Comptes individuels des communes 2023, fichier de recensement des élé
 
 <!-- p. 87 -->
 <!-- entete-page: Annexe I 33 -->
-<!-- pied-page: - 33 - -->
 
 L’analyse relativement au zonage « ABC », qui diffère de la typologie retenue pour déterminer si une commune relève de la TLV ou de la THLV, met en évidence que 55 % du montant de THLV perçu en 2023 l’a été dans des communes situées en zone B1 (cf. graphique 25).
 
@@ -2788,7 +2707,6 @@ Source : Logements vacants du parc privé en France et par commune.
 
 <!-- p. 88 -->
 <!-- entete-page: 34 Annexe I -->
-<!-- pied-page: - 34 - -->
 
 ##### 4.2.2.4. La taxation de la vacance des logements, qui permet indirectement de lutter contre l’artificialisation lorsqu’elle est mise en œuvre au niveau local, peut être généralisée et rendue plus lisible
 
@@ -2818,7 +2736,6 @@ Ce dispositif fiscal unique s’appliquerait de droit, avec un taux voté par la
 
 <!-- p. 89 -->
 <!-- entete-page: Annexe I 35 -->
-<!-- pied-page: - 35 - -->
 
 Sur le plan budgétaire, la mission recommande la mise en place d’un mécanisme de compensation pour neutraliser les effets de cette réforme. Ce dispositif, dont les modalités restent à définir, pourrait prendre la forme d’un prélèvement sur recettes, d’une réduction de la dotation globale de fonctionnement (DGF), ou encore de la non-compensation de la centralisation de certaines taxes évoquées infra. Il viserait :
 
@@ -2844,7 +2761,6 @@ La part de la THRS dans les recettes de fonctionnement des communes (cf. graphiq
 
 <!-- p. 90 -->
 <!-- entete-page: 36 Annexe I -->
-<!-- pied-page: - 36 - -->
 
 Graphique 26 : Part de la THRS dans les recettes de fonctionnement de la commune
 
@@ -2898,7 +2814,6 @@ Ces impositions sont, pour l’essentiel, affectées aux communes (ou à leurs E
 
 <!-- p. 91 -->
 <!-- entete-page: Annexe I 37 -->
-<!-- pied-page: - 37 - -->
 
 ##### 4.2.4.1. La Tascom s’applique à l’exploitant et a généré 935 M€ de recettes en 2023
 
@@ -2932,7 +2847,6 @@ En 2023, la Tascom a généré 935 M€ pour le bloc communal (communes, syndica
 
 <!-- p. 92 -->
 <!-- entete-page: 38 communal (communes, syndicats et groupements à fiscalité propre) en k€ constants 2023 Graphique 27 : Évolution des recettes de Tascom entre 2009 et 2023 pour le bloc Annexe I -->
-<!-- pied-page: - 38 - -->
 
 1 200
 
@@ -2968,7 +2882,6 @@ En 2016, 54 collectivités avaient instauré la TFC pour 417 locaux imposés et 
 
 <!-- p. 93 -->
 <!-- entete-page: Tableau 9 : Nombre de communes ayant mis en place la TFC en 2023, par niveau de densité Insee Annexe I 39 -->
-<!-- pied-page: - 39 - -->
 
 <!-- tableau id=p093-t101 pages=93 -->
 | Niveau de densité Insee | Nombre de communes | Montant perçu (en €) |
@@ -2981,9 +2894,9 @@ En 2016, 54 collectivités avaient instauré la TFC pour 417 locaux imposés et 
 | Rural à habitat dispersé | 91 | 77 607 |
 | Rural à habitat très dispersé | 11 | 6 567 |
 | Total | 640 | 5 933 485 |
-<!-- /tableau -->
 
-Source : Mission, à partir de données DGFiP.
+- **Source** : Mission, à partir de données DGFiP.
+<!-- /tableau -->
 
 Graphique 28 : Part de TFC dans les recettes de fonctionnement des communes l’ayant instituée
 
@@ -3031,7 +2944,6 @@ Pour mémoire, l’activité de vente du commerce de détail est principalement 
 
 <!-- p. 94 -->
 <!-- entete-page: 40 Graphique 29 : Répartition des ventes du commerce, par lieux de vente, en 2024 Annexe I -->
-<!-- pied-page: - 40 - -->
 
 Source : Pascal Madry, Catherine Sabbah, City Linked – « Le commerce dans tous ses étals ».
 
@@ -3057,7 +2969,6 @@ La Tascom ne permet pas de taxer l’ensemble du foncier mobilisé par les zones
 
 <!-- p. 95 -->
 <!-- entete-page: Annexe I 41 -->
-<!-- pied-page: - 41 - -->
 
 ##### 4.2.4.4. La TFC est a contrario susceptible de participer à une ambition locale de sobriété foncière mais l’effet de cette taxe est aujourd’hui limité par le fait qu’elle ne s’applique pas sur l’ensemble du territoire
 
@@ -3089,7 +3000,6 @@ Les effets incitatifs liées à ces impositions sont là encore complexes à ana
 
 <!-- p. 96 -->
 <!-- entete-page: 42 Annexe I -->
-<!-- pied-page: - 42 - -->
 
 ##### 4.3.1. La taxe d’aménagement est un impôt local, dont le montant à recouvrer en 2023 est d’environ 1 Md€ aux communes et 654 M€ aux départements
 
@@ -3110,7 +3020,7 @@ Un certain nombre d’exonérations de plein droit de toutes les parts de TAM so
 La TAM est assise sur la valeur, déterminée forfaitairement par mètre carré de la surface de la construction61. Le barème des valeurs forfaitaires prévoit un certain nombre d’abattements permettant de diminuer l’assiette retenue (cf. tableau 10).
 
 <!-- tableau id=p096-t523 pages=96 -->
-Tableau 10 : Barème des principales valeurs forfaitaires au mètre carré de la TAM
+- **Titre** : Tableau 10 : Barème des principales valeurs forfaitaires au mètre carré de la TAM
 
 | Opérations | Abattement | Valeur forfaitaire › Hors Île-de-France | Valeur forfaitaire › En Île-de-France |
 | --- | --- | --- | --- |
@@ -3119,9 +3029,9 @@ Tableau 10 : Barème des principales valeurs forfaitaires au mètre carré de la
 | ›› Construction de locaux à usage de résidence principale | 50 % pour les 100 premiers m² | 442,5 € | 501,5 € |
 | ››› | Aucun au-delà | 885 € | 1 003 € |
 | ›› Construction de locaux à usage industriel ou artisanal, d’entrepôts et hangars à usage commercial non ouverts au public, ou de parcs de stationnement couverts à usage commercial | 50 % | 442,5 € | 501,5 € |
-<!-- /tableau -->
 
-Source : Mémento fiscal 2023.
+- **Source** : Mémento fiscal 2023.
+<!-- /tableau -->
 
 [^60]: 60 « Tout savoir sur la taxe d’aménagement », impots.gouv.fr.
 
@@ -3129,7 +3039,6 @@ Source : Mémento fiscal 2023.
 
 <!-- p. 97 -->
 <!-- entete-page: Annexe I 43 -->
-<!-- pied-page: - 43 - -->
 
 Le produit de la TAM est égal au produit de la valeur de la construction, des installations ou aménagements déterminée sur la base des valeurs forfaitaires, multipliée par les différents taux applicables (taux de la part communale ou intercommunale, de la part départementale et de la part de la région Île-de-France).
 
@@ -3138,7 +3047,7 @@ En 2023, le montant de TAM à recouvrer est de 1 656 M€ (1 001 M€ pour les c
 Tableau 11 : Montant à recouvrer et nombre de titres pris en charge de taxe d’aménagement
 
 <!-- tableau id=p097-t209 pages=97 -->
-en 2023
+- **Titre** : en 2023
 
 | Type de collectivité | Montant à recouvrer (en M€) | Nombre de titres pris en charge |
 | --- | --- | --- |
@@ -3152,9 +3061,9 @@ en 2023
 | Total communes | 1 001 | 456 771 |
 | Départements | 654 | 546 480 |
 | Total général | 1 656 | 1 003 251 |
-<!-- /tableau -->
 
-Source : Données DGFiP, retraitées par la mission.
+- **Source** : Données DGFiP, retraitées par la mission.
+<!-- /tableau -->
 
 En croisant les données de TAM et de flux d’artificialisation entre 2020 et 2023, il apparaît nettement que le montant de TAM recouvré par département est corrélé à la consommation d’ENAF sur la période (cf. figure 6).
 
@@ -3166,12 +3075,11 @@ Source : Consommation d'espaces naturels, agricoles et forestiers du 1er janvier
 
 <!-- p. 98 -->
 <!-- entete-page: 44 Annexe I -->
-<!-- pied-page: - 44 - -->
 
 De plus, la taxe d’aménagement est caractérisée par de nombreuses dépenses fiscales prévues par la loi et évaluées à près de 650 M€ par an63 (cf. tableau 12).
 
 <!-- tableau id=p098-t127 pages=98 -->
-Tableau 12 : Principales dépenses fiscales recensées sur la taxe d’aménagement
+- **Titre** : Tableau 12 : Principales dépenses fiscales recensées sur la taxe d’aménagement
 
 | Dépenses fiscales › Exonération de taxe d'aménagement pour les locaux publics ou d'utilité publique | Coûts estimés › 110 à 120 M€ |
 | --- | --- |
@@ -3180,9 +3088,9 @@ Tableau 12 : Principales dépenses fiscales recensées sur la taxe d’aménagem
 | › Abattement sur les 100 premiers m² des résidences principales | 400 M€ |
 | › Locaux à usage industriel ou artisanal et leurs annexes | 125 M€ |
 | Total | >650 M€ |
-<!-- /tableau -->
 
-Source : Rapport IGF-CGEDD relatif aux conditions de mise en œuvre du transfert de la liquidation de la taxe d’aménagement à la DGFiP (2020).
+- **Source** : Rapport IGF-CGEDD relatif aux conditions de mise en œuvre du transfert de la liquidation de la taxe d’aménagement à la DGFiP (2020).
+<!-- /tableau -->
 
 Bien qu’initialement conçue pour financer les équipements publics, la TAM est parfois présentée comme une incitation fiscale capable de réguler l’artificialisation des sols. L’hypothèse formulée à l’appui de cette assertion par la recherche est que les collectivités locales chercheraient à en majorer le taux pour ralentir l’urbanisation diffuse (non contrôlée par une procédure d’aménagement de type ZAC ou PUP). Une étude récente64 sur la majoration de taxe d’aménagement décidée par les communes montre plutôt un effet inverse : la recherche de financement reste la première préoccupation des collectivités locales (communes et EPCI compétents) lorsqu’elles décident d’un taux majoré, la mise en place d’une TAM répondant souvent à la présence avérée d’un besoin d’investissement fort.
 
@@ -3204,7 +3112,6 @@ La taxe LMA66 est une taxe nationale instituée par l’article 55 de la loi n°
 
 <!-- p. 99 -->
 <!-- entete-page: Annexe I 45 -->
-<!-- pied-page: - 45 - -->
 
 Elle s'applique obligatoirement à toutes les personnes physiques ou morales dès lors que le rapport entre le prix de cession et le prix d'acquisition du terrain est supérieur à dix, après application d'un coefficient d'érosion monétaire. En sont exonérés les expropriations, les terrains d’une valeur inférieure à 15 000 €.
 
@@ -3234,7 +3141,6 @@ De manière générale, le cadre fiscal actuel, combinant une imposition importa
 
 <!-- p. 100 -->
 <!-- entete-page: 46 Annexe I -->
-<!-- pied-page: - 46 - -->
 
 Pour corriger cette distorsion fiscale en faveur de la détention des biens immobiliers et en particulier des terrains à bâtir, quelques prélèvements obligatoires à vocation incitative ont été mis en place70, parmi lesquels les taxes LMA et TFTC.
 
@@ -3262,7 +3168,6 @@ La puissance de l’effet attendu ou constaté a pour sa part été estimée : d
 
 <!-- p. 101 -->
 <!-- entete-page: Annexe I 47 -->
-<!-- pied-page: - 47 - -->
 
 ##### On peut retenir deux principaux résultats (cf. tableau 13) :
 
@@ -3284,10 +3189,9 @@ Seule la taxation de la vacance, qu’elle s’applique aux logements (TLV/THLV)
 
 <!-- p. 102 -->
 <!-- entete-page: 48 Annexe I -->
-<!-- pied-page: - 48 - -->
 
 <!-- tableau id=p102-t112 pages=102 -->
-Tableau 13 : Catégorisation et qualification de l’effet incitatif ou non à l’artificialisation des prélèvements obligatoires considérés par la mission
+- **Titre** : Tableau 13 : Catégorisation et qualification de l’effet incitatif ou non à l’artificialisation des prélèvements obligatoires considérés par la mission
 
 |  |  |  | Rendement de l’impôt | Part dans les recettes | Type d’effet et force estimée sur l’artificialisation : neutre (N), incitatif (+ à +++) ou non-incitatif (- à ---) sur | Type d’effet et force estimée sur l’artificialisation : neutre (N), incitatif (+ à +++) ou non-incitatif (- à ---) sur | Type d’effet et force estimée sur l’artificialisation : neutre (N), incitatif (+ à +++) ou non-incitatif (- à ---) sur |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3303,13 +3207,12 @@ Tableau 13 : Catégorisation et qualification de l’effet incitatif ou non à l
 | › 4. | Taxe d'aménagement (dont part « logement » de la taxe d’archéologie préventive) | TAM | 1 656 | 3,9 % | (--) | (-) | (+++) |
 | ›› 5. | Taxes sur les plus-values de cession de terrains nus rendus constructibles | TFTC | 50 (2022) | 0,1 % | (--) | (N) | (++) |
 | › | Taxes sur les plus-values de cession de terrains nus rendus constructibles LMA | LMA | 50 (2022) | 0,1 % | (--) | (N) | (N) |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 <!-- p. 103 -->
 <!-- entete-page: Annexe I 49 -->
-<!-- pied-page: - 49 - -->
 
 ### 5. La mise en œuvre de l’ensemble des propositions de la mission en matière fiscale permettrait de générer de l’ordre de 700 à 800 M€ par an
 
@@ -3318,7 +3221,7 @@ Source : Mission.
 Au global, la mission estime que la mise en œuvre de l’ensemble de ses propositions qui suivent pourrait générer 770 M€. Ces recettes pourraient être fléchées vers le fonds de soutien aux à la sobriété foncière présenté dans le rapport de synthèse (cf. tableau 14).
 
 <!-- tableau id=p103-t261 pages=103 -->
-Tableau 14 : Récapitulatif du chiffrage estimé des propositions de la mission
+- **Titre** : Tableau 14 : Récapitulatif du chiffrage estimé des propositions de la mission
 
 | Proposition | Chiffrage estimé (en M€ par an) |
 | --- | --- |
@@ -3329,9 +3232,9 @@ Tableau 14 : Récapitulatif du chiffrage estimé des propositions de la mission
 | Fusion des deux taxes sur les cessions de terrains nus rendus constructibles | 230 |
 | Institution d’une surtaxe d’aménagement sur les opérations en extension | 170 |
 | Total | 790 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 #### 5.2. La captation de 10 % des recettes supplémentaires issues d’une fusion des deux taxes sur la vacance en une taxe communale généralisée permettrait de récupérer de l’ordre de 40 M€, pouvant être fléchés vers le fonds de soutien à la sobriété foncière
 
@@ -3353,7 +3256,6 @@ Or, la THLV a rapporté 85 M€ en 2023 (hors Outre-mer), dans 5 447 communes. L
 
 <!-- p. 104 -->
 <!-- entete-page: 50 Annexe I -->
-<!-- pied-page: - 50 - -->
 
 Il est à noter que cette estimation constitue un majorant du montant récupérable en cas de généralisation progressive d’une taxe sur la vacance, compte tenu du fait que les communes ayant déjà introduit la THLV sont susceptibles d’être les communes le plus frappées par la vacance.
 
@@ -3370,7 +3272,7 @@ Le total des recettes pouvant être généré sur l’ensemble du territoire ser
 Tableau 15 : Extrapolation permettant d’obtenir le montant supplémentaire de TFC pouvant
 
 <!-- tableau id=p104-t414 pages=104 -->
-être généré
+- **Titre** : être généré
 
 | Variable | Grands centres urbains | Centres urbains inter. | Petites villes | Ceintures urbaines | Bourgs ruraux | Rural à habitat dispersé | Rural à habitat très dispersé | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3380,13 +3282,12 @@ Tableau 15 : Extrapolation permettant d’obtenir le montant supplémentaire de 
 | Montant | 26,1 | 6,6 | 4,3 | 7,3 | 9,8 | 15,6 | 4,3 |  |
 | supplémentaire extrapolé |  |  |  |  |  |  |  | 74 |
 | (en M€) |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 <!-- p. 105 -->
 <!-- entete-page: Annexe I 51 -->
-<!-- pied-page: - 51 - -->
 
 #### 5.4. L’élargissement du périmètre de la Tascom aux entrepôts commerciaux pourrait permettre de générer de l’ordre de 170 M€ par an
 
@@ -3422,7 +3323,6 @@ La taxe sur les friches commerciales est instaurée par 640 communes en France, 
 
 <!-- p. 106 -->
 <!-- entete-page: 52 Annexe I -->
-<!-- pied-page: - 52 - -->
 
 En divisant 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑇𝑇𝑇𝑇𝑇𝑇 𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒é𝑒𝑒 par 𝑇𝑇𝑇𝑇𝑣𝑣𝑣𝑣𝑣𝑣 𝑐𝑐𝑐𝑐𝑐𝑐, la mission a obtenu un minorant de la base totale des locaux et friches relevant du commerce, à laquelle il faut soustraire 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑇𝑇𝑇𝑇𝑇𝑇 𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒𝑒é𝑒𝑒 pour obtenir la base des locaux commerciaux, 𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝐵𝑙𝑙𝑙𝑙𝑙𝑙𝑙𝑙𝑙𝑙𝑙𝑙 𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐𝑐.
 
@@ -3464,7 +3364,6 @@ Il est fait l’hypothèse que les plus-values réalisées sur les terrains à b
 
 <!-- p. 107 -->
 <!-- entete-page: Annexe I 53 -->
-<!-- pied-page: - 53 - -->
 
 #### 5.7. L’application d’une surtaxe de 20 % de taxe d’aménagement sur les opérations en extension pourrait permettre de générer de l’ordre de 170 M€ par an les premières années
 
@@ -3477,7 +3376,7 @@ Pour chiffrer l’application d’une surtaxe d’aménagement sur les opératio
 Tableau 16 : Évolution projetée de la part d’opérations en extension et estimation des recettes
 
 <!-- tableau id=p107-t337 pages=107 -->
-générées par une surtaxe de TAM sur ces opérations
+- **Titre** : générées par une surtaxe de TAM sur ces opérations
 
 | Variable | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3547,7 +3446,6 @@ Source : Mission.
 
 <!-- p. 113 -->
 <!-- entete-page: Annexe II 1 -->
-<!-- pied-page: - 1 - -->
 
 ### 1. Les opérations d’aménagement mobilisent différentes catégories d’acteurs et peuvent être réalisées en extension (modèle historique) ou en renouvellement urbain
 
@@ -3573,7 +3471,6 @@ Le même article définit également l’aménagement au sens large comme « l'e
 
 <!-- p. 114 -->
 <!-- entete-page: 2 Annexe II -->
-<!-- pied-page: - 2 - -->
 
 Les opérations d’aménagement se distinguent des opérations de construction par l’ampleur du projet, plus structurant dans le cadre d’une opération d’aménagement, même si au sein d’une ville dense, la distinction entre un projet d’aménagement et de construction peut se révéler plus complexe (cf. encadré 1).
 
@@ -3603,7 +3500,6 @@ Dans le cadre d’une opération d’aménagement, plusieurs demandes de permis 
 
 <!-- p. 115 -->
 <!-- entete-page: Annexe II 3 -->
-<!-- pied-page: - 3 - -->
 
 ##### La chaîne de l’aménagement mobilise différents acteurs ; le déroulement type d’un projet d’aménagement peut être séquencé en trois étapes (cf. figure 1) :
 
@@ -3622,7 +3518,6 @@ Dans le cadre d’une opération d’aménagement, plusieurs demandes de permis 
 
 <!-- p. 116 -->
 <!-- entete-page: 4 Annexe II -->
-<!-- pied-page: - 4 - -->
 
 Figure 1 : Schéma-type du déroulement d'une opération d'aménagement
 
@@ -3630,7 +3525,6 @@ Source : Mission.
 
 <!-- p. 117 -->
 <!-- entete-page: Annexe II 5 -->
-<!-- pied-page: - 5 - -->
 
 À noter que le rôle de l’aménageur peut varier selon les montages : dans le cadre d’une ZAC, il peut être un opérateur public (établissement public d’aménagement, société publique locale d’aménagement) ou privé agissant sous convention d’aménagement. Il coordonne la mise en œuvre technique, juridique et financière du projet, et agit comme interface entre la collectivité, les opérateurs privés, les financeurs et les usagers. Sa marge de manœuvre est parfois soumise à de fortes contraintes réglementaires ou partenariales.
 
@@ -3656,7 +3550,6 @@ La sobriété foncière est appelée, à moyen terme, à modifier substantiellem
 
 <!-- p. 118 -->
 <!-- entete-page: 6 Annexe II -->
-<!-- pied-page: - 6 - -->
 
 ##### À date, les principales évolutions de la chaîne de valeur de l’aménagement déjà engagées sont les suivantes (cf. figure 2) :
 
@@ -3672,7 +3565,6 @@ en phase de conception, des allers-retours réguliers et plus longs entre concep
 
 <!-- p. 119 -->
 <!-- entete-page: Annexe II 7 -->
-<!-- pied-page: - 7 - -->
 
 Figure 2 : Particularités d’une opération d’aménagement en renouvellement urbain ou reconversion de friches
 
@@ -3680,7 +3572,6 @@ Source : Mission.
 
 <!-- p. 120 -->
 <!-- entete-page: 8 Annexe II -->
-<!-- pied-page: - 8 - -->
 
 #### 1.4. La structure de coût d’un projet d’aménagement repose sur la méthode du « compte à rebours »
 
@@ -3724,7 +3615,6 @@ La structure de coût d’un projet d’aménagement repose classiquement sur la
 
 <!-- p. 121 -->
 <!-- entete-page: Annexe II 9 -->
-<!-- pied-page: - 9 - -->
 
 ### 2. Sur la période 2006-2014, le taux de construction en renouvellement urbain s’élève à 43 % et il n’a pas été recalculé depuis
 
@@ -3757,20 +3647,19 @@ De plus, la surface de locaux tertiaires créés en 2023 (33 millions de m²) es
 Tableau 1 : Répartition entre logements et locaux tertiaires de la surface créée en fonction de la
 
 <!-- tableau id=p121-t675 pages=121 -->
-destination principale du permis de construire en 2023
+- **Titre** : destination principale du permis de construire en 2023
 
 | Destination principale du permis de construire | Surface de logements créée (en m2) | Surface de locaux tertiaires créée (en m2) |
 | --- | --- | --- |
 | Logements | 23 742 722 | 1 683 720 |
 | Tertiaire | 4 054 435 | 31 570 036 |
 | Total | 27 797 157 | 33 253 756 |
-<!-- /tableau -->
 
-Source : Sitadel, liste des permis de construire et autres autorisations d’urbanisme en 2023.
+- **Source** : Sitadel, liste des permis de construire et autres autorisations d’urbanisme en 2023.
+<!-- /tableau -->
 
 <!-- p. 122 -->
 <!-- entete-page: 10 Annexe II -->
-<!-- pied-page: - 10 - -->
 
 ##### Sur la période 2013-2023, le nombre total d’autorisations d’urbanisme a diminué de 10 %, passant de 211 079 à 189 123. Cette baisse globale recouvre cependant des évolutions contrastées selon le type d’autorisation (cf. tableau 2) :
 
@@ -3786,10 +3675,9 @@ Pour la suite de l’étude, et l’analyse détaillée de la construction et de
 
 <!-- p. 123 -->
 <!-- entete-page: Annexe II 11 -->
-<!-- pied-page: - 11 - -->
 
 <!-- tableau id=p123-t109 pages=123 -->
-Tableau 2 : Statistiques sur les permis d’aménager, les permis de construire et les permis de démolir en 2013 et 2023
+- **Titre** : Tableau 2 : Statistiques sur les permis d’aménager, les permis de construire et les permis de démolir en 2013 et 2023
 
 |  | Nombre de projets | Nombre de projets | Nombre de projets | Superficie des parcelles | Superficie des parcelles | Superficie des parcelles | Surface créée (en m2) | Surface créée (en m2) | Surface créée (en m2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3804,13 +3692,12 @@ Tableau 2 : Statistiques sur les permis d’aménager, les permis de construire 
 | Dont tertiaire | N.D. | N.D. | N.D. | N.D. | N.D. | N.D. | 35 900 923 | 31 570 036 | -12 % |
 | Permis de démolir | 11 291 | 18 041 | \+60 % | 4 880 | 12 455 | \+155 % | N.A. | N.A. | N.A. |
 | Total | 211 079 | 189 123 | -10 % | 227 145 | 202 799 | -11 % | 70 216 269 | 61 050 913 | -13 % |
-<!-- /tableau -->
 
-Source : Sitadel, liste des permis de construire et autres autorisations d’urbanisme en 2013 et 2023. Légende : Non applicable (N.A.) ; non disponible (N.D.).
+- **Source** : Sitadel, liste des permis de construire et autres autorisations d’urbanisme en 2013 et 2023. Légende : Non applicable (N.A.) ; non disponible (N.D.).
+<!-- /tableau -->
 
 <!-- p. 124 -->
 <!-- entete-page: 12 Annexe II -->
-<!-- pied-page: - 12 - -->
 
 #### 2.2. Les communes urbaines portent moins de projets de construction, mais avec des surfaces beaucoup plus importantes, que les communes rurales
 
@@ -3864,7 +3751,6 @@ La surface créée par projet est également plus importante en zone tendue8 (72
 
 <!-- p. 125 -->
 <!-- entete-page: Graphique 2 : Surface moyenne créée par permis de construire délivré en 2023 (en m2 par projet), par niveau de densité Insee Annexe II 13 -->
-<!-- pied-page: - 13 - -->
 
 794
 
@@ -3924,7 +3810,6 @@ Avant la loi « Climat et résilience », deux lois ont constitué des étapes i
 
 <!-- p. 126 -->
 <!-- entete-page: 14 Annexe II -->
-<!-- pied-page: - 14 - -->
 
 La maîtrise de l’étalement urbain repose sur deux leviers :
 
@@ -3964,7 +3849,6 @@ Dans notre étude, les coûts réels des opérations sont présentés, sans int�
 
 <!-- p. 127 -->
 <!-- entete-page: Annexe II 15 -->
-<!-- pied-page: - 15 - -->
 
 - sur des friches ;
 
@@ -4002,7 +3886,6 @@ Cet écart permet de couvrir les coûts liés à l’équipement des terrains, �
 
 <!-- p. 128 -->
 <!-- entete-page: 16 Annexe II -->
-<!-- pied-page: - 16 - -->
 
 Graphique 4 : Décomposition des étapes de valorisation d’un projet d’aménagement en extension (représentation schématique)
 
@@ -4010,7 +3893,6 @@ Note de lecture : les valeurs des rectangles verts et gris ne sont pas à l’é
 
 <!-- p. 129 -->
 <!-- entete-page: Annexe II 17 -->
-<!-- pied-page: - 17 - -->
 
 #### 3.3. Le modèle économique du renouvellement urbain est a contrario structurellement déséquilibré
 
@@ -4042,10 +3924,9 @@ Cette contrainte varie selon deux paramètres principaux :
 
 <!-- p. 130 -->
 <!-- entete-page: 18 Annexe II -->
-<!-- pied-page: - 18 - -->
 
 <!-- tableau id=p130-t109 pages=130 -->
-Tableau 3 : Comparaison des différents postes de coûts entre des opérations en extension d’une part et en renouvellement d’autre part
+- **Titre** : Tableau 3 : Comparaison des différents postes de coûts entre des opérations en extension d’une part et en renouvellement d’autre part
 
 | Extension Types de dépenses | Renouvel- lement lement | Commentaires |
 | --- | --- | --- |
@@ -4060,13 +3941,12 @@ Tableau 3 : Comparaison des différents postes de coûts entre des opérations e
 | ›› Participation aux + équipements publics Hors bilan |  | Plus élevés en extension : zones non équipées |
 | › Externalités non prises ++ en compte |  | Augmentation des mobilités (pollution, temps…), pertes environnementales, adaptation au changement climatique (inondations, sécheresses, etc.). |
 | À l’exception des réseaux et espaces publics, le coût d’une opération en recyclage urbain est supérieur à celui d’une opération en extension pour les raisons suivantes : ▪ les opérations sont plus complexes à monter et plus longues à réaliser, depuis la maîtrise foncière initiale jusqu’à la dernière livraison, ce qui engendre mécaniquement des coûts supplémentaires de pilotage et d’ingénierie (rémunération), de portage (frais financiers), de frais divers (communication-concertation, impôts et taxes divers, urbanisme transitoire…) ; ▪ les coûts de réalisation sont augmentés par les éléments de complexité de chantier (organisation, approvisionnement, Synthèse communication…) ; ▪ le poste le plus déterminant – discriminant est celui du foncier, et notamment les postes de « remise en état » (dépollution des sols et:/ou de déconstruction des bâtiments existants), qui présentent par ailleurs des éléments d’incertitude (connaissance au fur et à mesure de la maîtrise des fonciers). |  |  |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 <!-- p. 131 -->
 <!-- entete-page: Annexe II 19 -->
-<!-- pied-page: - 19 - -->
 
 #### 3.4. Le foncier et sa remise en état représentent en moyenne entre 35 % et 45 % des dépenses d’un projet d’aménagement en renouvellement urbain, contre 15 % pour un projet en extension
 
@@ -4079,7 +3959,7 @@ En moyenne, le foncier représente 26 % des dépenses d’une opération de reco
 Tableau 4 : Poids moyens des différents postes de dépense dans un bilan d’opération
 
 <!-- tableau id=p131-t318 pages=131 -->
-d’aménagement en reconversion de friches
+- **Titre** : d’aménagement en reconversion de friches
 
 | Poste de dépenses | Moyenne |
 | --- | --- |
@@ -4091,9 +3971,9 @@ d’aménagement en reconversion de friches
 | ›› Frais financiers | 3 % |
 | ›› Divers | 14 % |
 | Total | 100 % |
-<!-- /tableau -->
 
-Source : Échantillon de vingt bilans d’opérations analysés par la mission.
+- **Source** : Échantillon de vingt bilans d’opérations analysés par la mission.
+<!-- /tableau -->
 
 ##### 3.4.2. Dans les projets de renouvellement urbain (dents creuses ou réhabilitation), le foncier représente en moyenne environ 45 % des dépenses totales
 
@@ -4104,7 +3984,7 @@ En moyenne, le foncier représente 46 % des dépenses d’une opération de reno
 Tableau 5 : Poids des différents postes de dépense dans un bilan d’opération d’aménagement
 
 <!-- tableau id=p131-t604 pages=131 -->
-en renouvellement urbain (dents creuses, réhabilitation, etc.)
+- **Titre** : en renouvellement urbain (dents creuses, réhabilitation, etc.)
 
 | Poste de dépenses | Moyenne |
 | --- | --- |
@@ -4115,13 +3995,12 @@ en renouvellement urbain (dents creuses, réhabilitation, etc.)
 | ›› Frais financiers | 2 % |
 | ›› Divers | 5 % |
 | Total | 100 % |
-<!-- /tableau -->
 
-Source : Échantillon de sept bilans d’opérations analysés par la mission.
+- **Source** : Échantillon de sept bilans d’opérations analysés par la mission.
+<!-- /tableau -->
 
 <!-- p. 132 -->
 <!-- entete-page: 20 Annexe II -->
-<!-- pied-page: - 20 - -->
 
 ##### 3.4.3. Dans les projets en extension urbaine, le foncier représente en moyenne environ 15 % des dépenses totales
 
@@ -4132,7 +4011,7 @@ En moyenne, le foncier représente 14 % des dépenses d’une opération en exte
 Tableau 6 : Poids des différents postes de dépense dans un bilan d’opération d’aménagement
 
 <!-- tableau id=p132-t208 pages=132 -->
-en extension
+- **Titre** : en extension
 
 | Poste de dépenses | Moyenne |
 | --- | --- |
@@ -4143,9 +4022,9 @@ en extension
 | ›› Frais financiers | 1 % |
 | ›› Divers | 18 % |
 | Total | 100 % |
-<!-- /tableau -->
 
-Source : Échantillon de deux bilans d’opérations analysés par la mission.
+- **Source** : Échantillon de deux bilans d’opérations analysés par la mission.
+<!-- /tableau -->
 
 ##### 3.4.4. Le foncier et sa remise en état représentent en moyenne entre 35 % et 45 % des dépenses d’un projet d’aménagement en renouvellement urbain, contre 15 % pour un projet en extension
 
@@ -4181,7 +4060,6 @@ Source : Échantillon de 29 bilans d’opérations analysés par la mission.
 
 <!-- p. 133 -->
 <!-- entete-page: Annexe II 21 -->
-<!-- pied-page: - 21 - -->
 
 #### 3.5. La contribution directe ou indirecte de la puissance publique (État et collectivités locales) représente en moyenne 28 % de l’équilibre des opérations de renouvellement, dont le déficit moyen est de l’ordre de 500 à 600 k €/ha
 
@@ -4194,14 +4072,14 @@ L’intervention de l’État repose sur la mesure « recyclage foncier » du fo
 Tableau 7 : Évolution des crédits- autorisations d’engagement (AE) et crédits de paiement (CP) -
 
 <!-- tableau id=p133-t309 pages=133 -->
-affectés au recyclage des friches sur la période 2021-2025 (en M€)
+- **Titre** : affectés au recyclage des friches sur la période 2021-2025 (en M€)
 
 | Exécution 2021 › AE | Exécution 2021 › CP | Exécution 2022 › AE | Exécution 2022 › CP | Exécution 2023 › AE | Exécution 2023 › CP | Exécution 2024 › AE | Exécution 2024 › CP | Programmation 2025 › AE | Programmation 2025 › CP | Évolution 2021-2025 › AE | Évolution 2021-2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 301 | 73 | 379 | 138 | 367 | 147 | 323 | 256 | 202 | 168 | -33% | \+130% |
-<!-- /tableau -->
 
-Source : Direction du budget (sommes des crédits du programme 362 « plan de relance », en extinction et du programme 380 « fonds vert »).
+- **Source** : Direction du budget (sommes des crédits du programme 362 « plan de relance », en extinction et du programme 380 « fonds vert »).
+<!-- /tableau -->
 
 Le Cerema fournit une analyse détaillée de l'utilisation des fonds dédiés au recyclage des friches en France22.
 
@@ -4225,7 +4103,6 @@ Parmi les 1 437 candidats à la mesure « recyclage foncier » du fonds vert :
 
 <!-- p. 134 -->
 <!-- entete-page: 22 Annexe II -->
-<!-- pied-page: - 22 - -->
 
 - 1 M€ d’aide du fonds vert permet en moyenne le recyclage de 3,2 ha de friches ;
 - l’effet est amplifié dans les zones tendues (A et Abis, cf. encadré 2) où 1 M€ de subvention permet le recyclage de 3,8 ha de friches et la production de 63 954 m² de surface de plancher ;
@@ -4254,7 +4131,7 @@ Le déficit moyen des projets lauréats est quant à lui de 547 k€/ha (cf. tab
 Tableau 8 : Dépenses et déficits moyens par hectare pour les 129 projets lauréats du fonds
 
 <!-- tableau id=p134-t627 pages=134 -->
-friche
+- **Titre** : friche
 
 | Niveau de densité Insee | Nombre d'opérations | Dépenses moyennes par hectare (en € / ha) | Déficit moyen par hectare (en € / ha) |
 | --- | --- | --- | --- |
@@ -4266,13 +4143,12 @@ friche
 | Rural à habitat dispersé | 7 | 1 097 588 € | 632 590 € |
 | Rural à habitat très dispersé | 1 | 756 054 € | 562 205 € |
 | Total | 129 | 2 316 425 € | 546 663 € |
-<!-- /tableau -->
 
-Source : Mission, d’après des données Ademe.
+- **Source** : Mission, d’après des données Ademe.
+<!-- /tableau -->
 
 <!-- p. 135 -->
 <!-- entete-page: Graphique 6 : Montant de dépenses moyen par hectare (en € / ha) des 129 projets lauréats du Annexe II fonds friche 23 -->
-<!-- pied-page: - 23 - -->
 
 3,3 M€
 
@@ -4351,7 +4227,6 @@ Source : Arrêté du 05 juillet 2024 relatif au zonage « ABC ».
 
 <!-- p. 136 -->
 <!-- entete-page: 24 Annexe II -->
-<!-- pied-page: - 24 - -->
 
 ### 4. La mission a simulé plusieurs scénarios qui établissent, en fonction du niveau de densification des opérations en extension et en renouvellement, le niveau des coûts devant être absorbés pour respecter la trajectoire de sobriété foncière
 
@@ -4395,7 +4270,6 @@ Sur la période 2025-2031, l’enveloppe de foncier restant à consommer pour at
 
 <!-- p. 137 -->
 <!-- entete-page: Annexe II 25 -->
-<!-- pied-page: - 25 - -->
 
 Entre 2025 et 2031, sans effort supplémentaire sur la densification ou le renouvellement, 50 000 ha « efficaces » seront consommés par an.
 
@@ -4404,23 +4278,23 @@ Le besoin en renouvellement supplémentaire provient donc de l’écart entre le
 Tableau 9 : Données mobilisées pour le calcul du besoin en renouvellement supplémentaire (en
 
 <!-- tableau id=p137-t183 pages=137 -->
-millier d’hectares)
+- **Titre** : millier d’hectares)
 
 | Variables | 2021-2024, en cumulé | 2021-2024, par an | Enveloppe restante de foncier en cumulé 2025-2031 | Enveloppe annuelle 2025-2031 |
 | --- | --- | --- | --- | --- |
 | Foncier consommé en extension | 79 | 20 | 36 | 6 |
 | Foncier consommé en renouvellement « acquis » | 59 | 15 | 89 | 15 |
 | Total d’hectares « efficaces » | 256 | 64 | 303 | 50 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Ce besoin en renouvellement supplémentaire varie en fonction de l’effort dont feront preuve les porteurs de projet sur la densification, aussi bien pour les opérations en renouvellement que pour les opérations en extension. En faisant varier le facteur de densification sur ces deux types d’opérations, la mission en déduit une estimation du besoin en renouvellement supplémentaire annuel (cf. tableau 10).
 
 Tableau 10 : Besoin en renouvellement supplémentaire annuel calculé par la mission, en
 
 <!-- tableau id=p137-t425 pages=137 -->
-fonction de l’effort de densification en renouvellement et en extension (en hectares)
+- **Titre** : fonction de l’effort de densification en renouvellement et en extension (en hectares)
 
 |  |  | Effort de densification en extension › × 𝟏𝟏 (+𝟎𝟎 %) | Effort de densification en extension › × 𝟏𝟏, 𝟐𝟐𝟐𝟐 (+𝟐𝟐𝟐𝟐 %) | Effort de densification en extension › × 𝟏𝟏, 𝟓𝟓 (+𝟓𝟓𝟓𝟓 %) | Effort de densification en extension › × 𝟏𝟏, 𝟕𝟕𝟕𝟕 (+𝟕𝟕𝟕𝟕 %) | Effort de densification en extension › × 𝟐𝟐 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟐𝟐𝟐𝟐 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟓𝟓 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟕𝟕𝟕𝟕 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟑𝟑 (+𝟐𝟐𝟐𝟐𝟐𝟐 %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4442,13 +4316,12 @@ fonction de l’effort de densification en renouvellement et en extension (en he
 | + | (+𝟏𝟏𝟏𝟏 %) 1 900 |  | 1 400 | 900 | 400 |  |  |  |  |  |
 | ›› | × 𝟏𝟏, 𝟐𝟐 |  |  |  |  | 0 | 0 | 0 | 0 | 0 |
 | + | (+𝟐𝟐𝟐𝟐 %) 1 600 |  | 1 100 | 600 | 100 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Mission.  Note de lecture : Sans effort sur la densification en renouvellement ou en extension, le besoin en renouvellement supplémentaire est de 4 500 ha/an ; en augmentant la densité en extension de 100 %(x2) et celle en renouvellement de 10 %(x1,1), le besoin est de 1 000 ha/an.
+- **Source** : Mission. Note de lecture : Sans effort sur la densification en renouvellement ou en extension, le besoin en renouvellement supplémentaire est de 4 500 ha/an ; en augmentant la densité en extension de 100 %(x2) et celle en renouvellement de 10 %(x1,1), le besoin est de 1 000 ha/an.
+<!-- /tableau -->
 
 <!-- p. 138 -->
 <!-- entete-page: 26 Annexe II -->
-<!-- pied-page: - 26 - -->
 
 ##### 4.1.2. Calcul du déficit lié aux opérations en renouvellement urbain
 
@@ -4457,7 +4330,7 @@ Sur la base des bilans des lauréats du fonds friches et de la mesure recyclage 
 Tableau 11 : Déficit moyen par hectare des opérations en renouvellement, selon différentes
 
 <!-- tableau id=p138-t189 pages=138 -->
-sources de données
+- **Titre** : sources de données
 
 | Source | Déficit moyen par hectare › (en € / ha) |
 | --- | --- |
@@ -4465,9 +4338,9 @@ sources de données
 | › Cerema - Remise en état du foncier | 1 132 429 € |
 | ›› Cerema - Projets d'aménagement | 595 161 € |
 | › Moyenne | 757 487 € |
-<!-- /tableau -->
 
-Source : Cerema, Ademe.
+- **Source** : Cerema, Ademe.
+<!-- /tableau -->
 
 ##### 4.1.3. Résultat des simulations : le coût de l’effort de renouvellement urbain supplémentaire pour respecter le jalon intermédiaire de 2031 dépend de la densification des opérations en renouvellement et en extension
 
@@ -4481,10 +4354,9 @@ En conservant un facteur de densification de l’extension de deux, et en augmen
 
 <!-- p. 139 -->
 <!-- entete-page: Annexe II 27 -->
-<!-- pied-page: - 27 - -->
 
 <!-- tableau id=p139-t100 pages=139 -->
-Tableau 12 : Effort financier annuel induit par le renouvellement urbain supplémentaire nécessaire pour atteindre les objectifs intermédiaires du ZAN (en M€)
+- **Titre** : Tableau 12 : Effort financier annuel induit par le renouvellement urbain supplémentaire nécessaire pour atteindre les objectifs intermédiaires du ZAN (en M€)
 
 | Effort de densification en renouvellement | Effort de densification en extension › × 1 (+0 %) | Effort de densification en extension › × 1,25 (+25 %) | Effort de densification en extension › × 1,5 (+50 %) | Effort de densification en extension › × 1,75 (+75 %) | Effort de densification en extension › × 2 (+100 %) | Effort de densification en extension › × 2,25 (+125 %) | Effort de densification en extension › × 2,5 (+150 %) | Effort de densification en extension › × 2,75 (+175 %) | Effort de densification en extension › × 3 (+200 %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4499,9 +4371,9 @@ Tableau 12 : Effort financier annuel induit par le renouvellement urbain supplé
 | × 1,16 (+16 %) | 1 636 | 1 254 | 873 | 492 | 110 | 0 | 0 | 0 | 0 |
 | × 1,18 (+18 %) | 1 411 | 1 030 | 649 | 267 | 0 | 0 | 0 | 0 | 0 |
 | × 1,2 (+20 %) | 1 187 | 806 | 424 | 43 | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Mission. Note de lecture : Sans effort sur la densification en renouvellement ou en extension, le besoin en renouvellement supplémentaire induit un surcoût annuel estimé de 3 430 M€ ; en augmentant la densité en extension de 100 %(x2) et celle en renouvellement de 10 %(x1,1), le surcoût annuel estimé est de 783 M€.
+- **Source** : Mission. Note de lecture : Sans effort sur la densification en renouvellement ou en extension, le besoin en renouvellement supplémentaire induit un surcoût annuel estimé de 3 430 M€ ; en augmentant la densité en extension de 100 %(x2) et celle en renouvellement de 10 %(x1,1), le surcoût annuel estimé est de 783 M€.
+<!-- /tableau -->
 
 #### 4.2. Afin de calibrer le fonds de soutien à destination des opérations en renouvellement urbain, la mission propose un taux de soutien de 25 % du déficit de ces opérations
 
@@ -4521,7 +4393,6 @@ Compte tenu de l’effet de levier actuel de la mesure « recyclage foncier » d
 
 <!-- p. 140 -->
 <!-- entete-page: 28 Annexe II -->
-<!-- pied-page: - 28 - -->
 
 ##### 4.2.2. Résultat des simulations : le calibrage du fonds de soutien à la sobriété foncière dépend également de la densification des opérations en renouvellement et en extension
 
@@ -4532,7 +4403,7 @@ En faisant varier la densification (cf. 4.1.1), il est possible de visualiser le
 - un scénario intermédiaire de multiplication par deux de la densité en extension et d’augmentation de 10 % de la densité en renouvellement porte le montant nécessaire à 196 M€ par an.
 
 <!-- tableau id=p140-t251 pages=140 -->
-Tableau 13 : Calibrage annuel du fonds de soutien à la sobriété foncière (en M€)
+- **Titre** : Tableau 13 : Calibrage annuel du fonds de soutien à la sobriété foncière (en M€)
 
 |  |  | Effort de densification en extension › × 𝟏𝟏 (+𝟎𝟎 %) | Effort de densification en extension › × 𝟏𝟏, 𝟐𝟐𝟐𝟐 (+𝟐𝟐𝟐𝟐 %) | Effort de densification en extension › × 𝟏𝟏, 𝟓𝟓 (+𝟓𝟓𝟓𝟓 %) | Effort de densification en extension › × 𝟏𝟏, 𝟕𝟕𝟕𝟕 (+𝟕𝟕𝟕𝟕 %) | Effort de densification en extension › × 𝟐𝟐 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟐𝟐𝟐𝟐 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟓𝟓 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟐𝟐, 𝟕𝟕𝟕𝟕 (+𝟏𝟏𝟏𝟏𝟏𝟏 %) | Effort de densification en extension › × 𝟑𝟑 (+𝟐𝟐𝟐𝟐𝟐𝟐 %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4547,9 +4418,9 @@ Tableau 13 : Calibrage annuel du fonds de soutien à la sobriété foncière (en
 |  | × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) | 409 | 314 | 218 | 123 | 28 | 0 | 0 | 0 | 0 |
 |  | × 𝟏𝟏, 𝟏𝟏𝟏𝟏 (+𝟏𝟏𝟏𝟏 %) | 353 | 258 | 162 | 67 | 0 | 0 | 0 | 0 | 0 |
 | › | × 𝟏𝟏, 𝟐𝟐 (+𝟐𝟐𝟐𝟐 %) | 297 | 201 | 106 | 11 | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Mission. Note de lecture : Sans effort sur la densification en renouvellement ou en extension, le fonds de soutien à la sobriété foncière devrait prendre en charge 858 M€ par an ; en augmentant la densité en extension de 100 % (x2) et celle en renouvellement de 10 % (x1,1), le surcoût annuel estimé est de 783 M€.
+- **Source** : Mission. Note de lecture : Sans effort sur la densification en renouvellement ou en extension, le fonds de soutien à la sobriété foncière devrait prendre en charge 858 M€ par an ; en augmentant la densité en extension de 100 % (x2) et celle en renouvellement de 10 % (x1,1), le surcoût annuel estimé est de 783 M€.
+<!-- /tableau -->
 
 <!-- p. 141 -->
 
@@ -4584,7 +4455,6 @@ Source : Mission. Note de lecture : Sans effort sur la densification en renouvel
 
 <!-- p. 145 -->
 <!-- entete-page: 1 Annexe III -->
-<!-- pied-page: - 1 - -->
 
 ### 1. Les concours financiers de l’État aux collectivités et en particulier les dotations de soutien à l’investissement ne sont jamais conditionnés au respect de la trajectoire de sobriété foncière
 
@@ -4605,7 +4475,6 @@ Les concours de l’État en faveur des collectivités territoriales (65,9 Md€
 
 <!-- p. 146 -->
 <!-- entete-page: Tableau 1 : Concours de l’État en faveur des collectivités territoriales – autorisations d’engagement votées en loi de finances initiale pour 2024 (en Md€) Annexe III 2 -->
-<!-- pied-page: - 2 - -->
 
 <!-- tableau id=p146-t101 pages=146 -->
 | Catégorie | Nom | AE 2024 (en Md€) | Part dans le total (en %) |
@@ -4632,9 +4501,9 @@ Les concours de l’État en faveur des collectivités territoriales (65,9 Md€
 | ›› Fonds vert |  | 2,5 | 4 % |
 | ›› Autres concours financiers |  | 5,0 | 8 % |
 | Total |  | 65,9 | 100 % |
-<!-- /tableau -->
 
-Source : Direction générale des collectivités locales (DGCL), Les collectivités locales en chiffres, 2024.
+- **Source** : Direction générale des collectivités locales (DGCL), Les collectivités locales en chiffres, 2024.
+<!-- /tableau -->
 
 #### 1.1. La DGF comprend une part calculée sur la longueur de voirie (2 % de l’enveloppe totale), qui est cependant cohérente avec le poids des dépenses de voiries dans les dépenses de fonctionnement des collectivités
 
@@ -4642,7 +4511,6 @@ Les concours financiers de l’État aux collectivités - qui ont pour objectif 
 
 <!-- p. 147 -->
 <!-- entete-page: 3 Annexe III -->
-<!-- pied-page: - 3 - -->
 
 Ainsi, environ 2 % de l’enveloppe totale de la DGF est répartie au prorata de la longueur de la voirie (cf. encadré 1). Cette proportion est cohérente avec la part des dépenses liées à l’entretien des routes et des voiries dans les dépenses de fonctionnement des communes (2 %1) et des départements (3 %2).
 
@@ -4672,7 +4540,6 @@ Depuis 2024, une partie des dotations de soutien à l’investissement doit êtr
 
 <!-- p. 148 -->
 <!-- entete-page: Annexe III 4 -->
-<!-- pied-page: - 4 - -->
 
 L’instruction relative aux règles d’emploi des dotations de soutien à l’investissement des collectivités territoriales en 2024 incite en particulier à prioriser :
 
@@ -4698,8 +4565,9 @@ En cumul sur cinq ans, respectivement 1,6 Md€ d’AE et 0,8 Md€ de CP ont é
 
 Entre 2024 et 2025, l’enveloppe globale du fonds vert a été divisée par 2,3, passant de 2,5 Md€ à 1,1 Md€. La mesure « recyclage foncier » du fonds vert a quant à elle diminué de 35 % en AE et en CP.
 
-<!-- tableau id=p148-t549 pages=148 unite="(en M€)" -->
-Tableau 2 : Evolution des crédits affectés au recyclage des friches sur la période 2021-2025
+<!-- tableau id=p148-t549 pages=148 -->
+- **Titre** : Tableau 2 : Evolution des crédits affectés au recyclage des friches sur la période 2021-2025
+- **Unité** : (en M€)
 
 | Programme | Exécution › 2021 › AE | Exécution › 2021 › CP | Exécution › 2022 › AE | Exécution › 2022 › CP | Exécution › 2023 › AE | Exécution › 2023 › CP | Exécution › 2024 › AE | Exécution › 2024 › CP | Program-mation 2025 › AE | Program-mation 2025 › CP | Evolution › 2021-2025 › AE | Evolution › 2021-2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4713,13 +4581,12 @@ Tableau 2 : Evolution des crédits affectés au recyclage des friches sur la pé
 |  |  |  |  |  |  |  |  |  |  |  | -33 % | \+130 |
 | Total | 301 | 73 | 379 | 138 | 367 | 147 | 323 | 256 | 202 | 168 |  |  |
 |  |  |  |  |  |  |  |  |  |  |  |  | % |
-<!-- /tableau -->
 
-Source : Direction du budget.
+- **Source** : Direction du budget.
+<!-- /tableau -->
 
 <!-- p. 149 -->
 <!-- entete-page: 5 Annexe III -->
-<!-- pied-page: - 5 - -->
 
 ##### 1.3.2. La dotation de soutien aux communes pour les aménités rurales contribue à la protection des aires protégées (110 M€ en 2025)
 
@@ -4751,7 +4618,6 @@ Un encadrement systématique de la valeur de la propriété privée se heurte ce
 
 <!-- p. 150 -->
 <!-- entete-page: Annexe III 6 -->
-<!-- pied-page: - 6 - -->
 
 Cette fiscalisation existe déjà sur les cessions de terrains nus rendus constructibles (cf. annexe I). Il n’existe par contre pas de dispositif particulier concernant les hausses de valeurs foncières ou immobilière (exonération des plus-values de cession pour les résidences principales) consécutives à un investissement public en zone urbaine constituée. Cette piste n’a cependant pas été approfondie par la mission.
 
@@ -4782,7 +4648,6 @@ L’article 3 du projet de loi relatif au développement de l'offre de logements
 
 <!-- p. 151 -->
 <!-- entete-page: 7 Annexe III -->
-<!-- pied-page: - 7 - -->
 
 L’objectif de cette mesure est de sécuriser l’usage du droit de préemption dans le cadre d’une contestation de prix jugés excessifs, et ce, indépendamment de la définition d’une opération ou d’une action d’aménagement par le titulaire de ce droit.
 
@@ -4818,7 +4683,6 @@ Actuellement, le délai de droit commun pour exercer le droit de préemption dan
 
 <!-- p. 152 -->
 <!-- entete-page: Annexe III 8 -->
-<!-- pied-page: - 8 - -->
 
 L’article 3 du projet de loi relatif au développement de l'offre de logements abordables, dit « Kasbarian », proposait de prolonger la durée de validité des ZAD de six ans à dix ans. Cet allongement a pour objectif de ne pas recréer une référence de prix au bout de six ans, mais seulement au bout de dix ans, ce qui serait cohérent avec l’allongement de la durée des opérations d’aménagement en renouvellement urbain.
 
@@ -4850,7 +4714,6 @@ Source : Direction nationale d’interventions domaniales (DNID), Rapport d’ac
 
 <!-- p. 153 -->
 <!-- entete-page: 9 Annexe III -->
-<!-- pied-page: - 9 - -->
 
 #### 2.4. Les communes et leurs groupements n’ont pas la possibilité de prendre des participations dans des foncières qui permettraient le portage de long terme de leur foncier
 
@@ -4882,7 +4745,6 @@ Dans le cas d’un dépassement du PLD, le propriétaire devait verser à la com
 
 <!-- p. 154 -->
 <!-- entete-page: Annexe III 10 -->
-<!-- pied-page: - 10 - -->
 
 La possibilité de créer un PLD a été abrogée en 2000 par la loi dite SRU14. La loi de finances pour 2010 a ensuite acté sa mise en extinction progressive, avec une suppression définitive au 31 décembre 2014.
 
@@ -4910,7 +4772,6 @@ Il convient également par ailleurs d’interdire les densités maximales dans l
 
 <!-- p. 155 -->
 <!-- entete-page: 11 Annexe III -->
-<!-- pied-page: - 11 - -->
 
 #### 2.6. Le principe de « pollueur-payeur » est difficilement applicable
 
@@ -4944,7 +4805,6 @@ Lors de la défaillance de l’entreprise, des obligations incombent aux mandata
 
 <!-- p. 156 -->
 <!-- entete-page: Annexe III 12 -->
-<!-- pied-page: - 12 - -->
 
 Les textes actuels ne permettent que difficilement d’engager la responsabilité de la maison mère, en raison notamment de l’exigence de démontrer une faute caractérisée de cette dernière (article L. 512-17 du code de l’environnement).
 
@@ -4991,7 +4851,6 @@ Une simplification des conditions de mise en responsabilité de la maison-mère 
 
 <!-- p. 161 -->
 <!-- entete-page: Annexe IV 1 -->
-<!-- pied-page: - 1 - -->
 
 Le rapport conjoint de l’IGEDD et de l’IGF relatif à l’ingénierie territoriale1 la définit comme « un ensemble de compétences d’expertise et d’accompagnement que les collectivités territoriales mobilisent pour concevoir, définir et mettre en œuvre leurs stratégies territoriales et leurs projets ». Ce même rapport distingue trois phases couvertes par l’ingénierie territoriale :
 
@@ -5024,7 +4883,6 @@ L’article 191 de la loi Climat et résilience2, qui établit les objectifs pro
 
 <!-- p. 162 -->
 <!-- entete-page: 2 Annexe IV -->
-<!-- pied-page: - 2 - -->
 
 - le schéma directeur de la région Île-de-France (SDRIF) (article L. 123-1 du code de l’urbanisme) ; la loi ne fixe pas d’objectif intermédiaire chiffré de réduction de la consommation d’ENAF à horizon 2031 ;
 - le plan d’aménagement et de développement durable de la Corse (PADDUC) (article L. 4424-9 du CGCT) ; la loi ne fixe pas d’objectif intermédiaire chiffré de réduction de la consommation d’ENAF à horizon 2031 ; le PADDUC n’est pas étudié dans la suite de l’annexe ;
@@ -5048,7 +4906,6 @@ couvertes par un SRADDET. Le plafond hors PENE de consommation pour ces dernièr
 
 <!-- p. 163 -->
 <!-- entete-page: Graphique 1 : Calendrier de mise à jour des schémas de planification prévu par la loi Annexe IV 3 -->
-<!-- pied-page: - 3 - -->
 
 Source : Article 194 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets (dite « Loi Climat et résilience ») modifié par la loi n° 2021-630 du 20 juillet 2023.
 
@@ -5069,7 +4926,6 @@ Source : Article 194 de la loi n° 2021-1104 du 22 août 2021 portant lutte cont
 
 <!-- p. 164 -->
 <!-- entete-page: 4 Graphique 2 : État d’avancement de la planification régionale (hors outre-mer) à fin juin 2025 Annexe IV -->
-<!-- pied-page: - 4 - -->
 
 Source : Mission d’après données DHUP.
 
@@ -5077,7 +4933,6 @@ Certains SRADDET ont développé une méthode d’allocation de l’enveloppe d�
 
 <!-- p. 165 -->
 <!-- entete-page: Annexe IV 5 -->
-<!-- pied-page: - 5 - -->
 
 À titre d’exemple, la région Bretagne, après consultation de la conférence des SCoT (aujourd’hui remplacée par la CRG, cf. supra) a établi une méthode d’allocation reposant sur huit critères pondérés de la manière suivante :
 
@@ -5112,7 +4967,6 @@ Certains SRADDET ont développé une méthode d’allocation de l’enveloppe d�
 
 <!-- p. 166 -->
 <!-- entete-page: 6 Annexe IV -->
-<!-- pied-page: - 6 - -->
 
 ##### 1.1.2. À fin avril 2025, entre 60 % et 70 % des SCoT intègrent ou sont en cours d’intégration de la trajectoire de sobriété foncière
 
@@ -5148,7 +5002,6 @@ Selon la Fédération des SCoT, le travail de révision des schémas a conduit l
 
 <!-- p. 167 -->
 <!-- entete-page: Tableau 1 : État d’avancement de l’intégration de la trajectoire de sobriété foncière dans les SCoT à fin avril 2025 selon l’enquête menée par la Fédération des SCoT Annexe IV 7 -->
-<!-- pied-page: - 7 - -->
 
 <!-- tableau id=p167-t101 pages=167 -->
 | État d'avancement de l'intégration de la trajectoire de sobriété foncière | Nombre de SCoT | Part dans le total des réponses |
@@ -5164,14 +5017,14 @@ Selon la Fédération des SCoT, le travail de révision des schémas a conduit l
 | Pas d'intention d'intégration | 16 | 5 % |
 | Nombre total de SCoT représentés dans les réponses | 303 | 100 % |
 | Nombre total de SCoT | 447 | - |
-<!-- /tableau -->
 
-Source : Fédération des SCoT, « État d’avancement de l’intégration de la trajectoire de sobriété foncière de la loi Climat et Résilience dans les SCoT », 24 avril 2025.
+- **Source** : Fédération des SCoT, « État d’avancement de l’intégration de la trajectoire de sobriété foncière de la loi Climat et Résilience dans les SCoT », 24 avril 2025.
+<!-- /tableau -->
 
 L’ensemble du territoire n’est cependant pas couvert par un SCoT. À fin 2024, 14 % des communes ne sont pas couvertes par un SCoT (approuvé ou en cours de révision/élaboration), représentant 7 % de la population et 22 % du territoire national (cf. Erreur ! Référence non valide pour un signet. et graphique 3) ; ces communes sont majoritairement des communes peu denses, situées le long de la « diagonale du vide » (sauf cas particulier de l’Île-de-France).
 
 <!-- tableau id=p167-t414 pages=167 -->
-Tableau 2 : Couverture des communes par un schéma de cohérence territoriale (SCoT)
+- **Titre** : Tableau 2 : Couverture des communes par un schéma de cohérence territoriale (SCoT)
 
 | Répartition des communes | Nombre de communes | % % communes | Population | % population | Superficie (km²) | % superficie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5181,13 +5034,12 @@ Tableau 2 : Couverture des communes par un schéma de cohérence territoriale (S
 | dont SCoT en élaboration | 4 917 | 14 % | 6 104 246 | 9 % | 89 956 | 14 % |
 | Non couvertes par un SCoT | 4 771 | 14 % | 4 668 258 | 7 % | 141 449 | 22 % |
 | Total | 34 918 | 100 % | 68 604 132 | 100 % | 632 609 | 100 % |
-<!-- /tableau -->
 
-Source : Données SuDocUH au 31 décembre 2024.
+- **Source** : Données SuDocUH au 31 décembre 2024.
+<!-- /tableau -->
 
 <!-- p. 168 -->
 <!-- entete-page: 8 Graphique 3 : Couverture des communes par un schéma de cohérence territoriale (SCoT) au 31 décembre 2024 Annexe IV -->
-<!-- pied-page: - 8 - -->
 
 Source : DHUP, données SuDocUH au 31 décembre 2024.
 
@@ -5203,7 +5055,6 @@ A contrario, d’autres SCoT répartissent cette enveloppe uniformément sur tou
 
 <!-- p. 169 -->
 <!-- entete-page: Annexe IV 9 -->
-<!-- pied-page: - 9 - -->
 
 ##### Selon les interlocuteurs rencontrés par la mission, cette hétérogénéité dans la qualité de la territorialisation du ZAN au niveau des schémas de planification résulte de trois facteurs principaux :
 
@@ -5237,7 +5088,6 @@ La territorialisation des objectifs de sobriété dans les documents d’urbanis
 
 <!-- p. 170 -->
 <!-- entete-page: 10 Annexe IV -->
-<!-- pied-page: - 10 - -->
 
 Au début de février 2025, selon l’enquête menée par la DHUP auprès des services déconcentrés de l’État, en moyenne, sur chaque département, 23 % de l’ensemble des PLU(i) sont en cours de révision pour intégrer le ZAN. La faiblesse de ce taux, mesuré en février 2025, est en partie à relativiser au regard de l’échéance de mise à jour des PLU(i), à savoir février 2028.
 
@@ -5255,7 +5105,6 @@ Source : DHUP ; données SuDocUH au 31 décembre 2024.
 
 <!-- p. 171 -->
 <!-- entete-page: Tableau 3 : Couverture des communes par un plan local d’urbanisme (PLU) ou un PLU intercommunal (PLUi) Annexe IV 11 -->
-<!-- pied-page: - 11 - -->
 
 <!-- tableau id=p171-t101 pages=171 -->
 | Documents opposables | Nombre de communes | % % communes | Population | % population | Superficie (km2) | % superficie |
@@ -5269,9 +5118,9 @@ Source : DHUP ; données SuDocUH au 31 décembre 2024.
 | Sous-total hors règlement national d'urbanisme (RNU) | 26 353 | 75 % | 66 050 396 | 96 % | 491 868 | 78 % |
 | RNU | 8 578 | 25 % | 2 814 723 | 4 % | 141 109 | 22 % |
 | Total | 34 931 | 100 % | 68 865 119 | 100 % | 632 977 | 100 % |
-<!-- /tableau -->
 
-Source : Données SuDocUH au 31 décembre 2024.
+- **Source** : Données SuDocUH au 31 décembre 2024.
+<!-- /tableau -->
 
 Graphique 5 : Communes soumises au règlement national d’urbanisme (RNU)
 
@@ -5281,7 +5130,6 @@ Note de lecture : CC = carte communale ; PLU(i) = plan local d’urbanisme (inte
 
 <!-- p. 172 -->
 <!-- entete-page: 12 Annexe IV -->
-<!-- pied-page: - 12 - -->
 
 #### 1.3. L’offre actuelle d’accompagnement à la planification est rarement ciblée sur les territoires les moins bien dotés en ingénierie stratégique
 
@@ -5316,7 +5164,6 @@ Ce rôle d’appui est renforcé par le déploiement du réseau national « Plan
 
 <!-- p. 173 -->
 <!-- entete-page: Annexe IV 13 -->
-<!-- pied-page: - 13 - -->
 
 - le programme 119 « Concours financiers aux collectivités territoriales et à leurs groupements », dans lequel sont inscrits les crédits liés à l’enveloppe « documents d’urbanisme » de la dotation générale de décentralisation (DGD) ; 25,8 M€ d’AE et de CP ont été ouverts en loi de finances pour 202517 ;
 
@@ -5340,7 +5187,6 @@ Le groupe de la Caisse des dépôts et consignations appuie également les colle
 
 <!-- p. 174 -->
 <!-- entete-page: 14 Annexe IV -->
-<!-- pied-page: - 14 - -->
 
 ##### 1.3.3. Au nombre de 50 à fin 2024, les agences d’urbanisme, constituées sous forme associative sont principalement implantées dans les grandes agglomérations
 
@@ -5370,7 +5216,6 @@ Le budget de l’État, via le programme 135 « urbanisme, territoires et améli
 
 <!-- p. 175 -->
 <!-- entete-page: Graphique 6 : Couverture territoriale des agences d’urbanisme en 2024 Annexe IV 15 -->
-<!-- pied-page: - 15 - -->
 
 Source : Rapport d’activité de la Fédération nationale des agences d’urbanisme, mars 2025.
 
@@ -5386,7 +5231,6 @@ Ils sont à la disposition des collectivités et des administrations publiques q
 
 <!-- p. 176 -->
 <!-- entete-page: 16 Graphique 7 : Couverture territoriale des CAUE en 2025 Annexe IV -->
-<!-- pied-page: - 16 - -->
 
 Source : Fédération nationale des CAUE (FNCAUE).
 
@@ -5398,7 +5242,6 @@ La stratégie d’intervention des CAUE est basée sur un plan d’actions annue
 
 <!-- p. 177 -->
 <!-- entete-page: Annexe IV 17 -->
-<!-- pied-page: - 17 - -->
 
 Depuis 2012, les CAUE sont principalement22 financés par une part de la fraction départementale de la taxe d’aménagement (TAM) : la redevance d’archéologie préventive (qui s’applique à tout projet d’aménagement dès lors que les travaux projetés portent atteinte au sous-sol).
 
@@ -5436,7 +5279,6 @@ Le PNR peut se voir déléguer par le département son droit de préemption dans
 
 <!-- p. 178 -->
 <!-- entete-page: 18 Graphique 8 : Couverture territoriale des PNR en 2025 Annexe IV -->
-<!-- pied-page: - 18 - -->
 
 Source : Fédération des parc naturels régionaux (FPNR).
 
@@ -5452,7 +5294,6 @@ Ce constat, réalisé par le rapport d’information sénatorial sur l’ingéni
 
 <!-- p. 179 -->
 <!-- entete-page: Annexe IV 19 -->
-<!-- pied-page: - 19 - -->
 
 Selon le rapport de l’IGEDD et de l’IGF relatif à l’ingénierie territoriale précité, le recours aux bureaux d’études privés est croissant avec la taille des collectivités territoriales jusqu’à 200 000 habitants : 44 % des collectivités de moins de 2 000 habitants y recourent, contre 89 % pour les collectivités entre 50 000 et 200 000 habitants. En revanche, seules 49 % des collectivités de plus de 200 000 habitants y font appel, ce qui peut s’expliquer par le plus fort recours aux services internes de la commune.
 
@@ -5476,7 +5317,6 @@ Ce rythme de consommation relève toutefois davantage de choix urbanistiques que
 
 <!-- p. 180 -->
 <!-- entete-page: 20 Graphique 9 : Évolution de la consommation annuelle d’ENAF sur le territoire hexagonal entre 2009 et 2023 (en ha), par niveau de densité Insee Annexe IV -->
-<!-- pied-page: - 20 - -->
 
 30 000
 
@@ -5540,7 +5380,6 @@ Les établissements publics fonciers accompagnent les collectivités locales dan
 
 <!-- p. 181 -->
 <!-- entete-page: Annexe IV 21 -->
-<!-- pied-page: - 21 - -->
 
 Ces établissements ont pour mission principale d’intervenir en amont des projets d’aménagement, en procédant à des acquisitions foncières stratégiques dans une logique de portage temporaire (généralement cinq à dix ans). Ils permettent ainsi aux collectivités de sécuriser la maîtrise foncière des terrains nécessaires à la mise en œuvre de projets d’habitat, de renouvellement urbain, de développement économique ou de préservation des espaces naturels et agricoles. Les EPF d’État et locaux interviennent à la demande des collectivités et dans le cadre de conventions opérationnelles.
 
@@ -5562,7 +5401,6 @@ La couverture de la France métropolitaine par les établissements publics fonci
 
 <!-- p. 182 -->
 <!-- entete-page: 22 Graphique 10 : Cartographie de la couverture des EPFE et des EPFL (octobre 2024) Annexe IV -->
-<!-- pied-page: - 22 - -->
 
 Source : DHUP.
 
@@ -5576,7 +5414,6 @@ La loi Climat et résilience n’introduit pas de notion de compensation, à l�
 
 <!-- p. 183 -->
 <!-- entete-page: Annexe IV 23 -->
-<!-- pied-page: - 23 - -->
 
 La planification de la trajectoire de sobriété foncière à l’échelle territoriale répond à une logique distincte de celle des régimes de compensation écologique. Cette dernière, introduite par la loi dite « Biodiversité » de 201626 s’apprécie à l’échelle du projet, sans exigence de localisation sur le même territoire ni de surface équivalente – dès lors que l’action en faveur de la biodiversité génère un gain au moins équivalent à la perte résiduelle.
 
@@ -5608,7 +5445,6 @@ Un renforcement de l’accompagnement en ingénierie stratégique (planification
 
 <!-- p. 184 -->
 <!-- entete-page: 24 Annexe IV -->
-<!-- pied-page: - 24 - -->
 
 En première approche, c’est donc aux collectivités du bloc communal, et à leurs structures rattachées (agences d’urbanisme, entreprises publiques locales), d’assurer la prise en compte et la mise en œuvre de la sobriété foncière comme des autres politiques publiques dont elles assurent la compétence. Cela n’enlève en rien la nécessité pour l’Etat de préciser le cadre réglementaire et technique de la sobriété foncière et d’en coordonner la traduction pédagogique à tous les acteurs pour en faciliter son appréhension et sa mise en œuvre par les acteurs.
 
@@ -5640,7 +5476,6 @@ Ce renforcement ciblé et ponctuel pourrait se matérialiser par la création da
 
 <!-- p. 185 -->
 <!-- entete-page: Annexe IV 25 -->
-<!-- pied-page: - 25 - -->
 
 La direction de l’habitat, de l’urbanisme et des paysages (DHUP) pourrait également renforcer le pilotage national, l’animation et la coordination d’un programme d’actions de sensibilisation, de formation et de valorisation de la sobriété foncière et des objectifs de la loi ZAN. Ce programme devrait cibler les élus, les techniciens, et potentiellement le grand public. Il s’appuierait sur les réseaux territoriaux existants et pourrait prendre la forme de kits pédagogiques sur les volets réglementaires et techniques, portés et diffusés par ces réseaux, sur le modèle des fascicules de la DGALN édités au moment de la loi Climat et résilience.
 
@@ -5721,7 +5556,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 193 -->
 <!-- entete-page: 1 Annexe V -->
-<!-- pied-page: - 1 - -->
 
 ### 1. Cabinets ministériels
 
@@ -5767,7 +5601,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 194 -->
 <!-- entete-page: Annexe V 2 -->
-<!-- pied-page: - 2 - -->
 
 ### 2. Administrations centrales
 
@@ -5827,7 +5660,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 195 -->
 <!-- entete-page: 3 Annexe V -->
-<!-- pied-page: - 3 - -->
 
 - M. Mathieu Valdenaire, chef de bureau environnement, biodiversité et adaptation au changement climatique ;
 
@@ -5889,7 +5721,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 196 -->
 <!-- entete-page: Annexe V 4 -->
-<!-- pied-page: - 4 - -->
 
 ##### 2.2.2. Commissariat général au développement durable (CGDD)
 
@@ -5949,7 +5780,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 197 -->
 <!-- entete-page: 5 Annexe V -->
-<!-- pied-page: - 5 - -->
 
 #### 4.3. Agence nationale de la cohésion des territoires (ANCT)
 
@@ -6005,7 +5835,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 198 -->
 <!-- entete-page: Annexe V 6 -->
-<!-- pied-page: - 6 - -->
 
 ##### 4.5.4. EPF de Nouvelle-Aquitaine
 
@@ -6059,7 +5888,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 199 -->
 <!-- entete-page: 7 Annexe V -->
-<!-- pied-page: - 7 - -->
 
 #### 5.5. Citallios
 
@@ -6113,7 +5941,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 200 -->
 <!-- entete-page: Annexe V 8 -->
-<!-- pied-page: - 8 - -->
 
 #### 6.7. Fédération nationale des conseils d'architecture, d'urbanisme et de l'environnement
 
@@ -6165,7 +5992,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 201 -->
 <!-- entete-page: 9 Annexe V -->
-<!-- pied-page: - 9 - -->
 
 #### 8.4. France urbaine
 
@@ -6227,7 +6053,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 202 -->
 <!-- entete-page: Annexe V 10 -->
-<!-- pied-page: - 10 - -->
 
 ### 9. Chercheurs, associations et think tanks
 
@@ -6279,7 +6104,6 @@ Ce dispositif pourra s’articuler avec le réseau « Planif Territoires », suc
 
 <!-- p. 205 -->
 <!-- entete-page: Pièce jointe -->
-<!-- pied-page: - 1 - -->
 
 # GOUVERNEMENT
 
@@ -6309,7 +6133,6 @@ L'article 9 de la loi du 20 juillet 2023 prévoit la remise d'un rapport du Gouv
 
 <!-- p. 206 -->
 <!-- entete-page: Pièce jointe -->
-<!-- pied-page: - 2 - -->
 
 ##### S'agissant de la fiscalité, ce travail doit permettre d'objectiver le caractère potentiellement << artificialisant » de certains impôts existant et d'identifier en conséquence les leviers à activer
 
@@ -6331,7 +6154,6 @@ nationale sur l'articulation des politiques publiques ayant un impact sur l'arti
 
 <!-- p. 207 -->
 <!-- entete-page: Pièce jointe -->
-<!-- pied-page: - 3 - -->
 
 #### Annexe : bibliographie
 

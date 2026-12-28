@@ -152,10 +152,8 @@ Enfin, l’architecture comptable de la mission est stable depuis 2011. Aujourd�
 
 ### 1.1 La programmation initiale
 
-###### Tableau n° 1 : Présentation budgétaire en M€
-
 <!-- tableau id=p010-t292 pages=10 -->
-Tableau n° 1 : Présentation budgétaire en M€
+- **Titre** : Tableau n° 1 : Présentation budgétaire en M€
 
 | Intitulé du programme | + | AE | CP | Part de la mission |
 | --- | --- | --- | --- | --- |
@@ -202,10 +200,8 @@ La mission a bénéficié de trois mouvements de crédits supplémentaires pour 
 <!-- p. 13 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
-###### Tableau n° 2 : Mouvements de crédits budgétaires supplémentaires à ceux ouverts en LFI 2018 en M€
-
 <!-- tableau id=p013-t217 pages=13 -->
-Tableau n° 2 :  Mouvements de crédits budgétaires supplémentaires à ceux ouverts en LFI 2018 en M€
+- **Titre** : Tableau n° 2 :  Mouvements de crédits budgétaires supplémentaires à ceux ouverts en LFI 2018 en M€
 
 |  |  | Programme |  | Programm |  | Programm |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -215,9 +211,9 @@ Tableau n° 2 :  Mouvements de crédits budgétaires supplémentaires à ceux ou
 | Fonds de concours | 0,00 | 0,00 | 0,06 | 0,06 | 0,00 | 0,00 | 0,06 | 0,06 |
 | Attributions de produits | 0,00 | 0,00 | 0,00 | 0,00 | 0,12 | 0,12 | 0,12 | 0,12 |
 | Total autres mouvements de crédits | 1,89 | 1,89 | 0,11 | 1,14 | 0,22 | 0,22 | 2,22 | 3,25 |
-<!-- /tableau -->
 
-Source : DAF du ministère des armées et DSAF-PM
+- **Source** : DAF du ministère des armées et DSAF-PM
+<!-- /tableau -->
 
 Les programmes ont fait l’objet d’une mesure de mise en réserve initiale de 72,4 M€8, dont 65% ont été dégelés (46,9 M€, portant essentiellement sur le programme 169), 31% ont été annulés et 4% (2,98 M€ correspondant à l’intégralité de la mise en réserve initiale sur le programme 158) ont été reportés en 2019. La mission se caractérise par des crédits essentiellement affectés à des dépenses de guichet ou des dépenses à caractère obligatoire, ce qui rend très artificiel la mise en réserve des crédits et entraine systématiquement le dégel d’une part importante de celle-ci.
 
@@ -357,10 +353,8 @@ Ce programme assure le financement des trois dispositifs d’intervention suivan
 
 ‐ les deux autres concernent les indemnisations dont le paiement est assuré par l’ONAC-VG avec le versement aux orphelins des victimes de l’antisémitisme et de la barbarie, soit d’un capital soit de rentes viagères.
 
-###### Tableau n° 4 : Présentation des trois dispositifs d’intervention du programme 158
-
 <!-- tableau id=p022-t340 pages=22 -->
-Tableau n° 4 :  Présentation des trois dispositifs d’intervention du programme 158
+- **Titre** : Tableau n° 4 :  Présentation des trois dispositifs d’intervention du programme 158
 
 | objet | Base juridique | Montant des paiements 2018 en M€ | Modalité d’indemnisation |
 | --- | --- | --- | --- |
@@ -370,9 +364,9 @@ Tableau n° 4 :  Présentation des trois dispositifs d’intervention du program
 | de persécutions antisémites | n°2000-657 | 0,22 | capital |
 | Indemnisation des orphelins victimes de | Décret | 50,23 | rente |
 | barbaries | n°2004-751 | 0,88 | capital |
-<!-- /tableau -->
 
-Source : ONAC-VG
+- **Source** : ONAC-VG
+<!-- /tableau -->
 
 Depuis 2008, ces trois dispositifs ont représenté une indemnisation cumulée de 1,13 Md€. Pour l’indemnisation des orphelins, les bénéficiaires privilégient manifestement la rente viagère au capital.
 
@@ -494,17 +488,15 @@ Le dispositif a fait l’objet de deux revalorisations en 2018 :
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Les revalorisations du point d’indice PMI par l’arrêté du 9 novembre 2018
-
 <!-- tableau id=p030-t218 pages=30 -->
-Tableau n° 7 :  Les revalorisations du point d’indice PMI par l’arrêté du 9 novembre 2018
+- **Titre** : Tableau n° 7 :  Les revalorisations du point d’indice PMI par l’arrêté du 9 novembre 2018
 
 |  | Revalorisation du point d’indice › PMI | Jusqu’au 31 décembre 2016 | 1er janvier 2017 | 1er avril 2017 |
 | --- | --- | --- | --- | --- |
 | Valeur du point d’indice PMI |  | 14,40€ | 14,42€ | 14,45€ |
-<!-- /tableau -->
 
-Source : journal officiel
+- **Source** : journal officiel
+<!-- /tableau -->
 
 Trois dispositifs d’indemnisation sont rattachés à la pension militaire d’invalidité :
 
@@ -525,19 +517,17 @@ Le montant des crédits budgétaires au profit de la retraite du combattant est 
 
 Sous l’effet de ces mesures, la retraite du combattant a été ainsi revalorisée trois fois au titre de l’année 2017.
 
-###### Tableau n° 8 : Revalorisation du capital annuel de la retraiteµ du combattant par l’arrêté du 9 novembre 2018
-
 <!-- tableau id=p031-t256 pages=31 -->
-Tableau n° 8 :  Revalorisation du capital annuel de la retraiteµ du combattant par l’arrêté du 9 novembre 2018
+- **Titre** : Tableau n° 8 :  Revalorisation du capital annuel de la retraiteµ du combattant par l’arrêté du 9 novembre 2018
 
 | Revalorisation de la retraite du combattant | Jusqu’au 31 décembre 2016 | 1er janvier 2017 | 1er avril 2017 | 1er septembre 2017 |
 | --- | --- | --- | --- | --- |
 | Nombre de points d’indice | 50 | 50 | 50 | 52 |
 | Valeur du point d’indice PMI | 14,40 | 14,42 | 14,45 | 14,45 |
 | Montant annuel en € | 720 | 721 | 722,5 | 751,4 |
-<!-- /tableau -->
 
-Source : journal officiel
+- **Source** : journal officiel
+<!-- /tableau -->
 
 Le dernier ajustement intervenu en novembre 2018 fait passer le montant annuel de 748,8 € à 751,4 € annuel. Ce rattrapage de la revalorisation rétroactive s’élèverait entre 2,4 et 2,6 M€ pour la seule année 2018. À l’avenir, pour les rattrapages de points d’indice, la Cour suggère d’envisager une date unique de revalorisation du point PMI, ce qui facilitera le processus de traitement de ces mesures nouvelles. La direction du budget « partage pleinement ce constat » d’autant plus que le « mode de revalorisation actuel « à la date de l’évolution », qui donne lieu à des actualisations avec un impact rétroactif et sur la base de données provisoires sujettes à des révisions, limite la qualité de la budgétisation et complexifie le suivi de la gestion sur le programme 169 ».
 
@@ -622,10 +612,8 @@ Les dépenses fiscales de la mission anciens combattants sont détaillées par m
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Les dépenses fiscales de la mission en M€
-
 <!-- tableau id=p036-t206 pages=36 -->
-Tableau n° 9 : Les dépenses fiscales de la mission en M€
+- **Titre** : Tableau n° 9 : Les dépenses fiscales de la mission en M€
 
 | Libellé de la mesure | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -703,10 +691,8 @@ La mission anciens combattants s’adosse sur trois opérateurs pour remplir sa 
 
 Les opérateurs ne bénéficient d’aucune taxe affectée et l’essentiel des financements proviennent des subventions versées par l’État comme l’indique le tableau n°10 :
 
-###### Tableau n° 10 : Ventilation des recettes des opérateurs dans leur budget initial 2018
-
 <!-- tableau id=p041-t598 pages=41 -->
-Tableau n° 10 :  Ventilation des recettes des opérateurs dans leur budget initial 2018
+- **Titre** : Tableau n° 10 :  Ventilation des recettes des opérateurs dans leur budget initial 2018
 
 | recettes en M€ | ONAC-VG | INI | CNCCL |
 | --- | --- | --- | --- |
@@ -714,9 +700,9 @@ Tableau n° 10 :  Ventilation des recettes des opérateurs dans leur budget init
 | › Autres ressources d'État | 37% | 36% | 0% |
 | ›› Autres ressources publiques | 1% | 0% | 0% |
 | › Recettes propres | 5% | 30% | 16% |
-<!-- /tableau -->
 
-Source : jaune budgétaire « opérateur de l’État » - PLF 2019
+- **Source** : jaune budgétaire « opérateur de l’État » - PLF 2019
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -725,10 +711,8 @@ Le montant global de la subvention pour charges de service public (SCSP) en 2018
 
 La répartition des dépenses des trois opérateurs montre la place très importante de la masse salariale de leurs personnels :
 
-###### Tableau n° 11 : Ventilation des recettes des opérateurs dans leur budget initial 2018
-
 <!-- tableau id=p042-t383 pages=42 -->
-Tableau n° 11 :  Ventilation des recettes des opérateurs dans leur budget initial 2018
+- **Titre** : Tableau n° 11 :  Ventilation des recettes des opérateurs dans leur budget initial 2018
 
 | recettes en M€ | ONAC‐VG | INI | CNCCL |
 | --- | --- | --- | --- |
@@ -736,9 +720,9 @@ Tableau n° 11 :  Ventilation des recettes des opérateurs dans leur budget init
 | › Fonctionnement | 20% | 21% | 47% |
 | › Intervention | 28% | 0% | 0% |
 | › Investissement | 2% | 8% | 13% |
-<!-- /tableau -->
 
-Source : jaune budgétaire « opérateur de l’État » - PLF 2019
+- **Source** : jaune budgétaire « opérateur de l’État » - PLF 2019
+<!-- /tableau -->
 
 En 2018, les emplois réalisés pour les trois opérateurs sont de 1327 ETPT pour un plafond d’emploi équivalent. En neutralisant la mesure de périmètre avec le transfert des ETPT du SCR, le plafond d’emploi des opérateurs de la mission est en baisse conformément à la trajectoire définie par la loi n°201-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022 et les trois opérateurs respectent leur schéma d’emploi en exécution.
 
@@ -749,10 +733,8 @@ Les effectifs et la masse salariale associée figurent dans le tableau ci-après
 <!-- p. 43 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
-###### Tableau n° 12 : Effectif et masse salariale des opérateurs - exécution 2018
-
 <!-- tableau id=p043-t217 pages=43 -->
-Tableau n° 12 :  Effectif et masse salariale des opérateurs - exécution 2018
+- **Titre** : Tableau n° 12 :  Effectif et masse salariale des opérateurs - exécution 2018
 
 | Exécution 2018 | Effectif total | masse salariale en M€ |
 | --- | --- | --- |
@@ -760,9 +742,9 @@ Tableau n° 12 :  Effectif et masse salariale des opérateurs - exécution 2018
 | INI | 430 | 26 |
 | CNCCL | 14 | 0,7 |
 | Total | 1327 | 81,2 |
-<!-- /tableau -->
 
-Source : DAF du ministère des armées
+- **Source** : DAF du ministère des armées
+<!-- /tableau -->
 
 Les effectifs des opérateurs évoluent en fonction des éléments suivants :
 
@@ -851,10 +833,8 @@ Recommandation n° 5 (SGG et DB) : rattacher les dépenses fiscales afférentes 
 
 48 COUR DES COMPTES
 
-##### Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p048-t208 pages=48 -->
-Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -865,7 +845,7 @@ Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 <!-- p. 49 -->
 
 <!-- tableau id=p049-t176 pages=49 -->
-MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49
+- **Titre** : MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -923,10 +903,8 @@ Source : Cour des comptes
 
 56 COUR DES COMPTES
 
-##### Les dispositifs de la mission anciens combattants bénéficiant d’une exclusion de l’assiette de contribution sociale généralisée prévue à l’article L. 136-1 du code de la sécurité sociale
-
 <!-- tableau id=p056-t216 pages=56 -->
-Les dispositifs de la mission anciens combattants bénéficiant d’une exclusion de l’assiette de contribution sociale généralisée prévue à l’article L. 136-1 du code de la sécurité sociale
+- **Titre** : Les dispositifs de la mission anciens combattants bénéficiant d’une exclusion de l’assiette de contribution sociale généralisée prévue à l’article L. 136-1 du code de la sécurité sociale
 
 | Base juridique | Intitulé du dispositif | PROG de rattachement |  | Imposition de | modalités | bénéficiaire | fait générateur | réversibilité | plafond |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -939,18 +917,16 @@ Les dispositifs de la mission anciens combattants bénéficiant d’une exclusio
 | › Article L. 136-1-2 II.3° du code de la sécurité sociale | Rente mutualiste du combattant | P169 | CRDS |  | exclusion de l'assiette | souscripteur | être éligible à la souscription d'une rente mutualiste du combattant selon l'article L. 222-2 du code de la mutualité | non | non |
 | › Article L. 136-1-3 I.11° du code de la sécurité sociale | Allocations de reconnaissance prévue à l’article 6 de la loi n°2005-158 du 23 février 2005 | P169 | CSG |  | exclusion de l'assiette | allocataire | Etre titulaire de l'allocation de reconnaissance selon les critères de l'article 6 de la loi n° 2005-158 modifiée et de l'allocation viagère selon les critères de l'article 133 de la LFI 2016 | non | non |
 | › Article L. 136-1-3 I.12° du code de la sécurité sociale | Allocations de reconnaissance dans les conditions prévues à l’article 133 de la loi n°2015-1785 du 29 décembre 2015 de finances pour 2016 | P169 | CRDS |  | exclusion de l'assiette | allocataire | Etre titulaire de l'allocation de reconnaissance selon les critères de l'article 6 de la loi n° 2005-158 modifiée et de l'allocation viagère selon les critères de l'article 133 de la LFI 2016 | non | non |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 57 -->
 
 MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49
 
-##### Point de situation des indicateurs de performance de la mission
-
 <!-- tableau id=p057-t202 pages=57 -->
-Point de situation des indicateurs de performance de la mission
+- **Titre** : Point de situation des indicateurs de performance de la mission
 
 | Objectif |  | Indicateur › N° | Indicateur | Indicateur › Intitulé |  | Cible › 2012 | Cible | Cible › 2013 | Cible | Cible › 2014 | Cible | Cible › 2015 | Cible | Cible › 2016 | Cible | Cible › 2017 | Cible | Cible › 2018 | Cible | Cible › 2019 |  | Résultat › 2012 | Résultat | Résultat › 2013 | Résultat | Résultat › 2014 | Résultat | Résultat › 2015 | Résultat | Résultat › 2016 | Résultat | Résultat › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -975,7 +951,7 @@ Point de situation des indicateurs de performance de la mission
 <!-- p. 59 -->
 
 <!-- tableau id=p059-t176 pages=59 -->
-MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49
+- **Titre** : MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49
 
 | possibles (DRH-MD) |  | d'invalidité (en jours) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -999,10 +975,8 @@ Source : Cour des comptes
 <!-- p. 61 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 49 -->
 
-##### Fiche de synthèse des trois opérateurs de la mission anciens combattants
-
 <!-- tableau id=p061-t227 pages=61 -->
-Fiche de synthèse des trois opérateurs de la mission anciens combattants
+- **Titre** : Fiche de synthèse des trois opérateurs de la mission anciens combattants
 
 | Opérateur statut › ODAC décret n°2012-1246 GBCP › Tutelle | ONAC‐VG › EPA › Oui › Ministère des armées | INI › EPA › Non › Oui › Ministère des armées | CNCCL › EPA › Oui › Ministère des armées |
 | --- | --- | --- | --- |
@@ -1016,17 +990,15 @@ Fiche de synthèse des trois opérateurs de la mission anciens combattants
 | effectifs hors plafond | 18 | 8 | 1 |
 | effectifs en ETPT | NC | 433 | 15 |
 | Masse salariale | 54,5 | 26,0 | 0,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Proposition d’architecture budgétaire de la mission anciens combattants
-
 <!-- tableau id=p062-t228 pages=62 -->
-Proposition d’architecture budgétaire de la mission anciens combattants
+- **Titre** : Proposition d’architecture budgétaire de la mission anciens combattants
 
 |  | Numéro et intitulé du programme et | Critère de ventilation en OS |
 | --- | --- | --- |
@@ -1080,11 +1052,11 @@ Proposition d’architecture budgétaire de la mission anciens combattants
 | › 07.71 - allocation viagère |  |
 | 07.72 - frais divers | OS en fonction des familles de prestations |
 
+- **Source** : Cour des comptes
+
 04 - solidarité
 
 05 - opérateurs
 
 07 - Actions en faveur des rapatriés
 <!-- /tableau -->
-
-Source : Cour des comptes

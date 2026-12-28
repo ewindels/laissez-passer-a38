@@ -102,10 +102,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Sport, jeunesse et vie associative
 
-### MISSION
-
 <!-- tableau id=p007-t291 pages=7 -->
-MISSION
+- **Titre** : MISSION
 
 | SPORT, JEUNESSE ET VIE ASSOCIATIVE |  |
 | --- | --- |
@@ -188,7 +186,7 @@ Pour conduire ces actions, le ministère s’appuie sur des personnels de l’ad
 ### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p011-t464 pages=11 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -230,7 +228,7 @@ Dans le cadre d’appels à projet ouverts aux collectivités territoriales, aux
 ### OBJECTIF MSF.1 (P219.1) : Réduire les inégalités d'accès à la pratique sportive
 
 <!-- tableau id=p013-t207 pages=13 -->
-Indicateur P219.1.1 : Pratique sportive des publics prioritaires (du point de vue de l'usager)
+- **Titre** : Indicateur P219.1.1 : Pratique sportive des publics prioritaires (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -245,7 +243,7 @@ Indicateur P219.1.1 : Pratique sportive des publics prioritaires (du point de vu
 ### OBJECTIF MSF.2 (P219.3) : Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
 <!-- tableau id=p013-t447 pages=13 -->
-Indicateur P219.3.1 : Rang sportif de la France (du point de vue du citoyen)
+- **Titre** : Indicateur P219.3.1 : Rang sportif de la France (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -259,7 +257,7 @@ Indicateur P219.3.1 : Rang sportif de la France (du point de vue du citoyen)
 ### Indicateur P163.1.1 : Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission
 
 <!-- tableau id=p013-t655 pages=13 -->
-de service civique (du point de vue du citoyen)
+- **Titre** : de service civique (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -524,7 +522,7 @@ Les subventions allouées par le CNDS dans le cadre de la part territoriale (ind
 ### INDICATEUR 1.1 mission Pratique sportive des publics prioritaires
 
 <!-- tableau id=p024-t221 pages=24 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -554,7 +552,7 @@ Le taux de licences dans les nouveaux quartiers prioritaires de la politique de 
 ### INDICATEUR 1.2 Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p025-t328 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,7 +620,7 @@ Afin de renforcer son influence sur la rigueur financière et l’efficacité de
 ### INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p027-t357 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,7 +654,7 @@ La décomposition du réalisé 2017 est la suivante : 5 fédérations sont compt
 ### INDICATEUR 2.2 Indépendance financière des fédérations sportives
 
 <!-- tableau id=p028-t330 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,7 +682,7 @@ Au niveau mondial, le sport de compétition est l’objet d’une concurrence to
 ### INDICATEUR 3.1 mission Rang sportif de la France
 
 <!-- tableau id=p029-t466 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -789,10 +787,8 @@ A PyeongChang, la France termine 4ème au tableau des médailles avec 7 titres e
 | Pays-Bas | 3 | 3 | 1 | 7 | 10 |
 <!-- /tableau -->
 
-#### Selon l’indicateur 3.1.2, la hiérarchie des 10 premières nations mondiales en 2018 est la suivante :
-
 <!-- tableau id=p032-t402 pages=32 -->
-Selon l’indicateur 3.1.2, la hiérarchie des 10 premières nations mondiales en 2018 est la suivante :
+- **Titre** : Selon l’indicateur 3.1.2, la hiérarchie des 10 premières nations mondiales en 2018 est la suivante :
 
 | Pays Rio 2016 + PyeongChang 2018 | Or | Argent | Bronze | Total | rang médaille |
 | --- | --- | --- | --- | --- | --- |
@@ -812,10 +808,8 @@ La France ambitionne le maintien de son 9ème rang mondial en 2020 à Tokyo.
 
 Sous-indicateur 3.1.3 « Rang sportif apprécié à partir des résultats des médaillés dans les championnats du monde » : Le sous-indicateur prend en compte uniquement les sports olympiques d’été et d’hiver et ne conserve que les championnats du monde comme compétition de référence. Le nombre de médailles obtenues est tributaire du nombre de compétitions de référence organisées lors de l’année. A noter que certaines fédérations internationales n’organisent pas de championnats du Monde tous les ans mais tous les deux ans en alternance avec les championnats continentaux. C’est le cas de la natation et de l’athlétisme qui représentent à elles deux 30% des titres olympiques. Pour information, plus de 200 pays intègrent ce classement en ayant obtenu à minima une médaille.
 
-#### Résultats des championnats du Monde 2016 des sports olympiques (été et hiver )
-
 <!-- tableau id=p032-t739 pages=32-33 -->
-Résultats des championnats du Monde 2016 des sports olympiques (été et hiver )
+- **Titre** : Résultats des championnats du Monde 2016 des sports olympiques (été et hiver )
 
 | Pays | Or | Argent | Bronze | Total | rang médaille | Indice PO |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -835,7 +829,7 @@ Résultats des championnats du Monde 2016 des sports olympiques (été et hiver 
 <!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 <!-- tableau id=p033-t235 pages=33 -->
-Résultats des championnats du Monde 2017 des sports olympiques (été et hiver )
+- **Titre** : Résultats des championnats du Monde 2017 des sports olympiques (été et hiver )
 
 | Pays | Or | Argent | Bronze | Total | rang médaille | Indice PO |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -856,7 +850,7 @@ La France ambitionne le maintien de son 5ème rang mondial en 2019 et 2020.
 ### INDICATEUR 3.2 Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p033-t525 pages=33 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -896,7 +890,7 @@ Il convient de rappeler que la loi n°2015-1541 du 27 novembre 2015, visant à p
 ### INDICATEUR 4.1 Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p035-t245 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -920,7 +914,7 @@ Le taux de sportifs de haut niveau ayant bénéficié d’un suivi médical comp
 ### INDICATEUR 4.2 Nombre de contrôles hors compétition / nombre total de contrôles
 
 <!-- tableau id=p036-t171 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,7 +964,7 @@ Une des principales finalités des formations professionnelles dans le champ du 
 ### INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p037-t420 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1005,10 +999,8 @@ S’agissant de la proportion de diplômés du champ animation, 2 900 diplômes 
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t255 pages=39 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,10 +1011,8 @@ S’agissant de la proportion de diplômés du champ animation, 2 900 diplômes 
 | Total | 62 012 914 | 0 | 268 361 211 | 752 000 | 331 126 125 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t436 pages=39 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,10 +1028,8 @@ S’agissant de la proportion de diplômés du champ animation, 2 900 diplômes 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1052,10 +1040,8 @@ S’agissant de la proportion de diplômés du champ animation, 2 900 diplômes 
 | Total | 62 535 229 | 4 519 060 | 278 335 192 | 750 000 | 346 139 481 | 0 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t436 pages=40 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,10 +1055,8 @@ S’agissant de la proportion de diplômés du champ animation, 2 900 diplômes 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 41 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p041-t237 pages=41 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1102,10 +1086,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p042-t332 pages=42 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p042-t332 pages=42 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1125,10 +1108,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p043-t224 pages=43 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,7 +1152,7 @@ Les principales évolutions par rapport à la LFI 2018 sont les suivantes :
 ### CONTRAT DE PARTENARIAT / DÉFINI PAR L'ORDONNANCE DU 17 JUIN 2004 MODIFIÉE
 
 <!-- tableau id=p044-t337 pages=44 -->
-Le seul partenariat public privé (PPP) du programme 219 concerne l’opérateur INSEP.
+- **Titre** : Le seul partenariat public privé (PPP) du programme 219 concerne l’opérateur INSEP.
 
 | Opération | Opération › Année de livraison | Opération › Contrat de PPP INSEP Investissement (M€ TTC) | Acteur public Pouvoir adjudicateur › État Dont État | Acteur public Pouvoir adjudicateur › Ministère Contrat de Sport chargé des partenariat Partenariat sports Dont Dont Dont Dont opérateurs collectivités administrations Europe et agences locales de sécurité (FEDER) (CPER) sociale | Type de Partenaire contrat › Ministère Contrat de Sport chargé des partenariat Partenariat sports Dont Dont Dont Dont opérateurs collectivités administrations Europe et agences locales de sécurité (FEDER) (CPER) sociale | Date de signature › 21/12/2006 Dédit Montant de (M€ TTC) la cession Dailly (M€ TTC) | Date de signature › 21/12/2006 Dédit Montant de (M€ TTC) la cession Dailly (M€ TTC) | Date de signature › Loyers moyens (M€ TTC) | Date de signature › Nombre d’années |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1186,7 +1167,9 @@ Le deuxième tableau ci-dessus présente un bilan de l’opération en termes de
 
 Dans le tableau ci-dessous, qui présente la dépense complète par nature, la colonne «2016 et avant» comprend les dépenses réalisées des années 2006 à 2016. À noter que ces dépenses incluent 10,8 M€ d’AE engagées pour couvrir un éventuel dédit.
 
-<!-- tableau id=p044-t691 pages=44 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p044-t691 pages=44 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 84,4 | 0 | 0 | 0 | 0 | 13,5 | 97,9 |
@@ -1261,7 +1244,7 @@ A ce jour, six autres avenants sont en préparation, dont quatre pourraient êtr
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p047-t338 pages=47 -->
-CPER 2007-2014
+- **Titre** : CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1270,7 +1253,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p047-t433 pages=47 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1279,7 +1262,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p047-t534 pages=47 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2019 | CP sur engagements à couvrir après 2019 |
 | --- | --- |
@@ -1301,10 +1284,9 @@ S’agissant du CNDS, la délibération n° 2014-19 du 19 novembre 2014 du conse
 
 Au total, les AE s’élèvent à 10,0 M€ pour ces 3 projets (4,50 M€ en 2016 et 5,50 M€ en 2017).
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p048-t366 pages=48 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p048-t366 pages=48 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -1346,20 +1328,16 @@ A noter que deux subventions sont toujours versées à des opérateurs rattaché
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p050-t191 pages=50 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 49 223 055 |  | 346 814 552 | 349 205 453 | 46 832 154 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p050-t308 pages=50 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -1371,10 +1349,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 319 202 090 | 9 562 145 | 7 804 192 | 41 389 852 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p050-t522 pages=50 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -1396,10 +1372,8 @@ Le solde des engagements non couverts par des paiements au 31/12/2018 (46,83 M�
 
 ACTION N° 01 15,1 %
 
-### Promotion du sport pour le plus grand nombre
-
 <!-- tableau id=p051-t222 pages=51 -->
-Promotion du sport pour le plus grand nombre
+- **Titre** : Promotion du sport pour le plus grand nombre
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1428,10 +1402,8 @@ Les crédits de cette action visent à accroître la pratique d’activités phy
 
 - les subventions aux « emplois sportifs qualifiés (ESQ) » nationaux.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t305 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1501,10 +1473,8 @@ L'ensemble de ces dispositifs d'intervention, à l’exception des subventions a
 
 ACTION N° 02 69,7 %
 
-### Développement du sport de haut niveau
-
 <!-- tableau id=p054-t164 pages=54 -->
-Développement du sport de haut niveau
+- **Titre** : Développement du sport de haut niveau
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1543,10 +1513,8 @@ S’agissant de la retraite des sportifs de haut niveau, instaurée par la loi d
 
 Enfin, des moyens nouveaux, à hauteur de 40 M€ (en AE/CP), sont prévus en 2019 en faveur de la nouvelle agence du sport, qui sera compétente à la fois pour le sport de haut niveau et le sport pour tous : ces moyens devraient s’articuler autour du développement des pratiques sportives ainsi que de la garantie d’un niveau de ressources aux sportifs potentiellement sélectionnables aux prochains Jeux olympiques et paralympiques, le recrutement, la rémunération et la formation individualisée d’entraîneurs de très haut niveau, la mise en place de plateaux techniques et l’acquisition de matériel de haute technologie afin notamment d’améliorer l’entraînement et la récupération des athlètes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t440 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1613,10 +1581,8 @@ Ainsi, dans le cadre du contrat de PPP de l’INSEP signé fin 2006, la rénovat
 
 Pour 2019, l’annuité de l’ensemble du loyer d’investissement/financement (dit L1) reste fixée à 4,30 M€ en CP, dont 1,77 M€ de CP au titre de l’amortissement imputé en titre 5.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t397 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1747,10 +1713,8 @@ Sont imputées sur cette ligne en 2019 des opérations d’investissement immobi
 
 ACTION N° 03 6,1 %
 
-### Prévention par le sport et protection des sportifs
-
 <!-- tableau id=p060-t329 pages=60 -->
-Prévention par le sport et protection des sportifs
+- **Titre** : Prévention par le sport et protection des sportifs
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1808,10 +1772,8 @@ La création (par la loi n° 2006-405 du 5 avril 2006) de l’Agence française 
 
 La lutte contre le dopage ne peut en effet trouver sa pleine efficacité qu’au niveau international. Le ministère contribue aux travaux du Conseil de l’Europe, de l’UNESCO et de l’Union européenne en vue de l’harmonisation des réglementations et des pratiques de lutte contre le dopage, en relation avec l’Agence mondiale antidopage (AMA). A cet égard, la France a mis son droit en conformité avec le code mondial antidopage applicable au niveau international depuis le 1er janvier 2015, en adoptant l’ordonnance n° 2015-1207 du 30 septembre 2015 et les décrets d’application n° 2016-83 et 2016-84 du 29 janvier 2016.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p062-t513 pages=62 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1879,10 +1841,8 @@ La contribution annuelle de la France au fonctionnement de l’Agence mondiale a
 
 ACTION N° 04 9,1 %
 
-### Promotion des métiers du sport
-
 <!-- tableau id=p064-t355 pages=64 -->
-Promotion des métiers du sport
+- **Titre** : Promotion des métiers du sport
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1933,10 +1893,8 @@ Ce dispositif permet d’accompagner des jeunes de 16 à 25 ans rencontrant des 
 
 Le partenariat avec les différentes administrations compétentes, la mobilisation des réseaux associatifs, l’implication des services de l’État chargés des politiques relatives à la jeunesse et aux sports, des CREPS, Ecole et institut sous tutelle du ministère chargé des sports, et des conseillers techniques sportifs permettent le déploiement de ce dispositif.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t476 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2026,17 +1984,17 @@ Ce dispositif constitue un transfert aux autres collectivités.
 <!-- p. 68 -->
 <!-- entete-page: 68 Sport Programme n° 219 OPÉRATEURS PLF 2019 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p068-t127 pages=68 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p068-t267 pages=68 unite="(en milliers d’euros)" -->
+<!-- tableau id=p068-t267 pages=68 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 46 186 | 46 186 | 45 864 | 45 864 |
@@ -2058,10 +2016,8 @@ Les transferts (0,175 M€ en AE=CP) correspondent à la rémunération, via l�
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p069-t186 pages=69 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2076,10 +2032,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 Le plafond d’emplois des opérateurs est fixé à 534 ETPT en 2019, soit +5 ETPT. Les emplois non comptabilisés dans le plafond d’emplois ne sont pas connus et restent fortement liés à la politique de l’État en matière d’emplois aidés.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p069-t441 pages=69 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2142,10 +2096,9 @@ Le projet de loi de finances pour 2019 prévoit une diminution de 2 M€ des rec
 
 Le CNDS a bénéficié en 2018 d’un versement de 1 M€ en provenance du programme 219 dans le cadre du soutien à la production audiovisuelle des sports peu médiatisés.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p071-t437 pages=71 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p071-t437 pages=71 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2181,10 +2134,9 @@ L’Institut français du cheval et de l’équitation (IFCE), sous double tutel
 <!-- p. 73 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 219 Sport 73 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p073-t159 pages=73 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p073-t159 pages=73 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2205,10 +2157,9 @@ Hors périmètre, la subvention pour charges de service public prévue pour l’
 
 Le montant total des subventions pour charges de service public prévu d’allouer aux 3 établissements (ENSM + ENVSN + IFCE) pour 2019 représente 20,03 M€ (12,35 M€ pour l’ENVSN et l’ENSM et 7,68 M€ pour l’IFCE). Sur ce montant de 20,03 M€, un montant de 18,77 M€ est alloué au titre de la masse salariale, soit 93,7 %.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p073-t630 pages=73 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p073-t630 pages=73 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2246,10 +2197,9 @@ Le bilan du contrat d’objectifs et de performance conclut pour la période 201
 <!-- p. 75 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 219 Sport 75 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p075-t146 pages=75 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p075-t146 pages=75 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2262,10 +2212,9 @@ FINANCEMENT DE L’ÉTAT
 
 La dotation en fonds  propres prévue en 2018, notifiée comme telle à l'INSEP pour un montant de 98,5 K€, a été inscrite en SCSP par l’établissement. La subvention pour charges de service public pour 2019 est majoritairement consacrée aux dépenses de personnels (19,40 M€), soit 85% du montant total. Ce montant tient compte des facteurs d’évolution de la masse salariale (impact CSG, poursuite de la mise en œuvre du PPCR et du RIFSEEP). Malgré ces évolutions de masse salariale, le montant est en baisse par rapport à la LFI 2018 (19,58 M€). Cette baisse est consécutive à un redéploiement des crédits réservés au dispositif Sauvadet vers les CREPS pour un montant de 0,3 M€ en 2018. Pour 2019, les crédits réservés à la fin du dispositif Sauvadet s’élève à 0,34 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p075-t444 pages=75 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p075-t444 pages=75 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2304,10 +2253,9 @@ Le Musée national du sport, établissement public administratif, a pour mission
 
 Il est ouvert au public dans ses nouveaux locaux au sein du Stade Allianz Riviera de Nice depuis juin 2014. Labellisé « musée de France », le Musée national du sport révèle le sport sous son angle culturel et scientifique témoignant de ses enjeux sociaux, économiques, techniques et artistiques, notamment grâce à sa collection exceptionnelle et au concours des plus grands spécialistes. Il est ainsi le centre de ressources majeur en France sur cette thématique. Plus de 45 000 objets et 400 000 documents (matériel, habillement, trophées, mascottes, affiches, peintures, films, photos, archives) racontent l’histoire du sport de l’Antiquité à nos jours. Le parcours muséographique, construit autour de l’idée de défi, se décline en 4 temps autour de 4 galeries de 200 à 300 m² chacune. Chaque défi est illustré par des objets et documents. Le contrat d’objectifs et de performance du Musée national du sport a été signé le 28 décembre 2015. L’objectif principal du musée est d’accroître sa notoriété, de valoriser ses collections et de faire venir et revenir un large public. Pour cela, le musée s’est engagé dans une politique de diversification des offres pour toucher le public le plus large possible, de développement du partenariat pour accroître son rayonnement local, national, international et de valorisation et diffusion du patrimoine (conservation préventive et restauration des collections, prêts et rotation des œuvres). Le musée a enregistré 57 000 visiteurs en 2017 contre 45 825 en 2018, soit une augmentation de 24%. La politique de diversification des activités du musée pour attirer des publics différents porte donc ses fruits.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p076-t421 pages=76 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p076-t421 pages=76 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2318,10 +2266,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public pour 2019 est consacrée aux dépenses de personnels (1,25 M€) et au fonctionnement du musée (1,69 M€). La part versée au titre de la masse salariale augmente de 2,28% pour tenir compte des facteurs d’évolution de la masse salariale (impact CSG, poursuite de la mise en œuvre du PPCR et du RIFSEEP). Pour 2019, les crédits réservés à la fin du dispositif Sauvadet s’élèvent à 0,12 M€. La part versée pour le fonctionnement du MNS (hors dépenses de personnels) intègre la redevance d’occupation des espaces pour un montant de 0,54 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p076-t658 pages=76 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p076-t658 pages=76 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2408,10 +2355,8 @@ Le service civique s’inscrit dans un objectif de développement des politiques
 
 Enfin, dans tous les domaines d’intervention évoqués précédemment, la question de l’innovation se pose avec une acuité particulière. La diversité et l’ampleur des difficultés auxquelles les jeunes sont confrontés appellent des solutions nouvelles. En matière de vie associative, les problématiques de modèle économique ou de passage à l’échelle sont très prégnantes et appellent à dépasser les solutions classiques. C’est une des raisons d’être de l’INJEP et en son sein du Fonds d’expérimentation pour la jeunesse (FEJ) : éclairer par la production de données, la réalisation d’études et la conduite d’expérimentations rigoureusement évaluées, la décision publique. Les moyens alloués en 2019 à cette question seront de 1 M€.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p081-t279 pages=81 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2461,7 +2406,7 @@ L’agence Erasmus+Jeunesse & Sport, l’Office franco-allemand pour la Jeunesse
 ### Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique
 
 <!-- tableau id=p083-t569 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2512,7 +2457,7 @@ La part de la population des jeunes issus des Quartiers Politique de la Ville (Q
 ### Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS)
 
 <!-- tableau id=p084-t674 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2545,7 +2490,7 @@ Par ailleurs, il est indispensable d’assurer la formation des bénévoles aux 
 ### INDICATEUR 2.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p085-t674 pages=85-86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2602,7 +2547,7 @@ Les accueils collectifs de mineurs offrent des vacances ou des temps de loisirs 
 ### INDICATEUR 3.1 Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p087-t234 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2628,10 +2573,8 @@ Une tendance à la hausse de 0,5 point par an est donc envisagée pour cet indic
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p088-t255 pages=88 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2641,10 +2584,8 @@ Une tendance à la hausse de 0,5 point par an est donc envisagée pour cet indic
 | Total | 499 076 538 | 115 249 878 | 614 326 416 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t408 pages=88 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2659,10 +2600,8 @@ Une tendance à la hausse de 0,5 point par an est donc envisagée pour cet indic
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p089-t255 pages=89 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -2672,10 +2611,8 @@ Une tendance à la hausse de 0,5 point par an est donc envisagée pour cet indic
 | Total | 449 720 047 | 114 149 878 | 563 869 925 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t408 pages=89 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -2688,10 +2625,8 @@ Une tendance à la hausse de 0,5 point par an est donc envisagée pour cet indic
 <!-- p. 90 -->
 <!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p090-t237 pages=90 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -2713,10 +2648,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
-
-<!-- tableau id=p091-t352 pages=91-92 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
+<!-- tableau id=p091-t352 pages=91-92 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -2746,10 +2680,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
 <!-- p. 92 -->
 <!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p092-t604 pages=92 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p092-t604 pages=92 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -2764,10 +2697,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p093-t224 pages=93 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2787,10 +2718,8 @@ Les crédits du programme 163 progressent à périmètre constant de 52,5 M€ (
 
 La structure du programme n’a pas été modifiée entre 2018 et 2019.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p093-t700 pages=93 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2808,10 +2737,9 @@ Deux mouvements de transferts sortants impactent le programme 163 en 2019 :
 
 - Un second mouvement de transfert sortant d’un montant de 3 882 € a été opéré vers le programme 148 « Fonction publique » de la mission « Gestion des finances publiques et ressources humaines » afin de financer l'ouverture des prestations d'action sociale interministérielle aux agents de l'agence du service civique.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p094-t295 pages=94 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p094-t295 pages=94 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -2828,20 +2756,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p095-t191 pages=95 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 1 733 452 |  | 564 540 844 | 565 439 577 | 834 719 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p095-t304 pages=95 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2853,10 +2777,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 Totaux 614 326 416 834 719 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p095-t527 pages=95 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -2872,10 +2794,8 @@ Le programme 163 comprenant dans sa quasi totalité des crédits de catégorie 3
 
 ACTION N° 01 7,4 %
 
-### Développement de la vie associative
-
 <!-- tableau id=p096-t222 pages=96 -->
-Développement de la vie associative
+- **Titre** : Développement de la vie associative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2885,10 +2805,8 @@ Développement de la vie associative
 
 Les associations occupent une place essentielle dans la vie collective de la Nation et le fonctionnement de notre modèle de société. Avec 20 millions d’adhérents, 15 millions de bénévoles mais aussi 1,8 million de salariés – soit 10 % des emplois privés, ce secteur est à la fois un vecteur de cohésion sociale et un acteur économique majeur. Le ministère de l’éducation nationale se fixe comme priorité d’aider les associations à porter leur projet associatif. L’État labellise, habilite, dispense un conseil expert, accompagne, contrôle et évalue l’action des associations. Au niveau national, il apporte un appui aux têtes de réseaux et coordinations, ainsi qu’à la structuration du tissu associatif. Au niveau local, il aide les projets portés par des organismes agréés de jeunesse et d’éducation populaire et favorise l’émergence de projets ou d’activités, au service de la population, répondant aux enjeux territoriaux dans une logique de développement de la vie associative locale. Enfin, l’État soutient les dirigeants bénévoles dans leurs tâches et démarches administratives et encourage les actions de formation organisées par les associations à destination de l’ensemble de leurs bénévoles ou de leurs responsables d’activités. Ainsi, la mise en place du compte d’engagement citoyen (CEC) créé par l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, permettra de reconnaître et valoriser l’engagement à travers l’octroi d’heures de formation citoyenne ou professionnelle adossées au compte personnel de formation (CPF). Les crédits nécessaires à ces différentes interventions sont inscrits à l’action 1.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p096-t542 pages=96 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2947,10 +2865,8 @@ L’éducation populaire constitue une démarche qui vise à développer les cap
 
 ACTION N° 02 11,7 %
 
-### Actions en faveur de la jeunesse et de l'éducation populaire
-
 <!-- tableau id=p098-t702 pages=98 -->
-Actions en faveur de la jeunesse et de l'éducation populaire
+- **Titre** : Actions en faveur de la jeunesse et de l'éducation populaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2963,10 +2879,8 @@ Actions en faveur de la jeunesse et de l'éducation populaire
 
 En matière de jeunesse et d’éducation populaire, l’État se mobilise, notamment à travers le programme « Jeunesse et vie associative », pour permettre l’accès des jeunes à une information accessible et lisible, favoriser la mobilité locale et internationale ainsi que l’accès à des loisirs sécurisés et de qualité. Pour favoriser l’information des jeunes, le ministère soutient la structuration du réseau « Info-jeunesse » composé du centre d’information et de documentation jeunesse (CIDJ), tête de réseau et centre de ressources national, ainsi que des centres régionaux d’information jeunesse (CRIJ) qui animent un réseau de proximité constitué des bureaux information jeunesse (BIJ) et des points information jeunesse (PIJ). Le ministère encourage les échanges interculturels et la mobilité des jeunes en s’appuyant principalement sur l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ). Il contribue également au dialogue et à la coopération internationale dans ce domaine par sa participation à la conférence des ministres de la jeunesse et des sports des pays ayant le français en partage (CONFEJES). L’accès aux loisirs constitue, en particulier pour les enfants et les jeunes qui en sont socialement ou géographiquement éloignés, un complément indispensable à l’éducation reçue en milieu scolaire. Le ministère intervient, en liaison avec d’autres acteurs, pour rendre accessibles aux enfants d’âge scolaire et aux jeunes des loisirs de qualité dans une perspective de mixité sociale. Il participe ainsi à l’élaboration et au financement d’actions conduites dans les territoires prioritaires (zones rurales enclavées et quartiers défavorisés), notamment dans le cadre des projets éducatifs territoriaux (PEDT) élaborés par les collectivités locales. Les séjours de vacances et les accueils de loisirs constituent des étapes essentielles dans le parcours vers l’autonomie des jeunes, en leur offrant souvent leurs premières expériences de vie hors du cadre familial tout en favorisant la mixité sociale. En la matière l’État soutient le développement d’une nouvelle génération de « colos » de qualité et veille à ce que les organisateurs assurent la sécurité physique et morale et la protection des mineurs accueillis collectivement hors du domicile parental. L’action de l’État en faveur de la jeunesse et de l’éducation populaire se traduit également par un soutien aux projets portés par des acteurs de proximité, collectivités territoriales et associations. Cette action vise à permettre aux associations agréées de disposer de structures pérennes leur permettant d’inscrire leurs actions dans une durée suffisante pour produire des résultats. Cela suppose souvent l’intervention d’un salarié qui fédère le concours des bénévoles réguliers ou occasionnels. Le soutien du ministère à cette structuration de l’action associative prend la forme de subventions dédiées à la rémunération d’un salarié associatif versées par l’intermédiaire du FONJEP agissant pour le compte de l’État. L’attribution de ces subventions pluriannuelles s’inscrit dans une démarche de maillage territorial local (plus de 2 800 implantations associatives) en privilégiant les associations faiblement dotées en personnel salarié. Le ministère attribue également via ses directions régionales des subventions à des associations locales. Les crédits nécessaires à la réalisation de ces actions en faveur de la jeunesse et de l’éducation populaire sont inscrits à l’action 2.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p099-t598 pages=99 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3046,10 +2960,8 @@ Ces crédits seront consacrés à diverses dépenses liées aux activités de l�
 
 ACTION N° 04 80,9 %
 
-### Développement du service civique
-
 <!-- tableau id=p103-t271 pages=103 -->
-Développement du service civique
+- **Titre** : Développement du service civique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3062,10 +2974,8 @@ Cette action a pour objectif de promouvoir le volontariat, notamment celui des j
 <!-- p. 104 -->
 <!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p104-t182 pages=104 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3079,17 +2989,17 @@ Une subvention pour charge de service public de 497 M€ est destinée à l’Ag
 <!-- p. 105 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Jeunesse et vie associative Programme n° 163 105 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p105-t127 pages=105 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p105-t267 pages=105 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t267 pages=105 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public Dotation en fonds propres Transferts | 447 640 | 447 640 | 496 996 | 496 996 |
@@ -3100,10 +3010,8 @@ Depuis le rapprochement au 1er janvier 2016 de l’Agence du service civique (AS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p105-t546 pages=105 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3118,10 +3026,8 @@ En 2019, les ETPT inscrits au programme 163 sont tous destinés à l’Agence du
 <!-- p. 106 -->
 <!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2019 -->
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
-
 <!-- tableau id=p106-t151 pages=106 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) | LFI 2018 (3) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -3133,10 +3039,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 En 2019, 1 ETPT sera mis à disposition de l’Agence du service civique. Cet emploi est issu, du programme support 124 « Conduite et soutien des politiques, sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission « Solidarité, insertion et égalité des chances ».
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p106-t350 pages=106 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -3167,10 +3071,9 @@ Depuis le 1er janvier 2016, suite à la réorganisation de la gouvernance nation
 <!-- p. 108 -->
 <!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p108-t159 pages=108 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p108-t159 pages=108 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3183,10 +3086,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (SCSP) attribuée à l’Agence du service civique (ASC) en 2019 progresse de 11 % soit + 49,4 M€ par rapport à la LFI 2018. Cette augmentation est la conséquence de la dynamique du service civique et d’une attention très forte portée à l’accompagnement et à la formation des jeunes volontaires.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p108-t369 pages=108 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p108-t369 pages=108 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -3303,7 +3205,7 @@ Déterminer un objectif valable sur l’ensemble du cycle de vie de la SOLIDEO (
 ### INDICATEUR 1.1 Taux de signature des conventions relatives aux opérations financées par la SOLIDEO
 
 <!-- tableau id=p112-t492 pages=112 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3331,10 +3233,8 @@ Dans cette perspective, le plus grand nombre possible de conventions d’études
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p114-t255 pages=114 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3345,10 +3245,8 @@ Dans cette perspective, le plus grand nombre possible de conventions d’études
 | Total | 8 000 000 | 230 000 000 | 238 000 000 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p114-t445 pages=114 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3364,10 +3262,8 @@ Dans cette perspective, le plus grand nombre possible de conventions d’études
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p115-t259 pages=115 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -3378,10 +3274,8 @@ Dans cette perspective, le plus grand nombre possible de conventions d’études
 | Total | 58 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p115-t449 pages=115 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -3395,10 +3289,8 @@ Dans cette perspective, le plus grand nombre possible de conventions d’études
 <!-- p. 116 -->
 <!-- entete-page: 116 Jeux olympiques et paralympiques 2024 Programme n° 350 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p116-t237 pages=116 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -3415,10 +3307,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p117-t224 pages=117 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3444,10 +3334,9 @@ Tous les financeurs ont été sollicités pour fournir un calendrier de versemen
 <!-- p. 118 -->
 <!-- entete-page: 118 Jeux olympiques et paralympiques 2024 Programme n° 350 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p118-t168 pages=118 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p118-t168 pages=118 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -3466,20 +3355,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p119-t187 pages=119 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | 58 000 000 | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | 48 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2018 | 10 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p119-t304 pages=119 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3491,10 +3376,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 Totaux 65 250 000 82 379 611 60 620 399 39 749 990
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p119-t527 pages=119 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -3510,10 +3393,8 @@ Les clés d’ouverture des crédits de paiement sur AE 2019 indiquées dans l�
 
 ACTION N° 01 100,0 %
 
-### Société de livraison des ouvrages olympiques et paralympiques
-
 <!-- tableau id=p120-t222 pages=120 -->
-Société de livraison des ouvrages olympiques et paralympiques
+- **Titre** : Société de livraison des ouvrages olympiques et paralympiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3535,10 +3416,8 @@ Trois catégories d’équipements peuvent être distinguées :
 
 - d’autres types d’aménagements et d’équipements, notamment dans le domaine des transports, pour lesquels les coûts prévisionnels sont évalués à 100 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p120-t610 pages=120 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3590,10 +3469,8 @@ Le COJO a pour rôle principal de planifier, d’organiser, de financer – pour
 
 ### ACTION N° 03
 
-### Haute performance des jeux olympiques et paralympiques
-
 <!-- tableau id=p122-t141 pages=122 -->
-Haute performance des jeux olympiques et paralympiques
+- **Titre** : Haute performance des jeux olympiques et paralympiques
 
 |  |
 | --- |
@@ -3609,17 +3486,17 @@ Toutefois, la création de cette structure n’est pas encore intervenue, aussi 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2019 Jeux olympiques et paralympiques 2024 OPÉRATEURS Programme n° 350 123 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p123-t127 pages=123 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p123-t267 pages=123 unite="(en milliers d’euros)" -->
+<!-- tableau id=p123-t267 pages=123 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public |  |  | 8 000 | 8 000 |
@@ -3630,10 +3507,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p123-t459 pages=123 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3645,10 +3520,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p123-t626 pages=123 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -3678,10 +3551,9 @@ Il est présidé par la maire de Paris, Anne HIDALGO, élue lors du premier cons
 
 Le conseil d’administration de la SOLIDEO est composé de 38 membres, dont 19 (la moitié) représentants de l’État (huit ministères ou secrétariats d’État différents au total ainsi que le délégué interministériel aux Jeux olympiques et paralympiques – DIJOP), 12 représentants des collectivités territoriales et de leurs établissements publics, le président du COJO, le président du CNOSF et le président du CPSF.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p124-t390 pages=124 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p124-t390 pages=124 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3692,10 +3564,9 @@ FINANCEMENT DE L’ÉTAT
 | Total |  |  |  |  | 238 000 | 65 250 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p124-t563 pages=124 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p124-t563 pages=124 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |

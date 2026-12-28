@@ -172,10 +172,8 @@ Sans objet.
 
 Sans objet.
 
-###### 3.3 Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
-
 <!-- tableau id=p008-t306 pages=8 -->
-3.3  Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
+- **Titre** : 3.3  Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 | Application à l’outre-mer |
 | --- |
@@ -229,7 +227,7 @@ Sans objet
 ###### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p009-t153 pages=9 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -756,7 +754,7 @@ L’assiette actuelle de la TP a des effets directs et indirects néfastes sur l
 Cet effet néfaste se fait particulièrement sentir sur les secteurs les plus intensifs en investissements, qui sont parmi les plus exposés à la concurrence internationale et ce, en dépit du plafonnement en fonction de la valeur ajoutée. Les secteurs industriels et le secteur des transports supportent ainsi un poids de taxe professionnelle beaucoup plus important que leur part dans la valeur ajoutée nationale.
 
 <!-- tableau id=p072-t313 pages=72 -->
-Répartition de la VA et de la TP par secteurs
+- **Titre** : Répartition de la VA et de la TP par secteurs
 
 | 2007 | Part dans la VA | Part dans la TP acquittée au titre de 2007 par les entreprises |
 | --- | --- | --- |
@@ -1058,7 +1056,7 @@ L’entrée en vigueur de la réforme est prévue en deux temps :
 Le moratoire prévu s’agissant du financement des collectivités rendra possible, le cas échéant, un ajustement du dispositif, avant son entrée en vigueur prévue en 2011. Il permettra de donner le temps aux collectivités territoriales pour planifier leur budget 2010, alors que certaines données ne sont pas encore disponibles (par exemple, et par hypothèse, la répartition de la cotisation complémentaire entre catégories de collectivités), tout en garantissant que la réforme soit appliquée dès que possible (compte tenu des délais incompressibles de collecte et de transferts des données par la DGFIP aux collectivités).
 
 <!-- tableau id=p079-t344 pages=79 -->
-La réforme ne nécessite pas de dispositions spécifiques à l’outre-mer.
+- **Titre** : La réforme ne nécessite pas de dispositions spécifiques à l’outre-mer.
 
 | Application à l’outre-mer |
 | --- |
@@ -1102,7 +1100,7 @@ La réforme proposée, complétée du maintien d’un financement fiscal des CCI
 Comme le montre l’analyse sectorielle, l’impact de la réforme est ciblé sur les secteurs industriels exposés à la concurrence internationale. Tous les secteurs d’activité, à l’exception du secteur financier, sont gagnants à la réforme. S’agissant des secteurs industriels, ils bénéficient d’un allègement de TP substantiel (-36 %) supérieur à l’allègement moyen (-23 %).
 
 <!-- tableau id=p080-t330 pages=80 -->
-Impact sectoriel (données 2008)
+- **Titre** : Impact sectoriel (données 2008)
 
 | Secteurs économiques | TP totale en situation de référence en M€ | C E T, IFER, gains TF en régime de croisière en M€ | Gains en pourcentage |
 | --- | --- | --- | --- |
@@ -1128,7 +1126,7 @@ L’effet de la réforme est également positif quelle que soit la taille des en
 <!-- entete-page: PLF 2010 ÉVALUATIONS PRÉALABLES Projet de loi de finances 81 -->
 
 <!-- tableau id=p081-t102 pages=81 -->
-Impact par taille d’entreprises (données 2008)
+- **Titre** : Impact par taille d’entreprises (données 2008)
 
 | Chiffre d’affaires | Nombre d’entreprises en milliers | TP totale en situation de référence en M€ | C E T, IFER, gains TF en régime de croisière en M€ | Gains en pourcentage |
 | --- | --- | --- | --- | --- |
@@ -1199,7 +1197,7 @@ Par ailleurs, s’agissant des collectivités territoriales, le projet se tradui
 1 : auxquelles s’ajoute la suppression du prélèvement France Télécom.
 
 <!-- tableau id=p082-t567 pages=82 -->
-Cette répartition respecte les ratios d’autonomie financière :
+- **Titre** : Cette répartition respecte les ratios d’autonomie financière :
 
 |  | Ratios d'autonomie financière › Secteur communal | Ratios d'autonomie financière › Départements | Ratios d'autonomie financière › Régions |
 | --- | --- | --- | --- |
@@ -1634,10 +1632,8 @@ Cette mesure de prorogation du remboursement immédiat et accéléré du crédit
 <!-- p. 95 -->
 <!-- entete-page: PLF 2010 ÉVALUATIONS PRÉALABLES Projet de loi de finances 95 -->
 
-##### Application à l’outre-mer
-
 <!-- tableau id=p095-t093 pages=95 -->
-Application à l’outre-mer
+- **Titre** : Application à l’outre-mer
 
 |  |
 | --- |
@@ -1688,7 +1684,7 @@ Sans objet.
 En supposant que les dépenses exposées au titre de l’année 2009 sont en montant équivalentes à celles constatées 2008, le coût de la mesure sera de 2,5Mds€.
 
 <!-- tableau id=p095-t630 pages=95 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -2003,7 +1999,7 @@ Enfin, le texte prévoit conformément aux possibilités ouvertes par la directi
 ###### 3.3 Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p106-t204 pages=106 -->
-L’instauration de la taxe carbone est prévue au 1er janvier 2010, pour les ménages comme pour les entreprises.
+- **Titre** : L’instauration de la taxe carbone est prévue au 1er janvier 2010, pour les ménages comme pour les entreprises.
 
 | Application à l’outre-mer |
 | --- |
@@ -2217,7 +2213,7 @@ Pour l'application de l'impôt sur le revenu, la France s'entend, du point de vu
 b – Application sans adaptation dans les régions et départements d’outre-mer
 
 <!-- tableau id=p111-t167 pages=111 -->
-Le présent article, en visant les contribuables domiciliés en France au sens de l’article 4 B du CGI, s’appliquera sans adaptation particulière dans les départements et régions d’outre-mer.
+- **Titre** : Le présent article, en visant les contribuables domiciliés en France au sens de l’article 4 B du CGI, s’appliquera sans adaptation particulière dans les départements et régions d’outre-mer.
 
 | Application à l’outre-mer |
 | --- |
@@ -2265,7 +2261,7 @@ Le coût budgétaire global est estimé à 2,65 Mds€ en 2010, le dispositif b�
 <!-- entete-page: 112 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2010 -->
 
 <!-- tableau id=p112-t097 pages=112 -->
-Répartition du coût :
+- **Titre** : Répartition du coût :
 
 | ELEMENTS DU COUT | MONTANT (en Mds€) |
 | --- | --- |
@@ -2284,7 +2280,7 @@ De fait, les ménages les plus modestes bénéficieront même d’une légère p
 Le tableau suivant permet ainsi de constater qu’en moyenne, les ménages des cinq premiers déciles de niveau de vie, qu’il s’agisse de ménages ruraux ou de ménages urbains, sont globalement gagnants à la réforme, tandis que les cinq déciles supérieurs sont en moyenne perdants.
 
 <!-- tableau id=p112-t357 pages=112 -->
-Gain net moyen (€)
+- **Titre** : Gain net moyen (€)
 
 | Déciles de niveau de vie | Rural | Urbain | Ensemble |
 | --- | --- | --- | --- |
@@ -2298,13 +2294,11 @@ Gain net moyen (€)
 | D8 | -14 | -2 | -7 |
 | D9 | -23 | -13 | -17 |
 | D10 | -45 | -21 | -27 |
+
+- **Source** : calculs DGTPE, enquête Budget des familles 2006 (Insee)
+- **Note** : la ruralité correspond ici aux communes de moins de 20 000 habitants.
+- **Lecture** : en moyenne le bilan de la taxe carbone et du crédit d’impôt sera positif de 17€ pour les ménages ruraux du premier décile de niveau de vie.
 <!-- /tableau -->
-
-Source : calculs DGTPE, enquête Budget des familles 2006 (Insee)
-
-Note : la ruralité correspond ici aux communes de moins de 20 000 habitants.
-
-Lecture : en moyenne le bilan de la taxe carbone et du crédit d’impôt sera positif de 17€ pour les ménages ruraux du premier décile de niveau de vie.
 
 ###### 4.1.4 Incidences environnementales
 
@@ -2334,7 +2328,7 @@ Une majoration du crédit d’impôt d’un montant de 10 € a été appliquée
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p113-t220 pages=113 -->
-Economies nettes (-) exprimés en millions d’euros
+- **Titre** : Economies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -2432,10 +2426,8 @@ La mesure doit donner lieu à une information de la Commission européenne en ap
 <!-- p. 116 -->
 <!-- entete-page: 116 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2010 -->
 
-###### 3.3 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
-
 <!-- tableau id=p116-t116 pages=116 -->
-3.3  Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
+- **Titre** : 3.3  Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 |  |
 | --- |
@@ -2479,7 +2471,7 @@ Le remboursement atténue provisoirement le signal prix résultant de la taxe ca
 ###### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p116-t579 pages=116 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -2495,7 +2487,7 @@ Coûts nets ou économies nettes (-) exprimés en millions d’euros
 ###### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p117-t112 pages=117 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou |
 | --- | --- | --- | --- | --- |
@@ -2516,7 +2508,7 @@ Total pour l’ensemble des APU
 ###### Impact sur l’emploi public :
 
 <!-- tableau id=p117-t278 pages=117 -->
-Nombre d’emplois créés ou supprimés (-) exprimé en équivalents temps plein (ETP)
+- **Titre** : Nombre d’emplois créés ou supprimés (-) exprimé en équivalents temps plein (ETP)
 
 |  | 2010 | 2011 | 2012 | 2013 | Total pour les quatre années |
 | --- | --- | --- | --- | --- | --- |
@@ -2786,7 +2778,7 @@ Compte tenu de la répartition des ventes, le gain total serait de 141 M€. Tou
 ###### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p123-t236 pages=123 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -2848,7 +2840,7 @@ I. – Le I de l’article 197 du code général des impôts est ainsi modifié 
 ###### 1.1 Situation actuelle (article 197.Ι du CGI)
 
 <!-- tableau id=p124-t614 pages=124 -->
-Le calcul de l’impôt sur le revenu résulte de l’application au revenu imposable d’un barème dont les taux sont progressifs, de 0 % à 40 %, par tranche :
+- **Titre** : Le calcul de l’impôt sur le revenu résulte de l’application au revenu imposable d’un barème dont les taux sont progressifs, de 0 % à 40 %, par tranche :
 
 | Tranches actuelles de revenus (en euros) | Taux actuels |
 | --- | --- |
@@ -3152,10 +3144,8 @@ Sans objet.
 
 Incidences budgétaires (coûts/économies nets de la mesure proposée) Dépense fiscale / « Niche sociale » :
 
-###### Coûts nets ou économies nettes (-) exprimés en millions d’euros
-
 <!-- tableau id=p130-t245 pages=130 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -3325,7 +3315,7 @@ Sans objet.
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p134-t162 pages=134 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -3489,7 +3479,7 @@ Les deux mesures devraient donc générer un gain net pour l’Etat de l’ordre
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p138-t131 pages=138 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -3703,7 +3693,7 @@ Sans objet (cf. 4.1.2).
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p142-t611 pages=142 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -3853,7 +3843,7 @@ Cette mesure permet de limiter l’impact de la progression de la DGF sur les do
 ##### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p146-t523 pages=146 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -4023,7 +4013,7 @@ Cette disposition est mise en œuvre au sein d’une enveloppe fermée. Néanmoi
 ##### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p150-t595 pages=150 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -4413,7 +4403,7 @@ Plus précisément, cette minoration a une incidence favorable sur le budget de 
 ##### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p162-t569 pages=162 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -4687,7 +4677,7 @@ Cette opération présente toutefois un solde à la charge de l’État évalué
 ##### Incidence budgétaire ou financière de la disposition prévue* :
 
 <!-- tableau id=p169-t190 pages=169 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -4759,10 +4749,8 @@ A cet égard, la CCEC est chargée de contrôler les compensations financières 
 
 ### produit de la taxe intérieure de consommation sur les produits pétroliers (TIPP)
 
-#### Le tableau du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi rédigé :
-
 <!-- tableau id=p171-t249 pages=171 -->
-Le tableau du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi rédigé :
+- **Titre** : Le tableau du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi rédigé :
 
 | RÉGION | Gazole | Supercarburant sans plomb |
 | --- | --- | --- |
@@ -4892,7 +4880,7 @@ Cette opération présente toutefois un solde à la charge de l’État évalué
 ##### Incidence budgétaire ou financière de la disposition prévue* :
 
 <!-- tableau id=p174-t314 pages=174 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -5354,7 +5342,7 @@ Sur un total de recettes de 1 907 M€ (loi de finances pour 2009), la TAC repr�
 ###### 1.2 Description des dispositifs juridiques en vigueur
 
 <!-- tableau id=p185-t543 pages=185 -->
-La TAC, créée en 1999, est codifiée à l’article 302 bis K du code général des impôts. Ses tarifs, qui s’appliquent sur chaque billet en fonction de la destination du vol, sont les suivants :
+- **Titre** : La TAC, créée en 1999, est codifiée à l’article 302 bis K du code général des impôts. Ses tarifs, qui s’appliquent sur chaque billet en fonction de la destination du vol, sont les suivants :
 
 |  |  |
 | --- | --- |
@@ -6079,7 +6067,7 @@ La disposition proposée n’a pas d’incidence sur l’environnement.
 ###### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p204-t282 pages=204 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -6251,7 +6239,7 @@ La disposition proposée n’a pas d’incidence sur l’environnement.
 ###### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p209-t141 pages=209 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -6994,7 +6982,7 @@ En ce qui concerne les coûts induits par le transfert proposé, des discussions
 Au total, les surcoûts récurrents sont estimés par la DGA et le CEA à 2,5 M€ par an.
 
 <!-- tableau id=p228-t348 pages=228 -->
-Le tableau ci-après synthétise les gains et les coûts estimés.
+- **Titre** : Le tableau ci-après synthétise les gains et les coûts estimés.
 
 | (en millions d’euros) | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -7213,10 +7201,8 @@ Le dispositif prévu par cet article entrera en vigueur pour une durée indéter
 
 ### Plafonds des emplois des opérateurs de l’État
 
-#### Le plafond des autorisations d’emplois des opérateurs de l’État pour 2010, exprimé en équivalents temps plein, est fixé à 336 163 emplois. Ce plafond est réparti comme suit :
-
 <!-- tableau id=p234-t227 pages=234-235 -->
-Le plafond des autorisations d’emplois des opérateurs de l’État pour 2010, exprimé en équivalents temps plein, est fixé à 336 163 emplois. Ce plafond est réparti comme suit :
+- **Titre** : Le plafond des autorisations d’emplois des opérateurs de l’État pour 2010, exprimé en équivalents temps plein, est fixé à 336 163 emplois. Ce plafond est réparti comme suit :
 
 | MISSION / PROGRAMME | PLAFOND exprimé en ETP |
 | --- | --- |
@@ -7700,7 +7686,7 @@ Sans objet.
 ###### 3.3 Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p246-t134 pages=246 -->
-La mesure est prorogée d’une année tant pour les métropoles que pour les DOM.
+- **Titre** : La mesure est prorogée d’une année tant pour les métropoles que pour les DOM.
 
 |  |
 | --- |
@@ -7777,7 +7763,7 @@ Le crédit d’impôt est notamment prévu pour favoriser la réalisation de tra
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p247-t234 pages=247 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -8035,7 +8021,7 @@ Par souci de simplification, l’ensemble d’une génération de logements « S
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p253-t415 pages=253 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -8274,7 +8260,7 @@ Il s’ensuit que le parc immobilier sera plus rapidement plus économe en éner
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p259-t644 pages=259 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -8504,7 +8490,7 @@ La méthode d’évaluation de l’incidence budgétaire de la mesure proposée 
 - la prise en compte du rythme de versement du crédit d’impôt (par cinquième chacune des cinq années suivant la mise en force, c’est-à-dire le début du versement du prêt, lequel intervient à hauteur de 50 % l’année de l’émission, c’est-à-dire de l’offre de prêt, et à hauteur du solde l’année suivante, afin de tenir compte de l’étalement sur toute l’année des souscriptions de prêts) ; il convient de préciser que la prorogation tant du dispositif que du doublement selon un rythme décroissant aura un coût brut d’environ 2 Mds€ pour la génération de 2010 ce qui représente un coût net d’environ 1,370 Mds d’€ compte tenu de l’imposition à l’IS de ce crédit d’impôt (cf. tableau ci--dessous) ;
 
 <!-- tableau id=p265-t333 pages=265 -->
-Le tableau complet du coût, étalé sur 2011-2018, est le suivant :
+- **Titre** : Le tableau complet du coût, étalé sur 2011-2018, est le suivant :
 
 | Coût de la prorogation du dispositif actuel (M€) et du doublement en 2010 | Coût de la prorogation du dispositif actuel (M€) et du doublement en 2010 | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale | Année d'imputation de la dépense fiscale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8521,7 +8507,7 @@ Le tableau complet du coût, étalé sur 2011-2018, est le suivant :
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p265-t528 pages=265 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -8655,10 +8641,8 @@ Le barème est changé à compter des immatriculations effectuées le 1er janvie
 <!-- p. 269 -->
 <!-- entete-page: PLF 2010 ÉVALUATIONS PRÉALABLES Projet de loi de finances 269 -->
 
-##### Application à l’outre-mer
-
 <!-- tableau id=p269-t093 pages=269 -->
-Application à l’outre-mer
+- **Titre** : Application à l’outre-mer
 
 |  |
 | --- |
@@ -8729,10 +8713,8 @@ Sans incidence significative sur les administrations publiques.
 
 ##### Dépense fiscale / « Niche sociale » :
 
-##### Coûts nets ou économies nettes (-) exprimés en millions d’euros
-
 <!-- tableau id=p270-t189 pages=270 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -8916,7 +8898,7 @@ Ces dispositions s'appliquent à partir du 1er janvier 2010 en France métropoli
 Il n'est pas prévu de disposition transitoire, mais la mesure entrant en vigueur en fonction des délibérations des Conseils régionaux décidant de participer à un projet du programme global, elle sera en tant que de besoin d'application progressive d'ici à 2020 au plus tard.
 
 <!-- tableau id=p275-t321 pages=275 -->
-La TIC ne s'appliquant pas Outre-mer où le régime des taxes pétrolières relève exclusivement de la compétence des conseils régionaux, la présente disposition ne concerne donc pas ces territoires-ci.
+- **Titre** : La TIC ne s'appliquant pas Outre-mer où le régime des taxes pétrolières relève exclusivement de la compétence des conseils régionaux, la présente disposition ne concerne donc pas ces territoires-ci.
 
 | Application à l’outre-mer |
 | --- |
@@ -9015,7 +8997,7 @@ Les conseils régionaux ne pourront donc faire appel à cette source de financem
 ###### Incidence budgétaire :
 
 <!-- tableau id=p277-t156 pages=277 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -9180,10 +9162,8 @@ Sans objet
 
 L’imposition des indemnités de départ à la retraite serait applicable aux indemnités versées à compter du 1er janvier 2010. Elle s’applique tant en métropole qu’outre-mer.
 
-##### Application à l’outre-mer
-
 <!-- tableau id=p281-t264 pages=281 -->
-Application à l’outre-mer
+- **Titre** : Application à l’outre-mer
 
 |  |
 | --- |
@@ -9247,7 +9227,7 @@ Sans objet
 ##### Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p282-t193 pages=282 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -9405,7 +9385,7 @@ Des dérogations prévoient la taxation en France alors que le prestataire n’y
 - Fait générateur et exigibilité
 
 <!-- tableau id=p291-t113 pages=291 -->
-En vertu de l’article 269 du CGI, le fait générateur et l’exigibilité interviennent pour les prestations de services comme suit :
+- **Titre** : En vertu de l’article 269 du CGI, le fait générateur et l’exigibilité interviennent pour les prestations de services comme suit :
 
 |  | fait générateur | exigibilité |
 | --- | --- | --- |
@@ -9588,10 +9568,8 @@ Options offertes aux Etats membres par les directives 2008/8/CE et 2008/117/CE s
 <!-- p. 296 -->
 <!-- entete-page: 296 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2010 -->
 
-###### 2.2 Description des avantages/inconvénients des différentes options
-
 <!-- tableau id=p296-t095 pages=296 -->
-2.2  Description des avantages/inconvénients des différentes options
+- **Titre** : 2.2  Description des avantages/inconvénients des différentes options
 
 |  | avantages | inconvénients |
 | --- | --- | --- |
@@ -9605,10 +9583,8 @@ Options offertes aux Etats membres par les directives 2008/8/CE et 2008/117/CE s
 <!-- p. 297 -->
 <!-- entete-page: PLF 2010 ÉVALUATIONS PRÉALABLES Projet de loi de finances 297 -->
 
-###### 2.3 Raisons ayant présidé au choix de l’option proposée
-
 <!-- tableau id=p297-t095 pages=297 -->
-2.3  Raisons ayant présidé au choix de l’option proposée
+- **Titre** : 2.3  Raisons ayant présidé au choix de l’option proposée
 
 |  |  |  | motifs |
 | --- | --- | --- | --- |
@@ -9647,10 +9623,8 @@ A compter du 1er janvier 2015, est créé dans le code général des impôts l�
 
 Les dispositions législatives proposées sont la transposition en droit interne des directives communautaires 2008/8/CE, 2008/9/CE du 12 février 2008 et 2008/117/CE du 16 décembre 2008.
 
-###### 3.3 Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
-
 <!-- tableau id=p298-t360 pages=298 -->
-3.3  Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
+- **Titre** : 3.3  Modalités d’application dans le temps (mesures transitoires éventuelles), et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 |  |
 | --- |
@@ -9703,7 +9677,7 @@ Non déterminées
 Dépense fiscale / « Niche sociale » :
 
 <!-- tableau id=p299-t370 pages=299 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -9873,7 +9847,7 @@ La mesure s’appliquera au 1er juillet 2010 et l’impact budgétaire peut êtr
 ###### Incidence budgétaire ou financière de la disposition prévue* :
 
 <!-- tableau id=p303-t303 pages=303 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -11327,7 +11301,7 @@ L’estimation du coût de la mesure en 2010 repose sur le rythme actuel d’emb
 <!-- entete-page: 340 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2010 -->
 
 <!-- tableau id=p340-t092 pages=340 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2010 | 2011 | 2012 | 2013 | Coût pérenne ou éco. pérenne (-) |
 | --- | --- | --- | --- | --- | --- |

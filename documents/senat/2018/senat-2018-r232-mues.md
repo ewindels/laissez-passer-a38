@@ -172,7 +172,7 @@ Ces différentes mesures, qui auront un effet tangible sur le pouvoir d’achat 
 Le tableau suivant récapitule l’impact financier de ces mesures.
 
 <!-- tableau id=p011-t191 pages=11 -->
-Coût pour les administrations publiques des mesures d’urgence économiques et sociales en 2019
+- **Titre** : Coût pour les administrations publiques des mesures d’urgence économiques et sociales en 2019
 
 | Annulation de la hausse de la fiscalité énergétique › Baisse de la CSG sur certaines pensions de retraite (effet IR inclus) › Revalorisation exceptionnelle de la prime d’activité › Mesures relatives aux heures supplémentaires › - dont anticipation de l’exonération de cotisations salariales | 3,9 milliards d’euros › 1,3 milliards d’euros › 2,7 milliards d’euros › 2,4 milliards d’euros › 1,3 milliards d’euros |
 | --- | --- |
@@ -180,9 +180,9 @@ Coût pour les administrations publiques des mesures d’urgence économiques et
 | Prime exceptionnelle | 0 |
 | Gel des augmentations des tarifs réglementés du gaz et de l’électricité et du renforcement du contrôle technique des automobiles | 0 |
 | Total | 10,3 milliards d’euros |
-<!-- /tableau -->
 
-Source : réponses du Gouvernement au questionnaire du rapporteur
+- **Source** : réponses du Gouvernement au questionnaire du rapporteur
+<!-- /tableau -->
 
 À ce stade, une seule mesure de compensation de ce coût financier a été intégrée dans le projet de loi de finances pour 2019 : l’abandon de l’assouplissement de l’exonération partielle d’impôt sur les plus-values à long terme sur la cession de filiales et de titres de participation (dite « niche Copé »), pour un montant de 0,2 milliard d’euros.
 
@@ -203,8 +203,9 @@ La dégradation nette des comptes publics en 2019 s’élèverait donc à 6,4 mi
 
 En conséquence, le Gouvernement a corrigé l’article liminaire du projet de loi de finances pour 2019 à l’occasion de la nouvelle lecture de ce texte à l’Assemblée nationale. Alors que cet article prévoyait à l’origine un solde effectif de 2,8 points de PIB en 2019, il fait désormais apparaître un déficit de 3,2 points de PIB.
 
-<!-- tableau id=p012-t338 pages=12 unite="(en points de PIB)" -->
-Prévision de solde structurel et de solde effectif de l’ensemble des administrations publique figurant à l’article liminaire du PLF 2019
+<!-- tableau id=p012-t338 pages=12 -->
+- **Titre** : Prévision de solde structurel et de solde effectif de l’ensemble des administrations publique figurant à l’article liminaire du PLF 2019
+- **Unité** : (en points de PIB)
 
 |  | Exécution 2017 | Prévision d’exécution 2018 | Prévision 2019 |
 | --- | --- | --- | --- |
@@ -230,8 +231,9 @@ Néanmoins, si le Gouvernement appliquait strictement les principes qu’il a d�
 
 Tableau d’équilibre de l’ensemble des régimes obligatoires de base de la sécurité
 
-<!-- tableau id=p013-t150 pages=13 unite="(en milliards d’euros)" -->
-sociale et du Fonds de solidarité vieillesse compte tenu du présent projet de loi
+<!-- tableau id=p013-t150 pages=13 -->
+- **Titre** : sociale et du Fonds de solidarité vieillesse compte tenu du présent projet de loi
+- **Unité** : (en milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -242,14 +244,14 @@ sociale et du Fonds de solidarité vieillesse compte tenu du présent projet de 
 | Toutes branches (hors transferts entre branches) | 508,3 | 509,2 | - 0,8 |
 | Fonds de solidarité vieillesse (FSV) | 16,5 | 18,4 | - 2,0 |
 | Toutes branches (hors transferts entre branches), y compris FSV | 506,8 | 509,6 | - 2,8 |
-<!-- /tableau -->
 
-Source : réponses du Gouvernement au questionnaire du rapporteur
+- **Source** : réponses du Gouvernement au questionnaire du rapporteur
+<!-- /tableau -->
 
 En ne prenant en compte que le régime général de la sécurité sociale, c’est-à-dire en excluant les régimes spéciaux, le tableau d’équilibre serait le suivant.
 
 <!-- tableau id=p013-t506 pages=13 -->
-Tableau d’équilibre du régime général de la sécurité sociale et du Fonds de solidarité vieillesse compte tenu du présent projet de loi
+- **Titre** : Tableau d’équilibre du régime général de la sécurité sociale et du Fonds de solidarité vieillesse compte tenu du présent projet de loi
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -260,9 +262,9 @@ Tableau d’équilibre du régime général de la sécurité sociale et du Fonds
 | Toutes branches (hors transferts entre branches) | 402,2 | 402,7 | - 0,5 |
 | Fonds de solidarité vieillesse (FSV) | 16,5 | 18,4 | - 2,0 |
 | Toutes branches (hors transferts entre branches), y compris FSV | 401,8 | 404,3 | - 2,5 |
-<!-- /tableau -->
 
-Source : réponses du Gouvernement au questionnaire du rapporteur
+- **Source** : réponses du Gouvernement au questionnaire du rapporteur
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: - 14 - -->
@@ -434,7 +436,7 @@ Dans ces conditions, le salarié sera exonéré des cotisations d’origine lég
 Le tableau suivant, tiré de l'étude d’étude annexée au PLFSS, donne plusieurs cas types pour les salariés du secteur privé. L’exonération concerne alors les cotisations de retraite de base1 et les contributions au régime unifié Agirc-Arrco, variable selon les tranches de rémunérations.
 
 <!-- tableau id=p020-t253 pages=20 -->
-Gain issu du dispositif proposé pour les salariés du secteur privé
+- **Titre** : Gain issu du dispositif proposé pour les salariés du secteur privé
 
 | Salaire horaire brut de base | Rémunération brute d’une heure supplémentaire (taux de majoration de 25 %) | Taux d’exonération salariale | Gain net pour le salarié par heure effectuée | Gain net pour le salarié pour 109 heures effectuées dans l’année |
 | --- | --- | --- | --- | --- |
@@ -442,9 +444,9 @@ Gain issu du dispositif proposé pour les salariés du secteur privé
 | › 1,5 SMIC : 15,08 € | 18,84 € | 11,31 % | 2,13 € | 232,3 € |
 | › 2,2 SMIC : 22,11 € | 27,64 € | 11,33 % | 3,13 € | 341,3 € |
 | › 3,5 SMIC : 35,18 € | 43,97 € | 11,04 % | 4,85 € | 529,1 € |
-<!-- /tableau -->
 
-Source : Étude d’impact annexée au PLFSS pour 2019
+- **Source** : Étude d’impact annexée au PLFSS pour 2019
+<!-- /tableau -->
 
 S’agissant des actifs du secteur public, la situation serait plus contrastée. En effet, le gain net est très dépendant des cotisations exonérées. Or, pour les fonctionnaires, l’exonération ne porterait que sur la cotisation au régime additionnel de la fonction publique (RAFP), au taux de 5 %, car ils ne sont pas soumis aux cotisations sociales de base sur leurs heures supplémentaires.
 
@@ -458,7 +460,7 @@ En revanche, pour les contractuels, l’exonération concernerait aussi bien les
 Le tableau suivant rend compte de quelques situations qui pourraient se présenter.
 
 <!-- tableau id=p021-t172 pages=21 -->
-Gain issu du dispositif proposé pour les agents publics
+- **Titre** : Gain issu du dispositif proposé pour les agents publics
 
 | Statut de l’agent | Traitement indiciaire brut mensuel | Dont heures supplémentaires | Taux d’exonération | Gain net annuel |
 | --- | --- | --- | --- | --- |
@@ -468,9 +470,9 @@ Gain issu du dispositif proposé pour les agents publics
 | › Surveillant brigadier | 3 172 € | 206 € | 5 % | 123,6 € |
 | › Contractuel | 2 650 € | 255 € | 10,1 % | 309,1 € |
 | › Contractuel | 1 557 € | 113 € | 10,1 % | 137 € |
-<!-- /tableau -->
 
-Source : Étude d’impact annexée au PLFSS pour 2019
+- **Source** : Étude d’impact annexée au PLFSS pour 2019
+<!-- /tableau -->
 
 Toutefois, aux termes du IV de l'article 7 de la loi de financement de la sécurité sociale pour 2019, ces dispositions s’appliqueraient aux cotisations dues pour les périodes courant à compter du 1er septembre 2019.
 
@@ -548,16 +550,16 @@ Le seuil est majoré à hauteur de 2 942 euros par demi-part supplémentaire, ce
 En outre, d’autres cotisations et contributions sociales s’ajoutent en fonction du franchissement de ces différents seuils.
 
 <!-- tableau id=p024-t266 pages=24 -->
-Le tableau suivant indique les cotisations et contributions sociales qui s’appliquent à ces revenus, en métropole en 2018 et pour une personne seule.
+- **Titre** : Le tableau suivant indique les cotisations et contributions sociales qui s’appliquent à ces revenus, en métropole en 2018 et pour une personne seule.
 
 | Revenu fiscal de référence de l’année 2016 | Cotisations et contributions sociales applicables aux pensions de retraite et d’invalidité et aux allocations de chômage |
 | --- | --- |
 | Inférieur ou égal à 11 018 € (ou titulaires d’un avantage non contributif de vieillesse) | Néant |
 | › Compris entre 11 019 et 14 403 € | CSG au taux de 3,8 % CRDS au taux de 0,5 % |
 | › Supérieur ou égal à 14 404 € | CSG au taux de 8,3 % (pensions) ou 6,2 % (allocations de chômage) CRDS au taux de 0,5 % CASA au taux de 0,3 % Cotisation maladie au taux de 1 % (avantages de retraite complémentaire et supplémentaire) |
-<!-- /tableau -->
 
-Source : Étude d’impact
+- **Source** : Étude d’impact
+<!-- /tableau -->
 
 L'article 11 du projet de loi de financement de la sécurité sociale a procédé à un assouplissement des conditions d’éligibilité au taux de CSG réduit de 3,8 %.
 
@@ -592,7 +594,7 @@ Au bout du compte, et dans un souci de clarté, le tableau suivant retrace, pour
 <!-- entete-page: - 26 - -->
 
 <!-- tableau id=p026-t119 pages=26 -->
-Revenus nets correspondant aux différents seuils de CSG
+- **Titre** : Revenus nets correspondant aux différents seuils de CSG
 
 | Seuils de CSG en 2019 (France métropolitaine) | Seuil de revenu fiscal de référence pour une personne seule (en année N-2) | Valeur de la demi-part supplémen taire | Seuil de revenu fiscal de référence pour un couple | Équivalent pension nette mensuelle pour une personne seule | Équivalent pension nette mensuelle pour un couple |
 | --- | --- | --- | --- | --- | --- |

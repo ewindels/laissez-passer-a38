@@ -44,7 +44,6 @@ La composition, l’organisation et les modalités de pilotage du réseau France
 [^28]: 28 JUIN 2023
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 #### Organisation du réseau France Travail proposée par la mission de préfiguration
 
@@ -63,7 +62,6 @@ Afin de renforcer le pilotage concerté du réseau, la commission a élargi les 
 - Des comités France Travail seraient constitués à l’échelon régional, à l’échelon départemental et, en tant que de besoin, à l’échelon local, pour coordonner les acteurs et animer les politiques d’emploi et d’insertion sur le territoire.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 L’article 4 prévoit que les représentants nationaux des membres du réseau France Travail signeront une charte d’engagements pour préciser le cadre de coopération des acteurs du réseau et pour prévoir des modalités renforcées de coopération. En outre, pour que les comités territoriaux France Travail soient coprésidés, aux côtés du préfet, par le président de l’exécutif local concerné, il faudra que la collectivité qu’il représente ait signé cette charte.
 
@@ -90,7 +88,6 @@ D’autre part, les missions de Pôle emploi sont renforcées afin qu’il conç
 Afin que toutes les personnes sans emploi puissent entrer dans un parcours d’accompagnement et d’insertion professionnelle, l’article 1er prévoit que seront inscrites sur la liste des demandeurs d’emploi les personnes en recherche d’emploi, les bénéficiaires du RSA et les personnes qui sollicitent l’accompagnement des missions locales ou des Cap emploi.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Cette inscription doit permettre d’assurer l’orientation, par Pôle emploi, les départements et les missions locales de la personne sans emploi vers l’organisme le plus adapté à sa situation afin qu’un accompagnement professionnel ou social lui soit proposé à l’issue d’un diagnostic conduit entre la personne et l’organisme référent. Si la situation de la personne évolue, elle pourra faire l’objet d’une réorientation vers un organisme lui offrant un accompagnement adapté à ses besoins.
 
@@ -128,7 +125,6 @@ Comme l’actuel PPAE, le contrat d’engagement préciserait tant les engagemen
 
 <!-- p. 5 -->
 <!-- entete-page: Ce contrat d’engagement unifié peut offrir un cadre permettant de rendre plus effectifs les -->
-<!-- pied-page: 5 -->
 
 engagements des demandeurs d’emploi. En revanche, l’article 2 ne traduit pas l’exigence, pourtant essentielle afin de garantir le renforcement de l'accompagnement des demandeurs d'emploi dans un parcours plus intensif, de mobiliser les personnes éloignées de l’emploi pendant une durée hebdomadaire prédéfinie. La commission a donc complété la définition du contrat d’engagement afin qu’il précise la durée hebdomadaire d'activité qu'il sera demandé au demandeur d'emploi d'accomplir. Cette durée devra être d’au moins 15 heures.
 
@@ -157,7 +153,6 @@ La commission a veillé à la répartition des compétences entre Pôle emploi e
 La commission a également entendu clarifier l’articulation entre les sanctions applicables aux bénéficiaires du RSA et la mesure de radiation de la liste des demandeurs d’emploi, cette dernière restant l’apanage de Pôle emploi.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Elle a souhaité que, pour les bénéficiaires du RSA, la radiation de la liste des demandeurs d'emploi découle de la radiation de la liste des bénéficiaires du RSA, laquelle continue à relever du président du conseil départemental. Pour les bénéficiaires du RSA dont Pôle emploi est l'organisme référent, l'opérateur proposerait s'il y a lieu au département la radiation de la liste des bénéficiaires du RSA.
 
@@ -182,7 +177,6 @@ Le projet de loi contient des mesures en faveur de l’emploi des personnes en s
 Ainsi, l’article 8 vise à faciliter les démarches des travailleurs en situation de handicap en étendant à toutes les catégories de bénéficiaires de l’obligation d’emploi des travailleurs handicapés (OETH) les droits associés à la reconnaissance de la qualité de travailleur handicapé (RQTH). En outre, il réécrit l’article relatif à la procédure de RQTH en supprimant l’orientation par la commission des droits et de l'autonomie des personnes handicapées (CDAPH) vers le milieu ordinaire, cet accès au marché du travail devenant ainsi de droit.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 La commission a complété ces dispositions en adoptant deux amendements visant :
 
@@ -213,7 +207,6 @@ Il propose que la politique d’accueil du jeune enfant soit conduite dans le ca
 La commission a donc supprimé cette stratégie nationale.
 
 <!-- p. 8 -->
-<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr 8 -->
 
 # La commission a supprimé la stratégie nationale d’accueil du jeune enfant fixée par arrêté ministériel, qui n’est ni utile, ni souhaitable.
 
@@ -228,7 +221,6 @@ Il est prévu qu’en cas de manquement à ses obligations d’autorité organis
 Réunie le mercredi 28 juin 2023 sous la présidence de Catherine Deroche, la commission des affaires sociales a adopté le projet de loi modifié par 70 amendements.
 
 <!-- p. 9 -->
-<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr 9 -->
 
 ## EN SÉANCE
 

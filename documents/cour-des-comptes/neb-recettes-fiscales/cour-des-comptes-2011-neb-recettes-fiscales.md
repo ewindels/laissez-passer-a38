@@ -104,10 +104,8 @@ La présente note fournit une présentation détaillée des recettes fiscales et
 
 En reprenant la présentation traditionnelle de l’article d’équilibre des lois de finances, les recettes fiscales nettes se sont élevées à 255,02 Md€, soit +1,43 Md€ par rapport à 2010, correspondant à des recouvrements bruts de 339,41 Md€, dont se déduisent 84,39 Md€ au titre des remboursements et dégrèvements. Les recettes non fiscales ont atteint 16,38 Md€ après 18,16 Md€ en 2010.
 
-###### Récapitulatif des recettes du budget général 2010-2011
-
 <!-- tableau id=p007-t448 pages=7 -->
-Récapitulatif des recettes du budget général 2010-2011
+- **Titre** : Récapitulatif des recettes du budget général 2010-2011
 
 |  | 2007 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -119,9 +117,9 @@ Récapitulatif des recettes du budget général 2010-2011
 | Montants nets pour le budget général | 228,61 | 168,81 | 197,33 |
 | Evaluation des fonds de concours et crédits correspondants | 3,83 | 3,14 | 3,83 |
 | Montants nets disponibles pour le budget général, y compris fonds de concours | 232,44 | 171,95 | 201,16 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données d’exécution
+- **Source** : Cour des comptes à partir des données d’exécution
+<!-- /tableau -->
 
 Les exercices 2008 à 2010 ayant été profondément marqués par les mesures fiscales du plan de relance et par la réforme de la taxe professionnelle – qui ont modifié l’ordre de grandeur des remboursements et dégrèvements pour le premier et les prélèvements sur recettes au profit des collectivités territoriales pour la seconde – le dernier exercice présentant un profil d’exécution susceptible d’être comparé à 2011 est l’exercice 2007. Pour autant, l’Etat est loin d’avoir retrouvé le niveau de recettes qui était le sien quatre ans auparavant : les recettes de 2011 restent inférieures d’environ 30 Md€ à leur niveau de 2007.
 
@@ -319,17 +317,15 @@ Déduction faite de ces recettes exceptionnelles en 2010, la comparaison 2011/20
 
 ###### Exécution des recettes fiscales entre 2010 et 2011 hors impact
 
-###### 2010 des recettes TP
-
 <!-- tableau id=p017-t203 pages=17 -->
-2010 des recettes TP
+- **Titre** : 2010 des recettes TP
 
 | Exécution 2010 Global | Impact réforme TP sur les recettes fiscales 2010 | Exécution 2010 hors impact réforme TP | Exécution 2011 | Ecart avec 2010 retraité | Variation 2011/2010 en % |
 | --- | --- | --- | --- | --- | --- |
 | 253 593 | -14 500 | 239 093 | 255 016 | 15 923 | 6,7% |
-<!-- /tableau -->
 
-Source : Cour des comptes sur éléments direction du budget
+- **Source** : Cour des comptes sur éléments direction du budget
+<!-- /tableau -->
 
 b) La progression touche tous les impôts, mais de manière inégale : − Le produit de l’IR progresse de 4,1 Md€ soit +8,5 % ;
 
@@ -352,10 +348,8 @@ La progression des recettes de 15,9 Md€, hors impact 2010 de la réforme TP, e
 
 ###### Evolution 2003-2011 des recettes fiscales nettes, hors impact de
 
-###### la réforme de la TP sur les recettes 2010
-
 <!-- tableau id=p018-t213 pages=18 -->
-la réforme de la TP sur les recettes 2010
+- **Titre** : la réforme de la TP sur les recettes 2010
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -378,18 +372,16 @@ Le montant 2011 est encore inférieur, en € courants, de 17,3 Md€ à celui d
 
 Dans le même temps, le produit intérieur brut en valeur a dépassé celui de 2007. Ainsi les recettes fiscales nettes qui représentaient 14,4 % du PIB de 2007 n’en représentent plus, en 2011, que 12,8 %, comme le fait apparaître le tableau ci après :
 
-###### PIB en valeur et recettes fiscales nettes en 2007 et en 2011
-
 <!-- tableau id=p018-t496 pages=18 -->
-PIB en valeur et recettes fiscales nettes en 2007 et en 2011
+- **Titre** : PIB en valeur et recettes fiscales nettes en 2007 et en 2011
 
 | En Md€ | PIB en valeur | Recettes fiscales nettes | % |
 | --- | --- | --- | --- |
 | 2007 | 1 886,8 | 272,3 | 14,4% |
 | 2011 | 1 995,8 | 255,0 | 12,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cet écart négatif avec l’exercice 2007 s’explique avant tout par les baisses d’impôts intervenues en début de période, et dans une moindre mesure, par les transferts de recettes fiscales effectués au profit des organismes de sécurité sociale et des collectivités locales, comme le fait apparaître le tableau ci -après :
 
@@ -398,19 +390,17 @@ Cet écart négatif avec l’exercice 2007 s’explique avant tout par les baiss
 
 ###### Mesures nouvelles et autres variations (transferts et périmètre) de
 
-###### 2007 à 2011
-
 <!-- tableau id=p019-t204 pages=19 -->
-2007 à 2011
+- **Titre** : 2007 à 2011
 
 | En Md€ | 2007 | 2008 | 2009 | 2010 | 2010 retraité Réforme TP | 2011 | 2011 retraité réforme TP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effet des mesures nouvelles et autres variations | -17,5 | -13,9 | -24,9 | 30,8 | 16,3 | -9,6 | 4,9 |
 | 1) Mesures nouvelles | -12,1 | -7,8 | -22,9 | 27,5 | 13,05 | -8,1 | 6,4 |
 | 2) Autres variations (transferts et mesures de périmètre) | -5,4 | -6,6 | -2,0 | 3,3 | 3,3 | -1,5 | -1,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes sur éléments direction du budget
+- **Source** : Cour des comptes sur éléments direction du budget
+<!-- /tableau -->
 
 ###### 5 - Une exécution 2011 en ligne avec la loi de programmation des finances publiques
 
@@ -437,10 +427,8 @@ En résumé, l’augmentation des recettes fiscales nettes de 2011 par rapport �
 
 Le tableau ci après permet de prendre la mesure des sources de variations entre 2010 et 2011.
 
-###### Exécution 2010 et 2011 : les sources de variation
-
 <!-- tableau id=p020-t313 pages=20 -->
-Exécution 2010 et 2011 : les sources de variation
+- **Titre** : Exécution 2010 et 2011 : les sources de variation
 
 |  |  |  |
 | --- | --- | --- |
@@ -457,9 +445,9 @@ Exécution 2010 et 2011 : les sources de variation
 | Mesures nouvelles postérieures à la LFI | 1,3 |  |
 | Sous total | 15,7 | -14,3 |
 | Total en réalisation 2011 | \+1,4 Md€ soit 255,0 Md€ |  |
-<!-- /tableau -->
 
-Source : Cour des comptes sur éléments direction du budget
+- **Source** : Cour des comptes sur éléments direction du budget
+<!-- /tableau -->
 
 [^6]: 6 La Cour a considéré que trois mesures fiscales prises en LFI de 2011 pour un montant de 1,2 M€ – suppression du crédit d’impôt sur les dividendes et contribution supplémentaires de 1% sur les hauts revenus, suppression du plafonnement de la quote-part pour frais et charges sur les dividendes des sociétés-mères – qui ont été classées par la direction du budget en mesures de périmètre parce qu’elles étaient destinées à financer des dépenses d’assurance vieillesse, devaient être reclassées en mesures nouvelles. La conséquence de ce reclassement est par rapport à la présentation retenue par la direction du budget de majorer les mesures nouvelles de la LFI de 1,2 Md€ et de majorer aussi du même montant le coût des mesures de périmètre, les portant de 0,5 Md€ à 1,7 Md€.
 
@@ -484,10 +472,8 @@ Cette baisse des recettes est estimée à -12,6 Md€. Cette diminution apparent
 
 \1. Les incidences de la réforme de la taxe professionnelle sur les recettes 2011 Impact de la réforme de la TP sur les recettes fiscales par rapport à
 
-###### une législation constante (hors réforme TP)
-
 <!-- tableau id=p021-t498 pages=21-22 -->
-une législation constante (hors réforme TP)
+- **Titre** : une législation constante (hors réforme TP)
 
 |  | Impact 2010 par rapport à 2009 | Coût 2011 par rapport à 2009 |
 | --- | --- | --- |
@@ -534,10 +520,8 @@ Les 2,0 Md€ de recettes supplémentaires proviennent essentiellement de la sup
 
 S’agissant de l’impact des mesures antérieures sur l’exercice 2011, la Cour n’a pu connaître les effets de la loi TEPA de 2007, faute d’avoir obtenu du ministère du budget et des comptes publics les éléments d’actualisation demandés.
 
-###### Les mesures antérieures à la LFI de 2011 (hors réforme de TP)
-
 <!-- tableau id=p023-t312 pages=23-24 -->
-Les mesures antérieures à la LFI de 2011 (hors réforme de TP)
+- **Titre** : Les mesures antérieures à la LFI de 2011 (hors réforme de TP)
 
 |  |  |  |
 | --- | --- | --- |
@@ -584,10 +568,8 @@ transfert 1. Les recettes résultant des mesures prises en LFI (+3,4 Md€) Ces 
 
 Le tableau ci après récapitule les recettes supplémentaires et les recettes en moins générées par les décisions fiscales prises en LFI.
 
-###### Les recettes fiscales venant des mesures prises en LFI
-
 <!-- tableau id=p024-t506 pages=24 -->
-Les recettes fiscales venant des mesures prises en LFI
+- **Titre** : Les recettes fiscales venant des mesures prises en LFI
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -609,7 +591,7 @@ Les recettes fiscales venant des mesures prises en LFI
 Reconduction du remboursement immédiat des
 
 <!-- tableau id=p025-t192 pages=25 -->
-créances de CIR pour les PME -0,6
+- **Titre** : créances de CIR pour les PME -0,6
 
 |  |
 | --- |
@@ -632,10 +614,8 @@ créances de CIR pour les PME -0,6
 
 1,1
 
-###### (suite)
-
 <!-- tableau id=p025-t350 pages=25 -->
-(suite)
+- **Titre** : (suite)
 
 |  |  |  |
 | --- | --- | --- |
@@ -646,9 +626,9 @@ créances de CIR pour les PME -0,6
 | › Instauration d'une taxe de risque systémique sur les banques | 0,5 |  |
 | Prorogation en 2011 du dégrèvement de contribution à l'audiovisuel public instauré en 2005 au bénéfice des personnes âgées de plus de 65 ans au 1er janvier 2004. |  | -0,1 |
 | › Relèvement à 19% du taux du prélèvement forfaitaire libératoire applicable aux dividendes et aux produits de placement à revenu fixe. | 0,1 |  |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 \2. Les recettes provenant des mesures fiscales prises en cours d’année dans les LFR (+1,3 Md€)
 
@@ -657,10 +637,8 @@ Ainsi que déjà indiqué, les mesures prises en cours d’année dans le cadre 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Les recettes venant des mesures prises en cours d’année
-
 <!-- tableau id=p026-t191 pages=26 -->
-Les recettes venant des mesures prises en cours d’année
+- **Titre** : Les recettes venant des mesures prises en cours d’année
 
 | En Md€ | Mesures LFR / LFSSR | Mesures LFR / LFSSR |
 | --- | --- | --- |
@@ -683,9 +661,9 @@ Les recettes venant des mesures prises en cours d’année
 | › Réforme du barème de l'ISF |  | -0,4 |
 | › Abrogation du bouclier fiscal et auto-liquidation de ce bouclier en 2011 et 2012 |  | -0,2 |
 | Total | 2,1 | -0,8 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Deux mesures méritent attention. Elles concernent l’impôt sur les sociétés : la limitation des mécanismes de report des déficits (+0,9 Md€), l’abrogation du régime du bénéfice mondial consolidé (+0,6 Md€).
 
@@ -706,27 +684,23 @@ a) Cette croissance spontanée a été, en 2011, de +11,0 Md€ (+4,4 %),
 
 soit la plus forte  depuis 2007 Evolution de la croissance des recettes fiscales constatée à
 
-###### législation et périmètre constants
-
 <!-- tableau id=p027-t495 pages=27 -->
-législation et périmètre constants
+- **Titre** : législation et périmètre constants
 
 |  | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Evolution spontanée des recettes fiscales | 17,0 | 0,4 | 0,8 | 17,6 | 11,9 | 22,6 | 16,4 | 7,1 | -25,8 | 8,6 | 11,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes sur éléments direction du budget b) Cette croissance est inégalement répartie entre les différents impôts
+- **Source** : Cour des comptes sur éléments direction du budget b) Cette croissance est inégalement répartie entre les différents impôts
+<!-- /tableau -->
 
 Le tableau ci après répartit cette croissance spontanée par impôt en indiquant le pourcentage de variation par rapport à l’année dernière.
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### La croissance spontanée par impôt en 2011
-
 <!-- tableau id=p028-t209 pages=28 -->
-La croissance spontanée par impôt en 2011
+- **Titre** : La croissance spontanée par impôt en 2011
 
 |  | Exécution 2010 | Évolution spontanée en 2011 › Md€ | Évolution spontanée en 2011 › en % |  |
 | --- | --- | --- | --- | --- |
@@ -741,9 +715,9 @@ La croissance spontanée par impôt en 2011
 | Enreg, timbre, autres contributions et taxes ind. | 18,8 | 2 |  | 10,4% |
 | Remboursements et dégrèvements (hors IR, IS et TVA) | 21,9 | -0,2 |  | -0,9% |
 | RECETTES FISCALES NETTES | 253,6 | 11 | 4,4% |  |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Elle a été de :
 
@@ -753,10 +727,8 @@ Elle a été de :
 
 ###### Elasticité des recettes fiscales nettes par rapport au PIB
 
-###### (chiffres provisoires)
-
 <!-- tableau id=p028-t577 pages=28-29 -->
-(chiffres provisoires)
+- **Titre** : (chiffres provisoires)
 
 | Année | Élasticité prévue en PLF | Élasticité constatée | Écart |
 | --- | --- | --- | --- |
@@ -914,10 +886,8 @@ l’exécution aurait été supérieure aux prévisions révisées de 0,6 Md€ 
 
 Le tableau ci après établit la comparaison entre les prévisions initiales et l’exécution.
 
-###### Comparaison entre le scénario initial et l’exécution
-
 <!-- tableau id=p034-t284 pages=34 -->
-Comparaison entre le scénario initial et l’exécution
+- **Titre** : Comparaison entre le scénario initial et l’exécution
 
 | Tous impôts confondus | Scénario LFI | Exécution | Ecart › Recettes en | Ecart › Recettes en |
 | --- | --- | --- | --- | --- |
@@ -933,9 +903,9 @@ Comparaison entre le scénario initial et l’exécution
 | (7) Evolution spontanée constatée des recettes fiscales (b) |  | 11,0 |  | -3,4 |
 | Sous-total |  |  | 5,0 | -4,9 |
 | Total 2011 en Prévision (1à 6) et en Réalisation (2 à 7) | 254,9 | 255,0 | 0,1 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes sur éléments direction du budget
+- **Source** : Cour des comptes sur éléments direction du budget
+<!-- /tableau -->
 
 ###### 1 - Une évolution spontanée des recettes sensiblement moins forte que celle initialement attendue
 
@@ -950,10 +920,8 @@ b) Cette moins value confirme l’écart négatif enregistré depuis 2008 entre 
 
 La dernière année où la croissance spontanée, en réalisation, a été supérieure à la prévision est l’année 2007 ainsi que le font ressortir le tableau ci dessous.
 
-###### Les écarts entre la croissance spontanée de la LFI et la réalisation
-
 <!-- tableau id=p035-t259 pages=35 -->
-Les écarts entre la croissance spontanée de la LFI et la réalisation
+- **Titre** : Les écarts entre la croissance spontanée de la LFI et la réalisation
 
 |  | Croissance spontanée des recettes fiscales › Prévisions LFI (Md€) | Croissance spontanée des recettes fiscales › Réalisation | Croissance spontanée des recettes fiscales › Ecarts |
 | --- | --- | --- | --- |
@@ -974,19 +942,17 @@ Le tableau ci après permet de prendre la mesure des écarts entre la prévision
 
 ###### Comparaison scénario LFI – exécution sur l’impact de la
 
-###### réforme de la TP en 2011
-
 <!-- tableau id=p035-t576 pages=35 -->
-réforme de la TP en 2011
+- **Titre** : réforme de la TP en 2011
 
 | En Md€ | Coût (-) de la réforme en 2010 – impact sur les RFN | Coût (-) de la réforme en 2011 – impact sur les recettes fiscales nettes | Impact 2011 / 2010 sur les recettes fiscales nettes: |
 | --- | --- | --- | --- |
 | Estimations en LFI 2011 | 15,0 | -1,8 | -16,8 |
 | Exécution | 14,5 | -0,1 | -14,6 |
 | Écart exécution / prévision PLF2011 | -0,5 | 1,7 | 2,2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -997,10 +963,8 @@ Les écarts sont retracés dans le tableau ci après :
 
 ###### Impact des mécanismes 2011 de la réforme de la TP sur les recettes
 
-###### fiscales 2011 – prévisions et réalisations
-
 <!-- tableau id=p036-t276 pages=36 -->
-fiscales 2011 – prévisions et réalisations
+- **Titre** : fiscales 2011 – prévisions et réalisations
 
 | Impact pour le budget 2011 de l'Etat | Prévisions de la LFI 2011 › Recettes en plus | Prévisions de la LFI 2011 › Recettes en moins | Exécution 2011 › Recettes en plus | Exécution 2011 › Recettes en moins |
 | --- | --- | --- | --- | --- |
@@ -1021,9 +985,9 @@ fiscales 2011 – prévisions et réalisations
 | Affectation transitoire au budget de l'Etat en 2010 (reste de recouvrements en 2011) des nouvelles impositions affectées au budget de l'Etat | Non prévu |  | 0,9 |  |
 | Diminution des dégrèvements d'impôt d'Etat |  |  | 0,3 |  |
 | Impact 2011 sur les recettes fiscales (solde entre 1 et 2) |  | -1,8 |  | -0,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### 3 - Des recettes supérieures à celles prévues venant des autres « mesures nouvelles » (+2,8 Md€)
 
@@ -1177,19 +1141,17 @@ Source : Cour des comptes sur éléments direction du budget
 
 L’exécution présente un fort écart négatif par rapport à la prévision initiale :-5,7 Md€ soit une moins value de -12,9 %. L’écart par rapport à la prévision révisée est de -0,9 Md€. Analyse des écarts entre la prévision initiale et la réalisation :
 
-###### Ecarts prévisions initiales– exécution 2011
-
 <!-- tableau id=p040-t474 pages=40 -->
-Ecarts prévisions initiales– exécution 2011
+- **Titre** : Ecarts prévisions initiales– exécution 2011
 
 | IS | Exécution 2010 | Croissance spontanée | Mesures antérieures à la LFI 2011 | Mesures nouvelles 2011 | Mesures de périmètre et de transfert | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 34,9 | 5,3 | 3,7 | 0,5 | 0,3 | 44,8 |
 | Exécution | 32,9 | 0,5 | 3,7 | 1,8 | 0,3 | 39,1 |
 | Ecarts | -2,0 | -4,8 | 0,0 | 1,3 | 0,0 | -5,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes sur éléments direction du budget
+- **Source** : Cour des comptes sur éléments direction du budget
+<!-- /tableau -->
 
 ##### Ecarts sur la croissance spontanée
 
@@ -1256,10 +1218,8 @@ Cet écart est presque exclusivement imputable aux mesures prises après la LFI 
 
 ###### 3 - Les encaissements de l’IS par acompte
 
-###### Les encaissements de l’IS par acompte
-
 <!-- tableau id=p042-t216 pages=42 -->
-Les encaissements de l’IS par acompte
+- **Titre** : Les encaissements de l’IS par acompte
 
 |  | Versement de solde | Total | Acompte de décembre › Total | Acompte de décembre › dont 5e acompte | Acompte de décembre › dont autolimitation | Total acomptes | Total | R&D › Total | R&D › dont › REIS | Total IS net pur | Total IS net total) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1269,7 +1229,7 @@ Les encaissements de l’IS par acompte
 | 2010 | 10,4 |  | 11 | 3,3 | -1,4 | 38,4 |  | 16,9 | 11,5 | 31,9 | 32,9 |
 | 2011 | 10,6 |  | 11,9 | 3,5 | -1,7 | 41,4 |  | 13,9 | 9,7 | 38,1 | 39,1 |
 
-Source : direction du budget
+- **Source** : direction du budget
 <!-- /tableau -->
 
 Deux observations peuvent être faites :
@@ -1323,19 +1283,17 @@ Source : Cour des comptes sur éléments direction du budget b) Par rapport aux 
 
 ##### − +1,0 Md€ par rapport à la LFI ; − -0,4 Md€ par rapport aux prévisions révisées.
 
-###### Prévisions et réalisations 2011
-
 <!-- tableau id=p043-t490 pages=43 -->
-Prévisions et réalisations 2011
+- **Titre** : Prévisions et réalisations 2011
 
 | TVA (En Md€) | Exécution 2010 | Croissance spontanée | Mesures antérieures à la LFI 2011 | Mesures nouvelles 2011 | Mesures de périmètre et de transfert | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 126,8 | 3,8 | 0,0 | 1,3 | -1,1 | 130,8 |
 | Exécution | 127,3 | 4,5 |  | 1,1 | -1,1 | 131,9 |
 | Ecarts | 0,5 | 0,7 | 0,0 | -0,2 | 0,0 | 1,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes sur éléments direction du budget
+- **Source** : Cour des comptes sur éléments direction du budget
+<!-- /tableau -->
 
 ###### 1. La croissance spontanée
 
@@ -1465,10 +1423,8 @@ Le montant voté en LFI des autres recettes fiscales était de 12,9 Md€. Ce mo
 
 Le passage de 2010 à 2011 est retracé dans le tableau ci-après :
 
-###### Sources de variations 2010-2011 des autres recettes fiscales
-
 <!-- tableau id=p046-t307 pages=46 -->
-Sources de variations 2010-2011 des autres recettes fiscales
+- **Titre** : Sources de variations 2010-2011 des autres recettes fiscales
 
 | En Md€ | Exécution 2010 | Évolution spontanée › Md€ | Évolution spontanée › En % | Mesures nouvelles et changements de périmètre hors TP | Mesures TP | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1477,9 +1433,9 @@ Sources de variations 2010-2011 des autres recettes fiscales
 | Enreg, timbre, autres contributions et taxes ind. | 18,8 | 2 | 10,40% | -0,3 | -4,1 | 16,3 |
 | - Remboursements et dégrèvements d'impôts d'Etat (hors IR, IS et TVA) +R et D d'impôts locaux | 21,9 | -0,2 | -0,90% | 0 | -5,2 | 16,6 |
 | Total | 31,8 | 3 | 9,70% | 0 | -16,5 | 18,3 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### a) La croissance spontanée
 
@@ -1528,19 +1484,17 @@ La baisse des autres recettes fiscales entre 2010 et 2011 est notamment imputabl
 
 ###### 3 - L’exécution 2011 par rapport aux prévisions de l’année
 
-###### Scénario LFI et exécution
-
 <!-- tableau id=p047-t478 pages=47 -->
-Scénario LFI et exécution
+- **Titre** : Scénario LFI et exécution
 
 | ARF (En Md€) | Exécution 2010 | Croissance spontanée | Mesures antérieures à la LFI 2011 | Mesures nouvelles 2011 | Mesures de périmètre et de transfert | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 30,9 | 3,1 | -21,0 | 0,2 | -0,3 | 12,9 |
 | Exécution | 31,8 | 3,0 | -16,9 | 0,6 | -0,3 | 18,3 |
 | Ecarts | 0,9 | -0,1 | 4,1 | 0,4 | 0,0 | 5,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes sur éléments direction du budget
+- **Source** : Cour des comptes sur éléments direction du budget
+<!-- /tableau -->
 
 Les 5,4 Md€ d’écart positif entre le scénario de la LFI et l’exécution 2011 ont trois origines : des recettes supplémentaires sur un certain nombre d’impôts liés au patrimoine mobilier et immobilier, l’affectation en cours d’année des recettes de cotisation foncière des entreprises concernant l’année 2010, de moindres remboursements et dégrèvements en raison notamment du report sur 2012 des remboursements à intervenir sur les contentieux liés au précompte mobilier (Cf supra).
 
@@ -1588,10 +1542,8 @@ Les recettes enregistrées en 2011 s’élèvent à 16,4 Md€, soit un niveau p
 
 Comme le montre le tableau ci-dessous, cette situation contraste avec celle de la plupart des exercices antérieurs, en général caractérisés par une exécution sensiblement différente de la prévision.
 
-###### Ecart de l’exécution à la prévision
-
 <!-- tableau id=p049-t437 pages=49 -->
-Ecart de l’exécution à la prévision
+- **Titre** : Ecart de l’exécution à la prévision
 
 | 2007 › LFI | 2007 › Exéc. | 2008 › LFI | 2008 › Exéc. | 2009 › LFI | 2009 › Exéc. | 2010 › LFI | 2010 › Exéc. | 2011 › LFI | 2011 › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1618,10 +1570,8 @@ missions d’intérêt général (+ 0,1 Md€) ; neutralisation de la remontée 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Les écarts de l’exécution à la LFI par catégorie de recettes
-
 <!-- tableau id=p050-t192 pages=50 -->
-Les écarts de l’exécution à la LFI par catégorie de recettes
+- **Titre** : Les écarts de l’exécution à la LFI par catégorie de recettes
 
 | En millions d'euros | Exécution 2009 | Exécution 2010 | LFI 2011 | Exécution 2011 | Ecart à la prévision (2011) |
 | --- | --- | --- | --- | --- | --- |
@@ -1633,9 +1583,9 @@ Les écarts de l’exécution à la LFI par catégorie de recettes
 | Divers | 4 313 | 4 378 | 3 478 | 3 421 | -1,60% |
 | Total (y compris loyers budgétaires) | 19 452 | 18 156 | 16 873 | 16 378 | -2,90% |
 | Total (hors loyers budgétaires) | 18 787 | 17 060 | 15 742 | 15 293 | -2,90% |
-<!-- /tableau -->
 
-Source : Voies et Moyens
+- **Source** : Voies et Moyens
+<!-- /tableau -->
 
 1 - Par rapport à la LFI, de moindres recettes affectant
 
@@ -1668,19 +1618,17 @@ Les lignes suivantes sont en particulier concernées :
 
 Par rapport à 2010, à périmètre courant, les recettes non fiscales enregistrent un recul important de – 1,8 Md€ (- 10,5 %). Ce constat n’est pas modifié si l’on raisonne à périmètre constant (- 1,4 Md€, soit – 8 %).
 
-###### Comparaison des exercices 2010 et 2011
-
 <!-- tableau id=p051-t624 pages=51 -->
-Comparaison des exercices 2010 et 2011
+- **Titre** : Comparaison des exercices 2010 et 2011
 
 | En millier d'euros | exécution. 2010 (1) | exécution. 2011 (2) | écart (2)-(1) |
 | --- | --- | --- | --- |
 | périmètre courant | 18 157 | 16 378 | -1 779 |
 | mesures de périmètre | -336 |  |  |
 | périmètre constant | 17 822 | 16 378 | -1 444 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
@@ -1697,10 +1645,8 @@ Les prélèvements sur la Caisse des dépôts seraient en baisse de 1,6 Md€15 
 
 ###### Estimation des recettes non fiscales pour 2012 (en milliers
 
-###### d’euros)
-
 <!-- tableau id=p052-t478 pages=52-53 -->
-d’euros)
+- **Titre** : d’euros)
 
 |  |  |
 | --- | --- |
@@ -1738,17 +1684,15 @@ programmation des finances publiques Le rapport annexé au projet de loi de prog
 
 ###### Prévision pluriannuelle des recettes non fiscales (loi de
 
-###### programmation des finances publiques 2011-2014)
-
 <!-- tableau id=p053-t501 pages=53 -->
-programmation des finances publiques 2011-2014)
+- **Titre** : programmation des finances publiques 2011-2014)
 
 | En Md € - périmètre courant | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Prévisions Rapport sur la programmation pluriannuelle des finances publiques 2011-2014 | 18,6 | 16,9 | 19,4 | 22,5 | 23,6 |
-<!-- /tableau -->
 
-Source : LPFP 2011-14
+- **Source** : LPFP 2011-14
+<!-- /tableau -->
 
 Pourtant, la prévision en LFI 2012 est inférieure de 3,8 Md€ à la prévision de décembre 2010 (15,7 Md€ contre 19,4 Md€) inscrite dans le rapport annexé au projet de loi de programmation 2011-2014. La trajectoire prévue semble donc d’ores et déjà hors d’atteinte pour 2012 et 2013.
 
@@ -1765,10 +1709,8 @@ Pourtant, la prévision en LFI 2012 est inférieure de 3,8 Md€ à la prévisio
 
 #### financiers en forte baisse
 
-###### Produits des participations dans les entreprises financières
-
 <!-- tableau id=p054-t284 pages=54 -->
-Produits des participations dans les entreprises financières
+- **Titre** : Produits des participations dans les entreprises financières
 
 | en M€ | Exécution 2010 | LFI 2011 | Exécution 2011 | Ecart exécution - LFI |
 | --- | --- | --- | --- | --- |
@@ -1781,9 +1723,9 @@ Produits des participations dans les entreprises financières
 | dont Caisse nationale prévoyance |  |  | 5 |  |
 | dont IEOM |  |  | 9 |  |
 | Total | 3 284 | 3 329 | 2 808 | -521 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le produit des participations dans les entreprises financières a été en retrait de plus de 500 M€ par rapport à la LFI (- 16 %). La société de prise de participation de l’Etat (SPPE), l’Agence française de développement (AFD) et la Caisse des dépôts ont enregistré les écarts les plus importants à la prévision. L’exécution 2011 est en baisse de 476 M€ par rapport à 2010.
 
@@ -1802,10 +1744,8 @@ Le dividende de l’Agence française de développement s’établit à 71 M€ 
 
 Les prélèvements effectués sur la Caisse des dépôts et consignations sont supérieurs de 43 M€ à la LFI (+2,6 %) si l’on s’en tient au dividende et recettes assimilées (contribution représentative de l’impôt sur les sociétés) ; si l’on y intègre le prélèvement sur le résultat annuel de la gestion du Fonds d’épargne, ils sont en retrait de 222 M€ (-8 %). Leur niveau demeure cependant très supérieur au résultat enregistré en 2010, et retrouve un niveau proche de celui de 2007, avant la crise.
 
-###### Versements effectués par la CDC (2007-2011)
-
 <!-- tableau id=p055-t529 pages=55 -->
-Versements effectués par la CDC (2007-2011)
+- **Titre** : Versements effectués par la CDC (2007-2011)
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | LFI 2011 | exécution 2011 | Ecart LFI - exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1813,9 +1753,9 @@ Versements effectués par la CDC (2007-2011)
 | CRIS | 516 | 383 | 59 | 511 | 371 | 545 | 174 |
 | Prélèvement sur le Fonds d'épargne | 923 | 743 | 0 | 742 | 1230 | 965 | -265 |
 | Total | 2822 | 2063 | 59 | 1913 | 2 901 | 2679 | -222 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Dans le détail, les recettes tirées de la CDC peuvent s’analyser comme suit.
 
@@ -1826,18 +1766,16 @@ La contribution représentative de l’IS (CRIS)  est supérieure à la prévisi
 
 Le montant du dividende subit fortement l’impact de la modification des règles présidant à son calcul. Jusqu’à l’année dernière, le bénéfice net de la CDC était réparti en « trois tiers » : 1/3 à l’Etat, 1/3 aux fonds propres, 1/3 au financement des missions d’intérêt général. Dorénavant, le dividende est porté à 50 % du résultat net consolidé, ce qui est favorable pour l’Etat, et plafonné à 75 % du résultat social afin de ne pas dégrader les fonds propres de la CDC. Le tableau ci-dessous montre que la nouvelle méthode de calcul a été favorable à l’Etat pour le calcul du dividende, supérieur de 122 M€ en 2011 à celui qui aurait été obtenu précédemment.
 
-###### Calcul du dividende de la CDC
-
 <!-- tableau id=p056-t396 pages=56 -->
-Calcul du dividende de la CDC
+- **Titre** : Calcul du dividende de la CDC
 
 | En M€ | Résultat net consolidé | Résultat social | Dividende |
 | --- | --- | --- | --- |
 | Ancienne méthode | 2 151 | 1 118 | 717 |
 | Nouvelle méthode |  |  | 839 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ce résultat a d’autre part été majoré par une application rétroactive de la règle des 50 % au résultat de 2009. Les recettes ont été augmentées par ce moyen de 330 M€. En dépit de cette majoration quelque peu artificielle, le total du dividende a été inférieur à la prévision (à 1 169 M€, contre 1 300 M€).
 
@@ -1860,10 +1798,8 @@ Le dividende versé par la Banque de France en 2011, à 1,55 Md€, apparaît en
 
 Contrastant avec les résultats des entreprises financières, ceux des entreprises non financières sont en augmentation de 330 M€ (8,1 %) par rapport à l’année précédente et supérieurs à la LFI (à 4,4 Md€, soit +5,1 %).
 
-###### Recettes issues des entreprises non financières
-
 <!-- tableau id=p057-t530 pages=57-58 -->
-Recettes issues des entreprises non financières
+- **Titre** : Recettes issues des entreprises non financières
 
 | en M € | 2008 | 2009 | 2010 (LFI) | 2010 (exec) | PLF 2011 | Exécution 2011 | Ecart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1961,10 +1897,8 @@ Les recettes classées en catégorie « Divers » ont été légèrement inféri
 
 Les reversements de la compagnie française d’assurance pour le commerce extérieur (COFACE), avec 450 M€ en exécution, ont été inférieurs à la LFI (-150 M€) et à l’exécution 2010 (-400 M€). Ce résultat s’explique par une évolution économique défavorable et un risque de sinistralité plus élevé. Les prélèvements effectués sur la COFACE continuent donc de s’inscrire dans une tendance baissière, comme déjà indiqué dans la NEB de l’année dernière.
 
-###### Prélèvements effectués par l’Etat sur la COFACE (en Md€)
-
 <!-- tableau id=p062-t294 pages=62 -->
-Prélèvements effectués par l’Etat sur la COFACE (en Md€)
+- **Titre** : Prélèvements effectués par l’Etat sur la COFACE (en Md€)
 
 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1990,10 +1924,8 @@ compte de l’Etat à Natixis Le prélèvement sur le solde trésorerie du compt
 
 Les fonds de concours et attributions de produits sont, comme tous les ans, très inégalement répartis entre les ministères et les missions. L’Ecologie représente 59 % des montants concernés (essentiellement en raison du rôle joué par l’Agence de financement des infrastructures de France – AFITF – qui intervient en particulier sous la forme de fonds de concours attribués à l’Etat). La Défense vient en seconde position (25 %), loin devant l’Enseignement supérieur (4 %).
 
-###### Fonds de concours et attributions de produits sur le budget général21
-
 <!-- tableau id=p063-t332 pages=63 -->
-Fonds de concours et attributions de produits sur le budget général21
+- **Titre** : Fonds de concours et attributions de produits sur le budget général21
 
 | missions | LFI 2011 › AE | LFI 2011 › CP | Montants rattachés 2011 (DB) › AE | Montants rattachés 2011 (DB) › CP | Ecarts montants rattachés- LFI › AE | Ecarts montants rattachés- LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2024,9 +1956,9 @@ Fonds de concours et attributions de produits sur le budget général21
 | Travail et emploi | 75 730 000 | 75 730 000 | 51 281 321 | 51 281 321 | -24 448 679 | -24 448 679 |
 | Ville et logement | 13 130 000 | 93 130 000 | 1 859 558 | 1 860 571 | -11 270 442 | -91 269 429 |
 | TOTAL | 3 412 678 978 | 3 226 469 395 | 7 501 984 988 | 3 828 887 755 | 4 089 306 010 | 602 418 360 |
-<!-- /tableau -->
 
-Source: d’après données direction du budget
+- **Source** : d’après données direction du budget
+<!-- /tableau -->
 
 [^21]: 21 Sur le budget annexe Contrôle et exploitation aériens, 23,8 M€ en AE=CP ont été rattachés.
 

@@ -121,10 +121,9 @@ Le Gouvernement poursuit des politiques publiques de solidarité et de cohésion
 
 Le programme 137 « Egalité entre les femmes et les hommes »  vise à impulser et coordonner les actions relatives à l’égalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale, à la promotion des droits et à la prévention et la lutte contre les violences faites aux femmes. La politique de l’égalité entre les femmes et les hommes s’inscrit ainsi dans une démarche interministérielle et partenariale qui permet par effet de levier budgétaire, sur les champs d’intervention du programme, de mobiliser des partenaires (européens, nationaux, territoriaux, mais aussi des entreprises et des branches professionnelles), ainsi que leurs financements. Enfin la mission comporte le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative », dont le responsable est le directeur des finances, des achats et des services, qui porte l’ensemble des moyens de fonctionnement des administrations des secteurs des affaires sociales, de la santé, du sport, de la jeunesse, de la vie associative ainsi que les dépenses de personnel du secteur droits des femmes et une partie des emplois consacrés à la politique du logement et de l’hébergement d’urgence. Sur le terrain, il permet de financer le fonctionnement des directions régionales de la jeunesse, des sports et de la cohésion sociale et des agences régionales de santé, ainsi qu’une fraction de celui des directions départementales interministérielles de la cohésion sociale et de la protection des populations. Le programme vise à fournir à l’ensemble de ces services un appui de qualité pour l’exercice de leurs missions et à optimiser les moyens et les modes de fonctionnement dans une logique d’efficacité et de maîtrise des coûts. Ces objectifs ont été réaffirmés dans le cadre de la réorganisation des directions supports des ministères en charge du travail, de l’emploi, des affaires sociales, de la santé, du sport, de la jeunesse et de la vie associative, en administration centrale, réalisée fin 2013. Cette réorganisation va permettre aux ministères sociaux de contribuer pleinement à l’effort de réduction des déficits publics et de maîtrise de la dépense publique qui se traduira en 2015 par une diminution de 5 % des dépenses de fonctionnement courant inscrites sur le programme et des économies en termes de loyers et de coût d’entretien induites par la fin des travaux de rénovation de l’immeuble Duquesne, siège des ministères sociaux, et le regroupement mi-2014 dans un seul immeuble des services situés à Montparnasse. La qualité de la gestion des ressources humaines, dans le cadre de la mutualisation des outils avec le secteur travail, sera quant à elle un axe majeur L’accent sera en particulier mis par la direction des ressources humaines sur les conditions de travail des agents, sur le dialogue social dans le respect de l’identité de chaque ministère, sur la proximité avec les réseaux territoriaux et sur la facilitation des parcours professionnels.
 
-### ÉVOLUTION DES CRÉDITS POUR 2015-2017
-
-<!-- tableau id=p009-t533 pages=9 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS POUR 2015-2017
+<!-- tableau id=p009-t533 pages=9 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2015-2017
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2014 au format 2015 (1) CP | PLF 2015 CP | 2016 CP | 2017 CP |
 | --- | --- | --- | --- | --- |
@@ -156,7 +155,7 @@ La mission « Solidarité, insertion et égalité des chances » poursuit de nom
 ### Indicateur P304.1.1 : Part des foyers allocataires du RSA sans emploi dont au moins un des membres reprend une activité
 
 <!-- tableau id=p011-t459 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -171,7 +170,7 @@ La mission « Solidarité, insertion et égalité des chances » poursuit de nom
 ### Indicateur P304.5.1 : Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- tableau id=p011-t643 pages=11 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -189,7 +188,7 @@ La mission « Solidarité, insertion et égalité des chances » poursuit de nom
 ### Indicateur P157.1.1 : Qualité des processus de décision des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p012-t190 pages=12 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -364,10 +363,8 @@ Dans le champ du soutien à la jeunesse vulnérable, les efforts de rationalisat
 <!-- p. 23 -->
 <!-- entete-page: PLF 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire PROJET ANNUEL DE PERFORMANCES Programme n° 304 23 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p023-t176 pages=23 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -437,7 +434,7 @@ Parmi les foyers reprenant une activité, la part de ceux dont le nouvel actif e
 ### INDICATEUR 1.2 : Part des foyers bénéficiaires du RSA en emploi dont les revenus sont supérieurs à 150% du montant forfaitaire
 
 <!-- tableau id=p025-t628 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -462,7 +459,7 @@ L’indicateur est calculé sur la moyenne des 4 trimestres de l’année. On co
 ### INDICATEUR 1.3 : Taux de sortie du RSA pour dépassement de ressources
 
 <!-- tableau id=p026-t219 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -487,7 +484,7 @@ Les bénéficiaires du RSA sans activité ou qui ne tirent de leur activité que
 ### INDICATEUR 2.1 : Part des bénéficiaires du RSA sans activité inscrits au Pôle Emploi
 
 <!-- tableau id=p027-t148 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,7 +507,7 @@ L’objectif poursuivi dans le champ de l’adoption internationale est d’augm
 ### INDICATEUR 3.1 : Proportion d’adoptions internationales réalisées par l’intermédiaire de l’Agence française de l’adoption
 
 <!-- tableau id=p028-t160 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -530,7 +527,7 @@ L’objectif vise à développer le dispositif national d’alerte sur les situa
 ### INDICATEUR 4.1 : Taux d’appels traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les enfants (SNATED) et suites données par les Conseils généraux
 
 <!-- tableau id=p028-t664 pages=28-29 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,10 +605,8 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t254 pages=31 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -625,10 +620,8 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 | Total |  | 3 081 440 | 2 628 163 811 | 2 631 245 251 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t463 pages=31 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -647,10 +640,8 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -664,10 +655,8 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 | Total |  | 0 | 3 208 102 | 881 656 411 | 884 864 513 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t463 pages=32 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -684,10 +673,8 @@ Depuis 2009, la mesure de la dispersion des services et des départements par ra
 <!-- p. 33 -->
 <!-- entete-page: PLF 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 33 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t237 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -710,10 +697,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (11)
-
-<!-- tableau id=p034-t342 pages=34-35 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
+<!-- tableau id=p034-t342 pages=34-35 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -790,10 +776,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (11)
 <!-- p. 35 -->
 <!-- entete-page: PLF 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 35 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p035-t612 pages=35-36 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p035-t612 pages=35-36 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -847,10 +832,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p037-t221 pages=37 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -866,10 +849,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (6)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MODIFICATIONS DE MAQUETTE
-
 <!-- tableau id=p037-t479 pages=37 -->
-MODIFICATIONS DE MAQUETTE
+- **Titre** : MODIFICATIONS DE MAQUETTE
 
 | LFI 2014 sortante › Programmes 2014 | LFI 2014 sortante › Autorisations d’engagement | LFI 2014 sortante › Crédits de paiement | LFI 2014 entrante › Autorisations d’engagement | LFI 2014 entrante › Crédits de paiement | LFI 2014 entrante › Programmes 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -887,10 +868,9 @@ Le Président de la République a annoncé en août 2014 deux nouvelles mesures 
 <!-- p. 38 -->
 <!-- entete-page: 38 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p038-t153 pages=38 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p038-t153 pages=38 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
@@ -908,10 +888,8 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p039-t196 pages=39 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -964,10 +942,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 2 631 245 251 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p039-t531 pages=39 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -984,7 +960,7 @@ Les 12 115 486,89 € correspondent à des autorisations d’engagement pour les
 ### ACTION n° 11 Revenu de solidarité active
 
 <!-- tableau id=p040-t213 pages=40 -->
-88,6 %
+- **Titre** : 88,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -997,10 +973,8 @@ Le revenu de solidarité active (RSA), généralisé en métropole depuis le 1er
 <!-- p. 41 -->
 <!-- entete-page: PLF 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 41 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t149 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1031,7 +1005,7 @@ Compte tenu de l’extinction du RSTA au 1er juin 2013 et de l’entrée en vigu
 <!-- entete-page: 42 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p042-t144 pages=42 -->
-Le tableau ci-après détaille le nombre de bénéficiaires et les montants moyens servis :
+- **Titre** : Le tableau ci-après détaille le nombre de bénéficiaires et les montants moyens servis :
 
 | Déterminants de la dépense | Cible (prévue en PAP 2009) | 2009 (constaté) | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 Prévision (PAP 2014) | 2015 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1039,7 +1013,7 @@ Le tableau ci-après détaille le nombre de bénéficiaires et les montants moye
 | Montant moyen mensuel de l'allocation | 109 € | 178 € | 173 € | 179 € | 183 € | 190 € | 182 €* | 200 € |
 | RSA activité (en M€) |  | 624 M€ | 1 330 M€ | 1 480 M€ | 1 571 M€ | 1 688 M€ | 1 810 M€ | 1 951 M€ |
 
-* le nombre de bénéficiaires et le montant moyen de l’allocation n’incluent pas les bénéficiaires du RSA-DOM
+- **Note** : * le nombre de bénéficiaires et le montant moyen de l’allocation n’incluent pas les bénéficiaires du RSA-DOM
 <!-- /tableau -->
 
 RSA jeunes En application de l’article R. 262-7-1 du code de l’action sociale et des familles, le RSA peut être accordé depuis 2010 à un jeune actif de moins de 25 ans (âge minimum antérieurement requis pour ouvrir droit au revenu minimum d’insertion), dès lors qu’il a exercé une activité professionnelle antérieure équivalent à deux ans d’activité à temps plein sur une période de référence de trois ans précédant la date de la demande. Par exception au dispositif de droit commun, qui prévoit un partage de financement du RSA entre les départements et le FNSA, l’intégralité du RSA versé aux moins de 25 ans (part socle et part activité) est prise en charge par le FNSA depuis 2010. Ce mode de financement dérogatoire est prolongé en 2015 par une disposition du projet de loi de finances pour 2015 dans l’attente d’une éventuelle réforme du RSA. La prévision du montant des dépenses du RSA jeunes reste stable en lien avec la prévision de stabilité des bénéficiaires et est estimée à 26,0 M€ pour 2015.
@@ -1080,7 +1054,7 @@ Fraction de la contribution exceptionnelle de solidarité : 200 M€
 La fraction des recettes de la contribution exceptionnelle de solidarité, désormais affectée au FNSA, vient compléter la dotation budgétaire du programme 304 afin de financer la hausse des dépenses liées à l’effort exceptionnel en faveur des bénéficiaires du RSA.
 
 <!-- tableau id=p043-t418 pages=43 -->
-Le tableau ci-dessous détaille les prévisions de recettes et dépenses du FNSA :
+- **Titre** : Le tableau ci-dessous détaille les prévisions de recettes et dépenses du FNSA :
 
 | en M€ | Prévision 2015 |
 | --- | --- |
@@ -1098,7 +1072,7 @@ Le tableau ci-dessous détaille les prévisions de recettes et dépenses du FNSA
 ### ACTION n° 12 Economie sociale et solidaire
 
 <!-- tableau id=p043-t602 pages=43 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1155,7 +1129,7 @@ D’autre part, ils permettront d’appuyer la mobilisation des acteurs de l’E
 L’identification des opportunités de développement du secteur sera également encouragée avec la mise en place d’un programme de recherche et par le soutien à l’observation de l’ESS. Un soutien aux orientations du Conseil supérieur de l’économie sociale et solidaire sera apporté par le financement d’études spécifiques. Enfin, au niveau déconcentré, en lien avec le réseau des correspondants régionaux de l’économie sociale, la DGCS poursuivra une politique de développement territorial de l’économie sociale et solidaire par le soutien d’expérimentations, de soutien aux innovations du secteur et d’évaluation de ces actions (0,04 M€), ACTION n° 13 Autres expérimentations
 
 <!-- tableau id=p045-t450 pages=45 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1181,7 +1155,7 @@ La dotation 2015 de 893 855 € en AE=CP permettra d’accompagner le développe
 Dans le cadre de la mise en œuvre du Plan de lutte contre la pauvreté et pour l’inclusion sociale, et au travers de la démarche AGILLE « Améliorer la Gouvernance et développer l’Initiative Locale pour mieux Lutter contre l’Exclusion », ils doivent également permettre le développement de démarches d'ingénierie sociale au profit des services déconcentrés et décentralisés pour renforcer leur capacité d’appui aux initiatives visant à renforcer le lien social et le développement social dans les territoires. L’ANSA apporte un appui technique à ces travaux notamment en développant l’animation du club des expérimentateurs qui se rattache à la mission d’expérimentation/modélisation/diffusion de la démarche. L’action de collecte et de mise en forme et diffusion des pratiques inspirantes des conseils généraux en matière d’insertion des personnes est intégrée dans le chantier du club des expérimentateurs ACTION n° 14 Aide alimentaire
 
 <!-- tableau id=p046-t319 pages=46 -->
-1,2 %
+- **Titre** : 1,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1211,7 +1185,7 @@ Le montant consacré à l’aide alimentaire en 2015 est de 32,64 M€ (AE=CP) s
 Cette dotation est destinée : - à l’achat de denrées dans le cadre du FEAD. Ces achats sont réalisés par France AgriMer, établissement public administratif, au profit des associations têtes de réseaux nationales habilitées à mettre en œuvre l’aide alimentaire et retenues pour bénéficier des denrées achetées au moyen des crédits institutionnels. France AgriMer réalise à cette fin des appels d’offres et gère le dispositif ; - à l’achat de denrées pour les épiceries sociales qui ne peuvent pas bénéficier du programme européen, compte tenu du principe de gratuité de distribution dans le cadre du FEAD. Les achats de denrées sont soit réalisés par FranceAgrimer pour le compte des associations soit réalisés directement par les associations ; - aux services déconcentrés chargés de la cohésion sociale pour l’appui à la gestion locale de l’aide alimentaire et au fonctionnement des lieux de distribution ; - aux associations pour leur fonctionnement (Secours Populaire, Croix Rouge, Restos du cœur, Réseau Cocagne, Fasti). L’ensemble de ces financements contribue à assurer la mise à disposition d’une aide alimentaire à plus de 4  millions de personnes. ACTION n° 15 Qualification en travail social
 
 <!-- tableau id=p047-t400 pages=47 -->
-0,2 %
+- **Titre** : 0,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1224,10 +1198,8 @@ Diplômes d’État, les 14 diplômes du travail social sont créés et organis�
 <!-- p. 48 -->
 <!-- entete-page: 48 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t149 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1244,7 +1216,7 @@ Le montant consacré à la qualification en travail social en 2015 est de 2 M€
 ### ACTION n° 16 Protection juridique des majeurs
 
 <!-- tableau id=p049-t159 pages=49 -->
-9,2 %
+- **Titre** : 9,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1277,7 +1249,7 @@ Le tableau ci-après récapitule la répartition des financeurs publics en fonct
 La maîtrise au niveau national de l’évolution de la valeur du point service permet de répondre à l’objectif de réduction des écarts entre les services les plus dotés et les moins dotés. Ainsi le calcul de la dotation 2015 pour les services est fondé sur les éléments suivants : - l’augmentation du nombre de mesures, estimée pour 2015 à 2,05 %, se traduira par une évolution du nombre de points de +2 % ; - un effort pour maintenir la valeur du point, grâce à la revalorisation globale des budgets de 3,66 %, qui repose sur un effet correspondant à la prise en compte à la fois d’un effet prix de 1,5 % et d’un effet lié à la revalorisation de la masse salariale de 1,6 %. En 2015, cette revalorisation intègre à la fois les effets conventionnels (GVT) qui s’appliquent sur ce secteur et l’impact de la loi de sécurisation de l’emploi qui oblige au financement d’une complémentaire santé d’ici le 1er janvier 2016. Des moyens seront accordés aux services qui doivent faire face à l’augmentation de leur charge de travail. L’attribution de ceux-ci s’intègre dans le cadre de la politique de réduction des écarts portée par le responsable de programme. L’évolution de la valeur du point service entre 2014 et 2015 de 1,6 % permet donc de poursuivre l’effort de convergence tarifaire en réduisant les disparités de coût constatées entre structures. Pour les mandataires individuels, la dotation 2015 s’élève à 31 M€ et intègre un effet volume  de 7,82 %, correspondant à l’évolution estimée du nombre de mesures confiées à cette catégorie d’intervenant. L’estimation de l’évolution des mesures confiées aux mandataires individuels présente, malgré son niveau élevé, une décélération qui s’explique par la mise en place de différents leviers de pilotage, notamment le meilleur encadrement des conditions d’encadrement des mandataires individuels prévu par l’article 27 du projet de loi portant adaptation de la société au vieillissement. Enfin, le montant de la dotation 2015 des services situés à Mayotte et à Saint-Pierre et Miquelon (non financés sous DGF) s’élève à 0,04 M€. ACTION n° 17 Protection et accompagnement des enfants, des jeunes et des familles vulnérables
 
 <!-- tableau id=p051-t519 pages=51 -->
-0,6 %
+- **Titre** : 0,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1298,10 +1270,8 @@ Les crédits de l’action 17 du programme financent principalement :
 <!-- p. 52 -->
 <!-- entete-page: 52 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t149 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1351,10 +1321,9 @@ L’action 17 du programme 304 contribue par ailleurs à hauteur de 5,46 M€ au
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p054-t234 pages=54 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p054-t234 pages=54 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1366,10 +1335,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les transferts correspondent aux crédits versés à l’agence de services et de paiement (3,4 M€) pour les dépenses de certification des diplômes de validation des acquis de l’expérience transférées au programme 304 et à FranceAgrimer (12,09 M€). CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p054-t449 pages=54 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1382,10 +1349,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p054-t630 pages=54 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1409,10 +1374,9 @@ PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 En 2015, il est prévu de verser une subvention d’un montant de 2,87 M€ à l’Agence française de l’adoption (AFA), ce qui représente une diminution de 2 % par rapport au montant de la LFI 2014. Une nouvelle convention d’objectifs et de gestion sera conclue en 2015 avec l’AFA. Elle sera l’occasion pour l’Etat de demander à l’opérateur de poursuivre les efforts en termes d’amélioration de son efficacité et de rationalisation de ses coûts de fonctionnement et de déplacement, dans le cadre plus global de la réflexion sur sa fusion avec le GIPED.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p055-t349 pages=55 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p055-t349 pages=55 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1426,7 +1390,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p055-t537 pages=55 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1446,7 +1410,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 56 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 OPÉRATEURS PLF 2015 -->
 
 <!-- tableau id=p056-t131 pages=56 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1462,8 +1426,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p056-t347 pages=56 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p056-t347 pages=56 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1472,10 +1437,8 @@ Avertissement : Les dépenses 2014 présentées par destination n’incluent pas
 
 Le budget prévisionnel 2014 de l’AFA a été établi sur la base de 4,68 M€ dont 2,85 M€ de subvention de l’Etat. Les dépenses se répartissent comme suit : - 30 000 € pour l’investissement (même montant qu’en 2013), - 1 170 500 € pour le fonctionnement, - 1 551 158 € pour la valorisation prévisionnelle de l’apport des départements à son action, - 1 930 066 € pour la masse salariale (baisse de 4,7 % et poursuite de la politique de rationalisation et d’harmonisation des salaires).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p056-t545 pages=56 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -1502,7 +1465,7 @@ MISSION SOLIDARITÉ, INSERTION ET EGALITE DES CHANCES
 P304 Inclusion sociale, protection des personnes et
 
 <!-- tableau id=p057-t396 pages=57 -->
-économie sociale et solidaire
+- **Titre** : économie sociale et solidaire
 
 |  |
 | --- |
@@ -1542,7 +1505,9 @@ déconcentrées
 
 Le schéma ci-dessus présente les déversements du programme 304 « Inclusion sociale, protection des personnes et économie sociale et solidaire ». La flèche rouge épaisse représente les déversements entrants dont bénéficie le programme 304. En effet, l’activité des programmes 124 « Conduite et soutien des politiques sociales, sanitaires, du sport, de la jeunesse et de la vie associative », 309 « Entretien des bâtiments de l’Etat » et 333 « Moyens mutualisés des administrations déconcentrées » concourt à l’action du programme 304. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p058-t330 pages=58 unite="(en milliers d’euros)" -->
+<!-- tableau id=p058-t330 pages=58 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Revenu de solidarité active | 2 330 900 |  | \+1 130 | 2 332 030 | \+0 % |
@@ -1554,10 +1519,12 @@ Le schéma ci-dessus présente les déversements du programme 304 « Inclusion s
 | 17 - Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 15 276 |  | \+11 275 | 26 551 | \+73,8 % |
 | Total | 2 631 245 |  | \+68 491 | 2 699 736 | \+2,6 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p058-t530 pages=58 unite="(en milliers d’euros)" -->
+<!-- tableau id=p058-t530 pages=58 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -68 491 |
@@ -1571,10 +1538,8 @@ Le schéma ci-dessus présente les déversements du programme 304 « Inclusion s
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p058-t746 pages=58 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -1586,10 +1551,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 <!-- p. 59 -->
 <!-- entete-page: PLF 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire ANALYSE DES COÛTS Programme n° 304 59 -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p059-t139 pages=59 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -1744,7 +1707,7 @@ La cible 2015 est fixée à 3 mois. Il s’agit d’un délai volontariste infé
 ### INDICATEUR 1.2 : Qualité des décisions de la commission des droits et de l’autonomie (CDAPH) des maisons départementales des personnes handicapées (MDPH)
 
 <!-- tableau id=p067-t409 pages=67 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1805,7 +1768,7 @@ L’effort exigé des ESAT de rechercher des solutions d’insertion en milieu o
 ### INDICATEUR 2.1 : Part des travailleurs handicapés (en ESAT) concernés par une formation ou par une mise en emploi en milieu ordinaire
 
 <!-- tableau id=p069-t234 pages=69 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1837,7 +1800,7 @@ La croissance des revenus d’activité des bénéficiaires de l’AAH est le si
 ### INDICATEUR 3.1 : Part des allocataires de l’AAH percevant une rémunération d’activité
 
 <!-- tableau id=p070-t148 pages=70 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1893,7 +1856,7 @@ Concomitamment à cette réorganisation du dispositif global se poursuit le dév
 ### INDICATEUR 4.1 : Taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- tableau id=p071-t415 pages=71 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1915,10 +1878,8 @@ La valeur de 80 % retenue comme cible pluriannuelle constitue une cible ambitieu
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p072-t254 pages=72 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1931,10 +1892,8 @@ La valeur de 80 % retenue comme cible pluriannuelle constitue une cible ambitieu
 | Total |  | 200 000 | 11 600 299 861 | 11 600 499 861 | 10 000 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p072-t467 pages=72 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1952,10 +1911,8 @@ La valeur de 80 % retenue comme cible pluriannuelle constitue une cible ambitieu
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p073-t255 pages=73 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1968,10 +1925,8 @@ La valeur de 80 % retenue comme cible pluriannuelle constitue une cible ambitieu
 | Total |  | 200 000 | 11 442 718 986 | 11 442 918 986 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p073-t467 pages=73 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1987,10 +1942,8 @@ La valeur de 80 % retenue comme cible pluriannuelle constitue une cible ambitieu
 <!-- p. 74 -->
 <!-- entete-page: 74 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p074-t237 pages=74 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -2013,10 +1966,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (16)
-
-<!-- tableau id=p075-t342 pages=75-77 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (16)
+<!-- tableau id=p075-t342 pages=75-77 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (16)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -2120,10 +2072,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (16)
 <!-- p. 77 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 157 Handicap et dépendance 77 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (4)
-
-<!-- tableau id=p077-t444 pages=77-78 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
+<!-- tableau id=p077-t444 pages=77-78 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -2160,10 +2111,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- p. 78 -->
 <!-- entete-page: 78 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (7)
-
-<!-- tableau id=p078-t286 pages=78-79 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (7)
+<!-- tableau id=p078-t286 pages=78-79 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (7)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -2219,10 +2169,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (7)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p080-t221 pages=80 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2235,10 +2183,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (7)
 | Total |  |  | 11 600 499 861 | 11 600 499 861 |  | 11 600 499 861 | 11 600 499 861 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p080-t452 pages=80 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p080-t452 pages=80 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
@@ -2254,10 +2201,8 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p081-t196 pages=81 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -2304,10 +2249,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 11 610 499 861 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p081-t531 pages=81 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -2324,7 +2267,7 @@ Les engagements non couverts par des paiements en 2013 correspondent essentielle
 ### ACTION n° 01 Évaluation et orientation personnalisée des personnes handicapées
 
 <!-- tableau id=p082-t213 pages=82 -->
-0,5 %
+- **Titre** : 0,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2354,7 +2297,7 @@ Le soutien financier de l’État au fonctionnement des MDPH, au moyen des créd
 - Le suivi de l’effectivité du plan personnalisé de compensation : Il incombe aux MDPH de veiller à l’accompagnement des personnes dans leurs démarches pour s’assurer de l’effectivité des décisions prises à leur égard. L’État a, en ce sens, inscrit dans la nouvelle convention d’objectif et de gestion qui le lie à la CNSA des objectifs d’amélioration de la performance des systèmes d’information des MDPH dont la Caisse est chargée d’accompagner le développement, pour concourir à la fiabilisation et à l’enrichissement des données consolidées dans le système d’information partagé « SipaPH ». Compte tenu des enjeux associés à la réalisation d’un tel projet, un audit sur l’avancement du système d’information des MDPH a été mené par la CNSA, en lien avec l’Assemblée des départements de France au second semestre 2013. Sur cette base, la CNSA s’est engagée dans la réalisation progressive d’un système d’information commun aux MDPH dont le principe est inscrit dans le projet de loi relatif à l’adaptation de la société au vieillissement. Outre ses moyens propres, elle dispose d’un appui de l’Agence des systèmes d'Information partagés de santé (ASIP-santé) en tant qu’assistance à maîtrise d’ouvrage. La réalisation s’opérera par paliers, de manière à disposer rapidement de résultats tangibles et comportera, en parallèle, le développement de services transverses au bénéfice des MDPH. Une gouvernance commune associe l’ensemble des partenaires concernés. L’objectif est de suivre de façon plus précise la mise en œuvre des décisions des CDAPH et de pouvoir prendre les mesures nécessaires pour que l’offre de service proposée aux personnes handicapées soit à la hauteur du nombre de décisions adoptées par ces commissions. Par ailleurs, l’expérimentation « IMPACT », menée dans les départements du Nord et du Calvados, a pour objectif de tester des processus nouveaux afin d’améliorer le traitement des demandes des personnes et ainsi, conformément à l’esprit de la loi handicap du 11 février 2005, de renforcer et d’accélérer le traitement personnalisé des demandes. ACTION n° 02 Incitation à l’activité professionnelle
 
 <!-- tableau id=p083-t562 pages=83 -->
-23,7 %
+- **Titre** : 23,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2401,7 +2344,7 @@ Les ESAT figurent parmi les structures les plus anciennes du secteur médico-soc
 ### ACTION n° 03 Ressources d’existence
 
 <!-- tableau id=p086-t159 pages=86 -->
-75,6 %
+- **Titre** : 75,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2432,10 +2375,8 @@ Les bénéficiaires de l’ASI peuvent percevoir une AAH différentielle si le n
 | Total | 8 774 037 647 | 8 774 037 647 |
 <!-- /tableau -->
 
-### L’allocation aux adultes handicapés – AAH (8 524,43 M€)
-
 <!-- tableau id=p087-t395 pages=87 -->
-L’allocation aux adultes handicapés – AAH (8 524,43 M€)
+- **Titre** : L’allocation aux adultes handicapés – AAH (8 524,43 M€)
 
 | Déterminants de dépenses | 2008 (constaté) | 2009 (constaté) | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2453,7 +2394,7 @@ Le pilotage de l’AAH doit continuer de progresser en 2015 dans le cadre d’un
 L’évaluation des dépenses d’ASI retenue en projet de loi de finances pour 2015 est construite en fonction, d’une part, de l’évolution prévisionnelle du nombre de bénéficiaires (-1,5 % par rapport à 2014), d’autre part de la revalorisation de l’allocation selon la prévision d’inflation 2015 retenue au moment du débat d’orientation des finances publiques de juin 2014. Le montant des dépenses 2013 s’est élevé à 253 M€, dont 249 M€ au titre des prestations et 4 M€ au titre des frais de gestion engagés par les régimes. Au 31 décembre 2013, ces dépenses bénéficiaient à environ 74 480 allocataires, répartis comme suit : - 83 % bénéficiaires d’une assurance invalidité servie par la caisse nationale d’assurance maladie (CNAMTS) ; - 4 % bénéficiaires d’une assurance vieillesse servie par la caisse nationale d’assurance vieillesse (CNAV) ; - 13 % bénéficiaires des prestations invalidité et vieillesse servies par les autres régimes de sécurité sociale. L’évolution du nombre de bénéficiaires On observe depuis plusieurs années une baisse du nombre de bénéficiaires de l’ASI. En moyenne annuelle, cette réduction s’est établie à -4,5 % en 2011, -2,9 % en 2012 et -1,5 % en 2013. Cette dynamique à la baisse est relevée tant à la CNAMTS qu’à la CNAV, lesquelles totalisent près de 90 % des allocataires. La baisse enregistrée sur les derniers exercices s’explique principalement par l’amélioration relative des ressources des pensionnés d’invalidité. La progression de leurs ressources étant globalement plus rapide que l’évolution de l’inflation sur laquelle est indexé le plafond de ressources de l’ASI, les dépenses engagées au titre de ce dispositif sont spontanément orientées à la baisse. Cet effet peut se traduire de différentes manières, qu’il s’agisse d’une diminution du nombre d’entrées dans le dispositif, de la réduction du montant de l’allocation différentielle distribuée aux bénéficiaires ou encore de la sortie de certains d’entre eux du dispositif. S’agissant plus particulièrement des allocataires ressortissants de la CNAV, la diminution des effectifs tient compte par ailleurs de la baisse du nombre de bénéficiaires entrants, lesquels sont essentiellement des femmes percevant une pension de réversion. En effet, le relèvement au 1er janvier 2009 de l’âge requis pour bénéficier d’une pension de réversion (55 ans contre 51 ans depuis le 1er juillet 2007) a conduit à la réduction des candidats à l’ASI. La dynamique tendancielle exposée ci-dessus sera nécessairement impactée par des évolutions liées au relèvement de l’âge minimum légal de départ à la retraite. En effet, celui-ci a un effet direct sur le nombre de bénéficiaires de l’ASI puisqu’il s’agit du seuil retenu au-delà duquel les allocataires sortent du dispositif. Ainsi, le recul de l’âge de la retraite conduira, par rapport à la situation en vigueur jusqu’à 2011, à maintenir des cohortes de bénéficiaires plus longtemps dans le dispositif et ainsi à réduire progressivement le nombre de sortants. Compte tenu de ces éléments, il apparaît que la dynamique à la baisse des effectifs de l’ASI devrait se poursuivre en 2015. Le PLF retient dans ces conditions une évolution du nombre de bénéficiaires de -1,5 % entre 2014 et 2015. ACTION n° 04 Compensation des conséquences du handicap
 
 <!-- tableau id=p088-t706 pages=88 -->
-0,1 %
+- **Titre** : 0,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2492,7 +2433,7 @@ Cette action concerne également  la subvention au Centre national de formation 
 ### ACTION n° 05 Personnes âgées
 
 <!-- tableau id=p090-t159 pages=90 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2528,7 +2469,7 @@ Les missions de la plateforme nationale et des antennes de proximité restent in
 Les crédits de soutien à ce dispositif s’élèvent pour 2015 à 1,9 M€, et permettent la reconduction du montant 2014, qui avait présenté une forte augmentation (+18 %) en vue de généraliser à l’ensemble des départements les antennes de proximité intervenant en coordination avec la plate-forme d’écoute nationale. ACTION n° 06 Pilotage du programme
 
 <!-- tableau id=p091-t349 pages=91 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2589,7 +2530,7 @@ AFFAIRES SOCIALES, SANTE ET DROITS DES FEMMES
 MISSION SOLIDARITÉ, INSERTION ET EGALITE DES CHANCES
 
 <!-- tableau id=p093-t375 pages=93 -->
-P157 Handicap et dépendance
+- **Titre** : P157 Handicap et dépendance
 
 |  |
 | --- |
@@ -2628,7 +2569,9 @@ déconcentrées
 
 Le schéma ci-dessus présente les déversements du programme 157 « Handicap et dépendance ». La flèche rouge épaisse représente les déversements entrants dont bénéficie le programme 157. En effet, l’activité des programmes 124 « Conduite et soutien des politiques sociales, sanitaires, du sport, de la jeunesse et de la vie associative », 309 « Entretien des bâtiments de l’Etat » et 333 « Moyens mutualisés des administrations déconcentrées » concourt à l’action du programme 157. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p094-t318 pages=94 unite="(en milliers d’euros)" -->
+<!-- tableau id=p094-t318 pages=94 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Évaluation et orientation personnalisée des personnes handicapées | 66 295 |  | \+55 828 | 122 123 | \+84,2 % |
@@ -2639,10 +2582,12 @@ Le schéma ci-dessus présente les déversements du programme 157 « Handicap et
 | 06 - Pilotage du programme | 3 762 |  | \+36 661 | 40 423 | \+974,5 % |
 | Total | 11 610 500 |  | \+95 072 | 11 705 572 | \+0,8 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p094-t505 pages=94 unite="(en milliers d’euros)" -->
+<!-- tableau id=p094-t505 pages=94 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -95 072 |
@@ -2656,10 +2601,8 @@ Le schéma ci-dessus présente les déversements du programme 157 « Handicap et
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p094-t721 pages=94 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -2671,10 +2614,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 <!-- p. 95 -->
 <!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 157 Handicap et dépendance 95 -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p095-t139 pages=95 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -2823,7 +2764,7 @@ Depuis la première grande conférence sociale de juillet 2012, la priorité est
 ### INDICATEUR 1.1 : Proportion de dispositifs pour l’égalité femmes - hommes mis en place au sein des branches professionnelles et des entreprises
 
 <!-- tableau id=p103-t321 pages=103 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2848,7 +2789,7 @@ Le nombre de mises en demeure dans les entreprises contrôlées au titre des obl
 ### INDICATEUR 1.2 : Accompagnement des entreprises
 
 <!-- tableau id=p104-t294 pages=104 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2871,7 +2812,7 @@ Le département ministériel chargé des droits des femmes assure le pilotage de
 ### INDICATEUR 2.1 : Taux d’appels traités par la permanence téléphonique nationale de référence
 
 <!-- tableau id=p105-t524 pages=105 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2895,7 +2836,7 @@ La réalisation de cet objectif prend appui sur des moyens financiers supplémen
 ### INDICATEUR 2.2 : Accompagnement offert par les CIDFF
 
 <!-- tableau id=p106-t294 pages=106 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2917,10 +2858,8 @@ L’indicateur relatif au Centre national d’information sur les droits des fem
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t254 pages=107 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2932,10 +2871,8 @@ L’indicateur relatif au Centre national d’information sur les droits des fem
 | Total |  | 1 449 993 | 23 717 631 | 25 167 624 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p107-t502 pages=107 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2952,10 +2889,8 @@ L’indicateur relatif au Centre national d’information sur les droits des fem
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p108-t255 pages=108 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2967,10 +2902,8 @@ L’indicateur relatif au Centre national d’information sur les droits des fem
 | Total |  | 1 449 993 | 23 578 485 | 25 028 478 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p108-t503 pages=108 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2985,10 +2918,8 @@ L’indicateur relatif au Centre national d’information sur les droits des fem
 <!-- p. 109 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 137 Égalité entre les femmes et les hommes 109 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p109-t237 pages=109 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3008,10 +2939,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p110-t342 pages=110 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p110-t342 pages=110 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3045,10 +2975,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p111-t221 pages=111 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3063,20 +2991,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (4)
 <!-- p. 112 -->
 <!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p112-t170 pages=112 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 183 504 |  | 25 040 778 | 25 333 554 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p112-t313 pages=112 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -3089,10 +3013,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 25 167 624 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p112-t535 pages=112 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -3107,7 +3029,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 ### ACTION n° 11 Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale
 
 <!-- tableau id=p113-t213 pages=113 -->
-7,7 %
+- **Titre** : 7,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3142,10 +3064,8 @@ Les interventions et les activités prévues au titre de cette action consistent
 
 L’action du département ministériel chargé des droits des femmes est conduite avec le concours du Haut conseil à l’égalité entre les femmes et les hommes dont l’une des commissions est dédiée à la parité en matière politique, administrative et dans la vie économique et sociale.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p114-t442 pages=114 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3160,7 +3080,7 @@ La prévision de crédits pour 2015 est de 1,94 M€ en AE=CP. Ces financements 
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 137 Égalité entre les femmes et les hommes 115 -->
 
 <!-- tableau id=p115-t253 pages=115 -->
-59,6 %
+- **Titre** : 59,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3210,7 +3130,7 @@ Les crédits de l’action 12 seront mobilisés en 2015 pour financer les mesure
 Ainsi, pour améliorer le premier accueil des femmes victimes de violences, le 39.19 « Violences femmes info » numéro national de référence d’accueil téléphonique et d’orientation des femmes victimes de violences a été sensiblement renforcé depuis le 1er janvier 2014. Des mutualisations ont été opérées avec les associations partenaires (AVFT, Femmes solidaires, Voix de femmes, CNIDFF, CFCV, GAMS, FNSF et MFPF) pour assurer un premier accueil pour toutes les femmes victimes de violences et organiser les prises de relais au plan national ou local lorsque c’est nécessaire. Localement, l’articulation de numéros existants avec le « 39.19 » constitue une priorité, notamment avec le service intégré d’accueil et d’orientation (SIAO). Dans cette perspective, des moyens supplémentaires ont été prévus dès 2014 dans le cadre de la nouvelle convention pluriannuelle (2014-2016) conclue avec la FNSF. Les moyens affectés à cette fin en LFI 2015 de 1,55 M€ permettront à la FNSF de mettre en œuvre les objectifs qui lui sont assignés dans sa convention, notamment en ce qui concerne la qualité de service de la plateforme téléphonique. Cette action nationale est doublée d’un effort pour l’organisation des acteurs au niveau local, afin d’accompagner les victimes, notamment au travers des dispositifs d’intervenants sociaux en commissariats ou unités de gendarmerie et de « référents violences faites aux femmes », soutenus par le Fonds interministériel de la prévention de la délinquance (FIPD). Au titre de la prise en charge des femmes victimes de violences, le dispositif de l’accueil de jour, primo-accueil inconditionnel, en individuel et en collectif, qui permet notamment de préparer, d’éviter ou d’anticiper le départ du domicile pour les femmes victimes de violences et, le cas échéant, leurs enfants, est poursuivi et renforcé. En 2014, 94 départements ont ainsi été dotés de ces dispositifs et 104 accueils de jour installés. Une consolidation du dispositif à ce niveau est opérée. En 2015, les crédits consacrés au dispositif de l’accueil de jour s’élèvent à 3,61 M€. Ce dispositif intervient en amont des 180 lieux d’accueil, d’orientation d’écoute des femmes victimes de violence dont le financement s’élèvera en 2015 à 1,37 M€. Ces lieux permettent l’accompagnement spécialisé, dans la durée, de ces femmes et le suivi de leur parcours afin de les aider à rompre le cycle de la violence et trouver les moyens de leur autonomie. Enfin, il s’inscrit en complémentarité du développement de l’offre d’hébergement dédié, arrêté dans le cadre du Comité interministériel aux droits des femmes de 2012 et du plan quinquennal de lutte contre la pauvreté (2013-2017), et de l’organisation des relations entre les SIAO et les associations spécialisées dans la prise en charge des femmes victimes de violences, en particulier conjugales. Afin d’assurer une meilleure protection des femmes victimes de violences conjugales, les crédits de l’action 12 soutiendront la poursuite du déploiement, engagé en septembre 2014 sur l’ensemble du territoire, du téléphone d’alerte pour femmes en grand danger (TGD), à hauteur de 0,97 M€. Enfin, parce que la prévention de la récidive des auteurs de violence constituent une priorité, une enveloppe de 0,43 M€ est affectée à des actions locales de formation et de prévention en faveur de la lutte contre la récidive qui permettront d’accompagner la mise en œuvre de la mesure prévue en ce sens dans la loi relative à l’égalité réelle entre les femmes et les hommes. ACTION n° 13 Soutien du programme égalité entre les hommes et les femmes
 
 <!-- tableau id=p118-t676 pages=118 -->
-5,8 %
+- **Titre** : 5,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3235,7 +3155,7 @@ L’action ne retrace pas les dépenses de personnel des agents du service des d
 Le montant des crédits prévus pour 2015 s’élève à 1,45 M€ en AE=CP, soit un montant stable par rapport aux crédits votés en LFI 2014. Il comprend pour un montant de 0,5 M€ les dépenses de fonctionnement courant des délégations régionales aux droits des femmes et à l’égalité telles que les fournitures, le matériel de bureau, les frais postaux, le gardiennage et le nettoyage des locaux, les frais de télécommunication, les abonnements, la documentation ou encore le financement d’études et événements… Ce montant intègre par ailleurs des crédits permettant d’assurer le déploiement de jeunes accueillis en service civique, dispositif mis en place en 2014 au sein du réseau régional et départemental des droits des femmes venant en appui des équipes. Il prend en compte par ailleurs, pour un montant de 0,95 M€, des actions d’information, de sensibilisation et de communication relatives aux violences faites aux femmes, aux actions de promotion de l’égalité à l’école, de prévention et de lutte contre la prostitution et la traite des êtres humains ainsi que de lutte contre les violences et discriminations à raison de l’orientation sexuelle ou de l’identité de genre. ACTION n° 14 Actions de soutien, d’expérimentation en faveur de l’égalité entre les femmes et les hommes
 
 <!-- tableau id=p119-t626 pages=119 -->
-17,4 %
+- **Titre** : 17,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3281,7 +3201,7 @@ Enfin, des crédits de l’action 14 (0,6 M€) permettront la continuité du pr
 ### ACTION n° 15 Prévention et lutte contre la prostitution et la traite des êtres humains
 
 <!-- tableau id=p122-t159 pages=122 -->
-9,5 %
+- **Titre** : 9,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3320,7 +3240,7 @@ AFFAIRES SOCIALES, SANTE ET DROITS DES FEMMES
 MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES
 
 <!-- tableau id=p124-t372 pages=124 -->
-P137 Egalité entre les femmes et les hommes
+- **Titre** : P137 Egalité entre les femmes et les hommes
 
 |  |
 | --- |
@@ -3358,7 +3278,9 @@ P333 Moyens mutualisés des administrations déconcentrées
 
 Le schéma ci-dessus présente les déversements du programme 137 « Egalité entre les femmes et les hommes ». La flèche rouge matérialisée par un trait fin à l’intérieur du programme 137 représente un déversement interne au programme entre son action de soutien et ses trois actions de politique publique. La flèche rouge épaisse représente les déversements entrants dont bénéficie le programme 137. En effet, l’activité des programmes 124 « Conduite et soutien des politiques sociales, sanitaires, du sport, de la jeunesse et de la vie associative », 309 « Entretien des bâtiments de l’Etat » et 333 « Moyens mutualisés des administrations déconcentrées » concourt à l’action du programme 137. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p125-t354 pages=125 unite="(en milliers d’euros)" -->
+<!-- tableau id=p125-t354 pages=125 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Egalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale | 1 943 | \+119 | \+1 758 | 3 820 | \+96,6 % |
@@ -3368,10 +3290,12 @@ Le schéma ci-dessus présente les déversements du programme 137 « Egalité en
 | 15 - Prévention et lutte contre la prostitution et la traite des êtres humains | 2 398 | \+147 | \+2 170 | 4 715 | \+96,6 % |
 | Total | 25 168 | 0 | \+21 463 | 46 631 | \+85,3 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p125-t570 pages=125 unite="(en milliers d’euros)" -->
+<!-- tableau id=p125-t570 pages=125 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -21 463 |
@@ -3389,10 +3313,8 @@ Le schéma ci-dessus présente les déversements du programme 137 « Egalité en
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p126-t178 pages=126 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -3401,10 +3323,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p126-t262 pages=126 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -3726,7 +3646,7 @@ Les ministères sociaux se caractérisent par une forte activité réglementaire
 ### INDICATEUR 3.1 : Ecart moyen entre les dates de mise à disposition ayant fait l’objet d’un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- tableau id=p137-t376 pages=137 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3748,10 +3668,8 @@ En prévision, la cible sera de respecter les engagements affichés pour la mise
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p138-t254 pages=138 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3775,10 +3693,8 @@ En prévision, la cible sera de respecter les engagements affichés pour la mise
 <!-- p. 139 -->
 <!-- entete-page: PLF 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 124 139 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p139-t254 pages=139 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3804,10 +3720,8 @@ En prévision, la cible sera de respecter les engagements affichés pour la mise
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p140-t255 pages=140 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3831,10 +3745,8 @@ En prévision, la cible sera de respecter les engagements affichés pour la mise
 <!-- p. 141 -->
 <!-- entete-page: PLF 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 124 141 -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p141-t254 pages=141 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3858,10 +3770,8 @@ En prévision, la cible sera de respecter les engagements affichés pour la mise
 <!-- p. 142 -->
 <!-- entete-page: 142 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p142-t237 pages=142 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3882,10 +3792,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p143-t221 pages=143 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3915,10 +3823,8 @@ La principale évolution du programme entre la LFI 2014 et le PLF 2015 réside d
 <!-- p. 144 -->
 <!-- entete-page: 144 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p144-t143 pages=144 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3935,10 +3841,8 @@ Précisions méthodologiques
 
 A la suite de l’enquête activité menée dans les DRJSCS, des corrections techniques sont introduites pour tenir compte de la ventilation effective au 31 décembre 2013 des personnels au sein de chacune des catégories d’emplois. Ces corrections techniques permettent de reconstituer une base qui est impactée par le schéma d’emplois en 2015 (cf. colonne « impact des schémas d’emplois »).
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p144-t411 pages=144 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -4008,10 +3912,8 @@ Les entrées prévues en 2015 sont estimées à 895 arrivées (ETP). Elles se d�
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p145-t602 pages=145 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -4031,10 +3933,8 @@ La répartition du plafond d’emplois est présentée à titre indicatif : elle
 
 Les effectifs inscrits dans la catégorie « autres » correspondent aux élèves des métiers sanitaires et sociaux en formation initiale à l’Ecole des Hautes Etudes en Santé Publique (EHESP). Au moment de l’élaboration du PLF, la répartition des emplois est indicative. Elle donne lieu à une phase ultérieure d’arbitrages et à un dialogue de gestion avec les Préfets de région/directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS) qui permet de répartir les emplois entre les différentes régions. Quant à la répartition des emplois entre l’échelon régional et l’échelon départemental, elle est effectuée sous l’égide des préfets de région, dans le cadre des conférences administratives régionales associant les préfets de département.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p146-t248 pages=146 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -4048,10 +3948,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » porte l’ensemble des personnels des administrations des secteurs de la santé, de la solidarité, du sport, de la jeunesse et de la vie associative et des droits des femmes ainsi qu’une part des personnels relevant de la politique de la ville et du logement. Les agents des ministères sociaux sont répartis au sein de cinq actions : l’une de ces actions (n° 22) regroupe des agents exerçant des fonctions transversales et de soutien ; les quatre autres actions (n°18, 19, 20, 21) regroupent les personnels œuvrant pour les différents périmètres ministériels. La rémunération des agents affectés au sein des agences régionales de santé (ARS) n’est pas comptabilisée dans le plafond d’emplois du ministère. Elle est inscrite à l’action 17. La présente prévision de répartition, qui reste indicative à ce stade, est établie sur la base du poids constaté des effectifs consacrés à chaque politique publique en 2013. L’impact des réductions d’emplois résultant de l’application des engagements gouvernementaux est  ensuite réparti de manière uniforme entre chacune des actions.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p146-t618 pages=146-147 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -4086,10 +3984,8 @@ La rubrique « rebasage de dépenses au profil atypique - hors GIPA» permet de 
 
 Le montant des transferts (hors contribution employeur au CAS Pension) s’élève en 2015 à -1,2 M€.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p147-t376 pages=147 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4109,10 +4005,8 @@ Les mesures statutaires auront principalement pour objet la prise en compte de l
 
 Le GVT solde retenu pour l’estimation de la masse salariale 2015 est de 4,5 M€. Le GVT positif (effet de carrière) est estimé à +6,4 M€. Le GVT négatif (effet du différentiel de coûts des entrées et des sorties à effectif constant) s’établit à -1,9 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p147-t669 pages=147 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -4129,10 +4023,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 - CAS Pensions : En 2015, les taux des contributions employeur au compte d’affectation spéciale « Pensions » sont identiques à ceux de 2014 : le taux relatif aux personnels civils est maintenu à 74,28 % et celui relatif aux personnels militaires à 126,07 %. Le taux de contribution employeur versé au titre du financement des allocations temporaires d’invalidité (ATI) est quant à lui maintenu à 0,32 %. - CNAF : Le montant de la cotisation employeur à la caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du ministère est estimé à 17,4 M€ en 2015. - FNAL : Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) est estimé à 1,6 M€ en 2015.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p148-t316 pages=148 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -4147,10 +4039,8 @@ PRESTATIONS SOCIALES
 
 Le coût des prestations et allocations versées par l’État s’établit pour 2015 à 6,6 M€. Cette évaluation comprend : - les allocations pour perte d’emploi, en baisse par rapport à 2014, dont la dépense devrait s’élever à 2,7 M€, en faveur des agents non titulaires de l’État ; - l’indemnité compensatrice de transport domicile travail dont la dépense devrait s’élever à 1,8 M€ ; - l’indemnisation des accidents de service, de travail et de maladies professionnelles à hauteur de 0,5 M€. Enfin les autres prestations directement versées par l’État (dont capital décès) sont estimées à 1,6 M€.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p148-t593 pages=148 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -4168,7 +4058,9 @@ ACTION SOCIALE – HORS TITRE 2
 
 Les crédits d’action sociale -hors titre 2- financent la restauration qui représente environ 52 % du budget dédié à l’action sociale, ce poste est en augmentation constante notamment due au passage de 7 à 10 % de la TVA en 2014. Le poste « famille et vacances » regroupe les dépenses liées à la petite enfance et à l’organisation des arbres de Noël. Le poste « mutuelle et associations » concerne l’aide du ministère à la protection sociale complémentaire des agents ainsi que l’ensemble des subventions versées aux associations du personnel pour les activités culturelles et sportives proposées aux agents affectés aussi bien en administration centrale qu’en services déconcentrés. Le poste « prévention et secours » couvre les dépenses qui ne sont pas des dépenses d’action sociale au sens strict, mais qui accompagnent des objectifs conduits par la DRH. Ainsi sont financées des actions liées aux conditions de travail avec la mise en place d’un réseau de psychologues du travail pour les risques psycho-sociaux, la mise en place d’une cellule d’écoute et d’alerte afin de lutter contre la discrimination ainsi que les dépenses liées à l’obligation de l’employeur et qui concernent la médecine de prévention. Le poste « autres » correspond majoritairement aux prestations d’action sociale octroyées à l’ensemble des travailleurs handicapés. SUBVENTIONS AUX OPÉRATEURS
 
-<!-- tableau id=p149-t390 pages=149 unite="(en milliers d’euros)" -->
+<!-- tableau id=p149-t390 pages=149 -->
+- **Unité** : (en milliers d’euros)
+
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
 | Agences régionales de santé (P124) | 599 998 | 599 998 |
@@ -4187,20 +4079,16 @@ Les crédits versés à l’Ecole des hautes études en santé publique (EHESP),
 <!-- p. 150 -->
 <!-- entete-page: 150 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p150-t170 pages=150 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 94 284 071 |  | 791 183 079 | 755 609 635 | 129 857 515 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p150-t313 pages=150 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -4211,10 +4099,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 766 215 382 | 51 012 950 | 21 860 965 | 61 085 287 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p150-t535 pages=150 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -4231,7 +4117,7 @@ Les engagements restant à couvrir concernent les sommes dues au titre principal
 ### ACTION n° 10 Fonctionnement des services
 
 <!-- tableau id=p151-t213 pages=151 -->
-1,4 %
+- **Titre** : 1,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4257,10 +4143,8 @@ Cette action regroupe les dépenses de fonctionnement des services de l’admini
 | Total | 20 297 122 | 20 297 122 |
 <!-- /tableau -->
 
-### Les dépenses de fonctionnement des services : 18 341 150 € en AE et CP
-
 <!-- tableau id=p151-t526 pages=151 -->
-Les dépenses de fonctionnement des services : 18 341 150 € en AE et CP
+- **Titre** : Les dépenses de fonctionnement des services : 18 341 150 € en AE et CP
 
 | Poste de dépense |  | AE en € | CP en € |
 | --- | --- | --- | --- |
@@ -4288,7 +4172,7 @@ Les frais de contentieux et, de manière générale, les réparations civiles co
 Ces crédits permettent de financer trois types de dépenses : 1 les dépenses de fonctionnement du comité économique des produits de santé (CEPS). Le CEPS contribue à l'élaboration de la politique du médicament et notamment à la fixation des prix des médicaments, au suivi des dépenses et à la régulation financière du marché. Les dépenses comptabilisées ici concernent l’achat de statistiques sur les médicaments et l’informatisation de ses procédures de gestion. 2 les dépenses relatives au fonctionnement du GIP institut des données de santé (IDS) et du GIP santé protection sociale internationale (SPSI). 3 les dépenses relatives aux autres marchés passés au titre du pilotage de sécurité sociale (notamment le recours à des consultants). Les dépenses relatives aux recours à des prestations de conseils, d’expertise et d’audit de la mission nationale de contrôle des organismes de protection sociale (MNC) sont incluses dans le poste de « dépenses de fonctionnement courant ». ACTION n° 11 Systèmes d’information
 
 <!-- tableau id=p152-t596 pages=152 -->
-1,8 %
+- **Titre** : 1,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4301,10 +4185,8 @@ Cette action regroupe les dépenses liées aux systèmes d’information des min
 <!-- p. 153 -->
 <!-- entete-page: PLF 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 153 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p153-t149 pages=153 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4316,7 +4198,7 @@ Cette action regroupe les dépenses liées aux systèmes d’information des min
 Les crédits informatiques s’élèvent à 27 300 000  € en AE et en CP.
 
 <!-- tableau id=p153-t263 pages=153 -->
-Ils se répartissent ainsi :
+- **Titre** : Ils se répartissent ainsi :
 
 | Dépenses informatiques | AE en € | CP en € |
 | --- | --- | --- |
@@ -4335,7 +4217,7 @@ Les ministères sociaux ont engagé fin 2013 une réorganisation des fonctions s
 ### ACTION n° 12 Affaires immobilières
 
 <!-- tableau id=p154-t159 pages=154 -->
-5,2 %
+- **Titre** : 5,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4389,7 +4271,7 @@ Sont inscrites sur cette action l’ensemble des dépenses d’exploitation et d
 ### ACTION n° 14 Communication
 
 <!-- tableau id=p155-t431 pages=155 -->
-0,4 %
+- **Titre** : 0,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4398,7 +4280,7 @@ Sont inscrites sur cette action l’ensemble des dépenses d’exploitation et d
 <!-- /tableau -->
 
 <!-- tableau id=p155-t578 pages=155 -->
-Cette action couvre les dépenses de communication des champs sanitaires, sociaux, de la jeunesse, des sports et de la vie associative. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : Cette action couvre les dépenses de communication des champs sanitaires, sociaux, de la jeunesse, des sports et de la vie associative. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4415,7 +4297,7 @@ Les dépenses de communication intègrent l’objectif du Gouvernement de maîtr
 2 – Les dépenses liées aux campagnes de communication et à l’actualité qui couvrent les priorités ministérielles. Pour les champs sanitaires et sociaux, les actions de communication et d’information portent sur l’accompagnement du projet de loi santé dans le cadre de la stratégie nationale de santé (SNS) ainsi que sur la promotion des médicaments génériques (cette action devrait être réalisée conjointement avec la CNAM et l’ANSM), l’objectif de cette dernière action étant d’accroître la confiance des médecins et des usagers. Pour les champs sport, jeunesse et vie associative, les actions de communication concernent l’engagement des jeunes, la valorisation des jeunes via des projets d’entreprenariat, le statut du sportif, le dispositif « savoir nager », la prévention des accidents en montagne l’hiver et l’été, le développement de la pratique sportive féminine, la lutte contre les violences dans le sport, etc. Ces dépenses liées aux campagnes et à l’actualité représentent environ 30 % du total. 3 – Les dépenses liées à l’organisation de colloques et salons. Pour les champs sanitaires et sociaux, ces dépenses couvrent la clôture des Etats généraux du travail social, la conférence pauvreté, le colloque d’experts sur le revenu minimum décent, le colloque sur la mise en œuvre de la loi sur l’adaptation de la société au vieillissement ainsi que la participation au salon de l’emploi public, au salon santé et autonomie, au salon infirmier. Pour le champ jeunesse, sport et vie associative, ces dépenses couvrent la participation au salon » Jobs d’été » et au salon des maires. Ces dépenses représentent environ 20 % du total.
 
 <!-- tableau id=p156-t451 pages=156 -->
-ACTION n° 15 0,5 % Affaires européennes et internationales
+- **Titre** : ACTION n° 15 0,5 % Affaires européennes et internationales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4436,10 +4318,8 @@ Cette action regroupe les crédits nécessaires aux missions de coopération et 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 124 157 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p157-t149 pages=157 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4473,7 +4353,7 @@ Le GIP ESTHER devra être regroupé, au 1er janvier 2015, avec d’autres opéra
 ### ACTION n° 16 Statistiques, études et recherche
 
 <!-- tableau id=p158-t159 pages=158 -->
-0,7 %
+- **Titre** : 0,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4511,7 +4391,7 @@ Par ailleurs, l'Observatoire national du suicide, créé à l'initiative du Gouv
 L’informatique liée aux opérations de statistiques représentera environ 27 % de la dépense totale de fonctionnement en 2015. Le développement des opérations informatiques statistiques comporte l’utilisation renforcée des technologies Web ainsi que la mise à disposition d’outils de lancement, de gestion et de suivi des enquêtes. Les crédits de fonctionnement se répartissent entre assistance à maîtrise d’ouvrage et à maîtrise d’œuvre informatiques, maintenance des systèmes d’information, acquisition et droit d’usage de logiciels informatiques. Ils concernent en 2015 principalement les opérations suivantes : maintien en condition opérationnelle des systèmes informatiques de production statistique Finess, Adeli, système de collecte par Internet ; acquisition des droits annuels d’usage de licences SAS ; migration technique de l'outil de requête Finess-BO, intégration des données FINESS dans l'entrepôt de données statistiques de la direction. Les dépenses d’intervention relatives aux études et statistiques et au soutien à la recherche (2,7 M€) sont consacrées pour l’essentiel au financement de partenariats (IRDES, INSERM, INED, équipes universitaires) et ce tant en administration centrale qu’en services déconcentrés. L’utilisation des crédits d’intervention est liée au mode de réalisation des études et recherches pilotées par la DREES et /ou les DRJSCS. Les études peuvent être confiées à des opérateurs par conventions pluriannuelles d’objectifs ou par subventions, ou menées en partenariat avec des organismes publics. Ce mode de réalisation garantit une mutualisation des données existantes. Dans le cas où le ministère cofinance des études auprès d’un opérateur, dans une approche partenariale avec d’autres organismes publics, la propriété intellectuelle des données d’enquête est en effet partagée entre l’ensemble des commanditaires. ACTION n° 17 Financement des agences régionales de santé
 
 <!-- tableau id=p159-t669 pages=159 -->
-40,1 %
+- **Titre** : 40,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4524,10 +4404,8 @@ Cette action recouvre les subventions pour charges de service public versées au
 <!-- p. 160 -->
 <!-- entete-page: 160 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p160-t149 pages=160 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4539,7 +4417,7 @@ Cette action recouvre les subventions pour charges de service public versées au
 Les subventions pour charges de service public versées aux ARS leur permettent de financer à la fois des dépenses de personnel et des dépenses de fonctionnement. En plus de la subvention versée par l’Etat, les ARS reçoivent, pour leur fonctionnement, des contributions des régimes obligatoires de l’assurance-maladie. Leur budget et leurs missions sont présentés dans la partie « opérateurs ». En 2015, elles seront particulièrement impliquées dans la mise en œuvre de la loi santé. ACTION n° 18 Personnels mettant en oeuvre les politiques sociales et de la santé
 
 <!-- tableau id=p160-t434 pages=160 -->
-16,4 %
+- **Titre** : 16,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4568,7 +4446,7 @@ L’action regroupe les dépenses de rémunération des personnels affectés tan
 ### ACTION n° 20 Personnels mettant en oeuvre les politiques pour les droits des femmes
 
 <!-- tableau id=p161-t159 pages=161 -->
-0,9 %
+- **Titre** : 0,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4579,7 +4457,7 @@ L’action regroupe les dépenses de rémunération des personnels affectés tan
 L’action regroupe les dépenses de rémunération des personnels affectés tant en administration centrale qu’en services déconcentrés, concourant à la mise en œuvre des politiques relatives aux droits des femmes.
 
 <!-- tableau id=p161-t274 pages=161 -->
-ACTION n° 21 2,9 % Personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement
+- **Titre** : ACTION n° 21 2,9 % Personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4590,7 +4468,7 @@ ACTION n° 21 2,9 % Personnels mettant en œuvre les politiques de la ville, du 
 L’action regroupe les dépenses de rémunération des personnels affectés tant en administration centrale qu’en services déconcentrés concourant à la mise en œuvre des politiques de la ville, du logement et de l’hébergement. ACTION n° 22 Personnels transversaux et de soutien
 
 <!-- tableau id=p161-t474 pages=161 -->
-8,4 %
+- **Titre** : 8,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4601,7 +4479,7 @@ L’action regroupe les dépenses de rémunération des personnels affectés tan
 L’action regroupe l’ensemble des dépenses de personnel concourant aux fonctions transversales et de soutien des services centraux et déconcentrés (personnels de direction des services territoriaux, ressources humaines, affaires financières, informatique et logistique). ACTION n° 23 Autres dépenses de personnel
 
 <!-- tableau id=p161-t643 pages=161 -->
-1,5 %
+- **Titre** : 1,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4615,10 +4493,8 @@ Cette action regroupe l’ensemble des dépenses de personnel hors masse salaria
 <!-- p. 162 -->
 <!-- entete-page: 162 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p162-t149 pages=162 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4628,7 +4504,7 @@ Cette action regroupe l’ensemble des dépenses de personnel hors masse salaria
 <!-- /tableau -->
 
 <!-- tableau id=p162-t254 pages=162 -->
-Les crédits de dépenses de personnel - hors masse salariale - se répartissent ainsi :
+- **Titre** : Les crédits de dépenses de personnel - hors masse salariale - se répartissent ainsi :
 
 |  | AE en € | CP en € |
 | --- | --- | --- |
@@ -4657,10 +4533,9 @@ Les crédits permettent principalement le remboursement des personnels mis à di
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p163-t234 pages=163 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p163-t234 pages=163 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4672,10 +4547,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les crédits alloués aux opérateurs pour 2015 comprennent : - la subvention pour charges de service public destinée aux agences régionales de santé : 599,99 M€ - la subvention pour charge de service public destinée au GIP ESTHER : 3,24 M€. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p163-t506 pages=163 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4691,10 +4564,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- p. 164 -->
 <!-- entete-page: 164 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLF 2015 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p164-t154 pages=164 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -4758,10 +4629,9 @@ Le Département des achats et du développement durable accompagne ainsi depuis 
 <!-- p. 167 -->
 <!-- entete-page: PLF 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 167 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p167-t144 pages=167 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p167-t144 pages=167 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4788,7 +4658,7 @@ Le montant de la subvention pour charges de service public (SCSP) du programme 1
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p168-t155 pages=168 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4805,7 +4675,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p168-t345 pages=168 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4821,8 +4691,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p168-t673 pages=168 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p168-t673 pages=168 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4834,10 +4705,8 @@ Les dépenses de personnel mentionnées ci-dessus n’incluent pas les versement
 <!-- p. 169 -->
 <!-- entete-page: PLF 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 169 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p169-t137 pages=169 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -4968,10 +4837,9 @@ Le schéma ci-dessus présente les déversements du programme 124 « Conduite et
 <!-- p. 172 -->
 <!-- entete-page: 172 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 ANALYSE DES COÛTS PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p172-t157 pages=172 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p172-t157 pages=172 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4991,10 +4859,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 23 - Autres dépenses de personnel | 22 096 |  | -16 513 | 5 583 | -74,7 % |
 | Total | 1 493 596 |  | -746 427 | 747 169 | -50 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p172-t500 pages=172-173 unite="(en milliers d’euros)" -->
+<!-- tableau id=p172-t500 pages=172-173 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | \+746 427 |
@@ -5030,10 +4900,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
-
 <!-- tableau id=p173-t302 pages=173 -->
-INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 
 |  |  |
 | --- | --- |
@@ -5042,10 +4910,8 @@ INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p173-t386 pages=173 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -5096,7 +4962,9 @@ Seule la moitié des crédits du programme 124 demandée en PLF 2015 (soit 746,6
 <!-- p. 176 -->
 <!-- entete-page: 176 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 ANALYSE DES COÛTS PLF 2015 -->
 
-<!-- tableau id=p176-t114 pages=176 unite="(en milliers d'euros)" -->
+<!-- tableau id=p176-t114 pages=176 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Dépenses indirectes (déversées par le programme 124) | Part dans le total des crédits déversés par le programme 124 | Part dans le total des crédits du programme 124 |
 | --- | --- | --- | --- |
 | Mission "Santé" | \+ 81 756 | 10,9% | 5,5% |
@@ -5124,5 +4992,5 @@ Seule la moitié des crédits du programme 124 demandée en PLF 2015 (soit 746,6
 | Total des crédits déversés par le programme 124 vers les programmes partenaires bénéficiaires (+) | 746 643 | 100,0% | 50,0% |
 | Total des crédits du programme 124 (PLF 2015) | 1 493 596 | - | 100,0% |
 
-Source : CHORUS
+- **Source** : CHORUS
 <!-- /tableau -->

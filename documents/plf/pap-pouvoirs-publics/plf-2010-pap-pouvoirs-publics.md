@@ -33,7 +33,6 @@ errata: []
 # POUVOIRS PUBLICS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -360,7 +359,7 @@ La dotation de l’État qui est versée au Sénat au titre de sa mission instit
 <!-- entete-page: PLF 2010 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 <!-- tableau id=p027-t139 pages=27 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 |  | Exécuté 2008 | Taux d’exécution | Budget 2009 | Budget 2010 | Variation 2010 / 2009 › en valeur absolue | Variation 2010 / 2009 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -472,7 +471,7 @@ Pour 2010, la dotation annuelle de la société a été arrêtée, comme en 2009
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p032-t165 pages=32 -->
-Le tableau suivant récapitule les crédits demandés pour 2010 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2010 par l'Assemblée nationale et le Sénat :
 
 |  | Réalisation 2008 | Dotation 2009 | Dotation 2010 | Variation 2010 / 2009 › en valeur absolue | Variation 2010 / 2009 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -522,10 +521,8 @@ Mobilier national, pour un montant de 400 000€. 2) La mise en œuvre de la ré
 
 - La conception des outils informatiques de greffe à la mesure des nouvelles missions, pour 300 000€. 3) La poursuite de la modernisation de l’Institution, à travers la création d’un logiciel de traitement des parrainages dans le cadre de l’élection présidentielle, pour 150 000 €.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2010 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p036-t545 pages=36 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2010 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2010 ENTRE LES CINQ ACTIONS
 
 |  | Action | Prévision 2010 |
 | --- | --- | --- |
@@ -547,10 +544,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2010 ENTRE LES CINQ ACTIONS
 <!-- p. 40 -->
 <!-- entete-page: 40 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2010 -->
 
-### Prévisions budgétaires pour l’année 2010 : frais de fonctionnement et frais de justice
-
 <!-- tableau id=p040-t150 pages=40 -->
-Prévisions budgétaires pour l’année 2010 : frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2010 : frais de fonctionnement et frais de justice
 
 |  | Prévisions |
 | --- | --- |

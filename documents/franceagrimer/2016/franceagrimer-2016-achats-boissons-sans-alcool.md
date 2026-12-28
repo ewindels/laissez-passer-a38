@@ -30,7 +30,6 @@ www.franceagrimer.fr FranceAgriMer
 [^12]: 12 rue Henri Rol-Tanguy / TSA 20002 / 93555 Montreuil cedex Tél. : +33 1 73 30 30 00 / Fax : +33 1 73 30 30 30
 
 <!-- p. 3 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 3 -->
 
 # E
 
@@ -42,7 +41,6 @@ Le budget des ménages consacré à l’achat de boissons sans alcool (pour la c
 
 <!-- p. 4 -->
 <!-- entete-page: > -->
-<!-- pied-page: 4 / Les achats de boissons sans alcool par les ménages français > ÉDITION novembre 2016. / -->
 
 # Les boissons sans alcool occupent une part de plus en plus importante dans le budget alimentaire des ménages
 
@@ -55,7 +53,7 @@ Tableau 1 : Évolution de la structure des dépenses alimentaires des ménages f
 1960 1970 1980 1990 2000 2010 2015
 
 <!-- tableau id=p004-t437 pages=4 -->
-Pain et céréales 15,0 % 12,9 % 13,9 % 13,4 % 13,7 % 13,9 % 14,3 %
+- **Titre** : Pain et céréales 15,0 % 12,9 % 13,9 % 13,4 % 13,7 % 13,9 % 14,3 %
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -83,7 +81,6 @@ L’enquête Budget de famille réalisée par l’Insee en 2011 estime à 4,7 % 
 La part du sans alcool dans le budget alimentaire apparait moins sensible à l’évolution du pouvoir d’achat. On note toutefois que la moitié la plus modeste des ménages français (qui appartiennent aux déciles 1 à 5) consacre près de 5 % ou plus de leur budget alimentaire à domicile à l’achat de boissons non alcoolisées, alors que les 20 % de ménages les plus aisés (déciles 9 et 10) consacrent à ces achats à peine plus de 4 % de leurs dépenses alimentaires.
 
 <!-- p. 5 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 5 -->
 
 Graphique 1 : Part des boissons sans alcool dans le budget alimentaire en fonction des caractéristiques des ménages
 
@@ -177,7 +174,6 @@ On estime au vu des déclarations d’achats des panélistes suivis par Kantar W
 
 <!-- p. 6 -->
 <!-- entete-page: > -->
-<!-- pied-page: 6 / Les achats de boissons sans alcool par les ménages français > ÉDITION novembre 2016. / -->
 
 # Chez les ménages les plus jeunes, les jus de fruits se substituent partiellement aux fruits frais
 
@@ -250,7 +246,6 @@ Le graphique 3 présente pour chaque catégorie de ménages, les quantités moye
 [^65]: 65 ans et +
 
 <!-- p. 7 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 7 -->
 
 Graphique 3 : Comparaison des achats de fruits frais et de jus de fruits selon les catégories de ménages
 
@@ -344,7 +339,6 @@ Les ménages ayant les plus forts niveaux d’achats, aisés et moyen supérieur
 
 <!-- p. 8 -->
 <!-- entete-page: > -->
-<!-- pied-page: 8 / Les achats de boissons sans alcool par les ménages français > ÉDITION novembre 2016. / -->
 
 ## Une forte consommation de jus de fruits frais en Région parisienne
 
@@ -361,7 +355,6 @@ Les ménages avec enfants ont des achats par UC supérieurs à la moyenne (+ 6 %
 Si les quantités de jus de fruits achetées par UC varient relativement peu selon la composition des ménages, en revanche, on note des différences importantes dans la consommation de fruits frais (cf. graphique 3). Les personnes seules achètent 44 % de plus de fruits frais par UC que la moyenne tous types de ménages confondus, les ménages sans enfant 21 % de plus et les ménages avec enfants 47 % de moins.
 
 <!-- p. 9 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 9 -->
 
 # Jus de légumes : des profils de consommateurs très marqués
 
@@ -447,7 +440,6 @@ Le graphique 5 présente pour chaque catégorie de ménages, les quantités moye
 
 <!-- p. 10 -->
 <!-- entete-page: > -->
-<!-- pied-page: 10 / Les achats de boissons sans alcool par les ménages français > ÉDITION novembre 2016. / -->
 
 Graphique 5 : Comparaison des achats de légumes frais et de jus de légumes selon les catégories de ménages
 
@@ -534,7 +526,6 @@ Indice moyen d’achat  par UC de jus de légumes
 Source : données Kantar Worldpanel - estimation FranceAgriMer (moyenne des indices de QAp100 par UC calculée sur la période de 2010-2014)
 
 <!-- p. 11 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 11 -->
 
 # Une consommation d’eau en bouteille particulièrement élevée dans la région Nord
 
@@ -612,7 +603,6 @@ Les achats d’eau en bouteille progressent avec la hausse du pouvoir d’achat,
 
 <!-- p. 12 -->
 <!-- entete-page: > -->
-<!-- pied-page: 12 / Les achats de boissons sans alcool par les ménages français > ÉDITION novembre 2016. / -->
 
 # Les BRSA, qu’elles soient gazeuses ou plates, sont surconsommées par les moins de 50 ans, les plus modestes, les ménages du Nord de la France et les ménages avec enfants
 
@@ -689,7 +679,6 @@ En comparaison, les écarts de consommation selon la structure familiale sont du
 [^65]: 65 ans et +
 
 <!-- p. 13 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 13 -->
 
 Les différences de consommation entre catégories de ménages observées sur les BRSA gazeuses se retrouvent sur le segment des BRSA plates (cf. graphique 8).
 
@@ -757,7 +746,6 @@ En comparaison, les écarts de consommation selon la structure familiale sont du
 
 <!-- p. 14 -->
 <!-- entete-page: > -->
-<!-- pied-page: 14 / Les achats de boissons sans alcool par les ménages français > ÉDITION novembre 2016. / -->
 
 # Les sirops et concentrés : une sous consommation chez les plus âgés, chez les ménages aisés et chez ceux résidant dans la région parisienne
 
@@ -832,7 +820,6 @@ Au niveau régional on soulignera la très forte sous consommation des ménages 
 Entre 2007 et 2014 le prix moyen d’achat des jus de fruits ambiant a progressé de 26 % alors que celui des jus frais diminuait de 4 %. Ainsi sur cette période l’écart de prix entre frais et ambiant est passé de 1,32 €/litre à 0,95 €/litre. Sur cette même période, les prix moyens d’achat par les consommateurs des jus ABC et des 100 % pur jus ont augmenté de manière sensiblement identique : + 14 % pour les ABC à 1,08 €/litre en 2014, + 12 % pour les 100 % pur jus à 1,55 €/litre en 2014. Par contre, dans le même temps, le prix des nectars a bondi de 45 %. Ce segment de marché qui était positionné à un prix moyen d’achat inférieur de 6 centimes/litre à celui des jus ABC en 2007, se retrouve en 2014 à un prix supérieur de 10 centimes/litre à celui des jus ABC.
 
 <!-- p. 15 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 15 -->
 
 Toutes catégories de jus de fruits confondus, le prix moyen d’achat des jus de fruits par les ménages a progressé de 21 % entre 2007 et 2014, soit moins que les BRSA gazeuses (+ 26 %), les jus de légumes (+ 28 %), les sirops et concentrés (+ 29 %) et les BRSA plates (+ 35 %). En comparaison on signalera que les prix moyens d’achat des eaux en bouteilles par les ménages français ont peu varié sur cette période : + 3 % pour l’eau plate et – 1% pour l’eau gazeuse.
 
@@ -888,7 +875,6 @@ Source : Données Kantar Worldpanel - estimation FranceAgriMer sur la période 2
 
 <!-- p. 16 -->
 <!-- entete-page: > -->
-<!-- pied-page: 16 / Les achats de boissons sans alcool par les ménages français > ÉDITION novembre 2016. / -->
 
 La part des dépenses consacrées aux boissons sucrées (hors jus) à savoir BRSA plates, BRSA gazeuses, sirops et concentrés diminuent fortement avec l’âge de la PRA. Elle passe de près de 43 % chez les moins de 35 ans à 26 % chez les 65 ans et plus, traduisant vrai­ semblablement à la fois un effet « prescripteur » des enfants et des préoccupations de santé chez les ménages les plus âgés.
 
@@ -961,7 +947,6 @@ En comparaison la diminution de la part des dépenses consacrées aux « boisso
 La présence ou non d’enfants dans le foyer impacte le poids des dépenses d’eau en bouteille et de BRSA dans le budget consacré par les ménages français à l’achat de boissons sans alcool (cf. graphique 12). L’eau en bouteille représente, en moyenne, moins d’un quart du total des dépenses en boissons sans alcool chez les ménages avec enfants contre plus d’un tiers chez les ménages sans enfant. Ces différences concernent les dépenses d’eaux plates et plus encore celles consacrées aux eaux gazeuses. A l’inverse les BRSA gazeuses et plates représentent près de 36 % des dépenses des ménages avec enfants contre moins de 30 % pour les personnes seules ou les ménages sans enfant. Ces évolutions traduisent en partie des effets liés à l’âge de la PRA, la proportion de ménages avec enfants étant plus élevée chez les 35-49 ans et les mois de 35 ans que chez les ménages plus âgés.
 
 <!-- p. 17 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 17 -->
 
 Graphique 12 : Répartition des dépenses consacrées aux boissons sans alcool en fonction de la structure familiale (en %)
 
@@ -1147,7 +1132,6 @@ Source : Données Kantar Worldpanel - estimation FranceAgriMer sur la période 2
 
 <!-- p. 18 -->
 <!-- entete-page: > -->
-<!-- pied-page: 18 / Les achats de boissons sans alcool par les ménages français > ÉDITION novembre 2016. / -->
 
 Les ménages résidant en Région parisienne et dans le Sud ouest consacrent une part plus importante de leur « budget sans alcool » aux achats de jus que celle de l’ensemble des ménages toutes régions confondues (respectivement 34,2 % et 35,4 % vs 32,2 % au niveau national) et une part plus faible aux achats de boissons sucrées (34,5 % et 35,4% vs 37,3 %). De plus les ménages du Sud ouest réservent une part moindre (33,8 %) de leur budget « boissons sans alcool » aux achats de boissons gazeuses, en comparaison à la moyenne des ménages toutes régions confondues (35,8 %).
 
@@ -1174,7 +1158,6 @@ L’âge du ménage est défini par l’âge de la PRA (Personne Responsable des
 Les ménages sont répartis en 4 classes de statut financier : aisé, moyen supérieur, moyen inférieur, modeste. L’appartenance à une classe est définie à partir du revenu mensuel brut et du nombre d’unités de consommation du ménage.
 
 <!-- p. 19 -->
-<!-- pied-page: LES SYNTHÈSES de FranceAgriMer 2016 / CONSOMMATION 19 -->
 
 Les ménages suivi au travers de Kantar Worldpanel sont regroupés en 8 régions d’appartenance selon le découpage géographique ci-joint.
 

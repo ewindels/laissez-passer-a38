@@ -287,10 +287,8 @@ Au total, les crédits ouverts sur le du CAS PFE en 2020 ont atteint un montant 
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19
 
-###### Tableau n° 1 : Les recettes du CAS PFE en 2020 – en M€
-
 <!-- tableau id=p019-t195 pages=19 -->
-Tableau n° 1 : Les recettes du CAS PFE en 2020 – en M€
+- **Titre** : Tableau n° 1 : Les recettes du CAS PFE en 2020 – en M€
 
 | Opérations relevant du périmètre APE | + |  |
 | --- | --- | --- |
@@ -325,9 +323,9 @@ Tableau n° 1 : Les recettes du CAS PFE en 2020 – en M€
 |  | Mécanisme Europ. de Stabilité Libération parts transférées à Malte | 2,9 |
 | s/s total hors APE |  | 1 182,6 |
 | Total |  | 10 919,6 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 [^15]: 15 La société par actions simplifiée (SAS) Instex (Instrument in support of trade exchanges) a été créée en janvier 2019 par la France, l'Allemagne et le Royaume-Uni. Elle est destinée à favoriser les échanges commerciaux avec l’Iran, sans utiliser le dollar américain. Son siège social, d’abord situé au ministère de l’économie et des finances 139 rue de Bercy (75012 Paris), a été transféré 25 rue de la Reynie à Paris (75001).
 
@@ -366,10 +364,8 @@ Les dépenses hors financement par le budget général (plan d’urgence et PIA)
 
 Les dépenses hors périmètre APE sont assez proches de la prévision inscrite en LFI : 1 080 M€ pour le PIA 3, 10 M€ pour le fonds Definvest, différents versements correspondant à des augmentations en capital de banques multilatérales17 pour un total de 53,9 M€, enfin 1,5 M€ au titre de l’augmentation de capital de la SAS Instex.
 
-###### Tableau 1 : Détail des dépenses du CAS PFE, en M€
-
 <!-- tableau id=p022-t236 pages=22 -->
-Tableau 1 : Détail des dépenses du CAS PFE, en M€
+- **Titre** : Tableau 1 : Détail des dépenses du CAS PFE, en M€
 
 | Opérations relevant du périmètre APE | Opérations relevant du périmètre APE | Opérations relevant du périmètre APE | Opérations relevant du périmètre APE |  |
 | --- | --- | --- | --- | --- |
@@ -401,9 +397,9 @@ Tableau 1 : Détail des dépenses du CAS PFE, en M€
 | BOAD s/s total hors périmètre APE |  | 6e libération de l'augmentation de capital de 2010 |  | 0,5 |
 | + |  |  |  | 1 145,4 |
 | Total |  |  |  | 11 701,1 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Les dépenses de titre 3 se montent à 175 207 € pour l’exercice 2020, en nette baisse par rapport à 2019 (près de 15 M€). Seule une taxe sur les transactions financières a été payée et aucune commission bancaire n’a par exemple été payée aux banques conseils sur cet exercice.
 
@@ -669,10 +665,8 @@ Plus spécifiquement, la bonne tenue de l’action EDF en 2020 (+ 29,9 % contre 
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 39
 
-###### Tableau n° 2 : Évolution de la valeur des participations financières de l’État entre 2020 et 2021 – en M€
-
 <!-- tableau id=p039-t207 pages=39 -->
-Tableau n° 2 : Évolution de la valeur des participations financières de l’État entre 2020 et 2021 – en M€
+- **Titre** : Tableau n° 2 : Évolution de la valeur des participations financières de l’État entre 2020 et 2021 – en M€
 
 |  | au 5/01/2021 › capitalisation | au 5/01/2021 › État | au 5/01/2021 › valeur participation État | au 5/01/2020 › capitalisation | au 5/01/2020 › valeur participation État |
 | --- | --- | --- | --- | --- | --- |
@@ -688,9 +682,9 @@ Tableau n° 2 : Évolution de la valeur des participations financières de l’�
 | Safran | 49 730 | 11,2% | 5 585 | 59 034 | 6 630 |
 | Thalès | 16 263 | 25,7% | 4 176 | 20 088 | 5 159 |
 | Total | 264 683 |  | 70 640 | 322 173 | 74 050 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 ### 3.2 Le CAS PFE et le programme d’investissements d’avenir (PIA)
 
@@ -701,10 +695,8 @@ Fixée initialement à 4 Md€ (sur les 10 Md€ que représente le PIA 3), l’
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Les actions en fonds propres du PIA 3 transitant par le CAS PFE – en M€
-
 <!-- tableau id=p040-t183 pages=40 -->
-Tableau n° 3 : Les actions en fonds propres du PIA 3 transitant par le CAS PFE – en M€
+- **Titre** : Tableau n° 3 : Les actions en fonds propres du PIA 3 transitant par le CAS PFE – en M€
 
 | Actions | Opéra teur | Progr. | AE | CP versés › 2018 | CP versés › 2019 | CP versés › 2020 | CP prévus37 › LFI 2021 | CP prévus37 › 2022 | CP prévus37 › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -720,9 +712,9 @@ Tableau n° 3 : Les actions en fonds propres du PIA 3 transitant par le CAS PFE 
 | Grands défis | BPI | 423 | 150 |  |  | 100 | 50 |  |  |
 | Grands défis (opérations en fonds propres hors norme) | CDC | 423 | 500 |  | 0 | 250 | 50 | 200 |  |
 | TOTAL |  |  | 3 800 | 750 | 350 | 1 080 | 500 | 920 | 200 |
-<!-- /tableau -->
 
-Source : APE-SGPI
+- **Source** : APE-SGPI
+<!-- /tableau -->
 
 L’exécution budgétaire 2020, avec 1 080 M€ versés, constitue l’apogée du programme, les versements étant concentrés sur les Grands défis, le fonds national post-maturation et le fonds d’accompagnement et de transformation des filières (SPI). L’exercice 2021 devrait se situer à la moitié de ce niveau.
 
@@ -768,10 +760,8 @@ Dans le détail, s’il est difficile de rattacher avec précision les retours a
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Détail des retours financiers PIA en 2020 – en M€
-
 <!-- tableau id=p042-t171 pages=42 -->
-Tableau n° 4 : Détail des retours financiers PIA en 2020 – en M€
+- **Titre** : Tableau n° 4 : Détail des retours financiers PIA en 2020 – en M€
 
 | opérateur | Action › PIA actions « Véhicules et transports du futur », « Démonstrateurs de la transition | montant | retours prévisionnels démonstrateurs : en remboursement d'avances, 39 M€ de 2011 à 2019, 44 | rappel des fonds investis › 654 M€ au 30/6/2020 pour démonstrateurs PIA 1-2-3, 607 M€ au 30/6/2020 pour véhicules |
 | --- | --- | --- | --- | --- |
@@ -784,9 +774,9 @@ Tableau n° 4 : Détail des retours financiers PIA en 2020 – en M€
 | Bpifrance | 54ème et 55ème distribution du |  | aucune |  |
 | investissement | FFT3 | 0,8 | prévision |  |
 | Total |  | 88,2 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du jaune budgétaire « investissements d’avenir » annexé au PLF pour 2021
+- **Source** : Cour des comptes à partir du jaune budgétaire « investissements d’avenir » annexé au PLF pour 2021
+<!-- /tableau -->
 
 Comme le reconnaissent l’APE et le SGPI, la qualité et la fiabilité des données relatives aux retours financiers des PIA sont largement perfectibles. Un chantier de fiabilisation du niveau d’exécution des retours constatés sur investissement a été initié par le SGPI en 2020 afin de redéfinir les rôles et responsabilités de chaque acteur dans le processus de remontée des crédits. La situation constatée des montants reversés en 2020 par les opérateurs et la bonne circulation de l’information entre tous les acteurs concernés au sein de l’État (en particulier entre le SGPI, la DB, la DGFiP et les CBCM concernés) semblent le signe d’améliorations en la matière. La fiabilisation des informations fournies par les opérateurs sur une base déclarative (sans qu’ait été instaurée une procédure de contrôle interne permettant d’en attester
 
@@ -923,10 +913,8 @@ En 2020, le FII a poursuivi sa montée en charge, à un rythme sensiblement rale
 
 De 2018 à 2020, sur un montant total de revenus perçus de 662,7 M€ et un montant total d’engagements programmés de 662,4 M€, le FII n’a engagé que 582,1 M€ et décaissé que 295,9 M€ ; les disponibilités non utilisées depuis 2018 atteignent 367 M€ à fin 2020.
 
-###### Tableau n° 5 : L’utilisation du FII de 2018 à 2020 – en M€
-
 <!-- tableau id=p049-t485 pages=49 -->
-Tableau n° 5 : L’utilisation du FII de 2018 à 2020 – en M€
+- **Titre** : Tableau n° 5 : L’utilisation du FII de 2018 à 2020 – en M€
 
 | Année | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- |
@@ -934,9 +922,9 @@ Tableau n° 5 : L’utilisation du FII de 2018 à 2020 – en M€
 | Engagements | 206,5 | 213,2 | 162,4 | 582,1 |
 | Décaissements | 127,2 | 98,8 | 69,9 | 295,9 |
 | Disponibilités non utilisées au 31/12 | 149,7 | 311,3 | 366,8 |  |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 [^52]: 52 Cette reprise serait imputée sur les intérêts à venir à partir de la révision le 1er janvier 2023 et lissée sur 50 ans. Cf. article 2 de la convention du 6 septembre 2018 entre l’État et l’EPIC BPIFRANCE établie en application de l’article 3 de l’arrêté du 7 août 2018. 53 Pour l’OAT à 30 ans, maturité la plus élevée pour laquelle la Banque de France publie chaque jour les taux indicatifs, le taux est à 0,4180 % au 26 janvier 2021. L’AFT a émis le 19 janvier 2021 une OAT à 50 ans à un taux de 0,593%.
 
@@ -954,10 +942,8 @@ Les dépenses bénéficient surtout à des programmes déjà engagés et financ�
 
 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 51
 
-###### Tableau n° 6 : Les actions financées par le FII – en M€
-
 <!-- tableau id=p051-t195 pages=51 -->
-Tableau n° 6 : Les actions financées par le FII – en M€
+- **Titre** : Tableau n° 6 : Les actions financées par le FII – en M€
 
 | Programme | Engagés | Décaissés | Commentaire › Également action du PIA 3 avec une dotation de 700 M€ en LFI 2017 (programme 423) ramenée à |
 | --- | --- | --- | --- |
@@ -973,9 +959,9 @@ Tableau n° 6 : Les actions financées par le FII – en M€
 |  |  |  | Volet introduit en 2020 dans l'action « accompagnement et transformation des filières » |
 | Plan batterie | 67,4 | 0 | du PIA 3 (335 M€ inscrits au progr. 423) |
 | Total | 162,4 | 69,9 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de l’économie, des finances et de la relance, jaune budgétaire Investissements d’avenir annexé au PLF 2021, Bpifrance
+- **Source** : Cour des comptes, d’après ministère de l’économie, des finances et de la relance, jaune budgétaire Investissements d’avenir annexé au PLF 2021, Bpifrance
+<!-- /tableau -->
 
 Enfin, le FII a servi à régler des dépenses de fonctionnement. Si les commissions de gestion (0,3 M€) payées à Bpifrance ne soulèvent pas de difficulté puisqu’elles sont prévues dans la convention entre l’État et l’EPIC Bpifrance, il n’en est pas de même en ce qui concerne les dépenses du secrétariat général pour l’investissement (SGPI) prises en charge par le fonds à hauteur de 1,087 M€ en 2020 (salaires des directeurs des grands défis, frais de communication ou charges indirectes, notamment des quotes-parts d’immobilier de bureau57). Si ce versement du FII à un fonds de concours des services du Premier ministre a été autorisé par le conseil d’administration de l’EPIC58, la convention de création du FII du 15 janvier 2018 exclut que le fonds puisse être utilisé pour d’autres dépenses que le financement de dispositifs de soutien à l’innovation et le paiement des frais de gestion associés (explicitement définies comme les commissions de gestion d’actifs de l’opérateur Bpifrance59). L’assimilation de dépenses administratives réglées par les services du Premier ministre à un soutien à l’innovation pose question.
 
@@ -1042,10 +1028,8 @@ Certification des comptes de l’État de 2019, mai 2020 https://www.ccomptes.fr
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p056-t194 pages=56 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

@@ -491,10 +491,8 @@ Le tableau n°1 retrace les éléments qui concourent aux hypothèses de prévis
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 1 : hypothèses de recettes des amendes forfaitaires radars en 2021 et 2022
-
 <!-- tableau id=p022-t168 pages=22 -->
-Tableau n° 1 : hypothèses de recettes des amendes forfaitaires radars en 2021 et 2022
+- **Titre** : Tableau n° 1 : hypothèses de recettes des amendes forfaitaires radars en 2021 et 2022
 
 |  | 2021 | 2022 |
 | --- | --- | --- |
@@ -507,9 +505,9 @@ Tableau n° 1 : hypothèses de recettes des amendes forfaitaires radars en 2021 
 | Taux de paiement ACO immatriculations étrangères | 65 % | 73 % |
 | Recettes en M€ | 809 | 714 |
 | Evolution 2022/2021 | - 12 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de la Délégation à la sécurité routière
+- **Source** : Cour des comptes d’après données de la Délégation à la sécurité routière
+<!-- /tableau -->
 
 Ces prévisions n’ont en principe que peu d’effet sur le CAS, puisque, selon la loi, c’est l’ATITF qui sert de variable d’ajustement. Toutefois, chaque année, une loi de finances rectificative intervient pour déroger à la clé de répartition et abonder ou minorer l’affectation des recettes. En 2022, la loi de finances rectificative11 a revu à la baisse les crédits du programme 751 du fait d’un moindre besoin de l’ANTAI et a abondé à hauteur de 7 M€ les recettes affectées à l’AFITF.
 
@@ -527,18 +525,16 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 23
 
-###### Tableau n° 2 : recettes votées en LFI autres que les amendes forfaitaires radars en 2021 et 2022
-
 <!-- tableau id=p023-t134 pages=23 -->
-Tableau n° 2 : recettes votées en LFI autres que les amendes forfaitaires radars en 2021 et 2022
+- **Titre** : Tableau n° 2 : recettes votées en LFI autres que les amendes forfaitaires radars en 2021 et 2022
 
 |  | 2021 | 2022 |
 | --- | --- | --- |
 | Total en M€ | 1151 | 1070 |
 | Evolution 2022/2021 | -7 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces prévisions ne sont pas le reflet de l’exécution au cours de l’année, puisque sur le P754, ce sont les recettes de l’année n-1 et des répartitions antérieures qui sont consommées (à l’exception des 64 M€ délégués aux départements).
 
@@ -644,10 +640,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 27
 
-###### Tableau n° 3 : évolution des dépenses du CAS par programme 2019-2022 (CP en M€)
-
 <!-- tableau id=p027-t120 pages=27 -->
-Tableau n° 3 :  évolution des dépenses du CAS par programme 2019-2022 (CP en M€)
+- **Titre** : Tableau n° 3 :  évolution des dépenses du CAS par programme 2019-2022 (CP en M€)
 
 | CAS | 2019 | 2020 | 2021 | 2022 | Evolution 2021-2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -656,18 +650,16 @@ Tableau n° 3 :  évolution des dépenses du CAS par programme 2019-2022 (CP en 
 | P754 | 571,4 | 655,8 | 413,7 | 555,7 | 34,3 % |
 | P755 | 495,3 | 342,7 | 459,0 | 611,7 | 33,3 % |
 | Total | 1387,1 | 1326,3 | 1232,9 | 1526,4 | 23,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – Direction du budget
+- **Source** : Cour des comptes – Direction du budget
+<!-- /tableau -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
 #### A - Soldes budgétaires et cumulés
 
-###### Tableau n° 4 : soldes budgétaires et comptables du CAS 2017-2022
-
 <!-- tableau id=p027-t379 pages=27 -->
-Tableau n° 4 :  soldes budgétaires et comptables du CAS 2017-2022
+- **Titre** : Tableau n° 4 :  soldes budgétaires et comptables du CAS 2017-2022
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -675,9 +667,9 @@ Tableau n° 4 :  soldes budgétaires et comptables du CAS 2017-2022
 | Total dépenses du CAS | 1362 | 1466 | 1387 | 1326 | 1233 | 1526 |
 | Solde budgétaire | 166 | - 4 | - 40 | - 182 | 131 | 99 |
 | Solde comptable | 1043 | 1039 | 999 | 817 | 948 | 1047 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Le solde budgétaire est redevenu positif en 2021. En 2022, la très forte augmentation des recettes du CAS permet d’absorber la forte hausse des dépenses.
 
@@ -729,10 +721,8 @@ L’action 1 « dispositif de contrôle », dont l’objet est de maintenir et d
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 5 : LFI / Consommation (2022)
-
 <!-- tableau id=p030-t120 pages=30 -->
-Tableau n° 5 : LFI / Consommation (2022)
+- **Titre** : Tableau n° 5 : LFI / Consommation (2022)
 
 |  | LFI › AE | LFI › CP | Consommation › AE | Consommation › CP |
 | --- | --- | --- | --- | --- |
@@ -741,14 +731,12 @@ Tableau n° 5 : LFI / Consommation (2022)
 | Action 3 | 16,91 | 16,91 | 10,38 | 14,64 |
 | Action 4 | 41,5 | 41,5 | 49,65 | 48,74 |
 | Total | 339,95 | 339,95 | 326,63 | 332,79 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
-###### Tableau n° 6 : évolution des dépenses du programme 751 (2020-2022)
-
 <!-- tableau id=p030-t302 pages=30 -->
-Tableau n° 6 : évolution des dépenses du programme 751 (2020-2022)
+- **Titre** : Tableau n° 6 : évolution des dépenses du programme 751 (2020-2022)
 
 |  | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -757,9 +745,9 @@ Tableau n° 6 : évolution des dépenses du programme 751 (2020-2022)
 | Action 3 | 11,2 | 19 | 17,4 | 16,7 | 10,4 | 14,6 |
 | Action 4 | 41,6 | 40,6 | 54,7 | 49,2 | 49,7 | 48,7 |
 | Total | 315,7 | 301,5 | 347,4 | 334,0 | 326,6 | 332,8 |
-<!-- /tableau -->
 
-Source : délégation à la sécurité routière
+- **Source** : délégation à la sécurité routière
+<!-- /tableau -->
 
 #### A - Des dépenses en baisse malgré une augmentation du nombre de radars et une forte inflation des coûts de maintenance
 
@@ -773,10 +761,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 31
 
-###### Tableau n° 7 : nombre de radars par type et évolution 2021-2022
-
 <!-- tableau id=p031-t120 pages=31 -->
-Tableau n° 7 : nombre de radars par type et évolution 2021-2022
+- **Titre** : Tableau n° 7 : nombre de radars par type et évolution 2021-2022
 
 | Types de radars | 2021 | 2022 | Evolution |
 | --- | --- | --- | --- |
@@ -791,9 +777,9 @@ Tableau n° 7 : nombre de radars par type et évolution 2021-2022
 | Radars chantiers | 308 | 340 | \+ 32 |
 | Total | 4 422 | 4 530 | \+ 108 |
 | Radars pédagogiques | 895 | 895 | 0 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Le parc atteint 4 530 appareils à fin 2022 contre 4 422 en 2021. Ce chiffre correspond à l’objectif mentionné dans la JPE du P751 « qu’il devrait compter au 31 décembre 2022 environ 4 500 appareils actifs » mais la délégation routière indique utiliser le parc maximum de 4 700 appareils pour calculer les hypothèses de recettes. Ce point mérite d’être clarifié.
 
@@ -802,10 +788,8 @@ Le déploiement de l’externalisation de la conduite des voitures radars s’es
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 8 : coûts moyens de maintenance par type de radars en € (2021-2022)
-
 <!-- tableau id=p032-t134 pages=32 -->
-Tableau n° 8 : coûts moyens de maintenance par type de radars en € (2021-2022)
+- **Titre** : Tableau n° 8 : coûts moyens de maintenance par type de radars en € (2021-2022)
 
 | Types radars | 2021 | 2022 | Ecart |
 | --- | --- | --- | --- |
@@ -819,9 +803,9 @@ Tableau n° 8 : coûts moyens de maintenance par type de radars en € (2021-202
 | › Radars "vitesse moyenne" | 13 651,92 € | 17 761,2 € | \+30,1 % |
 | ›› Radars pédagogiques | 496,32 € | 512,7 € | \+3,3 % |
 | › Radars chantiers | 5 543,9 € | 7 932,9 € | \+43,1 % |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 Les coûts de maintenance (hors vandalisme) sont évalués par la Cour à 45 M€16 pour l’année 2022 contre 35 M€ en 2021
 
@@ -896,10 +880,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 35
 
-###### Tableau n° 9 : dépenses 2022 du programme 754
-
 <!-- tableau id=p035-t120 pages=35 -->
-Tableau n° 9 : dépenses 2022 du programme 754
+- **Titre** : Tableau n° 9 : dépenses 2022 du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -924,10 +906,8 @@ Au 31 décembre 2022, les crédits non consommés dus aux collectivités locales
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 10 : crédits non consommés et dus aux collectivités territoriales du programme 754
-
 <!-- tableau id=p036-t134 pages=36 -->
-Tableau n° 10 : crédits non consommés et dus aux collectivités territoriales du programme 754
+- **Titre** : Tableau n° 10 : crédits non consommés et dus aux collectivités territoriales du programme 754
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -935,9 +915,9 @@ Tableau n° 10 : crédits non consommés et dus aux collectivités territoriales
 | › Crédits dus au titre de la répartition 2022 – solde de la réserve pour rectification | 785 000 € | 785 000 € |
 | ›› Crédits au titre de la répartition 2022 (LFI 2022 + LFR 2022 – consommation des amendes radars 2022 | 457 405 658 € | 457 405 658 € |
 | Total | 462 350 075 € | 462 350 075 € |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales (DGCL)
+- **Source** : direction générale des collectivités locales (DGCL)
+<!-- /tableau -->
 
 Le montant des reports est en forte hausse (462,4 M€ en 2022 contre 349,5 M€ en 2021) en raison de la forte augmentation des recettes affectées au programme au titre de la répartition 2022. Ces crédits ont fait l’objet d’une demande de report pour 2023.
 
@@ -971,10 +951,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 #### B - Les ressources de l’ANTAI
 
-###### Tableau n° 11 : les ressources de l’ANTAI en 2022
-
 <!-- tableau id=p037-t206 pages=37 -->
-Tableau n° 11 : les ressources de l’ANTAI en 2022
+- **Titre** : Tableau n° 11 : les ressources de l’ANTAI en 2022
 
 | En CP, en M€ | LFI 2022 | Exécution 2022 |
 | --- | --- | --- |
@@ -983,9 +961,9 @@ Tableau n° 11 : les ressources de l’ANTAI en 2022
 | Dont investissement (T7) | 16 | 16 |
 | Dont ressources propres | 16,7 (BI) | 19,4 |
 | Dont autres | 2,2 | 5,7 |
-<!-- /tableau -->
 
-Source : Délégation à la sécurité routière
+- **Source** : Délégation à la sécurité routière
+<!-- /tableau -->
 
 En 2022, les subventions versées à l’ANTAI se sont élevées à 109 M€ (93 M€ de subvention pour charge de service public et 16 M€ de dotation en fonds propres), en hausse par rapport à 2021 (99,8 M€).
 
@@ -1018,10 +996,8 @@ En 2022, le plafond d’emplois de 50 ETPT a été exécuté à hauteur de 44,7 
 
 ###### Tableau n° 12 : évolution des dépenses de l’ANTAI (2017-2022)
 
-###### (CP, M€)
-
 <!-- tableau id=p038-t376 pages=38 -->
-(CP, M€)
+- **Titre** : (CP, M€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1029,9 +1005,9 @@ En 2022, le plafond d’emplois de 50 ETPT a été exécuté à hauteur de 44,7 
 | Fonctionnement | 92 ,19 | 91,3 | 87,2 | 75 ,6 | 91,3 | 99,1 |
 | Investissement | 12,9 | 13,2 | 11,9 | 10 | 38,5 | 19,3 |
 | Total | 108,17 | 107,6 | 103,1 | 89,7 | 134,5 | 123,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du ministère de l’intérieur et des outre-mer
+- **Source** : Cour des comptes d’après les données du ministère de l’intérieur et des outre-mer
+<!-- /tableau -->
 
 L’exécution des dépenses s’élève à 123,6 M€, en baisse de 8 % par rapport à 2021. Cette diminution s’explique par une baisse de moitié des dépenses d’investissement, qui compense la hausse des dépenses de fonctionnement.
 
@@ -1065,18 +1041,16 @@ La masse salariale (dépenses de personnel et dépenses de fonctionnement pour l
 
 #### E - Un fonds de roulement en baisse sensible mais qui reste à un niveau élevé
 
-###### Tableau n° 13 : évolution du fonds de roulement 2017-2022 (en M€)
-
 <!-- tableau id=p039-t441 pages=39 -->
-Tableau n° 13 : évolution du fonds de roulement 2017-2022 (en M€)
+- **Titre** : Tableau n° 13 : évolution du fonds de roulement 2017-2022 (en M€)
 
 | Exercices (au 31/12) | Exécution 2018 | Exécution 2019 | Exécution 2020 | Exécution 2021 | Exécution 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Niveau du fonds de roulement | 52,5 | 68,322 | 84,8 | 64,622 | 76,1 |
 | Niveau de la trésorerie | 44,3 | 65,6 | 80,1 | 61,2 | 71,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget
+- **Source** : Cour des comptes d’après les données de la direction du budget
+<!-- /tableau -->
 
 Depuis 2019, le niveau du fonds de roulement est élevé, atteignant 84,8 M€ en 2020, soit plus de onze mois d’activité. En 2022, le niveau de fonds de roulement représente 8 mois de dépenses de fonctionnement de l’agence, soit une légère augmentation par rapport à 2021 (7,57 mois) et 2019 (7,6 mois). Dans ce contexte, il apparaît qu’une baisse substantielle de la subvention du programme 751 aurait pu être envisagée pour 2023. Le niveau de la subvention de l’agence pourra être ns le cadre du projet de loi de finances pour 2024.
 
@@ -1177,14 +1151,12 @@ ANNEXES
 
 45
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p045-t158 pages=45 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | DB-DSR-DGCL Supprimer le CAS et présenter, dans une annexe budgétaire unique, l’ensemble des dépenses de sécurité routière et les recettes issues des amendes de sécurité routière | La direction du budget est favorable à la suppression du CAS La délégation à la sécurité routière souhaite le maintien du CAS et la fusion des programmes 751 et 753. La DGCL n’est pas opposée à discuter de la suppression du CAS mais souhaite préserver le rôle des collectivités locales dans la politique de sécurité routière. | Recommandation reconduite en 2022 | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

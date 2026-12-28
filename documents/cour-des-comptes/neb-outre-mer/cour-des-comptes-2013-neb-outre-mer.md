@@ -131,7 +131,7 @@ Par rapport à l’ensemble des crédits de l’Etat consacrés à l’outre-mer
 Tableau n° 1 : Part de la mission Outre-mer dans les crédits de l’Etat en
 
 <!-- tableau id=p007-t453 pages=7 -->
-faveur des outre-mer (en M€)
+- **Titre** : faveur des outre-mer (en M€)
 
 |  |  | Exécution 2012 › AE | Exécution 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | PLF 2014 › AE | PLF 2014 › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ faveur des outre-mer (en M€)
 | - dont crédits Mission "Outre-mer" |  | 2 179,2 | 2 024,4 | 2 188,1 | 2 038,8 | 2 147,9 |  | 2 060,4 |
 | dont dépenses fiscales |  |  | 3 871,0 | 3 908,0 |  | 3 981,0 |  |  |
 
-Sources : ministères et opérateurs - DPT Outre-mer 2013 et 2014
+- **Source** : ministères et opérateurs - DPT Outre-mer 2013 et 2014
 <!-- /tableau -->
 
 La politique transversale de l’Etat outre-mer est portée par 89 programmes relevant de 27 missions pour l’exercice 2013.
@@ -159,8 +159,9 @@ La mise en place du nouveau gouvernement a entrainé une réorganisation des axe
 
 Le tableau ci-dessous présente les montants des crédits initiaux alloués à la mission outre-mer en 2013, les montants des mouvements des crédits intervenus en cours de gestion, et les montants des crédits consommés au titre de l’année budgétaire 2013.
 
-<!-- tableau id=p008-t382 pages=8 unite="(en M€)" -->
-Tableau n° 2 : Montants des crédits disponibles et consommés1 en 2013
+<!-- tableau id=p008-t382 pages=8 -->
+- **Titre** : Tableau n° 2 : Montants des crédits disponibles et consommés1 en 2013
+- **Unité** : (en M€)
 
 |  | Programme 123 › AE | Programme 123 › CP | Programme 138 › AE | Programme 138 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -170,9 +171,9 @@ Tableau n° 2 : Montants des crédits disponibles et consommés1 en 2013
 | Fonds de concours et att. Produits | 2,3 | 2,3 | 20,4 | 20,4 | 22,7 | 22,7 |
 | Total des crédits disponibles | 761 | 667 | 1340 | 1 333 | 2101 | 2 000 |
 | Crédits consommés | 720 | 649 | 1322 | 1316 | 2042 | 1 965 |
-<!-- /tableau -->
 
-Source : DGOM – mars 2014 / CBCM – mars 2014
+- **Source** : DGOM – mars 2014 / CBCM – mars 2014
+<!-- /tableau -->
 
 [^1]: 1 Ce tableau d’ensemble ne comprend pas les montants du titre 2.
 
@@ -236,7 +237,7 @@ Au sens strict de la comptabilité publique, il n’existe pas de charges à pay
 Tableau n° 3 :  Ecarts entre les besoins exprimés et les versements
 
 <!-- tableau id=p011-t395 pages=11 -->
-réalisés (en M€)
+- **Titre** : réalisés (en M€)
 
 |  | Besoins exprimés | Versements effectués par le MOM | Ecarts annuels |
 | --- | --- | --- | --- |
@@ -244,9 +245,9 @@ réalisés (en M€)
 | 2011 | 1061 | 1054 | 7 |
 | 2012 | 1143 | 1118 | 25 |
 | 2013 | 1218 | 1208 | 10 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 S’agissant des « dettes » antérieures à l’exercice 2013 du ministère des outre-mer à l’égard des organismes de sécurité sociale (77 M€ au 31 décembre 2012), ces dernières n’ont pas été honorées par des versements effectués en 2013. Elles sont constituées en grande majorité de la  dette contractée à l’égard du RSI2, laquelle reste encore à affiner dans la mesure où il inclut la compensation de taxations d’office des employeurs n’ayant pas satisfait à leurs obligations déclaratives. Les 2 Dette contractée en 2009 envers le RSI : le montant annoncé (55,8 M€) est contesté par l’État et demeure en cours d’expertise (imputation à l’État des cotisations dues par les indépendants du fait de taxations d’office pour les employeurs n’ayant pas satisfait à leurs obligations déclaratives).
 
@@ -330,15 +331,15 @@ Le plafond d’emploi du P138 a atteint 5086 ETPT en 2013, soit une hausse de 22
 <!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t245 pages=16 -->
-Tableau n° 4 : calendrier de mise en œuvre du SMA 6000
+- **Titre** : Tableau n° 4 : calendrier de mise en œuvre du SMA 6000
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Effectif total SMA (en ETPT) | 3789 | 4176 | 4866 | 5086 | 5307 |
 | Effectif Volontaires en ETPT | 2954 | 3238 | 3811 | 4007 | 4204 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Le SMA s'inscrivant dans une dynamique de montée en puissance avec le projet SMA 6000, il ne s'inscrit pas dans l'objectif général du schéma d'emploi qui vise au non remplacement d'un départ à la retraite sur deux. De plus, les cadres et les volontaires du SMA sont une population jeune : ils ne sont pas éligibles à la retraite. Les cadres militaires sont affectés en cours de carrière pour une période de 2 à 3 ans et se trouvent par principe de gestion loin de la limite d'âge et sont remplacés par d’autres cadres de grade équivalent. Il n’y a donc pas de GVT négatif au SMA. Le GVT positif a quant à lui, été fixé à 0,5 M€ en 2013. L’impact du schéma d’emploi a été valorisé à 3 M€ en 2013. Les mesures générales sont constituées par des mesures bas salaires à hauteur de 0,5 M€.
 
@@ -379,16 +380,16 @@ Alors que sur l’exercice 2012, à l’échelle de la mission, la décrue des d
 En 2013, le SMA a consommé 47,8 M€ en T3. La consommation augmente de 3 % par rapport à 2012, alors que parallèlement les ETPT ont progressé de 10% entre 2012 et 2013. L’augmentation des dépenses du titre 3 sont limitées aux seules dépenses destinées à la formation professionnelle des volontaires. Au bilan, depuis 2010, le coût ETPT en fonctionnement (crédits LFI) est en diminution alors que le nombre d’ETPT est en augmentation.
 
 <!-- tableau id=p018-t378 pages=18 -->
-Tableau n° 5 : Evolution du coût des ETPT
+- **Titre** : Tableau n° 5 : Evolution du coût des ETPT
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | LFI T3 (M€) | 31,325 | 32,694 | 27,817 | 32,780 | 32,994 |
 | ETPT | 3 662 | 3 809 | 4 176 | 4 866 | 5 086 |
 | Cout ETPT (en €) | 8 554 | 8 583 | 6 661 | 6 736 | 6 477 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 #### 3 - Une nouvelle action est créée
 
@@ -404,16 +405,16 @@ Sur le programme 138, l’action n° 03 « Pilotage des politiques des outre-mer
 La mission Outre-mer est essentiellement composée de crédits d’intervention, avec 1,98 Md€ de crédits du titre 6 sur 2,07 Md€, soit près de 96 % (AE consommées en 2013).
 
 <!-- tableau id=p019-t344 pages=19 -->
-Tableau n° 6 : Crédits titre 6 consommés en 2013 (en €)
+- **Titre** : Tableau n° 6 : Crédits titre 6 consommés en 2013 (en €)
 
 |  | AE | CP |
 | --- | --- | --- |
 | Programme 123 | 748 082 004 | 647 588 284 |
 | Programme 138 | 1 241 580 224 | 1 238 670 943 |
 | Total mission | 1 989 662 228 | 1 886 259 227 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 #### 2 - La nature des dépenses d’intervention de la mission
 
@@ -422,7 +423,7 @@ a) La répartition des dépenses d’intervention par catégorie
 Les dépenses d’intervention se répartissent entre dépenses de guichet, dépenses discrétionnaires et dotations réglementées. Les montants respectifs pour l’exécution 2013, en AE, sont présentés dans le suivant.
 
 <!-- tableau id=p019-t567 pages=19 -->
-Tableau n° 7 : Dépenses d’intervention (AE) par catégorie (en M€)
+- **Titre** : Tableau n° 7 : Dépenses d’intervention (AE) par catégorie (en M€)
 
 | Catégorie | Programme 123 | Programme 138 | Total mission |
 | --- | --- | --- | --- |
@@ -430,9 +431,9 @@ Tableau n° 7 : Dépenses d’intervention (AE) par catégorie (en M€)
 | Dépenses discrétionnaires | 502 | 33 | 535 |
 | Dotations réglementées | 196 |  | 196 |
 | Total des dépenses d'intervention | 748 | 1 241 | 1 989 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -444,7 +445,7 @@ Le tableau ci-dessous présente, par catégorie de dépenses, la répartition de
 Tableau n° 8 : Montants des AE consommés en 2013 par dispositifs
 
 <!-- tableau id=p020-t311 pages=20-21 -->
-d’intervention (en M€)
+- **Titre** : d’intervention (en M€)
 
 | Catégorie | Liste des principales dépenses | Montant |
 | --- | --- | --- |
@@ -511,7 +512,7 @@ Sur le programme 138, le nombre de dispositifs du périmètre des dépenses d’
 #### 4 - Un niveau de consommation en 2013 globalement similaire à celui de 2012
 
 <!-- tableau id=p023-t246 pages=23 -->
-Tableau n° 9 : Evolution des dépenses d’intervention (AE) (en M€)
+- **Titre** : Tableau n° 9 : Evolution des dépenses d’intervention (AE) (en M€)
 
 | Catégorie | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -525,9 +526,9 @@ Tableau n° 9 : Evolution des dépenses d’intervention (AE) (en M€)
 | Dépenses discrétionnaires | 43 | 35,6 | 33,3 |
 | Total des dépenses d'intervention | 1 104,5 | 1 134,3 | 1 241,6 |
 | Total mission | 1853,1 | 1973,8 | 1989,8 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Les dépenses d’intervention ont nettement augmenté entre 2011 et 2012 (de 91 M€ soit +12 % sur le programme 123, et de 30 M€ soit + 2 % sur le programme 138). Cela s’explique notamment, pour les dotations réglementées, par le versement de 50 M€ en AE et CP au titre d’une dotation d’ajustement exceptionnelle versée à la Polynésie française, en raison de ses importantes difficultés  de trésorerie.
 
@@ -547,7 +548,7 @@ Pour 2013, les dépenses d’investissement s’élèvent à 19,96 M€ en autor
 Sur les 19,96 M€ d’AE consommés en investissement, 17,183 M€ ont été consacrés à des dépenses d’infrastructures. Ces dépenses s’inscrivent dans le cadre de la monté en puissance du SMA. 61% des dépenses d’infrastructure sont consacrées à la construction et à la réhabilitation de bâtiments destinés à la formation professionnelle des volontaires du SMA, auxquelles s’ajoutent des dépenses d’équipement à hauteur de 2,786 M€ (véhicules, engins de travaux, machines-outils…).
 
 <!-- tableau id=p024-t447 pages=24 -->
-Tableau n° 10 :  Ecarts (en €) entre les prévisions et la réalisation
+- **Titre** : Tableau n° 10 :  Ecarts (en €) entre les prévisions et la réalisation
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -558,9 +559,9 @@ Tableau n° 10 :  Ecarts (en €) entre les prévisions et la réalisation
 | Reports AENE | 5 368 153 |  |
 | Exécution consolidée | 25 337 224 |  |
 | % corrigé | 95 % |  |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 L’exécution en AE doit être consolidée de 5,3 M€ qui ont été affectés sous tranches fonctionnelles (TF) et non consommés. Ces AE feront l’objet d’un report. L’exécution en CP est proche de la cible. La légère sous-consommation est liée à des retards dans la réception de certains chantiers.
 
@@ -588,16 +589,16 @@ b) Une augmentation du montant des dépenses fiscales
 Le montant des dépenses fiscales sont les suivants pour 2013 :
 
 <!-- tableau id=p025-t612 pages=25 -->
-Tableau n° 11 :  montants (en M€) des dépenses fiscales
+- **Titre** : Tableau n° 11 :  montants (en M€) des dépenses fiscales
 
 |  | exécutés en 2011 | exécutés en 2012 | LFI 2013 | PLF 2014 |
 | --- | --- | --- | --- | --- |
 | Programme 123 | 2887 | 3502 | 3536 | 3604 |
 | Programme 138 | 547 | 369 | 372 | 377 |
 | Mission | 3 434 | 3824 | 3 858 | 3931 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -737,7 +738,7 @@ La maquette de performance pour la LFI 2014 a été marquée par une stabilité 
 Le tableau ci-dessous dresse les résultats en 2011, 2012 et 2013 pour les trois indicateurs de la mission.
 
 <!-- tableau id=p032-t342 pages=32-33 -->
-Tableau n° 12 : Résultats des trois indicateurs de la mission
+- **Titre** : Tableau n° 12 : Résultats des trois indicateurs de la mission
 
 | Indicateur | Cible initiale | Cible initiale | Cible initiale | résultats | résultats | résultats |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -780,7 +781,7 @@ Les recommandations de la Cour sur l’exécution budgétaire 2012 étaient au n
 <!-- entete-page: MISSION OUTRE-MER 35 -->
 
 <!-- tableau id=p035-t197 pages=35 -->
-Tableau n° 13 :  Suivi des recommandations de la NEB 2012
+- **Titre** : Tableau n° 13 :  Suivi des recommandations de la NEB 2012
 
 |  |  |  |
 | --- | --- | --- |
@@ -789,9 +790,9 @@ Tableau n° 13 :  Suivi des recommandations de la NEB 2012
 | 3 | Pérenniser le travail engagé depuis 2010 de fiabilisation et suivi des AE en lien avec la réalisation des projets, notamment dans le domaine du logement. | Partiellement mise en œuvre |
 | 4 | Mettre un terme à l’irrégularité des transferts vers le programme 195 « Régimes de retraite des mines, de la SEITA et divers ». | Sans objet |
 | 5 | Trouver les solutions juridiques et économiques relatives au marché concernant la desserte maritime de Saint-Pierre-et-Miquelon afin que l’Etat soit en mesure de couvrir ses engagements. | Partiellement mise en œuvre |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les recommandations pour 2014 sont les suivantes : 1. Poursuivre l’incitation des organismes de sécurité sociale à améliorer leurs outils de prévisions afin de réduire davantage les incertitudes sur le coût des exonérations.
 

@@ -135,7 +135,7 @@ Les prévisions de recettes de l’État pour 2015 et 2016 s’établissent comm
 <!-- /tableau -->
 
 <!-- tableau id=p007-t593 pages=7 -->
-Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
+- **Titre** : Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
 
 |  | PIB en valeur Évolution spontanée des PIB en volume IPC hors tabac* Élasticité des RFN (2)/(1) (1) RFN (2) |
 | --- | --- |
@@ -143,7 +143,7 @@ Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-
 | 2015 | 2,0% 1,0% 0,1% 1,7% 0,8 |
 | 2016 | 2,5% 1,5% 1,0% 3,4% 1,3 |
 
-* l’IPC hors tabac diffère du déflateur du PIB
+- **Note** : * l’IPC hors tabac diffère du déflateur du PIB
 <!-- /tableau -->
 
 L’élasticité des recettes fiscales, qui correspond à leur évolution à législation constante rapportée à la croissance nominale du PIB, est de 0,8 pour 2015 et 1,3 pour 2016. Ces élasticités (inférieure à l’unité en 2015, mais supérieure à l’unité pour 2016) prennent en compte, dans une certaine mesure, l’amélioration escomptée des conditions macroéconomiques en 2016. Ces estimations sont cohérentes avec l’élasticité globale des prélèvements obligatoires, évaluée à  0,9 pour 2015 et 1,0 pour 2016.
@@ -205,7 +205,7 @@ L’effet positif des mesures déjà votées (+ 0,3 Md€) intègre notamment l�
 Le présent projet de loi de finances pour 2016 prend par ailleurs en compte, sur le programme « Remboursements et dégrèvements d’impôts d’État », le coût d’éventuels paiements à opérer dans le cadre de plusieurs contentieux fiscaux. Pour le remboursement des retenues à la source applicables aux revenus distribués aux OPCVM étrangers, une dépense est prévue à hauteur de 1,75 Md€, montant identique à 2015. Dans le cas du contentieux relatif au précompte mobilier, les recettes encaissées en 2016 du fait de décisions favorables à l’État seraient supérieures aux décaissements, d’où des recettes nettes s’élevant à + 0,7 Md€ (après + 0,05 Md€ en 2015). Enfin, les sommes dues en 2016 au titre des contentieux de Ruyter et Stéria (ce dernier étant budgétisé pour la première fois dans le présent PLF) s’élèvent respectivement à 0,2 Md€ et 0,34 Md€. Au total, les recettes fiscales nettes sont minorées de - 1,6 Md€. Les prévisions de remboursements liés aux contentieux de masse restent toutefois volatiles et soumises à de nombreux aléas.
 
 <!-- tableau id=p009-t630 pages=9 -->
-La hausse du coût des contentieux (hors recettes) est détaillée dans le tableau ci-dessous :
+- **Titre** : La hausse du coût des contentieux (hors recettes) est détaillée dans le tableau ci-dessous :
 
 | Dépenses en niveau (Md€) › OPCVM | 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2014 › Exécution › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 2015 › LFI Révisé du PLF › 0,8 1,75 1,75 0,0 0,4 0,0 0,0 0,0 0,05 0,0 0,0 0,0 | 1,75 0,1 0,2 0,3 | 2016 › PLF › 1,75 0,1 0,2 0,3 |
 | --- | --- | --- | --- | --- | --- |
@@ -347,7 +347,9 @@ Aucune modification des traitements comptables n’est envisagée pour 2016.
 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
-<!-- tableau id=p013-t212 pages=13-14 unite="(en milliers d’euros)" -->
+<!-- tableau id=p013-t212 pages=13-14 -->
+- **Unité** : (en milliers d’euros)
+
 |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 115 130 | -45 950 | 148 465 | -50 403 | 167 242 |
@@ -436,7 +438,9 @@ Aucune modification des traitements comptables n’est envisagée pour 2016.
 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p016-t199 pages=16 unite="(en millions d’euros)" -->
+<!-- tableau id=p016-t199 pages=16 -->
+- **Unité** : (en millions d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 370 437 | 378 566 | 380 994 | 6 519 | 527 | -2 078 | 168 | 386 130 |
@@ -493,7 +497,9 @@ Le mouvement de + 1,4 Md€ permettant de passer de l’évolution spontanée au
 
 ### IMPÔT NET SUR LE REVENU
 
-<!-- tableau id=p019-t186 pages=19 unite="(en milliers d’euros)" -->
+<!-- tableau id=p019-t186 pages=19 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur le revenu | 69 224 027 | 68 949 000 | 69 611 000 | 2 867 668 | 1 918 302 | -2 100 000 | 4 800 | 72 301 770 |
@@ -670,10 +676,8 @@ Le coût du quotient familial (QF) au titre des revenus 2013 avec la législatio
 
 Afin de simplifier l’analyse, le périmètre retenu comporte les demi-parts attribuées au titre des enfants mineurs à charge exclusive ou partagée, et celles au titre des enfants majeurs rattachés, y compris la majoration supplémentaire à compter du 3ème enfant et la majoration de 0,5 part dont bénéficie le parent isolé. L’incidence des demi-parts plus spécifiques, notamment au titre de l’invalidité des enfants, n’est pas prise en compte. Les tableaux suivants permettent d’apprécier la répartition du coût du quotient familial selon les revenus fiscaux de référence (RFR) des foyers bénéficiaires, ainsi que selon le nombre d’enfants à charge déclarés.
 
-###### Répartition du coût du QF selon les RFR correspondant aux déciles de foyers fiscaux bénéficiaires
-
 <!-- tableau id=p023-t268 pages=23 -->
-Répartition du coût du QF selon les RFR correspondant aux déciles de foyers fiscaux bénéficiaires
+- **Titre** : Répartition du coût du QF selon les RFR correspondant aux déciles de foyers fiscaux bénéficiaires
 
 | Borne inférieure du montant de RFR (en €) | Borne supérieure du montant de RFR (en €) | Nombre de foyers fiscaux bénéficiaires | Répartition du coût du QF en émission (en M€) |
 | --- | --- | --- | --- |
@@ -688,14 +692,12 @@ Répartition du coût du QF selon les RFR correspondant aux déciles de foyers f
 | 57 665 | 77 943 | 705 556 | 1 909 |
 | 77 943 |  | 705 556 | 2 379 |
 | TOTAL |  | 7 055 560 | 11 571 |
+
+- **Source** : ORISON, fichier définitif, revenu 2013, LFR2014, incluant la réduction d’impôt exceptionnelle et la baisse du quotient familial à 1 500 €
 <!-- /tableau -->
 
-source : ORISON, fichier définitif, revenu 2013, LFR2014, incluant la réduction d’impôt exceptionnelle et  la baisse du quotient familial à 1 500 €
-
-###### Répartition du coût du QF par nombre d’enfants à charge
-
 <!-- tableau id=p023-t536 pages=23 -->
-Répartition du coût du QF par nombre d’enfants à charge
+- **Titre** : Répartition du coût du QF par nombre d’enfants à charge
 
 | Nombre d'enfants à charge déclarés en cases F,J et H | Nombre de foyers fiscaux bénéficiaires | Répartition du coût du QF en émission (en M€) |
 | --- | --- | --- |
@@ -705,11 +707,13 @@ Répartition du coût du QF par nombre d’enfants à charge
 | 4 | 141 910 | 544 |
 | plus de 4 | 42 495 | 165 |
 | TOTAL | 7 055 560 | 11 571 |
+
+- **Source** : ORISON, fichier définitif, revenu 2013, LFR2014, incluant la réduction d’impôt exceptionnelle et la baisse du quotient familial à 1 500 €
 <!-- /tableau -->
 
-source : ORISON, fichier définitif, revenu 2013, LFR2014, incluant la réduction d’impôt exceptionnelle et la baisse du quotient familial à 1 500 €
+<!-- tableau id=p023-t721 pages=23 -->
+- **Unité** : (en milliers d'euros)
 
-<!-- tableau id=p023-t721 pages=23 unite="(en milliers d'euros)" -->
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée de l'IR brut | 2 838 668 |
@@ -830,10 +834,8 @@ source : ORISON, fichier définitif, revenu 2013, LFR2014, incluant la réductio
 <!-- p. 29 -->
 <!-- entete-page: PLF 2016 IMPÔT SUR LE REVENU Recettes fiscales nettes Voies et Moyens I 29 -->
 
-### Remboursements et dégrèvements liés à la gestion des produits de l’État
-
 <!-- tableau id=p029-t275 pages=29 -->
-Remboursements et dégrèvements liés à la gestion des produits de l’État
+- **Titre** : Remboursements et dégrèvements liés à la gestion des produits de l’État
 
 | Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues : 01 | (en milliers d'euros) |
 | --- | --- |
@@ -845,7 +847,9 @@ Remboursements et dégrèvements liés à la gestion des produits de l’État
 
 ### IMPÔT NET SUR LES SOCIÉTÉS
 
-<!-- tableau id=p030-t186 pages=30 unite="(en milliers d’euros)" -->
+<!-- tableau id=p030-t186 pages=30 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur les sociétés | 35 327 814 | 33 729 000 | 33 454 815 | 1 130 903 | -1 701 095 | -2 700 | 0 | 32 881 923 |
@@ -992,7 +996,9 @@ Elle tient compte des mesures décidées avant le PLF 2016 (les mesures proposé
 
 - l’effet budgétaire supplémentaire en 2016 du CICE (- 0,3 Md€ y compris CICE DOM).
 
-<!-- tableau id=p033-t586 pages=33-37 unite="(en milliers d'euros)" -->
+<!-- tableau id=p033-t586 pages=33-37 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée de l'IS brut |  | -850 309 |
@@ -1089,10 +1095,9 @@ Elle tient compte des mesures décidées avant le PLF 2016 (les mesures proposé
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
-#### Impôts sur les sociétés : 01
-
-<!-- tableau id=p038-t159 pages=38 unite="(en milliers d'euros)" -->
-Impôts sur les sociétés : 01
+<!-- tableau id=p038-t159 pages=38 -->
+- **Titre** : Impôts sur les sociétés : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1106,10 +1111,9 @@ Impôts sur les sociétés : 01
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
-#### Impôt sur les sociétés : 03
-
-<!-- tableau id=p038-t473 pages=38 unite="(en milliers d'euros)" -->
-Impôt sur les sociétés : 03
+<!-- tableau id=p038-t473 pages=38 -->
+- **Titre** : Impôt sur les sociétés : 03
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1130,7 +1134,9 @@ Impôt sur les sociétés : 03
 
 #### Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues : 02
 
-<!-- tableau id=p039-t159 pages=39 unite="(en milliers d'euros)" -->
+<!-- tableau id=p039-t159 pages=39 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 140 000 |
@@ -1141,7 +1147,9 @@ Impôt sur les sociétés : 03
 
 ### CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
-<!-- tableau id=p040-t186 pages=40 unite="(en milliers d’euros)" -->
+<!-- tableau id=p040-t186 pages=40 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution sociale nette sur les bénéfices des sociétés | 886 705 | 961 000 | 936 000 | 80 951 | 10 699 |  |  | 1 027 650 |
@@ -1165,8 +1173,9 @@ La LFI pour 2015 prévoyait un montant net de CSB de 0,96 Md€. Cette prévisio
 
 Une hypothèse d’évolution spontanée proche de celle de l’IS est prise en compte pour la CSB nette 2016 dans le présent PLF. La prévision intègre par ailleurs + 0,01 Md€ supplémentaire d’impact des mesures de non déductibilité.
 
-<!-- tableau id=p040-t646 pages=40 unite="(en milliers d'euros)" -->
-La prévision de CSB nette pour 2016 s’établit ainsi à 1,03 Md€ (dont 1,19 Md€ de CSB brute sur la ligne 1302).
+<!-- tableau id=p040-t646 pages=40 -->
+- **Titre** : La prévision de CSB nette pour 2016 s’établit ainsi à 1,03 Md€ (dont 1,19 Md€ de CSB brute sur la ligne 1302).
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1189,10 +1198,8 @@ La prévision de CSB nette pour 2016 s’établit ainsi à 1,03 Md€ (dont 1,19
 
 -3 903
 
-### Remboursements et restitutions liés à la mécanique de l'impôt
-
 <!-- tableau id=p041-t248 pages=41 -->
-Remboursements et restitutions liés à la mécanique de l'impôt
+- **Titre** : Remboursements et restitutions liés à la mécanique de l'impôt
 
 | Autres remboursements et dégrèvements liés à la mécanique de l’impôt : 04 | (en milliers d'euros) |
 | --- | --- |
@@ -1204,7 +1211,9 @@ Remboursements et restitutions liés à la mécanique de l'impôt
 
 ### TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
-<!-- tableau id=p042-t200 pages=42 unite="(en milliers d’euros)" -->
+<!-- tableau id=p042-t200 pages=42 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure de consommation sur les produits énergétiques | 13 225 356 | 14 009 834 | 13 905 000 | 48 196 | 1 264 000 | 0 | 378 050 | 15 595 246 |
@@ -1313,7 +1322,9 @@ L’évolution spontanée de la TICPE État devrait ainsi s’établir à +0,3 %
 
 - une diminution de la consommation de fuel domestique et de gazole non routier de - 1 % par rapport à 2015.
 
-<!-- tableau id=p044-t346 pages=44 unite="(en milliers d'euros)" -->
+<!-- tableau id=p044-t346 pages=44 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 48 196 |
@@ -1334,7 +1345,9 @@ L’évolution spontanée de la TICPE État devrait ainsi s’établir à +0,3 %
 
 ### TAXE NETTE SUR LA VALEUR AJOUTÉE
 
-<!-- tableau id=p045-t186 pages=45 unite="(en milliers d’euros)" -->
+<!-- tableau id=p045-t186 pages=45 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe nette sur la valeur ajoutée | 138 352 075 | 142 621 170 | 141 530 000 | 2 943 180 | 74 355 | 5 000 | 148 465 | 144 701 000 |
@@ -1386,7 +1399,7 @@ La prévision économique des recettes de taxe sur la valeur ajoutée est effect
 | › Effets de structure [2] | -0,1 % | -0,2 % | -0,1 % |
 | › Emplois taxables y compris effets de structure [1] + [2] | -0,7 % | \+0,8 % | \+2,3 % |
 
-* Exécution provisoire ** Prévisions
+- **Note** : * Exécution provisoire ** Prévisions
 <!-- /tableau -->
 
 ###### 2.2. Passage à la TVA nette budgétaire
@@ -1442,7 +1455,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 2015, impactant les recettes de TVA nette État pour + 0,1 Md€ (voir introduction supra).
 
-<!-- tableau id=p047-t470 pages=47 unite="(en milliers d'euros)" -->
+<!-- tableau id=p047-t470 pages=47 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée de la TVA brute |  | 3 019 180 |
@@ -1481,7 +1496,9 @@ Mesures de la loi de finances initiale pour 2014
 
 #### Taxe sur la valeur ajoutée : 02
 
-<!-- tableau id=p048-t348 pages=48 unite="(en milliers d'euros)" -->
+<!-- tableau id=p048-t348 pages=48 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 76 000 |
@@ -1491,7 +1508,9 @@ Mesures de la loi de finances initiale pour 2014
 
 #### Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues : 04
 
-<!-- tableau id=p048-t441 pages=48 unite="(en milliers d'euros)" -->
+<!-- tableau id=p048-t441 pages=48 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 0 |
@@ -1502,7 +1521,9 @@ Mesures de la loi de finances initiale pour 2014
 
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES
 
-<!-- tableau id=p049-t186 pages=49 unite="(en milliers d’euros)" -->
+<!-- tableau id=p049-t186 pages=49 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d'émission de rôles | 2 779 753 | 2 951 800 | 2 936 000 | 98 000 |  |  |  | 3 034 000 |
@@ -1525,7 +1546,9 @@ Cette prévision est revue en très légère baisse par rapport à la LFI, à 2,
 
 Les autres impôts directs perçus par voie d’émission de rôles sont supposés évoluer comme les impôts locaux en 2016, sous l’hypothèse d’une stabilité des taux de recouvrement par rapport à 2015. Au total, l’estimation pour 2016 s’établirait ainsi à 3,0 Md€, soit une évolution spontanée de + 3,3%.
 
-<!-- tableau id=p049-t685 pages=49 unite="(en milliers d'euros)" -->
+<!-- tableau id=p049-t685 pages=49 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 98 000 |
@@ -1536,7 +1559,9 @@ Les autres impôts directs perçus par voie d’émission de rôles sont suppos�
 
 ### AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
-<!-- tableau id=p050-t186 pages=50 unite="(en milliers d’euros)" -->
+<!-- tableau id=p050-t186 pages=50 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs et taxes assimilées | 13 569 051 | 14 087 233 | 14 534 369 | 941 522 | -424 000 | 50 000 | -460 000 | 14 641 891 |
@@ -1578,8 +1603,9 @@ La prévision est finalement révisée à 638 M€ dans le cadre du présent PLF
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p051-t329 pages=51 unite="(en milliers d'euros)" -->
-L’évaluation proposée pour 2016, qui s’établit à 644 M€, repose sur une évolution spontanée de + 0,9 %.
+<!-- tableau id=p051-t329 pages=51 -->
+- **Titre** : L’évaluation proposée pour 2016, qui s’établit à 644 M€, repose sur une évolution spontanée de + 0,9 %.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1602,7 +1628,9 @@ Dans le cadre du présent PLF, il est proposé de revoir la prévision en légè
 
 En 2016, une évolution spontanée de + 4,4 % de la recette par rapport à 2015 a été retenue, sur la base d’un fort dynamisme des retenues à la source sur les revenus des non-résidents, selon la tendance constatée les années passées. La prévision s’élève ainsi à 3,9 Md€.
 
-<!-- tableau id=p051-t626 pages=51 unite="(en milliers d'euros)" -->
+<!-- tableau id=p051-t626 pages=51 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 162 912 |
@@ -1627,7 +1655,9 @@ La prévision inscrite en LFI 2015 était nulle, compte tenu de l’extinction a
 
 En 2016, les prévisions de recouvrement dans le cadre du contentieux précompte s’élèvent à 780 M€. Ce montant prend notamment en compte l’historique des jugements prononcés à ce stade, qui sont favorables à l’État. Il est à noter que les recettes relatives aux contentieux fiscaux, tout comme les dépenses faites à ce titre, sont corrigées dans le calcul de l’évolution spontanée bien qu’elles ne soient pas inscrites en mesures nouvelles dans le présent document.
 
-<!-- tableau id=p052-t251 pages=52 unite="(en milliers d'euros)" -->
+<!-- tableau id=p052-t251 pages=52 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 732 000 |
@@ -1649,7 +1679,9 @@ Dans le cadre du présent PLF, ces recettes sont actualisées des dernières inf
 
 En 2016, l’impôt de solidarité sur la fortune s’établirait à 5,6 Md€. Cette évaluation est fondée sur une évolution spontanée de 2,5 % (une fois retraitée des recettes perçues au titre du STDR), traduisant l’évolution prévisionnelle des marchés financiers et des prix de l’immobilier. La prévision intègre par ailleurs une diminution des recettes d’impôt de solidarité sur la fortune perçues au titre du STDR en 2016, par rapport à 2015 (- 0,2 Md€).
 
-<!-- tableau id=p052-t576 pages=52 unite="(en milliers d'euros)" -->
+<!-- tableau id=p052-t576 pages=52 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -36 000 |
@@ -1688,8 +1720,9 @@ Cette prévision a été réévaluée à 0,02 Md€ dans le cadre du présent PL
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p053-t378 pages=53 unite="(en milliers d'euros)" -->
-En 2016, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2015.
+<!-- tableau id=p053-t378 pages=53 -->
+- **Titre** : En 2016, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2015.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1712,8 +1745,9 @@ La prévision du présent PLF a été révisée à la baisse et s’élève dés
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p053-t647 pages=53 unite="(en milliers d'euros)" -->
-En 2016, une prévision de 0,08 Md€ est également retenue.
+<!-- tableau id=p053-t647 pages=53 -->
+- **Titre** : En 2016, une prévision de 0,08 Md€ est également retenue.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1737,8 +1771,9 @@ Dans le cadre du présent PLF, les recettes sont révisées à 207 M€, afin de
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p054-t250 pages=54 unite="(en milliers d'euros)" -->
-En 2016, le produit de cette taxe est estimé à 212 M€.
+<!-- tableau id=p054-t250 pages=54 -->
+- **Titre** : En 2016, le produit de cette taxe est estimé à 212 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1759,8 +1794,9 @@ Les prévisions de la LFI 2015 estimaient un produit nul en 2015. Dans le cadre 
 
 ##### ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p054-t513 pages=54 unite="(en milliers d'euros)" -->
-En 2016, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2015.
+<!-- tableau id=p054-t513 pages=54 -->
+- **Titre** : En 2016, le produit de cette taxe devrait être nul, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2015.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1775,7 +1811,9 @@ En 2016, le produit de cette taxe devrait être nul, sous l’hypothèse que l�
 
 La recette de cotisation sur la valeur ajoutée des entreprises a été intégralement transférée aux collectivités territoriales en 2011, suite à la réforme de la taxe professionnelle. Les encaissements de recettes État sont donc nuls. Toutefois, en 2014, des reliquats de restes à recouvrer au titre de l’année 2010 ont été perçus par l’État à hauteur de 0,9 M€. Ces reliquats devraient être nuls en 2015 et 2016.
 
-<!-- tableau id=p054-t710 pages=54 unite="(en milliers d'euros)" -->
+<!-- tableau id=p054-t710 pages=54 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 |  | Mesures antérieures au présent PLF | 0 |
@@ -1800,7 +1838,9 @@ En LFI 2015, l’estimation des recouvrements au titre de l’exercice 2010 affe
 
 En 2016, les recouvrements devraient être nuls, sous l’hypothèse que l’extinction progressive des restes à recouvrer sera atteinte fin 2015.
 
-<!-- tableau id=p055-t345 pages=55 unite="(en milliers d'euros)" -->
+<!-- tableau id=p055-t345 pages=55 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 |  | Mesures antérieures au présent PLF | -50 000 |
@@ -1849,7 +1889,9 @@ L’estimation pour 2016 est de 3,3 Md€ et tient notamment compte des élémen
 
 - une évolution spontanée qui s’établirait à + 3,2 % : la contribution additionnelle à l’IS de 3 % sur les dividendes, notamment, resterait dynamique en 2016, son produit étant estimé à 2,2 Md€.
 
-<!-- tableau id=p056-t284 pages=56 unite="(en milliers d'euros)" -->
+<!-- tableau id=p056-t284 pages=56 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 75 000 |
@@ -1872,7 +1914,9 @@ L’estimation pour 2016 est de 3,3 Md€ et tient notamment compte des élémen
 
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
-<!-- tableau id=p057-t200 pages=57-58 unite="(en milliers d’euros)" -->
+<!-- tableau id=p057-t200 pages=57-58 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 19 106 645 | 20 822 736 | 20 523 066 | 360 999 | 589 910 | -30 000 | 95 927 | 21 539 902 |
@@ -1960,7 +2004,9 @@ Cette prévision est revue à la hausse dans le cadre du présent PLF, du fait n
 
 La prévision pour 2016 s’élève à 1,5 Md€. Elle repose sur une hypothèse conventionnelle d’évolution spontanée identique à l’évolution du PIB en valeur (+ 2,5%). La prévision tient par ailleurs compte des recettes de lutte contre la fraude issues de l’action du STDR, avec une légère baisse en 2016par rapport au montant escompté pour 2015 (- 0,03 Md€).
 
-<!-- tableau id=p059-t388 pages=59 unite="(en milliers d'euros)" -->
+<!-- tableau id=p059-t388 pages=59 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 6 000 |
@@ -1987,7 +2033,9 @@ La prévision pour 2016 minore par ailleurs de 0,07 Md€, par rapport à 2015, 
 <!-- p. 60 -->
 <!-- entete-page: 60 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2016 -->
 
-<!-- tableau id=p060-t116 pages=60 unite="(en milliers d'euros)" -->
+<!-- tableau id=p060-t116 pages=60 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 59 000 |
@@ -2004,8 +2052,9 @@ La prévision initiale de la LFI 2015 s’établissait à 0,56 Md€, en légèr
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p060-t350 pages=60 unite="(en milliers d'euros)" -->
-La prévision pour l’année 2016 s’établit à 0,58 Md€, en légère augmentation par rapport à la prévision révisée pour 2015.
+<!-- tableau id=p060-t350 pages=60 -->
+- **Titre** : La prévision pour l’année 2016 s’établit à 0,58 Md€, en légère augmentation par rapport à la prévision révisée pour 2015.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2026,8 +2075,9 @@ Dans le cadre du présent PLF, elle est révisée à 0,37 Md€ au regard des en
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p060-t587 pages=60 unite="(en milliers d'euros)" -->
-En 2016, une prévision de 0,38 Md€ a été retenue, soit une évolution spontanée proche de l’évolution prévue du PIB valeur en 2016.
+<!-- tableau id=p060-t587 pages=60 -->
+- **Titre** : En 2016, une prévision de 0,38 Md€ a été retenue, soit une évolution spontanée proche de l’évolution prévue du PIB valeur en 2016.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2053,7 +2103,9 @@ Cette estimation est révisée très légèrement à la baisse dans le cadre du 
 
 Les recouvrements sont estimés à 133 M€ pour 2016, en légère hausse par rapport au révisé 2015.
 
-<!-- tableau id=p061-t157 pages=61 unite="(en milliers d'euros)" -->
+<!-- tableau id=p061-t157 pages=61 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 3 250 |
@@ -2075,7 +2127,9 @@ Cette prévision tient compte des mesures de plafonnement de taxes affectées ad
 
 En 2016, le niveau des recettes devrait s’élever à 268 M€. La forte hausse de ce montant par rapport à la prévision révisée pour 2015 résulte essentiellement d’une évolution spontanée positive et élevée (+ 24,6 %) liée à l’écrêtement prévisionnel de la taxe sur la délivrance et le renouvellement de titre de séjour des étrangers (dont l’évolution est dynamique) et, plus marginalement, de l’effet positif en recettes (+ 2,5 M€) de la fixation du plafond des ressources affectées à l’Agence nationale des titres sécurisés (ANTS) et à l’Office français de l’immigration et de l’intégration (OFII) proposée au présent PLF.
 
-<!-- tableau id=p061-t455 pages=61 unite="(en milliers d'euros)" -->
+<!-- tableau id=p061-t455 pages=61 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 52 325 |
@@ -2102,8 +2156,9 @@ Elle tient notamment compte de l’impact en 2016 de la mesure de LFI 2014 évoq
 <!-- p. 62 -->
 <!-- entete-page: 62 Recettes fiscales nettes Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2016 -->
 
-<!-- tableau id=p062-t142 pages=62 unite="(en milliers d'euros)" -->
-L’évolution spontanée serait identique à celle du PIB valeur en 2016.
+<!-- tableau id=p062-t142 pages=62 -->
+- **Titre** : L’évolution spontanée serait identique à celle du PIB valeur en 2016.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2145,7 +2200,9 @@ L’évaluation initiale pour 2015, d’un montant de 40 M€, soit le niveau ha
 
 En 2016, les recouvrements d’autres droits et recettes accessoires seraient en très légère hausse par rapport à 2015 et s’élèveraient à 51 M€.
 
-<!-- tableau id=p062-t725 pages=62 unite="(en milliers d'euros)" -->
+<!-- tableau id=p062-t725 pages=62 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 250 |
@@ -2168,7 +2225,9 @@ L’évaluation initiale pour 2015, d’un montant de 0,41 Md€, est révisée 
 
 En 2016, les recouvrements de taxe générale sur les activités polluantes s’élèveraient à 0,25 Md€. Cette estimation prend en compte la suppression de la TGAP sur les installations classées pour la protection de l'environnement (ICPE), prévue au présent PLF, qui diminue le rendement attendu de - 25 M€. L’évolution spontanée retenue est faible, de 0,3 %.
 
-<!-- tableau id=p063-t338 pages=63 unite="(en milliers d'euros)" -->
+<!-- tableau id=p063-t338 pages=63 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 836 |
@@ -2192,7 +2251,9 @@ Dans le cadre du présent PLF, cette estimation est révisée à 30 M€ au rega
 
 En 2016, la prévision de recettes au titre du droit de licence sur la rémunération des débitants de tabac est fixée à 2,1 M€. Cette très forte diminution par rapport au révisé 2016 s’explique par une mesure de périmètre impactant la rémunération des débitants de tabac.
 
-<!-- tableau id=p063-t613 pages=63 unite="(en milliers d'euros)" -->
+<!-- tableau id=p063-t613 pages=63 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 750 |
@@ -2200,10 +2261,9 @@ En 2016, la prévision de recettes au titre du droit de licence sur la rémunér
 | Impact droit licence sur la rémunération des débitants de tabac | -28 670 |
 <!-- /tableau -->
 
-### Taxe de l'aviation civile (ligne 1780)
-
-<!-- tableau id=p063-t716 pages=63 unite="(en milliers d'euros)" -->
-Taxe de l'aviation civile (ligne 1780)
+<!-- tableau id=p063-t716 pages=63 -->
+- **Titre** : Taxe de l'aviation civile (ligne 1780)
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2233,7 +2293,9 @@ Cette estimation est révisée très légèrement à la hausse (+ 0,45 M€) dan
 
 Les recouvrements sont estimés à 26 M€ pour 2016, en baisse par rapport au révisé 2015, du fait de la suppression de la taxe administrative sur les opérateurs de communications électroniques, présentée dans le présent PLF. L’impact de cette suppression, imputé sur la ligne 1782, est estimé à - 5 M€. L’évolution spontanée est quant à elle estimée à + 2,5 % par rapport à 2015, en ligne avec l’évolution du PIB en valeur.
 
-<!-- tableau id=p064-t350 pages=64 unite="(en milliers d'euros)" -->
+<!-- tableau id=p064-t350 pages=64 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 750 |
@@ -2255,7 +2317,9 @@ La prévision initiale pour 2015 s’élevait à 2,0 Md€. Dans le cadre du pr�
 
 En 2016, le produit des jeux exploités par la Française des jeux est attendu en légère augmentation par rapport à 2015 et s’établirait à 2,2 Md€. L’évolution spontanée serait ainsi de + 2,4 % par rapport à 2015. La prévision intègre l’impact en mesures nouvelles de la fixation des plafonds 2016 des ressources affectées au Centre national pour le développement du sport (CNDS).
 
-<!-- tableau id=p064-t679 pages=64 unite="(en milliers d'euros)" -->
+<!-- tableau id=p064-t679 pages=64 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 52 560 |
@@ -2300,8 +2364,9 @@ L’évaluation initiale pour 2015 s’élevait à 0,49 Md€. Dans le cadre du 
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p065-t625 pages=65 unite="(en milliers d'euros)" -->
-Pour 2016, les recettes s’établiraient à 0,43 Md€, soit une légère baisse par rapport au révisé 2015. Cette prévision repose sur l’hypothèse d’une évolution spontanée négative des mises.
+<!-- tableau id=p065-t625 pages=65 -->
+- **Titre** : Pour 2016, les recettes s’établiraient à 0,43 Md€, soit une légère baisse par rapport au révisé 2015. Cette prévision repose sur l’hypothèse d’une évolution spontanée négative des mises.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2327,7 +2392,9 @@ Les recouvrements en 2015 sont estimés à 0,22 Md€, soit une hausse par rappo
 
 La prévision pour 2016 est supérieure aux prévisions 2015, et s’élève à 0,28 Md€. Cette prévision tient notamment compte de la fixation du plafond 2016 des ressources affectées au CNDS, et fait l’hypothèse d’une croissance forte des mises en raison des événements sportifs organisés en 2016.
 
-<!-- tableau id=p066-t252 pages=66 unite="(en milliers d'euros)" -->
+<!-- tableau id=p066-t252 pages=66 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 61 462 |
@@ -2349,7 +2416,9 @@ Les recouvrements devraient s’établir à 0,06 Md€ en 2015, en très légèr
 
 La prévision pour 2016 s’élève à 0,06 Md€, en stabilité par rapport à la prévision révisée pour 2015.
 
-<!-- tableau id=p066-t504 pages=66 unite="(en milliers d'euros)" -->
+<!-- tableau id=p066-t504 pages=66 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -3 059 |
@@ -2374,7 +2443,9 @@ En 2016, les recettes de taxe sur les transactions financières devraient s’é
 <!-- p. 67 -->
 <!-- entete-page: PLF 2016 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Recettes fiscales nettes Voies et Moyens I 67 -->
 
-<!-- tableau id=p067-t140 pages=67 unite="(en milliers d'euros)" -->
+<!-- tableau id=p067-t140 pages=67 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 42 750 |
@@ -2394,8 +2465,9 @@ En loi de finances pour 2015, il avait été fait l’hypothèse de recouvrement
 
 ##### L’ÉVALUATION PROPOSÉE POUR 2016
 
-<!-- tableau id=p067-t381 pages=67 unite="(en milliers d'euros)" -->
-En 2016, l’État ne devrait plus percevoir de recettes au titre des impositions forfaitaires sur les entreprises de réseaux.
+<!-- tableau id=p067-t381 pages=67 -->
+- **Titre** : En 2016, l’État ne devrait plus percevoir de recettes au titre des impositions forfaitaires sur les entreprises de réseaux.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2420,7 +2492,9 @@ Dans le cadre du présent PLF, il est proposé une révision en légère baisse 
 
 En 2016, les recouvrements devraient s’élever à 300 M€, soit une hausse de + 134 M€ par rapport au révisé 2015. La prévision tient compte de plusieurs mesures de transfert et de périmètre, notamment la rebudgétisation de la taxe sur l'archéologie préventive (+ 118 M€) et la réaffectation au budget général de l'État de la taxe forfaitaire sur les actes des huissiers de justice (+ 21 M€). L’évolution spontanée des recettes est estimée à + 2,5 %
 
-<!-- tableau id=p067-t685 pages=67-68 unite="(en milliers d'euros)" -->
+<!-- tableau id=p067-t685 pages=67-68 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 4 150 |
@@ -2448,7 +2522,9 @@ En 2016, les recouvrements devraient s’élever à 300 M€, soit une hausse de
 
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
-<!-- tableau id=p071-t186 pages=71-72 unite="(en milliers d’euros)" -->
+<!-- tableau id=p071-t186 pages=71-72 -->
+- **Unité** : (en milliers d’euros)
+
 |  | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | Remboursements et dégrèvements d’impôts d’État | 84 629 098 | 87 830 025 | 91 102 075 | -1 732 788 | -1 171 900 | -3 200 | 0 | 88 194 187 |
@@ -2698,10 +2774,9 @@ Au total, la prévision 2016 de remboursements et dégrèvements liés à la ges
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
-#### Impôts sur les sociétés : 01
-
-<!-- tableau id=p077-t159 pages=77 unite="(en milliers d'euros)" -->
-Impôts sur les sociétés : 01
+<!-- tableau id=p077-t159 pages=77 -->
+- **Titre** : Impôts sur les sociétés : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2732,10 +2807,8 @@ Impôts sur les sociétés : 01
 <!-- p. 78 -->
 <!-- entete-page: 78 Remboursements et dégrèvements Voies et Moyens I REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT PLF 2016 -->
 
-### Remboursements et dégrèvements liés à des politiques publiques
-
 <!-- tableau id=p078-t145 pages=78 -->
-Remboursements et dégrèvements liés à des politiques publiques
+- **Titre** : Remboursements et dégrèvements liés à des politiques publiques
 
 | Prime pour l’emploi : 01 |  | (en milliers d'euros) |
 | --- | --- | --- |
@@ -2775,10 +2848,9 @@ Remboursements et dégrèvements liés à des politiques publiques
 | ♦ | Création d'un crédit d'impôt en faveur de la compétitivité et de l'emploi assis sur la masse salariale brute supportée pour les rémunérations inférieures ou égales à 2,5 SMIC. Sont éligibles les entreprises imposées selon leur bénéfice réel ou exonérées en application des articles 44 sexies, 44 sexies A, 44 septies, 44 octies, 44 octies A, 44 decies et 44 quindecies du code général des impôts. L'assiette est égale aux montants des rémunérations n'excédant pas 2,5 SMIC versées au cours de l'année civile. Le taux est fixé à 4% au titre de l'année civile 2013, puis à 6%. La créance est utilisée pour le paiement de l'impôt dû au titre des trois années suivant celle au titre de laquelle elle est constatée. La fraction non utilisée est remboursée à l'expiration de cette période. La créance est immédiatement remboursée aux PME et aux entreprises nouvelles. Création des articles 244 quater C, 220 C et 199 ter C du CGI. Dispositions applicables aux rémunérations versées à compter du 1er janvier 2013. | 334 500 |
 <!-- /tableau -->
 
-#### Taxe intérieure sur les produits pétroliers : 04
-
-<!-- tableau id=p079-t471 pages=79 unite="(en milliers d'euros)" -->
-Taxe intérieure sur les produits pétroliers : 04
+<!-- tableau id=p079-t471 pages=79 -->
+- **Titre** : Taxe intérieure sur les produits pétroliers : 04
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2794,7 +2866,9 @@ Taxe intérieure sur les produits pétroliers : 04
 
 #### Enregistrement, timbre, autres contributions et taxes directes : 05
 
-<!-- tableau id=p079-t470 pages=79 unite="(en milliers d'euros)" -->
+<!-- tableau id=p079-t470 pages=79 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 0 |
@@ -2852,10 +2926,8 @@ Le programme « Remboursements et dégrèvements d’impôts locaux » est const
 
 - Admissions en non-valeur. La présentation du programme, des actions, des objectifs et des indicateurs correspondants fait l’objet d’un « bleu » budgétaire spécifique au sein duquel est également présenté le programme « Remboursements et dégrèvements d’impôts d’État ».
 
-##### RETOUR SUR 2014
-
 <!-- tableau id=p081-t442 pages=81 -->
-RETOUR SUR 2014
+- **Titre** : RETOUR SUR 2014
 
 |  |
 | --- |
@@ -2875,10 +2947,9 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2016 
 
 ### Taxe professionnelle
 
-#### Autres dégrèvements : 01
-
-<!-- tableau id=p082-t159 pages=82 unite="(en milliers d'euros)" -->
-Autres dégrèvements : 01
+<!-- tableau id=p082-t159 pages=82 -->
+- **Titre** : Autres dégrèvements : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2894,10 +2965,9 @@ Autres dégrèvements : 01
 
 ### Taxes foncières
 
-#### Autres dégrèvements : 01
-
-<!-- tableau id=p082-t379 pages=82 unite="(en milliers d'euros)" -->
-Autres dégrèvements : 01
+<!-- tableau id=p082-t379 pages=82 -->
+- **Titre** : Autres dégrèvements : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2912,10 +2982,9 @@ Autres dégrèvements : 01
 
 ### Taxe d'habitation
 
-#### Autres dégrèvements : 01
-
-<!-- tableau id=p082-t712 pages=82 unite="(en milliers d'euros)" -->
-Autres dégrèvements : 01
+<!-- tableau id=p082-t712 pages=82 -->
+- **Titre** : Autres dégrèvements : 01
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2929,7 +2998,9 @@ Autres dégrèvements : 01
 
 #### Autres dégrèvements : 01
 
-<!-- tableau id=p083-t159 pages=83 unite="(en milliers d'euros)" -->
+<!-- tableau id=p083-t159 pages=83 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 0 |
@@ -2946,7 +3017,9 @@ Autres dégrèvements : 01
 
 ##### TABLEAU RÉCAPITULATIF
 
-<!-- tableau id=p085-t199 pages=85 unite="(en milliers d’euros)" -->
+<!-- tableau id=p085-t199 pages=85 -->
+- **Unité** : (en milliers d’euros)
+
 |  | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Dividendes et recettes assimilées |  | 6 275 280 | 5 884 927 | 5 402 210 | 328 690 |  |  | 5 730 900 |
@@ -3012,7 +3085,7 @@ Toutefois, l’objet principal de ces prélèvements n’est pas de produire une
 <!-- entete-page: PLF 2016 Recettes non fiscales Voies et Moyens I 87 -->
 
 <!-- tableau id=p087-t158 pages=87 -->
-Le tableau ci-dessous récapitule les principaux mouvements de recettes non fiscales en 2015 et en 2016.
+- **Titre** : Le tableau ci-dessous récapitule les principaux mouvements de recettes non fiscales en 2015 et en 2016.
 
 |  |  |  |
 | --- | --- | --- |
@@ -3043,7 +3116,9 @@ Le tableau ci-dessous récapitule les principaux mouvements de recettes non fisc
 
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
-<!-- tableau id=p088-t186 pages=88 unite="(en milliers d’euros)" -->
+<!-- tableau id=p088-t186 pages=88 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 6 275 280 | 5 884 927 | 5 402 210 | 328 690 |  |  | 5 730 900 |
@@ -3073,7 +3148,9 @@ En 2015, le versement de la Caisse des dépôts et consignations s’élève à 
 
 Pour 2016, la prévision de versement CDC s’établit à 685 M€.
 
-<!-- tableau id=p088-t765 pages=88 unite="(en milliers d'euros)" -->
+<!-- tableau id=p088-t765 pages=88 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 306 239 |
@@ -3092,7 +3169,9 @@ La prévision pour 2015 s’établit à 541 M€, contre 394 M€ en LFI. L’au
 
 Pour 2016, sur la base du résultat attendu en 2015, le montant prévisionnel de la contribution de la Caisse des dépôts et consignations représentative de l’impôt sur les sociétés s’établit à 425 M€, la baisse par rapport à 2015 s’expliquant notamment par la disparition de la contribution exceptionnelle sur l’impôt sur les sociétés (IS).
 
-<!-- tableau id=p089-t405 pages=89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p089-t405 pages=89 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -116 000 |
@@ -3106,7 +3185,9 @@ La prévision révisée pour 2015 s’établit à 3,2 Md€ (contre 3,7 Md€ en
 
 Pour 2016, la prévision de recettes sur cette ligne s’établit à 3,3 Md€, en légère augmentation au regard de la prévision 2015 actualisée.
 
-<!-- tableau id=p089-t639 pages=89 unite="(en milliers d'euros)" -->
+<!-- tableau id=p089-t639 pages=89 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 138 451 |
@@ -3117,7 +3198,9 @@ Pour 2016, la prévision de recettes sur cette ligne s’établit à 3,3 Md€, 
 
 ### PRODUITS DU DOMAINE DE L'ÉTAT
 
-<!-- tableau id=p090-t186 pages=90 unite="(en milliers d’euros)" -->
+<!-- tableau id=p090-t186 pages=90 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l'État | 1 905 139 | 1 924 061 | 1 750 420 | 729 119 |  |  | 2 479 539 |
@@ -3183,7 +3266,9 @@ Le montant des recettes attendues au titre de 2015, initialement prévu à 240 M
 
 La prévision pour cette ligne s’établit à 966 M€ en 2016, du fait d’une part, de l’encaissement en 2016 du premier quart du produit de la cession de la bande des 700 Mhz à la suite du processus d’enchères qui doit s’achever à la fin de l’année 2015, d’autre part de la poursuite du processus de neutralisation de la bande des 1800 Mhz à la demande d’autres opérateurs de télécommunications. A noter que la suppression en PLF 2016 du compte d’affectation spéciale « Gestion et valorisation des ressources tirées du spectre hertzien » porte désormais l’intégralité de ces recettes sur le budget général.
 
-<!-- tableau id=p092-t210 pages=92 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t210 pages=92 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 675 607 |
@@ -3207,7 +3292,9 @@ En tenant compte des encaissements du 1er semestre 2015, la prévision pour 2015
 
 La prévision pour 2016 est fixée à 1 001 M€, en légère diminution par rapport à 2015 en raison de la rationalisation des espaces.
 
-<!-- tableau id=p092-t629 pages=92 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t629 pages=92 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -29 488 |
@@ -3230,7 +3317,9 @@ L’évaluation pour 2015 est revue à la baisse et s’établit à 72 M€ cont
 
 Le montant prévisionnel retenu pour 2016 s’établit à 155 M€ et tient compte d’une contribution exceptionnelle du ministère des affaires étrangères et du développement international rehaussée à 100 M€ (contre 25 M€ en 2015).
 
-<!-- tableau id=p093-t357 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t357 pages=93 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 83 000 |
@@ -3257,7 +3346,9 @@ Cette prévision de 14 M€ est reconduite pour 2016.
 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
-<!-- tableau id=p094-t186 pages=94 unite="(en milliers d’euros)" -->
+<!-- tableau id=p094-t186 pages=94 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 1 080 930 | 1 166 000 | 1 131 842 | -275 000 |  |  | 856 842 |
@@ -3279,7 +3370,9 @@ Pour 2015, l’estimation des recettes de la ligne 2301 est révisée à 525 M�
 
 Pour 2016, le montant des remboursements prévus est fixé à 242 M€.Cette baisse s’explique par la programmation de l’entrée en vigueur, avec effet rétroactif au 1er janvier 2014, de la nouvelle décision ressources propres. Le passage d’un taux de remboursement de 25 % à 20 % diminue les recettes prévues pour 2016 et conduit au remboursement du trop-perçu en 2014 et 2015.
 
-<!-- tableau id=p094-t692 pages=94 unite="(en milliers d'euros)" -->
+<!-- tableau id=p094-t692 pages=94 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -283 000 |
@@ -3298,7 +3391,9 @@ La prévision de la LFI de 517 M€ pour 2015 est maintenue.
 
 Pour 2016, la prévision s’établit à 525 M€, au vu de l’évolution de la ligne lors des dernières années.
 
-<!-- tableau id=p095-t309 pages=95 unite="(en milliers d'euros)" -->
+<!-- tableau id=p095-t309 pages=95 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 8 000 |
@@ -3342,7 +3437,9 @@ La prévision de LFI de 15 M€ pour 2015 est maintenue et reconduite pour 2016.
 
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
-<!-- tableau id=p097-t200 pages=97 unite="(en milliers d’euros)" -->
+<!-- tableau id=p097-t200 pages=97 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 439 224 | 931 260 | 480 667 | 482 635 |  |  | 963 302 |
@@ -3377,7 +3474,9 @@ Pour 2016, la prévision s’élève à 677 M€. Ce montant tient compte du cal
 <!-- p. 98 -->
 <!-- entete-page: 98 Recettes non fiscales Voies et Moyens I REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES PLF 2016 -->
 
-<!-- tableau id=p098-t115 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t115 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 460 170 |
@@ -3389,7 +3488,9 @@ Cette ligne enregistre des produits d’intérêts relatifs à des prêts partic
 
 En 2015, les intérêts sur les prêts du FDES sont révisés à 7 M€ (contre 4 M€ en LFI) et la prévision pour 2016 s’établit à 6 M€ du fait d’une forte augmentation des encours à fin 2014 et d’une activité 2015 encore soutenue.
 
-<!-- tableau id=p098-t311 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t311 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -400 |
@@ -3405,7 +3506,9 @@ Le montant prévisionnel de la recette s’établit à 36 M€ pour 2015, contre
 
 Pour 2016, le montant prévisionnel s’élèverait à 34 M€.
 
-<!-- tableau id=p098-t601 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t601 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -1 800 |
@@ -3424,7 +3527,9 @@ La prévision révisée pour 2015 s’établit à 59 M€ (contre 82 M€ en LFI
 
 La prévision des produits d’intérêts de cette ligne en 2016 s’établit à 59 M€.
 
-<!-- tableau id=p099-t148 pages=99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t148 pages=99 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -335 |
@@ -3438,7 +3543,9 @@ La prévision révisée pour 2015 s’établit à 127 M€ (contre 136 M€ en L
 
 Pour 2016, la prévision de recettes sur cette ligne s’établit à 152 M€, en hausse par rapport à la prévision révisée pour 2015, en adéquation avec l’actualisation des calendriers de livraison.
 
-<!-- tableau id=p099-t415 pages=99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t415 pages=99 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 25 000 |
@@ -3474,7 +3581,9 @@ La prévision de la LFI de 21 M€ pour 2015 est maintenue et reconduite pour 20
 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
-<!-- tableau id=p101-t186 pages=101 unite="(en milliers d’euros)" -->
+<!-- tableau id=p101-t186 pages=101 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 1 091 055 | 1 173 740 | 2 744 174 | -1 128 995 | 0 | 45 000 | 1 660 179 |
@@ -3499,7 +3608,9 @@ La prévision de recettes pour 2015 est stable par rapport à la LFI. Elle s’�
 
 Pour 2016, la prévision de recettes de la ligne 2501 s’établit à 486 M€, en hausse par rapport à 2015, car elle comprend, outre les crédits du programme 755, une mesure de périmètre d’un montant de 45 M€, issu de recettes en amont du CAS et lié à la rebudgétisation des crédits auparavant dédiés à l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSé), qui disparaîtra au 1er janvier 2016.
 
-<!-- tableau id=p101-t682 pages=101 unite="(en milliers d'euros)" -->
+<!-- tableau id=p101-t682 pages=101 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | 3 541 |
@@ -3518,7 +3629,9 @@ La prévision de LFI de 200 M€ pour 2015 est révisée à la hausse à 1 500 M
 
 Pour 2016, la prévision s’établit à 400 M€, au vu des exécutions des dernières années.
 
-<!-- tableau id=p102-t267 pages=102 unite="(en milliers d'euros)" -->
+<!-- tableau id=p102-t267 pages=102 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -1 100 000 |
@@ -3530,7 +3643,9 @@ La ligne 2503 est complémentaire à la ligne 2502. Elle a, par conséquent, voc
 
 La prévision de la LFI de 20 M€ pour 2015 est révisée à la hausse, au vu des recouvrements à ce stade de l’année. La nouvelle prévision s’établit à 93 M€. Pour 2016, la prévision s’établit à 48 M€, au vu de l’exécution de 2014.
 
-<!-- tableau id=p102-t513 pages=102 unite="(en milliers d'euros)" -->
+<!-- tableau id=p102-t513 pages=102 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -44 869 |
@@ -3557,7 +3672,9 @@ En raison de la mise en place, depuis le 1er janvier 2011, du compte d’affecta
 
 Le produit de cette ligne intègre en 2015 et en 2016 le reversement d’une partie des recettes issues du Service de traitement des déclarations rectificatives (STDR). La prévision de la LFI de 478 M€ pour 2015 est révisée à la hausse et s’établit à 673 M€, principalement du fait des recettes issues du STDR (0,1 Md€) et au vu des recouvrements à ce stade de l’année. La prévision s’établit à 685 M€ pour 2016, la hausse s’expliquant par des recettes supplémentaires issues du STDR (0,2 Md€) d’une part, et par le reversement à hauteur de 23 M€ par l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) du solde des sommes saisies dans le cadre de procédures pénales et conservées par les juridictions d’autre part, dont le recouvrement avait été initié en 2014.
 
-<!-- tableau id=p103-t423 pages=103 unite="(en milliers d'euros)" -->
+<!-- tableau id=p103-t423 pages=103 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 12 266 |
@@ -3588,7 +3705,9 @@ Cette ligne comprend l’ensemble des paiements sur les intérêts moratoires li
 
 La prévision de la LFI de 2 M€ pour 2015 est révisée à la baisse au vu des recouvrements à ce stade de l’année. Cette ligne devrait percevoir des montants quasi-nuls en 2015 et en 2016.
 
-<!-- tableau id=p104-t361 pages=104 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t361 pages=104 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 67 |
@@ -3607,7 +3726,9 @@ Cette prévision de 3 M€ est reconduite pour 2016.
 
 ### DIVERS
 
-<!-- tableau id=p105-t186 pages=105 unite="(en milliers d’euros)" -->
+<!-- tableau id=p105-t186 pages=105 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 3 157 684 | 3 153 920 | 2 560 177 | 1 094 655 | 0 | 365 000 | 4 019 832 |
@@ -3653,7 +3774,9 @@ Le montant prévisionnel du reversement de la COFACE en 2015 s’établit à 0 M
 
 Pour 2016, la prévision de reversement s’établit à 1 650 M€, liée à la non-reconduction de la baisse enregistrée en 2015 et à la restitution d’un appel en garantie au titre d’un contrat d’exportation dont le rendement financier est attendu courant 2016.
 
-<!-- tableau id=p106-t397 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t397 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 1 650 000 |
@@ -3669,7 +3792,9 @@ La prévision de LFI (758 M€) a été révisée à la hausse pour s’établir
 
 Pour 2016, la prévision du prélèvement sur les fonds d’épargne s’établit à 465 M€. Le prélèvement de l’État s’effectuant dans la limite des excédents de fonds propres disponibles, la baisse de 2016 s’explique essentiellement par la hausse des besoins en fonds propres de l’établissement, du fait notamment de l’augmentation du risque global de taux.
 
-<!-- tableau id=p106-t684 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t684 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -340 000 |
@@ -3688,7 +3813,9 @@ Pour 2015, la prévision de LFI de 314 M€ est révisée à 274 M€, du fait p
 
 Pour 2016, la prévision des produits de rémunération de la garantie de l’État s’établit à 264 M€.
 
-<!-- tableau id=p107-t255 pages=107 unite="(en milliers d'euros)" -->
+<!-- tableau id=p107-t255 pages=107 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -10 674 |
@@ -3700,8 +3827,9 @@ Cette ligne de produits intègre des recettes issues d’une part de la délivra
 
 La prévision pour 2015 est revue à la hausse. Elle s’établit à 209 M€, contre 170 M€ en LFI, en raison principalement d’une hausse des recettes liées aux visas. Cette hausse s’explique notamment par la mise en place du dispositif « Visa en 48 heures » en Chine.
 
-<!-- tableau id=p107-t523 pages=107 unite="(en milliers d'euros)" -->
-La prévision pour 2016 est fixée à 230 M€. Elle prend en compte l’évolution de la demande de visas et l’évolution du montant des droits de chancellerie sur certains services rendus à l’étranger.
+<!-- tableau id=p107-t523 pages=107 -->
+- **Titre** : La prévision pour 2016 est fixée à 230 M€. Elle prend en compte l’évolution de la demande de visas et l’évolution du montant des droits de chancellerie sur certains services rendus à l’étranger.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3816,7 +3944,9 @@ Les opérations enregistrées sur cette ligne correspondent à des recettes en p
 
 La prévision de la LFI de 3 M€ pour 2015 est maintenue et reconduite pour 2016.
 
-<!-- tableau id=p111-t617 pages=111 unite="(en milliers d'euros)" -->
+<!-- tableau id=p111-t617 pages=111 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 403 |
@@ -3833,7 +3963,9 @@ Ces dégrèvements de la taxe foncière sur les propriétés non bâties affére
 
 L’estimation pour 2015 est maintenue au montant de LFI (3 M€), et reconduite à ce niveau pour 2016.
 
-<!-- tableau id=p112-t222 pages=112 unite="(en milliers d'euros)" -->
+<!-- tableau id=p112-t222 pages=112 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -74 |
@@ -3862,7 +3994,9 @@ L’exécution de cette ligne en 2014 s’élève à 347 M€. Elle intègre un 
 
 La prévision de la LFI de 262 M€ pour 2015 est maintenue. Cette prévision tient compte de deux prélèvements : sur le fonds de roulement des Agences de l’eau à hauteur de 175 M€, ainsi que sur le fonds national de péréquation et d’action professionnelle des chambres d’agriculture à hauteur de 45 M€. Pour 2016, la prévision s’établit à 407 M€. Cette prévision tient comptede trois prélèvements prévus par le présent PLF, sur le fonds de roulement des Agences de l’eau à hauteur de 175 M€, de la CGLLS (Caisse de garantie du logement locatif social) à hauteur de 100 M€, et de l’ADEME (Agence de l’Environnement et de la maîtrise de l’énergie) à hauteur de 90 M€.
 
-<!-- tableau id=p113-t266 pages=113 unite="(en milliers d'euros)" -->
+<!-- tableau id=p113-t266 pages=113 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Effet de l'évolution spontanée |  | -220 000 |
@@ -3882,7 +4016,9 @@ Elle accueille enfin le produit résultant des reversements d’aides d’État 
 
 La prévision de la LFI de 330 M€ pour 2015 est révisée à la baisse du fait d’une régularisation moindre qu’anticipée d’opérations comptables menées dans le cadre de la restitution aux contribuables de prélèvements sociaux. La nouvelle prévision s’établit à 286 M€. La prévision pour 2016 s’établit à 280 M€.
 
-<!-- tableau id=p113-t692 pages=113 unite="(en milliers d'euros)" -->
+<!-- tableau id=p113-t692 pages=113 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -6 000 |
@@ -3899,7 +4035,9 @@ La prévision de la LFI de 330 M€ pour 2015 est révisée à la baisse du fait
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p115-t200 pages=115-116 unite="(en milliers d’euros)" -->
+<!-- tableau id=p115-t200 pages=115-116 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales | 54 426 169 | 50 728 626 | 50 728 626 | -3 618 827 |  | 0 | 1 592 | 47 111 391 |
@@ -3949,8 +4087,9 @@ Le montant de la DGF pour 2016 a été calculé comme suit à partir du montant 
 
 - une diminution de 0,9 M€ liée à la recentralisation de la politique de vaccination publique décidée par le département de la Martinique.
 
-<!-- tableau id=p116-t676 pages=116 unite="(en milliers d'euros)" -->
-Ainsi, en projet de loi de finances pour 2016, la DGF s’élève à 33109 M€.
+<!-- tableau id=p116-t676 pages=116 -->
+- **Titre** : Ainsi, en projet de loi de finances pour 2016, la DGF s’élève à 33109 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -3971,7 +4110,9 @@ Le révisé 2015 s’établit au même montant que la LFI.
 
 Le montant de la DSI en PLF 2016 s’établit à 17,2 M€ et reflète le flux annuel de sortie du corps des instituteurs.
 
-<!-- tableau id=p117-t273 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t273 pages=117 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -1 462 |
@@ -3987,7 +4128,9 @@ L’article 78 de la loi de finances pour 2010 (n° 2009-1673 du 30 décembre 20
 
 La dotation en PLF 2016 s’élève à 76 M€. Cette évolution par rapport à 2015 s’explique par la prise en compte du phénomène de la crise économique qui a eu pour conséquence la fermeture de sociétés. Ces fermetures engendrent une perte de cotisation foncière des entreprises (CFE) pour certaines collectivités territoriales. Une baisse importante de CFE constitue l’élément déclencheur du versement de la compensation pour perte de base de CET.
 
-<!-- tableau id=p117-t612 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t612 pages=117 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 50 696 |
@@ -4010,7 +4153,9 @@ Cette prévision est établie en tenant compte :
 
 - de l’élargissement du FCTVA aux dépenses d’entretien des bâtiments publics proposé à l’article 11 du projet de loi de finances
 
-<!-- tableau id=p118-t168 pages=118 unite="(en milliers d'euros)" -->
+<!-- tableau id=p118-t168 pages=118 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | 17 701 |
@@ -4048,7 +4193,9 @@ Le montant ouvert en projet de loi de finances pour 2016 s’élève à 1 609 M�
 
 - exonération pour certains commerces situés dans les quartiers prioritaires de la politique de la ville
 
-<!-- tableau id=p118-t771 pages=118 unite="(en milliers d'euros)" -->
+<!-- tableau id=p118-t771 pages=118 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -217 520 |
@@ -4106,7 +4253,9 @@ Toutefois, certains sinistres, bien qu’importants pour les collectivités terr
 
 Dans le cadre du PLF 2016, les crédits de ce fonds rejoignent le programme 122 « Concours spécifiques et administration » de la mission « Relations avec les collectivités territoriales » au sein d’une « dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques ».
 
-<!-- tableau id=p120-t623 pages=120 unite="(en milliers d'euros)" -->
+<!-- tableau id=p120-t623 pages=120 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -5 000 |
@@ -4164,7 +4313,9 @@ En PLF 2016, le montant global de ces dotations s’élève à 635 M€. Ce mont
 
 - exonération dans les zones de redynamisation urbaine.
 
-<!-- tableau id=p122-t282 pages=122 unite="(en milliers d'euros)" -->
+<!-- tableau id=p122-t282 pages=122 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -19 866 |
@@ -4186,7 +4337,9 @@ Depuis 2012, le PSR correspondant à la DUCSTP regroupe la fraction des anciens 
 
 Dans le PLF 2016, le montant de cette dotation s’élève à 171 M€. Ce montant tient compte de l’évolution spontanée des dotations de compensation d’exonération de la fiscalité directe locale d’une part (ligne 3107), et de l’autre des ajustements nécessaires à satisfaire l’objectif global de réduction de 3,67 Md€ des prélèvements sur les recettes de l’État au profit des collectivités territoriales par rapport à la LFI 2015.
 
-<!-- tableau id=p122-t767 pages=122 unite="(en milliers d'euros)" -->
+<!-- tableau id=p122-t767 pages=122 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée | -21 995 |
@@ -4230,8 +4383,9 @@ Dans le cadre du plan d’actions en faveur des très petites et des moyennes en
 
 La perte de recettes concomitante pour les autorités organisatrices de transport sera compensée au travers d’un prélèvement sur les recettes de l’État, versé selon une périodicité trimestrielle à compter de 2016.
 
-<!-- tableau id=p124-t317 pages=124 unite="(en milliers d'euros)" -->
-Le montant de la compensation est évalué à 79 M€ pour 2016.
+<!-- tableau id=p124-t317 pages=124 -->
+- **Titre** : Le montant de la compensation est évalué à 79 M€ pour 2016.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4243,7 +4397,9 @@ Le montant de la compensation est évalué à 79 M€ pour 2016.
 
 ### PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE
 
-<!-- tableau id=p125-t200 pages=125 unite="(en milliers d’euros)" -->
+<!-- tableau id=p125-t200 pages=125 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation des recettes | Exécution 2014 | Évaluation initiale pour 2015 | Évaluation révisée pour 2015 | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures antérieures au présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2015 et proposées pour 2016 › Mesures de périmètre et de transfert | Évaluation proposée pour 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au profit de l'Union européenne | 20 347 399 | 20 742 000 | 20 042 000 | 1 467 000 |  |  |  | 21 509 000 |
@@ -4273,8 +4429,9 @@ Par conséquent, l’évaluation du PSR-UE pour 2015 est, à ce stade, inchangé
 <!-- p. 126 -->
 <!-- entete-page: 126 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE PLF 2016 -->
 
-<!-- tableau id=p126-t136 pages=126 unite="(en M €)" -->
-Ventilation du prélèvement pour 2015 (LFI 2015)
+<!-- tableau id=p126-t136 pages=126 -->
+- **Titre** : Ventilation du prélèvement pour 2015 (LFI 2015)
+- **Unité** : (en M €)
 
 | Ressource TVA Dont correction britannique Ressource RNB Prélèvement total | 4 450 1 467 16 592 20 742 |
 | --- | --- |
@@ -4292,8 +4449,9 @@ En 2016, l’estimation de la contribution française prend également en compte
 
 Le prélèvement sur recettes au profit de l’Union européenne est évalué à 21,51 milliards d’euros en 2016. Cette estimation du PSR-UE 2016 induit une hausse de + 767 millions d’euros par rapport à la LFI 2015 (soit + 3,7 %).
 
-<!-- tableau id=p126-t450 pages=126 unite="(en M €)" -->
-Ventilation du prélèvement pour 2016
+<!-- tableau id=p126-t450 pages=126 -->
+- **Titre** : Ventilation du prélèvement pour 2016
+- **Unité** : (en M €)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -4613,7 +4771,7 @@ En M€
 [5]
 
 <!-- tableau id=p140-t224 pages=140 -->
-+ [5]
+- **Titre** : + [5]
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -4670,8 +4828,9 @@ LFR-II 2014 ;
 
 - les évolutions de ces plafonds et les plafonds complémentaires proposés dans le présent PLF.
 
-<!-- tableau id=p141-t368 pages=141 unite="En milliers d'euros" -->
-Mesures de plafonnement LFI 2012
+<!-- tableau id=p141-t368 pages=141 -->
+- **Titre** : Mesures de plafonnement LFI 2012
+- **Unité** : En milliers d'euros
 
 | Taxe | Affectataire | PLF 2016 - Exécution 2014 › Plafond 2014 | PLF 2016 - Exécution 2014 › Produit 2014 | PLF 2016 - Exécution 2014 › Reversements au budget général en 2014 | PLF 2016 - Prévision 2015 › Plafond 2015 | PLF 2016 - Prévision 2015 › Prévision de produit 2015 révisée | PLF 2016 - Prévision 2015 › Reversements prévisionnels 2015 | PLF 2016 - Prévision 2016 › Plafond 2016 | PLF 2016 - Prévision 2016 › Prévision de produit total 2016 | PLF 2016 - Prévision 2016 › Reversements prévisionnels 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4978,7 +5137,7 @@ L’organisation du classement par catégorie du Secteur local et en différents
 ### ORGANISMES D'ADMINISTRATION CENTRALE
 
 <!-- tableau id=p146-t186 pages=146-156 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2014 | Prévision 2015 | Prévision 2016 |
 | --- | --- | --- | --- |
@@ -5105,7 +5264,7 @@ L’organisation du classement par catégorie du Secteur local et en différents
 ### SECTEUR SOCIAL
 
 <!-- tableau id=p157-t186 pages=157-162 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2014 | Prévision 2015 | Prévision 2016 |
 | --- | --- | --- | --- |
@@ -5180,7 +5339,7 @@ L’organisation du classement par catégorie du Secteur local et en différents
 ### SECTEUR LOCAL
 
 <!-- tableau id=p163-t186 pages=163-171 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2014 | Prévision 2015 | Prévision 2016 |
 | --- | --- | --- | --- |
@@ -5290,7 +5449,7 @@ L’organisation du classement par catégorie du Secteur local et en différents
 ### DIVERS
 
 <!-- tableau id=p172-t186 pages=172-178 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2014 | Prévision 2015 | Prévision 2016 |
 | --- | --- | --- | --- |
@@ -5411,8 +5570,9 @@ Ces dispositions sont classées en fonction de l’affectataire des recettes con
 
 Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son objet, la période pendant laquelle il est prévu de l’appliquer et son effet, pour l’année de son entrée en vigueur et les trois années suivantes, sur les recettes.
 
-<!-- tableau id=p181-t311 pages=181-183 unite="(en millions d’euros)" -->
-Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+<!-- tableau id=p181-t311 pages=181-183 -->
+- **Titre** : Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+- **Unité** : (en millions d’euros)
 
 | Mesure | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -5487,10 +5647,8 @@ Il est précisé que :
 <!-- p. 187 -->
 <!-- entete-page: PLF 2016 Résultats du contrôle fiscal Voies et Moyens I 187 -->
 
-##### 1. RÉSULTATS DU CONTRÔLE FISCAL
-
 <!-- tableau id=p187-t145 pages=187 -->
-\1. RÉSULTATS DU CONTRÔLE FISCAL
+- **Titre** : 1. RÉSULTATS DU CONTRÔLE FISCAL
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | % Evolution 2014/2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5698,7 +5856,7 @@ Enfin, le volume d’activité en contrôle de l’impôt de solidarité sur la 
 ##### 4. LE RECOUVREMENT DES SOMMES
 
 <!-- tableau id=p192-t396 pages=192 -->
-Le montant des sommes recouvrées progresse en 2014.
+- **Titre** : Le montant des sommes recouvrées progresse en 2014.
 
 |  | 2012 | 2013 | 2014 | Variation 2012/2014 |
 | --- | --- | --- | --- | --- |
@@ -5715,7 +5873,7 @@ Le montant des sommes recouvrées progresse en 2014.
 Le contrôle fiscal externe est organisé depuis 2000 par inter-régions, dans lesquelles les contrôles sont assurés par les directions régionales ou départementales des finances publiques et celles spécialisées de contrôle fiscal (DIRCOFI).
 
 <!-- tableau id=p193-t228 pages=193 -->
-Les tableaux ci-après présentent les résultats par inter-région. Les résultats des directions à compétence nationale sont ajoutés.
+- **Titre** : Les tableaux ci-après présentent les résultats par inter-région. Les résultats des directions à compétence nationale sont ajoutés.
 
 | INTERRÉGION | SUD OUEST | NORD | RHÔNE – ALPES BOURGOGNE | SUD-EST RÉUNION | EST |
 | --- | --- | --- | --- | --- | --- |
@@ -5786,10 +5944,8 @@ Les tableaux ci-après présentent les résultats par inter-région. Les résult
 <!-- p. 195 -->
 <!-- entete-page: PLF 2016 Résultats du contrôle fiscal Voies et Moyens I 195 -->
 
-##### 6. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
-
 <!-- tableau id=p195-t160 pages=195 -->
-\6. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
+- **Titre** : 6. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
 
 | Département | Nombre d'opérations (V.G. et E.S.F.P) | Total des droits nets (en millions d'euros) | Total des pénalités (en millions d'euros) |
 | --- | --- | --- | --- |
@@ -5825,8 +5981,9 @@ Les tableaux ci-après présentent les résultats par inter-région. Les résult
 
 ##### 1. INDICATEUR DE RECOUVREMENT DES CREANCES DE CONTROLE SUR PLACE
 
-<!-- tableau id=p196-t244 pages=196 unite="(Montants en millions €)" -->
-Le tableau suivant restitue les taux de recouvrement au 31 décembre 2014 des impôts recouvrés par la DGFIP au titre du contrôle sur place (droits et pénalités d’assiette).
+<!-- tableau id=p196-t244 pages=196 -->
+- **Titre** : Le tableau suivant restitue les taux de recouvrement au 31 décembre 2014 des impôts recouvrés par la DGFIP au titre du contrôle sur place (droits et pénalités d’assiette).
+- **Unité** : (Montants en millions €)
 
 | Année de prise en charge (1) | Sommes prises en charge IR, IS, TVA/autres impôts (2) | Recouvrement effectif IR, IS, TVA/autres impôts (3) | Taux commun de recouvrement (3 / 2) x 100 |
 | --- | --- | --- | --- |
@@ -5839,10 +5996,8 @@ Le tableau suivant restitue les taux de recouvrement au 31 décembre 2014 des im
 
 ##### 2. IMPÔTS DIRECTS DES PARTICULIERS RECOUVRÉS PAR VOIE DE ROLE
 
-##### ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉESANTÉRIEURES (2011-2012) ÉVOLUTION 2013-2014.
-
 <!-- tableau id=p196-t489 pages=196 -->
-ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉESANTÉRIEURES (2011-2012) ÉVOLUTION 2013-2014.
+- **Titre** : ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉESANTÉRIEURES (2011-2012) ÉVOLUTION 2013-2014.
 
 |  | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2013 | Impôt sur le revenu et prélèvements sociaux › Situation au 31/12/2014 | Autres impôts d’État › Situation au 31/12/2013 | Autres impôts d’État › Situation au 31/12/2014 | TOTAL › Situation au 31/12/2013 | TOTAL › Situation au 31/12/2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5896,10 +6051,8 @@ La fraction des émissions en suspension légale de poursuites représente au 31
 
 Ces impositions pour lesquelles le recouvrement est légalement suspendu s’élèvent à 820 M€ et représentent 59 % du total des restes à recouvrer.
 
-#### Situation des restes à recouvrer sur les émissions de 2011 et 2012 au 31 décembre 2014 :
-
 <!-- tableau id=p197-t472 pages=197 -->
-Situation des restes à recouvrer sur les émissions de 2011 et 2012 au 31 décembre 2014 :
+- **Titre** : Situation des restes à recouvrer sur les émissions de 2011 et 2012 au 31 décembre 2014 :
 
 |  | Im pôt sur le revenu et prélèvements sociaux › % articles | Im pôt sur le revenu et prélèvements sociaux › % m ontant | Autres im pôts d’État › % articles | Autres im pôts d’État › % montant | TOTAL › % articles | TOTAL › % m ontant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5998,7 +6151,7 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 - pour l’ensemble des émissions ;
 
 <!-- tableau id=p200-t269 pages=200 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -6073,7 +6226,7 @@ A la fin 2014, les sommes à recouvrer sont encaissées à hauteur de 18,5 % pou
 ##### RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS).
 
 <!-- tableau id=p202-t548 pages=202 -->
-Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2011 à 2014.
+- **Titre** : Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2011 à 2014.
 
 | Année de mise Sommes mises en en recouvrement recouvrement | Année de mise Sommes mises en en recouvrement recouvrement | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Sommes à Dégrèvements recouvrer (col. 2 – col. 3) | Apurement : a) encaissements b) admissions en non-valeurs › 2011 | Apurement : a) encaissements b) admissions en non-valeurs › 2012 | Apurement : a) encaissements b) admissions en non-valeurs › 2013 | Apurement : a) encaissements b) admissions en non-valeurs › 2014 | Apurement : a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6104,7 +6257,7 @@ La commission des infractions fiscales a examiné, au cours de l'année 2014, 1 
 ##### RÉPARTITION PAR NATURE D'INFRACTIONS
 
 <!-- tableau id=p203-t329 pages=203 -->
-Suivant leur nature, les infractions ayant motivé en 2014 l'engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2014 l'engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre | Pourcentage |
 | --- | --- | --- |
@@ -6117,8 +6270,9 @@ Suivant leur nature, les infractions ayant motivé en 2014 l'engagement de pours
 
 ##### RÉPARTITION PAR CATÉGORIE SOCIOPROFESSIONNELLE
 
-<!-- tableau id=p203-t512 pages=203 unite="(Montants en M€)" -->
-Les plaintes autorisées par la commission des infractions fiscales en 2014 sont réparties de la manière suivante :
+<!-- tableau id=p203-t512 pages=203 -->
+- **Titre** : Les plaintes autorisées par la commission des infractions fiscales en 2014 sont réparties de la manière suivante :
+- **Unité** : (Montants en M€)
 
 | Catégorie socioprofessionnelle | Nombre de plaintes | Pourcentage | Droits fraudés › Montants | Droits fraudés › Montants moyens |
 | --- | --- | --- | --- | --- |
@@ -6143,7 +6297,9 @@ Les plaintes autorisées par la commission des infractions fiscales en 2014 sont
 
 Le nombre de plaintes pour escroquerie fiscale déposées depuis 2007 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
 
-<!-- tableau id=p204-t281 pages=204 unite="(Montants en M€)" -->
+<!-- tableau id=p204-t281 pages=204 -->
+- **Unité** : (Montants en M€)
+
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de plaintes déposées | 59 | 75 | 73 | 94 | 100 | 114 | 137 |

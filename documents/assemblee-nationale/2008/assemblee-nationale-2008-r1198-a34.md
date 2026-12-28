@@ -173,7 +173,7 @@ Le tableau suivant présente l’évolution des crédits prévue par le présent
 <!-- entete-page: — 11 — -->
 
 <!-- tableau id=p011-t082 pages=11 -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (PLF 2009)
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (PLF 2009)
 
 | Mission/Programme | + |  |  | 2009 | 2009 | 2010 | 2010 | Évolution 2010/2009 en % | 2011 | 2011 | Évolution 2011/2010 en % | Évolution 2011/2010 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -289,8 +289,9 @@ En 2007, les appels à projets de l’ANR, ouverts ou partenariaux, se sont orga
 
 Le tableau suivant présente la répartition des autorisations d’engagement entre les thèmes d’appels à projets de 2006 à 2008. Les actions de l’ANR sont réparties en programmes thématiques et programmes non thématiques.
 
-<!-- tableau id=p015-t367 pages=15 unite="(en pourcentages)" -->
-RÉPARTITION DES DOTATIONS PAR AXE THÉMATIQUE
+<!-- tableau id=p015-t367 pages=15 -->
+- **Titre** : RÉPARTITION DES DOTATIONS PAR AXE THÉMATIQUE
+- **Unité** : (en pourcentages)
 
 |  |  |
 | --- | --- |
@@ -715,8 +716,9 @@ Article 35
 
 Mission Recherche et enseignement supérieur
 
-<!-- tableau id=p039-t282 pages=39 unite="(en euros)" -->
-Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+<!-- tableau id=p039-t282 pages=39 -->
+- **Titre** : Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -773,8 +775,9 @@ Article 35
 
 Mission Recherche et enseignement supérieur
 
-<!-- tableau id=p041-t206 pages=41 unite="(en euros)" -->
-Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+<!-- tableau id=p041-t206 pages=41 -->
+- **Titre** : Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |

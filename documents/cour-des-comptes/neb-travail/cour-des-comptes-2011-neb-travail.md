@@ -195,10 +195,8 @@ Partagée quelques années entre deux ministres, la gouvernance du programme a p
 
 #### 1 - Une exécution faisant apparaître des crédits non consommés à hauteur de 5% du total pour les AE et de 3% pour les CP
 
-##### Aperçu général de l'exécution 2011
-
 <!-- tableau id=p014-t299 pages=14 -->
-Aperçu général de l'exécution 2011
+- **Titre** : Aperçu général de l'exécution 2011
 
 | Programmes | + | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -235,10 +233,8 @@ On notera que la sous-exécution des crédits de la mission est proche en CP du 
 
 #### 2 - Des dépenses en forte baisse en 2011
 
-##### Evolution des dépenses 2010 – 2011 (M€)
-
 <!-- tableau id=p015-t394 pages=15 -->
-Evolution des dépenses 2010 – 2011 (M€)
+- **Titre** : Evolution des dépenses 2010 – 2011 (M€)
 
 |  | 2010 › AE | 2010 › CP | 2011 › AE (var. 2011/2010 en %) | 2011 › CP (var. 2011/2010 en %) |
 | --- | --- | --- | --- | --- |
@@ -268,10 +264,8 @@ Par ailleurs, l’article 207 de la LFI a opéré un prélèvement de 300 M€ s
 
 #### 2 - Principales hypothèses sous-jacentes à la programmation initiale des crédits
 
-##### Evolution des masses budgétaires en LFI (M€)
-
 <!-- tableau id=p016-t579 pages=16-17 -->
-Evolution des masses budgétaires en LFI (M€)
+- **Titre** : Evolution des masses budgétaires en LFI (M€)
 
 |  | LFI 2010 › AE | LFI 2010 › CP | LFI 2011* › AE | LFI 2011* › CP | LFI 2012 › AE | LFI 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -329,10 +323,8 @@ Contrairement aux années précédentes, aucun crédit nouveau n’a été ouver
 
 ##### Résultats d’exécution de la mission Travail et emploi - Autorisations
 
-##### d’engagement
-
 <!-- tableau id=p019-t240 pages=19 -->
-d’engagement
+- **Titre** : d’engagement
 
 | M€ | LFI | Repor ts | LFR | Mv Adm . | FDC | Crédits ouverts | Exécution | Crédits non consom més |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -345,10 +337,8 @@ d’engagement
 
 ##### Résultats d’exécution de la mission Travail et emploi - Crédits de
 
-##### paiement
-
 <!-- tableau id=p019-t398 pages=19 -->
-paiement
+- **Titre** : paiement
 
 | M€ | LFI | Repo rts | LFR | Mv adm. | FDC | Crédits ouverts | Exécution | Crédit s non conso mmés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,10 +366,8 @@ Les causes de cette sous-consommation sont diverses : difficulté de prévision 
 
 La dégradation de la conjoncture à partir du printemps 2011 a suscité l’ouverture de nouveaux crédits en LFR du 29 juillet 2011. Ceux-ci se sont élevés à 350 M€ pour les programmes 102 et 103 et ont concerné les dispositifs suivants :
 
-##### Dispositifs de la LFR du 29 juillet 2011
-
 <!-- tableau id=p020-t521 pages=20-21 -->
-Dispositifs de la LFR du 29 juillet 2011
+- **Titre** : Dispositifs de la LFR du 29 juillet 2011
 
 | M€ | LFR | Consommation |
 | --- | --- | --- |
@@ -409,10 +397,8 @@ Certains crédits ouverts en LFR n’ont pas été totalement consommés. Il s�
 
 ##### Exécution des crédits de 2007 à 2011 (y compris fonds de concours)
 
-##### Crédits de paiement en M€
-
 <!-- tableau id=p021-t371 pages=21 -->
-Crédits de paiement en M€
+- **Titre** : Crédits de paiement en M€
 
 | CP en € |  | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -446,10 +432,8 @@ Crédits de paiement en M€
 
 Pour 2011 : données INDIA
 
-##### Evolution 2010-2011 et 2007–2011 par titres de dépenses
-
 <!-- tableau id=p022-t240 pages=22 -->
-Evolution 2010-2011 et 2007–2011 par titres de dépenses
+- **Titre** : Evolution 2010-2011 et 2007–2011 par titres de dépenses
 
 |  |  | Evolution 2010-2011 (M€ ; %) |  | Evolution 2007-2011 (M€ ; %) |  |
 | --- | --- | --- | --- | --- | --- |
@@ -490,10 +474,8 @@ charges de service public à Pôle emploi, qui représente près des trois quart
 
 La mise en réserve des crédits, qui a représenté globalement 4 % des crédits de la LFI, a été réalisée conformément au tableau ci-dessous :
 
-##### Montant des mises en réserve de crédits en début d’année
-
 <!-- tableau id=p023-t296 pages=23 -->
-Montant des mises en réserve de crédits en début d’année
+- **Titre** : Montant des mises en réserve de crédits en début d’année
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -588,7 +570,7 @@ Le plafond d’emplois de la mission est fixé en LFI à 10 068 ETPT, à mettre 
 <!-- p. 27 -->
 
 <!-- tableau id=p027-t173 pages=27 -->
-MISSION TRAVAIL ET EMPLOI 27 Schéma d’emplois
+- **Titre** : MISSION TRAVAIL ET EMPLOI 27 Schéma d’emplois
 
 | Prévisions LFI (en ETP) | Entrées prévues | Sorties prévues | Dont départ en retraite | Solde |
 | --- | --- | --- | --- | --- |
@@ -596,21 +578,19 @@ MISSION TRAVAIL ET EMPLOI 27 Schéma d’emplois
 | Exécution (en ETP) | Entrées | Sorties | Dont départ en retraite | Schéma d’emplois réalisé |
 |  | 438 | -730 | -341 | -292 |
 | Ecarts | 148 | 275 | 41 | 127 |
+
+- **Source** : DAGEMO
 <!-- /tableau -->
 
-Source : DAGEMO
-
-##### Plafond d’emplois en 2011 (en ETPT)
-
 <!-- tableau id=p027-t323 pages=27 -->
-Plafond d’emplois en 2011 (en ETPT)
+- **Titre** : Plafond d’emplois en 2011 (en ETPT)
 
 | Plafond d'emplois LFI 2010 | Exécution 2010 | Plafond d'emplois LFI 2011 | Transfert en gestion | Exécution 2011 retraitée* | Evolution exécution 2011/2010 | Solde 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 10 680 | 10 501 | 10 068 | -1 | 10 060 | -441 | 7 |
-<!-- /tableau -->
 
-Source : DAGEMO
+- **Source** : DAGEMO
+<!-- /tableau -->
 
 *données d’exécution retraitée après correction technique (-59 ETPT)
 
@@ -636,7 +616,7 @@ Ces dispositions ont entraîné des tensions en début de gestion : la programma
 Ces tensions ont pu être progressivement résorbées sous l’effet conjugué d’un encadrement strict des entrées (instauration d’un comité de recrutement au niveau central), l’augmentation conjoncturelle des départs à la retraite (+41 départs par rapport à la prévision) liée à l’entrée en vigueur de la réforme des retraites et, de façon générale, d’une augmentation du taux de non remplacement (40 % contre 31 % en 2010), permettant au final au ministère de maîtriser son plafond d’emplois (plafond réalisé inférieur de 8 ETPT à celui de la LFI).
 
 <!-- tableau id=p028-t414 pages=28 -->
-Mesures de réduction d’emplois sur la période 2009-2011
+- **Titre** : Mesures de réduction d’emplois sur la période 2009-2011
 
 | En ETPT | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -645,14 +625,14 @@ Mesures de réduction d’emplois sur la période 2009-2011
 <!-- /tableau -->
 
 <!-- tableau id=p028-t499 pages=28 -->
-Evolution du plafond d’emplois dans le budget triennal 2011-2013
+- **Titre** : Evolution du plafond d’emplois dans le budget triennal 2011-2013
 
 | LFI 2011 | LFI 2012 | Prévision 2013 |
 | --- | --- | --- |
 | 10 068 | 9 899 | 9 725 |
-<!-- /tableau -->
 
-Source: DAGEMO
+- **Source** : DAGEMO
+<!-- /tableau -->
 
 Sur l’ensemble du budget triennal 2009-2011, le plafond d’emplois en LFI de la mission Travail et emploi a diminué de 7%. Une part importante de cette diminution (461 sur 792 ETPT) est la conséquence de changements de périmètre et de corrections techniques, la réduction due à l’application de la règle du non remplacement d’un départ à la retraite sur deux entre 2009 et 2011 ne représentant qu’une baisse de 3 % du plafond d’emplois.
 
@@ -667,17 +647,15 @@ L’exécution 2011, sur les crédits de la masse salariale, fait apparaître un
 
 En revanche, plusieurs facteurs ont contribué à l’augmentation de la dépense de titre 2, en particulier l’augmentation de la contribution au CAS Pensions qui passe de 155,52 M€ en exécution 2010 à 160,69 M€ en exécution 2011. Sur l’ensemble de la période triennale 2009-2011, la dépense au titre des pensions a ainsi augmenté de plus de 10 % ; le glissement-vieillesse-technicité (GVT) réalisé à hauteur de 2,2 M€ ; les mesures catégorielles pour un montant de 3,5 M€ dont 2,8 M€ de mesures indemnitaires. Après prise en compte du retour catégoriel, l’économie nette résultant de la mise en œuvre de la règle du non remplacement de 1 sur 2 a atteint en exécution 7,9 M€ (contre 2,5 M€ en prévision) soit un taux d’économie de 69 % contre 59 % en 2010.
 
-##### Exécution de la dépense sur le titre 2 en 2011
-
 <!-- tableau id=p029-t523 pages=29 -->
-Exécution de la dépense sur le titre 2 en 2011
+- **Titre** : Exécution de la dépense sur le titre 2 en 2011
 
 | montants en M€ | Exécution 2010 | LFI 2011 | Transferts en gestion | Fongibilité asymétrique "MDPH" | Virement P124 | Transfert P195 | Crédits ouverts en fin de gestion | Exécution 2011 | Solde 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 588,71 | 592,51 | 0,76 | -1,13 | -3,50 | -2,00 | 586,64 | 586,52 | 0,12 |
-<!-- /tableau -->
 
-Source : DAGEMO
+- **Source** : DAGEMO
+<!-- /tableau -->
 
 Les crédits disponibles sur le titre 2 en fin de gestion (5,5 M€ composés de 3 M€ de réserve de précaution et de 2,5 M€ de crédits non consommés pour le CAS Pensions) ont permis de contribuer aux insuffisances de crédits du programme 124-Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative pour un montant de 3,5 M€ et du programme 195-Régime de retraite des mines, de la SEITA et divers pour un montant de 2 M€.
 
@@ -757,10 +735,8 @@ permettraient de mieux distinguer les résultats imputables à l’action des se
 
 #### 1 - Retour sur le budget triennal 2009-2011
 
-##### Comparaison en programmation triennale et exécution 2009-2011
-
 <!-- tableau id=p033-t423 pages=33 -->
-Comparaison en programmation triennale et exécution 2009-2011
+- **Titre** : Comparaison en programmation triennale et exécution 2009-2011
 
 | En Md€ | LPFP 2009 | LPFP 2010 | LPFP 2011 |
 | --- | --- | --- | --- |
@@ -770,9 +746,9 @@ Comparaison en programmation triennale et exécution 2009-2011
 | AE consommées | 13,72 | 14,75 | 12,28 |
 | CP consommés | 13,65 | 14,68 | 11,74 |
 | Ecart avec la LPFP | \+12,2 % | \+36,7 % | \+11,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La mise en œuvre des mesures du plan de relance de l’économie par la mission Travail et emploi a totalement bouleversé le budget triennal 2009-2011. Pour l’ensemble des trois années, la différence entre l’exécution et la programmation a atteint 6,66 Md€ soit un écart de 20 %.
 
@@ -784,7 +760,7 @@ Arrêtée en février 2009 après le début de la crise, la programmation pluria
 #### 2 - Situation de l’exercice 2011 au regard du budget triennal 2011-2013
 
 <!-- tableau id=p034-t250 pages=34 -->
-La loi n°2010-1645 du 28 décembre 2010 a fixé comme suit le budget triennal de la mission :
+- **Titre** : La loi n°2010-1645 du 28 décembre 2010 a fixé comme suit le budget triennal de la mission :
 
 | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -828,10 +804,8 @@ A ce stade, les mesures supplémentaires annoncées lors du dernier sommet socia
 
 #### 1 - L’évolution du nombre et du coût des dépenses fiscales
 
-##### Les dépenses fiscales de la mission
-
 <!-- tableau id=p035-t472 pages=35 -->
-Les dépenses fiscales de la mission
+- **Titre** : Les dépenses fiscales de la mission
 
 |  | Nombre de dispositifs | Montant (en M€) |
 | --- | --- | --- |
@@ -842,7 +816,7 @@ Les dépenses fiscales de la mission
 | › 2011* | 33 | 10 511 |
 | Evolution sur cinq ans | 5 | 2 583 |
 
-* Chiffres de la LFI
+- **Note** : * Chiffres de la LFI
 <!-- /tableau -->
 
 En montant, les dépenses fiscales rattachées à la mission Travail et emploi sont d’un niveau quasi équivalent aux crédits budgétaires. Mais à la différence de ces derniers, les dépenses fiscales ne font pas l’objet d’une programmation pluriannuelle. Ni le fascicule de présentation des voies et moyens, ni le PAP de la mission Remboursement et dégrèvement ne fait de prévision d’évolution des dépenses fiscales. Il n’en est fait non plus aucune mention dans la partie consacrée au travail et à l’emploi de la loi de finances pluriannuelle, celle-ci indiquant simplement au chapitre des recettes que « le coût des dépenses fiscales est stabilisé en valeur à périmètre constant ».
@@ -855,7 +829,7 @@ Parmi les 17 dépenses fiscales les plus coûteuses pour l’Etat, 4 sont rattac
 Source : Cour des comptes
 
 <!-- tableau id=p036-t323 pages=36 -->
-Ces quatre dépenses fiscales représentent à elles seules les trois quarts des dépenses fiscales de la mission et presque 11 % de l’ensemble
+- **Titre** : Ces quatre dépenses fiscales représentent à elles seules les trois quarts des dépenses fiscales de la mission et presque 11 % de l’ensemble
 
 | Dépenses fiscales (en M€) | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -909,10 +883,8 @@ Les dispositifs les plus représentatifs sont regroupés dans le tableau ci-dess
 
 ##### Les dépenses d’intervention les plus représentatives de la mission
 
-##### Travail et emploi
-
 <!-- tableau id=p039-t176 pages=39 -->
-Travail et emploi
+- **Titre** : Travail et emploi
 
 | Progr. | Mesure | Bénéficiaire | Dépense s 2011 (M€) | Indice de rigidité6 |
 | --- | --- | --- | --- | --- |
@@ -948,10 +920,8 @@ L’évolution sur la période 2007-2011 des principaux dispositifs  de la missi
 
 ##### Evolution 2007-2011 des principaux dispositifs d’intervention de la
 
-##### mission (M€)
-
 <!-- tableau id=p040-t345 pages=40-41 -->
-mission (M€)
+- **Titre** : mission (M€)
 
 | Prog | Mesure | 2007 (M€) | 2008 (M€) | 2009 (M€) | 2010 (M€) | 2011 (M€) | Evo. 07-11 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |

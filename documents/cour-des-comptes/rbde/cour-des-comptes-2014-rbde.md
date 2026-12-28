@@ -30,7 +30,6 @@ errata: []
 ## Mai 2015
 
 <!-- p. 3 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -63,7 +62,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - CHAPITRE 2 L’ANALYSE DE LA DÉPENSE — p. 121
@@ -89,7 +87,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le rapport de la Cour des comptes sur le budget de l’État
 
@@ -119,7 +116,6 @@ L’indépendance institutionnelle des juridictions financières et statutaire d
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La contradiction implique que toutes les constatations et
 
@@ -140,7 +136,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 *** Le rapport de la Cour des comptes sur les résultats et la gestion budgétaire de l’État, ainsi que les analyses par mission et par programme de l’exécution du budget de l’État, sont accessibles en ligne sur le site Internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Le rapport est également diffusé par La documentation française.
 
 <!-- p. 7 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -158,7 +153,6 @@ Ont été entendus :
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ‐ en ses conclusions, sans avoir pris part au délibéré, M. Johanet, Procureur général, accompagné de M. Kruger, premier avocat général.
 
@@ -167,7 +161,6 @@ M. Filippini, secrétaire général, assurait le secrétariat de la chambre du c
 Fait à la Cour, le 20 mai 2015.
 
 <!-- p. 9 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DÉLIBÉRÉ 9
 
@@ -180,7 +173,6 @@ Le contre-rapporteur était M. Charpy, conseiller maître.
 Le projet de rapport a été examiné et approuvé, le 12 mai 2015, par le comité du rapport public et des programmes de la Cour des comptes, composé de MM. Migaud, Premier président, MM. Durrleman, Briet, Mme Ratte, MM. Vachia, Paul, rapporteur général du comité, Duchadeuil, Piolé, Mme Moati, présidents de chambre, et M. Johanet, procureur général, entendu en ses avis.
 
 <!-- p. 11 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le présent rapport sur les résultats et la gestion du budget de l’État repose notamment sur 59 analyses par mission et par programme de l’exécution des crédits et de trois analyses de l’exécution des recettes, fiscales, non fiscales et dépenses fiscales.
 
@@ -193,25 +185,22 @@ Cour des comptes
 #### www.ccomptes.fr
 
 <!-- p. 13 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
 Le budget de l’État présente un déficit de 85,56 Md€ en 2014 (3,9 % du PIB), comparable à celui de 2012 et en hausse de 10,69 Md€ par rapport à 2013. La charge de la dette, de 43,16 Md€ en 2014, équivaut à la moitié du déficit du budget de l’État.
 
-###### Tableau n° 1 : évolution du déficit budgétaire depuis 2011
-
 <!-- tableau id=p013-t320 pages=13 -->
-Tableau n° 1 :  évolution du déficit budgétaire depuis 2011
+- **Titre** : Tableau n° 1 :  évolution du déficit budgétaire depuis 2011
 
 | En Md€ | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Déficit prévu en |  |  |  |  |  |
 | loi de finances initiale (LFI) | 91,63 | 78,71 | 62,31 | 82,57 | 74,41 |
 | Déficit en exécution | 90,72 | 87,15 | 74,87 | 85,56 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes – au 30 avril 2015.
+- **Source** : Cour des comptes – au 30 avril 2015.
+<!-- /tableau -->
 
 La réduction du déficit budgétaire constatée depuis plusieurs années a été interrompue en 2014.
 
@@ -225,7 +214,6 @@ Comparé aux dépenses, le déficit est supérieur aux crédits que l’État co
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 1 : le déficit budgétaire et les dépenses de quelques
 
@@ -242,7 +230,6 @@ Les prévisions macroéconomiques sur lesquelles la LFI pour 2014 a été bâtie
 Hors charges de la dette, les dépenses ont été stabilisées mais cet effort a davantage résulté d’annulations de crédits en cours d’année et de reports de charges sur 2015 que de mesures pérennes.
 
 <!-- p. 15 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION 15
 
@@ -266,7 +253,6 @@ La troisième partie présente les efforts de maîtrise de la dépense de l’É
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 régulation budgétaire et les mesures structurelles de maîtrise de la dépense. L’évolution de la masse salariale et des dépenses de pensions, la conduite du deuxième programme des investissements d’avenir et le financement des opérateurs de l’État, sous l’angle de leur contribution à la maîtrise de la dépense, font l’objet de développements approfondis.
 
@@ -277,7 +263,6 @@ Ces analyses débouchent sur neuf recommandations formulées tout au long du rap
 La Cour présente également un suivi des recommandations qu’elle avait formulées au titre des gestions 2012 et 2013.
 
 <!-- p. 17 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # PREMIERE PARTIE
 
@@ -293,14 +278,11 @@ CHAPITRE II : LA TRÉSORERIE ET LA DETTE DE L’ÉTAT
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 2 : formation du solde budgétaire de la loi de finances
 
-###### initiale à l’exécution
-
 <!-- tableau id=p018-t204 pages=18 -->
-initiale à l’exécution
+- **Titre** : initiale à l’exécution
 
 | En M€ | LFI | LFR1 | LFR2 | Exécution |  | Écart › Exécution-LFI |  | Écart › Exécution-LFR2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -324,12 +306,11 @@ initiale à l’exécution
 | (hors FMI) |  |  |  |  |  |  |  |  |
 | Solde comptes spéciaux | - 1 025 | - 1 025 | 44 | 155 |  | \+1 180 |  | \+111 |
 | Solde général | - 82 571 | - 83 938 | - 88 955 | - 85 555 |  | - 2 984 |  | \+ 3 400 |
+
+- **Source** : Cour des comptes – données de la direction du budget au 30 avril 2015.
 <!-- /tableau -->
 
-Source : Cour des comptes – données de la direction du budget au 30 avril 2015.
-
 <!-- p. 19 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 1
 
@@ -353,7 +334,6 @@ Comparé à celui de 2013, le solde budgétaire de 2014 s’accroît nettement.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Un déficit budgétaire de nouveau en hausse
 
@@ -361,10 +341,8 @@ L’aggravation du déficit budgétaire de 10,69 Md€ par rapport à 2013 résu
 
 ###### Tableau n° 3 : évolution du solde du budget de l’État
 
-###### entre 2012 et 2014 (en Md€)
-
 <!-- tableau id=p020-t271 pages=20 -->
-entre 2012 et 2014 (en Md€)
+- **Titre** : entre 2012 et 2014 (en Md€)
 
 | En exécution en Md€ | 2012 | 2013 | 2013-12 | 2014 | 2014-13 |
 | --- | --- | --- | --- | --- | --- |
@@ -381,30 +359,27 @@ entre 2012 et 2014 (en Md€)
 | Solde hors comptes spéciaux | -88,16 | -75,43 | \+12,73 | -85,71 | -10,28 |
 | Solde des comptes spéciaux | 1,01 | 0,56 | -0,45 | 0,15 | -0,41 |
 | Solde (hors budgets annexes) | -87,15 | -74,87 | \+12,28 | -85,56 | -10,69 |
-<!-- /tableau -->
 
-Source : Cour des comptes – au 30 avril 2015.
+- **Source** : Cour des comptes – au 30 avril 2015.
+<!-- /tableau -->
 
 Les recettes nettes de l’État ont diminué de 6 Md€ en 2014 alors qu’elles avaient augmenté de 11,8 Md€ en 2013 et de 10,2 Md€ en 2012, en raison de l’évolution contrastée du produit des recettes fiscales.
 
 ###### Tableau n° 4 : évolution des recettes fiscales nettes du budget de
 
-###### l’État depuis 2012
-
 <!-- tableau id=p020-t573 pages=20 -->
-l’État depuis 2012
+- **Titre** : l’État depuis 2012
 
 | En Md€ | 2012 | 2012-11 | 2013 | 2013-12 | 2014 | 2014-13 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales nettes des remboursements & dégrèvements | 268,44 | \+13,42 | 284,01 | \+15,57 | 274,31 | -9,68 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Simultanément, les dépenses nettes du budget général ont augmenté de 4,2 Md€ en 2014 alors qu’elles avaient baissé de 0,9 Md€ en 2013, après une hausse de 8,3 Md€ en 2012.
 
 <!-- p. 21 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 21
 
@@ -416,10 +391,8 @@ D’autres dépenses dites exceptionnelles ont été consenties en 2014, comme e
 
 ###### Tableau n° 5 : le solde budgétaire de l’État hors dépenses
 
-###### exceptionnelles
-
 <!-- tableau id=p021-t385 pages=21 -->
-exceptionnelles
+- **Titre** : exceptionnelles
 
 | En Md€ | 2013 | 2014 | Variation |
 | --- | --- | --- | --- |
@@ -429,9 +402,9 @@ exceptionnelles
 | Délégation du PIA 2 |  | 12,00 | \+12,00 |
 | Total dépenses exceptionnelles | 8,14 | 15,26 | \+7,12 |
 | Solde budgétaire hors dépenses exceptionnelles | -66,73 | -70,30 | -3,57 |
-<!-- /tableau -->
 
-Source: Cour des comptes - au 30 avril 2015
+- **Source** : Cour des comptes - au 30 avril 2015
+<!-- /tableau -->
 
 ##### 3 - La prise en compte des décaissements annuels liés aux investissements d’avenir aggrave le déficit budgétaire
 
@@ -441,12 +414,9 @@ Si l’on fait le choix d’exclure les dépenses exceptionnelles liées au lanc
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 6 : solde budgétaire de l’État, hors dépenses exceptionnelles, y compris les décaissements au titre des PIA
 
 <!-- tableau id=p022-t233 pages=22 -->
-Tableau n° 6 : solde budgétaire de l’État, hors dépenses exceptionnelles, y compris les décaissements au titre des PIA
+- **Titre** : Tableau n° 6 : solde budgétaire de l’État, hors dépenses exceptionnelles, y compris les décaissements au titre des PIA
 
 | En Md€ | 2013 | 2014 | Variation |
 | --- | --- | --- | --- |
@@ -454,9 +424,9 @@ Tableau n° 6 : solde budgétaire de l’État, hors dépenses exceptionnelles, 
 | Solde budgétaire hors dépenses exceptionnelles | -66,73 | -70,30 | -3,57 |
 | Décaissements PIA 1 et PIA 2 | -1,34 | -3,31 | -1,97 |
 | Solde budgétaire hors dépenses exceptionnelles et retraité des décaissements PIA | -68,07 | -73,61 | -5,54 |
-<!-- /tableau -->
 
-Source: Cour des comptes - au 30 avril 2015
+- **Source** : Cour des comptes - au 30 avril 2015
+<!-- /tableau -->
 
 Hors dépenses exceptionnelles et en prenant en compte les dépenses que l’État a consenties, via les opérateurs gestionnaires, au profit des bénéficiaires de projets d’investissements d’avenir, le déficit budgétaire de l’État s’aggrave de 5,54 Md€ par rapport à 2013, pour atteindre 73,61 Md€ en 2014.
 
@@ -479,7 +449,6 @@ Ainsi que le montre le tableau n° 7, l’aggravation du déficit de 2014 par ra
 [^3]: 3 Ces montants correspondent aux intérêts produits par les dotations non consommables, versés par l’Agence France Trésor, au programme 117 – Charge de la dette et trésorerie de l’État de la mission Engagements financiers de l’État.
 
 <!-- p. 23 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 23
 
@@ -487,10 +456,8 @@ LES RÉSULTATS DE L’ANNÉE 2014 23
 
 ###### Tableau n° 7 : décomposition de l’écart entre le solde prévu en loi de
 
-###### finances initiale et le solde exécuté (en M€)
-
 <!-- tableau id=p023-t259 pages=23 -->
-finances initiale et le solde exécuté (en M€)
+- **Titre** : finances initiale et le solde exécuté (en M€)
 
 |  |  |
 | --- | --- |
@@ -506,9 +473,9 @@ finances initiale et le solde exécuté (en M€)
 | dont comptes d'opérations monétaires | \+19 |
 | Détérioration des soldes des budgets annexes | -12 |
 | Solde exécuté de 2014 | -85 555 |
-<!-- /tableau -->
 
-Source: Cour des comptes - au 30 avril 2015.
+- **Source** : Cour des comptes - au 30 avril 2015.
+<!-- /tableau -->
 
 Cependant, les modalités d’exécution de la dépense en 2014 atténuent fortement ce résultat : outre la débudgétisation massive de dépenses via les décaissements annuels effectués au titre des PIA, des reports de charges importants et une dette de l’État à l’égard de la sécurité sociale en hausse limitent le montant de ces moindres dépenses (cf. infra).
 
@@ -524,7 +491,6 @@ Comme en 2013, la LFI pour 2014 reposait sur des prévisions de croissance et d�
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 2 : révisions des hypothèses macroéconomiques et des
 
@@ -534,10 +500,8 @@ Source : Cour des comptes
 
 Les modifications de prévisions macroéconomiques ont été prises en compte dans les deux lois de finances rectificatives de 2014 selon un calendrier qui a conduit à en limiter l’impact.
 
-###### Tableau n° 8 : les soldes successifs des lois de finances de 2014
-
 <!-- tableau id=p024-t496 pages=24 -->
-Tableau n° 8 : les soldes successifs des lois de finances de 2014
+- **Titre** : Tableau n° 8 : les soldes successifs des lois de finances de 2014
 
 | En M€ | LFI - LFR 1 | LFR 1 – LFR 2 | LFR 2 - Exécution |
 | --- | --- | --- | --- |
@@ -548,14 +512,13 @@ Tableau n° 8 : les soldes successifs des lois de finances de 2014
 | \+ Solde des comptes spéciaux | 0 | \+1 069 | \+111 |
 | \+ Soldes des budgets annexes |  |  | -12 |
 | = Solde exécuté | -83 938 | -88 955 | -85 555 |
-<!-- /tableau -->
 
-Source: Cour des comptes - au 30 avril 2015
+- **Source** : Cour des comptes - au 30 avril 2015
+<!-- /tableau -->
 
 La croissance économique et l’inflation plus faibles que prévu ont affecté le solde budgétaire, en pesant sur les recettes et sur les dépenses.
 
 <!-- p. 25 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 25
 
@@ -581,7 +544,6 @@ L’analyse de l’écart entre le solde budgétaire prévu par la LFR 2 et le s
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 -les dépenses nettes du budget général ont été sous-exécutées de 1,9 Md€ alors qu’en fin d’exécution budgétaire, leur montant aurait pu être plus affiné.
 
@@ -604,7 +566,6 @@ En effet, la loi organique du 17 décembre 2012 relative à la programmation et 
 Exprimés en points de PIB, le solde structurel, le solde conjoncturel et le solde effectif permettent d’apprécier la part relative des efforts de maîtrise des finances publiques et celle des éléments conjoncturels ou exceptionnels dans l’évolution des déficits ainsi que les écarts de chacun de ces soldes avec les objectifs inscrits dans la loi de programmation des finances publiques.
 
 <!-- p. 27 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 27
 
@@ -626,7 +587,6 @@ Le besoin de financement de l’État, en comptabilité nationale, s’élevait 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Des résultats de 2014 très éloignés de la trajectoire pluriannuelle des finances publiques
 
@@ -634,19 +594,17 @@ La Cour, dans le rapport public annuel de février 20155, a déjà souligné que
 
 Pour l’État, la LFI pour 2014 n’a pas été construite conformément aux objectifs de solde figurant à l’article 2 de la LPFP :
 
-###### Tableau n° 9 : la trajectoire de l’État et l’exécution de 2014
-
 <!-- tableau id=p028-t338 pages=28 -->
-Tableau n° 9 : la trajectoire de l’État et l’exécution de 2014
+- **Titre** : Tableau n° 9 : la trajectoire de l’État et l’exécution de 2014
 
 | En points de PIB | Trajectoire de l’État dans la LPFP 2012-2017 › 2013 | Trajectoire de l’État dans la LPFP 2012-2017 › 2014 | Trajectoire de l’État dans la LPFP 2012-2017 › 2015 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses | 20,4 | 19,9 | 19,5 | - |  |
 | Recettes | 17,8 | 17,9 | 18,0 | - |  |
 | Solde (*) | -2,5 | -2,0 | -1,5 | -3,2 | -3,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes – Annexe à la LPFP 2012-2017 – INSEE (*) : il s’agit du solde de l’État en comptabilité nationale.
+- **Source** : Cour des comptes – Annexe à la LPFP 2012-2017 – INSEE (*) : il s’agit du solde de l’État en comptabilité nationale.
+<!-- /tableau -->
 
 Les objectifs fixés pour l’État dans la programmation pluriannuelle n’ont pas été tenus.
 
@@ -657,7 +615,6 @@ Les résultats de l’exécution du budget de l’État en 2014 s’avèrent ain
 Sont ici retracés les grands mouvements qui ont affecté l’exécution de 2014, tant en ce qui concerne les recettes de l’État, les prélèvements sur ces dernières au profit de l’Union européenne et des collectivités 5 Cour des comptes, Rapport public annuel 2015, Tome I. La situation d’ensemble des finances publiques (à fin janvier 2015), p. 23-63. La Documentation française, février 2015, 571 p., disponible sur www.ccomptes.fr
 
 <!-- p. 29 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 29
 
@@ -671,10 +628,8 @@ La LFI pour 2014 prévoyait un montant de recettes fiscales nettes de 284,4 Md�
 
 Les recettes fiscales nettes ont été inférieures de 10 Md€ aux prévisions de la LFI. Cette moins-value a plusieurs origines. En premier lieu, la base 2013 en exécution s’est révélée inférieure de 3,5 Md€ à la prévision retenue dans la LFI pour 2014, avec des moins-values pour l’impôt sur le revenu (-1,8 Md€) et l’impôt sur les sociétés (-2,5 Md€).
 
-###### Tableau n° 10 : l’exécution des recettes fiscales nettes (en Md€)
-
 <!-- tableau id=p029-t454 pages=29 -->
-Tableau n° 10 : l’exécution des recettes fiscales nettes (en Md€)
+- **Titre** : Tableau n° 10 : l’exécution des recettes fiscales nettes (en Md€)
 
 | En Md€ | LFI 2014 | Révision prog. de stabilité | LFR 1 2014 | LFR 2 2014 | Exéc. 2014 | Écart / LFI 2014 | Rappel exéc. 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,9 +639,9 @@ Tableau n° 10 : l’exécution des recettes fiscales nettes (en Md€)
 | › TICPE | 13,3 | 13,7 | 13,6 | 13,3 | 13,2 | -0,1 | 13,8 |
 | › TVA | 139,5 | 140,4 | 140,0 | 137,7 | 138,4 | -1,1 | 136,3 |
 | › Autres recettes fiscales | 18,4 | 18,0 | 18,3 | 18,5 | 18,2 | -0,2 | 19,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 De plus, l’évolution spontanée des recettes fiscales a été légèrement négative (-0,1 %), alors que la prévision initiale était de +3,0 % ; cette différence se traduit par une perte de recettes de 9 Md€.
 
@@ -694,7 +649,6 @@ Parmi les autres facteurs ayant contribué à dégrader le rendement des recette
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En sens inverse, quelques écarts favorables ont été enregistrés, notamment de moindres coûts au titre du CICE (+3,4 Md€) et des contentieux communautaires (+1,1 Md€).
 
@@ -709,7 +663,6 @@ Dans son référé du 16 décembre 2013 relatif à la qualité des prévisions f
 [^6]: 6 L’évolution spontanée des recettes fiscales a été inférieure de 10,6 Md€ à la prévision de la LFI en 2012 et de 11,6 Md€ à celle de 2013. 7 INSEE, les comptes de la Nation en 2014 – INSEE Première n° 1549 – mai 2015. 8 Cour des comptes, Référé, Les prévisions des recettes fiscales de l’État. 16 décembre 2013, 7 p., disponible sur www.ccomptes.fr
 
 <!-- p. 31 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 31
 
@@ -733,7 +686,6 @@ Depuis 2007, le montant du PSR-UE est passé de 15,40 Md€ à 20,35 Md€ : alo
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Composition de la contribution nette française au budget européen
 
@@ -772,7 +724,6 @@ Alors que les RPT sont restées quasi constantes depuis 20 ans, la part de la re
 Sur la soutenabilité du budget européen, voir en annexe 7 les problèmes posés par les importants restes à liquider du précédent cadre financier pluriannuel 2007-2013.
 
 <!-- p. 33 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 33
 
@@ -794,7 +745,6 @@ Afin d’associer les collectivités territoriales au redressement des finances 
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 de l’État aux collectivités territoriales. Pourtant, les transferts financiers de l’État au profit de ces dernières progressent de 0,9 %.
 
@@ -805,16 +755,13 @@ budgétaires
 Sous l’effet de la réduction de la dotation globale de fonctionnement (DGF), les prélèvements sur recettes au profit des collectivités territoriales diminuent de 1,15 Md€. Les dépenses financées par le budget général baissent également de 1,17 Md€ en raison de la suppression de la dotation globale de décentralisation liée à la formation professionnelle. En exécution, les concours aux collectivités territoriales se sont élevés, hors fiscalité transférée, à 71,38 Md€, en recul de 2,09 Md€ par rapport à 2013.
 
 <!-- p. 35 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 35
 
 ###### Tableau n° 11 : les transferts financiers de l’État aux collectivités
 
-###### territoriales
-
 <!-- tableau id=p035-t204 pages=35 -->
-territoriales
+- **Titre** : territoriales
 
 | En Md€ | 2012 | 2013 | 2014 | 2014 |  | 2014 / › 2013 |  | LFI › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,9 +784,9 @@ territoriales
 | Total général |  |  |  | 102,94 |  |  |  |  |
 | + | 102,68 | 102,06 |  |  |  | 0,9 % |  | 102,95 |
 | + |  |  |  | 13 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 Toutefois, la baisse des prélèvements sur recettes (PSR) est inférieure à celle attendue en LFI (-1,38 Md€) et les montants exécutés sont supérieurs à ceux votés en LFI. Le dépassement est de 0,44 % pour les PSR, de 10,5 % pour les dégrèvements de fiscalité locale et de 1,1 % pour les dépenses financées par les crédits de la mission Relations avec les collectivités territoriales14 ; seul le montant des subventions financées par des crédits d’autres missions est inférieur à ceux prévus initialement.
 
@@ -847,7 +794,6 @@ Toutefois, la baisse des prélèvements sur recettes (PSR) est inférieure à ce
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Des mesures de compensation d’un montant supérieur
 
@@ -868,7 +814,6 @@ Dans son communiqué de presse du 26 mars 2015, le Gouvernement indique que les 
 [^15]: 15 Le solde budgétaire de l’État n’est affecté une année donnée que par le transfert de nouvelles ressources fiscales aux collectivités. 16 La LFI a également prévu la possibilité, pour les départements, de relever au-delà de 3,80 %, dans la limite de 4,50 % le taux maximal des droits de mutation à titre onéreux. Au 1er juin 2014, 90 départements avaient utilisé cette faculté. Par ailleurs, les collectivités territoriales ont bénéficié, en 2014, du relèvement de 0,9 % des valeurs locatives cadastrales, taux supérieur à l’inflation constatée (0,4 %).
 
 <!-- p. 37 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 37
 
@@ -880,10 +825,8 @@ Pour mesurer l’évolution des dépenses du budget général, et donc apprécie
 
 ###### exceptionnelles, y compris décaissements PIA effectués par les
 
-###### opérateurs
-
 <!-- tableau id=p037-t312 pages=37 -->
-opérateurs
+- **Titre** : opérateurs
 
 | En Md€ | Exéc. 2012 | Exéc. 2013 | Exéc. 2014 | Exéc.2014 - Exéc.2013 |
 | --- | --- | --- | --- | --- |
@@ -900,15 +843,14 @@ opérateurs
 | dont contribution au CAS Pensions | 37,69 | 43,94 | 44,90 | \+0,96 |
 | Dépenses du budget général retraitées |  |  |  |  |
 | des décaissements au titre du PIA et hors charge de la dette et pensions | 207,98 | 203,02 | 203,87 | \+0,85 |
-<!-- /tableau -->
 
-Source : Cour des comptes (1) Sur les 12 Md€ de crédits du PIA 2 délégués en 2014, 11 Md€ l’ont été à partir de programmes de missions du budget général et 1 Md€ à partir du compte de concours financiers Prêts et avances à des particuliers ou à des organismes privés17. (2) Il s’agit des décaissements réalisés, au nom de l’État, par les opérateurs au titre des investissements d’avenir 1 et 2, non pris en compte dans le budget général (hors versements d’intérêts au titre des dotations non consommables.
+- **Source** : Cour des comptes (1) Sur les 12 Md€ de crédits du PIA 2 délégués en 2014, 11 Md€ l’ont été à partir de programmes de missions du budget général et 1 Md€ à partir du compte de concours financiers Prêts et avances à des particuliers ou à des organismes privés17. (2) Il s’agit des décaissements réalisés, au nom de l’État, par les opérateurs au titre des investissements d’avenir 1 et 2, non pris en compte dans le budget général (hors versements d’intérêts au titre des dotations non consommables.
+<!-- /tableau -->
 
 [^17]: 17 Ces crédits, destinés à l’octroi de prêts aux PME, ont été délégués à BPI Groupe pour 960 M€ et à la Caisse des dépôts et consignations pour 40 M€.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces retraitements font apparaître une stabilité, et non une baisse, de la dépense du budget général, alors même que la charge de la dette a diminué de 1,73 Md€, faisant plus que compenser la hausse de la contribution au CAS Pensions (+0,96 Md€).
 
@@ -929,7 +871,6 @@ Certaines pratiques, que le rapport détaille dans sa troisième partie, ont, en
 [^18]: 18 En 2013, les dépenses se situaient également à un niveau inférieur aux plafonds, de 0,14 Md€ pour la norme « 0 valeur » et de 3,45 Md€ pour la norme « 0 volume ». 19 Les dépenses sur fonds de concours sont en outre exclues du champ des normes.
 
 <!-- p. 39 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 39
 
@@ -951,12 +892,10 @@ Sur les 7,73 Md€ de crédits annulés en 2014 (hors remboursements et dégrèv
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les économies de constatation et les mesures de régulation infra-annuels ont permis de contenir la dépense mais cette maîtrise n’a pas reposé sur des mesures structurelles d’économies.
 
 <!-- p. 41 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 2
 
@@ -980,12 +919,9 @@ Le besoin de financement baisse par rapport à 2013, année marquée par une cha
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 13 : tableau de financement en exécution pour 201421
 
 <!-- tableau id=p042-t191 pages=42 -->
-Tableau n° 13 : tableau de financement en exécution pour 201421
+- **Titre** : Tableau n° 13 : tableau de financement en exécution pour 201421
 
 | Besoin de financement (Md€) | Exécution 2012 | Exécution 2013 | LFI 2014 | LFR 1 du 8 août 2014 | LFR 2 du 29 déc. 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,16 +938,15 @@ Tableau n° 13 : tableau de financement en exécution pour 201421
 | Variation du compte du Trésor | -2,0 | 7,9 | 1,4 | 1,4 | 0,9 | -1,4 |
 | Autres ressources de trésorerie | 8,9 | 5,7 | 0,5 | 0,5 | 6,7 | 6,9 |
 | Total | 187,0 | 185,5 | 176,4 | 178,3 | 184,3 | 179,1 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 (*) : Le financement des 12 Md€ du deuxième programme d’investissements d’avenir (PIA 2) n’apparaît pas dans le tableau de financement en exécution : si les dépenses du PIA ont creusé le déficit budgétaire, elles n’ont pas eu d’impact sur le besoin de financement de l’État car les crédits versés aux opérateurs ont été immédiatement reversés dans la trésorerie de l’État, sur des comptes de dépôt de correspondants.
 
 Comme prévu en LFI, les remboursements des emprunts d’État à moyen long terme se sont élevés à 103,8 Md€. L’État a, en outre, remboursé 200 M€ de dette reprise en 2006 à l’Entreprise minière et chimique : cette dette est désormais intégralement remboursée, conformément aux prévisions. 21 Le tableau de financement est présenté selon la nouvelle présentation en vigueur depuis la LFI pour 2014, adoptée par l’Agence France Trésor (AFT) à la suite d’une recommandation de la Cour, qui permet une lecture directe du déficit budgétaire.
 
 <!-- p. 43 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 43
 
@@ -1035,7 +970,6 @@ Ainsi, le besoin de financement supplémentaire par rapport à la LFI a été co
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Une politique active de rachats de titres pour
 
@@ -1058,7 +992,6 @@ Le taux de détention de la dette française par les investisseurs non résident
 [^23]: 23 Ce coût s’impute en moindre ressource de trésorerie. Il augmente donc l’endettement mais pas le déficit budgétaire.
 
 <!-- p. 45 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 45
 
@@ -1070,10 +1003,8 @@ Pour la septième année consécutive, le résultat des opérations de trésorer
 
 ###### Tableau n° 14 : évolution du solde des opérations de trésorerie depuis
 
-###### 2007
-
 <!-- tableau id=p045-t288 pages=45 -->
-2007
+- **Titre** : 2007
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1082,9 +1013,9 @@ Pour la septième année consécutive, le résultat des opérations de trésorer
 | Rémunération des dépôts et autres charges | 586,0 | 750,7 | 540,3 | 248,1 | 365,4 | 309,1 | 252,9 | 192,2 |
 | Rémunération des fonds non consommables du PIA | 0,0 | 0,0 | 0,0 | 165,1 | 407,8 | 645,4 | 667,2 | 688,0 |
 | Solde hors PIA | 80,2 | -14,2 | -204,5 | -103,8 | -65,9 | -234,2 | -241,8 | -182,5 |
-<!-- /tableau -->
 
-Source : Compte de commerce 903, de 2007 à 2014
+- **Source** : Compte de commerce 903, de 2007 à 2014
+<!-- /tableau -->
 
 Le niveau du déficit a toutefois été contenu en 2014, à -869 M€, en amélioration de 40 M€ par rapport à 2013 (-909 M€).
 
@@ -1102,7 +1033,6 @@ Les dotations consommables des PIA, versées aux opérateurs gestionnaires et pl
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les dotations non consommables n’ont pas vocation à être versées à
 
@@ -1119,7 +1049,6 @@ En 2014, le taux interbancaire au jour le jour (taux EONIA) est devenu négatif 
 En 2014, hors impact des PIA, le solde des opérations de trésorerie demeure négatif mais il se redresse alors qu’il se dégradait depuis 2012.
 
 <!-- p. 47 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 47
 
@@ -1131,10 +1060,8 @@ LES RÉSULTATS DE L’ANNÉE 2014 47
 
 L’État porte une part prépondérante de la dette des administrations publiques (79 % en comptabilité nationale). L’encours de la dette négociable de l’État s’élevait fin 2014 à 1 528 Md€ (au lieu de 1 457 Md€ en 2013) : il a augmenté de 71 Md€ en 2014, soit une croissance équivalente à celle de 2013 et de 2012. La part de titres indexés, en hausse, représentait 12 % de l’encours fin 2014.
 
-###### Tableau n° 15 : composition de la dette négociable de l’État (Md€)
-
 <!-- tableau id=p047-t347 pages=47 -->
-Tableau n° 15 : composition de la dette négociable de l’État (Md€)
+- **Titre** : Tableau n° 15 : composition de la dette négociable de l’État (Md€)
 
 | En Md€ | Fin 2013 | Fin 2014 | Évolution |
 | --- | --- | --- | --- |
@@ -1145,9 +1072,9 @@ Tableau n° 15 : composition de la dette négociable de l’État (Md€)
 | dont emprunts indexés | 174 | 189 | \+15 |
 | Part des BTF | 11,9 % | 11,5 % | -0,4 point |
 | Part des emprunts indexés | 11,9 % | 12, 4 % | \+0,5 point |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 En 2014, alors que l’encours de la dette négociable a augmenté de 4,9 %, la charge d’intérêt correspondante a diminué de 3,6 %. Depuis 1999, l’encours de la dette négociable de l’État a été multiplié par 2,6. Dans le même temps, la charge de la dette négociable n’a augmenté que de 26 %, grâce à la baisse des taux ; elle est même en légère baisse depuis 2011.
 
@@ -1155,7 +1082,6 @@ En 2014, alors que l’encours de la dette négociable a augmenté de 4,9 %, la 
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 4 : encours et charge d’intérêt de la dette négociable
 
@@ -1171,10 +1097,8 @@ En 2014, la charge de la dette et de la trésorerie de l’État s’est élevé
 
 ###### Tableau n° 16 : évolution de la charge de la dette et de la trésorerie
 
-###### en 2014
-
 <!-- tableau id=p048-t551 pages=48 -->
-en 2014
+- **Titre** : en 2014
 
 | En M€ | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -1186,12 +1110,11 @@ en 2014
 | Dette non négociable | 1 | 1 | 1 | 0 |
 | Trésorerie | 474 | 880 | 909 | 869 |
 | Charge de la dette (avant swaps) | 46 256 | 46 303 | 44 886 | 43 159 |
+
+- **Source** : Agence France Trésor
 <!-- /tableau -->
 
-Source : Agence France Trésor
-
 <!-- p. 49 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 49
 
@@ -1209,9 +1132,9 @@ La baisse de la charge de la dette par rapport à 2013 s’explique principaleme
 | › Effet inflation | -851 |
 | › Effet volume | 1 214 |
 | › Effet calendaire | -28 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 La LFI pour 2015 prévoit une charge de la dette (hors trésorerie) de 43,4 Md€, montant intermédiaire entre l’exécution de 2013 (44,0 Md€) et celle de 2014 (42,3 Md€). Compte tenu de l’inflation plus faible que prévue attendue en 2015 et du programme de rachats d’actifs de la BCE annoncé en janvier 2015, la charge de la dette pourrait être de nouveau inférieure à ces prévisions.
 
@@ -1227,14 +1150,11 @@ En 2014, l’affectation de crédits aux programmes de désendettement a été s
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 18 : affectation de crédits aux programmes de
 
-###### désendettement en 2014
-
 <!-- tableau id=p050-t246 pages=50 -->
-désendettement en 2014
+- **Titre** : désendettement en 2014
 
 | En M€ | CAS Immo-bilier | CAS Spectre hertzien | CAS PFE | CAS Contrôles routiers | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1242,9 +1162,9 @@ désendettement en 2014
 | programmes de désendettement | 77 | 0 | 1 500 | 415 | 1 992 |
 | Solde 2014 du CAS | -43 | 0 | -418 | -18 | -479 |
 | Contribution nette au désendettement | 34 | 0 | 1 082 | 397 | 1 510 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La contribution principale est celle du CAS Participations financières de l’État 29, qui a affecté des ressources à la Caisse de la dette publique (CDP) à hauteur de 1,5 Md€. La principale recette de cession du compte en 2014 provient de la vente de 3,1 % du capital de GDF Suez pour 1,51 M€. La CDP a procédé pour un montant équivalent à des rachats et remboursements de titres de dette.
 
@@ -1255,7 +1175,6 @@ La contribution au désendettement de l’État du CAS Gestion du patrimoine imm
 [^28]: 28 En 2013, les soldes annuels de ces CAS étaient positifs et s’établissaient à 1,1 Md€. 29 Voir la NEB Participations financières de l’État. 30 Voir la NEB Contrôle de la circulation et du stationnement routiers. 31 La contribution de l’année 2014 a par ailleurs été augmentée de près de 22 M€ grâce à la prise en compte de la vente d’un bien situé à l’étranger, opérée en 2015. Sans cette opération tardive, le taux de contribution des ministères au désendettement n’aurait été que de 8,3 %. Voir la NEB Gestion du patrimoine immobilier de l’État.
 
 <!-- p. 51 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 51
 
@@ -1281,7 +1200,6 @@ Ainsi, le taux moyen pondéré de l’ensemble des émissions à moyen et long t
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 6 : courbe des taux sur titres d’État français (en %)
 
@@ -1318,7 +1236,6 @@ Les effets de la politique monétaire de la BCE vont continuer à s’exercer da
 Visant le retour à une inflation de l’ordre de 2 %, cet assouplissement monétaire tend à stimuler l’investissement et la consommation et, in fine, devrait conduire à une remontée des taux. Ainsi, la dette émise au cours des deux dernières années à des taux
 
 <!-- p. 53 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 53
 
@@ -1342,7 +1259,6 @@ L’Allemagne a inscrit dans sa constitution en 2009 le principe d’un « frein
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Des taux nominaux bas qui ne garantissent pas la
 
@@ -1363,7 +1279,6 @@ Au cours des 15 dernières années, le solde budgétaire primaire constaté a é
 [^33]: 33 Un excédent budgétaire primaire désigne un solde budgétaire positif hors charges d’intérêt de la dette. 34 Le solde primaire stabilisant correspond au niveau d’excédent budgétaire primaire qui permet de maintenir stable le niveau de la dette dans le PIB. Il se calcule ainsi : dette de l’État * (taux d’intérêt apparent - taux de croissance du PIB en valeur).
 
 <!-- p. 55 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 55
 
@@ -1379,7 +1294,6 @@ Ainsi, la situation actuelle, de croissance et d’inflation faibles, appelle à
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 __________ CONCL USION E T R E COMMANDAT ION _________
 
@@ -1396,7 +1310,6 @@ Ainsi, la croissance et l’inflation finalement sensiblement plus faibles que p
 Corrigées des dépenses exceptionnelles, notamment celles consenties dans le cadre du PIA 2, les dépenses nettes du budget général ont été légèrement réduites. En ajoutant simultanément à leur montant les décaissements effectués par les opérateurs au nom de l’État en dehors de son budget dans le cadre des PIA 1 et 2, les dépenses nettes du budget général augmentent légèrement par rapport à 2013, en dépit d’une baisse de 1,7 Md€ de la charge de la dette.
 
 <!-- p. 57 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’ANNÉE 2014 57
 
@@ -1413,7 +1326,6 @@ Au terme de ses analyses, la Cour formule une recommandation :
 Recommandation n° 1 : faire figurer, en loi de finances initiale et en loi de règlement, la décomposition des soldes, structurel et conjoncturel, de l’article liminaire pour l’État comme par sous-secteur d’administrations publiques (recommandation partiellement reconduite).
 
 <!-- p. 59 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # DEUXIEME PARTIE
 
@@ -1428,7 +1340,6 @@ Cette partie est constituée de deux chapitres :
 CHAPITRE II : L’IMPACT DES DÉPENSES FISCALES SUR LES RECETTES
 
 <!-- p. 61 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 1
 
@@ -1440,10 +1351,8 @@ En 2014, les recettes de l’État se sont élevées à 291,9 Md€, dont 274,3 
 
 Par ailleurs, l’exécution est en retrait de 10,1 Md€ par rapport à la prévision de la loi de finances initiale pour 2014.
 
-###### Tableau n° 19 : les recettes de l’État
-
 <!-- tableau id=p061-t551 pages=61 -->
-Tableau n° 19 : les recettes de l’État
+- **Titre** : Tableau n° 19 : les recettes de l’État
 
 | En Md€ | Exécution 2013 | LFI 2014 | LFR 1 | LFR 2 | Exécution 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1451,13 +1360,12 @@ Tableau n° 19 : les recettes de l’État
 | Recettes non fiscales | 13,7 | 13,8 | 14,4 | 14,2 | 13,9 |
 | Fonds de concours | 3,5 | 3,9 | 3,9 | 3,9 | 3,7 |
 | Recettes de l’État | 301,2 | 302,1 | 297,3 | 290,5 | 292,0 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Des recettes fiscales 2014 en baisse pour la
 
@@ -1520,7 +1428,6 @@ Source : direction du budget
 Deux facteurs expliquent l’évolution des recettes fiscales nettes au cours d’une année : leur évolution spontanée (à législation constante), qui dépend largement des évolutions de l’activité économique, et les mesures nouvelles de hausse ou de baisse des impôts, parmi lesquelles sont distinguées les mesures antérieures à la LFI de l’année, les mesures nouvelles au sens strict (de la LFI et des LFR de l’année), enfin les mesures de périmètre et de transfert de ressources entre administrations.
 
 <!-- p. 63 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 63
 
@@ -1540,7 +1447,6 @@ En outre, depuis trois ans, la croissance spontanée des recettes fiscales a ét
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’élasticité des recettes fiscales à la croissance économique
 
@@ -1555,23 +1461,22 @@ Le faible niveau de l’élasticité des recettes fiscales au PIB depuis 2012 co
 ###### Tableau n° 20 : élasticité des recettes fiscales sur la période
 
 <!-- tableau id=p064-t416 pages=64 -->
-2003-2014
+- **Titre** : 2003-2014
 
 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1,8 | 0,1 | 0,1 | 1,7 | 1,5 | 2 | 1,3 |
 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | 1,0 | 4,536 | 1,6 | 1,6 | -0,2 | -1,6 | -0,1 |
-<!-- /tableau -->
 
-Source : Rapport économique social et financier du PLF n+2 pour l’élasticité de l’année n ; direction du budget pour l’année 2014
+- **Source** : Rapport économique social et financier du PLF n+2 pour l’élasticité de l’année n ; direction du budget pour l’année 2014
+<!-- /tableau -->
 
 La conjoncture économique a pu avoir une influence. Dans les périodes de croissance économique soutenue, la croissance spontanée des recettes fiscales est un peu plus forte que celle du PIB ; à l’inverse, lors des années de faible croissance (2009 mise à part), la croissance spontanée est plutôt inférieure à celle du PIB. Au cours des trois années
 
 [^35]: 35 Cette observation peut trouver une explication dans le fonctionnement de l’IR et de l’IS. Dans les périodes de croissance économique forte, une progression rapide des revenus s’accompagne d’une progression encore plus rapide de l’impôt sur revenu, en raison de la progressivité de son barème. De même, pour l’impôt sur les sociétés, les résultats des entreprises varient très fortement avec la conjoncture économique, et le rendement de l’impôt est très volatile au cours d’un cycle économique. 36 L’élasticité de 4,5 constatée en 2009 a une signification très particulière : le PIB en valeur a diminué et les recettes fiscales nettes ont encore plus baissé à législation constante.
 
 <!-- p. 65 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 65
 
@@ -1589,7 +1494,6 @@ Dans son rapport sur le budget de l’État en 201338, la Cour avait formulé un
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - D’importantes mesures de diminution des recettes
 
@@ -1599,17 +1503,15 @@ La diminution des recettes fiscales par rapport à 2013 est essentiellement la c
 
 ###### Tableau n° 21 : impact des mesures sur les recettes fiscales en 2014
 
-###### (Md€)
-
 <!-- tableau id=p066-t318 pages=66 -->
-(Md€)
+- **Titre** : (Md€)
 
 | Mesures antérieures à la LFI | Mesures nouvelles LFI et LFR | Mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- |
 | -9,09 | 1,70 | -1,95 | -9,35 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 De nombreuses mesures ont contribué à diminuer les recettes fiscales de l’État, dont une mesure sur l’impôt sur le revenu décidée en cours d’année. De plus, les recettes fiscales ont été diminuées par de nouveaux transferts, partiellement compensés.
 
@@ -1618,7 +1520,6 @@ C’est pour l’impôt sur les sociétés (IS) que les mesures ont eu l’impac
 S’agissant de l’impôt sur le revenu (IR), la réduction votée en LFR 1 a eu un coût de 1,3 Md€. Hormis les recettes supplémentaires de 2 Md€ résultant du plafonnement du quotient familial et de la suppression de l’exonération de contribution employeur à la prévoyance transférées à la sécurité sociale, les autres mesures ont eu globalement un rendement de 1,7 Md€ (notamment la suppression de l’exonération d’IR des majorations de pension pour charges de famille pour 1,2 Md€).
 
 <!-- p. 67 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 67
 
@@ -1638,7 +1539,6 @@ Parmi les autres facteurs d’évolution, on peut citer le rendement des mesures
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## II - Une évaluation des recettes fiscales toujours
 
@@ -1654,10 +1554,8 @@ Le rendement des recettes fiscales en 2014 est très inférieur (de 10,0 Md€) 
 
 La LFI pour 2014 reposait sur une prévision de recettes fiscales de 284,35 Md€, soit un montant inférieur de 3,15 Md€ au montant prévu pour 2013 à cette même date (287,50 Md€). Cette baisse s’expliquait par plusieurs mesures ayant un impact négatif sur les recettes fiscales, notamment l’entrée en vigueur du CICE, qui devait diminuer les recettes fiscales de 9,76 Md€ en 2014.
 
-###### Tableau n° 22 : prévision des recettes fiscales 2014 dans la LFI 2014
-
 <!-- tableau id=p068-t528 pages=68 -->
-Tableau n° 22 : prévision des recettes fiscales 2014 dans la LFI 2014
+- **Titre** : Tableau n° 22 : prévision des recettes fiscales 2014 dans la LFI 2014
 
 | En Md€ | Prévision révisée pour 2013 | Évolution spontanée | Mesures antérieures à LFI 2014 | Mesures nouvelles de LFI 2014 | Mesures de périmètre & transfert | Prévision pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,12 +1565,11 @@ Tableau n° 22 : prévision des recettes fiscales 2014 dans la LFI 2014
 | TVA | 135,62 | 1,83 | 5,21 | -3,23* | 0,04 | 139,47 |
 | Autres rec. fiscales nettes | 19,73 | 0,75 | -2,57 | 1,85 | -1,40 | 18,37 |
 | Recettes fiscales nettes | 287,50 | 8,61 | -14,79 | 4,85 | -1,82 | 284,35 |
+
+- **Source** : direction du budget * : il s’agit pour 3,0 Md€ d’une affectation de TVA aux organismes de sécurité sociale, qui relève davantage d’une mesure de transfert.
 <!-- /tableau -->
 
-Source : direction du budget * : il s’agit pour 3,0 Md€ d’une affectation de TVA aux organismes de sécurité sociale, qui relève davantage d’une mesure de transfert.
-
 <!-- p. 69 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 69
 
@@ -1704,7 +1601,6 @@ Cette hypothèse de croissance spontanée pouvait sembler optimiste. D’une par
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Des mesures antérieures diminuant sensiblement les recettes
 
@@ -1727,7 +1623,6 @@ Pour l’impôt sur le revenu, la LFI pour 2014 comportait plusieurs mesures d�
 [^40]: 40 La croissance du PIB en valeur ne devait s’améliorer que de 0,5 point entre les deux années, passant de 1,8 % à 2,3 %. 41 Réforme du 5ème acompte (-1,0 Md€) ; limitation de la déductibilité des charges financières (-1,3 Md€) ; limitation de l’imputation des déficits (-0,5 Md€) ; application de la quote-part pour frais et charges sur les plus-values de long terme à la plus-value brute et non nette, ainsi que la hausse de son taux de 10 % à 12 % (-1,4 Md€).
 
 <!-- p. 71 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 71
 
@@ -1761,7 +1656,6 @@ Cette évolution résultait de trois facteurs principaux :
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 -une moindre progression du coût des contentieux communautaires (+0,7 Md€).
 
@@ -1782,7 +1676,6 @@ En sens inverse, un gain était prévu sur les mesures, notamment en raison du C
 [^42]: 42 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques. La Documentation française, juin 2014, 248 p., disponible sur www.ccomptes.fr
 
 <!-- p. 73 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 73
 
@@ -1796,19 +1689,17 @@ Les recettes fiscales ont atteint 274,31 Md€ en 2014.
 
 ###### Tableau n° 23 : montants des recettes fiscales en 2014 en prévision et
 
-###### en exécution
-
 <!-- tableau id=p073-t294 pages=73 -->
-en exécution
+- **Titre** : en exécution
 
 | En Md€ | Base 2013 | Évolution spontanée | Mesures antérieures à la LFI pour 2014 | Mesures nouvelles LFI et LFR pour 2014 | Mesures de périmètre et de transfert | Montant 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2014 | 287,50* | 8,61 | -14,79 | 4,85 | -1,82 | 284,35 |
 | Exécution 2014 | 284,01 | -0,35 | -9,09 | 1,70 | -1,95 | 274,31 |
 | Écart | -3,50 | -8,96 | 5,69 | -3,15 | -0,13 | -10,05 |
-<!-- /tableau -->
 
-Source : direction du budget * : montant de la LFR 2013
+- **Source** : direction du budget * : montant de la LFR 2013
+<!-- /tableau -->
 
 Supérieures de 1,9 Md€ à la prévision de la loi de finances rectificative du 29 décembre 201443, les recettes fiscales sont inférieures de 10 Md€ à la prévision de la LFI.
 
@@ -1818,7 +1709,6 @@ Le principal écart porte sur l’évolution spontanée, très inférieure à la
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 12 : écarts entre la prévision de la LFI 2014
 
@@ -1835,7 +1725,6 @@ L’exécution 2013 a été inférieure de 3,5 Md€ à la prévision retenue da
 [^44]: 44 Notamment une moindre croissance des hauts revenus, un moindre rendement du prélèvement forfaitaire obligatoire (PFO), un prélèvement de 0,5 Md€ pour assurer le versement aux organismes sociaux des prélèvements sociaux émis dans le cadre de l’exit-tax.
 
 <!-- p. 75 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 75
 
@@ -1861,23 +1750,19 @@ L’augmentation du coût des contentieux communautaires entre 2013 et 2014 a é
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 24 : coût des contentieux en 2013 et 2014 (Md€)
 
 <!-- tableau id=p076-t191 pages=76 -->
-Tableau n° 24 : coût des contentieux en 2013 et 2014 (Md€)
+- **Titre** : Tableau n° 24 : coût des contentieux en 2013 et 2014 (Md€)
 
 |  | Montant 2013 | Augmentation (mesures antérieures) | Montant 2014 |
 | --- | --- | --- | --- |
 | LFI 2014 | 1,0 | 1,7 | 2,8 |
 | Exécution 2014 | 0,2 | 0,6 | 0,8 |
 | Écart | -0,9 | -1,1 | -2,0 |
+
+- **Source** : direction du budget
+- **Lecture** : dans la LFI 2014, la prévision du coût des contentieux en 2014 était de 2,8 Md€, qui se décomposait en un montant de 1 Md€ prévu pour 2013 et une augmentation de 1,7 Md€ (classée dans les mesures antérieures) ; en exécution, le coût des contentieux n’a été que de 0,2 Md€ en 2013 et 0,8 Md€ en 2014, l’augmentation entre les deux années n’étant donc que de 0,6 Md€.
 <!-- /tableau -->
-
-Source : direction du budget
-
-Note de lecture : dans la LFI 2014, la prévision du coût des contentieux en 2014 était de 2,8 Md€, qui se décomposait en un montant de 1 Md€ prévu pour 2013 et une augmentation de 1,7 Md€ (classée dans les mesures antérieures) ; en exécution, le coût des contentieux n’a été que de 0,2 Md€ en 2013 et 0,8 Md€ en 2014, l’augmentation entre les deux années n’étant donc que de 0,6 Md€.
 
 Les mesures de renforcement de la lutte contre la fraude ont eu un rendement légèrement supérieur (+0,3 Md€) à ce qui était prévu en LFI.
 
@@ -1892,7 +1777,6 @@ La LFI pour 2014 ne précisait pas la nature des mesures dont un rendement total
 Lors de la présentation en juin 2013 du projet de loi relatif à la lutte contre la fraude fiscale et la grande délinquance financière, le Gouvernement a appelé les contribuables détenant des avoirs non déclarés à l'étranger à se mettre en conformité avec le droit. Le traitement des dossiers a été confié au STDR rattaché à la direction nationale des vérifications de situations fiscales. Les contribuables doivent s'acquitter du paiement intégral des impositions éludées et non prescrites ainsi que des pénalités et amendes dans les conditions de droit commun. Mais les taux des pénalités et des amendes peuvent être réduits dans certains cas.
 
 <!-- p. 77 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 77
 
@@ -1910,7 +1794,6 @@ Au total, sur l’ensemble des recettes fiscales, le renforcement de la lutte co
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le rendement global des autres mesures est inférieur de 1,1 Md€ à la prévision de la LFI. Parmi les différentes mesures concernées figure la retenue à la source sur les OPCVM étrangers dont la perception s’est arrêtée en 2014 (-0,8 Md€) alors qu’elle devait disparaître dès 201347. Enfin le coût des mesures de périmètre et de transfert a été très légèrement supérieur (+0,1 Md€) à la prévision de la LFI 48.
 
@@ -1921,7 +1804,6 @@ Dans son rapport sur le budget de l’État en 201351, la Cour avait formulé un
 [^47]: 47 Sa perception à tort en 2013 a déjà donné lieu à 0,1 Md€ de restitutions aux contribuables en 2014. 48 En 2013, un prélèvement sur l’IR (classé en mesure de transfert) avait été opéré pour assurer le financement aux régimes de sécurité sociale des prélèvements sociaux émis dans le cadre de l’exit-tax. Ce prélèvement s’est reproduit en 2014, pour un montant inférieur à celui de 2013 (210 M€ au lieu de 450 M€). Ce prélèvement ne devrait toutefois plus se produire à compter de 2015, la LFSS 2015 ayant en effet prévu que le versement aux organismes de sécurité sociale se limiterait aux sommes recouvrées par l’État, corrigeant ainsi l’anomalie relevée par la Cour l’année dernière. 49 L’écart de 9 Md€ entre LFI et exécution pour la seule évolution spontanée peut s’expliquer pour environ la moitié par l’écart sur l’hypothèse de croissance économique (0,8 % au lieu de 2,3% pour le PIB en valeur) et pour l’autre moitié par l’écart sur la valeur de l’élasticité (-0,1 au lieu de 1,3). 50 La LFI 2014 retenait une valeur de 1,3. 51 Cour des comptes, Rapport sur le budget de l’État en 2013, résultats et gestion. La Documentation française, mai 2014 266p., disponible sur www.ccomptes.fr
 
 <!-- p. 79 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 79
 
@@ -1931,19 +1813,17 @@ La loi de programmation des finances publiques pour les années 2012-2017 prése
 
 ###### Tableau n° 25 : recettes fiscales dans la loi de programmation 2012-
 
-###### 2017 et en exécution (Md€)
-
 <!-- tableau id=p079-t325 pages=79 -->
-2017 et en exécution (Md€)
+- **Titre** : 2017 et en exécution (Md€)
 
 | En Md€ | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | Trajectoire de la LPFP | 270,3 | 298,6 | 309,4 |
 | Exécution | 268,4 | 284,0 | 274,3 |
 | Écart | -1,9 | -14,6 | -35,1 |
-<!-- /tableau -->
 
-Source : LPFP 2012-2017 - direction du budget pour l’exécution
+- **Source** : LPFP 2012-2017 - direction du budget pour l’exécution
+<!-- /tableau -->
 
 L’exécution 2014 étant en retrait de 10 Md€ par rapport à la LFI, la divergence avec la trajectoire de la loi de programmation s’est accentuée. Les recettes fiscales effectivement constatées sont inférieures de 35,1 Md€ à celles prévues par la loi de programmation. Les hypothèses de croissance économique, exagérément optimistes, et les hypothèses d’élasticité sont à l’origine de la divergence observée : la croissance du PIB en valeur était supposée de 2,6 % en 2013 et 3,8 % en 2014, alors qu’elle n’a été que de 1,4 % et 0,8 %. En ce qui concerne l’élasticité, la loi de programmation évoquait une croissance des recettes de l’État « légèrement plus dynamique que le PIB », alors que l’élasticité a été de -1,6 en 2013 et -0,1 en 2014.
 
@@ -1955,14 +1835,11 @@ Par rapport à la LFI pour 2014, le surcroît de recettes se concentre pour l’
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 26 : recettes non fiscales, fonds de concours et
 
-###### attributions de produits
-
 <!-- tableau id=p080-t233 pages=80 -->
-attributions de produits
+- **Titre** : attributions de produits
 
 | En Md€ | Exéc. 2013 | LFI 2014 | Exéc. 2014 | Exéc. 2014 / LFI | 2014 / 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1973,9 +1850,9 @@ attributions de produits
 | Amendes, sanctions, pénalités et frais de poursuites | 1,1 | 1,4 | 1,1 | -0,3 | 0,0 |
 | Divers | 2,9 | 3,3 | 3,2 | -0,2 | 0,2 |
 | Total | 13,7 | 13,8 | 13,9 | 0,1 | 0,2 |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances
+- **Source** : ministère de l’économie et des finances
+<!-- /tableau -->
 
 ### A - Des dividendes des entreprises non financières de l’État en forte hausse par rapport au montant attendu
 
@@ -1988,7 +1865,6 @@ Plusieurs entreprises ont versé des dividendes en 2014 alors que leurs résulta
 [^52]: 52 Pour le calcul du provisionnement des coûts de démantèlement, EDF a été autorisé à utiliser un taux d’actualisation supérieur au plafond réglementaire. L’utilisation d’un taux conforme au plafond aurait augmenté le montant des provisions de plus d’1,1 Md€ et donc diminué le résultat de 2013 et le dividende versé à l’État en 2014 (voir la note d’analyse de l’exécution budgétaire sur les recettes non fiscales).
 
 <!-- p. 81 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 81
 
@@ -2012,7 +1888,6 @@ Les produits totaux versés en 2014 par la Caisse des dépôts et consignations 
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### C - Une diminution des autres recettes non fiscales par
 
@@ -2029,7 +1904,6 @@ Le montant total de fonds de concours et attributions de produits en crédit de 
 [^57]: 57 Voir les développements relatifs à la mission Écologie, développement et aménagement durables dans le chapitre sur la soutenabilité du budget de l’État.
 
 <!-- p. 83 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 2
 
@@ -2049,7 +1923,6 @@ Enfin, les dépenses fiscales restent encore mal articulées avec les politiques
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Un montant des dépenses fiscales hors CICE en 2014 sensiblement revu à la hausse dans le projet de loi de finances pour 2015
 
@@ -2066,7 +1939,6 @@ Source : PLF 2014 et 2015
 [^59]: 59 Ce coût de 6,5 Md€ pour le CICE en 2014, présenté dans l’annexe Voies et moyens du PLF 2015, est une estimation réalisée en cours d’année 2014. Le coût effectivement constaté en exécution, qui est mentionné dans les développements sur les recettes fiscales, est de 6,4 Md€.
 
 <!-- p. 85 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 85
 
@@ -2096,7 +1968,6 @@ Cette évaluation reposait sur d’importantes mesures de réduction du coût de
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le montant des dépenses fiscales en 2014 a ensuite été sensiblement accru (+1,18 Md€) par des mesures nouvelles prises au cours des débats parlementaires de l’automne 2013, sur la loi de finances 2014 et la loi de finances rectificative de fin d’année 2013. Les augmentations comportaient notamment le maintien de la réduction d’impôt pour frais de scolarité dont le PLF proposait la suppression (0,44 Md€) et plusieurs révisions des taux réduits de TVA (0,84 Md€).
 
@@ -2117,7 +1988,6 @@ Selon les dispositifs, des corrections à la hausse ou à la baisse peuvent êtr
 [^61]: 61 Dans sa note d’analyse de l’exécution budgétaire 2014 sur les dépenses fiscales, la Cour formule une recommandation demandant à l’administration de publier systématiquement ce chiffrage. Une même recommandation a été formulée par la Cour dans sa note d’analyse de l’exécution budgétaire de la mission Économie.
 
 <!-- p. 87 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 87
 
@@ -2143,7 +2013,6 @@ L’article 14 de la LPFP imposait, à compter de 2013, un plafond de 70,8 Md€
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le suivi du respect du plafond de la LPFP pour 2012-2017 a été présenté dans l’exposé des motifs de l’article 1er des projets de lois de finances pour 2014 et 2015.
 
@@ -2164,7 +2033,6 @@ Par ailleurs, l’administration dénombre 15 dépenses fiscales dont une évalu
 [^63]: 63 L’instauration d’un taux majoré de CICE a fait l’objet d’une évaluation préalable dans le PLF pour 2015. La mise en œuvre du CICE lui-même a été évaluée par le comité de suivi du CICE (France stratégie) dans un rapport publié en septembre 2014.
 
 <!-- p. 89 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 89
 
@@ -2192,7 +2060,6 @@ Cet article prescrivait également la transmission par le Gouvernement au Parlem
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutefois, les évaluations de dépenses fiscales qui figurent dans la loi de règlement de l’année n sont identiques à celles qui ont été présentées à la fin de l’année précédente dans le PLF pour l’année n+1 : elles ne présentent donc aucune valeur ajoutée par rapport aux informations publiées huit mois auparavant.
 
@@ -2213,7 +2080,6 @@ Il était demandé aux ministres de fournir des évaluations de dépenses fiscal
 [^66]: 66 L’article 26 de la loi organique du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques a étendu aux dépenses fiscales le contenu de cette annexe initialement consacrée uniquement aux recettes du budget général (article 54 de la LOLF).
 
 <!-- p. 91 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 91
 
@@ -2229,7 +2095,6 @@ Enfin, la liste des dépenses fiscales comporte des dispositifs parfois très an
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Une articulation des dépenses fiscales avec les
 
@@ -2244,7 +2109,6 @@ Par ailleurs, dans le chapitre du rapport public annuel de 2014 consacré aux d�
 [^69]: 69 Cour des comptes, Rapport d’évaluation, Le développement des services à la personne et le maintien à domicile des personnes âgées en perte d’autonomie. Juillet 2014, 190 p., disponible sur www.ccomptes.fr 70 Anciennement direction générale de la compétitivité, de l'industrie et des services (DGCIS). 71 Cour des comptes, Rapport public annuel 2014, Tom I. La fiscalité liée au handicap : un empilement de mesures sans cohérence, p. 291-335. La Documentation française, janvier 2014, 480 p., disponible sur www.ccomptes.fr 72 Par exemple, la déduction des avantages en nature consentis à des personnes âgées de plus de 75 ans, ou encore l’exonération du pécule de départ à la retraite des commerçants ou artisans de condition modeste. 73 Par exemple, l’abattement forfaitaire en faveur des personnes âgées ou invalides de condition modeste ou encore l’abattement de 10 % sur le montant des pensions (y compris les retraites et les pensions alimentaires), dont le coût estimé atteint 3,1 Md€ et représente à lui seul un tiers des dépenses fiscales du programme.
 
 <!-- p. 93 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 93
 
@@ -2260,7 +2124,6 @@ Tous ces constats ne sont pas nouveaux. Dans son rapport sur Le budget de l’É
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 __________ CONCL USION E T R E COMMANDAT IONS _________
 
@@ -2275,7 +2138,6 @@ Les recettes non fiscales de l’État, de 13,9 Md€ en 2014, sont légèrement
 Le montant des dépenses fiscales en 2014 est estimé à 78,87 Md€ dans le PLF pour 2015, évaluation inférieure de 1,14 Md€ à celle qui était présentée un an plus tôt dans le PLF pour 2014. Cette révision à la baisse tient uniquement au CICE dont le coût a été très inférieur à ce qui était attendu. Hors CICE, l’estimation des dépenses fiscales en 2014 a été revue à la hausse de 2,1 Md€.
 
 <!-- p. 95 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DE L’ETAT EN 2014 95
 
@@ -2294,7 +2156,6 @@ Recommandation n° 5 : procéder à l’évaluation exhaustive des dépenses fis
 Recommandation n° 6 : compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent (recommandation reconduite).
 
 <!-- p. 97 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # TROISIEME PARTIE
 
@@ -2309,7 +2170,6 @@ CHAPITRE I : LA MAÎTRISE DE LA DÉPENSE
 CHAPITRE II : L’ANALYSE DE LA DÉPENSE
 
 <!-- p. 99 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 1
 
@@ -2327,7 +2187,6 @@ Par rapport à la LFI pour 2014, l’exécution des dépenses du budget généra
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### A - Des dépenses du budget général moins élevées notamment grâce à des taux d’intérêt et d’inflation
 
@@ -2335,10 +2194,8 @@ Par rapport à la LFI pour 2014, l’exécution des dépenses du budget généra
 
 La baisse des dépenses du budget général de 6,34 Md€ par rapport à la LFI est imputable aux deux tiers (4,03 Md€) à la moindre charge de la dette et à la moindre contribution au CAS Pensions.
 
-###### Tableau n° 27 : l’exécution des dépenses nettes du budget général
-
 <!-- tableau id=p100-t290 pages=100 -->
-Tableau n° 27 : l’exécution des dépenses nettes du budget général
+- **Titre** : Tableau n° 27 : l’exécution des dépenses nettes du budget général
 
 | En Md€ | LFI 2014 | Exéc. 2014 | LFI - Exéc.2014 |
 | --- | --- | --- | --- |
@@ -2346,9 +2203,9 @@ Tableau n° 27 : l’exécution des dépenses nettes du budget général
 | dont charge de la dette | 46,65 | 43,16 | -3,49 |
 | dont contribution au CAS Pensions | 45,44 | 44,90 | -0,54 |
 | Dépenses du budget général hors charge de la dette et pensions | 217,13 | 214,82 | -2,31 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La moindre charge de la dette a permis l’annulation de crédits sur le programme 117 – Charge de la dette et de trésorerie de l’État lors des deux lois de finances rectificatives, de 1,8 Md€ en LFR 1 puis de 1,6 Md€ en LFR 2. Même si la contribution au CAS Pensions a continué d’augmenter de près de 1 Md€ entre 2013 et 2014, l’exécution de 2014 est en retrait de 0,54 Md€ par rapport à la LFI grâce, notamment, aux moindres charges d’indexation des pensions (-136 M€).
 
@@ -2356,10 +2213,8 @@ Les deux lois de finances rectificatives de 2014 ont procédé, au total, à 4,3
 
 ###### Tableau n° 28 : ouvertures et annulations de crédits (hors PIA)
 
-###### en 2014
-
 <!-- tableau id=p100-t546 pages=100 -->
-en 2014
+- **Titre** : en 2014
 
 | En M€ | LFR 1 | LFR 2 | Total LFR | Décrets d’avance |
 | --- | --- | --- | --- | --- |
@@ -2368,12 +2223,11 @@ en 2014
 | dont budget général | 1 618 | 571 | 2 189 |  |
 | Ouverture de crédits hors PIA | -18 | -1 269 | -1 287 | -1 325 |
 | Annulations nettes des ouvertures de crédits | 3 400 | 902 | 4 302 | 0 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source: Cour des comptes
-
 <!-- p. 101 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 101
 
@@ -2391,10 +2245,8 @@ De moindres dépenses substantielles peuvent être constatées sur les comptes s
 
 ###### Tableau n° 29 : soldes des comptes spéciaux à la fin de 2014
 
-###### (hors PIA 2)
-
 <!-- tableau id=p101-t480 pages=101 -->
-(hors PIA 2)
+- **Titre** : (hors PIA 2)
 
 | En M€ | LFI 2014 | Exécution 2014 | Exécution / LFI 2014 |
 | --- | --- | --- | --- |
@@ -2413,7 +2265,6 @@ Le solde d’exécution de deux comptes de concours financiers (CCF) suffit à e
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 -le CCF Prêts à des États étrangers dont le solde d’exécution est amélioré de 760 M€ en raison du retard pris dans la restructuration de dettes publiques en faveur de plusieurs pays (Soudan, Zimbabwé).
 
@@ -2438,16 +2289,13 @@ Ce plafond a été construit à partir de celui de la norme « 0 valeur » reten
 En raison des économies supplémentaires, prévues par le pacte pour la croissance, la compétitivité et l'emploi pour 10 Md€ sur la dépense publique, dont « une partie pourra porter sur l’État », le plafond de la norme en valeur a ensuite été réduit de 1,7 Md€ et fixé en conséquence à 278,46 Md€.
 
 <!-- p. 103 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 103
 
 ###### Tableau n° 30 : détermination du plafond de la norme « 0 valeur »
 
-###### (en Md€)
-
 <!-- tableau id=p103-t204 pages=103 -->
-(en Md€)
+- **Titre** : (en Md€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2458,9 +2306,9 @@ LES DEPENSES DE L’ETAT EN 2014 103
 |  | Plafond de la norme « 0 valeur » prévu initialement pour 2014 | 278,46 |
 | Durcissement de la norme en LFR du 8 août 2014 |  | -1,60 |
 |  | Plafond de la norme révisée pour 2014 | 276,86 |
-<!-- /tableau -->
 
-Source: Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ainsi calculée, la norme « 0 valeur » en LFI ne se situait qu’à un niveau légèrement inférieur (-0,3 Md€) à l’exécution de 2012 au format 2014.
 
@@ -2480,14 +2328,11 @@ Sur le champ de la norme « 0 valeur », l’exécution s’est élevée à 276,
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 31 : exécution 2014 sur le périmètre des normes de
 
-###### dépenses
-
 <!-- tableau id=p104-t203 pages=104 -->
-dépenses
+- **Titre** : dépenses
 
 | En Md€ | LFI 2013 (format 2014) | Exéc. 2013 (format 2014) | Norme 2014 durcie | Exéc. 2014 | Écart à la norme 2014 | Écart à l'exéc. 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2499,9 +2344,9 @@ dépenses
 | Charge de la dette | 46,90 | 44,89 | 46,65 | 43,16 | -3,49 | -1,73 |
 | Contribution au CAS Pensions | 45,18 | 43,88 | 45,44 | 44,90 | -0,54 | \+1,02 |
 | Norme "0 volume" | 373,06 | 368,76 | 368,96 | 364,80 | -4,15 | -3,97 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 ### B - Les facteurs ayant facilité le respect des normes
 
@@ -2518,7 +2363,6 @@ investissements d’avenir
 Les PIA sont constitués de dotations consommables et de dotations non consommables, toutes déposées sur un compte du Trésor. Seuls les versements aux opérateurs gestionnaires correspondant aux intérêts sur les dotations non consommables sont comptabilisés dans la norme de dépense « 0 volume » (0,69 Md€ en 2014) mais non dans la norme « 0 valeur ».
 
 <!-- p. 105 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 105
 
@@ -2540,7 +2384,6 @@ La Cour recommande en effet depuis plusieurs années que les remboursements et d
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dès lors que les remboursements et dégrèvements d’impôts locaux seraient traités en dépenses, il serait logique de les inclure dans le champ de la norme « 0 valeur ». Cette inclusion s’inscrirait dans la démarche de maîtrise des contributions de l’État aux collectivités territoriales : le périmètre « 0 valeur » inclut déjà les dotations budgétaires de la mission Relations avec les collectivités territoriales et les prélèvements sur recettes au profit des collectivités territoriales.
 
@@ -2557,7 +2400,6 @@ Les dépenses exécutées à partir des comptes d’affectation spéciale (CAS) 
 [^76]: 76 Les remboursements et dégrèvements d’impôts locaux ont été de 11 502 M€ en 2014 contre 11 645 M€ en 2013.
 
 <!-- p. 107 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 107
 
@@ -2583,7 +2425,6 @@ Les changements de périmètre aident au respect de la norme lorsqu’ils ne son
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Financement national du développement et de la modernisation de l’apprentissage a participé à ce financement à hauteur de 50 M€, réduisant d’autant la dépense dans le périmètre de la norme.
 
@@ -2593,10 +2434,8 @@ L’inscription contestable en dépenses du CAS Participations financières de l
 
 ###### Tableau n° 32 : exemples d’opérations ayant facilité le respect de la
 
-###### norme de dépense (en M€)
-
 <!-- tableau id=p108-t475 pages=108 -->
-norme de dépense (en M€)
+- **Titre** : norme de dépense (en M€)
 
 |  |  |
 | --- | --- |
@@ -2605,16 +2444,15 @@ norme de dépense (en M€)
 | Rétablissement de crédits sur le CAS Immobilier | 125 |
 | CAS Participations financières de l'État | 80 |
 | Total | 445 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces quelques opérations ont réduit artificiellement la dépense sous norme de 445 M€, soit un montant supérieur à l’écart d’exécution pour 2014 (120 M€).
 
 Outre la définition étroite du champ de la norme « 0 valeur » qui exclut des montants importants de charges de l’État - versements effectués au profit des investissements d’avenir (+2 Md€) et remboursements et dégrèvements d’impôts locaux (-413 M€) - certaines dépenses ont été repoussées à 2015, tels des versements de l’État à la sécurité sociale, ce qui a conduit à l’augmentation de la dette de l’État à l’égard de la sécurité sociale (+119 M€), ou des reports de charges sur 2015 résultant de la régulation infra-annuelle de la dépense (infra,
 
 <!-- p. 109 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 109
 
@@ -2644,14 +2482,11 @@ Les montants mis en réserve en début d’année se sont élevés à 8,01 Md€
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \2013. À cette réserve initiale se sont ajoutés des « surgels », pour 1,41 Md€ en AE et 1,79 Md€ en CP, effectués en mai en prévision des annulations de crédits prévues dans le premier projet de loi de finances rectificative, puis en fin de gestion.
 
-###### Tableau n° 33 : mise en réserve des crédits en 2014
-
 <!-- tableau id=p110-t246 pages=110 -->
-Tableau n° 33 : mise en réserve des crédits en 2014
+- **Titre** : Tableau n° 33 : mise en réserve des crédits en 2014
 
 | En M€ | Titre 2 › AE=CP | Hors titre 2 › AE | Hors titre 2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2660,9 +2495,9 @@ Tableau n° 33 : mise en réserve des crédits en 2014
 | Annulations sur réserve en LFR 1 | 36 | 1 437 | 1 564 | 1 473 | 1 600 |
 | Dégels | 288 | 5 699 | 5 414 | 5 987 | 5 702 |
 | Réserve résiduelle | 275 | 1 683 | 1 721 | 1 958 | 1 996 |
-<!-- /tableau -->
 
-Source : Cour des comptes et données direction du budget.
+- **Source** : Cour des comptes et données direction du budget.
+<!-- /tableau -->
 
 La gestion de la réserve de précaution a présenté quelques modalités contestables.
 
@@ -2681,7 +2516,6 @@ Concernant les opérateurs de l’État, le montant des subventions qui leur son
 [^78]: 78 Circulaire du 14 janvier 2013 relative aux règles pour une gestion responsable des dépenses publiques.
 
 <!-- p. 111 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 111
 
@@ -2707,7 +2541,6 @@ Quelques dépassements importants sur le budget général ont nécessité de nom
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les ouvertures et annulations de crédits sont concentrées sur les missions Défense, Recherche et enseignement supérieur et Travail et Emploi.
 
@@ -2720,7 +2553,6 @@ D’autres missions sont « créditrices nettes » et contribuent au schéma de 
 La régulation de la dépense en cours d’année a été particulièrement mobilisée en 2014, les crédits mis en réserve et les redéploiements de crédits ayant atteint des montants inégalés, tout au moins depuis 2009. Si ce pilotage s’est révélé efficace à court terme, il ne peut être considéré comme un outil pérenne et dénué de risques pour l’avenir.
 
 <!-- p. 113 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 113
 
@@ -2764,7 +2596,6 @@ Les économies de constatation sur la charge de la dette représentent 3,4 Md€
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 15 : analyse des annulations de crédits
 
@@ -2804,19 +2635,17 @@ Les redéploiements de crédits du PIA ont représenté 0,81 Md€ d’annulatio
 
 Les annulations qui, in fine, ne correspondent pas à ces économies de constatation s’élèvent à 3,52 Md€ en 2014, dont 3,20 Md€ (soit 42 % du total) de crédits mis en réserve.
 
-###### Tableau n° 34 : crédits mis en réserve et annulés depuis 2011
-
 <!-- tableau id=p114-t456 pages=114 -->
-Tableau n° 34 : crédits mis en réserve et annulés depuis 2011
+- **Titre** : Tableau n° 34 : crédits mis en réserve et annulés depuis 2011
 
 | En Md€ | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | CP mis en réserve, y compris surgels | 5,59 | 8,32 | 8,53 | 9,30 |
 | CP annulés | 1,21 | 2,74 | 3,15 | 3,20 |
 | Part des CP annulés sur CP mis en réserve (y compris surgels) | 22 % | 33 % | 37 % | 34 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Comme le montre le tableau ci-dessus, depuis 2011, en dépit de la hausse constante des montants mis en réserve, les crédits de paiement annulés sur la réserve de précaution représentent au mieux un tiers du total.
 
@@ -2827,7 +2656,6 @@ b) Des mesures d’économies structurelles difficilement identifiables
 Même si la notion d’économies structurelles n’est pas définie précisément, il est possible de les identifier par les leviers qu’elles
 
 <!-- p. 115 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 115
 
@@ -2851,7 +2679,6 @@ Ainsi, la réduction des dépenses de fonctionnement des ministères économique
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 budget de la Douane (mission Gestion des finances publiques et des ressources humaines), des économies rendues possibles par la suppression de cette taxe en 201482. Pour le CAS Pensions, aucun gain de productivité n’est prévu pour l’indicateur du coût de gestion des pensions par ressortissant, en dépit de la réforme destinée à rationaliser leur gestion, engagée par le SRE depuis 2010.
 
@@ -2874,7 +2701,6 @@ Les reports de CP de 2014 sur 2015 s’élèvent à 2,35 Md€, soit le montant 
 [^82]: 82 Les emplois économisés à la suite de la suppression des taxes sur les spectacles et les appareils automatiques ne sont pas non plus documentés dans le budget 2015. 83 Article 58 de la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015.
 
 <!-- p. 117 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 117
 
@@ -2930,7 +2756,6 @@ Les conférences de fin de gestion 2014 ont fortement encadré la dépense, aucu
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Les reports de charges sur l’avenir : de nouveaux décalages de
 
@@ -2940,10 +2765,8 @@ paiement
 
 ###### Tableau n° 35 : nouveaux exemples de dettes de l’État constituées
 
-###### en 2014
-
 <!-- tableau id=p118-t319 pages=118 -->
-en 2014
+- **Titre** : en 2014
 
 |  | Mission | Montant |  | Créditeur |  | Objet |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2951,9 +2774,9 @@ en 2014
 | › Engagements financiers de l’État |  | 50,5 M€ | Crédit foncier de France |  | Engagement financier |  |
 | › Économie |  | 50,0 M€ | La Poste SA |  | Engagement contractuel |  |
 | › Gestion des finances publiques et des ressources humaines |  | 22,4 M€ | Caisse des dépôts et consignations |  | Régime d’allocation viagère des débitants de tabac |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces dettes contractées au-delà de la gestion 2014 constituent des situations nouvelles qui n’étaient pas identifiées l’année dernière. S’il n’est pas possible de les quantifier avec exactitude, ces cas inédits de reports de dette accréditent l’existence de points de fuite de la dépense publique par rapport au cadre annuel.
 
@@ -2964,7 +2787,6 @@ Ces décalages sont parfois susceptibles de remettre en cause des calendriers d�
 L’instauration d’une cible ministérielle de dépenses de fin de gestion a permis de contraindre la dépense en 2014 à un double prix : des reports de crédits et des reports de charges substantiels sur 2015 et au-delà.
 
 <!-- p. 119 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 119
 
@@ -2973,7 +2795,6 @@ Cette cible présente, de surcroît, une assiette étroite et n’aborde la maî
 Les normes de dépenses « 0 valeur » et « 0 volume », outils indispensables de la maîtrise de la dépense, présentent la même lacune : si les plafonds des impôts et taxes affectées sont compris dans leur champ, les décaissements au titre des PIA comme les dépenses fiscales en sont exclus, même si ces dernières font elles-mêmes l’objet d’un plafond. Ainsi, le recours à telle ou telle modalité d’intervention permet à l’État de piloter le niveau de sa dépense normée et, dans une certaine mesure, celui de son solde budgétaire.
 
 <!-- p. 121 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 2
 
@@ -2995,7 +2816,6 @@ La répartition par titre des dépenses nettes du budget général de l’État 
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 18 : dépenses nettes du budget général par titre
 
@@ -3017,10 +2837,8 @@ Source : Cour des comptes
 
 Si la charge de la dette diminue de 1,7 Md€ par rapport à 2013, les dépenses de personnel ont augmenté de 1,2 Md€ et les dépenses d’intervention de 0,5 Md€.
 
-###### Tableau n° 36 : exécution des dépenses du budget général par titre
-
 <!-- tableau id=p122-t448 pages=122 -->
-Tableau n° 36 : exécution des dépenses du budget général par titre
+- **Titre** : Tableau n° 36 : exécution des dépenses du budget général par titre
 
 | En CP | 2013 › En Md€ | 2013 › En % | 2014 › En Md€ | 2014 › En % | 2014 hors PIA 2 › En Md€ | 2014 hors PIA 2 › En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3032,12 +2850,11 @@ Tableau n° 36 : exécution des dépenses du budget général par titre
 | Titre 6 : dépenses d'intervention | 65,7 | 22,6 % | 69,6 | 23,2 % | 66,2 | 22,9 % |
 | Titre 7 : dépenses d'opérations financières | 1,5 | 0,5 % | 4,5 | 1,5 % | 0,8 | 0,3 % |
 | Total (hors dépenses exceptionnelles) | 290,5 | 100 % | 299,6 | 100 % | 288,7 | 100 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 123 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 123
 
@@ -3045,19 +2862,17 @@ Les dépenses de fonctionnement (titre 3), hors dépenses exceptionnelles au tit
 
 ###### Tableau n° 37 : dépenses de fonctionnement (hors dépenses
 
-###### exceptionnelles)
-
 <!-- tableau id=p123-t233 pages=123 -->
-exceptionnelles)
+- **Titre** : exceptionnelles)
 
 | En Md€ | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 3 | 45,32 | 44,51 | 47,90 | 47,87 | 47,94 | 47,58 |
 | › Catégorie 31 | 20,53 | 20,73 | 21,80 | 21,73 | 21,95 | 21,69 |
 | › Catégorie 32 | 24,79 | 23,78 | 26,10 | 26,14 | 25,99 | 25,89 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir d’extractions Farandole
+- **Source** : Cour des comptes à partir d’extractions Farandole
+<!-- /tableau -->
 
 Les dépenses de fonctionnement de catégorie 3184, qui avaient augmenté en 2013, sont stabilisées en crédits de paiement, même si les autorisations d’engagement ont continué à croître en 2014. Sur les programmes de la mission Défense, qui représentent plus de la moitié des crédits de fonctionnement, les dépenses de catégorie 31 ont augmenté de 2,1 % en AE et 0,3 % en CP en 2014.
 
@@ -3075,20 +2890,17 @@ Après plusieurs années de baisse, amorcée en 2009, les dépenses d’interven
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 38 : dépenses d’intervention (hors PIA)
 
 <!-- tableau id=p124-t191 pages=124 -->
-Tableau n° 38 : dépenses d’intervention (hors PIA)
+- **Titre** : Tableau n° 38 : dépenses d’intervention (hors PIA)
 
 | En Md€ | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | Dépenses d’intervention en CP | 66,15 | 65,71 | 66,21 |
 | Évolution annuelle en % | -2,6 % | -0,7 % | \+0,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses d’intervention financent de nombreux dispositifs au profit des ménages et des entreprises mais sont concentrées sur quelques programmes retracés dans le tableau de l’annexe 7. Les crédits de trois missions ont plus particulièrement augmenté.
 
@@ -3101,7 +2913,6 @@ Les crédits d’intervention de la mission Enseignement scolaire, ont crû de 7
 La dynamique des crédits d'intervention dissimule des mouvements de sens contraire qui soulignent la grande hétérogénéité des dispositifs.
 
 <!-- p. 125 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 125
 
@@ -3131,25 +2942,22 @@ Les crédits sont ouverts en loi de finances sur des programmes budgétaires sp�
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La totalité des dotations étant déléguée dès la première année aux opérateurs gestionnaires, le montant de chacun des deux PIA a pesé intégralement sur le solde budgétaire de l’État l’année de lancement du projet, même si les décaissements effectifs doivent s’étaler sur 10 ans, au fur et à mesure de la mise en œuvre des projets.
 
 Ainsi, le déficit budgétaire de l’État a atteint le montant record de 148,8 Md€ en 2010, dont 35 Md€ pour le PIA 1, et en 2014, il s’est élevé à 85,6 Md€, dont 12 Md€ pour le PIA 2, alors que les décaissements sont lents : fin 2014, 37 % des crédits disponibles du PIA 1 et 17 % du PIA 2 étaient décaissés au profit des bénéficiaires finaux.
 
-###### Tableau n° 39 : décaissements annuels au titre des PIA depuis 2010
-
 <!-- tableau id=p126-t372 pages=126 -->
-Tableau n° 39 : décaissements annuels au titre des PIA depuis 2010
+- **Titre** : Tableau n° 39 : décaissements annuels au titre des PIA depuis 2010
 
 | M€ | 2010 | 2011 | 2012 | 2013 | 2014 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | PIA1 | 718 | 1 441 | 2 390 | 2 008 | 2 322 | 8 880 |
 | PIA2 |  |  |  |  | 1 680 | 1 680 |
 | Total | 718 | 1 441 | 2 390 | 2 008 | 4 002 | 10 560 |
-<!-- /tableau -->
 
-Source : tableau de bord du CGI du 15 janvier 2015.
+- **Source** : tableau de bord du CGI du 15 janvier 2015.
+<!-- /tableau -->
 
 Les crédits des PIA, qui font l’objet d’une obligation de dépôt sur le compte du Trésor, se décomposent :
 
@@ -3162,7 +2970,6 @@ Les intérêts des dotations non consommables sont, en pratique, comparables à 
 [^87]: 87 Les décaissements correspondants sont retracés sur le programme 117 - Charge de la dette et trésorerie de l’État de la mission Engagements financiers de l’État.
 
 <!-- p. 127 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 127
 
@@ -3188,7 +2995,6 @@ Les crédits du PIA ont pallié l’insuffisance des dotations budgétaires en f
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En 2014, certaines actions financées par les dotations des PIA ne correspondent pas à des investissements d’avenir et auraient dû être financées à partir de crédits budgétaires : leur prise en charge par des crédits du PIA peut s’analyser comme une débudgétisation89. La LFI pour 2014 a ainsi prévu de tels financements :
 
@@ -3203,7 +3009,6 @@ En 2014, certaines actions financées par les dotations des PIA ne correspondent
 [^89]: 89 Par exemple, un redéploiement de 13 M€ vers l’action Équipements d’excellence (décision du Premier ministre du 31 mars 2014) permet de financer une opération de jouvence du navire Marion Dufresne, de la flotte océanographique, qui aurait dû être portée par la mission Recherche et enseignement supérieur. 90 Les investissements de la mission Défense (7,91 Md€ de crédits de titre 5 en 2014) portent principalement sur le programme 146 – Équipement des forces, qui représente 87 % des AE et 83 % des CP de la mission. Les engagements ont augmenté de 30 % en 2014 sur ce programme en raison de la mise en œuvre de la loi de programmation militaire.
 
 <!-- p. 129 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 129
 
@@ -3229,7 +3034,6 @@ Enfin, les crédits du PIA peuvent se substituer à des crédits du budget de l�
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FranceAgrimer afin de compenser une baisse des crédits budgétaires alloués à l’opérateur.
 
@@ -3258,7 +3062,6 @@ a) Après une période de stabilité, la masse salariale a augmenté de
 En 2014, les dépenses du titre 2 se sont élevées à 120,77 Md€, après 119,60 Md€ en 2013, soit une augmentation de 1 %. Cette hausse est principalement portée par le dynamisme des cotisations au compte d’affectation spéciale (CAS) Pensions (39,62 Md€, soit +2,5 %). Hors
 
 <!-- p. 131 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 131
 
@@ -3314,7 +3117,6 @@ Grâce au léger recul de la masse salariale enregistré en 2013 à périmètre 
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) La fin des économies liées à la baisse des effectifs
 
@@ -3369,7 +3171,6 @@ Source : données de la direction du budget, calculs Cour des comptes. Évolutio
 [^94]: 94 En 2013, elles avaient bénéficié de l’effet de l’extension en année pleine des suppressions de poste de 2012 (les effectifs au 1er janvier 2013 étaient inférieurs à ceux constatés au 1er janvier 2012). 95 L’objectif de masse salariale étant fixé en valeur, il est pourtant moins contraignant lorsque l’inflation est basse, ainsi que cela a été le cas en 2014.
 
 <!-- p. 133 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 133
 
@@ -3385,7 +3186,6 @@ La programmation du budget triennal 2015-2017 s’appuie sur la baisse de certai
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Comme en 2013, l’exécution de 2014 est conforme à la LFI hors mission Défense
 
@@ -3400,16 +3200,13 @@ Dans le respect de l’objectif global de stabilisation des effectifs sur le qui
 [^97]: 97 L’ETPT (équivalent temps plein travaillé) est l’unité de décompte des plafonds d’emplois. Il permet d’agréger les agents dont les régimes de travail dans l’année sont différents à la fois pour la quotité de travail et la période d’activité. L’ETP (équivalent temps plein), unité de décompte des schémas d’emplois, ne tient en revanche pas compte de la période d’activité. 98 Cette baisse s’explique pour 1 410 ETPT par l’effet des suppressions nettes d’emplois (l’impact limité du schéma d’emploi sur les plafonds d’emploi résulte de recrutements tardifs, notamment en septembre à l’éducation nationale), pour 4 505 ETPT par des transferts de personnels (notamment au ministère de l’écologie), et pour 2 582 ETPT par un ajustement technique du plafond. 99 Il s’agit ici du schéma d’emploi des ministères, qui n’inclut pas celui des opérateurs (+1 771 ETP).
 
 <!-- p. 135 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 135
 
 ###### Tableau n° 40 : exemples d’écarts entre prévision et exécution des
 
-###### schémas d’emplois
-
 <!-- tableau id=p135-t203 pages=135 -->
-schémas d’emplois
+- **Titre** : schémas d’emplois
 
 | Exemples de mission* | + | Schémas d’emplois › LFI | Schémas d’emplois › Exécution | Schémas d’emplois › Écart |
 | --- | --- | --- | --- | --- |
@@ -3419,9 +3216,9 @@ schémas d’emplois
 |  | Défense | -7 451 | -7 672 | -221 |
 | › « prioritaires » | Gestion des ressources humaines et des finances publiques | -2 424 | -2 532 | -108 |
 |  | Écologie, développement et aménagement durables | -1 219 | -1 259 | -40 |
-<!-- /tableau -->
 
-Source : Données issues des notes d’exécution budgétaire. Lecture : dans la colonne « Écart », un signe négatif signifie que le schéma d’emplois a été respecté.
+- **Source** : Données issues des notes d’exécution budgétaire. Lecture : dans la colonne « Écart », un signe négatif signifie que le schéma d’emplois a été respecté.
+<!-- /tableau -->
 
 * liste non exhaustive des missions affectées par des variations d’effectifs. La plupart des missions qui ne figurent pas dans ce tableau sont « non prioritaires » (c’est-à-dire ont vu leurs effectifs baisser en 2014).
 
@@ -3441,7 +3238,6 @@ Depuis 2009, les crédits de masse salariale ouverts en LFI ont été systémati
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Il s’explique principalement, comme en 2013, par les dépassements de crédits de la mission Défense, avec les difficultés liées au calculateur Louvois et le surcoût des OPEX. En 2014, l’écart à la prévision (264 M€) est néanmoins plus faible qu’en 2012 et 2013.
 
@@ -3460,7 +3256,6 @@ Les contributions de l’État employeur au CAS Pensions se sont élevées à 39
 [^101]: 101 Ces ouvertures de crédits ont été plus importantes que nécessaire. Aussi, 26 M€ de crédits de titre 2 du ministère de la défense ont été utilisés, par fongibilité asymétrique, pour financer d’autres dépenses. 102 Voir la note d’analyse de l’exécution budgétaire 2014 du CAS Pensions.
 
 <!-- p. 137 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 137
 
@@ -3512,7 +3307,6 @@ L’ajustement automatique des cotisations masque la question de la soutenabilit
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En outre, aucun gain de productivité n’est prévu pour l’indicateur du coût de gestion des pensions par ressortissant en dépit de la réforme engagée par le service des retraites de l’État (SRE) depuis 2010 afin de rationaliser la chaîne de gestion des pensions. Les travaux engagés, à la suite de la recommandation de la Cour, pour élaborer des indicateurs de comparaison de la productivité entre les régimes obligatoires de retraite de base ont été suspendus.
 
@@ -3530,22 +3324,19 @@ Les concours de l’État sont en augmentation de 722,8 M€, soit près de 3 % 
 
 ###### Tableau n° 41 : concours de l’État au titre des prestations sociales
 
-###### (en M€)
-
 <!-- tableau id=p138-t584 pages=138 -->
-(en M€)
+- **Titre** : (en M€)
 
 | En M€ | Exécution 2013 | LFI 2014 | LFR 1 | LFR 2 | Exécution 2014 | LFI 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dispositifs financés par l’État | 18 358 | 18 485 | -110 | 530 | 19 512 | 26 448 |
 | Subventions aux régimes spéciaux de retraite | 6 438 | 6 513 | -15 |  | 6 506 | 6 414 |
 | Concours de l’État au titre des prestations sociales | 24 796 | 24 998 | -125 | 530 | 25 518 | 32 862 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 139 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 139
 
@@ -3565,7 +3356,6 @@ En 2014, l’État a recouvré 56,1 Md€105 d’impôts et taxes affectés au f
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La clôture du compte de concours financier (CCF)
 
@@ -3592,7 +3382,6 @@ CNAMTS de 57,3 M€ au titre de l’AME (supra) ;
 [^107]: 107 7,85 % pour la branche maladie d’une part, et la compensation intégrale des exonérations sur les heures supplémentaires (0,34 %) et de l'exonération de cotisations sociales sur les services à la personne (0,14 %) d’autre part. 108 Les dispositions de l’article 53 de la LFI pour 2013 prévoient une régularisation à l’euro près une fois que sont connus les coûts définitifs des exonérations sur les heures supplémentaires et sur les services à la personne. 109 Dont 118,7 M€ pour le régime général et 249 M€ pour les autres régimes (dont une dette de l’État de 196,6 M€ à l’égard de la CCMSA).
 
 <!-- p. 141 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 141
 
@@ -3614,7 +3403,6 @@ Depuis l’apurement en 2010 des dettes de l’État à l’égard de la sécuri
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La dette de l’État de 368 M€ à l’égard de la sécurité sociale constitue un report supplémentaire de charges sur 2015.
 
@@ -3639,7 +3427,6 @@ L’État contribue au financement des dépenses obligatoires de pensions des pr
 [^111]: 111 FNAL, FNSA et fonds de solidarité. 112 Voir la NEB pour 2014 de la mission Régimes sociaux et de retraite.
 
 <!-- p. 143 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 143
 
@@ -3657,7 +3444,6 @@ La mission englobe la plus grande part des crédits de subvention de l’État a
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La progression de ces dépenses résulte pour une large part des régimes spéciaux de retraite de la SNCF et de la RATP (plus de 60 % des dépenses de la mission) qui ont pourtant fait l’objet d’une réforme en 2008 en vue d’une harmonisation partielle de leurs règles avec celles applicables aux retraites de la fonction publique. Ces réformes devaient permettre de réduire le montant de la subvention versée par l’État au régime de la SNCF à partir de 2012 et au régime de la RATP à partir de 2019. La Cour avait néanmoins souligné, dans son rapport sur la sécurité sociale pour 2012114, la fragilité des hypothèses sur lesquelles reposaient ces projections.
 
@@ -3672,7 +3458,6 @@ Pour tous les régimes, la subvention de l’État s’est en moyenne accrue plu
 [^114]: 114 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale. Deuxième partie. Les réformes des régimes de retraite de la SNCF et de la RATP, p. 167-195. La Documentation française, septembre 2012, 608p., disponible sur www.ccomptes 115 +18 % pour la CNAV, pourtant concernée par les départs en retraite anticipée.
 
 <!-- p. 145 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 145
 
@@ -3708,7 +3493,6 @@ Par ailleurs, plusieurs opérateurs sont financés par l’affectation d’impô
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour a déjà relevé, dans ses derniers rapports sur l’exécution du budget de l’État, les lacunes du suivi budgétaire des opérateurs. Ce constat peut être réitéré à propos de la gestion 2014, tant sur les dépenses que sur les emplois sous plafond des opérateurs (A). En outre, le plafonnement de la fiscalité affectée aux opérateurs reste peu contraignant (B).
 
@@ -3737,7 +3521,6 @@ La LPFP 2012-2017 a prévu quatre objectifs quantifiés pour maîtriser les dép
 - le plafond des taxes affectées est abaissé d’au moins 265 M€ en 2014 par rapport à celui de la LFI pour 2012 et d’au moins 465 M€ à horizon 2015 ;
 
 <!-- p. 147 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 147
 
@@ -3759,12 +3542,9 @@ Les progrès modestes accomplis pour la production de données d’exécution ne
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 42 : le financement des opérateurs en 2014 (hors PIA)
 
 <!-- tableau id=p148-t194 pages=148 -->
-Tableau n° 42 : le financement des opérateurs en 2014 (hors PIA)
+- **Titre** : Tableau n° 42 : le financement des opérateurs en 2014 (hors PIA)
 
 | En Md€ (CP) | Exéc. 2011 | Exéc. 2012 | Exéc. 2013 | LFI 2014 | Exéc. 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -3772,9 +3552,9 @@ Tableau n° 42 : le financement des opérateurs en 2014 (hors PIA)
 | dont SCSP | 25,15 | 25,19 | 26,21 | 26,60 | 26,20 |
 | dont dotations en fonds propres | 0,27 | 0,97 | 0,70 | 0,69 | 0,51 |
 | dont crédits d’intervention | 9,62 | 13,24 | 13,30 | 14,33 | 14,49 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les crédits consommés en 2014 sont inférieurs de 0,42 Md€ aux crédits ouverts en LFI, notamment en raison d’une annulation de 0,22 Md€ en cours de gestion de crédits destinés à l’agence nationale pour la recherche, l’un des opérateurs gestionnaires des PIA.
 
@@ -3784,10 +3564,8 @@ La consolidation des dépenses exécutées des opérateurs n’est possible qu�
 
 ###### Tableau n° 43 : tableau de consolidation des budgets initiaux (BI) et
 
-###### comptes financiers (CF) des opérateurs (périmètre courant)
-
 <!-- tableau id=p148-t480 pages=148 -->
-comptes financiers (CF) des opérateurs (périmètre courant)
+- **Titre** : comptes financiers (CF) des opérateurs (périmètre courant)
 
 | En M€ | BI 2012 | CF 2012 | BI 2013 | CF 2013 | BI 2014 | CF 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3796,9 +3574,9 @@ comptes financiers (CF) des opérateurs (périmètre courant)
 | Intervention | 37 169 | 36 519 | 38 766 | 38 308 | 35 120 | 36 190 |
 | Investissement | 5 676 | 5 180 | 5 770 | 4 797 | 5 773 | 5 071 |
 | Total | 84 721 | 82 865 | 88 318 | 85 452 | 85 370 | 84 796 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’augmentation des crédits d’intervention est principalement due à la budgétisation initiale d’une augmentation du soutien aux contrats aidés (+1,1 Md€ en LFI pour 2014).
 
@@ -3807,7 +3585,6 @@ L’analyse à périmètre constant est disponible pour 23 opérateurs, qui repr
 [^118]: 118 En contrepartie, la taxe affectée au CNC a été déplafonnée en 2013.
 
 <!-- p. 149 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 149
 
@@ -3821,19 +3598,17 @@ Les rapports annuels de performances présentent les données d’exécution pou
 
 À périmètre courant, tous emplois confondus (effectifs sous plafond et hors plafond119), la progression des effectifs est de 22 708 ETP entre 2011 et 2014 (+5 %).
 
-###### Tableau n° 44 : les emplois des opérateurs
-
 <!-- tableau id=p149-t475 pages=149 -->
-Tableau n° 44 : les emplois des opérateurs
+- **Titre** : Tableau n° 44 : les emplois des opérateurs
 
 | Emplois (ETP) | Exécution 2011 | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Sous plafond (périmètre courant) | 355 506 | 362 662 | 370 487 | 391 874 | 371 957 |
 | Hors plafond (périmètre courant) | 46 686 | 49 446 | 51 379 | 51 938 | 52 943 |
 | Total (courant) | 402 192 | 412 792 | 421 792 | 443 812 | 424 900 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les effectifs sous plafond ont augmenté de 1 470 ETP par rapport à 2013. La création du Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (CEREMA) est à l’origine de 3 091 ETP supplémentaires : déduction faite de cette mesure, les emplois sous plafond sont en baisse de 1 621 ETP. En revanche, les emplois hors plafond des opérateurs ont augmenté de 1 564 ETP.
 
@@ -3841,7 +3616,6 @@ Les effectifs sous plafond ont augmenté de 1 470 ETP par rapport à 2013. La cr
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La LFI pour 2014 fixait un objectif de création de 2 000 nouveaux emplois sous plafond à Pôle emploi et 1 000 dans les universités et supprimait 1 229 emplois chez les autres opérateurs.
 
@@ -3849,19 +3623,17 @@ Le programme 150 - Formations supérieures et recherche universitaire, avec 183 
 
 L’objectif de stabilisation de la somme des emplois entre l’État et les opérateurs, porté par la LPFP 2012-2017, est jusqu’ici respecté grâce aux baisses d’effectifs de l’État.
 
-###### Tableau n° 45 : plafonds d’emplois de l’État et des opérateurs
-
 <!-- tableau id=p150-t372 pages=150 -->
-Tableau n° 45 : plafonds d’emplois de l’État et des opérateurs
+- **Titre** : Tableau n° 45 : plafonds d’emplois de l’État et des opérateurs
 
 | En ETP | Exéc. 2012 | Exéc.2013 | LFI 2014 | Exéc. 2014 | LFI 2015 |
 | --- | --- | --- | --- | --- | --- |
 | État (BG+BA) | 1 908 739 | 1 883 713 | 1 906 424 | 1 877 359 | 1 901 099 |
 | Opérateurs | 362 662 | 370 487 | 391 874 | 371 957 | 392 201 |
 | Total | 2 271 401 | 2 254 200 | 2 298 298 | 2 249 316 | 2 293 300 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Si l’objectif fixé par la LPFP est respecté, son caractère contraignant reste formel, comme en atteste la sous-exécution récurrente des emplois sous plafond des opérateurs (-21 387 ETP en 2014 par rapport à la LFI) et la hausse constante de leurs effectifs hors plafond (de 1 005 ETP en 2014 par rapport à la LFI et de 1 564 ETP par rapport à l’exécution 2013).
 
@@ -3872,23 +3644,20 @@ Si l’objectif fixé par la LPFP est respecté, son caractère contraignant res
 L’exécution provisoire de 2014 s’élève à 7,40 Md€, en forte baisse par rapport à l’exécution 2013 et aux prévisions de la LFI.
 
 <!-- p. 151 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 151
 
 ###### Tableau n° 46 : exécution des ressources fiscales affectées aux
 
-###### opérateurs
-
 <!-- tableau id=p151-t203 pages=151 -->
-opérateurs
+- **Titre** : opérateurs
 
 | En Md€ (CP) | Exéc. 2012 | Exéc. 2013 | LFI 2014 | Exéc. 2014 |
 | --- | --- | --- | --- | --- |
 | ITAF | 9,72 | 9,43 | 8,32 | 7,40120 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1 - Un plafonnement élargi mais toujours incomplet
 
@@ -3896,10 +3665,8 @@ Le plafonnement des impôts et taxes affectées (ITAF) vise à ajuster les resso
 
 ###### Tableau n° 47 : le dispositif de plafonnement des taxes affectées aux
 
-###### opérateurs
-
 <!-- tableau id=p151-t405 pages=151 -->
-opérateurs
+- **Titre** : opérateurs
 
 | 2012 | 2013 | 2014 | PLF 2015 |
 | --- | --- | --- | --- |
@@ -3916,7 +3683,6 @@ Les 60 dispositifs plafonnés en 2014 correspondent à un produit de 5,58 Md€,
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 22 : évolution du plafonnement de la fiscalité affectée
 
@@ -3958,38 +3724,33 @@ Source : Cour des comptes
 
 Les plafonds servent moins à contraindre la dépense des opérateurs qu’à réduire les éventuels effets d’aubaine liés à une hausse des recettes. Les plafonds fixés sont souvent proches des prévisions de recettes fiscales ; ils sont légèrement sous-exécutés en 2014 (16 M€).
 
-###### Tableau n° 48 : exécution des ITAF plafonnées
-
 <!-- tableau id=p152-t491 pages=152 -->
-Tableau n° 48 :  exécution des ITAF plafonnées
+- **Titre** : Tableau n° 48 :  exécution des ITAF plafonnées
 
 | En M€ | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | Plafond LFI | 3 013 | 5 206 | 5 577 |
 | Exécution | 3 014 | 5 122 | 5 561 |
 | Écart | \+ 1 | -84 | -16 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2014, l’abaissement des plafonds, s’il a respecté l’objectif de la LPFP 2012-2017 (74 M€), reste peu ambitieux au regard du produit fiscal total affecté aux opérateurs.
 
-###### Tableau n° 49 : évolution triennale des plafonds des taxes affectées
-
 <!-- tableau id=p152-t626 pages=152 -->
-Tableau n° 49 :  évolution triennale des plafonds des taxes affectées
+- **Titre** : Tableau n° 49 :  évolution triennale des plafonds des taxes affectées
 
 | En M€ | + | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 | LPFP | Cible de baisse des plafonds depuis 2012 | 191 | 265 | 465 |
 |  | Cible de baisse des plafonds d’une année sur l’autre | n.c | 74 | 200 |
 | LFI | Baisse votée des plafonds | n.c | 211 | 309 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 153 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 153
 
@@ -4036,7 +3797,6 @@ Le dispositif de plafonnement devrait être étendu de façon plus volontaire ca
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 _________ CONCL USION E T R E COMMANDAT IONS__________
 
@@ -4055,7 +3815,6 @@ Les dérogations aux principes budgétaires d’annualité, d’unité et d’un
 La détermination d’une cible ministérielle de dépense en fin de gestion a permis de contenir la dépense au prix toutefois de reports
 
 <!-- p. 155 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES DEPENSES DE L’ETAT EN 2014 155
 
@@ -4074,7 +3833,6 @@ Recommandation n° 8 : élargir le périmètre des normes de dépenses aux déca
 Recommandation n° 9 : produire des données consolidées relatives aux dotations budgétaires ainsi qu’aux plafonds et schémas d’emplois des opérateurs, en cours de gestion comme en exécution (recommandation nouvelle).
 
 <!-- p. 157 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # QUATRIEME PARTIE
 
@@ -4091,7 +3849,6 @@ La quatrième partie présente l’appréciation d’ensemble de la Cour sur l�
 -la démarche de performance : il s’agit d’apprécier les améliorations intervenues dans la mise en œuvre des dispositifs de prise en compte de la performance prévus par la LOLF.
 
 <!-- p. 158 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 158 COUR DES COMPTES
 
@@ -4104,7 +3861,6 @@ CHAPITRE II : LA SOUTENABILITÉ DU BUDGET DE L’ÉTAT
 CHAPITRE III : LA DÉMARCHE DE PERFORMANCE
 
 <!-- p. 159 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 1
 
@@ -4125,7 +3881,6 @@ Ce chapitre traite également du caractère partiel des informations données au
 La programmation insuffisante de certains crédits génère des tensions en cours et en fin de gestion, soit à l’échelle d’un programme, soit à celle d’une mission budgétaire. Si une amélioration sensible de la qualité de la budgétisation de certaines dépenses avait pu être notée en 2013 (bourses étudiantes, allocations aux adultes handicapés), la
 
 <!-- p. 160 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 160 COUR DES COMPTES
 
@@ -4178,7 +3933,6 @@ L’écart constaté en 2014 entre prévision et exécution est d’autant plus 
 La masse salariale, hors OPEX, de la mission Défense présente à nouveau un dépassement en 2014, avec une consommation de crédits supérieure de 131 M€ à la prévision en LFI augmentée des attributions de produits et des fonds de concours. Les dysfonctionnements liés au calculateur de solde Louvois ont produit
 
 <!-- p. 161 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 161
 
@@ -4195,7 +3949,6 @@ Comme les années précédentes, le ministère de l’agriculture et des affaire
 [^121]: 121 Voir le rapport sur les crédits du budget de l’État ouverts par décret d’avance, remis aux présidents des deux commissions chargées des finances des assemblées parlementaires le 2 décembre 2014. 122 Le programme 183 – Protection maladie a bénéficié d’une ouverture de crédits en LFR de fin d’année de 155,1 M€ afin de financer la dépense prévisionnelle d’AME de droit commun, estimée à 717 M€ contre 560 M€ en LFI 2014. 123 En l’absence de prise en compte du report de charges de 143,4 M€ au titre de 2013, la subvention d’équilibre versée par l’État pour le financement du RSA-part activité dans le cadre du programme 304 – Lutte contre la pauvreté a nécessité une ouverture de crédits en LFR de fin d’année (+373,8 M€ de CP), qui n’a pas couvert les besoins, générant, pour la 2ème année consécutive, un report de charges de 96,8 M€.
 
 <!-- p. 162 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 162 COUR DES COMPTES
 
@@ -4218,7 +3971,6 @@ Toutefois, le suivi de la consommation des crédits issus des fonds de concours 
 Par ailleurs, depuis 2013, le ministère chargé des finances a mis en place une procédure destinée à identifier les reports de crédits par fonds de concours et non plus au niveau du programme. La direction du budget, en lien avec les services gestionnaires et les CBCM, travaille à une meilleure utilisation de Chorus pour le suivi des dépenses exécutées sur fonds de concours. Les reports sur crédits de
 
 <!-- p. 163 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 163
 
@@ -4237,7 +3989,6 @@ Un constat identique peut être fait sur le fonds de concours versé par le Cent
 [^124]: 124 L’article 6 précise que « sauf stipulation contraire, un compte rendu de gestion est établi annuellement par l’ordonnateur intéressé. Il est adressé à la partie versante à la fin du mois suivant la fin de chaque exercice budgétaire ». 125 Cour des comptes, Rapport sur le budget de l’État en 2013, résultats et gestion. La Documentation française, mai 2014 266p., disponible sur www.ccomptes.fr
 
 <!-- p. 164 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 164 COUR DES COMPTES
 
@@ -4266,7 +4017,6 @@ Le cadre du plan pluriannuel de sauvegarde pour 2013-2015, mis en œuvre par l�
 [^126]: 126 Depuis l’exécution 2013, la Cour ne publie plus de note d’analyse sur ce compte.
 
 <!-- p. 165 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 165
 
@@ -4287,7 +4037,6 @@ D’autres irrégularités sont présentées par la Cour dans les notes d’anal
 Le financement des projets par les crédits du PIA prend des formes variées : subventions mais aussi fonds propres, dotations en fonds de garantie, avances remboursables, prêts. Les données sur les retours financiers (remboursement de prêts ou d’avances, redevances,
 
 <!-- p. 166 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 166 COUR DES COMPTES
 
@@ -4306,7 +4055,6 @@ Le Conseil constitutionnel subordonne cette procédure au fait que « sont satis
 Or, les documents budgétaires retraçant l’exécution de ces prélèvements129 ne distinguent pas ceux effectués au titre de l’année de ceux se rapportant à des exercices antérieurs. Les dépassements de crédit ouverts en loi de finances initiale ne sont pas explicités. Ces 127 Ce CCF comportait, en 2010, un programme 864 – Prêts aux petites et moyennes entreprises, qui portait le montant de 1 Md€ versé à OSEO pour le financement des contrats de développement dans le cadre du PIA 1, et, en 2014, un programme 866 – Prêts aux petites et moyennes entreprises, qui portait les 960 M€ versés à BPI Groupe et les 40 M€ versés à la CDC dans le cadre du PIA 2. Les remboursements des prêts devraient être inscrits en recettes : or, les programmes 864 et 866 ont été supprimés. 128 Décision n°2001-448 DC du 25 juillet 2001. 129 Notamment les annexes du rapport annuel de performances de la mission Relations avec les collectivités territoriales.
 
 <!-- p. 167 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 167
 
@@ -4327,7 +4075,6 @@ L’administration doit établir un suivi qui lui permette de satisfaire à cett
 Les statuts de Sogepa (ex-Société de gestion de participations aéronautiques), entité relevant du périmètre de l’APE et initialement vouée aux seules interventions de l’État dans le secteur aéronautique et de défense, ont été modifiés le 15 avril 2014. L’objectif était, d’une part, de permettre la prise de participation indirecte de l’État dans le capital de PSA Peugeot-Citroën et, d’autre part, de tenir compte du
 
 <!-- p. 168 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 168 COUR DES COMPTES
 
@@ -4340,7 +4087,6 @@ Si la modification des statuts de Sogepa n’est pas contraire à l’ordonnance
 [^130]: 130 Voir la note d’analyse de l’exécution budgétaire sur le CAS Participations financières de l’État.
 
 <!-- p. 169 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 2
 
@@ -4357,7 +4103,6 @@ Avant d’examiner les aspects relatifs aux dépenses, les risques relatifs aux 
 Plusieurs risques peuvent être identifiés en ce qui concerne les recettes de l’État en 2015 et au-delà. Il convient toutefois de rappeler que le montant des prélèvements sur recettes au profit de l’Union européenne devrait être réduit en 2015 par la prise en compte de
 
 <!-- p. 170 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 170 COUR DES COMPTES
 
@@ -4380,7 +4125,6 @@ Des incertitudes importantes entourent le coût budgétaire de ces contentieux e
 [^131]: 131 Un nouveau contentieux pourrait émerger en 2015. Dans une décision du 26 février 2015, la Cour de justice de l’Union européenne (CJUE) a indiqué que la France ne pouvait soumettre au paiement des prélèvements sociaux un contribuable affilié à un régime étranger de sécurité sociale. Cette situation concerne notamment les personnes affiliées à un régime de sécurité sociale dans le pays où elles travaillent, dont les revenus patrimoniaux de source française sont actuellement soumis à la CSG et à la CRDS. La décision de la CJUE répond à une question préjudicielle du Conseil d’État qui doit encore statuer définitivement au fond. S’il suit la décision de la CJUE, la France devra restituer aux contribuables qui en font la demande les sommes versées.
 
 <!-- p. 171 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 171
 
@@ -4401,7 +4145,6 @@ Ces mesures se traduisent par une diminution de 6,3 Md€ des recettes de la sé
 Cette deuxième opération ne constitue toutefois pas une ressource pérenne pour les organismes de sécurité sociale. Elle va temporairement procurer un surcroît de recettes, avec la superposition de l’ancien système (cotisations payées par les caisses de congés payés au moment où les salariés reçoivent leur indemnité) et du
 
 <!-- p. 172 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 172 COUR DES COMPTES
 
@@ -4420,7 +4163,6 @@ Sur les missions du budget général, le niveau des restes à payer132 en fin d�
 [^132]: 132 Les restes à payer correspondent aux autorisations d’engagement consommées qui n’ont pas encore donné lieu à consommation de crédits de paiement.
 
 <!-- p. 173 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 173
 
@@ -4469,7 +4211,6 @@ Les hausses se concentrent principalement sur trois missions :
 [^133]: 133 Les restes à payer concernent en grande partie le programme 146 : les 34,2 Md€ d’engagements non couverts par des paiements fin 2013 sur le programme 146 ont été couverts par 7,8 Md€ de CP ouverts en 2014, 5,4 Md€ de CP ouverts en 2015, 3,5 Md€ de CP ouverts en 2016 et 17,5 Md€ de CP ouverts les années suivantes.
 
 <!-- p. 174 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 174 COUR DES COMPTES
 
@@ -4492,7 +4233,6 @@ La LFI pour 2015 reconduit au même niveau la prévision « OPEX » figurant en 
 S’agissant des dépenses de personnel, les erreurs de programmation affectant 2014 ne sont pas corrigées en 2015 : la programmation des dépenses de titre 2 relatives aux OPEX reste très insuffisante (sous-budgétisation de 150 M€) et l’impact budgétaire des
 
 <!-- p. 175 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 175
 
@@ -4511,7 +4251,6 @@ Cependant, la dynamique des dépenses exécutées hors CAS Pensions en 2013 et 2
 [^134]: 134 Dans le compte général de l’État, les indus de paie s’élèvent, au 31 décembre 2014, à 338 M€, dont 128 M€ issus de la gestion 2014. 135 47,43 Md€ de crédits hors CAS Pensions demandés.
 
 <!-- p. 176 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 176 COUR DES COMPTES
 
@@ -4526,7 +4265,6 @@ La recette de l’écotaxe devait initialement permettre de réduire la subventi
 Mais l’affectation de la fraction de TICPE à l’AFITF n’est pas pérenne puisque la LFI pour 2015 la limite à la seule année 2015. Des risques pèsent donc, au-delà de 2015, sur le financement des projets portés par l’AFITF, du fait du niveau élevé de ses restes à payer et en raison de risques de dérapage de dépenses (Tours-Bordeaux) et de l’avancement de deux grands projets : le projet de canal Seine-Nord Europe (environ 4,5 Md€) et le projet ferroviaire Lyon-Turin.
 
 <!-- p. 177 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 177
 
@@ -4545,14 +4283,12 @@ Les encours sont néanmoins importants, notamment dans les deux cas suivants :
 La gestion de l’année 2014 s’est traduite par une augmentation de la dette de l’État vis-à-vis de plusieurs organismes ou fonds. C’est notamment le cas de la dette de l’État envers les organismes de sécurité sociale, qui a augmenté de 249 M€ fin 2013 à 368 M€ fin 2014. L’augmentation de la dette et le niveau atteint fin 2014 font peser une risque significatif sur l’exercice 2015, puisque l’apurement définitif de cette dette supposerait à la fois de verser 368 M€ à la sécurité sociale et d’augmenter les dotations (sous forme de crédits budgétaires ou de taxes affectées) d’environ 120 M€ (insuffisance constatée sur 2014). C’est donc au total un coût d’environ 500 M€ qui devrait être supporté par l’État en 2015 afin de rétablir une situation équilibrée vis-à-vis de la sécurité sociale.
 
 <!-- p. 178 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 178 COUR DES COMPTES
 
 S’agissant du RSA et de l’AME pour lesquels l’insuffisance de crédits budgétaires est constatée de manière récurrente, la LFI pour 2015 a relevé les crédits relatifs au RSA mais pas ceux finançant l’AME qui, malgré le dynamisme de cette prestation, sont inférieurs aux dépenses constatées en 2014.
 
 <!-- p. 179 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre 3
 
@@ -4573,7 +4309,6 @@ En premier lieu, conformément aux dispositions des articles 51 et 54 de la loi 
 En second lieu, la LOLF prévoit, dans son article 27, la mise en œuvre d’une comptabilité destinée à analyser les coûts des différentes actions engagées dans le cadre des programmes.
 
 <!-- p. 180 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 180 COUR DES COMPTES
 
@@ -4590,7 +4325,6 @@ Des progrès ont été constatés ces dernières années. Ainsi, en 2011, la mis
 À l’inverse, des lacunes persistent en ce qui concerne la représentativité financière des indicateurs. Certaines missions présentent des indicateurs qui rendent compte des masses de crédits les plus significatives comme, par exemple, les missions Égalité territoire, logement et ville et Enseignement scolaire. D’autres missions (voir l’analyse détaillée en annexe 9) continuent à disposer d’indicateurs nombreux pour illustrer des politiques faiblement consommatrices de crédits tandis qu’elles ont peu ou pas d’indicateurs pour éclairer l’utilisation de crédits importants. On peut ainsi
 
 <!-- p. 181 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 181
 
@@ -4611,7 +4345,6 @@ La comptabilité analytique des services, fondée sur l’article 59 du décret 
 Dans son rapport sur le budget de l’État en 2013, la Cour avait recommandé qu’une synthèse des progrès réalisés au cours de l’année précédente en matière de comptabilité analytique soit ajoutée au rapport de présentation annuel annexé au projet de loi de règlement du budget et d’approbation des comptes de l’année. Cette recommandation a été partiellement suivie :
 
 <!-- p. 182 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 182 COUR DES COMPTES
 
@@ -4634,7 +4367,6 @@ Une généralisation de la comptabilité analytique des services est prévue dan
 -pour la mission Solidarité, insertion et égalité des chances, du coût moyen national du point-service évaluant la charge de travail pour la mise en place des prestations.
 
 <!-- p. 183 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 183
 
@@ -4657,7 +4389,6 @@ La rédaction d’un RAP représente une tâche lourde pour un ministère (558 j
 [^136]: 136 Conventions d’objectifs et de gestion, contrats d’objectifs et de performance ou contrats pluriannuels d’objectifs et de moyens.
 
 <!-- p. 184 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 184 COUR DES COMPTES
 
@@ -4674,7 +4405,6 @@ Créés par le législateur organique pour permettre au Parlement d’apprécier
 La LOLF avait créé les RAP pour enrichir la qualité des débats parlementaires et des échanges avec les ministres lors du vote de la loi de règlement. Or, ces documents restent peu débattus au Parlement. Ainsi, ils ne sont pas examinés lors de la communication gouvernementale du début d’année sur l’exécution du budget et de l’audition du ministre chargé du budget par les deux commissions parlementaires chargées des finances. Ils ne font guère l’objet de questions parlementaires.
 
 <!-- p. 185 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 185
 
@@ -4697,7 +4427,6 @@ La Cour a souhaité analyser plus particulièrement la performance de deux des m
 [^137]: 137 Cour des comptes, Rapport public thématique : La mise en œuvre de la loi organique relative aux lois de finances (LOLF) : un bilan pour de nouvelles perspectives. La Documentation française, novembre 2014, 231 p., disponible sur www.ccomptes.fr
 
 <!-- p. 186 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 186 COUR DES COMPTES
 
@@ -4722,16 +4451,13 @@ La loi d’orientation et de programmation pour la refondation de l’école de 
 Le volet programmation de la loi prévoit, également dans l’annexe, la traduction opérationnelle qu’implique le rappel de ces priorités avec la création de 54 000 postes et leur affectation pour la mise en œuvre de dispositifs clairement identifiés.
 
 <!-- p. 187 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 187
 
 ###### Tableau n° 50 : l’affectation des 54 000 postes telle que prévue
 
-###### dans la loi de refondation de l’école
-
 <!-- tableau id=p187-t203 pages=187 -->
-dans la loi de refondation de l’école
+- **Titre** : dans la loi de refondation de l’école
 
 | Affectation | Emplois |
 | --- | --- |
@@ -4748,9 +4474,9 @@ dans la loi de refondation de l’école
 | › Amélioration de l’équité territoriale interacadémique | 3 000 |
 | Accompagnement des élèves en situation de handicap, CPE, personnels administratifs, médico-sociaux, vie scolaire | 6 000 |
 | Total | 54 000 |
-<!-- /tableau -->
 
-Source : annexe à la loi du 8 juillet 2013.
+- **Source** : annexe à la loi du 8 juillet 2013.
+<!-- /tableau -->
 
 ##### 2 - La mise en œuvre des moyens prévus par la loi d’orientation et de programmation pour la refondation de
 
@@ -4761,7 +4487,6 @@ La mise en œuvre des dispositions de la loi d’orientation et de programmation
 En matière de recrutement, sur les 22 206 postes créés entre 2012 et 2014, 17 947 ont été effectivement pourvus. Le ministère doit donc encore pourvoir un peu plus de 36 000 postes pour atteindre l’objectif de 54 000 postes pourvus.
 
 <!-- p. 188 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 188 COUR DES COMPTES
 
@@ -4769,10 +4494,8 @@ En matière de recrutement, sur les 22 206 postes créés entre 2012 et 2014, 17
 
 ###### enseignement scolaire, pour le seul ministère de l’éducation
 
-###### nationale
-
 <!-- tableau id=p188-t216 pages=188 -->
-nationale
+- **Titre** : nationale
 
 |  | Exercice | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4798,16 +4521,13 @@ Ces données ne permettent pas de faire correspondre les créations d’emploi e
 Le rapport annexé à la loi d’orientation et de programmation comporte des objectifs généraux qui n’ont pas été assortis d’indicateurs de suivi spécifiques, mais peuvent, dans certains cas, être rattachés à des indicateurs figurant dans les documents budgétaires.
 
 <!-- p. 189 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 189
 
 ###### Tableau n° 52 : les objectifs de la loi de refondation de l’école et
 
-###### les indicateurs associés
-
 <!-- tableau id=p189-t204 pages=189 -->
-les indicateurs associés
+- **Titre** : les indicateurs associés
 
 |  | Objectifs de la loi |  | Indicateurs (PAP 2014) |
 | --- | --- | --- | --- |
@@ -4815,16 +4535,15 @@ les indicateurs associés
 | › Réduire à moins de 10 % l’écart de maîtrise des compétences en fin de CM2 entre les élèves de l’éducation prioritaire et les élèves hors éducation prioritaire |  | Indicateurs relatifs à l’écart des pourcentages d’élèves maîtrisant en fin de CM2 les compétences 1 et 3 du palier 2 du socle commun entre les établissements de l’éducation prioritaire et les établissements hors éducation prioritaire (P.140 – indicateur 1.2) |  |
 | › Diviser par deux la proportion des élèves qui sortent du système scolaire sans qualification et amener tous les élèves à maîtriser le socle commun de connaissances, de compétences et de culture à l’issue de la scolarité obligatoire |  | Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (Indicateur identique P.141 – 1.3 et P.139 – 2.3) Proportion d’élèves maîtrisant en fin de troisième les compétences 1 et 3 du socle commun (P.141 – 1.6 et P.139 – 2.1) |  |
 | › Conduire plus de 80 % d’une classe d’âge au baccalauréat et 50 % d’une classe d’âge à un diplôme de l’enseignement supérieur |  | Taux d’accès au baccalauréat (Indicateur identique P.141 – 1.1 et P.139 – 2.5) |  |
-<!-- /tableau -->
 
-Source : Annexe à la loi de refondation de l’école de la République et PAP 2014.
+- **Source** : Annexe à la loi de refondation de l’école de la République et PAP 2014.
+<!-- /tableau -->
 
 Malgré la mise en place de moyens nouveaux, les objectifs et les cibles des indicateurs existants n’ont pas été modifiés, y compris pour les indicateurs relatifs à la lutte contre le décrochage scolaire dont les objectifs ont pourtant été précisés. Face à ce constat, deux explications peuvent être avancées.
 
 La première est que les objectifs généraux assignés au système éducatif n’ont pas été modifiés par la loi d’orientation et de programmation ; ainsi ces derniers ont simplement été rappelés, à l’exception notable du décrochage scolaire pour lequel un objectif de division par deux a été défini, sans horizon de réalisation néanmoins. Implicitement, la mise en œuvre de moyens supplémentaires ne vise
 
 <!-- p. 190 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 190 COUR DES COMPTES
 
@@ -4845,7 +4564,6 @@ La lutte contre le chômage a conduit à renforcer depuis 2012 les moyens allou�
 [^138]: 138 En séance du 18 mars 2015 de la commission des affaires culturelles et de l’éducation de l’Assemblée Nationale, le président du comité, le député Yves Durand, annonce un rapport à la rentrée 2015. 139 Voir la NEB pour 2014 relative à la mission Enseignement scolaire. 140 Contrat unique d’insertion, contrats d’accompagnement dans l’emploi, contrat initiative emploi.
 
 <!-- p. 191 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 191
 
@@ -4864,7 +4582,6 @@ La subvention pour charges de service public de l’opérateur est passée de 1 
 L’augmentation des effectifs de Pôle emploi (+3 955 ETP entre 2011 et 2014) était prioritairement destinée à l’« accompagnement renforcé » des demandeurs d’emploi les plus éloignés de l’emploi. Au 31 décembre 2014, 283 000 demandeurs d’emploi étaient suivis en modalité renforcée par 4 422 conseillers référents de Pôle emploi, soit 10 % des 2,7 millions de demandeurs d’emploi bénéficiant d’un accompagnement de la part de Pôle emploi (ils étaient deux millions en 2014).
 
 <!-- p. 192 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 192 COUR DES COMPTES
 
@@ -4885,7 +4602,6 @@ Selon la DGEFP, l’augmentation du nombre de contrats aidés a contribué à r�
 [^141]: 141 Il s’agit de faire passer la durée moyenne de 7 mois à 12 mois pour les CAE.
 
 <!-- p. 193 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 193
 
@@ -4902,7 +4618,6 @@ La démarche de performance dont la mise en œuvre progresse grâce, notamment, 
 [^142]: 142 Reprise d’emploi pour les inscrits à Pôle emploi en catégorie A, B ou C.
 
 <!-- p. 194 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 194 COUR DES COMPTES
 
@@ -4925,7 +4640,6 @@ De nouveau, le CAS Participations financières de l’État a supporté certaine
 [^143]: 143 Cour des comptes, Rapport public thématique : La mise en œuvre de la loi organique relative aux lois de finances (LOLF) : un bilan pour de nouvelles perspectives. La Documentation française, novembre 2014, 231 p., disponible sur www.ccomptes.fr
 
 <!-- p. 195 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 195
 
@@ -4950,7 +4664,6 @@ Par ailleurs, les RAP ne se sont pas imposés comme des outils de mesure de la p
 Enfin, les instruments du suivi de la performance n’ont pas été complétés pour mesurer les effets des moyens supplémentaires
 
 <!-- p. 196 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 196 COUR DES COMPTES
 
@@ -4959,7 +4672,6 @@ attribués aux missions prioritaires Enseignement scolaire et Travail et emploi.
 La régulation budgétaire infra-annuelle, via les annulations de crédits et les reports de charges sur les gestions suivantes, n’est qu’un outil de gestion. La démarche de performance devrait s’imposer comme principal outil de la maîtrise des dépenses.
 
 <!-- p. 197 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Conclusion générale
 
@@ -4974,7 +4686,6 @@ L’exécution budgétaire de 2014 a été compromise par des prévisions initia
 Les recettes fiscales nettes, de 274,3 Md€, se sont de nouveau révélées inférieures aux prévisions, de 10 Md€. Des moins-values importantes ont été constatées tant sur le produit de l’impôt sur le revenu que sur celui de l’impôt sur les sociétés, moins-values en partie compensées par le coût moindre que prévu du crédit d’impôt en faveur de la compétitivité et de l’emploi (CICE). Pour la troisième année consécutive, la croissance spontanée des recettes fiscales a été inférieure à la prévision de la LFI, de 9 Md€ en 2014. Cet écart résulte pour partie de la croissance économique plus faible
 
 <!-- p. 198 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 198 COUR DES COMPTES
 
@@ -4993,7 +4704,6 @@ Le plafond de la norme de dépense « 0 valeur », inférieur de 3,3 Md€ à ce
 [^144]: 144 Cour des comptes, Référé, les prévisions des recettes fiscales de l’État. 16 décembre 2013, 7p., disponible sur www.ccomptes.fr
 
 <!-- p. 199 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CONCLUSION GENERALE 199
 
@@ -5010,7 +4720,6 @@ Comme les années précédentes, les dépenses ont été contenues davantage par
 Malgré une réserve de précaution d’un montant inégalé, les annulations de crédits, nettes de celles résultant d’une moindre charge de la dette (3,4 Md€), ne se sont élevées qu’à 3,5 Md€, contre 4,4 Md€ en 2013. Cet outil atteint ainsi ses limites, obligeant de ce fait la régulation de la dépense à recourir de façon accrue en 2014 à deux autres modalités : les débudgétisations, notamment dans le cadre des PIA, et les reports de charges sur les gestions suivantes, à commencer par la dette de l’État à l’égard de la sécurité sociale, qui a augmenté de 119 M€ en un an.
 
 <!-- p. 200 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 200 COUR DES COMPTES
 
@@ -5029,7 +4738,6 @@ Sur les dépenses, la gestion de 2014 se caractérise par un accroissement des d
 Enfin, la charge de la dette, qui correspond à la moitié du déficit budgétaire, va peser durablement sur le budget de l’État.
 
 <!-- p. 201 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CONCLUSION GENERALE 201
 
@@ -5044,7 +4752,6 @@ En effet, dans un contexte de faible croissance et de faible inflation, le taux 
 L’exécution budgétaire de 2014 démontre qu’une loi de finances initiale construite à partir de prévisions de recettes fiscales surestimées et de dotations budgétaires trop souvent sous-calibrées ne peut permettre une exécution budgétaire conforme aux engagements de la France. Elle met en évidence les limites des techniques traditionnelles visant à contenir la dépense : les crédits annulés plafonnent, les reports de charges s’accroissent et des opérations de l’État sont financées en dehors de son budget. Elle atteste, plus que jamais, d’une double nécessité : asseoir les prévisions de recettes fiscales sur des hypothèses prudentes, réduire la dépense par des choix explicites.
 
 <!-- p. 203 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des recommandations de la Cour
 
@@ -5063,7 +4770,6 @@ Recommandation n° 5 : procéder à l’évaluation exhaustive des dépenses fis
 Recommandation n° 6 : compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent (recommandation reconduite).
 
 <!-- p. 204 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 204 COUR DES COMPTES
 
@@ -5076,7 +4782,6 @@ Recommandation n° 8 : élargir le périmètre des normes de dépenses aux déca
 Recommandation n° 9 : produire des données consolidées relatives aux dotations budgétaires ainsi qu’aux plafonds et schémas d’emplois des opérateurs, en cours de gestion comme en exécution (recommandation nouvelle).
 
 <!-- p. 205 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Le suivi des recommandations
 
@@ -5085,7 +4790,7 @@ Le suivi porte sur la mise en œuvre des douze recommandations formulées dans l
 La mise en œuvre de ces recommandations a été appréciée à partir des réponses apportées par la direction du budget et des constatations faites par la Cour dans le cadre du contrôle de l’exécution des lois de finances pour 2014.
 
 <!-- tableau id=p205-t368 pages=205 -->
-La Cour constate une meilleure mise en œuvre des recommandations, y compris pour celles formulées dans le RBDE pour 2013, satisfaisante dès la première année.
+- **Titre** : La Cour constate une meilleure mise en œuvre des recommandations, y compris pour celles formulées dans le RBDE pour 2013, satisfaisante dès la première année.
 
 | Nombre de recommandations | Recommandations du RBDE pour 2012 - suivi 2013 | Recommandations du RBDE pour 2012 - suivi 2014 | Recommandations du RBDE pour 2013 - suivi 2014 |
 | --- | --- | --- | --- |
@@ -5095,9 +4800,9 @@ La Cour constate une meilleure mise en œuvre des recommandations, y compris pou
 | Refus de mise en œuvre | 2 | 2 | 2 |
 | Devenues sans objet | 0 | 0 | 0 |
 | Total | 12 | 12 | 11 |
-<!-- /tableau -->
 
-Source : Cour des comptes Par ailleurs, les 210 recommandations formulées dans les notes d’analyse de l’exécution budgétaire pour 2013 présentent un taux de mise en œuvre de 36,7 %.
+- **Source** : Cour des comptes Par ailleurs, les 210 recommandations formulées dans les notes d’analyse de l’exécution budgétaire pour 2013 présentent un taux de mise en œuvre de 36,7 %.
+<!-- /tableau -->
 
 En moins d’un an, 27 % des recommandations formulées dans le RBDE pour 2013 ont été totalement mises en œuvre et 36 % ont été partiellement mises en œuvre.
 
@@ -5106,7 +4811,6 @@ Ceci est le résultat, d’une part, du nombre réduit de recommandations et de 
 Les avancées sont donc significatives malgré deux refus réitérés et plusieurs préoccupations partagées par la Cour et la direction du budget encore insuffisamment suivies d’effet.
 
 <!-- p. 206 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 206 COUR DES COMPTES
 
@@ -5123,7 +4827,6 @@ Des avancées notables sont également à souligner concernant deux recommandati
 La recommandation relative à l’évaluation des dépenses fiscales, prévue par l’article 18 de la loi de programmation des finances publiques pour 2012-2017, n’a pas été mise en œuvre. Cependant, la direction du budget et la direction de la législation fiscale organisent depuis 2013 des conférences fiscales, afin de mesurer la pertinence du maintien de ces dépenses et de leur éventuelle évolution, encore limitées aux ministères où les « niches » fiscales sont les plus importantes et dont les résultats sont pour l’instant modestes. En outre, la nouvelle loi de programmation pour 2014-2019 prévoit (article 23) que toute création ou extension des dépenses fiscales fait l’objet, au plus tard six mois avant l’expiration
 
 <!-- p. 207 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS 207
 
@@ -5140,7 +4843,6 @@ La Cour et la direction du budget ont des positions divergentes sur deux recomma
 Dans la loi de finances, le tableau d’équilibre des ressources et des dépenses devrait être présenté, selon la Cour, en déduisant des recettes fiscales brutes de l’État, les seuls remboursements et dégrèvements relatifs à des impôts d’État pour déterminer les recettes fiscales nettes, sans déduire comme actuellement les remboursements et dégrèvements relatifs à des impôts locaux, qui figureraient dans les dépenses nettes de l’État. Selon la direction du budget, cette modification constituerait une réforme substantielle de la présentation des lois de finances, qui nécessiterait une discussion avec le Parlement. La Cour maintient cette recommandation.
 
 <!-- p. 208 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 208 COUR DES COMPTES
 
@@ -5155,7 +4857,6 @@ Assurer le suivi des dépenses exécutées sur les fonds de concours dans Chorus
 En dehors du suivi dans Chorus, la direction du budget a mis en place depuis 2013 un suivi des reports des crédits-fonds de concours effectués fonds par fonds et non plus au niveau du programme. Elle a l’ambition d’appliquer, de manière systématique et formalisée, l’article 6 du décret n° 2007-44 du 11 janvier 2007 qui
 
 <!-- p. 209 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE SUIVI DES RECOMMANDATIONS 209
 
@@ -5164,10 +4865,9 @@ dispose « qu’un compte rendu de gestion est établi annuellement par l’ordo
 Les tableaux suivants retracent la cotation des recommandations, conformément à l’instruction du Premier président du 29 mai 2013.
 
 <!-- p. 210 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p210-t174 pages=210 -->
-210 COUR DES COMPTES
+- **Titre** : 210 COUR DES COMPTES
 
 | suivi 2014 › Libellé Recommandation | Refus › Modifier la présentation du tableau d’équilibre de la loi de finances pour y faire apparaître les recettes fiscales nettes des seuls remboursements et dégrèvements d’impôts d’État. | Élargir le périmètre des normes de dépenses aux comptes d’affectation spéciale dont les dépenses ne présentent pas de différence de nature avec celles du budget général (une RBDE pour fraction des dépenses de Gestion du patrimoine immobilier de l’État, la totalité des 2 Refus 2012 dépenses de Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien), aux crédits rétablis sur le budget général et à la variation du solde du CAS Pensions. | Partiellement mise en œuvre › Améliorer la sincérité de la budgétisation des crédits des missions qui nécessitent depuis plusieurs exercices des abondements en fin de gestion, avec en priorité la mission Défense au titre des opérations extérieures. | Améliorer la capacité de la réserve de précaution à contribuer au pilotage du solde RBDE pour budgétaire en notifiant systématiquement les subventions pour charges de service Partiellement mise en 4 2012 public nettes des crédits mis en réserve et en appliquant le gel aux crédits correspondant œuvre aux seules dépenses non obligatoires. | Non mise en œuvre › Instaurer un plafond spécifique pour les emplois d’assistants d’éducation. | Arrêter un plan d’action visant à améliorer et fiabiliser les instruments de suivi et de RBDE pour Partiellement mise en 7 pilotage des opérateurs, notamment pour la fixation et le contrôle des plafonds 2012 œuvre d’emplois. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5176,10 +4876,9 @@ Les tableaux suivants retracent la cotation des recommandations, conformément �
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p211-t174 pages=211 -->
-LE SUIVI DES RECOMMANDATIONS 211
+- **Titre** : LE SUIVI DES RECOMMANDATIONS 211
 
 | suivi 2014 › Libellé Recommandation | Non mise en œuvre › Suivre dans Chorus les dépenses exécutées sur les fonds de concours, de manière notamment à s’assurer que l’emploi des fonds est conforme à l’intention de la partie versante. | Supprimer les comptes de commerce Liquidation d’établissements publics de l’État et RBDE pour 9 liquidations diverses et Renouvellement des concessions hydroélectriques ainsi que le Non mise en œuvre 2012 compte d’opérations monétaires Opérations avec le Fonds monétaire international. | Partiellement mise en œuvre › Justifier dans les projets et rapports annuels de performance (PAP et RAP) toute suppression d’un indicateur ou d’une réduction d’une cible chiffrée par rapport aux exercices antérieurs. |
 | --- | --- | --- | --- |
@@ -5188,10 +4887,9 @@ LE SUIVI DES RECOMMANDATIONS 211
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p212-t173 pages=212 -->
-212 COUR DES COMPTES
+- **Titre** : 212 COUR DES COMPTES
 
 | Suivi 2014 › Libellé Recommandation | Pleinement mise en œuvre › Faire figurer, en loi de finances initiale et en loi de règlement, la décomposition des soldes de l’article liminaire par sous-secteur d’administrations publiques et indiquer, pour le solde budgétaire de l’État, les clés de passage entre la comptabilité budgétaire et la comptabilité nationale (recommandation nouvelle). | Intégrer le montant annuel des frais de gestion d’impôts locaux rétrocédés aux collectivités RBDE pour Pleinement mise en 2 territoriales dans le document retraçant l’ensemble des transferts de l’État à ces dernières. 2013 œuvre (recommandation nouvelle). | Refus › Modifier la présentation du tableau d’équilibre des ressources et des dépenses dans les lois | Refus › de finances en déduisant des recettes fiscales brutes de l’État les seuls remboursements et | Refus › dégrèvements relatifs à des impôts d’État pour la détermination des recettes fiscales | Refus › nettes (recommandation reconduite). | RBDE pour Établir et rendre public un document de référence précisant les méthodes et le processus Partiellement mise en 4 2013 de prévision des recettes pour les principaux impôts (recommandation nouvelle). œuvre | Partiellement mise en œuvre › Réaliser et publier, dans l’annexe Voies et moyens du projet de loi de finances, des analyses approfondies des écarts entre prévision et exécution de recettes fiscales (recommandation nouvelle). |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5200,10 +4898,9 @@ LE SUIVI DES RECOMMANDATIONS 211
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p213-t174 pages=213 -->
-LE SUIVI DES RECOMMANDATIONS 213
+- **Titre** : LE SUIVI DES RECOMMANDATIONS 213
 
 | Suivi 2014 › Libellé Recommandation | Procéder à l’évaluation des dépenses fiscales prévue par l’article 18 de la loi de Partiellement mise en RBDE pour 6 2013 programmation des finances publiques pour 2012-2017 (recommandation nouvelle). œuvre | Non mise en œuvre › Compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent (recommandation nouvelle). | Élargir le périmètre des normes de dépenses aux comptes d’affectation spéciale dont les dépenses ne présentent pas de différence de nature avec celles du budget général (une RBDE pour 8 fraction des dépenses de Gestion du patrimoine immobilier de l’État, la totalité des Refus 2013 Dépenses de gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien), et à la variation du solde du CAS Pensions (recommandation modifiée). | Partiellement mise en Améliorer et harmoniser les méthodes de prévision du nombre de départs à la retraite | œuvre (recommandation nouvelle). | Suivre dans Chorus les dépenses exécutées sur les fonds de concours, de manière RBDE pour 10 notamment à s’assurer que l’emploi des fonds est conforme à l’intention de la partie Non mise en œuvre 2013 versante (recommandation reconduite). | Pleinement mise en œuvre › Ajouter, dans le rapport de présentation annuel joint en annexe au projet de loi de | Pleinement mise en œuvre › règlement du budget et d’approbation des comptes de l’année, une synthèse des progrès | Pleinement mise en œuvre › réalisés au cours de l’exercice précédent en matière de comptabilité d’analyse des coûts et | Pleinement mise en œuvre › de comptabilité analytique (recommandation nouvelle). |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5213,21 +4910,17 @@ LE SUIVI DES RECOMMANDATIONS 213
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # ANNEXES
 
 <!-- p. 217 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 217
 
 ## Annexe n° 1 : l’exécution budgétaire de 2014 par mission
 
-## du budget général et des budgets annexes
-
 <!-- tableau id=p217-t220 pages=217-218 -->
-du budget général et des budgets annexes
+- **Titre** : du budget général et des budgets annexes
 
 | En Md€ › Budget général (Md€) | En Md€ › Missions › Budget général (Md€) | LFI | 2014 › AE | 2014 › AE › Exéc. | 2014 › LFI | 2014 › CP › LFI | 2014 › CP › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5272,19 +4965,15 @@ du budget général et des budgets annexes
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Source : Cour des comptes au 30 avril 2015
 
 <!-- p. 219 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 219
 
-## Annexe n° 2 : le solde des comptes spéciaux
-
 <!-- tableau id=p219-t202 pages=219 -->
-Annexe n° 2 : le solde des comptes spéciaux
+- **Titre** : Annexe n° 2 : le solde des comptes spéciaux
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5300,7 +4989,6 @@ Annexe n° 2 : le solde des comptes spéciaux
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p220-t168 pages=220 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -5313,12 +5001,11 @@ Annexe n° 2 : le solde des comptes spéciaux
 | LFI 2014 | Dépenses | 0,00 | 7 541,69 | 3 551,10 | 97 647,34 | 1 493,69 | 1 310,50 | 12 692,00 | 124 236,32 |  |  | 159,67 195 |
 |  | Recettes | 0,00 | 7 548,43 | 3 551,10 | 98 047,44 | 700,48 | 19,32 | 12 692,00 | 122 558,77 |  |  | 193 965,28 |
 |  | En M€ | Accords monétaires internationaux | Avances à divers services de l'État ou organismes gérant des services publics | Avances à l'audiovisuel public | Avances aux collectivités territoriales | Prêts à des États étrangers | Prêts et avances à des particuliers ou à des organismes privés | Avances aux organismes de sécurité sociale | Total comptes de concours financiers | Total comptes de commerce | Total comptes d’opérations monétaires dont Opérations avec le Fonds monétaire international | TOTAL COMPTES SPECIAUX TOTAL COMPTES SPECIAUX HORS FMI |
+
+- **Source** : Cour des comptes –Situation définitive 30 avril 2015
 <!-- /tableau -->
 
-Source : Cour des comptes –Situation définitive 30 avril 2015
-
 <!-- p. 221 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 221
 
@@ -5346,14 +5033,11 @@ La différence entre le solde budgétaire (-85,6 Md€) et le résultat en compt
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Passage du solde d’exécution des lois de finances au solde des opérations
 
-###### de l’exercice
-
 <!-- tableau id=p222-t206 pages=222 -->
-de l’exercice
+- **Titre** : de l’exercice
 
 | En Md€ |  |  | 2014 |
 | --- | --- | --- | --- |
@@ -5370,9 +5054,9 @@ de l’exercice
 |  | dont admissions en non-valeur et remises gracieuses |  | -2,0 |
 |  | dont autres éléments |  | \+1,0 |
 | Solde des opérations de l’exercice (résultat en comptabilité générale) |  |  | -77,3 |
-<!-- /tableau -->
 
-Sources : Cour des comptes et compte général de l’État de 2014
+- **Source** : Cour des comptes et compte général de l’État de 2014
+<!-- /tableau -->
 
 De nombreux mouvements affectent les variations du résultat net en comptabilité générale et donc les éléments expliquant les écarts avec le solde budgétaire. Les plus significatifs sur l’exercice sont les suivants :
 
@@ -5381,7 +5065,6 @@ De nombreux mouvements affectent les variations du résultat net en comptabilit�
 -une augmentation des charges nettes de l’État de 14,4 Md€, en particulier sous le double effet d’une hausse de 8,6 Md€ de ses
 
 <!-- p. 223 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 223
 
@@ -5405,7 +5088,6 @@ Le troisième effet, plus significatif, concerne certains passifs et engagements
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant des engagements hors bilan, l’effet est très significatif. Ainsi,
 
@@ -5415,10 +5097,8 @@ S’agissant de certaines provisions pour charges d’intervention de long terme
 
 Si l’articulation entre solde budgétaire et résultat du compte général de l’État ne pose pas de difficulté technique, sa valeur explicative est limitée. Le solde budgétaire et le résultat en comptabilité générale peuvent varier significativement :
 
-###### Solde budgétaire et solde en comptabilité générale depuis 2006
-
 <!-- tableau id=p224-t404 pages=224 -->
-Solde budgétaire et solde en comptabilité générale depuis 2006
+- **Titre** : Solde budgétaire et solde en comptabilité générale depuis 2006
 
 | En Md€ | Solde budgétaire | Solde en comptabilité générale |
 | --- | --- | --- |
@@ -5432,7 +5112,7 @@ Solde budgétaire et solde en comptabilité générale depuis 2006
 | 2013 | -75,3 | -60,2 * |
 | 2014 | -85,6 | -77,3 |
 
-* : solde retraité des corrections d’erreurs découvertes ultérieurement et des changements de méthode. Sources : compte général de l’État et situation budgétaire et financière de l’État.
+- **Note** : * : solde retraité des corrections d’erreurs découvertes ultérieurement et des changements de méthode. Sources : compte général de l’État et situation budgétaire et financière de l’État.
 <!-- /tableau -->
 
 Par contre, l’approche patrimoniale développée par la comptabilité générale permet de compléter utilement les données issues de la comptabilité budgétaire ainsi que les analyses relatives à la soutenabilité de l’exécution budgétaire.
@@ -5442,7 +5122,6 @@ Ainsi, la comptabilité générale permet d’appréhender les charges futures :
 [^147]: 147 La norme comptable applicable aux engagements de retraite prévoit l’utilisation d’un taux d’actualisation choisi par référence au taux des emprunts d’État. Pour 2014, ce taux est celui de l’OATi 2032 (0,17 %).
 
 <!-- p. 225 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 225
 
@@ -5454,14 +5133,11 @@ Les engagements hors bilan que l’État a contractés complètent l’analyse d
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexe n° 4 : l’exécution du prélèvement sur recettes
 
-## au profit de l’Union européenne
-
 <!-- tableau id=p226-t230 pages=226 -->
-au profit de l’Union européenne
+- **Titre** : au profit de l’Union européenne
 
 | Synthèse des écarts (en M€) | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -5485,12 +5161,11 @@ au profit de l’Union européenne
 | Variation de la participation au financement de la correction britannique | 143 | -8 | 104 | 0 |
 | Exécution | 18 231 | 19 052 | 22 456 | 20 347 |
 | Écart entre l’exécution et LFI | -0,2 % | \+0,9 % | \+9,9 % | \+0,6 % |
+
+- **Source** : Cour des comptes et direction du budget
 <!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
-
 <!-- p. 227 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 227
 
@@ -5518,7 +5193,6 @@ La soutenabilité du budget européen nécessite de maîtriser les crédits d’
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexe n° 5 : les transferts de l’État aux collectivités
 
@@ -5545,7 +5219,6 @@ Parmi celles-ci, les prélèvements sur recettes baissent de 1,14 Md€ en raiso
 [^148]: 148 Regroupant les prélèvements sur recettes, hors attributions du Fonds de compensation pour la TVA (FCTVA) et hors dotations de compensation de la réforme de la taxe professionnelle, la dotation de générale de décentralisation liée à la formation professionnelle et les crédits relevant de la mission Relations avec les collectivités territoriales, hors crédits affectés aux subventions pour travaux divers d’intérêt général (STDIL, la « réserve parlementaire »). 149 Cette réduction a été répartie, conformément aux préconisations du Comité des finances locales, entre les catégories de collectivités au prorata des recettes totales, à raison de 840 M€ pour le bloc communal, 476 M€ pour les départements et 184 M€ pour les régions.
 
 <!-- p. 229 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 229
 
@@ -5583,7 +5256,6 @@ Données : direction du budget
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les dépenses financées par le budget général diminuent également de 1,17 Md€ suite à la suppression de la dotation globale de décentralisation liée à la formation professionnelle (1,7 Md€ en 2013), remplacée par des ressources fiscales. Parmi ces dépenses, les dotations de la mission Relations avec les collectivités territoriales progressent légèrement (0,7 %)150 sous l’effet, notamment, d’ajustements de compensations de transferts de compétences. Les subventions financées par d’autres programmes que ceux de la mission Relations avec les collectivités territoriales augmentent de près de 30 %. Cette hausse résulte du reclassement de dépenses liées aux contrats aidés (pour 0,7 Md€) qui n’étaient pas identifiées comme bénéficiant aux collectivités territoriales au cours des gestions précédentes. Sans ce reclassement, ces dépenses budgétaires diminuent, en réalité, de 14 %.
 
@@ -5600,7 +5272,6 @@ Des transferts de fiscalité151 ont été prévus en LFI pour atténuer la rédu
 [^150]: 150 Voir les « subventions exceptionnelles versées aux communes » en annexe 6. 151 Des dispositions sans incidence sur le solde budgétaire de l’État, comme la possibilité pour les départements de relever le taux maximal de droit de mutation à titre onéreux (DMTO), complètent les mesures d’atténuation.
 
 <!-- p. 231 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 231
 
@@ -5616,7 +5287,6 @@ La réduction des transferts financiers de l’État aux collectivités territor
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexe n° 6 : les subventions exceptionnelles
 
@@ -5631,16 +5301,13 @@ Les articles L. 2335-2 et D. 2335-3 du code général des collectivités territo
 [^153]: 153 Les subventions sont imputées sur le programme 122 Concours spécifiques et administration de la mission Relations avec les collectivités territoriales. 154 Pour 2014, il s’agit de la circulaire INTB14099328N du 18 avril 2014.
 
 <!-- p. 233 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 233
 
 #### En 2014, dix communes ont bénéficié de ce dispositif pour un
 
-#### montant total de 1,5 M€ :
-
 <!-- tableau id=p233-t213 pages=233 -->
-montant total de 1,5 M€ :
+- **Titre** : montant total de 1,5 M€ :
 
 |  |  |
 | --- | --- |
@@ -5658,12 +5325,9 @@ montant total de 1,5 M€ :
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-## Annexe n° 7 : les principales dépenses d’intervention
 
 <!-- tableau id=p234-t196 pages=234 -->
-Annexe n° 7 : les principales dépenses d’intervention
+- **Titre** : Annexe n° 7 : les principales dépenses d’intervention
 
 | Programmes | + |  | Principal dispositif | Mission | Mission |  | Exéc. › 2013 |  | Exéc. › 2014 |  | 2014/2013 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5689,12 +5353,11 @@ Annexe n° 7 : les principales dépenses d’intervention
 | Inclusion sociale, protection des personnes et économie sociale et solidaire |  | RSA |  |  | Solidarité, insertion et égalité des chances | 0,37 |  | 0,97 |  | \+161,7 % |  |
 | Total des principaux dispositifs |  |  |  |  |  |  | 45,31 |  | 46,92 |  | \+2 % |
 | Total titre 6 |  |  |  |  |  |  | 65,71 |  | 66,21 |  | \+0,8 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 235 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 235
 
@@ -5702,10 +5365,8 @@ ANNEXES 235
 
 ## la sécurité sociale
 
-###### Les versements de l’État à la sécurité sociale (en M€)
-
 <!-- tableau id=p235-t247 pages=235 -->
-Les versements de l’État à la sécurité sociale (en M€)
+- **Titre** : Les versements de l’État à la sécurité sociale (en M€)
 
 | DISPOSITIFS (en M€) | Versements Etat 2013 | Versements Etat 2014 | Variation % |
 | --- | --- | --- | --- |
@@ -5727,20 +5388,17 @@ Les versements de l’État à la sécurité sociale (en M€)
 | › SNCF - RATP | 4 108,5 | 4 129,3 | 0,5% |
 | › Régime de retraite des mines | 1 489,7 | 1 556,8 | 4,5% |
 | › Régime de retraite des marins | 840,0 | 820,2 | -2,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Les dettes et les créances de l’État à l’égard de la sécurité sociale pour
 
-###### les principaux dispositifs (en M€)
-
 <!-- tableau id=p236-t203 pages=236 -->
-les principaux dispositifs (en M€)
+- **Titre** : les principaux dispositifs (en M€)
 
 | DISPOSITIFS | Situation nette au 31 décembre 2013 | Situation nette au 31 décembre 2014 |
 | --- | --- | --- |
@@ -5770,16 +5428,13 @@ les principaux dispositifs (en M€)
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 237
 
 ## Annexe n° 9 : la représentativité des indicateurs au
 
-## regard des crédits de la mission
-
 <!-- tableau id=p237-t241 pages=237 -->
-regard des crédits de la mission
+- **Titre** : regard des crédits de la mission
 
 | Indicateurs absents qui devraient pourtant figurer compte tenu du caractère significatif des crédits consacrés à ces actions | Indicateurs absents qui devraient pourtant figurer compte tenu du caractère significatif des crédits consacrés à ces actions |
 | --- | --- |
@@ -5791,7 +5446,6 @@ regard des crédits de la mission
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p238-t173 pages=238 -->
 | Indicateurs présents alors qu’ils ne représentent pas des actions financièrement significatives | Indicateurs présents alors qu’ils ne représentent pas des actions financièrement significatives |
@@ -5805,16 +5459,13 @@ regard des crédits de la mission
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 239
 
 ## Annexe n° 10 : les financements versés aux
 
-## principaux opérateurs
-
 <!-- tableau id=p239-t223 pages=239 -->
-principaux opérateurs
+- **Titre** : principaux opérateurs
 
 | en M€ › Opérateurs | Exécution 2012 › Total des financements* | Exécution 2013 › Total des financements* | LFI 2014 › Total des financements* | Exécution 2014 › Total des financements** |
 | --- | --- | --- | --- | --- |
@@ -5843,15 +5494,13 @@ principaux opérateurs
 | VNF - Voies navigables de France | 202 | 412 | 409 | 399 |
 | TOTAL | 27 793 | 28 361 | 26 190 | 24 825 |
 
-* Dotations budgétaires (cat 32, cat 72 et titre 6) en crédits de paiements et recettes fiscales affectées
-
-** Seules les données sur les recettes fiscales ne sont pas disponibles en exécution 2014.
+- **Note** : * Dotations budgétaires (cat 32, cat 72 et titre 6) en crédits de paiements et recettes fiscales affectées
+- **Note** : ** Seules les données sur les recettes fiscales ne sont pas disponibles en exécution 2014.
 <!-- /tableau -->
 
 Les données reprises correspondent à la prévision d'exécution 2014 inscrite dans les Voies et Moyens du PLF 2015.
 
 <!-- p. 241 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## RÉPONSE COMMUNE DU MINISTRE DES FINANCES ET
 
@@ -5860,7 +5509,6 @@ Les données reprises correspondent à la prévision d'exécution 2014 inscrite 
 ## DU BUDGET
 
 <!-- p. 243 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DES FINANCES ET DES COMPTES PUBLICS ET DU SECRÉTAIRE D’ÉTAT CHARGÉ
 
@@ -5882,7 +5530,6 @@ Enfin, pour ce qui concerne les recommandations de la Cour invitant à établir 
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Nous soulignons par ailleurs la maîtrise exceptionnelle des dépenses au cours de l’année 2014, qui est largement sous-estimée dans le rapport.
 
@@ -5895,7 +5542,6 @@ En premier lieu, la Cour souligne insuffisamment que le niveau de la norme étai
 En second lieu, nous contestons que ce résultat ait été atteint en altérant la sincérité de la dépense. Plusieurs indicateurs en témoignent : si les reports de crédits se sont effectivement accrus, passant de 1,44 Md€ entre 2013 et 2014 à 2,35 Md€ entre 2014 et 2015, l’impact de ces reports sur la gestion 2015 ne pourra être apprécié qu’au regard du montant des crédits reportés en fin de gestion 2015. Surtout, cette hausse s’est accompagnée d’une stabilité globale des restes à payer sur engagements (87,3 milliards d’euros en 2014 contre 87,0 milliards d’euros en 2013) et des reports de charge sur la mission « Défense » (autour de 2,8 milliards d’euros). Les dettes de l’État à l’égard de ses fournisseurs ou d'autres organismes publics retracées dans la comptabilité générale de l'État (dettes de fonctionnement, d'intervention, et envers les fournisseurs d'immobilisations), après retraitement des éléments exceptionnels, ne se sont pas alourdies en 2014.
 
 <!-- p. 245 -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉPONSE DES ADMINISTRATIONS 245
 
@@ -5913,7 +5559,6 @@ La Cour des comptes relève enfin des sous-budgétisations circonscrites mais pe
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l'État en 2014 Résultats et gestion – mai 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Concernant la démarche de performance, la Cour note que « peu de progrès tangibles peuvent être constatés ».
 

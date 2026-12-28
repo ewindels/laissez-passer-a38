@@ -296,7 +296,7 @@ Informer, former et sensibiliser
 Article 1er (article 15 de la loi n° 2020-105 du 10 février 2020 relative à la lutte contre le gaspillage
 
 <!-- tableau id=p013-t256 pages=13 -->
-et à l’économie circulaire) Affichage informant le consommateur sur les caractéristiques environnementales, ou environnementales et sociales, de biens ou de services
+- **Titre** : et à l’économie circulaire) Affichage informant le consommateur sur les caractéristiques environnementales, ou environnementales et sociales, de biens ou de services
 
 |  |
 | --- |
@@ -410,7 +410,7 @@ Enfin, s’agissant du décret en Conseil d’État qui viendra, pour les biens 
 <!-- entete-page: — 20 — -->
 
 <!-- tableau id=p020-t114 pages=20 -->
-Article 2 (articles L. 121-8 [nouveau] et L. 312-9 du code de l’éducation) Éducation à l’environnement et au développement durable
+- **Titre** : Article 2 (articles L. 121-8 [nouveau] et L. 312-9 du code de l’éducation) Éducation à l’environnement et au développement durable
 
 |  |
 | --- |
@@ -462,7 +462,7 @@ Outre un amendement rédactionnel de la rapporteure (CS4225), la commission spé
 <!-- entete-page: — 23 — -->
 
 <!-- tableau id=p023-t114 pages=23 -->
-Article 3 (article L. 421-8 du code de l’éducation) Comité d’éducation à la santé, à la citoyenneté et à l’environnement
+- **Titre** : Article 3 (article L. 421-8 du code de l’éducation) Comité d’éducation à la santé, à la citoyenneté et à l’environnement
 
 |  |
 | --- |
@@ -523,10 +523,8 @@ CHAPITRE II Encadrer et réguler la publicité
 
 Article 4 (articles L. 581-25-1 et L. 581-35-1 [nouveaux] et article L. 581-40 du code de l’environnement)
 
-# Interdiction de la publicité en faveur des énergies fossiles
-
 <!-- tableau id=p026-t155 pages=26 -->
-Interdiction de la publicité en faveur des énergies fossiles
+- **Titre** : Interdiction de la publicité en faveur des énergies fossiles
 
 |  |
 | --- |
@@ -644,10 +642,8 @@ La commission spéciale a également adopté cinq amendements rédactionnels (CS
 
 Article 4 bis (nouveau) (article L. 328-2 [nouveau] du code de la route) Sanctions en cas de non-respect de l’obligation de faire figurer un message
 
-# sur les publicités en faveur des véhicules terrestres à moteur
-
 <!-- tableau id=p032-t125 pages=32 -->
-sur les publicités en faveur des véhicules terrestres à moteur
+- **Titre** : sur les publicités en faveur des véhicules terrestres à moteur
 
 |  |
 | --- |
@@ -666,10 +662,8 @@ Un nouvel article L. 328-2 du code de la route prévoit ainsi que, dans des cond
 
 Article 5 (articles 14 et 18 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication)
 
-# Codes de bonne conduite des annonceurs et médias audiovisuels
-
 <!-- tableau id=p033-t114 pages=33 -->
-Codes de bonne conduite des annonceurs et médias audiovisuels
+- **Titre** : Codes de bonne conduite des annonceurs et médias audiovisuels
 
 |  |
 | --- |
@@ -829,10 +823,8 @@ Outre deux amendements rédactionnels CS5022 et CS5023 de la rapporteure, la com
 
 Article 5 bis (nouveau) Rapport sur l’impact environnemental des différents modes de réception de
 
-# la télévision et des services de médias audiovisuels à la demande
-
 <!-- tableau id=p041-t226 pages=41 -->
-la télévision et des services de médias audiovisuels à la demande
+- **Titre** : la télévision et des services de médias audiovisuels à la demande
 
 |  |
 | --- |
@@ -852,7 +844,7 @@ Article 6 (articles L. 581-3-1 [nouveau], L. 581-6, L. 581-9, L. 581-14-2 [abrog
 L. 581-35 et L. 581-40 du code de l’environnement ; article L. 5211-9-2 du code général des
 
 <!-- tableau id=p042-t142 pages=42 -->
-collectivités territoriales) Pouvoir de police de la publicité confié au maire
+- **Titre** : collectivités territoriales) Pouvoir de police de la publicité confié au maire
 
 |  |
 | --- |
@@ -1000,10 +992,8 @@ En effet, le transfert systématique du pouvoir de police de publicité des pré
 
 Article 7 (articles L. 581-14-4 [nouveau] et L. 581-27 du code de l’environnement) Possibilité pour le règlement local de publicité d’encadrer les publicités
 
-# à l’intérieur des vitrines
-
 <!-- tableau id=p048-t247 pages=48 -->
-à l’intérieur des vitrines
+- **Titre** : à l’intérieur des vitrines
 
 |  |
 | --- |
@@ -1083,10 +1073,8 @@ Outre trois amendements rédactionnels de la rapporteure (CS5025, CS5026, CS5027
 
 Article 8 (articles L. 581-15 et L. 581-26 du code de l’environnement)
 
-# Interdiction des avions publicitaires
-
 <!-- tableau id=p052-t114 pages=52 -->
-Interdiction des avions publicitaires
+- **Titre** : Interdiction des avions publicitaires
 
 |  |
 | --- |
@@ -1162,7 +1150,7 @@ III.  LES TRAVAUX DE LA COMMISSION SPÉCIALE
 Outre l’amendement rédactionnel CS5029 de la rapporteure, la commission spéciale a adopté, malgré un avis défavorable du Gouvernement, les amendements identiques CS4150 de la rapporteure, CS1807 de M. Dominique Potier (Soc), CS2641 de Mme Émilie Cariou (NI) et CS4616 de M. Jean-Charles Colas-Roy (LaREM) visant à inscrire directement à l’article L. 581-15 du code de l’environnement l’interdiction de la publicité dans les airs.
 
 <!-- tableau id=p055-t313 pages=55 -->
-Article 9 (article L. 541-15-15 du code de l’environnement) Expérimentation d’un dispositif « Oui pub »
+- **Titre** : Article 9 (article L. 541-15-15 du code de l’environnement) Expérimentation d’un dispositif « Oui pub »
 
 |  |
 | --- |
@@ -1263,10 +1251,8 @@ Outre quatre amendements rédactionnels de la rapporteure (CS5030, CS5031, CS503
 
 Article 10 (article L. 541-15-10 du code de l’environnement) Interdiction de la distribution d’échantillons aux consommateurs sans
 
-# demande expresse de leur part
-
 <!-- tableau id=p060-t125 pages=60 -->
-demande expresse de leur part
+- **Titre** : demande expresse de leur part
 
 |  |
 | --- |
@@ -1334,7 +1320,7 @@ III.  LES TRAVAUX DE LA COMMISSION SPÉCIALE
 CHAPITRE III Accélérer le développement de la vente en vrac et de la consigne du verre
 
 <!-- tableau id=p063-t145 pages=63 -->
-Article 11 Surface consacrée à la vente en vrac dans les commerces
+- **Titre** : Article 11 Surface consacrée à la vente en vrac dans les commerces
 
 |  |
 | --- |
@@ -1431,7 +1417,7 @@ Un décret devra préciser les objectifs à atteindre, en fonction des catégori
 <!-- entete-page: — 67 — -->
 
 <!-- tableau id=p067-t114 pages=67 -->
-Article 12 (article L. 541-10-11 du code de l’environnement) Généralisation de la consigne des emballages en verre
+- **Titre** : Article 12 (article L. 541-10-11 du code de l’environnement) Généralisation de la consigne des emballages en verre
 
 |  |
 | --- |
@@ -1549,7 +1535,7 @@ CHAPITRE IER Verdir l’économie
 Article 13 (articles L. 111-4-1 [nouveau], L. 111-5, L. 131-2-1 [nouveau], L. 224-67, L. 224-112 [nouveau],
 
 <!-- tableau id=p075-t231 pages=75 -->
-L. 242-47, L. 242-49 [nouveau] et L. 511-6 du code de la consommation) Mise à disposition de pièces détachées pour certaines catégories de produits
+- **Titre** : L. 242-47, L. 242-49 [nouveau] et L. 511-6 du code de la consommation) Mise à disposition de pièces détachées pour certaines catégories de produits
 
 |  |
 | --- |
@@ -1666,7 +1652,9 @@ trottinettes et patinettes électriques, gyropodes, monoroues et hoverboards.
 
 D’après le rapport « Les Français et la réparation » édité en mars 2020 par l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) (1), voici les données relatives au taux de réparation de ces catégories de biens ainsi que leurs modalités de réparation :
 
-<!-- tableau id=p079-t313 pages=79 unite="(en pourcentages)" -->
+<!-- tableau id=p079-t313 pages=79 -->
+- **Unité** : (en pourcentages)
+
 |  | Taux de réparation sur les articles ayant subi une casse ou une panne | Sur les articles ayant subi une réparation › Taux de réparation chez un professionnel | Sur les articles ayant subi une réparation › Taux d’auto-réparation |
 | --- | --- | --- | --- |
 | Articles de bricolage et de jardin (outillage mécanique) | 40 | 29 | 71 |
@@ -1674,9 +1662,9 @@ D’après le rapport « Les Français et la réparation » édité en mars 2020
 | Vélos classiques | 63 | 28 | 72 |
 | Vélos à assistance électrique | 29 | 42 | 58 |
 | Trottinettes électriques, hoverboards, monoroues, gyropodes, etc. | 31 | 35 | 65 |
-<!-- /tableau -->
 
-Source : ADEME
+- **Source** : ADEME
+<!-- /tableau -->
 
 Les données issues de cette même étude montrent que pour les articles de bricolage par exemple, hors tondeuse à gazon thermique, « la réparation va de soi, mais dans la pratique le recours à la réparation est plus faible que l’intention exprimée ».
 
@@ -1729,10 +1717,8 @@ Enfin, l’adoption des amendements identiques CS1445 de M. Bazin (LR), CS4699 d
 
 Article 14 (article L.111-6 du code de la recherche) Cohérence de la stratégie nationale de recherche avec la stratégie nationale
 
-# bas carbone et avec la stratégie nationale pour la biodiversité
-
 <!-- tableau id=p082-t377 pages=82 -->
-bas carbone et avec la stratégie nationale pour la biodiversité
+- **Titre** : bas carbone et avec la stratégie nationale pour la biodiversité
 
 |  |
 | --- |
@@ -1822,10 +1808,8 @@ Article 15 (articles L. 2111-2, L. 2111-3, L. 2112-2, L. 2152-7, L. 2312-1, L. 2
 
 L. 2352-2 [nouveau] du code de la commande publique) Renforcer les clauses et les critères environnementaux
 
-# dans les marchés publics
-
 <!-- tableau id=p086-t354 pages=86 -->
-dans les marchés publics
+- **Titre** : dans les marchés publics
 
 |  |
 | --- |
@@ -1869,14 +1853,14 @@ Dans un rapport du Conseil économique, social et environnemental (CESE) intitul
 LES CLAUSES ENVIRONNEMENTALES DANS LES MARCHÉS PUBLICS
 
 <!-- tableau id=p088-t341 pages=88 -->
-D’UN MONTANT SUPÉRIEUR À 90 000 € HT
+- **Titre** : D’UN MONTANT SUPÉRIEUR À 90 000 € HT
 
 | 2015 › Nombre | 2015 › Montant | 2018 › Nombre | 2018 › Montant |
 | --- | --- | --- | --- |
 | 11,8 % | 14 % | 13,6 % | 18,6 % |
-<!-- /tableau -->
 
-Source : Observatoire économique de la commande publique, 2e assemblée plénière, 2019
+- **Source** : Observatoire économique de la commande publique, 2e assemblée plénière, 2019
+<!-- /tableau -->
 
 C.  LES CRITÈRES D’ATTRIBUTION DU MARCHÉ
 
@@ -2229,10 +2213,8 @@ Troisièmement, il est précisé que le CSE peut recourir à un expert-comptable
 
 Article 17 (article L. 6123-3 du code du travail) Modification de la gouvernance des CREFOP afin de mieux
 
-# prendre en compte les enjeux liés à la transition écologique
-
 <!-- tableau id=p103-t375 pages=103 -->
-prendre en compte les enjeux liés à la transition écologique
+- **Titre** : prendre en compte les enjeux liés à la transition écologique
 
 |  |
 | --- |
@@ -2291,10 +2273,8 @@ La commission a adopté deux amendements de la rapporteure : un amendement CS364
 
 Article 18 (article L. 6332-1 du code du travail) Rôle des OPCO dans l’accompagnement des entreprises
 
-# sur les enjeux relatifs à la transition écologique
-
 <!-- tableau id=p106-t125 pages=106 -->
-sur les enjeux relatifs à la transition écologique
+- **Titre** : sur les enjeux relatifs à la transition écologique
 
 |  |
 | --- |
@@ -2380,7 +2360,7 @@ La commission a adopté les amendements identiques CS413 de Mme Beauvais et plus
 CHAPITRE III Protéger les écosystèmes et la diversité biologique
 
 <!-- tableau id=p109-t496 pages=109 -->
-Article 19 (article L. 210-1 du code de l’environnement) Garantir et préserver l’ensemble des hydrosystèmes
+- **Titre** : Article 19 (article L. 210-1 du code de l’environnement) Garantir et préserver l’ensemble des hydrosystèmes
 
 |  |
 | --- |
@@ -2469,7 +2449,7 @@ La commission spéciale a adopté l’amendement CS5287 de la rapporteure suppri
 Elle a également adopté les amendements identiques de la rapporteure (CS5286) et du groupe de La République en Marche (CS4719), sous-amendés par M. Jimmy Pahun (CS5372), précisant les écosystèmes aquatiques dont il importe de préserver, voire de restaurer, le bon fonctionnement : il s’agit des écosystèmes de surface comme des souterrains, d’eau douce aussi bien que marins ; cela concerne également des zones humides. Les articles suivant l’article L. 210-1 faisant la distinction, il était en effet nécessaire de lever les éventuelles ambiguïtés sur le périmètre visé.
 
 <!-- tableau id=p115-t217 pages=115 -->
-Article 19 bis (nouveau) Renforcer la protection des ressources en eau souterraine stratégiques
+- **Titre** : Article 19 bis (nouveau) Renforcer la protection des ressources en eau souterraine stratégiques
 
 |  |
 | --- |
@@ -2513,10 +2493,8 @@ Enfin, en l’absence de SAGE, les schémas de cohérence territoriale (SCoT) ou
 
 Article 20 (articles L. 161-1, L. 163-6, L. 163-9, L. 171-3 [nouveau] et L. 661-3 du code minier)
 
-# Renforcer l’encadrement des travaux miniers et de leur arrêt
-
 <!-- tableau id=p117-t221 pages=117 -->
-Renforcer l’encadrement des travaux miniers et de leur arrêt
+- **Titre** : Renforcer l’encadrement des travaux miniers et de leur arrêt
 
 |  |
 | --- |
@@ -2732,10 +2710,8 @@ Cet aménagement pourra s’appliquer aussi aux futurs arrêts des travaux minie
 
 Article 20 bis (nouveau) (articles L. 113-1 et L. 113-2 [nouveaux] du code minier)
 
-# Créer un Conseil national des mines
-
 <!-- tableau id=p127-t236 pages=127 -->
-Créer un Conseil national des mines
+- **Titre** : Créer un Conseil national des mines
 
 |  |
 | --- |
@@ -2756,10 +2732,8 @@ Ce conseil sera composé de trois députés, deux sénateurs et dix-huit membres
 
 Article 20 ter (nouveau) (article L. 511-1 du code minier) Habiliter les agents de l’OFB et de l’ONF à constater les infractions au code
 
-# minier sur tout le territoire de la Guyane
-
 <!-- tableau id=p128-t125 pages=128 -->
-minier sur tout le territoire de la Guyane
+- **Titre** : minier sur tout le territoire de la Guyane
 
 |  |
 | --- |
@@ -2781,7 +2755,7 @@ Cette extension des personnels et des périmètres de compétence participera au
 <!-- entete-page: — 129 — -->
 
 <!-- tableau id=p129-t114 pages=129 -->
-Article 20 quater (nouveau) (articles L. 512-1, L. 512-2 et L. 621-8-3 du code minier) Renforcer les sanctions prévues par le code minier
+- **Titre** : Article 20 quater (nouveau) (articles L. 512-1, L. 512-2 et L. 621-8-3 du code minier) Renforcer les sanctions prévues par le code minier
 
 |  |
 | --- |
@@ -2824,10 +2798,8 @@ Article 20 quinquies (nouveau)
 
 (article L. 621-8 du code minier) Étendre le report du début de la garde à vue, autorisé en Guyane, à
 
-# l’ensemble des infractions au code minier
-
 <!-- tableau id=p130-t491 pages=130 -->
-l’ensemble des infractions au code minier
+- **Titre** : l’ensemble des infractions au code minier
 
 |  |
 | --- |
@@ -2854,7 +2826,7 @@ Et pour consolider encore le dispositif de lutte contre les activités clandesti
 <!-- entete-page: — 132 — -->
 
 <!-- tableau id=p132-t104 pages=132 -->
-Article 21 Habilitation du Gouvernement à réformer par ordonnance le code minier
+- **Titre** : Article 21 Habilitation du Gouvernement à réformer par ordonnance le code minier
 
 |  |
 | --- |
@@ -3428,10 +3400,8 @@ CHAPITRE IV Favoriser des énergies renouvelables
 
 Article 22 (articles L. 141-3 et L. 141-5-1 [nouveau] du code de l’énergie, articles L. 4251-1 et L. 4251-2 du code général des collectivités territoriales et article L. 222-1 du code de l’environnement) Décliner les objectifs nationaux de développement des énergies renouvelables
 
-# au niveau régional
-
 <!-- tableau id=p158-t390 pages=158 -->
-au niveau régional
+- **Titre** : au niveau régional
 
 |  |
 | --- |
@@ -3567,7 +3537,7 @@ Enfin, la rapporteure a indiqué travailler sur l’instauration de conférences
 La rapporteure travaille également sur un autre calendrier de révision des schémas régionaux qui soit coordonné avec l’adaptation de ces mêmes schémas aux nouveaux objectifs de lutte contre l’artificialisation des sols (cf. le commentaire de l’article 49).
 
 <!-- tableau id=p165-t273 pages=165 -->
-Article 22 bis (nouveau) Ratification d’ordonnances dans le domaine de l’énergie
+- **Titre** : Article 22 bis (nouveau) Ratification d’ordonnances dans le domaine de l’énergie
 
 |  |
 | --- |
@@ -3638,7 +3608,7 @@ Sur proposition de la rapporteure, la commission spéciale a adopté l’amendem
 <!-- entete-page: — 169 — -->
 
 <!-- tableau id=p169-t112 pages=169 -->
-Article 23 (article L. 141-2 du code de l’énergie) Développement des énergies renouvelables citoyennes
+- **Titre** : Article 23 (article L. 141-2 du code de l’énergie) Développement des énergies renouvelables citoyennes
 
 |  |
 | --- |
@@ -3726,7 +3696,7 @@ III.  LES TRAVAUX DE LA COMMISSION SPÉCIALE
 La commission spéciale a adopté une correction rédactionnelle proposée par la rapporteure (CS5281).
 
 <!-- tableau id=p172-t413 pages=172 -->
-Article 24 (article L. 111-18-1 du code de l’urbanisme) Abaisser le seuil de l’obligation d’installer du photovoltaïque ou des toits végétalisés sur les bâtiments professionnels et entrepôts
+- **Titre** : Article 24 (article L. 111-18-1 du code de l’urbanisme) Abaisser le seuil de l’obligation d’installer du photovoltaïque ou des toits végétalisés sur les bâtiments professionnels et entrepôts
 
 |  |
 | --- |
@@ -3829,10 +3799,8 @@ Section 1 Dispositions de programmation
 
 Article 25 (article 73 de la loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités)
 
-# Objectif de commercialisation de voitures neuves fortement émettrices de CO2 à l’horizon 2030
-
 <!-- tableau id=p177-t287 pages=177 -->
-Objectif de commercialisation de voitures neuves fortement émettrices de CO2 à l’horizon 2030
+- **Titre** : Objectif de commercialisation de voitures neuves fortement émettrices de CO2 à l’horizon 2030
 
 |  |
 | --- |
@@ -3930,10 +3898,8 @@ Article 26 (article L. 1214-2 du code des transports et article L. 2213-2 du cod
 
 territoriales) Incitations au développement de parkings relais ainsi qu’à la mise en place de
 
-# stationnements sécurisés pour vélos et engins de déplacement personnel
-
 <!-- tableau id=p181-t177 pages=181 -->
-stationnements sécurisés pour vélos et engins de déplacement personnel
+- **Titre** : stationnements sécurisés pour vélos et engins de déplacement personnel
 
 |  |
 | --- |
@@ -4005,7 +3971,7 @@ III.  LES TRAVAUX DE LA COMMISSION SPÉCIALE
 Outre une série d’amendements rédactionnels, la commission spéciale a adopté un amendement CS3065 du rapporteur qui vise à favoriser l’intermodalité entre les mobilités actives et les transports en commun en précisant que les plans de mobilité doivent prévoir, outre la localisation et le nombre de places de stationnement des parkings relais, la mise en place de stationnements sécurisés pour les vélos et les engins de déplacement personnel à proximité des gares ou aux entrées de villes.
 
 <!-- tableau id=p184-t297 pages=184 -->
-Article 27 (articles L. 2213-4-1 et L. 5211-9-2 du code général des collectivités territoriales) Création et mise en œuvre des zones à faibles émissions mobilité
+- **Titre** : Article 27 (articles L. 2213-4-1 et L. 5211-9-2 du code général des collectivités territoriales) Création et mise en œuvre des zones à faibles émissions mobilité
 
 |  |
 | --- |
@@ -4105,10 +4071,8 @@ La commission spéciale a également adopté deux amendements de M. Jean-Luc Fug
 
 Article 27 bis (nouveau) Rapport sur la circulation des véhicules de collection
 
-# dans les zones à faibles émissions mobilité
-
 <!-- tableau id=p189-t288 pages=189 -->
-dans les zones à faibles émissions mobilité
+- **Titre** : dans les zones à faibles émissions mobilité
 
 |  |
 | --- |
@@ -4152,10 +4116,8 @@ véhicules dédiés au transport de produits sanguins et d’organes humaines, l
 
 Article 28 Obligation d’expérimenter la création de voies réservées à proximité
 
-# des zones à faibles émissions mobilité
-
 <!-- tableau id=p191-t116 pages=191 -->
-des zones à faibles émissions mobilité
+- **Titre** : des zones à faibles émissions mobilité
 
 |  |
 | --- |
@@ -4268,7 +4230,7 @@ Enfin, la commission a adopté deux amendements du rapporteur :
 <!-- entete-page: — 195 — -->
 
 <!-- tableau id=p195-t114 pages=195 -->
-Article 29 (articles L. 1241-2 et L. 2121-3 du code des transports) Mesures de tarification attractive des trains régionaux
+- **Titre** : Article 29 (articles L. 1241-2 et L. 2121-3 du code des transports) Mesures de tarification attractive des trains régionaux
 
 |  |
 | --- |
@@ -4319,7 +4281,7 @@ Améliorer le transport routier de marchandises et réduire ses émissions
 Section 1 Dispositions de programmation
 
 <!-- tableau id=p197-t291 pages=197 -->
-Article 30 Objectif de suppression de l’avantage fiscal dont bénéficient les transporteurs routiers de marchandises sur le carburant à l’horizon 2030
+- **Titre** : Article 30 Objectif de suppression de l’avantage fiscal dont bénéficient les transporteurs routiers de marchandises sur le carburant à l’horizon 2030
 
 |  |
 | --- |
@@ -4344,17 +4306,18 @@ Les tarifs de la TICPE sont fixés, pour chaque produit, à l’article 265 du c
 
 Alors que la loi de finances pour 2018 prévoyait une hausse progressive de 10,40 euros par hectolitre par an de la composante carbone entre 2018 et 2022, passant ainsi de 44,60 euros en 2018 à 86,20 euros en 2022, la loi de finances pour 2019 a gelé cette trajectoire au niveau de 2018. L’évolution des tarifs de TICPE applicables aux principaux produits pétroliers utilisés comme carburants depuis 2014 est retracée dans le tableau ci-après.
 
-<!-- tableau id=p198-t331 pages=198 unite="(en euros par hectolitre)" -->
-TARIF DE TICPE PAR TYPE DE CARBURANT
+<!-- tableau id=p198-t331 pages=198 -->
+- **Titre** : TARIF DE TICPE PAR TYPE DE CARBURANT
+- **Unité** : (en euros par hectolitre)
 
 |  | 2014 | 2015 | 2016 | 2017 | Depuis 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Gazole | 42,84 | 46,82 | 49,81 | 53,07 | 59,40 |
 | SP95-E10 | 60,69 | 62,41 | 62,12 | 63,07 | 66,29 |
 | SP95-E5 | 60,69 | 62,41 | 64,12 | 65,07 | 68,29 |
-<!-- /tableau -->
 
-Source : article 265 du code des douanes.
+- **Source** : article 265 du code des douanes.
+<!-- /tableau -->
 
 Ne sont notamment pas assujettis à la TICPE, en application de l’article 265 bis du code des douanes, les produits énergétiques visés à l’article 265 du même code lorsqu’ils sont utilisés :
 
@@ -4433,7 +4396,7 @@ Section 2 Autres dispositions
 Article 31 (article L. 3314-1 du code des transports et article 11 de la loi n° 2009-967 du 3 août 2009 de
 
 <!-- tableau id=p202-t166 pages=202 -->
-programmation relative à la mise en œuvre du Grenelle de l’environnement) Formation à l’éco-conduite des conducteurs routiers professionnels
+- **Titre** : programmation relative à la mise en œuvre du Grenelle de l’environnement) Formation à l’éco-conduite des conducteurs routiers professionnels
 
 |  |
 | --- |
@@ -4519,10 +4482,8 @@ La commission spéciale a adopté deux amendements du rapporteur :
 
 Article 32 Habilitation à légiférer par voie d’ordonnance pour mettre en place une contribution régionale
 
-# sur le transport routier de marchandises
-
 <!-- tableau id=p206-t128 pages=206 -->
-sur le transport routier de marchandises
+- **Titre** : sur le transport routier de marchandises
 
 |  |
 | --- |
@@ -4596,7 +4557,7 @@ Outre deux amendements rédactionnels du rapporteur et un amendement rédactionn
 Article 33 (article L. 225-102-1 du code de commerce et article L. 229-25-1 [nouveau] du code de
 
 <!-- tableau id=p209-t372 pages=209 -->
-l’environnement) Prise en compte des émissions liées au transport dans la déclaration annuelle de performance extra-financière
+- **Titre** : l’environnement) Prise en compte des émissions liées au transport dans la déclaration annuelle de performance extra-financière
 
 |  |
 | --- |
@@ -4684,10 +4645,8 @@ Mieux associer les habitants aux actions des autorités organisatrices de la mob
 
 Article 34 (article L. 1231-5 du code des transports) Composition et consultation du comité des partenaires
 
-# des autorités organisatrices de la mobilité
-
 <!-- tableau id=p213-t425 pages=213 -->
-des autorités organisatrices de la mobilité
+- **Titre** : des autorités organisatrices de la mobilité
 
 |  |
 | --- |
@@ -4761,10 +4720,8 @@ Section 1 Dispositions de programmation
 
 Article 35 Objectif de fixation d’un prix du carbone suffisant
 
-# pour le transport aérien à l’horizon 2025
-
 <!-- tableau id=p217-t211 pages=217 -->
-pour le transport aérien à l’horizon 2025
+- **Titre** : pour le transport aérien à l’horizon 2025
 
 |  |
 | --- |
@@ -4889,7 +4846,7 @@ Un autre amendement, CS4723 de Mme Souad Zitouni (LaREM), complète l’article 
 Section 2 Autres dispositions
 
 <!-- tableau id=p223-t322 pages=223 -->
-Article 36 A (nouveau) Demande de rapport au Gouvernement sur la tarification des billets d’avion
+- **Titre** : Article 36 A (nouveau) Demande de rapport au Gouvernement sur la tarification des billets d’avion
 
 |  |
 | --- |
@@ -4916,10 +4873,8 @@ Dans ce contexte, l’amendement CS5065 du rapporteur adopté par la commission 
 
 Article 36 (article L. 6412-3 du code des transports) Interdiction des vols réguliers en cas d’alternative en train
 
-# d’une durée de moins de deux heures trente
-
 <!-- tableau id=p224-t463 pages=224 -->
-d’une durée de moins de deux heures trente
+- **Titre** : d’une durée de moins de deux heures trente
 
 |  |
 | --- |
@@ -5025,7 +4980,7 @@ Enfin, une évaluation de cette mesure générale devra être effectuée tous le
 S’agissant des trajets en train d’une durée maximum 2 heures 30, critère fixé pour l’interdiction des liaisons aériennes, huit liaisons aériennes aujourd’hui opérées par Air France seraient concernées par la mesure. Les vols effectués sur ces liaisons ont émis, en 2019, 164 000 tonnes de CO2. Il est à noter que l’article 36 interdit l’exploitation de ces liaisons non seulement par Air France mais par toutes les compagnies aériennes françaises ou étrangères à l’avenir.
 
 <!-- tableau id=p230-t386 pages=230 -->
-LIAISONS AÉRIENNES CONCERNÉES PAR L’ARTICLE 36 DU PROJET DE LOI
+- **Titre** : LIAISONS AÉRIENNES CONCERNÉES PAR L’ARTICLE 36 DU PROJET DE LOI
 
 | Liaisons assurées par Air France concernées par l’interdiction | Le cas échéant, fermeture décidée suite à l’épidémie de covid-19 | Taux de correspondance (plus ou moins de 50 %) |
 | --- | --- | --- |
@@ -5037,9 +4992,9 @@ LIAISONS AÉRIENNES CONCERNÉES PAR L’ARTICLE 36 DU PROJET DE LOI
 | ›› Paris-CDG – Lyon | / | Plus de 50 % des passagers sont en correspondance (77,8 %) |
 | ›› Paris CDG – Rennes | / | Plus de 50 % des passagers sont en correspondance (83,1 %) |
 | ›› Paris-CDG – Nantes | / | Plus de 50 % des passagers sont en correspondance (78,6 %) |
-<!-- /tableau -->
 
-Source : Étude d’impact du projet de loi.
+- **Source** : Étude d’impact du projet de loi.
+<!-- /tableau -->
 
 <!-- p. 231 -->
 <!-- entete-page: — 231 — -->
@@ -5076,10 +5031,8 @@ Outre un amendement rédactionnel, l’article 36 a connu deux modifications sui
 
 Article 37 (article L. 122-2-1 [nouveau] du code de l’expropriation pour cause d’utilité publique)
 
-# Impossibilité de déclaration d’utilité publique en cas de construction ou d’extension d’aérodrome
-
 <!-- tableau id=p233-t215 pages=233 -->
-Impossibilité de déclaration d’utilité publique en cas de construction ou d’extension d’aérodrome
+- **Titre** : Impossibilité de déclaration d’utilité publique en cas de construction ou d’extension d’aérodrome
 
 |  |
 | --- |
@@ -5158,10 +5111,8 @@ Outre des amendements rédactionnels, la commission spéciale a adopté un amend
 
 Article 38 (section 7 [nouvelle] du chapitre IX du titre II du livre II du code de l’environnement)
 
-# Mécanisme de compensation des émissions de gaz à effet de serre du secteur aérien à l’intérieur du territoire national
-
 <!-- tableau id=p237-t125 pages=237 -->
-Mécanisme de compensation des émissions de gaz à effet de serre du secteur aérien à l’intérieur du territoire national
+- **Titre** : Mécanisme de compensation des émissions de gaz à effet de serre du secteur aérien à l’intérieur du territoire national
 
 |  |
 | --- |
@@ -5320,10 +5271,8 @@ CHAPITRE IER Rénover les bâtiments
 
 Article 39 (article L. 173-1-1 [nouveau] du code de la construction et de l’habitation) Assise législative donnée aux étiquettes du diagnostic de performance
 
-# énergétique (DPE)
-
 <!-- tableau id=p247-t234 pages=247 -->
-énergétique (DPE)
+- **Titre** : énergétique (DPE)
 
 |  |
 | --- |
@@ -5514,7 +5463,7 @@ Deux autres amendements du rapporteur ont également été adoptés. L’amendem
 Enfin, l’amendement CS5363 du rapporteur apporte une modification de coordination juridique, en supprimant l’alinéa 10 de l’article 39. Le rapporteur a en effet apporté plusieurs amendements rédactionnels dans le texte visant à faire directement référence aux classes du DPE, et notamment aux classes F et G. La précision apportée par l’alinéa 10 concernant les bâtiments à consommation d’énergie excessive n’est dès lors pas utile.
 
 <!-- tableau id=p257-t419 pages=257 -->
-Article 39 bis (nouveau) (articles L. 126-26 et L. 126-33 du code de la construction et de l’habitation) Coordinations juridiques tirant les conséquences de la réforme du DPE
+- **Titre** : Article 39 bis (nouveau) (articles L. 126-26 et L. 126-33 du code de la construction et de l’habitation) Coordinations juridiques tirant les conséquences de la réforme du DPE
 
 |  |
 | --- |
@@ -5529,10 +5478,8 @@ Cet article résulte de l’adoption de l’amendement CS5170 du rapporteur. Cet
 
 Article 39 ter (nouveau) (article L. 111-1 du code de la construction et de l’habitation)
 
-# Définition de la rénovation performante
-
 <!-- tableau id=p258-t167 pages=258 -->
-Définition de la rénovation performante
+- **Titre** : Définition de la rénovation performante
 
 |  |
 | --- |
@@ -5557,10 +5504,8 @@ Cette définition pourra utilement servir de référence pour permettre aux pouv
 
 Article 39 quater (nouveau) (article L. 300-3 du code de la construction et de l’habitation) Ajout de données sur les rénovations énergétiques dans le rapport biannuel
 
-# sur la situation du logement
-
 <!-- tableau id=p259-t125 pages=259 -->
-sur la situation du logement
+- **Titre** : sur la situation du logement
 
 |  |
 | --- |
@@ -5593,10 +5538,8 @@ Cet article répond ainsi à l’une des problématiques soulevées par la missi
 
 Article 39 quinquies (nouveau) (article L. 126-26 du code de la construction et de l’habitation) Informations relatives aux conditions d’aération ou de ventilation dans le
 
-# DPE
-
 <!-- tableau id=p260-t125 pages=260 -->
-DPE
+- **Titre** : DPE
 
 |  |
 | --- |
@@ -5614,10 +5557,8 @@ copropriété des immeubles bâtis, articles 17, 20 et 22 de la loi n° 2019-114
 
 relative à l’énergie et au climat) Généralisation du DPE collectif et simplification
 
-# des obligations d’audits énergétiques
-
 <!-- tableau id=p260-t411 pages=260 -->
-des obligations d’audits énergétiques
+- **Titre** : des obligations d’audits énergétiques
 
 |  |
 | --- |
@@ -5749,7 +5690,7 @@ Les amendements CS5171, CS5172, CS5175, CS5176, CS5177 et CS5178 sont des amende
 Article 41 (articles 17, 17-1, 17-2, 18, 25-3, 25-9 et 25-12 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, article L. 321-11-1 du code de la construction et de l’habitation, article 140 de la loi n° 2018-1021 du
 
 <!-- tableau id=p266-t300 pages=266 -->
-23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique) Interdiction de la hausse des loyers des passoires énergétiques
+- **Titre** : 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique) Interdiction de la hausse des loyers des passoires énergétiques
 
 |  |
 | --- |
@@ -5920,10 +5861,8 @@ La commission a adopté cet article, modifié par neuf amendements du rapporteur
 
 Article 42 (articles 6 et 20-1 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986) Renforcement de la lutte contre les passoires énergétiques en intégrant à
 
-# compter de 2028 les passoires énergétiques dans le dispositif « logement indécent »
-
 <!-- tableau id=p273-t369 pages=273 -->
-compter de 2028 les passoires énergétiques dans le dispositif « logement indécent »
+- **Titre** : compter de 2028 les passoires énergétiques dans le dispositif « logement indécent »
 
 |  |
 | --- |
@@ -6040,7 +5979,7 @@ La commission a adopté cet article, modifié par trois amendements rédactionne
 Article 42 bis (nouveau) (article 7 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant
 
 <!-- tableau id=p279-t191 pages=279 -->
-modification de la loi n° 86-1290 du 23 décembre 1986) Possibilité pour le locataire d’effectuer des travaux de rénovation énergétique
+- **Titre** : modification de la loi n° 86-1290 du 23 décembre 1986) Possibilité pour le locataire d’effectuer des travaux de rénovation énergétique
 
 |  |
 | --- |
@@ -6173,10 +6112,8 @@ l’habitation, article 31 du code général des impôts, article 2374 du code c
 
 opérations portant sur les immeubles et les fonds de commerce) Obligation de réalisation d’un projet de plan pluriannuel de travaux et
 
-# modifications apportées au fonds de travaux
-
 <!-- tableau id=p285-t364 pages=285 -->
-modifications apportées au fonds de travaux
+- **Titre** : modifications apportées au fonds de travaux
 
 |  |
 | --- |
@@ -6416,10 +6353,8 @@ Deux amendements identiques, déposés par Mme Claire Pitollat (LaREM), et M. Vi
 
 Article 44 bis (nouveau) (article 685-2 [nouveau] du code civil) Instauration d’un droit de surplomb pour l’isolation thermique par
 
-# l’extérieur
-
 <!-- tableau id=p296-t404 pages=296 -->
-l’extérieur
+- **Titre** : l’extérieur
 
 |  |
 | --- |
@@ -6442,10 +6377,8 @@ C’est la raison pour laquelle le présent article instaure un droit de surplom
 
 Article 45 Habilitation du Gouvernement à prendre par ordonnances les mesures nécessaires à l’harmonisation des références de classes de DPE ainsi que les
 
-# mesures nécessaires pour créer une police administrative du contrôle des règles de la construction
-
 <!-- tableau id=p297-t285 pages=297 -->
-mesures nécessaires pour créer une police administrative du contrôle des règles de la construction
+- **Titre** : mesures nécessaires pour créer une police administrative du contrôle des règles de la construction
 
 |  |
 | --- |
@@ -6552,10 +6485,8 @@ L’amendement CS5362 réduit le délai de l’habilitation dont dispose le Gouv
 
 Article 45 bis (nouveau) (article L. 173-2 du code de la construction et de l’habitation, articles 18 et 23-1 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, article 5 de la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte, article 25 de la loi n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au climat) Inscription « en dur » des dispositions de coordinations juridiques liées à la
 
-# nouvelle assise législative du DPE
-
 <!-- tableau id=p302-t218 pages=302 -->
-nouvelle assise législative du DPE
+- **Titre** : nouvelle assise législative du DPE
 
 |  |
 | --- |
@@ -6580,10 +6511,8 @@ Il s’agit d’assurer les coordinations juridiques nécessaires du fait de la 
 
 Article 45 ter (nouveau) Ratification de l’ordonnance n° 2020-71 du 29 janvier 2020 relative à la réécriture des règles de construction et recodifiant le livre Ier du code de la
 
-# construction et de l’habitation
-
 <!-- tableau id=p303-t128 pages=303 -->
-construction et de l’habitation
+- **Titre** : construction et de l’habitation
 
 |  |
 | --- |
@@ -6605,7 +6534,7 @@ https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000041506545/
 <!-- entete-page: — 304 — -->
 
 <!-- tableau id=p304-t125 pages=304 -->
-Article 45 quater (nouveau) (article L. 174-1 du code de la construction et de l’habitation) Élargissement du champ des bâtiments soumis aux obligations « tertiaires »
+- **Titre** : Article 45 quater (nouveau) (article L. 174-1 du code de la construction et de l’habitation) Élargissement du champ des bâtiments soumis aux obligations « tertiaires »
 
 |  |
 | --- |
@@ -6661,10 +6590,8 @@ CHAPITRE II Diminuer la consommation d’énergie
 
 Article 46 (article L. 2222-1-1 A [nouveau] du code général de la propriété des personnes publiques)
 
-# Diminuer la consommation d’énergie superflue
-
 <!-- tableau id=p306-t414 pages=306 -->
-Diminuer la consommation d’énergie superflue
+- **Titre** : Diminuer la consommation d’énergie superflue
 
 |  |
 | --- |
@@ -6737,7 +6664,7 @@ CHAPITRE III Lutter contre l’artificialisation des sols en adaptant les règle
 Section 1 Dispositions de programmation
 
 <!-- tableau id=p310-t188 pages=310 -->
-Article 47 Programmation nationale de l’effort de réduction de l’artificialisation
+- **Titre** : Article 47 Programmation nationale de l’effort de réduction de l’artificialisation
 
 |  |
 | --- |
@@ -6870,10 +6797,8 @@ Section 2 Autres dispositions
 
 Article 48 (article L. 101-2 du code de l’urbanisme) Intégration parmi les principes généraux du droit de l’urbanisme d’un
 
-# objectif de réduction de l’artificialisation des sols
-
 <!-- tableau id=p317-t168 pages=317 -->
-objectif de réduction de l’artificialisation des sols
+- **Titre** : objectif de réduction de l’artificialisation des sols
 
 |  |
 | --- |
@@ -6971,10 +6896,8 @@ La commission spéciale a adopté deux amendements rédactionnels du rapporteur 
 
 Article 49 (articles L. 4251-1, L. 4424-9 et L. 4433-7 du code général des collectivités territoriales ; articles L. 123-1, L. 141-3, L. 141-8, L. 151-5, L. 151-9 et L. 161-3 du code de l’urbanisme) Insertion dans les documents d’urbanisme régionaux et territoriaux d’un
 
-# objectif de réduction de moitié de l’artificialisation des sols et conditionnement de l’ouverture à l’urbanisation de nouveaux secteurs
-
 <!-- tableau id=p321-t147 pages=321 -->
-objectif de réduction de moitié de l’artificialisation des sols et conditionnement de l’ouverture à l’urbanisation de nouveaux secteurs
+- **Titre** : objectif de réduction de moitié de l’artificialisation des sols et conditionnement de l’ouverture à l’urbanisation de nouveaux secteurs
 
 |  |
 | --- |
@@ -7258,7 +7181,7 @@ La commission spéciale a adopté deux « paquets » d’amendements de fond pro
 - Le deuxième paquet, constitué des amendements CS5242, CS5243, CS5244, CS5086, CS5246, CS5247, CS5248, CS5250, CS5251, CS5252 et CS5240, adapte les délais prévus dans l’article initial. Ceux-ci prévoient la temporalité de l’intégration des objectifs de réduction de la consommation des espaces naturels, agricoles et forestiers dans les documents de planification et d’urbanisme des échelons régionaux et territoriaux. Du fait des amendements adoptés, les délais sont nettement allongés, comme le montre le doublement du délai pour l’intégration aux SRADDET. Le nouveau texte permet aussi l’adaptation des documents par la procédure de la modification simplifiée. Ces délais sont également articulés avec l’éventuelle procédure de bilan du SCoT ou du PLU(i).
 
 <!-- tableau id=p335-t370 pages=335 -->
-PRINCIPALES MODIFICATIONS DES DÉLAIS DANS LE TEXTE DE LA COMMISSION
+- **Titre** : PRINCIPALES MODIFICATIONS DES DÉLAIS DANS LE TEXTE DE LA COMMISSION
 
 |  | Texte initial | Texte adopté par la commission |
 | --- | --- | --- |
@@ -7292,10 +7215,8 @@ Article 49 bis (nouveau) (article L. 302-1 du code de la construction et de l’
 
 la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs) Création obligatoire d’observatoires de l’habitat et du foncier dans les
 
-# intercommunalités dotées d’un programme local de l’habitat
-
 <!-- tableau id=p337-t145 pages=337 -->
-intercommunalités dotées d’un programme local de l’habitat
+- **Titre** : intercommunalités dotées d’un programme local de l’habitat
 
 |  |
 | --- |
@@ -7339,10 +7260,8 @@ L’article prévoit un délai de deux ans pour la mise en place de ces observat
 
 Article 49 ter (nouveau) (article L. 302-1 du code de la construction et de l’habitation) Obligation de se doter d’un programme local de l’habitat (PLH) pour les
 
-# intercommunalités répondant à certaines caractéristiques
-
 <!-- tableau id=p339-t125 pages=339 -->
-intercommunalités répondant à certaines caractéristiques
+- **Titre** : intercommunalités répondant à certaines caractéristiques
 
 |  |
 | --- |
@@ -7373,10 +7292,8 @@ Il déplace la définition visée plus haut, au sein de l’article L. 302-1 du 
 
 Article 49 quater (nouveau) (article L. 1111-9-1 du code général des collectivités territoriales) Participation du président du SCoT à la conférence territoriale de
 
-# l’action publique (CTAP)
-
 <!-- tableau id=p340-t238 pages=340 -->
-l’action publique (CTAP)
+- **Titre** : l’action publique (CTAP)
 
 |  |
 | --- |
@@ -7419,7 +7336,7 @@ Le présent article, qui résulte de l’amendement CS4188 de Mme Sandra Marsaud
 <!-- entete-page: — 342 — -->
 
 <!-- tableau id=p342-t104 pages=342 -->
-Article 49 quinquies (nouveau) Création du contrat de sobriété foncière
+- **Titre** : Article 49 quinquies (nouveau) Création du contrat de sobriété foncière
 
 |  |
 | --- |
@@ -7439,7 +7356,7 @@ Il prévoit un ensemble d’outils qui doivent permettre aux collectivités de m
 <!-- entete-page: — 343 — -->
 
 <!-- tableau id=p343-t114 pages=343 -->
-Article 50 (article L. 2231-1 [nouveau] du code général des collectivités territoriales) Présentation d’un rapport local annuel sur l’artificialisation des sols
+- **Titre** : Article 50 (article L. 2231-1 [nouveau] du code général des collectivités territoriales) Présentation d’un rapport local annuel sur l’artificialisation des sols
 
 |  |
 | --- |
@@ -7489,10 +7406,8 @@ En outre, la commission spéciale a adopté six amendements rédactionnels du ra
 
 Article 50 bis (nouveau) Création d’un rapport décennal d’évaluation de la stratégie de lutte
 
-# contre l’artificialisation
-
 <!-- tableau id=p345-t238 pages=345 -->
-contre l’artificialisation
+- **Titre** : contre l’artificialisation
 
 |  |
 | --- |
@@ -7513,10 +7428,8 @@ Ce rapport, qui doit être remis par le Gouvernement au Parlement, au plus tard 
 
 Article 51 (article L. 312-4 du code de l’urbanisme) Insertion d’une densité minimale de constructions dans les
 
-# grandes opérations d’urbanisme
-
 <!-- tableau id=p346-t125 pages=346 -->
-grandes opérations d’urbanisme
+- **Titre** : grandes opérations d’urbanisme
 
 |  |
 | --- |
@@ -7599,7 +7512,7 @@ Les GOU associent de manière particulièrement étroite l’État et les collec
 La Convention citoyenne pour le climat a proposé d’interdire toute artificialisation des terres tant que des réhabilitations du bâti existant ou de sites en friche d’activités (commerciales, industrielles, artisanales) sont possibles dans l’enveloppe urbaine existante (proposition SL3.2). On peut considérer que cette proposition a pour objectif de limiter l’étalement urbain tant qu’il est possible d’exploiter et donc de densifier le tissu urbain existant.
 
 <!-- tableau id=p350-t195 pages=350 -->
-La Convention n’a pas souhaité formuler de proposition contraignante quant à la densification
+- **Titre** : La Convention n’a pas souhaité formuler de proposition contraignante quant à la densification
 
 | des tissus urbains, bien que celle-ci soit également interprétable comme une obligation à partir |
 | --- |
@@ -7675,10 +7588,8 @@ Les conclusions de cette étude de densification sont prises en compte dans l’
 
 Article 52 (article L. 752-6 du code de commerce) Encadrement des modalités d’octroi de l’autorisation d’exploitation
 
-# commerciale des projets engendrant une artificialisation des sols
-
 <!-- tableau id=p353-t306 pages=353 -->
-commerciale des projets engendrant une artificialisation des sols
+- **Titre** : commerciale des projets engendrant une artificialisation des sols
 
 |  |
 | --- |
@@ -7796,10 +7707,8 @@ En plus de ces conditions, s’ajoute une quatrième condition obligatoire, à c
 
 Article 52 bis (nouveau) (article L. 141-6 du code de l’urbanisme) Planification obligatoire, dans le document d’aménagement artisanal et
 
-# commercial du SCoT, de l’implantation d’entrepôts logistiques
-
 <!-- tableau id=p359-t125 pages=359 -->
-commercial du SCoT, de l’implantation d’entrepôts logistiques
+- **Titre** : commercial du SCoT, de l’implantation d’entrepôts logistiques
 
 |  |
 | --- |
@@ -7826,10 +7735,8 @@ Ces équilibres doivent être compris au regard de l’impact sur le commerce de
 
 Article 53 (articles L. 318-8-1 [nouveau], L. 318-8-2 [nouveau], L. 300-1 et L. 300-8 [nouveau] du code de l’urbanisme ; article 6 de l’ordonnance n° 2004-632 du 1er juillet 2004 relative aux associations syndicales de copropriétaires) Enrichissement des moyens de connaissance des zones d’activité économique
 
-# et d’intervention dans les zones d’activité en obsolescence urbaine
-
 <!-- tableau id=p360-t198 pages=360 -->
-et d’intervention dans les zones d’activité en obsolescence urbaine
+- **Titre** : et d’intervention dans les zones d’activité en obsolescence urbaine
 
 |  |
 | --- |
@@ -7967,10 +7874,8 @@ En outre, elle a adopté huit amendements rédactionnels du rapporteur.
 
 Article 53 bis (nouveau) (article L. 111-26 [nouveau] du code de l’urbanisme)
 
-# Définition de la friche
-
 <!-- tableau id=p366-t114 pages=366 -->
-Définition de la friche
+- **Titre** : Définition de la friche
 
 |  |
 | --- |
@@ -8013,10 +7918,8 @@ Cet amendement a été sous-amendé par le rapporteur (CS5456), qui a proposé d
 
 Article 54 (articles L. 122-1-1 [nouveau] et L. 126-35-1 [nouveau] du code de la construction et de l’habitation)
 
-# Institution de deux études du potentiel de changement de destination et d’évolution futurs du bâtiment
-
 <!-- tableau id=p368-t125 pages=368 -->
-Institution de deux études du potentiel de changement de destination et d’évolution futurs du bâtiment
+- **Titre** : Institution de deux études du potentiel de changement de destination et d’évolution futurs du bâtiment
 
 |  |
 | --- |
@@ -8091,10 +7994,8 @@ Elle a également adopté un amendement rédactionnel du rapporteur.
 
 Article 54 bis (nouveau) (article L. 126-34, L. 126-35 et L. 181-1 du code de la construction et de l’habitation)
 
-# Dispositions de coordination avec les dispositions de la loi AGEC
-
 <!-- tableau id=p371-t281 pages=371 -->
-Dispositions de coordination avec les dispositions de la loi AGEC
+- **Titre** : Dispositions de coordination avec les dispositions de la loi AGEC
 
 |  |
 | --- |
@@ -8113,10 +8014,8 @@ Les dispositions relatives à ce diagnostic devaient initialement être transcri
 
 Article 55 Habilitation à prendre une ordonnance pour adapter les outils d’urbanisme
 
-# dans le sens de la rationalisation de l’utilisation des sols
-
 <!-- tableau id=p372-t116 pages=372 -->
-dans le sens de la rationalisation de l’utilisation des sols
+- **Titre** : dans le sens de la rationalisation de l’utilisation des sols
 
 |  |
 | --- |
@@ -8152,7 +8051,7 @@ B.  MODIFICATIONS RÉCENTES DU CODE DE L’URBANISME
 Le code de l’urbanisme est très souvent modifié par des dispositions d’ordre législatif et réglementaire. Par exemple, une révision par voie d’ordonnance a récemment modifié et modernisé les dispositions relatives au schéma de cohérence territoriale. Cette révision doit entrer en vigueur au 1er avril 2021. Au total, selon les données transmises par la direction de l’habitat, de l’urbanisme et des paysages, sur les quatre dernières années, le code de l’urbanisme a été modifié 27 fois par loi, 12 fois par ordonnance et 60 fois par décret, selon la répartition retracée dans le tableau ci-dessous :
 
 <!-- tableau id=p373-t302 pages=373 -->
-LES MODIFICATIONS RÉCENTES DU CODE DE L’URBANISME
+- **Titre** : LES MODIFICATIONS RÉCENTES DU CODE DE L’URBANISME
 
 |  | Lois | Ordonnances | Décrets |
 | --- | --- | --- | --- |
@@ -8160,9 +8059,9 @@ LES MODIFICATIONS RÉCENTES DU CODE DE L’URBANISME
 | 2018 | 7 | 2 | 13 |
 | 2019 | 5 | 2 | 18 |
 | 2020 | 6 | 5 | 7 |
-<!-- /tableau -->
 
-Source : direction de l’habitat, de l’urbanisme et des paysages.
+- **Source** : direction de l’habitat, de l’urbanisme et des paysages.
+<!-- /tableau -->
 
 II.  LES DISPOSITIONS DU PROJET DE LOI
 
@@ -8194,10 +8093,8 @@ CHAPITRE IV Lutter contre l’artificialisation des sols pour la protection des 
 
 Article 56 (article L. 110-4 [nouveau] du code de l’environnement) Intégration dans le code de l’environnement de la
 
-# stratégie nationale décennale des aires protégées
-
 <!-- tableau id=p375-t167 pages=375 -->
-stratégie nationale décennale des aires protégées
+- **Titre** : stratégie nationale décennale des aires protégées
 
 |  |
 | --- |
@@ -8325,7 +8222,7 @@ La commission spéciale a adopté deux amendements de fond. Le premier est l’a
 Le deuxième amendement adopté, déposé par M. Alain Perea (CS4315), a fait l’objet d’un avis de sagesse du rapporteur et d’un avis défavorable du Gouvernement. Il précise que la stratégie nationale des aires protégées intègre, dans son élaboration, une dimension culturelle et humaine.
 
 <!-- tableau id=p380-t224 pages=380 -->
-Article 56 bis (nouveau) (article L. 363-1 [nouveau] du code de l’environnement) Limitation de l’accès aux espaces protégés par un arrêté motivé
+- **Titre** : Article 56 bis (nouveau) (article L. 363-1 [nouveau] du code de l’environnement) Limitation de l’accès aux espaces protégés par un arrêté motivé
 
 |  |
 | --- |
@@ -8366,7 +8263,7 @@ II.  LES TRAVAUX DE LA COMMISSION SPÉCIALE
 Le présent article, qui résulte de l’amendement CS5333 du rapporteur, permet au maire et au représentant de l’État dans le département de prendre des arrêtés de réglementation ou d’interdiction de l’accès aux espaces protégés lorsqu’un accès excessif peut porter atteinte soit à leurs caractéristiques écologiques, agricoles, forestières, esthétiques, paysagères, ou touristiques, soit à la protection des espèces animales ou végétales. Comme il est habituel en matière de police, ces arrêtés doivent avoir un caractère proportionné et motivé.
 
 <!-- tableau id=p382-t231 pages=382 -->
-Article 56 ter (nouveau) Prorogation de certains décrets de classement de parcs naturels régionaux
+- **Titre** : Article 56 ter (nouveau) Prorogation de certains décrets de classement de parcs naturels régionaux
 
 |  |
 | --- |
@@ -8393,10 +8290,8 @@ Dans ce contexte, l’amendement CS5489 du Gouvernement, adopté par la commissi
 
 Article 57 (article L. 215-4-1 [nouveau] du code de l’environnement) Rétablissement de la possibilité pour le département d’exercer le droit de préemption au titre des espaces naturels sensibles sur les périmètres sensibles
 
-# et validation des actes réglementaires intervenus dans ce sens depuis 2016
-
 <!-- tableau id=p383-t297 pages=383 -->
-et validation des actes réglementaires intervenus dans ce sens depuis 2016
+- **Titre** : et validation des actes réglementaires intervenus dans ce sens depuis 2016
 
 |  |
 | --- |
@@ -8467,10 +8362,8 @@ La commission spéciale a adopté deux amendements rédactionnels du rapporteur.
 
 Article 57 bis (nouveau) (article L. 215-14 du code de l’urbanisme) Octroi d’un droit de visite du bien pour le titulaire du droit de préemption
 
-# des espaces naturels sensibles
-
 <!-- tableau id=p386-t278 pages=386 -->
-des espaces naturels sensibles
+- **Titre** : des espaces naturels sensibles
 
 |  |
 | --- |
@@ -8528,10 +8421,8 @@ En effet, dans le cadre de l’exercice de son droit de préemption direct ou pa
 
 Article 57 ter (nouveau) (articles L. 161-10 et L. 161-10-1 [nouveau] du code rural et de la pêche maritime, article L. 3222-2 du code général de la propriété des personnes publiques) Interdiction de la décision administrative de désaffectation d’un chemin rural utilisé par le public et précision des conditions de l’échange des
 
-# parcelles sur lesquelles sont sis les chemins ruraux
-
 <!-- tableau id=p388-t306 pages=388 -->
-parcelles sur lesquelles sont sis les chemins ruraux
+- **Titre** : parcelles sur lesquelles sont sis les chemins ruraux
 
 |  |
 | --- |
@@ -8583,10 +8474,8 @@ Article 58 A (nouveau) (article L. 125-5 du code de l’environnement ; articles
 
 de l’habitation ; article 3-3 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs) Adaptation du dispositif d’information acquéreur locataire pour les biens
 
-# exposés au déplacement du trait de côte
-
 <!-- tableau id=p390-t275 pages=390 -->
-exposés au déplacement du trait de côte
+- **Titre** : exposés au déplacement du trait de côte
 
 |  |
 | --- |
@@ -8610,7 +8499,7 @@ Enfin, l’appellation « état des risques naturels et technologiques » est mo
 L’article comprend également les mesures de coordination nécessaires dans le code de la construction et de l’habitation et dans la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs.
 
 <!-- tableau id=p391-t372 pages=391 -->
-Article 58 B (nouveau) (article L. 321-15 [nouveau] du code de l’environnement) Identification par décret des communes exposées à l’érosion littorale
+- **Titre** : Article 58 B (nouveau) (article L. 321-15 [nouveau] du code de l’environnement) Identification par décret des communes exposées à l’érosion littorale
 
 |  |
 | --- |
@@ -8639,10 +8528,8 @@ Le sous-amendement CS5370 de Mme Sophie Panonacle (LaREM) précise que la liste 
 
 Article 58 C (nouveau) (article L. 562‑4‑1 du code de l’environnement) Articulation des documents d’urbanisme avec les dispositions des
 
-# plans de prévention des risques littoraux (PPRL)
-
 <!-- tableau id=p392-t490 pages=392 -->
-plans de prévention des risques littoraux (PPRL)
+- **Titre** : plans de prévention des risques littoraux (PPRL)
 
 |  |
 | --- |
@@ -8661,10 +8548,8 @@ L’objectif est de permettre le développement de projets de territoire sur les
 
 Article 58 D (nouveau) (article L. 4433-7-2 du code général des collectivités territoriales) Dispositions de coordination pour les communes exposées au recul du trait de
 
-# côte dans les régions d’outre-mer
-
 <!-- tableau id=p393-t387 pages=393 -->
-côte dans les régions d’outre-mer
+- **Titre** : côte dans les régions d’outre-mer
 
 |  |
 | --- |
@@ -8689,10 +8574,8 @@ Article 58 E (nouveau) (articles L. 121-19, L. 121-21, L. 121-22-1 à L. 121-22-
 
 l’urbanisme) Adaptation des documents d’urbanisme et des règles d’utilisation des sols des
 
-# communes les plus exposées à l’érosion littorale et dispositions relatives à la réalisation et au financement de travaux d’office
-
 <!-- tableau id=p394-t222 pages=394 -->
-communes les plus exposées à l’érosion littorale et dispositions relatives à la réalisation et au financement de travaux d’office
+- **Titre** : communes les plus exposées à l’érosion littorale et dispositions relatives à la réalisation et au financement de travaux d’office
 
 |  |
 | --- |
@@ -8742,10 +8625,8 @@ Le financement s’effectue via la consignation, auprès de la Caisse des dépô
 
 Article 58 F (nouveau) (articles L. 133-1, L. 133-2, L. 133-4, L. 141-13,  L. 151-5, L. 151-7, L. 151-27 et L. 151-41 du code de l’urbanisme) Adaptations des schémas de cohérence territoriale et des plans locaux
 
-# d’urbanisme des communes exposées à l’érosion littorale
-
 <!-- tableau id=p396-t212 pages=396 -->
-d’urbanisme des communes exposées à l’érosion littorale
+- **Titre** : d’urbanisme des communes exposées à l’érosion littorale
 
 |  |
 | --- |
@@ -8779,10 +8660,8 @@ Les IV et V traitent des dispositions transitoires propres à ces modifications 
 
 Article 58 G (nouveau) (articles L.  210-1 et L. 219-1 à L. 219-13 [nouveaux] du code de l’urbanisme) Création d’un droit de préemption spécifique et prioritaire pour les
 
-# biens exposés à l’érosion littorale
-
 <!-- tableau id=p398-t125 pages=398 -->
-biens exposés à l’érosion littorale
+- **Titre** : biens exposés à l’érosion littorale
 
 |  |
 | --- |
@@ -8829,10 +8708,8 @@ Article 58 I (nouveau) (articles L. 421-5-1 et L. 421-5-2 [nouveaux], L. 421-8, 
 
 L. 462-2 et L. 480-4 du code de l’urbanisme) Régime dérogatoire applicable aux constructions et démolitions dans les
 
-# zones exposées au recul du trait de côte
-
 <!-- tableau id=p400-t135 pages=400 -->
-zones exposées au recul du trait de côte
+- **Titre** : zones exposées au recul du trait de côte
 
 |  |
 | --- |
@@ -8846,10 +8723,8 @@ Ces dispositions tirent donc les conséquences des règles de constructibilité 
 
 Article 58 Habilitation à prendre une ordonnance pour adapter les territoires littoraux
 
-# aux effets du déplacement du trait de côte
-
 <!-- tableau id=p400-t395 pages=400 -->
-aux effets du déplacement du trait de côte
+- **Titre** : aux effets du déplacement du trait de côte
 
 |  |
 | --- |
@@ -9052,10 +8927,8 @@ de serre
 
 Article 59 (articles L. 230-5-6 et L. 230-5-6-1 [nouveau] du code rural et de la pêche maritime)
 
-# Expérimentation d’un choix végétarien quotidien dans la restauration collective publique
-
 <!-- tableau id=p411-t245 pages=411 -->
-Expérimentation d’un choix végétarien quotidien dans la restauration collective publique
+- **Titre** : Expérimentation d’un choix végétarien quotidien dans la restauration collective publique
 
 |  |
 | --- |
@@ -9194,10 +9067,8 @@ L’article 59 a également été complété par un amendement CS3721 de Mme Yol
 
 Article 59 bis (nouveau) (article L. 230-5 du code rural et de la pêche maritime) Exclusion, en restauration publique, des denrées alimentaires issues de
 
-# cultures cellulaires ou tissulaires dérivées d’animaux
-
 <!-- tableau id=p417-t203 pages=417 -->
-cultures cellulaires ou tissulaires dérivées d’animaux
+- **Titre** : cultures cellulaires ou tissulaires dérivées d’animaux
 
 |  |
 | --- |
@@ -9215,7 +9086,7 @@ L’objectif de ce dispositif est avant tout d’exclure la viande « synthétiq
 <!-- entete-page: — 418 — -->
 
 <!-- tableau id=p418-t114 pages=418 -->
-Article 59 ter (nouveau) (article L. 534-1 [nouveau] du code de l’éducation) Modulation des tarifs de restauration scolaire
+- **Titre** : Article 59 ter (nouveau) (article L. 534-1 [nouveau] du code de l’éducation) Modulation des tarifs de restauration scolaire
 
 |  |
 | --- |
@@ -9244,10 +9115,8 @@ Le dispositif est gagé.
 
 Article 59 quater (nouveau) Expérimentation, en restauration collective publique, d’une solution de
 
-# réservation des repas
-
 <!-- tableau id=p419-t235 pages=419 -->
-réservation des repas
+- **Titre** : réservation des repas
 
 |  |
 | --- |
@@ -9270,10 +9139,8 @@ Un décret en Conseil d’État précisera les modalités d’application de l�
 
 Article 60 (articles L. 230-5-1, L. 230-5-2, L. 230-5-3 et L. 230-5-4 du code rural et de la pêche maritime) Extension à la restauration collective privée de l’obligation d’améliorer la
 
-# qualité des repas servis
-
 <!-- tableau id=p420-t125 pages=420 -->
-qualité des repas servis
+- **Titre** : qualité des repas servis
 
 |  |
 | --- |
@@ -9643,10 +9510,8 @@ Un amendement CS5312 de conséquence et un amendement rédactionnel CS5296 de la
 
 Article 60 bis (nouveau) Rapports du Gouvernement sur l’instauration d’un « chèque alimentation
 
-# durable »
-
 <!-- tableau id=p431-t422 pages=431 -->
-durable »
+- **Titre** : durable »
 
 |  |
 | --- |
@@ -9675,10 +9540,8 @@ Ces deux rapports constituent une première réponse à la recommandation des me
 
 Article 61 (article L. 1 du code rural et de la pêche maritime et article L. 3231-1 du code de la santé publique)
 
-# Codification d’une stratégie nationale pour l’alimentation, la nutrition et le climat
-
 <!-- tableau id=p432-t376 pages=432 -->
-Codification d’une stratégie nationale pour l’alimentation, la nutrition et le climat
+- **Titre** : Codification d’une stratégie nationale pour l’alimentation, la nutrition et le climat
 
 |  |
 | --- |
@@ -9850,10 +9713,8 @@ Section 1 Dispositions de programmation
 
 Article 62 Présentation d’un rapport relatif à l’instauration d’une redevance sur les
 
-# engrais azotés minéraux conditionnée à la trajectoire de réduction des émissions de protoxyde d’azote (N2O) et d’ammoniac (NH3)
-
 <!-- tableau id=p440-t211 pages=440 -->
-engrais azotés minéraux conditionnée à la trajectoire de réduction des émissions de protoxyde d’azote (N2O) et d’ammoniac (NH3)
+- **Titre** : engrais azotés minéraux conditionnée à la trajectoire de réduction des émissions de protoxyde d’azote (N2O) et d’ammoniac (NH3)
 
 |  |
 | --- |
@@ -9873,8 +9734,9 @@ L’article L. 213-10-8 du code de l’environnement, issu de la loi n° 2006-17
 <!-- p. 441 -->
 <!-- entete-page: — 441 — -->
 
-<!-- tableau id=p441-t098 pages=441 unite="(en euros par kg)" -->
-TAUX DES REDEVANCES POUR POLLUTIONS DIFFUSES (1)
+<!-- tableau id=p441-t098 pages=441 -->
+- **Titre** : TAUX DES REDEVANCES POUR POLLUTIONS DIFFUSES (1)
+- **Unité** : (en euros par kg)
 
 | Substances | Taux |
 | --- | --- |
@@ -9884,9 +9746,9 @@ TAUX DES REDEVANCES POUR POLLUTIONS DIFFUSES (1)
 | Substances relevant du 4° du II | 0,9 |
 | Substances relevant du 5° du II | 5,0 |
 | Substances relevant du 6° du II | 2,5 |
-<!-- /tableau -->
 
-Source : article L. 213-10-8 du code de l’environnement
+- **Source** : article L. 213-10-8 du code de l’environnement
+<!-- /tableau -->
 
 B.  LES OBJECTIFS DE RÉDUCTION DES ÉMISSIONS D’AMMONIAC ET DE
 
@@ -9951,10 +9813,8 @@ Section 2 Autres dispositions
 
 Article 63 Définition par décret d’une trajectoire annuelle de réduction des émissions de
 
-# protoxyde d’azote et d’ammoniac du secteur agricole
-
 <!-- tableau id=p444-t268 pages=444 -->
-protoxyde d’azote et d’ammoniac du secteur agricole
+- **Titre** : protoxyde d’azote et d’ammoniac du secteur agricole
 
 |  |
 | --- |
@@ -9982,7 +9842,7 @@ Les travaux de la commission spéciale ont renforcé le contrôle parlementaire 
 L’amendement CS5468 de la rapporteure précise ainsi que, dans un délai de douze mois à compter de la promulgation de la présente loi, puis annuellement, le Gouvernement présente un rapport au Parlement consacré au suivi de la trajectoire de réduction des émissions d’ammoniac et de protoxyde d’azote du secteur agricole et des moyens mis en œuvre pour y parvenir.
 
 <!-- tableau id=p445-t191 pages=445 -->
-Article 63 bis (nouveau) (article L. 110-5 [nouveau] du code de l’environnement) Codification de la stratégie nationale de lutte contre la déforestation importée
+- **Titre** : Article 63 bis (nouveau) (article L. 110-5 [nouveau] du code de l’environnement) Codification de la stratégie nationale de lutte contre la déforestation importée
 
 |  |
 | --- |
@@ -9999,10 +9859,8 @@ Ce nouvel article L. 110-5 définit la stratégie nationale de lutte contre la d
 
 Article 64 (article 59 quindecies [nouveau] du code des douanes) Instauration d’un partage des données sur la politique nationale de lutte
 
-# contre la déforestation importée
-
 <!-- tableau id=p446-t125 pages=446 -->
-contre la déforestation importée
+- **Titre** : contre la déforestation importée
 
 |  |
 | --- |
@@ -10181,10 +10039,8 @@ La stratégie nationale de lutte contre la déforestation importée ayant été 
 
 Article 64 bis (nouveau) Exemplarité des approvisionnements de l’État en matière de lutte contre la
 
-# déforestation importée
-
 <!-- tableau id=p453-t181 pages=453 -->
-déforestation importée
+- **Titre** : déforestation importée
 
 |  |
 | --- |
@@ -10203,10 +10059,8 @@ L’État est un acteur économique important sur les marchés ; sa politique d�
 
 Article 64 ter (nouveau) Rapport du Gouvernement sur la mise en place d’une plateforme nationale
 
-# de lutte contre la déforestation importée
-
 <!-- tableau id=p454-t116 pages=454 -->
-de lutte contre la déforestation importée
+- **Titre** : de lutte contre la déforestation importée
 
 |  |
 | --- |
@@ -10225,10 +10079,8 @@ Pour les auteurs de ces amendements, la plateforme aura pour objectif de fournir
 
 Article 65 (article L. 4 du code rural et de la pêche maritime) Compatibilité du plan stratégique national avec les stratégies nationales en
 
-# matière d’environnement
-
 <!-- tableau id=p455-t125 pages=455 -->
-matière d’environnement
+- **Titre** : matière d’environnement
 
 |  |
 | --- |
@@ -10364,10 +10216,8 @@ La commission spéciale a également renforcé le contrôle parlementaire exerc�
 
 Article 66 (article 60 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises)
 
-# Réforme du fonctionnement du label « équitable »
-
 <!-- tableau id=p461-t460 pages=461 -->
-Réforme du fonctionnement du label « équitable »
+- **Titre** : Réforme du fonctionnement du label « équitable »
 
 |  |
 | --- |
@@ -10434,7 +10284,7 @@ TITRE VI RENFORCER LA PROTECTION JUDICIAIRE DE L’ENVIRONNEMENT
 Article 67 (articles L.173-3-1 [nouveau] et L. 541-46 du code de l’environnement et article L. 1252-5 du code
 
 <!-- tableau id=p465-t190 pages=465 -->
-des transports) Création d’un délit de mise en danger de l’environnement
+- **Titre** : des transports) Création d’un délit de mise en danger de l’environnement
 
 |  |
 | --- |
@@ -10555,10 +10405,8 @@ La commission spéciale a adopté l’amendement CS5494 du rapporteur qui compl�
 
 Article 68 (articles L. 172-1, L. 173‑3 et L. 173-8 et titre III [nouveau] du livre II du code de l’environnement)
 
-# Renforcement des sanctions pénales applicables en cas de pollution et création du délit d’écocide
-
 <!-- tableau id=p470-t295 pages=470 -->
-Renforcement des sanctions pénales applicables en cas de pollution et création du délit d’écocide
+- **Titre** : Renforcement des sanctions pénales applicables en cas de pollution et création du délit d’écocide
 
 |  |
 | --- |
@@ -10845,10 +10693,8 @@ Outre une série d’amendements rédactionnels, la commission spéciale a adopt
 
 Article 69 (articles L. 231‑4 et L. 231-5 [nouveaux] du code de l’environnement) Possibilité d’imposer la restauration du milieu naturel dans le cadre de la
 
-# procédure d’ajournement avec injonction
-
 <!-- tableau id=p483-t125 pages=483 -->
-procédure d’ajournement avec injonction
+- **Titre** : procédure d’ajournement avec injonction
 
 |  |
 | --- |
@@ -10910,10 +10756,8 @@ Article 70 (nouveau) (articles L. 218-11, L. 218-34, L. 218-48, L. 218-64, L. 21
 
 L. 415-3-1, L. 436-7, L. 436-16, L. 437-22 et L. 713-5 du code de l’environnement) Relèvement du montant des amendes pour certaines infractions en matière
 
-# environnementale
-
 <!-- tableau id=p485-t320 pages=485 -->
-environnementale
+- **Titre** : environnementale
 
 |  |
 | --- |
@@ -11051,7 +10895,7 @@ La nouvelle rédaction du 2° de l’article L. 713-5 prévoit que le montant pe
 Le IV de l’article 70 modifie enfin le 3° de l’article L. 713-5 pour faire passer de 75 000 euros à 375 000 euros l’amende qui sanctionne le fait d’introduire des déchets radioactifs en Antarctique ou de les y éliminer. Il prévoit que le montant de l’amende peut être porté jusqu’au double de l’avantage tiré de la commission de l’infraction.
 
 <!-- tableau id=p490-t477 pages=490 -->
-Article 71 (nouveau) (articles L. 501-1 et L. 501-2 [nouveaux] du code de l’environnement) Création du bureau d’enquêtes et d’analyses sur les risques industriels
+- **Titre** : Article 71 (nouveau) (articles L. 501-1 et L. 501-2 [nouveaux] du code de l’environnement) Création du bureau d’enquêtes et d’analyses sur les risques industriels
 
 |  |
 | --- |
@@ -11098,7 +10942,7 @@ L’article L. 501-2 prévoit que l’enquête technique prévue à l’article 
 Enfin, le II de l’article 71 prévoit que, dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par ordonnance, les mesures relevant du domaine de la loi qui sont nécessaires afin de définir les modalités de l’enquête technique réalisée par le bureau d’enquêtes et d’analyses sur les risques industriels. Cette ordonnance doit être prise dans un délai de six mois à compter de la publication de la loi et le projet de loi de ratification de l’ordonnance doit être déposé devant le Parlement dans un délai de trois mois à compter de la publication de l’ordonnance.
 
 <!-- tableau id=p492-t431 pages=492 -->
-Article 72 (nouveau) (article L. 541-44-1 du code de l’environnement) Renforcement de la lutte contre les dépôts sauvages
+- **Titre** : Article 72 (nouveau) (article L. 541-44-1 du code de l’environnement) Renforcement de la lutte contre les dépôts sauvages
 
 |  |
 | --- |
@@ -11113,10 +10957,8 @@ L’article 72 a été introduit par l’adoption de l’amendement CS2682 de M.
 
 Article 73 (nouveau) Rapport sur l’application des dispositions des articles 67 et 68 de la loi et sur
 
-# celles introduites par les articles 15 à 20 de la loi du 24 décembre 2020
-
 <!-- tableau id=p493-t128 pages=493 -->
-celles introduites par les articles 15 à 20 de la loi du 24 décembre 2020
+- **Titre** : celles introduites par les articles 15 à 20 de la loi du 24 décembre 2020
 
 |  |
 | --- |
@@ -11136,7 +10978,7 @@ L’article 73 prévoit que ce rapport doit être remis au Parlement dans un dé
 Article 74 (nouveau) Rapport sur l’action du Gouvernement en faveur de la reconnaissance de l’écocide
 
 <!-- tableau id=p494-t113 pages=494 -->
-comme un crime pouvant être jugé par des juridictions pénales internationales
+- **Titre** : comme un crime pouvant être jugé par des juridictions pénales internationales
 
 |  |
 | --- |
@@ -11155,10 +10997,8 @@ En effet, si le combat en faveur de la reconnaissance de l’écocide comme un c
 
 Article 75 (nouveau) Rapport sur la recodification à droit constant des infractions relatives à
 
-# l’environnement
-
 <!-- tableau id=p495-t116 pages=495 -->
-l’environnement
+- **Titre** : l’environnement
 
 |  |
 | --- |

@@ -798,10 +798,8 @@ PIA 1 PIA 2 PIA 3 France 2030
 <!-- p. 30 -->
 <!-- entete-page: 30 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
-### EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 3 EN M€
-
 <!-- tableau id=p030-t132 pages=30 -->
-EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 3 EN M€
+- **Titre** : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 3 EN M€
 
 | Mission Investissements d'avenir Opérateur LFI 2017 Au 30/06/2019 Au 30/06/2020 Au 30/06/2021 Au 30/06/2022 Au 30/06/2023 Au 30/06/2024 Au 30/06/2025 Au 30/06/2026 Nouveaux cursus à l'université ANR 250 250 250 280 280 280 280 280 280 Programmes prioritaires de recherche ANR 400 400 400 Equipements structurants de recherche (PIA 3) ANR 350 350 340 Soutien des grandes universités de recherche ANR 700 700 700 Constitution d'écoles universitaires de recherche ANR 300 300 300 Sociétés universitaires et de recherche CDC 400 400 400 Territoires d'innovation pédagogique CDC 500 500 482 2 900 2 900 2 872 2 547 2 369 2 369 2 369 2 369 2 369 50 50 50 50 50 50 50 50 50 100 500 326 400 505 Sous-total - programme 421 Programme 421 - soutenir les progrès de l'enseignement supérieur et de la recherche Programme 422 - Valorisation de la recherche |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -851,10 +849,8 @@ Les redéploiements 2024 et 2025 détaillent la nature des mouvements impactant 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 31 -->
 
-### TABLEAU 5 : REPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 30 JUIN 2026
-
 <!-- tableau id=p031-t142 pages=31 -->
-TABLEAU 5 : REPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 30 JUIN 2026
+- **Titre** : TABLEAU 5 : REPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 30 JUIN 2026
 
 | Outil | Mission "Investir pour la France 2030" en M€ | Enveloppe programmable au 30 juin 2026 | AE consommées au 30 juin 2026** | ADEME | AE consommées par opérateur ANR BPI | AE consommées par opérateur ANR BPI | au 30 juin 2026* CDC | Autres (délégations de gestion, fonctionnement SPM) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -874,9 +870,9 @@ TABLEAU 5 : REPARTITION DES CREDITS PAR ACTION DE FRANCE 2030 AU 30 JUIN 2026
 |  | Intérêts des dotations non consommables (iDNC) Intérêts du fonds pour l'innovation et l'industrie (iFII) - constatés 21-22 | 3 000 199 | 3 000 199 | - - | 3 000 000 000 | - 199 300 000 | - - | - |
 | Total France 2030 |  | 54 343 | 52 270 | 8 400 000 000 | 11 755 000 000 | 27 337 300 000 | 3 390 000 000 | 1 387 831 202 |
 
-*yc transferts, redéploiements et annulation de crédits
+- **Note** : ** l'écarte entre le total d'AE consommées au 30 juin et l'enveloppe programmable correspond aux AE non consommées (=reportées)
 
-** l'écarte entre le total d'AE consommées au 30 juin et l'enveloppe programmable correspond aux AE non consommées (=reportées)
+*yc transferts, redéploiements et annulation de crédits
 <!-- /tableau -->
 
 Les crédits correspondant à la colonne « Autres » couvrent les délégations de gestion pour la mise en œuvre de certains dispositifs de France 2030. Les crédits encore non affectés à ce stade correspondent aux objectifs France 2030 en cours de révision ou l’élaboration d’outils en fonds propres.
@@ -913,7 +909,7 @@ Dans le cadre de la loi de fin de gestion pour 2025, les redéploiements de 242 
 -83 M€ en AE et en CP par rétablissement de crédits des actions « Projets de recherche et de développement structurants des pôles de compétitivité » (77 M€) et « Concours d’innovation » (6 M€) de Bpifrance du PIA 3 du programme 423 (PIA3) ;
 
 <!-- tableau id=p032-t341 pages=32 -->
-Hors PLFG, 217 M€ ont été redéployés en faveur de la même action « aide aux entreprises innovantes, pour sécuriser le financement de ces aides pour 2026 et 2027.
+- **Titre** : Hors PLFG, 217 M€ ont été redéployés en faveur de la même action « aide aux entreprises innovantes, pour sécuriser le financement de ces aides pour 2026 et 2027.
 
 | Redéploiements 2026 (hors PLFG) › Ressource › PIA | Redéploiements 2026 (hors PLFG) › Ressource › Actions › 424.2 Maturation de technologies, R&D partenariale, valorisation de la | Redéploiements 2026 (hors PLFG) › Ressource › Opérateur | Redéploiements 2026 (hors PLFG) › Ressource › Programme | Redéploiements 2026 (hors PLFG) › Destination › PIA | Redéploiements 2026 (hors PLFG) › Destination › Actions › 424.2 Maturation de technologies, R&D | Redéploiements 2026 (hors PLFG) › Destination › Opérateur | Redéploiements 2026 (hors PLFG) › Destination › Programme | Redéploiements 2026 (hors PLFG) › en M€ › Subventions | Redéploiements 2026 (hors PLFG) › en M€ › Avances remboursables | Redéploiements 2026 (hors PLFG) › en M€ › Fonds propres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,7 +1173,7 @@ Le montant total cumulé entre 2011-2025 pour l’ensemble des retours déclaré
 | Prises de participation | PIA | Opérateur |  | 9981 | 7917,6 | 1,5 | 1552,9 |
 | Démonstrateurs (y compris Economie circulaire & systèmes electriques intelligents) Démonstrateurs et territoires d'innovation de grande ambition Fonds First of a kind Accélération de la croissance - Fonds Ecotechnologies 2 Fonds national d'amorçage 2 Fonds national post maturation_Frontier venture Innovation de rupture 2 Multicap croissance n°2_1 Projets industriels d'avenir_Fonds SPI Fonds ambitions amorçage angels Fonds national d'amorçage 1 Economie numérique Capital risque capital développement technologique Fonds de fonds de retournement Financement de l'économie sociale et solidaire Quartiers numériques_French tech Territoires d'innovation de grande ambition Ville durable et solidaire_Fonds de fonds de quartier prioritaire Financement de l'économie sociale et solidaire Fonds à l'internationalisation des PME Pôles de compétitivité plateformes Ville de demain Territoires d'innovation de grande ambition Ville durable et solidaire | PIA 1 PIA 3 France 2030 PIA 3 PIA 3 PIA 2 PIA 3 PIA 1 France 2030 PIA 1 PIA 1 PIA 1 PIA 1 PIA 1 PIA 2 PIA 3 PIA 1 PIA 1 PIA 3 PIA 1 PIA 1 PIA 3 PIA 2 | ADEME ADEME BPI BPI BPI BPI BPI BPI BPI CDC CDC CDC CDC CDC CDC CDC CDC CDC CDC CDC CDC CDC ANRU | 791512 791512 791510 791510 791510 791510 791510 791510 791510 791508 791508 791508 791508 240912 791508 791508 791508 791508 791508 791508 791508 791508 791511 | 235,4 400 300 500 500 225 600 700 50 600 351 719 725 100 125 300 50 100 100 10 165 300 130 | 147,4 248,7 284,1 479,5 406,7 192,7 566,7 645,6 39,3 573,1 205,3 627,9 112,5 80 177,6 181,8 47,8 80 3,2 2,7 143,8 181,8 109,5 | 0,04 1,5 | 122,4 19,4 0,02 14,4 213,9 47,4 68,7 246,6 0,2 268,1 22,0 401,2 23,2 49,8 41,6 1,9 2,7 0,9 0,3 0,1 2,2 5,0 0,9 |
 
-** : hors fonds de garantie
+- **Note** : ** : hors fonds de garantie
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -1198,10 +1194,8 @@ A ce montant, s’ajoute une recette au budget général de l’Etat, hors retou
 <!-- p. 43 -->
 <!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE 43 -->
 
-### Synthèse prévisions de recettes en 2026 et 2027
-
 <!-- tableau id=p043-t139 pages=43 -->
-Synthèse prévisions de recettes en 2026 et 2027
+- **Titre** : Synthèse prévisions de recettes en 2026 et 2027
 
 | En M€ Prêts AR Intérêts Dividendes ROI Subventions remboursables Autres Total Véhicule du futur ONERA Reliquats sur Filières PIA 1 & 2 France Brevets Total Reliquats | En M€ Prêts AR Intérêts Dividendes ROI Subventions remboursables Autres Total Véhicule du futur ONERA Reliquats sur Filières PIA 1 & 2 France Brevets Total Reliquats › ONERA Filières France Brevets Total Reliquats | 2026 2,8 262,2 4,4 2,3 3,4 9,6 284,8 128,0 › 5,0 15,0 148,0 | 2027 0,9 412,3 3,9 0,0 0,0 5,8 422,9 › 95,3 95,3 |
 | --- | --- | --- | --- |
@@ -1266,7 +1260,7 @@ o Autres produits : redevances, royalties et autres recettes reversées au budge
 o Et de dividendes générés par des prises de participation, qui devraient être comptabilisées comme
 
 <!-- tableau id=p046-t361 pages=46 -->
-des « autres dividendes et recettes assimilées » et reversées au budget général :
+- **Titre** : des « autres dividendes et recettes assimilées » et reversées au budget général :
 
 | Action | PIA | Opérateur | Compte budgétaire | Prévision d'encaissement par l'Etat en 2026 | Prévision d'encaissement en 2027 | Prévision d'encaissement à partir de 2028 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1294,10 +1288,8 @@ Sont présentés ci-après les remboursements de prêts remontant au budget gén
 | Prêts à l'industrialisation PIA 2 Prêts robotiques PIA 2 Prêts verts 2 PIA 2 Financement de l'économie sociale et PIA1 solidaire Economie numérique PIA1 Accélération du developpement des PIA 3 écosystèmes d'innovation performants_Technologies numériques Innovation numérique pour l'excellence PIA2 éducative Projets territoriaux intégrés pour la transition énergétique PIA2 Territoires d'innovation de grande ambition PIA 3 Ville durable et solidaire_Aides d'Etat PIA 2 |  | BPI BPI BPI CDC CDC CDC CDC CDC CDC ANRU | 240913 240913 240913 240912 240912 240912 240912 240912 240912 240911 | 0,1 0,1 0,4 0,2 0,2 3,0 0,0 0,1 0,04 0,29 | 0,0 0,0 0,0 0,1 1,1 1,3 1,4 0,04 0,02 0 | 0 0 0 0,3 3,7 6,6 8,7 0,2 0,03 0 |
 <!-- /tableau -->
 
-### Prêts imputés sur le CCF PAPOP
-
 <!-- tableau id=p047-t490 pages=47 -->
-Prêts imputés sur le CCF PAPOP
+- **Titre** : Prêts imputés sur le CCF PAPOP
 
 | Action | PIA | Opérateur | Compte budgétaire | Prévision d'encaissement par l'Etat en 2026 | Prévision d'encaissement en 2027 | Prévision d'encaissement à partir de 2028 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1316,7 +1308,7 @@ A titre illustratif des travaux engagés sur l’approfondissement de la donnée
 <!-- entete-page: 48 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 <!-- tableau id=p048-t145 pages=48 -->
-Il convient encore de préciser que ces interventions, bien que non prévisibles en matière de retours, sont systématiquement réalisées en respectant le principe d’investissement avisé.
+- **Titre** : Il convient encore de préciser que ces interventions, bien que non prévisibles en matière de retours, sont systématiquement réalisées en respectant le principe d’investissement avisé.
 
 | Action | PIA | Opérateur | Compte budgétaire | Prévision d'encaissement par l'Etat en 2026 | Prévision d'encaissement en 2027 | Prévision d'encaissement à partir de 2028 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,7 +1341,7 @@ Une provision est un passif dont l'échéance ou le montant n'est pas fixé de f
 Ainsi, les provisions traduisent les hypothèses de sinistralité retenues par l’ADEME et la CDC. Il n’y a pas de provisions pour les prêts Bpifrance, le risque de défaut de paiement étant le cas échéant couvert par la mise en place d’un fonds de garantie.
 
 <!-- tableau id=p049-t344 pages=49 -->
-Le montant en stock des provisions pour dépréciations au 31 décembre 2025 s’élève à 292 M€ pour la CDC et à 534 M€ pour l’ADEME.
+- **Titre** : Le montant en stock des provisions pour dépréciations au 31 décembre 2025 s’élève à 292 M€ pour la CDC et à 534 M€ pour l’ADEME.
 
 | Opérateur | Date | Provisions (en M€) |
 | --- | --- | --- |
@@ -1440,7 +1432,7 @@ En conclusion, outre l’objectif de trouver le bon équilibre entre les attendu
 <!-- entete-page: 52 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 <!-- tableau id=p052-t127 pages=52 -->
-Frais de gestion des opérateurs -France 2030
+- **Titre** : Frais de gestion des opérateurs -France 2030
 
 | Frais de gestion constatés | CDC › 2021/22 2 936 800 | CDC › 2023 2024 1 660 800 730 000 | CDC › 2023 2024 1 660 800 730 000 | CDC › 2025 | 2023 2024 2025 197 800 263 600 214 300 1 437 300 8 069 600 14 675 900 ADEME* |  |  | 2023 2024 2025 562 300 294 400 251 600 3 285 600 8 497 100 11 032 692 BPI** |  |  | ANR*** › 2023 310 590 1 330 056 11 692 800 1 165 017 | ANR*** › 2024 | ANR*** › 2025 15 902 817 | CNES 2022/2023 2024 2 192 880 499 800 4 609 419 1 848 800 | CNES 2022/2023 2024 2 192 880 499 800 4 609 419 1 848 800 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1493,7 +1485,7 @@ Sur l’exercice 2025, l’engagement net de France 2030 a atteint 5 Md€ inves
 La trajectoire d’engagements 2027-2028 permet notamment de financer les investissements des priorités fixées par le Premier ministre, notamment: le quantique, l’IA et le spatial. Par conséquent, la trajectoire d’engagements de France 2030 est décalée au-delà de 2028.
 
 <!-- tableau id=p053-t200 pages=53 -->
-Prévisions d’engagements (PIA 4-France 2030)
+- **Titre** : Prévisions d’engagements (PIA 4-France 2030)
 
 |  | 2026 (p) | 2027 (p) | 2028 (p) |
 | --- | --- | --- | --- |
@@ -1528,7 +1520,7 @@ La prévision révisée de décaissements actuellement proposée par le SGPI est
 <!-- entete-page: 54 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2027 -->
 
 <!-- tableau id=p054-t128 pages=54 -->
-Prévisions de décaissements aux bénéficiaires (hors fonds propres)
+- **Titre** : Prévisions de décaissements aux bénéficiaires (hors fonds propres)
 
 |  | 2025 | 2026 (p) | 2027 (p) | 2028 (p) |
 | --- | --- | --- | --- | --- |
@@ -1709,7 +1701,7 @@ Des projets liés à l’hydrogène ont également été soutenus dans le cadre 
 M€, avec la commande par les régions Bourgogne Franche-Comté, Auvergne Rhône-Alpes, Grand Est et
 
 <!-- tableau id=p061-t715 pages=61 -->
-Occitanie de 12 rames bi-mode qui seront fournies par Alstom.
+- **Titre** : Occitanie de 12 rames bi-mode qui seront fournies par Alstom.
 
 | Dispositif | + | Enveloppe (en M€) |  | Engagement au 30/06/2026 (en › M€) | Taux d'engagement |
 | --- | --- | --- | --- | --- | --- |
@@ -1733,7 +1725,7 @@ Occitanie de 12 rames bi-mode qui seront fournies par Alstom.
 | › | Soutien aux régions pour le développement du train14 | 68 | 68 | 100% |
 | TOTAL |  | 2 127 | 1 764 | 83% |
 
-* l’enveloppe ne compte pas les 420,19 M€ du PIA 3, qu’il convient de considérer au-delà de France 2030
+- **Note** : * l’enveloppe ne compte pas les 420,19 M€ du PIA 3, qu’il convient de considérer au-delà de France 2030
 <!-- /tableau -->
 
 AU 30 juin 2026, 214 projets pour 567 bénéficiaires ont été lauréats, dont 240 bénéficiaires entreprises (ETI, GE, PME).
@@ -1843,7 +1835,7 @@ o AAP « Industrie Zéro Fossile Volet 1 (BCIAT) » : production de chaleur bas 
 o AAP « Industrie Zéro Fossile Volet 2 (DECARB IND) » : efficacité énergétique et décarbonation des procédés.
 
 <!-- tableau id=p065-t710 pages=65 -->
-o AAP « Industrie Zéro Fossile Volet 3 (DECARB FLASH) » : déploiement rapide de la décarbonation dans les entreprises industrielles au moyen d’achat d’équipements bas carbone.
+- **Titre** : o AAP « Industrie Zéro Fossile Volet 3 (DECARB FLASH) » : déploiement rapide de la décarbonation dans les entreprises industrielles au moyen d’achat d’équipements bas carbone.
 
 | Action | Enveloppe (M€) | Engagé au 30/06/2026 (M€) | Taux d’engagement |
 | --- | --- | --- | --- |
@@ -2819,7 +2811,7 @@ Conformément à l’avenant n° 1 du 26 mai 2026 à la convention du 6 décembr
 Depuis 2025, l’ensemble des régions hexagonales et ultramarines ont signé une convention France 2030 Régionalisé avec l’Etat, de même que la Nouvelle-Calédonie et la Polynésie française. Sur 924 M€ contractualisés par l’Etat et les Régions, 704 M€ ont été consommés.
 
 <!-- tableau id=p099-t710 pages=99-100 -->
-A date, 20 conventions ont donc été signées sur France 2030 régionalisé, dont les montants sont répartis comme suit :
+- **Titre** : A date, 20 conventions ont donc été signées sur France 2030 régionalisé, dont les montants sont répartis comme suit :
 
 | Région | Montant Etat (en €) | Montant Etat + Région (en €) | Aides engagées au 1er septembre 2026 (en €) |
 | --- | --- | --- | --- |
@@ -3021,10 +3013,8 @@ Le périmètre de ce premier chapitre couvre une partie des actions anciennement
 
 À titre liminaire, le tableau infra récapitule les aspects financiers (frais de gestion inclus) au 30 juin 2026 des actions de cette partie.
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p110-t379 pages=110 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagement s | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3159,10 +3149,8 @@ Cette deuxième section détaille les actions ayant vocation à restructurer le 
 
 Les aspects financiers généraux de ces actions sont résumés dans le tableau infra au 30 juin 2026. Les actions comportant des DNC ont été basculées en partie 3. Actions terminées ou sont désormais suivies dans le cadre du levier 6 de France 2030.
 
-### Aspects financiers au 30 juin 2026 (uniquement dotations consommables)
-
 <!-- tableau id=p115-t555 pages=115 -->
-Aspects financiers au 30 juin 2026 (uniquement dotations consommables)
+- **Titre** : Aspects financiers au 30 juin 2026 (uniquement dotations consommables)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagement s | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3344,10 +3332,8 @@ La convention du 19 août 2019 (portant avenant n°7 à la convention) entre l�
 
 Enfin, un volet consacré à un « Plan innovation outre-mer » (PIOM), doté de 16 M€, a été introduit par avenant du 4 mars 2020 à la convention du 29 juillet 2010 modifiée entre l’Etat et l’ANR. Le PIOM ambitionne de mobiliser les acteurs locaux et faire émerger de nouveaux dispositifs spécifiques à chacun des territoires, répondant aux contextes locaux et aux besoins identifiés qui en découlent permettant de stimuler et dynamiser les partenariats entre la recherche publique et le secteur privé. Il a pour objectif de soutenir l’émergence d’innovations dans une acceptation large et dans une optique de développement durable (innovations techniques et technologiques, modèle économique, organisation et gouvernance, information et communication, nouvelles formes d’usages et de services, interaction sociale, innovation d’ordre sociétal et innovation frugale…).
 
-### Aspects financiers au 30 juin 2026 (en M€)
-
 <!-- tableau id=p121-t717 pages=121 -->
-Aspects financiers au 30 juin 2026 (en M€)
+- **Titre** : Aspects financiers au 30 juin 2026 (en M€)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3373,7 +3359,7 @@ Ainsi, elles apportent leurs compétences et leurs moyens importants dans le pro
 - PIA 1
 
 <!-- tableau id=p122-t584 pages=122 -->
-Au 31 décembre 2025, les indicateurs des 13 SATT sont les suivants :
+- **Titre** : Au 31 décembre 2025, les indicateurs des 13 SATT sont les suivants :
 
 | Indicateur SATT | Valeur mesurée du 01/01/2025 au 31/12/2025 |  | Valeur mesurée du 01/01/2025 au 31/12/2025 |
 | --- | --- | --- | --- |
@@ -3384,9 +3370,9 @@ Au 31 décembre 2025, les indicateurs des 13 SATT sont les suivants :
 | Part du CA encaissé sur le CA facturé |  | 61% |  |
 | Part du CA encaissé par rapport aux coûts directs de la maturation |  | 43% |  |
 | Nombre de cessions et de concessions de licences signées (cumul toutes SATT) (total des actifs de propriété intellectuelle transférés) |  | 296 |  |
-<!-- /tableau -->
 
-NB : les indicateurs ont été revus en 2025.
+- **Note** : les indicateurs ont été revus en 2025.
+<!-- /tableau -->
 
 Depuis 2010, 1013 start-ups ont été créées et 2,85 Md€ ont été levés.
 
@@ -3395,10 +3381,8 @@ Depuis 2010, 1013 start-ups ont été créées et 2,85 Md€ ont été levés.
 
 Dans le cadre du Plan Innovation Outre-mer (PIOM), un AMI a été lancé au printemps 2020 et clôturé en décembre 2020 en raison de la crise sanitaire. Il a abouti à la sélection de 13 projets à hauteur de 1,2 M€. En 2023, l’AAP a donné lieu au financement de 8 projets pour un montant de 13,679 M€. Ils sont en cours de mise en œuvre.
 
-### Projets PIOM
-
 <!-- tableau id=p123-t176 pages=123 -->
-Projets PIOM
+- **Titre** : Projets PIOM
 
 | Projet | Territoire | Objet | Montant total du projet (€) | Montants max DPM FR2030 (€) |
 | --- | --- | --- | --- | --- |
@@ -3477,10 +3461,8 @@ Il s’agit de renforcer leur compétitivité internationale sur le plan scienti
 
 Cette action, opérée par l’ANR depuis 2010, se prolonge dans le cadre du PIA 3 via le volet « IHU 2 » de l’action « Nouveaux écosystèmes d’innovation » avec pour objectif de sélectionner de nouveaux IHU. L’enveloppe de cette action s’élève à 95 M€.
 
-### Aspects financiers au 30 juin 2026 (uniquement en dotations consommables)
-
 <!-- tableau id=p125-t497 pages=125 -->
-Aspects financiers au 30 juin 2026 (uniquement en dotations consommables)
+- **Titre** : Aspects financiers au 30 juin 2026 (uniquement en dotations consommables)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagement s | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3525,10 +3507,8 @@ Enfin, la valorisation des résultats se poursuit avec la mesure de l’impact m
 
 ###### 2.2.1.3. La « French Tech »
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p126-t566 pages=126 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérate ur | Enveloppe | Engagements Contractuali sations | Engagements Contractuali sations | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3582,10 +3562,8 @@ Au 30 juin 2026, sur une enveloppe totale de 500 M€, 407 M€ ont été engag�
 
 Cette section recouvre un très grand nombre d’actions dans différents secteurs : la transition écologique, l’énergie, la ville durable, le numérique et la santé. C’est la raison pour laquelle les aspects financiers sont présentés en préambule infra.
 
-### Aspects financiers au 30 juin 2026 (uniquement dotations consommables)
-
 <!-- tableau id=p129-t194 pages=129 -->
-Aspects financiers au 30 juin 2026 (uniquement dotations consommables)
+- **Titre** : Aspects financiers au 30 juin 2026 (uniquement dotations consommables)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagement s | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3962,10 +3940,8 @@ Le soutien à la demande peut se traduire par l’adaptation de l’offre de for
 
 À titre liminaire, les aspects financiers au 30 juin 2026 des actions correspondantes figurent dans le tableau infra.
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p139-t517 pages=139 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisati on | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4029,10 +4005,8 @@ L’action est dotée d’une enveloppe globale de 166,7 M€ après redéploiem
 
 Les projets lauréats portant essentiellement sur l’ingénierie des formations, les équipements et les outils pédagogiques, les formations ne sont dispensées qu’à partir de la 2ème ou la 3ème année du projet. Un premier décompte, partiel, est présenté dans le tableau qui suit :
 
-### IFPAI (National + Régionalisé)
-
 <!-- tableau id=p141-t170 pages=141 -->
-IFPAI (National + Régionalisé)
+- **Titre** : IFPAI (National + Régionalisé)
 
 |  | Année | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4066,10 +4040,8 @@ Ministère du Travail et de la DGEGP - Organisation d l’évènement de clôtur
 
 Les actions présentées ci-après visent à aider l’entreprise à innover en proposant de nouveaux produits et services. Ce soutien peut être direct, contribuer à des projets collaboratifs ou renforcer certains secteurs clés (espace, transports, aéronautique, numérique, défense, agriculture, logement, santé). Par ailleurs, le PIA a créé des outils d’intervention en fonds propres de nature à renforcer le potentiel de croissance.
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p142-t206 pages=142 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisati on | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4151,10 +4123,8 @@ La mise en œuvre du FISO se réalise sous forme d’expérimentation dans neuf 
 
 ###### 2.3.2.4. Projets structurants pour la compétitivité (PSPC) et Soutien à l’innovation collaborative
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p144-t560 pages=144 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4198,10 +4168,8 @@ Le programme PIAVE a permis de financer 112 projets au travers de différents ap
 
 À titre liminaire, le tableau infra récapitule tous les aspects financiers au 30 juin 2026 des actions de cette partie.
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p145-t555 pages=145 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4395,10 +4363,8 @@ Au 31/12/2025, près de 6 Md€ avaient été programmés sur ces actions, les p
 
 L’Etat a été à l’initiative de véhicules d’investissement dont les thèses étaient particulièrement mal servies par le marché à l’époque de leur création. On peut citer par exemple les projets à forte composante industrielle (SPI 1 et 2, 1,7 Md€), les technologies à impact positif sur l’environnement (lignes ADEME et ADEME invest, ecotech 1 et 2, 1,4 Md€ au total), le financement early stage de la deep tech (French Tech Seed, 500 M€), les innovations à impact territorial fort (Entrepreneurs du vivant, Territoires d’innovation de grande ambition, Ville de demain, 860 M€), ou les industries culturelles et créatives (AMI culture, patrimoine et numérique, fonds Tech & touch, près de 200 M€ au total). L’état financier de l’ensemble des fonds propres figure dans le tableau récapitulatif ci-dessous.
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p151-t366 pages=151 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4496,10 +4462,8 @@ L’action « Grands défis » est à présent dotée de deux volets :
 
 Le soutien public aux filières a pour objectif de garantir la pérennité du tissu industriel par la consolidation ou le renouvellement de ses activités, de répondre aux besoins du marché national et de conquérir des positions fortes à l’exportation tout en favorisant la prise en compte de la transition écologique et énergétique.
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p154-t724 pages=154 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisation | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4585,10 +4549,8 @@ La convention du 22 novembre 2021 entre l’État et l’ANR relative aux fonds 
 <!-- p. 158 -->
 <!-- entete-page: 158 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES PLF 2027 -->
 
-### Aspects financiers au 30 juin 2026 (uniquement les dotations consommable)
-
 <!-- tableau id=p158-t127 pages=158 -->
-Aspects financiers au 30 juin 2026 (uniquement les dotations consommable)
+- **Titre** : Aspects financiers au 30 juin 2026 (uniquement les dotations consommable)
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4609,10 +4571,8 @@ Aspects financiers au 30 juin 2026 (uniquement les dotations consommable)
 
 Un grand nombre d’actions des précédents PIA, en particulier des PIA 1&2 sont désormais clôturées et les conventions expirées. Pour ces actions, il n’y a plus d’actualité particulière à signaler, tous les projets ont été mis en œuvre et sont à présent terminés. Il est néanmoins proposé d’en reprendre la liste ci-dessous pour en présenter le dernier état de clôture d’un point de vue financier. Pour plus de détails sur les objectifs et les résultats de ces actions, il conviendra de se référer aux jaunes des années précédentes ; le jaune 2026 est la dernière édition exhaustive.
 
-### Aspects financiers au 30 juin 2026
-
 <!-- tableau id=p158-t598 pages=158-159 -->
-Aspects financiers au 30 juin 2026
+- **Titre** : Aspects financiers au 30 juin 2026
 
 | Actions En M€ | PIA | Opérateur | Enveloppe | Engagements | Contractualisations | Décaissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4659,10 +4619,8 @@ Aspects financiers au 30 juin 2026
 
 Les annexes 2 et 3 présentent la répartition par mission et programme budgétaire des actions des PIA 1 et 2.
 
-### TABLEAU 1 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
-
 <!-- tableau id=p161-t191 pages=161 -->
-TABLEAU 1 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
+- **Titre** : TABLEAU 1 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 1 EN M€
 
 | ACTIONS PIA 1 | Opérateurs | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 1er janvier 2017 | 1er janvier 2018 | 30-juin-19 | 30-juin-20 | 30-juin-21 | 30-juin-22 | 30-juin-23 | 30-juin-24 | 30-juin-25 | 30-juin-26 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4721,10 +4679,8 @@ Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir
 
 ANNEXES
 
-### TABLEAU 2 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
-
 <!-- tableau id=p162-t136 pages=162 -->
-TABLEAU 2 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
+- **Titre** : TABLEAU 2 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 
 | ACTIONS PIA 2 › Démonstrateurs de la transition écologique et énergétique Vehicules du futur 2 IDEX Equipex Instituts Convergences Soutien aux technologies génériques (Ket's) Recherche hospitalo-universitaire Internats de la réussite Projets innovants en faveur de la jeunesse Ville durable et solidaire | Opérateur › ADEME ADEME ANR ANR ANR ANR ANR ANRU ANRU ANRU/ CDC | LFI 2014 800 200 3 100 365 0 150 400 150 100 335 330 | Fin 2014 800 200 3 100 365 0 60 350 138 84 321 314 | Fin 2015 800 200 3 100 350 0 24 590 88 84 321 314 | Mi 2016 800 200 3 100 155 195 24 590 88 84 321 314 | au 01/01/20 17 800 170 3 108 192 226 0 590 14 94 321 314 | Au 01/01/20 18 800 170 3 108 243 226 0 590 14 94 321 314 | Au 30/06/20 19 800 170 3 108 264 226 0 590 14 94 321 331 | Au 30/06/20 20 774 170 3 100 264 226 0 590 14 94 251 331 | Au 30/06/20 21 774 170 3 100 264 226 0 590 14 94 251 331 | Au 30/06/20 22 734 210 3 100 264 226 0 590 14 94 251 265 | Au 30/06/20 23 734 210 3 100 264 226 0 590 14 94 251 265 | Au 30/06/20 24 760 210 3 100 264 226 0 590 14 89 251 265 | Au 30/06/202 5 760 210 3 100 264 226 0 590 14 89 251 | Au 30/06/202 6 760 210 3 100 264 226 0 590 14 89 251 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4754,10 +4710,8 @@ TABLEAU 2 : EVOLUTION DE LA REPARTITION DES CREDITS PAR ACTION DU PIA 2 EN M€
 <!-- p. 163 -->
 <!-- entete-page: PLF 2027 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES 163 -->
 
-### TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
-
 <!-- tableau id=p163-t099 pages=163 -->
-TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
+- **Titre** : TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M€
 
 | PIA 1 et 2 - missions et programmes | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4808,10 +4762,8 @@ TABLEAU 3 : EVOLUTION DES ENVELOPPES DES ACTIONS DES PIA 1 ET 2 PAR MISSION EN M
 
 ## Annexe 3: Evolution des enveloppes des actions par mission et programme budgétaire
 
-### Mission « Recherche et enseignement supérieur »
-
 <!-- tableau id=p164-t149 pages=164 -->
-Mission « Recherche et enseignement supérieur »
+- **Titre** : Mission « Recherche et enseignement supérieur »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4865,10 +4817,8 @@ Mission « Recherche et enseignement supérieur »
 | ANNEXES |  |
 <!-- /tableau -->
 
-### Mission « Enseignement scolaire »
-
 <!-- tableau id=p165-t115 pages=165 -->
-Mission « Enseignement scolaire »
+- **Titre** : Mission « Enseignement scolaire »
 
 | PIA 1 - programme et actions mme 324 "Internats d'excellence et égalité des chances" | Opérateur total (M€) | LFR 2010 500 300 200 LFR 2010 - - - 500 | 2011 500 300 200 2011 - - - 500 | 2012 500 400 100 2012 - - - 500 | 2013 500 400 100 2013 - - - 500 | 2014 500 400 100 LFI 2014 150 150 - 650 | 2015 500 400 100 2015 256 88 168 756 | 2016 492 400 92 2016 256 88 168 748 | 2017 492 400 92 2017 321 14 307 813 | 2018 501 409 92 2018 303 14 289 | 2019 501 409 92 2019 301 14 287 | 2020 501 409 92 2020 301 14 287 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 497 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4882,10 +4832,8 @@ Mission « Enseignement scolaire »
 | › PIA 1 + 2 | total (M€) |  |  |  |  |  |  |  |  | 804 | 802 | 802 | 802 | 822 | 822 | 818 | 818 | 818 |
 <!-- /tableau -->
 
-### Mission « Travail et Emploi »
-
 <!-- tableau id=p165-t234 pages=165 -->
-Mission « Travail et Emploi »
+- **Titre** : Mission « Travail et Emploi »
 
 | PIA 1 - programme et action | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4897,10 +4845,8 @@ Mission « Travail et Emploi »
 | PIA 1 + 2 | total (M€) | 500 | 500 | 500 | 450 | 450 | 576 | 566 | 556 | 556 | 556 | 551 | 536 | 518 | 518 | 518 | 518 | 518 |
 <!-- /tableau -->
 
-### Mission « Sport, jeunesse et vie associative »
-
 <!-- tableau id=p165-t386 pages=165 -->
-Mission « Sport, jeunesse et vie associative »
+- **Titre** : Mission « Sport, jeunesse et vie associative »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (annula tion) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4911,20 +4857,16 @@ Mission « Sport, jeunesse et vie associative »
 <!-- p. 166 -->
 <!-- entete-page: 166 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
-### Mission « Cohésion des territoires »
-
 <!-- tableau id=p166-t115 pages=166 -->
-Mission « Cohésion des territoires »
+- **Titre** : Mission « Cohésion des territoires »
 
 | PIA 1 - programme et actions Programme 331 "Rénovation thermique des logements" | Opérateur total (M€) ANAH ASP | LFR 201 0 500 500 0 | 2011 500 500 0 | 2012 500 500 0 | 2013 500 365 135 | 2014 500 365 135 | 2015 578 537 41 | 2016 728 687 41 | 2017 728 687 41 | 2018 728 687 41 | 2019 724 687 37 | 2020 652 615 37 | 2021 652 615 37 | 2022 652 615 37 | 2023 652 615 37 | 2024 652 615 37 | 2025 652 615 37 | 2026 652 615 37 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | vation thermique des logements privés (FART) exceptionnelle (FSREH) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### Mission « Défense »
-
 <!-- tableau id=p166-t259 pages=166 -->
-Mission « Défense »
+- **Titre** : Mission « Défense »
 
 | A 2 - programme et action | Opérateur | LFI 2014 | LFR 1 (ouverture) | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4934,10 +4876,8 @@ Mission « Défense »
 | › Recherche civile et militaire | CNES |  | 132 |  | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 | 132 |
 <!-- /tableau -->
 
-### Mission « Direction de l’action du gouvernement »
-
 <!-- tableau id=p166-t374 pages=166 -->
-Mission « Direction de l’action du gouvernement »
+- **Titre** : Mission « Direction de l’action du gouvernement »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 2014 (annulation) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4955,10 +4895,8 @@ Mission « Direction de l’action du gouvernement »
 | ANNEXES |  |
 <!-- /tableau -->
 
-### Mission « Agriculture »
-
 <!-- tableau id=p167-t118 pages=167 -->
-Mission « Agriculture »
+- **Titre** : Mission « Agriculture »
 
 | PIA 2 - programme et action | Opérateur | LFI 2014 | LFR 2 (ouverture) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4966,10 +4904,8 @@ Mission « Agriculture »
 | jets agricoles et agroalimentaires d'avenir | FranceAgriMer | 0 | 120 | 120 | 120 | 120 | 120 | 120 | 120 | 120 | 120 | 120 | 120 | 120 | 120 |
 <!-- /tableau -->
 
-### Mission « Ecologie, développement et mobilité durables »
-
 <!-- tableau id=p167-t236 pages=167 -->
-Mission « Ecologie, développement et mobilité durables »
+- **Titre** : Mission « Ecologie, développement et mobilité durables »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4999,10 +4935,8 @@ Mission « Ecologie, développement et mobilité durables »
 <!-- p. 168 -->
 <!-- entete-page: 168 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
-### Mission « Economie »
-
 <!-- tableau id=p168-t115 pages=168 -->
-Mission « Economie »
+- **Titre** : Mission « Economie »
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5103,7 +5037,7 @@ En 2019, en plus des redéploiements listés infra, 200 M€ en AE sur le volet 
 <!-- /tableau -->
 
 <!-- tableau id=p170-t586 pages=170 -->
-3 Territoires d'innovation pédagogique (TIP) CDC 421 1&2 Espace et satellites CNES 193 18
+- **Titre** : 3 Territoires d'innovation pédagogique (TIP) CDC 421 1&2 Espace et satellites CNES 193 18
 
 | Redéploiements 2020 › Ressource › PIA | Redéploiements 2020 › Ressource › Actions | Redéploiements 2020 › Ressource › Opérateur | Redéploiements 2020 › Ressource › Programme | Redéploiements 2020 › Destination › PIA | Redéploiements 2020 › Destination › Actions | Redéploiements 2020 › Destination › Opérateur | Redéploiements 2020 › Destination › Programme | Redéploiements 2020 › en M€ › Subventions | Redéploiements 2020 › en M€ › Avances remboursables | Redéploiements 2020 › en M€ › Fonds propres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5181,7 +5115,7 @@ Fonds propres
 3 Territoire d'innovation de grande ambition (TIGA) CDC 422 4,4 - -
 
 <!-- tableau id=p172-t223 pages=172 -->
-3 Territoire d'innovation de grande ambition (TIGA) CDC 422 4,7
+- **Titre** : 3 Territoire d'innovation de grande ambition (TIGA) CDC 422 4,7
 
 | Redéploiements 2024 › Ressource › PIA | Redéploiements 2024 › Ressource › Actions | Redéploiements 2024 › Ressource › Opérateur | Redéploiements 2024 › Ressource › Programme | Redéploiements 2024 › Destination › PIA | Redéploiements 2024 › Destination › Actions | Redéploiements 2024 › Destination › Opérateur | Redéploiements 2024 › Destination › Programme | Redéploiements 2024 › en M€ › Subventions | Redéploiements 2024 › en M€ › Avances remboursables | Redéploiements 2024 › en M€ › Fonds propres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5508,10 +5442,8 @@ PIA 3
 <!-- p. 180 -->
 <!-- entete-page: 180 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
 
-### Annexe 6 : Table de correspondance des stratégies du PIA 4 à rattacher aux objectifs et leviers de France 2030
-
 <!-- tableau id=p180-t138 pages=180 -->
-Annexe 6 : Table de correspondance des stratégies du PIA 4 à rattacher aux objectifs et leviers de France 2030
+- **Titre** : Annexe 6 : Table de correspondance des stratégies du PIA 4 à rattacher aux objectifs et leviers de France 2030
 
 | Table de correspondance des stratégies du PIA 4 à rattacher aux objectifs et leviers de France 2030 | Table de correspondance des stratégies du PIA 4 à rattacher aux objectifs et leviers de France 2030 | Table de correspondance des stratégies du PIA 4 à rattacher aux objectifs et leviers de France 2030 |
 | --- | --- | --- |
@@ -5536,7 +5468,6 @@ Annexe 6 : Table de correspondance des stratégies du PIA 4 à rattacher aux obj
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 181 -->
-<!-- pied-page: - 181 - -->
 
 ### Annexe 7 : Bilan de la réponse à la crise sanitaire
 
@@ -5568,7 +5499,6 @@ Au total, près de 900 M€ pour la recherche et la production de traitements co
 
 <!-- p. 182 -->
 <!-- entete-page: 182 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
-<!-- pied-page: 182 -->
 
 En outre, un AAP intitulé « Hybridation des formations de l’enseignement supérieur » a permis de répondre aux conséquences de la crise. Il s'est inscrit en réponse aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la COVID 19 et ce, afin de développer de nouveaux modes d'enseignement à la fois en présentiel et en distanciel. La rapidité d’exécution de cet AAP a été essentielle pour déployer les premiers projets dès la rentrée universitaire 2020. 15 lauréats ont bénéficié d’une aide de 21,7 M€.
 
@@ -5600,7 +5530,6 @@ Enfin, afin de tirer les enseignements de la crise et de renforcer l’intervent
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 183 -->
-<!-- pied-page: - 183 - -->
 
 ### Glossaire
 
@@ -5608,12 +5537,10 @@ AAP : Appel à projets ADEME : Agence de l’environnement et de la maîtrise de
 
 <!-- p. 184 -->
 <!-- entete-page: 184 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ANNEXES PLF 2027 -->
-<!-- pied-page: 184 -->
 
 GPI : Grand plan d’investissement GUR : Grandes universités de recherche IA : Intelligence artificielle IDEFI : Initiatives d’excellence en formations innovantes IDEX : Initiatives d’excellence IEED : Institut d’excellence en énergies décarbonées (ITE : Instituts pour la transition écologique) IFPAI : Ingénierie de formations professionnelles d'offres d'accompagnement innovantes IF30 : Mission « Investir pour la France de 2030 » IHU : Institut hospitalo-universitaire INBS : Infrastructures nationales en biologie et santé INEE : Innovation numérique pour l’excellence éducative INRA : Institut national de la recherche agronomique IRT : Instituts de recherche technologique ISITE : Initiatives Science – Innovation – Territoires – Économie JORF : Journal officiel de la République française LABEX : Laboratoires d’excellence LFI : Loi de finances initiale LFR : Loi de finances rectificative MC2 : Multicap croissance MC3 : Multicap croissance n°2 MEN : Ministère de l’Education Nationale MESRI: Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation MOOC : massive open online course – solutions numériques pour l’orientation des études supérieures MOPGA : Make our planet great again NCU : Nouveaux cursus à l’université OAT TEC 10 : Obligations assimilables du Trésor Taux de l’échéance constante à 10 ans ONERA : Office national d'études et de recherches aérospatiales ( OSEO : devenu Bpifrance P3A : Projets agricoles et agroalimentaires d’avenir PCA : Prêts croissance automobile PFMI : Plates-formes mutualisées d’innovation PFPE : Partenariats pour l’emploi et la formation PI : Propriété intellectuelle PIA : Programme d’Investissements d’Avenir PIAVE :  Projets industriels d’avenir PIPC :  Prêts à l’industrialisation des projets issus des pôles de compétitivité PIOM : Plan innovation Outre-mer PME : Petites et moyennes entreprises PMFI : Plates-formes mutualisées d’innovation PNRR : Plan national de relance et de résilience PNTHD : Plan national très haut débit PPR : Programmes prioritaires de recherche PRI : Partenariats régionaux d'innovation PSIM : Programme de soutien à l’innovation majeure PSPC : Projets structurants pour la compétitivité PTI : Projets territoriaux pour la transition énergétique R&D : Recherche et développement RJH : Réacteur « Jules Horowitz » ROI : retours sur investissement SAS : Société par actions simplifiée SATT : Sociétés d’accélération du transfert de technologies SGPI : Secrétariat général pour l’investissement SPI : Sociétés de projets industriels SUR : Sociétés universitaires de recherche TIGA : Territoires d’innovation de grande ambition
 
 <!-- p. 185 -->
 <!-- entete-page: PLF 2027 ANNEXES Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 185 -->
-<!-- pied-page: - 185 - -->
 
 TIP : Territoires d’innovation pédagogique TMD : Transport et mobilité durables VDD : Ville de demain VDS : Ville durable et solidaire VTF : Véhicules du futur

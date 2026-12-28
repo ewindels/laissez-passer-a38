@@ -136,10 +136,8 @@ Ce document, annexe au projet de loi de finances pour 2020 (PLF 2020), a pour ob
 
 Récapitulatif des dépenses de l’État destinées directement et indirectement à des objets d’ordre culturel En 2020, les dépenses directes de l’État (budget général, budget annexe, comptes spéciaux) dans le domaine de la culture et de la communication représentent 8,1 milliards d’euros. Ce montant recouvre les dépenses des missions budgétaires « Culture », « Médias » et « Recherche et enseignement supérieur » ainsi que les dépenses des autres missions qui participent à l’une des grandes politiques culturelles de l’État (cf. tableaux 1 et 2). En ajoutant les dépenses du comptes spécial « Avances à l’audiovisuel public » (tableau 3), la dépense atteint 11,9 Md€. Enfin, les taxes affectées (tableau 4) et les dépenses fiscales (tableau 5), portent l’effort consenti par l’État dans le domaine de la culture et de la communication à près de 14,2 Md€ en prévision 2020. Sur ces 14,2 Md€, 9,8 Md€ sont portés par le ministère de la Culture et 4,4 Md€ proviennent des contributions des autres ministères.
 
-#### Tableau 1 : Synthèse des crédits de 2018 à 2020 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
-
 <!-- tableau id=p006-t289 pages=6 -->
-Tableau 1 : Synthèse des crédits de 2018 à 2020 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
+- **Titre** : Tableau 1 : Synthèse des crédits de 2018 à 2020 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
 
 | Par grandes politiques culturelles (en millions d’euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2018 (crédits exécutés) › dont T2 | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2019 (crédits ouverts en LFI) › dont T2 | 2020 (crédits inscrits en PLF) › AE | 2020 (crédits inscrits en PLF) › CP | 2020 (crédits inscrits en PLF) › dont T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -153,10 +151,8 @@ Tableau 1 : Synthèse des crédits de 2018 à 2020 par grande politique culturel
 | Audiovisuel public | 7,67 | 7,62 |  | 8,72 | 8,72 |  | 7,84 | 7,81 |  |
 <!-- /tableau -->
 
-#### Tableau 2 : Synthèse des crédits par ministère et par mission de 2018 à 2020
-
 <!-- tableau id=p006-t490 pages=6 -->
-Tableau 2 : Synthèse des crédits par ministère et par mission de 2018 à 2020
+- **Titre** : Tableau 2 : Synthèse des crédits par ministère et par mission de 2018 à 2020
 
 | Ministère Programme (en millions d’euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (crédits inscrits en PLF) › AE | 2020 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -225,17 +221,15 @@ Tableau 2 : Synthèse des crédits par ministère et par mission de 2018 à 2020
 | Sécurité et affaires maritimes, pêche et aquaculture | 0,45 | 0,45 | 0,57 | 0,43 | 0,45 | 0,50 |
 | Missions de budgets annexes | 0,20 | 0,23 | 0,33 | 0,33 | 0,26 | 0,26 |
 | › Soutien aux prestations de l’aviation civile (budget annexe) | 0,20 | 0,23 | 0,33 | 0,33 | 0,26 | 0,26 |
-<!-- /tableau -->
 
-NB : A compter de l’année 2020, le programme « 119 – Concours financiers aux collectivités territoriales et à leurs groupements » relève du Ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales et non plus du Ministère de l’Intérieur.
+- **Note** : A compter de l’année 2020, le programme « 119 – Concours financiers aux collectivités territoriales et à leurs groupements » relève du Ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales et non plus du Ministère de l’Intérieur.
+<!-- /tableau -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-#### Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2018 à 2020
-
 <!-- tableau id=p008-t134 pages=8 -->
-Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2018 à 2020
+- **Titre** : Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2018 à 2020
 
 | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (crédits inscrits en PLF) › AE | 2020 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -246,10 +240,8 @@ Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovis
 
 CCF » Avances à l’audiovisuel public »
 
-#### Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2018 à 2020
-
 <!-- tableau id=p008-t244 pages=8 -->
-Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2018 à 2020
+- **Titre** : Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2018 à 2020
 
 | (en millions d'euros) | Exécution 2018 | Prévisions 2019 | Prévisions 2020 |
 | --- | --- | --- | --- |
@@ -260,10 +252,8 @@ Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la comm
 | Centre national du livre (CNL) | 34,70 | 0 | 0 |
 <!-- /tableau -->
 
-#### Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2018 à 2020
-
 <!-- tableau id=p008-t377 pages=8 -->
-Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2018 à 2020
+- **Titre** : Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communication, par missions et programmes, de 2018 à 2020
 
 | (en millions d'euros) | Exécution 2018 | Prévisions 2019 | Prévisions 2020 |
 | --- | --- | --- | --- |
@@ -277,14 +267,12 @@ Tableau 5 : Les dépenses fiscales au domaine de la culture et de la communicati
 | Livre et industries culturelles | 406 | 399 | 395 |
 | Total avance à l’audiovisuel public | 655 | 655 | 655 |
 | France Télévisions | 655 | 655 | 655 |
+
+- **Note** : Le périmètre des dépenses fiscales du ministère de la Culture a fait l’objet de récents ajustements dont l’intégration complète sera réalisée dans les documents budgétaires de l’année prochaine. NB : les dégrèvements de TVA dont bénéficie France Télévisions sont comptabilisés à la fois en tant que dépenses fiscales et au titre du compte de concours financiers « Avances à l’audiovisuel public ». Elles ne sont toutefois retenues qu’au seul titre du compte de concours financiers dans le tableau bilan (tableau 6).
 <!-- /tableau -->
 
-NB : Le périmètre des dépenses fiscales du ministère de la Culture a fait l’objet de récents ajustements dont l’intégration complète sera réalisée dans les documents budgétaires de l’année prochaine. NB : les dégrèvements de TVA dont bénéficie France Télévisions sont comptabilisés à la fois en tant que dépenses fiscales et au titre du compte de concours financiers « Avances à l’audiovisuel public ». Elles ne sont toutefois retenues qu’au seul titre du compte de concours financiers dans le tableau bilan (tableau 6).
-
-#### Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2018 à 2020
-
 <!-- tableau id=p008-t598 pages=8 -->
-Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2018 à 2020
+- **Titre** : Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2018 à 2020
 
 | (en millions d'euros) | 2018 (crédits exécutés) | 2019 (crédits ouverts en LFI) | 2020 (crédits inscrits en PLF) |
 | --- | --- | --- | --- |
@@ -296,9 +284,9 @@ Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2018 à 
 | Livre et industries culturelles | 1 538,76 | 1 525,86 | 1 543,52 |
 | Contribution à l'audiovisuel et à la diversité radiophonique | 4 557,24 | 4 523,34 | 4 451,83 |
 | Recherche culturelle et culture scientifique | 112,71 | 111,72 | 111,84 |
-<!-- /tableau -->
 
-NB : ce tableau additionne des dépenses budgétaires, des taxes affectées et des dépenses fiscales, qui sont de nature relativem ent différentes.
+- **Note** : ce tableau additionne des dépenses budgétaires, des taxes affectées et des dépenses fiscales, qui sont de nature relativem ent différentes.
+<!-- /tableau -->
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 9 -->
@@ -337,10 +325,8 @@ NB : ce tableau additionne des dépenses budgétaires, des taxes affectées et d
 <!-- p. 10 -->
 <!-- entete-page: 10 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-### 1.1. Le programme 218 – Conduite et pilotage des politiques économiques et financières
-
 <!-- tableau id=p010-t131 pages=10 -->
-1.1. Le programme 218 – Conduite et pilotage des politiques économiques et financières
+- **Titre** : 1.1. Le programme 218 – Conduite et pilotage des politiques économiques et financières
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -378,10 +364,8 @@ La sous-direction du cadre de vie du secrétariat général des ministères éco
 <!-- p. 12 -->
 <!-- entete-page: 12 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 2. Le ministère de l’Agriculture et de l’Alimentation
-
 <!-- tableau id=p012-t161 pages=12 -->
-Chapitre 2. Le ministère de l’Agriculture et de l’Alimentation
+- **Titre** : Chapitre 2. Le ministère de l’Agriculture et de l’Alimentation
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -423,10 +407,8 @@ dont titre 2 33,92 33,92 34,26 34,26 34,61 34,61
 
 dont autres titres 0 0 0 0 1,00 1,00
 
-### 2.1. Le programme 143 – Enseignement technique agricole
-
 <!-- tableau id=p012-t547 pages=12 -->
-2.1. Le programme 143 – Enseignement technique agricole
+- **Titre** : 2.1. Le programme 143 – Enseignement technique agricole
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -465,10 +447,8 @@ Les actions menées par ces enseignants s’inscrivent dans le cadre de la conve
 <!-- p. 14 -->
 <!-- entete-page: 14 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 3. Le ministère des Armées
-
 <!-- tableau id=p014-t162 pages=14 -->
-Chapitre 3. Le ministère des Armées
+- **Titre** : Chapitre 3. Le ministère des Armées
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -510,10 +490,8 @@ Chapitre 3. Le ministère des Armées
 <!-- p. 15 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 15 -->
 
-### 3.1. Le programme 212 – Soutien de la politique de la défense
-
 <!-- tableau id=p015-t159 pages=15 -->
-3.1. Le programme 212 – Soutien de la politique de la défense
+- **Titre** : 3.1. Le programme 212 – Soutien de la politique de la défense
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -566,10 +544,8 @@ Outre le financement du fonctionnement et des investissements des musées sous t
 
 - l’enrichissement des collections de la bibliothèque militaire du SHD ainsi que de ses fonds d’archives.
 
-### 3.2. Le programme 167 – Liens entre la Nation et son armée
-
 <!-- tableau id=p016-t506 pages=16 -->
-3.2. Le programme 167 – Liens entre la Nation et son armée
+- **Titre** : 3.2. Le programme 167 – Liens entre la Nation et son armée
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -589,10 +565,8 @@ Au sein du programme, l’action 2 « Politique de mémoire » permet d’apport
 <!-- p. 17 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 17 -->
 
-### 3.3. Le programme 178 – Préparation et emploi des forces
-
 <!-- tableau id=p017-t148 pages=17 -->
-3.3. Le programme 178 – Préparation et emploi des forces
+- **Titre** : 3.3. Le programme 178 – Préparation et emploi des forces
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -651,10 +625,8 @@ L'Académie de marine est un établissement public national à caractère admini
 <!-- p. 20 -->
 <!-- entete-page: 20 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 4. Le ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales
-
 <!-- tableau id=p020-t160 pages=20 -->
-Chapitre 4. Le ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales
+- **Titre** : Chapitre 4. Le ministère de la Cohésion des territoires et des Relations avec les collectivités territoriales
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -678,10 +650,8 @@ Chapitre 4. Le ministère de la Cohésion des territoires et des Relations avec 
 | › dont autres titres | 88,42 | 89,02 | 88,42 | 88,42 | 88,42 | 88,42 |
 <!-- /tableau -->
 
-### 4.1. Le programme 147 – Politique de la ville
-
 <!-- tableau id=p020-t535 pages=20 -->
-4.1. Le programme 147 – Politique de la ville
+- **Titre** : 4.1. Le programme 147 – Politique de la ville
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -780,10 +750,8 @@ La cohésion sociale repose pour partie sur l’existence d’un lien social de 
 
 Les actions financées doivent rendre visible l’histoire des territoires et la mémoire des habitants dans les quartiers de la politique de la ville, en particulier l’histoire et la mémoire de l’immigration, permettre de favoriser le « vivre ensemble » et lutter contre les stéréotypes et les représentations négatives attachés aux territoires et/ou aux habitants des quartiers populaires. L’implication des habitants est une condition essentielle pour mettre en place ce type d’action.
 
-### 4.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
-
 <!-- tableau id=p024-t482 pages=24 -->
-4.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
+- **Titre** : 4.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -810,10 +778,8 @@ Pour le PLF 2020, les crédits de la « DGD bibliothèques » sont stabilisés e
 <!-- p. 26 -->
 <!-- entete-page: 26 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 5. Le ministère de la Culture
-
 <!-- tableau id=p026-t154 pages=26 -->
-Chapitre 5. Le ministère de la Culture
+- **Titre** : Chapitre 5. Le ministère de la Culture
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -868,10 +834,8 @@ Chapitre 5. Le ministère de la Culture
 <!-- p. 27 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 27 -->
 
-### 5.1. Le programme 175 – Patrimoine
-
 <!-- tableau id=p027-t130 pages=27 -->
-5.1. Le programme 175 – Patrimoine
+- **Titre** : 5.1. Le programme 175 – Patrimoine
 
 | (en millions d'euros) 175 - Patrimoines Patrimoines Création Transmission des savoirs et démocratisation de la culture Presse Livre et industries culturelles Contribution à l’audiovisuel et à la diversité radiophonique dont titre 2 | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) AE CP 971,91 971,89 971,91 971,89 0 0 › AE |
 | --- | --- | --- | --- | --- | --- |
@@ -954,10 +918,8 @@ Outre la direction générale des patrimoines dont la mission est de concevoir, 
 
 - le réseau des services à compétence nationale (SCN) : les douze musées nationaux services à compétence nationale, le Centre de recherche et de restauration des musées de France (C2RMF), le Laboratoire de recherche des monuments historiques (LRMH), la Médiathèque de l’architecture et du patrimoine (MAPA), le Département des recherches archéologiques subaquatiques et sous-marines (DRASSM) et les trois services d’Archives nationales : les Archives nationales (AN), les Archives nationales d’outre-mer (ANOM) et les Archives nationales du monde du travail (ANMT).
 
-### 5.2. Le programme 131 - Création
-
 <!-- tableau id=p031-t533 pages=31 -->
-5.2. Le programme 131 - Création
+- **Titre** : 5.2. Le programme 131 - Création
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1033,10 +995,8 @@ La mise en œuvre de la politique en faveur de la création s’appuie sur :
 
 - un réseau dense de structures de création et de diffusion sur l’ensemble du territoire, financé en partenariat avec les collectivités territoriales (structures labellisées et création indépendante, compagnies, ensembles).
 
-### 5.3. Le programme 224 – Transmission des savoirs et démocratisation de la culture
-
 <!-- tableau id=p034-t538 pages=34 -->
-5.3. Le programme 224 – Transmission des savoirs et démocratisation de la culture
+- **Titre** : 5.3. Le programme 224 – Transmission des savoirs et démocratisation de la culture
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1142,10 +1102,8 @@ Au titre de la recherche au service de la culture (Action 1), le ministère pour
 
 (DRASSM) pour ses missions de recherche en archéologique des fonds marins ; au centre de recherche et de restauration des musées de France (C2RMF) ; à l’institut de recherche et de coordination acoustique (IRCAM), pour ses recherches menées dans le spectacle vivant ; au laboratoire de recherche des monuments historiques (LRMH).
 
-### 5.5. Le programme 180 – Presse et médias
-
 <!-- tableau id=p039-t205 pages=39 -->
-5.5. Le programme 180 – Presse et médias
+- **Titre** : 5.5. Le programme 180 – Presse et médias
 
 | (en millions d'euros) 180 – Presse et médias Patrimoines Création Transmission des savoirs et démocratisation de la culture Recherche culturelle et culture scientifique Presse et Médias Livre et industries culturelles Audiovisuel public dont titre 2 | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1190,10 +1148,8 @@ Réformé en 2015 pour renforcer la sélectivité des aides versées au bénéfi
 
 Le programme 180 « Presse et médias » intègre aussi, depuis 2017, les crédits alloués à la radio franco-marocaine Médi1 par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT). La dotation du dispositif, qui vise à assurer la couverture des coûts salariaux des 12 journalistes français travaillant à Médi1, s’élève à 1,67 M€ pour 2020.
 
-### 5.6. Le programme 334 – Livre et industries culturelles
-
 <!-- tableau id=p041-t293 pages=41 -->
-5.6. Le programme 334 – Livre et industries culturelles
+- **Titre** : 5.6. Le programme 334 – Livre et industries culturelles
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1218,10 +1174,8 @@ La lutte contre le piratage sera par ailleurs poursuivie, à travers les moyens 
 <!-- p. 44 -->
 <!-- entete-page: 44 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 6. Le ministère de l’Économie et des Finances
-
 <!-- tableau id=p044-t149 pages=44 -->
-Chapitre 6. Le ministère de l’Économie et des Finances
+- **Titre** : Chapitre 6. Le ministère de l’Économie et des Finances
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1249,10 +1203,8 @@ Chapitre 6. Le ministère de l’Économie et des Finances
 | dont autres titres | 1,78 | 1,78 | 1,81 | 1,81 | 1,81 | 1,81 |
 <!-- /tableau -->
 
-### 6.1. Le programme 134 – Développement des entreprises et du tourisme
-
 <!-- tableau id=p044-t523 pages=44 -->
-6.1. Le programme 134 – Développement des entreprises et du tourisme
+- **Titre** : 6.1. Le programme 134 – Développement des entreprises et du tourisme
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,10 +1311,8 @@ La requalification en cours du rez-de-chaussée de l’école vise à créer un 
 <!-- p. 48 -->
 <!-- entete-page: 48 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 7. Le ministère de l'Éducation nationale et de la Jeunesse
-
 <!-- tableau id=p048-t143 pages=48 -->
-Chapitre 7. Le ministère de l'Éducation nationale et de la Jeunesse
+- **Titre** : Chapitre 7. Le ministère de l'Éducation nationale et de la Jeunesse
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,10 +1424,8 @@ productions de ressources numériques et de recherche dévolue à l’EAC, sera 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 51 -->
 
-### 7.1. Le programme 139 – Enseignement privé du premier et du second degré
-
 <!-- tableau id=p051-t155 pages=51 -->
-7.1. Le programme 139 – Enseignement privé du premier et du second degré
+- **Titre** : 7.1. Le programme 139 – Enseignement privé du premier et du second degré
 
 | (en millions d’euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1499,10 +1447,8 @@ productions de ressources numériques et de recherche dévolue à l’EAC, sera 
 | Contribution à l’audiovisuel |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### 7.2. Le programme 140 – Enseignement scolaire public du premier degré
-
 <!-- tableau id=p051-t454 pages=51 -->
-7.2. Le programme 140 – Enseignement scolaire public du premier degré
+- **Titre** : 7.2. Le programme 140 – Enseignement scolaire public du premier degré
 
 | (en millions d’euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1527,10 +1473,8 @@ productions de ressources numériques et de recherche dévolue à l’EAC, sera 
 <!-- p. 52 -->
 <!-- entete-page: 52 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-### 7.3. Le programme 141 – Enseignement scolaire public du second degré
-
 <!-- tableau id=p052-t168 pages=52 -->
-7.3. Le programme 141 – Enseignement scolaire public du second degré
+- **Titre** : 7.3. Le programme 141 – Enseignement scolaire public du second degré
 
 | (en millions d’euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1552,10 +1496,8 @@ productions de ressources numériques et de recherche dévolue à l’EAC, sera 
 | Contribution à l’audiovisuel |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### 7.4. Le programme 214 – Soutien de la politique de l’éducation nationale
-
 <!-- tableau id=p052-t469 pages=52 -->
-7.4. Le programme 214 – Soutien de la politique de l’éducation nationale
+- **Titre** : 7.4. Le programme 214 – Soutien de la politique de l’éducation nationale
 
 | (en millions d’euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1580,10 +1522,8 @@ productions de ressources numériques et de recherche dévolue à l’EAC, sera 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 53 -->
 
-### 7.5. Le programme 230 – Vie de l’élève
-
 <!-- tableau id=p053-t156 pages=53 -->
-7.5. Le programme 230 – Vie de l’élève
+- **Titre** : 7.5. Le programme 230 – Vie de l’élève
 
 | (en millions d’euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1600,10 +1540,8 @@ productions de ressources numériques et de recherche dévolue à l’EAC, sera 
 
 #### Mission « sport, jeunesse et vie associative »
 
-### 7.6. Le programme 163 – Jeunesse et vie associative
-
 <!-- tableau id=p053-t385 pages=53 -->
-7.6. Le programme 163 – Jeunesse et vie associative
+- **Titre** : 7.6. Le programme 163 – Jeunesse et vie associative
 
 | (en millions d’euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1678,10 +1616,8 @@ l’Éducation nationale et les collectivités locales ; - les conditions de la 
 <!-- p. 56 -->
 <!-- entete-page: 56 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 8. Le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation
-
 <!-- tableau id=p056-t148 pages=56 -->
-Chapitre 8. Le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation
+- **Titre** : Chapitre 8. Le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation
 
 | (en millions d'euros) |  | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts en LFI) | 2019 ouverts en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1718,10 +1654,8 @@ Chapitre 8. Le ministère de l’Enseignement supérieur, de la Recherche et de 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 57 -->
 
-### 8.1. Le programme 150 – Formations supérieures et recherche universitaire
-
 <!-- tableau id=p057-t157 pages=57 -->
-8.1. Le programme 150 – Formations supérieures et recherche universitaire
+- **Titre** : 8.1. Le programme 150 – Formations supérieures et recherche universitaire
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,10 +1720,8 @@ Les crédits alloués sur l’action 5 prévus au titre des subventions pour cha
 
 En 2019, la poursuite du programme a mobilisé 1,3 M€ pour 34 bénéficiaires, dont les dossiers ont été retenus à l’issue des deux appels à projet lancés en 2016. Près de 350 000 € ont été par ailleurs destinés à soutenir les ouvertures le dimanche de bibliothèques universitaires dans Paris intramuros, et contribuer ainsi à faire face au déficit des places de lecture. Les retours confirment que ces projets ont connu un succès important, relayé par la presse quotidienne régionale. En 2020, il est prévu de porter l’effort engagé à 2 M€. Par ailleurs, le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation partage avec le ministère de la Culture la tutelle sur l’Institut national d’histoire de l’art (INHA). En 2018, 5,4 M€ ont été versés à l’INHA au titre de l’action 5, afin de soutenir et conforter la constitution de sa bibliothèque de référence en histoire de l’art et en archéologie. Ces crédits permettent de prendre en charge le développement des acquisitions courantes et patrimoniales, l’amélioration des services rendus aux usagers. Ils contribuent également au fonctionnement général de l’établissement, et prennent désormais en compte la contribution pour l’occupation des locaux dans le quadrilatère Richelieu. Ces opérations qui ont pris de l’ampleur sont menées en partenariat avec le ministère de la Culture ainsi qu’avec des institutions publiques ou privées. Le soutien aux acteurs nationaux de la CSTI : Le soutien à des manifestations d’envergure nationale (association des musées et centres pour le développement de la culture scientifique, technique et industrielle - AMCSTI, collectif inter-associatif pour la réalisation d’activités scientifiques, techniques internationales - CIRASTI, Planète science, association française d’astronomie, Petits Débrouillards, Alliss, Arbre des connaissances, Météo et Climat, Animaths…) , permet une appropriation de la culture scientifique technique et industrielle par le plus grand nombre, en la reliant aux enjeux stratégiques du ministère en charge de la recherche (Stratégie nationale de recherche (SNR), Horizon 2020). En 2017, le soutien à l’organisation de la manifestation scientifique organisée, dans le cadre d’EuroScience Open Forum (ESOF) 2018, se concrétisera par la préparation de cet évènement « Science in the city », en lien avec les collectivités et acteurs locaux.
 
-### 8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
-
 <!-- tableau id=p060-t557 pages=60 -->
-8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
+- **Titre** : 8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,10 +1794,8 @@ Halles à Paris et retransmis en direct sur Internet et les réseaux sociaux en 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 63 -->
 
-## Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
-
 <!-- tableau id=p063-t152 pages=63 -->
-Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
+- **Titre** : Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1898,10 +1828,8 @@ Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 | dont autres titres | 7,23 | 7,23 | 8,20 | 8,20 | 7,62 | 7,62 |
 <!-- /tableau -->
 
-### 9.1. Le programme 105 – Action de la France en Europe et dans le monde
-
 <!-- tableau id=p063-t560 pages=63 -->
-9.1. Le programme 105 – Action de la France en Europe et dans le monde
+- **Titre** : 9.1. Le programme 105 – Action de la France en Europe et dans le monde
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1929,10 +1857,8 @@ Le programme 105 contribue à l’action culturelle dans le monde via le verseme
 | Total | 26,14 | 25,08 | 25,40 |
 <!-- /tableau -->
 
-### 9.2. Le programme 185 – Diplomatie culturelle et d’influence
-
 <!-- tableau id=p064-t243 pages=64 -->
-9.2. Le programme 185 – Diplomatie culturelle et d’influence
+- **Titre** : 9.2. Le programme 185 – Diplomatie culturelle et d’influence
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1972,10 +1898,8 @@ Le contrat d’objectifs et de moyen (COM) actuel se terminant à la fin de l’
 <!-- p. 66 -->
 <!-- entete-page: 66 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-### 9.3. Le programme 209 – Solidarité à l’égard des pays en développement
-
 <!-- tableau id=p066-t146 pages=66 -->
-9.3. Le programme 209 – Solidarité à l’égard des pays en développement
+- **Titre** : 9.3. Le programme 209 – Solidarité à l’égard des pays en développement
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2037,10 +1961,8 @@ La dotation en PLF 2020 s’élève 7,6 M€ (AE=CP) conformément aux dispositi
 <!-- p. 68 -->
 <!-- entete-page: 68 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 10. Le ministère de l’Intérieur
-
 <!-- tableau id=p068-t144 pages=68 -->
-Chapitre 10. Le ministère de l’Intérieur
+- **Titre** : Chapitre 10. Le ministère de l’Intérieur
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2065,10 +1987,8 @@ Chapitre 10. Le ministère de l’Intérieur
 | › dont autres titres | 0,50 | 0,50 |  |  |  |  |  |
 <!-- /tableau -->
 
-### 10.1. Le programme 354 – Administration territoriale de l’État
-
 <!-- tableau id=p068-t480 pages=68 -->
-10.1. Le programme 354 – Administration territoriale de l’État
+- **Titre** : 10.1. Le programme 354 – Administration territoriale de l’État
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2088,10 +2008,8 @@ Les efforts financiers dans le domaine culturel, notamment sur les patrimoines i
 <!-- p. 69 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 69 -->
 
-### 10.2. Le programme 216 – Conduite et pilotage des politiques de l’intérieur
-
 <!-- tableau id=p069-t159 pages=69 -->
-10.2. Le programme 216 – Conduite et pilotage des politiques de l’intérieur
+- **Titre** : 10.2. Le programme 216 – Conduite et pilotage des politiques de l’intérieur
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2111,10 +2029,8 @@ Au cours du 1er trimestre 2018, il est acté que la sécurisation des lieux cult
 <!-- p. 70 -->
 <!-- entete-page: 70 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 11. Le ministère de la Justice
-
 <!-- tableau id=p070-t149 pages=70 -->
-Chapitre 11. Le ministère de la Justice
+- **Titre** : Chapitre 11. Le ministère de la Justice
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2143,10 +2059,8 @@ Chapitre 11. Le ministère de la Justice
 | › dont autres titres | 2,07 | 3,00 | 16,06 |  | 3,78 | 8,05 | 4,57 |
 <!-- /tableau -->
 
-### 11.1. Le programme 182 – Protection judiciaire de la jeunesse
-
 <!-- tableau id=p070-t540 pages=70 -->
-11.1. Le programme 182 – Protection judiciaire de la jeunesse
+- **Titre** : 11.1. Le programme 182 – Protection judiciaire de la jeunesse
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2231,10 +2145,8 @@ Les professionnels de la PJJ s’appuient également sur les projets nationaux o
 <!-- p. 74 -->
 <!-- entete-page: 74 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-### 11.2. Le programme 107 – Administration pénitentiaire
-
 <!-- tableau id=p074-t154 pages=74 -->
-11.2. Le programme 107 – Administration pénitentiaire
+- **Titre** : 11.2. Le programme 107 – Administration pénitentiaire
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2293,10 +2205,8 @@ propose des visites guidées de groupe à un tarif réduit (dit du champ social)
 
 « TRANSMURAILLES », un concours d’écriture de planches de bandes-dessinées en partenariat avec le festival international de la bande dessinée d’Angoulême. Pour sa 10e édition, le concours Transmurailles a mobilisé 117 participants (contre 95 en 2018) issus de 27 établissements pénitentiaires de France et d’outre-mer pour 98 créations autour du thème suivant : la mer. Pour la première fois, deux établissements de Polynésie française ont participé au concours. Accompagner l’envie de lire est une priorité que la DAP soutient en finançant notamment l’association Lire pour en sortir depuis 2017 et depuis cette année pour 3 ans. Cette association développe dès 2015 dans plusieurs établissements pénitentiaires pilotes de véritables programmes d’insertion sociale (de mobilisation) en proposant aux personnes détenues outre des cycles de lecture d’ouvrages de toute nature incluant l’analyse et la critique par la rédaction de fiches remises aux SPIP. Ces cycles de 6 à 12 mois, accompagnés par des bénévoles de la société civile comprennent aussi des cercles de lecture oralisée et surtout des rencontres d’auteurs préparées par l’association en collaboration avec le SPIP et l’éducation nationale. Les personnes détenues assidues et impliquées dans ce dispositif peuvent se voir octroyer des réductions supplémentaires (article 721-1 du CPP modifié par la loi pénitentiaire d’août 2014). Un effort particulier doit se poursuivre pour soutenir financièrement la mise en œuvre de projets d’insertion qui prennent la forme de parcours culturels fortement mobilisateurs pour la personne suivie car ils utilisent des disciplines et donc des techniques artistiques pour professionnaliser les personnes placées sous-main de justice. Ces projets sont souvent pilotés par des artistes ou des structures en résidences sur le long terme (orchestres, compagnie de théâtre, compositeurs, performeurs, plasticiens, auteurs etc.) et intègrent des temps de formation aux techniques des arts du spectacle, de la création ’audio-visuelle, du photoreportage et de la conception journalistique. Le projet déployé depuis 30 ans au sein de la maison centrale de Saint-Maur, piloté par l’association Les musiques de la Boulangère en collaboration avec le musée du Louvre et avec l’Institut national de l’audiovisuel (INA) a permis l’implantation de postes d’opérateurs de numérisations –et réparation- des archives de l’INA. L’association agit selon le procédé de la concession et rémunère les personnes détenues qui sont également invitées à présenter des œuvres collaboratives de création musicales.
 
-### 11.3. Le programme 166 – Justice judiciaire
-
 <!-- tableau id=p078-t548 pages=78 -->
-11.3. Le programme 166 – Justice judiciaire
+- **Titre** : 11.3. Le programme 166 – Justice judiciaire
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2380,10 +2290,8 @@ Montpellier se poursuivront également. Il est prévu d’affecter 2,0 M€ d’
 <!-- p. 81 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 81 -->
 
-## Chapitre 12. Le ministère des Outre-mer
-
 <!-- tableau id=p081-t148 pages=81 -->
-Chapitre 12. Le ministère des Outre-mer
+- **Titre** : Chapitre 12. Le ministère des Outre-mer
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2408,10 +2316,8 @@ Chapitre 12. Le ministère des Outre-mer
 | › dont autres titres | 0,21 | 0,21 | 0,14 |  | 0,14 | ND | ND |
 <!-- /tableau -->
 
-### 12.1. Le programme 123 - Conditions de vie en Outre-mer
-
 <!-- tableau id=p081-t480 pages=81 -->
-12.1. Le programme 123 - Conditions de vie en Outre-mer
+- **Titre** : 12.1. Le programme 123 - Conditions de vie en Outre-mer
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2504,10 +2410,8 @@ Mayotte ;
 <!-- p. 85 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 85 -->
 
-### 12.2. Le programme 138- Emploi Outre-mer
-
 <!-- tableau id=p085-t166 pages=85 -->
-12.2. Le programme 138- Emploi Outre-mer
+- **Titre** : 12.2. Le programme 138- Emploi Outre-mer
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2527,10 +2431,8 @@ Par ailleurs, le ministère des Outre-mer participe au Salon du livre (0,2 M€ 
 <!-- p. 86 -->
 <!-- entete-page: 86 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 13. Les services du Premier ministre
-
 <!-- tableau id=p086-t144 pages=86 -->
-Chapitre 13. Les services du Premier ministre
+- **Titre** : Chapitre 13. Les services du Premier ministre
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2556,10 +2458,8 @@ Chapitre 13. Les services du Premier ministre
 | › dont autres titres | 0,13 | 0,13 | 0,14 |  | 0,14 | 0,14 | 0,14 |
 <!-- /tableau -->
 
-### 13.1. Le programme 165 - Le Conseil d’État et les autres juridictions administratives
-
 <!-- tableau id=p086-t492 pages=86 -->
-13.1. Le programme 165 - Le Conseil d’État et les autres juridictions administratives
+- **Titre** : 13.1. Le programme 165 - Le Conseil d’État et les autres juridictions administratives
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2610,10 +2510,8 @@ Les travaux de la deuxième phase devraient être réalisés en 2020. Deux autre
 
 - Tribunal administratif de Nantes (ISMH) : les études pour le remplacement de fenêtres seront réalisées en
 
-### 2019 et les travaux conduits en 2020. 13.2. Le programme 137 – Égalité entre les femmes et les hommes
-
 <!-- tableau id=p088-t253 pages=88 -->
-2019 et les travaux conduits en 2020. 13.2. Le programme 137 – Égalité entre les femmes et les hommes
+- **Titre** : 2019 et les travaux conduits en 2020. 13.2. Le programme 137 – Égalité entre les femmes et les hommes
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2665,10 +2563,8 @@ Enfin, la DGCS/SDFE coordonne et assure le suivi de l’expérimentation « Budg
 | › dont autres titres | 3,78 | 3,78 | 2,94 |  | 2,94 | 3,02 |  | 3,02 |
 <!-- /tableau -->
 
-### 14.1. Le programme 219 - Sport
-
 <!-- tableau id=p090-t472 pages=90 -->
-14.1. Le programme 219 - Sport
+- **Titre** : 14.1. Le programme 219 - Sport
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2709,10 +2605,8 @@ En termes de nombre d’entrées, le MNS a enregistré 61 500 visiteurs sur l’
 <!-- p. 92 -->
 <!-- entete-page: 92 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2020 -->
 
-## Chapitre 15. Le ministère de la Transition écologique et solidaire
-
 <!-- tableau id=p092-t162 pages=92 -->
-Chapitre 15. Le ministère de la Transition écologique et solidaire
+- **Titre** : Chapitre 15. Le ministère de la Transition écologique et solidaire
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2779,10 +2673,8 @@ Le programme « Impulsion et coordination de la politique d’aménagement du te
 
 Ils correspondent d’autre part aux subventions versées par le CGET à diverses associations culturelles telles que « l’association nationale des cinémas itinérants », « les concerts de poche », « Sites et cités remarquables » ou « Territoires et Cinéma ». Les financements de l’action 01 et 02 se principalement mobilisés au titre des contrats de projets État-région (2007-2014) et des contrats de plan État-région (2015-2020). La nomenclature par action du programme 112 sera modifiée lors du PLF 2020, dans le cadre de la création de l’Agence nationale de la cohésion des territoires (ANCT). Cette évolution répond à plusieurs objectifs : simplifier la nomenclature existante, l’adapter à un fonctionnement en mode agence et améliorer sa lisibilité. À compter de 2020, le programme 112 contribuera à la promotion des patrimoines culturel et naturel, au soutien à la création artistique et à la démocratisation de la culture par le biais de l’action 11 « FNADT section locale », qui regroupe notamment les projets contractualisés au sein des CPER, et de l’action 12 « FNADT section générale », qui comprend les subventions versées aux associations.
 
-### 15.2. Le programme 113 - Paysage, eau et biodiversité
-
 <!-- tableau id=p094-t358 pages=94 -->
-15.2. Le programme 113 - Paysage, eau et biodiversité
+- **Titre** : 15.2. Le programme 113 - Paysage, eau et biodiversité
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2845,10 +2737,8 @@ Parmi les missions assurées par le MNHN, en lien avec un ensemble de partenaire
 - Les interactions entre les activités de recherche et de formation et l’expertise du Muséum ;
 - Les interactions entre la gestion des collections et l’expertise (notamment le programme E-recolnat).
 
-### 15.3. Le programme 205 – Affaires maritimes
-
 <!-- tableau id=p098-t500 pages=98 -->
-15.3. Le programme 205 – Affaires maritimes
+- **Titre** : 15.3. Le programme 205 – Affaires maritimes
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2893,10 +2783,8 @@ En 2019 ont été réalisées ou programmées les rénovations suivantes :
 - rénovation de la coupole du phare de Petite Terre en Guadeloupe (28 000 €) ;
 - travaux d’étanchéité du phare de Pointe Plate à Saint Pierre et Miquelon (15 000 €).
 
-### 15.4. Le programme 613 – Soutien aux prestations de l’aviation civile (budget annexe)
-
 <!-- tableau id=p099-t548 pages=99 -->
-15.4. Le programme 613 – Soutien aux prestations de l’aviation civile (budget annexe)
+- **Titre** : 15.4. Le programme 613 – Soutien aux prestations de l’aviation civile (budget annexe)
 
 | (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) › AE | 2020 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2927,10 +2815,8 @@ Pour 2020 il est prévu de poursuivre ces actions culturelles en coordination av
 <!-- p. 101 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 101 -->
 
-# Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
-
 <!-- tableau id=p101-t180 pages=101 -->
-Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
+- **Titre** : Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
 
 | (en millions d'euros) Mission « Avances à l’audiovisuel public » Patrimoines Création Transmission des savoirs et démocratisation de la culture Recherche et culture scientifique Presse et Médias Livre et industries culturelles Audiovisuel public dont titre 2 | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | 2019 (crédits ouverts en LFI) › AE | 2019 (crédits ouverts en LFI) › CP | 2020 (prévision PLF) AE CP 3 789,02 3 789,02 3 789,02 3 789,02 0 0 › AE |
 | --- | --- | --- | --- | --- | --- |
@@ -3035,10 +2921,8 @@ Le programme 847 a pour objet le financement de TV5 Monde, la chaîne multilaté
 
 ## Chapitre 1. Les taxes fiscales affectées au domaine de la culture
 
-#### Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
-
 <!-- tableau id=p107-t206 pages=107 -->
-Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
+- **Titre** : Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
 
 |  | Recettes nettes (M€) | Recettes nettes (M€) | Recettes nettes (M€) |
 | --- | --- | --- | --- |
@@ -3075,9 +2959,9 @@ Tableau récapitulatif des taxes fiscales affectées à des personnes morales au
 | › | 29,4 | 0 | 0 |
 | Centre national du livre (CNL) |  |  |  |
 | Total des taxes fiscales affectées | 748,9 | 745,5 | 742,4 |
-<!-- /tableau -->
 
-Source : ministère de la Culture / Centre national du cinéma et de l’image animée. Les données présentent la prévision de taxe 2020 pour la TST-E et la TSV intégrant les effets de la réforme fiscale proposée, actuellement en cours de stabilisation pour une inscription dans le PLF 2020.
+- **Source** : ministère de la Culture / Centre national du cinéma et de l’image animée. Les données présentent la prévision de taxe 2020 pour la TST-E et la TSV intégrant les effets de la réforme fiscale proposée, actuellement en cours de stabilisation pour une inscription dans le PLF 2020.
+<!-- /tableau -->
 
 ### 1.1. Les recettes fiscales destinées à financer les actions de soutien au cinéma et à l’audiovisuel
 
@@ -3136,10 +3020,8 @@ L’ASTP perçoit la taxe fiscale sur les spectacles lorsqu’elle est due au ti
 <!-- p. 111 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 111 -->
 
-#### Ressources provenant de la perception de la taxe fiscale. Évolutions 2014-2018
-
 <!-- tableau id=p111-t153 pages=111 -->
-Ressources provenant de la perception de la taxe fiscale. Évolutions 2014-2018
+- **Titre** : Ressources provenant de la perception de la taxe fiscale. Évolutions 2014-2018
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -3173,10 +3055,8 @@ Le Centre national du livre (CNL) est un établissement public administratif (EP
 <!-- p. 113 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État dans le domaine de la culture et de la communication 113 -->
 
-## Chapitre 2. Les dépenses fiscales
-
 <!-- tableau id=p113-t139 pages=113 -->
-Chapitre 2. Les dépenses fiscales
+- **Titre** : Chapitre 2. Les dépenses fiscales
 
 |  |  | Libellé | Libellé | Mission | Mission | Programme | Programme |  | Chiffrage pour 2018 |  | Chiffrage pour 2019 | Chiffrage pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -123,10 +123,9 @@ réglementaires ; . l’analyse détaillée des opérations exécutées.
 
 ### 1. Caractéristiques générales du budget de 2007
 
-#### A Prévisions et résultats
-
-<!-- tableau id=p009-t340 pages=9 unite="(En millions €)" -->
-A   Prévisions et résultats
+<!-- tableau id=p009-t340 pages=9 -->
+- **Titre** : A   Prévisions et résultats
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale | Loi de finances initiale › (I) |  | Loi de finances rectificative n° › 2007-1824 du 25-12-2007 (II) | Total des prévisions | Total des prévisions › III = (I+II) | Exécution Projet de loi de règlement | Exécution Projet de loi de règlement › (IV) | Ecart exécution - prévisions | Ecart exécution - prévisions › (IV-III) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -193,10 +192,9 @@ Les comptes d’opérations monétaires présentent un excédent de recettes de 
 <!-- p. 11 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 11 -->
 
-## RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
-
-<!-- tableau id=p011-t188 pages=11 unite="(En millions €)" -->
-RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
+<!-- tableau id=p011-t188 pages=11 -->
+- **Titre** : RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Loi de finances initiale (I) | Loi de finances initiale rectifiée (II) | Écart LFR-LFI (III) | Exécution Projet de loi de règlement (IV) | Écart PLR-loi de finances initiale rectifiée (IV-II) |
 | --- | --- | --- | --- | --- | --- |
@@ -225,10 +223,9 @@ RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
 <!-- p. 12 -->
 <!-- entete-page: 12 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-## COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
-
-<!-- tableau id=p012-t191 pages=12 unite="(En millions €)" -->
-COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
+<!-- tableau id=p012-t191 pages=12 -->
+- **Titre** : COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
+- **Unité** : (En millions €)
 
 | Catégorie de comptes spéciaux | Loi de finances initiale (I) › D | Loi de finances initiale (I) › R | Loi de finances initiale (I) › S | Loi de finances rectificative (II) › D | Loi de finances rectificative (II) › R | Loi de finances rectificative (II) › S | Total des prévisions (III) › D | Total des prévisions (III) › R | Total des prévisions (III) › S | Exécution Projet de loi de règlement (IV) › D | Exécution Projet de loi de règlement (IV) › R | Exécution Projet de loi de règlement (IV) › S | Écart Projet de loi de règlement - Loi de finances rectifiée (III - IV) › D | Écart Projet de loi de règlement - Loi de finances rectifiée (III - IV) › R | Écart Projet de loi de règlement - Loi de finances rectifiée (III - IV) › S |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -262,10 +259,9 @@ L’exécution des lois de finances pour 2007 peut être appréciée par compara
 
 - l’évolution du besoin de financement des administrations publiques.
 
-## L'ÉVOLUTION DES DÉPENSES ET DES RECETTES DU BUDGET GÉNÉRAL A PERIMETRE COURANT(1)
-
-<!-- tableau id=p013-t292 pages=13 unite="(En milliards €)" -->
-L'ÉVOLUTION DES DÉPENSES ET DES RECETTES DU BUDGET GÉNÉRAL  A PERIMETRE COURANT(1)
+<!-- tableau id=p013-t292 pages=13 -->
+- **Titre** : L'ÉVOLUTION DES DÉPENSES ET DES RECETTES DU BUDGET GÉNÉRAL  A PERIMETRE COURANT(1)
+- **Unité** : (En milliards €)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -289,10 +285,9 @@ L'ÉVOLUTION DES DÉPENSES ET DES RECETTES DU BUDGET GÉNÉRAL  A PERIMETRE COUR
 
 (1) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-## L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
-
-<!-- tableau id=p013-t534 pages=13 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p013-t534 pages=13 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -310,9 +305,9 @@ L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
 | --- | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques | 65,4 | 59,6 | 50,4 | 42,6 | 50,3 |
 | Déficit public en pourcentage du PIB total | 4,1 | 3,6 | 3,0 | 2,4 | 2,7 |
-<!-- /tableau -->
 
-Source : Insee, Comptes Nationaux, Chiffres notifiés à l'Union européenne le 28 mars 2008
+- **Source** : Insee, Comptes Nationaux, Chiffres notifiés à l'Union européenne le 28 mars 2008
+<!-- /tableau -->
 
 Pour l'ensemble des administrations publiques, le déficit au sens de Maastricht passe de 42,6 milliards € en 2006 à 50,3 milliards € en 2007.
 
@@ -331,8 +326,9 @@ Les prévisions initiales de 2007 ont été modifiées par la loi de finances re
 
 Cette loi de finances rectificative comprend la révision des évaluations de recettes pour 2007 associée au projet de loi de finances pour 2008, et les modifications ultérieurement apportées à cette révision.
 
-<!-- tableau id=p014-t348 pages=14 unite="(En millions €)" -->
-Les recettes nettes sont supérieures de 3 925 millions € aux montants de la loi de finances initiale :
+<!-- tableau id=p014-t348 pages=14 -->
+- **Titre** : Les recettes nettes sont supérieures de 3 925 millions € aux montants de la loi de finances initiale :
+- **Unité** : (En millions €)
 
 |  |  |
 | --- | --- |
@@ -358,7 +354,7 @@ Les recettes nettes sont supérieures de 3 925 millions € aux montants de la l
 #### 2.1 Les ouvertures de crédits en collectif
 
 <!-- tableau id=p015-t201 pages=15 -->
-Les ouvertures de crédits supplémentaires portent sur un total de 1 470 millions € (1 969 millions € en autorisations d’engagement). Elles se répartissent comme suit :
+- **Titre** : Les ouvertures de crédits supplémentaires portent sur un total de 1 470 millions € (1 969 millions € en autorisations d’engagement). Elles se répartissent comme suit :
 
 | Budget Général | (En millions €) |
 | --- | --- |
@@ -394,7 +390,9 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après la
 <!-- p. 16 -->
 <!-- entete-page: 16 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-<!-- tableau id=p016-t129 pages=16 unite="(En millions €)" -->
+<!-- tableau id=p016-t129 pages=16 -->
+- **Unité** : (En millions €)
+
 |  | Loi de finances initiale | Décrets d'avances et d'annulations | Loi de finances rectificative n° 2007-1824 du 25 décembre 2007 › Annulations | Loi de finances rectificative n° 2007-1824 du 25 décembre 2007 › Ouvertures | Loi de finances rectificative n° 2007-1824 du 25 décembre 2007 › Total net | Total des prévisions pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | BUDGET GÉNÉRAL |  |  |  |  |  |  |
@@ -458,10 +456,8 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- p. 18 -->
 <!-- entete-page: 18 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-## FONDS DE CONCOURS, PAR
-
 <!-- tableau id=p018-t139 pages=18 -->
-FONDS DE CONCOURS, PAR
+- **Titre** : FONDS DE CONCOURS, PAR
 
 | Désignation | Prévisions Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -513,10 +509,8 @@ FONDS DE CONCOURS, PAR
 <!-- p. 19 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 19 -->
 
-## MISSION, POUR L’ANNEE 2007 (en euros)
-
 <!-- tableau id=p019-t139 pages=19 -->
-MISSION, POUR L’ANNEE 2007 (en euros)
+- **Titre** : MISSION, POUR L’ANNEE 2007 (en euros)
 
 | Exécution › Autorisations d'engagement | Exécution › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -567,10 +561,8 @@ MISSION, POUR L’ANNEE 2007 (en euros)
 <!-- p. 20 -->
 <!-- entete-page: 20 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-## REPORTS DE CRÉDITS, PAR MISSION,
-
 <!-- tableau id=p020-t169 pages=20 -->
-REPORTS DE CRÉDITS, PAR MISSION,
+- **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
 
 | Désignation | Reports Autorisations d'engagement | 2006 à 2007 Crédits de paiement |
 | --- | --- | --- |
@@ -615,10 +607,8 @@ REPORTS DE CRÉDITS, PAR MISSION,
 <!-- p. 21 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 21 -->
 
-## DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
-
 <!-- tableau id=p021-t169 pages=21 -->
-DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
+- **Titre** : DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
 
 | Reports 2007 à 2008 › Autorisations d'engagement | Reports 2007 à 2008 › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -662,10 +652,8 @@ DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
 <!-- p. 22 -->
 <!-- entete-page: 22 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-## REPORTS DE CRÉDITS, PAR MISSION,
-
 <!-- tableau id=p022-t169 pages=22 -->
-REPORTS DE CRÉDITS, PAR MISSION,
+- **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
 
 | Désignation | Désignation › B. Budgets annexes | Reports 2006 à 2007 › Autorisations d'engagement | Reports 2006 à 2007 › Crédits de paiement |
 | --- | --- | --- | --- |
@@ -689,10 +677,8 @@ REPORTS DE CRÉDITS, PAR MISSION,
 <!-- p. 23 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 23 -->
 
-## DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
-
 <!-- tableau id=p023-t168 pages=23 -->
-DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
+- **Titre** : DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
 
 | Reports 2007 à 2008 › Autorisations d'engagement | Reports 2007 à 2008 › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -713,10 +699,8 @@ DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
 <!-- p. 24 -->
 <!-- entete-page: 24 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-## MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
-
 <!-- tableau id=p024-t182 pages=24 -->
-MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
+- **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 
 | Désignation | Prévisions des lois de finances initiale et rectificative (a) | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -771,8 +755,9 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 
 #### C Modifications de crédits demandées dans le projet de loi de règlement
 
-<!-- tableau id=p026-t187 pages=26 unite="(En euros)" -->
-Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’annulations de crédits se répartissant comme suit :
+<!-- tableau id=p026-t187 pages=26 -->
+- **Titre** : Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’annulations de crédits se répartissant comme suit :
+- **Unité** : (En euros)
 
 | Désignation des missions | Ouvertures de crédits complémentaires › Autorisations d'engagement | Ouvertures de crédits complémentaires › Crédits de paiement | Annulations de crédits non consommés › Autorisations d'engagement | Annulations de crédits non consommés › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -859,10 +844,8 @@ Les recettes du budget général, hors remboursements et dégrèvements d'impôt
 <!-- p. 29 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 29 -->
 
-#### Tableau : Changements de périmètre6
-
 <!-- tableau id=p029-t159 pages=29 -->
-Tableau : Changements de périmètre6
+- **Titre** : Tableau : Changements de périmètre6
 
 | Changements de périmètre, en millions € | Mesures de LFI 2007 | Mesures complémentaires de LFR 2007 |
 | --- | --- | --- |
@@ -981,10 +964,8 @@ Les intérêts des avances et des prêts s’élèvent cette année à 0,36 mill
 <!-- p. 34 -->
 <!-- entete-page: 34 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-#### Dépenses du budget général par titre (hors R et D) :
-
 <!-- tableau id=p034-t148 pages=34 -->
-Dépenses du budget général par titre (hors R et D) :
+- **Titre** : Dépenses du budget général par titre (hors R et D) :
 
 | Titre | Dépenses du budget général 2006 (y/c fonds de concours) | Dépenses du budget général 2007 (y/c fonds de concours) |
 | --- | --- | --- |
@@ -1028,10 +1009,8 @@ Représentant une part très importante des politiques publiques en faveur de l�
 <!-- p. 36 -->
 <!-- entete-page: 36 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-#### Dépenses du budget général par mission (hors R et D)
-
 <!-- tableau id=p036-t148 pages=36 -->
-Dépenses du budget général par mission (hors R et D)
+- **Titre** : Dépenses du budget général par mission (hors R et D)
 
 | Libellé Mission | Dépenses du budget général 2007 (y/c fonds de concours) |
 | --- | --- |
@@ -1134,10 +1113,8 @@ Les comptes d’opérations monétaires sont en excédent de recettes de 0,3 mil
 <!-- p. 40 -->
 <!-- entete-page: 40 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
-### 5 LES EFFECTIFS
-
 <!-- tableau id=p040-t151 pages=40 -->
-5 LES EFFECTIFS
+- **Titre** : 5 LES EFFECTIFS
 
 | Ministères | Consommation des emplois en 2006 | Plafond d'autorisation d'emplois en 2007 | Total des transferts en cours de gestion | Consommation des emplois en 2007 | Écart constaté au plafond de la LFI 2007 corrigé des transferts |
 | --- | --- | --- | --- | --- | --- |
@@ -1186,10 +1163,9 @@ L’écart entre la consommation des emplois et l’autorisation parlementaire e
 <!-- p. 41 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 41 -->
 
-## III. SYNTHESE GENERALE
-
-<!-- tableau id=p041-t185 pages=41-42 unite="(En millions €)" -->
-III. SYNTHESE GENERALE
+<!-- tableau id=p041-t185 pages=41-42 -->
+- **Titre** : III. SYNTHESE GENERALE
+- **Unité** : (En millions €)
 
 | Grandes rubriques budgétaires | Prévisions budgétaires › Loi de finances initiale (1) | Prévisions budgétaires › Lois de finances initiale et rectificative (2) | Modifications réglementaires (3) | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Recettes et dépenses | Projet de loi de règlement › Ajustements de crédits |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1302,7 +1278,7 @@ II – Le montant définitif des recettes et des dépenses du budget de l’ann�
 2
 
 <!-- tableau id=p049-t234 pages=49 -->
-mentionnées dans le tableau ci-après :
+- **Titre** : mentionnées dans le tableau ci-après :
 
 |  | Budget général › Recettes | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- | --- |
@@ -1412,7 +1388,7 @@ Afin d’accroître la lisibilité du tableau de financement et de permettre un 
 I. – Le compte de résultat de l’exercice 2007 est approuvé tel que présenté dans le tableau ci-après. Le résultat comptable de l’exercice 2007 s’établit à – 41 380 millions € :
 
 <!-- tableau id=p053-t286 pages=53 -->
-Charges nettes
+- **Titre** : Charges nettes
 
 | En millions € | + | 2007 | 2006 |
 | --- | --- | --- | --- |
@@ -1460,7 +1436,7 @@ Charges nettes
 <!-- entete-page: 54 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p054-t149 pages=54 -->
-Produits régaliens nets
+- **Titre** : Produits régaliens nets
 
 | En millions € | 2007 | 2006 |
 | --- | --- | --- |
@@ -1481,7 +1457,7 @@ Produits régaliens nets
 <!-- /tableau -->
 
 <!-- tableau id=p054-t482 pages=54 -->
-Solde des opérations de l’exercice
+- **Titre** : Solde des opérations de l’exercice
 
 | En millions € | 2007 | 2006 |
 | --- | --- | --- |
@@ -1602,7 +1578,7 @@ Le compte de résultat et le bilan font l’objet d’analyses détaillées dans
 I. Le montant des autorisations d’engagement engagées sur le budget général au titre de l’année 2007 est arrêté par missions et programmes aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p057-t277 pages=57-61 -->
-1
+- **Titre** : 1
 
 | Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) |  | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2025,7 +2001,7 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2007 sont
 |  | 622- Édition publique et information administrative |  | 36 998 909,00 |  | *36 998 909,00 |  | 0,00 |  | 10 815 866,00 |
 | TOTAL |  |  | 1 911 473 438,13 |  | 1 911 473 438,13 |  | 44 986 140,59 |  | 53 220 869,74 |
 
-* Y compris un prélèvement sur le fond de roulement de 18 970 942,71 euros.
+- **Note** : * Y compris un prélèvement sur le fond de roulement de 18 970 942,71 euros.
 <!-- /tableau -->
 
 <!-- p. 71 -->
@@ -2128,7 +2104,7 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2008 sont arrêtés, au 31 décembre 2007, par missions et programmes aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p074-t160 pages=74-75 -->
-2
+- **Titre** : 2
 
 | Désignation des comptes spéciaux | + | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2221,7 +2197,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2008 sont arrêtés, à la date du 31 décembre 2007, aux sommes ci-après :
 
 <!-- tableau id=p077-t160 pages=77 -->
-3
+- **Titre** : 3
 
 | Désignation des comptes spéciaux | Soldes au 31 Débiteurs (en euros) | décembre 2007 Créditeurs (en euros) |
 | --- | --- | --- |
@@ -2309,7 +2285,7 @@ Enfin, le solde débiteur de 5 816 039,01 € concernant le compte d’opératio
 1
 
 <!-- tableau id=p080-t258 pages=80 -->
-I - Les résultats du compte spécial 911 « Constructions navales de la marine militaire » sont arrêtés, au 31 décembre 2007, aux sommes mentionnées dans le tableau ci-après.
+- **Titre** : I - Les résultats du compte spécial 911 « Constructions navales de la marine militaire » sont arrêtés, au 31 décembre 2007, aux sommes mentionnées dans le tableau ci-après.
 
 |  |  |
 | --- | --- |
@@ -2320,7 +2296,7 @@ I - Les résultats du compte spécial 911 « Constructions navales de la marine 
 2
 
 <!-- tableau id=p080-t424 pages=80 -->
-II - Le solde du compte spécial 911 est arrêté, au 31 décembre 2007, au montant mentionné ci-dessous :
+- **Titre** : II - Le solde du compte spécial 911 est arrêté, au 31 décembre 2007, au montant mentionné ci-dessous :
 
 | Désignation des comptes spéciaux | Soldes au 31 Débiteurs (en euros) | décembre 2007 Créditeurs (en euros) |
 | --- | --- | --- |

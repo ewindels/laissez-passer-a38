@@ -130,10 +130,9 @@ Le classement des dépenses par destination fait apparaître une part importante
 
 ## Décomposition des dépenses de l’Arcom par destination budgétaire
 
-## (hors dotations aux amortissements et provisions)
-
-<!-- tableau id=p007-t152 pages=7 unite="(en millions d’euros)" -->
-(hors dotations aux amortissements et provisions)
+<!-- tableau id=p007-t152 pages=7 -->
+- **Titre** : (hors dotations aux amortissements et provisions)
+- **Unité** : (en millions d’euros)
 
 |  | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -148,11 +147,10 @@ Le classement des dépenses par destination fait apparaître une part importante
 | Piloter l'Autorité et assurer les fonctions support | 17,59 | 15,74 | 19,30 | 16,48 |
 | dont dépenses de personnel | 5,55 | 5,78 | 5,94 | 7,11 |
 | Total | 48,91 | 47,92 | 53,13 | 52,57 |
+
+- **Note** : les données pour les années 2022 à 2024 correspondent à celles du compte financier (exécution). Les données pour l’année 2025 correspondent à celles du budget initial (prévision).
+- **Source** : commission des finances, d’après les réponses de l’Arcom au questionnaire général du rapporteur
 <!-- /tableau -->
-
-Note : les données pour les années 2022 à 2024 correspondent à celles du compte financier (exécution). Les données pour l’année 2025 correspondent à celles du budget initial (prévision).
-
-Source : commission des finances, d’après les réponses de l’Arcom au questionnaire général du rapporteur
 
 Le résultat patrimonial affiche un déficit pour les exercices 2022, 2023 et 2024, respectivement de 1,7 million d’euros, 0,8 million d’euros et 2,5 millions d’euros. Sur la période 2022-2024, le déficit cumulé atteint ainsi 5 millions d’euros. Ces montants s’expliquent notamment par les opérations immobilières exceptionnelles réalisées en 2022 et en 2024. En excluant les opérations n’ayant pas d’impact sur la trésorerie ainsi que les opérations exceptionnelles, le résultat budgétaire de l’Autorité affiche un déficit de - 55 000 euros en 2022, mais un excédent de + 263 000 euros en 2023 et de + 461 000 euros en 2024, soit un solde cumulé positif de + 0,7 million d’euros.
 
@@ -563,8 +561,9 @@ Dès sa création, l’Arcom s’est dotée d’un cadre de présentation de ses
 
 Décomposition des dépenses de l’Arcom par destination budgétaire
 
-<!-- tableau id=p031-t150 pages=31 unite="(en millions d’euros)" -->
-(hors dotations aux amortissements et provisions)
+<!-- tableau id=p031-t150 pages=31 -->
+- **Titre** : (hors dotations aux amortissements et provisions)
+- **Unité** : (en millions d’euros)
 
 |  | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -579,11 +578,10 @@ Décomposition des dépenses de l’Arcom par destination budgétaire
 | Piloter l'Autorité et assurer les fonctions support | 17,59 | 15,74 | 19,30 | 16,48 |
 | dont dépenses de personnel | 5,55 | 5,78 | 5,94 | 7,11 |
 | Total | 48,91 | 47,92 | 53,13 | 52,57 |
+
+- **Note** : les données pour les années 2022 à 2024 correspondent à celles du compte financier (exécution). Les données pour l’année 2025 correspondent à celles du budget initial (prévision).
+- **Source** : commission des finances, d’après les réponses de l’Arcom au questionnaire général du rapporteur
 <!-- /tableau -->
-
-Note : les données pour les années 2022 à 2024 correspondent à celles du compte financier (exécution). Les données pour l’année 2025 correspondent à celles du budget initial (prévision).
-
-Source : commission des finances, d’après les réponses de l’Arcom au questionnaire général du rapporteur
 
 <!-- p. 32 -->
 <!-- entete-page: - 32 - -->
@@ -666,8 +664,9 @@ Après retraitement de ces opérations exceptionnelles, le déficit cumulé sur 
 
 Décomposition du budget de l’Arcom en exécution
 
-<!-- tableau id=p036-t257 pages=36 unite="(en euros)" -->
-sur la période 2022-2024
+<!-- tableau id=p036-t257 pages=36 -->
+- **Titre** : sur la période 2022-2024
+- **Unité** : (en euros)
 
 |  | 2022 | 2023 | 2024 |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -696,9 +695,9 @@ sur la période 2022-2024
 | RESULTAT PATRIMONIAL ET IMPACT FR RETRAITES |  |  |  | Cumul | Moyenne |
 | › Résultat patrimonial | 252 972,32 | - 809 377,32 | - 1 131 447,67 | - 1 687 852,67 | - 5 62 617,56 |
 | › Prévèvement ou apport au FR | 107 850,72 | 351 231,93 | 706 230,13 | 1 165 312,78 | 388 437,59 |
-<!-- /tableau -->
 
-Source : réponses de l’Arcom au questionnaire complémentaire du rapporteur
+- **Source** : réponses de l’Arcom au questionnaire complémentaire du rapporteur
+<!-- /tableau -->
 
 Par ailleurs, l’analyse de la gestion budgétaire et comptable de l’Arcom peut être affinée en considérant uniquement les opérations ayant un impact sur la trésorerie, soit les recettes encaissables et les dépenses décaissables (hors dotations aux amortissements et provisions et reprises).
 
@@ -718,9 +717,9 @@ Décomposition du budget de l’Arcom en exécution, hors opérations n’ayant 
 | --- | --- | --- |
 | RECETTES ENCAISSABLES (hors opérations exceptionnelles) Subvention Autres recettes Totale recettes décaissables | 46 383 622,00 47 858 371,00 49 342 646,00 498 032,37 327 397,61 390 307,09 46 881 654,37 48 185 768,61 49 732 953,09 | Cumul Moyenne |
 | › Solde budgétaire | -55 303,28 263 332,93 460 622,29 | 668 651,94 222 883,98 |
-<!-- /tableau -->
 
-Source : réponses de l’Arcom au questionnaire complémentaire du rapporteur
+- **Source** : réponses de l’Arcom au questionnaire complémentaire du rapporteur
+<!-- /tableau -->
 
 De surcroît, les services de l’Arcom relèvent que, dans le cadre de la trajectoire budgétaire pluriannuelle notifiée à l’Autorité au titre de la loi de programmation des finances publiques de 2023 à 2027, la progression de la subvention versée à l’Arcom était « de nature à assurer le financement complet des dépenses de personnel, de fonctionnement et d’investissement et leur progression maitrisée jusqu’en 2027 dans un contexte d’extension et d’accroissement constant des missions »1.
 
@@ -835,18 +834,18 @@ La franchise de la première période triennale, soit 9 mois de loyer, sera int�
 <!-- p. 44 -->
 <!-- entete-page: - 44 - -->
 
-<!-- tableau id=p044-t150 pages=44 unite="(en euros hors taxe par mètre carré)" -->
-Analyse comparée des loyers dus au titre de la Tour Mirabeau et au titre du bâtiment DAUM’N concernant les surfaces de bureaux
+<!-- tableau id=p044-t150 pages=44 -->
+- **Titre** : Analyse comparée des loyers dus au titre de la Tour Mirabeau et au titre du bâtiment DAUM’N concernant les surfaces de bureaux
+- **Unité** : (en euros hors taxe par mètre carré)
 
 |  | Tour Mirabeau SUB locative de 8 105 mètres carrés (8 036 mètres carrés de bureaux et 138 mètres carrés de réserves) › Loyer 2024 en année pleine après révision du 1er juillet 2024 (+5,1 %) 2 mois de franchise | Bâtiment DAUM’N SUB locative de 7 590 mètres carrés (7 488 mètres carrés de bureaux et 102 mètres carrés de réserves) › Loyer 2025 Franchise lissée sur le triennal 3 mois de franchise | Bâtiment DAUM’N SUB locative de 7 590 mètres carrés (7 488 mètres carrés de bureaux et 102 mètres carrés de réserves) › Loyer 2025 avec 9,8 mois de franchise |
 | --- | --- | --- | --- |
 | Loyer facial | 591 | 566 | 566 |
 | Loyer économique après franchise | 508 | 425 | 104 |
+
+- **Note** : l’acronyme SUB désigne la surface utile brute. Le loyer facial correspond au montant nominal du loyer mensuel. Le loyer économique représente le loyer mensuel moyen, calculé après prise en compte des mois pour lesquels une franchise (soit une exemption de loyer facial) s’applique.
+- **Source** : commission des finances d’après les réponses de l’Arcom au questionnaire général du rapporteur
 <!-- /tableau -->
-
-Note : l’acronyme SUB désigne la surface utile brute. Le loyer facial correspond au montant nominal du loyer mensuel. Le loyer économique représente le loyer mensuel moyen, calculé après prise en compte des mois pour lesquels une franchise (soit une exemption de loyer facial) s’applique.
-
-Source : commission des finances d’après les réponses de l’Arcom au questionnaire général du rapporteur
 
 Du fait de ces économies de dépenses immobilières, le résultat prévisionnel de l’exercice 2025 sera nettement amélioré permettant d’augmenter facialement le niveau du fonds de roulement à fin 2025. Cette « moindre dépense » pour 2025 devra être fléchée au sein du fonds de roulement afin qu’elle soit mobilisable sur les exercices 2026 et 2027 et qu’elle permette de contribuer au paiement du loyer pour les deux années en question.
 

@@ -26,7 +26,6 @@ LE BILAN DES AMENDES FORFAITAIRES DÉLICTUELLES
 ###### Mars 2026
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ## Sommaire
 
@@ -67,7 +66,6 @@ LE BILAN DES AMENDES FORFAITAIRES DÉLICTUELLES
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 <!-- sommaire -->
 - II - DONNER AUX FSI LES MOYENS DE RÉALISER CORRECTEMENT LEUR MISSION DE VERBALISATION — p. 75
@@ -84,7 +82,6 @@ LE BILAN DES AMENDES FORFAITAIRES DÉLICTUELLES
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ## Procédures et méthodes
 
@@ -110,7 +107,6 @@ Dans une lettre du 5 mars 2025, le Premier président a accepté cette demande e
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Le lancement des travaux de la Cour a été notifié aux administrations et organismes publics
 
@@ -131,7 +127,6 @@ Il a été examiné et approuvé, le 9 mars 2026 au comité du rapport public et
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ## Synthèse
 
@@ -155,7 +150,6 @@ Avec cette extension progressive du nombre des incriminations retenues dans le p
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Pour assurer l’extension progressive des amendes forfaitaires délictuelles sur les 91 incriminations retenues, le contrat d’objectifs et de performance de l’ANTAI, opérateur technique de leur mise en œuvre, fixe le nombre et le rythme des expérimentations et donc la prise en compte des amendes forfaitaires délictuelles créées par le législateur. Chargée du pilotage, l’agence, sous la tutelle de la Délégation à la sécurité routière, n’est que l’un des acteurs d’une organisation complexe, qui fait interagir les FSI chargées de la verbalisation, l’autorité judiciaire, responsable de la politique pénale locale et du traitement des contestations, et la direction générale des finances publiques (DGFiP), dont la mission est de recouvrer les amendes majorées.
 
@@ -170,7 +164,6 @@ En outre, alors que les amendes forfaitaires délictuelles devaient permettre de
 Pour renforcer la réponse pénale, les parquets qui n'ont actuellement que deux options, poursuivre ou classer, doivent retrouver l’ensemble de leurs prérogatives et pouvoir ainsi ordonner des mesures alternatives. Par ailleurs, une meilleure coordination entre l’autorité judiciaire et les FSI s’avère nécessaire. Dans les plus grandes juridictions, elle devrait passer par la désignation d’un référent chargé notamment de veiller à la bonne intégration des amendes forfaitaires délictuelles dans la politique pénale définie localement.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 SYNTHÈSE
 
@@ -190,7 +183,6 @@ La situation des agents verbalisateurs sur le terrain doit également être amé
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 3 000 amendes forfaitaires délictuelles établies à l’encontre de contrevenants, auraient pu apparaître sans objet, si des vérifications sommaires avaient été menées. La double (voire davantage) verbalisation d’un même individu pour des infractions différentes, aisément détectable, qui est prohibée tant par la loi que par la doctrine de la Direction des affaires criminelles et des grâces représentait à la même date 34,4 % des irrégularités ayant entraîné une fin de forfaitarisation sur les 70% d’amendes contrôlées.
 
@@ -201,7 +193,6 @@ Ainsi, la Cour formule 12 recommandations en vue de renforcer l’efficacité de
 [^3]: 3 Sauf exceptions prévues par l’article D45-15 du code de procédure pénale relatives au cas d’usurpation d’identité et d’erreur d’appréciation sur la détention d’une assurance ou d’un permis de conduire.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ## Recommandations
 
@@ -230,7 +221,6 @@ Ainsi, la Cour formule 12 recommandations en vue de renforcer l’efficacité de
 \12. Définir des modalités permettant à l’usager d’être informé tout au long de la procédure (direction des affaires criminelles et des grâces, direction générale de la police nationale, direction générale de la gendarmerie nationale, préfecture de Police, agence nationale de traitement automatisé des infractions - échéance fin 2027).
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ## Introduction
 
@@ -248,14 +238,12 @@ Le recours massif à cette procédure innovante, susceptible d’être pertinent
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 C’est dans ce contexte que la Cour des comptes, sollicitée par la commission des lois de l’Assemblée nationale a été chargée d’évaluer, comme la LOPMI le prévoyait, le dispositif des amendes forfaitaires délictuelles (cf. annexe n° 1) et de déterminer si cette procédure atteint ses objectifs initiaux – rapidité, efficacité, simplification – tout en assurant une réponse pénale intelligible, équitable et respectueuse des garanties fondamentales des justiciables.
 
 Au terme de son analyse, la Cour a constaté que les amendes forfaitaires délictuelles constituent un dispositif innovant, rapidement développé sans qu’une gouvernance solide et des outils de pilotage aient été mis en place (chapitre I). Le dispositif présente toutefois des faiblesses importantes et son efficacité est limitée au regard des objectifs fixés (chapitre II). À l’aune de ces constats, et sans remettre en cause cet outil dans son principe, des réformes structurelles sont indispensables avant une éventuelle nouvelle extension du dispositif (chapitre III).
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 # Chapitre I
 
@@ -275,7 +263,6 @@ En France, les infractions pénales sont classées en trois catégories : les co
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Créée par le décret-loi du 28 décembre 1926, la procédure de l'amende forfaitaire contraventionnelle a été codifiée en 1958. Initialement prévue pour les contraventions des quatre premières classes, la forfaitisation a été étendue aux contraventions de cinquième classe par la loi n° 2011-1862 du 13 décembre 2011 relative à la répartition des contentieux et à l'allègement de certaines procédures juridictionnelles.
 
@@ -288,7 +275,6 @@ La loi du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice
 [^5]: 5 L’ensemble des délits susceptibles de faire l’objet d’une amende forfaitaire délictuelle peut être poursuivi et sanctionné par d’autres voies. 6 Ancien procureur général près la Cour de Cassation, alors président de la Haute autorité pour la transparence de la vie publique. 7 Étude d’impact du projet de loi portant application des mesures relatives à la justice du XXIème siècle, 31 juillet 2015, disponible sur : https://www.senat.fr/leg/etudes-impact/pjl14-661-ei/pjl14-661-ei.html. 8 La procédure reste exclue en toute matière, si plusieurs infractions sont constatées simultanément et que l'une d'entre elles ne peut pas donner lieu à une amende forfaitaire ; en matière contraventionnelle, lorsque la loi prévoit que la récidive de la contravention constitue un délit ; en matière délictuelle, si l'infraction a été commise par un mineur ou si le mis en cause majeur est en état de récidive légale (sauf exceptions légalement prévues). 9 La loi n° 2018-957 du 7 novembre 2018 relative à l'accueil des gens du voyage et à la lutte contre les installations illicites a étendu le dispositif au délit d'installation illicite et en réunion sur un terrain (article 322-4-1 du Code pénal). La proposition de loi avait été déposée le 18 mai 2017.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -310,7 +296,6 @@ Source : Cour des comptes, d’après des données de la DACG
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 #### B - Une organisation fragmentée faisant interagir différents acteurs
 
@@ -325,7 +310,6 @@ Source : Cour des comptes
 Créée par le décret du 29 mars 2011, l’ANTAI, décrite comme « prestataire de services de l'État », est un établissement public administratif dont la tutelle demeure exercée par la délégation à la sécurité routière (DSR) compte tenu du périmètre infractionnel initial des amendes forfaitaires délictuelles. Elle avait déployé le procès-verbal électronique (PVe) au profit des agents des FSI pour la verbalisation d’infractions routières et est désormais chargée du pilotage global du dispositif des amendes forfaitaires délictuelles.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -335,17 +319,15 @@ L’ANTAI n’est pas en mesure de chiffrer le temps et les effectifs qu’elle 
 
 En 2025, l’agence employait 78 ETPT13, dont 21,8 % sont des fonctionnaires, 71,8 % des agents contractuels et 6,4 % des apprentis et doctorants14. Dans le cadre de la LOPMI, qui a accru considérablement le nombre d’amendes forfaitaires délictuelles, l’agence a obtenu 18 ETPT supplémentaires jusqu’en 2027, cible déjà partiellement réalisée.
 
-###### Tableau n° 1 : évolution des effectifs de l’ANTAI depuis 2020
-
 <!-- tableau id=p019-t292 pages=19 -->
-Tableau n° 1 : évolution des effectifs de l’ANTAI depuis 2020
+- **Titre** : Tableau n° 1 : évolution des effectifs de l’ANTAI depuis 2020
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ETPT | 56 | 58 | 63 | 70 | 77 | 78 |
-<!-- /tableau -->
 
-Source : ANTAI
+- **Source** : ANTAI
+<!-- /tableau -->
 
 Les agents de l’ANTAI sont répartis sur deux sites : 57,7 % au siège parisien et 42,3 % au centre national de traitement (CNT) à Rennes, créé en 2009 dans le cadre du déploiement des radars automatisés. Locataire du site rennais jusqu’en 2021, l’agence en est désormais la propriétaire.
 
@@ -357,12 +339,9 @@ Son budget, en croissance quasi constante, est particulièrement marqué par sa 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
-
-###### Tableau n° 2 : évolution du budget de l’ANTAI depuis 2020 (en M€)
 
 <!-- tableau id=p020-t136 pages=20 -->
-Tableau n° 2 : évolution du budget de l’ANTAI depuis 2020 (en M€)
+- **Titre** : Tableau n° 2 : évolution du budget de l’ANTAI depuis 2020 (en M€)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -370,9 +349,9 @@ Tableau n° 2 : évolution du budget de l’ANTAI depuis 2020 (en M€)
 | Fonctionnement et intervention | 75,6 | 91,3 | 99,1 | 120,8 | 115,5 | 122,0 |
 | Investissement | 9,9 | 38,5 | 19,3 | 21,7 | 26,1 | 41,1 |
 | Total | 89,6 | 134,5 | 123,6 | 148,6 | 148,4 | 170,9 |
-<!-- /tableau -->
 
-Source : ANTAI
+- **Source** : ANTAI
+<!-- /tableau -->
 
 Faute de disposer d’informations financières émanant des autres acteurs, seules les données budgétaires émanant de l’ANTAI donnent une image partielle du coût pour l’État de la gestion des amendes forfaitaires délictuelles. Les FSI, la DGFiP et l’autorité judiciaire ne sont pas parvenues à isoler la charge du dispositif pour leur service. Les 171 M€ de dépenses totales de l’ANTAI, en forte hausse, ne sauraient être représentatifs du coût de ce dispositif, qui ne représente qu’une faible part de l’activité de l’agence.
 
@@ -385,7 +364,6 @@ En amont du prononcé des amendes forfaitaires délictuelles, le parquet est cha
 Enfin, la DGFiP assure la gestion financière du dispositif : elle est responsable de l’émission des titres de recettes, de l’encaissement des paiements et du suivi des créances. Elle prend également en charge les relances et le traitement des impayés, en mobilisant les procédures de recouvrement forcé (cf. infra).
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -407,7 +385,6 @@ La loi a fixé des objectifs en élargissant le périmètre des amendes forfaita
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Schéma n° 3 : les phases de développement d’une amende forfaitaire délictuelle
 
@@ -424,7 +401,6 @@ Les premières amendes forfaitaires délictuelles concernant des délits routier
 L’ANTAI justifie les délais d’expérimentation par la nécessité de créer entièrement une chaîne technique pour chaque amende forfaitaire délictuelle. Elle indique que, une fois les développements informatiques réalisés pour accroître les capacités de déploiement en 2023, la croissance du nombre d’amendes forfaitaires délictuelles concernées par des expérimentations peut être exponentielle. Dans son rapport pour 2023 rendu public en 2024, l’agence évoque son souhait de voir mise en place une « industrialisation de la forfaitisation ».
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -450,7 +426,6 @@ La hausse est particulièrement marquée pour certains délits. Ainsi, en cinq a
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Graphique n° 3 : évolution du nombre d’amendes forfaitaires délictuelles émises parmi les amendes forfaitaires délictuelles généralisées entre 2019 et 2024
 
@@ -465,7 +440,6 @@ Cette évolution est particulièrement marquée pour certains délits, comme l�
 [^16]: 16 Inspection générale de l’administration, Inspection générale des finances et Inspection générale de la justice, Fiabilisation et simplification de la chaîne de traitement des amendes, rapport, mai 2023.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -485,7 +459,6 @@ Comme l’ont indiqué plusieurs des acteurs rencontrés, les amendes forfaitair
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 L’établissement d’un procès-verbal électronique (PVe)
 
@@ -508,7 +481,6 @@ Le guide du procès-verbal électronique établi par la Direction générale de 
 [^18]: 18 Le ministère de l’intérieur a entrepris de déployer un nouveau terminal appelé Neo-DK, qui permettra une signalisation sur la voie publique.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -530,7 +502,6 @@ La carte réalisée par la direction des affaires criminelles et des grâces (DA
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Carte n° 1 : répartition géographique des verbalisations pour amendes forfaitaires délictuelles
 
@@ -543,7 +514,6 @@ L’analyse des disparités territoriales dans l’utilisation des amendes forfa
 - 6 de ces 10 départements sont situés en Île-de-France. Ces mêmes départements occupent entre les cinquième et huitième premières places pour les verbalisations au sein des hall d’immeuble ;
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -573,7 +543,6 @@ La DACG et la DGFIP sont membres de son conseil d’administration et participen
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Au cours de réunions mensuelles du COCOR, sont associés le parquet de Rennes, la DGFIP, la DGGN et la DGPN. Des ateliers techniques, en amont comme en aval, peuvent se réunir autant que de besoin, y compris en associant les prestataires privés de l'ANTAI.
 
@@ -582,7 +551,6 @@ Au cours de réunions mensuelles du COCOR, sont associés le parquet de Rennes, 
 Source : Cour des comptes, d’après des informations de l’ANTAI, de la DGFiP et de l’antenne du parquet de Rennes
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -604,7 +572,6 @@ Bien que l’ANTAI formalise dans son contrat d’objectifs 2024-2027 son souhai
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Les instances actuelles ne permettent pas non plus de procéder aux arbitrages nécessaires. Les choix opérés par le COCOR, comme les désaccords entre administrations, doivent être portés à la connaissance des cabinets ministériels de la justice et de l’intérieur qui, s’ils ne parviennent à trouver un terrain d’entente, sollicitent un arbitrage interministériel.
 
@@ -621,7 +588,6 @@ L’absence de pilotage concerté se traduit par l’absence d’outils communs 
 [^20]: 20 La DSR observait qu’entre 2018 et 2025, 51,4 % des amendes forfaitaires délictuelles émises concernaient des délits routiers, et rappelait qu’à deux occasions, l’Inspection générale de l’administration avait interrogé la pertinence de la tutelle administrative de la DSR sur l’ANTAI « En juin 2015, les auteurs préconisaient de laisser la tutelle à l’ex-DCSR (désormais DSR) dans le cas où l’ANTAI resterait un instrument de sécurité routière ou de l’élargir au secrétariat du ministère de l’intérieur dans le cas où l’ANTAI deviendrait davantage un instrument de traitement automatisé d’autres types d’infractions. : « Confirmer ou adapter le choix de l’autorité de tutelle en fonction des orientations stratégiques retenues pour l’opérateur (cf. supra) : pour une dominante routière, maintenir la tutelle à la DSCR ; pour une dominante de traitement automatisé des infractions, désigner le secrétaire général du ministère de l’intérieur comme autorité de tutelle. ». En mai 2023, un autre rapport inter inspections – consacré à la fiabilisation de la chaine des amendes soulignait que : « L’évolution du champ de compétence de l’agence plaide, aujourd’hui, pour un repositionnement de la tutelle au sein du ministère de l’intérieur. ». 21 Cette proposition rejoint la recommandation formulée par le rapport des inspections conjointes sur la fiabilisation et la simplification de la chaîne de traitement des amendes selon laquelle, il convenait de « créer une instance interministérielle (rassemblant au moins intérieur, justice, compte publics) rattachée à la DGFIP chargée de proposer les éléments de la politique publique, ses critères d’évaluation, ses objectifs, de vérifier l’allocation des moyens, et d’en suivre l’application.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -633,17 +599,15 @@ Le système d’information délictuel (SID) de l’ANTAI permet de réceptionne
 
 Depuis 2018, les coûts de développement associés aux évolutions de la chaîne délictuelle sont estimés par l’ANTAI à 23,2 M€, sur son seul périmètre. Ils ont presque doublé entre 2021 et 2024.
 
-###### Tableau n° 3 : coûts de développement associés aux évolutions de la chaîne délictuelle (en M€)
-
 <!-- tableau id=p033-t294 pages=33 -->
-Tableau n° 3 : coûts de développement associés aux évolutions de la chaîne délictuelle (en M€)
+- **Titre** : Tableau n° 3 : coûts de développement associés aux évolutions de la chaîne délictuelle (en M€)
 
 |  | 2018 Coût initial |  | 2021 | 2022 | 2023 | 2024 | 2025 1er trimestre |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coûts de développement |  | 9,0 | 2,3 | 2,4 | 4,3 | 4,3 |  | 1,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après des données de l’ANTAI
+- **Source** : Cour des comptes, d’après des données de l’ANTAI
+<!-- /tableau -->
 
 Le SID est interconnecté à plusieurs systèmes externes gérés par d’autres acteurs, dont certains sont obsolètes.
 
@@ -657,7 +621,6 @@ L’antenne du parquet de Rennes auprès du CNT dispose depuis le dernier trimes
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Les évolutions nécessaires de l’interface EUNOMIA
 
@@ -684,7 +647,6 @@ L’ensemble des informations relatives aux amendes forfaitaires délictuelles d
 La Cour invite les différents partenaires à élaborer des indicateurs communs, seuls de nature à permettre d’analyser la réelle portée du dispositif et d’impliquer l’ensemble des acteurs.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF EN EXPANSION DONT LE PILOTAGE DOIT ÊTRE REVU
 
@@ -705,7 +667,6 @@ La Cour formule la recommandation suivante :
 \1. Réunir régulièrement un comité interministériel chargée d’élaborer la stratégie de mise en œuvre des amendes forfaitaires délictuelles et de suivre des indicateurs communs permettant d’en mesurer l’efficacité (ministère de l’intérieur, ministère de la justice et ministère de l’économie et des finances - échéance fin 2026).
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 # Chapitre II
 
@@ -727,12 +688,9 @@ Aujourd’hui, les amendes forfaitaires délictuelles concernent effectivement 3
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
-
-###### Tableau n° 4 : taux d’évolution des poursuites entre 2017 et 2023 pour cinq infractions
 
 <!-- tableau id=p038-t136 pages=38 -->
-Tableau n° 4 : taux d’évolution des poursuites entre 2017 et 2023 pour cinq infractions
+- **Titre** : Tableau n° 4 : taux d’évolution des poursuites entre 2017 et 2023 pour cinq infractions
 
 |  | Toutes suites confondues | Hors amendes forfaitaires délictuelles |
 | --- | --- | --- |
@@ -741,9 +699,9 @@ Tableau n° 4 : taux d’évolution des poursuites entre 2017 et 2023 pour cinq 
 | › NATINF 6163 : Circulation avec un véhicule terrestre à moteur sans assurance | \+ 425 % | - 41 % |
 | ›› NATINF 7151 : Vol | - 11 % | - 29 % |
 | › NATINF 7536 : Conduite d'un véhicule sans permis | \+ 54 % | - 44 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données de la DACG
+- **Source** : Cour des comptes d’après des données de la DACG
+<!-- /tableau -->
 
 Mais cette dynamique ne s’est pas concrétisée pour toutes les amendes forfaitaires délictuelles en place. Comme le montrent les graphiques ci-après, l’effet de substitution, avéré pour l’usage de stupéfiants, est loin d’être acquis pour l’installation sur le terrain d’autrui ou la conduite d’un véhicule sans permis.
 
@@ -752,7 +710,6 @@ Mais cette dynamique ne s’est pas concrétisée pour toutes les amendes forfai
 Source : Cour des comptes, d’après des données de l’ANTAI – AGDd, traitement DACG-BEPP
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -772,7 +729,6 @@ Mais, au regard du coût des déploiements techniques et du travail concerté qu
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 #### B - Un défaut de cohérence de l’échelle des amendes qui nuit à la lisibilité du dispositif
 
@@ -789,7 +745,6 @@ Dans certains cas, la sanction forfaitaire peut être plus sévère qu’une pei
 [^22]: 22 Note intitulée « amende forfaitaire délictuelle : inégalité devant la loi ».
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -797,10 +752,8 @@ UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIA
 
 Certains délits font l’objet de sanctions graduées où l’amende forfaitaire délictuelle est en retrait de la peine moyenne prononcée par les juges (usage de stupéfiants, vols, etc.). Dans d’autres cas, l’amende forfaitaire délictuelle est supérieure, dans des proportions parfois significatives, comme pour le défaut d’assurance. Le décalage est susceptible d’être aggravé en cas de majoration. Lorsque le contrevenant ne s’en est pas acquitté dans les délais impartis, le montant de l’amende forfaitaire délictuelle peut même être supérieur au montant moyen de l’amende prononcée par les tribunaux pour le même délit.
 
-###### Tableau n° 5 : comparaison des montants des amendes forfaitaires délictuelles et des amendes moyennes prononcées par les tribunaux judiciaires
-
 <!-- tableau id=p041-t258 pages=41 -->
-Tableau n° 5 : comparaison des montants des amendes forfaitaires délictuelles et des amendes moyennes prononcées par les tribunaux judiciaires
+- **Titre** : Tableau n° 5 : comparaison des montants des amendes forfaitaires délictuelles et des amendes moyennes prononcées par les tribunaux judiciaires
 
 | Infraction | Montant de l’amende forfaitaire délictuelle | Amende moyenne prononcée par les tribunaux | Montant encouru | Emprisonnement encouru |
 | --- | --- | --- | --- | --- |
@@ -813,15 +766,14 @@ Tableau n° 5 : comparaison des montants des amendes forfaitaires délictuelles 
 | › Conduite d'un véhicule sans permis | 800 € | 394 € | 15 000 € | 1 an |
 | ›› Occupation en réunion d'un espace commun d'immeuble collectif d'habitation en empêchant délibérément l'accès ou la circulation des personnes | 200 € | 200 €* | 3 750 € | 2 mois |
 | › Détention de fusée ou artifice dans une enceinte sportive lors d'une manifestation sportive | 500 € | Aucune condamnation | 15 000 € | 3 ans |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données DACG Notes : en gras le montant le plus sévère. * Calculs réalisés sur de très faibles effectifs.
+- **Source** : Cour des comptes d’après des données DACG Notes : en gras le montant le plus sévère. * Calculs réalisés sur de très faibles effectifs.
+<!-- /tableau -->
 
 Ce constat interroge sur les montants fixés pour certaines amendes, qui apparaissent décorrélés de la réalité judiciaire. La question a été explicitement posée par la Défenseure des droits qui s’est interrogée sur la distorsion identifiée pour le défaut d’assurance. Celui-ci est sanctionné par amende forfaitaire délictuelle de manière rigoureuse alors qu’il peut, au sein de nombreux parquets faire l’objet d’un classement sous condition consistant pour le contrevenant de justifier d’une assurance effective.
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Graphique n° 7 : comparaison du montant des amendes encourues et prononcées pour les délits de conduite sans permis, conduite sans assurance, vente à la sauvette et usage illicite de stupéfiants
 
@@ -838,7 +790,6 @@ La création des amendes forfaitaires délictuelles visait à rendre plus effica
 L’évolution des modalités de travail des forces de sécurité ne garantit pas toujours leur qualité et la charge des juridictions est loin d’avoir été allégée.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -866,7 +817,6 @@ La circulaire du 28 mars 2025 produite par la DGGN et les différentes diffusion
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Graphique n° 8 : évolution des signalisations d’amendes forfaitaires délictuelles – police nationale et comparaison avec le taux de signalisation
 
@@ -883,7 +833,6 @@ Depuis leur introduction par la loi du 18 novembre 2016, les FSI se sont emparé
 Ainsi, alors que le taux de contrôle des amendes forfaitaires délictuelles du CNT est passé de 93,1 % à 69,9 % entre 2021 et 2024, le taux d’irrégularités constatées a été multiplié par plus de 14 sur la même période, passant de 0,6 % à 8,6 % en dépit du périmètre restreint. En particulier, la double (voire davantage) verbalisation d’un même individu pour des infractions différentes est prohibée tant par la loi que par la doctrine de la DACG. Pourtant, en 2024, sur un taux d’analyse de 70 % des amendes forfaitaires délictuelles non payées émises, 34,4 % des irrégularités ayant entraîné une fin de forfaitarisation concernaient des doubles verbalisations.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -907,7 +856,6 @@ En application de l’article D. 45-16 du code de procédure pénale, et comme l
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Schéma n° 7 : le rôle de l’antenne du parquet de Rennes au centre national de traitement en matière d’amende forfaitaire délictuelle
 
@@ -916,7 +864,6 @@ Source : Antenne du parquet de Rennes
 S’agissant des contestations, l’antenne du parquet de Rennes doit composer avec la complexité de la procédure pour l’usager et apprécie la recevabilité formelle des contestations. Une contestation recevable peut directement donner lieu à décision de classement sans suite, par exemple dans le cas où la personne présente son permis ou son assurance alors qu’elle avait fait l’objet d’une amende forfaitaire délictuelle pour défaut de ces documents. Dans les autres cas, sauf usurpation d’identité conduisant à l’annulation de l’amende dressée, l’antenne la transmet au procureur de la République du tribunal judiciaire dans le ressort duquel réside la personne, à charge pour lui d’en apprécier le bienfondé et de décider, soit d’un classement sans suite, soit de l’engagement des poursuites.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -946,7 +893,6 @@ Ces évolutions, révélatrices des insuffisances de la qualité des verbalisati
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### 2 - Une charge croissante liée pour les parquets locaux
 
@@ -965,7 +911,6 @@ L’exploitation des données recueillies auprès du parquet de Marseille montre
 [^27]: 27 Données consolidées de l’observatoire de la forfaitisation des délits animé par la DACG.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -987,7 +932,6 @@ En complément des progrès nécessaires de la qualité des verbalisations, l’
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 La première concerne les modalités de travail entre les parquets et les forces de l’ordre. La désignation, au sein des parquets de juridictions de niveau 128, dans le ressort desquelles un seuil important d’amendes serait établi, d’un référent « amendes forfaitaires délictuelles » chargé de coordonner le traitement de toutes les contestations relatives aux procédures dressées sur un ressort favoriserait le dialogue avec les FSI. À ce titre, il serait chargé de rappeler à échéance régulière aux forces de son ressort, sur la base d’une analyse précise et partagée des données, les instructions de politique pénale locales, le type d’erreurs constatées et de proposer le cas échéant la mise en place de mesures correctrices. Ceci permettrait d’encadrer et d’harmoniser les réponses apportées sur le terrain par les forces de l’ordre.
 
@@ -1002,7 +946,6 @@ L’exécution des amendes forfaitaires délictuelles constitue autant un enjeu 
 [^28]: 28 Dans la nomenclature du ministère de la justice déclinant les juridictions en quatre groupes, les juridictions du groupe 1correspondent aux juridictions les plus importantes. Y figurent notamment les juridictions de la région parisienne.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1034,7 +977,6 @@ Dans le cadre de ses notes d’exécution budgétaire30, depuis 2020, la Cour re
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Graphique n° 11 : montant encaissé au titre des amendes forfaitaires délictuelles non routières, non majorées et majorées, sur le budget de l’État, de 2020 à 2025 (en €)
 
@@ -1057,7 +999,6 @@ Malgré l’incitation au télépaiement par l’octroi de délais supplémentai
 [^31]: 31 15 800 points couvrant 7 632 communes, à fin juin 2025.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1079,7 +1020,6 @@ Par ailleurs, depuis mars 2023, il est possible de s’acquitter du montant d’
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 b) Un taux de paiement variable selon les infractions
 
@@ -1098,7 +1038,6 @@ La personne mise en cause a la possibilité de contester l’avis d’amende au 
 [^36]: 36 La verbalisation des amendes forfaitaires délictuelles pour les personnes résidant à l’étranger est effective depuis le 15 novembre 2023. Le taux de paiement de ces amendes constaté depuis cette date est de 33,4 %. 37 Les taux de paiement 2024 couvrent la période de janvier à novembre 2024.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1124,7 +1063,6 @@ La DGFiP est chargée du recouvrement de l’amende forfaitaire majorée délict
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Le taux de majoration des amendes forfaitaires délictuelles était de 66,9 % en 2024, en légère amélioration par rapport à 2023 (67,4 %), mais en recul par rapport aux exercices 2021 et 2022 (65,0 %).
 
@@ -1145,7 +1083,6 @@ Source : Cour des comptes, d’après des données de la DGFiP
 [^39]: 39 Si le comptable estime la demande justifiée, il peut octroyer des délais ou rendre une décision de remise gracieuse partielle ou totale, en appliquant une diminution de 20 % des sommes dues le cas échéant (Article 707-4 du code de procédure pénale).
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1165,7 +1102,6 @@ Source : Cour des comptes, d’après des données de la DGFiP b) Des actions de
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Aucun délai n’est fixé pour le paiement de l’AFMD.
 
@@ -1182,7 +1118,6 @@ Outre les SATD, d’autres actions de recouvrement sont possibles comme la mise 
 [^40]: 40 L’utilisation de l’application ConsultPAS qui permet de consulter les informations individuelles mentionnées dans la déclaration sociale nominative (DSN) n’est pas conçue pour cet usage. 41 Aucun paiement constaté dans un délai de deux mois. 42 Aucun paiement constaté dans un délai de six mois. 43 Loi n° 2026-103 du 19 février 2026.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1202,7 +1137,6 @@ Source : Cour des comptes, d’après des données de la DGFiP
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### 3 - Un taux global d’exécution qui ne peut être calculé
 
@@ -1229,7 +1163,6 @@ Les taux rapportent les amendes payées au cours de X année(s) suivant leur ém
 Pour les amendes forfaitaires délictuelles dressées entre 2019 et 2023, le taux moyen d’exécution est de 27 %, à un an, de 31 % à deux ans pour les amendes émises entre 2019 et 2022, de 32 % à trois ans pour les amendes émises entre 2019 et 2021et de 30 % à quatre ans pour les amendes émises entre 2019 et 2020. Ces taux sont hétérogènes selon les départements, avec des variations allant de un à quatre, voire de un à cinq selon le nombre d’années.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1243,7 +1176,6 @@ Les taux d’exécution constatés sont là encore plus élevés pour les amende
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 #### C - Des obstacles restant à lever pour optimiser le paiement et le recouvrement des amendes
 
@@ -1268,7 +1200,6 @@ Le montant des amendes forfaitaires délictuelles est élevé, particulièrement
 [^45]: 45 Dans un but de clarification, il conviendrait d’utiliser le terme de « taux d’exécution », au lieu de celui de « taux de paiement » propre à l’ANTAI et de celui de « taux de recouvrement » propre à la DGFiP. 46 Pour une personne rémunérée au SMIC, sans personne à charge, la quotité saisissable est de 210,63 €. Il faudrait huit mois pour recouvrer le montant d’une AFMD routière (1 600 €, hors conduite sans assurance). Pour une personne du secteur privé touchant le salaire moyen, il faudrait 1,4 mois.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1294,7 +1225,6 @@ Le logiciel de PV électronique propose à l’agent verbalisateur de relever l�
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Graphique n° 18 : comparaison des taux de paiement, taux de plis non-distribués et taux de paiement neutralisé de 2018 à 202451 (en %)
 
@@ -1313,7 +1243,6 @@ Ce dispositif vise à améliorer le taux de recouvrement des amendes de transpor
 [^51]: 51 Les taux de paiement 2024 couvrent la période de janvier à novembre 2024. 52 Article L2241-2-1 du code des transports et décret n° 2024-1086 du 2 décembre 2024 pris pour l'application de l'article L. 2241-2-1 du code des transports. 53 Loi n° 2025-379 du 28 avril 2025 relative au renforcement de la sûreté dans les transports.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1335,7 +1264,6 @@ Cette absence de hiérarchisation des priorités contribue au faible recouvremen
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1358,7 +1286,6 @@ La Cour formule les recommandations suivantes :
 \3. permettre aux procureurs de la République saisis d’une contestation d’opter pour une alternative aux poursuites (direction des affaires criminelles et des grâces - échéance fin 2027) ;
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIALEMENT FIXÉS
 
@@ -1375,7 +1302,6 @@ UN DISPOSITIF DONT L’EFFICACITÉ RESTE LIMITÉE AU REGARD DES OBJECTIFS INITIA
 \8. fixer un objectif d’amélioration du recouvrement des amendes forfaitaires délictuelles et définir un plan d’action en conséquence (direction générale des finances publiques, direction des affaires criminelles et des grâces, agence nationale de traitement automatisé des infractions - échéance fin 2027).
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 # Chapitre III
 
@@ -1395,7 +1321,6 @@ La faible place laissée à l’autorité judiciaire a été soulignée, le mini
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Le débat, relayé par la doctrine, cristallise les oppositions sur l’efficacité et la célérité de la réponse pénale, mettant face à face, souvent en apparence, les ministères de la justice et de l’intérieur. Il porte aujourd’hui encore sur l’extension du périmètre des amendes forfaitaires délictuelles, qui mobilise toujours les différents acteurs alors qu’aucune évaluation n’a été conduite pour apprécier la pertinence, l’efficacité et l’efficience de ce dispositif. Elle aurait pourtant été d’autant plus utile qu’elle aurait pu s’enrichir des exemples étrangers, et notamment britannique (cf. annexe n° 5). Tout en ayant des modalités plus claires (sur les délais, les montants des sanctions, le statut pénal), le dispositif est utilisé au Royaume-Uni plus largement, car il concerne aussi les mineurs, et pas exclusivement sur la voie publique. Il présente également un intérêt en termes de simplicité et d’harmonisation des délais et des montants encourus.
 
@@ -1420,7 +1345,6 @@ Les infractions éligibles sont réparties en deux classes : celles de classe in
 Le paiement de l’amende est envisagé comme une transaction alternative : il ne vaut pas reconnaissance de culpabilité et n’implique pas de mention au casier judiciaire. En effet, la personne verbalisée a 21 jours pour payer le montant de l’amende ou la contester devant le tribunal. Si elle paye le montant total, cela ne vaut pas reconnaissance de sa culpabilité mais la libère de tout risque d’être condamnée pour l’infraction. Si elle demande à être jugée, un procureur de la Couronne se verra saisi de l’affaire. Si la personne ne paie pas l’intégralité de l’amende ou ne demande pas à être jugée dans le délai de 21 jours, une amende d'un montant équivalent à une fois et demi le montant de la pénalité est enregistrée auprès du tribunal de première instance. Pouvant être sollicitées par requête motivée de l’agent de police, les poursuites judiciaires en cas d’échec ne sont envisagées que de manière exceptionnelle.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1448,7 +1372,6 @@ Mais le dispositif, tel qu’il est aujourd’hui mis en place, est loin de rép
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 #### A - Des infractions difficiles à caractériser
 
@@ -1467,7 +1390,6 @@ En ce qui concerne l’installation en réunion sur le terrain d’autrui sans a
 [^59]: 59 Les circulaires fournissent des exemples à l’appui : présence de mobiliers, d’électroménager, d’animaux, etc.. 60 Si le schéma a été adopté, l’infraction s’applique aux communes de moins de 5 000 habitants qui n’y sont pas inscrites et à celles de plus de 5 000 habitants qui ont rempli les obligations du schéma.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1493,7 +1415,6 @@ Par exemple, certaines amendes forfaitaires délictuelles sont autorisées en ca
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 #### C - La discordance entre la loi et les doctrines d’emploi
 
@@ -1510,7 +1431,6 @@ Au total, le dispositif actuel, loin d’être simple et opérant est d’une gr
 [^61]: 61 Lorsqu’au moins une infraction ne peut pas être sanctionnée par une amende forfaitaire délictuelle, la procédure classique prévaut. 62 Circulaire NOR JUSD1831247C du 16 novembre 2018 ; réitéré par la doctrine d’emploi annexée à la circulaire JUSD2201647C du 17 janvier 2022. 63 L’outil prévoit un champ spécifique « victime » pour les amendes forfaitaires délictuelles des chefs de vol, dépôt de déchets, vente à la sauvette avec voies de fait ou menaces, vente d’alcool à un mineur, outrage sexiste aggravé, filouterie, tag et intrusion dans les écoles.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1532,7 +1452,6 @@ La vérification d’identité constitue le principal point de fragilité du dis
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 La DACG rappelle de manière constante que l’impossibilité de vérifier l’identité d’un mis en cause doit conduire l’agent à renoncer à la mise en œuvre d’une amende forfaitaire délictuelle et à s’orienter vers une enquête selon des modalités traditionnelles. S’il est autorisé de consulter le TAJ pour vérifier la conformité d’une identité déclarée, cette démarche ne saurait être accomplie pour une indentification initiale. Or certains agents ont déclaré procéder à des reconnaissances faciales grâce au fichier TAJ. Cette démarche irrégulière, dont la DGPN nationale a clairement rappelé la prohibition dans une note diffusée en 202265, est accomplie par des fonctionnaires qui sont dépourvus d’outils adaptés et de supervision rigoureuse mais veulent sécuriser leur travail.
 
@@ -1553,7 +1472,6 @@ L’absence de contrôle conduit à privilégier le volume sur la qualité des a
 [^65]: 65 Note du directeur national de la police nationale en date du 24 janvier 2022 adressée à l’ensemble des directeurs centraux et relative à « l’adaptation de la doctrine d’emploi du TAJ nouvelle génération ».
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1581,7 +1499,6 @@ Les difficultés liées au casier judiciaire national, qui viennent pour l’ess
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 La première question tient à ce que certaines amendes forfaitaires délictuelles sont autorisées en récidive légale (comme le prévoit l’article 495-17 du code de procédure pénale), d’autres non alors même que les agents verbalisateurs n’ont pas la capacité de vérifier l’état de récidive légale dans la mesure où ils n’ont pas accès au casier judiciaire national (CJN). Déjà, en 2022 le rapport consacré à « l’amélioration du recouvrement des amendes forfaitaires délictuelles » relevait la disparité du régime juridique sur la récidive qui ne pouvait en tout état de cause être objectivée par l’agent67. Partageant ce constat, l’ANTAI soulignait, dans son rapport annuel pour 2023 la nécessité d’accompagner l’extension du périmètre des amendes forfaitaires délictuelles prévue par la LOPMI « d’un important travail interministériel de cadrage juridique, permettant de bien cerner les conditions et la doctrine d’emploi de cette procédure particulière en fonction de chaque type d’infraction. ».
 
@@ -1596,7 +1513,6 @@ Le délai de mise en œuvre de cette disposition légale témoigne des difficult
 [^67]: 67 D’après l’ANTAI, compte tenu de ces circonstances, l’agent doit renoncer à une verbalisation en amendes forfaitaires délictuelles, quand l’infraction ne peut être verbalisée en récidive légale, s’il constate la trace d’un antécédent sur le TAJ.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1628,7 +1544,6 @@ Or, comme le soulignaient les inspections générales dans leur rapport précit�
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Évoquant plus spécifiquement les avis d’amendes forfaitaires délictuelles majorée, le rapport précité soulignait qu’ils : « […] présentent des défauts aggravés : l’hypothèse est toujours faite que le redevable a reçu et compris son premier avis d’amende, alors que ce n’est pas toujours le cas et qu’une explication de la majoration pourrait être utile ; les points de contact proposés mêlent les coordonnées de l’ANTAI et de la DGFiP sans que la répartition de leurs rôles ne soit clairement explicitée ; il faut parfois lire des indications sur plusieurs pages différentes pour comprendre à qui adresser paiement, contestation ou demande d’information (…) ». À l’aune de ces constats, partagés par la Cour, les inspections recommandaient qu’un travail puisse être rapidement accompli avec les administrations, les professionnels et un panel de citoyens « pour améliorer la conception de ces documents en les simplifiant et en les rendant plus directement compréhensibles ».
 
@@ -1643,7 +1558,6 @@ Cette réforme formelle est un préalable indispensable pour permettre aux citoy
 [^69]: 69 L’engagement de l’État à communiquer de manière plus claire est désormais piloté par la direction interministérielle de la transformation publique (DITP). Comme le souligne la présentation de la DITP : est promue, dans une démarche de modernisation, l’amélioration des courriers, formulaires, notices, permettant à l’usager de facilement « trouver, comprendre et utiliser l’information dont il a besoin ».
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1673,7 +1587,6 @@ Un CCA a été mis en place en 2022, à Épinal, couvrant 36 départements. Le C
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Dès 2023, les inspections générales avaient plaidé pour une meilleure coordination des services de la DGFiP et de l’ANTAI afin d’assurer une assistance téléphonique cohérente et renforcée et envisager des plateformes communes71. D’ores et déjà, le centre d’appels de l’ANTAI oriente les appels vers la DGFiP pour les amendes routières issues du contrôle automatisé. Ce rapprochement est possible car la trésorerie amendes de Rennes est seule compétente pour ce type d’amendes. Un rapprochement plus poussé pour toutes les amendes forfaitaires délictuelles serait plus difficile à mettre en place rapidement compte tenu des échanges d’informations nécessaires entre le centre d’appels de l’ANTAI et plusieurs trésoreries. Toutefois, une meilleure coordination pourrait être trouvée en explicitant mieux à l’usager la répartition des rôles entre l’ANTAI et la DGFiP.
 
@@ -1688,7 +1601,6 @@ Critiquée à plusieurs reprises comme portant atteinte à l’effectivité du d
 [^71]: 71 Constatant que « la faible spécificité des questions posées par les redevables et la complexité actuelle de l’organisation duale entre l’ANTAI et la DGFiP, qui freine l’échange d’informations est peu lisible pour l’usager », leur rapport suggérait « de mutualiser davantage la réponse téléphonique entre ces deux entités, le cas échéant avec plusieurs centres d’appels communs répartis sur le territoire, pouvant mobiliser la DGFiP dans les cas où sa compétence est requise (exemple des délais de paiement et de remises). ».
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1700,7 +1612,6 @@ Source : ministère de la justice
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Plusieurs difficultés, tant de forme que de fond, invitent à une simplification de cette procédure.
 
@@ -1725,7 +1636,6 @@ La Défenseure des droits a indiqué à la Cour que l’utilisation de l’adres
 [^72]: 72 L’article 495-20 du code de procédure pénale prescrit comme condition de recevabilité à toute requête ou réclamation l’utilisation d’un formulaire.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1751,7 +1661,6 @@ Le Conseil constitutionnel avait validé le principe de consignation dans le cad
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Faute d’accusé de réception susceptible d’être transmis dès l’arrivée du courrier, le contrevenant peut rester plusieurs mois sans aucune information sur l’issue de sa contestation, pour laquelle il a pu au demeurant verser une consignation. Au surplus, par la suite, comme le déplorait la Défenseure des droits, il n’est pas nécessairement informé par le parquet local de l’issue de sa contestation.
 
@@ -1768,7 +1677,6 @@ d) Une procédure difficilement compréhensible
 Au total, ignorant les délais de traitement, l’usager peine à comprendre cette procédure particulièrement complexe. Ainsi le greffe de l’antenne du parquet de Rennes indiquait que parmi les contestations traitées étaient dénombrés dans la catégorie « n’appellent pas de réponse » (NPR) des courriers sans objet, ce qui constitue une source potentielle d’incompréhension pour les usagers. Ces courriers représentaient 12 % des contestations traitées en 2023, et près d’un cinquième en 2024.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1794,14 +1702,12 @@ Le profil moyen des personnes mises en cause au titre d’une amende forfaitaire
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### Graphique n° 20 : profil des mis en cause selon le type de procédure utilisée (classique ou amendes forfaitaires délictuelles) en 2024
 
 Source : SSMI, bases statistiques des mis en cause pour des infractions élucidées par la police et la gendarmerie en 2024 Note de lecture : En 2024, les hommes représentent 72 % des mis en cause pour vol à l’étalage hors amendes forfaitaires délictuelles contre 62 % des mis en cause pour les mêmes infractions enregistrées par une procédure d’amendes forfaitaires délictuelles.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 DES RÉFORMES STRUCTURELLES INDISPENSABLES AVANT TOUTE EXTENSION DU PÉRIMÈTRE DES AMENDES FORFAITAIRES DÉLICTUELLES
 
@@ -1815,7 +1721,6 @@ Dans l’intérêt de l’usager, plus même que l’accès à une information d
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1836,7 +1741,6 @@ La Cour formule les recommandations suivantes :
 \12. définir des modalités permettant à l’usager d’être informé tout au long de la procédure (direction des affaires criminelles et des grâces, direction générale de la police nationale, direction générale de la gendarmerie nationale, préfecture de Police, agence nationale de traitement automatisé des infractions - échéance fin 2027.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ## Conclusion générale
 
@@ -1855,14 +1759,12 @@ Ainsi, si l’amende forfaitaire délictuelle constitue indéniablement un levie
 Ces réformes, de nature à rendre efficientes les amendes forfaitaires délictuelles, doivent précéder toute nouvelle extension de leur périmètre à de nouvelles infractions ou à de nouveaux agents verbalisateurs.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ## Liste des abréviations
 
 AFMD ........... Amende forfaitaire majorée délictuelle AGC .............. Application de gestion centralisée AGDd ............ Application de gestion des dossiers délictuels AMD ............. Application de recouvrement des amendes ANFSI ........... Agence du numérique des forces de sécurité intérieure ANTAI .......... Agence nationale de traitement automatisé des infractions CAS ............... Compte d’affectation spéciale CCP ............... Code de procédure pénale CNT ............... Centre national de traitement CSI ................ Code de sécurité intérieure CSS ................ Classement sans suite DACG ........... Direction des affaires criminelles et des grâces DDFiP ........... Direction départementale des finances publiques DGFiP ........... Direction générale des finances publiques DGGN ........... Direction générale de la gendarmerie nationale DGPN ............ Direction générale de la police nationale DSJ ................ Direction des services judiciaires DSR ............... Délégation à la sécurité routière FGAO ............ Fonds de garantie des assurances obligatoires FSI ................. Forces de sécurité intérieure LOPMI .......... Loi d'orientation et de programmation du ministère de l'intérieur NPP ............... Numérisation des procédures pénales PVe ................ Procès-verbal électronique SATD ............ Saisie administrative à tiers détenteur SSMI ............. Service statistique ministériel de la sécurité intérieure TAJ ................... Traitement d’antécédents judiciaires
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ## Annexes
 
@@ -1878,28 +1780,23 @@ AFMD ........... Amende forfaitaire majorée délictuelle AGC .............. App
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ##### Annexe n° 1 : échange de courriers entre le Président de la commission des finances de l’Assemblée nationale et le Premier président de la Cour des comptes
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
 97
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
 99
 
-##### Annexe n° 2 : liste des amendes forfaitaires délictuelles déployées, en cours d’expérimentation, en cours de cadrage ou développement et non encore mises en œuvre (février 2026)
-
 <!-- tableau id=p099-t177 pages=99-100 -->
-Annexe n° 2 : liste des amendes forfaitaires délictuelles déployées, en cours d’expérimentation, en cours de cadrage ou développement et non encore mises en œuvre (février 2026)
+- **Titre** : Annexe n° 2 : liste des amendes forfaitaires délictuelles déployées, en cours d’expérimentation, en cours de cadrage ou développement et non encore mises en œuvre (février 2026)
 
 | Infraction | + | Amende minorée | Amende forfaitaire | Amende majorée | Peine maximale (en procédure classique) |
 | --- | --- | --- | --- | --- | --- |
@@ -1937,10 +1834,8 @@ Annexe n° 2 : liste des amendes forfaitaires délictuelles déployées, en cour
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
@@ -1962,7 +1857,6 @@ ANNEXES
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 <!-- tableau id=p102-t114 pages=102 -->
 | Infraction | + | Amende minorée | Amende forfaitaire | Amende majorée |
@@ -2004,7 +1898,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
@@ -2035,7 +1928,6 @@ ANNEXES
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ##### Annexe n° 3 : la procédure d’amendes forfaitaires délictuelles
 
@@ -2044,7 +1936,6 @@ ANNEXES
 Source : Cour des comptes
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
@@ -2056,12 +1947,9 @@ Source : Cour des comptes
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
-
-##### Annexe n° 4 : calendrier de déploiement des amendes forfaitaires délictuelles (février 2026)
 
 <!-- tableau id=p106-t161 pages=106 -->
-Annexe n° 4 : calendrier de déploiement des amendes forfaitaires délictuelles (février 2026)
+- **Titre** : Annexe n° 4 : calendrier de déploiement des amendes forfaitaires délictuelles (février 2026)
 
 | Infraction | Date de début d’expérimentation | Date de généralisation |
 | --- | --- | --- |
@@ -2098,16 +1986,13 @@ Annexe n° 4 : calendrier de déploiement des amendes forfaitaires délictuelles
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
 107
 
-##### Annexe n° 5 : comparaisons internationales
-
 <!-- tableau id=p107-t145 pages=107-108 -->
-Annexe n° 5 : comparaisons internationales
+- **Titre** : Annexe n° 5 : comparaisons internationales
 
 | Pays | Existence d’un dispositif d’amendes forfaitaires délictuelles | Traitement de la conduite sans permis | Traitement de l’usage de stupéfiants | Traitement de la vente à la sauvette |
 | --- | --- | --- | --- | --- |
@@ -2122,12 +2007,10 @@ Annexe n° 5 : comparaisons internationales
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Source : Cour des comptes
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
@@ -2136,14 +2019,12 @@ ANNEXES
 ##### Annexe n° 6 : modèle d’avis d’amende forfaitaire délictuelle
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
 111
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
@@ -2151,26 +2032,22 @@ ANNEXES
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ##### Annexe n° 7 : modèle d’avis d’amende forfaitaire majorée délictuelle
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
 115
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 ANNEXES
 
 117
 
 <!-- p. 118 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le bilan des amendes forfaitaires délictuelles - avril 2026 -->
 
 Dans le cadre de sa mission d’assistance au Parlement, en application du 2° de l’article 58 de la loi organique relative aux lois de finances du 1er août 2001 et de l’article L. 132-5 du code des juridictions financières, la Cour des comptes réalise toute enquête demandée par les commissions chargées des finances, de l’Assemblée nationale et du Sénat, sur la gestion des services ou organismes soumis à son contrôle ou à celui des chambres régionales ou territoriales des comptes.
 

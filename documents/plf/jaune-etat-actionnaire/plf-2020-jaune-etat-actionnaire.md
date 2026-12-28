@@ -29,7 +29,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: 2018 -->
-<!-- pied-page: Sommaire 3 -->
 
 ###### 2019
 
@@ -73,7 +72,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: BRUNO MINISTRE DE L’ÉCONOMIE -->
-<!-- pied-page: 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 ###### LE MAIRE
 
@@ -85,7 +83,6 @@ Depuis 2017, nous poursuivons la mise en œuvre des engagements du Gouvernement 
 
 <!-- p. 5 -->
 <!-- entete-page: “La vision de l’État actionnaire que je dé- -->
-<!-- pied-page: avant- propos 5 5 -->
 
 ###### fends est celle d’un État qui investit dans l’avenir et qui protège notre souveraineté.”
 
@@ -108,7 +105,6 @@ Avec cette nouvelle vision de l’État actionnaire, nous clarifions la place de
 Un dernier mot plus personnel, pour les agents de l’Agence des participations de l’État. Depuis 15 ans, vous avez démontré votre efficacité dans la gestion des politiques publiques. Je veux saluer votre l’énergie, votre rigueur, la solidité du management et la pertinence de votre organisation. Toutes vos qualités vous permettront de remplir votre mission avec succès dans les années à venir.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 # Q U AT R E QUESTIONS À …
 
@@ -122,7 +118,6 @@ Commissaire aux participations de l’État depuis août 2015, Martin Vial revie
 
 <!-- p. 7 -->
 <!-- entete-page: Quels sont les événements marquants à retenir de cette période 2018-2019 ? actionnaire, leurs conditions de développement et qui veille à leur bonne gouvernance. -->
-<!-- pied-page: TROIS QUESTIONS À MARTIN VIAL 7 -->
 
 Dans la période récente, l’Agence des participations de l’État a contribué activement à de grandes réformes sectorielles dont la mise en œuvre est en cours et se poursuivra en 2019.
 
@@ -152,7 +147,6 @@ Une immense fierté ! Depuis 2004, l’Agence n’a cessé d’évoluer, de pro
 
 <!-- p. 8 -->
 <!-- entete-page: PRINCIPALES Énergie Industrie -->
-<!-- pied-page: 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 ###### PARTICIPATIONS DE L’ÉTAT
 
@@ -204,13 +198,11 @@ Airbus Engie
 Au sein de chaque secteur, la taille des cercles est proportionnelle à la capitalisation boursière (part de l’État) pour les entreprises cotées (ronds) et à la valeur des capitaux propres pour les entreprises non cotées (pointillés).
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 # PANORAMA GÉNÉRAL
 
 <!-- p. 10 -->
 <!-- entete-page: UNE LOGIQUE PATRIMONIALE DE LONG TERME -->
-<!-- pied-page: 1 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 La création de l’Agence en 2004 en qualité de service à compétence nationale répondait à la nécessité de clarifier le rôle d’actionnaire de l’État et de la promotion de ses intérêts patrimoniaux à côté des fonctions régulatrices, de prélèvement d’impôts, de tutelle sectorielle, d’acheteur que l’État exerce.
 
@@ -252,7 +244,6 @@ les entreprises en difficulté dont la disparition pourrait entraîner un risque
 
 <!-- p. 11 -->
 <!-- entete-page: UN CADRE DE GOUVERNANCE NORMALISÉ ET PROFESSIONNALISÉ PRIVILÉGIER UNE GOUVERNANCE DISSOCIÉE DANS LES GRANDES -->
-<!-- pied-page: Gouvernance et nominations 1 1 -->
 
 Grâce à la modernisation du cadre de gouvernance permise par l’ordonnance de 2014, l’État exerce son rôle dans les organes de gouvernance dans un cadre normalisé :
 
@@ -290,7 +281,6 @@ Les représentants de l’État interviennent tout au long de l’année dans le
 
 <!-- p. 12 -->
 <!-- entete-page: LES FEMMES ET LES HOMMES DE L’APE -->
-<!-- pied-page: 1 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 Pour l’exercice de ses missions, l’APE dispose d’une équipe resserrée de 53 personnes, majoritairement fonctionnaires. Au 1er juillet 2019, elle compte 27 cadres dirigeants et chargés de participations (Direction générale et directions de participations) traditionnellement issus de corps d’ingénieurs (44%), mais également, dans un souci de diversification des profils, issus d’autres corps (30% d’administrateurs civils, 33% de fonctionnaires issus d’autres corps - INSEE, Banque de France, IGF, Cour des comptes) ou des contractuels. Près de 30% des cadres supérieurs de l’APE sont en outre diplômés d’une grande école de commerce.
 
@@ -345,7 +335,6 @@ Industrie
 Finance
 
 <!-- p. 13 -->
-<!-- pied-page: ENTITÉS DU PORTEFEUILLE 1 3 -->
 
 ##### 88 ENTITÉS RELEVANT
 
@@ -518,7 +507,6 @@ Finance
 Entités dans lesquelles l’État détient une seule action : Adit, Airbus Defence and Space Holding France SAS, Airbus DS Geo, ArianeGroup SAS, Bpifrance SA, Dassault Aviation, GEAST, Nexter systems, Safran Ceramics, Société nationale maritime Corse Méditerranée (SNCM), Solinter holding, TSA.
 
 <!-- p. 14 -->
-<!-- pied-page: 1 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 2018 - 2019
 
@@ -547,7 +535,6 @@ En 2018, l’APE a directement participé à environ 900 réunions d’instances
 Les frais de gestion de l’APE ont représenté en 2018 0,01% de la valeur du portefeuille sous gestion et concernent pour l’essentiel la masse salariale (5,9M€) et le recrutement de conseils (6,5M€)
 
 <!-- p. 15 -->
-<!-- pied-page: Chiffres clés 1 5 -->
 
 34%
 
@@ -578,7 +565,6 @@ L’État participe à la nomination d’environ 700 administrateurs qui siègen
 Sur cette même période, l’État a renforcé sa participation au sein des Chantiers de l’Atlantique (acquisition de 66% du capital pour 79,5M€) et d’Orano (rachat de 4,8% du capital auprès du CEA pour 267M€). L’État a en outre procédé à plusieurs libérations de tranches d’augmentations de capital décidées antérieurement au profit de Radio France (27,5M€), de la SLI (66,5M€) et de la CGMF (1,5M€).
 
 <!-- p. 16 -->
-<!-- pied-page: 1 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 #### L’APE EN
 
@@ -603,7 +589,6 @@ Ordonnance permettant de clarifier le rôle de l’État dans les organes de gou
 Révision de la doctrine de l’État actionnaire autour de trois axes : l’État investit ou reste au capital des entreprises stratégiques qui contribuent à la souveraineté de notre pays (défense et nucléaire civil et militaire), des entreprises participant à des missions de service public ou d’intérêt général national ou local pour lesquelles la régulation n’est pas suffisante pour préserver les intérêts publics, de grandes entreprises en difficulté lorsqu’il y a un risque systémique.
 
 <!-- p. 17 -->
-<!-- pied-page: Focus Loi PACTE 1 7 -->
 
 ### FOCUS LOI PACTE
 
@@ -635,7 +620,6 @@ Héritière de la Loterie nationale créée en 1933, la Française des Jeux est 
 
 <!-- p. 18 -->
 <!-- entete-page: La loi PACTE permet de moderniser le cadre dans lequel s’exerce l’activité de la Française des Jeux -->
-<!-- pied-page: 1 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 et plus généralement du secteur des jeux d’argent. Elle prévoit ainsi la mise en place d’une autorité indépendante de régulation commune à la Française des Jeux, au PMU et aux paris sportifs, afin d’offrir les meilleures garanties en termes de lutte contre le jeu excessif, le jeu des mineurs, la fraude et le blanchiment d’argent. Elle clarifie également la fiscalité spécifique applicable aux activités de la Française des Jeux, tout en garantissant le maintien du niveau de ressources publiques retiré de ces activités.
 
@@ -663,7 +647,6 @@ Enfin, la loi PACTE comporte des dispositions visant à favoriser l’actionnari
 
 <!-- p. 19 -->
 <!-- entete-page: LA PROTECTION DES ACTIFS STRATÉGIQUES -->
-<!-- pied-page: L’État actionnaire responsable 1 9 -->
 
 ###### L’État détient aujourd’hui une action spécifique dans quatre entreprises :
 
@@ -699,7 +682,6 @@ L’ADIT est un leader européen de l’intelligence stratégique, de la préven
 
 <!-- p. 20 -->
 <!-- entete-page: L’ACTIONNARIAT SALARIÉ -->
-<!-- pied-page: 2 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 L’État actionnaire promeut le développement de l’actionnariat salarié dans les entreprises de son portefeuille. La loi PACTE renforce les dispositions pour favoriser l’actionnariat salarié dans les entreprises à participation publique à l’occasion d’opérations sur leur capital.
 
@@ -707,10 +689,8 @@ L’État actionnaire promeut le développement de l’actionnariat salarié dan
 
 ###### DANS LES ENTREPRISES DU
 
-###### PORTEFEUILLE DE L’APE
-
 <!-- tableau id=p020-t173 pages=20 -->
-PORTEFEUILLE DE L’APE
+- **Titre** : PORTEFEUILLE DE L’APE
 
 | Entreprises cotées : | % du capital |
 | --- | --- |
@@ -754,7 +734,6 @@ en novembre 2018 articulée autour de quatre axes à intégrer ou amplifier dans
 Cette charte a vocation à être déployée dans les entreprises du portefeuille de l’APE afin que les dispositions RSE soient intégrées aux enjeux de leurs activités et à leur stratégie. Parmi les premiers chantiers conduits concrètement par l’Agence des participations de l’État, celui de l’accompagnement des entreprises du portefeuille dans la réduction de leurs émissions de CO2 et celui du déploiement d’une politique d’égalité femmes-hommes rigoureuse et ambitieuse. Pour ce faire, un cabinet spécialisé sur ces questions accompagne l’Agence sur le premier chantier dès 2019. En matière d’égalité femmes-hommes, l’Agence demandera aux entreprises où l’État est actionnaire non seulement de se conformer rigoureusement aux dispositions légales en vigueur, de rendre compte annuellement de leurs avancées et surtout de proposer un plan d’actions ambitieux allant au-delà des obligations réglementaires tout particulièrement dans la gouvernance et le pilotage des entreprises mais aussi dans les politiques de promotions et de rémunération.
 
 <!-- p. 21 -->
-<!-- pied-page: FAITS MARQUANTS 2 1 -->
 
 ### FAITS MARQUANTS
 
@@ -779,7 +758,6 @@ Annonce de la trajectoire financière retenue par le gouvernement pour l’audio
 Inauguration de l’usine de conversion d’uranium « Philippe Coste » d’Orano, sur le site du Tricastin (Drôme). Cette nouvelle usine s’inscrit dans le programme de renouvellement des outils industriels d’Orano, pour développer sa position sur le marché de la conversion avec l’usine la plus moderne du monde, intégrant des innovations technologiques en termes de sûreté, d’environnement et d’amélioration des performances industrielles.
 
 <!-- p. 22 -->
-<!-- pied-page: 2 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 ###### +
 
@@ -809,7 +787,6 @@ Capital Market Day d’Engie – présentation par le groupe de ses nouvelles pr
 
 <!-- p. 23 -->
 <!-- entete-page: # -->
-<!-- pied-page: 2 3 -->
 
 PACTE 22 mai 2019
 
@@ -828,7 +805,6 @@ Fincantieri et Naval Group signent un accord qui fixe les termes opérationnels 
 Finalisation de l’opération de rapprochement entre la Caisse des Dépôts et La Poste, annoncée par le Ministre de l’économie et des finances, le Directeur général de la CDC et le Président de La Poste le 30 août 2018. Les mois de juin et juillet ont marqué une étape décisive dans l’opération de mise en place du grand pôle financier public rassemblant la Caisse des Dépôts, La Poste et CNP Assurances. Le 25 juin, l’AMF a octroyé à la Banque Postale et la Caisse des Dépôts une dérogation à l’obligation de déposer une offre publique d’achat sur les titres de CNP Assurances. Cette autorisation a permis le 26 juin la dénonciation du Pacte d’actionnaires de CNP Assurances, avec prise d’effet au 31 décembre 2019. Cette décision de l’AMF n’a pas fait l’objet de recours. Le 17 juillet, la Commission de surveillance de la Caisse des Dépôts a approuvé à l’unanimité l’opération, sur la base d’un protocole d’accord signé par l’État, la Caisse des Dépôts et La Poste et déterminant notamment les conditions financières de l’opération et les règles de gouvernance du groupe La Poste après l’opération.
 
 <!-- p. 24 -->
-<!-- pied-page: 2 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 ### GESTION DU PORTEFEUILLE
 
@@ -887,7 +863,6 @@ vs. +12,5% au 31/12/2018 sur un an
 ** TSR : taux de rendement actionnarial total du portefeuille coté entre le 01/07/2018 et le 30/06/2019. Cette baisse est due à une varia-tion négative de la valorisation du portefeuille coté sur la période (-2,9% sur la période vs. +10,6% au 31/12/2018 sur un an), partiellement compensée par une amélioration du rendement du dividende en numéraire perçu par l’Etat (+2,1% sur la période vs. +1,9% au 31/12/2018 sur un an).
 
 <!-- p. 25 -->
-<!-- pied-page: Gestion du portefeuille 2 5 -->
 
 <!-- tableau id=p025-t029 pages=25 -->
 | détention par l’État |  | participation (M€) | titre en % | du benchmark sectoriel européen | titre en % | benchmark secto-riel européen |
@@ -909,9 +884,8 @@ vs. +12,5% au 31/12/2018 sur un an
 | SERVICES FINANCIERS CNP Assurances 1,11 % 153 |  |  | \+2,41% | \+13,17% | (3,82%) | (9,01%) |
 | Dexia (actions cotées) 5,73 % 0 |  |  | (20,00%) | (20,20%) | (62,78%) | (33,29%) |
 
-* Une part des actions EDF et Thales – représentant respectivement 12,8% et 25,7% du capital de ses sociétés au 30 juin 2019 – ont servi à la constitution du fonds pour l’innovation (« FII ») doté de 10Md€ annoncé par le Ministre de l’économie et des finances, Bruno Le Maire, le 15 janvier 2018. Les indices sectoriels pris en compte sont le Stoxx Europe 600 Industrial Goods & Services (ADP), l’Eurostoxx Industrial Goods & Services (Airbus, Safran et Thalès), l’Eurostoxx Travel & Leisure (Air France – KLM), l’Eurostoxx Insurance (CNP Assurances), l’Eurostoxx Banks (Dexia), l’Eurostoxx Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), l’Eurostoxx Telecommunications (Orange) et l’Eurostoxx Automobiles & Parts (Renault).
-
-** La participation de l’État dans Engie en droits de vote se situe au-dessus du seuil du tiers.
+- **Note** : * Une part des actions EDF et Thales – représentant respectivement 12,8% et 25,7% du capital de ses sociétés au 30 juin 2019 – ont servi à la constitution du fonds pour l’innovation (« FII ») doté de 10Md€ annoncé par le Ministre de l’économie et des finances, Bruno Le Maire, le 15 janvier 2018. Les indices sectoriels pris en compte sont le Stoxx Europe 600 Industrial Goods & Services (ADP), l’Eurostoxx Industrial Goods & Services (Airbus, Safran et Thalès), l’Eurostoxx Travel & Leisure (Air France – KLM), l’Eurostoxx Insurance (CNP Assurances), l’Eurostoxx Banks (Dexia), l’Eurostoxx Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), l’Eurostoxx Telecommunications (Orange) et l’Eurostoxx Automobiles & Parts (Renault).
+- **Note** : ** La participation de l’État dans Engie en droits de vote se situe au-dessus du seuil du tiers.
 <!-- /tableau -->
 
 ###### UNE GESTION RESPONSABLE DU PORTEFEUILLE COTÉ ENGENDRANT UNE ROTATION LIMITÉE DEPUIS JUIN 2018
@@ -932,7 +906,6 @@ Au sein du secteur aéronautique et défense, les titres Airbus et Safran poursu
 
 <!-- p. 26 -->
 <!-- entete-page: Le titre ADP a terminé en baisse significative (- 19,9%) entre juin 2018 et juin 2019 nonobstant une bonne avec la dynamique de croissance : l’effondrement de certains marchés comme la Turquie ou l’Argentine, -->
-<!-- pied-page: 2 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 performance opérationnelle et de solides résultats financiers. Alors que la loi PACTE autorisant la privatisation et modifiant le régime juridique d’ADP a été promulguée en mai 2019, après confirmation par le Conseil Constitutionnel de sa conformité à la Constitution, une procédure de référendum d’initiative partagée (RIP), prévoyant la qualification d’ADP en service public national, a été parallèlement initiée. Les investisseurs qui anticipaient une cession des parts de l’État consécutive à la promulgation de la loi PACTE sur des niveaux de valorisation attractifs ont négativement réagi à un risque de remise en cause du projet de privatisation par la procédure en cours.
 
@@ -1004,10 +977,8 @@ Portefeuille APE coté hors secteur énergétique
 
 Bien que la baisse du titre EDF (- 19,7%) ait particulièrement pesé sur la performance globale du portefeuille sur les six premiers mois de l’année 2019, le secteur de l’énergie – qui représente près de 49% du portefeuille au 30 juin 2019 – a sensiblement contribué à l’excellente performance du portefeuille coté de l’État (+ 32,0%) depuis janvier 2018, ce dernier surperformant le CAC 40 (en hausse de 8,5% sur cette période de 18 mois).
 
-###### Composition sectorielle du portefeuille coté
-
 <!-- tableau id=p026-t600 pages=26 -->
-Composition sectorielle du portefeuille coté
+- **Titre** : Composition sectorielle du portefeuille coté
 
 | PORTEFEUILLE COTÉ APE | PORTEFEUILLE COTÉ APE | ÉNERGIE ET NUCLÉAIRE | AÉRONAUTIQUE DÉFENSE | TRANSPORT AÉRIEN ET INFRASTRUCTURES | TÉLÉCOM | AUTOMOBILE | SERVICES FINANCIERS |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1020,16 +991,13 @@ Composition sectorielle du portefeuille coté
 
 <!-- p. 27 -->
 <!-- entete-page: POURSUITE D’UNE POLITIQUE DE DIVIDENDES ADAPTÉE À LA SITUATION DU SECTEUR ÉNERGÉTIQUE -->
-<!-- pied-page: Gestion du portefeuille 2 7 -->
 
 L’État a opté depuis l’exercice 2015 pour le versement des dividendes d’EDF en actions, ce qui explique, à l’instar de 2016 et 2017, la part importante des dividendes perçus en titres par l’État en 2018.
 
 Le montant total des dividendes perçus en 2018 est en baisse sur l’année précédente, notamment en raison de la baisse du dividende versé en titres par EDF.
 
-###### Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
-
 <!-- tableau id=p027-t163 pages=27 -->
-Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
+- **Titre** : Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1038,10 +1006,8 @@ Dividendes perçus par l’État des entreprises cotées et non cotées du porte
 | TOTAL | 5,6 | 5,5 | 4,4 | 4,4 | 4,6 | 4,4 | 4,1 | 3,9 | 3,5 | 2,8 | 2,4 | 45,6 |
 <!-- /tableau -->
 
-###### Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
-
 <!-- tableau id=p027-t251 pages=27 -->
-Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
+- **Titre** : Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1050,10 +1016,8 @@ Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
 | TOTAL | 5,0 | 4,9 | 3,9 | 3,7 | 3,9 | 3,8 | 3,6 | 3,4 | 3,2 | 2,5 | 2,0 | 39,9 |
 <!-- /tableau -->
 
-###### Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
-
 <!-- tableau id=p027-t346 pages=27 -->
-Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
+- **Titre** : Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,7 +1032,6 @@ En moyenne sur les 5 dernières années, le rendement actionnarial total du port
 Le rendement actionnarial total du portefeuille hors énergie fait apparaître des performances globales annuelles en moyenne plus de deux fois supérieure à celles du CAC 40 : +12,2% entre 2010 et 2019 (au 30 juin) contre + 6,0%.
 
 <!-- p. 28 -->
-<!-- pied-page: 2 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 ### SYNTHÈSE DES COMPTES COMBINÉS ( 2 0 1 8 )
 
@@ -1104,7 +1067,6 @@ Faire évoluer la SNCF vers une organisation plus efficace et plus unifiée tout
 
 <!-- p. 29 -->
 <!-- entete-page: Mettre en place un nouveau cadre pour l’emploi des salariés du ferroviaire ; de 267M€ conformément à un arrêté du 26 novembre 2018. À l’issue de cette opération, l’État détient une -->
-<!-- pied-page: Synthèse des comptes combinés (2018) 2 9 -->
 
 Améliorer la performance de la SNCF, notamment à travers un nouveau projet stratégique d’entreprise ;
 
@@ -1148,12 +1110,11 @@ Il revendra 50% du capital à Fincantieri et en prêtera
 
 <!-- p. 30 -->
 <!-- entete-page: Aussi le caractère transitoire du contrôle détenu actuellement par l’État doit s’apprécier comme un Dans les comptes combinés, cette opération a été reclassée conformément à la norme IFRS 5 en actifs -->
-<!-- pied-page: 3 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 portage de titres qui résulte de la contrainte de l’actionnaire coréen souhaitant clore la vente avant l’été 2018.
 
 <!-- tableau id=p030-t106 pages=30 -->
-destinés à être cédé et pour une valeur de capitaux propres correspondant à sa valeur d’acquisition.
+- **Titre** : destinés à être cédé et pour une valeur de capitaux propres correspondant à sa valeur d’acquisition.
 
 | Comptes combinés (enK€) | 31.12.2016 Pro Forma** | 31.12.2017 | 31.12.2017 Pro Forma | 31.12.2018 |
 | --- | --- | --- | --- | --- |
@@ -1170,10 +1131,8 @@ destinés à être cédé et pour une valeur de capitaux propres correspondant �
 
 * hors éléments non récurrents et Nexter (dont la contribution au résultat 2015 est 657M€ y compris produits de cession) ** quote-part des subventions d’investissements et résultat de cession désormais classés en-dessous de l’EBITDA
 
-###### Détail résultat financier
-
 <!-- tableau id=p030-t340 pages=30 -->
-Détail résultat financier
+- **Titre** : Détail résultat financier
 
 |  | 31.12.2017 | 31.12.2018 | Variations |
 | --- | --- | --- | --- |
@@ -1190,7 +1149,6 @@ de 1,4Md€ à des variations de juste valeur de titres de dettes et de capitaux
 
 <!-- p. 31 -->
 <!-- entete-page: Chiffre d’affaires Le chiffre d’affaires du secteur Transports a progressé de 754M€ sur l’exercice soit +1,8%. Cette amélioration -->
-<!-- pied-page: Synthèse des comptes combinés (2018) 3 1 -->
 
 <!-- tableau id=p031-t056 pages=31 -->
 |  | 31.12.2017 | 31.12.2018 |
@@ -1252,7 +1210,6 @@ Cette variation positive de l’Ebitda est due au secteur Energie (+1,1Md€ ess
 
 <!-- p. 32 -->
 <!-- entete-page: Montant des investissements annuels -->
-<!-- pied-page: 3 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 12 000
 
@@ -1439,7 +1396,6 @@ Les capitaux propres combinés part du Groupe sont en augmentation de 6,8Md€, 
 
 <!-- p. 34 -->
 <!-- entete-page: PANORAMA -->
-<!-- pied-page: 3 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 ###### SECTORIEL
 
@@ -1448,7 +1404,6 @@ Les capitaux propres combinés part du Groupe sont en augmentation de 6,8Md€, 
 Le prix européen du CO2, très faible sur les dernières années, a connu une remontée depuis l’été 2017 qui s’est accentuée en 2018, confortant la remontée des prix de l’électricité sur le marché français, qui sont passés de 35€/MWh début 2017 à 60€/MWh fin 2018, avant de baisser à nouveau et de se stabiliser depuis entre 50 et 55€/MWh.
 
 <!-- p. 35 -->
-<!-- pied-page: PANORAMA SECTORIEL - ÉNERGIE 3 5 -->
 
 Cette situation a profité aux principales entreprises du secteur, en particulier celles disposant d’une forte production décarbonée (nucléaire, hydroélectricité). Les prix européens de l’électricité demeurent néanmoins extrêmement volatils.
 
@@ -1462,7 +1417,6 @@ La technologie EPR a été confortée par la mise en service, en Chine, du réac
 
 <!-- p. 36 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 3 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + edf.fr
 
@@ -1522,7 +1476,6 @@ Par ailleurs, pour mettre pleinement en œuvre les orientations définies par la
 
 <!-- p. 37 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: PANORAMA SECTORIEL - ÉNERGIE 3 7 -->
 
 En savoir + rte-france.com
 
@@ -1554,7 +1507,6 @@ Pour répondre aux enjeux de la transition énergétique, RTE a maintenu un nive
 
 <!-- p. 38 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 3 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + enedis.fr
 
@@ -1593,7 +1545,6 @@ Les premiers contrats de concession avec ce nouveau modèle ont été signés co
 [^1]: 1 Fédération nationale des collectivités concédantes et régies
 
 <!-- p. 39 -->
-<!-- pied-page: PANORAMA SECTORIEL - ÉNERGIE 3 9 -->
 
 ###### FICHE D’IDENTITÉ
 
@@ -1631,7 +1582,6 @@ Le 9 avril 2019, Orano a réalisé avec succès sa première émission obligatai
 
 <!-- p. 40 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 4 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + sa.areva.com
 
@@ -1673,7 +1623,6 @@ Les équipes d’Areva SA sont pleinement mobilisées pour la réussite de ce pr
 
 <!-- p. 41 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: PANORAMA SECTORIEL - ÉNERGIE 4 1 -->
 
 En savoir + engie.com
 
@@ -1703,7 +1652,6 @@ Les résultats financiers 2018 du groupe sont conformes aux prévisions publiée
 
 <!-- p. 42 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 4 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + eramet.com
 
@@ -1735,7 +1683,6 @@ Eramet a par ailleurs adopté une feuille de route RSE définie pour la période
 
 <!-- p. 43 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: PANORAMA SECTORIEL - ÉNERGIE 4 3 -->
 
 En savoir + framatome.com
 
@@ -1771,7 +1718,6 @@ S’agissant des constructions neuves, la mise en service commerciale du premier
 
 <!-- p. 44 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 4 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + groupe-lfb.com
 
@@ -1813,7 +1759,6 @@ Dans le cadre de ce recen-trage, le LFB a annoncé, le 1er avril 2019, la cessi
 
 <!-- p. 46 -->
 <!-- entete-page: PANORAMA -->
-<!-- pied-page: 4 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 ###### SECTORIEL
 
@@ -1822,7 +1767,6 @@ Dans le secteur industriel, l’État actionnaire a été actif en 2018-2019 dan
 # INDUSTRIE
 
 <!-- p. 47 -->
-<!-- pied-page: Panorama sectoriel – industrie 4 7 -->
 
 La valorisation des participations industrielles cotées (dans Airbus, Safran, Thales, Renault) représente environ 25,3Md€ au 30 juin 2019. Ces entreprises industrielles, solidement implantées en France, figurent parmi les leaders mondiaux de leur secteur et ont poursuivi leur développement en 2017.
 
@@ -1838,7 +1782,6 @@ Dans le domaine de la construction navale civile, l’État a pris en juillet 20
 
 <!-- p. 48 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 4 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + airbus.com
 
@@ -1874,7 +1817,6 @@ Dans le domaine des hélicoptères, Airbus Helicopters est le leader mondial sur
 
 <!-- p. 49 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – industrie 4 9 -->
 
 En savoir + safran-group.com
 
@@ -1912,7 +1854,6 @@ Enfin, Safran s’est engagé en 2018 sur des projets stratégiques de plus long
 
 <!-- p. 50 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 5 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + thalesgroup.com/fr
 
@@ -1948,7 +1889,6 @@ La finalisation de l’acquisition de Gemalto en mars 2019, soutenue par l’Ét
 
 <!-- p. 51 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – industrie 5 1 -->
 
 En savoir + naval-group.com
 
@@ -1992,7 +1932,6 @@ Enfin, le projet Poséidon de rapprochement stratégique avec Fincantieri dans l
 
 <!-- p. 52 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 5 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + technicatome.com
 
@@ -2036,7 +1975,6 @@ Le départ en opérations en mars 2019 du porte-avions Charles-de-Gaulle à l’
 
 <!-- p. 53 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – industrie 5 3 -->
 
 En savoir + chantiers-atlantique.com/fr
 
@@ -2080,7 +2018,6 @@ Après la livraison du navire EDGE pour Royal Caribbean International à l’aut
 
 <!-- p. 54 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 5 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + snpe.com
 
@@ -2120,7 +2057,6 @@ Alors que le marché est actuellement très porteur, la société poursuit sa tr
 
 <!-- p. 55 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – industrie 5 5 -->
 
 En savoir + knds.com
 
@@ -2154,7 +2090,6 @@ La lettre d’intention signée par les gouvernements français et allemands en 
 
 <!-- p. 56 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 5 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + group.renault.com
 
@@ -2196,7 +2131,6 @@ Suite à l’arrestation de l’ancien PDG de Renault, la gouvernance de l’All
 
 <!-- p. 57 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – industrie 5 7 -->
 
 En savoir + monnaiedeparis.fr
 
@@ -2238,7 +2172,6 @@ Ce rendement résulte de l’implication de l’ensemble des personnels de l’e
 
 <!-- p. 58 -->
 <!-- entete-page: PANORAMA -->
-<!-- pied-page: 5 8 5 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 ###### SECTORIEL
 
@@ -2248,7 +2181,6 @@ Avec des participations dans une quinzaine d’entreprises financières ou de se
 
 <!-- p. 59 -->
 <!-- entete-page: Trois chantiers majeurs ont concerné différentes entités de ce portefeuille : privatisation. L’entreprise une fois privatisée sera régulée par une autorité indépendante qui aura compétence -->
-<!-- pied-page: Panorama sectoriel – Services & finance 5 9 -->
 
 Dans l’audiovisuel, l’année 2018 a été marquée par le lancement par le gouvernement d’une réforme en profondeur de l’audiovisuel public. Celle-ci vise à moderniser les entités du secteur (en premier lieu France Télévisions et Radio France, mais également France Médias Monde, Arte France, l’INA et TV5Monde – ces deux derniers organismes ne relevant pas du portefeuille de l’APE) dans un souci d’efficience et d’adaptation aux nouveaux défis présentés par la mutation rapide des médias (érosion de l’audience de la télévision en linéaire, irruption de nouveaux acteurs, rôle majeur joué par les réseaux sociaux). La réforme passera notamment par des investissements importants dans le numérique et par des coopérations beaucoup plus intenses entre les différents acteurs publics. Dans cette perspective, France Télévisions puis Radio France ont annoncé le lancement de plans de transformation ambitieux et le projet commun de développer un média global de proximité par la combinaison des savoir-faire de France 3 et des antennes locales France Bleu. De nombreuses autres initiatives ont animé le secteur, comme par exemple le lancement par France Télévisions, aux côtés de ses principaux concurrents privés TF1 et M6, de l’agrégateur de contenus en ligne Salto.
 
@@ -2266,7 +2198,6 @@ Orange a connu une année très solide et a confirmé son rôle majeur en France
 
 <!-- p. 60 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 6 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + bpifrance.fr
 
@@ -2299,7 +2230,6 @@ Le métier Innovation a crû de près de 30% avec un total d’investissement de
 Bpifrance opère en capital investissement de façon complémentaire à celle de l’État en direct via l’APE : d’une part en concentrant son action sur les TPE, PME et ETI, tandis que l’État actionnaire a vocation à gérer l’essentiel des participations publiques dans les grandes entreprises ; d’autre part, et afin de remplir son rôle d’entraînement de l’économie, en orientant son action sur des investissements minoritaires aux côtés d’investisseurs privés. Bpifrance intervient enfin à un horizon de temps de moyen terme (5 à 7 ans) dans une volonté de rotation du portefeuille alors que l’horizon d’investissement de l’APE est sans limitation dans le temps.
 
 <!-- p. 61 -->
-<!-- pied-page: Panorama sectoriel – Services & finance 6 1 -->
 
 ###### FICHE D’IDENTITÉ (SUITE)
 
@@ -2325,7 +2255,6 @@ Sur le plan financier, la comparaison des comptes 2018 de Bpifrance avec les ann
 
 <!-- p. 62 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 6 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + groupelaposte.com/fr
 
@@ -2360,7 +2289,6 @@ La branche GeoPost a poursuivi sa croissance avec un chiffre d’affaires en hau
 Dans un environnement particulièrement contraint, La Banque Postale a enregistré un produit net bancaire de 5,6Md€, en baisse de 2,1%. Le rehaussement de la compensation de 130M€ au titre de la mission d’intérêt général (MIG) comptabilisée deux fois en 2017 (une rétroactive au titre de 2016 et une au titre de 2017) contribue à cette variation. La Banque Postale a acquis, au travers de KissKissBankBank, 59% de Goodeed, plateforme digitale de dons et a signé un accord d’acquisition de la participation de 35% de Société Générale dans La Banque Postale Financement.
 
 <!-- p. 63 -->
-<!-- pied-page: Panorama sectoriel – Services & finance 6 3 -->
 
 ###### FICHE D’IDENTITÉ (SUITE)
 
@@ -2384,7 +2312,6 @@ Le Gouvernement a proposé au Parlement de constituer un grand pôle financier p
 
 <!-- p. 64 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 6 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + orange.com/fr/accueil
 
@@ -2430,7 +2357,6 @@ Orange Business Service a renforcé son positionnement de partenaire des entrepr
 
 <!-- p. 65 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Services & finance 6 5 -->
 
 En savoir + groupefdj.com/fr
 
@@ -2468,7 +2394,6 @@ Grâce à la mise en place d’un accord signé début 2018 avec la Confédérat
 
 <!-- p. 66 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 6 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + cnp.fr/le-groupe-cnp-assurances
 
@@ -2522,7 +2447,6 @@ D’autre part l’État, la Caisse des Dépôts et La Poste ont annoncé leur i
 
 <!-- p. 67 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Services & finance 6 7 -->
 
 En savoir + dexia.com/FR/le_groupe
 
@@ -2562,7 +2486,6 @@ Afin de maîtriser les risques opérationnels, Dexia a poursuivi la mise en œuv
 
 <!-- p. 68 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 6 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + sfil.fr
 
@@ -2598,7 +2521,6 @@ Enfin, en novembre 2018, l’État et la CDC ont annoncé avoir engagé des disc
 
 <!-- p. 69 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Services & finance 6 9 -->
 
 En savoir + francetelevisions.fr/groupe
 
@@ -2634,7 +2556,6 @@ Au plan financier, le groupe France Télévisions a rempli ses objectifs en 2018
 
 <!-- p. 70 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 7 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + radiofrance.fr
 
@@ -2668,7 +2589,6 @@ Le chantier de réhabilitation de la Maison de la Radio s’est poursuivi.
 
 <!-- p. 71 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Services & finance 7 1 -->
 
 En savoir + pro.arte.tv
 
@@ -2704,7 +2624,6 @@ ARTE a également renforcé ses collaborations à la fois avec les autres entrep
 
 <!-- p. 72 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 7 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + francemediasmonde.com/fr/
 
@@ -2736,7 +2655,6 @@ Les audiences de France Médias Monde sont en augmentation, avec 176 millions de
 
 <!-- p. 73 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Services & finance 7 3 -->
 
 En savoir + rungisinternational.com/nous-connaitre/la-semmaris-entreprise-gestionnaire-du-marche
 
@@ -2766,7 +2684,6 @@ La Semmaris a poursuivi la transformation du Marché de Rungis avec la mise en �
 
 <!-- p. 74 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 7 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + ingroupe.com/fr/accueil.html
 
@@ -2804,7 +2721,6 @@ Dans ce contexte de très forte croissance du marché mondial, IN Groupe, avec l
 
 <!-- p. 76 -->
 <!-- entete-page: PANORAMA -->
-<!-- pied-page: 7 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 ###### SECTORIEL
 
@@ -2813,7 +2729,6 @@ Dans ce contexte de très forte croissance du marché mondial, IN Groupe, avec l
 Dans le cadre de la mise en œuvre de la loi pour un Nouveau pacte ferroviaire publiée le 27 juin 2018, le Gouvernement a publié le 3 juin 2019 l’ordonnance dite « gouvernance » pour la transformation du groupe SNCF.
 
 <!-- p. 77 -->
-<!-- pied-page: Panorama sectoriel – Transports 7 7 -->
 
 Elle marque une étape importante de la réforme ferroviaire, en prévoyant la nouvelle organisation du groupe SNCF et les modalités de sa gouvernance future qui visent à améliorer la qualité de service pour les usagers des transports, à renforcer l’efficacité du système ferroviaire, et à donner à la SNCF l’agilité nécessaire à la veille de l’ouverture à la concurrence du transport de voyageurs.
 
@@ -2829,7 +2744,6 @@ Le trafic des grands ports maritimes en France métropolitaine a progressé de 2
 
 <!-- p. 78 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 7 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + airfranceklm.com
 
@@ -2873,7 +2787,6 @@ L’État (14,3% du capital), est actionnaire historique d’Air France-KLM et d
 
 <!-- p. 79 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Transports 7 9 -->
 
 En savoir + parisaeroport.fr/homepage-groupe
 
@@ -2915,7 +2828,6 @@ Enfin, la loi PACTE autorisant la privatisation et modifiant le régime juridiqu
 
 <!-- p. 80 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 8 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + sncf.com/fr
 
@@ -2953,7 +2865,6 @@ L’État actionnaire soutient la stratégie du groupe SNCF : développement d
 
 <!-- p. 81 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Transports 8 1 -->
 
 En savoir + sncf-reseau.fr
 
@@ -2991,7 +2902,6 @@ Les indicateurs financiers du groupe se sont dégradés en 2018, en raison de la
 
 <!-- p. 82 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 8 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + sncf.com/fr
 
@@ -3035,7 +2945,6 @@ L’accélération de la stratégie pour fournir une offre porte- à-porte aux v
 
 <!-- p. 83 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Transports 8 3 -->
 
 En savoir + www.ratp.fr
 
@@ -3075,7 +2984,6 @@ Afin de préparer au mieux cette ouverture progressive à la concurrence, la RAT
 
 <!-- p. 84 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 8 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + haropaports.com
 
@@ -3117,7 +3025,6 @@ Le grand port maritime du Havre est membre du groupement d’intérêt économiq
 
 <!-- p. 85 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Transports 8 5 -->
 
 En savoir + gpmm.fr
 
@@ -3157,7 +3064,6 @@ Le Premier ministre a annoncé, lors du comité interministériel de la mer du 1
 
 <!-- p. 86 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: 8 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 En savoir + dunkerque-port.fr
 
@@ -3197,7 +3103,6 @@ Le port a achevé en 2018 la mise en œuvre de son projet stratégique, avec 65M
 
 <!-- p. 87 -->
 <!-- entete-page: FICHE D’IDENTITÉ -->
-<!-- pied-page: Panorama sectoriel – Transports 8 7 -->
 
 En savoir + atmb.com + sftrf.fr
 
@@ -3235,14 +3140,11 @@ En 2018, l’État a continué à soutenir les efforts de dialogue menés avec l
 
 <!-- p. 89 -->
 <!-- entete-page: PARTICIPATIONS -->
-<!-- pied-page: ANNEXES 8 9 -->
 
 ##### ANNEXE 1
 
-###### DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2018
-
 <!-- tableau id=p089-t114 pages=89 -->
-DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2018
+- **Titre** : DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2018
 
 | Entreprise Industrie Renault | % détenu par l’État 2018 15,01% | Chiffre d’affaires 2018 57.419 | Résultat d’exploitation 2018 3.612 | Résultat net part du Groupe 2018 3.302 | Capitaux propres part du Groupe 2018 35.545 | Dettes financières nettes 2018 -3.702 | Capacité d’auto financement 2018 5.252 | Divi-dendes versés 2018 1.027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3277,7 +3179,6 @@ DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2018
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- pied-page: 9 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 <!-- tableau id=p090-t043 pages=90 -->
 | Entreprise ATMB | % détenu par l’État 2018 67,30% | Chiffre d’affaires 2018 209 | Résultat d’exploitation 2018 101 | net part du Groupe 2018 64 | propres part du Groupe 2018 421 | financières nettes 2018 -21 | d’auto financement 2018 90 | dendes versés 2018 28 |
@@ -3313,7 +3214,6 @@ DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2018
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- pied-page: Annexe 1 9 1 -->
 
 <!-- tableau id=p091-t043 pages=91 -->
 | % détenu par Entreprise l’État 2018 Societe pour le Logement Inter-100% mediaire | Chiffre d’affaires 2018 0 | Résultat d’exploitation 2018 0 | net part du Groupe 2018 -277 | propres part du Groupe 2018 740 | financières nettes 2018 0 | d’auto financement 2018 0 | dendes versés 2018 0 |
@@ -3330,7 +3230,6 @@ DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2018
 
 <!-- p. 92 -->
 <!-- entete-page: GOUVERNANCE -->
-<!-- pied-page: 9 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 ##### ANNEXE 2
 
@@ -3417,7 +3316,6 @@ Commissaires aux comptes Ernst & Young, KPMG Date de renouvellement ou de premi
 Autres administrateurs élus en AG : Michel ANTSELEVE, Sonia SIKORAV, Christel BORIES, Nathalie DE LA FOURNIERE, Cyrille DUVAL, Jérome DUVAL, Francois CORBIN, Philippe GOMES, Miriam MAES, Manoelle LEPOUTRE, Claude TENDIL, Catherine RONGE, Christine COIGNARD, Emeric BURIN DES ROZIERS, Louis MAPOU
 
 <!-- p. 93 -->
-<!-- pied-page: Annexe 2 9 3 -->
 
 <!-- tableau id=p093-t035 pages=93 -->
 | ENTREPRISE | ADMINISTRATEURS | AUTRES PARTICIPANTS |
@@ -3441,7 +3339,7 @@ Autres administrateurs élus en AG : Michel ANTSELEVE, Sonia SIKORAV, Christel
 Président exécutif: Guillaume FAURY
 
 <!-- tableau id=p093-t403 pages=93 -->
-Commissaires aux comptes
+- **Titre** : Commissaires aux comptes
 
 | Ernst & Young Date de renouvellement ou de première nomination : 28/4/2016 |  |  |
 | --- | --- | --- |
@@ -3457,7 +3355,6 @@ Commissaires aux comptes
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- pied-page: 9 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 <!-- tableau id=p094-t035 pages=94-106 -->
 | ENTREPRISE | ADMINISTRATEURS | AUTRES PARTICIPANTS |
@@ -3742,20 +3639,16 @@ Commissaires aux comptes
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- pied-page: 1 0 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 <!-- p. 108 -->
 <!-- entete-page: RÉMUNÉRATION 2018 -->
-<!-- pied-page: 1 0 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 ##### ANNEXE3
 
 ###### DES PRÉSIDENTS ET DIRECTEURS
 
-###### GÉNÉRAUX DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE
-
 <!-- tableau id=p108-t108 pages=108 -->
-GÉNÉRAUX DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE
+- **Titre** : GÉNÉRAUX DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE
 
 | (NA : non applicable) | Rémunération fxi e annuelle au titre de l’exercice 2018 | Rémunération variable au titre de l’exercice 2018 Montant Montant Critères maximal attribué d’attribution | Rémunération variable au titre de l’exercice 2018 Montant Montant Critères maximal attribué d’attribution | Rémunération variable au titre de l’exercice 2018 Montant Montant Critères maximal attribué d’attribution | Indemnité de départ (situation au 31 décembre 2018) |
 | --- | --- | --- | --- | --- | --- |
@@ -3792,7 +3685,6 @@ GÉNÉRAUX DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE
 (1) Conformément aux règles applicables chez Airbus, M. Enders ne percevra pas d’indemnité de départ. Il dispose d’une clause de non concurrence qui s’applique pour une année avec le paiement de 266 854€ par mois. (2) M. Smith a investit près de la moitié de sa rémunération fixe annuelle en actions Air France - KLM par le biais de l’achat de 50 000 actions Air France - KLM. M. Smith bénéficie d’une rémunération variable de 366 667 € qui n’a pas été soumise à des critères de performance, compte tenu de la date de sa prise de fonction (17 septembre 2018). (3) Montant versé pour la période retenue au titre du mandat de Directeur général de M. Lissowski en 2018. Le comité des rémunérations et des nominations a recommandé d’attribuer à Antoine Lissowski uniquement une rémunération fixe au titre de 2018, compte tenu de la période courte (six semaines) s’écoulant entre sa nomination pérenne (approbation par le CA le 15 novembre 2018) et la fin de l’année. (4) M. Lissowski est bénéficiaire d’un régime de retraite supplémentaire au titre de son contrat de travail et de la rémunération qu’il a perçue en sa qualité de salarié lorsqu’il était membre du directoire puis directeur général adjoint. Ses droits au titre du régime de retraite supplémentaire à prestations définies ont été gelés au moment de la suspension de son contrat de travail. Il a également a vocation à percevoir une indemnité de départ à la retraite au titre de son contrat de travail salarié.
 
 <!-- p. 109 -->
-<!-- pied-page: Annexe 3 1 0 9 -->
 
 <!-- tableau id=p109-t116 pages=109 -->
 | Complément de retraite (situation au 31 décembre 2018) Non | Conformité aux recommandations Afep-Medef Oui | Attribution gratuite d’actions au cours de l’exercice 2018 Non | Jetons de présence au titre de l’exercice 2018 Non |
@@ -3814,14 +3706,13 @@ GÉNÉRAUX DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE
 
 <!-- p. 110 -->
 <!-- entete-page: RÉMUNÉRATION DES DIRIGEANTS -->
-<!-- pied-page: 1 1 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 ##### ANNEXE4
 
 ###### DES ENTREPRISES PUBLIQUES AU TITRE DE L’ANNÉE 2019
 
 <!-- tableau id=p110-t124 pages=110 -->
-Décisions prises en application de l’article 3  du décret n° 53-707 du 9 août 1953, modifié par décret n°2012-615 du 26 juillet 2012 (1)
+- **Titre** : Décisions prises en application de l’article 3  du décret n° 53-707 du 9 août 1953, modifié par décret n°2012-615 du 26 juillet 2012 (1)
 
 | Entreprises | Nom | Prénom | Fonction | Rémunération au titre de l’année 2019 (en année pleine) › Fixe | Rémunération au titre de l’année 2019 (en année pleine) › Variable Total (montant (montant maximal) maximal) |
 | --- | --- | --- | --- | --- | --- |
@@ -3859,7 +3750,6 @@ Décisions prises en application de l’article 3  du décret n° 53-707 du 9 a
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- pied-page: Annexe 4 1 1 1 -->
 
 <!-- tableau id=p111-t033 pages=111 -->
 |  |  |  |  |  |  |  |
@@ -3885,21 +3775,18 @@ Décisions prises en application de l’article 3  du décret n° 53-707 du 9 a
 | › Technicatome | Rocard | Loïc | PDG | 240.000 | 52.000 | 292.000 |
 | › TSA | Dissaux | Thierry | PDG | 25.000 | 0 | 25.000 |
 
-* Montant versé au titre de l’année 2018 ** Dont 87 500€ d’augmentation exceptionnelle du plafond de part variable non reconductible au titre de 2019 *** A compter du renouvellement de mandat en 2019 (1) les décisions des ministres relatives aux sommes versées aux présidents de conseil d’administration, directeurs généraux, directeurs
+- **Note** : * Montant versé au titre de l’année 2018 ** Dont 87 500€ d’augmentation exceptionnelle du plafond de part variable non reconductible au titre de 2019 *** A compter du renouvellement de mandat en 2019 (1) les décisions des ministres relatives aux sommes versées aux présidents de conseil d’administration, directeurs généraux, directeurs
 <!-- /tableau -->
 
 généraux délégués, présidents-directeurs généraux, présidents et membres de directoire, présidents de conseil de surveillance, présidents, gérants et, d’une manière générale, des personnes qui, quel que soit leur titre, exercent des fonctions équivalentes, sont rendues publiques.
 
 <!-- p. 112 -->
 <!-- entete-page: PRINCIPALES OPÉRATIONS -->
-<!-- pied-page: 1 1 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 ##### ANNEXE5
 
-###### CONDUITES PAR L’APE DEPUIS 20101
-
 <!-- tableau id=p112-t085 pages=112 -->
-CONDUITES PAR L’APE DEPUIS 20101
+- **Titre** : CONDUITES PAR L’APE DEPUIS 20101
 
 |  | Cessions par l’État | Principales augmentations de capital et prises de participations |
 | --- | --- | --- |
@@ -3916,7 +3803,6 @@ L’ensemble des documents budgétaires sont consultables sur le site http://www
 [^1]: 1 Le projet annuel de performance (PAP) du compte d’affectation spéciale « Participations financières de l’État » (CAS PFE) constitue le document de référence détaillant l’utilisation du « support budgétaire » de l’État actionnaire.
 
 <!-- p. 113 -->
-<!-- pied-page: Annexe 5 1 1 3 -->
 
 <!-- tableau id=p113-t052 pages=113 -->
 |  | Cessions par l’État | Principales augmentations de capital et prises de participations |
@@ -3929,7 +3815,6 @@ L’ensemble des documents budgétaires sont consultables sur le site http://www
 
 <!-- p. 114 -->
 <!-- entete-page: RECETTES ET EMPLOIS DU CAS -->
-<!-- pied-page: 1 1 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 ##### ANNEXE6
 
@@ -3970,7 +3855,7 @@ de créances liées à d’autres investissements de nature patrimoniale
 ###### liquidation
 
 <!-- tableau id=p114-t208 pages=114 -->
-2010 208 319 7 2.449 2.983
+- **Titre** : 2010 208 319 7 2.449 2.983
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3990,7 +3875,6 @@ Total 13.861 5.094 809 329 30.714 50.807
 * au 30 juin 2019
 
 <!-- p. 115 -->
-<!-- pied-page: Annexe 6 1 1 5 -->
 
 <!-- tableau id=p115-t098 pages=115 -->
 |  | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Achats ou souscriptions de titres, parts ou droits de société | Emplois Autres investissements financiers de nature patrimoniale | Emplois Prestations de services liés aux opérations de gestion des participations financières de l’État | Versements au profit du Mécanisme européen de stabilité | Désendettement de l’État ou d’établissements publics de l’État | Total |
@@ -4007,7 +3891,7 @@ Total 13.861 5.094 809 329 30.714 50.807
 | 2019* | 158 | 134 | 170 | 0 |  |  | 462 |
 | Total | 30.738 | 4.008 | 1.708 | 86 | 16.309 | 2.500 | 55.348 |
 
-* au 30 juin 2019
+- **Note** : * au 30 juin 2019
 <!-- /tableau -->
 
 ###### Recettes et emplois du CAS PFE depuis 2010
@@ -4022,7 +3906,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 <!-- p. 116 -->
 <!-- entete-page: Pour mémoire, conformément à sa doctrine d’emploi détaillé à l’article 48 de la loi de finances pour 2006, le CAS PFE retrace : -->
-<!-- pied-page: 1 1 6 RAPPORT D’ACTIVITÉ 2019 -->
 
 1° En recettes :
 
@@ -4056,7 +3939,6 @@ L’ensemble des documents budgétaires sont consultables sur le site http://www
 
 <!-- p. 117 -->
 <!-- entete-page: FÉMINISATION DES INSTANCES -->
-<!-- pied-page: Annexe 7 1 1 7 -->
 
 ##### ANNEXE7
 
@@ -4065,7 +3947,7 @@ L’ensemble des documents budgétaires sont consultables sur le site http://www
 PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES DU PÉRIMÈTRE DE
 
 <!-- tableau id=p117-t184 pages=117 -->
-L’APE AU 1er JUILLET 2019 (Hors administrateurs salariés et censeurs)
+- **Titre** : L’APE AU 1er JUILLET 2019 (Hors administrateurs salariés et censeurs)
 
 |  |  |
 | --- | --- |
@@ -4093,12 +3975,11 @@ L’APE AU 1er JUILLET 2019 (Hors administrateurs salariés et censeurs)
 
 <!-- p. 118 -->
 <!-- entete-page: PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES -->
-<!-- pied-page: 1 1 8 RAPPORT D’ACTIVITÉ 2019 -->
 
 ENTREPRISES NON COTEES DU PÉRIMÈTRE DE L’APE APRES AG 2019
 
 <!-- tableau id=p118-t082 pages=118-119 -->
-(Hors administrateurs salariés et censeurs)
+- **Titre** : (Hors administrateurs salariés et censeurs)
 
 | Entreprises | Taux de féminisation des administrateurs |
 | --- | --- |
@@ -4160,18 +4041,14 @@ ENTREPRISES NON COTEES DU PÉRIMÈTRE DE L’APE APRES AG 2019
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- pied-page: Annexe 7 1 1 9 -->
 
 <!-- p. 120 -->
 <!-- entete-page: EFFECTIFS PAR ENTREPRISE ET -->
-<!-- pied-page: 1 2 0 RAPPORT D’ACTIVITÉ 2019 -->
 
 ##### ANNEXE8
 
-###### PAR SECTEUR
-
 <!-- tableau id=p120-t106 pages=120 -->
-PAR SECTEUR
+- **Titre** : PAR SECTEUR
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4221,7 +4098,6 @@ PAR SECTEUR
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- pied-page: Annexe 8 1 2 1 -->
 
 <!-- tableau id=p121-t033 pages=121 -->
 |  |  |  |  |
@@ -4251,7 +4127,6 @@ PAR SECTEUR
 
 <!-- p. 122 -->
 <!-- entete-page: L’ÉQUIPE DIRIGEANTE -->
-<!-- pied-page: 1 2 2 RAPPORT D’ACTIVITÉ 2019 -->
 
 ##### ANNEXE9
 
@@ -4297,7 +4172,6 @@ Entre janvier 2015 et août 2017, il a exercé, toujours au sein de la direction
 
 <!-- p. 123 -->
 <!-- entete-page: Charles Sarrazin est diplômé de l’École polytechnique, de l’ENSAE, de l’Institut d’études politiques de Paris et Avant de rejoindre l’APE en mai 2019, elle était, depuis 2017, secrétaire générale du Club de Paris, chef de -->
-<!-- pied-page: Annexe 9 1 2 3 -->
 
 de l’École nationale d’administration.
 
@@ -4347,7 +4221,6 @@ Suzanne Kucharekova Milko est titulaire d’une maîtrise d’histoire et fait p
 
 <!-- p. 124 -->
 <!-- entete-page: Claire VERNET-GARNIER Jérémie GUÉ -->
-<!-- pied-page: 1 2 4 RAPPORT D’ACTIVITÉ 2019 -->
 
 Claire VERNET-GARNIER est responsable du pôle Finance de l’Agence depuis avril 2018, en charge des opérations de marché primaire et secondaire actions du portefeuille.
 

@@ -503,8 +503,9 @@ Enfin, le programme 345 « Service public de l’énergie » enregistre une dimi
 <!-- p. 26 -->
 <!-- entete-page: - 26 - -->
 
-<!-- tableau id=p026-t150 pages=26 unite="(en millions d’euros)" -->
-Évolution des crédits de la mission « Écologie, mobilité et développement durables »
+<!-- tableau id=p026-t150 pages=26 -->
+- **Titre** : Évolution des crédits de la mission « Écologie, mobilité et développement durables »
+- **Unité** : (en millions d’euros)
 
 | Programmes | LFI 2025 › AE | LFI 2025 › CP | PLF pour 2026 › AE | PLF pour 2026 › CP | Évolution PLF 2026/ LFI 2025 › AE | Évolution PLF 2026/ LFI 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -517,9 +518,9 @@ Enfin, le programme 345 « Service public de l’énergie » enregistre une dimi
 | 235 – Sûreté nucléaire et radioprotection | 354,3 | 359,0 | 345,6 | 350,3 | - 2,5 % | - 2,43 % |
 | 362 – Écologie – mise en extinction du plan de relance | - | - | 0 | 0 | - | - |
 | Total | 17 349,4 | 16 490,4 | 17 346,5 | 16 218,1 | - 0,02 % | - 1,7 % |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: - 27 - -->
@@ -589,8 +590,9 @@ Source : commission des finances
 
 Le schéma d’emploi du programme 217 en année pleine est négatif en 2026, tout comme il l’était en 2025. Les années 2023 et 2024, où il était positif, semblent ainsi faire office d’exception.
 
-<!-- tableau id=p030-t608 pages=30 unite="(en ETPT)" -->
-Solde du schéma d’emploi du programme 217
+<!-- tableau id=p030-t608 pages=30 -->
+- **Titre** : Solde du schéma d’emploi du programme 217
+- **Unité** : (en ETPT)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -598,11 +600,10 @@ Solde du schéma d’emploi du programme 217
 | Cat. B | - 414 | - 124 | \+ 18 | - 80 | - 170 | - 64 |
 | Cat. C | - 299 | - 184 | - 209 | - 174 | - 54 | - 152 |
 | Total | - 745 | - 314 | \+ 57 | \+ 104 | - 240 | - 216 |
+
+- **Note** : les chiffres pour 2025 et 2026 sont prévisionnels.
+- **Source** : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
 <!-- /tableau -->
-
-Note : les chiffres pour 2025 et 2026 sont prévisionnels.
-
-Source : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
 
 <!-- p. 31 -->
 <!-- entete-page: - 31 - -->
@@ -658,7 +659,7 @@ Face à cette situation, une commission d’enquête sur les missions des agence
 En effet, le rapport de la commission d’enquête rappelle que « le préfet et ses services restent, malgré la diminution de leurs moyens, un point d’ancrage essentiel des territoires. La demande d’une ingénierie de proximité pour les petites collectivités est forte et la réponse apportée par les agences n’est pas suffisante. »1
 
 <!-- tableau id=p033-t438 pages=33 -->
-Plafond des ETPT des opérateurs de la mission Écologie, développement et mobilités durables (hors transports)
+- **Titre** : Plafond des ETPT des opérateurs de la mission Écologie, développement et mobilités durables (hors transports)
 
 |  |  | LFI 2019 | LFI 2020 | LFI 2021 | LFI 2022 | LFI 2023 | LFI 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,9 +678,9 @@ Plafond des ETPT des opérateurs de la mission Écologie, développement et mobi
 | › | INERIS | 511 | 498 | 485 | 485 | 487 | 489 | 489 | 489 |
 | › | ADEME | 878 | 858 | 867 | 876 | 966 | 1 065 | 1 069 | 1 070 |
 |  | Total | 7 024 | 6 939 | 6 862 | 6 890 | 7 068 | 7 310 | 7 273 | 7 241 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 [^1]: 1 Rapport fait au nom de la commission d’enquête sur les missions des agences, opérateurs et organismes consultatifs de l’État, Président M. Pierre Barros, Rapporteur Mme Christine Lavarde, 1er juillet 2025, Tome 1, page 8.
 
@@ -689,7 +690,7 @@ Source : commission des finances
 Concernant les autorités administratives indépendantes rattachées à la mission, leurs ETPT restent stables.
 
 <!-- tableau id=p034-t189 pages=34 -->
-Plafond des ETPT des autorités administratives indépendantes rattachées à la mission Écologie, développement et mobilités durables (hors transports)
+- **Titre** : Plafond des ETPT des autorités administratives indépendantes rattachées à la mission Écologie, développement et mobilités durables (hors transports)
 
 |  | LFI 2019 | LFI 2020 | LFI 2021 | LFI 2022 | LFI 2023 | LFI 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,9 +708,9 @@ Plafond des ETPT des autorités administratives indépendantes rattachées à la
 | + | - | - | - | - | - | - | 2 027 |  |
 | (programme 235) |  |  |  |  |  |  |  |  |
 | Total | 607 | 616 | 619 | 620 | 634 | 652 | 2 209 | 2 207 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 B. HORS DÉPENSES DE PERSONNEL, LES CRÉDITS DU PROGRAMME
 
@@ -875,8 +876,9 @@ Cette réduction des crédits s’explique principalement par la diminution des 
 <!-- p. 42 -->
 <!-- entete-page: - 42 - -->
 
-<!-- tableau id=p042-t137 pages=42 unite="(en millions d’euros)" -->
-Évolution des crédits du programme 113 entre 2025 et 2026
+<!-- tableau id=p042-t137 pages=42 -->
+- **Titre** : Évolution des crédits du programme 113 entre 2025 et 2026
+- **Unité** : (en millions d’euros)
 
 | Programme 113 – Paysages, eau et biodiversité | LFI 2025 › AE | LFI 2025 › CP | PLF pour 2026 › AE | PLF pour 2026 › CP | Évolution PLF 2026/ LFI 2025 › AE | Évolution PLF 2026/ LFI 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -884,9 +886,9 @@ Cette réduction des crédits s’explique principalement par la diminution des 
 | Action 02 – Innovation, territorialisation et contentieux | 11,9 | 12,8 | 10,5 | 10,8 | - 11,4 % | - 15,7 % |
 | Action 07 – Gestion des milieux et biodiversité | 388,6 | 390,8 | 359,0 | 374,8 | - 7,6 % | - 4,1 % |
 | Total | 411,5 | 415,8 | 378,8 | 395,1 | - 8,0 % | - 5,0 % |
-<!-- /tableau -->
 
-Source : réponse de la DGALN au questionnaire du rapporteur spécial
+- **Source** : réponse de la DGALN au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Cette baisse des crédits résulte, tout comme l’année dernière, d’une diminution des financements de la Stratégie nationale biodiversité (SNB). L’administration indique ainsi que la SNB contribue pour 2026 à la réduction du déficit public à hauteur de 29,6 millions d’euros.
 
@@ -897,8 +899,9 @@ Le rapport « financement de la stratégie nationale pour la biodiversité (SNB)
 <!-- p. 43 -->
 <!-- entete-page: - 43 - -->
 
-<!-- tableau id=p043-t134 pages=43 unite="(en millions d’euros)" -->
-Besoins de financements nets à couvrir de la stratégie nationale biodiversité
+<!-- tableau id=p043-t134 pages=43 -->
+- **Titre** : Besoins de financements nets à couvrir de la stratégie nationale biodiversité
+- **Unité** : (en millions d’euros)
 
 |  | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -907,9 +910,9 @@ Besoins de financements nets à couvrir de la stratégie nationale biodiversité
 | Financement des agences de l’eau | 115 | 115 | 115 | 115 | 95 |
 | Besoins nets à couvrir | 173,7 | 284,8 | 372,4 | 423,5 | 465,1 |
 | Besoins nets effectivement couverts | 77,6 | 249,8 | 58,6 | 29,0 | - |
-<!-- /tableau -->
 
-Source : commission des finances, d’après le rapport « financement de la stratégie nationale pour la biodiversité (SNB) pour 2030 », de l’Inspection générale des finances et l’Inspection générale de l’environnement et du développement durable, novembre 2022 ainsi que les documents budgétaires
+- **Source** : commission des finances, d’après le rapport « financement de la stratégie nationale pour la biodiversité (SNB) pour 2030 », de l’Inspection générale des finances et l’Inspection générale de l’environnement et du développement durable, novembre 2022 ainsi que les documents budgétaires
+<!-- /tableau -->
 
 ## Comparaison entre les financements supplémentaires prévus
 
@@ -951,8 +954,9 @@ Ce plafond est supérieur de 1,384 milliard d’euros par rapport à celui qui a
 
 Montant pluriannuel des dépenses du 12e programme d’intervention
 
-<!-- tableau id=p045-t314 pages=45 unite="(en millions d’euros)" -->
-des agences de l’eau
+<!-- tableau id=p045-t314 pages=45 -->
+- **Titre** : des agences de l’eau
+- **Unité** : (en millions d’euros)
 
 |  | Adour-Garonne | Artois-Picardie | Loire-Bretagne | Rhin-Meuse | Rhône-Méditerranée-Corse | Seine-Normandie | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,9 +965,9 @@ des agences de l’eau
 | Domaine 2 : Mesures générales de gestion de l’eau | 462 | 401 | 613 | 374 | 1 351 | 1 674 | 4 875 |
 | Domaine 3 : Mesures générales de gestion de l’eau et de la biodiversité | 1 326 | 511 | 1 331 | 582 | 1 543 | 1 446 | 6 739 |
 | Total | 2 216 | 1 079 | 2 430 | 1 168 | 3 435 | 3 651 | 13 979 |
-<!-- /tableau -->
 
-Source : réponses au questionnaire du rapporteur spécial
+- **Source** : réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Le plafond de recettes des agences de l’eau – appelé « plafond mordant » – a été relevé de 150 millions d’euros en 2024, et la suppression de la prime de performance épuratoire leur a également bénéficié pour un montant identique de 150 millions d’euros. La réforme des redevances de l’eau, prévue à l’article 101 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, prévoit en effet le remplacement de la redevance pour la modernisation des réseaux de collecte par deux redevances incitatives, la redevance pour la performance des réseaux d’eau potable et la redevance pour la performance en matière d’assainissement.
 
@@ -1024,16 +1028,17 @@ Source : commission des finances du Sénat
 
 La subvention pour charges de service public de l’OFB sera quant à elle de 117,7 millions d’euros en 2026, à un niveau équivalent à ce qu’elle était en 2025.
 
-<!-- tableau id=p048-t451 pages=48 unite="(en millions d’euros)" -->
-Évolution de la subvention du programme 113 à l’OFB depuis sa création
+<!-- tableau id=p048-t451 pages=48 -->
+- **Titre** : Évolution de la subvention du programme 113 à l’OFB depuis sa création
+- **Unité** : (en millions d’euros)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | Évolution 2025/2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 41,4 | 51,2 | 53,2 | 78,8 | 102,7 | 117,7 | 117,7 | - |
 | CP | 41,5 | 51,3 | 53,2 | 79,0 | 102,7 | 117,7 | 117,7 | - |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires
+- **Source** : commission des finances, d’après les documents budgétaires
+<!-- /tableau -->
 
 On peut également relever que l’OFB bénéficiera de ressources d’un montant de 6 millions d’euros au titre du « Loto de la biodiversité ». Ce jeu de grattage a été rendu possible par l’article 115 de la loi n° 2022‑1726 du 30 décembre 2022 de finances pour 2023, qui prévoit l’affectation à l’office du montant du prélèvement issu du produit brut de ce jeu. La mise en œuvre d’un « loto » pour financer une politique aussi importante que la biodiversité donne toutefois l’impression, même si les montants sont faibles, que l’État se défausse de ses politiques publiques.
 
@@ -1064,7 +1069,7 @@ l’environnement » permettrait de mieux coordonner l’action de la police de 
 Le budget initial de l’OFB pour 2025, rectifié en cours d’année, comprend un total de dépenses de 605 millions d’euros en crédits de paiement.
 
 <!-- tableau id=p050-t331 pages=50 -->
-Répartition des dépenses de l’OFB de 2022 à 2025
+- **Titre** : Répartition des dépenses de l’OFB de 2022 à 2025
 
 |  | Exécution en 2022 (CP) | Exécution en 2023 (CP) | Exécution en 2024 (CP) | Budget rectificatif n° 1 pour 2025 : |
 | --- | --- | --- | --- | --- |
@@ -1075,11 +1080,10 @@ Répartition des dépenses de l’OFB de 2022 à 2025
 | Connaissance et expertise | 79,6 | 93 | 51,4 | 50 |
 | Personnel, soutien et management | 79,8 | 89,3 | 302,7 | 285 |
 | Total | 492,7 | 510,8 | 634,06 | 605 |
+
+- **Note** : pour 2024 et 2025, les dépenses sont données avant ventilation des dépenses personnel dans les différentes catégories d’intervention.
+- **Source** : commission des finances, d’après les réponses au questionnaire budgétaire du rapporteur spécial
 <!-- /tableau -->
-
-Note : pour 2024 et 2025, les dépenses sont données avant ventilation des dépenses personnel dans les différentes catégories d’intervention.
-
-Source : commission des finances, d’après les réponses au questionnaire budgétaire du rapporteur spécial
 
 [^1]: 1 Rapport fait au nom de la commission d’enquête sur les missions des agences, opérateurs et organismes consultatifs de l’État, Président M. Pierre Barros, Rapporteur Mme Christine Lavarde, 1er juillet 2025, Tome 1, recommandation n° 40.
 
@@ -1128,8 +1132,9 @@ Comme indiqué supra, les parcs nationaux bénéficient d’un versement de l’
 <!-- p. 53 -->
 <!-- entete-page: - 53 - -->
 
-<!-- tableau id=p053-t136 pages=53 unite="(en millions d’euros)" -->
-Dotation de l’OFB pour les parcs nationaux en 2025
+<!-- tableau id=p053-t136 pages=53 -->
+- **Titre** : Dotation de l’OFB pour les parcs nationaux en 2025
+- **Unité** : (en millions d’euros)
 
 | Bénéficiaires | Dotation en 2025 |
 | --- | --- |
@@ -1145,9 +1150,9 @@ Dotation de l’OFB pour les parcs nationaux en 2025
 | Parc national de la Réunion | 7 224 194,29 |
 | Parc national de la Vanoise | 6 375 004,80 |
 | Total | 74 700 000,00 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
+- **Source** : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Les Parcs nationaux ont une personnalité morale, et donc une autonomie juridique. À ce titre, ils sont considérés comme des opérateurs de l’État, et ils sont rattachés au programme 113 de la mission « Écologie, développement et mobilité durables ».
 
@@ -1166,8 +1171,9 @@ La transposition de ce modèle aux Parcs nationaux pourrait ainsi être envisag�
 
 Évolution des crédits du programme 181 « Prévention des risques »
 
-<!-- tableau id=p054-t200 pages=54 unite="(en millions d’euros)" -->
-entre 2025 et 2026
+<!-- tableau id=p054-t200 pages=54 -->
+- **Titre** : entre 2025 et 2026
+- **Unité** : (en millions d’euros)
 
 | Programme 181 – Prévention des risques | LFI 2025 › AE | LFI 2025 › CP | PLF pour 2026 › AE | PLF pour 2026 › CP | Évolution PLF 2025/ LFI 2024 › AE | Évolution PLF 2025/ LFI 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1179,9 +1185,9 @@ entre 2025 et 2026
 | Action 14 – Fonds de prévention des risques naturels majeurs | 330,0 | 287,4 | 300 | 228,8 | - 9,1 % | - 20,4 % |
 | Action 15 – Retrait gonflement des argiles | - | - | 30 | 15 | - | - |
 | Total | 1 417,8 | 1 349,8 | 2 646,2 | 1 484,9 | \+ 86,7 % | \+ 10,0 % |
-<!-- /tableau -->
 
-Source : réponse au questionnaire du rapporteur spécial
+- **Source** : réponse au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: - 55 - -->
@@ -1213,8 +1219,9 @@ Source : réponse au questionnaire budgétaire du rapporteur spécial
 <!-- p. 56 -->
 <!-- entete-page: - 56 - -->
 
-<!-- tableau id=p056-t131 pages=56 unite="(en millions d’euros)" -->
-Répartition de l’intervention1 du FPRNM par type de risque de 2019 à 2024
+<!-- tableau id=p056-t131 pages=56 -->
+- **Titre** : Répartition de l’intervention1 du FPRNM par type de risque de 2019 à 2024
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1228,9 +1235,9 @@ Répartition de l’intervention1 du FPRNM par type de risque de 2019 à 2024
 | Volcanisme | - | - | - | 0,5 | 1,0 | 0,4 |
 | Autres dont multirisques | 3,5 | 5,8 | 9,9 | 16,2 | 13,8 | 21,0 |
 | Total | 202,5 | 264,3 | 338,7 | 229,9 | 225,6 | 262,0 |
-<!-- /tableau -->
 
-Source : réponse au questionnaire budgétaire du rapporteur spécial
+- **Source** : réponse au questionnaire budgétaire du rapporteur spécial
+<!-- /tableau -->
 
 La loi de finances pour 2021 a intégré le budget du Fonds de prévention des risques naturels majeurs au programme 181 « Prévention des risques ». Jusqu’à cette intégration, le FPRNM était financé par un prélèvement obligatoire de 12 % sur le montant payé par les assurés au titre de la garantie contre les catastrophes naturelles représentant elle-même une « surprime » de 12 % ou 6,5 % sur la prime technique d’assurance selon qu’il s’agit d’un contrat habitation ou automobile.
 
@@ -1459,10 +1466,9 @@ Le budget incitatif de l’Ademe pour 2026, retranché de 59 millions d’euros 
 
 ## Évolution des autorisations d’engagement du budget incitatif
 
-## de l’Ademe depuis 2015
-
-<!-- tableau id=p067-t708 pages=67-68 unite="(en millions d’euros)" -->
-de l’Ademe depuis 2015
+<!-- tableau id=p067-t708 pages=67-68 -->
+- **Titre** : de l’Ademe depuis 2015
+- **Unité** : (en millions d’euros)
 
 |  | 2015 | 2026 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1503,10 +1509,9 @@ L’analyse plus en détail de la programmation budgétaire de l’Ademe entre 2
 <!-- p. 70 -->
 <!-- entete-page: - 70 - -->
 
-## Programmation budgétaire de l’Ademe entre 2025 et 2026
-
-<!-- tableau id=p070-t138 pages=70 unite="(en millions d’euros)" -->
-Programmation budgétaire de l’Ademe entre 2025 et 2026
+<!-- tableau id=p070-t138 pages=70 -->
+- **Titre** : Programmation budgétaire de l’Ademe entre 2025 et 2026
+- **Unité** : (en millions d’euros)
 
 | Programmes | 2025 › AE | 2025 › CP | 2026 › AE | 2026 › CP › Total des CP | 2026 › CP › CP pour les engagements de 2026 | 2026 › CP › CP pour les engagements avant 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1525,9 +1530,9 @@ Programmation budgétaire de l’Ademe entre 2025 et 2026
 | Finance climat | 3 | 3 | 2 | 3 | 1 | 2 |
 | Décharges littorales | 5 | 12 | 10 | 14 | 0 | 14 |
 | Total du budget incitatif | 1140 | 747 | 1025 | 884 | 46 | 838 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses de l’Ademe au questionnaire du rapporteur spécial b) Les ETPT de la direction de la supervision des filières REP de l’Ademe ne
+- **Source** : commission des finances, d’après les réponses de l’Ademe au questionnaire du rapporteur spécial b) Les ETPT de la direction de la supervision des filières REP de l’Ademe ne
+<!-- /tableau -->
 
 <!-- p. 71 -->
 <!-- entete-page: - 71 - -->
@@ -1584,17 +1589,18 @@ Entre 2009 et 2023, 4,28 milliards d’euros ont été engagés pour soutenir pr
 
 En mars 2022, dans le cadre du plan de résilience pour faire face aux conséquences de la crise en Ukraine, le fonds a été abondé de 152 millions d’euros supplémentaires pour atteindre 522 millions d’euros, et en 2023, un montant presque identique a été retenu. En 2024, le fonds chaleur a vu une nouvelle fois ses financements fortement augmenter : il gagne 300 millions d’euros, pour atteindre 820 millions d’euros.
 
-<!-- tableau id=p073-t544 pages=73 unite="(en millions d’euros)" -->
-Évolution des montants engagés par le fonds « chaleur » de l’ADEME
+<!-- tableau id=p073-t544 pages=73 -->
+- **Titre** : Évolution des montants engagés par le fonds « chaleur » de l’ADEME
+- **Unité** : (en millions d’euros)
 
 | Fonds « chaleur » | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 168 | 263 | 249 | 231 | 206 | 165 | 216 | 213 | 197 | 259 |
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |  |  |
 |  | 295 | 350 | 350 | 522 | 520 | 820 | 800 | 800 |  |  |
-<!-- /tableau -->
 
-Note : les chiffres jusqu’en 2022 correspondent à l’exécution constatée du fonds chaleur, tandis que les chiffres pour 2023 et 2024 sont des prévisions. Source : réponses au questionnaire budgétaire
+- **Note** : les chiffres jusqu’en 2022 correspondent à l’exécution constatée du fonds chaleur, tandis que les chiffres pour 2023 et 2024 sont des prévisions. Source : réponses au questionnaire budgétaire
+<!-- /tableau -->
 
 Il était initialement prévu que le fonds chaleur connaisse une forte augmentation de ses crédits dans les années à venir. Dans la trajectoire présentée en 2024 par la direction générale de l’énergie et du climat dans le cadre de la programmation pluriannuelle de l’énergie, le fonds chaleur était censé atteindre 1,2 milliard d’euros en 2025, puis augmenter de 200 millions d’euros par an, jusqu’en 2029 où il devait progresser de 300 millions d’euros.
 
@@ -1603,15 +1609,16 @@ Il était initialement prévu que le fonds chaleur connaisse une forte augmentat
 
 Trajectoire pluriannuelle prévisionnelle du fonds chaleur telle qu’elle a été
 
-<!-- tableau id=p074-t213 pages=74 unite="(en millions d’euros)" -->
-déterminée en 2024
+<!-- tableau id=p074-t213 pages=74 -->
+- **Titre** : déterminée en 2024
+- **Unité** : (en millions d’euros)
 
 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- |
 | 1 200 | 1 400 | 1 600 | 1 800 | 2 000 | 2 300 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Comme de nombreuses trajectoires en matière de transition écologique et énergétique, celle-ci s’est finalement heurtée à la réalité de la situation des finances publiques. À l’heure actuelle, aucune nouvelle trajectoire n’a été définie.
 
@@ -1628,17 +1635,18 @@ Pour 2026, il est prévu à ce stade que le fonds économie circulaire soit dot�
 <!-- p. 75 -->
 <!-- entete-page: - 75 - -->
 
-<!-- tableau id=p075-t134 pages=75 unite="(en millions d’euros)" -->
-Financements du fonds économie circulaire
+<!-- tableau id=p075-t134 pages=75 -->
+- **Titre** : Financements du fonds économie circulaire
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonds Économie circulaire | 164,0 | 164,0 | 163,0 | 167,0 | 300,0 | 300,0 | 175,0 | 95,0 |
 | Plan de relance, volet économie circulaire | - | 16,0 | 221,8 | 274 | 3,0 | 1,0 | - | - |
 | Total | 164,0 | 180,0 | 384,8 | 431 | 303,0 | 301,0 | 175,0 | 95,0 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Interrogée sur cette baisse, l’Ademe a indiqué au rapporteur spécial que le fonds économie circulaire allait être recentré sur les actions dont l’effet de levier est considéré comme le plus important, en l’occurrence :
 
@@ -1728,8 +1736,9 @@ Pour 2026, le fonds vert est doté de 650 millions d’euros en AE et de 1,086 m
 <!-- p. 79 -->
 <!-- entete-page: - 79 - -->
 
-<!-- tableau id=p079-t137 pages=79 unite="(en millions d’euros)" -->
-Évolution des crédits du programme 380 entre 2025 et 2026
+<!-- tableau id=p079-t137 pages=79 -->
+- **Titre** : Évolution des crédits du programme 380 entre 2025 et 2026
+- **Unité** : (en millions d’euros)
 
 | Programme 380 – Fonds d’accélération de la transition écologique dans les territoires | LFI 2025 › AE | LFI 2025 › CP | PLF pour 2026 › AE | PLF pour 2026 › CP | Évolution PLF 2026/ LFI 2025 › AE | Évolution PLF 2026/ LFI 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1737,9 +1746,9 @@ Pour 2026, le fonds vert est doté de 650 millions d’euros en AE et de 1,086 m
 | Action 02 – Adaptation des territoires au changement climatique | 249,0 | 221,2 | 193,0 | 191,0 | - 22,5 % | - 13,7 % |
 | Action 03 – Amélioration du cadre de vie | 643,5 | 340,6 | 267,0 | 403,1 | - 58,5 % | \+ 18,4 % |
 | Total | 1 150,0 | 1 124,0 | 650,0 | 1 085,8 | - 43,5 % | - 3,4 % |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires
+- **Source** : commission des finances, d’après les documents budgétaires
+<!-- /tableau -->
 
 La division des autorisations d’engagement du programme est l’illustration des fragilités structurelles du fonds vert, que le rapporteur spécial a régulièrement rappelées.
 
@@ -1810,7 +1819,7 @@ Certaines mesures ne devraient par ailleurs pas figurer dans la mission « Écol
 Il n’est pas étonnant, dans ces conditions, que la Cour des comptes ait écrit que le programme porte des « atteintes au principe de spécialité » dans sa note d’exécution budgétaire pour l’année 20231.
 
 <!-- tableau id=p083-t291 pages=83 -->
-Proposition de réorganisation des mesures du fonds vert
+- **Titre** : Proposition de réorganisation des mesures du fonds vert
 
 | Axe du fonds vert | Mesures | Programme ou mission d’accueil |
 | --- | --- | --- |
@@ -1825,9 +1834,9 @@ Proposition de réorganisation des mesures du fonds vert
 | ›› | Aménagements cyclables | Programme 203 « Infrastructures et services de transports », ou mission « Relations avec les collectivités territoriales » |
 | ›› | Transition écologique maritime | Programme 113 « Paysages, eau et biodiversité », et du programme 205, « Affaires maritimes, pêche et aquaculture ». |
 | ›› | Plan eau Mayotte | Programme 113 « Paysages, eau et biodiversité » ou mission « Outre-mer » |
-<!-- /tableau -->
 
-Note : lorsque la mission de rattachement du programme n’est pas mentionnée, c’est qu’il est rattaché à la mission « Écologie, mobilité et développement durables ». En outre, seuls les programmes encore présents en 2026 sont mentionnés. Source : commission des finances
+- **Note** : lorsque la mission de rattachement du programme n’est pas mentionnée, c’est qu’il est rattaché à la mission « Écologie, mobilité et développement durables ». En outre, seuls les programmes encore présents en 2026 sont mentionnés. Source : commission des finances
+<!-- /tableau -->
 
 [^1]: 1 Cour des comptes, Note d’exécution budgétaire de la mission « Écologie, développement et mobilité durable » pour l’année 2023, avril 2024, page 70.
 
@@ -1841,7 +1850,7 @@ Le programme 380, qui reprend d’ailleurs un grand nombre de politiques du prog
 Recoupement des politiques menées au sein
 
 <!-- tableau id=p084-t314 pages=84 -->
-du programme 380 et du programme 362
+- **Titre** : du programme 380 et du programme 362
 
 | Programme 380 | Programme 362 |
 | --- | --- |
@@ -1850,9 +1859,9 @@ du programme 380 et du programme 362
 | › Restructuration des locaux d’activité | Fonds de restructuration des locaux d’activité au sein de l’action 02 |
 | › Recul du trait de côte et renforcement de la protection des bâtiments des collectivités d’outre-mer contre les vents cycloniques | Lutte contre l’érosion du littoral, gestion du trait de côte, et renforcement des bâtiments publics au risque cyclonique au sein de l’action 02 |
 | › Soutien au tri à la source et valorisation des biodéchets | Sous-action consacrée au développement du tri et à la valorisation des déchets au sein de l’action 04 « Économie circulaire et circuits courts » |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
+- **Source** : commission des finances, d’après les réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 <!-- p. 85 -->
 <!-- entete-page: - 85 - -->
@@ -1893,14 +1902,14 @@ Par ailleurs, la règle du taux maximal de financement de 80 % s’applique, ain
 Ces modalités de gestion sont conformes à l’intention du rapporteur spécial, et l’administration a indiqué qu’au 15 octobre dernier, 74 % de l’enveloppe en autorisations d’engagement parmi les crédits ouverts (115 sur 154 millions d’euros)1 avait été consommée.
 
 <!-- tableau id=p086-t489 pages=86 -->
-Exécution du fonds territorial climat en 2025 au 15 octobre
+- **Titre** : Exécution du fonds territorial climat en 2025 au 15 octobre
 
 | Nombre de PCAET éligibles | Nombre de collectivité ayant déposé un dossier | Nombre de dossiers déposés | Total subvention demandée (en millions d’euros) | Nombre de dossiers acceptés | Montants engagés (AE) (en millions d’euros) |
 | --- | --- | --- | --- | --- | --- |
 | 649 | 572 | 754 | 324 | 695 | 115 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Ces modalités de gestion sont conformes à l’intention du rapporteur spécial, et l’administration a indiqué qu’au 15 octobre dernier, 74 % de l’enveloppe en autorisations d’engagement parmi les crédits ouverts (115 sur 154 millions d’euros) avait été exécutée. L’ensemble des autorisations d’engagement devrait ainsi être consommé d’ici la fin de l’année. Cette mesure semble donc répondre à une vraie demande de la part des collectivités territoriales.
 
@@ -1927,7 +1936,7 @@ Le versant « biodéchets » du fonds vert a en majorité financé des projets p
 <!-- entete-page: - 88 - -->
 
 <!-- tableau id=p088-t119 pages=88 -->
-Types d’organismes financés par le fonds vert au titre de l’action « biodéchets »
+- **Titre** : Types d’organismes financés par le fonds vert au titre de l’action « biodéchets »
 
 | Type de structure | Nombre de dossiers | Part des dossiers | Montant total (en euros) | Part du montant total | Montant médian (en euros) |
 | --- | --- | --- | --- | --- | --- |
@@ -1941,9 +1950,9 @@ Types d’organismes financés par le fonds vert au titre de l’action « biod�
 | Communautés urbaines (CU) | 7 | 1,8 % | 1 951 633 | 1,8 % | 183 932 |
 | Entreprises | 32 | 8,2 % | 2 410 236 | 2,3 % | 64 700 |
 | Total | 389 | 100 % | 106 963 178 | 100 % | 99 110 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après le rapport d’information fait au nom de la commission des finances sur le soutien de l’État à la prévention et la valorisation des déchets ainsi qu’à l’économie circulaire, Mme Christine Lavarde, 8 octobre 2025
+- **Source** : commission des finances, d’après le rapport d’information fait au nom de la commission des finances sur le soutien de l’État à la prévention et la valorisation des déchets ainsi qu’à l’économie circulaire, Mme Christine Lavarde, 8 octobre 2025
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: - 89 - -->
@@ -2023,7 +2032,7 @@ Le tableau suivant présente les chiffres de l’exécution du fonds vert du 1er
 <!-- entete-page: - 93 - -->
 
 <!-- tableau id=p093-t119 pages=93-94 -->
-L’exécution du fonds vert à la date du 1er janvier au 31 août 2025
+- **Titre** : L’exécution du fonds vert à la date du 1er janvier au 31 août 2025
 
 | Démarche | Nombre de dossiers déposés | Nombre de dossiers acceptés | Somme des dépenses des projets déposés (en millions d’euros) | Somme de l’aide demandées au fonds vert des projets déposés (en millions d’euros) | Somme des montants de subvention attribués des projets acceptés (en millions d’euros) | Somme des dépenses des projets acceptés (en millions d’euros) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2138,8 +2147,9 @@ Ainsi, en 2025, à compter du 1er août, la quasi-totalité des charges relative
 
 Charges de service public de l’énergie (CSPE) financées par des crédits du
 
-<!-- tableau id=p100-t216 pages=100 unite="(en millions d’euros)" -->
-programme 345 « Service public de l’énergie » (2025-2026)
+<!-- tableau id=p100-t216 pages=100 -->
+- **Titre** : programme 345 « Service public de l’énergie » (2025-2026)
+- **Unité** : (en millions d’euros)
 
 |  | 2025 (Loi de finances 2025) | 2026 (PLF) | Variation 2025-2026 |
 | --- | --- | --- | --- |
@@ -2153,9 +2163,9 @@ programme 345 « Service public de l’énergie » (2025-2026)
 | 17-Mesures exceptionnelles de protection des consommateurs | 336,6 | 33,5 | - 90,0 % |
 | 18-Soutien hydrogène | 0,0 | 13,3 | - |
 | Total programme | 8 571,4 | 8 443,2 | - 1,5 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires et délibérations de la CRE
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires et délibérations de la CRE
+<!-- /tableau -->
 
 [^1]: 1 Montant correspondant aux sept premiers mois de l’année 2026 durant lesquels ces charges seront financées par l’affectation d’une fraction du produit de l’accise sur les énergies alors qu’ils étaient encore financés par des crédits du programme 345 en 2025. 2 Soit le montant total des CSPE relatifs au mécanisme de péréquation tarifaire en ZNI à l’exclusion des territoires de Saint-Barthélemy et Saint-Martin.
 
@@ -2349,8 +2359,9 @@ Ainsi, en 2026, les crédits budgétaires prévus sur le programme 174 s’élè
 
 Crédits de paiement sur le programme 174 « Énergie, climat et après-mines »
 
-<!-- tableau id=p112-t144 pages=112 unite="(en millions d’euros)" -->
-(2024-2026)
+<!-- tableau id=p112-t144 pages=112 -->
+- **Titre** : (2024-2026)
+- **Unité** : (en millions d’euros)
 
 |  | 2024 (Exécution) | 2025 (LFI) | 2026 (PLF) | Variation 2025-2026 |
 | --- | --- | --- | --- | --- |
@@ -2361,9 +2372,9 @@ Crédits de paiement sur le programme 174 « Énergie, climat et après-mines »
 | 05- Lutte contre le changement climatique et pour la qualité de l’air | 50,4 | 78,6 | 78,1 | - 0,6 % |
 | 06- Soutien | 22,9 | 6,2 | 5,9 | - 4,8 % |
 | Total programme | 3 797,5 | 1 483,7 | 1 232,1 | - 17,0 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat d’après les documents budgétaires
+- **Source** : commission des finances du Sénat d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 113 -->
 <!-- entete-page: - 113 - -->
@@ -2482,16 +2493,16 @@ Ces crédits se répartissent entre :
 Depuis juillet 2025, le bonus écologique, désormais rebaptisé « prime coup de pouce véhicules particuliers électriques », est financé via le dispositif des CEE dans le cadre de la fiche TRA-EQ-117 « Achat ou location d’un véhicule léger électrique neuf ou opération de rétrofit électrique d’un véhicule léger par des personnes physiques ». Depuis le 1er octobre 2025, l’instauration d’un nouveau système de bonifications a permis de relever le niveau des primes versées. Celles-ci peuvent atteindre 5 600 euros pour les ménages des déciles 1 à 5.
 
 <!-- tableau id=p118-t658 pages=118 -->
-Montants du bonus écologique par catégories de ménages
+- **Titre** : Montants du bonus écologique par catégories de ménages
 
 | Ménages éligibles | Montant du bonus (en euros) |
 | --- | --- |
 | Jusqu’au 5ème décile | 5 600 |
 | Du 5ème au 8ème décile | 5 200 |
 | Au-delà du 8ème décile | 4 200 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les réponses au questionnaire budgétaire
+- **Source** : commission des finances du Sénat, d’après les réponses au questionnaire budgétaire
+<!-- /tableau -->
 
 <!-- p. 119 -->
 <!-- entete-page: - 119 - -->
@@ -2597,17 +2608,18 @@ Enfin, les crédits dédiés à la lutte contre l’effet de serre (études rela
 
 Le programme 235 est doté pour 2026 de 360,5 millions d’euros en AE et de 365,2 millions d’euros en CP, en diminution de respectivement 2,5 millions d’euros en AE et de 2,4 millions d’euros en CP. Le programme est découpé en deux actions, « Personnels œuvrant pour la politique en matière de sûreté nucléaire et radioprotection (action 01) et « sûreté nucléaire et radioprotection » (action 02), et tandis que la première augmente légèrement (+ 2,3 % en AE = CP), la seconde baisse de 10,6 % en AE et de 10,2 % en CP.
 
-<!-- tableau id=p124-t330 pages=124 unite="(en millions d’euros)" -->
-Évolution des crédits du programme 235 entre en 2025 et 2026
+<!-- tableau id=p124-t330 pages=124 -->
+- **Titre** : Évolution des crédits du programme 235 entre en 2025 et 2026
+- **Unité** : (en millions d’euros)
 
 | Programme 235 – Sûreté nucléaire et radioprotection | LFI pour 2025 › AE | LFI pour 2025 › CP | PLF pour 2026 › AE | PLF pour 2026 › CP | Évolution PLF 2026/ LFI 2025 › AE | Évolution PLF 2026/ LFI 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action 01 – Personnels œuvrant pour la politique en matière de sûreté nucléaire et radioprotection | 223,7 | 223,7 | 228,8 | 228,8 | \+ 2,3 % | \+ 2,3 % |
 | Action 02 – Sûreté nucléaire et radioprotection | 130,6 | 135,3 | 116,8 | 121,5 | - 10,6 % | - 10,2 % |
 | Total | 354,3 | 359,0 | 345,6 | 350,3 | - 2,5 % | - 2,4 % |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les documents budgétaires
+- **Source** : commission des finances, d’après les documents budgétaires
+<!-- /tableau -->
 
 A. LE BUDGET DE L’ASNR EN 2025 AVAIT ÉTÉ CONSTRUIT À PARTIR DE CEUX DE L’ASN ET DE L’IRSN
 
@@ -2759,8 +2771,9 @@ Quant à lui, le projet de loi de finances pour 2026 ne prévoit pas de revalori
 <!-- p. 132 -->
 <!-- entete-page: - 132 - -->
 
-<!-- tableau id=p132-t134 pages=132 unite="(en milliers d’euros)" -->
-Les crédits du CAS par programme en 2026
+<!-- tableau id=p132-t134 pages=132 -->
+- **Titre** : Les crédits du CAS par programme en 2026
+- **Unité** : (en milliers d’euros)
 
 | Programme | + | Exécution 2024 | LFI 2025 | PLF 2026 |
 | --- | --- | --- | --- | --- |
@@ -2771,9 +2784,9 @@ Les crédits du CAS par programme en 2026
 |  | AE | 356,6 | 365,3 | 365,3 |
 | Total |  |  |  |  |
 | › | CP | 356,5 | 365,3 | 365,3 |
-<!-- /tableau -->
 
-Source : projets et rapports annuels de performances du CAS-FACÉ
+- **Source** : projets et rapports annuels de performances du CAS-FACÉ
+<!-- /tableau -->
 
 Chaque année, l’écart entre les ressources allouées au CAS et ses dépenses est affecté à la résorption de son déséquilibre historique résultant des engagements de crédits antérieurs à la création du CAS qui avaient été pris par EDF. À la fin de l’année 2024, cette dette historique s’élevait encore à 183,2 millions d’euros. Compte-tenu de l’écart entre les recettes et les dépenses du CAS prévu pour 2026, le présent projet de loi de finances propose d’affecter 16,6 millions à la résorption de ce déficit au cours de l’exercice budgétaire à venir.
 

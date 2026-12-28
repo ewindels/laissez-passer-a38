@@ -46,10 +46,8 @@ errata: []
 
 ##### Programme 344 – Fonds de soutien relatifs au prêts et contrats structurés à risque
 
-##### Mission EFE- exécution 2019 (CP, en M€)
-
 <!-- tableau id=p002-t387 pages=2 -->
-Mission EFE- exécution 2019 (CP, en M€)
+- **Titre** : Mission EFE- exécution 2019 (CP, en M€)
 
 | Années | 2018 | 2019 | variation |
 | --- | --- | --- | --- |
@@ -192,10 +190,8 @@ Tous les programmes de la mission ont fait l’objet de mouvements de crédits, 
 
 L’exécution de la mission est inférieure de plus de 4 % aux crédits ouverts en loi de finances initiale pour 2019 avec une sous-exécution de 1,89 Md€, dont 1,8 Md€ sur la charge de la dette.
 
-##### Exécution de la mission Engagements financiers de l’État (en M€)
-
 <!-- tableau id=p011-t388 pages=11 -->
-Exécution de la mission Engagements financiers de l’État (en M€)
+- **Titre** : Exécution de la mission Engagements financiers de l’État (en M€)
 
 | Autorisations | Programme | Programme | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -208,9 +204,9 @@ Exécution de la mission Engagements financiers de l’État (en M€)
 | LFI | 125 | 42 061 | 102 | 0 | 183 | 42 471 |
 | Crédits consommés | 77 | 40 256 | 73 | 2 | 178 | 40 585 |
 | Écart | - 48 | -1 805 | -29 | \+2 | -5 | -1 885 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données Farandole
+- **Source** : Cour des comptes, données Farandole
+<!-- /tableau -->
 
 La mission a fait l’objet d’une importante annulation de crédits de 1,66 Md€ en loi de finances rectificative pour 2019, portant essentiellement sur la charge de la dette, contrairement aux deux années précédentes (où des ouvertures de crédits, de respectivement +0,45 Md€ en 2018 et +0,27 Md€ en 2017 avaient dû être effectuées). L’exécution a toutefois été inférieure aux crédits votés en LFR. Hors charge de la dette, les annulations représentent 40,3 M€ en CP, soit 12 % par rapport à la LFI, mais toutefois à un niveau moindre qu’en 2018 (-47 M€ de CP) et très inférieur aux années antérieures (-122 M€ de CP en 2017 et -225 M€ en 2016).
 
@@ -221,10 +217,8 @@ Une ouverture de crédits de 2,5 M€ a eu lieu en LFR pour 2019 afin de complé
 
 La budgétisation initiale du programme 145 – Épargne a été surestimée, même si elle a été ajustée au niveau de l’exécution 2018, soit un niveau inférieur aux années précédentes.
 
-##### Les dépenses 2015-2019 de la mission par titre (CP, en M€)
-
 <!-- tableau id=p012-t315 pages=12 -->
-Les dépenses 2015-2019 de la mission par titre (CP, en M€)
+- **Titre** : Les dépenses 2015-2019 de la mission par titre (CP, en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -262,18 +256,16 @@ Tous les programmes de la mission sont en sous-consommation en 2019, sauf le pro
 
 Les programmes 114, 117, 336 et 338 ne comportent pas d’engagements non soldés au titre des années antérieures.
 
-##### Restes à payer des programmes de la mission
-
 <!-- tableau id=p014-t277 pages=14 -->
-Restes à payer des programmes de la mission
+- **Titre** : Restes à payer des programmes de la mission
 
 | En M€ | Restes à payer au 31/12/2018 | Restes à payer au 31/12/2019 |
 | --- | --- | --- |
 | P.145 - Épargne | 0 | 0,55 |
 | P.344 – Fonds de soutien emprunts à risques | 2 064 | 1 887 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor et Direction générale des finances publiques
+- **Source** : Direction générale du Trésor et Direction générale des finances publiques
+<!-- /tableau -->
 
 À la création du programme 344 relatif au fonds de soutien aux collectivités locales ayant souscrit des emprunts à risque, la totalité des 3 Md€ d’autorisations d’engagement ont été engagées. Elles sont couvertes en crédits de paiement chaque année par les versements correspondant aux échéanciers des conventions signées avec les collectivités. Les paiements doivent s’étaler jusqu’en 2028.
 
@@ -314,7 +306,7 @@ Les conditions d’octroi de la garantie de l’État sont fixées par l’artic
 ###### 2.1.1.1 L’évolution des encours de garanties octroyées par l’État
 
 <!-- tableau id=p016-t418 pages=16 -->
-L’encours sur lequel portent les garanties de l’État s’élevait, à fin 2019, à 761 Md€4 répartis entre :
+- **Titre** : L’encours sur lequel portent les garanties de l’État s’élevait, à fin 2019, à 761 Md€4 répartis entre :
 
 | Catégories d’engagements | Exemples | 31/12/2018 (en Md€) | 31/12/2019 (en Md€) |
 | --- | --- | --- | --- |
@@ -322,9 +314,9 @@ L’encours sur lequel portent les garanties de l’État s’élevait, à fin 2
 | Garanties liées à des missions d’intérêt général | BPIFrance Assurance export, livrets d’épargne, Natixis… | 519 | 520 |
 | Garanties de passif | SNPE, CNIEG, CNP | 37 | 38 |
 | Total |  | 767 | 763 |
-<!-- /tableau -->
 
-Source : Compte général de l’État 2019
+- **Source** : Compte général de l’État 2019
+<!-- /tableau -->
 
 [^3]: 3 En contrepartie des garanties et des assurances qu’il accorde l’État perçoit par ailleurs des recettes qui se sont élevées à 1,48 Md€ (lignes 2602 à 2604 du budget général évaluées à 1,24 Md€ en LFI 2019 complétés par 239,8 M€ en LFR 2019). 4 Source : CGE 2019 (périmètre dette garantie + garanties liées à des missions d’intérêt général + garanties de passif). Au-delà des engagements hors bilan retracés ci-dessus, une partie des encours fait désormais l’objet de provisions inscrites au bilan (1,9 Md€ en 2019, 3,5 Md€ en 2018, 3,2 Md€ en 2017). De même, les promesses de garantie sont retracées dans un autre agrégat (7,7 Md€ en 2019, 6,6 Md€ en 2018, 5,2 Md€ en 2017). 5 La dette garantie englobe, à hauteur de 21,9 Md€ au 31/12/2019, les engagements de sociétés françaises, entreprises nationales, collectivités, établissements publics, organismes bancaires qui bénéficient de la garantie de l’État c’est-à-dire ceux pour lesquels l’État s’est engagé, dans l’hypothèse d’une éventuelle défaillance du débiteur véritable, à effectuer lui-même le règlement
 
@@ -367,10 +359,8 @@ Du point de vue budgétaire, les dépenses du programme 114 concernent principal
 <!-- p. 19 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 19 -->
 
-##### Encours des procédures publiques de soutien au commerce extérieur
-
 <!-- tableau id=p019-t206 pages=19 -->
-Encours des procédures publiques de soutien au commerce extérieur
+- **Titre** : Encours des procédures publiques de soutien au commerce extérieur
 
 | Encours en M€ au 31/12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,9 +374,9 @@ Encours des procédures publiques de soutien au commerce extérieur
 | Encours garanti au titre du soutien au financement de la construction navale | 38 | 1 282 | 1 877 | 1 858 | 1 874 | 1 416 | 1 656 |
 | Encours en garantie du taux d’intérêt (Natixis) | 9 538 | 10 270 | 11 300 | 11 490 | 10 587 | 12 037 | 12 626 |
 | Total | 73 938,8 | 79 767 | 92 666 | 86 079 | 85 861 | 75 036 | 69 498 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 L’activité de gestion des garanties publiques pour le commerce extérieur a été transférée de la Coface à Bpifrance Assurance Export en 2017. Les différences de chiffrages entre 2018 et 2017 et entre 2018 et 2019 pour les encours concernant l’assurance-crédit, la garantie des investissement, l’assurance-prospection et le risque-exportateur résultent des ajustements effectués conjointement par le producteur des comptes et Bpifrance AE respectivement dans le cadre des travaux d’évaluation réalisés en 2019 (préparation du CGE 2018) et en 2020 (préparation CGE 2019). Ces travaux ont permis d’améliorer la fiabilité du montant des engagements hors bilan de l’État au 31/12/2018, même si des incertitudes sur leur montant exact subsistent.
 
@@ -433,10 +423,8 @@ Depuis 2013, l’exécution du programme s’est établie dans les conditions su
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-##### Exécution du programme 114 par action
-
 <!-- tableau id=p022-t194 pages=22 -->
-Exécution du programme 114 par action
+- **Titre** : Exécution du programme 114 par action
 
 | En AE=CP en M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -446,9 +434,9 @@ Exécution du programme 114 par action
 | 04. Développement international de l’économie française | 106,8 | 109,6 | 125,3 | 97,5 | 0 | 18,2 | 28,4 |
 | 05. Autres garanties | 0,1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Programme 114 | 114,5 | 120,4 | 145,5 | 121,6 | 35,0 | 44,6 | 76,7 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 La provision forfaitaire de 0,9 M€ prévue en LFI 2019 pour l’action 01 - Agriculture et environnement n’a pas été consommée.
 
@@ -458,18 +446,16 @@ La dépense s’était ponctuellement réduite en 2018 (25 M€), du fait de dys
 
 En 2019, la dépense de 47 M€ est inférieure à la dotation prévue en LFI (53 M€), mais son niveau est plus élevé que ces dernières années (32,2 M€ en 2017 et 22,6 M€ en 2016). Ce dynamisme s’explique en partie par le rattrapage des retards 2018, mais révèle aussi une sinistralité plus importante sur les prêts des générations récentes.
 
-##### Sinistres sur les prêts garantis dans le cadre du FGAS
-
 <!-- tableau id=p022-t594 pages=22 -->
-Sinistres sur les prêts garantis dans le cadre du FGAS
+- **Titre** : Sinistres sur les prêts garantis dans le cadre du FGAS
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 1er sem. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Déclarés | 326 | 342 | 406 | 1 018 | 1 222 | 1 566 | 1 093 | 948 |
 | Indemnisés | 295 | 343 | 482 | 953 | 1 201 | 1 548 | 1 072 | 870 |
-<!-- /tableau -->
 
-Source : PLF pour 2020
+- **Source** : PLF pour 2020
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 23 -->
@@ -480,10 +466,8 @@ L’action 04 - Développement international de l’économie française, qui re
 
 Ceux-ci ont cependant été très inférieurs à ce qui était prévu en LFI (69,5 M€ dont 43,5 M€ pour l’assurance-prospection, 1 M€ pour la garantie de change et 25 M€ pour le risque exportateur).
 
-##### Exécution de l’action 04 du programme 114
-
 <!-- tableau id=p023-t364 pages=23 -->
-Exécution de l’action 04 du programme 114
+- **Titre** : Exécution de l’action 04 du programme 114
 
 | AE-CP / exécution M€ au 31.12 | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,9 +478,9 @@ Exécution de l’action 04 du programme 114
 | 04.05 | Garantie de taux Natixis | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 04.06 | Garantie du risque exportateur | 9,9 | 0 | 5 | 10,5 | 0 | 0 | 1,9 |
 |  | Total | 106,8 | 109,6 | 125,3 | 97,5 | 0 | 18,2 | 28,4 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 [^22]: 22 Conformément à l’article 98 de la loi de finances rectificative n° 2010-1658 du 29 décembre 2010, l’État a accordé une garantie à la SNPE dans le cadre de la cession de SME à Safran. Cette garantie couvre dans la limite d’un plafond de 216 M€ les risques environnementaux attachés aux sites transférés par SNPE, en parallèle d’une garantie similaire accordée par SNPE à Safran. 23 La procédure d’assurance-crédit est quant à elle généralement bénéficiaire et donne lieu à un reversement au budget général au travers d’une recette non fiscale. Cette recette est étudiée dans la note d’exécution budgétaire consacrée au compte de commerce de « Soutien financier au commerce extérieur ». 24 En 2019, le budget général a prélevé 678 M€ sur les excédents globaux du compte de commerce.
 
@@ -505,19 +489,17 @@ Source : Direction générale du Trésor
 
 Les dépenses budgétaires concernant l’assurance-prospection sont en hausse par rapport à 2018. Une réforme de l’assurance-prospection25, effective depuis mai 2018 sur l’ensemble du territoire, a en effet permis de relancer ce produit en recul constant depuis 2014, tant en nombre de dossiers que de budget accordé. L’impact budgétaire de ce succès est visible dès 2019. Pour l’avenir, il existe un réel risque de hausse de cette dépense budgétaire puisque le nouveau dispositif génère une dépense immédiate et certaine et que la simplification de cette offre va très probablement conduire à une hausse de l’effet volume.
 
-##### Budget d’assurance-prospection depuis 2013 et effet de la réforme de 2018
-
 <!-- tableau id=p024-t317 pages=24 -->
-Budget d’assurance-prospection depuis 2013 et effet de la réforme de 2018
+- **Titre** : Budget d’assurance-prospection depuis 2013 et effet de la réforme de 2018
 
 | En M€ au 31/12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Budget accordé en assurance-prospection | 224 | 271 | 235 | 196 | 169 | 239 | 329 |
 | dont assurance-prospection premiers pas | 56 | 47 | 31,2 | 26 | 23 | 13 | 8 |
 | dont nouvelle assurance-prospection |  |  |  |  |  | 103 | 260 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 La provision forfaitaire de 0,9 M€ prévue en LFI 2019 pour l’action 05 - Autres garanties26 n’a pas été consommée.
 
@@ -551,10 +533,8 @@ Les crédits du programme 117 - Charge de la dette et trésorerie de l’État v
 
 En 2019, la charge de la dette et de la trésorerie de l’État a atteint 40,3 Md€ avant opérations de swaps, soit 1,8 Md€ en dessous de la prévision de la loi de finances initiale. Ces moindres dépenses proviennent de taux d’intérêt de court terme et d’une inflation inférieurs aux hypothèses retenues en LFI pour 2019.
 
-##### Aperçu général de l’exécution 2019 du programme 117 (AE=CP) en M€
-
 <!-- tableau id=p026-t400 pages=26 -->
-Aperçu général de l’exécution 2019 du programme 117 (AE=CP) en M€
+- **Titre** : Aperçu général de l’exécution 2019 du programme 117 (AE=CP) en M€
 
 |  | PGM 117 | Action › n° 01 › Dette | Action › n° 03 › Trésorerie de l’État |
 | --- | --- | --- | --- |
@@ -562,9 +542,9 @@ Aperçu général de l’exécution 2019 du programme 117 (AE=CP) en M€
 | Crédits annulés | - | - | - |
 | › LFR pour 2019 | 1 640 |  |  |
 | › Dépenses exécutées | 40 256 | 39 095 | 1 169 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 La charge de la dette a fait l’objet d’une annulation de 1,64 Md€ (en AE et CP) de crédits hors titre 2 dans la loi de finances rectificative pour 2019.
 
@@ -585,19 +565,17 @@ Le programme comporte des dépenses d’intervention (titre 6) et, dans une moin
 
 La dépense budgétaire est en baisse depuis 201028. L’exécution s’établit comme suit :
 
-##### Exécution du programme 145
-
 <!-- tableau id=p027-t552 pages=27 -->
-Exécution du programme 145
+- **Titre** : Exécution du programme 145
 
 | Exécution en M€ en AE=CP | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 - Épargne logement | 572,8 | 382,8 | 251,3 | 121,4 | 95,7 | 100,0 | 72,3 |
 | 02 - Instruments de financement du logement | 3,1 | 2,6 | 2,2 | 1,7 | 1,3 | 1,0 | 0,5 |
 | Programme 145 | 575,9 | 385,4 | 253,5 | 123,1 | 97,1 | 101,0 | 72,9 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 [^28]: 28 En 2010, la dépense budgétaire s’élevait à 1,3 Md€ sur le programme. Elle a constamment diminué depuis.
 
@@ -734,10 +712,8 @@ L’existence de ce programme budgétaire permet de rappeler que cette crise a t
 
 Les dépenses du programme sont principalement des dépenses d’intervention et marginalement des dépenses de fonctionnement. L’exécution budgétaire du programme 344 depuis sa création se présente comme suit :
 
-##### Crédits disponibles et exécution budgétaire du fonds de 2014 à 2019 (en M€)
-
 <!-- tableau id=p034-t276 pages=34 -->
-Crédits disponibles et exécution budgétaire du fonds de 2014 à 2019 (en M€)
+- **Titre** : Crédits disponibles et exécution budgétaire du fonds de 2014 à 2019 (en M€)
 
 | Années | Titre 6 dépenses d'intervention › AE | Titre 6 dépenses d'intervention › CP | Titre 3 fonctionnement › AE | Titre 3 fonctionnement › CP | Total programme › AE | Total programme › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -784,9 +760,9 @@ Crédits disponibles et exécution budgétaire du fonds de 2014 à 2019 (en M€
 | Exécution 2019 | 12 | 177 | 0,03 | 0,05 | 12 | 178 |
 | Exécution Chorus | - | 177 | - | 0,05 | - | 178 |
 | Reports 2019 vers 2020 | - | - | - | - | - | 0,006 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 35 -->
@@ -839,7 +815,7 @@ Les crédits versés à l’ASP pour le paiement des aides aux collectivités on
 L’Agence des services de paiement disposait d’un reliquat de trésorerie de 7 M€ au 1er janvier 2019. Deux versements ont été réalisés par l’État au bénéfice de l’Agence en cours d’année pour un montant total de 177,5 M€, aux mois de mars (80 M€) et octobre (97,5 M€).
 
 <!-- tableau id=p036-t555 pages=36 -->
-Au final, l’ASP a versé 182,2 M€ d’aides en 2019 et disposait de 2,2 M€ de solde de trésorerie en fin d’année.
+- **Titre** : Au final, l’ASP a versé 182,2 M€ d’aides en 2019 et disposait de 2,2 M€ de solde de trésorerie en fin d’année.
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -848,9 +824,9 @@ Au final, l’ASP a versé 182,2 M€ d’aides en 2019 et disposait de 2,2 M€
 | Ressources disponibles pour l’année | 43,5 | 73,4 | 223,0 | 186,2 | 201,7 | 184,5 |
 | Décaissements de l’année | 0 | 47,9 | 210,8 | 174,3 | 194,8 | 182,2 |
 | Solde de trésorerie au 31/12 | 43,5 | 25,4 | 12,2 | 11,9 | 7,0 | 2,2 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les montants et l’échéancier des versements à l’ASP ont permis à l’Agence de disposer de la trésorerie nécessaire aux versements prévus dans les conventions signées avec les collectivités locales.
 
@@ -888,19 +864,17 @@ Toutefois, deux récents arrêts favorables aux collectivités territoriales, ne
 
 Afin de prévenir et dissuader les comportements de risques excessifs des banques, modifier les comportements et compenser les coûts d’un éventuel sauvetage bancaire, a été mise en place une taxe de risque systémique (article 235 ter ZE du code général des impôts) applicable initialement à 16 établissements bancaires et due de 2011 à 2018, à laquelle s’est ajoutée une taxe additionnelle.
 
-##### Rendement de la taxe de risque systémique et de la taxe additionnelle sur la période 2011-2020 (en M€)
-
 <!-- tableau id=p038-t512 pages=38 -->
-Rendement de la taxe de risque systémique et de la taxe additionnelle sur la période 2011-2020 (en M€)
+- **Titre** : Rendement de la taxe de risque systémique et de la taxe additionnelle sur la période 2011-2020 (en M€)
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total cumulé 2011-2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe de risque systémique | 254 | 514 |  |  |  |  |  |  |  |  |  |
 | sur les banques |  |  | 900 | 1 000 | 600 | 500 | 408 | 258 | 0 | 0 | 4 984 |
 | Taxe additionnelle |  | 550 |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Lors de la mise en place du fonds de soutien aux collectivités territoriales ayant contracté des « emprunts toxiques » par la LFI pour 2014, il a aussi été décidé que celui-ci serait financé pour moitié par le secteur bancaire. Le fonds devait être initialement doté de 1,5 Md€, montant qui a été porté à 3 Md€ pour faire face aux problèmes générés par la partie des emprunts souscrits en devises et adossés au taux de change entre le franc suisse et l’euro, due jusqu’en 2018. Une taxe destinée au financement du fonds de soutien a ainsi été mise en place par l’article 26 de la LFR pour 2014 et mise en œuvre à partir du 1er janvier 2015. Sont redevables de cette taxe les banques relevant de la compétence de l’Autorité de contrôle prudentiel et de résolution soumises à des exigences minimales de fonds propres supérieures à 500 M€.
 
@@ -909,17 +883,15 @@ Lors de la mise en place du fonds de soutien aux collectivités territoriales ay
 <!-- p. 39 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 39 -->
 
-##### Rendement de la taxe destinée au financement du fonds de soutien sur la période 2011-2020 (en M€)
-
 <!-- tableau id=p039-t317 pages=39 -->
-Rendement de la taxe destinée au financement du fonds de soutien sur la période 2011-2020 (en M€)
+- **Titre** : Rendement de la taxe destinée au financement du fonds de soutien sur la période 2011-2020 (en M€)
 
 | Année | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total cumulé 2015-2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe destinée au financement du fonds de soutien aux collectivités territoriales ayant contracté des "emprunts toxiques" | 34 | 129 | 118 | 117 | 123 | 127 | 648 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Ces taxes visent à responsabiliser et sensibiliser le secteur bancaire suite à cette crise, en complément de l’obligation du respect des règles instituées par la loi du 26 juillet 2013 qui encadre strictement les conditions de souscription d’emprunts « à structures » pour les collectivités. Leur rendement effectif devrait être une préoccupation et celui-ci devrait être valorisé dans les éléments de contexte présentés en PAP.
 
@@ -972,10 +944,8 @@ La répartition par grandes finalités de ces dépenses fiscales montre la prior
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-##### Dépenses fiscales rattachées au programme – Épargne présentée par regroupements thématiques (au périmètre 2019)
-
 <!-- tableau id=p044-t206 pages=44 -->
-Dépenses fiscales rattachées au programme – Épargne présentée par regroupements thématiques (au périmètre 2019)
+- **Titre** : Dépenses fiscales rattachées au programme – Épargne présentée par regroupements thématiques (au périmètre 2019)
 
 | en M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -986,9 +956,9 @@ Dépenses fiscales rattachées au programme – Épargne présentée par regroup
 | SPPICAV | 3 | 11 | 25 | 40 | 40 | 47 | 370 | 480 | 480 | 650 | 650 |
 | Autres | 50 | 54 | 73 | 67 | 99 | 117 | 125 | 149 | 123 | 119 | 119 |
 | Total | 4 283 | 3 930 | 3 913 | 4 981 | 5 380 | 5 775 | 5 639 | 5 588 | 5 543 | 6 116 | 5 225 |
-<!-- /tableau -->
 
-Sources : Cour des comptes avec données PLF - Tome II - Voies et moyens
+- **Source** : Cour des comptes avec données PLF - Tome II - Voies et moyens
+<!-- /tableau -->
 
 Les dépenses fiscales liées à l’épargne salariale ont progressé de 37 % depuis 2013. Elles représentent 42 % des dépenses fiscales rattachées au programme – Épargne en 2019.
 
@@ -1034,10 +1004,8 @@ Les dépenses fiscales, dont le périmètre a très peu évolué, ont fortement 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-#### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p048-t233 pages=48 -->
-Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 |  | Nom de la publication | Date | Lien internet |
 | --- | --- | --- | --- |
@@ -1049,10 +1017,8 @@ Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien a
 
 MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 49
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p049-t203 pages=49 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -1062,7 +1028,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 50 -->
 
 <!-- tableau id=p050-t179 pages=50 -->
-50 COUR DES COMPTES
+- **Titre** : 50 COUR DES COMPTES
 
 |  |  |
 | --- | --- |
@@ -1080,10 +1046,8 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 
 #### Annexe n° 3 : Principaux indicateurs liés à la garantie des taux d’intérêt
 
-##### Résultat technique et solde du compte de l’État auprès de Natixis
-
 <!-- tableau id=p051-t272 pages=51 -->
-Résultat technique et solde du compte de l’État auprès de Natixis
+- **Titre** : Résultat technique et solde du compte de l’État auprès de Natixis
 
 | M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1092,29 +1056,25 @@ Résultat technique et solde du compte de l’État auprès de Natixis
 | Prélèvement budgétaire sur le compte de l’État auprès de Natixis (c) | 61,0 | 60 | 60 | 45 | 40 | 0* | 87 |
 | Flux de trésorerie sur le compte de l’État auprès de Natixis (a) + (b) – (c) | 58,0 | 37,2 | 38,5 | 68,9 | 17,1 | 66,1 | 47,7 |
 | Solde de trésorerie du compte de l’État auprès de Natixis au 31.12 | 603,0 | 641,1 | 679,6 | 748,6 | 765,7 | 835,8 | 849,3 |
+
+- **Source** : DGT (* le prélèvement a été effectué le 10 janvier 2019 pour un montant de 35 M€)
 <!-- /tableau -->
 
-Source : DGT (* le prélèvement a été effectué le 10 janvier 2019 pour un montant de 35 M€)
-
-##### Rémunération de Natixis (en M€)
-
 <!-- tableau id=p051-t499 pages=51 -->
-Rémunération de Natixis (en M€)
+- **Titre** : Rémunération de Natixis (en M€)
 
 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 7 | 6,8 | 6,5 | 6,9 | 5,1 | 5,0 | 5,0 |
-<!-- /tableau -->
 
-Source : DGT
+- **Source** : DGT
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-#### Annexe n° 4 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
-
 <!-- tableau id=p052-t216 pages=52 -->
-Annexe n° 4 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
+- **Titre** : Annexe n° 4 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
 
 | Indicateur | + | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Prévision ou cible 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1142,10 +1102,8 @@ Annexe n° 4 : Indicateurs de performance du programme 114 « Appels en garantie
 <!-- p. 53 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 53 -->
 
-#### Annexe n° 5 : Indicateurs de performance du programme 145 -Épargne
-
 <!-- tableau id=p053-t232 pages=53 -->
-Annexe n° 5 : Indicateurs de performance du programme 145 -Épargne
+- **Titre** : Annexe n° 5 : Indicateurs de performance du programme 145 -Épargne
 
 | Indicateur | + | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Cible 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1165,10 +1123,8 @@ Annexe n° 5 : Indicateurs de performance du programme 145 -Épargne
 
 #### « Fonds de soutien relatif aux prêts et contrats financiers structurés à risque »
 
-##### Typologie des collectivités ayant sollicité et bénéficiant du dispositif
-
 <!-- tableau id=p054-t250 pages=54 -->
-Typologie des collectivités ayant sollicité et bénéficiant du dispositif
+- **Titre** : Typologie des collectivités ayant sollicité et bénéficiant du dispositif
 
 |  | Nombre de collectivités ayant sollicité le dispositif | Encours de prêts concernés (en M€) | Nombre de collectivités bénéficiant in fine du dispositif | Encours de prêts concernés (CRD de référence établi en 2015) (en M€) |
 | --- | --- | --- | --- | --- |
@@ -1178,14 +1134,12 @@ Typologie des collectivités ayant sollicité et bénéficiant du dispositif
 | Régions | 6 | 243 | 2 | 102 |
 | Autres | 205 | 1 983 | 176 | 1 826 |
 | Total | 677 | 6 337 | 581 | 5 634 |
+
+- **Source** : DGFiP
 <!-- /tableau -->
 
-Source : DGFiP
-
-##### Les dix plus gros montants plafonds d’aide notifiés par prêts
-
 <!-- tableau id=p054-t459 pages=54 -->
-Les dix plus gros montants plafonds d’aide notifiés par prêts
+- **Titre** : Les dix plus gros montants plafonds d’aide notifiés par prêts
 
 | Déposant | Plafond d'aide Notifié en M€ | AE engagées | Paiements 2016 | Paiements 2017 | Paiements 2018 | Paiements 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1199,17 +1153,15 @@ Les dix plus gros montants plafonds d’aide notifiés par prêts
 | Synd. Point Fort | 33,9 | 33,9 | 4,8 | 2,4 | 2,4 | 2,4 |
 | ACM - Office public de l'Habitat | 32,2 | 31,2 | 2,4 | 2,4 | 2,4 | 2,4 |
 | CA Perpignan Méditerranée | 39,4 | 27,2 | 0 | 0 | 4,5 | 2,3 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 55 -->
 
-##### Type d’aides obtenus et versement au 31/12/2019
-
 <!-- tableau id=p055-t194 pages=55 -->
-Type d’aides obtenus et versement au 31/12/2019
+- **Titre** : Type d’aides obtenus et versement au 31/12/2019
 
 | (en M€) | Aide versée en une fois › Encours des prêts faisant l’objet d’une aide en une fois | Aide versée en une fois › Montant des aides versées en une seule fois | Aide à annuité constante (remboursement anticipé total) › Encours des prêts faisant l’objet d’une aide à annuité constante | Aide à annuité constante (remboursement anticipé total) › Montant plafond de l’aide à annuité constante | Aide à annuité constante (remboursement anticipé total) › Montant définitif de l’aide à annuité constante | Aide à annuité constante (remboursement anticipé total) › Montant des aides déjà versées sous forme d’annuités constantes 47 | Aide via la procédure dérogatoire › Encours des prêts faisant l’objet d’une aide en dérogatoi-re | Aide via la procédure dérogatoire › Montant plafond de l’aide en déro-gatoire | Aide via la procédure dérogatoire › Montant des aides déjà versées pour les déro-gatoires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1219,8 +1171,8 @@ Type d’aides obtenus et versement au 31/12/2019
 | Région | 0 | 0 | 102 | 117 | 112 | 34,45 | 0 | 0 | 0 |
 | Autres | 3 | 7,5 | 1475 | 817 | 769 | 242,67 | 342 | 86 | 0 |
 | Total | 105 | 47,9 | 4907 | 2458 | 2355 | 757,43 | 604 | 129 | 1,59 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 [^47]: 47 Somme des flux actualisés au taux zéro. Sont également pris en compte les soldes d’aides versés au titre du dispositif de versement anticipé en une fois des aides de petits montants.

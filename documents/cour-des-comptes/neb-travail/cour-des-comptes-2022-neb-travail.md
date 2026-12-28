@@ -243,10 +243,8 @@ La LFI 2022 prévoit une hausse de 1,1 Md€ en CP par rapport à la LFI 2021, p
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 1 : la programmation initiale des crédits (CP en M€)
-
 <!-- tableau id=p016-t158 pages=16 -->
-Tableau n° 1 :  la programmation initiale des crédits (CP en M€)
+- **Titre** : Tableau n° 1 :  la programmation initiale des crédits (CP en M€)
 
 | en CP, en M€ | LFI 2021 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles › Dépenses exceptionnelles | Mesures nouvelles › Nouvelles dépenses pérennes | LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -277,9 +275,9 @@ Tableau n° 1 :  la programmation initiale des crédits (CP en M€)
 | programme 155 (hors T2) | 70,10 | -2,72 | -7,92 | 19,40 |  | 86,00 |
 | Total mission | 13 542,58 | -192,82 | 463,02 | 125,19 | 699,60 | 14 643,16 |
 | Total mission hors CAS | 13 378,38 | -193,36 | 466,66 | 125,19 | 699,60 | 14 482,06 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les mesures de périmètre et de transfert au sens classique sont plus significatives cette année ; elles comprennent notamment :
 
@@ -527,10 +525,8 @@ Source : Cour des comptes d’après données budgétaires
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 2 : les principaux éléments de la gestion
-
 <!-- tableau id=p028-t129 pages=28 -->
-Tableau n° 2 :  les principaux éléments de la gestion
+- **Titre** : Tableau n° 2 :  les principaux éléments de la gestion
 
 | En M€ LFI | Programme AE 8 109,37 | 102 CP 7 809,65 | Programme AE 6 964,66 | 103 CP 6 084,92 | Programme AE 57,40 | 111 CP 92,43 | Programme AE 661,67 | 155 CP 656,14 | Total AE 15 793,10 | Mission CP 14 643,14 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -552,9 +548,9 @@ Tableau n° 2 :  les principaux éléments de la gestion
 | › Annulations (d) | -273,00 | -524,00 | 0,00 | 0,00 | -5,41 | -6,96 | -5,00 | -5,00 | -283,41 | -535,96 |
 | Crédits disponibles | 7 695,46 | 7 342,59 | 17 433,30 | 15 060,15 | 54,78 | 88,03 | 688,48 | 697,19 | 25 872,02 | 23 187,96 |
 | Crédits consommés | 7 473,13 | 7 239,32 | 16 655,04 | 12 801,64 | 39,06 | 76,88 | 665,36 | 667,75 | 24 832,60 | 20 785,59 |
-<!-- /tableau -->
 
-Note : les crédits consommés sont présentés retraités des retraits d’engagements budgétaires (REJB) à hauteur de 520,6 M€. Source : Cour des comptes d’après les documents budgétaires et les réponses aux questionnaires adressés aux administrations.
+- **Note** : les crédits consommés sont présentés retraités des retraits d’engagements budgétaires (REJB) à hauteur de 520,6 M€. Source : Cour des comptes d’après les documents budgétaires et les réponses aux questionnaires adressés aux administrations.
+<!-- /tableau -->
 
 #### B - Des reports, transferts et produits très élevés, associés à la relance et au plan d’investissement dans les compétences
 
@@ -705,10 +701,8 @@ Sur le programme 103, la réserve (241 M€ en CP) a été dégelée et mobilis�
 
 En définitive, les annulations effectives ont dépassé la mise en réserve initiale de 534 M€, 708 M€ ayant fait l’objet d’une annulation ou d’un dégel en gestion à fin d’annulation.
 
-###### Graphique n° 3 : utilisation de la réserve de précaution
-
 <!-- tableau id=p035-t245 pages=35 -->
-Graphique n° 3 :  utilisation de la réserve de précaution
+- **Titre** : Graphique n° 3 :  utilisation de la réserve de précaution
 
 |  |  |
 | --- | --- |
@@ -947,10 +941,8 @@ Près de 2 Md€ ont vocation à être reportés de 2022 sur 2023 (aide exceptio
 
 Pour l’ASP seule, ces avances se montent à 1 Md€, un niveau susceptible d’interroger le niveau d’exécution effectif de la mission.
 
-###### Tableau n° 3 : évolution de la trésorerie des opérateurs de la mission Travail et emploi
-
 <!-- tableau id=p042-t171 pages=42 -->
-Tableau n° 3 : évolution de la trésorerie des opérateurs de la mission Travail et emploi
+- **Titre** : Tableau n° 3 : évolution de la trésorerie des opérateurs de la mission Travail et emploi
 
 | En M€ › Pôle emploi33 (trésorerie hors compte Unédic) | Trésorerie au 31/12/2021 › 1 502 (385) | Trésorerie au 31/12/2022 › 601 (435) | Moindre versement fin 2022 › 252* |
 | --- | --- | --- | --- |
@@ -977,10 +969,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 mesures jeunes ou IAE, et au maintien de lignes abondant des dispositifs éteints (emploi d’avenir).
 
-###### Tableau n° 4 : évolution de la trésorerie disponible de l’ASP au 31 décembre, pour les politiques du travail et de l’emploi (en M€)
-
 <!-- tableau id=p043-t181 pages=43 -->
-Tableau n° 4 :  évolution de la trésorerie disponible de l’ASP au 31 décembre, pour les politiques du travail et de l’emploi (en M€)
+- **Titre** : Tableau n° 4 :  évolution de la trésorerie disponible de l’ASP au 31 décembre, pour les politiques du travail et de l’emploi (en M€)
 
 | Mission | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -988,9 +978,9 @@ Tableau n° 4 :  évolution de la trésorerie disponible de l’ASP au 31 décem
 | Plan d’urgence |  |  |  | 2 708 | 210 | 2 |
 | Plan de relance (BOP MTEI) |  |  |  |  | 1 308 | 801 |
 | Total | 127 | 376 | 458 | 1 682 | 2 074 | 1 803 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données transmises par les administrations
+- **Source** : Cour des comptes, d’après données transmises par les administrations
+<!-- /tableau -->
 
 La DGEFP a indiqué poursuivre à la fois des travaux techniques sur le rythme de décaissements des aides et sur l’évolution des modalités de facturation de ses principaux opérateurs (dont Pôle emploi et l’ASP), dans le cadre de la renégociation des conventions, ce que la Cour ne peut qu’encourager fortement. Elle maintient sa recommandation au titre de l’année 2022, dans l’attente de la mise en œuvre des évolutions annoncées en 2023.
 
@@ -1167,18 +1157,16 @@ Le volet du PIC en faveur des entreprises adaptées est prolongé jusqu'au 31 d�
 
 La loi de finances pour 2022 visait, d’après le responsable de programme, un retour à une « enveloppe socle » de 100 000 parcours emploi compétences (PEC) assortie d’un retour à un taux normal de prise en charge par l’État (50 % pour la métropole et 60 % pour l’Outre-mer)41, mais conservait une enveloppe supplémentaire de 50 000 contrats initiative emploi (CIE) Jeunes au taux de prise en charge de 47 %. Ce volume total est plus proche de celui voté en LFI 2021 hors PEC jeunes ou d’une variation un peu modérée de l’exécution 2021, plutôt que d’un retour aux pratiques ayant prévalu en 2019-2020 (avec des volumes d’entrées en contrat inférieurs à 100 000, quasiment uniquement en PEC). Il faut remonter à 2018 pour identifier un réalisé qui s’approche du socle proposé (131 000 entrées tous types de contrats).
 
-###### Tableau n° 5 : volumes d’entrées en contrats aidés et coûts comparés 2021 et 2022
-
 <!-- tableau id=p050-t305 pages=50 -->
-Tableau n° 5 :  volumes d’entrées en contrats aidés et coûts comparés 2021 et 2022
+- **Titre** : Tableau n° 5 :  volumes d’entrées en contrats aidés et coûts comparés 2021 et 2022
 
 |  | Nombre de contrats notifiés | Nombre de contrats réalisés | Crédits disponibles avant la fin de gestion (en M€)42 | Exécution (en M€) |
 | --- | --- | --- | --- | --- |
 | 2022 | 67 632 PEC 47 704 CIE Jeunes | 77 414 PEC 50 717 CIE | 789 | 860 |
 | 2021 | 150 986 PEC43 46 580 CIE Jeunes | 104 921 PEC 73 757 CIE jeunes | 636 | 530 |
-<!-- /tableau -->
 
-Source : Cour des comptes ; données issues des circulaires FIE (notifications) et Dares, Poem (cumul annuel des entrées en contrats y compris reconduction)
+- **Source** : Cour des comptes ; données issues des circulaires FIE (notifications) et Dares, Poem (cumul annuel des entrées en contrats y compris reconduction)
+<!-- /tableau -->
 
 Les dépenses au titre des contrats aidés s’établissent à + 73 % par rapport à la LFI (+ 21 % de sur-exécution hors crédits de relance et, pour le reste, sous l’effet des reports de crédits « relance » 2021 et des transferts 2022 du programme 364) et à + 62 % par rapport à l’exécution 2021. La dynamique des contrats aidés n’avait pas été anticipée et malgré des mesures de régulation44 a peiné à être maîtrisée en 2022, même si les reports 2021 (150 M€) et les sous-exécutions du programme 102 ont donné des marges de manœuvre au responsable de programme. Comme en 2021, les préfets ont été autorisés à réaliser une fongibilité entre les supports CIE et PEC.
 
@@ -1229,10 +1217,8 @@ Depuis 2020, l’accroissement du nombre de postes devait être facilité par de
 
 POINTS D’ATTENTION PAR PROGRAMME
 
-###### Tableau n° 6 : évolution entre 2017 et 2022 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
-
 <!-- tableau id=p053-t139 pages=53 -->
-Tableau n° 6 :  évolution entre 2017 et 2022 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
+- **Titre** : Tableau n° 6 :  évolution entre 2017 et 2022 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
 
 |  | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022 › LFI | 2022 › réalisé* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1258,7 +1244,7 @@ Tableau n° 6 :  évolution entre 2017 et 2022 des réalisations en matière d�
 | ETP conventionnés | 69 672 | 70 319 | 74 718 | 77 881 | 89 093 | 98 530 | 93 908 |
 | ETP réalisés | 67 108 | 68 691 | 70 970 | 63 206 | 79 430 |  | 75 431 |
 
-* Les données pour l’année 2022 correspondent aux données arrêtées en février 2023 ; aussi, les ETP conventionnés et réalisés ne sont pas cohérents avec les totaux présentés en sous-partie qui ont été arrêtés plus tard dans le cadre du rapport annuel de performance (RAP) 2022. Source : Cour des comptes, d’après données de la DGEFP
+- **Note** : * Les données pour l’année 2022 correspondent aux données arrêtées en février 2023 ; aussi, les ETP conventionnés et réalisés ne sont pas cohérents avec les totaux présentés en sous-partie qui ont été arrêtés plus tard dans le cadre du rapport annuel de performance (RAP) 2022. Source : Cour des comptes, d’après données de la DGEFP
 <!-- /tableau -->
 
 ###### 5 - Une refonte du paysage des mesures en faveur de l’emploi des jeunes, au coût inédit
@@ -1291,10 +1277,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 missions locales étaient légèrement en deçà, ce qui peut simplement illustrer une inégale capacité à recruter des ressources humaines pour assurer l’accompagnement.
 
-###### Tableau n° 7 : entrées dans les dispositifs jeunes comparés en 2021 et 2022
-
 <!-- tableau id=p055-t177 pages=55 -->
-Tableau n° 7 :  entrées dans les dispositifs jeunes comparés en 2021 et 2022
+- **Titre** : Tableau n° 7 :  entrées dans les dispositifs jeunes comparés en 2021 et 2022
 
 |  | 2021 | 2022 |
 | --- | --- | --- |
@@ -1302,9 +1286,9 @@ Tableau n° 7 :  entrées dans les dispositifs jeunes comparés en 2021 et 2022
 | Missions locales | 170 776 | 195 446 |
 | Pôle emploi | 0 | 106 158 |
 | Pacea | 442 577 | 252 055 |
-<!-- /tableau -->
 
-Source : Cour des comptes ; données DGEFP.
+- **Source** : Cour des comptes ; données DGEFP.
+<!-- /tableau -->
 
 À fin 2022, les jeunes accompagnés en CEJ présentent les caractéristiques suivantes :
 
@@ -1325,10 +1309,8 @@ Les mesures jeunes ont la particularité de mêler des financements d’interven
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 8 : évolution des financements de l’État alloués aux missions locales entre 2017 et 2022
-
 <!-- tableau id=p056-t129 pages=56 -->
-Tableau n° 8 : évolution des financements de l’État alloués aux missions locales entre 2017 et 2022
+- **Titre** : Tableau n° 8 : évolution des financements de l’État alloués aux missions locales entre 2017 et 2022
 
 | CP (en M€) | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022 › LFI | 2022 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1347,9 +1329,9 @@ Tableau n° 8 : évolution des financements de l’État alloués aux missions l
 | Fonds d'insertion professionnelle des jeunes (FIPJ) | 1,3 | 0,4 |  | 0,0 | 0,0 | 0,0 | 0,0 |
 | Actions de parrainage | 4,8 | 4,6 | 5,2 | 4,7 | 4,6 | 5,0 | 4,8 |
 | TOTAL | 1 513,2 | 1 134,8 | 990,0 | 837,6 | 1 139,5 | 1 469,7 | 1 350,3 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 #### B - Les autres dépenses
 
@@ -1430,10 +1412,8 @@ l’évolution du dispositif, désormais ouvert sous certaines conditions aux en
 
 Concernant l’exonération Acre, le niveau d’inscription des crédits en LFI a été réévalué suite à la sur-exécution constatée en 2021, mais le montant consommé, bien qu’en baisse par rapport à 2021 (514 M€ contre 554 M€), reste supérieur au montant inscrit en LFI (476 M€). En définitive, l’Acoss indique en mars 2023 que le coût réel serait de 487 M€, très proche de la prévision initiale.
 
-###### Tableau n° 9 : écart entre prévision et exécution des crédits compensant des exonération de cotisations sociales – hors alternance (CP, en M€)
-
 <!-- tableau id=p059-t264 pages=59 -->
-Tableau n° 9 : écart entre prévision et exécution des crédits compensant des exonération de cotisations sociales – hors alternance (CP, en M€)
+- **Titre** : Tableau n° 9 : écart entre prévision et exécution des crédits compensant des exonération de cotisations sociales – hors alternance (CP, en M€)
 
 | Dispositif | 2021 › LFI | 2021 › Exéc. | 2021 › Écart | 2021 › en % | 2022 › LFI | 2022 › Exéc. | 2022 › Écart | 2022 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,9 +1423,9 @@ Tableau n° 9 : écart entre prévision et exécution des crédits compensant de
 | Déduction forfaitaire services à la personne | 410 | 393 | - 17 | - 4 % | 401 | 389 | - 12 | - 3 % |
 | Exonérations territoriales | 126 | 121 | - 5 | - 4 % | 116 | 113 | - 3 | - 3 % |
 | Total | 3 625 | 3 619 | - 6 | 0 % | 3 422 | 3 555 | 133 | 4 % |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Au total, le niveau d’exécution dépasse d’ailleurs de 4 % celui de la LFI, du fait d’un effet cumulé, d’une part, d’une très forte augmentation des CP consommés au titre de l’Acre, et, d’autre part, de prévisions trop basses s’étant traduites par des inscriptions en LFI très en retrait par rapport au réalisé 2021.
 
@@ -1479,10 +1459,8 @@ Dans le cadre du plan de relance, afin de favoriser le recrutement de jeunes iss
 
 POINTS D’ATTENTION PAR PROGRAMME
 
-###### Tableau n° 10 : nombre de demandes d’emplois francs acceptées depuis 2018
-
 <!-- tableau id=p061-t129 pages=61 -->
-Tableau n° 10 :  nombre de demandes d’emplois francs acceptées depuis 2018
+- **Titre** : Tableau n° 10 :  nombre de demandes d’emplois francs acceptées depuis 2018
 
 | Années | Nb de demandes acceptées selon l’adresse de l’employeur | Dont emplois francs + |
 | --- | --- | --- |
@@ -1492,9 +1470,9 @@ Tableau n° 10 :  nombre de demandes d’emplois francs acceptées depuis 2018
 | 2021 | 27 418 | 4 292 |
 | 2022 (S42) | 24 460 | / |
 | Cumul | 95 678 | 5 016 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ###### 4 - Les autres dépenses
 
@@ -1577,10 +1555,8 @@ La mission Travail et emploi a respecté le plafond d’emplois défini en LFI, 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-###### Tableau n° 11 : plafond d’emplois de 2018 à 2022, en ETPT
-
 <!-- tableau id=p064-t158 pages=64 -->
-Tableau n° 11 :  plafond d’emplois de 2018 à 2022, en ETPT
+- **Titre** : Tableau n° 11 :  plafond d’emplois de 2018 à 2022, en ETPT
 
 | en ETPT | 2018 | 2019 | 2020 | 2021 | 2022 | Évolution 2022/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1589,14 +1565,12 @@ Tableau n° 11 :  plafond d’emplois de 2018 à 2022, en ETPT
 | Plafond d'emploi (LFR) | 9 091 | 8 852 | 8 683 | 8 201 | 7 961 | - 240 |
 | Exécution du plafond d'emplois | 8 977 | 8 769 | 8 643 | 8 215 | 7 731 | - 484 |
 | Écart entre plafond et exécution | - 126 | - 96 | - 49 | - 35 | - 165 | - 130 |
+
+- **Source** : DFAS
 <!-- /tableau -->
 
-Source : DFAS
-
-###### Tableau n° 12 : schéma d’emplois de 2018 à 2022, en ETP - effectifs physiques
-
 <!-- tableau id=p064-t330 pages=64 -->
-Tableau n° 12 : schéma d’emplois de 2018 à 2022, en ETP - effectifs physiques
+- **Titre** : Tableau n° 12 : schéma d’emplois de 2018 à 2022, en ETP - effectifs physiques
 
 | Schéma d'emplois en ETP | Exécution 2018 | Exécution 2019 | Exécution 2020 | Exécution 2021 | LFI 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1604,9 +1578,9 @@ Tableau n° 12 : schéma d’emplois de 2018 à 2022, en ETP - effectifs physiqu
 | dont sorties pour retraite | 441 | 469 | 475 | 454 | 495 | 416 |
 | Entrées | 595 | 655 | 630 | 666 | 868 | 986 |
 | Variation des ETP (entrées moins sorties totales) | - 224 | - 185 | - 274 | -319 | 0 | - 78 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Pour la première fois depuis au moins 2016, la part des départs en retraites sur les sorties totales est inférieure à 40 % (39 % en 2022, contre 46 % en 2021, 53 % en 2020, 56 % en 2019). Cette évolution doit être nuancée au regard des évolutions du périmètre du programme, particulièrement concerné par la réforme dite « OTE » et des transferts d’effectifs qu’elle a produits. Surtout, la baisse relative de la part des départs pour retraite est liée à la forte augmentation du nombre de mobilités qui a marqué l’exercice 2022. Ce constat vaut d’ailleurs pour les entrées, en forte augmentation en 2022 par rapport aux années précédentes.
 
@@ -1711,10 +1685,8 @@ Le nombre de dépenses fiscales rattachées à la mission Travail et emploi est 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-###### Tableau n° 14 : dépenses fiscales supprimées
-
 <!-- tableau id=p070-t120 pages=70 -->
-Tableau n° 14 :  dépenses fiscales supprimées
+- **Titre** : Tableau n° 14 :  dépenses fiscales supprimées
 
 | N° de la dépense fiscale | Libellé | Référence légale de la suppression ou du bornage | Impôt | Base légale |
 | --- | --- | --- | --- | --- |
@@ -1722,9 +1694,9 @@ Tableau n° 14 :  dépenses fiscales supprimées
 | › 210311 | Crédit d'impôt apprentissage | Article 27 (loi n° 2018-771) | IR/IS | Articles 244 quater G, 199 ter F, 220 H, 223 O (1 - h) du CGI |
 | 120306 | Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an | 6° du I de l'article 30 (LFI pour 2019) | IR | Article 83 du CGI (3° - 3e alinéa) |
 | 210320 | Crédit d’impôt en faveur de l’intéressement | Périmé par Décret n°2019-559 du 6 juin 2019 - art. 1 | IR et IS | CGI, art. 244 quater T et 199 ter R |
-<!-- /tableau -->
 
-Source : DLF
+- **Source** : DLF
+<!-- /tableau -->
 
 Une autre dépense fiscale, le crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise, a fait l’objet d’un bornage dans le temps, à fin 2024.
 
@@ -1799,15 +1771,15 @@ Leur coût a cru de 8,7 % par rapport à 2021 (9 344 M€) : la hausse de près 
 0,0
 
 <!-- tableau id=p072-t265 pages=72 -->
-P. 155 P. 111 P. 102 P. 103
+- **Titre** : P. 155 P. 111 P. 102 P. 103
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 0,00 | 1,07 | 0,11 | 8,97 |
 | Dépenses budgétaires | 0,67 | 0,08 | 7,24 | 12,80 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données budgétaires
+- **Source** : Cour des comptes d’après données budgétaires
+<!-- /tableau -->
 
 Le montant du crédit d’impôt pour l’emploi d’un salarié à domicile a été sous-estimé lors des deux précédents exercices : lors du PLF 2021, le montant 2021 était estimé à 3,8 Md€, ce qui a été réhaussé à 4,7 Md€ ; lors du PLF 2022, le montant 2022 avait été anticipé à 4,8 Md€ et le montant figurant en PLF 2023 est de 5,7 Md€. Vu l’ampleur de cette exonération, cette seule sous-estimation a conduit à une sous-estimation fin 2021 de 8 % du coût total des dépenses fiscales pour 2022.
 
@@ -1923,10 +1895,8 @@ En 2022, et malgré la baisse continue du chômage, le plafond d’emploi de l�
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### Tableau n° 15 : effectifs prévisionnels de Pôle emploi (2021-2022)
-
 <!-- tableau id=p078-t268 pages=78 -->
-Tableau n° 15 :  effectifs prévisionnels de Pôle emploi (2021-2022)
+- **Titre** : Tableau n° 15 :  effectifs prévisionnels de Pôle emploi (2021-2022)
 
 | Effectifs en ETPT | 2021 › Budget révisé | 2022 › Budget | Var › B21 vs B22 |
 | --- | --- | --- | --- |
@@ -1944,9 +1914,9 @@ Tableau n° 15 :  effectifs prévisionnels de Pôle emploi (2021-2022)
 | › Contrat d'apprentissage | 148,8 | 269,0 | 120,2 |
 | › Parcours emploi compétences | 635,0 | 635,0 | - |
 | Total des effectifs | 52 383,0 | 52 928,0 | 545,0 |
-<!-- /tableau -->
 
-Source : DGEFP, d’après Pôle emploi
+- **Source** : DGEFP, d’après Pôle emploi
+<!-- /tableau -->
 
 Cette tendance haussière qui caractérise le plafond d’emploi se vérifie également dans son exécution. Comme l’an passé et même davantage, Pôle emploi a quasiment consommé la totalité de son plafond (voir tableau n° 15 supra) et dépassé les prévisions d’emplois hors plafond. En 2022, Pôle emploi a consommé 52 907 ETPT, contre 48 644 ETPT avant la crise sanitaire (moyenne de l’exécution de 2017 à 2019) : en trois ans, Pôle emploi a vu ses effectifs sous et hors plafond croître de 4 263 postes, soit une augmentation de plus de 8 %.
 
@@ -1955,10 +1925,8 @@ Pour 2023, la convention tripartite a fait l’objet d’un avenant la prolongea
 <!-- p. 79 -->
 <!-- entete-page: MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DE L’APPRENTISSAGE 79 -->
 
-###### Tableau n° 16 : programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT)61
-
 <!-- tableau id=p079-t152 pages=79 -->
-Tableau n° 16 :  programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT)61
+- **Titre** : Tableau n° 16 :  programmation et consommation des emplois hors plafond et sous plafond de Pôle emploi (en ETPT)61
 
 | en ETPT | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Évolution 2022/2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1966,9 +1934,9 @@ Tableau n° 16 :  programmation et consommation des emplois hors plafond et sous
 | Exécution | 46 414 | 46 084 | 45 914 | 47 661 | 48 727 | 48 852 | 0,3 % |
 | Écart | - 328 | - 361 | - 131 | - 284 | - 51 | - 26 |  |
 | Hors plafond (exécution) | 3 176 | 2 138 | 2 208 | 2 183 | 3 690 | 4 055 | 9,9 % |
-<!-- /tableau -->
 
-Source : DGEFP, d’après Pôle Emploi
+- **Source** : DGEFP, d’après Pôle Emploi
+<!-- /tableau -->
 
 Depuis trois ans, des moyens humains très importants ont été attribués à Pôle emploi pour faire face à l’augmentation anticipée du nombre de demandeurs d’emploi pendant la crise sanitaire, puis pour mettre en œuvre des dispositifs d’accompagnement renforcé vers les jeunes (qui relevaient précédemment des seules missions locales) et les demandeurs d’emploi de longue durée62, ou réduire les délais de traitement des offres d’emploi déposées par les entreprises. Ces moyens supplémentaires ont été attribués à Pôle emploi dans le cadre de plusieurs plans successifs lancés par le Gouvernement qui ont élargi significativement le périmètre des publics bénéficiant d’un accompagnement de l’opérateur. La présente note ne se prononce pas sur la mobilisation de l’opérateur ou l’efficacité des dispositifs concernés, définis parfois très précisément par le ministère chargé du travail63 ; elle alerte sur l’amplification de ses moyens, sans priorisation claire ni redéploiements majeurs de ressources.
 
@@ -2241,17 +2209,15 @@ La gestion budgétaire des crédits du PIC soulève plusieurs difficultés :
 
 Les crédits mobilisés sur le programme 102 ont été principalement concentrés sur la Garantie jeunes, qui représente 2,3 Md€ de dépenses sur la période 2018-2022, sur un total de 2,675 Md€ sur l’ensemble du P102. Ce dispositif, généralisé le 1er janvier 2017 après une première phase d’expérimentation, permet à des jeunes de 16 à 25 ans, ni en études, ni en formation, ni en emploi, de bénéficier de mesures d’accompagnement renforcé par les missions locales. À la suite de l’annonce, le 26 novembre 2020, du renforcement du plan ♯1jeune1solution, l’objectif de 100 000 bénéficiaires en 2020 a été porté à 200 000 en 2021, et maintenu en 2022. Depuis la mise en œuvre du contrat d’engagement jeune (CEJ), en substitution de la garantie jeunes à compter du 1er mars 2022, nouveau dispositif qui n’est pas inclus dans le cadre du PIC, les crédits budgétaires exécutés en 2022 sur le programme 102 au titre du PIC sont en forte réduction :
 
-###### Tableau n° 19 : consommation des CP du programme 102 au titre du PIC
-
 <!-- tableau id=p090-t316 pages=90 -->
-Tableau n° 19 :  consommation des CP du programme 102 au titre du PIC
+- **Titre** : Tableau n° 19 :  consommation des CP du programme 102 au titre du PIC
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | CP exécutés | 436,5 | 681 | 635,6 | 706,5 | 216 | 2 676 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Il s’agit d’un effet de périmètre du plan, les objectifs d’accompagnement étant maintenus en volume.
 
@@ -2267,17 +2233,15 @@ Ces crédits incluent pour 2022, en CP :
 
 Le programme 103 est le principal support budgétaire du PIC. En 2022, il représente 1 625 M€ de CP, sur un total de 1 857 M€, en retrait par rapport à 2021 :
 
-###### Tableau n° 20 : consommation des crédits CP du programme 103 au titre du PIC
-
 <!-- tableau id=p090-t664 pages=90 -->
-Tableau n° 20 :  consommation des crédits CP du programme 103 au titre du PIC
+- **Titre** : Tableau n° 20 :  consommation des crédits CP du programme 103 au titre du PIC
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | CP exécutés | 391,4 | 1 635 | 1 383 | 1 867 | 1 626 | 6 903 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Les crédits du programme se répartissent schématiquement en deux grands blocs :
 
@@ -2322,10 +2286,8 @@ Le tableau n° 21 présenté ci-dessous permet de constater l’ampleur du sujet
 <!-- p. 93 -->
 <!-- entete-page: MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DE L’APPRENTISSAGE 93 -->
 
-###### Tableau n° 21 : pactes régionaux d’investissement dans les compétences (Pric 2021-2022)69
-
 <!-- tableau id=p093-t162 pages=93 -->
-Tableau n° 21 :  pactes régionaux d’investissement dans les compétences (Pric 2021-2022)69
+- **Titre** : Tableau n° 21 :  pactes régionaux d’investissement dans les compétences (Pric 2021-2022)69
 
 | Régions | 2021 | Consommation AE (en €) 2022 | 2021 | Consommation CP (en €) 2022 | Restes à mandater |
 | --- | --- | --- | --- | --- | --- |
@@ -2358,9 +2320,9 @@ Tableau n° 21 :  pactes régionaux d’investissement dans les compétences (Pr
 | Total Pôle emploi | 258 017 543 | 416 012 445 | 359 482 517 | 133 408 658 | 395 736 815 |
 | Total Autres | 10 225 883 | 6 869 236 | 5 748 794 | 5 079 687 | 6 583 518 |
 | Total | 1 570 270 807 | 1 993 481 176 | 1 184 534 698 | 279 592 077 | 3 086 572 223 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 b) Programmes d’actions nationales
 
@@ -2415,10 +2377,8 @@ Dans les faits, le plan mobilise essentiellement des dispositifs déjà existant
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-###### Tableau n° 22 : programmation budgétaire 2021-2023 du plan de réduction des tensions de recrutement (hors dépenses de personnel de Pôle emploi)
-
 <!-- tableau id=p096-t134 pages=96 -->
-Tableau n° 22 : programmation budgétaire 2021-2023 du plan de réduction des tensions de recrutement (hors dépenses de personnel de Pôle emploi)
+- **Titre** : Tableau n° 22 : programmation budgétaire 2021-2023 du plan de réduction des tensions de recrutement (hors dépenses de personnel de Pôle emploi)
 
 |  | Budgétisation initiale › Budget en M€ | Budgétisation initiale › Volume physique |
 | --- | --- | --- |
@@ -2436,9 +2396,9 @@ Tableau n° 22 : programmation budgétaire 2021-2023 du plan de réduction des t
 | Afpa – Prépa compétences | 6,00 | 4 000 |
 | Régions - Formations | 350,00 | 50 000 |
 | Total | 1 400,76 | 485 000 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ###### 1 - Un accompagnement des salariés essentiellement mobilisé dans le cadre de l’activité partielle
 
@@ -2489,10 +2449,8 @@ Le tableau n° 23 ci-après présente le bilan de l’exécution du plan de réd
 <!-- p. 99 -->
 <!-- entete-page: MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DE L’APPRENTISSAGE 99 -->
 
-###### Tableau n° 23 : exécution budgétaire pluriannuelle du plan de réduction des tension de recrutement
-
 <!-- tableau id=p099-t152 pages=99 -->
-Tableau n° 23 : exécution budgétaire pluriannuelle du plan de réduction des tension de recrutement
+- **Titre** : Tableau n° 23 : exécution budgétaire pluriannuelle du plan de réduction des tension de recrutement
 
 |  | Arbitrage 2021-2023 | Exécution 2021-2022 › AE | Exécution 2021-2022 › CP | LFI 2023 | LFI 2023 › AE | LFI 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2509,9 +2467,9 @@ Tableau n° 23 : exécution budgétaire pluriannuelle du plan de réduction des 
 | Soutien aux métiers en tension |  | 0 | 0 |  | 0 | 0 |
 | Régions | 350 | 344 | 135 |  | 0 | 125 |
 | Total | 1 400 | 1 306 | 681 |  | 84 | 335 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DGEFP
+- **Source** : Cour des comptes, d’après DGEFP
+<!-- /tableau -->
 
 #### C - Le plan « 1 jeune 1 solution », un plan de crise pérennisé
 
@@ -2528,10 +2486,8 @@ Il a été financé pour le second semestre 2020, par le biais d’une LFR porta
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
 
-###### Tableau n° 24 : bilan du plan « un jeune, une solution » (2020-2022)
-
 <!-- tableau id=p100-t120 pages=100 -->
-Tableau n° 24 :  bilan du plan « un jeune, une solution » (2020-2022)
+- **Titre** : Tableau n° 24 :  bilan du plan « un jeune, une solution » (2020-2022)
 
 | Actions | Supports budgétaires | Conso (CP M€) | Années d’exécution | Extinction/ pérennisation |
 | --- | --- | --- | --- | --- |
@@ -2549,9 +2505,9 @@ Tableau n° 24 :  bilan du plan « un jeune, une solution » (2020-2022)
 | › Contrats aidés jeunes : 60 000 PEC et 50 000 CIE supplémentaires + majorations des taux de prise en charge | 364 transféré sur le 102 | 443 | 2021-2022 | 2022 |
 | › Garantie jeunes et Pacea : 100 000 entrées supplémentaires en Garantie Jeunes et 80 000 en Pacea (allocations et accompagnement) | 364 transféré sur le 102 | 339 | 2021 | Pérennisation |
 | Doublement des entrées en accompagnement intensif jeunes (AIJ) réalisé par Pôle emploi | Fonds européens | n.c. | 2021 | 2022 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Comme indiqué dans le tableau ci-dessus, l’essentiel du plan au plan financier a consisté à financer l’aide exceptionnelle aux employeurs d’apprentis (9 Md€). Il illustre également l’effet des plans sur la dépense, puisque l’essentiel de la dépense du plan « un jeune, une solution » a été pérennisé (aides exceptionnelles à l’alternance, hausse des cibles pour les mesures jeunes). S’agissant des aides exceptionnelles, elles ont été modifiées à compter du 1er janvier 2023, mais sans remise en cause substantielle. De fait, plusieurs mesures du plan ne concernaient pas que les jeunes, ni n’étant véritablement contextuelle : les aides à l’alternance ou aux jeunes 16-18 correspondaient par ailleurs à la mise en œuvre d’autres réformes (réforme de 2019 pour l’école de la confiance, réforme de 2018 pour la liberté de choisir son avenir professionnel).
 
@@ -2691,10 +2647,8 @@ Les tableaux ci-dessous mettent en évidence les moyens affectés au développem
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
 
-###### Tableau n° 25 : coût de l’alternance pour le budget de l’État en 2022 (en M€)
-
 <!-- tableau id=p106-t120 pages=106 -->
-Tableau n° 25 : coût de l’alternance pour le budget de l’État en 2022 (en M€)
+- **Titre** : Tableau n° 25 : coût de l’alternance pour le budget de l’État en 2022 (en M€)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2710,14 +2664,12 @@ Tableau n° 25 : coût de l’alternance pour le budget de l’État en 2022 (en
 | › Aide exceptionnelle aux contrats d'apprentissage (CP exécutés) |  |  | 3 031 |
 | › Aide aux contrats de professionnalisation (CP exécutés) |  |  | 375 |
 |  | Total |  | 10 459 |
+
+- **Note** : la subvention exceptionnelle à France compétences est considérée comme étant motivée uniquement par le développement de l’apprentissage, comme présenté par le Gouvernement. Source : Cour des comptes
 <!-- /tableau -->
 
-Note : la subvention exceptionnelle à France compétences est considérée comme étant motivée uniquement par le développement de l’apprentissage, comme présenté par le Gouvernement. Source : Cour des comptes
-
-###### Tableau n° 26 : coût total de l’alternance pour les finances publiques
-
 <!-- tableau id=p106-t466 pages=106 -->
-Tableau n° 26 : coût total de l’alternance pour les finances publiques
+- **Titre** : Tableau n° 26 : coût total de l’alternance pour les finances publiques
 
 |  | Financeur |  | Montant (en M€) |
 | --- | --- | --- | --- |
@@ -2728,9 +2680,9 @@ Tableau n° 26 : coût total de l’alternance pour les finances publiques
 |  | dont dotation au CNFPT (fonction publique territoriale) |  | 9 |
 | › dont frais de formation et fonctionnement (pour l’essentiel via les Opco) |  | 10 027 – 4 000 (subventions État) = 6 027 |  |
 |  | Total |  | 16 845 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données d’exécution du budget de l’État et les données d’exécution prévisionnelle du budget 2022 France compétence, actualisées au 6 avril 2023 en vue du conseil d’administration du 13 avril 2023)
+- **Source** : Cour des comptes, d’après les données d’exécution du budget de l’État et les données d’exécution prévisionnelle du budget 2022 France compétence, actualisées au 6 avril 2023 en vue du conseil d’administration du 13 avril 2023)
+<!-- /tableau -->
 
 #### B - Le bilan des moyens des politiques d’emploi et de formation professionnelle
 
@@ -2886,10 +2838,8 @@ ANNEXES
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p114-t138 pages=114 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -2902,7 +2852,7 @@ Annexe n° 2. suivi des recommandations formulées au titre de l’exécution bu
 ANNEXES
 
 <!-- tableau id=p115-t086 pages=115-116 -->
-115
+- **Titre** : 115
 
 |  | d’information Chorus, au plus vite et au moins dans l’année, et rechercher les moyens, y compris techniques, d’éviter ces erreurs pour appuyer les gestionnaires notamment au sein des services déconcentrés. (nouvelle recommandation) | d'information Chorus. Il est à noter qu'un travail de recensement des erreurs d'imputation sur l'exécution 2022 a été opéré dès le début de la gestion 2023. Ce travail a permis d'identifier plusieurs erreurs d'imputation au sein des BOP centraux et déconcentrés et pour lesquelles nous avons sollicité des corrections. Pour la gestion 2023, des fiches de procédures ainsi qu'un renforcement de l'analyse de l'exécution mensuelle seront mis en œuvre à travers la sanctuarisation d'un ETP dédié à ces actions. DB : Un travail est en cours entre la DGEFP et le contrôleur budgétaire et comptable des ministères sociaux afin de régulariser ces erreurs le plus tôt possible dans l'année. | proches dans leur objet, voire identique mais portés par des financements différents au gré de la succession des différents plans lancés par le gouvernement, et en l’absence de simplification et d’actualisation du référentiel budgétaire des programme 102 et 103, les erreurs d’imputation constituent un risque systémique. La Cour note le travail engagé sur la nomenclature budgétaire des programmes concernés, qui conduiront à des évolutions dès la gestion 2023 (rationalisation des codes activités), et à de nouvelles évolutions en 2024 (révision de l’architecture en actions/sous actions pour plus de lisibilité) |  |
 | --- | --- | --- | --- | --- |
@@ -2919,7 +2869,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p117-t086 pages=117 -->
-117
+- **Titre** : 117
 
 |  |  | modélisation afin de bénéficier de son expertise. Des travaux techniques complémentaires sont toutefois nécessaires. Ils se poursuivront en 2023, sous réserve de la disponibilité des ressources et des priorités politiques données à l'administration. DB : Les échanges techniques entre services se poursuivent. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2958,7 +2908,7 @@ cours
 ##### Annexe n° 3. consommation des crédits de paiement (CP) du PIC sur la période
 
 <!-- tableau id=p120-t138 pages=120 -->
-2018-2022
+- **Titre** : 2018-2022
 
 |  |  | Consommation CP (en €) › 2018 | Consommation CP (en €) › 2019 | Consommation CP (en €) › 2020 | Consommation CP (en €) › 2021 | Consommation CP (en €) › 2022 | Consommation CP (en €) › Total | Ecart AE-CP (en €) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3044,7 +2994,7 @@ Entreprises adaptées (EA) 10 000 000 10 000 000 40 000 000 Contrat de professio
 ANNEXES
 
 <!-- tableau id=p121-t085 pages=121 -->
-121
+- **Titre** : 121
 
 | 2018 2019 2020 2021 2022 Total Actions de repérage des publics éloignés de l'emploi et de la formation 0 0 0 0 4 500 000 4 500 000 Maraudes numériques 4 500 000 Parcours intégrés de formation et d'accompagnement vers l'emploi 0 168 000 000 14 460 949 11 000 000 17 450 000 100% inclusion 150 000 000 12 200 000 Contrats de sécurisation professionnelle 18 000 000 14 460 949 3 000 000 Challenge innovation 8 000 000 Sportifs de haut niveau 5 250 000 Formations et accompagnements des bénéficiaires de la protection internationale 2 308 551 41 468 744 14 452 961 5 627 757 8 400 000 Hébergement, orientation, parcours vers l'emploi des réfugiés (Hope) 1 680 000 6 468 744 14 452 961 5 627 757 Intégration professionnelle des réfugiés (IPR) 35 000 000 8 400 000 AAP du Ministère de l'Intérieur (Direction de l'Asile) 628 551 Obtentions de certification(s) 0 8 250 000 840 000 5 606 676 6 499 754 Compétences PEC (pour les bénéficiaires d'un parcours emploi compétences) 2 250 000 VAE primo-arrivants (signataires du contrat d'intégration républicaine et en recherche d'emploi) 840 000 Évaluation Cléa 6 000 000 5 606 676 6 499 754 Consommation CP (en €) P103 Consommation CP (en €) |  |  |  |  |  |  |  | Ecart AE-CP (en €) Total 3 500 000 3 500 000 112 050 000 94 800 000 0 12 000 000 5 250 000 37 972 243 18 372 243 19 600 000 0 17 010 000 6 750 000 1 260 000 9 000 000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3077,7 +3027,7 @@ Développement d'outils numériques au service des compétences et de l'insertio
 PIX 1 000 000 3 087 000 3 943 000 2 629 250 3 286 800 13 946 050 2 538 950
 
 <!-- tableau id=p121-t539 pages=121 -->
-Diag'oriente
+- **Titre** : Diag'oriente
 
 |  |  |
 | --- | --- |

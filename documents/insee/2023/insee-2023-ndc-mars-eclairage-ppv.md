@@ -22,7 +22,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: Conjoncture française -->
-<!-- pied-page: 40 Note de conjoncture -->
 
 # Prime de partage de la valeur : des versements massifs fin 2022, avec de potentiels effets d’aubaine
 
@@ -90,7 +89,6 @@ Note : les rectangles de couleur délimitent les fenêtres de versement des prim
 
 <!-- p. 2 -->
 <!-- entete-page: Conjoncture française -->
-<!-- pied-page: 15 mars 2023 - Éclairage 41 -->
 
 prévues par un accord salarial ou par le contrat de travail. Cependant, l’analyse des dispositifs passés du même type montre qu’en l’absence de cette mesure, des employeurs auraient sans doute versé, sous une forme différente, une partie au moins du montant de la prime à leurs salariés. L’impact du dispositif sur la hausse des salaires au quatrième trimestre 2022 est donc sans doute inférieur au montant versé par les entreprises au titre de cette prime (« effet d’aubaine »). C’est ce que suggère par exemple le faible dynamisme, au regard des trimestres précédents et du contexte de forte inflation, du salaire mensuel de base (SMB) en fin d’année ; celui-ci reflète l’évolution sous-jacente des salaires et, en particulier, il ne contient ni la PPV, ni les autres primes versées aux salariés. Et de fait, il a augmenté de 0,8 % au quatrième trimestre 2022, après +1,0 % au trimestre précédent.
 
@@ -105,7 +103,7 @@ L’ampleur des versements de PPV qui auront lieu en 2023, ainsi que le potentie
 # 2. Répartition des versements de PPV au second semestre 2022
 
 <!-- tableau id=p002-t520 pages=2 -->
-►2. Répartition des versements de PPV au second semestre 2022
+- **Titre** : ►2. Répartition des versements de PPV au second semestre 2022
 
 |  | Salariés bénéficiaires de la PPV › Nombre de salariés bénéficiaires de la PPV | Salariés bénéficiaires de la PPV › Part de salariés ayant bénéficié de la PPV | Montant moyen perçu par salarié bénéficiaire de la PPV (en €) | Part de la PPV dans la masse salariale totale › Part au troisième trimestre 2022 | Part de la PPV dans la masse salariale totale › Part au quatrième trimestre 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -125,13 +123,12 @@ L’ampleur des versements de PPV qui auront lieu en 2023, ainsi que le potentie
 | Services aux entreprises | 795 900 | 23 % | 876 | 0,4 % | 1,8 % |
 | Services aux ménages | 194 500 | 24 % | 734 | 0,4 % | 2,0 % |
 | Ensemble | 4 961 100 | 30 % | 806 | 0,4 % | 2,2 % |
-<!-- /tableau -->
 
-Lecture : au deuxième semestre 2022, 4 961 100 salariés ont bénéficié de la PPV, soit 30 % des salariés. Ils ont reçu 806 euros en moyenne. Champ : branches marchandes non agricoles. Source : données DSN provisoires, Urssaf Caisse nationale et traitements Insee.
+- **Lecture** : au deuxième semestre 2022, 4 961 100 salariés ont bénéficié de la PPV, soit 30 % des salariés. Ils ont reçu 806 euros en moyenne. Champ : branches marchandes non agricoles. Source : données DSN provisoires, Urssaf Caisse nationale et traitements Insee.
+<!-- /tableau -->
 
 <!-- p. 3 -->
 <!-- entete-page: Conjoncture française -->
-<!-- pied-page: 42 Note de conjoncture -->
 
 # Les dispositifs de Pepa et de PPV
 

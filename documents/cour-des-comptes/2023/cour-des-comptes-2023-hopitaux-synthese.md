@@ -34,7 +34,6 @@ errata: []
 #### Octobre 2023 g AVERTISSEMENT
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 Cette synthèse est destinée à faciliter la lecture et l’utilisation du rapport de la Cour des comptes.
 
@@ -45,7 +44,6 @@ Les réponses des administrations, des organismes et des collectivités concern�
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Sommaire
 
@@ -68,7 +66,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 #### Recommandations�����������������������������������������������������������������������19
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 1Avant la crise sanitaire, une situation financière des hôpitaux publics globalement dégradée mais hétérogène
 
@@ -121,7 +118,6 @@ Source : Cour des comptes à partir de la base de données de la DGFiP
 [^272]: 272 hôpitaux dont résultat net compris entre - 36,2 M€ et - 0,18 M€
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Pendant la crise sanitaire, des aides exceptionnelles qui ont permis un desserrement temporaire des contraintes financières 2
 
@@ -135,7 +131,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 8 -->
 <!-- entete-page: Pendant la crise sanitaire, des aides -->
-<!-- pied-page: 8 -->
 
 ### exceptionnelles qui ont permis un desserrement temporaire des contraintes financières
 
@@ -182,7 +177,6 @@ Les concours exceptionnels durant la crise sanitaire ont par ailleurs manqué de
 à moyen terme des revalorisations salariales du Ségur sur les équilibres financiers des hôpitaux publics demeure un sujet d’attention.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Des distorsions croissantes du modèle financier des hôpitaux publics, révélées et amplifiées par la crise sanitaire 3
 
@@ -218,7 +212,6 @@ et de la prise en charge des soins de réadaptation ou de rééducation en dehor
 
 <!-- p. 10 -->
 <!-- entete-page: Des distorsions croissantes du modèle financier -->
-<!-- pied-page: 10 -->
 
 ### des hôpitaux publics, révélées et amplifiées par la crise sanitaire
 
@@ -227,7 +220,7 @@ Les ressources humaines se sont imposées comme une préoccupation majeure. Malg
 et de la réticence croissante des personnels à assurer des gardes de nuit ou de week-ends au regard des conséquences sur leur vie privée. Les hôpitaux publics ont été contraints de recourir à des expédients, notamment à l’intérim et aux heures supplémentaires, qui sont apparus problématiques et insuffisants.
 
 <!-- tableau id=p010-t267 pages=10 -->
-Effectif des hôpitaux publics*
+- **Titre** : Effectif des hôpitaux publics*
 
 |  | 2013 | 2018 | 2021 |
 | --- | --- | --- | --- |
@@ -251,7 +244,6 @@ La réduction des capacités réelles d’accueil des patients de nombreux étab
 ce contexte, les conditions d’équilibre à long terme du cycle d’exploitation des hôpitaux publics restent encore à définir par le ministère de la santé qui prépare, en 2023, des réformes des modalités de financement des séjours.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Des aides supplémentaires massives pour les hôpitaux dans le cadre du Ségur de la santé 4
 
@@ -264,7 +256,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 L’analyse de la répartition de ces montants entre établissements de santé conduit à s’interroger sur leur efficacité en raison de leur trop grande dispersion.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 # Des aides au désendettement distribuées trop largement 5
 
@@ -303,7 +294,6 @@ déficitaires et surendettés malgré les montants reçus, afin de les aider à 
 [^0]: 0 %
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 6
 
@@ -318,7 +308,6 @@ Toutefois, cette augmentation est inégale selon les régions et les établissem
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Une dilution des aides aux investissements structurants, un pilotage à resserrer 7
 
@@ -359,7 +348,6 @@ Source : Cour des comptes
 [^31]: 31 % 32 % 33 % 34 % 35 % 36 % 37 % 38 % 39 % 40 %
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ### Une dilution des aides aux investissements structurants, un pilotage à resserrer
 
@@ -370,7 +358,6 @@ Les dépenses d’investissement lourd ont atteint 2,17 Md€ en 2022, en nette
 Synthèse du Rapport public thématique de la Cour des comptes progression (+ 375 M€ par rapport à 2021). Ceci traduit un début de mise en oeuvre de la relance de l’investissement avec 93 M€ d’aides versés aux établissements, contre seulement 16 M€ en 2021.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 # Recommandations
 
@@ -401,7 +388,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 6. prioriser ou étaler dans le temps la mise en œuvre des projets, y compris ceux déjà validés, au regard de la capacité des hôpitaux publics concernés à les réaliser sans augmentation structurelle de leur endettement financier (ministère de la santé et de la prévention, ministère de l’économie, des finances et de la souveraineté industrielle et numérique)
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 # Recommandations
 

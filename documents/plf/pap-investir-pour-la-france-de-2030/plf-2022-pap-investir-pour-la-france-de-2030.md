@@ -286,7 +286,7 @@ Le programme d'investissement d'avenir s'inscrit pleinement dans le plan France 
 ### Indicateur 1.1 : Contribution du PIA 3 à l'effort de R&D national
 
 <!-- tableau id=p011-t468 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -315,7 +315,7 @@ Les engagements au titre du PIA 3 ont vocation à diminuer progressivement jusqu
 ### Indicateur 2.1 : Coûts de gestion du PIA
 
 <!-- tableau id=p012-t178 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -514,7 +514,7 @@ L'indicateur relatif à l'objectif 1 "Développer l'innovation pédagogique" pr�
 ### INDICATEUR 1.1 – Part de la population étudiante et enseignante impliquée dans des projets financés par le PIA
 
 <!-- tableau id=p020-t413 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -550,7 +550,7 @@ A titre liminaire, il n'est pas proposé de fixer une cible en 2023 pour cet ind
 ### INDICATEUR 2.1 – Evolution des établissements d'enseignement supérieur français les mieux classés dans le classement de l'Université de Leiden
 
 <!-- tableau id=p021-t262 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,7 +571,7 @@ Le second indicateur pour l’année n donne la part des diplômes de licence, d
 ### INDICATEUR 2.2 – Evolution de la part de la production scientifique issue des IDEX et ISITE
 
 <!-- tableau id=p021-t652 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,7 +606,7 @@ L’indicateur 2.2. connaît une légère régression qui trouve son explication
 ### INDICATEUR 3.1 – Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- tableau id=p022-t610 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -635,10 +635,8 @@ A cette date, le montant du cofinancement des EQUIPEX des PIA 1 et 2 rapporté �
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p024-t262 pages=24 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -652,10 +650,8 @@ A cette date, le montant du cofinancement des EQUIPEX des PIA 1 et 2 rapporté �
 | Total | 0 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t457 pages=24 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -674,10 +670,8 @@ A cette date, le montant du cofinancement des EQUIPEX des PIA 1 et 2 rapporté �
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t263 pages=25 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -690,10 +684,8 @@ A cette date, le montant du cofinancement des EQUIPEX des PIA 1 et 2 rapporté �
 | Total | 0 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t444 pages=25 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -709,10 +701,8 @@ A cette date, le montant du cofinancement des EQUIPEX des PIA 1 et 2 rapporté �
 <!-- p. 26 -->
 <!-- entete-page: 26 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t226 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -728,10 +718,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p027-t286 pages=27 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -756,20 +744,16 @@ Par décret n°2021-831 du 28 juin 2021 portant transfert de crédits, 160 M€
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p028-t297 pages=28 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 2 050 000 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 0 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 380 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 1 670 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p028-t413 pages=28 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,10 +765,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 245 000 000 422 000 000 265 000 000 738 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p028-t653 pages=28 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -805,10 +787,8 @@ Les échéanciers de paiement sont revus à la lumière des mouvements qui ont d
 
 ### ACTION %
 
-### 01 – Nouveaux cursus à l'université
-
 <!-- tableau id=p030-t242 pages=30 -->
-01 – Nouveaux cursus à l'université
+- **Titre** : 01 – Nouveaux cursus à l'université
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -833,10 +813,8 @@ Les CP demandés pour 2022 s'élèvent à 25 M€, conformément à la trajecto
 <!-- p. 31 -->
 <!-- entete-page: PLF 2022 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 31 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p031-t151 pages=31 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -847,10 +825,8 @@ Les CP demandés pour 2022 s'élèvent à 25 M€, conformément à la trajecto
 
 ### ACTION %
 
-### 02 – Programmes prioritaires de recherche
-
 <!-- tableau id=p031-t316 pages=31 -->
-02 – Programmes prioritaires de recherche
+- **Titre** : 02 – Programmes prioritaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -916,10 +892,8 @@ Les CP demandés en 2022 s'élèvent à 45 M€, dont 25 M€ de dotations dé
 <!-- p. 33 -->
 <!-- entete-page: PLF 2022 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 33 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t151 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -930,10 +904,8 @@ Les CP demandés en 2022 s'élèvent à 45 M€, dont 25 M€ de dotations dé
 
 ### ACTION %
 
-### 03 – Équipements structurants de recherche
-
 <!-- tableau id=p033-t316 pages=33 -->
-03 – Équipements structurants de recherche
+- **Titre** : 03 – Équipements structurants de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -954,10 +926,8 @@ Un appel à manifestation d'intérêt, doté de 224 M€, avait été publié e
 <!-- p. 34 -->
 <!-- entete-page: 34 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t151 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -968,10 +938,8 @@ Un appel à manifestation d'intérêt, doté de 224 M€, avait été publié e
 
 ### ACTION %
 
-### 04 – Soutien des grandes universités de recherche
-
 <!-- tableau id=p034-t316 pages=34 -->
-04 – Soutien des grandes universités de recherche
+- **Titre** : 04 – Soutien des grandes universités de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -998,10 +966,8 @@ Les CP demandés pour 2022 s'élèvent à 70 M€ conformément à la trajectoi
 <!-- p. 35 -->
 <!-- entete-page: PLF 2022 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 35 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t151 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1012,10 +978,8 @@ Les CP demandés pour 2022 s'élèvent à 70 M€ conformément à la trajectoi
 
 ### ACTION %
 
-### 05 – Constitution d'écoles universitaires de recherche
-
 <!-- tableau id=p035-t316 pages=35 -->
-05 – Constitution d'écoles universitaires de recherche
+- **Titre** : 05 – Constitution d'écoles universitaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1042,10 +1006,8 @@ Les CP demandés pour 2022 s'élèvent à 30 M€ conformément à la trajectoi
 <!-- p. 36 -->
 <!-- entete-page: 36 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t150 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1056,10 +1018,8 @@ Les CP demandés pour 2022 s'élèvent à 30 M€ conformément à la trajectoi
 
 ### ACTION %
 
-### 06 – Créations expérimentales de sociétés universitaires et scientifiques
-
 <!-- tableau id=p036-t314 pages=36 -->
-06 – Créations expérimentales de sociétés universitaires et scientifiques
+- **Titre** : 06 – Créations expérimentales de sociétés universitaires et scientifiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1086,10 +1046,8 @@ La réorientation éventuelle de cette action pour une meilleure adéquation ave
 
 ### ACTION %
 
-### 07 – Territoires d'innovation pédagogique
-
 <!-- tableau id=p037-t175 pages=37 -->
-07 – Territoires d'innovation pédagogique
+- **Titre** : 07 – Territoires d'innovation pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1126,10 +1084,8 @@ Enfin, un appel à manifestation d'intérêt "Établissements de service" d'une 
 
 Tous les appels à projets et procédures prévus pour cette action sont à présent clôturés et en cours de mise en œuvre. Les CP demandés pour 2022 s'élèvent à 30 M€, dont 10 M€ de dotations décennales.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t567 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1143,10 +1099,8 @@ Tous les appels à projets et procédures prévus pour cette action sont à pré
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p039-t226 pages=39 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1238,7 +1192,7 @@ Deux évolutions dans la maquette sont à signaler pour faire suite aux recomman
 ### INDICATEUR 1.1 – Evolution du nombre d'essais cliniques réalisés par les écosystèmes de santé soutenus par le PIA
 
 <!-- tableau id=p044-t429 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1267,7 +1221,7 @@ A titre d'illustration, pour les IHU A et B ainsi que les projets en cours des R
 ### INDICATEUR 1.2 – Capacité des Sociétés d'accélération du transfert de technologies (SATT) à générer leurs ressources propres et à accompagner les start-ups
 
 <!-- tableau id=p045-t175 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1313,7 +1267,7 @@ A compter de 2021, puis en 2022, les financements prévus dans le PIA 3 (200  M
 ### INDICATEUR 1.3 – Capacité à faire travailler les acteurs de l'innovation territoriale ensemble
 
 <!-- tableau id=p046-t213 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1337,7 +1291,7 @@ Lors de l'appel à candidatures au titre de l'action "Territoires d'innovation d
 ### INDICATEUR 2.1 – Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- tableau id=p046-t578 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1368,10 +1322,8 @@ Les prévisions de retours financiers transmis par l'opérateur à cette date, f
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p048-t262 pages=48 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1383,10 +1335,8 @@ Les prévisions de retours financiers transmis par l'opérateur à cette date, f
 | Total | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p048-t449 pages=48 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1403,10 +1353,8 @@ Les prévisions de retours financiers transmis par l'opérateur à cette date, f
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p049-t263 pages=49 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1417,10 +1365,8 @@ Les prévisions de retours financiers transmis par l'opérateur à cette date, f
 | Total | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t436 pages=49 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1434,10 +1380,8 @@ Les prévisions de retours financiers transmis par l'opérateur à cette date, f
 <!-- p. 50 -->
 <!-- entete-page: 50 Valorisation de la recherche Programme n° 422 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p050-t226 pages=50 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1458,10 +1402,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p051-t286 pages=51 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1480,20 +1422,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p052-t301 pages=52 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
 | 1 954 675 000 | 0 | -50 000 000 | 610 000 000 | 1 294 675 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p052-t413 pages=52 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,10 +1443,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 846 000 000 298 475 000 115 000 000 35 200 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p052-t653 pages=52 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -1529,10 +1465,8 @@ Les échéanciers de paiement sont revus à la lumière des mouvements qui ont d
 
 ### ACTION %
 
-### 01 – Intégration des SATT, incubateurs et accélérateurs
-
 <!-- tableau id=p054-t242 pages=54 -->
-01 – Intégration des SATT, incubateurs et accélérateurs
+- **Titre** : 01 – Intégration des SATT, incubateurs et accélérateurs
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1548,10 +1482,8 @@ Le développement de start-up ambitieuses à forte intensité technologique (dee
 
 - 100 M€ de fonds propres dans le prolongement de l’action « French tech Accélération » du PIA 2, pour permettre d’une part de poursuivre l’action engagée dans le PIA 2 pour le financement d’accélérateurs de startups et de fonds associés, et d’autre part d’approfondir de nouveaux modèles. Une première souscription dans le fonds à hauteur de 50 M€ est prévue en 2021. Le versement de 50 M€ demandé permettra de souscrire la deuxième tranche en 2022.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t705 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1565,10 +1497,8 @@ Le développement de start-up ambitieuses à forte intensité technologique (dee
 
 ### ACTION %
 
-### 02 – Fonds national post-maturation "Frontier venture"
-
 <!-- tableau id=p055-t185 pages=55 -->
-02 – Fonds national post-maturation "Frontier venture"
+- **Titre** : 02 – Fonds national post-maturation "Frontier venture"
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1596,10 +1526,8 @@ En outre, en réponse à la crise sanitaire et ses conséquences, des mesures ex
 
 Au 30 juin 2021, 108 dossiers ont été accordés pour un montant de 120 M€. Parmi ces 108 dossiers, 70 dossiers d'un montant inférieur à 500 K€ ont été accordés pour un montant de 25,3 M€ et 38 dossiers d’un montant supérieur à 500 K€ ont été accordés pour un montant de 95 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t724 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1613,10 +1541,8 @@ Au 30 juin 2021, 108 dossiers ont été accordés pour un montant de 120 M€. 
 
 ### ACTION %
 
-### 03 – Démonstrateurs et territoires d'innovation de grande ambition
-
 <!-- tableau id=p056-t198 pages=56 -->
-03 – Démonstrateurs et territoires d'innovation de grande ambition
+- **Titre** : 03 – Démonstrateurs et territoires d'innovation de grande ambition
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1696,10 +1622,8 @@ Ce volet de l’action vise à terminer la construction du réacteur Jules Horow
 
 Le dernier versement à l'ANR dans le cadre de cette action s'élève à 84 M€ en 2022 conformément à la trajectoire définie pour la mise en œuvre du projet.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p058-t657 pages=58 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1718,10 +1642,8 @@ Le dernier versement à l'ANR dans le cadre de cette action s'élève à 84 M�
 
 ### ACTION %
 
-### 04 – Nouveaux écosystèmes d'innovation
-
 <!-- tableau id=p059-t198 pages=59 -->
-04 – Nouveaux écosystèmes d'innovation
+- **Titre** : 04 – Nouveaux écosystèmes d'innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1750,10 +1672,8 @@ Les expérimentations complémentaires concernent les projets suivants :
 
 Au 31 décembre 2020, 9 start-ups avaient été créées et 8,7 M€ levées par ces dernières. Il n'est pas prévu de verser de CP en 2022 au titre de ce volet.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t279 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1764,10 +1684,8 @@ Au 31 décembre 2020, 9 start-ups avaient été créées et 8,7 M€ levées pa
 
 ### ACTION %
 
-### 05 – Accélération du développement des écosystèmes d'innovation performants
-
 <!-- tableau id=p060-t444 pages=60 -->
-05 – Accélération du développement des écosystèmes d'innovation performants
+- **Titre** : 05 – Accélération du développement des écosystèmes d'innovation performants
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1804,10 +1722,8 @@ Au 30 juin 2021, 102 M€ ont été engagés sur ce volet (contre 30 M€ au T
 
 Un montant de 15 M€ est demandé sur 2022 (10 M€ en subventions et 5 M€ en avances remboursables).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p061-t661 pages=61 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1824,10 +1740,8 @@ Un montant de 15 M€ est demandé sur 2022 (10 M€ en subventions et 5 M€
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p062-t226 pages=62 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1909,7 +1823,7 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 ### INDICATEUR 1.1 – Qualité du soutien à l'innovation
 
 <!-- tableau id=p066-t288 pages=66 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1935,7 +1849,7 @@ En 2020, 55 projets avaient été financés pour un montant total de 147 M€ e
 ### INDICATEUR 1.2 – Investissements en capital innovation en proportion du PIB
 
 <!-- tableau id=p066-t666 pages=66 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1966,7 +1880,7 @@ Concernant le PIB en valeur, il s'élève à 1 212 Md€ au T2 2021. Les prévi
 ### INDICATEUR 2.1 – Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- tableau id=p067-t455 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1994,10 +1908,8 @@ Les partenaires comptabilisés en 2020 atteignaient le nombre de 539 en tenant c
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p068-t262 pages=68 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -2013,10 +1925,8 @@ Les partenaires comptabilisés en 2020 atteignaient le nombre de 539 en tenant c
 | Total | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t487 pages=68 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -2037,10 +1947,8 @@ Les partenaires comptabilisés en 2020 atteignaient le nombre de 539 en tenant c
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p069-t263 pages=69 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2053,10 +1961,8 @@ Les partenaires comptabilisés en 2020 atteignaient le nombre de 539 en tenant c
 | Total | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t447 pages=69 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2072,10 +1978,8 @@ Les partenaires comptabilisés en 2020 atteignaient le nombre de 539 en tenant c
 <!-- p. 70 -->
 <!-- entete-page: 70 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p070-t226 pages=70 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2096,10 +2000,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p071-t286 pages=71 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2122,20 +2024,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p072-t297 pages=72 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 1 591 000 000 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 4 000 000 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 878 000 000 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 717 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p072-t413 pages=72 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2147,10 +2045,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 418 500 000 298 500 000 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p072-t653 pages=72 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -2171,10 +2067,8 @@ Les échéanciers de paiement sont revus à la lumière des mouvements qui ont d
 
 ### ACTION %
 
-### 01 – Soutien à l'innovation collaborative
-
 <!-- tableau id=p074-t242 pages=74 -->
-01 – Soutien à l'innovation collaborative
+- **Titre** : 01 – Soutien à l'innovation collaborative
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2203,10 +2097,8 @@ Les CP demandés pour 2022 s'élèvent à 91 M€ (45,5 M€ en subventions et
 <!-- p. 75 -->
 <!-- entete-page: PLF 2022 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 75 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p075-t151 pages=75 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2219,10 +2111,8 @@ Les CP demandés pour 2022 s'élèvent à 91 M€ (45,5 M€ en subventions et
 
 ### ACTION %
 
-### 02 – Accompagnement et transformation des filières
-
 <!-- tableau id=p075-t345 pages=75 -->
-02 – Accompagnement et transformation des filières
+- **Titre** : 02 – Accompagnement et transformation des filières
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2259,10 +2149,8 @@ L’action « Accompagnement et transformation des filières » comprend égal
 
 Les CP demandés pour 2022 s'élèvent à 50 M€ en subventions et 20 M€ en fonds propres.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p076-t467 pages=76 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2277,10 +2165,8 @@ Les CP demandés pour 2022 s'élèvent à 50 M€ en subventions et 20 M€ en
 
 ### ACTION %
 
-### 03 – Industrie du futur
-
 <!-- tableau id=p076-t690 pages=76 -->
-03 – Industrie du futur
+- **Titre** : 03 – Industrie du futur
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2297,10 +2183,8 @@ En outre, les crédits du volet « Industrie du futur », initialement doté 
 
 ### ACTION %
 
-### 04 – Adaptation et qualification de la main d'œuvre
-
 <!-- tableau id=p077-t278 pages=77 -->
-04 – Adaptation et qualification de la main d'œuvre
+- **Titre** : 04 – Adaptation et qualification de la main d'œuvre
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2331,10 +2215,8 @@ Une deuxième édition, lancée à l'été 2021, vise à ouvrir le programme à 
 
 Les CP ont d'ores et déjà entièrement été versés à l'opérateur pour ce volet.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p078-t253 pages=78 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2345,10 +2227,8 @@ Les CP ont d'ores et déjà entièrement été versés à l'opérateur pour ce v
 
 ### ACTION %
 
-### 05 – Concours d'innovation
-
 <!-- tableau id=p078-t418 pages=78 -->
-05 – Concours d'innovation
+- **Titre** : 05 – Concours d'innovation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2379,10 +2259,8 @@ Les CP ont été intégralement versés jusqu'en 2021 sur le compte des opérate
 
 ### ACTION %
 
-### 06 – Fonds national d'amorçage n° 2
-
 <!-- tableau id=p079-t391 pages=79 -->
-06 – Fonds national d'amorçage n° 2
+- **Titre** : 06 – Fonds national d'amorçage n° 2
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2396,10 +2274,8 @@ Le FNA 2 a vocation à renforcer les fonds d’investissement intervenant à l�
 
 Au 30 décembre 2020, le FNA 2 a souscrit 138 M€ dans 7 fonds (Agrinnovation, PSL Innovation Fund, Frst 2, Technocom 3, Pertinence Invest 2, KURMA DIAGNOSTICS 2, ELAIA ALPHA II FUND), dont 3 en 2020 pour un montant de 58 M€. Ils permettent d'investir dans 39 entreprises.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p079-t730 pages=79 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2413,10 +2289,8 @@ Au 30 décembre 2020, le FNA 2 a souscrit 138 M€ dans 7 fonds (Agrinnovation,
 
 ### ACTION %
 
-### 07 – Fonds à l'internationalisation des PME
-
 <!-- tableau id=p080-t175 pages=80 -->
-07 – Fonds à l'internationalisation des PME
+- **Titre** : 07 – Fonds à l'internationalisation des PME
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2430,10 +2304,8 @@ Pour la mise en œuvre de cette action, il a été créé le Fonds pour la crois
 
 ### ACTION %
 
-### 08 – Fonds de fonds "Multicap Croissance" n° 2
-
 <!-- tableau id=p080-t452 pages=80 -->
-08 – Fonds de fonds "Multicap Croissance" n° 2
+- **Titre** : 08 – Fonds de fonds "Multicap Croissance" n° 2
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2456,10 +2328,8 @@ Au 31 décembre 2020, le MC3 a souscrit 275 M€ dans 9 fonds, ces derniers ont
 
 ### ACTION %
 
-### 09 – Grands défis
-
 <!-- tableau id=p081-t224 pages=81 -->
-09 – Grands défis
+- **Titre** : 09 – Grands défis
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2475,10 +2345,8 @@ D’importants travaux ont été réalisés en 2020. De nombreux fonds cotés et
 
 - Un nouveau volet dédié à la souveraineté technologique a été introduit en 2020 dans la convention à la suite du redéploiement de 150 M€ en AE autorisé dans la loi du 30 juillet 2020 de finances rectificative pour 2020 (LFR n°3). Le dispositif « French Tech souveraineté (FTS) » est encadré par la convention entre l'État et Bpifrance du 11 décembre 2020 relative au programme d'investissements d'avenir (Action : « Grands défis », volet « French Tech Souveraineté »). Il a pour objectif renforcer l’autonomie de notre pays sur des technologies d’avenir et de sécuriser le développement de futurs leaders technologiques de rang mondial en capacité de renforcer la souveraineté française. A ce jour, le comité d'engagement a sélectionné 2 dossiers pour un montant total de 60 M€. Ce dernier se réunit régulièrement pour examiner l'opportunité de l'entrée en vivier des dossiers déposés. Pour rappel, ce volet constitue une préfiguration de l'ambition à développer dans le cadre du PIA 4 (action 5 du programme 424).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p081-t697 pages=81 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2492,10 +2360,8 @@ D’importants travaux ont été réalisés en 2020. De nombreux fonds cotés et
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p082-t226 pages=82 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2593,7 +2459,7 @@ La maquette du volet dirigé a vocation à être complétée et modifiée dans l
 ### INDICATEUR 1.1 – Croissance du chiffre d’affaires des entreprises soutenues par le PIA 4
 
 <!-- tableau id=p086-t377 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2617,7 +2483,7 @@ Cet indicateur sera modifié et affiné dans le cadre du PLF 2023 afin de pouvoi
 ### INDICATEUR 2.1 – Effet de levier du PIA 4 sur des cofinancements publics et privés
 
 <!-- tableau id=p086-t744 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2648,10 +2514,8 @@ L'objectif recherché en 2021 est d'atteindre un effet de levier au moins égal 
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p088-t262 pages=88 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -2663,10 +2527,8 @@ L'objectif recherché en 2021 est d'atteindre un effet de levier au moins égal 
 | Total | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t438 pages=88 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -2683,10 +2545,8 @@ L'objectif recherché en 2021 est d'atteindre un effet de levier au moins égal 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p089-t263 pages=89 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -2698,10 +2558,8 @@ L'objectif recherché en 2021 est d'atteindre un effet de levier au moins égal 
 | Total | 2 500 000 000 | 10 000 000 000 | 12 500 000 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t438 pages=89 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- |
@@ -2716,10 +2574,8 @@ L'objectif recherché en 2021 est d'atteindre un effet de levier au moins égal 
 <!-- p. 90 -->
 <!-- entete-page: 90 Financement des investissements stratégiques Programme n° 424 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p090-t226 pages=90 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2738,10 +2594,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p091-t286 pages=91 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2760,20 +2614,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p092-t301 pages=92 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 12 500 000 000 | 1 500 000 000 | 11 000 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p092-t413 pages=92 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2785,10 +2635,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 1 500 000 000 3 100 000 000 3 125 000 000 3 275 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p092-t653 pages=92 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -2804,10 +2652,8 @@ Les autorisations d'engagement correspondant à l'intégralité du volet dirigé
 
 ### ACTION %
 
-### 01 – Programmes et équipements prioritaires de recherche
-
 <!-- tableau id=p093-t242 pages=93 -->
-01 – Programmes et équipements prioritaires de recherche
+- **Titre** : 01 – Programmes et équipements prioritaires de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2836,10 +2682,8 @@ Les CP demandés pour 2022 s'élèvent à 300 M€ et permettront de financer l
 <!-- p. 94 -->
 <!-- entete-page: 94 Financement des investissements stratégiques Programme n° 424 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p094-t160 pages=94 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2850,10 +2694,8 @@ Les CP demandés pour 2022 s'élèvent à 300 M€ et permettront de financer l
 
 ### ACTION %
 
-### 02 – Maturation de technologies, R&D, valorisation de la recherche
-
 <!-- tableau id=p094-t325 pages=94 -->
-02 – Maturation de technologies, R&D, valorisation de la recherche
+- **Titre** : 02 – Maturation de technologies, R&D, valorisation de la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2876,10 +2718,8 @@ Un montant de 150 M€ est prévu en CP en 2022, répartie entre les opérateur
 <!-- p. 95 -->
 <!-- entete-page: PLF 2022 Financement des investissements stratégiques JUSTIFICATION AU PREMIER EURO Programme n° 424 95 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t151 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2890,10 +2730,8 @@ Un montant de 150 M€ est prévu en CP en 2022, répartie entre les opérateur
 
 ### ACTION %
 
-### 03 – Démonstration en conditions réelles, amorçage et premières commerciales
-
 <!-- tableau id=p095-t316 pages=95 -->
-03 – Démonstration en conditions réelles, amorçage et premières commerciales
+- **Titre** : 03 – Démonstration en conditions réelles, amorçage et premières commerciales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2930,10 +2768,8 @@ De nombreux dispositifs sont déjà ouverts et/ou en cours de sélection. A titr
 
 - Deux AAP ont été lancés dans le secteur culturel en juillet 2021, dont l'opérateur est la Caisse des dépôts, relatifs à l'"Expérience augmentée du spectacle vivant" et la "numérisation du patrimoine et de l’architecture".
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p096-t411 pages=96 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2944,10 +2780,8 @@ De nombreux dispositifs sont déjà ouverts et/ou en cours de sélection. A titr
 
 ### ACTION %
 
-### 04 – Soutien au déploiement
-
 <!-- tableau id=p096-t576 pages=96 -->
-04 – Soutien au déploiement
+- **Titre** : 04 – Soutien au déploiement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2976,10 +2810,8 @@ De nombreux dispositifs sont déjà ouverts. A titre d'exemples :
 
 - Un AAP dans le secteur culturel en juillet 2021, dont l'opérateur est la Caisse des dépôts, relatif à la "recherche d'alternatives vertes".
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p097-t569 pages=97 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2990,10 +2822,8 @@ De nombreux dispositifs sont déjà ouverts. A titre d'exemples :
 
 ### ACTION %
 
-### 05 – Accélération de la croissance (fonds propres)
-
 <!-- tableau id=p097-t734 pages=97 -->
-05 – Accélération de la croissance (fonds propres)
+- **Titre** : 05 – Accélération de la croissance (fonds propres)
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3020,10 +2850,8 @@ Enfin, une enveloppe, dont le montant reste à déterminer, constituera une dota
 
 Les fonds propres du PIA sont souscrits par tranche et transitent par le compte d'affectation spéciale "participations financières de l'État". Un montant de 500 M€ en CP est ainsi demandé pour 2022.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p098-t483 pages=98 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3037,10 +2865,8 @@ Les fonds propres du PIA sont souscrits par tranche et transitent par le compte 
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p099-t226 pages=99 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3122,7 +2948,7 @@ La maquette du volet structurel a vocation à être complétée et modifiée dan
 ### INDICATEUR 1.1 – Nombre de start-ups accompagnées par le PIA 4
 
 <!-- tableau id=p104-t365 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3140,7 +2966,7 @@ Cet indicateur sera modifié et affiné dans le cadre du PLF 2023, notamment au 
 ### INDICATEUR 1.2 – Écart entre la croissance des entreprises aidées par Bpifrance financement et celle des entreprises comparables
 
 <!-- tableau id=p104-t642 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3187,10 +3013,8 @@ A titre d'illustration, les résultats pour 2020 étaient d'un taux de 13,6 % e
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p106-t262 pages=106 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -3199,10 +3023,8 @@ A titre d'illustration, les résultats pour 2020 étaient d'un taux de 13,6 % e
 | Total | 11 000 000 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p106-t389 pages=106 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -3216,10 +3038,8 @@ A titre d'illustration, les résultats pour 2020 étaient d'un taux de 13,6 % e
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p107-t263 pages=107 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -3228,10 +3048,8 @@ A titre d'illustration, les résultats pour 2020 étaient d'un taux de 13,6 % e
 | Total | 4 062 500 000 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p107-t390 pages=107 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -3240,10 +3058,8 @@ A titre d'illustration, les résultats pour 2020 étaient d'un taux de 13,6 % e
 | Total | 562 500 000 | 0 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p107-t588 pages=107 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3260,10 +3076,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p108-t286 pages=108 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3274,10 +3088,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p108-t501 pages=108 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3293,20 +3105,16 @@ TRANSFERTS EN CRÉDITS
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p109-t297 pages=109 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 4 062 500 000 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 562 500 000 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 3 500 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p109-t413 pages=109 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3318,10 +3126,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 495 821 863 937 500 000 880 000 000 1 197 678 137
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p109-t648 pages=109 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3337,10 +3143,8 @@ Les autorisations d'engagement correspondant à l'intégralité du volet structu
 
 ### ACTION 0,0 %
 
-### 01 – Financements de l'écosystème ESRI et valorisation
-
 <!-- tableau id=p110-t242 pages=110 -->
-01 – Financements de l'écosystème ESRI et valorisation
+- **Titre** : 01 – Financements de l'écosystème ESRI et valorisation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3375,10 +3179,8 @@ Au titre du présent programme, l'action est dotée d'une enveloppe d'1,25 Md�
 
 Les CP demandés pour 2022 au titre de la présente action s’élèvent à 125  M€ en subventions. Il est prévu de verser 100 M€ à l'ANR et 25 M€ à la Caisse des dépôts et consignations pour la mise en œuvre respective des appels à projets précités.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p111-t389 pages=111 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3389,10 +3191,8 @@ Les CP demandés pour 2022 au titre de la présente action s’élèvent à 125 
 
 ### ACTION 100,0 %
 
-### 02 – Aides à l'innovation « bottom-up »
-
 <!-- tableau id=p111-t554 pages=111 -->
-02 – Aides à l'innovation « bottom-up »
+- **Titre** : 02 – Aides à l'innovation « bottom-up »
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3421,10 +3221,8 @@ Les lauréats de ces premiers AAP lancés dans le cadre du PIA 4 seront annoncé
 
 Les CP demandés pour 2022 pour l'ensemble de l'action s'élèvent à 362,5 M€ qui seront principalement versés à Bpifrance, opérateur des 3 volets de l'action, ainsi qu'à la Caisse des dépôts et consignations pour la mise en œuvre du volet régionalisé.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p112-t675 pages=112 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3438,10 +3236,8 @@ Les CP demandés pour 2022 pour l'ensemble de l'action s'élèvent à 362,5 M�
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p113-t226 pages=113 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |

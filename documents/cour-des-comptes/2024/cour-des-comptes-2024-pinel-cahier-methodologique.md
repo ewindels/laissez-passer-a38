@@ -34,7 +34,6 @@ errata: []
 #### Septembre 2024
 
 <!-- p. 3 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -59,7 +58,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -81,12 +79,9 @@ Au vu du délai de deux années entre la déclaration et la constitution de la b
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-##### Tableau n° 1 : nombre de déclarations par millésime (2044-EB)
 
 <!-- tableau id=p006-t198 pages=6 -->
-Tableau n° 1 : nombre de déclarations par millésime (2044-EB)
+- **Titre** : Tableau n° 1 : nombre de déclarations par millésime (2044-EB)
 
 | Millésime de déclaration | Nombre de ligne au total (tout dispositif confondu) | Nombre de lignes identifiées comme correspondant à une déclaration Pinel |
 | --- | --- | --- |
@@ -105,9 +100,9 @@ Tableau n° 1 : nombre de déclarations par millésime (2044-EB)
 | 2018 | 60 759 | 54 070 |
 | 2019 | 46 441 | 41 934 |
 | 2020 | 37 526 | 32 473 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les bases de données de la DGFiP
+- **Source** : Cour des comptes d’après les bases de données de la DGFiP
+<!-- /tableau -->
 
 Cette base permet de recueillir chaque année plusieurs dizaines de milliers de déclarations individuelles, réparties en 131 variables, comprenant diverses informations concernant :
 
@@ -123,7 +118,6 @@ L’analyse de cette base a permis de recueillir des données permettant de géo
 
 <!-- p. 7 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 7 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La DGFiP n’a pas été en mesure de communiquer à la Cour le volume de déclarations concernées. Par ailleurs, les déclarations de 2021 et 2022 n’ont pas été fournies par la DGFiP.
 
@@ -151,7 +145,6 @@ POTE) des locataires et propriétaires Pinel.
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour a fait le choix de se placer au niveau du foyer fiscal et non au niveau de l’individu pour toute l’étude (rappel : à chaque foyer fiscal est associé un identifiant FIP - fichier d’imposition des personnes ; à chaque individu est associé un numéro d’inscription au fichier de simplification des procédures d’imposition (SPI) ; un FIP est constitué d’un ou deux numéros SPI1). Puisque la Cour s’intéresse aux trajectoires de revenus et qu’elle ne dispose de l’information de revenus qu’au niveau du foyer fiscal (i.e. la répartition des revenus par individu au sein du même foyer fiscal n’est pas connue), il lui a semblé préférable, pour des soucis d’interprétation et de cohérence, de se placer sur cette dimension.
 
@@ -171,7 +164,6 @@ Sur cette déclaration, les propriétaires doivent renseigner les nom et prénom
 
 <!-- p. 9 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 9 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 « hits » s’est avéré réduit, tous les locataires n’ayant pas été retrouvés par la DGFiP. Cela a conduit à une sous-population du nombre de véritables « locataires Pinel », nombre qu’il est donc impossible d’estimer.
 
@@ -197,7 +189,6 @@ Pour contourner cette difficulté, la Cour a tenté d’exploiter la base 2044, 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - il est possible d’avoir plusieurs locaux dans un même immeuble et de ne déclarer qu’un nom de locataire ;
 
@@ -219,7 +210,6 @@ Ainsi, d’une base initiale de 194 689 lignes comprenant des noms de locataires
 
 <!-- p. 11 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 11 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - Le problème des noms ne respectant pas la structure « NOM + PRENOM »
 
@@ -241,7 +231,6 @@ Rapporté à la base initiale des 243 931 déclarations Pinel, cela représente 
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### B - Analyse des profils des propriétaires et locataires de « logements Pinel »
 
@@ -259,7 +248,6 @@ Ainsi, pour chaque foyer fiscal de locataires, la Cour a analysé la composition
 
 <!-- p. 13 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 13 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Graphique n° 1 : distribution des écarts au plafond des ressources Pinel (en €)
 
@@ -275,7 +263,6 @@ La Cour part donc du postulat que la plupart de ces adresses n’ont pas été r
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les experts de la Cour ont retraité le plus de lignes possibles mais les données pour l’outre-mer, même retraitées, doivent être traitées avec précaution.
 
@@ -289,10 +276,8 @@ Les adresses ont ensuite été classées selon leur fiabilité de restitution, p
 
 - un code commune du logement identique à celui déclaré.
 
-##### Tableau n° 2 : nombre d’adresses certifiées pour les « logements Pinel »
-
 <!-- tableau id=p014-t455 pages=14 -->
-Tableau n° 2 : nombre d’adresses certifiées pour les « logements Pinel »
+- **Titre** : Tableau n° 2 : nombre d’adresses certifiées pour les « logements Pinel »
 
 |  | Nombre de lignes | Pourcentage |
 | --- | --- | --- |
@@ -303,9 +288,9 @@ Tableau n° 2 : nombre d’adresses certifiées pour les « logements Pinel »
 | dont outre-mer | 1 645 | 43,22 % |
 | dont hexagone | 50 844 | 21,17 % |
 | Total | 243 931 | 100,00 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les bases de données de la DGFiP
+- **Source** : Cour des comptes d’après les bases de données de la DGFiP
+<!-- /tableau -->
 
 La distinction outre-mer/hexagone confirme la différence de qualité des déclarations d’adresse. Tandis que 78,82 % des logements dans l’hexagone ont une adresse fiable, ce taux n’est que de 56,78 % pour les logements situés outre-mer.
 
@@ -313,14 +298,11 @@ La distinction outre-mer/hexagone confirme la différence de qualité des décla
 
 <!-- p. 15 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 15 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un même travail a été effectué sur les adresses des propriétaires. La localisation exacte du logement du propriétaire n’intéressait pas en soit la Cour, mais elle a permis de calculer la distance entre ces logements et les investissements Pinel.
 
-##### Tableau n° 3 : nombre de lignes correspondant à des adresses certifiées pour les logements des propriétaires
-
 <!-- tableau id=p015-t275 pages=15 -->
-Tableau n° 3 : nombre de lignes correspondant à des adresses certifiées pour les logements des propriétaires
+- **Titre** : Tableau n° 3 : nombre de lignes correspondant à des adresses certifiées pour les logements des propriétaires
 
 |  | Nombre de lignes | Pourcentage |
 | --- | --- | --- |
@@ -331,9 +313,9 @@ Tableau n° 3 : nombre de lignes correspondant à des adresses certifiées pour 
 | dont outre-mer | 1 924 | 40,55 % |
 | dont hexagone | 36 670 | 15,33 % |
 | Total | 243 931 | 100,00 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les bases de données de la DGFiP
+- **Source** : Cour des comptes d’après les bases de données de la DGFiP
+<!-- /tableau -->
 
 ### B - L’estimation du nombre de logements du dispositif Pinel
 
@@ -349,7 +331,6 @@ De plus, il n’a pas été identifié une correspondance toujours exacte entre 
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Une seconde difficulté : le cas des sociétés civiles immobilières
 
@@ -371,7 +352,6 @@ De plus, lorsqu’on observe la distribution des prix d’achat, un pic se déta
 
 <!-- p. 17 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 17 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Graphique n° 2 : distribution des prix d’achat déclarés (2014-2020)
 
@@ -383,7 +363,6 @@ Source : Cour des comptes d’après les bases de données de la DGFiP
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une façon de vérifier la première hypothèse est de s’intéresser aux distributions des prix logements identifié de façon certaine comme des SCI. On en profite également pour étudier comment se répartissent deux autres variables très importantes pour identifier les SCI : les loyers et des surfaces.
 
@@ -397,7 +376,6 @@ Source : Cour des comptes d’après les bases de données de la DGFiP
 
 <!-- p. 19 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 19 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Graphique n° 6 : distribution comparée des surfaces entre les lignes identifiées comme SCI et les autres (2014-2020)
 
@@ -419,7 +397,6 @@ L’uniformisation des adresses via la Base Adresse Nationale permet de compter 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cependant, l’hypothèse d’un unique « logement Pinel » par adresse est réfutée puisque la Cour a observé des immeubles presque entièrement dédiés au dispositif. En moyenne, il existe 4,5 déclarations associées à chaque adresse vérifiée7.
 
@@ -441,14 +418,11 @@ Il ne fait aucun doute que certains outliers relèvent d’erreurs. Des loyers m
 
 <!-- p. 21 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 21 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ainsi, différents critères ont été appliqués, menant à l’exclusion d’un certain nombre de lignes :
 
-##### Tableau n° 4 : critères d’exclusion des valeurs extrêmes, appliqué pour le calcul des loyers mensuel au m² pour les logements Pinel
-
 <!-- tableau id=p021-t246 pages=21 -->
-Tableau n° 4 : critères d’exclusion des valeurs extrêmes, appliqué pour le calcul des loyers mensuel au m² pour les logements Pinel
+- **Titre** : Tableau n° 4 : critères d’exclusion des valeurs extrêmes, appliqué pour le calcul des loyers mensuel au m² pour les logements Pinel
 
 | Critère d’exclusion de la ligne (soupçons d’erreur ou de part de logement) | Nombre de lignes exclues |
 | --- | --- |
@@ -457,9 +431,9 @@ Tableau n° 4 : critères d’exclusion des valeurs extrêmes, appliqué pour le
 | Surface < 15 m² et > 150 m² | \+ 256 |
 | Loyer au m² > 40 € / m² | \+ 13 |
 | Les 4 critères cumulés | 55 108 (23 % des déclarations) |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les bases de données de la DGFiP
+- **Source** : Cour des comptes d’après les bases de données de la DGFiP
+<!-- /tableau -->
 
 Un doute persistait sur la qualité des déclarations correspondant à des SCI. En effet, la déclaration ne précise pas s’il faut renseigner la part du loyer perçu ou le loyer total (idem pour la surface). Cependant, les lignes correspondant aux SCI clairement identifiées n’étaient pas trop surreprésentées dans les loyers au m² les plus élevés ou les plus faibles9, ce qui va dans le sens d’une certaine uniformité de remplissage (si la part de loyer a été renseignée, la surface a également été renseignée en tant que part, ce qui ne fausse pas les résultats. Il a donc été décidé de les conserver.
 
@@ -473,7 +447,6 @@ Pour les lignes restantes (188 823 déclarations), la Cour a comparé les loyers
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cependant, il s’agit seulement du loyer déclaré au moment de l’engagement locatif. La Cour ne dispose d’aucun moyen de vérifier le montant réel du loyer appliqué, ni de la possibilité de vérifier la continuité du respect du plafond pour les années suivantes.
 
@@ -495,7 +468,6 @@ La Cour est ici repartie des calculs de loyer au m² calculés pour la partie pr
 
 <!-- p. 23 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 23 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## V - Description de l’interface utilisateurs
 
@@ -507,7 +479,6 @@ Source : Cour des comptes
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette application permet à l’utilisateur de naviguer à différentes échelles pour localiser géographiquement les logements déclarés sur la déclaration 2044-EB. Les échelles disponibles sont : région, département, EPCI, commune.
 
@@ -527,7 +498,6 @@ livraison d’un immeuble neuf au sens de la TVA Ont ici été considérés comm
 
 <!-- p. 25 -->
 <!-- entete-page: MÉTHODOLOGIE DE TRAITEMENT DES BASES DE DONNÉES 25 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Carte n° 2 : interface utilisateur de l’application « Pinel_explore », zoom sur Bordeaux
 
@@ -540,7 +510,6 @@ Cette interface a été réalisée au profit de l’équipe de contrôle. Pour d
 [^12]: 12 8 adresses comptaient plus de 100 déclarations ; 133 adresses entre 50 et 99 déclarations ; et de façon générale, 5 752 adresses citées dans plus de 10 déclarations.
 
 <!-- p. 27 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -553,21 +522,18 @@ Cette interface a été réalisée au profit de l’équipe de contrôle. Pour d
 La Cour des comptes a conduit une enquête auprès des propriétaires de « logements Pinel ». Un questionnaire comportant 24 questions a été transmis par l’intermédiaire de l’association EDC et du réseau Citya à 19 354 de leurs adhérents, investisseurs Pinel. Ouverte du 18 novembre 2022 au 19 avril 2023, l’enquête a recueilli 1 807 réponses. Strictement anonymes, ces réponses n’ont pas fait l’objet de redressement. Les résultats de ce questionnaire sont présentés ci-dessous.
 
 <!-- p. 29 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉSULTATS DE L’ENQUÊTE RÉALISÉE AUPRÈS DES PROPRIÉTAIRES DE « LOGEMENTS PINEL »
 
 29
 
 <!-- p. 31 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉSULTATS DE L’ENQUÊTE RÉALISÉE AUPRÈS DES PROPRIÉTAIRES DE « LOGEMENTS PINEL »
 
 31
 
 <!-- p. 33 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -580,14 +546,12 @@ RÉSULTATS DE L’ENQUÊTE RÉALISÉE AUPRÈS DES PROPRIÉTAIRES DE « LOGEMENTS
 Cette enquête a été réalisée par l’intermédiaire de l’association EDC, du gestionnaire de biens Citya et du réseau de la FNAIM. Le sondage portait principalement sur la connaissance du locataire de « logements Pinel », mais également leur parcours et satisfaction. Il a été préparé par la Cour des comptes, puis adressé directement aux locataires par les organismes précités. À aucun moment la Cour n’a eu accès aux données de contact des locataires. Ouverte du 5 janvier 2023 au 31 mars 2023, l’enquête a été envoyée à 5 000 locataires, dont 2 281 ont répondus. Strictement anonymes, ces réponses n’ont pas nécessité de redressement pour être analysées.
 
 <!-- p. 35 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉSULTATS DE L’ENQUÊTE RÉALISÉE AUPRÈS DES LOCATAIRES DE « LOGEMENTS PINEL »
 
 35
 
 <!-- p. 37 -->
-<!-- pied-page: L’aide fiscale à l’investissement locatif Pinel - septembre 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉSULTATS DE L’ENQUÊTE RÉALISÉE AUPRÈS DES LOCATAIRES DE « LOGEMENTS PINEL »
 

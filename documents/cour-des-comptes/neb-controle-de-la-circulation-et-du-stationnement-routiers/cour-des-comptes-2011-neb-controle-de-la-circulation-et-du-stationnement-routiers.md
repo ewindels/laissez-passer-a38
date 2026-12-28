@@ -222,9 +222,9 @@ Le nouveau périmètre du CAS, qui comporte trois nouveaux programmes, recouvre 
 | n°754 Collectivités territoriales (nouveau) | 657 091 719 | 657 091 719 | 51 % |
 | n°755 Désendettement de l’État (nouveau) | 440 817 185 | 440 817 185 | 34 % |
 | Total | 1 291 129 359 | 1 291 129 359 | 100 % |
-<!-- /tableau -->
 
-Source : LFI 2011
+- **Source** : LFI 2011
+<!-- /tableau -->
 
 #### 1 - Les recettes
 
@@ -255,9 +255,9 @@ Le montant total des amendes est en fait de 1 516 M€. Les recettes issues du p
 | › | Total du CAS | 332 | 358 | 959 | 942 | 1 291 | 1 300 | 86 % |
 | › | AFITF (9) | 125 | 181 |  |  | 125 | 181 | 12 % |
 | › | Total | 457 | 539 | 959 | 942 | 1 416 | 1 481 | 98 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses aux questionnaires CBCM, DB, DEMAT, DEPAFI, DGCL, DSCR.
+- **Source** : Cour des comptes à partir des réponses aux questionnaires CBCM, DB, DEMAT, DEPAFI, DGCL, DSCR.
+<!-- /tableau -->
 
 #### 2 - Les dépenses
 
@@ -299,10 +299,8 @@ e) Le programme n° 755 Désendettement de l’État.
 
 Pour ce programme, les AE et les CP votées en LFI ont été de 440,8 M€ et les crédits ouverts ont été de 464,9 M€. Les consommations d’AE et de CP au 31 décembre 2011 ont atteint 362,2 M€. Les crédits non consommés et reportables en fonction des recettes réelles ont été arrêtés à 70,4 M€ en AE et CP.
 
-##### Autorisations d’engagement (€)
-
 <!-- tableau id=p019-t585 pages=19 -->
-Autorisations d’engagement (€)
+- **Titre** : Autorisations d’engagement (€)
 
 |  | LFI | Crédits ouverts | Consom. nettes |
 | --- | --- | --- | --- |
@@ -312,9 +310,9 @@ Autorisations d’engagement (€)
 | n°754 Coll. territoriales | 657 091 719 | 684 241 691 | 60 000 000 |
 | n°755 Désendettement de | 440 817 185 | 464 893 574 | 362 183 391 |
 | TÉotal | 1 291 129 359 | 1 395 846 724 | 621 843 724 |
-<!-- /tableau -->
 
-Source: direction du budget et Cour des comptes  à partir de l'infocentre Indialolf
+- **Source** : direction du budget et Cour des comptes à partir de l'infocentre Indialolf
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -330,9 +328,9 @@ Source: direction du budget et Cour des comptes  à partir de l'infocentre India
 | n°754 Coll. territoriales | 657 091 719 | 684 241 691 | 59 632 996 |
 | n°755 Désendettement de l’État | 440 817 185 | 464 893 574 | 362 183 391 |
 | Total | 1 291 129 359 | 1 534 807 490 | 683 852 916 |
-<!-- /tableau -->
 
-Source: direction du budget et Cour des comptes  à partir de l'infocentre Indialolf
+- **Source** : direction du budget et Cour des comptes à partir de l'infocentre Indialolf
+<!-- /tableau -->
 
 #### 3 - Le solde du compte d’affectation spéciale
 
@@ -506,10 +504,8 @@ Les dépenses de ce programme s’élèvent 60 M€ en AE et à 59,6 M€ en CP 
 
 Le programme n°754 ne contient qu’une action (contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières) et des dépenses de titre 6 (dépenses d’intervention). Les sommes sont versées, en totalité et de façon automatique, aux communes et aux groupements de communes selon le nombre d’amendes dressées sur leurs territoires au cours de l’antépénultième exercice et aux départements en fonction de la longueur de leur voirie.
 
-##### Exécution 2011 - CP par titre et action (€)
-
 <!-- tableau id=p028-t518 pages=28 -->
-Exécution 2011 - CP par titre et action (€)
+- **Titre** : Exécution 2011 - CP par titre et action (€)
 
 |  | Titre 3 | Titre 5 | Titre 6 | Total |
 | --- | --- | --- | --- | --- |
@@ -522,9 +518,9 @@ Exécution 2011 - CP par titre et action (€)
 | 754 Coll. territoriales |  |  | 59 632 996 | 59 632 996 |
 | 755 État | 362 183 391 |  |  | 362 183 391 |
 | Total mission | 549 827 884 | 53 467 275 | 80 557 757 | 683 852 916 |
-<!-- /tableau -->
 
-Source : direction du budget et  Cour des comptes  à partir d’Indialolf
+- **Source** : direction du budget et Cour des comptes à partir d’Indialolf
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 29 -->
@@ -623,9 +619,9 @@ Les résultats progressent de façon continue de 2009 à 2011 sans évolution di
 | Radars passages à niveau | 0 | 2 | 0 | 2 |
 | Total radars sanction | 404 | 482 | 480 | 1 366 |
 | Total cumulé depuis 2003 | 2 711 | 3 193 | 3 673 |  |
-<!-- /tableau -->
 
-Source : DSCR
+- **Source** : DSCR
+<!-- /tableau -->
 
 b) Les autres programmes de la mission
 
@@ -688,9 +684,9 @@ Le compte d’affectation spéciale ne comporte pas de dépenses fiscales rattac
 | 754 Coll. territoriales |  |  | 59 632 996 |  |
 | 755 État | 362 183 391 |  |  | 362 183 391 |
 | Total mission | 549 827 884 | 53 467 275 | 80 557 757 | 683 852 916 |
-<!-- /tableau -->
 
-Source : direction du budget et  Cour des comptes  à partir de l'infocentre Indialolf
+- **Source** : direction du budget et Cour des comptes à partir de l'infocentre Indialolf
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE CONTROLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS 35 -->
@@ -720,9 +716,9 @@ Jusqu’en 2011, le produit des amendes de police relevait d’un prélèvement 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | TCAM15 |
 | --- | --- | --- | --- | --- | --- | --- |
 | P754 Coll.territoriales (*) (**) | 439,6 | 583,1 | 485,7 | 620,2 | 646,3 | 8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 (*) A partir du relevé de décisions du comité des finances locales (**) Versement est effectué en n+1 pour les communes et groupements
 

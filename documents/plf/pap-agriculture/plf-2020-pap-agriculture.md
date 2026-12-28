@@ -107,10 +107,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Agriculture alimentation forêt et affaires rurales
 
-#### MISSION
-
 <!-- tableau id=p007-t348 pages=7 -->
-MISSION
+- **Titre** : MISSION
 
 | AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES |  |
 | --- | --- |
@@ -160,8 +158,9 @@ Enfin, le programme 215 « Conduite et pilotage des politiques de l’agricultu
 
 #### ÉVOLUTION DES CRÉDITS
 
-<!-- tableau id=p009-t421 pages=9 unite="(en millions d'euros)" -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+<!-- tableau id=p009-t421 pages=9 -->
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+- **Unité** : (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -189,10 +188,9 @@ Le ministère porte la création d’un pôle agricole à Maisons-Alfort afin de
 <!-- p. 10 -->
 <!-- entete-page: 10 Agriculture alimentation forêt et affaires rurales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
-#### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
-<!-- tableau id=p010-t178 pages=10 unite="(en millions d'euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+<!-- tableau id=p010-t178 pages=10 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Unité** : (en millions d'euros)
 
 | Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -250,7 +248,7 @@ En 2020, 20 M€ de crédits de paiement sont réalloués en provenance du progr
 Le tableau ci-après récapitule les financements portés par le programme 149 qui contribuent aux dispositifs GPI. Concernant 2019, au-delà des données d'exécution au 30 juin, il est prévu de mobiliser au total 192 M€ en AE sur le programme 149 au titre des mesures GPI. Les crédits de paiements seront ajustés en fonction du rythme de consommation des dispositifs.
 
 <!-- tableau id=p011-t504 pages=11 -->
-Le volet agricole du GPI est le suivant :
+- **Titre** : Le volet agricole du GPI est le suivant :
 
 | Volet Agricole du GPI | 2019 (exécution au 30/06) › AE (M€) | 2019 (exécution au 30/06) › CP (M€) | 2020 › AE (M€) | 2020 › CP (M€) |
 | --- | --- | --- | --- | --- |
@@ -268,10 +266,8 @@ Le volet agricole du GPI est le suivant :
 
 #### OBJECTIF: Combiner la performance économique et environnementale des exploitations agricoles, des filières agroalimentaires et forestières (P149)
 
-#### Indicateur : Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles (P149)
-
 <!-- tableau id=p012-t207 pages=12 -->
-Indicateur : Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles (P149)
+- **Titre** : Indicateur : Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles (P149)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -283,7 +279,7 @@ Indicateur : Concours publics à l'agriculture / Excédent brut d'exploitation 
 #### (P149)
 
 <!-- tableau id=p012-t304 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -295,7 +291,7 @@ Indicateur : Concours publics à l'agriculture / Excédent brut d'exploitation 
 #### Indicateur : Maîtrise de l'utilisation des pesticides et des antibiotiques (P206)
 
 <!-- tableau id=p012-t445 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -511,10 +507,8 @@ Au total, le programme 149 s'articule autour des huit actions suivantes :
 <!-- p. 21 -->
 <!-- entete-page: PLF 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de PRÉSENTATION STRATÉGIQUE la pêche et de l'aquaculture Programme n° 149 21 -->
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p021-t196 pages=21 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Combiner la performance économique et environnementale des exploitations |
 | --- | --- |
@@ -601,7 +595,7 @@ Cet enjeu est évalué par l'indicateur « Part des superficies cultivées en a
 #### INDICATEUR mission Concours publics à l'agriculture / Excédent brut d'exploitation des entreprises agricoles
 
 <!-- tableau id=p023-t573 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,7 +658,7 @@ Quant à la cible 2020, elle est maintenue à son niveau le plus élevé de la p
 #### INDICATEUR mission Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U.)
 
 <!-- tableau id=p024-t764 pages=24-25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -712,7 +706,7 @@ De manière générale, la dynamique d’évolution des surfaces cultivées en a
 #### INDICATEUR Evolution des parts de marché françaises à l'international pour les produits agricoles et agro-alimentaires, forêt-bois, bio-sources et le machinisme agricole
 
 <!-- tableau id=p026-t175 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -746,7 +740,7 @@ Au niveau financier, le MAA a affecté en 2018 près de 11 M€ aux actions inte
 #### INDICATEUR Récolte de bois rapportée à la production naturelle
 
 <!-- tableau id=p027-t163 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -814,7 +808,7 @@ Les cinq indicateurs suivants permettent d'évaluer cet objectif :
 #### INDICATEUR Poids de l'installation aidée
 
 <!-- tableau id=p028-t543 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -884,7 +878,7 @@ Les deux sous-indicateurs relatifs au « taux de maintien des exploitations aid
 #### INDICATEUR Part des bénéficiaires d'ICHN dans l'ensemble des demandeurs des aides PAC
 
 <!-- tableau id=p029-t689 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -919,7 +913,7 @@ De manière générale, les résultats prévisionnels de l'indicateur sont étab
 #### INDICATEUR Part des bénéficiaires du PCAE dans l'ensemble des demandeurs des aides PAC
 
 <!-- tableau id=p030-t631 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -952,7 +946,7 @@ L'atteinte de la cible repose sur des leviers d'action multiples, relatifs aux m
 #### INDICATEUR Part des surfaces forestières gérées de façon durable
 
 <!-- tableau id=p031-t427 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -998,7 +992,7 @@ Les leviers d'action contribuant à la réussite des objectifs visés portent no
 #### INDICATEUR Taux de bois façonnés en forêt domaniale
 
 <!-- tableau id=p032-t487 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1047,7 +1041,7 @@ Cet objectif est évalué par l’indicateur coût de gestion des aides PAC, ain
 #### INDICATEUR Coût de gestion des aides PAC
 
 <!-- tableau id=p033-t504 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,7 +1069,7 @@ En raison des difficultés rencontrées dans le calcul de cet indicateur liées 
 #### INDICATEUR Taux de dossiers (1er pilier, ICHN, MAEC-BIO) payés dans les délais prévus
 
 <!-- tableau id=p034-t334 pages=34 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1118,7 +1112,7 @@ Le contrôle des pêches maritimes par les États membres est un enjeu majeur de
 #### INDICATEUR Ratio du nombre d'inspections en mer pilotées par le Centre National de Surveillance des Pêches (CNSP) au regard des inspections déclarées dans la base SATI
 
 <!-- tableau id=p035-t390 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1142,7 +1136,7 @@ Le principal levier d’action est la tenue régulière de réunion du comité n
 #### INDICATEUR Contrôles menés dans le cadre de la politique commune des pêches
 
 <!-- tableau id=p035-t711 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,7 +1164,7 @@ Maintenir une réalisation à 100% est un enjeu majeur dans le cadre de la PCP, 
 #### INDICATEUR Réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC)
 
 <!-- tableau id=p036-t491 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1201,10 +1195,8 @@ L’indicateur disponible depuis 2018 atteint 10% la première année. Ce faible
 
 #### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p038-t262 pages=38 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1219,10 +1211,8 @@ L’indicateur disponible depuis 2018 atteint 10% la première année. Ce faible
 | Total | 668 056 583 | 5 514 491 | 1 115 136 498 | 38 123 889 | 1 826 831 461 | 0 |
 <!-- /tableau -->
 
-#### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t538 pages=38 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1242,10 +1232,8 @@ L’indicateur disponible depuis 2018 atteint 10% la première année. Ce faible
 
 #### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t263 pages=39 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1260,10 +1248,8 @@ L’indicateur disponible depuis 2018 atteint 10% la première année. Ce faible
 | Total | 678 742 608 | 6 371 265 | 961 902 921 | 32 061 593 | 1 679 078 387 | 0 |
 <!-- /tableau -->
 
-#### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t538 pages=39 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1281,10 +1267,8 @@ L’indicateur disponible depuis 2018 atteint 10% la première année. Ce faible
 <!-- p. 40 -->
 <!-- entete-page: 40 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p040-t226 pages=40 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1320,10 +1304,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
-
-<!-- tableau id=p041-t425 pages=41-44 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
+<!-- tableau id=p041-t425 pages=41-44 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -1366,10 +1349,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
 <!-- p. 45 -->
 <!-- entete-page: PLF 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la pêche et de l'aquaculture Programme n° 149 45 -->
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
-
-<!-- tableau id=p045-t150 pages=45 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
+<!-- tableau id=p045-t150 pages=45 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -1385,10 +1367,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 <!-- p. 46 -->
 <!-- entete-page: 46 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
-
-<!-- tableau id=p046-t179 pages=46 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
+<!-- tableau id=p046-t179 pages=46 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -1441,10 +1422,8 @@ Les transferts impactant le programme 149 sont les suivants :
 <!-- p. 48 -->
 <!-- entete-page: 48 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p048-t136 pages=48 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1456,10 +1435,8 @@ TRANSFERTS EN CRÉDITS
 | Pite Chlordécone | ► 162 |  |  |  | - 250 000 | - 250 000 | - 250 000 | - 250 000 |
 <!-- /tableau -->
 
-#### TRANSFERTS EN ETPT
-
 <!-- tableau id=p048-t317 pages=48 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1475,10 +1452,8 @@ TRANSFERTS EN ETPT
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p049-t256 pages=49 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1494,10 +1469,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux |  | 1 768 846 861 | 153 640 405 | 111 363 253 | 891 988 451 |
 <!-- /tableau -->
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p049-t576 pages=49 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -1513,10 +1486,8 @@ L'évolution entre les restes à payer constatés au 31 décembre 2018 et le pr�
 
 #### ACTION n° 21 11,9%
 
-#### Adaptation des filières à l'évolution des marchés
-
 <!-- tableau id=p050-t218 pages=50 -->
-Adaptation des filières à l'évolution des marchés
+- **Titre** : Adaptation des filières à l'évolution des marchés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1565,10 +1536,8 @@ La mise en œuvre de ce volet est notamment assurée par FranceAgriMer et l’Ag
 
 Le cas échéant, des dispositifs répondant aux diverses crises traversées par les filières sont mis en place plus particulièrement par FranceAgriMer.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p051-t206 pages=51 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1696,10 +1665,8 @@ Ces crédits financent des contributions obligatoires de la France aux organisat
 <!-- p. 54 -->
 <!-- entete-page: 54 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p054-t148 pages=54 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1711,10 +1678,8 @@ Marque du soutien aux investissements structurants dans les filières que prévo
 
 #### ACTION n° 22 0,3%
 
-#### Gestion des crises et des aléas de la production agricole
-
 <!-- tableau id=p054-t349 pages=54 -->
-Gestion des crises et des aléas de la production agricole
+- **Titre** : Gestion des crises et des aléas de la production agricole
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1724,10 +1689,8 @@ Gestion des crises et des aléas de la production agricole
 
 L’action « gestion des crises et des aléas de production » fournit un appui financier à des exploitations en difficultés structurelles ou conjoncturelles.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t493 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1769,10 +1732,8 @@ Ce dispositif est payé par FranceAgriMer.
 
 #### ACTION n° 23 7,0%
 
-#### Appui au renouvellement et à la modernisation des exploitations agricoles
-
 <!-- tableau id=p055-t315 pages=55 -->
-Appui au renouvellement et à la modernisation des exploitations agricoles
+- **Titre** : Appui au renouvellement et à la modernisation des exploitations agricoles
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1795,10 +1756,8 @@ Ce dispositif est complété depuis 2018 par la mise en place des nouveaux instr
 <!-- p. 56 -->
 <!-- entete-page: 56 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de la pêche et de l'aquaculture Programme n° 149 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p056-t152 pages=56 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1869,10 +1828,8 @@ Ces crédits sont mobilisés à la fois pour financer les subventions à l’inv
 
 Pour ce qui concerne les aides aux investissements sous forme de subvention (PCAE), celles-ci sont cofinancées par le FEADER à hauteur de 63 % dans les régions de transition et de 53 % dans les autres régions. Ce dispositif est payé par l’ASP, ou, en Corse, par l’ODARC.
 
-#### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p057-t587 pages=57 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1895,10 +1852,8 @@ Ce dispositif est complété par la mise en place des nouveaux instruments finan
 
 #### ACTION n° 24 31,3%
 
-#### Gestion équilibrée et durable des territoires
-
 <!-- tableau id=p058-t399 pages=58 -->
-Gestion équilibrée et durable des territoires
+- **Titre** : Gestion équilibrée et durable des territoires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1937,10 +1892,8 @@ Les crédits de l’action permettent également de financer des études qui s'i
 
 Le cheval est une composante importante du développement des territoires ruraux, la base d'une filière créatrice d'emplois et le support d'activités sportives, sociales et culturelles. On compte ainsi 1 000 000 d'équidés, 30 000 élevages, 240 hippodromes (la moitié du parc européen), 9000 centres équestres et fermes équestres,  près de  700 000 licenciés en équitation (3ème fédération française). La pratique régulière de l’équitation concerne plus de   1,5 millions de français. Au total, la filière équine représente près de 180 000 emplois directs ou indirects. La politique du cheval vise ainsi à assurer le développement durable d'activités dans les territoires.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p059-t522 pages=59 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2096,10 +2049,8 @@ En fonction des modalités pratiques de mise en œuvre de ces études, une parti
 
 Ces crédits sont destinés au fonctionnement des syndicats agricoles conformément aux dispositions de la loi n°2001-1275 (article 124). Les crédits sont répartis chaque année entre les syndicats, selon une clef de répartition révisée par le décret n°2013-306 du 11 avril 2013, modifiant le décret n° 2002-451 du 2 avril 2002 relatif au financement des organisations syndicales d'exploitants agricoles.
 
-#### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p063-t703 pages=63 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2114,10 +2065,8 @@ Le volet agricole du Grand plan d'investissement apporte un soutien au changemen
 
 #### ACTION n° 25 6,4%
 
-#### Protection sociale
-
 <!-- tableau id=p064-t247 pages=64 -->
-Protection sociale
+- **Titre** : Protection sociale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2133,10 +2082,8 @@ Toutefois, avant sa disparition en 2021, un dispositif transitoire a été mis e
 
 L'action 25 finance aussi des actions relatives à la réglementation et la sécurité au travail .
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p064-t506 pages=64 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2178,10 +2125,8 @@ Ces crédits financent également les anciens dispositifs de désendettement soc
 
 #### ACTION n° 26 13,3%
 
-#### Gestion durable de la forêt et développement de la filière bois
-
 <!-- tableau id=p065-t603 pages=65 -->
-Gestion durable de la forêt et développement de la filière bois
+- **Titre** : Gestion durable de la forêt et développement de la filière bois
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2239,10 +2184,8 @@ Au-delà des soutiens financiers aux activités des établissements cités ci-de
 
 Le fonds finance également des actions d'animation, études, recherche et innovation destinées à favoriser l'évolution et l'adaptation de la production forestière face au changement climatique et face aux demandes du marché.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t338 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2376,10 +2319,8 @@ Les actions menées au niveau local par les services déconcentrés de l’État
 <!-- p. 71 -->
 <!-- entete-page: PLF 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 71 -->
 
-#### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p071-t158 pages=71 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2395,10 +2336,8 @@ En juillet 2019, le MAA a conclu une convention avec Bpifrance relative au dépl
 
 #### ACTION n° 27 27,0%
 
-#### Moyens de mise en oeuvre des politiques publiques et gestion des interventions
-
 <!-- tableau id=p071-t462 pages=71 -->
-Moyens de mise en oeuvre des politiques publiques et gestion des interventions
+- **Titre** : Moyens de mise en oeuvre des politiques publiques et gestion des interventions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2427,10 +2366,8 @@ Cette action regroupe les moyens de fonctionnement des opérateurs chargés de l
 
 L’IFCE, l’INAO, l’Agence BIO, FranceAgriMer, l’ODEADOM et l’ASP étant des opérateurs de l’État, des descriptions plus détaillées de leurs missions figurent dans le chapitre « Opérateurs » du projet annuel de performance.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t272 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2506,10 +2443,8 @@ Cette dotation vise à gérer les dépenses imprévisibles du programme 149, en 
 
 #### ACTION n° 28 2,8%
 
-#### Pêche et aquaculture
-
 <!-- tableau id=p074-t162 pages=74 -->
-Pêche et aquaculture
+- **Titre** : Pêche et aquaculture
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2533,10 +2468,8 @@ Les crédits du programme assurent la majeure partie des contreparties financiè
 
 Enfin la mise en œuvre de la PCP s’appuie, dans le cadre de la politique maritime, sur des services locaux, directions interrégionales de la mer (DIRM), directions de la mer (DM) et délégations à la mer et au littoral (DML) des directions départementales des territoires et de la mer (DDTM) dont les moyens sont portés par le programme Sécurité et affaires maritimes (205).
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t642 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2627,10 +2560,9 @@ Le montant des CPN programmées pour la période 2015/2017 a été communiqué �
 
 #### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p077-t218 pages=77-78 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p077-t218 pages=77-78 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2683,10 +2615,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 #### CONSOLIDATION DES EMPLOIS
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p078-t434 pages=78 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2706,10 +2636,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 79 -->
 <!-- entete-page: PLF 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de JUSTIFICATION AU PREMIER EURO la pêche et de l'aquaculture Programme n° 149 79 -->
 
-#### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p079-t139 pages=79 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -2755,10 +2683,9 @@ Les ressources de l’établissement sont principalement constituées par les su
 <!-- p. 81 -->
 <!-- entete-page: PLF 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 81 -->
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p081-t150 pages=81-82 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p081-t150 pages=81-82 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2836,7 +2763,9 @@ La majorité des crédits d'intervention versés à l'ASP sont gérés en compte
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p082-t563 pages=82 unite="(en ETPT)" -->
+<!-- tableau id=p082-t563 pages=82 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 183,00 | 2 155,00 |
@@ -2883,10 +2812,9 @@ Ce COP comprend 11 indicateurs, dont 8 indicateurs concourent au suivi de la mis
 
 Pour faciliter et guider la mise en œuvre de ce COP par tous les agents du CNPF, l'établissement a élaboré un projet d'établissement sous forme de plan d’actions qui détaille les objectifs de ce contrat afin d'en assurer sa réussite.
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p083-t713 pages=83-84 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p083-t713 pages=83-84 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2916,7 +2844,9 @@ Sur le programme 149 : la subvention pour charges de service public (SCSP) est 
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p084-t528 pages=84 unite="(en ETPT)" -->
+<!-- tableau id=p084-t528 pages=84 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 450,00 | 451,00 |
@@ -2955,10 +2885,9 @@ Au titre de ses missions, FranceAgriMer intervient dans de nombreux domaines : 
 
 Les recettes budgétaires de FranceAgriMer sont principalement constituées par les versements effectués par l’État et l'Union européenne. Des crédits issus du compte d'affectation spécial « Développement agricole et rural » (CASDAR) complètent ses recettes.
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p085-t535 pages=85-86 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p085-t535 pages=85-86 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3004,7 +2933,9 @@ En ce qui concerne les SCSP, la différence entre le montant de SCSP 2019 figura
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p086-t629 pages=86 unite="(en ETPT)" -->
+<!-- tableau id=p086-t629 pages=86 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 040,00 | 1 012,00 |
@@ -3038,10 +2969,9 @@ L'Agence Bio, groupement d'intérêt public créé en 2001, est chargée du dév
 
 En 2019, outre le COP, le second schéma de stratégie immobilière (SPSI) a été approuvé. La refonte du système d’information de l’Agence Bio a été engagé ainsi qu’un projet « cartobio » de cartographie des surfaces en agriculture biologique.
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p087-t565 pages=87 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p087-t565 pages=87 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3059,7 +2989,9 @@ Au titre de 2020, le montant brut de subvention pour charges de service public p
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p088-t190 pages=88 unite="(en ETPT)" -->
+<!-- tableau id=p088-t190 pages=88 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 16,00 | 20,00 |
@@ -3080,10 +3012,9 @@ L'Institut français du cheval et de l'équitation (IFCE) a été créé le 1er�
 <!-- p. 89 -->
 <!-- entete-page: PLF 2020 Compétitivité et durabilité de l'agriculture de l'agroalimentaire de la forêt de OPÉRATEURS la pêche et de l'aquaculture Programme n° 149 89 -->
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p089-t178 pages=89 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p089-t178 pages=89 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3108,7 +3039,9 @@ Les financements de l'Etat à l'IFCE pour l'année 2020 sont constitués de 45 M
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p089-t623 pages=89 unite="(en ETPT)" -->
+<!-- tableau id=p089-t623 pages=89 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 725,00 | 695,00 |
@@ -3138,10 +3071,9 @@ L'Institut national de l'origine et de la qualité (INAO) assure la gestion de l
 
 Les recettes budgétaires de l'INAO sont principalement constituées par les versements effectués par l’État.
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p090-t491 pages=90 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p090-t491 pages=90 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3159,7 +3091,9 @@ Au titre de 2020, le montant brut de subvention pour charges de service public p
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p091-t167 pages=91 unite="(en ETPT)" -->
+<!-- tableau id=p091-t167 pages=91 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 235,00 | 235,00 |
@@ -3185,10 +3119,9 @@ Office aux compétences régionales et multisectorielles créé en 1984, l'ODEAD
 
 - poursuivre la modernisation et l’optimisation de l’organisation interne et des moyens afin d’améliorer l’efficience et la qualité de l’action publique.
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p091-t673 pages=91 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p091-t673 pages=91 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3206,7 +3139,9 @@ Au titre de 2020, le montant brut de subvention pour charges de service public p
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p092-t350 pages=92 unite="(en ETPT)" -->
+<!-- tableau id=p092-t350 pages=92 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 41,00 | 41,00 |
@@ -3237,10 +3172,9 @@ L’Office national des forêts (ONF) est un établissement public à caractère
 
 Afin d’assurer la pérennité de l’établissement, un contrat d’objectifs et de performance (COP) pour la période 2016-2020, adopté par le conseil d’administration du 17 décembre 2015, a été signé le 7 mars 2016 entre l’ONF, l’État et la Fédération nationale des communes forestières (FNCoFor). Ce COP fixait une série d’objectifs ambitieux pour la forêt publique tant pour la forêt domaniale que pour les forêts des collectivités. Deux engagements importants sont pris par la FNCoFor dans le COP : l’un sur l’accroissement de la mobilisation du bois en forêt des collectivités, l’autre sur le regroupement de la gestion des forêts. Le rapport de 2019 sur l'évaluation du COP 2016-2020 de l'ONF a été l'occasion pour le Gouvernement de réaffirmer son attachement à une politique forestière ambitieuse dans le cadre de laquelle la forêt publique joue un rôle moteur. Il a d'ores et déjà permis à l'État de définir ses orientations et de les présenter au conseil d'administration de l'ONF du 27 juin 2019. Ce rapport constituera une contribution à la préparation du prochain contrat de l'ONF. A cet égard, le Gouvernement souhaite que l'ONF maintienne une gestion multifonctionnelle des forêts publiques qui réponde aux enjeux du changement climatique, de développement de la filière forêt-bois, de préservation de la biodiversité et de développement des territoires ruraux. Les parties prenantes seront associées à ces travaux.
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p093-t424 pages=93 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p093-t424 pages=93 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3274,7 +3208,9 @@ Le ministère de l'agriculture a prévu pour 2020 une subvention pour charges de
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p094-t262 pages=94 unite="(en ETPT)" -->
+<!-- tableau id=p094-t262 pages=94 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 8 916,00 | 9 111,00 |
@@ -3409,7 +3345,7 @@ Cet objectif est repris dans le nouveau Programme national pour l'alimentation (
 #### INDICATEUR mission Maîtrise de l'utilisation des pesticides et des antibiotiques
 
 <!-- tableau id=p099-t558 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3491,7 +3427,7 @@ L'objectif de réduction de 50% d'ici 2021 fixé dans le plan Ecoantio est conse
 #### INDICATEUR Promotion de l'ancrage territorial de l'alimentation
 
 <!-- tableau id=p101-t609 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3545,7 +3481,7 @@ Enfin, les deux crises sanitaires de grande ampleur d'influenza aviaire hautemen
 #### INDICATEUR Suivi de l'activité de l'ANSES
 
 <!-- tableau id=p103-t177 pages=103 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3597,7 +3533,7 @@ Compte tenu de ces éléments, les cibles de 95 % en 2019 et 2020 sont maintenu
 #### INDICATEUR Suivi des non-conformités constatées lors des inspections
 
 <!-- tableau id=p104-t231 pages=104 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3661,7 +3597,7 @@ Enfin, un troisième indicateur porte sur le « taux de prélèvements disposant
 #### INDICATEUR Préparation à la gestion de risques sanitaires
 
 <!-- tableau id=p105-t747 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3700,7 +3636,7 @@ Ces travaux devraient favoriser la participation des services déconcentrés aux
 #### INDICATEUR Efficacité des services de contrôle sanitaire
 
 <!-- tableau id=p106-t542 pages=106 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3756,10 +3692,8 @@ La poursuite de l'amélioration dans la qualité des résultats est attendue pou
 
 #### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p108-t262 pages=108 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3773,10 +3707,8 @@ La poursuite de l'amélioration dans la qualité des résultats est attendue pou
 | Total | 316 967 114 | 172 426 289 | 8 000 000 | 72 760 048 | 570 153 451 | 10 707 500 |
 <!-- /tableau -->
 
-#### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p108-t513 pages=108 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3795,10 +3727,8 @@ La poursuite de l'amélioration dans la qualité des résultats est attendue pou
 
 #### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p109-t263 pages=109 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3812,10 +3742,8 @@ La poursuite de l'amélioration dans la qualité des résultats est attendue pou
 | Total | 308 959 606 | 160 742 978 | 6 500 000 | 59 653 000 | 535 855 584 | 0 |
 <!-- /tableau -->
 
-#### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p109-t513 pages=109 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3832,10 +3760,8 @@ La poursuite de l'amélioration dans la qualité des résultats est attendue pou
 <!-- p. 110 -->
 <!-- entete-page: 110 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p110-t226 pages=110 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3890,10 +3816,8 @@ Trois transferts modifient le périmètre du programme 206 :
 
 - 10 ETPT apprentis sont transférés depuis le programme 215.
 
-#### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p111-t682 pages=111 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3907,10 +3831,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 112 -->
 <!-- entete-page: 112 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### TRANSFERTS EN ETPT
-
 <!-- tableau id=p112-t161 pages=112 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -3922,10 +3844,9 @@ TRANSFERTS EN ETPT
 
 #### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-#### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p112-t392 pages=112 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p112-t392 pages=112 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3937,10 +3858,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | 4 695 | 0 | - 203 | 0 | \+300 | \+4 | \+296 | 4 792 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p112-t610 pages=112 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p112-t610 pages=112 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3967,10 +3887,9 @@ Le nombre de primo recrutements ne peut être déterminé a priori. Il sera ajus
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p113-t361 pages=113 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p113-t361 pages=113 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -3989,10 +3908,8 @@ La diminution de 213 ETPT dans les services départementaux correspond au transf
 
 La ligne "Autres" correspond aux 10 ETPT apprentis.
 
-#### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p113-t656 pages=113 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -4019,10 +3936,8 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  10
 
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 "Conduite et pilotage des politiques de l'agriculture". Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
-#### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p114-t400 pages=114 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -4072,10 +3987,8 @@ La ligne "Autres" de la rubrique "Autres variations des dépenses de personnel" 
 <!-- p. 116 -->
 <!-- entete-page: 116 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p116-t136 pages=116 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4086,10 +3999,8 @@ COÛTS ENTRÉE-SORTIE
 | Enseignants | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p116-t294 pages=116 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4128,10 +4039,8 @@ Les dépenses d’action sociale du programme sont présentées dans la partie j
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p117-t256 pages=117 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -4147,10 +4056,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 263 385 171 | 508 666 | 0 | 0 |
 <!-- /tableau -->
 
-#### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p117-t576 pages=117 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -4164,10 +4071,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 #### ACTION n° 01 6,5%
 
-#### Prévention et gestion des risques inhérents à la production végétale
-
 <!-- tableau id=p118-t218 pages=118 -->
-Prévention et gestion des risques inhérents à la production végétale
+- **Titre** : Prévention et gestion des risques inhérents à la production végétale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4193,10 +4098,8 @@ L’action des services s’appuie sur les dispositions du code rural et de la p
 
 Pour garantir la santé des végétaux, à l’échelon national, des conventions de délégation sont établies avec certains organismes spécialisés dans le contrôle et la certification de plants, selon des cahiers des charges précis. Au niveau régional, des missions peuvent aussi être déléguées aux fédérations régionales de défense contre les organismes nuisibles (FREDON) lorsqu'elles sont reconnues comme organismes à vocation sanitaire (OVS). Ces organismes délégataires doivent être accrédités par le COFRAC selon la norme ISO 17020.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p118-t650 pages=118 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4326,10 +4229,8 @@ La surveillance des organismes de quarantaine, au titre de la surveillance biolo
 
 #### ACTION n° 02 18,5%
 
-#### Lutte contre les maladies animales et protection des animaux
-
 <!-- tableau id=p122-t394 pages=122 -->
-Lutte contre les maladies animales et protection des animaux
+- **Titre** : Lutte contre les maladies animales et protection des animaux
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4352,10 +4253,8 @@ La présente action est encadrée par un corpus législatif et réglementaire, h
 <!-- p. 123 -->
 <!-- entete-page: PLF 2020 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 123 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p123-t192 pages=123 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4604,10 +4503,8 @@ Cette ligne porte les crédits pour les conventions dans le cadre de l’appel �
 
 #### ACTION n° 03 3,6%
 
-#### Prévention et gestion des risques sanitaires liés aux denrées alimentaires
-
 <!-- tableau id=p128-t402 pages=128 -->
-Prévention et gestion des risques sanitaires liés aux denrées alimentaires
+- **Titre** : Prévention et gestion des risques sanitaires liés aux denrées alimentaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4636,10 +4533,8 @@ Celle-ci est encadrée par un corpus législatif et réglementaire découlant di
 <!-- p. 129 -->
 <!-- entete-page: PLF 2020 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 129 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p129-t166 pages=129 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4740,10 +4635,8 @@ Les crédits de cette ligne correspondent à des transferts au titre de subvent
 
 #### ACTION n° 04 14,1%
 
-#### Actions transversales
-
 <!-- tableau id=p131-t507 pages=131 -->
-Actions transversales
+- **Titre** : Actions transversales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4782,10 +4675,8 @@ Les missions de la Brigade nationale d’enquêtes vétérinaires et phytosanita
 
 La refonte du système d'information de la Direction générale de l'alimentation (Resytal).
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p132-t492 pages=132 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4891,10 +4782,8 @@ Le CNA est l'instance de consultation sur la définition de la politique de l'al
 
 #### ACTION n° 05 0,7%
 
-#### Elimination des cadavres et des sous-produits animaux
-
 <!-- tableau id=p135-t363 pages=135 -->
-Elimination des cadavres et des sous-produits animaux
+- **Titre** : Elimination des cadavres et des sous-produits animaux
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4906,10 +4795,8 @@ La politique de sécurité sanitaire de l’alimentation prévoit l’interdicti
 
 Par ailleurs, du fait de la libéralisation du service public de l’équarrissage (SPE) depuis le 18 juillet 2009, cette action a pour objet le financement du coût de collecte et d’élimination des seuls cadavres d’animaux relevant de l’intérêt général (animaux morts en dehors des exploitations d’élevage). Cette action assure aussi un soutien aux exploitations situées en outre-mer pour la prise en charge du coût de collecte et d’élimination des cadavres d’animaux morts en exploitation agricole.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p135-t607 pages=135 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4939,10 +4826,8 @@ Le service public de l’équarrissage (SPE), financé par le programme 206, se 
 
 #### ACTION n° 06 55,8%
 
-#### Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
-
 <!-- tableau id=p136-t411 pages=136 -->
-Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
+- **Titre** : Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4952,10 +4837,8 @@ Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alim
 
 Cette action réunit, d’une part les crédits de personnel et de fonctionnement relatifs à l’action sociale ainsi qu' à la restauration collective au sein des DD(cs)PP et des services centraux de la direction générale de l’alimentation (DGAL) ; d’autre part, les crédits relatifs aux actions de communication et de sensibilisation de la DGAL à l’égard du grand public, dans les domaines animal et végétal.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p136-t579 pages=136 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4989,10 +4872,8 @@ Cette action regroupe les crédits relatifs aux dispositifs et actions de sensib
 
 #### ACTION n° 08 0,7%
 
-#### Qualité de l'alimentation et offre alimentaire
-
 <!-- tableau id=p137-t445 pages=137 -->
-Qualité de l'alimentation et offre alimentaire
+- **Titre** : Qualité de l'alimentation et offre alimentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5007,10 +4888,8 @@ La loi du 30 octobre 2018 pour l'équilibre des relations commerciales dans le s
 <!-- p. 138 -->
 <!-- entete-page: 138 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p138-t152 pages=138 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5073,10 +4952,9 @@ Les travaux du conseil national de la restauration collective (CNRC) seront pour
 
 #### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p140-t218 pages=140 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p140-t218 pages=140 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5108,10 +4986,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 #### CONSOLIDATION DES EMPLOIS
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p141-t195 pages=141 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5121,10 +4997,8 @@ EMPLOIS DES OPÉRATEURS
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-#### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p141-t408 pages=141 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -5172,10 +5046,9 @@ L'ANSES a revu son organisation en 2018 et s'est vu confier de nouvelles mission
 
 Dans le cadre de sa mission d'évaluation des produits du tabac et du vapotage débutée en 2016, l'ANSES a également constitué un groupe de travail « produits du tabac et du vapotage » qui a démarré ses travaux en 2018.
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p142-t674 pages=142-143 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p142-t674 pages=142-143 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5213,7 +5086,9 @@ Les financements de l'Etat à l'ANSES pour l'année 2020 sont constitués de sub
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p143-t646 pages=143 unite="(en ETPT)" -->
+<!-- tableau id=p143-t646 pages=143 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 370,00 | 1 404,00 |
@@ -5360,7 +5235,7 @@ L’effort de dématérialisation concerne également les données statistiques.
 #### INDICATEUR Taux d'utilisation des téléprocédures
 
 <!-- tableau id=p148-t556 pages=148 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5421,7 +5296,7 @@ Pour rappel, les aides de la politique agricole commune s'inscrivent dans une pr
 #### INDICATEUR Taux de dématérialisation des enquêtes statistiques régulières
 
 <!-- tableau id=p150-t158 pages=150 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5461,7 +5336,7 @@ Par ailleurs, s’agissant des personnels gérants, les efforts importants sont 
 #### INDICATEUR Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p151-t172 pages=151 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5486,7 +5361,7 @@ Le ministère veillera également à maintenir une gestion de proximité adapté
 #### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p151-t587 pages=151 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5525,7 +5400,7 @@ La politique achat et les fonctions immobilière et informatique répondent à u
 #### INDICATEUR Efficience de la fonction immobilière
 
 <!-- tableau id=p152-t431 pages=152 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5590,7 +5465,7 @@ L'opération de rénovation du bâtiment E est en phase étude. Il a été déci
 #### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p153-t544 pages=153 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5640,7 +5515,7 @@ Le ministère ne calculant pas les économies achats pour l’ensemble de ses ma
 #### INDICATEUR Efficience de la fonction informatique
 
 <!-- tableau id=p154-t482 pages=154 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5702,10 +5577,8 @@ Le budget est stabilisé et le planning tenu.
 
 #### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p156-t262 pages=156 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5716,10 +5589,8 @@ Le budget est stabilisé et le planning tenu.
 | Total | 544 104 672 | 58 656 794 | 10 000 000 | 1 550 000 | 614 311 466 | 5 450 000 |
 <!-- /tableau -->
 
-#### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p156-t464 pages=156 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5735,10 +5606,8 @@ Le budget est stabilisé et le planning tenu.
 
 #### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p157-t263 pages=157 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5749,10 +5618,8 @@ Le budget est stabilisé et le planning tenu.
 | Total | 555 574 243 | 55 524 924 | 5 031 951 | 1 600 000 | 617 731 118 | 4 796 000 |
 <!-- /tableau -->
 
-#### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p157-t465 pages=157 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5766,10 +5633,8 @@ Le budget est stabilisé et le planning tenu.
 <!-- p. 158 -->
 <!-- entete-page: 158 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p158-t226 pages=158 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5807,10 +5672,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 #### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-#### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p159-t505 pages=159 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5822,10 +5685,8 @@ TRANSFERTS EN CRÉDITS
 | Extension des crédits de fonctionnement du programme 333 aux territoires ultra-marins | ► 354 |  |  |  | -2 710 000 | -2 710 000 | -2 710 000 | -2 710 000 |
 <!-- /tableau -->
 
-#### TRANSFERTS EN ETPT
-
 <!-- tableau id=p159-t694 pages=159-160 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -5856,10 +5717,9 @@ Les mesures de transfert T2 comprennent :
 
 #### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-#### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p160-t521 pages=160 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p160-t521 pages=160 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5900,10 +5760,9 @@ Ce plafond est réparti entre quatre programmes :
 
 - et le programme "215 - Conduite et pilotage des politiques de l'agriculture" : 6 872 ETPT (dont - 130 ETPT de schémas d'emplois 2019 et 2020, - 202 ETPT de transfert sortant et -50 ETPT liés aux corrections techniques).
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p161-t463 pages=161 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p161-t463 pages=161 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5930,10 +5789,9 @@ Le nombre de primo recrutements ne peut être déterminé a priori. Il sera ajus
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p162-t187 pages=162 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p162-t187 pages=162 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -5954,10 +5812,8 @@ La catégorie "Opérateurs" comprend 45 ETPT affectés à l'INFOMA.
 
 La catégorie "Autres" comprend les agents mis à disposition ainsi que les élèves et stagiaires en école et les apprentis. Les transferts expliquent pour une large part la baisse des emplois prévue entre 2019 et 2020.
 
-#### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p162-t542 pages=162 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -5987,10 +5843,8 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  27
 
 Les indicateurs de gestion des ressources humaines sont retracés, au niveau ministériel, au sein de la partie "Objectifs et indicateurs de performance" du projet annuel de performance.
 
-#### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p163-t430 pages=163 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -6038,10 +5892,8 @@ La ligne "Autres" de la rubrique "Rebasage de dépenses au profil atypique - hor
 <!-- p. 165 -->
 <!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 165 -->
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p165-t136 pages=165 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6052,10 +5904,8 @@ COÛTS ENTRÉE-SORTIE
 | Enseignants | 52 165 | 61 832 | 63 362 | 45 658 | 54 164 | 55 398 |
 <!-- /tableau -->
 
-#### MESURES CATÉGORIELLES
-
 <!-- tableau id=p165-t294 pages=165 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6085,10 +5935,8 @@ Concernant les autres mesures catégorielles, elles correspondent d'une part à 
 <!-- p. 166 -->
 <!-- entete-page: 166 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p166-t136 pages=166 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -6134,7 +5982,7 @@ EXPADON 2 est un projet qui vise à permettre la demande en ligne des certificat
 #### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p167-t379 pages=167 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6144,7 +5992,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p167-t498 pages=167 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -6182,7 +6030,7 @@ Les principaux objectifs poursuivis sont les suivants :
 - la contribution active à la démarche d’urbanisation des SI de l’État par la mise en place d’une infrastructure mutualisée de diffusion de données géographiques.
 
 <!-- tableau id=p168-t368 pages=168 -->
-La sécurisation du programme passe par une organisation du programme partagée par les acteurs et validées par la DINSIC. Le pilotage du programme est optimal à ce stade.
+- **Titre** : La sécurisation du programme passe par une organisation du programme partagée par les acteurs et validées par la DINSIC. Le pilotage du programme est optimal à ce stade.
 
 | Année de lancement du projet | 2016 |
 | --- | --- |
@@ -6193,7 +6041,7 @@ La sécurisation du programme passe par une organisation du programme partagée 
 #### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p168-t444 pages=168 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6203,7 +6051,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p168-t563 pages=168 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -6234,7 +6082,7 @@ RESYTAL est un projet de refonte du système d’information de la DGAL qui port
 #### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p169-t192 pages=169 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6244,7 +6092,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p169-t310 pages=169 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -6272,7 +6120,7 @@ SIRENA est un projet de rénovation des applications de l’enseignement agricol
 #### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p169-t609 pages=169 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6282,7 +6130,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p169-t728 pages=169 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -6297,10 +6145,8 @@ Le cycle 1 a été mis en service le 31 décembre 2018. Le ministère a été so
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p170-t214 pages=170 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -6344,10 +6190,8 @@ Le montant des engagements non couverts au 31 décembre 2019 devrait être de 45
 
 #### ACTION n° 01 32,0%
 
-#### Moyens de l'administration centrale
-
 <!-- tableau id=p171-t218 pages=171 -->
-Moyens de l'administration centrale
+- **Titre** : Moyens de l'administration centrale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6390,10 +6234,8 @@ L’action regroupe les sous actions suivantes :
 <!-- p. 172 -->
 <!-- entete-page: 172 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p172-t152 pages=172 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6468,7 +6310,7 @@ Pour les loyers privés, la revalorisation retenue est de 1,8 % (taux ILAT). Co
 A noter qu'en décembre 2017 a été renouvelé pour deux années (2018 et 2019) le marché interministériel de fourniture d'électricité. En 2020, ce marché d'électricité sera à nouveau renouvelé pour deux à quatre années selon la taille des sites.
 
 <!-- tableau id=p173-t402 pages=173 -->
-Le tableau ci-dessous précise la répartition par poste de dépenses en AE et CP (en M€) :
+- **Titre** : Le tableau ci-dessous précise la répartition par poste de dépenses en AE et CP (en M€) :
 
 | Île-de-France | Loyers privés | Fluides | Total |
 | --- | --- | --- | --- |
@@ -6499,10 +6341,8 @@ Il s'agit d'une part des subventions versées aux établissements d’enseigneme
 
 #### ACTION n° 02 3,9%
 
-#### Évaluation de l'impact des politiques publiques et information économique
-
 <!-- tableau id=p174-t186 pages=174 -->
-Évaluation de l'impact des politiques publiques et information économique
+- **Titre** : Évaluation de l'impact des politiques publiques et information économique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6543,10 +6383,8 @@ Le programme d’études est établi chaque année par le comité de programmati
 
 Les interventions, menées dans le cadre des règlements européens, sont soumises périodiquement à évaluation conformément aux instructions de la Commission européenne. Ces évaluations sont cofinancées par l’Union européenne et en général confiées à des maîtres d’œuvre externes sélectionnés par le biais d’appels d’offres sous la conduite de comités d’évaluation composés en majorité de responsables de l’administration, mais ouverts à des personnalités extérieures.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p175-t254 pages=175 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6594,10 +6432,8 @@ Comme indiqué précédemment, les dépenses d’investissement programmées en 
 
 #### ACTION n° 03 53,1%
 
-#### Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer)
-
 <!-- tableau id=p176-t451 pages=176 -->
-Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer)
+- **Titre** : Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6658,10 +6494,8 @@ Au niveau national, le secrétariat général du ministère assure le pilotage s
 
 Au niveau régional, le préfet et, par délégation de celui-ci, le DRAAF répartissent conjointement les moyens entre les unités opérationnelles concernées (DRAAF et DDT pour l’essentiel).
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p177-t684 pages=177 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6706,10 +6540,8 @@ Autres Moyens AE = CP 2 942 589 € En 2017, les moyens de fonctionnement couran
 
 #### ACTION n° 04 11,0%
 
-#### Moyens communs
-
 <!-- tableau id=p179-t162 pages=179 -->
-Moyens communs
+- **Titre** : Moyens communs
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6756,10 +6588,8 @@ L’action comporte les postes suivants :
 <!-- p. 180 -->
 <!-- entete-page: 180 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p180-t152 pages=180 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6849,7 +6679,7 @@ Dépenses informatiques   AE = 14 078 356 €  CP = 13 485 453 €
 Le programme 215 regroupe les dépenses permettant d’assurer le fonctionnement des systèmes d’information pour l’ensemble des politiques publiques soutenues par le ministère hors modernisation du système d’information de l’alimentation (portée par le programme 206). Les besoins recensés pour l'exercice 2020 portent, d’une part, sur des dépenses récurrentes nécessaires au bon fonctionnement des systèmes d'information du ministère, d’autre part, sur le financement de programmes et projets essentiellement pluriannuels, validés et démarrés les années précédentes.
 
 <!-- tableau id=p181-t627 pages=181 -->
-Au sein de cette sous-action, les crédits (tous titres confondus) se répartissent de manière prévisionnelle de la façon suivante :
+- **Titre** : Au sein de cette sous-action, les crédits (tous titres confondus) se répartissent de manière prévisionnelle de la façon suivante :
 
 | Activités | AE | CP |
 | --- | --- | --- |
@@ -6978,10 +6808,9 @@ Les dépenses d’informatiques ont été détaillées dans la rubrique relative
 
 #### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-#### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p185-t218 pages=185 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p185-t218 pages=185 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6999,10 +6828,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 #### CONSOLIDATION DES EMPLOIS
 
-#### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p185-t566 pages=185 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7015,10 +6842,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 186 -->
 <!-- entete-page: 186 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-#### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p186-t139 pages=186 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -7054,10 +6879,9 @@ L’INFOMA a également mis en place fin 2018, dans le cadre de la préparation 
 <!-- p. 188 -->
 <!-- entete-page: 188 Conduite et pilotage des politiques de l'agriculture Programme n° 215 OPÉRATEURS PLF 2020 -->
 
-#### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p188-t150 pages=188 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p188-t150 pages=188 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7072,7 +6896,9 @@ Au titre de 2020, le montant brut de subvention pour charges de service public p
 
 #### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p188-t399 pages=188 unite="(en ETPT)" -->
+<!-- tableau id=p188-t399 pages=188 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 6,00 | 6,00 |

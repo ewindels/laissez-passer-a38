@@ -204,10 +204,8 @@ Source : Cour des comptes
 
 Dans cette deuxième année de mise en œuvre de la loi d’orientation et de programmation du ministère de l’intérieur (LOPMI), la mission Sécurités a vu ses crédits s’accroître de 3,2 % en autorisation d’engagement (après une hausse de 8,6 % en 2023) et de 5,4 % en crédits de paiement (+ 7 % en 2023). En volume, cette augmentation est à nouveau portée par la croissance des crédits de personnel (+ 4,9 % après +5,8 % en 2023), en conséquence de l’application des protocoles salariaux issus du Beauvau de la sécurité ainsi que des mesures générales de revalorisation de la fonction publique4. Les crédits hors titre 2 baissent quant à eux de 3,15 % en AE, mais après une forte hausse en 2023 (+ 20,38 %), et continuent à progresser en CP (+ 7,9 %, après +13,76 % en 2023 et même + 22 % en 2022).
 
-###### Tableau n° 1 : crédits ouverts par programme en loi de finances initiale pour 2024 (en Md€)
-
 <!-- tableau id=p015-t501 pages=15-16 -->
-Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale pour 2024 (en Md€)
+- **Titre** : Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale pour 2024 (en Md€)
 
 | En Md€ | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Évolution 2023 - 2024 › AE | Évolution 2023 - 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -239,10 +237,8 @@ Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale pour
 
 Source : LFI pour 2024
 
-###### Tableau n° 2 : mesures nouvelles en loi de finances initiale pour 2024 (en CP, en M€)
-
 <!-- tableau id=p016-t244 pages=16 -->
-Tableau n° 2 :  mesures nouvelles en loi de finances initiale pour 2024 (en CP, en M€)
+- **Titre** : Tableau n° 2 :  mesures nouvelles en loi de finances initiale pour 2024 (en CP, en M€)
 
 | Dépenses en CP, en M€ | LFI 2023 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -260,9 +256,9 @@ Tableau n° 2 :  mesures nouvelles en loi de finances initiale pour 2024 (en CP,
 | P152 | 1 555,17 | 61,36 | -170,70 | 40,40 | 1 486,23 |
 | P176 | 1 539,28 | 136,05 | 43,06 | 9,00 | 1 727,38 |
 | Total mission | 23 071,49 | 210,00 | 190,74 | 842,87 | 24 315,11 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 #### B - Des mesures de périmètre de très faible ampleur
 
@@ -313,10 +309,8 @@ Ainsi, en 2024, tous les programmes de la mission « Sécurités » ont dû gele
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 19 -->
 
-###### Tableau n° 3 : réserve de précaution de la mission Sécurités en 2024 (T2 dont CAS Pensions et HT2) (en M€ de CP)
-
 <!-- tableau id=p019-t148 pages=19 -->
-Tableau n° 3 :  réserve de précaution de la mission Sécurités en 2024 (T2 dont CAS Pensions et HT2) (en M€ de CP)
+- **Titre** : Tableau n° 3 :  réserve de précaution de la mission Sécurités en 2024 (T2 dont CAS Pensions et HT2) (en M€ de CP)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -336,9 +330,9 @@ Tableau n° 3 :  réserve de précaution de la mission Sécurités en 2024 (T2 d
 | › LFG | 48,8 | 315,0 | 356,0 | 87,5 | -7,8 | 40,2 |  | -15,3 | 397,0 | 427,4 |
 | › Solde | 48,8 | 295,0 | 356,0 | -46,9 | -15,6 | -12,5 |  | -46,3 | 389,2 | 189,3 |
 | Variation par rapport à LFI | 0,55% | 19,85% | 3,18% | -2,71% | -6,73% | -1,93% |  | -42,50% |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après responsables de programme et direction du budget
+- **Source** : Cour des comptes d’après responsables de programme et direction du budget
+<!-- /tableau -->
 
 Pour la gendarmerie nationale, l’intégralité de la réserve sur le T2 (44,5 M€) a été dégelée en fin de gestion pour financer des dépenses non budgétées liées aux JOP et à la crise en Nouvelle-Calédonie. Pour les crédits HT2, une première partie des crédits a été dégelée au cours du mois d’août à hauteur de 58 M€ AE et 41 M€ CP. Le reliquat (mise en réserve et surgel) a été dégelé début septembre pour financer l’emploi de la gendarmerie mobile, fortement sollicitée dans le cadre des JOP et de la crise en Nouvelle-Calédonie.
 
@@ -378,10 +372,8 @@ Enfin, s’agissant des fonds de concours et attribution de produits, la gendarm
 
 Le programme 161 – Sécurité civile a quant à lui reçu 25 M€ de fonds de concours, dont plus de la moitié au titre de la contribution des SDIS aux frais de fonctionnement de l'infrastructure partagée des transmissions (INPT). La participation de l’Union européenne a été nettement moins importante en 2024 qu’en 2023.
 
-###### Tableau n° 4 : mouvements des crédits de la mission sur 2024
-
 <!-- tableau id=p021-t495 pages=21-22 -->
-Tableau n° 4 :  mouvements des crédits de la mission sur 2024
+- **Titre** : Tableau n° 4 :  mouvements des crédits de la mission sur 2024
 
 | En M€ | Programme 152 › AE | Programme 152 › CP | Programme 176 › AE | Programme 176 › CP | Programme 161 › AE | Programme 161 › CP | Programme 207 › AE | Programme 207 › CP | Total des programmes › AE | Total des programmes › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,17 +412,15 @@ Du fait des faibles reports vers 2025, le taux de consommation des crédits disp
 
 La deuxième année de mise en œuvre de la loi d’orientation et de programmation du ministère de l’intérieur (LOPMI) a été marquée par une très forte hausse des dépenses de la mission Sécurités : si les autorisations d’engagement ont augmenté dans les mêmes proportions qu’en 2023 (5,3 %), les crédits de paiement ont progressé presque deux fois plus vite (9,6 % en exécution par rapport à 2023.) Contrairement à l’année précédente, où la hausse avait été portée presque exclusivement par les crédits ouverts en LFI, elle résulte en 2024 largement de la loi de fin de gestion (LFG).
 
-###### Tableau n° 5 : croissance des dépenses exécutées par la mission Sécurités à périmètre constant
-
 <!-- tableau id=p022-t557 pages=22 -->
-Tableau n° 5 :  croissance des dépenses exécutées par la mission Sécurités à périmètre constant
+- **Titre** : Tableau n° 5 :  croissance des dépenses exécutées par la mission Sécurités à périmètre constant
 
 |  | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Cumul sur 5 ans › AE | Cumul sur 5 ans › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Variation annuelle | 0,70 % | 2,70 % | 2,40 % | 1,80 % | 6,50 % | 5 % | 5,30 % | 5 % | 5,26 % | 9,64 % | 21,60 % | 23,64 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les crédits de la mission Sécurités ont fortement augmenté au cours des cinq dernières années (de près d’un quart), et tout particulièrement en 2024.
 
@@ -507,10 +497,8 @@ Au total, le schéma d’emplois, qui n’a qu’une portée indicative et non l
 
 ###### Tableau n° 6 : structure de la variation des dépenses de personnel (hors CAS Pensions)
 
-###### en 2024
-
 <!-- tableau id=p024-t221 pages=24 -->
-en 2024
+- **Titre** : en 2024
 
 | En M€ | P152 | P176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
@@ -526,9 +514,9 @@ en 2024
 | Rebasage de dépenses atypiques | 218,47 | 270,74 | 9,77 | 498,98 |
 | \+/- Mesures diverses | 42,01 | 1,31 | -0,39 | 42,93 |
 | Montant total exécuté 2024 | 5 101,42 | 7 923,78 | 156,36 | 13 181,56 |
-<!-- /tableau -->
 
-Source : responsables de programmes
+- **Source** : responsables de programmes
+<!-- /tableau -->
 
 [^10]: 10 Dans le détail, cela correspond à 862 ETP de plus pour le P152, et 197 ETP transférés vers d’autres programmes (dont 157 ETP du P152 vers le P176 pour l'ANFSI et 29 ETP vers le P216 pour l'ACMOSS). 11 Article 9 de la loi organique n° 2001-692 du 1 août 2001 relative aux lois de finances.
 
@@ -569,10 +557,8 @@ Cet écart concerne surtout la gendarmerie nationale (1,7 %), même si elle le r
 
 Contrairement à 2023, la sécurité civile n’atteint pas son plafond avec un écart passant de 7 à 43 (soit 1,6 %).
 
-###### Tableau n° 7 : évolution du plafond d’emplois
-
 <!-- tableau id=p025-t498 pages=25 -->
-Tableau n° 7 :  évolution du plafond d’emplois
+- **Titre** : Tableau n° 7 :  évolution du plafond d’emplois
 
 | En ETPT | + | 2018 | 2019 | 2019 (format 2020*) | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -585,9 +571,9 @@ Tableau n° 7 :  évolution du plafond d’emplois
 | › Exécution | P 161 | 2 444 | 2 454 | 2 453 | 2 454 | 2 470 | 2 438 | 2 460 | 2 632 |
 |  | Mission | 249 258 | 250 381 | 246 166 | 247 629 | 249 839 | 250 097 | 252 355 | 254 899 |
 | Écart entre le plafond et l’exécution |  | -4 701 | -4 071 | -4 071 | -2676 | -2 671 | -3 400 | -3 294 | -2 358 |
-<!-- /tableau -->
 
-Source : RAP 2018 à 2023 et responsables de programme. *Retraité des transferts d’effectifs en LFI 2020
+- **Source** : RAP 2018 à 2023 et responsables de programme. *Retraité des transferts d’effectifs en LFI 2020
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -600,28 +586,24 @@ Le programme 176 – Police nationale, qui représente plus de la moitié des cr
 
 Au total, les crédits consommés du titre 2 sont en hausse de 7,2 % pour la mission.
 
-###### Tableau n° 8 : Exécution des dépenses de titre 2 en 2024 (en €)
-
 <!-- tableau id=p026-t323 pages=26 -->
-Tableau n° 8 :  Exécution des dépenses de titre 2 en 2024 (en €)
+- **Titre** : Tableau n° 8 :  Exécution des dépenses de titre 2 en 2024 (en €)
 
 |  | P 161 › Crédits ouverts en LFI | P 161 › Crédits consommés | P 152 › Crédits ouverts en LFI | P 152 › Crédits consommés | P 176 › Crédits ouverts en LFI | P 176 › Crédits consommés | Mission › Crédits ouverts en LFI | Mission › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | 191,6 | 190,3 | 8 045,9 | 8 019,0 | 10 371,9 | 10 285,4 | 18 609,4 | 18 494,7 |
 | 2023 | 199,4 | 198,9 | 8 489,1 | 8 469,1 | 10 824,1 | 10 765,8 | 19 512,6 | 19 433,8 |
 | 2024 | 231,1 | 216,1 | 8 906,8 | 9 083,0 | 11 205,3 | 11 528,8 | 20 343,2 | 20 827,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données CHORUS. Note : CAS-pensions compris
+- **Source** : Cour des comptes, d’après les données CHORUS. Note : CAS-pensions compris
+<!-- /tableau -->
 
 ###### 2 - Des mises à disposition gratuites de personnel qui perdurent
 
 Dans la gendarmerie nationale, les mises à disposition sont payantes (pour 99 % d’entre elles) et progressent en 2023 (+ 18 ETP), alors que les quelques mises à disposition gratuites deviennent de plus en plus rares (- 5 ETP par rapport à 2023), baissant d’un tiers par rapport à 2020 (- 17 ETP). La mise à disposition auprès de l’Agence nationale de la cohésion des territoires (ANCT), jusqu’à présent gracieuse, est devenue payante (rétablissement de crédits) en 2024.
 
-###### Tableau n° 9 : effectifs de la mission mis à disposition
-
 <!-- tableau id=p026-t590 pages=26 -->
-Tableau n° 9 :  effectifs de la mission mis à disposition
+- **Titre** : Tableau n° 9 :  effectifs de la mission mis à disposition
 
 |  | P161 › Payante s | P161 › Gratuites | P152 › Payantes | P152 › Gratuites | P176 › Payantes | P176 › Gratuites | Mission › Payantes | Mission › Gratuites |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -630,9 +612,9 @@ Tableau n° 9 :  effectifs de la mission mis à disposition
 | 2022 | - | 3 | 4 862 | 43 | 122 | 152 | 4 984 | 198 |
 | 2023 | - | 3 | 4 827 | 38 | 111 | 135 | 4 938 | 176 |
 | 2024 | - | 3 | 4 845 | 33 | 213 | 141 | 5 058 | 177 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les responsables de programmes
+- **Source** : Cour des comptes, d’après les responsables de programmes
+<!-- /tableau -->
 
 Conformément aux recommandations réitérées de la Cour des comptes, la gendarmerie nationale a mis fin en 2024 à la mise à disposition auprès de l’Assemblée des départements de France qui ne respectait pas les conditions fixées à l’article L. 512-11 du code général de la fonction publique12. La gendarmerie nationale souhaite cependant maintenir celle auprès de l’association des maires de France (AMF) afin de permettre la réalisation de plusieurs projets en lien avec les élus communaux (application Gend’Elus, opération #présentpourlesélus, partenariat e-enfance). En revanche, la police nationale mettait à disposition de l’AMF un commandant et y a mis fin en 2024.
 
@@ -656,10 +638,8 @@ Comme l’année dernière, la police nationale n’a pas été en capacité de 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 10 : stock d’heures supplémentaires (HS) en fin d’année, en millions d’heures
-
 <!-- tableau id=p028-t147 pages=28 -->
-Tableau n° 10 :  stock d’heures supplémentaires (HS) en fin d’année, en millions d’heures
+- **Titre** : Tableau n° 10 :  stock d’heures supplémentaires (HS) en fin d’année, en millions d’heures
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -667,9 +647,9 @@ Tableau n° 10 :  stock d’heures supplémentaires (HS) en fin d’année, en m
 | HS indemnisées | 0 | 0 | 3,5* | 2,2 | 3,5 | 3 | 3,9 | 2,3 |
 | Flux net d’HS | / | 1,3 | 1 | -3,2 | -4,4 | -2,2 | n.c. | n.c. |
 | HS indemnisées (JO) |  |  |  |  |  |  |  | 5,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DGPN *à noter que l’indemnisation de 2019 a été engagée en fin d’année et a porté son effet sur 2020
+- **Source** : Cour des comptes, d’après DGPN *à noter que l’indemnisation de 2019 a été engagée en fin d’année et a porté son effet sur 2020
+<!-- /tableau -->
 
 La Cour recommande à la police nationale de poursuivre l’effort d’indemnisation des heures supplémentaires.
 
@@ -679,10 +659,8 @@ Les crédits de fonctionnement et d’équipement programmés représentent 12 %
 
 Cette hausse est essentiellement due au niveau très élevé de l’activité opérationnelle des trois forces qui ont été mobilisées pour les JOP et les évènements en Nouvelle-Calédonie.
 
-###### Tableau n° 11 : exécution des crédits de fonctionnement de la mission Sécurités
-
 <!-- tableau id=p028-t484 pages=28 -->
-Tableau n° 11 :  exécution des crédits de fonctionnement de la mission Sécurités
+- **Titre** : Tableau n° 11 :  exécution des crédits de fonctionnement de la mission Sécurités
 
 | En CP et en M€ | P 152 | P176 | P 161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -691,9 +669,9 @@ Tableau n° 11 :  exécution des crédits de fonctionnement de la mission Sécur
 | Exécution 2024 | 1 719,00 | 1 544,31 | 330,53 | 52,64 | 3 646,48 |
 | Taux d’exécution | 133 % | 125 % | 134 % | 67 % | 127 % |
 | Variation de l’exécution 2023/2024 | 16,17 % | 22,81 % | 55,30 % | 25,98 % | 21,88 % |
-<!-- /tableau -->
 
-Source : Chorus et documents annexés à la LFI 2024
+- **Source** : Chorus et documents annexés à la LFI 2024
+<!-- /tableau -->
 
 Parmi les événements ayant impacté les dépenses de fonctionnement de l’année 2024 sur la mission Sécurités, il convient de relever les éléments suivants.
 
@@ -725,10 +703,8 @@ Concernant le projet d’ouverture de 239 brigades nouvelles de gendarmerie déc
 
 Concernant le programme 207 – Sécurité et éducation routière, les crédits exécutés (52,64 M€) sont en hausse de + 26 % par rapport à 2023, cette augmentation étant déjà amorcée dès 2023. Les dépenses de communication restent à un niveau élevé et représentent 56 % des dépenses de fonctionnement du programme (contre 30 % en 2023).
 
-###### Tableau n° 12 : évolution de certaines dépenses de fonctionnement
-
 <!-- tableau id=p030-t248 pages=30 -->
-Tableau n° 12 : évolution de certaines dépenses de fonctionnement
+- **Titre** : Tableau n° 12 : évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2023 | Montant 2024 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
@@ -749,9 +725,9 @@ Tableau n° 12 : évolution de certaines dépenses de fonctionnement
 | › P 161 | MCO Hélicoptères | 32 | 38,46 | 20,20 % | ↗ |
 |  | Carburant aéronefs | 16,9 | 17,35 | 2,64 % | ≈ |
 |  | Location bombarbdiers d'eau | 29,6 | 24,39 | -17,59 % | ↘ |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 Le contentieux du marché d’entretien des hélicoptères : pas d’avancée en 2024,
 
@@ -785,10 +761,8 @@ L’inflation a également eu une incidence sur certaines dépenses d’investis
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 13 : exécution des crédits d’investissement
-
 <!-- tableau id=p032-t133 pages=32 -->
-Tableau n° 13 :  exécution des crédits d’investissement
+- **Titre** : Tableau n° 13 :  exécution des crédits d’investissement
 
 | En M€ | Exécution 2023 › AE | Exécution 2023 › CP | LFI 2024 › AE | LFI 2024 › CP | Exécution 2024 › AE | Exécution 2024 › CP | Taux › d'exécution des AE ouverts en LFI | Taux › d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,9 +771,9 @@ Tableau n° 13 :  exécution des crédits d’investissement
 | P 161 | 445,22 | 77,44 | 223,18 | 198,37 | 188,84 | 188,46 | 85 % | 95 % |
 | P 207 | 2,83 | 2,12 | 19,01 | 18,40 | 4,63 | 4,38 | 24 % | 24 % |
 | Mission | 970,66 | 574,02 | 1 211,35 | 852,14 | 506,86 | 702,94 | 42 % | 82 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et documents annexés à la LFI 2024
+- **Source** : Cour des comptes, d’après Chorus et documents annexés à la LFI 2024
+<!-- /tableau -->
 
 Le taux d’engagement des crédits d’investissement de la police nationale chute de manière drastique en 2024 (seulement 20 % d’AE exécutés), très fortement inférieur à la programmation et après une forte baisse déjà constatée en 2023 (44 % en 2023) 17
 
@@ -839,19 +813,17 @@ MCL-V6 et à la nouvelle main courante informatisée du fait de leur obsolescenc
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 14 : principaux investissements du programme 176 – Police nationale (en M€, en CP)
-
 <!-- tableau id=p034-t148 pages=34 -->
-Tableau n° 14 :  principaux investissements du programme 176 – Police nationale (en M€, en CP)
+- **Titre** : Tableau n° 14 :  principaux investissements du programme 176 – Police nationale (en M€, en CP)
 
 | Nature (en M€) | Exécution 2023 | Exécution 2024 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
 | Immobilier | 193,6 | 134,13 | 41% |
 | Véhicules | 84,1 | 60,65 | 19% |
 | Systèmes d’information | 38,5 | 44,62 | 14% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 Le taux d’engagement des crédits d’investissement de la gendarmerie nationale est en forte baisse en 202420 et inférieur à la programmation initiale. A l’inverse, les crédits de paiement se situent à un très fort niveau (103 %) par rapport à 2023 (68 %). En montant, les autorisations d’engagement s’élèvent à 154,53 M€ en 2024 (contre 208,88 M€ en 2023) ce qui correspond à une diminution de 26 % alors que les crédits exécutés augmentent de 4 %.
 
@@ -878,10 +850,8 @@ En 2024, les acquisitions de véhicules ne représentent plus que 22 % des créd
 
 Enfin, elle a pu poursuivre son renouvellement de véhicules blindés dans une moindre mesure pour un montant de 23 M€ contre 27 M€ en 2023.
 
-###### Tableau n° 15 : principaux investissements de la gendarmerie nationale (en CP)
-
 <!-- tableau id=p035-t249 pages=35 -->
-Tableau n° 15 :  principaux investissements de la gendarmerie nationale (en CP)
+- **Titre** : Tableau n° 15 :  principaux investissements de la gendarmerie nationale (en CP)
 
 | Nature (en M€) | Exécution 2023 | Exécution 2024 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
@@ -889,7 +859,7 @@ Tableau n° 15 :  principaux investissements de la gendarmerie nationale (en CP)
 | Immobilier | 85,5 | 73,17* | 39 % |
 | Moyens blindés | 27,2 | 23,12 | 12 % |
 
-* Hors dépenses liées aux AOT Source : Chorus
+- **Note** : * Hors dépenses liées aux AOT Source : Chorus
 <!-- /tableau -->
 
 Les montants exécutés sur le programme 161 – Sécurité civile sont à un niveau élevé, proche de la programmation initiale, tant pour les autorisations d’engagement (85 %) que pour les crédits de paiement (95 %)22. En montant, les autorisations d’engagement diminuent fortement de 256,38 M€ en 2024, elles s’élèvent à 188,84 M€ en 2024 (contre 445,22 M€ en 2023) soit une diminution de 57 %23 car l’essentiel des nouveaux marchés d’équipements lourds ont été engagés sur 2023. A l’inverse, les crédits de paiement ont une forte hausse augmentation (+143 %) s’élevant à 188,46 M€ en 2024 (contre 77,44 M€ en 2023).
@@ -914,10 +884,8 @@ Les autres investissements importants ont porté sur les véhicules des unités 
 <!-- p. 37 -->
 <!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 37 -->
 
-###### Tableau n° 16 : principaux investissements de la sécurité civile (en CP)
-
 <!-- tableau id=p037-t134 pages=37 -->
-Tableau n° 16 :  principaux investissements de la sécurité civile (en CP)
+- **Titre** : Tableau n° 16 :  principaux investissements de la sécurité civile (en CP)
 
 | Nature (en M€) | Exécution 2023 | Exécution 2024 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
@@ -925,9 +893,9 @@ Tableau n° 16 :  principaux investissements de la sécurité civile (en CP)
 | Achat hélicoptères | 8,72 | 89,57 | 47,53 % |
 | Véhicules et équipements spécialisés (incendie, déminage, UIISC) | 14 | 31,65 | 16,79 % |
 | Immobilier | 8,9 | 9,72 | 5,16 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 Les crédits d’investissement du programme 207 – Sécurité et éducation routières ont été engagés et exécutés à hauteur respectivement de 4,63 M€ en 2024 (contre 2,83 M€ en 2023) et de 4,38 M€ en 2024 (contre 2,12 M€ en 2023) soit une hausse de 24 %28 par rapport à la programmation. En montant, les autorisations d’engagement augmentent fortement de 64 %29. De même, les crédits de paiement ont une forte hausse (+ 52 %).
 
@@ -942,10 +910,8 @@ En loi de finances initiale, les crédits d’intervention ouverts au profit de 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 17 : exécution des crédits d’intervention de la mission
-
 <!-- tableau id=p038-t134 pages=38 -->
-Tableau n° 17 :  exécution des crédits d’intervention de la mission
+- **Titre** : Tableau n° 17 :  exécution des crédits d’intervention de la mission
 
 | En CP en M€ | Exécution 2023 | LFI pour 2024 | Exécution 2024 |
 | --- | --- | --- | --- |
@@ -954,9 +920,9 @@ Tableau n° 17 :  exécution des crédits d’intervention de la mission
 | P 161 | 181,40 | 202,71 | 224,03 |
 | P 207 | 11,65 | 12,42 | 13,06 |
 | Mission | 238,87 | 257,18 | 304,12 |
-<!-- /tableau -->
 
-Source : Chorus et documents annexés à la LFI pour 2024
+- **Source** : Chorus et documents annexés à la LFI pour 2024
+<!-- /tableau -->
 
 Les dépenses d’intervention du programme 161 – Sécurité civile sont en hausse par rapport à 2023 (+ 42,63 M€), s’élèvent à 224,03 M€32 de crédit de paiement qui excèdent les crédits programmés.
 
@@ -1022,35 +988,31 @@ Les dépenses de titre 6 du programme 207 – Sécurité et éducation routière
 
 En 2024, le montant des charges à payer de la mission est en fort retrait par rapport à 2023 (qui était stable). Les charges à payer résultent soit de l’absence de crédits en fin de gestion, soit de factures non parvenues à la date de clôture. La loi de fin de gestion ayant octroyé les crédits nécessaires, seule la seconde explication peut être retenue pour cette année.
 
-###### Tableau n° 18 : charges à payer à la clôture de l’exercice
-
 <!-- tableau id=p040-t311 pages=40 -->
-Tableau n° 18 :  charges à payer à la clôture de l’exercice
+- **Titre** : Tableau n° 18 :  charges à payer à la clôture de l’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2023 | 113,7 | 138,7 | 20,7 | 2,9 | 276 |
 | › 2024 | 39,6 | 113 | 22,4 | 2,7 | 177,7 |
 | › Progression 2023-2024 |  |  |  |  | -35,62 % |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Les autorisations d’engagement non engagées (AENE) dont le report est demandé sur l’exercice suivant s’élèvent à 360 M€, revenant au montant de 2022, essentiellement du fait d’opérations immobilières domaniales (59,2 M€) et d’acquisition de véhicules (40 M€) pour la gendarmerie, d’avions et d’hélicoptères (82,7 M€) pour la sécurité civile, ou encore de construction de l’hôtel de police de Nice (43,7 M€) pour la police nationale.
 
-###### Tableau n° 19 : montant des AENE en fin d’exercice.
-
 <!-- tableau id=p040-t500 pages=40 -->
-Tableau n° 19 :  montant des AENE en fin d’exercice.
+- **Titre** : Tableau n° 19 :  montant des AENE en fin d’exercice.
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2023 | 176,3 | 152,8 | 109 | 1,5 | 439,6 |
 | › 2024 | 106 | 123,5 | 127,7 | 3 | 360,2 |
 | › Progression 2023-2024 |  |  |  |  | -18,06% |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Les restes à payer augmentent de seulement 1,89 % (soit dix fois moins qu’en 2023) à la clôture de l’exercice (109,47 M€).
 
@@ -1065,19 +1027,17 @@ Pour la sécurité civile, le renouvellement de la flotte d’hélicoptères (31
 
 La maîtrise de l’évolution des restes à payer reste un point de vigilance à ne pas négliger, compte tenu de leur augmentation constante (même faible cette année). Néanmoins, la Cour a constaté l’effort réalisé par les responsables de programme, d’une part, pour engager des opérations sur le long terme et, d’autre part, pour identifier les restes à payer des années précédentes dès le début de la gestion afin de les couvrir prioritairement.
 
-###### Tableau n° 20 : montant des restes à payer en fin d’exercice
-
 <!-- tableau id=p041-t323 pages=41 -->
-Tableau n° 20 :  montant des restes à payer en fin d’exercice
+- **Titre** : Tableau n° 20 :  montant des restes à payer en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2023 | 3282,22 | 1653,33 | 834,3 | 9,9 | 5779,75 |
 | › 2024 | 3421,85 | 1575,36 | 870,05 | 21,96 | 5889,22 |
 | › Progression 2023 | – 2024 |  |  |  | 1,89 % |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 ### V - L’incidence des dépenses sur l’environnement
 
@@ -1160,10 +1120,8 @@ Aux termes du recueil des règles de comptabilité budgétaire de l’État38, l
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 21 : réalisation du schéma d’emplois de la mission Sécurités en 2024
-
 <!-- tableau id=p046-t134 pages=46 -->
-Tableau n° 21 :  réalisation du schéma d’emplois de la mission Sécurités en 2024
+- **Titre** : Tableau n° 21 :  réalisation du schéma d’emplois de la mission Sécurités en 2024
 
 |  | P 161 › LFI | P 161 › Exécution | P 152 › LFI | P 152 › Exécution | P 176 › LFI | P 176 › Exécution | Mission › LFI | Mission › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,9 +1129,9 @@ Tableau n° 21 :  réalisation du schéma d’emplois de la mission Sécurités 
 | dont retraites | 43 | 43 | 3 557 | 3 270 | 3 366 | 3 001 | 6 966 | 6 314 |
 | Entrées | 832 | 924 | 14 176 | 15 089 | 11 322 | 11 871 | 26 330 | 27 884 |
 | Schéma d’emplois | 246 | 246 | 1 045 | 862 | 1 139 | 1 094 | 2 430 | 2 202 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les responsables de programme
+- **Source** : Cour des comptes, d’après les responsables de programme
+<!-- /tableau -->
 
 Or, les programmes 152 – Gendarmerie nationale et 176 – Police nationale ne respectent pas les règles communes de décompte de ces entrées et de ces sorties. En effet, ils y intègrent les promotions internes liées à la réussite d’un concours : les agents qui réussissent un concours interne pour passer d’un corps à un autre (par exemple un policier adjoint qui réussit le concours de gardien de la paix) sont décomptés à la fois comme une sortie (fin du contrat de policier adjoint) et comme entrée (prise de poste comme gardien de la paix-stagiaire), alors qu’il s’agit d’une même personne changeant simplement de statut.
 
@@ -1201,10 +1159,8 @@ Cette dynamique s’est cependant interrompue en 2024 puisque le nombre de sorti
 
 Hors retraite et mouvement interne, les départs représentent donc 6 010 ETP (en hausse de 4,6 %).
 
-###### Tableau n° 22 : ventilation des sorties au sein de la police nationale
-
 <!-- tableau id=p047-t337 pages=47 -->
-Tableau n° 22 :  ventilation des sorties au sein de la police nationale
+- **Titre** : Tableau n° 22 :  ventilation des sorties au sein de la police nationale
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 19/24 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1215,16 +1171,14 @@ Tableau n° 22 :  ventilation des sorties au sein de la police nationale
 | Sorties totales réelles (a+c) (e) | 6 213 | 6 461 | 7 010 | 8 464 | 8 660 | 9 011 | 45% |
 | Sorties présentées dans les rapports annuels de performance (a+c+d) | 8 176 | 8 389 | 9 264 | 10 839 | 11 033 | 10 778 | 32% |
 | Sorties hors retraites et promotion (e-b) | 4 209 | 4 165 | 4 447 | 5 482 | 5 748 | 6 010 | 43% |
-<!-- /tableau -->
 
-Source : Police nationale
+- **Source** : Police nationale
+<!-- /tableau -->
 
 Du côté de la gendarmerie nationale, la tendance haussière des sorties se tasse également en 2024, puisqu’elles s’élèvent à 14 227 contre 14 984 en 2023 (- 5,1 %). Hors retraite et promotions internes, les départs définitifs et temporaires se sont élevés à 7 636 contre 7 804 sorties en 2023 (- 2 %). Toutefois, depuis 2019, ils sont en hausse de 21 %.
 
-###### Tableau n° 23 : ventilation des sorties au sein de la gendarmerie nationale
-
 <!-- tableau id=p047-t631 pages=47-48 -->
-Tableau n° 23 :  ventilation des sorties au sein de la gendarmerie nationale
+- **Titre** : Tableau n° 23 :  ventilation des sorties au sein de la gendarmerie nationale
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 19/24 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1286,17 +1240,15 @@ Cela passe notamment par la promotion interne des policiers adjoints/gendarmes a
 
 Ce ralentissement de la hausse des départs n’est pas spécifique aux forces de l’ordre : la direction générale de l’administration et de la fonction publiques a constaté dans son dernier rapport annuel que les sorties de la fonction publique (toutes situations confondues) étaient en hausse de 5 % en 2022 par rapport à 2021 (et de seulement + 0,7 % pour la fonction publique d’État).
 
-###### Tableau n° 24 : exécution annuelle des schémas d’emplois de la mission Sécurités (en ETP, 2015-2024)
-
 <!-- tableau id=p049-t276 pages=49 -->
-Tableau n° 24 :  exécution annuelle des schémas d’emplois de la mission Sécurités (en ETP, 2015-2024)
+- **Titre** : Tableau n° 24 :  exécution annuelle des schémas d’emplois de la mission Sécurités (en ETP, 2015-2024)
 
 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 773 | 4 730 | 2 299 | 1 750 | 2 362 | 1 914 | 1 504 | 910 | 2 985 | 2 399 |
-<!-- /tableau -->
 
-Source : RAP 2015 à 2022 et responsables de programme
+- **Source** : RAP 2015 à 2022 et responsables de programme
+<!-- /tableau -->
 
 Sur la période 2023-2027, la LOPMI prévoit le recrutement de 8 500 policiers et gendarmes supplémentaires, dont près de 5 000 recrutements sur les seules années 2023 et 2024. Le schéma d’emplois pour 2023 était donc le plus ambitieux depuis 2016. L’année 2024 permet de dépasser l’objectif des 5 000 ETP, vu que le schéma d’emploi a été respecté à hauteur de 99 % (après un dépassement de 4 % en 2023).  Ainsi, la police nationale prévoyait la création de 1 139 postes et la gendarmerie nationale de 1 045, et ont réalisé respectivement 1 094 et 862. Sur les deux années 2023 et 2024, la LOPMI prévoyait la création de 1 995 postes pour la gendarmerie et 3 046 pour la police, 1 817 et 3 041 auront été réalisés.
 
@@ -1315,10 +1267,8 @@ Pour atteindre son objectif de 50 000 réservistes en 2027, la gendarmerie natio
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 25 : effectifs réservistes dans la police et la gendarmerie nationales (en effectifs physiques)
-
 <!-- tableau id=p050-t147 pages=50 -->
-Tableau n° 25 :  effectifs réservistes dans la police et la gendarmerie nationales (en effectifs physiques)
+- **Titre** : Tableau n° 25 :  effectifs réservistes dans la police et la gendarmerie nationales (en effectifs physiques)
 
 |  |  | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 23-24 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1326,9 +1276,9 @@ Tableau n° 25 :  effectifs réservistes dans la police et la gendarmerie nation
 |  | Nombre de jours-réservistes | 673 918 | 640 133 | 717 698 | 867 854 | 1 063 026 | 22,49 % |
 | › Police nationale | Nombre de réservistes | n.c. | 4 457 | 4 819 | 6560 | 9050 | 37,96 % |
 |  | Nombre de jours-réservistes | n.c | 277 780 | 286 268 | 405 107 | 493 676 | 21,86 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les responsables de programme
+- **Source** : Cour des comptes, d’après les responsables de programme
+<!-- /tableau -->
 
 Combinés, les recrutements ont permis d’accroître de 7 % les réservistes du ministère de l’intérieur en 2024 (après une hausse de 9 % en 2023).
 
@@ -1336,10 +1286,8 @@ En 2024, la gendarmerie nationale a compensé la faiblesse de sa capacité de re
 
 Jusqu’en 2023, la réserve de la police nationale était principalement constituée de policiers retraités (83 % des réservistes en 2021, et encore 58 % en 2023). En 2024, ils n’en représentent plus que 48 %. Désormais, les réservistes opérationnels de citoyens n’étant pas d’anciens policiers représentent la majorité des effectifs (49,5 %). Cette modification de la structure de personnels explique pourquoi le nombre moyen de jours de service par réserviste de la police s’est rapproché de celui de la gendarmerie nationale.
 
-###### Tableau n° 26 : dépenses des réserves de la police et de la gendarmerie nationales
-
 <!-- tableau id=p050-t501 pages=50 -->
-Tableau n° 26 :  dépenses des réserves de la police et de la gendarmerie nationales
+- **Titre** : Tableau n° 26 :  dépenses des réserves de la police et de la gendarmerie nationales
 
 | En M€ |  | 2020 | 2021 | 2022 | 2023 | 2024 | Evolution 23-24 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,9 +1297,9 @@ Tableau n° 26 :  dépenses des réserves de la police et de la gendarmerie nati
 | › | Budget en LFI | n.c | 29,1 | 29,0 | 42,5 | 48,3 | 13,65 % |
 | ›› Police nationale | Budget exécuté | n.c | 29,8 | 32,0 | 45,0 | 50,3 | 11,78 % |
 |  | Taux d’exécution |  | 102 % | 110 % | 106 % | 104 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les responsables de programme
+- **Source** : Cour des comptes, d’après les responsables de programme
+<!-- /tableau -->
 
 Allant plus loin que les recommandations de la Cour des comptes (en 2019), les deux forces ne sont pas contentées de sanctuariser le budget de leurs réserves opérationnelles. Il a largement progressé dans le programme 152. Les budgets ont même été une nouvelle fois sur-exécutés, alors qu’ils ont longtemps constitué une variable d’ajustement pour faire face aux aléas de gestion. Cela atteste de la place importance prise par la réserve dans l’organisation des forces de sécurité. Celle-ci doit toutefois être relativisée : en 2024, la réserve de la gendarmerie
 
@@ -1404,10 +1352,8 @@ La rémunération des agents publics est constituée de deux composantes :
 
 Sur les huit dernières années, la progression des dépenses de rémunération des forces de sécurité intérieure a été largement portée par la composante indemnitaire (primes et indemnités). Pour et la sécurité civile, celle-ci augmente deux fois plus que la composante indiciaire, et même trois fois plus pour la gendarmerie et la police nationales. L’année 2024 revêt toutefois un caractère exceptionnel compte tenu de l’indemnisation des JOP (voir infra).
 
-###### Tableau n° 27 : évolution de la rémunération des personnels de la police nationale et de la gendarmerie nationale entre 2017 et 2024 (en M€)
-
 <!-- tableau id=p052-t368 pages=52 -->
-Tableau n° 27 :  évolution de la rémunération des personnels de la police nationale et de la gendarmerie nationale entre 2017 et 2024 (en M€)
+- **Titre** : Tableau n° 27 :  évolution de la rémunération des personnels de la police nationale et de la gendarmerie nationale entre 2017 et 2024 (en M€)
 
 | Programme | Composante de la rémunération › Traitement | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 23-24* | Évolution 17-24* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,9 +1374,9 @@ Tableau n° 27 :  évolution de la rémunération des personnels de la police na
 | › | Primes et |  |  |  |  |  |  |  |  |  |  |
 | ›› nationale | indemnités | 1419 | 1453 | 1589 | 1615 | 1665 | 1699 | 1809 | 2072,9 | 15% | 46% |
 |  | Total | 3585 | 3625 | 3797 | 3844 | 3910 | 4005 | 4226 | 4611,3 | 9% | 29% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les responsables de programme et Chorus *Non retraité des JOP.
+- **Source** : Cour des comptes, d’après les responsables de programme et Chorus *Non retraité des JOP.
+<!-- /tableau -->
 
 Ceci s’explique par la stagnation de la composante indiciaire du fait du gel du point d’indice entre 2017 et 2022, et la mise en œuvre concomitante, en 2016, en 2018 puis en 2022, de trois protocoles RH revalorisant nettement les forces de sécurité intérieure. La sécurité civile a bénéficié de la mise en œuvre de la nouvelle politique de rémunération des militaires (NPRM). Le volet indemnitaire de l’ensemble des militaires du programme 161 – Sécurité civile, soit près de 1 400 ETP, a fortement augmenté, notamment au travers de l’indemnité de sujétions d’absence opérationnelle (ISAO).
 
@@ -1594,10 +1540,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 59
 
-###### Tableau n° 28 : évolution des dépenses d’investissement (titre 5) pour l’ensemble de la mission (en M€)
-
 <!-- tableau id=p059-t148 pages=59 -->
-Tableau n° 28 :  évolution des dépenses d’investissement (titre 5) pour l’ensemble de la mission (en M€)
+- **Titre** : Tableau n° 28 :  évolution des dépenses d’investissement (titre 5) pour l’ensemble de la mission (en M€)
 
 |  |  | P152 | P176 | P161 | P207 | Mission | Ratio du total des crédits |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1619,9 +1563,9 @@ Tableau n° 28 :  évolution des dépenses d’investissement (titre 5) pour l�
 | LFI 2024 | CP | 180,57 | 449,88 | 198,37 | 18,4 | 847,22 | 3,74 % |
 | Exécution | AE | 154,53 | 158,85 | 188,84 | 4,63 | 506,85 | 1,99% |
 | 2024 | CP | 185,56 | 324,54 | 188,46 | 4,38 | 702,94 | 2,76% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après documents annexés aux projets de lois de finances et Chorus
+- **Source** : Cour des comptes, d’après documents annexés aux projets de lois de finances et Chorus
+<!-- /tableau -->
 
 L’année 2022, marquée par une hausse sensible des crédits d’investissement exécutés (passant de 2,1 % des crédits de la mission en 2021 à 4,25 %) fait figure d’exception. Cela s’expliquait par le lancement par la sécurité civile d’importants programmes d’acquisition de moyens lourds (avions multi-rôles et hélicoptères), et par le soutien exceptionnel du plan de relance (crédits immobiliers).
 
@@ -1860,10 +1804,8 @@ La Cour formule les recommandations suivantes :
 
 Le projet annuel de performance pour 2025 recense neuf dépenses fiscales pour un montant de 194 M€ en 2024. Sept d’entre elles sont portées à titre principal par la mission Sécurités, à hauteur de 87 M€, les deux autres, évaluées à 98 M€, étant rattachées à titre subsidiaire64. Les dépenses fiscales représentent un pourcentage infime de la mission (0,76% en 2024).
 
-###### Tableau n° 30 : évolution des dépenses fiscales de la mission
-
 <!-- tableau id=p069-t405 pages=69 -->
-Tableau n° 30 :  évolution des dépenses fiscales de la mission
+- **Titre** : Tableau n° 30 :  évolution des dépenses fiscales de la mission
 
 |  | Nature | N° | Fondement | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1892,9 +1834,9 @@ Tableau n° 30 :  évolution des dépenses fiscales de la mission
 | P 161 |  | Exonération de malus CO2 sur les véhicules de tourisme pour les véhicules exclusivement affectés aux missions de protection des services d’incendie et de secours et des associations agréées de protection civile |  | 97010 7 |  | CIBS L. 421-70-1 |  | - | - | - | - | - | nc | nc |
 | P 161 |  | Tarif réduit (nul) pour les gazoles et essences consommés pour les besoins de la propulsion des véhicules d’incendie et de secours |  | 80012 0 |  | CIBS L. 312-78-1 et L312-78-2 |  | - | - | - | - | - | - | 30 |
 | Total (en M€) |  |  |  |  |  |  |  | 140 | 161 | 166 | 149 | 163 | 185 | 224 |
-<!-- /tableau -->
 
-Source : projet annuel de performance 2025 * Dépense fiscale qualifiée de subsidiaire pour le programme.
+- **Source** : projet annuel de performance 2025 * Dépense fiscale qualifiée de subsidiaire pour le programme.
+<!-- /tableau -->
 
 Il n’a toujours pas été remédié à l’absence de base juridique, déjà relevée par la Cour lors de l’examen de l’exécution budgétaire de 2017 à 2023, affectant le calcul de la dépense fiscale n° 120-127 « Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat ».
 
@@ -1927,10 +1869,8 @@ L’ENSP et l’ANSC sont soumis à un plafond d’emplois, qui est respecté. P
 
 L’École nationale supérieure des officiers de sapeurs-pompiers (ENSOSP) est un établissement public national sous tutelle du ministère de l’intérieur mais le financement minoritaire de l’État ne lui confère pas le statut d’opérateur. Son organisation et ses missions n’ont pas connu d’évolution en 2024.
 
-###### Tableau n° 31 : exécution des plafonds d’emplois (ETPT)
-
 <!-- tableau id=p072-t249 pages=72 -->
-Tableau n° 31 :  exécution des plafonds d’emplois (ETPT)
+- **Titre** : Tableau n° 31 :  exécution des plafonds d’emplois (ETPT)
 
 | En ETPT | Exécution 2023 | Plafond 2024 | Exécution 2024 |
 | --- | --- | --- | --- |
@@ -1938,16 +1878,14 @@ Tableau n° 31 :  exécution des plafonds d’emplois (ETPT)
 | ENSOSP | 117,0 | 122,0 | 117 |
 | ANSC | 9,9 | 22 | 15 |
 | Total | 406,1, | 426,0 | 416,1 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Au total, le budget alloué à ces organismes est à un niveau quasi équivalent à 2023, de 44,76 M€ à 44,71 M€. Contrairement à 2023, aucune subvention pour charges d’investissement n’a été versée à l’ENSP et à l’ANSC.
 
-###### Tableau n° 32 : subventions attribuées (charges de service public et d’investissement)
-
 <!-- tableau id=p072-t433 pages=72 -->
-Tableau n° 32 :   subventions attribuées (charges de service public et d’investissement)
+- **Titre** : Tableau n° 32 :   subventions attribuées (charges de service public et d’investissement)
 
 | En M€ | Exécution 2023 | Prévision 2024 | Exécution 2024 |
 | --- | --- | --- | --- |
@@ -1955,9 +1893,9 @@ Tableau n° 32 :   subventions attribuées (charges de service public et d’inv
 | ENSOSP | 3,36 | 4,85 | 3,29 |
 | ANSC | 9,50 | 15,92 | 15,92 |
 | Total | 44,76 | 51,27 | 44,71 |
-<!-- /tableau -->
 
-Source : Chorus, responsables de programme et projet annuel de performance pour 2024
+- **Source** : Chorus, responsables de programme et projet annuel de performance pour 2024
+<!-- /tableau -->
 
 Le montant de la subvention pour charges de service public (SCSP) programmée pour l’ENSP de 30,5 M€ a été réduite à 25,5 M€ par l’annulation de 5M € de crédits en février 2024 et situe à un niveau équivalent de 2023 (28,09 M€). En exécution, 25,5 M€ ont été consommés à un niveau inférieur à 2023 (31,9 M€). À cette subvention pour charges de service public s’est ajoutée une subvention pour charges d’investissement programmée à 2 M€ (sans réserve) qui n’a pas été versée compte tenu de la situation budgétaire. Pour compenser la baisse de la SCSP intervenue en gestion 2024, l’ENSP a dû compter sur sa trésorerie pour faire face à un montant de charges supérieur à celui de la subvention (la variation prévisible de trésorerie à l’issue du budget rectificatif n°2 lors du conseil d’administration du 2 décembre a été votée à -7,6 M€ portant la trésorerie à 3,7 M€ contre 11,4 M€ en début d’exercice).
 
@@ -1994,10 +1932,8 @@ La Cour formule la recommandation suivante :
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p076-t161 pages=76 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N ° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2023 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour |  |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

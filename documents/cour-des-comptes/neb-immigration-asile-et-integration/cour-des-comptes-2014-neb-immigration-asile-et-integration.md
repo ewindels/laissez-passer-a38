@@ -194,10 +194,8 @@ Pour le programme 104, l’écart entre prévision et exécution (12 M€ de cr�
 <!-- p. 11 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 11 -->
 
-##### APERÇU GENERAL DE L'EXECUTION DE 2014
-
 <!-- tableau id=p011-t188 pages=11 -->
-APERÇU GENERAL DE L'EXECUTION DE 2014
+- **Titre** : APERÇU GENERAL DE L'EXECUTION DE 2014
 
 | Autorisations d'engagement (AE) en € | Programme 104 | Programme 303 | Mission |
 | --- | --- | --- | --- |
@@ -209,18 +207,16 @@ APERÇU GENERAL DE L'EXECUTION DE 2014
 | › Crédits disponibles (a) | 53 422 746,00 | 685 021 416,00 | 738 444 162,00 |
 | › Crédits consommés | 51 514 517,00 | 675 662 084,00 | 727 176 601,00 |
 | › (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits |  |  |  |
-<!-- /tableau -->
 
-Sources : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 Les tableaux qui suivent retracent, en exécution, de manière plus détaillée les différents mouvements de crédits au cours de l’exercice 2014 en AE et en CP.
 
 PROGRAMMATION ET EXECUTION DES CREDITS EN 2014 – AUTORISATIONS D'ENGAGEMENTS
 
-###### (en euros)
-
 <!-- tableau id=p011-t516 pages=11 -->
-(en euros)
+- **Titre** : (en euros)
 
 | Autorisations d'engagements | Programme 104 | Programme 303 | Mission |
 | --- | --- | --- | --- |
@@ -236,15 +232,16 @@ PROGRAMMATION ET EXECUTION DES CREDITS EN 2014 – AUTORISATIONS D'ENGAGEMENTS
 | Fonds de concours | 2 387 580,00 | 13 015 861,00 | 15 403 441,00 |
 | Total des crédits disponibles | 52 659 595,00 | 666 988 303,00 | 719 647 898,00 |
 | Crédits consommés | 51 022 121,00 | 660 472 480,00 | 711 494 601,00 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-<!-- tableau id=p012-t209 pages=12 unite="(en euros)" -->
-PROGRAMMATION ET EXECUTION DES CREDITS EN 2014 – CREDITS DE PAIEMENT
+<!-- tableau id=p012-t209 pages=12 -->
+- **Titre** : PROGRAMMATION ET EXECUTION DES CREDITS EN 2014 – CREDITS DE PAIEMENT
+- **Unité** : (en euros)
 
 | Crédits de paiements | Programme 104 | Programme 303 | Mission |
 | --- | --- | --- | --- |
@@ -260,9 +257,9 @@ PROGRAMMATION ET EXECUTION DES CREDITS EN 2014 – CREDITS DE PAIEMENT
 | Fonds de concours | 2 387 580,00 | 13 015 861,00 | 15 403 441,00 |
 | Total des crédits disponibles | 53 422 746,00 | 685 021 416,00 | 738 444 162,00 |
 | Crédits consommés | 51 514 517,00 | 675 662 084,00 | 727 176 601,00 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 Du point de vue des taux d’exécution des crédits disponibles, l’exécution de 2014 des dépenses de la mission paraît relativement satisfaisante.
 
@@ -382,34 +379,30 @@ La loi de finances rectificative précitée du 8 août 2014 a annulé 10,11 M€
 
 Il est intéressant de comparer les montants consacrés aux deux programmes dans la LFI par rapport à ce qui était prévu dans la loi de programmation des finances publiques de 2013-2015. Les inscriptions bugétaires en LFI ont été revues à la baisse par rapport aux prévisions de ce budget triennal.
 
-##### 1 - S’agissant du programme 303
-
 <!-- tableau id=p016-t527 pages=16 -->
-1 -  S’agissant du programme 303
+- **Titre** : 1 -  S’agissant du programme 303
 
 | M€ | LPFP 2013-2015 Prévision 2014 › AE | LPFP 2013-2015 Prévision 2014 › CP | LFI 2014 › AE | LFI 2014 › CP | exécution de 2014 › AE | exécution de 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | ATA | 135,0 | 135,0 | 129,8 | 129,8 | 169,5 | 169,5 |
 | HU | 120,0 | 120,0 | 115,4 | 115,4 | 142,0 | 142,0 |
 | P303 | 591,8 | 602,6 | 586,6 | 597,5 | 660,5 | 675,6 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015 Le tableau ci-dessus illustre les écarts entre la LPFP, la LFI et l’exécution concernant certaines dépenses relatives à l’exercice du droit d’asile, et montre en particulier l’insuffisance des crédits ouverts en LFI. Ceci pose la question de la sincérité des dotations initialement inscrites dans la loi de finances pour 2014.
+- **Source** : Dépafi et DGEF, février 2015 Le tableau ci-dessus illustre les écarts entre la LPFP, la LFI et l’exécution concernant certaines dépenses relatives à l’exercice du droit d’asile, et montre en particulier l’insuffisance des crédits ouverts en LFI. Ceci pose la question de la sincérité des dotations initialement inscrites dans la loi de finances pour 2014.
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 17 -->
 
-##### 2 - S’agissant du programme 104
-
 <!-- tableau id=p017-t198 pages=17 -->
-2 -  S’agissant du programme 104
+- **Titre** : 2 -  S’agissant du programme 104
 
 | M€ | LPFP 2013-2015 Prévision 2014 › AE | LPFP 2013-2015 Prévision 2014 › CP | LFI 2014 › AE | LFI 2014 › CP | exécution de 2014 › AE | exécution de 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | P104 | 61,7 | 62,3 | 60,7 | 61,3 | 51,0 | 51,5 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 Le plafond de dépenses de la LFI 2014 a été abaissé par rapport à la LPFP dans le cadre des mesures d’économies transversales sur le budget de l’Etat. Le programme 104 a respecté ce nouveau plafond, ne sollicitant qu’un dégel de 1,64 M€ pour financer le dispositif provisoire d’hébergement des réfugiés statutaires (DPHRS).
 
@@ -431,9 +424,9 @@ Comme le montre le tableau joint relatif aux dépenses de fonctionnement (catég
 | Programme 303 | 79,84 | 82,11 | 84,59 | 88,12 | 74,68 | 81,09 | 88,51 | 86,92 |
 | Programme 104 | 2,27 | 2,19 | 1,95 | 2,03 | 6,31 | 1,93 | 1,14 | 1,64 |
 | Total | 82,11 | 84,30 | 86,54 | 90,15 | 80,99 | 83,02 | 89,65 | 88,56 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -449,16 +442,16 @@ La subvention pour charges de service public de l’OFII a fait l’objet d’un
 Aucun versement de la subvention pour charges de service public à l’OFII n’est donc intervenu en 2014. Cet opérateur a néanmoins pu poursuivre son activité de façon satisfaisante puisqu’il bénéficie du versement de taxes relatives au séjour des étrangers, à l’acquisition de la nationalité, de taxes dues par les employeurs de main d’œuvre étrangère (permanente, saisonnière), de redevances au titre du regroupement familial, de la contribution spéciale versée par les employeurs d’étrangers sans autorisation de travail et de la contribution forfaitaire représentative des frais de réacheminement.
 
 <!-- tableau id=p018-t529 pages=18 -->
-Le tableau ci-après récapitule les montants des subventions pour charges de service public reçues par ces deux opérateurs, en exécution, depuis 2011 :
+- **Titre** : Le tableau ci-après récapitule les montants des subventions pour charges de service public reçues par ces deux opérateurs, en exécution, depuis 2011 :
 
 |  | Exécution 2011 | Exécution 2012 | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution de 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | SCSP de l’OFII – P104 | 13,874 | 10,4 | 11,6 | 7,75 | 10,99 | 0 |
 | SCSP de l’OFPRA – P303 | 34,7 | 38,9 | 38,9 | 37,1 | 39,3 | 39,3 |
 | SCSP totales | 48,574 | 49,3 | 50,5 | 44,85 | 50,29 | 39,3 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 [^11]: 11 S’agissant de la subvention à l’OFII, la LFI avait ouvert 10,99 M€. Toutefois, après application de la mise en réserve, le montant de la subvention à cet opérateur s’est établi à 10,50 M€ dans la programmation 2014 présentée au CBCM en février 2014. Le conseil d’administration de l’OFII avait ainsi voté ce même montant en budget initial. Au final, aucune subvention n’aura été versée suite à la LFR de l’été 2014.
 
@@ -474,7 +467,7 @@ Les dépenses d’intervention de la mission concernent essentiellement :
 -la prise en charge sanitaire et sociale des retenus dans les centres de rétention administrative sur l’action n° 3 Lutte contre l’immigration irrégulière du programme 303 ;
 
 <!-- tableau id=p019-t333 pages=19 -->
--l’intégration des primo-arrivants et des réfugiés sur le programme 104.
+- **Titre** : -l’intégration des primo-arrivants et des réfugiés sur le programme 104.
 
 | Dépenses (CP) | Liste | RAP 2013 | RAP 2013 | LFI 2014 | LFI 2014 | Exé2014 | Exé2014 | Exé2014 | Exé2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -496,9 +489,9 @@ Les dépenses d’intervention de la mission concernent essentiellement :
 | › | Centres provisoires d'hébergement |  | 11 699 431 |  | 11 998 280 |  |  | 11 279 738 |  |
 | + |  |  | 220 357 123 |  | 237 198 280 |  |  | 236 645 539 |  |
 | Total dépenses d’intervention |  |  | 558 906 733 |  | 519 115 400 | 584 219 328 |  |  |  |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 Comme l’indique le tableau supra, il est possible de ventiler les dépenses d’intervention exécutées en 2014 entre les dépenses dites de « guichet », les dépenses à caractère discrétionnaire, les dotations réglementées.
 
@@ -519,19 +512,17 @@ Les crédits d’investissement couvrent surtout un projet de plus grande ampleu
 
 DEPENSES D’INVESTISSEMENT
 
-###### (en Md€)
-
 <!-- tableau id=p020-t482 pages=20 -->
-(en Md€)
+- **Titre** : (en Md€)
 
 | Exécution 2011 | Exécution 2011 › AE | Exécution 2011 › CP | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution de 2014 › AE | Exécution de 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P104 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | P303 | 8,31 | 7,20 | 26,51 | 6,99 | 2,61 | 4,09 | 4,21 | 14,21 | 0,70 | 17,21 |
 | Total | 8,31 | 7,20 | 26,51 | 6,99 | 2,61 | 4,09 | 4,21 | 14,21 | 0,70 | 17,21 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 Bien que stables à moyen terme, on observe une hausse importante des dépenses de titre V en 2012 pour les AE et en 2014 pour les CP. Il s’agit essentiellement de l’engagement et du paiement des travaux des centres de rétention administrative, notamment celui de Mayotte.
 
@@ -570,19 +561,17 @@ Ces moyens supplémentaires s’ajoutent aux rebasages intervenus en 2012 et 201
 Au cours de l’exercice 2014, les délais d’instruction des demandes se sont maintenus à un niveau élevé, en dépit de la mise en place du plan d’action de l’OFPRA. Le délai moyen d’instruction des dossiers par l’OFPRA et la CNDA s’est élévé à 14 mois et 7 jours.
 
 <!-- tableau id=p022-t469 pages=22 -->
-En exécution, les effectifs de l’OFPRA se sont élevés à 462 ETPT (alors que le plafond d’emplois autorisait 470 ETPT).
+- **Titre** : En exécution, les effectifs de l’OFPRA se sont élevés à 462 ETPT (alors que le plafond d’emplois autorisait 470 ETPT).
 
 | Opérateurs de la mission | Exécution 2011 | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution de 2014 |
 | --- | --- | --- | --- | --- | --- |
 | ETPT sous plafond | 1 290 | 1 257 | 1 255 | 1 271 | 1 263 |
+
+- **Source** : Dépafi et DGEF, février 2015
 <!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
-
-##### 2 - Le financement des deux opérateurs
-
 <!-- tableau id=p022-t567 pages=22 -->
-2 -  Le financement des deux opérateurs
+- **Titre** : 2 -  Le financement des deux opérateurs
 
 | Tous opérateurs de la mission | Exécution 2011 | Exécution 2012 | Exécution 2013 | Exécution de 2014 |
 | --- | --- | --- | --- | --- |
@@ -590,9 +579,9 @@ Source : Dépafi et DGEF, février 2015
 | SCSP OFPRA | 34,7 | 38,9 | 37,1 | 39,3 |
 | SCSP totales | 48,574 | 49,3 | 44,85 | 39,3 |
 | Taxes affectées (OFII) | 141,31 | 148,52 | 144,5 | 143,3 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 23 -->
@@ -690,9 +679,9 @@ Le montant du report de charges au titre de l’ATA est ainsi passé de 41,66 M�
 | Octobre | 46 947 | 15 459 529,00 |  | 15 459 528,14 |
 | Novembre | 48 466 | 15 679 157,00 |  | 15 679 156,24 |
 | Décembre | 47 140 | 15 602 972,00 |  | 15 602 971,37 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2015
+- **Source** : Dépafi et DGEF, février 2015
+<!-- /tableau -->
 
 Le montant total des paiements par le programme 303 au cours de l’exercice 2014 en faveur de Pôle Emploi s’est élevé à 169 M€, ce qui a permis de couvrir l’intégralité des factures restant de 2013 (41,66 M€) ainsi que les factures des trois premiers trimestres de 2014. Les factures dues à Pôle emploi ont en revanche cessé d’être réglées à partir de la mi-septembre 2014.
 
@@ -737,7 +726,7 @@ La LFI 2013 n’ouvrait que 140 M€ pour le financement du dispositif ATA ; les
 ##### 2 - L’aggravation de la situation par rapport à l’exercice précédent
 
 <!-- tableau id=p029-t612 pages=29 -->
-Le tableau ci-dessous retrace les seules dépenses d'HU et d'ATA comparées entre 2013 et 2014 (en M€) :
+- **Titre** : Le tableau ci-dessous retrace les seules dépenses d'HU et d'ATA comparées entre 2013 et 2014 (en M€) :
 
 |  | Exercice 2013 › LFI | Exercice 2013 › Exécution | Exercice 2014 › LFI | Exercice 2014 › Exécution |
 | --- | --- | --- | --- | --- |

@@ -116,10 +116,8 @@ Justification au premier euro 142
 
 ### MISSION
 
-### ENGAGEMENTS FINANCIERS DE L’ÉTAT
-
 <!-- tableau id=p007-t331 pages=7 -->
-ENGAGEMENTS FINANCIERS DE L’ÉTAT
+- **Titre** : ENGAGEMENTS FINANCIERS DE L’ÉTAT
 
 |  |  |
 | --- | --- |
@@ -139,10 +137,9 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Engagements financiers de l’État 9 -->
 
-### ÉVOLUTION DES CRÉDITS POUR 2015-2017
-
-<!-- tableau id=p009-t146 pages=9 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS POUR 2015-2017
+<!-- tableau id=p009-t146 pages=9 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2015-2017
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2014 au format 2015 (1) CP | PLF 2015 CP | 2016 CP | 2017 CP |
 | --- | --- | --- | --- | --- |
@@ -168,7 +165,7 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 ### Indicateur P117.1.2 : Taux de couverture moyen des adjudications
 
 <!-- tableau id=p009-t464 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -183,7 +180,7 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 ### Indicateur P145.1.1 : Efficience du fléchage de l’épargne réglementée vers le financement du logement social
 
 <!-- tableau id=p009-t624 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,7 +194,7 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 ### Indicateur P145.1.2 : Prélèvement effectué par l’Etat sur le fonds d’épargne
 
 <!-- tableau id=p010-t138 pages=10 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -353,7 +350,7 @@ Les adjudications, opérations auxquelles participent les banques spécialistes 
 ### INDICATEUR 1.1 : Adjudications non couvertes
 
 <!-- tableau id=p016-t564 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -397,7 +394,7 @@ Les taux d’intérêt à court terme étant en général moins élevés que les
 ### INDICATEUR 2.1 : Impact des swaps de taux d’intérêt sur la durée de vie moyenne de la dette
 
 <!-- tableau id=p017-t646 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,7 +417,7 @@ En application de l’article 123 du traité sur le fonctionnement de l’Union 
 ### INDICATEUR 3.1 : Solde du compte de l’Etat à la Banque de France en fin de journée
 
 <!-- tableau id=p018-t445 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -441,7 +438,7 @@ Après plusieurs années d’amélioration, la performance s’était stabilisé
 ### INDICATEUR 3.2 : Rémunération des placements de trésorerie
 
 <!-- tableau id=p019-t148 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Rémunération des prêts de liquidité, des opérations de pensions livrées (prêts de | Unité › % | 2012 Réalisation › Taux de marché + | 2013 Réalisation › Taux de marché - | 2014 Prévision PAP 2014 | 2014 Prévision actualisée › Taux de marché - | 2015 Prévision › Taux de marché - | 2017 Cible › Taux de marché - |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -461,7 +458,7 @@ La gestion de la trésorerie de l’État est fortement dépendante de la qualit
 ### INDICATEUR 4.1 : Taux d’annonce des correspondants du Trésor
 
 <!-- tableau id=p019-t724 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -484,7 +481,7 @@ Le contrôle des risques est un élément essentiel de sécurisation des opérat
 ### INDICATEUR 5.1 : Qualité du système de contrôle
 
 <!-- tableau id=p020-t502 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,7 +532,7 @@ Les prévisions et cible sont fixées à 0 pour le nombre d’incidents ou infra
 ### INDICATEUR 5.2 : Incidents d’exécution des opérations de dette et de trésorerie
 
 <!-- tableau id=p021-t387 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -559,10 +556,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t254 pages=22 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -571,10 +566,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 | Total |  | 44 337 000 000 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t384 pages=22 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -588,10 +581,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
@@ -600,10 +591,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 | Total |  | 46 654 000 000 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t385 pages=23 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
@@ -615,10 +604,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- p. 24 -->
 <!-- entete-page: 24 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p024-t237 pages=24 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -634,10 +621,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p025-t221 pages=25 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,7 +678,7 @@ Depuis le projet de loi de finances pour 2014, le tableau de financement est pr�
 | › Variation des disponibilités du Trésor à la Banque de France et des placements de trésorerie de l’État (+ si diminution ; - sinon) | -2,0 | \+7,9 | \+1,4 | \+1,4 | \+1,6 | \+4,1 |
 | › Autres ressources de trésorerie | \+8,9 | \+5,7 | \+0,5 | \+0,5 | \+3,0 | \+0,5 |
 
-* neutralisation des opérations budgétaires sans impact en trésorerie ; décaissements opérés à partir des comptes consacrés aux investissements d’avenir, nets des intérêts versés ; passage de l’exercice budgétaire à l’année civile. (1) loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014. Pour 2014. Sous l’effet d’un déficit à financer plus élevé que prévu dans la loi de finances initiale et dans la loi de finances rectificative du 8 août, le besoin de financement pour 2014 est revu à la hausse, à 182,3 Md€. Ce besoin supplémentaire devrait être couvert par un surcroît d’émissions de BTF et par des primes nettes à l’émission. Pour 2015. Le besoin de financement est principalement constitué d’un déficit à financer de 75,7 Md€ et d’amortissements de titres à moyen/long terme de 119,5 Md€ (117,1 Md€ hors suppléments d’indexation versés aux détenteurs de l’OAT€i qui sera remboursée en 2015). Ce besoin devrait être couvert par un volume d’émissions de dette à moyen/long terme de 188 Md€ (ce volume sera revu, comme il est d’usage, en toute fin d’année afin de prendre en compte les éventuels rachats de titres d’échéance 2015 qui auront été opérés d’ici là), par 4 Md€ de recettes de cessions de participation affectées au désendettement de l’État et par 4,1 Md€ de contribution des disponibilités du Trésor.
+- **Note** : * neutralisation des opérations budgétaires sans impact en trésorerie ; décaissements opérés à partir des comptes consacrés aux investissements d’avenir, nets des intérêts versés ; passage de l’exercice budgétaire à l’année civile. (1) loi n° 2014-891 du 8 août 2014 de finances rectificative pour 2014. Pour 2014. Sous l’effet d’un déficit à financer plus élevé que prévu dans la loi de finances initiale et dans la loi de finances rectificative du 8 août, le besoin de financement pour 2014 est revu à la hausse, à 182,3 Md€. Ce besoin supplémentaire devrait être couvert par un surcroît d’émissions de BTF et par des primes nettes à l’émission. Pour 2015. Le besoin de financement est principalement constitué d’un déficit à financer de 75,7 Md€ et d’amortissements de titres à moyen/long terme de 119,5 Md€ (117,1 Md€ hors suppléments d’indexation versés aux détenteurs de l’OAT€i qui sera remboursée en 2015). Ce besoin devrait être couvert par un volume d’émissions de dette à moyen/long terme de 188 Md€ (ce volume sera revu, comme il est d’usage, en toute fin d’année afin de prendre en compte les éventuels rachats de titres d’échéance 2015 qui auront été opérés d’ici là), par 4 Md€ de recettes de cessions de participation affectées au désendettement de l’État et par 4,1 Md€ de contribution des disponibilités du Trésor.
 <!-- /tableau -->
 
 ### CONTEXTE FINANCIER
@@ -910,10 +895,8 @@ source : Eurostat ; Agence France Trésor
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p029-t196 pages=29 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -962,10 +945,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 44 337 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p029-t531 pages=29 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -980,7 +961,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 ### ACTION n° 01 Dette
 
 <!-- tableau id=p030-t213 pages=30 -->
-97,9 %
+- **Titre** : 97,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1007,10 +988,8 @@ Les émissions à moyen et long terme se font, sauf exception, par adjudications
 
 Pour la dette à court terme (BTF), une nouvelle ligne à 3 mois est ouverte une semaine sur deux et ré-abondée la semaine suivante ; elle est accompagnée d’une ou plusieurs autres lignes, généralement de maturité 6 mois ou 12 mois, mais pas exclusivement. Pour répondre au mieux à la demande des acteurs de marché, ce qui permet de bénéficier des meilleurs prix, l’AFT est en liaison constante avec les spécialistes en valeur du Trésor, qui sont actuellement au nombre de 19. Elle organise systématiquement des réunions de préparation des adjudications. Participent également de l’action « dette », les dettes reprises par l’État, la dette non négociable et les frais et commissions de gestion de la dette. Ces éléments pèsent toutefois très peu. La dette non négociable est en voie d’extinction, aucune émission nouvelle n’ayant été réalisée depuis 1999 et le raccourcissement à 5 ans (au lieu de 30 ans antérieurement) des délais de prescription en a fait disparaître la plus grande partie en 2013. Les reprises de dette correspondent, quant à elles, à des opérations ponctuelles et la charge qu’elles induisent est décroissante.
 
-### PRÉVISION BUDGÉTAIRE
-
 <!-- tableau id=p031-t323 pages=31 -->
-PRÉVISION BUDGÉTAIRE
+- **Titre** : PRÉVISION BUDGÉTAIRE
 
 | montants en millions d’ euros | Exécution 2011 | Exécution 2012 | Exécution 2013 | 2014 LFI | 2014 LFR (1) | 2015 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,7 +1088,7 @@ Compte tenu des évolutions présentées ci-dessus dans le tableau de financemen
 | Ensemble de la dette – valeur actualisée * | 1 148,0 | 1 229,0 | 1 313,0 | 1 386,2 | 1 457,2 | 1 531,8 | 1 602,8 |
 | variation d’une année à l’autre | \+131,4 | \+81,0 | \+84,0 | \+73,2 | \+71,0 | \+74,6 | \+71,0 |
 
-* nominal pour les titres à taux fixe ; nominal + supplément  d’indexation à la date considérée pour les titres indexés
+- **Note** : * nominal pour les titres à taux fixe ; nominal + supplément d’indexation à la date considérée pour les titres indexés
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1152,10 +1131,8 @@ Une remontée durable des taux d’intérêt constitue un facteur d’aggravatio
 
 0,0
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t441 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1167,7 +1144,7 @@ Une remontée durable des taux d’intérêt constitue un facteur d’aggravatio
 ### ACTION n° 03 Trésorerie
 
 <!-- tableau id=p033-t570 pages=33 -->
-2,1 %
+- **Titre** : 2,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1190,10 +1167,8 @@ L’impact budgétaire de la gestion de trésorerie de l’État correspond à l
 
 - de l’AFT elle-même, au titre du financement de l’État à court, moyen et long terme et de la gestion de sa trésorerie (amortissement de la dette venant à maturité, émission de dette, rachat de titres, prêts, opérations de pension). Si le solde du compte de l'État ouvert dans les livres de la Banque de France doit être chaque soir créditeur, le respect de cette obligation juridique doit être concilié avec l'intérêt financier de l'État. L’AFT mène ainsi une gestion active de la trésorerie, en plaçant les excédents journaliers auprès de contreparties bancaires, sous forme de prêts sans collatéral ou de prises en pension de titres d’État (ces placements donnent lieu à une mise en concurrence entre contreparties selon un critère de prix et, à prix égal, de meilleure sécurité). Ces excédents peuvent également être utilisés pour des prêts de très court terme à des entités de la sphère publique ou à certains Trésors de la zone euro avec lesquels l’AFT a conclu des accords d’échange de trésorerie. Cette optimisation repose sur une gestion prévisionnelle du profil de trésorerie de l’État. Ce profil est marqué par le caractère asynchrone et déséquilibré des calendriers de recouvrement de recettes et d’exécution des dépenses : les dépenses courantes de l’État et de ses correspondants ainsi que les flux liés aux émissions de titres de dette (cash versé par les souscripteurs de titres, pour l’essentiel) sont, en effet, relativement réguliers au cours de l’année ; les recettes fiscales, de même que les flux de dépenses liés à la dette (paiement des intérêts et remboursement des titres arrivés à échéance), sont à l’inverse concentrés sur quelques grandes échéances. Pour gérer ce décalage et disposer des liquidités nécessaires pour faire face aux échéances de paiement, l’AFT détermine les émissions de titres d’endettement de court terme (BTF)2.
 
-### PRÉVISION BUDGÉTAIRE
-
 <!-- tableau id=p034-t643 pages=34 -->
-PRÉVISION BUDGÉTAIRE
+- **Titre** : PRÉVISION BUDGÉTAIRE
 
 | montants en millions d’ euros | Exécution 2011 | Exécution 2012 | Exécution 2013 | 2014 LFI | 2014 LFR (1) | 2015 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1203,7 +1178,7 @@ PRÉVISION BUDGÉTAIRE
 | Dépôts des correspondants (rémunérations versées) | 365 | 309 | 253 | 278 | 278 | 173 |
 | Pensions, placements et trésorerie (recettes - dépenses) | 300 | 75 | 11 | 75 | 75 | -12 |
 
-* fonds destinés au financement des investissements d’avenir 2 Ces émissions sont caractérisées par leur rythme (hebdomadaire), par leurs maturités standard de 3 mois, 6 mois et 12 mois, non ajustables au jour près, et par la stabilité des volumes émis.
+- **Note** : * fonds destinés au financement des investissements d’avenir 2 Ces émissions sont caractérisées par leur rythme (hebdomadaire), par leurs maturités standard de 3 mois, 6 mois et 12 mois, non ajustables au jour près, et par la stabilité des volumes émis.
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1255,10 +1230,9 @@ Conformément à la LOLF qui dispose que les opérations budgétaires relatives 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2015 Charge de la dette et trésorerie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 117 37 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p037-t157 pages=37 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p037-t157 pages=37 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -1266,10 +1240,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 03 - Trésorerie | 936 000 |  | \+2 402 | 938 402 | \+0,3 % |
 | Total | 44 337 000 |  | \+4 805 | 44 341 805 | \+0 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p037-t279 pages=37 unite="(en milliers d’euros)" -->
+<!-- tableau id=p037-t279 pages=37 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -4 805 |
@@ -1283,10 +1259,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p037-t472 pages=37 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -1295,10 +1269,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | NON |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p037-t556 pages=37 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -1417,7 +1389,7 @@ Pour maîtriser le risque pris par l’État à moyen terme dans le cadre de l�
 ### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays)
 
 <!-- tableau id=p046-t403 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1451,7 +1423,7 @@ Un des principaux critères de sélection des dossiers pour la garantie de chang
 ### INDICATEUR 2.1 : Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l’année)
 
 <!-- tableau id=p047-t511 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1472,7 +1444,7 @@ Afin de se couvrir contre les évolutions défavorables des taux de change, la C
 ### INDICATEUR 2.2 : Nombre d’entreprises ayant bénéficié d’une garantie de change dont nombre de PME
 
 <!-- tableau id=p048-t148 pages=48 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,7 +1467,7 @@ L’assurance prospection donne lieu, comme les autres procédures, à l’ouver
 ### INDICATEUR 3.1 : Effet de levier de l’assurance-prospection
 
 <!-- tableau id=p048-t746 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1520,7 +1492,7 @@ L’effet de levier de l’assurance prospection augmente de 14 % en 2013 pour a
 ### INDICATEUR 3.2 : Taux de retour en fin de période de garantie
 
 <!-- tableau id=p049-t398 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1547,7 +1519,7 @@ L’indicateur de « pourcentage des bons risques et des moins bons risques parm
 ### INDICATEUR 4.1 : Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p050-t343 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,10 +1555,8 @@ S’agissant de la garantie des préfinancements, on observe une diminution de l
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t254 pages=52 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -1604,10 +1574,8 @@ S’agissant de la garantie des préfinancements, on observe une diminution de l
 | Total |  | 205 000 000 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t521 pages=52 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -1630,10 +1598,8 @@ S’agissant de la garantie des préfinancements, on observe une diminution de l
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t255 pages=53 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
@@ -1651,10 +1617,8 @@ S’agissant de la garantie des préfinancements, on observe une diminution de l
 | Total |  | 208 400 000 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t522 pages=53 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
@@ -1675,10 +1639,8 @@ S’agissant de la garantie des préfinancements, on observe une diminution de l
 <!-- p. 54 -->
 <!-- entete-page: 54 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p054-t237 pages=54 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1692,10 +1654,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p055-t221 pages=55 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1725,10 +1685,8 @@ Le programme s’inscrit dans un environnement essentiellement technique. Les é
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p057-t196 pages=57 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1777,10 +1735,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 205 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p057-t531 pages=57 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -1795,7 +1751,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 ### ACTION n° 01 Agriculture et environnement
 
 <!-- tableau id=p058-t213 pages=58 -->
-0,5 %
+- **Titre** : 0,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1829,7 +1785,7 @@ Emprunts destinés à financer des compléments de primes à l’arrachage des v
 La dotation de cette action correspond aux appels en garantie au titre des garanties précitées. A ce stade, compte tenu de l’absence d’appel en garantie et du fait que les appels en garantie s’étaleraient vraisemblablement sur plusieurs années, il est retenu une prévision forfaitaire de 1 M€. ACTION n° 02 Soutien au domaine social, logement, santé
 
 <!-- tableau id=p059-t220 pages=59 -->
-4,9 %
+- **Titre** : 4,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1896,7 +1852,7 @@ La garantie de l’État a été accordée en application des articles R 314-1 �
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 61 -->
 
 <!-- tableau id=p061-t151 pages=61 -->
-Les dépenses de cette action se décomposent comme suit :
+- **Titre** : Les dépenses de cette action se décomposent comme suit :
 
 | Dispositif | Dotation 2015 (AE = CP) |
 | --- | --- |
@@ -1913,22 +1869,22 @@ La prévision d’exécution pour 2015 au titre de la garantie des prêts PAS, P
 A titre d’information, la répartition par catégorie des prêts versés qui ont bénéficié depuis l’origine du fonds de garantie de l’accession sociale est la suivante :
 
 <!-- tableau id=p061-t325 pages=61 -->
-Situation des prêts garantis au 1er semestre 2014
+- **Titre** : Situation des prêts garantis au 1er semestre 2014
 
 |  | PAS | PTZ | Eco-PTZ | Total |
 | --- | --- | --- | --- | --- |
 | Nombre | 1 183 108 (61,6 %) | 720 568 (37,8 %) | 4 718 (0,6 %) | 1 908 394 (100 %) |
 | › Montants | 87 540,4 M€ (85,6 %) | 14 489,5 M€ (14,3 %) | 77,7 M€ (0,08 %) | 102 107,4 M€ (100 %) |
-<!-- /tableau -->
 
-Source : SGFGAS
+- **Source** : SGFGAS
+<!-- /tableau -->
 
 L’encours net des prêts garantis et potentiellement à la charge de l’Etat a atteint 42.81 Mds d’  euros au 31 décembre 2013. Cet encours n’a pas encore atteint son régime de croisière et la durée des prêts garantis est en constante augmentation depuis l’origine. La sinistralité sur les prêts garantis est extrêmement faible, d’où le niveau de crédit budgétaire inscrit.
 
 Dans la mesure où les montants garantis sont en augmentation, il est logique de constater une augmentation de la sinistralité. Depuis 2010, le nombre de sinistres augmente de manière continue et soutenue et cette augmentation devrait se poursuivre en 2015. La montée de la sinistralité est également liée à la conjoncture. Cependant, si la sinistralité des prêts garantis au titre du FGAS augmente, elle reste faible au regard de l’encours de prêts garantis.
 
 <!-- tableau id=p061-t548 pages=61 -->
-Situation des sinistres
+- **Titre** : Situation des sinistres
 
 |  | 2011 | 2012 | 2013 | 1er sem. 2014 |
 | --- | --- | --- | --- | --- |
@@ -1953,10 +1909,8 @@ Ce dispositif qui correspond aux prêts accordés aux rapatriés et garantis par
 
 4,9 %
 
-### ACTION n° 03 Financement des entreprises et industrie
-
 <!-- tableau id=p062-t436 pages=62 -->
-ACTION n° 03 Financement des entreprises et industrie
+- **Titre** : ACTION n° 03 Financement des entreprises et industrie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1995,7 +1949,7 @@ La garantie accordée à la Banque PSA Finance Créée par la LFR du 29 décembr
 Il est prévu une dotation de 10 M€ pour pouvoir faire face aux éventuels appels en garantie au titre des prêts et garanties à l’industrie. ACTION n° 04 Développement international de l’économie française
 
 <!-- tableau id=p064-t581 pages=64 -->
-72,8 %
+- **Titre** : 72,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2050,7 +2004,7 @@ Cette sous-action regroupe les produits « garantie des cautions » et « garant
 <!-- entete-page: 68 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p068-t142 pages=68 -->
-Les crédits inscrits sur cette action pour 2015 se répartissent comme suit :
+- **Titre** : Les crédits inscrits sur cette action pour 2015 se répartissent comme suit :
 
 | Dispositif | Dotation 2015 (AE = CP) |
 | --- | --- |
@@ -2081,7 +2035,7 @@ Ils devraient couvrir les appels émis au titre des procédures de garantie à l
 ### ACTION n° 05 Autres garanties
 
 <!-- tableau id=p069-t159 pages=69 -->
-16,9 %
+- **Titre** : 16,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2090,7 +2044,7 @@ Ils devraient couvrir les appels émis au titre des procédures de garantie à l
 <!-- /tableau -->
 
 <!-- tableau id=p069-t256 pages=69 -->
-Cette action retrace les dépenses liées à la mise en jeu de la garantie de l’État dans le cadre de dispositifs non rattachables aux autres actions du programme, notamment :
+- **Titre** : Cette action retrace les dépenses liées à la mise en jeu de la garantie de l’État dans le cadre de dispositifs non rattachables aux autres actions du programme, notamment :
 
 | Champ de la garantie | Principaux bénéficiaires susceptibles d'appeler la garantie de l'État | Bases juridiques |
 | --- | --- | --- |
@@ -2113,10 +2067,8 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 <!-- p. 70 -->
 <!-- entete-page: 70 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t149 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2128,7 +2080,7 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 Les crédits inscrits sur cette action se répartissent comme suit : 1/ Appels en garantie BEI : une dotation de 1 M€ est prévue pour les appels en garantie émis par la Banque Européenne d’Investissement (BEI) au titre de prêts sinistrés. Depuis 2000, la France a été appelée en garantie pour :
 
 <!-- tableau id=p070-t322 pages=70 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2181,10 +2133,9 @@ Le programme 114 « Appels en garantie de l’État » regroupe les crédits év
 <!-- p. 72 -->
 <!-- entete-page: 72 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p072-t157 pages=72 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p072-t157 pages=72 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2195,10 +2146,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 05 - Autres garanties | 34 700 |  |  | 34 700 | 0 % |
 | Total | 205 000 |  | \+754 | 205 754 | \+0,4 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p072-t332 pages=72 unite="(en milliers d’euros)" -->
+<!-- tableau id=p072-t332 pages=72 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -754 |
@@ -2211,10 +2164,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p072-t526 pages=72 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -2223,10 +2174,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | NON |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p072-t610 pages=72 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -2390,7 +2339,7 @@ La loi dispose que les livrets centralisés en tout ou partie au fonds d'épargn
 ### INDICATEUR 1.3 : Taux de clôtures de PEL donnant lieu à un prêt d’épargne logement (en nombre)
 
 <!-- tableau id=p080-t148 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2417,7 +2366,7 @@ L’objectif visé par la fiscalité de l’assurance-vie est de stimuler le dé
 ### INDICATEUR 2.1 : Rapport des placements finançant les entreprises sur le total des placements des compagnies d’assurance dans le cadre des contrats d’assurance vie gérés
 
 <!-- tableau id=p081-t160 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2441,10 +2390,8 @@ Pour une bonne compréhension de cet indicateur, il est utile de rappeler l’é
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p082-t254 pages=82 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2453,10 +2400,8 @@ Pour une bonne compréhension de cet indicateur, il est utile de rappeler l’é
 | Total |  | 2 588 800 | 474 111 200 | 476 700 000 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p082-t392 pages=82 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2470,10 +2415,8 @@ Pour une bonne compréhension de cet indicateur, il est utile de rappeler l’é
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p083-t255 pages=83 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2482,10 +2425,8 @@ Pour une bonne compréhension de cet indicateur, il est utile de rappeler l’é
 | Total |  | 2 765 000 | 566 153 720 | 568 918 720 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p083-t393 pages=83 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2497,10 +2438,8 @@ Pour une bonne compréhension de cet indicateur, il est utile de rappeler l’é
 <!-- p. 84 -->
 <!-- entete-page: 84 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p084-t237 pages=84 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -2520,10 +2459,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (28)
-
-<!-- tableau id=p085-t342 pages=85-88 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (28)
+<!-- tableau id=p085-t342 pages=85-88 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (28)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -2692,10 +2630,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (28)
 <!-- p. 89 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 89 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p089-t137 pages=89 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p089-t137 pages=89 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -2712,10 +2649,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p090-t221 pages=90 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,7 +2669,7 @@ Parmi les produits d’épargne, on compte notamment : - les produits d’éparg
 ### PRINCIPALES ÉVOLUTIONS
 
 <!-- tableau id=p091-t231 pages=91 -->
-Données relatives à l’épargne des ménages Encours des produits d'épargne réglementée à fin décembre 2013
+- **Titre** : Données relatives à l’épargne des ménages Encours des produits d'épargne réglementée à fin décembre 2013
 
 | (Unités : M€) | Encours | dont Intérêts capitalisés |
 | --- | --- | --- |
@@ -2787,10 +2722,8 @@ Précisions méthodologiques : Les liquidités comprennent les dépôts transfé
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p093-t196 pages=93 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -2839,10 +2772,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 476 700 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p093-t531 pages=93 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -2864,7 +2795,7 @@ L'État verse en fonction de sa position vis à vis de l’opérateur et des dé
 ### ACTION n° 01 Épargne logement
 
 <!-- tableau id=p095-t213 pages=95 -->
-99,5 %
+- **Titre** : 99,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2914,7 +2845,7 @@ Sur la base de ces éléments, un montant prévisionnel de primes liées aux pla
 ### ACTION n° 02 Instruments de financement du logement
 
 <!-- tableau id=p100-t159 pages=100 -->
-0,5 %
+- **Titre** : 0,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2936,10 +2867,8 @@ Il s'agit de bonifications d’intérêts sur les prêts aidés pour l'accession
 
 Le dispositif géré par le CFF a été définitivement fermé en 2012 et le CFF a reversé à l’Etat le solde, soit 63 687€. L'Agence nationale de l’habitat (Anah) est désormais chargée du versement des primes et subventions accordées depuis 2002.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p100-t634 pages=100 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3011,10 +2940,9 @@ Le programme 145 « Épargne » supporte les crédits d’intervention assurant 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 145 Épargne 103 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p103-t157 pages=103 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p103-t157 pages=103 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3022,10 +2950,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 02 - Instruments de financement du logement | 2 357 |  |  | 2 357 | 0 % |
 | Total | 476 700 |  | \+186 | 476 886 | \+0 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p103-t279 pages=103 unite="(en milliers d’euros)" -->
+<!-- tableau id=p103-t279 pages=103 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -186 |
@@ -3039,10 +2969,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p103-t472 pages=103 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -3051,10 +2979,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | NON |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p103-t556 pages=103 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -3111,10 +3037,8 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t254 pages=107 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -3122,10 +3046,8 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 | Total |  | 168 000 000 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p107-t380 pages=107 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -3138,10 +3060,8 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p108-t255 pages=108 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
@@ -3149,10 +3069,8 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 | Total |  | 171 000 000 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p108-t380 pages=108 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
@@ -3163,10 +3081,8 @@ La participation de l’État aux majorations légales de rentes viagères a ét
 <!-- p. 109 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 168 Majoration de rentes 109 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p109-t237 pages=109 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3181,10 +3097,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p110-t221 pages=110 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3273,10 +3187,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 168 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p111-t531 pages=111 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -3288,10 +3200,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Participation de l’État aux majorations de rentes viagères
-
 <!-- tableau id=p112-t213 pages=112 -->
-ACTION n° 01 Participation de l’État aux majorations de rentes viagères
+- **Titre** : ACTION n° 01 Participation de l’État aux majorations de rentes viagères
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3433,7 +3343,7 @@ Toute assistance financière octroyée par le MES est assortie de conditionnalit
 ### INDICATEUR 1.1 : Taux de revues positives
 
 <!-- tableau id=p120-t404 pages=120 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3457,10 +3367,8 @@ La prévision de 100 % tient compte du fait que les décaissements du MES sont c
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p121-t254 pages=121 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -3468,10 +3376,8 @@ La prévision de 100 % tient compte du fait que les décaissements du MES sont c
 | Total |  | 0 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p121-t380 pages=121 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
@@ -3484,10 +3390,8 @@ La prévision de 100 % tient compte du fait que les décaissements du MES sont c
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p122-t255 pages=122 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
@@ -3495,10 +3399,8 @@ La prévision de 100 % tient compte du fait que les décaissements du MES sont c
 | Total |  |  |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p122-t380 pages=122 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- |
@@ -3509,10 +3411,8 @@ La prévision de 100 % tient compte du fait que les décaissements du MES sont c
 <!-- p. 123 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 336 Dotation en capital du Mécanisme européen de stabilité 123 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p123-t237 pages=123 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3526,10 +3426,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p124-t221 pages=124 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3542,10 +3440,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p125-t196 pages=125 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3592,10 +3488,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p125-t531 pages=125 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -3659,7 +3553,7 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
 <!-- tableau id=p129-t294 pages=129 -->
-Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
+- **Titre** : Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
 
 |  |
 | --- |
@@ -3674,10 +3568,8 @@ Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p130-t255 pages=130 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
@@ -3686,10 +3578,8 @@ Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
 | Total |  | 0 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p130-t395 pages=130 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
@@ -3701,10 +3591,8 @@ Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
 <!-- p. 131 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 Augmentation de capital de la Banque européenne d’investissement 131 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p131-t237 pages=131 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3717,10 +3605,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p132-t221 pages=132 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3803,10 +3689,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p133-t531 pages=133 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -3863,10 +3747,8 @@ Pour assurer l’instruction des demandes d’aides financières déposées par 
 
 Ce service est notamment chargé : - d’élaborer la doctrine d’emploi du fonds de soutien, après consultation du comité national d’orientation et de suivi ; - d’instruire les dossiers de demande d’aide ; - de calculer les montants de l’aide. Les collectivités territoriales et les établissements publics souhaitant s’inscrire dans ce dispositif doivent déposer une demande d’aide auprès du représentant de l’État dans le département ou dans la collectivité d’outre-mer avant le 15 mars 2015.
 
-### Par ailleurs, le dispositif prévoit également la prise en charge de prestations d'accompagnement pour les collectivités territoriales ou établissements publics concernés, dont la population est inférieure à 10 000 habitants. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p136-t690 pages=136 -->
-Par ailleurs, le dispositif prévoit également la prise en charge de prestations d'accompagnement pour les collectivités territoriales ou établissements publics concernés, dont la population est inférieure à 10 000 habitants. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : Par ailleurs, le dispositif prévoit également la prise en charge de prestations d'accompagnement pour les collectivités territoriales ou établissements publics concernés, dont la population est inférieure à 10 000 habitants. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -3888,7 +3770,7 @@ Le fonds de soutien a vocation à apporter une aide aux emprunteurs publics loca
 ### INDICATEUR 1.1 : Nombre de subventions accordées à des collectivités de moins de 10 000 habitants
 
 <!-- tableau id=p137-t306 pages=137 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3908,7 +3790,7 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 ### INDICATEUR 1.2 : Montant des encours éligibles ayant bénéficié d’une intervention du fonds
 
 <!-- tableau id=p137-t545 pages=137 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3931,7 +3813,7 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 ### INDICATEUR 1.3 : Part (en montant) des interventions portant sur des emprunts classés hors-charte Gissler
 
 <!-- tableau id=p138-t148 pages=138 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3955,10 +3837,8 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p139-t254 pages=139 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3966,10 +3846,8 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 | Total |  | 500 000 | 1 426 500 000 | 1 427 000 000 | 11 500 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p139-t388 pages=139 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3982,10 +3860,8 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p140-t255 pages=140 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
@@ -3993,10 +3869,8 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 | Total |  | 50 000 000 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p140-t388 pages=140 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
@@ -4007,10 +3881,8 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2015 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 141 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p141-t237 pages=141 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -4028,10 +3900,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p142-t221 pages=142 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4048,10 +3918,8 @@ Le niveau des autorisations d’engagement s’élève à 1 427 M€ qui, ajout�
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p143-t196 pages=143 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4098,10 +3966,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 61 500 000 100 000 000 100 000 000 1 200 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p143-t531 pages=143 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -4115,10 +3981,8 @@ Les crédits de paiement du programme 344 se composent : - en 2015, de 50 M€ o
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
-
 <!-- tableau id=p144-t213 pages=144 -->
-ACTION n° 01 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
+- **Titre** : ACTION n° 01 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4136,7 +4000,7 @@ Toutes les collectivités ayant contracté un prêt éligible au dispositif peuv
 <!-- entete-page: PLF 2015 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 145 -->
 
 <!-- tableau id=p145-t143 pages=145 -->
-Classification Gissler
+- **Titre** : Classification Gissler
 
 |  | Indices sous-jacents |  | Structures |
 | --- | --- | --- | --- |
@@ -4152,10 +4016,8 @@ Classification Gissler
 <!-- p. 146 -->
 <!-- entete-page: 146 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p146-t160 pages=146 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

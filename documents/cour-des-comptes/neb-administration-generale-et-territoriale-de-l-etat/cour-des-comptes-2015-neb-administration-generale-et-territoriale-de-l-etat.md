@@ -102,7 +102,7 @@ dépenses d’intervention
 dépenses d’investissement dépenses de fonctionnement dépenses de personnel
 
 <!-- tableau id=p003-t414 pages=3 -->
-69,92%
+- **Titre** : 69,92%
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -257,10 +257,8 @@ Enfin, une UO relative au plan de lutte anti-terrorisme a également été cré�
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-## 1 Les dépenses de 2015 et la gestion des crédits
-
 <!-- tableau id=p010-t243 pages=10 -->
-1 Les dépenses de 2015 et la gestion des crédits
+- **Titre** : 1 Les dépenses de 2015 et la gestion des crédits
 
 | M€ | 216 - CPPI › AE CP |  |  | 232 - VPCA › AE CP |  |  | 307 - AT › AE CP |  |  | Mission › AE CP |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -277,9 +275,9 @@ Enfin, une UO relative au plan de lutte anti-terrorisme a également été cré�
 | FDC et ADP |  | 9,27 | 9,27 |  |  |  |  | 74,322 | 74,32 |  | 83,59 | 83,59 |
 | Total des crédits disponibles |  | 769,7 | 788,22 |  | 430,39 | 431,77 |  | 1806,24 | 1789,73 |  | 3006,33 | 3009,72 |
 | Crédits consommés |  | 749,74 | 768,63 |  | 308,74 | 267,76 |  | 1754,05 | 1752,29 |  | 2812,52 | 2788,68 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de l’intérieur
+- **Source** : Cour des comptes d’après ministère de l’intérieur
+<!-- /tableau -->
 
 #### 1.1 L’exécution des crédits de la mission en 2015
 
@@ -288,10 +286,8 @@ La loi de finances initiale (LFI) a doté la mission AGTE de 2,88 Md€ d’auto
 <!-- p. 11 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 11 -->
 
-###### Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
-
 <!-- tableau id=p011-t218 pages=11 -->
-Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
+- **Titre** : Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
 
 | M€ | 216 – CPPI | 232 - VPCA | 307- AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -299,18 +295,16 @@ Mission AGTE – Aperçu général de la consommation des autorisations d’enga
 | › Autorisations engagées par rapport à celles ouvertes en LFI | 103,2% | 70,4% | 102,3% | 97,7% |
 <!-- /tableau -->
 
-###### Mission AGTE – Aperçu général de la consommation des crédits de paiement
-
 <!-- tableau id=p011-t345 pages=11 -->
-Mission AGTE – Aperçu général de la consommation des crédits de paiement
+- **Titre** : Mission AGTE – Aperçu général de la consommation des crédits de paiement
 
 | M€ | 216 – CPPI | 232 - VPCA | 307-AT | Mission |
 | --- | --- | --- | --- | --- |
 | Consommation des crédits disponibles | 97,5% | 62,0% | 97,9% | 90,9% |
 | › Crédits consommés par rapport à ceux ouverts en LFI | 103,2% | 61,0% | 102,2% | 93,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le montant des crédits consommés est inférieur à celui des crédits ouverts en LFI (97,7% des AE et 93,8% des CP). Ceci est le résultat de deux mouvements contraires :
 
@@ -382,10 +376,8 @@ Enfin, le CBCM n’a validé le document prévisionnel de gestion des emplois et
 
 Comme depuis plusieurs exercices, les crédits de contentieux sont minorés en loi de finances initiale par rapport aux besoins estimés par la direction des libertés publiques et des affaires juridiques (DLPAJ), de 103 M€ en 2015, dont 13 M€ de reports de charges.
 
-###### Évolution des dépenses de contentieux
-
 <!-- tableau id=p015-t564 pages=15 -->
-Évolution des dépenses de contentieux
+- **Titre** : Évolution des dépenses de contentieux
 
 | M€ | LFI (I) | Réalisation (II) | Part des crédits ouverts en LFI dans le réalisé |
 | --- | --- | --- | --- |
@@ -395,9 +387,9 @@ Comme depuis plusieurs exercices, les crédits de contentieux sont minorés en l
 | 2013 | 82,0 | 100,6 | 81,51% |
 | 2014 | 77,5 | 85,7 | 90,43% |
 | 2015 | 63,3 | 97,9 | 64,66% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de l’intérieur et LFI
+- **Source** : Cour des comptes, d’après ministère de l’intérieur et LFI
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -423,17 +415,15 @@ Le relèvement du taux d’intérêt légal, prévu par les arrêtés des 23 dé
 
 Par ailleurs, le dynamisme des dépenses de protection fonctionnelle, en nette augmentation (11,9 %) par rapport à l’exercice 2014. Si ces dépenses avaient baissé en 2014, leur hausse depuis 2012 est très significative.
 
-###### Évolution des dépenses de protection fonctionnelle
-
 <!-- tableau id=p017-t495 pages=17 -->
-Évolution des dépenses de protection fonctionnelle
+- **Titre** : Évolution des dépenses de protection fonctionnelle
 
 | M€ | 2012 | 2013 | 2014 | 2015 | 2012-2015 |
 | --- | --- | --- | --- | --- | --- |
 | Montant | 13,26 | 17,5 | 14,9 | 16,7 | \+25,9% |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 L’évolution des dépenses en 2015 résulte d’un mouvement contraire : la baisse des honoraires d’avocat (-0,1 M€, soit - 1 %) est largement contrebalancée par la hausse des indemnités (+1,9 M€). Cette dernière est principalement due aux indemnisations versées aux fonctionnaires de la police nationale (+0,82 M€) et aux remboursements au fonds de garantie des victimes des actes de terrorisme et d’autres infractions pour les personnels de la police nationale (+0,72 M€). Des expérimentations, notamment sur l’octroi de la protection fonctionnelle sans avocat, sont actuellement menées dans les zones sud-ouest et sud-est. Au vu de son évolution au cours des dernières années, la réflexion sur les moyens de limiter cette dépense doit être intensifiée. Le ministère fait état de plusieurs mesures en ce sens dont le déploiement est prévu en 2016, notamment la diffusion d’un référentiel de coûts, la valorisation des bonnes pratiques et l’extension de l’expérimentation sur l’octroi de la protection fonctionnelle sans avocat.
 
@@ -602,7 +592,7 @@ La LFI pour 2015 fixait un plafond d’emplois pour la mission AGTE à 33 775 ET
 Le plafond d’emplois voté en LFI a été complété par des transferts en cours de gestion à hauteur de 90 ETPT.
 
 <!-- tableau id=p027-t538 pages=27 -->
-Évolution et exécution du plafond d'emplois 2013-2015 (en ETPT)
+- **Titre** : Évolution et exécution du plafond d'emplois 2013-2015 (en ETPT)
 
 | en ETPT | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -610,9 +600,9 @@ Le plafond d’emplois voté en LFI a été complété par des transferts en cou
 | Transferts prévus en gestion | 74 | 124 | 90 |
 | Exécution du plafond d'emplois | 33 235 | 32 940 | 32 851 |
 | Écart entre plafond et exécution | -446 | -425 | -1 014 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 En LFI, le schéma d’emplois de la mission AGTE prévoyait une diminution de 265 ETP avec  5 129 sorties pour  4 864 entrées. Le programme 307 - AT contribuait à hauteur de 180 ETP au schéma d’emplois et le programme 216 - CPPI à hauteur de 85 ETP. La contribution de ce dernier a été réduite à 37 ETP à la suite du pacte de sécurité annoncé par le Président de la République devant le Congrès (création de 38 ETP) et dans le cadre du plan d’accueil des migrants (+10 ETP). Le schéma d’emplois ainsi modifié a été atteint (-180 ETP pour le programme 307 - AT et -37 ETP pour le programme 216 - CPPI).
 
@@ -635,7 +625,7 @@ En l’absence d’éléments fournis par le ministère, la Cour ne peut se pron
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 29 -->
 
 <!-- tableau id=p029-t216 pages=29 -->
-Évolution de la masse salariale en 2015 (y compris les contributions au CAS Pensions)
+- **Titre** : Évolution de la masse salariale en 2015 (y compris les contributions au CAS Pensions)
 
 | en M€ | 216 - CPPI | 232 - VPCA | 307 - AT |
 | --- | --- | --- | --- |
@@ -643,25 +633,24 @@ En l’absence d’éléments fournis par le ministère, la Cour ne peut se pron
 | LFI 2015* | 442,0 | 42,4 | 1532,6 |
 | Exécution 2015 | 428,9 | 10,0 | 1510,8 |
 
-* dont fonds de concours et attributions de produits attendus
+- **Note** : * dont fonds de concours et attributions de produits attendus
+- **Source** : Loi de règlement pour 2014, LFI 2015 et CBCM
 <!-- /tableau -->
-
-Source : Loi de règlement pour 2014, LFI 2015 et CBCM
 
 La forte sous-consommation de crédits de titre 2 sur le programme 232 - VPCA par rapport aux crédits ouverts en LFI s’explique par le report des élections régionales. Comme vu supra, de nombreux mouvements en gestion ont abouti à une forte réduction des crédits de titre 2 disponibles sur ce programme.
 
 #### 2.2 Les autres dépenses de fonctionnement
 
 <!-- tableau id=p029-t458 pages=29 -->
-Les dépenses de fonctionnement (M€)
+- **Titre** : Les dépenses de fonctionnement (M€)
 
 |  | Exec. 2013 | Exec. 2014 | LFI 2015 | Exec. 2015 |
 | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 570,2 | 649,1 | 721,3 | 676,0 |
 | Dépenses à périmètre constant | 510,3 | 469, 8 | 420,8 | 495,7 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 À périmètre constant, les dépenses de fonctionnement augmentent en 2015 (+5,5 %), cette hausse étant presque exclusivement due au programme 216 - CPPI (+25 M€ à périmètre constant, +8,5%). Le suivi de ces dépenses doit constituer un point d’attention pour le responsable du programme.
 
@@ -681,10 +670,8 @@ Enfin, le programme 216 - CPPI ne porte que très peu de dépenses d’intervent
 <!-- p. 31 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 31 -->
 
-###### Dépenses d’intervention (CP)
-
 <!-- tableau id=p031-t205 pages=31 -->
-Dépenses d’intervention (CP)
+- **Titre** : Dépenses d’intervention (CP)
 
 | Catégorie | Liste | Montant 2015 (M€) |
 | --- | --- | --- |
@@ -703,9 +690,9 @@ Dépenses d’intervention (CP)
 |  | Total | 4,1 |
 | Redevance à l’ANTS pour services rendus |  | 31,5 |
 | Total des dépenses d’intervention |  | 114,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de l’intérieur
+- **Source** : Cour des comptes, d’après ministère de l’intérieur
+<!-- /tableau -->
 
 La variation des dépenses d’intervention s’explique très largement par la nette hausse de la subvention versée à l’ANTS (20,3 M€ en 2014 et 31,5 M€ en 2015). Le ministère indique que cette variation est due au montant des reports de crédits de l’attribution de produits « redevance acheminement SIV » entre 2014 et 2015 (11,3 M€), ce qui a conduit à minorer la consommation de crédits en 2014 et à accroître la consommation en 2015. Ces reports s’expliquent par des rattachements jugés tardifs par le ministère, à hauteur de 5,6 M€, et par l’impossibilité d’obtenir le visa du CBCM en gestion 2014 afin de pouvoir verser à l’ANTS une subvention de 6,9 M€ décidée en décembre 2014.
 
@@ -737,10 +724,8 @@ L’ANTS ne bénéficie pas de subvention pour charges de service public. Elle e
 
 Compte-tenu du fait qu’ils participent tous les deux au processus de délivrance des titres sécurisés, le programme et l’ANTS connaissent des flux financiers croisés. En l’absence de relance de la carte nationale d’identité électronique (CNIé), le programme 307 - AT continue de supporter les dépenses de production des CNI puis bénéficie d’un remboursement de l’ANTS aux termes d’une convention conclue entre le ministère de l’intérieur et l’ANTS. Les flux entre le programme 307 - AT et l’ANTS sont retracés ci-dessous :
 
-###### Flux financiers entre le programme 307 - AT et l’ANTS
-
 <!-- tableau id=p033-t427 pages=33 -->
-Flux financiers entre le programme 307 - AT et l’ANTS
+- **Titre** : Flux financiers entre le programme 307 - AT et l’ANTS
 
 | Montants versés par le programme 307 - AT à l’ANTS | Montants versés par le programme 307 - AT à l’ANTS | Montants versés par le programme 307 - AT à l’ANTS |
 | --- | --- | --- |
@@ -751,9 +736,9 @@ Flux financiers entre le programme 307 - AT et l’ANTS
 | ›› | remboursement des dépenses supportées par le programme 307 pour produire et acheminer la carte nationale d’identité | 17,5 M€ (AE/CP) |
 | ››› 2015 | participation aux dépenses supportées par l'administration territoriale pour la production des titres sécurisés | 2,8 M€ (AE/CP) |
 | ›› | remboursement des dépenses supportées par le programme 307 pour produire et acheminer la carte nationale d’identité | 22,7 M€ (AE/CP) |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -859,10 +844,8 @@ Les programmes 307 - AT  et 232 - VPCA portent respectivement 52,7 M€ et 51,12
 
 Les prévisions de restes à payer 2015 inscrites dans le PLF 2016 sont très inférieures au niveau réel de ceux-ci pour ce qui concerne le programme 232 - VPCA.
 
-###### Restes à payer (M€)
-
 <!-- tableau id=p039-t400 pages=39 -->
-Restes à payer (M€)
+- **Titre** : Restes à payer (M€)
 
 | M€ | 2014 › Estimé | 2014 › Réel | 2015 › Estimé | 2015 › Réel |
 | --- | --- | --- | --- | --- |
@@ -870,9 +853,9 @@ Restes à payer (M€)
 | 232 – VPCA | 5 | 10,14 | 2,4 | 51,1 |
 | 307 – AT | 67,2 | 50,8 | 49,8 | 52,6 |
 | Total | 759,3 | 800,84 | 774,2 | 824,8 |
-<!-- /tableau -->
 
-Source : PLF N et N+1 et Farandole
+- **Source** : PLF N et N+1 et Farandole
+<!-- /tableau -->
 
 ###### 3.2.1.2 Les autorisations d’engagement affectées non engagées
 

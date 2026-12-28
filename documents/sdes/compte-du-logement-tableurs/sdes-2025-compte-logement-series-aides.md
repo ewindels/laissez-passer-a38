@@ -26,7 +26,7 @@ errata: []
 Compte du logement 2025
 
 <!-- tableau id=p001-t005 feuille=Sommaire plage=A5:B14 -->
-Sommaire
+- **Titre** : Sommaire
 
 |  |  |
 | --- | --- |
@@ -45,7 +45,7 @@ Sommaire
 # T30
 
 <!-- tableau id=p002-t004 feuille=T30 plage=A4:L16 -->
-T30 - Les aides au logement
+- **Titre** : T30 - Les aides au logement
 
 | Année 2024 (en millions d'euros) | Résidences principales › Propriétaires occupants | Résidences principales › Logements locatifs › Personnes physiques | Résidences principales › Logements locatifs › HLM | Résidences principales › Logements locatifs › Autres bailleurs sociaux | Résidences principales › Logements locatifs › Autres personnes morales | Résidences principales › Logements locatifs › Ensemble | Résidences principales › Ensemble | Résidences secondaires | Logements vacants | Locaux d'hébergement | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -59,16 +59,17 @@ T30 - Les aides au logement
 | 4.2 Avantages fiscaux aux producteurs | 3 508 | 3 449 | 5 313 | 493 | 383 | 9 637 | 13 146 | 52 | 26 | 303 | 13 526 |
 | 5 - Avantages de taux | 1 839 | 29 | 1 247 | 74 | 28 | 1 379 | 3 219 | 3 | 0 | 82 | 3 304 |
 | Ensemble des aides | 9 541 | 12 156 | 16 881 | 1 501 | 680 | 31 218 | 40 758 | 162 | 26 | 4 932 | 45 878 |
-<!-- /tableau -->
 
-Source : Compte du logement
+- **Source** : Compte du logement
+<!-- /tableau -->
 
 Sommaire
 
 # T311
 
-<!-- tableau id=p003-t004 feuille=T311 plage=A4:AQ56 unite="montants en millions d'euros" -->
-T311 - Montant des aides au logement
+<!-- tableau id=p003-t004 feuille=T311 plage=A4:AQ56 -->
+- **Titre** : T311 - Montant des aides au logement
+- **Unité** : montants en millions d'euros
 
 | montants en millions d'euros | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -124,9 +125,9 @@ T311 - Montant des aides au logement
 | … aux ménages | 393 | 411 | 359 | 397 | 385 | 376 | 367 | 389 | 399 | 374 | 493 | 332 | 335 | 221 | 192 | 191 | 229 | 325 | 240 | 189 | 196 | 171 | 174 | 229 | 294 | 195 | 69 | 97 | 93 | 76 | 83 | 54 | 46 | 28 | 18 | 10 | 6 | 34 | 30 | 61 | 81 | 71 |
 | Avantages de taux sur autres prêts (20) | 2 571 | 2 341 | 1 096 | 1 688 | 1 522 | 1 675 | 1 932 | 2 119 | 2 014 | 1 151 | 890 | 799 | 421 | 291 | 160 | 58 | 187 | 208 | 76 | 24 | 16 | -8 | -35 | -35 | 45 | 80 | 30 | 16 | 18 | 21 | 22 | 12 | 152 | 110 | 93 | 75 | 58 | 56 | 56 | 69 | 97 | 91 |
 | ENSEMBLE DES AIDES AU LOGEMENT | 16 198 | 16 928 | 16 495 | 17 083 | 17 139 | 17 731 | 18 307 | 19 232 | 20 595 | 20 520 | 20 367 | 20 104 | 21 676 | 21 560 | 21 427 | 22 138 | 25 121 | 25 511 | 26 210 | 26 472 | 27 148 | 29 050 | 30 883 | 33 997 | 37 185 | 41 622 | 43 202 | 43 259 | 41 519 | 42 032 | 42 045 | 41 273 | 42 817 | 41 477 | 39 782 | 38 225 | 38 331 | 40 068 | 42 153 | 43 807 | 43 484 | 45 878 |
-<!-- /tableau -->
 
-Source : Compte du Logement
+- **Source** : Compte du Logement
+<!-- /tableau -->
 
 (1) Hors primes de déménagement
 
@@ -173,7 +174,7 @@ Sommaire
 # T312
 
 <!-- tableau id=p004-t004 feuille=T312 plage=A4:AQ26 -->
-T312 - Montant des aides au logement : ventilation par filière des bénéficiaires
+- **Titre** : T312 - Montant des aides au logement : ventilation par filière des bénéficiaires
 
 | millions d'euros | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -199,16 +200,16 @@ T312 - Montant des aides au logement : ventilation par filière des bénéficiai
 | ENSEMBLE DES AIDES | 16 198 | 16 928 | 16 495 | 17 083 | 17 139 | 17 731 | 18 307 | 19 232 | 20 595 | 20 520 | 20 367 | 20 104 | 21 676 | 21 560 | 21 427 | 22 138 | 25 121 | 25 511 | 26 210 | 26 472 | 27 148 | 29 050 | 30 883 | 33 997 | 37 185 | 41 622 | 43 202 | 43 259 | 41 519 | 42 032 | 42 045 | 41 273 | 42 817 | 41 477 | 39 782 | 38 225 | 38 331 | 40 068 | 42 153 | 43 807 | 43 484 | 45 878 |
 | aux filières propriétaires occupants (y compris les résidences secondaires et lesl ogements vacants) | 6 853 | 7 157 | 6 329 | 7 298 | 7 028 | 7 337 | 7 408 | 7 457 | 7 249 | 5 983 | 5 759 | 5 538 | 6 098 | 5 721 | 5 399 | 5 369 | 6 751 | 6 276 | 5 992 | 5 963 | 5 996 | 7 131 | 7 740 | 8 894 | 9 831 | 11 576 | 12 061 | 11 490 | 9 347 | 8 319 | 7 437 | 6 884 | 8 418 | 7 958 | 8 078 | 7 259 | 6 962 | 8 177 | 9 073 | 9 680 | 8 659 | 9 728 |
 | aux filières locatives | 9 345 | 9 771 | 10 166 | 9 785 | 10 111 | 10 395 | 10 899 | 11 775 | 13 345 | 14 537 | 14 608 | 14 567 | 15 578 | 15 839 | 16 028 | 16 769 | 18 371 | 19 235 | 20 218 | 20 508 | 21 151 | 21 918 | 23 143 | 25 103 | 27 354 | 30 046 | 31 141 | 31 769 | 32 171 | 33 713 | 34 608 | 34 389 | 34 399 | 33 519 | 31 704 | 30 966 | 31 369 | 31 891 | 33 080 | 34 127 | 34 825 | 36 150 |
-<!-- /tableau -->
 
-Source : Compte du Logement
+- **Source** : Compte du Logement
+<!-- /tableau -->
 
 Sommaire
 
 # T341
 
 <!-- tableau id=p005-t004 feuille=T341 plage=A4:AQ37 -->
-Tableau 341 - Les aides personnelles : nombre de bénéficiaires
+- **Titre** : Tableau 341 - Les aides personnelles : nombre de bénéficiaires
 
 |  | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -243,16 +244,16 @@ Tableau 341 - Les aides personnelles : nombre de bénéficiaires
 | › - autres logements | 701 | 692 | 672 | 653 | 667 | 698 | 700 | 744 | 932 | 1 244 | 1 436 | 1 556 | 1 634 | 1 666 | 1 716 | 1 751 | 1 767 | 1 746 | 1 739 | 1 749 | 1 763 | 1 768 | 1 762 | 1 778 | 1 874 | 1 840 | 1 852 | 1 884 | 1 845 | 1 871 | 1 896 | 1 894 | 1 895 | 1 899 | 1 930 | 1 931 | 2 061 | 1 999 | 1 963 | 1 950 | 1 944 | 1 941 |
 | › Foyers | 151 | 152 | 165 | 178 | 191 | 207 | 230 | 255 | 277 | 300 | 321 | 332 | 337 | 340 | 346 | 340 | 331 | 340 | 343 | 338 | 333 | 328 | 323 | 317 | 311 | 300 | 291 | 284 | 276 | 263 | 235 | 233 | 222 | 213 | 209 | 203 | 196 | 184 | 171 | 165 | 157 | 154 |
 | › ENSEMBLE APL + AL | 4 032 | 4 117 | 4 215 | 4 313 | 4 346 | 4 411 | 4 543 | 4 670 | 4 971 | 5 382 | 5 723 | 5 963 | 6 103 | 6 153 | 6 244 | 6 274 | 6 264 | 6 216 | 6 167 | 6 101 | 6 049 | 6 005 | 5 959 | 5 986 | 6 187 | 6 096 | 6 080 | 6 156 | 6 219 | 6 272 | 6 296 | 6 279 | 6 287 | 6 289 | 6 351 | 6 321 | 6 406 | 6 088 | 5 884 | 5 777 | 5 729 | 5 710 |
-<!-- /tableau -->
 
-Source : Compte du logement
+- **Source** : Compte du logement
+<!-- /tableau -->
 
 Sommaire
 
 # T342
 
 <!-- tableau id=p006-t004 feuille=T342 plage=A4:AQ36 -->
-Tableau 342 – Les aides personnelles : montants
+- **Titre** : Tableau 342 – Les aides personnelles : montants
 
 | Montant au 31/12 en millions d'euros | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -286,16 +287,17 @@ Tableau 342 – Les aides personnelles : montants
 | › Propriétaires occupants | 23 | 22 | 23 | 21 | 22 | 24 | 31 | 34 | 43 | 58 | 66 | 73 | 75 | 77 | 81 | 85 | 86 | 91 | 94 | 97 | 100 | 87 | 96 | 94 | 88 | 94 | 93 | 92 | 93 | 97 | 98 | 98 | 98 | 92 | 84 | 78 | 73 | 63 | 54 | 60 | 45 | 40 |
 | › Locataires | 1 098 | 1 118 | 1 139 | 1 169 | 1 242 | 1 301 | 1 416 | 1 546 | 1 959 | 2 537 | 2 844 | 2 982 | 3 081 | 3 093 | 3 240 | 3 401 | 3 458 | 3 617 | 3 827 | 3 942 | 4 071 | 4 067 | 4 206 | 4 269 | 4 627 | 4 727 | 4 812 | 4 908 | 4 982 | 5 158 | 5 198 | 5 229 | 5 206 | 5 129 | 5 020 | 4 966 | 5 268 | 5 103 | 5 141 | 5 276 | 5 468 | 5 571 |
 | › ENSEMBLE APL + AL | 4 527 | 4 960 | 5 481 | 5 992 | 6 507 | 6 982 | 7 531 | 8 070 | 8 825 | 9 776 | 10 402 | 10 846 | 11 123 | 11 420 | 11 771 | 12 188 | 12 325 | 12 671 | 13 256 | 13 415 | 13 879 | 13 797 | 14 136 | 14 235 | 15 191 | 15 606 | 15 921 | 16 350 | 16 723 | 17 384 | 17 702 | 18 007 | 18 109 | 18 002 | 16 956 | 16 659 | 16 615 | 15 672 | 15 411 | 15 608 | 15 944 | 16 428 |
-<!-- /tableau -->
 
-Source : Compte du logement
+- **Source** : Compte du logement
+<!-- /tableau -->
 
 Sommaire
 
 # T343
 
-<!-- tableau id=p007-t004 feuille=T343 plage=A4:AQ37 unite="montant en euros" -->
-Tableau 343 - Les aides personnelles : montants mensuels moyens
+<!-- tableau id=p007-t004 feuille=T343 plage=A4:AQ37 -->
+- **Titre** : Tableau 343 - Les aides personnelles : montants mensuels moyens
+- **Unité** : montant en euros
 
 | montant en euros | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -331,16 +333,17 @@ Tableau 343 - Les aides personnelles : montants mensuels moyens
 | › - H.L.M. | 70 | 72 | 74 | 75 | 81 | 88 | 95 | 102 | 110 | 118 | 117 | 121 | 126 | 121 | 126 | 133 | 134 | 140 | 150 | 159 | 168 | 168 | 152 | 160 | 167 | 196 | 200 | 205 | 201 | 214 | 214 | 219 | 219 | 214 | 207 | 206 | 209 | 213 | 214 | 217 | 217 | 225 |
 | › - autres logements | 87 | 89 | 92 | 93 | 99 | 107 | 134 | 143 | 140 | 140 | 136 | 134 | 132 | 130 | 131 | 138 | 138 | 148 | 159 | 165 | 169 | 169 | 175 | 176 | 182 | 191 | 194 | 196 | 198 | 202 | 201 | 204 | 202 | 199 | 192 | 190 | 191 | 191 | 195 | 201 | 209 | 213 |
 | › Foyers | 92 | 110 | 119 | 127 | 137 | 135 | 82 | 83 | 101 | 108 | 116 | 110 | 109 | 112 | 121 | 113 | 129 | 124 | 119 | 116 | 120 | 116 | 121 | 125 | 129 | 129 | 127 | 126 | 128 | 133 | 148 | 148 | 161 | 161 | 157 | 153 | 150 | 148 | 169 | 175 | 189 | 196 |
-<!-- /tableau -->
 
-Source : Compte du logement
+- **Source** : Compte du logement
+<!-- /tableau -->
 
 Sommaire
 
 # T35
 
-<!-- tableau id=p008-t003 feuille=T35 plage=A3:AQ14 unite="montants en millions d'euros" -->
-Tableau 35 – Montant des avantages de taux : ventilation par filières et types de prêts
+<!-- tableau id=p008-t003 feuille=T35 plage=A3:AQ14 -->
+- **Titre** : Tableau 35 – Montant des avantages de taux : ventilation par filières et types de prêts
+- **Unité** : montants en millions d'euros
 
 | montants en millions d'euros | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,16 +358,17 @@ Tableau 35 – Montant des avantages de taux : ventilation par filières et type
 | Prêts Action logement | 393 | 411 | 359 | 397 | 385 | 376 | 367 | 389 | 399 | 374 | 493 | 332 | 335 | 221 | 192 | 191 | 229 | 325 | 240 | 189 | 196 | 171 | 174 | 229 | 294 | 195 | 69 | 97 | 93 | 76 | 83 | 54 | 46 | 28 | 18 | 10 | 6 | 34 | 30 | 61 | 81 | 71 |
 | Autres prêts conventionnés | 2 571 | 2 341 | 1 096 | 1 688 | 1 522 | 1 675 | 1 932 | 2 119 | 2 014 | 1 151 | 890 | 799 | 421 | 291 | 160 | 58 | 187 | 208 | 76 | 24 | 16 | -8 | -35 | -35 | 45 | 80 | 30 | 16 | 18 | 21 | 22 | 12 | 152 | 110 | 93 | 75 | 58 | 56 | 56 | 69 | 97 | 91 |
 | Total | 5 517 | 5 387 | 4 033 | 4 185 | 3 956 | 3 774 | 3 863 | 4 477 | 4 548 | 3 653 | 3 072 | 2 651 | 3 355 | 2 625 | 1 974 | 1 735 | 2 257 | 2 447 | 2 242 | 1 976 | 1 810 | 2 247 | 2 657 | 3 297 | 3 772 | 4 298 | 4 772 | 3 996 | 3 231 | 2 975 | 2 894 | 2 600 | 3 062 | 3 079 | 2 335 | 1 686 | 840 | 800 | 1 412 | 2 417 | 2 888 | 3 304 |
-<!-- /tableau -->
 
-Source : Compte du logement
+- **Source** : Compte du logement
+<!-- /tableau -->
 
 Sommaire
 
 # T36
 
-<!-- tableau id=p009-t003 feuille=T36 plage=A3:AD16 unite="montants en millions d'euros" -->
-Tableau 36 - Montant de l’avantage fiscal lié au taux réduit de TVA pour l’investissement locatif social
+<!-- tableau id=p009-t003 feuille=T36 plage=A3:AD16 -->
+- **Titre** : Tableau 36 - Montant de l’avantage fiscal lié au taux réduit de TVA pour l’investissement locatif social
+- **Unité** : montants en millions d'euros
 
 | montants en millions d'euros | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -381,9 +385,9 @@ Tableau 36 - Montant de l’avantage fiscal lié au taux réduit de TVA pour l�
 | TVA réduite sur fonds propres | 0 | 178 | 186 | 195 | 201 | 221 | 230 | 240 | 175 | 177 | 192 | 198 | 205 | 212 | 222 | 206 | 207 | 257 | 269 | 263 | 267 | 169 | 176 | 177 | 194 | 189 | 187 | 187 | 187 |
 | Ensemble travaux | 32 | 233 | 346 | 385 | 333 | 360 | 376 | 386 | 307 | 321 | 408 | 426 | 497 | 567 | 564 | 558 | 529 | 655 | 681 | 759 | 790 | 477 | 418 | 460 | 447 | 468 | 517 | 650 | 703 |
 | Total | 508 | 659 | 760 | 775 | 687 | 806 | 861 | 877 | 916 | 1 070 | 1 448 | 1 706 | 1 989 | 2 282 | 2 276 | 2 154 | 2 134 | 2 495 | 2 436 | 2 384 | 2 312 | 1 559 | 1 449 | 1 463 | 1 573 | 1 659 | 1 787 | 1 960 | 2 064 |
-<!-- /tableau -->
 
-Source : Compte du logement
+- **Source** : Compte du logement
+<!-- /tableau -->
 
 Sommaire
 
@@ -392,7 +396,7 @@ Sommaire
 T41 - Les circuits de financement : épargne logement
 
 <!-- tableau id=p010-t004 feuille=T41 plage=A4:AQ33 -->
-411 - ENCOURS DES DEPOTS ET DES PRETS
+- **Titre** : 411 - ENCOURS DES DEPOTS ET DES PRETS
 
 | millions d'euros | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -424,16 +428,16 @@ T41 - Les circuits de financement : épargne logement
 | › . Banques | 14 696 | 15 926 | 16 771 | 17 994 | 19 401 | 21 743 | 24 923 | 27 658 | 30 280 | 32 479 | 33 382 | 33 790 | 34 852 | 33 073 | 29 011 | 23 705 | 24 594 | 22 901 | 20 898 | 18 156 | 15 274 | 14 660 | 12 149 | 11 070 | 11 880 | 11 940 | 10 440 | 9 035 | 8 142 | 6 637 | 5 262 | 3 749 |  |  |  |  |  |  |  |  |  |  |
 | RATIO DE TRESORERIE |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Encours des prêts / encours des dépôts | 51,5 % | 44,9 % | 38,6 % | 34,7 % | 32,2 % | 32,7 % | 36,5 % | 39,4 % | 40,9 % | 39,3 % | 35,3 % | 31,7 % | 27,0 % | 22,9 % | 18,5 % | 14,1 % | 12,3 % | 11,2 % | 9,7 % | 8,1 % | 6,6 % | 5,5 % | 4,9 % | 4,8 % | 5,7 % | 5,6 % | 4,7 % | 4,0 % | 3,6 % | 2,8 % | 2,1 % | 1,4 % | 1,0 % | 0,7 % | 0,5 % | 0,4 % | 0,3 % | 0,2 % | 0,2 % | 0,3 % | 0,6 % | 0,8 % |
-<!-- /tableau -->
 
-Source: Ministère de l'Economie et des Finances - Direction du Trésor jusqu'en 2015 puis SGFGAS (Société de Gestion des Financements et de la Garantie de l'Accession Sociale à la propriété)
+- **Source** : Ministère de l'Economie et des Finances - Direction du Trésor jusqu'en 2015 puis SGFGAS (Société de Gestion des Financements et de la Garantie de l'Accession Sociale à la propriété)
+<!-- /tableau -->
 
 (1)depuis l'année 2000, les Caisses d'Epargne et de prévoyance sont regroupées avec les Banques
 
 (2) Caisse Nationale d'Epargne jusqu'à fin 2008
 
 <!-- tableau id=p010-t039 feuille=T41 plage=A39:AQ45 -->
-412 - PRIMES D'EPARGNE-LOGEMENT
+- **Titre** : 412 - PRIMES D'EPARGNE-LOGEMENT
 
 | millions d'euros | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -443,12 +447,12 @@ Source: Ministère de l'Economie et des Finances - Direction du Trésor jusqu'en
 | Montant (en millions d'euros) : | 819 | 512 | 670 | 718 | 925 | 1 302 | 1 557 | 1 348 | 1 206 | 1 192 | 1 029 | 867 | 995 | 1 007 | 992 | 1 078 | 1 473 | 1 565 | 1 478 | 1 017 | 970 | 1 098 | 1 784 | 1 476 | 1 588 | 908 | 628 | 670 | 701 | 520 | 437 | 209 | 125 | 104 | 89 | 69 | 54 | 58 | 55 | 75 | 94 | 76 |
 | . Comptes | 133 | 138 | 139 | 134 | 136 | 139 | 146 | 140 | 136 | 133 | 134 | 124 | 122 | 116 | 111 | 96 | 96 | 96 | 91 | 78 | 68 | 48 | 34 | 48 | 63 | 55 | 36 | 29 | 30 | 13 | 8 | 3 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 3 | 3 |
 | . Plans | 686 | 375 | 531 | 584 | 789 | 1 163 | 1 410 | 1 208 | 1 070 | 1 059 | 895 | 744 | 872 | 891 | 882 | 981 | 1 377 | 1 469 | 1 387 | 938 | 902 | 1 050 | 1 750 | 1 427 | 1 525 | 853 | 592 | 641 | 671 | 507 | 429 | 206 | 124 | 103 | 89 | 69 | 54 | 58 | 55 | 74 | 90 | 73 |
+
+- **Source** : Ministère de l'Economie et des Finances - Direction du Trésor jusqu'en 2015 puis SGFGAS (Société de Gestion des Financements et de la Garantie de l'Accession Sociale à la propriété)
 <!-- /tableau -->
 
-Source: Ministère de l'Economie et des Finances - Direction du Trésor jusqu'en 2015 puis SGFGAS (Société de Gestion des Financements et de la Garantie de l'Accession Sociale à la propriété)
-
 <!-- tableau id=p010-t049 feuille=T41 plage=A49:AQ55 -->
-413 - FLUX ANNUELS
+- **Titre** : 413 - FLUX ANNUELS
 
 | millions d'euros | 1984 | 1985 | 1986 | 1987 | 1988 | 1989 | 1990 | 1991 | 1992 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -458,8 +462,8 @@ Source: Ministère de l'Economie et des Finances - Direction du Trésor jusqu'en
 | Prêts versés | 6 432 | 6 128 | 6 048 | 6 612 | 7 363 | 8 989 | 10 301 | 10 197 | 10 755 | 10 550 | 9 615 | 9 243 | 10 672 | 7 344 | 4 621 | 3 534 | 4 153 | 5 236 | 4 230 | 3 908 | 2 668 | 2 920 | 1 620 | 2 283 | 3 728 | 3 167 | 1 418 | 1 529 | 1 353 | 676 | 413 | 137 | 60 | 26 | 21 | 18 | 11 | 12 | 11 | 285 | 847 | 561 |
 | . Comptes | 2 191 | 2 363 | 2 526 | 2 496 | 2 569 | 2 819 | 3 183 | 2 968 | 3 092 | 3 124 | 3 133 | 3 031 | 3 396 | 3 056 | 3 094 | 3 002 | 3 023 | 3 166 | 2 985 | 2 981 | 2 456 | 2 078 | 1 582 | 2 157 | 2 672 | 2 317 | 1 399 | 1 341 | 1 259 | 628 | 374 | 112 | 40 | 14 | 9 | 5 | 3 | 4 | 2 | 68 | 194 | 173 |
 | .  Plans | 4 241 | 3 766 | 3 522 | 4 116 | 4 794 | 6 170 | 7 118 | 7 229 | 7 664 | 7 426 | 6 482 | 6 212 | 7 276 | 4 288 | 1 527 | 532 | 1 130 | 2 070 | 1 245 | 927 | 212 | 842 | 38 | 126 | 1 056 | 850 | 19 | 188 | 93 | 48 | 39 | 25 | 20 | 12 | 13 | 12 | 8 | 8 | 9 | 217 | 653 | 388 |
-<!-- /tableau -->
 
-Source: Ministère de l'Economie et des Finances - Direction du Trésor jusqu'en 2015 puis SGFGAS (Société de Gestion des Financements et de la Garantie de l'Accession Sociale à la propriété)
+- **Source** : Ministère de l'Economie et des Finances - Direction du Trésor jusqu'en 2015 puis SGFGAS (Société de Gestion des Financements et de la Garantie de l'Accession Sociale à la propriété)
+<!-- /tableau -->
 
 Sommaire

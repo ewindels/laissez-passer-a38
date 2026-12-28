@@ -44,7 +44,6 @@ errata: []
 # PLFSS 2026
 
 <!-- p. 4 -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 3 -->
 
 # SOMMAIRE
 
@@ -87,7 +86,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 4 • PLFSS 2026 - Annexe 4 -->
 
 <!-- sommaire -->
     - 3.3. Exonération de la contribution patronale spécifique de 30% sur les indemnités de mise à la retraite versées dans le cadre d’un CDI senior, à titre expérimental — p. 41
@@ -108,7 +106,6 @@ errata: []
 
 <!-- p. 6 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 5 -->
 
 ## INTRODUCTION
 
@@ -136,7 +133,6 @@ annexe. Ce coût prévisionnel s’élève à 74,7 Md€ en 2024 sur le champ RO
 
 <!-- p. 7 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: 6 • PLFSS 2026 - Annexe 4 -->
 
 début de distribution des salaires. En 2025, le ratio devrait atteindre 13,4 %, passant sous la cible de 14 % en raison d’une moindre dynamique des allègements généraux. Cette baisse relative s’explique d’une part par les mesures prises en LFSS 2025 et d’autre part par une augmentation plus rapide du salaire moyen comparativement au SMIC en 2025. Compte tenu du dépassement de la cible, des mesures ont été prises sur la base des constats et recommandations permis par le dispositif de suivi renforcé des niches sociales issu de la loi organique n°2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale. En effet, plusieurs mécanismes ont été instaurés ou prolongés afin de renforcer l’encadrement des niches sociales. Ainsi, la loi organique du 14 mars 2022 relative aux lois de financement de la sécurité sociale a réservé aux LFSS la création ou la modification des mesures de réduction, d’exonération ou d’abattement d’assiette des cotisations ou contributions sociales pour une durée supérieure à trois ans (art. LO. 111-4-4 du code de la sécurité sociale). Ces dispositions organiques épousent parfaitement celles de la loi n° 2023-1195 de programmation des finances publiques 2023-2027 qui prévoient sur l’ensemble de la période de borner l’ensemble des créations ou extension de niches sociales à trois ans.
 
@@ -166,7 +162,6 @@ L’objet de la présente annexe 4 au PLFSS est ainsi :
 
 <!-- p. 9 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 8 • PLFSS 2026 - Annexe 4 -->
 
 ## 1 - Principes généraux
 
@@ -192,12 +187,9 @@ Les règles généralement applicables en matière de prélèvement social, auxq
 
 <!-- p. 10 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 9 -->
-
-#### Tableau 1 ● Règles générales en matière de prélèvements sociaux
 
 <!-- tableau id=p010-t093 pages=10 -->
-Tableau 1 ● Règles générales en matière de prélèvements sociaux
+- **Titre** : Tableau 1 ● Règles générales en matière de prélèvements sociaux
 
 |  | Nature des revenus et produits |  | Règle d’assujettissement |  | Principaux taux de référence |
 | --- | --- | --- | --- | --- | --- |
@@ -225,12 +217,9 @@ Pour le régime général, les taux de cotisations et contributions applicables 
 
 <!-- p. 11 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 10 • PLFSS 2026 - Annexe 4 -->
-
-#### Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé
 
 <!-- tableau id=p011-t076 pages=11 -->
-Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé
+- **Titre** : Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé
 
 | Cotisations et contributions | Taux (en %) › Salarié | Taux (en %) › Employeur | Taux (en %) › Total |
 | --- | --- | --- | --- |
@@ -278,7 +267,6 @@ rémunérations sur lesquelles l’employeur bénéficie d’une exonération pa
 
 <!-- p. 12 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 11 -->
 
 <!-- tableau id=p012-t054 pages=12 -->
 |  |  |  |
@@ -290,10 +278,8 @@ rémunérations sur lesquelles l’employeur bénéficie d’une exonération pa
 
 Pour les travailleurs indépendants, les principales règles d’assujettissement applicables à l’année 2025 sont les suivantes (les taux et montants en couleur bleue sont ceux ayant évolué par rapport à l’année précédente) :
 
-#### Tableau 3 ● Taux de cotisations applicables aux travailleurs indépendants par catégorie
-
 <!-- tableau id=p012-t184 pages=12 -->
-Tableau 3 ● Taux de cotisations applicables aux travailleurs indépendants par catégorie
+- **Titre** : Tableau 3 ● Taux de cotisations applicables aux travailleurs indépendants par catégorie
 
 | Risque | Exploitants agricoles Assiette Taux 2025 | Exploitants agricoles Assiette Taux 2025 | TI Artisans, commerçants et professionnels libéraux non-réglementés Assiette Taux 2025 | TI Artisans, commerçants et professionnels libéraux non-réglementés Assiette Taux 2025 | Professionnels libéraux Assiette Taux 2025 | Professionnels libéraux Assiette Taux 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -316,12 +302,9 @@ Par ailleurs, pour les travailleurs indépendants non agricoles, à l’exceptio
 
 <!-- p. 13 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 12 • PLFSS 2026 - Annexe 4 -->
-
-#### Tableau 4 ● Taux de cotisation du dispositif micro-social applicables en 20254
 
 <!-- tableau id=p013-t074 pages=13 -->
-Tableau 4 ● Taux de cotisation du dispositif micro-social applicables en 20254
+- **Titre** : Tableau 4 ● Taux de cotisation du dispositif micro-social applicables en 20254
 
 | Micro-social | Commerçants | Artisans | Professionnels libéraux | Professionnels libéraux CIPAV | Loueurs de meublés |
 | --- | --- | --- | --- | --- | --- |
@@ -348,7 +331,6 @@ Encadré 1 ● Article L. 131-7 du code de la sécurité sociale I. - Toute mesu
 
 <!-- p. 14 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 13 -->
 
 La loi du 13 août 2004 relative à l’assurance maladie a étendu l’obligation de compensation : ainsi, celle-ci couvre désormais explicitement à la fois les cotisations et les contributions de sécurité sociale, que la mesure en cause prenne la forme d’une exonération totale ou partielle de ces cotisations et contributions ou d’une réduction totale ou partielle de leur assiette.
 
@@ -372,7 +354,6 @@ Il en résulte que le nombre des exonérations « non compensées » sur le plan
 
 <!-- p. 15 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 14 • PLFSS 2026 - Annexe 4 -->
 
 <!-- tableau id=p015-t054 pages=15 -->
 | Mesures ayant fait l’objet de dispositions de non-compensations et de dérogations au sens de l’article L. 131-7 du code de la sécurité sociale depuis la loi organique du 2 août 2005 | Mesures ayant fait l’objet de dispositions de non-compensations et de dérogations au sens de l’article L. 131-7 du code de la sécurité sociale depuis la loi organique du 2 août 2005 |
@@ -399,7 +380,6 @@ Il en résulte que le nombre des exonérations « non compensées » sur le plan
 
 <!-- p. 16 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 15 -->
 
 <!-- tableau id=p016-t054 pages=16 -->
 | Exonération des primes transport versées par les employeurs |  |
@@ -433,7 +413,6 @@ Il en résulte que le nombre des exonérations « non compensées » sur le plan
 
 <!-- p. 17 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 16 • PLFSS 2026 - Annexe 4 -->
 
 <!-- tableau id=p017-t054 pages=17 -->
 | Non compensation en LFSS pour 2018 (articles 5, 8 et 28) | Non compensation en LFSS pour 2018 (articles 5, 8 et 28) |
@@ -476,7 +455,6 @@ L’article 48 de la loi de finances pour 2017 a supprimé certaines disposition
 
 <!-- p. 18 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 17 -->
 
 La suppression par la LFSS pour 2019 de certaines exonérations spécifiques au profit d’une bascule au sein des allègements généraux a eu pour conséquence la suppression de la part non compensée de l’exonération de cotisation d’assurance vieillesse au titre des contrats d’apprentissage ainsi que d’une partie des exonérations de cotisations patronales liées aux contrats aidés (contrats uniques d’insertion sous forme de contrats d’accompagnement dans l’emploi).
 
@@ -506,7 +484,6 @@ Cette revue de dépenses a été également l’occasion d’enrichir cette anne
 
 <!-- p. 19 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 18 • PLFSS 2026 - Annexe 4 -->
 
 L’article 21 de la loi de programmation des finances publiques 2018-2022 prévoyait, en plus des dispositions précitées déjà contenues dans les LPFP précédentes, de limiter les niches sociales dans le temps et a ajouté un mécanisme de pilotage du poids des niches sociales dans le total des recettes des régimes.
 
@@ -546,13 +523,11 @@ Les travaux de cette mission ont conduit à affiner le périmètre des mesures c
 
 <!-- p. 20 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 19 -->
 
 Le bilan de ces évaluations figure dans le tome 3 de l’annexe 2 de chaque projet de loi d’approbation des comptes de la sécurité sociale.
 
 <!-- p. 21 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 20 • PLFSS 2026 - Annexe 4 -->
 
 ## 2 - Définition et évolution des dispositifs d’exonération et exemption
 
@@ -606,7 +581,6 @@ compris les taux réduits d'allocations familiales et maladie, et les mesures d'
 
 <!-- p. 22 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 21 -->
 
 #### 1.2. Historique des exonérations sociales
 
@@ -634,7 +608,6 @@ Les allègements de cotisations permettent ainsi d’exonérer au niveau du SMIC
 
 <!-- p. 23 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 22 • PLFSS 2026 - Annexe 4 -->
 
 #### Graphique 2 ● Évolution du taux effectif des cotisations patronales au niveau du SMIC
 
@@ -800,12 +773,9 @@ Les exonérations sociales sont composées de différents dispositifs : les all�
 
 <!-- p. 24 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 23 -->
-
-#### Tableau 5 ● Masse salariale (secteur privé) et exonérations par taille d'entreprise en 2024
 
 <!-- tableau id=p024-t074 pages=24 -->
-Tableau 5 ● Masse salariale (secteur privé) et exonérations par taille d'entreprise en 2024
+- **Titre** : Tableau 5 ● Masse salariale (secteur privé) et exonérations par taille d'entreprise en 2024
 
 | Structure Structure Structure de la masse Taille de des des salariale l'entreprise exonérations exonérations (secteur privé) générales (%) ciblées (%) (%) |  |  |  |
 | --- | --- | --- | --- |
@@ -817,26 +787,24 @@ Tableau 5 ● Masse salariale (secteur privé) et exonérations par taille d'ent
 | 250 à 499 | 7,8 | 6,1 | 5,6 |
 | 500 et plus | 45,3 | 21,4 | 22,1 |
 | Total | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Source : URSSAF Caisse Nationale– DSN 2024
+- **Source** : URSSAF Caisse Nationale– DSN 2024
+<!-- /tableau -->
 
 Sur l’ensemble des salariés concernés, le coût pour la sécurité sociale des mesures d’exonération de cotisations et de contributions, qu’elles soient compensées ou non par l’État, a atteint 74,7 Md€ en 2024 puis atteindrait 71,8 Md€ en 2025. Cette baisse s’explique par une diminution du coût des allègements généraux (-4,2 %).
 
 Le coût pour la sécurité sociale devrait s’élever à 71,5 Md€ en 2026.
 
-#### Tableau 6 ● Synthèse des exonérations par nature (ROBSS)
-
 <!-- tableau id=p024-t365 pages=24 -->
-Tableau 6 ● Synthèse des exonérations par nature (ROBSS)
+- **Titre** : Tableau 6 ● Synthèse des exonérations par nature (ROBSS)
 
 | Champ ROBSS, en milliards d'euros | 2024 | Evolution 2025 (p) 2024 - 2025 | Evolution 2026 (p) 2025 - 2026 |
 | --- | --- | --- | --- |
 | Total | 74,7 | 71,8 -3,8% | 71,5 -0,4% |
 | Allègements généraux, régimes de base Mesures compensées Mesures non compensées | 64,9 7,0 2,8 | 62,2 -4,2% 6,8 -1,8% 2,8 0,3% | 61,8 -0,6% 6,9 0,6% 2,8 1,4% |
-<!-- /tableau -->
 
-Source : Rapport des comptes de la Sécurité sociale de septembre 2025. Les chiffres 2026 ne prennent pas en compte les nouvelles mesures du PLFSS 2026.
+- **Source** : Rapport des comptes de la Sécurité sociale de septembre 2025. Les chiffres 2026 ne prennent pas en compte les nouvelles mesures du PLFSS 2026.
+<!-- /tableau -->
 
 #### 1.3.1. Les allègements généraux sur les bas salaires
 
@@ -850,7 +818,6 @@ En 2025, les allègements généraux de cotisations sociales patronales sur les 
 
 <!-- p. 25 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 24 • PLFSS 2026 - Annexe 4 -->
 
 En 2024, le coût des baisses de 1,8 points et de 6 points appliquées aux cotisations famille et maladie s’élève à 38,2 Md€ en incluant les régimes spéciaux et les travailleurs non-salariés. Il est estimé à 36,2 Md€ en 2025.
 
@@ -882,7 +849,6 @@ Il est à noter que les crédits budgétaires votés en loi de finances initiale
 
 <!-- p. 26 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 25 -->
 
 #### 1.3.4. Les exonérations ciblées non compensées
 
@@ -916,7 +882,6 @@ Les exemptions d’assiette présentent les caractéristiques suivantes :
 
 <!-- p. 27 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 26 • PLFSS 2026 - Annexe 4 -->
 
 -Les exemptions de l’assiette n’ont, dans la plupart des cas, pas de conséquence sur la CSG et la CRDS. En effet, le principe de l’universalité de l’assiette des prélèvements sociaux est consubstantiel à la création de la CSG. Certains dispositifs n’en demeurent pas moins exclus à la fois de l’assiette des cotisations de sécurité sociale et de celle de la CSG, de la CRDS et du forfait social. Tel est notamment le cas des sommes perçues sous forme de titres restaurant, des chèques vacances dans les entreprises de plus de 50 salariés, du chèque emploi service universel (CESU) préfinancé et des avantages versés par les comités sociaux et économiques.
 
@@ -944,7 +909,6 @@ Parmi les revenus d’activité versées aux salariés, on peut distinguer :
 
 <!-- p. 28 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 27 -->
 
 ces dernières années11, est dynamique : les sommes exemptées au titre de la participation et de l’intéressement sont ainsi passées de 8,7 Md€ en 2000 à 24,1 Md€ en 2024, soit une hausse annuelle moyenne de 4,3 %. Les enquêtes de la DARES sur la participation, l’intéressement et l’épargne salariale montrent que ces dispositifs bénéficient surtout aux salariés des grandes entreprises bien que des mesures récentes visent à favoriser le développement de ces dispositifs dans les plus petites entreprises ;
 
@@ -968,7 +932,6 @@ Les études, notamment de la DARES13, consacrées à l’évolution des pratique
 
 <!-- p. 29 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 28 • PLFSS 2026 - Annexe 4 -->
 
 #### 2.4. Dynamique globale et coût des exemptions d’assiette
 
@@ -997,7 +960,6 @@ titres restaurant émis (Commission Nationale des Titres Restaurant)
 
 <!-- p. 30 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 29 -->
 
 #### Graphique 3 ● Evolution de la masse salariale et de l’épargne salariale (base 100 en 2000)
 
@@ -1087,10 +1049,9 @@ Ainsi entre 2010 et 2018, le taux global de prélèvement de sécurité sociale,
 
 <!-- p. 31 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 30 • PLFSS 2026 - Annexe 4 -->
 
 <!-- tableau id=p031-t054 pages=31 -->
-Tableau 8 ● Cas d’un salarié rémunéré au salaire moyen soit 2,0 SMIC
+- **Titre** : Tableau 8 ● Cas d’un salarié rémunéré au salaire moyen soit 2,0 SMIC
 
 | Taux des cotisations et contributions de sécurité sociale | 2010 2014 2016 | 2010 2014 2016 | 2010 2014 2016 | 2018 | 2020 | 2022 | 2023 | 2024 (p) | 2025 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1103,7 +1064,7 @@ Tableau 8 ● Cas d’un salarié rémunéré au salaire moyen soit 2,0 SMIC
 | ›› Part du revenu exempté des cotisations et contributions | 7,08% | 6,39% | 6,29% | 6,52% | 6,40% | 9,93% | 9,96% | 10,01% | 10,01% |
 | › Taux global de prélèvement de sécurité sociale | 43,4% | 45,3% | 43,9% | 45,0% | 39,3% | 38,6% | 38,6% | 39,3% | 39,3% |
 
-* Pour l'épargne salariale, nous ne disposons des données que jusqu'en 2023. Nous faisons une hypothèse que sa part dans la masse salariale des salariés concernés est stable pour 2024. A partir de 2024, la PPV est imposée au FS 20% pour les entreprises de plus de 250 salariés Sources : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, REPSS financement (titres restaurants, retraite et prévoyance complémentaire ; Urssaf caisse nationale (masse salariale).
+- **Note** : * Pour l'épargne salariale, nous ne disposons des données que jusqu'en 2023. Nous faisons une hypothèse que sa part dans la masse salariale des salariés concernés est stable pour 2024. A partir de 2024, la PPV est imposée au FS 20% pour les entreprises de plus de 250 salariés Sources : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, REPSS financement (titres restaurants, retraite et prévoyance complémentaire ; Urssaf caisse nationale (masse salariale).
 <!-- /tableau -->
 
 Le coût net des exemptions d’assiette, dont l’évaluation est possible, est estimé à 15,5 Md€ en 2025 (cf. tableau 9). Il est en hausse de 4 % par rapport à 2024, en raison des dynamiques des assiettes d’épargne salariale (+3 %), d’aides directes consenties aux salariés (+3 %), de couverture santé et de prévoyance complémentaire (+2 %) et des indemnités de rupture (+5 %).. En 2026, le coût net continuerait d'augmenter à un rythme soutenu, avec une dynamique positive attendue sur toutes les assiettes.
@@ -1117,7 +1078,7 @@ Le coût net des exemptions d’assiette, dont l’évaluation est possible, est
 2025 (p)
 
 <!-- tableau id=p031-t328 pages=31 -->
-2026 (p)
+- **Titre** : 2026 (p)
 
 |  |
 | --- |
@@ -1186,7 +1147,6 @@ Ces contributions portent :
 
 <!-- p. 32 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 31 -->
 
 -Sur les indemnités versées en cas de rupture conventionnelle individuelle et de mise à la retraite d’office par l’employeur. L’article 4 de la LFRSS pour 2023 a en effet prévu l’application d’une contribution patronale spécifique au taux de 30 % pour ces deux types d’indemnités au 1er septembre 2023 ;
 
@@ -1198,10 +1158,8 @@ Ces contributions portent :
 
 Les accessoires de salaires et ceux accordées aux salariés par les comités sociaux et économiques demeurent exclus de l’assujettissement aux prélèvements sociaux.
 
-#### Tableau 10 ● Taux de forfait social et types de revenus d’activité
-
 <!-- tableau id=p032-t409 pages=32 -->
-Tableau 10 ● Taux de forfait social et types de revenus d’activité
+- **Titre** : Tableau 10 ● Taux de forfait social et types de revenus d’activité
 
 | Taux de forfait social | Type de revenu d'activité |
 | --- | --- |
@@ -1214,7 +1172,6 @@ Tableau 10 ● Taux de forfait social et types de revenus d’activité
 
 <!-- p. 33 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 32 • PLFSS 2026 - Annexe 4 -->
 
 #### Graphique 4 ● Différents taux de prélèvement
 
@@ -1236,7 +1193,6 @@ Le dispositif prévoit en outre la possibilité aux utilisateurs de plateformes 
 
 <!-- p. 34 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 33 -->
 
 L’administration a publié des fiches permettant de récapituler les règles sociales et fiscales s’appliquant à des activités entre particuliers14. En parallèle, la doctrine fiscale a clarifié la notion de co-consommation, confirmant que le remboursement des frais du covoiturage n’est pas soumis à prélèvements15.
 
@@ -1268,7 +1224,6 @@ imposition_des_sommes_e_11 16 Arrêté du 4 septembre 2025 relatif aux frais pro
 
 <!-- p. 37 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
-<!-- pied-page: 36 • PLFSS 2026 - Annexe 4 -->
 
 ## 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025
 
@@ -1296,7 +1251,6 @@ L’éligibilité à ces dispositifs étant historiquement indexée sur le SMIC,
 
 <!-- p. 38 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 37 -->
 
 Ce dynamisme fragilisant l’objectif prévu par l’article 21 de la loi de programmation des finances publiques 2023-2027, de stabilisation de la part que représentent les allègements de cotisations dans l’ensemble des recettes de la sécurité sociale, une première mesure a été adoptée en LFSS pour 202418 pour encadrer le coût des allègements généraux : les seuils d’éligibilité aux réductions proportionnelles ont été figés à leurs valeurs applicables au 31 décembre 2023, permettant une économie de l’ordre de 570 M€ pour 2024.
 
@@ -1332,7 +1286,6 @@ La mesure vise à répondre d’une part à la réduction des différences de tr
 
 <!-- p. 39 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
-<!-- pied-page: 38 • PLFSS 2026 - Annexe 4 -->
 
 #### 2.6. Réduction du périmètre de l’exonération spécifique des marins
 
@@ -1340,10 +1293,8 @@ L’article 22 de la loi n° 2025-199 de financement de la sécurité sociale po
 
 Cette mesure vise à concentrer ce régime spécifique d’exonération au secteur le plus intensif en emploi les moins qualifiés afin de rendre l’exonération plus pertinente au regard de son objectif tout en réduisant les effets d’aubaines.
 
-#### Tableau 11 ●Synthèse
-
 <!-- tableau id=p039-t222 pages=39 -->
-Tableau 11 ●Synthèse
+- **Titre** : Tableau 11 ●Synthèse
 
 | Intitulé › Extinction progressive de la déduction forfaitaire spécifique d’ici le premier janvier 2039 | Contenu de la mesure proposée › Extinction progressive de de l’abattement entre 5% et 30% de l’assiette de cotisations sociales pour frais professionnels | Impact financier (M€) › Le coût de la DFS est estimé à 1 300M€ | Compensation › Mesure non compensée en | Vecteur › Arrêté du 4 septembre 2025 |
 | --- | --- | --- | --- | --- |
@@ -1357,7 +1308,6 @@ Tableau 11 ●Synthèse
 
 <!-- p. 40 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 39 -->
 
 marines renouvelables seul navire Lorsque l’effet financier des mesures est positif sur les comptes publics, il est précédé d’un +.
 
@@ -1393,12 +1343,9 @@ L'article 6 de la loi n° 2025-199 de financement de la sécurité sociale pour 
 
 <!-- p. 41 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
-<!-- pied-page: 40 • PLFSS 2026 - Annexe 4 -->
-
-#### Tableau 12 ● Synthèse
 
 <!-- tableau id=p041-t093 pages=41 -->
-Tableau 12 ● Synthèse
+- **Titre** : Tableau 12 ● Synthèse
 
 | Intitulé › Assujettissement de la rémunération des apprentis à la CSG/CRDS au-dessus de 50% du SMIC › Management packages | Contenu de la mesure proposée › Assujettir la rémunération des apprentis à la CSG/CRDS au-dessus de 50% du SMIC › La cession des titres souscrits, acquis ou attribués par le biais de cet outil et qui permet de réaliser des gains nets est soumise à une contribution salariale libératoire de 10 % assise sur le montant des avantages perçus, en compensation de l’exemption de cotisations et de CSG-CRDS. | Impact financier (M€) › \+80 en 2025 (+360 en année pleine) › Non-disponible | Compensation › Mesure non compensée › Mesure non-compensée | Vecteur › Article 22 de la loi n° 2025-199 de financement de la sécurité sociale pour 2025 › Article 93 de la loi n°2025-127 du 14 février 2025 de finances pour 2025 |
 | --- | --- | --- | --- | --- |
@@ -1407,7 +1354,6 @@ Tableau 12 ● Synthèse
 
 <!-- p. 42 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2025 -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 41 -->
 
 L'article 4 du projet de loi portant transposition des accords nationaux interprofessionnels en faveur de l’emploi des salariés expérimentés et relatif à l’évolution du dialogue social prévoit une expérimentation de cinq ans portant sur la création d’un contrat de valorisation de l’expérience. Dans ce cadre, l’employeur serait exonéré de la contribution patronale spécifique de 30% sur les indemnités de mise à la retraite, et ce, pour les indemnités versées à compter du jour suivant la promulgation de la loi et jusqu’à trois ans après ce jour
 
@@ -1427,7 +1373,6 @@ nels en faveur de l’emploi des salariés expérimentés et relatif à l’évo
 
 <!-- p. 43 -->
 <!-- entete-page: 2 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette prévues pour l’exercice 2026 -->
-<!-- pied-page: 42 • PLFSS 2026 - Annexe 4 -->
 
 ## 2 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette prévues pour l’exercice 2026
 
@@ -1451,7 +1396,6 @@ A compter du 1er janvier 2026, les trois dispositifs composant les allègements 
 
 <!-- p. 45 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 44 • PLFSS 2026 - Annexe 4 -->
 
 ## 1 - Coûts des allègements généraux et des exonérations ciblées
 
@@ -1461,10 +1405,8 @@ Les tableaux suivants ne prennent pas en compte les dispositifs exceptionnels d�
 
 #### 1.1. Coût total
 
-#### Tableau 13 ● Évolution tendancielle 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées – champs ROBSS*
-
 <!-- tableau id=p045-t282 pages=45 -->
-Tableau 13 ● Évolution tendancielle 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées – champs ROBSS*
+- **Titre** : Tableau 13 ● Évolution tendancielle 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées – champs ROBSS*
 
 | Dispositifs En M€, en droits constatés | 2024 | 2025 (P) | Évolution 2024-2025 | 2026 (P) | Évolution 2025-2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -1519,21 +1461,18 @@ Tableau 13 ● Évolution tendancielle 2024-2026 du coût des allègements gén�
 | MISSION SANTÉ | 0 | - | -100,0% | 0 | - |
 | › Médecins en cumul emploi-retraite en zone de montagne sous-dense | 0 | - | -100,0% | 0 | - |
 
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES , AVANT MESURES LFSS
+
 **Réduction générale dégressive unique à partir du 1er janvier 2026
 <!-- /tableau -->
-
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES , AVANT MESURES LFSS
 
 * : HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISEES PAR LA CRISE
 
 <!-- p. 46 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 45 -->
-
-#### Tableau 14 ● Évolution spontanée 2024-2026 du coût des exonérations ciblées non-compensées – champs ROBSS
 
 <!-- tableau id=p046-t086 pages=46 -->
-Tableau 14 ● Évolution spontanée 2024-2026 du coût des exonérations ciblées non-compensées – champs ROBSS
+- **Titre** : Tableau 14 ● Évolution spontanée 2024-2026 du coût des exonérations ciblées non-compensées – champs ROBSS
 
 | Dispositifs En M€, en droits constatés | 2024 | 2025 (P) | Évolution 2024-2025 | 2026 (P) | Évolution 2025-2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -1543,14 +1482,12 @@ Tableau 14 ● Évolution spontanée 2024-2026 du coût des exonérations ciblé
 | › Contrats uniques d'insertion (CUI) / Contrats d'accompagnement dans l'emploi (CAE) - secteur public uniquement | 110 | 73 | -33,1% | 48 | -34,9% |
 | › Contrat de sécurisation professionnelle | 90 | 95 | 5,9% | 97 | 2,7% |
 | › Exonération en faveur de jeunes chefs d'exploitations agricoles | 48 | 47 | -1,9% | 46 | -1,6% |
+
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES.
 <!-- /tableau -->
 
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES.
-
-#### Tableau 15 ● Coût spontané des allègements généraux et des exonérations ciblées – synthèse par branche
-
 <!-- tableau id=p046-t233 pages=46 -->
-Tableau 15 ● Coût spontané des allègements généraux et des exonérations ciblées – synthèse par branche
+- **Titre** : Tableau 15 ● Coût spontané des allègements généraux et des exonérations ciblées – synthèse par branche
 
 |  | 2024 | 2025 (P) | Évolution 2024 - 2025 | 2026 (P) | Évolution 2025 - 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -1568,14 +1505,11 @@ EN MILLIONS D’EUROS, EN DROITS CONSTATES
 
 <!-- p. 47 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 46 • PLFSS 2026 - Annexe 4 -->
 
 #### 1.2. Coût détaillé par branche
 
-#### Tableau 16 ● Branche maladie - Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
-
 <!-- tableau id=p047-t120 pages=47 -->
-Tableau 16 ● Branche maladie - Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
+- **Titre** : Tableau 16 ● Branche maladie - Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
 
 | Branche Maladie En M€, en droits constatés | 2024 | 2025 (P) | 2026 (P) |
 | --- | --- | --- | --- |
@@ -1636,19 +1570,16 @@ Tableau 16 ● Branche maladie - Évolution spontanée 2024-2026 du coût des al
 | ›› Contrat de sécurisation professionnelle | 53 | 57 | 58 |
 | Exonération en faveur de jeunes chefs d'exploitations agricoles | - | - | - |
 
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
+
 **Réduction générale dégressive unique à partir du 1er janvier 2026
 <!-- /tableau -->
 
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
-
 <!-- p. 48 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 47 -->
-
-#### Tableau 17 ● Branche accidents du travail et maladies professionnelles – Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS
 
 <!-- tableau id=p048-t102 pages=48 -->
-Tableau 17 ● Branche accidents du travail et maladies professionnelles – Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS
+- **Titre** : Tableau 17 ● Branche accidents du travail et maladies professionnelles – Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS
 
 | Branche AT-MP En M€, en droits constatés | 2024 | 2025 (P) | 2026 (P) |
 | --- | --- | --- | --- |
@@ -1709,19 +1640,16 @@ Tableau 17 ● Branche accidents du travail et maladies professionnelles – Év
 | › Contrat de sécurisation professionnelle | - | - | - |
 | Exonération en faveur de jeunes chefs d'exploitations agricoles | - | - | - |
 
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
+
 **Réduction générale dégressive unique à partir du 1er janvier 2026
 <!-- /tableau -->
 
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
-
 <!-- p. 49 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 48 • PLFSS 2026 - Annexe 4 -->
-
-#### Tableau 18 ● Branche famille- Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
 
 <!-- tableau id=p049-t089 pages=49 -->
-Tableau 18 ● Branche famille- Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
+- **Titre** : Tableau 18 ● Branche famille- Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
 
 | Branche Famille En M€, en droits constatés | 2024 | 2025 (P) | 2026 (P) |
 | --- | --- | --- | --- |
@@ -1784,19 +1712,16 @@ Tableau 18 ● Branche famille- Évolution spontanée 2024-2026 du coût des all
 | ›› Contrat de sécurisation professionnelle | 12 | 13 | 13 |
 | Exonération en faveur de jeunes chefs d'exploitations agricoles | - | - | - |
 
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
+
 **Réduction générale dégressive unique à partir du 1er janvier 2026
 <!-- /tableau -->
 
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
-
 <!-- p. 50 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 49 -->
-
-#### Tableau 19 ● Branche vieillesse – Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
 
 <!-- tableau id=p050-t094 pages=50 -->
-Tableau 19 ● Branche vieillesse – Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
+- **Titre** : Tableau 19 ● Branche vieillesse – Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
 
 | Branche Vieillesse En M€, en droits constatés | 2024 | 2025 (P) | 2026 (P) |
 | --- | --- | --- | --- |
@@ -1857,19 +1782,16 @@ Tableau 19 ● Branche vieillesse – Évolution spontanée 2024-2026 du coût d
 | › Contrat de sécurisation professionnelle | - | - | - |
 | Exonération en faveur de jeunes chefs d'exploitations agricoles | - | - | - |
 
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
+
 **Réduction générale dégressive unique à partir du 1er janvier 2026
 <!-- /tableau -->
 
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
-
 <!-- p. 51 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 50 • PLFSS 2026 - Annexe 4 -->
-
-#### Tableau 20 ● Branche autonomie - Évolution 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
 
 <!-- tableau id=p051-t113 pages=51 -->
-Tableau 20 ● Branche autonomie - Évolution 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
+- **Titre** : Tableau 20 ● Branche autonomie - Évolution 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non-compensées – champs ROBSS
 
 | Branche Autonomie En M€, en droits constatés | 2024 | 2025 (P) | 2026 (P) |
 | --- | --- | --- | --- |
@@ -1932,21 +1854,18 @@ Tableau 20 ● Branche autonomie - Évolution 2024-2026 du coût des allègement
 | ›› Contrat de sécurisation professionnelle | 24 | 26 | 26 |
 | Exonération en faveur de jeunes chefs d'exploitations agricoles | - | - | - |
 
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
+
 **Réduction générale dégressive unique à partir du 1er janvier 2026
 <!-- /tableau -->
 
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
-
 <!-- p. 52 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 51 -->
 
 ### 2. Évolution spontanée pluriannuelle du coût des allègements généraux et des exonérations ciblées - Champs hors ROBSS
 
-#### Tableau 21 ● Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs hors-ROBSS*
-
 <!-- tableau id=p052-t130 pages=52 -->
-Tableau 21 ● Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs hors-ROBSS*
+- **Titre** : Tableau 21 ● Évolution spontanée 2024-2026 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs hors-ROBSS*
 
 | Dispositifs En M€, en droits constatés | 2024 | 2025 (P) | 2026 (P) |
 | --- | --- | --- | --- |
@@ -1969,21 +1888,18 @@ Tableau 21 ● Évolution spontanée 2024-2026 du coût des allègements génér
 | MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES | 15 | 13 | 13 |
 | › Exonération de cotisations pour les entreprises maritimes | 15 | 13 | 13 |
 
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES * : HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISEES PAR LA CRISE
+
 **Réduction générale dégressive unique à partir du 1er janvier 2026
 <!-- /tableau -->
 
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES * : HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISEES PAR LA CRISE
-
 <!-- p. 53 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 52 • PLFSS 2026 - Annexe 4 -->
 
 ### 3. Coût spontané 202620 des allègements généraux et des exonérations ciblées compensées et non compensées – champ ROBSS et hors ROBSS
 
-#### TABLEAU 22 ● Coût prévisionnel spontané des allègements généraux, des exonérations ciblées compensées et non compensées en 2026 – champ ROBSS et hors ROBSS
-
 <!-- tableau id=p053-t141 pages=53 -->
-TABLEAU 22 ● Coût prévisionnel spontané des allègements généraux, des exonérations ciblées compensées et non compensées en 2026 – champ ROBSS et hors ROBSS
+- **Titre** : TABLEAU 22 ● Coût prévisionnel spontané des allègements généraux, des exonérations ciblées compensées et non compensées en 2026 – champ ROBSS et hors ROBSS
 
 | Dispositifs En M€, en droits constatés | Total ASSO | Total ROBSS | 2026 (P) › M | 2026 (P) › AT-MP | 2026 (P) › V | 2026 (P) › F | 2026 (P) › A | Total › Hors ROBSS | 2026 (P) › FNAL | 2026 (P) › UNEDIC | 2026 (P) › Retraite complémentaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2054,14 +1970,11 @@ HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVE
 
 <!-- p. 54 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 53 -->
 
 ### 4. Coût des exonérations relatives à la crise de la Covid-19
 
-#### Tableau 23 ● Coût des exonérations relatives à la crise Covid entre 2020 et 2025
-
 <!-- tableau id=p054-t135 pages=54 -->
-Tableau 23 ● Coût des exonérations relatives à la crise Covid entre 2020 et 2025
+- **Titre** : Tableau 23 ● Coût des exonérations relatives à la crise Covid entre 2020 et 2025
 
 | EXONÉRATIONS CIBLÉES COMPENSÉES | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2072,24 +1985,21 @@ Tableau 23 ● Coût des exonérations relatives à la crise Covid entre 2020 et
 | › Réduction forfaitaire de cotisations artistes-auteurs | - | 88 | 9 | 0 | 0 | - | 97 |
 | MISSION PLAN DE RELANCE | - | 32 | 40 | 32 | - | - | 104 |
 | › Exonération de forfait sur les abondements des employeurs pour l’actionnariat salarié | - | 32 | 40 | 32 | - | - | 104 |
-<!-- /tableau -->
 
-SOURCE : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
+- **Source** : COMMISSION DES COMPTES DE LA SECURITE SOCIALE (CCSS) D’OCTOBRE 2025 ET DONNEES TRANSMISES PAR LES REGIMES
+<!-- /tableau -->
 
 DISPOSITIFS EN MILLIONS D'EUROS
 
 <!-- p. 55 -->
 <!-- entete-page: 2 - Compensation 2024-2026 et solde de la compensation des exonérations ciblées -->
-<!-- pied-page: 54 • PLFSS 2026 - Annexe 4 -->
 
 ## 2 - Compensation 2024-2026 et solde de la compensation des exonérations ciblées
 
 ### 1. Montants versés au titre de la compensation 2024-2026
 
-#### Tableau 24 ● Montants des versements au titre de la compensation par mesures entre 2024 et 2026
-
 <!-- tableau id=p055-t204 pages=55 -->
-Tableau 24 ● Montants des versements au titre de la compensation par mesures entre 2024 et 2026
+- **Titre** : Tableau 24 ● Montants des versements au titre de la compensation par mesures entre 2024 et 2026
 
 | Mesures | Versements 2024 › ROBSS | Versements 2024 › Hors ROBSS | Versements 2024 › Total | LFI 2025* › ROBSS | LFI 2025* › Hors ROBSS | LFI 2025* › Total | PLF 2026** › ROBSS | PLF 2026** › Hors ROBSS | PLF 2026** › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2128,7 +2038,7 @@ Tableau 24 ● Montants des versements au titre de la compensation par mesures e
 | › Zones de restructuration de la défense (ZRD) | 1 |  | 1 | 0 |  | 0 | 0 |  | 0 |
 | Médecins cumul emploi-retraite en zone de montagne sous dense | - |  | - | - |  | - | - |  | - |
 
-* Montant des crédits LFI 2025 votés, hors crédits du P360 dans le cadre de la compensation des allègements de charges pour les entreprises les plus fragilisées par la crise sanitaire.
+- **Note** : * Montant des crédits LFI 2025 votés, hors crédits du P360 dans le cadre de la compensation des allègements de charges pour les entreprises les plus fragilisées par la crise sanitaire.
 <!-- /tableau -->
 
 La répartition des crédits est présentée à titre indicatif sous réserve de modification des versements en cours d'année
@@ -2141,14 +2051,11 @@ Source : DSS/DB
 
 <!-- p. 56 -->
 <!-- entete-page: 2 - Compensation 2024-2026 et solde de la compensation des exonérations ciblées -->
-<!-- pied-page: PLFSS 2026 - Annexe 4 • 55 -->
 
 ### 2. Solde de la compensation des exonérations ciblées compensées
 
-#### Tableau 25 ● Solde de la compensation en 2024
-
 <!-- tableau id=p056-t099 pages=56 -->
-Tableau 25 ● Solde de la compensation en 2024
+- **Titre** : Tableau 25 ● Solde de la compensation en 2024
 
 | DISPOSITIFS | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
 | --- | --- |
@@ -2198,11 +2105,10 @@ Tableau 25 ● Solde de la compensation en 2024
 | ›› Sapeurs-pompiers volontaires | 55 400,46 € |
 | ›› PLAN DE RELANCE FACE A LA CRISE SANITAIRE | 40 834 590,40 € |
 | › Exonération de forfait sur les abondements des employeurs pour l’actionnariat salarié (forfait social) - Plan de Relance | 40 834 590,40 € |
+
+- **Source** : État des sommes restant dues au 31 décembre 2024
+- **Lecture** : Un nombre négatif représente une créance de l’État envers la sécurité sociale, un nombre positif une dette. Par exemple : au 31 décembre 2024, on enregistre une créance de l’État de 7,9 M€ envers la sécurité sociale au titre de l’apprentissage. À l’inverse, on enregistre une dette de l’État envers la sécurité sociale de 431,3 M€ au titre de l’ACRE.
 <!-- /tableau -->
-
-Source : État des sommes restant dues au 31 décembre 2024
-
-Note de lecture : Un nombre négatif représente une créance de l’État envers la sécurité sociale, un nombre positif une dette. Par exemple : au 31 décembre 2024, on enregistre une créance de l’État de 7,9 M€ envers la sécurité sociale au titre de l’apprentissage. À l’inverse, on enregistre une dette de l’État envers la sécurité sociale de 431,3 M€ au titre de l’ACRE.
 
 <!-- p. 58 -->
 

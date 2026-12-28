@@ -34,10 +34,8 @@ errata: []
 
 ## Recettes fiscales de l’État
 
-###### Prévisions et exécution des recettes fiscales de l’État en 2016
-
 <!-- tableau id=p002-t242 pages=2 -->
-Prévisions et exécution des recettes fiscales de l’État en 2016
+- **Titre** : Prévisions et exécution des recettes fiscales de l’État en 2016
 
 | Md€ | Exécution 2015 | LFI 2016 | LFR 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- |
@@ -47,9 +45,9 @@ Prévisions et exécution des recettes fiscales de l’État en 2016
 | Taxe sur la valeur ajoutée nette | 141,8 | 144,6 | 144,4 | 144,4 |
 | Autres recettes fiscales | 21,7 | 22,4 | 23,2 | 22,0 |
 | Recettes fiscales nettes | 280,1 | 287,9 | 285,3 | 284,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### Ventilation des recettes fiscales en 2016 (Md€)
 
@@ -214,19 +212,17 @@ L’élasticité des recettes fiscales au PIB, définie comme le rapport du taux
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Élasticité des recettes fiscales sur la période 2006-2017
-
 <!-- tableau id=p012-t194 pages=12 -->
-Tableau n° 1 : Élasticité des recettes fiscales sur la période 2006-2017
+- **Titre** : Tableau n° 1 : Élasticité des recettes fiscales sur la période 2006-2017
 
 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
 | \+2,0 | \+1,3 | \+1,0 | \+4,5 | \+1,6 | \+1,6 |
 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | -0,2 | -1,6 | -0,4 | \+0,9 | \+1,2 | \+1,4* |
-<!-- /tableau -->
 
-Sources : Rapport économique social et financier du PLF n+2 pour l’élasticité de l’année n ; calcul Cour des comptes pour 2016 ; *prévision pour 2017 associée au PLF 2017 (Voies et moyens, tome I)
+- **Source** : Rapport économique social et financier du PLF n+2 pour l’élasticité de l’année n ; calcul Cour des comptes pour 2016 ; *prévision pour 2017 associée au PLF 2017 (Voies et moyens, tome I)
+<!-- /tableau -->
 
 Ce chiffre est cohérent avec l’évolution du PIB en valeur en 2016, similaire à 2015 (1,6 %2, contre 1,9 % en 2015).
 
@@ -251,17 +247,15 @@ Les différentes mesures intervenues en 2016 ont eu un effet négatif sur les re
 
 Cet effet se décompose en - 3,54 Md€ pour les mesures antérieures à la LFI 2016, - 1,87 Md€ pour les mesures nouvelles adoptées dans la LFI ou après et + 4,13 Md€ pour les mesures de périmètre et de transfert.
 
-###### Tableau n° 2 : Impact net des mesures sur les recettes fiscales en 2016 (Md€)
-
 <!-- tableau id=p013-t463 pages=13 -->
-Tableau n° 2 : Impact net des mesures sur les recettes fiscales en 2016 (Md€)
+- **Titre** : Tableau n° 2 : Impact net des mesures sur les recettes fiscales en 2016 (Md€)
 
 | Mesures antérieures à la LFI5 | Mesures nouvelles LFI et LFR | Mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- |
 | -3,54* | -1,87 | \+4,13* | -1,28 |
-<!-- /tableau -->
 
-Source : direction du budget *retraitement de la mesure de suppression de la PPE (2,07 Md€) en mesure de périmètre
+- **Source** : direction du budget *retraitement de la mesure de suppression de la PPE (2,07 Md€) en mesure de périmètre
+<!-- /tableau -->
 
 [^5]: 5 Les mesures « antérieures à la LFI » recensent les conséquences en 2016 de modifications de la fiscalité adoptées dans des textes antérieurs. Il peut s’agir de mesures déjà en vigueur en 2015 dont la montée en charge se poursuit en 2016, comme par exemple le CICE dont le coût budgétaire augmente en 2016 par rapport à 2015 : c’est l’augmentation du coût entre les deux années qui est décomptée dans les « mesures antérieures ». Il peut également s’agir de mesures qui étaient en vigueur en 2015 et qui ne le sont plus en 2016.
 
@@ -298,26 +292,22 @@ La montée en charge du crédit d’impôt pour la compétitivité et l’emploi
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Coût budgétaire du CICE en 2015 et 2016 (Md€)
-
 <!-- tableau id=p016-t194 pages=16 -->
-Tableau n° 3 : Coût budgétaire du CICE en 2015 et 2016 (Md€)
+- **Titre** : Tableau n° 3 : Coût budgétaire du CICE en 2015 et 2016 (Md€)
 
 |  | 2015 | variation | 2016 |
 | --- | --- | --- | --- |
 | IS | 11,6 | \+0,1 | 11,7 |
 | IR | 0,8 | \+0,1 | 0,9 |
 | Total | 12,4 | \+0,2 | 12,6 |
-<!-- /tableau -->
 
-Source : direction du budget, d’après comptes INSEE – Cour des comptes
+- **Source** : direction du budget, d’après comptes INSEE – Cour des comptes
+<!-- /tableau -->
 
 Les mesures sur l’impôt sur les sociétés, hors CICE11, ont eu un impact globalement négatif de - 3,5 Md€. La non reconduction, en 2016, d’un versement exceptionnel de l’État dans le cadre d’un contentieux avec EDF12 s’est traduite par une diminution de 1,4 Md€ des recettes d’IS. Au total, l’État enregistre une perte de recettes de -1,7 Md€ sur les contentieux. Les autres mesures sont décrites dans le tableau ci-dessous.
 
-###### Tableau n° 4 : Impact des mesures sur les recettes d’impôt sur les sociétés (hors CICE) pour 2016 (en Md€)
-
 <!-- tableau id=p016-t408 pages=16 -->
-Tableau n° 4 :  Impact des mesures sur les recettes d’impôt sur les sociétés (hors CICE) pour 2016 (en Md€)
+- **Titre** : Tableau n° 4 :  Impact des mesures sur les recettes d’impôt sur les sociétés (hors CICE) pour 2016 (en Md€)
 
 |  | Mesures | Impact 2016 |
 | --- | --- | --- |
@@ -326,9 +316,9 @@ Tableau n° 4 :  Impact des mesures sur les recettes d’impôt sur les sociét�
 | Prorogation du suramortissement |  | -0,5 |
 | Effets du Pacte de responsabilité et de solidarité* |  | \+1,8 |
 | Total |  | -1,7 |
-<!-- /tableau -->
 
-Source : direction du budget - retraitement Cour des comptes *effets retours sur l’IS des baisses de cotisations sociales et de la suppression progressive de la contribution sociale de solidarité des sociétés (C3S).
+- **Source** : direction du budget - retraitement Cour des comptes *effets retours sur l’IS des baisses de cotisations sociales et de la suppression progressive de la contribution sociale de solidarité des sociétés (C3S).
+<!-- /tableau -->
 
 En ce qui concerne la TVA, l’effet des mesures est nul, les mesures nouvelles ayant un impact négligeable (régime des ventes à distance ; taux 12 Le 22 juillet 2015, la Commission européenne a adopté une décision qualifiant d’« aide d’État incompatible avec les règles de l’Union européenne » le traitement fiscal des provisions créées entre 1987 et 1996 pour le renouvellement des ouvrages du Réseau d’Alimentation Générale (RAG) d’EDF. Prenant acte de cette décision, EDF s’est engagé à procéder au remboursement des sommes exigées, à savoir le montant d’IS supplémentaire que la société aurait dû payer si les provisions en question n’avaient pas été déductibles de l’IS. Le montant encaissé en 2015 s’élève à 1,37 Md€.
 
@@ -348,10 +338,8 @@ Les encaissements du Service de traitement des déclarations rectificatives14 (S
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Encaissements du STDR en 2015 et 2016 (droits et pénalités, Md€)
-
 <!-- tableau id=p018-t206 pages=18 -->
-Tableau n° 5 : Encaissements du STDR en 2015 et 2016 (droits et pénalités, Md€)
+- **Titre** : Tableau n° 5 : Encaissements du STDR en 2015 et 2016 (droits et pénalités, Md€)
 
 |  | 2015 | 2016 | Écart |
 | --- | --- | --- | --- |
@@ -363,9 +351,9 @@ Tableau n° 5 : Encaissements du STDR en 2015 et 2016 (droits et pénalités, Md
 | Recettes non fiscales de l’État (amendes) | 0,3 | 0,3 | -0,0 |
 | Contributions sociales | 0,3 | 0,4 | \+0,1 |
 | Recettes totales STDR | 2,7 | 2,5 | -0,2 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 ##### 1.2.2 Les mesures de transfert
 
@@ -393,10 +381,8 @@ Les mesures de plafonnement de taxes affectées et d’affectation à des opéra
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Principales mesures de transfert en matière de taxes affectées en 2016 (en Md€)
-
 <!-- tableau id=p020-t206 pages=20 -->
-Tableau n° 6 :  Principales mesures de transfert en matière de taxes affectées en 2016 (en Md€)
+- **Titre** : Tableau n° 6 :  Principales mesures de transfert en matière de taxes affectées en 2016 (en Md€)
 
 |  | Mesures | Impact 2016 |
 | --- | --- | --- |
@@ -404,9 +390,9 @@ Tableau n° 6 :  Principales mesures de transfert en matière de taxes affectée
 | Relèvement du plafond de taxe sur les transactions financières affecté au fonds de solidarité pour le développement |  | -0,12 |
 | Affectation de 25 % du montant de TTF à l’agence française de développement |  | -0,24 |
 | Total |  | -0,56 |
-<!-- /tableau -->
 
-Source : direction du budget - retraitement Cour des comptes
+- **Source** : direction du budget - retraitement Cour des comptes
+<!-- /tableau -->
 
 L’ensemble des mesures contribue à réduire les recettes fiscales nettes en 2016 de 1,3 Md€.
 
@@ -414,36 +400,32 @@ L’ensemble des mesures contribue à réduire les recettes fiscales nettes en 2
 
 Selon la loi de finances initiale pour 2016, les recettes fiscales de l’État devaient atteindre 287,9 Md€. En exécution, elles s’élèvent à 284,1 Md€, soit - 3,8 Md€ par rapport à la prévision initiale et - 1,2 Md€ par rapport à la LFR pour 2016.
 
-###### Tableau n° 7 : Prévision et exécution des recettes fiscales en 2016 (Md€)
-
 <!-- tableau id=p020-t614 pages=20 -->
-Tableau n° 7 : Prévision et exécution des recettes fiscales en 2016 (Md€)
+- **Titre** : Tableau n° 7 : Prévision et exécution des recettes fiscales en 2016 (Md€)
 
 | LFI 2016 | LFR 2016 | Exécution | Écart exécution / LFI | Écart exécution / LFR |
 | --- | --- | --- | --- | --- |
 | 287,9 | 285,3 | 284,1 | -3,8 | -1,2 |
-<!-- /tableau -->
 
-Source : Direction du budget – Cour des comptes
+- **Source** : Direction du budget – Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
 L’écart entre la prévision initiale et l’exécution s’explique principalement par une moindre recette de 2,9 Md€ sur l’IS, liée à une croissance du bénéfice fiscal de 2015 moins importante que prévu (+ 4,2 % dans les prévisions révisées de 2016 lors du PLF 2017 contre + 9,7 % anticipé en LFI). En revanche, l’exécution demeure proche de la prévision initiale en matière de TVA ou de TICPE.
 
-###### Tableau n° 8 : Décomposition de l’évolution des recettes fiscales en 2016, en prévision et en exécution (Md€)
-
 <!-- tableau id=p021-t293 pages=21 -->
-Tableau n° 8 : Décomposition de l’évolution des recettes fiscales en 2016, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 8 : Décomposition de l’évolution des recettes fiscales en 2016, en prévision et en exécution (Md€)
 
 |  | 2015 | Effet de l'évolution spontanée | Mesures antérieures au présent PLF | Mesures nouvelles du présent PLF | Mesures de périmètre et de transfert | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2016 | 278,76* | \+8,77 | -2,22 | -1,70 | \+4,25 | 287,86 |
 | Exécution | 280,13 | \+5,24 | -3,54 | -1,87 | \+4,13 | 284,10 |
 | Écart | \+1,37 | -3,53 | -1,32 | -0,17 | -0,12 | -3,77 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes (avec retraitement de la PPE en mesure de périmètre) *LFR pour 2015
+- **Source** : direction du budget – Cour des comptes (avec retraitement de la PPE en mesure de périmètre) *LFR pour 2015
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -465,29 +447,25 @@ La prévision de recettes fiscales du PLF pour 2016 reposait sur une hypothèse 
 
 Supérieure à la valeur moyenne à long terme de 1, cette prévision prenait en compte une hypothèse de croissance du PIB en valeur en 2016 (2,5 %), supposée plus forte qu’en 2014 (0,8 %) et 2015 (2,0 %) et se traduit par une hausse de l’élasticité globale des prélèvements obligatoires.
 
-###### Tableau n° 9 : Élasticité des recettes fiscales nettes à la croissance du PIB, d’après PLF 2016
-
 <!-- tableau id=p023-t372 pages=23 -->
-Tableau n° 9 : Élasticité des recettes fiscales nettes à la croissance du PIB, d’après PLF 2016
+- **Titre** : Tableau n° 9 : Élasticité des recettes fiscales nettes à la croissance du PIB, d’après PLF 2016
 
 |  | PIB en valeur | PIB en volume | Évolution spontanée | Élasticité |
 | --- | --- | --- | --- | --- |
 | 2014 | 0,8% | 0,2% | -0,3% | -0,4 |
 | 2015 | 2,0% | 1,0% | 1,7% | 0,8 |
 | 2016 | 2,5% | 1,5% | 3,4 % | 1,3 |
-<!-- /tableau -->
 
-Source : PLF 2016, annexe Voies et moyens (tome I)
+- **Source** : PLF 2016, annexe Voies et moyens (tome I)
+<!-- /tableau -->
 
 En exécution, l’évolution spontanée des recettes fiscales, à +1,9 %, est moins forte qu’anticipée en partie en raison de la révision à la baisse du PIB en valeur de +2,5 % à +1,6 %.  L’élasticité, prévue à 1,3, a été revue dès avril 2016 à 1, chiffre maintenu en LFR. En exécution, les résultats indiquent plutôt une élasticité de 1,2, proche de la prévision de LFI.
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 10 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2016
-
 <!-- tableau id=p024-t206 pages=24 -->
-Tableau n° 10 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2016
+- **Titre** : Tableau n° 10 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2016
 
 |  | PIB en valeur | PIB en volume | Évolution spontanée | Élasticité |
 | --- | --- | --- | --- | --- |
@@ -495,16 +473,14 @@ Tableau n° 10 : Révisions des hypothèses de croissance du PIB et d’évoluti
 | Programme de stabilité | 2,3% | 1,5% | 2,3% | 1,0 |
 | LFR 2016 | 2,3% | 1,4% | 2,3% | 1,0 |
 | Exécution | 1,6% | 1,2% | 1,9% | 1,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : PLF 2016, programme de stabilité d’avril 2016, Insee)
+- **Source** : Cour des comptes (données : PLF 2016, programme de stabilité d’avril 2016, Insee)
+<!-- /tableau -->
 
 L’écart entre la croissance constatée des recettes fiscales (1,9 %) et celle prévue en LFI pour 2016 (3,1 %17) traduit pour partie une erreur de prévision de même sens que celle concernant le PIB (1,6 % réalisé contre 2,5 % prévu, en valeur) ainsi qu’une erreur de prévision importante sur la base taxable de l’impôt sur les sociétés. En effet, la prévision de bénéfice fiscal pour 2015 a été revue en cours d’exécution et abaissée de 9,7 % en LFI pour 2016 à 4,2 % dans les prévisions révisées pour 2016 du PLF 2017.
 
-###### Tableau n° 11 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2016
-
 <!-- tableau id=p024-t499 pages=24 -->
-Tableau n° 11 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2016
+- **Titre** : Tableau n° 11 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2016
 
 |  | PLF › PIB en valeur | PLF › Élasticité | Exécution › PIB en valeur | Exécution › Élasticité |
 | --- | --- | --- | --- | --- |
@@ -512,9 +488,9 @@ Tableau n° 11 : Croissance du PIB en valeur et élasticité des recettes fiscal
 | 2014 | 2,3% | 1,3 | 0,8% | -0,4 |
 | 2015 | 1,9% | 0,9 | 1,9% | 0,9 |
 | 2016 | 2,5% | 1,3 | 1,6% | 1,2 |
-<!-- /tableau -->
 
-Note : les chiffres en prévision sont repris des PLF de chaque année ; les chiffres en exécution pour 2013 à 2015 sont ceux publiés dans les PLF de l’année n+2, le chiffre d’exécution 2016 retient les données  Insee publiées en mai 2017. Source : Cour des comptes (données : projets de lois de finances ; direction du budget ; Insee pour le PIB 2016 en exécution).
+- **Note** : les chiffres en prévision sont repris des PLF de chaque année ; les chiffres en exécution pour 2013 à 2015 sont ceux publiés dans les PLF de l’année n+2, le chiffre d’exécution 2016 retient les données Insee publiées en mai 2017. Source : Cour des comptes (données : projets de lois de finances ; direction du budget ; Insee pour le PIB 2016 en exécution).
+<!-- /tableau -->
 
 [^17]: 17 La prévision d’évolution spontanée à 3,4 % associée au PLF a été revue à 3,1 % dès la LFI.
 
@@ -542,10 +518,8 @@ De même, le coût des contentieux communautaires a été inférieur de 0,47 Md�
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 12 : Coût des contentieux communautaires en 2016 (en Md€)
-
 <!-- tableau id=p026-t206 pages=26 -->
-Tableau n° 12 : Coût des contentieux communautaires en 2016 (en Md€)
+- **Titre** : Tableau n° 12 : Coût des contentieux communautaires en 2016 (en Md€)
 
 |  | LFI 2016 | Exécution 2016 | Écart à la LFI |
 | --- | --- | --- | --- |
@@ -554,9 +528,9 @@ Tableau n° 12 : Coût des contentieux communautaires en 2016 (en Md€)
 | De Ruyter** | 0,20 | 0,07 | -0,13 |
 | STERIA | 0,34 | 0,33 | -0,01 |
 | Dépenses totales | 1,62 | 1,15 | -0,47 |
-<!-- /tableau -->
 
-Source : direction du budget *la LFI prévoyait des recettes d’un montant de 0,78 Md€ et des dépenses de 0,11 Md€, soit un coût total de -0,67 Md€. ** il convient d’ajouter à ce chiffre une dépense au profit de la Sécurité sociale (de 0,2 Md€ en LFI 2016 et de 0,11 Md€ en exécution 2016).
+- **Source** : direction du budget *la LFI prévoyait des recettes d’un montant de 0,78 Md€ et des dépenses de 0,11 Md€, soit un coût total de -0,67 Md€. ** il convient d’ajouter à ce chiffre une dépense au profit de la Sécurité sociale (de 0,2 Md€ en LFI 2016 et de 0,11 Md€ en exécution 2016).
+<!-- /tableau -->
 
 Sur les « autres recettes fiscales », les principaux écarts entre LFI et exécution concernent les retenues à la source (- 0,4 Md€), l’ISF (- 0,3 Md€) et les donations/successions (+ 0,7 Md€).
 
@@ -584,31 +558,27 @@ Enfin, la TVA s’est également révélée conforme à la prévision, en dépit
 
 ### 3.1 Impôt sur le revenu
 
-###### Tableau n° 13 : Prévision et exécution de l’impôt sur le revenu en 2016 (Md€)
-
 <!-- tableau id=p028-t284 pages=28 -->
-Tableau n° 13 : Prévision et exécution de l’impôt sur le revenu en 2016 (Md€)
+- **Titre** : Tableau n° 13 : Prévision et exécution de l’impôt sur le revenu en 2016 (Md€)
 
 | Exécution 2015 | LFI 2016 | LFR 2016 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2016 / 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 69,33 | 72,14 | 71,54 | 71,75 | -0,39 | \+0,21 | \+2,42 |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 14 : Décomposition de l’évolution de l’impôt sur le revenu en 2016, en prévision et en exécution (Md€)
-
 <!-- tableau id=p028-t405 pages=28 -->
-Tableau n° 14 : Décomposition de l’évolution de l’impôt sur le revenu en 2016, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 14 : Décomposition de l’évolution de l’impôt sur le revenu en 2016, en prévision et en exécution (Md€)
 
 |  | Montant 2015 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2016 | 69,51 | \+2,75 | -0,04* | -2,06 | \+1,98* | 72,14 |
 | Exécution | 69,33 | \+2,78 | -0,39* | -2,05 | \+2,08* | 71,75 |
 | Écart | -0,18 | \+0,03 | -0,35 | \+0,01 | \+0,10 | -0,39 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *retraitement de la suppression de la PPE en mesure de périmètre et non mesure antérieure à la LFI
+- **Source** : direction du budget – Cour des comptes *retraitement de la suppression de la PPE en mesure de périmètre et non mesure antérieure à la LFI
+<!-- /tableau -->
 
 Le rendement de l’impôt sur le revenu devait augmenter de 2,6 Md€ en 2016 selon la prévision initiale. Cette augmentation reposait sur une croissance spontanée de + 2,8 Md€19, contrebalancée par l’effet négatif des mesures nouvelles, dont l’effet était estimé à - 2,0 Md€, essentiellement du fait de l’aménagement de la décote en faveur des ménages aux revenus moyens et modestes.
 
@@ -629,34 +599,30 @@ En effet, le coût du CITE pour 2016 avait été estimé à partir des déclarat
 
 ### 3.2 Impôt sur les sociétés
 
-###### Tableau n° 15 : Prévision et exécution de l’impôt sur les sociétés en 2016 (Md€)
-
 <!-- tableau id=p029-t625 pages=29 -->
-Tableau n° 15 : Prévision et exécution de l’impôt sur les sociétés en 2016 (Md€)
+- **Titre** : Tableau n° 15 : Prévision et exécution de l’impôt sur les sociétés en 2016 (Md€)
 
 | Exécution 2015 | LFI 2016 | LFR 2016 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2016 / 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 33,55 | 32,84 | 30,48 | 29,99 | -2,85 | -0,49 | -3,56 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 16 : Décomposition de l’évolution de l’impôt sur les sociétés en 2016, en prévision et en exécution (Md€)
-
 <!-- tableau id=p030-t206 pages=30 -->
-Tableau n° 16 : Décomposition de l’évolution de l’impôt sur les sociétés en 2016, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 16 : Décomposition de l’évolution de l’impôt sur les sociétés en 2016, en prévision et en exécution (Md€)
 
 |  | Montant 2015 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2016 | 33,45 | \+2,84 | -3,41 | -0,04 | 0 | 32,84 |
 | Exécution | 33,55 | \+0,31 | -3,89 | \+0,02 | 0 | 29,99 |
 | Écart | \+0,10 | -2,53 | -0,48 | \+0,06 | 0 | -2,85 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 La LFI pour 2016 prévoyait une baisse de 0,61 Md€ des recettes de l’impôt sur les sociétés par rapport à 2015. Si les mesures nouvelles avaient une incidence budgétaire négligeable, les effets des mesures antérieures à la LFI étaient estimés à - 3,41 Md€, principalement du fait de la suppression de la contribution exceptionnelle à l’impôt sur les sociétés (- 2,6 Md€), de la limitation de la déductibilité des charges financières (- 0,7 Md€)20 et de la montée en charge du CICE (- 0,7 Md€ en incidence budgétaire pour l’IS21). Néanmoins, l’impact mécanique des baisses de charges patronales et de la réduction de la contribution sociale de solidarité des sociétés (C3S) devait compenser ces effets à hauteur de + 1,8 Md€.
 
@@ -694,9 +660,9 @@ En M€
 |  |  |  |  |
 | --- | --- | --- | --- |
 | LFI 2016 (déc-15) | Programme de Stabilité (mars-16) | LFR 2016 (sept-16) | Exécution 2016 (fév-17) |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2016, l’évolution du coût du CICE a augmenté du fait de l’accroissement de la masse salariale, mais son impact budgétaire est contenu (+ 0,2 Md€ contre + 0,6 Md€ estimés en PLF 2016 par rapport à 2015).
 
@@ -705,10 +671,8 @@ En revanche, ce coût devrait augmenter significativement à compter de 2017, an
 <!-- p. 33 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 33 -->
 
-###### Tableau n° 17 : Évolution du coût du CICE, en comptabilité budgétaire et en comptabilité nationale (en Md€)
-
 <!-- tableau id=p033-t222 pages=33 -->
-Tableau n° 17 : Évolution du coût du CICE, en comptabilité budgétaire et en comptabilité nationale (en Md€)
+- **Titre** : Tableau n° 17 : Évolution du coût du CICE, en comptabilité budgétaire et en comptabilité nationale (en Md€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -718,56 +682,50 @@ Tableau n° 17 : Évolution du coût du CICE, en comptabilité budgétaire et en
 | CICE budgétaire | -12,4 | -12,6 | -15,8 | -20,6 | -21,3 | -22,0 |
 | dont IS | -11,6 | -11,7 | -14,9 | -19,6 | -20,2 | -20,9 |
 | dont IR | -0,8 | -0,9 | -0,9 | -1,1 | -1,1 | -1,1 |
-<!-- /tableau -->
 
-Source : PLF 2017
+- **Source** : PLF 2017
+<!-- /tableau -->
 
 Pour les prochaines années, à législation constante, l’augmentation prévue par la LFI pour 2017 du taux du CICE, de 6 % à 7 % pour la France métropolitaine et de 7,5 % à 9 % pour l’Outre-mer, à compter des rémunérations versées à partir du 1er janvier 2017, amplifiera le coût budgétaire du CICE de l’ordre de 5 Md€ en base. Cette progression est un enjeu de soutenabilité qui aura des incidences fortes sur la mission « Remboursements et dégrèvements » et qui viendra minorer les recettes fiscales nettes d’IS.
 
 Plus encore, l’abaissement progressif, prévu en LFI pour 2017, du taux de l’IS de 33 % à 28 % d’ici 2020 devrait, à législation inchangée, réduire de -7,1 Md€ les recettes à horizon 2021.
 
-###### Tableau n° 18 : Estimation de l’impact sur les recettes d’impôt sur les sociétés, consécutive à la baisse des taux prévue en LFI pour 2017 (en Md€)
-
 <!-- tableau id=p033-t534 pages=33 -->
-Tableau n° 18 :  Estimation de l’impact sur les recettes d’impôt sur les sociétés, consécutive à la baisse des taux prévue en LFI pour 2017 (en Md€)
+- **Titre** : Tableau n° 18 :  Estimation de l’impact sur les recettes d’impôt sur les sociétés, consécutive à la baisse des taux prévue en LFI pour 2017 (en Md€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Total | -0,3 | -1,5 | -4,0 | -6,7 | -7,1 |
-<!-- /tableau -->
 
-Source : direction du budget – retraitement Cour des comptes
+- **Source** : direction du budget – retraitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
 ### 3.3 TICPE
 
-###### Tableau n° 19 : Prévision et exécution de la TICPE en 2016 (Md€)
-
 <!-- tableau id=p034-t224 pages=34 -->
-Tableau n° 19 : Prévision et exécution de la TICPE en 2016 (Md€)
+- **Titre** : Tableau n° 19 : Prévision et exécution de la TICPE en 2016 (Md€)
 
 | Exécution 2015 | LFI 2016 | LFR 2016 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2016 / 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 13,77 | 15,85 | 15,69 | 15,88 | \+0,02 | \+0,19 | \+2,10 |
+
+- **Source** : direction du budget – Cour des compte
 <!-- /tableau -->
 
-Source : direction du budget – Cour des compte
-
-###### Tableau n° 20 : Décomposition de l’évolution de la TICPE en 2016, en prévision et en exécution (Md€)
-
 <!-- tableau id=p034-t344 pages=34 -->
-Tableau n° 20 : Décomposition de l’évolution de la TICPE en 2016, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 20 : Décomposition de l’évolution de la TICPE en 2016, en prévision et en exécution (Md€)
 
 |  | Montant 2015 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2016 | 13,90 | \+0,05 | \+1,26 | \+0,26 | \+0,38 | 15,85 |
 | Exécution | 13,77 | \+0,25 | \+1,26 | \+0,34 | \+0,26 | 15,88 |
 | Écart | -0,13 | \+0,20 | 0 | \+0,08 | -0,12 | \+0,03 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Selon la LFI 2016, la TICPE devait augmenter de 2,1 Md€, sous l’effet cumulé :
 
@@ -786,31 +744,27 @@ En exécution, le rendement de la TICPE est quasi identique à la prévision ini
 
 ### 3.4 TVA
 
-###### Tableau n° 21 : Prévision et exécution de la TVA en 2016 (Md€)
-
 <!-- tableau id=p035-t224 pages=35 -->
-Tableau n° 21 : Prévision et exécution de la TVA en 2016 (Md€)
+- **Titre** : Tableau n° 21 : Prévision et exécution de la TVA en 2016 (Md€)
 
 | Exécution 2015 | LFI 2016 | LFR 2016 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2016 / 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 141,79 | 144,62 | 144,36 | 144,44 | 0,18 | \+0,08 | \+2,65 |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 22 : Décomposition de l’évolution de la TVA en 2016, en prévision et en exécution (Md€)
-
 <!-- tableau id=p035-t334 pages=35 -->
-Tableau n° 22 : Décomposition de l’évolution de la TVA en 2016, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 22 : Décomposition de l’évolution de la TVA en 2016, en prévision et en exécution (Md€)
 
 |  | Montant 2015 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2016 | 141,71 | \+2,11 | \+0,08 | -0,05 | \+0,77 | 144,62 |
 | Exécution | 141,79 | \+2,33 | \+0,07 | -0,05 | \+0,30 | 144,44 |
 | Écart | \+0,08 | \+0,22 | -0,01 | \+0,00 | -0,47 | -0,18 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 La LFI 2016 prévoyait une augmentation de 2,9 Md€ des recettes de TVA en 2016 par rapport à la prévision de LFR pour 2015, principalement liée :
 
@@ -835,36 +789,32 @@ Aucune mesure de périmètre significative n’a eu lieu en 2016. Concernant les
 
 ### 3.5 Les autres recettes fiscales
 
-###### Tableau n° 23 : Prévision et exécution des autres recettes fiscales en 2016 (Md€)
-
 <!-- tableau id=p036-t456 pages=36 -->
-Tableau n° 23 : Prévision et exécution des autres recettes fiscales en 2016 (Md€)
+- **Titre** : Tableau n° 23 : Prévision et exécution des autres recettes fiscales en 2016 (Md€)
 
 | Exécution 2015 | LFI 2016 | LFR 2016 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2016 / 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 21,70 | 22,41 | 23,23 | 22,04 | -0,37 | -1,19 | \+0,34 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 [^23]: 23 Le montant des demandes de remboursement de TVA déposés en fin d’année, mais qui n’ont pas été traités en 2016, a augmenté de 361 M€ par rapport à fin 2015, soit 8 %. Les demandes de remboursement de TVA déposées avant le 31/12 représentaient 4,3 Md€ 2016, alors qu’elles étaient de 4 Md€ en 2014 et 2015.
 
 <!-- p. 37 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 37 -->
 
-###### Tableau n° 24 : Décomposition de l’évolution des autres recettes fiscales en 2016, en prévision et en exécution (Md€)
-
 <!-- tableau id=p037-t206 pages=37 -->
-Tableau n° 24 : Décomposition de l’évolution des autres recettes fiscales en 2016, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 24 : Décomposition de l’évolution des autres recettes fiscales en 2016, en prévision et en exécution (Md€)
 
 |  | Montant 2015 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2016 | 20,18 | \+1,01 | -0,11 | \+0,20 | \+1,13 | 22,41 |
 | Exécution | 21,70 | -0,42 | -0,60 | -0,13 | \+1,50 | 22,04 |
 | Écart | \+1,52 | -1,43 | -0,49 | -0,33 | \+0,37 | -0,36 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 Les autres recettes fiscales devaient s’élever en 2016 à 22,41 Md€ selon la prévision de la LFI 2016. Cette catégorie regroupe un grand nombre de mesures, ce qui rend complexe l’analyse globale de l’évolution spontanée, estimée à + 1,0 Md€ en prévision initiale.
 

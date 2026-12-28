@@ -619,10 +619,8 @@ La Cour se félicite de l’ajout d’un indicateur d’impact permettant de s�
 <!-- p. 46 -->
 <!-- entete-page: MISSION ACTION ET TRANSFORMATION PUBLIQUES 46 -->
 
-###### Tableau n° 1 : Objectifs et indicateurs de performance retenus au titre du PAP 2021
-
 <!-- tableau id=p046-t206 pages=46 -->
-Tableau n° 1 : Objectifs et indicateurs de performance retenus au titre du PAP 2021
+- **Titre** : Tableau n° 1 : Objectifs et indicateurs de performance retenus au titre du PAP 2021
 
 | Objectifs | Indicateurs | Sous-indicateurs |
 | --- | --- | --- |
@@ -794,10 +792,8 @@ Enfin, le Ministère de la Culture et le Ministère de l’Europe et des affaire
 
 MISSION ACTION ET TRANSFORMATION PUBLIQUES 59
 
-#### Annexe n° 4 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p059-t203 pages=59 -->
-Annexe n° 4 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 4 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° 2019 | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -808,7 +804,7 @@ Annexe n° 4 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 60 -->
 
 <!-- tableau id=p060-t179 pages=60 -->
-MISSION ACTION ET TRANSFORMATION PUBLIQUES 60
+- **Titre** : MISSION ACTION ET TRANSFORMATION PUBLIQUES 60
 
 | suivi du taux de sélectivité et en ajoutant un sous-indicateur relatif au délai de contractualisation. Il a en outre été choisi de décliner | accompagnés et/ou bénéficiant de dispositifs indemnitaires). |
 | --- | --- |

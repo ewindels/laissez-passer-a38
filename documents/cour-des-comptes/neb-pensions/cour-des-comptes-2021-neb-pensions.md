@@ -188,10 +188,8 @@ La nomenclature des recettes du compte d’affectation spéciale Pensions n’a 
 
 #### A - Un excédent en 2021 moins important en exécution que prévu en loi de finances initiale
 
-###### Tableau n° 1 : Équilibre du CAS Pensions
-
 <!-- tableau id=p013-t410 pages=13 -->
-Tableau n° 1 : Équilibre du CAS Pensions
+- **Titre** : Tableau n° 1 : Équilibre du CAS Pensions
 
 |  | Exécution 2021 du CAS Pensions (en M€) › Recettes › LFI | Exécution 2021 du CAS Pensions (en M€) › Recettes › Exécution | Exécution 2021 du CAS Pensions (en M€) › Dépenses › LFI | Exécution 2021 du CAS Pensions (en M€) › Dépenses › Exécution | Exécution 2021 du CAS Pensions (en M€) › Solde › LFI | Exécution 2021 du CAS Pensions (en M€) › Solde › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -199,9 +197,9 @@ Tableau n° 1 : Équilibre du CAS Pensions
 | Section 2 | 1 935,58 | 1 923,95 | 1 937,51 | 1 922,34 | -1,93 | 1,62 |
 | Section 3 | 1 543,51 | 1 549,56 | 1 543,51 | 1 538,18 | 0,00 | 11,38 |
 | CAS Pensions | 60 983,64 | 60 755,84 | 60 224,60 | 60 393,62 | 759,03 | 362,22 |
-<!-- /tableau -->
 
-Source : Exécution 2021 provisoire : extraction Chorus au 6 janvier 2022.
+- **Source** : Exécution 2021 provisoire : extraction Chorus au 6 janvier 2022.
+<!-- /tableau -->
 
 L’exécution 2021 du CAS Pensions s’est soldée par un excédent de 362 M€ alors que la prévision initiale s’établissait à 759 M€, soit un écart négatif de -397 M€. D’une part, les dépenses ont été plus élevées que prévu (+169 M€), principalement sous l’effet des dépenses de transfert inter-régimes, qui se sont exécutées 208 M€ au-dessus de la LFI3. D’autre part, les recettes ont été moindres que prévu (-228 M€), sous l’effet de contributions employeurs de l’État et de cotisations salariales pour les personnels civils moindres qu’anticipé, en particulier dans les ministères 3 Ce montant inclut les transferts de compensation démographique (+204 M€ pour les civils, +35 M€ pour les militaires), les versements à la CNRACL (+36 M€) et les effets des affiliations rétroactives (+3 M€ pour les civils, -68 M€ pour les militaires).
 
@@ -364,10 +362,8 @@ L’écart des recettes (-222 M€) à la LFI pour 2021 traduit des différences
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Recettes de la section 1
-
 <!-- tableau id=p022-t200 pages=22 -->
-Tableau n° 2 :  Recettes de la section 1
+- **Titre** : Tableau n° 2 :  Recettes de la section 1
 
 | en M€ | 2020 › Exécution 2020 | 2021 › Prévision LFI 2021 | 2021 › Exécution 2021 | 2021 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -394,25 +390,23 @@ Tableau n° 2 :  Recettes de la section 1
 | CNRACL | 512 | 488 | 483 | -5 |
 | Autres | 10 | 8 | 9 | 1 |
 | Total recettes P.741 | 57 227 | 57 505 | 57 282 | -222 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 23 -->
 
-###### Tableau n° 3 : Taux de contribution employeur appliqués à Orange S.A. et à la Poste
-
 <!-- tableau id=p023-t206 pages=23 -->
-Tableau n° 3 :  Taux de contribution employeur appliqués à Orange S.A. et à la Poste
+- **Titre** : Tableau n° 3 :  Taux de contribution employeur appliqués à Orange S.A. et à la Poste
 
 | Taux d'équité concurrentielle | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TEC Orange SA (%) | 45,95 | 48,45 | 50,4 | 50,05 | 52,75 | 52,4 | 47,7 | 48,85 | 50,6 |
 | TEC La Poste (%) | 39,05 | 37,3 | 36,5 | 35,05 | 34,8 | 32,5 | 26,9 | 26,9 | 21,83 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données de la direction du budget
+- **Source** : Cour des comptes - données de la direction du budget
+<!-- /tableau -->
 
 - En revanche, les cotisations salariales et contributions patronales militaires sont supérieures de 137 M€ aux prévisions (hors collectivités et établissements publics), un écart important, bien qu’en réduction et de signe opposé par rapport à celui constaté en 2020 (-216,4 M€). A cet égard, le ministère des armées a mené un travail de fiabilisation des prévisions en cours d’année 2020-2021, pour prendre en compte notamment des changements de tendance dans les effectifs, ce qui devrait réduire l’écart entre prévision et exécution sur les prochains exercices. Ce travail de fiabilisation des prévisions mérite d’être poursuivi et approfondi sur la durée.
 
@@ -433,10 +427,8 @@ Il convient de noter que le niveau des recettes de la section 1 n’a été alt�
 
 Les recettes de la section 2 « Ouvriers des établissements industriels de l’État » sont constituées pour près des trois quarts par des contributions d’équilibre de l’État et, pour un sixième, par des cotisations salariales et patronales.
 
-###### Tableau n° 4 : Les prévisions de recettes de la section 2
-
 <!-- tableau id=p024-t332 pages=24 -->
-Tableau n° 4 : Les prévisions de recettes de la section 2
+- **Titre** : Tableau n° 4 : Les prévisions de recettes de la section 2
 
 | Les recettes de la section 2 (M€) | Prévision LFI 2020 | Prévision LFI 2021 | Part dans le total LFI 2021 |
 | --- | --- | --- | --- |
@@ -446,9 +438,9 @@ Tableau n° 4 : Les prévisions de recettes de la section 2
 | Recettes diverses | 0 | 0 | 0,0 % |
 | Autres financements : FSV, FSI, cotisations rétroactives | 1 | 1 | 0,0 % |
 | Total des recettes | 1 933 | 1 936 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, données LFI 2019
+- **Source** : Cour des comptes, données LFI 2019
+<!-- /tableau -->
 
 S’agissant des cotisations sociales, la LFI prévoyait une hausse de 3,3 % par rapport à la LFI 2020, leur montant devant passer de 329 M€ en 2020 à 340 M€ en 2021. Cette hausse résultait intégralement de l’assiette. En effet, le taux de la retenue pour pension des personnels ouvriers de l’État, identique à celui des fonctionnaires civils, est fixé à 11,10 % depuis 2020. De même, le taux de la contribution employeurs est stable depuis 2019 à 35,01 % (contre 34,63 % en 2017 et 2018)12.
 
@@ -476,10 +468,8 @@ Cet écart s’explique principalement par une moindre compensation généralis�
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 5 : L’exécution des recettes de la section 2
-
 <!-- tableau id=p026-t191 pages=26 -->
-Tableau n° 5 : L’exécution des recettes de la section 2
+- **Titre** : Tableau n° 5 : L’exécution des recettes de la section 2
 
 | Les recettes de la section 2 › (en M€) | 2020 › Exécution 2020 | 2021 › Prévision LFI 2021 | 2021 › Exécution 2021 | 2021 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -489,9 +479,9 @@ Tableau n° 5 : L’exécution des recettes de la section 2
 | Recettes diverses | 2 | 0 | 0 | 0,2 |
 | Autres financements : FSV, FSI, cotisations rétroactives | 0 | 1 | 0 | -0,6 |
 | Total des recettes | 1 927 | 1 936 | 1 924 | -11,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En revanche, les cotisations salariales et contributions patronales ont été légèrement supérieures à la prévision (+1,6 M€). Dans le détail, les cotisations patronales affichent un montant supérieur de 2,7 M€ par rapport aux prévisions (260,7 M€ en exécution contre 258 M€ en LFI), en raison d’un effet de base sur le nombre de cotisants à fin 2020 (452 cotisants de plus au 31/12/2020 par rapport à la prévision sous-jacente au PLF 2021), à quoi s’ajoutent des recrutements plus nombreux que prévus d’ouvriers d’État par le ministère des armées (46 recrutements supplémentaires selon des données disponibles début 2022), et à l’inverse des départs en retraite légèrement plus nombreux qu’anticipés (+68 liquidations supplémentaires). Les cotisations salariales s’établissent -1,1 M€ en retrait de la prévision (80,9 M€ en exécution contre 82 M€ en LFI), en raison de l’application de l’exonération de cotisations sur les heures supplémentaires effectuées par certains agents publics (décret n° 2019-133 du 25 février 2019) ; celle-ci a concerné 8 618 ouvriers de l’État en 2021 pour un montant de 1,8 M€.
 
@@ -504,10 +494,8 @@ En revanche, les cotisations salariales et contributions patronales ont été l�
 
 La prévision de recettes de la section 3 résulte directement de la prévision de dépenses : en fonction des prévisions de chacune des prestations financées par le programme 743 (cf. infra), des recettes d’un même montant sont inscrites en programmation afin d’assurer l’équilibre de la section en prévision. Les dépenses de pensions militaires d’invalidité et de la retraite du combattant représentent 97 % des dépenses du programme. Ces recettes sont financées par des versements de différents programmes du budget général.
 
-###### Tableau n° 6 : Les prévisions de recettes de la section 3 (M€) en LFI
-
 <!-- tableau id=p027-t398 pages=27 -->
-Tableau n° 6 : Les prévisions de recettes de la section 3 (M€) en LFI
+- **Titre** : Tableau n° 6 : Les prévisions de recettes de la section 3 (M€) en LFI
 
 | Les recettes de la section 3 (M€) | Prévision LFI 2020 | Prévision LFI 2021 | Part dans le total LFI 2021 |
 | --- | --- | --- | --- |
@@ -521,9 +509,9 @@ Tableau n° 6 : Les prévisions de recettes de la section 3 (M€) en LFI
 | Financement des pensions des sapeurs-pompiers et anciens agents de la défense passive | 13 | 12,1 | 0,8 % |
 | Pensions de l'ORTF | 0 | 0,1 | 0,0 % |
 | Total des recettes | 1 620 | 1 544 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des Comptes – données direction du budget
+- **Source** : Cour des Comptes – données direction du budget
+<!-- /tableau -->
 
 Pour 2021, les recettes prévues en LFI s’élevaient à 1 543,5 M€, soit une réduction de 4,7 % par rapport à la LFI 2020. Les prévisions de recettes reflètent ainsi la tendance à la baisse des dépenses du programme 743, d’environ une centaine de millions d’euros par an, du fait de la diminution tendancielle du nombre de bénéficiaires.
 
@@ -534,10 +522,8 @@ Pour 2021, les recettes prévues en LFI s’élevaient à 1 543,5 M€, soit une
 
 En exécution, les recettes de la section 3 (1549,6 M€) ont été supérieures de 6,1 M€ au montant prévu en LFI (soit +0,39 %, après +2,30 % en 2020). L’écart entre la prévision et l’exécution résulte principalement des recettes finançant les pensions militaires d’invalidité, qui ont été supérieures de 6 M€ à la LFI.
 
-###### Tableau n° 7 : Les recettes de la section 3 en exécution (M€)
-
 <!-- tableau id=p028-t296 pages=28 -->
-Tableau n° 7 : Les recettes de la section 3 en exécution (M€)
+- **Titre** : Tableau n° 7 : Les recettes de la section 3 en exécution (M€)
 
 | Les recettes de la section 3 (en M€) | 2020 › Exécution 2020 | 2021 › Prévision LFI 2021 | 2021 › Exécution 2021 | 2021 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -551,9 +537,9 @@ Tableau n° 7 : Les recettes de la section 3 en exécution (M€)
 | Financement des pensions des sapeurs-pompiers et anciens agents de la défense passive | 12 | 12 | 11,9 | -0,2 |
 | Pensions de l'ORTF | 0 | 0 | 0,1 | 0,0 |
 | Total des recettes | 1 657 | 1 544 | 1 549,6 | 6,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les recettes visant à financer les dépenses de la section 3 sont versées après des appels de fonds adressés aux ministères. Ces versements du budget général sont ajustés en cours d’année en fonction des dépenses constatées.
 
@@ -589,10 +575,8 @@ Compte tenu de la prévision du nombre de sorties du régime (58 700 parmi les c
 
 Avec 55 933 M€ de dépenses, le programme 741 a connu une sur-exécution de 190 M€ sur l’exercice 2021, soit un écart de +0,3 % par rapport à la prévision initiale.
 
-###### Tableau n° 8 : Les dépenses du programme 741
-
 <!-- tableau id=p030-t381 pages=30 -->
-Tableau n° 8 : Les dépenses du programme 741
+- **Titre** : Tableau n° 8 : Les dépenses du programme 741
 
 | en M€ | 2020 › Exécution 2020 | 2021 › Prévision LFI 2021 | 2021 › Exécution 2021 | 2021 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -609,9 +593,9 @@ Tableau n° 8 : Les dépenses du programme 741
 | dont autres dépenses | 0 | 1 | 0 | 0 |
 | Programme 741 - action 03 ATI | 135 | 132 | 134 | 1 |
 | Total Programme 741 | 55 967 | 56 744 | 56 933 | 190 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Direction du budget
+- **Source** : Cour des comptes – données Direction du budget
+<!-- /tableau -->
 
 [^14]: 14 Le CPCMR prévoit également des pensions d’orphelins.
 
@@ -635,10 +619,8 @@ Dans le détail, cependant, les dépenses de pensions civiles ont été supérie
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Entrées et sorties de pensions civiles en 2020 et 2021, en écart à la LFI 2021
-
 <!-- tableau id=p032-t208 pages=32 -->
-Tableau n° 9 : Entrées et sorties de pensions civiles en 2020 et 2021, en écart à la LFI 2021
+- **Titre** : Tableau n° 9 : Entrées et sorties de pensions civiles en 2020 et 2021, en écart à la LFI 2021
 
 |  |  | 2020 › LFI 2021 | Exécution | Exécution | 2021 › LFI 2021 | 2021 › Exécution* | Écart à la › LFI | Écart à la › 2021 | Écart à la › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -653,9 +635,8 @@ Tableau n° 9 : Entrées et sorties de pensions civiles en 2020 et 2021, en éca
 |  |  |  | LFI | Exécution |  |  |  |  |  |
 | 40000 |  |  |  |  |  |  |  |  |  |
 
-Source : DGFiP, Service des retraites de l’État, Cour des comptes
-
-* : chiffres arrêtés au 6 janvier 2022
+- **Source** : DGFiP, Service des retraites de l’État, Cour des comptes
+- **Note** : * : chiffres arrêtés au 6 janvier 2022
 <!-- /tableau -->
 
 Source : Cour des comptes d’après données du SRE
@@ -665,10 +646,8 @@ Source : Cour des comptes d’après données du SRE
 <!-- p. 33 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 33 -->
 
-###### Tableau n° 10 : Entrées et sorties de pensions militaires en 2020 et 2021, en écart à la LFI 2021
-
 <!-- tableau id=p033-t207 pages=33 -->
-Tableau n° 10 :  Entrées et sorties de pensions militaires en 2020 et 2021, en écart à la LFI 2021
+- **Titre** : Tableau n° 10 :  Entrées et sorties de pensions militaires en 2020 et 2021, en écart à la LFI 2021
 
 |  |  |  | 2020 › LFI 2021 | 2020 | 2020 › Exécution |  | 2021 › LFI 2021 | 2021 › E | 2021 › xécution* |  | Ecart à la LFI 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,18 +656,16 @@ Tableau n° 10 :  Entrées et sorties de pensions militaires en 2020 et 2021, en
 | Sorties de pensions de droit direct |  |  | 9 300 |  | 9 900 |  | 8 900 |  | 9 400 |  | 1 100 |
 | Sorties de pensions de droit dérivé |  |  | 9800 |  | 9 800 |  | 9 600 |  | 9 800 |  | 200 |
 |  | Total, en entrées nettes | 1 600 |  | 500 |  | 1 500 |  | 800 |  | -1 800 |  |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État, Cour des comptes ; * : chiffres arrêtés au 6 janvier 2022
+- **Source** : DGFiP, Service des retraites de l’État, Cour des comptes ; * : chiffres arrêtés au 6 janvier 2022
+<!-- /tableau -->
 
 S’agissant du montant moyen des pensions en stock, le rythme d’augmentation de la pension moyenne des retraités civils a connu un léger ralentissement en 2021, avec une hausse de 0,6 % (contre 0,9 % en 2020 et 0,6 % en 2019). Le montant moyen des pensions des militaires a, de son côté, légèrement progressé (+0,2 %), après avoir stagné en 2020.
 
 #### B - Les dépenses du programme 742 – Ouvriers des établissements industriels de l’État
 
-###### Tableau n° 11 : Les dépenses du programme 742
-
 <!-- tableau id=p033-t554 pages=33 -->
-Tableau n° 11 : Les dépenses du programme 742
+- **Titre** : Tableau n° 11 : Les dépenses du programme 742
 
 |  | 2020 | 2021 | 2021 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -699,9 +676,9 @@ Tableau n° 11 : Les dépenses du programme 742
 | › Action 4 Gestion du régime | 8 | 6 | 7 | 0,9 |
 | › Action 5 RATOCEM | 54 | 57 | 53 | -3,4 |
 | Total des dépenses | 1 925 | 1 938 | 1 922 | -15,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget ; *Exécution 2021 provisoire : extraction Chorus au 6 janvier 2022.
+- **Source** : Cour des comptes – données direction du budget ; *Exécution 2021 provisoire : extraction Chorus au 6 janvier 2022.
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -758,10 +735,8 @@ S’agissant du reste des dépenses, on constate une sous-exécution de 0,2 M€
 
 #### C - Les dépenses du programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions
 
-###### Tableau n° 12 : Les dépenses du programme 743
-
 <!-- tableau id=p036-t250 pages=36 -->
-Tableau n° 12 : Les dépenses du programme 743
+- **Titre** : Tableau n° 12 : Les dépenses du programme 743
 
 | Les dépenses de la section 3 (M€) | 2020 › Exécution › 2020 | 2021 › Prévision › LFI 2021 | 2021 › Exécution › 2021 | 2021 › Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -773,9 +748,9 @@ Tableau n° 12 : Les dépenses du programme 743
 | Action 6 Pensions des sapeurs-pompiers et des anciens agents de la défense passive victimes d'accidents | 12 | 12 | 12 | -0,1 |
 | Action 7 Pensions de l'ORTF | 0 | 0 | 0 | 0,0 |
 | Total des dépenses | 1 657 | 1 544 | 1 538 | -5,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données direction du budget
+- **Source** : Cour des comptes - données direction du budget
+<!-- /tableau -->
 
 ##### 1 - La programmation des crédits du programme 743
 
@@ -811,10 +786,8 @@ Par rapport aux crédits disponibles, les crédits non consommés s’élèvent 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Crédits disponibles et crédits consommés en 2021 (CP, Md€)
-
 <!-- tableau id=p038-t203 pages=38 -->
-Tableau n° 13 :  Crédits disponibles et crédits consommés en 2021 (CP, Md€)
+- **Titre** : Tableau n° 13 :  Crédits disponibles et crédits consommés en 2021 (CP, Md€)
 
 | M€ | LFI 2021 | Reports 2020 sur 2021 | LFR 2021 | Crédits disponibles | Crédits consommés | Ecart à la LFI | Ecart aux crédits disponibles | Reports 2021 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,9 +795,9 @@ Tableau n° 13 :  Crédits disponibles et crédits consommés en 2021 (CP, Md€
 | P. 742 | 1 937,51 | 67,54 | 0,00 | 2 005,05 | 1 922,34 | -15,17 | -82,72 | 82,72 |
 | P. 743 | 1 543,51 | 75,88 | 0,00 | 1 619,40 | 1 538,18 | -5,33 | -81,22 | 81,22 |
 | Total | 60 224,60 | 1 376,51 | 0,00 | 61 601,11 | 60 393,62 | 169,01 | -1 207,49 | 1 207,49 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 S’agissant de l’obligation prévue par l’article 21 de la LOLF selon laquelle « En cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des recettes constatées, sauf pendant les trois mois suivant sa création », le CAS Pensions ne présente pas de risque à court terme. En cours d’année, le solde du compte a été systématiquement bénéficiaire.
 
@@ -904,10 +877,8 @@ Les pensions de la fonction publique d’État constituent des engagements au se
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Montant des engagements en fonction du taux d’actualisation retenu
-
 <!-- tableau id=p042-t208 pages=42 -->
-Tableau n° 14 : Montant des engagements en fonction du taux d’actualisation retenu
+- **Titre** : Tableau n° 14 : Montant des engagements en fonction du taux d’actualisation retenu
 
 | Md€ | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
@@ -915,9 +886,9 @@ Tableau n° 14 : Montant des engagements en fonction du taux d’actualisation r
 | Engagements de retraites de l’État | 2 768 | 2 052 | 1 662 | 1 510 |
 | - dont retraités | 1 310 | 1 085 | 946 | 887 |
 | - dont actifs | 1 458 | 967 | 717 | 623 |
-<!-- /tableau -->
 
-Source : Paragraphe 25.1.1.2 de l’annexe au Compte général de l’État (CGE) 2020
+- **Source** : Paragraphe 25.1.1.2 de l’annexe au Compte général de l’État (CGE) 2020
+<!-- /tableau -->
 
 La présentation des engagements de retraite relatifs aux fonctionnaires de l’État est complétée, dans le Jaune budgétaire sur les retraites, par un autre indicateur, le besoin de financement actualisé (BFA). Celui-ci permet d’appréhender les besoins de financement futurs inhérents au régime, compte tenu de la masse des prestations et des cotisations anticipées. Il s’agit de la somme actualisée des soldes futurs du régime des fonctionnaires civils et des militaires de l’État jusqu’à un horizon donné. L’évaluation dépend d’hypothèses sur la dynamique du régime (démographie, macroéconomie, taux de cotisations et de contributions, autres paramètres du régime). Le besoin de financement actualisé varie avec le taux d’intérêt utilisé dans le calcul d’actualisation, mais de manière moins marquée que les engagements actualisés.
 
@@ -937,18 +908,16 @@ Cette évaluation du besoin de financement actualisé pour les pensions civiles 
 
 Par ailleurs, le calcul fait pour le régime des ouvriers des établissements industriels de l’État fait apparaître un besoin de financement actualisé de 47 Md€ à l’horizon 2070, soit 33 % du total fonction publique et ouvriers d’État. Le niveau élevé du besoin de financement actualisé pour les pensions ouvriers d’État traduit notamment le faible ratio de cotisant par pensionné (voir supra) et l’importance de la subvention d’équilibre de l’État dans le financement de ces pensions (78 % en exécution 2021).
 
-###### Tableau n° 15 : Besoin de financement actualisé des pensions de la fonction publiques d’État et des pensions des ouvriers d’État
-
 <!-- tableau id=p044-t308 pages=44 -->
-Tableau n° 15 :  Besoin de financement actualisé des pensions de la fonction publiques d’État et des pensions des ouvriers d’État
+- **Titre** : Tableau n° 15 :  Besoin de financement actualisé des pensions de la fonction publiques d’État et des pensions des ouvriers d’État
 
 |  | Fonctionnaires civils et militaires de l’État › Fonctionnaires de La Poste | Fonctionnaires civils et militaires de l’État › Fonctionnaires hors La Poste | Ouvriers d’État | Total |
 | --- | --- | --- | --- | --- |
 | BFA en Md€ | 153,9 | -65,6 | 47 | 141,3 |
 | BFA en % du total | 109 % | -46 % | 33 % | 100 % |
-<!-- /tableau -->
 
-Source : données du Jaune budgétaire annexé au PLF 2022, calculs Cour des comptes
+- **Source** : données du Jaune budgétaire annexé au PLF 2022, calculs Cour des comptes
+<!-- /tableau -->
 
 Tout en fournissant des éléments utiles pour apprécier la dynamique du compte à très long terme, la présentation des besoins de financement des pensions civiles et militaires de l’État et des pensions des ouvriers d’État figurant dans le Jaune budgétaire annexé au PLF pourrait être utilement complétée en détaillant les trajectoires de dépenses et de solde cumulé d’une part, et en fournissant une vision consolidée pour cet indicateur à l’échelle du CAS Pensions dans son ensemble.
 
@@ -993,18 +962,16 @@ En revanche, comme prévu, le coût global de gestion (prenant en compte le coû
 
 Ce transfert avait été recommandé par la Cour dans son rapport public annuel de février 2012. Elle rappelait que la logique de la réforme de la gestion des pensions, décidée dans le cadre de la révision générale des politiques publiques en décembre 200719, exigeait que les tâches des services de pensions ministériels soient intégralement transférées au service des retraites de l’État.
 
-###### Tableau n° 16 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
-
 <!-- tableau id=p047-t532 pages=47 -->
-Tableau n° 16 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
+- **Titre** : Tableau n° 16 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
 
 | En € | 2018 | 2019 | 2020 | 2021 Prévision PAP 2021 | 2021 Prévision actualisée (PAP 2022) | 2022 Prévision PAP 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite | 17,30 | 18,01 | 18,54 | 18,55 | 19,11 | 18,90 |
 | Coût de gestion global (y compris les coûts des ministères employeurs) d’un ressortissant du régime des pensions civiles et militaires de retraite | 26,88 | 25,62 | 23,00 | 19,58 | 19,90 | 19,70 |
-<!-- /tableau -->
 
-Source : direction du budget et service des retraites de l’État, PAP 2022, Cour des comptes
+- **Source** : direction du budget et service des retraites de l’État, PAP 2022, Cour des comptes
+<!-- /tableau -->
 
 [^19]: 19 Le Conseil de modernisation des politiques publiques du 12 décembre 2007 avait décidé que la suppression progressive des services ministériels devait intervenir en 2010-2011.
 
@@ -1043,18 +1010,16 @@ Le deuxième indicateur du programme 741 mesurant l’efficience de la gestion, 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 17 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
-
 <!-- tableau id=p050-t203 pages=50 -->
-Tableau n° 17 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
+- **Titre** : Tableau n° 17 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
 
 | En € | 2018 | 2019 | 2020 | 2021 Prévision PAP 2021 | 2021 Prévision actualisée (PAP 2022) | 2022 Prévision PAP 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés | 0,14 | 0,14 | 0,147 | 0,140 | 0,151 | 0,147 |
 | Coût de gestion global (y compris les coûts des ministères employeurs) des pensions civiles et militaires de retraite pour 100 € de pensions versés | 0,22 | 0,20 | 0,180 | 0,150 | 0,157 | 0,153 |
-<!-- /tableau -->
 
-Source : direction du budget et service des retraites de l’État, PAP 2022, Cour des comptes
+- **Source** : direction du budget et service des retraites de l’État, PAP 2022, Cour des comptes
+<!-- /tableau -->
 
 La lecture de cet indicateur montre une diminution tendancielle sur les dernières années du coût global de gestion des pensions de retraite civiles et militaires, comprenant les coûts engagés par les ministères employeurs. La prévision actualisée pour 2021 du coût de gestion global des PCMR pour 100 € de pensions versés est en amélioration par rapport au résultat 2020, en cohérence avec les avancées de la réforme. Cette baisse est le résultat du transfert vers le SRE des tâches de liquidation des pensions (Cf. supra). Ce transfert a dans le même temps ralenti la baisse du premier sous-indicateur en raison de l’augmentation de la charge liée à la reprise par le SRE de la relation usagers. Le coût global étant le sous-indicateur le plus pertinent en termes de dépenses publiques du point de vue du contribuable, il conviendra de vérifier que cette baisse se poursuit dans les années à venir tout en contrôlant cette variable à l’aide du premier sous-indicateur.
 
@@ -1067,19 +1032,17 @@ Le troisième indicateur rapporte, à la dépense prévue, l’écart en valeur 
 
 Comme en 2020, les prévisions de dépenses en LFI ont été moins bien évaluées en 2021 qu’avant-crise. Au regard des indicateurs, la fiabilité des prévisions semblait s’améliorer entre 2018 et 2019, à l’exception du dernier indicateur (écart hors effet de revalorisation et des changements de comportement de départ). La détérioration en 2020 et 2021 provient essentiellement de la crise, du fait de la surmortalité observée et des changements temporaires de comportement de départ. Néanmoins, les dernières prévisions se situent dans la cible à atteindre.
 
-###### Tableau n° 18 : Écarts entre la prévision de dépense et l’exécution des dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité :
-
 <!-- tableau id=p051-t327 pages=51 -->
-Tableau n° 18 : Écarts entre la prévision de dépense et l’exécution des dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité :
+- **Titre** : Tableau n° 18 : Écarts entre la prévision de dépense et l’exécution des dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité :
 
 | En % | 2018 | 2019 | 2020 | 2021 Prévision PAP 2021 | 2021 Prévision actualisée (PAP 2022) | 2022 Prévision PAP 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | écart total | 0,03 | 0,01 | 0,18 | 0,80 | 0,14 | 0,80 |
 | écart, hors effets de revalorisation | 0,04 | 0,01 | 0,14 | 0,80 | 0,14 | 0,80 |
 | écart, hors effets de revalorisation et des changements de comportement de départ | 0,01 | 0,02 | 0,14 | 0,30 | 0,24 | 0,30 |
-<!-- /tableau -->
 
-Source : direction du budget et service des retraites de l’État, PAP 2022, Cour des comptes
+- **Source** : direction du budget et service des retraites de l’État, PAP 2022, Cour des comptes
+<!-- /tableau -->
 
 #### B - Les indicateurs du programme 742 : une augmentation du coût unitaire de contrôle des liquidations par rapport à avant-crise
 
@@ -1103,10 +1066,8 @@ En conséquence, le coût unitaire de contrôle des liquidations est bien supér
 <!-- p. 53 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 53 -->
 
-###### Tableau n° 19 : Indicateurs 1 et 2 du programme 742
-
 <!-- tableau id=p053-t192 pages=53 -->
-Tableau n° 19 : Indicateurs 1 et 2 du programme 742
+- **Titre** : Tableau n° 19 : Indicateurs 1 et 2 du programme 742
 
 |  | Unité | Réalisé | 2019 › Réalisé | Réalisé | 2020 › Réalisé |  | 2021 › Prévision › PAP 2021 |  | 2021 › Prévision actualisée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,9 +1077,9 @@ Tableau n° 19 : Indicateurs 1 et 2 du programme 742
 | FSPOEIE : rémunérations de la Caisse des dépôts et consignations au titre de sa gestion | M€ | 6,1 |  | 6,1 |  | 6,1 |  | 6 |  |
 | Masse des prestations servies | M€ | 1 858 |  | 1 862 |  | 1 873 |  |  | 1 861 |
 | Coût de gestion pour 100 euros de prestations services | € | 0,33 |  | 0,327 |  | 0,326 |  | 0,323 |  |
-<!-- /tableau -->
 
-Source : Cour des Comptes et données de la direction du budget
+- **Source** : Cour des Comptes et données de la direction du budget
+<!-- /tableau -->
 
 La dépense de gestion pour 100 € de pension (ratio) est un peu inférieure à la prévision initiale sous l’effet de la baisse des frais de gestion et des prestations servies. Le ratio diminue, en raison d’un plan de réduction des coûts mis en place par la CDC, ce qui a permis de réduire les frais de gestion dès 2019.
 
@@ -1135,17 +1096,15 @@ des cinq régimes de retraites publics). Cette coopération a été initiée ave
 
 Le second objectif du programme 742 vise à optimiser le taux de recouvrement et il est assorti d’un indicateur mesurant le taux de récupération des indus et des trop-versés. Ce taux s’établit en 2021 à 98,8 %, en nette augmentation par rapport à l’année précédente (94,6 %), et au-dessus des taux de 2019 (89 %) et 2018 (98 %).
 
-###### Tableau n° 20 : Taux de récupération des indus et trop-versés
-
 <!-- tableau id=p054-t355 pages=54 -->
-Tableau n° 20 : Taux de récupération des indus et trop-versés
+- **Titre** : Tableau n° 20 : Taux de récupération des indus et trop-versés
 
 |  | Unité | Réalisé | 2019 › Réalisé | Réalisé | 2020 › Réalisé | 2021 › Prévision › PAP 2021 | 2021 › Prévision › actualisée |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FSPOEIE : taux de récupération des indus et trop-versés | % |  | 89 |  | 94,6 | 90 | 98,8 |
-<!-- /tableau -->
 
-Source : Cour des Comptes et données de la direction du budget
+- **Source** : Cour des Comptes et données de la direction du budget
+<!-- /tableau -->
 
 L’amélioration du taux de recouvrement par rapport à 2020 doit être lue avec précaution : d’une part, les montants recouvrés sont moins importants et le nombre de dossiers mis en recouvrement est aussi plus petit. Au total, en 2021, 11 créances ont été abandonnées ou remisés pour un montant de 3 892,14 € pour des motifs dus à : l’insolvabilité des débiteurs (3), des difficultés liées à des successions, héritiers non identifiés ou non localisés, renonciations (1) et des considérations de maîtrise des coûts au regard du montant de créance (7).
 
@@ -1158,19 +1117,17 @@ Le troisième objectif du programme 742 consiste à optimiser la prévision de d
 <!-- p. 55 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 55 -->
 
-###### Tableau n° 21 : Écart entre la prévision et l’exécution des dépenses, programme 742
-
 <!-- tableau id=p055-t214 pages=55 -->
-Tableau n° 21 : Écart entre la prévision et l’exécution des dépenses, programme 742
+- **Titre** : Tableau n° 21 : Écart entre la prévision et l’exécution des dépenses, programme 742
 
 |  | Unité | Réalisé | 2019 › Réalisé | Réalisé | 2020 › Réalisé | 2021 › Prévision › PAP 2021 | 2021 › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de pensions des ouvriers des établissements industriels de l’État : écart entre la prévision et l’exécution | % |  | -0,64 | < = 1 |  | < = 1 | < = 1 |
 | Prestations servies PAP N | M€ |  | 1870 |  | 1873 | 1 873 | 1 861 |
 | Prestations servies RAP N | M€ |  | 1859 | Sans objet |  | Sans objet | Sans objet |
-<!-- /tableau -->
 
-Source : Cour des Comptes et données de la direction du budget
+- **Source** : Cour des Comptes et données de la direction du budget
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
@@ -1192,10 +1149,8 @@ Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien
 
 58 COUR DES COMPTES
 
-### Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p058-t216 pages=58 -->
-Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

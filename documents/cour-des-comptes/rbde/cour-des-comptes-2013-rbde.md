@@ -28,7 +28,6 @@ LE BUDGET BUDGET BUDGET BUDGET DE L’ÉTAT DE L’ÉTAT DE L’ÉTAT DE L’ÉT
 # RESULTATS ET GESTION
 
 <!-- p. 3 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Sommaire
 
@@ -54,7 +53,6 @@ LE BUDGET BUDGET BUDGET BUDGET DE L’ÉTAT DE L’ÉTAT DE L’ÉTAT DE L’ÉT
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### CHAPITRE 2 - L’IMPACT DES DÉPENSES FISCALES SUR LES
 
@@ -78,7 +76,6 @@ LE BUDGET BUDGET BUDGET BUDGET DE L’ÉTAT DE L’ÉTAT DE L’ÉTAT DE L’ÉT
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### QUATRIÈME PARTIE - L’APPRÉCIATION D’ENSEMBLE DE LA
 
@@ -103,7 +100,6 @@ LE BUDGET BUDGET BUDGET BUDGET DE L’ÉTAT DE L’ÉTAT DE L’ÉTAT DE L’ÉT
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Le rapport de la Cour des comptes sur les résultats
 
@@ -133,7 +129,6 @@ L’indépendance institutionnelle des juridictions financières et statutaire d
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La contradiction implique que toutes les constatations et
 
@@ -156,7 +151,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 Le rapport de la Cour des comptes sur les résultats et la gestion budgétaire de l’État, ainsi que les analyses par mission et par programme de l’exécution du budget de l’État, sont accessibles en ligne sur le site Internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Le rapport est également diffusé par La documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Délibéré
 
@@ -174,7 +168,6 @@ Ont été entendus :
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 - en ses conclusions, sans avoir pris part au délibéré, M. Johanet, Procureur général, accompagné de M. Lefort, avocat général.
 
@@ -183,7 +176,6 @@ M. Filippini, secrétaire général, assurait le secrétariat de la chambre du c
 Fait à la Cour, le 20 mai 2014.
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 DELIBERÉ 11
 
@@ -196,7 +188,6 @@ Le contre-rapporteur était M. Charpy, conseiller maître.
 Le projet de rapport a été examiné et approuvé, le 13 mai 2014, par le comité du rapport public et des programmes de la Cour des comptes, composé de MM. Migaud, Premier président, Mme Froment-Meurice, MM. Durrleman, Levy, Lefas, Briet et Mme Ratte, M. Vachia, M. Paul, rapporteur général du comité, présidents de chambre, et M. Johanet, procureur général, entendu en ses avis.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Le présent rapport sur les résultats et la gestion du budget de l’État repose notamment sur 61 analyses par mission et par programme de l’exécution des crédits et de deux analyses de l’exécution des recettes, fiscales et non fiscales.
 
@@ -209,7 +200,6 @@ Le présent rapport sur les résultats et la gestion du budget de l’État repo
 #### www.ccomptes.fr
 
 <!-- p. 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Introduction
 
@@ -235,7 +225,6 @@ Ce dérapage par rapport à la LFI est plus important que celui constaté lors d
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 <!-- tableau id=p016-t144 pages=16 -->
 |  |
@@ -277,7 +266,6 @@ Le décret du 13 mai 2013 a prévu l’ouverture et l’annulation de 0,78 M€ 
 [^1]: 1 La LFR du 14 mars 2012 avait notamment prévu le financement des dotations au Mécanisme européen de stabilité ; la LFR du 16 août 2012 avait introduit de nouvelles mesures fiscales ; la LFR du 29 décembre 2012 avait notamment prévu les crédits nécessaires à la recapitalisation de DEXIA.
 
 <!-- p. 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 INTRODUCTION 17
 
@@ -301,7 +289,6 @@ La deuxième partie analyse les recettes, fiscales et non fiscales, ainsi que l�
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La troisième partie décrit l’évolution des dépenses de l’État en 2013 : la tenue des normes de dépenses comme la régulation budgétaire sont examinées, ainsi que les grandes composantes de la dépense de l’État, en particulier la masse salariale, les dépenses d’intervention et le financement des opérateurs de l’État, sous l’angle de leur contribution à la maîtrise de la dépense.
 
@@ -312,7 +299,6 @@ Ces développements débouchent sur 11 recommandations formulées tout au long d
 La Cour présente également un suivi des recommandations qu’elle avait formulées, dans le RRGB, au titre des gestions 2011 et 2012 ainsi qu’un bilan de la mise en œuvre des recommandations émises dans les 61 notes d’analyse de l’exécution budgétaire par mission et les deux notes d’analyse relatives aux recettes, fiscales et non fiscales.
 
 <!-- p. 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # PREMIÈRE PARTIE
 
@@ -321,7 +307,6 @@ La Cour présente également un suivi des recommandations qu’elle avait formul
 La première partie de ce rapport analyse les résultats de l’année 2013, en présentant l’évolution du déficit (chapitre 1), la trésorerie et la dette de l’État (chapitre 2) et enfin, l’impact sur le budget de l’État d’autres entités publiques (chapitre 3).
 
 <!-- p. 21 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 1
 
@@ -341,14 +326,11 @@ Le déficit du budget de l’État s’établit à 74,87 Md€, soit une réduct
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Comparaison des variations du solde du budget de l’État des
 
-###### exercices 2012 et 2013 (en Md€)
-
 <!-- tableau id=p022-t206 pages=22 -->
-exercices 2012 et 2013 (en Md€)
+- **Titre** : exercices 2012 et 2013 (en Md€)
 
 | En exécution | 2011 | 2012 | 2012-2011 | 2013 | 2013-12 |
 | --- | --- | --- | --- | --- | --- |
@@ -365,9 +347,9 @@ exercices 2012 et 2013 (en Md€)
 | Solde hors comptes spéciaux | -90,10 | -88,16 | \+1,94 | -75,43 | \+12,73 |
 | Solde des comptes spéciaux | -0,63 | 1,01 | \+1,64 | 0,56 | -0,45 |
 | Solde (hors budgets annexes) | -90,72 | -87,15 | \+3,57 | -74,87 | \+12,28 |
-<!-- /tableau -->
 
-Source : Cour des comptes – au 16 mai 2014.
+- **Source** : Cour des comptes – au 16 mai 2014.
+<!-- /tableau -->
 
 La réduction du déficit, supérieure à celle de 2012 (3,57 Md€), est comparable à celle de 2011 (14 Md€ entre 2011 et 2010). Elle résulte :
 
@@ -378,7 +360,6 @@ La réduction du déficit, supérieure à celle de 2012 (3,57 Md€), est compar
 Alors qu’en 2011 et en 2012, la réduction du déficit budgétaire reposait sur une hausse des recettes fiscales supérieure à celle des dépenses, elle résulte en 2013 à la fois d’une hausse des recettes fiscales et d’une stabilisation des dépenses du budget général.
 
 <!-- p. 23 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013 23
 
@@ -404,7 +385,6 @@ Lors du débat d’orientation budgétaire, les risques supplémentaires de moin
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Enfin, le projet de loi de finances pour 2014, déposé à l’Assemblée nationale le 25 septembre 2013, a ajusté les prévisions de recettes fiscales nettes, pour lesquelles une baisse de 10,7 Md€ était attendue (soit une dégradation de 2,7 Md€ par rapport aux prévisions du programme de stabilité), le déficit budgétaire prévisionnel en découlant étant de 71,9 Md€.
 
@@ -414,10 +394,8 @@ L’unique loi de finances rectificative (LFR) de 2013, promulguée le 29 décem
 
 S’agissant des recettes, la LFR a ajusté à la baisse les prévisions de recettes fiscales nettes (287,8 Md€, en recul de 11,1 Md€ par rapport aux prévisions présentées dans la de loi de finances initiale)4 et celles des recettes non fiscales (13,9 Md€ au lieu de 14,2 Md€ en LFI).
 
-###### Ouvertures et annulations du schéma de fin de gestion
-
 <!-- tableau id=p024-t434 pages=24 -->
-Ouvertures et annulations du schéma de fin de gestion
+- **Titre** : Ouvertures et annulations du schéma de fin de gestion
 
 | AE en M€ | Ouvertures › Décret d'avance | Ouvertures › LFR | Ouvertures › Total | Annulations › Décret d'avance | Annulations › LFR | Annulations › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -428,13 +406,12 @@ Ouvertures et annulations du schéma de fin de gestion
 | Total | 1 128 | 1 750 | 2 878 | -1 128 | -13 913 | -15 041 |
 | Total hors R et D * | 1 128 | 790 | 1 918 | -1 128 | -4 737 | -5 865 |
 
-* Remboursements et dégrèvements Source : Cour des comptes
+- **Note** : * Remboursements et dégrèvements Source : Cour des comptes
 <!-- /tableau -->
 
 S’agissant des dépenses, le schéma de fin de gestion, constitué d’une loi de finances rectificative et d’un décret d’avance, a assuré le respect de l’objectif de stabilisation des dépenses. Il portait sur les ouvertures de crédits ne pouvant être couvertes par auto-assurance5 4 La principale correction concernait l’impôt sur le revenu, dont la prévision était revue à la baisse de 0,5 Md€ et se situait à 3,1 Md€ en dessous de la prévision initiale. 5 Selon le principe d’auto-assurance, tel qu’il est défini dans le rapport annexé à la loi de programmation des finances publiques, les aléas ou les priorités nouvelles affectant
 
 <!-- p. 25 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013 25
 
@@ -456,14 +433,11 @@ les dépenses d’une mission doivent être gérés dans la limite du plafond de
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Formation du solde budgétaire de la loi de finances initiale à
 
-###### l’exécution (en M€)
-
 <!-- tableau id=p026-t204 pages=26 -->
-l’exécution (en M€)
+- **Titre** : l’exécution (en M€)
 
 |  | LFI | LFR | Exécution | Écart Exécution-LFI | Écart Exécution-LFR |
 | --- | --- | --- | --- | --- | --- |
@@ -488,12 +462,11 @@ l’exécution (en M€)
 | Soldes comptes d'opérations monétaires | 73 | 73 | 49 | -24 | -24 |
 | Solde comptes spéciaux | 307 | -35 | 561 | 254 | 596 |
 | Solde général | -62 310 | -72 140 | -74 868 | -12 558 | -2 728 |
+
+- **Source** : Cour des comptes - au 16 mai 2014.
 <!-- /tableau -->
 
-Source : Cour des comptes - au 16 mai 2014.
-
 <!-- p. 27 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013 27
 
@@ -507,10 +480,8 @@ La décomposition de l’écart entre le solde budgétaire prévu en LFI et le s
 
 ###### Décomposition de l’écart entre le solde prévu en loi de finances
 
-###### initiale et le solde exécuté (en M€)
-
 <!-- tableau id=p027-t390 pages=27 -->
-initiale et le solde exécuté (en M€)
+- **Titre** : initiale et le solde exécuté (en M€)
 
 |  |  |
 | --- | --- |
@@ -526,15 +497,14 @@ initiale et le solde exécuté (en M€)
 | dont comptes d'opérations monétaires | -24 |
 | Détérioration des soldes des budgets annexes | -7 |
 | Solde exécuté | -74 868 |
-<!-- /tableau -->
 
-Source: Cour des comptes - au 16 mai 2014
+- **Source** : Cour des comptes - au 16 mai 2014
+<!-- /tableau -->
 
 [^7]: 7 La LFR de fin 2013 a ouvert 2,1 Md€ sur le programme 731 Opérations en capital et annulé 4 Md€ sur le programme 732 Désendettement de l’État. 8 La reprise de la dette de l’EPFR de 4,48 Md€ sans transiter par le budget de l’État y a aidé. 9 Le CAS Pensions aurait pu dégager un solde supérieur si le taux de contribution de l’État n’avait fait l’objet d’un abaissement de 30 points pour le dernier mois de l’année, par décret du 25 novembre 2013. Le solde excédentaire du compte a donc été réduit de -0,9 Md€, sans impact sur le solde budgétaire de l’État car les dépenses du budget général ont été réduites à due concurrence (infra).
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Les moindres recettes nettes du budget général, au premier rang desquelles les moindres recettes fiscales pour 14,6 Md€, ont creusé l’écart d’exécution du solde, écart qui a néanmoins été réduit par la sous-exécution à hauteur de 3,99 Md€ des dépenses nettes du budget général.
 
@@ -559,7 +529,6 @@ En outre, le solde de l’État en comptabilité nationale présente le résulta
 Pour le résultat en trésorerie, le tableau de financement, pour lequel la présentation recommandée par la Cour a été retenue dans le PLF pour 2014, fournit une lecture directe du déficit budgétaire tout en faisant apparaître le besoin de financement de l’État (infra, chapitre sur la trésorerie et la dette).
 
 <!-- p. 29 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013 29
 
@@ -571,10 +540,8 @@ Le résultat en comptabilité générale pour l’exercice 2013, établi en droi
 
 ###### Passage du solde d’exécution des lois de finances au solde des
 
-###### opérations de l’exercice
-
 <!-- tableau id=p029-t355 pages=29 -->
-opérations de l’exercice
+- **Titre** : opérations de l’exercice
 
 | En Md€ | 2013 |
 | --- | --- |
@@ -594,13 +561,12 @@ opérations de l’exercice
 | dont reprise de la dette de l’EPFR | -4,5 |
 | Autres éléments non ventilés | -3,5 |
 | Solde des opérations de l’exercice (résultat en comptabilité générale) | -59,6 |
-<!-- /tableau -->
 
-Sources : Cour des comptes et Compte général de l’État 2013
+- **Source** : Cour des comptes et Compte général de l’État 2013
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 De nombreux mouvements affectent de manière diffuse les variations du résultat net en comptabilité générale et donc les éléments expliquant les écarts avec le solde budgétaire. Les plus significatifs sur l’exercice sont les suivants :
 
@@ -617,7 +583,6 @@ Le recensement des provisions pour risques et charges, au passif du bilan de l�
 Les engagements hors bilan que l’État a contractés complètent l’analyse de la soutenabilité de sa dette financière. Leur montant agrégé, publié dans le compte général de l’État en 2013, s’élève à 2 838 Md€, dont 1 460 Md€ pour les engagements de retraite.
 
 <!-- p. 31 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNÉE 2013                                                                                     31
 
@@ -641,7 +606,6 @@ La loi organique du 17 décembre 2012 relative à la programmation et à la gouv
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Préparée avant l’entrée en vigueur de la loi organique, la LFI pour 2013 ne contenait pas d’article liminaire. En revanche, la loi de règlement de 2012 du 5 août 2013 comportait cet article liminaire, tout comme le projet de loi de finances initiale pour 2014 et le projet de loi de finances rectificative de 2013.
 
@@ -658,7 +622,6 @@ L’exposé général des motifs de la loi de règlement de 2012 rappelle égale
 [^10]: 10 « La loi de règlement comprend un article liminaire présentant un tableau de synthèse retraçant le solde structurel et le solde effectif de l'ensemble des administrations publiques résultant de l'exécution de l'année à laquelle elle se rapporte. Le cas échéant, l'écart aux soldes prévus par la loi de finances de l'année et par la loi de programmation des finances publiques est indiqué. Il est également indiqué, dans l'exposé des motifs du projet de loi de règlement, si les hypothèses ayant permis le calcul du solde structurel sont les mêmes que celles ayant permis de le calculer pour cette même année dans le cadre de la loi de finances de l'année et dans le cadre de la loi de programmation des finances publiques ».
 
 <!-- p. 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNÉE 2013                                                                                     33
 
@@ -686,7 +649,6 @@ Les recettes nettes, fiscales et non fiscales, accusent un déficit d’exécuti
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 <!-- tableau id=p034-t234 pages=34 -->
 | En Md€ | LFI 2013 | Révision programm e de stabilité | LFR 2013 | Exéc. 2013 | Écart / LFI 2013 | Rappel exéc.2012 |
@@ -697,27 +659,26 @@ Les recettes nettes, fiscales et non fiscales, accusent un déficit d’exécuti
 | › TICPE | 13,7 | 13,3 | 13,6 | 13,8 | 0,1 | 13,5 |
 | › TVA | 141,2 | 136,7 | 135,6 | 136,3 | -4,9 | 132,2 |
 | › Autres recettes fiscales | 21,2 | 18,1 | 19,7 | 19,9 | 1,6 | 22,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de la situation mensuelle des recettes au 31 décembre 2013 (DGFIP)
+- **Source** : Cour des comptes à partir de la situation mensuelle des recettes au 31 décembre 2013 (DGFIP)
+<!-- /tableau -->
 
 L’évolution spontanée (à législation constante) des recettes fiscales a été négative (-1,7 %) alors qu’elle était attendue en hausse (2,6 %), expliquant l’essentiel (11,6 Md€) de la perte de recettes par rapport à la prévision initiale. L’exécution 2012, inférieure de 1,9 Md€ à la prévision retenue dans la LFI 2013, contribue dans une moindre mesure à la moins-value globale. Les différentes mesures, notamment celles votées la loi de finances initiale pour 2013 (15,8 Md€) ont eu un rendement légèrement inférieur à la prévision (-1,1 Md€), mais ce résultat tient en partie à des recettes exceptionnelles (2,2 Md€ au titre d’un redressement à l’impôt sur les sociétés).
 
 <!-- tableau id=p034-t540 pages=34 -->
--les recettes non fiscales nettes, en baisse également, ont subi l’impact de l’encaissement de moindres dividendes :
+- **Titre** : -les recettes non fiscales nettes, en baisse également, ont subi l’impact de l’encaissement de moindres dividendes :
 
 | En Md€ | LFI 2013 | LFR 2013 | Exécution 2013 | Écart / LFI 2013 | Rappel exéc.2012 |
 | --- | --- | --- | --- | --- | --- |
 | Recettes non fiscales | 14,2 | 13,9 | 13,7 | -0,5 | 14,1 |
 | dont recettes assimilées dividendes et | 7,0 | 6,4 | 6,3 | -0,7 | 4,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de la situation mensuelle des recettes au 31 décembre 2013 (DGFIP)
+- **Source** : Cour des comptes à partir de la situation mensuelle des recettes au 31 décembre 2013 (DGFIP)
+<!-- /tableau -->
 
 [^11]: 11 Les dépenses au titre des contentieux sont rattachées à la mission Remboursements et dégrèvements. Les recettes fiscales nettes étant calculées en déduisant les remboursements et dégrèvements des recettes fiscales brutes, les dépenses de contentieux diminuent les recettes fiscales nettes. En 2013, les dépenses de contentieux ont été très inférieures à ce qui était prévu en LFI, et ont donc très peu pesé sur les recettes fiscales nettes.
 
 <!-- p. 35 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNÉE 2013                                                                                     35
 
@@ -735,7 +696,6 @@ Dans son référé du 16 décembre 2013, la Cour avait souligné les difficulté
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### B - Des dépenses contenues
 
@@ -760,7 +720,6 @@ La loi de programmation des finances publiques pour 2012-2017 fixe un double obj
 En raison de conditions de financement très favorables, la charge de la dette a diminué de 1,41 Md€, passant de 46,30 Md€ en 2012 à 44,89 Md€ en 2013.
 
 <!-- p. 37 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNÉE 2013                                                                                     37
 
@@ -770,10 +729,8 @@ Enfin, les dépenses qualifiées d’« exceptionnelles » par le ministère du 
 
 ###### Décomposition des écarts de dépenses du budget général
 
-###### à l’exécution 2012 et à la LFI 2013
-
 <!-- tableau id=p037-t324 pages=37 -->
-à l’exécution 2012 et à la LFI 2013
+- **Titre** : à l’exécution 2012 et à la LFI 2013
 
 | En Md€ | Variation 2012 / 2013 | Variation LFI / exec. 2013 |
 | --- | --- | --- |
@@ -783,9 +740,9 @@ Enfin, les dépenses qualifiées d’« exceptionnelles » par le ministère du 
 | Variation des "dépenses exceptionnelles" du BG, comptées "hors normes" | -0,97 | 0,00 |
 | Variation des fonds de concours | 0,05 | 0,20 |
 | Total variation | -0,89 | -3,99 |
-<!-- /tableau -->
 
-Source: Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 3 - Une gestion infra-annuelle efficace
 
@@ -795,14 +752,12 @@ Comme les années précédentes, la réserve de précaution a été le principal
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Au total, les annulations effectuées au sein de la réserve se sont élevées à 3,15 Md€. Ce chiffre paraît important si on le compare aux annulations des exercices précédents qui s’étaient élevées à 1,21 Md€ en 2011 et à 2,74 Md€ en 2012. Des annulations d’une telle ampleur posent la question de la soutenabilité à terme de telles mesures et, de manière corrélative, celle de la mise en œuvre de mesures structurelles d’économies14.
 
 14 Le rapport sur la situation et les perspectives des finances publiques, qui sera remis au Parlement en juin 2014, proposera des pistes d’économies structurelles.
 
 <!-- p. 39 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 2
 
@@ -822,12 +777,9 @@ La lisibilité du tableau de financement s’en trouve renforcée.
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
-
-###### Tableau de financement en exécution pour 2013 (en Md€)
 
 <!-- tableau id=p040-t192 pages=40 -->
-Tableau de financement en exécution pour 2013 (en Md€)
+- **Titre** : Tableau de financement en exécution pour 2013 (en Md€)
 
 | Besoin de financement (Md€) | Exécution 2011 | Exécution 2012 | LFI 2013 | LFR du 29 déc. 2013 | Exécution 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -845,9 +797,9 @@ Tableau de financement en exécution pour 2013 (en Md€)
 | Variation du compte unique du Trésor | -3,9 | -2,0 | -2,5 | 2,0 | 7,9 |
 | Autres ressources de trésorerie | 6,1 | 12,8 | 3,9 | 7,3 | 7,7 |
 | Total | 188,6 | 188,6 | 171,8 | 184,9 | 186,3 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 ### A - Un déficit et une charge d’amortissement supérieurs
 
@@ -864,7 +816,6 @@ Par rapport à la loi de finances initiale, le besoin de financement s’est acc
 Les remboursements des emprunts d’État à moyen et long terme se sont élevés in fine à 106,7 Md€, compte tenu des rachats anticipés réalisés
 
 <!-- p. 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      41 en toute fin d’année 2012 et d’une moindre revalorisation du capital des emprunts remboursables en 2013 du fait du ralentissement de l’inflation.
 
@@ -882,7 +833,6 @@ En 2013, l’encaissement de primes à l’émission de titres à moyen et long 
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 recul inattendu des dépôts de certains correspondants du Trésor et de couvrir le besoin supplémentaire de trésorerie, né en cours d’exercice, sans avoir à relever le programme d’émissions à moyen long terme.
 
@@ -901,7 +851,6 @@ Les Banques centrales africaines ont également réduit sensiblement la part non
 Au 31 décembre 2013, le solde du compte du Trésor s’établit à 23,7 Md€, en baisse de 7,9 Md€ par rapport au niveau de fin 2012.
 
 <!-- p. 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      43
 
@@ -921,7 +870,6 @@ En conséquence, la part de la dette de court terme dans l’ensemble de la dett
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## II - Une croissance de la dette qui ne ralentit pas
 
@@ -933,10 +881,8 @@ L’encours de la dette négociable de l’État19 est passé de 1 386 Md€ à 
 
 La progression de la dette négociable à plus d’un an a été de 62,1 Md€ (168,8 Md€ d’émissions nettes des rachats diminuées de 106,7 Md€ d’amortissements d’emprunts de l’État). Le plafond fixé par le Parlement à 62,1 Md€ en loi de finances initiale, et confirmé en loi de finances rectificative, a par conséquent été respecté.
 
-###### Composition de dette négociable de l’État (Md€)
-
 <!-- tableau id=p044-t400 pages=44 -->
-Composition de dette négociable de l’État (Md€)
+- **Titre** : Composition de dette négociable de l’État (Md€)
 
 |  | Fin 2012 | Fin 2013 | Évolution |
 | --- | --- | --- | --- |
@@ -949,16 +895,15 @@ Composition de dette négociable de l’État (Md€)
 | sur l’inflation de la zone euro | 89,6 | 102,5 | 12,9 |
 | Part des BTF | 12,0 % | 11,9 % | -0,1 pt |
 | Part des emprunts indexés | 12,5 % | 11,9 % | -0,6 pt |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 La part de la dette de l’État détenue par des investisseurs non-résidents a légèrement augmenté courant 2013. D’après les statistiques de la balance des paiements de la Banque de France, celle-ci serait passée de 62,2 % à la fin de 2012 à 64,5 % au troisième trimestre de 2013. Ce mouvement compense en partie la baisse enregistrée en 2011 et 2012, après le pic de 2010 qui résultait de deux facteurs principaux :
 
 - un effet de composition lié à la baisse de la part des BTF qui sont très majoritairement détenus par des investisseurs non-résidents ; 19 La dette de l’État est principalement constituée de titres négociables, les titres non négociables, dont l’encours diminue à mesure de leur arrivée à échéance, ne représentant plus que 0,2 Md€.
 
 <!-- p. 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      45
 
@@ -982,7 +927,6 @@ Les opérations conduites en 2013 présentent toutefois une particularité : le 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### C - Une charge budgétaire provisoirement contenue
 
@@ -997,7 +941,6 @@ Le solde des opérations de trésorerie a continué de se dégrader : -909 M€ 
 L’environnement financier en 2013 a été historiquement favorable avec des taux d’intérêt très faibles et une baisse prononcée de l’inflation. Cette situation est susceptible de ne pas se reproduire en 2014. La loi de finances initiale votée en décembre 2013 prévoit une augmentation de la charge de la dette de 1,8 Md€ par rapport à l’exécution 2013, à 46,7 Md€. Cette prévision s’appuyait sur un scénario de normalisation des taux d’intérêt, induite par la poursuite du resserrement de la politique monétaire américaine et la reprise de la croissance européenne, et d’une reprise de l’inflation. La remontée des taux pourrait toutefois être sensiblement moins rapide que prévu.
 
 <!-- p. 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      47
 
@@ -1049,7 +992,6 @@ Des programmes intitulés « Désendettement » figurent dans quatre comptes d�
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Les crédits inscrits sur ces programmes budgétaires ne peuvent avoir d’impact sur la dette de l’État que dans la mesure où, toutes choses égales par ailleurs, ils contribuent à réduire le déficit budgétaire, grâce à un solde d’exécution du CAS excédentaire.
 
@@ -1064,7 +1006,6 @@ Cela résulte principalement des exemptions prévues pour la cession des biens d
 [^20]: 20 Environ 47 % des recettes d’amendes du CAS sont inscrites au programme 755 Désendettement, créé en 2011, et reversées au budget général en fin d’année, soit 446,57 M€ en 2013 (458,63 M€ en 2012 et 362,18 M€ en 2011). 21 Le solde des opérations annuelles du CAS s’établit, en 2013, à -164 M€ contre - 75 M€ prévus en LFI, ce qui en fait le solde le plus négatif depuis 2009.
 
 <!-- p. 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      49
 
@@ -1078,25 +1019,22 @@ Au-delà du déséquilibre entre recettes et dépenses budgétaires, le montant 
 
 L’écart entre le solde primaire stabilisant de l’État et le solde primaire effectif, qui avait sensiblement augmenté du fait de la crise de 2008-2009, est revenu autour de 2 % du PIB en 2011 grâce aux efforts de consolidation budgétaire engagés à partir de 2010. Il est resté proche de ce niveau depuis et ne devrait pratiquement pas évoluer en 2014, selon les projections de la loi de finances initiale, en raison d’une croissance du PIB en valeur faible, d’une réduction insuffisante du déficit budgétaire23 et de la remontée progressive des taux d’intérêt.
 
-###### Solde budgétaire primaire de l’État (en point de PIB)
-
 <!-- tableau id=p049-t483 pages=49 -->
-Solde budgétaire primaire de l’État (en point de PIB)
+- **Titre** : Solde budgétaire primaire de l’État (en point de PIB)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde budgétaire primaire effectif | 0,2 | 0,1 | -0,6 | -5,3 | -3,8 | -2,2 | -2,0 | -1,4 | -1,1 |
 | Solde budgétaire primaire stabilisant | -0,4 | -0,3 | 0,9 | 3,3 | 0,3 | 0,0 | 0,7 | 0,3 | 0,7 |
 | Écart | -0,6 | -0,4 | 1,5 | 8,6 | 4,1 | 2,2 | 2,7 | 1,7 | 1,8 |
-<!-- /tableau -->
 
-Note : le solde budgétaire est corrigé des dotations versées au PIA en 2010 et 2014. Prévisions du projet de loi de finances pour 2014. Calculs : Cour des comptes
+- **Note** : le solde budgétaire est corrigé des dotations versées au PIA en 2010 et 2014. Prévisions du projet de loi de finances pour 2014. Calculs : Cour des comptes
+<!-- /tableau -->
 
 Si l’impact de la crise sur la dynamique spontanée de la dette de l’État par rapport au PIB a été sensiblement atténué en 2010 et 2011, l’amélioration est marginale depuis. En effet, la réduction ralentie du 22 Le solde primaire stabilisant se calcule donc de la façon suivante : dette de l’État * (taux d’intérêt à 10 ans - taux de croissance du PIB en valeur). 23 Le déficit budgétaire primaire (hors impact PIA) a été réduit de 3,1 points de PIB entre 2009 et 2011. Il ne le serait que de 1,1 point entre 2011 et 2014 selon les prévisions de la LFI pour 2014.
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 déficit budgétaire n’a fait que compenser l’impact de l’affaiblissement de la croissance du PIB sur le ratio dette sur PIB.
 
@@ -1105,7 +1043,6 @@ Dans le contexte actuel de faible croissance économique et de taux d’intérê
 Grâce à des taux d’intérêt historiquement faibles, la charge de la dette a baissé, masquant les conséquences de la hausse de la dette de l’État.
 
 <!-- p. 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 3
 
@@ -1127,25 +1064,22 @@ L’État concourt au financement de la sécurité sociale par des dotations bud
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ##### 1 - Les versements du budget de l’État à la sécurité sociale restent stables
 
 Le budget de l’État finance des prestations sociales gérées par les organismes de sécurité sociale (allocation aux adultes handicapés, aides au logement, revenu de solidarité active – part activité et aide médicale de l’État notamment), et des mesures d’exonération de cotisations sociales en faveur de zones géographiques et de publics particuliers. Par ailleurs, il verse des subventions à des régimes spéciaux de retraite.
 
-###### Concours de l’État au titre des prestations sociales (en M€)
-
 <!-- tableau id=p052-t307 pages=52 -->
-Concours de l’État au titre des prestations sociales (en M€)
+- **Titre** : Concours de l’État au titre des prestations sociales (en M€)
 
 | En M€ | LFI 2012 | Exécution 2012 | LFI 2013 | Exécution 2013 |
 | --- | --- | --- | --- | --- |
 | Dispositifs financés par l’État | 17 505 | 17 765 | 17 557 | 18 018 |
 | Subventions aux régimes spéciaux de retraite | 6 618 | 6 711 | 6 543 | 6 438 |
 | Concours de l’État au titre des prestations sociales | 24 123 | 24 476 | 24 100 | 24 456 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les concours de l’État au titre des prestations sociales ont été stabilisés en 2013 par rapport à la gestion précédente. Cette stabilisation est liée à la diminution des subventions versées aux régimes spéciaux de retraite (-273,1 M€ par rapport à 2012), sous l’effet notamment de la disparition des contributions exceptionnelles au financement du CAS Pensions24, pour partie compensée par l’augmentation des dispositifs financés par l’État (+253 M€ par rapport à 2012).
 
@@ -1158,16 +1092,13 @@ L’exécution budgétaire 2013 est en dépassement de 356 M€ par rapport à l
 [^24]: 24 Ces contributions représentaient la compensation en gestion de l'écart entre la prévision et l’évolution effective de l’assiette des contributions employeur à la charge des différents ministères qui compromettrait l’atteinte de l’objectif de solde du compte (imputée au programme 195-Régimes de retraite des mines, de la SEITA et divers). 25 Révision à la baisse du montant des recettes (-120 M€) sous l’effet d’un rendement des prélèvements de solidarité sur les revenus du capital inférieur aux prévisions.
 
 <!-- p. 53 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      53
 
 Cette hausse est partiellement compensée par la diminution de la contribution d'équilibre de l’État au Fonds national d'aide au logement (FNAL) (5,1 Md€ contre 5,7 Md€ en 2012), la LFI pour 2013 ayant affecté de nouvelles recettes à ce fonds.
 
-#### Versements de l’État à la sécurité sociale (en M€)
-
 <!-- tableau id=p053-t247 pages=53 -->
-Versements de l’État à la sécurité sociale (en M€)
+- **Titre** : Versements de l’État à la sécurité sociale (en M€)
 
 | DISPOSITIFS (en M€) | Versements Etat 2012 | Versements Etat 2013 | Variation % |
 | --- | --- | --- | --- |
@@ -1190,7 +1121,7 @@ Versements de l’État à la sécurité sociale (en M€)
 | › Régime de retraite des mines | 1 823,9 | 1 489,7 | -18,3% |
 | › Régime de retraite des marins | 856,4 | 840,0 | -1,9% |
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
 ##### 2 - Fin 2013, l’État a une dette à l’égard de la sécurité sociale
@@ -1203,7 +1134,6 @@ Si le montant de la dette nette de l’État demeure peu significatif au regard 
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### La situation nette des relations financières entre l’État et
 
@@ -1228,7 +1158,6 @@ En outre, les dispositifs d’exonérations ciblées de cotisations sociales com
 La loi de financement de la sécurité sociale pour 2011 a mis fin à la compensation des allègements généraux de cotisations sociales sur les bas salaires par l'affectation d'un panier de recettes fiscales. Depuis lors, 28 Cela résulte essentiellement de l’insuffisance récurrente des crédits du programme 138 Emploi outre-mer (137,5 M€ en 2013) compensée par les excès de financement structurels observés sur le dispositif de l’auto-entrepreneur -62,9 M€ en 2013).
 
 <!-- p. 55 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      55 ces impôts et taxes29 recouvrés par l’État sont intégralement affectés au financement général de la sécurité sociale, sans plus de lien avec le montant des allègements sociaux ; ils s’élèvent à 51,8 Md€ en 2013, contre 52,2 Md€ en 2012.
 
@@ -1242,7 +1171,6 @@ En dehors de ces « avances » de TVA nette, l’État est exposé à un risque 
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### B - Des transferts financiers aux collectivités
 
@@ -1258,22 +1186,19 @@ Ce montant n’intègre cependant pas les frais de gestion des impôts directs l
 
 ###### Frais de gestion d’impôts directs locaux rétrocédés aux collectivités
 
-###### territoriales
-
 <!-- tableau id=p056-t536 pages=56 -->
-territoriales
+- **Titre** : territoriales
 
 | En M€ | 2011 | 2012 | 2013 | 2013/2012 | 2013/2011 |
 | --- | --- | --- | --- | --- | --- |
 | Frais de gestion rétrocédés | 2 010 | 2 115 | 2 196 | \+3,8% | \+4,5% |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 [^33]: 33 Taxe d’habitation, taxe foncière sur les propriétés bâties, taxe foncière sur les propriétés non bâties. 34 L’État assure le recouvrement des impôts directs locaux pour le compte des collectivités territoriales. À cette occasion, il perçoit des frais de gestion acquittés par les redevables en supplément du produit de la fiscalité qui revient aux collectivités territoriales. Lors de la suppression de la taxe professionnelle, qui a entraîné une perte de recettes fiscales pour les collectivités territoriales, l’État a décidé de rétrocéder à ces dernières une partie de ces frais de gestion. Ce transfert de fiscalité est distinct de la fiscalité transférée pour financer les transferts de compétences.
 
 <!-- p. 57 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      57
 
@@ -1281,10 +1206,8 @@ En ne prenant en compte que la fiscalité transférée au titre de la compensati
 
 ###### Évolution des transferts financiers de l’État aux collectivités
 
-###### territoriales
-
 <!-- tableau id=p057-t318 pages=57 -->
-territoriales
+- **Titre** : territoriales
 
 | En Md€ | 2011 | 2012 | 2013 | 2013/2012 |
 | --- | --- | --- | --- | --- |
@@ -1302,15 +1225,14 @@ territoriales
 | Total général (a+b) | 100,49 | 100,59 | 99,79 | -1% |
 | Rétrocession de frais de gestion | 2,01 | 2,11 | 2,19 | \+3,8% |
 | Total y compris frais de gestion | 102,50 | 102,70 | 101,98 | -0,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes – données de la direction du budget.
+- **Source** : Cour des comptes – données de la direction du budget.
+<!-- /tableau -->
 
 La diminution du produit de la fiscalité transférée au titre des transferts de compétences n’a pas d’impact sur le solde budgétaire de l’État. Ces moindres recettes pour les collectivités territoriales, imputables notamment à une forte baisse des droits de mutation à titre onéreux (-9 % par rapport à 2012), ne correspondent pas à des ressources supplémentaires pour l’État. Le solde budgétaire de l’État n’est affecté une année donnée que par le transfert de nouvelles ressources fiscales aux collectivités.
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Aux opérations budgétaires de l’exercice, il convient d’ajouter le financement extrabudgétaire de dépenses au bénéfice de certains départements pour un montant de 169,9 M€35.
 
@@ -1318,10 +1240,8 @@ Aux opérations budgétaires de l’exercice, il convient d’ajouter le finance
 
 L’exécution 2013 des prélèvements sur recettes (55,57 Md€) est stable (-14 M€) par rapport à 2012.
 
-###### Exécution des prélèvements sur recettes
-
 <!-- tableau id=p058-t294 pages=58 -->
-Exécution des prélèvements sur recettes
+- **Titre** : Exécution des prélèvements sur recettes
 
 | En M€ (en AE=CP) | 2012 | 2013 | Écart 2013-2012 |
 | --- | --- | --- | --- |
@@ -1339,14 +1259,13 @@ Exécution des prélèvements sur recettes
 | Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) | 5 532 | 5 575 | 43 |
 | Autres dotations | 75 | 92 | -17 |
 | TOTAL PSR | 55 584 | 55 565 | -19 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 [^35]: 35 L’article 48 de la LFR du 29 décembre 2012 avait en effet créé un fonds d’urgence exceptionnel pour les départements en difficulté, doté de 170 M€ et financé par un prélèvement sur les ressources de la caisse nationale de solidarité pour l’autonomie (CNSA). Le fonds a été réparti, pour une première part (85 M€) entre 55 départements et, pour une seconde (84,9 M€), entre 23 départements.
 
 <!-- p. 59 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      59
 
@@ -1366,7 +1285,6 @@ La mission Relations avec les collectivités territoriales comporte 2,4 M€ de 
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Si ces informations sont utiles en termes de transparence financière,
 
@@ -1391,7 +1309,6 @@ En 2013, la contribution des collectivités territoriales à la maîtrise des d�
 [^38]: 38 Cette enveloppe comprend les prélèvements sur recettes - hormis le FCTVA - et les dotations issues de la réforme de la fiscalité directe locale, les diverses dotations budgétaires de la mission Relations avec les collectivités territoriales et la dotation générale de décentralisation « Formation professionnelle ».
 
 <!-- p. 61 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      61 en crédits de paiement39. En exécution, cette enveloppe représentait 50,468 Md€ en crédits de paiement, soit un montant inférieur de 27 M€ à l’objectif.
 
@@ -1409,7 +1326,6 @@ Intégrée au « pacte de confiance et de responsabilité » de juillet 2013, ce
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## II - Un impact de l’Union européenne sur le
 
@@ -1431,22 +1347,19 @@ La France est engagée dans quatre mécanismes d’assistance financière au pro
 
 -le versement à la Grèce, via le CAS Participation de la France au désendettement de la Grèce, des revenus perçus par la Banque de France sur les obligations de cet État qu’elle détient au titre de son portefeuille d’investissement pour compte propre et au titre du programme pour les marchés de titres (PMT) de la Banque centrale européenne.
 
-###### Synthèse de l’impact sur le solde (en M€ de crédits de paiement)
-
 <!-- tableau id=p062-t612 pages=62 -->
-Synthèse de l’impact sur le solde (en M€ de crédits de paiement)
+- **Titre** : Synthèse de l’impact sur le solde (en M€ de crédits de paiement)
 
 |  | Exécution 2010 | Exécution 2011 | Exécution 2012 | Exécution 2013 | Prévision 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Impact en dépenses | -4 448 | -6 940 | -6 722 | -7 122 | -3 763 |
 | Impact en recettes | 84 | 374 | 327 | 1 098 | 499 |
 | Impact sur le solde | -4 364 | -6 566 | -6 395 | -6 024 | -3 264 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 63 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      63
 
@@ -1458,10 +1371,8 @@ L’impact en dépenses sur le solde de 2013 est de 7,1 Md€, soit une hausse d
 
 ###### Impact en dépenses sur le solde budgétaire (en M€ de crédits de
 
-###### paiement)
-
 <!-- tableau id=p063-t343 pages=63 -->
-paiement)
+- **Titre** : paiement)
 
 | Mécanisme | Exéc. 2010 | Exéc. 2011 | Exéc. 2012 | Prév. 2013 | Exéc. 2013 | Prév. 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1470,9 +1381,9 @@ paiement)
 | Prêt bilatéral à la Grèce | 4 448 | 6 940 | 0 | 0 | 0 | 0 |
 | Versement des revenus perçus par la Banque de France |  | 0 | 199 | 149 | 599 | 501 |
 | Impact total sur le solde | 4 448 | 6 940 | 6 722 | 6 672 | 7 122 | 3 763 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces écarts s’expliquent par le reversement à la Grèce des revenus obtenus par la Banque de France dans le cadre du programme pour les marchés de titre (PMT), qui correspond à une extension du champ du CAS Participation de la France au désendettement de la Grèce (PFDG) autorisée par la LFR du 29 décembre 2013, mais réalisée de manière anticipée par un arrêté du ministre délégué chargé du budget en date du 26 juin 2013.
 
@@ -1482,7 +1393,6 @@ Comme en 2012, aucune dépense n’est enregistrée sur le CCF Prêts à des Ét
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ##### 2 - Des recettes réduites par le reversement à la Grèce des revenus obtenus par la Banque de France sur les titres grecs
 
@@ -1490,10 +1400,8 @@ L’impact sur les recettes de l’État des mécanismes d’assistance financi�
 
 ###### Impact en recettes sur le solde budgétaire des mécanismes
 
-###### d’assistance financière (en M€)
-
 <!-- tableau id=p064-t277 pages=64 -->
-d’assistance financière (en M€)
+- **Titre** : d’assistance financière (en M€)
 
 | Mécanisme | Exéc. 2010 | Exéc. 2011 | Exéc. 2012 | Exéc. 2013 | Prév. 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1513,7 +1421,6 @@ Le versement à l’État des profits réalisés par la Banque sur les titres gr
 [^41]: 41 Le taux d’intérêt initialement applicable était l’Euribor à 3 mois plus 300 points de base les trois premières années puis 400 les suivantes. Il est désormais ramené à l’Euribor à 3 mois plus 50 points de base.
 
 <!-- p. 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      65
 
@@ -1541,7 +1448,6 @@ L’exécution du budget communautaire 2013 a continué à se faire en applicati
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ##### 1 - Un dépassement du PSRUE de plus de 2 Md€ en 2013
 
@@ -1560,10 +1466,9 @@ En comptabilité budgétaire, le BR de la fin de 2013, payé en 2014, a été ra
 L’analyse de l’exécution de 2013 fait apparaître que l’écart entre le PSRUE réalisé et la prévision (PSRUE inscrit en LFI ou PSRUE recalculé pour rendre homogènes les comparaisons entre les exercices 2012 et 2013), dépasse sensiblement le montant des budgets rectificatifs adoptés à la fin de ces deux années :
 
 <!-- p. 67 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 <!-- tableau id=p067-t173 pages=67 -->
-LES RESULTATS DE L’ANNEE 2013                                                                                      67
+- **Titre** : LES RESULTATS DE L’ANNEE 2013                                                                                      67
 
 | En M€ | 2012 | 2013 | 2013/2012 |
 | --- | --- | --- | --- |
@@ -1574,9 +1479,9 @@ LES RESULTATS DE L’ANNEE 2013                                                 
 | Evaluation du PSRUE à utiliser42 | -18 878 | -19 620 |  |
 | Écart avec le PSRUE retraité | -989 | -2 021 |  |
 | Effets des BR n°5 et 6 de 2012 et n°8 de 2013 | -815 | -627 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 2 - Un dépassement 2013 prévisible dans son principe mais mal anticipé dans son montant
 
@@ -1588,7 +1493,6 @@ La cause principale des écarts constatés tient à la variation du volume des d
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Une augmentation du montant des crédits de paiement nécessaires à l’Union européenne était prévisible, en effet, à cause, d’une part, des modifications intervenues, en 2008 et 2010, pour définir les règles relatives aux dégagements d’office et, d’autre part, de l’accélération des paiements nécessaires, après un démarrage relativement lent (sous-exécution budgétaire des premières années de la période 2007-2013), à la mise en œuvre des fonds structurels engagés au titre de cette période. Ce dernier phénomène avait déjà eu lieu, pour les mêmes raisons, dans les dernières années de la précédente programmation financière (2000-2006). Or, le montant de PSRUE inscrit en loi de finances ne comportait pas les marges de précaution permettant d’absorber les ressources propres supplémentaires qui ont dû être appelées, ni au titre des fonds structurels ni à d’autres titres.
 
@@ -1603,7 +1507,6 @@ Le budget communautaire 2014 sera le premier à s’effectuer, du côté des dé
 Au regard des précédents, cet ajustement n’est pas à attendre avant 2016, selon l’estimation de la Commission.
 
 <!-- p. 69 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RESULTATS DE L’ANNEE 2013                                                                                      69 __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -1621,7 +1524,6 @@ La loi de règlement de 2012 du 5 août 2013 comportait pour la première fois u
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La Cour formule deux recommandations :
 
@@ -1630,7 +1532,6 @@ Recommandation n° 1 : faire figurer, en loi de finances initiale et en loi de r
 Recommandation n° 2 : intégrer le montant annuel des frais de gestion d’impôts locaux rétrocédés aux collectivités territoriales dans le document retraçant l’ensemble des transferts de l’État à ces dernières (recommandation nouvelle).
 
 <!-- p. 71 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # DEUXIÈME PARTIE
 
@@ -1642,10 +1543,8 @@ En 2013, les recettes de l’État ont représenté 301,2 Md€, dont 284,0 Md�
 
 Par ailleurs, l’exécution est en retrait de 14,9 Md€ par rapport à la prévision de la loi de finances initiale pour 2013, alors même que les dépenses au titre des contentieux communautaires ont été inférieures de 3,8 Md€ à la prévision initiale.
 
-###### Les recettes de l’État
-
 <!-- tableau id=p071-t566 pages=71 -->
-Les recettes de l’État
+- **Titre** : Les recettes de l’État
 
 | En Md€ | Exécution 2012 | LFI 2013 | LFR 2013 | Exécution 2013 |
 | --- | --- | --- | --- | --- |
@@ -1653,12 +1552,11 @@ Les recettes de l’État
 | Recettes non fiscales | 14,1 | 14,2 | 13,9 | 13,7 |
 | Fonds de concours | 3,5 | 3,3 | 3,3 | 3,5 |
 | Recettes de l’État | 286,0 | 316,1 | 304,7 | 301,2 |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-Source : direction du budget
-
 <!-- p. 73 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 1
 
@@ -1680,7 +1578,6 @@ En 2013, les recettes fiscales nettes (284,0 Md€) ont augmenté de 15,6 Md€ 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Montant des recettes fiscales brutes et nettes de 2003 à 2013 (Md€)
 
@@ -1732,20 +1629,17 @@ Source : direction du budget ; Cour des comptes Note : les recettes de l’anné
 
 Le taux de croissance des recettes fiscales nettes a été de 5,8 % en 2013, un peu supérieur à celui de 2012 (5,3 %) mais inférieur à ceux de 2010 et 2011. L’année 2010 avait notamment bénéficié du contrecoup (+14,5 Md€) de baisses de recettes appliquées en 2009 dans le cadre du plan de relance. Et l’année 2011 avait connu une évolution spontanée dynamique (+11 Md€), grâce à une croissance du PIB soutenue (+3,3 % en valeur). En 2012 et 2013, la croissance des recettes a été portée par les mesures nouvelles alors que l’évolution spontanée (à législation constante) a été négative.
 
-###### Taux de croissance des recettes fiscales 2004-2013
-
 <!-- tableau id=p074-t553 pages=74 -->
-Taux de croissance des recettes fiscales 2004-2013
+- **Titre** : Taux de croissance des recettes fiscales 2004-2013
 
 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10,8 % | 2,6 % | -1,4 % | -0,2 % | -2,6 % | -19,2 % | 10,6 % | 7,6 % | 5,3 % | 5,8 % |
+
+- **Source** : calculs Cour des comptes
 <!-- /tableau -->
 
-Source : calculs Cour des comptes
-
 <!-- p. 75 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 75
 
@@ -1759,7 +1653,6 @@ Au-delà de leur montant total, la composition des mesures s’est sensiblement 
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### C - Une évolution spontanée fortement négative et
 
@@ -1780,7 +1673,6 @@ Avec une évolution spontanée de -1,7 % en 2013, l’élasticité des recettes 
 Au cours de la période 2004-2011, le taux de croissance spontanée des recettes fiscales nettes a été relativement proche de la croissance du PIB en valeur. Seule l’année 2009 s’était distinguée avec une différence nette entre les deux taux de croissance négatifs (et une élasticité proche de 4), mais elle était particulière puisque c’était une année de forte
 
 <!-- p. 77 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 77
 
@@ -1800,7 +1692,6 @@ Le décrochage de la croissance spontanée des recettes fiscales en 2013 (-1,7 %
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Par ailleurs, dans un contexte prolongé de faible croissance économique, la forte augmentation des prélèvements a pu induire des changements de comportement des agents économiques, influençant à la baisse la croissance spontanée des recettes fiscales.
 
@@ -1815,7 +1706,6 @@ Les recettes fiscales nettes de l’État sont calculées par différence entre 
 Cet agrégat a en effet un sens économique (c’est le rendement net des impôts d’État), et en particulier le calcul de l’élasticité des recettes à la croissance ne serait pas perturbé par les évolutions des R et D d’impôts locaux, ce qui est le cas aujourd’hui. Or, aucune information n’est donnée sur cet agrégat dans les publications budgétaires. Seules les annexes Voies et Moyens des projets de lois de finances permettent, par déduction des éléments concernant les R et D d’impôts locaux, de disposer d’informations sur le champ des recettes fiscales nettes des seuls R et D d’impôts d’État. Ces informations ne sont pas disponibles dans la LFI, les LFR, ni en exécution.
 
 <!-- p. 79 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 79
 
@@ -1833,10 +1723,8 @@ La loi de finances initiale (LFI) pour 2013 prévoyait un montant de recettes fi
 
 La LFI pour 2013 prévoyait une progression importante des recettes en 2013 - 28,3 Md€  soit +10,5 % - qui reposait pour plus de la moitié (15,8 Md€) sur des mesures nouvelles. L’évolution spontanée des recettes devait représenter 7,0 Md€ et les mesures antérieures à la LFI 2013 devaient avoir un rendement de 2,9 Md€.
 
-###### Recettes fiscales nettes prévues en LFI 2013 (en Md€)
-
 <!-- tableau id=p079-t532 pages=79 -->
-Recettes fiscales nettes prévues en LFI 2013 (en Md€)
+- **Titre** : Recettes fiscales nettes prévues en LFI 2013 (en Md€)
 
 | en Md€ | Prévision révisée pour 2012 | Évolution spontanée | Mesures antérieures | Mesures nouvelles de la LFI | Mesures de périmètre et de transfert | Prévision pour 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,27 +1734,24 @@ Recettes fiscales nettes prévues en LFI 2013 (en Md€)
 | TVA | 136,7 | 3,1 | 0,1 | 0,1 | 1,2 | 141,2 |
 | Autres recettes fiscales | 20,7 | -0,8 | -0,3 | 0,0 | -1,3 | 18,3 |
 | Total des recettes fiscales nettes | 270,3 | 7,0 | 2,9 | 15,8 | 2,6 | 298,6 |
-<!-- /tableau -->
 
-Source : PLF et LFI 2013 Note : certaines mesures ont été reclassées conformément au classement de l’administration pour la présentation de l’exécution (liste en annexe 7).
+- **Source** : PLF et LFI 2013 Note : certaines mesures ont été reclassées conformément au classement de l’administration pour la présentation de l’exécution (liste en annexe 7).
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Décomposition du taux de croissance des recettes fiscales en 2013
 
-###### dans la LFI 2013 (en %)
-
 <!-- tableau id=p080-t203 pages=80 -->
-dans la LFI 2013 (en %)
+- **Titre** : dans la LFI 2013 (en %)
 
 | Évolution spontanée | Mesures antérieures | Mesures nouvelles de la LFI | Mesures de périmètre et de transfert | Prévision de croissance des recettes pour 2013 |
 | --- | --- | --- | --- | --- |
 | 2,6 % | 1,1 % | 5,8 % | 1,0 % | 10,5 % |
-<!-- /tableau -->
 
-Source : LFI 2013 ; calculs Cour des comptes.
+- **Source** : LFI 2013 ; calculs Cour des comptes.
+<!-- /tableau -->
 
 ##### 1 - Une hypothèse d’évolution spontanée trop optimiste
 
@@ -1885,14 +1770,11 @@ L’analyse détaillée de la croissance spontanée par impôt indique néanmoin
 [^49]: 49 Cette élasticité globale est la résultante de prévisions de recettes et d’élasticité, établies impôt par impôt. 50 Dans le PLF 2013 (RESF tome 1), l’élasticité affichée est de 1,2. Le reclassement de certaines mesures par l’administration (précédemment en évolution spontanée et désormais en mesures nouvelles), conformément à la présentation de l’exécution, conduit à réévaluer la prévision d’élasticité de la LFI 2013 à 1.
 
 <!-- p. 81 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 81
 
-###### Taux de croissance spontanée par impôt
-
 <!-- tableau id=p081-t191 pages=81 -->
-Taux de croissance spontanée par impôt
+- **Titre** : Taux de croissance spontanée par impôt
 
 | Impôt | Prévision révisée pour 2012 | Hypothèse pour 2013 (LFI 2013) |
 | --- | --- | --- |
@@ -1902,9 +1784,9 @@ Taux de croissance spontanée par impôt
 | › TVA | \+1,6 % | 2,3 % |
 | › ARF | -0,2 % | -4,4 % |
 | Total recettes fiscales | 1,2 % | 2,6 % |
-<!-- /tableau -->
 
-Source : Voies et moyens 2013 tome 1 ; calculs Cour des comptes
+- **Source** : Voies et moyens 2013 tome 1 ; calculs Cour des comptes
+<!-- /tableau -->
 
 La croissance spontanée de l’impôt sur les revenus en 2013 (4,2 %) était supposée voisine de celle prévue en 2012 (4,5 %). Cette hypothèse pouvait paraître élevée : le ralentissement de l’économie en 2012, avec une croissance du PIB en valeur de 1,5 %, après 3,3 % en 2011, devait inévitablement se traduire par une moindre progression des revenus en 2012 (qui constituent l’assiette de l’IR 2013).
 
@@ -1922,7 +1804,6 @@ La loi de finances rectificative du 16 août 2012, qui avait augmenté de 4,3 Md
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 - à hauteur de -4,48 Md€, les contrecoups de mesures dont l’effet se limitait à l’exercice 2012 (contribution exceptionnelle du secteur pétrolier pour 0,55 Md€, contribution exceptionnelle sur la fortune pour 2,33 Md€, majoration exceptionnelle d’IS pour les entreprises dont le chiffres d’affaires est supérieur à 250 M€ pour 1,6 Md€) ;
 
@@ -1947,7 +1828,6 @@ Les mesures des lois antérieures à la deuxième loi de finances rectificative 
 Le montant des mesures fiscales nouvelles prévues par la LFI 2013 et la LFR du 29 décembre 2012 atteignait 15,8 Md€. Ces mesures nouvelles représentaient plus du double de l’évolution spontanée attendue des recettes fiscales et plus de la moitié de la croissance des recettes fiscales prévue en 2013. Elles étaient supérieures aux mesures nouvelles de l’exercice 2012 dont le rendement, déjà très élevé, a été de 11,1 Md€.
 
 <!-- p. 83 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 83
 
@@ -1967,7 +1847,6 @@ Les mesures de périmètre, pour un gain net de 0,6 Md€, étaient essentiellem
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Les mesures de périmètre incluaient également une mesure de reclassement des recettes d’IS sur avis de mise en recouvrement désormais regroupées avec les recettes d’IS, alors qu’elles étaient auparavant classées dans les autres recettes fiscales (voir annexe 8).
 
@@ -1992,16 +1871,13 @@ La prévision de recettes dans la LFR de fin d’année était inférieure de 0,
 Les recettes fiscales constatées pour 2013 ont été de 284,0 Md€, soit 14,6 Md€ de moins que la prévision initiale. Les moins-values concernent les trois principaux impôts, impôt sur le revenu (-4,9 Md€), impôt sur les sociétés (-6,4 Md€) et TVA (-5,0 Md€). Alors que le taux de
 
 <!-- p. 85 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 85
 
 croissance des recettes fiscales prévu en LFI était de 10,5 %, le taux constaté n’a été que de 5,8 %.
 
-###### Recettes fiscales nettes prévues et exécutées en 2013 (Md€)
-
 <!-- tableau id=p085-t222 pages=85 -->
-Recettes fiscales nettes prévues et exécutées en 2013 (Md€)
+- **Titre** : Recettes fiscales nettes prévues et exécutées en 2013 (Md€)
 
 | En Md€ | Exéc. 2012 | LFI 2013 | LFR 2013 | Exéc. 2013 | Écart exéc. - LFI | Écart exéc. - LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2011,9 +1887,9 @@ Recettes fiscales nettes prévues et exécutées en 2013 (Md€)
 | › TICPE | 13,5 | 13,7 | 13,6 | 13,8 | 0,1 | 0,1 |
 | › TVA | 133,4 | 141,2 | 135,6 | 136,3 | -5,0 | 0,6 |
 | › Autres recettes fiscales | 21,2 | 18,3 | 19,7 | 19,9 | 1,6 | 0,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’écart entre la prévision initiale et l’exécution s’explique presque uniquement par l’évolution spontanée fortement négative des recettes fiscales, en retrait de 11,6 Md€ par rapport aux prévisions de la LFI. L’écart s’explique également, mais dans une moindre mesure, par une perte « en base », l’exécution des recettes en 2012 ayant été inférieure de 1,9 Md€ à la prévision révisée de la LFI. Et sur les différentes catégories de mesures (antérieures, nouvelles, périmètre et transfert), l’exécution est légèrement inférieure à la prévision (-1,1 Md€).
 
@@ -2032,15 +1908,14 @@ Toutefois, ce rendement des mesures intègre une recette exceptionnelle de 2,2 M
 | › 268,4 | -4,6 | 2,9 | 13,0 | 2,1 | 2,2 | 284,0 |
 | Ecart exécution/LFI |  |  |  |  |  |  |
 | › -1,9 | -11,6 | 0,0 | -2,8 | -0,5 | 2,2 | -14,6 |
-<!-- /tableau -->
 
-Source : direction du Budget, calculs Cour des comptes
+- **Source** : direction du Budget, calculs Cour des comptes
+<!-- /tableau -->
 
 Un écart significatif est également apparu entre le montant des recettes fiscales en exécution et le montant prévu dans la loi de finances rectificative de fin d’année, avec notamment de moindres recettes de 1,8 Md€ pour l’impôt sur le revenu et de 2,5 Md€ pour l’impôt sur les sociétés, compensées en partie par une plus-value de 0,6 Md€ sur la TVA.
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Si l’écart concernant l’IS peut s’expliquer par l’incertitude du montant du 5ème acompte, la moins-value sur l’IR est plus surprenante, dans la mesure où le rendement de cet impôt est pour l’essentiel connu au mois de septembre, à partir des deux premières émissions.
 
@@ -2055,23 +1930,20 @@ Au-delà des moindres recettes de TVA, des gains de 0,5 Md€ sur l’IR, 0,5 Md
 Le ministère des finances estime que le rendement total des mesures (antérieures, nouvelles, périmètre et transfert) est inférieur de 1,1 Md€ à la prévision de la LFI (20,2 Md€ en exécution contre 21,3 Md€ en prévision). Ce résultat intègre néanmoins, dans les mesures nouvelles, une somme de 2,2 Md€ versée au titre d’un redressement d’impôt sur les sociétés. La Cour conteste ce rattachement et considère que seules les dispositions législatives des lois de finances devraient être classées dans les mesures nouvelles.  En traitant à part cette recette exceptionnelle, le rendement des mesures est inférieur de 3,3 Md€ à la prévision initiale, dont 2,8 Md€ sur les mesures nouvelles et 0,5 Md€ sur les mesures de périmètre.
 
 <!-- p. 87 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 87
 
-###### Rendement des mesures en 2013 (Md€)
-
 <!-- tableau id=p087-t191 pages=87 -->
-Rendement des mesures en 2013 (Md€)
+- **Titre** : Rendement des mesures en 2013 (Md€)
 
 |  | Mesures antérieures | Mesures nouvelles | Mesures périmètre | Total mesures | Recette exceptionnelle |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | 2,9 | 15,8 | 2,6 | 21,3 |  |
 | Exécution | 2,9 | 13,0 | 2,1 | 18,0 | 2,2 |
 | Ecart exécution/LFI | 0,0 | -2,8 | -0,5 | -3,3 | 2,2 |
-<!-- /tableau -->
 
-Source : LFI 2013 ; direction du budget ; calcul Cour des comptes
+- **Source** : LFI 2013 ; direction du budget ; calcul Cour des comptes
+<!-- /tableau -->
 
 Les mesures antérieures ont contribué pour 2,9 Md€ aux recettes de 2013, comme prévu en LFI. Les écarts constatés sur certaines mesures entre rendement prévu et exécuté se sont globalement compensés. Deux mesures présentent des rendements supérieurs à la prévision :
 
@@ -2093,7 +1965,6 @@ En sens inverse, plusieurs mesures ont un rendement inférieur à ce qui était 
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Les moins-values sur les mesures nouvelles (-2,8 Md€) résultent de plusieurs facteurs : le principal concerne le nouvel acompte d’IR sur les dividendes et revenus de placement à taux fixe (-1,4 Md€), mais est en partie compensée par un gain (une moindre perte) sur le prélèvement forfaitaire libératoire (0,5 Md€)57. Les mesures nouvelles de lutte contre la fraude ont eu un rendement nul alors qu’elles devaient augmenter les recettes d’un milliard d’euros. La réforme du cinquième acompte de l’IS a également eu un rendement inférieur de 0,5 Md€ à la prévision, et la suppression de la taxe sur les achats de viande s’est traduite par une perte de 0,3 Md€.
 
@@ -2108,14 +1979,11 @@ L’évolution spontanée des recettes fiscales nettes concentre l’essentiel d
 [^57]: 57 L’imposition au barème des revenus 2012 présente également une légère plus-value (0,1 Md€) malgré la censure du Conseil constitutionnel sur l’imposition des revenus ayant déjà subi le prélèvement forfaitaire obligatoire. Cette plus-value s’explique par l’application aux autres revenus 2012 des nouvelles règles : la suppression de l’abattement de 40 % sur les dividendes et la réduction de la fraction de CSG déductible. 58 Pour une croissance du PIB en valeur de 1,4 % en 2013 (INSEE, Informations rapides n°73, mars 2014).
 
 <!-- p. 89 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 89
 
-###### Évolution spontanée des recettes fiscales nettes en 2013
-
 <!-- tableau id=p089-t191 pages=89 -->
-Évolution spontanée des recettes fiscales nettes en 2013
+- **Titre** : Évolution spontanée des recettes fiscales nettes en 2013
 
 |  | LFI | Exécution |
 | --- | --- | --- |
@@ -2123,9 +1991,9 @@ LES RECETTES DE L’ETAT EN 2013 89
 | Taux croissance spontanée des recettes fiscales | 2,6 % | -1,7% |
 | Croissance du PIB en valeur | 2,6 % | 1,4 % |
 | Élasticité | 1,0 | -1,3 |
-<!-- /tableau -->
 
-Source : direction du budget, calculs Cour des comptes.
+- **Source** : direction du budget, calculs Cour des comptes.
+<!-- /tableau -->
 
 La perte de croissance spontanée (-11,6 Md€) résulte pour un peu plus d’un quart (-3,2 Md€) du ralentissement de la croissance du PIB en valeur59 et pour les trois quarts (-8,2 Md€) de la révision à la baisse de l’élasticité.
 
@@ -2145,14 +2013,12 @@ Dans son référé du 16 décembre 2013 sur les prévisions de recettes fiscales
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 -établir et rendre public un document de référence précisant les méthodes et le processus de prévision des recettes pour les principaux impôts ;
 
 -réaliser et publier, dans l’annexe Voies et moyens du projet de loi de finances, des analyses approfondies des écarts entre prévision et exécution de recettes fiscales, et les comparer aux performances des autres organismes français et étrangers qui établissent de telles prévisions.
 
 <!-- p. 91 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 2
 
@@ -2170,7 +2036,6 @@ Les dernières estimations, publiées en annexe au PLF 2014, montrent que le nom
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### A - Le nombre et le montant des dépenses fiscales
 
@@ -2191,7 +2056,6 @@ La révision du chiffrage des dépenses est effectuée une fois par an : cette c
 Dès lors, et compte tenu de la faible variation du coût des dépenses fiscales entre 2012 et 2013 (-0,75 %), le constat de léger infléchissement des dépenses fiscales en 2013 doit être considéré avec prudence. La faible portée des réévaluations en cours d’exercice 2013 peut signifier soit que les prévisions initiales étaient plus exactes qu’au cours des années antérieures, soit que d’autres réévaluations seront opérées en cours
 
 <!-- p. 93 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 93
 
@@ -2213,14 +2077,11 @@ La baisse du coût des dépenses fiscales provisoirement observée entre 2012 et
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Mesures concourant à la baisse du montant des dépenses fiscales de
 
-###### 2012 à 20213 (en M€)
-
 <!-- tableau id=p094-t203 pages=94 -->
-2012 à 20213 (en M€)
+- **Titre** : 2012 à 20213 (en M€)
 
 | Facteurs prévus dans le PLF 2013 | Loi de finances | Impact 2013 |
 | --- | --- | --- |
@@ -2234,9 +2095,9 @@ La baisse du coût des dépenses fiscales provisoirement observée entre 2012 et
 | Facteurs postérieurs au PLF 2013 |  |  |
 | Suppression (amendement) de la réduction ISF au titre du nb d’enfants |  | - 36 |
 | Censure par le CC de l’abattement exceptionnel de 20 % sur les plus-values de cession de biens immobiliers |  | - 260 |
-<!-- /tableau -->
 
-Source : Cour des comptes et annexes Voies et moyens au PLF 2012, 2013 et 2014.
+- **Source** : Cour des comptes et annexes Voies et moyens au PLF 2012, 2013 et 2014.
+<!-- /tableau -->
 
 Mais les économies réalisées sur les dépenses fiscales ont été partiellement compensées par plusieurs facteurs. Ainsi, plusieurs décisions prises jusqu’en 2012 ont contribué à en renchérir le coût en 2013 de 207 M€.
 
@@ -2245,7 +2106,6 @@ Cependant, le facteur le plus important d'évolution pluriannuelle des dépenses
 [^61]: 61 Le poids respectif de ces dépenses fiscales en extinction est inégal. Trois d’entre elles concentrent l’essentiel de l’économie réalisée : le crédit d’IR au titre des intérêts d’emprunts (-635 M€), l’imposition réduite à l’IS de certaines plus-values de cessions immobilières à des SIIC (-350 M€), l’imposition réduite à l’IS de certaines plus-values de cessions immobilières à des bailleurs sociaux (-160 M€). De plus, le remboursement partiel de TICPE dont l’extinction avait été chiffrée en annexe au PLF 2014 (+ 130 M€) a été prorogé au cours de la discussion : seules douze dépenses fiscales se sont donc éteintes.
 
 <!-- p. 95 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LES RECETTES DE L’ETAT EN 2013 95
 
@@ -2273,7 +2133,6 @@ En leur assignant un plafond en valeur, la loi de programmation postule que les 
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Dès lors, la portée réelle d’un objectif pluriannuel, tel que celui fixé par l’article 14 de la LPFP, est des plus incertaines. En effet, un dépassement éventuel du plafond risque de n’être constaté au mieux qu'une année après la clôture de l'exercice concerné. Les stratégies pluriannuelles reposant, en matière de dépenses fiscales, sur des objectifs de coût global (plafond, stabilité, réduction, etc.) ne sont donc pas réellement opérantes, puisque ce coût ne peut être estimé de façon fiable dans un délai utile à une éventuelle correction de trajectoire.
 
@@ -2332,7 +2191,6 @@ PLF2011
 Source : Cour des comptes – y compris CICE pour 2014
 
 <!-- p. 97 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LES RECETTES DE L’ETAT EN 2013 97
 
@@ -2356,7 +2214,6 @@ Les évaluations recensées ne relèvent pas d’une démarche homogène et prog
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’objectif d’évaluation prévu par la LPFP est un préalable à la rationalisation des dépenses fiscales. Compte tenu de leur incidence sur le niveau des recettes de l’État, la Cour recommande que la revue générale des dépenses fiscales prévue par la LPFP soit mise en œuvre sans délai.
 
@@ -2377,7 +2234,6 @@ Cette déconnexion entre les politiques publiques et les dépenses fiscales est 
 -pour l’examen des missions et des programmes en deuxième partie, le ministère des finances, les ministères gestionnaires des programmes, les rapporteurs spéciaux des commissions des finances en charge, chacun, d’une mission et les rapporteurs pour avis des autres commissions législatives.
 
 <!-- p. 99 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LES RECETTES DE L’ETAT EN 2013 99
 
@@ -2393,7 +2249,6 @@ Enfin, les rattachements des dépenses fiscales aux politiques publiques sont so
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Certaines dépenses fiscales poursuivent même des objectifs contraires à ceux des programmes auxquels elles sont rattachées. C’est en particulier le cas de plusieurs dépenses fiscales rattachées à la mission Écologie, développement et aménagement durables. Ainsi, les avantages fiscaux en faveur du transport routier et des taxis68 sont en contradiction avec l’objectif n° 4 du programme 203 - Infrastructures et services de transports « développer la part des modes alternatifs à la route dans les déplacements des personnes et le transport de marchandises », tout en représentant le quart des dépenses fiscales du programme.
 
@@ -2408,7 +2263,6 @@ D’autres propositions de suppression de dépenses fiscales ont en revanche ét
 [^68]: 68 Quatre dépenses fiscales principales du programme 203sont des remboursements ou des taux réduits de taxe intérieure de consommation sur les produits énergétiques pour des véhicules utilisant de l’essence ou du gazole, pour le transport routier (380 M€ en 2013), les taxis (21 M€ en 2013), les véhicules à l’arrêt du secteur du BTP, certains aéronefs et le transport en commun de voyageurs (40 M€ en 2013).
 
 <!-- p. 101 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LES RECETTES DE L’ETAT EN 2013 101
 
@@ -2426,7 +2280,6 @@ Cette meilleure association des responsables de programme, amorcée dans le cadr
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ##### a) Mieux justifier le rattachement des dépenses fiscales aux programmes du budget général
 
@@ -2441,14 +2294,12 @@ La forte concentration du coût des dépenses fiscales (38 dispositifs coûtent 
 [^71]: 71 Par exemple : « dépenses fiscales rattachées à titre principal au programme N mais ne participant à aucun de ses objectifs de performance ».
 
 <!-- p. 103 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LES RECETTES DE L’ETAT EN 2013 103
 
 Par ailleurs, 191 dépenses fiscales, dont le coût cumulé est estimé à 37,7 Md€, ont été créées avant 1993. Quarante-trois d'entre elles, représentant un coût global de 7,6 Md€, ont été instaurées sous une précédente République. Le statut de ces dépenses fiscales anciennes mérite un examen. En effet, ces régimes dérogatoires sont souvent devenus, avec le temps, la norme d'imposition, ce qui justifierait un déclassement. A contrario, lorsque leur caractère dérogatoire demeure par rapport au droit commun, leur ancienneté pose la question de leur obsolescence potentielle au regard d'objectifs poursuivis avant 1958.
 
 <!-- p. 105 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 3
 
@@ -2460,10 +2311,8 @@ Les recettes non fiscales sont essentiellement composées des dividendes des ent
 
 ###### Les recettes non fiscales, fonds de concours
 
-###### et attributions de produits
-
 <!-- tableau id=p105-t497 pages=105 -->
-et attributions de produits
+- **Titre** : et attributions de produits
 
 | En Md€ | Exec. 2012 | LFI 2013 | LFR 2013 | Exec. 2013 |
 | --- | --- | --- | --- | --- |
@@ -2476,15 +2325,14 @@ et attributions de produits
 | Divers | 3,2 | 2,0 | 2,7 | 2,9 |
 | Total | 14,1 | 14,2 | 13,9 | 13,7 |
 | Total hors loyers budgétaires | 13,0 | 13,1 | 12,8 | 12,6 |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances
+- **Source** : ministère de l’économie et des finances
+<!-- /tableau -->
 
 Par rapport à la LFI, les moindres recettes se concentrent pour l’essentiel sur les Dividendes et recettes assimilées, pour -0,7 Md€ (I).
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Les autres recettes non fiscales et fonds de concours sont globalement stables (II).
 
@@ -2494,10 +2342,8 @@ Les autres recettes non fiscales et fonds de concours sont globalement stables (
 
 Les principales recettes non fiscales sont les dividendes et recettes assimilées, constituées des dividendes des entreprises non financières, des dividendes reçus des entreprises financières et de la contribution de la Caisse des dépôts et consignations (CDC) représentative de l’impôt sur les sociétés (CRIS).
 
-###### Les dividendes et recettes assimilées
-
 <!-- tableau id=p106-t350 pages=106 -->
-Les dividendes et recettes assimilées
+- **Titre** : Les dividendes et recettes assimilées
 
 | En M€ | 2012 › Exéc. | 2013 › LFI 2013 | 2013 › LFR 2013 | 2013 › Exéc. |
 | --- | --- | --- | --- | --- |
@@ -2506,9 +2352,9 @@ Les dividendes et recettes assimilées
 | entreprises non financières et bénéfices des établissements publics non financiers | 3 200 | 4 300 | 4 320 | 4 221 |
 | Produits des participations de l'État dans des entreprises financières | 1 114 | 2 332 | 1 550 | 1 556 |
 | Contribution de la Caisse des dépôts (CDC) représentative de l'impôt sur les sociétés (IS) | 328 | 368 | 510 | 510 |
-<!-- /tableau -->
 
-Source : Voies et Moyens tome 1, PLF 2014 et ministère de l’économie et des finances.
+- **Source** : Voies et Moyens tome 1, PLF 2014 et ministère de l’économie et des finances.
+<!-- /tableau -->
 
 ### A - Des dividendes des entreprises non financières dont
 
@@ -2521,14 +2367,11 @@ Source : Voies et Moyens tome 1, PLF 2014 et ministère de l’économie et des 
 En 2013 comme en 2012, les entreprises ayant versé le plus de dividendes à l’État sont EDF, GDF-Suez, la SNCF et Orange (3,7 Md€ sur un total de 4,4 Md€). Les dividendes des principales entreprises non financières sont stables ou en augmentation, en dehors de celui d’Orange dont le cours de bourse a connu une forte baisse fin 2012.
 
 <!-- p. 107 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013 107
 
-###### Les dividendes et recettes assimilées des entreprises non financières
-
 <!-- tableau id=p107-t192 pages=107 -->
-Les dividendes et recettes assimilées des entreprises non financières
+- **Titre** : Les dividendes et recettes assimilées des entreprises non financières
 
 | En M€ | Exéc. 2012 | LFI 2013 | Exéc. 2013 |
 | --- | --- | --- | --- |
@@ -2548,10 +2391,9 @@ Les dividendes et recettes assimilées des entreprises non financières
 | Total | 4 604 | 4 300 | 4 390 |
 | Total hors dividendes en actions | 3 208 | 4 300 | 4 233 |
 
-* : dont 156 M€ de dividendes sous formes d’action en 2013 ; ** : dont 1 244 M€ de dividendes sous formes d’action en 2012 ; *** : dont 152 M€ de dividendes sous formes d’action en 2012 de la part du FSI.
+- **Note** : * : dont 156 M€ de dividendes sous formes d’action en 2013 ; ** : dont 1 244 M€ de dividendes sous formes d’action en 2012 ; *** : dont 152 M€ de dividendes sous formes d’action en 2012 de la part du FSI.
+- **Source** : ministère de l’économie et des finances, Cour des comptes.
 <!-- /tableau -->
-
-Source : ministère de l’économie et des finances, Cour des comptes.
 
 Une partie des dividendes versés en 2013, sensiblement moindre qu’en 2012, l’a été sous forme d’actions. Ainsi, 156 M€ de dividendes ont été versés en 2013 sous forme d’actions par EDF, ce versement résultant d’un relèvement de l’objectif de dividendes.
 
@@ -2563,7 +2405,6 @@ Le taux de distribution des résultats72 a cru d’une manière quasi continue d
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 CAC 40 (45 % sur la période 2006-2012). En 2013, ce taux de distribution a atteint un niveau de près de 80 %.
 
@@ -2578,7 +2419,6 @@ Cette augmentation du taux de distribution s’est accompagnée d’une diminuti
 [^73]: 73 Le taux de distribution correspond au rapport entre les dividendes reçus par l’État et les résultats combinés de l’ensemble des participations de l’État de l’année précédente. Ce graphique est réalisé hors impact RFF et Charbonnages de France en 2009, pour un montant de 15,4 Md€ sur le résultat net part du groupe.
 
 <!-- p. 109 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES RECETTES DE L’ETAT EN 2013                                                                                    109
 
@@ -2604,16 +2444,13 @@ Le mécanisme de reversement des revenus obtenus par la Banque de France sur les
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Cependant, comme l’indique le tableau ci-dessous, l’État ne rétrocède à la Grèce que progressivement certains versements de la Banque de France. L’État a donc bénéficié en 2013 de la différence entre les versements anticipés de la part de la Banque de France (555,6 M€) et des rétrocessions que l’État a effectué à la Grèce au seul titre de l’année 2013 (149,0 M€). Ce gain budgétaire de 406,6 M€, qui n’est que transitoire, a conduit à compenser en partie pour 2013 le moindre dividende de la Banque de France, toutes choses égales par ailleurs.
 
 ###### Impact des rétrocessions à la Grèce sur le dividende versé à l’État
 
-###### par la Banque de France
-
 <!-- tableau id=p110-t396 pages=110 -->
-par la Banque de France
+- **Titre** : par la Banque de France
 
 | En M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 20-25 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2633,16 +2470,13 @@ Sur l’ensemble de la période 2012-2025, ce mécanisme de reversement se tradu
 L’ensemble des prélèvements effectués par l’État sur la CDC s’élève en exécution à 510 M€ contre 1 062 M€ prévus en LFI. Ces
 
 <!-- p. 111 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LES RECETTES DE L’ETAT EN 2013 111
 
 prélèvements sont en légère augmentation par rapport à 2012 (431 M€), mais bien moindre qu’en 2011 (près de 2,7 Md€).
 
-###### Versements de la part de la CDC à l’État
-
 <!-- tableau id=p111-t221 pages=111 -->
-Versements de la part de la CDC à l’État
+- **Titre** : Versements de la part de la CDC à l’État
 
 | En M€ | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 |
 | --- | --- | --- | --- | --- |
@@ -2650,9 +2484,9 @@ Versements de la part de la CDC à l’État
 | Contribution de la Caisse des dépôts représentative de l'impôt sur les sociétés | 545 | 328 | 368 | 510 |
 | Prélèvements sur les fonds d'épargne gérés par la Caisse des dépôts et consignations | 965 | 0 | 0 | 0 |
 | Total | 2 679 | 431 | 1 062 | 510 |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances
+- **Source** : ministère de l’économie et des finances
+<!-- /tableau -->
 
 Cependant, en 2013, la CDC n’a pas effectué de versements à l’État au titre de 2012 alors que ceux-ci étaient estimés à 694 M€ en LFI74. Cette absence de versements est la conséquence du résultat négatif de la CDC en 2012, en raison de dépréciations de certaines participations stratégiques. En pratique, l’impact sur le résultat provient essentiellement de la baisse du cours de l’action France Télécom / Orange au cours du dernier semestre 2012, et plus marginalement de l’impact de DEXIA75.
 
@@ -2664,7 +2498,6 @@ Enfin, aucun prélèvement sur le résultat du Fonds d’épargne n’a été op
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## II - La stabilité, hors effets exceptionnels, des autres recettes non fiscales et fonds de concours
 
@@ -2685,7 +2518,6 @@ Cette recommandation pourrait être élargie à l’ensemble des recettes non fi
 Les fonds de concours et attributions de produits s’élèvent en 2013 à 3,5 Md€ en CP et à 3,9 Md€ en AE (dont 1,0 Md€ en CP et en AE sous forme d’attributions de produits). L’augmentation des fonds de concours et attributions de produits en CP est de 0,2 Md€ par rapport à la LFI et de 0,1 Md€ par rapport à l’exercice 2012. Quelques missions concentrent
 
 <!-- p. 113 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LES RECETTES DE L’ETAT EN 2013 113
 
@@ -2707,7 +2539,6 @@ S’agissant des dépenses fiscales, selon les dernières évaluations disponibl
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Compte tenu de la croissance spontanée des dépenses fiscales, le respect de l’objectif de stabilité en valeur impose une rationalisation des dispositifs. La LPFP fixe un cadre évaluatif devant faciliter et justifier cette rationalisation mais ce dispositif n’a pas encore été pleinement mis en œuvre en dépit de l’ampleur de l’incidence des dépenses fiscales sur les recettes de l’État. La Cour recommande que la revue générale prévue par la loi de programmation soit mise en œuvre sans délai.
 
@@ -2728,7 +2559,6 @@ Recommandation n° 4 : établir et rendre public un document de référence pré
 Recommandation n° 5 : réaliser et publier, dans l’annexe Voies et moyens du projet de loi de finances, des analyses approfondies des écarts
 
 <!-- p. 115 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LES RECETTES DE L’ETAT EN 2013 115
 
@@ -2739,7 +2569,6 @@ Recommandation n° 6 : procéder à l’évaluation des dépenses fiscales prév
 Recommandation n° 7 : compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent (recommandation nouvelle).
 
 <!-- p. 117 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # TROISIÈME PARTIE
 
@@ -2750,7 +2579,6 @@ La troisième partie de ce rapport, consacrée aux dépenses de l’État en 201
 Les dépenses sont ensuite examinées, plus en détail, par grande composante : dépenses de fonctionnement et d’investissement brièvement, et de façon plus approfondie, la masse salariale, les dépenses d’intervention et les dépenses en faveur des opérateurs de l’État (chapitre 2).
 
 <!-- p. 119 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 1
 
@@ -2768,16 +2596,13 @@ Les dépenses nettes du budget général sont stabilisées, tout comme sur un ag
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### A - Une stabilisation des dépenses sur le budget général
 
 Le tableau ci-dessous présente l’évolution des dépenses sur le budget général sur la durée du budget triennal 2011-2013. Pour que la comparaison soit pertinente, elle inclut les opérations de soutien à la zone euro qui ont été portées, selon les années, soit sur le budget général, soit sur des comptes spéciaux.
 
-###### Dépenses nettes du budget général
-
 <!-- tableau id=p120-t285 pages=120 -->
-Dépenses nettes du budget général
+- **Titre** : Dépenses nettes du budget général
 
 | En Md€ | Exécution 2011 | Exécution 2012 | LFI 2013 | Exécution 2013 | Var. 2011/2013 (en Md€) |
 | --- | --- | --- | --- | --- | --- |
@@ -2786,9 +2611,9 @@ Dépenses nettes du budget général
 | dont charge de la dette | 46,26 | 46,30 | 46,90 | 44,89 | -1,37 |
 | dont contribution au CAS Pensions de l'État | 35,80 | 37,69 | 40,00 | 38,65 | \+ 2,85 |
 | dont dépenses "exceptionnelles" |  | 9,11 | 8,14 | 8,14 | \+ 8,14 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 A périmètre courant, les dépenses du budget général ont progressé de 7,40 Md€ entre 2011 et 2013 (+ 2,54 %).
 
@@ -2799,7 +2624,6 @@ Entre 2012 et 2013, quel que soit le périmètre retenu, la dépense diminue lé
 [^77]: 77 Cet écart provient des versements effectués à la Grèce qui ont transité par le compte d’affectation spéciale Participation de la France au désendettement de la Grèce, pour 599 M€ en 2013.
 
 <!-- p. 121 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 121
 
@@ -2819,7 +2643,6 @@ Cette mesure, conforme à la LOLF78, a conduit à augmenter la dette de l’Éta
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 efforts symétriques sur le périmètre de la norme de dépense, qui devraient en outre reposer sur des économies pérennes pour couvrir une dépense exceptionnelle »80. Le choix retenu a donc abouti à ne pas budgéter cette opération et à la traiter en simple opération de trésorerie.
 
@@ -2834,14 +2657,11 @@ Comme pour le budget général, le constat d’une maîtrise globale de la dépe
 [^80]: 80 Ceci a en outre permis d’annuler 4 Md€ sur le CAS Participations financières de l’État, prévus pour le désendettement de l’État et de ses établissements publics. 81 Avances aux collectivités territoriales, Avances à l’audiovisuel public, Avances aux organismes de sécurité sociale.
 
 <!-- p. 123 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 123
 
-###### Évolution de la dépense sur l’agrégat élargi (2011-13)
-
 <!-- tableau id=p123-t191 pages=123 -->
-Évolution de la dépense sur l’agrégat élargi (2011-13)
+- **Titre** : Évolution de la dépense sur l’agrégat élargi (2011-13)
 
 | En Md€ | Dépenses 2011 | Dépenses 2012 | Dépenses 2013 | Variation 2011-2013 | Variation 2011-2013 (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -2850,9 +2670,9 @@ LES DÉPENSES DE L’ÉTAT EN 2013 123
 | Comptes d'affectation spéciale retraités | 11,34 | 13,56 | 14,55 | \+ 3,21 | 28,3 % |
 | Comptes de concours financiers | 14,92 | 7,61 | 7,21 | -7,72 | -51,7 % |
 | Total | 319,50 | 322,83 | 322,53 | \+ 3,03 | 0,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les comptes d’affectation spéciale (CAS) ont enregistré une progression sensible de leurs dépenses de 3,21 Md€ (+ 28,3 %), principalement sous l’impact de la montée en puissance, principalement entre 2011 et 2012, des CAS Contrôle de la circulation et du stationnement routiers (+ 0,63 Md€) et Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'État (+ 0,98 Md€). Cette hausse s’explique également par la mise en place, à partir de 2012, du CAS Participations de la France au désendettement de la Grèce (dépense de 0,60 Md€ en 2013).
 
@@ -2866,7 +2686,6 @@ La Cour constate que les normes de dépenses ont été respectées à l’aune d
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### A - Des objectifs atteints
 
@@ -2887,14 +2706,11 @@ Le tableau suivant, alimenté par les données de la direction du budget, montre
 [^82]: 82 Les dépenses sur fonds de concours sont en outre exclues du champ des normes.
 
 <!-- p. 125 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 125
 
-###### Exécution sur le périmètre des normes de dépenses
-
 <!-- tableau id=p125-t191 pages=125 -->
-Exécution sur le périmètre des normes de dépenses
+- **Titre** : Exécution sur le périmètre des normes de dépenses
 
 | En Md€ | LFI 2012 (format 2013) | Exécution 2012 (format 2013) | Norme 2013 | Exécution 2013 | Ecart à la norme 2013 | Ecart à l'exéc 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2906,9 +2722,9 @@ Exécution sur le périmètre des normes de dépenses
 | Charge de la dette (5) | 48,77 | 46,30 | 46,90 | 44,89 | -2,01 | -1,42 |
 | Contribution au CAS Pensions (6) | 42,28 | 42,43 | 45,24 | 43,94 | -1,30 | \+1,51 |
 | Périmètre "0 volume" (1+2+3+4+5+6) | 370,50 | 366,79 | 371,53 | 368,07 | -3,45 | \+1,28 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Une appréciation rigoureuse de ces résultats suppose un rappel de la méthodologie utilisée par la direction du budget.
 
@@ -2928,7 +2744,6 @@ La Cour avait déjà eu l’occasion de critiquer cette notion de dépenses « e
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Plus contestable encore est la décision d’exclure en 2013 une partie du PSR en faveur de l’UE au motif que ce prélèvement solderait des opérations antérieures à l’exercice 2013 : quelle que soit l’origine de ce PSR, son impact se fait sentir en 2013 et il aurait été logique, dès lors, de le comptabiliser dans la norme. Au-delà des arguments présentés par le ministère du budget, c’est bien en réalité l’incapacité à absorber des dépenses aussi significatives dans la norme qui motive leur classement en « dépenses exceptionnelles ».
 
@@ -2939,7 +2754,6 @@ Il ne paraît pas possible de compenser intégralement les dépenses « exceptio
 [^84]: 84 De surcroît, en 2012, les prêts bilatéraux à la Grèce n’avaient pas été mobilisés dès lors que le MES s’y substituait. 85 Elle aurait même pour effet de faciliter le respect des normes, le montant des « dépenses exceptionnelles » passant de 9,11 Md€ en 2012 à 8,14 Md€ en 2013.
 
 <!-- p. 127 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 127
 
@@ -2965,7 +2779,6 @@ Par ailleurs, les prélèvements effectués au profit des collectivités territo
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 b) Sur le périmètre « 0 volume », un besoin de financement moindre pour
 
@@ -2990,14 +2803,11 @@ Indépendamment du choix d’exclure de la norme certaines dépenses (MES, BEI) 
 [^86]: 86 Soit un écart comparable à celui enregistré en 2012 : la prévision était de 48,8 Md€, la réalisation avait été de 46,3 Md€.
 
 <!-- p. 129 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 129
 
-###### Mesures ayant facilité le respect de la norme de dépense (en M€)
-
 <!-- tableau id=p129-t191 pages=129 -->
-Mesures ayant facilité le respect de la norme de dépense (en M€)
+- **Titre** : Mesures ayant facilité le respect de la norme de dépense (en M€)
 
 |  |  |
 | --- | --- |
@@ -3005,9 +2815,9 @@ Mesures ayant facilité le respect de la norme de dépense (en M€)
 | Fonds de concours irréguliers | 148 |
 | CAS Participation financière de l’État | 70 |
 | Total | 1 322 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1 - Des changements de périmètre qui allègent opportunément la dépense sous norme
 
@@ -3017,7 +2827,6 @@ Un constat identique doit être fait concernant les crédits versés par l’Ét
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 cohérente avec l’effort engagé pour comptabiliser dans la norme les recettes et taxes affectés. Le montant de cette affectation de recettes (854 M€) aurait donc dû être prise en compte dans la norme de dépense.
 
@@ -3038,7 +2847,6 @@ De même, la Cour estime que la variation du solde du CAS Pensions doit être in
 Des dépenses (147,5 M€) ont été effectuées à partir de deux fonds de concours irréguliers car alimentés par des ressources obligatoires. Il s’agit de fonds de concours dont l’un est versé par le Centre national pour le développement du sport (CNDS) à la mission, Sport, eunesse et vie associative (19,5 M€ en 2013), et l’autre à la mission Égalité des
 
 <!-- p. 131 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 131
 
@@ -3068,16 +2876,13 @@ Comme l’an passé, la réserve de précaution a été le principal outil de pi
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La réserve de précaution s’élevait au début 2013 à 6,73 Md€ en AE et 6,53 Md€ en CP, chiffres un peu inférieurs à ceux du début de l’exercice 2012 (7,30 Md€ en AE et 6,82 Md€ en CP). Les taux « durcis » déjà mis en œuvre en 2012 ont été reconduits en 2013 (titre 2 gelé à hauteur de 0,5 %, crédits de hors titre 2 gelés à 6 %, contre 5 % avant 2012)89. Des ajustements ont conduit à minorer la réserve théorique, principalement pour les opérateurs de la mission Recherche et enseignement supérieur (MIRES), la mission Enseignement scolaire sur des « quasi-dépenses de titre 2 » (assistants d’éducation, auxiliaires de vie scolaire, contrats aidés, emplois d’avenir professeur, etc.). Le programme 177 – Prévention de l’exclusion et insertion des personnes vulnérables (mission Égalité des territoires, logement et ville) a été exonéré du gel.
 
 Un surgel, décidé en février 2013, a été mis en œuvre en mars pour 2 Md€. Cette mesure de régulation prise tôt dans l’année est décrite par la direction du budget comme le moyen le plus sûr pour assurer un pilotage effectif de la dépense. Elle s’imposait d’autant plus que des dépenses non budgétées en LFI paraissaient désormais inéluctables à cette date (intervention au Mali, mesures en faveur de l’emploi, plan pluriannuel de lutte contre la pauvreté et pour l'inclusion sociale) et qu’un dépassement de 0,8 M€ avait été identifié au niveau du prélèvement sur recettes en faveur de l’Union européenne.
 
-###### Mise en réserve des crédits
-
 <!-- tableau id=p132-t457 pages=132 -->
-Mise en réserve des crédits
+- **Titre** : Mise en réserve des crédits
 
 | en M€ | Titre 2 › AE=CP | Hors titre 2 › AE | Hors titre 2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -3093,12 +2898,11 @@ Mise en réserve des crédits
 | Mouvements de fin de gestion | -323 | -4 224 | -4 265 | -4 547 | -4 588 |
 | Annulations en LFR | -49 | -2 370 | -1 811 | -2 420 | -1 861 |
 | Réserve résiduelle | 3 | 255 | 330 | 258 | 333 |
+
+- **Source** : direction du budget (* FIPH : Fonds État exemplaire et insertion des personnes handicapées dans la fonction publique). 89 La constitution d’une réserve de précaution, prévue par la LOLF, a été quantifiée par l’article 6 de la LPFP pour 2012-2017 : au moins 0,5 % sur les crédits de titre 2 et au moins 5 % sur les autres crédits.
 <!-- /tableau -->
 
-Source : direction du budget (* FIPH : Fonds État exemplaire et insertion des personnes handicapées dans la fonction publique). 89 La constitution d’une réserve de précaution, prévue par la LOLF, a été quantifiée par l’article 6 de la LPFP pour 2012-2017 : au moins 0,5 % sur les crédits de titre 2 et au moins 5 % sur les autres crédits.
-
 <!-- p. 133 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 133
 
@@ -3118,7 +2922,6 @@ Les annulations sur la réserve sont supérieures à celles qui s’étaient pro
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ##### 2 - Une amélioration de la gestion de la réserve de précaution
 
@@ -3133,7 +2936,6 @@ Il n’est pas rare non plus que le dégel, partiel ou total, soit prévu dès l
 [^90]: 90 C’est le cas des programmes 156 – Gestion fiscale et financière de l’État et du secteur public local et 302 – Facilitation et sécurisation des échanges.
 
 <!-- p. 135 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 135
 
@@ -3143,10 +2945,8 @@ La direction du budget applique le principe dit d’« auto-assurance » suivant
 
 Comme le montre le tableau ci-dessous relatif aux mouvements de crédits les plus importants pris dans les décrets d’avance, la LFR et le décret d’annulation du 23 décembre 2013, ce principe a été diversement appliqué91.
 
-###### Principales ouvertures et annulations par mission
-
 <!-- tableau id=p135-t361 pages=135 -->
-Principales ouvertures et annulations par mission
+- **Titre** : Principales ouvertures et annulations par mission
 
 | En M€ | Ouvertures › AE | Ouvertures › CP | Annulations › AE | Annulations › CP |
 | --- | --- | --- | --- | --- |
@@ -3161,9 +2961,9 @@ Principales ouvertures et annulations par mission
 | Recherche et enseignement supérieur | 0,00 | 0,00 | 625,60 | 405,95 |
 | Santé | 156,00 | 156,00 | 65,17 | 65,17 |
 | Travail et emploi | 211,66 | 227,34 | 64,47 | 64,47 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Certaines missions sont « débitrices nettes », c’est-à-dire que les montants ouverts les concernant sont supérieurs aux annulations dont elles ont été l’objet : c’est le cas de la mission Égalité des territoires, logement et ville, les annulations effectuées en LFR ne permettant de gager que partiellement les ouvertures au titre de l’hébergement d’urgence et des aides personnelles au logement, traditionnellement sous-budgétées. De même, les annulations réalisées sur les missions Santé ou Travail et emploi ne permettent pas de compenser totalement les ouvertures sur ces mêmes missions (respectivement pour l’aide médicale d’État, et les contrats aidés et les contrats de génération).
 
@@ -3171,7 +2971,6 @@ Certaines missions sont « débitrices nettes », c’est-à-dire que les montan
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 D’autres sont en revanche « créditrices nettes ». Dans cette catégorie figurent traditionnellement les missions Écologie, développement et aménagement durables, et Aide publique au développement. En 2013, d’autres missions ont contribué au financement du schéma de fin de gestion, ce qu’elles ne faisaient pas les années précédentes ou du moins pas avec la même ampleur : Enseignement scolaire, Gestion des finances publiques et des ressources humaines, Justice, Recherche et enseignement supérieur. Les annulations ont, surtout pour la mission Enseignement scolaire, porté en grande partie sur des crédits de titre 2 destinés au CAS Pensions. Ceci explique en outre que, contrairement aux années précédentes, il n’a pas été nécessaire d’ouvrir des crédits supplémentaires en dépit de la sous-budgétisation du GVT solde.
 
@@ -3186,7 +2985,6 @@ Si la dépense a bien, dans l’ensemble, été contenue, c’est grâce notamme
 [^92]: 92 On relèvera par ailleurs qu’une partie des crédits ouverts par le décret d’avance du 28 novembre 2013 se sont révélés supérieurs aux besoins du ministère de la défense et ont donc fait l’objet d’une fongibilité asymétrique pour 40 M€. C’est l’effet non pas de mesures d’économies mais d’un calibrage « large » des crédits afin de se donner une marge de sécurité et ne pas être obligé de procéder à une ouverture supplémentaire en toute fin d’année, comme cela s’était produit in extremis dans la LFR de décembre 2012.
 
 <!-- p. 137 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 137
 
@@ -3204,7 +3002,6 @@ D’autres économies de constatation ont bénéficié au ministère des affaire
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 b) Les dépenses d’investissement : comme à l’accoutumée, une variable
 
@@ -3227,7 +3024,6 @@ Plusieurs éléments, provenant des comptabilités budgétaire, générale ou na
 [^93]: 93 Ces crédits sont du titre 6 mais ils servent principalement à des opérations d’investissement. 94 Ces reports de charge stricto sensu peuvent se définir comme des dettes contractées à la fin de l’exercice alors même que le service a été fait et la facture reçue. Le paiement n’est pas effectué en raison de l’insuffisance des crédits de paiement.
 
 <!-- p. 139 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 139
 
@@ -3249,7 +3045,6 @@ Une partie des moindres dépenses sur la mission Écologie, développement et am
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 En ce qui concerne la mission Recherche et enseignement supérieur, les principaux reports sur 2014 concernent 40 M€ de CP non versés en fin de gestion à l’ANR (18,4 M€) et à ITER (21,6 M€).
 
@@ -3268,7 +3063,6 @@ L’existence d’une dette persistante de l’administration pénitentiaire à 
 La mission Immigration, asile et intégration présente au titre de l’allocation temporaire d’attente (ATA) versée aux demandeurs d’asile un important report de charges sur 2014 au détriment de Pôle Emploi : celui-97 La délégation générale pour l’armement estime le report de charges sur 2014 directement imputable à ces annulations entre 100 et 200 M€.
 
 <!-- p. 141 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 141
 
@@ -3281,7 +3075,6 @@ Une partie des moindres dépenses constatées sur 2013 résulte donc de décalag
 [^98]: 98 Les subventions européennes à l’agriculture française, soit environ 10 Md€ chaque année, transitent et sont distribuées par des organismes payeurs nationaux. Les comptes de ces organismes, et en particulier la validité de leurs procédures de paiement et de contrôle, leur conformité à la réglementation communautaire, font l’objet de vérifications périodiques se traduisant par un « apurement des comptes ». En cas de non-conformité, d’irrégularités ou d’insuffisance des procédures mises en œuvre, la Commission européenne peut en tirer la conséquence financière, sous forme d’une réduction forfaitaire des subventions attribuées au titre des années ultérieures ; c’est le refus d’apurement.
 
 <!-- p. 143 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 2
 
@@ -3305,7 +3098,6 @@ Le graphique ci-dessous présente les dépenses nettes du budget général de l�
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Dépenses nettes du BG par titre (hors MES et BEI) en M€
 
@@ -3318,7 +3110,6 @@ Le budget général de l’État est donc d’abord un budget de fonctionnement 
 Cette présentation, qui suggère l’idée d’un État absorbé dans le présent et oublieux de préparer l’avenir, doit néanmoins être nuancée. Certaines dépenses de « fonctionnement » peuvent être considérées comme des investissements dans le « capital humain ». Tel est le cas notamment des dépenses consacrées aux missions Recherche et Enseignement supérieur, et Enseignement scolaire qui totalisent 80 Md€, très majoritairement constituées de dépenses de personnel. Si l’on ajoute environ 14 Md€ d’investissements99, ces « dépenses d’avenir » 99 Certaines dépenses relevant du titre 6 peuvent être considérées comme des investissements : elles doivent être rajoutées aux dépenses de titre 5.
 
 <!-- p. 145 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 145
 
@@ -3328,10 +3119,8 @@ représentent près du tiers des dépenses nettes du budget général. Cette pro
 
 La structure des dépenses a connu des infléchissements notables depuis 2006, première année de mise en œuvre de la LOLF.
 
-###### Comparaison des dépenses par titre (2006 et 2013)
-
 <!-- tableau id=p145-t306 pages=145 -->
-Comparaison des dépenses par titre (2006 et 2013)
+- **Titre** : Comparaison des dépenses par titre (2006 et 2013)
 
 | en Md€ | 2006 › Dépense | 2006 › Part respective dans le total | 2013 › 2013 (courant) | 2013 › 2013 (périmètre 2006) | 2013 › Part respective dans le total (périmètre 2006) |
 | --- | --- | --- | --- | --- | --- |
@@ -3343,9 +3132,9 @@ Comparaison des dépenses par titre (2006 et 2013)
 | T6 : dépenses d'intervention | 64,6 | 24,0 % | 65,7 | 65,7 | 22,4 % |
 | T7 : dépenses d'opérations financières | 0,4 | 0,1 % | 1,5 | 1,5 | 0,5% |
 | Total | 269,6 | 100,0 % | 290,5 | 292,9 | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 À périmètre courant, les dépenses de personnel paraissent en légère progression (+ 1,9 Md€) alors que les dépenses de fonctionnement progressent significativement (+ 13,3 Md€), ainsi que la charge de la dette (+ 6 Md€).
 
@@ -3353,7 +3142,6 @@ Cette présentation ne tient cependant pas compte des mesures de décentralisati
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 De leur côté, toujours à périmètre constant, les dépenses de fonctionnement progressent en valeur absolue (+ 3,1 Md€) et restent stables en valeur relative (près de 13 % de la dépense). Les dépenses d’intervention ne progressent que faiblement en valeur absolue (+ 1,1 %) et leur part relative diminue.
 
@@ -3365,22 +3153,19 @@ Les dépenses de fonctionnement analysées ici correspondent aux dépenses de ca
 
 Des gains d’efficience ont pu être trouvés grâce à la poursuite de chantiers de modernisation, telle la dématérialisation des procédures ou l’optimisation des achats notamment informatiques (Gestion des finances publiques et des ressources humaines). De façon plus diffuse, des économies ont été réalisées grâce à la passation de marchés interministériels, à la renégociation de loyers ou au choix d’implantations géographiques moins coûteuses (mission Direction de l’action du gouvernement).
 
-###### Dépenses de fonctionnement (cat. 31), en Md€
-
 <!-- tableau id=p146-t571 pages=146 -->
-Dépenses de fonctionnement (cat. 31), en Md€
+- **Titre** : Dépenses de fonctionnement (cat. 31), en Md€
 
 | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- |
 | 22,95 | 21,32 | 20,53 | 20,73 | 21,80 | 21,73 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Ces économies n’ont toutefois pas permis de réduire les dépenses de fonctionnement par rapport à 2012, qui sont en fait concentrées sur les missions Défense (+ 1 Md€) et plus secondairement Justice (+ 100 M€). La hausse résulte en particulier des OPEX qui se sont traduites par des surcoûts pour le maintien en condition des matériels, les munitions et le
 
 <!-- p. 147 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 147
 
@@ -3404,7 +3189,6 @@ Ces crédits font traditionnellement l’objet de mesures de régulation en gest
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 dépassements de dépenses de personnel par des annulations sur les dépenses de titre 5. Pas plus que les années précédentes, l’exercice 2013 n’a échappé à cette pratique puisque 650 M€ de crédits d’investissement ont été annulés. S’il est moins sensible que sur la mission Défense, un effet d’éviction est également à relever sur les missions Justice et Sécurité, qui ont redéployé des crédits destinés initialement à financer des investissements vers d’autres dépenses.
 
@@ -3427,7 +3211,6 @@ En 2013, les dépenses du titre 2 se sont élevées à 119,60 Md€, après 118,
 Cette baisse de la masse salariale hors pensions s’explique en partie par des transferts de personnels à des opérateurs, en particulier aux établissements d’enseignement supérieur accédant aux responsabilités et
 
 <!-- p. 149 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 149
 
@@ -3443,7 +3226,6 @@ compétences élargies. Comme en 2012, ces établissements ont été plus nombre
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### 3. La fongibilité entre le CAS Pensions et le titre 2 hors CAS
 
@@ -3451,10 +3233,8 @@ Pensions : la baisse de 30 points du taux de cotisation au CAS Pensions en déce
 
 À périmètre constant, l’évolution de la masse salariale de l’État est en léger recul, avec une exécution en 2013 inférieure de 135 M€ à celle de 2012 (-0,17 %).
 
-###### La masse salariale en valeur (exécution en crédits de paiement, en Md€)
-
 <!-- tableau id=p150-t374 pages=150 -->
-La masse salariale en valeur (exécution en crédits de paiement, en Md€)
+- **Titre** : La masse salariale en valeur (exécution en crédits de paiement, en Md€)
 
 | Année | Périmètre courant | Mesures de transfert et de périmètre | Périmètre de l’année précédente › Montant | Périmètre de l’année précédente › Évolution par rapport à l'année précédente à périmètre constant (%) |
 | --- | --- | --- | --- | --- |
@@ -3465,14 +3245,13 @@ La masse salariale en valeur (exécution en crédits de paiement, en Md€)
 | 2011 | 81,4 | 1,6 | 82,9 | 0,48 % |
 | 2012 | 80,8 | 0,6 | 81,4 | 0,07 % |
 | 2013 | 80,3 | 0,4 | 80,7 | -0,17 % |
-<!-- /tableau -->
 
-Source : Données direction du budget, calculs Cour des Comptes. Titre 2 hors CAS pension hors fonds de concours.
+- **Source** : Données direction du budget, calculs Cour des Comptes. Titre 2 hors CAS pension hors fonds de concours.
+<!-- /tableau -->
 
 Le ralentissement de la croissance de la masse salariale à périmètre constant, observé depuis 2009, se confirme : après une progression continue sur la période 2006-2010, la stabilisation amorcée en 2011 marque une rupture de tendance, qui participe de la réalisation de l’objectif du budget triennal, fixé par la LPFP pour 2012-2017, d’une progression cumulée de 1 % de la masse salariale en valeur entre 2012 et 2015 à périmètre constant.
 
 <!-- p. 151 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 151
 
@@ -3510,10 +3289,8 @@ Source : Données direction du budget, calculs Cour des Comptes. Titre 2 hors CA
 
 ##### 2 - Les facteurs soutenant la stabilisation de la masse salariale ne sont néanmoins pas tous pérennes
 
-###### Facteurs d’évolution de la masse salariale
-
 <!-- tableau id=p151-t443 pages=151 -->
-Facteurs d’évolution de la masse salariale
+- **Titre** : Facteurs d’évolution de la masse salariale
 
 | en M€ | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3526,15 +3303,14 @@ Facteurs d’évolution de la masse salariale
 | GVT positif | 1002 | 1040 | 1309 | 1411 | 1325 | 1194 |
 | Mesures « diverses » | 11 | 298 | 469 | 358 | 346 | 406* |
 | Variation de la masse salariale | 600 | 862 | 966 | 426 | 345 | 509* |
-<!-- /tableau -->
 
-Source : Données direction du budget. Ces chiffres ne sont pas rigoureusement identiques à ceux présentés dans le tableau précédent car ils incluent les fonds de concours et mesurent l’évolution annuelle par rapport à l’exécution de l’année antérieure « débasée » de mesures non reconductibles. En 2008 et 2009, les GVT positif et négatif de la mission Défense ne sont pas renseignés.
+- **Source** : Données direction du budget. Ces chiffres ne sont pas rigoureusement identiques à ceux présentés dans le tableau précédent car ils incluent les fonds de concours et mesurent l’évolution annuelle par rapport à l’exécution de l’année antérieure « débasée » de mesures non reconductibles. En 2008 et 2009, les GVT positif et négatif de la mission Défense ne sont pas renseignés.
+<!-- /tableau -->
 
 * En 2013, le fonds de concours de la mission Écologie au titre des ouvriers des parcs et ateliers mis à disposition des collectivités locales a été décontracté entre « débasage » et « rebasage », et donc inclus dans la somme des mesures diverses, traitement différent de celui qui avait été retenu les années précédentes. Hors cet effet, le montant des mesures « diverses » est de 229 M€ et la variation de la masse salariale de 332 M€.
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La décomposition des facteurs concourant à la hausse de la masse salariale permet d’identifier les éléments expliquant sa bonne tenue en 2013 :
 
@@ -3551,7 +3327,6 @@ La décomposition des facteurs concourant à la hausse de la masse salariale per
 En définitive, la bonne tenue de la masse salariale en 2013 résulte à la fois du gel du point, de la réduction de l’enveloppe des mesures catégorielles et des effets des réductions d’effectifs antérieures. Dans le contexte nouveau d’une stabilisation des effectifs, les mesures salariales 104 Ainsi qu’en raison du traitement des fonds de concours, voir la note de bas de tableau précédente.
 
 <!-- p. 153 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 153
 
@@ -3577,7 +3352,6 @@ La LFI pour 2013 prévoyait une baisse de 21 093 ETPT106 des plafonds d’emploi
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Alors que la Cour a recommandé à plusieurs reprises de les inclure dans le plafond d’emplois du ministère de l’Éducation nationale, les assistants d’éducation (55 388 ETPT), qui correspondent pourtant à des emplois permanents, en sont toujours exclus.
 
@@ -3594,14 +3368,11 @@ Le respect du schéma d’emplois résulte de créations nettes d’emplois dans
 [^107]: 107 Il s’agit principalement de l’extension en année pleine des réductions d’effectifs de 2012 : les effets du schéma d’emplois exprimé en ETPT se reportent pour partie sur l’année N+1 lorsque les réductions d’effectifs ont lieu en cours d’année. 108 -2 416 ETP en tenant compte des ajustements de la LFR de fin 2013. 109 À l’Éducation nationale, un peu plus de 13 000 ETP ont été créés depuis la LFR du 16 août 2012, il reste donc près de 41 000 ETP à créer sur la période 2014-2017. 110 Ce schéma d’emplois est toutefois globalement moins exigeant que sur la période précédente : le taux d’effort moyen avait atteint 2,5 % par an sur le même périmètre sur les trois années 2010-2012.
 
 <!-- p. 155 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 155
 
-###### Exemples d’écarts entre prévision et exécution des schémas d’emplois
-
 <!-- tableau id=p155-t191 pages=155 -->
-Exemples d’écarts entre prévision et exécution des schémas d’emplois
+- **Titre** : Exemples d’écarts entre prévision et exécution des schémas d’emplois
 
 | Exemples de mission* | + | Schémas d’emplois › LFI | Schémas d’emplois › Exécution | Schémas d’emplois › Écart |
 | --- | --- | --- | --- | --- |
@@ -3611,7 +3382,7 @@ Exemples d’écarts entre prévision et exécution des schémas d’emplois
 |  | Défense | -7 234 | -7 374 | -140 |
 | › « non prioritaires » | Solidarité, insertion et égalités des chances | -186 | -181 | \+5 |
 
-* liste non exhaustive des missions affectées par des variations d’effectifs. La plupart des missions qui ne figurent pas dans ce tableau sont « non prioritaires » (c’est-à-dire ont vu leurs effectifs baisser en 2013). Source : Données issues des notes d’analyse de l’exécution budgétaire. Lecture : dans la colonne « Écart », un signe négatif signifie que le schéma d’emplois a été respecté.
+- **Note** : * liste non exhaustive des missions affectées par des variations d’effectifs. La plupart des missions qui ne figurent pas dans ce tableau sont « non prioritaires » (c’est-à-dire ont vu leurs effectifs baisser en 2013). Source : Données issues des notes d’analyse de l’exécution budgétaire. Lecture : dans la colonne « Écart », un signe négatif signifie que le schéma d’emplois a été respecté.
 <!-- /tableau -->
 
 ##### c) La qualité des prévisions de départs à la retraite reste insuffisante pour assurer l’exécution du schéma d’emplois
@@ -3628,7 +3399,6 @@ Selon les missions, les écarts jouent dans les deux sens : ainsi, il y a eu 2 8
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Il reste donc nécessaire d’améliorer la qualité et d’homogénéiser les méthodes de prévisions des flux entrées/sorties, même si les changements de comportement induits par les réformes des retraites sont difficiles à modéliser, et de retenir des hypothèses prudentes pour la budgétisation112.
 
@@ -3649,7 +3419,6 @@ En 2013, l’exécution des crédits de masse salariale est proche de de la LFI 
 [^112]: 112 La Cour a mis en évidence ces difficultés de prévision, par exemple dans le cas de la police et de la gendarmerie (voir le rapport public thématique de la Cour « Police et gendarmerie nationales : dépenses de rémunération et temps de travail », mars 2013). 113 La réduction du taux de contribution au CAS Pensions par le décret du 25 novembre 2013 a dégagé des marges de crédits de titre 2, qui ont permis de couvrir une partie des besoins de crédits de rémunération (T2 hors CAS). Seuls les besoins non couverts par ces marges ont donné lieu à des ouvertures de crédits (qualifiées d’ouvertures « nettes ») dans le décret d’avance (voir le rapport de la Cour relatif aux crédits ouverts par décrets d’avance du 28 novembre 2013, établi conformément à l’article 58-6° de la LOLF).
 
 <!-- p. 157 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 157
 
@@ -3673,12 +3442,9 @@ Les dépenses d’intervention de l’État (crédits de titre 6) s’élèvent 
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
-
-###### Les dépenses de titre 6 de plus de 1 Md€ (en Md€ de CP)
 
 <!-- tableau id=p158-t198 pages=158 -->
-Les dépenses de titre 6 de plus de 1 Md€ (en Md€ de CP)
+- **Titre** : Les dépenses de titre 6 de plus de 1 Md€ (en Md€ de CP)
 
 | Programmes | + |  | Principal dispositif | Mission | Mission |  | Exéc. › 2012 |  | Exéc. › 2013 |  | 2013/2012 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3705,12 +3471,11 @@ Les dépenses de titre 6 de plus de 1 Md€ (en Md€ de CP)
 | Recherche scientifique et technologique |  | Recherche |  |  | Recherche et enseignement supérieur | 1,08 |  | 0,90 |  | -16,6 % |  |
 | Total des 15 dispositifs |  |  |  |  |  |  | 47,82 |  | 47,22 |  | -1,2 % |
 | Total titre 6 |  |  |  |  |  |  | 66,15 |  | 65,71 |  | -0,7 % |
+
+- **Source** : Cour des comptes, d’après données Chorus
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
-
 <!-- p. 159 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 159
 
@@ -3728,18 +3493,16 @@ Si la loi de programmation des finances publiques pour 2012-2017 (LPFP), contrai
 
 Les dépenses d’intervention ont diminué de 0,44 Md€ entre 2012 et 2013, prolongeant ainsi une évolution entamée depuis 2011 qui succède aux fortes variations enregistrées entre 2008 et 2010 :
 
-###### Évolution des dépenses de titre 6 à champ courant
-
 <!-- tableau id=p159-t493 pages=159 -->
-Évolution des dépenses de titre 6 à champ courant
+- **Titre** : Évolution des dépenses de titre 6 à champ courant
 
 | Titre 6 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | En Md€ | 64,39 | 74,29 | 79,29 | 67,93 | 66,15 | 65,71 |
 | Évolution annuelle |  | \+15,4 % | \+6,7 % | -14,3 % | -2,6 % | -0,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette légère baisse est cependant à relativiser dans la mesure où plusieurs changements de périmètre l’expliquent pour partie115. Par ailleurs, les quatre principaux programmes (Handicap et dépendance, Aide à l’accès au logement, Accès et retour à l’emploi et Régimes sociaux et de retraite), qui représentent plus d’un tiers des dépenses d’intervention, sont en hausse de 0,6 % en 2013.Il est plus juste dans ces conditions de parler de stabilisation de ces dépenses.
 
@@ -3747,7 +3510,6 @@ Cette légère baisse est cependant à relativiser dans la mesure où plusieurs 
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Cette stabilité globale résulte de mouvements de sens contraires qui soulignent la grande hétérogénéité des dispositifs d’intervention. Ainsi, certaines missions budgétaires, toutes dépenses d’intervention confondues, ont été marquées par une baisse significative de leurs crédits :
 
@@ -3768,7 +3530,6 @@ La mission Égalité des territoires, logement et ville concentre les « dérapa
 [^116]: 116 Pour les AE, l’exécution est en retrait de –1,30 Md€ par rapport à la LFI.
 
 <!-- p. 161 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 161
 
@@ -3776,10 +3537,8 @@ Sur la mission Travail et emploi, le décret d’avance du 28 novembre 2013 a ou
 
 ###### Exécution des crédits de titre 6 sur les principales missions portant
 
-###### des dispositifs d’intervention (en Md€)
-
 <!-- tableau id=p161-t318 pages=161 -->
-des dispositifs d’intervention (en Md€)
+- **Titre** : des dispositifs d’intervention (en Md€)
 
 | Missions | LFI 2013- › AE | LFI 2013- › CP | Exécution 2013 › AE | Exécution 2013 › CP | Exéc. 2013 / LFI › AE | Exéc. 2013 / LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3795,9 +3554,9 @@ des dispositifs d’intervention (en Md€)
 | Enseignement scolaire | 3,60 | 3,63 | 3,71 | 3,74 | 0,11 | 0,12 |
 | Recherche et enseignement supérieur | 4,74 | 4,80 | 4,68 | 4,62 | -0,06 | -0,18 |
 | Total toutes missions (hors R & D) | 66,08 | 65,15 | 65,85 | 65,71 | -0,23 | 0,56 |
-<!-- /tableau -->
 
-Source : Cour des Comptes - PLF 2014
+- **Source** : Cour des Comptes - PLF 2014
+<!-- /tableau -->
 
 Les autres dépassements sont moins significatifs, mais certains présentent un caractère récurrents, tel ceux constatés pour l’aide médicale d’État (mission Santé, + 0,16 Md€ par rapport à la LFI).
 
@@ -3807,7 +3566,6 @@ Les autres dépassements sont moins significatifs, mais certains présentent un 
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 -pour les opérateurs de la mission Écologie, développement et aménagement durables (AFITF, RFF118), une partie des « économies » correspond à des opérations décalées ou au versement différé de la subvention d’équilibre ;
 
@@ -3821,10 +3579,8 @@ La plupart de ces réductions ne se placent pas dans le cadre d’un effort stru
 
 Les dépenses de guichet ont augmenté entre 2012 et 2013, à la différence des dotations réglementées et des dépenses discrétionnaires. Cette situation contraste avec l’évolution enregistrée entre 2011 et 2012 où les dépenses de guichet, réputées moins pilotables avaient diminué tandis que les dépenses discrétionnaires avaient légèrement progressé.
 
-###### Ventilation des dépenses d’intervention en fonction de leur rigidité
-
 <!-- tableau id=p162-t478 pages=162 -->
-Ventilation des dépenses d’intervention en fonction de leur rigidité
+- **Titre** : Ventilation des dépenses d’intervention en fonction de leur rigidité
 
 | En Md€ | 2011 exécuté | 2012 exécuté | 2013 LFI | 2013 exécuté |
 | --- | --- | --- | --- | --- |
@@ -3832,14 +3588,13 @@ Ventilation des dépenses d’intervention en fonction de leur rigidité
 | Crédits d’intervention discrétionnaires | 18,83 | 18,89 | 18,48 | 18,30 |
 | Dotations réglementées | 10,34 | 9,53 | 9,15 | 9,39 |
 | Total des dépenses d’intervention119 | 67,54 | 66,27 | 65,36 | 65,99 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 [^118]: 118 Agence de financement des infrastructures de transport de France (AFITF) et Réseau ferré de France (RFF). 119 Les 3 « labels » utilisés par la direction du budget ne correspondent pas exactement à la nomenclature budgétaro-comptable par titre et catégorie. Ils peuvent incorporer, pour un dispositif donné, des dépenses minoritaires d’un autre titre que le titre 6. Cela explique que les montants du tableau diffèrent légèrement du niveau d’exécution des crédits de titre 6.
 
 <!-- p. 163 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 163
 
@@ -3867,7 +3622,6 @@ La sensibilité sociale ou politique s’attachant à ces dépenses peut faire o
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ##### 2 - Les dépenses de guichet : des dépenses dynamiques mais pour partie pilotables
 
@@ -3882,7 +3636,6 @@ Enfin, même quand il ne possède pas les leviers permettant de moduler la dépe
 [^120]: 120 Ces critères sont précisés dans le décret n° 2011-974 du 16 août 2011 relatif à l’attribution de l’AAH.
 
 <!-- p. 165 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 165
 
@@ -3900,7 +3653,6 @@ De même, une réflexion mérite d’être engagée sur la rationalisation ou la
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La Cour avait de plus insisté sur la nécessité d’éviter les dispositifs concurrents. Certaines subventions de l’État ont été maintenues alors que la compétence a été décentralisée de longue date, comme pour la formation professionnelle. Dans le secteur culturel, la plupart des institutions du spectacle vivant bénéficient de co-financements entre l’État et les collectivités territoriales. De même, dans le secteur de la communication et des industries culturelles, les aides à la lecture publique et aux bibliothèques interviennent parallèlement aux aides issues des collectivités territoriales. C’est également le cas pour le soutien aux 627 radios associatives locales, à hauteur de 29 M€ via le Fonds de soutien à l’expression radiophonique locale (FSER) qui se fait concurremment à l’appui apporté localement par les collectivités territoriales.
 
@@ -3931,7 +3683,6 @@ Enfin, certains opérateurs disposent de ressources propres (droits perçus aupr
 [^121]: 121 Organismes exerçant une activité de service public que l’État contrôle directement et finance majoritairement.
 
 <!-- p. 167 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 167
 
@@ -3947,24 +3698,21 @@ Dans la limite des informations disponibles, les développements suivants s'effo
 
 À périmètre courant, les versements de l’État aux opérateurs ont connu d’importantes variations, d’abord sous l’effet de l’impact du plan de relance et des investissements d’avenir (2010-2011), puis en raison des transferts de masse salariale aux universités dans le cadre de leur passage aux « responsabilités et compétences élargies » (RCE) (2010-2013).
 
-###### Le financement des opérateurs par l'État
-
 <!-- tableau id=p167-t517 pages=167 -->
-Le financement des opérateurs par l'État
+- **Titre** : Le financement des opérateurs par l'État
 
 | En Md€ | Exec. 2010 | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Dotations budgétaires (Périmètre courant) | 63,30 | 35,04 | 39,39 | 40,28 | 40,21 |
 | Ressources fiscales affectées | 8,65 | 9,49 | 9,72 | 9,58 | nd* |
-<!-- /tableau -->
 
-Source : direction du budget (*nd : non disponible).
+- **Source** : direction du budget (*nd : non disponible).
+<!-- /tableau -->
 
 Le ministère chargé du budget n’effectue pas de retraitement de ces données pour présenter des données à périmètre constant sur moyenne période122. Comme les informations contenues dans les documents budgétaires qui permettraient de reconstituer ces changements de périmètre sont dispersées et incomplètes, il est difficile de reconstituer 122 Le « Jaune » consacré aux opérateurs présente à périmètre constant les crédits versés aux opérateurs en comparant le PLF de n+1 à la LFI de n. Il ne s’agit donc pas des données d’exécution.
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 l’évolution des crédits versés par l’État à périmètre constant, sans risque d’erreur.
 
@@ -3989,7 +3737,6 @@ Depuis la LFI 2008, les opérateurs sont soumis à un plafond d’emplois :
 [^123]: 123 Les crédits auparavant imputés sur du titre 2 sont désormais intégrés aux subventions pour charges de service public (titre 3, catégorie 32). 124 Rapport de l’IGF, L’Etat et ses agences, 2012, p. 16. Le raisonnement s’effectue à périmètre constant après de très nombreux retraitements.
 
 <!-- p. 169 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 169
 
@@ -4011,12 +3758,9 @@ Enfin, depuis la LFI pour 2012, une partie des ITAF a été plafonnée. Le produ
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
-
-###### Emplois des opérateurs (2009-2013)
 
 <!-- tableau id=p170-t191 pages=170 -->
-Emplois des opérateurs (2009-2013)
+- **Titre** : Emplois des opérateurs (2009-2013)
 
 | Emplois (ETP) | Exec. 2009 | Exec. 2010 | Exec. 2011 | Exec. 2012 | Exec 2013 | var. 2009-2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4026,9 +3770,9 @@ Emplois des opérateurs (2009-2013)
 | Transferts, mesu-res de périmètre |  | 70 553 | 29 658 | 8 634 | 10 298 |  |
 | Sous plafond (constant) 2009 | 261 303 | 261 699 | 255 295 | 253 817 | 251 344 | -9 959 |
 | Total (constant) | 297 936 | 303 271 | 301 981 | 303 263 | 302 649 | \+ 4 713 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données retraitées, issues de la direction du budget).
+- **Source** : Cour des comptes (données retraitées, issues de la direction du budget).
+<!-- /tableau -->
 
 À périmètre constant, si l’on neutralise ces effets, l’évolution est nettement plus faible (4 713 ETP supplémentaires, soit + 1,6 %). En dépit des recrutements effectués dans les universités et à Pôle emploi (3 000 postes), l’année 2013 est marquée par un léger recul des effectifs, qui n’inverse cependant pas l’évolution d’ensemble constatée sur cinq ans. Cette évolution globalement à la hausse contraste avec celle des effectifs de l’État qui, entre 2009 et 2012, ont reculé de 4,2 % à périmètre constant125.
 
@@ -4041,7 +3785,6 @@ Toutefois, cette baisse est compensée presque totalement par la hausse des effe
 [^125]: 125 On comptait 2 088 767 ETPT en 2009 et 2 002 048 ETPT en 2012 à périmètre 2009, soit une baisse de 86 719 ETPT (retraitements effectués d’après les informations issues des lois de règlement).
 
 <!-- p. 171 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 171
 
@@ -4057,10 +3800,8 @@ Les dépenses de fonctionnement enregistrent une hausse de 11,9 % entre 2009-201
 
 ###### Évolution des dépenses de fonctionnement et de la masse
 
-###### salariale des opérateurs (courant)
-
 <!-- tableau id=p171-t404 pages=171 -->
-salariale des opérateurs (courant)
+- **Titre** : salariale des opérateurs (courant)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -4069,9 +3810,9 @@ salariale des opérateurs (courant)
 | Total dépenses courantes (en Md€) | 27,8 | 35,4 | 40,0 | 41,0 | 42,3 |
 | Masse salariale par ETP (en milliers d'euros) | 47,9 | 57,6 | 62,0 | 63,3 | 64,4 |
 | Évolution de la masse salariale par ETP |  | 20,4 % | 7,6 % | 2,0 % | 1,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (retraitement) et direction du budget.
+- **Source** : Cour des comptes (retraitement) et direction du budget.
+<!-- /tableau -->
 
 Même s’il est difficile d'apprécier l'évolution de la masse salariale, faute d’informations corrigées des effets de périmètre, l'évolution par ETP montre une forte progression entre 2009 et 2010 (+ 20,4 %) qui ne s'explique sans doute pas par le seul impact du transfert de la masse salariale aux universités. Cela conduit à rappeler d’une part la nécessité de mieux évaluer les différents facteurs d’augmentation de la masse salariale, hors effet de périmètre, et d’en rendre compte au Parlement lors de l’examen de la loi de règlement, d’autre part d’étendre les compétences de la CIASSP126 au-delà des 35 opérateurs qui en relèvent actuellement et de la charger d’un rapport annuel sur les opérateurs127.
 
@@ -4079,7 +3820,6 @@ Même s’il est difficile d'apprécier l'évolution de la masse salariale, faut
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### La mise en réserve des dotations budgétaires aux opérateurs
 
@@ -4102,7 +3842,6 @@ En 2013, l’encadrement de la fiscalité affectée129 s’est révélé, comme 
 [^128]: 128 ANR, ADEME, ONERA, CEA, CNES, ANAH, ANRU, ANDRA, ASP. 129 Le montant des taxes affectées effectivement perçues en 2013 n’a pas été communiqué à la Cour. Il n’a donc pu être comparé avec le montant inscrit en LFI.
 
 <!-- p. 173 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 173
 
@@ -4120,7 +3859,6 @@ Cette démarche de suppression de taxes affectées devait être poursuivie tout 
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La démarche de « rebudgétisation » de la fiscalité affectée devrait s’accompagner d’une revue de l’organisation de l’État et de ses opérateurs, sur les bases établies par la circulaire du 9 avril 2013 relative aux modalités d’organisation des services de l’État. En effet, un nombre significatif d’opérateurs ne disposent pas d’une taille critique suffisante pour mener à bien leurs missions de façon efficiente133 tandis que des doublons entre l’État et les opérateurs, ou entre opérateurs (ou d'autres entités) sont nombreux et contribuent à une déperdition de moyens et à une gestion inefficiente.
 
@@ -4135,7 +3873,6 @@ La maîtrise de la dépense a également été facilitée par l’importance des
 [^133]: 133 En 2013, dans son rapport d’étape relatif aux « Agences de petite taille de l’État » (commandé par les ministres de la réforme de l’État et du budget en février 2013 comme suite aux décisions prises lors du CIMAP de décembre 2012), le contrôle général, économique et financier dénombrait 39 opérateurs de moins de 50 ETP.
 
 <!-- p. 175 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 LES DÉPENSES DE L’ÉTAT EN 2013 175
 
@@ -4151,7 +3888,6 @@ Les dotations budgétaires aux opérateurs de l’État ont faiblement progress�
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La Cour formule les recommandations suivantes :
 
@@ -4160,7 +3896,6 @@ Recommandation n° 8 : élargir le périmètre des normes de dépenses aux compt
 Recommandation n° 9 : améliorer et harmoniser les méthodes de prévision du nombre de départs à la retraite (recommandation nouvelle).
 
 <!-- p. 177 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # QUATRIÈME PARTIE
 
@@ -4177,7 +3912,6 @@ Cette partie présente l’appréciation d’ensemble de la Cour sur l’exécut
 -la soutenabilité : il s’agit de vérifier la sincérité des prévisions budgétaires, d’identifier les risques susceptibles d’affecter la dynamique de la dépense et d’apprécier le respect des plafonds de crédits affichés dans le budget triennal.
 
 <!-- p. 179 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 1
 
@@ -4199,7 +3933,6 @@ Selon l’article 32 de la LOLF, « les lois de finances présentent de façon s
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Pas plus en 2013 que les années précédentes, il n’a été constaté d’insincérité de nature à fausser les grandes lignes du budget, et l’on constate même une amélioration sensible de la qualité de la budgétisation dans certains cas (bourses étudiantes, qui n’ont fait l’objet d’aucune ouverture supplémentaire de crédits en gestion, ou dans une moindre mesure allocation aux adultes handicapés). Les sous-budgétisations présentent un caractère ponctuel et sont circonscrites à certaines missions (Défense) ou certains dispositifs (hébergement d’urgence, contribution au FNAL, aide médicale d’État, refus d’apurement communautaire...).
 
@@ -4212,7 +3945,6 @@ En dépit de rebasages parfois importants, certains dispositifs sont affectés p
 [^135]: 135 Décision 2009-585-DC du 6 août 2009 sur la loi de règlement 2008.
 
 <!-- p. 181 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 181
 
@@ -4228,7 +3960,6 @@ La subvention versée au Fonds national des solidarités actives (FNSA) représe
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### B - Les fonds de concours : une traçabilité insuffisante
 
@@ -4255,7 +3986,6 @@ Concernant le suivi des fonds de concours dans Chorus, le constat fait en 2013 e
 [^137]: 137 Sur le programme 203 – Infrastructures et services de transports, 83 % des crédits d’investissement consommés ne sont pas issus de crédits votés (fonds de concours ou crédits reportés).
 
 <!-- p. 183 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 183
 
@@ -4279,7 +4009,6 @@ Les irrégularités relevées en 2013 concernent principalement un nouveau compt
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ### A - Des comptes de concours financiers ne répondant
 
@@ -4296,7 +4025,6 @@ Le même constat peut être fait au sujet du CCF Avances aux collectivités terr
 La situation des deux comptes diffère cependant. La suppression du premier d’entre eux ne pose pas de difficulté technique et l’information du Parlement au sujet des opérations retracées aujourd’hui par le CCF pourrait sans dommages prendre la forme d’annexes au PLF. En revanche, comme la Cour l’indiquait dans le précédent RRGB, il n’existe pas de vecteur budgétaire adéquat qui pourrait se substituer au
 
 <!-- p. 185 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 185
 
@@ -4318,7 +4046,6 @@ La même observation peut être faite au sujet de deux opérations engagées dan
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## III - Les rétablissements de crédits : le recours
 
@@ -4337,7 +4064,6 @@ CAS sont précédées par des engagements (AE) sur la mission Défense du budget
 [^140]: 140 Deux autres irrégularités sont à relever pour les rétablissements de crédits sur les missions Relations avec les collectivités territoriales et Régimes sociaux et de retraite.
 
 <!-- p. 187 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 187
 
@@ -4354,7 +4080,6 @@ Il est d’ailleurs remarquable que le ministre du budget ait donné instruction
 Cette situation confirme la grande porosité entre ces CAS et le budget général (voir la partie relative aux normes de dépenses). Du point de vue de la régularité, elle illustre la nécessité de ne recourir à la procédure des rétablissements de crédits que de manière exceptionnelle.
 
 <!-- p. 189 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 2
 
@@ -4372,7 +4097,6 @@ Depuis la mise en place des indicateurs en 2006, en dépit d’une amélioration
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## I - Pertinence et limites de la démarche de
 
@@ -4397,7 +4121,6 @@ Source : Cour des comptes - Rapport public « La mise en œuvre de la LOLF » - 
 Les indicateurs doivent être pertinents (compréhensibles et en nombre limité mais suffisamment représentatifs des crédits et de la finalité politique du programme, rapportés à un objectif chiffré ambitieux mais réaliste), auditables (la procédure de collecte des données et les changements d’indicateurs ou d’objectifs chiffrés doivent être documentés) et utiles (les indicateurs doivent être effectivement utilisés pour améliorer le service rendu au citoyen ou pour réduire les coûts).
 
 <!-- p. 191 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 191
 
@@ -4415,7 +4138,6 @@ Pour remédier à cette lacune, la direction du budget doit prochainement publie
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ##### 2 - L’insuffisante justification des rectifications d’indicateurs et d’objectifs
 
@@ -4446,7 +4168,6 @@ En introduisant la performance dans la LOLF, le législateur organique souhaitai
 [^142]: 142 1 008 en 2011, 1012 en 2012, 999 en 2013 et 1 025 en 2014.
 
 <!-- p. 193 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 193
 
@@ -4470,7 +4191,6 @@ Pour les missions Justice (pénitentiaire), Recherche et enseignement supérieur
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 La contractualisation qui se développe rejoint ainsi celle avec les organismes de sécurité sociale, sous la forme des « conventions d’objectifs et de gestion (COG) », instituées par l’ordonnance du 24 avril 1996.
 
@@ -4485,7 +4205,6 @@ Quelques cas de contractualisation entre responsables de programmes et de BOP d�
 -pour la mission Économie, la démarche de contractualisation s’est généralisée en 2013 dans les directions dotées de réseaux déconcentrés (directions générales de la concurrence, de la consommation et de la répression des fraudes, de la compétitivité, de l’industrie et des services, et du Trésor), avec l’élaboration de projets stratégiques à moyen terme.
 
 <!-- p. 195 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 195
 
@@ -4513,7 +4232,6 @@ Cette comptabilité, tenue par les ordonnateurs, consiste à retraiter les coût
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ##### 2 - La comptabilité analytique reste à construire
 
@@ -4534,7 +4252,6 @@ L’efficience se mesure grâce à différentes méthodes, dont le coût de revi
 Certaines missions affectent les crédits en s’appuyant sur des outils de contrôle de gestion qui produisent des ratios coût/performance issus de leurs systèmes d’information.
 
 <!-- p. 197 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 197
 
@@ -4556,14 +4273,12 @@ Les indicateurs d’efficience transverses à une mission et rattachés au progr
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’organisation interministérielle et la méthodologie du contrôle de gestion de l’État reposent actuellement sur deux textes : l’arrêté du 27 mars 2007 portant organisation de la direction du budget, qui confie le contrôle de gestion de l’État à cette direction, et une circulaire de février 2003, intitulée « Le contrôle de gestion dans les administrations de l'État - Éléments de méthodologie ». Ces deux textes, placés bas dans la hiérarchie des normes, sont trop anciens pour être correctement adaptés aux potentialités techniques actuelles de Chorus et à la création des centres de services partagés.
 
 Compte tenu de l’enjeu du contrôle de gestion pour la maîtrise des dépenses publiques, son cadre devrait être repensé et faire l’objet d’un décret d’organisation, comme cela a été le cas pour l’audit interne par le décret du 28 juin 2011.
 
 <!-- p. 199 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Chapitre 3
 
@@ -4585,7 +4300,6 @@ D’une part, le rendement des recettes fiscales en 2013 a été inférieur de 3
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Par ailleurs, des enjeux particuliers s’attachent en 2014 aux dépenses fiscales.
 
@@ -4604,7 +4318,6 @@ La chronique de l'impact budgétaire du CICE résulte à la fois des caractéris
 [^144]: 144 Pour un coût total du crédit d’impôt recherche estimé à 5,8 Md€ en PLF 2014. 145 Pour les entreprises autres que les PME, les créances de CIR pour les dépenses d’une année donnée sont imputables sur l’impôt dû au titre de cette même année, et sur l’impôt des trois années ultérieures. Ce n’est qu’au terme de ces trois années que l’entreprise peut demander le remboursement de la fraction de la créance qui n’a pas pu être imputée sur l’impôt.
 
 <!-- p. 201 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 201
 
@@ -4636,7 +4349,6 @@ D’une part, la sélection des investissements publics (dont le décret d’app
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 D’autre part, le respect des autres objectifs n’apparaît pas assuré au vu de l’exercice 2013.
 
@@ -4653,7 +4365,6 @@ Après une baisse de près de 2 Md€ en 2012, le niveau des restes à payer147 
 [^146]: 146 Hors dotations au MES et à la BEI, et hors remboursements et dégrèvements. 147 Les restes à payer correspondent aux autorisations d’engagements consommées qui n’ont pas encore donné lieu à consommation de crédits de paiement.
 
 <!-- p. 203 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 203
 
@@ -4703,7 +4414,6 @@ Les hausses se concentrent principalement sur deux missions :
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Le montant des restes à payer est relativement stable depuis 2009 et se justifie par la nature pluriannuelle de certaines opérations (la mission Défense porte à elle-seule plus de la moitié des restes à payer). Il fait néanmoins peser un risque sur les dépenses des prochains exercices, notamment si les paiements au titre des engagements passés devaient s’accélérer.
 
@@ -4724,7 +4434,6 @@ La mission Défense présente de manière récurrente des risques en matière de
 La stabilisation en valeur des dépenses (y compris celles financées par des recettes exceptionnelles) à 31,38 M€ entre 2014 et 2016 (soit 30,93 Md€ hors provision OPEX), telle que prévue par la loi de programmation militaire (LPM) 2014-2019, représente donc une cible difficile à atteindre, les économies attendues de la poursuite de la baisse des effectifs pouvant être plus que compensées par de nombreux facteurs de surcoûts et de rigidité (hausse des contributions au CAS Pensions, progression des rémunérations, OPEX, engagements sur les programmes d’armement). À cette difficulté s’ajoute l’incertitude sur le calendrier des
 
 <!-- p. 205 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 205
 
@@ -4744,7 +4453,6 @@ Le ministère de l’agriculture continue, de façon récurrente, à ne pas budg
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Les refus d’apurement notifiés par la Commission européenne
 
@@ -4767,7 +4475,6 @@ Les dépenses de la mission Enseignement scolaire en 2013 ont dépassé de 190 M
 Le budget annexe Contrôle et exploitation aériens (BACEA) présente une hausse continue de son endettement. Sa dette a augmenté de 2 % en 2013, atteignant 1,24 Md€. La progression de l’endettement est continue depuis 2009. À court terme, les ressources propres du budget annexe n’augmenteront pas alors que des dépenses d’investissement
 
 <!-- p. 207 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 207
 
@@ -4791,7 +4498,6 @@ L’analyse des encours de l’assurance-crédit octroyée par la Coface avec la
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Du fait de la progression de l’encours des dettes qu’il garantit au bénéfice du secteur financier, le budget de l’État est plus directement exposé qu’autrefois à une déstabilisation du fonctionnement des marchés financiers ou à des difficultés de refinancement des bénéficiaires de sa garantie.
 
@@ -4810,7 +4516,6 @@ Les contrats de partenariat public - privé (PPP) sont des contrats par lesquels
 Ces contrats se traduisent par des dépenses obligatoires, source de rigidités pour l’État durant toute la période de l’engagement.
 
 <!-- p. 209 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 209
 
@@ -4834,7 +4539,6 @@ En 2013, les prélèvements sur recettes au profit de l’Union européenne ont 
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 1,8 Md€ devant solder les dépenses du cadre financier pluriannuel 2007-2013.
 
@@ -4849,7 +4553,6 @@ L’identification des différents risques financiers, qui pour certains sont r�
 [^148]: 148 Engagements n’ayant pas encore donné lieu à paiement. 149 Depuis 2010, la quote-part de la France dans le budget européen se situe entre 16 % et 17 %.
 
 <!-- p. 211 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 L’APPRECIATION D’ENSEMBLE DE LA GESTION BUDGETAIRE 211
 
@@ -4877,7 +4580,6 @@ Sur les dépenses, des risques peuvent être identifiés sur certaines missions,
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Enfin l’analyse de la gestion 2013 témoigne des risques d’une mise en œuvre imparfaite des orientations de la loi de programmation des finances publiques. Si la masse salariale s’est stabilisée en 2013, ce résultat a été permis par l’effet en année pleine de la réduction des effectifs en 2012. Cet effet disparaîtra en 2014, ce qui rendra difficile la poursuite de cette stabilisation et le respect d’un objectif de hausse de 1 % sur la période 2012-2015. Des tensions sont déjà apparues en 2013 sur les dépenses de personnel de la mission Enseignement scolaire. Par ailleurs, les plafonds de dépenses sous normes ont été respectés en 2013 grâce à des réductions des crédits au fil de l’eau, mais sans mise en œuvre de mesures structurelles d’économies produisant des effets pérennes.
 
@@ -4890,7 +4592,6 @@ Recommandation n° 10 : suivre dans Chorus les dépenses exécutées sur les fon
 Recommandation n° 11: ajouter, dans le rapport de présentation annuel joint en annexe au projet de loi de règlement du budget et d’approbation des comptes de l’année, une synthèse des progrès réalisés au cours de l’exercice précédent en matière de comptabilité d’analyse des coûts et de comptabilité analytique (recommandation nouvelle).
 
 <!-- p. 213 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Conclusion générale
 
@@ -4912,7 +4613,6 @@ Les mesures nouvelles ont eu, selon le ministère des finances, un impact presqu
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Un moindre rendement de 3,5 Md€ a été également constaté entre les recettes fiscales exécutées et le montant révisé prévu par la loi de finances rectificative de fin d’année. La moins-value de 1,8 Md€ sur l’impôt sur le revenu est surprenante puisque le produit de cet impôt est connu en septembre.
 
@@ -4929,7 +4629,6 @@ Peu de progrès tangibles peuvent être constatés tant sur la régularité de l
 Les mêmes irrégularités frappent l’exécution budgétaire de 2013 tant en ce qui concerne certaines sous-budgétisations récurrentes ou le suivi des fonds de concours en dépit de quelques progrès, que la gestion de certains comptes spéciaux.
 
 <!-- p. 215 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### CONCLUSION GÉNÉRALE 215
 
@@ -4953,7 +4652,6 @@ Même si les prévisions de recettes fiscales sont frappées d’aléas importan
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Cela ne rend que plus nécessaire, comme la Cour l’indiquait dans son référé du 16 décembre 2013, un effort de transparence accru du ministère des finances en matière de prévision de recettes fiscales (publication d’un document de référence sur les méthodes, réalisation et publication annuelles d’analyses approfondies des écarts).
 
@@ -4972,7 +4670,6 @@ Le niveau de la dette à la fin de l’année  2013 est 2,5 fois plus élevé qu
 Or, cette croissance ininterrompue de la dette fait peser un risque sur le budget de l’État : une augmentation d’un point de pourcentage de l’ensemble des taux entraînerait une hausse immédiate de 2 Md€ de la charge d’intérêt et de 15 Md€ au bout de dix ans. Le niveau très bas des taux d’intérêt accorde un répit provisoire qui doit être mis à profit rapidement pour stabiliser le montant de la dette, puis entamer sa décrue.
 
 <!-- p. 217 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Liste des recommandations de la Cour
 
@@ -4994,7 +4691,6 @@ Recommandation n° 7 : compléter les documents budgétaires (PAP et RAP) en cla
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Recommandation n° 8 : élargir le périmètre des normes de
 
@@ -5007,7 +4703,6 @@ Recommandation n° 10 : suivre dans Chorus les dépenses exécutées sur les fon
 Recommandation n° 11 : ajouter, dans le rapport de présentation annuel joint en annexe au projet de loi de règlement du budget et d’approbation des comptes de l’année, une synthèse des progrès réalisés au cours de l’exercice précédent en matière de comptabilité d’analyse des coûts et de comptabilité analytique (recommandation nouvelle).
 
 <!-- p. 219 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # Le suivi des recommandations
 
@@ -5028,15 +4723,13 @@ La Cour a constaté une meilleure mise en œuvre des recommandations du RRGB pou
 | Refus de mise en oeuvre | 0 | 3 | 2 |
 | Recommandations devenues sans objet | 0 | 2 | 0 |
 | Total | 17 | 17 | 12 |
+
+- **Note** : la cotation "refus" de l'administration de suivre la recommandation formulée par la Cour n’existe dans la base de données Asur que depuis le suivi 2013.
+- **Source** : Cour des comptes
 <!-- /tableau -->
-
-NB : la cotation "refus" de l'administration de suivre la recommandation formulée par la Cour n’existe dans la base de données Asur que depuis le suivi 2013.
-
-Source: Cour des comptes
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Quant aux recommandations formulées dans le RRGB pour 2012, moins d’un an après sa publication, 50 % d’entre elles sont déjà partiellement ou totalement mises en œuvre (contre 41 % des recommandations du RRGB pour 2011).
 
@@ -5047,10 +4740,9 @@ Sur les 231 recommandations formulées dans les 60 analyses au titre de la gesti
 Le nombre des recommandations formulées dans l’ensemble des analyses pour l’exercice 2013 a diminué de 17 % entre 2013 et 2014.
 
 <!-- p. 221 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 <!-- tableau id=p221-t157 pages=221 -->
-LE SUIVI DES RECOMMANDATIONS 221
+- **Titre** : LE SUIVI DES RECOMMANDATIONS 221
 
 | Titre | Numéro de la reco. | Libellé de la recommandation | Suivi 2013 |
 | --- | --- | --- | --- |
@@ -5063,10 +4755,9 @@ LE SUIVI DES RECOMMANDATIONS 221
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 <!-- tableau id=p222-t157 pages=222 -->
-222 COUR DES COMPTES
+- **Titre** : 222 COUR DES COMPTES
 
 | Titre | Numéro de la reco. | Libellé de la recommandation | Suivi 2013 |
 | --- | --- | --- | --- |
@@ -5079,10 +4770,9 @@ LE SUIVI DES RECOMMANDATIONS 221
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 <!-- tableau id=p223-t168 pages=223 -->
-LE SUIVI DES RECOMMANDATIONS 223
+- **Titre** : LE SUIVI DES RECOMMANDATIONS 223
 
 | Titre | Numéro de la reco. | Libellé de la recommandation | Suivi 2013 |
 | --- | --- | --- | --- |
@@ -5097,10 +4787,9 @@ LE SUIVI DES RECOMMANDATIONS 223
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 <!-- tableau id=p224-t157 pages=224 -->
-224 COUR DES COMPTES
+- **Titre** : 224 COUR DES COMPTES
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -5114,7 +4803,6 @@ LE SUIVI DES RECOMMANDATIONS 223
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LE SUIVI DES RECOMMANDATIONS 225
 
@@ -5140,7 +4828,6 @@ De plus, en 2013, toutes les subventions ont été versées aux universités net
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Une nouvelle présentation du tableau de financement
 
@@ -5153,7 +4840,6 @@ En second lieu, les versements opérés à partir du budget général sur les co
 Enfin, la ligne « autres besoins de trésorerie » inclut tous les autres éléments de passage entre la comptabilité budgétaire et la comptabilité de caisse. Auparavant, ces derniers n’étaient pas, en exécution, isolés du déficit budgétaire dans la ligne « impact en trésorerie du solde de la gestion ». Ainsi, comme l’a recommandé la Cour à plusieurs reprises, cette nouvelle présentation du tableau de financement fournit une lecture directe du déficit budgétaire, en prévision comme en exécution, tout en faisant apparaître un besoin de financement qui correspond exactement aux sorties de trésorerie de l’exercice.
 
 <!-- p. 227 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LE SUIVI DES RECOMMANDTATIONS 227
 
@@ -5179,7 +4865,6 @@ La direction du budget précise que la circulaire du 10 mai 2011 relative aux do
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 En 2013, la Cour n’a pas été en mesure de vérifier que tous les opérateurs ont produit un DPG.
 
@@ -5198,7 +4883,6 @@ Selon l’administration, « le rattachement des R&D locaux aux dépenses de l'�
 [^151]: 151 Pour la préparation du PLF 2013, des tableaux ont été ajoutés de manière à mieux identifier les schémas d’emplois arbitrés par programme, en décomposant les mesures permettant de passer du plafond voté en LFI 2012 au plafond proposé au PLF 2013. Pour le PLF 2014, les plafonds d’emploi des opérateurs et catégorie d’opérateurs sont présentés en ETP (équivalent temps plein) mais les PAP présentent pour information les plafonds d’emplois des opérateurs en équivalent temps plein travaillé (ETPT) afin de disposer d’une présentation équivalente à celle de l’État en 2015 (plafond d’emploi en ETPT et schéma d’emploi en ETP).
 
 <!-- p. 229 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### LE SUIVI DES RECOMMANDTATIONS 229
 
@@ -5213,19 +4897,15 @@ La direction du budget précise que le périmètre de la norme a été significa
 [^152]: 152 Une fraction des dépenses de Gestion du patrimoine immobilier de l’État, la totalité des dépenses de Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien.
 
 <!-- p. 231 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # ANNEXES
 
 <!-- p. 233 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES 233
 
-## I - Annexe 1 : Exécution de 2012 et de 2013 par mission du budget général et des budgets annexes
-
 <!-- tableau id=p233-t235 pages=233-234 -->
-I  -  Annexe 1 : Exécution de 2012 et de 2013 par mission du budget général et des budgets annexes
+- **Titre** : I  -  Annexe 1 : Exécution de 2012 et de 2013 par mission du budget général et des budgets annexes
 
 | Missions › Budget général (Md€) | 2012 › AE › LFI | 2012 › AE › Exéc. | 2012 › CP › LFI | 2012 › CP › Exéc. | 2013 › AE › LFI | 2013 › AE › Exéc. | 2013 › CP › LFI | 2013 › CP › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5270,19 +4950,15 @@ I  -  Annexe 1 : Exécution de 2012 et de 2013 par mission du budget général e
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Source : Cour des comptes – Données au 2 mai 2014
 
 <!-- p. 235 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### ANNEXES 235
 
-## II - Annexe 2 : Le solde des comptes spéciaux
-
 <!-- tableau id=p235-t174 pages=235 -->
-II  -  Annexe 2 : Le solde des comptes spéciaux
+- **Titre** : II  -  Annexe 2 : Le solde des comptes spéciaux
 
 | En M€ | LFI 2013 › Recettes | LFI 2013 › Dépenses | Exécution 2013 › Recettes | Exécution 2013 › Dépenses | Ecart Exécution-LFI › Recettes | Ecart Exécution-LFI › Dépenses | Solde exécuté |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5300,12 +4976,9 @@ II  -  Annexe 2 : Le solde des comptes spéciaux
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
-
-###### 236 COUR DES COMPTES
 
 <!-- tableau id=p236-t146 pages=236 -->
-236 COUR DES COMPTES
+- **Titre** : 236 COUR DES COMPTES
 
 | En M€ | LFI 2013 › Recettes | LFI 2013 › Dépenses | Exécution 2013 › Recettes | Exécution 2013 › Dépenses | Ecart Exécution-LFI › Recettes | Ecart Exécution-LFI › Dépenses | Solde exécuté |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5318,12 +4991,11 @@ II  -  Annexe 2 : Le solde des comptes spéciaux
 | Prêts et avances à des particuliers ou à des organismes privés | 12,94 | 25,33 | 5,91 | 33,26 | -7,03 | 7,93 | -27,36 |
 | Avances aux organismes de sécurité sociale | 9 493,34 | 9 493,34 | 9 219,60 | 9 214,16 | -273,74 | -279,18 | 5,44 |
 | Total comptes de concours financiers | 115 273,63 | 114 925,56 | 110 732,74 | 110 942,19 | -4 540,90 | -3 983,37 | -209,46 |
+
+- **Source** : Cour des comptes au 11 avril 2014
 <!-- /tableau -->
 
-Source : Cour des comptes au 11 avril 2014
-
 <!-- p. 237 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES 237
 
@@ -5335,10 +5007,8 @@ Conformément à l’article 30 de la LOLF, l’État tient une comptabilité g�
 
 Le solde budgétaire et le résultat en comptabilité générale peuvent varier significativement :
 
-###### Solde budgétaire et solde en comptabilité générale depuis 2006
-
 <!-- tableau id=p237-t390 pages=237 -->
-Solde budgétaire et solde en comptabilité générale depuis 2006
+- **Titre** : Solde budgétaire et solde en comptabilité générale depuis 2006
 
 | En Md€ | Solde budgétaire | Solde en comptabilité générale |
 | --- | --- | --- |
@@ -5351,21 +5021,18 @@ Solde budgétaire et solde en comptabilité générale depuis 2006
 | 2012 | -87,2 | -94,5 * |
 | 2013 | -75,3 | -59,6 |
 
-* : solde retraité des corrections d’erreurs découvertes ultérieurement et des changements de méthode. Sources : compte général de l’État et situation budgétaire et financière de l’État.
+- **Note** : * : solde retraité des corrections d’erreurs découvertes ultérieurement et des changements de méthode. Sources : compte général de l’État et situation budgétaire et financière de l’État.
 <!-- /tableau -->
 
 La lecture du tableau présenté ci-dessus montre cependant une moindre variabilité du solde en comptabilité générale, par rapport au solde budgétaire.
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Le solde des opérations de l’exercice de l’État en comptabilité générale
 
-###### (en Md€)
-
 <!-- tableau id=p238-t202 pages=238 -->
-(en Md€)
+- **Titre** : (en Md€)
 
 | Au 31 décembre | 2011 retraité | 2012 retraité | 2013 | Variation 2013-2012 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -5378,21 +5045,18 @@ La lecture du tableau présenté ci-dessus montre cependant une moindre variabil
 | Ressources propres (TVA et PNB) de l’Union européenne | -18,0 | -19,8 | -21,9 | -2,1 | -10,6% |
 | Produits régaliens nets | 265,7 | 268,6 | 280,1 | \+11,5 | \+4,3% |
 | Solde des opérations de l’exercice | -83,7 | -94,5 | -59,6 | -13,1 |  |
+
+- **Source** : compte général de l’État de 2013 (comptes 2012 et 2011 retraités « pro forma », c’est-à-dire tenant compte notamment des corrections d’erreurs détectées en 2013 et ayant un impact sur le résultat de 2012 et/ou de 2011).
 <!-- /tableau -->
 
-Source : compte général de l’État de 2013 (comptes 2012 et 2011 retraités « pro forma », c’est-à-dire tenant compte notamment des corrections d’erreurs détectées en 2013 et ayant un impact sur le résultat de 2012 et/ou de 2011).
-
 <!-- p. 239 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### ANNEXES 239
 
 ## IV - Annexe 4 : Évolution des dettes (+) et des créances (-) de l'État à l'égard de la sécurité sociale
 
-## pour les principaux dispositifs (en M€)
-
 <!-- tableau id=p239-t240 pages=239 -->
-pour les principaux dispositifs (en M€)
+- **Titre** : pour les principaux dispositifs (en M€)
 
 | DISPOSITIFS | Situation nette au 31 décembre 2012 | Situation nette au 31 décembre 2013 |
 | --- | --- | --- |
@@ -5423,7 +5087,6 @@ pour les principaux dispositifs (en M€)
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## V - Annexe 5 : Les subventions exceptionnelles
 
@@ -5438,7 +5101,6 @@ La commune de Saint-Théoffrey (Isère) a voté son budget primitif 2013 en dés
 Des subventions exceptionnelles d’un montant total de 1 000 000 € ont été versées à 47 communes forestières du département des Landes. En effet, à la suite de la tempête Klaus du 24 janvier 2009, la mission interministérielle d'expertise des dégâts causés avait recensé les collectivités propriétaires de forêts dont les recettes de fonctionnement dépendent pour au moins 10% des recettes tirées des ventes de bois, qui présentent des pertes de recettes de ventes de bois par rapport à la période de référence des trois années antérieures à la tempête (années 2006 à 2008) et sont à ce titre 153 Les subventions sont imputées sur le programme 122 Concours spécifiques et administration de la mission Relations avec les collectivités territoriales.
 
 <!-- p. 241 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### ANNEXES 241
 
@@ -5454,7 +5116,6 @@ La Commune de Roura connaît des difficultés financières structurelles. Le bud
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## VI - Annexe 6 : Les relations financières entre
 
@@ -5464,24 +5125,20 @@ La Commune de Roura connaît des difficultés financières structurelles. Le bud
 
 Depuis 2005, l’État ne reçoit plus aucun fonds de concours au titre des aides agricoles accordées dans le cadre de la politique agricole commune (PAC). Les fonds reçus à ce titre de l’UE (tableau 1) sont en totalité reversés aux établissements et offices agréés pour la gestion de ces aides. Ils sont comptabilisés par l’État en comptes de tiers.
 
-###### Tableau 1 : Versements de l’UE reçus par l’État au titre de la PAC
-
 <!-- tableau id=p242-t323 pages=242 -->
-Tableau 1 : Versements de l’UE reçus par l’État au titre de la PAC
+- **Titre** : Tableau 1 : Versements de l’UE reçus par l’État au titre de la PAC
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | FEAGA/FEADER154 (FEOGA garantie jusqu’à 2006) | 9 824,8 | 9 545,1 | 9 504,6 | 9 508,3 | 9 544,8 |
-<!-- /tableau -->
 
-Source : DCM-MINEFE et Cour des comptes
+- **Source** : DCM-MINEFE et Cour des comptes
+<!-- /tableau -->
 
 Depuis 2006, s’agissant des fonds structurels, le budget de l’État n’enregistre comme fonds de concours que les fonds versés pour des projets dont il assure la maîtrise d’ouvrage (tableau 2). La grande majorité des fonds structurels reçus par la France (tableau 3) est, elle aussi, comptabilisée par l’État en comptes de tiers et n’a donc pas d’incidence sur les recettes et les dépenses budgétaires.
 
-###### Tableau 2 : Fonds de concours de l’UE constituant des recettes de l’État
-
 <!-- tableau id=p242-t470 pages=242 -->
-Tableau 2 : Fonds de concours de l’UE constituant des recettes de l’État
+- **Titre** : Tableau 2 : Fonds de concours de l’UE constituant des recettes de l’État
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5489,14 +5146,12 @@ Tableau 2 : Fonds de concours de l’UE constituant des recettes de l’État
 | Fonds structurels | 173,5 | 95,3 | 81,4 | 117,5 | 78,5 |
 | Autres | 63,0 | 65,1 | 33,9 | 67,3 | 81,6 |
 | Total | 236,5 | 160,4 | 115,3 | 184,8 | 160,1 |
+
+- **Source** : DCM-MINEFE et Cour des comptes
 <!-- /tableau -->
 
-Source : DCM-MINEFE et Cour des comptes
-
-###### Tableau 3 : Versements de l’UE reçus par l’État au titre des fonds structurels
-
 <!-- tableau id=p242-t572 pages=242 -->
-Tableau 3 : Versements de l’UE reçus par l’État au titre des fonds structurels
+- **Titre** : Tableau 3 : Versements de l’UE reçus par l’État au titre des fonds structurels
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5506,12 +5161,11 @@ Tableau 3 : Versements de l’UE reçus par l’État au titre des fonds structu
 | IFOP (pêche) | 1,5 | 0,03 | 0 | 0 | 0,2 |
 | Total | 1926,8 | 1 367,73 | 1 623,4 | 1 335,2 | 2 305,9 |
 | dt fonds de concours | 173,5 | 95,3 | 81,4 | 117,5 | 78,5 |
+
+- **Source** : DCM-MINEFE et Cour des comptes 154 Fonds européen agricole garantie et fonds agricole de développement rural.
 <!-- /tableau -->
 
-Source : DCM-MINEFE et Cour des comptes 154 Fonds européen agricole garantie et fonds agricole de développement rural.
-
 <!-- p. 243 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES                                                                                                                                   243
 
@@ -5519,10 +5173,8 @@ ANNEXES                                                                         
 
 ###### Tableau 4 : Évolution du prélèvement sur recettes au profit de l’UE
 
-###### (PSRUE) et du total des ressources propres recouvrées pour l’UE
-
 <!-- tableau id=p243-t246 pages=243 -->
-(PSRUE) et du total des ressources propres recouvrées pour l’UE
+- **Titre** : (PSRUE) et du total des ressources propres recouvrées pour l’UE
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -5542,22 +5194,19 @@ ANNEXES                                                                         
 | Total recouvré pour l’UE | 19 994,4 | 19 532,5 | 20 292,7 | 21 030,3 | 24 342,7 |
 | Frais de perception (RPT) | 416,7 | 484,05 | 514,9 | 497,5 | 471,7 |
 | Recouvrements nets des frais de perception | 19 577,7 | 19 048,4 | 19 777,8 | 20 532,8 | 23 871,1 |
-<!-- /tableau -->
 
-Source : DCM-MINEFE et Cour des comptes
+- **Source** : DCM-MINEFE et Cour des comptes
+<!-- /tableau -->
 
 [^155]: 155 RPT : ressources propres traditionnelles. 156 Ressources douanières (RD) nettes du forfait Monaco (1,5 M€ en 2009 et 2008). 157 RD nettes du forfait Monaco (1,7 M€ en 2013 et 2011 ; 1,8 en 2012 ; 1,4 en 2010). 158 Dont un versement de 7,4 M€, le 27 décembre, qui n’a donné lieu, s’agissant du recouvrement des droits de perception de 25 %, qu’à une opération du 1er mars 2012. 159 C’est ce total qui apparaît sur la ligne XV du tableau des produits régaliens nets dans les comptes de l’État. 160 Les « autres prélèvements » recouvrent essentiellement les ajustements à opérer, à la suite de contrôles de la Commission ou de décisions de la CJCE, au titre des ressources douanières communautaires (droits de douane et prélèvements), mais il y a eu, historiquement, certains ajustements liés à la ressource TVA (cf. RRGB pour 2006, note 225, page 310). N’y figurent, toutefois, que des ajustements liés aux ressources propres. Les ajustements liés aux RPT donnent lieu aux frais de perception. Ce n’est pas sur cette ligne que s’imputent les pénalités dues par l’État pour non-respect d’autres aspects du droit communautaire. De tels paiements, en droit, constituent, en effet, pour l’UE, des « autres recettes » et, pour l’État, des charges.
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 En application des dispositions du § I de l’article L. 621-12-1 révisé du code rural, FranceAgriMer est compétent, depuis le 1er avril 2009, pour recouvrer les ressources propres liées au fonctionnement de l’OCM sucre. Ces sommes sont reversées à l’UE par l’État. Cet office a également reçu compétence, en application du § II de l’article précité, pour recouvrer les prélèvements créés par le règlement n°320/2006 du Conseil du 20 février 2006 instituant un régime temporaire de restructuration de l’industrie sucrière. Il n’y a pas eu, en 2013, de recouvrements à effectuer au titre de ce règlement pour l’application duquel, 1 354 M€ ont été recouvrés entre 2007 et 2009. Ces recettes n’étaient pas, juridiquement, des « ressources propres » de l’UE mais des « recettes affectées du FEAGA ». Il en a été tenu compte dans le calcul des avances à demander au titre de la PAC.
 
-###### Tableau 5 : Évolution de l’évaluation du prélèvement 2013 au profit de l’UE ainsi que de l’évaluation des recouvrements de RPT
-
 <!-- tableau id=p244-t358 pages=244 -->
-Tableau 5 : Évolution de l’évaluation du prélèvement 2013 au profit de l’UE ainsi que de l’évaluation des recouvrements de RPT
+- **Titre** : Tableau 5 : Évolution de l’évaluation du prélèvement 2013 au profit de l’UE ainsi que de l’évaluation des recouvrements de RPT
 
 | En M€ | LFI 2013 | Prévision du PLF 2014 | Exécution 2013 | Écarts sur LFI | Écarts sur PLF 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -5570,19 +5219,16 @@ Tableau 5 : Évolution de l’évaluation du prélèvement 2013 au profit de l�
 | Autres versements RNB | - | 0,7 | 1,8 | 1,8 | 1 |
 | Total du prélèvement | 20 435,5 | 22 213,5 | 22 455,9 | 2 020,4 | 242 |
 | Frais de perception RPT | 688,5 | 489,3 | 471,7 | -216,8 | -17,6 |
+
+- **Source** : Direction du budget
 <!-- /tableau -->
 
-Source : Direction du budget
-
 <!-- p. 245 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES 245
 
-###### Tableau 6 : Prélèvement au profit de l’UE : décomposition de l’écart observé entre LFI et exécution
-
 <!-- tableau id=p245-t210 pages=245 -->
-Tableau 6 : Prélèvement au profit de l’UE : décomposition de l’écart observé entre LFI et exécution
+- **Titre** : Tableau 6 : Prélèvement au profit de l’UE : décomposition de l’écart observé entre LFI et exécution
 
 | Synthèse des écarts (en M€) | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -5597,20 +5243,17 @@ Tableau 6 : Prélèvement au profit de l’UE : décomposition de l’écart obs
 | Variation de la participation au financement de la correction britannique | -160 | 143 | -8 | 104 |
 | Exécution | 17 597,6 | 18 231 | 19 052 | 22 456 |
 | Ecart entre l’exécution et la prévision en LFI | -3,06% | -0,02% | \+0,09% | \+9,9% |
-<!-- /tableau -->
 
-Source : Direction du budget et Cour des comptes
+- **Source** : Direction du budget et Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## VII - Annexe 7 : Principales mesures fiscales
 
-## nouvelles de 2013 (en Md€)
-
 <!-- tableau id=p246-t217 pages=246 -->
-nouvelles de 2013 (en Md€)
+- **Titre** : nouvelles de 2013 (en Md€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -5631,12 +5274,11 @@ nouvelles de 2013 (en Md€)
 |  | Taxation des sommes placées en réserve de capitalisation des entreprises d’assurance | 0,80 |
 |  | Lutte contre la fraude pour 1 Md€ au total (0,3 Md€ ISF ; 0,1 Md€ donations ; 0,4 Md€ successions ; 0,2 Md€ impôt sur le revenu) | 1,00 |
 | TICPE et TVA | Contrecoup en 2013 de la baisse des prix des carburants en 2012 | 0,36 |
+
+- **Source** : PLF 2013, Voies et moyens – tome 1 161 L’application du barème aux revenus ayant subi le prélèvement forfaitaire libératoire en 2012 a été censurée par le Conseil constitutionnel. 162 Portant le taux global des prélèvements (IR et prélèvements sociaux) à 75 %, cette mesure a été censurée par le Conseil constitutionnel.
 <!-- /tableau -->
 
-Source : PLF 2013, Voies et moyens – tome 1 161 L’application du barème aux revenus ayant subi le prélèvement forfaitaire libératoire en 2012 a été censurée par le Conseil constitutionnel. 162 Portant le taux global des prélèvements (IR et prélèvements sociaux) à 75 %, cette mesure a été censurée par le Conseil constitutionnel.
-
 <!-- p. 247 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES 247
 
@@ -5648,33 +5290,29 @@ L’analyse détaillée des évolutions par impôt repose sur des éléments enc
 
 Le rendement net de l’impôt sur le revenu en 2013 a été inférieur de 4,9 Md€ à la prévision en LFI.
 
-###### Recettes nettes d’impôt sur le revenu en prévision et exécution en 2013 (Md€)
-
 <!-- tableau id=p247-t325 pages=247 -->
-Recettes nettes d’impôt sur le revenu en prévision et exécution en 2013 (Md€)
+- **Titre** : Recettes nettes d’impôt sur le revenu en prévision et exécution en 2013 (Md€)
 
 | LFI 2013 | LFR 2013 | Exécution 2013 | Ecart avec la LFI | Ecart avec la LFR |
 | --- | --- | --- | --- | --- |
 | 71,9 | 68,8 | 67,0 | -4,9 | -1,8 |
-<!-- /tableau -->
 
-Source : direction du budget ; Cour des comptes.
+- **Source** : direction du budget ; Cour des comptes.
+<!-- /tableau -->
 
 Alors que le rendement en 2012 a été supérieur de 0,5 Md€ à ce qui était attendu en LFI 2013, l’évolution spontanée de 2013 et le rendement des mesures nouvelles ont été inférieurs aux prévisions initiales, respectivement de 2,6 Md€ et de 2,8 Md€.
 
-###### Décomposition de l’évolution de l’impôt sur le revenu (Md€)
-
 <!-- tableau id=p247-t447 pages=247 -->
-Décomposition de l’évolution de l’impôt sur le revenu (Md€)
+- **Titre** : Décomposition de l’évolution de l’impôt sur le revenu (Md€)
 
 |  | Base 2012 | Évolution spontanée | Mesures | Montant 2013 |
 | --- | --- | --- | --- | --- |
 | LFI 2013 | 59,0 | 2,5 | 10,4 | 71,9 |
 | Exécution 2013 | 59,5 | -0,1 | 7,6 | 67,0 |
 | Ecart | 0,5 | -2,6 | -2,8 | -4,9 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes.
+- **Source** : direction du budget ; calculs Cour des comptes.
+<!-- /tableau -->
 
 L’évolution spontanée de l’impôt sur le revenu en 2013 a été négative, de -0,1 Md€, soit une évolution de -0,1 %. La révision à la baisse par rapport à la LFI résulte principalement des facteurs suivants :
 
@@ -5684,7 +5322,6 @@ L’évolution spontanée de l’impôt sur le revenu en 2013 a été négative,
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 a eu un double effet en 2013 : d’une part, les recouvrements sur 2013 ont été légèrement plus faibles qu’en 2012, à émissions données ; d’autre part, les recouvrements sur exercice précédent ont été légèrement moins élevés en 2013 ;
 
@@ -5692,19 +5329,17 @@ a eu un double effet en 2013 : d’une part, les recouvrements sur 2013 ont ét�
 
 Le rendement total des mesures a, quant à lui, été inférieur de 2,8 Md€ à la prévision de la LFI.
 
-###### Rendement des mesures relatives à l’IR en 2013 (Md€)
-
 <!-- tableau id=p248-t324 pages=248 -->
-Rendement des mesures relatives à l’IR en 2013 (Md€)
+- **Titre** : Rendement des mesures relatives à l’IR en 2013 (Md€)
 
 |  | Mesures antérieures | Mesures nouvelles | Mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- | --- |
 | LFI 2013 | 4,2 | 6,2 | 0,0 | 10,4 |
 | Exécution | 3,5 | 4,5 | -0,5 | 7,6 |
 | Ecart | -0,7 | -1,7 | -0,5 | -2,8 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes
+- **Source** : direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 Trois éléments principaux expliquent ce moindre rendement :
 
@@ -5715,7 +5350,6 @@ Trois éléments principaux expliquent ce moindre rendement :
 - enfin, une mesure de périmètre non anticipée en LFI a réduit de 0,5 Md€ le rendement de l’impôt sur le revenu : il s’agit du transfert, au profit des organismes sociaux, du montant des prélèvements sociaux sur les plus-values assujetties à l’exit-tax. L’État recouvre en effet l’ensemble des composantes de cette taxe, à savoir l’impôt sur le revenu et les prélèvements sociaux. Il a l’obligation de verser aux organismes sociaux le montant des prélèvements sociaux dès leur émission, qu’ils aient été recouvrés ou non. Les contribuables pouvant obtenir sous certaines conditions un sursis de
 
 <!-- p. 249 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES                                                                                                                                   249
 
@@ -5731,37 +5365,32 @@ Si les informations sur les revenus du capital et les plus-values immobilières 
 
 Le rendement de l’impôt sur les sociétés a été de 47,2 Md€ en 2013, soit 6,4 Md€ de moins que la prévision de la LFI 2013.
 
-###### Recettes nettes d’impôt sur les sociétés en prévision et exécution en 2013 (Md€)
-
 <!-- tableau id=p249-t527 pages=249 -->
-Recettes nettes d’impôt sur les sociétés en prévision et exécution en 2013 (Md€)
+- **Titre** : Recettes nettes d’impôt sur les sociétés en prévision et exécution en 2013 (Md€)
 
 | LFI 2013 | LFR 2013 | Exécution 2013 | Écart avec la LFI | Écart avec la LFR |
 | --- | --- | --- | --- | --- |
 | 53,5 | 49,7 | 47,2 | -6,4 | -2,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette perte de rendement par rapport à la prévision initiale s’explique par une évolution spontanée de l’IS fortement négative, alors que l’exécution 2012 et le rendement total des mesures ont été légèrement plus élevés que prévu, en incluant la recette exceptionnelle de 2,2 Md€. 164 Un sursis de paiement est accordé lorsque le contribuable transfère son domicile fiscal dans un État membre de l’Union européenne ou dans un autre État partie à l'accord sur l'Espace économique européen ayant conclu une convention avec la France. Lorsque le contribuable transfère son domicile fiscal dans un autre État que ceux cités précédemment, sur demande de l'intéressé et sous réserve de prise de garanties adéquates, un sursis de paiement peut être accordé.
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
-
-###### Décomposition de l’évolution de l’impôt sur les sociétés (Md€)
 
 <!-- tableau id=p250-t191 pages=250 -->
-Décomposition de l’évolution de l’impôt sur les sociétés (Md€)
+- **Titre** : Décomposition de l’évolution de l’impôt sur les sociétés (Md€)
 
 |  | Base 2012 | Évolution spontanée | Mesures | Recette exceptionnelle | Montant 2013 |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | 40,3 | 2,4 | 10,8 |  | 53,5 |
 | Exécution | 40,8 | -5,3 | 9,4 | 2,2 | 47,2 |
 | Écart | 0,5 | -7,7 | -1,4 | 2,2 | -6,4 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes
+- **Source** : direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 L’évolution spontanée de l’IS a été de -5,3 Md€ en 2013. Plusieurs éléments peuvent expliquer cette évolution (ces explications restent provisoires) :
 
@@ -5771,24 +5400,21 @@ L’évolution spontanée de l’IS a été de -5,3 Md€ en 2013. Plusieurs él
 
 - un effet 5ème acompte net 2013 : le 5ème acompte 2013 a été notablement inférieur aux prévisions du PLF pour 2014, ce qui pourrait traduire une surestimation de la croissance du bénéfice fiscal 2013 ou un effet de composition défavorable aux recettes de 5ème acompte de 2013166. L’explication sera affinée au vu des acomptes du premier semestre 2014 dans un premier temps, puis des déclarations individuelles. La moins-value sur le 5ème acompte explique l’essentiel de l’écart entre l’exécution et la prévision de la LFR 2013.
 
-###### Rendement des mesures relatives à l’IS en 2013 (Md€)
-
 <!-- tableau id=p250-t545 pages=250 -->
-Rendement des mesures relatives à l’IS en 2013 (Md€)
+- **Titre** : Rendement des mesures relatives à l’IS en 2013 (Md€)
 
 |  | Mesures antérieures | Mesures nouvelles | Mesures de périmètre et de transfert | Total des mesures | Recette exceptionnelle (Orange) |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | -1,1 | 9,2 | 2,7 | 10,8 |  |
 | Exécution | -1,1 | 8,9 | 1,7 | 9,4 | 2,2 |
 | Écart | 0,0 | -0,4 | -1,0 | -1,4 | 2,2 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes.
+- **Source** : direction du budget ; calculs Cour des comptes.
+<!-- /tableau -->
 
 [^165]: 165 La connaissance du bénéfice fiscal 2012 sera améliorée grâce à l’observation des déclarations fiscales de l’exercice 2012 (non encore disponibles dans leur totalité). 166 Par exemple, une hausse des bénéfices majoritairement dans les petites entreprises non soumises au 5ème acompte.
 
 <!-- p. 251 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES                                                                                                                                   251
 
@@ -5812,21 +5438,18 @@ Le rendement de la TVA en 2013, de 136,3 Md€, a été inférieur de 5,0 Md€ 
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
-
-###### Décomposition de l’évolution de la TVA en 2013 (Md€)
 
 <!-- tableau id=p252-t191 pages=252 -->
-Décomposition de l’évolution de la TVA en 2013 (Md€)
+- **Titre** : Décomposition de l’évolution de la TVA en 2013 (Md€)
 
 |  | Base 2012 | Évolution spontanée | Mesures | Montant 2013 | Croissance |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | 136,7 | 3,1 | 1,4 | 141,2 | 3,3% |
 | Exécution 2013 | 133,4 | 1,4 | 1,5 | 136,3 | 2,1% |
 | Écart | -3,3 | -1,7 | 0,1 | -5,0 |  |
-<!-- /tableau -->
 
-Source : LFI 2013 ; direction du budget ; calculs Cour des comptes
+- **Source** : LFI 2013 ; direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 Les deux tiers de la moins-value sont liés à la base 2012, puisque l’exécution 2012 a été inférieure de 3,3 Md€ à la prévision qui avait été retenue dans la LFI 2013. Cette moins-value provenait d’une évolution spontanée négative de la TVA, qui n’avait pas été anticipée. Cette évolution spontanée négative s’expliquait par une croissance ralentie des emplois taxables, une contribution négative de l’effet de structure (augmentation dans la consommation de la proportion des produits taxés à taux réduit), une accélération des demandes de remboursements de crédits de TVA par les entreprises. A ces effets liés à des causes économiques s’ajoutaient une correction négative liée au décalage entre l’activité économique et les encaissements (la « clé de passage » de la comptabilité nationale à la comptabilité budgétaire168). Une part de l’évolution spontanée négative restait toutefois inexpliquée, pour 1 Md€.
 
@@ -5835,7 +5458,6 @@ En 2013, l’évolution spontanée de la TVA (+1,1 %), a été inférieure à ce
 [^168]: 168 Le rendement de la TVA en comptabilité budgétaire retrace les encaissements de TVA au cours d’un exercice. Puisque la TVA est perçue par l’État au cours du mois qui suit la transaction, la TVA « budgétaire » est en retard d’un mois par rapport à la TVA « économique ». Sur un exercice donné, ce décalage rend logiquement la TVA budgétaire légèrement inférieure à la TVA en comptabilité nationale. Mais à ce décalage d’un mois peuvent s’ajouter des phénomènes d’accélération ou de ralentissement des encaissements induisant un écart entre les taux de croissance des deux TVA.
 
 <!-- p. 253 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES 253
 
@@ -5843,19 +5465,17 @@ ANNEXES 253
 
 Le rendement de la TICPE en 2013, de 13,8 Md€, a été très proche de la prévision de la LFI 2013 (13,7 Md€).
 
-###### Décomposition de l’évolution de la TICPE en 2013 (Md€)
-
 <!-- tableau id=p253-t244 pages=253 -->
-Décomposition de l’évolution de la TICPE en 2013 (Md€)
+- **Titre** : Décomposition de l’évolution de la TICPE en 2013 (Md€)
 
 |  | Base 2012 | Évolution spontanée | Mesures | Montant 2013 | Croissance |
 | --- | --- | --- | --- | --- | --- |
 | LFI 2013 | 13,6 | -0,2 | 0,3 | 13,7 | 0,6% |
 | Exécution 2013 | 13,5 | -0,1 | 0,4 | 13,8 | 1,9% |
 | › Écart | -0,1 | 0,1 | 0,1 | 0,1 |  |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes
+- **Source** : direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 L’exécution 2012 a été légèrement inférieure à la prévision retenue dans la LFI 2013, en raison d’un surcoût de 0,1 Md€ de la baisse de 3 centimes par litre mise en œuvre à partir du 29 août 2012 et jusqu’au 10 janvier 2013. Ce surcoût se retrouve en augmentation du rendement des mesures en 2013, qui comprennent le contrecoup de la baisse des prix. L’évolution spontanée est quant à elle légèrement moins négative que prévu.
 
@@ -5863,17 +5483,15 @@ L’exécution 2012 a été légèrement inférieure à la prévision retenue da
 
 Le rendement des autres recettes fiscales en 2013 a atteint 19,9 Md€, soit 1,6 Md€ de plus que la prévision initiale.
 
-###### Rendement des « autres recettes fiscales » nettes en 2013 (Md€)
-
 <!-- tableau id=p253-t477 pages=253 -->
-Rendement des « autres recettes fiscales » nettes en 2013 (Md€)
+- **Titre** : Rendement des « autres recettes fiscales » nettes en 2013 (Md€)
 
 | Exécution 2012 | LFI 2013 | LFR 2013 | Exécution 2013 | Écart avec la LFI | Écart avec la LFR |
 | --- | --- | --- | --- | --- | --- |
 | 21,2 | 18,3 | 19,7 | 19,9 | 1,6 | 0,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les autres recettes fiscales rassemblent un grand nombre de recettes de nature diverse. Elles regroupent également, en moindres recettes, les remboursements et dégrèvements sur les impôts d’État autres que l’IR, l’IS et la TVA, ainsi que l’ensemble des remboursements et dégrèvements sur les impôts locaux. Les dépenses relatives aux contentieux communautaires (précompte, OPCVM), qui sont rattachées aux remboursements et dégrèvements, viennent ainsi en déduction des autres recettes fiscales.
 
@@ -5881,30 +5499,25 @@ Ces dépenses au titre des contentieux communautaires ont sensiblement amélior�
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 0,2 Md€ sur le contentieux précompte) s’est limitée à 0,13 Md€. Le gain total par rapport à la prévision initiale a donc été de 3,82 Md€169.
 
-###### Impact des contentieux sur les recettes (Md€)
-
 <!-- tableau id=p254-t220 pages=254 -->
-Impact des contentieux sur les recettes (Md€)
+- **Titre** : Impact des contentieux sur les recettes (Md€)
 
 |  | OPCVM | Opérateurs Internet | Précompte | Montant 2013 |
 | --- | --- | --- | --- | --- |
 | LFI | -1,75 | -1,30 | -0,90 | -3,95 |
 | Exécution | -0,33 | 0,00 | \+0,20 | -0,13 |
 | Écart | 1,42 | 1,30 | \+1,10 | 3,82 |
-<!-- /tableau -->
 
-Source : direction du budget ; calculs Cour des comptes
+- **Source** : direction du budget ; calculs Cour des comptes
+<!-- /tableau -->
 
 Ce gain de 3,8 Md€ a été compensé par des pertes nettes sur les autres dépenses, d’un montant global de 2,2 Md€, qui réduisent l’écart par rapport à la LFI à +1,6 Md€.
 
-###### Autres recettes fiscales par catégories en 2013
-
 <!-- tableau id=p254-t360 pages=254 -->
-Autres recettes fiscales par catégories en 2013
+- **Titre** : Autres recettes fiscales par catégories en 2013
 
 | En Md€ | LFI 2013 | Réalisé 2013 |
 | --- | --- | --- |
@@ -5917,9 +5530,9 @@ Autres recettes fiscales par catégories en 2013
 | Remboursement locaux et dégrèvements d'impôts | 10,9 | 11,6 |
 | Total des remboursements et dégrèvements | 20,7 | 18,0 |
 | Autres recettes fiscales nettes | 18,3 | 19,9 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les principaux écarts sont les suivants :
 
@@ -5928,7 +5541,6 @@ Les principaux écarts sont les suivants :
 [^169]: 169 Voir l’analyse de l’exécution budgétaire de la mission Remboursements et dégrèvements.
 
 <!-- p. 255 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES                                                                                                                                   255
 
@@ -5940,14 +5552,11 @@ ANNEXES                                                                         
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## IX - Annexe 9 : La construction d’un agrégat de la
 
-## dépense élargi
-
 <!-- tableau id=p256-t223 pages=256 -->
-dépense élargi
+- **Titre** : dépense élargi
 
 | En M€ | Dépenses 2011 | Dépenses 2012 | Dépenses 2013 | Variation en valeur absolue | Variation en % |
 | --- | --- | --- | --- | --- | --- |
@@ -5973,14 +5582,13 @@ dépense élargi
 | › Prêts et avances à des particuliers ou à des organismes privés | 130,82 | 22,22 | 33,26 | -97,56 | 49,67% |
 | › Avances au fonds d’aide à l’acquisition de véhicules propres | 396,32 |  |  | -396,32 |  |
 | Total | 319 499,15 | 322 833,41 | 322 528,86 | 3 029,71 | 0,95% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’agrégat comprend les dépenses nettes du budget général, celles des budgets annexes, des comptes d’affectation spéciale (CAS) et des comptes de concours financiers (CCF), à l’exception de ceux
 
 <!-- p. 257 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES                                                                                                                                   257
 
@@ -5996,14 +5604,11 @@ Budget annexe Contrôle et exploitation aériens : ses dépenses ont été retra
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ## X - Annexe 10 : Les points faibles des indicateurs
 
-## de performance des missions du budget général
-
 <!-- tableau id=p258-t224 pages=258 -->
-de performance des missions du budget général
+- **Titre** : de performance des missions du budget général
 
 | Missions dont les indicateurs couvrent les crédits de la mission | Missions dont les indicateurs couvrent les crédits de la mission |
 | --- | --- |
@@ -6021,7 +5626,6 @@ de performance des missions du budget général
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ANNEXES                                                                                                                  259
 
@@ -6053,7 +5657,6 @@ Aide publique au développement (programme 110), Gestion des finances publiques 
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 ###### Missions dont les indicateurs manquent de fiabilité
 
@@ -6064,7 +5667,6 @@ On constate encore des risques non maîtrisés de fiabilité tels que les compta
 de performance pour la programmation budgétaire Action extérieure de l'État, Aide publique au développement (programme 110 - Aide économique et financière au développement), Anciens combattants, mémoire et liens avec la nation, Culture, Direction de l'action du gouvernement, Économie, Égalité des territoires, logement et ville, Gestion des finances publiques et des ressources humaines, Justice, Santé, Sécurité civile, Budget annexe Publications officielles et information administrative.
 
 <!-- p. 261 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 # RÉPONSE COMMUNE DU MINISTRE DES FINANCES ET
 
@@ -6073,7 +5675,6 @@ de performance pour la programmation budgétaire Action extérieure de l'État, 
 # PUBLICS
 
 <!-- p. 263 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 REPONSE DES ADMINISTRATIONS                                                                     263
 
@@ -6097,7 +5698,6 @@ Le scénario macroéconomique a été sensiblement révisé depuis la LFI, ce qu
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Ainsi, s’agissant de la taxe sur la valeur ajoutée (TVA), la croissance des emplois taxables a été révisée à la baisse d’environ 2 points, contre 1,2 point pour la croissance du PIB. Concernant l’impôt sur le revenu, la croissance spontanée liée aux revenus catégoriels a été révisée d’environ 3 points. Enfin, en matière d’impôt sur les sociétés, alors que le bénéfice fiscal 2012 aurait été stable, hors mesures nouvelles, la croissance de l’excédent brut d’exploitation des sociétés non financières a été revue de 2,6 points à la baisse en 2013, ce qui a contribué à la moins-value observée sur le 5ème acompte d’impôt sur les sociétés. L’impact du contexte macroéconomique est donc plus important que ce que laisse penser la simple révision de croissance du PIB.
 
@@ -6110,7 +5710,6 @@ En matière de dépenses, nous soulignons le constat, partagé par la Cour, d’
 Concernant la masse salariale, l’exécution 2013 fait également apparaître, comme le souligne la Cour, les résultats de l’effort de maitrise de la dépense engagé, avec pour la première fois une légère baisse des dépenses de personnel d’exécution à exécution, à champ constant.
 
 <!-- p. 265 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 REPONSE DES ADMINISTRATIONS                                                                     265
 
@@ -6128,6 +5727,5 @@ Par ailleurs, la Cour pointe ce qu’elle qualifie d’irrégularités, notammen
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Le budget de l'État en 2013 Résultats et gestion – mai 2014 -->
 
 Concernant le suivi des opérateurs au plan budgétaire, la Cour salue l’intégration des taxes affectées plafonnées au sein de la norme de dépense, qui constitue en effet une étape importante dans l’appréhension et le pilotage global des ressources allouées aux opérateurs. Le budget triennal 2015-2017 sera l’occasion, comme le recommande la Cour, d’étendre le plafonnement, de renforcer le suivi pluriannuel des moyens alloués à ces entités, et d’engager une démarche ambitieuse de simplification du paysage des opérateurs et de rebudgétisation des taxes qui leur sont affectées.

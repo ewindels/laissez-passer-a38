@@ -150,10 +150,8 @@ La mission a porté plusieurs dépenses manifestant le soutien du Gouvernement a
 <!-- p. 9 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Relations avec les collectivités territoriales Mission 9 -->
 
-### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p009-t136 pages=9 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -170,10 +168,8 @@ La LFR 3 pour 2020 a créé, dans le cadre du plan de relance, une dotation exce
 
 L’efficacité des dotations d’investissement de l’État aux collectivités territoriales peut être mesurée par l’effet de levier. Il s’agit alors d’évaluer le volume des investissements ayant bénéficié de subventions et de s’assurer que celles-ci exercent un effet incitatif. Par l'attribution de subventions à l'investissement local, l’État cherche, selon les spécificités et règles de gestion propres à chaque dotation, à soutenir des projets à la fois structurants pour les collectivités territoriales et s'inscrivant dans les domaines d'intervention qu'il veut promouvoir à travers les champs de dépenses légalement éligibles aux dotations.
 
-### Indicateur 1.1 : Pourcentage de projets bénéficiant d'un effet de levier optimisé (P119)
-
 <!-- tableau id=p009-t503 pages=9 -->
-Indicateur 1.1 : Pourcentage de projets bénéficiant d'un effet de levier optimisé (P119)
+- **Titre** : Indicateur 1.1 : Pourcentage de projets bénéficiant d'un effet de levier optimisé (P119)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -208,7 +204,7 @@ Cette péréquation peut être verticale (de l’échelon national vers l’éch
 ### Indicateur 2.1 : Contribution de la péréquation verticale à la réduction des écarts de richesses
 
 <!-- tableau id=p010-t459 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -238,7 +234,7 @@ S’agissant des nouveaux indicateurs départementaux, une progression est égal
 ### Indicateur 2.2 : Volumes financiers relatifs consacrés à la péréquation verticale
 
 <!-- tableau id=p011-t237 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -272,7 +268,7 @@ Le comité des finances locales pourra majorer la progression de ces dotations l
 ### Indicateur 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
 <!-- tableau id=p012-t144 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -471,7 +467,7 @@ Pour illustrer cet objectif, sept indicateurs ont été retenus pour 2022 :
 ### INDICATEUR mission 1.1 – Pourcentage de projets bénéficiant d'un effet de levier optimisé
 
 <!-- tableau id=p019-t730 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,7 +494,7 @@ Dès lors, la fourchette de la cible de la DETR pour 2022 a été élargie afin 
 ### INDICATEUR 1.2 – Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique
 
 <!-- tableau id=p020-t525 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -527,7 +523,7 @@ A noter que le plan de relance peut influer sur la cible de cet indicateur en 20
 ### INDICATEUR 1.3 – Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p021-t384 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,7 +554,7 @@ En 2020, il était de 16,94 mois et de 18,24 mois en 2019, soit une amélioratio
 ### INDICATEUR 1.4 – Effet de levier de la DSIL
 
 <!-- tableau id=p022-t163 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -580,7 +576,7 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 ### INDICATEUR 1.5 – Effet de levier de la DPV
 
 <!-- tableau id=p022-t474 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,7 +601,7 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 ### INDICATEUR 1.6 – Effet de levier de la DETR
 
 <!-- tableau id=p023-t158 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -629,7 +625,7 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 ### INDICATEUR 1.7 – Effet de levier de la DSID
 
 <!-- tableau id=p023-t502 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -657,10 +653,8 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p024-t262 pages=24 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -675,10 +669,8 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 | Total | 4 324 256 165 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t470 pages=24 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -698,10 +690,8 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t263 pages=25 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -716,10 +706,8 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 | Total | 3 981 264 203 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t471 pages=25 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -737,10 +725,8 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accord
 <!-- p. 26 -->
 <!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t226 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -756,10 +742,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p027-t286 pages=27 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -789,10 +773,8 @@ Enfin, la DSIL de droit commun (action n°1) est exceptionnellement abondée de 
 
 Par ailleurs, le dispositif de remboursement des masques s’éteint en 2022, l’intégralité des demandes d’aides formulées par les collectivités pour l’achat de masques réalisés en 2020 ayant fini d’être payé en 2021 . Quant à la DSIL exceptionnelle, dont les AE ont été ouvertes dans la troisième loi de finances rectificative pour 2020, elle devrait également s’éteindre progressivement au fur et à mesure de la réalisation des projets subventionnés. 276 M€ de CP de DSIL exceptionnelle sont inscrits en PLF pour 2022.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p028-t240 pages=28 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -802,10 +784,8 @@ TRANSFERTS EN CRÉDITS
 | DGD des départements - ajustement non pérenne de la compensation financière | ► 217 |  |  |  | -156 156 | -156 156 | -156 156 | -156 156 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p028-t406 pages=28 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -821,20 +801,16 @@ TRANSFERTS EN ETPT
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p029-t318 pages=29 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 4 985 104 358 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 4 497 688 633 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 3 825 653 459 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 5 657 139 532 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p029-t434 pages=29 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -846,10 +822,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 4 001 341 273 1 782 318 318 1 241 981 515 2 955 754 591
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p029-t669 pages=29 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -882,10 +856,8 @@ Les AE sont notifiées et engagées lors de l’octroi de la subvention, tandis 
 
 ### ACTION 50,4 %
 
-### 01 – Soutien aux projets des communes et groupements de communes
-
 <!-- tableau id=p031-t242 pages=31 -->
-01 – Soutien aux projets des communes et groupements de communes
+- **Titre** : 01 – Soutien aux projets des communes et groupements de communes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -957,10 +929,8 @@ La dotation « protection fonctionnelle », créée en LFI 2020 pour un montan
 
 Le montant prévu pour 2022 est stable.
 
-### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p033-t544 pages=33 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- |
@@ -968,10 +938,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total |  | 276 073 112 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t690 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -985,10 +953,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 ### ACTION 3,1 %
 
-### 02 – Dotation générale de décentralisation des communes
-
 <!-- tableau id=p034-t164 pages=34 -->
-02 – Dotation générale de décentralisation des communes
+- **Titre** : 02 – Dotation générale de décentralisation des communes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1024,10 +990,8 @@ Ainsi, pour les communes et leurs groupements, les transferts de compétences on
 
 - au titre du transfert de compétence prévu à l’article L.631-7-1 du code de la construction et de l’habitat (0,5 M€).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t729 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1041,10 +1005,8 @@ Ainsi, pour les communes et leurs groupements, les transferts de compétences on
 
 ### ACTION 5,4 %
 
-### 03 – Soutien aux projets des départements et des régions
-
 <!-- tableau id=p035-t178 pages=35 -->
-03 – Soutien aux projets des départements et des régions
+- **Titre** : 03 – Soutien aux projets des départements et des régions
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1068,10 +1030,8 @@ Enfin, le Gouvernement a, au mois d'octobre 2019, annoncé un plan d'action mass
 
 Dans ce même objectif, l'action n°3 est abondée, à titre exceptionnel, de 20M€ d'AE qui seront attribués sous la forme d'une dotation pour soutenir des investissements portés par le conseil départemental de Seine-Saint-Denis en cohérence avec ce plan d'action. 10M€ d’AE et 10 M€de CP, ouverts à cet effet, seront versés au département en 2022. 10 M€ seront reportés en 2023,
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t709 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1085,10 +1045,8 @@ Dans ce même objectif, l'action n°3 est abondée, à titre exceptionnel, de 20
 
 ### ACTION 7,3 %
 
-### 04 – Dotation générale de décentralisation des départements
-
 <!-- tableau id=p036-t175 pages=36 -->
-04 – Dotation générale de décentralisation des départements
+- **Titre** : 04 – Dotation générale de décentralisation des départements
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1104,10 +1062,8 @@ La DGD des départements prend également en compte les mouvements financiers r�
 
 En 2022, une dotation exceptionnelle de l’État d’un montant de 51,6 M€ sera versée aux départements, afin de compenser les pertes sur le dispositif de compensation péréquée (DCP). Le montant du DCP en année N correspond aux frais de gestion collectés sur le montant N-1 de la taxe foncière sur les propriétés bâties (TFPB). Or, dans le cadre de la baisse des impôts de production, la loi de finances pour 2021 prévoit une diminution de la TFPB, laquelle affectera mécaniquement les frais de gestion perçus en 2022.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t580 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1118,10 +1074,8 @@ En 2022, une dotation exceptionnelle de l’État d’un montant de 51,6 M€ se
 
 ### ACTION 27,9 %
 
-### 05 – Dotation générale de décentralisation des régions
-
 <!-- tableau id=p036-t731 pages=36 -->
-05 – Dotation générale de décentralisation des régions
+- **Titre** : 05 – Dotation générale de décentralisation des régions
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1148,10 +1102,8 @@ Elle comprend notamment :
 
 Depuis 2021, 292 659 123 € supplémentaires sont inscrits dans cette action au profit des conseils régionaux au titre de la formation professionnelle. Depuis la LFI pour 2014 (article 41), les régions bénéficiaient notamment du versement des frais de gestion de la taxe d’habitation, de la cotisation sur la valeur ajoutée des entreprises (CVAE) et de la cotisation foncière des entreprises (CFE) en compensation de l’exercice des compétences régionales en matière de formation professionnelle. En raison de la suppression de la taxe d’habitation, le G du V de l’article 16 de la LFI pour 2020 prévoit à compter de 2021 de substituer aux frais de gestion de la taxe d’habitation une dotation de l’État d’un montant égal aux frais versés en 2020 aux régions, à savoir 292,7 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t629 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1165,10 +1117,8 @@ Depuis 2021, 292 659 123 € supplémentaires sont inscrits dans cette action 
 
 ### ACTION 5,9 %
 
-### 06 – Dotation générale de décentralisation concours particuliers
-
 <!-- tableau id=p038-t164 pages=38 -->
-06 – Dotation générale de décentralisation concours particuliers
+- **Titre** : 06 – Dotation générale de décentralisation concours particuliers
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1225,10 +1175,8 @@ Depuis 2021 trois dotations budgétaires ont été créées sur le programme 119
 
 - la dotation de compensation de taxe la additionnelle spéciale annuelle (TASA) pour la région Île-de-France.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t679 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1242,10 +1190,8 @@ Depuis 2021 trois dotations budgétaires ont été créées sur le programme 119
 
 ### ACTION 0,0 %
 
-### 08 – Concours exceptionnels pour l'achat de masques
-
 <!-- tableau id=p040-t164 pages=40 -->
-08 – Concours exceptionnels pour l'achat de masques
+- **Titre** : 08 – Concours exceptionnels pour l'achat de masques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1257,10 +1203,8 @@ Dans la perspective du premier déconfinement du 11 mai 2020, une mesure de sout
 
 ### ACTION 0,0 %
 
-### 09 – Dotation de soutien à l'investissement local exceptionnelle
-
 <!-- tableau id=p040-t390 pages=40 -->
-09 – Dotation de soutien à l'investissement local exceptionnelle
+- **Titre** : 09 – Dotation de soutien à l'investissement local exceptionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1272,10 +1216,8 @@ Dans la perspective du premier déconfinement du 11 mai 2020, une mesure de sout
 
 Au 31 décembre 2020, 574 M€ d’AE ont été engagées et 9,4 M€ en CP, marquant un soutien puissant aux projets des collectivités et à la relance de l’activité. La totalité du reliquat des AE a été obtenue en report de 2020 sur 2021. Pour 2022, 276 M€ de CP de DSIL exceptionnelle ont été inscrits en PLF. Cette dotation devrait s’éteindre progressivement au fur et à mesure de la réalisation des projets subventionnés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t644 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1337,7 +1279,7 @@ Cette fusion a permis de créer une dotation unique, la dotation de solidarité 
 ### INDICATEUR 1.1 – Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p043-t414 pages=43 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1361,10 +1303,8 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p044-t262 pages=44 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1374,10 +1314,8 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 | Total | 1 100 126 | 1 210 000 | 256 776 008 | 259 086 134 | 76 936 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t411 pages=44 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1392,10 +1330,8 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p045-t263 pages=45 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1405,10 +1341,8 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 | Total | 551 826 | 85 000 | 193 517 179 | 194 154 005 | 76 936 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t411 pages=45 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1421,10 +1355,8 @@ L’indicateur pour l’année 2021 devrait dépasser la prévision inscrite au 
 <!-- p. 46 -->
 <!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p046-t226 pages=46 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1444,10 +1376,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p047-t286 pages=47 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,10 +1389,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p047-t523 pages=47 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1478,20 +1406,16 @@ TRANSFERTS EN CRÉDITS
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p048-t321 pages=48 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
 | 121 551 051 | 0 | 336 411 903 | 239 468 785 | 218 494 169 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p048-t437 pages=48 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2021 | CP 2022 › CP demandés sur AE antérieures à 2022 CP PLF CP FdC et AdP | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2022 | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2022 | CP au-delà de 2024 › Estimation des CP au-delà de 2024 sur AE antérieures à 2022 |
 | --- | --- | --- | --- | --- |
@@ -1513,10 +1437,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 43,1 %
 
-### 01 – Aides exceptionnelles aux collectivités territoriales
-
 <!-- tableau id=p049-t242 pages=49 -->
-01 – Aides exceptionnelles aux collectivités territoriales
+- **Titre** : 01 – Aides exceptionnelles aux collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1561,10 +1483,8 @@ Afin d’améliorer les conditions d’exercice du mandat des élus locaux, la l
 
 A la suite de la tempête Alex survenue dans les Alpes-Maritimes en octobre 2020, un fonds de reconstruction exceptionnel a été institué afin de soutenir des projets de reconstruction en complément de la dotation de solidarité en faveur de l’équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques, notamment projets destinés à assurer la résilience et le développement des vallées sinistrées. Le montant des crédits ouverts en première loi de finances rectificative en 2021 pour abonder ce fonds a été de 34,7 M€ en autorisations d’engagement et de 10,5 M€ en crédits de paiement. En 2022, il est prévu une ouverture de 66,1 M€ en autorisations d’engagement et à 30,8 M€ en crédits de paiement.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t403 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1575,10 +1495,8 @@ A la suite de la tempête Alex survenue dans les Alpes-Maritimes en octobre 2020
 
 ### ACTION 0,9 %
 
-### 02 – Administration des relations avec les collectivités territoriales
-
 <!-- tableau id=p050-t568 pages=50 -->
-02 – Administration des relations avec les collectivités territoriales
+- **Titre** : 02 – Administration des relations avec les collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1586,10 +1504,8 @@ A la suite de la tempête Alex survenue dans les Alpes-Maritimes en octobre 2020
 | Crédits de paiement | 0 | 2 148 451 | 2 148 451 | 76 936 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t693 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1634,10 +1550,8 @@ Néanmoins les crédits transférés ne permettent d’assurer ni le financement
 
 ### ACTION 56,0 %
 
-### 04 – Dotations Outre-Mer
-
 <!-- tableau id=p052-t164 pages=52 -->
-04 – Dotations Outre-Mer
+- **Titre** : 04 – Dotations Outre-Mer
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1645,10 +1559,8 @@ Néanmoins les crédits transférés ne permettent d’assurer ni le financement
 | Crédits de paiement | 0 | 145 176 008 | 145 176 008 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t303 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1726,7 +1638,7 @@ La loi organique relative aux lois de finances ne prévoit pas l’obligation de
 ### OBJECTIF 1 : GARANTIR UNE GESTION DES DOTATIONS ADAPTÉE AUX CONTRAINTES DES COLLECTIVITÉS LOCALES
 
 <!-- tableau id=p058-t302 pages=58 -->
-INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
+- **Titre** : INDICATEUR 1.1 : Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année (du point de vue de l’usager)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2022 prévision | 2023 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1746,7 +1658,7 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 La prévision pour 2021 reste stable et correspond à la cible fixée pour 2020.
 
 <!-- tableau id=p058-t610 pages=58 -->
-INDICATEUR 1.2 : Dates de communication des dotations (du point de vue de l’usager)
+- **Titre** : INDICATEUR 1.2 : Dates de communication des dotations (du point de vue de l’usager)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2022 prévision | 2023 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1808,7 +1720,7 @@ Le fonds national de péréquation des ressources perçues par les régions (184
 INDICATEUR 2.1 : Volumes financiers relatifs consacrés à la péréquation verticale
 
 <!-- tableau id=p060-t260 pages=60 -->
-Mission (du point de vue du citoyen)
+- **Titre** : Mission (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2022 prévision | 2023 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1842,7 +1754,7 @@ Le comité des finances locales pourra majorer la progression de ces dotations l
 INDICATEUR 2.2 : Contribution de la péréquation à la réduction des écarts de richesse
 
 <!-- tableau id=p061-t161 pages=61 -->
-Mission (du point de vue du citoyen)
+- **Titre** : Mission (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2022 prévision | 2023 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1869,7 +1781,7 @@ S’agissant des nouveaux indicateurs départementaux, une progression est égal
 INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale
 
 <!-- tableau id=p061-t700 pages=61-62 -->
-Mission (du point de vue du citoyen)
+- **Titre** : Mission (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2022 prévision | 2023 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1915,7 +1827,7 @@ Il s’agit de veiller à ce que les groupements à fiscalité propre soient eff
 INDICATEUR 3.1 : Niveau du CIF (communautés d’agglomération, communautés de communes à fiscalité professionnelle unique et à fiscalité additionnelle)
 
 <!-- tableau id=p063-t184 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | Indicateur de contexte | Tendance attendue pour l’évolution | 2019 réalisation | 2020 réalisation | 2021 prévision PAP 2021 | 2021 prévision actualisée | 2022 prévision | 2023 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

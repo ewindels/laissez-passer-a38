@@ -600,7 +600,7 @@ Les temps dédiés permettent la mise en place d’actions d’accompagnement et
 ## INDICATEUR P141-325-325
 
 <!-- tableau id=p021-t341 pages=21 -->
-Mixité des filles et des garçons dans les formations technologiques et professionnelles (du point de vue du citoyen)
+- **Titre** : Mixité des filles et des garçons dans les formations technologiques et professionnelles (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -675,7 +675,7 @@ Le second indicateur repris du programme 143 permet de suivre deux finalités de
 Une approche « genre » de cet indicateur concernant les jeunes scolarisés dans l'enseignement agricole permet de repérer les écarts qui subsistent entre les filles et les garçons :
 
 <!-- tableau id=p023-t410 pages=23 -->
-Taux de réussite aux examens
+- **Titre** : Taux de réussite aux examens
 
 |  | Hommes | Session définitive 2018 | Session définitive 2018 › Femmes | Session définitive 2018 › Ensemble |
 | --- | --- | --- | --- | --- |
@@ -685,11 +685,11 @@ Taux de réussite aux examens
 | › CAPA | 95,06% |  | 96,33% | 95,64% |
 | › Moyenne pondérée | 83,88% |  | 87,41% | 85,54% |
 
-Source : MAAF-DGER et MEN-DEPP.
+- **Source** : MAAF-DGER et MEN-DEPP.
 <!-- /tableau -->
 
 <!-- tableau id=p023-t567 pages=23 -->
-Taux d'insertion professionnelle
+- **Titre** : Taux d'insertion professionnelle
 
 | Insertion à 7 mois (enquête 2018 sur les sortants des classes terminales de la voie scolaire de l'enseignement technique agricole en 2017) | Taux d'emploi des sortants de l'enseignement technique agricole* › Hommes | Taux d'emploi des sortants de l'enseignement technique agricole* › Femmes | Taux d'emploi des sortants de l'enseignement technique agricole* › Ensemble |
 | --- | --- | --- | --- |
@@ -703,9 +703,8 @@ Taux d'insertion professionnelle
 | ››› Bac pro (diplômés 2012, enquêtés en 2015) | 85,1% | 78,2% | 82,1% |
 | ››› CAPA (diplômés en 2014, enquêtés en 2017) | 78,2% | 71,8% | 75,8% |
 
-Source : MAA-DGER et AgroSupDijon - Eduter.
-
-* L'indicateur d'insertion professionnelle a été modifié pour l'enquête d'insertion à 7 mois afin de l'aligner avec l'indicateur équivalent calculé par le Ministère de l'Education nationale. Il ne s'agit plus d'un taux net d'emploi mais d'un taux d'emploi (les inactifs sont compris dans le dénominateur), ce qui a pour effet de diminuer le taux. De plus, l'indicateur n'est plus uniquement calculé sur les sortants diplômés, mais aussi sur les sortants non diplômés. Ces deux changements ont pour effet de baisser les taux, mais seront plus facilement comparables avec ceux calculés par le MEN.
+- **Source** : MAA-DGER et AgroSupDijon - Eduter.
+- **Note** : * L'indicateur d'insertion professionnelle a été modifié pour l'enquête d'insertion à 7 mois afin de l'aligner avec l'indicateur équivalent calculé par le Ministère de l'Education nationale. Il ne s'agit plus d'un taux net d'emploi mais d'un taux d'emploi (les inactifs sont compris dans le dénominateur), ce qui a pour effet de diminuer le taux. De plus, l'indicateur n'est plus uniquement calculé sur les sortants diplômés, mais aussi sur les sortants non diplômés. Ces deux changements ont pour effet de baisser les taux, mais seront plus facilement comparables avec ceux calculés par le MEN.
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -714,7 +713,7 @@ Source : MAA-DGER et AgroSupDijon - Eduter.
 ## INDICATEUR P141-336-335
 
 <!-- tableau id=p024-t177 pages=24 -->
-Poursuite d'études des nouveaux bacheliers (du point de vue du citoyen)
+- **Titre** : Poursuite d'études des nouveaux bacheliers (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -764,7 +763,7 @@ A partir de 2018, le taux de poursuite global et par sexe, est calculé hors dou
 ## INDICATEUR P143-404-405
 
 <!-- tableau id=p024-t739 pages=24-25 -->
-Taux d'insertion professionnelle (du point de vue du citoyen)
+- **Titre** : Taux d'insertion professionnelle (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -877,7 +876,7 @@ Les crédits mobilisés sur la part territoriale du CNDS pour les différentes p
 ## INDICATEUR P219-775-775
 
 <!-- tableau id=p028-t158 pages=28 -->
-Pratique sportive des publics prioritaires (du point de vue de l'usager)
+- **Titre** : Pratique sportive des publics prioritaires (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -924,7 +923,7 @@ Le Service Civique contribue à faciliter l’insertion sociale des jeunes et co
 ## INDICATEUR P163-2289-12357
 
 <!-- tableau id=p029-t175 pages=29 -->
-Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
+- **Titre** : Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1058,7 +1057,7 @@ Cependant, ces constats ne doivent pas masquer les améliorations de la situatio
 ## INDICATEUR P102-914-2910
 
 <!-- tableau id=p034-t158 pages=34 -->
-Taux de retour à l'emploi de tous les publics (du point de vue du citoyen)
+- **Titre** : Taux de retour à l'emploi de tous les publics (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,7 +1110,7 @@ Un sous-indicateur relatif aux demandeurs d'emploi de longue durée est ajouté 
 ## INDICATEUR DPT-2711-8553
 
 <!-- tableau id=p035-t295 pages=35 -->
-DPT-Taux d’activité par sexe dans les quartiers (du point de vue du citoyen)
+- **Titre** : DPT-Taux d’activité par sexe dans les quartiers (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,7 +1155,7 @@ Second indicateur : Le conventionnement entre les structures d’insertion par l
 ## INDICATEUR P102-903-4797
 
 <!-- tableau id=p036-t673 pages=36-37 -->
-Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique (du point de vue du citoyen)
+- **Titre** : Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1194,7 +1193,7 @@ Compte tenu du rythme d’évolution constaté lors des années précédentes, l
 ## INDICATEUR P102-903-2341
 
 <!-- tableau id=p037-t644 pages=37 -->
-Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé (du point de vue du citoyen)
+- **Titre** : Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1270,7 +1269,7 @@ Le second indicateur vise à objectiver et quantifier l’existence d’un effet
 ## INDICATEUR P304-10393-11930
 
 <!-- tableau id=p039-t472 pages=39 -->
-Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié (du point de vue du citoyen)
+- **Titre** : Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1325,7 +1324,7 @@ Au regard des premières années de mise en œuvre de la prestation, les objecti
 ## INDICATEUR P304-10393-11929
 
 <!-- tableau id=p040-t469 pages=40 -->
-Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi (du point de vue du citoyen)
+- **Titre** : Part des foyers allocataires du RSA en reprise d'activité qui accèdent à la prime d'activité et se maintiennent dans l'emploi (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,7 +1407,7 @@ Les femmes victimes de violences peuvent avoir de grandes difficultés à accéd
 ## INDICATEUR P177-2229-4467
 
 <!-- tableau id=p042-t512 pages=42 -->
-Part des personnes sortant de CHRS qui accèdent à un logement (du point de vue du citoyen)
+- **Titre** : Part des personnes sortant de CHRS qui accèdent à un logement (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1671,7 +1670,7 @@ Trois lois ont précisé les modalités de représentation des deux sexes dans l
 <!-- entete-page: 50 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 <!-- tableau id=p050-t160 pages=50 -->
-Pour le secteur privé, le tableau ci-après rappelle les obligations des entreprises devant présenter 40% de femmes dans les CA et CS :
+- **Titre** : Pour le secteur privé, le tableau ci-après rappelle les obligations des entreprises devant présenter 40% de femmes dans les CA et CS :
 
 | À partir du 1er janvier 2017 | À partir du 1er janvier 2020 |
 | --- | --- |
@@ -1748,7 +1747,7 @@ Les crédits du programme 137 favorisent et accroissent la mobilisation des acte
 ## INDICATEUR P137-12569-14892
 
 <!-- tableau id=p052-t227 pages=52 -->
-Part des crédits du programme 137 dédiés aux co-financement du Fonds social européen pour des projets en faveur de l’égalité professionnelle (du point de vue du contribuable)
+- **Titre** : Part des crédits du programme 137 dédiés aux co-financement du Fonds social européen pour des projets en faveur de l’égalité professionnelle (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1792,7 +1791,7 @@ Dans la société de la connaissance, l'élévation du niveau de qualification d
 Le premier indicateur est repris du programme 150 « Formations supérieures et recherche universitaire » décliné ci-dessous dans le cadre du présent DPT,
 
 <!-- tableau id=p053-t166 pages=53 -->
-Indicateur 1.1 - Pourcentage d'une classe d'âge titulaire d'un diplôme de l'enseignement supérieur par sexe :
+- **Titre** : Indicateur 1.1 - Pourcentage d'une classe d'âge titulaire d'un diplôme de l'enseignement supérieur par sexe :
 
 |  | unité de mesure | périodicité de mesure | 2009 réalisé | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1823,7 +1822,7 @@ Le deuxième indicateur est repris du programme 150 « formations supérieures 
 <!-- entete-page: 54 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
 
 <!-- tableau id=p054-t126 pages=54 -->
-Indicateur 1.2  - Insertion professionnelle des jeunes diplômés
+- **Titre** : Indicateur 1.2  - Insertion professionnelle des jeunes diplômés
 
 |  | unité de mesure | périodicité de mesure | date d’interrogation | diplômés en 2015 › Hommes | diplômés en 2015 › Femmes | diplômés en 2015 › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,9 +1911,9 @@ La formation professionnelle en mobilité est ainsi un vecteur important du dév
 | Saint-Pierre-et-Miquelon | 0 | 0% | 8 | 100% | 8 |
 | Polynésie | 5 | 24 % | 16 | 76 % | 21 |
 | Total | 1 339 | 45 % | 1 652 | 55 % | 2 991 |
-<!-- /tableau -->
 
-Source : LADOM. Données Passeport Mobilité Formation Professionnelle 2018
+- **Source** : LADOM. Données Passeport Mobilité Formation Professionnelle 2018
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2020 -->
@@ -1948,9 +1947,9 @@ D’un point de vue méthodologique, par rapport aux gestions précédentes, le 
 | › Objectif cible du SMA | 25,1% | 25,0% | 28,0% | 29,0% | 26,0% | 27% | 28% | 29% |
 | › % Volontaires féminines parmi les diplômés du CAPI | 18,7% | 25,4% | 25,1% | 26,3% | 26,1% | 25.34% | 24,9% | 27,35% |
 | › Taux d’insertion des volontaires féminines |  |  |  |  | 74,42% | 75.15% | 74,8% | 75,42% |
-<!-- /tableau -->
 
-Source : SMA
+- **Source** : SMA
+<!-- /tableau -->
 
 CAPI = Certificat d'aptitude personnelle à l'insertion
 
@@ -1959,7 +1958,7 @@ le sixième indicateur, ci-dessous, est issu du programme 613 « Soutien aux pr
 ## INDICATEUR DPT-2716-8729
 
 <!-- tableau id=p058-t737 pages=58 -->
-DPT-Taux d'insertion professionnelle des Femmes et des Hommes ayant bénéficiés d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
+- **Titre** : DPT-Taux d'insertion professionnelle des Femmes et des Hommes ayant bénéficiés d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2009,7 +2008,7 @@ Total de 1 731.
 ## INDICATEUR DPT-2716-16
 
 <!-- tableau id=p059-t443 pages=59 -->
-DPT-Taux de féminisation de la DGAC (du point de vue du citoyen)
+- **Titre** : DPT-Taux de féminisation de la DGAC (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,7 +2183,7 @@ Depuis 2004, un programme de dépistage organisé a été généralisé afin de 
 ## INDICATEUR DPT-3096-8993
 
 <!-- tableau id=p066-t234 pages=66 -->
-DPT-Taux de dépistage organisé du cancer du sein pour les femmes de 50 ans à 74 ans (du point de vue du citoyen)
+- **Titre** : DPT-Taux de dépistage organisé du cancer du sein pour les femmes de 50 ans à 74 ans (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2231,7 +2230,7 @@ La même dynamique de prévention prévaut pour le dépistage du cancer colorect
 ## INDICATEUR DPT-3097-8994
 
 <!-- tableau id=p067-t328 pages=67 -->
-DPT-Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
+- **Titre** : DPT-Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2512,7 +2511,7 @@ La violence entre élèves se caractérise principalement par des violences phys
 Les élèves s’en prennent généralement à des camarades de même sexe (près des trois quarts des victimes des garçons sont des garçons, et les filles visent les filles dans 82 % des cas), mais les filles sont davantage victimes de violences sexuelles (17 % des actes visant les filles, contre 1 % des actes à l’encontre des garçons)
 
 <!-- tableau id=p075-t398 pages=75 -->
-Nature des violences subies par les élèves selon le genre, quel que soit le type d’auteur - Évolution 2007-2008 / 2015-2016
+- **Titre** : Nature des violences subies par les élèves selon le genre, quel que soit le type d’auteur - Évolution 2007-2008 / 2015-2016
 
 |  | Garçons victimes 2007-2008 | Garçons victimes 2015-2016 | Filles victimes 2007-2008 | Filles victimes 2015-2016 |
 | --- | --- | --- | --- | --- |
@@ -2522,11 +2521,10 @@ Nature des violences subies par les élèves selon le genre, quel que soit le ty
 | › Vol | 9 % | 6 % | 12 % | 5% |
 | › Racket | 5 % | 6 % | 2 % | 2 % |
 | › Autres atteintes | 7 % | 6 % | 6 % | 10 % |
+
+- **Source** : MENJ-DEPP, enquête SIVIS
+- **Champ** : ensemble des établissements publics du second degré (France métropolitaine et DOM)
 <!-- /tableau -->
-
-Source : MENJ-DEPP, enquête SIVIS
-
-Champ : ensemble des établissements publics du second degré (France métropolitaine et DOM)
 
 Indépendamment de l’enquête SIVIS, les enquêtes nationales de climat scolaire et de victimation menées par la DEPP permettent d’étendre les connaissances quant à l’étendue, la nature et les contextes de la violence en milieu scolaire, notamment les violences sexistes et sexuelles.
 
@@ -2540,7 +2538,7 @@ Au lycée, la dernière enquête de la DEPP a été réalisée au printemps 2018
 ## INDICATEUR P230-11408-347
 
 <!-- tableau id=p076-t203 pages=76 -->
-Proportion d'actes de violence grave signalés (du point de vue du citoyen)
+- **Titre** : Proportion d'actes de violence grave signalés (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2601,7 +2599,7 @@ L’objectif pour la fin de l’année 2019 est de maintenir un taux de 100 % d�
 ## INDICATEUR P137-2680-2859
 
 <!-- tableau id=p077-t640 pages=77 -->
-Taux d'appels traités par la permanence téléphonique nationale de référence (du point de vue de l'usager)
+- **Titre** : Taux d'appels traités par la permanence téléphonique nationale de référence (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2677,7 +2675,7 @@ Si l’on considère que les référents violences faites aux femmes des préfec
 ## INDICATEUR P176-2192-12196
 
 <!-- tableau id=p079-t515 pages=79 -->
-Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police (du point de vue du citoyen)
+- **Titre** : Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2725,7 +2723,7 @@ Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuell
 ## INDICATEUR P152-2210-12179
 
 <!-- tableau id=p080-t454 pages=80 -->
-Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie (du point de vue du citoyen)
+- **Titre** : Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2794,7 +2792,7 @@ Sur la base de l’efficacité et de la pertinence de ces actions par une évalu
 Théoriquement, la part qui devrait être consacrée chaque année à ce programme au cours de cette période quinquennale a été fixée à 10 millions d’euros correspondant à 30 % hors vidéoprotection de l’enveloppe du FIPD dédiée aux actions de prévention. Concrètement, eu égard à l’importance de cette problématique et à la mobilisation de nombreux professionnels de proximité pour prendre en charge d’amont en aval les personnes concernées, ce seuil en principe limitatif est dépassé chaque année.
 
 <!-- tableau id=p082-t214 pages=82 -->
-En 2018, ce deuxième axe prioritaire a mobilisé plus de 40 % des crédits d’intervention dédiés à la prévention de la délinquance, soit un montant supérieur à 11 M€ contre 10,4 M€ en 2017.
+- **Titre** : En 2018, ce deuxième axe prioritaire a mobilisé plus de 40 % des crédits d’intervention dédiés à la prévention de la délinquance, soit un montant supérieur à 11 M€ contre 10,4 M€ en 2017.
 
 |  | Exécution 2018 | Exécution 2018 |
 | --- | --- | --- |
@@ -3044,10 +3042,8 @@ P203 Infrastructures et services de transports
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
 <!-- tableau id=p091-t269 pages=91 -->
-P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+- **Titre** : P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3161,10 +3157,8 @@ https://travail-emploi.gouv.fr/actualites/l-actualite-du-ministere/article/15-ac
 <!-- p. 95 -->
 <!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 95 -->
 
-## P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p095-t152 pages=95 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3213,10 +3207,8 @@ Le service d’information du gouvernement (SIG), direction des services du Prem
 <!-- p. 96 -->
 <!-- entete-page: 96 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
-## P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
-
 <!-- tableau id=p096-t184 pages=96 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3257,10 +3249,8 @@ Les femmes constituent 56 % des lauréats de concours de catégorie A et 80 % po
 
 La responsable du programme 124 est Valérie DELAHAYE-GUILLOCHEAU, directrice des finances, des achats et des services (DFAS) au secrétariat général des ministères sociaux.
 
-## P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
 <!-- tableau id=p097-t461 pages=97 -->
-P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
+- **Titre** : P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3297,10 +3287,8 @@ Le programme 140 participe à la mise en œuvre des objectifs de la Convention i
 
 - une politique d’orientation en faveur d’une plus grande mixité des filières et des métiers.
 
-## P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p098-t441 pages=98 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3388,7 +3376,7 @@ Les établissements scolaires d’enseignement technique, au nombre de 807, disp
 L’enseignement technique agricole a accueilli à la rentrée scolaire 2018 plus de 158 000 élèves au titre de la formation initiale scolaire auxquels s’ajoutent 35 000 apprentis et a assuré près de 14 millions d’heures de formation pour des stagiaires de la formation continue.
 
 <!-- tableau id=p101-t228 pages=101 -->
-La répartition par genre des effectifs en formation initiale scolaire et supérieur court de l'enseignement agricole selon les secteurs professionnels et en formation générale est la suivante :
+- **Titre** : La répartition par genre des effectifs en formation initiale scolaire et supérieur court de l'enseignement agricole selon les secteurs professionnels et en formation générale est la suivante :
 
 | Y compris Nouvelle-Calédonie et Wallis et Futuna › Secteur professionnel | Effectifs rentrée scolaire 2018 › Femmes | Effectifs rentrée scolaire 2018 › Hommes | Effectifs rentrée scolaire 2018 › Total | Part dans le secteur (%) › Femmes | Part dans le secteur (%) › Hommes |
 | --- | --- | --- | --- | --- | --- |
@@ -3465,10 +3453,8 @@ Enfin, suite aux résultats obtenus de l'enquête menée en 2015 dans l'enseigne
 <!-- p. 103 -->
 <!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 103 DPT -->
 
-## P219 SPORT
-
 <!-- tableau id=p103-t152 pages=103 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4023,10 +4009,8 @@ Il convient de noter que[2] :
 
 Par ailleurs, le ministère de la Cohésion des territoires et des relations avec les collectivités territoriales a intégré dans la réglementation relative à l'accès au logement social les conséquences de la loi du 7 mars 2016 relative au droit des étrangers, en faisant évoluer l'arrêté fixant la liste des titres de séjour permettant d'accéder à un logement social, ainsi que l'arrêté précisant les conditions de permanence de la résidence en France, dans le cadre de la procédure de mise en œuvre du droit au logement opposable. Les femmes en sortie de prostitution peuvent dorénavant bénéficier de ces dispositifs sur la base de la production d'un titre de séjour.
 
-## P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p120-t351 pages=120 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4065,10 +4049,8 @@ Parmi ces mesures, on peut mentionner le déploiement de l’enquête VIRAGE da
 
 Par ailleurs, le Ministère des Outre-mer consolide son soutien aux associations intervenant dans le champ de la prévention et de l’aide aux femmes victimes de violences intra-familiales, dans le champ du renforcement des compétences des acteurs en matière d’éducation à la sexualité et dans le champ de la planification familiale.
 
-## P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
 <!-- tableau id=p121-t459 pages=121 -->
-P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
+- **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4077,10 +4059,8 @@ P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 | P150 – Formations supérieures et recherche universitaire | 167 700 | 167 700 | 165 000 | 165 000 | 166 000 | 166 000 |
 <!-- /tableau -->
 
-## ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p121-t621 pages=121 -->
-ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
+- **Titre** : ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
 | Intitulé des actions | Exécution 2018 | LFI 2019 | PLF 2020 | commentaires › 1 cheffe de département à 50% , 1 adjointe à 50%, 2 chargée d'études à |
 | --- | --- | --- | --- | --- |
@@ -4186,10 +4166,8 @@ Projet Horizon 2020 GENDER ACTION : le premier séminaire de partage des bonnes
 
 Cofund ERA-NET GENDER-NET Plus (2017-2022) : coordonné par le CNRS et soutenu par le MESRI, ce projet organise un appel à projets conjoint de près de 12 M€ autour de l’intégration de la dimension genre dans la recherche. Il s’inscrit dans le prolongement de GENDER-NET.
 
-## P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
-
 <!-- tableau id=p125-t691 pages=125 -->
-P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
+- **Titre** : P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4230,10 +4208,8 @@ P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 <!-- p. 126 -->
 <!-- entete-page: 126 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
-## ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p126-t150 pages=126 -->
-ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
+- **Titre** : ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
 | Intitulé de l'action Action 1 Pilotage et animation | Exécution 2018 | LFI 2019 | PLF 2020 |
 | --- | --- | --- | --- |
@@ -4516,7 +4492,7 @@ En matière d'employabilité et du qualification professionnelle, le Service mil
 Le maintien et la création d’emplois ainsi que l’amélioration de l’employabilité des populations ultramarines constituent une priorité du Gouvernement dans les outre-mer.
 
 <!-- tableau id=p134-t590 pages=134 -->
-Taux de chômage en 2017 et 2018
+- **Titre** : Taux de chômage en 2017 et 2018
 
 |  | 2017(%) | 2018 (%) | Δ sur un an |
 | --- | --- | --- | --- |
@@ -4526,9 +4502,9 @@ Taux de chômage en 2017 et 2018
 | La Réunion | 22,8 | 24,3 | \+1,5 |
 | Mayotte | 29,6 | 35,1 | \+5,5 |
 | Hexagone | 9,1 | 8,7 | -0,4 |
-<!-- /tableau -->
 
-Source :Insee, enquête emploi 2018
+- **Source** : Insee, enquête emploi 2018
+<!-- /tableau -->
 
 Le taux de chômage constaté en 2018 dans les départements d’outre-mer se traduit par des situations contrastées, mais demeurent néanmoins plus important que celui de la métropole (8,7 %). Ainsi, la Martinique affiche le taux de chômage le moins élevé, mais malgré tout égal à 17,7 % .
 
@@ -4721,10 +4697,8 @@ La démarche se traduira également dans le développement des données sexuées
 <!-- p. 143 -->
 <!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 143 DPT -->
 
-## P159 EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
-
 <!-- tableau id=p143-t152 pages=143 -->
-P159 EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
+- **Titre** : P159 EXPERTISE, ÉCONOMIE SOCIALE ET SOLIDAIRE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4783,10 +4757,8 @@ De plus, le CGDD a mené les actions suivantes en 2019 :
 
 - organisation d’une cérémonie de clôture de la Semaine Européenne du Développement Durable réunissant une centaine de participants, des témoignages d’acteurs engagés en faveur de la transition écologique et de la lutte contre les inégalités. Une place importante a été accordée à des associations mobilisées sur l’engagement professionnel des femmes.
 
-## P148 FONCTION PUBLIQUE
-
 <!-- tableau id=p145-t221 pages=145 -->
-P148 FONCTION PUBLIQUE
+- **Titre** : P148 FONCTION PUBLIQUE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4818,10 +4790,8 @@ Une politique volontariste en faveur de l’égalité professionnelle entre les 
 
 L’annexe 2 du présent DPT rend compte de ces avancées et des perspectives 2020.
 
-## P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- tableau id=p146-t359 pages=146 -->
-P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
+- **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4950,10 +4920,8 @@ La lutte contre les stéréotypes qui alimentent la violence faite aux femmes pa
 <!-- p. 150 -->
 <!-- entete-page: 150 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
-## P101 ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- tableau id=p150-t152 pages=150 -->
-P101 ACCÈS AU DROIT ET À LA JUSTICE
+- **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4983,7 +4951,7 @@ Pour l’action 04, le montant correspond aux crédits versés aux associations 
 Le programme 101 met en œuvre les quatre composantes de la politique publique en matière d’accès au droit et à la justice qui permet à toute personne, femme ou homme, d’avoir connaissance de ses droits et de les faire valoir quels que soient sa situation sociale et son domicile : l’aide juridictionnelle, l’accès à la connaissance de ses droits, l’aide aux victimes d’infractions pénales, la médiation familiale et les espaces de rencontre.
 
 <!-- tableau id=p150-t583 pages=150 -->
-Le tableau suivant récapitule la situation, par type de contentieux, des femmes au regard de l’aide juridictionnelle :
+- **Titre** : Le tableau suivant récapitule la situation, par type de contentieux, des femmes au regard de l’aide juridictionnelle :
 
 | Nature de procédure | Proportion de femmes parmi les bénéficiaires de l’aide juridictionnelle en 2018 |
 | --- | --- |
@@ -5264,9 +5232,9 @@ Le nombre de condamnations (y compris compositions pénales) prononcées pour de
 | Crimes | 117 | 93 | 125 | 117 |  |
 | Délits | 17 406 | 17 619 | 18 606 | 18 834 |  |
 | Total | 17 523 | 17 712 | 18 731 | 18 951 |  |
-<!-- /tableau -->
 
-Source : Casier judiciaire national, *données provisoires
+- **Source** : Casier judiciaire national, *données provisoires
+<!-- /tableau -->
 
 ### Détail des condamnations (infraction principale) par groupe de violences
 
@@ -5279,9 +5247,9 @@ Source : Casier judiciaire national, *données provisoires
 | Violences | 16 403 | 16 394 | 17 146 | 17 203 | 17 228 |
 | Menaces / Harcèlement | 809 | 1 029 | 1 238 | 1 423 | 1 575 |
 | Total | 17 523 | 17 712 | 18 731 | 18 951 | 19 132 |
-<!-- /tableau -->
 
-Source : Casier judiciaire national, *données provisoires
+- **Source** : Casier judiciaire national, *données provisoires
+<!-- /tableau -->
 
 ### Condamnations délictuelles et criminelles de violences conjugales en récidive (et taux de récidive)
 
@@ -5291,9 +5259,9 @@ Source : Casier judiciaire national, *données provisoires
 | Crimes | 7 (6,0%) | 5 (5,4%) | 7 (5,6%) | 6 (5,1%) |  |
 | › Délits | 2425 (13,9%) | 2408 (13,7%) | 2557 (13,7%) | 2601 (13,8%) |  |
 | Total | 2432 (13,9%) | 2413 (13,6%) | 2564 (13,7%) | 2607(13,8%) |  |
-<!-- /tableau -->
 
-Source : Casier judiciaire national, *données provisoires
+- **Source** : Casier judiciaire national, *données provisoires
+<!-- /tableau -->
 
 Le taux de récidive légale est stable de 2013 à 2016, compris entre 13,6% et 13,9%. Il atteint 14,6%en 2017.
 
@@ -5329,9 +5297,9 @@ Elle a également étendu la définition du harcèlement sexuel aux propos ou co
 | › | Injures, diffamations, provocations | 2 | 3 | 1 | 6 | 5 |
 | › | Atteintes aux biens |  |  |  |  |  |
 | › | Total | 3 | 4 | 1 | 8 | 5 |
-<!-- /tableau -->
 
-Source : Casier judiciaire national, *données provisoires
+- **Source** : Casier judiciaire national, *données provisoires
+<!-- /tableau -->
 
 ## La lutte contre la prostitution et le proxénétisme
 
@@ -5367,16 +5335,16 @@ Les personnes victimes d’une infraction de proxénétisme visée par les artic
 Ces personnes peuvent également déclarer comme domiciliation administrative l’adresse d’un(e) avocat(e) ou d’une association mentionnée à l’article 2-22 du code de procédure pénale. Cet article permet désormais aux associations de lutte contre le proxénétisme d’exercer les droits dévolus à la partie civile si elles justifient de l’accord de la victime.
 
 <!-- tableau id=p162-t682 pages=162 -->
-Une circulaire du 18 avril 2016 est venue préciser ces dispositions nouvelles.
+- **Titre** : Une circulaire du 18 avril 2016 est venue préciser ces dispositions nouvelles.
 
 | Condamnations | 2013 | 2014 | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- | --- | --- |
 | Proxénétisme | 101 | 99 | 77 | 92 | 75 |
 | Proxénétisme aggravé | 437 | 430 | 495 | 353 | 440 |
 | Total | 538 | 529 | 572 | 445 | 515 |
-<!-- /tableau -->
 
-Source : Casier judiciaire national, *données provisoires - Traitement DACG-PEPP
+- **Source** : Casier judiciaire national, *données provisoires - Traitement DACG-PEPP
+<!-- /tableau -->
 
 <!-- p. 163 -->
 <!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 163 DPT -->
@@ -5451,10 +5419,8 @@ Toutefois, si l'association mentionnée est reconnue d'utilité publique, son ac
 
 Le législateur a ainsi intégré dans l'article 2-22 les dispositions qui figuraient dans la loi n° 75-229 du 9 avril 1975 habilitant les associations constituées pour la lutte contre le proxénétisme à exercer l'action civile, loi qui a été abrogée par coordination.
 
-## P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p165-t618 pages=165 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5567,7 +5533,7 @@ La gendarmerie nationale contribue ainsi à la politique transversale de l’ég
 La gendarmerie nationale a développé des outils statistiques qui permettent d’isoler le nombre des victimes de violences intrafamiliales, notamment en fonction de leur âge et de leur sexe.
 
 <!-- tableau id=p169-t615 pages=169 -->
-Données Gendarmerie – Métropole et Outre-mer – Année 2018
+- **Titre** : Données Gendarmerie – Métropole et Outre-mer – Année 2018
 
 |  | Nombre de victimes | Part des femmes victimes | Evolution annuelle du nombre de femmes victimes |
 | --- | --- | --- | --- |
@@ -5798,10 +5764,8 @@ Fort de ces dispositifs et à l’issu d’une année de mobilisation, le minist
 <!-- p. 178 -->
 <!-- entete-page: 178 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2020 -->
 
-## P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
 <!-- tableau id=p178-t152 pages=178 -->
-P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
+- **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5809,10 +5773,8 @@ P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 | › P216 – Conduite et pilotage des politiques de l'intérieur | 11 030 030 | 12 044 599 | 10 100 000 | 9 042 239 | 11 200 000 | 11 200 000 |
 <!-- /tableau -->
 
-## ÉVALUATION DES CRÉDITS EST DÉTAILLÉE DANS LE TABLEAU SUIVANT :
-
 <!-- tableau id=p178-t294 pages=178 -->
-ÉVALUATION DES CRÉDITS EST DÉTAILLÉE DANS LE TABLEAU SUIVANT :
+- **Titre** : ÉVALUATION DES CRÉDITS EST DÉTAILLÉE DANS LE TABLEAU SUIVANT :
 
 | Program me 2 de la stratégie nationale de préventio n de la délinquan ce | Activités | LFI 2018 › AE | LFI 2018 › CP | Exécuté au 31 décembre 2018 › AE | Exécuté au 31 décembre 2018 › CP | LFI 2019 › AE | LFI 2019 › CP | Exécuté au 07-08-2019 › AE | Exécuté au 07-08-2019 › CP | Conférence de répartition PLF 2020 › AE | Conférence de répartition PLF 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5982,10 +5944,8 @@ Enfin, chaque année, SNCF organise en mars la Semaine de la Mixité qui valoris
 
 Le 12 mars 2019, La SNCF a organisé une journée de « sensibilisation sur les violences sexistes au travail et les violences intrafamiliales et leurs impacts sur le travail » : elle s’est déroulée à St-Denis et a été retransmise sur 10 sites en région afin que 600 managers et acteurs RH soient sensibilisés à cette thématique.
 
-## P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
-
 <!-- tableau id=p183-t671 pages=183 -->
-P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
+- **Titre** : P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6035,10 +5995,8 @@ Les services de coopération et d’action culturelle à l’étranger sont char
 <!-- p. 185 -->
 <!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 185 DPT -->
 
-## P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
-
 <!-- tableau id=p185-t152 pages=185 -->
-P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
+- **Titre** : P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6296,10 +6254,8 @@ L’opérateur pivot en charge de la mise en œuvre de la politique française d
 
 Le champ sectoriel et géographique de la stratégie internationale de la France pour l’égalité entre les femmes et les hommes est élargi et les douze opérateurs du ministère seront pleinement intégrés au dispositif. L’AFD, en tant qu’en opérateur central de l’APD française, jouera naturellement un rôle particulier. Pour ce faire, l’agence s’est dotée d’un nouveau plan d’orientation stratégique 2018-2022, pour mettre en œuvre les objectifs ambitieux fixés par la France en matière de politique du développement dont les cinq priorités thématiques sont l’éducation, l’égalité entre les femmes et les hommes, la stabilité internationale, l’éducation, le climat, et la santé.
 
-## P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
-
 <!-- tableau id=p191-t373 pages=191 -->
-P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
+- **Titre** : P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6360,10 +6316,8 @@ Note méthodologique  : S’agissant de la contribution en don et des bonificat
 <!-- p. 193 -->
 <!-- entete-page: PLF 2020 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes 193 DPT -->
 
-## P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
 <!-- tableau id=p193-t164 pages=193 -->
-P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
+- **Titre** : P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6610,7 +6564,7 @@ en % Concours
 2017 Concours
 
 <!-- tableau id=p202-t489 pages=202 -->
-2018
+- **Titre** : 2018
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

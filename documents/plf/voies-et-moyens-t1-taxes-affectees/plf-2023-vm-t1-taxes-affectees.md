@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# taxes affectées
-
 <!-- tableau id=p001-t001 feuille="taxes affectées" plage=A1:U256 -->
-taxes affectées
+- **Titre** : taxes affectées
 
 | Nature juridique du bénéficiaire › Secteur | Nature juridique du bénéficiaire › Catégorie d'opérateur ou répartition nature juridique | Nature juridique du bénéficiaire › Catégorie d'opérateur ou nature juridique | Nature juridique du bénéficiaire › Numéro SIREN | Rattachement d'un operateur › Mission | Rattachement d'un operateur › Programme | Bénéficiaire de la taxe › Code | Bénéficiaire de la taxe › Libellé | Taxe affectée › Code | Taxe affectée › Libellé | Exécution 2021 | Plafond 2021 | Reversement BG 2021 | Exécution 2022 | Plafond 2022 | Reversement BG 2022 | Exécution 2023 | Plafond 2023 | Reversement BG 2023 | Référence juridique › Début du plafonnement | Référence juridique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

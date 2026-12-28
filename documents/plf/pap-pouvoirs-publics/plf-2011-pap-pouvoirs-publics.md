@@ -33,7 +33,6 @@ errata: []
 # POUVOIRS PUBLICS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -345,7 +344,7 @@ La dotation de l’État qui est versée au Sénat au titre de sa mission instit
 <!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2011 -->
 
 <!-- tableau id=p024-t139 pages=24 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 |  | Budget 2009 | Exécuté 2009 | Taux d’exécution | Budget 2010 | Budget 2011 | Variation 2011 / 2010 › en valeur | Variation 2011 / 2010 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -455,7 +454,7 @@ Pour 2011, la dotation annuelle de la société a été arrêtée à la somme de
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p029-t165 pages=29 -->
-Le tableau suivant récapitule les crédits demandés pour 2011 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2011 par l'Assemblée nationale et le Sénat :
 
 |  | Réalisation 2009 | Dotation 2010 | Dotation 2011 | Variation 2011 / 2010 › en valeur | Variation 2011 / 2010 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -495,10 +494,8 @@ Les crédits exceptionnels portent sur :
 
 1) La poursuite du chantier de rénovation des locaux et des équipements (1 M€) : mises aux normes, sécurité, remplacement d’équipements obsolètes (ascenseur et autocommutateur) ; 2) Les aménagements et les équipements rendus nécessaires par la mise en œuvre de la révision constitutionnelle du 23 juillet 2008, principalement pour favoriser la publicité des audiences (2,38 M€) ; 3) La préparation de l’élection présidentielle de 2012, dont les dépenses imputables sur 2011 sont estimées à 0,1 M€.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2011 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p032-t496 pages=32 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2011 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2011 ENTRE LES CINQ ACTIONS
 
 |  | Action | Prévision 2011 |
 | --- | --- | --- |
@@ -520,10 +517,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2011 ENTRE LES CINQ ACTIONS
 <!-- p. 36 -->
 <!-- entete-page: 36 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2011 -->
 
-### Prévisions budgétaires pour l’année 2011 : frais de fonctionnement et frais de justice
-
 <!-- tableau id=p036-t150 pages=36 -->
-Prévisions budgétaires pour l’année 2011 : frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2011 : frais de fonctionnement et frais de justice
 
 |  | Prévisions |
 | --- | --- |

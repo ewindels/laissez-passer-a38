@@ -151,7 +151,7 @@ Par ailleurs, deux programmes de la mission ne sont pas dotés de crédits pour 
 ### OBJECTIF MEB.1 (P117.1) : Couvrir le programme d’émission dans les meilleures conditions d'efficience et de sécurité
 
 <!-- tableau id=p008-t732 pages=8 -->
-Indicateur P117.1.2 : Taux de couverture moyen des adjudications (du point de vue du citoyen)
+- **Titre** : Indicateur P117.1.2 : Taux de couverture moyen des adjudications (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -165,7 +165,7 @@ Indicateur P117.1.2 : Taux de couverture moyen des adjudications (du point de vu
 ### OBJECTIF MEB.2 (P145.1) : Favoriser l’investissement dans le logement en préservant l'équilibre financier du fonds d'épargne
 
 <!-- tableau id=p009-t176 pages=9 -->
-Indicateur P145.1.1 : Efficience du fléchage de l'épargne réglementée vers le financement du logement social (du point de vue du citoyen)
+- **Titre** : Indicateur P145.1.1 : Efficience du fléchage de l'épargne réglementée vers le financement du logement social (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -174,7 +174,7 @@ Indicateur P145.1.1 : Efficience du fléchage de l'épargne réglementée vers l
 <!-- /tableau -->
 
 <!-- tableau id=p009-t308 pages=9 -->
-Indicateur P145.1.2 : Prélèvement effectué par l'État sur le fonds d'épargne (du point de vue du contribuable)
+- **Titre** : Indicateur P145.1.2 : Prélèvement effectué par l'État sur le fonds d'épargne (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -271,7 +271,9 @@ Ces 4,9 M€ de déversements sont constitués :
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p013-t179 pages=13 unite="(en milliers d’euros)" -->
+<!-- tableau id=p013-t179 pages=13 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P114 – Appels en garantie de l'État (crédits évaluatifs) | 104 090 |  |  | 104 090 | 0 % |
@@ -297,7 +299,9 @@ Ces 4,9 M€ de déversements sont constitués :
 | Total de la Mission | 41 788 307 |  | \+4 928 | 41 793 235 | \+0 % |
 <!-- /tableau -->
 
-<!-- tableau id=p013-t595 pages=13 unite="(en milliers d’euros)" -->
+<!-- tableau id=p013-t595 pages=13 -->
+- **Unité** : (en milliers d’euros)
+
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) |
 | --- |
 | Mission « Économie » |
@@ -402,7 +406,7 @@ L’objectif principal de l’AFT est d’assurer, grâce aux adjudications, la 
 ### INDICATEUR 1.1 Adjudications non couvertes
 
 <!-- tableau id=p018-t439 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -422,7 +426,7 @@ L’AFT a toujours couvert ses adjudications. Les prévisions et cibles sont don
 ### INDICATEUR 1.2 mission Taux de couverture moyen des adjudications
 
 <!-- tableau id=p018-t669 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -452,7 +456,7 @@ Deux indicateurs mesurent l’atteinte de cet objectif. Le premier a trait au so
 ### INDICATEUR 2.1 Solde du compte de l’État à la Banque de France en fin de journée
 
 <!-- tableau id=p019-t456 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,7 +481,7 @@ Alors que la performance s’était stabilisée à haut niveau en 2011, 2013 et 
 ### INDICATEUR 2.2 Rémunération des placements de trésorerie
 
 <!-- tableau id=p020-t233 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Rémunération des prêts de liquidité, des | Unité › % | 2015 Réalisation › EONIA - | 2016 Réalisation › EONIA + | 2017 Prévision PAP 2017 › EONIA - | 2017 Prévision actualisée › EONIA - | 2018 Prévision › EONIA - | 2020 Cible › EONIA - |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -508,7 +512,7 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié (i) de
 ### INDICATEUR 3.1 Taux d’annonce des correspondants du Trésor
 
 <!-- tableau id=p021-t158 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -534,7 +538,7 @@ Le contrôle des risques est un élément essentiel de sécurisation des opérat
 ### INDICATEUR 4.1 Qualité du système de contrôle
 
 <!-- tableau id=p021-t607 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -584,7 +588,7 @@ Les prévisions et cible sont fixées conventionnellement à la note maximale (1
 ### INDICATEUR 4.2 Incidents d’exécution des opérations de dette et de trésorerie
 
 <!-- tableau id=p022-t487 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -610,10 +614,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t260 pages=23 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 4 Charges de la dette de l’État | FDC et ADP attendus |
 | --- | --- | --- |
@@ -622,10 +624,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 | Total | 41 197 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t392 pages=23 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 4 Charges de la dette de l’État | FDC et ADP attendus |
 | --- | --- | --- |
@@ -639,10 +639,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t259 pages=24 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 4 Charges de la dette de l’État | FDC et ADP prévus |
 | --- | --- | --- |
@@ -651,10 +649,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 | Total | 41 548 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t392 pages=24 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 4 Charges de la dette de l’État | FDC et ADP prévus |
 | --- | --- | --- |
@@ -666,10 +662,8 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 <!-- p. 25 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 25 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p025-t237 pages=25 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -684,10 +678,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p026-t224 pages=26 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -741,7 +733,7 @@ Pour 2018. Le besoin de financement est principalement constitué d’un défici
 | › Contribution des disponibilités du Trésor ** (+ si diminution ; - sinon) | -5,2 | \+4,6 | \+1,0 | \+1,0 | \+2,8 |
 | › Autres ressources de trésorerie | \+22,4 | \+19,7 | \+4,5 | \+6,5 | \+3,5 |
 
-* neutralisation des opérations budgétaires sans impact en trésorerie ; décaissements opérés à partir des comptes consacrés aux investissements d’avenir, nets des intérêts versés ; passage de l’exercice budgétaire à l’année civile. ** une diminution des disponibilités est une contribution positive et une augmentation des disponibilités est une contribution négative
+- **Note** : * neutralisation des opérations budgétaires sans impact en trésorerie ; décaissements opérés à partir des comptes consacrés aux investissements d’avenir, nets des intérêts versés ; passage de l’exercice budgétaire à l’année civile. ** une diminution des disponibilités est une contribution positive et une augmentation des disponibilités est une contribution négative
 <!-- /tableau -->
 
 ### CONTEXTE FINANCIER
@@ -849,20 +841,16 @@ source : Eurostat ; Agence France Trésor
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p030-t191 pages=30 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 0 |  | 41 548 000 000 | 41 548 000 000 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p030-t315 pages=30 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -873,10 +861,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux | 41 197 000 000 |  |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p030-t530 pages=30 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -890,10 +876,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 ACTION N° 01 97,7 %
 
-### Dette
-
 <!-- tableau id=p031-t208 pages=31 -->
-Dette
+- **Titre** : Dette
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -926,10 +910,8 @@ Pour répondre au mieux à la demande des acteurs de marché, afin de bénéfici
 
 L’action « dette » retrace également les dépenses engagées au titre des dettes reprises par l’État, de la dette non négociable et des frais et commissions de gestion de la dette. L’impact de ces éléments sur la charge de la dette est marginal. La dette non négociable est en voie d’extinction, aucune émission nouvelle n’ayant été réalisée depuis 1999. Les reprises de dette sont des opérations ponctuelles. La charge qu’elles induisent décroît au fur et à mesure que ces dettes sont amorties.
 
-### PRÉVISION BUDGÉTAIRE
-
 <!-- tableau id=p032-t336 pages=32 -->
-PRÉVISION BUDGÉTAIRE
+- **Titre** : PRÉVISION BUDGÉTAIRE
 
 | montants en millions d’euros | Exécution 2014 | Exécution 2015 | Exécution 2016 | 2017 LFI | 2017 (révision PLF 2018) | 2018 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -942,7 +924,7 @@ PRÉVISION BUDGÉTAIRE
 | Frais et commissions de gestion de la dette ** | 14 | 6 | 30 | 20 | 30 | 20 |
 | Dette non négociable | 0 | 0 | 0 | 0 | 0 | 0 |
 
-* intérêts versés moins recettes de coupons courus à l’émission ** montant global, y compris ceux afférents à la trésorerie
+- **Note** : * intérêts versés moins recettes de coupons courus à l’émission ** montant global, y compris ceux afférents à la trésorerie
 <!-- /tableau -->
 
 En 2017 (révisé) par rapport à 2016, la charge budgétaire de la dette augmenterait de 0,4 Md€, décomposé en :
@@ -992,7 +974,7 @@ Compte tenu des évolutions présentées précédemment dans le tableau de finan
 | Ensemble de la dette – valeur actualisée * | 1 386,2 | 1 457,2 | 1 527,6 | 1 576,4 | 1 620,6 | 1 696,9 | 1 774,6 |
 | variation d’une année à l’autre | \+73,2 | \+71,0 | \+70,4 | \+48,8 | \+48,8 | \+76,3 | \+77,7 |
 
-* nominal pour les titres à taux fixe ; nominal + supplément  d’indexation à la date considérée pour les titres indexés NB : le supplément d’indexation est calculé sur la base de l’inflation connue ou estimée pour le mois d’octobre, qui s’applique à fin décembre aux titres indexés.
+- **Note** : * nominal pour les titres à taux fixe ; nominal + supplément d’indexation à la date considérée pour les titres indexés NB : le supplément d’indexation est calculé sur la base de l’inflation connue ou estimée pour le mois d’octobre, qui s’applique à fin décembre aux titres indexés.
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1015,10 +997,8 @@ S’agissant de l’inflation, une variation des indices de prix à la consommat
 
 Enfin, une remontée des taux liée à une augmentation de la croissance et/ou de l’inflation serait, toute chose égale par ailleurs, accompagnée parallèlement d’un accroissement des recettes publiques. En période d’effort structurel, incluant notamment une modération de la dépense, l’effet de ce choc conjoncturel devrait au total être positif sur le solde public, malgré l’alourdissement de la charge de la dette.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t450 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1029,10 +1009,8 @@ Enfin, une remontée des taux liée à une augmentation de la croissance et/ou d
 
 ACTION N° 03 2,3 %
 
-### Trésorerie
-
 <!-- tableau id=p035-t608 pages=35 -->
-Trésorerie
+- **Titre** : Trésorerie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1055,10 +1033,8 @@ L’optimisation de l’intérêt financier de l’État repose sur une gestion 
 
 L’impact budgétaire de la gestion de trésorerie de l’État correspond à la rémunération reçue des placements et à celle versée sur les fonds déposés au Trésor. La plupart des fonds déposés au Trésor ne sont pas rémunérés, en particulier ceux des collectivités locales. Cependant, l’impact budgétaire de la trésorerie de l’État est aujourd’hui structurellement déficitaire du fait de la rémunération des fonds non consommables destinés au financement des investissements d’avenir.
 
-### PRÉVISION BUDGÉTAIRE
-
 <!-- tableau id=p036-t492 pages=36 -->
-PRÉVISION BUDGÉTAIRE
+- **Titre** : PRÉVISION BUDGÉTAIRE
 
 | montants en millions d’euros | Exéc 2014 | Exéc 2015 | Exéc 2016 | 2017 LFI | 2017 (prévision PLF2018) | 2018 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,7 +1044,7 @@ PRÉVISION BUDGÉTAIRE
 | › Dépôts des correspondants (rémunérations versées) | 192 | 145 | 146 | 129 | 131 | 132 |
 | › Pensions, placements et trésorerie (dépenses - recettes) | -11 | 59 | 136 | 67 | 167 | 78 |
 
-* fonds destinés au financement des investissements d’avenir
+- **Note** : * fonds destinés au financement des investissements d’avenir
 <!-- /tableau -->
 
 Suite aux décisions de la Banque Centrale Européenne prises en 2014, la trésorerie laissée sur le compte du Trésor à la Banque de France est actuellement rémunérée, jusqu’à un seuil fixé par voie conventionnelle, au taux des opérations à un jour du marché interbancaire (EONIA), et au-delà du même seuil, au taux de la facilité de dépôt. Avec un taux de la facilité de dépôt à -0,40 % depuis le 16 mars 2016 et du fait de l’abondance de liquidités résultant de l’assouplissement quantitatif mené par la BCE, les taux du marché interbancaire à court terme sont en territoire négatif. En conséquence, la trésorerie disponible est actuellement rémunérée négativement. Cette charge est le miroir des recettes perçues sur les emprunts à court terme de l’État. Il est fait l’hypothèse que la situation de taux négatifs se prolongerait en 2018. Cependant, la remontée attendue des taux conduirait à une diminution de la charge nette issue des disponibilités. La charge des dépôts des correspondants (hors fonds non consommables destinés aux investissements d’avenir) se stabilise. Hors fonds non consommables des investissements d’avenir, la charge nette de la trésorerie diminuerait, de 0,3 Md€ à 0,2 Md€.
@@ -1078,10 +1054,8 @@ Suite aux décisions de la Banque Centrale Européenne prises en 2014, la tréso
 
 Pour 2017 les montants de dépense budgétaire seront revus lors de la loi de finances rectificative de fin de gestion. Les opérations de placements et la rémunération des correspondants génèrent une charge nette plus élevée, en conséquence du maintien des taux de court terme à un niveau plus bas qu’en hypothèses de la loi de finances initiale pour 2017.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t230 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1156,15 +1130,15 @@ L’une des garanties majeures en termes d’exécution gérée sur le programme
 <!-- entete-page: 42 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 <!-- tableau id=p042-t164 pages=42 -->
-A mi-juin 2017, la répartition par catégorie des prêts versés qui ont bénéficié depuis l’origine du fonds de garantie de l’accession sociale est la suivante :
+- **Titre** : A mi-juin 2017, la répartition par catégorie des prêts versés qui ont bénéficié depuis l’origine du fonds de garantie de l’accession sociale est la suivante :
 
 |  | PAS | PTZ | Eco-PTZ | Total |
 | --- | --- | --- | --- | --- |
 | Nombre | 1 453 114 (64,1 %) | 806 382 (35,6 %) | 5 779 (0,3 %) | 2 265 275 (100 %) |
 | › Montants | 115 643,0 M€ (85,9 %) | 18 889,5 M€ (14,0 %) | 95,2 M€ (0,1 %) | 134 627,7 M€ (100 %) |
-<!-- /tableau -->
 
-Source : SGFGAS L’encours net des prêts garantis potentiellement à la charge de l’État s’élève à 50,1 Md€ au 31 décembre 2016 et n’a pas encore atteint son régime de croisière. Par ailleurs, la durée des opérations garanties est en légère diminution, après avoir augmenté depuis l’origine jusqu’en 2011, et s’établit en moyenne à 22,3 ans en 2017.
+- **Source** : SGFGAS L’encours net des prêts garantis potentiellement à la charge de l’État s’élève à 50,1 Md€ au 31 décembre 2016 et n’a pas encore atteint son régime de croisière. Par ailleurs, la durée des opérations garanties est en légère diminution, après avoir augmenté depuis l’origine jusqu’en 2011, et s’établit en moyenne à 22,3 ans en 2017.
+<!-- /tableau -->
 
 ### Garanties liées au soutien du secteur bancaire
 
@@ -1264,7 +1238,7 @@ Pour maîtriser le risque pris par l’État à moyen terme dans le cadre de l�
 ### INDICATEUR 1.1 Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays)
 
 <!-- tableau id=p046-t450 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,7 +1274,7 @@ Un des principaux critères de sélection des dossiers pour la garantie de chang
 ### INDICATEUR 2.1 Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l'année)
 
 <!-- tableau id=p047-t620 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1325,7 +1299,7 @@ La « position nette réévaluée » du portefeuille de garanties de change au 3
 ### INDICATEUR 2.2 Nombre d'entreprises ayant bénéficié d'une garantie de change dont nombre de PME
 
 <!-- tableau id=p048-t313 pages=48 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,7 +1333,7 @@ Le second indicateur choisi est le « taux de retour en fin de période de garan
 ### INDICATEUR 3.1 Effet de levier de l’assurance-prospection
 
 <!-- tableau id=p049-t257 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1385,7 +1359,7 @@ Au vu de la tendance à la stabilisation du nombre de bénéficiaires et de la d
 ### INDICATEUR 3.2 Taux de retour en fin de période de garantie
 
 <!-- tableau id=p049-t710 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1418,7 +1392,7 @@ Ce double suivi (en nombre d’entreprises et en montants d’engagements) perme
 ### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- tableau id=p050-t682 pages=50-51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,10 +1428,8 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t260 pages=52 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -1475,10 +1447,8 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 | Total | 104 090 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t536 pages=52 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -1501,10 +1471,8 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t259 pages=53 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -1522,10 +1490,8 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 | Total | 27 400 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t536 pages=53 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -1546,10 +1512,8 @@ En ce qui concerne les moins bons risques en nombre d’entreprises, les prévis
 <!-- p. 54 -->
 <!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p054-t237 pages=54 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -1563,10 +1527,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p055-t224 pages=55 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1589,20 +1551,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p056-t191 pages=56 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 0 |  | 27 400 000 | 27 400 000 |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p056-t315 pages=56 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -1621,10 +1579,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 ACTION N° 01 0,9 %
 
-### Agriculture et environnement
-
 <!-- tableau id=p057-t222 pages=57 -->
-Agriculture et environnement
+- **Titre** : Agriculture et environnement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1643,10 +1599,8 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 <!-- p. 58 -->
 <!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p058-t156 pages=58 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1658,10 +1612,8 @@ Compte tenu de la baisse régulière du montant susceptible d'être appelé en g
 
 ACTION N° 02 36,8 %
 
-### Soutien au domaine social, logement, santé
-
 <!-- tableau id=p058-t350 pages=58 -->
-Soutien au domaine social, logement, santé
+- **Titre** : Soutien au domaine social, logement, santé
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1696,10 +1648,8 @@ La garantie de l’État a été accordée :
 
 - l’emprunt souscrit par l’UNESCO pour la rénovation de son siège à Paris, comme prévu par l’article 82 de la loi n° 2003-1312 de finances rectificative pour 2003 ; l’encours en capital restant dû au 31 décembre 2016 s’élevait à 19 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p059-t272 pages=59 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1713,7 +1663,7 @@ La dépense budgétaire au titre de cette action concerne uniquement les prêts 
 Dans la mesure où les montants de prêts garantis augmentent, il est logique de constater une hausse de la sinistralité. Cependant, la montée de la sinistralité est également liée à la conjoncture. Depuis 2010, le nombre de sinistres augmente de manière continue et cette hausse devrait se poursuivre en 2017 et 2018.
 
 <!-- tableau id=p059-t424 pages=59 -->
-Situation des sinistres
+- **Titre** : Situation des sinistres
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 1er semestre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1768,10 +1718,8 @@ La prévision technique de dépenses de la SGFGAS (Société de gestion des fina
 
 ACTION N° 03 1,3 %
 
-### Financement des entreprises et industrie
-
 <!-- tableau id=p060-t527 pages=60 -->
-Financement des entreprises et industrie
+- **Titre** : Financement des entreprises et industrie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1797,10 +1745,8 @@ L’encours garanti évolue constamment en fonction des besoins des entités int
 <!-- p. 62 -->
 <!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p062-t156 pages=62 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1813,10 +1759,8 @@ Pour 2018, il est prévu une dotation de 1,4 M€ (en AE et CP) pour pouvoir fai
 
 ACTION N° 04 60,5 %
 
-### Développement international de l'économie française
-
 <!-- tableau id=p062-t338 pages=62 -->
-Développement international de l'économie française
+- **Titre** : Développement international de l'économie française
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1880,10 +1824,8 @@ Cette sous-action regroupe les produits « garantie des cautions » et « garant
 
 - la garantie des préfinancements couvre un prêt consenti par une banque pour financer le lancement d’un contrat export. Ce prêt peut servir à acheter des équipements, des matières premières ou financer toute autre dépense nécessaire à la réalisation du contrat. La quotité garantie applicable suit le même schéma que pour les cautions. Le montant d’enveloppes agréées pour la garantie des préfinancements a pour sa part augmenté aussi bien en volume (137 M€ contre 116 M€ en 2015) et en nombre (212 enveloppes accordées en 2015 contre 181 en 2015).L’encours atteint à fin 2016 191 M€ pour cette procédure. Il est rappelé que l’article 104 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015 a instauré un plafonnement des engagements au titre de ces procédures. Plus précisément, le montant de nouveaux risques couverts, à compter du 1er janvier 2016, par la garantie de l’État prévue à l'article L. 432-2 du code des assurances et à l'article 84 de la loi n°2012-1510 de finances rectificative pour 2012, diminué du montant des engagements pris en application de ces mêmes articles et éteints depuis la publication la loi de finances rectificative pour 2015, ne peut excéder 35 Md€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t556 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1905,10 +1847,8 @@ Il n’est pas prévu de dotation budgétaire pour 2017 au titre de cette sous-a
 
 ACTION N° 05 0,5 %
 
-### Autres garanties
-
 <!-- tableau id=p067-t362 pages=67 -->
-Autres garanties
+- **Titre** : Autres garanties
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1917,7 +1857,7 @@ Autres garanties
 <!-- /tableau -->
 
 <!-- tableau id=p067-t470 pages=67-68 -->
-Cette action retrace les dépenses liées à la mise en jeu de la garantie de l’État dans le cadre de dispositifs non rattachables aux autres actions du programme, notamment :
+- **Titre** : Cette action retrace les dépenses liées à la mise en jeu de la garantie de l’État dans le cadre de dispositifs non rattachables aux autres actions du programme, notamment :
 
 | Champ de la garantie | Principaux bénéficiaires susceptibles d'appeler la garantie de l'État | Bases juridiques |
 | --- | --- | --- |
@@ -1934,10 +1874,8 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 <!-- p. 68 -->
 <!-- entete-page: 68 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t672 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1955,7 +1893,7 @@ Les crédits inscrits sur cette action se répartissent comme suit :
 Depuis 2000, la France a été appelée en garantie à partir du budget de l’État pour les montants suivants :
 
 <!-- tableau id=p069-t170 pages=69 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2058,7 +1996,7 @@ L’objectif visant à favoriser l’investissement dans le logement en préserv
 ### INDICATEUR 1.1 mission Efficience du fléchage de l'épargne réglementée vers le financement du logement social
 
 <!-- tableau id=p074-t435 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2094,7 +2032,7 @@ S’agissant du sous-indicateur relatif à l’avantage de taux consenti par le 
 ### INDICATEUR 1.2 mission Prélèvement effectué par l'État sur le fonds d'épargne
 
 <!-- tableau id=p075-t299 pages=75 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2114,7 +2052,7 @@ La loi dispose que les livrets centralisés en tout ou partie au fonds d'épargn
 ### INDICATEUR 1.3 Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement (en nombre)
 
 <!-- tableau id=p075-t631 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2147,7 +2085,7 @@ L’indicateur choisi permet d’apprécier la part des actifs des compagnies d�
 ### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- tableau id=p076-t624 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2174,10 +2112,8 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p078-t255 pages=78 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2186,10 +2122,8 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 | Total | 1 870 213 | 148 129 787 | 150 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p078-t396 pages=78 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2203,10 +2137,8 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p079-t255 pages=79 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -2215,10 +2147,8 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 | Total | 2 011 000 | 191 489 000 | 193 500 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p079-t395 pages=79 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -2230,10 +2160,8 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 <!-- p. 80 -->
 <!-- entete-page: 80 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p080-t237 pages=80 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -2253,10 +2181,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. L'impact des dispositions fiscales de ce dernier sur les recettes 2018 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
-
-<!-- tableau id=p081-t352 pages=81-84 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
+<!-- tableau id=p081-t352 pages=81-84 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -2304,10 +2231,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (30)
 <!-- p. 84 -->
 <!-- entete-page: 84 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p084-t466 pages=84 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p084-t466 pages=84 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -2322,10 +2248,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p085-t224 pages=85 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2348,7 +2272,7 @@ Différents dispositifs de soutien au financement du logement induisent égaleme
 ### PRINCIPALES ÉVOLUTIONS
 
 <!-- tableau id=p086-t234 pages=86 -->
-\1.     Données relatives à l’épargne des ménages. Encours des produits d'épargne réglementée à fin décembre 2016 :
+- **Titre** : 1.     Données relatives à l’épargne des ménages. Encours des produits d'épargne réglementée à fin décembre 2016 :
 
 | (Unités : M€) | Encours | Dont intérêts capitalisés |
 | --- | --- | --- |
@@ -2364,7 +2288,7 @@ Différents dispositifs de soutien au financement du logement induisent égaleme
 Commentaires techniques : *Les intérêts capitalisés sur les livrets A et sur les livrets Bleu ne sont plus distingués, l’article 145 de la loi du 4 août 2008 de modernisation de l’économie en a fusionné les modes de fonctionnement. **Intérêts accumulés dans l'année sur CEL et PEL confondus, primes d’État PEL comprises. Sources : SGFGAS - DG Trésor - Banque de France - Caisse des dépôts et consignations - FFSA
 
 <!-- tableau id=p086-t478 pages=86 -->
-\2.     Diffusion des produits d'épargne longue des ménages :
+- **Titre** : 2.     Diffusion des produits d'épargne longue des ménages :
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2392,7 +2316,7 @@ Sous-indicateurs 3 et 4 : l’unité a été modifiée à l’occasion du PAP 20
 Les taux de détention indiqués pour 2014-2016 correspondent ainsi aux taux observés à fin 2014/début 2015 tels que renseignés dans l’enquête « Patrimoine » de 2014-2015. Concernant le taux de détention d’assurance-vie, publié par l’INSEE, l’assurance décès volontaire n’est pas comptabilisée dans le patrimoine, ce qui explique les écarts avec les chiffres publiés dans les précédents PAP. L’actualisation de ces taux ne pourra se faire que lors de la diffusion de la prochaine enquête. L’enquête « Patrimoine », précédemment réalisée tous les six ans, s’inscrit désormais dans un cadre européen avec une périodicité de trois ans. Sources des données : Sous-indicateurs 1 et 2 : simulations à partir des échantillons de revenus de la DGFiP constitués à partir des déclarations fiscales. Sous-indicateurs 3 et 4 : enquête patrimoine de l’INSEE 2014-2015 Sous-indicateurs 5 et 6 : AFG (association française de gestion financière) Sous-indicateur 7 : Banque de France, calculs DG Trésor
 
 <!-- tableau id=p087-t345 pages=87 -->
-Livret A : Direction du fonds d’épargne de la Caisse des dépôts et consignations Évolution de la répartition de l'épargne des ménages :
+- **Titre** : Livret A : Direction du fonds d’épargne de la Caisse des dépôts et consignations Évolution de la répartition de l'épargne des ménages :
 
 |  | Unité | 2014 définitif | 2015 semi-définitif | 2016 provisoire |
 | --- | --- | --- | --- | --- |
@@ -2418,20 +2342,16 @@ L’encours d’assurance-vie correspond aux droits nets des ménages sur les r�
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p088-t191 pages=88 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 136 549 |  | 152 255 507 | 152 255 507 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p088-t315 pages=88 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -2442,10 +2362,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux | 150 000 000 | 0 |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p088-t530 pages=88 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -2470,10 +2388,8 @@ Les dépenses du programme 145 sont programmées de la manière suivante :
 
 ACTION N° 01 99,3 %
 
-### Épargne logement
-
 <!-- tableau id=p090-t222 pages=90 -->
-Épargne logement
+- **Titre** : Épargne logement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2500,10 +2416,8 @@ Par ailleurs, les dépôts d’épargne-logement constituent pour les établisse
 
 Toutefois, le PEL est désormais principalement utilisé comme produit d’épargne. Par conséquent, la suppression de la prime d’épargne-logement à compter du 1 er janvier 2018, qui s’inscrit dans le cadre de la mise en place du prélèvement forfaitaire unique (PFU), permet d’assurer davantage de neutralité fiscale et budgétaire entre les différents produits d’épargne. La gestion extinctive des primes d’épargne-logement prendra encore plusieurs années, dans la mesure où l’encours des PEL et des CEL s’élève à 291 Md€ et où le montant des charges pour provisions inscrit dans le compte général de l’État au titre du stock des primes PEL ante 2002 ressort, à fin 2016, à 1,5 Md€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p091-t305 pages=91 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2585,10 +2499,8 @@ Sur la base de ces éléments, un montant prévisionnel de primes liées aux pla
 
 ACTION N° 02 0,7 %
 
-### Instruments de financement du logement
-
 <!-- tableau id=p094-t393 pages=94 -->
-Instruments de financement du logement
+- **Titre** : Instruments de financement du logement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2617,10 +2529,8 @@ Il s’agit de bonifications d’intérêts sur les prêts aidés pour l'accessi
 <!-- p. 95 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 95 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t156 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2635,10 +2545,8 @@ Commission de gestion sur prêts dans les DOM (Prêts spéciaux du Crédit Fonci
 
 Concernant les frais de gestion et de contrôle des prêts conventionnés par la SGFGAS, la dépense de l’année 2016 s’est établie à 119 345 €, soit une baisse d’environ 46 %. Cette baisse est corrélée i) au fait que les missions d’inspection et de contrôles par la SGFGAS concernant toutes les catégories de prêts ont connu une baisse de charge en 2016, et ii) à la fin des contrôles sur les nouveaux prêts à taux zéro, et iii) à la mise en place de la nouvelle comptabilité analytique (qui n’a impacté que très partiellement l’année 2015). L’objectif pour l’exercice 2017/2018 est fixé à 2 218 Prêts d’accession à la propriété (PAS) garantis contrôlés et à 92 dossiers contrôlés au titre des prêts conventionnés (PC) hors PAS . La dépense de frais de gestion et de contrôle des prêts conventionnés pour 2018 est estimée à 89 000 €, stable par rapport à 2017. Bonifications d’intérêts sur des prêts relevant de régimes antérieurs à 1977, dont prêts DOM (Prêts spéciaux du Crédit Foncier) : 549 000 € (en AE et CP) La dépense s’est élevée à 964 006 € en 2016. L’année 2017, pour laquelle 783 000 € avaient été prévus, ne devrait pas enregistrer de dépassement de crédits, même s’il convient de rester prudent dans la mesure où l’un des plus importants dossiers de prêt sur lequel est notamment calculée la bonification d’intérêt n’est pas entièrement sécurisé en raison de difficultés potentielles de l’emprunteur. En conséquence, l’encours moyen global des prêts bonifiés a été évalué pour 2018 à 15,8 M€ sur lequel s’appliquera la bonification d’intérêts de 3,50 % conduisant à un montant de 549 000 €, soit une baisse d’environ 29,9 % par rapport aux crédits 2017.
 
-### Synthèse des prévisions pour l’ensemble de l’action 2 en 2018
-
 <!-- tableau id=p095-t663 pages=95 -->
-Synthèse des prévisions pour l’ensemble de l’action 2 en 2018
+- **Titre** : Synthèse des prévisions pour l’ensemble de l’action 2 en 2018
 
 | Dispositifs | Dépense 2018 |
 | --- | --- |
@@ -2707,10 +2615,8 @@ La démarche de performance de la direction générale du Trésor sur ce program
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p099-t260 pages=99 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -2718,10 +2624,8 @@ La démarche de performance de la direction générale du Trésor sur ce program
 | Total | 141 800 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p099-t388 pages=99 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -2734,10 +2638,8 @@ La démarche de performance de la direction générale du Trésor sur ce program
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p100-t259 pages=100 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -2745,10 +2647,8 @@ La démarche de performance de la direction générale du Trésor sur ce program
 | Total | 145 600 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p100-t387 pages=100 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -2759,10 +2659,8 @@ La démarche de performance de la direction générale du Trésor sur ce program
 <!-- p. 101 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 101 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p101-t237 pages=101 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -2777,10 +2675,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p102-t224 pages=102 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2793,10 +2689,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p103-t187 pages=103 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2841,10 +2735,8 @@ au-delà de 2020 sur AE nouvelles en 2018
 
 Totaux 141 800 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p103-t535 pages=103 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -2858,10 +2750,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 ACTION N° 01 100,0 %
 
-### Participation de l'État aux majorations de rentes viagères
-
 <!-- tableau id=p104-t222 pages=104 -->
-Participation de l'État aux majorations de rentes viagères
+- **Titre** : Participation de l'État aux majorations de rentes viagères
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2881,10 +2771,8 @@ Aujourd'hui, le mécanisme de majorations légales est fermé pour tous les cont
 
 Dans le cadre du présent projet de loi de finances, il est proposé de supprimer la quote-part de l'État dans le financement des majorations légales de rentes viagères à compter du 1 er janvier 2018. Toutefois, afin d'éviter tout effet rétroactif de la mesure, un remboursement sera versé par l'État, avant la fin du premier semestre 2018, au titre des majorations servies par les organismes débirentiers en 2017. A ce titre, 141,8 M€ de crédits budgétaires sont inscrits sur le présent programme pour l'année 2018.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p104-t633 pages=104 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3085,10 +2973,8 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p113-t260 pages=113 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus |
 | --- | --- | --- |
@@ -3096,10 +2982,8 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 | Total | 0 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p113-t388 pages=113 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus |
 | --- | --- | --- |
@@ -3112,10 +2996,8 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p114-t259 pages=114 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -3123,10 +3005,8 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 | Total | 0 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p114-t387 pages=114 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -3137,10 +3017,8 @@ Alors que le PIB s’était contracté en 2015 (-0,2 %), le PIB s’est stabilis
 <!-- p. 115 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 115 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p115-t237 pages=115 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -3153,10 +3031,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p116-t224 pages=116 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3245,10 +3121,8 @@ au-delà de 2020 sur AE nouvelles en 2018
 
 Totaux 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p117-t535 pages=117 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -3288,10 +3162,8 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p121-t255 pages=121 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3299,10 +3171,8 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 | Total | 0 | 0 | 0 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p121-t390 pages=121 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3315,10 +3185,8 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p122-t259 pages=122 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -3326,10 +3194,8 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 | Total | 0 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p122-t387 pages=122 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -3340,10 +3206,8 @@ Le programme, créé en loi de finances pour 2013 et mis en œuvre par le minist
 <!-- p. 123 -->
 <!-- entete-page: PLF 2018 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 123 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p123-t237 pages=123 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -3357,10 +3221,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p124-t224 pages=124 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3373,10 +3235,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p125-t187 pages=125 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3421,10 +3281,8 @@ au-delà de 2020 sur AE nouvelles en 2018
 
 Totaux 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p125-t535 pages=125 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -3438,10 +3296,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 ### ACTION N° 01
 
-### Augmentation de capital de la Banque européenne d'investissement
-
 <!-- tableau id=p126-t198 pages=126 -->
-Augmentation de capital de la Banque européenne d'investissement
+- **Titre** : Augmentation de capital de la Banque européenne d'investissement
 
 |  |
 | --- |
@@ -3538,7 +3394,7 @@ L’indicateur associé à l’objectif 1 doit ainsi permettre d’évaluer chaq
 ### INDICATEUR 1.1 Part (en nombre) des rejets de virement
 
 <!-- tableau id=p130-t513 pages=130 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3575,10 +3431,8 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p132-t255 pages=132 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3586,10 +3440,8 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 | Total | 0 | 0 | 0 | 11 500 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p132-t383 pages=132 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3602,10 +3454,8 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p133-t255 pages=133 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -3613,10 +3463,8 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 | Total | 0 | 0 | 0 | 11 500 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p133-t383 pages=133 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -3627,10 +3475,8 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- p. 134 -->
 <!-- entete-page: 134 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p134-t237 pages=134 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -3648,10 +3494,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p135-t224 pages=135 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3674,20 +3518,16 @@ En matière de crédits de paiement, le montant de 183 916 762 € inscrit au pr
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p136-t191 pages=136 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 2 728 232 974 |  | 12 177 120 | 174 017 539 | 2 493 392 555 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p136-t315 pages=136 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -3735,10 +3575,8 @@ Ce besoin pourrait être moindre au regard de l’estimation de l’engagement r
 
 ACTION N° 01 100 %
 
-### Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
-
 <!-- tableau id=p138-t222 pages=138 -->
-Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
+- **Titre** : Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3790,10 +3628,8 @@ Au-delà des crédits consacrés au versement des aides, le Service de pilotage 
 <!-- p. 140 -->
 <!-- entete-page: 140 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p140-t156 pages=140 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

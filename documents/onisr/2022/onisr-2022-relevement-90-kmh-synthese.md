@@ -112,7 +112,7 @@ Evolution de la mortalité hors agglomération hors autoroute sur 12 mois glissa
 Source : ONISR
 
 <!-- tableau id=p002-t573 pages=2 -->
-Evolution de la mortalité hors agglomération hors autoroute entre la moyenne 2013-2017 et 2021 selon le zonage départemental et le groupe
+- **Titre** : Evolution de la mortalité hors agglomération hors autoroute entre la moyenne 2013-2017 et 2021 selon le zonage départemental et le groupe
 
 | Zonage dpt. | Groupe | Evol 2021/2013-17 |
 | --- | --- | --- |
@@ -127,7 +127,7 @@ Evolution de la mortalité hors agglomération hors autoroute entre la moyenne 2
 | Multipolarisés |  |  |
 | › | Groupe 90 | -19,8% |
 
-Source : ONISR
+- **Source** : ONISR
 <!-- /tableau -->
 
 Au 26 octobre 2022, un peu plus de 51 000 km de routes départementales ont été relevés à 90 km/h sur 44 départements, soit environ 27 % du réseau départemental de ces départements et 14 % du réseau départemental métropolitain.

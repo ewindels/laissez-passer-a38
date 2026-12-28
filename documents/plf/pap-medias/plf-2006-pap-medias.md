@@ -73,7 +73,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -94,18 +93,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Médias -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Médias -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits par programme
+- **Titre** : Récapitulation des crédits par programme
 
 | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -116,12 +111,9 @@ Récapitulation des crédits par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Médias -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -134,12 +126,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Médias -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -156,7 +145,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 9 -->
 
 # Programme 180 :
 
@@ -164,16 +152,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -182,10 +167,8 @@ Autorisations d’engagement
 | Totaux |  | 107.795.977 | 172.338.595 | 280.134.572 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t366 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -196,14 +179,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -212,10 +192,8 @@ Autorisations d’engagement
 | Totaux | 105.682.330 | 143.451.962 | 249.134.292 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t296 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -226,12 +204,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -246,14 +221,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 13 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p013-t180 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p013-t180 pages=13 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -261,10 +234,9 @@ Dépenses fiscales dont l’objet principal contribue au programme
 | 730305 Taux de 2,10 % applicable aux publications de presse | 190 | 200 | 205 |
 <!-- /tableau -->
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p013-t314 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p013-t314 pages=13 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -275,14 +247,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 14 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p014-t222 pages=14 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -299,7 +268,6 @@ Action n°02 (61,52%)
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 15 -->
 
 ### Présentation du programme
 
@@ -319,7 +287,9 @@ janvier 1989, par l'article 88 de la loi n° 87-1060 du 30 décembre 1987. L'imp
 
 L'article 118 de la loi de finances pour 1997 a reconduit jusqu'en 2001, en les aménageant, les dispositions de l'article 39 bis du CGI. Ce dispositif a de nouveau été reconduit pour cinq années à compter de 2002, soit jusqu'en 2007. Il permet aux entreprises de presse, éditant soit un quotidien ou un hebdomadaire départemental ou régional consacré principalement à l'information politique et générale, soit une publication mensuelle ou bimensuelle consacrée pour une large part à l'information politique, d'affecter en franchise d'impôt une partie de leurs profits à des investissements nécessaires à leur exploitation. Les entreprises concernées peuvent ainsi retrancher de leur bénéfice imposable, dans certaines limites, soit les dépenses effectuées au cours de l'exercice pour l'acquisition de tels équipements, soit une provision destinée à leur permettre de faire face au financement ultérieur d'investissements de cette nature. La dépense fiscale correspondant à cette aide indirecte est stable, à hauteur de 3 M€, sur les trois dernières années (2004 et prévisions pour 2005 et 2006).
 
-<!-- tableau id=p015-t347 pages=15 unite="(en millions d’euros)" -->
+<!-- tableau id=p015-t347 pages=15 -->
+- **Unité** : (en millions d’euros)
+
 | Moins-values de recettes en raison d’allégements et de régimes fiscaux particuliers aux entreprises de presse | 2004 | 2005 (prév.) | 2006 (prév) |
 | --- | --- | --- | --- |
 | Taux de TVA « super réduit » (1) | 190 | 200 | 205 |
@@ -337,7 +307,6 @@ Le responsable du programme est le directeur du développement des médias. Le p
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 16 -->
 
 ### Présentation des actions
 
@@ -375,7 +344,6 @@ Enfin, le fonds d’aide à la modernisation de la presse quotidienne et assimil
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 17 -->
 
 <!-- tableau id=p017-t098 pages=17 -->
 |  |
@@ -388,10 +356,8 @@ Enfin, le fonds d’aide à la modernisation de la presse quotidienne et assimil
 
 L’indicateur retenu pour cet objectif (la pénétration commerciale par zone géographique) permet de mesurer le degré de réalisation du contrat d’objectifs et de moyens (COM) qui lie l’État et l’Agence, s’agissant des performances commerciales de celle-ci. La cible fixée est en effet déduite de l’objectif figurant dans le COM, à savoir un accroissement du rayonnement international de l’Agence, à travers une augmentation significative de ses clients directs dans toutes les zones géographiques du monde. L’observation de l’indicateur fait apparaître une progression du nombre de clients toutes zones confondues supérieure à 3 % en 2004 (+3,08 %), tendance qui devrait se confirmer en 2005 avec une hausse de 3,46 %.
 
-###### Indicateur n° 1 : Pénétration commerciale par zone géographique (nombre de clients).
-
 <!-- tableau id=p017-t300 pages=17 -->
-Indicateur n° 1 : Pénétration commerciale par zone géographique (nombre de clients).
+- **Titre** : Indicateur n° 1 : Pénétration commerciale par zone géographique (nombre de clients).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -415,10 +381,8 @@ Les indicateurs de cet objectif s’appuient sur les données les plus significa
 
 L’observation de ces deux indicateurs montre que l’AFP a atteint en 2003 et 2004 les objectifs fixés par le COM en matière de résultat net et d’EBE, aidée en cela par un effet de change favorable sur la période.
 
-###### Indicateur n° 1 : Résultat net de l’AFP.
-
 <!-- tableau id=p017-t655 pages=17 -->
-Indicateur n° 1 : Résultat net de l’AFP.
+- **Titre** : Indicateur n° 1 : Résultat net de l’AFP.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -429,12 +393,9 @@ Source des données : AFP, données certifiées par le commissaire aux comptes s
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 18 -->
-
-###### Indicateur n° 2 : Excédent brut d’exploitation (EBE) de l’AFP.
 
 <!-- tableau id=p018-t097 pages=18 -->
-Indicateur n° 2 : Excédent brut d’exploitation (EBE) de l’AFP.
+- **Titre** : Indicateur n° 2 : Excédent brut d’exploitation (EBE) de l’AFP.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -455,10 +416,8 @@ S’agissant ainsi du premier indicateur, la baisse de la diffusion des titres l
 
 S’agissant du deuxième indicateur, il convient de noter que l’érosion de la diffusion entre 2003 et 2004 est moindre pour la presse aidée à faibles ressources publicitaires (-0,85 %) que pour la presse aidée considérée globalement (-1,56 %).
 
-###### Indicateur n° 1 : Diffusion des titres les plus aidés.
-
 <!-- tableau id=p018-t444 pages=18 -->
-Indicateur n° 1 : Diffusion des titres les plus aidés.
+- **Titre** : Indicateur n° 1 : Diffusion des titres les plus aidés.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -469,10 +428,8 @@ Précisions méthodologiques : L’indicateur présente l’évolution de la dif
 
 Sources des données : Tableaux de suivi des éditeurs - validation par l’OJD (organisme diffusion contrôle).
 
-###### Indicateur n° 2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
-
 <!-- tableau id=p018-t581 pages=18 -->
-Indicateur n° 2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
+- **Titre** : Indicateur n° 2 : Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -489,14 +446,11 @@ Sources de données : Tableaux de suivi des éditeurs - validation par l’OJD (
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 19 -->
 
 Cet objectif assigné à la politique publique des aides directes à la presse est décliné à travers deux indicateurs qui visent à faire apparaître la diversité des titres de presse contribuant le plus significativement à l’information du citoyen et au débat démocratique. Sont ainsi observées : d’une part, l’évolution du nombre total de titres nationaux et locaux d’information politique et générale, toutes périodicités confondues ; d’autre part, l’évolution du nombre de quotidiens nationaux et locaux d’information politique et générale. Le rôle de l’État en la matière ne saurait être d’agir directement sur la création de titres nouveaux, et se limite par conséquent à préserver les conditions actuelles d’expression du pluralisme en luttant contre les disparitions de titres. C’est pourquoi la cible minimale assignée aux deux indicateurs retenus est là encore la stabilité.
 
-###### Indicateur n° 1 : Nombre de titres d’information politique et générale.
-
 <!-- tableau id=p019-t200 pages=19 -->
-Indicateur n° 1 : Nombre de titres d’information politique et générale.
+- **Titre** : Indicateur n° 1 : Nombre de titres d’information politique et générale.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -507,10 +461,8 @@ Précisions méthodologiques : Le nombre retenu est celui des publications d’i
 
 Source des données : Commission paritaire des publications et agences de presse (CPPAP).
 
-###### Indicateur n° 2 : Nombre de quotidiens d’information politique et générale.
-
 <!-- tableau id=p019-t368 pages=19 -->
-Indicateur n° 2 : Nombre de quotidiens d’information politique et générale.
+- **Titre** : Indicateur n° 2 : Nombre de quotidiens d’information politique et générale.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -521,16 +473,13 @@ Source des données : Enquête réalisée par le département des statistiques, 
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 20 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p020-t240 pages=20 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Abonnement de l’État à l’AFP 02 Aides à la presse Total | 107.795.977 107.795.977 › 172.338.595 172.338.595 | Autorisations d’engagement › Titre 2 › 107.795.977 107.795.977 › 172.338.595 172.338.595 | Autorisations d’engagement › Autres titres › 107.795.977 107.795.977 › 172.338.595 172.338.595 | Autorisations d’engagement › Total › 107.795.977 107.795.977 › 172.338.595 172.338.595 | Crédits de paiement › 107.795.977 107.795.977 › 172.338.595 172.338.595 | Crédits de paiement › Titre 2 › 107.795.977 107.795.977 › 172.338.595 172.338.595 | Crédits de paiement › Autres titres › 107.795.977 107.795.977 › 172.338.595 172.338.595 | Crédits de paiement › Total › 107.795.977 107.795.977 › 172.338.595 172.338.595 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -541,10 +490,8 @@ Source des données : Enquête réalisée par le département des statistiques, 
 
 ##### Action n° 01 : Abonnement de l’État à l’AFP
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p020-t452 pages=20 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -559,10 +506,8 @@ Crédits demandés pour 2006
 | Action n° 02 : Aides à la presse |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p020-t695 pages=20 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -572,7 +517,6 @@ Crédits demandés pour 2006
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 21 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -614,7 +558,6 @@ L’aide à la distribution et à la promotion de la presse française à l’é
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 22 -->
 
 Les règles régissant le fonds d’aide à la distribution et à la promotion de la presse française à l’étranger sont fixées par le décret n° 2004-1311 du 26 novembre 2004. Ce fonds est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias.
 
@@ -660,7 +603,6 @@ L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotid
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 23 -->
 
 L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens qui ne sont pas éligibles à la 1ère section et qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales.
 
@@ -702,7 +644,6 @@ L’aide à la modernisation de la diffusion a pour objet d’accompagner le ré
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 180 : Presse -->
-<!-- pied-page: 24 -->
 
 L’aide de l’État prend la forme d’une subvention pour l’acquisition de linéaires plus performants. La subvention moyenne est de 1 750 € par point de vente pour un nombre de bénéficiaires potentiels estimé à 2 000 points de vente. Le montant de crédits nécessaires pour financer l’aide à la modernisation de la diffusion en 2006 est donc de 4 000 000 €.
 
@@ -724,10 +665,8 @@ Il est apparu nécessaire de procéder en 2006 à la budgétisation de ce fonds,
 
 Dans ce nouveau contexte, la dotation budgétaire nécessaire compte tenu des besoins de modernisation du secteur s’élève à 27 M€, dont 4 M€ spécifiquement dédiés aux projets liés au développement du lectorat de la presse quotidienne et assimilée par les jeunes.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p024-t470 pages=24 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -735,12 +674,11 @@ Dans ce nouveau contexte, la dotation budgétaire nécessaire compte tenu des be
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 280.134.572 |  | 280.134.572 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 25 -->
 
 # Programme 116 :
 
@@ -748,16 +686,13 @@ Dans ce nouveau contexte, la dotation budgétaire nécessaire compte tenu des be
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 26 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p026-t244 pages=26 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -765,10 +700,8 @@ Autorisations d’engagement
 | Totaux |  | 65.000.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p026-t353 pages=26 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -778,14 +711,11 @@ Crédits de paiement
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 27 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p027-t174 pages=27 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  |
 | --- |
@@ -797,12 +727,9 @@ Autorisations d’engagement
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 28 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p028-t130 pages=28 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées Ouvertes en LFI Demandées en 2004 pour 2005 pour 2006 | Crédits de paiement › Consommés Ouverts en LFI Demandés en 2004 pour 2005 pour 2006 |
 | --- | --- | --- |
@@ -813,14 +740,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 29 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p029-t222 pages=29 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -860,7 +784,6 @@ Par ailleurs, les dirigeants de la société et les représentants de l’État 
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 30 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Etendre la zone de distribution de la CFII.
 
@@ -876,10 +799,8 @@ Les zones qui seront desservies ultérieurement, selon un calendrier à définir
 
 - L’Asie, - L’Amérique latine, - L’Amérique du nord.
 
-###### Indicateur n° 1 : Nombre de foyers couverts par la diffusion du signal sur les régions cibles
-
 <!-- tableau id=p030-t331 pages=30 -->
-Indicateur n° 1 : Nombre de foyers couverts par la diffusion du signal sur les régions cibles
+- **Titre** : Indicateur n° 1 : Nombre de foyers couverts par la diffusion du signal sur les régions cibles
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -898,10 +819,8 @@ La chaîne accordera une large part aux sujets concernant le reste du monde, not
 
 La reprise des programmes de la CFII par les chaînes étrangères sera un élément permettant de mesurer la notoriété de la chaîne au sein du paysage audiovisuel international et d’en renforcer l’identité. Elle contribuera au rayonnement de la chaîne, tout comme sa reprise dans la presse locale, et, plus généralement, favorisera l’influence de la chaîne dans les débats d’opinion.
 
-###### Indicateur n° 1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
-
 <!-- tableau id=p030-t637 pages=30 -->
-Indicateur n° 1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
+- **Titre** : Indicateur n° 1 : Montants de droits audiovisuels cédés par la CFII aux télévisions
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -916,7 +835,6 @@ L'indicateur est en construction. Les premières données, relatives à l'année
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 31 -->
 
 ###### Objectif n° 3 (du point de vue du contribuable) : Gérer efficacement les fonds publics.
 
@@ -924,10 +842,8 @@ L'indicateur est en construction. Les premières données, relatives à l'année
 
 La chaîne devra s’attacher à optimiser les fonds publics qui lui seront affectés. A cet égard, elle pourra notamment conclure des partenariats avec les autres entreprises publiques oeuvrant pour l’audiovisuel extérieur.
 
-###### Indicateur n° 1 : Part de la masse salariale dans le budget total
-
 <!-- tableau id=p031-t227 pages=31 -->
-Indicateur n° 1 : Part de la masse salariale dans le budget total
+- **Titre** : Indicateur n° 1 : Part de la masse salariale dans le budget total
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -940,16 +856,13 @@ Indicateur n° 1 : Part de la masse salariale dans le budget total
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 32 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p032-t240 pages=32 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Chaîne d’information internationale Total | 65.000.000 65.000.000 | Autorisations d’engagement › Titre 2 › 65.000.000 65.000.000 | Autorisations d’engagement › Autres titres › 65.000.000 65.000.000 | Autorisations d’engagement › Total › 65.000.000 65.000.000 | Crédits de paiement › 65.000.000 65.000.000 | Crédits de paiement › Titre 2 › 65.000.000 65.000.000 | Crédits de paiement › Autres titres › 65.000.000 65.000.000 | Crédits de paiement › Total › 65.000.000 65.000.000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -960,10 +873,8 @@ Indicateur n° 1 : Part de la masse salariale dans le budget total
 
 ##### Action n° 01 : Chaîne d’information internationale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p032-t439 pages=32 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -981,12 +892,9 @@ Ils permettront le lancement de la chaîne d’information internationale.
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 116 : Chaîne française d’information internationale -->
-<!-- pied-page: 33 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p033-t125 pages=33 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -994,5 +902,5 @@ Ils permettront le lancement de la chaîne d’information internationale.
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 65.000.000 |  | 65.000.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->

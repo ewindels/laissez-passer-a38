@@ -28,7 +28,6 @@ errata: []
 # RAPPORT SUR LA GESTION DU FONDS DE PRÉVENTION DES RISQUES NATURELS MAJEURS
 
 <!-- p. 2 -->
-<!-- pied-page: 2/49 -->
 
 #### Ce rapport a été présenté à la commission « Fonds de prévention des risques naturels majeurs (FPRNM) » du conseil d’orientation et de prévention des risques naturels majeurs (COPRNM) lors de sa séance du 19 mai 2020.
 
@@ -43,7 +42,6 @@ errata: []
 #### 2021 sont présentés au sein de ce rapport à titre indicatif. Enfin, ce rapport sera supprimé en 2021 du fait de l’intégration du FPRNM au budget de l’État. Les informations sur la gestion du fonds figureront en effet dans les documents budgétaires relatifs au programme 181. En particulier, les données relatives au réalisé de l’année antérieure seront disponibles dès les rapports annuels de performances annexés au projet de loi de règlement, soit six mois plus tôt qu’actuellement.
 
 <!-- p. 3 -->
-<!-- pied-page: 3/49 -->
 
 Créé par la loi du 2 février 1995, relative au renforcement de la protection de l’environnement, le Fonds de Prévention des Risques Naturels Majeurs (FPRNM) a d’abord permis de financer les indemnités d’expropriation de biens exposés à un risque naturel majeur, ainsi que les dépenses liées à la limitation de l’accès et à la démolition éventuelle de ces biens, afin d’en empêcher toute occupation future. Progressivement, l’utilisation des ressources du FPRNM a été élargie à d’autres catégories de dépenses, selon ces grands principes fondateurs :
 
@@ -52,7 +50,6 @@ Créé par la loi du 2 février 1995, relative au renforcement de la protection 
 - Le caractère préventif du FPRNM Le FPRNM intervient pour prévenir les effets de certaines catastrophes naturelles en cofinançant des actions de prévention qui ont pour objectif d’assurer la sécurité des personnes et de réduire les dommages aux biens exposés à un risque naturel majeur. Il contribue ainsi aux dépenses de l’État et permet de subventionner les actions des collectivités territoriales ou celles d’entreprises et de particuliers. Les recettes du FPRNM proviennent d’un prélèvement de 12 % sur le produit des primes et cotisations additionnelles relatives à la garantie contre les effets des catastrophes naturelles. La Caisse Centrale de Réassurance (CCR) assure la gestion comptable et financière du FPRNM. Cette société de réassurance est détenue à 100 % par l’État et joue un rôle important dans l’indemnisation des catastrophes naturelles en France. Elle délègue ensuite les fonds aux services déconcentrés de l’État, qui assurent la mise en œuvre opérationnelle et financière des actions de prévention. À compter de 2021, compte-tenu de la rebudgétisation des crédits du FPRNM sur le programme 181, la gestion comptable et financière sera assurée par les services de l’État.
 
 <!-- p. 4 -->
-<!-- pied-page: 4/49 -->
 
 #### Les textes législatifs et réglementaires régissant le FPRNM
 
@@ -63,14 +60,12 @@ L’arrêté interministériel du 12 janvier 2005 relatif aux subventions accord
 L’arrêté du 28 avril 2010 fixe le montant maximal des subventions accordées pour les acquisitions amiables de biens sinistrés à 50 % et les mesures d’accompagnement. L’article 58 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles précise que le FPRNM contribue au financement des études et travaux de prévention contre les risques naturels dont les collectivités territoriales assurent la maîtrise d'ouvrage dans les communes couvertes par un plan de prévention des risques naturels prévisibles approuvé ou prescrit, ainsi qu'au financement des opérations menées dans le cadre des programmes d'actions de prévention contre les inondations. Les dispositions de lois de finances : L'article 128 de la loi n° 2003-1311 du 30 décembre 2003 de finances pour 2004 modifié prévoit que le FPRNM peut contribuer au financement d'études, équipements et travaux de prévention ou de protection contre les risques naturels dont les collectivités territoriales ou leurs groupements assurent la maîtrise d'ouvrage, dans les communes couvertes par un plan de prévention des risques naturels prévisibles (PPRN) prescrit ou approuvé. Par la loi de finances du 29 décembre 2012, ce financement a été étendu à partir de 2013 aux actions de prévention réalisées sur le territoire de communes sans PPRN prescrit ou approuvé, mais qui bénéficient à d'autres communes couvertes par un PPRN, dans le cadre d'un plan global de prévention. La loi de finances du 28 décembre 2018 a ouvert la possibilité de financer à hauteur de 60% jusqu’au 31 décembre 2023 les études et travaux de prévention du risque sismique pour les établissements d’enseignement scolaire dans la zone du territoire français la plus exposée au risque sismique.
 
 <!-- p. 5 -->
-<!-- pied-page: 5/49 -->
 
 Par ailleurs, à partir du 1er janvier 2020, le plafond de cette mesure qui était fixée à 105 M€ par an est supprimé. L’article 136 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 modifié prévoit que le FPRNM finance les dépenses afférentes à la préparation et à l'élaboration des PPRN prévisibles, les actions d'information préventive sur les risques majeurs ainsi que l'élaboration et la mise à jour des cartes des surfaces inondables et des cartes des risques d'inondation prévues au titre de la directive européenne « inondation ». Le plafond de 17 millions d’euros par an est supprimé à partir du 1er janvier 2020. Les Dispositions des lois de finances : La loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 supprime également les plafonds annuels des mesures suivantes :
 
 - études et travaux de mise en conformité des digues domaniales de protection contre les crues et les submersions marines, - études, travaux de prévention du risque sismique pour les bâtiments, équipements et installations nécessaires au fonctionnement des services départementaux d’incendie et de secours et travaux de confortement des habitations à loyer modéré dans la zone du territoire français la plus exposée au risque sismique, - études et travaux de prévention du risque sismique pour les immeubles domaniaux utiles à la gestion de crise à hauteur de 50 %. Par ailleurs, la mesure sur l’aide financière et frais de démolition aux quartiers d’habitat informel dans les départements et régions d’outre-mer est prolongée jusqu’au 31 décembre 2024 avec maintien du plafond annuel de 5 M€. La loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016 maintient la mobilisation du fonds de prévention des risques naturels majeurs pour les études et travaux rendus obligatoires par un plan de prévention des risques naturels approuvé qui ont été annulés à partir du 01/01/15 pour vice de forme ou de procédure. La loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 a introduit que dans la limite de 60 millions d’euros, le fonds de prévention des risques naturels majeurs mentionné à l’article L. 561-3 du code de l’environnement peut contribuer au financement des études, équipements et travaux de prévention contre les risques naturels majeurs et de protection des lieux habités exposés à des risques naturels, réalisés ou subventionnés par l’État, dès lors qu’ils font l’objet d’un engagement de l’État avant le 1er janvier 2014.
 
 <!-- p. 7 -->
-<!-- pied-page: 7/49 -->
 
 ## Table des matières
 
@@ -97,7 +92,6 @@ Par ailleurs, à partir du 1er janvier 2020, le plafond de cette mesure qui éta
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: 9/49 -->
 
 I Les mesures finançables par le FPRNM 1. Les mesures de délocalisations (acquisitions amiables, expropriations, résorption de l’habitat informel en zone à risque en outre-mer) L’objectif des délocalisations est de permettre à des populations résidant dans des zones particulièrement exposées de se réinstaller ailleurs et d’assurer la mise en sécurité et la neutralisation durable des sites libérés. Elles sont réservées aux situations les plus graves, lorsqu’une menace grave existe et qu’aucun système d’alerte des populations ou qu’aucune alternative de travaux de protection n’est possible. Les risques concernés sont les mouvements de terrain, les affaissements de terrain dus à une cavité souterraine ou à une marnière, les avalanches et les crues torrentielles ou à la montée rapide et les submersions marines depuis la tempête Xynthia. Les délocalisations concernent des biens des personnes physiques ou morales propriétaires, exposés à un risque menaçant gravement des vies humaines, et pour lesquels l’acquisition/expropriation est moins coûteuse que les moyens de sauvegarde et de protection des populations. Elles sont accompagnées de mesures annexes : limitation de l’accès et démolition éventuelle des biens, gestion et utilisation des terrains compatibles avec le risque, mesures d’inconstructibilité. Les dépenses éligibles sont le prix d’acquisition (estimé par les services de la direction de l’immobilier de l’État) n’excédant pas le montant des indemnités calculées hors risque et déduction faite des éventuelles indemnités d’assurance versées au titre de la garantie contre les effets des catastrophes naturelles et non utilisées aux fins de réparation, ainsi que les mesures nécessaires pour limiter l’accès et empêcher toute occupation. Le taux de financement par le FPRNM est de 100 %.
 
@@ -112,7 +106,6 @@ bien sinistré est indemnisé au titre de la garantie contre les effets des cata
 - L’expropriation de biens exposés à un risque naturel majeur : La mesure d’expropriation est utilisée en dernier recours, lorsque l’acquisition amiable n’a pas pu aboutir. L’article L.561-1 du code de l’environnement n’exige pas que le bien soit assuré en expropriation contrairement aux dispositions de l’article L.561-3 concernant les acquisitions amiables. L’expropriation permet de résoudre des situations complexes par une procédure plus lourde pour écarter les personnes du risque grave auquel elles sont exposées.
 
 <!-- p. 10 -->
-<!-- pied-page: 10/49 -->
 
 - La résorption de l’habitat informel et frais de démolition dans les zones de menace grave pour les vies humaines en outre-mer :
 
@@ -127,7 +120,6 @@ Le bénéfice de cette mesure est étroitement lié aux conditions d’éligibil
 - Les études et travaux de réduction de la vulnérabilité imposés par un PPRN : Cette mesure est mobilisable pour les biens à usage d’habitation, mixte ou utilisés dans le cadre d’activités professionnelles de moins de vingt salariés couverts par un contrat dommages aux biens. Les biens doivent exister à la date d’approbation du PPRN rendant obligatoire les mesures. Les dépenses éligibles sont le coût des mesures relatives à l’aménagement, l’utilisation ou l’exploitation des biens concernés définies et rendues obligatoires dans un certain délai par un PPR approuvé. Le taux de financement maximum est de 80 % pour les biens à usage d’’habitation ou mixte) au titre du risque inondation y compris submersion marine, 40 % pour les autres risques naturels et 20 % pour les biens à usage professionnel (tous risques naturels) dans la limite de 10 % de la valeur vénale ou estimée du bien à la date d’approbation du plan.
 
 <!-- p. 11 -->
-<!-- pied-page: 11/49 -->
 
 - Les études et travaux de réduction de la vulnérabilité aux inondations prévus dans un PAPI : Cette mesure est mobilisable pour les biens à usage d’habitation, mixte ou utilisés dans le cadre d’activités professionnelles de moins de vingt salariés couverts par un contrat dommages aux biens. Les travaux identifiés préalablement par un diagnostic doivent être prévus dans les programmes d’actions de prévention contre les inondations validées par la commission mixte inondation. Le taux de financement maximum est de 80 % (biens d’habitation ou mixte) et 20 % (biens à usage professionnel) dans la limite de 10 % de la valeur vénale ou estimée du bien. Un arrêté pris par les ministres en charge des finances et des risques naturels fixe la liste des types de travaux de réduction de la vulnérabilité aux inondations éligibles au fond. 3- 2- Pour les collectivités territoriales ou leurs groupements
 
@@ -136,7 +128,6 @@ Le bénéfice de cette mesure est étroitement lié aux conditions d’éligibil
 - Les études et travaux de mesures parasismiques dans les zones les plus exposées au risque sismique : Ce financement contribue au programme de renforcement sismique des bâtiments accueillant du public aux Antilles dans le cadre du Plan Séisme Antilles (PSA). Il concerne les SDIS, et les logements sociaux (HLM). La subvention est de 35 % maximum pour les logements sociaux et de 50 % maximum pour les SDIS dans le cas d’un PPRN approuvé. 3- 4- Pour l’État
 
 <!-- p. 12 -->
-<!-- pied-page: 12/49 -->
 
 - Les études et travaux de mise en conformité des digues domaniales contre les crues et les submersions marines : Ce financement a été introduit en 2011, il permet de financer jusqu’à 100 % les études et travaux sur les digues appartenant à l’État.
 
@@ -149,7 +140,6 @@ Le bénéfice de cette mesure est étroitement lié aux conditions d’éligibil
 #### ***
 
 <!-- p. 13 -->
-<!-- pied-page: 13/49 -->
 
 # II La politique de prévention des risques naturels et hydrauliques
 
@@ -167,7 +157,6 @@ Le territoire national est concerné par huit aléas naturels principaux : les i
 - tirer les conséquences de la gestion de crise lors des catastrophes naturelles par des retours d’expérience. En 2019, ces actions ont été déclinées de façon opérationnelle notamment par : - la poursuite de la réalisation des plans de prévention des risques naturels (au 10 décembre 2019, 11 999 communes étaient couvertes par un PPRN approuvé et 1653 communes couvertes par un PPR prescrit) ; - la poursuite du processus de labellisation des programmes d’action de prévention des inondations (PAPI) ; - la réalisation des opérations inscrites dans les volets inondation des 5 plans grands fleuves ou contractualisées dans le cadre des Contrats de Plans État-Régions (CPER) de la génération 2015-2020 en collaboration avec les collectivités territoriales ; - la réalisation des actions inscrites dans le cadre du plan séisme « Antilles », du plan « cavités » dans les Programmes d’Actions pour la Prévention des Risques liés aux Cavités (PAPRICA) et celles prévues dans le cadre des Stratégies de prévention des risques naturels en montagne (STEPRIM) ; - la mise en œuvre d’actions de formation et sensibilisation aux risques d’inondation sur les territoires à risques importants. Pour la période 2015/2020, les montants globaux contractualisés dans les CPER en FPRNM sont de 516 M€ dont : - 410 M€ pour les inondations, incluant principalement les nouveaux PAPI ; - 91 M€ pour les opérations du Plan Séisme Antilles ; - 15 M€ pour les mouvements de terrain.
 
 <!-- p. 14 -->
-<!-- pied-page: 14/49 -->
 
 #### Les démarches globales de prévention des risques hydrauliques
 
@@ -176,14 +165,12 @@ La directive 2007/60/EC du 23 octobre 2007 relative à l’évaluation et à la 
 -En métropole : Un cadre d’actions pour la prévention du risque sismique (CAPRIS), ayant pour objet d’orienter et de coordonner les politiques de prévention de ce risque sur le territoire national est en cours de mise en œuvre et a été réaffirmé par l’instruction au gouvernement du 6 février 2019. Il concerne les régions les plus exposées au risque sismique hors Antilles (zones de sismicité 2 à 4) et il est axé sur la réduction de la vulnérabilité des constructions, et en premier lieu sur l’amélioration de la qualité de la construction par une bonne application de la réglementation parasismique. La déclinaison régionale de ce cadre est en cours en Auvergne-Rhône-Alpes, Grand-Est et en Pays-de-Loire. Elle est effective à l’échelle du massif pyrénéen, PACA et Hauts-de-France. Par ailleurs, une réglementation sismique, fixe les règles de construction parasismiques applicables aux bâtiments de la classe dite « à risque normal », depuis le 1er mai 2011.
 
 <!-- p. 15 -->
-<!-- pied-page: 15/49 -->
 
 Elle a été complétée par l’arrêté du 24 janvier 2011 fixant les règles parasismiques applicables à certaines installations classées et l’arrêté du 26 octobre 2011 relatif à la classification et aux règles de construction parasismique applicables aux ponts de la classe dite « à risque normal ». Également, des règles parasismiques pour les canalisations de transport de gaz naturel ou assimilé, d’hydrocarbures et de produits chimiques « à risque spécial » ont été définies dans l’arrêté du 5 mars 2014 portant règlement de la sécurité des canalisations de transport.
 
 -Aux Antilles : Dans ces régions du territoire français où le risque sismique est le plus fort (zone de sismicité 5), le gouvernement a mis en place, en janvier 2007, un plan de prévention spécifique : le plan séisme Antilles (PSA). Une première phase s’est déroulée de 2007 à 2015 avec l’objectif premier de réduire le nombre de victimes lors d’un séisme, par la réduction de la vulnérabilité du bâti. Des programmes de renforcement parasismique ou de reconstruction ont été déployés sur quatre ensembles de bâtiments publics prioritaires : les bâtiments de gestion de crise, les établissements d’enseignement, les établissements de santé et les logements sociaux. Le programme d’aide aux collectivités territoriales, pour la partie financée par le FPRNM, porte essentiellement sur les établissements scolaires (écoles, collèges, lycées). D’autres maîtres d’ouvrage bénéficient également de financement par le FPRNM : les bailleurs sociaux pour le confortement des logements sociaux et les Services Départementaux d’Incendie et de Secours (SDIS) pour la reconstruction des centres de secours et d’incendie vulnérables. Le bilan cumulé de la première phase du plan (2007-2013) et de la phase transitoire (2014-2015) a montré la réalisation d’opérations notables, telles que le renforcement ou la reconstruction de 2 états-majors et 6 centres d’incendie et de secours, la remise à niveau de bâtiments de l’État, dont ceux utiles gestion de crise, sur 18 sites, 9 centres hospitaliers, 44 établissements scolaires, 6 500 logements sociaux, pour un montant total investi de plus de 2,4 Md€, mais également la nécessité d’augmenter le rythme d’ouverture des chantiers. La deuxième phase du plan, pour la période 2016-2020, a été lancée en juillet 2016 après concertation étroite avec les collectivités territoriales. Elle repose sur des objectifs définis et rapportés dans un document-cadre, avec quatre axes d’actions principaux : réduire la vulnérabilité du bâti, cœur de cible du plan séisme Antilles ; accompagner les acteurs de l’aménagement et de la construction ; sensibiliser aux risques sismiques et tsunami et préparer à la gestion de crise ; améliorer la connaissance de l’aléa, de la vulnérabilité et du risque. L’État s’est engagé à mobiliser, pour la période 2016-2020 (phase 2 du PSA), un montant total de 450 M€ (dont 290 M€ sur le FPRNM), soit une augmentation de 30 % par rapport à la première phase du plan, pour soutenir notamment les travaux de confortement parasismique ou de reconstruction à destination des collectivités, des bailleurs sociaux, des SDIS, ainsi que pour réduire la vulnérabilité des bâtiments domaniaux utiles à la gestion de crise. Le bilan cumulé à fin 2019 de la phase 2 du PSA met en évidence une mobilisation des crédits du FPRNM à hauteur de 96 M€ (soit un tiers seulement de l’enveloppe quinquennale envisagée) pour majoritairement des établissements scolaires et des opérations sur les HLM en Guadeloupe et Martinique. Une troisième phase de ce plan est en cours d’élaboration, coordonnée par la délégation interministérielle aux risques majeurs Outre-Mer via un comité de pilotage installé depuis octobre 2019.
 
 <!-- p. 16 -->
-<!-- pied-page: 16/49 -->
 
 #### Les démarches globales de prévention des risques naturels terrestres
 
@@ -198,7 +185,6 @@ La politique de prévention des risques naturels et hydrauliques est financée p
 Programme 181 : La gestion du programme a été assurée par un budget opérationnel de programme (BOP) d’administration centrale et 18 BOP déconcentrés, en cohérence avec les contrats d’objectifs qui établissent les engagements entre l’État et ses principaux opérateurs. Le programme est régi par une charte de gestion qui précise les modalités de mobilisation des crédits et les articulations entre les différents échelons administratifs. Cette charte de gestion est amenée à évoluée en lien avec les nouvelles modalités de gestion des crédits du FPRNM. FPRNM : La note technique (Intérieur, Économie, Écologie) du 11 février 2019 à l’attention des services précise les procédures de gestion et les critères d’éligibilité du FPRNM. Chaque année une note de gestion est envoyée aux préfectures, rappelant le calendrier, les principes et modalités de mobilisation des crédits du fonds.
 
 <!-- p. 17 -->
-<!-- pied-page: 17/49 -->
 
 # III Évaluation de la performance de la politique de la prévention des risques naturels et hydrauliques A – Actions du programme de prévention
 
@@ -212,14 +198,11 @@ Les actions misent en œuvre s’articulent selon cinq champs principaux d’int
 - Le contrôle des barrages et ouvrages hydrauliques : il comprend la surveillance du parc des ouvrages hydrauliques, l’inspection de leur niveau de sécurité et l’application des autres actions de renforcement du contrôle de la sécurité des barrages et ouvrages hydrauliques prévues par la loi sur l’eau de décembre 2006, le décret n° 2015-526 du 12 mai 2015 relatif aux règles applicables aux ouvrages construits ou aménagés en vue de prévenir les inondations et aux règles de sûreté des ouvrages hydrauliques et la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles créant la compétence "gestion des milieux aquatiques et prévention des inondations". Ces actions sont prises en charge par les crédits budgétaires du programme 181 « Prévention des risques ».
 
 <!-- p. 18 -->
-<!-- pied-page: 18/49 -->
 
 ## B – Objectifs et indicateurs de performance (LOLF)
 
-#### 1. Nombre de communes couvertes par un PPRN
-
 <!-- tableau id=p018-t122 pages=18 -->
-\1. Nombre de communes couvertes par un PPRN
+- **Titre** : 1. Nombre de communes couvertes par un PPRN
 
 |  | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Cible 2020 (PAP 2020) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -233,17 +216,14 @@ Cet indicateur rend compte à la fois de l’avancement du programme national d�
 Au 31 décembre 2019, 11 999 communes étaient dotées d’un PPRN approuvé et 1653 communes supplémentaires sont dotées d’un PPRN prescrit mais non approuvé. Le graphique qui suit synthétise, au plan quantitatif, le rythme de réalisation des PPRN prescrits ou approuvés par commune depuis 1995.
 
 <!-- p. 19 -->
-<!-- pied-page: 19/49 -->
 
 (Source : base de données GASPAR) Un léger ralentissement, tant en prescription qu’en approbation, est à souligner depuis 2009, année où l’objectif d’approbation des communes à forts enjeux était fixé. Depuis 2010, l’évolution de la courbe de prescription est essentiellement liée à des objectifs de prévention consécutifs à la tempête Xynthia qui a conduit à la mise en œuvre de PRRN dans les communes soumises à des risques littoraux importants.
 
 <!-- p. 20 -->
-<!-- pied-page: 20/49 -->
 
 #### État d’avancement des plans de prévention des risques naturels au 1er janvier 2020
 
 <!-- p. 21 -->
-<!-- pied-page: 21/49 -->
 
 IV Justification au premier euro A – Situation de Trésorerie Au 31 décembre 2019, le solde du fonds de prévention des risques naturels majeurs s’élevait à 170 833 396 euros. Le tableau ci-après présente la situation de trésorerie du fonds depuis mars 1995, date de sa création, au 31 décembre 2019.
 
@@ -251,10 +231,8 @@ IV Justification au premier euro A – Situation de Trésorerie Au 31 décembre 
 
 ### SITUATION DE TRÉSORERIE EN ENCAISSEMENTS ET DÉCAISSEMENTS CUMULÉS DU FONDS DE PRÉVENTION DES RISQUES NATURELS MAJEURS DEPUIS SA CRÉATION EN 1995 _________________
 
-## Au 31 décembre 2019 en euros
-
 <!-- tableau id=p021-t307 pages=21 -->
-Au 31 décembre 2019 en euros
+- **Titre** : Au 31 décembre 2019 en euros
 
 | DECAISSEMENTS |  | ENCAISSEMENTS |  |
 | --- | --- | --- | --- |
@@ -279,7 +257,6 @@ Au 31 décembre 2019 en euros
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- pied-page: 22/49 -->
 
 ## B – État des recettes perçues en 2019 En 2019, le montant total des ressources perçues par le fonds de prévention des risques naturels majeurs (FPRNM) s’est élevé à 144,21 M€ (1).
 
@@ -297,10 +274,8 @@ Depuis 2018, les recettes du produit des primes ou cotisations additionnelles qu
 
 ## _________________
 
-## Au 31 décembre 2019 en millions d’euros
-
 <!-- tableau id=p022-t536 pages=22 -->
-Au 31 décembre 2019 en millions d’euros
+- **Titre** : Au 31 décembre 2019 en millions d’euros
 
 | Recettes par type de mesure › Produit du prélèvement | 2019 › 131,52 (2) |
 | --- | --- |
@@ -312,7 +287,6 @@ Au 31 décembre 2019 en millions d’euros
 (1) Le montant total des recettes est net des 4 % de frais d’assiette et de recouvrement prélevés par la DGFiP (5,48 M€). (2) Ce chiffre est calculé sur la période décembre 2018 à décembre 2019 net des frais d’assiette et recouvrement (5,48 M€) imputés directement sur le produit du prélèvement. (3) Ces reversements correspondent aux reliquats d’opérations achevées pour des délégations antérieures à 2019, et dont le montant s’ajoute ainsi aux recettes annuelles pour constituer les ressources mobilisables en 2019.
 
 <!-- p. 23 -->
-<!-- pied-page: 23/49 -->
 
 #### Bilan sur les restitutions de crédits effectués sur l’année 2019 au titre des délégations antérieures au 01/01/2019
 
@@ -327,19 +301,15 @@ Les responsables de BOP dans les services déconcentrés ont fourni au début de
 (1) Les restitutions effectives ont été de 27,34 M€ en 2017 mais il convient de soustraire 9,1 M€ de la Guadeloupe et Martinique dont les mouvements ont été comptabilités au niveau du compte FPRNM de la CCR en début d’année 2018 mais qui concernaient des crédits restituables de l’exercice 2016.
 
 <!-- p. 24 -->
-<!-- pied-page: 24/49 -->
 
 C – État des dépenses effectuées en 2019 En 2019, le montant des dépenses supportées par le fonds de prévention des risques naturels majeurs (FPRNM) s’est élevé au total à 202,5 M€. Le montant des dépenses réalisées en 2019 est de 202,5 M€ dans un contexte de plafonnement de certaines mesures, d’absence de nouvelles mesures mais d’une augmentation de quelques taux qui ont eu à ce stade qu’un impact marginal sur le niveau des dépenses. Par rapport aux années antérieures, le niveau des dépenses 2019 est en augmentation de près de 15 % par rapport à 2018 et de 20 % par rapport à la moyenne des cinq dernières années. Cette situation s’explique par :
 
 -l’augmentation des démarches d’indemnisation de biens d’habitation impactés par les inondations sur l’arc méditerranéen principalement dans l’Aude (crues de l’automne 2018) et dans une moindre mesure dans les Alpes-Maritimes, en Corse et le Gard et par des mouvements de terrain en PACA, Occitanie et Normandie (50 % supplémentaire par rapport à 2018) ; - le décalage des travaux de confortement sur les digues domaniales ; - la montée en puissance des travaux de confortement parasismique sur les HLM, SDIS et bâtiments utiles à la gestion de crise et le maintien à un niveau élevé sur les établissements scolaires aux Antilles dans le cadre de la deuxième phase du PSA ; - le maintien à un niveau élevé des travaux labellisés dans le cadre des PAPI et notamment sur le bassin Rhône-Méditerranée ; - la mise en œuvre effective des premiers travaux de réduction de la vulnérabilité dans les PAPI. Le détail de ces dépenses est présenté dans les tableaux qui suivent.
 
 <!-- p. 25 -->
-<!-- pied-page: 25/49 -->
-
-## Tableau n°3 ________________ SYNTHÈSE DES DÉPENSES FINANCÉES EN 2019 SUR LE FPRNM PAR TYPE DE MESURES AU 31 DECEMBRE 2019
 
 <!-- tableau id=p025-t165 pages=25 -->
-Tableau n°3 ________________ SYNTHÈSE DES DÉPENSES FINANCÉES EN 2019 SUR LE FPRNM PAR TYPE DE MESURES AU 31 DECEMBRE 2019
+- **Titre** : Tableau n°3 ________________ SYNTHÈSE DES DÉPENSES FINANCÉES EN 2019 SUR LE FPRNM PAR TYPE DE MESURES AU 31 DECEMBRE 2019
 
 | Dépenses par type de mesure | Total dépenses 2019 | Rappel prévisions 2019 | Rappel dépenses 2018 | Rappel dépenses 2017 | Rappel dépenses 2016 | Rappel dépenses 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -364,7 +334,6 @@ Tableau n°3 ________________ SYNTHÈSE DES DÉPENSES FINANCÉES EN 2019 SUR LE 
 Les dépenses présentées dans ce tableau de synthèse par type de mesures sont détaillées dans les pages suivantes.
 
 <!-- p. 26 -->
-<!-- pied-page: 26/49 -->
 
 ## Diagramme n°1
 
@@ -373,7 +342,6 @@ Les dépenses présentées dans ce tableau de synthèse par type de mesures sont
 ## Au 31 décembre 2019 en millions d’euros
 
 <!-- p. 27 -->
-<!-- pied-page: 27/49 -->
 
 ## Tableau n°4
 
@@ -381,10 +349,8 @@ Les dépenses présentées dans ce tableau de synthèse par type de mesures sont
 
 ## _________________
 
-## Au 31 décembre 2019 en millions d’euros
-
 <!-- tableau id=p027-t207 pages=27 -->
-Au 31 décembre 2019 en millions d’euros
+- **Titre** : Au 31 décembre 2019 en millions d’euros
 
 | Dépenses par type de risque | Total 2019 | Total 2018 | Total 2017 |
 | --- | --- | --- | --- |
@@ -400,7 +366,6 @@ Au 31 décembre 2019 en millions d’euros
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- pied-page: 28/49 -->
 
 ## Diagramme n°2
 
@@ -409,12 +374,9 @@ Au 31 décembre 2019 en millions d’euros
 ## Au 31 décembre 2019 en millions d’euros
 
 <!-- p. 29 -->
-<!-- pied-page: 29/49 -->
-
-## D – Mesures d’acquisition de biens
 
 <!-- tableau id=p029-t098 pages=29 -->
-D – Mesures d’acquisition de biens
+- **Titre** : D – Mesures d’acquisition de biens
 
 | Dépenses par type de mesure (en M€) | Dépenses 2019 | Rappel dépenses 2018 | Rappel dépenses 2017 | Rappel dépenses 2016 | Rappel dépenses 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -437,7 +399,6 @@ En 2019, 4,4 M€ de crédits du FPRNM ont été mobilisés pour des opérations
 Pour les biens sinistrés à plus de 50 %, 4,7 M€ ont été alloués par le FPRNM en 2019. Les démarches concernent 24 biens d’habitations dans l’Aude suite aux inondations de l’automne 2018 (2,6 M€), 11 biens en Guadeloupe suite au cyclone IRMA (2 M€) et 3 biens d’habitations dans la Sarthe (0,1 M€). Pour les biens exposés à un risque menaçant gravement la vie humaine, 27,2 M€ ont été délégués en 2019 sur le FPRNM. Les principales opérations ont été réalisées dans les Alpes-Maritimes (9,3 M€ pour des biens exposés à un risque de crue rapide et/ou à un risque mouvement de terrain), dans l’Aude (8,3 M€ pour des biens exposés à un risque de crue rapide), le Calvados (1,9 M€ pour 8 biens exposés à un risque de cavités souterraines), la Haute-Corse (1,7 M€ pour 7 biens exposé à un risque de crue rapide) et le Var (1,4 M€ pour des frais de démolition de biens exposés à un risque de mouvement de terrain et déjà acquis à l’amiable).
 
 <!-- p. 30 -->
-<!-- pied-page: 30/49 -->
 
 D’autres opérations plus ponctuelles sont intervenues dans d’autres départements pour des montants inférieurs à 0,6 M€ pour l’indemnisation de biens ou frais annexes (démolition, mise en sécurité). Les opérations d’acquisitions amiables de biens suite à la tempête Xynthia ont pris fin en 2012 dans les zones de solidarité en Vendée et Charente-Maritime. Aucune délégation de crédits n’a été faite sur le fonds depuis 2013 sur cette zone spécifique au titre de nouvelles acquisitions (hors indemnisation dans le cadre de décision de justice et hors frais de démolition pour des acquisitions amiables réalisées avant 2013). Les opérations restantes sont traitées dans le cadre de procédure d’expropriation.
 
@@ -446,12 +407,9 @@ D’autres opérations plus ponctuelles sont intervenues dans d’autres départ
 Le FPRNM finance les dépenses liées aux évacuations temporaires et au relogement des personnes exposées à un risque naturel. Cette mesure d'urgence permet d'accompagner des personnes contraintes d'évacuer leur domicile pour des raisons de sécurité et ayant fait l’objet d’un arrêté de péril ou d’évacuation pris par l’autorité compétente. En 2019, 1,1 M€ ont été délégués dans le cadre de cette mesure. Les opérations les plus significatives ont concerné les départements de l’Aude (0,4 M€ au titre de personnes exposées à un risque de crue rapide) et de la Réunion (0,2 M€ pour 15 familles exposées à un risque de mouvement de terrain). Les autres montants alloués concernent des opérations pour des montants inférieurs à 55 000 € principalement à Mayotte, Normandie et Occitanie.
 
 <!-- p. 31 -->
-<!-- pied-page: 31/49 -->
-
-## E – Mesures de réduction du risque ou de la vulnérabilité
 
 <!-- tableau id=p031-t081 pages=31 -->
-E – Mesures de réduction du risque ou de la vulnérabilité
+- **Titre** : E – Mesures de réduction du risque ou de la vulnérabilité
 
 | Dépenses par type de mesure (en M€) | Dépenses 2019 | Rappel dépenses 2018 | Rappel dépenses 2017 | Rappel dépenses 2016 | Rappel dépenses 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -479,7 +437,6 @@ E – Mesures de réduction du risque ou de la vulnérabilité
 L'article L. 561-3 alinéas I-3° du code de l’environnement prévoit la possibilité pour le FPRNM de financer la reconnaissance et le traitement des cavités souterraines représentant une menace grave pour les vies humaines. Une délocalisation du bien, financée par le FPRNM, est réalisée lorsque celle-ci s’avère moins coûteuse que les travaux de traitement de la cavité. Ces dépenses, qui répondent à des situations d’urgence, sont prioritaires dans l’utilisation des financements du FPRNM. En 2019, 0,6 M€ ont été mobilisés au titre de cette mesure dans 10 départements situés principalement dans les Hauts-de-France et en Normandie pour des montants compris entre 1200 € et 150 000 €.
 
 <!-- p. 32 -->
-<!-- pied-page: 32/49 -->
 
 #### Études et travaux de réduction de la vulnérabilité prescrits par un PPRN
 
@@ -496,7 +453,6 @@ Ces dépenses sont prévues par l’article 128 de la loi de finances initiale p
 -Le financement des études, travaux et équipements de prévention du risque inondation Les financements sont mis en œuvre principalement à travers les programmes d’action de prévention des inondations (PAPI), les opérations de confortement des ouvrages hydrauliques du plan de submersions rapides (PSR) et des plans grands fleuves (PGF). Une enveloppe de 63,3 M€ a été délégué en 2019 pour cet ensemble d’actions.
 
 <!-- p. 33 -->
-<!-- pied-page: 33/49 -->
 
 Les crédits ont notamment permis la réalisation d’importants travaux de protection/prévention contre les inondations et des aménagements hydrauliques. Les principales opérations supérieures à 1 M€ ont concerné : - des travaux de confortement du trait de côte dans le cadre du PAPI Rochelais (3,4 M€) ; - la poursuite des travaux de confortement de digue dans le cadre du PAPI 2 Isère amont (2,8 M€) ; - la réalisation de champs d’inondation dans le cadre du PAPI Audomarois dans le département du Pas-de-Calais (2,1 M€) ; - des travaux de protection contre les inondations à la Réunion dans le cadre du PAPI Rivière des Remparts (1,8 M€) ; - des aménagements contre les inondations en Meurthe et Moselle dans le cadre du PAPI Meuse (1,5M€) ; - des travaux de confortement des digues du Var dans les Alpes-Maritimes dans le cadre du PAPI Var (2,4 M€).
 
@@ -507,7 +463,6 @@ Les crédits ont notamment permis la réalisation d’importants travaux de prot
 Les financements mobilisés en 2019 pour les mouvements de terrain, les chutes de blocs, les cavités souterraines et les avalanches représentent 12,8 M€. Ils concernent diverses études pour améliorer la connaissance du risque, à sa prise en compte dans l’urbanisme, ainsi que la réalisation de travaux de protection. Les opérations les plus significatives concernent : - des travaux de sécurisation d’une résidence exposée à un risque de cavités souterraines en Corse (1,6 M€) ; - des travaux de protection contre les mouvements de terrain en Guyane (1 M€) ; - des travaux de confortement de talus ou de rochers à Mayotte (0,9 M€) et dans les Alpes-de-Haute-Provence (0,5 M€) ; - des études, diagnostics et actions de communication dans le cadre du PAPRICA Lille (0,2 M€).
 
 <!-- p. 34 -->
-<!-- pied-page: 34/49 -->
 
 #### Études et travaux de mise en conformité des digues domaniales
 
@@ -526,14 +481,11 @@ Ce dispositif de financement est plafonné à 5 M€ par an et répond égalemen
 Ce financement est prévu par l’article 6 de la loi n° 2011-725 du 23 juin 2011 portant dispositions particulières relatives aux quartiers d’habitat informel et à la lutte contre l’habitat indigne dans les départements et régions d’outre-mer. Il est plafonné à 5 M€ par an jusqu’à fin 2019.
 
 <!-- p. 35 -->
-<!-- pied-page: 35/49 -->
 
 L’attribution de l’aide financière et des frais de démolition sont attribués selon les critères suivants: - les occupants soient à l’origine de l’édification des locaux ; - les locaux constituent leur résidence principale ; - les occupants justifient d’une occupation continue et paisible depuis plus de dix ans à la date de délibération de la collectivité publique ayant engagée l’opération, à celle de l’ouverture de l’enquête publique préalable à la réalisation des travaux ; - les occupants n’ont pas fait l’objet d’une ordonnance d’expulsion. Le montant de l’aide est calculé selon un barème défini par arrêté et limité à 40 000 € par unité foncière. En 2019, 1,2 M€ ont été délégués pour la Guadeloupe principalement et à Mayotte. F – Dépenses afférentes à l’élaboration des PPRN, à l’information préventive et à la
 
-## cartographie de la directive inondations
-
 <!-- tableau id=p035-t290 pages=35 -->
-cartographie de la directive inondations
+- **Titre** : cartographie de la directive inondations
 
 | Dépenses par type de mesure (en M€) | Dépenses 2019 | Rappel dépenses 2018 | Rappel dépenses 2017 | Rappel dépenses 2016 | Rappel dépenses 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -550,7 +502,6 @@ En application de l’article 136-1 de la loi de finances pour 2006 du 30 décem
 -la révision des PPRI du département de l’Aude suite aux inondations de l’automne 2018 (1,8 M€) ; - l’acquisition de connaissances sismo-volcanologique (mise en place d’un observatoire) à Mayotte (1,3 M€), - la révision des PPR mouvements de terrain en Martinique (1,4 M€) ; - l’élaboration et la révision de PPRi dans le département des Pyrénées-Orientales (0,9 M€) ; - l’élaboration d’un PPR sismique dans les Alpes-Maritimes (0,3 M€). Les autres financements concernent des opérations inférieures à 0,3 M€ réparties sur l’ensemble du territoire.
 
 <!-- p. 36 -->
-<!-- pied-page: 36/49 -->
 
 #### Le financement des actions d’information préventive
 
@@ -561,7 +512,6 @@ En application de l’article 136-I de la loi de finances pour 2006 du 30 décem
 Cette mesure du FPRNM effective depuis le 1er janvier 2013 contribue à financer la réalisation de la cartographie nécessaire à mise en place la directive européenne « inondations ». 1,4 M€ ont été délégués en 2019 principalement au profit de la Réunion (0,5 M€), de la Nouvelle-Aquitaine (0,2 M€) et de l’Occitanie (0,2 M€). Ces crédits ont contribué à l’acquisition de données pour la modélisation hydraulique et mise à jour des cartes sur des secteurs présentant des particularités. La plupart des cartographies ont été achevées en 2013 afin de respecter les délais imposés. Elles nécessitent néanmoins des actualisations régulières.
 
 <!-- p. 37 -->
-<!-- pied-page: 37/49 -->
 
 V Programmation 2020-2021 Contexte général Compte-tenu de l’intégration au budget de l’État du Fonds de Prévention des Risques Naturels Majeurs (FPRNM), la programmation des besoins pour 2021 correspond aux crédits de l’action 14 intitulée FPRNM du programme 181 et présenté à titre indicatif au sein de ce rapport. Cette évolution du mode de gestion permettra de simplifier et de conforter le financement de la politique de prévention des risques naturels et hydrauliques. Le projet de loi de finances pour 2021 prévoit que ses ressources, qui étaient plafonnées jusqu’alors à 131,5 M€ sont portées à 205 M€. Le cadre d’actions nationales pour la mise en œuvre de la politique de prévention des risques naturels sur la période 2019 à 2020 est fixé par l’instruction du gouvernement du 06 février 2019 aux préfets et diffusée aux services. Cette instruction incite les préfets à poursuivre l’ensemble des actions engagées, et met plus particulièrement l’accent sur :
 
@@ -572,19 +522,15 @@ V Programmation 2020-2021 Contexte général Compte-tenu de l’intégration au 
 Les besoins en FPRNM identifiés sont en augmentation par rapport aux années précédentes notamment sur la mesure acquisition amiable avec la poursuite des démarches dans l’Aude suite aux inondations de l’automne 2018. Le besoin est évalué entre 5 M€ et 15 M€ par an sur la période 2020/2021 en plus des 15 à 20 M€ annuels nécessaires hors événements exceptionnels.
 
 <!-- p. 38 -->
-<!-- pied-page: 38/49 -->
 
 8 M€ par an sont programmés pour les expropriations dont au moins 3,5 M€ pour l’Aude pour les démarches qui ne peuvent aboutir à l’amiable. Un niveau élevé de demandes est maintenu dans le cadre des PAPI et Plans Grands Fleuves (de l’ordre de 80 M€) au titre des études, travaux et équipement des collectivités et pour les travaux de mises en conformité des digues des collectivités. Pour les opérations sur les digues domaniales, la programmation est comprise entre 13,3 M€ et 20 M€ par an sur la période. Plusieurs projets importants sont en cours sur les digues de la Loire (plan Loire), la deuxième phase des travaux de confortement sur les digues de Toulouse ainsi que des travaux sur les digues du bassin du Rhône (Savoie notamment). Pour la fin de la 2ème phase et le début de la 3ème phase du plan séisme Antilles, les besoins sont compris entre 22 M€ et 28,4 M€ par an pour la poursuite des opérations de mises aux normes parasismiques ou de délocalisations des établissements scolaires. Pour les études et travaux de prévention du risque sismique sur les HLM et SDIS, les besoins sont évalués entre 7,9 M€ et 11 M€ par an sur la période. Sur la mesure récente concernant les études et travaux des bâtiments de l’État utiles à la gestion de crise Outre-Mer, le besoin est évalué à 3 M€ à 3,5 M€ par an. Ce rythme de dépenses dans le cadre du PSA devrait s’accroître avec la mobilisation des collectivités concernées initiée par la révision de la gouvernance du plan sous la responsabilité du délégué interministériel aux risques majeurs outre-mer. Pour les PPRN, l’information préventive et la cartographie de la directive, les besoins sont évalués entre 19,6 M€ et 22 M€ par an. Les démarches de réduction de la vulnérabilité notamment sur les biens des particuliers dans le cadre des PAPI ou PPRN nécessitent au global une programmation d’au moins 5 M€ par an en lien avec les évolutions plus favorables de participation du FPRNM. Le détail de ces prévisions de dépenses est présenté dans les tableaux qui suivent.
 
 <!-- p. 39 -->
-<!-- pied-page: 39/49 -->
 
 ## Tableau n°6
 
-## PRÉVISION DE DÉPENSES DU FPRNM PAR CATÉGORIES DE MESURES POUR LA PÉRIODE 2020-2021 _________________
-
 <!-- tableau id=p039-t179 pages=39 -->
-PRÉVISION DE DÉPENSES DU FPRNM PAR CATÉGORIES DE MESURES POUR LA PÉRIODE 2020-2021 _________________
+- **Titre** : PRÉVISION DE DÉPENSES DU FPRNM PAR CATÉGORIES DE MESURES POUR LA PÉRIODE 2020-2021 _________________
 
 | Opérations financées par le fonds | Rappel dépenses 2019 | Prévisions 2020 | Prévisions 2021 |
 | --- | --- | --- | --- |
@@ -613,12 +559,9 @@ PRÉVISION DE DÉPENSES DU FPRNM PAR CATÉGORIES DE MESURES POUR LA PÉRIODE 202
 (1) Les soldes de trésorerie sont calculés sur la base du solde réel au 31/12/2019, des recettes plafonnées à 137 M€ par an depuis le 1er janvier 2018, soit 131,52 M€ net des frais d’assiette et de recouvrement et auquel sont ajoutées des prévisions de restitution de crédits depuis les DDT(M) évaluées à 10 M€ par an pour 2020.
 
 <!-- p. 40 -->
-<!-- pied-page: 40/49 -->
-
-## A – Mesures d’acquisition de biens
 
 <!-- tableau id=p040-t098 pages=40 -->
-A – Mesures d’acquisition de biens
+- **Titre** : A – Mesures d’acquisition de biens
 
 | Type de mesures |  | Rappel 2019 | 2020 | T2 2020 | T3 2020 | T4 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,7 +582,6 @@ Compte tenu de la sensibilité des demandes correspondant à des situations de m
 Les opérations les moins avancées en procédure (pas d’arrêté de déclaration d’utilité publique effectif), mais pour lesquelles un risque important pour les personnes et les biens est identifié, sont estimées à un total de 12,4 M€ sur la période 2020/2021. Les besoins relatifs à d’éventuels procédures d’expropriations suite aux inondations de l’Aude sont évalués à ce stade à 3,5 M€. Les principales expropriations prévues en 2020 concernent des biens dans les départements de l’Aveyron, de la Haute-Garonne, de la Haute-Savoie et de la Martinique pour des biens exposés à un risque de mouvement de terrain ou de crues rapides. Concernant la poursuite par voie d’expropriation des biens identifiés à la suite de la tempête Xynthia dans les zones soumises à enquête d’utilité publique (Vendée et Charente-Maritime) un besoin de 0,4 M€ a été identifié au titre de compléments pour la déconstruction et la mise en sécurité de parcelles.
 
 <!-- p. 41 -->
-<!-- pied-page: 41/49 -->
 
 ## Tableau n°7 FINANCEMENT DES PROCÉDURES D’EXPROPRIATION _________________
 
@@ -648,7 +590,7 @@ Les opérations les moins avancées en procédure (pas d’arrêté de déclarat
 ## Au 30 septembre 2020 en millions d’euros
 
 <!-- tableau id=p041-t221 pages=41 -->
-(Indemnités d’expropriation et dépenses liées à la limitation de l’accès et à la démolition des biens exposés)
+- **Titre** : (Indemnités d’expropriation et dépenses liées à la limitation de l’accès et à la démolition des biens exposés)
 
 | Communes | Dépt | Risques | Dépenses 2019 | T2 2020 | T3 2020 | T4 2020 | Total 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,7 +621,6 @@ Les opérations les moins avancées en procédure (pas d’arrêté de déclarat
 Acquisitions amiables Pour les exercices 2020 et 2021, les démarches d’acquisition amiable de biens menacés ou sinistrés, pour lesquels des dépenses sont connues ou prévisibles, sont estimées à 15 M€. Ces besoins prennent en compte les démarches en cours dans les départements des Alpes-Maritimes, de la Corse et du Gard suite notamment aux inondations 2015 et 2016, des Hautes-Pyrénées et les Alpes de Haute-Provence pour des biens exposés à un risque de mouvement de terrain. Ce chiffre de 15 M€ correspond à la moyenne des dépenses constatées ces dernières hors événements exceptionnels.
 
 <!-- p. 42 -->
-<!-- pied-page: 42/49 -->
 
 5 à 10 M€ supplémentaires par an sont prévus pour répondre aux besoins liés aux suites des inondations de l’automne 2018 dans le département de l’Aude et 2 M€ à 7 M€ pour les inondations de l’automne 2019 dans les Alpes-Maritimes Le besoin en 2020 sur la mesure acquisition amiable est évalué à un montant de l’ordre de 32 M€.
 
@@ -709,7 +650,6 @@ Un détail plus complet des dépenses par mesures présentées dans ce tableau e
 Une enveloppe prévisionnelle de 0,8 M€ à 1,2 M€ par an sur la période est prévue, sur la base des consommations constatées ces dernières années. La faiblesse du taux d’intervention (30% maximum) auprès des particuliers explique le faible niveau de sollicitation de cette mesure.
 
 <!-- p. 43 -->
-<!-- pied-page: 43/49 -->
 
 #### Etudes et travaux prescrits par un PPRN
 
@@ -728,7 +668,6 @@ Ce dispositif temporaire destiné au renforcement des ouvrages, a été renouvel
 Ces deux mesures ouvertes par le législateur en 2010 sont consacrées au financement des opérations de confortement des services départementaux d’incendies et de secours (SDIS) et bâtiments rattachés ainsi qu’aux logements sociaux en Guadeloupe et Martinique. Ces opérations s’inscrivent dans le cadre du PSA 2. La loi de finances pour 2020 a supprimé le plafond commun de 13 M€ par an. Les besoins sont évalués entre 7,9 M€ et 11 M€ par an sur la période. 4 M€ en 2020 et 0,9 M€ en 2020 sont prévus pour les SDIS, afin de prendre en compte la poursuite de la phase travaux initiée en 2019. Sur les dernières années, les financements ont porté uniquement sur des études et explique la faible mobilisation de la mesure. Pour les opérations de confortement sur les HLM, 7 M€ par an sont prévus sur la base des consommations constatées sur les dernières années.
 
 <!-- p. 44 -->
-<!-- pied-page: 44/49 -->
 
 #### Études et travaux de prévention du risque sismique pour les immeubles domaniaux utiles à la gestion de crise
 
@@ -739,12 +678,9 @@ Cette mesure existe depuis le 1er janvier 2019, et permet d’apporter un financ
 Cette mesure en vigueur depuis 2012 a été renouvelée pour une durée de 5 ans à compter du 1er janvier 2020. La mobilisation de la mesure est très aléatoire d’une année sur l’autre compte-tenu de la vérification des critères d’éligibilité qui nécessite des démarches administratives longues. Sur la base de l’état d’avancement des dossiers en cours, un besoin de 3 M€ à 3,5 M€ par an est identifié.
 
 <!-- p. 45 -->
-<!-- pied-page: 45/49 -->
-
-#### Études, travaux et équipements des collectivités territoriales
 
 <!-- tableau id=p045-t081 pages=45 -->
-Études, travaux et équipements des collectivités territoriales
+- **Titre** : Études, travaux et équipements des collectivités territoriales
 
 | Études et travaux | Rappel 2019 | Total 2020 | T2 2020 | T3 2020 | T4 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -758,10 +694,8 @@ Cette mesure en vigueur depuis 2012 a été renouvelée pour une durée de 5 ans
 
 Les besoins pour répondre aux programmes de travaux labellisés dans les PAPI 2 et 3 ainsi que les plans grands fleuves sont estimés entre 78,6 M€ et 83 M€ par an. Ces besoins importants sont justifiés par le passage en phase opérationnelle d'un certain nombre de PAPI d'envergure tels que les PAPI des cadereaux de Nîmes, Isère Amont, Giers ou encore Argens et plusieurs PAPI en cours de labellisation (PAPI Cannes, Seine et Marnes Franciliennes et Ré). Pour les opérations relatives aux risques naturels terrestres (mouvements de terrain, chutes de blocs, avalanches), les besoins sont estimés à 5 M€ sur la base de la moyenne des consommations constatées ces dernières années. Une enveloppe complémentaire de 5 M€ par an est prévue pour répondre aux autres situations (multirisque, opérations ponctuelles hors démarche globale…). Pour les études et travaux de prévention du risque sismique sur les bâtiments scolaires une enveloppe prévisionnelle de 22 M€ à 28,4 M€ par an est prévue sur la période. Les financements permettront de poursuivre les travaux de confortement des écoles primaires, des collèges et lycées en Guadeloupe et Martinique programmés la période 2016/2020 dans le cadre du Plan Séismes Antilles 2. C – Dépenses afférentes à l'élaboration des PPRN, à l'information préventive et la
 
-## cartographie de la directive inondations
-
 <!-- tableau id=p045-t625 pages=45 -->
-cartographie de la directive inondations
+- **Titre** : cartographie de la directive inondations
 
 | Type de mesures | Rappel 2019 | Total 2020 | T2 2020 | T3 2020 | T4 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -770,7 +704,6 @@ cartographie de la directive inondations
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- pied-page: 46/49 -->
 
 Le montant prévisionnel des besoins de financement pour les PPRN, l’information préventive et la cartographie de la directive inondation (mesure fusionnée depuis le 1er janvier 2019 et déplafonnée depuis le 1er janvier 2020) est estimé à 19,6 M€ à 22 M€ par an. Cette prévision prévoit 15,6 M€ à 18 M€ par an pour l’élaboration des PPRN comprenant :
 
@@ -779,14 +712,12 @@ Le montant prévisionnel des besoins de financement pour les PPRN, l’informati
 -les missions réglementaires dévolues à l’État à savoir la mise à jour des DDRM, la transmission des informations aux maires (TIM) et l’IAL ; - les besoins liés à l’instruction du Gouvernement du 6 février 2019 relative au développement de la culture du risque. Une enveloppe de 2 M€ par an est programmée pour la mise à jour des cartes des surfaces inondables et des cartes des risques d’inondation dans le cadre du deuxième cycle de la directive inondation.
 
 <!-- p. 47 -->
-<!-- pied-page: 47/49 -->
 
 # VI Annexes
 
 ## Annexe A – Cartes sur l’état d’avancement des PPR par risque au 01/01/2020
 
 <!-- p. 49 -->
-<!-- pied-page: 49/49 -->
 
 ## Annexe B– Table des abréviations
 

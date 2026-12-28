@@ -235,10 +235,8 @@ Dans le détail, l’évolution des crédits ouverts d’une année sur l’autr
 <!-- p. 15 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 15 -->
 
-###### Tableau n° 1 : La programmation initiale des crédits (CP en M€)
-
 <!-- tableau id=p015-t203 pages=15 -->
-Tableau n° 1 : La programmation initiale des crédits (CP en M€)
+- **Titre** : Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 
 | en M€ | LFI 2020 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -269,9 +267,9 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 |  | 69,06 |  |  |  | 70,06 |
 | Total mission | 12 984,31 | -89,33 | 306,25 | 341,35 | 13 542,58 |
 | Total mission hors CAS | 12 808,34 | -89,33 | 317,99 | 341,35 | 13 378,35 |
-<!-- /tableau -->
 
-Source : Cour des comptes NB : l’activité partielle de droit commun, mesure habituellement financée par le programme 103 est financée en 2021 sur les programmes 356 et 364.
+- **Source** : Cour des comptes NB : l’activité partielle de droit commun, mesure habituellement financée par le programme 103 est financée en 2021 sur les programmes 356 et 364.
+<!-- /tableau -->
 
 ###### 1. Les mesures de périmètre
 
@@ -382,10 +380,8 @@ Les crédits de paiement finalement exécutés s’établissent à 17 681 M€ e
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 2 : De la LFI à l’exécution (en M€)
-
 <!-- tableau id=p022-t203 pages=22 -->
-Tableau n° 2 : De la LFI à l’exécution (en M€)
+- **Titre** : Tableau n° 2 : De la LFI à l’exécution (en M€)
 
 | En M€ LFI LFR1 LFR2 Autres mouvements › Reports | Programme 102 AE CP 6 819,27 6 734,87 -50,00 -50,00 -271,48 -401,98 › 1 196,35 328,50 | Programme 102 AE CP 6 819,27 6 734,87 -50,00 -50,00 -271,48 -401,98 › 722,05 175,00 | Programme 103 AE CP 6 699,45 6 090,32 -47,52 -47,52 3 625,72 2 540,02 › 1 319,63 280,55 | Programme 103 AE CP 6 699,45 6 090,32 -47,52 -47,52 3 625,72 2 540,02 › 1 465,63 746,70 | Programme 111 AE CP 149,15 88,71 0,00 0,00 -4,60 -7,26 › 9,60 9,00 | Programme 111 AE CP 149,15 88,71 0,00 0,00 -4,60 -7,26 › 7,97 7,37 | Programme 155 AE CP 634,23 628,69 0,00 0,00 9,52 9,74 › 25,59 10,02 | Programme 155 AE CP 634,23 628,69 0,00 0,00 9,52 9,74 › 35,24 25,31 | Total Mission AE CP 14 302,10 13 542,59 -97,52 -97,52 3 359,15 2 140,52 2 551,17 2 230,89 › 628,08 0,00 1 923,09 0,00 0,00 0,00 1 740,63 | Total Mission AE CP 14 302,10 13 542,59 -97,52 -97,52 3 359,15 2 140,52 2 551,17 2 230,89 › 954,38 0,00 1 276,51 0,00 0,00 0,00 1 740,63 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -401,9 +397,9 @@ Tableau n° 2 : De la LFI à l’exécution (en M€)
 | › Annulations ( d ) | -321,48 | -451,98 | -47,52 | -47,52 | -4,60 | -7,26 | 0,00 | 0,00 | -373,61 | -506,76 |
 | › Crédits disponibles | 7 787,22 | 7 098,02 | 13 229,39 | 11 680,57 | 154,15 | 89,42 | 684,76 | 689,10 | 21 855,52 | 19 557,11 |
 | › Crédits consommés | 6 967,17 | 6 878,67 | 12 410,71 | 10 058,54 | 150,23 | 83,83 | 667,39 | 660,39 | 20 195,51 | 17 681,43 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires et les réponses aux questionnaires adressés aux
+- **Source** : Cour des comptes d’après les documents budgétaires et les réponses aux questionnaires adressés aux
+<!-- /tableau -->
 
 administrations.
 
@@ -901,19 +897,17 @@ Des travaux techniques sur le rythme de décaissements des aides sont actuelleme
 <!-- p. 47 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 47 -->
 
-###### Tableau n° 3 : Évolution de la trésorerie disponible de l’ASP au 31 décembre pour les politiques du travail et de l’emploi (en M€)
-
 <!-- tableau id=p047-t218 pages=47 -->
-Tableau n° 3 : Évolution de la trésorerie disponible de l’ASP au 31 décembre pour les politiques du travail et de l’emploi (en M€)
+- **Titre** : Tableau n° 3 : Évolution de la trésorerie disponible de l’ASP au 31 décembre pour les politiques du travail et de l’emploi (en M€)
 
 | Mission | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Travail et emploi | 127 | 376 | 458 | 1404 | 556 |
 | Plan d’urgence |  |  |  | 2 708 | 210 |
 | Plan de relance |  |  |  |  | 1 308 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données transmises par les administrations (NEB de 2017 à 2021)
+- **Source** : Cour des comptes, d’après données transmises par les administrations (NEB de 2017 à 2021)
+<!-- /tableau -->
 
 S’agissant de Pôle emploi, la trésorerie est en apparence plus basse en 2021 qu’en 2020 (385 M€ contre 640 M€). Si l’on tient compte du compte spécifique de l’Unédic sur lequel Pôle emploi peut laisser des disponibilités, la trésorerie est en réalité importante et en hausse (1,5 Md€ contre 1,25 Md€ en 2020).
 
@@ -940,10 +934,8 @@ Le montant des charges à payer du programme 155 à fin 2021 s’élève à 5,8 
 
 Si le montant des charges à payer a quadruplé par rapport à 2020, il demeure beaucoup plus modéré qu’en 2018 et 2019.
 
-###### Tableau n° 4 : Évolution des montants de charges à payer par programme
-
 <!-- tableau id=p048-t492 pages=48 -->
-Tableau n° 4 : Évolution des montants de charges à payer par programme
+- **Titre** : Tableau n° 4 : Évolution des montants de charges à payer par programme
 
 | En M€ | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -952,9 +944,9 @@ Tableau n° 4 : Évolution des montants de charges à payer par programme
 | Programme 111 | n.d. | 0,36 | 0,81 | 0,25 |
 | Programme 155 | 2,1 | 3,6 | 3 | 5,8 |
 | Total | 105,1 | 68,4 | 4,1 | 473 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les notes d’exécution budgétaires 2018 à 2021.
+- **Source** : Cour des comptes, d’après les notes d’exécution budgétaires 2018 à 2021.
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 49 -->
@@ -1263,10 +1255,8 @@ Le nombre d’ETP conventionnés en 2021 s’élève à 94 645, pour une prévis
 <!-- p. 63 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 63 -->
 
-###### Tableau n° 6 : Évolution entre 2016 et 2021 des dispositifs d’insertion par l’activité économique
-
 <!-- tableau id=p063-t215 pages=63 -->
-Tableau n° 6 :  Évolution entre 2016 et 2021 des dispositifs d’insertion par l’activité économique
+- **Titre** : Tableau n° 6 :  Évolution entre 2016 et 2021 des dispositifs d’insertion par l’activité économique
 
 | Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales 126,5 18,4 10,8 14,0 13,5 Coût budgétaire pour l'Etat (CP en M€) au titre des aides au poste 624,2 634,4 568,0 773,7 700,99 Nombre d'ETP conventionnés 29369 31024 33066 35800 38281 Nombre d'ETP réalisés 26504 27872 25611 32210 Taux d’insertion dans l’emploi à la sortie n.d. n.d 38% 30% 12% Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales 87,8 18,4 0,0 0,0 0,0 Ateliers et chantiers d'insertion (ACI) Associations intermédiaires (AI) | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 › LFI | 2021 › réalisé |
 | --- | --- | --- | --- | --- | --- |
@@ -1290,9 +1280,9 @@ Tableau n° 6 :  Évolution entre 2016 et 2021 des dispositifs d’insertion par
 | › Coût budgétaire pour l'Etat (CP en M€) | 1 113,5 | 1 547,0 | 1 041,9 | 1 052,7 | 1 068,2 |
 | › Nombre d'ETP conventionnés | 70 319 | 74 718 | 77 881 | 90 300 | 89 093 |
 | › Nombre d'ETP réalisés | 68 691 | 70 970 | 63 206 |  | 79 430 |
-<!-- /tableau -->
 
-Source : DGEFP * Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP. Note : les données sur les ETPT réalisés en 2021 sont arrêtées à mars 2022 et demeurent provisoires.
+- **Source** : DGEFP * Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP. Note : les données sur les ETPT réalisés en 2021 sont arrêtées à mars 2022 et demeurent provisoires.
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
@@ -1386,10 +1376,8 @@ Enfin, l’enveloppe de financement des missions locales (fonctionnement) s’es
 <!-- p. 69 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 69 -->
 
-###### Tableau n° 7 : Évolution des financements de l’État alloués aux missions locales entre 2016 et 2021
-
 <!-- tableau id=p069-t214 pages=69 -->
-Tableau n° 7 :  Évolution des financements de l’État alloués aux missions locales entre 2016 et 2021
+- **Titre** : Tableau n° 7 :  Évolution des financements de l’État alloués aux missions locales entre 2016 et 2021
 
 | En CP (M€) |  | 2017 réalisé |  | 2018 réalisé |  | 2019 réalisé |  | 2020 réalisé | 2021 › LFI | 2021 | 2021 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1407,19 +1395,17 @@ Tableau n° 7 :  Évolution des financements de l’État alloués aux missions 
 | Fonds d'insertion professionnelle des jeunes (FIPJ) |  | 1,3 |  | 0,4 |  | 0,0 |  | 0,0 | 0,0 |  | 0,0 |
 | Actions de parrainage |  | 4,8 |  | 4,6 |  | 5,2 |  | 4,7 | 5,0 |  | 4,6 |
 | TOTAL | 1 513,2 |  | 1 134,8 |  | 990,0 |  | 837,6 |  | 1 176,2 | 1 139,5 |  |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Sur l’ensemble des dispositifs du programme 102 gérés par l’ASP, la trésorerie de l’opérateur au 31 décembre 2021 reste élevée à 410 M€ (environ 6,5 % des crédits de paiement du programme 102 consommés en 2021), mais en nette amélioration par rapport au niveau de 2020 (704 M€). Ceci s’explique notamment par le transfert au programme 364 de la gestion des aides exceptionnelles aux contrats de professionnalisation (introduite par LFR en 2020). Les lignes des fonds de soutien (FDI et Fatea) demeurent très élevées.
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-###### Tableau n° 8 : Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs financés par le programme 102
-
 <!-- tableau id=p070-t206 pages=70 -->
-Tableau n° 8 :  Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs financés par le programme 102
+- **Titre** : Tableau n° 8 :  Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs financés par le programme 102
 
 | Dispositifs | Trésorerie |
 | --- | --- |
@@ -1441,9 +1427,9 @@ Tableau n° 8 :  Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs
 | Fonds de développement de l'insertion | 82,7 |
 | Pacea (droit commun) | -8,9 |
 | Pacea Garantie jeunes | 18,3 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ###### B. Les autres dépenses
 
@@ -1531,10 +1517,8 @@ La sous-exécution sur les autres lignes, comprise entre 4 % et 6 % a permis que
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Écart entre prévision et exécution des crédits compensant des exonération de cotisations sociales – hors alternance (CP, en M€)
-
 <!-- tableau id=p074-t218 pages=74 -->
-Tableau n° 9 :  Écart entre prévision et exécution des crédits compensant des exonération de cotisations sociales – hors alternance (CP, en M€)
+- **Titre** : Tableau n° 9 :  Écart entre prévision et exécution des crédits compensant des exonération de cotisations sociales – hors alternance (CP, en M€)
 
 | Dispositif | 2020 › LFI | 2020 › Exéc. | 2020 › Écart | 2020 › en % | 2021 › LFI | 2021 › Exéc. | 2021 › Écart | 2021 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1544,9 +1528,9 @@ Tableau n° 9 :  Écart entre prévision et exécution des crédits compensant d
 | Déduction forfaitaire services à la personne | 406 | 390 | - 16 | - 4 % | 410 | 393 | - 17 | - 4 % |
 | Exonérations territoriales | 119 | 114 | - 5 | - 4 % | 126 | 121 | - 5 | - 4 % |
 | Total | 3 828 | 3 625 | - 203 | - 5 % | 3 625 | 3 619 | - 6 | 0 % |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 ##### Recommandation n° 5. (DGEFP, Acoss, DSS, DB) Fiabiliser les prévisions de compensation des dispositifs d’exonération de cotisations sociales. (recommandation maintenue)
 
@@ -1649,10 +1633,8 @@ S’agissant du niveau donné aux différents indicateurs, le seul point à rele
 
 La mission Travail et emploi a respecté le plafond d’emplois défini en LFR (8 201 ETPT + 49 ETPT transférés) avec 8 215 ETPT exécutés. L’effort de maîtrise des effectifs de l’État s’est poursuivi, avec une nouvelle diminution du plafond d’emplois à hauteur de 795 ETPT en LFI et de 482 ETPT en LFR.
 
-###### Tableau n° 10 : Plafond et schéma d’emplois de 2017 à 2021
-
 <!-- tableau id=p079-t356 pages=79 -->
-Tableau n° 10 : Plafond et schéma d’emplois de 2017 à 2021
+- **Titre** : Tableau n° 10 : Plafond et schéma d’emplois de 2017 à 2021
 
 | En ETPT | 2017 | 2018 | 2019 | 2020 | 2021 | Évolution 2021/2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1664,7 +1646,7 @@ Tableau n° 10 : Plafond et schéma d’emplois de 2017 à 2021
 <!-- /tableau -->
 
 <!-- tableau id=p079-t477 pages=79 -->
-Source : DFAS
+- **Titre** : Source : DFAS
 
 | En ETPT | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1672,9 +1654,9 @@ Source : DFAS
 | dont sorties pour retraite | 399 | 441 | 469 | 475 | 558 | 466 |
 | Entrées | 559 | 595 | 655 | 630 | 692 | 669 |
 | Variation des ETP (entrées moins sorties totales) | - 263 | - 224 | - 185 | - 275 | - 221 | - 250 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 La LFI 2021 prévoyait une diminution du plafond d’emplois de 795 ETPT par rapport à la LFI 2020 qui prenait déjà en compte une réduction de 253 ETPT. Cette baisse résultait de plusieurs facteurs :
 
@@ -2286,10 +2268,8 @@ Toutes les régions métropolitaines se sont engagées dans la démarche, à l�
 <!-- p. 107 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 107 -->
 
-###### Tableau n° 12 : Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
-
 <!-- tableau id=p107-t216 pages=107 -->
-Tableau n° 12 :  Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
+- **Titre** : Tableau n° 12 :  Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
 
 | Régions | Consommation AE (en €) Consommation CP (en €) › 2020 | Consommation AE (en €) Consommation CP (en €) › 2021 | Consommation AE (en €) Consommation CP (en €) › 2020 | Consommation AE (en €) Consommation CP (en €) › 2021 |
 | --- | --- | --- | --- | --- |
@@ -2325,9 +2305,9 @@ Tableau n° 12 :  Pactes régionaux d’investissement dans les compétences (PR
 | MEDEF - Martinique | 140 000 |  | 84 000 |  |
 | Total Autres | 574 750 | 0 | 301 375 | 0 |
 | Total | 1 591 843 346 | 1 560 044 924 | 1 027 687 134 | 1 178 785 904 |
-<!-- /tableau -->
 
-Source : DGEFP b. Programmes d’actions nationales
+- **Source** : DGEFP b. Programmes d’actions nationales
+<!-- /tableau -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
@@ -2484,10 +2464,8 @@ L’insertion des chômeurs par l’activité économique, une politique à conf
 
 116 COUR DES COMPTES
 
-###### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p116-t202 pages=116 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2497,7 +2475,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 117 -->
 
 <!-- tableau id=p117-t176 pages=117 -->
-MISSION TRAVAIL ET EMPLOI 117
+- **Titre** : MISSION TRAVAIL ET EMPLOI 117
 
 |  |  | pour les dispositifs pleinement montés en charge. Cet objectif porte notamment sur le plan d’investissement dans les compétences, afin de tenir compte de l'avancement des actions menées, ainsi que sur les primes exceptionnelles à l’embauche qui font l’objet d’un suivi renforcé. Des échanges avec l’ASP devraient également intervenir pour pouvoir procéder à des retraits d’AE sur la base des ruptures de contrats observé. DB : La direction du budget partage le constat de ce besoin de fiabilisation des prévisions. Ce travail n'a pas pu progresser en 2021 en raison notamment de la charge liée à la mise en œuvre du plan de relance et aux réponses à la crise sanitaire. | dépenses pour lesquelles les retraits d’AE sont fréquents. |  |
 | --- | --- | --- | --- | --- |
@@ -2507,7 +2485,7 @@ MISSION TRAVAIL ET EMPLOI 117
 <!-- p. 118 -->
 
 <!-- tableau id=p118-t176 pages=118 -->
-118 COUR DES COMPTES
+- **Titre** : 118 COUR DES COMPTES
 
 |  | qui ont fait l’objet d’une avance de l’État aux entreprises. | en tout état de cause, dès que le fonds de concours aura été supprimé pour éviter toute confusion. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2517,7 +2495,7 @@ MISSION TRAVAIL ET EMPLOI 117
 <!-- p. 119 -->
 
 <!-- tableau id=p119-t176 pages=119 -->
-MISSION TRAVAIL ET EMPLOI 119
+- **Titre** : MISSION TRAVAIL ET EMPLOI 119
 
 |  |  | format des PLFR qui ne relève pas du Ministère du travail, de l’emploi et de l’insertion. DB : Les placards du projet de loi de fin de gestion ont apporté plusieurs éléments de réponse. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2546,7 +2524,7 @@ Parallèlement, des travaux de modélisation économique, comptables et financi�
 <!-- p. 121 -->
 
 <!-- tableau id=p121-t176 pages=121 -->
-MISSION TRAVAIL ET EMPLOI 121
+- **Titre** : MISSION TRAVAIL ET EMPLOI 121
 
 |  |  | DGEFP a décidé d’associer la Dares à ce travail de modélisation afin de bénéficier de son expertise. DB : La direction du budget partage le constat de ce besoin de fiabilisation des prévisions. Les échanges techniques entre services se sont poursuivis en 2021 mais ils n'ont pas pu aboutir cette année, en raison notamment de la charge liée à la mise en œuvre du plan de relance et aux réponses à la crise sanitaire. Des travaux techniques complémentaires sont toutefois nécessaires. Ils se poursuivront en 2022, sous réserve de la disponibilité des ressources et des priorités politiques données à l'administration. |  |
 | --- | --- | --- | --- |
@@ -2568,7 +2546,7 @@ poursuivre les travaux qui sont menés en ce sens
 <!-- p. 123 -->
 
 <!-- tableau id=p123-t176 pages=123 -->
-MISSION TRAVAIL ET EMPLOI 123
+- **Titre** : MISSION TRAVAIL ET EMPLOI 123
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2579,7 +2557,7 @@ MISSION TRAVAIL ET EMPLOI 123
 <!-- p. 124 -->
 
 <!-- tableau id=p124-t176 pages=124 -->
-124 COUR DES COMPTES
+- **Titre** : 124 COUR DES COMPTES
 
 |  |  | Recommandation n°7 : Ce travail, qui relève plus d'une approche transversale de l'ensemble des dépenses fiscales du budget de l'État, n'a pas été mené mais constitue l'un des objectifs pour l'année 2022. Recommandation n°8 : La direction du budget partage cet objectif. |  |
 | --- | --- | --- | --- |
@@ -2589,7 +2567,7 @@ MISSION TRAVAIL ET EMPLOI 123
 <!-- p. 125 -->
 
 <!-- tableau id=p125-t176 pages=125 -->
-MISSION TRAVAIL ET EMPLOI 125
+- **Titre** : MISSION TRAVAIL ET EMPLOI 125
 
 |  |  | apparait difficile de se baser sur les résultats 2020 des indicateurs, fortement affectés par les effets de la crise, pour tester ce nouvel indicateur. En outre, Pôle emploi a bénéficié d’un renforcement de ses effectifs pour faire face à la crise. À ce stade, la production dans le cadre des projets ou rapports annuels de performance de ces indicateurs n'est pas envisagée. DB : La direction du budget prend bonne note de cette recommandation. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2599,7 +2577,7 @@ MISSION TRAVAIL ET EMPLOI 125
 <!-- p. 126 -->
 
 <!-- tableau id=p126-t179 pages=126 -->
-126 COUR DES COMPTES
+- **Titre** : 126 COUR DES COMPTES
 
 | mission, fonds de concours rattachés, financement européens, | Ce suivi de l’exécution du plan intègre désormais une distinction entre crédits budgétaires et crédits issus du fonds de concours. |
 | --- | --- |
@@ -2822,10 +2800,8 @@ Le présent schéma ne tient pas compte :
 <!-- p. 131 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 131 -->
 
-###### Annexe n° 6 : Les dépenses fiscales de la mission Travail et emploi de 2010 à 2021
-
 <!-- tableau id=p131-t233 pages=131-132 -->
-Annexe n° 6 : Les dépenses fiscales de la mission Travail et emploi de 2010 à 2021
+- **Titre** : Annexe n° 6 : Les dépenses fiscales de la mission Travail et emploi de 2010 à 2021
 
 |  |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

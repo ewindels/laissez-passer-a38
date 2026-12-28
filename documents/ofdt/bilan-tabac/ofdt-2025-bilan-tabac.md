@@ -43,7 +43,6 @@ errata: []
 Baisse du tabagisme quotidien chez les adultes 12 Fort recul du tabagisme chez les adolescents 13
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 # L’OFFRE ET LE MARCHÉ DU TABAC
 
@@ -64,9 +63,9 @@ Graphique 1. Évolution des ventes totales de tabac (en tonnes) et répartition
 | Ventes de cigarettes | 81 % | 81 % | 80 % | 78 % | 78 % | 79 % | 78 % | 78 % | 77 % |
 | Ventes de tabac à rouler | 15 % | 15 % | 15 % | 17 % | 17 % | 16 % | 15 % | 15 % | 15 % |
 | Ventes autres tabac | 3 % | 4 % | 4 % | 5 % | 6 % | 6 % | 6 % | 7 % | 8 % |
-<!-- /tableau -->
 
-Source : DGDDI, exploitation OFDT Lecture : En 2025, les ventes totales de tabac s’élèvent à 30 165 tonnes. Elles se répartissent de la manière suivante : 77 % de cigarettes, 15 % de tabac à rouler et 8 % d’autres tabacs. N.B. : En raison des arrondis à l’unité, la somme des pourcentages n’est pas toujours égale à 100 %.
+- **Source** : DGDDI, exploitation OFDT Lecture : En 2025, les ventes totales de tabac s’élèvent à 30 165 tonnes. Elles se répartissent de la manière suivante : 77 % de cigarettes, 15 % de tabac à rouler et 8 % d’autres tabacs. N.B. : En raison des arrondis à l’unité, la somme des pourcentages n’est pas toujours égale à 100 %.
+<!-- /tableau -->
 
 \1. Les produits du tabac ont longtemps eu un régime fiscal spécifique en Corse et les prix y étaient 25 % moins élevés qu’en France continentale. Depuis le 1er janvier 2022, le prix d’un paquet de cigarettes vendu en Corse doit être « au moins égal » à 80 % du tarif pratiqué au plan national. L’augmentation s’est poursuivie par tranches de 5 % jusqu’au 1er janvier 2026, les tarifs étant désormais les mêmes qu’en France continentale. Par ailleurs, les chiffres de ventes de tabac dans les départements et collectivités d’outre-mer ne sont pas connus. Pour ces raisons, seules les tendances pour la France continentale sont analysées tout au long de ce document.
 
@@ -83,7 +82,6 @@ Source : DGDDI, exploitation OFDT Lecture : En 2025, les ventes totales de tab
 [^0]: 0 %
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 Les ventes de cigarettes sont de 23 326 tonnes en 2025 et celles de tabac à rouler de 4 438 tonnes. Elles baissent dans des proportions moindres entre 2024 et 2025 (– 8,7 % pour les cigarettes et – 9,6 % pour le tabac à rouler, contre respectivement – 12,3 % et – 13,2 % entre 2023 et 2024). Les ventes d’autres produits du tabac restent dans leur ensemble stables (+ 0,3 %) avec des évolutions contrastées : forte diminution des produits du tabac à chauffer (– 22,9 %), du tabac à mâcher (– 9,8 %), du tabac à priser (– 7,2 %), des cigares (– 2,4 %), mais augmentation des autres tabacs à fumer (narguilé, blunts, etc.) (5,8 %). Les autres produits du tabac représentent ainsi 8 % de parts de marché en 2025 (contre 3 % en 2017), soit un double-ment en sept ans (graphique 1). Dans ses évaluations publiées en avril 2026, la Commission européenne reconnaît que les directives encadrant le tabac ont permis des avancées majeures, mais conclut qu’elles sont désormais inadaptées face à l’essor des nouveaux produits nicotiniques, au marketing numérique et aux stratégies de l’industrie. Elle souligne la nécessité d’une révision ambitieuse afin de garantir une protection effective de la santé publique, en particulier des jeunes, pour atteindre les objectifs européens de réduction du tabagisme (European Commission, 2026).
 
@@ -100,7 +98,6 @@ Malgré ce rapprochement constaté en 2025, le recul des volumes reste proportio
 \3. Le Conseil d’État a suspendu ce décret fin décembre 2025, se prononçant en référé pour étudier le fond du décret d’ici le mois de juin 2026. Cependant, cette décision ne remet pas en cause l’interdiction de commercialisation et de détention de ces produits à usage oral.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Graphique 2. Évolution comparée des ventes de tabac dans les départements frontaliers et non frontaliers (2017-2025) (base 100 en 2017)
 
@@ -157,7 +154,6 @@ Carte 1. Variation des quantités de tabac offertes à la consommation par dép
 Source : DGDDI, exploitation OFDT Lecture : Entre 2024 et 2025, les ventes de tabac offert à la consommation dans le réseau des buralistes ont augmenté de 4,9 % dans le département du Nord.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 Carte 2. Variation des quantités de tabac offertes à la consommation par département de France continentale (2017-2025)
 
@@ -170,7 +166,6 @@ Par ailleurs, ces résultats sont cohérents avec des travaux plus récents, qui
 \4. Les dix départements les plus contributeurs au tax gap sont : le Nord, la Moselle, le Pas-de-Calais, la Meurthe-et-Moselle, le Territoire de Belfort, la Haute-Saône, la Haute-Garonne, le Jura, le Bas-Rhin et les Pyrénées-Orientales.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Carte 3. Quantités de tabac (en kg) offertes à la consommation par habitant de 15 ans et plus selon le département en 2025
 
@@ -181,7 +176,6 @@ Carte 4. Densité de bureaux de tabac pour 100 000 habitants de 15 ans et 
 Sources : DGDDI,Insee, exploitation OFDT Lecture  : En 2024, le département de la Moselle comptait 22 bureaux de tabac pour 100 000 habitants âgés de 15 ans et plus. Celui de la Lozère en comptait 93.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 À l’échelle régionale, les diminutions des quantités de tabac offertes à la consommation les plus impor-tantes sont localisées dans la région Provence-Alpes-Côte d’Azur entre 2024 et 2025 (– 11,3 %) (carte 5) et dans la région Grand Est depuis 2017 (– 55,1 %) (carte 6). Comme pour les départements, l’analyse des quantités de tabac offertes à la consommation par habitant de 15 ans et plus montre des différences importantes selon les régions, allant d’environ 240 grammes par habitant dans la région Grand Est à presque 700 grammes par habitant dans la région PACA en 2025 (carte 7), en lien avec des compor-tements d’achats différenciés (Douchet et al., 2024). Ainsi, les données disponibles montrent que la relation entre densité des points de vente, volumes vendus et niveaux de tabagisme est non linéaire. Toute interprétation causaliste directe (consistant à assimiler une baisse des volumes ou de l’offre commerciale à un recul équivalent du tabagisme) apparaît donc méthodologiquement fragile et contre-dite par l’analyse conjointe des indicateurs de ventes et de prévalence.
 
@@ -190,7 +184,6 @@ Carte 5. Variation des quantités de tabac offertes à la consommation par rég
 Source : DGDDI, exploitation OFDT Lecture : Entre 2024 et 2025, les ventes de tabac offert à la consommation dans le réseau des buralistes ont diminué en volume de 1,6 % dans la région Hauts-de-France.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 Carte 6. Variation des quantités de tabac offertes à la consommation par région de France continentale (2017-2025)
 
@@ -201,7 +194,6 @@ Carte 7. Quantités de tabac (en kg) offertes à la consommation par habitant 
 Sources : DGDDI, Insee, exploitation OFDT Lecture  : En 2025, la quantité de tabac moyenne offert à la consommation dans le réseau des buralistes était de  0,238  kg par habitant de  15  ans et plus dans la région Grand Est.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ### Valeur du marché, taxes et prix
 
@@ -214,13 +206,13 @@ Les buralistes constituent un réseau de 22 800 commerçants spécialisés qui d
 L’indice de chiffre d’affaires pour le commerce de détail de produits à base de tabac en magasin spécialisé a progressé depuis 2021 (base 100) selon l’Insee (voir tableau 1).
 
 <!-- tableau id=p009-t330 pages=9 -->
-Tableau 1. Indice de chiffre d’affaires (décembre de chaque année, base 100 en 2021) - Commerce de détail de produits à base de tabac en magasin spécialisé (NAF rév. 2, niv. sous-classe poste 47.26Z)
+- **Titre** : Tableau 1. Indice de chiffre d’affaires (décembre de chaque année, base 100 en 2021) - Commerce de détail de produits à base de tabac en magasin spécialisé (NAF rév. 2, niv. sous-classe poste 47.26Z)
 
 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | 133,70 | 140,72 | 139,17 | 146,06 |
 
-Source : INSEE Lecture : Entre 2021 et 2025, l’indice de chiffre d’affaires du commerce de détail de produits à base de tabac en magasin spécialisé a augmenté de 46,06 %.
+- **Source** : INSEE Lecture : Entre 2021 et 2025, l’indice de chiffre d’affaires du commerce de détail de produits à base de tabac en magasin spécialisé a augmenté de 46,06 %.
 <!-- /tableau -->
 
 Par ailleurs, le dispositif d’aide à la transformation des buralistes, créé en octobre 2018, a été reconduit pour la période 2023-2027* pour permettre au réseau de diversifier les produits et les services proposés. Peuvent notamment être cités les nouveaux produits destinés aux fumeurs (dispositifs de tabac chauffé et vapotage, pour lesquels les buralistes représentent 15 à 20 % du marché dans l’Hexagone, données Xerfi 2024), mais aussi les produits à base de CBD, les poppers et les sachets de nicotine (jusqu’à leur interdiction). En outre, ces dernières années, les débitants réalisent une large partie du chiffre d’affaires des jeux d’argent et de hasard en points de vente physiques, avec une tendance à la hausse du volume des mises de paris sportifs (hors ligne), paris hippiques (hors ligne) et loterie (hors ligne) (24,8 Md€ en 2023, contre 21,7 Md€ en 2017) (ANJ, 2024). Les bureaux de tabac proposent également des services bancaires (à l’instar du compte Nickel, qui compte trois millions de clients), des offres de snacking, de téléphonie mobile, des relais postaux, la vente de billets SNCF, l’encaissement de créances fiscales, des prestations locales de services publics (points d’accueil pour le paiement de proximité), ou encore des munitions et cartouches pour fusils de chasse ou des produits intimes.
@@ -232,7 +224,6 @@ Le gouvernement fixe les taxes, tandis que les prix sont proposés par les fabri
 Du 1er janvier 2025 au 1er décembre 2025, en France continentale, les cigarettes sont taxées à hauteur de 84 % du prix de vente (55 % d’accise proportionnelle et environ 16,7 % de TVA). On compte égale-ment 73,50 € d’accise fixe pour 1 000 cigarettes, soit 1,47 € par paquet de 20 cigarettes à 13 € (figure 1). En raison de cette accise fixe, les cigarettes les moins chères sont ainsi proportionnellement les plus taxées.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Figure 1. Décomposition du prix d’un paquet de 20 cigarettes à 13 € au 1er décembre 2025
 
@@ -284,7 +275,6 @@ Graphique 3. Prix annuel moyen du paquet de cigarettes/tabac à rouler de la ma
 Source : DGDDI, exploitation OFDT Lecture : En moyenne, sur l’ensemble de l’année 2025, le prix du paquet de cigarettes de la marque la plus vendue s’élevait à 13 €.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 S’agissant de l’évolution de l’opinion publique sur l’augmentation des taxes sur le tabac et la motivation à l’arrêt qu’elle suscite dans le cadre des politiques nationales de lutte contre le tabagisme, près de la moitié des 18-75 ans considèrent ces hausses comme justifiées (Pasquereau et al., 2026). Cette proportion est globalement stable par rapport à 2018, mais fortement différenciée selon le statut tabagique et la situation socioéconomique. Un tiers des fumeurs et des exfumeurs récents déclarent que l’augmentation du prix du tabac les a motivés à arrêter de fumer, le prix constituant la deuxième raison d’arrêt déclarée après la santé. Les auteurs (Pasquereau et al.) soulignent que cette motivation est plus fréquente chez les fumeurs aux revenus les plus faibles. Enfin, ils relèvent que la stabilité récente des prix du tabac pourrait expliquer la diminution observée de la motivation à l’arrêt par rapport aux périodes de hausses marquées.
 
@@ -303,7 +293,6 @@ En matière de réponse publique, l’activité des forces de l’ordre a permis
 \5. Depuis le décret n° 2024-276 du 27 mars 2024, la quantité de tabac transporté (dont les seuils européens sont de 800 cigarettes et 1 kg de tabac à rouler) n’est plus le seul critère mobilisable pour déterminer le caractère commercial d’un achat transfrontalier. Jusqu’au 29 mars 2024, le seuil des quantités de tabac qui pouvaient être ramenées depuis un autre État pour une consommation personnelle était de 200 unités (1 cartouche) de cigarettes, de 50 ou 100 unités de cigares ou cigarillos, et de 250 grammes de tabac à rouler.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 Les cigarettes authentiques introduites en contrebande en France sont de deux types.
 
@@ -363,7 +352,6 @@ Sources : Baromètre de Santé publique France 2000-2022, 2024, EROPP 2023, OF
 0
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Le tabagisme et le tabagisme quotidien sont en nette baisse par rapport à 2021. Parmi les 18-75 ans en France hexagonale en  2024 (population comparable aux éditions précédentes du Baromètre de Santé publique France), 25 % déclarent fumer (32 % en 2021) et 18 % quotidiennement (25 % en 2021). Ces baisses s’inscrivent dans une tendance amorcée en 2016.
 
@@ -378,7 +366,7 @@ L’enquête nationale en collège et en lycée chez les adolescents sur la sant
 Entre 2022 et 2024, les usages de cigarettes ont globalement baissé parmi l’ensemble des élèves. Toute-fois, si les expérimentations ont nettement baissé tant chez les collégiens que chez les lycéens, les niveaux de tabagisme quotidien sont restés stables. Notons que les niveaux de tabagisme quotidien étaient déjà en net fléchissement en 2022 (respectivement 0,9 % et 6,2 % pour les collégiens et les lycéens). En près de quinze ans (2010-2024), l’expérimentation a été divisée par quatre chez les collégiens et par deux chez les lycéens, tandis que le tabagisme quotidien parmi ces derniers a été divisé par cinq, rapprochant la France de l’objectif des pouvoirs publics de la première génération sans tabac d’ici 2032.
 
 <!-- tableau id=p013-t523 pages=13 -->
-Tableau 2. Usages de cigarettes de tabac parmi les collégiens et les lycéens en fonction du sexe en 2024 et comparaison entre 2022 et 2024 (en %)
+- **Titre** : Tableau 2. Usages de cigarettes de tabac parmi les collégiens et les lycéens en fonction du sexe en 2024 et comparaison entre 2022 et 2024 (en %)
 
 | Produit |  | Usage | Ensemble des élèves › 2022 | Ensemble des élèves › 2024 | Ensemble des élèves | Garçons 2024 |  | Filles 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -388,12 +376,11 @@ Tableau 2. Usages de cigarettes de tabac parmi les collégiens et les lycéens 
 | ›› | Lycéens | Expérimentation | 34,0 | 30,6 | æ | 28,7 | < | 32,5 |
 | ›› |  | Usage dans le mois | 19,6 | 13,5 | æ | 12,5 | < | 14,6 |
 | ›› |  | Usage quotidien | 6,2 | 5,6 | æ | 5,6 | = | 5,6 |
+
+- **Source** : EnCLASS 2022 et 2024, exploitation OFDT Lecture : 0,9 % des collégiens ont un usage quotidien de cigarette de tabac en 2024, 1,1 % des garçons et 0,7 % des filles. NB : « = » exprime un écart statistiquement non significatif entre filles et garçons ; « > » : les garçons consomment plus que les filles ; « → » : écart statistiquement non significatif entre 2022 et 2024 ; « ↘ » : les usages baissent entre 2022 et 2024.
 <!-- /tableau -->
 
-Sources : EnCLASS 2022 et 2024, exploitation OFDT Lecture : 0,9 % des collégiens ont un usage quotidien de cigarette de tabac en 2024, 1,1 % des garçons et 0,7 % des filles. NB : « = » exprime un écart statistiquement non significatif entre filles et garçons ; « > » : les garçons consomment plus que les filles ; « → » : écart statistiquement non significatif entre 2022 et 2024 ; « ↘ » : les usages baissent entre 2022 et 2024.
-
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 La consommation des autres produits du tabac (tabac à priser ou à sucer), quantifiée pour la première fois en 2024 (parmi les lycéens uniquement), s’avère limitée à cet âge de la vie, avec un niveau d’expérimenta-tion de 7,8 % et un usage dans le mois de 3,3 % qui concernent plus souvent les lycéens (respectivement 8,9 % et 3,9 %) que les lycéennes (respectivement 6,7 % et 2,7 %).
 
@@ -418,7 +405,6 @@ La diffusion de la cigarette électronique parmi les élèves de collège et de 
 Enfin, l’ANSES synthétise ces différents enjeux dans son rapport d’expertise (Anses, 2025) en soulignant que le vapotage présente des risques sanitaires avérés, bien que globalement inférieurs à ceux du tabac fumé, notamment grâce à l’absence de combustion. Cependant, l’ANSES identifie plusieurs effets « probables » ou « possibles » : effets cardiovasculaires, respiratoires, cancérogènes et impacts potentiels sur le développement fœtal. Il n’est donc pas possible de conclure à ce jour à une innocuité, faute de recul et en raison de la forte proportion de vapoteurs qui sont aussi fumeurs ou exfumeurs, rendant difficile l’isolement des effets propres au vapotage.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 #### La cigarette électronique : aide au sevrage ou « porte d’entrée » dans le tabagisme ?
 
@@ -443,7 +429,6 @@ Sur cette base, les recommandations de l’ANSES sont :
 \6. Désigne le fait de fabriquer ses propres eliquides, mais aussi, plus largement, de personnaliser son matériel.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 # CONSÉQUENCES SANITAIRES ET SOCIALES
 
@@ -466,7 +451,6 @@ Cette tendance est concomitante à la hausse des tentatives d’arrêt, illustr�
 \7. On opère une traduction des ventes brutes de ces médicaments en nombre de mois de traitement. La durée moyenne de traitement est ici esti-mée à un mois (compte tenu des échecs précoces), soit 216 gommes, 160 comprimés, 28 timbres transdermiques, 60 comprimés de Zyban® ou de Champix® (estimation du Groupement pour l’élaboration et la réalisation de statistiques - GERS).
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Graphique 5. Ventes de traitements pour l’arrêt du tabac, en équivalents mois de traitement
 
@@ -518,7 +502,7 @@ Tableau 3. Nombre de bénéficiaires uniques d’un remboursement de TNS par r�
 2024 2025 Évolution 2024-2025
 
 <!-- tableau id=p017-t441 pages=17 -->
-Auvergne-Rhône-Alpes 141 297 143 142 1,3 %
+- **Titre** : Auvergne-Rhône-Alpes 141 297 143 142 1,3 %
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -544,7 +528,6 @@ Total 1 183 853 1 197 657 1,2 %
 Source : Caisse nationale d’assurance maladie, tous régimes Lecture : En 2025, 157 413 Franciliens ont bénéficié d’au moins un remboursement d’aide à l’arrêt du tabac au cours de l’année.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Enfin, les remboursements par l’Assurance maladie des traitements d’aide à l’arrêt du tabac suivent les tendances à la hausse du marché et à la baisse des prévalences tabagiques. Le nombre annuel de bénéfi-ciaires uniques d’un remboursement de TNS sur l’ensemble de l’année 2025 est de 1 197 657, soit une hausse de 1,2 % par rapport à 2024 (1 183 853). Cette augmentation concerne la plupart des régions de France hexagonale et des départements et régions d’outre-mer (DROM), hormis la Corse, la Normandie et les Hauts-de-France. La hausse est plus marquée en Île-de-France et en Provence-Alpes-Côte d’Azur.
 
@@ -601,7 +584,6 @@ Source : Santé publique France Lecture : En 2025, 42 509 appels ont été t
 [^20]: 20 000
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 #### Sources et méthodologie
 
@@ -634,7 +616,6 @@ Les données brutes sont transmises par département et retraitées selon plusie
 Santé publique France communique à l’OFDT les chiffres concernant le nombre d’appels téléphoniques à la ligne spécialisée Tabac Info Service (TIS), de visites sur le site Internet et de téléchargements de l’application pour téléphone mobile, ainsi que les campagnes médiatiques (télévision, radio, affichage, presse, médias interactifs).
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 #### Bibliographie
 

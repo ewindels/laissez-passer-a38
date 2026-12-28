@@ -209,7 +209,7 @@ Ces différentes catégories ont été renseignées avec pour but d’éclairer 
 ###### 1.1.1.1 Le barème de l'impôt sur le revenu
 
 <!-- tableau id=p008-t261 pages=8 -->
-Le calcul de l'impôt sur le revenu (IR) résulte de l'application au revenu imposable d'un barème dont les taux sont progressifs, de 0 % à 45 %, par tranche :
+- **Titre** : Le calcul de l'impôt sur le revenu (IR) résulte de l'application au revenu imposable d'un barème dont les taux sont progressifs, de 0 % à 45 %, par tranche :
 
 | Tranches actuelles de revenus (en euros) | Taux actuels |
 | --- | --- |
@@ -283,7 +283,7 @@ La grille de taux par défaut a été élaborée à partir du barème progressif
 Deux grilles spécifiques, qui intègrent les réfactions de 30 % et 40 %, sont prévues pour les contribuables domiciliés dans les départements d’outre-mer.
 
 <!-- tableau id=p010-t270 pages=10 -->
-Les grilles de taux par défaut figurent dans le tableau synthétique suivant :
+- **Titre** : Les grilles de taux par défaut figurent dans le tableau synthétique suivant :
 
 | Base mensuelle de prélèvement (en euros) › Métropole | Base mensuelle de prélèvement (en euros) › Guadeloupe, La Réunion, Martinique | Base mensuelle de prélèvement (en euros) › Guyane et Mayotte | Taux proportionnel |
 | --- | --- | --- | --- |
@@ -451,7 +451,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 L’indexation des tranches de revenus du barème de l’IR et des seuils qui lui sont associés s’appliquera à compter de l'imposition des revenus de l'année 2018 (IR dû en 2019). La revalorisation des tranches de revenus des grilles de taux par défaut du PAS s’appliquera aux revenus perçus ou réalisés à compter du 1er janvier 2019.
 
 <!-- tableau id=p013-t478 pages=13 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -463,7 +463,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p013-t568 pages=13 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -492,7 +492,7 @@ La revalorisation du barème et des grilles de taux par défaut permet de neutra
 L’indexation du barème permet de neutraliser les effets de l’inflation sur le niveau d’imposition des contribuables. La revalorisation des grilles de taux par défaut permet de prendre en compte l'inflation.
 
 <!-- tableau id=p014-t204 pages=14 -->
-Ainsi, les grilles de taux par défaut applicables aux revenus perçus ou réalisés en 2019 seraient les suivantes :
+- **Titre** : Ainsi, les grilles de taux par défaut applicables aux revenus perçus ou réalisés en 2019 seraient les suivantes :
 
 | Base mensuelle de prélèvement (en euros) › Contribuables autres que ceux mentionnés aux b et c du présent 1 | Base mensuelle de prélèvement (en euros) › Contribuables domiciliés en Guadeloupe, à La Réunion et en Martinique | Base mensuelle de prélèvement (en euros) › Contribuables domiciliés en Guyane et à Mayotte | Taux proportionnel |
 | --- | --- | --- | --- |
@@ -874,7 +874,7 @@ L’élargissement et l’augmentation du taux de l’avance prévue à l’arti
 L’extension du champ d’application de l’échelonnement infra-annuel ainsi que les mesures relatives aux particuliers employeurs s’appliqueront aux revenus perçus ou réalisés à compter du 1er janvier 2019.
 
 <!-- tableau id=p023-t211 pages=23 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -886,7 +886,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p023-t301 pages=23 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -943,7 +943,7 @@ Les mesures proposées n’ont pas d'impact direct sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p024-t305 pages=24 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -1025,7 +1025,7 @@ A l’exception de la mesure concernant les particuliers employeurs et leurs sal
 D’une manière générale, le calcul de l’impôt sur le revenu (IR) obéit, dans les collectivités visées à l’article 73 de la Constitution (ci-après, à titre de simplification, les départements d'outre-mer - DOM), aux mêmes règles qu’en France métropolitaine. Le système du quotient familial y est applicable.
 
 <!-- tableau id=p026-t496 pages=26 -->
-L’impôt est calculé par application du même barème qu’en métropole, soit au titre des revenus 2017 :
+- **Titre** : L’impôt est calculé par application du même barème qu’en métropole, soit au titre des revenus 2017 :
 
 | Tranches actuelles de revenus (en euros) | Taux actuels |
 | --- | --- |
@@ -1071,7 +1071,7 @@ Deux grilles spécifiques, qui intègrent les réfactions de 30 % et 40 %, sont 
 - L’article 204 H du CGI, créé par l’article 60 de la loi de finances pour 2017 et modifié par l’article 11 de la loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017, définit les modalités de détermination du taux de PAS. Le III de l’article 204 H du CGI prévoit l’utilisation d’un taux proportionnel résultant d’une grille de taux par défaut lorsque le taux de droit commun, prévu aux I et II de ce même article, ne peut être appliqué ou lorsque le contribuable a opté pour son application à ses traitements et salaires. Il prévoit également que les salaires versés au titre d’un contrat court (contrat à durée déterminée ou contrat de mission inférieur à deux mois) sont soumis à la grille de taux par défaut, dans la limite des deux premiers mois d’embauche, après un abattement égal à la moitié du salaire minimum de croissance (SMIC).
 
 <!-- tableau id=p027-t621 pages=27-28 -->
-Les grilles de taux par défaut spécifiques aux DOM, dans leur version actuellement en vigueur, figurent dans le tableau synthétique suivant :
+- **Titre** : Les grilles de taux par défaut spécifiques aux DOM, dans leur version actuellement en vigueur, figurent dans le tableau synthétique suivant :
 
 | Base mensuelle de prélèvement (en euros) › Guadeloupe, La Réunion, Martinique | Base mensuelle de prélèvement (en euros) › Guyane et Mayotte | Taux proportionnel |
 | --- | --- | --- |
@@ -1191,7 +1191,7 @@ La modification du 3 du I de l’article 197 du CGI est applicable à compter de
 La modification des b et c du 1 du II de l’article 204 H du CGI (grilles de taux par défaut du PAS) s’appliquera aux revenus perçus ou réalisés à compter du 1er janvier 2019.
 
 <!-- tableau id=p030-t490 pages=30 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1203,7 +1203,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p030-t589 pages=30 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1302,7 +1302,7 @@ La réforme proposée n’a pas d’incidence sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p032-t542 pages=32 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -1335,7 +1335,7 @@ Par ailleurs, les contribuables auront la faculté de moduler leurs versements a
 Les chiffrages qui suivent sont réalisés sur une base hors revenus exceptionnels et ne prennent en compte ni l'incidence d'une modulation, ni celle de l'option pour le taux par défaut. Ils constituent par conséquent des ordres de grandeur.
 
 <!-- tableau id=p033-t315 pages=33 -->
-Sur ces bases, toutes choses égales par ailleurs, le gain budgétaire de la baisse de la réfaction de l'impôt pour les contribuables domiciliés dans les DOM est estimé selon la chronique suivante :
+- **Titre** : Sur ces bases, toutes choses égales par ailleurs, le gain budgétaire de la baisse de la réfaction de l'impôt pour les contribuables domiciliés dans les DOM est estimé selon la chronique suivante :
 
 | Années budgétaires | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -1486,7 +1486,7 @@ Conformément à son article 6, 1, c, la directive 2006/112/CE du Conseil du 28 
 <!-- /tableau -->
 
 <!-- tableau id=p036-t508 pages=36 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1539,7 +1539,7 @@ Les dispositions prévues n’ont pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p037-t467 pages=37 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -1753,7 +1753,7 @@ Les départements et régions d’outre-mer (DROM) sont concernés par cinq disp
 - les zones d’aides à finalité régionale (ZAFR), qui concernent l’ensemble des DROM avec une intensité renforcée s’agissant de la Guyane et encore davantage à Mayotte.
 
 <!-- tableau id=p041-t707 pages=41 -->
-Les principales caractéristiques des trois régimes concernés par cette réforme (ZFA, ZFU-TE, ZRR) sont les suivantes :
+- **Titre** : Les principales caractéristiques des trois régimes concernés par cette réforme (ZFA, ZFU-TE, ZRR) sont les suivantes :
 
 |  | ZFA | ZFU-TE | ZRR |
 | --- | --- | --- | --- |
@@ -1932,7 +1932,7 @@ La modification du régime de ZFA requerra une nouvelle information de la Commis
 Les aides fiscales attribuées dans le cadre des régimes zonés ZRR et ZFU-TE existants s’éteindront progressivement. Aucune nouvelle entreprise ne pourra bénéficier des avantages afférents à compter du 31 décembre 2018. Toutefois, la situation des entreprises éligibles aux exonérations correspondantes avant cette date ne sera pas remise en cause.
 
 <!-- tableau id=p046-t416 pages=46 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1944,7 +1944,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p046-t515 pages=46 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2016,7 +2016,7 @@ La réforme envisagée conduit à la suppression de la contribution des entrepri
 <!-- entete-page: 48 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
 <!-- tableau id=p048-t137 pages=48 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -2335,7 +2335,7 @@ Cette entrée en vigueur préserve le caractère incitatif de la mesure en perme
 Les autres mesures s’appliqueront à compter du 1er janvier 2019.
 
 <!-- tableau id=p055-t604 pages=55 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2347,7 +2347,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p055-t702 pages=55 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2409,7 +2409,7 @@ Les dispositions proposées n’ont pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p057-t179 pages=57 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -2536,7 +2536,7 @@ L’efficacité des mesures FREC sera suivie au travers de l’observatoire des 
 (30) i) Le tableau du deuxième alinéa est remplacé par le tableau suivant :
 
 <!-- tableau id=p060-t279 pages=60 -->
-(31) «
+- **Titre** : (31) «
 
 | Désignation des installations de stockage de déchets non dangereux concernées | Unité de perception | Quotité en euros › 2019 | Quotité en euros › 2020 | Quotité en euros › 2021 | Quotité en euros › 2022 | Quotité en euros › 2023 | Quotité en euros › 2024 | Quotité en euros › À partir de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2554,7 +2554,7 @@ L’efficacité des mesures FREC sera suivie au travers de l’observatoire des 
 (33) b) Le tableau du deuxième alinéa du b est remplacé par le tableau suivant :
 
 <!-- tableau id=p060-t535 pages=60-61 -->
-(34) «
+- **Titre** : (34) «
 
 | Désignation des installations de traitement thermique de déchets non dangereux concernées | Unité de perception | Quotité en euros › 2019 | Quotité en euros › 2020 | Quotité en euros › 2021 | Quotité en euros › 2022 | Quotité en euros › 2023 | Quotité en euros › 2024 | Quotité en euros › À partir de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2595,7 +2595,7 @@ L’efficacité des mesures FREC sera suivie au travers de l’observatoire des 
 (44) « h) Sur les territoires des collectivités d’outre-mer relevant de l’article 73 de la Constitution sont appliqués les réfactions, déterminées à partir du tarif applicable en métropole, ou tarifs suivants :
 
 <!-- tableau id=p061-t512 pages=61 -->
-(45) «
+- **Titre** : (45) «
 
 | Collectivités concernées | Installations de traitement de déchets non dangereux concernées | 2019 | 2020 | À partir de 2021 |
 | --- | --- | --- | --- | --- |
@@ -2743,7 +2743,7 @@ Enfin, le cadre harmonisé relatif aux produits soumis à accises 17 (tabacs, al
 <!-- /tableau -->
 
 <!-- tableau id=p064-t685 pages=64 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2784,7 +2784,7 @@ L’ensemble de ces mesures prévues par la feuille de route pour une économie 
 L’impact de la hausse des tarifs de la TGAP-d (exclusif de la modification du champ et des exonérations de la taxe) est synthétisé par acteur dans le tableau infra (cf. 4.3. pour la méthodologie suivie).
 
 <!-- tableau id=p065-t486 pages=65 -->
-Les coûts pour chaque catégorie de personnes physiques et morales concernée par les nouvelles dispositions relatives à la TGAP sont présentés dans le tableau ci-dessous :
+- **Titre** : Les coûts pour chaque catégorie de personnes physiques et morales concernée par les nouvelles dispositions relatives à la TGAP sont présentés dans le tableau ci-dessous :
 
 | Impacts financiers en M€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2828,7 +2828,7 @@ La mesure proposée n’a pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p066-t284 pages=66 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2865,7 +2865,7 @@ Ce calcul ne tient pas compte de l’impact des tarifs appliqués au traitement 
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 67 -->
 
 <!-- tableau id=p067-t142 pages=67 -->
-On obtient alors la chronique de rendement supplémentaire suivante :
+- **Titre** : On obtient alors la chronique de rendement supplémentaire suivante :
 
 | Filière | Tarifs | Rendements en M€ › 2019 | Rendements en M€ › 2020 | Rendements en M€ › 2021 | Rendements en M€ › 2022 | Rendements en M€ › 2023 | Rendements en M€ › 2024 | Rendements en M€ › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2895,7 +2895,7 @@ Par ailleurs, il est pris l'hypothèse que les collectivités locales ne sont pa
 <!-- /tableau -->
 
 <!-- tableau id=p067-t522 pages=67 -->
-Au total, le rendement pour l’État du renforcement des tarifs de TGAP pour les deux filières de stockage et d'incinération est estimé à :
+- **Titre** : Au total, le rendement pour l’État du renforcement des tarifs de TGAP pour les deux filières de stockage et d'incinération est estimé à :
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3481,7 +3481,7 @@ La suppression de la taxe affectée à la CNBA entre en vigueur au 1er janvier 2
 Les autres dispositions entrent en vigueur sans effet différé au 1er janvier 2019.
 
 <!-- tableau id=p081-t666 pages=81 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3493,7 +3493,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p081-t765 pages=81-82 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3577,7 +3577,7 @@ La réforme proposée n’a pas d’incidence sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p083-t437 pages=83 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -3738,7 +3738,7 @@ Les dispositions proposées sont d’application pérenne.
 (7) « IV. – 1. Pour chaque service de télévision, le montant de la taxe est calculé en appliquant à la fraction de chaque part de l’assiette les taux suivants :
 
 <!-- tableau id=p087-t373 pages=87 -->
-(8) «
+- **Titre** : (8) «
 
 | Fraction de l'assiette | Taux applicable |
 | --- | --- |
@@ -3752,7 +3752,7 @@ Les dispositions proposées sont d’application pérenne.
 (9) « 2. Pour chaque service de radiodiffusion, le montant de la taxe est calculé en appliquant à la fraction de chaque part de l’assiette les taux suivants :
 
 <!-- tableau id=p087-t544 pages=87 -->
-(10) «
+- **Titre** : (10) «
 
 | Fraction de l'assiette | Taux applicable |
 | --- | --- |
@@ -3793,7 +3793,7 @@ Les dispositions proposées sont d’application pérenne.
 ##### 1.1 Situation actuelle
 
 <!-- tableau id=p088-t457 pages=88 -->
-Les taxes non affectées frappant les revenus de la publicité diffusée à la télévision ou à la radio sont au nombre de trois.
+- **Titre** : Les taxes non affectées frappant les revenus de la publicité diffusée à la télévision ou à la radio sont au nombre de trois.
 
 | Taxe | Base légale CGI | Rendement 2017 | Redevables | Nombre de redevables | Caractéristiques de la taxe | Modalités déclaratives et de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3890,7 +3890,7 @@ Les taxes en cause ne sont pas harmonisées au plan européen. La taxe créée e
 La nouvelle taxe s’applique aux encaissements de recettes publicitaires intervenant à compter du 1er janvier 2019.
 
 <!-- tableau id=p090-t495 pages=90 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3902,7 +3902,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p090-t585 pages=90 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3955,7 +3955,7 @@ La mesure n’a pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p091-t455 pages=91 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -4471,7 +4471,7 @@ L’article, qui ne vise pas à transposer en droit français des normes juridiq
 <!-- /tableau -->
 
 <!-- tableau id=p103-t655 pages=103 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4828,7 +4828,7 @@ Dans plusieurs arrêts récents29, la CJUE a jugé contraire à la liberté d’
 <!-- /tableau -->
 
 <!-- tableau id=p112-t334 pages=112 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4885,7 +4885,7 @@ La mesure proposée n’a pas d’incidence sur la jeunesse.
 Incidence budgétaire ou financière de la disposition prévue
 
 <!-- tableau id=p113-t236 pages=113 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -4944,7 +4944,7 @@ Le rendement de cette mesure pour l'Etat est estimé à 200 M€ à partir des l
 Au total, le coût pour l’État est estimé à environ 130 M€ au titre des exercices ouverts à compter du 1er janvier 2019. Il s’agit d’une évaluation « statique », réalisée à partir des données 2016, susceptible d’évoluer selon les adaptations des entreprises et les montants de déficits qui pourront être imputés par les entreprises.
 
 <!-- tableau id=p114-t334 pages=114 -->
-L'actualisation du coût de la mesure en fonction de la trajectoire de baisse des taux de l'impôt sur les sociétés est la suivante :
+- **Titre** : L'actualisation du coût de la mesure en fonction de la trajectoire de baisse des taux de l'impôt sur les sociétés est la suivante :
 
 | Exercices ouverts à compter du Taux d'IS applicable | 1er janvier 2019 › Taux de 28 % jusqu'à 500 000 € de bénéfices et 31 % au-delà | 1er janvier 2020 › Taux de 28 % | 1er janvier 2021 › Taux de 26,5 % | 1er janvier 2022 › Taux de 25 % |
 | --- | --- | --- | --- | --- |
@@ -4991,10 +4991,8 @@ Disposition pérenne.
 
 #### Réforme du régime de l’intégration fiscale
 
-#### Synthèse des retours de la consultation publique
-
 <!-- tableau id=p116-t192 pages=116 -->
-Synthèse des retours de la consultation publique
+- **Titre** : Synthèse des retours de la consultation publique
 
 |  |
 | --- |
@@ -5379,7 +5377,7 @@ Cet article vise à transposer en droit interne l’article 4 de la directive (U
 <!-- /tableau -->
 
 <!-- tableau id=p127-t560 pages=127 -->
-Application éventuelle dans les collectivités d’outremer :
+- **Titre** : Application éventuelle dans les collectivités d’outremer :
 
 |  |  |
 | --- | --- |
@@ -5440,7 +5438,7 @@ La mesure n'a pas d’incidence sur la jeunesse.
 L’incidence budgétaire totale de la mesure n'est pas chiffrable (cf. 4.3).
 
 <!-- tableau id=p128-t622 pages=128 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -5450,7 +5448,7 @@ Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes 
 | › Autres administrations publiques |  |  |  |  |  |
 | › Total pour l’ensemble des APU | nc* | nc | nc | nc | nc |
 
-* Impact potentiel via le mécanisme de 5ème acompte.
+- **Note** : * Impact potentiel via le mécanisme de 5ème acompte.
 <!-- /tableau -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
@@ -5955,7 +5953,7 @@ Cet article vise à mettre en conformité le dispositif français des droits de 
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 147 -->
 
 <!-- tableau id=p147-t127 pages=147 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6014,7 +6012,7 @@ La mesure n’a pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p148-t194 pages=148 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6172,7 +6170,7 @@ La modulation des acomptes d'IS à la baisse ou leur suspension est possible, so
 Certaines entreprises sont dispensées du versement d’acomptes, telles que les sociétés nouvellement créées ou nouvellement soumises à l’IS, les sociétés bénéficiant temporairement d’allègements fiscaux, les sociétés déficitaires au titre de l’exercice de référence ou celles dont le montant de l’impôt de référence n’excède pas 3 000 €.
 
 <!-- tableau id=p157-t246 pages=157 -->
-Les dates limites de paiement de ces acomptes d’IS, fixées en fonction des dates de clôture des exercices, sont arrêtées aux 15 mars, 15 juin, 15 septembre et 15 décembre de chaque année :
+- **Titre** : Les dates limites de paiement de ces acomptes d’IS, fixées en fonction des dates de clôture des exercices, sont arrêtées aux 15 mars, 15 juin, 15 septembre et 15 décembre de chaque année :
 
 | Date de clôture comprise entre | 1er acompte | 2ème acompte | 3ème acompte | 4ème acompte |
 | --- | --- | --- | --- | --- |
@@ -6283,7 +6281,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p159-t679 pages=159 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6342,7 +6340,7 @@ La mesure n'a pas d’incidence directe sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p160-t647 pages=160 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées en milliards d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées en milliards d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -6589,7 +6587,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 167 -->
 
 <!-- tableau id=p167-t127 pages=167 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6644,7 +6642,7 @@ La mesure n’a pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p168-t179 pages=168 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6842,7 +6840,7 @@ Les modifications envisagées en matière d'impôt sur le revenu et d’impôt s
 <!-- /tableau -->
 
 <!-- tableau id=p172-t562 pages=172 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7210,7 +7208,7 @@ Le bénéfice de la nouvelle déduction sera subordonné au respect du règlemen
 La nouvelle déduction, codifiée à l’article 73 du CGI, se substituera aux DPI et DPA respectivement codifiées aux articles 72 D et 72 D bis du même code pour les exercices clos du 1er janvier 2019 au 31 décembre 2022. Les DPI et DPA pratiquées antérieurement et non encore rapportées au premier exercice clos à compter du 1er janvier 2019 seront rapportées conformément aux règles antérieures.
 
 <!-- tableau id=p181-t412 pages=181 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7222,7 +7220,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p181-t502 pages=181 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7275,7 +7273,7 @@ La mesure n'a pas d’incidence sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p182-t455 pages=182 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -7306,7 +7304,7 @@ Sous ces hypothèses, le coût annuel majorant, en ordre de grandeur, du remplac
 Cependant, en 2019, compte tenu de la mise en place du prélèvement à la source (PAS) à compter du 1er janvier 2019 et des modalités de calcul des acomptes versés à ce titre par les professions indépendantes, la mesure produira ses effets lors du rafraîchissement du taux de PAS intervenant en septembre 2020. En outre, les exploitants agricoles auront la faculté de moduler leurs acomptes dès le début de l'année 2019. L'incidence potentielle de la modulation ne peut pas être estimée. Il est pris l'hypothèse qu'aucune modulation ne sera pratiquée.
 
 <!-- tableau id=p183-t207 pages=183 -->
-Ainsi, en tenant compte du PAS, l'incidence budgétaire s'établira selon la chronique suivante :
+- **Titre** : Ainsi, en tenant compte du PAS, l'incidence budgétaire s'établira selon la chronique suivante :
 
 | Années budgétaires N | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7429,10 +7427,8 @@ A l’issue de cette période, il donnera lieu à une évaluation afin de juger 
 
 (31) « Ce remboursement est calculé en appliquant au volume de gazole utilisé comme carburant dans des véhicules affectés au transport ferroviaire, acquis dans chaque région et dans la collectivité de Corse, la différence entre le tarif applicable en application des articles 265, 265 A bis et 265 A ter et les montants en euros par hectolitre suivants :
 
-#### (32)
-
 <!-- tableau id=p186-t346 pages=186 -->
-(32)
+- **Titre** : (32)
 
 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -7693,7 +7689,7 @@ La directive 95/60/CE du Conseil du 27 novembre 1995 concernant le marquage fisc
 Un délai d’une année est prévu afin de permettre au réseau de distribution de gazole non routier de s’adapter. En 2019, les agriculteurs pourront acheter du gazole au tarif normal de taxe intérieure de consommation tout en se faisant rembourser de manière infra-annuelle la différence de tarif entre le gazole non routier à usage agricole et le gazole taxé au taux normal. Les distributeurs de gazole non routier pourront ainsi disposer d’une année pour adapter leur outil de travail sans perdre une partie de leur clientèle.
 
 <!-- tableau id=p192-t400 pages=192 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7705,7 +7701,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p192-t490 pages=192 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7768,7 +7764,7 @@ La mesure n’a pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p193-t602 pages=193 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7922,7 +7918,7 @@ La présente mesure est conforme aux dispositions prévues aux g et h du 1 de l�
 En matière de TVA, la disposition s’applique aux prestations dont le fait générateur intervient à compter du 1er janvier 2019.
 
 <!-- tableau id=p197-t292 pages=197 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7934,7 +7930,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p197-t380 pages=197 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8001,7 +7997,7 @@ La mesure n’a pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p198-t598 pages=198 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) |
 | --- | --- | --- | --- | --- | --- |
@@ -8181,7 +8177,7 @@ Les dispositions législatives proposées sont la transposition en droit interne
 Les mesures sont applicables dès le 1er janvier 2019 et dans les départements de la Guadeloupe, de la Martinique et de La Réunion. Elles ne s'appliqueront pas en Guyane et à Mayotte, où la TVA n’est pas applicable.
 
 <!-- tableau id=p202-t691 pages=202 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8196,7 +8192,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 203 -->
 
 <!-- tableau id=p203-t127 pages=203 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8398,7 +8394,7 @@ Sans objet puisque le présent article transpose une directive européenne.
 <!-- /tableau -->
 
 <!-- tableau id=p207-t499 pages=207 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8683,10 +8679,8 @@ Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours 
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p213-t378 pages=213 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8697,10 +8691,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p213-t490 pages=213 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8809,7 +8801,7 @@ La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au p
 (1) Le tableau du dernier alinéa du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est remplacé par le tableau suivant :
 
 <!-- tableau id=p216-t215 pages=216 -->
-(2) «
+- **Titre** : (2) «
 
 | Région | Gazole | Supercarburant sans plomb |
 | --- | --- | --- |
@@ -8896,10 +8888,8 @@ Du fait de l’inexistence de la TICPE dans les régions d’outre-mer et de la 
 <!-- p. 218 -->
 <!-- entete-page: 218 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p218-t143 pages=218 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8910,10 +8900,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | NON |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p218-t255 pages=218 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9302,10 +9290,8 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p226-t479 pages=226 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9316,10 +9302,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p226-t597 pages=226 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9398,10 +9382,8 @@ Le présent article n’a pas d’impact sur la jeunesse.
 
 ###### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
-###### 4.2.1.1.Modernisation du mécanisme de perte de bases de CET et de création du mécanisme de perte de bases d’IFER
-
 <!-- tableau id=p228-t394 pages=228 -->
-4.2.1.1.Modernisation du mécanisme de perte de bases de CET et de création du mécanisme de perte de bases d’IFER
+- **Titre** : 4.2.1.1.Modernisation du mécanisme de perte de bases de CET et de création du mécanisme de perte de bases d’IFER
 
 |  | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- |
@@ -9550,10 +9532,8 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p231-t563 pages=231 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9564,10 +9544,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p231-t676 pages=231 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10237,10 +10215,8 @@ L. 5132-15-1, L. 5134-20, L. 5134-65, L. 5134-112 code du travail, cofinancés p
 
 (259) « À compter du 1er janvier 2019, les pourcentages de la part du produit de la taxe intérieure de consommation sur les produits énergétiques attribués aux départements au titre des transferts de compétences prévus par la loi n° 2003-1200 du 18 décembre 2003 portant décentralisation en matière de revenu minimum d'insertion et créant un revenu minimum d'activité sont fixés comme suit :
 
-#### (260) «
-
 <!-- tableau id=p244-t522 pages=244-247 -->
-(260) «
+- **Titre** : (260) «
 
 | Département | Pourcentage |
 | --- | --- |
@@ -10372,10 +10348,8 @@ L. 5132-15-1, L. 5134-20, L. 5134-65, L. 5134-112 code du travail, cofinancés p
 
 (268) « À compter du 1er janvier 2019, les pourcentages de la part du produit de la taxe intérieure de consommation sur les produits énergétiques attribués aux départements et à Saint-Pierre-et-Miquelon au titre du transfert de compétence résultant de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion et de l'ordonnance n° 2010-686 du 24 juin 2010 portant extension et adaptation dans les départements d'outre-mer, à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion sont fixés comme suit :
 
-#### (269) «
-
 <!-- tableau id=p248-t216 pages=248-251 -->
-(269) «
+- **Titre** : (269) «
 
 | Département | Pourcentage |
 | --- | --- |
@@ -10615,10 +10589,8 @@ Guyane Application de plein droit
 
 Mayotte Application de plein droit
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p254-t414 pages=254 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -10782,7 +10754,7 @@ Article 43 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 Ag
 (13) 9° Après la quinzième ligne, il est inséré deux lignes ainsi rédigées :
 
 <!-- tableau id=p258-t458 pages=258 -->
-(14) «
+- **Titre** : (14) «
 
 |  |  |  |
 | --- | --- | --- |
@@ -10813,7 +10785,7 @@ Article 43 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 Ag
 (24) 19° Après la trente-neuvième ligne, il est inséré une ligne ainsi rédigée :
 
 <!-- tableau id=p258-t706 pages=258 -->
-(25) «
+- **Titre** : (25) «
 
 |  |
 | --- |
@@ -10890,7 +10862,7 @@ Contribution à la vie étudiante (CVEC) 95 000
 (56) « Ce montant ne peut être supérieur ou inférieur de plus de 4 % par rapport au montant déterminé par l’application de la part inscrite à la colonne B du tableau ci-après au plafond prévu au I. La somme des plafonds fixés par l’arrêté précédemment mentionné est égale au plafond mentionné au I.
 
 <!-- tableau id=p259-t603 pages=259 -->
-(57) «
+- **Titre** : (57) «
 
 | A – PERSONNE affectataire | B – Part du plafond global |
 | --- | --- |
@@ -11522,10 +11494,8 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p277-t398 pages=277 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11536,10 +11506,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p277-t516 pages=277 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11851,7 +11819,7 @@ L’évolution des recettes des comptes d’affectation spéciale SNTCV et « Tr
 (1) Le tableau du deuxième alinéa du a du III de l’article 1011 bis du code général des impôts est remplacé par le tableau suivant :
 
 <!-- tableau id=p285-t218 pages=285-286 -->
-(2) «
+- **Titre** : (2) «
 
 | TAUX D’ÉMISSION DE DIOXYDE DE CARBONE (en grammes par kilomètre) | TARIF DE LA TAXE (en euros) |
 | --- | --- |
@@ -11979,7 +11947,7 @@ L’augmentation des dépenses du CAS prévue en 2019 est ainsi financée par un
 <!-- entete-page: 288 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
 <!-- tableau id=p288-t114 pages=288 -->
-Bonus (+) ou Malus (-) en €
+- **Titre** : Bonus (+) ou Malus (-) en €
 
 | Emissions (gCO2/km) | 2008 | 2009 | 2010 | 2011 | 2012 (S1) | 2012 (S2) | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12080,10 +12048,8 @@ Le mécanisme du bonus-malus est un outil contribuant à orienter la production 
 
 Le barème proposé s’applique tant en métropole que dans les départements et régions d’outre-mer.
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p290-t201 pages=290 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12094,10 +12060,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p290-t318 pages=290 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12314,10 +12278,8 @@ L'absence de distorsion de concurrence sur les marchés de produits non spécifi
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p296-t168 pages=296 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12328,10 +12290,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p296-t286 pages=296 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12561,10 +12521,8 @@ La Commission européenne a reconnu, dans sa décision n° E 10/2005 du 20 avril
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p301-t403 pages=301 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12845,10 +12803,8 @@ Cet article ne nécessite pas de mesure transitoire de mise en œuvre.
 
 Par ailleurs, s’agissant de mesures relatives aux relations financières entre l’État et la sécurité sociale, il n’y a pas lieu de prévoir d’adaptation dans les collectivités d’outre-mer – la mesure n’est pas applicable à la Polynésie française et à la Nouvelle-Calédonie.
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p307-t504 pages=307 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12859,10 +12815,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Non applicable |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p307-t617 pages=307 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12917,10 +12871,8 @@ Les présentes dispositions n’ont pas d’impact sur la jeunesse.
 <!-- p. 309 -->
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 309 -->
 
-#### 1 – Détermination de la fraction de TVA
-
 <!-- tableau id=p309-t130 pages=309 -->
-1 – Détermination de la fraction de TVA
+- **Titre** : 1 – Détermination de la fraction de TVA
 
 |  | Montants (M€) |
 | --- | --- |
@@ -12943,7 +12895,7 @@ Les présentes dispositions n’ont pas d’impact sur la jeunesse.
 | › Transfert des prélèvements sociaux sur le capital à l'Etat | -7 359 |
 | Ajustement de la fraction de TVA | -36 305* |
 
-* dont 181 M€ au titre des FAR
+- **Note** : * dont 181 M€ au titre des FAR
 <!-- /tableau -->
 
 #### 2 – Prévisions de solde RG-FSV 2018-2022
@@ -13101,7 +13053,7 @@ Comme exposé ci-avant, cet article permet d’assurer la conformité de la lég
 <!-- /tableau -->
 
 <!-- tableau id=p313-t247 pages=313 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13322,7 +13274,7 @@ Dans la mesure où la modification du régime juridique paraît substantielle, l
 Les sociétés éligibles qui clôturent leur exercice à compter du 31 décembre 2019 pourront bénéficier de cette mesure pour les opérations de rachat réalisées jusqu’au 31 décembre 2021, sous réserve de la confirmation par la Commission européenne que le dispositif est conforme au droit de l'Union européenne en matière d'aides d’État.
 
 <!-- tableau id=p318-t274 pages=318 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13334,7 +13286,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p318-t373 pages=318 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13481,10 +13433,8 @@ Les transmissions de très petites entreprises (TPE) et de petites et moyennes e
 <!-- p. 322 -->
 <!-- entete-page: 322 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
-#### Tableau 1 : Estimation du nombre de cessions ou transmissions selon la taille des entreprises en 2014 61
-
 <!-- tableau id=p322-t206 pages=322 -->
-Tableau 1 : Estimation du nombre de cessions ou transmissions selon la taille des entreprises en 2014 61
+- **Titre** : Tableau 1 : Estimation du nombre de cessions ou transmissions selon la taille des entreprises en 2014 61
 
 |  | Entreprises de moins de 10 salariés | Entreprises de 10 à 49 salariés | Entreprises de 50 à 249 salariés | Entreprises de 250 à 4 999 salariés | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -13596,7 +13546,7 @@ La mesure est conforme avec le droit européen.
 La mesure s’appliquerait aux cessions intervenues à compter du 1er janvier 2019.
 
 <!-- tableau id=p325-t277 pages=325 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13608,7 +13558,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p325-t376 pages=325 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13647,7 +13597,7 @@ Selon les données de BPCE L’Observatoire (en 2014, dernière année disponibl
 De plus, il est fait l’hypothèse que 10 % des transactions font l’objet d’un crédit-vendeur68  quelle que soit la taille de la société.
 
 <!-- tableau id=p326-t213 pages=326 -->
-Ces différentes hypothèses (synthétisées dans le tableau 2) permettent de conclure qu'environ 5 700 entreprises pourront bénéficier de l'extension du dispositif.
+- **Titre** : Ces différentes hypothèses (synthétisées dans le tableau 2) permettent de conclure qu'environ 5 700 entreprises pourront bénéficier de l'extension du dispositif.
 
 |  | Entreprises de moins de 10 salariés › Ancien dispositif | Nouveau dispositif | Entreprises entre 10 et 19 salariés › Nouveau dispositif | Entreprises entre 20 et 49 salariés › Nouveau dispositif |
 | --- | --- | --- | --- | --- |
@@ -13694,7 +13644,7 @@ La mesure proposée n’a pas d’impact sur la jeunesse.
 Le coût de la mesure proposée n’est pas chiffrable (cf. 4.3).
 
 <!-- tableau id=p327-t209 pages=327 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -13964,7 +13914,7 @@ Cet article préserve la conformité des dispositions de droit interne avec cell
 Ces modifications s’appliquent aux transferts de domicile fiscal hors de France intervenus à compter du 1er janvier 2019.
 
 <!-- tableau id=p333-t740 pages=333 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13979,7 +13929,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: 334 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
 <!-- tableau id=p334-t142 pages=334 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14028,7 +13978,7 @@ Il apparaît notamment que :
 - sur le volume des prises en charge, environ 138 M€ ont fait l'objet d'un encaissement effectif et 128 M€ ont d'ores et déjà été dégrevés (par exemple pour cause de décès ou de plus-value réelle inférieure à la plus-value latente, voire de moins-value).
 
 <!-- tableau id=p335-t322 pages=335 -->
-Tableau 1 - Données de l’imposition des plus-values latentes – Transferts du domicile fiscale de 2011 à 2016
+- **Titre** : Tableau 1 - Données de l’imposition des plus-values latentes – Transferts du domicile fiscale de 2011 à 2016
 
 | Année | Nature du prélèvement | Montant pris en charge durant l'année (en euros) | Dont placé en sursis de paiement en euros) | Recouvrements effectifs durant l'année (1) (en euros) | Dégrèvements et restitutions durant l'année (en euros) |
 | --- | --- | --- | --- | --- | --- |
@@ -14052,7 +14002,7 @@ Tableau 1 - Données de l’imposition des plus-values latentes – Transferts d
 (1) Les sommes recouvrées durant une année correspondent aux impositions sur les plus-values latentes encaissées durant l'année, quelle que soit l'année de prise en charge de la créance. Sont comptabilisés les encaissements relatifs aux créances sans sursis de paiement ainsi que les paiements relatifs aux prises en charge antérieures dont le sursis de paiement a expiré du fait de la réalisation d'un événement.
 
 <!-- tableau id=p335-t596 pages=335 -->
-Tableau 2 - Impositions restant en sursis de paiement fin 2017 en fonction de l'année de prise en charge
+- **Titre** : Tableau 2 - Impositions restant en sursis de paiement fin 2017 en fonction de l'année de prise en charge
 
 | Année de prise en charge | Type de créance d'exit tax | Montant restant en sursis fin 2017 (en euros) |
 | --- | --- | --- |
@@ -14268,7 +14218,7 @@ Elles sont par ailleurs compatibles avec le droit européen en vigueur ou en cou
 Aucune mesure transitoire d’entrée en vigueur n’est prévue pour les dispositions du présent article.
 
 <!-- tableau id=p341-t301 pages=341 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14282,7 +14232,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 Les conventions d’assurances passées dans les départements d’outre-mer sont soumises au même tarif qu’en France métropolitaine, à l’exception du département de la Guyane où les tarifs de la taxe sont réduits de moitié. Depuis le 1er janvier 2014, la taxe sur les conventions d’assurances est applicable dans le département de Mayotte. L’article 57 de la loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 prévoit que pour les primes émises jusqu’au 31 décembre 2018, le tarif de la taxe est également réduit de moitié.
 
 <!-- tableau id=p341-t478 pages=341 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14337,7 +14287,7 @@ Les dispositions en projet n’ont pas d’impact sur la jeunesse.
 La mesure n'a pas d'incidences financières et budgétaires.
 
 <!-- tableau id=p342-t465 pages=342 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14467,7 +14417,7 @@ Option n° 1   : appliquer un plafonnement dégressif en fonction du revenu agri
 <!-- entete-page: 346 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
 <!-- tableau id=p346-t129 pages=346 -->
-Exemple chiffré de l’effet du plafonnement dégressif :
+- **Titre** : Exemple chiffré de l’effet du plafonnement dégressif :
 
 |  | Régime actuel | Nouveau régime | Régime actuel | Nouveau régime | Régime actuel | Nouveau régime |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14543,7 +14493,7 @@ Le bénéfice de l’abattement est subordonné au respect du règlement (UE) n�
 <!-- /tableau -->
 
 <!-- tableau id=p347-t469 pages=347 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14608,7 +14558,7 @@ A l’égard des jeunes agriculteurs, elle permet de recentrer le bénéfice de 
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p348-t633 pages=348 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14653,7 +14603,7 @@ L'incidence potentielle de la modulation ne peut pas être estimée.
 Il est pris l'hypothèse qu'aucune modulation ne sera pratiquée.
 
 <!-- tableau id=p349-t702 pages=349 -->
-Au titre d'une génération, en mode PAS, l'incidence budgétaire s'établira selon la chronique suivante :
+- **Titre** : Au titre d'une génération, en mode PAS, l'incidence budgétaire s'établira selon la chronique suivante :
 
 | Années budgétaires N | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14667,7 +14617,7 @@ Au titre d'une génération, en mode PAS, l'incidence budgétaire s'établira se
 <!-- entete-page: 350 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
 <!-- tableau id=p350-t149 pages=350 -->
-Sur cette base,  le gain budgétaire en régime de croisière sera atteint à partir de 2026, selon la chronique budgétaire suivante (ordres de grandeur) :
+- **Titre** : Sur cette base,  le gain budgétaire en régime de croisière sera atteint à partir de 2026, selon la chronique budgétaire suivante (ordres de grandeur) :
 
 | Années d’impact budgétaire | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15066,7 +15016,7 @@ Le présent article a pour objet de mettre la législation française en conform
 <!-- /tableau -->
 
 <!-- tableau id=p359-t256 pages=359 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15750,7 +15700,7 @@ Les aides fiscales en faveur du logement social outre-mer dans le cadre du créd
 Le présent article s’applique aux faits générateurs intervenus à compter du 1er janvier 2019.
 
 <!-- tableau id=p375-t172 pages=375 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15762,7 +15712,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p375-t262 pages=375 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15833,7 +15783,7 @@ Le crédit d’impôt en faveur du logement social s’applique, sous certaines 
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p376-t448 pages=376 -->
-Disposition fiscale
+- **Titre** : Disposition fiscale
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -16161,7 +16111,7 @@ Le lissage en cas de hausse ou baisse de la valeur locative résultant d’un ch
 Le seuil en deçà duquel un local ne sera pas qualifié d’établissement industriel s’appliquera aux impositions établies à compter de 2020, afin de laisser le temps nécessaire aux entreprises et à l’administration pour vérifier si cette mesure leur est applicable.
 
 <!-- tableau id=p384-t349 pages=384 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -16173,7 +16123,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p384-t439 pages=384 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -16226,7 +16176,7 @@ La mesure envisagée n’a pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p385-t426 pages=385 -->
-L'incidence budgétaire de la mesure n'est pas chiffrable. Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées en millions d’euros
+- **Titre** : L'incidence budgétaire de la mesure n'est pas chiffrable. Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -16450,7 +16400,7 @@ L’article, qui ne vise pas à transposer en droit français des normes juridiq
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 391 -->
 
 <!-- tableau id=p391-t127 pages=391 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -16507,7 +16457,7 @@ La réforme proposée n'a pas d'impact particulier sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p392-t179 pages=392 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimées en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -16746,7 +16696,7 @@ Le projet d’article, qui ne vise pas à transposer en droit français des norm
 <!-- /tableau -->
 
 <!-- tableau id=p397-t478 pages=397 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -16814,7 +16764,7 @@ La mesure n’a pas d’impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p399-t194 pages=399 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -16980,7 +16930,7 @@ La directive n° 1999/31/CE du Conseil du 26 avril 1999 concernant la mise en d�
 La mesure s’applique aux faits générateurs intervenus à compter du 1er janvier 2021.
 
 <!-- tableau id=p403-t598 pages=403 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -16992,7 +16942,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p403-t697 pages=403 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17074,7 +17024,7 @@ La mesure proposée est sans incidence sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p405-t284 pages=405 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -17100,7 +17050,7 @@ Toutes les opérations qui seront taxées à 5,5 % n'ont pu être isolées, nota
 Compte tenu des hypothèses retenues, la fiabilité de ces estimations est en ordre de grandeur.
 
 <!-- tableau id=p405-t681 pages=405 -->
-On obtient alors la chronique suivante :
+- **Titre** : On obtient alors la chronique suivante :
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17164,7 +17114,7 @@ Le Gouvernement remettra en 2022 un rapport au Parlement sur l’évolution des 
 (11) « IV. – Le tarif de la taxe et les pourcentages nationaux cibles d’incorporation d’énergie renouvelable dans les transports sont les suivants :
 
 <!-- tableau id=p407-t500 pages=407 -->
-(12) «
+- **Titre** : (12) «
 
 | Année | 2019 | A compter de 2020 |
 | --- | --- | --- |
@@ -17180,7 +17130,7 @@ Le Gouvernement remettra en 2022 un rapport au Parlement sur l’évolution des 
 (15) « B. – Pour chacune des catégories de matières premières suivantes, la part d’énergie issue de l’ensemble des matières premières de cette catégorie et excédant le seuil indiqué n’est pas prise en compte :
 
 <!-- tableau id=p407-t729 pages=407-408 -->
-(16) «
+- **Titre** : (16) «
 
 | Catégorie de matières premières | Seuil au-delà duquel la part de l’énergie issue de l’ensemble des matières premières de la catégorie n’est pas prise en compte |
 | --- | --- |
@@ -17195,7 +17145,7 @@ Le Gouvernement remettra en 2022 un rapport au Parlement sur l’évolution des 
 (17) « C. – Pour chacune des catégories de matières premières suivantes, la part d’énergie issue de l’ensemble des matières premières de cette catégorie est comptabilisée pour le double de sa valeur dans la limite, après application de ce compte double, du seuil indiqué. Elle est comptabilisée pour sa valeur réelle au-delà de ce seuil, le cas échéant dans la limite prévue au B.
 
 <!-- tableau id=p408-t285 pages=408 -->
-(18) «
+- **Titre** : (18) «
 
 | Catégorie de matières premières | Seuil au-delà duquel la part de l’énergie issue de l’ensemble des matières premières de la catégorie n’est pas comptée double |
 | --- | --- |
@@ -17370,7 +17320,7 @@ En l’espèce, la taxe incitative à l’incorporation de biocarburants suit le
 <!-- /tableau -->
 
 <!-- tableau id=p412-t307 pages=412 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17552,7 +17502,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- entete-page: 416 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
 <!-- tableau id=p416-t127 pages=416 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -17956,7 +17906,7 @@ Les taxes en cause sont des taxes intérieures de consommation non harmonisées 
 <!-- /tableau -->
 
 <!-- tableau id=p425-t289 pages=425 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -18255,7 +18205,7 @@ Les modalités de recouvrement de l'impôt ne relèvent pas de la compétence de
 S'il n'existe pas d'obstacle juridique à l'application de la mesure dans les autres collectivités régies par l'article 74 de la Constitution, l'application de la mesure dans ces collectivités doit être écartée pour des raisons d'opportunité, en raison notamment de leur éloignement géographique, de la prégnance du numéraire et de l'absence d'un partenaire externe susceptible de recevoir les encaissements en numéraire.
 
 <!-- tableau id=p432-t592 pages=432 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -18383,7 +18333,7 @@ La disposition s'appliquera sans limitation de durée. La DGFiP suivra l'évolut
 <!-- entete-page: 436 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
 <!-- tableau id=p436-t138 pages=436 -->
-(11) «
+- **Titre** : (11) «
 
 | Période | Du 1er mars 2019 au 31 octobre 2019 | Du 1er novembre 2019 au 29 février 2020 | Du 1er mars 2020 au 31 octobre 2020 | A compter du 1er novembre 2020 |
 | --- | --- | --- | --- | --- |
@@ -18611,7 +18561,7 @@ La taxation des produits du tabac est régie par la directive 2008/118/CE du Con
 <!-- /tableau -->
 
 <!-- tableau id=p440-t637 pages=440 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -18666,7 +18616,7 @@ Cette mesure est sans impact sur la jeunesse.
 ###### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p441-t572 pages=441 -->
-Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Disposition fiscale Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2019 | 2020 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- |
@@ -19032,10 +18982,8 @@ Aussi, dès lors qu’elle est consentie très en amont de l’organisation de l
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p452-t168 pages=452 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -19046,10 +18994,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Sans objet |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p452-t286 pages=452 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -19124,7 +19070,7 @@ Par ailleurs l’engagement de la Fédération française de rugby d’un rembou
 ###### 4.2.1.2.Assiette couverte par la garantie
 
 <!-- tableau id=p453-t654 pages=453 -->
-L’assiette couverte est le paiement de la redevance suivant le calendrier établi ci-dessous.
+- **Titre** : L’assiette couverte est le paiement de la redevance suivant le calendrier établi ci-dessous.
 
 |  |  |  | Échéancier (€) | Montant restant |
 | --- | --- | --- | --- | --- |
@@ -19619,10 +19565,8 @@ En outre, il est compatible avec le droit européen en vigueur ou en cours d’�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p465-t168 pages=465 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -19633,10 +19577,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p465-t286 pages=465 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -19830,10 +19772,8 @@ En tout état de cause, l’octroi de la garantie de refinancement des projets s
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p470-t328 pages=470 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -20428,10 +20368,8 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 
 ##### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p484-t670 pages=484 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -20445,10 +20383,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- p. 485 -->
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 485 -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p485-t129 pages=485 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -20506,10 +20442,8 @@ Ce projet n’a pas vocation à avoir un impact sur la jeunesse.
 
 #### Incidence budgétaire ou financière de la disposition prévue :
 
-##### Coûts nets ou économies nettes (-) exprimés en millions d’euros
-
 <!-- tableau id=p486-t181 pages=486 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 | État Dépenses de personnel (AE=CP) [1] Dépenses hors personnel : AE [2] Dépenses hors personnel : CP [3] | 2019 › 2,3 2,3 | 2020 › 2,3 2,3 | 2021 › 2,3 2,3 | 2022 › 2,3 2,3 | 2023 › 2,3 2,3 |
 | --- | --- | --- | --- | --- | --- |
@@ -20666,10 +20600,8 @@ La disposition envisagée est conforme au droit européen en vigueur ou en cours
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p490-t278 pages=490 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -20680,10 +20612,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p490-t396 pages=490 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -20916,10 +20846,8 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
-##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
-
 <!-- tableau id=p496-t490 pages=496 -->
-3.4.   Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
+- **Titre** : 3.4.   Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 | Modalités d’application dans les départements et régions d’outre-mer : | Modalités d’application dans les départements et régions d’outre-mer : |
 | --- | --- |
@@ -21052,7 +20980,7 @@ Les modifications envisagées n’entraînent pas d’évolution des modalités 
 (12) « Le taux de la redevance, exprimé en euros par kilogramme, est fixé selon le tableau suivant :
 
 <!-- tableau id=p499-t512 pages=499 -->
-(13) «
+- **Titre** : (13) «
 
 | Substances : | Taux (en euros par kg) |
 | --- | --- |
@@ -21136,10 +21064,8 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 
 Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
-##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
-
 <!-- tableau id=p501-t530 pages=501 -->
-3.4.   Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
+- **Titre** : 3.4.   Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 | Modalités d’application dans les départements et régions d’outre-mer : | Modalités d’application dans les départements et régions d’outre-mer : |
 | --- | --- |
@@ -21525,10 +21451,8 @@ La présente disposition doit prendre effet à compter du 1er janvier 2019. Tout
 
 La présente mesure s’applique aux collectivités d’outre-mer.
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p512-t471 pages=512 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -21539,10 +21463,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p512-t589 pages=512 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22061,10 +21983,8 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p524-t564 pages=524 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22078,10 +21998,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- p. 525 -->
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 525 -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p525-t128 pages=525 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22341,10 +22259,8 @@ La disposition proposée n’a pas d’incidences sociales particulières.
 
 La disposition n’a pas d’incidences environnementales spécifiques.
 
-###### 4.1.7. Impact sur la jeunesse
-
 <!-- tableau id=p530-t536 pages=530-531 -->
-4.1.7.  Impact sur la jeunesse
+- **Titre** : 4.1.7.  Impact sur la jeunesse
 
 |  |
 | --- |
@@ -22650,10 +22566,8 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p538-t241 pages=538 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22664,10 +22578,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p538-t358 pages=538 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22722,7 +22634,7 @@ Les dispositions envisagées n’ont pas d’impact sur la jeunesse.
 ###### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p539-t377 pages=539 -->
-2019
+- **Titre** : 2019
 
 |  |
 | --- |
@@ -22918,10 +22830,8 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-##### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p543-t610 pages=543 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -22993,7 +22903,7 @@ Impact budgétaire de la création de la nouvelle bonification à 20 € à comp
 <!-- entete-page: PLF 2019 ÉVALUATIONS PRÉALABLES Projet de loi de finances 545 -->
 
 <!-- tableau id=p545-t126 pages=545 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2019 | 2020 |
 | --- | --- | --- |
@@ -23168,10 +23078,8 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-##### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p550-t176 pages=550 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -23236,7 +23144,7 @@ La disposition proposée n’a pas d’impact direct sur la jeunesse.
 ###### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p551-t244 pages=551 -->
-Impact budgétaire de la suppression du CR à compter de 2019 : Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Impact budgétaire de la suppression du CR à compter de 2019 : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2019 | 2020 |
 | --- | --- | --- |
@@ -23438,10 +23346,8 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p556-t438 pages=556 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -23452,10 +23358,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 | › Mayotte | Application de plein droit |
 <!-- /tableau -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p556-t556 pages=556 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -23656,10 +23560,8 @@ L’article proposé prévoit que les remises de prêts accordés par le FDES s�
 
 ##### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
-#### Modalités d’application dans les départements et régions d’outre-mer :
-
 <!-- tableau id=p561-t601 pages=561 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -23673,10 +23575,8 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- p. 562 -->
 <!-- entete-page: 562 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2019 -->
 
-#### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p562-t128 pages=562 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |

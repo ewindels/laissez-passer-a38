@@ -29,7 +29,6 @@ errata: []
 # PLFSS 2021
 
 <!-- p. 3 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 3 -->
 
 ## SOMMAIRE
 
@@ -81,7 +80,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: SOMMAIRE -->
-<!-- pied-page: 4 • PLFSS 2021 - Annexe 5 -->
 
 <!-- sommaire -->
   - Fiche n°22. Réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer — p. 119
@@ -145,7 +143,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: SOMMAIRE -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 5 -->
 
 <!-- sommaire -->
     - Fiche n°71. Rémunérations versées par un tiers — p. 274
@@ -198,7 +195,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 7 -->
 
 ## INTRODUCTION
 
@@ -228,7 +224,6 @@ La nécessité d’appréhender simultanément dans cette annexe 5 l’ensemble 
 
 <!-- p. 8 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: 8 • PLFSS 2021 - Annexe 5 -->
 
 Plus récemment, la loi n°2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019 (articles 21 et 23) a prévu le principe d’une limitation dans le temps des niches sociales en introduisant, d’une part, une limitation à trois années de la durée des nouvelles niches sociales créées et, d’autre part, l’obligation d’une évaluation systématique à l’issue de cette période associée, en cas de décision de les pérenniser, à une obligation de justification.
 
@@ -246,7 +241,6 @@ Par ailleurs, afin de refléter plus justement le coût des exemptions d’assie
 
 <!-- p. 9 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 9 -->
 
 ###### Après une chute sans précédent en 2020 liée à la crise, le coût des mesures d’exonérations augmenterait fortement entre 2020 et 2021
 
@@ -263,10 +257,8 @@ Sur le champ des régimes obligatoires de base de sécurité sociale et du FSV, 
 | › Ratio des niches sociales | 13,4% 12,6% 12,6% |
 <!-- /tableau -->
 
-###### Montant des exonérations et ratio des niches fiscales, y compris mesures exceptionnelles d’exonération et aide au paiement mises en place pour les entreprises les plus fragilisées par la crise sanitaire :
-
 <!-- tableau id=p009-t590 pages=9 -->
-Montant des exonérations et ratio des niches fiscales, y compris mesures exceptionnelles d’exonération et aide au paiement mises en place pour les entreprises les plus fragilisées par la crise sanitaire :
+- **Titre** : Montant des exonérations et ratio des niches fiscales, y compris mesures exceptionnelles d’exonération et aide au paiement mises en place pour les entreprises les plus fragilisées par la crise sanitaire :
 
 | en Md€ | 2019 2020 2021 |
 | --- | --- |
@@ -280,7 +272,6 @@ En 2020, le ratio est maintenu au même niveau que 2019, sa baisse liée à l’
 
 <!-- p. 10 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: 10 • PLFSS 2021 - Annexe 5 -->
 
 L’année 2020 a été marquée par la crise sanitaire liée à l’épidémie de Covid-19 qui a nécessité la mise en œuvre de nombreuses mesures de soutien aux entreprises tant pendant la période d’état d’urgence sanitaire qu’à l’issue de cette période. Ainsi, l’ordonnance modifiée n°2020-346 du 27 mars 2020 portant mesures d'urgence en matière d'activité partielle a d’une part simplifié le régime social de l’activité partielle en prévoyant que les indemnités d’activité partielle dues entre le 1er mars 2020 et le 31 décembre 2020 sont assujetties au taux unique de CSG de 6,2 % alors qu’habituellement le taux est fonction du revenu fiscal de référence du salarié. Par ailleurs, l’ordonnance a clarifié le régime des indemnités complémentaires d’activité partielle en les soumettant, dans une certaine limite, au même régime en matière de prélèvements sociaux que l’indemnité légale. Enfin, cette même ordonnance a ouvert à titre temporaire et exceptionnel l’activité partielle aux particuliers employeurs. Parallèlement, des mesures ont été prises afin de permettre aux employeurs de verser à leurs salariés fortement mobilisés durant cette période des primes à des conditions sociales et fiscales avantageuses. À cet effet, le dispositif de prime exceptionnelle exonérée d’impôt sur le revenu et de contributions et cotisations sociales reconduit par la LFSS pour 2020 a fait l’objet d’aménagements afin d’en simplifier le versement et le principe a été étendu à d’autres catégories. La loi n°2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 avait reconduit la mesure d’exonération d’impôt sur le revenu et de contributions et cotisations sociales pour les primes versées, dans la limite de 1 000 €, par les employeurs à leurs salariés sous condition de mise en œuvre d’un accord d’intéressement. L’ordonnance n°2020-385 du 1er avril 2020 a procédé à deux modifications portant sur :
 
@@ -300,12 +291,11 @@ L’année 2020 a été marquée par la crise sanitaire liée à l’épidémie 
 
 <!-- p. 11 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 11 -->
 
 Enfin, il convient de noter qu’à compter de 2021, le champ des régimes obligatoires de base de la sécurité sociale intègre la nouvelle branche Autonomie consacrée par la loi du 7 août 2020 relative à la dette sociale et à l’autonomie. Les tableaux ci-après retracent l’évolution attendue entre 2019 et 2021 pour les principaux dispositifs d’exonération et d’exemption d’assiette présentés dans cette annexe. (1) Coût des allègements généraux et des exonérations ciblées compensées* – champ ROBSS
 
 <!-- tableau id=p011-t170 pages=11 -->
-2019 2020 (P) Évolution 2021 (P) Évolution
+- **Titre** : 2019 2020 (P) Évolution 2021 (P) Évolution
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -378,12 +368,11 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 
 <!-- p. 12 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: 12 • PLFSS 2021 - Annexe 5 -->
 
 ######
 
 <!-- tableau id=p012-t077 pages=12 -->
-(2) Coût des exonérations ciblées non compensées – champ ROBSS
+- **Titre** : (2) Coût des exonérations ciblées non compensées – champ ROBSS
 
 | Codes |  | 2019 | 2020 (P) | 2020 (P) › Évolution | 2021 (P) | 2021 (P) › Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -398,10 +387,8 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 
 Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 
-###### (3) Coût des allègements généraux et des exonérations ciblées compensées et non compensées – champ hors ROBSS*
-
 <!-- tableau id=p012-t184 pages=12 -->
-(3) Coût des allègements généraux et des exonérations ciblées compensées et non compensées – champ hors ROBSS*
+- **Titre** : (3) Coût des allègements généraux et des exonérations ciblées compensées et non compensées – champ hors ROBSS*
 
 | Codes |  | 2019 | 2020 (P) | 2021 (P) | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -441,10 +428,8 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 |  | - | - | - | 87 | 13 | 100 |
 <!-- /tableau -->
 
-###### (5) Coût total des exemptions d’assiette
-
 <!-- tableau id=p012-t547 pages=12 -->
-(5) Coût total des exemptions d’assiette
+- **Titre** : (5) Coût total des exemptions d’assiette
 
 |  |  | 2019 | 2020 | % | 2021 | % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -471,10 +456,9 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 
 <!-- p. 13 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 13 -->
 
 <!-- tableau id=p013-t054 pages=13 -->
-(6) Coût prévisionnel 2021 des allègements généraux et des exonérations ciblées compensées*
+- **Titre** : (6) Coût prévisionnel 2021 des allègements généraux et des exonérations ciblées compensées*
 
 |  | 2021 › Total ASSO | 2021 › Total ROBSS | 2021 › M | 2021 › AT | 2021 › V | 2021 › F | 2021 › A | 2021 › FNAL | 2021 › Unédic | 2021 › Agirc - Arrco |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -548,7 +532,7 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 | Contrat de sécurisation professionnelle | 51 | 51 | 46 | - | - | 5 | - | - | - | - |
 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 37 | 37 | 8 | - | 25 | 4 | - | - | - | - |
 
-* : HORS DISPOSITIFS EXCEPTIONNELS D’EXONÉRATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISÉES PAR LA CRISE
+- **Note** : * : HORS DISPOSITIFS EXCEPTIONNELS D’EXONÉRATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISÉES PAR LA CRISE
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -556,7 +540,6 @@ Champs ROBSS, dispositifs en millions d'euros et en droits constatés
 # PARTIE 1 : PRÉSENTATION GÉNÉRALE
 
 <!-- p. 16 -->
-<!-- pied-page: 16 • PLFSS 2021 - Annexe 5 -->
 
 ### I - Principes généraux
 
@@ -572,12 +555,9 @@ En application du 5° du III de l’article LO. 111-4 du code de la sécurité s
 
 <!-- p. 17 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 17 -->
-
-###### Règles générales en matière de prélèvements sociaux
 
 <!-- tableau id=p017-t072 pages=17 -->
-Règles générales en matière de prélèvements sociaux
+- **Titre** : Règles générales en matière de prélèvements sociaux
 
 | Nature des revenus et produits | Règle d’assujettissement | Principaux taux actuels |
 | --- | --- | --- |
@@ -598,7 +578,6 @@ Règles générales en matière de prélèvements sociaux
 
 <!-- p. 18 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 18 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p018-t054 pages=18 -->
 | Cotisations et contributions | Taux (en %) Salarié Employeur Total | Taux (en %) Salarié Employeur Total |
@@ -631,10 +610,9 @@ Règles générales en matière de prélèvements sociaux
 
 <!-- p. 19 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 19 -->
 
 <!-- tableau id=p019-t093 pages=19 -->
--Pour les travailleurs indépendants, les principales règles d’assujettissement applicables à l’année 2020 sont les suivantes :
+- **Titre** : -Pour les travailleurs indépendants, les principales règles d’assujettissement applicables à l’année 2020 sont les suivantes :
 
 | Risque | Exploitants agricoles › Assiette | Exploitants agricoles › Taux 2020 | TI Artisans et commerçants › Assiette | TI Artisans et commerçants › Taux 2020 | Professionnels libéraux › Assiette | Professionnels libéraux › Taux 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -666,7 +644,6 @@ Sur la base de ce cadre général, les dispositifs dérogatoires relèvent de de
 
 <!-- p. 20 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 20 • PLFSS 2021 - Annexe 5 -->
 
 ##### a) Le principe de compensation des pertes de recettes
 
@@ -692,7 +669,6 @@ Quant à la loi organique du 2 août 2005 relative aux lois de financement de la
 
 <!-- p. 21 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 21 -->
 
 Article LO. 111-3, IV : Seules des lois de financement peuvent créer ou modifier des mesures de réduction ou d’exonération des cotisations de sécurité sociale non compensées aux régimes obligatoires de base.
 
@@ -712,7 +688,6 @@ Depuis la loi organique du 2 août 2005 et jusqu’à la LFSS pour 2020, 47 mesu
 
 <!-- p. 22 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 22 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p022-t054 pages=22 -->
 | Mesures ayant fait l’objet de dispositions de non-compensations et de dérogations | Mesures ayant fait l’objet de dispositions de non-compensations et de dérogations |
@@ -745,7 +720,6 @@ Depuis la loi organique du 2 août 2005 et jusqu’à la LFSS pour 2020, 47 mesu
 
 <!-- p. 23 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 23 -->
 
 <!-- tableau id=p023-t054 pages=23 -->
 | Non compensation en LFSS rectificative pour 2011 (article 1er) | Non compensation en LFSS rectificative pour 2011 (article 1er) |
@@ -781,7 +755,6 @@ Depuis la loi organique du 2 août 2005 et jusqu’à la LFSS pour 2020, 47 mesu
 
 <!-- p. 24 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 24 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p024-t054 pages=24 -->
 | Non compensation en LFSS pour 2019 (articles 5,7 et 26) | Non compensation en LFSS pour 2019 (articles 5,7 et 26) |
@@ -805,7 +778,6 @@ L’article 48 de la loi de finances pour 2017 a supprimé certaines disposition
 
 <!-- p. 25 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 25 -->
 
 Encadré : La rénovation des relations financières entre l’État et la sécurité sociale L’article L. 131-7 du code de la sécurité sociale, introduit par la loi Veil de 1994, pose le principe d’une compensation intégrale par le budget de l’État des pertes de recettes liées aux mesures de réduction ou d’exonération de cotisations et de contributions sociales. Cette obligation juridique se traduit, en pratique, par une compensation dite « à l’euro » des pertes de recettes par des crédits budgétaires ou, plus rarement par des recettes fiscales. Ceci implique que la mesure d’exonération fasse l’objet d’un suivi statistique et comptable distinct afin que les crédits et les recettes fiscales compensent exactement les pertes de recettes subies par les régimes de sécurité sociale. La compensation doit ainsi s’ajuster à l’évolution au fil du temps des pertes de recettes. Ces modalités de compensation sont parfois complexes à mettre en œuvre, et leur a été parfois préférée l’affectation de recettes fiscales « pour solde de tout compte ». C’est le parti qui a été pris pour la compensation des allégements généraux depuis 2011, des exonérations du Pacte de responsabilité et de solidarité en 2015 et 2016, puis pour les baisses de cotisations prévues par la mesure en faveur du pouvoir d’achat des actifs en 2018. Enfin, dès lors qu’il est choisi de déroger à l’article L. 131-7, alors cette non compensation doit obligatoirement être inscrite dans une loi de financement de la sécurité sociale, en application des dispositions du IV de l’article LO 111-3 du code de la sécurité sociale. Ce cadre juridique demeure en vigueur, et n’impose pas de compensations systématiques des pertes de recettes à la sécurité sociale puisqu’il est possible au législateur d’y déroger – tout comme d’ailleurs il a été possible de procéder à des compensations ou transferts de recettes alors même que le principe de compensation n’était pas applicable. Le Gouvernement a donc souhaité faire évoluer les modalités d’application de ce principe de compensation intégrale des pertes de recettes de la sécurité sociale, en vertu des principes énoncés dans le rapport remis au Parlement en application de l’article 27 de la loi de programmation des finances publiques 2018-2022. Ce rapport recommande, pour l’avenir, un partage entre l’État et la sécurité sociale du coût des baisses de prélèvements obligatoires en fonction de l’affectation de ces derniers, sans qu’il soit nécessaire ensuite de procéder à des transferts de compensation dans un sens ou dans l’autre. La loi de financement pour 2019 a ainsi fait une exception à l’article L. 131-7 du code de la sécurité sociale pour les pertes de recettes consécutives à l’exonération de cotisations salariales au titre des heures supplémentaires, à l’exonération de forfait social au titre de l’intéressement dans les petites et moyennes entreprises et des mesures en faveur de la participation prévue par la loi « PACTE », à la suppression de la taxe sur les farines et à l’application des réductions de cotisations d’allocations familiales et d’assurance maladie dans les régimes spéciaux. En application de ces mêmes principes, la loi de financement de la sécurité sociale pour 2020 comporte une disposition de non-compensation des mesures issues de la loi portant mesures d’urgence économiques et sociales et de la réduction du forfait social sur l’intéressement et la participation depuis 2019. La suppression de la taxe sur les huiles donne en revanche lieu à une majoration de la fraction de TVA affectée à la sécurité sociale à due concurrence.
 
@@ -815,7 +787,6 @@ L’article L. 139-2 du code de la sécurité sociale établit un objectif de ne
 
 <!-- p. 26 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 26 • PLFSS 2021 - Annexe 5 -->
 
 Les conventions ont pour objet de préciser les dates et les montants des versements effectués dans l’année par l’État aux régimes. Elles ne garantissent une neutralité que dans les cas où les crédits ouverts par la loi de finances initiale sont suffisants pour couvrir les dépenses annuelles. Dans le cas contraire, la neutralité ne peut être respectée. Depuis 2007, ces conventions financières fixent des échéanciers annuels qui précisent les dates et les montants des paiements pour l’ensemble des dispositifs pour lesquels des crédits sont inscrits en loi de finances initiale (LFI), en compensation des pertes de recettes constatées pour les organismes de sécurité sociale. Une circulaire du ministère du budget, des comptes publics et de la fonction publique du 17 décembre 2007 a par ailleurs précisé les règles de bonne gestion des crédits versés en compensation aux organismes de sécurité sociale des exonérations de cotisations sociales et de remboursement de prestations. Cette circulaire encadre les montants ainsi que les modalités de versements effectués par l’État dans le cadre des conventions financières. Les conventions passées entre l’État et les organismes ont été revues afin de respecter, dès 2008, les termes de cette circulaire. Les versements sont basés sur les dotations prévues en LFI minorées au plus du taux de mise en réserve mentionné dans l’exposé des motifs de celle-ci. Depuis 2019, une partie des crédits de la LFI est également dédiée à la compensation des cotisations d’assurance chômage et de retraite complémentaire pour les exonérations dont le champ a été aligné sur celui des allègements généraux renforcés (apprentissage, aide à domicile employée par une association ou une entreprise auprès d’une personne fragile, exonération travailleur occasionnel demandeurs d’emploi et LODEOM) Les versements sont au nombre de trois pour les remboursements relatifs aux dispositifs d’exonération pour lesquels les crédits en LFI sont supérieurs à 150 M€. Le principe d’un versement unique au 30 juin a été maintenu pour les dispositifs pour lesquels les crédits en LFI sont inférieurs à ce montant. Des aménagements ont été opérés en 2013 et 2014 afin de centraliser les flux de l’État vers l’ACOSS qui répartit les financements entre régimes concernés en vue de concentrer le solde de compensation sur le régime général dans la mesure du possible. En 2016, des modifications ont été apportées afin de limiter le montant des acomptes à un milliard d’euros, en raison de l’aléa que pouvaient représenter des versements trop importants pour la gestion de la trésorerie de l’ACOSS. Le nombre de versements a donc pu être augmenté en conséquence pour certains dispositifs, tels que les exonérations financées par la mission « Travail et emploi » (apprentissage, heures supplémentaires, services à la personne et aide à domicile, ateliers et chantiers d’insertions, associations intermédiaires). Depuis la mise en place de ces conventions, le nombre d’incidents de règlement a été réduit. En tout état de cause, les résultats obtenus ont globalement démontré la forte implication des ordonnateurs et des comptables dans la démarche d’amélioration des relations financières entre l’État et la sécurité sociale. Enfin, afin d’améliorer la qualité des prévisions servant notamment à la préparation du projet de loi de finances en matière de crédits consacrés à la compensation des exonérations de cotisations, une disposition de la convention a instauré un processus d’échanges d’informations entre les partenaires devant conduire à l’adoption de prévisions partagées. Des échanges sont ainsi réalisés chaque trimestre sur la base des prévisions des régimes. Le principe de conventions régissant les modalités de reversement et d’échanges d’informations entre l’ACOSS et l’État ainsi qu’entre l’ACOSS et les régimes attributaires a également été retenu pour ces allègements de cotisations. Depuis 2015, la compensation de la déduction forfaitaire de cotisations patronales de sécurité sociale de 1,5 € sur les heures supplémentaires et complémentaires est financée par crédits budgétaires de la mission « Travail et emploi » du budget de l’État. La compensation par recettes fiscales de l’exonération relative à la déduction forfaitaire pour les particuliers employeurs a également été supprimée en 2016, au profit d’un financement par crédits budgétaires sur la même mission. Depuis 2016, il n’existe donc plus de dispositif d’exonération financé par affectation de recettes fiscales, sauf dérogation temporaire transitoire, comme la compensation de la baisse des cotisations maladie des exploitants agricoles qui a fait temporairement l’objet d’une compensation par affectation d’une fraction de TVA avant d’être financée par crédit budgétaire en 2017, puis supprimée en 2018. C’est également le cas jusqu’en 2023 pour l’exonération travailleur occasionnel demandeur d’emploi dont la compensation est assurée à la fois par l’affectation de crédits budgétaires et d’une fraction de TVA. 3° La fixation d’objectifs pluriannuels d’évolution et d’évaluation des exonérations
 
@@ -823,7 +794,6 @@ Depuis la révision constitutionnelle du 23 juillet 2008, la Constitution prévo
 
 <!-- p. 27 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 27 -->
 
 - Une stabilisation en valeur, à compter du 1er janvier 2015, du montant annuel de celles dont le coût est évalué dans la présente annexe (cette stabilisation ne s’appliquant pas au renforcement des allègements généraux de cotisations patronales de sécurité sociale mis en place par la LFRSS pour 2014) ;
 
@@ -855,7 +825,6 @@ o L’exonération pour l’emploi de salariés au domicile de familles bénéfi
 
 <!-- p. 28 -->
 <!-- entete-page: Principes généraux -->
-<!-- pied-page: 28 • PLFSS 2021 - Annexe 5 -->
 
 o L’extension aux employeurs des porteurs de la presse magazine, d’une assiette forfaitaire et d’une exonération de cotisations patronales jusqu’alors applicable aux seuls employeurs de porteurs de la presse quotidienne (dispositif n° 07100) depuis 2014 ; o L’alignement de l’exemption de l’assiette sociale dont bénéficient les stagiaires en milieu professionnel (dispositif n° 02110) sur le nouveau montant de la gratification depuis le 1er septembre 2015. - La création de nouveaux dispositifs dérogatoires :
 
@@ -871,7 +840,6 @@ II. - Les créations ou extensions d'exonérations ou abattements d'assiette et 
 
 <!-- p. 29 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 29 -->
 
 ### II - Définition et évolution des dispositifs d’exonération et exemption
 
@@ -881,10 +849,8 @@ II. - Les créations ou extensions d'exonérations ou abattements d'assiette et 
 
 Les exonérations – le plus souvent partielles – de cotisations ou de contributions visent dans la plupart des cas à soutenir l’emploi. Elles intègrent à la fois les allègements généraux, initiés en 1995 et qui occupent maintenant une place particulière pouvant amener à les considérer à certains égards comme proches d’une quasi-norme du prélèvement social dans le secteur privé, et des exonérations ciblées, ou spécifiques. Elles ont pour effet de minorer les cotisations et contributions dues et réduisent ainsi le coût du travail (diminution du coût social). Les exonérations sont largement diffusées dans l’ensemble des entreprises, notamment du fait de dispositifs transversaux tels que les allègements généraux sur les bas salaires, qui bénéficient à 11,04 millions de salariés et 1,82 million d’employeurs pour un coût de 28 Md€ en 2019. En pratique, les exonérations, qu’il s’agisse des allègements généraux ou des exonérations ciblées, bénéficient la plupart du temps aux entreprises quelle que soit leur taille, mais avec un avantage relatif pour les plus petites, du fait d’une plus forte proportion de salaires éligibles aux exonérations et de l’existence de dispositifs ciblés en leur faveur.
 
-###### Structure de la masse salariale du secteur privé et des exonérations par taille d'entreprise en 2018
-
 <!-- tableau id=p029-t349 pages=29 -->
-Structure de la masse salariale du secteur privé et des exonérations par taille d'entreprise en 2018
+- **Titre** : Structure de la masse salariale du secteur privé et des exonérations par taille d'entreprise en 2018
 
 | Taille de l'entreprise | Structure de la masse salariale (secteur privé) (%) | Structure des allègements généraux (%) | Structure des exonérations ciblées (%) |
 | --- | --- | --- | --- |
@@ -896,15 +862,14 @@ Structure de la masse salariale du secteur privé et des exonérations par taill
 | 250 à 499 | 8,6 | 6,7 | 5,6 |
 | 500 et plus | 38,0 | 24,1 | 19,4 |
 | Total | 100,0 | 100,0 | 100,0 |
-<!-- /tableau -->
 
-Source : ACOSS Ces exonérations présentent les caractéristiques suivantes :
+- **Source** : ACOSS Ces exonérations présentent les caractéristiques suivantes :
+<!-- /tableau -->
 
 -Elles n’affectent pas l’assiette de calcul des cotisations et contributions sociales. En ce sens, les exonérations de certaines cotisations ne remettent pas en cause le niveau des autres cotisations et contributions sociales assises sur une assiette alignée sur celle des cotisations de sécurité sociale : cotisations salariales et patronales aux régimes de retraite complémentaire obligatoires (AGIRC et ARRCO) et aux régimes d’assurance chômage ; contribution solidarité autonomie ; contribution de l’employeur au Fonds national d’aide au logement ; versement transport, taxe sur les salaires, contribution unique à la formation professionnelle et à l’apprentissage, participation à l’effort de construction, , contribution au financement des organisations syndicales ; - Les coûts de ces exonérations sont soit compensés par l’État par le biais de la compensation, soit, supportés directement par les régimes de base de sécurité sociale. Pour les exonérations non compensées ou créées avant l’entrée en vigueur de la loi du 25 juillet 1994 (voir supra)  l’État ou la sécurité sociale se substituent en quelque sorte au redevable initial pour leur paiement ; - Les exonérations n’ont pas d’effet sur les droits des assurés, même lorsque ce sont des cotisations salariales ou personnelles qui sont exonérées, dans la mesure où les droits sociaux contributifs qui sont la contrepartie des cotisations sont ouverts sur l’assiette sociale normalement déterminée, ou sur le niveau des cotisations dues avant prise en compte de l’exonération ; - Les montants d’exonération peuvent être mesurés. Les exonérations venant en déduction des sommes dues, il est possible d’en évaluer le montant sur la base des déclarations des redevables des cotisations ou contributions. Ces sommes figurent, pour les exonérations compensées par le budget de l’État, dans la comptabilité des organismes et font l’objet d’une facturation à l’euro près.
 
 <!-- p. 30 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 30 • PLFSS 2021 - Annexe 5 -->
 
 Les exonérations non compensées par le budget de l’État concernant les salariés du régime général font, quant à elles, l’objet d’un suivi statistique régulier et exhaustif.
 
@@ -914,7 +879,6 @@ Les premières exonérations ciblées datent de 1979 (apprentis, aide à la cré
 
 <!-- p. 31 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 31 -->
 
 -le taux de la cotisation d’allocations familiales est nul pour ceux dont le revenu est inférieur ou égal à 110 % et ce taux croît linéairement pour ceux dont le revenu est compris entre 110 % et 140 % du PASS, jusqu’au taux de 3,10 % ; - le taux de la cotisation d’assurance maladie fait l’objet d’une réduction dégressive d’un niveau maximum de 5 points pour ceux dont le revenu est inférieur ou égal à 110 % du PASS. Les allègements généraux ont  un poids prépondérant et croissant au sein des exonérations et constituent un aspect central des politiques de l’emploi en faveur des travailleurs peu qualifiés. Si leur coût pour les administrations publiques est élevé, les études disponibles soulignent leur efficacité en matière d’emploi, notamment pour la part portant sur les rémunérations inférieures ou égales à 1,6 SMIC5. Évolution du taux effectif des cotisations sociales au niveau du salaire minimum
 
@@ -976,7 +940,6 @@ Jusqu’à la crise économique de 2009, le montant des exonérations a crû à 
 
 <!-- p. 32 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 32 • PLFSS 2021 - Annexe 5 -->
 
 ###### Rapport des exonérations aux cotisations de sécurité sociale dues aux URSSAF par les employeurs :
 
@@ -1131,7 +1094,6 @@ Champs ROBSS, montants en droits constatés et en millions d'euros
 
 <!-- p. 33 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 33 -->
 
 Les mesures votées en 2014 dans le cadre du pacte de responsabilité et de solidarité ont renforcé le dispositif d’allègement à compter du 1er janvier 2015, sous la forme d’une exonération complète des cotisations recouvrées par les URSSAF au niveau du SMIC, à l’exception des contributions d’assurance chômage et dans la limite de la part mutualisée de la cotisation AT-MP (accidents du travail et maladies professionnelles), qui diminue progressivement pour s’annuler au niveau des rémunérations égales à 1,6 SMIC. Ce renforcement s’est traduit, sur le champ de l’ensemble des régimes de base (hors FNAL et CSA donc), par une hausse du coût de la réduction générale d’environ 0,76 Md€ en 2015. La mise en œuvre du Pacte de responsabilité et de solidarité a également donné lieu, à compter de 2015, à une baisse du taux de cotisations d’allocations familiales d’1,8 point jusqu’à 1,6 SMIC, pour un montant de 3 Md€. Enfin, les cotisations d’allocations familiales des travailleurs indépendants ont également été réduites, pour un montant total d’1 Md€. En 2016, la mise en œuvre du pacte de responsabilité et de solidarité s’est poursuivie par l’application de la baisse des cotisations d’allocations familiales jusqu’à 3,5 SMIC, ce qui représente 2,9 Md€ d’allègements supplémentaires en 2016 et 4 Md€ à compter de l’année 2017. L’article 9 de la LFSS 2018 a prévu un nouveau renforcement de ces allègements généraux à compter de 2019, en contrepartie de la suppression du crédit d’impôt compétitivité emploi (CICE). Cette nouvelle baisse de cotisations a pris la forme d’un allégement permanent de cotisations sociales de 6 points pour les rémunérations n’excédant pas 2,5 SMIC et d’un renforcement de l’allègement dégressif portant sur les cotisations patronales de retraite complémentaire et les contributions d’assurance chômage. L’article 8 de la LFSS 2019 modifie son entrée en vigueur : la prise en charge des cotisations de retraite complémentaire est intervenue dès le 1er janvier 2019 et les contributions d’assurance chômage ont été intégrées dans le champ de l’allègement à compter du 1er octobre 2019. Le coût de ce renforcement est estimé à 7,2 Md€ en 2019 et à 10 Md€ en 2020.
 
@@ -1145,7 +1107,6 @@ Les exonérations ciblées sur certains publics, certains territoires ou encore 
 
 <!-- p. 34 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 34 • PLFSS 2021 - Annexe 5 -->
 
 Les exonérations ciblées font l’objet d’une compensation budgétaire, hormis celles dont la non compensation est explicitement prévue par la loi, ou celles créées avant la loi de 1994 fixant le principe de compensation. Le tableau (G) présenté au IV de la présente partie retrace la compensation par crédits budgétaires des dispositifs d’exonération ciblée. Les montants de la compensation par l’État ne peuvent pas directement être rapprochés des coûts des exonérations figurant dans les tableaux présentés ci-après : la compensation est en effet réalisée sur la base des coûts des exonérations « en encaissement », c'est-à-dire correspondant aux montants supplémentaires de cotisations qui auraient été effectivement encaissés entre le 1er janvier et le 31 décembre de l’année en l’absence de mise en œuvre de l’exonération, tandis que les montants enregistrés dans les comptes des régimes et qui sont présentés ci-après correspondent à la valeur des exonérations en droits constatés, qui diffèrent de l’approche budgétaire. Il est à noter que les crédits budgétaires votés en loi de finances initiale ou en loi de finances rectificative peuvent différer des crédits versés aux régimes sur l’exercice considéré. Des opérations telles que les gels, les annulations ou les redéploiements de crédits peuvent intervenir en cours de gestion. En outre, la répartition prévisionnelle des crédits entre les champs ROBSS et hors ROBSS repose sur les dernières prévisions d’exécution et peut donc différer de celle réellement exécutée. Pour l’année 2019, l’État enregistre une dette de 174 M€7 au titre des exonérations sur les régimes de base de sécurité sociale. Cette dette se décompose en une créance de 46,5 M€ sur le régime général et une dette de 220,4 M€ vis-à-vis des autres régimes et notamment du régime des salariés agricoles (139 M€) et de la Caisse nationale d’assurance vieillesse des professions libérales (85 M€). Les créances les plus importantes sont concentrées sur les dispositifs suivants :
 
@@ -1155,7 +1116,6 @@ Les exonérations ciblées font l’objet d’une compensation budgétaire, horm
 
 <!-- p. 35 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 35 -->
 
 ##### Les exonérations ciblées non compensées
 
@@ -1177,7 +1137,6 @@ a) Caractéristiques des exemptions d’assiette Les exemptions se distinguent d
 
 <!-- p. 36 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 36 • PLFSS 2021 - Annexe 5 -->
 
 -Elles ne donnent généralement pas lieu à compensation par le budget de l’État. En effet, l’obligation de compensation ne porte, pour les exemptions d’assiette, que sur celles créées après le 13 août 2004 (cf. infra). La quasi-totalité des dispositifs en cause ayant été, pour la plupart, instaurés avant cette date, l’obligation de compensation ne leur est pas applicable.
 
@@ -1195,7 +1154,6 @@ Près des deux tiers (63 %) du financement de la sécurité sociale restent assu
 
 <!-- p. 37 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 37 -->
 
 Ces évolutions structurelles doivent être prises en compte pour que le financement de la protection sociale reste en phase avec les changements des modes de rémunération : les composantes les plus dynamiques des rémunérations sont également celles qui contribuent le moins au financement de la protection sociale. Parmi les revenus d’activité  versées aux salariés, on peut distinguer en effet :
 
@@ -1213,16 +1171,13 @@ Cette diversification des modes de rémunération a abouti à un développement 
 
 <!-- p. 38 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 38 • PLFSS 2021 - Annexe 5 -->
 
 ##### d) Dynamique globale et coût des exemptions d’assiette
 
 Les dispositifs d’exemption d’assiette se caractérisent par un dynamisme qui se prolonge durablement et bien au-delà de leur phase de montée en charge initiale. Malgré l’ancienneté des principaux dispositifs, ils continuent d’évoluer de façon plus dynamique que l’assiette des cotisations, ce qui peut s’expliquer par leur substitution sur le long terme aux rémunérations ordinaires. En effet, les dispositions législatives instaurant des clauses pour prévenir ce phénomène ne peuvent empêcher que soit privilégié, à l’occasion des hausses de rémunération décidées dans les entreprises, le recours aux dispositifs permettant d’accorder le plus grand avantage net pour le plus faible coût pour les employeurs. Aussi, si ces restrictions légales remplissent leur rôle à court terme (on ne peut diminuer le salaire pour augmenter un avantage exempté), elles sont impuissantes à enrayer un effet dynamique sur longue période (l’octroi d’un bénéfice exempté permet de réduire ou de différer une hausse de salaire). En outre, s’agissant plus spécifiquement de l’épargne salariale, le rapport du comité d’évaluation des niches fiscales et sociales relève que « si plusieurs des objectifs poursuivis par les dispositifs d’épargne salariale sont effectivement atteints (comme les objectifs de flexibilité des rémunérations, de motivation et d’enrichissement des stratégies de ressources humaines), sa faible diffusion dans les PME conduit en fait à une dualisation du marché du travail, tandis que les revenus distribués se substituent aux salaires ».
 
-###### Évolution des principales exemptions d'assiette entre 2000 et 2019 :
-
 <!-- tableau id=p038-t522 pages=38 -->
-Évolution des principales exemptions d'assiette entre 2000 et 2019 :
+- **Titre** : Évolution des principales exemptions d'assiette entre 2000 et 2019 :
 
 |  | Montants › 2000 | Montants › 2005 | Montants › 2008 | Montants › 2009 | des assiettes concernées en M€ au titre de l'exercice › 2010 | des assiettes concernées en M€ au titre de l'exercice › 2011 | des assiettes concernées en M€ au titre de l'exercice › 2012 | des assiettes concernées en M€ au titre de l'exercice › 2013 | des assiettes concernées en M€ au titre de l'exercice › 2014 | des assiettes concernées en M€ au titre de l'exercice › 2015 | des assiettes concernées en M€ au titre de l'exercice › 2016 | des assiettes concernées en M€ au titre de l'exercice › 2017 | des assiettes concernées en M€ au titre de l'exercice › 2018 | des assiettes concernées en M€ au titre de l'exercice › 2019 | Taux d’évolution annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1233,15 +1188,14 @@ Les dispositifs d’exemption d’assiette se caractérisent par un dynamisme qu
 | Titres restaurant | 1 483 | 1 978 | 2 508 | 2 609 | 2 702 | 2 840 | 2 936 | 3 046 | 3 215 | 3 272 | 3 350 | 3 468 | 3 589 | 3 696 | 4,9% |
 | Retraite supplémentaire et prévoyance complémentaire | n.d. | 12 904 | 15 945 | 16 614 | 15 678 | 16 339 | 17 917 | 17 941 | 18 848 | 19 150 | 19 468 | 20 415 | 20 821 | 21 519 | 3,7% |
 | Masse salariale | 354 452 | 418 970 | 474 492 | 467 916 | 476 866 | 494 182 | 504 785 | 510 770 | 518 641 | 527 460 | 539 049 | 558 260 | 577 847 | 595 697 | 2,8% |
-<!-- /tableau -->
 
-Source : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, PQE financement (titres restaurants, retraite et prévoyance complémentaire ; Acoss (masse salariale).
+- **Source** : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, PQE financement (titres restaurants, retraite et prévoyance complémentaire ; Acoss (masse salariale).
+<!-- /tableau -->
 
 [^13]: 13 La cotisation d’assurance maladie a été déplafonnée par étapes successives. Depuis le 1er janvier 1984, elle est entièrement déplafonnée, sauf pour les travailleurs indépendants non agricoles pour lesquels elle a été récemment déplafonnée, par la LFSS pour 2013. Quant au taux actuel de la cotisation, il résulte de la combinaison de diverses augmentations intervenues depuis 1967, puis du transfert de la part salariale de cette cotisation à la CSG, opéré en deux étapes en 1997 et 1998. La cotisation patronale d’allocations familiales a été déplafonnée en deux étapes (1er janvier 1989 et 1er janvier 1990). Les cotisations d’accidents du travail et maladies professionnelles ont été entièrement déplafonnées par la loi du 13 janvier 1989 portant diverses dispositions d’ordre social. En conséquence, depuis 1990, seules sont plafonnées, pour le régime général, les cotisations d’assurance vieillesse (il existe cependant une cotisation vieillesse déplafonnée de 1,8 % à la charge de l’employeur et 0,3 % à la charge du salarié).
 
 <!-- p. 39 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 39 -->
 
 ###### Comparaison de l’évolution de la masse salariale et des sommes versées au titre de l’épargne salariale (base 100 en 1999)
 
@@ -1286,21 +1240,18 @@ Note : les sommes versées au titre de l'exercice de l'année N le sont généra
 | ›› Part du revenu exemptée des cotisations patronales | 7,1% | 7,5% | 7,3% | 7,1% | 7,2% | 6,5% | 6,3% | 6,5% | 6,6% | 7,7% | 7,4% | 6,5% |
 | › Taux global de prélèvement patronal sécurité sociale (portant sur le salaire moyen) | 28,51% | 28,64% | 28,93% | 29,88% | 29,92% | 30,08% | 28,50% | 28,52% | 28,52% | 22,88% | 22,89% | 22,92% |
 
-* Hausse de 0,1 point du taux de cotisation AT-MP au 1er janvier 2011, hausse de 0,1 point de la cotisation vieillesse plafonnée au 1er novembre 2012, hausse de 0,05 point du taux de cotisation AT-MP au 1er janvier 2013, hausse de 0,05 point de la cotisation vieillesse plafonnée, hausse de 0,15 point de la cotisation vieillesse déplafonnée et baisse de 0,15 point de la cotisation famille au 1er janvier 2014, hausse de 0,05 point de la cotisation vieillesse plafonnée et déplafonnée au 1er janvier 2015 et 2016, hausse du taux de cotisation maladie de 0,04 point et  baisse de 0,06 point du taux de cotisation AT-MP au 1er janvier 2016, baisse de 1,8 points de la cotisation famille au 1er avril 2016, hausse de 0,05 point de la cotisation vieillesse déplafonnée au 1er janvier 2017, baisse de 6 points de la cotisation maladie au 1er janvier 2019.
+- **Note** : * Hausse de 0,1 point du taux de cotisation AT-MP au 1er janvier 2011, hausse de 0,1 point de la cotisation vieillesse plafonnée au 1er novembre 2012, hausse de 0,05 point du taux de cotisation AT-MP au 1er janvier 2013, hausse de 0,05 point de la cotisation vieillesse plafonnée, hausse de 0,15 point de la cotisation vieillesse déplafonnée et baisse de 0,15 point de la cotisation famille au 1er janvier 2014, hausse de 0,05 point de la cotisation vieillesse plafonnée et déplafonnée au 1er janvier 2015 et 2016, hausse du taux de cotisation maladie de 0,04 point et baisse de 0,06 point du taux de cotisation AT-MP au 1er janvier 2016, baisse de 1,8 points de la cotisation famille au 1er avril 2016, hausse de 0,05 point de la cotisation vieillesse déplafonnée au 1er janvier 2017, baisse de 6 points de la cotisation maladie au 1er janvier 2019.
 <!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 40 • PLFSS 2021 - Annexe 5 -->
 
 ** Hausse du taux du forfait social de 8% à 20% au 1er août 2012, hors prévoyance qui continue de bénéficier d'un taux dérogatoire de 8%. A compter de 2016, le forfait social à 20% ne concerne pas les entreprises qui concluent pour la première fois un accord de participation ou d'intéressement (taux de 8%) ni les versements versés sur les PERCO investis en titre de PME-ETI (taux de 16%).  A compter de 2019, la loi relative à la croissance et la transformation des entreprises (PACTE) a supprimé le forfait social sur les sommes versées au titre de l'intéressement pour les entreprises de moins de 250 salariés, ainsi que sur l’ensemble des versements d’épargne salariale (intéressement, participation et abondement de l’employeur sur un plan d’épargne salariale) pour les entreprises de moins de 50 salariés.
 
 Sources : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, PQE financement (titres restaurants, retraite et prévoyance complémentaire ; Acoss (masse salariale). Le coût net des exemptions d’assiette dont l’évaluation est possible (soit celles figurant dans le tableau infra) s’est élevé à 7,7 Md€ en 2018. En 2019, ce montant atteindrait 7,3 Md€ soit une baisse de 4,4 %. Cette baisse résulte principalement de l’élargissement des allégements généraux qui réduisent les cotisations qui seraient dues sur les assiettes exemptées. En effet, en l’absence de cette mesure, le coût brut des exemptions augmenterait de 10 % sous l’effet des mesures de la loi PACTE sur le forfait social. En 2020, le coût net des exemptions d’assiette augmenterait de 5 % pour s’établir à 7,7 Md€ (soit un coût brut de 11,2 Md€). Cette hausse serait tirée par la dynamique des dispositifs d’actionnariat salarié et de participation aux résultats de l’entreprise (+14 %) et du PERCO (+29 %), en conséquence des mesures de la loi PACTE sur le forfait social.
 
-###### Coût total des exemptions d’assiette*
-
 <!-- tableau id=p040-t305 pages=40 -->
-Coût total des exemptions d’assiette*
+- **Titre** : Coût total des exemptions d’assiette*
 
 | En milliards d'euros n° de MESURES D'EXEMPTION D'ASSIETTE fiche I. Participation financière et actionnariat salarié | + | Contributions › RDS pé › CSG/C FS C. s | 2019 › Assiette exemptée 22,21 | 2019 › Cotisations équivalentes › Brutes 2,22 | 2019 › Cotisations équivalentes › Nettes 1,24 | 2020 (p) › Assiette exemptée 23,54 | 2020 (p) › Cotisations équivalentes › Brutes 2,32 | 2020 (p) › Cotisations équivalentes › Nettes 1,29 | 2021 (p) › Assiette exemptée 21,65 | 2021 (p) › Cotisations équivalentes › Brutes 2,36 | 2021 (p) › Cotisations équivalentes › Nettes 1,29 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,7 +1283,6 @@ Compte tenu de la nature des prestations servies par la sécurité sociale, il a
 
 <!-- p. 41 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 41 -->
 
 #### 3° Les autres types de dérogations portant sur les revenus d’activité
 
@@ -1344,7 +1294,6 @@ Les règles relatives à l’affiliation, c’est-à-dire au rattachement aux di
 
 <!-- p. 42 -->
 <!-- entete-page: Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 42 • PLFSS 2021 - Annexe 5 -->
 
 ##### b) Les règles particulières d’assiette et de taux
 
@@ -1356,7 +1305,6 @@ Des dispositions particulières qui s’appliquent directement à l’assiette o
 
 <!-- p. 43 -->
 <!-- entete-page: Recensement des dispositifs -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 43 -->
 
 ### III - Recensement des dispositifs
 
@@ -1377,7 +1325,6 @@ Afin de faciliter le suivi du coût des dispositifs inventoriés par la présent
 [^16]: 16 Il n’est pas apparu opportun, comme pour la numérotation des niches fiscales, de donner un numéro correspondant au prélèvement faisant l’objet d’une dérogation : en matière sociale, les exonérations ou exemptions d’assiette présentent la particularité de concerner plusieurs prélèvements à la fois (CSG, cotisations etc.). De même, un numéro permettant d’identifier le type de dérogation (exonération, exemption d’assiette, taux ou assiette dérogatoire) a semblé peu opérationnel, du fait du cumul observé pour certaines populations (cas des porteurs de presse qui bénéficient d’une assiette forfaitaire et d’une exonération de cotisations sociales patronales sur l’assiette assujettie).
 
 <!-- p. 44 -->
-<!-- pied-page: 44 • PLFSS 2021 - Annexe 5 -->
 
 ### IV - Tableaux annexés
 
@@ -1448,12 +1395,9 @@ Tous les tableaux annexés sont présentés hors dispositif exceptionnel d’exo
 
 <!-- p. 45 -->
 <!-- entete-page: Tableaux annexés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 45 -->
-
-##### Coût des allègements généraux et des exonérations ciblées – branche accident du travail et maladies professionnelles (B)
 
 <!-- tableau id=p045-t100 pages=45 -->
-Coût des allègements généraux et des exonérations ciblées – branche accident du travail et maladies professionnelles (B)
+- **Titre** : Coût des allègements généraux et des exonérations ciblées – branche accident du travail et maladies professionnelles (B)
 
 | 2019 2020 (P) 2021 (P) › Codes › 01100 01101 01101 01103 01102 01104 01104 | 2019 2020 (P) 2021 (P) › ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX › Réduction générale des cotisations patronales de sécurité sociale/ AG › Baisse du taux de cotisations d'allocations familiales › Baisse du taux de cotisations d'allocations familiales pour les régimes spéciaux | 2019 2020 (P) 2021 (P) › 48,29 35,68 40,42 › - - - | 2019 2020 (P) 2021 (P) › 48,29 35,68 40,42 › - - - |
 | --- | --- | --- | --- |
@@ -1519,12 +1463,9 @@ Coût des allègements généraux et des exonérations ciblées – branche acci
 
 <!-- p. 46 -->
 <!-- entete-page: Tableaux annexés -->
-<!-- pied-page: 46 • PLFSS 2021 - Annexe 5 -->
-
-##### Coût des allègements généraux et des exonérations ciblées - branche famille (C)
 
 <!-- tableau id=p046-t077 pages=46 -->
-Coût des allègements généraux et des exonérations ciblées - branche famille (C)
+- **Titre** : Coût des allègements généraux et des exonérations ciblées - branche famille (C)
 
 | 2019 2020 (P) 2021 (P) › Codes › 01100 01101 01101 01103 01102 01104 01104 | 2019 2020 (P) 2021 (P) › ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX › Réduction générale des cotisations patronales de sécurité sociale/ AG › Baisse du taux de cotisations d'allocations familiales › Baisse du taux de cotisations d'allocations familiales pour les régimes spéciaux | 2019 2020 (P) 2021 (P) › 12 379,17 10 805,89 12 320,07 › 3 421,61 2 820,02 3 192,41 › 7 728,57 7 133,88 7 611,08 › - - - | 2019 2020 (P) 2021 (P) › 12 379,17 10 805,89 12 320,07 › 3 421,61 2 820,02 3 192,41 › 7 728,57 7 133,88 7 611,08 › - - - |
 | --- | --- | --- | --- |
@@ -1590,12 +1531,9 @@ Coût des allègements généraux et des exonérations ciblées - branche famill
 
 <!-- p. 47 -->
 <!-- entete-page: Tableaux annexés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 47 -->
-
-##### Coût des allègements généraux et des exonérations ciblées – branche vieillesse (D)
 
 <!-- tableau id=p047-t077 pages=47 -->
-Coût des allègements généraux et des exonérations ciblées – branche vieillesse (D)
+- **Titre** : Coût des allègements généraux et des exonérations ciblées – branche vieillesse (D)
 
 | 2019 2020 (P) 2021 (P) › Codes › 01100 01101 01101 01103 01102 01104 01104 | 2019 2020 (P) 2021 (P) › ALLÈGEMENTS GÉNÉRAUX ET MESURES DE MODULATION DES TAUX › Réduction générale des cotisations patronales de sécurité sociale/ AG › Baisse du taux de cotisations d'allocations familiales › Baisse du taux de cotisations d'allocations familiales pour les régimes spéciaux | 2019 2020 (P) 2021 (P) › 10 387,20 8 559,41 9 688,70 › - - - | 2019 2020 (P) 2021 (P) › 10 387,20 8 559,41 9 688,70 › - - - |
 | --- | --- | --- | --- |
@@ -1661,12 +1599,9 @@ Coût des allègements généraux et des exonérations ciblées – branche viei
 
 <!-- p. 48 -->
 <!-- entete-page: Tableaux annexés -->
-<!-- pied-page: 48 • PLFSS 2021 - Annexe 5 -->
-
-##### Coût des allègements généraux et des exonérations ciblées – branche autonomie (E)
 
 <!-- tableau id=p048-t077 pages=48 -->
-Coût des allègements généraux et des exonérations ciblées – branche autonomie (E)
+- **Titre** : Coût des allègements généraux et des exonérations ciblées – branche autonomie (E)
 
 | 2021 (P) | 2021 (P) | 2021 (P) |
 | --- | --- | --- |
@@ -1743,12 +1678,9 @@ Coût des allègements généraux et des exonérations ciblées – branche auto
 
 <!-- p. 49 -->
 <!-- entete-page: Tableaux annexés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 49 -->
-
-##### Coût des allègements généraux et des exonérations ciblées – synthèse par branche (F)
 
 <!-- tableau id=p049-t077 pages=49 -->
-Coût des allègements généraux et des exonérations ciblées – synthèse par branche (F)
+- **Titre** : Coût des allègements généraux et des exonérations ciblées – synthèse par branche (F)
 
 |  | 2019 | 2020 (P) | Évolution 2019 - 2020 | 2021 (P) | Évolution 2020 - 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1761,10 +1693,8 @@ Coût des allègements généraux et des exonérations ciblées – synthèse pa
 
 Champs AG, mesures de modulation des taux et des exonérations ciblées compensées et non compensées
 
-##### Montant de la compensation 2019 – 2021 (G)
-
 <!-- tableau id=p049-t222 pages=49 -->
-Montant de la compensation 2019 – 2021 (G)
+- **Titre** : Montant de la compensation 2019 – 2021 (G)
 
 | Code | Mesures | Versements 2019 | LFI 2020* › ROBSS | LFI 2020* › Hors ROBSS | LFI 2020* › Total | PLF 2021** › ROBSS | PLF 2021** › Hors ROBSS | PLF 2021** › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1805,12 +1735,9 @@ Montant de la compensation 2019 – 2021 (G)
 
 <!-- p. 50 -->
 <!-- entete-page: Tableaux annexés -->
-<!-- pied-page: 50 • PLFSS 2021 - Annexe 5 -->
-
-##### Solde de compensation des exonérations ciblées compensées au 31/12/2019 (H)
 
 <!-- tableau id=p050-t077 pages=50 -->
-Solde de compensation des exonérations ciblées compensées au 31/12/2019 (H)
+- **Titre** : Solde de compensation des exonérations ciblées compensées au 31/12/2019 (H)
 
 | DISPOSITIFS | Situation nette au 31 décembre 2019 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2020 (g)=(e+f) |
 | --- | --- | --- | --- |
@@ -1859,7 +1786,6 @@ Solde de compensation des exonérations ciblées compensées au 31/12/2019 (H)
 # PARTIE 2 : PRÉSENTATION DES EXONÉRATIONS ET EXEMPTIONS PORTANT SUR LES REVENUS D’ACTIVITÉ
 
 <!-- p. 52 -->
-<!-- pied-page: 52 • PLFSS 2021 - Annexe 5 -->
 
 ### 1. Dispositions générales relatives aux modalités de calcul des cotisations
 
@@ -1876,13 +1802,13 @@ Réduire les prélèvements sociaux acquittés par les employeurs sur les salair
 Ce dispositif consiste en une réduction, pour les rémunérations inférieures à 1,6 SMIC, des cotisations et contributions suivantes :
 
 <!-- tableau id=p052-t357 pages=52 -->
-Cotisations et contributions patronales concernées par le dispositif
+- **Titre** : Cotisations et contributions patronales concernées par le dispositif
 
 | AM | Vieill. | Fam. | AT-MP* | CSA | FNAL | VT | CDS | Unedic | Retraites compl. | Taxe apprent. | Form. pro | PEEC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | X | X | X | X | X | X |  |  | X | X |  |  |  |
 
-* Exonération dans la limite de la part mutualisée commune à toutes les entreprises (taux de 0,78 % en 2019) Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Note** : * Exonération dans la limite de la part mutualisée commune à toutes les entreprises (taux de 0,78 % en 2019) Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 <!-- /tableau -->
 
 Cette réduction est dégressive en fonction du niveau du salaire et devient nulle pour une rémunération égale à 1,6 SMIC. Pour les cotisations et contributions acquittées à compter du 1er janvier 2020, la réduction permet d’exonérer au niveau du SMIC 32,05 points de cotisations patronales pour les entreprises soumises à un taux de contribution au FNAL de 0,1 % et 32,45 points pour celles soumises à un taux de contribution au FNAL de 0,5 %. La réduction générale a été étendue en 2019 aux cotisations de retraite complémentaire (au 1er janvier17) et aux contributions d’assurance chômage (au 1er octobre18), renforçant ainsi le niveau d’exonération au niveau du SMIC de 10,06 points. Cette extension du champ de la réduction permettait de compenser la suppression du crédit d’impôt compétitivité-emploi (CICE) pour les rémunérations inférieures à 1,6 SMIC, pour lesquelles une compensation par une baisse de 6 points de la cotisation patronale d’assurance maladie n’était pas possible car cette cotisation était déjà exonérée par le biais de la réduction générale. Le montant de la réduction générale est égal au produit de la rémunération par un coefficient de réduction, dont le montant maximal est égal à la somme des taux des cotisations et contributions incluses dans le champ de la réduction. La formule de calcul du coefficient est la suivante :
@@ -1895,7 +1821,6 @@ La valeur « T », qui correspond au coefficient maximal de réduction, dépend 
 
 <!-- p. 53 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 53 -->
 
 <!-- tableau id=p053-t054 pages=53 -->
 | Période d’emploi | Employeurs soumis à un taux de contribution au FNAL de 0,1 % | Employeurs soumis à un taux de contribution au FNAL de 0,5 % |
@@ -1924,7 +1849,6 @@ Pour un salarié rémunéré à temps plein sur toute l’année dans une entrep
 
 <!-- p. 54 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 54 • PLFSS 2021 - Annexe 5 -->
 
 ##### Conditions d’éligibilité
 
@@ -1942,7 +1866,6 @@ Les réductions proportionnelles des taux des cotisations d’assurance maladie 
 
 <!-- p. 55 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 55 -->
 
 Par ailleurs, des exonérations ciblées peuvent faire bénéficier les entreprises d’exonérations de cotisations patronales dans certaines zones géographiques ou secteurs prioritaires, ainsi que pour certaines catégories de salariés.
 
@@ -1972,7 +1895,6 @@ Allègements dits « Balladur » : la loi du 27 juillet 1993 relative au dévelo
 
 <!-- p. 56 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 56 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p056-t054 pages=56 -->
 | Base légale | Entrée en vigueur | Description du dispositif | Description du dispositif | Taux maximal d'exonération | Seuil de sortie |
@@ -2001,7 +1923,6 @@ Allègements dits « Balladur » : la loi du 27 juillet 1993 relative au dévelo
 
 <!-- p. 57 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 57 -->
 
 Allègements généraux dits « zéro charge URSSAF au niveau du SMIC » (Pacte de responsabilité et de solidarité) : la loi du 8 août 2014 de financement rectificative de la sécurité sociale prévoit une extention du périmètre de la réduction dégressive, qui porte désormais sur la totalité des cotisations et contributions recouvrées par les URSSAF, à l’exception des contributions d’assurance-chômage. Cette même loi met en place une réduction proportionnelle d’1,8 point de la cotisation d’allocations familiales, applicable jusqu’à 1,6 SMIC (seuil porté ultérieurement jusqu’à 3,5 SMIC, cf. dispositif n° 01101 – fiche n°3).
 
@@ -2030,24 +1951,22 @@ Ce dispositif était pleinement efficient selon le rapport du Comité d’évalu
 
 <!-- p. 58 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 58 • PLFSS 2021 - Annexe 5 -->
 
 <!-- champs id=p058-t069 -->
-- **Entrée en vigueur :** 1er juillet 1993, pour le premier dispositif de réductions des cotisations sur les bas salaires. 1er juillet 2005, pour le dispositif actuel, qui fusionne plusieurs dispositifs pré-existants. Dernière modification entrée en vigueur le 1er janvier 2020.
-- **Données chiffrées :**
-- **Effectifs exonérés en 2019 :** 12,49 millions (11,04 millions en 2018, 9,8 millions en 2017 ; nd en 2016 ; 10,92 millions en 2015 ; 10,8 millions en 2014)
-- **Établissements déclarants en 2019 :** 1,87 million (1,82 million en 2018, 1,6 million en 2017 ; 2016 : nd ; 1,8 million en 2015 ; 1,54 million en 2014)
-- **Coût 2019 :** 20 809 M€ pour les régimes obligatoires de base de la sécurité sociale (ROBSS) (23 213 M€ en 2018, 22 343 M€ en 2017 ; 21 848 M€ en 2016 ; 21 184 M€ en 2015 ; 20 883 M€ en 2014), 27 850 M€ pour l’ensemble des administrations de sécurité sociale (ASSO)
-- **Source :** ACOSS, CCMSA, et autres régimes concernés, données comptables
-- **Fiabilité du chiffrage :** très bonne
-- **Compensation :** Mesure en contrepartie de laquelle la sécurité sociale est affectataire de ressources fiscales de l’État, pour solde de tout compte.
-- **Textes :** Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2018-1356 du 28 décembre 2018 relatif à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs. Circulaire DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire interministérielle DSS/5B/2016/71 du 1er janvier 2016 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Instruction interministérielle DSS/5B/5D/2019/141 du 19 juin 2019 portant diffusion d’un « questions-réponses » relatif à la mise en œuvre de la baisse du taux de cotisations d’assurance maladie et du renforcement de la réduction générale des cotisations et contributions sociales à la charge des employeurs.
-- **Évaluation du dispositif :** Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 (fiche NS1) Revues et synthèses d’évaluations : Y. L’Horty, P. Martin et T. Mayer, « Baisses de charges : stop ou encore ? », Les notes du Conseil d’analyse économique, n° 49, janvier 2019 ; « Les exonérations générales de cotisations », Comité de suivi des aides publiques aux entreprises et des engagements, juillet 2017 ; B. Ourliac et C. Nouveau, « Les allègements de cotisations sociales patronales sur les bas salaires en France de 1993 à 2009 », Document d’étude de la DARES, n° 169, 2012. Autres évaluations : - Évaluation des dispositifs « Balladur » et « Juppé » : B. Crépon et R. Desplatz, « Une nouvelle évaluation des effets des allègements de charges sociales sur les bas salaires », Économie et Statistique, n° 348, 2001. - Évaluation du dispositif « Fillon » : M. Bunuel, F. Gilles et Y. L’Horty, « Les effets des allègements de cotisations sociales sur l’emploi et les salaires : une évaluation de la réforme de 2003 », Économie et Statistique, n° 429-430, 2010. - Évaluation sous l’angle de l’effet sur les exportations : C. Malgouyres, « Coût du travail et exportations : analyses sur données d’entreprises », Rapport IPP, n° 20, janvier 2019.
+- **Entrée en vigueur** : 1er juillet 1993, pour le premier dispositif de réductions des cotisations sur les bas salaires. 1er juillet 2005, pour le dispositif actuel, qui fusionne plusieurs dispositifs pré-existants. Dernière modification entrée en vigueur le 1er janvier 2020.
+- **Données chiffrées** :
+- **Effectifs exonérés en 2019** : 12,49 millions (11,04 millions en 2018, 9,8 millions en 2017 ; nd en 2016 ; 10,92 millions en 2015 ; 10,8 millions en 2014)
+- **Établissements déclarants en 2019** : 1,87 million (1,82 million en 2018, 1,6 million en 2017 ; 2016 : nd ; 1,8 million en 2015 ; 1,54 million en 2014)
+- **Coût 2019** : 20 809 M€ pour les régimes obligatoires de base de la sécurité sociale (ROBSS) (23 213 M€ en 2018, 22 343 M€ en 2017 ; 21 848 M€ en 2016 ; 21 184 M€ en 2015 ; 20 883 M€ en 2014), 27 850 M€ pour l’ensemble des administrations de sécurité sociale (ASSO)
+- **Source** : ACOSS, CCMSA, et autres régimes concernés, données comptables
+- **Fiabilité du chiffrage** : très bonne
+- **Compensation** : Mesure en contrepartie de laquelle la sécurité sociale est affectataire de ressources fiscales de l’État, pour solde de tout compte.
+- **Textes** : Articles L. 241-13 et D. 241-7 à D. 241-11 du code de la sécurité sociale. Décret n° 2018-1356 du 28 décembre 2018 relatif à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs. Circulaire DSS/SD5B/2015/99 du 1er janvier 2015 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Circulaire interministérielle DSS/5B/2016/71 du 1er janvier 2016 relative à la mise en œuvre de la réduction générale des cotisations et contributions sociales à la charge des employeurs et de la baisse du taux de cotisations d’allocations familiales. Instruction interministérielle DSS/5B/5D/2019/141 du 19 juin 2019 portant diffusion d’un « questions-réponses » relatif à la mise en œuvre de la baisse du taux de cotisations d’assurance maladie et du renforcement de la réduction générale des cotisations et contributions sociales à la charge des employeurs.
+- **Évaluation du dispositif** : Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 (fiche NS1) Revues et synthèses d’évaluations : Y. L’Horty, P. Martin et T. Mayer, « Baisses de charges : stop ou encore ? », Les notes du Conseil d’analyse économique, n° 49, janvier 2019 ; « Les exonérations générales de cotisations », Comité de suivi des aides publiques aux entreprises et des engagements, juillet 2017 ; B. Ourliac et C. Nouveau, « Les allègements de cotisations sociales patronales sur les bas salaires en France de 1993 à 2009 », Document d’étude de la DARES, n° 169, 2012. Autres évaluations : - Évaluation des dispositifs « Balladur » et « Juppé » : B. Crépon et R. Desplatz, « Une nouvelle évaluation des effets des allègements de charges sociales sur les bas salaires », Économie et Statistique, n° 348, 2001. - Évaluation du dispositif « Fillon » : M. Bunuel, F. Gilles et Y. L’Horty, « Les effets des allègements de cotisations sociales sur l’emploi et les salaires : une évaluation de la réforme de 2003 », Économie et Statistique, n° 429-430, 2010. - Évaluation sous l’angle de l’effet sur les exportations : C. Malgouyres, « Coût du travail et exportations : analyses sur données d’entreprises », Rapport IPP, n° 20, janvier 2019.
 <!-- /champs -->
 
 <!-- p. 59 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 59 -->
 
 #### Fiche n°2. Réduction du taux de cotisations d’assurance maladie pour les salariés dont la rémunération annuelle n’excède pas 2,5 SMIC
 
@@ -2079,7 +1998,6 @@ La réduction générale des cotisations et contributions patronales sur les ré
 
 <!-- p. 60 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 60 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -2099,7 +2017,6 @@ Ce dispositif n’a pas encore fait l’objet d’une évaluation depuis sa cré
 
 <!-- p. 61 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 61 -->
 
 #### Fiche n°3. Réduction du taux de cotisations d’allocations familiales pour les salariés dont la rémunération annuelle n’excède pas 3,5 SMIC
 
@@ -2131,7 +2048,6 @@ La réduction générale des cotisations et contributions patronales sur les ré
 
 <!-- p. 62 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 62 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -2149,7 +2065,6 @@ Ce dispositif récent n’a pas encore fait l’objet d’une évaluation dédi�
 
 <!-- p. 63 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 63 -->
 
 #### Fiche n°4. Réduction du taux de cotisations d’assurance maladie et maternité pour les travailleurs indépendants
 
@@ -2167,7 +2082,6 @@ Pour les artisans et les commerçants, la loi n° 2017-1836 du 30 décembre 2017
 
 <!-- p. 64 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 64 • PLFSS 2021 - Annexe 5 -->
 
 ##### Condition d’éligibilité
 
@@ -2191,7 +2105,6 @@ Ce dispositif récent n’a pas encore fait l’objet d’une évaluation.
 
 <!-- p. 65 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 65 -->
 
 <!-- tableau id=p065-t072 pages=65 -->
 | Entrée en vigueur | 1er janvier 2017 |
@@ -2205,7 +2118,6 @@ Ce dispositif récent n’a pas encore fait l’objet d’une évaluation.
 
 <!-- p. 66 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 66 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°5. Réduction du taux de cotisations d’allocations familiales pour les travailleurs indépendants
 
@@ -2233,7 +2145,6 @@ Le bénéfice de cette réduction ne peut être cumulé avec tout autre disposit
 
 <!-- p. 67 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 67 -->
 
 ##### Historique du dispositif
 
@@ -2246,7 +2157,7 @@ Pour les travailleurs indépendants, l’aide aux créateurs et repreneurs d’e
 ##### Evaluation
 
 <!-- tableau id=p067-t281 pages=67 -->
-Ce dispositif n’a pas encore fait l’objet d’une évaluation.
+- **Titre** : Ce dispositif n’a pas encore fait l’objet d’une évaluation.
 
 | Entrée en vigueur | 1er janvier 2015 |
 | --- | --- |
@@ -2258,7 +2169,6 @@ Ce dispositif n’a pas encore fait l’objet d’une évaluation.
 
 <!-- p. 68 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 68 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°6. Déduction forfaitaire de 1,50 € sur les cotisations patronales relatives aux heures supplémentaires dans les entreprises de moins de 20 salariés
 
@@ -2294,28 +2204,26 @@ Depuis le 1er janvier 2019, les salariés effectuant des heures supplémentaires
 
 <!-- p. 69 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 69 -->
 
 ##### Évaluation
 
 Le dispositif a été jugé peu efficient par le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011, dans sa version antérieure à la loi de finances rectificative pour 2012 (avec un volet salarial et un volet fiscal). Le dispositif n’a pas fait l’objet d’une nouvelle évaluation dans sa nouvelle configuration issue de la loi de finances rectificative pour 2012, ciblée sur les entreprises de moins de 20 salariés.
 
 <!-- champs id=p069-t149 -->
-- **Entrée en vigueur :** Mesure applicable aux rémunérations dues à raison des heures de travail effectuées à compter du 1er octobre 2007
-- **Données chiffrées :**
-- **Effectifs exonérés en 2019 :** 2 155 050 (1 948 829 en 2018, 1 638 635 en 2017 ; nd en 2016 ; 1 994 734 en 2015 ; 2 019 896 en 2014)
-- **Coût 2019 :** 595 M€ (552 M€ en 2018 ; 522 M€ en 2017 ; 497 M€ en 2016 ; 479 M€ en 2015 ; 494 M€ en 2014)
-- **Source :** ACOSS et CCMSA
-- **Fiabilité du chiffrage :** très bonne
-- **Compensation :** Mesure compensée
-- **Mission et programme :** Mission Travail et emploi, programme Accompagnement des mutations économiques et développement de l’emploi (103).
-- **Textes :** Articles L. 241-18, D. 241-24 et D. 241-25 du code de la sécurité sociale. Circulaire DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
-- **Évaluation du dispositif :** Evaluation du dispositif dans sa version antérieure à 2012 : - Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 (fiche NS2) ; - P. Cahuc et S. Carcillo S., « The Detaxation of Overtime Hours: Lessons from the French Experiment », Journal of Labor Economics, vol 32, no 2, 2014
+- **Entrée en vigueur** : Mesure applicable aux rémunérations dues à raison des heures de travail effectuées à compter du 1er octobre 2007
+- **Données chiffrées** :
+- **Effectifs exonérés en 2019** : 2 155 050 (1 948 829 en 2018, 1 638 635 en 2017 ; nd en 2016 ; 1 994 734 en 2015 ; 2 019 896 en 2014)
+- **Coût 2019** : 595 M€ (552 M€ en 2018 ; 522 M€ en 2017 ; 497 M€ en 2016 ; 479 M€ en 2015 ; 494 M€ en 2014)
+- **Source** : ACOSS et CCMSA
+- **Fiabilité du chiffrage** : très bonne
+- **Compensation** : Mesure compensée
+- **Mission et programme** : Mission Travail et emploi, programme Accompagnement des mutations économiques et développement de l’emploi (103).
+- **Textes** : Articles L. 241-18, D. 241-24 et D. 241-25 du code de la sécurité sociale. Circulaire DSS/5B/2007/422 du 27 octobre 2007 portant complément d’information sur la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2007/358 du 1er octobre 2007 relative à la mise en œuvre de l’article 1er de la loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2008/34 du 5 février 2008 portant diffusion d’un “question-réponse” relatif aux modalités techniques d’application de l’article 1er de la loi N°2007-1223 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat. Circulaire DSS/5B/2012/319 du 18 août 2012 relative au régime social applicable aux heures supplémentaires et au taux du forfait social résultant de la loi de finances rectificative pour 2012.
+- **Évaluation du dispositif** : Evaluation du dispositif dans sa version antérieure à 2012 : - Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 (fiche NS2) ; - P. Cahuc et S. Carcillo S., « The Detaxation of Overtime Hours: Lessons from the French Experiment », Journal of Labor Economics, vol 32, no 2, 2014
 <!-- /champs -->
 
 <!-- p. 70 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 70 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°7. Réduction des cotisations salariales sur les rémunérations dues au titre des heures supplémentaires et complémentaires
 
@@ -2330,7 +2238,7 @@ Inciter les salariés à réaliser des heures supplémentaires ou complémentair
 Le montant de la réduction correspond à celui des cotisations salariales d’assurance vieillesse (de base et complémentaire) des rémunérations dues au titre des heures supplémentaires ou complémentaires effectuées, dans la limite du taux de droit commun de 11,31%.
 
 <!-- tableau id=p070-t276 pages=70 -->
-Cotisations et contributions salariales concernées par le dispositif
+- **Titre** : Cotisations et contributions salariales concernées par le dispositif
 
 | Vieillesse | CSG | CRDS | Retraites compl. |
 | --- | --- | --- | --- |
@@ -2359,27 +2267,25 @@ Les salariés réalisant des heures supplémentaires ou complémentaires bénéf
 
 <!-- p. 71 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 71 -->
 
 ##### Évaluation
 
 Le dispositif applicable dans la version antérieure à la loi de finances rectificative pour 2012  été jugé peu efficient par le rapport du Comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011,. Le dispositif récemment créé par la loi de financement de la sécurité sociale pour 2019 et par la loi du 24 décembre 2018 portant mesures d’urgence économiques et sociales n’a pas encore fait l’objet d’une évaluation.
 
 <!-- champs id=p071-t149 -->
-- **Entrée en vigueur :** Mesure initialement applicable aux rémunérations dues à raison des heures de travail effectuées du 1er octobre 2007 au 1er septembre 2012. Mesure nouvellement applicable aux rémunérations dues à raison des heures de travail effectuées à compter du 1er janvier 2019.
-- **Données chiffrées :**
-- **Effectifs exonérés en 2019 :** 5 555 367
-- **Coût 2019 :** 1 715 M€
-- **Source :** ACOSS et CCMSA
-- **Fiabilité du chiffrage :** très bonne
-- **Compensation :** Mesure non compensée
-- **Textes :** Articles L. 241-17, D. 241-21 et 22 du code de la sécurité sociale. Instruction interministérielle n° DSS/5B/2019/71 du 29 mars 2019 portant diffusion d’un « questions-réponses » relatif à la mise en œuvre de la réduction des cotisations salariales sur les heures supplémentaires et complémentaires.
-- **Évaluation du dispositif :** Evaluation du dispositif dans sa version antérieure à 2012 : - Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 ; - P. Cahuc et S. Carcillo S., « The Detaxation of Overtime Hours: Lessons from the French Experiment », Journal of Labor Economics, vol 32, no 2, 2014.
+- **Entrée en vigueur** : Mesure initialement applicable aux rémunérations dues à raison des heures de travail effectuées du 1er octobre 2007 au 1er septembre 2012. Mesure nouvellement applicable aux rémunérations dues à raison des heures de travail effectuées à compter du 1er janvier 2019.
+- **Données chiffrées** :
+- **Effectifs exonérés en 2019** : 5 555 367
+- **Coût 2019** : 1 715 M€
+- **Source** : ACOSS et CCMSA
+- **Fiabilité du chiffrage** : très bonne
+- **Compensation** : Mesure non compensée
+- **Textes** : Articles L. 241-17, D. 241-21 et 22 du code de la sécurité sociale. Instruction interministérielle n° DSS/5B/2019/71 du 29 mars 2019 portant diffusion d’un « questions-réponses » relatif à la mise en œuvre de la réduction des cotisations salariales sur les heures supplémentaires et complémentaires.
+- **Évaluation du dispositif** : Evaluation du dispositif dans sa version antérieure à 2012 : - Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011 ; - P. Cahuc et S. Carcillo S., « The Detaxation of Overtime Hours: Lessons from the French Experiment », Journal of Labor Economics, vol 32, no 2, 2014.
 <!-- /champs -->
 
 <!-- p. 72 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 72 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°8. Réduction représentative de frais professionnels pour l’assujettissement à la CSG et à la CRDS
 
@@ -2394,7 +2300,7 @@ L’abattement au titre des frais professionnels a été institué pour assurer 
 La mesure consiste à appliquer, pour déterminer l’assiette de la CSG et, par renvoi, celle de la CRDS, une réduction de 1,75 % sur les éléments salariaux et les allocations de chômage pour lesquels des frais professionnels sont susceptibles d’être engagés. L’abattement de l’assiette de la CSG et de la CRDS de 1,75 % est calculé sur le montant brut des rémunérations inférieures à quatre fois le plafond annuel de la sécurité sociale.
 
 <!-- tableau id=p072-t334 pages=72 -->
-Cotisations et contributions patronales concernées par le dispositif
+- **Titre** : Cotisations et contributions patronales concernées par le dispositif
 
 | AM | Vieill. | Fam. | AT-MP | CSA | FNAL | VT | CDS | Unedic | Retraites compl. | Taxe apprent. | Taxe salaire | PEEC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2415,12 +2321,9 @@ Cette réduction se cumule avec d’autres mesures d’exonération qui pourraie
 
 <!-- p. 73 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 73 -->
-
-##### Historique du dispositif
 
 <!-- tableau id=p073-t095 pages=73 -->
-Historique du dispositif
+- **Titre** : Historique du dispositif
 
 | Véhicule législatif | Champ d’application | Plafonnement | Taux |
 | --- | --- | --- | --- |
@@ -2435,7 +2338,7 @@ L’abaissement du taux d’abattement est la contrepartie de la prise en charge
 ##### Évaluation
 
 <!-- tableau id=p073-t403 pages=73 -->
-Le dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Le dispositif n’a fait l’objet d’aucune évaluation.
 
 | Entrée en vigueur | 1er janvier 1991 pour le taux à 5 % 17 août 2004 pour le taux à 3 % 1er janvier 2011 pour le plafonnement à 4 PASS 1er janvier 2012 pour la réduction du champ d’application aux éléments de rémunération pour lesquels des frais professionnels sont engagés |
 | --- | --- |
@@ -2447,7 +2350,6 @@ Le dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 74 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 74 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°9. Synthèse des dérogations au principe d’assujettissement à la CSG
 
@@ -2473,7 +2375,6 @@ Dès lors, dans le respect de la jurisprudence du Conseil constitutionnel, toute
 
 <!-- p. 75 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 75 -->
 
 <!-- tableau id=p075-t073 pages=75 -->
 | CSG revenus d’activité › CSG revenus de remplacement Pensions de retraite et d’invalidité › CSG revenus de remplacement Allocations de chômage › CSG revenus du patrimoine et de placement | Assiette › Avec exceptions, 98,25 % du revenu brut dans la limite de 4 fois le plafond SS ; au-delà, 100 % du revenu brut › 100 % du revenu brut › 98,25 % du revenu brut dans la limite de 4 fois le plafond SS ; au-delà, 100 % du revenu brut. Taux dégressif de CSG pour ne pas réduire le montant des allocations en deçà du Smic mensuel. | Taux › 9,2 % dont 6,8 % déductible de l’IR › - 8,3 % dont 5,9 % déductible de l’IR ; - 6,6 % dont 4,2 % déductible de l’IR ; - ou 3,8 % (totalement déductible de l’IR) ; - ou exonération. › - 6,2% dont 3,8% déductible de l’IR - ou 3,8 % (totalement déductible de l’IR) ; - ou exonération › 9,2 % (dont 6,8% déductible de l’IR pour les revenus du capital soumis au barème progressif de l’IR - pas de déduction en principe pour les revenus imposés à un taux proportionnel ou exonérés d’IR) | Affectation 2020 › 5,95 points au risque maladie 0,95 point à la CNAF 0,6 point à la CADES 0,23 point à la CNSA 1,47 point à l'Unédic › Taux normal de 8,3 % : 4,77 points au risque maladie 0,95 point à la CNAF 1,98 point au FSV 0,6 point à la CADES Taux intermédiaire de 6,6 % : 3,07 points au risque maladie 1,98 point au FSV 0,95 point à la CNAF 0,6 point à la CADES Taux réduit de 3,8 % : 3,2 points au risque maladie 0,6 point à la CADES › Taux normal de 6,2% : 4,65 points au risque maladie 0,95 point à la CNAF 0,6 point à la CADES Taux réduit de 3,8 % : 3,20 points au risque maladie 0,60 point à la CADES › 8,60 points au FSV 0,60 point à la CADES |
@@ -2486,10 +2387,9 @@ Dès lors, dans le respect de la jurisprudence du Conseil constitutionnel, toute
 
 <!-- p. 76 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 76 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p076-t111 pages=76 -->
-La loi a prévu des dérogations au principe d’assujettissement.
+- **Titre** : La loi a prévu des dérogations au principe d’assujettissement.
 
 | Sommes exonérées de prélèvements sociaux | Champ de l’exclusion |
 | --- | --- |
@@ -2505,7 +2405,6 @@ La loi a prévu des dérogations au principe d’assujettissement.
 
 <!-- p. 77 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 77 -->
 
 Sont exclues de l’assiette de la CSG les sommes suivantes :
 
@@ -2515,7 +2414,6 @@ Sommes et prestations diverses
 
 <!-- p. 78 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: 78 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p078-t054 pages=78-79 -->
 | Sommes exonérées de prélèvements sociaux | Champ de l’exclusion |
@@ -2541,7 +2439,6 @@ Sommes et prestations diverses
 
 <!-- p. 79 -->
 <!-- entete-page: 1 Dispositions générales relatives aux modalités de calcul des cotisations -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 79 -->
 
 ##### Règle d’assujettissement à la contribution pour le remboursement de la dette sociale
 
@@ -2554,7 +2451,6 @@ L’ordonnance du 24 janvier 1996 relative au remboursement de la dette sociale 
 -Prestations familiales, à l’exception de l’allocation d’éducation de l’enfant handicapé (PAJE, AF, Allocation de logement, Allocation de soutien familial, Allocation de soutien scolaire, Allocation journalière de présence parentale).
 
 <!-- p. 81 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 81 -->
 
 ### 2. Alternance, stages et volontariat
 
@@ -2604,7 +2500,6 @@ Le contrat d’apprentissage est un contrat de travail conclu entre un employeur
 
 <!-- p. 82 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 82 • PLFSS 2021 - Annexe 5 -->
 
 Le bénéfice de la mesure est réservé aux contrats des apprentis de 16 à 29 ans révolus (dérogation possible en deçà de 16 ans et au-dessus de 29 ans sous conditions). Peuvent conclure des contrats d’apprentissage les employeurs du secteur privé (entreprises artisanales, industrielles, commerciales, libérales, agricoles, ou associatives) ainsi que les employeurs du secteur public non-industriel et non-commercial (État, collectivités locales, établissements d’enseignement, établissements hospitaliers, chambres consulaires, ainsi que tous les établissements publics à l’exception des EPIC). Depuis la loi n° 2011-893 du 28 juillet 2011, dans le cadre de l’exercice d’activités saisonnières et à titre dérogatoire, deux employeurs peuvent conclure conjointement un contrat d’apprentissage avec toute personne éligible à ce contrat.
 
@@ -2618,7 +2513,6 @@ Loi n° 71-516 du 16 juillet 1971 : création d’un contrat de travail spécifi
 
 <!-- p. 83 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 83 -->
 
 Loi n° 2013-1279 du 29 décembre 2013 de finances rectificative pour 2013 : fusion de la taxe d’apprentissage et de la contribution au développement de l’apprentissage. Loi n° 2013-1203 du 23 décembre 2013 de financement de la sécurité sociale pour 2014 : modification des modalités de prise en charge par l’État des cotisations et contributions sociales des apprentis qui font l’objet d’une exonération. Loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraite (article 30) : calcul des cotisations d’assurance vieillesse des apprentis sur une assiette réelle, et non plus sur une base forfaitaire. L’absence de compensation par l’État de cette exonération est prévue par la LFSS pour 2014 (art. 16). Loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel : ouverture de l’apprentissage jusqu’à 29 ans révolus (25 ans auparavant, sauf dérogation), fusion de plusieurs dispositifs d’aide en un dispositif d’aide unique et modification de la grille de rémunération :
 
@@ -2651,7 +2545,6 @@ Le dispositif a été jugé relativement efficient par le Comité d’évaluatio
 
 <!-- p. 84 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 84 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p084-t138 pages=84 -->
 |  |  |
@@ -2669,7 +2562,6 @@ Le dispositif a été jugé relativement efficient par le Comité d’évaluatio
 
 <!-- p. 85 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 85 -->
 
 #### Fiche n°11. Stagiaires en milieu professionnel
 
@@ -2691,7 +2583,7 @@ Font l’objet d’une exclusion d’assiette (franchise) toutes les cotisations
 <!-- /tableau -->
 
 <!-- tableau id=p085-t339 pages=85 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -2711,7 +2603,6 @@ Toutes les structures d’accueil de stagiaires sont concernées. Le dispositif 
 
 <!-- p. 86 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 86 • PLFSS 2021 - Annexe 5 -->
 
 -Le déroulement des activités doit se faire exclusivement pendant les périodes de congés scolaires ; - La durée des activités donnant lieu au versement de la gratification doit être limitée à vingt jours pendant la période estivale (du 1er juillet au 30 septembre inclus) ou à dix jours pour les autres périodes de congés scolaires ; - L’âge des bénéficiaires doit être compris entre 14 et 26 ans ; - Les gratifications en espèces ne peuvent excéder 15 euros par jour et par jeune. En outre, elles ne peuvent au global excéder la franchise de cotisations et contributions sociales prévue pour les sommes versées aux stagiaires au cours d’un mois, dans les conditions fixées par l’article L. 136-1-1 du code de la sécurité sociale. Il n’est pas tenu compte des avantages en nature repas fixés dans les conditions prévues par l’arrêté du 10 décembre 2002 ; - La nature du projet pédagogique et le montant des gratifications ainsi que des avantages en nature doivent être mentionnés dans le dossier de demande de subvention ; - Les jeunes concernés par les chantiers éducatifs « VVV » respectant ces conditions n’étant ni salariés ni stagiaires de la formation professionnelle, ils doivent être assurés par les structures dans lesquelles s’insère leur activité, au moyen d’une couverture individuelle contre le risque d’accident. Le non-respect de l’une de ces conditions entraîne une réintégration dans l’assiette des cotisations et contributions sociales dans les conditions de droit commun et sur le fondement des articles L. 242-1 et       L. 311-2 du code de la sécurité sociale. Enfin, ne sont pas concernés les bénéficiaires de la formation à la recherche (articles L. 412-1 et L. 412-2 du code de la recherche) et les « juniors entreprises » (arrêté du 20 juin 1988 portant fixation de l’assiette forfaitaire des cotisations de sécurité sociale dues pour l’emploi rémunéré de certains élèves d’établissement de l’enseignement supérieur, cf. fiche relative aux assiettes forfaitaires).
 
@@ -2739,7 +2630,6 @@ Le rapport du Comité d'évaluation des dépenses fiscales et des niches sociale
 
 <!-- p. 87 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 87 -->
 
 <!-- tableau id=p087-t069 pages=87 -->
 | Entrée en vigueur | 31 juillet 2006 |
@@ -2753,7 +2643,6 @@ Le rapport du Comité d'évaluation des dépenses fiscales et des niches sociale
 
 <!-- p. 88 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 88 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°12. Volontaires dans les armées
 
@@ -2800,7 +2689,6 @@ Le rapport IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 89 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 89 -->
 
 #### Fiche n°13. Sapeurs-pompiers volontaires
 
@@ -2841,7 +2729,6 @@ Les indemnités horaires sont versées aux sapeurs-pompiers volontaires dans le 
 
 <!-- p. 90 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 90 • PLFSS 2021 - Annexe 5 -->
 
 Le régime d’indemnisation des sapeurs-pompiers volontaires (RISP) couvre les risques d’invalidité permanente partielle, totale, ou le décès résultant d’accidents en service commandé. L'État prend en charge la totalité des frais et charges du régime.
 
@@ -2863,7 +2750,6 @@ Ce dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 91 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 91 -->
 
 <!-- tableau id=p091-t054 pages=91 -->
 | Entrée en vigueur | 27 décembre 1975 |
@@ -2878,7 +2764,6 @@ Ce dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 92 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: 92 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°14. Volontaires pour l’insertion
 
@@ -2925,7 +2810,6 @@ Ce dispositif n’a pas encore fait l’objet d’une évaluation.
 
 <!-- p. 93 -->
 <!-- entete-page: 2 Alternance, stages et volontariat -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 93 -->
 
 <!-- tableau id=p093-t054 pages=93 -->
 |  |  |
@@ -2936,7 +2820,6 @@ Ce dispositif n’a pas encore fait l’objet d’une évaluation.
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- pied-page: 94 • PLFSS 2021 - Annexe 5 -->
 
 ### 3. Territoires et publics en difficulté
 
@@ -2953,7 +2836,7 @@ Favoriser le développement de l’emploi et l’activité économique dans les 
 ##### Description de l’avantage social
 
 <!-- tableau id=p094-t293 pages=94 -->
-L’embauche d’un salarié dans un établissement situé en ZRR ouvre droit à une exonération des cotisations patronales de sécurité sociale, hors AT-MP :
+- **Titre** : L’embauche d’un salarié dans un établissement situé en ZRR ouvre droit à une exonération des cotisations patronales de sécurité sociale, hors AT-MP :
 
 | Cotisations et contributions patronales concernées par le dispositif |
 | --- |
@@ -2965,7 +2848,6 @@ L’embauche d’un salarié dans un établissement situé en ZRR ouvre droit à
 
 <!-- p. 95 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 95 -->
 
 ##### Condition d’éligibilité
 
@@ -2989,7 +2871,6 @@ Les entreprises éligibles peuvent bénéficier d’exonérations de cotisations
 
 <!-- p. 96 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 96 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -3010,7 +2891,6 @@ Le dispositif a été jugé inefficace par le Comité d’évaluation des dépen
 
 <!-- p. 97 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 97 -->
 
 #### Fiche n°16. Bassin d’emploi à redynamiser (BER)
 
@@ -3034,7 +2914,7 @@ L’embauche d’un salarié dans un établissement situé au sein d’un BER ou
 <!-- /tableau -->
 
 <!-- tableau id=p097-t331 pages=97 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -3047,7 +2927,6 @@ Assiette de l’exonération : l’exonération s’applique dans la limite du p
 
 <!-- p. 98 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 98 • PLFSS 2021 - Annexe 5 -->
 
 ##### Condition d’éligibilité
 
@@ -3079,7 +2958,6 @@ Loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006 (art.
 
 <!-- p. 99 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 99 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -3104,7 +2982,6 @@ Le dispositif a été jugé peu efficient par le Comité d’évaluation des dé
 
 <!-- p. 100 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 100 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°17. Zones de restructuration de la défense (ZRD)
 
@@ -3133,7 +3010,7 @@ compl.
 X X X
 
 <!-- tableau id=p100-t310 pages=100 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -3146,7 +3023,6 @@ Assiette de l’exonération : l’exonération est totale pour les rémunérati
 
 <!-- p. 101 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 101 -->
 
 ##### Condition d’éligibilité
 
@@ -3176,7 +3052,6 @@ Arrêtés du 1er septembre 2009, du 1er février 2013, du 28 mai 2015, du 8 fév
 
 <!-- p. 102 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 102 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -3201,7 +3076,6 @@ Le rapport de la Cour des Comptes sur les aides de l’État aux territoires con
 
 <!-- p. 103 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 103 -->
 
 #### Fiche n°18. Exonération partielle de cotisation vieillesse de base pour les médecins retraités exerçant en zone de montagne
 
@@ -3252,7 +3126,6 @@ La dispense d’affiliation au régime de prestations complémentaires vieilless
 
 <!-- p. 104 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 104 • PLFSS 2021 - Annexe 5 -->
 
 ###### 3.2. DISPOSITIFS SPÉCIFIQUES À L’OUTRE-MER
 
@@ -3271,13 +3144,13 @@ Soutenir l’emploi dans les territoires d’outre-mer par l’abaissement du co
 Depuis le 1er janvier 2019, l’embauche d’un salarié dans un établissement situé dans l’un des départements de la Guadeloupe, la Guyane, la Martinique et la Réunion ouvre droit à une exonération des cotisations et contributions sociales à la charge de l’employeur dont le champ est aligné sur celui de la réduction générale des cotisations patronales (cf. dispositif n° 01100) :
 
 <!-- tableau id=p104-t360 pages=104 -->
-Cotisations et contributions patronales concernées par le dispositif
+- **Titre** : Cotisations et contributions patronales concernées par le dispositif
 
 | AM | Vieill. | Fam. | AT-MP* | CSA | FNAL | VT | CDS | Unedic | Retraites compl. | Taxe apprent. | Form. pro | PEEC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | X | X | X | X | X | X |  |  | X | X |  |  |  |
 
-* Exonération dans la limite de la part mutualisée commune à toutes les entreprises (taux de 0,69 % en 2020) Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Note** : * Exonération dans la limite de la part mutualisée commune à toutes les entreprises (taux de 0,69 % en 2020) Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 <!-- /tableau -->
 
 <!-- tableau id=p104-t436 pages=104 -->
@@ -3292,7 +3165,6 @@ L’exonération créée par la loi de 2009 et réformée à plusieurs reprises 
 
 <!-- p. 105 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 105 -->
 
 \2. Le dispositif dit de « compétitivité renforcée » : pour les employeurs de moins de 250 salariés et ayant réalisé un chiffre d'affaires annuel inférieur à 50 millions d'euros qui remplissent l’une des conditions suivantes : - Soit relever d’un des secteurs suivants : agriculture, pêche, cultures marines et aquaculture ; industrie ; environnement ; agronutrition ; énergies renouvelables ; restauration ; tourisme ; nautisme ; hôtellerie ; recherche et développement ; nouvelles technologies de l’information et de la communication et centres d’appel ; presse ; - Soit réaliser des opérations sous le bénéfice du régime dit de « perfectionnement actif » ; - Soit pour les employeurs situés en Guyane, avoir une activité principale relevant de l’un des secteurs éligibles à la réduction d’impôt prévue à l’article 199 undecies B du CGI, ou correspondant aux activités de comptabilité, de conseil aux entreprises, d’ingénierie ou d’études techniques ; L’exonération est :
 
@@ -3300,7 +3172,6 @@ L’exonération créée par la loi de 2009 et réformée à plusieurs reprises 
 
 <!-- p. 106 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 106 • PLFSS 2021 - Annexe 5 -->
 
 \3. Le dispositif dit « d’innovation et croissance » : pour les employeurs de moins de 250 salariés et ayant réalisé un chiffre d’affaires annuel inférieur à 50 millions d’euros, au titre des rémunérations dues à leurs salariés principalement occupés à la réalisation de projets innovants dans le domaine des technologies de l’information et de la communication, l’exonération est : - Totale pour les rémunérations inférieures à 1,7 fois le SMIC ; - Égale au montant des cotisations dues pour une rémunération égale à 1,7 fois le SMIC pour les rémunérations comprises entre 1,7 et 2,5 fois le SMIC (plateau d’exonération) ; - Dégressive pour les rémunérations comprises entre 2,5 et 3,5 fois le SMIC, seuil à partir duquel l’exonération devient nulle.
 
@@ -3308,12 +3179,11 @@ L’exonération créée par la loi de 2009 et réformée à plusieurs reprises 
 
 <!-- p. 107 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 107 -->
 
 ###### B. Pour Saint-Barthélemy et Saint-Martin
 
 <!-- tableau id=p107-t129 pages=107 -->
-L’embauche d’un salarié dans un établissement situé dans l’un des départements mentionnés ci-dessus ouvre droit à une exonération des cotisations patronales de sécurité sociale, hors AT-MP :
+- **Titre** : L’embauche d’un salarié dans un établissement situé dans l’un des départements mentionnés ci-dessus ouvre droit à une exonération des cotisations patronales de sécurité sociale, hors AT-MP :
 
 | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3322,7 +3192,7 @@ L’embauche d’un salarié dans un établissement situé dans l’un des dépa
 <!-- /tableau -->
 
 <!-- tableau id=p107-t220 pages=107 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -3335,7 +3205,6 @@ L’exonération prend dans ces territoires la forme de trois dispositifs diffé
 
 <!-- p. 108 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 108 • PLFSS 2021 - Annexe 5 -->
 
 \2. Le dispositif applicable aux employeurs dont l’effectif est inférieur à 11 salariés : pour les employeurs de moins de 11 salariés, l’exonération est : - Totale jusqu’à 1,4 fois le SMIC ; - Égale au montant des cotisations dues pour une rémunération égale à 1,4 fois le SMIC, pour les rémunérations comprises entre 1,4 fois et 2 fois le SMIC (plateau d’exonération) ; - Dégressive entre les rémunérations égales à 2 et 3 fois le SMIC, seuil à partir duquel l’exonération devient nulle.
 
@@ -3343,14 +3212,11 @@ L’exonération prend dans ces territoires la forme de trois dispositifs diffé
 
 <!-- p. 109 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 109 -->
 
 ###### Synthèse des exonérations « LODEOM » pour Saint-Barthélemy et Saint-Martin
 
-###### Tableau de synthèse des exonérations « LODEOM »
-
 <!-- tableau id=p109-t336 pages=109 -->
-Tableau de synthèse des exonérations « LODEOM »
+- **Titre** : Tableau de synthèse des exonérations « LODEOM »
 
 | Guadeloupe, Guyane, Martinique et la Réunion | Guadeloupe, Guyane, Martinique et la Réunion | Guadeloupe, Guyane, Martinique et la Réunion | Saint-Barthélemy et Saint-Martin | Saint-Barthélemy et Saint-Martin | Saint-Barthélemy et Saint-Martin |
 | --- | --- | --- | --- | --- | --- |
@@ -3371,7 +3237,6 @@ Non cumulable avec une autre exonération totale ou partielle de cotisations pat
 
 <!-- p. 110 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 110 • PLFSS 2021 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -3393,7 +3258,6 @@ Le dispositif en faveur des entreprises implantées en outre-mer fait partie d�
 
 <!-- p. 111 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 111 -->
 
 ##### Évaluation
 
@@ -3414,7 +3278,6 @@ Ce dispositif a été jugé peu efficient par le comité d’évaluation des dé
 
 <!-- p. 112 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 112 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°20. Réduction de cotisations pour les entreprises implantées en outre-mer (LOPOM)
 
@@ -3449,7 +3312,6 @@ Il existe 3 formes d’exonération qui s’appliquent sans limite de rémunéra
 
 <!-- p. 113 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 113 -->
 
 Par ailleurs, l’ensemble des cotisations de sécurité sociale sont plafonnées et les taux appliqués diffèrent des taux applicables en métropole. Pour les cotisations d’assurance vieillesse, une convergence vers le droit commun en métropole est mise en place jusqu’en 2026 pour la cotisation vieillesse plafonnée et de 2027 à 2030 pour la cotisation vieillesse déplafonnée :
 
@@ -3469,7 +3331,6 @@ Enfin, les contributions salariales CSG-CRDS, ainsi que la contribution solidari
 
 <!-- p. 114 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 114 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p114-t077 pages=114 -->
 Saint-Pierre-et-Miquelon
@@ -3501,7 +3362,7 @@ Ainsi, en 2020, les taux de cotisations et contributions suivants sont applicabl
 | ›› CEG | 1,29% | 0,86% | 2,15% |
 | TOTAL 2020 (hors industrie du poisson et adm. collect. locales) | 32,95% | 13,17% | 46,12% |
 
-* Taux de 0,1 % applicable pour les entreprises de moins de 50 salariés (plafonnée) et de 0,5 % pour les entreprises de 50 salariés ou plus
+- **Note** : * Taux de 0,1 % applicable pour les entreprises de moins de 50 salariés (plafonnée) et de 0,5 % pour les entreprises de 50 salariés ou plus
 <!-- /tableau -->
 
 ##### Conditions d’éligibilité
@@ -3518,7 +3379,6 @@ Loi n° 94-638 du 25 juillet 1994 tendant à favoriser l'emploi, l'insertion et 
 
 <!-- p. 115 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 115 -->
 
 Loi n° 2003-660 du 21 juillet 2003 de programme pour l’outre-mer : extension du dispositif aux entreprises de transport aérien et maritime ; limitation de l’exonération au niveau du SMIC majoré de 30 %, 40 % ou 50 % selon le secteur d’activité.
 
@@ -3539,7 +3399,7 @@ Le dispositif en faveur des entreprises implantées en outre-mer fait partie d�
 ##### Évaluation
 
 <!-- tableau id=p115-t302 pages=115 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation spécifique par rapport à celle menée pour l’exonération LODEOM (cf. dispositif n° 03205)
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation spécifique par rapport à celle menée pour l’exonération LODEOM (cf. dispositif n° 03205)
 
 |  | Entrée en vigueur en 2003 (loi n°2003-660 du 21 juillet 2003 dite Loi de Programme pour l'Outre-mer) |
 | --- | --- |
@@ -3554,7 +3414,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation spécifique par rappo
 
 <!-- p. 116 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 116 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°21. Réduction générale des cotisations patronales applicable à Mayotte
 
@@ -3586,7 +3445,6 @@ Assiette de l’exonération : l’exonération est totale pour les rémunérati
 
 <!-- p. 117 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 117 -->
 
 En l’absence de CSG-CRDS, est instituée une contribution salariale d’assurance maladie dont le taux converge vers le  droit commun jusqu’en 2036 (voir tableau ci-dessous). Par ailleurs, aucun régime de retraites complémentaires n’a été mis en place à Mayotte.
 
@@ -3605,7 +3463,7 @@ Le crédit d’impôt compétitivité emploi (CICE) au taux de 9 % est maintenu 
 ##### Évaluation
 
 <!-- tableau id=p117-t578 pages=117 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation spécifique.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation spécifique.
 
 | Entrée en vigueur | 1er janvier 2012 |
 | --- | --- |
@@ -3616,10 +3474,9 @@ Ce dispositif n’a pas fait l’objet d’une évaluation spécifique.
 
 <!-- p. 118 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 118 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p118-t068 pages=118 -->
-Taux des cotisations et de la contribution sociale applicables à Mayotte de 2012 à 2037
+- **Titre** : Taux des cotisations et de la contribution sociale applicables à Mayotte de 2012 à 2037
 
 | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Salariale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Patronale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Salariale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Patronale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Salariale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Patronale | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Applicable aux entreprises de 1 à 19 salariés | Contribution Cotisation Cotisation d'assurance d'assurance Cotisation ANNÉE d'assurance maladie-vieillesse d'allocations civile maladie-maternité, maternité, Coefficient de l’allègement obligatoire familiales invalidité et décès invalidité et général « Mayotte » de base décès › Applicable aux entreprises de plus de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3654,7 +3511,6 @@ Taux des cotisations et de la contribution sociale applicables à Mayotte de 201
 
 <!-- p. 119 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 119 -->
 
 #### Fiche n°22. Réductions spécifiques des cotisations des travailleurs indépendants établis outre-mer
 
@@ -3669,7 +3525,7 @@ Encourager la création d’activités et d’emplois dans les départements d�
 - Pour les travailleurs indépendants non agricoles non micro-entrepreneurs
 
 <!-- tableau id=p119-t248 pages=119 -->
-• Pour les travailleurs indépendants non agricoles non micro-entrepreneurs
+- **Titre** : • Pour les travailleurs indépendants non agricoles non micro-entrepreneurs
 
 | Cotisations et contributions des artisans et commerçants concernées par le dispositif | Cotisations et contributions des artisans et commerçants concernées par le dispositif | Cotisations et contributions des artisans et commerçants concernées par le dispositif | Cotisations et contributions des artisans et commerçants concernées par le dispositif | Cotisations et contributions des artisans et commerçants concernées par le dispositif | Cotisations et contributions des artisans et commerçants concernées par le dispositif | Cotisations et contributions des artisans et commerçants concernées par le dispositif | Cotisations et contributions des artisans et commerçants concernées par le dispositif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3680,7 +3536,7 @@ Encourager la création d’activités et d’emplois dans les départements d�
 <!-- /tableau -->
 
 <!-- tableau id=p119-t379 pages=119 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions des professions libérales concernées par le dispositif | Cotisations et contributions des professions libérales concernées par le dispositif | Cotisations et contributions des professions libérales concernées par le dispositif | Cotisations et contributions des professions libérales concernées par le dispositif | Cotisations et contributions des professions libérales concernées par le dispositif | Cotisations et contributions des professions libérales concernées par le dispositif | Cotisations et contributions des professions libérales concernées par le dispositif | Cotisations et contributions des professions libérales concernées par le dispositif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3702,7 +3558,6 @@ En troisième année d’activité, les cotisations d’assurance maladie, d’a
 
 <!-- p. 120 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 120 • PLFSS 2021 - Annexe 5 -->
 
 -il correspond à 75 % du revenu, dans la limite du PASS, pour les travailleurs indépendants dont le revenu d’activité est inférieur à 150 % du PASS ( 61 704 €) ;
 
@@ -3724,10 +3579,8 @@ Les travailleurs indépendants sont exonérés de cotisation d’assurance malad
 
 Le taux unique est réduit de deux tiers pour les micro-entrepreneurs les 7 premiers trimestres civils d’activité, soit 4,3 % pour les activités vente des commerçants et 7,4 %, pour les prestataires de service commerçants et artisans et pour les personnes exerçant une activité libérale relevant de la CIPAV. Pour le reste de la troisième année d’activité, le taux unique est réduit de la moitié, soit un taux de 6,4 % pour les activités de vente des commerçants et de 11 % pour les activités de service des commerçants, pour les artisans et pour les professions libérales. À partir de la quatrième année, le taux unique de cotisations et contributions de sécurité sociale est réduit d’un tiers pour les activités de vente des commerçants (soit un taux unique fixé à 8,6 % en 2020) et pour les prestataires de service commerçants, les artisans et pour les professions libérales (soit un taux unique fixé à 14,7 % en 2020).
 
-###### Tableau récapitulatif
-
 <!-- tableau id=p120-t492 pages=120 -->
-Tableau récapitulatif
+- **Titre** : Tableau récapitulatif
 
 | Régime d’exonération | 24 premiers mois (7 trimestres civils pour les micro-entrepreneurs) | Fin de la 3e année civile | Au-delà |
 | --- | --- | --- | --- |
@@ -3735,12 +3588,11 @@ Tableau récapitulatif
 | › Micro-fiscaux micro-sociaux – (hors PL) | 5/6 du taux global exonéré* | 1/2 du taux global exonéré | 1/3 du taux global exonéré |
 | ›› Micro-fiscaux micro-sociaux – (PL) | 2/3 du taux global exonéré* | 1/2 du taux global exonéré | 1/3 du taux global exonéré |
 
-* Chez les PL, restent dues les cotisations VB, RCO et ID au titre de la première année.
+- **Note** : * Chez les PL, restent dues les cotisations VB, RCO et ID au titre de la première année.
 <!-- /tableau -->
 
 <!-- p. 121 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 121 -->
 
 ###### Pour les exploitants agricoles
 
@@ -3770,10 +3622,9 @@ Ce dispositif a été jugé inefficace par le Comité d’évaluation des dépen
 
 <!-- p. 122 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 122 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p122-t094 pages=122 -->
-Ces recommandations ont conduit au plafonnement des exonérations dans la loi de financement de la sécurité sociale pour 2017.
+- **Titre** : Ces recommandations ont conduit au plafonnement des exonérations dans la loi de financement de la sécurité sociale pour 2017.
 
 |  |  |
 | --- | --- |
@@ -3787,7 +3638,6 @@ Ces recommandations ont conduit au plafonnement des exonérations dans la loi de
 
 <!-- p. 123 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 123 -->
 
 #### Fiche n°23. Réductions spécifiques des cotisations des travailleurs indépendants à Mayotte
 
@@ -3797,10 +3647,8 @@ Numéro du dispositif : 03221 Réf. annexe 2020 : fiche n° 23
 
 Encourager la création d’activités et d’emplois à Mayotte au moyen de dispositifs de réductions des cotisations en faveur des travailleurs indépendants.
 
-##### Description de l’avantage social
-
 <!-- tableau id=p123-t265 pages=123 -->
-Description de l’avantage social
+- **Titre** : Description de l’avantage social
 
 | Cotisations et contributions des travailleurs indépendants à Mayotte concernées par le dispositif | Cotisations et contributions des travailleurs indépendants à Mayotte concernées par le dispositif | Cotisations et contributions des travailleurs indépendants à Mayotte concernées par le dispositif | Cotisations et contributions des travailleurs indépendants à Mayotte concernées par le dispositif | Cotisations et contributions des travailleurs indépendants à Mayotte concernées par le dispositif |
 | --- | --- | --- | --- | --- |
@@ -3829,12 +3677,11 @@ Le dispositif a été introduit par l’ordonnance n° 2011-1923 du 22 décembre
 
 <!-- p. 124 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 124 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
 <!-- tableau id=p124-t155 pages=124 -->
-Aucun autre dispositif ne concerne les cotisations et contributions sociales des travailleurs indépendants à Mayotte.
+- **Titre** : Aucun autre dispositif ne concerne les cotisations et contributions sociales des travailleurs indépendants à Mayotte.
 
 |  |  |
 | --- | --- |
@@ -3847,10 +3694,9 @@ Aucun autre dispositif ne concerne les cotisations et contributions sociales des
 
 <!-- p. 125 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 125 -->
 
 <!-- tableau id=p125-t091 pages=125 -->
-Tableau des cotisations et contributions applicables à Mayotte 2019-2037 (travailleur indépendant au réel)
+- **Titre** : Tableau des cotisations et contributions applicables à Mayotte 2019-2037 (travailleur indépendant au réel)
 
 |  | Cotisation au régime d'assurance vieillesse obligatoire de base | Cotisation d'assurance maladie-maternité | Cotisation de prestations familiales (Pour la part des revenus sous le plafond prévu au I. de l'article 28-1 de l'ordonnance du 20 décembre 1996) | Contribution d'assurance maladie-maternité, invalidité et décès |
 | --- | --- | --- | --- | --- |
@@ -3876,10 +3722,9 @@ Tableau des cotisations et contributions applicables à Mayotte 2019-2037 (trava
 
 <!-- p. 126 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 126 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p126-t114 pages=126 -->
-Taux de cotisations applicables aux travailleurs indépendants micro social.
+- **Titre** : Taux de cotisations applicables aux travailleurs indépendants micro social.
 
 | Année | Micro social pour les travailleurs appartenant à la première catégorie mentionnée au 1 de l'article 50-0 du code général des impôts (commerçants) | Micro social pour les travailleurs appartenant à la deuxième catégorie mentionnée au 1 de l'article 50-0 du code général des impôts - (artisans) | Micro social pour les travailleurs appartenant à la catégorie mentionnée à l'article 102 ter du code général des impôts - (professions libérales) | Micro social pour les travailleurs appartenant à la catégorie mentionnée à l'article 102 ter du code général des impôts et au 11° de l'article R. 641-1 du code de la sécurité sociale |
 | --- | --- | --- | --- | --- |
@@ -3904,7 +3749,6 @@ Taux de cotisations applicables aux travailleurs indépendants micro social.
 
 <!-- p. 127 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 127 -->
 
 #### Fiche n°24. Déduction forfaitaire pour les particuliers employeurs en outre-mer
 
@@ -3917,7 +3761,7 @@ Inciter à la régularisation du travail non déclaré et diminuer le coût des 
 ##### Description de l’avantage social
 
 <!-- tableau id=p127-t242 pages=127 -->
-Depuis le 1er janvier 2014, une déduction forfaitaire spécifique de 3,70 € par heure de travail effectué s’impute sur les cotisations et contributions sociales d'origine légale et conventionnelle :
+- **Titre** : Depuis le 1er janvier 2014, une déduction forfaitaire spécifique de 3,70 € par heure de travail effectué s’impute sur les cotisations et contributions sociales d'origine légale et conventionnelle :
 
 | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3926,7 +3770,7 @@ Depuis le 1er janvier 2014, une déduction forfaitaire spécifique de 3,70 € p
 <!-- /tableau -->
 
 <!-- tableau id=p127-t329 pages=127 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -3953,7 +3797,6 @@ En métropole, les particuliers employeurs disposent d’une déduction forfaita
 
 <!-- p. 128 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 128 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -3970,7 +3813,6 @@ Dans un rapport public de juillet 2014, la Cour des comptes estimait de manière
 
 <!-- p. 129 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 129 -->
 
 ###### 3.3. DISPOSITIFS CIBLANT DES PUBLICS VULNÉRABLES
 
@@ -3998,7 +3840,6 @@ Ces embauches ouvrent droit également à une exonération de la taxe sur les sa
 
 <!-- p. 130 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 130 • PLFSS 2021 - Annexe 5 -->
 
 ##### Condition d’éligibilité au contrat et à l’exonération
 
@@ -4008,7 +3849,6 @@ Créé par la loi n° 2008-1249 du 1er décembre 2008 qui en a prévu l'entrée 
 
 <!-- p. 131 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 131 -->
 
 Forme du contrat : le CAE peut prendre la forme soit d’un CDI soit d’un CDD à temps partiel ou à temps complet, d’une durée de six mois minimum (durée minimale ramenée à trois mois pour les personnes bénéficiant d’un aménagement de peine) dans la limite de vingt-quatre mois renouvellement compris. Pour les salariés de plus de 50 ans bénéficiaires de minima sociaux et les travailleurs handicapés, le CUI-CAE peut être renouvelé jusqu’à 5 ans. La durée minimum de travail de vingt heures hebdomadaires (sauf exception justifiée par les difficultés d’insertion de la personne embauchée) peut varier sur tout ou partie de la période couverte par le contrat sans être supérieure à la durée légale hebdomadaire.
 
@@ -4030,7 +3870,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions so
 
 <!-- p. 132 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 132 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p132-t054 pages=132 -->
 |  |  |
@@ -4045,7 +3884,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions so
 
 <!-- p. 133 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 133 -->
 
 #### Fiche n°26. Structures de réinsertion socio-professionnelle
 
@@ -4062,7 +3900,7 @@ Les structures de réinsertion professionnelle bénéficient de deux dispositifs
 -Les cotisations de sécurité sociale salariales et patronales (à l’exception des cotisations AT-MP) s’appliquent sur une assiette forfaitaire égale à 0,4 SMIC mensuel (soit 615,76 € en  2020) si la rétribution ou la rémunération versée est inférieure ou égale à ce seuil. Si la rémunération excède ce seuil, les cotisations sont appliquées sur l’assiette réelle.
 
 <!-- tableau id=p133-t295 pages=133 -->
--Une exonération de cotisations patronales de sécurité sociale, à l’exception des cotisations AT-MP) :
+- **Titre** : -Une exonération de cotisations patronales de sécurité sociale, à l’exception des cotisations AT-MP) :
 
 | Cotisations et contributions patronales concernées par le dispositif |
 | --- |
@@ -4085,7 +3923,6 @@ Ce dispositif n’est pas cumulable avec la réduction générale.
 
 <!-- p. 134 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 134 • PLFSS 2021 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -4098,7 +3935,7 @@ Un objectif d’insertion professionnelle des titulaires de minima sociaux ou de
 ##### Évaluation
 
 <!-- tableau id=p134-t232 pages=134 -->
-Ce dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Ce dispositif n’a fait l’objet d’aucune évaluation.
 
 |  |  |
 | --- | --- |
@@ -4113,7 +3950,6 @@ Ce dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 135 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 135 -->
 
 #### Fiche n°27. Ateliers et chantiers d’insertion
 
@@ -4158,7 +3994,6 @@ Les ateliers et chantiers d’insertion (ACI) éligibles au dispositif sont des 
 
 <!-- p. 136 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 136 • PLFSS 2021 - Annexe 5 -->
 
 À compter du 1er janvier 2020, le montant socle de l’aide est fixé à 20 441 euros, dont 1 034 euros au titre des missions d’accompagnement socioprofessionnel et d’encadrement technique. Le montant de l’aide est réduit à due proportion de l’occupation du poste de travail (arrêté du 7 février 2020).
 
@@ -4172,7 +4007,6 @@ Expérimentée dès la fin des années 1970 et reconnue par la loi du 29 juillet
 
 <!-- p. 137 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 137 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -4195,7 +4029,6 @@ Le rapport IGAS-IGF de janvier 2013 sur le financement de l’insertion par l’
 
 <!-- p. 138 -->
 <!-- entete-page: 3 Territoires et publics en difficulté -->
-<!-- pied-page: 138 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°28. Dispense de cotisations minimales en faveur des travailleurs indépendants titulaires de minima sociaux ou exerçant des activités saisonnières
 
@@ -4233,7 +4066,7 @@ Le dispositif en faveur des titulaires du RSA et de la prime d’activité a ét
 ##### Recensement des autres dispositifs concourant au même objectif
 
 <!-- tableau id=p138-t646 pages=138 -->
-Sans objet.
+- **Titre** : Sans objet.
 
 | Entrée en vigueur | 2017 |
 | --- | --- |
@@ -4244,7 +4077,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 139 -->
 
 ### 4. Entreprenariat et innovation
 
@@ -4275,7 +4107,7 @@ compl.
 X X X
 
 <!-- tableau id=p139-t461 pages=139 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -4292,7 +4124,6 @@ Niveau de l’exonération : l'exonération des cotisations patronales de sécur
 
 <!-- p. 140 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: 140 • PLFSS 2021 - Annexe 5 -->
 
 ##### Condition d’éligibilité
 
@@ -4302,7 +4133,6 @@ Ouvrent droit à l’exonération les salaires versés aux salariés chercheurs,
 
 <!-- p. 141 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 141 -->
 
 ##### Règles de cumul
 
@@ -4326,7 +4156,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 142 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: 142 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p142-t101 pages=142 -->
 | Entrée en vigueur | 1er janvier 2004 pour les JEI 1er janvier 2008 pour les JEU |
@@ -4342,7 +4171,6 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 143 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 143 -->
 
 #### Fiche n°30. Aide à la création et à la reprise d’entreprise (ACRE)
 
@@ -4369,12 +4197,9 @@ Jusqu’au 31 mars 2020, si l’entrepreneur relève du dispositif micro-social,
 
 <!-- p. 144 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: 144 • PLFSS 2021 - Annexe 5 -->
-
-###### Tableau récapitulatif
 
 <!-- tableau id=p144-t083 pages=144 -->
-Tableau récapitulatif
+- **Titre** : Tableau récapitulatif
 
 | Taux d’exonération | 12 premiers mois (4 trimestres civils pour les micro entrepreneurs) |
 | --- | --- |
@@ -4382,7 +4207,7 @@ Tableau récapitulatif
 | › Micro-fiscaux non micro-sociaux | Toutes cotisations exonérées sauf cotisation de vieillesse complémentaire (CSG-CRDS restent dues) |
 | › Micro-fiscaux micro-sociaux | 50% du taux global exonéré * |
 
-* 50 % d’exonération du taux unique micro-social correspond au paiement de 50% du taux, soit l’équivalent du paiement de la cotisation de retraite complémentaire et de la CSG-CRDS.
+- **Note** : * 50 % d’exonération du taux unique micro-social correspond au paiement de 50% du taux, soit l’équivalent du paiement de la cotisation de retraite complémentaire et de la CSG-CRDS.
 <!-- /tableau -->
 
 ##### Condition d’éligibilité
@@ -4397,7 +4222,6 @@ Depuis le 1er janvier 2019, cette exonération est cumulable avec la réduction 
 
 <!-- p. 145 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 145 -->
 
 ##### Historique du dispositif
 
@@ -4409,7 +4233,6 @@ Concernant l’ACCRE, le créateur ou repreneur peut bénéficier du maintien, p
 
 <!-- p. 146 -->
 <!-- entete-page: 4 Entreprenariat et innovation -->
-<!-- pied-page: 146 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -4429,7 +4252,6 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 147 -->
 
 ### 5. Services à la personne
 
@@ -4469,7 +4291,6 @@ Le crédit d’impôt sur le revenu de 50 % des dépenses supportées dans l’a
 
 <!-- p. 148 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 148 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -4488,7 +4309,6 @@ Dans un rapport public de juillet 2014 (le développement des services à la per
 
 <!-- p. 149 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 149 -->
 
 #### Fiche n°32. Aide à domicile employée par un particulier fragile (emploi direct ou mandataire)
 
@@ -4517,7 +4337,7 @@ compl.
 X X X
 
 <!-- tableau id=p149-t349 pages=149 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -4530,7 +4350,6 @@ Assiette de l’exonération : l’exonération est applicable sans plafond de r
 
 <!-- p. 150 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 150 • PLFSS 2021 - Annexe 5 -->
 
 ##### Conditions d’éligibilité
 
@@ -4556,7 +4375,6 @@ La loi n° 48-1522 du 29 septembre 1948 (article 8), mise en œuvre par le décr
 
 <!-- p. 151 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 151 -->
 
 Comme pour la plupart des autres dispositifs ciblés d’exonération, la loi de financement de la sécurité sociale pour 2008 (article 22) a exclu du champ de l’exonération les cotisations accidents du travail et maladies professionnelles. La loi de financement de la sécurité sociale pour 2013 a supprimé la possibilité pour le particulier employeur de cotiser sur une assiette forfaitaire égale au SMIC. Cette assiette bénéficiait également aux particuliers employeurs fragiles qui pouvaient la cumuler avec l’exonération totale de cotisations patronales.
 
@@ -4572,7 +4390,6 @@ Ce dispositif a été jugé peu efficient par le comité d’évaluation des dé
 
 <!-- p. 152 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 152 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p152-t054 pages=152 -->
 |  |  |
@@ -4587,7 +4404,6 @@ Ce dispositif a été jugé peu efficient par le comité d’évaluation des dé
 
 <!-- p. 153 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 153 -->
 
 #### Fiche n°33. Aide à domicile employée par une association ou une entreprise auprès d’une personne fragile (prestataire)
 
@@ -4623,7 +4439,6 @@ Assiette de l’exonération : l’exonération est totale pour les rémunérati
 
 <!-- p. 154 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 154 • PLFSS 2021 - Annexe 5 -->
 
 2) Pour les employeurs de droit public : L’embauche d’une aide à domicile, intervenant auprès d’une personne âgée en situation de dépendance ou de handicap, par un organisme prestataire de droit public donne lieu à une exonération des cotisations patronales de sécurité sociale, à l’exclusion des cotisations AT-MP :
 
@@ -4647,7 +4462,6 @@ Les employeurs doivent être des personnes morales de droit public ou de droit p
 
 <!-- p. 155 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 155 -->
 
 - Les parents d’un enfant handicapé ouvrant droit au complément de l’allocation d’éducation de l’enfant handicapé ;
 
@@ -4673,7 +4487,6 @@ La loi du 27 janvier 1993 portant diverses mesures d’ordre social a créé une
 
 <!-- p. 156 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 156 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -4685,7 +4498,6 @@ Ce dispositif a été jugé peu efficient par le comité d’évaluation des dé
 
 <!-- p. 157 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 157 -->
 
 <!-- tableau id=p157-t054 pages=157 -->
 | Entrée en vigueur | 1er janvier 1999 |
@@ -4700,7 +4512,6 @@ Ce dispositif a été jugé peu efficient par le comité d’évaluation des dé
 
 <!-- p. 158 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 158 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°34. Accueillants familiaux
 
@@ -4713,7 +4524,7 @@ Développer l’emploi dans le secteur des services à la personne et le maintie
 ##### Description de l’avantage social
 
 <!-- tableau id=p158-t255 pages=158 -->
-Les rémunérations dues, pour l’accueil de personnes âgées dépendantes ou de personnes handicapées sont exonérées des cotisations patronales de sécurité sociale, à l’exclusion des cotisations AT-MP :
+- **Titre** : Les rémunérations dues, pour l’accueil de personnes âgées dépendantes ou de personnes handicapées sont exonérées des cotisations patronales de sécurité sociale, à l’exclusion des cotisations AT-MP :
 
 | Cotisations et contributions patronales concernées par le dispositif |
 | --- |
@@ -4726,7 +4537,6 @@ Assiette de l’exonération : l’exonération est applicable sans plafond de r
 
 <!-- p. 159 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 159 -->
 
 Par ailleurs, les accueillants familiaux ne sont pas adhérents au régime d’assurance chômage, les cotisations d’assurance chômage ne sont donc pas dues.
 
@@ -4750,7 +4560,6 @@ L’objectif de faciliter, pour les personnes âgées et les personnes dépendan
 
 <!-- p. 160 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 160 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -4767,7 +4576,6 @@ Ce dispositif a été jugé peu efficient selon le comité d’évaluation des d
 
 <!-- p. 161 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 161 -->
 
 #### Fiche n°35. Personnes employées au pair et stagiaires aides-familiaux étrangers
 
@@ -4809,7 +4617,6 @@ Accord européen sur le placement au pair adopté par le Conseil de l'Europe le 
 
 <!-- p. 162 -->
 <!-- entete-page: 5 Services à la personne -->
-<!-- pied-page: 162 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -4818,7 +4625,7 @@ L'emploi d'un salarié au pair relevant de la convention collective du particuli
 ##### Évaluation
 
 <!-- tableau id=p162-t160 pages=162 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 | Données chiffrées | Non disponibles |
 | --- | --- |
@@ -4826,7 +4633,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 163 -->
 
 ### 6. Secteur agricole
 
@@ -4845,13 +4651,13 @@ Réduire le travail non déclaré des salariés occasionnels pour les employeurs
 L’embauche d’un salarié occasionnel ouvre droit à une exonération des cotisations et contributions sociales à la charge de l’employeur, dont le champ est aligné sur celui de la réduction générale (cf. dispositif n° 0100) :
 
 <!-- tableau id=p163-t345 pages=163 -->
-Cotisations et contributions patronales concernées par le dispositif
+- **Titre** : Cotisations et contributions patronales concernées par le dispositif
 
 | AM | Vieill. | Fam. | AT-MP* | CSA | FNAL | VT | CDS | Unedic | Retraites compl. | Taxe apprent. | Form. pro | PEEC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | X | X | X | X | X | X |  |  | X | X |  |  |  |
 
-* Exonération dans la limite de la part mutualisée commune à toutes les entreprises (taux de 0,69 % en 2020) Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Note** : * Exonération dans la limite de la part mutualisée commune à toutes les entreprises (taux de 0,69 % en 2020) Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 <!-- /tableau -->
 
 Pour l’application de ce dispositif, les cotisations à la charge de l'employeur dues au titre des régimes de retraite complémentaire légalement obligatoires prises en compte dans le calcul de la réduction générale sont remplacées par les cotisations dues aux institutions de retraite complémentaire auxquelles sont affiliés les salariés agricoles et mentionnées à l'article L. 727-2 du code rural et de la pêche maritime.
@@ -4860,7 +4666,6 @@ Assiette de l’exonération : l’exonération est totale pour les rémunérati
 
 <!-- p. 164 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: 164 • PLFSS 2021 - Annexe 5 -->
 
 ##### Condition d’éligibilité
 
@@ -4876,7 +4681,6 @@ En 1995, le dispositif « TO-DE » est passé d’un mécanisme de cotisations f
 
 <!-- p. 165 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 165 -->
 
 L’article 93 de loi n° 2012-1509 du 29 novembre 2012 de finances pour 2013 a supprimé l'exonération de cotisation AT-MP tout en ciblant davantage la mesure sur les bas salaires en accordant une exonération totale pour les rémunérations inférieures ou égales à 1,25 SMIC, puis dégressive jusqu'à 1,5 SMIC. Cette mesure permet d'une part de responsabiliser les employeurs face aux risques professionnels ainsi que de concentrer l'aide sur les bas salaires qui représentent près de 90% des contrats TO-DE constatés en 2011 par la CCMSA. L’article 84 de la loi de finances pour 2015 a exclu les travaux forestiers du dispositif. Dans le cadre d’une sortie progressive du dispositif spécifique d’exonération au profit des allègements généraux, l’article 8 de la loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019 a aligné le champ des cotisations et contributions exonérées sur celui de la réduction générale, en tenant compte des cotisations dues au titre des institutions de retraite complémentaire auxquelles sont affiliées les salariés agricoles. Le seuil d’exonération totale et le point de sortie passent respectivement de 1,25 SMIC à 1,2 SMIC et 1,5 SMIC à 1,6 SMIC pour les années 2019 et 2020. En 2021, le dispositif spécifique d’exonération sera supprimé.
 
@@ -4903,7 +4707,6 @@ Le dispositif a été jugé peu efficient dans sa version antérieure à la loi 
 
 <!-- p. 166 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: 166 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°37. Exonération en faveur des jeunes chefs d’exploitation ou d’entreprise agricole
 
@@ -4916,7 +4719,7 @@ Favoriser l’installation de jeunes agriculteurs.
 ##### Description de l’avantage social
 
 <!-- tableau id=p166-t236 pages=166 -->
-Ce dispositif est une exonération partielle et dégressive des cotisations sociales en faveur des jeunes chefs d’exploitation ou d’entreprise agricole nouvellement établis.
+- **Titre** : Ce dispositif est une exonération partielle et dégressive des cotisations sociales en faveur des jeunes chefs d’exploitation ou d’entreprise agricole nouvellement établis.
 
 | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif | Cotisations et contributions concernées par le dispositif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4948,7 +4751,6 @@ Ce dispositif a été initié par le décret n° 85-570 du 4 juin 1985 et s’ap
 
 <!-- p. 167 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 167 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -4966,7 +4768,6 @@ D’autres mesures fiscales ou aides non fiscales existent en faveur des jeunes 
 
 <!-- p. 168 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: 168 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°38. Exploitants agricoles (1) : déduction du revenu implicite du capital foncier de l’assiette sociale
 
@@ -5006,7 +4807,6 @@ Ce dispositif a fait l’objet d’une évaluation par le Conseil des prélèvem
 
 <!-- p. 169 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 169 -->
 
 <!-- tableau id=p169-t118 pages=169 -->
 | Entrée en vigueur | 1995 |
@@ -5020,7 +4820,6 @@ Ce dispositif a fait l’objet d’une évaluation par le Conseil des prélèvem
 
 <!-- p. 170 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: 170 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°39. Exploitants agricoles (2) : déduction pour épargne de précaution
 
@@ -5056,7 +4855,6 @@ L’ancien dispositif des déductions pour investissement (DPI) et pour aléas (
 
 <!-- p. 171 -->
 <!-- entete-page: 6 Secteur agricole -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 171 -->
 
 <!-- tableau id=p171-t054 pages=171 -->
 | Entrée en vigueur | 1995 pour la DPI ; 2002 pour la DPA ; 2018 pour la DEP |
@@ -5068,7 +4866,6 @@ L’ancien dispositif des déductions pour investissement (DPI) et pour aléas (
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- pied-page: 172 • PLFSS 2021 - Annexe 5 -->
 
 ### 7. Secteur culturel, sportif et autres
 
@@ -5089,7 +4886,7 @@ Le dispositif dérogatoire comporte trois étages : Étage 1 :
 Étage 2 : une exonération de cotisations sociales patronales est appliquée aux cotisations calculées sur l’assiette forfaitaire définie conformément aux dispositions ci-dessus dans la limite du montant des cotisations d’assurances sociales qui seraient dues pour une rémunération égale au Smic calculé pour un mois (soit une exonération maximale de 351 € par porteur à temps plein pour 2020). La fraction de la rémunération supérieure au Smic ne bénéficie pas de l’exonération.
 
 <!-- tableau id=p172-t498 pages=172 -->
-Étage 3 : un taux dérogatoire de cotisation AT-MP est par ailleurs fixé indépendamment de la sinistralité du secteur à 1,9 % depuis 2003 (arrêté du 13 août 2003, modifiant l’arrêté du 7 janvier 1991).
+- **Titre** : Étage 3 : un taux dérogatoire de cotisation AT-MP est par ailleurs fixé indépendamment de la sinistralité du secteur à 1,9 % depuis 2003 (arrêté du 13 août 2003, modifiant l’arrêté du 7 janvier 1991).
 
 | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5109,7 +4906,6 @@ Le dispositif n’est pas cumulable avec le bénéfice de la réduction généra
 
 <!-- p. 173 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 173 -->
 
 ##### Historique du dispositif
 
@@ -5125,7 +4921,6 @@ Le dispositif a été jugé inefficient par le comité d’évaluation des dépe
 
 <!-- p. 174 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 174 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p174-t054 pages=174 -->
 | Entrée en vigueur | Exemption : 1991 Exonération : 2009 TD : 2003 |
@@ -5142,7 +4937,6 @@ Le dispositif a été jugé inefficient par le comité d’évaluation des dépe
 
 <!-- p. 175 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 175 -->
 
 #### Fiche n°41. Correspondants locaux de presse
 
@@ -5174,7 +4968,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 176 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 176 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p176-t054 pages=176 -->
 | Entrée en vigueur | 1987 |
@@ -5188,7 +4981,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 177 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 177 -->
 
 #### Fiche n°42. Abattement d’assiette et réduction de taux en faveur des journalistes
 
@@ -5206,7 +4998,6 @@ En outre, un abattement de 20 % du taux des cotisations sociales du régime gén
 
 <!-- p. 178 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 178 • PLFSS 2021 - Annexe 5 -->
 
 ##### Condition d’éligibilité
 
@@ -5228,7 +5019,6 @@ Sur le plan fiscal, alors même que ce dispositif a disparu pour l’ensemble de
 
 <!-- p. 179 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 179 -->
 
 -tarifs postaux préférentiels pour la presse ; - les entreprises de presse bénéficient d’un taux « super réduit » de TVA à 2,5 % et 1,05 % dans les DOM ; - les vendeurs colporteurs de presse et les porteurs de presse bénéficient à la fois d’une exemption d’assiette (cf. fiche sur les vendeurs colporteurs de presse et porteurs de presse), d’une exonération de cotisations patronales et d’un taux réduit. Par ailleurs, les correspondants locaux de presse bénéficient d’une exonération partielle ou totale de cotisation maladie en fonction du revenu.
 
@@ -5242,7 +5032,6 @@ Source : DSS à partir des données ACOSS
 
 <!-- p. 180 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 180 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p180-t066 pages=180 -->
 |  |  |
@@ -5257,7 +5046,6 @@ Source : DSS à partir des données ACOSS
 
 <!-- p. 181 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 181 -->
 
 #### Fiche n°43. Artistes du spectacle et mannequins
 
@@ -5286,7 +5074,7 @@ compl.
 X X X X X
 
 <!-- tableau id=p181-t404 pages=181 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -5313,7 +5101,7 @@ compl.
 X X X X
 
 <!-- tableau id=p181-t643 pages=181 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -5327,7 +5115,6 @@ Les cotisations de sécurité sociale peuvent néanmoins, d’un commun accord e
 
 <!-- p. 182 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 182 • PLFSS 2021 - Annexe 5 -->
 
 Ce dispositif s'applique conjointement avec le plafond dérogatoire et les dispositifs d'assiettes dérogatoires prévus pour certains artistes ou mannequins. Plafond dérogatoire : en cas d’engagement continu inférieur à 5 jours, le plafond fixé pour les cotisations plafonnées (cotisations vieillesse de base et contribution au FNAL au taux de 0,1%) est égal à douze plafonds horaires de sécurité sociale pour chaque journée de travail accomplie par un artiste ou mannequin et pour un même employeur (soit 312 € en 2020). Il concerne à la fois la part patronale et la part salariale. Il est exclu pour le calcul des autres cotisations et contributions. Ce dispositif s'applique conjointement avec l’abattement de taux et éventuellement les dispositifs d'assiettes dérogatoires prévues pour certains artistes du spectacle ou mannequins.
 
@@ -5345,7 +5132,6 @@ L’arrêté du 24 mai 1971 aligne les modalités d’assujettissement des rému
 
 <!-- p. 183 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 183 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -5361,7 +5147,6 @@ Source : DSS
 
 <!-- p. 184 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 184 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p184-t069 pages=184 -->
 | Entrée en vigueur | 1er janvier 1975 |
@@ -5375,7 +5160,6 @@ Source : DSS
 
 <!-- p. 185 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 185 -->
 
 #### Fiche n°44. Revenus tirés de la diffusion ou de la commercialisation des œuvres d’art (« contribution diffuseurs »)
 
@@ -5408,7 +5192,6 @@ Pas de règle spécifique de non-cumul.
 
 <!-- p. 186 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 186 • PLFSS 2021 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -5434,11 +5217,9 @@ La mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de
 
 <!-- p. 187 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 187 -->
 
 <!-- p. 188 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 188 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°45. Arbitres et juges sportifs
 
@@ -5468,7 +5249,6 @@ Au regard du droit fiscal, les arbitres et juges sportifs sont considérés comm
 
 <!-- p. 189 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 189 -->
 
 ##### Évaluation
 
@@ -5486,7 +5266,6 @@ Dans le cadre de la modernisation de l’action publique, le rapport « Pour des
 
 <!-- p. 190 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 190 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°46. Sportifs, entraîneurs professionnels et sportifs de haut niveau
 
@@ -5508,7 +5287,6 @@ Assiette forfaitaire : l’ensemble des cotisations et contributions de sécurit
 
 <!-- p. 191 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 191 -->
 
 -Exploitation de l’image, du nom ou de la voix du sportif ou de l’entraîneur professionnel par son club sportif :
 
@@ -5528,7 +5306,6 @@ Employeurs concernés : Comité national olympique et sportif (CNOSF), fédérat
 
 <!-- p. 192 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 192 • PLFSS 2021 - Annexe 5 -->
 
 ##### Règles de cumul
 
@@ -5541,7 +5318,7 @@ Les dispositifs applicables aux sportifs ont été créés par la circulaire int
 ##### Évaluation
 
 <!-- tableau id=p192-t385 pages=192 -->
-Aucun de ces dispositifs n’a fait l’objet d’une évaluation.
+- **Titre** : Aucun de ces dispositifs n’a fait l’objet d’une évaluation.
 
 | Entrée en vigueur | Exemption d’assiette et assiette forfaitaire pour les rémunérations versées aux sportifs et exemption d’assiette pour les aides versées aux sportifs de haut niveau : 1er septembre 1994 Redevance droit à l’image des sportifs ou entraîneurs professionnels : 2 août 2018 |
 | --- | --- |
@@ -5552,7 +5329,6 @@ Aucun de ces dispositifs n’a fait l’objet d’une évaluation.
 
 <!-- p. 193 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 193 -->
 
 #### Fiche n°47. Voyageurs, représentants et placiers (VRP) à cartes multiples
 
@@ -5577,7 +5353,7 @@ Ce dispositif est cumulable avec le bénéfice de la réduction générale de co
 ##### Historique du dispositif
 
 <!-- tableau id=p193-t437 pages=193 -->
-Le dispositif de taux réduit a été établi par arrêté du 16 février 1959, modifié par arrêté du 1er février 2019.
+- **Titre** : Le dispositif de taux réduit a été établi par arrêté du 16 février 1959, modifié par arrêté du 1er février 2019.
 
 |  |  |
 | --- | --- |
@@ -5591,7 +5367,6 @@ Le dispositif de taux réduit a été établi par arrêté du 16 février 1959, 
 
 <!-- p. 194 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 194 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°48. Réduction de taux en faveur des professions médicales exerçant à temps partiel
 
@@ -5606,23 +5381,23 @@ L’abattement de taux avait initialement pour objectif, lorsque la plupart des 
 Les rémunérations dues par chaque employeur relevant du régime général des membres des professions médicales qui exercent leur activité à temps partiel donnent lieu à un abattement de taux de 30 % sur les cotisations suivantes :
 
 <!-- tableau id=p194-t320 pages=194 -->
-Cotisations et contributions patronales concernées par le dispositif
+- **Titre** : Cotisations et contributions patronales concernées par le dispositif
 
 | AM | Vieill.* | Fam. | AT-MP | CSA | FNAL | VT | CDS | Unedic | Retraites compl. | Taxe apprent. | Form. pro | PEEC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | X |  |  | X | X |  |  |  |  |  |  |  |
 
-* Uniquement sur la part vieillesse plafonnée Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Note** : * Uniquement sur la part vieillesse plafonnée Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 <!-- /tableau -->
 
 <!-- tableau id=p194-t421 pages=194 -->
-Cotisations et contributions salariales concernées par le dispositif
+- **Titre** : Cotisations et contributions salariales concernées par le dispositif
 
 | Vieillesse* | CSG | CRDS | Retraites compl. |
 | --- | --- | --- | --- |
 | X |  |  |  |
 
-* Uniquement sur la part vieillesse plafonnée Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Note** : * Uniquement sur la part vieillesse plafonnée Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 <!-- /tableau -->
 
 Le plafond applicable est celui correspondant à la périodicité de la paie. Si l’intéressé est rémunéré à la vacation, la cotisation est prélevée pour chaque vacation dans la limite du  plafond horaire de sécurité sociale, en fonction du nombre d’heures de chaque vacation. Les cotisations plafonnées sont calculées par chaque employeur sans tenir compte des rémunérations perçues au titre de l’activité exercée pour le compte d’un ou de plusieurs autres employeurs. Le salarié ne peut pas demander le remboursement de la cotisation salariale vieillesse versée le cas échéant en excédent du plafond annuel. Il est possible de renoncer au bénéfice des taux réduits et de calculer le plafond selon les règles du prorata en cas d’accord entre le salarié et ses employeurs. Dans ce cas, il est fait application des taux de droit commun du régime général.
@@ -5637,7 +5412,6 @@ Ce dispositif n’est pas cumulable avec le bénéfice de la réduction généra
 
 <!-- p. 195 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 195 -->
 
 ##### Historique du dispositif
 
@@ -5646,7 +5420,7 @@ Le dispositif de taux réduit a été établi par arrêté du 3 février 1975, m
 ##### Évaluation
 
 <!-- tableau id=p195-t159 pages=195 -->
-Le dispositif n’a pas fait l’objet d’une évaluation.
+- **Titre** : Le dispositif n’a pas fait l’objet d’une évaluation.
 
 |  |  |
 | --- | --- |
@@ -5660,7 +5434,6 @@ Le dispositif n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 196 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 196 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°49. Financement de la protection sociale des artistes-auteurs
 
@@ -5695,7 +5468,6 @@ Les dispositions de la loi n° 64-1338 du 26 décembre 1964 instituent un régim
 
 <!-- p. 197 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 197 -->
 
 <!-- tableau id=p197-t063 pages=197 -->
 |  |  |
@@ -5710,7 +5482,6 @@ Les dispositions de la loi n° 64-1338 du 26 décembre 1964 instituent un régim
 
 <!-- p. 198 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: 198 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°50. Prise en charge d’une fraction des cotisations vieillesse pour les artistes-auteurs
 
@@ -5740,7 +5511,6 @@ La LFSS pour 2018 a prévu dans son article 8 le transfert sur la CSG de cotisat
 
 <!-- p. 199 -->
 <!-- entete-page: 7 Secteur culturel, sportif et autres -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 199 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -5757,7 +5527,6 @@ Des dispositifs transitoires pour les années 2018 et 2019 ont été prévus par
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- pied-page: 200 • PLFSS 2021 - Annexe 5 -->
 
 ### 8. Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux
 
@@ -5781,7 +5550,7 @@ La DFS est un abattement de l’assiette des cotisations patronales et salariale
 <!-- /tableau -->
 
 <!-- tableau id=p200-t573 pages=200 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -5799,7 +5568,6 @@ Permettant de réduire d’un pourcentage variable selon la profession bénéfic
 
 <!-- p. 201 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 201 -->
 
 Règles de cumul La DFS est cumulable sous certaines conditions avec d’autres modalités de prise en charge des frais professionnels : Présentant une nature d’abattement supplémentaire, la DFS est cumulable avec les dispositifs suivants au titre de frais professionnels :
 
@@ -5809,13 +5577,11 @@ La DFS a également pour effet de majorer fortement le montant de la réduction 
 
 <!-- p. 202 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 202 • PLFSS 2021 - Annexe 5 -->
 
 d’allocations familiales est la rémunération brute après application de cette déduction forfaitaire spécifique. En conséquence, le montant des allègements généraux se calcule en appliquant le coefficient ainsi calculé à une assiette de rémunération brute également abattue de la DFS. Ce double effet, qui ajoute de la complexité au dispositif et atténue sa lisibilité, entraîne donc un avantage social plus favorable et peu équitable au regard des personnes non éligibles à la DFS. La prise en compte de la DFS dans le calcul de la réduction générale permet aux employeurs de salariés éligibles à la DFS de bénéficier d’un avantage plus favorable du fait de la dégressivité du barème en fonction de la rémunération. Jusqu’au 31 décembre 2019 (cf infra), la prise en compte de la DFS permettait même à des personnes que la rémunération brute ne rendait pas éligibles à la réduction générale (supérieur au point de sortie de 1,6 SMIC) d’en bénéficier du fait de l’abattement d’assiette. Ainsi, pour un salarié dont la rémunération est équivalente à 1,8 SMIC travaillant dans un secteur bénéficiant d’une DFS au taux de 30%, les cotisations seront calculées sur une assiette de 1,39 SMIC, ce qui aurait ouvert droit à un avantage social annuel de 5 351  € en 2020 (dont 2 001 € du fait de la réduction générale de cotisations patronales, et 3 350 € du fait de cotisations patronales et salariales calculées sur une assiette abattue), alors qu’un salarié rémunéré au même niveau de salaire sans DFS n’ouvre droit qu’au taux réduit de cotisation d’allocation familiale, et n’est pas éligible à la réduction générale, pour un avantage social annuel de 2 594 €. La loi de financement pour la sécurité sociale pour 2018 a prévu que la DFS peut être prise en compte pour le calcul de la réduction générale des cotisations que dans certaines limites et conditions. L’arrêté du 4 décembre 2019 relatif au bénéfice de la réduction prévue à l'article L. 241-13 du code de la sécurité sociale pour les employeurs entrant dans le champ de la déduction forfaitaire spécifique prévoit que pour les employeurs des salariés bénéficiant d'une déduction forfaitaire spécifique pour frais professionnels, l'application du calcul relatif à la détermination du coefficient des allègements généraux ne doit pas leur procurer, sur une année donnée, un gain monétaire supérieur à 130 % du gain perçu par un employeur dont le salarié ne bénéficie pas de la déduction forfaitaire spécifique à rémunération identique. De ce fait, les rémunérations supérieures à 1,6 SMIC bénéficiant de la DFS ne sont plus éligibles aux allégements généraux. Enfin, la DFS, du fait de l’abattement d’assiette, conduit également à minorer les droits sociaux, notamment en matière d’assurance retraite.
 
 <!-- p. 203 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 203 -->
 
 ###### Principales populations bénéficiaires :
 
@@ -5855,7 +5621,6 @@ Commerce : visiteur médical, délégué médical, représentant en spécialité
 
 <!-- p. 204 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 204 • PLFSS 2021 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -5871,12 +5636,9 @@ De nombreux rapports, dès les années 1980, ont proposé régulièrement la sup
 
 <!-- p. 205 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 205 -->
-
-###### Effet de l’exemption d’assiette liée à l’application de la DFS (en millions d’euros)
 
 <!-- tableau id=p205-t072 pages=205 -->
-Effet de l’exemption d’assiette liée à l’application de la DFS (en millions d’euros)
+- **Titre** : Effet de l’exemption d’assiette liée à l’application de la DFS (en millions d’euros)
 
 | Taux de DFS | Perte de recette i par AG+AF | Dont perte de recette nduite correspondant à l'application du droit commun | Dont effet amplificateur sur les AG | Perte de recettes induite par l'abattement d'assiette DFS (part patronale + salariale) | Perte de recettes totales (DFS+AG) |
 | --- | --- | --- | --- | --- | --- |
@@ -5886,9 +5648,9 @@ Effet de l’exemption d’assiette liée à l’application de la DFS (en milli
 | 25% | 20 | 20 | 1 | 26 | 46 |
 | 30% | 181 | 168 | 6 | 308 | 489 |
 | Total | 3129 | 2896 | 342 | 1408 | 4537 |
-<!-- /tableau -->
 
-Source : Calculs DSS sur données ACOSS (DADS 2016) à législation 2020
+- **Source** : Calculs DSS sur données ACOSS (DADS 2016) à législation 2020
+<!-- /tableau -->
 
 En 2020, la perte d’assiette induite par l’abattement appliqué au titre de la DFS est estimée à 2,7 Md€. Dans ces secteurs, l’application de la DFS, en sus des allégements généraux, conduit à une perte de recettes de 1,4 Md€ du fait de l’exemption d’assiette, à laquelle s’ajoute une perte de recettes de 0,3 Md€, imputable à l’effet amplificateur des AG (et qui vient donc s’ajouter aux 2,9 Md€ d’allégements généraux bénéficiant aux secteurs). La mesure prise en 2020 pour limiter le gain monétaire liée à l’application de la DFS pour le calcul des allégements généraux a diminué la perte de recette lié à cet effet multiplicateur 421 M€. Finalement, le montant des exemptions et allégements conduit à une perte de recettes de 4,5 Md€ sur ce champ et la perte de recettes directement imputable à la DFS peut être estimée à 1,8 Md€.
 
@@ -5932,7 +5694,6 @@ La mission IGAS-IGF a évalué négativement ce dispositif en raison de son cara
 
 <!-- p. 206 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 206 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p206-t078 pages=206 -->
 | Entrée en vigueur | 1930 |
@@ -5945,7 +5706,6 @@ La mission IGAS-IGF a évalué négativement ce dispositif en raison de son cara
 
 <!-- p. 207 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 207 -->
 
 Article 5 de l'annexe IV du code général des impôts dans sa rédaction en vigueur au 31 décembre 2000
 
@@ -5965,7 +5725,6 @@ Pour la détermination des traitements et salaires à retenir pour le calcul de 
 
 <!-- p. 208 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 208 • PLFSS 2021 - Annexe 5 -->
 
 . Rubannerie des départements de la Loire et de la Haute-Loire : 2 %. . Textile :
 
@@ -5979,7 +5738,6 @@ Pour la détermination des traitements et salaires à retenir pour le calcul de 
 
 <!-- p. 209 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 209 -->
 
 #### Fiche n°52. Assiettes forfaitaires
 
@@ -6009,7 +5767,6 @@ Ces assiettes forfaitaires, pour la plupart très anciennes, ne font pas l’obj
 
 <!-- p. 210 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 210 • PLFSS 2021 - Annexe 5 -->
 
 ##### Condition d’éligibilité et secteurs économiques concernés
 
@@ -6037,7 +5794,6 @@ Données chiffrées : non disponibles
 
 <!-- p. 211 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 211 -->
 
 ###### Demandeurs d’emploi en formation professionnelle continue non rémunérés ou rémunérés par l’État ou la région
 
@@ -6078,7 +5834,6 @@ Objectif : Simplifier le traitement social des artistes occasionnels (artistes d
 
 <!-- p. 212 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 212 • PLFSS 2021 - Annexe 5 -->
 
 ###### Vendeurs colporteurs de presse (VCP) et Porteurs de presse (PP)
 
@@ -6116,7 +5871,6 @@ Objectif : réduction du coût du travail des personnes exerçant une activité 
 
 <!-- p. 213 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 213 -->
 
 <!-- tableau id=p213-t152 pages=213 -->
 | Asso sportive et évènements sportifs | Asso sportive et évènements sportifs |
@@ -6149,12 +5903,11 @@ Objectif : Permettre l’acquisition de droits. Description de l’avantage soci
 
 <!-- p. 214 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 214 • PLFSS 2021 - Annexe 5 -->
 
 La contribution patronale d’assurance vieillesse et la contribution patronale versée à la caisse générale de prévoyance (qui assure la couverture des risques maladie, maternité, invalidité et accidents du travail) font l’objet d’une exonération totale ou partielle.
 
 <!-- tableau id=p214-t101 pages=214 -->
-BASE DE CALCUL DES CONTRIBUTIONS, COTISATIONS ET PENSIONS
+- **Titre** : BASE DE CALCUL DES CONTRIBUTIONS, COTISATIONS ET PENSIONS
 
 | CATÉGORIES | SALAIRES FORFAITAIRES (en euros) › PAR AN | SALAIRES FORFAITAIRES (en euros) › PAR JOUR |
 | --- | --- | --- |
@@ -6190,7 +5943,6 @@ Travailleurs indépendants Formateurs occasionnels dont l’activité n’excèd
 
 <!-- p. 215 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 215 -->
 
 <!-- tableau id=p215-t054 pages=215 -->
 | Formateurs occasionnels | Formateurs occasionnels |
@@ -6214,7 +5966,6 @@ Objectif : Acquisition de droits pour l'assurance vieillesse - assiette protectr
 
 <!-- p. 216 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 216 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p216-t054 pages=216 -->
 | Vendeurs à domicile | Vendeurs à domicile | Vendeurs à domicile |
@@ -6246,7 +5997,6 @@ Objectif : réduction du coût du travail des personnels des hôtels, cafés, re
 
 <!-- p. 217 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 217 -->
 
 <!-- tableau id=p217-t054 pages=217 -->
 | Personnels des hôtels, cafés et restaurants | Personnels des hôtels, cafés et restaurants | Personnels des hôtels, cafés et restaurants | Personnels des hôtels, cafés et restaurants |
@@ -6267,7 +6017,6 @@ L’article 13 de la LFSS pour 2015 ayant prévu l’abrogation de l’ensemble 
 
 <!-- p. 218 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 218 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°53. Primes exceptionnelles exonérées des cotisations et contributions sociales mises en œuvre en 2020
 
@@ -6287,10 +6036,9 @@ L’article 11 de la loi n° 2020-473 du 25 avril 2020 de finances rectificative
 
 <!-- p. 219 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 219 -->
 
 <!-- tableau id=p219-t084 pages=219 -->
-Cotisations et contributions patronales concernées par le dispositif
+- **Titre** : Cotisations et contributions patronales concernées par le dispositif
 
 | AM | Vieill. | Fam. | AT-MP | CSA | FNAL | VT | CDS | Unedic | Retraites compl. | Taxe apprent. | Taxe salair e | PEE C |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6316,7 +6064,6 @@ Dans sa version issue de l’ordonnance n°2020-385 du 1er avril 2020, le versem
 
 <!-- p. 220 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 220 • PLFSS 2021 - Annexe 5 -->
 
 \2. Prime covid-19 Pour le secteur public :
 
@@ -6342,7 +6089,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 221 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 221 -->
 
 <!-- tableau id=p221-t069 pages=221 -->
 | Entrée en vigueur | Versement possible entre le 28 décembre 2019 et le 31 décembre 2020 pour le secteur privé (hors prime covid spécifique établissements privés de santé et les établissements sociaux et médico-sociaux) Versement possible à compter du 15 mai 2020 jusqu’au 31 décembre 2020 pour le secteur public et à compter du 1er juin jusqu’au 31 décembre pour les établissements privés de santé et les établissements sociaux et médico-sociaux Versement possible à compter du 1er juin 2020 jusqu’au 31 décembre 2020 pour le personnel des établissements de santé et du secteur médico-social. |
@@ -6354,7 +6100,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 222 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 222 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°54. Réduction des cotisations et contributions sociales des employeurs, des travailleurs indépendants et des artistes-auteurs particulièrement affectés par la crise sanitaire
 
@@ -6371,13 +6116,13 @@ Permettre aux employeurs, travailleurs indépendants et artistes-auteurs dont l�
 a/ Un dispositif d’exonération des cotisations et contributions sociales patronales incluses dans le périmètre de la réduction générale des cotisations et contributions à la charge des employeurs (dispositif n° 01100 – fiche n°1), à l’exception des cotisations de retraite complémentaire, dues au titre des périodes d’emploi du 1er février au 30 avril ou 31 mai 2020, selon le secteur d’activité de l’entreprise, après application des autres exonérations totales ou partielles de cotisations patronales :
 
 <!-- tableau id=p222-t372 pages=222 -->
-Cotisations et contributions patronales concernées par le dispositif d'exonération
+- **Titre** : Cotisations et contributions patronales concernées par le dispositif d'exonération
 
 | AM | Vieill. | Fam. | AT-MP* | CSA | FNAL | VT | CDS | Unedic | Retraites compl. | Taxe apprent. | Form. pro | PEEC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | X | X | X | X | X | X |  |  | X |  |  |  |  |
 
-* Exonération dans la limite de la part mutualisée commune à toutes les entreprises(taux de 0,69 % en 2020)
+- **Note** : * Exonération dans la limite de la part mutualisée commune à toutes les entreprises(taux de 0,69 % en 2020)
 <!-- /tableau -->
 
 Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
@@ -6392,7 +6137,7 @@ Pour un détail des taux de cotisations et contributions, se référer au tablea
 <!-- /tableau -->
 
 <!-- tableau id=p222-t598 pages=222 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif d'aide au paiement | Cotisations et contributions salariales concernées par le dispositif d'aide au paiement | Cotisations et contributions salariales concernées par le dispositif d'aide au paiement | Cotisations et contributions salariales concernées par le dispositif d'aide au paiement |
 | --- | --- | --- | --- |
@@ -6408,7 +6153,6 @@ Pour les employeurs établis en Guyane et à Mayotte, la période d’emploi sur
 
 <!-- p. 223 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 223 -->
 
 2) Pour les travailleurs indépendants éligibles :
 
@@ -6425,7 +6169,7 @@ Cotisations et contributions des professionnels libéraux affiliés à la CNAVPL
 AM Famille Vieillesse de base Invalidité décès Retraite complémentaire CSG et CRDS
 
 <!-- tableau id=p223-t325 pages=223 -->
-X X X
+- **Titre** : X X X
 
 | Cotisations et contributions des non-salariés agricoles concernées par le dispositif de réduction | Cotisations et contributions des non-salariés agricoles concernées par le dispositif de réduction | Cotisations et contributions des non-salariés agricoles concernées par le dispositif de réduction | Cotisations et contributions des non-salariés agricoles concernées par le dispositif de réduction | Cotisations et contributions des non-salariés agricoles concernées par le dispositif de réduction | Cotisations et contributions des non-salariés agricoles concernées par le dispositif de réduction | Cotisations et contributions des non-salariés agricoles concernées par le dispositif de réduction | Cotisations et contributions des non-salariés agricoles concernées par le dispositif de réduction |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6459,7 +6203,6 @@ Sont éligibles à ces dispositifs les employeurs soumis à l’obligation d’a
 
 <!-- p. 224 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 224 • PLFSS 2021 - Annexe 5 -->
 
 Les travailleurs indépendants et non-salariés agricoles actifs ainsi que les mandataires sociaux bénéficient d’une réduction forfaire de cotisations et contributions d’un montant de : - 2 400 € si leur activité relève des secteurs dits « S1 » et « S1 bis » ; - 1 800 € si leur activité relève des secteurs dits « S2 ». Bénéficient d’une exonération totale des cotisations et contributions dues au titre des mois de : - Mars 2020 à juin 2020, les micro-entrepreneurs dont l’activité relève des secteurs dits « S1 » et « S1 bis » ; - Mars 2020 à mai 2020, les micro-entrepreneurs dont l’activité relève des secteurs dits « S2 ». Bénéficient d’une réduction forfaitaire de cotisations et contributions les artistes-auteurs qui ont perçu en 2019 un revenu artistique supérieur à 3 000 €. Le montant de cette réduction dépend du niveau des revenus artistiques 2019 :
 
@@ -6487,12 +6230,11 @@ A compter de mars 2020, le Gouvernement a mis en place des mesures générales p
 
 <!-- p. 225 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 225 -->
 
 ##### Evaluation
 
 <!-- tableau id=p225-t463 pages=225 -->
-Ces dispositifs n’ont fait l’objet d’aucune évaluation.
+- **Titre** : Ces dispositifs n’ont fait l’objet d’aucune évaluation.
 
 |  |  |
 | --- | --- |
@@ -6505,12 +6247,9 @@ Ces dispositifs n’ont fait l’objet d’aucune évaluation.
 
 <!-- p. 226 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 226 • PLFSS 2021 - Annexe 5 -->
-
-##### Annexe : récapitulatif des dispositifs prévus pour les employeurs par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020
 
 <!-- tableau id=p226-t097 pages=226 -->
-Annexe : récapitulatif des dispositifs prévus pour les employeurs par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020
+- **Titre** : Annexe : récapitulatif des dispositifs prévus pour les employeurs par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020
 
 | Dispositifs prévus par l'article 65 de la loi n°2020-935 du 30 juillet 2020 de finances rectificative pour 2020 | Dispositifs prévus par l'article 65 de la loi n°2020-935 du 30 juillet 2020 de finances rectificative pour 2020 | Dispositifs prévus par l'article 65 de la loi n°2020-935 du 30 juillet 2020 de finances rectificative pour 2020 | Dispositifs prévus par l'article 65 de la loi n°2020-935 du 30 juillet 2020 de finances rectificative pour 2020 |
 | --- | --- | --- | --- |
@@ -6520,7 +6259,6 @@ Annexe : récapitulatif des dispositifs prévus pour les employeurs par la loi n
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 227 -->
 
 #### Fiche n°55. Marins : exonération de cotisations patronales
 
@@ -6542,7 +6280,7 @@ Les cotisations des marins et les contributions des armateurs sont assises sur d
 <!-- /tableau -->
 
 <!-- tableau id=p227-t335 pages=227 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau ci-dessous
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau ci-dessous
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -6552,7 +6290,7 @@ Pour un détail des taux de cotisations et contributions, se référer au tablea
 Pour un détail des taux de cotisations et contributions, se référer au tableau ci-dessous
 
 <!-- tableau id=p227-t451 pages=227 -->
-Pour les entreprises d’armement maritime s’ajoute une exonération des cotisations d’allocations familiales et de contribution chômage :
+- **Titre** : Pour les entreprises d’armement maritime s’ajoute une exonération des cotisations d’allocations familiales et de contribution chômage :
 
 | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6584,7 +6322,6 @@ Cette mesure est cumulable avec la réduction générale des cotisations patrona
 
 <!-- p. 228 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 228 • PLFSS 2021 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -6609,16 +6346,12 @@ La mission IGAS-IGF dans le cadre de sa revue de dépenses sur les exonérations
 
 <!-- p. 229 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 229 -->
 
 <!-- p. 230 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 230 • PLFSS 2021 - Annexe 5 -->
-
-###### Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2020) :
 
 <!-- tableau id=p230-t083 pages=230 -->
-Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2020) :
+- **Titre** : Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2020) :
 
 |  | Vieillesse › Part patronale | Vieillesse › Part salariale | Prévoyance › Part patronale | Prévoyance › Part salariale |
 | --- | --- | --- | --- | --- |
@@ -6653,7 +6386,6 @@ Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2020) 
 
 <!-- p. 231 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 231 -->
 
 <!-- tableau id=p231-t054 pages=231 -->
 | Pêche, cultures marines | Pêche, cultures marines | Pêche, cultures marines | Pêche, cultures marines | Pêche, cultures marines |
@@ -6681,7 +6413,6 @@ Taux des cotisations dues pour l’emploi des marins et des armateurs (en 2020) 
 
 <!-- p. 232 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 232 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°56. Fonctionnaires : rémunérations accessoires liées à la participation à des activités de formation ou de recrutement au profit d’une personne publique
 
@@ -6722,7 +6453,6 @@ Les activités sont réputées « accessoires » lorsqu’elles s’inscrivent d
 
 <!-- p. 233 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 233 -->
 
 ##### Historique du dispositif
 
@@ -6734,7 +6464,6 @@ Ce dispositif a fait l’objet d’une évaluation partielle dans le rapport de 
 
 <!-- p. 234 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 234 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p234-t069 pages=234 -->
 | Entrée en vigueur | 1950 |
@@ -6748,7 +6477,6 @@ Ce dispositif a fait l’objet d’une évaluation partielle dans le rapport de 
 
 <!-- p. 235 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 235 -->
 
 #### Fiche n°57. Ministres du culte et membres de congrégations religieuses affiliés à la CAVIMAC.
 
@@ -6779,12 +6507,9 @@ Taux et assiette de la cotisation maladie en 2020
 
 <!-- p. 236 -->
 <!-- entete-page: 8 Dispositifs multi-sectoriels (BTP, nettoyage, aviation marchande, médias) et salariés des régimes spéciaux -->
-<!-- pied-page: 236 • PLFSS 2021 - Annexe 5 -->
-
-###### Assiette de la CSG-CRDS en 2020
 
 <!-- tableau id=p236-t083 pages=236 -->
-Assiette de la CSG-CRDS en 2020
+- **Titre** : Assiette de la CSG-CRDS en 2020
 
 | Catégorie | Taux CSG imposable | CSG-CRDS Taux CSG déductible | Total CSG | Taux CRDS imposable | Assiette |
 | --- | --- | --- | --- | --- | --- |
@@ -6803,7 +6528,6 @@ Assiette de la CSG-CRDS en 2020
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 237 -->
 
 ### 9. Participation financière et actionnariat salarié
 
@@ -6833,7 +6557,6 @@ Intéressement : créé par l’ordonnance n° 56-126 du 7 janvier 1959 tendant 
 
 <!-- p. 238 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: 238 • PLFSS 2021 - Annexe 5 -->
 
 Supplément d’intéressement : créé par l’article 2 de la loi du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié. Intéressement de projet : créé par l’article 4 de la loi du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié. A la suite de la remise du rapport du Conseil d’orientation de la participation, de l’intéressement, de l’épargne salariale et de l’actionnariat salarié (COPIESAS) en novembre 2014, la loi pour la croissance, l'activité et l'égalité des chances économiques du 6 août 2015 prévoyait un certain nombre de mesures visant à élargir les mécanismes d’épargne salariale. Le texte prévoyait notamment :
 
@@ -6843,7 +6566,6 @@ Supplément d’intéressement : créé par l’article 2 de la loi du 30 décem
 
 <!-- p. 239 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 239 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -6866,7 +6588,6 @@ Le dispositif a été jugé peu efficient par le comité d’évaluation des dé
 
 <!-- p. 240 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: 240 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°59. Participation aux résultats de l’entreprise et supplément de réserve spéciale de participation
 
@@ -6888,7 +6609,6 @@ Tous les salariés de l’entreprise sont concernés. Une clause d’ancienneté
 
 <!-- p. 241 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 241 -->
 
 ##### Règles de cumul
 
@@ -6908,7 +6628,6 @@ L’intéressement, l’intéressement de projet (L.3311-1 à L.3315-5 CT) et le
 
 <!-- p. 242 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: 242 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
@@ -6926,7 +6645,6 @@ Le dispositif a été jugé peu efficient par le comité d’évaluation des dé
 
 <!-- p. 243 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 243 -->
 
 #### Fiche n°60. Plan d’épargne entreprise (PEE) et plan d’épargne interentreprises (PEI)
 
@@ -6966,7 +6684,6 @@ Ce dispositif a été créé par l’ordonnance n° 67-693 du 17 août 1967 rela
 
 <!-- p. 244 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: 244 • PLFSS 2021 - Annexe 5 -->
 
 -Suppression du forfait social sur les abondements de l’employeur pour les entreprises qui ne sont pas soumises à l'obligation de mettre en place un dispositif de participation des salariés c’est-à-dire les entreprises employant moins de 50 salariés ou les entreprises constituant une unité économique et sociale composée de moins de cinquante salariés ;
 
@@ -6993,7 +6710,6 @@ Le dispositif a été jugé peu efficient par le Comité d’évaluation des dé
 
 <!-- p. 245 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 245 -->
 
 #### Fiche n°61. Stock-options
 
@@ -7015,7 +6731,6 @@ Les bénéficiaires des options de souscription peuvent être : - les membres du
 
 <!-- p. 246 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: 246 • PLFSS 2021 - Annexe 5 -->
 
 L’exclusion d’assiette n’est acquise que si l’employeur notifie à son organisme de recouvrement l’identité des salariés ou mandataires sociaux auxquels des options ont été attribuées définitivement au cours de l’année civile précédente, ainsi que le nombre et la valeur des options attribuées à chacun d’entre eux.
 
@@ -7047,7 +6762,6 @@ Le dispositif n’a pas été évalué par le Comité d’évaluation des dépen
 
 <!-- p. 247 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 247 -->
 
 #### Fiche n°62. Attributions gratuites d’actions
 
@@ -7071,7 +6785,6 @@ Les bénéficiaires peuvent être des membres du personnel salarié de l’entre
 
 <!-- p. 248 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: 248 • PLFSS 2021 - Annexe 5 -->
 
 Par ailleurs, la loi autorise le versement de ces actions sur un plan d’épargne d’entreprise, dans la limite de 7,5 % du plafond annuel de la sécurité sociale par adhérent. Mais cette possibilité est subordonnée au fait que, dans ce cas, l’attribution d’actions gratuites bénéficie à tous les salariés de l’entreprise.
 
@@ -7104,7 +6817,6 @@ Le dispositif n’a pas été évalué par le Comité d’évaluation des dépen
 
 <!-- p. 249 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 249 -->
 
 <!-- tableau id=p249-t083 pages=249 -->
 |  |  |
@@ -7117,12 +6829,9 @@ Le dispositif n’a pas été évalué par le Comité d’évaluation des dépen
 
 <!-- p. 250 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: 250 • PLFSS 2021 - Annexe 5 -->
-
-###### Tableau récapitulatif du régime applicable aux stock-options et attributions gratuites
 
 <!-- tableau id=p250-t083 pages=250 -->
-Tableau récapitulatif du régime applicable aux stock-options et attributions gratuites
+- **Titre** : Tableau récapitulatif du régime applicable aux stock-options et attributions gratuites
 
 |  | STOCK-OPTIONS | STOCK-OPTIONS | STOCK-OPTIONS | ACTIONS GRATUITES | ACTIONS GRATUITES |
 | --- | --- | --- | --- | --- | --- |
@@ -7136,7 +6845,6 @@ Tableau récapitulatif du régime applicable aux stock-options et attributions g
 
 <!-- p. 251 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 251 -->
 
 #### Fiche n°63. « Carried interests »
 
@@ -7170,7 +6878,6 @@ Les avantages versés ne sont pas compris dans l’assiette des cotisations de s
 
 <!-- p. 252 -->
 <!-- entete-page: 9 Participation financière et actionnariat salarié -->
-<!-- pied-page: 252 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -7179,7 +6886,7 @@ S’agissant de gains issus d’un investissement financier consenti à des cond
 ##### Évaluation
 
 <!-- tableau id=p252-t178 pages=252 -->
-Cette mesure n’a pas fait l’objet d’une évaluation.
+- **Titre** : Cette mesure n’a pas fait l’objet d’une évaluation.
 
 |  |  |
 | --- | --- |
@@ -7190,7 +6897,6 @@ Cette mesure n’a pas fait l’objet d’une évaluation.
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 253 -->
 
 ### 10. Accessoires de rémunérations versés aux salariés
 
@@ -7220,7 +6926,6 @@ Le dispositif permet de ne pas intégrer dans l’assiette de la rémunération 
 
 <!-- p. 254 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 254 • PLFSS 2021 - Annexe 5 -->
 
 -le décret n°2010-1460 du 30 novembre 2010 précise que les titres restaurant permettent l’achat de préparations alimentaires directement consommables, à réchauffer ou à décongeler ainsi que l’achat de produits laitiers.
 
@@ -7244,7 +6949,6 @@ Depuis sa création par l’ordonnance n° 67-830 du 27 septembre 1967 relative 
 
 <!-- p. 255 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 255 -->
 
 Les titres restaurant sont applicables à Mayotte : Le décret n° 2016-1623 du 29 novembre 2016 relatif à la mise en œuvre des titres restaurant à Mayotte rend applicable à Mayotte la réglementation, en vigueur en France métropolitaine, en Guadeloupe, en Guyane, en Martinique et à La Réunion, relative aux titres restaurant, en précisant ses modalités de mise en œuvre, notamment l'application des titres restaurant aux volontaires du service civique à Mayotte.
 
@@ -7268,7 +6972,6 @@ Le dispositif a été jugé inefficace par le rapport du Comité d’évaluation
 
 <!-- p. 256 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 256 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°65. Chèque-repas du bénévole et titre-repas du volontaire
 
@@ -7292,7 +6995,6 @@ Les chèques-repas du bénévole et les titres-repas du volontaire sont des titr
 
 <!-- p. 257 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 257 -->
 
 ##### Règles de cumul
 
@@ -7321,7 +7023,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation par le comité d’é
 
 <!-- p. 258 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 258 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°66. Chèques vacances
 
@@ -7345,7 +7046,6 @@ Cinq grandes catégories de personnes peuvent bénéficier du dispositif:
 
 <!-- p. 259 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 259 -->
 
 -les chefs d’entreprise de moins de cinquante salariés ainsi que leurs conjoints, leurs concubins ou leurs partenaires liés à eux par un pacte civil de solidarité ainsi que les personnes à leur charge depuis la loi n°2009-888 du 22 juillet 2009 de développement et de modernisation des services touristiques ; - les chefs d’entreprises non-salariés des entreprises de moins de cinquante salariés, sans comité social et économique et ne relevant pas d’un organisme paritaire de gestion, y compris les chefs d’entreprises unipersonnelles, depuis l’ordonnance 2015-333 du 26 mars 2015 ; - les salariés des particuliers employeurs depuis l’ordonnance 2015-333 du 26 mars 2015.
 
@@ -7375,7 +7075,6 @@ Dans son rapport annuel de 2006, la Cour des comptes a souligné que la vocation
 
 <!-- p. 260 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 260 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p260-t144 pages=260 -->
 | Entrée en vigueur | 1982 |
@@ -7389,7 +7088,6 @@ Dans son rapport annuel de 2006, la Cour des comptes a souligné que la vocation
 
 <!-- p. 261 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 261 -->
 
 #### Fiche n°67. Avantages accordés par les comités sociaux et économiques dans le cadre de leurs activités sociales et culturelles
 
@@ -7415,7 +7113,6 @@ Exemption totale d’assiette : les prestations en espèces ou en nature versée
 
 <!-- p. 262 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 262 • PLFSS 2021 - Annexe 5 -->
 
 ##### Règles de cumul
 
@@ -7429,7 +7126,6 @@ Par dérogation au principe édicté par la jurisprudence de la Cour de cassatio
 
 <!-- p. 263 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 263 -->
 
 -à certains avantages servis par l’employeur lorsque celui-ci, en l’absence de comité d’entreprise (entreprise de moins de 50 salariés), gère les activités sociales et culturelles normalement dévolues au comité d’entreprise ; - aux avantages servis par le fonds d’actions sociales du travail temporaire ; - aux avantages servis au sein des administrations publiques (par définition, non soumises à l’obligation de mise en place d’un comité d’entreprise) quel que soit le nom de l’institution à l’origine de la distribution (comité des œuvres sociales, comité de gestion des œuvres sociales, association du personnel, etc.). Depuis le 1er janvier 2020 , le comité social et économique (CSE) remplace le comité d’entreprise (CE) dans les entreprises d’au moins 50 salariés.
 
@@ -7443,7 +7139,6 @@ Le dispositif a été jugé inefficace par le Comité d’évaluation des dépen
 
 <!-- p. 264 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 264 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p264-t069 pages=264 -->
 |  |  |
@@ -7456,7 +7151,6 @@ Le dispositif a été jugé inefficace par le Comité d’évaluation des dépen
 
 <!-- p. 265 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 265 -->
 
 <!-- tableau id=p265-t077 pages=265 -->
 | Typologie des activités | Régime social |
@@ -7474,7 +7168,6 @@ Le dispositif a été jugé inefficace par le Comité d’évaluation des dépen
 
 <!-- p. 266 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 266 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°68. Aide du comité d’entreprise ou de l’entreprise pour le financement d’activités de services à domicile – CESU préfinancé
 
@@ -7516,10 +7209,9 @@ Le dispositif a été jugé inefficace par le comité d’évaluation des dépen
 
 <!-- p. 267 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 267 -->
 
 <!-- tableau id=p267-t081 pages=267 -->
-Typologie des émissions de titres préfinancés en année civile et en Millions d'euros
+- **Titre** : Typologie des émissions de titres préfinancés en année civile et en Millions d'euros
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7538,7 +7230,7 @@ Typologie des émissions de titres préfinancés en année civile et en Millions
 <!-- /tableau -->
 
 <!-- tableau id=p267-t528 pages=267 -->
-Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-IGF de juin 2015 dans le cadre sa revue des dépenses sur les exonérations et exemptions de charges sociales spécifiques.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-IGF de juin 2015 dans le cadre sa revue des dépenses sur les exonérations et exemptions de charges sociales spécifiques.
 
 | Entrée en vigueur | 17 novembre 2005 |
 | --- | --- |
@@ -7551,7 +7243,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation par la mission IGAS-I
 
 <!-- p. 268 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 268 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°69. Dispositifs pour le transport domicile-travail
 
@@ -7587,7 +7278,6 @@ Les dispositifs consistent en une exemption plafonnée :
 
 <!-- p. 269 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 269 -->
 
 Le forfait mobilités durables s’applique également dans le secteur public. Pour en bénéficier, l’agent doit réaliser le déplacement entre sa résidence habituelle et son lieu de travail en cycle ou cycle à pédalage assisté ou en covoiturage en tant que conducteur ou passager. L’agent doit utiliser au minimum 100 jours dans l’année l’un de ces modes de transport. Le montant du forfait mobilités durables dans la fonction publique d’État est fixé à 200 € par an. Le forfait mobilités durables dans la fonction publique d’État est exclusif du remboursement des titres d'abonnement de transports publics de personnes ou de services publics de location de vélos. Toutefois, à titre exceptionnel pour l'année 2020, les agents peuvent bénéficier à la fois du versement de ce forfait et du versement mensuel de remboursement des frais de transports publics ou d'un abonnement à un service public de location de vélos, à condition que leur versement intervienne au titre de périodes distinctes.
 
@@ -7611,7 +7301,6 @@ Historique du dispositif La prime transport a été instaurée par la loi n° 20
 
 <!-- p. 270 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 270 • PLFSS 2021 - Annexe 5 -->
 
 Le décret n° 2020-543 du 9 mai 2020 relatif au versement du « forfait mobilités durables » dans la fonction publique de l'État prévoit les conditions et les modalités d'application du « forfait mobilités durables » aux personnels civils et militaires rémunérés par l'État ou par un de ses établissements publics ou par un groupement d'intérêt public dont le financement est principalement assuré par une subvention de l'État. L’arrêté du 9 mai 2020 pris pour l'application de ce décret  fixe à 200 € le montant maximal du forfait pour une utilisation par l’agent durant un minimum de 100 jours par an d’un cycle ou cycle à pédalage assisté personnel ou le recours au covoiturage en tant que conducteur ou passager dans le but de réaliser les déplacements entre son domicile et son lieu de travail.
 
@@ -7625,7 +7314,6 @@ La prime transport domicile-travail n’a pas été évaluée dans le cadre du r
 
 <!-- p. 271 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 271 -->
 
 <!-- tableau id=p271-t054 pages=271 -->
 |  |  |
@@ -7639,7 +7327,6 @@ La prime transport domicile-travail n’a pas été évaluée dans le cadre du r
 
 <!-- p. 272 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 272 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°70. Avantages tarifaires accordés par les entreprises à leurs salariés
 
@@ -7671,7 +7358,6 @@ L’avantage résultant pour le salarié de la remise gratuite par son employeur
 
 <!-- p. 273 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 273 -->
 
 ##### Évaluation
 
@@ -7687,7 +7373,6 @@ Le dispositif n’a pas été évalué dans le cadre du rapport du comité d’�
 
 <!-- p. 274 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: 274 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°71. Rémunérations versées par un tiers
 
@@ -7709,7 +7394,6 @@ Les sommes et avantages versés par l’entreprise tierce au salarié peuvent ê
 
 <!-- p. 275 -->
 <!-- entete-page: 10 Accessoires de rémunérations versés aux salariés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 275 -->
 
 -il s’agit d’une activité commerciale ou en lien direct avec la clientèle pour lesquelles il est d’usage qu’un tiers alloue des sommes ou avantages aux salariés (la notion d’usage est entendue comme une pratique habituelle du secteur d’activité du salarié, régulièrement constatée). Est considéré comme relevant du secteur commercial le salarié dont l’activité habituelle est de faire des actes de commerce au nom et pour le compte d’un employeur ; il n’est pas nécessaire que son contrat de travail le qualifie expressément de commercial.
 
@@ -7724,7 +7408,7 @@ Néant.
 ##### Évaluation
 
 <!-- tableau id=p275-t441 pages=275 -->
-Ce dispositif n’a fait l’objet d’aucune évaluation
+- **Titre** : Ce dispositif n’a fait l’objet d’aucune évaluation
 
 | Entrée en vigueur | 1er janvier 2012 |
 | --- | --- |
@@ -7734,7 +7418,6 @@ Ce dispositif n’a fait l’objet d’aucune évaluation
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- pied-page: 276 • PLFSS 2021 - Annexe 5 -->
 
 ### 11. Prévoyance et retraite
 
@@ -7771,7 +7454,6 @@ Pour donner leur pleine mesure aux principes et objectifs fixés par la généra
 
 <!-- p. 277 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 277 -->
 
 ##### Condition d’éligibilité 1) Les garanties collectives et obligatoires
 
@@ -7791,7 +7473,6 @@ La réglementation actuelle est le fruit d’un processus qui conduit depuis plu
 
 <!-- p. 278 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: 278 • PLFSS 2021 - Annexe 5 -->
 
 L’article 34 de la loi de financement de la sécurité sociale pour 2016 rend pleinement effective la généralisation de la couverture santé avec la création du versement santé pour les salariés cas de contrat à durée déterminée (CDD) très court ou pour des contrats à durée indéterminée (CDI) de faible quotité horaire de travail. En raison de la crise sanitaire liée au Covid-19, l’article 12 de la loi 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire, à d'autres mesures urgentes ainsi qu'au retrait du Royaume-Uni de l'Union européenne oblige les employeurs à maintenir les garanties de protection sociale complémentaire (hors retraite supplémentaire) pendant la période du 12 mars 2020 au 31 décembre 2020 pour les salariés placés en activité partielle.
 
@@ -7805,7 +7486,6 @@ Le rapport de la Cour des Comptes sur la sécurité sociale de 2011 a mis en év
 
 <!-- p. 279 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 279 -->
 
 <!-- tableau id=p279-t069 pages=279 -->
 | Entrée en vigueur | 1er janvier 2005 |
@@ -7818,7 +7498,6 @@ Le rapport de la Cour des Comptes sur la sécurité sociale de 2011 a mis en év
 
 <!-- p. 280 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: 280 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°73. Plan d’épargne pour la retraite collectif (PERCO) et plan d'épargne retraite d'entreprise collectif (PERECO)
 
@@ -7842,7 +7521,6 @@ Le PERCO peut être mis en place à l’initiative de l’entreprise ou par acco
 
 <!-- p. 281 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 281 -->
 
 Les jours de congés versés sur le PERCO ne sont pas pris en compte pour l’appréciation du plafond de versement du quart de la rémunération brute ; - des versements complémentaires de l’employeur, dits abondements. L’abondement versé par l’employeur au profit d’un salarié au cours d’une même année civile ne peut ni excéder le triple des versements du salarié, ni être supérieur à 16 % du plafond annuel de la sécurité sociale. De plus, même en l'absence de contribution du salarié, si le règlement du Perco le prévoit, l'entreprise peut effectuer un versement initial et des versements périodiques. Le montant total de ces versements ne peut pas dépasser 2 % du plafond annuel de la sécurité sociale Ces règles sont également applicables au PERECO.
 
@@ -7860,7 +7538,6 @@ Le PERCO a été instauré par la loi n° 2003-775 du 21 août 2003 portant réf
 
 <!-- p. 282 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: 282 • PLFSS 2021 - Annexe 5 -->
 
 -l’obligation pour les entreprises de disposer d’un plan d’épargne entreprise (PEE) pour mettre en place un plan d’épargne retraite collectif (PERCO). L’ordonnance du 3 juillet 2019 relative aux régimes professionnels de retraite supplémentaire crée un nouveau plan d’épargne retraite d’entreprise qui a vocation à succéder au PERCO : le plan d'épargne retraite d'entreprise collectif (PERECO).
 
@@ -7883,7 +7560,6 @@ Le dispositif a été jugé peu efficient par le comité d’évaluation des dé
 
 <!-- p. 283 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 283 -->
 
 #### Fiche n°74. Retraites à prestations définies (« retraites chapeau »)
 
@@ -7907,7 +7583,6 @@ L’ordonnance n° 2019-697 du 3 juillet 2019 relative aux régimes professionne
 
 <!-- p. 284 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: 284 • PLFSS 2021 - Annexe 5 -->
 
 En conséquence, il a été procédé à une adaptation du régime social des dispositifs de retraite à prestations définies, en créant un régime social spécifique aux dispositifs à prestations définies à droits certains. Le bénéfice de ce régime est soumis à plusieurs conditions attachées, d’une part, au dispositif de retraite professionnelle supplémentaire lui-même (plafonnement de l’acquisition des droits, instauration de conditions de performance du bénéficiaire, modalités de revalorisation des droits), ainsi que, d’autre part, à l’existence, au bénéfice de l’ensemble des salariés de l’entreprise, d’un dispositif de retraite professionnelle supplémentaire. L’article L. 137-11-2 du code de la sécurité sociale institue une contribution spécifique au taux de 29,7 %, correspondant aux taux de prélèvements sociaux de droit commun (taux cumulé de la contribution sociale généralisée, de la contribution pour le remboursement de la dette sociale et du forfait social) pour le financement des régimes de retraite supplémentaire. La contribution spécifique à la charge du bénéficiaire de la rente mentionnée précédemment est également applicable aux rentes perçues dans le cadre des dispositifs de retraite à prestations définies à droits certains.
 
@@ -7929,7 +7604,6 @@ En conséquence, il a été procédé à une adaptation du régime social des di
 
 <!-- p. 285 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 285 -->
 
 L’acquisition des droits est par ailleurs conditionnée au respect de conditions de performance du bénéficiaire et la revalorisation des droits acquis est plafonnée par l’évolution du plafond de la sécurité sociale. Ce régime social particulier n’est toutefois applicable que si l’ensemble des salariés de l’entreprise bénéficient d’un produit d’assurance retraite collectif.
 
@@ -7941,10 +7615,8 @@ Les avantages versés ne sont pas compris dans l’assiette des cotisations de s
 
 Avant la loi du 21 août 2003 portant réforme des retraites, les contributions des employeurs aux régimes de retraite à droits aléatoires étaient assimilables à du salaire. Un certain nombre d’entreprises ont néanmoins introduit des contentieux avec les URSSAF au motif que le financement était présenté comme non individualisé par salarié, et donc non assimilable à du salaire. Pour régler ce sujet, et après avoir associé un certain nombre d’acteurs concernés, le Gouvernement a déposé dans le cadre de la loi de 2003, un amendement visant à définir un traitement social spécifique pour ces régimes, lequel traitement a connu depuis lors des évolutions retracées dans le tableau ci-dessous :
 
-###### Evolution du régime social applicable aux retraites chapeau :
-
 <!-- tableau id=p285-t345 pages=285 -->
-Evolution du régime social applicable aux retraites chapeau :
+- **Titre** : Evolution du régime social applicable aux retraites chapeau :
 
 | Véhicule législatif | Contribution patronale | Contribution salariale | Mesures diverses |
 | --- | --- | --- | --- |
@@ -7957,7 +7629,6 @@ Evolution du régime social applicable aux retraites chapeau :
 
 <!-- p. 286 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: 286 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p286-t054 pages=286 -->
 | LF pour 2011 du 29 décembre 2010 (art.16) |  | Pour les rentes liquidées avant le 1er janvier 2011 : Au-delà de 500€ de rente mensuelle : 7% sur la rente si comprise entre 500€ et 1000€ mensuels 14% sur la rente si supérieure à 1000€ mensuels |  |
@@ -7972,7 +7643,6 @@ L’ordonnance n° 2019-697 du 3 juillet 2019 relative aux régimes professionne
 
 <!-- p. 287 -->
 <!-- entete-page: 11 Prévoyance et retraite -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 287 -->
 
 ##### Évaluation
 
@@ -7988,7 +7658,6 @@ Le rapport IGAS-IGF sur « l’encadrement des retraites chapeau » (décembre 2
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- pied-page: 288 • PLFSS 2021 - Annexe 5 -->
 
 ### 12. Fin du contrat de travail et du mandat social
 
@@ -8012,7 +7681,6 @@ La part de l’indemnité de rupture du contrat de travail o qui est exonérée 
 
 <!-- p. 289 -->
 <!-- entete-page: 12 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 289 -->
 
 - le montant de l’indemnité de licenciement prévue par la convention collective de branche, par l’accord professionnel ou interprofessionnel ou, à défaut, par la loi. Ces indemnités sont exclues de l’assiette de la CSG et, par voie de conséquence, de celle de la CRDS dans la limite du montant de l’indemnité de licenciement prévu par la convention collective de branche, l’accord professionnel ou interprofessionnel ou, à défaut, par la loi. Ainsi, la fraction des indemnités assujettie à CSG et CRDS ne peut être inférieure au montant des indemnités assujetties à cotisations de sécurité sociale. Cas particulier des ruptures conventionnelles individuelles
 
@@ -8040,7 +7708,6 @@ Pas de règle spécifique de non-cumul. Les avantages versés ne sont pas compri
 
 <!-- p. 290 -->
 <!-- entete-page: 12 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: 290 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p290-t039 pages=290 -->
 | Forfait social et contribution spécifique - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - | contribution patronale que celle-ci soit ou on indemnités de mise à Assujettissement de Assujettissement au cotisations sociales forfait social de la la retraite à une partie exclue de l’ensemble des assujettie à la l’assiette des CSG/CRDS de 50 % - - |
@@ -8052,7 +7719,6 @@ Pas de règle spécifique de non-cumul. Les avantages versés ne sont pas compri
 
 <!-- p. 291 -->
 <!-- entete-page: 12 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 291 -->
 
 ##### Historique du dispositif
 
@@ -8068,7 +7734,6 @@ Le dispositif a été jugé inefficace par le comité d’évaluation des dépen
 
 <!-- p. 292 -->
 <!-- entete-page: 12 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: 292 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p292-t052 pages=292 -->
 |  |  |
@@ -8081,7 +7746,6 @@ Le dispositif a été jugé inefficace par le comité d’évaluation des dépen
 
 <!-- p. 293 -->
 <!-- entete-page: 12 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 293 -->
 
 #### Fiche n°76. Contrats de sécurisation professionnelle
 
@@ -8117,7 +7781,6 @@ Ce dispositif n’a pas fait l’objet d’évaluation.
 
 <!-- p. 294 -->
 <!-- entete-page: 12 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: 294 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p294-t069 pages=294 -->
 | Entrée en vigueur | 1er septembre 2011 |
@@ -8129,7 +7792,6 @@ Ce dispositif n’a pas fait l’objet d’évaluation.
 
 <!-- p. 295 -->
 <!-- entete-page: 12 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 295 -->
 
 #### Fiche n°77. Allocations de préretraites d’entreprise
 
@@ -8157,7 +7819,6 @@ Dans le cadre de la politique d’encouragement à l’emploi des seniors, les d
 
 <!-- p. 296 -->
 <!-- entete-page: 12 Fin du contrat de travail et du mandat social -->
-<!-- pied-page: 296 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -8166,7 +7827,7 @@ Les indemnités de mise à la retraite relèvent du régime applicable aux indem
 ##### Évaluation
 
 <!-- tableau id=p296-t166 pages=296 -->
-Ce dispositif n’a pas fait l’objet d’évaluation.
+- **Titre** : Ce dispositif n’a pas fait l’objet d’évaluation.
 
 | Entrée en vigueur | 2003 |
 | --- | --- |
@@ -8176,7 +7837,6 @@ Ce dispositif n’a pas fait l’objet d’évaluation.
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 297 -->
 
 ### 13. Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire
 
@@ -8200,7 +7860,7 @@ Ce dispositif constitue une exemption d’assiette : les élus locaux ne répond
 <!-- /tableau -->
 
 <!-- tableau id=p297-t380 pages=297 -->
-Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
+- **Titre** : Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif | Cotisations et contributions salariales concernées par le dispositif |
 | --- | --- | --- | --- |
@@ -8232,7 +7892,6 @@ Ne sont pas assujetties aux cotisations et contributions de sécurité sociale (
 
 <!-- p. 298 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 298 • PLFSS 2021 - Annexe 5 -->
 
 ##### Règles de cumul
 
@@ -8256,7 +7915,6 @@ Pour la détermination du revenu fiscal de référence, ces mêmes élus bénéf
 
 <!-- p. 299 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 299 -->
 
 <!-- tableau id=p299-t069 pages=299 -->
 | Entrée en vigueur | 1er janvier 2013 |
@@ -8269,7 +7927,6 @@ Pour la détermination du revenu fiscal de référence, ces mêmes élus bénéf
 
 <!-- p. 300 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 300 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°79. Membres du conseil économique, social et environnemental (CESE)
 
@@ -8319,7 +7976,6 @@ Les 233 conseillers du CESE, désignés pour cinq ans renouvelables une fois, b�
 
 <!-- p. 301 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 301 -->
 
 L’article 8 de la loi de financement de la sécurité sociale pour 2015 a supprimé l’article 13 de la loi n°98-546 du 2 juillet 1998 qui exonérait les indemnités versées aux élus de chambres d’agriculture, de commerce et des chambres des métiers ainsi que pour les administrateurs des organismes de sécurité sociale ayant la qualité de travailleurs indépendants. Ces exonérations pour ces indemnités électives, qui s’inspiraient à l’origine de l’exonération des indemnités de mandat des élus locaux supprimées à compter de 2013, ne paraissaient plus justifiées pour le législateur. L’exemption pour les membres du CESE n’a donc plus d’équivalent. La cotisation dite « double » à ce régime pendant les cinq années d’un premier mandat de conseiller a été supprimée dans le cadre d’une réforme financière du régime en 2015. En effet, dans le cadre de la convergence des taux de cotisation appliqués dans les secteurs public et privé, le règlement intérieur de la caisse de retraites des membres du CESE a été modifié : la rémunération versée aux membres du CESE est assujettie à la cotisation d’assurance vieillesse dont le taux est fixé à 3,42 fois le taux de cotisation des fonctionnaires, des militaires et des ouvriers des établissements industriels de l'État. Le décret n° 2010-1749 du 30 décembre 2010 a prévu un relèvement progressif annuel de ce taux entre 2010 et 2020 jusqu’à l’établir à 11,10 %. Depuis 2020, le taux de cotisation appliqué à la rémunération des membres du CESE s’élève donc à 37,96 % (11,10 % x 3,42).
 
@@ -8341,7 +7997,6 @@ Le dispositif n’a pas fait l’objet d’une évaluation dans le cadre du rapp
 
 <!-- p. 302 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 302 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°80. Personnes résidant en France et travaillant en Suisse ou titulaires de pension ou de rente suisses
 
@@ -8369,7 +8024,6 @@ Jusqu’à la conclusion d’un accord franco-suisse en 1975, aucune disposition
 
 <!-- p. 303 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 303 -->
 
 ##### Évaluation
 
@@ -8377,7 +8031,6 @@ Le dispositif actuel n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 304 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 304 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p304-t054 pages=304 -->
 | Entrée en vigueur | 21 décembre 2002 |
@@ -8389,7 +8042,6 @@ Le dispositif actuel n’a pas fait l’objet d’une évaluation.
 
 <!-- p. 305 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 305 -->
 
 #### Fiche n°81. Loueurs de chambres d’hôtes, loueurs de locaux d’habitation meublés et loueurs de biens meubles
 
@@ -8411,7 +8063,6 @@ PARTIE 2 : Les loueurs de locaux d’habitation meublés : L’activité de loca
 
 <!-- p. 306 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 306 • PLFSS 2021 - Annexe 5 -->
 
 PARTIE 3 : Les loueurs de bien meubles : L’activité de location de biens meubles est considérée comme professionnelle lorsque les revenus annuels tirés de cette activité dépassent 20% du PASS (soit 8 227 € pour 2020). Au-delà de ce seuil, le particulier est obligé de s’affilier à la sécurité sociale des indépendants et bénéficie d’un droit d’option pour le régime général si ses revenus sont inférieurs aux seuils de franchise de TVA (82 800 ou 91 000 €). Dans ce cas, les cotisations sont calculées sur la base des taux de cotisation applicables au régime général abattu de 60%.
 
@@ -8421,12 +8072,11 @@ L’article 22 de la loi de financement de la sécurité sociale n°2010-1594 du
 
 <!-- p. 307 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 307 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
 <!-- tableau id=p307-t100 pages=307 -->
-Sans objet
+- **Titre** : Sans objet
 
 |  |  |
 | --- | --- |
@@ -8439,7 +8089,6 @@ Sans objet
 
 <!-- p. 308 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: 308 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°82. Dispense d’affiliation temporaire à l’assurance vieillesse obligatoire pour les salariés impatriés
 
@@ -8470,7 +8119,7 @@ X X
 Pour un détail des taux de cotisations et contributions, se référer au tableau figurant au 1° du I de la partie 1
 
 <!-- tableau id=p308-t522 pages=308 -->
-Cotisations et contributions salariales concernées par le dispositif
+- **Titre** : Cotisations et contributions salariales concernées par le dispositif
 
 | Vieillesse | CSG | CRDS | Retraites compl. |
 | --- | --- | --- | --- |
@@ -8491,7 +8140,6 @@ Créé par l’article 77 de la loi n° 2019-486 du 22 mai 2019 relative à la c
 
 <!-- p. 309 -->
 <!-- entete-page: 13 Revenus exclus de l’assiette des cotisations du fait d’une dérogation à la règle d’affiliation obligatoire -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 309 -->
 
 ##### Règles de cumul
 
@@ -8511,7 +8159,6 @@ Depuis 2004, un dispositif fiscal d’impatriation a été créé. L’article 1
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- pied-page: 310 • PLFSS 2021 - Annexe 5 -->
 
 ### 14. Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019
 
@@ -8543,7 +8190,6 @@ Cette exonération a été créée par la loi n° 96-987 du 14 novembre 1996 rel
 
 <!-- p. 311 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 311 -->
 
 La loi du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine a prorogé le dispositif pour les entreprises implantées en ZFU jusqu’au 31 décembre 2008 au plus tard. Enfin la loi du 31 mars 2006 pour l’égalité des chances a porté cette date limite au 31 décembre 2011, délai qui est prolongé jusqu'au 31 décembre 2014 par la loi de finances pour 2012 (n° 2011-1977) du 28 décembre 2011.
 
@@ -8554,7 +8200,7 @@ Les dispositifs d’exonération sociale dans les ZFU et les ZRU se déclinent s
 ##### Évaluation
 
 <!-- tableau id=p311-t331 pages=311 -->
-Le dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Le dispositif n’a fait l’objet d’aucune évaluation.
 
 | Entrée en vigueur | 1997 |
 | --- | --- |
@@ -8570,7 +8216,6 @@ Le dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 312 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: 312 • PLFSS 2021 - Annexe 5 -->
 
 #### II - Zones franches urbaines (ZFU)
 
@@ -8580,10 +8225,8 @@ Numéro du dispositif : 03110 Réf. annexe  2020 : fiche n°14-II
 
 Inciter à la création d’activité et d’emplois dans les zones franches urbaines. Lutter contre les phénomènes d'exclusion dans l'espace urbain et favoriser l'insertion professionnelle, sociale et culturelle des populations. Le dispositif est fermé depuis le 31 décembre 2014 pour les entreprises et depuis le 1er janvier 2015 pour les associations.
 
-##### Description de l’avantage social Les rémunérations sont exonérées des cotisations patronales de sécurité sociale suivantes :
-
 <!-- tableau id=p312-t257 pages=312 -->
-Description de l’avantage social Les rémunérations sont exonérées des cotisations patronales de sécurité sociale suivantes :
+- **Titre** : Description de l’avantage social Les rémunérations sont exonérées des cotisations patronales de sécurité sociale suivantes :
 
 | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif | Cotisations et contributions patronales concernées par le dispositif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8605,7 +8248,6 @@ L’exonération est applicable pendant 5 ans à taux plein, puis est abattue pr
 
 <!-- p. 313 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 313 -->
 
 ##### Condition d’éligibilité Employeurs concernés
 
@@ -8635,7 +8277,6 @@ Pour les entreprises : Condition d’implantation dans une zone franche urbaine 
 
 <!-- p. 314 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: 314 • PLFSS 2021 - Annexe 5 -->
 
 Pour les entreprises concernées, ce plafond est apprécié au niveau de l’entreprise, tous établissements confondus. Condition de résidence subordonnant le maintien de l’exonération, pour chaque nouvelle embauche, à partir de la troisième embauche, au respect par l’employeur d’une proportion minimale de salariés employés ou embauchés résidant dans une ZFU ou dans l’une des zones urbaines sensibles (ZUS) de l’unité urbaine dans laquelle est située la ZFU d’implantation de l’entreprise :
 
@@ -8655,7 +8296,6 @@ La mesure est entrée en vigueur au 1er janvier 1997 (créée par la loi du 14 n
 
 <!-- p. 315 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 315 -->
 
 La loi de finances pour 2009 a introduit une dégressivité de l’exonération au-delà de 1,4 SMIC et jusqu’à 2,4 SMIC, niveau au-delà duquel l’exonération s’annule. La loi a en outre programmé l’abaissement progressif du point de sortie, ramené à 2,2 SMIC au 1er janvier 2010 et 2 SMIC au 1er janvier 2011. La loi de finances pour 2012 a prolongé la date limite d'entrée dans le dispositif au 31 décembre 2014 pour les entreprises et au 1er janvier 2015 pour les associations. La clause d'embauche (condition de résidence des salariés) a été renforcée et le bénéfice de l'exonération sociale conditionne le bénéfice de l'exonération fiscale.
 
@@ -8681,7 +8321,6 @@ Plusieurs rapports et études montrent un impact des ZFU diversement évalué. S
 
 <!-- p. 316 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: 316 • PLFSS 2021 - Annexe 5 -->
 
 #### III - Contrats aidés en outre-mer
 
@@ -8699,7 +8338,6 @@ Dans le secteur non marchand et depuis le 1er janvier 2011, le contrat unique d�
 
 <!-- p. 317 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 317 -->
 
 Pour le contrat d’accès à l’emploi-DOM (CAE-DOM) : Exonération des cotisations patronales de sécurité sociale, à l’exclusion des cotisations AT-MP, dans la limite de la part de la rémunération inférieure ou égale à 1,3 SMIC pendant 24 mois au plus, ou de 30 mois pour les bénéficiaires du RSA, suivant la date d’embauche. L’article L. 5522-17 du code du travail ouvre droit en outre à une aide de l'État pour les catégories de bénéficiaires rencontrant les difficultés d'accès à l'emploi les plus importantes.
 
@@ -8723,12 +8361,11 @@ Les CUI-CAE sont assortis d’exonérations fiscales. En outre, pour les deux ty
 
 <!-- p. 318 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: 318 • PLFSS 2021 - Annexe 5 -->
 
 ##### Évaluation
 
 <!-- tableau id=p318-t215 pages=318 -->
-Le dispositif a été jugé comme peu efficient par le comité d’évaluation des dépenses fiscales et des niches sociales (rapport de juin 2011, fiche NS26-6-1-3).
+- **Titre** : Le dispositif a été jugé comme peu efficient par le comité d’évaluation des dépenses fiscales et des niches sociales (rapport de juin 2011, fiche NS26-6-1-3).
 
 | Entrée en vigueur | 25 juillet 1994 et 1er janvier 2011 |
 | --- | --- |
@@ -8751,7 +8388,6 @@ Description de l’avantage social Exonération totale puis dégressive de cotis
 
 <!-- p. 319 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 319 -->
 
 ##### Condition d’éligibilité
 
@@ -8769,7 +8405,6 @@ La mesure est entrée en vigueur le 25 février 2005, puis abrogé par l’artic
 
 <!-- p. 320 -->
 <!-- entete-page: 14 Dispositifs résiduels portant encore des effets au-delà du 31 décembre 2019 -->
-<!-- pied-page: 320 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -8798,7 +8433,6 @@ Le dispositif a été jugé inefficace par le Comité d’évaluation des dépen
 # REVENUS DE SUBSTITUTION OU DE REMPLACEMENT
 
 <!-- p. 322 -->
-<!-- pied-page: 322 • PLFSS 2021 - Annexe 5 -->
 
 ### 15. Revenus de substitution ou de remplacement
 
@@ -8826,7 +8460,6 @@ Seuls l’exonération, le taux réduit à 3,8 % et un taux de droit commun à 6
 
 <!-- p. 323 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 323 -->
 
 Par ailleurs, les contributions à la charge des allocataires de l’assurance chômage peuvent être réduites en tout ou partie si leur prélèvement a pour effet de porter le montant de l’allocation versée en-deçà du montant du SMIC brut.
 
@@ -8849,10 +8482,9 @@ L’article L. 136-8 du code la sécurité sociale permet par ailleurs une atté
 
 <!-- p. 324 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 324 • PLFSS 2021 - Annexe 5 -->
 
 <!-- tableau id=p324-t104 pages=324 -->
-Le dispositif de lissage applicables aux pensions de retraite et d’invalidité est appliqué comme suit (pour une personne en métropole en 2020) :
+- **Titre** : Le dispositif de lissage applicables aux pensions de retraite et d’invalidité est appliqué comme suit (pour une personne en métropole en 2020) :
 
 | RFR 2017 › Inférieur à 11 307 € Inférieur à 11 307 € Inférieur à 11 307 € Inférieur à 11 307 € › Compris entre 11 307 € et 14 781 € Compris entre 11 307 € et 14 781 € Compris entre 11 307 € et 14 781 € Compris entre 11 307 € et 14 781 € › Compris entre 14 782 € et 22 940 € | RFR 2018 › Inférieur à 11 307 € Compris entre 11 307 € et 14 781 € Compris entre 14 782 € et 22 940 € Égal ou supérieur à 22 941 € › Inférieur à 11 307 € | Taux de CSG 2020 › Exonération 3,8 % 3,8 % (lissage) 3,8 % (lissage) › Exonération |
 | --- | --- | --- |
@@ -8871,7 +8503,6 @@ Les sommes sont assujetties à la CRDS et à la CSG au taux de 6,2 %, sauf les r
 
 <!-- p. 325 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 325 -->
 
 <!-- tableau id=p325-t069 pages=325 -->
 | Champ des prestations | Cotisations | CSG/CRDS |
@@ -8906,7 +8537,6 @@ L’exclusion d’assiette se cumule avec d’autres mesures d’exonération su
 
 <!-- p. 326 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 326 • PLFSS 2021 - Annexe 5 -->
 
 ##### Historique du dispositif
 
@@ -8931,7 +8561,6 @@ Les revenus de remplacement n’ont jamais été soumis à cotisations de sécur
 
 <!-- p. 327 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 327 -->
 
 ##### Évaluation
 
@@ -8948,7 +8577,6 @@ Ce dispositif n’a pas fait l’objet d’une évaluation. Le dispositif attach
 
 <!-- p. 328 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 328 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°84. Capital décès bénéficiant d’un financement de l’employeur et versés par un organisme habilité
 
@@ -8973,7 +8601,7 @@ Cette exemption prolonge, le cas échéant, le dispositif applicable au versemen
 ##### Évaluation
 
 <!-- tableau id=p328-t542 pages=328 -->
-Le dispositif n’a fait l’objet d’aucune évaluation.
+- **Titre** : Le dispositif n’a fait l’objet d’aucune évaluation.
 
 |  |  |
 | --- | --- |
@@ -8985,7 +8613,6 @@ Le dispositif n’a fait l’objet d’aucune évaluation.
 
 <!-- p. 329 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 329 -->
 
 Fiche n°85. Exemption de l’assiette de la CSG pour les compléments parentaux : prestation partagée d’éducation de l’enfant (PREPARE), PREPARE majorée, complément de libre choix d’activité (CLCA), complément optionnel de libre choix d’activité (COLCA), et allocation journalière de présence parentale (AJPP)
 
@@ -9007,7 +8634,6 @@ La PREPARE et la PREPARE majorée sont des composantes de la prestation d’accu
 
 <!-- p. 330 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 330 • PLFSS 2021 - Annexe 5 -->
 
 Pour les enfants de moins de six ans issus de naissances multiples d’au moins trois enfants intervenues avant le 31 décembre 2014, le CLCA ou CLCA majoré peut être versé jusqu’aux six ans des enfants. Pour les enfants nés à compter du 1er janvier 2015 et pour l’ensemble des enfants à compter du 1er janvier 2018 (sauf les enfants issus de naissances multiples d’au moins trois enfants intervenues entre le 1er avril 2014 et le 31 décembre 2014), la PREPARE permet à chacun des parents de bénéficier d’un certain nombre de mois de prestation jusqu’à un âge limite de l’enfant qui varie selon son rang :
 
@@ -9019,7 +8645,6 @@ Pour les enfants de moins de six ans issus de naissances multiples d’au moins 
 
 <!-- p. 331 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 331 -->
 
 L’AJPP est attribuée à toute personne qui bénéficie d’un congé de présence parentale lui permettant d’interrompre ponctuellement son activité34 pour assumer la charge d’un enfant de moins de 20 ans atteint d’une maladie ou d’un handicap ou d’un accident d’une particulière gravité, attestée par un certificat médical et après avis favorable du service du contrôle médical de la CPAM. Le montant de l’allocation journalière (après déduction de la CRDS) est de 43,83€ pour les allocataires vivant en couple et de 52,08€ pour les allocataires vivant seuls (après déduction de la CRDS). Un complément mensuel pour frais de 112,12 € (après déduction de la CRDS) peut être versé si les ressources de l’allocataire sont faibles et que l’état de santé de l’enfant nécessite des dépenses à la charge de celui-ci d’un montant supérieur à 112,12€. 22 jours de congés par mois donnent ainsi droit à 964,26€ par mois pour un couple et à 1145,76€ pour un parent isolé. Le droit à l’AJPP est ouvert pour une durée correspondant à la durée prévisible du traitement, et au maximum pour une durée comprise entre 6 mois et 1 an selon la décision du médecin, dans la limite de 3 ans. L’AJPP est cumulable avec l’allocation de base de l’allocation d’éducation de l’enfant handicapé (132,61€ après déduction de la CRDS).
 
@@ -9041,7 +8666,6 @@ Le congé parental d’éducation est une des modalités juridiques de cessation
 
 <!-- p. 332 -->
 <!-- entete-page: 15 Revenus de substitution ou de remplacement -->
-<!-- pied-page: 332 • PLFSS 2021 - Annexe 5 -->
 
 o soit bénéficient d’un minimum social ou d’une allocation chômage (RSA, ASS, AAH, ATA) dont le montant est inférieur au montant minimum de l’allocation de retour à l’emploi (ARE), soit ne sont pas indemnisés par le régime d’assurance chômage, o et élèvent seuls un ou plusieurs enfant(s) de moins de 10 ans. - les familles peuvent faire accueillir leur enfant par un établissement d’accueil du jeune enfant (crèche, micro-crèche, etc.). Ces établissements sont financés par la branche famille, les collectivités locales, les entreprises etc. à hauteur de plus de 80 % de leur coût en moyenne, les familles ne contribuant à leur coût que pour 18 % en moyenne selon un barème tenant compte de leur niveau de revenu et du nombre de leurs enfants. Les parents qui cessent leur activité ou réduisent leur activité pour s‘occuper d’un enfant handicapé peuvent bénéficier d’un complément à l’AEEH dont le montant peut varier entre 99,46 € et 1 568,70 € en sus de l’allocation de base (132,61 €). Cette prestation attribuée au regard de la situation de l’enfant sur décision de la commission des droits et de l'autonomie des personnes handicapées n’est pas soumise à la CRDS.
 
@@ -9067,7 +8691,6 @@ Le Haut conseil de la famille, de l’enfance et de l’âge présente des élé
 # AFFECTÉS À LA SÉCURITÉ SOCIALE
 
 <!-- p. 334 -->
-<!-- pied-page: 334 • PLFSS 2021 - Annexe 5 -->
 
 ### 16. Revenus du capital
 
@@ -9092,7 +8715,7 @@ En application de l’article L. 136-6 du code de la sécurité sociale, les rev
 - 80 % de la valeur du logement pour le dispositif Périssol ;
 
 <!-- tableau id=p334-t486 pages=334 -->
-• amortissement jusqu’à 65 % du prix d’acquisition pour les dispositifs « Besson » et « Robien recentré ».
+- **Titre** : • amortissement jusqu’à 65 % du prix d’acquisition pour les dispositifs « Besson » et « Robien recentré ».
 
 | Entrée en vigueur | En fonction des dispositifs concernés. |
 | --- | --- |
@@ -9103,7 +8726,6 @@ En application de l’article L. 136-6 du code de la sécurité sociale, les rev
 
 <!-- p. 335 -->
 <!-- entete-page: 16 Revenus du capital -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 335 -->
 
 #### Fiche n°87. Plus-values immobilières – abattements et exonérations
 
@@ -9126,7 +8748,7 @@ S’il s’agit d’une résidence principale, la plus-value immobilière est ex
 -à 9 % pour chaque année au-delà de la vingt-deuxième.
 
 <!-- tableau id=p335-t444 pages=335 -->
-L'exonération des prélèvements sociaux est donc acquise, dans le cadre de ce second dispositif, à l'issue d'un délai de détention de trente ans.
+- **Titre** : L'exonération des prélèvements sociaux est donc acquise, dans le cadre de ce second dispositif, à l'issue d'un délai de détention de trente ans.
 
 | Entrée en vigueur | Concomitante à l’assujettissement des plus-values immobilières aux prélèvements sociaux assis sur les produits de placement. |
 | --- | --- |
@@ -9139,7 +8761,6 @@ L'exonération des prélèvements sociaux est donc acquise, dans le cadre de ce 
 
 <!-- p. 336 -->
 <!-- entete-page: 16 Revenus du capital -->
-<!-- pied-page: 336 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°88. Livrets réglementés – exonération de prélèvements sociaux
 
@@ -9175,7 +8796,6 @@ Les conditions nécessaires à l’ouverture d’un livret d’épargne régleme
 
 <!-- p. 337 -->
 <!-- entete-page: 16 Revenus du capital -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 337 -->
 
 Le bénéfice de ce compte sur livret est réservé aux contribuables justifiant chaque année que le montant de leurs revenus de l'année précédant celle au titre de laquelle l'imposition est établie n'excède pas 1,8 fois les montants mentionnés au I de l'article 1417 du CGI revalorisés le cas échéant, le montant étant arrondi à l'euro supérieu (par exemple,  10 815 € au 1er janvier 2019 en métropole pour la première part de quotient familial). Par dérogation, si les revenus constatés dépassent les montants précités au titre d'une année, le bénéfice de ce compte sur livret est conservé si les revenus du contribuable sont à nouveau inférieurs à ces montants l'année suivante. Durée de l’exonération : tant que les bénéficiaires satisfont aux conditions de ressources. Livrets jeunes : limités à un par personne, ils peuvent être ouverts par toute personne physique âgée de douze à vingt-cinq ans inclus et résidant à titre habituel en France. Le livret jeune est plafonné à 1 600 euros, hors intérêts capitalisés. Durée d’exonération : tant que les bénéficiaires satisfont aux conditions d’âge. LDD : seules les personnes physiques majeures, dont le domicile fiscal est situé en France peuvent ouvrir un livret de développement durable (LDD). Il ne peut être ouvert qu'un livret par contribuable ou un pour chacun des époux ou partenaires liés par un pacte civil de solidarité, soumis à une imposition commune. Les versements sur ce livret ne peuvent excéder un plafond de 12 000 euros (article D. 221-103 du CMF). La capitalisation des intérêts peut porter sur les sommes inscrites au crédit d'un livret de développement durable au-delà de ce plafond (D. 221-104 du CMF). Durée de l’exonération : illimitée LEE : conformément à l'article 1er de la loi du 9 juillet 1984, le livret d'épargne entreprise ne peut être ouvert que par les personnes physiques domiciliées fiscalement en France. Il ne peut être ouvert qu’un livret par foyer fiscal. Le montant des sommes déposées sur ce livret ne peut excéder 45 800 euros, intérêts capitalisés non compris. Au terme d'une période d'indisponibilité des fonds d'une durée minimale de deux ans à compter de l'ouverture du livret, un prêt peut être consenti au titulaire du livret ou à une personne physique que le déposant rend cessionnaire de ses droits. Il est possible de procéder à un retrait anticipé des sommes figurant sur ce livret lorsqu’elles sont affectées, dans les six mois suivant le retrait, au financement de la création ou de la reprise d’une entreprise dont le titulaire du livret, son conjoint, son ascendant ou son descendant assure personnellement l’exploitation ou la direction. En cas de refus d'octroi de prêt ou d'une renonciation écrite du souscripteur à bénéficier de ses droits pour lui-même ou pour un éventuel cessionnaire, l'établissement dépositaire accorde au souscripteur une prime complémentaire d'épargne. Les intérêts des LEE ouverts à compter du 1er janvier 2014 sont fiscalisés et assujettis aux prélèvements sociaux. Durée de l’exonération : entre deux et cinq ans pour les LEE ouverts avant le 1er janvier 2014.
 
@@ -9189,7 +8809,6 @@ Livrets A : l’exonération des intérêts du livret A est historique. En effet
 
 <!-- p. 338 -->
 <!-- entete-page: 16 Revenus du capital -->
-<!-- pied-page: 338 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -9197,7 +8816,6 @@ L’exonération des prélèvements sociaux constitue le corollaire de l’exon�
 
 <!-- p. 339 -->
 <!-- entete-page: 16 Revenus du capital -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 339 -->
 
 <!-- tableau id=p339-t069 pages=339 -->
 | Entrée en vigueur | Livret A : 22 mai 1818 Livret Bleu : loi n°75-1242 de finances rectificative du 27 décembre 1975 ; Livret jeune : loi n°96-314 portant diverses dispositions d'ordre économique et financier (DDOEF) du 12 janvier 1996 ; LDD : loi n°83-607 du 8 juillet 1983 portant diverses dispositions relatives à la fiscalité des entreprises et à l'épargne industrielle ; LEP : loi n°82-357 du 27 avril 1982 portant création d'un régime d'épargne populaire ; LEE : loi n° 84-578 du 9 juillet 1984 sur le développement de l'initiative économique |
@@ -9209,12 +8827,11 @@ L’exonération des prélèvements sociaux constitue le corollaire de l’exon�
 
 <!-- p. 340 -->
 <!-- entete-page: 16 Revenus du capital -->
-<!-- pied-page: 340 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°89. Revenus du capital – autres dispositifs
 
 <!-- tableau id=p340-t151 pages=340 -->
-Numéro du dispositif : 22120, 23135 Réf. Annexe 2020: fiche n° 84
+- **Titre** : Numéro du dispositif : 22120, 23135 Réf. Annexe 2020: fiche n° 84
 
 | Dispositif | Description | Données chiffrées | Base juridique |
 | --- | --- | --- | --- |
@@ -9224,7 +8841,6 @@ Numéro du dispositif : 22120, 23135 Réf. Annexe 2020: fiche n° 84
 
 <!-- p. 341 -->
 <!-- entete-page: 16 Revenus du capital -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 341 -->
 
 #### Fiche n°90. Exonération de CSG et de CRDS au profit des personnes affiliées au régime de sécurité sociale d’un État de l’espace économique européen (EEE) ou en Suisse
 
@@ -9247,14 +8863,13 @@ En application des I ter des articles L. 136-6 et L. 136-7 du code de la sécuri
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- pied-page: 342 • PLFSS 2021 - Annexe 5 -->
 
 ### 17. Taxe sur les salaires
 
 #### Fiche n°91. Exemptions d’assiette de taxe sur les salaires
 
 <!-- tableau id=p342-t198 pages=342-343 -->
-Numéro du dispositif : 23120 Réf. Annexe 2020 : fiche n° 86
+- **Titre** : Numéro du dispositif : 23120 Réf. Annexe 2020 : fiche n° 86
 
 | Description | Données chiffrées | Base juridique |
 | --- | --- | --- |
@@ -9279,11 +8894,9 @@ Numéro du dispositif : 23120 Réf. Annexe 2020 : fiche n° 86
 
 <!-- p. 343 -->
 <!-- entete-page: 17 Taxe sur les salaires -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 343 -->
 
 <!-- p. 344 -->
 <!-- entete-page: 17 Taxe sur les salaires -->
-<!-- pied-page: 344 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°92. Taxe sur les salaires – taux spécifiques applicables dans les DOM
 
@@ -9329,12 +8942,11 @@ Les dispositions instituant la taxe sur les salaires en 1971 prévoyaient la non
 
 <!-- p. 345 -->
 <!-- entete-page: 17 Taxe sur les salaires -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 345 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
 <!-- tableau id=p345-t100 pages=345 -->
-Aucun autre dispositif.
+- **Titre** : Aucun autre dispositif.
 
 | Entrée en vigueur | Création de la taxe sur les salaires |
 | --- | --- |
@@ -9345,7 +8957,6 @@ Aucun autre dispositif.
 
 <!-- p. 346 -->
 <!-- entete-page: 17 Taxe sur les salaires -->
-<!-- pied-page: 346 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°93. Abattement et crédit d’impôt de taxe sur les salaires au profit des organismes à but non lucratif
 
@@ -9369,7 +8980,6 @@ L’abattement de taxe sur les salaires, initialement créé au profit des assoc
 
 <!-- p. 347 -->
 <!-- entete-page: 17 Taxe sur les salaires -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 347 -->
 
 <!-- tableau id=p347-t069 pages=347 -->
 |  |  |
@@ -9381,7 +8991,6 @@ L’abattement de taxe sur les salaires, initialement créé au profit des assoc
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- pied-page: 348 • PLFSS 2021 - Annexe 5 -->
 
 ### 18. Contribution sociale de solidarité des sociétés
 
@@ -9409,7 +9018,6 @@ Les taux plafonnés relatifs aux entreprises de commerce international, aux entr
 
 <!-- p. 349 -->
 <!-- entete-page: 18 Contribution sociale de solidarité des sociétés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 349 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -9425,7 +9033,6 @@ La loi de financement rectificative de la sécurité sociale pour 2014 a instaur
 
 <!-- p. 350 -->
 <!-- entete-page: 18 Contribution sociale de solidarité des sociétés -->
-<!-- pied-page: 350 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°95. Exclusion de l’assiette de la contribution sociale de solidarité des sociétés (C3S) des cotisations, primes et acceptations provenant des contrats d’assurance maladie solidaires et responsables
 
@@ -9459,7 +9066,6 @@ Jusqu’en 2005, les mutuelles et les institutions de prévoyance n’étaient p
 
 <!-- p. 351 -->
 <!-- entete-page: 18 Contribution sociale de solidarité des sociétés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 351 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -9479,7 +9085,6 @@ Depuis 2012, les garanties afférentes aux contrats solidaires et responsables s
 
 <!-- p. 352 -->
 <!-- entete-page: 18 Contribution sociale de solidarité des sociétés -->
-<!-- pied-page: 352 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°96. Exonération de contribution sociale de solidarité des sociétés (C3S) pour les coopératives
 
@@ -9515,7 +9120,6 @@ L’article L. 651-1 (devenu l’article L. 137-30) du code de la sécurité soc
 
 <!-- p. 353 -->
 <!-- entete-page: 18 Contribution sociale de solidarité des sociétés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 353 -->
 
 <!-- tableau id=p353-t069 pages=353 -->
 | Entrée en vigueur | 1er janvier 2015 |
@@ -9527,7 +9131,6 @@ L’article L. 651-1 (devenu l’article L. 137-30) du code de la sécurité soc
 
 <!-- p. 354 -->
 <!-- entete-page: 18 Contribution sociale de solidarité des sociétés -->
-<!-- pied-page: 354 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°97. Abattement de contribution sociale de solidarité des sociétés (C3S)
 
@@ -9557,7 +9160,6 @@ Aucun dispositif.
 
 <!-- p. 355 -->
 <!-- entete-page: 18 Contribution sociale de solidarité des sociétés -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 355 -->
 
 <!-- tableau id=p355-t069 pages=355 -->
 |  |  |
@@ -9569,7 +9171,6 @@ Aucun dispositif.
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- pied-page: 356 • PLFSS 2021 - Annexe 5 -->
 
 ### 19. Autres impôts affectés à la sécurité sociale
 
@@ -9600,7 +9201,6 @@ L’article 22 de la loi de financement de la sécurité sociale pour 2015 a fus
 
 <!-- p. 357 -->
 <!-- entete-page: 19 Autres impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 357 -->
 
 #### Fiche n°99. Exonération et abattement de contribution sur les dépenses de promotion des médicaments et des dispositifs médicaux
 
@@ -9628,7 +9228,6 @@ Combinaison de mesures d’exonération ou d’abattements d’assiette pour les
 
 <!-- p. 358 -->
 <!-- entete-page: 19 Autres impôts affectés à la sécurité sociale -->
-<!-- pied-page: 358 • PLFSS 2021 - Annexe 5 -->
 
 - un abattement d'assiette correspondant à 30 % du CAHT réalisé au titre des médicaments orphelins, à l'exception de ceux dont le CAHT excède 30 millions d'euros (voir fiche n° 96).
 
@@ -9657,7 +9256,6 @@ Le premier aménagement de la contribution sur les dépenses de promotion prévu
 
 <!-- p. 359 -->
 <!-- entete-page: 19 Autres impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 359 -->
 
 #### Fiche n°100. Médicaments génériques et contributions pharmaceutiques
 
@@ -9689,7 +9287,6 @@ C’est à partir du milieu des années 90 que la France a initié une politique
 
 <!-- p. 360 -->
 <!-- entete-page: 19 Autres impôts affectés à la sécurité sociale -->
-<!-- pied-page: 360 • PLFSS 2021 - Annexe 5 -->
 
 ##### Recensement des autres dispositifs concourant au même objectif
 
@@ -9706,7 +9303,6 @@ Il existe par ailleurs un certain nombre d’incitations à la substitution par 
 
 <!-- p. 361 -->
 <!-- entete-page: 19 Autres impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 361 -->
 
 #### Fiche n°101. Médicaments orphelins et contributions pharmaceutiques
 
@@ -9732,7 +9328,6 @@ Pour être éligibles à ces mesures incitatives, les médicaments orphelins son
 
 <!-- p. 362 -->
 <!-- entete-page: 19 Autres impôts affectés à la sécurité sociale -->
-<!-- pied-page: 362 • PLFSS 2021 - Annexe 5 -->
 
 ##### Règles de cumul
 
@@ -9752,7 +9347,6 @@ Comme précisé ci-dessus, une mesure spécifique aux médicaments orphelins est
 
 <!-- p. 363 -->
 <!-- entete-page: 19 Autres impôts affectés à la sécurité sociale -->
-<!-- pied-page: PLFSS 2021 - Annexe 5 • 363 -->
 
 <!-- tableau id=p363-t069 pages=363 -->
 |  |  |
@@ -9765,7 +9359,6 @@ Comme précisé ci-dessus, une mesure spécifique aux médicaments orphelins est
 
 <!-- p. 364 -->
 <!-- entete-page: 19 Autres impôts affectés à la sécurité sociale -->
-<!-- pied-page: 364 • PLFSS 2021 - Annexe 5 -->
 
 #### Fiche n°102. Réduction d’assiette pour certaines spécialités pharmaceutiques de la contribution relative à la vente en gros
 

@@ -182,9 +182,9 @@ Si l’on additionne les deux décrets d’avance et la LFR, les ouvertures de c
 | Fonds de concours et attribution de produits | 0,07 |  | 128,54 | 0,00 |  | 128,61 | 128,61 |
 | Total des crédits disponibles | 1 417,45 | 5 161,21 | 638,83 | 472,13 | 0 | 7 689,62 | 7 689,62 |
 | Crédits consommés | 1 397,55 | 5 161,08 | 588,77 | 470,56 |  | 7 617,96 | 7 617,96 |
-<!-- /tableau -->
 
-Source : DGCS, DHUP, SGCIV
+- **Source** : DGCS, DHUP, SGCIV
+<!-- /tableau -->
 
 [^2]: 2 Pour le programme 147, les annulations d’AE relatives au PNRU, qui relèvent d’un apurement comptable, ont ici été neutralisées.
 
@@ -204,10 +204,8 @@ Sur le programme 135, on observe en revanche une sous-consommation de 132,2 M€
 
 #### 2- L’évolution des crédits exécutés par rapport à 2012
 
-###### Crédits exécutés en 2012 et 2013 (hors titre 2)
-
 <!-- tableau id=p011-t210 pages=11 -->
-Crédits exécutés en 2012 et 2013 (hors titre 2)
+- **Titre** : Crédits exécutés en 2012 et 2013 (hors titre 2)
 
 | crédits exécutés en M€ | AE 2012 | AE 2013 | évol. | CP 2012 | CP 2013 | Evol. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -413,7 +411,7 @@ Les autres dépenses de fonctionnement restent limitées mais en hausse par rapp
 #### 1 - Caractéristiques des dépenses d’intervention
 
 <!-- tableau id=p021-t267 pages=21 -->
-Les dépenses d’intervention, qui constituent l’essentiel des crédits de la mission, relèvent essentiellement de la catégorie des dépenses « de guichet ».
+- **Titre** : Les dépenses d’intervention, qui constituent l’essentiel des crédits de la mission, relèvent essentiellement de la catégorie des dépenses « de guichet ».
 
 | En M€ | Dépenses de guichet | Montant 2013 |  |
 | --- | --- | --- | --- |
@@ -428,19 +426,17 @@ Les dépenses d’intervention, qui constituent l’essentiel des crédits de la
 | › | Autres dépenses |  | 86,89 |
 |  | Total dépenses discrétionnaires |  | 899,32 |
 | Total dépenses d’intervention |  |  | 7 550,26 |
-<!-- /tableau -->
 
-Source : DHUP, DGCS et SG-CIV, calculs Cour
+- **Source** : DHUP, DGCS et SG-CIV, calculs Cour
+<!-- /tableau -->
 
 Les dépenses d’hébergement et de logement portées par le programme 177, qui figuraient dans la NEB 2012 sous la rubrique des dépenses discrétionnaires, sont en 2013 rattachées à la catégorie des dépenses de guichet, par suite du changement de classification opéré par le responsable de programme. Le contrôleur budgétaire et comptable ministériel auprès des ministères sociaux estime toutefois qu’en ce qui concerne les dépenses d’intervention du programme 177, la notion de dépenses de guichet n’apparaît pas adaptée, à l’exception des dépenses d’allocation de logement temporaire (ALT1).
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-#### 2 - L’évolution des dépenses d’intervention depuis 2011
-
 <!-- tableau id=p022-t197 pages=22 -->
-2 -  L’évolution des dépenses d’intervention depuis 2011
+- **Titre** : 2 -  L’évolution des dépenses d’intervention depuis 2011
 
 | En M€ | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -456,9 +452,9 @@ Les dépenses d’hébergement et de logement portées par le programme 177, qui
 | › autres dépenses discrétionnaires | 74,1 | 83,5 | 86,89 |
 | Total dépenses discrétionnaires | 979,1 | 765,4 | 899,32 |
 | Total dépenses d'intervention | 7 860,80 | 7 981,48 | 7 550,26 |
-<!-- /tableau -->
 
-Source : DGCS16, SG-CIV, DHUP. Calculs Cour
+- **Source** : DGCS16, SG-CIV, DHUP. Calculs Cour
+<!-- /tableau -->
 
 Le programme 147 voit ses dépenses d’intervention baisser de 8 % en 2013. Pour les dépenses discrétionnaires de ce programme, essentiellement portées par l’ACSé, la baisse s’établit à 15 % depuis 2011 et dépasse l’objectif fixé par le triennal. Les dépenses de guichet du programme 147, relatives aux compensations d’exonération de charges sociales en ZFU/ZRU, ont diminué de 28% depuis 2011, en lien avec la réforme opérée en 2008. Toutefois, les montants versés en 2013 sont inférieurs aux dépenses prévisionnelles (cf. supra).
 
@@ -536,7 +532,7 @@ Les dépenses d’intervention de l’ACSé sont en revanche en baisse sur l’e
 La mission est caractérisée par le poids important de ses dépenses fiscales : 63 dépenses lui sont rattachées, pour un coût évalué à 13,5 Md€ en 2013. La majorité d’entre elles (44) sont liées au programme 135. En effet, la diversité des impositions perçues sur le patrimoine immobilier a favorisé la multiplication des dispositifs dérogatoires visant à contribuer aux objectifs de la politique du logement.
 
 <!-- tableau id=p027-t346 pages=27 -->
-Les mesures les plus importantes (dont le coût dépasse 100 M€) sont présentées dans le tableau ci-après. Elles représentent 94% du coût total des dépenses fiscales de la mission.
+- **Titre** : Les mesures les plus importantes (dont le coût dépasse 100 M€) sont présentées dans le tableau ci-après. Elles représentent 94% du coût total des dépenses fiscales de la mission.
 
 | Dépense | Libellé | Montants en M€ › 2011 | Montants en M€ › 2012 | Montants en M€ › 2013 | Evol. 2012/ 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -553,9 +549,9 @@ Les mesures les plus importantes (dont le coût dépasse 100 M€) sont présent
 | 220 102 | Exonération au titre des ZFU 3ème génération | 130 | 145 | 160 | \+10,3% |
 | 110 250 | Réduction d’IR dans le secteur LMNP | 56 | 104 | 150 | \+44,2% |
 | 210 321 | Eco-prêt à taux zéro | 70 | 90 | 100 | \+11,1% |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale, calculs Cour des comptes
+- **Source** : Direction de la législation fiscale, calculs Cour des comptes
+<!-- /tableau -->
 
 #### 2- Les réformes intervenues en 2013
 
@@ -680,9 +676,9 @@ territoires »
 | plafond initial (a) | 7, 803 | 7,772 | 7, 780 |
 | crédits ouverts LFI (b) | 7,997 | 8,122 |  |
 | écart (b-a) | 0,194 | 0,350 |  |
-<!-- /tableau -->
 
-Source : Lettre plafond et documents annexés à la loi de finances 2013 et 2014
+- **Source** : Lettre plafond et documents annexés à la loi de finances 2013 et 2014
+<!-- /tableau -->
 
 Pour le programme 177, cette évolution s’explique par le rebasage des crédits nécessaires au financement des mesures du plan pluriannuel de lutte contre la pauvreté. Cet effort mérite d’être souligné, au regard de l’évolution des crédits du budget général. Toutefois, compte tenu de l’exécution 2013 (1 414,64 M€), et particulièrement de la dérive des dépenses d’hébergement d’urgence, il est à craindre que les crédits autorisés en LFI 2014 (1 315,84 M€) ne suffisent pas. Un déficit de 50 à 80 M€ risque d’apparaître.
 

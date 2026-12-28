@@ -248,10 +248,8 @@ En sens inverse, notamment :
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : La programmation initiale (en M€)
-
 <!-- tableau id=p014-t194 pages=14 -->
-Tableau n° 1 :  La programmation initiale (en M€)
+- **Titre** : Tableau n° 1 :  La programmation initiale (en M€)
 
 | en M€ | LFI 2016 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -287,9 +285,9 @@ Tableau n° 1 :  La programmation initiale (en M€)
 | programme 155 (hors T2) | 138,91 | -34,38 |  | -0,32 | 104,21 |
 | Total mission | 11 701,32 | 1 752,44 | -359,71 | 2 363,73 | 15 457,77 |
 | Total mission hors CAS | 11 511,27 | 1 752,79 | -359,79 | 2 362,30 | 15 266,56 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires.
+- **Source** : Cour des comptes, d’après les documents budgétaires.
+<!-- /tableau -->
 
 - la mutualisation des moyens de fonctionnement courant des services déconcentrés placés sous l’autorité des préfets implique un transfert de 31 M€ du programme 155 vers le programme 333 « Moyens mutualisés des administrations déconcentrées » (mission Direction de l’action du Gouvernement) au titre des directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) ;
 
@@ -383,10 +381,8 @@ Le même constat s’applique au PACEA (23 M€).
 
 Les crédits ouverts sur la mission s’établissent au total à 15 994 M€ en AE et 15 946 M€ en CP, ce qui correspond respectivement à une baisse de 2,7 % et à une hausse de 3,2 % par rapport à la LFI. Les ouvertures d’AE sur le programme 102 au titre des contrats aidés (548 M€ en loi de finances rectificative (LFR)) sont plus que compensées par des annulations sur le programme 103 au titre de la prime à l’embauche (- 987 M€ en décrets d’avance et décret d’annulation). En CP, les outils d’auto-assurance permettent de financer par redéploiement une partie des dépenses non budgétées au titre des contrats aidés, et ainsi de limiter les inscriptions en LFR à 189 M€. Sur le programme 103, les dépenses supplémentaires liées à la non prise en compte, en LFI, de la prolongation du plan « 500 000 formations » sur 2017 sont financées par des reports (262 M€ en CP) et par des redéploiements à partir de la prime à l’embauche en TPE-PME.
 
-###### Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p018-t394 pages=18 -->
-Tableau n° 2 :  Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 2 :  Des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ | Programme 102 AE CP | Programme 102 AE CP | Programme 103 AE CP | Programme 103 AE CP | Programme 111 AE CP | Programme 111 AE CP | Programme 155 AE CP | Programme 155 AE CP | Total Mission AE CP | Total Mission AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -408,9 +404,9 @@ Tableau n° 2 :  Des crédits initiaux aux crédits consommés (en M€)
 | › Annulations ( d ) |  |  | -987,39 | -207,10 | -1,00 | -1,00 | -13,85 | -15,14 |  |  |
 | Crédits disponibles | 7 608,68 | 7 802,33 | 7 598,94 | 7 204,41 | 45,79 | 90,21 | 694,09 | 694,35 | 15 947,50 | 15 791,30 |
 | Crédits consommés | 7 441,67 | 7 688,30 | 7 458,78 | 7 120,21 | 44,06 | 84,37 | 683,61 | 686,75 | 15 628,12 | 15 579,63 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires et les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après les documents budgétaires et les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 Les montants finalement exécutés s’établissent à 15 628 M€ en AE et 15 580 M€ en CP, soit 98 % des crédits ouverts.
 
@@ -735,10 +731,8 @@ On notera toutefois que l’impact de la suppression du FNSA, s’il a bien ét�
 <!-- p. 33 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 33 -->
 
-###### Tableau n° 3 : Écart entre l’exécution 2017 et la norme de dépense issue de la LPFP pour 2014 à 2019
-
 <!-- tableau id=p033-t206 pages=33 -->
-Tableau n° 3 : Écart entre l’exécution 2017 et la norme de dépense issue de la LPFP pour 2014 à 2019
+- **Titre** : Tableau n° 3 : Écart entre l’exécution 2017 et la norme de dépense issue de la LPFP pour 2014 à 2019
 
 | En CP (Md€) | 2017 |
 | --- | --- |
@@ -750,9 +744,9 @@ Tableau n° 3 : Écart entre l’exécution 2017 et la norme de dépense issue d
 | Contribution de la mission au CAS pensions (e) | 0,19 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 15,38 |
 | Ecart Exécution-LPFP (III=I-II) | -3,75 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires.
+- **Source** : Cour des comptes, d’après les documents budgétaires.
+<!-- /tableau -->
 
 ##### 1.3.3 La prise en compte de l’ensemble des moyens alloués aux politiques publiques du travail et de l’emploi
 
@@ -852,10 +846,8 @@ L’effort de maîtrise des effectifs de l’État se traduit pour la mission, d
 
 En exécution, ces objectifs ont été atteints et même dépassés, compte tenu notamment de la sous-exécution du schéma d’emplois.
 
-###### Tableau n° 4 : Plafond et schéma d’emplois 2015-2017
-
 <!-- tableau id=p037-t446 pages=37 -->
-Tableau n° 4 : Plafond et schéma d’emplois 2015-2017
+- **Titre** : Tableau n° 4 : Plafond et schéma d’emplois 2015-2017
 
 | en ETPT | 2015 | 2016 | 2017 | Evolution 2017/2016 |
 | --- | --- | --- | --- | --- |
@@ -872,9 +864,9 @@ Tableau n° 4 : Plafond et schéma d’emplois 2015-2017
 | dont sorties pour retraite | 347 | 340 | 306 | 399 |
 | Entrées | 452 | 537 | 406 | 559 |
 | Variation des ETP (entrées moins sorties totales) | -173 | -138 | -150 | -263 |
-<!-- /tableau -->
 
-Source : DFAS.
+- **Source** : DFAS.
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
@@ -974,10 +966,8 @@ Les dépenses de fonctionnement (titre 3) s’établissent en 2017 à 1 711 M€
 <!-- p. 41 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 41 -->
 
-###### Tableau n° 5 : Dépenses de fonctionnement (titre 3)
-
 <!-- tableau id=p041-t194 pages=41 -->
-Tableau n° 5 : Dépenses de fonctionnement (titre 3)
+- **Titre** : Tableau n° 5 : Dépenses de fonctionnement (titre 3)
 
 | En M€ | Exéc. 2015 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -991,9 +981,9 @@ Tableau n° 5 : Dépenses de fonctionnement (titre 3)
 | CP | 112,14 | 93,67 | 103,94 | 66,20 |
 | Total - AE | 1 747,51 | 1 730,62 | 1 756,70 | 1 711,37 |
 | CP | 1 780,81 | 1 742,99 | 1 770,64 | 1 726,37 |
-<!-- /tableau -->
 
-Source : Chorus.
+- **Source** : Chorus.
+<!-- /tableau -->
 
 Hors SCSP, les dépenses de fonctionnement sur la mission Travail et emploi sont limitées à 61 M€ en AE et 76 M€ en CP. Elles concernent en premier lieu le programme 155 (48 M€ en AE et 51 M€ en CP) – étant précisé qu’en outre, au titre de la mutualisation des fonctions supports des ministères sociaux, 24 M€ en AE et 36 M€ en CP ont été transférés en gestion vers le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » de la mission Solidarité, insertion et égalité des chances.
 
@@ -1067,10 +1057,8 @@ Les dépenses discrétionnaires s’établissent quant à elles à 5 529 M€, e
 <!-- p. 45 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 45 -->
 
-###### Tableau n° 6 : Principaux dispositifs d’intervention (coûts complets)
-
 <!-- tableau id=p045-t194 pages=45 -->
-Tableau n° 6 : Principaux dispositifs d’intervention (coûts complets)
+- **Titre** : Tableau n° 6 : Principaux dispositifs d’intervention (coûts complets)
 
 | En CP en M€ | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 | 2017 /2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1112,9 +1100,9 @@ Tableau n° 6 : Principaux dispositifs d’intervention (coûts complets)
 | Programme 111 (études, FACT et soutien négo collective) | 8,4 | 7,0 | 8,1 | 7,4 | 5,4% |
 | Dépenses réglementées (programme 111 - paritarisme) | 34 | 34 | 34 | 34 | 0,3% |
 | Total des dépenses d'intervention | 9 209 | 10 704 | 12 862 | 13 200 | 23,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 ##### 2.3.1 Les principaux dispositifs du programme 102
 
@@ -1216,10 +1204,8 @@ Or, la mission menée conjointement par l’inspection générale des affaires s
 <!-- p. 51 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 51 -->
 
-###### Tableau n° 7 : Insertion par l’activité économique
-
 <!-- tableau id=p051-t193 pages=51 -->
-Tableau n° 7 : Insertion par l’activité économique
+- **Titre** : Tableau n° 7 : Insertion par l’activité économique
 
 |  | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 › LFI | 2017 › réalisé |
 | --- | --- | --- | --- | --- | --- |
@@ -1253,10 +1239,9 @@ Tableau n° 7 : Insertion par l’activité économique
 | Coût budgétaire pour l'Etat (CP en M€) | 365,9 | 815,7 | 765,7 | 998,5 | 1 018,8 |
 | Nombre d'ETP conventionnés | n.c | 67 106 | 68 626 | 65 985 | 69 672 |
 
-* Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP.
+- **Note** : * Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP.
+- **Source** : Cour des comptes, d’après les documents budgétaires et les réponses au questionnaire adressé à l’administration.
 <!-- /tableau -->
-
-Source : Cour des comptes, d’après les documents budgétaires et les réponses au questionnaire adressé à l’administration.
 
 Les résultats obtenus en termes d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique sont très variables selon le type de structure. Ils ressortent globalement en progression, mais demeurent inférieurs aux objectifs fixés dans le cadre des projets annuels de performance. En tout état de cause, ces indicateurs donnent une indication quant à la situation des personnes à court terme uniquement, et ils varient selon la conjoncture. De plus, ils ne permettent pas d’apprécier les effets du profil des personnes concernées et de leur éloignement relatif à l’emploi. Sans comparaison avec des individus témoins, ils constituent donc une mesure très imparfaite de l’efficacité des dispositifs.
 
@@ -1279,10 +1264,8 @@ Les missions locales ont pour objet de favoriser l’insertion sociale et profes
 
 ###### Tableau n° 8 : Financements des missions locales
 
-###### sur le programme 102
-
 <!-- tableau id=p052-t499 pages=52 -->
-sur le programme 102
+- **Titre** : sur le programme 102
 
 | En CP (M€) | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 › LFI | 2017 › réalisé |
 | --- | --- | --- | --- | --- | --- |
@@ -1301,10 +1284,9 @@ sur le programme 102
 | Actions de parrainage | 3,0 | 4,4 | 4,0 | 7,5 | 4,8 |
 | TOTAL | 1 322,5 | 1 689,6 | 1 733,3 | 1 600,2 | 1 513,2 |
 
-* En 2014, 16,6 M€ d'allocations au titre de la garantie-jeune ont été financés sur la trésorerie de l'ASP.
+- **Note** : * En 2014, 16,6 M€ d'allocations au titre de la garantie-jeune ont été financés sur la trésorerie de l'ASP.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
 <!-- /tableau -->
-
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
 
 <!-- p. 53 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 53 -->
@@ -1415,10 +1397,8 @@ et à Pôle emploi (121 M€) ; − 499 M€ versés en 2017 dans le cadre du d�
 
 ###### Tableau n° 9 : Coût consolidé du plan « 500 000 formations »
 
-###### et de sa prolongation sur 2017
-
 <!-- tableau id=p057-t392 pages=57 -->
-et de sa prolongation sur 2017
+- **Titre** : et de sa prolongation sur 2017
 
 |  | Consommation AE (en €) › 2016 | Consommation AE (en €) › 2017 | Consommation AE (en €) › Total | Consommation CP (en €) › 2016 | Consommation CP (en €) › 2017 | Consommation CP (en €) › Total | Reste à exécuter › AE | Reste à exécuter › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,9 +1409,9 @@ et de sa prolongation sur 2017
 | dont Conseils régionaux |  | 249,1 | 249,1 |  | 117,8 | 117,8 | 15,0 | 146,2 |
 | Pôle emploi |  | 244,3 | 244,3 |  | 73,3 | 73,3 | 0,0 | 171,0 |
 | Total | 987,4 | 504,6 | 1 491,9 | 399,3 | 690,4 | 1 089,8 | 0,2 | 402,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 Le montant des restes à payer en 2018 devrait s’établir entre 380 M€ et 400 M€ :
 
@@ -1486,10 +1466,8 @@ En 2017, les financements versés à l’AFPA se sont élevés à 148 M€ en CP
 
 ###### Tableau n° 10 : Détail des mesures de soutien « exceptionnelles »
 
-###### prises par l’État en faveur de l’AFPA depuis 2012
-
 <!-- tableau id=p060-t435 pages=60 -->
-prises par l’État en faveur de l’AFPA depuis 2012
+- **Titre** : prises par l’État en faveur de l’AFPA depuis 2012
 
 | Année(s) | Mesure | Montant |
 | --- | --- | --- |
@@ -1499,9 +1477,9 @@ prises par l’État en faveur de l’AFPA depuis 2012
 | ››› 2016 | Subvention exceptionnelle | 50 M€ |
 | ››› 2017 | Subvention exceptionnelle | 33 M€ |
 | Total |  | 536 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 Il est à noter que ces diverses mesures de soutien s’inscrivent dans un cadre juridique fragile du point de vue du droit à la concurrence car elles pourraient s’apparenter à des aides d’État.
 
@@ -1566,10 +1544,8 @@ Créé par la loi du 6 août 2015 pour la croissance, l'activité et l'égalité
 
 Les dépenses d’investissement et les opérations financières sont retracées dans le tableau ci-dessous. Elles représentent de faibles montants.
 
-###### Tableau n° 11 : Dépenses d’investissement et opérations financières
-
 <!-- tableau id=p063-t595 pages=63 -->
-Tableau n° 11 : Dépenses d’investissement et opérations financières
+- **Titre** : Tableau n° 11 : Dépenses d’investissement et opérations financières
 
 | En M€ | Exéc. 2015 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -1579,9 +1555,9 @@ Tableau n° 11 : Dépenses d’investissement et opérations financières
 | › CP | 0,46 | -20,00 | 6,11 | 8,86 |
 | Total - AE | 3,39 | -17,07 | 6,11 | 6,12 |
 | CP | 4,61 | -16,79 | 6,11 | 9,09 |
-<!-- /tableau -->
 
-Source : Chorus.
+- **Source** : Chorus.
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
@@ -1607,10 +1583,8 @@ Les concours de la mission aux opérateurs, principalement constitués de dépen
 <!-- p. 65 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 65 -->
 
-###### Tableau n° 12 : Concours aux opérateurs* de l’État
-
 <!-- tableau id=p065-t194 pages=65 -->
-Tableau n° 12 : Concours aux opérateurs* de l’État
+- **Titre** : Tableau n° 12 : Concours aux opérateurs* de l’État
 
 | En M€ | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -1620,19 +1594,17 @@ Tableau n° 12 : Concours aux opérateurs* de l’État
 | Dotations en fonds propres | 0,0 | 4,8 | 6,1 | 5,9 |
 | ITAF | 1 147,7 | 1 200,1 | 1 473,0 | 1 471,8 |
 | Total | 9 002,5 | 10 204,1 | 10 958,7 | 11 047,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration. * Pôle emploi, Fonds de solidarité, ASP (pour les dispositifs rattachés à la mission), EPIDE, Centre Inffo, INTEFP, CEE (jusqu’en 2016), ANACT, ANSèS (pour les dispositifs rattachés à la mission) et CEREQ.
+- **Source** : Cour des comptes, d’après Chorus et les réponses au questionnaire adressé à l’administration. * Pôle emploi, Fonds de solidarité, ASP (pour les dispositifs rattachés à la mission), EPIDE, Centre Inffo, INTEFP, CEE (jusqu’en 2016), ANACT, ANSèS (pour les dispositifs rattachés à la mission) et CEREQ.
+<!-- /tableau -->
 
 Les effectifs sous plafond des opérateurs rattachés à titre principal à la mission s’établissent à 48 161 ETP en LFI 2017, en très légère hausse par rapport à 2016, compte tenu de l’augmentation de capacité de l’EPIDE (+ 78 ETP), partiellement compensée par la disparition du CEE en tant qu’opérateur autonome (- 65 ETP).
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Emplois des opérateurs
-
 <!-- tableau id=p066-t194 pages=66 -->
-Tableau n° 13 : Emplois des opérateurs
+- **Titre** : Tableau n° 13 : Emplois des opérateurs
 
 |  | en ETPT | 2015 | 2016 | 2017 | Evolution 2017/2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1672,9 +1644,9 @@ Tableau n° 13 : Emplois des opérateurs
 | › | Exécution | 483 | 645 | nd | n.d |
 | › | Ecart | n.a | n.a | n.a |  |
 | › | Hors plafond (exé) | n.a | n.a | n.a | n.a |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 ##### 2.5.1 Pôle emploi
 
@@ -1687,10 +1659,8 @@ La SCSP s’établit à 1 508 M€, soit le montant prévu en LFI majoré de 0,5
 
 Les transferts continuent d’augmenter fortement : + 55 % par rapport à la LFI et + 34 % par rapport à 2016. Cette évolution correspond essentiellement à l’impact du plan « 500 000 formations » et de sa prolongation en 2017 (voir ci-dessus). Il est à noter qu’elle ressort imparfaitement de la présentation des opérateurs incluse dans le rapport annuel de performance 2016 et les projets annuels de performance 2017 et 2018 de la mission9.
 
-###### Tableau n° 14 : Concours de la mission à Pôle emploi
-
 <!-- tableau id=p067-t322 pages=67 -->
-Tableau n° 14 : Concours de la mission à Pôle emploi
+- **Titre** : Tableau n° 14 : Concours de la mission à Pôle emploi
 
 | En M€ | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -1699,9 +1669,9 @@ Tableau n° 14 : Concours de la mission à Pôle emploi
 | Transferts | 415,6 | 520,1 | 449,0 | 695,6 |
 | dont Plan "500 000" | 0,0 | 121,1 | 104,9 | 368,5 |
 | Total | 1 924,6 | 2 001,5 | 1 959,4 | 2 205,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 Par ailleurs, la dette de l’État (ministère de l’Intérieur) au titre de l’ATA versée aux demandeurs d’asile (jusqu’au 1er novembre 201510) ainsi qu’aux expatriés et aux apatrides (jusqu’au 1er septembre 201711) est en cours d’apurement. Pôle emploi a d’ores et déjà reçu 177 M€ à ce titre en 2017. Au 18 janvier 2018, le montant de la dette (gestion du stock) s’établit à 9,7 M€ hors régularisation des frais de gestion.
 
@@ -1726,19 +1696,17 @@ Cette dernière est en baisse de 15 % par rapport à la LFI et de 23 % par rappo
 
 - de la suppression du FNSA, précédemment bénéficiaire de 15,2 % de la CES (soit 219 M€ perçus en 2016).
 
-###### Tableau n° 15 : Concours de la mission au Fonds de solidarité
-
 <!-- tableau id=p068-t307 pages=68 -->
-Tableau n° 15 : Concours de la mission au Fonds de solidarité
+- **Titre** : Tableau n° 15 : Concours de la mission au Fonds de solidarité
 
 | En M€ | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
 | Transferts | 1 601,3 | 1 473,2 | 1 333,0 | 1 136,9 |
 | ITAF | 1 147,7 | 1 200,1 | 1 473,0 | 1 471,8 |
 | Total | 2 749,0 | 2 673,3 | 2 806,0 | 2 608,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 Conformément notamment à une recommandation de la Cour12, l’article 143 de la LFR pour 2016 a prévu le transfert de la mission de recouvrement de la CES au réseau des URSSAF et la liquidation du Fonds de solidarité au 31 décembre 2017. Le décret fixant les modalités de cette liquidation a été promulgué le 22 décembre 2017. Il prévoit la nomination d’un liquidateur pour une période de six mois à compter du 1er janvier 2018, afin d’apurer les engagements en cours. Au terme de ce processus – qui pourra être repoussé dans l’hypothèse où l’ensemble des opérations n’auraient pu être menées à bien d’ici au 30 juin 2018 –, les droits et obligations du Fonds de solidarité seront transférés à l’État.
 
@@ -1765,10 +1733,8 @@ Les concours de la mission Travail et emploi s’élèvent en 2017 à 6 140 M€
 
 - 53 M€ de SCSP et 3 M€ de subvention d’investissement (dotation en fonds propres) financées sur le programme 102.
 
-###### Tableau n° 16 : Concours de la mission à l’ASP
-
 <!-- tableau id=p069-t495 pages=69 -->
-Tableau n° 16 : Concours de la mission à l’ASP
+- **Titre** : Tableau n° 16 : Concours de la mission à l’ASP
 
 | En M€ | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -1777,9 +1743,9 @@ Tableau n° 16 : Concours de la mission à l’ASP
 | programme 102 | 3 728,9 | 4 572,3 | 3 824,0 | 4 150,8 |
 | programme 103 | 454,1 | 794,9 | 2 214,5 | 1 933,1 |
 | Total | 4 231,5 | 5 429,3 | 6 094,7 | 6 140,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration.
+<!-- /tableau -->
 
 ##### 2.5.4 Les autres opérateurs
 
@@ -1792,10 +1758,8 @@ L’EPIDE est un établissement public à caractère administratif placé sous l
 
 La SCSP versée en 2017 au titre du programme 102 s’élève à 51 M€, auxquels s’ajoute une subvention d’investissement (dotation en fonds propres) de 2,9 M€. L’EPIDE est par ailleurs cofinancé par le programme 147 « Politique de la ville » (mission Politique des territoires) à hauteur de 25 M€ en 2017.
 
-###### Tableau n° 17 : Financement, activité et résultats de l’EPIDE
-
 <!-- tableau id=p070-t346 pages=70 -->
-Tableau n° 17 : Financement, activité et résultats de l’EPIDE
+- **Titre** : Tableau n° 17 : Financement, activité et résultats de l’EPIDE
 
 | En M€ | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 › LFI | 2017 › réalisé |
 | --- | --- | --- | --- | --- | --- |
@@ -2005,10 +1969,8 @@ Les objectifs attachés au dispositif de performance de la mission Travail et Em
 
 ###### Tableau n° 18 : Évolution du nombre d’objectifs et d’indicateurs
 
-###### sur la mission Travail et emploi depuis 2011
-
 <!-- tableau id=p079-t206 pages=79 -->
-sur la mission Travail et emploi depuis 2011
+- **Titre** : sur la mission Travail et emploi depuis 2011
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2022,9 +1984,9 @@ sur la mission Travail et emploi depuis 2011
 | 103 | 14 | 13 | 11 | 13 | 9 | 9 | 8 |
 | 111 | 10 | 11 | 11 | 11 | 8 | 8 | 8 |
 | 155 | 9 | 9 | 8 | 7 | 7 | 8 | 8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires (rapports annuels de performance (RAP) annexés aux projets de lois de règlement 2011 à 2016 ; projet annuel de performance (PAP) annexé au PLF pour 2017).
+- **Source** : Cour des comptes, d’après les documents budgétaires (rapports annuels de performance (RAP) annexés aux projets de lois de règlement 2011 à 2016 ; projet annuel de performance (PAP) annexé au PLF pour 2017).
+<!-- /tableau -->
 
 Ainsi, par exemple :
 
@@ -2068,10 +2030,8 @@ Les dépenses fiscales rattachées à la mission ne sont l’objet d’aucun ind
 
 Le taux de renseignement des indicateurs de la mission s’est amélioré, passant de 61 % en 2011 à 72 % en 2016. Le programme 103 présente toutefois un faible taux de renseignement (56 %), qui s’est dégradé de 8,7 points en six ans. Ces chiffres mettent en évidence une difficulté méthodologique, le dispositif de performance du programme 103 étant alimenté par des données issues d’enquêtes en décalage de deux ans par rapport à la date de présentation des indicateurs.
 
-###### Tableau n° 19 : Taux de renseignement des indicateurs
-
 <!-- tableau id=p081-t549 pages=81 -->
-Tableau n° 19 : Taux de renseignement des indicateurs
+- **Titre** : Tableau n° 19 : Taux de renseignement des indicateurs
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2079,9 +2039,9 @@ Tableau n° 19 : Taux de renseignement des indicateurs
 | › Programme 102 | 43% | 43% | 54% | 69% | 67% | 75% |
 | › Programme 103 | 64% | 92% | 73% | 69% | 56% | 56% |
 | › Programme 111 | 80% | 91% | 82% | 73% | 88% | 88% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires.
+- **Source** : Cour des comptes, d’après les documents budgétaires.
+<!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->

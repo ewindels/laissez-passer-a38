@@ -408,7 +408,7 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 <!-- entete-page: 10 Rapport sur les pensions de retraite de la fonction publique PLF 2023 -->
 
 <!-- tableau id=p010-t096 pages=10 -->
-PARTIE I : ENJEUX FINANCIERS
+- **Titre** : PARTIE I : ENJEUX FINANCIERS
 
 | 42 situations en termes de retraite 14 | professions ou statuts salariés de la branche IEG | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » CNIEG | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » CNIEG | régime de retraite additionnel |
 | --- | --- | --- | --- | --- |
@@ -445,7 +445,7 @@ Les caractéristiques démographiques de ces régimes sont proches, et marquées
 PARTIE I : ENJEUX FINANCIERS
 
 <!-- tableau id=p011-t110 pages=11 -->
-Tableau 4 : Financement de l’État vers les régimes spéciaux et vers d’autres régimes (montant en M€ en 2021)
+- **Titre** : Tableau 4 : Financement de l’État vers les régimes spéciaux et vers d’autres régimes (montant en M€ en 2021)
 
 | Régime | Caisse gestionnaire | Nombre de cotisants | Bénéficiaires Droits directs | Droits dérivés | Dépenses du régime | Financement Etat Subvention de l'Etat | Taxes affectées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -629,7 +629,7 @@ Au 31 décembre 2021, les engagements de retraites des fonctionnaires civils de 
 La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
 
 <!-- tableau id=p018-t516 pages=18 -->
-Tableau 7 : Montants des engagements selon quatre hypothèses différentes de taux d’actualisation
+- **Titre** : Tableau 7 : Montants des engagements selon quatre hypothèses différentes de taux d’actualisation
 
 | En Milliards d’euros 2021 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
@@ -637,9 +637,9 @@ Tableau 7 : Montants des engagements selon quatre hypothèses différentes de ta
 | › 31/12/2021 | 2 534 | 1 889 | 1 563 | 1 432 |
 | › dont retraités | 1 296 | 1 055 | 922 | 867 |
 | › dont actifs | 1 238 | 834 | 641 | 565 |
-<!-- /tableau -->
 
-Source : Paragraphe 25.1.1 de l’annexe au Compte général de l’État (CGE) 2021
+- **Source** : Paragraphe 25.1.1 de l’annexe au Compte général de l’État (CGE) 2021
+<!-- /tableau -->
 
 Le montant de 2 534 Md€ correspond au taux d’actualisation de -1,37 % net d’inflation (il serait de 2 454 Md€ au 31 décembre 2021 avec le taux d’actualisation retenu dans le CGE 2020 de -1,23 %, soit 314 Md€ de moins que la valeur de l’an dernier). Sur ce montant, un peu plus de 51 % des engagements concernent les agents déjà à la retraite au 31 décembre 2021. Il convient de souligner que le montant des engagements ne doit être considéré que comme un ordre de grandeur, notamment pour la partie correspondant aux droits des agents actuellement en activité, étant donné les incertitudes qui entourent nécessairement les données et les hypothèses, du fait en particulier de la variété et de la complexité des règles statutaires, des informations encore imparfaites sur les carrières, des choix de gestion à venir et de politique salariale de l’État-employeur.
 
@@ -669,15 +669,15 @@ Si la projection du besoin de financement actualisé était réalisée sur la ba
 La valeur du « besoin de financement actualisé » du régime des fonctionnaires de l’État est très sensible au taux d’actualisation retenu, comme le montre le tableau ci-après.
 
 <!-- tableau id=p019-t618 pages=19 -->
-Tableau 8 : Besoin de financement actualisé à horizon 2070 selon quatre hypothèses de taux d’actualisation
+- **Titre** : Tableau 8 : Besoin de financement actualisé à horizon 2070 selon quatre hypothèses de taux d’actualisation
 
 | Besoin de financement actualisé à horizon 2070 en Md€ 2021 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
 |  | -1,37 % | 0,00 % | 1,00 % | 1,50 % |
 |  | -92,0 | -21,2 | 6,3 | 15,3 |
-<!-- /tableau -->
 
-Source : Paragraphe 25.1.2 de l’annexe au Compte général de l’État (CGE) 2021
+- **Source** : Paragraphe 25.1.2 de l’annexe au Compte général de l’État (CGE) 2021
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Rapport sur les pensions de retraite de la fonction publique PLF 2023 -->
@@ -718,7 +718,7 @@ PARTIE I : ENJEUX FINANCIERS
 La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
 
 <!-- tableau id=p021-t175 pages=21 -->
-Tableaux 10 : Sensibilité des engagements et du besoin de financement aux taux d’actualisation
+- **Titre** : Tableaux 10 : Sensibilité des engagements et du besoin de financement aux taux d’actualisation
 
 | En Milliards d’euros 2021 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
@@ -726,20 +726,20 @@ Tableaux 10 : Sensibilité des engagements et du besoin de financement aux taux 
 | › 31/12/2021 | 50,5 | 40,8 | 35,4 | 33,2 |
 | › dont retraités | 33,5 | 28,6 | 25,7 | 24,4 |
 | › dont actifs | 17,0 | 12,2 | 9,7 | 8,7 |
+
+- **Source** : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2021
 <!-- /tableau -->
 
-Source : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2021
-
 <!-- tableau id=p021-t323 pages=21 -->
-Le besoin de financement actualisé s’élève, quant à lui, à 52,0 Md€ à horizon 2070, correspondant à l’hypothèse de taux d’actualisation égal à -1,37 % à l’horizon 2070.
+- **Titre** : Le besoin de financement actualisé s’élève, quant à lui, à 52,0 Md€ à horizon 2070, correspondant à l’hypothèse de taux d’actualisation égal à -1,37 % à l’horizon 2070.
 
 | Besoin de financement actualisé à horizon 2070 en Md€ 2021 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
 |  | -1,37 % | 0,00 % | 1,00 % | 1,50 % |
 |  | 52,0 | 40,9 | 35,0 | 32,5 |
-<!-- /tableau -->
 
-Source : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2021
+- **Source** : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2021
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Rapport sur les pensions de retraite de la fonction publique PLF 2023 -->
@@ -761,7 +761,7 @@ PARTIE I : ENJEUX FINANCIERS
 La protection sociale en matière de vieillesse des agents publics en 2021 repose sur six régimes, auxquels sont affiliés les agents en fonction de leur statut.
 
 <!-- tableau id=p024-t217 pages=24 -->
-Tableau 11 : Panorama des régimes de retraite des agents publics en 2021
+- **Titre** : Tableau 11 : Panorama des régimes de retraite des agents publics en 2021
 
 | Statut de l’agent | titulaire | titulaire | ouvrier d’État | agent non titulaire (contractuel) |
 | --- | --- | --- | --- | --- |
@@ -769,9 +769,9 @@ Tableau 11 : Panorama des régimes de retraite des agents publics en 2021
 | › Régime de base | régime de retraite de la fonction publique d’État (civils et militaires) dépenses : 55,8 Md€, retracées par le CAS Pensions. gestion : SRE. régi par le CPCMR. 2,0 M de cotisants 2,5 M de pensionnés assiette : traitement indiciaire brut. | régime de retraite des fonctionnaires hospitaliers et territoriaux dépenses : 23 Md€, retracées par la CNRACL. gestion : CDC. régi par décrets renvoyant au CPCMR 2,2 M de cotisants 1,5 M de pensionnés assiette : traitement indiciaire brut. | régime de retraite des ouvriers d'État dépenses : 1,9 Md€ (FSPOEIE) gestion : CDC. régi par décrets. 0,02 M de cotisants 0,1 M de pensionnés assiette : salaire | affiliés au régime général gestionnaire : CNAV assiette : salaire dans la limite du PASS. |
 | ›› Régime complémentaire |  |  |  | Ircantec dépenses : 3,5 Md€23 2,97 M de cotisants 2,2 M de pensionnés assiette : salaire dans la limite de huit fois le PASS |
 | ›› Régime additionnel | régime additionnel de la fonction publique (RAFP) dépenses : 0,4 Md€, gestion par l'ERAFP. assiette : primes, dans la limite de 20 % du TIB. |  |  |  |
-<!-- /tableau -->
 
-Sources : Annexes D1 et D5 du présent rapport pour les dépenses de pension et les effectifs des trois fonctions publiques et des ouvriers d’État ; rapport annuel 2020 pour l’ERAFP, et service actuariat et statistiques pour l’Ircantec. Nota : les montants indiqués ci-dessus couvrent les dépenses de pensions ou d’allocations au titre des risques vieillesse et invalidité (donc y.c . allocation temporaire d’invalidité), hors dépenses de transferts inter-régimes. PASS = plafond de la sécurité sociale.
+- **Source** : Annexes D1 et D5 du présent rapport pour les dépenses de pension et les effectifs des trois fonctions publiques et des ouvriers d’État ; rapport annuel 2020 pour l’ERAFP, et service actuariat et statistiques pour l’Ircantec. Nota : les montants indiqués ci-dessus couvrent les dépenses de pensions ou d’allocations au titre des risques vieillesse et invalidité (donc y.c . allocation temporaire d’invalidité), hors dépenses de transferts inter-régimes. PASS = plafond de la sécurité sociale.
+<!-- /tableau -->
 
 1) Les agents titulaires des trois versants de la fonction publique sont couverts, de manière identique, par un régime complet leur assurant l’équivalent d’une retraite de base et d’une retraite complémentaire (régime de l’État pour les agents de la FPE et régime de la CNRACL pour les agents de la FPT et FPH), et par un régime additionnel par points (le RAFP) qui permet d’améliorer le taux de remplacement de leurs pensions.
 
@@ -839,7 +839,7 @@ Le taux de cotisation salariale des fonctionnaires demeure cependant inférieur,
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 27 -->
 
 <!-- tableau id=p027-t182 pages=27 -->
-Tableau 12 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 12 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
 
 | régimes de droit | 2010 | 2011 | ≤ 10/2012 | > 10/2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 - 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,7 +870,7 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 <!-- entete-page: 28 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2023 -->
 
 <!-- tableau id=p028-t227 pages=28 -->
-Tableau 13 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 13 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
 
 | Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -896,7 +896,7 @@ Tableau 13 : Taux de contribution employeur des fonctionnaires et des ouvriers d
 | › 2020 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
 | 2021 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
 
-* Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
+- **Note** : * Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -1096,7 +1096,7 @@ Le solde cumulé a été initié par la loi de finances initiale pour 2006, qui 
 Le montant correspondant au solde budgétaire cumulé ne traduit pas une immobilisation de trésorerie sur un compte de l’État : il n’y a pas de « cagnotte ». Il ne peut pas non plus être utilisé pour financer d’autres types de dépenses et n’ouvre pas droit à la consommation de crédits budgétaires supplémentaires. Il permet uniquement d’assurer à chaque instant que toutes les dépenses du CAS Pensions auront été financées par des recettes préalables en lien direct avec la dépense.
 
 <!-- tableau id=p034-t220 pages=34 -->
-Tableau 18 : Solde cumulé du CAS Pensions au 31/12 de l’année (en M€)
+- **Titre** : Tableau 18 : Solde cumulé du CAS Pensions au 31/12 de l’année (en M€)
 
 |  |  | 2006 |  | 2007 |  | 2008 |  | 2009 |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 |  | 2017 |  | 2018 |  | 2019 |  | 2020 |  | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1131,7 +1131,7 @@ Enfin, la diffusion statistique en ligne sur le portail retraitesdeletat.gouv.fr
 Régime de retraite et d’invalidité des fonctionnaires civils et militaires de l’État
 
 <!-- tableau id=p036-t120 pages=36 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Code des pensions civiles et militaires de retraite (CPCMR). - Loi organique relative aux lois de finances du 1er août 2001, loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. - Article L. 824-1 du code général de la fonction publique. |  |
 | --- | --- | --- |
@@ -1201,24 +1201,24 @@ Depuis 2018, le régime est de nouveau déficitaire avec une dégradation désor
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 39 -->
 
 <!-- tableau id=p039-t112 pages=39 -->
-Tableau 19 : Évolution de la démographie de la CNRACL
+- **Titre** : Tableau 19 : Évolution de la démographie de la CNRACL
 
 | Année 1990 | Nombre de cotisants 1 459 396 | Âge moyen des cotisants 39,6 ans | Nombre de pensionnés 413 069 | dont droits directs 311 209 | Ratio démographique corrigé 4,09 |
 | --- | --- | --- | --- | --- | --- |
 | 2021 | 2 172 173 | 46,7 ans | 1 489 555 | 1 304 893 | 1,55 |
+
+- **Source** : Rapport annuel de la CNRACL et annexe tableau D-5. Nota : Effectifs au 31 décembre de l’année N.
 <!-- /tableau -->
 
-Source : Rapport annuel de la CNRACL et annexe tableau D-5. Nota : Effectifs au 31 décembre de l’année N.
-
 <!-- tableau id=p039-t231 pages=39 -->
-Tableau 20 : Évolution de la situation financière de la CNRACL
+- **Titre** : Tableau 20 : Évolution de la situation financière de la CNRACL
 
 | Année 1990 | Recettes totales 5 857 M€ | dont cotisations 5 437 M€ | Dépenses totales 5 462 M€ | dont prestations* 3 643 M€ | Résultat net 395 M€ | Réserves au 31/12 1 849 M€ |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2021 | 23 434 M€ | 22 707 M€ | 24 654 M€ | 22 953 M€ | -1 220 M€ | -493 M€ |
-<!-- /tableau -->
 
-Source : Comptes de résultat de la CNRACL * Prestations légales (vieillesse et invalidité)
+- **Source** : Comptes de résultat de la CNRACL * Prestations légales (vieillesse et invalidité)
+<!-- /tableau -->
 
 Le montant des prestations vieillesse et invalidité (y compris action sociale) s’établit à 22,9 Md€ en 2021, en progression de 3,56 % par rapport à 2020, augmentation due principalement à la croissance de l’effectif des pensionnés et à l’évolution structurelle des pensions. Au 1er janvier, les pensions de retraite ont été revalorisées de 0,4 % et celles d’invalidité de 0,1 % au 1er avril, soit 0,2 % en moyenne annuelle.
 
@@ -1232,7 +1232,7 @@ Enfin, les dépenses au titre de la compensation démographique sont en diminuti
 <!-- entete-page: 40 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2023 -->
 
 <!-- tableau id=p040-t122 pages=40 -->
-Caisse nationale de retraites des agents des collectivités locales (CNRACL) I. Données juridiques
+- **Titre** : Caisse nationale de retraites des agents des collectivités locales (CNRACL) I. Données juridiques
 
 | Textes de référence | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) |
 | --- | --- | --- | --- |
@@ -1576,7 +1576,7 @@ La valeur d’acquisition du point, fixé initialement à 1 € en 2005, a été
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 45 -->
 
 <!-- tableau id=p045-t112 pages=45 -->
-Tableau 22 : Paramètres du régime entre 2005 et 2021
+- **Titre** : Tableau 22 : Paramètres du régime entre 2005 et 2021
 
 | Année |  | 2005 |  | 2006 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1591,9 +1591,9 @@ Tableau 22 : Paramètres du régime entre 2005 et 2021
 | Valeur d’acquisition | 1,08500 € |  | 1,09585 € |  | 1,1452 € |  | 1,1967 € |  | 1,2003 € | 1,2123 € | 1,2317 € | 1,2452 € | 1,2502 € | 1,2740 € |
 | › Valeur de service | 0,04421 € |  | 0,04465 € |  | 0,04465 € |  | 0,04474 € |  | 0,04487 € | 0,04532 € | 0,04605 € | 0,04656 € | 0,04675 € | 0,04764 € |
 | › Rendement technique | 4,075 % |  | 4,075% |  | 3,899% |  | 3,739% |  | 3,738% | 3,738% | 3,738% | 3,738% | 3,739 % | 3,739 % |
-<!-- /tableau -->
 
-Source : Rapport annuel 2021 du RAFP.
+- **Source** : Rapport annuel 2021 du RAFP.
+<!-- /tableau -->
 
 #### II.4.b Financement et évolution de la gestion financière
 
@@ -1648,7 +1648,7 @@ L’établissement a dorénavant la possibilité de poursuivre la diversificatio
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 47 -->
 
 <!-- tableau id=p047-t127 pages=47 -->
-Établissement de retraite additionnelle de la fonction publique (ERAFP) I. Données juridiques
+- **Titre** : Établissement de retraite additionnelle de la fonction publique (ERAFP) I. Données juridiques
 
 | Textes de référence | - Article 76 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites. - Décret n°2004-569 du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique. - Arrêté du 26 novembre 2004 portant application du décret n°2004-569. | - Article 76 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites. - Décret n°2004-569 du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique. - Arrêté du 26 novembre 2004 portant application du décret n°2004-569. |
 | --- | --- | --- |
@@ -1751,7 +1751,7 @@ Au 31 décembre 2021, le fonds comptait 95 372 pensionnés dont 3 097 nouvelles 
 Ce régime se caractérise notamment par la baisse progressive de l’effectif des cotisants (19 655 au 31 décembre 2021 contre 21 147 au 31 décembre 2020) plus rapide que celle de l’effectif des pensionnés, conduisant à une dégradation régulière de son ratio démographique corrigé, qui s’établit en 2021 à 0,24 cotisant pour 1 retraité contre 0,26 en 2020, soit l’un des plus faibles du champ des régimes spéciaux.
 
 <!-- tableau id=p050-t731 pages=50 -->
-Le FSPOEIE compte, au 31 décembre 2021, 365 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
+- **Titre** : Le FSPOEIE compte, au 31 décembre 2021, 365 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
 | Armées | Transition écologique | Anciens combattants | Intérieur | Industrie | Economie et Finances | Autres |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1768,7 +1768,7 @@ Le solde budgétaire du programme 742 fait apparaître, en 2021, un résultat po
 Le programme 742 « Ouvriers des établissements industriels de l’État » est l’un des trois programmes de la mission Pensions. Il retrace les opérations de dépenses et de recettes du FSPOEIE mais également du fonds des rentes d’accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 <!-- tableau id=p051-t182 pages=51 -->
-Tableau 23 : Exécution budgétaire du programme 742 en 2021 (en M€)
+- **Titre** : Tableau 23 : Exécution budgétaire du programme 742 en 2021 (en M€)
 
 |  |  |
 | --- | --- |
@@ -1786,9 +1786,9 @@ Tableau 23 : Exécution budgétaire du programme 742 en 2021 (en M€)
 | › Recettes diverses | 0,2 |
 | › Autres financements | 0,1 |
 | SOLDE | \+ 1,6 |
-<!-- /tableau -->
 
-Source : rapport annuel de performance de la mission Pensions pour l’année 2021
+- **Source** : rapport annuel de performance de la mission Pensions pour l’année 2021
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2023 -->
@@ -1796,7 +1796,7 @@ Source : rapport annuel de performance de la mission Pensions pour l’année 20
 Fonds spécial des pensions des ouvriers des établissements industriels d’État (FSPOEIE)
 
 <!-- tableau id=p052-t127 pages=52 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Loi du 21 mars 1928, Loi n° 49-1097 du 2 août 1949, loi n° 2003-775 du 21 août 2003. - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre 2004. | - Loi du 21 mars 1928, Loi n° 49-1097 du 2 août 1949, loi n° 2003-775 du 21 août 2003. - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre 2004. |
 | --- | --- | --- |
@@ -1856,7 +1856,7 @@ Les taux de cotisation applicables sont fonction de ces deux tranches et sont r�
 <!-- entete-page: 54 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2023 -->
 
 <!-- tableau id=p054-t111 pages=54 -->
-Tableau 24 : Taux de cotisation réels depuis 1992
+- **Titre** : Tableau 24 : Taux de cotisation réels depuis 1992
 
 | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
 | --- | --- | --- | --- | --- |
@@ -2065,7 +2065,7 @@ Champ : liquidations 2021 de droit direct à l'Ircantec, régime salariés (les 
 Tableau 28 : Répartition des nouveaux retraités de droit direct du régime salarié de l'Ircantec ayant liquidé en 2021
 
 <!-- tableau id=p058-t122 pages=58 -->
-selon le statut et la fonction publique d'appartenance
+- **Titre** : selon le statut et la fonction publique d'appartenance
 
 |  |  | TOTAL | TOTAL | TOTAL | FPE | FPE | FPT | FPT | FPH | FPH |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2083,11 +2083,10 @@ selon le statut et la fonction publique d'appartenance
 |  | - dont retraités n'ayant jamais cotisé à l'Ircantec en tant qu'agent de la fonction | 18 350 |  | 8,7% | - |  | - |  | - |  |
 | publique (2) |  |  |  |  |  |  |  |  |  |  |
 |  | - Indéterminé |  | 178 | 0,1% |  | - |  | - |  | - |
+
+- **Source** : Ircantec. Traitement Ircantec et DGAFP, bureau des statistiques, des études et de l'évaluation.
+- **Champ** : liquidations 2021 de droit direct à l'Ircantec, régime salariés (les élus sont exclus). n.s.: non significatif.
 <!-- /tableau -->
-
-Source : Ircantec. Traitement Ircantec et DGAFP, bureau des statistiques, des études et de l'évaluation.
-
-Champ : liquidations 2021 de droit direct à l'Ircantec, régime salariés (les élus sont exclus). n.s.: non significatif.
 
 (1) Les titulaires de la FPT ou de la FPH occupant un emploi à temps non complet de moins de 28h hebdomadaires relèvent de l'Ircantec. Aucun titulaire à temps non complet n'est présent dans la FPE et la FPH.
 
@@ -2100,7 +2099,7 @@ Champ : liquidations 2021 de droit direct à l'Ircantec, régime salariés (les 
 Tableau 29 : Répartition des effectifs en fonction des différentes périodicités pour le stock des retraités et pour le
 
 <!-- tableau id=p058-t516 pages=58 -->
-flux de nouveaux retraités 2021
+- **Titre** : flux de nouveaux retraités 2021
 
 | Périodicité Mensuelle | Stock des retraités à fin 2021 Effectifs % 529 100 23,7% | Stock des retraités à fin 2021 Effectifs % 529 100 23,7% | Flux nouveaux retraités 2021* Effectifs % 24 200 10,4% | Flux nouveaux retraités 2021* Effectifs % 24 200 10,4% |
 | --- | --- | --- | --- | --- |
@@ -2109,7 +2108,7 @@ flux de nouveaux retraités 2021
 | Capital unique |  |  | 123 500 | 53,0% |
 | Total | 2 232 900 | 100,0% | 232 900 | 100,0% |
 
-* inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
+- **Note** : * inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
 <!-- /tableau -->
 
 En 2021, 53,0 % des nouveaux retraités ont perçu un capital unique, en hausse de 5,4 points par rapport à 2020, après une baisse de 6,1 points entre 2019 et 2020. La hausse continue observée au cours des années précédentes résulte d’une baisse du non-recours au régime, qui était très élevé pour les affiliés ayant acquis peu de droits. La meilleure information des assurés grâce notamment au droit à l’information sur la retraite ainsi que les projets de simplification en gestion expliquent cette baisse du non-recours.
@@ -2120,7 +2119,7 @@ La rente moyenne annuelle versée par l’Ircantec s’élève à 1 552 €, ave
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 59 -->
 
 <!-- tableau id=p059-t123 pages=59 -->
-Tableau 30 : Effectifs de pensionnés du régime à fin 2021 et montant moyen annuelle de la pension
+- **Titre** : Tableau 30 : Effectifs de pensionnés du régime à fin 2021 et montant moyen annuelle de la pension
 
 | Effectifs Catégorie | Effectifs Catégorie | Nb moyen de points | Pension moy. annuelle 2021 |
 | --- | --- | --- | --- |
@@ -2164,7 +2163,7 @@ I. Données juridiques
 <!-- /tableau -->
 
 <!-- tableau id=p060-t432 pages=60 -->
-III. Paramètres du régime et données financières
+- **Titre** : III. Paramètres du régime et données financières
 
 | Âge d’ouverture des droits et conditions › Dépenses (2021) | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › pour la génération 1955. Toutefois, la pension peut être liquidée coefficient de minoration. Ce coefficient de minoration ne s’applique › 3 719 M€ de dépenses totales dont 3 587 M€ de charges techniques, 25 M€ de charges financières et 104 M€ de charges de gestion administrative. | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › pas en cas de liquidation de la Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 › En euros | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | L’âge d’ouverture des droits, auparavant fixé à 60 ans, est progressivement relevé de 4 puis 5 mois par génération pour › 5 ans avant l’âge normal d’ouverture du droit, avec › retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | atteindre 62 application d’un retraite de base à taux plein. › Évolution du rendement technique du régime Au 1er janvier 2016 2017 2018 2019 2020 | application d’un › 2021 | ans application d’un › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2203,7 +2202,7 @@ Aux termes de l’article L. 115-2 du code général de la fonction publique : �
 Les premiers régimes de la fonction publique ont été créés sous l’Ancien Régime. Leur existence et leurs spécificités n’ont pas été remises en cause par la création de la Sécurité sociale en 1945.
 
 <!-- tableau id=p062-t263 pages=62 -->
-Tableau 31 : Principaux textes en matière de retraite des fonctionnaires jusqu’à la loi du 13 juillet 1983
+- **Titre** : Tableau 31 : Principaux textes en matière de retraite des fonctionnaires jusqu’à la loi du 13 juillet 1983
 
 | Textes | Apports principaux |
 | --- | --- |
@@ -2271,7 +2270,7 @@ L’objectif poursuivi par cet allongement est de prendre en compte l’augmenta
 Tableau 33 : Durée d’assurance requise pour atteindre le taux plein, pour les générations nées avant 1958
 
 <!-- tableau id=p064-t266 pages=64 -->
-(hors départs anticipés)
+- **Titre** : (hors départs anticipés)
 
 | Année de naissance | + | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2292,7 +2291,7 @@ La loi n° 2014-40 du 20 janvier 2014, en son article 2, a écarté à partir de
 Tableau 34 : Durée d’assurance requise pour atteindre le taux plein par génération née à partir de 1958
 
 <!-- tableau id=p064-t510 pages=64 -->
-(hors départs anticipés)
+- **Titre** : (hors départs anticipés)
 
 | Année de naissance | Année de naissance | Année de naissance | De 1958 à 1960 | De 1961 à 1963 | De 1964 à 1966 | De 1967 à 1969 | De 1970 à 1972 | >1972 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2320,7 +2319,7 @@ Ainsi, à compter du 1er janvier 2004, les pensions sont indexées, sauf disposi
 Comme expliqué dans la Partie II, la réforme de 2010 a programmé d’ici à 2020 une convergence des taux de retenues pour pension applicables aux agents vers la somme des taux de cotisation salariale des régimes de droit commun (régime général + régime complémentaire Arrco) au niveau du Smic. À cette convergence se sont ajoutées les hausses successives des taux prévues par le décret du 2 juillet 2012 élargissant le dispositif « carrières longues » et par la dernière réforme des retraites de 2014.
 
 <!-- tableau id=p065-t263 pages=65 -->
-Tableau 35 : Évolution du taux de cotisation salarial de la fonction publique de 2010 à 2021
+- **Titre** : Tableau 35 : Évolution du taux de cotisation salarial de la fonction publique de 2010 à 2021
 
 |  | 2010 | 2011 | du › 01/01/12 au 31/10/12 | du › 01/11/12 au 31/12/12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2346,7 +2345,7 @@ L’accord de 2015, outre la fusion des régimes Agirc et Arrco et la simplifica
 Enfin, l’accord de 2017 met en place une contribution d’équilibre général (CEG) se substituant à la cotisation association pour la gestion du fonds de financement (AGFF) et entraînant une hausse de +0,06 point sur la même assiette.
 
 <!-- tableau id=p065-t635 pages=65 -->
-Tableau 36 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 36 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
 
 |  | 2010 | 2011 | ≤ 10/2012 | > 10/2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2681,7 +2680,7 @@ Le taux de minoration appliqué par trimestre manquant aux fonctionnaires conna�
 Un exemple est présenté dans les deux dernières colonnes du tableau ci-après pour un assuré à qui il manquerait 5 années de durée d’assurance par rapport à la durée requise pour bénéficier d’une retraite à taux plein et qui se verrait appliquer, selon le régime d’affiliation et selon l’année au cours de laquelle il atteint l’âge d’ouverture des droits à retraite, un taux de décote allant de 3% à 37,5%.
 
 <!-- tableau id=p074-t447 pages=74 -->
-Tableau 38 : Taux de décote selon le régime et la génération
+- **Titre** : Tableau 38 : Taux de décote selon le régime et la génération
 
 | Année d’atteinte de l’âge légal de la retraite | Année d’atteinte de l’âge légal de la retraite | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote | Exemple : taux de décote pour une pension | Exemple : taux de décote pour une pension |
 | --- | --- | --- | --- | --- | --- |
@@ -2718,7 +2717,7 @@ Ce mécanisme de décote est également applicable aux militaires dont la limite
 En revanche, pour les militaires dont la limite d’âge est inférieure à 57 ans ou pour les militaires dont la limite d’âge est supérieure ou égale à 57 ans mais qui sont mis à la retraite avant l’âge de 52 ans, un mécanisme particulier est prévu aux alinéas 2 et suivants du II de l’article L. 14 du CPCMR. La décote représente alors 1,25 % par trimestre manquant et est plafonnée à dix trimestres (soit un effet maximal de 12,5 %).
 
 <!-- tableau id=p075-t314 pages=75 -->
-Tableau 39 : Âge d’annulation de la décote
+- **Titre** : Tableau 39 : Âge d’annulation de la décote
 
 | Année au cours de laquelle sont Age d’annulation de la décote, exprimé par réunies les conditions mentionnées au rapport à la limite d'âge du grade mentionnée au I et au II de l'article L. 24 1° du I de l'article L. 14 Jusqu’en 2005 Sans objet |
 | --- |
@@ -2809,7 +2808,7 @@ Enfin, le décret n° 2014-350 du 19 mars 2014 relatif à la retraite anticipée
 Tableau 40 : Évolution des trimestres réputés cotisés pour la retraite anticipée pour longue carrière
 
 <!-- tableau id=p077-t243 pages=77 -->
-effectués dans la fonction publique ou dans un autre régime de base obligatoire
+- **Titre** : effectués dans la fonction publique ou dans un autre régime de base obligatoire
 
 | Avant 2012 4 trimestres de service national | Depuis le 1er novembre 2012 4 trimestres de service national | À compter du 1er avril 2014 4 trimestres de service national |
 | --- | --- | --- |
@@ -2834,7 +2833,7 @@ Les conditions actuelles sont donc :
 <!-- entete-page: 78 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2023 -->
 
 <!-- tableau id=p078-t111 pages=78 -->
-Tableau 41 : Conditions pour bénéficier de la retraite anticipée pour longue carrière dans la fonction publique
+- **Titre** : Tableau 41 : Conditions pour bénéficier de la retraite anticipée pour longue carrière dans la fonction publique
 
 | Date de naissance | Début d'activité | Nombre de Age de départ trimestres autorisé : cotisés | Nombre de Age de départ trimestres autorisé : cotisés |
 | --- | --- | --- | --- |
@@ -3077,7 +3076,7 @@ Dans certaines conditions, il est possible de maintenir en activité un fonction
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES 83 -->
 
 <!-- tableau id=p083-t166 pages=83 -->
-Tableau 43 : Les conditions d’âge et de durée d’assurance applicables aux fonctionnaires sédentaires
+- **Titre** : Tableau 43 : Les conditions d’âge et de durée d’assurance applicables aux fonctionnaires sédentaires
 
 | Agents sédentaires nés : | Année au cours de laquelle sont réunies les conditions d’âge d’ouverture des droits | Age d’ouverture des droits | Durée de référence (en T) | Age d’annulation de la décote | Limite d’âge |
 | --- | --- | --- | --- | --- | --- |
@@ -3122,7 +3121,7 @@ Depuis la réforme de 2010, le droit au minimum garanti (MIGA) n’est ouvert qu
 Tableau 45 : La condition d’âge pour bénéficier du minimum garanti, comparée avec l’âge d’ouverture des droits
 
 <!-- tableau id=p085-t293 pages=85 -->
-et l’âge d’annulation de la décote
+- **Titre** : et l’âge d’annulation de la décote
 
 | Agents sédentaires nés : | Âge d’ouverture des droits | Âge de bénéfice du MIGA | Âge d’annulation |
 | --- | --- | --- | --- |
@@ -3140,9 +3139,9 @@ et l’âge d’annulation de la décote
 | ›› en 1956 | 62 ans | 66 ans 6 mois | 66 ans 6 mois |
 | ›› en 1957 | 62 ans | 66 ans 9 mois | 66 ans 9 mois |
 | › à compter de 1958 | 62 ans | 67 ans | 67 ans |
-<!-- /tableau -->
 
-N.B. : ces âges diffèrent pour les agents relevant de la catégorie active.
+- **Note** : ces âges diffèrent pour les agents relevant de la catégorie active.
+<!-- /tableau -->
 
 En revanche le minimum garanti reste alloué sans condition d’âge ou de durée d’assurance au titre des départs en retraite pour invalidité ou pour inaptitude physique, pour le fonctionnaire handicapé (avec une incapacité permanente d’au moins 50 %), parent d’un enfant handicapé, ou atteint ou dont le conjoint est atteint d’une infirmité ou d'une maladie incurable.
 
@@ -3232,7 +3231,7 @@ Figure 46 : Proratisation du minimum garanti en fonction de la durée de service
 0
 
 <!-- tableau id=p086-t538 pages=86 -->
-Tableau 47 : Formule de calcul du minimum garanti
+- **Titre** : Tableau 47 : Formule de calcul du minimum garanti
 
 | Situation de l’assuré au moment de la liquidation : |  | Montant pour une pension rémunérant moins de quinze années | Montant pour une pension rémunérant 15 ans de services | Par année supplémentaire de 15 à 30 ans, la pension pour 15 ans est augmentée de : | Et par année supplémentaire au-delà de 30 ans, jusqu'à 40 ans : |
 | --- | --- | --- | --- | --- | --- |
@@ -3240,9 +3239,9 @@ Tableau 47 : Formule de calcul du minimum garanti
 | Montant maximal, pour 40 ans et plus de services effectifs |  |  |  |  |  |
 | › Valide | IM 227 de 2004 revalorisé selon l'inflation | MG max x durée de services effectifs / durée requise | MG max x 57,5% | \+ 2,5% x MG max | \+ 0,5% x MG max |
 | ›› Invalide | IM 227 de 2004 revalorisé selon l'inflation | MG max x 57,5% x durée de service effectifs / 15 | MG max x 57,5% | \+ 2,5% x MG max | \+ 0,5% x MG max |
-<!-- /tableau -->
 
-N.B. : le minimum garanti est complété par un autre dispositif pour les fonctionnaires atteints d'une invalidité d'un taux supérieur ou égal à 60 % et contraints de cesser leurs fonctions en raison d'une invalidité, dans certaines conditions, décrit par l'article L. 30 du CPCMR et l’article 34 du décret n° 2003-1306 du 26 décembre 2003. Dans ce cas, le montant de pension ne peut être inférieur à la moitié du traitement.
+- **Note** : le minimum garanti est complété par un autre dispositif pour les fonctionnaires atteints d'une invalidité d'un taux supérieur ou égal à 60 % et contraints de cesser leurs fonctions en raison d'une invalidité, dans certaines conditions, décrit par l'article L. 30 du CPCMR et l’article 34 du décret n° 2003-1306 du 26 décembre 2003. Dans ce cas, le montant de pension ne peut être inférieur à la moitié du traitement.
+<!-- /tableau -->
 
 [^94]: 94 La durée retenue pour le calcul inclut aussi quelques bonifications pour le décompte de la période comprise entre quinze et trente ans de services effectifs. Il s’agit des bénéfices de campagne et des bonifications pour l’exécution d’un service aérien ou sous-marin.
 
@@ -3252,7 +3251,7 @@ N.B. : le minimum garanti est complété par un autre dispositif pour les foncti
 L’application de cette formule aboutit aux montants ci-dessous :
 
 <!-- tableau id=p087-t136 pages=87 -->
-Tableau 48 : Montant mensuel du minimum garanti au 01/01/2022
+- **Titre** : Tableau 48 : Montant mensuel du minimum garanti au 01/01/2022
 
 | Années de services : | Montant mensuel : |
 | --- | --- |
@@ -3265,7 +3264,7 @@ Tableau 48 : Montant mensuel du minimum garanti au 01/01/2022
 ##### Encart statistique 1 : Les bénéficiaires du minimum garanti (nouveaux retraités en 2021)
 
 <!-- tableau id=p087-t334 pages=87 -->
-Tableau 49 : Caractéristiques des bénéficiaires du minimum garanti, dans les 3 fonctions publiques
+- **Titre** : Tableau 49 : Caractéristiques des bénéficiaires du minimum garanti, dans les 3 fonctions publiques
 
 |  | Effectifs | Part parmi les liquidations | Durée de services des bénéficiaires › (en T) | Montant mensuel › moyen de pension avant calcul du minimum garanti | Montant mensuel › moyen de pension après calcul du minimum garanti | Gain |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3273,11 +3272,10 @@ Tableau 49 : Caractéristiques des bénéficiaires du minimum garanti, dans les 
 | FPE - militaires | 1 862 | 15,1% | 33 | 328 € | 381 € | \+53 € (16,2%) |
 | FPT | 12 839 | 27,9% | 83 | 716 € | 846 € | \+130 € (18,2%) |
 | FPH | 4 846 | 21,7% | 86 | 730 € | 869 € | \+139 € (19,1%) |
+
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions - CNRACL
+- **Note** : Durée de service des bénéficiaires = Durée de service acquis hors bonifications.
 <!-- /tableau -->
-
-Sources : DGFiP, Service des retraites de l'État, base des pensions - CNRACL
-
-Note : Durée de service des bénéficiaires = Durée de service acquis hors bonifications.
 
 Montant mensuel de pension = pension principale sans accessoires.
 
@@ -3379,7 +3377,7 @@ La Cour de justice de l’Union européenne, par sa décision du 17 juillet 2014
 La bonification de dépaysement (articles L. 12 a, R.11,  R.12, D. 8 et D. 9, du CPCMR et 4° du I de l’article 15 du décret n°2003-1306 du 26 décembre 2003) s’ajoute aux services effectivement accomplis par le fonctionnaire civil qui en bénéficie. Elle est égale à une fraction variable, selon le territoire concerné, de la durée de ces services. L’article R. 11 du code précise la valeur de la bonification de dépaysement en fonction du lieu où ont été accomplis les services considérés :
 
 <!-- tableau id=p090-t414 pages=90 -->
-Tableau 50 : Taux de bonification de dépaysement acquise en fonction du territoire
+- **Titre** : Tableau 50 : Taux de bonification de dépaysement acquise en fonction du territoire
 
 | Algérie, Maroc, Tunisie (avant indépendance) | Autres territoires |
 | --- | --- |
@@ -3387,9 +3385,9 @@ Tableau 50 : Taux de bonification de dépaysement acquise en fonction du territo
 | Indochine, anciens Établissements français dans l’Inde, Madagascar, Comores, Djibouti, îles Wallis et Futuna, TAAF. |  |
 | › Bonification du quart | Bonification du tiers |
 | Bonification de la moitié |  |
-<!-- /tableau -->
 
-Lecture : Trois années de services effectuées aux États-Unis, en Chine ou en Afghanistan ouvrent droit à une annuité supplémentaire, de même que quatre années de services accomplies en Algérie.
+- **Lecture** : Trois années de services effectuées aux États-Unis, en Chine ou en Afghanistan ouvrent droit à une annuité supplémentaire, de même que quatre années de services accomplies en Algérie.
+<!-- /tableau -->
 
 Tous les territoires ultra-marins français, bien que faisant partie du territoire national, sont considérés comme ouvrant droit à la bonification de dépaysement du seul fait de leur localisation géographique « hors d’Europe ». Par conséquent, les services qui y sont accomplis par les fonctionnaires ouvrent droit à la bonification de dépaysement même si ceux-ci en sont originaires.
 
@@ -3413,7 +3411,7 @@ Les opérations de guerre donnent droit à la campagne double : une année de se
 En dehors de la campagne double, le militaire peut prétendre à différents avantages en fonction du territoire et de la situation dans lesquels il exerce ses fonctions.
 
 <!-- tableau id=p091-t187 pages=91 -->
-Tableau 51 : Bénéfices de campagne acquis en fonction du territoire
+- **Titre** : Tableau 51 : Bénéfices de campagne acquis en fonction du territoire
 
 |  | Pas de | Demi-campagne | Demi-campagne | Campagne |
 | --- | --- | --- | --- | --- |
@@ -3468,7 +3466,7 @@ Lors de leur admission à la retraite, les agents doivent avoir accompli au moin
 Tableau 52 : Pourcentage de retraités bénéficiaires d’une bonification de pension et
 
 <!-- tableau id=p092-t388 pages=92 -->
-gain moyen associé, dans les 3 fonctions publiques
+- **Titre** : gain moyen associé, dans les 3 fonctions publiques
 
 |  |  | Pour dépayse ment | Pour enfant | Pour campagne militaire | Pour service aérien ou sous-marin | Pour enseigne-ment technique | Du cinquième (L12 ) | Bonifica-tions non L12 | Ensemble (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3485,9 +3483,9 @@ gain moyen associé, dans les 3 fonctions publiques
 | Gain sur le montant | Militaires | n.p. | 55 € | 89 € | 68 € | n.p. | 140 € | 47 € | 303 € |
 | mensuel de la pension | FPT | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |
 |  | FPH | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |
-<!-- /tableau -->
 
-Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL n.p. = non pertinent         n.d. = non disponible         n.s. = non significatif.
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions – CNRACL n.p. = non pertinent n.d. = non disponible n.s. = non significatif.
+<!-- /tableau -->
 
 (1) Ensemble des personnes bénéficiant d'au moins une de ces bonifications, puis gain total pour ces personnes.
 
@@ -3507,7 +3505,7 @@ Dans les régimes spéciaux des fonctionnaires (art. L. 18 et R. 32 bis du CPCMR
 Tableau 53 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants
 
 <!-- tableau id=p093-t335 pages=93 -->
-parmi les pensions civiles et militaires entrées en paiement en 2021
+- **Titre** : parmi les pensions civiles et militaires entrées en paiement en 2021
 
 | Nombre d'enfants pris en compte 3 | Majoration pour enfants 10% | Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 5 206 240 5 115 200 | Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 5 206 240 5 115 200 | Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 5 206 240 5 115 200 | Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 5 206 240 5 115 200 | Militaires Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 1 136 251 56 205 | Militaires Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 1 136 251 56 205 | Militaires Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 1 136 251 56 205 | Militaires Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 1 136 251 56 205 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3517,11 +3515,10 @@ parmi les pensions civiles et militaires entrées en paiement en 2021
 | 7 | 30% | 35 | 616 | 8 | 480 | 9 | 898 | - | - |
 | 8 et plus | 35% et plus | 26 | 589 | n.s. | n.s. | 11 | 1 237 | - | - |
 | Total |  | 6 852 | 280 | 6 113 | 216 | 1 465 | 306 | 58 | 204 |
+
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2021.
+- **Champ** : pensions civiles d'ayants droit entrées en paiement en 2021.
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2021.
-
-Champ : pensions civiles d'ayants droit entrées en paiement en 2021.
 
 Les montants figurant ci-dessus sont des montants mensuels payés, tenant compte des règles d'écrêtement en vigueur.
 
@@ -3535,7 +3532,7 @@ n.s. : secret statistique ou non significatif.
 Tableau 54 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants
 
 <!-- tableau id=p094-t125 pages=94 -->
-parmi les pensions civiles et militaires en paiement au 31/12/2021
+- **Titre** : parmi les pensions civiles et militaires en paiement au 31/12/2021
 
 | Nombre d'enfants pris en compte 3 | Majoration pour enfant 10% | Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 150 002 231 174 397 177 | Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 150 002 231 174 397 177 | Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 150 002 231 174 397 177 | Civils Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 150 002 231 174 397 177 | Militaires Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 66 893 200 3 035 141 | Militaires Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 66 893 200 3 035 141 | Militaires Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 66 893 200 3 035 141 | Militaires Hommes Femmes Coût moyen Coût moyen de la de la Effectif Effectif majoration majoration pour enfant pour enfant 66 893 200 3 035 141 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3545,11 +3542,10 @@ parmi les pensions civiles et militaires en paiement au 31/12/2021
 | 7 | 30% | 1 373 | 584 | 838 | 408 | 498 | 635 | 8 | 346 |
 | 8 et plus | 35% et plus | 1 223 | 580 | 588 | 485 | 370 | 783 | n.s. | n.s. |
 | Total |  | 206 857 | 273 | 221 907 | 196 | 91 468 | 244 | 3 684 | 157 |
+
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2021
+- **Champ** : pensions civiles d'ayants droit en paiement au 31/12/2021
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2021
-
-Champ : pensions civiles d'ayants droit en paiement au 31/12/2021
 
 Les montants figurant ci-dessus sont des montants mensuels payés, tenant compte des règles d'écrêtement en vigueur.
 
@@ -3587,7 +3583,7 @@ Cette majoration peut également être accordée au fonctionnaire retraité (mê
 Tableau 55 : Pourcentage de retraités bénéficiaires d’une majoration de pension et
 
 <!-- tableau id=p095-t163 pages=95 -->
-montant moyen de cette majoration, dans les 3 fonctions publiques
+- **Titre** : montant moyen de cette majoration, dans les 3 fonctions publiques
 
 |  |  | Pour 3 enfants et plus | Pour handicap | Pour tierce personne |
 | --- | --- | --- | --- | --- |
@@ -3599,9 +3595,9 @@ montant moyen de cette majoration, dans les 3 fonctions publiques
 | ›› | Militaires | 302 € | n.p. | n.p. |
 | ›› | FPT | 135 € | n.c. | 1 194 € |
 | ›› | FPH | 142 € | n.c. | 1 194 € |
-<!-- /tableau -->
 
-Sources : DGFiP, Service des retraites de l'État, base des pensions - CNRACL n.c. = non concerné
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions - CNRACL n.c. = non concerné
+<!-- /tableau -->
 
 ##### 3) L’indemnité temporaire de retraite
 
@@ -3610,7 +3606,7 @@ Le décret n° 52-1050 du 10 septembre 1952 a institué une indemnité temporair
 Cette indemnité de retraite était calculée par application au montant en principal de la pension d’un taux propre à chaque territoire de résidence établi suivant une logique de zone monétaire, aboutissant à majorer la pension :
 
 <!-- tableau id=p095-t503 pages=95 -->
-Tableau 56 : Taux de l'indemnité temporaire dans les DOM-COM
+- **Titre** : Tableau 56 : Taux de l'indemnité temporaire dans les DOM-COM
 
 | Collectivité | Taux de l'indemnité temporaire |
 | --- | --- |
@@ -3752,7 +3748,7 @@ Enfin, la reprise d’activité sur un emploi de fonctionnaire titulaire (repris
 Tableau 58 : Pourcentage de retraité ayant cumulé leur pension avec de l’activité et
 
 <!-- tableau id=p098-t436 pages=98 -->
-leurs caractéristiques, dans les 3 fonctions publiques
+- **Titre** : leurs caractéristiques, dans les 3 fonctions publiques
 
 |  |  | Ensemble | Hommes | Femmes |
 | --- | --- | --- | --- | --- |
@@ -3765,11 +3761,10 @@ leurs caractéristiques, dans les 3 fonctions publiques
 | › Montant moyen de retraite perçu lors du cumul (en € courant 2008) | FPE Civils | 2 210 € | 2 407 € | 1 969 € |
 | › | Militaires | 2 439 € | - | - |
 | › | CNRACL | 1 719 € | 1 973 € | 1 652 € |
+
+- **Champ** : retraités de droit direct du SRE et de la CNRACL, nés en 1950, résidant en France ou à l'étranger, ayant liquidé un droit à retraite en 2015 ou avant, et avant l'âge de 66 ans, vivants au 31 décembre 2016
+- **Source** : DREES, EIR 2016.
 <!-- /tableau -->
-
-Champ : retraités de droit direct du SRE et de la CNRACL, nés en 1950, résidant en France ou à l'étranger, ayant liquidé un droit à retraite en 2015 ou avant, et avant l'âge de 66 ans, vivants au 31 décembre 2016
-
-Source : DREES, EIR 2016.
 
 Des données statistiques plus détaillées sont présentés dans le focus thématique sur le CER des fonctionnaires et militaires retraités dans le Jaune Pensions annexé au projet de loi de finances pour 2014 (partie V.3) : il présente les caractéristiques des pensionnés en situation de cumul et des indications sur les nouveaux droits à retraite acquis par le CER.
 
@@ -3909,7 +3904,7 @@ Par conséquent, la durée des services et bonifications de référence pour un 
 Tableau 59 : Âges d’ouverture des droits et limites d’âge des principaux emplois de fonctionnaires classés en
 
 <!-- tableau id=p103-t215 pages=103 -->
-catégorie active
+- **Titre** : catégorie active
 
 | Fonction publique de l'État | Âge d'ouverture des droits (1) | Limite d'âge (1) |
 | --- | --- | --- |
@@ -3967,7 +3962,7 @@ catégorie active
 ##### Encart statistique 5 : Les différents départs anticipés en retraite
 
 <!-- tableau id=p105-t157 pages=105 -->
-Tableau 60 : Taux de départs anticipés dans la fonction publique (flux 2021)
+- **Titre** : Tableau 60 : Taux de départs anticipés dans la fonction publique (flux 2021)
 
 |  |  | Pour services actifs (a) (b) | Pour carrières longues (b) | Pour invalidité (b) | Pour motifs familiaux et handicap (b) | Pour 3 enfants (b) | Ensemble de départs réalisés réellement avant âge légal des sédentaires ('c) | Total des effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3979,9 +3974,9 @@ Tableau 60 : Taux de départs anticipés dans la fonction publique (flux 2021)
 | › Age moyen à la liquidation | Militaires | n.p. | n.p. | 30,6 | n.s. | n.s. | n.p. | 46,0 |
 |  | FPT | 60,6 | 61,6 | 57,6 | 60,5 | 62,2 | 59,2 | 62,0 |
 |  | FPH | 59,8 | 61,4 | 55,2 | 59,4 | 60,5 | 58,8 | 60,6 |
-<!-- /tableau -->
 
-Champ : y compris soldes de réserve pour les militaires. n.p. = non pertinent. n.s. = non significatif.
+- **Champ** : y compris soldes de réserve pour les militaires. n.p. = non pertinent. n.s. = non significatif.
+<!-- /tableau -->
 
 (a) la colonne pour services actifs représente l’ensemble des assurés qui ont accompli 15 ans de services actifs et qui sont donc de potentiels bénéficiaires d’un départ anticipé.
 
@@ -4072,7 +4067,7 @@ Au 31 décembre 2021, le nombre de pensionnés des régimes de retraite de la fo
 Tableau 62 : Nombre total de pensionnés des régimes de retraite de la fonction publique (et parts relatives au sein
 
 <!-- tableau id=p110-t243 pages=110 -->
-de la fonction publique) et des ouvriers d’État en 1990, 2000, 2010 et 2021
+- **Titre** : de la fonction publique) et des ouvriers d’État en 1990, 2000, 2010 et 2021
 
 | Année | FPE : civils | FPE : civils | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : militaires | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | FSPOEIE (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4082,9 +4077,9 @@ de la fonction publique) et des ouvriers d’État en 1990, 2000, 2010 et 2021
 | › 2021 | 1 954 098 | 49% |  | 1 615 844 | 40% |  | 546 582 | 14% | 1 489 555 | 37% | 3 990 235 | 95 372 |
 | › Progression 2021/2000, en moyenne par an | \+2,1% |  | \+1,6% |  |  | -0,1% |  |  | \+4,1% |  | \+2,3% | -0,8% |
 | › Progression 2021/1990, en moyenne par an | \+2,3% |  |  | n.d. |  | -0,2% |  |  | \+4,3% |  | \+2,4% | n.d. |
-<!-- /tableau -->
 
-Sources : DGFiP (SRE), CDC (CNRACL, FSPOEIE). Champ : Nombre d’ayants droit (pension de droit direct) et d’ayants cause (pension de réversion) au 31 décembre de l’année. FPE : bénéficiaires d’une pension de retraite civile ou militaire (y compris soldes de réserve) hors allocation temporaire d’invalidité (ATI) ; CNRACL : bénéficiaire d’une pension du régime de retraite des fonctions publiques territoriale et hospitalière. (*) Pour le régime des ouvriers d’État, ici assimilé à un régime de la fonction publique : pensions définitives uniquement.
+- **Source** : DGFiP (SRE), CDC (CNRACL, FSPOEIE). Champ : Nombre d’ayants droit (pension de droit direct) et d’ayants cause (pension de réversion) au 31 décembre de l’année. FPE : bénéficiaires d’une pension de retraite civile ou militaire (y compris soldes de réserve) hors allocation temporaire d’invalidité (ATI) ; CNRACL : bénéficiaire d’une pension du régime de retraite des fonctions publiques territoriale et hospitalière. (*) Pour le régime des ouvriers d’État, ici assimilé à un régime de la fonction publique : pensions définitives uniquement.
+<!-- /tableau -->
 
 Figure 63 : Nombre de pensionnés des régimes de retraite de la fonction publique de 1990 à 2021
 
@@ -4189,7 +4184,7 @@ D’autres facteurs de nature plus conjoncturelle peuvent également avoir une i
 Les entrées en paiement de pensions de droit direct ont augmenté de 3,4 % en 2021 par rapport à 2020 pour l’ensemble des trois fonctions publiques y compris ouvriers d’État (140 000 liquidations contre 136 000). Cette augmentation résulte d’une hausse pour la FPE de 3,9 % (civils et militaires) et pour la CNRACL de 2,9 % (FPT et FPH). Les pensions de droit dérivé ont diminué pour leur part de 1,1 % (42 000  liquidations en 2021 contre 42 400 en 2020).
 
 <!-- tableau id=p114-t360 pages=114 -->
-Tableau 68 : Départs en retraites en 2020 et 2021
+- **Titre** : Tableau 68 : Départs en retraites en 2020 et 2021
 
 |  |  | Civils | Civils hors Orange La Poste | Militaires | Total FPE | CNRACL | TOTAL 3FP | FSPOEIE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4211,9 +4206,9 @@ Tableau 68 : Départs en retraites en 2020 et 2021
 | ›› |  | \+4,0% |  |  |  |  |  |  |
 | › | Droits dérivés |  | -1,2% | -5,9% | -2,1% | \+1,5% | -1,1% | \+3,7% |
 | › |  | -0,7% |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations.
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique 115 -->
@@ -4225,7 +4220,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 ##### 1) L’âge moyen à la radiation des cadres pour les civils des trois fonctions publiques et les ouvriers d’État progresse légèrement, de deux mois, entre 2020 et 2021.
 
 <!-- tableau id=p115-t164 pages=115 -->
-Tableau 69 : Âge moyen de départ en retraite en 2020 et 2021
+- **Titre** : Tableau 69 : Âge moyen de départ en retraite en 2020 et 2021
 
 |  |  | Fonctionnaires civils de l'État | Fonctionnaires civils de l'État hors Orange et la Poste | Militaires | Fonctionnaires territoriaux | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Ouvriers d'État | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4236,9 +4231,9 @@ Tableau 69 : Âge moyen de départ en retraite en 2020 et 2021
 | 2021 | des cadres |  |  |  |  |  |  |  |  |
 |  | Age à la | 62 ans et 1 mois | 62 ans et 2 mois | 46 ans et 0 mois |  | 61 ans et 11 | 60 ans et 7 mois |  | 60 ans et 10 |
 |  | liquidation |  |  |  |  | mois |  |  | mois |
-<!-- /tableau -->
 
-Source : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2020 et 2021, y compris soldes de réserve pour les militaires, y compris départs anticipés pour carrières longues, invalidité, handicap et motifs familiaux. Note : L’âge de radiation des cadres correspond à l’âge auquel le fonctionnaire a cessé d’appartenir au corps dans lequel il était titulaire d’un grade ou d’un emploi, tandis que l’âge de liquidation correspond à l’âge auquel la pension de retraite a été mise en paiement pour la première fois.
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2020 et 2021, y compris soldes de réserve pour les militaires, y compris départs anticipés pour carrières longues, invalidité, handicap et motifs familiaux. Note : L’âge de radiation des cadres correspond à l’âge auquel le fonctionnaire a cessé d’appartenir au corps dans lequel il était titulaire d’un grade ou d’un emploi, tandis que l’âge de liquidation correspond à l’âge auquel la pension de retraite a été mise en paiement pour la première fois.
+<!-- /tableau -->
 
 L’âge moyen de départ en retraite des fonctionnaires113, après avoir longtemps été stable, a tendance à augmenter, notamment en lien avec les réformes des retraites de 2003 et 2010. Après une année 2011 marquée par une forte baisse de l’âge de radiation des cadres, en raison du nombre de départs important au titre du dispositif parents de trois enfants114, l’âge moyen de départ a augmenté chaque année depuis 2012 : +2 ans et 9 mois entre 2012 et 2020. En 2021, l’âge moyen de départ augmente légèrement pour l’ensemble des trois fonctions publiques y compris ouvriers d’État : +1 mois pour la FPE civils, +11 mois pour la FPE militaires, +1 mois pour la FPT et +2 mois pour la FPH, +2 mois pour les ouvriers d’État.
 
@@ -4258,7 +4253,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 Tableau 70 : Âge moyen de départ en retraite pour les fonctionnaires civils,
 
 <!-- tableau id=p116-t122 pages=116 -->
-séparé entre catégories sédentaires et actives
+- **Titre** : séparé entre catégories sédentaires et actives
 
 |  |  |  | Fonctionnaires de l'État sédentaires | Fonctionnaires de l'État de catégorie active | Fonctionnaires territoriaux sédentaires | Fonctionnaires territoriaux de catégorie active | Fonctionnaires hospitaliers sédentaires | Fonctionnaires hospitaliers de catégorie active |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4268,14 +4263,14 @@ séparé entre catégories sédentaires et actives
 |  |  | Age à la radiation des cadres | 63 ans et 5 mois | 59 ans et 10 mois | 63 ans et 1 mois | 60 ans et 6 mois | 62 ans et 2 mois | 59 ans et 5 mois |
 | 2021 |  |  |  |  |  |  |  |  |
 |  | Age à la liquidation |  | 63 ans et 8 mois | 60 ans et 0 mois | 63 ans et 5 mois | 60 ans et 7 mois | 62 ans et 10 mois | 59 ans et 10 mois |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2020 et 2021, y compris soldes de réserve pour les militaires, mais hors départs anticipés pour invalidité, motifs familiaux, handicap et carrière longue.
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2020 et 2021, y compris soldes de réserve pour les militaires, mais hors départs anticipés pour invalidité, motifs familiaux, handicap et carrière longue.
+<!-- /tableau -->
 
 L’existence de possibilité de départs en retraite avant l’âge de 62 ans pour les catégories actives dans les régimes de retraite de la fonction publique fait que l’âge de départ en retraite d’un fonctionnaire (toutes fonctions publiques, hors militaires) est en moyenne inférieur d’environ 1 an et 1 mois à celui des salariés du secteur privé en 2021. Cet écart a tendance à se réduire depuis 1990, compte tenu de la baisse relative des catégories actives dans l’emploi public et des effets de la réforme de 2003. Ci-dessous le détail pour les trois versants.
 
 <!-- tableau id=p116-t409 pages=116 -->
-Tableau 71 : Comparaison de l’âge de départ en retraite public – privé
+- **Titre** : Tableau 71 : Comparaison de l’âge de départ en retraite public – privé
 
 | Année | FPE (*) | FPT (*) | FPH (*) | Privé (**) |
 | --- | --- | --- | --- | --- |
@@ -4311,7 +4306,7 @@ Une proportion importante des départs à la retraite avant l’âge légal d’
 Les départs anticipés pour carrière longue concernent un grand nombre d’agents (10 % du total des départs en 2021 pour les fonctionnaires civils de l’État, 15 % pour les fonctionnaires hospitaliers, 32 % pour les fonctionnaires territoriaux). Au global, seuls 60 % des agents de la FPE et 45 % des agents de la FPT liquident dans les conditions de droit commun, cette part étant de seulement 29 % dans la FPH.
 
 <!-- tableau id=p117-t259 pages=117 -->
-Tableau 72 : Nombre et répartition des départs par motifs en 2021 hors militaires
+- **Titre** : Tableau 72 : Nombre et répartition des départs par motifs en 2021 hors militaires
 
 |  | Total | départ pour ancienneté hors dispositif spécifique | départs anticipés › au titre de la catégorie active (pour ancienneté) | départs anticipés › pour carrière longue (pour ancienneté) | départs anticipés › pour invalidité | départs anticipés › pour motifs familiaux et handicap |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4321,9 +4316,9 @@ Tableau 72 : Nombre et répartition des départs par motifs en 2021 hors militai
 | répartition | 100,0% | 45,2% | 5,3% | 32,1% | 11,0% | 6,0% |
 | Fonctionnaires hospitaliers | 22 372 | 6 532 | 8 681 | 3 432 | 1 913 | 1 766 |
 | répartition | 100,0% | 29,2% | 38,8% | 15,3% | 8,6% | 7,9% |
-<!-- /tableau -->
 
-Source : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2021. Note : Environ 9 % des départs comptés au titre de la catégorie active se produisent après l’âge d’ouverture des droits des sédentaires, bien que les personnes concernées aient effectivement droit à un départ anticipé (cf. âges de liquidation dans les tableaux B-6, B-8 et B-9 de l’annexe statistique).
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2021. Note : Environ 9 % des départs comptés au titre de la catégorie active se produisent après l’âge d’ouverture des droits des sédentaires, bien que les personnes concernées aient effectivement droit à un départ anticipé (cf. âges de liquidation dans les tableaux B-6, B-8 et B-9 de l’annexe statistique).
+<!-- /tableau -->
 
 Les départs anticipés au titre de la catégorie active représentaient 23,6 % des départs pour ancienneté dans la fonction publique d’État en 2021, 6,4 % dans la fonction publique territoriale et 38,9 % dans la fonction publique hospitalière. Rapportés à l’ensemble des départs (c’est-à-dire en incluant les départs pour motifs familiaux et invalidité), ces pourcentages sont respectivement de 21,4 %, 5,3 % et 38,9 %.
 
@@ -4360,7 +4355,7 @@ Sources : Base des pensions de la DGFiP (Service des retraites de l’État) et 
 Pour les titulaires, l'âge à l'entrée en paiement de la pension peut, dans certains cas, être relativement éloigné de l'âge à la radiation des cadres. Une très forte proportion des titulaires (en particulier dans la fonction publique de l’État) et des militaires sont cependant encore en poste dans la fonction publique moins d’un an avant la mise en paiement de leur pension. Ce n’est a contrario pas le cas d’environ un quart des ouvriers d’État, en grande partie parce qu’ils travaillent dans un opérateur de l’État (les établissements d’enseignement militaires ou l’IGN par exemple) ou dans une entreprise de défense qui a été privatisée (Naval Group ou Nexter).
 
 <!-- tableau id=p119-t514 pages=119 -->
-Tableau 75 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation en 2021
+- **Titre** : Tableau 75 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation en 2021
 
 |  |  |  | Fonction publique territoriale | Fonction publique hospitalière |
 | --- | --- | --- | --- | --- |
@@ -4398,7 +4393,7 @@ Sur la période 2000-2021, la progression de la pension moyenne a été dans tou
 PARTIE IV : PRINCIPALES DONNÉES
 
 <!-- tableau id=p121-t104 pages=121 -->
-Tableau 77 : Évolution de la pension moyenne du stock entre 2000 et 2021
+- **Titre** : Tableau 77 : Évolution de la pension moyenne du stock entre 2000 et 2021
 
 | Année | Fonctionnaires civils de l'État | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL |
 | --- | --- | --- | --- | --- |
@@ -4416,9 +4411,9 @@ Tableau 77 : Évolution de la pension moyenne du stock entre 2000 et 2021
 | ›› 2021/2000 en euros courants | \+1,56% |  |  | \+1,88% |
 | › Progression annuelle au-dessus de l’inflation | \+0,13% | -0,10% | \+0,30% | \+0,08% |
 | › | \+0,01% |  |  | \+0,26% |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations.
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 ##### 2) La pension moyenne des nouveaux pensionnés est supérieure à la pension moyenne du stock
 
@@ -4429,7 +4424,7 @@ Entre les années 2000 et 2021, la pension moyenne à la liquidation a réguliè
 Le ralentissement, puis le gel entre 2010 et 2016, puis depuis 2017, de la valeur du point d’indice a pesé sur la progression récente, mais cet effet a pu être compensé par les refontes ou revalorisations des grilles, en particulier dans le cadre du Protocole Parcours, Carrières et Rémunérations (PPCR). La pension moyenne du flux de nouveaux pensionnés de 2021 varie de 1 313 € pour les fonctionnaires territoriaux et 2 239 € pour les fonctionnaires civils de l’État, en raison notamment des différences de composition entre catégories A, B et C de chaque versant de la fonction publique.
 
 <!-- tableau id=p121-t610 pages=121 -->
-Tableau 78 : Pension moyenne des flux 2000, 2010 et 2021 (montant mensuel brut en € courants)
+- **Titre** : Tableau 78 : Pension moyenne des flux 2000, 2010 et 2021 (montant mensuel brut en € courants)
 
 |  | Fonctionnaires civils de l'État | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4442,9 +4437,9 @@ Tableau 78 : Pension moyenne des flux 2000, 2010 et 2021 (montant mensuel brut e
 | 2010 |  |  |  |  |  |  |
 |  | 2 239 | 1 644 | 1 313 | 1 615 | 1 412 | 2 235 |
 | 2021 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+<!-- /tableau -->
 
 [^118]: 118 Y compris soldes de réserve.
 
@@ -4462,7 +4457,7 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 En se limitant aux départs pour ancienneté, les montants des pensions sont un peu plus élevés, en particulier pour les militaires (1 868 € par mois en 2021), les départs pour invalidité des militaires donnant lieu à des pensions de retraite très faibles (509 € par mois)119 du fait de leur liquidation à un âge précoce (autour de 27 ans en moyenne). Hors militaires, les différences restent peu marquées (cf. tableaux B-3 et B-3bis en annexes).
 
 <!-- tableau id=p122-t479 pages=122 -->
-Tableau 80 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
+- **Titre** : Tableau 80 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
 
 | Année | Fonctionnaires civils | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4472,9 +4467,9 @@ Tableau 80 : Pension moyenne des départs pour ancienneté (montant mensuel brut
 | + | 2 226 |  |  |  |  |  |
 | 2021 |  | 1 868 | 1 321 | 1 620 | 1 419 | n.d. |
 | + | 2 280 |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+<!-- /tableau -->
 
 Les différences de montant de pension entre les versants de la fonction publique s’expliquent par plusieurs facteurs :
 
@@ -4492,7 +4487,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 1 mois), mais qui donnent lieu à des bonifications importantes (équivalentes à 8 années et 5 mois de services en moyenne en 2021).
 
 <!-- tableau id=p123-t140 pages=123 -->
-Tableau 81 : Durée validée sur le flux de liquidations 2021
+- **Titre** : Tableau 81 : Durée validée sur le flux de liquidations 2021
 
 | En années | + | Fonctionnaires civils de l’État | Militaires | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4516,7 +4511,7 @@ En 2021, le taux de liquidants bénéficiant du MG est très variable selon les 
 En 2021, le minimum garanti a bénéficié à 4,7 % des femmes et 4,3 % des hommes à la FPE. Les catégories C sont les principales bénéficiaires du minimum garanti pour les civils avec 16,5 % des pensions qui sont concernées par le dispositif, suivies par les catégories B (2,9 %) et très peu de catégories A (0,2 %). 1/5ème des pensions militaires des non-officiers (17,5 %) entrées en paiement en 2021 bénéficient en revanche du minimum garanti123.
 
 <!-- tableau id=p123-t557 pages=123 -->
-Tableau 82 : Effectifs et durées de services des liquidants en 2021 bénéficiaires du minimum garanti
+- **Titre** : Tableau 82 : Effectifs et durées de services des liquidants en 2021 bénéficiaires du minimum garanti
 
 |  | Effectifs | Pourcentage des | Durée de services des bénéficiaires |
 | --- | --- | --- | --- |
@@ -4525,9 +4520,9 @@ Tableau 82 : Effectifs et durées de services des liquidants en 2021 bénéficia
 | FPE - militaires | 1 862 | 15,1% | 8 ans et 4 mois |
 | FPT | 12 839 | 27,9% | 20 ans et 8 mois |
 | FPH | 4 846 | 21,7% | 21 ans et 5 mois |
-<!-- /tableau -->
 
-Champ : Pensions civiles et militaires d’ayants droit entrées en paiement en 2021 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées). Source : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations.
+- **Champ** : Pensions civiles et militaires d’ayants droit entrées en paiement en 2021 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées). Source : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 [^122]: 122 Cf. partie IV.5 du Rapport sur les pensions de retraite de la fonction publique 2013 (Jaune 2013). 123 Source : Les chiffres clés des retraites de l’État – Service des retraites de l’État
 
@@ -4652,7 +4647,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 Tableau 85 : Comparaison des durées de services et des indices moyens entre les bénéficiaires
 
 <!-- tableau id=p126-t122 pages=126 -->
-du minimum garanti et les autres liquidants
+- **Titre** : du minimum garanti et les autres liquidants
 
 |  | Durées de services moyennes en 2021 › Pensions portées au MG | Durées de services moyennes en 2021 › Autres pensions | Indices moyens en 2021 › Pensions portées au MG | Indices moyens en 2021 › Autres pensions |
 | --- | --- | --- | --- | --- |
@@ -4671,7 +4666,7 @@ Les indices jouent un rôle très marqué pour distinguer les bénéficiaires du
 Les départs pour invalidité sont fréquemment associés au bénéfice du minimum garanti, en raison d’indices  plus faibles que ceux obtenus en fin de carrière et du mode de calcul favorable aux durées intermédiaires.
 
 <!-- tableau id=p126-t476 pages=126 -->
-Tableau 86 : Part de pensions portées au minimum garanti en 2021 par motif de départs
+- **Titre** : Tableau 86 : Part de pensions portées au minimum garanti en 2021 par motif de départs
 
 |  | FPE civils | Militaires | FPT | FPH |
 | --- | --- | --- | --- | --- |
@@ -4704,9 +4699,9 @@ Tableau 87 : Gain financier procuré par le minimum garanti pour les bénéficia
 | FPE Militaires | 342 | 19,5% | 328 € | 381 € | 53 € (16,1%) |
 | FPT | 381 | 39,2% | 716 € | 847 € | 131 € (18,3%) |
 | FPH | 373 | 40,7% | 730 € | 869 € | 139 € (19,1%) |
-<!-- /tableau -->
 
-Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2021. Montant de pension incluant principal, accessoires et majoration pour enfants.
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2021. Montant de pension incluant principal, accessoires et majoration pour enfants.
+<!-- /tableau -->
 
 Jusqu'en 2003, le niveau le plus élevé du minimum garanti était atteint pour 25 années de services effectifs. Son montant correspondait à celui de l'indice 216, soit un niveau de pension de 1 045 euros brut par mois fin 2010. Pour les durées inférieures, son montant était proportionnel à ce niveau. La réforme du minimum garanti réalisée dans le cadre de la réforme des retraites de 2003, et montée en charge entre 2004 et 2013, a introduit une modification des règles de calcul renforçant le caractère incitatif du minimum garanti à la prolongation d’activité. Elle encourage ainsi financièrement les reports y compris chez les carrières longues. En effet, le montant maximum est désormais acquis pour quarante années de services afin d'inciter les personnels à prolonger leur activité, et notamment pour favoriser ceux qui travaillent pendant une durée supérieure à 25 ans. Toutefois, cet effet incitatif reste limité par la faiblesse de la progressivité du montant : ainsi, 15 années de services suffisent à obtenir presque 60 % du montant « plein », tandis que l’incitation au-delà de la 30e année est particulièrement faible.
 
@@ -4762,7 +4757,7 @@ Pour l’année 2016, le surcoût lié à la décristallisation des pensions a �
 - 15,8 millions d’euros pour les pensions concédées depuis le 1er janvier 2011 (nouveaux droits).
 
 <!-- tableau id=p129-t374 pages=129 -->
-Tableau 88 : Impact de la décristallisation pour 2016
+- **Titre** : Tableau 88 : Impact de la décristallisation pour 2016
 
 |  | Pensions civiles › Effectifs Droit Droit direct dérivé | Pensions civiles › Effectifs Droit Droit direct dérivé | Pensions civiles › Montants * Droit Droit direct dérivé | Montants * Droit Droit direct dérivé | Effectifs Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Effectifs Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Montants * Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Montants * Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Effectifs Ensemble | Pensions civiles et Pensions militaires militaires de retraite › Montants* Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4775,7 +4770,7 @@ Tableau 88 : Impact de la décristallisation pour 2016
 | Pensions concédées en premier droit à partir du 1er janvier 2011 |  |  |  |  |  |  |  |  |  |  |
 | › Surcoût sur l'année 2016 |  | 15 |  | 111 283 | 83 | 4 162 | 773 733 | 14 875 915 | 4 260 | 15 760 932 |
 
-* Montants en année pleine n.s. : non significatif du fait du faible effectif concerné. Source : DGFiP – Service des retraites de l’État. Champ : pensions anciennement cristallisées en paiement au 31/12/2016, base définitive. À compter de 2017, le surcoût lié à la décristallisation des pensions n’est plus suivi de manière distincte, les pensions anciennement cristallisées étant dorénavant comprises dans l’ensemble des effectifs et indicateurs diffusés.
+- **Note** : * Montants en année pleine n.s. : non significatif du fait du faible effectif concerné. Source : DGFiP – Service des retraites de l’État. Champ : pensions anciennement cristallisées en paiement au 31/12/2016, base définitive. À compter de 2017, le surcoût lié à la décristallisation des pensions n’est plus suivi de manière distincte, les pensions anciennement cristallisées étant dorénavant comprises dans l’ensemble des effectifs et indicateurs diffusés.
 <!-- /tableau -->
 
 ##### 4) Les pensions servies par la CNRACL et le FSPOEIE ont également été décristallisées par la loi de finances pour 2020
@@ -5513,7 +5508,7 @@ Effectifs
 Sources : Siasp, Insee. Traitement DGAFP - SDessi. Champ : Agents contractuels hors collectivités d'outre-mer.
 
 <!-- tableau id=p137-t584 pages=137 -->
-FPH - Autres catégories et statuts
+- **Titre** : FPH - Autres catégories et statuts
 
 |  |
 | --- |
@@ -5708,7 +5703,7 @@ Du fait de la réforme de 2003, la durée d’assurance requise pour une retrait
 La poursuite de l’allongement de la durée d’assurance prévue dans le cadre de la loi de 2003 a été ensuite confirmée par le décret n° 2012-1487 du 27 décembre 2012. Cet allongement repose sur un partage des gains d’espérance de vie entre temps passé à la retraite et temps travaillé : partage d’un tiers pour la retraite et des deux tiers pour le travail. La réforme des retraites de 2014 a modifié ensuite cette règle (cf. infra).
 
 <!-- tableau id=p140-t432 pages=140 -->
-Tableau 94 et 94-bis : Durée d’assurance requise pour atteindre le taux plein par génération
+- **Titre** : Tableau 94 et 94-bis : Durée d’assurance requise pour atteindre le taux plein par génération
 
 |  | Année des 60 ans |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 |  | 2017 |  | 2018 |  | 2019 |  | 2020 |  | 2021 |  | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5741,7 +5736,7 @@ PARTIE V : PERSPECTIVES
 Dès lors, la progressivité de la mise en place des facteurs d’incitation au maintien en activité diffère l’atteinte du plein effet de ces mesures, les générations étant progressivement concernées ; ainsi en 2010, moins de 40 % des fonctionnaires partant en retraite étaient soumis aux paramètres de l’année 2010, en particulier à la durée d’assurance minimale de 40,5 ans (162 trimestres). En 2021, cette proportion a évolué puisque 53 % des fonctionnaires partant en retraite sont soumis aux paramètres de l’année 2021 (167 trimestres). Toutefois, un décalage progressif est constaté : parmi les fonctionnaires partant en retraite en 2021, 97 % sont soumis à une durée d’assurance minimale supérieure à 40,5 ans.
 
 <!-- tableau id=p141-t201 pages=141 -->
-Tableau 95 : Ventilation des nouvelles pensions civiles de droit direct selon la durée de référence
+- **Titre** : Tableau 95 : Ventilation des nouvelles pensions civiles de droit direct selon la durée de référence
 
 | Durée de référence 150 trimestres | 2003 100 % | 2004 65 % | … … | 2011 3 % | 2012 3 % | 2013 3% | 2014 1% | 2015 1% | 2016 1% | 2017 1% | 2018 1 % | 2019 1 % | 2020 2 % | 2021 1 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5758,9 +5753,9 @@ Tableau 95 : Ventilation des nouvelles pensions civiles de droit direct selon la
 | 166 trimestres | - | - | … | - | - | - | 0% | 12% | 23% | 50% | 53 % | 54 % | 36 % | 27 % |
 | 167 trimestres | - | - | … | - | - | - | - | - | 0 % | 0 % | 10 % | 19 % | 45 % | 53 % |
 | 168 trimestres - et plus |  | - | … | - | - | - | - | - | - | - | - | - | - | 8 % |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
+<!-- /tableau -->
 
 En outre, la durée de services et bonifications acquis a également augmenté de façon cohérente, de près de deux trimestres en 2009 par rapport à 2008. Depuis 2009, ce phénomène s’est poursuivi à un rythme atténué de +0,4 trimestre par an jusqu’en 2016. Il s’est ensuite stabilisé pour finalement atteindre une durée moyenne d’environ 149 trimestres en 2021. En particulier, cette durée est plus élevée pour un fonctionnaire de catégorie active que pour un fonctionnaire sédentaire, respectivement 158 et 146 trimestres.
 
@@ -5772,7 +5767,7 @@ PARTIE V : PERSPECTIVES
 Tableau 96 : Durée moyenne des services et bonifications acquis selon le sexe et le motif de départ, des nouvelles
 
 <!-- tableau id=p142-t146 pages=142 -->
-pensions civiles de droit direct radiées pour ancienneté (en trimestres)
+- **Titre** : pensions civiles de droit direct radiées pour ancienneté (en trimestres)
 
 |  |  | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5786,7 +5781,7 @@ pensions civiles de droit direct radiées pour ancienneté (en trimestres)
 | › | Femmes | 142,0 | … | 145,2 | 144,4 | 145,5 | 146,6 | 146,9 | 147,3 | 147,6 | 147,8 | 147,0 | 146,7 | 146,7 | 147,1 |
 |  | Ensemble | 143,4 | … | 146,2 | 146,1 | 147,0 | 147,8 | 148,4 | 149,1 | 149,6 | 150,4 | 149,6 | 149,6 | 149,5 | 149,1 |
 
-* y compris radiation pour carrière longue Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
+- **Note** : * y compris radiation pour carrière longue Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
 <!-- /tableau -->
 
 Si la durée moyenne des services et bonifications acquis est en augmentation depuis plusieurs années, les évolutions diffèrent selon les périodes et le sexe. Ainsi, la progression de 2004 à 2009 est plus marquée chez les femmes que chez les hommes dans la catégorie des fonctionnaires sédentaires : la durée moyenne des femmes a augmenté de 3,5 trimestres, contre 1,6 trimestre pour celle des hommes. En revanche, de 2010 à 2021, la durée moyenne des femmes a augmenté de 0,6 trimestre, soit la même augmentation que celle des hommes.
@@ -5809,7 +5804,7 @@ Le nombre annuel de départs en retraite des militaires est largement détermin�
 PARTIE V : PERSPECTIVES
 
 <!-- tableau id=p143-t128 pages=143 -->
-Tableau 97 : Ventilation des nouvelles pensions militaires de droit direct selon la durée de référence
+- **Titre** : Tableau 97 : Ventilation des nouvelles pensions militaires de droit direct selon la durée de référence
 
 | Durée de référence | 2003 | 2004 | … | 2011 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5831,9 +5826,9 @@ Tableau 97 : Ventilation des nouvelles pensions militaires de droit direct selon
 | ›› 168 trimestres et |  |  |  |  |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | - |  | 4 % |  |
 | › | - | - | … | - | - |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › plus |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions militaires de droit direct (hors radiation pour invalidité).
+- **Source** : Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions militaires de droit direct (hors radiation pour invalidité).
+<!-- /tableau -->
 
 Les effets de la réforme des retraites de 2003 sur les départs des militaires sont devenus progressivement perceptibles. Alors que dans le flux des départs en retraite 2004, près de 90 % des militaires conservent une durée de référence de 150 trimestres, ce taux est passé à 62 % en 2010 et 28 % en 2021 ; 56 % des départs constatés en 2021 avait une durée de services égale ou supérieure à 160 trimestres.
 
@@ -5847,7 +5842,7 @@ Si on ne prend en compte que les pensions militaires non radiées pour invalidit
 PARTIE V : PERSPECTIVES
 
 <!-- tableau id=p144-t112 pages=144 -->
-Tableau 98 : Caractéristiques moyennes des nouvelles pensions de droit direct des militaires
+- **Titre** : Tableau 98 : Caractéristiques moyennes des nouvelles pensions de droit direct des militaires
 
 | Flux Flux 2003 | Durée moyenne des services et des bonifications acquis (en trimestres) 138,1 | Age moyen à la radiation des cadres 45,14 | Taux moyen de liquidation après décote (1) 65,89 | Indice moyen de liquidation (1) 474 | Montant moyen annuel hors accessoires 17 242 € |
 | --- | --- | --- | --- | --- | --- |
@@ -5869,9 +5864,9 @@ Tableau 98 : Caractéristiques moyennes des nouvelles pensions de droit direct d
 | Flux 2019 | 148,2 | 48,3 | 66,0 | 557 | 20 944 € |
 | Flux 2020 | 149,3 | 48,6 | 66,0 | 568 | 21 617 € |
 | Flux 2021 | 150,3 | 48,9 | 66,1 | 571 | 21 735 € |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR – annexe tableau B-3. Champ : Nouvelles pensions de droit direct des militaires non radiés pour invalidité. (1) 2013 à 2021 : hors pensions élevées au minimum garanti.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR – annexe tableau B-3. Champ : Nouvelles pensions de droit direct des militaires non radiés pour invalidité. (1) 2013 à 2021 : hors pensions élevées au minimum garanti.
+<!-- /tableau -->
 
 ##### 3) Fonctions publiques territoriale et hospitalière
 
@@ -5964,7 +5959,7 @@ Toutes catégories confondues, l’âge moyen à la liquidation des femmes reste
 Tableau 101 : Âge moyen à la première mise en paiement des nouvelles pensions civiles de droit direct
 
 <!-- tableau id=p146-t614 pages=146 -->
-pour motif d’ancienneté, par sexe
+- **Titre** : pour motif d’ancienneté, par sexe
 
 |  |  | 2004 | 2005 | … | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5979,9 +5974,9 @@ pour motif d’ancienneté, par sexe
 | › | femmes | 59,1 | 59,2 | … | 60,6 | 61,0 | 61,2 | 61,5 | 61,8 | 61,8 | 62,0 | 62,2 | 62,3 | 62,4 | 62,7 |
 | › des civils |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | ensemble | 58,7 | 58,7 | … | 60,2 | 60,7 | 61,0 | 61,3 | 61,5 | 61,6 | 61,7 | 62,0 | 62,2 | 62,3 | 62,7 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
+<!-- /tableau -->
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique 147 -->
@@ -5995,7 +5990,7 @@ La CNRACL présente un bilan comparable au régime des fonctionnaires de l’Ét
 Au total, et compte tenu de la déformation de la structure du flux130, l’âge moyen au départ du régime de la CNRACL progresse de 4 ans et 1 mois ans entre 2004 et 2021.
 
 <!-- tableau id=p147-t200 pages=147 -->
-Tableau 102 : Age moyen de première mise en paiement de la pension, par année et par type de départ à la CNRACL
+- **Titre** : Tableau 102 : Age moyen de première mise en paiement de la pension, par année et par type de départ à la CNRACL
 
 | départs | Type de départs | 2004 | 2004 | 2005 | 2005 | … | … | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6007,9 +6002,9 @@ Tableau 102 : Age moyen de première mise en paiement de la pension, par année 
 | enfants |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Handicapés |  | - |  | - |  | … |  | 57,4 |  | 58,0 |  | 58,6 |  | 58,6 |  | 58,9 |  | 58,7 |  | 59,1 |  | 59,4 |  | 59,6 |  | 59,4 |  | 59,6 |
 |  | Total vieillesse |  | 57,6 |  | 57,4 |  | … |  | 57,0 |  | 60,1 |  | 60,3 |  | 60,7 |  | 61,0 |  | 61,0 |  | 61,2 |  | 61,4 |  | 61,6 |  | 61,8 | 61,7 |  |
-<!-- /tableau -->
 
-Source : CNRACL
+- **Source** : CNRACL
+<!-- /tableau -->
 
 #### V.2.d Dispositif de surcote / décote
 
@@ -6045,30 +6040,29 @@ Le montant moyen mensuel de la surcote était de 37 € mensuels en 2004 et de 1
 En lien avec l’allongement de la durée concernée par le nouveau taux de surcote, le montant moyen mensuel de la surcote poursuit sa progression de 2012 à 2014 pour atteindre respectivement 323 € par mois. Depuis 2015, le montant accuse une faible baisse avec un montant mensuel de 225 € en 2021. La baisse de 0,9 % observée cette année est bien plus faible que celles observées sur les années précédentes (entre -4,4 % et -8,5 % depuis 2016).
 
 <!-- tableau id=p148-t413 pages=148 -->
-Tableau 103 : Les nouvelles pensions civiles de l’État de droit direct avec de la surcote
+- **Titre** : Tableau 103 : Les nouvelles pensions civiles de l’État de droit direct avec de la surcote
 
 | Part des agents bénéficiaires | 2004 2005 14 % 21 % | 2004 2005 14 % 21 % | … … | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 28 % 36 % 31 % 31 % 31 % 30 % 28 % 31 % 32 % 34 % 36 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant mensuel de surcote moyen | 37 € | 60 € | … | 235 € | 293 € | 304 € | 323 € | 317 € | 290 € | 271 € | 248 € | 237 € | 227 € | 225 € |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Les nouvelles pensions civiles de droit direct.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Les nouvelles pensions civiles de droit direct.
+<!-- /tableau -->
 
 ##### Décote
 
 En 2021, la part des agents concernés par la décote est de 18 %, et demeure relativement stable depuis 2014. La perte mensuelle moyenne de pension était de 7 € mensuels en 2006, elle s’élève désormais à 196 € pour les retraités concernés en 2021.
 
 <!-- tableau id=p148-t613 pages=148 -->
-Tableau 104 : Les nouvelles pensions civiles de l’État de droit direct avec de la décote
+- **Titre** : Tableau 104 : Les nouvelles pensions civiles de l’État de droit direct avec de la décote
 
 | Part des agents atteints | 2004 2005 2006 - - 12 % | 2004 2005 2006 - - 12 % | 2004 2005 2006 - - 12 % | … … | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % | 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 16 % 15 % 16 % 14 % 13 % 13 % 14 % 14 % 14 % 16 % 18 % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant mensuel de décote moyen | - | - | - 7 € | … | - 74 € | - 96 € | -121 € | -138 € | -141 € | -156 € | -163 € | -180 € | -187 € | -197 € | -196 € |
+
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR.
+- **Champ** : Les nouvelles pensions civiles de droit direct.
 <!-- /tableau -->
-
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR.
-
-Champ : Les nouvelles pensions civiles de droit direct.
 
 [^131]: 131 En 2012, l’effectif de nouveaux retraités avait connu une forte baisse (- 34 %), principalement liée au contrecoup des départs anticipés massifs pour parents de trois enfants de 2011 et à la montée en charge de la mesure d’âge. De ce fait, alors que l’effectif de surcotés se réduisait à 16 910 concernés contre 21 000 en 2011, la part des surcotés avait progressée.
 
@@ -6082,7 +6076,7 @@ PARTIE V : PERSPECTIVES
 La surcote procure un gain moyen mensuel de 153 € aux pensionnés du flux de liquidation 2021. Ce gain ne concerne que les nouveaux pensionnés de droit direct qui remplissent les conditions pour bénéficier de la surcote et qui ne sont pas relevés au minimum garanti, soit 21 % du flux des pensionnés de droit direct en 2021.
 
 <!-- tableau id=p149-t171 pages=149 -->
-Tableau 105 : Fonctionnaires hospitaliers et territoriaux bénéficiaires de la surcote
+- **Titre** : Tableau 105 : Fonctionnaires hospitaliers et territoriaux bénéficiaires de la surcote
 
 |  | part des agents | 2004 | 2005 | … | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6104,14 +6098,14 @@ Tableau 105 : Fonctionnaires hospitaliers et territoriaux bénéficiaires de la 
 | › | montant mensuel |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › |  | 22 € | 38 € | … | 136 € | 169 € | 182 € | 198 € | 189 € | 172 € | 177 € | 165 € | 160 € | 156 € | 153 € |
 | › | de surcote moyen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL – annexe tableau B-1.
+- **Source** : CNRACL – annexe tableau B-1.
+<!-- /tableau -->
 
 Sur le flux 2021 des pensionnés vieillesse de droit direct, la perte moyenne occasionnée par la décote s’établit à 116 € et concerne 9 % des affiliés. La perte moyenne est plus importante sur les agents de la FPH que sur ceux de la FPT.
 
 <!-- tableau id=p149-t434 pages=149 -->
-Tableau 106 : Fonctionnaires hospitaliers et territoriaux concernés par la décote
+- **Titre** : Tableau 106 : Fonctionnaires hospitaliers et territoriaux concernés par la décote
 
 |  |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6127,9 +6121,9 @@ Tableau 106 : Fonctionnaires hospitaliers et territoriaux concernés par la déc
 | ›› Ensemble | montant mensuel de décote |  |  |  |  |  |  |  |  |  |  |  |  |
 | › |  | -52 € | -59 € | -78 € | -86 € | -98 € | -97 € | -104 € | -112 € | -114 € | -117 € | -114 € | -116 € |
 | › | moyen |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL
+- **Source** : CNRACL
+<!-- /tableau -->
 
 #### V.2.e Pourcentage de liquidation et montant de pension
 
@@ -6149,7 +6143,7 @@ est passé de 0,5 point en 2005 à plus de deux points et demi en 2012. Cet éca
 Tableau 107 : Taux de liquidation des nouvelles pensions civiles de droit direct avec radiation des cadres pour
 
 <!-- tableau id=p150-t156 pages=150 -->
-ancienneté (hors minimum garanti)
+- **Titre** : ancienneté (hors minimum garanti)
 
 |  | 2003 | 2004 | 2005 | … | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6157,16 +6151,16 @@ ancienneté (hors minimum garanti)
 | % de liquidation avec surcote ou décote | 70,28 | 70,01 | 69,80 | … | 69,26 | 69,79 | 70,70 | 70,85 | 70,93 | 70,59 | 69,98 | 69,29 | 69,14 | 68,75 | 68,66 |
 | % de liquidation avec surcote |  |  |  | … | 77,56 | 78,86 | 78,89 | 79,46 | 78,93 | 77,92 | 77,37 | 76,49 | 76,01 | 75,51 | 75,47 |
 | % de liquidation avec décote |  |  |  | … | 61,37 | 59,60 | 58,35 | 57,72 | 58,10 | 57,34 | 56,73 | 54,76 | 54,04 | 54,36 | 54,89 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État, bases des pensions 2003 à 2021. Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
+- **Source** : DGFiP - Service des retraites de l'État, bases des pensions 2003 à 2021. Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
+<!-- /tableau -->
 
 Les différences de montant de pension et taux de liquidation entre versants de la fonction publique et catégories statutaires s’expliquent principalement par la structure des emplois et les durées de carrière (cf. partie IV.4). Pour les militaires, l’absence de dispositif de surcote explique mécaniquement un taux moyen de liquidation hors décote/surcote supérieur au taux moyen de liquidation après décote.
 
 Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidation des nouvelles pensions de droit
 
 <!-- tableau id=p150-t374 pages=150 -->
-direct par versant et catégorie statutaire
+- **Titre** : direct par versant et catégorie statutaire
 
 | Sourc | Versant / Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -6217,7 +6211,7 @@ La réforme de 2010 a induit des conditions plus restrictives dans l’attributi
 S’agissant du montant principal moyen, il augmente de 1,2 % entre 2010 et 2015 malgré une baisse de - 3,3 % en 2011. Entre 2015 et 2021, il augmente de 3,6 %. Toutefois, les effets du durcissement d’accès au minimum garanti sont délicats à mesurer. À peine 12 nouveaux retraités en 2014 (21 en 2013 et 27 en 2012) ne bénéficient plus du minimum garanti du fait de la modification de cette règle. Il est toutefois possible qu’une part des personnes qui auraient perdu l’accès au minimum garanti ont reporté leur départ.
 
 <!-- tableau id=p151-t348 pages=151 -->
-Tableau 109 : Pensions élevées au minimum garanti
+- **Titre** : Tableau 109 : Pensions élevées au minimum garanti
 
 | Flux 2003 | Taux de liquidation moyen retenu pour le calcul 89,77 | Montant principal moyen annuel 10 179 € |
 | --- | --- | --- |
@@ -6238,9 +6232,9 @@ Tableau 109 : Pensions élevées au minimum garanti
 | Flux 2019 | 74,95 | 10 530 € |
 | Flux 2020 | 74,97 | 10 568 € |
 | Flux 2021 | 76,07 | 10 806 € |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté, élevées au minimum garanti.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté, élevées au minimum garanti.
+<!-- /tableau -->
 
 ##### Pensions de veufs
 
@@ -6270,7 +6264,7 @@ Par ailleurs, l’article 88 de la loi n°2011-1906 du 21 décembre 2011 de fina
 Tableau 110 : Impact de la réforme de 2010 sur les régimes de retraite des agents des trois fonctions publiques sur
 
 <!-- tableau id=p152-t571 pages=152 -->
-la période 2011-2018
+- **Titre** : la période 2011-2018
 
 | en Md€ courants | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6307,7 +6301,7 @@ Pour ce qui concerne le régime de retraite de la FPE, l’augmentation du taux 
 Tableau 111 : Impact de l’élargissement de juillet 2012 du dispositif de « retraite anticipée pour carrière longue » sur
 
 <!-- tableau id=p153-t404 pages=153 -->
-les régimes de retraite des agents des trois fonctions publiques sur la période 2012-2018
+- **Titre** : les régimes de retraite des agents des trois fonctions publiques sur la période 2012-2018
 
 | en Md€ courants | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6318,9 +6312,9 @@ les régimes de retraite des agents des trois fonctions publiques sur la périod
 | dépense supplémentaire liée aux départs anticipés | 0,01 | 0,06 | 0,12 | 0,22 | 0,28 | 0,34 | 0,36 |
 | impact en recette - relèvement du taux de cotisation | 0,02 | 0,09 | 0,14 | 0,2 | 0,25 | 0,25 | 0,25 |
 | Total 3 FP | 0,03 | 0,02 | 0,00 | -0,08 | -0,13 | -0,20 | -0,20 |
-<!-- /tableau -->
 
-Source : FPE : DGFiP – Service des retraites de l’État et direction du budget et CNRACL : Caisse des Dépôts et Consignations. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de l’élargissement du dispositif au-delà de 2018.
+- **Source** : FPE : DGFiP – Service des retraites de l’État et direction du budget et CNRACL : Caisse des Dépôts et Consignations. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de l’élargissement du dispositif au-delà de 2018.
+<!-- /tableau -->
 
 L’extension de l’accès aux carrières longues a permis à 2 915 fonctionnaires de la fonction publique d’État d’anticiper leur départ dès 2012. Ce nombre de départs pour carrière longue a progressé pour atteindre 7 659 départs en 2019.
 
@@ -6350,7 +6344,7 @@ réduction de la clause de stage (durée minimale d’affiliation pour avoir dro
 Tableau 112 : Amélioration de la situation financière des régimes de retraite la FPE et des ouvriers d’État apportée
 
 <!-- tableau id=p154-t462 pages=154 -->
-par la réforme 2013 entre 2014 et 2018
+- **Titre** : par la réforme 2013 entre 2014 et 2018
 
 | en Md€ courants | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -6361,9 +6355,9 @@ par la réforme 2013 entre 2014 et 2018
 | › Impacts en recette | 0,03 | 0,07 | 0,11 | 0,15 | 0,18 |
 | Augmentation recette cotisation salariale P741 | 0,03 | 0,07 | 0,11 | 0,15 | 0,18 |
 | Augmentation recette cotisation salariale P742 | < 0,01 | < 0,01 | < 0,01 | < 0,01 | < 0,01 |
-<!-- /tableau -->
 
-Source : direction du Budget et Service des retraites de l’État (SRE) de la DGFiP. Lecture : En 2018, la réforme contribue à l’amélioration de la situation financière du régime de la FPE pour +0,46 Md€, dont +0,18 Md€ de recettes supplémentaires et -0,28 Md€ de réductions de dépenses. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de la réforme de 2013 au-delà de 2018.
+- **Source** : direction du Budget et Service des retraites de l’État (SRE) de la DGFiP. Lecture : En 2018, la réforme contribue à l’amélioration de la situation financière du régime de la FPE pour +0,46 Md€, dont +0,18 Md€ de recettes supplémentaires et -0,28 Md€ de réductions de dépenses. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de la réforme de 2013 au-delà de 2018.
+<!-- /tableau -->
 
 <!-- p. 155 -->
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique 155 -->
@@ -6394,7 +6388,7 @@ Afin de garantir le maintien du pouvoir d’achat des retraités dans un context
 PARTIE V : PERSPECTIVES
 
 <!-- tableau id=p156-t113 pages=156 -->
-Tableau 113 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité
+- **Titre** : Tableau 113 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité
 
 |  | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
 | --- | --- | --- | --- | --- |
@@ -6415,9 +6409,9 @@ Tableau 113 : Le taux de revalorisation des pensions de retraite et des pensions
 | › 01/01/2021 | 0,40% |  | 01/04/2021 | 0,10% |
 | ›› 01/01/2022 | 1,10% |  | 01/04/2022 | 1,80% |
 | › 01/07/2022 | 4,00% |  | 01/07/2022 | 4,00% |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État
+- **Source** : DGFiP - Service des retraites de l’État
+<!-- /tableau -->
 
 #### V.3.b La mise en œuvre du protocole « PPCR » à partir de 2016 a rapidement stimulé les recettes de cotisations tout en augmentant durablement les dépenses de pensions des régimes de la fonction publique
 
@@ -6627,10 +6621,8 @@ Désormais, toutes les données et indicateurs du SRE intègrent les pensions d�
 
 ##### Effectifs de retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL percevant une pension au 31 décembre 2021
 
-##### Pensions de droit direct
-
 <!-- tableau id=p164-t194 pages=164 -->
-Pensions de droit direct
+- **Titre** : Pensions de droit direct
 
 | Effectif | FPE - Pensions civiles hors La Poste et Orange 1 336 888 | FPE - Toutes pensions civiles 1 630 988 | FPE - Pensions militaires 395 544 | Régime des ouvriers d'État (1) 66 342 | Pensions de la FPT (CNRACL) (2) 710 641 | Pensions de la FPH (CNRACL) (2) 594 252 | Ensemble des pensions de la CNRACL (2) 1 304 893 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6658,19 +6650,17 @@ Pensions de droit direct
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 923 | 905 | 736 | 815 | 579 | 623 | 593 |
 | › Avantage principal et accessoires (en euros) (5) | 980 | 960 | 784 | 851 | 617 | 660 | 631 |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. n.d. = non disponible. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (3) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. (4) SRE : Hors pensions portées au minimum garanti. (5) Les accessoires de pension comprennent les majorations de pension pour enfants, la prise en compte de la NBI et de la prime technicité, et la majoration pour tierce personne. (6) CNRACL et FSPOEIE : pensions principales d'orphelin majeur infirme.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. n.d. = non disponible. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (3) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. (4) SRE : Hors pensions portées au minimum garanti. (5) Les accessoires de pension comprennent les majorations de pension pour enfants, la prise en compte de la NBI et de la prime technicité, et la majoration pour tierce personne. (6) CNRACL et FSPOEIE : pensions principales d'orphelin majeur infirme.
+<!-- /tableau -->
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique ANNEXES 165 -->
 
 ##### TABLEAU N°A-2
 
-##### Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2021
-
 <!-- tableau id=p165-t136 pages=165 -->
-Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2021
+- **Titre** : Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2021
 
 | Tranches d'âge (en années) | + | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6737,10 +6727,8 @@ Ventilation par tranche d'âge des retraités des régimes des pensions civiles 
 
 ##### TABLEAU N°A-3
 
-##### Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre, de 2011 à 2021
-
 <!-- tableau id=p166-t143 pages=166 -->
-Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre, de 2011 à 2021
+- **Titre** : Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre, de 2011 à 2021
 
 |  |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | évolution 2021/2016 | en moyenne annuelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6765,16 +6753,14 @@ Effectifs de retraités des régimes des pensions civiles et militaires de l'Ét
 | › Ensemble des pensions de la CNRACL (2) | Total | 1 063 057 | 1 094 340 | 1 134 037 | 1 171 578 | 1 210 489 | 1 252 965 | 1 301 292 | 1 352 460 | 1 400 818 | 1 444 473 | 1 489 555 | \+18,88% | \+3,52% |
 |  | Droit direct | 912 072 | 939 890 | 976 577 | 1 011 523 | 1 046 858 | 1 085 923 | 1 130 544 | 1 177 654 | 1 222 913 | 1 263 315 | 1 304 893 | \+20,16% | \+3,74% |
 |  | Droit dérivé (1) | 150 985 | 154 450 | 157 460 | 160 055 | 163 631 | 167 042 | 170 748 | 174 806 | 177 905 | 181 158 | 184 662 | \+10,55% | \+2,03% |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donnés 2000 à 2010 sont disponibles dans les rapports précédents. (1) Concernant les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont incluses. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donnés 2000 à 2010 sont disponibles dans les rapports précédents. (1) Concernant les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont incluses. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
+<!-- /tableau -->
 
 ##### TABLEAU N°A-4
 
-##### Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2011 à 2021
-
 <!-- tableau id=p166-t433 pages=166 -->
-Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2011 à 2021
+- **Titre** : Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2011 à 2021
 
 | FPE - Pensions civiles hors La Poste et Orange | 2011 1 833 | 2012 1 880 | 2013 1 912 | 2014 1 919 | 2015 1 928 | 2016 1 935 | 2017 1 958 | 2018 1 965 | 2019 1 977 | 2020 1 994 | 2021 2 022 | évolution 2021/2016 +4,47% | en moyenne annuelle +0,88% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6799,7 +6785,7 @@ Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles 
 | droit direct | 1 287 | 1 315 | 1 333 | 1 335 | 1 338 | 1 340 | 1 353 | 1 356 | 1 361 | 1 372 | 1 379 | \+2,95% | \+0,58% |
 | droit dérivé | 599 | 610 | 618 | 617 | 617 | 616 | 621 | 621 | 623 | 628 | 631 | \+2,41% | \+0,48% |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donnés 2000 à 2010 sont disponibles dans les rapports précédents.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donnés 2000 à 2010 sont disponibles dans les rapports précédents.
 <!-- /tableau -->
 
 <!-- p. 167 -->
@@ -6809,10 +6795,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donn�
 
 ##### Montant brut mensuel moyen des pensions de droit direct et de droit dérivé en paiement fin 2020 et fin 2021
 
-##### Pensions de droit direct
-
 <!-- tableau id=p167-t142 pages=167 -->
-Pensions de droit direct
+- **Titre** : Pensions de droit direct
 
 |  | FPE - Pensions civiles hors La Poste et Orange › 2020 | FPE - Pensions civiles hors La Poste et Orange › 2021 | FPE - Toutes pensions civiles › 2020 | FPE - Toutes pensions civiles › 2021 | FPE - Pensions militaires › 2020 | FPE - Pensions militaires › 2021 | régime des ouvriers d'État (FSPOEIE) › 2020 | régime des ouvriers d'État (FSPOEIE) › 2021 | Pensions de la FPT (CNRACL) (1) › 2020 | Pensions de la FPT (CNRACL) (1) › 2021 | Pensions de la FPH (CNRACL) (1) › 2020 | Pensions de la FPH (CNRACL) (1) › 2021 | Ensemble des pensions de la CNRACL (1) › 2020 | Ensemble des pensions de la CNRACL (1) › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6822,15 +6806,13 @@ Pensions de droit direct
 | Hommes | 2 480 | 2 511 | 2 335 | 2 362 | 1 751 | 1 749 | 2 019 | 2 043 | 1 429 | 1 434 | 1 593 | 1 605 | 1 472 | 1 479 |
 | Femmes | 2 034 | 2 060 | 1 987 | 2 011 | 1 242 | 1 248 | 1 492 | 1 509 | 1 202 | 1 208 | 1 433 | 1 445 | 1 329 | 1 336 |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
 
-##### Pensions de droit dérivé
-
 <!-- tableau id=p167-t262 pages=167 -->
-Pensions de droit dérivé
+- **Titre** : Pensions de droit dérivé
 
 |  | FPE - Pensions civiles hors La Poste et Orange › 2020 | FPE - Pensions civiles hors La Poste et Orange › 2021 | FPE - Toutes pensions civiles › 2020 | FPE - Toutes pensions civiles › 2021 | FPE - Pensions militaires › 2020 | FPE - Pensions militaires › 2021 | régime des ouvriers d'État (FSPOEIE) › 2020 | régime des ouvriers d'État (FSPOEIE) › 2021 | Pensions de la FPT (CNRACL) (1) › 2020 | Pensions de la FPT (CNRACL) (1) › 2021 | Pensions de la FPH (CNRACL) (1) › 2020 | Pensions de la FPH (CNRACL) (1) › 2021 | Ensemble des pensions de la CNRACL (1) › 2020 | Ensemble des pensions de la CNRACL (1) › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6840,17 +6822,15 @@ Pensions de droit dérivé
 | Hommes (2) | 893 | 907 | 880 | 892 | 674 | 603 | 653 | 663 | 547 | 552 | 636 | 643 | 594 | 600 |
 | Femmes (2) | 1 017 | 1 028 | 993 | 1 003 | 794 | 802 | 851 | 858 | 629 | 631 | 667 | 671 | 639 | 641 |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Conjoints survivants pour le SRE, conjoints survivants et oprhelins pour la CNRACL et le FPSOEIE
 
 ##### TABLEAU N°A-6
 
-##### Proportion des pensions de droit direct portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2005 à 2021
-
 <!-- tableau id=p167-t424 pages=167 -->
-Proportion des pensions de droit direct portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2005 à 2021
+- **Titre** : Proportion des pensions de droit direct portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2005 à 2021
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6862,7 +6842,7 @@ Proportion des pensions de droit direct portées au minimum garanti parmi les pe
 | › Pensions de la FPH (CNRACL) | 47,0% | 45,9% | 44,9% | 43,5% | 42,5% | 41,4% | 40,2% | 39,0% | 37,6% | 36,8% | 35,8% | 34,7% | 33,5% | 32,4% | 32,4% | 31,7% | 31,0% |
 | › Ensemble des pensions de la CNRACL | 50,4% | 49,9% | 49,2% | 48,3% | 47,7% | 47,0% | 45,9% | 44,8% | 43,2% | 42,6% | 41,5% | 40,3% | 39,0% | 37,8% | 38,5% | 37,6% | 36,8% |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donnés 2000 à 2004 sont disponibles dans les rapports précédents.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donnés 2000 à 2004 sont disponibles dans les rapports précédents.
 <!-- /tableau -->
 
 (1) Jusqu’à l’année 2019, les effectifs de pensions de la CNRACL comprenait également les pensions en paiement en cours d’année et non pas uniquement au 31 décembre de l’année. n.c. : non communiqué
@@ -6872,10 +6852,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donn�
 
 ##### TABLEAU N°A-7
 
-##### Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2021
-
 <!-- tableau id=p168-t143 pages=168 -->
-Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2021
+- **Titre** : Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2021
 
 | Pour les pensions de droits directs |  | FPE - Pensions civiles hors La Poste et Orange | FPE - Toutes pensions civiles | FPE - Pensions militaires | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6899,7 +6877,7 @@ Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les
 | bonifications ne relevant pas de l'article L12 du CPCMR (2) |  |  |  |  |  |  |
 |  | durée moyenne | 19,0 | 19,0 | 5,7 | n.d. | n.d. |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Principalement attribuées aux agents en catégorie active chargés de fonctions de surveillance :
@@ -6919,10 +6897,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 
 ##### Répartition par décile des montants mensuels de pension (avantage principal) en paiement fin 2021 hors pensions d'invalidité
 
-##### Pensions de droit direct
-
 <!-- tableau id=p169-t165 pages=169 -->
-Pensions de droit direct
+- **Titre** : Pensions de droit direct
 
 | Effectifs | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 1 257 488 505 589 751 899 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 1 257 488 505 589 751 899 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 1 257 488 505 589 751 899 | Ensemble des pensions civiles de la FPE total Hommes Femmes 1 531 839 666 284 865 555 | Ensemble des pensions civiles de la FPE total Hommes Femmes 1 531 839 666 284 865 555 | Ensemble des pensions civiles de la FPE total Hommes Femmes 1 531 839 666 284 865 555 | Pensions militaires de la FPE total Hommes Femmes 365 675 337 133 28 542 | Pensions militaires de la FPE total Hommes Femmes 365 675 337 133 28 542 | Pensions militaires de la FPE total Hommes Femmes 365 675 337 133 28 542 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 627 394 261 337 366 057 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 627 394 261 337 366 057 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 627 394 261 337 366 057 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 540 914 93 613 447 301 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 540 914 93 613 447 301 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 540 914 93 613 447 301 | Ensemble des pensions de la CNRACL total Hommes Femmes 1 168 308 354 950 813 358 | Ensemble des pensions de la CNRACL total Hommes Femmes 1 168 308 354 950 813 358 | Ensemble des pensions de la CNRACL total Hommes Femmes 1 168 308 354 950 813 358 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6937,10 +6913,8 @@ Pensions de droit direct
 | 9e décile | 3 222 | 3 593 | 2 989 | 3 118 | 3 373 | 2 931 | 2 643 | 2 669 | 2 022 | 2 075 | 2 186 | 1 991 | 2 083 | 2 176 | 2 069 | 2 078 | 2 181 | 2 044 |
 <!-- /tableau -->
 
-##### Pensions de droit dérivé
-
 <!-- tableau id=p169-t357 pages=169 -->
-Pensions de droit dérivé
+- **Titre** : Pensions de droit dérivé
 
 | Effectifs | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 184 841 33 304 151 537 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 184 841 33 304 151 537 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 184 841 33 304 151 537 | Ensemble des pensions civiles de la FPE total Hommes Femmes 213 693 37 652 176 041 | Ensemble des pensions civiles de la FPE total Hommes Femmes 213 693 37 652 176 041 | Ensemble des pensions civiles de la FPE total Hommes Femmes 213 693 37 652 176 041 | Pensions militaires de la FPE total Hommes Femmes 126 568 2 582 123 986 | Pensions militaires de la FPE total Hommes Femmes 126 568 2 582 123 986 | Pensions militaires de la FPE total Hommes Femmes 126 568 2 582 123 986 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 65 116 9 864 55 252 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 65 116 9 864 55 252 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 65 116 9 864 55 252 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 34 392 13 248 21 144 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 34 392 13 248 21 144 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 34 392 13 248 21 144 | Ensemble des pensions de la CNRACL total Hommes Femmes 99 508 23 112 76 396 | Ensemble des pensions de la CNRACL total Hommes Femmes 99 508 23 112 76 396 | Ensemble des pensions de la CNRACL total Hommes Femmes 99 508 23 112 76 396 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6954,7 +6928,7 @@ Pensions de droit dérivé
 | 8e décile | 1 367 | 1 235 | 1 398 | 1 340 | 1 206 | 1 365 | 1 084 | 746 | 1 086 | 799 | 744 | 808 | 881 | 870 | 887 | 825 | 812 | 829 |
 | 9e décile | 1 574 | 1 416 | 1 613 | 1 553 | 1 388 | 1 576 | 1 263 | 966 | 1 279 | 981 | 917 | 992 | 1 016 | 1 011 | 1 022 | 999 | 985 | 1 005 |
 
-Sources : DGFiP - Service des retraites de l'État et CNRACL.
+- **Source** : DGFiP - Service des retraites de l'État et CNRACL.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
@@ -6964,10 +6938,8 @@ Sources : DGFiP - Service des retraites de l'État et CNRACL.
 
 ### B/ Séries sur le flux de retraités en 2021 : effectifs, montant de pension, bonifications
 
-##### TABLEAU N°B-1 Pensions de droit direct entrées en paiement en 2021 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
-
 <!-- tableau id=p170-t169 pages=170 -->
-TABLEAU N°B-1 Pensions de droit direct entrées en paiement en 2021 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
+- **Titre** : TABLEAU N°B-1 Pensions de droit direct entrées en paiement en 2021 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
 
 |  | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions militaires | régime des PCMR de la fonction publique de l'État › pensions civiles et militaires de l'État | régime des ouvriers d'État (1) | régime de la CNRACL › Fonction publique territoriale (2) | régime de la CNRACL › Fonction publique hospitalière (2) | régime de la CNRACL › total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7014,9 +6986,9 @@ TABLEAU N°B-1 Pensions de droit direct entrées en paiement en 2021 dans les r�
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 2 224 | 2 160 | 1 596 |  | 2 184 | 1 261 | 1 412 | 1 310 |
 | › Avantage principal et accessoires (en euros) (9) | 2 311 | 2 239 | 1 644 |  | 2 235 | 1 313 | 1 615 | 1 412 |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Sur les 1 944 départs pour motifs familiaux de fonctionnaires civils de l'État en 2021, 1 848 correspondent réellement à des départs anticipés, c'est-à-dire avant l'âge d'ouverture des droits d'un sédentaire. De même, sur les 4 523 départs pour motifs familiaux à la CNRACL, 2 138 sont avant l'âge d'ouverture des droits. Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :- pour les agents ayant plus de 15 ans de services, qui ont trois enfants vivants ou qui ont élevés trois enfants pendant 9 ans ;
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Sur les 1 944 départs pour motifs familiaux de fonctionnaires civils de l'État en 2021, 1 848 correspondent réellement à des départs anticipés, c'est-à-dire avant l'âge d'ouverture des droits d'un sédentaire. De même, sur les 4 523 départs pour motifs familiaux à la CNRACL, 2 138 sont avant l'âge d'ouverture des droits. Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :- pour les agents ayant plus de 15 ans de services, qui ont trois enfants vivants ou qui ont élevés trois enfants pendant 9 ans ;
+<!-- /tableau -->
 
 - pour les agents ayant plus de 15 ans de services, qui ont un enfant âgé de plus d'un an et atteint d'une invalidité d'au moins 80 % ;
 
@@ -7029,10 +7001,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'eff
 
 ##### TABLEAU N°B-2
 
-##### Pensions de droit direct entrées en paiement en 2021 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
-
 <!-- tableau id=p171-t136 pages=171 -->
-Pensions de droit direct entrées en paiement en 2021 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
+- **Titre** : Pensions de droit direct entrées en paiement en 2021 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
 
 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Pensions civiles Pensions militaires (1) Poste et Orange hommes femmes hommes femmes hommes femmes | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Pensions civiles Pensions militaires (1) Poste et Orange hommes femmes hommes femmes hommes femmes | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Pensions civiles Pensions militaires (1) Poste et Orange hommes femmes hommes femmes hommes femmes | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Pensions civiles Pensions militaires (1) Poste et Orange hommes femmes hommes femmes hommes femmes | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Pensions civiles Pensions militaires (1) Poste et Orange hommes femmes hommes femmes hommes femmes | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Pensions civiles Pensions militaires (1) Poste et Orange hommes femmes hommes femmes hommes femmes | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Pensions civiles Pensions militaires (1) Poste et Orange hommes femmes hommes femmes hommes femmes | régime des ouvriers d'État (1) hommes femmes | régime des ouvriers d'État (1) hommes femmes | Fonction publique territoriale (2) hommes femmes | Fonction publique territoriale (2) hommes femmes | régime de la CNRACL Fonction publique hospitalière (2) hommes femmes | régime de la CNRACL Fonction publique hospitalière (2) hommes femmes | total hommes femmes | total hommes femmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7069,9 +7039,9 @@ Pensions de droit direct entrées en paiement en 2021 dans les régimes des pens
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 2 416 | 2 095 | 2 302 | 2 051 | 1 667 | 1 149 | 2 233 | 1 818 | 1 358 | 1 191 | 1 482 | 1 394 | 1 382 | 1 272 |
 | › Avantage principal et accessoires (en euros) (9) | 2 530 | 2 164 | 2 403 | 2 114 | 1 720 | 1 165 | 2 287 | 1 842 | 1 420 | 1 236 | 1 693 | 1 595 | 1 473 | 1 379 |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) y compris départs pour handicap pour les pensions PCMR. (4)  Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (5) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. Les taux moyens de liquidation sont calculés hors pensions portées au minimum garanti pour la Fonction Publique d’État. (6) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. (10) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. n.d. = non disponible. n.s. = non significatif
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) y compris départs pour handicap pour les pensions PCMR. (4) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (5) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. Les taux moyens de liquidation sont calculés hors pensions portées au minimum garanti pour la Fonction Publique d’État. (6) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. (10) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. n.d. = non disponible. n.s. = non significatif
+<!-- /tableau -->
 
 <!-- p. 172 -->
 <!-- entete-page: 172 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2023 -->
@@ -7080,10 +7050,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'eff
 
 ##### Pensions de droit direct entrées en paiement en 2021 dans les régimes des pensions civiles et militaires de l'État :
 
-##### détail par motif de départ
-
 <!-- tableau id=p172-t143 pages=172 -->
-détail par motif de départ
+- **Titre** : détail par motif de départ
 
 |  | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour motifs familiaux (2) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour motifs familiaux (2) | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour motifs familiaux (2) | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour invalidité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7122,9 +7090,9 @@ détail par motif de départ
 | › Avantage principal (en euros) | 2 277 | 1 925 | 1 575 | 2 208 | 1 886 | 1 571 | 1 811 |  | 504 |
 | › Avantage principal et accessoires (en euros) (8) | 2 357 | 2 132 | 1 705 | 2 280 | 2 082 | 1 697 | 1 868 |  | 509 |
 | ' |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État ; n.s. = non significatif (1) Y compris carrières longues, hors départs anticipés pour motifs familiaux et pour handicap. (2) Inclut les départs pour handicap. Sur les 1 944 départs pour motifs familiaux de fonctionnaires civils de l'État en 2021, 1 848 correspondent réellement à des départs anticipés, c'est-à-dire avant l'âge d'ouverture des droits d'un sédentaire. Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :
+- **Source** : DGFiP - Service des retraites de l'État ; n.s. = non significatif (1) Y compris carrières longues, hors départs anticipés pour motifs familiaux et pour handicap. (2) Inclut les départs pour handicap. Sur les 1 944 départs pour motifs familiaux de fonctionnaires civils de l'État en 2021, 1 848 correspondent réellement à des départs anticipés, c'est-à-dire avant l'âge d'ouverture des droits d'un sédentaire. Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :
+<!-- /tableau -->
 
 - pour les agents ayant plus de 15 ans de services, qui ont trois enfants vivants ou qui ont élevés trois enfants pendant 9 ans ;
 
@@ -7139,10 +7107,8 @@ Source : DGFiP - Service des retraites de l'État ; n.s. = non significatif (1) 
 
 ##### TABLEAU N°B-3BIS
 
-##### Pensions de droit direct entrées en paiement en 2021 dans le régime de la CNRACL : détail par motif de départ
-
 <!-- tableau id=p173-t124 pages=173 -->
-Pensions de droit direct entrées en paiement en 2021 dans le régime de la CNRACL : détail par motif de départ
+- **Titre** : Pensions de droit direct entrées en paiement en 2021 dans le régime de la CNRACL : détail par motif de départ
 
 | Ensemble des départs | Fonction publique territoriale (1) pour ancien-pour motifs pour neté (2) familiaux (3) invalidité 38 435 2 757 5 078 | Fonction publique territoriale (1) pour ancien-pour motifs pour neté (2) familiaux (3) invalidité 38 435 2 757 5 078 | Fonction publique territoriale (1) pour ancien-pour motifs pour neté (2) familiaux (3) invalidité 38 435 2 757 5 078 | régime de la CNRACL Fonction publique hospitalière (1) pour ancien-pour motifs pour neté (2) familiaux (3) invalidité 18 693 1 766 1 913 | régime de la CNRACL Fonction publique hospitalière (1) pour ancien-pour motifs pour neté (2) familiaux (3) invalidité 18 693 1 766 1 913 | régime de la CNRACL Fonction publique hospitalière (1) pour ancien-pour motifs pour neté (2) familiaux (3) invalidité 18 693 1 766 1 913 | pour ancien-neté (2) 57 128 | Total pour motifs familiaux (3) 4 523 | pour invalidité 6 991 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7179,9 +7145,9 @@ Pensions de droit direct entrées en paiement en 2021 dans le régime de la CNRA
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 1 283 | 1 547 | 929 | 1 433 | 1 617 | 1 002 | 1 332 | 1 574 | 949 |
 | › Avantage principal et accessoires (en euros) (9) | 1 321 | 1 722 | 1 024 | 1 620 | 1 978 | 1 221 | 1 419 | 1 821 | 1 078 |
-<!-- /tableau -->
 
-Source: CNRACL. (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Y compris carrières longues et départs pour handicap, hors motifs familiaux. (3) Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :
+- **Source** : CNRACL. (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Y compris carrières longues et départs pour handicap, hors motifs familiaux. (3) Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :
+<!-- /tableau -->
 
 - pour les agents ayant plus de 15 ans de services, qui ont trois enfants vivants ou qui ont élevés trois enfants pendant 9 ans ;
 
@@ -7198,10 +7164,8 @@ Source: CNRACL. (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la 
 
 ##### Pensions de droit direct entrées en paiement en 2021 dans le régime de retraite de la fonction publique d'État :
 
-##### détail des départs pour ancienneté pour les civils et par armée pour les militaires
-
 <!-- tableau id=p174-t144 pages=174 -->
-détail des départs pour ancienneté pour les civils et par armée pour les militaires
+- **Titre** : détail des départs pour ancienneté pour les civils et par armée pour les militaires
 
 | régime des PCMR de la fonction publique de l'État | Pensions civiles hors La Poste et départs pour ancienneté › Catégorie sédentaire (1) | Pensions civiles hors La Poste et départs pour ancienneté › Catégorie active (2) Départ à 57 ans | Pensions civiles hors La Poste et départs pour ancienneté › Départ à 52 ans | régime des PCMR de la fonction publique de l'État › Orange : › Carrières longues | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie sédentaire (1) | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) Départ à 57 ans | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Départ à 52 ans | régime des PCMR de la fonction publique de l'État › Carrières longues | régime des PCMR de la fonction publique de l'État › Terre, Mer et Air Non officiers | Pensions militaires : tous motifs de départ › Officiers | Pensions militaires : tous motifs de départ › Gendarmerie Non officiers | Officiers |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7236,19 +7200,17 @@ détail des départs pour ancienneté pour les civils et par armée pour les mil
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 2 268 | 2 483 | 2 457 | 1 783 | 2 220 | 2 312 | 2 457 | 1 828 | 1 130 | 2 770 | 2 120 | 3 268 |
 | › Avantage principal et accessoires (en euros) (7) | 2 350 | 2 563 | 2 546 | 1 833 | 2 296 | 2 384 | 2 546 | 1 873 | 1 153 | 2 925 | 2 173 | 3 429 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État. (1) Pour les départs pour ancienneté uniquement, hors carrières longues. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (3) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Les taux moyens de liquidation sont calculés hors pensions portées au minimum garanti pour la Fonction Publique d’État. (4) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (5) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (6) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (7) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT.
+- **Source** : DGFiP - Service des retraites de l'État. (1) Pour les départs pour ancienneté uniquement, hors carrières longues. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (3) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Les taux moyens de liquidation sont calculés hors pensions portées au minimum garanti pour la Fonction Publique d’État. (4) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (5) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (6) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (7) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT.
+<!-- /tableau -->
 
 <!-- p. 175 -->
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique ANNEXES 175 -->
 
 ##### TABLEAU N°B-5
 
-##### Pensions de droit direct entrées en paiement en 2021 dans le régime de la CNRACL : détail des départs pour ancienneté
-
 <!-- tableau id=p175-t136 pages=175 -->
-Pensions de droit direct entrées en paiement en 2021 dans le régime de la CNRACL : détail des départs pour ancienneté
+- **Titre** : Pensions de droit direct entrées en paiement en 2021 dans le régime de la CNRACL : détail des départs pour ancienneté
 
 |  | régime de la CNRACL › Fonction publique territoriale (1) › Catégorie sédentaire (2) | régime de la CNRACL › Fonction publique territoriale (1) › Catégorie active (3) | régime de la CNRACL › Fonction publique territoriale (1) › Carrières longues | régime de la CNRACL › Fonction publique hospitalière (1) › Catégorie sédentaire (2) | régime de la CNRACL › Fonction publique hospitalière (1) › Catégorie active (3) | régime de la CNRACL › Fonction publique hospitalière (1) › Carrières longues | régime de la CNRACL › Total › Catégorie sédentaire (2) | régime de la CNRACL › Total › Catégorie active (3) | régime de la CNRACL › Total › Carrières longues |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7283,19 +7245,17 @@ Pensions de droit direct entrées en paiement en 2021 dans le régime de la CNRA
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 1160 | 1737 | 1383 | 1367 | 1448 | 1525 | 1210 | 1512 | 1410 |
 | › Avantage principal et accessoires (en euros) (8) | 1196 | 1805 | 1420 | 1500 | 1686 | 1687 | 1268 | 1712 | 1470 |
-<!-- /tableau -->
 
-Source: CNRACL. (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les départs pour handicap ne sont pas pris en compte (226 nouveaux pensionnés pour la FPT et 49 pour la FPH en 2018). Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Hors départs anticipés pour carrières longues, hors départs anticipés pour motifs familiaux et hors départs anticipés pour handicap. (3) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (4) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (5) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (6) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (7) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (8) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. Complément d’explication pour la compréhension des tableaux B-3BIS et B-5 : Dans le tableau B-5, il est question du motif de départ : 2 466 agents pour la FPT sont partis à la retraite au titre de la catégorie active (ou insalubre). Le tableau B-3BIS étudie les agents ayant 17 ans de services en catégorie active quel que soit leur type de départ : 2 572 agents de la FPT totalisaient au moment de leur départ la durée nécessaire de services relevant d’une catégorie active pour prétendre à un départ en catégorie active.
+- **Source** : CNRACL. (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les départs pour handicap ne sont pas pris en compte (226 nouveaux pensionnés pour la FPT et 49 pour la FPH en 2018). Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Hors départs anticipés pour carrières longues, hors départs anticipés pour motifs familiaux et hors départs anticipés pour handicap. (3) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (4) Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (5) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (6) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (7) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (8) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. Complément d’explication pour la compréhension des tableaux B-3BIS et B-5 : Dans le tableau B-5, il est question du motif de départ : 2 466 agents pour la FPT sont partis à la retraite au titre de la catégorie active (ou insalubre). Le tableau B-3BIS étudie les agents ayant 17 ans de services en catégorie active quel que soit leur type de départ : 2 572 agents de la FPT totalisaient au moment de leur départ la durée nécessaire de services relevant d’une catégorie active pour prétendre à un départ en catégorie active.
+<!-- /tableau -->
 
 <!-- p. 176 -->
 <!-- entete-page: 176 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2023 -->
 
 ##### TABLEAU N°B-6
 
-##### Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2021
-
 <!-- tableau id=p176-t143 pages=176 -->
-Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2021
+- **Titre** : Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2021
 
 | Âge à la date d'effet de la pension Total | Total 43 620 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 17 677 25 943 3 609 1 671 10 285 2 659 936 1 723 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 17 677 25 943 3 609 1 671 10 285 2 659 936 1 723 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 17 677 25 943 3 609 1 671 10 285 2 659 936 1 723 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 17 677 25 943 3 609 1 671 10 285 2 659 936 1 723 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 17 677 25 943 3 609 1 671 10 285 2 659 936 1 723 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 17 677 25 943 3 609 1 671 10 285 2 659 936 1 723 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 17 677 25 943 3 609 1 671 10 285 2 659 936 1 723 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 17 677 25 943 3 609 1 671 10 285 2 659 936 1 723 | Total 53 757 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 23 527 30 230 5 533 1 944 12 224 3 330 1 283 2 047 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 23 527 30 230 5 533 1 944 12 224 3 330 1 283 2 047 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 23 527 30 230 5 533 1 944 12 224 3 330 1 283 2 047 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 23 527 30 230 5 533 1 944 12 224 3 330 1 283 2 047 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 23 527 30 230 5 533 1 944 12 224 3 330 1 283 2 047 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 23 527 30 230 5 533 1 944 12 224 3 330 1 283 2 047 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 23 527 30 230 5 533 1 944 12 224 3 330 1 283 2 047 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec pour pour bénéfice hommes femmes motifs Total hommes femmes carrière d'une familiaux longue catégorie (1) active (2) 23 527 30 230 5 533 1 944 12 224 3 330 1 283 2 047 | Total 57 087 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7328,9 +7288,9 @@ Ventilation par âge et par sexe des titulaires de la fonction publique de l'Ét
 | 65 ans | 3 126 | 1 405 | 1 721 | 0 | 8 | 224 | 66 | 26 | 40 | 3 508 | 1 653 | 1 855 | 0 | 8 | 291 | 95 | 45 | 50 | 3 603 |
 | > 65 ans | 4 507 | 2 360 | 2 147 | 0 | 9 | 205 | 53 | 19 | 34 | 4 852 | 2 570 | 2 282 | 0 | 9 | 262 | 65 | 28 | 37 | 4 917 |
 | Âge moyen | 62,4 | 62,5 | 62,4 | 60,8 | 59,0 | 59,8 | 57,3 | 57,3 | 57,3 | 62,4 | 62,4 | 62,3 | 60,8 | 59,0 | 60,0 | 57,8 | 58,1 | 57,6 | 62,1 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État. (1) Les départs anticipés pour motifs familiaux sont ouverts dans trois situations :
+- **Source** : DGFiP - Service des retraites de l'État. (1) Les départs anticipés pour motifs familiaux sont ouverts dans trois situations :
+<!-- /tableau -->
 
 - pour les agents ayant plus de 15 ans de services, qui ont trois enfants vivants ou qui ont élevés trois enfants pendant 9 ans ;
 
@@ -7343,10 +7303,8 @@ Source : DGFiP - Service des retraites de l'État. (1) Les départs anticipés p
 
 ##### TABLEAU N°B-7
 
-##### Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2021
-
 <!-- tableau id=p177-t124 pages=177 -->
-Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2021
+- **Titre** : Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2021
 
 | Âge à la date d'effet de la pension Total | Total des pensions 12 361 | Caporaux et soldats 3 040 | Sous-officiers 7 612 | Officiers 1 709 | dont départs pour invalidité 2 039 |
 | --- | --- | --- | --- | --- | --- |
@@ -7383,7 +7341,7 @@ Ventilation par âge des militaires dont la pension de retraite (premier droit) 
 | > 58 ans | 881 | 1 | 325 | 555 | 6 |
 | Âge moyen | 46,0 | 35,9 | 48,1 | 54,6 | 30,6 |
 
-Source : DGFiP - Service des retraites de l'État
+- **Source** : DGFiP - Service des retraites de l'État
 <!-- /tableau -->
 
 <!-- p. 178 -->
@@ -7391,10 +7349,8 @@ Source : DGFiP - Service des retraites de l'État
 
 ##### TABLEAU N°B-8
 
-##### Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2021
-
 <!-- tableau id=p178-t143 pages=178 -->
-Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2021
+- **Titre** : Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2021
 
 | Âge à l'entrée en jouissance de la pension Total | Total 41 211 | Départs pour motifs d'ancienneté ou familiaux (1) départs départs pour pour motifs hommes femmes carrière familiaux longue (1) 17 471 23 740 14 867 2 757 | Départs pour motifs d'ancienneté ou familiaux (1) départs départs pour pour motifs hommes femmes carrière familiaux longue (1) 17 471 23 740 14 867 2 757 | Départs pour motifs d'ancienneté ou familiaux (1) départs départs pour pour motifs hommes femmes carrière familiaux longue (1) 17 471 23 740 14 867 2 757 | Départs pour motifs d'ancienneté ou familiaux (1) départs départs pour pour motifs hommes femmes carrière familiaux longue (1) 17 471 23 740 14 867 2 757 | départs avec bénéfice d'une catégorie active (2) 2 421 | Départs pour motif d'invalidité départs avec bénéfice Total hommes femmes d'une catégorie active (2) 5 059 1 918 3 141 151 | Départs pour motif d'invalidité départs avec bénéfice Total hommes femmes d'une catégorie active (2) 5 059 1 918 3 141 151 | Départs pour motif d'invalidité départs avec bénéfice Total hommes femmes d'une catégorie active (2) 5 059 1 918 3 141 151 | Départs pour motif d'invalidité départs avec bénéfice Total hommes femmes d'une catégorie active (2) 5 059 1 918 3 141 151 | Total 46 270 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7428,20 +7384,17 @@ Ventilation par âge et par sexe des agents de la fonction publique territoriale
 | > 65 ans | 3 359 | 1 247 | 2 112 | 439 | 204 | 51 | 100 | 33 | 67 | 1 | 3 459 |
 | Âge moyen | 62,5 | 62,1 | 62,8 | 61,6 | 62,1 | 60,6 | 57,6 | 57,5 | 57,7 | 57,1 | 62,0 |
 
-Source : CNRACL.
+- **Source** : CNRACL.
+- **Champ** : Titulaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
 <!-- /tableau -->
-
-Champ : Titulaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
 
 <!-- p. 179 -->
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique ANNEXES 179 -->
 
 ##### TABLEAU N°B-9
 
-##### Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2021
-
 <!-- tableau id=p179-t136 pages=179 -->
-Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2021
+- **Titre** : Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2021
 
 | Âge à l'entrée en jouissance de la pension Total | Total 20 461 | Départs pour motifs d'ancienneté ou familiaux (1) départs départs pour pour motifs hommes femmes carrière familiaux longue (1) 4 239 16 222 3 432 1 766 | Départs pour motifs d'ancienneté ou familiaux (1) départs départs pour pour motifs hommes femmes carrière familiaux longue (1) 4 239 16 222 3 432 1 766 | Départs pour motifs d'ancienneté ou familiaux (1) départs départs pour pour motifs hommes femmes carrière familiaux longue (1) 4 239 16 222 3 432 1 766 | Départs pour motifs d'ancienneté ou familiaux (1) départs départs pour pour motifs hommes femmes carrière familiaux longue (1) 4 239 16 222 3 432 1 766 | départs avec bénéfice d'une catégorie active (2) 9 745 | Départs pour motif d'invalidité départs avec bénéfice Total hommes femmes d'une catégorie active (2) 1 911 361 1 550 714 | Départs pour motif d'invalidité départs avec bénéfice Total hommes femmes d'une catégorie active (2) 1 911 361 1 550 714 | Départs pour motif d'invalidité départs avec bénéfice Total hommes femmes d'une catégorie active (2) 1 911 361 1 550 714 | Départs pour motif d'invalidité départs avec bénéfice Total hommes femmes d'une catégorie active (2) 1 911 361 1 550 714 | Total 22 372 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7474,19 +7427,17 @@ Ventilation par âge et par sexe des agents de la fonction publique hospitalièr
 | 65 ans | 638 | 182 | 456 | 79 | 52 | 108 | 9 | 2 | 7 | 1 | 647 |
 | > 65 ans | 592 | 187 | 405 | 71 | 39 | 75 | 7 | 3 | 4 | 0 | 599 |
 | Âge moyen | 61,1 | 61,6 | 61,0 | 61,4 | 60,4 | 59,8 | 55,2 | 56,3 | 55,0 | 55,9 | 60,6 |
-<!-- /tableau -->
 
-Source : CNRACL. Champ : Titulaires de la FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
+- **Source** : CNRACL. Champ : Titulaires de la FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de services (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
+<!-- /tableau -->
 
 <!-- p. 180 -->
 <!-- entete-page: 180 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2023 -->
 
 ##### TABLEAU N°B-10
 
-##### Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2021
-
 <!-- tableau id=p180-t143 pages=180 -->
-Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2021
+- **Titre** : Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2021
 
 |  | Administrations / macro-grades des militaires | Catégorie hiérarchique › A › Hommes | Catégorie hiérarchique › A › Femmes | Catégorie hiérarchique › B › Hommes | Catégorie hiérarchique › B › Femmes | Catégorie hiérarchique › C › Hommes | Catégorie hiérarchique › C › Femmes | Catégorie hiérarchique › Indéterminé › Hommes | Catégorie hiérarchique › Indéterminé › Femmes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7540,7 +7491,7 @@ Ventilation par administration d'origine, catégorie hiérarchique et sexe, des 
 | ››› | Centres d'hébergements de personnes âgées | 20 | 113 | 32 | 167 | 166 | 1 229 | 1 | 5 | 1 733 |
 | ››› | Autres collectivités hospitalières | 45 | 123 | 39 | 112 | 91 | 210 | 1 | 1 | 622 |
 
-Sources : DGFiP - Service des retraites de l'État ; CNRACL.
+- **Source** : DGFiP - Service des retraites de l'État ; CNRACL.
 <!-- /tableau -->
 
 (1) Les pensions civiles sont ventilées par administration selon le code de rattachement des services des employeurs. Cette ventilation ne correspond pas nécessairement à celle des ministères. (2) Titulaires affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Service départemental d'incendie et de secours. Remarque : Comptabilisation La Poste-Orange : certaines années, la somme des lignes d’administration de La poste et d’Orange ne correspond pas à l’écart entre les lignes 5 et 6 (pensions civiles et pensions civiles hors La poste et Orange). Cela provient du fait que le classement par administration s’appuie sur l’analyse du libellé de l’administration, alors que les pensions La poste et Orange sont ciblées par des code service particulier. Néanmoins, sur le flux 2021, aucun écart n’est à constater.
@@ -7552,10 +7503,8 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL.
 
 ##### Pensions de droit dérivé (réversion) entrées en paiement en 2021 dans les régimes des FP et des ouvriers d'État :
 
-##### principales caractéristiques
-
 <!-- tableau id=p181-t136 pages=181 -->
-principales caractéristiques
+- **Titre** : principales caractéristiques
 
 | Effectifs | régime des PCMR de la fonction publique de l'État Pensions civiles Ensemble du régime hors La Poste et Pensions civiles Pensions militaires des pensions civiles Orange et militaires de l'Etat Décès Décès Décès Décès Décès Décès Décès Décès en en en en en en en en activité retraite activité retraite activité retraite activité retraite 1 332 15 520 1 520 18 654 191 6 981 1 711 25 635 | régime des PCMR de la fonction publique de l'État Pensions civiles Ensemble du régime hors La Poste et Pensions civiles Pensions militaires des pensions civiles Orange et militaires de l'Etat Décès Décès Décès Décès Décès Décès Décès Décès en en en en en en en en activité retraite activité retraite activité retraite activité retraite 1 332 15 520 1 520 18 654 191 6 981 1 711 25 635 | régime des PCMR de la fonction publique de l'État Pensions civiles Ensemble du régime hors La Poste et Pensions civiles Pensions militaires des pensions civiles Orange et militaires de l'Etat Décès Décès Décès Décès Décès Décès Décès Décès en en en en en en en en activité retraite activité retraite activité retraite activité retraite 1 332 15 520 1 520 18 654 191 6 981 1 711 25 635 | régime des PCMR de la fonction publique de l'État Pensions civiles Ensemble du régime hors La Poste et Pensions civiles Pensions militaires des pensions civiles Orange et militaires de l'Etat Décès Décès Décès Décès Décès Décès Décès Décès en en en en en en en en activité retraite activité retraite activité retraite activité retraite 1 332 15 520 1 520 18 654 191 6 981 1 711 25 635 | régime des PCMR de la fonction publique de l'État Pensions civiles Ensemble du régime hors La Poste et Pensions civiles Pensions militaires des pensions civiles Orange et militaires de l'Etat Décès Décès Décès Décès Décès Décès Décès Décès en en en en en en en en activité retraite activité retraite activité retraite activité retraite 1 332 15 520 1 520 18 654 191 6 981 1 711 25 635 | régime des PCMR de la fonction publique de l'État Pensions civiles Ensemble du régime hors La Poste et Pensions civiles Pensions militaires des pensions civiles Orange et militaires de l'Etat Décès Décès Décès Décès Décès Décès Décès Décès en en en en en en en en activité retraite activité retraite activité retraite activité retraite 1 332 15 520 1 520 18 654 191 6 981 1 711 25 635 | régime des PCMR de la fonction publique de l'État Pensions civiles Ensemble du régime hors La Poste et Pensions civiles Pensions militaires des pensions civiles Orange et militaires de l'Etat Décès Décès Décès Décès Décès Décès Décès Décès en en en en en en en en activité retraite activité retraite activité retraite activité retraite 1 332 15 520 1 520 18 654 191 6 981 1 711 25 635 | régime des PCMR de la fonction publique de l'État Pensions civiles Ensemble du régime hors La Poste et Pensions civiles Pensions militaires des pensions civiles Orange et militaires de l'Etat Décès Décès Décès Décès Décès Décès Décès Décès en en en en en en en en activité retraite activité retraite activité retraite activité retraite 1 332 15 520 1 520 18 654 191 6 981 1 711 25 635 | régime des ouvriers d'État Décès Décès en en activité retraite 25 1 423 | régime des ouvriers d'État Décès Décès en en activité retraite 25 1 423 | Fonction publique territoriale (1) Décès Décès en en activité retraite 1 127 6 641 | Fonction publique territoriale (1) Décès Décès en en activité retraite 1 127 6 641 | Fonction publique hospitalière (1) Décès Décès en en activité retraite 395 3 592 | Fonction publique hospitalière (1) Décès Décès en en activité retraite 395 3 592 | Ensemble du régime de la CNRACL (1) Décès Décès en en activité retraite 1 522 10 233 | Ensemble du régime de la CNRACL (1) Décès Décès en en activité retraite 1 522 10 233 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7568,15 +7517,13 @@ principales caractéristiques
 | › Avantage principal (en euros) | 735 | 1 051 | 736 | 1 020 | 623 | 796 | 723 | 959 | 836 | 895 | 537 | 642 | 567 | 682 | 545 | 656 |
 | › Avantage principal et accessoires (en euros) | 797 | 1 097 | 795 | 1 063 | 689 | 839 | 783 | 1 002 | 865 | 931 | 560 | 675 | 639 | 720 | 581 | 691 |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1)  Les indicateurs sont calculés hors pensions cristallisées et hors pensions temporaires d'orphelins. Les pensions principales d’orphelins sont désormais incluses. (2) Pensions principales d'orphelins. CNRACL et FSPOEIE : pensions principales d'orphelin majeur infirme. Note : Les pensions de droit dérivé (ou pensions de réversion) sont attribuées suite à un décès d'un agent titulaire affilié au régime, qu'il ait déjà liquidé sa retraite ou non. TABLEAU N°B-12
 
-##### Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2011 à 2021
-
 <!-- tableau id=p181-t369 pages=181 -->
-Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2011 à 2021
+- **Titre** : Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2011 à 2021
 
 |  |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | évolution 2021/2016 | moyenne annuelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7606,7 +7553,7 @@ Effectifs de pensions des régimes des pensions civiles et militaires de l'État
 | ›› | Pensions de droit direct | 66 183 | 45 137 | 54 148 | 54 529 | 54 193 | 59 249 | 66 266 | 69 197 | 68 285 | 66 739 | 68 642 | \+15,85% | \+2,99% |
 | ›› | Pensions de droit dérivé (2) | 9 276 | 9 375 | 9 726 | 9 726 | 10 416 | 10 577 | 10 813 | 11 270 | 10 870 | 11 583 | 11 755 | \+11,14% | \+2,13% |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les données 2000 à 2010 sont disponibles dans les rapports précédents.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les données 2000 à 2010 sont disponibles dans les rapports précédents.
 <!-- /tableau -->
 
 (1) Pensionnés en titre définitif et avances depuis 2004. (2) Titulaires affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (3) Seules les pensions principales d'orphelin majeur infirme sont incluses.
@@ -7616,10 +7563,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les donn�
 
 ##### TABLEAU N°B-13
 
-##### Sorties de pensions en 2021 relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
-
 <!-- tableau id=p182-t143 pages=182 -->
-Sorties de pensions en 2021 relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
+- **Titre** : Sorties de pensions en 2021 relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
 
 | FPE civils, y compris La Poste et Orange | Pensions de droit direct Ensemble Hommes Femmes 40 554 20 957 19 597 | Pensions de droit direct Ensemble Hommes Femmes 40 554 20 957 19 597 | Pensions de droit direct Ensemble Hommes Femmes 40 554 20 957 19 597 | Pensions de droit dérivé Ensemble Hommes Femmes 18 135 3 880 14 255 | Pensions de droit dérivé Ensemble Hommes Femmes 18 135 3 880 14 255 | Pensions de droit dérivé Ensemble Hommes Femmes 18 135 3 880 14 255 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7635,7 +7580,7 @@ Sorties de pensions en 2021 relevant des régimes des pensions civiles et milita
 | Ensemble affiliés à la CNRACL | 28 389 | 12 071 | 16 318 | 9 252 | 2 605 | 6 647 |
 | Durée moyenne de perception de la pension (en années) | 18,8 21,8 |  | 24,0 | 16,0 | 9,4 | 18,6 |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 <!-- p. 183 -->
@@ -7643,10 +7588,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 
 ##### TABLEAU N°B-14
 
-##### Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2011 et 2021
-
 <!-- tableau id=p183-t136 pages=183 -->
-Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2011 et 2021
+- **Titre** : Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2011 et 2021
 
 | Années d'admission à la retraite Flux droit direct Pensions Pension mensuelle moyenne (1) civiles de la Indice de liquidation (5) FPE hors La Taux de liquidation (en %) (5) Poste et Orange Flux droit dérivé Pension mensuelle moyenne (1) › Ensemble des pensions civiles de la FPE › Pensions militaires de la FPE régime des ouvriers d'État (FSPOEIE) (2) › FPT - Pensions CNRACL (4) | Années d'admission à la retraite Flux droit direct Pensions Pension mensuelle moyenne (1) civiles de la Indice de liquidation (5) FPE hors La Taux de liquidation (en %) (5) Poste et Orange Flux droit dérivé Pension mensuelle moyenne (1) › Flux droit direct Pension mensuelle moyenne (1) Indice de liquidation (5) Taux de liquidation (en %) (5) Flux droit dérivé Pension mensuelle moyenne (1) › Flux droit direct Pension mensuelle moyenne (1) Indice de liquidation Taux de liquidation (en %) Taux de liquidation hors décote/surcote (en %) Flux droit dérivé (3) Pension mensuelle moyenne (1) | 2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115 2 133 2 144 2 172 621 654 645 646 645 648 649 68,2% 70,7% 70,1% 70,2% 70,3% 70,1% 69,5% 879 906 924 938 938 889 963 › 1 526 1 534 1 562 1 602 1 681 1 670 1 689 522 535 545 555 567 566 562 69,1% 68,2% 68,0% 68,6% 69,9% 69,1% 67,2% 777 795 813 806 754 697 761 › 1 696 1 782 1 710 1 926 1 955 1 869 1 728 n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s. (5) n.s. (5) 62,8% 61,9% 59,7% 63,5% 63,8% 63,9% 59,6% 62,2% 61,0% 59,5% 63,3% 63,5% 63,8% 59,8% 849 865 886 892 897 902 891 › 1 189 1 231 1 233 1 267 1 265 1 255 1 289 424 426 431 439 442 444 451 52,0% 53,7% 53,7% 54,4% 53,8% 53,3% 53,3% 50,8% 51,9% 52,2% 52,6% 52,1% 51,9% 52,1% 596 614 616 617 622 621 629 | 2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115 2 133 2 144 2 172 621 654 645 646 645 648 649 68,2% 70,7% 70,1% 70,2% 70,3% 70,1% 69,5% 879 906 924 938 938 889 963 › 1 526 1 534 1 562 1 602 1 681 1 670 1 689 522 535 545 555 567 566 562 69,1% 68,2% 68,0% 68,6% 69,9% 69,1% 67,2% 777 795 813 806 754 697 761 › 1 696 1 782 1 710 1 926 1 955 1 869 1 728 n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s. (5) n.s. (5) 62,8% 61,9% 59,7% 63,5% 63,8% 63,9% 59,6% 62,2% 61,0% 59,5% 63,3% 63,5% 63,8% 59,8% 849 865 886 892 897 902 891 › 1 189 1 231 1 233 1 267 1 265 1 255 1 289 424 426 431 439 442 444 451 52,0% 53,7% 53,7% 54,4% 53,8% 53,3% 53,3% 50,8% 51,9% 52,2% 52,6% 52,1% 51,9% 52,1% 596 614 616 617 622 621 629 | 2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115 2 133 2 144 2 172 621 654 645 646 645 648 649 68,2% 70,7% 70,1% 70,2% 70,3% 70,1% 69,5% 879 906 924 938 938 889 963 › 1 526 1 534 1 562 1 602 1 681 1 670 1 689 522 535 545 555 567 566 562 69,1% 68,2% 68,0% 68,6% 69,9% 69,1% 67,2% 777 795 813 806 754 697 761 › 1 696 1 782 1 710 1 926 1 955 1 869 1 728 n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s. (5) n.s. (5) 62,8% 61,9% 59,7% 63,5% 63,8% 63,9% 59,6% 62,2% 61,0% 59,5% 63,3% 63,5% 63,8% 59,8% 849 865 886 892 897 902 891 › 1 189 1 231 1 233 1 267 1 265 1 255 1 289 424 426 431 439 442 444 451 52,0% 53,7% 53,7% 54,4% 53,8% 53,3% 53,3% 50,8% 51,9% 52,2% 52,6% 52,1% 51,9% 52,1% 596 614 616 617 622 621 629 | 2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115 2 133 2 144 2 172 621 654 645 646 645 648 649 68,2% 70,7% 70,1% 70,2% 70,3% 70,1% 69,5% 879 906 924 938 938 889 963 › 1 526 1 534 1 562 1 602 1 681 1 670 1 689 522 535 545 555 567 566 562 69,1% 68,2% 68,0% 68,6% 69,9% 69,1% 67,2% 777 795 813 806 754 697 761 › 1 696 1 782 1 710 1 926 1 955 1 869 1 728 n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s. (5) n.s. (5) 62,8% 61,9% 59,7% 63,5% 63,8% 63,9% 59,6% 62,2% 61,0% 59,5% 63,3% 63,5% 63,8% 59,8% 849 865 886 892 897 902 891 › 1 189 1 231 1 233 1 267 1 265 1 255 1 289 424 426 431 439 442 444 451 52,0% 53,7% 53,7% 54,4% 53,8% 53,3% 53,3% 50,8% 51,9% 52,2% 52,6% 52,1% 51,9% 52,1% 596 614 616 617 622 621 629 | 2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115 2 133 2 144 2 172 621 654 645 646 645 648 649 68,2% 70,7% 70,1% 70,2% 70,3% 70,1% 69,5% 879 906 924 938 938 889 963 › 1 526 1 534 1 562 1 602 1 681 1 670 1 689 522 535 545 555 567 566 562 69,1% 68,2% 68,0% 68,6% 69,9% 69,1% 67,2% 777 795 813 806 754 697 761 › 1 696 1 782 1 710 1 926 1 955 1 869 1 728 n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s. (5) n.s. (5) 62,8% 61,9% 59,7% 63,5% 63,8% 63,9% 59,6% 62,2% 61,0% 59,5% 63,3% 63,5% 63,8% 59,8% 849 865 886 892 897 902 891 › 1 189 1 231 1 233 1 267 1 265 1 255 1 289 424 426 431 439 442 444 451 52,0% 53,7% 53,7% 54,4% 53,8% 53,3% 53,3% 50,8% 51,9% 52,2% 52,6% 52,1% 51,9% 52,1% 596 614 616 617 622 621 629 | 2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115 2 133 2 144 2 172 621 654 645 646 645 648 649 68,2% 70,7% 70,1% 70,2% 70,3% 70,1% 69,5% 879 906 924 938 938 889 963 › 1 526 1 534 1 562 1 602 1 681 1 670 1 689 522 535 545 555 567 566 562 69,1% 68,2% 68,0% 68,6% 69,9% 69,1% 67,2% 777 795 813 806 754 697 761 › 1 696 1 782 1 710 1 926 1 955 1 869 1 728 n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s. (5) n.s. (5) 62,8% 61,9% 59,7% 63,5% 63,8% 63,9% 59,6% 62,2% 61,0% 59,5% 63,3% 63,5% 63,8% 59,8% 849 865 886 892 897 902 891 › 1 189 1 231 1 233 1 267 1 265 1 255 1 289 424 426 431 439 442 444 451 52,0% 53,7% 53,7% 54,4% 53,8% 53,3% 53,3% 50,8% 51,9% 52,2% 52,6% 52,1% 51,9% 52,1% 596 614 616 617 622 621 629 | 2011 2012 2013 2014 2015 2016 2017 2 079 2 240 2 212 2 214 2 226 2 236 2 263 650 675 672 673 672 677 679 68,5% 71,0% 70,5% 70,5% 70,4% 69,9% 69,1% 902 930 950 964 962 913 987 › 1 975 2 158 2 113 2 115 2 133 2 144 2 172 621 654 645 646 645 648 649 68,2% 70,7% 70,1% 70,2% 70,3% 70,1% 69,5% 879 906 924 938 938 889 963 › 1 526 1 534 1 562 1 602 1 681 1 670 1 689 522 535 545 555 567 566 562 69,1% 68,2% 68,0% 68,6% 69,9% 69,1% 67,2% 777 795 813 806 754 697 761 › 1 696 1 782 1 710 1 926 1 955 1 869 1 728 n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s.(5) n.s. (5) n.s. (5) 62,8% 61,9% 59,7% 63,5% 63,8% 63,9% 59,6% 62,2% 61,0% 59,5% 63,3% 63,5% 63,8% 59,8% 849 865 886 892 897 902 891 › 1 189 1 231 1 233 1 267 1 265 1 255 1 289 424 426 431 439 442 444 451 52,0% 53,7% 53,7% 54,4% 53,8% 53,3% 53,3% 50,8% 51,9% 52,2% 52,6% 52,1% 51,9% 52,1% 596 614 616 617 622 621 629 | 2018 2 243 682 68,3% 995 › 2 159 653 68,9% 972 › 1 626 555 66,5% 794 › 1 956 n.s. (5) 62,2% 62,3% 927 › 1 272 453 52,2% 51,1% 629 | 2019 2 259 691 67,9% 996 › 2 178 661 68,7% 975 › 1 577 556 65,3% 782 › 2 197 n.s. (5) 64,4% 64,4% 923 › 1 290 458 52,3% 51,3% 642 | 2020 2 297 705 67,6% 1 033 › 2 214 674 68,4% 1 007 › 1 618 566 65,3% 808 › 2 250 n.s. (5) 64,5% 64,3% 940 › 1 295 463 52,2% 51,3% 645 | 2021 2 311 713 67,3% 1 027 › 2 239 687 67,9% 1 002 › 1 644 568 65,4% 797 › 2 235 n.s. (5) 63,8% 63,6% 930 › 1 313 468 52,1% 51,1% 659 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7654,7 +7597,7 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 | › Ensemble - Pensions CNRACL (4) | Flux droit direct Pension mensuelle moyenne (1) Indice de liquidation Taux de liquidation (en %) Taux de liquidation hors décote/surcote (en %) Flux droit dérivé (3) Pension mensuelle moyenne (1) | 1 277 1 332 1 332 1 356 1 355 1 359 1 393 437 443 446 452 454 457 464 54,6% 56,8% 56,8% 57,1% 56,7% 56,5% 56,4% 54,0% 55,4% 55,6% 55,8% 55,4% 55,3% 55,5% 609 626 631 632 635 639 646 |  |  |  |  |  |  | 1 376 466 55,3% 54,4% 647 | 1 379 469 54,8% 54,0% 656 | 1 370 472 54,3% 53,5% 662 | 1 412 475 53,7% 52,9% 677 |
 | › Valeur annuelle moyenne du point d'indice |  | 55,56 | 55,56 | 55,56 | 55,56 | 55,56 | 55,90 | 56,23 | 56,23 | 56,23 | 56,23 | 56,23 |
 
-Sources : DGFiP - Service des retraites de l'État (base des pensions au 31 décembre de chaque année), CNRACL et FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires.
+- **Source** : DGFiP - Service des retraites de l'État (base des pensions au 31 décembre de chaque année), CNRACL et FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires.
 <!-- /tableau -->
 
 (2)  Les données sont issues des titres définitifs uniquement. Les pensions en état d'avances ne sont pas prises en compte. (3) Pour les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont prises en compte. (4) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (5)  à partir de 2016 : Hors pensions portées au minimum garanti. n.p = non pertinent ; n.s = non significatif ; seul 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. NB : La détermination du montant de la pension pour le premier mois (avantage principal) se calcule en multipliant la valeur du point par l’indice de liquidation et par le taux de liquidation lorsque la pension n'est pas soumise au minimum garanti.
@@ -7666,10 +7609,8 @@ Sources : DGFiP - Service des retraites de l'État (base des pensions au 31 déc
 
 ##### Montant moyen des pensions mensuelles brutes de droit direct et de droit dérivé entrées en paiement en 2020 et 2021 (flux)
 
-##### Pensions de droit direct
-
 <!-- tableau id=p184-t160 pages=184 -->
-Pensions de droit direct
+- **Titre** : Pensions de droit direct
 
 |  | FPE - Pensions civiles hors La Poste et Orange › 2020 | FPE - Pensions civiles hors La Poste et Orange › 2021 | FPE - Toutes pensions civiles › 2020 | FPE - Toutes pensions civiles › 2021 | FPE - Pensions militaires › 2020 | FPE - Pensions militaires › 2021 | régime des ouvriers d'État (FSPOEIE) (1) › 2020 | régime des ouvriers d'État (FSPOEIE) (1) › 2021 | régime de la FPT (CNRACL) (2) › 2020 | régime de la FPT (CNRACL) (2) › 2021 | régime de la FPH (CNRACL) (2) › 2020 | régime de la FPH (CNRACL) (2) › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7692,7 +7633,7 @@ Pensions de droit direct
 | Hommes | 888 | 882 | 878 | 869 | 361 | 329 | 721 | 727 | 581 | 595 | 670 | 702 |
 | Femmes | 1 091 | 1 086 | 1 055 | 1 052 | 829 | 827 | 953 | 941 | 667 | 680 | 720 | 722 |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. En euros courants.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. En euros courants.
 <!-- /tableau -->
 
 (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Y compris accessoires de pension (majorations de pension pour enfants et pour tierce personne, IMT, NBI et rente viagère d'invalidité). (4) Respectivement pour les bénéficiaires d'une surcote ou décote uniquement, hors pensions portées au minimum garanti, et calculés sur le montant principal de la pension et la majoration pour enfant.
@@ -7702,10 +7643,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. En euros 
 
 ##### TABLEAU N°B-16
 
-##### Montant mensuel moyen des pensions de droit direct entrées en paiement en 2021 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
-
 <!-- tableau id=p185-t136 pages=185 -->
-Montant mensuel moyen des pensions de droit direct entrées en paiement en 2021 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
+- **Titre** : Montant mensuel moyen des pensions de droit direct entrées en paiement en 2021 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
 
 |  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension moyenne totale (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7725,7 +7664,7 @@ Montant mensuel moyen des pensions de droit direct entrées en paiement en 2021 
 | › Hommes |  |  |  |  | 38 | 1 748 | 27 | 1 579 | 65 | 1 678 |
 | › Femmes |  |  |  |  | 72 | 843 | 129 | 971 | 201 | 926 |
 
-Sources : DGFiP - Service des retraites de l'État et CNRACL. 1 P i ttibé tit li d l FPT tFPH d tl d é hbd di d t il td' i i 28h L éd i h itli i lè td éi éé l td l'I t t
+- **Source** : DGFiP - Service des retraites de l'État et CNRACL. 1 P i ttibé tit li d l FPT tFPH d tl d é hbd di d t il td' i i 28h L éd i h itli i lè td éi éé l td l'I t t
 <!-- /tableau -->
 
 pas pris en compte. (2) Montant moyen de pension y compris accessoires.
@@ -7735,10 +7674,8 @@ pas pris en compte. (2) Montant moyen de pension y compris accessoires.
 
 ##### TABLEAU N°B-17
 
-##### Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2021 selon la catégorie hiérarchique et le sexe
-
 <!-- tableau id=p186-t143 pages=186 -->
-Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2021 selon la catégorie hiérarchique et le sexe
+- **Titre** : Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2021 selon la catégorie hiérarchique et le sexe
 
 |  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension moyenne totale (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7758,7 +7695,7 @@ Montant mensuel moyen des pensions de droit direct entrées en paiement pour inv
 | › Hommes |  |  |  |  | 2 | 720 | 1 | 0 | 3 | 720 |
 | › Femmes |  |  |  |  | 2 | 1 372 | 3 | 1 935 | 5 | 1 654 |
 
-Sources : DGFiP - Service des retraites de l'État et CNRACL 1 P i ttibé tit li d l FPT tFPH d tl d é hbd di d t il td' i i 28h L éd i h itli i lè td éi éé l td l'I t t
+- **Source** : DGFiP - Service des retraites de l'État et CNRACL 1 P i ttibé tit li d l FPT tFPH d tl d é hbd di d t il td' i i 28h L éd i h itli i lè td éi éé l td l'I t t
 <!-- /tableau -->
 
 pas pris en compte. (2) Montant moyen de pension y compris accessoires.
@@ -7768,10 +7705,8 @@ pas pris en compte. (2) Montant moyen de pension y compris accessoires.
 
 ##### TABLEAU N°B-18
 
-##### Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2021 selon le grade et le sexe (hors pensions d'invalidité)
-
 <!-- tableau id=p187-t136 pages=187 -->
-Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2021 selon le grade et le sexe (hors pensions d'invalidité)
+- **Titre** : Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2021 selon le grade et le sexe (hors pensions d'invalidité)
 
 | Ensemble | Effectif 10 322 | Pensions militaires Avantage principal moyen Pension totale moyenne (en euros par mois) (en euros par mois) 1 811 1 868 | Pensions militaires Avantage principal moyen Pension totale moyenne (en euros par mois) (en euros par mois) 1 811 1 868 |
 | --- | --- | --- | --- |
@@ -7791,15 +7726,13 @@ Montant mensuel moyen des pensions militaires de droit direct entrées en paieme
 | Sous-officiers | 868 | 1 362 | 1 382 |
 | Caporaux et soldats | 347 | 921 | 931 |
 
-Source : DGFiP - Service des retraites de l'État.
+- **Source** : DGFiP - Service des retraites de l'État.
 <!-- /tableau -->
 
 ##### TABLEAU N°B-19
 
-##### Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2021 selon le grade et le sexe
-
 <!-- tableau id=p187-t415 pages=187 -->
-Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2021 selon le grade et le sexe
+- **Titre** : Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2021 selon le grade et le sexe
 
 | Ensemble | Effectif 2 039 | Pensions militaires Avantage principal moyen Pension totale moyenne (en euros par mois) (en euros par mois) 504 509 | Pensions militaires Avantage principal moyen Pension totale moyenne (en euros par mois) (en euros par mois) 504 509 |
 | --- | --- | --- | --- |
@@ -7819,7 +7752,7 @@ Montant mensuel moyen des pensions militaires de droit direct entrées en paieme
 | Sous-officiers | 154 | 702 | 706 |
 | Caporaux et soldats | 188 | 297 | 298 |
 
-Source : DGFiP - Service des retraites de l'État.
+- **Source** : DGFiP - Service des retraites de l'État.
 <!-- /tableau -->
 
 <!-- p. 188 -->
@@ -7829,10 +7762,8 @@ Source : DGFiP - Service des retraites de l'État.
 
 ##### Répartition par décile des montants mensuels de pension (avantage principal) entrées en paiement en 2021 hors pensions d'invalidité
 
-##### Pensions de droit direct
-
 <!-- tableau id=p188-t160 pages=188 -->
-Pensions de droit direct
+- **Titre** : Pensions de droit direct
 
 | Effectifs | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 43 620 17 677 25 943 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 43 620 17 677 25 943 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 43 620 17 677 25 943 | Ensemble des pensions civiles de la FPE total Hommes Femmes 53 757 23 527 30 230 | Ensemble des pensions civiles de la FPE total Hommes Femmes 53 757 23 527 30 230 | Ensemble des pensions civiles de la FPE total Hommes Femmes 53 757 23 527 30 230 | Pensions militaires de la FPE total Hommes Femmes 10 322 9 000 1 322 | Pensions militaires de la FPE total Hommes Femmes 10 322 9 000 1 322 | Pensions militaires de la FPE total Hommes Femmes 10 322 9 000 1 322 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 41 211 17 471 23 740 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 41 211 17 471 23 740 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 41 211 17 471 23 740 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 20 461 4 239 16 222 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 20 461 4 239 16 222 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 20 461 4 239 16 222 | Ensemble des pensions de la CNRACL total Hommes Femmes 61 672 21 710 39 962 | Ensemble des pensions de la CNRACL total Hommes Femmes 61 672 21 710 39 962 | Ensemble des pensions de la CNRACL total Hommes Femmes 61 672 21 710 39 962 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7847,10 +7778,8 @@ Pensions de droit direct
 | 9e décile | 3 434 | 3 750 | 3 185 | 3 297 | 3 520 | 3 112 | 2 842 | 2 842 | 2 212 | 2 220 | 2 263 | 2 165 | 2 197 | 2 244 | 2 186 | 2 213 | 2 260 | 2 184 |
 <!-- /tableau -->
 
-##### Pensions de droit dérivé
-
 <!-- tableau id=p188-t344 pages=188 -->
-Pensions de droit dérivé
+- **Titre** : Pensions de droit dérivé
 
 | Effectifs | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 14 421 3 654 10 767 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 14 421 3 654 10 767 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 14 421 3 654 10 767 | Ensemble des pensions civiles de la FPE total Hommes Femmes 17 275 4 151 13 124 | Ensemble des pensions civiles de la FPE total Hommes Femmes 17 275 4 151 13 124 | Ensemble des pensions civiles de la FPE total Hommes Femmes 17 275 4 151 13 124 | Pensions militaires de la FPE total Hommes Femmes 6 658 312 6 346 | Pensions militaires de la FPE total Hommes Femmes 6 658 312 6 346 | Pensions militaires de la FPE total Hommes Femmes 6 658 312 6 346 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 5 707 1 241 4 466 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 5 707 1 241 4 466 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 5 707 1 241 4 466 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 3 105 1 487 1 618 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 3 105 1 487 1 618 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 3 105 1 487 1 618 | Ensemble des pensions de la CNRACL total Hommes Femmes 8 812 2 728 6 084 | Ensemble des pensions de la CNRACL total Hommes Femmes 8 812 2 728 6 084 | Ensemble des pensions de la CNRACL total Hommes Femmes 8 812 2 728 6 084 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7864,17 +7793,15 @@ Pensions de droit dérivé
 | 8e décile | 1 414 | 1 264 | 1 456 | 1 373 | 1 231 | 1 417 | 1 114 | 509 | 1 121 | 829 | 792 | 840 | 924 | 937 | 909 | 865 | 866 | 863 |
 | 9e décile | 1 613 | 1 438 | 1 669 | 1 576 | 1 410 | 1 620 | 1 340 | 717 | 1 388 | 1 016 | 960 | 1 037 | 1 046 | 1 052 | 1 034 | 1 030 | 1 022 | 1 035 |
 
-Sources : DGFiP - Service des retraites de l'État et CNRACL.
+- **Source** : DGFiP - Service des retraites de l'État et CNRACL.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
 
 ##### TABLEAU N°B-21
 
-##### Proportion des pensions de droit direct entrées en paiement portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL, de 2011 à 2021
-
 <!-- tableau id=p188-t594 pages=188 -->
-Proportion des pensions de droit direct entrées en paiement portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL, de 2011 à 2021
+- **Titre** : Proportion des pensions de droit direct entrées en paiement portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL, de 2011 à 2021
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7886,7 +7813,7 @@ Proportion des pensions de droit direct entrées en paiement portées au minimum
 | › Pensions de la FPH (CNRACL) | 22,6% | 18,0% | 16,2% | 19,0% | 19,1% | 17,9% | 16,4% | 16,7% | 18,8% | 20,2% |  |
 | › Ensemble des pensions de la CNRACL | 31,3% | 27,2% | 25,4% | 28,2% | 27,6% | 26,0% | 23,5% | 23,9% | 25,2% | 25,6% |  |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les données 2000 à 2010 sont disponibles dans les rapports précédents. Champ : pensions civiles et militaires, ayants droit, entrées en paiement chaque année, y compris pensions anciennement cristallisées, hors soldes de réserve jusqu’en 2018 et soldes de
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. Les données 2000 à 2010 sont disponibles dans les rapports précédents. Champ : pensions civiles et militaires, ayants droit, entrées en paiement chaque année, y compris pensions anciennement cristallisées, hors soldes de réserve jusqu’en 2018 et soldes de
 <!-- /tableau -->
 
 réserve compris depuis 2019.
@@ -7896,10 +7823,8 @@ réserve compris depuis 2019.
 
 ##### TABLEAU N°B-22
 
-##### Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2021
-
 <!-- tableau id=p189-t141 pages=189 -->
-Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2021
+- **Titre** : Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2021
 
 | Pour les pensions de droits directs | + | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7923,10 +7848,9 @@ Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les
 | › bonifications ne relevant pas de l'article L12 du CPCMR (2) | bénéficiaires | 3 099 | 3 099 | 354 |  |  |
 | › | durée moyenne | 19,5 | 19,5 | 5,3 |  |  |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL. (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Dans la FPE, attribuées aux policiers, agents de l'administration pénitentiaire, agents des douanes, ingénieurs du contrôle aérien. Pour les militaires : il s'agit des bénéfices d'étude dont bénéficient les officiers (les données ne concernent pas la rémunération des pensions afférentes au grade supérieur prévue à l'article 36 de la loi n° 2013-1168 du 18 décembre 2013 modifiée).
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL. (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Dans la FPE, attribuées aux policiers, agents de l'administration pénitentiaire, agents des douanes, ingénieurs du contrôle aérien. Pour les militaires : il s'agit des bénéfices d'étude dont bénéficient les officiers (les données ne concernent pas la rémunération des pensions afférentes au grade supérieur prévue à l'article 36 de la loi n° 2013-1168 du 18 décembre 2013 modifiée).
+- **Note** : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprimées en trimestres. Au sein de l'effectif de droit direct du régime, une personne peut avoir aucune, une ou plusieurs bonifications.
 <!-- /tableau -->
-
-NB : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprimées en trimestres. Au sein de l'effectif de droit direct du régime, une personne peut avoir aucune, une ou plusieurs bonifications.
 
 <!-- p. 190 -->
 <!-- entete-page: 190 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2023 -->
@@ -7935,10 +7859,8 @@ NB : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprim�
 
 ##### TABLEAUX N°C-1 ET N°C-1BIS
 
-##### Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p190-t165 pages=190 -->
-Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2015 et 2021, hors invalidité
 
 | Effectifs | flux 2015 1 193 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 969 1 309 1 154 1 217 1 323 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 969 1 309 1 154 1 217 1 323 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 969 1 309 1 154 1 217 1 323 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 969 1 309 1 154 1 217 1 323 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 969 1 309 1 154 1 217 1 323 | flux 2021 1 555 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 302 329 393 367 338 281 293 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7993,20 +7915,17 @@ Ventilation des flux de départs anticipés, par motif et par âge, dans la fonc
 | › 60 | 6573 | 6834 | 7084 | 5790 | 5331 | 4425 | 3343 | 1446 | 1585 | 2154 | 2164 | 2237 | 1853 | 1852 |
 | › 61 | 826 | 1708 | 2440 | 2260 | 2239 | 2312 | 2099 | 326 | 545 | 872 | 869 | 1183 | 1315 | 1367 |
 
-Source : DGFiP - Service des retraites de l'État.
+- **Source** : DGFiP - Service des retraites de l'État.
+- **Champ** : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ces tableaux présentent l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit leur catégorie, sédentaire ou actif. (1) Les départs pour autres motifs comprennent : - les départs pour conjoint invalide, - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité (ces deux premiers motifs sont des départs pour motifs familiaux), - les départs pour handicap.
 <!-- /tableau -->
-
-Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ces tableaux présentent l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit leur catégorie, sédentaire ou actif. (1) Les départs pour autres motifs comprennent : - les départs pour conjoint invalide, - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité (ces deux premiers motifs sont des départs pour motifs familiaux), - les départs pour handicap.
 
 <!-- p. 191 -->
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique ANNEXES 191 -->
 
 ##### TABLEAU N°C-2
 
-##### Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique d’État, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p191-t136 pages=191 -->
-Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique d’État, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique d’État, entre 2015 et 2021, hors invalidité
 
 |  | départs anticipés pour parents › flux 2015 | départs anticipés pour parents › flux 2016 | départs anticipés pour parents › flux 2017 | départs anticipés pour parents › flux 2018 | départs anticipés pour parents › flux 2019 | départs anticipés pour parents › flux 2020 | départs anticipés pour parents › flux 2021 | départs pour motifs familiaux hors parents de 3 enfants › flux 2015 | départs pour motifs familiaux hors parents de 3 enfants › flux 2016 | départs pour motifs familiaux hors parents de 3 enfants › flux 2017 | départs pour motifs familiaux hors parents de 3 enfants › flux 2018 | départs pour motifs familiaux hors parents de 3 enfants › flux 2019 | départs pour motifs familiaux hors parents de 3 enfants › flux 2020 | départs pour motifs familiaux hors parents de 3 enfants › flux 2021 | départs anticipés pour carrière longue › flux 2015 | départs anticipés pour carrière longue › flux 2016 | départs anticipés pour carrière longue › flux 2017 | départs anticipés pour carrière longue › flux 2018 | départs anticipés pour carrière longue › flux 2019 | départs anticipés pour carrière longue › flux 2020 | départs anticipés pour carrière longue › flux 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8021,17 +7940,14 @@ Ventilation des départs anticipés, par motif, catégorie statutaire et durée 
 | › 151 à 160 trim. | 177 | 111 | 143 | 153 | 103 | 98 | 147 | 75 | 74 | 71 | 81 | 60 | 73 | 64 | 0 | 0 | 0 | 1 | 1 | 0 | 0 |
 | › >160 trim. | 759 | 659 | 942 | 835 | 923 | 1 030 | 1 195 | 116 | 125 | 174 | 160 | 156 | 112 | 118 | 7 476 | 8 582 | 9 563 | 8 060 | 7 576 | 6 742 | 5 451 |
 
-Source : DGFiP - Service des retraites de l'État.
+- **Source** : DGFiP - Service des retraites de l'État.
+- **Champ** : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie. Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 <!-- /tableau -->
-
-Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie. Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 
 ##### TABLEAU N°C-3
 
-##### Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPE, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p191-t370 pages=191 -->
-Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPE, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPE, entre 2015 et 2021, hors invalidité
 
 |  | flux 2015 | flux 2016 | flux 2017 | flux 2018 | flux 2019 | flux 2020 | flux 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8046,20 +7962,17 @@ Ventilation des flux de départs anticipés en fonction de caractéristiques à 
 | › Montant moyen de la pension (euros par mois) | 1 961 | 2 005 | 2 079 | 2 057 | 2 073 | 2 130 | 2 164 |
 | › Montant moyen de de la pension (euros par mois) pour les autres départs | 2 327 | 2 314 | 2 300 | 2 269 | 2 288 | 2 303 | 2 322 |
 
-Source : DGFiP - Service des retraites de l'État. '
+- **Source** : DGFiP - Service des retraites de l'État. '
+- **Champ** : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie, sédentaire ou actif. (1) Durée de services hors bonifications. (2) Hors pensions portées au minimum garanti.
 <!-- /tableau -->
-
-Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie, sédentaire ou actif. (1) Durée de services hors bonifications. (2) Hors pensions portées au minimum garanti.
 
 <!-- p. 192 -->
 <!-- entete-page: 192 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2023 -->
 
 ##### TABLEAU N°C-4
 
-##### Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique territoriale, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p192-t143 pages=192 -->
-Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique territoriale, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique territoriale, entre 2015 et 2021, hors invalidité
 
 | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 033 778 992 831 944 880 Âge à l’entrée en jouissance de la pension | flux 2021 866 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 294 310 160 318 296 240 242 |  | flux 2015 10 870 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 10 669 12 229 11 128 10 607 10 473 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 10 669 12 229 11 128 10 607 10 473 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 10 669 12 229 11 128 10 607 10 473 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 10 669 12 229 11 128 10 607 10 473 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 10 669 12 229 11 128 10 607 10 473 | flux 2021 9 362 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8091,9 +8004,9 @@ Ventilation des flux de départs anticipés, par motif et par âge, dans la fonc
 | › 59 | 91 | 82 | 122 | 112 | 124 | 111 | 112 | 43 | 51 | 18 | 50 | 54 | 37 | 43 | 270 | 139 | 106 | 34 | 16 | 9 | 13 |
 | › 60 | 312 | 333 | 342 | 301 | 351 | 313 | 350 | 69 | 84 | 44 | 86 | 75 | 52 | 63 | 8 327 | 8 988 | 9 997 | 9 023 | 8 512 | 8 140 | 6 954 |
 | › 61 | 459 | 136 | 188 | 164 | 191 | 217 | 192 | 39 | 20 | 22 | 27 | 37 | 34 | 33 | 2 151 | 1 506 | 2 097 | 2 068 | 2 076 | 2 321 | 2 390 |
-<!-- /tableau -->
 
-Source : CNRACL Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 -les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie. Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 
@@ -8102,10 +8015,8 @@ Source : CNRACL Champ : Ensemble des départs anticipés, hors départs pour inv
 
 ##### TABLEAU N°C-5
 
-##### Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique territoriale, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p193-t136 pages=193 -->
-Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique territoriale, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique territoriale, entre 2015 et 2021, hors invalidité
 
 | flux 2015 Catégorie statutaire | flux 2015 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | départs anticipés pour parents de trois enfants flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | flux 2021 | flux 2015 | flux 2016 | départs pour motifs familiaux hors parents de 3 enfants flux 2017 flux 2018 flux 2019 | départs pour motifs familiaux hors parents de 3 enfants flux 2017 flux 2018 flux 2019 | départs pour motifs familiaux hors parents de 3 enfants flux 2017 flux 2018 flux 2019 | flux 2020 | flux 2021 | flux 2015 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 | flux 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8117,18 +8028,16 @@ Ventilation des départs anticipés, par motif, catégorie statutaire et durée 
 | 150 trim. | 859 | 202 | 87 | 34 | 291 | 193 | 124 | 52 | 37 | 33 | 38 | 47 | 41 | 51 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 151 à 160 trim. | 498 | 83 | 48 | 17 | 211 | 168 | 119 | 38 | 21 | 17 | 13 | 33 | 25 | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | >160 trim. | 473 | 493 | 857 | 780 | 1 964 | 1 999 | 2 305 | 260 | 252 | 110 | 267 | 350 | 288 | 302 | 11 945 | 10 669 | 12 229 | 11 128 | 15 312 | 15 271 | 14 867 |
-<!-- /tableau -->
 
-Source : CNRACL (1) Pour la CNRACL, la catégorie hiérarchique A+ n’existe pas en tant que telle, elle est identifiée à partir d’une liste transmise par la DGAFP. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL (1) Pour la CNRACL, la catégorie hiérarchique A+ n’existe pas en tant que telle, elle est identifiée à partir d’une liste transmise par la DGAFP. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 -les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. NB : Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 
 ##### TABLEAU N°C-6
 
-##### Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPT, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p193-t339 pages=193 -->
-Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPT, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPT, entre 2015 et 2021, hors invalidité
 
 |  | flux 2015 | flux 2016 | flux 2017 | flux 2018 | flux 2019 | flux 2020 | flux 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8142,9 +8051,9 @@ Ventilation des flux de départs anticipés en fonction de caractéristiques à 
 | › Proportion des pensions portées au minimum garanti parmi les autres départs | 26,2% | 17,3% | 14,8% | 15,6% | 13,6% | 13,4% | 14,1% |
 | › Montant moyen de la pension (euros par an) | 15 724 | 15 131 | 15 597 | 15 645 | 16 005 | 16 006 | 16 134 |
 | › Montant moyen de la pension (euros par an) pour les autres départs | 15 498 | 18 674 | 19 381 | 19 509 | 20 205 | 20 378 | 20 896 |
-<!-- /tableau -->
 
-Source : CNRACL. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 -les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) Durée de services hors bonifications. NB : Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 
@@ -8153,10 +8062,8 @@ Source : CNRACL. Champ : Ensemble des départs anticipés, hors départs pour in
 
 ##### TABLEAU N°C-7
 
-##### Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique hospitalière, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p194-t143 pages=194 -->
-Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique hospitalière, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique hospitalière, entre 2015 et 2021, hors invalidité
 
 | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 776 1 613 1 910 1 631 1 489 1 270 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 776 1 613 1 910 1 631 1 489 1 270 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 776 1 613 1 910 1 631 1 489 1 270 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 776 1 613 1 910 1 631 1 489 1 270 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 776 1 613 1 910 1 631 1 489 1 270 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 776 1 613 1 910 1 631 1 489 1 270 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 Effectifs 1 776 1 613 1 910 1 631 1 489 1 270 Âge à l’entrée en jouissance de la pension | flux 2021 1 076 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130 | départs pour motifs familiaux hors parents de 3 enfants flux 2015 flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 flux 2021 168 184 117 159 153 124 130 |  | flux 2015 3 258 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 3 241 3 623 3 351 2 951 2 755 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 3 241 3 623 3 351 2 951 2 755 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 3 241 3 623 3 351 2 951 2 755 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 3 241 3 623 3 351 2 951 2 755 | départs anticipés pour carrière longue flux 2016 flux 2017 flux 2018 flux 2019 flux 2020 3 241 3 623 3 351 2 951 2 755 | flux 2021 2 370 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8188,9 +8095,9 @@ Ventilation des flux de départs anticipés, par motif et par âge, dans la fonc
 | › 59 | 208 | 220 | 236 | 221 | 226 | 210 | 169 | 17 | 26 | 17 | 23 | 23 | 14 | 13 | 73 | 41 | 23 | 11 |  |  | 1 |
 | › 60 | 358 | 351 | 390 | 406 | 309 | 290 | 264 | 31 | 24 | 19 | 32 | 29 | 22 | 28 | 2 558 | 2 763 | 2 987 | 2 746 | 2 322 | 2 122 | 1 707 |
 | › 61 | 225 | 127 | 190 | 166 | 270 | 262 | 188 | 15 | 13 | 6 | 16 | 20 | 16 | 17 | 587 | 417 | 603 | 590 | 629 | 632 | 662 |
-<!-- /tableau -->
 
-Source : CNRACL Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 -les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie. Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 
@@ -8199,10 +8106,8 @@ Source : CNRACL Champ : Ensemble des départs anticipés, hors départs pour inv
 
 ##### TABLEAU N°C-8
 
-##### Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique hospitalière, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p195-t136 pages=195 -->
-Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique hospitalière, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique hospitalière, entre 2015 et 2021, hors invalidité
 
 |  | départs anticipés pour parents de trois enfants › flux 2015 | départs anticipés pour parents de trois enfants › flux 2016 | départs anticipés pour parents de trois enfants › flux 2017 | départs anticipés pour parents de trois enfants › flux 2018 | départs anticipés pour parents de trois enfants › flux 2019 | départs anticipés pour parents de trois enfants › flux 2020 | départs anticipés pour parents de trois enfants › flux 2021 (2) | départs pour motifs familiaux hors parents de 3 enfants › flux 2015 | départs pour motifs familiaux hors parents de 3 enfants › flux 2016 | départs pour motifs familiaux hors parents de 3 enfants › flux 2017 | départs pour motifs familiaux hors parents de 3 enfants › flux 2018 | départs pour motifs familiaux hors parents de 3 enfants › flux 2019 | départs pour motifs familiaux hors parents de 3 enfants › flux 2020 | départs pour motifs familiaux hors parents de 3 enfants › flux 2021 | départs anticipés pour carrière longue › flux 2015 | départs anticipés pour carrière longue › flux 2016 | départs anticipés pour carrière longue › flux 2017 | départs anticipés pour carrière longue › flux 2018 | départs anticipés pour carrière longue › flux 2019 | départs anticipés pour carrière longue › flux 2020 | départs anticipés pour carrière longue › flux 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8216,16 +8121,14 @@ Ventilation des départs anticipés, par motif, catégorie statutaire et durée 
 | › 150 trim. | 1 448 | 1 100 | 1 149 | 731 | 638 | 454 | 234 | 57 | 55 | 49 | 49 | 49 | 37 | 36 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | › 151 à 160 trim. | 301 | 163 | 199 | 138 | 206 | 176 | 121 | 32 | 18 | 21 | 20 | 16 | 18 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | › >160 trim. | 277 | 350 | 562 | 762 | 1 136 | 1 151 | 1 284 | 95 | 111 | 47 | 90 | 116 | 110 | 113 | 3 555 | 3 241 | 3 623 | 3 351 | 4 043 | 3 777 | 3 432 |
-<!-- /tableau -->
 
-Source : CNRACL (1) Pour la CNRACL, la catégorie hiérarchique A+ n’existe pas en tant que telle, elle est identifiée à partir d’une liste transmise par la DGAFP. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL (1) Pour la CNRACL, la catégorie hiérarchique A+ n’existe pas en tant que telle, elle est identifiée à partir d’une liste transmise par la DGAFP. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (2) En 2021, 2 départs anticipés pour parents de trois enfants n’ont pas de durée d’assurance renseignée, d’où un écart entre les effectifs par catégories statutaires et les effectifs par fourchette de durée d’assurance. NB : Les données des années 2011 à 2014 sont disponibles dans les rapports précédents. TABLEAU N°C-9
 
-##### Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2015 et 2021, hors invalidité
-
 <!-- tableau id=p195-t344 pages=195 -->
-Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2015 et 2021, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2015 et 2021, hors invalidité
 
 |  | flux 2015 | flux 2016 | flux 2017 | flux 2018 | flux 2019 | flux 2020 | flux 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8239,9 +8142,9 @@ Ventilation des flux de départs anticipés en fonction de caractéristiques à 
 | › Proportion des pensions portées au minimum garanti parmi les autres départs | 16,1% | 14,5% | 13,3% | 12,7% | 14,2% | 15,5% | 16,6% |
 | › Montant moyen de de la pension (euros par an) | 18 570 | 18 488 | 19 019 | 18 909 | 18 994 | 18 686 | 20 305 |
 | › Montant moyen de de la pension (euros par an) pour les autres départs | 18 241 | 18 253 | 18 807 | 18 810 | 18 844 | 18 649 | 20 336 |
-<!-- /tableau -->
 
-Source : CNRACL. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 -les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) Durée de services hors bonifications. NB : Les données des années 2011 à 2014 sont disponibles dans les rapports précédents.
 
@@ -8252,10 +8155,8 @@ Source : CNRACL. Champ : Ensemble des départs anticipés, hors départs pour in
 
 ##### TABLEAU N°D-1
 
-##### Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
-
 <!-- tableau id=p196-t177 pages=196 -->
-Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
+- **Titre** : Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
 
 |  | Régime des PCMR de la fonction publique d'État › Pensions civiles et ATI › Montant en M€ | Régime des PCMR de la fonction publique d'État › Pensions civiles et ATI › Progression annuelle en % | Régime des PCMR de la fonction publique d'État › Pensions militaires › Montant en M€ | Régime des PCMR de la fonction publique d'État › Pensions militaires › Progression annuelle en % | Régime des PCMR de la fonction publique d'État › Ensemble › Dépenses de pensions en M€ | Régime des PCMR de la fonction publique d'État › Ensemble › Progression annuelle en % | Régime des PCMR de la fonction publique d'État › Ensemble › Poids de la contrib. de l'État dans le BG (2) | Régime des ouvriers d'État › Pensions › Montant en M€ | Régime des ouvriers d'État › Pensions › Progression annuelle en % | Régime des ouvriers d'État › Cotisations salariales et employeurs › Montant en M€ | Régime des ouvriers d'État › Cotisations salariales et employeurs › Progression annuelle en % | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Pensions › Montant en M€ | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Pensions › Progression annuelle en % | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Cotisations salariales et employeurs (3) › Montant en M€ | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Cotisations salariales et employeurs (3) › Progression annuelle en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8294,7 +8195,7 @@ Dépenses de pension et recettes de cotisations des régimes des trois versants 
 | › évolution 2021/1990 |  | \+270,4% |  | \+74,1% |  | \+209,4% |  |  | \+77,5% |  | \+20,7% |  | \+530,1% |  | \+317,6% |
 | › en moyenne annuelle |  | \+4,3% |  | \+1,8% |  | \+3,7% |  |  | \+1,9% |  | \+0,6% |  | \+6,1% |  | \+4,7% |
 
-Sources : DGFiP - Service des retraites de l'État (ACCT jusqu’en 2005, INDIA-LOLF 2006-2011, Chorus depuis 2012) ; CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État (ACCT jusqu’en 2005, INDIA-LOLF 2006-2011, Chorus depuis 2012) ; CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Poids des dépenses de pension prises en charge par l'État, au sein des dépenses du budget général nettes des remboursements et dégrèvements (données d'exécution). Depuis 2006, ce poids est limité à la contribution de l'État au CAS Pensions. (3) Sont prises en compte les cotisations normales, les autres cotisations et produits affectées ainsi que l'exonération CCAS. En revanche, sont exclues les cotisations rétroactives. Cette annexe doit être distinguée de l'annexe D-4 qui, elle, comptabilise l'ensemble des cotisations et produits affectés de la CNRACL y compris les cotisations rétroactives.
@@ -8304,10 +8205,8 @@ Sources : DGFiP - Service des retraites de l'État (ACCT jusqu’en 2005, INDIA-
 
 ##### TABLEAU N°D-2
 
-##### Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
-
 <!-- tableau id=p197-t140 pages=197 -->
-Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
+- **Titre** : Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8343,7 +8242,7 @@ Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l
 | › Taux de cotisation salarié (1) | 8,12 % | 8,41 % | 8,76 % | 9,14 % | 9,54 % | 9,94 % | 10,29 % | 10,56 % | 10,83 % | 11,10 % | 11,10 % |
 | › Taux de cotisation employeur (6) | 27,30 % | 27,32 % | 28,85 % | 30,40 % | 30,50 % | 30,60 % | 30,65 % | 30,65 % | 30,65 % | 30,65 % | 30,65 % |
 
-Sources : DGFiP - Service des retraites de l'État ; CNRACL.
+- **Source** : DGFiP - Service des retraites de l'État ; CNRACL.
 <!-- /tableau -->
 
 (1) En 2012, le taux de cotisation salarié a été de 8,39 % de janvier à octobre et de 8,49 % en novembre et décembre. (2) Les taux de contribution relatifs aux pensions de retraite des fonctionnaires civils de l'État et aux militaires sont calculés de manière à respecter les contraintes d'équilibre financier du programme 741 du CAS Pensions (3) En 2009 (respectivement en 2013), le taux de contribution des ministères a été de 60,14 % (resp. 74,28 %) de janvier à novembre et de 40,14 % (resp. 44,28 %) en décembre. (4) ATI : allocation temporaire d'invalidité. Cotisation s'appliquant pour les personnels civils des ministères et les personnels des EP pour lesquels le risque AT-MP n'est pas couvert par le régime général. (5) En 2012, le taux de cotisation employeur (FSPOEIE) a été de 33,0 % de janvier à octobre et de 33,23 % en novembre et décembre. La subvention d'équilibre n'est pas incluse. (6) En 2012, le taux de cotisation employeur (CNRACL) a été de 27,30 % de janvier à octobre et de 27,40 % en novembre et décembre.
@@ -8353,10 +8252,8 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL.
 
 ##### TABLEAU N°D-3
 
-##### Dépenses et recettes du régime des pensions civiles et militaires de l'État et au titre des allocations temporaires d'invalidité (ATI) (programme 741 du compte d'affectation spéciale Pensions)
-
 <!-- tableau id=p198-t154 pages=198 -->
-Dépenses et recettes du régime des pensions civiles et militaires de l'État et au titre des allocations temporaires d'invalidité (ATI) (programme 741 du compte d'affectation spéciale Pensions)
+- **Titre** : Dépenses et recettes du régime des pensions civiles et militaires de l'État et au titre des allocations temporaires d'invalidité (ATI) (programme 741 du compte d'affectation spéciale Pensions)
 
 | Dépenses (en millions d'euros) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8379,17 +8276,15 @@ Dépenses et recettes du régime des pensions civiles et militaires de l'État e
 | Autres recettes (dont subventions) (3) | 409 | 450 | 593 | 657 | 476 | 358 | 19 | 28 | 32 | 23 | 24 | 28 | 99 | 26 | 32 |
 | Total recettes | 40 992 | 43 733 | 45 268 | 46 713 | 48 201 | 49 861 | 51 540 | 52 785 | 53 301 | 53 908 | 55 875 | 56 139 | 56 687 | 57 227 | 57 290 |
 
-Sources : DGFiP - Service des retraites de l'État et direction du Budget.
+- **Source** : DGFiP - Service des retraites de l'État et direction du Budget.
 <!-- /tableau -->
 
 (1) Y compris les pensions des retraités de La Poste et Orange. (2) Y compris cotisations salariales des agents de La Poste jusqu'en 2009 et y compris contributions exceptionnelles. (3) Y compris 1 milliard d'euros de fond de roulement en 2006. NB : les dépenses et recettes du CAS Pensions de 2006 à 2010 ont été reventilées selon la nouvelle nomenclature adoptée pour l'exercice 2011.
 
 ##### Tableau n°D-4
 
-##### Compte de résultat simplifié de la CNRACL
-
 <!-- tableau id=p198-t420 pages=198 -->
-Compte de résultat simplifié de la CNRACL
+- **Titre** : Compte de résultat simplifié de la CNRACL
 
 | Charges (en millions d'euros) Prestations sociales | 2010 13 927,6 | 2011 14 982,1 | 2012 15 902,7 | 2013 16 700,9 | 2014 17 355,1 | 2015 17 966,7 | 2016 18 677,9 | 2017 19 436,0 | 2018 20 393,0 | 2019 21 253,5 | 2020 22 164,0 | 2021 22 953,1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8408,19 +8303,17 @@ Compte de résultat simplifié de la CNRACL
 | › Produits exceptionnels (2) | 0,0 | 0,0 | 690,0 | 200,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,1 | 0,0 | 0,0 | 0,0 |
 | Total produits | 16 545,2 | 17 181,9 | 17 974,9 | 18 764,2 | 19 988,5 | 20 582,3 | 21 167,8 | 21 711,2 | 21 929,8 | 22 492,8 | 22 664,5 | 23 433,8 |
 | Résultat de l'exercice (en millions d'euros) | 2010 -490,8 | 2011 -375,1 | 2012 -14,3 | 2013 -105,0 | 2014 432,4 | 2015 296,3 | 2016 274,1 | 2017 15,3 | 2018 -571,8 | 2019 -722,3 | 2020 -1 472,8 | 2021 -1 219,9 |
-<!-- /tableau -->
 
-Source : CNRACL (1) Sont prises en compte les cotisations normales, les cotisations rétroactives, les autres cotisations et produits affectées ainsi que l'exonération CCAS. Cette annexe doit être distinguée de l'annexe D-1 qui, elle, ne prend pas en compte les cotisations rétroactives dans les cotisations et produits affectés. (2) Le produit exceptionnel de 690 M€ en 2012 correspond au transfert d’une partie des réserves de l’ATIACL pour 450 M€ et du FCCPA pour 240 M€ (ATIACL : Allocation Temporaire d’Invalidité des Agents des Collectivités Locales, FCCPA : Fonds de Compensation de la Cessation Progressive d’Activité des agents des collectivités locales).
+- **Source** : CNRACL (1) Sont prises en compte les cotisations normales, les cotisations rétroactives, les autres cotisations et produits affectées ainsi que l'exonération CCAS. Cette annexe doit être distinguée de l'annexe D-1 qui, elle, ne prend pas en compte les cotisations rétroactives dans les cotisations et produits affectés. (2) Le produit exceptionnel de 690 M€ en 2012 correspond au transfert d’une partie des réserves de l’ATIACL pour 450 M€ et du FCCPA pour 240 M€ (ATIACL : Allocation Temporaire d’Invalidité des Agents des Collectivités Locales, FCCPA : Fonds de Compensation de la Cessation Progressive d’Activité des agents des collectivités locales).
+<!-- /tableau -->
 
 <!-- p. 199 -->
 <!-- entete-page: PLF 2023 Rapport sur les pensions de retraite de la fonction publique ANNEXES 199 -->
 
 ##### TABLEAU N°D-5
 
-##### Évolution démographique de la branche des pensions civiles et militaires de l'État
-
 <!-- tableau id=p199-t124 pages=199 -->
-Évolution démographique de la branche des pensions civiles et militaires de l'État
+- **Titre** : Évolution démographique de la branche des pensions civiles et militaires de l'État
 
 |  | FPE - Pensions civiles › Nombre de cotisants (au 31 décembre) | FPE - Pensions civiles › Nombre de pensionnés total (au 31 décembre) (1) | FPE - Pensions civiles › Nombre de retraités (droit direct) (1) | FPE - Pensions civiles › Nombre de pensions de droit dérivés | FPE - Pensions civiles › dont pensions temporaires d'orphelins (PTO) | FPE - Pensions civiles › Ratio démogra-phique (2) | FPE - Pensions civiles › Ratio démogra-phique corrigé (3) | FPE - Pensions militaires › Nombre de cotisants (au 31 décembre) (5) | FPE - Pensions militaires › Nombre de pensionnés (au 31 décembre) | FPE - Pensions militaires › Nombre de retraités (droit direct) | FPE - Pensions militaires › Nombre de pensions de droit dérivés | FPE - Pensions militaires › dont pensions temporaires d'orphelins (PTO) | FPE - Pensions militaires › Ratio démogra-phique (2) | FPE - Pensions militaires › Ratio démogra-phique corrigé (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8461,7 +8354,7 @@ Source : CNRACL (1) Sont prises en compte les cotisations normales, les cotisati
 | évolution en moyenne 2021/2010 | -8,2% | \+13,5% | \+15,65% | \+3,80% |  |  |  |  | -0,3% | \+6,4% | -14,5% |  |  |  |
 | annuelle | -0,8% | \+1,2% | \+1,3% | \+0,3% |  |  |  |  | -0,0% | \+0,6% | -1,4% |  |  |  |
 
-Sources : DGFiP - Service des retraites de l'État. (1)Y i i é L P t tO th bééfiii d' ATI l
+- **Source** : DGFiP - Service des retraites de l'État. (1)Y i i é L P t tO th bééfiii d' ATI l
 <!-- /tableau -->
 
 (2) Le ratio démographique est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs au 31 décembre, ce qui correspond au rapport démographique présenté sur le site retraitesdeletat.gouv.fr. Avant l’édition annexée au PLF 2022, ce ratio était calculé à partir du nombre de l'ensemble des pensionnés, y compris de droits dérivés. (3) Le ratio démographique corrigé est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs et de droits dérivés. Les pensionnés de droit dérivé sont pris en compte pour moitié seulement et hors pensions temporaires d'orphelins. Cette méthodologie est conforme à celle utilisée par le Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes. (4) Suite à un changement de méthodologie et de traitement, le nombre de cotisants pour les pensions civiles de la FPE pour l'année 2010 était indéterminé. Cette donnée (approximation) est obtenue par comparaison et rapprochement des données issues des chroniques du SIASP. Avant 2015, le nombre de cotisants au régime des pensions civiles de l'État provient de la source SIASP. À partir de 2015, le nombre de cotisants est assimilé au nombre de comptes individuels retraites actifs, c'est-à-dire régulièrement alimentés par l'employeur. (5) Le nombre de cotisants au régime des pensions militaires de l'État est également assimilé au nombre de comptes individuels retraites actifs à partir de l’année 2016.
@@ -8471,10 +8364,8 @@ Sources : DGFiP - Service des retraites de l'État. (1)Y i i é L P t tO th bé�
 
 ##### TABLEAU N°D-5 BIS
 
-##### Évolution démographique de la branche des pensions de la CNRACL et du FSPOEIE
-
 <!-- tableau id=p200-t131 pages=200 -->
-Évolution démographique de la branche des pensions de la CNRACL et du FSPOEIE
+- **Titre** : Évolution démographique de la branche des pensions de la CNRACL et du FSPOEIE
 
 |  | Régime des ouvriers d'Etat (FSPOEIE) › Nombre de cotisants (au 31 décembre) | Régime des ouvriers d'Etat (FSPOEIE) › Nombre de pensionnés total (au 31 décembre) | Régime des ouvriers d'Etat (FSPOEIE) › dont pensionnés en état d'avances (4) | Régime des ouvriers d'Etat (FSPOEIE) › Nombre de retraités (droit direct) | Régime des ouvriers d'Etat (FSPOEIE) › Nombre de pensions de droit dérivés | Régime des ouvriers d'Etat (FSPOEIE) › Ratio démo-graphique (1) | Régime des ouvriers d'Etat (FSPOEIE) › Ratio démo-graphique corrigé (2) | Régime de la CNRACL › Nombre de cotisants (au 31 décembre) (3) › FPT | Régime de la CNRACL › Nombre de cotisants (au 31 décembre) (3) › FPH | Régime de la CNRACL › Nombre de pensionnés (au 31 décembre) › FPT | Régime de la CNRACL › Nombre de pensionnés (au 31 décembre) › FPH | Régime de la CNRACL › Nombre de retraités (droit direct) FPT et FPH | Régime de la CNRACL › Nombre de pensions de droit dérivés FPT et FPH | Régime de la CNRACL › Ratio démo-graphique (1) | Régime de la CNRACL › Ratio démo-graphique corrigé (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8516,7 +8407,7 @@ Sources : DGFiP - Service des retraites de l'État. (1)Y i i é L P t tO th bé�
 | 2021/2010 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | en moyenne annuelle | -7,2% | -1,0% |  | \+5,5% | -7,7% |  |  | \+0,5% | -0,4% | \+4,2% | \+2,9% | \+3,8% | \+2,1% |  |  |
 
-Sources : CNRACL et FSPOEIE.
+- **Source** : CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1) Le ratio démographique est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs au 31 décembre. Dans les précédentes éditions de ce rapport, ce ratio était calculé à partir du nombre de l'ensemble des pensionnés, y compris de droits dérivés et s'agissant de la CNRACL, à partir des effectifs constatés en moyenne annuelle. (2) Le ratio démographique corrigé est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs et de droits dérivés. Les pensionnés de droit dérivé sont pris en compte pour moitié seulement et hors pensions temporaires d'orphelins. Cette méthodologie est conforme à celle utilisée par le Conseil d’orientation des retraites (COR) pour ses comparaisons inter-régimes. (3) Pour la CNRACL et le FSPOEIE : à partir de l'année 2010, il a été procédé à un changement de méthode pour déterminer le nombre des cotisants. Il est désormais obtenu grâce aux déclarations individuelles de cotisations transmises par les employeurs. (4) Les pensions en « état d’avances » du FSPOEIE sont des pensions dont le dossier est en cours. Les éléments de calcul sont provisoires, mais pour ne pas pénaliser le retraité, une avance sur pension est effectuée. Les données ne sont disponibles qu'à partir de 2004.

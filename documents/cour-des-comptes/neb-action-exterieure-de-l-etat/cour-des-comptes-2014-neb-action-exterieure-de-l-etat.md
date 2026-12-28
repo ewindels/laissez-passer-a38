@@ -39,10 +39,8 @@ errata: []
 
 Programme 185 – Diplomatie culturelle et d’influence
 
-### Programme 151 – Français à l’étranger et affaires consulaires
-
 <!-- tableau id=p002-t337 pages=2 -->
-Programme 151 – Français à l’étranger et affaires consulaires
+- **Titre** : Programme 151 – Français à l’étranger et affaires consulaires
 
 | LFI | + | Crédits disponibles | Exécution |
 | --- | --- | --- | --- |
@@ -203,10 +201,8 @@ L’exécution 2014 n’a pas posé de problème particulier, du fait d’un tau
 
 ##### 1 - Présentation de l’exécution budgétaire 2014
 
-###### Tableau n° 1 : tableau général de l’exécution 2014
-
 <!-- tableau id=p010-t323 pages=10 -->
-Tableau n° 1 : tableau général de l’exécution 2014
+- **Titre** : Tableau n° 1 : tableau général de l’exécution 2014
 
 | Autorisations | Programme | Programme | Programme | Mission |
 | --- | --- | --- | --- | --- |
@@ -218,7 +214,7 @@ Tableau n° 1 : tableau général de l’exécution 2014
 <!-- /tableau -->
 
 <!-- tableau id=p010-t452 pages=10 -->
-(a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits
+- **Titre** : (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits
 
 | Crédits de | Programme | Programme | Programme | Mission |
 | --- | --- | --- | --- | --- |
@@ -438,7 +434,7 @@ L’évolution des du titre 3 est contrastée : dans sa totalité, la dotation d
 <!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t190 pages=20 -->
-Tableau n° 2 : Dépenses de fonctionnement à périmètre courant (CP)
+- **Titre** : Tableau n° 2 : Dépenses de fonctionnement à périmètre courant (CP)
 
 | Dépenses de fonctionnement (M €) | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 | Ecarts en exécution (M €) |
 | --- | --- | --- | --- | --- | --- |
@@ -446,9 +442,9 @@ Tableau n° 2 : Dépenses de fonctionnement à périmètre courant (CP)
 | Programme 151 | 14,36 | 13,95 | 17,94 | 15,70 | \+ 1,76 |
 | Programme 185 | 525,30 | 529,54 | 510,45 | 498,94 | - 30,60 |
 | Total | 888,81 | 876,87 | 886,28 | 848,23 | - 28,64 |
-<!-- /tableau -->
 
-Source : MAEDI / Chorus retraité Cour
+- **Source** : MAEDI / Chorus retraité Cour
+<!-- /tableau -->
 
 Le ministère n’est pas parvenu à répondre à l’effort de réduction des dépenses de fonctionnement de 10 % prévu par la LPFP pour 2011-201433.
 
@@ -547,17 +543,15 @@ Le montant total des financements notifiés aux trois opérateurs51 de la missio
 
 La LPFP pour 2012-2017 assigne deux objectifs chiffrés aux opérateurs : 0,7 % dans la maîtrise de leurs effectifs sur la période 2012-2017 et une baisse de 4 % dans leurs dépenses de fonctionnement et d’intervention52.
 
-###### Tableau n° 3 : subventions pour charge de service public (SCSP)
-
 <!-- tableau id=p025-t414 pages=25 -->
-Tableau n° 3 : subventions pour charge de service public (SCSP)
+- **Titre** : Tableau n° 3 : subventions pour charge de service public (SCSP)
 
 | M€ | Exé 2012 | Exé 2013 | LFI 2014 | Exé 2014 |
 | --- | --- | --- | --- | --- |
 | Opérateurs de la mission | 460 | 464,7 | 460,05 | 445,09 |
-<!-- /tableau -->
 
-Source : NEB 2012, NEB 2013, LFI et Chorus retraité Cour
+- **Source** : NEB 2012, NEB 2013, LFI et Chorus retraité Cour
+<!-- /tableau -->
 
 Selon le ministère : « Sur la période 2013-2015, Campus France enregistre une baisse significative de ses dépenses de fonctionnement : - 24,8%. Hors dépenses exceptionnelles liées à la vente de l’immeuble que détenait Campus France (valeur comptable d’éléments d’actifs cédés), les charges de fonctionnement sont en diminution sur la même période de 21,1%. En réponse aux efforts demandés aux opérateurs de l’Etat, les charges de fonctionnement des services centraux de l’AEFE hors personnel diminuent conformément au cadrage budgétaire pluriannuel 2013-201553 (- 7 % en 2013, - 4 % en 2014 et – 4 % en 2015). Sur le triennum 2013-2015, les dépenses de fonctionnement de l’Institut français
 
@@ -629,19 +623,17 @@ Ils s’élèvent à 156,1 M€ au 31 décembre 2014 (contre 133, 6 M€ en 2013
 
 - pour le programme 105 : 140,97 M€ en AE et 133,31 M€ en CP, - pour le programme 185 : 8,37 M€ en AE et 8,61 M€ en CP, - pour le programme 151 : 1,2 M€ en AE et 1,4 M€ CP.
 
-###### Tableau n°5 : restes et charges à payer
-
 <!-- tableau id=p029-t364 pages=29 -->
-Tableau n°5 : restes et charges à payer
+- **Titre** : Tableau n°5 : restes et charges à payer
 
 | M€ | Restes à payer | Charges à payer | AENE |
 | --- | --- | --- | --- |
 | 105 | 142,9 | 2,3 | 17,1 |
 | 185 | 0,03 | 0,2 |  |
 | 151 | 0,22 | 0,02 |  |
-<!-- /tableau -->
 
-Source : MAEDI
+- **Source** : MAEDI
+<!-- /tableau -->
 
 ##### 2 - Déterminants et rigidités de la dépense
 
@@ -688,7 +680,7 @@ Recommandation n° 1 : mettre à profit la création d’un outil interministér
 I. Les dépenses de l’exercice et la gestion des crédits : 1. Exécution générale 2014
 
 <!-- tableau id=p033-t268 pages=33 -->
-a) Tableau général de l’exécution :
+- **Titre** : a) Tableau général de l’exécution :
 
 | M€ › LFI | Dont T2 | Programme 105 › AE › 1 840, 5 608 ,2 | Programme 105 › CP › 1 847, 9 608,2 | Programme 185 › AE › 725,5 79, 6 | Programme 185 › CP › 725, 5 79,6 | Programme 151 › AE › 376,0 218, 9 | Programme 151 › CP › 376,0 218,9 | Mission AEE › AE › 2 942, 0 906,7 | Mission AEE › CP › 2 949, 4 906,7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -746,17 +738,15 @@ Source MAEDI/CHORUS retraité Cour b) Exécution par action
 | 03 Enjeux globaux |  | 9,4 | 9,4 |  | 6,63 |  | 6,63 | 8,78 | 8,78 |  | 6,8 |  | 6,8 |
 | 04 Attractivité et recherche |  | 106,2 | 106,2 |  | 75,37 |  | 75,43 | 101,3 | 101,3 |  | 78,36 |  | 78,3 |
 | 05 AEFE |  | 425 | 425 |  | 421,32 |  | 421,32 | 417,34 | 417,34 |  | 410,17 |  | 410,17 |
-<!-- /tableau -->
 
-Source : MAEDI, retraité Cour
+- **Source** : MAEDI, retraité Cour
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 35 -->
 
-###### Ecarts entre crédits disponibles et crédits consommés
-
 <!-- tableau id=p035-t191 pages=35 -->
-Ecarts entre crédits disponibles et crédits consommés
+- **Titre** : Ecarts entre crédits disponibles et crédits consommés
 
 | M€ | + | Gestion 2013 › Crédits disponibles | Gestion 2013 › Crédits consommés | Gestion 2013 › Ecart % | Gestion 2014 › Crédits disponibles | Gestion 2014 › Crédits consommés | Gestion 2014 › Ecart % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -771,9 +761,9 @@ Ecarts entre crédits disponibles et crédits consommés
 | HT2 | CP | 2155,17 | 2087,47 | 96,8 | 2038,9 | 1894,35 | 92,9 |
 | Total | AE | 3078,56 | 2989,72 | 97,1 | 2924,1 | 2765,1 | 94,5 |
 |  | CP | 3059,34 | 2987,39 | 97,6 | 2926,9 | 2782,3 | 95 |
-<!-- /tableau -->
 
-Source : MAEDI et Chorus retraité Cour
+- **Source** : MAEDI et Chorus retraité Cour
+<!-- /tableau -->
 
 ##### 2. Mouvements budgétaires (source MAEDI ; CHORUS)
 
@@ -837,29 +827,26 @@ Un transfert (700.000 €) reçu du ministère de la Culture au titre de sa part
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: total dépenses intervention 755,68 -->
 
 ##### 1. Dépenses de fonctionnement
 
-###### Tableau des dépenses de fonctionnement 2013-2014
-
 <!-- tableau id=p038-t229 pages=38 -->
-Tableau des dépenses de fonctionnement 2013-2014
+- **Titre** : Tableau des dépenses de fonctionnement 2013-2014
 
 |  | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 885,95 | 876,9 | 880,4 | 848,2 |
 | Dépenses à périmètre constant | 888,81 | 874,01 | 881,3 | 849,5 / |
-<!-- /tableau -->
 
-Source : MAEDI / Chorus retraité Cour – PAP 2014 / 2015
+- **Source** : MAEDI / Chorus retraité Cour – PAP 2014 / 2015
+<!-- /tableau -->
 
 ##### 2. Dépenses d’intervention :
 
 c) Catégories de dépenses :
 
 <!-- tableau id=p038-t410 pages=38 -->
-Source : MAEDI
+- **Titre** : Source : MAEDI
 
 | catégorie dotations réglementées | liste | 2014 › AE=CP en million d'€ |
 | --- | --- | --- |
@@ -912,9 +899,9 @@ Source : MAEDI
 |  | aux EAF | 19,2 | 19,2 |
 |  | Autres dépenses | 52,6 | 52,4 |
 | Total |  | 115,4 | 115,2 |
-<!-- /tableau -->
 
-Source : MAEDI d) Evolution des crédits et dépenses d’intervention 2012-2014
+- **Source** : MAEDI d) Evolution des crédits et dépenses d’intervention 2012-2014
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -946,7 +933,7 @@ TOTAL
 0
 
 <!-- tableau id=p040-t383 pages=40 -->
-LFI 2012 LFI 2013 LFI 2014
+- **Titre** : LFI 2012 LFI 2013 LFI 2014
 
 |  |
 | --- |
@@ -989,10 +976,8 @@ Source : CHORUS Retraité Cour, en M€.
 <!-- p. 41 -->
 <!-- entete-page: MISSION ACTION EXTERIEURE DE L’ETAT 41 -->
 
-##### 3. Dépenses des opérateurs
-
 <!-- tableau id=p041-t199 pages=41 -->
-\3. Dépenses des opérateurs
+- **Titre** : 3. Dépenses des opérateurs
 
 | Programme (…) | + | En M€ |  |  |
 | --- | --- | --- | --- | --- |
@@ -1032,7 +1017,7 @@ En 2014, une partie de la réserve légale de précaution a été prise ne charg
 ##### III. La performance de la mission
 
 <!-- tableau id=p042-t514 pages=42-44 -->
-Tableau comparatif des objectifs et indicateurs 2006/2014 du programme 105 :
+- **Titre** : Tableau comparatif des objectifs et indicateurs 2006/2014 du programme 105 :
 
 |  | 2006 |  | 2014 |
 | --- | --- | --- | --- |

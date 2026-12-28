@@ -19,7 +19,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: Version web : https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE37447 -->
-<!-- pied-page: Page 1 / 1 -->
 
 # ASSEMBLÉE NATIONALE
 

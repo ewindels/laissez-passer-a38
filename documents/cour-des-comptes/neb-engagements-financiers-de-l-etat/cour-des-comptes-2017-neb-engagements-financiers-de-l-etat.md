@@ -172,10 +172,8 @@ La dépense du programme 114 - Appels en garantie, doté de crédits évaluatifs
 
 ###### Tableau n° 1 : Exécution de la mission Engagements financiers de
 
-###### l’État
-
 <!-- tableau id=p011-t210 pages=11 -->
-l’État
+- **Titre** : l’État
 
 | Autorisations d’engagement (en M€) | Programme 114 | Programme 117 | Programme 145 | Programme 168 | Programme 336 | Programme 344 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -251,10 +249,8 @@ Le programme 344 a fait l’objet d’un gel initial de 0,7 M€ en AE et 14,7 M
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Exécution 2016 et 2017 de la mission en CP
-
 <!-- tableau id=p014-t194 pages=14 -->
-Tableau n° 2 :  Exécution 2016 et 2017 de la mission en CP
+- **Titre** : Tableau n° 2 :  Exécution 2016 et 2017 de la mission en CP
 
 | Exécution | Programme 114 | Programme 117 | Programme 145 | Programme 168 | Programme 336 | Programme 344 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,10 +269,8 @@ Le programme 168 - Majoration de rentes, dispositif en extinction, voit logiquem
 
 ###### Tableau n° 3 : Évolution pluriannuelle des CP consommés sur la
 
-###### mission (M€)
-
 <!-- tableau id=p014-t489 pages=14 -->
-mission (M€)
+- **Titre** : mission (M€)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -302,10 +296,8 @@ La loi de programmation des finances publiques (LPFP) pour la période 2014 – 
 
 Alors que l’exécution des années précédentes était très largement inférieure à la LPFP, l’exécution 2017 s’élève à 0,65 Md€ et n’est donc que légèrement inférieure au plafond prévu dans la loi de programmation. Ce ressaut s’explique principalement par report de charges de 2016 sur le programme 168 et par la dotation au mécanisme européen de stabilité.
 
-###### Tableau n° 4 : Conformité à la LPFP 2014-2019
-
 <!-- tableau id=p015-t335 pages=15 -->
-Tableau n° 4 :  Conformité à la LPFP 2014-2019
+- **Titre** : Tableau n° 4 :  Conformité à la LPFP 2014-2019
 
 | Crédits de paiement | Prévu en LPFP | Réalisé | Écart |
 | --- | --- | --- | --- |
@@ -331,10 +323,8 @@ De fait, la totalité des crédits disponibles a été consommée sur les progra
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Restes à payer des programmes de la mission
-
 <!-- tableau id=p016-t194 pages=16 -->
-Tableau n° 5 :  Restes à payer des programmes de la mission
+- **Titre** : Tableau n° 5 :  Restes à payer des programmes de la mission
 
 | En M€ | Restes à payer au 31/12/2016 | Restes à payer au 31/12/2017 |
 | --- | --- | --- |
@@ -394,10 +384,8 @@ Les conditions d’octroi de la garantie de l’État sont fixées par l’artic
 
 ###### 2.1.1.1 L’évolution des encours de garanties octroyées par l’État
 
-###### L’encours total sur lequel portent les garanties de l’État s’élevait, fin 2017, à 757 Md€2 répartis (cf. Annexe n° 1 : pour le détail) entre :
-
 <!-- tableau id=p019-t435 pages=19 -->
-L’encours total sur lequel portent les garanties de l’État s’élevait, fin 2017, à 757 Md€2 répartis (cf. Annexe n° 1 : pour le détail) entre :
+- **Titre** : L’encours total sur lequel portent les garanties de l’État s’élevait, fin 2017, à 757 Md€2 répartis (cf. Annexe n° 1 : pour le détail) entre :
 
 | Catégories d’engagements | Exemples | 31/12/2016 | 31/12/2017 |
 | --- | --- | --- | --- |
@@ -429,10 +417,8 @@ Du point de vue budgétaire, les dépenses du programme concernent généralemen
 
 ###### Tableau n° 6 : Évolution des encours des procédures publiques de
 
-###### soutien au commerce extérieur
-
 <!-- tableau id=p021-t206 pages=21 -->
-soutien au commerce extérieur
+- **Titre** : soutien au commerce extérieur
 
 | Encours en M€ au 31/12 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -488,10 +474,8 @@ Le programme était doté de 27,4 M€ en AE et CP en LFI pour 2017, en nette di
 
 ###### Depuis 2012, l’exécution du programme s’est établie comme suit :
 
-###### Tableau n° 7 : Exécution du programme 114 par action
-
 <!-- tableau id=p023-t516 pages=23 -->
-Tableau n° 7 :  Exécution du programme 114 par action
+- **Titre** : Tableau n° 7 :  Exécution du programme 114 par action
 
 | En AE=CP en M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -521,10 +505,8 @@ Tableau n° 7 :  Exécution du programme 114 par action
 
 La dépense de l’action n°2 concerne en totalité les garanties appelées au titre du soutien au domaine du logement dans le cadre du Fonds de garantie de l’accession sociale (FGAS). La dépense est particulièrement dynamique (+42 % en 2017), en lien avec l’évolution de l’encours des prêts garantis (prêts à l’accession sociale, prêts à taux zéro, éco-prêts) et, partant, des sinistres.
 
-###### Tableau n° 8 : Sinistres sur les prêts garantis dans le cadre du FGAS
-
 <!-- tableau id=p024-t455 pages=24 -->
-Tableau n° 8 :  Sinistres sur les prêts garantis dans le cadre du FGAS
+- **Titre** : Tableau n° 8 :  Sinistres sur les prêts garantis dans le cadre du FGAS
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 1er sem.2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -564,10 +546,8 @@ En 2017, la charge de la dette et de la trésorerie de l’État s’est élevé
 
 ###### Tableau n° 9 : Aperçu général de l'exécution 2017 du programme 117
 
-###### (AE = CP) en M€
-
 <!-- tableau id=p026-t329 pages=26 -->
-(AE = CP) en M€
+- **Titre** : (AE = CP) en M€
 
 |  | PGM 117 | Action › n° 01 › Dette | Action › n° 03 › Trésorerie de l’État |
 | --- | --- | --- | --- |
@@ -594,10 +574,8 @@ Le programme comporte des dépenses d’intervention (titre 6) et, dans une moin
 
 ###### La dépense budgétaire a poursuivi en 2017 la diminution rapide engagée en 2010. L’exécution s’établit comme suit (AE=CP) :
 
-###### Tableau n° 10 : Exécution du programme 145
-
 <!-- tableau id=p027-t322 pages=27 -->
-Tableau n° 10 :  Exécution du programme 145
+- **Titre** : Tableau n° 10 :  Exécution du programme 145
 
 | Exécution en Mds € en AE=CP | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -619,10 +597,8 @@ Les crédits d’intervention financent le remboursement par l’État des prime
 
 ###### Tableau n° 11 : Exécution de l’action n°1 du programme 145 –
 
-###### Épargne, par titre
-
 <!-- tableau id=p028-t206 pages=28 -->
-Épargne, par titre
+- **Titre** : Épargne, par titre
 
 | CP en M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -654,10 +630,8 @@ La dépense au titre de l’action n°2 finance des bonifications d’intérêts
 
 ###### Tableau n° 12 : Exécution de l’action n°2 du programme 145 –
 
-###### Épargne, par titre
-
 <!-- tableau id=p029-t245 pages=29 -->
-Épargne, par titre
+- **Titre** : Épargne, par titre
 
 | Crédits de paiement, M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -703,10 +677,8 @@ Lors de la gestion 2016, un report de charges de 117,4 M€ sur l’exercice 201
 <!-- p. 31 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 31 -->
 
-###### Tableau n° 13 : Exécution du programme 168
-
 <!-- tableau id=p031-t194 pages=31 -->
-Tableau n° 13 : Exécution du programme 168
+- **Titre** : Tableau n° 13 : Exécution du programme 168
 
 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -778,10 +750,8 @@ Les dépenses du programme sont principalement des dépenses d’intervention et
 
 ###### Tableau n° 14 : Crédits disponibles et exécution budgétaire du fonds
 
-###### de 2014 à 2017 (en M€)
-
 <!-- tableau id=p034-t206 pages=34 -->
-de 2014 à 2017 (en M€)
+- **Titre** : de 2014 à 2017 (en M€)
 
 | en M€ | Titre 6 dépenses d'intervention › AE | Titre 6 dépenses d'intervention › CP | Titre 3 fonctionnement › AE | Titre 3 fonctionnement › CP | Total programme › AE | Total programme › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -855,10 +825,8 @@ de 2014 à 2017 (en M€)
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Au final, l’ASP a versé 174,3 M€ d’aides en 2017 et disposait de 12 M€ de solde de trésorerie en fin d’année.
-
 <!-- tableau id=p036-t252 pages=36 -->
-Au final, l’ASP a versé 174,3 M€ d’aides en 2017 et disposait de 12 M€ de solde de trésorerie en fin d’année.
+- **Titre** : Au final, l’ASP a versé 174,3 M€ d’aides en 2017 et disposait de 12 M€ de solde de trésorerie en fin d’année.
 
 | En M€ | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -906,10 +874,8 @@ Trente dépenses fiscales sont rattachées au programme 145 – Épargne, et rep
 
 ###### Tableau n° 15 : Montant des dépenses fiscales du programme 145
 
-###### depuis 2012 (en M€)
-
 <!-- tableau id=p037-t631 pages=37 -->
-depuis 2012 (en M€)
+- **Titre** : depuis 2012 (en M€)
 
 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -970,10 +936,8 @@ En 2017, 50 % des CP du programme ont encore été annulés. Même si les prévi
 <!-- p. 41 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 41 -->
 
-###### Tableau n° 16 : Prévision et exécution du programme 145
-
 <!-- tableau id=p041-t194 pages=41 -->
-Tableau n° 16 :  Prévision et exécution du programme 145
+- **Titre** : Tableau n° 16 :  Prévision et exécution du programme 145
 
 | CP en M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -991,10 +955,8 @@ Comme les autres années, l’État a utilisé la flexibilité donnée par la po
 
 Le solde évolue comme la différence entre les primes d’épargne logement versées par le CFF et les versements budgétaires de l’État au CFF. Le découvert constaté en 2017, même s’il est en légère augmentation (98 M€ de primes versées, 94 M€ reçus de l’État soit une progression du découvert de 4 M€), reste ainsi limité.
 
-###### Tableau n° 17 : Solde du compte de l’État auprès du CFF
-
 <!-- tableau id=p041-t481 pages=41 -->
-Tableau n° 17 :  Solde du compte de l’État auprès du CFF
+- **Titre** : Tableau n° 17 :  Solde du compte de l’État auprès du CFF
 
 | M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1155,10 +1117,8 @@ Le deuxième objectif est mesuré par un unique indicateur qui est la part des p
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-##### Annexe n° 1 : Encours des garanties octroyées par l’État
-
 <!-- tableau id=p050-t224 pages=50 -->
-Annexe n° 1 : Encours des garanties octroyées par l’État
+- **Titre** : Annexe n° 1 : Encours des garanties octroyées par l’État
 
 | en M€ | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- |
@@ -1202,10 +1162,8 @@ Annexe n° 1 : Encours des garanties octroyées par l’État
 
 ###### Tableau n° 18 : Typologie des collectivités ayant sollicité et
 
-###### bénéficiant du dispositif
-
 <!-- tableau id=p051-t235 pages=51 -->
-bénéficiant du dispositif
+- **Titre** : bénéficiant du dispositif
 
 |  | Nombre de collectivités ayant sollicité le dispositif | Encours de prêts concernés (M€) | Nombre de collectivités bénéficiant in fine du dispositif | Encours de prêts concernés (M€) |
 | --- | --- | --- | --- | --- |
@@ -1221,10 +1179,8 @@ bénéficiant du dispositif
 
 ###### Tableau n° 19 : Dix plus gros montants des plafonds d’aide notifiés par
 
-###### prêts
-
 <!-- tableau id=p051-t448 pages=51 -->
-prêts
+- **Titre** : prêts
 
 | Déposant | Plafond d'aide notifié en M€ | Paiements 2016 | Paiements 2017 |
 | --- | --- | --- | --- |
@@ -1245,10 +1201,8 @@ prêts
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 20 : Type d’aides obtenus et versement au 31/12/2017
-
 <!-- tableau id=p052-t194 pages=52 -->
-Tableau n° 20 : Type d’aides obtenus et versement au 31/12/2017
+- **Titre** : Tableau n° 20 : Type d’aides obtenus et versement au 31/12/2017
 
 | (en M€) | Encours des prêts faisant l’objet d’une aide en une fois | Aide versée en une fois › Encours des prêts faisant l’objet d’une aide en une fois | Aide versée en une fois › Montant des aides versées en une seule fois | Encours des prêts faisant l’objet d’une aide à annuité constante | Aide à annuité constante (remboursement anticipé total) | Aide à annuité constante (remboursement anticipé total) › Montant plafond de l’aide à annuité constante | Aide à annuité constante (remboursement anticipé total) › Montant définitif de l’aide à annuité constante | Aide à annuité constante (remboursement anticipé total) › Montant des aides déjà versées sous forme d’annuités constantes 30 | Aide via la procédure dérogatoire › Encours des prêts faisant l’objet d’une aide en dérogatoi re | Aide via la procédure dérogatoire › Montant plafond de l’aide en déro-gatoire | Aide via la procédure dérogatoire › Montant des aides déjà versées pour les déro-gatoires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,10 +1227,8 @@ Tableau n° 20 : Type d’aides obtenus et versement au 31/12/2017
 
 ###### Tableau n° 21 : Résultat technique et solde du compte de l’État
 
-###### auprès de Natixis
-
 <!-- tableau id=p053-t272 pages=53 -->
-auprès de Natixis
+- **Titre** : auprès de Natixis
 
 | M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1289,10 +1241,8 @@ auprès de Natixis
 
 ###### Source : DGT
 
-###### Tableau n° 22 : Rémunération de Natixis (en M€)
-
 <!-- tableau id=p053-t489 pages=53 -->
-Tableau n° 22 :  Rémunération de Natixis (en M€)
+- **Titre** : Tableau n° 22 :  Rémunération de Natixis (en M€)
 
 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -1307,10 +1257,8 @@ Tableau n° 22 :  Rémunération de Natixis (en M€)
 
 54
 
-##### Annexe n° 4 : Programme 117 – Indicateurs de performance
-
 <!-- tableau id=p054-t218 pages=54 -->
-Annexe n° 4 : Programme 117 – Indicateurs de performance
+- **Titre** : Annexe n° 4 : Programme 117 – Indicateurs de performance
 
 | Objectif | Indicateur | 2015 | Cibles | Cibles › 2016 | Cibles › 2017 | 2015 | Résultats | Résultats › 2016 | Résultats › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,7 +1298,7 @@ Annexe n° 4 : Programme 117 – Indicateurs de performance
 ##### Annexe n° 5 : Indicateurs de performance programme
 
 <!-- tableau id=p056-t233 pages=56 -->
-114
+- **Titre** : 114
 
 | Indicateur | + | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | 2017 (PLF 2017) | 2017 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |

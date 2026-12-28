@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: www.social.gouv.fr -->
 
 # SÉCURITÉ SOCIALE
 
@@ -49,7 +48,6 @@ www.sante.gouv.fr
 ## ET DE LEUR COMPENSATION
 
 <!-- p. 5 -->
-<!-- pied-page: 1 -->
 
 ## SOMMAIRE
 
@@ -82,7 +80,6 @@ www.sante.gouv.fr
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 2 -->
 
 <!-- sommaire -->
   - Fiche n° 19........Embauches de salariés sous CDI par des groupements d’employeurs agricoles (mesure nouvelle 2006) — p. 46
@@ -116,7 +113,6 @@ www.sante.gouv.fr
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 3 -->
 
 ### B. Dispositifs résiduels
 
@@ -135,7 +131,6 @@ www.sante.gouv.fr
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: 4 -->
 
 <!-- tableau id=p008-t096 pages=8 -->
 |  |
@@ -157,7 +152,6 @@ Instaurée par la loi n° 94-637 du 25 juillet 1994 relative à la sécurité so
 La loi relative à l’assurance maladie a étendu l’obligation de compensation : ainsi, cette obligation couvre désormais explicitement les cotisations et les contributions de sécurité sociale, que la mesure en cause prenne la forme d’une exonération totale ou partielle de ces cotisations et contributions ou d’une réduction totale ou partielle de leur assiette.
 
 <!-- p. 9 -->
-<!-- pied-page: 5 -->
 
 Article L. 131-7 : Toute mesure de réduction ou d’exonération de cotisations de sécurité sociale, instituée à compter de la date d’entrée en vigueur de la loi n° 94-637 du 25 juillet 1994 relative à la sécurité sociale, donne lieu à compensation intégrale aux régimes concernés par le budget de l’Etat pendant toute la durée de son application.
 
@@ -186,7 +180,6 @@ Cette disposition s’applique également :
 Enfin, la loi n° 2005-1579 du 19 décembre 2005 de financement de la sécurité sociale pour 2006 a modifié les modalités de la compensation. Pour les allègements généraux, cette compensation s’effectue désormais par une affectation de recettes fiscales (cf 2e partie). Ainsi, en 2007, le montant des allègements généraux compensés par un transfert de recettes fiscales est de 20,2 Md€.
 
 <!-- p. 10 -->
-<!-- pied-page: 6 -->
 
 Pour les exonérations ciblées auprès des régimes de sécurité sociale de base, la compensation intervient par dotation budgétaire. En 2007, le montant total des mesures d’exonérations dont la compensation intervient par dotation budgétaire est de 2,9 Md€.
 
@@ -217,7 +210,6 @@ S’agissant des dispositifs en vigueur en 2006, outre la réduction générale 
 contrat d’accompagnement dans l’emploi, contrat d’avenir, etc. ;
 
 <!-- p. 11 -->
-<!-- pied-page: 7 -->
 
 - les mesures ciblées sur les services à la personne (cf. fiches n° 12 à n° 15) avec, en particulier, les dispositions issues de la loi n° 2005-841 du 26 juillet 2005 relative au développement des services à la personne ;
 
@@ -258,7 +250,6 @@ avantages accordés par le comité d’entreprise ;
 - ainsi que divers autres avantages : exonérations liées au financement, par l’employeur, de la protection sociale complémentaire (retraite et prévoyance) des salariés ; indemnités versées lors de la rupture du contrat de travail.
 
 <!-- p. 12 -->
-<!-- pied-page: 8 -->
 
 Les dérogations relatives à l'assiette des cotisations sociales correspondraient à une assiette d’environ 30 Md€ (cf. rapport de la Cour des comptes de septembre 2002) : 12 Md€ au titre des dispositifs d'épargne salariale, 15 Md€ au titre des dispositifs de protection sociale dans les entreprises et 3 Md€ au titre des aides directes aux salariés.
 
@@ -271,7 +262,6 @@ D – Mesures à venir
 Enfin, les dispositifs existants devraient être complétés par l’adoption à venir de nouvelles dispositions législatives, soit dans le cadre des prochains PLF et PLFSS (notamment extension de la réduction Fillon et du champ de l’ACCRE), soit dans le cadre de projet ou de proposition de loi devant être examinés par le parlement (développement de la participation et de l’actionnariat salarié et arbitres sportifs).
 
 <!-- p. 13 -->
-<!-- pied-page: 9 -->
 
 <!-- tableau id=p013-t096 pages=13 -->
 |  |
@@ -311,7 +301,6 @@ Articles D. 241-7 à D. 241-13 du code de la sécurité sociale.
 Décret n° 2003-487 du 11 juin 2003 portant application du titre III de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l’emploi et modifiant le code de la sécurité sociale (modifié par décret n° 2005-88 du 4 février 2005).
 
 <!-- p. 14 -->
-<!-- pied-page: 10 -->
 
 Décret n° 2004-821 du 18 août 2004 portant application à certains régimes spéciaux de sécurité sociale du titre III de la loi n° 2003-47 du 17 janvier 2003 relative aux salaires, au temps de travail et au développement de l'emploi, modifié par le décret n° 2005-948 du 2 août 2005.
 
@@ -346,7 +335,6 @@ Employeurs concernés
 Employeurs du secteur privé tenus de cotiser au régime d’assurance chômage pour les salariés relevant du régime général, du régime agricole, et de trois régimes spéciaux :
 
 <!-- p. 15 -->
-<!-- pied-page: 11 -->
 
 marins, mines, notaires + certains employeurs du secteur parapublic pour leurs salariés dont l’emploi ouvre droit à l’allocation d’assurance chômage (société d’économie mixte, entreprise nationale où le secteur public détient au moins 30 % du capital social, EPIC des collectivités territoriales).
 
@@ -385,7 +373,6 @@ Effectifs exonérés : 8 635 300
 Etablissements déclarants : 1 261 120
 
 <!-- p. 16 -->
-<!-- pied-page: 12 -->
 
 ## 2. Apprentissage, qualification et stages
 
@@ -430,7 +417,6 @@ L’apprentissage est une forme d’éducation alternée ayant pour but de donne
 Il fait l’objet d’un contrat conclu entre un apprenti et un employeur, sous forme de CDD d’une durée comprise entre un et trois ans.
 
 <!-- p. 17 -->
-<!-- pied-page: 13 -->
 
 La rémunération minimale d’un apprenti est comprise entre 25 % et 78 % du SMIC horaire en fonction de l'âge de l'apprenti et de sa progression dans le cycle de formation.
 
@@ -471,7 +457,6 @@ Règles de cumul
 Pas de règles spécifiques de non-cumul.
 
 <!-- p. 18 -->
-<!-- pied-page: 14 -->
 
 Entrée en vigueur
 
@@ -490,7 +475,6 @@ Effectifs exonérés : 304 001
 Etablissements déclarants : 176 016
 
 <!-- p. 19 -->
-<!-- pied-page: 15 -->
 
 ## FICHE N° 3. Contrat de professionnalisation
 
@@ -527,7 +511,6 @@ Possibilité d’aide à la formation de 9,15 € par heure et d’aide au tutor
 Une aide de l’Etat, versée par l’ASSEDIC, est accordée pour l’embauche d’un jeune sous contrat de professionnalisation en CDI à temps plein ou à temps partiel, conclu après le 15 juin 2006. D’un montant de 200 € par mois pour un temps plein, cette aide est versée pendant deux ans (avec un abattement de 50 % la deuxième année).
 
 <!-- p. 20 -->
-<!-- pied-page: 16 -->
 
 Public visé
 
@@ -568,7 +551,6 @@ Effectifs exonérés : 81 183
 Etablissements déclarants : 52 271
 
 <!-- p. 21 -->
-<!-- pied-page: 17 -->
 
 ## FICHE N° 4. Parcours d’accès aux carrières de la fonction publique territoriale, hospitalière et de l’Etat (PACTE)
 
@@ -593,7 +575,6 @@ Instrument de formation, le « PACTE » est un contrat de formation en alternanc
 Exonération des cotisations patronales de sécurité sociale, à l’exception de la cotisation ATMP, dans la limite de la rémunération mensuelle brute n’excédant pas le produit du salaire minimum applicable aux titulaires de contrats de professionnalisation par le nombre d’heures rémunérées (pris en compte dans la limite de la durée légale, soit 151,67 heures par mois).
 
 <!-- p. 22 -->
-<!-- pied-page: 18 -->
 
 Cette exonération n’est ouverte qu’au titre des contrats conclus avant le 1er janvier 2010.
 
@@ -634,7 +615,6 @@ Effectifs (source : ministère de la fonction publique)
 Dispositif en phase de montée en charge (environ 1 000 contrats devraient être conclus d’ici fin 2006).
 
 <!-- p. 23 -->
-<!-- pied-page: 19 -->
 
 ## FICHE N° 5. Stagiaires en entreprises (mesure nouvelle 2006)
 
@@ -667,7 +647,6 @@ Employeurs concernés
 Organismes publics ou privés.
 
 <!-- p. 24 -->
-<!-- pied-page: 20 -->
 
 Règles de cumul
 
@@ -688,7 +667,6 @@ Effectifs
 Rubrique non renseignée, la réforme de la protection sociale des stagiaires en entre-prises étant entrée en vigueur avec la publication de la loi n° 2006-296 du 31 mars 2006 pour l’égalité des chances.
 
 <!-- p. 25 -->
-<!-- pied-page: 21 -->
 
 ## 3. Titulaires de minima sociaux, publics fragiles
 
@@ -725,7 +703,6 @@ Articles R. 322-16 à R. 322-16-3 du code du travail, créés et/ou modifiés pa
 - le décret nº 2006-342 du 22 mars 2006 portant diverses dispositions en faveur de la cohésion sociale et modifiant les codes du travail, de l'action sociale et des familles et de la sécurité sociale (article 1-III).
 
 <!-- p. 26 -->
-<!-- pied-page: 22 -->
 
 Présentation du dispositif
 
@@ -766,7 +743,6 @@ CAE ;
 - le ministère de la défense, auprès duquel l’établissement public d’insertion de la défense peut mettre à disposition des CAE.
 
 <!-- p. 27 -->
-<!-- pied-page: 23 -->
 
 Règles de cumul
 
@@ -789,7 +765,6 @@ Effectifs exonérés : 102 069
 Etablissements déclarants : 27 015
 
 <!-- p. 28 -->
-<!-- pied-page: 24 -->
 
 ## FICHE N° 7. Contrat d’avenir
 
@@ -832,7 +807,6 @@ Articles R. 322-17 à R. 322-17-12 du code du travail créés et/ou modifiés pa
 - le décret n° 2005-916 du 2 août 2005 relatif à l'aide de l'Etat afférente au contrat d'avenir ;
 
 <!-- p. 29 -->
-<!-- pied-page: 25 -->
 
 - le décret nº 2006-342 du 22 mars 2006 portant diverses dispositions en faveur de la cohésion sociale et modifiant les codes du travail, de l'action sociale et des familles et de la sécurité sociale (article 1-III).
 
@@ -869,7 +843,6 @@ Bénéficiaires du RMI (allocataires et ayants droit), de l’allocation spécif
 CDD de deux ans, renouvelable dans la limite de douze mois ou, pour les plus de cinquante ans ou les travailleurs handicapés, de trente-six mois.
 
 <!-- p. 30 -->
-<!-- pied-page: 26 -->
 
 En cas de circonstances particulières tenant au secteur d’activité professionnelle ou au profil de poste, la durée du contrat peut être comprise entre six et vingt-quatre mois (la durée minimale peut être ramenée à trois mois pour les personnes bénéficiant d'un aménagement de peine). L’employeur peut renouveler le contrat autant de fois que nécessaire dans la limite d’une durée totale, renouvellements compris, de trente-six mois ou, pour les plus de cinquante ans ou les travailleurs handicapés, de cinq ans.
 
@@ -910,7 +883,6 @@ Effectifs exonérés : 13 087
 Etablissements déclarants : 4 310
 
 <!-- p. 31 -->
-<!-- pied-page: 27 -->
 
 ## FICHE N° 8. Convention de reclassement personnalisé
 
@@ -947,7 +919,6 @@ Définition de l’exonération
 En son troisième alinéa, l’article L. 321-4-2 du code du travail dispose que le salarié « est placé sous le statut de stagiaire de la formation professionnelle pendant l’exécution de la convention de reclassement personnalisé ».
 
 <!-- p. 32 -->
-<!-- pied-page: 28 -->
 
 De ce fait, l’allocation servie aux bénéficiaires de la convention de reclassement personnalisé n’entre pas dans l’assiette de la CSG et de la CRDS.
 
@@ -984,7 +955,6 @@ Effectifs au 30 juin 2006 (source : UNEDIC)
 Bénéficiaires de la convention de reclassement personnalisé : 27 500.
 
 <!-- p. 33 -->
-<!-- pied-page: 29 -->
 
 ## FICHE N° 9. Contrat de transition professionnelle (mesure nouvelle 2006)
 
@@ -1011,7 +981,6 @@ Public visé
 Salariés des entreprises mentionnées ci-dessous (cf. infra : employeurs concernés), dont la procédure de licenciement pour motif économique est engagée entre le 15 avril 2006 et le 1er mars 2007. Aucune condition d’ancienneté dans l’entreprise ou de droits ouverts aux allocations d’assurance chômage n’est exigée.
 
 <!-- p. 34 -->
-<!-- pied-page: 30 -->
 
 Employeurs concernés
 
@@ -1036,7 +1005,6 @@ Effectifs au 30 juin 2006 (source : UNEDIC)
 Bénéficiaires du contrat de transition professionnelle : 100.
 
 <!-- p. 35 -->
-<!-- pied-page: 31 -->
 
 ## FICHE N° 10. Structures d’aide sociale
 
@@ -1085,7 +1053,6 @@ Il y a donc :
 La participation au FNAL et le versement transport sont intégralement dus.
 
 <!-- p. 36 -->
-<!-- pied-page: 32 -->
 
 Public visé
 
@@ -1116,7 +1083,6 @@ Effectifs exonérés : 8 958
 Etablissements déclarants : 568
 
 <!-- p. 37 -->
-<!-- pied-page: 33 -->
 
 ## FICHE N° 11. Associations intermédiaires
 
@@ -1163,7 +1129,6 @@ Présentation du dispositif
 Les associations intermédiaires ont pour objet l’embauche de personnes sans emploi, rencontrant des difficultés sociales et professionnelles, afin de faciliter leur insertion dans le monde du travail en les mettant, à titre onéreux, à la disposition de personnes physiques ou morales dans des conditions dérogatoires du droit commun relatif au travail temporaire.
 
 <!-- p. 38 -->
-<!-- pied-page: 34 -->
 
 L’association intermédiaire peut intervenir à toutes les étapes du parcours d’insertion. Elle intervient généralement en début de parcours d’insertion par un premier placement en entreprise, dans une association ou une collectivité locale ou encore chez un particulier.
 
@@ -1200,7 +1165,6 @@ Règles de cumul
 Pas de règles spécifiques de non-cumul.
 
 <!-- p. 39 -->
-<!-- pied-page: 35 -->
 
 Entrée en vigueur
 
@@ -1217,7 +1181,6 @@ Effectifs exonérés : 81 046
 Etablissements déclarants : 901
 
 <!-- p. 40 -->
-<!-- pied-page: 36 -->
 
 ## 4. Services à la personne
 
@@ -1256,7 +1219,6 @@ Employeurs concernés
 2°) personnes ayant à charge un enfant ouvrant droit au complément de l’allocation d’éducation de l’enfant handicapé.
 
 <!-- p. 41 -->
-<!-- pied-page: 37 -->
 
 3°) personnes âgées d’au moins 60 ans ayant l’obligation de recourir à l’assistance d'une tierce personne pour accomplir les actes ordinaires de la vie.
 
@@ -1277,7 +1239,6 @@ Compensation
 Mesure non compensée.
 
 <!-- p. 42 -->
-<!-- pied-page: 38 -->
 
 ## FICHE N° 13. Aide à domicile employée par une association ou une entreprise auprès d’une personne fragile
 
@@ -1310,7 +1271,6 @@ Salarié remplissant les fonctions d'aide au domicile d'une personne susceptible
 - ou employé sous CDD lorsqu’il est conclu pour le remplacement d’un salarié en congés ou en arrêt maladie ou maternité.
 
 <!-- p. 43 -->
-<!-- pied-page: 39 -->
 
 Employeurs concernés
 
@@ -1333,7 +1293,6 @@ Compensation
 Mesure non compensée.
 
 <!-- p. 44 -->
-<!-- pied-page: 40 -->
 
 ## FICHE N° 14. Aide à domicile employée par une association ou une entreprise auprès d’une personne non fragile (mesure nouvelle 2006)
 
@@ -1374,7 +1333,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 45 -->
-<!-- pied-page: 41 -->
 
 ## FICHE N° 15. Abattement de 15 points en faveur des particuliers employeurs cotisant sur l’assiette réelle (mesure nouvelle 2006)
 
@@ -1411,7 +1369,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 46 -->
-<!-- pied-page: 42 -->
 
 ## 5. Secteur agricole
 
@@ -1450,7 +1407,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 47 -->
-<!-- pied-page: 43 -->
 
 ## FICHE N° 17. Taux de cotisations réduits pour l’emploi de travailleurs occasionnels agricoles
 
@@ -1487,7 +1443,6 @@ Mesure cumulable avec l'exonération de cotisations d'allocations familiales pr�
 Mesure non cumulable avec la réduction Fillon.
 
 <!-- p. 48 -->
-<!-- pied-page: 44 -->
 
 Entrée en vigueur
 
@@ -1500,7 +1455,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 49 -->
-<!-- pied-page: 45 -->
 
 FICHE N° 18. Suppression de la cotisation de solidarité pour certains associés de sociétés de personnes non affiliés au régime des exploitants agricoles (mesure nouvelle 2006)
 
@@ -1527,7 +1481,6 @@ Compensation
 Mesure non compensée.
 
 <!-- p. 50 -->
-<!-- pied-page: 46 -->
 
 ## FICHE N° 19. Embauches de salariés sous CDI par les groupements d’employeurs agricoles (mesure nouvelle 2006)
 
@@ -1566,7 +1519,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 51 -->
-<!-- pied-page: 47 -->
 
 ## FICHE N° 20. Transformation de CDD en CDI par les employeurs de main d’œuvre agricole (mesure nouvelle 2006)
 
@@ -1607,7 +1559,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 52 -->
-<!-- pied-page: 48 -->
 
 ## FICHE N° 21. Embauche de jeunes travailleurs occasionnels de moins de vingt-six ans (mesure nouvelle 2006)
 
@@ -1642,7 +1593,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 53 -->
-<!-- pied-page: 49 -->
 
 ## 6. Exonérations ciblées sur certains territoires
 
@@ -1683,7 +1633,6 @@ Règles de cumul
 Non cumulable avec une aide de l’Etat à l'emploi, avec une autre exonération totale ou partielle ou avec l’application de taux spécifiques, d'assiettes ou de montants forfaitaires de cotisations.
 
 <!-- p. 54 -->
-<!-- pied-page: 50 -->
 
 Entrée en vigueur
 
@@ -1700,7 +1649,6 @@ Effectifs exonérés : 9 400
 Etablissements déclarants : 5 041
 
 <!-- p. 55 -->
-<!-- pied-page: 51 -->
 
 ## FICHE N° 23. Organismes d’intérêt général et associations en zones de revitalisation rurale (ZRR)
 
@@ -1735,7 +1683,6 @@ Entrée en vigueur
 25 février 2005.
 
 <!-- p. 56 -->
-<!-- pied-page: 52 -->
 
 Compensation
 
@@ -1748,7 +1695,6 @@ Effectifs exonérés : 3 026
 Etablissements déclarants : 114
 
 <!-- p. 57 -->
-<!-- pied-page: 53 -->
 
 ## FICHE N° 24. Zones franches urbaines (ZFU)
 
@@ -1791,7 +1737,6 @@ Eléments essentiels du volet économique de la politique de la ville, les zones
 Institué à compter du 1er janvier 1997, ce dispositif vient d’être amplifié et prorogé jusqu’au 31 décembre 2011 par la loi du 31 mars 2006 pour l'égalité des chances.
 
 <!-- p. 58 -->
-<!-- pied-page: 54 -->
 
 - Franchise :
 
@@ -1830,7 +1775,6 @@ Est considéré comme résident le salarié qui a un horaire minimal de travail 
 Déclaration annuelle des mouvements de main d’œuvre et déclaration à chaque nouvelle embauche ouvrant droit à l’exonération.
 
 <!-- p. 59 -->
-<!-- pied-page: 55 -->
 
 Public visé
 
@@ -1875,7 +1819,6 @@ Effectifs exonérés : 31 058
 Etablissements déclarants : 11 964
 
 <!-- p. 60 -->
-<!-- pied-page: 56 -->
 
 ## FICHE N° 25. Associations en zones franches urbaines (ZFU) ou en zones de redynamisation urbaine (ZRU)
 
@@ -1912,7 +1855,6 @@ Employeurs concernés
 Toutes associations y compris celles assujetties à l’impôt sur les sociétés, à la TVA et à la taxe professionnelle.
 
 <!-- p. 61 -->
-<!-- pied-page: 57 -->
 
 Règles de cumul
 
@@ -1935,7 +1877,6 @@ Effectifs exonérés : 567
 Etablissements déclarants : 155
 
 <!-- p. 62 -->
-<!-- pied-page: 58 -->
 
 ## FICHE N° 26. Contrat d’accès à l’emploi dans les DOM
 
@@ -1982,7 +1923,6 @@ Public visé
 8°) Personnes âgées de plus de 50 ans et moins de 65 ans et ayant des difficultés particulières d’accès à l’emploi.
 
 <!-- p. 63 -->
-<!-- pied-page: 59 -->
 
 Employeurs concernés
 
@@ -2013,7 +1953,6 @@ Effectifs exonérés : 5 734
 Etablissements déclarants : 2 502
 
 <!-- p. 64 -->
-<!-- pied-page: 60 -->
 
 ## FICHE N° 27. Contrat d’insertion par l’activité dans les DOM
 
@@ -2056,7 +1995,6 @@ Règles de cumul
 Pas de règles spécifiques de non-cumul.
 
 <!-- p. 65 -->
-<!-- pied-page: 61 -->
 
 Entrée en vigueur
 
@@ -2071,7 +2009,6 @@ Effectifs 2005 régime général (source : ACOSS)
 Effectifs exonérés : 5 549
 
 <!-- p. 66 -->
-<!-- pied-page: 62 -->
 
 ## FICHE N° 28. Entreprises implantées dans les DOM
 
@@ -2114,7 +2051,6 @@ Etablissements situés dans un DOM ou à Saint-Pierre-et-Miquelon :
 - ou dont l'activité relève de l'agriculture, de la pêche, de l'industrie, de l'hôtellerie, de la restauration, de la presse ou de la production audiovisuelle, des NTIC, centres d’appel, du tourisme.
 
 <!-- p. 67 -->
-<!-- pied-page: 63 -->
 
 Règles de cumul
 
@@ -2137,7 +2073,6 @@ Effectifs exonérés : 166 116
 Etablissements déclarants : 28 412
 
 <!-- p. 68 -->
-<!-- pied-page: 64 -->
 
 ## 7. Exonérations ciblées sur certains secteurs d’activité
 
@@ -2170,7 +2105,6 @@ Employeurs concernés
 Employeurs relevant du secteur des hôtels, cafés et restaurants (code APE de l'établis-sement) où est applicable le « SMIC hôtelier ».
 
 <!-- p. 69 -->
-<!-- pied-page: 65 -->
 
 Règles de cumul
 
@@ -2191,7 +2125,6 @@ Effectifs exonérés : 495 331
 Etablissements déclarants : 75 484
 
 <!-- p. 70 -->
-<!-- pied-page: 66 -->
 
 ## FICHE N° 30. Jeunes entreprises innovantes
 
@@ -2236,7 +2169,6 @@ Règles de cumul
 L’exonération ne peut être cumulée, pour l'emploi d'un même salarié, ni avec une aide d'Etat à l'emploi, ni avec une autre exonération totale ou partielle de cotisations patronales, ni avec l'application de taux spécifiques, d'assiettes ou de montants forfaitaires de cotisations.
 
 <!-- p. 71 -->
-<!-- pied-page: 67 -->
 
 Compensation
 
@@ -2249,7 +2181,6 @@ Effectifs exonérés : 8 253
 Etablissements déclarants : 1 343
 
 <!-- p. 72 -->
-<!-- pied-page: 68 -->
 
 ## FICHE N° 31. Exonération de cotisations d’allocations familiales pour certains régimes spéciaux de sécurité sociale
 
@@ -2296,7 +2227,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 73 -->
-<!-- pied-page: 69 -->
 
 ## FICHE N° 32. Exonération de cotisations patronales dues pour les marins salariés
 
@@ -2331,7 +2261,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 74 -->
-<!-- pied-page: 70 -->
 
 ## FICHE N° 33. Exploitation de l’image collective du sportif
 
@@ -2368,7 +2297,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 75 -->
-<!-- pied-page: 71 -->
 
 ## 8. Exonérations applicables aux travailleurs non-salariés non-agricoles
 
@@ -2405,7 +2333,6 @@ Conditions requises pour bénéficier de ces avantages :
 Le créateur ou repreneur bénéficie notamment du maintien, pendant six mois, du revenu minimum d’insertion (RMI), de l'allocation de solidarité spécifique (ASS), de l'allocation de parent isolé (API) ainsi que d’aides directes de l'Etat (avance remboursable, aide au conseil, à la formation ou accompagnement). Dans certaines conditions, le cumul est aussi possible avec l’aide au retour à l’emploi (ARE).
 
 <!-- p. 76 -->
-<!-- pied-page: 72 -->
 
 Public visé
 
@@ -2436,7 +2363,6 @@ Effectifs 2005 (source : DARES)
 Nombre de bénéficiaires : 70 000
 
 <!-- p. 77 -->
-<!-- pied-page: 73 -->
 
 ## FICHE N° 35. Aide aux salariés ou aux titulaires de l’allocation parentale d’éducation, créateurs ou repreneurs d’entreprise
 
@@ -2469,7 +2395,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 78 -->
-<!-- pied-page: 74 -->
 
 ## FICHE N° 36. Exonération pour travailleurs indépendants en zones franches urbaines (ZFU) ou en zones de revitalisation urbaine (ZRU)
 
@@ -2506,7 +2431,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 79 -->
-<!-- pied-page: 75 -->
 
 ## FICHE N° 37. Exonération pour travailleurs indépendants dans les départements d’outre-mer
 
@@ -2541,7 +2465,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 80 -->
-<!-- pied-page: 76 -->
 
 ## FICHE N° 38. Correspondants locaux de presse
 
@@ -2570,7 +2493,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 81 -->
-<!-- pied-page: 77 -->
 
 ## 9. Volontariat
 
@@ -2605,7 +2527,6 @@ Les volontaires pour l’insertion bénéficient des prestations en nature des a
 Ils bénéficient également d’une couverture contre les accidents du travail, financée par une cotisation annuelle à la charge de l’EPID, calculée par application du taux de 0,45 % sur le salaire minimum des rentes (soit 73,17 € au 1er janvier 2006). Cette cotisation est identique à celle versée au titre des volontaires civils.
 
 <!-- p. 82 -->
-<!-- pied-page: 78 -->
 
 Public visé
 
@@ -2650,7 +2571,6 @@ Nombre de bénéficiaires actuel : 650 à 700 ;
 Objectif 2006 : 10 000.
 
 <!-- p. 83 -->
-<!-- pied-page: 79 -->
 
 ## FICHE N° 40. Volontariat dans les armées
 
@@ -2697,7 +2617,6 @@ Présentation du dispositif
 La création du volontariat dans les armées fait suite à la suspension du service national et à la professionnalisation des armées réalisée par la loi du 28 octobre 1997 portant réforme du service national. Elle répond à la volonté de maintenir un lien fort entre les jeunes et la nation en remplaçant le service obligatoire par des volontariats militaires et civils.
 
 <!-- p. 84 -->
-<!-- pied-page: 80 -->
 
 Le service militaire adapté est une forme particulière de volontariat dans les armées. Il a pour objectif l’insertion sociale et professionnelle des jeunes d’outre-mer.
 
@@ -2734,7 +2653,6 @@ Compensation
 Mesure non compensée.
 
 <!-- p. 85 -->
-<!-- pied-page: 81 -->
 
 ## FICHE N° 41. Volontariat civil
 
@@ -2779,7 +2697,6 @@ Trois types de volontariats civils existent :
 Le VIE et le VIA succèdent au service national en coopération et s’adressent presque exclusivement aux jeunes diplômés de l’enseignement supérieur. Dans le cadre du VIE, le volontaire effectue sa mission au sein d’une entreprise française à l’étranger et occupe un emploi d’ordre commercial, technique ou scientifique. Dans le cadre du VIA, le volontaire est placé sous la tutelle du ministère des affaires étrangères (affectation au sein d’une chancellerie, d’un service de coopération et d’action culturelle…) ou du ministère de l’économie et des finances (affectation au sein d’une mission économique, d’une chambre de commerce et d’industrie française à l’étranger…).
 
 <!-- p. 86 -->
-<!-- pied-page: 82 -->
 
 Le volontariat civil de cohésion sociale et de solidarité s’adresse tout particulièrement aux associations. Les domaines d’activité sont nombreux : prévention et lutte contre les exclusions, actions de prévention et de réinsertion sociale des délinquants, prévention, éducation et information en matière de santé publique, aide et accompagnement de personnes rencontrant des difficultés, mise en valeur de l’environnement…
 
@@ -2812,7 +2729,6 @@ Personne morale à but non lucratif y compris l’Etat dans les départements, t
 Toute personne morale à l’étranger.
 
 <!-- p. 87 -->
-<!-- pied-page: 83 -->
 
 Règles de cumul
 
@@ -2827,7 +2743,6 @@ Compensation
 Mesure non compensée.
 
 <!-- p. 88 -->
-<!-- pied-page: 84 -->
 
 ## FICHE N° 42. Volontariat de solidarité internationale
 
@@ -2872,7 +2787,6 @@ Compensation
 Mesure non compensée.
 
 <!-- p. 89 -->
-<!-- pied-page: 85 -->
 
 ## FICHE N° 43. Volontariat associatif (mesure nouvelle 2006)
 
@@ -2911,7 +2825,6 @@ Le contrat de volontariat est incompatible avec toute activité rémunérée à 
 La personne volontaire ne peut percevoir une pension de retraite publique ou privée, le revenu minimum d'insertion, un revenu de remplacement visé à l'article L. 351-2 du code du travail ou le complément de libre choix d'activité mentionné à l'article L. 531-4 du code de la sécurité sociale.
 
 <!-- p. 90 -->
-<!-- pied-page: 86 -->
 
 Employeurs concernés
 
@@ -2934,7 +2847,6 @@ Effectifs (source : ministère des sports)
 Absence de données disponibles, le dispositif étant en phase de montée en charge (objectif 2006 : 5 000).
 
 <!-- p. 91 -->
-<!-- pied-page: 87 -->
 
 \10. Avantages divers consentis aux salariés, entrés en vigueur postérieurement à la loi n° 2004-810 du 13 août 2004 relative à l’assurance maladie
 
@@ -2973,7 +2885,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 92 -->
-<!-- pied-page: 88 -->
 
 ## FICHE N° 45. Attribution d’actions gratuites
 
@@ -3014,7 +2925,6 @@ Exclusion de l’assiette des cotisations et contributions de sécurité sociale
 - aux conditions et, le cas échéant, aux critères d’attribution.
 
 <!-- p. 93 -->
-<!-- pied-page: 89 -->
 
 3°) A ces conditions substantielles, la loi de financement de la sécurité sociale pour 2006, en son article 16, a ajouté une disposition selon laquelle l’exclusion d’assiette n’est acquise que si « l’employeur notifie à son organisme de recouvrement l’identité de ses salariés ou mandataires sociaux auxquels des actions gratuites ont été attribuées définitivement au cours de l’année civile précédente, ainsi que le nombre et la valeur des actions attribuées à chacun d’entre eux ».
 
@@ -3047,7 +2957,6 @@ En effet, l’obligation de notification portant sur les actions attribuées dé
 Les premières attributions devenant définitives en janvier 2007, les premières notifications aux URSSAF interviendront au cours de l’année civile 2008.
 
 <!-- p. 94 -->
-<!-- pied-page: 90 -->
 
 ## FICHE N° 46. Bonus exceptionnel 1 000 euros (mesure exceptionnelle 2006)
 
@@ -3096,7 +3005,6 @@ Compensation
 Mesure non compensée.
 
 <!-- p. 95 -->
-<!-- pied-page: 91 -->
 
 ## B – DISPOSITIFS RESIDUELS
 
@@ -3139,7 +3047,6 @@ Sont exclus :
 - les particuliers employeurs.
 
 <!-- p. 96 -->
-<!-- pied-page: 92 -->
 
 Entrée en vigueur
 
@@ -3182,7 +3089,6 @@ Public visé
 Personnes sans emploi, rencontrant des difficultés sociales et professionnelles particulières, embauchées sous CDD (renouvelable deux fois dans la limite de 24 mois).
 
 <!-- p. 97 -->
-<!-- pied-page: 93 -->
 
 Employeurs concernés
 
@@ -3225,7 +3131,6 @@ Franchise de cotisations patronales de sécurité sociale dans la limite du SMIC
 Depuis le 1er juillet 2005, l’exonération spécifique est supprimée pour les embauches réalisées depuis cette date (application de la réduction Fillon). En revanche, l’exonération continue de s’appliquer aux embauches effectuées jusqu’au 30 juin 2005 pour la durée restant à courir.
 
 <!-- p. 98 -->
-<!-- pied-page: 94 -->
 
 Public visé
 
@@ -3274,7 +3179,6 @@ Exonération des autres charges sociales, d’origine légale et conventionnelle
 Exonération applicable pendant toute la durée du contrat.
 
 <!-- p. 99 -->
-<!-- pied-page: 95 -->
 
 Public visé
 
@@ -3329,7 +3233,6 @@ Destinés à des personnes en difficultés, les contrats emploi consolidé perme
 En cas de succession de contrat emploi consolidé et contrat initiative emploi, une partie de la rémunération était prise en charge par l'Etat.
 
 <!-- p. 100 -->
-<!-- pied-page: 96 -->
 
 Définition de l’exonération
 
@@ -3382,7 +3285,6 @@ Effectifs exonérés : 66 826
 Etablissements déclarants : 27 206
 
 <!-- p. 101 -->
-<!-- pied-page: 97 -->
 
 ## FICHE N° 48. Dispositifs résiduels clos au 31 décembre 2006
 
@@ -3423,7 +3325,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 102 -->
-<!-- pied-page: 98 -->
 
 III – ABATTEMENT 30 % POUR LES EMPLOIS À TEMPS PARTIEL
 
@@ -3468,7 +3369,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 103 -->
-<!-- pied-page: 99 -->
 
 V - CONTRAT D’INSERTION – REVENU MINIMUM D’ACTIVITÉ
 
@@ -3509,7 +3409,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 104 -->
-<!-- pied-page: 100 -->
 
 <!-- tableau id=p104-t096 pages=104 -->
 |  |
@@ -3563,7 +3462,6 @@ Toutes les entreprises, quelles que soient la nature de leur activité et leur f
 - au conjoint du chef d’entreprise s’il a le statut de conjoint collaborateur ou de conjoint associé.
 
 <!-- p. 105 -->
-<!-- pied-page: 101 -->
 
 Les sommes versées au titre de l’intéressement résultent d’une formule de calcul prévue dans l’accord d’intéressement. Cette formule de calcul doit présenter un caractère aléatoire permettant d’assurer le caractère variable et incertain de l’intéressement : ni le versement des primes d’intéressement, ni leur montant ne peuvent être garantis.
 
@@ -3594,7 +3492,6 @@ Obligatoire dans les entreprises d’au moins cinquante salariés, facultative d
 Le droit à participation donne lieu à la constitution d’une réserve spéciale de participation, calculée selon une formule légale. La répartition de la réserve spéciale de participation s’effectue selon les critères déterminés dans l’accord : répartition uniforme, répartition proportionnelle aux salaires, répartition proportionnelle à la durée de présence, ou combinaison de ces critères.
 
 <!-- p. 106 -->
-<!-- pied-page: 102 -->
 
 Les droits ainsi reconnus aux salariés ne donnent pas lieu au versement immédiat des sommes qui leur sont attribuées : ces sommes sont indisponibles pendant une durée de cinq ans, sauf cas de déblocages anticipés limitativement prévus par les textes en vigueur.
 
@@ -3629,7 +3526,6 @@ Le PEE est alimenté par :
 Sous réserve de remplir les conditions précitées, l’abondement de l’employeur n’entre pas dans l’assiette des cotisations de sécurité sociale. Il est en revanche assujetti à CSG au titre des revenus d’activité et, par voie de conséquence, à CRDS.
 
 <!-- p. 107 -->
-<!-- pied-page: 103 -->
 
 D – Plan d’épargne pour la retraite collectif (PERCO)
 
@@ -3662,7 +3558,6 @@ E – Stock-options
 L’appellation « stock options » désigne le processus par lequel une société réserve à certains salariés ou dirigeants des actions de l’entreprise à un prix préférentiel fixé par avance. Ce prix ne peut être modifié pendant la durée de l’option.
 
 <!-- p. 108 -->
-<!-- pied-page: 104 -->
 
 Toute société, que les actions soient admises ou non aux négociations sur un marché réglementé, peut allouer des stock-options. Sous réserve qu’ils ne détiennent pas plus de 10 % du capital social au moment où les options sont ouvertes, les bénéficiaires peuvent être :
 
@@ -3693,7 +3588,6 @@ Le rabais dit excédentaire (part du rabais compris entre 5 % et 20 %) est assuj
 3°) plus-value de cession : la plus-value de cession est assujettie à CSG et à CRDS en tant que revenu du patrimoine.
 
 <!-- p. 109 -->
-<!-- pied-page: 105 -->
 
 ## II – Aides directes consenties aux salariés
 
@@ -3724,7 +3618,6 @@ B - La participation des entreprises de moins de cinquante salariés au financem
 chèques vacances est autorisée dans les limites de 20 % au moins et de 80 % au plus de la valeur libératoire des chèques.
 
 <!-- p. 110 -->
-<!-- pied-page: 106 -->
 
 Lorsque les conditions de revenus et de seuils de participation de l’employeur sont réunies, la contribution patronale est exonérée des cotisations de sécurité sociale, dans la limite de 30 % du SMIC mensuel par an et par salarié. Elle est en revanche soumise à CSG et à CRDS.
 
@@ -3753,7 +3646,6 @@ Les avantages destinés, sans discrimination, à favoriser ou à améliorer les 
 Par analogie aux avantages versés par le comité d’entreprise, il est admis que lorsque les salarié des entreprises dépourvues de comité d’entreprise, notamment celles de moins de cinquante salariés, bénéficient des chèques-lire, des chèques disques, des chèques culture, des bons d’achat et des primes versées à l’occasion de la remise de la médaille du travail, ces avantages sont exclus de l’assiette des cotisations et des contributions de sécurité sociale.
 
 <!-- p. 111 -->
-<!-- pied-page: 107 -->
 
 ## III – Autres avantages
 
@@ -3790,7 +3682,6 @@ Pour la prévoyance, les contributions des employeurs sont exclues de l’assiet
 Ces contributions sont en revanche assujetties à CSG en tant que revenus d’activité et, par voie de conséquence, à CRDS.
 
 <!-- p. 112 -->
-<!-- pied-page: 108 -->
 
 B – Indemnités de rupture du contrat de travail
 
@@ -3817,7 +3708,6 @@ Les indemnités de licenciement et de mise à la retraite versées en dehors du 
 Elles sont exclues de l’assiette de la CSG et de la CRDS dans la limite prévue par la convention collective de branche, l’accord professionnel ou interprofessionnel ou, à défaut, par la loi.
 
 <!-- p. 113 -->
-<!-- pied-page: 109 -->
 
 ## D – MESURES A VENIR
 
@@ -3846,7 +3736,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 114 -->
-<!-- pied-page: 110 -->
 
 ## FICHE N° 50. Extension de l’ACCRE à de nouveaux bénéficiaires
 
@@ -3873,7 +3762,6 @@ Compensation
 Mesure non compensée.
 
 <!-- p. 115 -->
-<!-- pied-page: 111 -->
 
 ## FICHE N° 51. Extension de l’exonération « services à la personne » aux CCAS et à certains organismes sociaux et médico-sociaux
 
@@ -3910,7 +3798,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 116 -->
-<!-- pied-page: 112 -->
 
 ## FICHE N° 52 : Régime social des indemnités versées dans le cadre d’un accord de GPEC
 
@@ -3943,7 +3830,6 @@ Compensation
 Mesure compensée.
 
 <!-- p. 117 -->
-<!-- pied-page: 113 -->
 
 ## FICHE N° 53. Suppression de l’exonération de cotisations sociales instituée dans le cadre des pôles de compétitivité
 
@@ -3984,7 +3870,6 @@ Le Gouvernement a décidé en 2006 de simplifier le dispositif d’appui aux pô
 La suppression de ce dispositif participe à la rationalisation du soutien de l'appui public de l'Etat aux pôles de compétitivité : celui-ci sera recentré autour d’un guichet unique aux moyens renforcés conformément aux attentes des acteurs publics et privés.
 
 <!-- p. 118 -->
-<!-- pied-page: 114 -->
 
 ## FICHE N° 54. Dispositions législatives à venir hors PLF et PLFSS
 
@@ -4017,7 +3902,6 @@ C – Enfin, d’autres dispositions ne modifient pas les règles actuelles de l
 et de l’actionnariat salarié, mais incitent à la mise en œuvre de tels dispositifs. Ces dispositions vont entraîner des pertes de recettes pour la sécurité sociale sans que la compensation puisse être demandée.
 
 <!-- p. 119 -->
-<!-- pied-page: 115 -->
 
 1°) Afin de faciliter la mise en œuvre de la participation dans les PME, le projet de loi donne aux accords de branche la possibilité de proposer des régimes de participation, les entreprises restant libres d’appliquer ou non les accords négociés dans les branches.
 
@@ -4050,7 +3934,6 @@ L’abondement de l’employeur sera exonéré de cotisations de sécurité soci
 Il pourra être complété par une aide du comité d’entreprise, bénéficiant elle aussi de l’exonération.
 
 <!-- p. 120 -->
-<!-- pied-page: 116 -->
 
 III – ARBITRES SPORTIFS
 
@@ -4061,7 +3944,6 @@ Si les sommes perçues sont supérieures à la limite mentionnée ci-dessus, ces
 Sont concernés tout les arbitres ou juges sportifs, exerçant une mission arbitrale en toute indépendance et impartialité, dans le respect des règlements édictés par la fédération sportive agréée par le ministère des sports, compétente pour la discipline et auprès de laquelle ils sont licenciés.
 
 <!-- p. 121 -->
-<!-- pied-page: 117 -->
 
 # PARTIE 2 : ENJEUX FINANCIERS 2005, 2006 ET 2007
 
@@ -4086,7 +3968,6 @@ L’allègement dégressif sur les bas salaires créé par la loi du 17 janvier 
 Le coût global des allègements généraux (Cf. tableau 1 partie 3 de la présente annexe) a progressé de plus de 9 % entre 2005 et 2006 et atteint 19 Md€. Le régime général représente environ 95 % de ce montant. La forte progression constatée sur 2004, 2005 et 2006 s’explique notamment par la mise en œuvre progressive de la réduction Fillon et l’effet du processus de convergence du SMIC. Pour 2007, à législation constante, le montant des allègements généraux progresserait de près de
 
 <!-- p. 122 -->
-<!-- pied-page: 118 -->
 
 4 %. Avec la mise en œuvre, au 1er juillet 2007, d’une exonération totale au niveau du SMIC (hors cotisations AT-MP) pour les entreprises de moins de 20 salariés, la progression du coût de la réduction Fillon entre 2006 et 2007 atteindra plus de 5 %.
 
@@ -4113,7 +3994,6 @@ Elles représentent un enjeu financier estimé entre 200 et 300 M€.
 Pour certaines mesures nouvelles non encore votées mais envisagées dans divers supports législatifs (notamment le projet de loi relatif au développement de la participation et de l’actionnariat salarié), il est difficile de faire à ce stade une évaluation des montants financiers à compenser. En conséquence, aucun crédit n’a encore été inscrit dans le projet de loi de finances pour 2007 déposé au Parlement au mois d’octobre.
 
 <!-- p. 123 -->
-<!-- pied-page: 119 -->
 
 #### 2.1.3. L’évolution des exonérations non compensées
 
@@ -4138,7 +4018,6 @@ Pour l’année 2005, l’exécution budgétaire fait apparaître un montant tot
 - une insuffisance des crédits de 600 M€ sur le seul exercice 2005 (essentiellement sur les exonérations outre-mer et les allègements généraux pour lesquels ils subsistent une dette de l’Etat de 280 M€ au titre de 2005)
 
 <!-- p. 124 -->
-<!-- pied-page: 120 -->
 
 #### 2.2.2. Pour l’année 2006
 
@@ -4171,7 +4050,6 @@ Sont concernés par ces nouvelles modalités de financement quatre dispositifs q
 - la réduction en faveur de l'aménagement du temps de travail (ARTT De Robien), mise en place par la loi du 11 juin 1996 (n°96-502), et en voie d'extinction,
 
 <!-- p. 125 -->
-<!-- pied-page: 121 -->
 
 - l'aide incitative à la réduction du temps de travail (RTT Aubry I), instaurée par la loi du
 
@@ -4212,7 +4090,6 @@ En 2007, les crédits budgétaires consacrés à la compensation des mesures d�
 Les allègements généraux continuent d’être financés par une affectation de recettes fiscales. Le rendement 2007 de ces recettes devrait permettre de couvrir le besoin des régimes, y compris la mesure qui entrera en vigueur le 1er juillet 2007 visant à augmenter, pour les entreprises de moins de 20 salariés, le taux d’exonération de cotisations au niveau du SMIC, de 26 % à 28,1 %. En effet, le projet de loi de finances pour 2007 prévoit d’affecter une nouvelle recette fiscale au financement des allègements généraux. Ainsi, la liste des impôts et taxes visées au II de l’article L.131-8 du code de la sécurité sociale sera complétée par une fraction de 3,39 % (320 M€ en 2007) des droits de consommation sur les tabacs mentionnés à l’article 575 du code général des impôts.
 
 <!-- p. 126 -->
-<!-- pied-page: 122 -->
 
 A ce stade, le montant des allègements généraux est estimé à 20,2 Md€, y compris la mesure nouvelle pour les entreprises de moins de 20 salariés. Celui des recettes fiscales est évalué à 20,4 Md€. En cas d’écart positif, le montant correspondant à cet écart sera affecté en 2007 à la CNAMTS, comme le prévoit le projet de loi de financement de la sécurité sociale pour 2007.
 
@@ -4231,7 +4108,6 @@ En revanche, pour les dispositifs d’exonération dont le coût est inférieur 
 Quelles que soient les mesures, pour chaque exercice, la différence entre les acomptes versés au titre d’une année, et les montants dus par l’Etat, doit donner lieu à régularisation définitive l’année suivante. Les paiements correspondants sont effectués sur présentation par les régimes d’états justificatifs, en fonction de la disponibilité de crédits budgétaires.
 
 <!-- p. 127 -->
-<!-- pied-page: 123 -->
 
 Afin d’améliorer la qualité des prévisions, servant notamment à la préparation du projet de loi de finances en matière de crédits consacrés à la compensation des exonérations de cotisations, une disposition de la convention introduite en 2004 a instauré un processus d’échanges d’informations entre les partenaires devant conduire à l’adoption de prévisions partagées.
 
@@ -4268,21 +4144,18 @@ des exonérations ciblées. En effet, si, en 2002, l’Etat a apuré une bonne p
 [^1]: 1 Les régimes peuvent également détenir des créances sur l’Etat au titre des prestations qu’ils gèrent pour le compte de ce dernier. Le document transmis au Parlement, conformément au nouvel article L. 111-10-1 du code de la sécurité sociale, en fait état.
 
 <!-- p. 128 -->
-<!-- pied-page: 124 -->
 
 Dans un contexte de hausse des taux d’intérêt, le poids de la charge financière pour les régimes de sécurité sociale liée à ces dettes de l’Etat est croissant.
 
 Afin de compenser au régime général cette charge financière, le projet de loi de finances pour 2007 prévoit d’affecter une quote-part de droits tabacs (1,69 %, soit 160 M€) aux caisses du régime général afin de couvrir les frais financiers de l’année 2007 liés à la dette de l’Etat sur les exercices précédents.
 
 <!-- p. 129 -->
-<!-- pied-page: 125 -->
 
 # PARTIE 3 : TABLEAUX FINANCIERS
 
-#### Tableau 1 : Coût des exonérations - Synthèse par dispositif
-
-<!-- tableau id=p129-t226 pages=129 unite="En millions d'euros" -->
-Tableau 1 : Coût des exonérations - Synthèse par dispositif
+<!-- tableau id=p129-t226 pages=129 -->
+- **Titre** : Tableau 1 : Coût des exonérations - Synthèse par dispositif
+- **Unité** : En millions d'euros
 
 | En millions d'euros n° de fiche | DISPOSITIFS | 2005 › Coût * | 2006 › Coût * | 2006 › Evolution 2006/2005 | 2007 › Coût * | 2007 › Evolution 2007/2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4327,20 +4200,16 @@ Tableau 1 : Coût des exonérations - Synthèse par dispositif
 |  | TOTAL ALLEGEMENTS CIBLES | 2 825 | 3 173 | 12% | 2 701 | -15% |
 |  | TOTAL MESURES COMPENSEES EXISTANTES AU 31/12/2005 [I] | 20 263 | 22 254 | 9,8% | 22 864 | 2,7% |
 
-* coût associé aux cotisations liquidées dans l'année
-
-Champ : tous régimes, toutes branches
-
-Source : données des régimes pour 2005 et 2006 - Prévision du gouvernement pour 2007
+- **Note** : * coût associé aux cotisations liquidées dans l'année
+- **Champ** : tous régimes, toutes branches
+- **Source** : données des régimes pour 2005 et 2006 - Prévision du gouvernement pour 2007
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- pied-page: 126 -->
 
-#### Tableau 1 : Coût des exonérations - Synthèse par dispositif
-
-<!-- tableau id=p130-t140 pages=130 unite="En millions d'euros" -->
-Tableau 1 : Coût des exonérations - Synthèse par dispositif
+<!-- tableau id=p130-t140 pages=130 -->
+- **Titre** : Tableau 1 : Coût des exonérations - Synthèse par dispositif
+- **Unité** : En millions d'euros
 
 | En millions d'euros n° de fiche | DISPOSITIFS | 2005 › Coût * | 2006 › Coût * | 2006 › Evolution 2006/2005 | 2007 › Coût * | 2007 › Evolution 2007/2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4379,92 +4248,74 @@ Tableau 1 : Coût des exonérations - Synthèse par dispositif
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- pied-page: 127 -->
 
 #### Tableau 2.1 : Coût des exonérations - Branche maladie
 
 <!-- p. 132 -->
-<!-- pied-page: 128 -->
 
 #### Tableau 2.1 : Coût des exonérations - Branche maladie
 
 <!-- p. 133 -->
-<!-- pied-page: 129 -->
 
 #### Tableau 2.2 : Coût des exonérations - Branche AT-MP
 
 <!-- p. 134 -->
-<!-- pied-page: 130 -->
 
 #### Tableau 2.2 : Coût des exonérations - Branche AT-MP
 
 <!-- p. 135 -->
-<!-- pied-page: 131 -->
 
 #### Tableau 2.3 : Coût des exonérations - Branche Famille
 
 <!-- p. 136 -->
-<!-- pied-page: 132 -->
 
 #### Tableau 2.3 : Coût des exonérations - Branche Famille
 
 <!-- p. 137 -->
-<!-- pied-page: 133 -->
 
 #### Tableau 2.4 : Coût des exonérations - Branche Vieillesse
 
 <!-- p. 138 -->
-<!-- pied-page: 134 -->
 
 #### Tableau 2.4 : Coût des exonérations - Branche Vieillesse
 
 <!-- p. 139 -->
-<!-- pied-page: 135 -->
 
 #### Tableau 3 : Coût des exonérations - Ventilation par régime
 
 <!-- p. 140 -->
-<!-- pied-page: 136 -->
 
 #### Tableau 3 : Coût des exonérations - Ventilation par régime
 
 <!-- p. 141 -->
-<!-- pied-page: 137 -->
 
 #### Tableau 3 : Coût des exonérations - Ventilation par régime
 
 <!-- p. 142 -->
-<!-- pied-page: 138 -->
 
 #### Tableau 4.1 : Compensation budgétaire 2005
 
 <!-- p. 143 -->
-<!-- pied-page: 139 -->
 
 #### Tableau 4.1 : Compensation budgétaire 2005
 
 <!-- p. 144 -->
-<!-- pied-page: 140 -->
 
 #### Tableau 4.2 : Compensation budgétaire 2006
 
 <!-- p. 145 -->
-<!-- pied-page: 141 -->
 
 #### Tableau 4.2 : Compensation budgétaire 2006
 
 <!-- p. 146 -->
-<!-- pied-page: 142 -->
 
 #### Tableau 4.3 : Compensation budgétaire 2007
 
 <!-- p. 147 -->
-<!-- pied-page: 143 -->
 
 #### Tableau 4.3 : Compensation budgétaire 2007
 
 <!-- p. 148 -->
-<!-- pied-page: 144 -->
 
 #### Tableau 4.4 : Compensation des allègements généraux 2006
 
@@ -4475,7 +4326,6 @@ Tableau 1 : Coût des exonérations - Synthèse par dispositif
 #### par affectation de recettes fiscales
 
 <!-- p. 149 -->
-<!-- pied-page: 145 -->
 
 #### Tableau 5 : Créances des régimes sur l’Etat au titre des
 

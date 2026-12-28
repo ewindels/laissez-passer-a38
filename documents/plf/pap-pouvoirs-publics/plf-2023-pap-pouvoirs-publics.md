@@ -240,10 +240,8 @@ Les crédits nécessaires, dont le détail vous est présenté infra, ont été 
 
 Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de loi de finances initiale pour 2023 s’établit à 110,460 M€. Il est en augmentation de 4,9 % par rapport au montant sollicité en 2022, augmentation maîtrisée néanmoins au regard des aléas exogènes évoqués supra.
 
-### Présentation du budget 2023
-
 <!-- tableau id=p011-t318 pages=11 -->
-Présentation du budget 2023
+- **Titre** : Présentation du budget 2023
 
 | DÉPENSES | BUDGET 2022 › AE | BUDGET 2022 › CP | BUDGET 2023 › AE | BUDGET 2023 › CP | Part dans le budget › AE | Part dans le budget › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -288,7 +286,7 @@ Présentation du budget 2023
 ### LES DÉPENSES
 
 <!-- tableau id=p012-t168 pages=12 -->
-Les dépenses sont ventilées en quatre grandes catégories :
+- **Titre** : Les dépenses sont ventilées en quatre grandes catégories :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -369,7 +367,7 @@ Afin de maintenir les capacités opérationnelles des systèmes d’information 
 - La gestion immobilière (1,780 M€ en AE)
 
 <!-- tableau id=p014-t399 pages=14 -->
-Dans le domaine de la gestion immobilière, un important projet de Géothermie sera lancé début 2023 afin de répondre aux enjeux de décarbonation poursuivis par la présidence.
+- **Titre** : Dans le domaine de la gestion immobilière, un important projet de Géothermie sera lancé début 2023 afin de répondre aux enjeux de décarbonation poursuivis par la présidence.
 
 | Description succincte des projets ciblés | Montant des AE |
 | --- | --- |
@@ -493,10 +491,8 @@ Le budget initial pour 2022 est en hausse de 8,2 % par rapport au budget initia
 
 Les dépenses de fonctionnement augmentent de 6,5 % par rapport au budget initial pour 2021 (567,5 M€ contre 532,8 M€), essentiellement en raison des surcoûts en fonctionnement liés au renouvellement de l’Assemblée nationale en 2022, détaillés dans le tableau ci-après. L’hypothèse d’un taux de renouvellement de 50 % sur laquelle a été fondée la construction du projet de budget 2022, est en ligne avec le taux observé à la suite des élections législatives (51 %).
 
-### Tableau n° 1 : Estimation des surcoûts en fonctionnement liés au renouvellement de l’Assemblée nationale en 2022 (avec l’hypothèse d’un renouvellement des députés de 50 %)
-
 <!-- tableau id=p019-t557 pages=19-20 -->
-Tableau n° 1 : Estimation des surcoûts en fonctionnement liés au renouvellement de l’Assemblée nationale en 2022 (avec l’hypothèse d’un renouvellement des députés de 50 %)
+- **Titre** : Tableau n° 1 : Estimation des surcoûts en fonctionnement liés au renouvellement de l’Assemblée nationale en 2022 (avec l’hypothèse d’un renouvellement des députés de 50 %)
 
 | Objet | Montant (en €) |
 | --- | --- |
@@ -554,10 +550,8 @@ Au-delà, sur longue période, les dépenses de fonctionnement comme d’investi
 
 Le tableau ci-après donne les principaux postes du budget et leur évolution depuis 2021.
 
-### Tableau n° 2 : Budget 2023 de l’Assemblée nationale (synthèse)
-
 <!-- tableau id=p021-t182 pages=21 -->
-Tableau n° 2 : Budget 2023 de l’Assemblée nationale (synthèse)
+- **Titre** : Tableau n° 2 : Budget 2023 de l’Assemblée nationale (synthèse)
 
 |  |  | Budget 2021 | Réalisé 2021 | Taux exécution | Budget 2022 | Budget 2023 | Var. budget 2022/2023 › Δ absolu | Var. budget 2022/2023 › Δ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -586,9 +580,9 @@ Tableau n° 2 : Budget 2023 de l’Assemblée nationale (synthèse)
 | › D - RECETTES BUDGÉTAIRES PROPRES |  | 1 835 500 | 2 662 329 | 145,1 % | 4 949 000 | 1 918 500 | -3 030 500 | -61,2 % |
 | › E - DOTATION DE L’ÉTAT |  | 517 890 000 | 517 890 000 |  | 552 490 000 | 571 005 584 | 18 515 584 | 3,4 % |
 | › F - SOLDE BUDGÉTAIRE (D+E-C) |  | -42 897 616 | -37 291 634 |  | -51 289 138 | -26 705 000 | 24 584 138 | -47,9 % |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 Les dépenses de fonctionnement seraient très supérieures à celles de l’exécution de 2021 (+7,3 %), de même que les dépenses d’investissement (+11,6 %).
 
@@ -706,10 +700,8 @@ Compte tenu de la baisse de l’effectif des fonctionnaires (– 22) et de la h
 
 Le coût total des agents contractuels de la présidence est évalué à 1,5 M€ contre 2,8 M€ en 2022. La diminution de 1,3 M€ de cette enveloppe, qui couvre les salaires (rémunérations brutes et cotisations employeur) des membres du cabinet de la présidence[18], s’explique à la fois par la non reconduction en 2023 des crédits prévus en 2022 pour le licenciement des collaborateurs en conséquence du changement de législature (-0,3 M€), et par le changement de périmètre budgétaire évoqué (– 1 M€).
 
-### Personnel employé à l’Assemblée nationale
-
 <!-- tableau id=p025-t656 pages=25 -->
-Personnel employé à l’Assemblée nationale
+- **Titre** : Personnel employé à l’Assemblée nationale
 
 | En effectif physique au 31/12 | 2018 | 2019 | 2020 | 2021 | 2022 (est.) | 2023 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -717,9 +709,9 @@ Personnel employé à l’Assemblée nationale
 | Agents contractuels (présidence et services) | 183 | 239 | 268 | 354 | 379 | 419 |
 | Fonctionnaires | 1 057 | 1 012 | 958 | 922 | 880 | 858 |
 | Total | 3 362 | 3 320 | 3 323 | 3 398 | 3 359 | 3 377 |
-<!-- /tableau -->
 
-Source : Assemblée nationale *Note de lecture : un très grand nombre (40 %) de collaborateurs travaillent à temps partiel dont 24 % à 50 % ou moins de 50 % et certains travaillent pour 2 députés. Par conséquent, l’agrégation des effectifs physiques des personnels et des collaborateurs doit être interprétée avec prudence
+- **Source** : Assemblée nationale *Note de lecture : un très grand nombre (40 %) de collaborateurs travaillent à temps partiel dont 24 % à 50 % ou moins de 50 % et certains travaillent pour 2 députés. Par conséquent, l’agrégation des effectifs physiques des personnels et des collaborateurs doit être interprétée avec prudence
+<!-- /tableau -->
 
 [^14]: [14] L’OPECST ne dispose pas d’une autonomie budgétaire. Les personnels travaillant pour l’Office font partie des effectifs de leurs assemblées respectives dont le coût est donc inclus dans les charges de personnel de chacune des assemblées. Son budget finance des études, des déplacements, des auditions publiques et la participation à des colloques. Il est géré par l’assemblée qui assure, alternativement tous les trois ans, la présidence, l’autre assemblée lui remboursant en fin d’exercice la moitié des sommes dépensées. Depuis l’automne 2020, la présidence est assurée par l’Assemblée nationale. Elle règle donc les dépenses de l’Office, la moitié des crédits consommés en 2022 devant être remboursée par le Sénat à l’Assemblée nationale au début de l’année 2023. Le Sénat assurera la présidence de l’Office à compter de septembre 2023.
 
@@ -824,10 +816,8 @@ Par ailleurs, parmi les opérations à mener en 2023, les principales opération
 
 Les crédits d’immobilier pour des opérations « non identifiées » (travaux urgents, travaux complémentaires non prévus à des travaux en cours, travaux dont la réalisation sans délai serait demandée par les autorités politiques) s’établissent à 0,7 M€ contre 0,9 M€ en 2022.
 
-### Tableau n° 3 : Programmation pluriannuelle des travaux immobiliers actualisée
-
 <!-- tableau id=p028-t561 pages=28 -->
-Tableau n° 3 : Programmation pluriannuelle des travaux immobiliers actualisée
+- **Titre** : Tableau n° 3 : Programmation pluriannuelle des travaux immobiliers actualisée
 
 | (Arrondis en M€) | 2021 › PPTI Juin 2020 | 2021 › PPTI Janv.2021 | 2021 › Réalisé 2021 | 2022 › PPTI Janv. 2021 | 2022 › PPTI Mars 2022 | 2022 › Estimation 2022 | 2023 › PPTI* Mars 2022 | 2023 › Budget 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -835,9 +825,9 @@ Tableau n° 3 : Programmation pluriannuelle des travaux immobiliers actualisé
 | Investissements hors opérations identifiées | - | - | 6,2 | 0,9 | 0,9 | 2,1 |  | 0,7 |
 | « Réserve programmatique » à affecter | 1 | 1 |  | 1,6 | 1,6 | 1,4 |  | 1,6 |
 | Total | 21,8 | 21,7 | 19,4 | 28,2 | 32,5 | 34,7 | 17 | 22,6 |
-<!-- /tableau -->
 
-Source : Assemblée nationale. PPTI : Programmation pluriannuelle des travaux immobiliers. * La PPTI soumise au collège des Questeurs en mars 2022 identifie les opérations prévues dans le schéma directeur pour le budget 2023
+- **Source** : Assemblée nationale. PPTI : Programmation pluriannuelle des travaux immobiliers. * La PPTI soumise au collège des Questeurs en mars 2022 identifie les opérations prévues dans le schéma directeur pour le budget 2023
+<!-- /tableau -->
 
 Les investissements relatifs aux systèmes d’information passent de 12,44 M€ dans le budget pour 2022 à 5,42 M€ en 2023, soit une baisse de 56,5 %.
 
@@ -881,10 +871,8 @@ Par ailleurs, il convient de rappeler que la définition du solde budgétaire ut
 <!-- p. 30 -->
 <!-- entete-page: 30 Pouvoirs publics Mission Assemblée nationale PLF 2023 -->
 
-### Tableau n° 4 : Passage des données budgétaires au résultat comptable (2018-2021)
-
 <!-- tableau id=p030-t154 pages=30 -->
-Tableau n° 4 : Passage des données budgétaires au résultat comptable (2018-2021)
+- **Titre** : Tableau n° 4 : Passage des données budgétaires au résultat comptable (2018-2021)
 
 | Arrondis en M€ | Comptes 2018 | Comptes 2019 | Comptes 2020 | Comptes 2021 |
 | --- | --- | --- | --- | --- |
@@ -899,23 +887,21 @@ Tableau n° 4 : Passage des données budgétaires au résultat comptable (2018
 | Produits extrabudgétaires (E) | 19,9 | 19,8 | 19,9 | 43,4 |
 | Charges extrabudgétaires (F) | 30,3 | 30 | 32,7 | 45,6 |
 | Résultat comptable (C+D+E-F) | -8,1 | -10,1 | -14,6 | -13,8 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 Enfin, il est aussi rappelé que la valeur nette des disponibilités de l’Assemblée nationale au sens comptable, au 31 décembre 2021, était de 3,6 M€ (contre 5,5 M€ au 31 décembre 2020)[28]. En outre, l’Assemblée dispose de titres placés dans un fonds commun de placement, inscrit au bilan pour sa valeur historique (104,6  M€), mais dont la valeur liquidative était de 277,6 M€ au 31 décembre 2021 (contre 285,9 M€ au 31 décembre 2020). Même si l’évolution de ces actifs au 31 décembre 2022 - actifs inégalement mobilisables - est difficile à prévoir[29], ils permettront de couvrir les besoins de trésorerie constatés en fin d’année.
 
-### Tableau n° 5 : Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
-
 <!-- tableau id=p030-t454 pages=30 -->
-Tableau n° 5 : Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
+- **Titre** : Tableau n° 5 : Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 (30 juin) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres immobilisés | 310,8 | 319,5 | 262,3 | 270,3 | 261,1 | 283,2 | 285,9 | 277,6 | 252,8 |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 ### CONCLUSION
 
@@ -984,19 +970,17 @@ Les principaux chantiers de 2021 ont porté, notamment, sur la restructuration d
 <!-- p. 33 -->
 <!-- entete-page: PLF 2023 Sénat Pouvoirs publics Mission 33 -->
 
-### Évolution des dépenses constatées du Sénat (ensemble des trois actions)
-
 <!-- tableau id=p033-t154 pages=33 -->
-Évolution des dépenses constatées du Sénat (ensemble des trois actions)
+- **Titre** : Évolution des dépenses constatées du Sénat (ensemble des trois actions)
 
 | (en M€) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 4,2 | 5,7 | 11,2 | 17,0 | 7,9 | 24,4 | 19,6 | 18,4 | 14,4 | 14,1 |
 | Fonctionnement | 326,4 | 321,7 | 320,8 | 316,4 | 317,0 | 320,7 | 308,2 | 315,2 | 318,2 | 314,1 |
 | Total des dépenses | 330,6 | 327,4 | 332,1 | 333,4 | 324,9 | 345,1 | 327,8 | 333,6 | 332,7 | 328,2 |
-<!-- /tableau -->
 
-Source : Sénat, présentation Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, présentation Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 L’écart entre le budget hors reports d’opérations pluriannuelles et l’exécution est de 6,25 % en 2021 (21,88 M€ de sous-exécution par rapport au budget réparti). Cette moindre consommation des crédits budgétés, moins marquée qu’en 2020, année du déclenchement de la crise sanitaire (-7,52 %), est proche de celle constatée en 2019 (-5,7 %), 2018 (-6,6 %) et 2017 (-5,1 %). La sous-exécution observée depuis 2017 tient notamment aux décalages d’exécution du programme complexe de travaux d’investissement.
 
@@ -1159,10 +1143,8 @@ Les principales dépenses sont la dotation versée à l’association pour la ge
 <!-- p. 40 -->
 <!-- entete-page: 40 Pouvoirs publics Mission Sénat PLF 2023 -->
 
-### Contribution à l’évolution des aides à l’exercice du mandat parlementaire
-
 <!-- tableau id=p040-t132 pages=40 -->
-Contribution à l’évolution des aides à l’exercice du mandat parlementaire
+- **Titre** : Contribution à l’évolution des aides à l’exercice du mandat parlementaire
 
 |  | Projet de budget 2023 en € | Augmentation par rapport au budget réparti 2022 en € | Contribution à l’évolution entre le budget réparti 2022 et le projet de budget 2023 en points |
 | --- | --- | --- | --- |
@@ -1173,25 +1155,23 @@ Contribution à l’évolution des aides à l’exercice du mandat parlementaire
 | 658320 - Frais informatiques des Sénateurs | 2 458 000 | 2 095 000 | 2,02 |
 | 658330 - Frais de représentation des Sénateurs | 315 900 | 8 100 | 0,01 |
 | Total général | 113 365 900 | 9 811 420 | 9,47 |
-<!-- /tableau -->
 
-Source : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 - L’AGAS
 
 Le nombre moyen de collaborateurs rémunérés par l’AGAS est estimé à 900 en 2022 et 863 en 2023.
 
-### Collaborateurs des Sénateurs (moyenne annuelle, en personnel physique)
-
 <!-- tableau id=p040-t347 pages=40 -->
-Collaborateurs des Sénateurs (moyenne annuelle, en personnel physique)
+- **Titre** : Collaborateurs des Sénateurs (moyenne annuelle, en personnel physique)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre | 882 | 875 | 897 | 888 | 863 |
-<!-- /tableau -->
 
-Source : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 L’augmentation des crédits, de 9,47 %, portant la subvention à 71 M€, provient essentiellement du cycle électoral, 2023 étant une année de renouvellement. En effet, les dépenses tendent à atteindre leur plus bas niveau l’année suivant le renouvellement (2021 pour celui de septembre 2020), puis à augmenter les deux années suivantes, pour atteindre leur maximum l’année du renouvellement. Ainsi, avant même la prise en compte de l’augmentation du point d’indice, les dépenses augmenteraient de 5,8 %. Le reste de l’augmentation proviendrait de l’augmentation du point d’indice de la fonction publique, sur lequel la rémunération des collaborateurs est indexée.
 
@@ -1471,10 +1451,8 @@ Le budget d’investissement, stable par rapport à 2022, s’établit à 530 0
 
 Le tableau suivant récapitule les crédits demandés pour 2023 par l’Assemblée nationale et le Sénat, soit des dotations de l’État en augmentation par rapport à celles de l’exercice 2022 pour l’Assemblée nationale, le Sénat et «  La Chaîne parlementaire » de respectivement 18,52 M€, 7,71 M€ et 0,21 M€.
 
-### Tableau n° 19 : Les crédits demandés pour 2023 par l’Assemblée nationale et le Sénat
-
 <!-- tableau id=p050-t202 pages=50 -->
-Tableau n° 19 : Les crédits demandés pour 2023 par l’Assemblée nationale et le Sénat
+- **Titre** : Tableau n° 19 : Les crédits demandés pour 2023 par l’Assemblée nationale et le Sénat
 
 | (en €) | Dotation 2019 | Dotation 2020 | Dotation 2021 | Dotation 2022 | Dotation 2023 | Variation 2022/2023 › en valeur absolue | Variation 2022/2023 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1488,9 +1466,9 @@ Tableau n° 19 : Les crédits demandés pour 2023 par l’Assemblée nationale
 | Dotation « La Chaîne parlementaire » | 34 289 162 | 34 289 162 | 34 289 162 | 34 289 162 | 34 495 822 | \+206 660 | \+0,6 |
 | › Action « LCP-AN » | 16 641 162 | 16 641 162 | 16 641 162 | 16 641 162 | 16 847 822 | \+206 660 | \+1,2 |
 | › Action « Public Sénat » | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 | 0 | 0,0 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat * Dotation versée au 1 er juillet 2022, à la suite du renouvellement de l’Assemblée nationale.
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat * Dotation versée au 1 er juillet 2022, à la suite du renouvellement de l’Assemblée nationale.
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2023 Conseil constitutionnel Pouvoirs publics Mission 51 -->
@@ -1523,10 +1501,8 @@ Au bénéfice notamment d’économies espérées dans le cadre d’un plan d’
 
 Les dépenses d’investissement correspondent en particulier à des investissements au titre de la transformation numérique.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2023 ENTRE LES 4 ACTIONS
-
 <!-- tableau id=p051-t553 pages=51 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2023 ENTRE LES 4 ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2023 ENTRE LES 4 ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1545,7 +1521,7 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2023 ENTRE LES 4 ACTIONS
 Les prévisions budgétaires pour l’année 2023 sont identiques aux sommes allouées pour l’exercice 2022.
 
 <!-- tableau id=p052-t233 pages=52 -->
-La somme demandée est la même que celle sollicitée en 2022 soit 984 000 €.
+- **Titre** : La somme demandée est la même que celle sollicitée en 2022 soit 984 000 €.
 
 | Dotation demandée (en €) | PLF 2022 | PLF 2023 |
 | --- | --- | --- |

@@ -232,7 +232,7 @@ OBJECTIF DPT-2037 : Relever les défis de la mondialisation et du développement
 ## INDICATEUR P150-591-599
 
 <!-- tableau id=p014-t407 pages=14 -->
-Production scientifique des opérateurs du programme (du point de vue du citoyen)
+- **Titre** : Production scientifique des opérateurs du programme (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -304,7 +304,7 @@ Les modifications induites par le nouveau programme cadre pour la recherche et l
 ## INDICATEUR P230-11408-347
 
 <!-- tableau id=p016-t425 pages=16 -->
-Proportion d'actes de violence grave signalés (du point de vue du citoyen)
+- **Titre** : Proportion d'actes de violence grave signalés (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -351,7 +351,7 @@ Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la
 ## INDICATEUR P230-349-348
 
 <!-- tableau id=p017-t637 pages=17 -->
-Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +393,7 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 ## INDICATEUR P231-619-10349
 
 <!-- tableau id=p018-t536 pages=18 -->
-Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université (du point de vue du citoyen)
+- **Titre** : Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -440,7 +440,7 @@ Les SSU ont donc été des acteurs majeurs de la gestion de la crise sanitaire a
 ## INDICATEUR P230-349-12646
 
 <!-- tableau id=p019-t532 pages=19 -->
-Qualité de vie perçue des élèves de troisième (du point de vue du citoyen)
+- **Titre** : Qualité de vie perçue des élèves de troisième (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,7 +505,7 @@ La priorité ministérielle de la lutte contre le harcèlement et le renforcemen
 ## INDICATEUR P219-781-16002
 
 <!-- tableau id=p021-t522 pages=21 -->
-Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs (du point de vue du contribuable)
+- **Titre** : Répartition des prélèvements recueillis dans le cadre du programme annuel de contrôles de l'AFLD par type de sportifs (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,7 +535,7 @@ Les cibles pour 2021 et 2022 sont assises sur l’hypothèse d’un maintien de 
 ## INDICATEUR P107-498-498
 
 <!-- tableau id=p022-t314 pages=22 -->
-Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle (du point de vue du citoyen)
+- **Titre** : Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -584,7 +584,7 @@ Il est à noter que la compétence de la formation professionnelle a été trans
 ## INDICATEUR P204-727-14095
 
 <!-- tableau id=p023-t482 pages=23 -->
-Prévalence du tabagisme quotidien en population de 18 ans à 75 ans (du point de vue du citoyen)
+- **Titre** : Prévalence du tabagisme quotidien en population de 18 ans à 75 ans (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -642,7 +642,7 @@ Dans la continuité du PNLT actuel, se finissant en 2022, un travail de réflexi
 ## INDICATEUR P166-483-483
 
 <!-- tableau id=p025-t425 pages=25 -->
-Alternatives aux poursuites (TJ) (du point de vue du citoyen)
+- **Titre** : Alternatives aux poursuites (TJ) (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,7 +703,7 @@ Les cibles 2023 affichées prennent donc en compte cette action spécifique et l
 ## INDICATEUR P152-2215-2215
 
 <!-- tableau id=p026-t720 pages=26 -->
-Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
+- **Titre** : Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -734,7 +734,7 @@ Afin de maintenir un taux d'efficacité satisfaisant, la gendarmerie nationale 
 ## INDICATEUR P207-831-832
 
 <!-- tableau id=p027-t455 pages=27 -->
-Nombre annuel des tués (France métropolitaine et départements d'outre-mer) (du point de vue du citoyen)
+- **Titre** : Nombre annuel des tués (France métropolitaine et départements d'outre-mer) (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -777,7 +777,7 @@ Les restrictions de déplacements liées à la pandémie de Covid-19 en 2020 et 
 ## INDICATEUR P176-2197-2196
 
 <!-- tableau id=p028-t461 pages=28 -->
-Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
+- **Titre** : Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -806,7 +806,7 @@ La pandémie a eu des conséquences en matière de dépistage de l’alcoolémie
 ## INDICATEUR P176-2197-2197
 
 <!-- tableau id=p029-t175 pages=29 -->
-Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
+- **Titre** : Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -830,7 +830,7 @@ Afin d'améliorer cet indice, la police nationale mène ou soutient des actions 
 ## INDICATEUR P152-2215-2216
 
 <!-- tableau id=p029-t608 pages=29 -->
-Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
+- **Titre** : Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,7 +869,7 @@ Afin de maintenir un taux d'efficacité satisfaisant, la gendarmerie nationale 
 ## INDICATEUR P152-2218-13386
 
 <!-- tableau id=p030-t364 pages=30 -->
-Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
+- **Titre** : Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -940,7 +940,7 @@ Afin de renforcer la lutte contre l’immigration irrégulière, la gendarmerie 
 ## INDICATEUR P176-2191-14050
 
 <!-- tableau id=p031-t532 pages=31 -->
-Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
+- **Titre** : Lutte contre les filières, l'économie souterraine et les profits illicites (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1008,7 +1008,7 @@ Enfin, pour accroître la valeur des avoirs criminels saisis et pour lutter plus
 ## INDICATEUR P209-12574-14951
 
 <!-- tableau id=p033-t425 pages=33 -->
-Part des versements du FED sur les priorités stratégiques françaises (du point de vue du citoyen)
+- **Titre** : Part des versements du FED sur les priorités stratégiques françaises (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,10 +1130,8 @@ P172 Recherches scientifiques et technologiques pluridisciplinaires
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
-
 <!-- tableau id=p038-t269 pages=38 -->
-P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
+- **Titre** : P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1186,10 +1184,8 @@ L’action diplomatique française en matière de lutte contre la drogue et les 
 
 La mise en œuvre des crédits sur le programme 105 concourant à la politique en faveur de la lutte contre les drogues et les conduites addictives relève exclusivement des services précités (ASD/TCO, NUOI/P, DCSD, représentations permanentes de la France à Genève, New-York et Vienne).
 
-## P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
-
 <!-- tableau id=p040-t485 pages=40 -->
-P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
+- **Titre** : P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1291,10 +1287,8 @@ Depuis sa création en 2011, L’Initiative a financé des actions en relation a
 
 Au global, le niveau de l’engagement de L’Initiative s’élève à 24,7 millions d’euros sur 10 ans.
 
-## P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p045-t472 pages=45 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1376,10 +1370,8 @@ Pour faciliter la mise en œuvre de ces politiques locales, sont mis à disposit
 
 A l’instar de 2021, les crédits LFI de la MILDECA ainsi que les 10% qui lui reviennent sur le FDC Drogues seront consacrés par la MILDECA à la mise en œuvre des actions de prévention, de recherche, de santé et de coopération internationale, en application des orientations stratégiques du plan national de mobilisation contre les addictions 2018-2022.
 
-## P178 PRÉPARATION ET EMPLOI DES FORCES
-
 <!-- tableau id=p048-t312 pages=48 -->
-P178 PRÉPARATION ET EMPLOI DES FORCES
+- **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,10 +1497,8 @@ Par ailleurs, les psychiatres des hôpitaux d’instruction des armées assurent
 
 Ces actions de formation sur le dépistage se poursuivent en 2021 en privilégiant autant que possible l’enseignement à distance.
 
-## Évaluation des crédits consacrés à la politique transversale
-
 <!-- tableau id=p051-t362 pages=51 -->
-Évaluation des crédits consacrés à la politique transversale
+- **Titre** : Évaluation des crédits consacrés à la politique transversale
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2020 › Crédits de paiement | LFI 2021 › Crédits de paiement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1547,10 +1537,8 @@ Le service de santé a fourni 92 125 tests pour 146 810 € TTC en 2020.
 
 Pour 2021 et 2022 les montants correspondant sont estimés à 170 000 €.
 
-## P147 POLITIQUE DE LA VILLE
-
 <!-- tableau id=p052-t267 pages=52 -->
-P147 POLITIQUE DE LA VILLE
+- **Titre** : P147 POLITIQUE DE LA VILLE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1627,10 +1615,8 @@ SERVICES ET OPÉRATEURS PARTICIPANT AUX ACTIONS
 
 Au niveau local, le pilotage relève des préfets qui s’appuient, en fonction des territoires concernés, sur les préfets délégués pour l’égalité des chances ou les sous-préfets chargés de la politique de la ville, sur les services de l’État concernés et sur les délégués du préfet.
 
-## P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
 <!-- tableau id=p054-t501 pages=54 -->
-P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
+- **Titre** : P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1656,10 +1642,8 @@ Le programme « Good Behavior Game » permet notamment, grâce au renforcement d
 
 Ce programme s’inscrit dans la continuité d’interventions effectuées sur quatre années (CM1, CM2, 6 e et 5e). Il s’appuie sur le développement des compétences psychosociales et utilise une approche pédagogique participative ainsi qu’une méthode expérientielle, nécessitant la formation des enseignants. Cette approche a pour objectif de fournir à la personne des outils permettant d’aider à « lire » son propre vécu, dans son environnement, et d’être ainsi son propre expert. Les ateliers en groupe sont précisément conçus pour apporter une expérience éducative de nature à mieux éclairer chacun. Les outils d’animation (le jeu) utilisés répondent à quatre exigences : être attractifs, susciter la réflexion, être collaboratifs (s’entraider pour réussir) et apporter du plaisir (faire l’expérience du plaisir par le jeu). Le projet doit être inscrit au plan académique de formation (PAF) et être décliné dans des formations d'initiative locale (dans les établissements scolaires) sous l'égide du comité d'éducation à la santé et à la citoyenneté (CESC) interdegrés. Les parents d'élèves sont invités à participer aux formations et aux animations. Des partenaires, comme par exemple les agences régionales de santé (ARS) ou la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA), sont sollicités afin de prévoir, notamment, le financement des formations nécessaires à ce projet ainsi que son suivi sur les quatre années. Un comité local de pilotage, animé par les acteurs locaux de l’Éducation nationale et les responsables des associations des acteurs de prévention, est mis en place sur chaque site.
 
-## P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p055-t581 pages=55 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1692,10 +1676,8 @@ Enfin, le programme Unplugged déployé à titre expérimental depuis juin 2018 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 57 -->
 
-## P230 VIE DE L'ÉLÈVE
-
 <!-- tableau id=p057-t257 pages=57 -->
-P230 VIE DE L'ÉLÈVE
+- **Titre** : P230 VIE DE L'ÉLÈVE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1733,10 +1715,8 @@ L’action relative à la santé des élèves porte particulièrement sur les po
 
 - l’observation et la surveillance épidémiologiques : par exemple, la participation des personnels de santé aux enquêtes menées dans le cadre de la convention constitutive du groupement d’intérêt public (GIP) de l’Observatoire français des drogues et des toxicomanies » (OFDT).
 
-## P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
-
 <!-- tableau id=p058-t621 pages=58 -->
-P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
+- **Titre** : P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,10 +1763,8 @@ La mise en œuvre de la prévention des conduites addictives est facilité :
 <!-- p. 60 -->
 <!-- entete-page: 60 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- tableau id=p060-t152 pages=60 -->
-P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
+- **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1798,7 +1776,7 @@ P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
 ## Appliquer la loi et lutter contre le trafic
 
 <!-- tableau id=p060-t351 pages=60 -->
-INDICATEUR 1.1 : Lutte contre la fraude douanière et la criminalité organisée (du point de vue du citoyen)
+- **Titre** : INDICATEUR 1.1 : Lutte contre la fraude douanière et la criminalité organisée (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision actualisée | 2021 Cible | 2022 Cible | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1855,10 +1833,8 @@ Cet indicateur d’impact a été introduit en 2018 pour la douane judiciaire un
 
 ## PRESENTATION DES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
-## Facilitation et sécurisation des échanges (302)
-
 <!-- tableau id=p061-t566 pages=61 -->
-Facilitation et sécurisation des échanges (302)
+- **Titre** : Facilitation et sécurisation des échanges (302)
 
 | action | + | Exécution 2020 | Exécution 2020 | LFI 2021 | LFI 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,10 +1912,8 @@ La création en 2019 de la Direction nationale garde-côtes des douanes, service
 <!-- p. 65 -->
 <!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 65 -->
 
-## P166 JUSTICE JUDICIAIRE
-
 <!-- tableau id=p065-t172 pages=65 -->
-P166 JUSTICE JUDICIAIRE
+- **Titre** : P166 JUSTICE JUDICIAIRE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1951,7 +1925,7 @@ INDICATEUR P166
 Taux d’alternatives aux poursuites (TGI) [Programme 166]
 
 <!-- tableau id=p065-t316 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision |
 | --- | --- | --- | --- | --- | --- |
@@ -2012,7 +1986,7 @@ Concernant les mineurs, la baisse des affaires poursuivables est de -7 % (-10 5
 Pour la trajectoire 2018-2020, la cible fixée pour 2020 reste cohérente, dans la mesure où les alternatives aux poursuites restent une priorité dans les affaires concernant des mineurs. Toutefois, on constate que les poursuites de mineurs devant le juge des enfants ou le tribunal des enfants (49 000 en 2017, 48 000 en 2016, et 47000 en 2015), ainsi que celles devant un juge d’instruction (1 816 en 2017, pour 1 724 en 2015 et 1 664 en 2015), sont en constante augmentation, signe d’une évolution vers des actes plus graves commis par les mineurs, ce qui impacte à la baisse les possibilités de diriger ces mineurs vers des mesures alternatives et qui rend dès lors plus difficile l’atteinte de la cible 2020, sans que cette dernière apparaisse encore inatteignable.
 
 <!-- tableau id=p066-t578 pages=66 -->
-JUSTICE JUDICIAIRE (166)
+- **Titre** : JUSTICE JUDICIAIRE (166)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2084,11 +2058,10 @@ S’ajoutent à ces condamnations plus de 5 500 personnes pour lesquelles une co
 | % OP | 71% | 69% | 67% | 69% | 69% | 78% |
 | % CRPC | 9% | 9% | 10% | 10% | 11% | 7% |
 | Personnes dans les affaires classées après composition pénale | 8 513 | 8 855 | 8 662 | 8 568 | 7 773 | 5 557 |
+
+- **Source** : Ministère de la justice/SDSE, Tables SID-CASSIOPEE, traitement DACG/PEPP
+- **Champ** : tribunaux correctionnels, tribunaux pour enfants et juges des enfants.
 <!-- /tableau -->
-
-Source : Ministère de la justice/SDSE, Tables SID-CASSIOPEE, traitement DACG/PEPP
-
-Champ : tribunaux correctionnels, tribunaux pour enfants et juges des enfants.
 
 ## La lutte contre les trafics de stupéfiants.
 
@@ -2152,7 +2125,7 @@ Le tableau ci-dessous recense le nombre de personnes condamnées pour trafic de 
 En 2020, moins de 30 000 personnes ont été condamnées pour trafic de stupéfiants. Cela représente une diminution de 20 % par rapport à l’année précédente (36 000 condamnations), qui s’explique par les périodes de confinement mises en œuvre dans le cadre de la lutte contre la Covid-19.
 
 <!-- tableau id=p072-t499 pages=72 -->
-Condamnations pour trafic de stupéfiant, selon l’infraction principale
+- **Titre** : Condamnations pour trafic de stupéfiant, selon l’infraction principale
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2163,19 +2136,16 @@ Condamnations pour trafic de stupéfiant, selon l’infraction principale
 | Autres-Trafic | 2 134 | 2 200 | 2 374 | 2 760 | 2 767 | 2 168 |
 | Ensemble | 36 501 | 37 907 | 38 020 | 35 560 | 36 281 | 29 022 |
 | Evolution N/N-1 |  | 4% | 0% | -6% | 2% | -20% |
+
+- **Source** : Ministère de la justice/SDSE, Tables SID-CASSIOPEE, traitement DACG/PEPP
+- **Champ** : tribunaux correctionnels, tribunaux pour enfants et juges des enfants.
 <!-- /tableau -->
-
-Source : Ministère de la justice/SDSE, Tables SID-CASSIOPEE, traitement DACG/PEPP
-
-Champ : tribunaux correctionnels, tribunaux pour enfants et juges des enfants.
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2022 Politique de lutte contre les drogues et les conduites addictives PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 73 -->
 
-## P107 ADMINISTRATION PÉNITENTIAIRE
-
 <!-- tableau id=p073-t172 pages=73 -->
-P107 ADMINISTRATION PÉNITENTIAIRE
+- **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2299,10 +2269,8 @@ Par ailleurs, les dépenses de fonctionnement et de personnel liées aux actions
 
 De ce fait, l’évaluation financière de la participation du programme 107 à la politique de lutte contre les drogues et toxicomanies couvre les dépenses immobilières réalisées pour le financement de filets anti-projection et de bases cynotechniques au sein des établissements pénitentiaires.
 
-## P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p076-t318 pages=76 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2423,10 +2391,8 @@ Enfin, dans le cadre d’une action de prévention du suicide des jeunes sous pr
 <!-- p. 80 -->
 <!-- entete-page: 80 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p080-t152 pages=80 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2701,10 +2667,8 @@ Ainsi, un programme d’action de sensibilisation des jeunes sur les risques li�
 
 Dans le cadre du COVID, des partenariats avec le CROUS et les ARS, et des dispositifs ont été mis en place pour soutenir les étudiants isolés ou placés en quatorzaine dans leur vie quotidienne. En outre, des téléconsultations, le télé soin, des permanences téléphoniques et des lignes d’écoute dédiées pour les difficultés d’ordre psychologique. Des aides d’urgence ont été assurées, notamment en cas de perte de stage gratifié, des aides ponctuelles ont été déployées ainsi que des dispositifs visant à la mise à disposition de cours en ligne d’accompagnement sanitaire et de prévention (cours de sophrologie, séance d’apprentissage à la gestion du stress, du sommeil.).
 
-## P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
-
 <!-- tableau id=p088-t403 pages=88 -->
-P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
+- **Titre** : P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,10 +2698,8 @@ En outre, une des écoles de l’enseignement supérieur assurant le cursus de f
 
 La contribution budgétaire à la politique de lutte contre les drogues et les conduites addictives s’élève à 250 000 €.
 
-## P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- tableau id=p089-t612 pages=89 -->
-P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
+- **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3121,10 +3083,8 @@ Dans cette perspective, l’ensemble des acteurs concernés (associations, profe
 <!-- p. 102 -->
 <!-- entete-page: 102 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
 <!-- tableau id=p102-t246 pages=102 -->
-P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
+- **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3166,10 +3126,8 @@ Le projet de l’association Convergence a ainsi été retenu en tant dispositif
 
 Il n'est pas possible de dénombrer les crédits qui participent spécifiquement à la politique transversale, le montant indiqué correspond aux dotations budgétaires globales de chaque dispositif.
 
-## P219 SPORT
-
 <!-- tableau id=p103-t251 pages=103 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3236,10 +3194,8 @@ Dispositif d’engagement volontaire au service de l’intérêt général repos
 
 Au cours de l’année 2020, 131 120 volontaires ont pu réaliser une mission de service civique dont 3 % sur la thématique « santé ». Les missions confiées aux volontaires, notamment au sein des universités, grandes écoles ou associations sportives, ont trait à la lutte et la prévention des conduites addictives ainsi qu’à l’animation de lieux d’accueil pour les populations précaires et les jeunes.
 
-## P176 POLICE NATIONALE
-
 <!-- tableau id=p105-t426 pages=105 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3294,7 +3250,7 @@ Trois autres actions du programme police nationale contribuent d’autre part de
 Compte-tenu de la crise sanitaire, le bilan de la police nationale en matière de lutte contre les trafics et les usages de produits stupéfiants est en recul en 2020.
 
 <!-- tableau id=p106-t420 pages=106 -->
-En France métropolitaine, l’évolution 2014-2020 des faits constatés s’établit comme suit :
+- **Titre** : En France métropolitaine, l’évolution 2014-2020 des faits constatés s’établit comme suit :
 
 | Année | Faits constatés | Variation N/N-1 |
 | --- | --- | --- |
@@ -3305,9 +3261,9 @@ En France métropolitaine, l’évolution 2014-2020 des faits constatés s’ét
 | 2018 | 28 516 | \+10,50 % |
 | › 2019 | 30 004 | \+ 6,7 % |
 | 2020 | 26 881 | -10,4 % |
-<!-- /tableau -->
 
-Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente) et 58 (autres infractions à la législation sur les stupéfiants – ex : provocation à l’usage), à l’exclusion de l’index 57 (usages simples)
+- **Source** : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente) et 58 (autres infractions à la législation sur les stupéfiants – ex : provocation à l’usage), à l’exclusion de l’index 57 (usages simples)
+<!-- /tableau -->
 
 L'année 2020 a connu une baisse de tous les indicateurs d'activité judiciaire en matière de lutte contre les stupéfiants ; elle résulte directement du contexte sanitaire qui a eu une incidence très forte sur les trafics, en particulier au cours du premier confinement qui a donné lieu à un ralentissement brutal des activités criminelles durant près de deux mois. Les filières d’approvisionnement ont notamment été très affectées par les restrictions à la circulation des biens et des personnes qui ont très fortement diminué leur capacité de déplacement en Espagne, au Maroc, en Belgique et aux Pays-Bas.
 
@@ -3515,10 +3471,8 @@ En 2020, les modules de formation initiale spécifiques à la recherche et à la
 
 Concernant les perspectives 2021/2022, les brigades cynophiles de recherche en matière de stupéfiants seront renforcées avec le déploiement de 48 chiens au profit de la préfecture de police et 27 pour les directions départementales de la sécurité publique (DDSP) afin, entre autres, de renforcer le maillage territorial et de développer la technique de recherche-olfaction sur les personnes.
 
-## P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p114-t360 pages=114 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3622,10 +3576,8 @@ Entre 2019 et 2020, la crise sanitaire liée à la COVID 19 a considérablement 
 
 Les chiffres relevés sur la période 2019/2020, démontrent une augmentation des dépistages stupéfiants (+7,91%) et une légère baisse du nombre des infractions relevées (-2,29%). Au vu du contexte sanitaire, il est difficile de dégager une interprétation de ces statistiques.
 
-## P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
-
 <!-- tableau id=p117-t646 pages=117 -->
-P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
+- **Titre** : P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3857,10 +3809,8 @@ A compter du 1er juillet 2021, l’arrêté du 30 mars 2021 pris en application 
 <!-- p. 124 -->
 <!-- entete-page: 124 Politique de lutte contre les drogues et les conduites addictives DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-## P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
-
 <!-- tableau id=p124-t172 pages=124 -->
-P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
+- **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

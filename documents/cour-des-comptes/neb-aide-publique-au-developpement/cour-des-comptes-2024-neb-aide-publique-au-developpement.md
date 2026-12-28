@@ -203,10 +203,8 @@ La trajectoire budgétaire initialement prévue par la loi de programmation du 4
 
 La loi de finances initiale 2024 a constitué une première rupture avec une stabilité des crédits de paiement (5,9 Md€) mais une nette baisse des autorisations d’engagement du programme (6,3 Md€, soit -21,75 %). Elle a été suivie par d’importantes mesures de régulation budgétaire en cours d’année : 4,76 Md€ d’AE et 4,82 Md€ de CP ont finalement été exécutés, soit - 30,5 % et - 13,5 % par rapport à l’exécution 2023. Ces ajustements traduisent la volonté du gouvernement d’inscrire l’APD dans l’effort général de maîtrise des dépenses publiques, mais posent la question de la soutenabilité des engagements internationaux de la France en matière de développement ainsi que le maintien des objectifs pluriannuels, qui devront être actualisés pour tenir compte du nouvel environnement budgétaire.
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
-
 <!-- tableau id=p012-t535 pages=12 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2024/LFI 2023 | CP | Évolution LFI 2024/LFI 2023 |
 | --- | --- | --- | --- | --- |
@@ -215,9 +213,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre c
 | Programme 365 | 150 | \+ 0 % | 150 | \+ 0 % |
 | Programme 3706 | 6 | - | 6 | - |
 | Mission | 6 292 | - 21,76 % | 5 929 | 0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après documents budgétaires
+- **Source** : Cour des comptes, d’après documents budgétaires
+<!-- /tableau -->
 
 [^5]: 5 Sous l’égide du Premier ministre, le Comité interministériel de la coopération internationale et du développement (CICID) vise à coordonner la politique française d'aide au développement, en réunissant les ministères concernés. Il détermine l’orientation géographique de l’aide, les thématiques ainsi que les secteurs jugés prioritaires. 6 Premier abondement du programme en 2024.
 
@@ -468,10 +466,8 @@ En fin d’exercice, la loi de finances de fin de gestion pour 2024 a annulé 31
 
 Le programme 110 a été encore plus affecté par ces annulations car il disposait de davantage de crédits en fin d’année.
 
-###### Tableau n° 2 : crédits disponibles25 sur la mission au moment du projet de loi de fin de gestion
-
 <!-- tableau id=p025-t293 pages=25 -->
-Tableau n° 2 :  crédits disponibles25 sur la mission au moment du projet de loi de fin de gestion
+- **Titre** : Tableau n° 2 :  crédits disponibles25 sur la mission au moment du projet de loi de fin de gestion
 
 | Programme | Titre | Montant disponible (AE) | Montant disponible (CP) |
 | --- | --- | --- | --- |
@@ -492,9 +488,9 @@ Tableau n° 2 :  crédits disponibles25 sur la mission au moment du projet de lo
 | 370 | 6 | 6 100 806 | 6 100 806 |
 | Total 370 |  | 6 100 806 | 6 100 806 |
 | Total général |  | 1 566 368 824 | 1 026 128 709 |
-<!-- /tableau -->
 
-Source : données ouvertes direction du budget, PLFG 2024 crédits disponibles et consommés
+- **Source** : données ouvertes direction du budget, PLFG 2024 crédits disponibles et consommés
+<!-- /tableau -->
 
 La LFFG a annulé 252,1 M€ en AE et 207,3 M€ en CP sur le programme 110, correspondant à la totalité de la réserve de précaution (soit 167,2 M€ en AE et en CP) à laquelle se sont ajoutés des crédits supplémentaires (84,9 M€ en AE et 40,1 M€ en CP).
 
@@ -520,10 +516,8 @@ En raison de la nature rigide de ses dépenses (voir infra, III), le programme 1
 <!-- p. 27 -->
 <!-- entete-page: ANALYSE DE L’EXECUTION BUDGETAIRE 27 -->
 
-###### Tableau n° 3 : origine des crédits non consommés sur le programme 110
-
 <!-- tableau id=p027-t136 pages=27 -->
-Tableau n° 3 :  origine des crédits non consommés sur le programme 110
+- **Titre** : Tableau n° 3 :  origine des crédits non consommés sur le programme 110
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -531,9 +525,9 @@ Tableau n° 3 :  origine des crédits non consommés sur le programme 110
 | › Revue à la baisse de reconstitutions | 5 % | 4 % |
 | › Baisses de dépenses bilatérales | 8 % | 2 % |
 | › Décalage de projets | 0 % | 2 % |
-<!-- /tableau -->
 
-Source : reconstitution Cour des comptes d’après DG Trésor
+- **Source** : reconstitution Cour des comptes d’après DG Trésor
+<!-- /tableau -->
 
 Enfin, les dépenses discrétionnaires, qui correspondent souvent à des engagements pris par le chef de l’État, représentent 86 % des AE et 78 % des CP non consommés. Parmi celles-ci, la bonification aux États étrangers constitue la quasi-totalité des AE non consommées (près de 90%), reflétant la volonté de l’État de modérer le recours à moyen terme aux bonifications de l’AFD envers les États étrangers (cf. infra II).
 
@@ -570,10 +564,8 @@ L’essentiel des crédits non consommés en fin de gestion correspondent à des
 
 Hormis pour les AE du programme 110, les taux d’exécution de la mission par rapport aux crédits ouverts et disponibles sont supérieurs à 90 % en 2024.
 
-###### Tableau n° 4 : taux d’exécution de la mission en 202433
-
 <!-- tableau id=p028-t487 pages=28 -->
-Tableau n° 4 :  taux d’exécution de la mission en 202433
+- **Titre** : Tableau n° 4 :  taux d’exécution de la mission en 202433
 
 | Programme | Taux d’exécution en AE | Taux d’exécution en CP |
 | --- | --- | --- |
@@ -581,9 +573,9 @@ Tableau n° 4 :  taux d’exécution de la mission en 202433
 | 209 | 98 % | 100 % |
 | 365 | 100 % | 100 % |
 | 370 | 0 % | 0 % |
-<!-- /tableau -->
 
-Source : Chorus – restitution au 4 février 2025
+- **Source** : Chorus – restitution au 4 février 2025
+<!-- /tableau -->
 
 [^32]: 32 Cette initiative devait faire l’objet d’une annonce lors du sommet de la Francophonie, en octobre 2024, avec des décaissements échelonnés sur plusieurs années. La baisse importante des moyens dédiés au programme 209 dans le PLF 2025 n’a pas permis de sécuriser les CP. 33 En excluant les retraits d’engagements juridiques basculés (REJB) du programme 110. Les REJB correspondent à des annulations d’engagements juridiques effectuées lors de la gestion budgétaire, qui sont ensuite reportées sur l’exercice suivant sous une autre forme ou sur un autre support budgétaire.
 
@@ -723,10 +715,8 @@ Source : Cour des comptes, d’après données Chorus
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Graphique n° 6 : LFI et exécution 2017-2024 (CP, en Md€)
-
 <!-- tableau id=p032-t145 pages=32 -->
-Graphique n° 6 : LFI et exécution 2017-2024 (CP, en Md€)
+- **Titre** : Graphique n° 6 : LFI et exécution 2017-2024 (CP, en Md€)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -746,9 +736,9 @@ Graphique n° 6 : LFI et exécution 2017-2024 (CP, en Md€)
 | › 2023 | 2970,9 |  |  | 2252,5 |  | 3721,9 | 3174,7 |  | 150 |  | 150 |  | 6842,8 |  |  |  |  |  | 5577,3 |
 | › 2024 | 1862,3 |  |  | 1875,4 |  | 2745,5 | 2796,9 |  | 150 |  | 150 |  | 4757,8 |  |  |  |  |  | 4822,3 |
 | Variation 2023-2024 | -37,32% |  |  | -16,74% |  | -26,23% | -11,90% |  | 0,00% |  | 0,00% |  | -30,47% |  |  |  |  |  | -13,54% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 Fortement affectée par les mesures de régulation budgétaire, l’exécution de la mission Aide publique au développement en 2024 voit la progression de ses dépenses ralentir nettement après plusieurs années de croissance. Alors que la loi de programmation des finances publiques 2023-2027 prévoyait une stabilité des crédits autour de 5,9 Md€ en CP, l’exécution en 2024 est inférieure à ce plafond de 1,08 Md€, soit -18,3 %.
 
@@ -1005,10 +995,8 @@ Source : Cour des comptes
 
 Les dépenses de fonctionnement (T3) s’élèvent à 184,5 M€ en 2024, soit une augmentation de 2,7 % par rapport à 2023 (179,6 M€). L’évolution tendancielle des dépenses de fonctionnement exécutées traduit un effort de rationalisation depuis la requalification des dotations en fonds propres du programme 365.
 
-###### Tableau n° 6 : dépenses de titre 3 entre 2017 et 2024 (CP)
-
 <!-- tableau id=p039-t513 pages=39 -->
-Tableau n° 6 :  dépenses de titre 3 entre 2017 et 2024 (CP)
+- **Titre** : Tableau n° 6 :  dépenses de titre 3 entre 2017 et 2024 (CP)
 
 | En M€ | Programme 110 › LFI | Programme 110 › Exéc. | Programme 209 › LFI | Programme 209 › Exéc. | Programme 365 › LFI | Programme 365 › Exéc. | Total mission › LFI | Total mission › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1020,9 +1008,9 @@ Tableau n° 6 :  dépenses de titre 3 entre 2017 et 2024 (CP)
 | 2022 | 15,05 | 6,31 | 6,29 | 22,13 | 190,00 | 190,00 | 211,35 | 218,44 |
 | 2023 | 10,36 | 8,98 | 6,42 | 20,59 | 150,00 | 150,00 | 166,77 | 179,58 |
 | 2024 | 8,93 | 9,44 | 2,19 | 25,03 | 150,00 | 150,00 | 161,12 | 184,47 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 À périmètre constant, elles demeurent contenues à un niveau structurellement bas, traduisant une bonne gestion des coûts administratifs lié à la mission APD. Pour rappel, le programme 365 porte le plus gros volume des dépenses de fonctionnement de la mission avec 150 M€ de CP exécutés. Ces crédits – des dotations en fonds propres – sont été formellement inscrits, depuis l’exercice 2021, en titre 7, mais sont ouverts et exécutés en titre 341.
 
@@ -1079,10 +1067,8 @@ Source : Cour des comptes, d’après les données Chorus
 
 En raison de leur montant significatif, les reports de crédits sont de nature à améliorer la soutenabilité à court terme de la mission. Pour 2024, trois arrêtés ont autorisé le report de la quasi-totalité des crédits disponibles et non consommés en 2023, en AE comme en CP, sur les programmes 110 et 209.
 
-###### Tableau n° 7 : reports de crédits par programme
-
 <!-- tableau id=p041-t547 pages=41 -->
-Tableau n° 7 : reports de crédits par programme
+- **Titre** : Tableau n° 7 : reports de crédits par programme
 
 | Programme | + | Reports 2023 entrants | Reports 2023 sortants | Reports 2024 entrants | Évolution 2024/2023 entrants |
 | --- | --- | --- | --- | --- | --- |
@@ -1092,9 +1078,9 @@ Tableau n° 7 : reports de crédits par programme
 | › 209 | CP | 4,82 | 9,25 | 8,75 | 82 % |
 | Total mission | AE | 17,99 | 151,49 | 150,99 | \+739 % |
 |  | CP | 39,25 | 19,89 | 19,39 | -51 % |
-<!-- /tableau -->
 
-Source : Chorus, restitution au 6 février 2025 Note : les reports N entrants sont les crédits effectivement reportés de N-1 à N ; les reports N sortants sont les crédits disponibles en fin de gestion N-1 et susceptibles de faire l’objet de report partiel ou total sur N
+- **Source** : Chorus, restitution au 6 février 2025 Note : les reports N entrants sont les crédits effectivement reportés de N-1 à N ; les reports N sortants sont les crédits disponibles en fin de gestion N-1 et susceptibles de faire l’objet de report partiel ou total sur N
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -1107,19 +1093,17 @@ Dans le cadre de la LFI 2024, des crédits ont été ouverts sur le programme 37
 
 Les charges à payer comptabilisées sur la mission au titre de l’exercice 2024 ont augmenté, à l’instar de la tendance constatée depuis 2021, alors qu’elles avaient été divisées par 10 entre 2019 et 2023. Ces dépenses obligatoires43 qui créent de la dette à court terme seront intégrées dans la programmation de 2025.
 
-###### Tableau n° 8 : charges à payer par programme (en M€)
-
 <!-- tableau id=p042-t467 pages=42 -->
-Tableau n° 8 : charges à payer par programme (en M€)
+- **Titre** : Tableau n° 8 : charges à payer par programme (en M€)
 
 | Programme | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 110 | 18,90 | 7,90 | 1,26 | 1,26 | 0,92 | 2,63 |
 | 209 | 2,65 | 2,15 | 1,36 | 0,92 | 1,23 | 0,519 |
 | Total de la mission | 21,55 | 10,05 | 2,62 | 2,18 | 2,15 | 3,15 |
-<!-- /tableau -->
 
-Source : données transmises par le MEAE et la direction générale du Trésor
+- **Source** : données transmises par le MEAE et la direction générale du Trésor
+<!-- /tableau -->
 
 #### B - À moyen terme, les engagements pluriannuels pèsent sur la soutenabilité de la mission
 
@@ -1134,19 +1118,17 @@ Résultats d’engagements antérieurs, les restes à payer en fin d’exercice 
 
 Sur le programme 110, ils amorcent un fléchissement en 2024 après avoir continument augmenté depuis 2019 (à l’exception de 2021), pour s’établir à plus de 8 Md€. Ils résultent à 65,5 % d’engagements bilatéraux (dont 91 % de bonifications aux États étrangers), à 22 % d’engagement multilatéraux (dont plus du tiers est fléché vers les instruments en faveur de l’environnement) et à 12 % du traitement de la dette des pays pauvres.
 
-###### Tableau n° 9 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p043-t282 pages=43 -->
-Tableau n° 9 : restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 9 : restes à payer en fin d’exercice (en M€)
 
 | Programme | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 110 | 5 851,0 | 8 487,2 | 8 308,5 | 9 470,2 | 10 765,2 | 8 018,7 |
 | 209 | 2 224,6 | 2 783,9 | 3 071,8 | 3 053,3 | 3 017,3 | 2 633,6 |
 | Total de la mission | 8 075,6 | 11 271,1 | 11 380,3 | 12 523,5 | 13 782,5 | 10 652,3 |
-<!-- /tableau -->
 
-Sources : NEB APD 2023 et déclaration des ministères pour 2024
+- **Source** : NEB APD 2023 et déclaration des ministères pour 2024
+<!-- /tableau -->
 
 Le montant de ces restes à payer comptabilisés dans Chorus sur le programme 110 (10 401,6 M€ au 31 décembre 2024) est surévalué par rapport au montant réel (tableau supra). Cet écart provient pour partie des engagements anciens devenus caducs et d’une pratique antérieure consistant à comptabiliser sur Chorus, en consommation d’engagement, les AE notifiées par la direction générale du Trésor à l’AFD chaque année, plutôt que leur consommation réelle. La direction du budget indique avoir débuté les travaux nécessaires avec la direction générale du Trésor pour rapprocher le stock de restes à payer enregistré sur Chorus et le stock réel44, ce qui explique le fléchissement observé sur le programme 110 en 2024.
 
@@ -1203,18 +1185,16 @@ La recommandation de limiter les abondements ayant été suivie, il n’y a pas 
 
 Sur la période 2018 à 2025, les prévisions sur l’activité d’octroi de prêts aux États étrangers ont bondi de 160 % en AE et 56 % en CP.
 
-###### Tableau n° 10 : crédits de bonification de prêts de l’AFD aux États étrangers programmés (en M€)
-
 <!-- tableau id=p046-t234 pages=46 -->
-Tableau n° 10 : crédits de bonification de prêts de l’AFD aux États étrangers programmés (en M€)
+- **Titre** : Tableau n° 10 : crédits de bonification de prêts de l’AFD aux États étrangers programmés (en M€)
 
 |  | 2018 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution entre 2018 et 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 370 | 980 | 1 050 | 1 390 | 1 700 | 962 | 160 % |
 | CP | 185 | 230 | 266 | 310 | 380 | 289 | 56 % |
-<!-- /tableau -->
 
-Source : reconstitution Cour des comptes d’après les RAP
+- **Source** : reconstitution Cour des comptes d’après les RAP
+<!-- /tableau -->
 
 En 2024, cette activité a été, en réalité, modérée, générant une moindre demande en crédits de bonification. Ceux-ci se sont élevés à 1 018,8 M€ en AE et 262,3 M€ en CP (contre 1 700 M€ d’AE et 380 M€ de CP prévus en LFI) incluant en outre 84,6 M€ d’apurement en CP.
 
@@ -1259,10 +1239,8 @@ Il a acté les cibles suivantes :
 
 La loi du 18 décembre 2023 de programmation des finances publiques pour 2023-2027 a fixé un plafond de crédits de paiement pour la mission Aide publique au développement jusqu’en 2026 inclus, comme pour toutes les autres missions de la LOLF. Pour cette dernière année, la hausse des crédits de la mission serait de 4,4 Md€ par rapport aux crédits exécutés en 2017. Néanmoins, la trajectoire budgétaire visant à atteindre la cible non contraignante de 0,7 % en 2030 n’est pas déclinée au-delà de 2026. En outre, le niveau des crédits budgétaires inscrits dans la mission APD jusqu’en 2025 tend à remettre en cause l’atteinte de la cible en 2030.
 
-###### Tableau N°11 : trajectoire budgétaire de la mission
-
 <!-- tableau id=p047-t565 pages=47 -->
-Tableau N°11 : trajectoire budgétaire de la mission
+- **Titre** : Tableau N°11 : trajectoire budgétaire de la mission
 
 | En CP, en Md€ constants | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
@@ -1271,9 +1249,9 @@ Tableau N°11 : trajectoire budgétaire de la mission
 | Loi de finances initiale pour 2025 |  |  | 5,67 | 5,83 |
 | Loi de programmation des finances publiques 2023-2027 (art. 13) | 5,90 | 5,90 | 6,40 | 6,90 |
 | Soit un écart à l’exécution 2017 | 3,10 | 3,40 | 3,90 | 4,40 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Au-delà de ces crédits budgétaires, l’objectif de 0,7 % de RNB englobe également d’autres instruments : prêts bilatéraux de l’AFD au secteur public, prêts concessionnels du
 
@@ -1292,10 +1270,8 @@ Les dépenses favorables à l’environnement sont constituées des contribution
 
 Selon le rapport sur l’impact environnemental du budget de l’État d’octobre 2023, la part des crédits budgétaires et taxes affectées favorables à l’environnement représentaient 24,7 % des crédits de la mission dans le PLF 2024. A titre de comparaison, sur l’ensemble des dépenses budgétaires et fiscales du budget de l’État, cette proportion était de seulement 7 % dans le PLF 2024. Toutefois, en valeur absolue, les dépenses favorables à l’environnement sur le périmètre de la mission APD s’établissaient dans le PLF 2024 à 1,65 Md€, contre 2,22 Md€ au sein du PLF 2023, soit une baisse de 25,68 %.
 
-###### Tableau n°12 : dépenses favorables à l'environnement (CP, en M€)
-
 <!-- tableau id=p048-t603 pages=48-49 -->
-Tableau n°12 :  dépenses favorables à l'environnement (CP, en M€)
+- **Titre** : Tableau n°12 :  dépenses favorables à l'environnement (CP, en M€)
 
 |  | Exécution 2022 | Exécution 2023 | 2024 | PLF 2025 |
 | --- | --- | --- | --- | --- |
@@ -1369,10 +1345,8 @@ Ces contributions se répartissent de la manière suivante pour l’année 2023 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 11 : répartition des financements de l’AFD en faveur du climat
-
 <!-- tableau id=p052-t138 pages=52 -->
-Tableau n° 11 :  répartition des financements de l’AFD en faveur du climat
+- **Titre** : Tableau n° 11 :  répartition des financements de l’AFD en faveur du climat
 
 |  | Finance Climat 2023 | Finance Climat 2023 | APD 2023 | APD 2023 |
 | --- | --- | --- | --- | --- |
@@ -1381,9 +1355,9 @@ Tableau n° 11 :  répartition des financements de l’AFD en faveur du climat
 | ›› Pays à revenu intermédiaire de la tranche supérieure (PRITS) | 2666 M€ | 43 % | 462 M€ | 16 % |
 | ››› Autres57 | 560 M€ | 9 % | 791 M€ | 28 % |
 | › Total | 6257 M€ | 100 % | 2866 M€ | 100 % |
-<!-- /tableau -->
 
-Source : DG Trésor
+- **Source** : DG Trésor
+<!-- /tableau -->
 
 Si la finance climat est principalement concentrée sur les pays à revenus intermédiaires, une partie est toutefois dirigée vers les PMA également (à hauteur de 18 %). L’APD se concentre, elle, davantage sur les pays les moins avancées (à hauteur de 30 %).
 
@@ -1763,10 +1737,8 @@ Géré par l’AFD, le fonds de solidarité pour le développement (FSD) est un 
 
 En recettes, il est abondé par l’affectation de deux taxes, la taxe sur le transport aérien de passagers (TSBA)72 à hauteur de 206,85 M€ et une partie de la taxe sur les transactions financières (TTF) à hauteur de 528 M€, pour un montant global de 734,85 M€ perçu en 2024. A ce montant s’ajoute un solde de 27,27 M€ non utilisé au 31 décembre 2023 et depuis 2024 des produits financiers qui ont généré 4,92 M€, portant le total des ressources à 767,04 M€. En dépenses73, le FSD finance certaines contributions multilatérales dans les domaines du climat, de l’environnement et de la santé, en complément des programmes 110 ou 20974. Les principales organisations bénéficiaires du FSD sont le Fonds mondial de lutte contre le sida, la tuberculose et le paludisme, la facilité d’achat de médicaments (UnitAid), la facilité de financement internationale pour la vaccination (IFFim) et le Fonds vert pour le climat (FVC).
 
-###### Tableau n° 12 : recettes et dépenses du FSD en 2024
-
 <!-- tableau id=p074-t504 pages=74 -->
-Tableau n° 12 :  recettes et dépenses du FSD en 2024
+- **Titre** : Tableau n° 12 :  recettes et dépenses du FSD en 2024
 
 | Recettes (en M€) | Recettes (en M€) |
 | --- | --- |
@@ -1798,9 +1770,9 @@ LES MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE D’AIDE PUBLIQUE AU DEVELOPPE
 | Total dépenses | 738,08 |
 | Autre (stock de trésorerie) |  |
 | › Reliquat | 27,27 |
-<!-- /tableau -->
 
-Source : DG Trésor, MEAE
+- **Source** : DG Trésor, MEAE
+<!-- /tableau -->
 
 Au 31 décembre 2024, le solde du FSD est de 28,96 M€.
 
@@ -1954,10 +1926,8 @@ Entre 2017 et 2024, la dépense totale80 de l’État consacrée à la politique
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-###### Tableau n° 13 : évolution de la dépense totale depuis 2013
-
 <!-- tableau id=p080-t175 pages=80 -->
-Tableau n° 13 :  évolution de la dépense totale depuis 2013
+- **Titre** : Tableau n° 13 :  évolution de la dépense totale depuis 2013
 
 |  | 2013-17 | 2017-24 | 2013-24 |
 | --- | --- | --- | --- |
@@ -1965,9 +1935,9 @@ Tableau n° 13 :  évolution de la dépense totale depuis 2013
 | › Dépense extra-budgétaire (FSD) | 311 % | -27 % | 201 % |
 | ›› Dépense budgétaire du DPT | 0 % | 103 % | 103 % |
 | › Montant total d’APD | 11 % | 56 % | 74 % |
-<!-- /tableau -->
 
-Source : cour des comptes d’après DPT, DG Trésor et MEAE Note :la méthode de comptabilisation a évolué depuis 2017.
+- **Source** : cour des comptes d’après DPT, DG Trésor et MEAE Note :la méthode de comptabilisation a évolué depuis 2017.
+<!-- /tableau -->
 
 Un infléchissement de l’APD totale française est observé en 2023, après avoir atteint un niveau particulièrement élevé en 2022. Plusieurs pays ont engagé une réduction similaire de leurs moyens.  La régulation budgétaire constatée en 2024 accentue cette dynamique. Les hypothèses de la loi de finances pour 2025 laissent présager une nouvelle diminution des crédits budgétaires en faveur de l’APD. Compte tenu du poids de cette composante dans l’APD totale de la France, cette situation pourrait infléchir la trajectoire du volume de l’APD française (cible actuelle de 14,8 Md€ pour 2025).
 
@@ -1984,7 +1954,7 @@ En particulier, la Suède, autrefois un donateur emblématique, a annoncé une f
 LES MOYENS CONSACRES PAR L’ÉTAT A LA POLITIQUE D’AIDE PUBLIQUE AU DEVELOPPEMENT
 
 <!-- tableau id=p081-t078 pages=81 -->
-81
+- **Titre** : 81
 
 |  |
 | --- |
@@ -2013,10 +1983,8 @@ ANNEXES
 
 85
 
-##### Annexe n° 2 : suivi des recommandations 2024
-
 <!-- tableau id=p085-t145 pages=85-86 -->
-Annexe n° 2 : suivi des recommandations 2024
+- **Titre** : Annexe n° 2 : suivi des recommandations 2024
 
 | Libellé de la recommandation | Observation de l’administration | Observation de la Cour | Appréciation du degré de mise en œuvre (totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation devenue sans objet) |
 | --- | --- | --- | --- |
@@ -2044,10 +2012,8 @@ ANNEXES
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
 
-##### Annexe n° 3 : exécution générale de la mission
-
 <!-- tableau id=p088-t116 pages=88 -->
-Annexe n° 3 : exécution générale de la mission
+- **Titre** : Annexe n° 3 : exécution générale de la mission
 
 | En M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Programme 365 › AE | Programme 365 › CP | Programme 370 › AE | Programme 370 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2074,9 +2040,9 @@ Annexe n° 3 : exécution générale de la mission
 | Solde des crédits ouverts et annulés hors reports vers 2024 (a)+(b)+(c)+(d)+(e)+ (f) | 2 438,18 | 1 980,83 | 2 802,73 | 2 809,51 | 150,00 | 150,00 | 6,10 | 6,10 | 5 397,01 | 4 946,44 |
 | Exécution (crédits consommés) | 1 862,33 | 1 875,41 | 2 745,51 | 2 796,91 | 150,00 | 150,00 | 0,00 | 0,00 | 4 757,85 | 4 822,33 |
 | dont rétablissements de crédits | 0,00 | 0,00 | -2,12 | -2,12 | 0,00 | 0,00 | 0,00 | 0,00 | -2,12 | -2,12 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 <!-- p. 89 -->
 
@@ -2084,10 +2050,8 @@ ANNEXES
 
 89
 
-##### Annexe n° 4 : les mouvements de crédit sur la mission (en €)
-
 <!-- tableau id=p089-t144 pages=89 -->
-Annexe n° 4 :  les mouvements de crédit sur la mission (en €)
+- **Titre** : Annexe n° 4 :  les mouvements de crédit sur la mission (en €)
 
 | Référence | P110 › AE | P110 › CP | P209 › AE | P209 › CP | P365 › AE | P365 › CP | P370 › AE | P370 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2107,17 +2071,15 @@ Annexe n° 4 :  les mouvements de crédit sur la mission (en €)
 | ECART / LFi | 348 944 320 | 357 078 365 | 548 967 697 | 597 737 708 | 0 | 0 | 0 | 0 |
 | Ecart en % | 13% | 15% | 16% | 17% | 0% | 0% | 0% | 0% |
 | Réserve initiale | -176 312 950 | -151 463 783 | - 174 896 565 | - 179 600 486 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : reconstitution Cour des comptes d’après décrets et arrêtés
+- **Source** : reconstitution Cour des comptes d’après décrets et arrêtés
+<!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
 
-##### Annexe n° 5 : les crédits à destination des opérateurs (en CP)
-
 <!-- tableau id=p090-t117 pages=90 -->
-Annexe n° 5 :  les crédits à destination des opérateurs (en CP)
+- **Titre** : Annexe n° 5 :  les crédits à destination des opérateurs (en CP)
 
 |  | en M€ CP | Objet | Transferts (intervention) | Dotations en fonds propres (opérations financières) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2154,7 +2116,7 @@ Annexe n° 5 :  les crédits à destination des opérateurs (en CP)
 ANNEXES
 
 <!-- tableau id=p091-t096 pages=91 -->
-91
+- **Titre** : 91
 
 |  | en M€ CP | Objet | Transferts (intervention) | Dotations en fonds propres (opérations financières) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2164,6 +2126,6 @@ ANNEXES
 | P365 | AFD |  |  | 150 |  |
 | Total P365 |  |  |  |  | 150 |
 | TOTAL |  |  |  |  | 1 599,44 |
-<!-- /tableau -->
 
-Source : reconstitution Cour des comptes, d’après DG Trésor et Chorus * Les initiatives en faveur de la mobilisation des ressources intérieures (DRM) mis en œuvre par Expertise France et l’AFD. ** La ligne exécution - bonifications États-étrangers comprend à la fois les bonifications versées aux États étrangers et l’abondement du compte de réserve de l’AFD. *** Inclut, à partir de 2023 le dispositif ETI et l’Initiative 20%. ****Inclut, à partir de 2024 les projets mis en œuvre par les postes sous l’étiquette "Equipe France".
+- **Source** : reconstitution Cour des comptes, d’après DG Trésor et Chorus * Les initiatives en faveur de la mobilisation des ressources intérieures (DRM) mis en œuvre par Expertise France et l’AFD. ** La ligne exécution - bonifications États-étrangers comprend à la fois les bonifications versées aux États étrangers et l’abondement du compte de réserve de l’AFD. *** Inclut, à partir de 2023 le dispositif ETI et l’Initiative 20%. ****Inclut, à partir de 2024 les projets mis en œuvre par les postes sous l’étiquette "Equipe France".
+<!-- /tableau -->

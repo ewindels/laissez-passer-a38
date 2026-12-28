@@ -28,7 +28,6 @@ errata: []
 # BILAN DES RELATIONS FINANCIÈRES ENTRE L’ÉTAT ET LA PROTECTION SOCIALE
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Sommaire
 
@@ -63,7 +62,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # Introduction
 
@@ -84,7 +82,6 @@ Le champ de la protection sociale doit être distingué des Administrations de s
 [^4]: 4 Définition Comptes de la protection sociale, Edition 2017, DREES.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Schéma 1 : Acteurs institutionnels au sens des comptes nationaux assumant des opérations de protection sociale
 
@@ -103,7 +100,6 @@ Ils présentent les dépenses, les recettes et le solde financier des comptes de
 [^5]: 5 Les régimes obligatoires de base de sécurité sociale correspondent aux régimes listés, en vertu de l’article L.O 111-4 du code de la sécurité sociale, dans le document triennal de présentation des régimes obligatoires de base annexé au projet de loi de financement de la sécurité sociale.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Schéma 2 : Illustration des différences de champs entre comptes de la protection sociale, comptes des administrations de sécurité sociale et comptes de la sécurité sociale
 
@@ -124,7 +120,6 @@ Le document comporte trois parties :
 - la troisième partie rappelle les obligations de l’État à l’égard de la sécurité sociale, place le respect de ces obligations dans une perspective historique et précise la situation des relations État - sécurité sociale au 31 décembre 2019.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 # 1. Typologie des relations financières entre l’État et la protection sociale
 
@@ -137,7 +132,7 @@ Les garanties financières accordées par l’État à certains régimes de prot
 Hors garanties financières apportées par l’État, les flux financiers entre l’État et la protection sociale s’élèvent ainsi à 362,2 Md€ en PLF 2021.
 
 <!-- tableau id=p009-t418 pages=9 -->
-Tableau 1 : Synthèse des relations financières entre l’État et la protection sociale
+- **Titre** : Tableau 1 : Synthèse des relations financières entre l’État et la protection sociale
 
 | en M€ | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- |
@@ -148,7 +143,7 @@ Tableau 1 : Synthèse des relations financières entre l’État et la protectio
 | Affectation d'impôts et taxes * | 244 138 | 239 746 | 254 725 |
 | TOTAL | 350 282 | 351 300 | 362 206 |
 
-* La colonne LFR 2020 correspond ici à la prévision pour 2020 sous-jacente au PLF 2021 Schéma 3 : Typologie des relations financières entre l’État et la protection sociale en PLF 2021
+- **Note** : * La colonne LFR 2020 correspond ici à la prévision pour 2020 sous-jacente au PLF 2021 Schéma 3 : Typologie des relations financières entre l’État et la protection sociale en PLF 2021
 <!-- /tableau -->
 
 #### Relations financières entre l'Etat et la protection sociale en PLF 2021 (en Mds €)
@@ -170,7 +165,6 @@ régimes spéciaux
 taxes  254,7 i. En tant qu’employeur, l’État assure son personnel au titre de certains risques sociaux et cotise aux régimes obligatoires de base de sécurité sociale au titre des autres risques
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Le montant des dépenses de titre 2 du budget général de l’État s’élève à 135,4 Md€ en PLF 2021 dont 56 Md€ au titre de ses obligations d’employeur. Le plafond d’autorisation d’emplois associé est fixé à 1 934 410 Équivalents temps plein travaillés (ETPT). De manière générale, si les fonctionnaires se voient appliquer les règles du régime général pour les prestations de la branche famille, ils relèvent d’un régime propre pour les autres risques. Selon les risques et selon le statut des personnes employées, l’État cotise à un régime de protection sociale tiers, ou bien est, en vertu des textes en vigueur, son propre assureur. Ainsi :
 
@@ -187,7 +181,6 @@ Le montant des dépenses de titre 2 du budget général de l’État s’élève
 CNAF = caisse nationale des allocations familiales / CNAM = caisse nationale d’assurance maladie / RAFP = régime de retraite additionnelle de la fonction publique / CNAV = caisse nationale d’assurance vieillesse / IRCANTEC = institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Cas particulier des congés paternité : la Caisse nationale des allocations familiales (CNAF) supporte, en application du 7° de l’article L. 223-1 du code de la sécurité sociale, le coût du congé paternité, quel que soit le mode d’indemnisation ou de rémunération des bénéficiaires. Les employeurs publics sont donc remboursés, dans les conditions définies à l’article D. 223-1 du même code, de la rémunération qu’ils continuent de servir à leurs personnels titulaires qui ne bénéficient pas des prestations en espèces de la sécurité sociale. Les personnels concernés sont les fonctionnaires civils, titulaires et stagiaires, les magistrats, les militaires et les ouvriers sous statut d’État. Le remboursement des congés paternité à l’État se traduit ainsi par un flux financier de la CNAF au bénéfice de l’État retracé dans l’état semestriel. Comme les cotisations acquittées et les prestations versées au titre de la protection sociale par l’Etat reposent sur la masse salariale de l’Etat (titre 2), la hausse de cette dernière (à périmètre constant, hors contributions aux CAS « Pensions ») de 1,7 Md€ par rapport à la LFI 2020, soit 1,8 % explique principalement l’augmentation des dépenses de protection sociale de l’Etat employeur. L’augmentation des dépenses de cotisations sociales de l’État-employeur résulte notamment de la mise en œuvre du protocole « Parcours professionnel, carrières et rémunérations6 » (PPCR) en 2021, dernière année du dispositif. Le tableau ci-après présente de façon synthétique les charges budgétaires de l’État concernant la protection sociale de ses personnels civils, militaires et ouvriers, qu’ils soient titulaires ou non titulaires d’un grade de la fonction publique de l’État. Comme le ministère en charge du budget s’y était engagé vis-à-vis du Parlement et de la Cour des comptes, la mise en œuvre du nouveau plan de comptes de l’État permet depuis 2016 d’avoir une décomposition plus précise par nature de dépense. À noter que pour les titulaires, l’assiette de cotisation se limite le plus souvent au seul traitement indiciaire. Tableau 3 : Cotisations sociales de l’État employeur (en M€)
 
@@ -224,15 +217,12 @@ Cas particulier des congés paternité : la Caisse nationale des allocations fam
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 [^6]: 6 Le protocole PPCR (mis en application à partir de 2016 pour certaines catégories) prévoit l’évolution progressive jusqu’en 2020/2021 des grilles indiciaires ainsi qu’une modification de leur structure en grades et des conditions de promotions. Il met en place également un transfert primes-points avec pour objectif d’intégrer progressivement une partie des primes dans le traitement indiciaire des fonctionnaires.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 (1) Hors affiliations rétroactives L’affiliation au régime général de la sécurité sociale des Collaborateurs occasionnels du service public (COSP) de la justice a été redéfinie par les décrets n° 2015-1869 du 30 décembre 2015 et n° 2016-744 du 2 juin 2016. La loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019 a par ailleurs consacré dans son article 29 le fait que les experts psychiatres et psychologues affiliés à un régime de travailleurs salariés bénéficient désormais du statut de COSP prévu par l'article L. 311-3 du code de la sécurité sociale. Le décret n° 2019-390 du 30 avril 2019 a fait rétroagir cette mesure à compter du 1er janvier 2016.
 
@@ -251,7 +241,6 @@ Jusqu’en 1994, aucune disposition légale ne prévoyait les modalités de comp
 [^7]: 7 Le détail de ces exonérations est présenté en annexe 5 du projet de loi de financement de la sécurité sociale pour 2021.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Si le législateur conserve toutefois la possibilité de déroger à ce principe8, la loi n°2004-810 du 13 août 2004 relative à l’assurance maladie, codifié à l’article L. 131-7 du code de la sécurité sociale, a par la suite étendu le principe de « compensation intégrale » :
 
@@ -270,7 +259,6 @@ Aujourd’hui, l’État ne finance plus par crédits budgétaires que les seule
 [^8]: 8 À titre d’exemple, l’article L. 5134-31 du code du travail prévoit expressément que les embauches réalisées en contrat d’accompagnement dans l’emploi donnent droit à une exonération « sans qu’il soit fait application des dispositions de l’article L. 131-7 du code de la sécurité sociale ».
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 <!-- tableau id=p014-t086 pages=14 -->
 | Tableau 4 : exonérations ciblées (en M€) | Versements › 2019 |  | LFI-LFR › 2020 |  | PLF › 2021 |
@@ -313,11 +301,10 @@ Aujourd’hui, l’État ne finance plus par crédits budgétaires que les seule
 | exonérations et aide au paiement |  |  | 5 192 |  | 0 |
 | Exonérations de cotisations sociales compensées | 6 247 |  | 11 529 |  | 6 271 |
 
-* Depuis 2019, la compensation du dispositif TO-DE dispositif est assurée conjointement par des crédits budgétaires et par l’affectation d’un montant de TVA, ce dernier n’est pas pris en compte dans ce tableau. ** Seule une partie de ces exonérations concerne les régimes obligatoires de base de sécurité sociale (ROBSS), le périmètre est ainsi plus large que celui du même tableau publié dans les annexe 5 et 6 du PLFSS. Le dispositif contrat d’apprentissage a également bénéficié d’un financement sous forme de recette de TVA en 2019 (77 M€) non pris en compte dans ce tableau. *** ces versements n'apparaissent pas dans le tableau des annexes 5 et 6 du PLFSS. Ils sont agrégés à d’autres exonérations (respectivement à Exonération de cotisations AF pour les entreprises maritimes et Entreprises en outre-mer). **** L’exonération Ateliers chantiers d'insertion – ACI a bénéficié d’un financement sous forme de recette de TVA en 2019 (7 M€) non pris en compte dans ce tableau.
+- **Note** : * Depuis 2019, la compensation du dispositif TO-DE dispositif est assurée conjointement par des crédits budgétaires et par l’affectation d’un montant de TVA, ce dernier n’est pas pris en compte dans ce tableau. ** Seule une partie de ces exonérations concerne les régimes obligatoires de base de sécurité sociale (ROBSS), le périmètre est ainsi plus large que celui du même tableau publié dans les annexe 5 et 6 du PLFSS. Le dispositif contrat d’apprentissage a également bénéficié d’un financement sous forme de recette de TVA en 2019 (77 M€) non pris en compte dans ce tableau. *** ces versements n'apparaissent pas dans le tableau des annexes 5 et 6 du PLFSS. Ils sont agrégés à d’autres exonérations (respectivement à Exonération de cotisations AF pour les entreprises maritimes et Entreprises en outre-mer). **** L’exonération Ateliers chantiers d'insertion – ACI a bénéficié d’un financement sous forme de recette de TVA en 2019 (7 M€) non pris en compte dans ce tableau.
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 #### Les mesures ciblées sur certains publics concentrent la moitié de la dépense :
 
@@ -407,14 +394,13 @@ Montants compensation crédits budgétaires
 Précision méthodologique : le périmètre retenu ici est celui des compensations aux régimes obligatoires de base de sécurité sociale (ROBSS) ainsi qu’aux régimes complémentaires protection sociale (UNEDIC et régimes obligatoires de retraites complémentaires).
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 ### iii. L’État finance des prestations de protection sociale
 
 38,7 Md€ de crédits budgétaires sont prévus en PLF 2021 au titre des prestations de protection sociale financées par l’État et opérées par des organismes de sécurité sociale. Ce montant est en augmentation de 1,2 % par rapport à la LFI 2020. Cette hausse s’explique notamment par les effets économiques de la crise sanitaire et le rôle contracyclique de soutien aux revenus que réalisent certaines prestations, notamment les Aides personnelles au logement (APL), a fortiori avec l’entrée en vigueur de la « contemporanéisation des bases ressources », de l’Allocation adulte handicapé (AAH) et enfin l’Aide médicale d’Etat (AME). A l’inverse, le transfert du financement de l’Allocation supplémentaire d’invalidité (ASI) de l’Etat à l’assurance maladie amoindrit la hausse des flux financiers de l’Etat vers la sécurité sociale.
 
 <!-- tableau id=p016-t260 pages=16 -->
-Tableau 5 : Contributions budgétaires de l’État au financement des prestations de protection sociale (en M€)
+- **Titre** : Tableau 5 : Contributions budgétaires de l’État au financement des prestations de protection sociale (en M€)
 
 | Pgm |  | Dispositif |  | Exécution › 2019 | LFI 2020 | LFI 2020 | PLF 2021 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,7 +433,6 @@ Tableau 5 : Contributions budgétaires de l’État au financement des prestatio
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Note de lecture : les données peuvent diverger avec l’annexe 6 du PLFSS. En effet, dans l’annexe, sont présentés les versements aux ménages
 
@@ -462,7 +447,7 @@ Note de lecture : les données peuvent diverger avec l’annexe 6 du PLFSS. En e
 Les subventions budgétaires aux régimes de protection sociale ou aux organismes participant à leur financement s’élèvent à 6,3 Md€ en PLF 2021. Il s’agit principalement des subventions versées par l’État à des régimes spéciaux de retraite. Chaque régime spécial fait l’objet d’une description détaillée dans les projets annuels de performance de la mission « Régimes sociaux et de retraite » et « Écologie, développement et mobilité durables » du PLF.
 
 <!-- tableau id=p017-t326 pages=17 -->
-Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€)
+- **Titre** : Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€)
 
 | Organismes | Programmes | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -493,12 +478,11 @@ Tableau 6 : Subventions de l’État aux régimes de sécurité sociale (en M€
 | Mission Anciens combattants, mémoire et liens avec la Nation | 169 - Reconnaissance et réparation en faveur du | 5 | 5 | 5 |
 | Caisse nationale militaire de sécurité sociale | monde combattant | 5 | 5 | 5 |
 | Total |  | 6 270 | 6 300 | 6 275 |
+
+- **Lecture** : le total peut diverger avec l’annexe 6 du PLFSS du fait des périmètres retenus. Le présent document regroupe les crédits budgétaires pour l’ensemble des régimes de sécurité sociale.
 <!-- /tableau -->
 
-Note de lecture : le total peut diverger avec l’annexe 6 du PLFSS du fait des périmètres retenus. Le présent document regroupe les crédits budgétaires pour l’ensemble des régimes de sécurité sociale.
-
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ### v. Les organismes de sécurité sociale perçoivent le produit d’impôts et taxes
 
@@ -517,10 +501,9 @@ Différentes garanties ont été accordées en lois de finances dans le secteur 
 Il faut toutefois noter que la plupart des engagements ne génèrent pas de dépenses budgétaires a priori. 43 M€ de crédits (en autorisations d’engagement = crédits de paiement) sont proposés en PLF 2021 pour couvrir les appels en garantie au titre des prêts du Fonds de garantie de l’accession sociale à la propriété (FGAS).
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 <!-- tableau id=p019-t108 pages=19 -->
-Tableau 7 : Garanties financières apportées par l’État aux régimes de protection sociale
+- **Titre** : Tableau 7 : Garanties financières apportées par l’État aux régimes de protection sociale
 
 |  | Régime d'assurance chômage (Unedic) | Caisse nationale des industries électriques et gazières (CNIEG) | Caisse Nationale d'Assurance Vieillesse (CNAVTS) | Société de Gestion du Financement et de la Garantie de l'Accession Sociale à la propriété (SG FGAS) |
 | --- | --- | --- | --- | --- |
@@ -532,7 +515,6 @@ Tableau 7 : Garanties financières apportées par l’État aux régimes de prot
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 # 2. Les dépenses de protection sociale dans le budget de l’État
 
@@ -563,14 +545,13 @@ recouvrement, sans majoration ni pénalités.
 2) En deuxième lieu, une mesure exceptionnelle d’exonération de cotisations et contributions personnelles de sécurité sociale est mise en œuvre en faveur des travailleurs indépendants agricoles et non agricoles appartenant aux mêmes secteurs d’activité. Elle prend la forme d’un montant forfaitaire d’exonération des cotisations et contributions de ces travailleurs indépendants dues au titre de l’année 2020 de niveau variable en fonction du secteur d’activité.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 3) En troisième lieu, les artistes-auteurs peuvent également bénéficier d'une mesure exceptionnelle d’exonération de cotisations et contributions de sécurité sociale dues par l'octroi d’un montant forfaitaire d’exonération des cotisations et contributions dues par ces assurés au titre de 2020 en fonction de leur niveau de revenu.
 
 Le montant de ces dispositifs devraient s’élever à 5,2 Md€ dont 3,9 Md€ ont été ouverts en loi de finances rectificatives n°2020-935 de juillet 2020 et 1,3 Md€ supplémentaires seront ouverts d’ici la fin 2020. L’Etat compense les deux dispositifs d’exonérations de cotisations et contributions sociales et d’aides au paiement. Toutefois, il ne compense pas les remises de dettes de cotisations sociales par les URSSAF.
 
 <!-- tableau id=p022-t226 pages=22 -->
-Tableau 8 : Crédits de la mission Santé dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 8 : Crédits de la mission Santé dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2019 | LFR 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -603,7 +584,6 @@ Les exonérations de cotisations sociales représentent 32 % du budget de la mis
 [^9]: 9 Les exonérations dans le secteur des services à la personne concernent trois dispositifs : l’aide à domicile employée par une association ou une entreprise auprès d'une personne fragile (prestataire), l’aide à domicile employée par un particulier fragile (emploi direct ou mandataire) et la déduction forfaitaire pour les particuliers employeurs.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Avec la transformation du Crédit d’impôt compétitivité emploi (CICE) en réduction de cotisations maladie patronales et le renforcement des allègements généraux, plusieurs dispositifs d’exonération de cotisations patronales de la mission « Travail et emploi », devenant moins favorables que le droit commun, ont été supprimés par la LFSS 2019. C’est notamment le cas pour les exonérations patronales au titre des contrats de formation en alternance (contrats d’apprentissage et de professionnalisation). Pour l’apprentissage, seules les exonérations de cotisations salariales demeurent compensées, ainsi que les exonérations de cotisations patronales pour les employeurs publics. Les exonérations Associations intermédiaires (AI) et Ateliers et chantiers d’insertion (ACI) sont également supprimées, sauf pour les employeurs publics bénéficiant de l’exonération ACI.
 
@@ -616,7 +596,7 @@ Avec la transformation du Crédit d’impôt compétitivité emploi (CICE) en r�
 5 mai 2017), les entrées en Allocation temporaire d’attente (ATA) sont arrêtées depuis le 1er septembre 2017.
 
 <!-- tableau id=p023-t469 pages=23 -->
-Tableau 10 : Crédits de la mission Travail et emploi dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 10 : Crédits de la mission Travail et emploi dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -639,7 +619,6 @@ Tableau 10 : Crédits de la mission Travail et emploi dédiés au financement de
 [^10]: 10 Notamment Allocation de solidarité spécifique (ASS), Allocation équivalent retraite (AER), Allocation de professionnalisation et de solidarité (APS), Allocation de fin de droits (AFD).
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 ### iv. Mission « Solidarité, insertion et égalité des chances »
 
@@ -648,7 +627,7 @@ A périmètre constant, les effets année pleine de la montée en charge de la p
 -La légère baisse des crédits prévus au titre de la prime d’activité en 2021 (-1,7 % par rapport à la LFI 2020) tient compte de la revalorisation maîtrisée décidée en avril 2020 (+0,3%) et d’un effet chômage important qui déporte une partie des bénéficiaires vers le RSA, dans le contexte de crise sanitaire et selon les dernières estimations de la CNAF (Note DANSE 2020-078 de juin 2020) ; - les crédits de l’allocation aux adultes handicapés (AAH) représentent près de 43 % des dépenses de la mission « Solidarité, insertion et égalité des chances ». Ces crédits sont en hausse de 2 % par rapport à la LFI 2020 intégrant l’effet année pleine de la revalorisation maitrisée à +0,3% intervenue dès le mois d’avril 2020 de près de 1,2M de bénéficiaires. Le montant mensuel de l’AAH à taux plein pour une personne célibataire sans enfant est désormais de 902,7€ par mois, 1354€ par mois pour un célibataire avec un enfant ou 2085,2€ pour un couple avec un enfant ; - les crédits alloués aux « Autres dispositifs de solidarité » sont marqués par la recentralisation des dépenses de revenu de solidarité active (RSA) à Mayotte et en Guyane depuis le 1er janvier 2019 et à la Réunion à partir du 1er janvier 2020 Le contexte économique propre à ces territoires explique la dynamique de la dépense tandis que les autres dispositifs de solidarité (RSA Jeunes et prime de Noël) sont en légère augmentation du fait de l’accroissement du nombre de bénéficiaires des minima sociaux (et notamment RSA) dans le contexte de crise sanitaire.
 
 <!-- tableau id=p024-t440 pages=24 -->
-Tableau 11 : Crédits de la mission Solidarité, insertion et égalité des chances dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 11 : Crédits de la mission Solidarité, insertion et égalité des chances dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -671,10 +650,9 @@ Tableau 11 : Crédits de la mission Solidarité, insertion et égalité des chan
 Pour tenir compte de la transformation du CICE en réduction de cotisations maladie et du renforcement des allègements généraux, les exonérations spécifiques en outre-mer ont été rationalisées et refondues avec les allègements généraux dont bénéficiaient les entreprises en Outre-mer dans la LFSS 2019. Le mode de calcul des exonérations dites LODEOM passe ainsi d’un barème à 6 étages – en fonction du nombre de salarié, du secteur, de l’éligibilité au CICE –, à un système à 2 étages – compétitivité et compétitivité renforcée –. En outre, de nouveaux secteurs bénéficiant antérieurement des allègements généraux sont désormais éligibles à cette exonération.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 <!-- tableau id=p025-t099 pages=25 -->
-Tableau 12 : Crédits de la mission Outre-Mer dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 12 : Crédits de la mission Outre-Mer dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -692,7 +670,7 @@ Tableau 12 : Crédits de la mission Outre-Mer dédiés au financement de la prot
 Les crédits consacrés à la protection sociale au sein de la mission « Agriculture, alimentation, forêt et affaires rurales » sont en hausse du fait des modalités particulières de compensation de l’exonération de cotisations de sécurité sociale patronales pour les Travailleurs occasionnels-demandeurs d’emplois (TO-DE). Depuis 2019, la compensation du dispositif TO-DE dispositif est assurée conjointement par des crédits budgétaires et par l’affectation d’un montant de TVA.
 
 <!-- tableau id=p025-t395 pages=25 -->
-Tableau 13 : Crédits de la mission Agriculture, alimentation, forêt et affaires rurales dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 13 : Crédits de la mission Agriculture, alimentation, forêt et affaires rurales dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -710,10 +688,9 @@ Les APL, qui sont versées par les Caisses d’allocations familiales (CAF) et l
 Les crédits État en 2021 tiennent notamment compte de la réforme dite de « contemporanéisation des ressources » qui vise à calculer et verser les APL sur la base des revenus contemporains, en lieu et place des données fiscales ayant deux ans d’ancienneté. Cette actualisation des ressources prises en compte pour calculer les APL permettra de déterminer de façon plus juste le montant d’aide à verser au bénéficiaire, en s’adaptant de manière réactive – tous les trimestres – à l’évolution de ses ressources. Elle se fera de manière automatique en s’appuyant sur les informations relatives aux salaires et aux revenus de remplacement issus des déclarations sociales nominatives et des systèmes d'information spécifiques mis en place dans le cadre du prélèvement à la source de l'impôt sur le revenu. Cette réforme génèrera à terme une économie de l’ordre de 1 Md€. Le niveau des dépenses relatif aux APL inscrit dans la LFI 2021 est également lié à l'effet de la crise du Covid-19, qui tend à augmenter les dépenses contra-cycliques telles que les APL. Il tient enfin compte de la revalorisation des paramètres des aides personnelles au logement, fixée à 0,3 % pour 2020. Par ailleurs, les crédits relatifs aux APL compensent les moindres cotisations versées par les employeurs au FNAL qui résultent du relèvement du seuil d’assujettissement des employeurs à cette cotisation, prévue dans la loi PACTE. Le dispositif d’exonération pour les zones franches urbaines est fermé depuis le 31 décembre 2014. Il ne fait plus l’objet de nouvelles entrées depuis lors, et s’éteint progressivement pour les entreprises bénéficiant des exonérations à cette date, donnant lieu à une diminution graduelle du montant des compensations versées par l’État aux régimes de sécurité sociale.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 <!-- tableau id=p026-t266 pages=26 -->
-Tableau 14 : Crédits de la mission Cohésion des territoires dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 14 : Crédits de la mission Cohésion des territoires dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -732,10 +709,9 @@ La subvention budgétaire de l'État au régime complémentaire obligatoire (RCO
 [^11]: 11 Le décret n° 2010-1009 du 30 août 2010 portant organisation administrative et financière de l'Établissement national des invalides de la marine ne prévoit pas d’obligation d’équilibrer la branche vieillesse de l’ENIM par une subvention de l’État. L’article 13 du décret indique que les recettes de l’établissement comprennent notamment les subventions et concours de l’État. Le décret du 27 novembre 1946 portant organisation de la sécurité sociale dans les mines ne prévoit pas non plus d’obligation explicite d’équilibrer la branche vieillesse de la CANSSM par une subvention de l’État. L’article 99 du décret indique que les ressources du régime sont constituées notamment « d’une subvention du budget de l’État » parmi un ensemble d’autres ressources où figurent également les produits de compensation démographique, les produits de cession du patrimoine immobilier du régime des mines et même « tous produits et contributions prévus par des dispositions législatives ou réglementaires.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t098 pages=27 -->
-Tableau 15 : Crédits de la mission Régimes sociaux et de retraite dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 15 : Crédits de la mission Régimes sociaux et de retraite dédiés au financement de la protection sociale (en M€)
 
 | Dispositif | Programme | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- |
@@ -756,7 +732,7 @@ Tableau 15 : Crédits de la mission Régimes sociaux et de retraite dédiés au 
 ix. Autres missions participant au financement de la protection sociale 947 M€ de crédits budgétaires sont prévus en PLF 2020 sur 9 autres missions afin de financer des prestations de protection sociale, des compensations d’exonérations de cotisations sociales ou des subventions à des régimes spéciaux. Les principaux dispositifs sont l’allocation pour demandeur d’asile ainsi que pour le dispositif Jeunes entreprises innovantes (JEI), qui permet une exonération partielle de cotisations pour ses salariés réalisant de la recherche et développement, dont la compensation, cette année, n’est pas forfaitisée, contrairement à l’année dernière.
 
 <!-- tableau id=p027-t444 pages=27 -->
-Tableau 16 : Crédits des autres missions dédiés au financement de la protection sociale (en M€)
+- **Titre** : Tableau 16 : Crédits des autres missions dédiés au financement de la protection sociale (en M€)
 
 | Dispositif › Allocation pour demandeur d'asile | Mission › Immigration, asile et | Programme › 303 - Immigration et asile | Exécution 2019 | LFI 2020 | PLF 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -786,11 +762,10 @@ Tableau 16 : Crédits des autres missions dédiés au financement de la protecti
 | › |  |  |  | 18 | 18 |
 | Total |  |  | 990 | 934 | 947 |
 
-* A noter que la LFSS pour 2020 comporte, pour l’année 2020, une disposition instaurant une forfaitisation de la compensation versée depuis le programme 192 au titre de l’exonération « Jeunes entreprises innovantes ».
+- **Note** : * A noter que la LFSS pour 2020 comporte, pour l’année 2020, une disposition instaurant une forfaitisation de la compensation versée depuis le programme 192 au titre de l’exonération « Jeunes entreprises innovantes ».
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 # 3. Équilibre financier des relations entre l’État et la sécurité sociale
 
@@ -801,7 +776,6 @@ Deux exemples de dérogation au principe posé par l’article L. 131-7 : Les r�
 [^12]: 12 La compensation des pertes de recettes pour la sécurité sociale résultant de la transformation du CICE en réduction de cotisations maladie et le renforcement des allègements généraux, prévus dans la LFI 2018 pour 2019, s’est également faite selon ce principe.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 ii. Présentation de l’état semestriel L’état semestriel compare, d’une part, le coût supporté par les régimes obligatoires de base de sécurité sociale au titre des mesures faisant l’objet d’une compensation, et d’autre part, les financements mobilisés par l’État pour la couverture de ce coût.
 
@@ -832,7 +806,6 @@ Source : Annexes « Bilan des relations financières entre l’État et la prote
 [^13]: 13 Il intègre notamment les coûts et les versements des régimes complémentaires, qui ne sont pas inclus dans le périmètre de l’état semestriel
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Depuis 2007, un mouvement d’équilibrage des relations entre l’État et la sécurité sociale a été amorcé. La définition de meilleures règles de gouvernance et de gestion et l’intervention de trois opérations d’apurement (2007, 2010 et 2015) ont ainsi permis de tenir un solde aux alentours de +/-500 M€ depuis 2010 contre près de 7 Md€ en 2006. La dette de l’État au 31 décembre 2019, actualisée au 30 juin 2020, s’établit à 891 M€, soit une très légère baisse de 10 M€ par rapport au 31 décembre 2018. L’évolution du montant de la dette des dernières années est toutefois à rapporter au montant global des sommes dues (49 Md€) : le niveau de dette accumulé représente ainsi moins de 2 % des flux échangés entre l’État et la sécurité sociale. Au cours de l’exercice 2019, la réduction de la dette est principalement imputable à la subvention de l’Etat à la caisse de prévoyance et de retraite de la SNCF légèrement supérieure au niveau d’équilibre. Ce surplus a permis d’abonder la trésorerie de cette caisse et de desserrer en partie ses contraintes financières.
 
@@ -845,10 +818,9 @@ L’état semestriel au 30 juin retrace la situation au 31 décembre de l’ann�
 [^14]: 14 Ces corrections de solde portent uniquement depuis 2017 sur le coût des dispositifs. Les versements effectués au titre des années antérieures n’ont ainsi pas été recensés dans l’état semestriel au 30 juin afin de ne pas scinder arbitrairement les versements en fonction de la date de leur réalisation. En outre, les versements effectués au titre des années antérieures venaient souvent réduire à due concurrence les montants destinés à financer les dépenses de l’année en cours. Ces versements avaient ainsi pour effet d’améliorer artificiellement le solde de dette entre l’État et la sécurité sociale au 30 juin, alors que ce solde se dégradait ensuite dans l’état semestriel au 31 décembre suivant en l’absence d’ouverture complémentaire de crédits par l’État en loi de finances rectificative. 15 La dette de l’Etat vis-à-vis de la Sécurité sociale s’élève à 890,6 M€ au 30 juin 2020 (situation au 31 décembre 2019 et actualisée au 30 juin 2021) contre 743,4 M€ estimée initialement le 31 décembre 2019.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 <!-- tableau id=p032-t116 pages=32-33 -->
-Tableau 17 : État semestriel par dispositif actualisé au 30 juin 2020 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2019
+- **Titre** : Tableau 17 : État semestriel par dispositif actualisé au 30 juin 2020 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2019
 
 | DISPOSITIFS | P r o g r a m m e s | Situation nette au 31/12/2018 actualisée au 30/06/2019 (a) | Versements pour 2018 et antérieurs (b) | Coût total de la mesure en 2019 › [c] | Coût pour la branche Maladie | Coût pour la branche AT-MP | Coût pour la branche Vieillesse | Coût pour la branche Famille | Versements de l'Etat pour 2019 comptabilisés entre le 1er janvier et le 31 décembre 2019 (d) | Situation nette au 31 décembre 2019 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2020 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -938,10 +910,8 @@ Tableau 17 : État semestriel par dispositif actualisé au 30 juin 2020 des somm
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 <!-- tableau id=p034-t085 pages=34 -->
 | DISPOSITIFS | P r o g r a m m e | Situation nette au 31/12/2018 actualisée au 30/06/2019 (a) | Versements pour 2018 et antérieurs (b) | Coût total de la mesure en 2019 › [c] | Coût pour la branche Maladie | Coût pour la branche AT-MP | Coût pour la branche Vieillesse | Coût pour la branche Famille | Versements de l'Etat pour 2019 comptabilisés entre le 1er janvier et le 31 décembre 2019 (d) | Situation nette au 31 décembre 2019 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2020 (g)=(e+f) |
@@ -987,9 +957,9 @@ Tableau 17 : État semestriel par dispositif actualisé au 30 juin 2020 des somm
 | › Associations intermédiaires | 102 | -4 667 003,44 € | -4 183 523,60 € | 5 905 893,05 € | 2 837 781,98 € | 0,00 € | 2 314 988,78 € | 753 122,29 € | 11 183 523,59 € | -5 761 110,38 € |  | -5 761 110,38 € |
 | › Réduction de cotisation maladie des exploitants agricoles | 154 | -56 403 642,13 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | 0,00 € | -56 403 642,13 € |  | -56 403 642,13 € |
 | TOTAL GENERAL |  | 900 823 403,39 € | 66 896 694,98 € | 47 821 478 329,02 € | 3 505 657 406,58 € | 130 654 734,12 € | 5 939 108 648,61 € | 38 246 057 539,71 € | 47 912 031 403,19 € | 743 373 634,24 € | 147 217 286,72 € | 890 590 920,96 € |
-<!-- /tableau -->
 
-Note de lecture : un montant positif correspond à une dette de l’État vis-à-vis des organismes de sécurité sociale, un montant négatif à une créance.
+- **Lecture** : un montant positif correspond à une dette de l’État vis-à-vis des organismes de sécurité sociale, un montant négatif à une créance.
+<!-- /tableau -->
 
 ### v. Rénovation des relations financières entre l’État et la sécurité sociale
 
@@ -998,12 +968,11 @@ Partant du constat de la complexification croissante des relations financières 
 Ces nouvelles règles garantissent l’équilibre durable de la sécurité sociale, la poursuite de la trajectoire financière de désendettement des régimes sociaux et leur contribution à l’équilibre des finances publiques.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 # Annexes Annexe 1 : Liste et rendement des prélèvements fiscaux bénéficiant aux organismes de protection sociale
 
 <!-- tableau id=p035-t173 pages=35-37 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | Taxe | Référence juridique | Organisme bénéficiaire | Exécution 2019 (brute) | Prévision d'exécution 2020 (brute) | Prévision d'exécution 2021 (brute) |
 | --- | --- | --- | --- | --- | --- |
@@ -1065,10 +1034,8 @@ En millions d’euros
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 ## Annexe 2 : Principaux flux financiers entre l’État et les organismes de protection sociale
 
@@ -1079,7 +1046,7 @@ En millions d’euros
 Missions Cohésion des territoires Aides personnelles au logement
 
 <!-- tableau id=p038-t192 pages=38 -->
-FNAL
+- **Titre** : FNAL
 
 |  |
 | --- |
@@ -1124,12 +1091,9 @@ Branche vieillesse
 Légende : Compensation d’exonérations Autres flux
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
-
-## Annexe 3 : État semestriel par régime actualisé au 30 juin 2020 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2019
 
 <!-- tableau id=p039-t152 pages=39 -->
-Annexe 3 : État semestriel par régime actualisé au 30 juin 2020 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2019
+- **Titre** : Annexe 3 : État semestriel par régime actualisé au 30 juin 2020 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2019
 
 | NOM DU REGIME | Situation nette au 31/12/2018 actualisée au 30/06/2019 (a) | Versements pour 2018 et antérieurs effectués entre le 1 janvier et le 31 décembre 2019 (b) | Coût total de la mesure en 2019 › [c] | Coût pour la branche Maladie | Coût pour la branche AT-MP | Coût pour la branche Vieillesse | Coût pour la branche Famille | Versements de l'Etat pour 2019 comptabilisés entre le 1er janvier et le 31 décembre 2019 (d) | Situation nette au 31 décembre 2019 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2020 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,6 +1122,6 @@ Annexe 3 : État semestriel par régime actualisé au 30 juin 2020 des sommes re
 | ›› CANSSM | -702 821,20 € | -481 279,05 € | 1 454 523,52 € | 0,00 € | 0,00 € | 1 454 523,52 € | 0,00 € | 1 724 620,70 € | -491 639,33 € | 221 542,15 € | -270 097,18 € |
 | ›› AUTRES REGIMES | 151 044 357,25 € | 85 231 161,68 € | 4 694 201 629,37 € | 223 207 077,25 € | 32 985 898,59 € | 3 508 615 107,61 € | 929 393 545,92 € | 4 819 307 183,94 € | -59 292 359,00 € | 147 217 286,72 € | 87 924 927,72 € |
 | TOTAL GENERAL | 900 823 403,39 € | 66 896 694,98 € | 47 821 478 329,02 € | 3 505 657 406,58 € | 130 654 734,12 € | 5 939 108 648,61 € | 38 246 057 539,71 € | 47 912 031 403,19 € | 743 373 634,24 € | 147 217 286,72 € | 890 590 920,96 € |
-<!-- /tableau -->
 
-Note de lecture : un montant positif correspond à une dette de l’État vis-à-vis des organismes de sécurité sociale, un montant négatif à une créance.
+- **Lecture** : un montant positif correspond à une dette de l’État vis-à-vis des organismes de sécurité sociale, un montant négatif à une créance.
+<!-- /tableau -->

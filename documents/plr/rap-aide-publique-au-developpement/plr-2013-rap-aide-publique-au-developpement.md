@@ -145,10 +145,8 @@ Enfin, le CICID a également permis de valider au niveau interministériel les t
 
 ### OBJECTIF : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-### Indicateur 110-1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
-
 <!-- tableau id=p011-t373 pages=11 -->
-Indicateur 110-1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
+- **Titre** : Indicateur 110-1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 110) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -158,10 +156,8 @@ Indicateur 110-1.1 : Part des ressources subventionnées des banques multilatér
 
 ### OBJECTIF : Mettre en oeuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
-### Indicateur 209-3.1 : Concentration des subventions
-
 <!-- tableau id=p011-t502 pages=11 -->
-Indicateur 209-3.1 : Concentration des subventions
+- **Titre** : Indicateur 209-3.1 : Concentration des subventions
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 209) › 1. Part des subventions dans les pays pauvres prioritaires | Unité › % | Réalisation 2013 › 50* |
 | --- | --- | --- |
@@ -359,7 +355,7 @@ Mode de calcul : Le calcul de l’indicateur intègre les dons et comptabilise l
 ### INDICATEUR 1.2 : Répartition des engagements multilatéraux selon les priorités sectorielles françaises
 
 <!-- tableau id=p018-t473 pages=18 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -419,9 +415,9 @@ Pour 2013, la part des ressources consacrées à l’Afrique sub-saharienne (54 
 |  | 2012 | 9 | 10 |
 | Fonds multilatéral du protocole de Montréal | 2013 | 3 | 7 |
 | + | 2012 | 8 | 4 |
-<!-- /tableau -->
 
-Note : ratios calculés sur la base des engagements en dons et élément-don des prêts (unité : %).
+- **Note** : ratios calculés sur la base des engagements en dons et élément-don des prêts (unité : %).
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
@@ -431,7 +427,7 @@ Note : ratios calculés sur la base des engagements en dons et élément-don des
 ### INDICATEUR 2.1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat
 
 <!-- tableau id=p020-t215 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,7 +443,7 @@ Mode de calcul : L’effet de levier correspond au rapport entre le montant tota
 ### INDICATEUR 2.2 : Capacité de l’AFD, de la Banque mondiale et du FASEP à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p020-t458 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -496,10 +492,8 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t254 pages=22 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -516,10 +510,8 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 | Total des AE consommées |  |  | 6 830 390 | 341 716 851 | 35 000 000 | 383 547 241 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t486 pages=22 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -541,10 +533,8 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -558,10 +548,8 @@ Dans le cadre général des finalités françaises de l’aide publique au déve
 | Total des AE consommées |  |  | 4 277 260 | 457 831 514 | 216 925 387 |  | 679 034 161 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t448 pages=23 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,10 +584,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 25 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 110 Aide économique et financière au développement 25 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -622,30 +608,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p026-t274 pages=26 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 35 000 000 |  | 14 774 989 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p026-t382 pages=26 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  |  |  |  |  | 57 017 203 |  | 69 033 940 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t491 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +641,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2013 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2013.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p027-t342 pages=27 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p027-t342 pages=27 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -683,10 +662,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t221 pages=28 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -720,10 +697,8 @@ Une levée partielle de cette réserve est intervenue à hauteur de 7 683 236 �
 <!-- p. 29 -->
 <!-- entete-page: PLR 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 29 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p029-t170 pages=29 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -734,7 +709,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p029-t409 pages=29 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,8 +735,9 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p030-t179 pages=30 unite="(en millions d’euros)" -->
-Prévision de couverture sur les prochains exercices des engagements à couvrir au 31 décembre 2013
+<!-- tableau id=p030-t179 pages=30 -->
+- **Titre** : Prévision de couverture sur les prochains exercices des engagements à couvrir au 31 décembre 2013
+- **Unité** : (en millions d’euros)
 
 |  | AE restant à couvrir au 31/12/2013 | 2014 | 2015 | 2016 | CP au-delà de 2016 | CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -796,10 +772,8 @@ Prévision de couverture sur les prochains exercices des engagements à couvrir 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aide économique et financière multilatérale
-
 <!-- tableau id=p031-t204 pages=31 -->
-ACTION n° 01 : Aide économique et financière multilatérale
+- **Titre** : ACTION n° 01 : Aide économique et financière multilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -809,10 +783,8 @@ ACTION n° 01 : Aide économique et financière multilatérale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t353 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -821,10 +793,8 @@ DÉPENSES D’INTERVENTION
 
 ### PARTICIPATION AU GROUPE DE LA BANQUE MONDIALE ET AU FONDS MONÉTAIRE INTERNATIONAL
 
-#### Fonds fiduciaires de la Banque mondiale
-
 <!-- tableau id=p031-t461 pages=31 -->
-Fonds fiduciaires de la Banque mondiale
+- **Titre** : Fonds fiduciaires de la Banque mondiale
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -834,10 +804,8 @@ Fonds fiduciaires de la Banque mondiale
 
 Suite à la signature du traité d’amitié et de coopération entre la République française et la République islamique d’Afghanistan du 27 janvier 2012, la France a décidé de poursuivre son soutien au Fonds fiduciaire de la Banque mondiale pour la reconstruction de l’Afghanistan (Afghanistan reconstruction trust fund – ARTF). Alimenté par 30 donateurs (plus de 3 Md$ d’engagements à ce jour), ce fonds permet d’une part d’abonder le budget de l’État, et constitue d’autre part un instrument de coordination et de concentration de l’aide internationale sur les programmes prioritaires identifiés par le gouvernement afghan. Ainsi, la France a versé, en 2013, 4 M€ (AE=CP) à l’Afghanistan à travers l’ARTF, montant destiné notamment à un programme d’amélioration de la gestion de l’eau dans le secteur agricole.
 
-#### Fonds fiduciaire LAB/LAT
-
 <!-- tableau id=p031-t639 pages=31 -->
-Fonds fiduciaire LAB/LAT
+- **Titre** : Fonds fiduciaire LAB/LAT
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -850,10 +818,8 @@ La France a décidé en 2008 de participer au financement d’un fonds fiduciair
 <!-- p. 32 -->
 <!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-#### Fonds de transition de la Banque internationale pour la reconstruction et le développement
-
 <!-- tableau id=p032-t143 pages=32 -->
-Fonds de transition de la Banque internationale pour la reconstruction et le développement
+- **Titre** : Fonds de transition de la Banque internationale pour la reconstruction et le développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -863,10 +829,8 @@ Fonds de transition de la Banque internationale pour la reconstruction et le dé
 
 Suite à la réunion des ministres des finances du Partenariat de Deauville du 20 avril 2012 à Washington et au sommet du G8 à Camp David le 19 mai 2012, un fonds de transition « MENA Transition Fund » pour l’assistance technique dans les pays méditerranéens en transition démocratique a été créé. L’accord d’administration, signé avec la Banque mondiale le 9 novembre 2012, prévoit un versement de 5 M€ en 2012 et un second versement du même montant en 2013. Les montants exécutés correspondent au second versement en AE=CP.
 
-#### FMI – bonification FRPC/FEC
-
 <!-- tableau id=p032-t318 pages=32 -->
-FMI – bonification FRPC/FEC
+- **Titre** : FMI – bonification FRPC/FEC
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -882,10 +846,8 @@ Le besoin de crédits pour 2013 était estimé à 19,05 M€ en AE = CP. L’ex�
 
 ### CONTRIBUTION AUX FONDS SECTORIELS
 
-#### Initiative G20
-
 <!-- tableau id=p032-t639 pages=32 -->
-Initiative G20
+- **Titre** : Initiative G20
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -927,10 +889,8 @@ Deux centres régionaux d'assistance technique en Afrique (AFRITAC) reçoivent u
 
 SANTE
 
-#### Facilité financière internationale pour la vaccination (IFFIm)
-
 <!-- tableau id=p034-t153 pages=34 -->
-Facilité financière internationale pour la vaccination (IFFIm)
+- **Titre** : Facilité financière internationale pour la vaccination (IFFIm)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -949,7 +909,7 @@ La participation de la France au titre du programme 110 s’élève à 867,16 M�
 SECURITE NUCLEAIRE
 
 <!-- tableau id=p034-t618 pages=34 -->
-Le Fonds du sarcophage de Tchernobyl (Chernobyl Shelter Fund - CSF) et le Compte pour la Sûreté Nucléaire (NSA, Nuclear Safety Account).
+- **Titre** : Le Fonds du sarcophage de Tchernobyl (Chernobyl Shelter Fund - CSF) et le Compte pour la Sûreté Nucléaire (NSA, Nuclear Safety Account).
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -968,10 +928,8 @@ Les négociations conduites en 2011 par la présidence française du G8 ont perm
 
 ENVIRONNEMENT
 
-#### Fonds pour l'environnement mondial (FEM)
-
 <!-- tableau id=p035-t238 pages=35 -->
-Fonds pour l'environnement mondial (FEM)
+- **Titre** : Fonds pour l'environnement mondial (FEM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -983,10 +941,8 @@ La cinquième reconstitution du FEM, finalisée en 2010, s’élève à 4,25 Mds
 
 Les AE correspondantes ont été engagées en 2010 à hauteur de 154 M€, puis de 41,94 M€ en loi de finances rectificative 2011.Le montant exécuté en 2013 correspond à la troisième tranche de paiement.
 
-#### Fonds multilatéral du protocole de Montréal
-
 <!-- tableau id=p035-t441 pages=35 -->
-Fonds multilatéral du protocole de Montréal
+- **Titre** : Fonds multilatéral du protocole de Montréal
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -998,10 +954,8 @@ Signé en 1987, le Fonds multilatéral du protocole de Montréal relatif à la r
 
 AIDE AU COMMERCE – APPUI AU SECTEUR PRIVE
 
-#### Participation au FIAS, programme d’appui à l’amélioration du secteur privé en Afrique
-
 <!-- tableau id=p035-t676 pages=35 -->
-Participation au FIAS, programme d’appui à l’amélioration du secteur privé en Afrique
+- **Titre** : Participation au FIAS, programme d’appui à l’amélioration du secteur privé en Afrique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1014,10 +968,8 @@ Participation au FIAS, programme d’appui à l’amélioration du secteur priv�
 
 S’inscrivant dans le cadre de l’initiative pour le secteur privé en Afrique approuvée par le CICID de juin 2009, la contribution française au FIAS (« Foreign Investment Advisory Services ») a pour objectif d’améliorer l’environnement des affaires en Afrique, notamment en Afrique francophone, afin de favoriser le développement du secteur privé. Le programme finance de l’assistance technique pour la levée des contraintes transversales (réglementation des marchés, fiscalité, douanes) mais aussi spécifiques aux filières industrielles à fort potentiel (certification des produits, formation des acteurs, mise en place d’infrastructures spécialisées et d’un cadre concurrentiel). Il est logé au sein de la Société financière internationale du groupe de la Banque mondiale. La France s’est engagée une première fois en 2008, puis en 2010 et en 2012 à hauteur de 2 M€, ciblés sur le soutien à l’harmonisation du droit des affaires en Afrique. Le dernier accord signé le 30 octobre 2012 prévoit le versement d’un million d’euros en 2012 et 2013. Le montant de 1 M€ en CP correspond au versement de la seconde tranche.
 
-#### Facilité euro-méditerranéenne d’investissement et de partenariat (FEMIP)
-
 <!-- tableau id=p036-t267 pages=36 -->
-Facilité euro-méditerranéenne d’investissement et de partenariat (FEMIP)
+- **Titre** : Facilité euro-méditerranéenne d’investissement et de partenariat (FEMIP)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1027,10 +979,8 @@ Facilité euro-méditerranéenne d’investissement et de partenariat (FEMIP)
 
 Créée en 2002, la FEMIP regroupe les actions de la Banque européenne d’investissement (BEI) dans le bassin méditerranéen. Elle a pour mission, dans le cadre de la politique européenne de voisinage, de promouvoir le développement économique et financier des pays partenaires de la rive Sud de la Méditerranée. Ses deux priorités sont le soutien au secteur privé et le développement d’un environnement propice à l’investissement, notamment au travers d’infrastructures performantes et de systèmes bancaires adaptés. Un fonds fiduciaire (FEMIP « Trust Fund », FTF) lui a été adossé en 2004. La France, comme quinze autres pays dont l’Allemagne (2 M€), l’Espagne (10 M€), l’Italie (2,5 M€), le Royaume-Uni (3 M€) et la Commission européenne (1 M€), en a été contributrice à sa création, à hauteur de 4 M€. Ce fonds fiduciaire finance notamment des projets d’assistance technique, des études de faisabilité (stade amont des projets), l’organisation de séminaires BEI et des opérations de capital-investissement. Doté initialement de 34,5 M€, le FTF a fait l’objet d’un ré-abondement en 2012. La France s’est engagée à contribuer pour 3 M€ à cette seconde levée de fonds, dans un contexte qui nécessitait un signal politique fort. Un premier versement de 1,5 M€ de CP est intervenu en 2012, le second, de même montant et financé par les reports de 2012 sur 2013, a, comme prévu, été réalisé en 2013.
 
-#### Fonds de Doha
-
 <!-- tableau id=p036-t496 pages=36 -->
-Fonds de Doha
+- **Titre** : Fonds de Doha
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1040,10 +990,8 @@ Fonds de Doha
 
 Le Fonds de Doha, créé en 2001, est destiné à la formation aux négociations multilatérales des pays en développement (PED), des pays les moins avancés (PMA) et des pays à bas revenu. Il est géré par l’Organisation mondiale du commerce (OMC) et est financé par des contributions multilatérales volontaires. Depuis 2007, l’ampleur des activités du Fonds de Doha a requis une augmentation des contributions des bailleurs de fonds. La France a décidé de reconduire son aide à hauteur d’un engagement de 3 M€ sur une période triennale (2012/2014). L’exécution en CP, soit 1 M€, correspond au paiement de la seconde tranche.
 
-#### Fonds cadre intégré PMA
-
 <!-- tableau id=p036-t648 pages=36 -->
-Fonds cadre intégré PMA
+- **Titre** : Fonds cadre intégré PMA
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1056,10 +1004,8 @@ Contrairement au fonds de Doha, le fonds cadre intégré, créé en 1997, est ex
 <!-- p. 37 -->
 <!-- entete-page: PLR 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p037-t149 pages=37 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1068,10 +1014,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### PARTICIPATION AU GROUPE DE LA BANQUE MONDIALE ET AU FONDS MONÉTAIRE INTERNATIONAL
 
-#### Association internationale de développement (AID)
-
 <!-- tableau id=p037-t265 pages=37 -->
-Association internationale de développement (AID)
+- **Titre** : Association internationale de développement (AID)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1110,10 +1054,8 @@ La contribution française à l’AID est libellée en dollars américains et fa
 
 ### PARTICIPATION AUX GROUPES DES BANQUES RÉGIONALES
 
-#### Fonds africain de développement (FAD)
-
 <!-- tableau id=p038-t340 pages=38 -->
-Fonds africain de développement (FAD)
+- **Titre** : Fonds africain de développement (FAD)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1136,10 +1078,8 @@ La France s’est engagée à contribuer à hauteur de 380,92 M€ à la douziè
 <!-- p. 39 -->
 <!-- entete-page: PLR 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
-#### Fonds asiatique de développement (FAsD)
-
 <!-- tableau id=p039-t141 pages=39 -->
-Fonds asiatique de développement (FAsD)
+- **Titre** : Fonds asiatique de développement (FAsD)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1155,10 +1095,8 @@ Les négociations pour la onzième reconstitution du FAsD ont été menées en 2
 
 Les AE au titre de cette nouvelle reconstitution ont été engagées en 2012. La France s’est engagée à contribuer à hauteur de 95 M€ à la dixième reconstitution du FAsD (FAsD-XI) couvrant la période 2013-2016, ce qui la place au 8ème rang des donateurs. Le montant des CP versés en 2013 sur cette ligne, soit 23,13 M€, correspond à la première annuité de cette reconstitution.
 
-#### Fonds des opérations spéciales de la Banque interaméricaine de développement
-
 <!-- tableau id=p039-t474 pages=39 -->
-Fonds des opérations spéciales de la Banque interaméricaine de développement
+- **Titre** : Fonds des opérations spéciales de la Banque interaméricaine de développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1175,10 +1113,8 @@ Le Fonds des opérations spéciales (FOS) est le guichet concessionnel de la Ban
 
 AGRICULTURE ET DEVELOPPEMENT RURAL
 
-#### Fonds international de développement agricole (FIDA)
-
 <!-- tableau id=p040-t173 pages=40 -->
-Fonds international de développement agricole (FIDA)
+- **Titre** : Fonds international de développement agricole (FIDA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1197,10 +1133,8 @@ Le FIDA est une institution financière internationale et une organisation spéc
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t585 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1209,10 +1143,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### INTERVENTIONS D’AIDE BILATÉRALE RELEVANT DE L’AGENCE FRANÇAISE DE DÉVELOPPEMENT (AFD)
 
-#### Rémunération de l'AFD
-
 <!-- tableau id=p040-t709 pages=40 -->
-Rémunération de l'AFD
+- **Titre** : Rémunération de l'AFD
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1236,10 +1168,8 @@ Cette dotation vise à financer des évaluations rétrospectives par le service 
 
 ### GESTION DES OPÉRATIONS DE PRÊTS RPE
 
-#### Rémunération de Natixis
-
 <!-- tableau id=p041-t616 pages=41 -->
-Rémunération de Natixis
+- **Titre** : Rémunération de Natixis
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1252,10 +1182,8 @@ La direction des activités institutionnelles de Natixis reçoit une rémunérat
 <!-- p. 42 -->
 <!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-#### Évaluation préalable de la RPE et appui au montage des projets
-
 <!-- tableau id=p042-t139 pages=42 -->
-Évaluation préalable de la RPE et appui au montage des projets
+- **Titre** : Évaluation préalable de la RPE et appui au montage des projets
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1265,10 +1193,8 @@ La direction des activités institutionnelles de Natixis reçoit une rémunérat
 
 Les crédits concernés par cette ligne servent principalement à rémunérer les missions d'expertise réalisées par des experts indépendants dans le cadre de l’évaluation préalable des dossiers soumis au comité interministériel d'examen des projets pour un financement au titre des prêts de la RPE ou des dons du FASEP. L’exécution 2013 s’élève à 0,10 M€ en AE et 0,11 M€ en CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p042-t290 pages=42 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1280,10 +1206,8 @@ DÉPENSES D’INTERVENTION
 
 ### Transferts aux entreprises
 
-#### Bonifications des prêts en outre-mer
-
 <!-- tableau id=p042-t438 pages=42 -->
-Bonifications des prêts en outre-mer
+- **Titre** : Bonifications des prêts en outre-mer
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1293,10 +1217,8 @@ Bonifications des prêts en outre-mer
 
 L’intervention de l’AFD dans l’outre-mer se fait essentiellement par le biais de prêts à taux d’intérêt bonifié par l’État, en faveur des collectivités publiques et des PME. Les prêts aux collectivités financent notamment des infrastructures, des projets environnementaux et des équipements scolaires. Pour les collectivités du Pacifique, s’ajoutent des investissements dans le secteur de l’agriculture, de l’élevage et de la pêche. S’agissant des prêts bonifiés destinés aux PME, le cœur de cible des interventions de l’AFD reste les très petites entreprises, notamment dans les collectivités du Pacifique afin de soutenir leur développement. À compter de l’exercice 2010, les AE ont été intégralement transférées au programme 123 « Conditions de vie outre-mer » du ministère chargé de l’outre-mer, de même que les CP, à l’exception de ceux qui sont appelés sur des AE engagées les années antérieures à 2010. La consommation de 20,06 M€ de CP correspond pour la totalité à des engagements antérieurs à 2010. Les bonifications au titre d’un prêt donné sont versées à l’AFD tout au long de la période d’amortissement de ce prêt. Transferts aux autres collectivités
 
-#### Bonifications de prêts dans les États étrangers
-
 <!-- tableau id=p042-t713 pages=42 -->
-Bonifications de prêts dans les États étrangers
+- **Titre** : Bonifications de prêts dans les États étrangers
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1309,10 +1231,8 @@ Bonifications de prêts dans les États étrangers
 
 Les bonifications de taux d’intérêt versées par l'État à l’Agence française de développement (AFD) permettent d’abaisser les taux proposés par l’AFD aux bénéficiaires de ses prêts dans les États étrangers. Le niveau de bonification consenti dépend du niveau de développement du pays considéré, du niveau de son endettement et, le cas échéant, du type de projet financé. La bonification est versée par l’État tout au long de la durée d’amortissement du prêt considéré, ce qui fait que la demande d’AE d’une année donnée se traduit par un besoin de CP étalé sur les 15 à 20 années suivantes, selon une courbe en cloche culminant sept années environ après le décaissement du prêt. Le besoin de CP d’une année donnée résulte donc essentiellement des engagements pris les années antérieures et n’est lié que marginalement aux engagements de l’année en cours. Les crédits de la présente ligne contribuent, conjointement à la « ressource à condition spéciale » du programme 853 (prêts très concessionnels de la DG Trésor à l’AFD), au financement des activités de prêt de l’AFD. S’agissant de la répartition géographique de cet effort budgétaire, le Comité interministériel de la coopération internationale et du développement du 31 juillet 2013 a réaffirmé l’objectif de concentration géographique des ressources budgétaires consacrées à notre politique d’aide publique au développement, à travers la définition d’un système dit de « partenariats différenciés », qui consiste à ajuster les modalités d’intervention de l’AFD (et, s’agissant des prêts, leurs conditions financières et donc le niveau de bonification consommé) en fonction des caractéristiques et des besoins des pays bénéficiaires. S’agissant de l’activité de prêt, cet objectif conduit à réserver les outils de prêt les plus concessionnels (consommant le plus de bonifications et/ou de RCS - ressource à condition spéciale - du programme 853) à un groupe de pays pauvres prioritaires, principalement situés en Afrique subsaharienne francophone, et à n’autoriser l’AFD à intervenir dans des pays émergents (Chine, Inde, Indonésie, Philippines, Brésil, Mexique, Colombie, etc.) que sous forme de prêts faiblement, voire non bonifiés pour les grands pays émergents. La sous-consommation de CP (168,9 M€) par rapport à la dotation de la LFI s’explique notamment par le retard pris dans les négociations de certains projets.
 
-#### Bonifications pour l’initiative de lutte contre le changement climatique
-
 <!-- tableau id=p043-t433 pages=43 -->
-Bonifications pour l’initiative de lutte contre le changement climatique
+- **Titre** : Bonifications pour l’initiative de lutte contre le changement climatique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1325,10 +1245,8 @@ Lors du sommet du G8 de juillet 2008, les chefs d’État et de gouvernement ont
 <!-- p. 44 -->
 <!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-#### Fonds français pour l’environnement mondial (FFEM)
-
 <!-- tableau id=p044-t135 pages=44 -->
-Fonds français pour l’environnement mondial (FFEM)
+- **Titre** : Fonds français pour l’environnement mondial (FFEM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1347,10 +1265,8 @@ Le FFEM, créé en 1994, est un instrument majeur de la coopération bilatérale
 
 En 2013, la France a fait l’objet d’un « examen par les pairs » de ses politiques de coopération pour le développement. Cet exercice a été organisé par le Comité d’aide au développement (CAD) de l’OCDE et a donné lieu à différentes dépenses qui doivent être prises en charge par le pays examiné. La direction générale du Trésor s’est engagée, par lettre du 6 décembre 2012 adressée au Président du CAD, de verser une contribution volontaire de 12 500 € pour couvrir les coûts liés à cet examen. Les AE correspondantes ont été engagées en 2012.
 
-#### Aides budgétaires globales
-
 <!-- tableau id=p044-t543 pages=44 -->
-Aides budgétaires globales
+- **Titre** : Aides budgétaires globales
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1362,10 +1278,8 @@ Les aides budgétaires globales (ABG) se distinguent des aides-projets ou des ai
 
 ### COOPÉRATION TECHNIQUE ET INGÉNIERIE
 
-#### FASEP
-
 <!-- tableau id=p044-t733 pages=44 -->
-FASEP
+- **Titre** : FASEP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1378,10 +1292,8 @@ FASEP
 
 L’aide au renforcement des capacités des pays en développement passe notamment par des dons, pour l’aide à la réalisation de projets d’investissement. Le FASEP (Fonds d’études et d’aide au secteur privé) permet de financer des études de faisabilité en amont de projets d'investissement, des prestations d'assistance technique ou de coopération institutionnelle à finalité économique ou financière, ainsi que des dispositifs de soutien au secteur privé, faisant appel au savoir-faire français dans les pays en développement, émergents et en transition. En 2013, 25 opérations ont été engagées au titre du FASEP dans 19 pays. Les secteurs concernés ont été l’eau et l’environnement (31 %), l’aide au secteur privé (24 %), l’énergie (20 %), la ville durable (12 %), les transports (11 %) et l’agriculture (2 %). La prédominance du secteur eau et environnement s’explique par plusieurs dossiers de grande ampleur et pour lesquels le financement octroyé est supérieur à la moyenne (études pour la réalisation d’une station de traitement d’eau au Pakistan, optimisation du réseau d’eau dans trois quartiers de la capitale birmane); quant à l’aide au secteur privé, elle s’explique par une ligne FASEP importante (4 M€) dédiée au Maroc dans le cadre d’un dispositif de soutien financier à destination des PME marocaines. Les crédits de paiement ont été décaissés pour un montant de 16,6 M€. La sous-consommation des crédits s’explique principalement par de moindres consommations de CP concernant les projets de la ligne à grande vitesse (LGV) au Maroc, du métro au Caire et du métro de Belgrade.
 
-#### Dotation GIP ADETEF
-
 <!-- tableau id=p045-t323 pages=45 -->
-Dotation GIP ADETEF
+- **Titre** : Dotation GIP ADETEF
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1391,10 +1303,8 @@ Dotation GIP ADETEF
 
 ADETEF (Assistance au développement des échanges en technologies économiques et financières) est un groupement d’intérêt public dont la tutelle est exercée par la Direction générale du Trésor (DG Trésor). Cette agence de coopération technique apporte aux pays partenaires une expertise économique et financière ministérielle dans la réalisation de leurs projets de développement économique et social et de réforme institutionnelle. Elle intervient dans les pays émergents, en transition ou en développement sous de multiples formes : conseil, assistance à court, moyen et long terme, méthodologie et ingénierie pédagogique, audit dans des domaines tels que la procédure budgétaire, l'optimisation des systèmes budgétaires, fiscaux, de la prévision économique et de l’information statistique. En 2013, trois projets d’un montant de 4,07 M€, ont fait l’objet d’un redéploiement au sein du programme 110 et ont été engagés sur la ligne « Adetef ». Il s’agit de : - 3 M€ pour financer un programme de coopération en matière de partenariats public-privé en Afrique, - 0,37 M€ destinés au financement d’un programme d’appui à la modernisation de l’administration fiscale guinéenne en cofinancement de l’Union européenne, - 0,7 M€ pour le financement d’un registre inter-administratif d’entreprises qui fait suite à la visite du Président de la république en Palestine le 19 novembre 2013. Ce redéploiement a entrainé en 2013 une exécution de 8,2 M€ en AE. La consommation des crédits de paiements est conforme à la LFI.
 
-#### Coopération institutionnelle avec le ministère des finances ivoirien
-
 <!-- tableau id=p045-t626 pages=45 -->
-Coopération institutionnelle avec le ministère des finances ivoirien
+- **Titre** : Coopération institutionnelle avec le ministère des finances ivoirien
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1407,10 +1317,8 @@ Une déclaration d’intention commune actant le soutien de la France à la cré
 <!-- p. 46 -->
 <!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 03 : Traitement de la dette des pays pauvres
-
 <!-- tableau id=p046-t147 pages=46 -->
-ACTION n° 03 : Traitement de la dette des pays pauvres
+- **Titre** : ACTION n° 03 : Traitement de la dette des pays pauvres
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1420,10 +1328,8 @@ ACTION n° 03 : Traitement de la dette des pays pauvres
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t297 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1434,10 +1340,8 @@ DÉPENSES D’INTERVENTION
 
 ### Compensation des annulations de dettes bilatérales et multilatérales
 
-#### Indemnisation de l’AFD au titre du traitement de la dette (Dakar I et II, Club de Paris)
-
 <!-- tableau id=p046-t439 pages=46 -->
-Indemnisation de l’AFD au titre du traitement de la dette (Dakar I et II, Club de Paris)
+- **Titre** : Indemnisation de l’AFD au titre du traitement de la dette (Dakar I et II, Club de Paris)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1474,10 +1378,8 @@ En second lieu, l’indemnisation de l’AFD au titre des annulations de dettes 
 
 Le montant total de ces traitements de dette s’établit donc à 1,42 M€ en AE et 57,70 M€ en CP.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p047-t277 pages=47 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1486,10 +1388,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 ### Compensation des annulations de la dette multilatérale
 
-#### Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’AID
-
 <!-- tableau id=p047-t404 pages=47 -->
-Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’AID
+- **Titre** : Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’AID
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1499,10 +1399,8 @@ Compensation des annulations de la dette multilatérale des pays pauvres très e
 
 A l’occasion du sommet du G8 à Gleneagles (juillet 2005), il a été décidé d’annuler la dette des pays pauvres très endettés envers l’AID. A l’instar de ses partenaires, la France s’est engagée à participer à la compensation auprès de l’AID du coût de cette annulation, à hauteur de 346,8 M€ à verser sur les dix prochaines années. A cette fin, les AE correspondantes ont été engagées en 2006. Afin d’avoir une meilleure visibilité de sa capacité d’engagement, l’AID a demandé à ses bailleurs de s’engager jusqu’en 2022 à hauteur de 680,16 M€. Compte tenu des sommes engagées en 2006 et des crédits accordés en 2011 sur cette ligne, un engagement partiel de 265,84 M€ a été réalisé, le solde ayant été engagé en janvier 2012. Le montant de CP de 38,64 M€ pour l’année 2013 a trait au septième versement correspondant à l’échéancier convenu avec l’AID suite à sa dernière reconstitution.
 
-#### Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds africain de développement
-
 <!-- tableau id=p047-t604 pages=47 -->
-Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds africain de développement
+- **Titre** : Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds africain de développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1549,10 +1447,9 @@ MISSION ECONOMIE
 
 P305 Stratégie économique et fiscale
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p048-t616 pages=48 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p048-t616 pages=48 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -1571,7 +1468,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p049-t218 pages=49 unite="(en milliers d’euros)" -->
+<!-- tableau id=p049-t218 pages=49 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aide économique et financière multilatérale | 670 256 |  | \+1 171 | 671 428 | \+0,2 % |
@@ -1580,7 +1479,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 1 094 112 |  | \+4 351 | 1 098 463 | \+0,4 % |
 <!-- /tableau -->
 
-<!-- tableau id=p049-t336 pages=49 unite="(en milliers d’euros)" -->
+<!-- tableau id=p049-t336 pages=49 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -4 351 |
@@ -1591,10 +1492,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 309 / Entretien des bâtiments de l’État | -52 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p049-t513 pages=49 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p049-t513 pages=49 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1625,7 +1525,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p050-t527 pages=50 unite="(en milliers d’euros)" -->
+<!-- tableau id=p050-t527 pages=50 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -1635,7 +1537,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 | Total | 759 875 |  | \+4 372 | 764 246 | \+0,6 % | 560 580 | \+203 667 | \+36,3 % |
 <!-- /tableau -->
 
-<!-- tableau id=p050-t688 pages=50 unite="(en milliers d’euros)" -->
+<!-- tableau id=p050-t688 pages=50 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -4 372 |  |
@@ -1656,7 +1560,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p051-t208 pages=51 unite="(en milliers d’euros)" -->
+<!-- tableau id=p051-t208 pages=51 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements |  |  | 0 | 0 % |
@@ -1770,7 +1676,7 @@ La direction générale de la mondialisation, du développement et des partenari
 ### INDICATEUR 1.1 : Lutter contre la pauvreté et réduire les inégalités
 
 <!-- tableau id=p057-t256 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1878,7 +1784,7 @@ Le niveau inférieur du ratio par rapport aux prévisions des PAP 2013 et 2014 e
 ### INDICATEUR 2.1 : Préserver les biens publics mondiaux
 
 <!-- tableau id=p060-t203 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2000,7 +1906,7 @@ Les pays en crise sont les suivants : Soudan, Haïti, Territoire palestinien, Ir
 ### INDICATEUR 3.2 : Part de l’APD européenne allouée à l’Afrique sub-saharienne
 
 <!-- tableau id=p062-t455 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2043,7 +1949,7 @@ La part de l’APD européenne allouée à l’Afrique sub-saharienne (sous indi
 ### INDICATEUR 4.1 : Renforcement des partenariats
 
 <!-- tableau id=p063-t515 pages=63 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2099,7 +2005,7 @@ CFI retient toutes les interventions, bilatérales ou multilatérales, réalisé
 ### INDICATEUR 4.2 : Evaluation de la performance des organismes mettant en oeuvre cette politique par rapport aux engagements des contrats d’objectifs et de moyens (COM) ou contrats d’objectifs et de performance (COP)
 
 <!-- tableau id=p064-t501 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,7 +2090,7 @@ La nouvelle grille d’indicateurs mise en place en 2013 comporte 21 indicateurs
 ### INDICATEUR 5.1 : Taux de projets de développement solidaire impliquant des migrants
 
 <!-- tableau id=p067-t639 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2202,10 +2108,8 @@ L’objectif n° 5 et l’indicateur rattaché ont été supprimés au PLF 2014.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p068-t254 pages=68 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2226,10 +2130,8 @@ L’objectif n° 5 et l’indicateur rattaché ont été supprimés au PLF 2014.
 | Total des AE consommées |  |  | 208 891 145 | 16 953 628 | -129 087 | 1 626 405 670 | 1 852 121 356 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t516 pages=68 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2255,10 +2157,8 @@ L’objectif n° 5 et l’indicateur rattaché ont été supprimés au PLF 2014.
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p069-t255 pages=69 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2275,10 +2175,8 @@ L’objectif n° 5 et l’indicateur rattaché ont été supprimés au PLF 2014.
 | Total des AE consommées |  |  | 213 230 126 | 8 095 740 | 1 622 134 436 |  | 1 843 460 302 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t501 pages=69 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2318,10 +2216,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 71 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 209 Solidarité à l’égard des pays en développement 71 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p071-t236 pages=71 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2347,10 +2243,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p071-t652 pages=71 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2012 | Autorisations d’engagement › Prévues en LFI pour 2013 | Crédits de paiement › Ouvertes en 2013 | Crédits de paiement › Ouverts en 2012 | Crédits de paiement › Prévus en LFI pour 2013 | Crédits de paiement › Ouverts en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2364,50 +2258,40 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p072-t274 pages=72 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20/11/2013 |  | 56 000 |  | 56 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p072-t382 pages=72 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/12/2013 |  |  |  |  | 300 000 |  | 300 000 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p072-t491 pages=72 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 46 623 |  | 46 623 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p072-t600 pages=72 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 54 506 937 |  | 905 912 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p072-t708 pages=72-73 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2423,20 +2307,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 73 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 209 Solidarité à l’égard des pays en développement 73 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p073-t254 pages=73 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  |  |  |  | 636 052 | 90 858 947 | 636 052 | 84 437 754 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p073-t363 pages=73 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2448,10 +2328,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p074-t221 pages=74 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2540,10 +2418,8 @@ S’agissant des crédits de titre 2, la réserve de précaution initiale du pro
 
 - la réouverture technique sur le programme 209 des engagements juridiques passés sur l’ex-programme 301 avant 2013 (14,98 M€ en AE et 134 K€ en CP).
 
-### CORRECTION DE L’EXECUTION
-
 <!-- tableau id=p076-t230 pages=76 -->
-CORRECTION DE L’EXECUTION
+- **Titre** : CORRECTION DE L’EXECUTION
 
 | Étiquettes de lignes | LFI 2013 › AE CP | LFI 2013 › AE CP | Consommation Chorus brute › AE CP | Consommation Chorus brute › AE CP | Consommation corrigée › AE CP | Consommation corrigée › AE CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2582,10 +2458,8 @@ CORRECTION DE L’EXECUTION
 <!-- p. 77 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 77 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p077-t143 pages=77 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2614,10 +2488,8 @@ Précisions méthodologiques
 
 Les corrections techniques ont pour objet de neutraliser l’impact des arrondis dans les consommations d’ETPT.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p077-t496 pages=77 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -2627,10 +2499,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 2 021 816 | 2 677 003 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p077-t635 pages=77 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p077-t635 pages=77 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2655,7 +2526,7 @@ Un solde net de -63 ETPT a fait l’objet de transferts en LFI 2013 : - -68 ETPT
 La consommation des ETPT n’est pas restituée de manière satisfaisante par l’outil CHORUS, compte tenu des particularités de la structure des emplois du ministère des affaires étrangères, et repose donc sur des données ministérielles : - le décompte des effectifs titulaires et contractuels de droit français (catégories d’emplois G1 à G3) est issu des applications de gestion RH du ministère des affaires étrangères ; - s’agissant des militaires (catégorie d’emplois G4), les éléments sont communiqués par les deux services concernés (direction de la coopération de sécurité et de défense, service de la sécurité diplomatique) ; - enfin, la consommation liée aux agents de droit local (catégorie d’emplois G5), dont la gestion et la paye sont largement déconcentrées, s’appuie sur les données communiquées mensuellement par chacun des postes à l’étranger, et sur le suivi de gestion à l’administration centrale. La consommation d’ETPT s’établit à 14 306 ETPT, soit 96,70 % du plafond d’emplois ministériel (14 798 ETPT), contre 96,84 % en 2012. La répartition par corps des effectifs titulaires du MAE (soit le tiers de son effectif) en décembre 2013 est la suivante (elle inclut les détachés dans les corps du MAE) :
 
 <!-- tableau id=p078-t584 pages=78 -->
-CONSOMMATION ETP - titulaires et détachés dans un corps du MAE - au 31 décembre 2013
+- **Titre** : CONSOMMATION ETP - titulaires et détachés dans un corps du MAE - au 31 décembre 2013
 
 | programme LOLF | Catégorie A AMB/MP/E | Catégorie A CAE | Catégorie A SAE | Catégorie A ASIC | Catégorie A autres corps | Catégorie B SCH | Catégorie B SESIC | Catégorie B autres corps | Catégorie C ADJCH | Catégorie C ADJTEC | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2682,7 +2553,7 @@ Schéma d'emplois
 initial
 
 <!-- tableau id=p079-t194 pages=79 -->
-réalisé
+- **Titre** : réalisé
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2714,7 +2585,7 @@ La consommation des crédits de titre 2 s’est établie à 99,88 % des crédits
 Au vu de l’exécution 2013, les coûts moyens annuels du programme 209 (hors prestations sociales) par catégorie de personnels sont les suivants :
 
 <!-- tableau id=p080-t186 pages=80 -->
-en €
+- **Titre** : en €
 
 | Catégorie d’emplois | Catégorie 21 | Catégorie 22 hors CAS | Catégorie 22 CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -2729,10 +2600,8 @@ Les variations des coûts moyens par rapport à 2012 s’expliquent principaleme
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p080-t393 pages=80 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -2745,10 +2614,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 2 267 | 2 104 | 2 064 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p080-t557 pages=80 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -2763,10 +2630,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le ratio global gérants/gérés, qui s’établit à 2,28%, fait l’objet d’une méthodologie commune à tous les ministères. La gestion administrative des agents du ministère des affaires étrangères est très centralisée, et s’opère par corps et par catégorie du plafond d’emplois ministériel. Tous les postes de travail des gestionnaires sont imputés sur le programme 105 ; les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi, les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emplois ministériel. 1/ Le périmètre des effectifs gestionnaires est limité à la direction des ressources humaines, en administration centrale. A l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des personnels de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du temps de travail. Les effectifs consacrés au pilotage et à la politique des compétences relèvent de la sous-direction de la politique des ressources humaines. Les effectifs consacrés aux conditions de travail regroupent les agents de la délégation pour la politique sociale. Les ETP organisant la formation appartiennent à la sous-direction de la formation et des concours (comprenant notamment l’Institut de formation aux affaires administratives et consulaires, ainsi que l’Institut diplomatique et consulaire). Les autres agents de la DRH sont rassemblés dans les effectifs « administrants et gérants ». 2/ Le périmètre des effectifs partiellement gérés comprend les militaires relevant du plafond d’emplois du ministère des affaires étrangères et les policiers, gérés dans le cadre de conventions de délégation de gestion avec les ministères de l’intérieur et de la défense. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Les « autres agents » suscitent également tous les actes de gestion normale. Les agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAE, même si leur carrière reste gérée par leur administration d’origine. Enfin, les gestionnaires assurent également le suivi administratif des agents hors plafond d’emplois : 236 agents en disponibilité, 19 en congé parental, 100 détachés sortants, 17 en congé sans traitement et 167 agents affectés dans le cadre d’une convention de délégation de gestion. Ces agents suscitent tous une activité de gestion administrative et statutaire. Ceux qui sont affectés au ministère de l’intérieur (direction générale des étrangers en France) génèrent également au ministère des affaires étrangères des activités d’affectation.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p081-t548 pages=81 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -2796,10 +2661,8 @@ Le ratio global gérants/gérés, qui s’établit à 2,28%, fait l’objet d’
 
 Le socle de l’exécution 2012 hors CAS Pensions du programme 209 a fait l’objet des retraitements suivants. - les changements de périmètre découlant des transferts intervenus en PAP 2013 et en cours de gestion 2013 pour un montant total de -1,07 M€ ont été pris en compte ; - des dépenses non reconductibles intervenues en 2012 ont été débasées à hauteur de -0,74 M€. Elles portent notamment sur la garantie individuelle du pouvoir d’achat et le compte épargne-temps. L’impact du schéma d’emplois en masse salariale a permis de réaliser -6,9 M€ d’économies. Ce montant tient compte de l’extension en année pleine (EAP) des suppressions effectuées en 2012 et des suppressions constatées en 2013. Sur l’ensemble des programmes du périmètre ministériel, l’impact du schéma d’emplois est estimé à -11,7 M€ pour une prévision en PAP 2013 de -4,2 M€. Les économies supplémentaires sont notamment imputables à l’EAP des suppressions constatées en fin de gestion 2012 et à des recrutements tardifs en 2013. Les mesures catégorielles et les mesures générales ont représenté respectivement un coût de 0,2 M€ et de 0,1 M€ pour le programme 209, et de 2,1 M€ et de 3,1 M€ pour le ministère. La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond au rebasage de -0,54 M€ imputés sur le programme 209 sur un montant global pour le ministère de -1 M€, notamment au titre du compte épargne-temps et des mesures d’économie mises en œuvre. La ligne « Autres » regroupe les autres facteurs explicatifs de l’évolution de la masse salariale hors CAS du programme 209 identifiés ci-dessous : - la perte au change-prix des rémunérations des personnels expatriés (+13 M€ pour le périmètre ministériel et +4,9 M€ pour le programme 209), enregistrée entre la période de préparation du PLF 2013 en 2012 et la gestion 2013, ainsi que le gain au change des rémunérations des agents de droit local ; - la mise en œuvre de mesures d’économie réalisées à hauteur de -0,6 M€ imputées sur le programme 209 et -2,9 M€ pour l’ensemble des programmes du périmètre ministériel) ; - l’économie effective constatée en paye liée à la mise en œuvre du dispositif du jour de carence à hauteur de -0,03 M€ sur un total de -0,2 M€ au niveau ministériel ; - les autres variations des dépenses de personnel, dont celles relevant de la catégorie 23 (prestations sociales et allocations diverses), à hauteur de +4,57 M€ pour le programme 209 et +9,29 M€ pour l’ensemble des programmes du périmètre ministériel.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p082-t549 pages=82 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 |  | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -2823,10 +2686,8 @@ Les dépenses au titre de la garantie individuelle de pouvoir d’achat se sont 
 
 Les mesures bas salaires, destinées à revaloriser principalement les rémunérations des agents de droit local, mais aussi de personnels titulaires, ont représenté un coût de 0,124 M€ pour le programme 209.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p083-t426 pages=83 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2853,10 +2714,8 @@ La ventilation de l’enveloppe de 0,19 M€ dédiée aux différentes mesures m
 
 En 2013, le GVT positif (ou effet de carrière) s’est traduit par une augmentation de la masse salariale du programme 209 de 0,9 M€ tandis que le GVT négatif (ou effet de noria) a représenté une économie de -0,8 M€, soit un solde de 0,1 M€.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p084-t222 pages=84 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -2874,10 +2733,8 @@ La baisse du taux de CAS Pensions des personnels civils employés dans les minis
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnes titulaires et non titulaires du ministère a été de 0,6 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement a été de 0,27 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p084-t463 pages=84 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -2954,7 +2811,7 @@ Le montant total des CP consommés en 2013 est de 26,5 M€ pour les dépenses p
 En 2013, hors FSP Muskoka et dépenses centrales sur FSP mobilisateurs, les versements de CP opérés sur le FSP ont concerné 114 projets répartis dans 58 pays.
 
 <!-- tableau id=p087-t165 pages=87 -->
-Les dix premiers pays bénéficiaires totalisent 12,5 M€ des crédits de paiement :
+- **Titre** : Les dix premiers pays bénéficiaires totalisent 12,5 M€ des crédits de paiement :
 
 | Postes | TOTAL |
 | --- | --- |
@@ -2999,7 +2856,7 @@ Les crédits de paiement délégués par le ministère à l’AFD en 2013 ont é
 En 2013, les versements opérés par l'AFD ont bénéficié à 48 pays. La moyenne des versements par pays s'établit à 3,4 M€ avec un écart type de 4,3 M€. La médiane des versements (2,1 M€) tend à montrer une forte concentration des versements dans un nombre restreint de pays.
 
 <!-- tableau id=p089-t508 pages=89 -->
-Ainsi, les dix premiers pays bénéficiaires totalisent 65 % des crédits dont la destination peut être précisée :
+- **Titre** : Ainsi, les dix premiers pays bénéficiaires totalisent 65 % des crédits dont la destination peut être précisée :
 
 | Pays | Versements sur CP dont PRCC |
 | --- | --- |
@@ -3149,10 +3006,8 @@ Les engagements non couverts par des paiements au 31 décembre de chaque année 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 02 : Coopération bilatérale
-
 <!-- tableau id=p092-t204 pages=92 -->
-ACTION n° 02 : Coopération bilatérale
+- **Titre** : ACTION n° 02 : Coopération bilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3162,10 +3017,8 @@ ACTION n° 02 : Coopération bilatérale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p092-t353 pages=92 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3174,7 +3027,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p092-t477 pages=92 -->
-DEPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL Corrections d’imputation
+- **Titre** : DEPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL Corrections d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3199,10 +3052,8 @@ Pour une meilleure compréhension des données, la colonne « consommation corri
 <!-- p. 93 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 93 -->
 
-### Soutien aux actions de coopération
-
 <!-- tableau id=p093-t146 pages=93 -->
-Soutien aux actions de coopération
+- **Titre** : Soutien aux actions de coopération
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3216,10 +3067,8 @@ Ces crédits permettent notamment de payer des études sur les sujets qui releva
 
 La consommation supérieure à la loi de finances s’explique par les fongibilités qui ont été réalisées par les postes diplomatiques ainsi que par les directions sectorielles au sein de l’enveloppe dédiée à la coopération en matière de gouvernance. En effet, les différents instruments de cette enveloppe sont parfois substituables, par exemple lorsqu’il s’agit de soutenir l’action d’experts techniques à travers des déplacements il est possible d’imputer la dépense sur « soutien » ou « échanges d’expertise ».
 
-### Rémunération de l’AFD
-
 <!-- tableau id=p093-t419 pages=93 -->
-Rémunération de l’AFD
+- **Titre** : Rémunération de l’AFD
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3233,10 +3082,8 @@ Les fonds sont appelés par l’AFD en début d’année en fonction des crédit
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
-### Corrections d’imputation
-
 <!-- tableau id=p093-t621 pages=93 -->
-Corrections d’imputation
+- **Titre** : Corrections d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3248,10 +3095,8 @@ Corrections d’imputation
 <!-- p. 94 -->
 <!-- entete-page: 94 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### Subvention au GIP ESTHER
-
 <!-- tableau id=p094-t144 pages=94 -->
-Subvention au GIP ESTHER
+- **Titre** : Subvention au GIP ESTHER
 
 |  | LFI 2013 | Consommation 2013 |
 | --- | --- | --- |
@@ -3263,10 +3108,8 @@ Créé en 2002, le GIP ESTHER (groupement d’intérêt public « Ensemble pour 
 
 Les crédits 2013 ont été exécutés conformément aux prévisions, l’écart entre le montant inscrit en LFI et la consommation 2013 s’expliquant par la déduction de la réserve de précaution (204 755 €).
 
-### Subvention au GIP ENA
-
 <!-- tableau id=p094-t333 pages=94 -->
-Subvention au GIP ENA
+- **Titre** : Subvention au GIP ENA
 
 |  | LFI 2013 | Consommation 2013 |
 | --- | --- | --- |
@@ -3280,10 +3123,8 @@ Une procédure de rétablissement de crédits a ainsi été engagée entre l’o
 
 Ce mouvement de crédits au bénéfice du programme 209 se traduit par une atténuation de la dépense (consommation négative) dans le logiciel comptable.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p094-t556 pages=94 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie › Dépenses pour immobilisations corporelles de l’État Corrections d’imputation LFI 2013 › AE | Catégorie › CP | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › -129 087 Consommation Chorus brute › AE CP | Autorisations d’engagement › Consommation › -129 087 Consommation Chorus brute › AE CP | Crédits de paiement › Prévision LFI | Crédits de paiement › Prévision LFI › 0 Consommation corrigée › AE | Crédits de paiement › 0 Consommation corrigée › AE | Crédits de paiement › Consommation › 0 Consommation corrigée › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3295,10 +3136,8 @@ Ce montant correspond à une remontée de fonds imputée sur un titre qui n’ap
 <!-- p. 95 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 95 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p095-t150 pages=95 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3309,7 +3148,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p095-t312 pages=95 -->
-TRANSFERTS AUX COLLECTIVITES TERRITORIALES Corrections d’imputation
+- **Titre** : TRANSFERTS AUX COLLECTIVITES TERRITORIALES Corrections d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3319,10 +3158,8 @@ TRANSFERTS AUX COLLECTIVITES TERRITORIALES Corrections d’imputation
 | Soutien (gouvernance) | 0 | 0 | 2 395 | 2 395 | 0 | 0 |
 <!-- /tableau -->
 
-### Coopération décentralisée
-
 <!-- tableau id=p095-t441 pages=95 -->
-Coopération décentralisée
+- **Titre** : Coopération décentralisée
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3368,7 +3205,7 @@ La totalité des crédits consommés au titre de la coopération décentralisée
 <!-- entete-page: 96 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p096-t332 pages=96 -->
-TRANSFERTS AUX ENTREPRISES
+- **Titre** : TRANSFERTS AUX ENTREPRISES
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3412,7 +3249,7 @@ Les crédits 2013 ont été exécutés conformément aux prévisions, l’écart
 Pour l’exercice 2013, le nombre de projets de CFI est en diminution, conformément à l’évolution attendue de l’opérateur. En effet, l’objectif de réduire le volume de projets vise à développer des projets de plus grande envergure, c’est-à-dire plus structurants et à plus forte valeur ajoutée.
 
 <!-- tableau id=p097-t362 pages=97 -->
-TRANSFERTS AUX MENAGES
+- **Titre** : TRANSFERTS AUX MENAGES
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3423,10 +3260,8 @@ TRANSFERTS AUX MENAGES
 | Soutien (gouvernance) | 0 | 0 | 5 738 | 5 739 | 0 | 0 |
 <!-- /tableau -->
 
-### Bourses
-
 <!-- tableau id=p097-t525 pages=97 -->
-Bourses
+- **Titre** : Bourses
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3444,10 +3279,8 @@ Ces crédits sont versés à l’opérateur de mobilité Campus France pour la m
 
 Le nombre de bénéficiaires en 2013 est de 2 215 personnes.
 
-### Echanges d’expertise
-
 <!-- tableau id=p097-t737 pages=97 -->
-Echanges d’expertise
+- **Titre** : Echanges d’expertise
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3468,10 +3301,8 @@ La consommation inférieure à la loi de finances s’explique par les fongibili
 
 TRANSFERTS AUX AUTRES COLLECTIVITES
 
-### Correction d’imputation
-
 <!-- tableau id=p098-t272 pages=98 -->
-Correction d’imputation
+- **Titre** : Correction d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3541,10 +3372,8 @@ Les projets FSP mis en œuvre par le ministère des affaires étrangères ont po
 
 La consommation d’AE du FSP est supérieure aux montants inscrits en LFI. Cet écart s’explique par le report en 2013 de 54 466 972 € d’AE correspondant à des engagements de projets FSP antérieurs, qui n’ont pu techniquement être pris en compte en application informatique comptable Chorus et qui ont été consommées en partie en 2013. Ce report d’AE s’accompagne de la poursuite des clôtures de projets d’une durée supérieure à cinq ans, engagée en 2012 par le ministère des affaires étrangères.
 
-### Enveloppe Afghanistan et Pakistan (AFPAK)
-
 <!-- tableau id=p099-t620 pages=99 -->
-Enveloppe Afghanistan et Pakistan (AFPAK)
+- **Titre** : Enveloppe Afghanistan et Pakistan (AFPAK)
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3571,10 +3400,8 @@ En 2013, la consommation de l’enveloppe AFPAK s’élève à 17 921 132 € en
 
 - Le secteur de la justice : poursuite du projet SeLJuKas visant à développer un dialogue et des formations entre les personnels de la justice traditionnelle et institutionnelle ; construction et équipement d’une bibliothèque juridique ; formation de 74 juges et avocats en Kapisa – Surobi.
 
-### Aide alimentaire
-
 <!-- tableau id=p100-t511 pages=100 -->
-Aide alimentaire
+- **Titre** : Aide alimentaire
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3595,10 +3422,8 @@ Les organisations multilatérales représentent la majeure partie des financemen
 
 Une part majoritaire de 72 % des fonds a été allouée à des organisations multilatérales, 23 % à des ONG et 5 % à des actions bilatérales directes. Concernant le canal multilatéral, les parts allouées au programme alimentaire mondial (PAM), principale organisation d’assistance alimentaire, et au Comité international de la Croix-Rouge (CICR), ont augmenté du fait de leurs programmes au Sahel et en Syrie.
 
-### Aide budgétaire post conflit et sortie de crise
-
 <!-- tableau id=p101-t439 pages=101 -->
-Aide budgétaire post conflit et sortie de crise
+- **Titre** : Aide budgétaire post conflit et sortie de crise
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3639,10 +3464,8 @@ Ci-dessous la liste des pays bénéficiaires des aides budgétaires versées en 
 <!-- p. 102 -->
 <!-- entete-page: 102 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### Autres moyens bilatéraux d’influence (gouvernance)
-
 <!-- tableau id=p102-t139 pages=102 -->
-Autres moyens bilatéraux d’influence (gouvernance)
+- **Titre** : Autres moyens bilatéraux d’influence (gouvernance)
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3654,10 +3477,8 @@ Ces crédits permettent au ministère des affaires étrangères de mettre en œu
 
 La consommation des AE est atténuée en raison de plusieurs mouvements techniques suite à des remontés de fonds dans le logiciel comptable Chorus. Par ailleurs, la consommation des CP est supérieure à la loi de finances notamment en raison de l’imputation sur cette rubrique de plusieurs reports de crédits de 2012 vers 2013.
 
-### Contrats de désendettement et de développement (C2D)
-
 <!-- tableau id=p102-t342 pages=102 -->
-Contrats de désendettement et de développement (C2D)
+- **Titre** : Contrats de désendettement et de développement (C2D)
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3681,10 +3502,8 @@ Les montants prévus en LFI ont été calculés sur le fondement des contrats si
 | TOTAL | 105 980 000 |
 <!-- /tableau -->
 
-### Dotations pour opérations aux établissements à autonomie financière
-
 <!-- tableau id=p102-t666 pages=102 -->
-Dotations pour opérations aux établissements à autonomie financière
+- **Titre** : Dotations pour opérations aux établissements à autonomie financière
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3697,10 +3516,8 @@ Ces crédits permettent notamment aux services de coopération et d’action cul
 <!-- p. 103 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 103 -->
 
-### Fonds d’urgence humanitaire (FUH)
-
 <!-- tableau id=p103-t137 pages=103 -->
-Fonds d’urgence humanitaire (FUH)
+- **Titre** : Fonds d’urgence humanitaire (FUH)
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3728,7 +3545,7 @@ Par ailleurs, 9 % du budget ont été consacrés à la préparation aux crises (
 ### Répartition des dépenses du FUH par type d’intervention
 
 <!-- tableau id=p104-t366 pages=104 -->
-Les subventions aux ONG ont représenté près de 57 % du FUH en 2013 (47 % en subventions et 9 % en délégations de crédits). Fonds Pacifique
+- **Titre** : Les subventions aux ONG ont représenté près de 57 % du FUH en 2013 (47 % en subventions et 9 % en délégations de crédits). Fonds Pacifique
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3790,10 +3607,8 @@ Le réseau des espaces volontariats a conforté ses actions en matière d’info
 <!-- p. 106 -->
 <!-- entete-page: 106 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 05 : Coopération multilatérale
-
 <!-- tableau id=p106-t172 pages=106 -->
-ACTION n° 05 : Coopération multilatérale
+- **Titre** : ACTION n° 05 : Coopération multilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3803,20 +3618,16 @@ ACTION n° 05 : Coopération multilatérale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p106-t321 pages=106 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 129 298 | 5 400 000 | 129 298 |
 <!-- /tableau -->
 
-### Corrections d’imputation
-
 <!-- tableau id=p106-t406 pages=106 -->
-Corrections d’imputation
+- **Titre** : Corrections d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3826,10 +3637,8 @@ Corrections d’imputation
 | Sommet de la francophonie | 0 | 0 | 307 | 307 | 0 | 0 |
 <!-- /tableau -->
 
-### Loyer de la maison de la francophonie
-
 <!-- tableau id=p106-t574 pages=106 -->
-Loyer de la maison de la francophonie
+- **Titre** : Loyer de la maison de la francophonie
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3844,10 +3653,8 @@ La consommation des crédits de paiements destinés au règlement du loyer de la
 <!-- p. 107 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 107 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p107-t150 pages=107 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3856,7 +3663,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p107-t274 pages=107 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES Corrections d’imputation
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES Corrections d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3868,10 +3675,8 @@ TRANSFERTS AUX AUTRES COLLECTIVITES Corrections d’imputation
 | réserves parlementaires | 9 000 | 9 000 | 0 | 0 | 9 000 | 9 000 |
 <!-- /tableau -->
 
-### Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMLSTP)
-
 <!-- tableau id=p107-t447 pages=107 -->
-Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMLSTP)
+- **Titre** : Fonds mondial de lutte contre le sida, la tuberculose et le paludisme (FMLSTP)
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3883,10 +3688,8 @@ En 2013, 276 M€ ont été versés au FMLSTP à partir des crédits budgétaire
 
 Dans le cadre de l’initiative 5 %, 18 M€ ont été versés à partir des ressources budgétaires pour le Fonds mondial à France expertise internationale, comme complément de la participation à la contribution indirecte de la France, pour aider les pays bénéficiaires à la conception, la mise en œuvre, le suivi-évaluation et à la mesure de l’impact des subventions allouées par le FMLSTP.
 
-### Contributions volontaires aux Nations unies
-
 <!-- tableau id=p107-t697 pages=107 -->
-Contributions volontaires aux Nations unies
+- **Titre** : Contributions volontaires aux Nations unies
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3914,7 +3717,7 @@ soit 12 % de l’enveloppe ;
 Les contributions volontaires aux fonds et programmes des Nations unies ont vocation à encourager la soutenabilité du système multilatéral. Ainsi, la majeure partie de ces contributions reste non fléchée afin de laisser une plus grande flexibilité de gestion aux organisations et de servir au financement des budgets ordinaires.
 
 <!-- tableau id=p108-t341 pages=108 -->
-Les contributions volontaires au système des Nations unies ont été réparties ainsi (en AE=CP en €) :
+- **Titre** : Les contributions volontaires au système des Nations unies ont été réparties ainsi (en AE=CP en €) :
 
 |  |  |
 | --- | --- |
@@ -3941,10 +3744,8 @@ Les contributions volontaires au système des Nations unies ont été réparties
 | TOTAL | 48 295 750 |
 <!-- /tableau -->
 
-### Initiative éducation pour tous (FTI)
-
 <!-- tableau id=p108-t672 pages=108 -->
-Initiative éducation pour tous (FTI)
+- **Titre** : Initiative éducation pour tous (FTI)
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3962,7 +3763,7 @@ Un fonds spécifique, placé auprès de la Banque mondiale, soutient l’élabor
 Par ailleurs, 16 666 668 € de CP ont été consommés conformément aux prévisions de décaissement inscrites en LFI (16,7 M. La majeure partie des CP a été comptabilisée en « Soutien » sur l’action 2 (en titre 6).
 
 <!-- tableau id=p109-t237 pages=109 -->
-L’échéancier détaillé de la contribution française au PME est rappelé ci-dessous :
+- **Titre** : L’échéancier détaillé de la contribution française au PME est rappelé ci-dessous :
 
 | Année (montants en M€ | AE en millions d’ € | CP en millions d’ € |
 | --- | --- | --- |
@@ -3973,10 +3774,8 @@ L’échéancier détaillé de la contribution française au PME est rappelé ci
 | Total | 50 | 50 |
 <!-- /tableau -->
 
-### Contributions à la Francophonie
-
 <!-- tableau id=p109-t393 pages=109 -->
-Contributions à la Francophonie
+- **Titre** : Contributions à la Francophonie
 
 |  | LFI 2013 | Consommation 2013 (données chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -3989,7 +3788,7 @@ Sur le plan multilatéral, l’action de la France en faveur de la défense de l
 L’enveloppe consacrée aux contributions à la francophonie s’est élevée à 56 M€ en 2013, répartis entre les contributions obligatoires et volontaires et la participation du ministère au GIP Jeux de la Francophonie.
 
 <!-- tableau id=p109-t557 pages=109 -->
-Les contributions volontaires et obligatoires à la Francophonie ont été réparties ainsi en AE=CP en € :
+- **Titre** : Les contributions volontaires et obligatoires à la Francophonie ont été réparties ainsi en AE=CP en € :
 
 |  |  |
 | --- | --- |
@@ -4015,10 +3814,8 @@ La part de l’Etat a été fixée à 4 M€, selon la répartition suivante : 2
 
 Par ailleurs, sur cette rubrique a été versé un montant additionnel de 232 500 € pour la conférence des ministres de la jeunesse et des sports de la Francophonie (CONFEJES).
 
-### Jeunes experts associés et fonds fiduciaires
-
 <!-- tableau id=p110-t295 pages=110 -->
-Jeunes experts associés et fonds fiduciaires
+- **Titre** : Jeunes experts associés et fonds fiduciaires
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 (corrigée) |
 | --- | --- | --- | --- |
@@ -4059,10 +3856,8 @@ Network), réseau informel d'évaluation des institutions multilatérales.
 
 TRANSFERTS AUX ENTREPRISES
 
-### Corrections d’imputation
-
 <!-- tableau id=p111-t170 pages=111 -->
-Corrections d’imputation
+- **Titre** : Corrections d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4072,7 +3867,7 @@ Corrections d’imputation
 <!-- /tableau -->
 
 <!-- tableau id=p111-t338 pages=111 -->
-Les 18 M€ fléchés comme un transfert aux entreprises correspond à la part de la contribution au Fonds mondial versée à FEI dans le cadre de l’initiative 5 %. ACTION n° 07 : Coopération communautaire
+- **Titre** : Les 18 M€ fléchés comme un transfert aux entreprises correspond à la part de la contribution au Fonds mondial versée à FEI dans le cadre de l’initiative 5 %. ACTION n° 07 : Coopération communautaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4082,30 +3877,24 @@ Les 18 M€ fléchés comme un transfert aux entreprises correspond à la part d
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p111-t488 pages=111 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 138 308 |  | 37 746 |
 <!-- /tableau -->
 
-### Correction d’imputation
-
 <!-- tableau id=p111-t573 pages=111 -->
-Correction d’imputation
+- **Titre** : Correction d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Contribution au FED | 0 | 0 | 138 308 | 37 746 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t672 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4117,7 +3906,7 @@ DÉPENSES D’INTERVENTION
 <!-- entete-page: 112 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p112-t152 pages=112 -->
-TRANSFERTS AUX COLLECTIVITES TERRITORIALES Correction d’imputation
+- **Titre** : TRANSFERTS AUX COLLECTIVITES TERRITORIALES Correction d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4125,17 +3914,15 @@ TRANSFERTS AUX COLLECTIVITES TERRITORIALES Correction d’imputation
 <!-- /tableau -->
 
 <!-- tableau id=p112-t257 pages=112 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES Correction d’imputation
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES Correction d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réserves parlementaires | 10 000 | 10 000 | 0 | 0 | 10 000 | 10 000 |
 <!-- /tableau -->
 
-### Fonds européen de développement
-
 <!-- tableau id=p112-t348 pages=112 -->
-Fonds européen de développement
+- **Titre** : Fonds européen de développement
 
 |  | LFI 2013 | Consommation 2013 (données Chorus) | Consommation 2013 corrigée |
 | --- | --- | --- | --- |
@@ -4173,10 +3960,8 @@ Le 11ème FED entrera en vigueur après ratification par tous les Etats membres 
 <!-- p. 114 -->
 <!-- entete-page: 114 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 08 : Dépenses de personnels concourant au programme "Solidarité à l’égard des pays en développement"
-
 <!-- tableau id=p114-t159 pages=114 -->
-ACTION n° 08 : Dépenses de personnels concourant au programme "Solidarité à l’égard des pays en développement"
+- **Titre** : ACTION n° 08 : Dépenses de personnels concourant au programme "Solidarité à l’égard des pays en développement"
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4184,20 +3969,16 @@ ACTION n° 08 : Dépenses de personnels concourant au programme "Solidarité à 
 | Crédits de paiement | 210 085 603 | 0 | 210 085 603 | 208 722 718 | 0 | 208 722 718 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p114-t266 pages=114 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 0 |  | 0 |  |
 <!-- /tableau -->
 
-### ACTION n° 09 : Actions de co-développement
-
 <!-- tableau id=p114-t372 pages=114 -->
-ACTION n° 09 : Actions de co-développement
+- **Titre** : ACTION n° 09 : Actions de co-développement
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4207,30 +3988,24 @@ ACTION n° 09 : Actions de co-développement
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p114-t522 pages=114 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 63 914 |  | 63 914 |
 <!-- /tableau -->
 
-### Correction d’imputation
-
 <!-- tableau id=p114-t607 pages=114 -->
-Correction d’imputation
+- **Titre** : Correction d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Projets mis en œuvre en administration centrale | 0 | 0 | 63 914 | 63 914 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p114-t706 pages=114 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4243,7 +4018,7 @@ DÉPENSES D’INTERVENTION
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 115 -->
 
 <!-- tableau id=p115-t152 pages=115 -->
-TRANSFERTS AUX COLLECTIVITES TERRITORIALES Correction d’imputation
+- **Titre** : TRANSFERTS AUX COLLECTIVITES TERRITORIALES Correction d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4251,7 +4026,7 @@ TRANSFERTS AUX COLLECTIVITES TERRITORIALES Correction d’imputation
 <!-- /tableau -->
 
 <!-- tableau id=p115-t267 pages=115 -->
-TRANSFERTS AUX ENTREPRISES Correction d’imputation
+- **Titre** : TRANSFERTS AUX ENTREPRISES Correction d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4259,7 +4034,7 @@ TRANSFERTS AUX ENTREPRISES Correction d’imputation
 <!-- /tableau -->
 
 <!-- tableau id=p115-t381 pages=115 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES Correction d’imputation
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES Correction d’imputation
 
 |  | LFI AE | 2013 CP | Consommation AE | Chorus brute CP | Consommation AE | corrigée CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4282,10 +4057,8 @@ Ainsi, la consommation des AE nouvelles ouvertes a été de 8 628 148 €, ce qu
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p116-t197 pages=116 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4297,10 +4070,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 La différence entre la LFI et l’exécution pour les subventions pour charges de service public (SCSP) s’explique par l’atténuation de dépense due à la reprise de 2,55 M€ suite à la clôture du GIP ENA (cf. supra). Le montant des transferts correspond aux bourses versées à Campus France en 2013 sur le programme 209 et à des crédits versés à l’OFII. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p116-t430 pages=116 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4315,10 +4086,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013. Le nombre d’ETPT du GIP ESTHER est plus important que le nombre d’ETP en exécution 2013 du fait du décompte de ces derniers au 31 décembre 2013. En effet, un poste s’est libéré en décembre et n’a été pourvu qu’en janvier.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p116-t665 pages=116 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2012 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Vacances de poste | Abattements techniques | Solde net des créations ou suppressions d'emplois | 2013 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4340,10 +4109,9 @@ Pour une présentation des missions et des activités de l’opérateur, confèr
 <!-- p. 118 -->
 <!-- entete-page: 118 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2013 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p118-t159 pages=118 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p118-t159 pages=118 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4359,7 +4127,7 @@ Le GIP ESTHER a perçu, au titre de l’exercice 2013, une subvention pour charg
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p118-t446 pages=118 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4376,7 +4144,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p118-t637 pages=118 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4417,8 +4185,9 @@ Le montant de l’enveloppe investissement s’élève à 57 K€ et n’est ain
 
 Avertissement
 
-<!-- tableau id=p119-t660 pages=119 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p119-t660 pages=119 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4431,10 +4200,8 @@ Les charges non décaissables ont été déduites du fonctionnement pour un mont
 <!-- p. 120 -->
 <!-- entete-page: 120 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2013 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p120-t137 pages=120 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4449,10 +4216,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 Dans le cadre de la modernisation de l’action publique engagée depuis 2013, la dissolution du GIP ENA (groupement d’intérêt public pour l’éducation numérique en Afrique) a été anticipée sur la date initialement prévue et a été actée par une résolution de l’Assemblée générale du 21 mars 2013. Cette dissolution a eu lieu le 23 août 2013. Une procédure de rétablissement des crédits a ainsi été engagée entre l’opérateur et le ministère des affaires étrangères qui a permis de rétablir les crédits du programme 209 versés en 2012, soit 2 559 641 €, puisqu’aucun versement n’avait été effectué pour l’exercice 2013. Cette situation exceptionnelle explique ainsi la consommation négative du GIP ENA en 2013 en AE et en CP.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p120-t491 pages=120 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p120-t491 pages=120 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) LFI 2013 › Autorisations d’engagement | Réalisation 2012 (RAP 2012) LFI 2013 › Crédits Autorisations de paiement d’engagement | Réalisation 2012 (RAP 2012) LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -4461,10 +4227,8 @@ FINANCEMENT DE L’ÉTAT
 | Total | 72 | 2 560 |  | -2 560 | -2 560 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p120-t626 pages=120 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4492,7 +4256,7 @@ AFFAIRES ÉTRANGÈRES
 MISSION AIDE PUBLIQUE AU DÉVELOPPEMENT MISSION ACTION EXTÉRIEURE DE L’ETAT
 
 <!-- tableau id=p121-t377 pages=121 -->
-P209 Solidarité à l’égard des pays en développement P105 Action de la France en Europe et dans le monde
+- **Titre** : P209 Solidarité à l’égard des pays en développement P105 Action de la France en Europe et dans le monde
 
 |  |
 | --- |
@@ -4508,10 +4272,9 @@ P185 Diplomatie culturelle et d’influence
 
 09- Actions de co-développement
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p121-t582 pages=121 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p121-t582 pages=121 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -4532,7 +4295,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p122-t218 pages=122 unite="(en milliers d’euros)" -->
+<!-- tableau id=p122-t218 pages=122 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 02 - Coopération bilatérale | 622 951 | \+132 271 | \+48 648 | 803 870 | \+29 % |
@@ -4543,7 +4308,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 1 872 684 | 0 | \+76 151 | 1 948 835 | \+4,1 % |
 <!-- /tableau -->
 
-<!-- tableau id=p122-t377 pages=122 unite="(en milliers d’euros)" -->
+<!-- tableau id=p122-t377 pages=122 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -76 151 |
@@ -4553,10 +4320,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 185 / Diplomatie culturelle et d’influence | -1 018 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p122-t530 pages=122 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p122-t530 pages=122 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4593,7 +4359,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p123-t598 pages=123 unite="(en milliers d’euros)" -->
+<!-- tableau id=p123-t598 pages=123 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -4608,7 +4376,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- p. 124 -->
 <!-- entete-page: 124 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLR 2013 -->
 
-<!-- tableau id=p124-t123 pages=124 unite="(en milliers d’euros)" -->
+<!-- tableau id=p124-t123 pages=124 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | \+18 120 |  |
@@ -4625,7 +4395,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p124-t316 pages=124 unite="(en milliers d’euros)" -->
+<!-- tableau id=p124-t316 pages=124 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 0 | 0 | 0 | 0 % |

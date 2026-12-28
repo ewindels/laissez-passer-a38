@@ -320,8 +320,9 @@ Source : commission des finances, d’après les données transmises par la SAS 
 
 Les premiers jeunes de 18 ans inscrits lors de la généralisation du dispositif en mai 2021 ont dépensé en moyenne 244 euros sur les 300 euros accordés.
 
-<!-- tableau id=p021-t207 pages=21 unite="(en euros)" -->
-Montant moyen des réservations par inscrit depuis mai 2021
+<!-- tableau id=p021-t207 pages=21 -->
+- **Titre** : Montant moyen des réservations par inscrit depuis mai 2021
+- **Unité** : (en euros)
 
 | Cohorte | 15 mois | 18 mois | 20 mois | 21 mois | 22 mois | 23 mois | 24 mois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -334,9 +335,9 @@ Montant moyen des réservations par inscrit depuis mai 2021
 | Novembre 2021 | 204 | 214 |  |  |  |  |  |
 | Décembre 2021 | 201 |  |  |  |  |  |  |
 | Janvier 2022 | 199 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : SAS Pass Culture
+- **Source** : SAS Pass Culture
+<!-- /tableau -->
 
 B. UNE DYNAMIQUE INITIALEMENT ENTRAVÉE PAR UNE EXPÉRIMENTATION LIMITÉE
 
@@ -550,7 +551,7 @@ L’arrêté du 20 mai 2021 portant application du décret n° 2021-628 du 20 ma
 <!-- entete-page: - 34 - -->
 
 <!-- tableau id=p034-t125 pages=34 -->
-Barème de remboursement des offreurs
+- **Titre** : Barème de remboursement des offreurs
 
 | Chiffre d’affaires annuel de l’offreur sur le pass Culture | Taux de remboursement en vigueur depuis le 1er septembre 2021 | Taux de remboursement en vigueur avant le 1er septembre 2021 |
 | --- | --- | --- |
@@ -558,9 +559,9 @@ Barème de remboursement des offreurs
 | › Entre 20 000 et 40 000 euros | 95 % | 95 % |
 | ›› Entre 40 000 et 150 000 euros | 92 % | 90 % |
 | › Au-delà de 150 000 euros | 90 % | 75 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 Des barèmes dérogatoires ont été instaurés avec certains offreurs culturels, à l’image du cinéma ou du spectacle vivant. Les offreurs peuvent ainsi choisir entre le barème commun ou :
 

@@ -158,10 +158,8 @@ Le rattachement ministériel de la mission a évolué de manière significative 
 
 #### 1 - Tableau de synthèse de l’exécution en AE/CP
 
-##### 1°) Tableaux synthétiques de l’exécution des crédits de la mission en AE et en CP
-
 <!-- tableau id=p011-t234 pages=11 -->
-1°) Tableaux synthétiques de l’exécution des crédits de la mission en AE et en CP
+- **Titre** : 1°) Tableaux synthétiques de l’exécution des crédits de la mission en AE et en CP
 
 | Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en € › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -267,10 +265,8 @@ Recommandation n° 1 : Stabiliser le mode de calcul de l’indemnité pour absen
 <!-- p. 16 -->
 <!-- entete-page: MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 17 -->
 
-##### marges de manœuvre des autres actions, comme l’illustre le tableau ci-dessous.
-
 <!-- tableau id=p016-t203 pages=16 -->
-marges de manœuvre des autres actions, comme l’illustre le tableau ci-dessous.
+- **Titre** : marges de manœuvre des autres actions, comme l’illustre le tableau ci-dessous.
 
 | En € | Programme 163 | Service civique | % SC/PROG |
 | --- | --- | --- | --- |
@@ -510,7 +506,7 @@ Les dépenses de la mission en 2011, sur les deux programmes 219 et 163, s’él
 <!-- p. 28 -->
 
 <!-- tableau id=p028-t178 pages=28 -->
-MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 Les prévisions inscrites au triennal 2009-2011 et les réalisations à périmètre courant / constant sont les suivantes (en M€) :
+- **Titre** : MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 Les prévisions inscrites au triennal 2009-2011 et les réalisations à périmètre courant / constant sont les suivantes (en M€) :
 
 | AE | (a) › Plafond du triennal 2009-2011 (hors FdC) | (b) › Réalisations (y-c FdC) * | (c) › Modifications de périmètre impactant la mission | (d) › Réalisations reconstituées à périmètre constant (y-c FdC) | (b) – (a) › Ecart réalisation / plafond triennal | (d) – (a) › Ecart réalisations à périmètre constant / plafond triennal |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -523,7 +519,7 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 Les prévisions inscrites au trienna
 | › 2010 | 768,3 | 800,3 | \+35,6 | 835,9 | \+32 | \+67,6 |
 | › 2011** | 285,7 | 448,0 | - 31,3 | 416,7 | \+162,3 | \+131 |
 
-* Données RAP pour 2009 et 2010 ; Chorus pour 2011. ** Montants correspondant au plafond initial 2011 hors ex-programme 210, en raison de sa fusion, au 1er janvier 2011, avec le programme 124 (mission « Solidarité, insertion et égalité des chances »).
+- **Note** : * Données RAP pour 2009 et 2010 ; Chorus pour 2011. ** Montants correspondant au plafond initial 2011 hors ex-programme 210, en raison de sa fusion, au 1er janvier 2011, avec le programme 124 (mission « Solidarité, insertion et égalité des chances »).
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -564,10 +560,8 @@ dans les écoles et pour l’installation du Musée national du sport à Nice. S
 
 L’importance des dépenses fiscales et leur disproportion par rapport au budget global de la mission ont été régulièrement relevées lors des précédentes notes d’exécution budgétaire de la Cour. L’exercice 2011 ne déroge pas à cette observation.
 
-##### Mission Sport jeunesse et vie associative
-
 <!-- tableau id=p030-t337 pages=30 -->
-Mission Sport jeunesse et vie associative
+- **Titre** : Mission Sport jeunesse et vie associative
 
 |  | Dépenses fiscales principales rattachées aux programmes › Nombre de dispositifs | Dépenses fiscales principales rattachées aux programmes › Montant total (en M€) | Dépenses fiscales subsidiaires rattachées aux programmes › Nombre de dispositifs | Dépenses fiscales subsidiaires rattachées aux programmes › Montant total (en M€) |
 | --- | --- | --- | --- | --- |
@@ -590,10 +584,8 @@ Le coût total des dépenses fiscales s’élevait à 1 596 M€ en 2010 et à 1
 
 jeunesse et de la vie associative, soit ces dispositifs sont correctement rattachés au programme et sont alors l’illustration du caractère excessivement complexe des instruments de soutien à la jeunesse et à la vie associative, ce qui invite à les rationnaliser.
 
-##### Les dépenses fiscales les plus significatives sur impôts d’État figurent dans le tableau ci-dessous :
-
 <!-- tableau id=p031-t258 pages=31 -->
-Les dépenses fiscales les plus significatives sur impôts d’État figurent dans le tableau ci-dessous :
+- **Titre** : Les dépenses fiscales les plus significatives sur impôts d’État figurent dans le tableau ci-dessous :
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage actualisé pour 2010 (En millions d’euros) |
 | --- | --- | --- |
@@ -655,7 +647,7 @@ l’avantage en nature résultant de la prise en charge par le club de la rémun
 | Total mission |  |  | 175,7 |  |
 | NB : Classement de 1 à 3 du caractère rigide de la dépense : 1= guichet ; 2 = dotation indexée ; 3 = discrétionnaire |  |  |  |  |
 
-Source : réponse du ministère
+- **Source** : réponse du ministère
 <!-- /tableau -->
 
 #### 2 - Le dynamisme des dépenses d’intervention sur la période 2007-2011
@@ -692,19 +684,17 @@ Les crédits dédiés aux fédérations et associations nationales ont été ré
 
 ##### Evolution des subventions aux opérateurs (CP) - Périmètre
 
-##### courant (en M€)
-
 <!-- tableau id=p035-t421 pages=35 -->
-courant (en M€)
+- **Titre** : courant (en M€)
 
 | Tous opérateurs "Sport" de la mission | 2007 (prog. 210, 163 et 219) | 2008 (prog. 210, 163 et 219) | 2009 (prog. 219) | 2010 (prog. 219) | 2011 (prog. 219) | Evolution (2007-2010) en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (CP) | 29,3 | 48,8 | 39,1 | 48,5 | 52,5 | 79% |
 | Autres subventions (CP) | 8,9 | 2,3 | 2,1 | 2,0 | 1,8 | -80% |
 | Total | 38,2 | 51,1 | 41,2 | 50,5 | 54,3 | 42% |
-<!-- /tableau -->
 
-Sources : RAP mission SJVA sauf exécution 2011 (chiffres provisoires au 17 janvier 2012). Pour les années 2007 et 2008, sont également incluses les subventions portées par les programmes 163 et 210 versées à des opérateurs du secteur sport (cf. RAP)
+- **Source** : RAP mission SJVA sauf exécution 2011 (chiffres provisoires au 17 janvier 2012). Pour les années 2007 et 2008, sont également incluses les subventions portées par les programmes 163 et 210 versées à des opérateurs du secteur sport (cf. RAP)
+<!-- /tableau -->
 
 <!-- tableau id=p035-t579 pages=35 -->
 | Tous opérateurs du programme 163 | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
@@ -908,10 +898,8 @@ Recommandation n° 4 : veiller à la bonne utilisation de Chorus en particulier 
 
 ###### MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1
 
-##### Tableau 1 – programmation et exécution des crédits – autorisation d’engagement en €.
-
 <!-- tableau id=p044-t189 pages=44 -->
-Tableau 1 – programmation et exécution des crédits – autorisation d’engagement en €.
+- **Titre** : Tableau 1 – programmation et exécution des crédits – autorisation d’engagement en €.
 
 | Mission "Sport, jeunesse et vie associative" | LFI › Total | LFI › Dont titre 2 | Reports › Total | Reports › Dont titre 2 | Fonds de concours et attributions de produits › Total | Fonds de concours et attributions de produits › Do nt titr e 2 | Crédits ouverts › Total | Crédits ouverts › Dont titre 2 | Exécution (y-c fonds de concours) › Total | Exécution (y-c fonds de concours) › Don t titre 2 | Crédits non consommés › Total | Crédits non consommés › Dont titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -923,7 +911,7 @@ Tableau 1 – programmation et exécution des crédits – autorisation d’enga
 <!-- p. 45 -->
 
 <!-- tableau id=p045-t179 pages=45 -->
-MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 Tableau 2 - programmation et exécution des crédits – crédits de paiement  en €.
+- **Titre** : MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 Tableau 2 - programmation et exécution des crédits – crédits de paiement  en €.
 
 | CP en € › Mission "Sport, jeunesse et vie associative" | LFI › Total | LFI › Dt titre 2 | Reports › Total | Reports › Dt titre 2 | Fonds de concours et attributions de produits › Total | Fonds de concours et attributions de produits › Dt titre 2 | Crédits ouverts › Total | Crédits ouverts › Dt titre 2 | Exécution (y-c fonds de concours) › Total | Exécution (y-c fonds de concours) › Dt titre 2 | Crédits non consommés › Total | Crédits non consommés › Dt titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,10 +924,8 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 1 Tableau 2 - programmation et exécut
 
 ###### MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 45
 
-##### Tableau n°3 : Exécution des crédits de 2007 à 2011 (y compris fonds de concours) - Autorisations d'engagement en €
-
 <!-- tableau id=p046-t186 pages=46 -->
-Tableau n°3 : Exécution des crédits de 2007 à 2011 (y compris fonds de concours) - Autorisations d'engagement en €
+- **Titre** : Tableau n°3 : Exécution des crédits de 2007 à 2011 (y compris fonds de concours) - Autorisations d'engagement en €
 
 | AE en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -952,7 +938,7 @@ Tableau n°3 : Exécution des crédits de 2007 à 2011 (y compris fonds de conco
 <!-- p. 47 -->
 
 <!-- tableau id=p047-t174 pages=47 -->
-46 COUR DES COMPTES Tableau 4 – Exécution des crédits de 2007 à 2011 en CP  (y compris fonds de concours).
+- **Titre** : 46 COUR DES COMPTES Tableau 4 – Exécution des crédits de 2007 à 2011 en CP  (y compris fonds de concours).
 
 | CP en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -965,7 +951,7 @@ Tableau n°3 : Exécution des crédits de 2007 à 2011 (y compris fonds de conco
 <!-- p. 48 -->
 
 <!-- tableau id=p048-t171 pages=48 -->
-MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 47 Tableau n°5 : Evolution et exécution du plafond d'emploi ministériel 2007-2011 (en ETPT)
+- **Titre** : MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 47 Tableau n°5 : Evolution et exécution du plafond d'emploi ministériel 2007-2011 (en ETPT)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -974,10 +960,8 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 47 Tableau n°5 : Evolution et exécut
 | Ecart | -275 | -216 | -186 | -278 | 0 | 278 |
 <!-- /tableau -->
 
-##### Tableau n°6 : Mission Sport jeunesse et vie associative- Cibles et résultats des indicateurs de mission
-
 <!-- tableau id=p048-t272 pages=48 -->
-Tableau n°6 : Mission Sport jeunesse et vie associative- Cibles et résultats des indicateurs de mission
+- **Titre** : Tableau n°6 : Mission Sport jeunesse et vie associative- Cibles et résultats des indicateurs de mission
 
 | Objectif › PRG 219 SPORT | Indicateur › N° | Indicateur › Intitulé | Cibles › 2009 | Cibles › 2010 | Cibles › 2011 | Résultats › 2009 | Résultats › 2010 | Résultats › 2011* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,10 +976,8 @@ Tableau n°6 : Mission Sport jeunesse et vie associative- Cibles et résultats d
 
 <!-- p. 49 -->
 
-###### 48 COUR DES COMPTES
-
 <!-- tableau id=p049-t145 pages=49 -->
-48 COUR DES COMPTES
+- **Titre** : 48 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,10 +1001,8 @@ Tableau n°6 : Mission Sport jeunesse et vie associative- Cibles et résultats d
 
 <!-- p. 50 -->
 
-###### MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 49
-
 <!-- tableau id=p050-t145 pages=50 -->
-MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 49
+- **Titre** : MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 49
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1042,10 +1022,8 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 49
 
 <!-- p. 51 -->
 
-###### 50 COUR DES COMPTES
-
 <!-- tableau id=p051-t145 pages=51 -->
-50 COUR DES COMPTES
+- **Titre** : 50 COUR DES COMPTES
 
 | aux associations |  | inférieures à 750 € |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1063,7 +1041,7 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 49
 <!-- p. 52 -->
 
 <!-- tableau id=p052-t182 pages=52 -->
-MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 51 Tableau n°7 : Ecart avec l'exécution du budget triennal 2009-2011
+- **Titre** : MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 51 Tableau n°7 : Ecart avec l'exécution du budget triennal 2009-2011
 
 | Mission Sport jeunesse et vie associative › En Md€ | Autorisations d'engagement (AE) › 2009 * | Autorisations d'engagement (AE) › 2010 * | Autorisations d'engagement (AE) › 2011 ** |
 | --- | --- | --- | --- |
@@ -1085,7 +1063,7 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 51 Tableau n°7 : Ecart avec l'exécut
 | Dépenses de la mission | 825 513 653 | 800 255 012 | 448 025 300 |
 | Ecart cumulé 2009-2011 - dépenses |  |  | 232 761 503 |
 
-* 2009 et 2010 : données RAP ** 2011 :
+- **Note** : * 2009 et 2010 : données RAP ** 2011 :
 <!-- /tableau -->
 
 - données Chorus pour "Crédits disponibles" et "Dépenses de la mission".
@@ -1096,10 +1074,8 @@ MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 51 Tableau n°7 : Ecart avec l'exécut
 
 ###### 52 COUR DES COMPTES
 
-##### Tableau n°8 : Ecart avec l'exécution du budget triennal 2001-2013
-
 <!-- tableau id=p053-t210 pages=53 -->
-Tableau n°8 : Ecart avec l'exécution du budget triennal 2001-2013
+- **Titre** : Tableau n°8 : Ecart avec l'exécution du budget triennal 2001-2013
 
 | Mission Sport jeunesse et vie associative › En Md€ | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -1126,10 +1102,8 @@ Tableau n°8 : Ecart avec l'exécution du budget triennal 2001-2013
 
 ###### MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 53
 
-###### Tableau n°9 : Sport jeunesse et vie associative
-
 <!-- tableau id=p054-t195 pages=54 -->
-Tableau n°9 : Sport jeunesse et vie associative
+- **Titre** : Tableau n°9 : Sport jeunesse et vie associative
 
 |  | Dépenses fiscales principales rattachées aux deux programmes › Nombre de dispositifs | Dépenses fiscales principales rattachées aux deux programmes › Montant total (en M€) | Dépenses fiscales subsidiaires rattachées aux deux programmes › Nombre de dispositifs | Dépenses fiscales subsidiaires rattachées aux deux programmes › Montant total (en M€) |
 | --- | --- | --- | --- | --- |
@@ -1140,7 +1114,7 @@ Tableau n°9 : Sport jeunesse et vie associative
 | › 2011* | 16 | 1 802 | 1 | 0 |
 | Evolution sur cinq ans | -2 | 630 | -1 | 0 |
 
-* Réponses DAFIIS
+- **Note** : * Réponses DAFIIS
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -1158,7 +1132,7 @@ Tableau n°9 : Sport jeunesse et vie associative
 | 219-Sports | Subventions aux fédérations sportives (y compris aides personnalisées pour 8,5 M€). | autres collectivités | 96,7 | 3. Ce caractère discrétionnaire doit cependant être relativisé par les éléments suivants: ces subventions sont versées à des fédérations sportives agrées, pour l'exécution de missions de service public, dans le cadre de conventions d'objectifs qui sont le plus souvent pluriannuelles (2009-2012 avec les fédérations olympiques des Jeux d'été). |
 | Total mission |  |  | 175,7 |  |
 
-(1) Classer de 1 à 3 le caractère rigide de la dépense : 1= guichet ; 2 = dotation indexée ; 3 = discrétionnaire
+- **Note** : (1) Classer de 1 à 3 le caractère rigide de la dépense : 1= guichet ; 2 = dotation indexée ; 3 = discrétionnaire
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1166,7 +1140,7 @@ Tableau n°9 : Sport jeunesse et vie associative
 ###### MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 55
 
 <!-- tableau id=p056-t192 pages=56 -->
-Tableau n° 11 Evolution des dépenses d'intervention supérieures à 20 M€
+- **Titre** : Tableau n° 11 Evolution des dépenses d'intervention supérieures à 20 M€
 
 | Mission et programmes | Dispositifs › Soutien à la structuration | Dépenses 2007 | Dépenses 2008 | Dépenses 2009 | Dépenses 2010 | Dépenses 2011 | Evolution 2007-2011 (en %) | Remarques importantes › Les subventions d’appui à la structuration du tissu associatif sont destinées à permettre la réalisation dans la durée d’un projet qui suppose l’intervention d’un salarié associatif. Ce sont des subventions triennales, d’un montant unitaire de 7 164 € annuels, versées par trimestre d’avance par l’organisme Fonjep qui contrôle l’effectivité de l’emploi sur lequel porte la |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1176,10 +1150,8 @@ Tableau n° 11 Evolution des dépenses d'intervention supérieures à 20 M€
 
 <!-- p. 57 -->
 
-###### 56 COUR DES COMPTES
-
 <!-- tableau id=p057-t145 pages=57 -->
-56 COUR DES COMPTES
+- **Titre** : 56 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  | contribuer à l’égalité des chances et à améliorer l’insertion sociale et professionnelle des jeunes de seize à vingt-cinq ans. Le Fonds fonctionne principalement sur le mode d’appels à projets portant sur des thématiques ciblées qui ont vocation à couvrir une grande partie du champ de la politique menée en faveur des jeunes. Chaque projet doit intégrer une évaluation externe à caractère scientifique. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1190,26 +1162,22 @@ Tableau n° 11 Evolution des dépenses d'intervention supérieures à 20 M€
 
 <!-- p. 58 -->
 
-###### MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 57
-
 <!-- tableau id=p058-t145 pages=58 -->
-MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 57
+- **Titre** : MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 57
 
 |  | (83,29) | (66,36) | de développement du sport 2006-2008 (PNDS) mis en oeuvre par le budget du CNDS, pour un montant de 24,25 M€ en 2007 et 36,47 M€ en 2008. Ces moyens supplémentaires inscrits en loi de finances, mis en oeuvre par le CNDS, ont financé des actions agrées par le ministre chargé des sports. Le montant total versé aux fédérations par le ministère chargé des sports était donc de 107,54 M€ en 2007 et 102,83 M€ en 2008. 2. Depuis 2009, les conventions sont pluriannuelles chaque fois que c'est possible: ainsi pour les fédérations olympiques d'été cette pluri-annualité épouse la durée de l'olympiade (2009-2012). L'évolution pluriannuelle peut donc mieux s'apprécier dans ce cadre. |
 | --- | --- | --- | --- |
 | Total mission |  |  |  |
-<!-- /tableau -->
 
-Source : Réponses DAFIIS
+- **Source** : Réponses DAFIIS
+<!-- /tableau -->
 
 <!-- p. 59 -->
 
 ###### 58 COUR DES COMPTES
 
-###### Tableau n°12 : Evolution des subventions aux opérateurs (CP) - Périmètre courant (en M€)
-
 <!-- tableau id=p059-t192 pages=59 -->
-Tableau n°12 : Evolution des subventions aux opérateurs (CP) - Périmètre courant (en M€)
+- **Titre** : Tableau n°12 : Evolution des subventions aux opérateurs (CP) - Périmètre courant (en M€)
 
 | Tous opérateurs "Sport" de la mission | 2007 (prog 210, 163 et 219) | 2008 (prog 210, 163 et 219) | 2009 (prog 219) | 2010 (prog 219) | 2011 (prog 219) | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1218,10 +1186,8 @@ Tableau n°12 : Evolution des subventions aux opérateurs (CP) - Périmètre cou
 | Total | 38,2 | 51,1 | 41,2 | 50,5 | 54,3 | 42% |
 <!-- /tableau -->
 
-###### Sources: RAP mission SJVA sauf exécution 2011 (chiffre provisoire au 17 janvier 2012) Pour les années 2007 et 2008, sont également inclues les subventions portées par les programmes 163 et 210 versées à des opérateurs du secteur sport (cf . RAP)
-
 <!-- tableau id=p059-t298 pages=59 -->
-Sources: RAP mission SJVA sauf exécution 2011 (chiffre provisoire au 17 janvier 2012) Pour les années 2007 et 2008, sont également inclues les subventions portées par les programmes 163 et 210 versées à des opérateurs du secteur sport (cf . RAP)
+- **Titre** : Sources: RAP mission SJVA sauf exécution 2011 (chiffre provisoire au 17 janvier 2012) Pour les années 2007 et 2008, sont également inclues les subventions portées par les programmes 163 et 210 versées à des opérateurs du secteur sport (cf . RAP)
 
 | Tous opérateurs du programme 163 | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1277,7 +1243,7 @@ Conformément à la circulaire n°DF-1BE-10-3098 du 6 décembre 2010, le calcul 
 <!-- p. 62 -->
 
 <!-- tableau id=p062-t170 pages=62 -->
-MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 61 Tableau n°14 : suivi des recommandations
+- **Titre** : MISSION SPORT JEUNESSE ET VIE ASSOCIATIVE 61 Tableau n°14 : suivi des recommandations
 
 | Recommandations NEB 2010 | Suivi des recommandations | Recommandations NEB 2011 |
 | --- | --- | --- |

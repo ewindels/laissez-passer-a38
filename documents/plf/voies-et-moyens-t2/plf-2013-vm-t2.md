@@ -225,10 +225,8 @@ Par extension, plusieurs taux de TVA réduits procèdent de cette logique et ne 
 
 En revanche, l’application du taux réduit de TVA pour soutenir économiquement un secteur doit être classée en dépense fiscale, tel est le cas notamment du taux réduit de TVA appliqué aux services de restauration.
 
-#### LES TAUX RÉDUITS DE TVA QUI NE SONT ACTUELLEMENT PAS CLASSÉS COMME DES DÉPENSES FISCALES
-
 <!-- tableau id=p010-t440 pages=10-11 -->
-LES TAUX RÉDUITS DE TVA QUI NE SONT ACTUELLEMENT PAS CLASSÉS COMME DES DÉPENSES FISCALES
+- **Titre** : LES TAUX RÉDUITS DE TVA QUI NE SONT ACTUELLEMENT PAS CLASSÉS COMME DES DÉPENSES FISCALES
 
 | Mesures non considérées comme des dépenses fiscales |
 | --- |
@@ -351,10 +349,9 @@ Le précédent Voies et Moyens tome II recensait 491 dépenses fiscales dont 449
 <!-- p. 14 -->
 <!-- entete-page: 14 Chiffres-clés Voies et Moyens II COÛT DES DÉPENSES FISCALES POUR 2013 PLF 2013 -->
 
-#### DÉPENSES FISCALES PAR IMPÔT
-
-<!-- tableau id=p014-t449 pages=14 unite="(en millions d’euros)" -->
-DÉPENSES FISCALES PAR IMPÔT
+<!-- tableau id=p014-t449 pages=14 -->
+- **Titre** : DÉPENSES FISCALES PAR IMPÔT
+- **Unité** : (en millions d’euros)
 
 | Impôt | Coût 2011 | Coût 2012 | Coût 2013 |
 | --- | --- | --- | --- |
@@ -376,9 +373,9 @@ DÉPENSES FISCALES PAR IMPÔT
 | Taxe professionnelle |  |  |  |
 | Cotisation foncière des entreprises | 26 | 33 | 34 |
 | Total | 72 007 | 70 915 | 70 769 |
-<!-- /tableau -->
 
-NB : Les coûts 2011 et 2012 sont calculés en fonction du périmètre des dépenses fiscales 2013.
+- **Note** : Les coûts 2011 et 2012 sont calculés en fonction du périmètre des dépenses fiscales 2013.
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2013 MESURES LÉGISLATIVES IMPACTANT LE COÛT DES DÉPENSES FISCALES Voies et Moyens II Chiffres-clés 15 -->
@@ -387,7 +384,9 @@ NB : Les coûts 2011 et 2012 sont calculés en fonction du périmètre des dépe
 
 Le tableau ci-dessous, détaille l’ensemble des créations, augmentations, suppressions et diminutions de dépenses fiscales adoptées depuis le dépôt du projet de loi de finances pour 2012 ou présentées dans le présent projet de loi de finances pour 2013 4.
 
-<!-- tableau id=p015-t274 pages=15-17 unite="(En millions d’euros)" -->
+<!-- tableau id=p015-t274 pages=15-17 -->
+- **Unité** : (En millions d’euros)
+
 | Impôt | Numéro | Dépenses fiscales Fondement juridique | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Suppressions votées |  |  |  |  |
@@ -451,8 +450,9 @@ Le tableau ci-dessous, détaille l’ensemble des créations, augmentations, sup
 
 ### DÉPENSES FISCALES LES PLUS COÛTEUSES
 
-<!-- tableau id=p018-t223 pages=18 unite="(En millions d’euros)" -->
-Le coût des dépenses fiscales est extrêmement concentré. En effet, dix-sept dépenses représentent à elles seules plus de 50 % du coût total des dépenses fiscales.
+<!-- tableau id=p018-t223 pages=18 -->
+- **Titre** : Le coût des dépenses fiscales est extrêmement concentré. En effet, dix-sept dépenses représentent à elles seules plus de 50 % du coût total des dépenses fiscales.
+- **Unité** : (En millions d’euros)
 
 | Ordre | Numéro de la mesure | Mesure | Chiffrage pour 2013 |
 | --- | --- | --- | --- |
@@ -506,8 +506,9 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 
 #### CRÉATIONS VOTÉES
 
-<!-- tableau id=p022-t285 pages=22 unite="(en millions d’euros)" -->
-Les dépenses fiscales créées sont définies comme les mesures votées depuis la parution de la précédente annexe Dépenses fiscales.
+<!-- tableau id=p022-t285 pages=22 -->
+- **Titre** : Les dépenses fiscales créées sont définies comme les mesures votées depuis la parution de la précédente annexe Dépenses fiscales.
+- **Unité** : (en millions d’euros)
 
 | Impôt | Numéro | Créations votées Fondement juridique | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -530,7 +531,9 @@ Les dépenses fiscales créées sont définies comme les mesures votées depuis 
 
 Les dépenses fiscales échues sont définies comme les mesures dont le fait générateur est arrivé à son terme depuis la parution de la précédente annexe « Dépenses fiscales ». Elles peuvent cependant continuer à représenter un coût budgétaire pendant plusieurs années.
 
-<!-- tableau id=p023-t300 pages=23 unite="(en millions d’euros)" -->
+<!-- tableau id=p023-t300 pages=23 -->
+- **Unité** : (en millions d’euros)
+
 | Impôt | Numéro | Dépenses fiscales parvenues à échéance | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | CVAE | 040103 | Exonération en faveur des entreprises PME réalisant des investissements en Corse ouvrant droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | 1 | 1 | - |
@@ -560,7 +563,9 @@ Les dépenses fiscales échues sont définies comme les mesures dont le fait gé
 
 Les dépenses fiscales supprimées par le législateur sont définies comme les mesures supprimées par un vote depuis la parution de la précédente annexe « Dépenses fiscales ». Elles peuvent cependant continuer à représenter un coût budgétaire pendant plusieurs années.
 
-<!-- tableau id=p024-t192 pages=24 unite="(en millions d’euros)" -->
+<!-- tableau id=p024-t192 pages=24 -->
+- **Unité** : (en millions d’euros)
+
 | Impôt | Numéro | Dépenses fiscales supprimées par le législateur Fondement juridique | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | IR | 150514 | Abattement spécial sur les plus-values réalisées lors de la cession d’un cheval de course ou de sport Loi de finances pour 2012, article 7 | 2 | - | - |
@@ -592,7 +597,9 @@ Les dépenses fiscales classées se définissent comme les mesures créées avan
 
 Les dépenses fiscales déclassées se définissent comme des mesures désormais regardées comme des modalités de calcul de l’impôt constituant la norme fiscale. DÉPENSE FISCALE POUVANT ÊTRE ASSIMILÉE AU BARÈME DE L’IMPÔT
 
-<!-- tableau id=p027-t301 pages=27 unite="(en millions d’euros)" -->
+<!-- tableau id=p027-t301 pages=27 -->
+- **Unité** : (en millions d’euros)
+
 | Impôt | Numéro | Dépense fiscale pouvant être assimilée au barème de l’impôt | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | IR | 160102 | Abattement de 30 % sur les produits de cession de licences autres que ceux taxés au taux forfaitaire de 16 % | ε | ε | ε |
@@ -624,10 +631,9 @@ Les mesures ayant fait l’objet d’un reclassement conduisant, d’une part, �
 
 ### CRÉATIONS ET AUGMENTATIONS DE DÉPENSES FISCALES
 
-#### CRÉATIONS
-
-<!-- tableau id=p031-t214 pages=31 unite="(en millions d’euros)" -->
-CRÉATIONS
+<!-- tableau id=p031-t214 pages=31 -->
+- **Titre** : CRÉATIONS
+- **Unité** : (en millions d’euros)
 
 | Impôt | Numéro | Créations de dépenses fiscales proposées Fondement juridique | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -637,7 +643,9 @@ CRÉATIONS
 
 #### AUGMENTATIONS
 
-<!-- tableau id=p031-t373 pages=31 unite="(En millions d’euros)" -->
+<!-- tableau id=p031-t373 pages=31 -->
+- **Unité** : (En millions d’euros)
+
 | Impôt | Numéro | Augmentation de dépenses fiscales proposées Fondement juridique | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | CAP | 950102 | Dégrèvement en faveur des personnes de condition modeste au titre des "droits acquis |  |  | 47 |
@@ -650,10 +658,9 @@ CRÉATIONS
 
 ### SUPPRESSIONS ET DIMINUTIONS DE DÉPENSES FISCALES
 
-#### SUPPRESSIONS
-
-<!-- tableau id=p032-t214 pages=32 unite="(en millions d’euros)" -->
-SUPPRESSIONS
+<!-- tableau id=p032-t214 pages=32 -->
+- **Titre** : SUPPRESSIONS
+- **Unité** : (en millions d’euros)
 
 | Impôt | Numéro | Suppressions de dépenses fiscales proposées Fondement juridique | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -816,7 +823,7 @@ La numérotation de chaque dépense fiscale comprend six chiffres. Les deux prem
 ### NORME FISCALE DE RÉFÉRENCE DES DÉPENSES FISCALES
 
 <!-- tableau id=p039-t212 pages=39-65 -->
-La norme fiscale de référence de chaque dépense fiscale est constituée par l'absence de la dépense fiscale toutes choses étant égales par ailleurs.
+- **Titre** : La norme fiscale de référence de chaque dépense fiscale est constituée par l'absence de la dépense fiscale toutes choses étant égales par ailleurs.
 
 | N° mesure | Libellé de la mesure | Norme fiscale de référence |
 | --- | --- | --- |
@@ -864,82 +871,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 100101 Déduction des versements effectués en vue de la retraite mutualiste du combattant
 
-<!-- tableau id=p066-t303 pages=66 unite="millions d'euros" -->
+<!-- tableau id=p066-t303 pages=66 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 37 | 35 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p066-c01 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
-- **Objectif :** Aider les anciens combattants
-- **Bénéficiaires 2011 :** 179 300 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1941 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 156-II-5°
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
+- **Objectif** : Aider les anciens combattants
+- **Bénéficiaires 2011** : 179 300 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1941 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 156-II-5°
 <!-- /champs -->
 
 ###### 100102 Déduction des charges foncières afférentes aux monuments historiques dont la gestion ne procure pas de revenus
 
-<!-- tableau id=p066-t423 pages=66 unite="millions d'euros" -->
+<!-- tableau id=p066-t423 pages=66 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p066-c02 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1964 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 156-II-1° ter et 156 bis
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider les propriétaires à protéger le patrimoine culturel privé
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1964 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 156-II-1° ter et 156 bis
 <!-- /champs -->
 
 ###### 100105 Déduction des avantages en nature consentis en l’absence d’obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable
 
-<!-- tableau id=p066-t543 pages=66 unite="millions d'euros" -->
+<!-- tableau id=p066-t543 pages=66 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p066-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider à la prise en charge familiale des personnes âgées
-- **Bénéficiaires 2011 :** 1 820 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Bonne
-- **Création / modification :** 1984 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 156-II-2° ter
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider à la prise en charge familiale des personnes âgées
+- **Bénéficiaires 2011** : 1 820 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Bonne
+- **Création / modification** : 1984 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 156-II-2° ter
 <!-- /champs -->
 
 ###### 100114 Déduction des travaux de grosses réparations supportés par les nus-propriétaires dans le cas de démembrements de propriété consécutifs à une succession ou une donation
 
-<!-- tableau id=p066-t663 pages=66 unite="millions d'euros" -->
+<!-- tableau id=p066-t663 pages=66 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
 <!-- champs id=p066-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider à l’amélioration du logement
-- **Bénéficiaires 2011 :** 7 245 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :**
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider à l’amélioration du logement
+- **Bénéficiaires 2011** : 7 245 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** :
 <!-- /champs -->
 
 <!-- p. 67 -->
@@ -950,42 +965,46 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 100201 Abattement en faveur des personnes âgées ou invalides de condition modeste
 
-<!-- tableau id=p067-t180 pages=67 unite="millions d'euros" -->
+<!-- tableau id=p067-t180 pages=67 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 270 | 280 | 290 |
 <!-- /tableau -->
 
 <!-- champs id=p067-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes modestes âgées ou invalides
-- **Bénéficiaires 2011 :** 6 140 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1972 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157 bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes modestes âgées ou invalides
+- **Bénéficiaires 2011** : 6 140 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1972 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157 bis
 <!-- /champs -->
 
 ###### 100202 Abattement en faveur des contribuables ayant des enfants mariés à charge du fait de leur rattachement au foyer fiscal
 
-<!-- tableau id=p067-t292 pages=67 unite="millions d'euros" -->
+<!-- tableau id=p067-t292 pages=67 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p067-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider les personnes ayant des enfants mariés à charge
-- **Bénéficiaires 2011 :** 5 600 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1974 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 196 B
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider les personnes ayant des enfants mariés à charge
+- **Bénéficiaires 2011** : 5 600 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1974 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 196 B
 <!-- /champs -->
 
 <!-- p. 68 -->
@@ -998,62 +1017,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110102 Demi-part supplémentaire pour les contribuables vivant effectivement seuls ayant eu un ou plusieurs enfants à charge et, à compter de l’imposition des revenus de 2009, pour les seuls contribuables ayant supporté à titre exclusif ou principal, en vivant seuls, la charge de ces enfants pendant au moins cinq ans
 
-<!-- tableau id=p068-t302 pages=68 unite="millions d'euros" -->
+<!-- tableau id=p068-t302 pages=68 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 440 | 1 100 | 550 |
 <!-- /tableau -->
 
 <!-- champs id=p068-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider les personnes vivant seules et ayant eu des enfants à charge
-- **Bénéficiaires 2011 :** 4 140 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1945 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 195-1-a,b,e, 197-I-2
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider les personnes vivant seules et ayant eu des enfants à charge
+- **Bénéficiaires 2011** : 4 140 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1945 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 195-1-a,b,e, 197-I-2
 <!-- /champs -->
 
 ###### 110103 Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant
 
-<!-- tableau id=p068-t446 pages=68 unite="millions d'euros" -->
+<!-- tableau id=p068-t446 pages=68 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 260 | 270 | 270 |
 <!-- /tableau -->
 
 <!-- champs id=p068-c02 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
-- **Objectif :** Aider les anciens combattants
-- **Bénéficiaires 2011 :** 516 500 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1945 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 195-1-f, 195-6
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
+- **Objectif** : Aider les anciens combattants
+- **Bénéficiaires 2011** : 516 500 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1945 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 195-1-f, 195-6
 <!-- /champs -->
 
 ###### 110104 Demi-part supplémentaire pour les contribuables invalides
 
-<!-- tableau id=p068-t574 pages=68 unite="millions d'euros" -->
+<!-- tableau id=p068-t574 pages=68 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 340 | 350 | 350 |
 <!-- /tableau -->
 
 <!-- champs id=p068-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes invalides
-- **Bénéficiaires 2011 :** 1 382 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1945 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 195-1-c,d,d bis, 195-3 à 5
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes invalides
+- **Bénéficiaires 2011** : 1 382 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1945 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 195-1-c,d,d bis, 195-3 à 5
 <!-- /champs -->
 
 <!-- p. 69 -->
@@ -1062,86 +1087,94 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110107 Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge
 
-<!-- tableau id=p069-t164 pages=69 unite="millions d'euros" -->
+<!-- tableau id=p069-t164 pages=69 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 80 | 82 | 82 |
 <!-- /tableau -->
 
 <!-- champs id=p069-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider les personnes ayant des enfants à charge et dont le conjoint est décédé
-- **Bénéficiaires 2011 :** 176 300 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1929 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 194
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider les personnes ayant des enfants à charge et dont le conjoint est décédé
+- **Bénéficiaires 2011** : 176 300 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1929 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 194
 <!-- /champs -->
 
 ###### 110109 Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d’invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d’invalidité
 
-<!-- tableau id=p069-t284 pages=69 unite="millions d'euros" -->
+<!-- tableau id=p069-t284 pages=69 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p069-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes ayant des enfants invalides à charge
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Bénéficiaires 2011 :** 265 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1963 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 195-2, 196 A bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes ayant des enfants invalides à charge
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Bénéficiaires 2011** : 265 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1963 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 195-2, 196 A bis
 <!-- /champs -->
 
 ###### 110110 Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés
 
-<!-- tableau id=p069-t431 pages=69 unite="millions d'euros" -->
+<!-- tableau id=p069-t431 pages=69 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 410 | 420 | 420 |
 <!-- /tableau -->
 
 <!-- champs id=p069-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider les personnes vivant seules et ayant des enfants à charge
-- **Bénéficiaires 2011 :** 1 410 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1995 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 194-II
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider les personnes vivant seules et ayant des enfants à charge
+- **Bénéficiaires 2011** : 1 410 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1995 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 194-II
 <!-- /champs -->
 
 ##### Réductions d’impôt et crédits d’impôt
 
 ###### 110201 Réduction d’impôt au titre des dons
 
-<!-- tableau id=p069-t575 pages=69 unite="millions d'euros" -->
+<!-- tableau id=p069-t575 pages=69 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 090 | 1 190 | 1 300 |
 <!-- /tableau -->
 
 <!-- champs id=p069-c04 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les associations d’intérêt général
-- **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150) ; Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** 5 362 300 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1948 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 200
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les associations d’intérêt général
+- **Missions et programmes à titre subsidiaire** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150) ; Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : 5 362 300 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1948 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 200
 <!-- /champs -->
 
 <!-- p. 70 -->
@@ -1150,84 +1183,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110202 Réduction d’impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés
 
-<!-- tableau id=p070-t164 pages=70 unite="millions d'euros" -->
+<!-- tableau id=p070-t164 pages=70 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 130 | 136 | 142 |
 <!-- /tableau -->
 
 <!-- champs id=p070-c01 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
-- **Objectif :** Aider les organisations syndicales
-- **Bénéficiaires 2011 :** 1 556 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1988 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 quater C
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
+- **Objectif** : Aider les organisations syndicales
+- **Bénéficiaires 2011** : 1 556 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1988 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 quater C
 <!-- /champs -->
 
 ###### 110203 Crédit d’impôt pour frais de garde des enfants âgés de moins de 6 ans
 
-<!-- tableau id=p070-t292 pages=70 unite="millions d'euros" -->
+<!-- tableau id=p070-t292 pages=70 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 985 | 1 025 | 1 070 |
 <!-- /tableau -->
 
 <!-- champs id=p070-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider la garde des jeunes enfants
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
-- **Bénéficiaires 2011 :** 1 706 080 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1988 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 200 quater B
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider la garde des jeunes enfants
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
+- **Bénéficiaires 2011** : 1 706 080 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1988 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 200 quater B
 <!-- /champs -->
 
 ###### 110205 Réduction d’impôt au titre des primes des contrats de rente survie et des contrats d’épargne handicap
 
-<!-- tableau id=p070-t431 pages=70 unite="millions d'euros" -->
+<!-- tableau id=p070-t431 pages=70 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p070-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers la rente survie et l’épargne handicap
-- **Bénéficiaires 2011 :** 48 880 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1941 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 septies
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers la rente survie et l’épargne handicap
+- **Bénéficiaires 2011** : 48 880 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1941 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 septies
 <!-- /champs -->
 
 ###### 110210 Réduction d’impôt au titre des investissements locatifs et de la réhabilitation de logements situés dans les départements d’outre-mer, à Saint-Pierre-et-Miquelon, à Mayotte, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises
 
-<!-- tableau id=p070-t543 pages=70 unite="millions d'euros" -->
+<!-- tableau id=p070-t543 pages=70 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 355 | 355 | 265 |
 <!-- /tableau -->
 
 <!-- champs id=p070-c04 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Bénéficiaires 2011 :** 43 700 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2000 / 2009
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2027
-- **Réf. CGI :** 199 undecies A et 199 undecies D
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Bénéficiaires 2011** : 43 700 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2000 / 2009
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2027
+- **Réf. CGI** : 199 undecies A et 199 undecies D
 <!-- /champs -->
 
 <!-- p. 71 -->
@@ -1236,84 +1277,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés
 
-<!-- tableau id=p071-t164 pages=71 unite="millions d'euros" -->
+<!-- tableau id=p071-t164 pages=71 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 34 | 40 | 45 |
 <!-- /tableau -->
 
 <!-- champs id=p071-c01 -->
-- **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
-- **Objectif :** Orienter certains contribuables vers les centres de gestion agréés
-- **Bénéficiaires 2011 :** 71 000 entreprises
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1982 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 quater B
+- **Mission et programme** : Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
+- **Objectif** : Orienter certains contribuables vers les centres de gestion agréés
+- **Bénéficiaires 2011** : 71 000 entreprises
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1982 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 quater B
 <!-- /champs -->
 
 ###### 110213 Réduction d’impôt au titre des frais de dépendance et d’hébergement pour les personnes dépendantes accueillies en établissement spécialisé
 
-<!-- tableau id=p071-t292 pages=71 unite="millions d'euros" -->
+<!-- tableau id=p071-t292 pages=71 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 185 | 230 | 285 |
 <!-- /tableau -->
 
 <!-- champs id=p071-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes dépendantes
-- **Bénéficiaires 2011 :** 351 300 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1988 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 quindecies
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes dépendantes
+- **Bénéficiaires 2011** : 351 300 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1988 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 quindecies
 <!-- /champs -->
 
 ###### 110214 Réduction d’impôt au titre de l’emploi, par les particuliers, d’un salarié à domicile pour les contribuables n’exerçant pas une activité professionnelle ou demandeurs d’emploi depuis moins de trois mois
 
-<!-- tableau id=p071-t412 pages=71 unite="millions d'euros" -->
+<!-- tableau id=p071-t412 pages=71 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 270 | 1 470 | 1 570 |
 <!-- /tableau -->
 
 <!-- champs id=p071-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Développer les emplois de service à la personne
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Bénéficiaires 2011 :** 2 237 100 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1991 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 sexdecies-1 à 3 et 5
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Développer les emplois de service à la personne
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Bénéficiaires 2011** : 2 237 100 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1991 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 sexdecies-1 à 3 et 5
 <!-- /champs -->
 
 ###### 110215 Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire
 
-<!-- tableau id=p071-t576 pages=71 unite="millions d'euros" -->
+<!-- tableau id=p071-t576 pages=71 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 220 | 235 | 235 |
 <!-- /tableau -->
 
 <!-- champs id=p071-c04 -->
-- **Mission et programme :** Enseignement scolaire / Vie de l’élève (P230)
-- **Objectif :** Aider les familles
-- **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement technique agricole (P143)
-- **Bénéficiaires 2011 :** 2 290 400 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1992 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 quater F
+- **Mission et programme** : Enseignement scolaire / Vie de l’élève (P230)
+- **Objectif** : Aider les familles
+- **Missions et programmes à titre subsidiaire** : Enseignement scolaire / Enseignement technique agricole (P143)
+- **Bénéficiaires 2011** : 2 290 400 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1992 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 quater F
 <!-- /champs -->
 
 <!-- p. 72 -->
@@ -1322,83 +1371,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110216 Réduction d’impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de petites sociétés en phase d’amorçage, de démarrage ou d’expansion créées depuis moins de cinq ans
 
-<!-- tableau id=p072-t164 pages=72 unite="millions d'euros" -->
+<!-- tableau id=p072-t164 pages=72 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 235 | 180 | 150 |
 <!-- /tableau -->
 
 <!-- champs id=p072-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Développer le financement des entreprises sur capitaux
-- **Bénéficiaires 2011 :** 119 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1994 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 199 terdecies-0 A-I à V
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Développer le financement des entreprises sur capitaux
+- **Bénéficiaires 2011** : 119 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1994 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 199 terdecies-0 A-I à V
 <!-- /champs -->
 
 ###### 110218 Réduction d’impôt au titre de la souscription de parts de fonds communs de placement dans l’innovation
 
-<!-- tableau id=p072-t292 pages=72 unite="millions d'euros" -->
+<!-- tableau id=p072-t292 pages=72 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 95 | 60 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p072-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** 62 230 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1996 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 199 terdecies-0 A-VI
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : 62 230 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1996 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 199 terdecies-0 A-VI
 <!-- /champs -->
 
 ###### 110221 Réduction d’impôt au titre des investissements dans le secteur du tourisme
 
-<!-- tableau id=p072-t420 pages=72 unite="millions d'euros" -->
+<!-- tableau id=p072-t420 pages=72 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 51 | 46 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p072-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur touristique
-- **Bénéficiaires 2011 :** 16 950 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1998 / 2009
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2019
-- **Réf. CGI :** 199 decies E, 199 decies EA, 199 decies F, 199 decies G
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur touristique
+- **Bénéficiaires 2011** : 16 950 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1998 / 2009
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2019
+- **Réf. CGI** : 199 decies E, 199 decies EA, 199 decies F, 199 decies G
 <!-- /champs -->
 
 ###### 110222 Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie et du développement durable
 
-<!-- tableau id=p072-t532 pages=72 unite="millions d'euros" -->
+<!-- tableau id=p072-t532 pages=72 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 015 | 1 130 | 650 |
 <!-- /tableau -->
 
 <!-- champs id=p072-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Diminuer la consommation énergétique des logements
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Bénéficiaires 2011 :** 1 512 540 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1999 / 2011
-- **Fin du fait générateur :** 2015
-- **Fin d'incidence budgétaire :** 2016
-- **Réf. CGI :** 200 quater, 18 bis de l’annexe IV
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Diminuer la consommation énergétique des logements
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Bénéficiaires 2011** : 1 512 540 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1999 / 2011
+- **Fin du fait générateur** : 2015
+- **Fin d'incidence budgétaire** : 2016
+- **Réf. CGI** : 200 quater, 18 bis de l’annexe IV
 <!-- /champs -->
 
 <!-- p. 73 -->
@@ -1407,102 +1464,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110223 Réduction d’impôt au titre de la prestation compensatoire versée sous forme d’argent ou d’attributions de biens ou de droits ou sous forme de capital se substituant à des rentes
 
-<!-- tableau id=p073-t164 pages=73 unite="millions d'euros" -->
+<!-- tableau id=p073-t164 pages=73 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 27 | 39 | 39 |
 <!-- /tableau -->
 
 <!-- champs id=p073-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Favoriser le versement de la prestation compensatoire sous forme de capital
-- **Bénéficiaires 2011 :** 10 580 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2000 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 octodecies
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Favoriser le versement de la prestation compensatoire sous forme de capital
+- **Bénéficiaires 2011** : 10 580 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2000 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 octodecies
 <!-- /champs -->
 
 ###### 110224 Réduction d’impôt sur le revenu à raison des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d’outre-mer, avant le 31 décembre 2017
 
-<!-- tableau id=p073-t292 pages=73 unite="millions d'euros" -->
+<!-- tableau id=p073-t292 pages=73 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 700 | 480 | 410 |
 <!-- /tableau -->
 
 <!-- champs id=p073-c02 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 24 100 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2000 / 2009
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 199 undecies B
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 24 100 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2000 / 2009
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 199 undecies B
 <!-- /champs -->
 
 ###### 110226 Réduction d’impôt sur le revenu pour investissements, travaux forestiers, gestion de parcelles et certaines cotisations d’assurance jusqu’au 31 décembre 2013
 
-<!-- tableau id=p073-t412 pages=73 unite="millions d'euros" -->
+<!-- tableau id=p073-t412 pages=73 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 8 | 7 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p073-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** 1 861 830 entreprises et ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2001 / 2010
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 199 decies H
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : 1 861 830 entreprises et ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2001 / 2010
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 199 decies H
 <!-- /champs -->
 
 ###### 110227 Prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité
 
-<!-- tableau id=p073-t532 pages=73 unite="millions d'euros" -->
+<!-- tableau id=p073-t532 pages=73 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 105 | 2 860 | 2 460 |
 <!-- /tableau -->
 
 <!-- champs id=p073-c04 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
-- **Objectif :** Aider les personnes actives aux revenus modestes
-- **Bénéficiaires 2011 :** 6 760 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2001 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 200 sexies
+- **Mission et programme** : Travail et emploi / Accès et retour à l’emploi (P102)
+- **Objectif** : Aider les personnes actives aux revenus modestes
+- **Bénéficiaires 2011** : 6 760 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2001 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 200 sexies
 <!-- /champs -->
 
 ###### 110228 Réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité (FIP)
 
-<!-- tableau id=p073-t644 pages=73 unite="millions d'euros" -->
+<!-- tableau id=p073-t644 pages=73 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 67 | 38 | 32 |
 <!-- /tableau -->
 
 <!-- champs id=p073-c05 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital des PME d’un territoire donné
-- **Bénéficiaires 2011 :** 47 700 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2003 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 199 terdecies-0 A VI bis
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital des PME d’un territoire donné
+- **Bénéficiaires 2011** : 47 700 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2003 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 199 terdecies-0 A VI bis
 <!-- /champs -->
 
 <!-- p. 74 -->
@@ -1511,84 +1578,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110229 Réduction d’impôt au titre des intérêts d’emprunts souscrits par une personne physique en vue de financer la reprise d’une entreprise exploitée sous forme de société soumise à l’impôt sur les sociétés
 
-<!-- tableau id=p074-t164 pages=74 unite="millions d'euros" -->
+<!-- tableau id=p074-t164 pages=74 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p074-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les reprises d’entreprises
-- **Bénéficiaires 2011 :** 3 264 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2003 / 2008
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2022
-- **Réf. CGI :** 199 terdecies-0 B
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les reprises d’entreprises
+- **Bénéficiaires 2011** : 3 264 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2003 / 2008
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2022
+- **Réf. CGI** : 199 terdecies-0 B
 <!-- /champs -->
 
 ###### 110233 Réduction d’impôt pour les tuteurs de chômeurs qui créent ou reprennent une entreprise
 
-<!-- tableau id=p074-t284 pages=74 unite="millions d'euros" -->
+<!-- tableau id=p074-t284 pages=74 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p074-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Favoriser les créations et reprises d’entreprises par des chômeurs
-- **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
-- **Bénéficiaires 2011 :** 820 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2008
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 200 octies
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Favoriser les créations et reprises d’entreprises par des chômeurs
+- **Missions et programmes à titre subsidiaire** : Économie / Développement des entreprises et du tourisme (P134)
+- **Bénéficiaires 2011** : 820 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2008
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 200 octies
 <!-- /champs -->
 
 ###### 110234 Crédit d’impôt prime d’assurance contre les impayés de loyers
 
-<!-- tableau id=p074-t423 pages=74 unite="millions d'euros" -->
+<!-- tableau id=p074-t423 pages=74 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 6 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p074-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
-- **Objectif :** Favoriser l’accès des personnes modestes à la location d’un logement
-- **Bénéficiaires 2011 :** 42 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 200 nonies
+- **Mission et programme** : Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
+- **Objectif** : Favoriser l’accès des personnes modestes à la location d’un logement
+- **Bénéficiaires 2011** : 42 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 200 nonies
 <!-- /champs -->
 
 ###### 110236 Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur de l’aide aux personnes
 
-<!-- tableau id=p074-t535 pages=74 unite="millions d'euros" -->
+<!-- tableau id=p074-t535 pages=74 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 32 | 33 | 28 |
 <!-- /tableau -->
 
 <!-- champs id=p074-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider les personnes âgées ou handicapées, prévenir les risques technologiques.
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Bénéficiaires 2011 :** 69 900 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2004 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 200 quater A
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider les personnes âgées ou handicapées, prévenir les risques technologiques.
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Bénéficiaires 2011** : 69 900 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2004 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 200 quater A
 <!-- /champs -->
 
 <!-- p. 75 -->
@@ -1597,82 +1672,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110238 Crédit d’impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus
 
-<!-- tableau id=p075-t164 pages=75 unite="millions d'euros" -->
+<!-- tableau id=p075-t164 pages=75 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p075-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
-- **Objectif :** Développer l’enseignement supérieur (étudiants modestes)
-- **Bénéficiaires 2011 :** 35 845 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** 2008
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 200 terdecies
+- **Mission et programme** : Recherche et enseignement supérieur / Vie étudiante (P231)
+- **Objectif** : Développer l’enseignement supérieur (étudiants modestes)
+- **Bénéficiaires 2011** : 35 845 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : 2008
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 200 terdecies
 <!-- /champs -->
 
 ###### 110239 Réduction d’impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles
 
-<!-- tableau id=p075-t284 pages=75 unite="millions d'euros" -->
+<!-- tableau id=p075-t284 pages=75 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p075-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 16 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2023
-- **Réf. CGI :** 199 vicies A
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 16 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2023
+- **Réf. CGI** : 199 vicies A
 <!-- /champs -->
 
 ###### 110240 Crédit d’impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement
 
-<!-- tableau id=p075-t412 pages=75 unite="millions d'euros" -->
+<!-- tableau id=p075-t412 pages=75 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 11 | 12 | 12 |
 <!-- /tableau -->
 
 <!-- champs id=p075-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 27 790 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2010
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 200 undecies
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 27 790 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2010
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 200 undecies
 <!-- /champs -->
 
 ###### 110241 Réduction d’impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés
 
-<!-- tableau id=p075-t540 pages=75 unite="millions d'euros" -->
+<!-- tableau id=p075-t540 pages=75 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p075-c04 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** 4 100 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 200 decies A
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : 4 100 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 200 decies A
 <!-- /champs -->
 
 <!-- p. 76 -->
@@ -1681,85 +1764,93 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110242 Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur
 
-<!-- tableau id=p076-t164 pages=76 unite="millions d'euros" -->
+<!-- tableau id=p076-t164 pages=76 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 195 | 210 | 210 |
 <!-- /tableau -->
 
 <!-- champs id=p076-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
-- **Objectif :** Développer l’enseignement supérieur
-- **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
-- **Bénéficiaires 2011 :** 1 143 520 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1992 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 quater F
+- **Mission et programme** : Recherche et enseignement supérieur / Vie étudiante (P231)
+- **Objectif** : Développer l’enseignement supérieur
+- **Missions et programmes à titre subsidiaire** : Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
+- **Bénéficiaires 2011** : 1 143 520 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1992 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 quater F
 <!-- /champs -->
 
 ###### 110243 Réduction d’impôt sur le revenu au titre des investissements dans les résidences hôtelières à vocation sociale
 
-<!-- tableau id=p076-t295 pages=76 unite="millions d'euros" -->
+<!-- tableau id=p076-t295 pages=76 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p076-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur hôtelier social
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** 184 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2016
-- **Réf. CGI :** 199 decies I
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur hôtelier social
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : 184 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2016
+- **Réf. CGI** : 199 decies I
 <!-- /champs -->
 
 ###### 110244 Réduction d’impôt au titre des souscriptions en numéraire, réalisées entre le 1er janvier 2006 et le 31 décembre 2014, au capital de sociétés anonymes agréées ayant pour seule activité le financement d’oeuvres cinématographiques ou audiovisuelles
 
-<!-- tableau id=p076-t442 pages=76 unite="millions d'euros" -->
+<!-- tableau id=p076-t442 pages=76 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 28 | 26 | 22 |
 <!-- /tableau -->
 
 <!-- champs id=p076-c03 -->
-- **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
-- **Objectif :** Aider le secteur audiovisuel (production)
-- **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
-- **Bénéficiaires 2011 :** 6 730 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 199 unvicies
+- **Mission et programme** : Culture / Transmission des savoirs et démocratisation de la culture (P224)
+- **Objectif** : Aider le secteur audiovisuel (production)
+- **Missions et programmes à titre subsidiaire** : Culture / Création (P131)
+- **Bénéficiaires 2011** : 6 730 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 199 unvicies
 <!-- /champs -->
 
 ###### 110245 Réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité (FIP) investis dans les entreprises corses
 
-<!-- tableau id=p076-t590 pages=76 unite="millions d'euros" -->
+<!-- tableau id=p076-t590 pages=76 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 9 | 7 |
 <!-- /tableau -->
 
 <!-- champs id=p076-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital des PME d’un territoire donné
-- **Bénéficiaires 2011 :** 3 430 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 199 terdecies-0 A-VI ter
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital des PME d’un territoire donné
+- **Bénéficiaires 2011** : 3 430 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 199 terdecies-0 A-VI ter
 <!-- /champs -->
 
 <!-- p. 77 -->
@@ -1768,83 +1859,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110246 Crédit d’impôt au titre de l’emploi d’un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d’emploi depuis au moins trois mois
 
-<!-- tableau id=p077-t164 pages=77 unite="millions d'euros" -->
+<!-- tableau id=p077-t164 pages=77 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 900 | 2 000 | 2 100 |
 <!-- /tableau -->
 
 <!-- champs id=p077-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Développer les emplois de service à la personne
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
-- **Bénéficiaires 2011 :** 1 598 200 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 sexdecies-1 à 4
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Développer les emplois de service à la personne
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
+- **Bénéficiaires 2011** : 1 598 200 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 sexdecies-1 à 4
 <!-- /champs -->
 
 ###### 110247 Crédit d’impôt sur le revenu au titre des intérêts d’emprunt supportés à raison de l’acquisition ou de la construction de l’habitation principale
 
-<!-- tableau id=p077-t319 pages=77 unite="millions d'euros" -->
+<!-- tableau id=p077-t319 pages=77 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 863 | 2 100 | 1 465 |
 <!-- /tableau -->
 
 <!-- champs id=p077-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider à l’acquisition de son logement
-- **Bénéficiaires 2011 :** 1 994 300 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2007 / 2010
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2020
-- **Réf. CGI :** 200 quaterdecies
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider à l’acquisition de son logement
+- **Bénéficiaires 2011** : 1 994 300 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2007 / 2010
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2020
+- **Réf. CGI** : 200 quaterdecies
 <!-- /champs -->
 
 ###### 110248 Réduction d’impôt sur le revenu au titre des travaux de conservation ou de restauration d’objets mobiliers classés monuments historiques
 
-<!-- tableau id=p077-t447 pages=77 unite="millions d'euros" -->
+<!-- tableau id=p077-t447 pages=77 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p077-c03 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
-- **Bénéficiaires 2011 :** 280 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 duovicies-I
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider les propriétaires à protéger le patrimoine culturel privé
+- **Bénéficiaires 2011** : 280 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 duovicies-I
 <!-- /champs -->
 
 ###### 110249 Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les secteurs sauvegardés, les quartiers anciens dégradés ou les zones de protection du patrimoine architectural, urbain et paysager (ZPPAUP) : Nouveau dispositif Malraux
 
-<!-- tableau id=p077-t567 pages=77 unite="millions d'euros" -->
+<!-- tableau id=p077-t567 pages=77 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 16 | 28 | 24 |
 <!-- /tableau -->
 
 <!-- champs id=p077-c04 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
-- **Bénéficiaires 2011 :** 2 560 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 199 tervicies
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider les propriétaires à protéger le patrimoine culturel privé
+- **Bénéficiaires 2011** : 2 560 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 199 tervicies
 <!-- /champs -->
 
 <!-- p. 78 -->
@@ -1853,82 +1952,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110250 Réduction d’impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle
 
-<!-- tableau id=p078-t164 pages=78 unite="millions d'euros" -->
+<!-- tableau id=p078-t164 pages=78 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 56 | 110 | 145 |
 <!-- /tableau -->
 
 <!-- champs id=p078-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements locatifs
-- **Bénéficiaires 2011 :** 16 112 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2011
-- **Fin du fait générateur :** 2015
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 199 sexvicies
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements locatifs
+- **Bénéficiaires 2011** : 16 112 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2011
+- **Fin du fait générateur** : 2015
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 199 sexvicies
 <!-- /champs -->
 
 ###### 110251 Réduction d’impôt sur le revenu en faveur de l’investissement locatif du 1er janvier 2009 au 31 décembre 2012 dans les zones présentant un déséquilibre entre l’offre et la demande de logements (sous conditions de loyer) : Dispositif SCELLIER
 
-<!-- tableau id=p078-t292 pages=78 unite="millions d'euros" -->
+<!-- tableau id=p078-t292 pages=78 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 240 | 450 | 620 |
 <!-- /tableau -->
 
 <!-- champs id=p078-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements locatifs
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2027
-- **Réf. CGI :** 199 septvicies
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements locatifs
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2027
+- **Réf. CGI** : 199 septvicies
 <!-- /champs -->
 
 ###### 110252 Réduction d’impôt sur le revenu majorée en faveur de l’investissement locatif du 1er janvier 2009 au 31 décembre 2012 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l’offre et la demande de logements accompagnée d’une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire
 
-<!-- tableau id=p078-t428 pages=78 unite="millions d'euros" -->
+<!-- tableau id=p078-t428 pages=78 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 120 | 225 | 310 |
 <!-- /tableau -->
 
 <!-- champs id=p078-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements locatifs
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2027
-- **Réf. CGI :** 199 septvicies
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements locatifs
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2027
+- **Réf. CGI** : 199 septvicies
 <!-- /champs -->
 
 ###### 110255 Réduction d’impôt au titre des souscriptions en numéraire au capital de sociétés agréées de financement de la pêche artisanale (SOFIPECHE) réalisées à compter du 1er janvier 2009
 
-<!-- tableau id=p078-t580 pages=78 unite="millions d'euros" -->
+<!-- tableau id=p078-t580 pages=78 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
 
 <!-- champs id=p078-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
-- **Objectif :** Aider le secteur piscicole
-- **Bénéficiaires 2011 :** 14 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 199 quatervicies
+- **Mission et programme** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
+- **Objectif** : Aider le secteur piscicole
+- **Bénéficiaires 2011** : 14 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 199 quatervicies
 <!-- /champs -->
 
 <!-- p. 79 -->
@@ -1937,84 +2044,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110256 Réduction d’impôt au titre des investissements effectués dans le secteur du logement social dans les départements et collectivités d’outre-mer. Subordonnée à un agrément pour les projets dont le montant est supérieur à 2M€.
 
-<!-- tableau id=p079-t164 pages=79 unite="millions d'euros" -->
+<!-- tableau id=p079-t164 pages=79 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 68 | 210 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p079-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 2 036 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 199 undecies C
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 2 036 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 199 undecies C
 <!-- /champs -->
 
 ###### 110257 Réduction d’impôt sur le revenu au titre des dépenses réalisées sur certains espaces naturels en vue du maintien et de la protection du patrimoine naturel
 
-<!-- tableau id=p079-t292 pages=79 unite="millions d'euros" -->
+<!-- tableau id=p079-t292 pages=79 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p079-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
-- **Objectif :** Favoriser la protection des espaces naturels
-- **Bénéficiaires 2011 :** 12 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 199 octovicies
+- **Mission et programme** : Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
+- **Objectif** : Favoriser la protection des espaces naturels
+- **Bénéficiaires 2011** : 12 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 199 octovicies
 <!-- /champs -->
 
 ###### 110258 Réduction d’impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer jusqu’au 31 décembre 2012 : dispositif SCELLIER OUTRE-MER
 
-<!-- tableau id=p079-t420 pages=79 unite="millions d'euros" -->
+<!-- tableau id=p079-t420 pages=79 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 9 | 12 | 11 |
 <!-- /tableau -->
 
 <!-- champs id=p079-c03 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Développement et amélioration de l’offre de logement
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Bénéficiaires 2011 :** 1 580 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2023
-- **Réf. CGI :** XI de l’article 199 septvicies
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Développement et amélioration de l’offre de logement
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Bénéficiaires 2011** : 1 580 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2023
+- **Réf. CGI** : XI de l’article 199 septvicies
 <!-- /champs -->
 
 ###### 110259 Réduction d’impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu’au 31 décembre 2012 : dispositif SCELLIER INTERMEDIAIRE OUTRE-MER
 
-<!-- tableau id=p079-t559 pages=79 unite="millions d'euros" -->
+<!-- tableau id=p079-t559 pages=79 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p079-c04 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Développement et amélioration de l’offre de logement
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Bénéficiaires 2011 :** 790 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2029
-- **Réf. CGI :** XI de l’article 199 septvicies
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Développement et amélioration de l’offre de logement
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Bénéficiaires 2011** : 790 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2029
+- **Réf. CGI** : XI de l’article 199 septvicies
 <!-- /champs -->
 
 <!-- p. 80 -->
@@ -2023,62 +2138,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 110260 Réduction d’impôt en faveur des résidents des départements et collectivités d’outre-mer au titre de la souscription de parts de fonds d’investissement de proximité (FIPOM) investis dans des sociétés qui exercent leurs activités dans ces départements et collectivités
 
-<!-- tableau id=p080-t164 pages=80 unite="millions d'euros" -->
+<!-- tableau id=p080-t164 pages=80 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p080-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 0 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 199 terdecies-0 A-VI ter A
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 0 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 199 terdecies-0 A-VI ter A
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 110302 Réduction, dans la limite d’un certain montant, pour les contribuables des départements d’outre-mer de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane)
 
-<!-- tableau id=p080-t308 pages=80 unite="millions d'euros" -->
+<!-- tableau id=p080-t308 pages=80 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 295 | 295 | 300 |
 <!-- /tableau -->
 
 <!-- champs id=p080-c02 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 492 900 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1960 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 197-I-3
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 492 900 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1960 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 197-I-3
 <!-- /champs -->
 
 ###### 110307 Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale
 
-<!-- tableau id=p080-t428 pages=80 unite="millions d'euros" -->
+<!-- tableau id=p080-t428 pages=80 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p080-c03 -->
-- **Mission et programme :** Culture / Création (P131)
-- **Objectif :** Aider les secteurs artistique et sportif
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1953 / 1994
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 84 A, 100 bis
+- **Mission et programme** : Culture / Création (P131)
+- **Objectif** : Aider les secteurs artistique et sportif
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1953 / 1994
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 84 A, 100 bis
 <!-- /champs -->
 
 <!-- p. 81 -->
@@ -2091,62 +2212,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120101 Exonération du salaire différé de l’héritier d’un exploitant agricole
 
-<!-- tableau id=p081-t302 pages=81 unite="millions d'euros" -->
+<!-- tableau id=p081-t302 pages=81 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p081-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1939 / 1993
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-3°
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1939 / 1993
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-3°
 <!-- /champs -->
 
 ###### 120104 Exonération du traitement attaché à la légion d’honneur et à la médaille militaire
 
-<!-- tableau id=p081-t422 pages=81 unite="millions d'euros" -->
+<!-- tableau id=p081-t422 pages=81 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p081-c02 -->
-- **Mission et programme :** Direction de l’action du Gouvernement / Coordination du travail gouvernemental (P129)
-- **Objectif :** Aider les bénéficiaires de récompenses civiles et militaires
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1939 / 1941
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-7°
+- **Mission et programme** : Direction de l’action du Gouvernement / Coordination du travail gouvernemental (P129)
+- **Objectif** : Aider les bénéficiaires de récompenses civiles et militaires
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1939 / 1941
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-7°
 <!-- /champs -->
 
 ###### 120108 Exonération des sommes versées au titre de la participation, de l’intéressement et de l’abondement aux plans d’épargne salariale
 
-<!-- tableau id=p081-t542 pages=81 unite="millions d'euros" -->
+<!-- tableau id=p081-t542 pages=81 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 120 | 1 440 | 1 440 |
 <!-- /tableau -->
 
 <!-- champs id=p081-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1973 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne des salariés vers le capital de leur entreprise
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1973 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B
 <!-- /champs -->
 
 <!-- p. 82 -->
@@ -2155,84 +2282,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120109 Exonération du salaire des apprentis
 
-<!-- tableau id=p082-t164 pages=82 unite="millions d'euros" -->
+<!-- tableau id=p082-t164 pages=82 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 275 | 290 | 305 |
 <!-- /tableau -->
 
 <!-- champs id=p082-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Développer l’apprentissage
-- **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré (P141) ; Recherche et enseignement supérieur / Vie étudiante (P231)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1977 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81 bis
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Développer l’apprentissage
+- **Missions et programmes à titre subsidiaire** : Enseignement scolaire / Enseignement scolaire public du second degré (P141) ; Recherche et enseignement supérieur / Vie étudiante (P231)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1977 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81 bis
 <!-- /champs -->
 
 ###### 120110 Exonération des indemnités de stage en entreprise versées aux élèves et étudiants
 
-<!-- tableau id=p082-t303 pages=82 unite="millions d'euros" -->
+<!-- tableau id=p082-t303 pages=82 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p082-c02 -->
-- **Mission et programme :** Enseignement scolaire / Enseignement scolaire public du second degré (P141)
-- **Objectif :** Augmenter les stages en entreprises
-- **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Vie étudiante (P231)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1958 / 1958
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** DA : DB5F1131
+- **Mission et programme** : Enseignement scolaire / Enseignement scolaire public du second degré (P141)
+- **Objectif** : Augmenter les stages en entreprises
+- **Missions et programmes à titre subsidiaire** : Recherche et enseignement supérieur / Vie étudiante (P231)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1958 / 1958
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : DA : DB5F1131
 <!-- /champs -->
 
 ###### 120111 Exonération de la participation des employeurs au financement des titres-restaurant
 
-<!-- tableau id=p082-t434 pages=82 unite="millions d'euros" -->
+<!-- tableau id=p082-t434 pages=82 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 250 | 270 | 290 |
 <!-- /tableau -->
 
 <!-- champs id=p082-c03 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
-- **Objectif :** Aider les entreprises à financer la restauration de leurs salariés
-- **Bénéficiaires 2011 :** 3 300 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1967 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-19°
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
+- **Objectif** : Aider les entreprises à financer la restauration de leurs salariés
+- **Bénéficiaires 2011** : 3 300 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1967 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-19°
 <!-- /champs -->
 
 ###### 120112 Exonération de la contribution patronale et de la participation financière du comité d’entreprise et des organismes à caractère social au financement des chèques vacances
 
-<!-- tableau id=p082-t554 pages=82 unite="millions d'euros" -->
+<!-- tableau id=p082-t554 pages=82 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p082-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les entreprises à financer les vacances de leurs salariés
-- **Bénéficiaires 2011 :** 3 444 300 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1982 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-19° bis et DA : DB5F1152
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les entreprises à financer les vacances de leurs salariés
+- **Bénéficiaires 2011** : 3 444 300 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1982 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-19° bis et DA : DB5F1152
 <!-- /champs -->
 
 <!-- p. 83 -->
@@ -2241,83 +2376,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120113 Exonération partielle de la prise en charge par l’employeur des frais de transport entre le domicile et le lieu de travail
 
-<!-- tableau id=p083-t164 pages=83 unite="millions d'euros" -->
+<!-- tableau id=p083-t164 pages=83 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p083-c01 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
-- **Objectif :** Inciter les salariés à utiliser les transports en commun pour le trajet domicile-travail
-- **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1948 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-19° ter
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
+- **Objectif** : Inciter les salariés à utiliser les transports en commun pour le trajet domicile-travail
+- **Missions et programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1948 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-19° ter
 <!-- /champs -->
 
 ###### 120114 Exonération des majorations de retraite ou de pension des personnes ayant eu ou élevé au moins trois enfants
 
-<!-- tableau id=p083-t319 pages=83 unite="millions d'euros" -->
+<!-- tableau id=p083-t319 pages=83 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 830 | 860 | 890 |
 <!-- /tableau -->
 
 <!-- champs id=p083-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider les personnes ayant élevé au moins trois enfants
-- **Bénéficiaires 2011 :** 3 000 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1941 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-2° ter
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider les personnes ayant élevé au moins trois enfants
+- **Bénéficiaires 2011** : 3 000 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1941 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-2° ter
 <!-- /champs -->
 
 ###### 120116 Exonération des gratifications allouées à l’occasion de la remise de la médaille d’honneur du travail
 
-<!-- tableau id=p083-t447 pages=83 unite="millions d'euros" -->
+<!-- tableau id=p083-t447 pages=83 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p083-c03 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
-- **Objectif :** Aider les allocataires de la médaille d’honneur du travail
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1948 / 1948
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-6°
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
+- **Objectif** : Aider les allocataires de la médaille d’honneur du travail
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1948 / 1948
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-6°
 <!-- /champs -->
 
 ###### 120117 Exonération totale puis à hauteur de 50 % des indemnités et prestations servies aux victimes d’accidents du travail et de maladies professionnelles
 
-<!-- tableau id=p083-t567 pages=83 unite="millions d'euros" -->
+<!-- tableau id=p083-t567 pages=83 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 350 | 350 | 350 |
 <!-- /tableau -->
 
 <!-- champs id=p083-c04 -->
-- **Mission et programme :** Santé / Protection maladie (P183)
-- **Objectif :** Aider les personnes allocataires d’indemnités pour accidents du travail ou maladies professionnelles
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1927 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-8°
+- **Mission et programme** : Santé / Protection maladie (P183)
+- **Objectif** : Aider les personnes allocataires d’indemnités pour accidents du travail ou maladies professionnelles
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1927 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-8°
 <!-- /champs -->
 
 <!-- p. 84 -->
@@ -2326,84 +2469,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120121 Exonération des primes et indemnités versées par l’Etat aux agents publics et aux salariés dans le cadre de la délocalisation
 
-<!-- tableau id=p084-t164 pages=84 unite="millions d'euros" -->
+<!-- tableau id=p084-t164 pages=84 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p084-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Augmenter la mobilité des salariés
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1995 / 1995
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-24°
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Augmenter la mobilité des salariés
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1995 / 1995
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-24°
 <!-- /champs -->
 
 ###### 120123 Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires
 
-<!-- tableau id=p084-t292 pages=84 unite="millions d'euros" -->
+<!-- tableau id=p084-t292 pages=84 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 45 | 45 | 45 |
 <!-- /tableau -->
 
 <!-- champs id=p084-c02 -->
-- **Mission et programme :** Sécurité civile / Coordination des moyens de secours (P128)
-- **Objectif :** Aider les sapeurs-pompiers volontaires
-- **Bénéficiaires 2011 :** 197 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1996 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-29°
+- **Mission et programme** : Sécurité civile / Coordination des moyens de secours (P128)
+- **Objectif** : Aider les sapeurs-pompiers volontaires
+- **Bénéficiaires 2011** : 197 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1996 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-29°
 <!-- /champs -->
 
 ###### 120124 Exonération totale ou partielle des sommes versées aux salariés détachés à l’étranger
 
-<!-- tableau id=p084-t415 pages=84 unite="millions d'euros" -->
+<!-- tableau id=p084-t415 pages=84 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 99 | 99 | 99 |
 <!-- /tableau -->
 
 <!-- champs id=p084-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les expatriés (salariés)
-- **Bénéficiaires 2011 :** 133 800 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1976 / 1976
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81 A
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les expatriés (salariés)
+- **Bénéficiaires 2011** : 133 800 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1976 / 1976
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81 A
 <!-- /champs -->
 
 ###### 120126 Exonération de la retraite du combattant, des pensions militaires d’invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l’allocation de reconnaissance servie aux anciens membres des formations supplétives de l’armée française en Algérie (harkis) et à leurs veuves
 
-<!-- tableau id=p084-t527 pages=84 unite="millions d'euros" -->
+<!-- tableau id=p084-t527 pages=84 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
 <!-- champs id=p084-c04 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
-- **Objectif :** Aider les anciens combattants
-- **Missions et programmes à titre subsidiaire :** Anciens combattants, mémoire et liens avec la nation / Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale (P158)
-- **Bénéficiaires 2011 :** 2 088 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1934 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-4° (a et b), 81-12°
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
+- **Objectif** : Aider les anciens combattants
+- **Missions et programmes à titre subsidiaire** : Anciens combattants, mémoire et liens avec la nation / Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale (P158)
+- **Bénéficiaires 2011** : 2 088 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1934 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-4° (a et b), 81-12°
 <!-- /champs -->
 
 <!-- p. 85 -->
@@ -2412,82 +2563,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120127 Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat
 
-<!-- tableau id=p085-t164 pages=85 unite="millions d'euros" -->
+<!-- tableau id=p085-t164 pages=85 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 22 | 22 | 22 |
 <!-- /tableau -->
 
 <!-- champs id=p085-c01 -->
-- **Mission et programme :** Défense / Préparation et emploi des forces (P178)
-- **Objectif :** Augmenter le nombre de réservistes, de personnes accomplissant un service civique ou une autre forme de volontariat
-- **Missions et programmes à titre subsidiaire :** Sécurité / Gendarmerie nationale (P152)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2000 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-17°, DM
+- **Mission et programme** : Défense / Préparation et emploi des forces (P178)
+- **Objectif** : Augmenter le nombre de réservistes, de personnes accomplissant un service civique ou une autre forme de volontariat
+- **Missions et programmes à titre subsidiaire** : Sécurité / Gendarmerie nationale (P152)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2000 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-17°, DM
 <!-- /champs -->
 
 ###### 120128 Exonération de la rente viagère lorsqu’un PEA ou un PEP se dénoue après 8 ans
 
-<!-- tableau id=p085-t311 pages=85 unite="millions d'euros" -->
+<!-- tableau id=p085-t311 pages=85 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p085-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers le capital des entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1992 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-5° ter, 157-22°
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers le capital des entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1992 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-5° ter, 157-22°
 <!-- /champs -->
 
 ###### 120129 Exonération de l’aide financière versée par l’Etat aux créateurs ou repreneurs d’entreprises (prime EDEN)
 
-<!-- tableau id=p085-t401 pages=85 unite="millions d'euros" -->
+<!-- tableau id=p085-t401 pages=85 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p085-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Favoriser les créations et reprises d’entreprises
-- **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
-- **Bénéficiaires 2011 :** 1 500 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-35°
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Favoriser les créations et reprises d’entreprises
+- **Missions et programmes à titre subsidiaire** : Économie / Développement des entreprises et du tourisme (P134)
+- **Bénéficiaires 2011** : 1 500 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-35°
 <!-- /champs -->
 
 ###### 120131 Exonération temporaire des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l’exercice d’une activité professionnelle en France (primes d’impatriation), de la fraction de leur rémunération correspondant à l’activité exercée à l’étranger et de la rémunération des salariés et dirigeants de la Chambre de commerce internationale
 
-<!-- tableau id=p085-t548 pages=85 unite="millions d'euros" -->
+<!-- tableau id=p085-t548 pages=85 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 110 | 110 | 110 |
 <!-- /tableau -->
 
 <!-- champs id=p085-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Renforcer l’attractivité du territoire
-- **Bénéficiaires 2011 :** 9 070 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2003 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81 B, 81 D, 155 B-I
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Renforcer l’attractivité du territoire
+- **Bénéficiaires 2011** : 9 070 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2003 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81 B, 81 D, 155 B-I
 <!-- /champs -->
 
 <!-- p. 86 -->
@@ -2496,84 +2655,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120132 Exonération d’impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires
 
-<!-- tableau id=p086-t164 pages=86 unite="millions d'euros" -->
+<!-- tableau id=p086-t164 pages=86 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 210 | 210 | 210 |
 <!-- /tableau -->
 
 <!-- champs id=p086-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante (P231)
-- **Objectif :** Aider les étudiants qui travaillent. Développer les boulots d’été des lycéens et étudiants
-- **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré (P141)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2004 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-36°
+- **Mission et programme** : Recherche et enseignement supérieur / Vie étudiante (P231)
+- **Objectif** : Aider les étudiants qui travaillent. Développer les boulots d’été des lycéens et étudiants
+- **Missions et programmes à titre subsidiaire** : Enseignement scolaire / Enseignement scolaire public du second degré (P141)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2004 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-36°
 <!-- /champs -->
 
 ###### 120133 Exonération des indemnités versées aux victimes de l’amiante
 
-<!-- tableau id=p086-t311 pages=86 unite="millions d'euros" -->
+<!-- tableau id=p086-t311 pages=86 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 7 | 6 | 8 |
 <!-- /tableau -->
 
 <!-- champs id=p086-c02 -->
-- **Mission et programme :** Santé / Protection maladie (P183)
-- **Objectif :** Aider les personnes victimes de l’amiante
-- **Bénéficiaires 2011 :** 13 750 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2004 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-33° bis
+- **Mission et programme** : Santé / Protection maladie (P183)
+- **Objectif** : Aider les personnes victimes de l’amiante
+- **Bénéficiaires 2011** : 13 750 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2004 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-33° bis
 <!-- /champs -->
 
 ###### 120134 Exonération de l’aide financière versée par l’employeur ou par le comité d’entreprise en faveur des salariés afin de financer des services à la personne
 
-<!-- tableau id=p086-t423 pages=86 unite="millions d'euros" -->
+<!-- tableau id=p086-t423 pages=86 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
 <!-- champs id=p086-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Développer les emplois de service à la personne
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-37°
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Développer les emplois de service à la personne
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-37°
 <!-- /champs -->
 
 ###### 120135 Exonération des indemnités de départ volontaire versées aux salariés dans le cadre d’un accord de gestion prévisionnelle des emplois et des compétences (GPEC)
 
-<!-- tableau id=p086-t562 pages=86 unite="millions d'euros" -->
+<!-- tableau id=p086-t562 pages=86 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p086-c04 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Favoriser la mobilité des salariés
-- **Bénéficiaires 2011 :** 800 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2010
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 80 duodecies-1-5°
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Favoriser la mobilité des salariés
+- **Bénéficiaires 2011** : 800 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2010
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 80 duodecies-1-5°
 <!-- /champs -->
 
 <!-- p. 87 -->
@@ -2582,102 +2749,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120136 Exonération d’impôt sur le revenu des heures (et jours) supplémentaires et des heures complémentaires de travail
 
-<!-- tableau id=p087-t164 pages=87 unite="millions d'euros" -->
+<!-- tableau id=p087-t164 pages=87 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 520 | 1 540 | 1 070 |
 <!-- /tableau -->
 
 <!-- champs id=p087-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Augmenter les heures supplémentaires
-- **Bénéficiaires 2011 :** 8 977 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2007 / 2012
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 81 quater
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Augmenter les heures supplémentaires
+- **Bénéficiaires 2011** : 8 977 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2007 / 2012
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 81 quater
 <!-- /champs -->
 
 ###### 120137 Exonération d’impôt sur le revenu de l’avantage correspondant à la remise gratuite par l’employeur aux salariés de matériels informatiques (et logiciels liés) entièrement amortis, dans la limite d’un prix de revient global annuel de 2 000 €
 
-<!-- tableau id=p087-t292 pages=87 unite="millions d'euros" -->
+<!-- tableau id=p087-t292 pages=87 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p087-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la réutilisation de matériels informatiques
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-31° bis
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la réutilisation de matériels informatiques
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-31° bis
 <!-- /champs -->
 
 ###### 120138 Exonération sous plafond des indemnités reçues par les salariés en cas de rupture conventionnelle du contrat de travail
 
-<!-- tableau id=p087-t420 pages=87 unite="millions d'euros" -->
+<!-- tableau id=p087-t420 pages=87 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 230 | 250 |
 <!-- /tableau -->
 
 <!-- champs id=p087-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Favoriser la rupture conventionnelle du contrat de travail
-- **Bénéficiaires 2011 :** 254 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 80 duodecies-1-6°
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Favoriser la rupture conventionnelle du contrat de travail
+- **Bénéficiaires 2011** : 254 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 80 duodecies-1-6°
 <!-- /champs -->
 
 ###### 120139 Exonération des sommes correspondant à des jours de congés non-pris ou prélevées sur un compte épargne-temps (CET) pour alimenter un PERCO, dans la limite de cinq ou dix jours par an
 
-<!-- tableau id=p087-t548 pages=87 unite="millions d'euros" -->
+<!-- tableau id=p087-t548 pages=87 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p087-c04 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers la préparation de la retraite
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-18°-b
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers la préparation de la retraite
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-18°-b
 <!-- /champs -->
 
 ###### 120140 Exonération du pécule modulable d’incitation à une seconde carrière qui fait suite à un service au sein du ministère de la défense
 
-<!-- tableau id=p087-t668 pages=87 unite="millions d'euros" -->
+<!-- tableau id=p087-t668 pages=87 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 12 | 12 |
 <!-- /tableau -->
 
 <!-- champs id=p087-c05 -->
-- **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
-- **Objectif :** Inciter les militaires à une seconde carrière professionnelle
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 81-30°
+- **Mission et programme** : Défense / Soutien de la politique de la défense (P212)
+- **Objectif** : Inciter les militaires à une seconde carrière professionnelle
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 81-30°
 <!-- /champs -->
 
 <!-- p. 88 -->
@@ -2686,84 +2863,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120141 Exonération de l’indemnité de départ volontaire versée dans le cadre d’une restructuration ou d’une réorganisation du ministère de la défense
 
-<!-- tableau id=p088-t164 pages=88 unite="millions d'euros" -->
+<!-- tableau id=p088-t164 pages=88 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p088-c01 -->
-- **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
-- **Objectif :** Accompagner la politique de redéploiement des armées
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 81-30° bis
+- **Mission et programme** : Défense / Soutien de la politique de la défense (P212)
+- **Objectif** : Accompagner la politique de redéploiement des armées
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 81-30° bis
 <!-- /champs -->
 
 ###### 120142 Exonération de la prise en charge directe à titre de pensions alimentaires des dépenses d’hospitalisation ou d’hébergement en établissement : - des ascendants privés de ressources suffisantes par leurs enfants ou petits-enfants ; - des enfants majeurs infirmes dénués de ressources par leurs parents
 
-<!-- tableau id=p088-t284 pages=88 unite="millions d'euros" -->
+<!-- tableau id=p088-t284 pages=88 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p088-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes dépendantes
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1969 / 1969
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** DA : DB5F1243
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes dépendantes
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1969 / 1969
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : DA : DB5F1243
 <!-- /champs -->
 
 ###### 120143 Exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit
 
-<!-- tableau id=p088-t420 pages=88 unite="millions d'euros" -->
+<!-- tableau id=p088-t420 pages=88 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | ε |
 <!-- /tableau -->
 
 <!-- champs id=p088-c03 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
-- **Objectif :** Aider les personnes victimes des essais nucléaires
-- **Bénéficiaires 2011 :** 0 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2010 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-33° ter
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
+- **Objectif** : Aider les personnes victimes des essais nucléaires
+- **Bénéficiaires 2011** : 0 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2010 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-33° ter
 <!-- /champs -->
 
 ##### Exonérations des prestations familiales et sociales
 
 ###### 120201 Exonération de l’allocation logement et de l’aide personnalisée au logement
 
-<!-- tableau id=p088-t556 pages=88 unite="millions d'euros" -->
+<!-- tableau id=p088-t556 pages=88 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 47 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p088-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
-- **Objectif :** Aider les allocataires d’aides au logement
-- **Bénéficiaires 2011 :** 5 069 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1971 / 1988
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-2° bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
+- **Objectif** : Aider les allocataires d’aides au logement
+- **Bénéficiaires 2011** : 5 069 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1971 / 1988
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-2° bis
 <!-- /champs -->
 
 <!-- p. 89 -->
@@ -2772,85 +2957,93 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120202 Exonération des prestations familiales, de l’allocation aux adultes handicapés ou des pensions d’orphelin, de l’aide à la famille pour l’emploi d’une assistante maternelle agréée, de l’allocation de garde d’enfant à domicile, et, depuis le 1er janvier 2004, de la prestation d’accueil du jeune enfant
 
-<!-- tableau id=p089-t164 pages=89 unite="millions d'euros" -->
+<!-- tableau id=p089-t164 pages=89 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 900 | 1 900 | 1 900 |
 <!-- /tableau -->
 
 <!-- champs id=p089-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider la garde des jeunes enfants
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1926 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-2°, 81-14° et 81-14° bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider la garde des jeunes enfants
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1926 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-2°, 81-14° et 81-14° bis
 <!-- /champs -->
 
 ###### 120203 Exonération des allocations, indemnités et prestations d’assistance et d’assurance
 
-<!-- tableau id=p089-t330 pages=89 unite="millions d'euros" -->
+<!-- tableau id=p089-t330 pages=89 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p089-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Objectif :** Aider les allocataires de prestations d’assistance et d’assurance
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1939 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-9°
+- **Mission et programme** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Objectif** : Aider les allocataires de prestations d’assistance et d’assurance
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1939 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-9°
 <!-- /champs -->
 
 ###### 120204 Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
-<!-- tableau id=p089-t450 pages=89 unite="millions d'euros" -->
+<!-- tableau id=p089-t450 pages=89 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 320 | 320 | 320 |
 <!-- /tableau -->
 
 <!-- champs id=p089-c03 -->
-- **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
-- **Objectif :** Aider les personnes en longue-maladie indemnisées par la sécurité sociale
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1978 / 1996
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 80 quinquies
+- **Mission et programme** : Santé / Prévention, sécurité sanitaire et offre de soins (P204)
+- **Objectif** : Aider les personnes en longue-maladie indemnisées par la sécurité sociale
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1978 / 1996
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 80 quinquies
 <!-- /champs -->
 
 ###### 120205 Exonération de l’allocation personnalisée d’autonomie (APA)
 
-<!-- tableau id=p089-t582 pages=89 unite="millions d'euros" -->
+<!-- tableau id=p089-t582 pages=89 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 110 | 110 | 110 |
 <!-- /tableau -->
 
 <!-- champs id=p089-c04 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes dépendantes
-- **Bénéficiaires 2011 :** 1 175 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2001 / 2003
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-2° in fine
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes dépendantes
+- **Bénéficiaires 2011** : 1 175 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2001 / 2003
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-2° in fine
 <!-- /champs -->
 
 <!-- p. 90 -->
@@ -2859,102 +3052,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120206 Exonération de la prestation de compensation servie aux personnes handicapées en application de l’article L. 245-1 du code de l’action sociale et des familles
 
-<!-- tableau id=p090-t164 pages=90 unite="millions d'euros" -->
+<!-- tableau id=p090-t164 pages=90 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 35 | 43 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p090-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes handicapées
-- **Bénéficiaires 2011 :** 112 700 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-9° ter
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes handicapées
+- **Bénéficiaires 2011** : 112 700 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-9° ter
 <!-- /champs -->
 
 ###### 120207 Exonération de la prime forfaitaire pour reprise d’activité prévue à l’article L.5425-3 du code du travail
 
-<!-- tableau id=p090-t284 pages=90 unite="millions d'euros" -->
+<!-- tableau id=p090-t284 pages=90 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p090-c02 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
-- **Objectif :** Inciter à la reprise d’un emploi
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-9° quater
+- **Mission et programme** : Travail et emploi / Accès et retour à l’emploi (P102)
+- **Objectif** : Inciter à la reprise d’un emploi
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-9° quater
 <!-- /champs -->
 
 ###### 120208 Exonération d’impôt sur le revenu de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine
 
-<!-- tableau id=p090-t396 pages=90 unite="millions d'euros" -->
+<!-- tableau id=p090-t396 pages=90 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p090-c03 -->
-- **Mission et programme :** Immigration, asile et intégration / Intégration et accès à la nationalité française (P104)
-- **Objectif :** Aider les anciens migrants à se réinsérer dans leur pays d’origine
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 81-9° septies
+- **Mission et programme** : Immigration, asile et intégration / Intégration et accès à la nationalité française (P104)
+- **Objectif** : Aider les anciens migrants à se réinsérer dans leur pays d’origine
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 81-9° septies
 <!-- /champs -->
 
 ###### 120209 Exonération du revenu supplémentaire temporaire d’activité pour les salariés de l’outre-mer
 
-<!-- tableau id=p090-t524 pages=90 unite="millions d'euros" -->
+<!-- tableau id=p090-t524 pages=90 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 7 | 5 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p090-c04 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales (P304)
-- **Objectif :** Aider les personnes actives au revenus modestes dans les départements et collectivité d’Outre mer
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 81-38°
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Lutte contre la pauvreté : revenu de solidarité active et expérimentations sociales (P304)
+- **Objectif** : Aider les personnes actives au revenus modestes dans les départements et collectivité d’Outre mer
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 81-38°
 <!-- /champs -->
 
 ###### 120211 Exonération de la prime exceptionnelle de 500 euros versée aux travailleurs privés d’emploi
 
-<!-- tableau id=p090-t652 pages=90 unite="millions d'euros" -->
+<!-- tableau id=p090-t652 pages=90 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p090-c05 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Aider certains demandeurs d’emploi
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** Loi n°2009-1673 de finances pour 2010, article 24-2°
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Aider certains demandeurs d’emploi
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : Loi n°2009-1673 de finances pour 2010, article 24-2°
 <!-- /champs -->
 
 <!-- p. 91 -->
@@ -2965,84 +3168,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120301 Déduction des intérêts d’emprunt contractés par les salariés et les gérants de sociétés pour souscrire au capital d’une société nouvelle qui les emploie
 
-<!-- tableau id=p091-t180 pages=91 unite="millions d'euros" -->
+<!-- tableau id=p091-t180 pages=91 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p091-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les créations d’entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1977 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 62, 83-2° quater, 83-2° quinquies
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les créations d’entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1977 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 62, 83-2° quater, 83-2° quinquies
 <!-- /champs -->
 
 ###### 120306 Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d’emploi depuis plus d’un an
 
-<!-- tableau id=p091-t300 pages=91 unite="millions d'euros" -->
+<!-- tableau id=p091-t300 pages=91 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p091-c02 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
-- **Objectif :** Inciter à la reprise d’un emploi
-- **Bénéficiaires 2011 :** 524 500 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1978 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 83-3° 3ème alinéa
+- **Mission et programme** : Travail et emploi / Accès et retour à l’emploi (P102)
+- **Objectif** : Inciter à la reprise d’un emploi
+- **Bénéficiaires 2011** : 524 500 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1978 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 83-3° 3ème alinéa
 <!-- /champs -->
 
 ###### 120307 Déduction des intérêts d’emprunt contractés par les salariés dans le cadre du rachat de leur entreprise
 
-<!-- tableau id=p091-t420 pages=91 unite="millions d'euros" -->
+<!-- tableau id=p091-t420 pages=91 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p091-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les reprises d’entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1984 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 83 bis
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les reprises d’entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1984 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 83 bis
 <!-- /champs -->
 
 ##### Abattements
 
 ###### 120401 Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites
 
-<!-- tableau id=p091-t547 pages=91 unite="millions d'euros" -->
+<!-- tableau id=p091-t547 pages=91 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 930 | 3 100 | 3 280 |
 <!-- /tableau -->
 
 <!-- champs id=p091-c04 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes retraitées
-- **Bénéficiaires 2011 :** 13 621 700 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1977 / 1998
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 158-5-a
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes retraitées
+- **Bénéficiaires 2011** : 13 621 700 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1977 / 1998
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 158-5-a
 <!-- /champs -->
 
 <!-- p. 92 -->
@@ -3053,82 +3264,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120501 Régime spécial d’imposition des assistants maternels et des assistants familiaux régis par les articles L. 421-1 et suivants et L. 423-1 et suivants du code de l’action sociale et des familles
 
-<!-- tableau id=p092-t180 pages=92 unite="millions d'euros" -->
+<!-- tableau id=p092-t180 pages=92 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 140 | 140 | 140 |
 <!-- /tableau -->
 
 <!-- champs id=p092-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider les assistants maternels
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1979 / 1981
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 80 sexies
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider les assistants maternels
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1979 / 1981
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 80 sexies
 <!-- /champs -->
 
 ###### 120503 Imposition, sous certaines conditions, aux taux forfaitaires de 40% (41 % à compter du 1er janvier 2011), 30 % ou 18 % des gains de levée d’options de souscription ou d’achat d’actions
 
-<!-- tableau id=p092-t308 pages=92 unite="millions d'euros" -->
+<!-- tableau id=p092-t308 pages=92 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 39 | 39 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p092-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Développer la distribution de stock-options
-- **Bénéficiaires 2011 :** 7 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1989 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 80 bis, 150-0 A-II-1, 150-0 D-8, 163 bis C, 200 A-6
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Développer la distribution de stock-options
+- **Bénéficiaires 2011** : 7 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1989 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 80 bis, 150-0 A-II-1, 150-0 D-8, 163 bis C, 200 A-6
 <!-- /champs -->
 
 ###### 120504 Application du régime fiscal des plus-values mobilières pour les profits correspondant aux cessions des titres attachés aux bons de souscriptions des parts de créateurs d’entreprises
 
-<!-- tableau id=p092-t428 pages=92 unite="millions d'euros" -->
+<!-- tableau id=p092-t428 pages=92 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 7 | 7 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p092-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la cession d’entreprises par leurs créateurs
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1997 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 163 bis G
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la cession d’entreprises par leurs créateurs
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1997 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 163 bis G
 <!-- /champs -->
 
 ###### 120506 Imposition au taux forfaitaire de 30 % de l’avantage (« gain d’acquisition ») résultant de l’attribution d’actions gratuites : Dispositif BALLADUR
 
-<!-- tableau id=p092-t548 pages=92 unite="millions d'euros" -->
+<!-- tableau id=p092-t548 pages=92 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 9 | 9 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p092-c04 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Développer la distribution d’actions gratuites
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2004 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 80 quaterdecies, 200 A-6 bis
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Développer la distribution d’actions gratuites
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2004 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 80 quaterdecies, 200 A-6 bis
 <!-- /champs -->
 
 <!-- p. 93 -->
@@ -3137,43 +3356,47 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 120507 Etalement sur quatre ans de l’imposition du montant des droits transférés d’un compte épargne-temps vers un plan d’épargne pour la retraite collectif (PERCO) ou d’un plan d’épargne entreprise investi en titres de l’entreprise ou assimilés et de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite
 
-<!-- tableau id=p093-t164 pages=93 unite="millions d'euros" -->
+<!-- tableau id=p093-t164 pages=93 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p093-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Augmenter l’épargne des salariés dans le capital de leur entreprise ou pour la retraite
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1988 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 163 A
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Augmenter l’épargne des salariés dans le capital de leur entreprise ou pour la retraite
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1988 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 163 A
 <!-- /champs -->
 
 ###### 120508 Prélèvement libératoire, sur option, au taux de 7,5% sur les prestations de retraite servies sous forme de capital à compter de 2011. Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire avant 2011
 
-<!-- tableau id=p093-t316 pages=93 unite="millions d'euros" -->
+<!-- tableau id=p093-t316 pages=93 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p093-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider les personnes retraitées à acquérir leur logement
-- **Missions et programmes à titre subsidiaire :** Engagements financiers de l’État / Épargne (P145)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 158-5-b quinquies et 163 bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider les personnes retraitées à acquérir leur logement
+- **Missions et programmes à titre subsidiaire** : Engagements financiers de l’État / Épargne (P145)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 158-5-b quinquies et 163 bis
 <!-- /champs -->
 
 <!-- p. 94 -->
@@ -3186,63 +3409,69 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 130201 Déduction des dépenses de grosses réparations et d’amélioration
 
-<!-- tableau id=p094-t302 pages=94 unite="millions d'euros" -->
+<!-- tableau id=p094-t302 pages=94 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 950 | 950 | 950 |
 <!-- /tableau -->
 
 <!-- champs id=p094-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Conserver et améliorer le patrimoine immobilier. Faciliter l’accès de personnes handicapées. Protéger les locaux des effets de l’amiante
-- **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Prévention des risques (P181)
-- **Bénéficiaires 2011 :** 1 240 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1989 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 31-I-1°-b, b bis et 31-I-2°-a pour les dépenses visées aux b et b bis du I-1°
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Conserver et améliorer le patrimoine immobilier. Faciliter l’accès de personnes handicapées. Protéger les locaux des effets de l’amiante
+- **Missions et programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Prévention des risques (P181)
+- **Bénéficiaires 2011** : 1 240 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1989 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 31-I-1°-b, b bis et 31-I-2°-a pour les dépenses visées aux b et b bis du I-1°
 <!-- /champs -->
 
 ###### 130203 Déduction spécifique sur les revenus des logements loués sous conditions de loyer et de ressources du locataire : Dispositif BESSON ancien
 
-<!-- tableau id=p094-t449 pages=94 unite="millions d'euros" -->
+<!-- tableau id=p094-t449 pages=94 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p094-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
-- **Bénéficiaires 2011 :** 77 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1998 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 31-I-1°-j
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements loués sous conditions de ressources
+- **Bénéficiaires 2011** : 77 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1998 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 31-I-1°-j
 <!-- /champs -->
 
 ###### 130204 Déduction dégressive sur les revenus des logements neufs loués à usage d’habitation principale : Dispositif PERISSOL
 
-<!-- tableau id=p094-t577 pages=94 unite="millions d'euros" -->
+<!-- tableau id=p094-t577 pages=94 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p094-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
-- **Bénéficiaires 2011 :** 130 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1999 / 2011
-- **Fin du fait générateur :** 1999
-- **Fin d'incidence budgétaire :** 2024
-- **Réf. CGI :** 31-I-1°-f
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements loués sous conditions de ressources
+- **Bénéficiaires 2011** : 130 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1999 / 2011
+- **Fin du fait générateur** : 1999
+- **Fin d'incidence budgétaire** : 2024
+- **Réf. CGI** : 31-I-1°-f
 <!-- /champs -->
 
 <!-- p. 95 -->
@@ -3251,82 +3480,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 130207 Déduction des dépenses spécifiques exposées dans les secteurs sauvegardés et les zones de protection du patrimoine architectural, urbain et paysager, et imputation sur le revenu global sans limitation de montant du déficit foncier résultant de l’ensemble des charges, à l’exclusion des intérêts d’emprunt : Ancien dispositif MALRAUX
 
-<!-- tableau id=p095-t164 pages=95 unite="millions d'euros" -->
+<!-- tableau id=p095-t164 pages=95 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 23 | 23 | 23 |
 <!-- /tableau -->
 
 <!-- champs id=p095-c01 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
-- **Bénéficiaires 2011 :** 4 600 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1977 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 31-I-1°-b ter, 156-I-3° 3ème alinéa et suiv.
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider les propriétaires à protéger le patrimoine culturel privé
+- **Bénéficiaires 2011** : 4 600 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1977 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 31-I-1°-b ter, 156-I-3° 3ème alinéa et suiv.
 <!-- /champs -->
 
 ###### 130208 Déduction dégressive sur les revenus des logements loués à usage d’habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré
 
-<!-- tableau id=p095-t300 pages=95 unite="millions d'euros" -->
+<!-- tableau id=p095-t300 pages=95 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 455 | 455 | 455 |
 <!-- /tableau -->
 
 <!-- champs id=p095-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements locatifs
-- **Bénéficiaires 2011 :** 340 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2009
-- **Fin du fait générateur :** 2009
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 31-I-1°-h et 31 bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements locatifs
+- **Bénéficiaires 2011** : 340 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2009
+- **Fin du fait générateur** : 2009
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 31-I-1°-h et 31 bis
 <!-- /champs -->
 
 ###### 130209 Déduction dégressive sur les revenus des logements neufs loués à usage d’habitation principale (sous conditions de loyer et de ressources du locataire à compter du 1er janvier 1999) pour les investissements réalisés jusqu’au 3 avril 2003 : Dispositif BESSON neuf
 
-<!-- tableau id=p095-t436 pages=95 unite="millions d'euros" -->
+<!-- tableau id=p095-t436 pages=95 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 37 | 37 | 37 |
 <!-- /tableau -->
 
 <!-- champs id=p095-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
-- **Bénéficiaires 2011 :** 48 500 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1998 / 2002
-- **Fin du fait générateur :** 2003
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 31-I-1°-g
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements loués sous conditions de ressources
+- **Bénéficiaires 2011** : 48 500 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1998 / 2002
+- **Fin du fait générateur** : 2003
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 31-I-1°-g
 <!-- /champs -->
 
 ###### 130211 Déduction sur les revenus des logements loués à usage d’habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR jusqu’en 2009 et SCELLIER ZRR à compter de 2009
 
-<!-- tableau id=p095-t572 pages=95 unite="millions d'euros" -->
+<!-- tableau id=p095-t572 pages=95 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 14 | 14 | 14 |
 <!-- /tableau -->
 
 <!-- champs id=p095-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements loués dans certaines zones
-- **Bénéficiaires 2011 :** 7 800 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2008
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 31-I-1°-k
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements loués dans certaines zones
+- **Bénéficiaires 2011** : 7 800 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2008
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 31-I-1°-k
 <!-- /champs -->
 
 <!-- p. 96 -->
@@ -3335,102 +3572,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 130212 Déduction supplémentaire égale à 10 % des revenus tirés de la location de l’ancienne habitation principale en cas de mobilité professionnelle
 
-<!-- tableau id=p096-t164 pages=96 unite="millions d'euros" -->
+<!-- tableau id=p096-t164 pages=96 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p096-c01 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
-- **Objectif :** Favoriser la mobilité des salariés
-- **Bénéficiaires 2011 :** 13 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** 2007
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 31-I-1°-i
+- **Mission et programme** : Travail et emploi / Accès et retour à l’emploi (P102)
+- **Objectif** : Favoriser la mobilité des salariés
+- **Bénéficiaires 2011** : 13 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : 2007
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 31-I-1°-i
 <!-- /champs -->
 
 ###### 130213 Déduction des dépenses d’amélioration afférentes aux propriétés non bâties
 
-<!-- tableau id=p096-t284 pages=96 unite="millions d'euros" -->
+<!-- tableau id=p096-t284 pages=96 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p096-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
-- **Objectif :** Favoriser l’entretien des espaces naturels
-- **Bénéficiaires 2011 :** 1 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 31-I-2°-c quater
+- **Mission et programme** : Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
+- **Objectif** : Favoriser l’entretien des espaces naturels
+- **Bénéficiaires 2011** : 1 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 31-I-2°-c quater
 <!-- /champs -->
 
 ###### 130214 Déduction spécifique sur les revenus des logements neufs à usage d’habitation principale (sous conditions de loyer et de ressources du locataire) : Dispositif BORLOO populaire
 
-<!-- tableau id=p096-t404 pages=96 unite="millions d'euros" -->
+<!-- tableau id=p096-t404 pages=96 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p096-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
-- **Bénéficiaires 2011 :** 45 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2009
-- **Fin du fait générateur :** 2009
-- **Fin d'incidence budgétaire :** 2024
-- **Réf. CGI :** 31-I-1°-l
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements loués sous conditions de ressources
+- **Bénéficiaires 2011** : 45 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2009
+- **Fin du fait générateur** : 2009
+- **Fin d'incidence budgétaire** : 2024
+- **Réf. CGI** : 31-I-1°-l
 <!-- /champs -->
 
 ###### 130215 Déduction spécifique sur les revenus des logements donnés en location dans le cadre d’une convention ANAH : Dispositif BORLOO ancien
 
-<!-- tableau id=p096-t532 pages=96 unite="millions d'euros" -->
+<!-- tableau id=p096-t532 pages=96 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 25 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p096-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements loués sous conditions de ressources
-- **Bénéficiaires 2011 :** 42 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 31-I-1°-m
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements loués sous conditions de ressources
+- **Bénéficiaires 2011** : 42 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 31-I-1°-m
 <!-- /champs -->
 
 ###### 130217 Déduction des intérêts d’emprunt supportés par les nus-propriétaires de logements dont l’usufruit est détenu temporairement par un bailleur social (opérations "d’usufruit locatif social")
 
-<!-- tableau id=p096-t660 pages=96 unite="millions d'euros" -->
+<!-- tableau id=p096-t660 pages=96 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p096-c05 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Augmenter l’offre de logements locatifs
-- **Bénéficiaires 2011 :** 3 300 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 31-I-1°-d
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Augmenter l’offre de logements locatifs
+- **Bénéficiaires 2011** : 3 300 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 31-I-1°-d
 <!-- /champs -->
 
 <!-- p. 97 -->
@@ -3441,22 +3688,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 130302 Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires de monuments historiques classés, inscrits ou assimilés (immeubles bâtis)
 
-<!-- tableau id=p097-t180 pages=97 unite="millions d'euros" -->
+<!-- tableau id=p097-t180 pages=97 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p097-c01 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
-- **Bénéficiaires 2011 :** 3 400 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1976 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 156-I-3° 1er alinéa,156 bis
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider les propriétaires à protéger le patrimoine culturel privé
+- **Bénéficiaires 2011** : 3 400 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1976 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 156-I-3° 1er alinéa,156 bis
 <!-- /champs -->
 
 <!-- p. 98 -->
@@ -3469,83 +3718,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 140101 Exonération des intérêts et primes versés dans le cadre de l’épargne logement
 
-<!-- tableau id=p098-t302 pages=98 unite="millions d'euros" -->
+<!-- tableau id=p098-t302 pages=98 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 660 | 510 | 580 |
 <!-- /tableau -->
 
 <!-- champs id=p098-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers l’immobilier
-- **Bénéficiaires 2011 :** 21 450 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1978 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-9° bis
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers l’immobilier
+- **Bénéficiaires 2011** : 21 450 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1978 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-9° bis
 <!-- /champs -->
 
 ###### 140102 Exonération des intérêts des livrets A
 
-<!-- tableau id=p098-t414 pages=98 unite="millions d'euros" -->
+<!-- tableau id=p098-t414 pages=98 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 160 | 270 | 410 |
 <!-- /tableau -->
 
 <!-- champs id=p098-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers l’immobilier social
-- **Bénéficiaires 2011 :** 61 600 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1952 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-7°
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers l’immobilier social
+- **Bénéficiaires 2011** : 61 600 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1952 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-7°
 <!-- /champs -->
 
 ###### 140103 Exonération des intérêts des livrets bleus
 
-<!-- tableau id=p098-t526 pages=98 unite="millions d'euros" -->
+<!-- tableau id=p098-t526 pages=98 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 30 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p098-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers l’immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1975 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-7°
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers l’immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1975 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-7°
 <!-- /champs -->
 
 ###### 140104 Exonération des intérêts des livrets de développement durable
 
-<!-- tableau id=p098-t638 pages=98 unite="millions d'euros" -->
+<!-- tableau id=p098-t638 pages=98 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 70 | 100 | 130 |
 <!-- /tableau -->
 
 <!-- champs id=p098-c04 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers les projets de développement industriel ou durable
-- **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer (P217)
-- **Bénéficiaires 2011 :** 24 700 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1983 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-9° quater
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers les projets de développement industriel ou durable
+- **Missions et programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer (P217)
+- **Bénéficiaires 2011** : 24 700 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1983 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-9° quater
 <!-- /champs -->
 
 <!-- p. 99 -->
@@ -3554,100 +3811,110 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 140105 Exonération des intérêts des livrets d’épargne populaire
 
-<!-- tableau id=p099-t164 pages=99 unite="millions d'euros" -->
+<!-- tableau id=p099-t164 pages=99 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 60 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p099-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Favoriser l’épargne des contribuables modestes
-- **Bénéficiaires 2011 :** 11 000 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1982 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-7° ter
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Favoriser l’épargne des contribuables modestes
+- **Bénéficiaires 2011** : 11 000 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1982 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-7° ter
 <!-- /champs -->
 
 ###### 140106 Exonération des intérêts des livrets jeune
 
-<!-- tableau id=p099-t276 pages=99 unite="millions d'euros" -->
+<!-- tableau id=p099-t276 pages=99 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 15 | 20 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p099-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Aider l’épargne des jeunes
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1996 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-7° quater
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Aider l’épargne des jeunes
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1996 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-7° quater
 <!-- /champs -->
 
 ###### 140107 Exonération des lots d’obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992
 
-<!-- tableau id=p099-t388 pages=99 unite="millions d'euros" -->
+<!-- tableau id=p099-t388 pages=99 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p099-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Divers
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1959 / 1991
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-3°, 135
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Divers
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1959 / 1991
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-3°, 135
 <!-- /champs -->
 
 ###### 140109 Exonération des revenus provenant de l’épargne salariale (participation et plan d’épargne salariale)
 
-<!-- tableau id=p099-t486 pages=99 unite="millions d'euros" -->
+<!-- tableau id=p099-t486 pages=99 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 300 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p099-c04 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
-- **Bénéficiaires 2011 :** 12 200 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1986 / 2003
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 163 bis AA, 163 bis B
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne des salariés vers le capital de leur entreprise
+- **Bénéficiaires 2011** : 12 200 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1986 / 2003
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 163 bis AA, 163 bis B
 <!-- /champs -->
 
 ###### 140110 Exonération des intérêts des livrets d’épargne entreprise
 
-<!-- tableau id=p099-t598 pages=99 unite="millions d'euros" -->
+<!-- tableau id=p099-t598 pages=99 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p099-c05 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1984 / 2003
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-9° quinquies
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne des salariés vers le capital de leur entreprise
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1984 / 2003
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-9° quinquies
 <!-- /champs -->
 
 <!-- p. 100 -->
@@ -3656,100 +3923,110 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 140117 Exonération des dividendes capitalisés sur un plan d’épargne en actions
 
-<!-- tableau id=p100-t164 pages=100 unite="millions d'euros" -->
+<!-- tableau id=p100-t164 pages=100 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 115 | 120 | 120 |
 <!-- /tableau -->
 
 <!-- champs id=p100-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital des entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1992 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-5° bis, 150-0 A-II-2
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital des entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1992 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-5° bis, 150-0 A-II-2
 <!-- /champs -->
 
 ###### 140119 Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d’assurance-vie
 
-<!-- tableau id=p100-t276 pages=100 unite="millions d'euros" -->
+<!-- tableau id=p100-t276 pages=100 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 000 | 1 000 | 1 200 |
 <!-- /tableau -->
 
 <!-- champs id=p100-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers des produits de moyen-long terme
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1982 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 125-0 A
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers des produits de moyen-long terme
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1982 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 125-0 A
 <!-- /champs -->
 
 ###### 140120 Exonération des produits attachés à certains contrats d’assurance investis en actions
 
-<!-- tableau id=p100-t396 pages=100 unite="millions d'euros" -->
+<!-- tableau id=p100-t396 pages=100 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p100-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers le capital des entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1998 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 125-0 A-I quater et I quinquies
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers le capital des entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1998 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 125-0 A-I quater et I quinquies
 <!-- /champs -->
 
 ###### 140121 Exonération du prélèvement libératoire pour les produits des emprunts contractés hors de France et pour les intérêts des obligations et des titres de créances négociables souscrits par un non-résident
 
-<!-- tableau id=p100-t508 pages=100 unite="millions d'euros" -->
+<!-- tableau id=p100-t508 pages=100 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p100-c04 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Faciliter le financement des investissements des entreprises françaises
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Création / modification :** 1973 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 125 A-III, 131 quater
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Faciliter le financement des investissements des entreprises françaises
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Création / modification** : 1973 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 125 A-III, 131 quater
 <!-- /champs -->
 
 ###### 140122 Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital risque (SCR)
 
-<!-- tableau id=p100-t606 pages=100 unite="millions d'euros" -->
+<!-- tableau id=p100-t606 pages=100 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 4 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p100-c05 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1984 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 163 quinquies B, 163 quinquies C
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1984 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 163 quinquies B, 163 quinquies C
 <!-- /champs -->
 
 <!-- p. 101 -->
@@ -3758,102 +4035,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 140123 Exonération des produits des plans d’épargne populaire
 
-<!-- tableau id=p101-t164 pages=101 unite="millions d'euros" -->
+<!-- tableau id=p101-t164 pages=101 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 230 | 180 | 330 |
 <!-- /tableau -->
 
 <!-- champs id=p101-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Favoriser l’épargne des contribuables modestes
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1992 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-22°
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Favoriser l’épargne des contribuables modestes
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1992 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-22°
 <!-- /champs -->
 
 ###### 140124 Exonération des dividendes perçus par l’associé unique d’une société unipersonnelle d’investissement à risque (SUIR)
 
-<!-- tableau id=p101-t276 pages=101 unite="millions d'euros" -->
+<!-- tableau id=p101-t276 pages=101 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p101-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 163 quinquies C bis
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 163 quinquies C bis
 <!-- /champs -->
 
 ###### 140125 Exonération des intérêts des prêts familiaux
 
-<!-- tableau id=p101-t404 pages=101 unite="millions d'euros" -->
+<!-- tableau id=p101-t404 pages=101 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 8 | 7 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p101-c03 -->
-- **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
-- **Objectif :** Favoriser les prêts familiaux
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** 2007
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 157-9° sexies
+- **Mission et programme** : Économie / Stratégie économique et fiscale (P305)
+- **Objectif** : Favoriser les prêts familiaux
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : 2007
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 157-9° sexies
 <!-- /champs -->
 
 ###### 140126 Exonération temporaire à hauteur de 50 % des revenus de capitaux mobiliers perçus à l’étranger par des personnes physiques impatriées
 
-<!-- tableau id=p101-t516 pages=101 unite="millions d'euros" -->
+<!-- tableau id=p101-t516 pages=101 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p101-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la capitalisation des entreprises françaises
-- **Bénéficiaires 2011 :** 9 670 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 155 B-II-a
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la capitalisation des entreprises françaises
+- **Bénéficiaires 2011** : 9 670 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 155 B-II-a
 <!-- /champs -->
 
 ###### 140127 Exonération des intérêts des sommes inscrites sur un compte épargne d’assurance pour la forêt
 
-<!-- tableau id=p101-t636 pages=101 unite="millions d'euros" -->
+<!-- tableau id=p101-t636 pages=101 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | - | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p101-c05 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** 0 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2010 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-23°
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : 0 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2010 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-23°
 <!-- /champs -->
 
 <!-- p. 102 -->
@@ -3864,64 +4151,70 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 140201 Abattement forfaitaire sur certains revenus distribués de sociétés françaises ou étrangères
 
-<!-- tableau id=p102-t180 pages=102 unite="millions d'euros" -->
+<!-- tableau id=p102-t180 pages=102 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 360 | 370 | - |
 <!-- /tableau -->
 
 <!-- champs id=p102-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital des entreprises
-- **Bénéficiaires 2011 :** 9 875 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1965 / 2011
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 158-3-5°
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital des entreprises
+- **Bénéficiaires 2011** : 9 875 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1965 / 2011
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 158-3-5°
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 140306 Taxation réduite des distributions prélevées par les sociétés de capital risque sur les plus-values provenant du portefeuille
 
-<!-- tableau id=p102-t307 pages=102 unite="millions d'euros" -->
+<!-- tableau id=p102-t307 pages=102 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 4 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p102-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** 326 entreprises
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1995 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 163 quinquies C
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : 326 entreprises
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1995 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 163 quinquies C
 <!-- /champs -->
 
 ###### 140308 Prélèvement libératoire à taux réduit sur les produits de placement à revenus fixes abandonnés dans le cadre d’un mécanisme d’épargne solidaire
 
-<!-- tableau id=p102-t427 pages=102 unite="millions d'euros" -->
+<!-- tableau id=p102-t427 pages=102 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p102-c03 -->
-- **Mission et programme :** Aide publique au développement / Aide économique et financière au développement (P110)
-- **Objectif :** Orienter l’épargne vers les pays en développement
-- **Bénéficiaires 2011 :** 410 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 125 A
+- **Mission et programme** : Aide publique au développement / Aide économique et financière au développement (P110)
+- **Objectif** : Orienter l’épargne vers les pays en développement
+- **Bénéficiaires 2011** : 410 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 125 A
 <!-- /champs -->
 
 <!-- p. 103 -->
@@ -3934,62 +4227,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 150114 Exonération des plus-values immobilières relatives aux deux premières cessions de l’habitation en France des personnes physiques, non résidentes en France, ressortissantes d’un Etat membre de la Communauté européenne
 
-<!-- tableau id=p103-t302 pages=103 unite="millions d'euros" -->
+<!-- tableau id=p103-t302 pages=103 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 30 | 45 |
 <!-- /tableau -->
 
 <!-- champs id=p103-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Favoriser l’acquisition de logements
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 U-II-2°
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Favoriser l’acquisition de logements
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 U-II-2°
 <!-- /champs -->
 
 ###### 150117 Exonération des plus-values de cession réalisées par les titulaires de pensions de vieillesse ou de la carte d’invalidité dont les revenus n’excèdent pas certaines limites
 
-<!-- tableau id=p103-t438 pages=103 unite="millions d'euros" -->
+<!-- tableau id=p103-t438 pages=103 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 15 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p103-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes modestes âgées ou invalides
-- **Bénéficiaires 2011 :** 30 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2003
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 U-III
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes modestes âgées ou invalides
+- **Bénéficiaires 2011** : 30 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2003
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 U-III
 <!-- /champs -->
 
 ###### 150118 Exonération des plus-values immobilières réalisées à l’occasion des cessions d’immeubles au profit des organismes concourant au logement social
 
-<!-- tableau id=p103-t558 pages=103 unite="millions d'euros" -->
+<!-- tableau id=p103-t558 pages=103 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | - |
 <!-- /tableau -->
 
 <!-- champs id=p103-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2009
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 150 U-II-7°
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2009
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 150 U-II-7°
 <!-- /champs -->
 
 <!-- p. 104 -->
@@ -3998,80 +4297,88 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 150119 Exonération des plus-values immobilières réalisées à l’occasion des cessions d’immeubles au profit des collectivités territoriales en vue de leur cession par celles-ci à des organismes de logements sociaux
 
-<!-- tableau id=p104-t164 pages=104 unite="millions d'euros" -->
+<!-- tableau id=p104-t164 pages=104 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
 
 <!-- champs id=p104-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2009
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 150 U-II-8°
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2009
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 150 U-II-8°
 <!-- /champs -->
 
 ###### 150120 Exonération des plus-values immobilières au titre de la première cession d’un logement sous condition de remploi par le cédant d’une fraction du prix de cession à l’acquisition ou la construction d’un logement affecté à son habitation principale
 
-<!-- tableau id=p104-t300 pages=104 unite="millions d'euros" -->
+<!-- tableau id=p104-t300 pages=104 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | 80 | 90 |
 <!-- /tableau -->
 
 <!-- champs id=p104-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Développement et amélioration de l’offre de logement
-- **Bénéficiaires 2011 :** 0 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 U-II 1er bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Développement et amélioration de l’offre de logement
+- **Bénéficiaires 2011** : 0 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 U-II 1er bis
 <!-- /champs -->
 
 ###### 150121 Exonération des plus-values immobilières réalisées par les personnes âgées ou handicapées à l’occasion de la cession de leur ancienne résidence principale avant leur entrée dans un établissement médicalisé
 
-<!-- tableau id=p104-t436 pages=104 unite="millions d'euros" -->
+<!-- tableau id=p104-t436 pages=104 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p104-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes âgées, modestes ou handicapées
-- **Bénéficiaires 2011 :** 0 ménages
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 U II-1er ter
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes âgées, modestes ou handicapées
+- **Bénéficiaires 2011** : 0 ménages
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 U II-1er ter
 <!-- /champs -->
 
 ##### Plus-values réalisées lors de la cession d’immeubles : Modalités de calcul
 
 ###### 150201 Abattement exceptionnel de 20% en 2013 sur les plus-values de cession de biens immobiliers autres que des terrains à bâtir
 
-<!-- tableau id=p104-t558 pages=104 unite="millions d'euros" -->
+<!-- tableau id=p104-t558 pages=104 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | - | 260 |
 <!-- /tableau -->
 
 <!-- champs id=p104-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Développement et amélioration de l’offre de logement
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2012 / 2012
-- **Réf. CGI :** Projet de loi de finances pour 2013
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Développement et amélioration de l’offre de logement
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2012 / 2012
+- **Réf. CGI** : Projet de loi de finances pour 2013
 <!-- /champs -->
 
 <!-- p. 105 -->
@@ -4082,60 +4389,66 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 150403 Exonération de la taxe forfaitaire sur les bijoux, objets d’art, de collection et d’antiquité en cas de vente aux musées bénéficiaires de l’appellation "musée de France" ou aux services d’archives et bibliothèques de l’Etat, d’une collectivité territoriale ou d’une autre personne publique
 
-<!-- tableau id=p105-t180 pages=105 unite="millions d'euros" -->
+<!-- tableau id=p105-t180 pages=105 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p105-c01 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1976 / 2003
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 VJ-1°, 2° et 3°
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider l’acquisition d’oeuvres par les institutions culturelles
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1976 / 2003
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 VJ-1°, 2° et 3°
 <!-- /champs -->
 
 ###### 150405 Exonération de la taxe forfaitaire sur les bijoux, objets d’art, de collection et d’antiquité lors des cessions et des exportations réalisées par des non-résidents
 
-<!-- tableau id=p105-t308 pages=105 unite="millions d'euros" -->
+<!-- tableau id=p105-t308 pages=105 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p105-c02 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Renforcer l’attractivité du marché de l’art en France
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 VJ-5° et 6°
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Renforcer l’attractivité du marché de l’art en France
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 VJ-5° et 6°
 <!-- /champs -->
 
 ###### 150406 Exonération temporaire des plus-values de cession d’un droit de surélévation réalisées par les particuliers en vue de la réalisation par le cessionnaire de locaux destinés à l’habitation
 
-<!-- tableau id=p105-t428 pages=105 unite="millions d'euros" -->
+<!-- tableau id=p105-t428 pages=105 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p105-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Développement et amélioration de l’offre de logement
-- **Bénéficiaires 2011 :** 0 ménages
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 150 U II 9°
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Développement et amélioration de l’offre de logement
+- **Bénéficiaires 2011** : 0 ménages
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 150 U II 9°
 <!-- /champs -->
 
 ##### Plus-values réalisées lors de la cession de biens meubles, de droits sociaux ou gains de cession de
@@ -4144,22 +4457,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 150512 Réduction du taux d’imposition des plus-values réalisées lors de la cession de valeurs mobilières ou de droits sociaux par des contribuables domiciliés dans les départements d’outre-mer
 
-<!-- tableau id=p105-t558 pages=105 unite="millions d'euros" -->
+<!-- tableau id=p105-t558 pages=105 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p105-c04 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 87 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1999 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A, 164 B-I-f, 200 A-7
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 87 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1999 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A, 164 B-I-f, 200 A-7
 <!-- /champs -->
 
 <!-- p. 106 -->
@@ -4168,100 +4483,110 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 150514 Abattement spécial sur les plus-values réalisées lors de la cession d’un cheval de course ou de sport
 
-<!-- tableau id=p106-t164 pages=106 unite="millions d'euros" -->
+<!-- tableau id=p106-t164 pages=106 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p106-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur équestre
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2011
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 150 VC-II
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur équestre
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2011
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 150 VC-II
 <!-- /champs -->
 
 ###### 150515 Abattement pour durée de détention applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite
 
-<!-- tableau id=p106-t284 pages=106 unite="millions d'euros" -->
+<!-- tableau id=p106-t284 pages=106 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 350 | 375 | 375 |
 <!-- /tableau -->
 
 <!-- champs id=p106-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les dirigeants de PME partant à la retraite
-- **Bénéficiaires 2011 :** 2 465 entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2011
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 150-0 D ter
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les dirigeants de PME partant à la retraite
+- **Bénéficiaires 2011** : 2 465 entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2011
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 150-0 D ter
 <!-- /champs -->
 
 ##### Gains de cessions de valeurs mobilières : Exonérations
 
 ###### 150701 Exonération des gains réalisés lors des cessions à titre onéreux de titres acquis dans le cadre des dispositifs d’épargne salariale (participation aux résultats de l’entreprise, plan d’épargne entreprise, actionnariat salarié régi par la loi du 27 décembre 1973)
 
-<!-- tableau id=p106-t420 pages=106 unite="millions d'euros" -->
+<!-- tableau id=p106-t420 pages=106 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 200 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p106-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne des salariés vers le capital de leur entreprise
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1978 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A-III-4
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne des salariés vers le capital de leur entreprise
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1978 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A-III-4
 <!-- /champs -->
 
 ###### 150704 Exonération des gains retirés d’opérations de bourse effectuées par les clubs d’investissement durant leur existence. Création d’un régime simplifié d’imposition
 
-<!-- tableau id=p106-t548 pages=106 unite="millions d'euros" -->
+<!-- tableau id=p106-t548 pages=106 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p106-c04 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers le capital des entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1978 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** DA : DB5G4552
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers le capital des entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1978 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : DA : DB5G4552
 <!-- /champs -->
 
 ###### 150705 Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion
 
-<!-- tableau id=p106-t646 pages=106 unite="millions d'euros" -->
+<!-- tableau id=p106-t646 pages=106 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p106-c05 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers le capital des entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1999 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A-III-2 et 3
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers le capital des entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1999 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A-III-2 et 3
 <!-- /champs -->
 
 <!-- p. 107 -->
@@ -4270,98 +4595,108 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 150706 Exonération des plus-values réalisées à l’occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions
 
-<!-- tableau id=p107-t164 pages=107 unite="millions d'euros" -->
+<!-- tableau id=p107-t164 pages=107 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p107-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1999 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A-III-1
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1999 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A-III-1
 <!-- /champs -->
 
 ###### 150707 Exonération des gains de cessions de valeurs mobilières et des profits réalisés par les non-résidents sur les marchés à terme et d’options négociables, sur les bons d’option et sur les parts de fonds communs d’intervention sur les marchés à terme
 
-<!-- tableau id=p107-t284 pages=107 unite="millions d'euros" -->
+<!-- tableau id=p107-t284 pages=107 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p107-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Encourager les placements des non-résidents dans l’économie française
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1987 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Encourager les placements des non-résidents dans l’économie française
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1987 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C
 <!-- /champs -->
 
 ###### 150708 Exonération des gains de cessions de valeurs mobilières réalisés dans le cadre d’un plan d’épargne en actions
 
-<!-- tableau id=p107-t390 pages=107 unite="millions d'euros" -->
+<!-- tableau id=p107-t390 pages=107 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p107-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital des entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1992 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-5° bis
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital des entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1992 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-5° bis
 <!-- /champs -->
 
 ###### 150709 Exonération des plus-values réalisées à l’occasion de la cession de droits sociaux à l’intérieur d’un groupe familial
 
-<!-- tableau id=p107-t510 pages=107 unite="millions d'euros" -->
+<!-- tableau id=p107-t510 pages=107 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p107-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les groupes d’entreprises familliaux
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1999 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A-I-3
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les groupes d’entreprises familliaux
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1999 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A-I-3
 <!-- /champs -->
 
 ###### 150710 Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
-<!-- tableau id=p107-t608 pages=107 unite="millions d'euros" -->
+<!-- tableau id=p107-t608 pages=107 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p107-c05 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2000 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A-III-1 bis
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2000 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A-III-1 bis
 <!-- /champs -->
 
 <!-- p. 108 -->
@@ -4370,42 +4705,46 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 150711 Exonération des plus-values de cession de titres de jeunes entreprises innovantes ou de jeunes entreprises universitaires
 
-<!-- tableau id=p108-t164 pages=108 unite="millions d'euros" -->
+<!-- tableau id=p108-t164 pages=108 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p108-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Favoriser la transmission du capital des entreprises innovantes récentes
-- **Bénéficiaires 2011 :** 90 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2003 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A-III-7
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Favoriser la transmission du capital des entreprises innovantes récentes
+- **Bénéficiaires 2011** : 90 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2003 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A-III-7
 <!-- /champs -->
 
 ###### 150712 Exonération temporaire à hauteur de 50 % des gains nets de cession de valeurs mobilières et de droits sociaux détenus à l’étranger par des personnes physiques impatriées
 
-<!-- tableau id=p108-t292 pages=108 unite="millions d'euros" -->
+<!-- tableau id=p108-t292 pages=108 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p108-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la capitalisation des entreprises françaises
-- **Bénéficiaires 2011 :** 205 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 155 B-II-c
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la capitalisation des entreprises françaises
+- **Bénéficiaires 2011** : 205 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 155 B-II-c
 <!-- /champs -->
 
 <!-- p. 109 -->
@@ -4418,82 +4757,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 160103 Imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance
 
-<!-- tableau id=p109-t302 pages=109 unite="millions d'euros" -->
+<!-- tableau id=p109-t302 pages=109 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p109-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Augmenter les cessions de licences et brevets
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1979 / 1979
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 156-I bis
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Augmenter les cessions de licences et brevets
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1979 / 1979
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 156-I bis
 <!-- /champs -->
 
 ##### Exonérations
 
 ###### 160201 Exonération des sommes perçues dans le cadre de l’attribution du prix Nobel ou de récompenses internationales de niveau équivalent au prix Nobel dans les domaines littéraire, artistique ou scientifique
 
-<!-- tableau id=p109-t438 pages=109 unite="millions d'euros" -->
+<!-- tableau id=p109-t438 pages=109 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p109-c02 -->
-- **Mission et programme :** Culture / Création (P131)
-- **Objectif :** Aider les secteurs artistique et scientifique
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1986 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 92 A et DA : DB5G2222
+- **Mission et programme** : Culture / Création (P131)
+- **Objectif** : Aider les secteurs artistique et scientifique
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1986 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 92 A et DA : DB5G2222
 <!-- /champs -->
 
 ###### 160203 Exonération dans la limite de 1 550 € des rémunérations perçues par l’ancien chef d’entreprise individuelle pour la formation du repreneur
 
-<!-- tableau id=p109-t544 pages=109 unite="millions d'euros" -->
+<!-- tableau id=p109-t544 pages=109 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p109-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les reprises d’entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1991 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 93-7
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les reprises d’entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1991 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 93-7
 <!-- /champs -->
 
 ###### 160204 Exonération d’impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines
 
-<!-- tableau id=p109-t664 pages=109 unite="millions d'euros" -->
+<!-- tableau id=p109-t664 pages=109 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
 <!-- champs id=p109-c04 -->
-- **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
-- **Objectif :** Réduire les zones à faible densité médicale
-- **Bénéficiaires 2011 :** 3 570 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 151 ter
+- **Mission et programme** : Santé / Prévention, sécurité sanitaire et offre de soins (P204)
+- **Objectif** : Réduire les zones à faible densité médicale
+- **Bénéficiaires 2011** : 3 570 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 151 ter
 <!-- /champs -->
 
 <!-- p. 110 -->
@@ -4502,102 +4849,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 160205 Exonération, dans la limite de 14,5 % d’un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
-<!-- tableau id=p110-t164 pages=110 unite="millions d'euros" -->
+<!-- tableau id=p110-t164 pages=110 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 16 | 16 | 16 |
 <!-- /tableau -->
 
 <!-- champs id=p110-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
-- **Objectif :** Aider les arbitres
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 93-10
+- **Mission et programme** : Sport, jeunesse et vie associative / Sport (P219)
+- **Objectif** : Aider les arbitres
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 93-10
 <!-- /champs -->
 
 ###### 160206 Exonération des suppléments de rétrocession d’honoraires versés aux personnes domiciliées en France qui exercent une activité libérale comme collaborateurs de professionnels libéraux au titre de leur séjour dans un autre Etat
 
-<!-- tableau id=p110-t284 pages=110 unite="millions d'euros" -->
+<!-- tableau id=p110-t284 pages=110 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p110-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Accompagner le développement international des personnes exerçant une profession libérale
-- **Bénéficiaires 2011 :** 1 870 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 93-0 A
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Accompagner le développement international des personnes exerçant une profession libérale
+- **Bénéficiaires 2011** : 1 870 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 93-0 A
 <!-- /champs -->
 
 ##### Déductions
 
 ###### 160301 Déduction forfaitaire au titre du groupe III déclarée par les médecins conventionnés
 
-<!-- tableau id=p110-t436 pages=110 unite="millions d'euros" -->
+<!-- tableau id=p110-t436 pages=110 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p110-c03 -->
-- **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
-- **Objectif :** Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1963 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** DA : DB5G4431
+- **Mission et programme** : Santé / Prévention, sécurité sanitaire et offre de soins (P204)
+- **Objectif** : Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1963 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : DA : DB5G4431
 <!-- /champs -->
 
 ###### 160302 Déduction forfaitaire de 3 % déclarée par les médecins conventionnés
 
-<!-- tableau id=p110-t556 pages=110 unite="millions d'euros" -->
+<!-- tableau id=p110-t556 pages=110 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p110-c04 -->
-- **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
-- **Objectif :** Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1972 / 1972
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** DM
+- **Mission et programme** : Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l’État et du secteur public local (P156)
+- **Objectif** : Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1972 / 1972
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : DM
 <!-- /champs -->
 
 ###### 160303 Déduction des dépenses exposées par les sportifs en vue de l’obtention d’un diplôme ou d’une qualification pour leur insertion ou conversion professionnelle
 
-<!-- tableau id=p110-t684 pages=110 unite="millions d'euros" -->
+<!-- tableau id=p110-t684 pages=110 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p110-c05 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Sport (P219)
-- **Objectif :** Aider les sportifs à se réinsérer
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1948 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 93-1-5°
+- **Mission et programme** : Sport, jeunesse et vie associative / Sport (P219)
+- **Objectif** : Aider les sportifs à se réinsérer
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1948 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 93-1-5°
 <!-- /champs -->
 
 <!-- p. 111 -->
@@ -4608,22 +4965,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 160406 Abattement de 50 % sur le bénéfice imposable des jeunes artistes de la création plastique
 
-<!-- tableau id=p111-t180 pages=111 unite="millions d'euros" -->
+<!-- tableau id=p111-t180 pages=111 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p111-c01 -->
-- **Mission et programme :** Culture / Création (P131)
-- **Objectif :** Aider le secteur artistique (jeunes artistes plastiques)
-- **Bénéficiaires 2011 :** 669 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 93-9
+- **Mission et programme** : Culture / Création (P131)
+- **Objectif** : Aider le secteur artistique (jeunes artistes plastiques)
+- **Bénéficiaires 2011** : 669 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 93-9
 <!-- /champs -->
 
 <!-- p. 112 -->
@@ -4636,64 +4995,70 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 170103 Déduction spécifique à l’investissement
 
-<!-- tableau id=p112-t302 pages=112 unite="millions d'euros" -->
+<!-- tableau id=p112-t302 pages=112 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 170 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p112-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 88 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1986 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 72 D
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 88 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1986 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 72 D
 <!-- /champs -->
 
 ###### 170105 Déduction pour aléas
 
-<!-- tableau id=p112-t422 pages=112 unite="millions d'euros" -->
+<!-- tableau id=p112-t422 pages=112 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p112-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 900 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2001 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 72 D bis
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 900 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2001 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 72 D bis
 <!-- /champs -->
 
 ##### Abattements
 
 ###### 170201 Abattement sur les bénéfices réalisés par les jeunes agriculteurs
 
-<!-- tableau id=p112-t558 pages=112 unite="millions d'euros" -->
+<!-- tableau id=p112-t558 pages=112 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 52 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p112-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 17 300 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1992 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 73 B
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 17 300 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1992 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 73 B
 <!-- /champs -->
 
 <!-- p. 113 -->
@@ -4704,44 +5069,48 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 170306 Rattachement du revenu exceptionnel d’un exploitant agricole soumis à un régime réel d’imposition par fractions égales, aux résultats de l’exercice de sa réalisation et des six exercices suivants
 
-<!-- tableau id=p113-t180 pages=113 unite="millions d'euros" -->
+<!-- tableau id=p113-t180 pages=113 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 9 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p113-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 75-0 A
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 75-0 A
 <!-- /champs -->
 
 ##### Exonérations
 
 ###### 170501 Exonération des bénéfices forfaitaires issus de la culture d’arbres truffiers pendant quinze ans à compter de la plantation
 
-<!-- tableau id=p113-t323 pages=113 unite="millions d'euros" -->
+<!-- tableau id=p113-t323 pages=113 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p113-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 64
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 64
 <!-- /champs -->
 
 <!-- p. 114 -->
@@ -4754,82 +5123,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 180101 Exonération de l’aide spéciale compensatrice (ou pécule de départ), allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité
 
-<!-- tableau id=p114-t302 pages=114 unite="millions d'euros" -->
+<!-- tableau id=p114-t302 pages=114 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p114-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les commerçants ou artisans modestes partant à la retraite
-- **Bénéficiaires 2011 :** 1 920 entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1972 / 1981
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 157-19°
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les commerçants ou artisans modestes partant à la retraite
+- **Bénéficiaires 2011** : 1 920 entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1972 / 1981
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 157-19°
 <!-- /champs -->
 
 ###### 180102 Exonération accordée sous certaines conditions, aux personnes louant ou sous-louant en meublé, une partie de leur habitation principale
 
-<!-- tableau id=p114-t422 pages=114 unite="millions d'euros" -->
+<!-- tableau id=p114-t422 pages=114 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p114-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Favoriser la location d’une partie de son habitation
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1952 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 35 bis-I et II
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Favoriser la location d’une partie de son habitation
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1952 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 35 bis-I et II
 <!-- /champs -->
 
 ###### 180105 Exonération des produits de la vente d’électricité issue de l’énergie radiative du soleil
 
-<!-- tableau id=p114-t528 pages=114 unite="millions d'euros" -->
+<!-- tableau id=p114-t528 pages=114 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p114-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Encourager la production d’énergies renouvelables
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 35 ter
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Encourager la production d’énergies renouvelables
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 35 ter
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 180304 Abattement de 50 % sur le bénéfice imposable des jeunes pêcheurs qui s’installent entre le 1er janvier 1997 et le 31 décembre 2010
 
-<!-- tableau id=p114-t664 pages=114 unite="millions d'euros" -->
+<!-- tableau id=p114-t664 pages=114 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p114-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
-- **Objectif :** Aider le secteur piscicole
-- **Bénéficiaires 2011 :** 190 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1997 / 2003
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2016
-- **Réf. CGI :** 44 nonies
+- **Mission et programme** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
+- **Objectif** : Aider le secteur piscicole
+- **Bénéficiaires 2011** : 190 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1997 / 2003
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2016
+- **Réf. CGI** : 44 nonies
 <!-- /champs -->
 
 <!-- p. 115 -->
@@ -4838,84 +5215,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 180305 Imputation sur le revenu global, sur agrément, des déficits industriels et commerciaux non professionnels provenant de la location d’un hôtel, d’une résidence de tourisme ou d’un village de vacances classé, situé dans les départements d’outre-mer, et ayant fait l’objet de travaux de rénovation ou de réhabilitation
 
-<!-- tableau id=p115-t164 pages=115 unite="millions d'euros" -->
+<!-- tableau id=p115-t164 pages=115 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p115-c01 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2003 / 2003
-- **Fin du fait générateur :** 2008
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 199 undecies B-I bis
+- **Mission et programme** : Outre-mer / Emploi outre-mer (P138)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Missions et programmes à titre subsidiaire** : Économie / Développement des entreprises et du tourisme (P134)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2003 / 2003
+- **Fin du fait générateur** : 2008
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 199 undecies B-I bis
 <!-- /champs -->
 
 ###### 180306 Provision pour investissement
 
-<!-- tableau id=p115-t319 pages=115 unite="millions d'euros" -->
+<!-- tableau id=p115-t319 pages=115 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p115-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser l’investissement des entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** 2009
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 39 octies E
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser l’investissement des entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : 2009
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 39 octies E
 <!-- /champs -->
 
 ###### 180307 Provision pour dépenses de mise en conformité en matière de sécurité alimentaire et pour mise aux normes dans les hôtels, cafés et restaurants
 
-<!-- tableau id=p115-t431 pages=115 unite="millions d'euros" -->
+<!-- tableau id=p115-t431 pages=115 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p115-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Sécurité et qualité sanitaires de l’alimentation (P206)
-- **Objectif :** Aider le secteur des hôtels, cafés et restaurants
-- **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2005 / 2009
-- **Fin du fait générateur :** 2009
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 39 octies F
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Sécurité et qualité sanitaires de l’alimentation (P206)
+- **Objectif** : Aider le secteur des hôtels, cafés et restaurants
+- **Missions et programmes à titre subsidiaire** : Économie / Développement des entreprises et du tourisme (P134)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2005 / 2009
+- **Fin du fait générateur** : 2009
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 39 octies F
 <!-- /champs -->
 
 ###### 180309 Imputation sur le revenu global des déficits commerciaux supportés par les loueurs en meublé qui réalisent un montant de recettes annuelles excédant 23 000 € et le montant de leurs autres revenus d’activité
 
-<!-- tableau id=p115-t578 pages=115 unite="millions d'euros" -->
+<!-- tableau id=p115-t578 pages=115 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 16 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p115-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier
-- **Bénéficiaires 2011 :** 5 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1981 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 151 septies-VII, 156-I-1° bis 1er alinéa
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier
+- **Bénéficiaires 2011** : 5 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1981 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 151 septies-VII, 156-I-1° bis 1er alinéa
 <!-- /champs -->
 
 <!-- p. 116 -->
@@ -4928,42 +5313,46 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 190208 Exonération des plus-values professionnelles en cas de cession à titre onéreux d’une entreprise individuelle ou d’une activité par une société de personnes ou en cas de cessation d’un office d’avoué dans le cadre du départ à la retraite du cédant ou de l’associé de la société cédante
 
-<!-- tableau id=p116-t314 pages=116 unite="millions d'euros" -->
+<!-- tableau id=p116-t314 pages=116 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 156 | 156 | 156 |
 <!-- /tableau -->
 
 <!-- champs id=p116-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les dirigeants d’entreprises individuelles partant à la retraite
-- **Bénéficiaires 2011 :** 2 640 entreprises
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 151 septies A
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les dirigeants d’entreprises individuelles partant à la retraite
+- **Bénéficiaires 2011** : 2 640 entreprises
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 151 septies A
 <!-- /champs -->
 
 ###### 190210 Exonération conditionnelle, sur agrément, à hauteur de 30 % des rémunérations perçues par des personnes non salariées appelées de l’étranger à occuper un emploi dans une entreprise établie en France pendant une période limitée
 
-<!-- tableau id=p116-t442 pages=116 unite="millions d'euros" -->
+<!-- tableau id=p116-t442 pages=116 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | ε |
 <!-- /tableau -->
 
 <!-- champs id=p116-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Renforcer l’attractivité du territoire
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2017
-- **Réf. CGI :** 155 B-I
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Renforcer l’attractivité du territoire
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2017
+- **Réf. CGI** : 155 B-I
 <!-- /champs -->
 
 <!-- p. 117 -->
@@ -4978,64 +5367,70 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 200102 Provision pour risques afférents aux opérations de crédit à moyen et long terme ainsi qu’aux crédits à moyen terme résultant de ventes ou de travaux effectués à l’étranger
 
-<!-- tableau id=p117-t315 pages=117 unite="millions d'euros" -->
+<!-- tableau id=p117-t315 pages=117 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p117-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les entreprises à commercer à l’étranger
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1934 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 39-1-5° 15ème alinéa
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les entreprises à commercer à l’étranger
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1934 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 39-1-5° 15ème alinéa
 <!-- /champs -->
 
 ##### Amortissements exceptionnels
 
 ###### 200201 Amortissement exceptionnel des matériels destinés à économiser l’énergie et des équipements de production d’énergies renouvelables
 
-<!-- tableau id=p117-t450 pages=117 unite="millions d'euros" -->
+<!-- tableau id=p117-t450 pages=117 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 9 | 5 | - |
 <!-- /tableau -->
 
 <!-- champs id=p117-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider les entreprises à réduire l’impact de leur activité sur l’environnement
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1990 / 2008
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 39 AB
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider les entreprises à réduire l’impact de leur activité sur l’environnement
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1990 / 2008
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 39 AB
 <!-- /champs -->
 
 ###### 200205 Amortissement exceptionnel des matériels spécifiquement destinés à l’approvisionnement en GPL et GNV et à la charge des véhicules électriques
 
-<!-- tableau id=p117-t578 pages=117 unite="millions d'euros" -->
+<!-- tableau id=p117-t578 pages=117 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p117-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider le secteur du transport automobile propre
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1996 / 2006
-- **Fin du fait générateur :** 2009
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 39 AE
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider le secteur du transport automobile propre
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1996 / 2006
+- **Fin du fait générateur** : 2009
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 39 AE
 <!-- /champs -->
 
 <!-- p. 118 -->
@@ -5044,82 +5439,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 200206 Amortissement exceptionnel des immeubles à usage industriel ou commercial construits dans les zones de revitalisation rurale ou de redynamisation urbaine, ainsi que des travaux de rénovation réalisés dans ces immeubles
 
-<!-- tableau id=p118-t164 pages=118 unite="millions d'euros" -->
+<!-- tableau id=p118-t164 pages=118 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p118-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (ruraux et urbains)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1995 / 2008
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 39 quinquies D
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (ruraux et urbains)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1995 / 2008
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 39 quinquies D
 <!-- /champs -->
 
 ###### 200207 Amortissement exceptionnel des matériels destinés à réduire le bruit
 
-<!-- tableau id=p118-t300 pages=118 unite="millions d'euros" -->
+<!-- tableau id=p118-t300 pages=118 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 9 | 5 | - |
 <!-- /tableau -->
 
 <!-- champs id=p118-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Prévention des risques (P181)
-- **Objectif :** Aider le secteur des équipements anti-bruits
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1991 / 2008
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 39 quinquies DA
+- **Mission et programme** : Écologie, développement et aménagement durables / Prévention des risques (P181)
+- **Objectif** : Aider le secteur des équipements anti-bruits
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1991 / 2008
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 39 quinquies DA
 <!-- /champs -->
 
 ###### 200212 Amortissement exceptionnel des véhicules fonctionnant exclusivement ou non au moyen de l’électricité, de gaz de pétrole liquéfié (GPL), de gaz naturel (GNV) ou de superéthanol E85, ainsi que des batteries et des équipements spécifiques
 
-<!-- tableau id=p118-t420 pages=118 unite="millions d'euros" -->
+<!-- tableau id=p118-t420 pages=118 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 18 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p118-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider le secteur du transport automobile propre
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1996 / 2006
-- **Fin du fait générateur :** 2009
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 39 AC, 39 AD
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider le secteur du transport automobile propre
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1996 / 2006
+- **Fin du fait générateur** : 2009
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 39 AC, 39 AD
 <!-- /champs -->
 
 ###### 200213 Amortissement exceptionnel des immeubles destinés à l’épuration des eaux industrielles ou à la lutte contre la pollution atmosphérique et des constructions destinées à la mise aux normes des installations de production agricole classées
 
-<!-- tableau id=p118-t556 pages=118 unite="millions d'euros" -->
+<!-- tableau id=p118-t556 pages=118 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 43 | 22 | - |
 <!-- /tableau -->
 
 <!-- champs id=p118-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Prévention des risques (P181)
-- **Objectif :** Aider les entreprises à réduire l’impact de leur activité sur l’environnement
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1965 / 2008
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 39 quinquies E, 39 quinquies F, 39 quinquies FC
+- **Mission et programme** : Écologie, développement et aménagement durables / Prévention des risques (P181)
+- **Objectif** : Aider les entreprises à réduire l’impact de leur activité sur l’environnement
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1965 / 2008
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 39 quinquies E, 39 quinquies F, 39 quinquies FC
 <!-- /champs -->
 
 <!-- p. 119 -->
@@ -5128,100 +5531,110 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 200216 Majoration du taux d’amortissement dégressif pour certains matériels des entreprises de première transformation du bois
 
-<!-- tableau id=p119-t164 pages=119 unite="millions d'euros" -->
+<!-- tableau id=p119-t164 pages=119 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 4 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p119-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2016
-- **Réf. CGI :** 39 AA quater
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2016
+- **Réf. CGI** : 39 AA quater
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 200302 Crédit d’impôt en faveur de la recherche
 
-<!-- tableau id=p119-t300 pages=119 unite="millions d'euros" -->
+<!-- tableau id=p119-t300 pages=119 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 070 | 2 850 | 3 350 |
 <!-- /tableau -->
 
 <!-- champs id=p119-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
-- **Objectif :** Augmenter les dépenses de recherche
-- **Bénéficiaires 2011 :** 14 300 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1982 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 244 quater B, 199 ter B, 220 B, 223 O-1-b
+- **Mission et programme** : Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
+- **Objectif** : Augmenter les dépenses de recherche
+- **Bénéficiaires 2011** : 14 300 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1982 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 244 quater B, 199 ter B, 220 B, 223 O-1-b
 <!-- /champs -->
 
 ###### 200304 Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent des activités en Corse
 
-<!-- tableau id=p119-t420 pages=119 unite="millions d'euros" -->
+<!-- tableau id=p119-t420 pages=119 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p119-c03 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** 600 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1996 / 2009
-- **Fin du fait générateur :** 2001
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 44 decies
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : 600 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1996 / 2009
+- **Fin du fait générateur** : 2001
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 44 decies
 <!-- /champs -->
 
 ###### 200305 Exonération des plus-values résultant de la cession des actions ou parts de sociétés conventionnées, sous condition de réemploi et d’affectation à l’amortissement de nouvelles participations
 
-<!-- tableau id=p119-t540 pages=119 unite="millions d'euros" -->
+<!-- tableau id=p119-t540 pages=119 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p119-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Pérenniser l’orientation de l’épargne vers les actions
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1959 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 40 quinquies
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Pérenniser l’orientation de l’épargne vers les actions
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1959 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 40 quinquies
 <!-- /champs -->
 
 ###### 200307 Application du taux réduit d’imposition aux répartitions d’actifs effectuées par des fonds communs de placement à risques (FCPR) dont le portefeuille est composé de manière prépondérante de titres de sociétés non cotées
 
-<!-- tableau id=p119-t638 pages=119 unite="millions d'euros" -->
+<!-- tableau id=p119-t638 pages=119 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p119-c05 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1999 / 1999
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 38-5
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1999 / 1999
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 38-5
 <!-- /champs -->
 
 <!-- p. 120 -->
@@ -5230,23 +5643,25 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 200309 Exonération des entreprises qui exercent une activité dans les bassins d’emploi à redynamiser
 
-<!-- tableau id=p120-t164 pages=120 unite="millions d'euros" -->
+<!-- tableau id=p120-t164 pages=120 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p120-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (difficultés d’emploi)
-- **Missions et programmes à titre subsidiaire :** Économie / Développement des entreprises et du tourisme (P134)
-- **Bénéficiaires 2011 :** 127 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2020
-- **Réf. CGI :** 44 duodecies
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (difficultés d’emploi)
+- **Missions et programmes à titre subsidiaire** : Économie / Développement des entreprises et du tourisme (P134)
+- **Bénéficiaires 2011** : 127 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2020
+- **Réf. CGI** : 44 duodecies
 <!-- /champs -->
 
 <!-- p. 121 -->
@@ -5259,66 +5674,72 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 210102 Amortissement exceptionnel des logiciels acquis par les entreprises
 
-<!-- tableau id=p121-t314 pages=121 unite="millions d'euros" -->
+<!-- tableau id=p121-t314 pages=121 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p121-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la diffusion des technologies de l’information dans les entreprises
-- **Bénéficiaires 2011 :** 2 900 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1984 / 2003
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 236-II
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la diffusion des technologies de l’information dans les entreprises
+- **Bénéficiaires 2011** : 2 900 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1984 / 2003
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 236-II
 <!-- /champs -->
 
 ##### Déductions
 
 ###### 210203 Déduction sur cinq ans du prix d’acquisition des oeuvres originales d’artistes vivants
 
-<!-- tableau id=p121-t442 pages=121 unite="millions d'euros" -->
+<!-- tableau id=p121-t442 pages=121 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p121-c02 -->
-- **Mission et programme :** Culture / Création (P131)
-- **Objectif :** Aider le secteur artistique
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1987 / 2003
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 238 bis AB
+- **Mission et programme** : Culture / Création (P131)
+- **Objectif** : Aider le secteur artistique
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1987 / 2003
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 238 bis AB
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 210305 Crédit d’impôt pour investissement en Corse
 
-<!-- tableau id=p121-t569 pages=121 unite="millions d'euros" -->
+<!-- tableau id=p121-t569 pages=121 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 34 | 45 | 45 |
 <!-- /tableau -->
 
 <!-- champs id=p121-c03 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** 3 515 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2002 / 2011
-- **Fin du fait générateur :** 2016
-- **Fin d'incidence budgétaire :** 2026
-- **Réf. CGI :** 244 quater E, 199 ter D, 220 D, 223 O-1-d
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : 3 515 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2002 / 2011
+- **Fin du fait générateur** : 2016
+- **Fin d'incidence budgétaire** : 2026
+- **Réf. CGI** : 244 quater E, 199 ter D, 220 D, 223 O-1-d
 <!-- /champs -->
 
 <!-- p. 122 -->
@@ -5327,102 +5748,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 210306 Réduction de l’impôt au titre des sommes consacrées par les entreprises à l’achat d’un trésor national
 
-<!-- tableau id=p122-t164 pages=122 unite="millions d'euros" -->
+<!-- tableau id=p122-t164 pages=122 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p122-c01 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2002 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 238 bis-0 AB
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider l’acquisition d’oeuvres par les institutions culturelles
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2002 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 238 bis-0 AB
 <!-- /champs -->
 
 ###### 210307 Exonération des dons reçus par une entreprise ayant subi un sinistre survenu à la suite d’une catastrophe naturelle ou d’un événement ayant des conséquences dommageables
 
-<!-- tableau id=p122-t276 pages=122 unite="millions d'euros" -->
+<!-- tableau id=p122-t276 pages=122 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p122-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les entreprises ayant subi un sinistre
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 2002 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 237 quater
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les entreprises ayant subi un sinistre
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 2002 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 237 quater
 <!-- /champs -->
 
 ###### 210308 Crédit d’impôt famille
 
-<!-- tableau id=p122-t374 pages=122 unite="millions d'euros" -->
+<!-- tableau id=p122-t374 pages=122 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 37 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p122-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider les familles
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
-- **Bénéficiaires 2011 :** 3 400 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2003 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 244 quater F, 199 ter E, 220 G, 223 O-1-f
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider les familles
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
+- **Bénéficiaires 2011** : 3 400 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2003 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 244 quater F, 199 ter E, 220 G, 223 O-1-f
 <!-- /champs -->
 
 ###### 210309 Réduction d’impôt au titre des dons faits par les entreprises à des oeuvres ou organismes d’intérêt général
 
-<!-- tableau id=p122-t513 pages=122 unite="millions d'euros" -->
+<!-- tableau id=p122-t513 pages=122 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 570 | 700 | 800 |
 <!-- /tableau -->
 
 <!-- champs id=p122-c04 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les associations d’intérêt général
-- **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
-- **Bénéficiaires 2011 :** 25 130 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2003 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 238 bis-1 et 4
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les associations d’intérêt général
+- **Missions et programmes à titre subsidiaire** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
+- **Bénéficiaires 2011** : 25 130 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2003 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 238 bis-1 et 4
 <!-- /champs -->
 
 ###### 210311 Crédit d’impôt en faveur de l’apprentissage
 
-<!-- tableau id=p122-t652 pages=122 unite="millions d'euros" -->
+<!-- tableau id=p122-t652 pages=122 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 460 | 500 | 500 |
 <!-- /tableau -->
 
 <!-- champs id=p122-c05 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Développer l’apprentissage
-- **Bénéficiaires 2011 :** 185 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 244 quater G, 199 ter F, 220 H, 223 O-1-h
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Développer l’apprentissage
+- **Bénéficiaires 2011** : 185 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 244 quater G, 199 ter F, 220 H, 223 O-1-h
 <!-- /champs -->
 
 <!-- p. 123 -->
@@ -5431,102 +5862,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 210312 Crédit d’impôt pour dépenses de prospection commerciale
 
-<!-- tableau id=p123-t164 pages=123 unite="millions d'euros" -->
+<!-- tableau id=p123-t164 pages=123 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 13 | 13 | 13 |
 <!-- /tableau -->
 
 <!-- champs id=p123-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les entreprises (prospection)
-- **Bénéficiaires 2011 :** 1 010 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2004 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 244 quater H, 199 ter G, 220 I, 223 O-1-i
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les entreprises (prospection)
+- **Bénéficiaires 2011** : 1 010 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2004 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 244 quater H, 199 ter G, 220 I, 223 O-1-i
 <!-- /champs -->
 
 ###### 210313 Prêt à taux zéro (crédit d’impôt au titre d’une avance remboursable ne portant pas intérêt) et prêt à taux zéro renforcé PTZ+ (crédit d’impôt sur les bénéfices au titre de prêts ne portant pas intérêts destinés à financer l’acquisition d’une résidence principale en première accession à la propriété)
 
-<!-- tableau id=p123-t276 pages=123 unite="millions d'euros" -->
+<!-- tableau id=p123-t276 pages=123 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 100 | 1 340 | 1 370 |
 <!-- /tableau -->
 
 <!-- champs id=p123-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider à l’acquisition de son logement
-- **Bénéficiaires 2011 :** 1 190 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2004 / 2010
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 244 quater J, 199 ter I, 220 K, 223 O-1-k, 244 quater V, 199 ter T, 220 Z ter et 223 O-1 z bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider à l’acquisition de son logement
+- **Bénéficiaires 2011** : 1 190 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2004 / 2010
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 244 quater J, 199 ter I, 220 K, 223 O-1-k, 244 quater V, 199 ter T, 220 Z ter et 223 O-1 z bis
 <!-- /champs -->
 
 ###### 210315 Crédit d’impôt au titre des dépenses engagées pour la formation du chef d’entreprise
 
-<!-- tableau id=p123-t420 pages=123 unite="millions d'euros" -->
+<!-- tableau id=p123-t420 pages=123 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 28 | 33 | 33 |
 <!-- /tableau -->
 
 <!-- champs id=p123-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Favoriser la formation
-- **Bénéficiaires 2011 :** 125 610 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 244 quater M, 199 ter L, 220 N, 223 O-1-m
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Favoriser la formation
+- **Bénéficiaires 2011** : 125 610 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 244 quater M, 199 ter L, 220 N, 223 O-1-m
 <!-- /champs -->
 
 ###### 210316 Crédit d’impôt en faveur des entreprises agricoles utilisant le mode de production biologique
 
-<!-- tableau id=p123-t540 pages=123 unite="millions d'euros" -->
+<!-- tableau id=p123-t540 pages=123 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 32 | 23 | 23 |
 <!-- /tableau -->
 
 <!-- champs id=p123-c04 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole biologique
-- **Bénéficiaires 2011 :** 9 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2010
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 244 quater L, 199 ter K, 220 M, 223 O-1-n
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole biologique
+- **Bénéficiaires 2011** : 9 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2010
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 244 quater L, 199 ter K, 220 M, 223 O-1-n
 <!-- /champs -->
 
 ###### 210318 Crédit d’impôt pour dépenses de conception de nouveaux produits exposés par les entreprises exerçant les métiers de l’art
 
-<!-- tableau id=p123-t660 pages=123 unite="millions d'euros" -->
+<!-- tableau id=p123-t660 pages=123 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 23 | 24 | 24 |
 <!-- /tableau -->
 
 <!-- champs id=p123-c05 -->
-- **Mission et programme :** Culture / Création (P131)
-- **Objectif :** Aider le secteur artistique
-- **Bénéficiaires 2011 :** 790 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2010
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 244 quater O, 199 ter N, 220 P, 223 O-1-p
+- **Mission et programme** : Culture / Création (P131)
+- **Objectif** : Aider le secteur artistique
+- **Bénéficiaires 2011** : 790 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2010
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 244 quater O, 199 ter N, 220 P, 223 O-1-p
 <!-- /champs -->
 
 <!-- p. 124 -->
@@ -5535,80 +5976,88 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 210320 Crédit d’impôt en faveur de l’intéressement
 
-<!-- tableau id=p124-t164 pages=124 unite="millions d'euros" -->
+<!-- tableau id=p124-t164 pages=124 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 30 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p124-c01 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
-- **Objectif :** Favoriser la pratique de l’intéressement dans les entreprises
-- **Bénéficiaires 2011 :** 4 400 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2010
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2019
-- **Réf. CGI :** 244 quater T, 199 ter R, 220 Y, 223 O-1-x
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
+- **Objectif** : Favoriser la pratique de l’intéressement dans les entreprises
+- **Bénéficiaires 2011** : 4 400 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2010
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2019
+- **Réf. CGI** : 244 quater T, 199 ter R, 220 Y, 223 O-1-x
 <!-- /champs -->
 
 ###### 210321 Eco prêt à taux zéro (crédit d’impôt au titre d’une avance remboursable ne portant pas intérêt destinée au financement de travaux de rénovation afin d’améliorer la performance énergétique des logements anciens)
 
-<!-- tableau id=p124-t284 pages=124 unite="millions d'euros" -->
+<!-- tableau id=p124-t284 pages=124 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 70 | 95 | 110 |
 <!-- /tableau -->
 
 <!-- champs id=p124-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Diminuer la consommation énergétique des logements
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2010
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2019
-- **Réf. CGI :** 244 quater U, 199 ter S, 220 Z, 223 O-1-y
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Diminuer la consommation énergétique des logements
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2010
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2019
+- **Réf. CGI** : 244 quater U, 199 ter S, 220 Z, 223 O-1-y
 <!-- /champs -->
 
 ###### 210322 Abattement applicable aux bénéfices des entreprises provenant d’exploitations situées dans les départements d’outre-mer
 
-<!-- tableau id=p124-t420 pages=124 unite="millions d'euros" -->
+<!-- tableau id=p124-t420 pages=124 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 72 | 74 | 74 |
 <!-- /tableau -->
 
 <!-- champs id=p124-c03 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 6 170 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2019
-- **Réf. CGI :** 44 quaterdecies
+- **Mission et programme** : Outre-mer / Emploi outre-mer (P138)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 6 170 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2019
+- **Réf. CGI** : 44 quaterdecies
 <!-- /champs -->
 
 ###### 210323 Exonération des plus-values de cession d’un droit de surélévation
 
-<!-- tableau id=p124-t540 pages=124 unite="millions d'euros" -->
+<!-- tableau id=p124-t540 pages=124 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
 
 <!-- champs id=p124-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Développement et amélioration de l’offre de logement
-- **Bénéficiaires 2011 :** 0
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 238 octies A
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Développement et amélioration de l’offre de logement
+- **Bénéficiaires 2011** : 0
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 238 octies A
 <!-- /champs -->
 
 <!-- p. 125 -->
@@ -5621,62 +6070,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 220101 Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine
 
-<!-- tableau id=p125-t314 pages=125 unite="millions d'euros" -->
+<!-- tableau id=p125-t314 pages=125 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 85 | 85 | 90 |
 <!-- /tableau -->
 
 <!-- champs id=p125-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** 10 700 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1996 / 2007
-- **Fin du fait générateur :** 2006
-- **Fin d'incidence budgétaire :** 2020
-- **Réf. CGI :** 44 octies
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : 10 700 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1996 / 2007
+- **Fin du fait générateur** : 2006
+- **Fin d'incidence budgétaire** : 2020
+- **Réf. CGI** : 44 octies
 <!-- /champs -->
 
 ###### 220102 Exonération plafonnée à 100 000 € du bénéfice réalisé par les entreprises qui exercent une activité dans une zone franche urbaine (ZFU) de troisième génération ou qui créent une activité dans une ZFU entre le 1er janvier 2006 et le 31 décembre 2014
 
-<!-- tableau id=p125-t434 pages=125 unite="millions d'euros" -->
+<!-- tableau id=p125-t434 pages=125 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 130 | 130 | 135 |
 <!-- /tableau -->
 
 <!-- champs id=p125-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** 13 100 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2028
-- **Réf. CGI :** 44 octies A
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : 13 100 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2028
+- **Réf. CGI** : 44 octies A
 <!-- /champs -->
 
 ###### 220104 Exonération d’impôt sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises entre le 1er janvier 2011 et le 31 décembre 2013.
 
-<!-- tableau id=p125-t562 pages=125 unite="millions d'euros" -->
+<!-- tableau id=p125-t562 pages=125 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | 4 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p125-c03 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (espaces ruraux)
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 44 quindecies
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (espaces ruraux)
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 44 quindecies
 <!-- /champs -->
 
 <!-- p. 126 -->
@@ -5685,22 +6140,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 220105 Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement
 
-<!-- tableau id=p126-t164 pages=126 unite="millions d'euros" -->
+<!-- tableau id=p126-t164 pages=126 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p126-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Augmenter les dépenses de recherche
-- **Bénéficiaires 2011 :** 105 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2004 / 2009
-- **Fin du fait générateur :** 2009
-- **Fin d'incidence budgétaire :** 2019
-- **Réf. CGI :** 44 undecies
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Augmenter les dépenses de recherche
+- **Bénéficiaires 2011** : 105 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2004 / 2009
+- **Fin du fait générateur** : 2009
+- **Fin d'incidence budgétaire** : 2019
+- **Réf. CGI** : 44 undecies
 <!-- /champs -->
 
 <!-- p. 127 -->
@@ -5713,82 +6170,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 230101 Déduction des versements à fonds perdus effectués en faveur de certains organismes de construction
 
-<!-- tableau id=p127-t314 pages=127 unite="millions d'euros" -->
+<!-- tableau id=p127-t314 pages=127 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p127-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Favoriser la construction de logements
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1953 / 1959
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 quinquies
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Favoriser la construction de logements
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1953 / 1959
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 quinquies
 <!-- /champs -->
 
 ##### Crédits d’impôt
 
 ###### 230202 Crédit d’impôt pour adhésion à un groupement de prévention agréé
 
-<!-- tableau id=p127-t428 pages=127 unite="millions d'euros" -->
+<!-- tableau id=p127-t428 pages=127 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p127-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser l’adhésion aux groupements de prévention agréés
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1989 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 244 quater D
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser l’adhésion aux groupements de prévention agréés
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1989 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 244 quater D
 <!-- /champs -->
 
 ###### 230203 Crédit d’impôt en faveur des maîtres-restaurateurs
 
-<!-- tableau id=p127-t540 pages=127 unite="millions d'euros" -->
+<!-- tableau id=p127-t540 pages=127 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p127-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur des restaurants
-- **Bénéficiaires 2011 :** 640 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2009
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 244 quater Q, 199 ter P, 220 U, 223 O-1-u
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur des restaurants
+- **Bénéficiaires 2011** : 640 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2009
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 244 quater Q, 199 ter P, 220 U, 223 O-1-u
 <!-- /champs -->
 
 ###### 230204 Crédit d’impôt en faveur des débitants de tabac
 
-<!-- tableau id=p127-t652 pages=127 unite="millions d'euros" -->
+<!-- tableau id=p127-t652 pages=127 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 4 | - |
 <!-- /tableau -->
 
 <!-- champs id=p127-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur des débitants de tabac
-- **Bénéficiaires 2011 :** 4 430 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2009
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 244 quater R, 199 ter Q, 220 V, 223 O-1-v
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur des débitants de tabac
+- **Bénéficiaires 2011** : 4 430 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2009
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 244 quater R, 199 ter Q, 220 V, 223 O-1-v
 <!-- /champs -->
 
 <!-- p. 128 -->
@@ -5799,86 +6264,94 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 230303 Majoration de la base de calcul des amortissements des immobilisations acquises au moyen de primes de développement régional, de développement artisanal ou d’aménagement du territoire
 
-<!-- tableau id=p128-t180 pages=128 unite="millions d'euros" -->
+<!-- tableau id=p128-t180 pages=128 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p128-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider les bénéficiaires de subventions de développement
-- **Bénéficiaires 2011 :** 600 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1979 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 quinquies FA
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider les bénéficiaires de subventions de développement
+- **Bénéficiaires 2011** : 600 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1979 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 quinquies FA
 <!-- /champs -->
 
 ###### 230304 Amortissement exceptionnel pour dépenses de mise aux normes dans les hôtels, cafés et restaurants
 
-<!-- tableau id=p128-t308 pages=128 unite="millions d'euros" -->
+<!-- tableau id=p128-t308 pages=128 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p128-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la mise aux normes dans le secteur des hôtels, cafés et restaurants
-- **Missions et programmes à titre subsidiaire :** Santé / Prévention, sécurité sanitaire et offre de soins (P204) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2006 / 2009
-- **Fin du fait générateur :** 2009
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 39 AK
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la mise aux normes dans le secteur des hôtels, cafés et restaurants
+- **Missions et programmes à titre subsidiaire** : Santé / Prévention, sécurité sanitaire et offre de soins (P204) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2006 / 2009
+- **Fin du fait générateur** : 2009
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 39 AK
 <!-- /champs -->
 
 ##### Provisions
 
 ###### 230403 Déduction spéciale prévue en faveur des entreprises de presse
 
-<!-- tableau id=p128-t454 pages=128 unite="millions d'euros" -->
+<!-- tableau id=p128-t454 pages=128 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p128-c03 -->
-- **Mission et programme :** Médias, livre et industries culturelles / Presse (P180)
-- **Objectif :** Aider le secteur de la presse
-- **Bénéficiaires 2011 :** 76 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1959 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 39 bis, 39 bis A
+- **Mission et programme** : Médias, livre et industries culturelles / Presse (P180)
+- **Objectif** : Aider le secteur de la presse
+- **Bénéficiaires 2011** : 76 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1959 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 39 bis, 39 bis A
 <!-- /champs -->
 
 ###### 230404 Provision pour reconstitution des gisements d’hydrocarbures
 
-<!-- tableau id=p128-t566 pages=128 unite="millions d'euros" -->
+<!-- tableau id=p128-t566 pages=128 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p128-c04 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables (P190)
-- **Objectif :** Aider la recherche dans le secteur pétrolier
-- **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1953 / 2000
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 39 ter
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables (P190)
+- **Objectif** : Aider la recherche dans le secteur pétrolier
+- **Missions et programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1953 / 2000
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 39 ter
 <!-- /champs -->
 
 <!-- p. 129 -->
@@ -5887,102 +6360,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 230405 Provision pour reconstitution des gisements de substances minérales solides
 
-<!-- tableau id=p129-t164 pages=129 unite="millions d'euros" -->
+<!-- tableau id=p129-t164 pages=129 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p129-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Encourager la recherche de matières premières
-- **Bénéficiaires 2011 :** 14 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1971 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 ter B
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Encourager la recherche de matières premières
+- **Bénéficiaires 2011** : 14 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1971 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 ter B
 <!-- /champs -->
 
 ###### 230408 Provision pour aides à l’installation consenties par les entreprises à leurs salariés sous forme de prêts ou de souscription au capital de l’entreprise créée
 
-<!-- tableau id=p129-t284 pages=129 unite="millions d'euros" -->
+<!-- tableau id=p129-t284 pages=129 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p129-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les créations d’entreprises
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1977 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 quinquies H
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les créations d’entreprises
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1977 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 quinquies H
 <!-- /champs -->
 
 ###### 230409 Provision pour investissement des sommes excédant l’obligation légale de la participation et portées à la réserve spéciale de participation
 
-<!-- tableau id=p129-t404 pages=129 unite="millions d'euros" -->
+<!-- tableau id=p129-t404 pages=129 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 31 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p129-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Développer la participation des salariés aux résultats de l’entreprise
-- **Bénéficiaires 2011 :** 2 600 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1986 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 237 bis A-II et III
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Développer la participation des salariés aux résultats de l’entreprise
+- **Bénéficiaires 2011** : 2 600 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1986 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 237 bis A-II et III
 <!-- /champs -->
 
 ###### 230410 Provision pour charges exceptionnelles ou pour risques afférents aux opérations d’assurance crédit des entreprises d’assurance et de réassurance
 
-<!-- tableau id=p129-t524 pages=129 unite="millions d'euros" -->
+<!-- tableau id=p129-t524 pages=129 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 11 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p129-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur des assurances
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1974 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur des assurances
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1974 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC
 <!-- /champs -->
 
 ##### Plus-values
 
 ###### 230504 Exonération des plus-values de cession : - d’actions ou de parts de sociétés agréées pour la recherche scientifique ou technique ; - de titres de sociétés financières d’innovation conventionnées
 
-<!-- tableau id=p129-t660 pages=129 unite="millions d'euros" -->
+<!-- tableau id=p129-t660 pages=129 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p129-c05 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Augmenter les dépenses de recherche
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1960 / 1972
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 40 sexies 2ème et 3ème alinéas
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Augmenter les dépenses de recherche
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1960 / 1972
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 40 sexies 2ème et 3ème alinéas
 <!-- /champs -->
 
 <!-- p. 130 -->
@@ -5991,102 +6474,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 230506 Exonération des plus-values réalisées à l’occasion de la reconversion des débits de boissons
 
-<!-- tableau id=p130-t164 pages=130 unite="millions d'euros" -->
+<!-- tableau id=p130-t164 pages=130 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p130-c01 -->
-- **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
-- **Objectif :** Aider les débitants de boisson (reconversion)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1955 / 1993
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 41 bis
+- **Mission et programme** : Santé / Prévention, sécurité sanitaire et offre de soins (P204)
+- **Objectif** : Aider les débitants de boisson (reconversion)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1955 / 1993
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 41 bis
 <!-- /champs -->
 
 ###### 230507 Taxation au taux réduit de 6 % libératoire de l’impôt sur le revenu ou de 8 % libératoire de l’impôt sur les sociétés, des plus-values réalisées à l’occasion d’apports à un groupement forestier
 
-<!-- tableau id=p130-t276 pages=130 unite="millions d'euros" -->
+<!-- tableau id=p130-t276 pages=130 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p130-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1963 / 1992
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 238 quater
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1963 / 1992
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 238 quater
 <!-- /champs -->
 
 ###### 230509 Etalement des plus-values à court terme réalisées par les entreprises de pêche maritime lors de la cession de navires de pêche ou de parts de copropriété de tels navires avant le 31 décembre 2010
 
-<!-- tableau id=p130-t396 pages=130 unite="millions d'euros" -->
+<!-- tableau id=p130-t396 pages=130 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p130-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
-- **Objectif :** Aider le secteur piscicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1997 / 2003
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2019
-- **Réf. CGI :** 39 quaterdecies-1 quater
+- **Mission et programme** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
+- **Objectif** : Aider le secteur piscicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1997 / 2003
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2019
+- **Réf. CGI** : 39 quaterdecies-1 quater
 <!-- /champs -->
 
 ###### 230510 Exonération des plus-values de cession de bateaux affectés au transport fluvial de marchandises
 
-<!-- tableau id=p130-t524 pages=130 unite="millions d'euros" -->
+<!-- tableau id=p130-t524 pages=130 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | - | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p130-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Favoriser le secteur du transport fluvial
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 238 sexdecies
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Favoriser le secteur du transport fluvial
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 238 sexdecies
 <!-- /champs -->
 
 ##### Régimes spéciaux d’imposition
 
 ###### 230601 Application du taux réduit d’imposition aux distributions d’actifs effectués, directement ou indirectement, par certaines sociétés de capital-risque
 
-<!-- tableau id=p130-t660 pages=130 unite="millions d'euros" -->
+<!-- tableau id=p130-t660 pages=130 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p130-c05 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1990 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 terdecies-5
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1990 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 terdecies-5
 <!-- /champs -->
 
 <!-- p. 131 -->
@@ -6095,62 +6588,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 230602 Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent entre le 1er janvier 1995 et le 31 décembre 2010 dans les zones revitalisation rurale et de redynamisation urbaine et entre le 1er janvier 2007 et le 31 décembre 2013 dans les zones d’aide à finalité régionale
 
-<!-- tableau id=p131-t164 pages=131 unite="millions d'euros" -->
+<!-- tableau id=p131-t164 pages=131 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p131-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques
-- **Bénéficiaires 2011 :** 32 200 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1988 / 2010
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2024
-- **Réf. CGI :** 44 sexies
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques
+- **Bénéficiaires 2011** : 32 200 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1988 / 2010
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2024
+- **Réf. CGI** : 44 sexies
 <!-- /champs -->
 
 ###### 230604 Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes (existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2013) et les jeunes entreprises universitaires
 
-<!-- tableau id=p131-t300 pages=131 unite="millions d'euros" -->
+<!-- tableau id=p131-t300 pages=131 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 18 | 19 | 19 |
 <!-- /tableau -->
 
 <!-- champs id=p131-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Augmenter les dépenses de recherche (jeunes entreprises)
-- **Bénéficiaires 2011 :** 600 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2003 / 2011
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 44 sexies A
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Augmenter les dépenses de recherche (jeunes entreprises)
+- **Bénéficiaires 2011** : 600 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2003 / 2011
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 44 sexies A
 <!-- /champs -->
 
 ###### 230605 Exonération du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense
 
-<!-- tableau id=p131-t436 pages=131 unite="millions d'euros" -->
+<!-- tableau id=p131-t436 pages=131 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p131-c03 -->
-- **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
-- **Objectif :** Accompagner la politique de redéploiement des armées
-- **Bénéficiaires 2011 :** 30 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 44 terdecies
+- **Mission et programme** : Défense / Soutien de la politique de la défense (P212)
+- **Objectif** : Accompagner la politique de redéploiement des armées
+- **Bénéficiaires 2011** : 30 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 44 terdecies
 <!-- /champs -->
 
 <!-- p. 132 -->
@@ -6165,61 +6664,67 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 300101 Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d’entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions
 
-<!-- tableau id=p132-t303 pages=132 unite="millions d'euros" -->
+<!-- tableau id=p132-t303 pages=132 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p132-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider les coopératives dans les secteurs agricole, artisanal et du transport
-- **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1948 / 1983
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 207-1-2°, 3° et 3° bis
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider les coopératives dans les secteurs agricole, artisanal et du transport
+- **Missions et programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1948 / 1983
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 207-1-2°, 3° et 3° bis
 <!-- /champs -->
 
 ###### 300102 Exonération des organismes d’HLM et des offices publics d’aménagement et de construction (OPAC)
 
-<!-- tableau id=p132-t458 pages=132 unite="millions d'euros" -->
+<!-- tableau id=p132-t458 pages=132 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 000 | 1 000 | 1 000 |
 <!-- /tableau -->
 
 <!-- champs id=p132-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** 708 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 207-1-4°, 221 bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : 708 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 207-1-4°, 221 bis
 <!-- /champs -->
 
 ###### 300104 Exonération des chambres de commerce maritime
 
-<!-- tableau id=p132-t578 pages=132 unite="millions d'euros" -->
+<!-- tableau id=p132-t578 pages=132 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p132-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Aider le secteur du transport maritime
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1942 / 1942
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** DM
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Aider le secteur du transport maritime
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1942 / 1942
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : DM
 <!-- /champs -->
 
 <!-- p. 133 -->
@@ -6228,100 +6733,110 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 300105 Exonération des sociétés de développement régional pour la partie des bénéfices provenant des produits nets de leur portefeuille ou des plus-values qu’elles réalisent sur la vente des titres ou parts sociales faisant partie de ce portefeuille
 
-<!-- tableau id=p133-t164 pages=133 unite="millions d'euros" -->
+<!-- tableau id=p133-t164 pages=133 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p133-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1955 / 1994
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 208-1° ter
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1955 / 1994
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 208-1° ter
 <!-- /champs -->
 
 ###### 300106 Exonération des sociétés immobilières pour le commerce et l’industrie et des sociétés agréées pour le financement des télécommunications
 
-<!-- tableau id=p133-t300 pages=133 unite="millions d'euros" -->
+<!-- tableau id=p133-t300 pages=133 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p133-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider les entreprises de divers secteurs
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1969 / 1999
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 208-3° quater et 3° quinquies
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider les entreprises de divers secteurs
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1969 / 1999
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 208-3° quater et 3° quinquies
 <!-- /champs -->
 
 ###### 300109 Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l’étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu’ils représentent
 
-<!-- tableau id=p133-t406 pages=133 unite="millions d'euros" -->
+<!-- tableau id=p133-t406 pages=133 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p133-c03 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
-- **Objectif :** Aider les organisations syndicales
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2001 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 207-1-1° bis
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
+- **Objectif** : Aider les organisations syndicales
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2001 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 207-1-1° bis
 <!-- /champs -->
 
 ###### 300110 Exonération des unions d’économie sociale
 
-<!-- tableau id=p133-t542 pages=133 unite="millions d'euros" -->
+<!-- tableau id=p133-t542 pages=133 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p133-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Soutenir l’économie sociale
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 207-1-4° quater
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Soutenir l’économie sociale
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 207-1-4° quater
 <!-- /champs -->
 
 ###### 300111 Exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté
 
-<!-- tableau id=p133-t662 pages=133 unite="millions d'euros" -->
+<!-- tableau id=p133-t662 pages=133 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 17 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p133-c05 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les reprises d’entreprises
-- **Bénéficiaires 2011 :** 655 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1998 / 2008
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 44 septies
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les reprises d’entreprises
+- **Bénéficiaires 2011** : 655 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1998 / 2008
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 44 septies
 <!-- /champs -->
 
 <!-- p. 134 -->
@@ -6332,76 +6847,84 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 300201 Exonération des revenus patrimoniaux des établissements publics scientifiques, d’enseignement et d’assistance pour leurs revenus fonciers agricoles et mobiliers
 
-<!-- tableau id=p134-t180 pages=134 unite="millions d'euros" -->
+<!-- tableau id=p134-t180 pages=134 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p134-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
-- **Objectif :** Augmenter les dépenses de recherche
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1948 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 206-5
+- **Mission et programme** : Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles (P142)
+- **Objectif** : Augmenter les dépenses de recherche
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1948 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 206-5
 <!-- /champs -->
 
 ###### 300203 Exonération des sociétés de capital-risque (SCR)
 
-<!-- tableau id=p134-t286 pages=134 unite="millions d'euros" -->
+<!-- tableau id=p134-t286 pages=134 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p134-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1985 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 208-3° septies
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1985 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 208-3° septies
 <!-- /champs -->
 
 ###### 300204 Exonération d’impôt sur les sociétés de la valeur nette de l’avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d’un bien meuble ou immeuble
 
-<!-- tableau id=p134-t398 pages=134 unite="millions d'euros" -->
+<!-- tableau id=p134-t398 pages=134 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p134-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Harmoniser la situation des personnes qui ont la disposition d’un lieu (appartement meublé, parking…) sous couvert d’une société et celle des personnes ayant la possession directe de ces biens
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1975 / 1975
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 239 octies
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Harmoniser la situation des personnes qui ont la disposition d’un lieu (appartement meublé, parking…) sous couvert d’une société et celle des personnes ayant la possession directe de ces biens
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1975 / 1975
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 239 octies
 <!-- /champs -->
 
 ###### 300205 Exonération des établissements publics et des sociétés d’économie mixte chargés de l’aménagement par une convention contractée, en application du deuxième alinéa de l’article L. 300-4 du code de l’urbanisme ainsi que des sociétés d’habitations à loyer modéré régies par l’article L. 411-2 du code de la construction et de l’habitation, pour les résultats provenant des opérations réalisées dans le cadre d’une zone d’aménagement concerté
 
-<!-- tableau id=p134-t520 pages=134 unite="millions d'euros" -->
+<!-- tableau id=p134-t520 pages=134 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p134-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier public
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1985 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 207-1-6° bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier public
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1985 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 207-1-6° bis
 <!-- /champs -->
 
 <!-- p. 135 -->
@@ -6410,82 +6933,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 300206 Exonérations des produits retirés par les sociétés d’investissements immobiliers cotées, ainsi que par leurs filiales ou des filiales de sociétés de placement à prépondérance immobilière à capital variable ou des filiales conjointes de ces dernières sociétés, et provenant de la location d’immeubles, de la sous-location des immeubles pris en crédit bail ou dont la jouissance a été conférée à titre temporaire par l’Etat, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession
 
-<!-- tableau id=p135-t164 pages=135 unite="millions d'euros" -->
+<!-- tableau id=p135-t164 pages=135 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 840 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p135-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur immobilier
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2002 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 208 C
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur immobilier
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2002 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 208 C
 <!-- /champs -->
 
 ###### 300207 Exonération des sociétés unipersonnelles d’investissement à risque (SUIR)
 
-<!-- tableau id=p135-t316 pages=135 unite="millions d'euros" -->
+<!-- tableau id=p135-t316 pages=135 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p135-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Augmenter les dépenses de recherche
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2008
-- **Fin du fait générateur :** 2008
-- **Fin d'incidence budgétaire :** 2019
-- **Réf. CGI :** 208 D
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Augmenter les dépenses de recherche
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2008
+- **Fin du fait générateur** : 2008
+- **Fin d'incidence budgétaire** : 2019
+- **Réf. CGI** : 208 D
 <!-- /champs -->
 
 ###### 300208 Exonération des établissements publics de recherche, des établissements publics d’enseignement supérieur, des personnes morales créées pour la gestion d’un pôle de recherche et d’enseignement supérieur et des fondations d’utilité publique du secteur de la recherche pour leurs revenus tirés d’activités relevant d’une mission de service public
 
-<!-- tableau id=p135-t436 pages=135 unite="millions d'euros" -->
+<!-- tableau id=p135-t436 pages=135 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p135-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
-- **Objectif :** Augmenter les dépenses de recherche (universités)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 207-1-9°, 10° et 11°
+- **Mission et programme** : Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires (P172)
+- **Objectif** : Augmenter les dépenses de recherche (universités)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 207-1-9°, 10° et 11°
 <!-- /champs -->
 
 ###### 300209 Exonération des droits d’adhésion perçus par les sociétés d’assurance mutuelles
 
-<!-- tableau id=p135-t580 pages=135 unite="millions d'euros" -->
+<!-- tableau id=p135-t580 pages=135 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p135-c04 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Aider le secteur des mutuelles
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1998 / 1998
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 209-IV
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Aider le secteur des mutuelles
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1998 / 1998
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 209-IV
 <!-- /champs -->
 
 <!-- p. 136 -->
@@ -6494,84 +7025,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 300210 Exonération des sociétés de placement à prépondérance immobilière à capital variable (SPPICAV)
 
-<!-- tableau id=p136-t164 pages=136 unite="millions d'euros" -->
+<!-- tableau id=p136-t164 pages=136 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 40 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p136-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Orienter l’épargne vers l’immobilier
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2005 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 208-3° nonies
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Orienter l’épargne vers l’immobilier
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2005 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 208-3° nonies
 <!-- /champs -->
 
 ###### 300211 Exonération en matière d’impôt sur les sociétés des revenus patrimoniaux perçus par les fondations reconnues d’utilité publique et les fonds de dotation au titre des activités non lucratives
 
-<!-- tableau id=p136-t276 pages=136 unite="millions d'euros" -->
+<!-- tableau id=p136-t276 pages=136 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p136-c02 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les organismes sans but lucratif
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2004 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 206-1 bis
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les organismes sans but lucratif
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2004 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 206-1 bis
 <!-- /champs -->
 
 ##### Exonérations géographiques
 
 ###### 300302 Exonération, sur agrément, des bénéfices en cas de création d’activité nouvelle dans les départements d’outre-mer
 
-<!-- tableau id=p136-t412 pages=136 unite="millions d'euros" -->
+<!-- tableau id=p136-t412 pages=136 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p136-c03 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1960 / 1996
-- **Fin du fait générateur :** 2006
-- **Fin d'incidence budgétaire :** 2017
-- **Réf. CGI :** 208 quater
+- **Mission et programme** : Outre-mer / Emploi outre-mer (P138)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1960 / 1996
+- **Fin du fait générateur** : 2006
+- **Fin d'incidence budgétaire** : 2017
+- **Réf. CGI** : 208 quater
 <!-- /champs -->
 
 ###### 300303 Exonération, sur agrément, des bénéfices réinvestis dans l’entreprise pour les sociétés de recherche et d’exploitation minière dans les départements d’outre-mer
 
-<!-- tableau id=p136-t532 pages=136 unite="millions d'euros" -->
+<!-- tableau id=p136-t532 pages=136 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p136-c04 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1960 / 1996
-- **Fin du fait générateur :** 2001
-- **Fin d'incidence budgétaire :** 2032
-- **Réf. CGI :** 1655 bis
+- **Mission et programme** : Outre-mer / Emploi outre-mer (P138)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1960 / 1996
+- **Fin du fait générateur** : 2001
+- **Fin d'incidence budgétaire** : 2032
+- **Réf. CGI** : 1655 bis
 <!-- /champs -->
 
 <!-- p. 137 -->
@@ -6584,61 +7123,67 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 310201 Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de titres de sociétés anonymes dont l’activité exclusive est le financement en capital de certaines oeuvres cinématographiques ou audiovisuelles
 
-<!-- tableau id=p137-t302 pages=137 unite="millions d'euros" -->
+<!-- tableau id=p137-t302 pages=137 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p137-c01 -->
-- **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
-- **Objectif :** Aider le secteur audiovisuel (production)
-- **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1985 / 1985
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 217 septies
+- **Mission et programme** : Culture / Transmission des savoirs et démocratisation de la culture (P224)
+- **Objectif** : Aider le secteur audiovisuel (production)
+- **Missions et programmes à titre subsidiaire** : Culture / Création (P131)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1985 / 1985
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 217 septies
 <!-- /champs -->
 
 ###### 310204 Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de parts de sociétés d’épargne forestière
 
-<!-- tableau id=p137-t449 pages=137 unite="millions d'euros" -->
+<!-- tableau id=p137-t449 pages=137 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p137-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2001 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 217 terdecies
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2001 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 217 terdecies
 <!-- /champs -->
 
 ###### 310205 Amortissement exceptionnel égal à 25 % du montant des sommes versées pour la souscription au capital des sociétés d’investissement régional et des sociétés d’investissement pour le développement rural
 
-<!-- tableau id=p137-t569 pages=137 unite="millions d'euros" -->
+<!-- tableau id=p137-t569 pages=137 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p137-c03 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 2001 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 217 quaterdecies
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 2001 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 217 quaterdecies
 <!-- /champs -->
 
 <!-- p. 138 -->
@@ -6649,83 +7194,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 320102 Prise en compte sur une base réduite des résultats provenant d’exploitations situées dans les départements d’outre-mer. Dispositions applicables jusqu’au 30 décembre 2011
 
-<!-- tableau id=p138-t286 pages=138 unite="millions d'euros" -->
+<!-- tableau id=p138-t286 pages=138 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 185 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p138-c01 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2011
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 217 bis
+- **Mission et programme** : Outre-mer / Emploi outre-mer (P138)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2011
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 217 bis
 <!-- /champs -->
 
 ##### 320105 Taxation à un taux réduit des produits de titres de créances négociables sur un marché réglementé, perçus par des organismes sans but lucratif
 
-<!-- tableau id=p138-t407 pages=138 unite="millions d'euros" -->
+<!-- tableau id=p138-t407 pages=138 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p138-c02 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les organismes sans but lucratif
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1951 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 219 bis
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les organismes sans but lucratif
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1951 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 219 bis
 <!-- /champs -->
 
 ##### 320108 Taxation à un taux réduit de certains revenus de capitaux mobiliers perçus par les caisses de retraite et de prévoyance
 
-<!-- tableau id=p138-t546 pages=138 unite="millions d'euros" -->
+<!-- tableau id=p138-t546 pages=138 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p138-c03 -->
-- **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
-- **Objectif :** Favoriser le secteur de l’assurance-retraite et prévoyance
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1968 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 219 quater
+- **Mission et programme** : Économie / Stratégie économique et fiscale (P305)
+- **Objectif** : Favoriser le secteur de l’assurance-retraite et prévoyance
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1968 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 219 quater
 <!-- /champs -->
 
 ##### 320111 Crédit d’impôt pour l’investissement en faveur des sociétés créées dans certains secteurs de la région Nord-Pas-de-Calais
 
-<!-- tableau id=p138-t666 pages=138 unite="millions d'euros" -->
+<!-- tableau id=p138-t666 pages=138 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p138-c04 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1992 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 220 septies
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1992 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 220 septies
 <!-- /champs -->
 
 <!-- p. 139 -->
@@ -6734,82 +7287,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 320113 Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d’outre-mer et des souscriptions au capital de sociétés qui réalisent de tels investissements. Dispositions applicables jusqu’au 31 décembre 2017
 
-<!-- tableau id=p139-t164 pages=139 unite="millions d'euros" -->
+<!-- tableau id=p139-t164 pages=139 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 175 | 180 | 180 |
 <!-- /tableau -->
 
 <!-- champs id=p139-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 2 500 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1985 / 2009
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 217 undecies, 217 duodecies
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 2 500 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1985 / 2009
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 217 undecies, 217 duodecies
 <!-- /champs -->
 
 ##### 320115 Non-assujetissement à l’impôt sur les sociétés des résultats des activités des associations conventionnées (art L. 5132-7 du code du travail) et des associations agréées de services aux personnes (art L. 7232-1 du code du travail) et taxation au taux réduit des revenus de leur patrimoine foncier, agricole et mobilier
 
-<!-- tableau id=p139-t292 pages=139 unite="millions d'euros" -->
+<!-- tableau id=p139-t292 pages=139 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p139-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Développer les emplois de service à la personne
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1987 / 1998
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 206-5 bis
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Développer les emplois de service à la personne
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1987 / 1998
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 206-5 bis
 <!-- /champs -->
 
 ##### 320116 Franchise d’impôt sur les sociétés pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n’excèdent pas 60 000 €
 
-<!-- tableau id=p139-t455 pages=139 unite="millions d'euros" -->
+<!-- tableau id=p139-t455 pages=139 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p139-c03 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les organismes sans but lucratif
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1948 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 206-1 bis
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les organismes sans but lucratif
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1948 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 206-1 bis
 <!-- /champs -->
 
 ##### 320118 Réduction d’impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l’achat de Trésors Nationaux et autres biens culturels spécifiques
 
-<!-- tableau id=p139-t572 pages=139 unite="millions d'euros" -->
+<!-- tableau id=p139-t572 pages=139 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 15 | 16 | 16 |
 <!-- /tableau -->
 
 <!-- champs id=p139-c04 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
-- **Bénéficiaires 2011 :** 42 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2002 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 238 bis-0 A
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider l’acquisition d’oeuvres par les institutions culturelles
+- **Bénéficiaires 2011** : 42 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2002 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 238 bis-0 A
 <!-- /champs -->
 
 <!-- p. 140 -->
@@ -6818,83 +7379,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 320119 Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires
 
-<!-- tableau id=p140-t164 pages=140 unite="millions d'euros" -->
+<!-- tableau id=p140-t164 pages=140 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 150 | 30 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p140-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
-- **Objectif :** Aider le secteur du transport maritime
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2002 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 209-0 B
+- **Mission et programme** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
+- **Objectif** : Aider le secteur du transport maritime
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2002 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 209-0 B
 <!-- /champs -->
 
 ##### 320121 Crédit d’impôt pour dépenses de production d’oeuvres cinématographiques
 
-<!-- tableau id=p140-t292 pages=140 unite="millions d'euros" -->
+<!-- tableau id=p140-t292 pages=140 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 57 | 59 | 59 |
 <!-- /tableau -->
 
 <!-- champs id=p140-c02 -->
-- **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
-- **Objectif :** Aider le secteur audiovisuel (production)
-- **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2003 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 220 sexies, 220 F
+- **Mission et programme** : Culture / Transmission des savoirs et démocratisation de la culture (P224)
+- **Objectif** : Aider le secteur audiovisuel (production)
+- **Missions et programmes à titre subsidiaire** : Culture / Création (P131)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2003 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 220 sexies, 220 F
 <!-- /champs -->
 
 ##### 320122 Déduction pour les groupements d’employeurs des sommes inscrites à un compte d’affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales
 
-<!-- tableau id=p140-t423 pages=140 unite="millions d'euros" -->
+<!-- tableau id=p140-t423 pages=140 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p140-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 214-1-8°
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 214-1-8°
 <!-- /champs -->
 
 ##### 320123 Imposition au taux réduit de 19% de certaines plus-values sur cession d’immeubles, de droits réels immobiliers ou de titres de SPI à une SIIC, SPPICAV ou leurs filiales, ainsi qu’à une SCPI réalisée avant le 31 décembre 2011 ou, sous certaines conditions, à une société de crédit-bail pour les plus-values réalisées entre le 1er janvier et le 31 décembre 2011.
 
-<!-- tableau id=p140-t551 pages=140 unite="millions d'euros" -->
+<!-- tableau id=p140-t551 pages=140 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 130 | 350 | - |
 <!-- /tableau -->
 
 <!-- champs id=p140-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur immobilier
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2004 / 2010
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 210 E-I, II et V
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur immobilier
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2004 / 2010
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 210 E-I, II et V
 <!-- /champs -->
 
 <!-- p. 141 -->
@@ -6903,103 +7472,113 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 320125 Imposition au taux de 19 % des plus-values de cessions de biens immobiliers ou de titres de sociétés à prépondérance immobilière à des bailleurs sociaux réalisée avant le 31 décembre 2011
 
-<!-- tableau id=p141-t164 pages=141 unite="millions d'euros" -->
+<!-- tableau id=p141-t164 pages=141 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 160 | - |
 <!-- /tableau -->
 
 <!-- champs id=p141-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2009
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 210 E-III et V
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2009
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 210 E-III et V
 <!-- /champs -->
 
 ##### 320126 Amortissement exceptionnel égal à 50 % de la souscription au capital de société d’approvisionnement en électricité
 
-<!-- tableau id=p141-t292 pages=141 unite="millions d'euros" -->
+<!-- tableau id=p141-t292 pages=141 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
 
 <!-- champs id=p141-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider le secteur de la production électrique
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2008
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 217 quindecies, 238 bis HV à HZ
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider le secteur de la production électrique
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2008
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 217 quindecies, 238 bis HV à HZ
 <!-- /champs -->
 
 ##### 320128 Crédit d’impôt pour la production phonographique
 
-<!-- tableau id=p141-t420 pages=141 unite="millions d'euros" -->
+<!-- tableau id=p141-t420 pages=141 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p141-c03 -->
-- **Mission et programme :** Culture / Création (P131)
-- **Objectif :** Aider le secteur artistique (industrie musicale)
-- **Bénéficiaires 2011 :** 28 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2009
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 220 octies, 220 Q, 223 O-1-q
+- **Mission et programme** : Culture / Création (P131)
+- **Objectif** : Aider le secteur artistique (industrie musicale)
+- **Bénéficiaires 2011** : 28 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2009
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 220 octies, 220 Q, 223 O-1-q
 <!-- /champs -->
 
 ##### 320129 Crédit d’impôt pour dépenses de production d’oeuvres audiovisuelles
 
-<!-- tableau id=p141-t532 pages=141 unite="millions d'euros" -->
+<!-- tableau id=p141-t532 pages=141 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p141-c04 -->
-- **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
-- **Objectif :** Aider le secteur audiovisuel (production)
-- **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2004 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 220 sexies, 220 F
+- **Mission et programme** : Culture / Transmission des savoirs et démocratisation de la culture (P224)
+- **Objectif** : Aider le secteur audiovisuel (production)
+- **Missions et programmes à titre subsidiaire** : Culture / Création (P131)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2004 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 220 sexies, 220 F
 <!-- /champs -->
 
 ##### 320131 Réduction d’impôt pour souscription au capital des sociétés de presse
 
-<!-- tableau id=p141-t663 pages=141 unite="millions d'euros" -->
+<!-- tableau id=p141-t663 pages=141 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p141-c05 -->
-- **Mission et programme :** Médias, livre et industries culturelles / Presse (P180)
-- **Objectif :** Aider le secteur de la presse
-- **Bénéficiaires 2011 :** 50 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 220 undecies
+- **Mission et programme** : Médias, livre et industries culturelles / Presse (P180)
+- **Objectif** : Aider le secteur de la presse
+- **Bénéficiaires 2011** : 50 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 220 undecies
 <!-- /champs -->
 
 <!-- p. 142 -->
@@ -7008,83 +7587,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 320132 Réserve spéciale de solvabilité constituée par les mutuelles et unions régies par le Code de la mutualité et les institutions de prévoyance régies par les dispositions du Code de la sécurité sociale ou du Code rural à hauteur d’une fraction dégressive de leur résultat imposable des exercices ouverts entre 2009 et 2013.
 
-<!-- tableau id=p142-t164 pages=142 unite="millions d'euros" -->
+<!-- tableau id=p142-t164 pages=142 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | - | 225 |
 <!-- /tableau -->
 
 <!-- champs id=p142-c01 -->
-- **Mission et programme :** Santé / Protection maladie (P183)
-- **Objectif :** Aider le secteur de l’assurance mutualiste
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2010
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 217 septdecies
+- **Mission et programme** : Santé / Protection maladie (P183)
+- **Objectif** : Aider le secteur de l’assurance mutualiste
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2010
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 217 septdecies
 <!-- /champs -->
 
 ##### 320134 Crédit d’impôt pour le rachat des entreprises par les salariés
 
-<!-- tableau id=p142-t300 pages=142 unite="millions d'euros" -->
+<!-- tableau id=p142-t300 pages=142 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p142-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les reprises d’entreprises par leurs salariés
-- **Bénéficiaires 2011 :** 20 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 220 nonies, 220 R, 223 O-1-r
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les reprises d’entreprises par leurs salariés
+- **Bénéficiaires 2011** : 20 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 220 nonies, 220 R, 223 O-1-r
 <!-- /champs -->
 
 ##### 320135 Crédit d’impôt pour les entreprises de création de jeux vidéos
 
-<!-- tableau id=p142-t412 pages=142 unite="millions d'euros" -->
+<!-- tableau id=p142-t412 pages=142 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 8 | 7 | 12 |
 <!-- /tableau -->
 
 <!-- champs id=p142-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur audiovisuel
-- **Missions et programmes à titre subsidiaire :** Culture / Création (P131)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2007 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 220 terdecies, 220 X, 223 O-1-w
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur audiovisuel
+- **Missions et programmes à titre subsidiaire** : Culture / Création (P131)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2007 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 220 terdecies, 220 X, 223 O-1-w
 <!-- /champs -->
 
 ##### 320137 Imposition au taux réduit de 16,5 % (19 % à compter du 1er janvier 2009) des plus-values déclarées par les organismes en charge du logement social lors de la cession d’immeubles réalisée avant le 31 décembre 2010 si les sommes sont employées dans un délai de 3 ans dans des logements locatifs sociaux (construction, acquisition, réhabilitation)
 
-<!-- tableau id=p142-t543 pages=142 unite="millions d'euros" -->
+<!-- tableau id=p142-t543 pages=142 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p142-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2008
-- **Fin du fait générateur :** 2010
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 210 E-IV et V
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2008
+- **Fin du fait générateur** : 2010
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 210 E-IV et V
 <!-- /champs -->
 
 <!-- p. 143 -->
@@ -7093,80 +7680,88 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 320138 Déduction de la part des excédents mis en réserves impartageables par les sociétés coopératives d’intérêt collectif
 
-<!-- tableau id=p143-t164 pages=143 unite="millions d'euros" -->
+<!-- tableau id=p143-t164 pages=143 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p143-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser le renforcement des fonds propres des sociétés coopératives d’intérêt collectif
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 209-VIII
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser le renforcement des fonds propres des sociétés coopératives d’intérêt collectif
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 209-VIII
 <!-- /champs -->
 
 ##### 320139 Taxation au taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets
 
-<!-- tableau id=p143-t292 pages=143 unite="millions d'euros" -->
+<!-- tableau id=p143-t292 pages=143 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 850 | 680 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p143-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
-- **Objectif :** Augmenter les cessions de licences et brevets
-- **Bénéficiaires 2011 :** 150 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1991 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 219-1-a quater
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche et enseignement supérieur en matière économique et industrielle (P192)
+- **Objectif** : Augmenter les cessions de licences et brevets
+- **Bénéficiaires 2011** : 150 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1991 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 219-1-a quater
 <!-- /champs -->
 
 ##### 320140 Crédit d’impôt pour dépenses de production d’oeuvres cinématographiques et audiovisuelles engagées par des entreprises de production exécutives
 
-<!-- tableau id=p143-t420 pages=143 unite="millions d'euros" -->
+<!-- tableau id=p143-t420 pages=143 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 4 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p143-c03 -->
-- **Mission et programme :** Culture / Transmission des savoirs et démocratisation de la culture (P224)
-- **Objectif :** Aider le secteur audiovisuel (production)
-- **Bénéficiaires 2011 :** 7 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2009
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 220 quaterdecies, 220 Z bis, 223 O-1-z
+- **Mission et programme** : Culture / Transmission des savoirs et démocratisation de la culture (P224)
+- **Objectif** : Aider le secteur audiovisuel (production)
+- **Bénéficiaires 2011** : 7 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2009
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 220 quaterdecies, 220 Z bis, 223 O-1-z
 <!-- /champs -->
 
 ##### 320141 Imposition au taux réduit de 19% des plus-values de cession d’immeubles à usage professionnel (bureaux et locaux commerciaux) au profit d’une société immobilière spécialisée, d’une société soumise à l’impôt sur les sociétés dans les conditions de droit commun ou d’un organisme de logement social, sous réserve que le cessionnaire s’engage à transformer ces immeubles en local d’habitation dans un délai de 3 ans
 
-<!-- tableau id=p143-t540 pages=143 unite="millions d'euros" -->
+<!-- tableau id=p143-t540 pages=143 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | - | - | nc |
 <!-- /tableau -->
 
 <!-- champs id=p143-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Développement et amélioration de l’offre de logement
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 210F
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Développement et amélioration de l’offre de logement
+- **Bénéficiaires 2011** : 0 entreprises
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 210F
 <!-- /champs -->
 
 <!-- p. 144 -->
@@ -7177,42 +7772,46 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 330103 Régime du bénéfice mondial ou consolidé. Application sur agrément, de l’impôt sur les sociétés de l’ensemble des résultats des exploitations françaises et étrangères sous déduction des prélèvements étrangers
 
-<!-- tableau id=p144-t286 pages=144 unite="millions d'euros" -->
+<!-- tableau id=p144-t286 pages=144 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 583 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p144-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Accompagner le développement international des entreprises
-- **Bénéficiaires 2011 :** 4 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1965 / 2011
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2010
-- **Réf. CGI :** 209 quinquies
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Accompagner le développement international des entreprises
+- **Bénéficiaires 2011** : 4 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1965 / 2011
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2010
+- **Réf. CGI** : 209 quinquies
 <!-- /champs -->
 
 ##### 330106 Imputation des déficits réalisés par une succursale ou une filiale situées à l’étranger par une PME française
 
-<!-- tableau id=p144-t415 pages=144 unite="millions d'euros" -->
+<!-- tableau id=p144-t415 pages=144 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p144-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Accompagner le développement international des entreprises
-- **Bénéficiaires 2011 :** 370 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 209 C
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Accompagner le développement international des entreprises
+- **Bénéficiaires 2011** : 370 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 209 C
 <!-- /champs -->
 
 <!-- p. 145 -->
@@ -7227,78 +7826,86 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 400101 Exonération des biens professionnels
 
-<!-- tableau id=p145-t303 pages=145 unite="millions d'euros" -->
+<!-- tableau id=p145-t303 pages=145 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p145-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les dirigeants d’entreprise
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1981 / 1999
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 A, 885 N à 885 R
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les dirigeants d’entreprise
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1981 / 1999
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 A, 885 N à 885 R
 <!-- /champs -->
 
 ###### 400107 Exonération des placements financiers des personnes physiques qui n’ont pas en France de domicile fiscal
 
-<!-- tableau id=p145-t393 pages=145 unite="millions d'euros" -->
+<!-- tableau id=p145-t393 pages=145 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 40 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p145-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne (P145)
-- **Objectif :** Encourager les placements des non-résidents dans l’économie française
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1981 / 1998
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 L
+- **Mission et programme** : Engagements financiers de l’État / Épargne (P145)
+- **Objectif** : Encourager les placements des non-résidents dans l’économie française
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1981 / 1998
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 L
 <!-- /champs -->
 
 ###### 400108 Exonération partielle des bois et forêts et des parts d’intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
-<!-- tableau id=p145-t513 pages=145 unite="millions d'euros" -->
+<!-- tableau id=p145-t513 pages=145 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 46 | 21 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p145-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1981 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 D, 885 H
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1981 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 D, 885 H
 <!-- /champs -->
 
 ###### 400109 Exonération des objets d’antiquité, d’art ou de collection, des droits de propriété littéraire et artistique et des droits de propriété industrielle pour leur inventeur
 
-<!-- tableau id=p145-t633 pages=145 unite="millions d'euros" -->
+<!-- tableau id=p145-t633 pages=145 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p145-c04 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider le secteur artistique
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1981 / 1999
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 I
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider le secteur artistique
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1981 / 1999
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 I
 <!-- /champs -->
 
 <!-- p. 146 -->
@@ -7307,104 +7914,114 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 400110 Exonération des titres reçus en contrepartie de la souscription au capital de certaines petites et moyennes entreprises
 
-<!-- tableau id=p146-t164 pages=146 unite="millions d'euros" -->
+<!-- tableau id=p146-t164 pages=146 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 15 | 5 | 14 |
 <!-- /tableau -->
 
 <!-- champs id=p146-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital des PME
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2003 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 I ter
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital des PME
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2003 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 I ter
 <!-- /champs -->
 
 ###### 400111 Exonération partielle des parts ou actions de sociétés objets d’un engagement collectif de conservation
 
-<!-- tableau id=p146-t284 pages=146 unite="millions d'euros" -->
+<!-- tableau id=p146-t284 pages=146 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 190 | 70 | 170 |
 <!-- /tableau -->
 
 <!-- champs id=p146-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital des entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2003 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 I bis
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital des entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2003 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 I bis
 <!-- /champs -->
 
 ###### 400112 Exonération partielle des titres détenus par les salariés et mandataires sociaux
 
-<!-- tableau id=p146-t404 pages=146 unite="millions d'euros" -->
+<!-- tableau id=p146-t404 pages=146 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 131 | 39 | 120 |
 <!-- /tableau -->
 
 <!-- champs id=p146-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne des mandataires sociaux et des salariés vers le capital de leur entreprise
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 I quater
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne des mandataires sociaux et des salariés vers le capital de leur entreprise
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 I quater
 <!-- /champs -->
 
 ###### 400113 Limitation de l’imposition à l’ISF à raison des seuls biens situés en France des personnes qui n’ont pas été fiscalement domiciliées en France au cours des cinq années civiles précédant celle au cours de laquelle elles ont élu domicile en France
 
-<!-- tableau id=p146-t524 pages=146 unite="millions d'euros" -->
+<!-- tableau id=p146-t524 pages=146 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p146-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Renforcer l’attractivité du territoire
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 A-1°
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Renforcer l’attractivité du territoire
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 A-1°
 <!-- /champs -->
 
 ##### Réductions des droits
 
 ###### 400201 Réduction de droits en raison du nombre d’enfants du déclarant
 
-<!-- tableau id=p146-t668 pages=146 unite="millions d'euros" -->
+<!-- tableau id=p146-t668 pages=146 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 12 | 21 | 21 |
 <!-- /tableau -->
 
 <!-- champs id=p146-c05 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
-- **Objectif :** Aider les familles
-- **Bénéficiaires 2011 :** 48 800 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1988 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 V
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106)
+- **Objectif** : Aider les familles
+- **Bénéficiaires 2011** : 48 800 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1988 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 V
 <!-- /champs -->
 
 <!-- p. 147 -->
@@ -7413,65 +8030,71 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 400202 Réduction d’impôt au titre des investissements au capital des PME
 
-<!-- tableau id=p147-t164 pages=147 unite="millions d'euros" -->
+<!-- tableau id=p147-t164 pages=147 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 482 | 320 | 482 |
 <!-- /tableau -->
 
 <!-- champs id=p147-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital des PME
-- **Bénéficiaires 2011 :** 50 500 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2007 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885-0 V bis-I, II, III et IV
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital des PME
+- **Bénéficiaires 2011** : 50 500 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2007 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885-0 V bis-I, II, III et IV
 <!-- /champs -->
 
 ###### 400203 Réduction d’impôt au titre de certains dons
 
-<!-- tableau id=p147-t276 pages=147 unite="millions d'euros" -->
+<!-- tableau id=p147-t276 pages=147 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 86 | 80 | 86 |
 <!-- /tableau -->
 
 <!-- champs id=p147-c02 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les associations d’intérêt général
-- **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
-- **Bénéficiaires 2011 :** 25 100 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2007 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885-0 V bis A-I, II, IV et V
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les associations d’intérêt général
+- **Missions et programmes à titre subsidiaire** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
+- **Bénéficiaires 2011** : 25 100 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2007 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885-0 V bis A-I, II, IV et V
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 400301 Prise en compte des stocks de vins et d’alcools pour leur valeur comptable
 
-<!-- tableau id=p147-t423 pages=147 unite="millions d'euros" -->
+<!-- tableau id=p147-t423 pages=147 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p147-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1981 / 1988
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 T
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1981 / 1988
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 T
 <!-- /champs -->
 
 <!-- p. 148 -->
@@ -7482,43 +8105,47 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 420106 Exonération de l’imposition forfaitaire annuelle des sociétés exonérées d’impôt sur les sociétés qui exercent la totalité de leur activité dans les zones franches urbaines ou en Corse
 
-<!-- tableau id=p148-t286 pages=148 unite="millions d'euros" -->
+<!-- tableau id=p148-t286 pages=148 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p148-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Missions et programmes à titre subsidiaire :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1983 / 2010
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 223 nonies
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Missions et programmes à titre subsidiaire** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1983 / 2010
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 223 nonies
 <!-- /champs -->
 
 ##### 420107 Exonération de l’imposition forfaitaire annuelle pour les entreprises nouvelles exonérées d’impôt sur les sociétés, certaines sociétés pour leurs trois premières années d’activité et les sociétés en liquidation judiciaire
 
-<!-- tableau id=p148-t426 pages=148 unite="millions d'euros" -->
+<!-- tableau id=p148-t426 pages=148 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 11 | 11 | 11 |
 <!-- /tableau -->
 
 <!-- champs id=p148-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les entreprises récentes ou en difficultés
-- **Bénéficiaires 2011 :** 600 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1985 / 2010
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 223 nonies, 223 septies avant dernier et dernier alinéas
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les entreprises récentes ou en difficultés
+- **Bénéficiaires 2011** : 600 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1985 / 2010
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 223 nonies, 223 septies avant dernier et dernier alinéas
 <!-- /champs -->
 
 <!-- p. 149 -->
@@ -7531,42 +8158,46 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 500101 Exonération de droits d’enregistrement et de timbre des sociétés coopératives agricoles de céréales, d’insémination artificielle et d’utilisation de matériel agricole
 
-<!-- tableau id=p149-t287 pages=149 unite="millions d'euros" -->
+<!-- tableau id=p149-t287 pages=149 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p149-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider les coopératives du secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1936 / 1982
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1030, 1031
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider les coopératives du secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1936 / 1982
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1030, 1031
 <!-- /champs -->
 
 ##### 500102 Réduction de 50 % des tarifs des droits d’enregistrement et de timbre en Guyane
 
-<!-- tableau id=p149-t415 pages=149 unite="millions d'euros" -->
+<!-- tableau id=p149-t415 pages=149 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p149-c02 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1998 / 1999
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1043 A
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1998 / 1999
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1043 A
 <!-- /champs -->
 
 <!-- p. 150 -->
@@ -7577,22 +8208,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 510101 Exonération des mutations à titre gratuit ou onéreux portant sur des oeuvres d’art, livres, objets de collection ou documents de haute valeur artistique ou historique et agréés, dont le nouveau propriétaire fait don à l’Etat
 
-<!-- tableau id=p150-t286 pages=150 unite="millions d'euros" -->
+<!-- tableau id=p150-t286 pages=150 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p150-c01 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
-- **Bénéficiaires 2011 :** 0 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1968 / 1968
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1131
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider l’acquisition d’oeuvres par les institutions culturelles
+- **Bénéficiaires 2011** : 0 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1968 / 1968
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1131
 <!-- /champs -->
 
 <!-- p. 151 -->
@@ -7605,77 +8238,85 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 520104 Exonération des mutations en faveur de certaines collectivités locales, de certains organismes ou établissements publics ou d’utilité publique
 
-<!-- tableau id=p151-t302 pages=151 unite="millions d'euros" -->
+<!-- tableau id=p151-t302 pages=151 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p151-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider certains organismes publics et collectivités locales
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1923 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 794, 795-2°, 4°, 5°, 11° et 14°
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider certains organismes publics et collectivités locales
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1923 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 794, 795-2°, 4°, 5°, 11° et 14°
 <!-- /champs -->
 
 ###### 520105 Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature
 
-<!-- tableau id=p151-t419 pages=151 unite="millions d'euros" -->
+<!-- tableau id=p151-t419 pages=151 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p151-c02 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider les propriétaires à protéger le patrimoine culturel privé
-- **Bénéficiaires 2011 :** 3 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1988 / 1994
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 795 A
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider les propriétaires à protéger le patrimoine culturel privé
+- **Bénéficiaires 2011** : 3 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1988 / 1994
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 795 A
 <!-- /champs -->
 
 ###### 520107 Exonération sous certaines conditions et dans certaines limites des immeubles neufs acquis entre le 1er juin 1993 et le 31 décembre 1994 ou entre le 1er août et le 31 décembre 1995, et des immeubles anciens acquis entre le 1er août 1995 et le 31 décembre 1996
 
-<!-- tableau id=p151-t539 pages=151 unite="millions d'euros" -->
+<!-- tableau id=p151-t539 pages=151 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p151-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Création / modification :** 1993 / 2000
-- **Fin du fait générateur :** 1996
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 793-2-4° à 6°, 793 ter
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Création / modification** : 1993 / 2000
+- **Fin du fait générateur** : 1996
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 793-2-4° à 6°, 793 ter
 <!-- /champs -->
 
 ###### 520108 Exonération de droits de mutation pour les successions des victimes d’opérations militaires ou d’actes de terrorisme
 
-<!-- tableau id=p151-t653 pages=151 unite="millions d'euros" -->
+<!-- tableau id=p151-t653 pages=151 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p151-c04 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
-- **Objectif :** Aider la famille des victimes d’opérations militaires ou d’actes de terrorisme
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1939 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 796-I-1° à 8°
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
+- **Objectif** : Aider la famille des victimes d’opérations militaires ou d’actes de terrorisme
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1939 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 796-I-1° à 8°
 <!-- /champs -->
 
 <!-- p. 152 -->
@@ -7684,82 +8325,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 520109 Exonération partielle de droits de mutation des bois et forêts, des parts d’intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
-<!-- tableau id=p152-t164 pages=152 unite="millions d'euros" -->
+<!-- tableau id=p152-t164 pages=152 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p152-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Bonne
-- **Création / modification :** 1959 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 793-1-3° et 4°, 793-2-2° et 3°, 793 bis et 848 bis
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Bonne
+- **Création / modification** : 1959 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 793-1-3° et 4°, 793-2-2° et 3°, 793 bis et 848 bis
 <!-- /champs -->
 
 ###### 520110 Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d’entreprises exploitées sous la forme individuelle ou détenues sous forme sociale
 
-<!-- tableau id=p152-t300 pages=152 unite="millions d'euros" -->
+<!-- tableau id=p152-t300 pages=152 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
 <!-- champs id=p152-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les reprises d’entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1999 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 787 B, 787 C
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les reprises d’entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1999 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 787 B, 787 C
 <!-- /champs -->
 
 ###### 520111 Exonération des dons et legs consentis à des associations d’utilité publique de protection de l’environnement et de défense des animaux
 
-<!-- tableau id=p152-t420 pages=152 unite="millions d'euros" -->
+<!-- tableau id=p152-t420 pages=152 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p152-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer (P217)
-- **Objectif :** Aider les associations de protection de l’environnement ou des animaux
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1923 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 795
+- **Mission et programme** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer (P217)
+- **Objectif** : Aider les associations de protection de l’environnement ou des animaux
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1923 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 795
 <!-- /champs -->
 
 ###### 520112 Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse
 
-<!-- tableau id=p152-t556 pages=152 unite="millions d'euros" -->
+<!-- tableau id=p152-t556 pages=152 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p152-c04 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2002 / 2008
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 1135 bis
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2002 / 2008
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 1135 bis
 <!-- /champs -->
 
 <!-- p. 153 -->
@@ -7768,84 +8417,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 520114 Abattement sur la part nette de l’héritier à concurrence du montant des dons effectués au profit de fondations, de certaines associations, de certains organismes reconnus d’utilité publique, des organismes mentionnés à l’article 794 du C.G.I., de l’Etat et de ses établissements publics
 
-<!-- tableau id=p153-t164 pages=153 unite="millions d'euros" -->
+<!-- tableau id=p153-t164 pages=153 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p153-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les organismes d’utilité publique
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1973 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 788-III
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les organismes d’utilité publique
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1973 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 788-III
 <!-- /champs -->
 
 ###### 520116 Exonération de droits de mutation des successions des sapeurs-pompiers décédés en opération de secours
 
-<!-- tableau id=p153-t311 pages=153 unite="millions d'euros" -->
+<!-- tableau id=p153-t311 pages=153 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p153-c02 -->
-- **Mission et programme :** Sécurité civile / Intervention des services opérationnels (P161)
-- **Objectif :** Aider les sapeurs-pompiers
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2004 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 796-I-8°
+- **Mission et programme** : Sécurité civile / Intervention des services opérationnels (P161)
+- **Objectif** : Aider les sapeurs-pompiers
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2004 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 796-I-8°
 <!-- /champs -->
 
 ###### 520118 Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
-<!-- tableau id=p153-t431 pages=153 unite="millions d'euros" -->
+<!-- tableau id=p153-t431 pages=153 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p153-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
-- **Objectif :** Favoriser la transmission des biens situés dans les espaces naturels protégés
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 793-2-7°
+- **Mission et programme** : Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
+- **Objectif** : Favoriser la transmission des biens situés dans les espaces naturels protégés
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 793-2-7°
 <!-- /champs -->
 
 ###### 520121 Exonération au bénéfice du donataire des dons ouvrant droit, pour le donateur, à la réduction d’impôt de solidarité sur la fortune
 
-<!-- tableau id=p153-t584 pages=153 unite="millions d'euros" -->
+<!-- tableau id=p153-t584 pages=153 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p153-c04 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les organismes d’intérêt général
-- **Missions et programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 757 C
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les organismes d’intérêt général
+- **Missions et programmes à titre subsidiaire** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire (P150)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 757 C
 <!-- /champs -->
 
 <!-- p. 154 -->
@@ -7854,88 +8511,96 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 520122 Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l’accomplissement de leur mission
 
-<!-- tableau id=p154-t164 pages=154 unite="millions d'euros" -->
+<!-- tableau id=p154-t164 pages=154 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p154-c01 -->
-- **Mission et programme :** Sécurité / Police nationale (P176)
-- **Objectif :** Aider les familles des policiers, gendarmes et agents des douanes décédés
-- **Missions et programmes à titre subsidiaire :** Sécurité / Gendarmerie nationale (P152)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 796-I-9° et 10°
+- **Mission et programme** : Sécurité / Police nationale (P176)
+- **Objectif** : Aider les familles des policiers, gendarmes et agents des douanes décédés
+- **Missions et programmes à titre subsidiaire** : Sécurité / Gendarmerie nationale (P152)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 796-I-9° et 10°
 <!-- /champs -->
 
 ##### Abattements
 
 ###### 520201 Abattement effectué sur l’actif taxable aux droits de mutation revenant à tout héritier, légataire ou donataire handicapé physique ou mental
 
-<!-- tableau id=p154-t319 pages=154 unite="millions d'euros" -->
+<!-- tableau id=p154-t319 pages=154 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 80 | 80 | 80 |
 <!-- /tableau -->
 
 <!-- champs id=p154-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes handicapées
-- **Bénéficiaires 2011 :** 9 300 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1968 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 779-II
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes handicapées
+- **Bénéficiaires 2011** : 9 300 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1968 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 779-II
 <!-- /champs -->
 
 ###### 520209 Abattement de 300 000 € sur la valeur du fonds ou de la clientèle d’une entreprise individuelle ou de parts ou actions de société pour la liquidation des droits de mutation à titre gratuit en cas de donations aux salariés
 
-<!-- tableau id=p154-t439 pages=154 unite="millions d'euros" -->
+<!-- tableau id=p154-t439 pages=154 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p154-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la transmission d’entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 790 A
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la transmission d’entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 790 A
 <!-- /champs -->
 
 ##### Réductions de droits
 
 ###### 520302 Réduction de droits en raison de la qualité du donataire ou de l’héritier (mutilé, etc.)
 
-<!-- tableau id=p154-t582 pages=154 unite="millions d'euros" -->
+<!-- tableau id=p154-t582 pages=154 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p154-c04 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
-- **Objectif :** Aider les anciens combattants
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1949 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 777 (2e al.), 778, 782
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Reconnaissance et réparation en faveur du monde combattant (P169)
+- **Objectif** : Aider les anciens combattants
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1949 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 777 (2e al.), 778, 782
 <!-- /champs -->
 
 <!-- p. 155 -->
@@ -7946,20 +8611,22 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 520401 Déduction de l’actif successoral des rentes ou indemnités versées ou dues en réparation de dommages corporels liés à un accident ou une maladie
 
-<!-- tableau id=p155-t180 pages=155 unite="millions d'euros" -->
+<!-- tableau id=p155-t180 pages=155 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p155-c01 -->
-- **Mission et programme :** Santé / Protection maladie (P183)
-- **Objectif :** Aider les personnes victimes d’accidents et de maladies
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Création / modification :** 1992 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 775 bis
+- **Mission et programme** : Santé / Protection maladie (P183)
+- **Objectif** : Aider les personnes victimes d’accidents et de maladies
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Création / modification** : 1992 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 775 bis
 <!-- /champs -->
 
 <!-- p. 156 -->
@@ -7972,63 +8639,69 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 530101 Exonération des transferts de biens de toute nature opérés entre organismes HLM et sociétés de crédit immobilier ou leurs unions et les organismes bénéficiant de l’agrément maîtrise d’ouvrage (article L. 365-2 du code de la construction et de l’habitation) en matière de droit proportionnel
 
-<!-- tableau id=p156-t302 pages=156 unite="millions d'euros" -->
+<!-- tableau id=p156-t302 pages=156 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p156-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1963 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1051-1°
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1963 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1051-1°
 <!-- /champs -->
 
 ###### 530102 Application d’un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d’intérêt public au profit d’un établissement reconnu d’utilité publique effectuée dans un but d’intérêt général ou de bonne administration
 
-<!-- tableau id=p156-t438 pages=156 unite="millions d'euros" -->
+<!-- tableau id=p156-t438 pages=156 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p156-c02 -->
-- **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
-- **Objectif :** Favoriser les dons aux organismes d’intérêt général
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1969 / 1996
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1020
+- **Mission et programme** : Économie / Stratégie économique et fiscale (P305)
+- **Objectif** : Favoriser les dons aux organismes d’intérêt général
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1969 / 1996
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1020
 <!-- /champs -->
 
 ##### Mutations de biens meubles
 
 ###### 530202 Exonération des acquisitions d’actions de sociétés d’économie mixte par les collectivités locales
 
-<!-- tableau id=p156-t579 pages=156 unite="millions d'euros" -->
+<!-- tableau id=p156-t579 pages=156 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 13 | 13 | 13 |
 <!-- /tableau -->
 
 <!-- champs id=p156-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Inciter les collectivités locales à participer au financement de l’aménagement des territoires
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1982 / 1996
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1042-II
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Inciter les collectivités locales à participer au financement de l’aménagement des territoires
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1982 / 1996
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1042-II
 <!-- /champs -->
 
 <!-- p. 157 -->
@@ -8037,82 +8710,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 530203 Exonération des cessions de parts de fonds communs de placement à risques
 
-<!-- tableau id=p157-t164 pages=157 unite="millions d'euros" -->
+<!-- tableau id=p157-t164 pages=157 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p157-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Orienter l’épargne vers le capital-risque
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1983 / 1983
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 730 quater
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Orienter l’épargne vers le capital-risque
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1983 / 1983
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 730 quater
 <!-- /champs -->
 
 ###### 530206 Exonération du droit budgétaire de 2 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d’aménagement du territoire
 
-<!-- tableau id=p157-t276 pages=157 unite="millions d'euros" -->
+<!-- tableau id=p157-t276 pages=157 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
 <!-- champs id=p157-c02 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1995 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 722 bis
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1995 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 722 bis
 <!-- /champs -->
 
 ###### 530207 Application du droit d’enregistrement de 3% pour les actes et conventions conclues à compter du 6 août 2008 sur les cessions d’actions de sociétés d’économie mixte exerçant une activité de construction ou de gestion de logements sociaux et d’organismes d’HLM
 
-<!-- tableau id=p157-t404 pages=157 unite="millions d'euros" -->
+<!-- tableau id=p157-t404 pages=157 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p157-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1948 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 726-I-2°
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1948 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 726-I-2°
 <!-- /champs -->
 
 ###### 530208 Exonération des cessions réalisées par les SAFER
 
-<!-- tableau id=p157-t540 pages=157 unite="millions d'euros" -->
+<!-- tableau id=p157-t540 pages=157 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p157-c04 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1998 / 1999
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1028 ter
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1998 / 1999
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1028 ter
 <!-- /champs -->
 
 <!-- p. 158 -->
@@ -8121,63 +8802,69 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 530209 Exonération du droit d’enregistrement de 1,10 % pour les ventes publiques d’objet d’art, d’antiquité ou de collection réalisées au profit de certains organismes d’intérêt général ayant une vocation humanitaire d’assistance ou de bienfaisance
 
-<!-- tableau id=p158-t164 pages=158 unite="millions d'euros" -->
+<!-- tableau id=p158-t164 pages=158 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p158-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les organismes d’intérêt général ayant une vocation humanitaire, d’assistance ou de bienfaisance
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1963 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 733-2°
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les organismes d’intérêt général ayant une vocation humanitaire, d’assistance ou de bienfaisance
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1963 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 733-2°
 <!-- /champs -->
 
 ###### 530211 Exonération de droit d’enregistrement pour les acquisitions de droits sociaux effectués par une société créée en vue de racheter une autre société
 
-<!-- tableau id=p158-t319 pages=158 unite="millions d'euros" -->
+<!-- tableau id=p158-t319 pages=158 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p158-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la transmission d’entreprises
-- **Bénéficiaires 2011 :** 154 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2006 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 732 bis
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la transmission d’entreprises
+- **Bénéficiaires 2011** : 154 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2006 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 732 bis
 <!-- /champs -->
 
 ###### 530212 Application d’un abattement de 300 000 € sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d’une entreprise individuelle ou de parts ou actions d’une société
 
-<!-- tableau id=p158-t439 pages=158 unite="millions d'euros" -->
+<!-- tableau id=p158-t439 pages=158 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p158-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser la transmission d’entreprises
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 732 ter
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser la transmission d’entreprises
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 732 ter
 <!-- /champs -->
 
 <!-- p. 159 -->
@@ -8188,22 +8875,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 540101 Exonération des procurations et attestations notariées établies en vue du règlement d’une indivision successorale de biens immobiliers situés en Corse
 
-<!-- tableau id=p159-t286 pages=159 unite="millions d'euros" -->
+<!-- tableau id=p159-t286 pages=159 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p159-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1985 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 1135
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1985 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 1135
 <!-- /champs -->
 
 <!-- p. 160 -->
@@ -8214,62 +8903,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 550101 Exonération du droit de 2,50% des actes de partage de succession et des licitations de biens héréditaires à hauteur de la valeur des immeubles situés en Corse
 
-<!-- tableau id=p160-t286 pages=160 unite="millions d'euros" -->
+<!-- tableau id=p160-t286 pages=160 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p160-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** 48 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1985 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 750 bis A
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : 48 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1985 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 750 bis A
 <!-- /champs -->
 
 ##### 550102 Exonération du droit de 2,50% sur les actes de partage des copropriétés
 
-<!-- tableau id=p160-t415 pages=160 unite="millions d'euros" -->
+<!-- tableau id=p160-t415 pages=160 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p160-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Favoriser la réorganisation des copropriétés
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1996 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 749 A
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Favoriser la réorganisation des copropriétés
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1996 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 749 A
 <!-- /champs -->
 
 ##### 550103 Exonération des droits d’enregistrement pour les actes portant changement de régime matrimonial
 
-<!-- tableau id=p160-t535 pages=160 unite="millions d'euros" -->
+<!-- tableau id=p160-t535 pages=160 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 12 | 12 |
 <!-- /tableau -->
 
 <!-- champs id=p160-c03 -->
-- **Mission et programme :** Économie / Stratégie économique et fiscale (P305)
-- **Objectif :** Aider les personnes divorcées
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1133 bis
+- **Mission et programme** : Économie / Stratégie économique et fiscale (P305)
+- **Objectif** : Aider les personnes divorcées
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1133 bis
 <!-- /champs -->
 
 <!-- p. 161 -->
@@ -8282,62 +8977,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 570101 Exonération, sous certaines conditions, du droit proportionnel ou progressif dû : - pour les apports purs et simples faits à une personne morale passible de l’impôt sur les sociétés par une personne non passible de cet impôt ; - lorsqu’une personne morale non passible de l’impôt sur les sociétés devient passible de cet impôt
 
-<!-- tableau id=p161-t302 pages=161 unite="millions d'euros" -->
+<!-- tableau id=p161-t302 pages=161 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p161-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les échanges d’actifs au sein de groupes de sociétés
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1965 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 809-I-3° et II, 810-III
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les échanges d’actifs au sein de groupes de sociétés
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1965 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 809-I-3° et II, 810-III
 <!-- /champs -->
 
 ###### 570102 Exonération du droit proportionnel ou progressif de mutation sur les apports à titre onéreux d’entreprises individuelles faits à des sociétés passibles de l’impôt sur les sociétés
 
-<!-- tableau id=p161-t416 pages=161 unite="millions d'euros" -->
+<!-- tableau id=p161-t416 pages=161 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p161-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser les échanges d’actifs au sein de groupes de sociétés
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1980 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 809-I bis
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser les échanges d’actifs au sein de groupes de sociétés
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1980 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 809-I bis
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 570202 Droit fixe applicable à certaines opérations concernant les sociétés transparentes et les sociétés civiles immobilières régies par l’article L. 443-6-2 et suivants du code de la construction et de l’habitation
 
-<!-- tableau id=p161-t552 pages=161 unite="millions d'euros" -->
+<!-- tableau id=p161-t552 pages=161 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p161-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1963 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 828-I-2° et 4°
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1963 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 828-I-2° et 4°
 <!-- /champs -->
 
 <!-- p. 162 -->
@@ -8346,22 +9047,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 570204 Enregistrement gratis des constitutions et dissolutions : - de sociétés de bains-douches et organismes de jardins familiaux ; - de sociétés coopératives artisanales ; - de sociétés mutualistes
 
-<!-- tableau id=p162-t164 pages=162 unite="millions d'euros" -->
+<!-- tableau id=p162-t164 pages=162 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p162-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider certaines sociétés mutualistes ou coopératives
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1922 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1052-II-1° et 2°, 1087 1er alinéa
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider certaines sociétés mutualistes ou coopératives
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1922 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1052-II-1° et 2°, 1087 1er alinéa
 <!-- /champs -->
 
 <!-- p. 163 -->
@@ -8372,22 +9075,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 580102 Suppression du prélèvement de 20 % sur les capitaux décès lorsque le bénéficiaire est exonéré de droit de mutation à titre gratuit
 
-<!-- tableau id=p163-t286 pages=163 unite="millions d'euros" -->
+<!-- tableau id=p163-t286 pages=163 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p163-c01 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 795, 990 I-I
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider l’acquisition d’oeuvres par les institutions culturelles
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 795, 990 I-I
 <!-- /champs -->
 
 <!-- p. 164 -->
@@ -8400,40 +9105,44 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 700101 Régime de la suspension de taxe pour les opérations effectuées sur le plateau continental
 
-<!-- tableau id=p164-t287 pages=164 unite="millions d'euros" -->
+<!-- tableau id=p164-t287 pages=164 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p164-c01 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser l’exploitation et l’exploration des ressources naturelles du plateau continental
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1971 / 1971
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 242 A de l’annexe II
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser l’exploitation et l’exploration des ressources naturelles du plateau continental
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1971 / 1971
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 242 A de l’annexe II
 <!-- /champs -->
 
 ##### 700102 Exonération de TVA sur les objets d’art, de collection et d’antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles
 
-<!-- tableau id=p164-t385 pages=164 unite="millions d'euros" -->
+<!-- tableau id=p164-t385 pages=164 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p164-c02 -->
-- **Mission et programme :** Culture / Patrimoines (P175)
-- **Objectif :** Aider l’acquisition d’oeuvres par les institutions culturelles
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1978 / 1991
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 291-II-8°
+- **Mission et programme** : Culture / Patrimoines (P175)
+- **Objectif** : Aider l’acquisition d’oeuvres par les institutions culturelles
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1978 / 1991
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 291-II-8°
 <!-- /champs -->
 
 <!-- p. 165 -->
@@ -8444,82 +9153,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 710101 Exonération des transports maritimes de personnes et de marchandises dans la limite de chacun des départements de la Guadeloupe, de la Martinique et de la Réunion
 
-<!-- tableau id=p165-t286 pages=165 unite="millions d'euros" -->
+<!-- tableau id=p165-t286 pages=165 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p165-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 120 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1961 / 1961
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 295-1-1°
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 120 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1961 / 1961
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 295-1-1°
 <!-- /champs -->
 
 ##### 710102 Exonération de certains produits et matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la Martinique et de la Réunion
 
-<!-- tableau id=p165-t407 pages=165 unite="millions d'euros" -->
+<!-- tableau id=p165-t407 pages=165 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 185 | 190 | 190 |
 <!-- /tableau -->
 
 <!-- champs id=p165-c02 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1951 / 1969
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 295-1-5° et 6°
+- **Mission et programme** : Outre-mer / Emploi outre-mer (P138)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1951 / 1969
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 295-1-5° et 6°
 <!-- /champs -->
 
 ##### 710103 Régime des départements de la Guadeloupe, de la Martinique et de la Réunion. Fixation des taux à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit
 
-<!-- tableau id=p165-t527 pages=165 unite="millions d'euros" -->
+<!-- tableau id=p165-t527 pages=165 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 140 | 1 225 | 1 255 |
 <!-- /tableau -->
 
 <!-- champs id=p165-c03 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 69 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1966 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 296
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 69 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1966 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 296
 <!-- /champs -->
 
 ##### 710104 Régime particulier des départements de la Guadeloupe, de la Martinique et de la Réunion. Déductibilité de la taxe afférente à certains produits exonérés
 
-<!-- tableau id=p165-t647 pages=165 unite="millions d'euros" -->
+<!-- tableau id=p165-t647 pages=165 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p165-c04 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1953 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 295 A
+- **Mission et programme** : Outre-mer / Emploi outre-mer (P138)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1953 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 295 A
 <!-- /champs -->
 
 <!-- p. 166 -->
@@ -8532,67 +9249,73 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 720106 Exonération des associations intermédiaires conventionnées, visées à l’article L. 5132-7 du code du travail dont la gestion est désintéressée
 
-<!-- tableau id=p166-t302 pages=166 unite="millions d'euros" -->
+<!-- tableau id=p166-t302 pages=166 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p166-c01 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l’emploi (P102)
-- **Objectif :** Aider les associations conventionnées à but non lucratif
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** 775 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1987 / 1998
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 261-7-1° bis
+- **Mission et programme** : Travail et emploi / Accès et retour à l’emploi (P102)
+- **Objectif** : Aider les associations conventionnées à but non lucratif
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : 775 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1987 / 1998
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 261-7-1° bis
 <!-- /champs -->
 
 ###### 720107 Exonération des services rendus aux personnes physiques par les associations agréées en application de l’article L. 7232-1 du code du travail
 
-<!-- tableau id=p166-t452 pages=166 unite="millions d'euros" -->
+<!-- tableau id=p166-t452 pages=166 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 600 | 600 | 600 |
 <!-- /tableau -->
 
 <!-- champs id=p166-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Développer les emplois de service à la personne
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Bénéficiaires 2011 :** 8 600 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1991 / 1991
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 261-7-1° ter
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Développer les emplois de service à la personne
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Bénéficiaires 2011** : 8 600 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1991 / 1991
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 261-7-1° ter
 <!-- /champs -->
 
 ###### 720108 Exonération des prestations de services et des livraisons de biens qui leur sont étroitement liées, effectuées dans le cadre de la garde d’enfants par les établissements visés aux deux premiers alinéas de l’article L. 2324-1 du code de la santé publique et assurant l’accueil des enfants de moins de trois ans
 
-<!-- tableau id=p166-t618 pages=166 unite="millions d'euros" -->
+<!-- tableau id=p166-t618 pages=166 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p166-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Aider la garde des jeunes enfants
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
-- **Bénéficiaires 2011 :** 329 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 261-4-8 bis
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Aider la garde des jeunes enfants
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Égalité entre les femmes et les hommes (P137)
+- **Bénéficiaires 2011** : 329 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 261-4-8 bis
 <!-- /champs -->
 
 <!-- p. 167 -->
@@ -8603,83 +9326,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 720201 Exonération de la partie du trajet effectué à l’intérieur de l’espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse
 
-<!-- tableau id=p167-t180 pages=167 unite="millions d'euros" -->
+<!-- tableau id=p167-t180 pages=167 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p167-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1978 / 1995
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 262-II-11°
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1978 / 1995
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 262-II-11°
 <!-- /champs -->
 
 ###### 720202 Exonération de la fourniture d’eau dans les communes ou groupements de communes de moins de 3000 habitants, avec faculté de renoncer à l’exonération
 
-<!-- tableau id=p167-t308 pages=167 unite="millions d'euros" -->
+<!-- tableau id=p167-t308 pages=167 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p167-c02 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1976 / 1996
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 256 B, 260 A
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1976 / 1996
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 256 B, 260 A
 <!-- /champs -->
 
 ###### 720203 Exonération des publications des collectivités publiques et des organismes à but non lucratif
 
-<!-- tableau id=p167-t436 pages=167 unite="millions d'euros" -->
+<!-- tableau id=p167-t436 pages=167 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p167-c03 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les collectivités locales et les organismes à but non lucratif
-- **Missions et programmes à titre subsidiaire :** Médias, livre et industries culturelles / Presse (P180)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1976 / 1976
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 298 duodecies
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les collectivités locales et les organismes à but non lucratif
+- **Missions et programmes à titre subsidiaire** : Médias, livre et industries culturelles / Presse (P180)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1976 / 1976
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 298 duodecies
 <!-- /champs -->
 
 ###### 720206 Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer
 
-<!-- tableau id=p167-t567 pages=167 unite="millions d'euros" -->
+<!-- tableau id=p167-t567 pages=167 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 8 | 9 | 9 |
 <!-- /tableau -->
 
 <!-- champs id=p167-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
-- **Objectif :** Aider le secteur piscicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1934 / 1993
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 261-2-4°
+- **Mission et programme** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
+- **Objectif** : Aider le secteur piscicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1934 / 1993
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 261-2-4°
 <!-- /champs -->
 
 <!-- p. 168 -->
@@ -8692,82 +9423,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 730203 Taux de 5,5% pour les ventes portant sur certains appareillages, ascenseurs et équipements spéciaux pour les handicapés
 
-<!-- tableau id=p168-t302 pages=168 unite="millions d'euros" -->
+<!-- tableau id=p168-t302 pages=168 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 100 | 1 150 | 1 200 |
 <!-- /tableau -->
 
 <!-- champs id=p168-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes handicapées
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1987 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 278-0 bis-A-2°
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes handicapées
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1987 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 278-0 bis-A-2°
 <!-- /champs -->
 
 ###### 730204 Taux de 5,5% (7% à compter du 1er janvier 2012) applicable aux terrains à bâtir achetés par des organismes d’HLM ou des personnes bénéficiaires de prêts spécifiques pour la construction de logements sociaux à usage locatif
 
-<!-- tableau id=p168-t422 pages=168 unite="millions d'euros" -->
+<!-- tableau id=p168-t422 pages=168 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 180 | 180 |
 <!-- /tableau -->
 
 <!-- champs id=p168-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1991 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 278 sexies-I-1
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1991 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 278 sexies-I-1
 <!-- /champs -->
 
 ###### 730205 Taux de 5,5% (7% à compter du 1er janvier 2012) pour la fourniture de logements dans les hôtels
 
-<!-- tableau id=p168-t558 pages=168 unite="millions d'euros" -->
+<!-- tableau id=p168-t558 pages=168 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 960 | 870 | 890 |
 <!-- /tableau -->
 
 <!-- champs id=p168-c03 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur hôtelier
-- **Bénéficiaires 2011 :** 34 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1966 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-a 1er alinéa
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur hôtelier
+- **Bénéficiaires 2011** : 34 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1966 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-a 1er alinéa
 <!-- /champs -->
 
 ###### 730206 Taux de 5,5% (7% à compter du 1er janvier 2012) applicable à la fourniture de logements dans les terrains de camping classés
 
-<!-- tableau id=p168-t670 pages=168 unite="millions d'euros" -->
+<!-- tableau id=p168-t670 pages=168 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 230 | 210 | 210 |
 <!-- /tableau -->
 
 <!-- champs id=p168-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider le secteur hôtelier (camping)
-- **Bénéficiaires 2011 :** 8 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1995 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-a 3ème alinéa
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider le secteur hôtelier (camping)
+- **Bénéficiaires 2011** : 8 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1995 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-a 3ème alinéa
 <!-- /champs -->
 
 <!-- p. 169 -->
@@ -8776,84 +9515,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 730207 Taux de 5,5% (7% à compter du 1er janvier 2012) pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA
 
-<!-- tableau id=p169-t164 pages=169 unite="millions d'euros" -->
+<!-- tableau id=p169-t164 pages=169 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 840 | 780 | 790 |
 <!-- /tableau -->
 
 <!-- champs id=p169-c01 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
-- **Objectif :** Aider le secteur de la restauration collective
-- **Missions et programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève (P230) ; Recherche et enseignement supérieur / Vie étudiante (P231)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Bonne
-- **Création / modification :** 1968 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-a bis et 278-0 bis-E
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l’emploi et des relations du travail (P111)
+- **Objectif** : Aider le secteur de la restauration collective
+- **Missions et programmes à titre subsidiaire** : Enseignement scolaire / Vie de l’élève (P230) ; Recherche et enseignement supérieur / Vie étudiante (P231)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Bonne
+- **Création / modification** : 1968 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-a bis et 278-0 bis-E
 <!-- /champs -->
 
 ###### 730208 Taux de 5,5% (7% à compter du 1er janvier 2012) pour les prestations de soins dispensées par les établissements thermaux autorisés
 
-<!-- tableau id=p169-t346 pages=169 unite="millions d'euros" -->
+<!-- tableau id=p169-t346 pages=169 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p169-c02 -->
-- **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
-- **Objectif :** Aider le secteur thermal
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1990 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-a quinquies
+- **Mission et programme** : Santé / Prévention, sécurité sanitaire et offre de soins (P204)
+- **Objectif** : Aider le secteur thermal
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1990 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-a quinquies
 <!-- /champs -->
 
 ###### 730210 Taux de 5,5% (7% à compter du 1er janvier 2012) pour certaines opérations (livraisons à soi-même d’opérations de construction, livraisons à soi-même de travaux d’amélioration, de transformation, d’aménagement et d’entretien, ventes, apports, etc.) portant sur les logements sociaux et locaux assimilés suivants : - logements sociaux à usage locatif ; -logements destinés à la location-accession - logements relevant des structures d’hébergement temporaire ou d’urgence ; - logements relevant de certains établissements d’hébergement de personnes âgées ou handicapées ; - partie des locaux dédiés à l’hébergement dans les établissements d’accueil pour enfants handicapés ; - immeubles sociaux apportés aux sociétés civiles immobilières d’accession progressive à la propriété
 
-<!-- tableau id=p169-t466 pages=169 unite="millions d'euros" -->
+<!-- tableau id=p169-t466 pages=169 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 850 | 800 | 800 |
 <!-- /tableau -->
 
 <!-- champs id=p169-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1998 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 278 sexies-I-2,3,4,5,8,9,10,12, -II et -III
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1998 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 278 sexies-I-2,3,4,5,8,9,10,12, -II et -III
 <!-- /champs -->
 
 ###### 730212 Taux de 5,5 % (7% à compter du 1er janvier 2012) applicable aux éléments constitutifs des aliments pour le bétail et aux engrais, aux amendements calcaires, aux produits cupriques et aux produits phytopharmaceutiques destinés à l’agriculture biologique
 
-<!-- tableau id=p169-t643 pages=169 unite="millions d'euros" -->
+<!-- tableau id=p169-t643 pages=169 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 90 | 60 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p169-c04 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1966 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 278 bis-4° et 5°
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1966 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 278 bis-4° et 5°
 <!-- /champs -->
 
 <!-- p. 170 -->
@@ -8862,84 +9609,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 730213 Taux de 5,5% (7% à compter du 1er janvier 2012) pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien portant sur des logements achevés depuis plus de deux ans
 
-<!-- tableau id=p170-t164 pages=170 unite="millions d'euros" -->
+<!-- tableau id=p170-t164 pages=170 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 800 | 5 230 | 5 330 |
 <!-- /tableau -->
 
 <!-- champs id=p170-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider à l’amélioration du logement
-- **Bénéficiaires 2011 :** 325 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1999 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-0 bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider à l’amélioration du logement
+- **Bénéficiaires 2011** : 325 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1999 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-0 bis
 <!-- /champs -->
 
 ###### 730214 Taux de 5,5 % (7% à compter du 1er janvier 2012) pour les services d’aide à la personne fournis à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d’une dérogation à la condition d’activité exclusive selon l’article L. 7232-1-2 du code du travail, par des associations, des entreprises ou des organismes déclarés en application de l’article L. 7232-1-1 du même code, et dont la liste est fixée par décret et taux de 5.5% pour les prestations de services exclusivement liées aux gestes essentiels de la vie quotidienne des personnes handicapées et des personnes âgées dépendantes qui sont dans l’incapacité de les accomplir, fournies par des associations, des entreprises ou des organismes déclarés en application de l’article L.7232-1-1 du même code, dont la liste est fixée par décret, à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d’une dérogation à la condition d’activité exclusive selon l’article L.7232-1-2 du même code.
 
-<!-- tableau id=p170-t292 pages=170 unite="millions d'euros" -->
+<!-- tableau id=p170-t292 pages=170 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 210 | 220 | 250 |
 <!-- /tableau -->
 
 <!-- champs id=p170-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
-- **Objectif :** Développer les emplois de service à la personne
-- **Missions et programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Bénéficiaires 2011 :** 10 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1999 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-i et 278-0 bis-D
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l’emploi (P103)
+- **Objectif** : Développer les emplois de service à la personne
+- **Missions et programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables (P106) ; Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Bénéficiaires 2011** : 10 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1999 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-i et 278-0 bis-D
 <!-- /champs -->
 
 ###### 730215 Taux de 5,5% (7% à compter du 1er janvier 2012) pour les travaux sylvicoles et d’exploitation forestière réalisés au profit d’exploitants agricoles
 
-<!-- tableau id=p170-t523 pages=170 unite="millions d'euros" -->
+<!-- tableau id=p170-t523 pages=170 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p170-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2000 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-b septies
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2000 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-b septies
 <!-- /champs -->
 
 ###### 730216 Taux de 5,5% (7% à compter du 1er janvier 2012) applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine
 
-<!-- tableau id=p170-t643 pages=170 unite="millions d'euros" -->
+<!-- tableau id=p170-t643 pages=170 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 90 | 80 | 80 |
 <!-- /tableau -->
 
 <!-- champs id=p170-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 278 sexies-I-11, II
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 278 sexies-I-11, II
 <!-- /champs -->
 
 <!-- p. 171 -->
@@ -8948,83 +9703,91 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 730218 Taux de 5,5% pour la fourniture par réseaux d’énergie d’origine renouvelable
 
-<!-- tableau id=p171-t164 pages=171 unite="millions d'euros" -->
+<!-- tableau id=p171-t164 pages=171 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p171-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Augmenter la part des énergies renouvelables dans la consommation
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 278-0 bis-B
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Augmenter la part des énergies renouvelables dans la consommation
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 278-0 bis-B
 <!-- /champs -->
 
 ###### 730219 Taux de 5,5% pour la fourniture de logement et de nourriture dans les établissements d’accueil des personnes âgées et handicapées et taux de 5,5% (7% à compter du 1er janvier 2012) pour la fourniture de logement et de nourriture dans les lieux de vie et d’accueil
 
-<!-- tableau id=p171-t284 pages=171 unite="millions d'euros" -->
+<!-- tableau id=p171-t284 pages=171 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 460 | 420 | 430 |
 <!-- /tableau -->
 
 <!-- champs id=p171-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes âgées, modestes ou handicapées
-- **Bénéficiaires 2011 :** 2 600 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1977 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 278-0 bis-C et 279-a (4ème alinéa)
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes âgées, modestes ou handicapées
+- **Bénéficiaires 2011** : 2 600 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1977 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 278-0 bis-C et 279-a (4ème alinéa)
 <!-- /champs -->
 
 ###### 730220 Taux de 5,5% (7% à compter du 1er janvier 2012) pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale ou départementale.
 
-<!-- tableau id=p171-t412 pages=171 unite="millions d'euros" -->
+<!-- tableau id=p171-t412 pages=171 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p171-c03 -->
-- **Mission et programme :** Relations avec les collectivités territoriales / Concours financiers aux communes et groupements de communes (P119)
-- **Objectif :** Favoriser l’externalisation des prestations de déneigement
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2008 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-l
+- **Mission et programme** : Relations avec les collectivités territoriales / Concours financiers aux communes et groupements de communes (P119)
+- **Objectif** : Favoriser l’externalisation des prestations de déneigement
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2008 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-l
 <!-- /champs -->
 
 ###### 730221 Taux de 5,5% (7% à compter du 1er janvier 2012) applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques
 
-<!-- tableau id=p171-t540 pages=171 unite="millions d'euros" -->
+<!-- tableau id=p171-t540 pages=171 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 300 | 3 010 | 3 080 |
 <!-- /tableau -->
 
 <!-- champs id=p171-c04 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Favoriser l’emploi dans le secteur de la restauration
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 279-m
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Favoriser l’emploi dans le secteur de la restauration
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 279-m
 <!-- /champs -->
 
 <!-- p. 172 -->
@@ -9035,103 +9798,113 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 730301 Taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles
 
-<!-- tableau id=p172-t180 pages=172 unite="millions d'euros" -->
+<!-- tableau id=p172-t180 pages=172 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 90 | 90 |
 <!-- /tableau -->
 
 <!-- champs id=p172-c01 -->
-- **Mission et programme :** Culture / Création (P131)
-- **Objectif :** Aider le secteur artistique (spectacles)
-- **Bénéficiaires 2011 :** 1 900 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1970 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 281 quater, 279 b bis a et 89 ter de l’annexe III
+- **Mission et programme** : Culture / Création (P131)
+- **Objectif** : Aider le secteur artistique (spectacles)
+- **Bénéficiaires 2011** : 1 900 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1970 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 281 quater, 279 b bis a et 89 ter de l’annexe III
 <!-- /champs -->
 
 ###### 730302 Taux de 2,10 % applicable aux ventes d’animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA
 
-<!-- tableau id=p172-t292 pages=172 unite="millions d'euros" -->
+<!-- tableau id=p172-t292 pages=172 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p172-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 3 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1970 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 281 sexies
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 3 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1970 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 281 sexies
 <!-- /champs -->
 
 ###### 730303 Taux de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d’utilisation et aux produits sanguins
 
-<!-- tableau id=p172-t420 pages=172 unite="millions d'euros" -->
+<!-- tableau id=p172-t420 pages=172 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 190 | 1 820 | 1 920 |
 <!-- /tableau -->
 
 <!-- champs id=p172-c03 -->
-- **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
-- **Objectif :** Proposer des médicaments à faibles coûts
-- **Bénéficiaires 2011 :** 24 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Bonne
-- **Création / modification :** 1989 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 281 octies 1er et 2ème alinéas
+- **Mission et programme** : Santé / Prévention, sécurité sanitaire et offre de soins (P204)
+- **Objectif** : Proposer des médicaments à faibles coûts
+- **Bénéficiaires 2011** : 24 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Bonne
+- **Création / modification** : 1989 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 281 octies 1er et 2ème alinéas
 <!-- /champs -->
 
 ###### 730305 Taux de 2,10 % applicable aux publications de presse
 
-<!-- tableau id=p172-t551 pages=172 unite="millions d'euros" -->
+<!-- tableau id=p172-t551 pages=172 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 180 | 265 | 270 |
 <!-- /tableau -->
 
 <!-- champs id=p172-c04 -->
-- **Mission et programme :** Médias, livre et industries culturelles / Presse (P180)
-- **Objectif :** Aider le secteur de la presse
-- **Bénéficiaires 2011 :** 1 800 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1976 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 298 septies
+- **Mission et programme** : Médias, livre et industries culturelles / Presse (P180)
+- **Objectif** : Aider le secteur de la presse
+- **Bénéficiaires 2011** : 1 800 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1976 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 298 septies
 <!-- /champs -->
 
 ###### 730306 Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse
 
-<!-- tableau id=p172-t663 pages=172 unite="millions d'euros" -->
+<!-- tableau id=p172-t663 pages=172 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 225 | 230 |
 <!-- /tableau -->
 
 <!-- champs id=p172-c05 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** 23 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1967 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 297
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : 23 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1967 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 297
 <!-- /champs -->
 
 <!-- p. 173 -->
@@ -9140,22 +9913,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 730307 Taux de 2,10% applicable aux ventes et apports de terrains à bâtir, aux constructions (LASM) et ventes de logements neufs à usage locatif réalisés dans le cadre d’investissements locatifs donnant lieu à défiscalisation
 
-<!-- tableau id=p173-t164 pages=173 unite="millions d'euros" -->
+<!-- tableau id=p173-t164 pages=173 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 20 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p173-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 296 ter-c
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 296 ter-c
 <!-- /champs -->
 
 <!-- p. 174 -->
@@ -9166,63 +9941,69 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 740102 Franchise en base pour les avocats et les avocats au Conseil d’Etat et à la Cour de cassation dont le chiffre d’affaires, revalorisé chaque année, n’excède pas 37 400 €
 
-<!-- tableau id=p174-t286 pages=174 unite="millions d'euros" -->
+<!-- tableau id=p174-t286 pages=174 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 12 | 12 | 12 |
 <!-- /tableau -->
 
 <!-- champs id=p174-c01 -->
-- **Mission et programme :** Justice / Accès au droit et à la justice (P101)
-- **Objectif :** Aider le secteur du conseil juridique
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1990 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 293 B-III-1°
+- **Mission et programme** : Justice / Accès au droit et à la justice (P101)
+- **Objectif** : Aider le secteur du conseil juridique
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1990 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 293 B-III-1°
 <!-- /champs -->
 
 ##### 740103 Franchise en base pour les auteurs et les interprètes des œuvres de l’esprit dont le chiffre d’affaires, revalorisé chaque année, n’excède pas 37 400 €
 
-<!-- tableau id=p174-t407 pages=174 unite="millions d'euros" -->
+<!-- tableau id=p174-t407 pages=174 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p174-c02 -->
-- **Mission et programme :** Culture / Création (P131)
-- **Objectif :** Aider le secteur artistique
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1992 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 293 B-III-2°
+- **Mission et programme** : Culture / Création (P131)
+- **Objectif** : Aider le secteur artistique
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1992 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 293 B-III-2°
 <!-- /champs -->
 
 ##### 740105 Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n’excèdent pas 60 000 €
 
-<!-- tableau id=p174-t527 pages=174 unite="millions d'euros" -->
+<!-- tableau id=p174-t527 pages=174 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 133 | 133 | 133 |
 <!-- /tableau -->
 
 <!-- champs id=p174-c03 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Objectif :** Aider les organismes sans but lucratif
-- **Missions et programmes à titre subsidiaire :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1975 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 261-7-1°
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Objectif** : Aider les organismes sans but lucratif
+- **Missions et programmes à titre subsidiaire** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1975 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 261-7-1°
 <!-- /champs -->
 
 <!-- p. 175 -->
@@ -9231,24 +10012,26 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 740106 Déduction intégrale de la TVA par les organismes du service public de la communication audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 %
 
-<!-- tableau id=p175-t164 pages=175 unite="millions d'euros" -->
+<!-- tableau id=p175-t164 pages=175 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 165 | 170 | 175 |
 <!-- /tableau -->
 
 <!-- champs id=p175-c01 -->
-- **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
-- **Objectif :** Aider le secteur audiovisuel public
-- **Missions et programmes à titre subsidiaire :** Avances à l’audiovisuel public / Radio France (P843) ; Avances à l’audiovisuel public / Institut national de l’audiovisuel (P845)
-- **Bénéficiaires 2011 :** 5 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Bonne
-- **Création / modification :** 1990 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 281 nonies
+- **Mission et programme** : Avances à l’audiovisuel public / France Télévisions (P841)
+- **Objectif** : Aider le secteur audiovisuel public
+- **Missions et programmes à titre subsidiaire** : Avances à l’audiovisuel public / Radio France (P843) ; Avances à l’audiovisuel public / Institut national de l’audiovisuel (P845)
+- **Bénéficiaires 2011** : 5 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Bonne
+- **Création / modification** : 1990 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 281 nonies
 <!-- /champs -->
 
 <!-- p. 176 -->
@@ -9263,63 +10046,69 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 800103 Taux réduit de taxe intérieure de consommation pour les carburants utilisés par les taxis
 
-<!-- tableau id=p176-t316 pages=176 unite="millions d'euros" -->
+<!-- tableau id=p176-t316 pages=176 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 22 | 22 | 22 |
 <!-- /tableau -->
 
 <!-- champs id=p176-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Aider le secteur des taxis
-- **Missions et programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Bénéficiaires 2011 :** 21 790 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1982 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 sexies
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Aider le secteur des taxis
+- **Missions et programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Bénéficiaires 2011** : 21 790 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1982 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 sexies
 <!-- /champs -->
 
 ###### 800107 Exonération plafonnée de taxe intérieure de consommation pour les esters méthyliques d’huiles végétales, les esters méthyliques d’huile animale, les biogazoles de synthèse, les esters éthyliques d’huile végétale incorporés au gazole ou au fioul domestique, le contenu en alcool des dérivés de l’alcool éthylique et l’alcool éthylique d’origine agricole incorporé directement aux supercarburants ou au superéthanol E85
 
-<!-- tableau id=p176-t456 pages=176 unite="millions d'euros" -->
+<!-- tableau id=p176-t456 pages=176 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 270 | 250 | 250 |
 <!-- /tableau -->
 
 <!-- champs id=p176-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole à produire des agrocarburants
-- **Bénéficiaires 2011 :** 52 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1995 / 2008
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2013
-- **Code des Douanes :** 265 bis A
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole à produire des agrocarburants
+- **Bénéficiaires 2011** : 52 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1995 / 2008
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2013
+- **Code des Douanes** : 265 bis A
 <!-- /champs -->
 
 ###### 800108 Exonération de taxes intérieures de consommation pendant 5 ans pour les huiles minérales et le gaz naturel consommés aux fins de cogénération
 
-<!-- tableau id=p176-t608 pages=176 unite="millions d'euros" -->
+<!-- tableau id=p176-t608 pages=176 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 8 | - |
 <!-- /tableau -->
 
 <!-- champs id=p176-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Favoriser les économies d’énergie
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1992 / 2007
-- **Fin du fait générateur :** 2007
-- **Fin d'incidence budgétaire :** 2012
-- **Code des Douanes :** 266 quinquies A
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Favoriser les économies d’énergie
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1992 / 2007
+- **Fin du fait générateur** : 2007
+- **Fin d'incidence budgétaire** : 2012
+- **Code des Douanes** : 266 quinquies A
 <!-- /champs -->
 
 <!-- p. 177 -->
@@ -9328,82 +10117,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 800111 Exonération de taxe intérieure de consommation pour les huiles végétales pures utilisées comme carburant agricole ou pour l’avitaillement des navires de pêche professionnelle
 
-<!-- tableau id=p177-t164 pages=177 unite="millions d'euros" -->
+<!-- tableau id=p177-t164 pages=177 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p177-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
-- **Objectif :** Aider les secteurs agricole et piscicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 ter
+- **Mission et programme** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes, pêche et aquaculture (P205)
+- **Objectif** : Aider les secteurs agricole et piscicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 ter
 <!-- /champs -->
 
 ###### 800114 Exonération de taxe intérieure de consommation sur le charbon pour les entreprises de valorisation de la biomasse dont les achats de combustibles et d’électricité utilisés pour cette valorisation représentent au moins 3 % de leur chiffre d’affaires
 
-<!-- tableau id=p177-t292 pages=177 unite="millions d'euros" -->
+<!-- tableau id=p177-t292 pages=177 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p177-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider le secteur énergétique - biomase
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 266 quinquies B-5-4°
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider le secteur énergétique - biomase
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 266 quinquies B-5-4°
 <!-- /champs -->
 
 ###### 800115 Exonération de taxe intérieure de consommation pour les produits énergétiques utilisés pour les besoins de l’extraction et de la production du gaz naturel
 
-<!-- tableau id=p177-t428 pages=177 unite="millions d'euros" -->
+<!-- tableau id=p177-t428 pages=177 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p177-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider le secteur énergétique gazier
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 bis-3-b et 266 quinquies 5 b
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider le secteur énergétique gazier
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 bis-3-b et 266 quinquies 5 b
 <!-- /champs -->
 
 ###### 800116 Exonération de taxe intérieure de consommation sur le gaz naturel des ménages et des réseaux de chaleur
 
-<!-- tableau id=p177-t556 pages=177 unite="millions d'euros" -->
+<!-- tableau id=p177-t556 pages=177 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 253 | 253 | 253 |
 <!-- /tableau -->
 
 <!-- champs id=p177-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Eviter des distorsions de traitement entre les particuliers en habitat individuel, utilisateurs directs du gaz naturel, et les particuliers en habitat collectif alimentés par un réseau de chaleur
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 266 quinquies-5-c
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Eviter des distorsions de traitement entre les particuliers en habitat individuel, utilisateurs directs du gaz naturel, et les particuliers en habitat collectif alimentés par un réseau de chaleur
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 266 quinquies-5-c
 <!-- /champs -->
 
 <!-- p. 178 -->
@@ -9412,85 +10209,93 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 800117 Exonération de taxe intérieure de consommation pour les produits énergétiques utilisés comme carburant ou combustible pour le transport de marchandises sur les voies navigables intérieures
 
-<!-- tableau id=p178-t164 pages=178 unite="millions d'euros" -->
+<!-- tableau id=p178-t164 pages=178 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p178-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Favoriser le secteur du transport fluvial
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 bis - e
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Favoriser le secteur du transport fluvial
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 bis - e
 <!-- /champs -->
 
 ##### Taux réduit
 
 ###### 800201 Taux réduit de taxe intérieure de consommation sur le gazole sous condition d’emploi, repris à l’indice 21 du tableau B de l’article 265 du code des douanes, dénommé "fioul domestique"
 
-<!-- tableau id=p178-t308 pages=178 unite="millions d'euros" -->
+<!-- tableau id=p178-t308 pages=178 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 080 | 2 080 | 2 100 |
 <!-- /tableau -->
 
 <!-- champs id=p178-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider les secteurs agricole et piscicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage**
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1970 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 (tableau B)
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider les secteurs agricole et piscicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** :
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1970 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 (tableau B)
 <!-- /champs -->
 
 ###### 800203 Taux réduit de taxe intérieure de consommation pour les butanes et propanes utilisés comme carburant sous condition d’emploi
 
-<!-- tableau id=p178-t447 pages=178 unite="millions d'euros" -->
+<!-- tableau id=p178-t447 pages=178 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p178-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Favoriser les économies d’énergie
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1993 / 1993
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 (tableau B)
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Favoriser les économies d’énergie
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1993 / 1993
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 (tableau B)
 <!-- /champs -->
 
 ###### 800204 Taux réduit de taxe intérieure de consommation applicable aux carburéacteurs utilisés sous condition d’emploi
 
-<!-- tableau id=p178-t575 pages=178 unite="millions d'euros" -->
+<!-- tableau id=p178-t575 pages=178 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p178-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Favoriser les économies d’énergie
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1966 / 1966
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 (tableau B)
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Favoriser les économies d’énergie
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1966 / 1966
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 (tableau B)
 <!-- /champs -->
 
 <!-- p. 179 -->
@@ -9499,104 +10304,114 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 800206 Taux réduit de taxe intérieure de consommation applicable aux émulsions d’eau dans du gazole
 
-<!-- tableau id=p179-t164 pages=179 unite="millions d'euros" -->
+<!-- tableau id=p179-t164 pages=179 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p179-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Favoriser les économies d’énergie
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1999 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 (tableau B)
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Favoriser les économies d’énergie
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1999 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 (tableau B)
 <!-- /champs -->
 
 ###### 800207 Réduction de taxe intérieure de consommation de 100 % sur le gaz naturel à l’état gazeux destiné à être utilisé comme carburant
 
-<!-- tableau id=p179-t284 pages=179 unite="millions d'euros" -->
+<!-- tableau id=p179-t284 pages=179 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p179-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider le développement du carburant-gaz
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 (tableau B)
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider le développement du carburant-gaz
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 (tableau B)
 <!-- /champs -->
 
 ###### 800208 Taux réduit de taxe intérieure de consommation sur le GPL
 
-<!-- tableau id=p179-t412 pages=179 unite="millions d'euros" -->
+<!-- tableau id=p179-t412 pages=179 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p179-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider le développement du gaz de pétrole liquéfié
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 (tableau B)
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider le développement du gaz de pétrole liquéfié
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 (tableau B)
 <!-- /champs -->
 
 ###### 800209 Taux réduit de taxe intérieure de consommation pour le gazole utilisé par les engins fonctionnant à l’arrêt, qui équipent les véhicules relevant des positions 87-04 et 87-05 du tarif des douanes
 
-<!-- tableau id=p179-t532 pages=179 unite="millions d'euros" -->
+<!-- tableau id=p179-t532 pages=179 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p179-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Aider le secteur agricole et le secteur du bâtiment et travaux publics
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2007 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 (tableau B)
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Aider le secteur agricole et le secteur du bâtiment et travaux publics
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2007 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 (tableau B)
 <!-- /champs -->
 
 ##### Détaxe
 
 ###### 800302 Détaxe applicable aux supercarburants et essences consommés en Corse
 
-<!-- tableau id=p179-t676 pages=179 unite="millions d'euros" -->
+<!-- tableau id=p179-t676 pages=179 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p179-c05 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2000 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 quinquies
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2000 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 quinquies
 <!-- /champs -->
 
 <!-- p. 180 -->
@@ -9607,82 +10422,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 800401 Exclusion des départements d’outre-mer du champ d’application de la taxe intérieure de consommation applicable aux carburants
 
-<!-- tableau id=p180-t180 pages=180 unite="millions d'euros" -->
+<!-- tableau id=p180-t180 pages=180 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 104 | 104 | 104 |
 <!-- /tableau -->
 
 <!-- champs id=p180-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2001 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 267
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2001 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 267
 <!-- /champs -->
 
 ###### 800403 Remboursement d’une fraction de taxe intérieure de consommation sur le gazole utilisé par certains véhicules routiers
 
-<!-- tableau id=p180-t300 pages=180 unite="millions d'euros" -->
+<!-- tableau id=p180-t300 pages=180 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 320 | 330 | 330 |
 <!-- /tableau -->
 
 <!-- champs id=p180-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Aider le secteur du transport routier
-- **Bénéficiaires 2011 :** 24 380 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1999 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 septies
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Aider le secteur du transport routier
+- **Bénéficiaires 2011** : 24 380 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1999 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 septies
 <!-- /champs -->
 
 ###### 800404 Remboursement d’une fraction de taxe intérieure de consommation sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs
 
-<!-- tableau id=p180-t428 pages=180 unite="millions d'euros" -->
+<!-- tableau id=p180-t428 pages=180 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 42 | 42 |
 <!-- /tableau -->
 
 <!-- champs id=p180-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Aider les entreprises de transport public
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2001 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 octies
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Aider les entreprises de transport public
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2001 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 octies
 <!-- /champs -->
 
 ###### 800405 Remboursement partiel en faveur des agriculteurs de la taxe intérieure de consommation sur les produits énergétiques
 
-<!-- tableau id=p180-t556 pages=180 unite="millions d'euros" -->
+<!-- tableau id=p180-t556 pages=180 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 130 | 130 | - |
 <!-- /tableau -->
 
 <!-- champs id=p180-c04 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 222 600 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2004 / 2011
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** Loi n° 2009-1674 de finances rectificative pour 2009, article 76, loi n°2010-1658 de finances rectificative pour 2010, article 76 et loi n°2011-1978 de finances rectificative pour 2011, article 66
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 222 600 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2004 / 2011
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : Loi n° 2009-1674 de finances rectificative pour 2009, article 76, loi n°2010-1658 de finances rectificative pour 2010, article 76 et loi n°2011-1978 de finances rectificative pour 2011, article 66
 <!-- /champs -->
 
 <!-- p. 181 -->
@@ -9691,22 +10514,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 800406 Autorisation à titre expérimental de l’usage des huiles végétales pures (HVP) comme carburant pour les flottes captives des collectivités locales ou de leurs groupements ayant signé avec l’Etat un protocole permettant d’encadrer cet usage à un taux réduit
 
-<!-- tableau id=p181-t164 pages=181 unite="millions d'euros" -->
+<!-- tableau id=p181-t164 pages=181 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p181-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 12 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 ter-3
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 12 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 ter-3
 <!-- /champs -->
 
 <!-- p. 182 -->
@@ -9719,61 +10544,67 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 820101 Exonération de TICFE pour l’électricité produite à bord des bateaux
 
-<!-- tableau id=p182-t302 pages=182 unite="millions d'euros" -->
+<!-- tableau id=p182-t302 pages=182 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p182-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Favoriser les économies d’énergie
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 266 quinquies C - 5 - 3°
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Favoriser les économies d’énergie
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 266 quinquies C - 5 - 3°
 <!-- /champs -->
 
 ###### 820102 Exonération de TICFE pour l’électricité consommée par des entreprises grandes consommatrices d’énergie soumises à autorisation pour l’émission de gaz à effet de serre
 
-<!-- tableau id=p182-t411 pages=182 unite="millions d'euros" -->
+<!-- tableau id=p182-t411 pages=182 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p182-c02 -->
-- **Mission et programme :** Économie / Développement des entreprises et du tourisme (P134)
-- **Objectif :** Aider les entreprises grandes consommatrices d’énergie soumises à autorisation pour l’émission de gaz à effet de serre
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 266 quinquies C - 5 - 5°
+- **Mission et programme** : Économie / Développement des entreprises et du tourisme (P134)
+- **Objectif** : Aider les entreprises grandes consommatrices d’énergie soumises à autorisation pour l’émission de gaz à effet de serre
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 266 quinquies C - 5 - 5°
 <!-- /champs -->
 
 ###### 820103 Exonération de TICFE pour l’électricité utilisée pour le transport de personnes et de marchandises par train, métro, tramway et trolleybus
 
-<!-- tableau id=p182-t539 pages=182 unite="millions d'euros" -->
+<!-- tableau id=p182-t539 pages=182 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 7 | 7 | 7 |
 <!-- /tableau -->
 
 <!-- champs id=p182-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
-- **Objectif :** Favoriser le secteur du transport public
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2011 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Code des Douanes :** 266 quinquies C - 5 - 2°
+- **Mission et programme** : Écologie, développement et aménagement durables / Infrastructures et services de transports (P203)
+- **Objectif** : Favoriser le secteur du transport public
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2011 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Code des Douanes** : 266 quinquies C - 5 - 2°
 <!-- /champs -->
 
 <!-- p. 183 -->
@@ -9788,63 +10619,69 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 920101 Exonération de taxe sur la publicité télévisée sur les messages passés pour le compte d’oeuvres d’utilité publique à l’occasion de grandes campagnes nationales
 
-<!-- tableau id=p183-t315 pages=183 unite="millions d'euros" -->
+<!-- tableau id=p183-t315 pages=183 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p183-c01 -->
-- **Mission et programme :** Santé / Prévention, sécurité sanitaire et offre de soins (P204)
-- **Objectif :** Favoriser les dons aux organismes d’utilité publique
-- **Missions et programmes à titre subsidiaire :** Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1981 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 302 bis KA
+- **Mission et programme** : Santé / Prévention, sécurité sanitaire et offre de soins (P204)
+- **Objectif** : Favoriser les dons aux organismes d’utilité publique
+- **Missions et programmes à titre subsidiaire** : Sport, jeunesse et vie associative / Jeunesse et vie associative (P163)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1981 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 302 bis KA
 <!-- /champs -->
 
 ##### Taxe sur la publicité diffusée par les chaînes de télévision
 
 ###### 920201 Application d’une assiette réduite pour le calcul de la taxe sur la publicité diffusée par les chaînes de télévision, pour les éditeurs de services de télévision dont l’audience quotidienne réalisée en dehors de la France métropolitaine est supérieure à 90 % de leur audience totale
 
-<!-- tableau id=p183-t447 pages=183 unite="millions d'euros" -->
+<!-- tableau id=p183-t447 pages=183 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p183-c02 -->
-- **Mission et programme :** Médias, livre et industries culturelles / Contribution à l’audiovisuel et à la diversité radiophonique (P313)
-- **Objectif :** Aider le secteur audiovisuel (production)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 302 bis KG
+- **Mission et programme** : Médias, livre et industries culturelles / Contribution à l’audiovisuel et à la diversité radiophonique (P313)
+- **Objectif** : Aider le secteur audiovisuel (production)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 302 bis KG
 <!-- /champs -->
 
 ###### 920202 Taux réduit de la taxe sur la publicité diffusée par les chaînes de télévision applicable aux services de télévision autres que ceux diffusés par voie hertzienne terrestre en mode analogique
 
-<!-- tableau id=p183-t583 pages=183 unite="millions d'euros" -->
+<!-- tableau id=p183-t583 pages=183 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p183-c03 -->
-- **Mission et programme :** Médias, livre et industries culturelles / Contribution à l’audiovisuel et à la diversité radiophonique (P313)
-- **Objectif :** Aider le secteur audiovisuel (production)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 302 bis KG
+- **Mission et programme** : Médias, livre et industries culturelles / Contribution à l’audiovisuel et à la diversité radiophonique (P313)
+- **Objectif** : Aider le secteur audiovisuel (production)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 302 bis KG
 <!-- /champs -->
 
 <!-- p. 184 -->
@@ -9855,22 +10692,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 920301 Exonération des opérateurs de communications électroniques établis dans les départements d’outre-mer, pour les activités qu’ils y exercent, jusqu’à la disparition des messages publicitaires sur le service public audiovisuel
 
-<!-- tableau id=p184-t180 pages=184 unite="millions d'euros" -->
+<!-- tableau id=p184-t180 pages=184 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p184-c01 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer (P138)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** IV de l’article 33 de la loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et au nouveau service public de la télévision
+- **Mission et programme** : Outre-mer / Emploi outre-mer (P138)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : IV de l’article 33 de la loi n° 2009-258 du 5 mars 2009 relative à la communication audiovisuelle et au nouveau service public de la télévision
 <!-- /champs -->
 
 <!-- p. 185 -->
@@ -9881,62 +10720,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 950101 Dégrèvement en faveur des personnes de condition modeste
 
-<!-- tableau id=p185-t286 pages=185 unite="millions d'euros" -->
+<!-- tableau id=p185-t286 pages=185 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 438 | 462 | 466 |
 <!-- /tableau -->
 
 <!-- champs id=p185-c01 -->
-- **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
-- **Objectif :** Favoriser l’accès des personnes modestes à la télévision
-- **Bénéficiaires 2011 :** 3 627 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2004 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1605 bis-2°
+- **Mission et programme** : Avances à l’audiovisuel public / France Télévisions (P841)
+- **Objectif** : Favoriser l’accès des personnes modestes à la télévision
+- **Bénéficiaires 2011** : 3 627 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2004 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1605 bis-2°
 <!-- /champs -->
 
 ##### 950102 Dégrèvement en faveur des personnes de condition modeste au titre des "droits acquis"
 
-<!-- tableau id=p185-t398 pages=185 unite="millions d'euros" -->
+<!-- tableau id=p185-t398 pages=185 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 56 | 51 | 47 |
 <!-- /tableau -->
 
 <!-- champs id=p185-c02 -->
-- **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
-- **Objectif :** Favoriser l’accès des personnes modestes à la télévision
-- **Bénéficiaires 2011 :** 454 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2004 / 2011
-- **Fin du fait générateur :** 2012
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 1605 bis-3°
+- **Mission et programme** : Avances à l’audiovisuel public / France Télévisions (P841)
+- **Objectif** : Favoriser l’accès des personnes modestes à la télévision
+- **Bénéficiaires 2011** : 454 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2004 / 2011
+- **Fin du fait générateur** : 2012
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 1605 bis-3°
 <!-- /champs -->
 
 ##### 950103 Dégrèvement en faveur des personnes qui perçoivent pour la dernière fois le RMI en 2009
 
-<!-- tableau id=p185-t510 pages=185 unite="millions d'euros" -->
+<!-- tableau id=p185-t510 pages=185 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 36 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p185-c03 -->
-- **Mission et programme :** Avances à l’audiovisuel public / France Télévisions (P841)
-- **Objectif :** Assurer la transition entre le RMI et le RSA
-- **Bénéficiaires 2011 :** 297 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 1605 bis-3° bis
+- **Mission et programme** : Avances à l’audiovisuel public / France Télévisions (P841)
+- **Objectif** : Assurer la transition entre le RMI et le RSA
+- **Bénéficiaires 2011** : 297 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 1605 bis-3° bis
 <!-- /champs -->
 
 <!-- p. 186 -->
@@ -9947,22 +10792,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ##### 970101 Exonération de la taxe applicable aux voitures particulières les plus polluantes pour les véhicules à carrosserie "Handicap" et pour les véhicules acquis par les personnes titulaires de la carte d’invalidité
 
-<!-- tableau id=p186-t286 pages=186 unite="millions d'euros" -->
+<!-- tableau id=p186-t286 pages=186 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p186-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes handicapées
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1011 ter
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes handicapées
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1011 ter
 <!-- /champs -->
 
 <!-- p. 187 -->
@@ -9977,62 +10824,68 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 040101 Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-<!-- tableau id=p187-t303 pages=187 unite="millions d'euros" -->
+<!-- tableau id=p187-t303 pages=187 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 12 | 6 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p187-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (espaces ruraux)
-- **Bénéficiaires 2011 :** 2 900 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1465 A, 1586 nonies III
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (espaces ruraux)
+- **Bénéficiaires 2011** : 2 900 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1465 A, 1586 nonies III
 <!-- /champs -->
 
 ###### 040102 Exonération en faveur des entreprises dont les établissements existants ou créés en ZRU peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-<!-- tableau id=p187-t431 pages=187 unite="millions d'euros" -->
+<!-- tableau id=p187-t431 pages=187 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | ε | nc |
 <!-- /tableau -->
 
 <!-- champs id=p187-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (espaces urbains)
-- **Bénéficiaires 2011 :** 450 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2008
-- **Fin d'incidence budgétaire :** 2017
-- **Réf. CGI :** 1466 A-I ter, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (espaces urbains)
+- **Bénéficiaires 2011** : 450 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2008
+- **Fin d'incidence budgétaire** : 2017
+- **Réf. CGI** : 1466 A-I ter, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
 <!-- /champs -->
 
 ###### 040103 Exonération en faveur des entreprises PME réalisant des investissements en Corse ouvrant droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-<!-- tableau id=p187-t551 pages=187 unite="millions d'euros" -->
+<!-- tableau id=p187-t551 pages=187 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | - |
 <!-- /tableau -->
 
 <!-- champs id=p187-c03 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** 650 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 1466 C, 1586 nonies III
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : 650 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 1466 C, 1586 nonies III
 <!-- /champs -->
 
 <!-- p. 188 -->
@@ -10041,82 +10894,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 040105 Exonération en faveur des entreprises dont les établissements existants ou créés dans les ZFU créées en 1996 peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-<!-- tableau id=p188-t164 pages=188 unite="millions d'euros" -->
+<!-- tableau id=p188-t164 pages=188 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | ε | nc |
 <!-- /tableau -->
 
 <!-- champs id=p188-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** 200 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2006
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 1466 A-I quater, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : 200 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2006
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 1466 A-I quater, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
 <!-- /champs -->
 
 ###### 040106 Exonération en faveur des entreprises dont les établissements existants ou créés dans les ZFU créées en 2003 peuvent être exonérés de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-<!-- tableau id=p188-t292 pages=188 unite="millions d'euros" -->
+<!-- tableau id=p188-t292 pages=188 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 1 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p188-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** 400 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2006
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 1466 A-I quinquies, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : 400 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2006
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 1466 A-I quinquies, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
 <!-- /champs -->
 
 ###### 040107 Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l’absence de délibération contraire d’une commune ou d’un établissement public de coopération intercommunale
 
-<!-- tableau id=p188-t420 pages=188 unite="millions d'euros" -->
+<!-- tableau id=p188-t420 pages=188 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 7 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p188-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** 3 800 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2029
-- **Réf. CGI :** 1466 A-I sexies, 1586 nonies III
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : 3 800 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2029
+- **Réf. CGI** : 1466 A-I sexies, 1586 nonies III
 <!-- /champs -->
 
 ###### 040108 Abattement en faveur des entreprises dont les établissements situés dans les départements d’outre-mer peuvent bénéficier d’un abattement sur leurs bases nettes imposables à la CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-<!-- tableau id=p188-t564 pages=188 unite="millions d'euros" -->
+<!-- tableau id=p188-t564 pages=188 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 9 | 20 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p188-c04 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 2 900 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 1466 F, 1586 nonies IV
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 2 900 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 1466 F, 1586 nonies IV
 <!-- /champs -->
 
 <!-- p. 189 -->
@@ -10125,22 +10986,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 040109 Abattement en faveur des entreprises dont les établissements situés dans la Zone franche Corse peuvent bénéficier d’un abattement dégressif de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-<!-- tableau id=p189-t164 pages=189 unite="millions d'euros" -->
+<!-- tableau id=p189-t164 pages=189 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p189-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2001
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 1466 B bis, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2001
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 1466 B bis, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
 <!-- /champs -->
 
 <!-- p. 190 -->
@@ -10153,82 +11016,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 050101 Exonération en faveur des personnes âgées ou de condition modeste
 
-<!-- tableau id=p190-t302 pages=190 unite="millions d'euros" -->
+<!-- tableau id=p190-t302 pages=190 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 240 | 203 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p190-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes âgées ou modestes
-- **Bénéficiaires 2011 :** 1 300 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1965 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1390, 1391, 1391 B bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes âgées ou modestes
+- **Bénéficiaires 2011** : 1 300 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1965 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1390, 1391, 1391 B bis
 <!-- /champs -->
 
 ###### 050102 Exonération en faveur des immeubles à caractère social
 
-<!-- tableau id=p190-t414 pages=190 unite="millions d'euros" -->
+<!-- tableau id=p190-t414 pages=190 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 18 | 29 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p190-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** 1 300 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1936 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1384, 1384 A à D
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : 1 300 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1936 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1384, 1384 A à D
 <!-- /champs -->
 
 ###### 050103 Exonération en faveur des immeubles situés dans les ZFU créées en 1996
 
-<!-- tableau id=p190-t534 pages=190 unite="millions d'euros" -->
+<!-- tableau id=p190-t534 pages=190 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p190-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1996 / 2009
-- **Fin du fait générateur :** 2006
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 1383 B
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1996 / 2009
+- **Fin du fait générateur** : 2006
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 1383 B
 <!-- /champs -->
 
 ###### 050104 Exonération en faveur des immeubles situés dans les ZFU créées en 2003
 
-<!-- tableau id=p190-t646 pages=190 unite="millions d'euros" -->
+<!-- tableau id=p190-t646 pages=190 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p190-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2003 / 2009
-- **Fin du fait générateur :** 2006
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 1383 C
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2003 / 2009
+- **Fin du fait générateur** : 2006
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 1383 C
 <!-- /champs -->
 
 <!-- p. 191 -->
@@ -10237,104 +11108,114 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 050106 Abattement en faveur des immeubles en ZUS
 
-<!-- tableau id=p191-t164 pages=191 unite="millions d'euros" -->
+<!-- tableau id=p191-t164 pages=191 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 113 | 103 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p191-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (espaces urbains)
-- **Bénéficiaires 2011 :** 1 100 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2000 / 2009
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2013
-- **Réf. CGI :** 1388 bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (espaces urbains)
+- **Bénéficiaires 2011** : 1 100 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2000 / 2009
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2013
+- **Réf. CGI** : 1388 bis
 <!-- /champs -->
 
 ###### 050107 Abattement en faveur des immeubles anti-sismiques des départements d’outre-mer
 
-<!-- tableau id=p191-t276 pages=191 unite="millions d'euros" -->
+<!-- tableau id=p191-t276 pages=191 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p191-c02 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 0 entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2003 / 2003
-- **Fin du fait générateur :** 2016
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 1388 ter
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 0 entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2003 / 2003
+- **Fin du fait générateur** : 2016
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 1388 ter
 <!-- /champs -->
 
 ###### 050108 Exonération des immeubles situés en zones franches urbaines (ZFU), rattachés entre le 1er janvier 2006 et le 31 décembre 2014, à un établissement implanté en ZFU pouvant bénéficier de l’exonération de cotisation foncière des entreprises
 
-<!-- tableau id=p191-t388 pages=191 unite="millions d'euros" -->
+<!-- tableau id=p191-t388 pages=191 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 5 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p191-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (urbains)
-- **Bénéficiaires 2011 :** 7 000 entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2006 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2019
-- **Réf. CGI :** 1383 C bis
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (urbains)
+- **Bénéficiaires 2011** : 7 000 entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2006 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2019
+- **Réf. CGI** : 1383 C bis
 <!-- /champs -->
 
 ###### 050109 Abattement sur la base d’imposition des établissements situés dans les départements d’outre-mer
 
-<!-- tableau id=p191-t516 pages=191 unite="millions d'euros" -->
+<!-- tableau id=p191-t516 pages=191 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 8 | 8 |
 <!-- /tableau -->
 
 <!-- champs id=p191-c04 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 2 200 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 1388 quinquies
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 2 200 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 1388 quinquies
 <!-- /champs -->
 
 ##### Dégrèvements à la charge de l’Etat
 
 ###### 050201 Dégrèvement d’office en faveur des personnes de condition modeste 65-75 ans
 
-<!-- tableau id=p191-t644 pages=191 unite="millions d'euros" -->
+<!-- tableau id=p191-t644 pages=191 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
 <!-- champs id=p191-c05 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes âgées et modestes
-- **Bénéficiaires 2011 :** 500 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2000 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1391 B, 1391 B bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes âgées et modestes
+- **Bénéficiaires 2011** : 500 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2000 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1391 B, 1391 B bis
 <!-- /champs -->
 
 <!-- p. 192 -->
@@ -10343,60 +11224,66 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 050202 Dépenses pour faciliter l’accessibilité pour personnes handicapées
 
-<!-- tableau id=p192-t164 pages=192 unite="millions d'euros" -->
+<!-- tableau id=p192-t164 pages=192 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p192-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes handicapées
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 2001 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1391 C
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes handicapées
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 2001 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1391 C
 <!-- /champs -->
 
 ###### 050203 Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques
 
-<!-- tableau id=p192-t254 pages=192 unite="millions d'euros" -->
+<!-- tableau id=p192-t254 pages=192 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p192-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Prévention des risques (P181)
-- **Objectif :** Aider les entreprises pour leurs travaux de prévention de risques
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2003 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1391 D
+- **Mission et programme** : Écologie, développement et aménagement durables / Prévention des risques (P181)
+- **Objectif** : Aider les entreprises pour leurs travaux de prévention de risques
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2003 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1391 D
 <!-- /champs -->
 
 ###### 050204 Dégrèvement égal au quart des dépenses à raison des travaux d’économie d’énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
-<!-- tableau id=p192-t374 pages=192 unite="millions d'euros" -->
+<!-- tableau id=p192-t374 pages=192 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 66 | 77 | 92 |
 <!-- /tableau -->
 
 <!-- champs id=p192-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
-- **Objectif :** Aider le secteur immobilier public pour travaux d’économies d’énergie
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2010
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1391 E
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie, climat et après-mines (P174)
+- **Objectif** : Aider le secteur immobilier public pour travaux d’économies d’énergie
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2010
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1391 E
 <!-- /champs -->
 
 <!-- p. 193 -->
@@ -10409,82 +11296,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 060102 Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20 %
 
-<!-- tableau id=p193-t302 pages=193 unite="millions d'euros" -->
+<!-- tableau id=p193-t302 pages=193 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 176 | 176 | 178 |
 <!-- /tableau -->
 
 <!-- champs id=p193-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1394 B bis
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1394 B bis
 <!-- /champs -->
 
 ###### 060103 Exonération en faveur des terrains plantés en bois
 
-<!-- tableau id=p193-t430 pages=193 unite="millions d'euros" -->
+<!-- tableau id=p193-t430 pages=193 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 7 | 6 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p193-c02 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
-- **Objectif :** Aider le secteur sylvicole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1941 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1395
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Forêt (P149)
+- **Objectif** : Aider le secteur sylvicole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1941 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1395
 <!-- /champs -->
 
 ###### 060104 Exonération totale en faveur des terres agricoles situées en Corse
 
-<!-- tableau id=p193-t542 pages=193 unite="millions d'euros" -->
+<!-- tableau id=p193-t542 pages=193 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p193-c03 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1994 / 1994
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1394 B
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1994 / 1994
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1394 B
 <!-- /champs -->
 
 ###### 060105 Exonération en faveur des zones humides
 
-<!-- tableau id=p193-t662 pages=193 unite="millions d'euros" -->
+<!-- tableau id=p193-t662 pages=193 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | nc |
 <!-- /tableau -->
 
 <!-- champs id=p193-c04 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
-- **Objectif :** Favoriser la protection des espaces naturels
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1395 D
+- **Mission et programme** : Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
+- **Objectif** : Favoriser la protection des espaces naturels
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1395 D
 <!-- /champs -->
 
 <!-- p. 194 -->
@@ -10493,102 +11388,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 060106 Exonération en faveur des parcelles NATURA 2000
 
-<!-- tableau id=p194-t164 pages=194 unite="millions d'euros" -->
+<!-- tableau id=p194-t164 pages=194 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p194-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
-- **Objectif :** Favoriser la protection des espaces naturels
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1395 E
+- **Mission et programme** : Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
+- **Objectif** : Favoriser la protection des espaces naturels
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1395 E
 <!-- /champs -->
 
 ###### 060107 Exonération en faveur de certains terrains situés dans le coeur d’un parc national sis dans un département d’outre-mer
 
-<!-- tableau id=p194-t284 pages=194 unite="millions d'euros" -->
+<!-- tableau id=p194-t284 pages=194 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p194-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
-- **Objectif :** Favoriser la protection des espaces naturels situés outre-mer
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2006 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1395 F
+- **Mission et programme** : Écologie, développement et aménagement durables / Paysages, eau et biodiversité (P113)
+- **Objectif** : Favoriser la protection des espaces naturels situés outre-mer
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2006 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1395 F
 <!-- /champs -->
 
 ###### 060108 Exonération partielle des terres agricoles situées dans les départements d’outre-mer
 
-<!-- tableau id=p194-t412 pages=194 unite="millions d'euros" -->
+<!-- tableau id=p194-t412 pages=194 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 8 | 8 | 8 |
 <!-- /tableau -->
 
 <!-- champs id=p194-c03 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2018
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 1395 H
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2018
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 1395 H
 <!-- /champs -->
 
 ##### Dégrèvements à la charge de l’Etat
 
 ###### 060201 Pertes de récoltes ou de bétail
 
-<!-- tableau id=p194-t540 pages=194 unite="millions d'euros" -->
+<!-- tableau id=p194-t540 pages=194 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 102 | 22 | 22 |
 <!-- /tableau -->
 
 <!-- champs id=p194-c04 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1807 / 2000
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1398
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1807 / 2000
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1398
 <!-- /champs -->
 
 ###### 060202 Association foncière pastorale
 
-<!-- tableau id=p194-t660 pages=194 unite="millions d'euros" -->
+<!-- tableau id=p194-t660 pages=194 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p194-c05 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1995 / 2000
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2014
-- **Réf. CGI :** 1398 A
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1995 / 2000
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2014
+- **Réf. CGI** : 1398 A
 <!-- /champs -->
 
 <!-- p. 195 -->
@@ -10597,22 +11502,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 060203 Dégrèvement d’office jeunes agriculteurs
 
-<!-- tableau id=p195-t164 pages=195 unite="millions d'euros" -->
+<!-- tableau id=p195-t164 pages=195 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 11 | 12 | 12 |
 <!-- /tableau -->
 
 <!-- champs id=p195-c01 -->
-- **Mission et programme :** Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** 113 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1991 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1647-00 bis
+- **Mission et programme** : Agriculture, alimentation, forêt et affaires rurales / Économie et développement durable de l’agriculture et des territoires (P154)
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : 113 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1991 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1647-00 bis
 <!-- /champs -->
 
 <!-- p. 196 -->
@@ -10625,84 +11532,92 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 070101 Exonération en faveur des personnes âgées, handicapées ou de condition modeste
 
-<!-- tableau id=p196-t302 pages=196 unite="millions d'euros" -->
+<!-- tableau id=p196-t302 pages=196 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 237 | 1 274 | 1 344 |
 <!-- /tableau -->
 
 <!-- champs id=p196-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
-- **Objectif :** Aider les personnes âgées, modestes ou handicapées
-- **Bénéficiaires 2011 :** 3 515 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1967 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1414-I, 1414 B
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance (P157)
+- **Objectif** : Aider les personnes âgées, modestes ou handicapées
+- **Bénéficiaires 2011** : 3 515 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1967 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1414-I, 1414 B
 <!-- /champs -->
 
 ##### Dégrèvements à la charge de l’Etat
 
 ###### 070201 Dégrèvement d’office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées
 
-<!-- tableau id=p196-t430 pages=196 unite="millions d'euros" -->
+<!-- tableau id=p196-t430 pages=196 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 29 | 30 | 31 |
 <!-- /tableau -->
 
 <!-- champs id=p196-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
-- **Objectif :** Aider le secteur immobilier social
-- **Bénéficiaires 2011 :** 17 400 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1998 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1414-II
+- **Mission et programme** : Égalité des territoires, logement et ville / Urbanisme, territoires et amélioration de l’habitat (P135)
+- **Objectif** : Aider le secteur immobilier social
+- **Bénéficiaires 2011** : 17 400 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1998 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1414-II
 <!-- /champs -->
 
 ###### 070202 Dégrèvement d’office en faveur des bénéficiaires du RMI
 
-<!-- tableau id=p196-t558 pages=196 unite="millions d'euros" -->
+<!-- tableau id=p196-t558 pages=196 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p196-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
-- **Objectif :** Aider les personnes allocataires du RMI
-- **Bénéficiaires 2011 :** 8 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1991 / 2008
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 1414-III
+- **Mission et programme** : Égalité des territoires, logement et ville / Prévention de l’exclusion et insertion des personnes vulnérables (P177)
+- **Objectif** : Aider les personnes allocataires du RMI
+- **Bénéficiaires 2011** : 8 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1991 / 2008
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 1414-III
 <!-- /champs -->
 
 ###### 070203 Dégrèvement en faveur des personnes de condition modeste relogés dans le cadre d’un projet conventionné au titre du programme ANRU
 
-<!-- tableau id=p196-t678 pages=196 unite="millions d'euros" -->
+<!-- tableau id=p196-t678 pages=196 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 27 | 29 | 32 |
 <!-- /tableau -->
 
 <!-- champs id=p196-c04 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
-- **Objectif :** Favoriser l’accès des personnes modestes à la location d’un logement
-- **Bénéficiaires 2011 :** 97 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1414-V
+- **Mission et programme** : Égalité des territoires, logement et ville / Aide à l’accès au logement (P109)
+- **Objectif** : Favoriser l’accès des personnes modestes à la location d’un logement
+- **Bénéficiaires 2011** : 97 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1414-V
 <!-- /champs -->
 
 <!-- p. 197 -->
@@ -10715,82 +11630,90 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 090101 Exonération en faveur de certaines opérations réalisées dans les ZRR
 
-<!-- tableau id=p197-t302 pages=197 unite="millions d'euros" -->
+<!-- tableau id=p197-t302 pages=197 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 3 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p197-c01 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (espaces ruraux)
-- **Bénéficiaires 2011 :** 21 900 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1465 A
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (espaces ruraux)
+- **Bénéficiaires 2011** : 21 900 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1465 A
 <!-- /champs -->
 
 ###### 090102 Exonération en faveur des établissements existants ou créés dans les ZRU
 
-<!-- tableau id=p197-t422 pages=197 unite="millions d'euros" -->
+<!-- tableau id=p197-t422 pages=197 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | ε | nc |
 <!-- /tableau -->
 
 <!-- champs id=p197-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (espaces urbains)
-- **Bénéficiaires 2011 :** 2 200 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2008
-- **Fin d'incidence budgétaire :** 2017
-- **Réf. CGI :** 1466 A-I ter, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (espaces urbains)
+- **Bénéficiaires 2011** : 2 200 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2008
+- **Fin d'incidence budgétaire** : 2017
+- **Réf. CGI** : 1466 A-I ter, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
 <!-- /champs -->
 
 ###### 090103 Exonération en faveur des investissements PME en Corse
 
-<!-- tableau id=p197-t534 pages=197 unite="millions d'euros" -->
+<!-- tableau id=p197-t534 pages=197 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | - |
 <!-- /tableau -->
 
 <!-- champs id=p197-c03 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** 1 200 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2012
-- **Réf. CGI :** 1466 C
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : 1 200 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2012
+- **Réf. CGI** : 1466 C
 <!-- /champs -->
 
 ###### 090104 Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI.Suppression des parts départementales et régionales
 
-<!-- tableau id=p197-t654 pages=197 unite="millions d'euros" -->
+<!-- tableau id=p197-t654 pages=197 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p197-c04 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** 26 200 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 1472 A ter
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : 26 200 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 1472 A ter
 <!-- /champs -->
 
 <!-- p. 198 -->
@@ -10799,102 +11722,112 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 090105 Exonération en faveur des établissements existants ou créés dans les ZFU créées en 1996
 
-<!-- tableau id=p198-t164 pages=198 unite="millions d'euros" -->
+<!-- tableau id=p198-t164 pages=198 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 3 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p198-c01 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (espaces urbains)
-- **Bénéficiaires 2011 :** 7 200 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2006
-- **Fin d'incidence budgétaire :** 2020
-- **Réf. CGI :** 1466 A-I quater, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (espaces urbains)
+- **Bénéficiaires 2011** : 7 200 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2006
+- **Fin d'incidence budgétaire** : 2020
+- **Réf. CGI** : 1466 A-I quater, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
 <!-- /champs -->
 
 ###### 090106 Exonération en faveur des établissements existants ou créés dans les ZFU créées en 2003
 
-<!-- tableau id=p198-t276 pages=198 unite="millions d'euros" -->
+<!-- tableau id=p198-t276 pages=198 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p198-c02 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (espaces urbains)
-- **Bénéficiaires 2011 :** 6 400 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2010
-- **Fin du fait générateur :** 2006
-- **Fin d'incidence budgétaire :** 2021
-- **Réf. CGI :** 1466 A-I quinquies, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (espaces urbains)
+- **Bénéficiaires 2011** : 6 400 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2010
+- **Fin du fait générateur** : 2006
+- **Fin d'incidence budgétaire** : 2021
+- **Réf. CGI** : 1466 A-I quinquies, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
 <!-- /champs -->
 
 ###### 090107 Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU
 
-<!-- tableau id=p198-t388 pages=198 unite="millions d'euros" -->
+<!-- tableau id=p198-t388 pages=198 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 6 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p198-c03 -->
-- **Mission et programme :** Égalité des territoires, logement et ville / Politique de la ville (P147)
-- **Objectif :** Aider certains espaces géographiques (espaces urbains)
-- **Bénéficiaires 2011 :** 18 700 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2011
-- **Fin du fait générateur :** 2014
-- **Fin d'incidence budgétaire :** 2029
-- **Réf. CGI :** 1466 A-I sexies
+- **Mission et programme** : Égalité des territoires, logement et ville / Politique de la ville (P147)
+- **Objectif** : Aider certains espaces géographiques (espaces urbains)
+- **Bénéficiaires 2011** : 18 700 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2011
+- **Fin du fait générateur** : 2014
+- **Fin d'incidence budgétaire** : 2029
+- **Réf. CGI** : 1466 A-I sexies
 <!-- /champs -->
 
 ###### 090108 Abattement sur la base nette imposable des établissements situés dans les départements d’outre-mer
 
-<!-- tableau id=p198-t516 pages=198 unite="millions d'euros" -->
+<!-- tableau id=p198-t516 pages=198 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 12 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p198-c04 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer (P123)
-- **Objectif :** Aider certains espaces géographiques (Outre-mer)
-- **Bénéficiaires 2011 :** 8 200 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2017
-- **Fin d'incidence budgétaire :** 2018
-- **Réf. CGI :** 1466 F
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer (P123)
+- **Objectif** : Aider certains espaces géographiques (Outre-mer)
+- **Bénéficiaires 2011** : 8 200 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2017
+- **Fin d'incidence budgétaire** : 2018
+- **Réf. CGI** : 1466 F
 <!-- /champs -->
 
 ###### 090109 Abattement dégressif en faveur des établissements situés dans la Zone franche Corse et ayant préalablement bénéficié d’une exonération totale
 
-<!-- tableau id=p198-t628 pages=198 unite="millions d'euros" -->
+<!-- tableau id=p198-t628 pages=198 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p198-c05 -->
-- **Mission et programme :** Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
-- **Objectif :** Aider certains espaces géographiques (Corse)
-- **Bénéficiaires 2011 :** 0 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2001
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 1466 B bis, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
+- **Mission et programme** : Politique des territoires / Impulsion et coordination de la politique d’aménagement du territoire (P112)
+- **Objectif** : Aider certains espaces géographiques (Corse)
+- **Bénéficiaires 2011** : 0 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2001
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 1466 B bis, Loi n°2009-1673 de finances pour 2010, article 2, 5.3.2.
 <!-- /champs -->
 
 <!-- p. 199 -->
@@ -10905,22 +11838,24 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ###### 090201 Crédit d’impôt pour les micro entreprises implantées en zone de restructuration de la défense
 
-<!-- tableau id=p199-t180 pages=199 unite="millions d'euros" -->
+<!-- tableau id=p199-t180 pages=199 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p199-c01 -->
-- **Mission et programme :** Défense / Soutien de la politique de la défense (P212)
-- **Objectif :** Accompagner la politique de redéploiement des armées
-- **Bénéficiaires 2011 :** 500 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2009 / 2009
-- **Fin du fait générateur :** 2013
-- **Fin d'incidence budgétaire :** 2015
-- **Réf. CGI :** 1647 C septies
+- **Mission et programme** : Défense / Soutien de la politique de la défense (P212)
+- **Objectif** : Accompagner la politique de redéploiement des armées
+- **Bénéficiaires 2011** : 500 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2009 / 2009
+- **Fin du fait générateur** : 2013
+- **Fin d'incidence budgétaire** : 2015
+- **Réf. CGI** : 1647 C septies
 <!-- /champs -->
 
 <!-- p. 200 -->
@@ -10974,7 +11909,9 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 <!-- p. 202 -->
 <!-- entete-page: 202 Annexes Voies et Moyens II DÉPENSES FISCALES PAR MISSION ET PROGRAMME PLF 2013 -->
 
-<!-- tableau id=p202-t124 pages=202-216 unite="(en millions d’euros)" -->
+<!-- tableau id=p202-t124 pages=202-216 -->
+- **Unité** : (en millions d’euros)
+
 | Numéro de la mesure | Mission / Programme Mesure | Chiffrage pour 2013 |
 | --- | --- | --- |
 | 730302 | Taux de 2,10 % applicable aux ventes d’animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA | 6 |
@@ -11493,10 +12430,8 @@ La norme fiscale de référence de chaque dépense fiscale est constituée par l
 
 ### DÉPENSES FISCALES PAR BÉNÉFICIAIRE
 
-#### ENTREPRISES
-
 <!-- tableau id=p217-t174 pages=217 -->
-ENTREPRISES
+- **Titre** : ENTREPRISES
 
 | Numéro de la mesure | Entreprises Mesure | (en millions d’euros) Chiffrage pour 2013 |
 | --- | --- | --- |
@@ -11540,7 +12475,9 @@ ENTREPRISES
 <!-- p. 218 -->
 <!-- entete-page: 218 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2013 -->
 
-<!-- tableau id=p218-t124 pages=218-223 unite="(en millions d’euros)" -->
+<!-- tableau id=p218-t124 pages=218-223 -->
+- **Unité** : (en millions d’euros)
+
 | Numéro de la mesure | Entreprises Mesure | Chiffrage pour 2013 |
 | --- | --- | --- |
 | 170105 | Déduction pour aléas | nc |
@@ -11732,10 +12669,9 @@ ENTREPRISES
 <!-- p. 224 -->
 <!-- entete-page: 224 Annexes Voies et Moyens II DÉPENSES FISCALES PAR BÉNÉFICIAIRE PLF 2013 -->
 
-#### ENTREPRISES, MÉNAGES
-
-<!-- tableau id=p224-t183 pages=224 unite="(en millions d’euros)" -->
-ENTREPRISES, MÉNAGES
+<!-- tableau id=p224-t183 pages=224 -->
+- **Titre** : ENTREPRISES, MÉNAGES
+- **Unité** : (en millions d’euros)
 
 | Numéro de la mesure | Entreprises, Ménages Mesure | Chiffrage pour 2013 |
 | --- | --- | --- |
@@ -11772,10 +12708,9 @@ ENTREPRISES, MÉNAGES
 <!-- p. 225 -->
 <!-- entete-page: PLF 2013 DÉPENSES FISCALES PAR BÉNÉFICIAIRE Voies et Moyens II Annexes 225 -->
 
-#### MÉNAGES
-
-<!-- tableau id=p225-t183 pages=225-230 unite="(en millions d’euros)" -->
-MÉNAGES
+<!-- tableau id=p225-t183 pages=225-230 -->
+- **Titre** : MÉNAGES
+- **Unité** : (en millions d’euros)
 
 | Numéro de la mesure | Ménages Mesure | Chiffrage pour 2013 |
 | --- | --- | --- |
@@ -11990,7 +12925,7 @@ MÉNAGES
 ### INDICATEURS DE PERFORMANCE
 
 <!-- tableau id=p231-t238 pages=231-232 -->
-Les indicateurs mesurant la performance des dépenses fiscales sont recensés ci-après. Leurs résultats commentés figurent dans les projets annuels de performances concernés.
+- **Titre** : Les indicateurs mesurant la performance des dépenses fiscales sont recensés ci-après. Leurs résultats commentés figurent dans les projets annuels de performances concernés.
 
 | Numéro indicateur mesure | Indicateur de performance Dépense fiscale |
 | --- | --- |
@@ -12698,22 +13633,24 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 100112 Déduction des cotisations versées au titre de l’épargne individuelle et facultative : PERP et produits assimilés (PREFON, COREM et CGOS)
 
-<!-- tableau id=p247-t320 pages=247 unite="millions d'euros" -->
+<!-- tableau id=p247-t320 pages=247 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 375 | 385 | 390 |
 <!-- /tableau -->
 
 <!-- champs id=p247-c01 -->
-- **Objectif :** Orienter l’épargne vers la préparation de la retraite
-- **Bénéficiaires 2011 :** 1 068 030 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Bonne
-- **Création / modification :** 2003 / 2006
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 163 quatervicies
-- **PLF de déclassement :** 2011
+- **Objectif** : Orienter l’épargne vers la préparation de la retraite
+- **Bénéficiaires 2011** : 1 068 030 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Bonne
+- **Création / modification** : 2003 / 2006
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 163 quatervicies
+- **PLF de déclassement** : 2011
 <!-- /champs -->
 
 #### CALCUL DE L’IMPÔT
@@ -12722,38 +13659,42 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 110101 Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge à compter du troisième
 
-<!-- tableau id=p247-t535 pages=247 unite="millions d'euros" -->
+<!-- tableau id=p247-t535 pages=247 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 585 | 600 | 600 |
 <!-- /tableau -->
 
 <!-- champs id=p247-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 1 768 440 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 194
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 1 768 440 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 194
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 110106 Demi-part supplémentaire par orphelin majeur recueilli ou enfant célibataire majeur, ayant demandé son rattachement au foyer fiscal
 
-<!-- tableau id=p247-t633 pages=247 unite="millions d'euros" -->
+<!-- tableau id=p247-t633 pages=247 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 065 | 2 100 | 2 100 |
 <!-- /tableau -->
 
 <!-- champs id=p247-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 1 732 370 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 196 B
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 1 732 370 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 196 B
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 248 -->
@@ -12765,56 +13706,62 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 110303 Limites d’exonération concernant les contribuables à revenus modestes
 
-<!-- tableau id=p248-t180 pages=248 unite="millions d'euros" -->
+<!-- tableau id=p248-t180 pages=248 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p248-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 3 085 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 5-2° et 2° bis
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 3 085 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 5-2° et 2° bis
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 110304 Minimum de perception des cotisations d’impôt sur le revenu
 
-<!-- tableau id=p248-t269 pages=248 unite="millions d'euros" -->
+<!-- tableau id=p248-t269 pages=248 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 21 | 19 | 19 |
 <!-- /tableau -->
 
 <!-- champs id=p248-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 609 420 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 1657-1 bis
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 609 420 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 1657-1 bis
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 110306 Système de décote
 
-<!-- tableau id=p248-t359 pages=248 unite="millions d'euros" -->
+<!-- tableau id=p248-t359 pages=248 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 110 | 2 050 | 2 345 |
 <!-- /tableau -->
 
 <!-- champs id=p248-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 13 930 660 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 197-4
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 13 930 660 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 197-4
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 #### TRAITEMENTS, SALAIRES, PENSIONS ET RENTES VIAGÈRES
@@ -12823,22 +13770,24 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 120308 Déduction des sommes issues d’un compte épargne-temps et affectées par le salarié, dans la limite de 10 jours par an, à un régime de retraite supplémentaire
 
-<!-- tableau id=p248-t545 pages=248 unite="millions d'euros" -->
+<!-- tableau id=p248-t545 pages=248 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p248-c04 -->
-- **Objectif :** Orienter l’épargne vers la préparation de la retraite
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2008 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 83-2° et 2°-0 bis
-- **PLF de déclassement :** 2012
+- **Objectif** : Orienter l’épargne vers la préparation de la retraite
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2008 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 83-2° et 2°-0 bis
+- **PLF de déclassement** : 2012
 <!-- /champs -->
 
 <!-- p. 249 -->
@@ -12852,20 +13801,22 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 130303 Régime d’imposition simplifiée des revenus fonciers n’excédant pas 15 000 €
 
-<!-- tableau id=p249-t192 pages=249 unite="millions d'euros" -->
+<!-- tableau id=p249-t192 pages=249 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p249-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 32
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 32
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 #### REVENUS DE CAPITAUX MOBILIERS
@@ -12874,59 +13825,65 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 140203 Abattement de 40 % sur certains revenus distribués de sociétés françaises ou étrangères
 
-<!-- tableau id=p249-t378 pages=249 unite="millions d'euros" -->
+<!-- tableau id=p249-t378 pages=249 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 290 | 1 300 | 1 300 |
 <!-- /tableau -->
 
 <!-- champs id=p249-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 9 875 240 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Bonne
-- **Création / modification :** 2004 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 158-3-2°
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 9 875 240 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Bonne
+- **Création / modification** : 2004 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 158-3-2°
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 140302 Prélèvement libératoire sur les produits de placements à revenu fixe
 
-<!-- tableau id=p249-t494 pages=249 unite="millions d'euros" -->
+<!-- tableau id=p249-t494 pages=249 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 140 | 115 | - |
 <!-- /tableau -->
 
 <!-- champs id=p249-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 7 371 340 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1965 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 125 A, 125 D
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 7 371 340 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1965 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 125 A, 125 D
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 140305 En cas d’absorption d’un fonds commun de placement (FCP) par un autre OPCVM, report de l’imposition des sommes non distribuées jusqu’à la date de distribution par l’OPCVM absorbant
 
-<!-- tableau id=p249-t595 pages=249 unite="millions d'euros" -->
+<!-- tableau id=p249-t595 pages=249 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p249-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises et ménages
-- **Création / modification :** 1979 / 1990
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 137 bis-I
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises et ménages
+- **Création / modification** : 1979 / 1990
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 137 bis-I
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 250 -->
@@ -12939,109 +13896,121 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 150113 Exonération des plus-values de cession des résidences principales
 
-<!-- tableau id=p250-t192 pages=250 unite="millions d'euros" -->
+<!-- tableau id=p250-t192 pages=250 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 000 | 1 650 | 1 650 |
 <!-- /tableau -->
 
 <!-- champs id=p250-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 U-II-1°
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 U-II-1°
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 150115 Exonération des plus-values de cession des biens expropriés sous condition de remploi de l’indemnité
 
-<!-- tableau id=p250-t282 pages=250 unite="millions d'euros" -->
+<!-- tableau id=p250-t282 pages=250 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p250-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 U-II-4°
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 U-II-4°
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 150116 Exonération des plus-values de cession de biens dont le prix de cession est inférieur à 15 000 €
 
-<!-- tableau id=p250-t372 pages=250 unite="millions d'euros" -->
+<!-- tableau id=p250-t372 pages=250 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p250-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 U-II-6°
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 U-II-6°
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### Plus-values réalisées lors de la cession d’immeubles : Modalités de calcul
 
 ###### 150202 Cessions aux collectivités publiques et apports aux sociétés civiles de construction : report de la taxation à la date de perception effective de l’indemnité ou de la dernière cession des immeubles
 
-<!-- tableau id=p250-t478 pages=250 unite="millions d'euros" -->
+<!-- tableau id=p250-t478 pages=250 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p250-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 238 nonies, 238 decies-I et II, 238 undecies
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 238 nonies, 238 decies-I et II, 238 undecies
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 150206 Report de la taxation des plus-values à la date de cession des biens reçus lors d’opérations de remembrements urbains et ruraux
 
-<!-- tableau id=p250-t554 pages=250 unite="millions d'euros" -->
+<!-- tableau id=p250-t554 pages=250 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p250-c05 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 U-II-5°
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 U-II-5°
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 150207 Abattement fixe sur le montant de la plus-value brute
 
-<!-- tableau id=p250-t629 pages=250 unite="millions d'euros" -->
+<!-- tableau id=p250-t629 pages=250 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p250-c06 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Fin du fait générateur :** 2011
-- **Fin d'incidence budgétaire :** 2011
-- **Réf. CGI :** 150 VE
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Fin du fait générateur** : 2011
+- **Fin d'incidence budgétaire** : 2011
+- **Réf. CGI** : 150 VE
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 251 -->
@@ -13050,38 +14019,42 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 150208 Abattement au-delà de la cinquième année par année de détention de biens immobiliers ou de droits relatifs à ces biens
 
-<!-- tableau id=p251-t164 pages=251 unite="millions d'euros" -->
+<!-- tableau id=p251-t164 pages=251 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 140 | 1 590 | 810 |
 <!-- /tableau -->
 
 <!-- champs id=p251-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 VC-I 1er alinéa
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 VC-I 1er alinéa
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### Plus-values réalisées lors de la cession de biens meubles : Exonérations
 
 ###### 150404 Exonération des plus-values de cession de meubles meublants, d’appareils ménagers, de voitures automobiles et des biens de faible valeur
 
-<!-- tableau id=p251-t278 pages=251 unite="millions d'euros" -->
+<!-- tableau id=p251-t278 pages=251 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p251-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 UA-II
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 UA-II
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### Plus-values réalisées lors de la cession de biens meubles, de droits sociaux ou gains de cession de
@@ -13090,71 +14063,79 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 150510 Imposition forfaitaire au taux de 18% des gains de cession de valeurs mobilières, de droits sociaux et titres assimilés
 
-<!-- tableau id=p251-t378 pages=251 unite="millions d'euros" -->
+<!-- tableau id=p251-t378 pages=251 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 030 | 1 030 | - |
 <!-- /tableau -->
 
 <!-- champs id=p251-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 135 990 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A, 200 A-2, 150 ter, 150 quinquies, 150 sexies, 150 octies, 150 nonies, 150 decies, 150 undecies et 150 duodecies
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 135 990 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A, 200 A-2, 150 ter, 150 quinquies, 150 sexies, 150 octies, 150 nonies, 150 decies, 150 undecies et 150 duodecies
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 150511 Sursis d’imposition des plus-values réalisées en cas d’échange de titres
 
-<!-- tableau id=p251-t484 pages=251 unite="millions d'euros" -->
+<!-- tableau id=p251-t484 pages=251 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p251-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 B, 150 A bis
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 B, 150 A bis
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 150513 Abattement au-delà de la deuxième année par année de détention de biens meubles ou de droits relatifs à ces biens
 
-<!-- tableau id=p251-t552 pages=251 unite="millions d'euros" -->
+<!-- tableau id=p251-t552 pages=251 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p251-c05 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150 VC-I 2ème alinéa
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150 VC-I 2ème alinéa
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 150516 Report d’imposition du gain retiré de l’apport d’une créance de complément de prix
 
-<!-- tableau id=p251-t628 pages=251 unite="millions d'euros" -->
+<!-- tableau id=p251-t628 pages=251 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 51 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p251-c06 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2006 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 B bis
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2006 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 B bis
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 252 -->
@@ -13166,21 +14147,23 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 150702 Exonération des gains réalisés lorsque le montant annuel des cessions ne dépasse pas un certain montant
 
-<!-- tableau id=p252-t180 pages=252 unite="millions d'euros" -->
+<!-- tableau id=p252-t180 pages=252 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 180 | - | - |
 <!-- /tableau -->
 
 <!-- champs id=p252-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1999 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 150-0 A
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1999 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 150-0 A
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 #### BÉNÉFICES NON COMMERCIAUX
@@ -13189,61 +14172,67 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 160102 Abattement de 30 % sur les produits de cession de licences autres que ceux taxés au taux forfaitaire de 16 %
 
-<!-- tableau id=p252-t384 pages=252 unite="millions d'euros" -->
+<!-- tableau id=p252-t384 pages=252 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p252-c02 -->
-- **Objectif :** Augmenter les cessions de licences et brevets
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1948 / 1948
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 93-2
-- **PLF de déclassement :** 2013
+- **Objectif** : Augmenter les cessions de licences et brevets
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1948 / 1948
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 93-2
+- **PLF de déclassement** : 2013
 <!-- /champs -->
 
 ###### 160104 Report d’imposition de la plus-value réalisée lors de l’apport, par un inventeur personne physique, d’un brevet, d’une invention brevetable ou d’un procédé de fabrication industriel à une société chargée de l’exploiter. Exonération totale de la plus-value d’apport au bout de huit ans de détention des titres reçus en rémunération de l’apport
 
-<!-- tableau id=p252-t504 pages=252 unite="millions d'euros" -->
+<!-- tableau id=p252-t504 pages=252 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p252-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1996 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 93 quater-I ter
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1996 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 93 quater-I ter
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 160401 Abattement de 34 % sur les recettes retirées d’une exploitation non commerciale lorsque leur montant annuel n’excède pas 27 000 € hors taxe (32 000 € pour les exercices ouverts à compter du 1er janvier 2009, cette limite étant ensuite actualisée dans les mêmes proportions que le barème de l’impôt sur le revenu)
 
-<!-- tableau id=p252-t645 pages=252 unite="millions d'euros" -->
+<!-- tableau id=p252-t645 pages=252 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 87 | 87 | 87 |
 <!-- /tableau -->
 
 <!-- champs id=p252-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 230 000 entreprises
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 102 ter
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 230 000 entreprises
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 102 ter
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 253 -->
@@ -13253,56 +14242,62 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 160403 Report d’imposition de la plus-value réalisée lors de la levée d’option d’un immeuble pris en crédit-bail et donné en sous-location à un tiers
 
-<!-- tableau id=p253-t164 pages=253 unite="millions d'euros" -->
+<!-- tableau id=p253-t164 pages=253 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p253-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1994 / 1994
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 93 quater-IV
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1994 / 1994
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 93 quater-IV
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 160404 Sursis d’imposition de la plus-value réalisée lors de l’échange de droits sociaux affectés à l’exercice d’une profession non commerciale
 
-<!-- tableau id=p253-t273 pages=253 unite="millions d'euros" -->
+<!-- tableau id=p253-t273 pages=253 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p253-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 93 quater-V
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 93 quater-V
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 160405 Paiement fractionné de l’impôt correspondant aux créances acquises des contribuables qui deviennent associés d’une société
 
-<!-- tableau id=p253-t349 pages=253 unite="millions d'euros" -->
+<!-- tableau id=p253-t349 pages=253 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p253-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1994 / 1997
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 1663 bis
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1994 / 1997
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 1663 bis
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 #### BÉNÉFICES AGRICOLES
@@ -13311,36 +14306,40 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 170301 Mode d’évaluation des immobilisations amortissables en cas de passage du forfait à un régime d’imposition d’après le bénéfice réel
 
-<!-- tableau id=p253-t553 pages=253 unite="millions d'euros" -->
+<!-- tableau id=p253-t553 pages=253 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p253-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 38 sexdecies L de l’annexe III
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 38 sexdecies L de l’annexe III
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 170302 Dispositif permanent d’étalement des revenus agricoles
 
-<!-- tableau id=p253-t651 pages=253 unite="millions d'euros" -->
+<!-- tableau id=p253-t651 pages=253 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p253-c05 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 75-0 B
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 75-0 B
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 254 -->
@@ -13350,20 +14349,22 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 170304 Régime forfaitaire spécial des bois et forêts
 
-<!-- tableau id=p254-t164 pages=254 unite="millions d'euros" -->
+<!-- tableau id=p254-t164 pages=254 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
 <!-- champs id=p254-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 76
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 76
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 #### BÉNÉFICES INDUSTRIELS ET COMMERCIAUX
@@ -13372,38 +14373,42 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 180201 Contribuables exerçant pour la première fois l’option pour un régime réel d’imposition : exonération des plus-values acquises, à la date de prise d’effet de l’option, par les éléments non amortissables de l’actif immobilisé
 
-<!-- tableau id=p254-t349 pages=254 unite="millions d'euros" -->
+<!-- tableau id=p254-t349 pages=254 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p254-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 octodecies
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 octodecies
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 180302 Abattement forfaitaire sur les chiffres d’affaires ou sur les recettes dont le montant n’excède pas certaines limites : - abattement de 71 % applicable aux entreprises BIC réalisant des opérations d’achat-revente ou assimilées d’un montant n’excédant pas 76 300 € (80 000 € pour les exercices ouverts à compter de 2009, cette limite étant ensuite actualisée dans les mêmes proportions que le barème de l’impôt sur le revenu) ; - abattement de 50 % applicable aux entreprises BIC réalisant des prestations de service d’un montant n’excédant pas 27 000 € (32 000 € pour les exercices ouverts à compter de 2009, cette limite étant ensuite actualisée dans les mêmes proportions que le barème de l’impôt sur le revenu)
 
-<!-- tableau id=p254-t449 pages=254 unite="millions d'euros" -->
+<!-- tableau id=p254-t449 pages=254 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 89 | 89 | 89 |
 <!-- /tableau -->
 
 <!-- champs id=p254-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 521 000 entreprises
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 50-0
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 521 000 entreprises
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 50-0
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 255 -->
@@ -13416,98 +14421,108 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 190101 Déduction du revenu imposable des cotisations de retraite ou de prévoyance complémentaire versées à titre facultatif par les non-salariés et leurs conjoints collaborateurs
 
-<!-- tableau id=p255-t204 pages=255 unite="millions d'euros" -->
+<!-- tableau id=p255-t204 pages=255 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 050 | 1 150 | 1 150 |
 <!-- /tableau -->
 
 <!-- champs id=p255-c01 -->
-- **Objectif :** Inciter les professionnels indépendants à constituer une épargne retraite complémentaire
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1994 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 62, 154 bis, 154 bis-0 A
-- **PLF de déclassement :** 2011
+- **Objectif** : Inciter les professionnels indépendants à constituer une épargne retraite complémentaire
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1994 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 62, 154 bis, 154 bis-0 A
+- **PLF de déclassement** : 2011
 <!-- /champs -->
 
 ##### Plus-values
 
 ###### 190201 Imposition des plus-values nettes constatées en cas de décès de l’exploitant selon le régime fiscal des plus-values à long terme
 
-<!-- tableau id=p255-t348 pages=255 unite="millions d'euros" -->
+<!-- tableau id=p255-t348 pages=255 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p255-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 terdecies-2, 93 quater-I
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 terdecies-2, 93 quater-I
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 190202 Étalement de l’imposition de la plus-value nette à court terme pour les entreprises soumises à l’impôt sur le revenu
 
-<!-- tableau id=p255-t446 pages=255 unite="millions d'euros" -->
+<!-- tableau id=p255-t446 pages=255 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p255-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 quaterdecies-1, 93 quater-I
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 quaterdecies-1, 93 quater-I
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 190203 Report d’imposition des plus-values constatées à l’occasion de la transmission à titre gratuit d’une entreprise soumise à l’impôt sur le revenu. Exonération définitive des plus-values en report en cas de poursuite de l’activité par le nouvel exploitant
 
-<!-- tableau id=p255-t544 pages=255 unite="millions d'euros" -->
+<!-- tableau id=p255-t544 pages=255 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p255-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1942 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 41
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1942 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 41
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 190204 Exonération totale ou partielle des plus-values réalisées par les entreprises dont les recettes n’excèdent pas : - 350 000 € s’il s’agit d’entreprises d’achat-revente, de restauration et fourniture de logement (sauf des locations meublées) ou d’entreprises agricoles ; - 126 000 € s’il s’agit d’autres entreprises ou de titulaires de bénéfices non commerciaux
 
-<!-- tableau id=p255-t661 pages=255 unite="millions d'euros" -->
+<!-- tableau id=p255-t661 pages=255 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 130 | 130 | 130 |
 <!-- /tableau -->
 
 <!-- champs id=p255-c05 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1976 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 151 septies
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1976 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 151 septies
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 256 -->
@@ -13516,76 +14531,84 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 190205 Report d’imposition des plus-values d’apport réalisées par une société civile professionnelle à l’occasion d’une fusion et d’opérations assimilées, régime spécial d’imposition des plus-values constatées lors de l’apport d’une entreprise individuelle, et report d’imposition de la plus-value d’apport de titres réalisée par un exploitant individuel ou l’associé d’une société de personnes
 
-<!-- tableau id=p256-t164 pages=256 unite="millions d'euros" -->
+<!-- tableau id=p256-t164 pages=256 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p256-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1980 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 151 octies, 151 octies A, 151 octies B, 151 nonies-IV bis
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1980 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 151 octies, 151 octies A, 151 octies B, 151 nonies-IV bis
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 190206 Exonération définitive des plus-values professionnelles sur cessions de titres de sociétés de personnes lorsque l’activité est poursuivie pendant au moins cinq ans à compter de la date de transmission à titre gratuit
 
-<!-- tableau id=p256-t267 pages=256 unite="millions d'euros" -->
+<!-- tableau id=p256-t267 pages=256 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p256-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1979 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 151 nonies-II-1, III et IV
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1979 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 151 nonies-II-1, III et IV
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 190207 Taxation réduite des plus-values professionnelles à long terme et de certains produits de la propriété industrielle
 
-<!-- tableau id=p256-t384 pages=256 unite="millions d'euros" -->
+<!-- tableau id=p256-t384 pages=256 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
 <!-- champs id=p256-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1965 / 1991
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I, 238 bis G
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1965 / 1991
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I, 238 bis G
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 190209 Abattement par durée de détention sur les plus-values immobilières professionnelles à long terme réalisées par les entreprises relevant de l’impôt sur le revenu
 
-<!-- tableau id=p256-t493 pages=256 unite="millions d'euros" -->
+<!-- tableau id=p256-t493 pages=256 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p256-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 151 septies B
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 151 septies B
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 257 -->
@@ -13601,53 +14624,59 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 200301 Etalement de l’imposition du profit résultant de l’encaissement de certaines indemnités d’assurances
 
-<!-- tableau id=p257-t317 pages=257 unite="millions d'euros" -->
+<!-- tableau id=p257-t317 pages=257 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p257-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1987 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 38 quater
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1987 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 38 quater
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 200303 Report d’imposition des plus-values réalisées à l’occasion d’échanges d’actions ou de titres issus du démembrement d’actions effectués dans le cadre d’une offre publique d’échange (OPE)
 
-<!-- tableau id=p257-t396 pages=257 unite="millions d'euros" -->
+<!-- tableau id=p257-t396 pages=257 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p257-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1987 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 38-7
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1987 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 38-7
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 200306 Option des SARL de famille pour le régime fiscal des sociétés de personnes
 
-<!-- tableau id=p257-t483 pages=257 unite="millions d'euros" -->
+<!-- tableau id=p257-t483 pages=257 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p257-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1980 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 239 bis AA
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1980 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 239 bis AA
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 #### DISPOSITIONS COMMUNES À L’IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX, BÉNÉFICES AGRICOLES ET BÉNÉFICES NON COMMERCIAUX) ET À L’IMPÔT SUR LES SOCIÉTÉS
@@ -13656,19 +14685,21 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 210302 Report de taxation des plus-values nettes à long terme et étalement des plus-values nettes à court terme réalisées à la suite de la perception d’indemnités d’assurances ou de l’expropriation d’immeubles
 
-<!-- tableau id=p257-t669 pages=257 unite="millions d'euros" -->
+<!-- tableau id=p257-t669 pages=257 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p257-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1968 / 1994
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 quaterdecies-1 ter, 39 quindecies-I-1 (4ème alinéa)
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1968 / 1994
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 quaterdecies-1 ter, 39 quindecies-I-1 (4ème alinéa)
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 258 -->
@@ -13678,38 +14709,42 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 210304 Etalement de l’imposition des subventions d’équipement versées par l’Etat ou les collectivités publiques
 
-<!-- tableau id=p258-t164 pages=258 unite="millions d'euros" -->
+<!-- tableau id=p258-t164 pages=258 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p258-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1959 / 2004
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 42 septies
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1959 / 2004
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 42 septies
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 210319 Exonération des plus-values professionnelles réalisées à l’occasion de la transmission d’une entreprise individuelle ou d’une branche complète d’activité
 
-<!-- tableau id=p258-t251 pages=258 unite="millions d'euros" -->
+<!-- tableau id=p258-t251 pages=258 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 120 | 120 | 120 |
 <!-- /tableau -->
 
 <!-- champs id=p258-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 238 quindecies
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 238 quindecies
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 #### DISPOSITIONS COMMUNES À L’IMPÔT SUR LE REVENU (BÉNÉFICES INDUSTRIELS ET COMMERCIAUX) ET À L’IMPÔT SUR LES SOCIÉTÉS
@@ -13718,55 +14753,61 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 230501 Report d’imposition des plus-values réalisées à l’occasion de l’échange de titres consécutif à la fusion de SICAV et FCP
 
-<!-- tableau id=p258-t468 pages=258 unite="millions d'euros" -->
+<!-- tableau id=p258-t468 pages=258 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p258-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1991 / 1995
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 38-5 bis
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1991 / 1995
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 38-5 bis
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 230503 Etalement sur 10 ans des plus-values à court terme réalisées à l’occasion d’opérations de reconversion
 
-<!-- tableau id=p258-t554 pages=258 unite="millions d'euros" -->
+<!-- tableau id=p258-t554 pages=258 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p258-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1967 / 1975
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 quaterdecies-1 bis
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1967 / 1975
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 quaterdecies-1 bis
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ##### Régimes spéciaux d’imposition
 
 ###### 230603 Etalement de l’imposition de certaines subventions afférentes à des dépenses de recherche immobilisées
 
-<!-- tableau id=p258-t649 pages=258 unite="millions d'euros" -->
+<!-- tableau id=p258-t649 pages=258 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p258-c05 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 1990 / 1990
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 236-I bis
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 1990 / 1990
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 236-I bis
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 259 -->
@@ -13777,20 +14818,22 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ##### 250101 Neutralisation des conséquences fiscales pour l’exploitant de l’entreposage chez un tiers de produits agricoles et modalités d’imposition des produits afférents aux stocks
 
-<!-- tableau id=p259-t189 pages=259 unite="millions d'euros" -->
+<!-- tableau id=p259-t189 pages=259 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p259-c01 -->
-- **Objectif :** Aider le secteur agricole
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Création / modification :** 2005 / 2008
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 38 quinquies
-- **PLF de déclassement :** 2011
+- **Objectif** : Aider le secteur agricole
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Création / modification** : 2005 / 2008
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 38 quinquies
+- **PLF de déclassement** : 2011
 <!-- /champs -->
 
 <!-- p. 260 -->
@@ -13804,75 +14847,83 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ##### 320103 Taxation au taux zéro des plus-values brutes à long terme provenant de cession de titres de participation et de certaines parts de FCPR et de SCR, ainsi que, sous certaines conditions, de leurs distributions (le chiffrage mentionné est une donnée brute et ne tient pas compte de l’élasticité de la base imposable en fonction d’une éventuelle taxation).
 
-<!-- tableau id=p260-t290 pages=260 unite="millions d'euros" -->
+<!-- tableau id=p260-t290 pages=260 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 140 | 6 950 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p260-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 4 700 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 1991 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 39 terdecies-1, 219-I-a à 219-I-a sexies
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 4 700 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 1991 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 39 terdecies-1, 219-I-a à 219-I-a sexies
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ##### 320110 Régime du report en arrière des déficits (carry back)
 
-<!-- tableau id=p260-t415 pages=260 unite="millions d'euros" -->
+<!-- tableau id=p260-t415 pages=260 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p260-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 220 quinquies
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 220 quinquies
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### 320117 Taxation à un taux réduit du bénéfice fiscal réalisé par les petites entreprises dans la limite d’un plafond
 
-<!-- tableau id=p260-t482 pages=260 unite="millions d'euros" -->
+<!-- tableau id=p260-t482 pages=260 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 530 | 2 550 | 2 550 |
 <!-- /tableau -->
 
 <!-- champs id=p260-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 630 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 219-I-b
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 630 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 219-I-b
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 #### RÉGIMES SPÉCIAUX
 
 ##### 330101 Régime des sociétés mères et filiales : non-imposition, sur option, des produits de participations représentant au moins 5 % du capital d’autres sociétés
 
-<!-- tableau id=p260-t660 pages=260 unite="millions d'euros" -->
+<!-- tableau id=p260-t660 pages=260 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 23 800 | 25 100 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p260-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 46 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 216
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 46 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 216
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 261 -->
@@ -13883,93 +14934,103 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ##### 330102 Régime spécial des fusions de sociétés et opérations assimilées (apports partiels d’actif et scissions)
 
-<!-- tableau id=p261-t164 pages=261 unite="millions d'euros" -->
+<!-- tableau id=p261-t164 pages=261 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p261-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 209-II, 210 A, 210 B, 210 B bis, 210 C
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 209-II, 210 A, 210 B, 210 B bis, 210 C
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### 330104 Régime d’intégration fiscale de droit commun des résultats des groupes de sociétés françaises
 
-<!-- tableau id=p261-t232 pages=261 unite="millions d'euros" -->
+<!-- tableau id=p261-t232 pages=261 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 18 500 | 19 200 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p261-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 100 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 223 A à 223 U
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 100 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 223 A à 223 U
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### 330105 Régime spécial destiné à faciliter la transformation de sociétés préexistantes en SCOP
 
-<!-- tableau id=p261-t322 pages=261 unite="millions d'euros" -->
+<!-- tableau id=p261-t322 pages=261 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p261-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 210 D
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 210 D
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 #### DISPOSITIONS RELATIVES À L’IMPOSITION FORFAITAIRE ANNUELLE
 
 ##### 340106 Exonération de l’imposition forfaitaire annuelle des personnes morales passibles de l’impôt sur les sociétés dont le chiffre d’affaires majoré des produits financiers est inférieur à 400 000 € en 2008, 1 500 000 € en 2009 et 15 000 000 € en 2010
 
-<!-- tableau id=p261-t470 pages=261 unite="millions d'euros" -->
+<!-- tableau id=p261-t470 pages=261 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 920 | 1 910 | 1 910 |
 <!-- /tableau -->
 
 <!-- champs id=p261-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 1 295 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 223 septies
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 1 295 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 223 septies
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 #### CONTRIBUTION SUR LES REVENUS LOCATIFS
 
 ##### 350101 Exonération de contribution sur les revenus locatifs pour les loyers inférieurs à un certain plafond
 
-<!-- tableau id=p261-t656 pages=261 unite="millions d'euros" -->
+<!-- tableau id=p261-t656 pages=261 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p261-c05 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 234 nonies-III
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 234 nonies-III
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 262 -->
@@ -13984,40 +15045,44 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 400204 Limitation du total formé par l’impôt sur le revenu et l’impôt de solidarité sur la fortune à 85 % (75% à compter de 2013) des revenus du redevable pour l’année précédente
 
-<!-- tableau id=p262-t305 pages=262 unite="millions d'euros" -->
+<!-- tableau id=p262-t305 pages=262 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 514 | - | 665 |
 <!-- /tableau -->
 
 <!-- champs id=p262-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 6 900 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 V bis
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 6 900 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 V bis
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 400302 Abattement sur la résidence principale
 
-<!-- tableau id=p262-t418 pages=262 unite="millions d'euros" -->
+<!-- tableau id=p262-t418 pages=262 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 406 | 200 | 400 |
 <!-- /tableau -->
 
 <!-- champs id=p262-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 885 S
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 885 S
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 263 -->
@@ -14032,80 +15097,88 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 520113 Dispense de dépôt de la déclaration des successions dont l’actif brut successoral est inférieur à un certain montant, et du paiement des droits y afférents
 
-<!-- tableau id=p263-t305 pages=263 unite="millions d'euros" -->
+<!-- tableau id=p263-t305 pages=263 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p263-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 796-0, 800
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 796-0, 800
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 520119 Exonération tous les dix ans des dons en numéraire effectués par une personne de moins de 80 ans, dans la limite de 31 865 € (montant en 2012) au profit de chacun de ses enfants, petits-enfants, arrières-petits-enfants ou, à défaut d’une telle descendance, d’un neveu ou d’une nièce ou, par représentation, d’un petit-neveu ou d’une petite-nièce
 
-<!-- tableau id=p263-t403 pages=263 unite="millions d'euros" -->
+<!-- tableau id=p263-t403 pages=263 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
 <!-- champs id=p263-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 110 000 ménages
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Création / modification :** 2007 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 790 G
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 110 000 ménages
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Création / modification** : 2007 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 790 G
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 520120 Exonération de droit de succession pour les frères et soeurs du défunt lorsque le successible est célibataire, veuf ou divorcé, âgé de plus de cinquante ans ou infirme et a été domicilié avec le défunt dans les cinq ans qui précédent le décès
 
-<!-- tableau id=p263-t539 pages=263 unite="millions d'euros" -->
+<!-- tableau id=p263-t539 pages=263 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p263-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 1 800 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2007 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 796-0 ter
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 1 800 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2007 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 796-0 ter
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ##### Abattements
 
 ###### 520203 Abattement sur les donations consenties au profit des petits-enfants
 
-<!-- tableau id=p263-t672 pages=263 unite="millions d'euros" -->
+<!-- tableau id=p263-t672 pages=263 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p263-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 49 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1996 / 2002
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 790 B
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 49 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1996 / 2002
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 790 B
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 264 -->
@@ -14114,98 +15187,108 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 520204 Abattement sur la résidence principale.
 
-<!-- tableau id=p264-t164 pages=264 unite="millions d'euros" -->
+<!-- tableau id=p264-t164 pages=264 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 12 | 8 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p264-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 764 bis
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 764 bis
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 520206 Abattement applicable aux donations consenties au profit de neveux ou nièces
 
-<!-- tableau id=p264-t254 pages=264 unite="millions d'euros" -->
+<!-- tableau id=p264-t254 pages=264 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p264-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 8 400 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 790 C
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 8 400 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 790 C
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 520207 Abattement applicable aux donations réalisées en faveur des arrières petits enfants
 
-<!-- tableau id=p264-t355 pages=264 unite="millions d'euros" -->
+<!-- tableau id=p264-t355 pages=264 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p264-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 900 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2005 / 2005
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 790 D
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 900 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2005 / 2005
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 790 D
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 520208 Application d’un abattement de 57 000 € à certaines successions entre frères et soeurs lorsque le successible est célibataire, veuf ou divorcé, âgé de plus de cinquante ans ou infirme et a été domicilié avec le défunt dans les cinq ans qui précédent le décès
 
-<!-- tableau id=p264-t456 pages=264 unite="millions d'euros" -->
+<!-- tableau id=p264-t456 pages=264 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | - |
 <!-- /tableau -->
 
 <!-- champs id=p264-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2004 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 788-II
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2004 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 788-II
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ##### Réductions de droits
 
 ###### 520301 Réduction de droits en raison du nombre d’enfants du donataire ou de l’héritier
 
-<!-- tableau id=p264-t588 pages=264 unite="millions d'euros" -->
+<!-- tableau id=p264-t588 pages=264 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p264-c05 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 25 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 1942 / 2007
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 780, 781, 783
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 25 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 1942 / 2007
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 780, 781, 783
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 265 -->
@@ -14215,22 +15298,24 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 520305 Réduction de droits de 50% pour certaines donations d’entreprises répondant aux conditions des articles 787 B et 787 C du CGI
 
-<!-- tableau id=p265-t164 pages=265 unite="millions d'euros" -->
+<!-- tableau id=p265-t164 pages=265 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 660 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p265-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 36 000 ménages
-- **Méthode de chiffrage :** Simulation
-- **Fiabilité :** Très bonne
-- **Création / modification :** 2003 / 2011
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Fin d'incidence budgétaire :** dépense fiscale non-bornée
-- **Réf. CGI :** 790
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : 36 000 ménages
+- **Méthode de chiffrage** : Simulation
+- **Fiabilité** : Très bonne
+- **Création / modification** : 2003 / 2011
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Fin d'incidence budgétaire** : dépense fiscale non-bornée
+- **Réf. CGI** : 790
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 #### DROITS DUS PAR LES SOCIÉTÉS
@@ -14239,54 +15324,60 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 570103 Exonération de droits fixes des apports purs et simples ainsi que certains apports onéreux effectués lors de la constitution de sociétés
 
-<!-- tableau id=p265-t380 pages=265 unite="millions d'euros" -->
+<!-- tableau id=p265-t380 pages=265 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 65 | 65 | 65 |
 <!-- /tableau -->
 
 <!-- champs id=p265-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** 167 000 entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Ordre de grandeur
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 810 bis, 810 ter et 810 quater
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : 167 000 entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Ordre de grandeur
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 810 bis, 810 ter et 810 quater
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ##### Dispositions diverses
 
 ###### 570201 Dispense de droits d’enregistrement pour les fonds communs de placement
 
-<!-- tableau id=p265-t493 pages=265 unite="millions d'euros" -->
+<!-- tableau id=p265-t493 pages=265 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p265-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 832
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 832
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 ###### 570203 Enregistrement gratis des constitutions et dissolutions d’organismes d’habitation à loyer modéré
 
-<!-- tableau id=p265-t561 pages=265 unite="millions d'euros" -->
+<!-- tableau id=p265-t561 pages=265 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p265-c04 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 1052-I
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 1052-I
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 266 -->
@@ -14299,20 +15390,22 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ##### 740104 Franchise en base pour les assujettis dont le chiffre d’affaires n’excède pas : - 76 300 € (80 000 € à compter de 2009, cette limite étant ensuite actualisée dans les mêmes proportions que le barème de l’impôt sur le revenu) s’ils réalisent des livraisons de biens, des ventes à consommer sur place ou des prestations d’hébergement de type "chambres d’hôtes", "gîtes ruraux" ou "meublés de tourisme" ; - 27 000 € (32 000 € à compter de 2009, cette limite étant ensuite actualisée dans les mêmes proportions que le barème de l’impôt sur le revenu) s’ils réalisent d’autres prestations de services
 
-<!-- tableau id=p266-t290 pages=266 unite="millions d'euros" -->
+<!-- tableau id=p266-t290 pages=266 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 350 | 350 | 350 |
 <!-- /tableau -->
 
 <!-- champs id=p266-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Fiabilité :** Bonne
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Réf. CGI :** 293 B
-- **PLF de déclassement :** 2006
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Fiabilité** : Bonne
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Réf. CGI** : 293 B
+- **PLF de déclassement** : 2006
 <!-- /champs -->
 
 <!-- p. 267 -->
@@ -14327,59 +15420,65 @@ Leur recensement ainsi que leur évaluation est l’objet de la présente annexe
 
 ###### 800101 Exonération de taxe intérieure de consommation pour les produits pétroliers utilisés par certains bateaux
 
-<!-- tableau id=p267-t305 pages=267 unite="millions d'euros" -->
+<!-- tableau id=p267-t305 pages=267 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 278 | 278 | 278 |
 <!-- /tableau -->
 
 <!-- champs id=p267-c01 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1928 / 1978
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Code des Douanes :** 190
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1928 / 1978
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Code des Douanes** : 190
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 800102 Exonération de taxe intérieure de consommation pour autoconsommation des produits pétroliers dans les raffineries
 
-<!-- tableau id=p267-t414 pages=267 unite="millions d'euros" -->
+<!-- tableau id=p267-t414 pages=267 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 80 | 70 | 65 |
 <!-- /tableau -->
 
 <!-- champs id=p267-c02 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1956 / 1966
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 C III , 266 quinquies - alinéa 4 b), 266 quinquies B - alinéa 4) 2°
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1956 / 1966
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 C III , 266 quinquies - alinéa 4 b), 266 quinquies B - alinéa 4) 2°
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 ###### 800109 Exonération de taxe intérieure de consommation pour les produits énergétiques utilisés comme carburant ou combustible à bord des aéronefs, à l’exclusion des aéronefs de tourisme privé
 
-<!-- tableau id=p267-t523 pages=267 unite="millions d'euros" -->
+<!-- tableau id=p267-t523 pages=267 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 000 | 3 000 | 3 000 |
 <!-- /tableau -->
 
 <!-- champs id=p267-c03 -->
-- **Objectif :**
-- **Bénéficiaires 2011 :** (nombre non déterminé) entreprises
-- **Méthode de chiffrage :** Reconstitution de base taxable à partir de données autres que fiscales
-- **Fiabilité :** Bonne
-- **Création / modification :** 1928 / 2001
-- **Fin du fait générateur :** dépense fiscale non-bornée
-- **Code des Douanes :** 265 bis-1-b
-- **PLF de déclassement :** 2009
+- **Objectif** :
+- **Bénéficiaires 2011** : (nombre non déterminé) entreprises
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Fiabilité** : Bonne
+- **Création / modification** : 1928 / 2001
+- **Fin du fait générateur** : dépense fiscale non-bornée
+- **Code des Douanes** : 265 bis-1-b
+- **PLF de déclassement** : 2009
 <!-- /champs -->
 
 <!-- p. 268 -->

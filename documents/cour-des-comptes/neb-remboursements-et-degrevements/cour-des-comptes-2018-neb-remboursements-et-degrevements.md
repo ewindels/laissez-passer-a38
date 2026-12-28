@@ -228,19 +228,17 @@ L’exécution 2018 est significativement supérieure à la budgétisation en LF
 
 ##### 1.1.1 Une programmation initiale en hausse de 11,1 Md€ par rapport à la LFI 2017
 
-###### Tableau n° 1 : Programmation initiale de la mission (CP, en Md€)
-
 <!-- tableau id=p012-t448 pages=12 -->
-Tableau n° 1 : Programmation initiale de la mission (CP, en Md€)
+- **Titre** : Tableau n° 1 : Programmation initiale de la mission (CP, en Md€)
 
 |  | LFI 2017 | Exécution 2017 | PLF 2018 | LFI 2018 | Écart LFI 2018 / LFI 2017 |
 | --- | --- | --- | --- | --- | --- |
 | P. 200 | 96,96 | 99,91 | 100,16 | 104,76 | 7,80 |
 | P. 201 | 11,87 | 12,66 | 15,05 | 15,21 | 3,34 |
 | Mission | 108,83 | 112,57 | 115,20 | 119,97 | 11,14 |
-<!-- /tableau -->
 
-Source : lois de finances pour 2016 et 2017 ; projet annuel de performances « Remboursements et dégrèvements » annexé au PLF pour 2017
+- **Source** : lois de finances pour 2016 et 2017 ; projet annuel de performances « Remboursements et dégrèvements » annexé au PLF pour 2017
+<!-- /tableau -->
 
 ###### 1.1.1.1 Le PLF pour 2018 prévoyait une hausse de la dépense de plus de 6 Md€ par rapport à la LFI 2017, en raison des crédits d’impôts et du dégrèvement de taxe d’habitation
 
@@ -282,10 +280,8 @@ La LFR pour 2018 a procédé à une ouverture de crédits de 4,6 Md€. Ce relè
 
 S’agissant des R&D d’impôts locaux, la LFR a légèrement ajusté à la hausse les crédits de l’action relative à la contribution économique territoriale et à la taxe foncière.
 
-###### Tableau n° 2 : Consommation de crédits prévue pour en LFI et LFR 2018, mission (CP, en Md€)
-
 <!-- tableau id=p014-t442 pages=14 -->
-Tableau n° 2 : Consommation de crédits prévue pour en LFI et LFR 2018, mission (CP, en Md€)
+- **Titre** : Tableau n° 2 : Consommation de crédits prévue pour en LFI et LFR 2018, mission (CP, en Md€)
 
 |  | P. 200 | P. 201 | Mission |
 | --- | --- | --- | --- |
@@ -295,9 +291,9 @@ Tableau n° 2 : Consommation de crédits prévue pour en LFI et LFR 2018, missio
 | 4. Crédits consommés | 110,02 | 15,71 | 125,73 |
 | Écart exécution – LFI (4)-(1) | 5,26 | 0,50 | \+5,76 |
 | Écart exécution - crédits disponibles (4) - (3) | 1,36 | -0,26 | \+1,10 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 ##### 1.1.2 Une exécution supérieure à la prévision initiale (+5,8 Md€) et à la LFR (+1,1 Md€)
 
@@ -308,10 +304,8 @@ Les R&D d’impôts d’État sont supérieurs de 5,3 Md€ à la LFI et de 1,4 
 <!-- p. 15 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 15 -->
 
-###### Tableau n° 3 : Programmation et exécution du programme 200 (en Md€ et en %, CP)
-
 <!-- tableau id=p015-t245 pages=15 -->
-Tableau n° 3 : Programmation et exécution du programme 200 (en Md€ et en %, CP)
+- **Titre** : Tableau n° 3 : Programmation et exécution du programme 200 (en Md€ et en %, CP)
 
 |  | Action › Sous-action | Intitulé |  | LFI 2018 | LFR |  | Exécution › 2018 |  | Écart à la LFI | en % | en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -337,9 +331,9 @@ Tableau n° 3 : Programmation et exécution du programme 200 (en Md€ et en %, 
 | › 200-13-07 |  | ANV |  | 2,05 | 1,92 |  | 1,91 |  | -0,14 |  | -6,8% |
 | › 200-13-08 |  | DA/IM |  | 0,65 | 1,48 |  | 1,24 |  | 0,59 |  | 90,8% |
 | Total P. 200 |  |  | R&D Impôts d'État | 104,76 | 108,67 | 110,02 |  | 5,26 |  | 5,0% |  |
-<!-- /tableau -->
 
-Source : documentation budgétaires ; extractions Chorus
+- **Source** : documentation budgétaires ; extractions Chorus
+<!-- /tableau -->
 
 ###### Des REIS plus élevés que prévu de +1,4 Md€
 
@@ -364,10 +358,8 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 Le partage entre le montant des REIS donnant lieu à restitution et ceux s’imputant sur l’impôt dû fait l’objet d’estimations et n’est pas retracé dans les données comptables. Sur cette base,, l’administration estime que la sur-exécution de 2018 de la dépense par rapport aux prévisions résulte principalement du dynamisme moindre que prévu du bénéfice fiscal 2017 (4,3 % au lieu de 4,8 % prévu). Ce moindre bénéfice fiscal fait augmenter les restitutions d’excédents d’IS mais également et de contributions additionnelles à l’IS (+0,5 Md€ restitués).
 
-###### Tableau n° 4 : Décomposition des REIS – estimations, données non comptables
-
 <!-- tableau id=p016-t531 pages=16 -->
-Tableau n° 4 : Décomposition des REIS – estimations, données non comptables
+- **Titre** : Tableau n° 4 : Décomposition des REIS – estimations, données non comptables
 
 |  | LFI 2018 | Exécution 2018 | Écart à la LFI |
 | --- | --- | --- | --- |
@@ -379,9 +371,9 @@ Tableau n° 4 : Décomposition des REIS – estimations, données non comptables
 | Bénéfice fiscal | 8,8 | 10 | \+1,2 |
 | Taux de croissance du bf n-1 | 4,8 % | 4,3 % |  |
 | Total des REIS | 16,1 | 17,4 | \+1,3 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 17 -->
@@ -457,17 +449,15 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 Historiquement, le taux de croissance des RCTVA est erratique.
 
-###### Tableau n° 5 : Chronique du taux de croissance des Remboursements de crédits de TVA
-
 <!-- tableau id=p018-t465 pages=18 -->
-Tableau n° 5 : Chronique du taux de croissance des Remboursements de crédits de TVA
+- **Titre** : Tableau n° 5 : Chronique du taux de croissance des Remboursements de crédits de TVA
 
 | En % | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de croissance des RCTVA | 4,69 | -12,9 | 7,64 | 6,51 | -4,57 | 1,27 | 4,04 | 1,24 | 1,53 | 3,16 |
-<!-- /tableau -->
 
-Source : documentation budgétaire ; extractions Chorus
+- **Source** : documentation budgétaire ; extractions Chorus
+<!-- /tableau -->
 
 ###### Des décharges d’IS exceptionnelles (+ 2,4 Md€)
 
@@ -525,19 +515,17 @@ L’action relative à la gestion des autres impôts directs est exécutée à h
 
 Le coût du contentieux « taxe sur les dividendes » peut être aujourd’hui évalué à 10 Md€ environ.
 
-###### Tableau n° 6 : Estimation du coût du contentieux « taxe sur les dividendes » (Md€)
-
 <!-- tableau id=p020-t364 pages=20 -->
-Tableau n° 6 :  Estimation du coût du contentieux « taxe sur les dividendes » (Md€)
+- **Titre** : Tableau n° 6 :  Estimation du coût du contentieux « taxe sur les dividendes » (Md€)
 
 |  | 2017 | 2018 | 2019 (PLF) | Total |
 | --- | --- | --- | --- | --- |
 | Droits dégrevés | 4,72 | 3,75 | 0,40 | 8,87 |
 | Intérêts moratoires | 0,54 | 0,45 | 0,10 | 1,09 |
 | Total | 5,26 | 4,20 | 0,50 | 9,96 |
-<!-- /tableau -->
 
-Source : rapports annuels de performance, synthèse Cour des comptes
+- **Source** : rapports annuels de performance, synthèse Cour des comptes
+<!-- /tableau -->
 
 Le contentieux OPCVM qui devait générer des décaissements de 0,8 Md€ a finalement conduit à des dépenses de 0,3 Md€ seulement.
 
@@ -554,10 +542,8 @@ Des comparaisons internationales pourraient être utiles sur le taux choisi pour
 
 La programmation initiale prévoyait un retour des contentieux et recours gracieux de taxes foncières à hauteur de 0,9 Md€, soit un montant nettement inférieur à l’exécution 2017 de 1,3 Md€ (fruit des contentieux d'attribution qui résultaient de la dégradation des délais de publication des mutations au fichier immobilier, point de progrès identifié dans la NEB pour 2017). Cette prévision s’est révélée optimiste : ces contentieux sont restés au même niveau qu’en 2017, sans amélioration. L’écart à la prévision sur l’ensemble du programme 201 demeure cependant limité.
 
-###### Tableau n° 7 : Programmation et exécution du programme 201 (CP, Md€)
-
 <!-- tableau id=p021-t347 pages=21 -->
-Tableau n° 7 : Programmation et exécution du programme 201 (CP, Md€)
+- **Titre** : Tableau n° 7 : Programmation et exécution du programme 201 (CP, Md€)
 
 | Action | Intitulé | LFI 2018 | LFR 2018 | Exécution 2018 | Écart à la LFI (Md €) | Écart à la LFI (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -566,19 +552,17 @@ Tableau n° 7 : Programmation et exécution du programme 201 (CP, Md€)
 | 201-03 | TH | 7,03 | 7,05 | 6,71 | -0,32 | -4,6% |
 | 201-04 | ANV | 0,53 | 0,51 | 0,54 | 0,01 | 1,9% |
 | Total P. 201 | R&D impôts locaux | 15,21 | 15,97 | 15,72 | 0,51 | 3,4% |
-<!-- /tableau -->
 
-Source : documentation budgétaires ; extractions Chorus
+- **Source** : documentation budgétaires ; extractions Chorus
+<!-- /tableau -->
 
 En définitive, la mission est exécutée à hauteur de 125,7 Md€ au lieu de 124,6 Md€ de crédits évaluatifs prévus en LFR. L’exécution a dépassé la prévision au cours du mois de décembre, en particulier en raison des opérations enregistrées (parfois sans décaissements) sur la ligne 13 – 02 (contentieux à l’IS non anticipés).
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Graphique n° 6 : Programmation et exécution – synthèse pour la mission (CP, Md€)
-
 <!-- tableau id=p022-t206 pages=22 -->
-Graphique n° 6 : Programmation et exécution – synthèse pour la mission (CP, Md€)
+- **Titre** : Graphique n° 6 : Programmation et exécution – synthèse pour la mission (CP, Md€)
 
 | Action | Intitulé | LFI 2018 | LFR 2018 | Exécution 2018 | Écart à la LFI (Md €) | Écart à la LFI (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -610,9 +594,9 @@ Graphique n° 6 : Programmation et exécution – synthèse pour la mission (CP,
 | 201-04 | ANV | 0,53 | 0,51 | 0,54 | 0,01 | 1,9% |
 | Total P. 201 | R&D impôts locaux | 15,21 | 15,97 | 15,71 | 0,50 | 3,4% |
 | Total mission | R&D | 119,97 | 124,64 | 125,73 | 5,76 | 4,8% |
-<!-- /tableau -->
 
-Source : documentation budgétaire, extraction Chorus ; synthèse Cour des comptes
+- **Source** : documentation budgétaire, extraction Chorus ; synthèse Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 23 -->
@@ -628,10 +612,8 @@ Les remboursements et dégrèvements correspondant à des droits des contribuabl
 
 ##### 1.2.1 Une augmentation des R&D d’impôts d’État sous l’effet des crédits d’impôts et de la mécanique de l’impôt (+10,1 Md€)
 
-###### Tableau n° 8 : Exécution 2017 et 2018 P200 (Md€)
-
 <!-- tableau id=p024-t297 pages=24 -->
-Tableau n° 8 : Exécution 2017 et 2018 P200 (Md€)
+- **Titre** : Tableau n° 8 : Exécution 2017 et 2018 P200 (Md€)
 
 | Sous-action | Intitulé | Exécution 2017 | Exécution 2018 | Variation 2018/2017 |
 | --- | --- | --- | --- | --- |
@@ -657,9 +639,9 @@ Tableau n° 8 : Exécution 2017 et 2018 P200 (Md€)
 | › 200-13-07 | ANV | 1,92 | 1,91 | -0,01 |
 | › 200-13-08 | DA/IM | 1,32 | 1,24 | -0,08 |
 | Total P. 200 | R&D impôts d'État | 99,91 | 110,02 | 10,11 |
-<!-- /tableau -->
 
-Source : documentation budgétaires ; extractions Chorus
+- **Source** : documentation budgétaires ; extractions Chorus
+<!-- /tableau -->
 
 En 2017, les R&D d’État avaient déjà connu une augmentation de plus de 9 Md€ par rapport à 2016 due aux dépenses de contentieux et au dynamisme des crédits d’impôt. En 2018, les R&D liés à la mécanique de l’impôt sont dynamiques dans un contexte macroéconomique moins favorable (+4,6 Md€ au lieu de -1,3 Md€ en 2017), ceux liés aux politiques publiques augmentent plus rapidement que l’an dernier sous l’effet des crédits d’impôts (+5,7 Md€ au lieu de +3,1 Md€ en 2017) alors que les dépenses de contentieux restent stables, à un niveau élevé.
 
@@ -701,10 +683,8 @@ Les REIS augmentent de 2,9 Md€. L’essentiel de la croissance d’une année 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Décomposition des remboursements d’excédents d’IS (estimation en Md€)
-
 <!-- tableau id=p026-t206 pages=26 -->
-Tableau n° 9 : Décomposition des remboursements d’excédents d’IS (estimation en Md€)
+- **Titre** : Tableau n° 9 : Décomposition des remboursements d’excédents d’IS (estimation en Md€)
 
 |  | Action | 2017 | 2018 | Écart |
 | --- | --- | --- | --- | --- |
@@ -715,18 +695,16 @@ Tableau n° 9 : Décomposition des remboursements d’excédents d’IS (estimat
 | Remb. d’impôts assimilés à l’IS |  | 0,5 | 0,9 | \+0,4 |
 | Croissance du bénéfice fiscal (n-1) |  | 7,8 | 10,0 | \+2.2 |
 | Total des REIS |  | 14,6 | 17,4 | \+2,8 |
-<!-- /tableau -->
 
-Source : documentation budgétaires ; extractions Chorus
+- **Source** : documentation budgétaires ; extractions Chorus
+<!-- /tableau -->
 
 - Les R&D liés aux politiques publiques augmentent (+5,7 Md€) sous l’effet du crédit d’impôt pour l’emploi d’un salarié à domicile et du CICE.
 
 L’augmentation forte des R&D d’IR au titre des politiques publiques est lié à la transformation de la réduction d’impôt pour l’emploi d’un salarié à domicile en crédit d’impôt. Le coût de cette dépense fiscale est évalué par la DGFIP à environ 4,7 Md€ à la date de l’instruction, dont 1,5 Md€ est restitué (au lieu de 2,1 Md€ en 2017 dont 0,3 Md€ était restitué). Le reste de la dépense est pour l’essentiel constitué des restitutions résultant du crédit d’impôt pour la transition énergétique (0,8 Md€), du prélèvement forfaitaire obligatoire (0,5 Md€), du crédit d’impôt pour frais de garde (0,5 Md€) et du CICE qui a également une incidence sur l’IR.
 
-###### Tableau n° 10 : Imputations et restitutions de CICE et de CIR sur l’IS (Md€) de 2016 à 2018 (estimation pour 2018)
-
 <!-- tableau id=p026-t588 pages=26 -->
-Tableau n° 10 : Imputations et restitutions de CICE et de CIR sur l’IS (Md€) de 2016 à 2018 (estimation pour 2018)
+- **Titre** : Tableau n° 10 : Imputations et restitutions de CICE et de CIR sur l’IS (Md€) de 2016 à 2018 (estimation pour 2018)
 
 |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -736,9 +714,9 @@ Tableau n° 10 : Imputations et restitutions de CICE et de CIR sur l’IS (Md€
 | Imputations CIR | 1,9 | 2,1 | 2,1 |
 | Restitutions CIR | 3,7 | 4 | 4,1 |
 | Total CIR | 5,6 | 6,1 | 6,2 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 27 -->
@@ -759,10 +737,8 @@ Pour la sous-action « gestion des impôts d’État » pour les droits d’enre
 
 Les admissions en non-valeur d’impôts d’État sont stables par rapport à 2017, après plusieurs années consécutives de baisse.
 
-###### Tableau n° 11 : Montant des admissions en non-valeur par impôt et par année (CP, Md €)
-
 <!-- tableau id=p027-t595 pages=27 -->
-Tableau n° 11 : Montant des admissions en non-valeur par impôt et par année (CP, Md €)
+- **Titre** : Tableau n° 11 : Montant des admissions en non-valeur par impôt et par année (CP, Md €)
 
 |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -771,36 +747,32 @@ Tableau n° 11 : Montant des admissions en non-valeur par impôt et par année (
 | TVA | 1242 | 1158 | 1062 |
 | Autres | 131 | 132 | 147 |
 | Total des ANV | 2063 | 1916 | 1906 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
 Les remises de débet s’établissent, quant à elles, comme suit.
 
-###### Tableau n° 12 : Remises de débet, 2016 – 2018
-
 <!-- tableau id=p028-t221 pages=28 -->
-Tableau n° 12 : Remises de débet, 2016 – 2018
+- **Titre** : Tableau n° 12 : Remises de débet, 2016 – 2018
 
 |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
 | Nombre de dossiers | 911 | 1 040 | 835 |
 | Montant moyen (€) | 118 842 | 246 509 | 175 232 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 ##### 1.2.2 Une augmentation des R&D d’impôts locaux en raison du dégrèvement de taxe d’habitation (+3,1 Md€)
 
 Les R&D d’impôts locaux sont exécutés à hauteur de 15,7 Md€ en 2018 au lieu de 12,7 Md€ en 2017.
 
-###### Tableau n° 13 : Évolution des dépenses du programme 201 entre 2017 et 2018 (Md€, CP)
-
 <!-- tableau id=p028-t388 pages=28 -->
-Tableau n° 13 : Évolution des dépenses du programme 201 entre 2017 et 2018 (Md€, CP)
+- **Titre** : Tableau n° 13 : Évolution des dépenses du programme 201 entre 2017 et 2018 (Md€, CP)
 
 |  | Intitulé | Exécution 2017 | Exécution 2018 | Variation 2017/2018 | % |
 | --- | --- | --- | --- | --- | --- |
@@ -809,9 +781,9 @@ Tableau n° 13 : Évolution des dépenses du programme 201 entre 2017 et 2018 (M
 | 201-03 | TH | 3,67 | 6,71 | 3,04 | 82,8% |
 | 201-04 | ANV | 0,51 | 0,54 | 0,03 | 3,9% |
 | Total P. 201 | Total | 12,66 | 15,71 | 3,05 | 24,1% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 L’évolution principale de 2018 est l’augmentation 3,0 Md€ par rapport à 2017, des R&D résultant du dégrèvement de taxe d’habitation (TH) pour les ménages, prévu par l’article 5 de la LFI.
 
@@ -841,10 +813,8 @@ Les R&D de taxes foncières restent à un niveau élevé (cf. 1.3.2). L’admini
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Évolution des dépenses relatives à l'action n°2 du programme 201 "Taxes foncières" (M€)
-
 <!-- tableau id=p030-t245 pages=30 -->
-Tableau n° 14 : Évolution des dépenses relatives à l'action n°2 du programme 201 "Taxes foncières" (M€)
+- **Titre** : Tableau n° 14 : Évolution des dépenses relatives à l'action n°2 du programme 201 "Taxes foncières" (M€)
 
 |  | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -853,16 +823,14 @@ Tableau n° 14 : Évolution des dépenses relatives à l'action n°2 du programm
 | TFPNB | 15 | 182 | 43 | 102 |
 | Dégrèvements de TF pour cotisation inférieure à 12€ | 12 | 12 | 12 | 12 |
 | Total | 990 | 1475 | 1508 | 1660 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les admissions en non-valeur d’impôts locaux sont en hausse après deux années consécutives de baisse, s’établissant à 0,54 Md€ selon la décomposition suivante :
 
-###### Tableau n° 15 : Évolution des dépenses relatives à l’action 201-04 « Admissions en non-valeur d’impôts locaux » (CP, M€)
-
 <!-- tableau id=p030-t473 pages=30 -->
-Tableau n° 15 :  Évolution des dépenses relatives à l’action 201-04 « Admissions en non-valeur d’impôts locaux » (CP, M€)
+- **Titre** : Tableau n° 15 :  Évolution des dépenses relatives à l’action 201-04 « Admissions en non-valeur d’impôts locaux » (CP, M€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -871,9 +839,9 @@ Tableau n° 15 :  Évolution des dépenses relatives à l’action 201-04 « Adm
 | TP ou CFE | 53 | 36 | 21 | 20 | 10 |
 | Autres ANV | 136 | 154 | 149 | 133 | 149 |
 | Total | 481 | 582 | 531 | 513 | 538 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 31 -->
@@ -1038,19 +1006,17 @@ Les crédits de la mission vont augmenter en 2019. La LFI pour 2019 prévoit une
 
 2018, les R&D relatifs aux impôts d’État devant s’élever à 116,0 Md€ soit une hausse de 5,5 % et ceux relatifs aux impôts locaux à près de 20 Md€ soit une hausse de 26,4 %.
 
-###### Tableau n° 16 : Prévision de R&D pour 2019
-
 <!-- tableau id=p035-t251 pages=35 -->
-Tableau n° 16 : Prévision de R&D pour 2019
+- **Titre** : Tableau n° 16 : Prévision de R&D pour 2019
 
 | En Md€ | Exécution 2018 | LFI 2019 | Écart prévision 2019 / exécution 2018 | Écart prévision 2019 / exécution 2018 |
 | --- | --- | --- | --- | --- |
 | Programme 200- R&D d'impôts d'État | 110,0 | 116,0 | 6,0 | 5,5% |
 | Programme 201 - R&D d'impôts locaux | 15,7 | 19,9 | 4,2 | 26,4% |
 | Mission R&D | 125,7 | 135,9 | 10,2 | 8,1% |
-<!-- /tableau -->
 
-Source : DGFIP, LFI 2019
+- **Source** : DGFIP, LFI 2019
+<!-- /tableau -->
 
 Cette évolution résulte de deux facteurs : la mise en œuvre du prélèvement à la source, qui entraîne une augmentation de 11,2 Md€ concernant l’impôt sur le revenu (que l’administration analyse comme une mesure de périmètre ou de transfert) et la seconde tranche de dégrèvement de taxe d’habitation pour 3,8 Md€.
 
@@ -1094,10 +1060,8 @@ Les dépenses du programme 201 devraient augmenter en 2019 et 2020 en raison de 
 
 Après avoir été augmenté à 7 % en 2017, le taux du CICE est ramené en 2018 à 6 %. Le CICE est supprimé à compter du 1er janvier 2019 et remplacé par un allègement de cotisations patronales à hauteur de 6 points (article 9 de la loi de financement de la sécurité sociale pour 2018). Le programme 200 continuera cependant, à droit constant, à supporter une dépense à l’issue de cette suppression, les créances de CICE étant reportables sur trois exercices. A la fin de 2018, le stock de créances s’élevait à 22,8 Md€.
 
-###### Tableau n° 17 : Stock de créances au titre du CICE (Md€)
-
 <!-- tableau id=p037-t550 pages=37 -->
-Tableau n° 17 : Stock de créances au titre du CICE (Md€)
+- **Titre** : Tableau n° 17 : Stock de créances au titre du CICE (Md€)
 
 | Créance au titre de … | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -1107,9 +1071,9 @@ Tableau n° 17 : Stock de créances au titre du CICE (Md€)
 | 2017 |  | 2,1 | 6,55 | 8,58 |
 | 2018 |  |  | 2,09 | 1,86 |
 | Total | 11,58 | 17,11 | 20,64 | 22,76 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
@@ -1129,10 +1093,8 @@ Enfin, le seul indicateur du programme 201, le « Taux net de réclamations cont
 <!-- p. 39 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 39 -->
 
-###### Tableau n° 18 : Suivi des indicateurs de performance de la mission « Remboursements et dégrèvements »
-
 <!-- tableau id=p039-t206 pages=39 -->
-Tableau n° 18 : Suivi des indicateurs de performance de la mission « Remboursements et dégrèvements »
+- **Titre** : Tableau n° 18 : Suivi des indicateurs de performance de la mission « Remboursements et dégrèvements »
 
 |  | Programme 200 | 2015 |  | 2016 | 2017 | Exécution 2018 |  | Cible fixée en 2018 | Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1141,9 +1103,9 @@ Tableau n° 18 : Suivi des indicateurs de performance de la mission « Rembourse
 | › INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois |  |  | 97,5% | 97,3% | 97,3% | 96,3% |  | 94,6% | 94,6% |
 |  | Programme 201 |  |  |  |  |  |  |  |  |
 | › INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois |  |  | 97,9% | 98,1% | 98,2% | 97,1% |  | 95,5% | 95,5% |
-<!-- /tableau -->
 
-Source : documents budgétaire, DGFiP
+- **Source** : documents budgétaire, DGFiP
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -1274,10 +1236,8 @@ MISSION REMBOURSEMENTS ET DEGREVEMENTS
 
 47
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p047-t220 pages=47 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1290,7 +1250,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 48
 
 <!-- tableau id=p048-t176 pages=48 -->
-COUR DES COMPTES
+- **Titre** : COUR DES COMPTES
 
 |  |  | la simple mécanique de l’impôt, et enfin par souci de cohérence avec la comptabilité nationale. |  |
 | --- | --- | --- | --- |
@@ -1303,10 +1263,8 @@ COUR DES COMPTES
 <!-- p. 49 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 49 -->
 
-##### Annexe n° 3 : Montant des ANV en 2018 par catégorie d'impôts et par année de prise en charge (€)8
-
 <!-- tableau id=p049-t216 pages=49 -->
-Annexe n° 3 : Montant des ANV en 2018 par catégorie d'impôts et par année de prise en charge (€)8
+- **Titre** : Annexe n° 3 : Montant des ANV en 2018 par catégorie d'impôts et par année de prise en charge (€)8
 
 | Année de PEC | IR | ISF/IFI* | IS | AIE | TH | TF | TP | TLV | Total en € |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1363,7 +1321,7 @@ Annexe n° 3 : Montant des ANV en 2018 par catégorie d'impôts et par année de
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 51 -->
 
 <!-- tableau id=p051-t476 pages=51 -->
-* Au 31 décembre 2018, il n'y a aucune admission en non-valeur pour l'impôt sur la fortune immobilière (IFI) pris en charge en 2018.
+- **Titre** : * Au 31 décembre 2018, il n'y a aucune admission en non-valeur pour l'impôt sur la fortune immobilière (IFI) pris en charge en 2018.
 
 |  | Montant des restes à recouvrer au 1er janvier 2018 (M€)9 | Taux d'apurement par non-valeur en 2018 (%) |
 | --- | --- | --- |

@@ -24,7 +24,6 @@ errata: []
 ###### Rapport public thématique
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Sommaire
 
@@ -56,7 +55,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 <!-- sommaire -->
 - II - Un élargissement de la notion de handicap qui se heurte au besoin de critères objectifs pour fonder les décisions administratives — p. 54
@@ -86,7 +84,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -107,7 +104,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Procédures et méthodes
 
@@ -127,7 +123,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs.
 
@@ -142,7 +137,6 @@ Ces déplacements ont été complétés par d’autres investigations dont l’a
 Sur la base de ces constats, la Cour a organisé une large contradiction avec les responsables des ministères chargés des affaires sociales et du budget, de l’Assemblée des départements de France (ADF), de la CNSA, ainsi qu’avec les douze associations de personnes concernées par le handicap et siégeant au conseil de la CNSA (titulaires et suppléants).
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 PROCÉDURES ET MÉTHODES 9
 
@@ -163,7 +157,6 @@ Ils sont diffusés par La Documentation Française.
 [^1]: 1 Ces comparaisons internationales sont présentées en annexe.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Délibéré
 
@@ -188,7 +181,6 @@ M. Lefort, secrétaire général, assurait le secrétariat de la chambre du cons
 Fait à la Cour, le 19 novembre 2019.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Synthèse
 
@@ -214,7 +206,6 @@ La Cour des comptes a déjà consacré plusieurs publications à l’AAH depuis 
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### La notion de handicap a considérablement évolué depuis le début des années 2000
 
@@ -233,7 +224,6 @@ Si un certain niveau de diversité des pratiques et des décisions a toujours é
 [^2]: 2 Loi n° 2005-102 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées du 11 février 2005.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 SYNTHÈSE 15
 
@@ -253,7 +243,6 @@ En 2017, les MDPH ont été saisies de 4,5 millions de demandes diverses et ont 
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Les CDAPH valident ainsi sans examen en séance 95 % à 98 % des pré-décisions établies par les équipes des MDPH et la présence de l’État au sein de ces commissions n’a plus aucune portée concrète. En moyenne, une CDAPH valide environ 1 100 décisions par réunion.
 
@@ -264,7 +253,6 @@ Le cœur du dispositif d’attribution repose donc en fait sur la seule instruct
 Les équipes des MDPH sont amenées à se prononcer sur l’attribution ou le renouvellement de l’AAH sur la base quasi-exclusive de documents déclaratifs (certificat médical établi par le médecin choisi par le demandeur, formulaire de demande), qui ne font l’objet d’aucun mécanisme de contrôle particulier. Cette situation présente un risque de fraude. Les contrôles effectués par les caisses d’allocations familiales (CAF) ou les caisses de mutualité sociale agricole (MSA) – qui sont organismes-payeurs et ne sont pas en charge des décisions – ne portent en effet que sur les conditions de ressources ou d’activité des bénéficiaires mais pas sur leur éligibilité à l’allocation ni sur l’évaluation de leur handicap. L’organisation n’est pas conçue pour détecter et poursuivre d’éventuelles fraudes intentionnelles (certificats de complaisance, faux dossiers, fausses déclarations).
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 SYNTHÈSE 17
 
@@ -278,7 +266,6 @@ L’État s’efforce néanmoins de piloter le dispositif de l’AAH au niveau n
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Des réformes paraissent indispensables
 
@@ -287,7 +274,6 @@ L’AAH-2, dans sa configuration actuelle, est une source d’incertitude voire 
 Quelles que soient les orientations prises, la Cour identifie les recommandations suivantes comme susceptibles d’améliorer le fonctionnement du dispositif, tant du point de vue de l’équité territoriale que de l’attribution à bon droit de l’AAH.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Récapitulatif des recommandations3
 
@@ -313,7 +299,6 @@ Quelles que soient les orientations prises, la Cour identifie les recommandation
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 À destination du ministère chargé des affaires sociales :
 
@@ -328,7 +313,6 @@ Quelles que soient les orientations prises, la Cour identifie les recommandation
 \3. Sanctionner financièrement, dans le cadre des relations conventionnelles avec la CNSA, l’absence de mise en œuvre par les MDPH de leurs obligations légales en matière de suivi statistique, par exemple par un mécanisme de retenue financière.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Introduction
 
@@ -350,7 +334,6 @@ L’AAH a été conçue dès l’origine comme une prestation d’aide sociale, 
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Son introduction a profondément modifié l’équilibre de la protection sociale. Jusqu’alors, dans un contexte économique de croissance et de plein emploi, la logique assurantielle des pensions d’invalidité prévalait. Grâce aux cotisations versées à la sécurité sociale par les assurés sociaux et leurs employeurs, étaient compensées les pertes de revenu liées à des incapacités physiques.
 
@@ -363,7 +346,6 @@ L’AAH appartient de surcroît à l’ensemble dit des « minima sociaux » au 
 [^5]: 5 Telles que définies dans l’annexe « Invalidité et dispositifs gérés par la CNSA, handicap, dépendance » des projets de loi de financement de la sécurité sociale qui délimite le champ de la dépense publique consacrée à la politique du handicap, ainsi que dans les comptes de la protection sociale en France publiés chaque année par la direction de la recherche, des études, de l’évaluation et des statistiques (DREES).
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 INTRODUCTION 23
 
@@ -383,7 +365,6 @@ Plusieurs études et rapports ont été consacrés à l’AAH, en tout ou partie
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 La Cour des comptes a déjà consacré plusieurs publications à l’AAH depuis 2005, mais elle n’avait pas encore dressé un tableau d’ensemble de cette allocation.
 
@@ -406,7 +387,6 @@ Ce rapport ne porte que sur l’AAH. Si la progression du nombre d’allocataire
 De ce point de vue, le rapport ne peut caractériser les difficultés vécues et ressenties par les personnes en situation de handicap bénéficiaires de l’AAH, ni de leurs familles. De la même façon, il n’a pas vocation à dresser un bilan d’ensemble de la loi d’orientation du 11 février 2005, notamment de la mise en place des maisons départementales des personnes
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 INTRODUCTION 25
 
@@ -417,7 +397,6 @@ Le rapport est organisé en cinq chapitres, qui analysent successivement : la pl
 [^8]: 8 En annexe, sont présentés des éléments qui permettent de constater un accroissement important du nombre d’allocataires de l’AEEH, et donc d’anticiper un accroissement, décalé dans le temps, du nombre d’adultes susceptibles de percevoir l’AAH.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Chapitre I
 
@@ -433,7 +412,6 @@ Le fait que l’AAH soit antérieure, et spécifiquement destinée aux personnes
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ### I - L’ambiguïté d’un minimum social, également outil de la politique du handicap
 
@@ -454,7 +432,6 @@ L’AAH peut être attribuée aux personnes qui se voient reconnaître un taux d
 [^9]: 9 Les deux cas de figure ont en effet été codifiés dans le code de la sécurité sociale aux articles L. 821-1 et L. 821-2, d’où respectivement les noms d’usage d’AAH-1 et d’AAH-2. 10 La restriction est substantielle lorsque les difficultés d’accès à l’emploi sont importantes, du fait du handicap, et ne peuvent être compensées, notamment par des mesures d’aménagement de poste de travail. La restriction est durable s’il est prévisible que sa durée se prolonge au-delà d’un an.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
@@ -472,7 +449,6 @@ La qualité d’allocataire de l’AAH emporte également des conséquences fisc
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Conjugalisation, familialisation, individualisation : quelle logique ?
 
@@ -485,24 +461,21 @@ Cette question concerne indirectement la notion d’autonomie individuelle et la
 En principe, l’AAH est attribuée pour une durée limitée (entre un an et cinq ans) mais depuis janvier 2019, en réponse à une demande de plusieurs associations, elle peut l’être sans limite pour les situations non susceptibles d’évolution si l’incapacité est supérieure à 80 %.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
 31
 
-###### Tableau n° 1 : durée d’attribution des droits à l’AAH-1 et l’AAH-2
-
 <!-- tableau id=p031-t198 pages=31 -->
-Tableau n° 1 : durée d’attribution des droits à l’AAH-1 et l’AAH-2
+- **Titre** : Tableau n° 1 : durée d’attribution des droits à l’AAH-1 et l’AAH-2
 
 |  | En janvier 2008 | À partir d’août 2011 | À partir d’avril 2015 | À partir de février 2017 | À partir de janvier 2019 |
 | --- | --- | --- | --- | --- | --- |
 | AAH-1 | De 1 à 5 ans Si non susceptible d’évolution favorable : jusqu’à 10 ans |  |  | De 1 à 5 ans Si non susceptible d’évolution favorable : jusqu’à 20 ans | De 1 à 5 ans Si non susceptible d’évolution favorable : pas de limite |
 | › AAH-2 | De 1 à 5 ans | De 1 à 2 ans | De 1 à 2 ans Si non susceptible d’évolution favorable : jusqu’à 5 ans |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après code de l’action sociale et des familles, article R. 821-5
+- **Source** : Cour des comptes d’après code de l’action sociale et des familles, article R. 821-5
+<!-- /tableau -->
 
 Selon la CNAF, fin 2017, la durée moyenne d’attribution de l’AAH était de 5,5 ans (6,9 ans pour l’AAH-1 et 3,75 ans pour l’AAH-2).
 
@@ -514,7 +487,6 @@ Comme l’illustre le graphique ci-après, la différence entre les montants res
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Graphique n° 1 : montants plafonds comparés du RMI/RSA et de l’AAH pour une personne seule
 
@@ -529,7 +501,6 @@ Au plan statistique, le taux de pauvreté monétaire (26,5 %) et en conditions d
 [^11]: 11 Dans ses enquêtes, l'INSEE mesure la pauvreté en conditions de vie en identifiant les ménages qui connaissent au moins huit restrictions matérielles dans une liste de 27 difficultés regroupées en quatre grandes catégories : insuffisance de ressources, retards de paiement, restrictions de consommation et difficultés de logement. Cette approche repose sur les conditions à remplir pour atteindre un bien-être standard, dans une société donnée (pouvoir se loger, se nourrir convenablement, etc.).
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
@@ -545,7 +516,6 @@ Dans un rapport de 2018, le Sénat a constaté la persistance d’une confusion,
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Du point de vue des associations représentant les personnes handicapées ou leurs familles, l’AAH est, au sens propre, une dette de la société envers les personnes touchées par un handicap15. L’AAH n’est alors pas un minimum social comme un autre, relevant d’une logique de solidarité nationale et prenant en compte la situation familiale de la personne. Elle est considérée comme un mécanisme par lequel l’État soutient toute personne concernée par un handicap de naissance, par des accidents invalidants ou encore par des troubles de santé tels qu’elle ne peut exercer une activité professionnelle. L’AAH s’apparente ainsi à un régime d’invalidité général non contributif. Ce point de vue, qui fait de l’AAH une dette, n’est cependant pas le seul. Il est aussi possible de considérer que l’AAH est l’expression d’un choix collectif de solidarité.
 
@@ -558,7 +528,6 @@ La question du rôle de l’AAH a été clairement reposée lorsque la loi du 11
 [^15]: 15 Parmi les textes de référence de certaines associations, figure le préambule de la Constitution de 1946, déjà cité, mais aussi la Constitution du 24 juin 1793 dont l’article 21 disposait que « Les secours publics sont une dette sacrée. La société doit la subsistance aux citoyens malheureux, soit en leur procurant du travail, soit en assurant les moyens d'exister à ceux qui sont hors d'état de travailler ». 16 Il s’agit là d’une revendication centrale pour le collectif d’association créé en 2008 et intitulé « Ni pauvre, ni soumis ». Elle est formulée comme suit : « Rassemblées autour d'une même revendication, les associations membres du mouvement Ni pauvre, ni soumis, revendiquent pour les personnes en situation de handicap et atteintes de maladie invalidante, un revenu d'existence décent, c'est-à-dire un revenu personnel égal au montant du smic brut pour les personnes qui ne peuvent pas ou plus travailler ». Le collectif rassemble 97 associations du monde du handicap.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
@@ -574,7 +543,6 @@ Cette situation résulte notamment de l’encadrement précis des dépenses pouv
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Handicap et invalidité
 
@@ -591,7 +559,6 @@ Déjà soutenue avant 2008, l’augmentation du nombre d’allocataires de l’A
 [^20]: 20 Cf. les éléments présentés en annexe, ainsi que dans le Rapport sur l’exécution de la loi de financement de la sécurité sociale. La Documentation française, octobre 2018, Chapitre I : « Les pensions d’invalidité : une rénovation nécessaire au service de l’équité », disponible sur www.comptes.fr. 21 L’allocation supplémentaire d’invalidité (ASI) (229 M€ en 2016) est une prestation non contributive, financée par l’État, et versée dans le cas de pensions dont le montant serait trop faible. Il s’agit donc, parallèlement à l’AAH, d’une autre forme de garantie apportée par l’État quand les mécanismes assurantiels sont jugés insuffisants.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
@@ -611,7 +578,6 @@ Source : Cour des comptes d’après DREES 2018 et Insee
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 En 2017, parmi les nouveaux allocataires de l’AAH, deux sur trois sont bénéficiaires de l’AAH-2. Cette proportion est croissante puisqu’elle était de 46 % en 2008, et de 58 % en 2013.
 
@@ -630,7 +596,6 @@ total des sommes versées aux allocataires déjà présents, mais elle a aussi r
 [^24]: 24 DREES, le nombre de bénéficiaires de l’allocation aux adultes handicapés a doublé depuis 1990, In : Études et résultats n° 1087, octobre 2018.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
@@ -656,7 +621,6 @@ Pour l’année 2017, par exemple, la moyenne nationale était de 2,3 allocatair
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Carte n° 1 : part d’allocataires de l’AAH parmi la population âgée de plus de 20 ans (2017)
 
@@ -667,16 +631,13 @@ Note : En France, on compte en moyenne 2,3 allocataires de l’AAH pour 100 habi
 Ces disparités départementales s’observent également en termes d’évolution de l’AAH sur plusieurs années, sans que ces évolutions ne fassent converger les départements. L’examen de binômes de départements proches par leurs caractéristiques sociodémographiques montre ainsi des différences très contrastées d’évolution du nombre d’allocataires de l’AAH-2, ainsi que du nombre d’allocataires du RSA.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
 41
 
-###### Tableau n° 2 : comparaisons par binômes de départements des croissances 2012 à 2017 du nombre d’allocataires AAH-2 et RSA
-
 <!-- tableau id=p041-t210 pages=41 -->
-Tableau n° 2 : comparaisons par binômes de départements des croissances 2012 à 2017 du nombre d’allocataires AAH-2 et RSA
+- **Titre** : Tableau n° 2 : comparaisons par binômes de départements des croissances 2012 à 2017 du nombre d’allocataires AAH-2 et RSA
 
 | Binôme de départements | Augmentation AAH-2 (% et quintile national) |  | Augmentation RSA socle (% et quintile national) |  |
 | --- | --- | --- | --- | --- |
@@ -686,9 +647,9 @@ Tableau n° 2 : comparaisons par binômes de départements des croissances 2012 
 | › Nord | \+ 112 % | 3ème quintile | \+ 58 % | 1er quintile |
 | › Drôme | \+ 81 % | 2ème quintile | \+ 71 % | 2ème quintile |
 | › Ardèche | \+ 174 % | 5ème quintile | \+ 4 % | 5ème quintile |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DataCaf et Insee. Lecture : dans le Calvados, la fréquence du RSA socle était de 3,2 allocataires pour 100 habitants âgés de 20 à 59 ans au 31 décembre 2012. Cette fréquence est passée à 5,7 % au 31 décembre 2017. L’augmentation observée de la fréquence du RSA socle dans la population de 20 à 59 ans de ce département a donc été de 77 %. Ce taux situe le département dans le 2ème quintile de hausse du RSA dans la population.
+- **Source** : Cour des comptes d’après DataCaf et Insee. Lecture : dans le Calvados, la fréquence du RSA socle était de 3,2 allocataires pour 100 habitants âgés de 20 à 59 ans au 31 décembre 2012. Cette fréquence est passée à 5,7 % au 31 décembre 2017. L’augmentation observée de la fréquence du RSA socle dans la population de 20 à 59 ans de ce département a donc été de 77 %. Ce taux situe le département dans le 2ème quintile de hausse du RSA dans la population.
+<!-- /tableau -->
 
 La comparaison des évolutions du Calvados et de la Manche illustre ce phénomène. Alors que les caractéristiques de ces départements sont très proches26, la Manche fait partie des départements dans lesquels la part d’allocataires de l’AAH-2 dans la population a le plus augmenté (5ème quintile de hausse), tandis que le Calvados a connu, pour sa part, une croissance modérée du nombre de ces allocataires (2ème quintile de hausse). Un contraste similaire peut être observé entre le département du Nord (3ème quintile) et celui du Pas-de-Calais (1er quintile) ou entre la Drôme (2ème quintile) et l’Ardèche (5ème quintile).
 
@@ -700,7 +661,6 @@ En 2013, la DREES a étudié ces disparités territoriales et a cherché à en d
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Cette étude soulève toutefois une question méthodologique. En retenant des variables qui sont elles-mêmes déterminées par les choix départementaux en faveur du handicap (par exemple l’attribution de la PCH, ou le nombre de places en établissements), l’analyse repose sur des paramètres qui ne sont pas indépendants les uns des autres et peuvent à l’inverse s’inscrire dans une dynamique cumulative. Une étude plus récente de l’université d’Aix-Marseille et du CREAI, cofinancée par la CNSA, s’appuie sur cette objection de méthode pour estimer que la part des disparités territoriales explicables par des différences sociodémographiques serait plutôt de l’ordre de 31 %29, conduisant symétriquement à expliquer par d’autres facteurs, parmi lesquels les écarts de pratiques, plus des deux tiers des disparités observées30.
 
@@ -709,7 +669,6 @@ Le décalage entre l’étude de la DREES, aujourd’hui ancienne, d’une part,
 [^28]: 28 L’étude concluait également que les écarts départementaux pour la période 2008-2012 se réduisaient, ce qui pouvait être le signe d’une plus grande harmonisation des pratiques. Cette période correspond effectivement à une initiative prise par le ministère des affaires sociales pour suivre plus étroitement la gestion de l’AAH (projet d’amélioration du pilotage de l’AAH en 2011 examiné infra). 29 Cette étude revient sur la publication de la DREES de 2013. Selon elle, cette dernière « introduit un biais en cherchant à expliquer dans son modèle les taux départementaux d’allocataires de l’AAH (qui intègrent les personnes à domicile mais aussi en établissement) par les variables relatives à l’équipement médico-social des départements. Ces variables ne fonctionnent pas comme des déterminants mais sont des artefacts qui gênent la compréhension des phénomènes explicatifs. » De même, « une relation faible mais significative existe entre le taux de bénéficiaires de l’[AAH-2] et le taux de chômage alors que la relation n’est pas significative entre le taux de bénéficiaires de l’[AAH-1] et le taux de chômage […] ». 30 Université d’Aix-Marseille (laboratoire population environnement et développement) et centre régional d’études, d’actions et d’informations en faveur des personnes en situation de vulnérabilité (CREAI) PACA et Corse, Géographie de la population en situation de handicap en France métropolitaine, 2018.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
@@ -737,21 +696,18 @@ Plusieurs éléments permettent de prendre la mesure de leur importance dans le 
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
-
-###### Tableau n° 3 : montant et poids de la dépense au titre de l’AAH dans le budget de l’État, à périmètre constant 2008 (*)
 
 <!-- tableau id=p044-t210 pages=44 -->
-Tableau n° 3 : montant et poids de la dépense au titre de l’AAH dans le budget de l’État, à périmètre constant 2008 (*)
+- **Titre** : Tableau n° 3 : montant et poids de la dépense au titre de l’AAH dans le budget de l’État, à périmètre constant 2008 (*)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAH et ses compléments (en Md€) | 5,6 | 6,1 | 6,6 | 7,2 | 7,8 | 8,2 | 8,5 | 8,8 | 9,1 | 9,4 |
 | Budget de l’État format 2008 (en Md€) (*) | 202,9 | 206,0 | 205,7 | 202,3 | 199,3 | 194,4 | 193,1 | 197,1 | 197,6 | 208,1 |
 | Poids de l’AAH (en %) | 2,8 % | 3,0 % | 3,2 % | 3,5 % | 3,9 % | 4,2 % | 4,4 % | 4,5 % | 4,6% | 4,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (*) Budget de l’État hors fonds de concours, charge de la dette et CAS Pensions. Cette enveloppe est retraitée des mesures affectant son périmètre, afin de garder ce dernier constant (format 2008).
+- **Source** : Cour des comptes (*) Budget de l’État hors fonds de concours, charge de la dette et CAS Pensions. Cette enveloppe est retraitée des mesures affectant son périmètre, afin de garder ce dernier constant (format 2008).
+<!-- /tableau -->
 
 Les projets et rapports annuels de performance (PAP-RAP) du programme 157-Handicap et dépendance ne distinguent pas, en dépense, l’AAH-1 de l’AAH-2. Ce serait pourtant indispensable eu égard aux fortes différences de tendance qui existent entre les deux composantes. À titre d’illustration, en 2018, la croissance du nombre d’allocataires de l’AAH-2 a été de 8,5 %, alors que celui des allocataires de l’AAH-1 est resté quasi-stable.
 
@@ -764,7 +720,6 @@ Ce chiffrage minore pourtant l’effort total de protection sociale bénéfician
 [^32]: 32 DREES, La protection sociale en France et en Europe en 2017, 2019.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
@@ -784,30 +739,26 @@ La DREES prévoit une poursuite de la tendance actuelle à la hausse du nombre d
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Selon la CNAF34, la croissance des dépenses d’AAH sera « dynamique » en 2019 (+ 6,5 %) et 2020 (+ 4,5 %) sous l’effet des revalorisations exceptionnelles intervenues aux 1er novembre 2018 et 201935. Au total, l’AAH devrait atteindre 11,8 Md€ en 2022. La croissance prévue pour la période 2018-2022 serait donc proche de + 18 % (en euros courants), soit quatre points de plus que la croissance observée entre 2014 et 2018 (+ 14 %).
 
 L’État a intégré ces projections dans la loi de programmation des finances publiques (LPFP) pour 2018-2022, dont l’un des objets est de décrire la manière dont l’État compte maîtriser l’évolution en volume (hors inflation) de ses dépenses dites « pilotables », avec une cible de -1 % en moyenne par an. L’augmentation annuelle de 5 % anticipée pour l’AAH s’écarte sensiblement de cet objectif global à la baisse. Dans le contexte budgétaire actuel, cette prévision de hausse illustre la priorité accordée par l’État à la mise en œuvre de l’engagement de revalorisation pris en 2017, mais elle laisse aussi penser que le Gouvernement considère que les dépenses d’AAH ne sont pas pilotables.
 
-###### Tableau n° 4 : projections de dépenses de l’AAH dans la loi de programmation des finances publiques pour la période 2018 à 2022
-
 <!-- tableau id=p046-t442 pages=46 -->
-Tableau n° 4 : projections de dépenses de l’AAH dans la loi de programmation des finances publiques pour la période 2018 à 2022
+- **Titre** : Tableau n° 4 : projections de dépenses de l’AAH dans la loi de programmation des finances publiques pour la période 2018 à 2022
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | Évolution 18-22 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses d’AAH | 9 735* | 10 398 | 10 974 | 11 376 | 11 775 | \+ 21 % |
 | Progression de l’AAH | - | \+7,3 % | \+5,5 % | \+3,7 % | \+3,5 % | na |
 | Progression de la dépense « pilotable » | \+ 1 % | - 0,5 % | - 1 % | - 1 % | - 1 % | na |
-<!-- /tableau -->
 
-Source : Note 2018/087 CNAF mai 2018 et direction du budget. * Pour l’année 2018, la CNAF prévoyait une dépense totale de 9 707 M€ soit 17 M€ de plus que le réalisé. La réalisation a été de 9 690 M€.
+- **Source** : Note 2018/087 CNAF mai 2018 et direction du budget. * Pour l’année 2018, la CNAF prévoyait une dépense totale de 9 707 M€ soit 17 M€ de plus que le réalisé. La réalisation a été de 9 690 M€.
+<!-- /tableau -->
 
 [^34]: 34 Note CNAF 2018-087/DANSE du 28 mai 2018, Prévisions de dépenses d’AAH à l’horizon 2022. 35 Le coût de ces revalorisations est estimé à 42 M€ pour l’année 2018 (deux mois), à 512 M€ pour 2019 et 362 M€ pour 2020. Pour les années suivantes, la prévision repose sur une hypothèse de croissance un peu plus faible (+ 2,6 % en 2021 et + 2,9 % en 2022).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN MINIMUM SOCIAL À PART, DONT LE NOMBRE DE BÉNÉFICIAIRES AUGMENTE CONTINÛMENT
 
@@ -826,7 +777,6 @@ La Cour formule la recommandation suivante :
 \1. dans les documents budgétaires (PAP et RAP), présenter de manière distincte les crédits prévus pour l’AAH-1 et ceux prévus pour l’AAH-2, en détaillant tous les éléments pris en compte pour la formation des prévisions de dépenses.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Chapitre II
 
@@ -842,7 +792,6 @@ Cette évolution profonde de la notion de handicap aurait dû avoir pour corolla
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ### I - Infirmité, invalidité, handicap : évolutions sémantiques et ambiguïtés associées
 
@@ -859,7 +808,6 @@ Pour autant, ce texte fondateur n’a pas explicitement défini le handicap. Lor
 [^36]: 36 Les termes de « handicap » et de « personnes handicapées » ont remplacé toutes les références à l’infirmité dans le code de la sécurité sociale. 37 JORF du 4 avril 1975, débats parlementaires, Sénat, compte-rendu intégral des séances, 2nde session ordinaire 1974-1975 : séance du jeudi 3 avril 1975.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL ET DU CHAMP SOCIAL
 
@@ -877,7 +825,6 @@ En 1980, l’OMS a ainsi adopté une première classification internationale des
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 En 2001, cette classification, considérée comme encore trop médicale, est remplacée par la classification internationale du fonctionnement, du handicap et de la santé (CIF) qui cherche à prendre en compte l’environnement autant que la personne39. La CIF pose les concepts qui sont depuis au cœur des politiques du handicap : la notion d’interaction entre un problème de santé et des fonctions de la personne (déplacement, participation à la vie sociale, etc.) ; la notion de facteurs environnementaux (attitudes sociales et culturelles, cadre de vie) et personnels (sexe, âge, profession, etc.), qui constituent un contexte, lui-même en interaction avec les éléments précédents ; la notion de facteurs individuels qui renvoient à ce qui est ressenti par la personne. Le handicap est alors la situation qui résulte des interactions complexes entre toutes ces dimensions : dans cette logique, le handicap d’une personne en fauteuil roulant provient aussi de l’absence de rampe.
 
@@ -890,7 +837,6 @@ La réforme de 2005 s’est inscrite dans ce mouvement et a fait entrer dans le 
 [^39]: 39 Voir sur ce point, par exemple : Jamoulle Marc, Introduction critique à la Classification internationale du fonctionnement, du handicap et de la santé, Université catholique de Louvain, janvier 2009 : « La démédicalisation de l’outil est à l’aune de la participation croissante de sociologues, psychologues et anthropologues et de personnes atteintes elles-mêmes de déficiences dans leur processus de production. Un puissant mouvement intellectuel, communautaire et politique est à la base de l’évolution vers la CIF. (…) Fruit d’une évolution profonde des concepts de santé en une vingtaine d’années, la CIF s’organise autour du concept bio-médico-psycho-social et de la complexité des interactions sociales et environnementales. (…) Ainsi, le handicap n’est pas une maladie, ni un problème seulement individuel, mais une situation influencée par différents facteurs, notamment des facteurs corporels et des facteurs sociaux. Une même déficience, un même problème corporel sera vécu de manière très différente selon le regard que la société porte sur lui, selon la manière dont la société est organisée ». 40 CASF, article L. 114, créé par la loi 2005-102 du 11 février 2005.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL ET DU CHAMP SOCIAL
 
@@ -904,10 +850,8 @@ Cette évolution crée une difficulté pour appréhender la population concerné
 
 À partir des mêmes données, la DREES retient trois autres critères pour définir le champ des personnes handicapées au niveau national qui, seuls ou combinés, désignent entre 3,1 % et 23 % de la population, comme le montre le tableau ci-dessous.
 
-###### Tableau n° 5 : effectifs de population concernée par le handicap de 16 ans ou plus vivant à domicile, selon la définition retenue (2008)
-
 <!-- tableau id=p053-t520 pages=53 -->
-Tableau n° 5 : effectifs de population concernée par le handicap de 16 ans ou plus vivant à domicile, selon la définition retenue (2008)
+- **Titre** : Tableau n° 5 : effectifs de population concernée par le handicap de 16 ans ou plus vivant à domicile, selon la définition retenue (2008)
 
 |  | Limitation fonctionnelle | Restriction dans les activités du quotidien | Limitation d’activité depuis au moins six mois pour raison de santé | Au moins un des trois critères précédents |
 | --- | --- | --- | --- | --- |
@@ -915,15 +859,14 @@ Tableau n° 5 : effectifs de population concernée par le handicap de 16 ans ou 
 | % de la population | 20,5 % | 7,5 % | 9,6 % | 23,0 % |
 | Effectifs (16 à 59 ans) | 4 811 000 | 1 113 000 | 2 114 000 | 5 598 000 |
 | % de la population | 13,1 % | 3,1 % | 5,7 % | 15,2 % |
-<!-- /tableau -->
 
-Source : DREES, 2018 : L’aide et l’action sociale en France
+- **Source** : DREES, 2018 : L’aide et l’action sociale en France
+<!-- /tableau -->
 
 [^41]: 41 Ces définitions sont : reconnaissance administrative du handicap ou de perte d'autonomie (7,4 % de la population) ; limitations fonctionnelles graves (12,1 %) ; restrictions d’activité (8,4 %) ; handicap identifié (8,6 %) ; handicap ressenti (9,5 %).
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 C’est ce dernier chiffre de 12 millions de personnes handicapées en France (23 % de la population de 16 ans et plus, incluant donc aussi les personnes âgées) que la DGCS et le secrétariat d’État aux personnes handicapées affichent dans leur communication.
 
@@ -944,7 +887,6 @@ Afin d’éclairer ces dispositions, les critères de l’incapacité ont été 
 De 1975 à 1993, à défaut de disposer d’un autre outil, les COTOREP ont utilisé le « guide-barème du code des pensions militaires d’invalidité
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL ET DU CHAMP SOCIAL
 
@@ -976,7 +918,6 @@ Le guide-barème se présente sous la forme de huit chapitres spécialisés par 
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 (vi) Déficiences viscérales et générales ;
 
@@ -999,7 +940,6 @@ b) Les niveaux ou fourchettes de taux d’incapacité fixées par le guide sont 
 [^45]: 45 Comme en témoignent les exemples reproduits en annexe.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL ET DU CHAMP SOCIAL
 
@@ -1029,7 +969,6 @@ Par ailleurs, la nouvelle introduction du guide pose le principe selon lequel l�
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Dans ce schéma conceptuel, le diagnostic médical est un élément utile à la connaissance de la situation, mais il n’est pas strictement nécessaire et dans tous les cas ne suffit pas pour caractériser et évaluer le handicap.
 
@@ -1050,7 +989,6 @@ En complément du guide-barème adopté par décret, la CNSA a élaboré plusieu
 [^47]: 47 Les désavantages subis peuvent être plus ou moins importants selon que l’environnement de la personne est facilitateur ou constitue un obstacle : ils doivent donc être estimés en fonction des « interaction[s] entre la personne et son environnement ».
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL ET DU CHAMP SOCIAL
 
@@ -1080,7 +1018,6 @@ Pour remédier à cette lacune, la loi du 11 février 2005 prévoyait la créati
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Ces obligations n’ont jusqu’à présent jamais été respectées.
 
@@ -1095,7 +1032,6 @@ Ces textes n’ont pas été davantage respectés que le précédent et la missi
 [^49]: 49 Circulaire du 24 juin 2005 du ministère de l’éducation nationale et des ministères sociaux portant sur les concours apportés par l’État au fonctionnement des MDPH. 50 Décrets n° 2007-965 du 15 mai 2007 et n° 2008-833 du 22 août 2008.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL ET DU CHAMP SOCIAL
 
@@ -1123,7 +1059,6 @@ la CNSA ne prévoit le codage des déficiences dans un premier temps que pour un
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 En d’autres termes, une fois déployé, le SI commun des MDPH ne garantira toujours pas le respect de l’impératif posé par la loi en 2005 d’une meilleure connaissance statistique des usagers des MDPH.
 
@@ -1136,7 +1071,6 @@ D’après ces données, la déficience la plus représentée quantitativement p
 Pour ce qui concerne les allocataires de l’AAH, la CNSA ne disposant pas de données spécifiques, seules deux sources sont disponibles. Il s’agit d’une part d’une enquête statistique de la DREES établie en 2007, déjà ancienne, et d’autre part de données récentes issues d’un échantillon de MDPH qui ont mis en place un suivi des déficiences principales pour les allocataires de l’AAH. Dans les deux cas, le codage montre une surreprésentation du handicap psychique au sein de l’AAH par rapport aux demandes reçues par les MDPH.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL ET DU CHAMP SOCIAL
 
@@ -1146,10 +1080,8 @@ LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL E
 
 (ii) Des données disponibles plus récentes concernent quatre départements pour lesquels la Cour a pu exploiter les données de codage. Les résultats en sont reproduits ci-dessous.
 
-###### Tableau n° 6 : déficiences principales des attributaires de l’AAH dans quatre départements (années 2016 et 2018)
-
 <!-- tableau id=p063-t420 pages=63 -->
-Tableau n° 6 : déficiences principales des attributaires de l’AAH dans quatre départements (années 2016 et 2018)
+- **Titre** : Tableau n° 6 : déficiences principales des attributaires de l’AAH dans quatre départements (années 2016 et 2018)
 
 |  | Département A (données de stock) › AAH-1 AAH-2 |  | Département A (données de stock) › Total | Dpt B (flux) › Total | Département C (flux) › AAH-1 AAH-2 Total |  |  | Département D (flux) › AAH-1 AAH-2 |  | Département D (flux) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1175,7 +1107,6 @@ Année 2016 pour le département B, année 2018 pour les départements A, C et D
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Ces données soulignent l’importance du handicap psychique, qui représente, selon les départements, entre 21 et 44 % des déficiences principales des nouveaux attributaires de l’AAH. Cette proportion atteint 50 % des nouveaux attributaires dans un département pour l’AAH-2, et 51 % dans un autre département pour l’AAH-1.
 
@@ -1194,7 +1125,6 @@ Ce changement profond, que l’on peut qualifier de sociétal, a des conséquenc
 - d’une part, la définition de critères d’attribution objectifs est rendue plus complexe. Certains critères actuellement appliqués sont vagues, en particulier concernant la notion d’atteinte à la vie sociale, et placent les évaluateurs dans la situation de devoir faire des choix en partie subjectifs, avec pour conséquence mécanique des différences de
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA NOTION DE HANDICAP : DES CRITÈRES LARGES AUX FRONTIÈRES DU CHAMP MÉDICAL ET DU CHAMP SOCIAL
 
@@ -1215,7 +1145,6 @@ Dans ces conditions, la Cour formule les recommandations suivantes :
 \3. sanctionner financièrement, dans le cadre des relations conventionnelles avec la CNSA, l’absence de mise en œuvre par les MDPH de leurs obligations légales en matière de suivi statistique, par exemple par un mécanisme de retenue financière.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Chapitre III
 
@@ -1229,7 +1158,6 @@ Au fil du temps, depuis 1975 et avec une nette accélération depuis l’interve
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ### I - L’accès à l’emploi : un nouvel objectif qui n’a de sens que pour une partie des allocataires
 
@@ -1246,7 +1174,6 @@ La mise en place du RMI (puis du RMA en 2003 et du RSA en 2008) créait en princ
 [^53]: 53 C’est notamment pour répondre à cette difficulté qu’a été introduit en 1994 un seuil d’incapacité minimum de 50 % pour l’AAH-2 : article 95 de la loi de finances pour 1994 et seuil minimal fixé à 50 % par décret en mai 1994. 54 Condition d’impossibilité de se procurer un emploi ou IPE.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 AAH ET EMPLOI : UN RAPPORT AMBIGU, ENTRE SUBSTITUTION ET INCITATION
 
@@ -1264,21 +1191,18 @@ Ainsi, à partir de 2006, l’AAH doit remplir non seulement son objectif initia
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Ces évolutions se retrouvent dans les rédactions successives de la condition d’emploi prévue pour l’AAH-2.
 
-###### Tableau n° 7 : rédactions successives de la condition d’emploi prévue par l’article L. 821-2 du code de la sécurité sociale
-
 <!-- tableau id=p070-t254 pages=70 -->
-Tableau n° 7 : rédactions successives de la condition d’emploi prévue par l’article L. 821-2 du code de la sécurité sociale
+- **Titre** : Tableau n° 7 : rédactions successives de la condition d’emploi prévue par l’article L. 821-2 du code de la sécurité sociale
 
 | De 1975 à 2004 | De 2005 à 2006 | De 2007 à 2008 | Depuis 2009 |
 | --- | --- | --- | --- |
 | « être, compte tenu de son handicap, dans l’impossibilité – reconnue par une commission – de se procurer un emploi » | « ne pas avoir occupé d’emploi depuis plusieurs années et être, compte tenu de son handicap, dans l’impossibilité – reconnue par une commission – de se procurer un emploi » | « ne pas avoir occupé d’emploi depuis plusieurs années et se voir reconnaître par une commission une restriction durable et substantielle d’accès à l’emploi (RSDAE), compte tenu de son handicap » | « se voir reconnaître par une commission une restriction durable et substantielle d’accès à l’emploi, compte tenu de son handicap » |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après code de la sécurité sociale
+- **Source** : Cour des comptes d’après code de la sécurité sociale
+<!-- /tableau -->
 
 L’introduction de la notion de restriction substantielle et durable d’accès à l’emploi (RSDAE) en 200757 a renforcé la possible confusion entre le champ du handicap et celui de la précarité ou des difficultés d’accès à l’emploi dans un contexte de chômage élevé58.
 
@@ -1287,7 +1211,6 @@ En pratique la question des frontières du handicap continue de se poser, notamm
 [^57]: 57 Article 131 de la loi n° 2006-1666 du 21 décembre 2006 de finances pour 2007. 58 Dans un rapport de 2010, l’IGAS relevait que « l’appréciation de cette restriction substantielle et durable dépend largement d’un examen médical (qui, au-delà de l’appréciation d’un taux d’incapacité au moins égal à 50 %, ne peut guère aller au-delà du constat de quelques contre-indications par rapport à certains métiers ou de difficultés psychiques rendant difficile la socialisation par le travail) et d’informations sur l’ancienneté du chômage, sans que puisse véritablement se dégager une norme à ce sujet. Le caractère très relatif ou subjectif de ces appréciations, et l’absence d’identification et de suivi de cette question au sein des MDPH […] donnent à penser qu’il y a là une zone de risques non négligeable de dérive vers le handicap social, ou de transfert RSA/minima sociaux vers l’AAH ».
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 AAH ET EMPLOI : UN RAPPORT AMBIGU, ENTRE SUBSTITUTION ET INCITATION
 
@@ -1301,34 +1224,29 @@ Plus de dix ans après la fixation de cet objectif, les résultats sont cependan
 
 Les allocataires sans activité ou au chômage représentent 81 % de l’ensemble.
 
-###### Tableau n° 8 : part des allocataires de l’AAH percevant une rémunération d’activité (indicateur LOLF)
-
 <!-- tableau id=p071-t406 pages=71 -->
-Tableau n° 8 : part des allocataires de l’AAH percevant une rémunération d’activité (indicateur LOLF)
+- **Titre** : Tableau n° 8 : part des allocataires de l’AAH percevant une rémunération d’activité (indicateur LOLF)
 
 | En % | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | En ESAT | 12,1 | 12,5 | 12,4 | 12,5 | 12,0 | 12,0 | 13,1 | 10,2 | 10,1 | 10,0 |
 | En milieu ordinaire | 7,0 | 7,9 | 7,6 | 8,0 | 10,8 | 10,8 | 11,8 | 9,1 | 9,0 | 9,0 |
 | Total | 19,1 | 20,4 | 20,0 | 20,5 | 22,8 | 22,8 | 24,9 | 19,3 | 19,1 | 19,0 |
-<!-- /tableau -->
 
-Source : Rapports annuels de performance (RAP) de la mission Solidarité, insertion et égalité des chances, 2006 à 2018. Avertissement : la DREES, citée supra, chiffre l’emploi salarié à 17,5 % des allocataires de l’AAH en 2015, alors que selon ces dernières données, la proportion serait de 19,3 %. Ce décalage n’est pas une erreur mais s’explique par des sources différentes : chacune de ces sources reste valable dans son domaine (comparaison entre minima pour l’une, évolution temporelle pour l’autre).
+- **Source** : Rapports annuels de performance (RAP) de la mission Solidarité, insertion et égalité des chances, 2006 à 2018. Avertissement : la DREES, citée supra, chiffre l’emploi salarié à 17,5 % des allocataires de l’AAH en 2015, alors que selon ces dernières données, la proportion serait de 19,3 %. Ce décalage n’est pas une erreur mais s’explique par des sources différentes : chacune de ces sources reste valable dans son domaine (comparaison entre minima pour l’une, évolution temporelle pour l’autre).
+<!-- /tableau -->
 
 [^59]: 59 Exemple de l’audition du 25 mai 2000 de M. Patrick Segal, délégué interministériel aux handicapés (1995-2002), devant la mission d'évaluation et de contrôle de l’Assemblée nationale, au sujet du fonctionnement des COTOREP : « Les COTOREP ne sont pas du tout préparées à aborder correctement le handicap social […] Cette appellation qui, à mon sens, est fallacieuse, qui a trompé son monde et qui a contraint les COTOREP à faire un métier qui n'était pas le leur, c'est-à-dire à amalgamer […] des handicapés physiques, mentaux, sensoriels et polyhandicapés à ceux que l'on appelle des handicapés sociaux. À mon sens, c'est là une erreur sémantique, une erreur fonctionnelle. [...] Aujourd’hui, il y a presque une forme de provocation à dire aux personnes handicapées physiques, mentales, sensorielles et polyhandicapées qu’elles sont amalgamées à des personnes qui sont dans le stress du chômage. Ce sont deux choses totalement séparées ».
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Par comparaison avec les autres minima sociaux, cette situation est relativement moins défavorable. Les statistiques de la DREES60 indiquent que l’AAH est le minimum social présentant le taux d’allocataires salariés le plus important : 17,5 % pour l’AAH fin 2015, contre 12,4 % pour le RSA socle et 9,6 % pour l’ASS. Cela s’explique néanmoins par l’emploi en établissement ou service d’aide par le travail (ESAT), dispositif d’emploi protégé qui bénéficie spécifiquement aux personnes handicapées. Parmi les allocataires de l’AAH qui occupent un emploi salarié, la majorité (58 %) travaillent ainsi en ESAT et une minorité (42 %) travaillent en milieu ordinaire61.
 
 Les taux de sortie de l’AAH demeurent néanmoins très faibles (sur 100 allocataires en année N, 94 seront toujours allocataires en année N+1) et a fortiori les taux de sortie vers un emploi (1,2 % de sortie de l’AAH vers un emploi salarié). Par comparaison, ce même taux est de 9,9 % pour les allocataires du RSA et 14,8 % pour les allocataires de l’ASS.
 
-###### Tableau n° 9 : taux d’entrée et de sortie dans les principaux minima sociaux (année 2016)
-
 <!-- tableau id=p072-t380 pages=72 -->
-Tableau n° 9 : taux d’entrée et de sortie dans les principaux minima sociaux (année 2016)
+- **Titre** : Tableau n° 9 : taux d’entrée et de sortie dans les principaux minima sociaux (année 2016)
 
 | En % | RSA socle | AAH-1 | AAH-2 | Ensemble AAH | ASS | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1343,7 +1261,6 @@ Cette situation peut s’expliquer par les difficultés des personnes pour lesqu
 [^60]: 60 Source : DREES, Minima sociaux et prestations sociales, 2019. 61 Les caractéristiques particulières de l’emploi en ESAT expliquent, au demeurant, certaines particularités de l’emploi salarié des allocataires de l’AAH. Les allocataires salariés de l’AAH semblent ainsi moins nombreux à être titulaire d’un CDI (19 %) que la moyenne des allocataires salariés des minima sociaux (27 %), mais cette différence s’explique par le fait que les travailleurs en ESAT n’ont pas de CDI : ils signent un contrat particulier, dit de soutien et d’aide par le travail. De même, les allocataires salariés de l’AAH semblent moins nombreux à travailler à temps partiel (36 %) que la moyenne (53 %). Ceci s’explique par une part de travail à temps complet beaucoup plus importante (76 %) en ESAT qu’en milieu ordinaire (46 %).
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 AAH ET EMPLOI : UN RAPPORT AMBIGU, ENTRE SUBSTITUTION ET INCITATION
 
@@ -1365,7 +1282,6 @@ Comme l’évaluation du handicap, la notion de RSDAE est « complexe et globale
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 La DGCS a mis en place des outils d’aide à la décision, de plus en plus riches et volumineux, mais ils font appel à des notions qui elles-mêmes peuvent être sources de difficultés d’appréciation importantes.
 
@@ -1380,7 +1296,6 @@ La RSDAE suppose nécessairement de porter une appréciation sur l’employabili
 [^64]: 64 La circulaire distingue les facteurs personnels (limitations d'activité, contraintes liées aux traitements et troubles susceptibles d'aggraver les déficiences et les limitations, mais aussi potentialités, savoir-faire adaptatifs de la personne et prise en compte de l'évolutivité des troubles) et les facteurs extérieurs à la personne (possibilités de déplacement, besoin de formation, nécessité de procéder à des aménagements du poste de travail). 65 Ce dernier point ne figure pas explicitement dans le décret de 2011, mais est introduit par la circulaire et fait l’objet de contestations de la part d’associations représentant des personnes ou familles concernées par des troubles psychiques.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 AAH ET EMPLOI : UN RAPPORT AMBIGU, ENTRE SUBSTITUTION ET INCITATION
 
@@ -1396,7 +1311,6 @@ Le cumul d’explications nécessaires et la profusion de cas-types montrent que
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### 2 - Exemples de situations complexes : addictions et refus de soin
 
@@ -1415,7 +1329,6 @@ Décision au regard des éléments transmis : « Au regard des éléments fourni
 b) Le « refus de soins » : tandis que les COTOREP pouvaient refuser l’attribution de l’AAH au motif que la situation du demandeur « relevait de soins », ou pouvaient conditionner l’attribution de l‘AAH à une prise en charge médicale ou sociale, cette réponse n’a plus cours et serait désormais contraire aux préconisations de la DGCS.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 AAH ET EMPLOI : UN RAPPORT AMBIGU, ENTRE SUBSTITUTION ET INCITATION
 
@@ -1437,7 +1350,6 @@ Ces éléments montrent que la situation actuelle n’est ni optimale ni satisfa
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ##### B - Des passages fréquents du RSA vers l’AAH-2
 
@@ -1447,26 +1359,23 @@ D’après les données recueillies dans le cadre de la présente enquête à pa
 
 ###### Tableau n° 10 : part d’allocataires ou de conjoints d’allocataires du
 
-###### RSA socle en année N-1 parmi les entrants dans l’AAH en année N
-
 <!-- tableau id=p078-t361 pages=78 -->
-RSA socle en année N-1 parmi les entrants dans l’AAH en année N
+- **Titre** : RSA socle en année N-1 parmi les entrants dans l’AAH en année N
 
 | En % | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAH-1 | 12,5 % | 13,4 % | 12,6 % | 13,0 % | 14,7 % | 13,9 % | 14,0 % |
 | › AAH-2 | 31,6 % | 29,8 % | 28,8 % | 29,5 % | 28,4 % | 30,7 % | 30,4 % |
 | Total AAH | 23,8 % | 23,5 % | 22,8 % | 23,7 % | 23,9 % | 25,4 % | 25,5 % |
-<!-- /tableau -->
 
-Source : DREES, ENIACRAMS
+- **Source** : DREES, ENIACRAMS
+<!-- /tableau -->
 
 Selon les départements, l’ampleur des transferts peut être très différente. Pour les seuls allocataires des CAF, la part des entrants de l’AAH-2 en 2017 qui percevaient le RSA en 2016 varie de 4,4 % (Pyrénées-Atlantiques) à 38,1 % (La Réunion)72. Les départements disposant de grands effectifs d’allocataires (Nord, Bouches du Rhône) ont un taux de 32 % pour l’AAH-2, et 15 % à 16 % pour l’AAH-1.
 
 [^70]: 70 Ces données sont reproduites en annexe. Le panel ENIACRAMS est constitué d’une cohorte de bénéficiaires de minima sociaux sur une durée longue (neuf ans). 71 Le chiffrage qui fait habituellement référence pour l’ensemble des acteurs est publié annuellement, depuis 2010, dans le recueil Minima sociaux et prestations sociales de la DREES. Dans cette présentation qui compare le flux annuel des transferts au stock total des bénéficiaires du RSA, on constate que le transfert concerne chaque année moins de 1,5 % du nombre total d’allocataires ou conjoints d’allocataires du RSA. Le phénomène semble donc, en apparence, très limité. Dans une note établie en février 2017 à l’attention de l’IGAS, la DREES indiquait ainsi que « la part d’allocataires ou de conjoints d’allocataires du RSA socle qui deviennent, d’une fin d’année à l’autre, allocataires de l’AAH est faible et tend à diminuer entre 2011 et 2014. Elle passe de 1,5 % pendant l’année 2011 à 1,2 % pendant l’année 2014 ». Il convient au contraire, pour donner une image fiable du phénomène, de déterminer quelle est la part du flux de transfert depuis le RSA au sein du flux total des entrants dans l’AAH. 72 Ce taux est élevé dans tous les départements d’outre-mer (hors Mayotte) : pour la Réunion (38,1 %), la Martinique (37,5 %), la Guadeloupe (35,7 %) et la Guyane (32,7 %).
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 AAH ET EMPLOI : UN RAPPORT AMBIGU, ENTRE SUBSTITUTION ET INCITATION
 
@@ -1484,7 +1393,6 @@ Sans que ces directives ne soient explicites et encore moins écrites, les inter
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1503,7 +1411,6 @@ Dans ces conditions, la Cour formule les recommandations suivantes :
 \5. instaurer un entretien d’évaluation de l’employabilité préalablement à l’attribution de l’AAH-2.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Chapitre IV
 
@@ -1521,16 +1428,13 @@ En 2017, d’après les données de la CNSA, les MDPH ont reçu 4,5 millions de 
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ##### A - Un taux d’accord stable au niveau national, proche de 70 % mais masquant des disparités départementales importantes
 
 Depuis 2008, les demandes d’AAH ont augmenté à un rythme nettement plus élevé que celui de la population : de 336 000 en 2007, elles sont passées à 546 000 en 2017, soit + 63 % en dix ans. Selon les années, les demandes d’AAH constituent ainsi le deuxième, troisième ou quatrième motif des demandes adressées aux MDPH.
 
-###### Tableau n° 11 : demandes d’AAH et taux d’accord (2017)
-
 <!-- tableau id=p082-t388 pages=82 -->
-Tableau n° 11 : demandes d’AAH et taux d’accord (2017)
+- **Titre** : Tableau n° 11 : demandes d’AAH et taux d’accord (2017)
 
 |  | Première demande d’AAH | Renouvellement d’AAH | Total |
 | --- | --- | --- | --- |
@@ -1547,7 +1451,6 @@ Les taux départementaux sont en revanche très variables. Pour les premières d
 [^75]: 75 Pour l’AAH-1 le taux de renouvellement varie de 83 % à 99 %.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 83
 
@@ -1567,7 +1470,6 @@ Pour faire face à cette évolution, les MDPH ont mis en place des processus de 
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ### II - Des modalités d’attribution qui ne respectent plus l’esprit de la loi
 
@@ -1578,7 +1480,6 @@ Le schéma ci-dessous récapitule les étapes du circuit de décision de l’AAH
 Source : Cour des comptes
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 85
 
@@ -1594,7 +1495,6 @@ Révisé en 2017, le format du certificat médical est passé de quatre à huit 
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Aide directe ou aide par stimulation : une mention nouvelle dans les formulaires médicaux de demande d’AAH
 
@@ -1609,7 +1509,6 @@ La création d’un agrément ou l’identification de médecins référents de 
 [^79]: 79 Les termes en italiques sont ceux qui ont un contenu médico-social précis et qui font partie des termes techniques employés par les agents des MDPH, ainsi que les associations de personnes concernées par le handicap.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 87
 
@@ -1625,7 +1524,6 @@ Cette nouvelle version n’a été généralisée qu’à partir de mai 2019 et 
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Le nouveau formulaire comporte cependant une autre nouveauté fondamentale puisqu’il donne aux MDPH l’initiative d’attribuer des droits et des prestations pour répondre aux besoins exprimés par le demandeur, même si ce dernier n’en a pas fait la demande expresse. Il reviendra donc aux évaluateurs de la MDPH de proposer des réponses sous forme de droits et de prestations (par exemple accorder le bénéfice de l’AAH), même en l’absence de demandes explicites83. Dans la configuration actuelle, ce choix peut aboutir à attribuer à l’État une dépense (puisque celui-ci finance en totalité l’AAH) à la seule initiative d’agents qui ne relèvent pas de son autorité.
 
@@ -1638,7 +1536,6 @@ L’expérimentation menée dans quelques départements sur ce nouveau formulair
 [^83]: 83 Le formulaire présente cependant les différentes attentes possibles (« vivre à domicile », « vivre en établissement », etc.) et notamment « une aide financière afin d’assurer un revenu minimum », ce qui équivaut implicitement à une demande d’AAH. 84 Direction interministérielle de la transformation publique (DITP), Handicap : la demande de compensation repensée pour plus de simplicité, septembre 2016.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 89
 
@@ -1666,7 +1563,6 @@ De fait, les MDPH ont déployé des organisations variables qui tiennent compte 
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 •L’organisation par binômes d’évaluation en premier niveau reste la plus
 
@@ -1685,7 +1581,6 @@ Ces équipes examinent sur écran les pièces, déclaratives, du dossier de dema
 [^89]: 89 Source : CNSA. 90 Les profils de compétence sont une question que les MDPH gèrent seules, sans intervention ni appui de la part de la CNSA (pas de diffusion de bonnes pratiques de fiches de postes types, de profils souhaités, d’évaluation annuelle des agents, etc.). 91 Source : CNSA. 92 Dans les séquences de travail des équipes pluridisciplinaires auxquelles les rapporteurs de la Cour ont assisté, le délai d’examen moyen était d’un quart d’heure par dossier. Examen le plus court : 10 minutes. Examen le plus long : 31 minutes.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 91
 
@@ -1705,7 +1600,6 @@ Consciente de la situation, la CNSA a mis en place, avec le CNFPT, de nouveaux o
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Résultat des deux enquêtes de la CNSA menées en 2017 et 2018 auprès des MDPH sur la question de la formation
 
@@ -1726,7 +1620,6 @@ Dans les MDPH visitées, ces outils sont effectivement utilisés. Selon les deux
 [^95]: 95 Source : CNSA.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 93
 
@@ -1742,7 +1635,6 @@ Selon la CNSA, parmi les 18 500 dossiers évalués par MDPH en moyenne en 2017 (
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Parmi les facteurs expliquant cette situation figurent les contraintes de délais et de moyens des MDPH, la relative démédicalisation du handicap puisque l’existence formelle d’un diagnostic n’est pas une condition nécessaire à la reconnaissance d’une situation de handicap, ainsi que les difficultés à recruter des médecins98.
 
@@ -1753,7 +1645,6 @@ Cette situation ne peut être considérée comme pleinement satisfaisante et l�
 98 Source : CNSA. Illustration des réponses de MDPH à propos de la présence médicale : Département A : « Absence de longue durée d'un médecin et difficulté de le remplacer faute de candidatures ». Département B : « un poste de médecin est vacant depuis 2010. En 2017, la MDPH a dû fonctionner avec moins d’un ETP de médecin. (…) La MDPH atteint actuellement les limites d’un fonctionnement qui n’est plus professionnellement complètement satisfaisant au regard de l'indispensable évaluation globale des situations (…). Par ailleurs, la non complétude, ou très partielle, des certificats médicaux est une réelle difficulté au quotidien (…) ». 99 Source : rapports d’activité 2016 et 2017 des MDPH visitées. 100 La systématisation d’une rencontre avec des professionnels médicaux pour les premières demandes d’AAH nécessiterait de prendre en compte la difficulté, pour certaines MDPH, à recruter des médecins. Selon la DGCS, plusieurs modalités de mise en œuvre devraient donc être étudiées : (i) des professions médicales directement recrutées ou vacationnées par les MDPH ; (ii) une « délégation à des médecins agréés » qui serait envisageable « sur les territoires concernés par des difficultés de recrutement de personnels médicaux » ; (iii) « la CPAM étant également membre du GIP MDPH, une autre hypothèse pourrait être de déléguer cette mission aux médecins de la CPAM, en charge de l’évaluation de l’invalidité, en les formant bien évidemment aux spécificités du guide-barème ».
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 95
 
@@ -1773,7 +1664,6 @@ La prise de décision a été transférée de facto aux équipes pluridisciplina
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Les critères qui conduisent à examiner un dossier en séance de CDAPH varient d’un département à l’autre. Peuvent être retenus, selon les départements, les dossiers concernant des enfants, les demandes de PCH, les situations complexes, les premières demandes d’AAH. L’examen en séance peut aussi être demandé par l’équipe pluridisciplinaire.
 
@@ -1794,7 +1684,6 @@ La dernière étape du circuit d’attribution et de liquidation de l’AAH cons
 [^103]: 103 L’AAH représente par ailleurs 25 % des décisions suite au dépôt d’un recours gracieux, et 38 % des décisions suite au dépôt d’un recours contentieux.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 97
 
@@ -1810,12 +1699,9 @@ L’AAH ne fait pas partie des prestations prioritairement contrôlées au nivea
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
-
-###### Tableau n° 12 : écart entre la proportion d’allocataires contrôlés sur pièces et celle observée parmi l’ensemble des allocataires en 2006, 2010, 2013 et 2014 (en points de pourcentage)
 
 <!-- tableau id=p098-t222 pages=98 -->
-Tableau n° 12 : écart entre la proportion d’allocataires contrôlés sur pièces et celle observée parmi l’ensemble des allocataires en 2006, 2010, 2013 et 2014 (en points de pourcentage)
+- **Titre** : Tableau n° 12 : écart entre la proportion d’allocataires contrôlés sur pièces et celle observée parmi l’ensemble des allocataires en 2006, 2010, 2013 et 2014 (en points de pourcentage)
 
 | Prestations | 2006 | 2010 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -1828,9 +1714,9 @@ Tableau n° 12 : écart entre la proportion d’allocataires contrôlés sur pi�
 | ALF | 4,4 | 3,2 | 3,9 | 4,3 |
 | AAH | 0,3 | -5,1 | -3,9 | -4,9 |
 | RMI / RSA | 4,6 | 7,7 | 7,6 | 10,4 |
-<!-- /tableau -->
 
-Lecture : En 2014, la proportion d’allocataires de l’AAH parmi la population contrôlée est inférieure de 4,9 points au poids de l’AAH parmi l’ensemble des allocataires. Champ : Ensemble de la population des allocataires en 2006, 2010, 2013, 2014. Source : CNAF, fichiers mensuels ALLNAT, « Politique de contrôle et lutte contre la fraude dans la branche Famille », In Dossier d’étude n° 183 de la CNAF, 2016
+- **Lecture** : En 2014, la proportion d’allocataires de l’AAH parmi la population contrôlée est inférieure de 4,9 points au poids de l’AAH parmi l’ensemble des allocataires. Champ : Ensemble de la population des allocataires en 2006, 2010, 2013, 2014. Source : CNAF, fichiers mensuels ALLNAT, « Politique de contrôle et lutte contre la fraude dans la branche Famille », In Dossier d’étude n° 183 de la CNAF, 2016
+<!-- /tableau -->
 
 L’AAH fait ainsi partie des prestations qui sont relativement moins contrôlées par comparaison avec son poids parmi les allocataires des CAF. Le RSA est, sous ce même critère, davantage contrôlé.
 
@@ -1841,7 +1727,6 @@ La répartition des compétences entre MDPH et CAF fait apparaître un « angle 
 En effet, les CAF interviennent en aval et axent leurs contrôles sur la vérification des conditions de ressources et non sur l’éligibilité. En amont, les agents des MDPH ont pour mission de vérifier que les pièces constituant le dossier de demande sont cohérentes entre elles, mais les MDPH estiment que la détection d’éventuelles fraudes ne leur incombe pas.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 99
 
@@ -1869,7 +1754,6 @@ Dans ces conditions, la recherche de fraude se focalise sur des questions d’in
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Plusieurs mesures susceptibles d’améliorer le contrôle de l’attribution à bon droit sont en cours d’élaboration au moment de la rédaction de ce rapport. Il est donc trop tôt pour constater leur portée réelle.
 
@@ -1888,7 +1772,6 @@ MDPH, mais qu’elle procède au contrôle effectif de l’attribution des prest
 [^108]: 108 Circulaire du 12 juin 2019 relative à la mise en œuvre de la réforme de l’organisation territoriale de l’État.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 UN CIRCUIT DE DÉCISION CONFRONTÉ AU TRAITEMENT DE MASSE 101
 
@@ -1908,7 +1791,6 @@ Les MDPH ont réussi à faire face à l’augmentation massive des demandes qui 
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Ces derniers points révèlent une zone de risque concernant la lutte contre la fraude, dont les garanties minimales ne sont pas réunies. En amont, les MDPH ne sont pas organisées pour détecter d’éventuelles fausses déclarations. En aval, lors de la liquidation des droits, les CAF (ou les MSA) concentrent leurs contrôles sur les ressources déclarées, contrôles au demeurant moins nombreux pour l’AAH que pour d’autres prestations.
 
@@ -1921,7 +1803,6 @@ Dans ces conditions, la Cour formule les recommandations suivantes :
 \7. mettre en place des mécanismes de contrôle de l’attribution à bon droit, en systématisant le contrôle interne au sein des MDPH et en créant une mission nationale de contrôle, compétente sur le plan médical.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Chapitre V
 
@@ -1937,7 +1818,6 @@ En sens inverse, les associations représentant les personnes handicapées ont p
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ### I - Des compétences partagées entre l’État et les départements
 
@@ -1954,7 +1834,6 @@ Dans cet ensemble, l’AAH occupe une position à la fois exceptionnelle et atyp
 [^109]: 109 Article L. 121-1 du CASF, modifié par la loi du 13 août 2004 relative aux libertés et responsabilités locales.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 105
 
@@ -1972,7 +1851,6 @@ Les acteurs de cette politique publique ne semblent pourtant pas identifier cett
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ### II - Une gestion éloignée de l’équilibre prévu par la loi de 2005
 
@@ -1991,7 +1869,6 @@ La présence des associations comme membres constitutifs des MDPH et leur partic
 [^113]: 113 Article L. 146-4 du code de l’action sociale et des familles. La Comex est l’instance centrale de la MDPH. C’est à son niveau, à la fois politique (par la présence de membres élus du conseil départemental) et administratif, que se décident les orientations de la MDPH : vote du budget, choix des partenariats, suivi des indicateurs de gestion, politique des ressources humaines, organisation du travail des équipes pluridisciplinaires et de la CDAPH, etc. La Comex dispose ainsi de pouvoirs qui vont au-delà de ceux d’un conseil d’administration pour une association ou un établissement public.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 107
 
@@ -2001,10 +1878,8 @@ par ses membres, sous forme de capital ou de participation aux frais de fonction
 
 L’intention qui apparaît dans l’architecture du système, au lendemain de la réforme de 2005, était que l’État conserve en revanche une certaine maîtrise de la composition des CDAPH en nommant une majorité de ses membres. Ainsi, comme le montre le tableau ci-dessous, dix-sept membres sur vingt-trois115 sont proposés par l’État, dont sept conjointement avec les associations.
 
-###### Tableau n° 13 : composition des CDAPH
-
 <!-- tableau id=p107-t390 pages=107 -->
-Tableau n° 13 : composition des CDAPH
+- **Titre** : Tableau n° 13 : composition des CDAPH
 
 | Origine des membres de la CDAPH |  | Proposé par |
 | --- | --- | --- |
@@ -2025,7 +1900,6 @@ DDCS : direction départementale de la cohésion sociale ; DIRECCTE : direction 
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ##### B - En pratique : prépondérance du département, désengagement de l’État et présence active des associations
 
@@ -2048,7 +1922,6 @@ Parallèlement, les associations ont pleinement investi la place que leur a conf
 [^116]: 116 Ces données proviennent des 93 MDPH ayant répondu sur ce point à l’enquête annuelle 2017 de la CNSA. 117 En excluant les mises à disposition non refacturées et les reports, le partage peut apparaître plus équilibré (État 37,5 %, conseil départemental 30 % et CNSA 27,8 %). La dotation de la CNSA peut être utilisée par le département pour des recrutements directs mis à disposition de la MDPH (données CNSA).
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 109
 
@@ -2066,7 +1939,6 @@ Il n’existe pas de données agrégées rendant compte de la participation de l
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ##### C - Le pilotage de l’AAH par l’État-financeur :
 
@@ -2085,7 +1957,6 @@ L’évaluation du projet119, tout en soulignant les effets positifs sur la réa
 [^118]: 118 Cf. circulaire DRH/DRH1 n° 2009-232 du 12 juin 2009 relative à la répartition des effectifs des DRASS et des DDASS. 119 Ernst & Young, Mesure de la mise en œuvre et de l’impact du projet conduit par la DGCS en 2011 et 2012 sur l’amélioration du pilotage de l’Allocation aux adultes handicapés, In : Rapport final, 2013.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 111
 
@@ -2105,7 +1976,6 @@ La séparation entre décideur et financeur, pour ce qui concerne l’AAH, étai
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Graphique n° 4 : la répartition des rôles en matière d’AAH
 
@@ -2118,7 +1988,6 @@ Cette séparation n’est pourtant pas une règle absolue dans le champ du handi
 [^120]: 120 Article R. 241-27 du code de l’action sociale et des familles : « lorsque la décision porte sur l'attribution de la prestation de compensation, les voix sont pondérées en fonction de la règle suivante : lorsque le nombre N1 des membres présents de la commission qui représentent le département est inférieur ou égal au nombre N2 des autres membres présents ayant voix délibérative, un coefficient X égal à (N2 + 1) / N1 est appliqué aux voix des représentants du département ».
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 113
 
@@ -2144,7 +2013,6 @@ Source : ministère de la santé et des solidarités
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 La mise en regard de ces conditions d’attribution révèle l’existence de deux modes de fonctionnement bien distincts : contrairement aux départements qui disposent de moyens de pilotage de leur action en matière de PCH et d’APA, l’État est un financeur sans levier opérationnel sur l’AAH. Les premiers revendiquent d’être des financeurs-décideurs, le second est progressivement devenu un financeur – non décideur.
 
@@ -2163,7 +2031,6 @@ Ainsi, la politique du handicap, notamment la gestion de l’AAH, se caractéris
 [^122]: 122 Article L. 146-1 A du CASF : « dans toutes les instances nationales ou territoriales qui émettent un avis ou adoptent des décisions concernant la politique en faveur des personnes handicapées, les représentants des personnes handicapées sont nommés sur proposition de leurs associations représentatives (…) ».
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 115
 
@@ -2187,7 +2054,6 @@ les trois ans l’ensemble des acteurs du handicap – associations, départemen
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 •Les conseils départementaux consultatifs de l’autonomie (CDCA)
 
@@ -2216,7 +2082,6 @@ Les associations représentant les différents types de handicaps se donnent log
 [^126]: 126 Le CDCA remplace le conseil départemental consultatif des personnes handicapées (CDCPH) et le comité départemental des retraités et personnes âgées (CODERPA).
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 117
 
@@ -2236,7 +2101,6 @@ Le comité interministériel du handicap (CIH) du 25 octobre 2018 a décidé de 
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Lors de la présentation du projet au CNCPH, certaines associations
 
@@ -2255,7 +2119,6 @@ Ce phénomène peut être illustré par l’évolution des formulaires de demand
 [^128]: 128 L’enjeu de cette classification se situe aussi dans la reconnaissance de taux d’incapacité supérieurs à 80 % pour des situations de handicap psychique.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 119
 
@@ -2273,14 +2136,11 @@ Cet appel aux partenaires extérieurs a été encouragé par la puissance publiq
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 En 2017, les associations ont participé à l’activité d’évaluation des demandes, avec les équipes pluridisciplinaires, dans 54 MDPH, pour une quotité moyenne de 5,1 journées par mois.
 
-###### Tableau n° 14 : départements où la participation des associations aux évaluations des équipes pluridisciplinaires est la plus élevée
-
 <!-- tableau id=p120-t266 pages=120 -->
-Tableau n° 14 : départements où la participation des associations aux évaluations des équipes pluridisciplinaires est la plus élevée
+- **Titre** : Tableau n° 14 : départements où la participation des associations aux évaluations des équipes pluridisciplinaires est la plus élevée
 
 | Département | Jours de participation par mois | Département | Jours de participation par mois |
 | --- | --- | --- | --- |
@@ -2289,9 +2149,9 @@ Tableau n° 14 : départements où la participation des associations aux évalua
 | 02-Aisne | 23,0 | 21-Côte-d'Or | 9,5 |
 | 78-Yvelines | 18,9 | 24-Dordogne | 9,0 |
 | 69-Rhône | 17,5 | 60-Oise | 8,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CNSA, enquête rapport d’activité des MDPH, 2017
+- **Source** : Cour des comptes d’après CNSA, enquête rapport d’activité des MDPH, 2017
+<!-- /tableau -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2302,7 +2162,6 @@ La gouvernance de l’AAH est prise dans un ensemble de contradictions, qui reme
 - Dans le processus d’attribution, l’État n’intervient qu’en CDAPH, instance formelle de décision au sein de laquelle il est devenu davantage spectateur qu’acteur. Le principe, qui a acquis une valeur symbolique forte, de séparation entre le décideur (MDPH) et le payeur (État), est atypique et contraste avec la pratique observée pour la PCH ou, dans le champ de l’autonomie, l’APA, sans même évoquer le RSA pour lequel l’identité prescripteur-financeur réalisée en 2003 au profit des départements est à l’inverse considérée comme allant de soi.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 LA GESTION DE L’AAH : L’ÉTAT-FINANCEUR MARGINALISÉ 121
 
@@ -2319,7 +2178,6 @@ Dans ces conditions, la Cour formule les recommandations suivantes :
 \9. donner la majorité des voix à l’État, en tant que financeur, en CDAPH pour les décisions relatives à l’AAH.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Conclusion générale
 
@@ -2335,14 +2193,12 @@ Une autre question concerne la prise en charge de certaines déficiences qui ne 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 La dernière question tient à l’application d’un principe de responsabilisation consistant à ce que le payeur d’une prestation – en l’occurrence l’État – ne soit pas marginalisé dans la gestion de cette prestation, comme c’est actuellement le cas pour l’AAH. Il semble délicat de soutenir que le prescripteur ou le décideur doive être le financeur dans le cas du RSA, de la PCH ou de l’APA, et que le principe contraire prévale dans le cas de l’AAH. Cette situation pourrait être résolue, en théorie, de deux manières radicales : en attribuant à nouveau aux services de l’État la gestion de l’AAH ou, à l’inverse, en la confiant intégralement aux départements, y compris dans son volet de financement. L’hypothèse d’une étatisation du financement du RSA a été évoquée par le Gouvernement avec l’Assemblée des départements de France début 2017 avant d’être laissée en suspens. En sens inverse, le transfert du financement de l’AAH aux départements, qui sont déjà les pilotes de fait de la politique du handicap à l’échelon territorial, pourrait apparaître comme cohérent avec le fait qu’ils gèrent et financent déjà la prestation de compensation du handicap, qui bénéficie principalement aux allocataires de l’AAH. À défaut, il pourrait être envisagé d’établir a minima des convergences entre les fonctions de décision et de financement, par exemple en instaurant avec les départements un mécanisme d’incitation ou de coresponsabilité financière dans la gestion de l’AAH.
 
 Les observations développées dans ce rapport et les ajustements envisageables s’inscrivent dans des chantiers majeurs engagés par le Gouvernement, tels que la réforme des minima sociaux, la répartition des compétences entre État et départements, le développement de la politique du handicap et les modalités concrètes de mise en œuvre du principe de solidarité nationale.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 CONCLUSION GÉNÉRALE 125
 
@@ -2353,7 +2209,6 @@ Une révision des compétences respectives de l’État et des collectivités te
 Cette réflexion s’inscrit en tout état de cause dans un projet d’ensemble et dans une vision politique sur les contours de la solidarité nationale et sur l’organisation des pouvoirs publics. Ces chantiers supposent des arbitrages et des choix qui relèvent du Gouvernement et du Parlement.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Liste des abréviations
 
@@ -2361,14 +2216,12 @@ AAH ............. Allocation aux adultes handicapés ACTP ........... Allocation
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 DREES ......... Direction de la recherche, des études, de l’évaluation et des statistiques Eniacrams ..... Échantillon national inter régimes d’allocataires de compléments de revenus d’activité et de minima sociaux ESAT ............ Établissement et service d’aide par le travail ESMS………Établissements sociaux et médico-sociaux FIPHFP ........ Fonds pour l’insertion des personnes handicapées dans la fonction publique GEVA .......... Guide d’évaluation des besoins de compensation de la personne handicapée GIP ............... Groupement d’intérêt public GRTH ........... Garantie de ressources des personnes handicapées IGAS ............ Inspection générale des affaires sociales IGF ............... Inspection générale des finances IMPACT....... Innover et moderniser les processus MDPH pour l’accès à la compensation sur les territoires Insee ............. Institut national de la statistique et des études économiques IPE................ Impossibilité de se procurer un emploi LOLF ............ Loi organique n° 2001-692 du 1er août 2011 relative aux lois de finances MDPH .......... Maison départementale des personnes handicapées MVA ............ Majoration pour la vie autonome OMS ............. Organisation mondiale de la santé PAG .............. Plan d’accompagnement global PCH .............. Prestation de compensation du handicap RMI .............. Revenu minimum d’insertion RQTH ........... Reconnaissance de la qualité de travailleurs handicapés RSA .............. Revenu de solidarité active RSO .............. Revenu de solidarité RSDAE ........ Réduction substantielle et durable pour l’accès à l’emploi SAMSAH ..... Service d’accompagnement médico-social pour adultes handicapés SAVS ........... Service d’accompagnement à la vie sociale SGMAP ........ Secrétariat général pour la modernisation de l’action publique Unafam ......... Union nationale de familles et amis de personnes malades et/ou handicapées psychiques Unapei .......... Union nationale des associations de parents, de personnes
 
 handicapées mentales, et de leurs amis
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Annexes
 
@@ -2388,7 +2241,6 @@ handicapées mentales, et de leurs amis
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 #### Annexe n° 1 : panorama d’ensemble : prestations de la politique du handicap, minima sociaux et aide sociale départementale
 
@@ -2396,10 +2248,8 @@ handicapées mentales, et de leurs amis
 
 Les prestations sociales versées au titre du handicap peuvent être estimées à 45 Md€ en 2016 : dispositifs de remplacement du revenu, dispositifs de compensation du handicap, accueil et hébergement des personnes handicapées en établissement, et dispositifs de soutien à l’emploi.
 
-###### Tableau n° 15 : les prestations sociales versées au titre du handicap
-
 <!-- tableau id=p130-t329 pages=130 -->
-Tableau n° 15 : les prestations sociales versées au titre du handicap
+- **Titre** : Tableau n° 15 : les prestations sociales versées au titre du handicap
 
 |  | En Md€ courants | 2005 | 2016 | Évolution |
 | --- | --- | --- | --- | --- |
@@ -2421,14 +2271,13 @@ Tableau n° 15 : les prestations sociales versées au titre du handicap
 | Autres prestations d’invalidité |  | 0,6 | 0,6 |  |
 |  | Total | 30,6 | 44,7 | 46 % |
 |  | Soit, en % PIB | 1,7 % | 2 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DREES, Études et résultats n° 999 (2017) et La protection sociale en France en 2016 (2018) ; Direction de la sécurité sociale, et PLFSS 2018, PQE Invalidité.
+- **Source** : Cour des comptes d’après DREES, Études et résultats n° 999 (2017) et La protection sociale en France en 2016 (2018) ; Direction de la sécurité sociale, et PLFSS 2018, PQE Invalidité.
+<!-- /tableau -->
 
 [^130]: 130 L’allocation supplémentaire d’invalidité (ASI) (229 M€ en 2016), qui est comme l’AAH un minimum social, s’adresse aux personnes invalides, titulaires d’une pension de retraite ou d’invalidité, mais trop jeunes pour bénéficier de l'allocation de solidarité aux personnes âgées (ASPA).
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 131
 
@@ -2450,7 +2299,6 @@ L’action publique qui découle de la loi d’orientation du 11 février 2005 e
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Les minimas sociaux
 
@@ -2469,7 +2317,6 @@ Cette place de l’AAH par comparaison avec les autres minima est relativement s
 [^131]: 131 Les dix dispositifs qualifiés de « minima sociaux » sont le revenu de solidarité active (RSA), le revenu de solidarité outre-mer (RSO), l’allocation veuvage (AV), l’allocation de solidarité pour les personnes âgées (ASPA), l’allocation transitoire de solidarité (ATS), l’allocation de solidarité spécifique (ASS), l’allocation adulte handicapé (AAH), l’allocation supplémentaire invalidité (ASI), l’allocation temporaire d'attente (ATA), et l’allocation pour demandeurs d’asile (ADA).
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 133
 
@@ -2479,10 +2326,8 @@ RMI et un total consacré aux minima de 17,2 Md€. La part des bénéficiaires 
 
 L’aide sociale départementale représente un montant global de 39 Md€ en 2016. Quelques dispositifs concentrent l’essentiel de ce montant : le RSA et le RSO (11,8 Md€), l’APA (5,8 Md€), l’accueil et l’hébergement des personnes handicapées en établissement (5,1 Md€) et l’accueil des enfants à l’ASE (6,1 Md€).
 
-###### Tableau n° 16 : dépenses brutes d’aide sociale départementale, de 2001 à 2016 (en M€)
-
 <!-- tableau id=p133-t342 pages=133 -->
-Tableau n° 16 : dépenses brutes d’aide sociale départementale, de 2001 à 2016 (en M€)
+- **Titre** : Tableau n° 16 : dépenses brutes d’aide sociale départementale, de 2001 à 2016 (en M€)
 
 | En M€ courants | 2001 | 2005 | 2010 |  | 2015 | 2016 | Évolution (%) › 2015 / › 2016 | Évolution (%) |  | Évolution (%) › 2005 / › 2016 |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2503,15 +2348,14 @@ Tableau n° 16 : dépenses brutes d’aide sociale départementale, de 2001 à 2
 | + | 270 | 355 |  | 408 |  | 465 |  | 461 |  |  | - 1 % |  | 30 % |
 | Fonctionnement | 1 747 | 2 342 |  |  | 3 156 | 3 374 |  | 3 339 |  |  |  | - 1 % | 43 % |
 | Total | 12 817 | 24 869 |  |  | 32 767 | 38 696 |  | 39 326 |  |  |  | 2 % | 58 % |
-<!-- /tableau -->
 
-Source : DREES, L’aide et l’action sociale en France, édition 2018. Les dépenses incluent les financements reçus par les départements de la CNSA pour la PCH.
+- **Source** : DREES, L’aide et l’action sociale en France, édition 2018. Les dépenses incluent les financements reçus par les départements de la CNSA pour la PCH.
+<!-- /tableau -->
 
 Les dépenses d’aide sociale des départements ont fortement progressé au cours des dernières années : + 58 % au total entre 2005 et 2016, dont + 74 % au titre du RSA et du RSO, et + 43 % concernant l’APA, selon les chiffres de la DREES.
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 #### Annexe n° 2 : l’allocation d’éducation de l’enfant handicapé (AEEH)
 
@@ -2521,39 +2365,34 @@ C’est la CDAPH qui détermine le taux d’incapacité de l’enfant (+ de 80 %
 
 En 25 ans, le nombre d’allocataires de l’AEEH a été multiplié par 3 alors que le nombre d’allocataires de l’AAH était multiplié par 2. De ce fait, la proportion des enfants parmi les personnes bénéficiant d’une allocation au titre du handicap est passé de 14 à 20 %.
 
-###### Tableau n° 17 : nombre d’allocataires CAF au mois de décembre
-
 <!-- tableau id=p134-t388 pages=134 -->
-Tableau n° 17 : nombre d’allocataires CAF au mois de décembre
+- **Titre** : Tableau n° 17 : nombre d’allocataires CAF au mois de décembre
 
 |  |  | 1993 | 1998 | 2003 | 2008 | 2013 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AEEH En proportion de la population de 0 à 19 ans | 85 215 97 531 114 388 153 035 215 585 279 698 5 ‰ 6 ‰ 7 ‰ 10 ‰ 13 ‰ 17 ‰ |  |  |  |  |  |  |
 | › AAH En proportion de la population de 20 à 59 ans | 540 874 629 803 732 839 817851 988 406 1 123 997 17 ‰ 19 ‰ 22 ‰ 24 ‰ 29 ‰ 34 ‰ |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DataCAF et Insee
+- **Source** : DataCAF et Insee
+<!-- /tableau -->
 
 Sur une période plus récente, la progression annuelle du nombre d’allocataires de l’AEEH est forte et du même ordre de grandeur que pour l’AAH-2.
 
-###### Tableau n° 18 : taux de croissance du nombre d’allocataires CAF
-
 <!-- tableau id=p134-t576 pages=134 -->
-Tableau n° 18 : taux de croissance du nombre d’allocataires CAF
+- **Titre** : Tableau n° 18 : taux de croissance du nombre d’allocataires CAF
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AEEH | 5,7 % | 4,8 % | 4,5 % | 5,1 % | 6,6 % | 5,7 % |
 | › AAH-1 | 1,1 % | 0,1 % | 0,2 % | 0,3 % | 0,1 % | 0,2 % |
 | › AAH-2 | 5,1 % | 4,7 % | 5,0 % | 6,1 % | 8,3 % | 5,7 % |
-<!-- /tableau -->
 
-Source : DataCAF
+- **Source** : DataCAF
+<!-- /tableau -->
 
 Dans la mesure où de nombreux enfants en situation de handicap seront des adultes en situation de handicap, la forte progression du nombre d’enfants évalués en situation de handicap par les MDPH est un indice supplémentaire d’une forte progression à attendre du nombre d’allocataires AAH.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 135
 
@@ -2585,7 +2424,6 @@ Le niveau des pensions d’invalidité dépend des salaires perçus antérieurem
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### L’articulation entre AAH, ASI et l’invalidité
 
@@ -2610,7 +2448,6 @@ La logique de l'invalidité conduit donc à apprécier une perte de capacité de
 Du fait de leurs conditions d’attribution plus favorables, les prestations non contributives de la loi d’orientation [de 1975] sont fréquemment accordées, soit en complément, soit à la place des prestations contributives de l’assurance-invalidité, notamment dans les cas où l’assuré social ne satisfait pas aux conditions administratives relatives à la durée d’immatriculation, ou d’activité antérieure, ou encore lorsque la pension d’invalidité a été refusée. L’AAH cesse alors d’être le minimum de ressources réservé aux personnes handicapées dépourvues d’une couverture sociale pour devenir un complément – voire un substitut – à une pension d’invalidité. […] Ces inconvénients devraient conduire, selon la Cour, à rechercher une harmonisation des conditions d'attribution de l'AAH et du minimum d'invalidité ».
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 137
 
@@ -2628,14 +2465,12 @@ Fusionner l’ASI et l’AAH : avec le décrochage entre ASI et AAH, la fusion d
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 - Référé au Premier ministre du 21 septembre 2015 « Les minima sociaux » :
 
 « Un regroupement des minima sociaux autour de trois grandes allocations simplifierait utilement le système actuel. […] [Il] entraînerait aussi à terme la fusion de l'ASI et de l’AAH. »
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 139
 
@@ -2649,7 +2484,6 @@ Les formulaires de demande ressemblent à ceux utilisés par les MDPH avant 2019
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Les entretiens d’évaluation personnalisés pour tout demandeur sont la règle. 98 % des personnes demandant la PCH britannique ont un entretien d’évaluation médicale (qui n’est pas nécessairement conduit par un médecin). Pour l’ESA, c’est la capacité à travailler qui est évaluée, en tenant compte d’aménagements ou de caractéristiques personnelles. Ces évaluations ont été confiées par le ministère en charge du handicap à des sociétés privées prestataires. Dans les deux cas, c’est le représentant local du ministère du travail et des retraites (Department for Work and Pensions) qui est l’autorité décisionnaire. Cette évaluation a lieu quel que soit le niveau du handicap du demandeur.
 
@@ -2662,7 +2496,6 @@ Une réforme intervenue en 2013 a restreint encore les conditions d’accès des
 Enfin, il existe aux Pays Bas quatre catégories d’allocations liées à la santé et au handicap : (i) une assurance-maladie générale (Ziektewet) ; (ii) une pension d’invalidité pour les personnes ayant une activité professionnelle (Wet Werk en Inkomen naar Arbeidsvermogen, WIA) ; (iii) une allocation pour les jeunes handicapés (Wet arbeidsongeschiktheidsvoorziening jonggehandicapten ou WAJONG ou WAO) équivalent de l’AAH ; (iv) et une allocation chômage dite de participation (Participatiewet) pour les personnes en situation de handicap mais dont l’employabilité est préservée.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 141
 
@@ -2674,14 +2507,11 @@ Entre 1967 et 1980, les Pays-Bas ont connu une période d’augmentation excepti
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 #### Annexe n° 5 : portrait sociodémographique des allocataires de l’AAH-1 et de l’AAH-2
 
-###### Tableau n° 19 : principales caractéristiques des allocataires de l’AAH (2017)
-
 <!-- tableau id=p142-t262 pages=142 -->
-Tableau n° 19 : principales caractéristiques des allocataires de l’AAH (2017)
+- **Titre** : Tableau n° 19 : principales caractéristiques des allocataires de l’AAH (2017)
 
 | Caractéristiques | AAH-1 | Allocataires de l'AAH | Allocataires de l'AAH › AAH-2 | Allocataires de l'AAH › Ensemble | Allocataires de l'AAH › Ensemble | Ensemble de la population âgée de 20 ans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2708,12 +2538,11 @@ Tableau n° 19 : principales caractéristiques des allocataires de l’AAH (2017
 | › Allocataires avec la majoration pour la vie autonome |  | 25 % | Non éligibles |  | 6 % | - |
 | › Allocataires avec le complément de ressources |  | 11 % |  |  |  |  |
 | Inscrits à Pôle emploi |  | 6 % | 19 % |  | 12 % | - |
+
+- **Source** : DREES, minima sociaux et prestations sociales, 2019
 <!-- /tableau -->
 
-Source : DREES, minima sociaux et prestations sociales, 2019
-
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 143
 
@@ -2723,18 +2552,16 @@ Pour ce qui concerne la répartition homme-femme, elle est identique pour l’AA
 
 Pour ce qui concerne la situation familiale, les allocataires de l’AAH-1 sont plus souvent isolés et sans enfant (76 %) que ceux de l’AAH-2 (66 %).
 
-###### Tableau n° 20 : situation familiale des allocataires de l’AAH au 31 décembre 2017
-
 <!-- tableau id=p143-t295 pages=143 -->
-Tableau n° 20 : situation familiale des allocataires de l’AAH au 31 décembre 2017
+- **Titre** : Tableau n° 20 : situation familiale des allocataires de l’AAH au 31 décembre 2017
 
 | En % | Part des Part des Part des isolés sans couples sans couples avec › enfant | Part des Part des Part des isolés sans couples sans couples avec › enfant enfant(s) | Part des Part des Part des isolés sans couples sans couples avec › enfant enfant(s) | Part des isolés avec enfant(s) | Total |
 | --- | --- | --- | --- | --- | --- |
 | Allocataires AAH-1 | 76 % | 13 % | 7 % | 4 % | 100 % |
 | › Allocataires AAH-2 | 66 % | 14 % | 12 % | 8 % | 100 % |
-<!-- /tableau -->
 
-Source : fichier CNAF-Allstat FR6 de décembre 2017
+- **Source** : fichier CNAF-Allstat FR6 de décembre 2017
+<!-- /tableau -->
 
 Les allocataires sont à 92 % de nationalité française, 2 % ressortissants de l’Union européenne et à 6 % étrangers hors Union européenne (ces trois ensembles représentant respectivement 93,5 %, 2,3 % et 4,2 % de la population recensée en 2015).
 
@@ -2746,12 +2573,11 @@ Représentée sous forme de pyramide des âges, la répartition des allocataires
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Graphique n° 6 : pyramide des âges des allocataires de l’AAH-1 (bleu) et de l’AAH-2 (orange) au 31/12/2017
 
 <!-- tableau id=p144-t382 pages=144 -->
--30 000 -20 000 -10 000 0 10 000 20 000 18 24 30 36 42 48 54 60 66 72 78 84 AAH-1 AAH-2
+- **Titre** : -30 000 -20 000 -10 000 0 10 000 20 000 18 24 30 36 42 48 54 60 66 72 78 84 AAH-1 AAH-2
 
 |  |
 | --- |
@@ -2785,7 +2611,6 @@ par âge et par sexe, de 2006 à 2017
 Source : Cour des comptes d’après données de la DREES
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 145
 
@@ -2845,7 +2670,6 @@ Source : Cour des comptes d’après données de la DREES
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Graphique n° 10 : évolution de la fréquence de l’AAH-2 en fonction de l’âge pour les femmes
 
@@ -2878,10 +2702,9 @@ Niveau de vie des allocataires de l’AAH
 Le graphique ci-dessous compare la progression du pouvoir d’achat de différents minima sociaux. Ces données ne sont calculées que pour la situation d’une personne seule et sans prise en compte des effets possibles de cumuls avec d’autres prestations sociales, en particulier les APL et les allocations familiales.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 <!-- tableau id=p147-t154 pages=147 -->
-ANNEXES 147
+- **Titre** : ANNEXES 147
 
 |  |
 | --- |
@@ -2907,7 +2730,6 @@ Deux faits marquants caractérisent aussi cette période :
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 La première phase de revalorisation (2008-2013) a accentué l’écart qui existait entre le pouvoir d’achat de l’AAH et celui du RSA. L’écart s’est réduit lorsque le RSA a connu à son tour une réévaluation à compter de 2013. Les revalorisations de l’AAH de novembre 2018 (+ 5 %) et 2019 (+ 3,6 % à compter du 1er novembre 2019) vont à nouveau accentuer cet écart.
 
@@ -2924,7 +2746,6 @@ D’une part, les allocataires de l’AAH présentent le taux de pauvreté le pl
 [^134]: 134 Le taux de pauvreté monétaire est défini comme la part des personnes disposant d’un revenu inférieur à 60 % du revenu médian disponible au niveau national. Ce niveau de revenu limite est appelé seuil de pauvreté. 135 Le taux de pauvreté « en conditions de vie » ou de « privation matérielle » correspond à la part de la population vivant dans un ménage qui, par manque de ressources, est privé de l’accès à au moins trois biens ou services considérés comme essentiels.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 149
 
@@ -2932,10 +2753,8 @@ D’autre part, quand les allocataires de l’AAH sont sous le seuil de pauvret�
 
 ###### Tableau n° 21 : taux de pauvreté monétaire (2012)
 
-###### et de pauvreté en conditions de vie (2011)
-
 <!-- tableau id=p149-t254 pages=149 -->
-et de pauvreté en conditions de vie (2011)
+- **Titre** : et de pauvreté en conditions de vie (2011)
 
 | Revenu minimum garanti perçu | Taux de pauvreté monétaire | Intensité de la pauvreté monétaire | Pauvreté en conditions de vie |
 | --- | --- | --- | --- |
@@ -2945,9 +2764,9 @@ et de pauvreté en conditions de vie (2011)
 | › RSA socle non majoré | 76,4 % | 30,8 % | 66,9 % |
 | › Ensemble des bénéficiaires | 58,1 % | 24,6 % | 56,5 % |
 | › Ensemble de la population métropolitaine | 13,9 % | 20,5 % | 11,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DREES, 2019 : minima sociaux et prestations sociales
+- **Source** : Cour des comptes d’après DREES, 2019 : minima sociaux et prestations sociales
+<!-- /tableau -->
 
 Allocataires de l’AAH et activité rémunérée
 
@@ -2963,21 +2782,18 @@ La situation des allocataires est, logiquement, contrastée selon leur taux d’
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
-
-###### Tableau n° 22 : situation des allocataires AAH au regard de l’emploi au 31 décembre 2017
 
 <!-- tableau id=p150-t206 pages=150 -->
-Tableau n° 22 : situation des allocataires AAH au regard de l’emploi au 31 décembre 2017
+- **Titre** : Tableau n° 22 : situation des allocataires AAH au regard de l’emploi au 31 décembre 2017
 
 |  | Sans activité, retraite ou chômage | Sans activité, retraite ou chômage | ESAT | ESAT | Activité professionnelle en milieu ordinaire | Activité professionnelle en milieu ordinaire | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AAH-1 | 517 326 | 83 % | 53 408 | 9 % | 49 957 | 8 % | 620 691 | 100 % |
 | AAH-2 | 389 959 | 78 % | 44 700 | 9 % | 63 134 | 13 % | 497 793 | 100 % |
 | Total | 907 285 | 81 % | 98 108 | 9 % | 113 091 | 10 % | 1 118 484 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données CNAF.
+- **Source** : Cour des comptes d’après données CNAF.
+<!-- /tableau -->
 
 Selon la DREES139, parmi l’ASS, le RSA et l’AAH, l’AAH est le minimum social présentant le taux d’allocataires salariés le plus important : 17,5 % pour l’AAH fin 2015, contre 12,4 % pour le RSA socle et 9,6 % pour l’ASS – cette situation s’expliquant notamment par le cas particulier de l’emploi en ESAT. Cependant, l’AAH est dernier en termes de sortie des minima sociaux vers l’emploi : sur un an, seuls 1,2 % des allocataires de l’AAH sortent de l’AAH vers l’emploi salarié, contre 9,9 % des allocataires du RSA et 14,8 % des allocataires de l’ASS.
 
@@ -2988,14 +2804,11 @@ Lorsque la prime d’activité a remplacé le 1er janvier 2016 le RSA-activité 
 [^139]: 139 Source : DREES, Minima sociaux et prestations sociales, 2018. 140 Décret n° 2015-1709 du 21 décembre 2015 relatif à la prime d'activité : « Art. R. 844-1.-Ont le caractère de revenus professionnels ou en tiennent lieu en application du 1° de l'article L. 842-4 : 1° L'ensemble des revenus tirés d'une activité salariée ou non salariée ; 2° Les revenus tirés de stages de formation professionnelle ; (…) 7° La rémunération garantie perçue par les travailleurs handicapés admis dans un établissement ou un service d'aide par le travail (…) » 141 Décret n° 2018-68 du 6 février 2018 fixant le seuil prévu à l'article L. 842-8 du code de la sécurité sociale pour le calcul dérogatoire de la prime d'activité : Pour l'application de l'article L. 842-3, l'allocation mentionnée aux articles L. 821-1 et L. 821-2 est prise en compte en tant que revenu professionnel sous réserve que les revenus professionnels mensuels du travailleur handicapé, hors prise en compte de cette allocation, atteignent un montant fixé par décret. », en l’occurrence 29 fois le SMIC horaire.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 151
 
-###### Tableau n° 23 : simulations de calcul pour le cumul AAH - Prime d’activité pour une personne seule sans enfant en 2019
-
 <!-- tableau id=p151-t210 pages=151 -->
-Tableau n° 23 : simulations de calcul pour le cumul AAH - Prime d’activité pour une personne seule sans enfant en 2019
+- **Titre** : Tableau n° 23 : simulations de calcul pour le cumul AAH - Prime d’activité pour une personne seule sans enfant en 2019
 
 | En € | Différents niveaux de revenus d’activité | Différents niveaux de revenus d’activité | Différents niveaux de revenus d’activité | Différents niveaux de revenus d’activité | Différents niveaux de revenus d’activité | Différents niveaux de revenus d’activité | Différents niveaux de revenus d’activité | Différents niveaux de revenus d’activité | Différents niveaux de revenus d’activité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3004,13 +2817,12 @@ Tableau n° 23 : simulations de calcul pour le cumul AAH - Prime d’activité p
 | Prime d’activité | 0 | 0 | 190 | 170 | 150 | 140 | 120 | 110 | 90 |
 | Autre aide (*) | 12 | 12 | 12 | 30 | 30 | 30 |  |  |  |
 | Total | 972 | 1 032 | 1 382 | 1 440 | 1 460 | 1 490 | 1 480 | 1 510 | 1 530 |
-<!-- /tableau -->
 
-Source : simulateur "mes aides.gouv.fr" (*) Aide au paiement complémentaire santé et chèque énergie
+- **Source** : simulateur "mes aides.gouv.fr" (*) Aide au paiement complémentaire santé et chèque énergie
+<!-- /tableau -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 #### Annexe n° 6 : analyse des facteurs d’évolution du nombre d’allocataires de l’AAH
 
@@ -3089,16 +2901,13 @@ La DREES, à la fois pour ses analyses rétrospectives et pour ses projections, 
 augmentations de la prévalence de l’AAH selon les âges. Il s’agit de l’effet dit « tendanciel ».
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 153
 
 Dans le tableau ci-dessous, les autres effets réglementaires hors retraite sont combinés avec l’effet tendanciel qui apparaît clairement comme le plus important pour expliquer la croissance de l’AAH-2 depuis 2008.
 
-###### Tableau n° 24 : évolution du nombre d’allocataires de l’AAH-1 et de l’AAH-2 selon les effets démographiques, liés aux retraites et autres
-
 <!-- tableau id=p153-t292 pages=153 -->
-Tableau n° 24 : évolution du nombre d’allocataires de l’AAH-1 et de l’AAH-2 selon les effets démographiques, liés aux retraites et autres
+- **Titre** : Tableau n° 24 : évolution du nombre d’allocataires de l’AAH-1 et de l’AAH-2 selon les effets démographiques, liés aux retraites et autres
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3112,13 +2921,12 @@ Tableau n° 24 : évolution du nombre d’allocataires de l’AAH-1 et de l’AA
 | démographie | -0,2 % | -0, 2% | -0,2 % | 0,0 % | 0,2 % | -0,1 % | 0,0 % | -0,1 % | 0,0 % | 0,0 % |
 | réforme des retraites | 0,0 % | 0,0 % | 0,0 % | 0,8 % | 1,9 % | 1,0 % | 1,1 % | 1,6 % | 1,5 % | 1,0 % |
 | autre et tendanciel | 6,1 % | 9,7 % | 8,1 % | 8,7 % | 6,8 % | 4,1 % | 3,5 % | 3,4 % | 4,6 % | 7,4 % |
-<!-- /tableau -->
 
-Note : L’effet démographique correspond à la variation de la population observée à chaque âge, compte tenu des prévalences par âge fin observées en début d’année. L’effet retraite correspond à la différence entre les prévalences observées à 60, 61 et 62 ans et celles en vigueur avant la réforme de 2010. Enfin, les effets réglementaires et tendanciels correspondent au solde entre les évolutions observées et les deux effets démographique et de retraite. Lecture : Au 31 décembre 2017, le nombre de personnes percevant l’AAH-1 a augmenté de 0,1 % par rapport à 2016. Champ : France entière. Sources : DREES d’après CNAF et MSA ; Insee, estimations de population (résultats provisoires fin 2017).
+- **Note** : L’effet démographique correspond à la variation de la population observée à chaque âge, compte tenu des prévalences par âge fin observées en début d’année. L’effet retraite correspond à la différence entre les prévalences observées à 60, 61 et 62 ans et celles en vigueur avant la réforme de 2010. Enfin, les effets réglementaires et tendanciels correspondent au solde entre les évolutions observées et les deux effets démographique et de retraite. Lecture : Au 31 décembre 2017, le nombre de personnes percevant l’AAH-1 a augmenté de 0,1 % par rapport à 2016. Champ : France entière. Sources : DREES d’après CNAF et MSA ; Insee, estimations de population (résultats provisoires fin 2017).
+<!-- /tableau -->
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Effet des revalorisations
 
@@ -3137,14 +2945,11 @@ Les simulations de la CNAF
 Les simulations ont été réalisées, en ordre de grandeur, à partir des fichiers allocataires.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 155
 
-###### Tableau n° 25 : effet du changement de plafond de l’AAH sur le nombre d’allocataires : simulation CNAF
-
 <!-- tableau id=p155-t210 pages=155 -->
-Tableau n° 25 : effet du changement de plafond de l’AAH sur le nombre d’allocataires : simulation CNAF
+- **Titre** : Tableau n° 25 : effet du changement de plafond de l’AAH sur le nombre d’allocataires : simulation CNAF
 
 |  | Sept. 2018 | 2006 | 1995 |
 | --- | --- | --- | --- |
@@ -3158,36 +2963,34 @@ Tableau n° 25 : effet du changement de plafond de l’AAH sur le nombre d’all
 | › (en % des allocataires actuels) |  | 12 % | 13 % |
 | › - Autres effets ("effets hors prix") | sans objet | 233 600 | 421 000 |
 | › (en % des allocataires actuels) |  | 20 % | 37 % |
-<!-- /tableau -->
 
-Lecture : Fin 2006, le nombre d’allocataires de l’AAH était de 772 300 (dans le champ des CAF, hors MSA), soit 32 % de moins qu’en 2018. Cet écart de 32 % se décompose en deux facteurs : l’effet du changement de plafond de l’AAH (estimé 12 points) et l’ensemble des autres effets (évolution de la démographie, évolution de la réglementation devenue plus favorable, évolution des pratiques des MDPH, etc.) (20 points). Précision méthodologique : les plafonds de l’AAH de 1995 et de 2006 ont été corrigés de l’inflation. La « situation actuelle » est celle de septembre 2018. Champ : allocataires des CAF. Source : Cour des comptes, d’après CNAF (direction des statistiques, des études et de la recherche)
+- **Lecture** : Fin 2006, le nombre d’allocataires de l’AAH était de 772 300 (dans le champ des CAF, hors MSA), soit 32 % de moins qu’en 2018. Cet écart de 32 % se décompose en deux facteurs : l’effet du changement de plafond de l’AAH (estimé 12 points) et l’ensemble des autres effets (évolution de la démographie, évolution de la réglementation devenue plus favorable, évolution des pratiques des MDPH, etc.) (20 points). Précision méthodologique : les plafonds de l’AAH de 1995 et de 2006 ont été corrigés de l’inflation. La « situation actuelle » est celle de septembre 2018. Champ : allocataires des CAF. Source : Cour des comptes, d’après CNAF (direction des statistiques, des études et de la recherche)
+<!-- /tableau -->
 
 Les mêmes simulations de la CNAF montrent que si le plafond de l’AAH était aligné avec celui du RSA non majoré (535 € pour une personne seule sans enfants, soit 35 % de moins que le plafond AAH), toutes choses égales par ailleurs, le nombre d’allocataires de l’AAH diminuerait de 18 % environ.
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Les simulations de la DREES
 
 <!-- tableau id=p156-t224 pages=156 -->
-Pour répondre aux mêmes questions, la DREES a utilisé le modèle de micro-simulation Ines.
+- **Titre** : Pour répondre aux mêmes questions, la DREES a utilisé le modèle de micro-simulation Ines.
 
 |  | 2006 | 1995 | Plafond RSA non majoré |
 | --- | --- | --- | --- |
 | Plafond AAH (personne seule sans enfant) | 691 € | 662 € | 535 € |
 | › Effet du changement de plafond ("effet prix") simulé Ines | 15 % | 17 % | 26 % |
 | › Pour mémoire : simulation CNAF | 12 % | 13 % | 18 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DREES, Ines
+- **Source** : Cour des comptes d’après DREES, Ines
+<!-- /tableau -->
 
 Compte tenu de la vocation d’Ines, ces derniers résultats présentent à priori davantage de limites que ceux de la CNAF. La DREES indique qu’« il est important de noter que les chiffres données ci-après se situent sur le champ Ines, c’est-à-dire le champ des ménages vivant en logement ordinaire en France métropolitaine : les personnes vivant en institution ne sont donc pas prises en compte dans les calculs. Dans le cas de l’AAH, un peu moins de 90 % des bénéficiaires vivent en logement ordinaire. En outre, les effectifs de bénéficiaires simulés par le modèle sont sous-estimés par rapport aux chiffres réellement constatés. Les résultats doivent donc être utilisés avec précaution. Les résultats indiqués sont par ailleurs fragiles car le modèle ne dispose pas de tous les éléments pour simuler l’éligibilité à l’AAH et doit donc réaliser des approximations, notamment sur les taux d’incapacité des personnes ».
 
 On constate, en ordre de grandeur, que le résultat de la simulation est proche de celui de la CNAF pour le niveau plafond de 2006 (proportion estimée à 15 % contre 12 % pour la CNAF). L’écart est plus important pour le niveau plafond de 1995, et surtout pour le niveau plafond du RSA.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 157
 
@@ -3229,7 +3032,6 @@ Source : Cour des comptes d’après CNSA, enquête AAH 2017 Lecture : les dépa
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 La même variabilité des décisions s’observe en ce qui concerne les motifs de refus. Dans certains départements, l’absence de RSDAE ne concernerait que 2 % des personnes handicapées faisant une demande d’AAH à la MDPH, tandis qu’elle atteindrait 20 %, soit 10 fois plus, dans d’autres départements. De même, un taux d’incapacité inférieur à 50 % serait le motif de plus de 90 % des refus d’AAH dans cinq départements, tandis que cette part tomberait à moins de 35 % dans quatre autres142.
 
@@ -3278,7 +3080,6 @@ Source : Cour des comptes d’après CNSA, enquête AAH 2017 Lecture : chaque d�
 [^142]: 142 Voir également, en annexe, une analyse de la disparité des refus d’AAH.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 159
 
@@ -3306,7 +3107,6 @@ Exemple : lombalgies chroniques ou lombo-sciatalgies gênantes (port de charges)
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 \3. Déficience importante (taux : 50 à 75 p. 100) : Ayant un retentissement important sur la vie sociale, professionnelle et domestique ou limitant la réalisation de certains actes essentiels de la vie courante.
 
@@ -3339,7 +3139,6 @@ b) Non compensé : vie quotidienne conservée, gêne à l’adaptation socioprof
 a) Troubles dépressifs ou hypomaniaques légers ou équilibrés ou psychose maniaco-dépressive bien compensée compatible avec une vie quotidienne et socioprofessionnelle (taux : 20 à 45 p. 100).
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 161
 
@@ -3365,7 +3164,6 @@ a) Somatisation à type de plaintes subjectives sans retentissement notable sur 
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 b) Somatisation systématisée importante perturbant la vie socioprofessionnelle et entraînant une demande répétée de soins (taux : 50 à 75 p. 100) […].
 
@@ -3384,7 +3182,6 @@ En effet, le diagnostic ne permet pas, à lui seul, une évaluation du handicap,
 Un taux de 50 % correspond à des troubles importants entraînant une gêne notable dans la vie sociale de la personne. L’entrave peut soit être concrètement repérée dans la vie de la personne, soit compensée afin que cette vie sociale soit préservée, mais au prix d'efforts importants ou de la mobilisation d'une compensation spécifique. Toutefois, l'autonomie est conservée pour les actes élémentaires de la vie quotidienne.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 163
 
@@ -3404,14 +3201,11 @@ Il n’est pas nécessaire que la situation médicale de la personne soit stabil
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Analyse des contradictions entre chapitres du guide-barème et introduction
 
-###### Tableau n° 26 : exemples de critères contradictoires entre les chapitres par déficience et les critères généraux pour les incapacités de 50 % à 80 % (AAH-2)
-
 <!-- tableau id=p164-t254 pages=164 -->
-Tableau n° 26 : exemples de critères contradictoires entre les chapitres par déficience et les critères généraux pour les incapacités de 50 % à 80 % (AAH-2)
+- **Titre** : Tableau n° 26 : exemples de critères contradictoires entre les chapitres par déficience et les critères généraux pour les incapacités de 50 % à 80 % (AAH-2)
 
 | Type de déficience AAH-2 | Critère détaillé (dans le chapitre) - 1993 | Critères généraux (introduction) 2007 |
 | --- | --- | --- |
@@ -3419,12 +3213,11 @@ Tableau n° 26 : exemples de critères contradictoires entre les chapitres par d
 | › Déficiences psychiques | Seuil à 50 % défini (adultes), en référence à la vie professionnelle ou socioprofessionnelle, avec caractérisation d’impacts dans la vie quotidienne. | Troubles importants |
 | ›› Déficiences viscérales et générales | « Troubles importants obligeant à des aménagements notables de la vie quotidienne, qui se trouve alors limitée au logement ou à l’environnement immédiat ou nécessite des aides ou efforts particuliers pour maintenir une vie sociale, scolaire, professionnelle ou quotidienne dans les limites de la normale. [ajout 2007] L’autonomie est cependant conservée sans effort majeur pour les actions relevant de l’autonomie individuelle, telles que définies dans l’introduction du présent guide-barème. Ce niveau de troubles définit l’obtention d’un taux au moins égal à 50 % ». | Gêne notable dans la vie sociale Autonomie conservée pour les actes élémentaires de la vie quotidienne |
 | ›› Déficiences de l’appareil locomoteur | Atteinte aux vies quotidiennes, sociales et professionnelles. Dans l’exemple déjà cité des déficiences du tronc, « Déficience importante (taux : 50 à 75 p. 100) : Ayant un retentissement important sur la vie sociale, professionnelle et domestique ou limitant la réalisation de certains actes essentiels de la vie courante ». |  |
+
+- **Source** : Cour des comptes d’après guide-barème
 <!-- /tableau -->
 
-Source : Cour des comptes d’après guide-barème
-
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 165
 
@@ -3434,32 +3227,27 @@ ANNEXES 165
 
 Seules sont disponibles des données issues des 33 MDPH qui ont transmis des informations de suivi des types de handicap à la CNSA. Le tableau ci-dessous retrace leurs résultats, et compare les proportions obtenues avec celles des quatre MDPH que la CNSA considère comme respectant les conditions de fiabilité. Les proportions observées de chacune des déficiences parmi l’ensemble des demandes sont proches.
 
-###### Tableau n° 27 : déficience principale codée dans les dossiers de demande aux MDPH, toutes prestations confondues (2017)
-
 <!-- tableau id=p165-t397 pages=165 -->
-Tableau n° 27 : déficience principale codée dans les dossiers de demande aux MDPH, toutes prestations confondues (2017)
+- **Titre** : Tableau n° 27 : déficience principale codée dans les dossiers de demande aux MDPH, toutes prestations confondues (2017)
 
 | 33 dptments 4 dptments 33 dptments 4 dptments 325 269 36 835 |  | « Flux » 2017 | « Stock » au 31/12/2017 |
 | --- | --- | --- | --- |
 | Périmètre Nombre de dossiers codés |  |  | 33 dptments 4 dptments 832 977 96 100 |
 | › Déficiences intellectuelles et cognitives Déficiences du psychisme Déficiences auditives Déficiences du langage Déficiences visuelles Déficiences viscérales Déficiences motrices Autres déficiences Surhandicap Plurihandicap Polyhandicap État végétatif chronique | 13 % 14 % 22 % 16 % 4 % 3 % 4 % 4 % 3 % 2 % 14 % 12 % 29 % 26 % 5 % 11 % 2 % 4 % 5 % 7 % 1 % 2 % 0 % 0 % |  | 11 % 11 % 18 % 14 % 4 % 4 % 3 % 2 % 3 % 3 % 16 % 13 % 34 % 29 % 5 % 11 % 2 % 4 % 5 % 8 % 1 % 2 % 0 % 0 % |
 | Total | 100 % 100 % |  | 100 % 100 % |
-<!-- /tableau -->
 
-Source : CNSA, enquête « échanges annuels » 2017 « Flux 2017 » : nombre de personnes ayant été l’objet d’au moins une décision dans l’année 2017. « Stock au 31/12/2017 » : nombre de personnes ayant des droits ouverts à la MDPH à cette date. Concernant le périmètre, les « 33 départements » désignent les MDPH qui ont fait remonter leurs données à la CNSA en 2017. Les « 4 départements » sont ceux qui, parmi les 33, ont fourni des données fiables selon la CNSA.
+- **Source** : CNSA, enquête « échanges annuels » 2017 « Flux 2017 » : nombre de personnes ayant été l’objet d’au moins une décision dans l’année 2017. « Stock au 31/12/2017 » : nombre de personnes ayant des droits ouverts à la MDPH à cette date. Concernant le périmètre, les « 33 départements » désignent les MDPH qui ont fait remonter leurs données à la CNSA en 2017. Les « 4 départements » sont ceux qui, parmi les 33, ont fourni des données fiables selon la CNSA.
+<!-- /tableau -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Nature des déficiences principales des demandeurs et des attributaires de l’AAH
 
 Résultats de l’enquête AAH de 2007
 
-###### Tableau n° 28 : déficience principale des demandeurs et des attributaires de l’AAH (2007)
-
 <!-- tableau id=p166-t277 pages=166 -->
-Tableau n° 28 : déficience principale des demandeurs et des attributaires de l’AAH (2007)
+- **Titre** : Tableau n° 28 : déficience principale des demandeurs et des attributaires de l’AAH (2007)
 
 | En % | AAH-1 | AAH accordée | AAH accordée › AAH-2 | AAH accordée › Total | Refus AAH | Ensemble des demandes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3473,21 +3261,18 @@ Tableau n° 28 : déficience principale des demandeurs et des attributaires de l
 | › Polyhandicap ou état végétatif |  | 4,4 % | 0,7 % | 3,0 % | 0,4 % | 2,2 % |
 | › Non renseigné au dossier |  | 0,5 % | 0,4 % | 0,5 % | 0,9 % | 0,6 % |
 | Total |  | 100 % | 100 % | 100 % | 100 % | 100 % |
+
+- **Source** : DREES, enquête AAH, 2007
 <!-- /tableau -->
 
-Source : DREES, enquête AAH, 2007
-
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 167
 
 Données codées par quatre MDPH (2016 et 2018)
 
-###### Tableau n° 29 : déficience principale des attributaires de l’AAH dans quatre départements (années 2016 et 2018)
-
 <!-- tableau id=p167-t242 pages=167 -->
-Tableau n° 29 : déficience principale des attributaires de l’AAH dans quatre départements (années 2016 et 2018)
+- **Titre** : Tableau n° 29 : déficience principale des attributaires de l’AAH dans quatre départements (années 2016 et 2018)
 
 |  | Département A (données de stock) AAH-AAH-Total 1 2 |  |  | Dpt B (flux) Total | Département C (flux) AAH-1 AAH-2 Total |  |  | Département D (flux) AAH-1 AAH-2 Total |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3510,7 +3295,6 @@ Année 2016 pour le département B, année 2018 pour les départements A, C et D
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 #### Annexe n° 10 : définition de la restriction substantielle et durable pour l’accès à l’emploi (RSDAE)
 
@@ -3539,7 +3323,6 @@ a) Soit des réponses apportées aux besoins de compensation mentionnés à l’
 b) Soit des réponses susceptibles d’être apportées aux besoins d’aménagement du poste de travail de la personne handicapée par tout employeur au titre des obligations d’emploi des handicapés sans constituer pour lui des charges disproportionnées ;
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 169
 
@@ -3559,14 +3342,12 @@ c) Le suivi d'une formation professionnelle spécifique ou de droit commun, y co
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### Circulaire du 27 octobre 2011
 
 Schéma d’instruction de la notion de RSDAE
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 171
 
@@ -3576,14 +3357,11 @@ L’« arête de poisson »
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 #### Annexe n° 11 : données DREES ENIACRAMS sur le transfert RSA-AAH
 
-###### Tableau n° 30 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH en N
-
 <!-- tableau id=p172-t262 pages=172 -->
-Tableau n° 30 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH en N
+- **Titre** : Tableau n° 30 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH en N
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3599,19 +3377,16 @@ Tableau n° 30 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux
 | ›› Couple sans enfant | 7 % | 7 % | 6 % | 7 % | 8 % | 6 % | 6 % |
 | ›› Taux d'incapacité évalué entre 50 % et 79 % (AAH-2) | 78 % | 78 % | 79 % | 80 % | 80 % | 83 % | 83 % |
 | › Taux d'incapacité évalué à 80 % et plus (AAH-1) | 22 % | 22 % | 21 % | 20 % | 20 % | 17 % | 16 % |
+
+- **Lecture** : 25,5 % des nouveaux allocataires de l'AAH au 31 décembre 2017 étaient bénéficiaires du RSA socle au 31 décembre 2016. Parmi eux, 7 % ont moins de 30 ans au 31 décembre 2017, 17 % sont célibataires avec enfants et 47 % sont des femmes. Au 31 décembre 2017, 83 % ont un taux d'invalidité évalué entre 50 % et 79 % et perçoivent donc l'AAH-2. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre de l'année N.
 <!-- /tableau -->
 
-Lecture : 25,5 % des nouveaux allocataires de l'AAH au 31 décembre 2017 étaient bénéficiaires du RSA socle au 31 décembre 2016. Parmi eux, 7 % ont moins de 30 ans au 31 décembre 2017, 17 % sont célibataires avec enfants et 47 % sont des femmes. Au 31 décembre 2017, 83 % ont un taux d'invalidité évalué entre 50 % et 79 % et perçoivent donc l'AAH-2. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre de l'année N.
-
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 173
 
-###### Tableau n° 31 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH-2 en N
-
 <!-- tableau id=p173-t206 pages=173 -->
-Tableau n° 31 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH-2 en N
+- **Titre** : Tableau n° 31 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH-2 en N
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3625,14 +3400,12 @@ Tableau n° 31 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux
 | › Célibataire sans enfant | 70 % | 67 % | 70 % | 68 % | 67 % | 68 % | 67 % |
 | ›› Couple avec enfants | 9 % | 10 % | 10 % | 11 % | 9 % | 11 % | 9 % |
 | › Couple sans enfant | 7 % | 7 % | 6 % | 6 % | 8 % | 6 % | 6 % |
+
+- **Lecture** : 30,4 % des nouveaux allocataires de l'AAH-2 au 31 décembre 2017 étaient bénéficiaires du RSA socle au 31 décembre 2016. Parmi eux, 8% ont moins de 30 ans au 31 décembre 2017, 18 % sont célibataires avec enfants et 47 % sont des femmes. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre de l'année N.
 <!-- /tableau -->
 
-Lecture : 30,4 % des nouveaux allocataires de l'AAH-2 au 31 décembre 2017 étaient bénéficiaires du RSA socle au 31 décembre 2016. Parmi eux, 8% ont moins de 30 ans au 31 décembre 2017, 18 % sont célibataires avec enfants et 47 % sont des femmes. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre de l'année N.
-
-###### Tableau n° 32 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH-1 en N
-
 <!-- tableau id=p173-t464 pages=173 -->
-Tableau n° 32 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH-1 en N
+- **Titre** : Tableau n° 32 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux allocataires de l'AAH-1 en N
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3646,18 +3419,15 @@ Tableau n° 32 : part des bénéficiaires du RSA socle en N-1 parmi les nouveaux
 | ›› Célibataire sans enfant | 71 % | 66 % | 70 % | 76 % | 69 % | 69 % | 65 % |
 | › Couple avec enfants | 12 % | 10 % | 10 % | 5 % | 9 % | 11 % | 14 % |
 | › Couple sans enfant | 9 % | 6 % | 5 % | 8 % | 10 % | 7 % | 7 % |
-<!-- /tableau -->
 
-Lecture : 14,0 % des nouveaux allocataires de l'AAH -1 au 31 décembre 2017 étaient bénéficiaires du RSA socle au 31 décembre 2016. Parmi eux, 4 % ont moins de 30 ans au 31 décembre 2017, 14 % sont célibataires avec enfants et 46 % sont des femmes. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre de l'année N.
+- **Lecture** : 14,0 % des nouveaux allocataires de l'AAH -1 au 31 décembre 2017 étaient bénéficiaires du RSA socle au 31 décembre 2016. Parmi eux, 4 % ont moins de 30 ans au 31 décembre 2017, 14 % sont célibataires avec enfants et 46 % sont des femmes. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre de l'année N.
+<!-- /tableau -->
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
-
-###### Tableau n° 33 : caractérisation des individus allocataires de l'AAH ou allocataires ou conjoints d'allocataires du RSA socle fin 2017
 
 <!-- tableau id=p174-t210 pages=174 -->
-Tableau n° 33 : caractérisation des individus allocataires de l'AAH ou allocataires ou conjoints d'allocataires du RSA socle fin 2017
+- **Titre** : Tableau n° 33 : caractérisation des individus allocataires de l'AAH ou allocataires ou conjoints d'allocataires du RSA socle fin 2017
 
 |  | RSA socle | AAH › AAH-2 | AAH › AAH-1 | AAH › Total |
 | --- | --- | --- | --- | --- |
@@ -3672,14 +3442,12 @@ Tableau n° 33 : caractérisation des individus allocataires de l'AAH ou allocat
 | › Couple sans enfant | 6 % | 13 % | 10 % | 12 % |
 | ›› Taux d'incapacité évalué entre 50 % et 79 % (AAH-2) | - | - | - | 47 % |
 | › Taux d'incapacité évalué à 80 % et plus (AAH-1) | - | - | - | 53 % |
+
+- **Lecture** : 23 % des allocataires ou conjoints d'allocataires du RSA socle ont moins de 30 ans au 31 décembre 2017, 27 % sont célibataires avec enfants et 54 % sont des femmes. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre 2017.
 <!-- /tableau -->
 
-Lecture : 23 % des allocataires ou conjoints d'allocataires du RSA socle ont moins de 30 ans au 31 décembre 2017, 27 % sont célibataires avec enfants et 54 % sont des femmes. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre 2017.
-
-###### Tableau n° 34 : caractérisation des nouveaux allocataires de l'AAH fin 2017 qui n'étaient pas allocataires ou conjoints d'allocataires du RSA socle fin 2016
-
 <!-- tableau id=p174-t490 pages=174 -->
-Tableau n° 34 : caractérisation des nouveaux allocataires de l'AAH fin 2017 qui n'étaient pas allocataires ou conjoints d'allocataires du RSA socle fin 2016
+- **Titre** : Tableau n° 34 : caractérisation des nouveaux allocataires de l'AAH fin 2017 qui n'étaient pas allocataires ou conjoints d'allocataires du RSA socle fin 2016
 
 | Nouveaux allocataires de l'AAH en 2017 non bénéficiaires du RSA socle en 2016 | AAH-2 | AAH-1 | Total |
 | --- | --- | --- | --- |
@@ -3694,19 +3462,16 @@ Tableau n° 34 : caractérisation des nouveaux allocataires de l'AAH fin 2017 qu
 | › Couple sans enfant | 15 % | 13 % | 14 % |
 | ›› Taux d'incapacité évalué entre 50 % et 79 % (AAH-2) | - | - | 65 % |
 | › Taux d'incapacité évalué à 80 % et plus (AAH-1) | - | - | 35 % |
+
+- **Lecture** : 28 % des nouveaux allocataires de l'AAH qui n'étaient pas allocataires ou conjoints d'allocataires du RSA socle au 31 décembre 2016 ont moins de 30 ans au 31 décembre 2017, 6 % sont célibataires avec enfants, 49 % sont des femmes Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre 2017.
 <!-- /tableau -->
 
-Lecture : 28 % des nouveaux allocataires de l'AAH qui n'étaient pas allocataires ou conjoints d'allocataires du RSA socle au 31 décembre 2016 ont moins de 30 ans au 31 décembre 2017, 6 % sont célibataires avec enfants, 49 % sont des femmes Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre 2017.
-
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 175
 
-###### Tableau n° 35 : répartition des nouveaux allocataires de l’AAH en N qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
-
 <!-- tableau id=p175-t222 pages=175 -->
-Tableau n° 35 : répartition des nouveaux allocataires de l’AAH en N qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
+- **Titre** : Tableau n° 35 : répartition des nouveaux allocataires de l’AAH en N qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
 
 | En % | Ancienneté dans le RSA socle au 31 décembre de l’année N-1 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3721,18 +3486,15 @@ Tableau n° 35 : répartition des nouveaux allocataires de l’AAH en N qui éta
 | 8 ans |  | 4 | 4 | 3 | 2 | 2 | 2 | 2 |
 | 9 ans et plus |  | 19 | 18 | 17 | 17 | 17 | 17 | 16 |
 | Total |  | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Note : Les bénéficiaires du RSA socle sont les allocataires mais aussi leurs conjoints éventuels. L'ancienneté dans le RSA socle est définie comme le nombre d'années de présence continue dans le RSA, appréciée à chaque fin d'année précédant le 31 décembre de l'année N-1. Elle est par exemple de 1 an si le bénéficiaire du RSA en fin d'année N-1 le percevait déjà en fin d'année N-2 mais pas en fin d'année N-3 (quel que soit le nombre de perceptions entre N-10 et N-4). Lecture : 26 % des nouveaux allocataires de l'AAH au 31 décembre 2017 qui étaient bénéficiaires du RSA socle au 31 décembre 2016 ne percevaient pas le RSA socle fin 2015. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre de l'année N.
+- **Note** : Les bénéficiaires du RSA socle sont les allocataires mais aussi leurs conjoints éventuels. L'ancienneté dans le RSA socle est définie comme le nombre d'années de présence continue dans le RSA, appréciée à chaque fin d'année précédant le 31 décembre de l'année N-1. Elle est par exemple de 1 an si le bénéficiaire du RSA en fin d'année N-1 le percevait déjà en fin d'année N-2 mais pas en fin d'année N-3 (quel que soit le nombre de perceptions entre N-10 et N-4). Lecture : 26 % des nouveaux allocataires de l'AAH au 31 décembre 2017 qui étaient bénéficiaires du RSA socle au 31 décembre 2016 ne percevaient pas le RSA socle fin 2015. Champ : France, bénéficiaires âgés de 16 à 64 ans au 31 décembre de l'année N.
+<!-- /tableau -->
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
-
-###### Tableau n° 36 : répartition des nouveaux allocataires de l’AAH-2 en N, qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
 
 <!-- tableau id=p176-t222 pages=176 -->
-Tableau n° 36 : répartition des nouveaux allocataires de l’AAH-2 en N, qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
+- **Titre** : Tableau n° 36 : répartition des nouveaux allocataires de l’AAH-2 en N, qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
 
 | En % |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3751,10 +3513,8 @@ Tableau n° 36 : répartition des nouveaux allocataires de l’AAH-2 en N, qui �
 
 Note, lecture et champ : Cf. supra
 
-###### Tableau n° 37 : répartition des nouveaux allocataires de l’AAH-1 en N, qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
-
 <!-- tableau id=p176-t460 pages=176 -->
-Tableau n° 37 : répartition des nouveaux allocataires de l’AAH-1 en N, qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
+- **Titre** : Tableau n° 37 : répartition des nouveaux allocataires de l’AAH-1 en N, qui étaient bénéficiaires du RSA socle en N-1, selon l’ancienneté dans le RSA socle
 
 | En % |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3774,14 +3534,11 @@ Tableau n° 37 : répartition des nouveaux allocataires de l’AAH-1 en N, qui �
 Note, lecture et champ : Cf. supra
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ANNEXES 177
 
-###### Tableau n° 38 : répartition des allocataires ou conjoints d'allocataires du RSA au 31 décembre 2016 et des nouveaux allocataires de l'AAH au 31 décembre 2017 qui percevaient le RSA au 31 décembre 2016, selon l'ancienneté dans le RSA
-
 <!-- tableau id=p177-t234 pages=177 -->
-Tableau n° 38 : répartition des allocataires ou conjoints d'allocataires du RSA au 31 décembre 2016 et des nouveaux allocataires de l'AAH au 31 décembre 2017 qui percevaient le RSA au 31 décembre 2016, selon l'ancienneté dans le RSA
+- **Titre** : Tableau n° 38 : répartition des allocataires ou conjoints d'allocataires du RSA au 31 décembre 2016 et des nouveaux allocataires de l'AAH au 31 décembre 2017 qui percevaient le RSA au 31 décembre 2016, selon l'ancienneté dans le RSA
 
 | En % |  | RSA | AAH › AAH-2 | AAH › AAH-1 | AAH › Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -3796,17 +3553,15 @@ Tableau n° 38 : répartition des allocataires ou conjoints d'allocataires du RS
 |  | 8 ans | 3 | 2 | 1 | 2 |
 |  | 9 ans et plus | 15 | 15 | 21 | 16 |
 |  | Total | 100 | 100 | 100 | 100 |
+
+- **Note** : Cf. supra Lecture : 23 % des allocataires ou conjoints d'allocataires du RSA au 31 décembre 2016 ne le percevaient pas fin 2015. Champ : France. Situations examinées au 31 décembre 2016 pour les bénéficiaires du RSA âgés de 16 à 64 ans et au 31 décembre 2017 pour les nouveaux allocataires de l’AAH âgés de 16 à 64 ans.
 <!-- /tableau -->
 
-Note : Cf. supra Lecture : 23 % des allocataires ou conjoints d'allocataires du RSA au 31 décembre 2016 ne le percevaient pas fin 2015. Champ : France. Situations examinées au 31 décembre 2016 pour les bénéficiaires du RSA âgés de 16 à 64 ans et au 31 décembre 2017 pour les nouveaux allocataires de l’AAH âgés de 16 à 64 ans.
-
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 # Réponses des administrations et des organismes concernés
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ## Sommaire
 
@@ -3829,12 +3584,9 @@ Note : Cf. supra Lecture : 23 % des allocataires ou conjoints d'allocataires du 
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
-
-## Destinataires n’ayant pas d’observation
 
 <!-- tableau id=p182-t206 pages=182 -->
-Destinataires n’ayant pas d’observation
+- **Titre** : Destinataires n’ayant pas d’observation
 
 |  |
 | --- |
@@ -3847,7 +3599,6 @@ Destinataires n’ayant pas d’observation
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### RÉPONSE COMMUNE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ ET DE LA SECRÉTAIRE D’ÉTAT CHARGÉE DES PERSONNES HANDICAPÉES
 
@@ -3863,7 +3614,6 @@ Plus largement, et toujours dans le cadre de la préparation de la future CNH, d
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Le pilotage de l’AAH, au travers des procédures d’attributions et de contrôle, compte parmi les transformations qui s’engagent aujourd’hui pour améliorer le service rendu par les MDPH, autour de plusieurs objectifs, qu’il s’agisse de la simplification de l’accès aux droits, de la maîtrise des délais de réponses, d’un travail d’évaluation qui facilite une réponse plus en ligne avec les choix et désirs des personnes, notamment dans le champ du travail, ou encore d’un renforcement de l’accompagnement des personnes dans l’exécution de leurs droits.
 
@@ -3876,7 +3626,6 @@ Dans ce contexte, si nous partageons la nécessité de repenser l’évaluation 
 Il ne nous semble en effet pas souhaitable de faire peser sur les seules MDPH la charge de l’évaluation de l’employabilité des personnes en situation de handicap sans modification de leur fonctionnement, sachant qu’elles sont confrontées depuis leur création à une hausse importante du nombre de demandes (4,5 millions de demandes en 2017 gérées par 102 MDPH pour 5200 ETP théoriques), à une volonté d’individualisation croissante du traitement de situations, à des
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 185
 
@@ -3892,7 +3641,6 @@ Sur notre demande, une mission de l’IGAS étudie depuis avril 2019 l’opportu
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 L’ensemble de ces réflexions doit permettre à la fois de réaffirmer l’impératif de solidarité qui structure notre politique publique en direction des personnes en situation de handicap et s’est notamment traduit par un plan de revalorisation exceptionnelle du montant de l’AAH en 2018 et en 2019 ainsi que par l’affirmation de l’absence de conditionnalité de retour à l’emploi pour les personnes en situation de handicap dans la réflexion conduite sur le revenu universel d’activité, et d’augmenter significativement les choix des personnes dans une société qui doit se construire dans une ouverture bien plus forte à la différence.
 
@@ -3903,7 +3651,6 @@ Cette réforme d'ampleur fait l’objet d’une concertation institutionnelle et
 Ce cycle permettra de conduire un travail complémentaire à la concertation institutionnelle, en partenariat avec les représentants associatifs et les administrations concernés, sur la question de l'accompagnement vers l'activité et plus largement du rapport à l'activité et de l'accès au travail pour les personnes en situation de handicap, tout en tenant compte, de manière indispensable, de la spécificité du public concerné.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 187
 
@@ -3919,7 +3666,6 @@ Comme le souligne à juste titre la Cour, le dynamisme structurel des dépenses 
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Ces données, issues des remontées comptables de la Caisse nationale d’allocations familiales et de la Caisse centrale de la mutualité sociale agricole, permettent également de constater la consolidation de l’exécution comptable et budgétaire établissant l’absence de dette supportée par la sphère sociale sur cette politique publique.
 
@@ -3938,7 +3684,6 @@ Concernant plus particulièrement l’offre de formation relative à l’allocat
 Il convenait dans un premier temps de garantir la qualité des contenus dispensés. Aussi, un « kit pédagogique » a été co-construit sur la base de l’expertise garantie par la CNSA sur les contenus, et d’une formation de formateurs réalisée par le CNFPT afin de constituer un vivier d’intervenants nécessaire au déploiement de la formation sur l’ensemble du territoire.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 189
 
@@ -3960,7 +3705,6 @@ Enfin, le CNFPT et l’ADF ont conclu en 2019 une convention de partenariat, qui
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### RÉPONSE DE LA DIRECTRICE GÉNÉRALE DE LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE (CNSA)
 
@@ -3975,7 +3719,6 @@ Au-delà de la compensation de la perte d’autonomie des personnes par l’attr
 La CNSA, dans le cadre de ses missions, apporte un appui aux MDPH dans l’évaluation de la situation des personnes dont la situation de handicap est complexe à évaluer, en particulier lorsqu’elle est liée à une altération de fonction mentale, cognitive, ou psychique. Loin de se limiter à la défense des intérêts qu’elles représentent, les associations représentatives des personnes et de leurs familles par leur implication, dont l’actuelle convention d’objectifs et de gestion entre l’État et la CNSA rappelle la nécessité, ainsi que les experts de la connaissance de ces publics contribuent très utilement à l’identification des personnes en
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 191
 
@@ -4001,7 +3744,6 @@ Sans attendre les conclusions de la prochaine conférence nationale du handicap,
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 - la mise en œuvre d’un accompagnement plus personnalisé des
 
@@ -4018,7 +3760,6 @@ S’agissant de façon plus ciblée du cadre d’attribution de l’AAH, les cha
 MDPH et les CAF ; la révision du guide-barème : dans sa version actuelle, le guide-barème est composé de chapitres d’époques différentes ; sa mise en œuvre implique de prendre en compte la volonté des rédacteurs successifs, ce qui constitue une difficulté d’appropriation par les équipes pluridisciplinaires et conduit trop
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 193
 
@@ -4036,7 +3777,6 @@ La prochaine conférence nationale du handicap devrait porter cette ambition.
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### RÉPONSE DU PRÉSIDENT DE L’ASSEMBLÉE DES DÉPARTEMENTS DE FRANCE (ADF)
 
@@ -4053,7 +3793,6 @@ La recommandation qui consisterait à sanctionner financièrement l’absence de
 Comme cela a déjà été signifié (frontière poreuse entre l’AAH et le RSA), le constat selon lequel les Départements, par le biais de leurs travailleurs sociaux, encourageraient des demandes d’attribution d’AAH
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 195
 
@@ -4075,7 +3814,6 @@ Après lecture, étude et réflexion, les recommandations que la Cour formule co
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Plus globalement, nous restons assez surpris que ce rapport « thématique » intervienne alors que le Gouvernement a initié une concertation sur le RUA, comme vous le savez et comme vous le mentionnez en appelant de vos vœux que vos conclusions s’inscrivent dans ce projet gouvernemental.
 
@@ -4090,7 +3828,6 @@ La difficulté liée au caractère contributif des prestations de sécurité soc
 Il ne devait pas être demandé à l’assuré de contribuer au préalable par des cotisations sociales pour bénéficier des prestations en espèce de la sécurité sociale puisque c’est l’État, du fait de l’obligation nationale précitée, qui était débiteur des contributions. Dans ce cas, l'État assurant
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 197
 
@@ -4112,7 +3849,6 @@ La situation du conjoint, s’agissant d’une prestation en espèces de Sécuri
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Ces travaux devraient prendre en compte la situation des bénéficiaires de l'AAH selon un taux supérieur ou inférieur à 80 %, en tenant compte de leur capacité ou non à exercer un emploi.
 
@@ -4131,7 +3867,6 @@ En tout état de cause, le principe acquis d'attribuer des droits à vie aux per
 Par ailleurs, il semble que la Cour « découvre » aujourd’hui qu’il existe, dans notre pays, une importante problématique sociétale avec la santé mentale. À ce titre, les constats de la Cour au sujet des populations concernées - notamment celles qui présentent de multiples addictions - nous semblent très peu documentés.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 199
 
@@ -4153,7 +3888,6 @@ S’agissant de la recommandation liée à la nécessité de disposer d’un sys
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### RÉPONSE DU PRÉSIDENT DE LA CONFÉDÉRATION FRANÇAISE POUR LA PROMOTION SOCIALE DES AVEUGLES ET AMBLYOPES (CFPSAA)
 
@@ -4180,7 +3914,6 @@ Compte tenu de mon parcours, mes propos concernent particulièrement les personn
 Sur le fond, je regrette que ce rapport soit uniquement à charge : contre l’État, contre les MDPH et contre les associations. Et ce malgré les
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 201
 
@@ -4212,7 +3945,6 @@ Dire que les associations « ont acquis une place centrale dans les différents 
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Le vote défavorable à une proposition de loi n’entrave pas son adoption.
 
@@ -4231,7 +3963,6 @@ Auditionné le 31 octobre dernier par la commission des Affaires culturelles de 
 Comment la Cour des comptes peut-elle ne pas souligner cette réalité ?
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 203
 
@@ -4269,7 +4000,6 @@ La cause du handicap est une déficience mais elle est renforcée par une situat
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Parler de « handicap social » entretient la confusion entre le champ de la précarité sociale et le champ du handicap tel que défini dans la loi de 2005.
 
@@ -4294,7 +4024,6 @@ Avec une série de questions, non exhaustives :
 - Pourquoi une contre visite médicale ? Le médecin est complice d’une attribution abusive ? les MDPH ont le pouvoir de demander des compléments d'informations (bilans complémentaires, évaluations externes) pour mieux évaluer la situation et mieux adapter les réponses.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 205
 
@@ -4326,7 +4055,6 @@ L’APAJH considère que les droits instaurés par la loi du 30 juin 1975 et ré
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Pour sa part, l’APAJH se réjouit de voir davantage de bénéficiaires potentiels de l’AAH solliciter et parfois obtenir l’ouverture de leur droit garanti par la loi, et ne considère pas cet état de fait comme un « risque » comme le stipule le rapport.
 
@@ -4345,7 +4073,6 @@ La Cour énumère 9 recommandations sur lesquelles vous nous invitez à exprimer
 L’APAJH considère que le chantier de la révision du guide-barème mérite un travail de fond associant étroitement les associations représentatives des personnes en situation de handicap. Ce sujet ne doit en aucun cas être abordé sous l’angle de la recherche d’économies budgétaires, mais doit plutôt viser à harmoniser les pratiques des CDAPH pour garantir à tous un égal accès au droit dans tous les départements, en particulier pour les personnes en situation de handicap psychique. Nous revendiquons également l’ouverture de discussions autour de la révision du décret n° 2011- 974 du 16 août 2011 relatif à l'attribution de l'allocation aux adultes handicapés aux personnes handicapées subissant une restriction substantielle et durable pour l'accès à l'emploi.
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 207
 
@@ -4363,7 +4090,6 @@ Nous notons également à la suite de la CNSA qu’une telle obligation pourrait
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### 5. Instaurer un entretien d'évaluation de l’employabilité préalablement à l’attribution de l’AAH-2.
 
@@ -4374,7 +4100,6 @@ Cette recommandation, formulée en ces termes et dans le contexte actuel de fonc
 Plutôt que d’imposer un entretien d’évaluation de l’employabilité préalablement à l’attribution de l’AAH-2, disposition qui jetterait la suspicion sur le demandeur, l’APAJH sollicite la généralisation du dispositif « Potentiel Emploi » expérimenté entre 2011 et 2016 avec succès, qui associe services publics de l’emploi et du handicap et prestataires extérieurs pour réaliser des bilans médico-psycho-socio-professionnels dans l’intérêt des personnes, pour accompagner leurs démarches d’insertion professionnelle sans préjudice pour leurs droits.
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 209
 
@@ -4394,7 +4119,6 @@ L’APAJH considère que la priorité serait davantage de garantir à toute pers
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### 9. Donner la majorité des voix à l’État, en tant que financeur, en CDAPH pour les décisions relatives à l'AAH.
 
@@ -4409,7 +4133,6 @@ Cette recommandation apparaît là encore principalement orientée vers l’imp�
 Néanmoins, l’harmonisation des pratiques des MDPH en matière de traitement des demandes, y compris de repérage des dossiers frauduleux peut constituer un progrès afin que les attributions d’AAH soient décidées à bon droit. Le renforcement des capacités des MDPH à recruter du personnel médical au sein des équipes pluridisciplinaires serait assurément plus profitable, sur le terrain, que la création d’une mission nationale de contrôle compétente sur le plan médical.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 211
 
@@ -4429,7 +4152,6 @@ L’APAJH milite depuis 1962 pour la pleine citoyenneté et l’accès aux droit
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### RÉPONSE DE LA PRÉSIDENTE DE LA FÉDÉRATION FRANÇAISE DES DYS
 
@@ -4464,7 +4186,6 @@ certaines formes de dysgraphies (trouble de l'écriture)
 Selon les sources internationales, 8 à 10 % des personnes seraient porteurs de troubles cognitifs spécifiques dont 1 % sont des formes sévères. Ces troubles peuvent être associés à des comorbidités qui sont fréquentes (plusieurs troubles).
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 213
 
@@ -4488,7 +4209,6 @@ Trop souvent méconnus, ces troubles et leurs conséquences sont mal évalués. 
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Les conséquences dans le domaine de l’accès à l’emploi, que ce soit dans le champ de l’emploi protégé (entreprise protégée ou ESAT) ou dans le milieu ordinaire sont complexes. Le manque d’information des managers rend difficile l’insertion professionnelle et surtout la pérennisation de l’emploi.
 
@@ -4519,7 +4239,6 @@ La FFDys partage la nécessité de rétablir la cohérence du guide-barème entr
 Conformément au rapport de la Cour des comptes, la FFDys souhaite rappeler les difficultés de reconnaissance par les MDPH des troubles « Dys ». Les MDPH utilisent actuellement plusieurs documents de
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 215
 
@@ -4541,7 +4260,6 @@ Cette nomenclature (de la Classification Internationale des Handicaps (CIH) - 19
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Elle pose de manière générale des problèmes de cohérence. Quelques exemples :
 
@@ -4590,7 +4308,6 @@ Abandonner cette nomenclature et en adopter une plus conforme à l’état des c
 Par ailleurs la nécessité de coder une unique déficience principale est problématique pour tous les troubles « dys » qui, par nature, impliquent la plupart du temps de multiples déficiences. Les codes « plurihandicap » et « Surhandicap » ne sont pas appropriés pour les personnes qui ont plusieurs troubles « dys » (comorbidités).
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 217
 
@@ -4636,7 +4353,6 @@ Une catégorie « origine neurodéveloppementale », bien que peu précise, sera
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### 2.1.2 instituer à minima une contre-visite médicale obligatoire avant toute première attribution de l’AAH
 
@@ -4657,7 +4373,6 @@ La FFDys demande que ce soit le besoin d’accompagnement médico-social de la p
 En fonction de la sévérité des troubles Dys, les personnes sortent du circuit scolaire sans diplôme et sans compétences. La politique d’incitation à l’activité professionnelle peut apparaître déconnectée de la réalité vécue par les personnes « dys » en situation de handicap.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 219
 
@@ -4675,7 +4390,6 @@ Il convient de rappeler qu’il faut distinguer le principe général du droit �
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Si l’on peut s’accorder sur le fait que l’AAH s’inscrive dans une logique de « réponse financière à une situation de handicap « au sens très général du terme (car l’impossibilité de subvenir aux besoins quotidiens est la conséquence directe du handicap) il ne faut pas pour autant confondre l’objectif de l’AAH avec celui de l’objet de la Prestation de Compensation du Handicap (PCH) destinée à couvrir les frais générés par le handicap.
 
@@ -4694,7 +4408,6 @@ Les compensations qui doivent leur être attribuées, ne leur sont pas toujours 
 Le guide-barème, le guide-guide d'évaluation des besoins de compensation des personnes handicapées (Geva), les nomenclatures des déficiences et le certificat médical doivent être revus pour qu’une meilleure connaissance des personnes « Dys » et de leurs besoins permettent de prendre en compte leur handicap, et ainsi leurs apporter les compensations nécessaires, dont l’AAH, qui prendront en compte la sévérité et la durabilité de leurs déficiences.
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 221
 
@@ -4720,7 +4433,6 @@ L’AAH, revenu minimum d’existence, a pour objectif de couvrir les dépenses 
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Le rapport souligne que la PCH est restée limitée dans son ampleur du fait que les dépenses pouvant être prises en charge par la PCH sont encadrées. Or, cette explication occulte le fait que les personnes handicapées du fait d’altérations des fonctions mentales, cognitives, psychiques, neuro-développementales sont dans leur immense majorité exclues du bénéfice de la PCH qui n’a pas été conçue pour elles en 2005.
 
@@ -4743,7 +4455,6 @@ Le rapport critique, à plusieurs reprises, l’évolution de la notion de handi
 [^144]: 144 CNSA, Repères statistiques 2018.
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 223
 
@@ -4765,7 +4476,6 @@ Sur la base de données plus que parcellaires, fournies par 4 départements (on 
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Tout aussi inquiétant, le chapitre du guide-barème relatif aux déficiences du psychisme de l'adulte est présenté en annexe du rapport pour illustrer « le flou des définitions et des critères, la difficulté à évaluer la situation en particulier ce qui établit spécifiquement le handicap et l'interprétation extensive qui peut en résulter ».
 
@@ -4784,7 +4494,6 @@ L’Unafam s’étonne que le rapport présente la mise en application des texte
 [^147]: 147 Ce guide de la CNSA publié en avril 2017 est écrit dans le respect de la réglementation actuelle et des données actualisées de la science.
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 225
 
@@ -4812,7 +4521,6 @@ L’Unafam constate également des disparités entre MDPH dans les procédures d
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Il est prioritaire de renforcer la formation des professionnels sur le guide-barème, la connaissance des handicaps, notamment ceux qualifiés « d'invisibles », d’améliorer le recueil d’informations nécessaires à l’application de ce guide-barème,
 
@@ -4831,7 +4539,6 @@ Pour l’Unafam, il est nécessaire d’améliorer l’évaluation grâce à des
 Il serait utile de former les médecins à la clinique du handicap, d’utiliser des outils facilitant le recueil des informations, de mettre en œuvre un volet spécifique aux altérations des fonctions mentales, cognitives et psychiques du certificat médical.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 227
 
@@ -4859,7 +4566,6 @@ Cela nous semble irréalisable compte-tenu du nombre de demandes d’AAH.
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Cependant, il est important qu’à chaque CDAPH soient présentés et discutés des dossiers de premières demandes d’AAH, avec proposition d’accord ou proposition de rejet, avec un taux de 80 %, entre 50 et 79 %, et moins de 50 %.
 
@@ -4878,7 +4584,6 @@ L’Unafam, comme d’autres associations, demande régulièrement des élément
 Cependant, nous nous interrogeons : la sanction financière est-elle le moyen le plus approprié pour y parvenir ? Cela ne risquerait-il pas de fragiliser les MDPH, dont les moyens sont déjà contraints ?
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 229
 
@@ -4904,7 +4609,6 @@ Il n'est pas question de nier les liens et basculements possibles entre ces deux
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 La spécificité du régime de l’AAH est directement corrélée à la situation de handicap de ses bénéficiaires, qui, pour beaucoup, sera pérenne et irréversible.
 
@@ -4929,7 +4633,6 @@ La nature et le rôle des deux prestations sont bien définis et distincts depui
 Les associations déplorent que des personnes allocataires de l'AAH soient parfois tenues de faire face à des frais qui devraient relever de la PCH (pour des personnes non éligibles à la PCH ou pour lesquelles la prise en charge par la prestation est insuffisante) avec les faibles ressources disponibles dont elles disposent qui proviennent de l'AAH. Pour autant, il ne peut être déduit de cette situation qu'une partie du montant de
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 231
 
@@ -4957,7 +4660,6 @@ La loi du 11 février 2005 reconnaît dès son article I le rôle des associatio
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Interlocutrices des pouvoirs publics, les associations ont un rôle de représentation reconnu par l'État et siègent dans les instances territoriales et nationales.
 
@@ -4980,7 +4682,6 @@ Pour y remédier, il est en premier lieu indispensable d'envisager un renforceme
 L'Unapei est défavorable à l'évolution du guide-barème telle que proposée par le rapport dans la mesure où elle n'a pour objectif que de réduire la dépense liée à l’AAH sans se préoccuper de la pertinence de la modification quant au respect des droits des personnes handicapées et de l’objectif de l'AAH.
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 233
 
@@ -5010,7 +4711,6 @@ L'Unapei considère que conditionner l'attribution de l'AAH-2 à une prise en ch
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Nous rejoignons les propos de la CNSA sur :
 
@@ -5039,7 +4739,6 @@ Notre Union est favorable à un travail de fond sur l’accompagnement vers l’
 Cet objectif nous apparaît aujourd’hui difficilement réalisable compte tenu du nombre de premières demandes d'AAH et des moyens alloués aux MDPH.
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 235
 
@@ -5063,7 +4762,6 @@ APF France handicap rappelle que le champ de l’AAH s’inscrit dans le cadre d
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 « vie adéquat »149. L’AAH est construite également autour de la notion de « dette sacrée » de la société vis-à-vis des personnes en situation de handicap telle qu’énoncée à l’alinéa 11 du préambule de la Constitution de 1946150. Par conséquent, la solidarité nationale doit garantir un revenu d’existence décent et individuel, notamment, pour toutes les personnes en situation de handicap et/ou de maladie et ce, quel que soit leur âge.
 
@@ -5074,7 +4772,6 @@ Comparée aux autres minima sociaux, l’AAH a une vocation spécifique : c’es
 [^149]: 149 Les États Parties reconnaissent le droit des personnes handicapées à un niveau de vie adéquat pour elles-mêmes et pour leur famille, notamment une alimentation, un habillement et un logement adéquats, et à une amélioration constante de leurs conditions de vie et prennent des mesures appropriées pour protéger et promouvoir l’exercice de ce droit sans discrimination fondée sur le handicap. 150 Tout être humain qui, en raison de son âge, de son état physique ou mental, de la situation économique, se trouve dans l'incapacité de travailler a le droit d'obtenir de la collectivité des moyens convenables d'existence. 151 Sur les 1,1 million de bénéficiaires de l’AAH, 926 809 sont sans activité, 109 000 sont en ESAT et 100 000 en activité professionnelle en milieu ordinaire (source CNAF -DSER, juin 2018).
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 237
 
@@ -5094,7 +4791,6 @@ Le rapport questionne à plusieurs reprises le rôle joué par les associations 
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 APF France handicap tient à rappeler l’un des fondements de l’action associative qui consiste à organiser une représentation collective des personnes et à œuvrer pour l’effectivité de leurs droits, dans une perspective d’intérêt général. Ce rôle est d’ailleurs largement reconnu par la puissance publique et il s’organise dans le cadre d’instances de concertation au sein desquelles les associations n’ont qu’un rôle consultatif et sont amenées à émettre des avis qui ne lient pas la puissance publique. Il ne s’agit nullement d’une logique de cogestion de l’AAH, comme le suggère le rapport, mais d’une logique de participation qui s’inscrit pleinement dans une perspective démocratique permettant aux acteurs associatifs représentant les personnes en situation de handicap de jouer leur rôle citoyen.
 
@@ -5107,7 +4803,6 @@ Le rapport constate qu’environ 30 % des nouveaux entrants dans l’AAH provien
 [^153]: 153 Projet de loi pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées - Sénat 28 janvier 2004 « Les principes de la réforme : (…) placer la personne handicapée au centre des dispositifs qui la concernent en substituant une logique de service à une logique administrative ».
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 239
 
@@ -5123,7 +4818,6 @@ Cette présomption d’une fraude potentielle à l’AAH s’inscrit dans une re
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Le rapport s’appuie ainsi sur des constats aléatoires et inexacts (délivrance de certificats médicaux de complaisance, équipes sous dotées en médecins qui rendraient les équipes pluri disciplinaires inefficaces, MDPH débordées par le nombre de demandes et qui accorderaient des droits sans fondement ...). Les témoignages de personnes en situation de handicap illustrent plutôt des situations où certaines personnes renoncent à leurs droits face à la complexité des démarches administratives à accomplir qui peuvent se solder par un échec (ex : difficulté à faire remplir le formulaire MDPH …).
 
@@ -5140,7 +4834,6 @@ APF France handicap réaffirme que l’allocation aux adultes handicapés ne doi
 Une fusion de l’AAH avec d’autres allocations serait de nature à fragiliser les droits des personnes en situation de handicap et à remettre en cause les acquis fondamentaux issus de la loi de 1975 qui a créé l’AAH. Par ailleurs, APF France handicap s’inscrit en faux avec l’affirmation selon laquelle l’AAH pourrait jouer un rôle de compensation du handicap : l’AAH ne saurait être confondue avec la prestation de compensation du
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 241
 
@@ -5164,7 +4857,6 @@ Enfin, même si cela ne figure pas dans le périmètre direct du rapport, APF Fr
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 Observations d’APF France handicap portant sur les recommandations énoncées dans le rapport Sur les conditions d’attribution de l’AAH :
 
@@ -5183,7 +4875,6 @@ La proposition d’instituer une visite médicale obligatoire avec un médecin a
 APF France handicap s’oppose fermement à cette recommandation. En premier lieu, elle constitue une atteinte au principe de consentement de la personne aux soins posé par le code de la santé publique. En outre, elle
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 243
 
@@ -5207,7 +4898,6 @@ Le rapport interroge la gouvernance actuelle de l’AAH et la place de l’État
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### 3. Sanctionner financièrement l’absence de mise en œuvre par les MDPH de leurs obligations en matière de suivi statistique
 
@@ -5230,7 +4920,6 @@ L’AAH n'est donc pas une prestation de compensation du handicap ; elle ne comp
 Le rapport, par ailleurs, occulte le fait que les efforts de certaines personnes handicapées avec des troubles du spectre de l’autisme se retournent contre elles. Sauf exception, un adulte autiste ne peut guère travailler qu’à mi-temps. Beaucoup de nos adhérents nous font remarquer que dès lors que ces personnes travaillent à mi-temps, en général au SMIC, elles perdent le taux d’incapacité à 80 % et l’AAH : elles se retrouvent ainsi condamnées à vivre avec 560 euros par mois. Est-ce cela la justice ?
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 245
 
@@ -5254,16 +4943,13 @@ L'attribution de l'AAH est aujourd'hui déconnectée de l'évaluation de capacit
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 attribuée lorsque l'on a un taux d'incapacité inférieur à 80 %, à la condition de s'être vu reconnaître une RSDAE.
 
 ###### Chiffres CNAF
 
-###### Nombre d'allocataires de l'AAH selon l'activité professionnelle et le taux d'incapacité en juin 2018
-
 <!-- tableau id=p246-t254 pages=246 -->
-Nombre d'allocataires de l'AAH selon l'activité professionnelle et le taux d'incapacité en juin 2018
+- **Titre** : Nombre d'allocataires de l'AAH selon l'activité professionnelle et le taux d'incapacité en juin 2018
 
 |  | Incapacité >= 80% | Incapacité >= 50 % et < 80 % | Incapacité non connue ou < 50 % | Total |
 | --- | --- | --- | --- | --- |
@@ -5271,9 +4957,9 @@ Nombre d'allocataires de l'AAH selon l'activité professionnelle et le taux d'in
 | Activité Professionnelle en milieu ordinaire | 46 856 | 62 158 | 27 | 109 041 |
 | Pas d'activité professionnelle | 516 060 | 410 406 | 343 | 926 809 |
 | Total | 616 481 | 519 983 | 382 | 1 136 846 |
-<!-- /tableau -->
 
-Source : CNAF - DSER, fichiers définitifs  ALLSTAT FR6 de juin 2018.
+- **Source** : CNAF - DSER, fichiers définitifs ALLSTAT FR6 de juin 2018.
+<!-- /tableau -->
 
 - La très grande majorité des allocataires de l'AAH n'a pas d'activité professionnelle.
 
@@ -5286,7 +4972,6 @@ Le rapport conteste à plusieurs reprises une conception trop extensive de la no
 Le présent guide-barème a pour objet de permettre la détermination d'un taux d'incapacité, pour l'application de la législation applicable en matière d'avantages sociaux aux personnes atteintes d'un handicap (1) tel que défini à l'article L. 114-1 du code de l'action sociale et des familles
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 247
 
@@ -5306,7 +4991,6 @@ Les associations n'ont qu’un rôle consultatif, et leur mission est de défend
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 ###### 4. Rapport entre AAH et RSA
 
@@ -5327,7 +5011,6 @@ Nous tenons à rappeler que l’AAH, en particulier l’AAH-2, n’est pas pére
 Nous tenons à rappeler que les associations ne sont pas responsables de ces outils, certes imparfaits : nous demandons pour notre part depuis 10 ans, la refonte du guide-barème, qui n'a aucun critère pour prendre en charge les troubles du spectre de l'autisme, puisque n'existent que deux entrées possibles pour eux : déficiences cognitives et intellectuelles et déficiences du psychisme, ce qui n'a strictement aucun sens, au regard des classifications internationales, que bien sûr la France refuse massivement de respecter.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 249
 
@@ -5341,7 +5024,6 @@ Quand il s'agit d'autisme, quelques MDPH un peu plus pragmatiques et soucieuses 
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 \4. Conditionner l'attribution de l'AAH-2 à une prise en charge médico-sociale adaptée, quand celle-ci est possible.
 
@@ -5370,7 +5052,6 @@ Ce serait scandaleux : la réponse aux droits des personnes n'a pas à se faire 
 S'agissant de la gouvernance actuelle, la proposition que l’État dispose d'une voix prépondérante en CDAPH pour la décision d'attribution de l'AAH est très critiquable car elle induit un principe de payeur / décideur et pourrait avoir pour effet de faire prévaloir de manière prépondérante la logique budgétaire et financière au détriment de celle visant à garantir l'effectivité des droits des personnes. Les modifications des règles de vote et l'application de « qui paie décide »
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’allocation aux adultes handicapés -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 251
 

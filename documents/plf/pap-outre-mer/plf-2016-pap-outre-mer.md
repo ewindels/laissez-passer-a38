@@ -131,7 +131,7 @@ Par ailleurs, en matière d’amélioration des conditions de vie des habitants 
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p008-t642 pages=8 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2015 au format du PLF 2016 | LPFP 2016 au format du PLF 2016 | PLF 2016 | LPFP 2017 au format du PLF 2016 |
 | --- | --- | --- | --- | --- |
@@ -194,7 +194,7 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 ### Indicateur P138.1.1 : Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p010-t448 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -209,7 +209,7 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 ### Indicateur P138.2.1 : Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p010-t688 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -227,7 +227,7 @@ Parmi les indicateurs couvrant les programmes de la mission « Outre-mer », tro
 ### Indicateur P123.1.1 : Fluidité du parc de logements sociaux
 
 <!-- tableau id=p011-t178 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -329,7 +329,9 @@ Les crédits indirects versés par les programmes 216 et 309 au profit de la mis
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p016-t544 pages=16 unite="(en milliers d’euros)" -->
+<!-- tableau id=p016-t544 pages=16 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P138 – Emploi outre-mer | 1 375 355 | 0 | \+5 988 | 1 381 343 | \+0,4 % |
@@ -351,7 +353,9 @@ Les crédits indirects versés par les programmes 216 et 309 au profit de la mis
 <!-- p. 17 -->
 <!-- entete-page: PLF 2016 ANALYSE DES COÛTS Outre-mer Mission 17 -->
 
-<!-- tableau id=p017-t123 pages=17 unite="(en milliers d’euros)" -->
+<!-- tableau id=p017-t123 pages=17 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -15 369 |
@@ -436,7 +440,7 @@ L’indicateur retenu permet de mesurer l’effet des exonérations de cotisatio
 ### INDICATEUR 1.1 Impact des exonérations de cotisations patronales de sécurité sociale sur l'évolution des effectifs salariés dans les DOM
 
 <!-- tableau id=p022-t429 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,7 +494,7 @@ L’indicateur 2.2 mesure le caractère durable de l’insertion professionnelle
 ### INDICATEUR 2.1 Taux d'insertion des volontaires du SMA en fin de contrat
 
 <!-- tableau id=p023-t691 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -518,7 +522,7 @@ En 2017, alors que le SMA atteindra son objectif de 6 000 bénéficiaires, l'eff
 ### INDICATEUR 2.2 Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- tableau id=p024-t667 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,10 +559,8 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t255 pages=26 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -568,10 +570,8 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 | Total | 144 468 089 | 43 646 206 | 18 000 000 | 1 154 948 382 | 1 361 062 677 | 14 000 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t408 pages=26 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -586,10 +586,8 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p027-t255 pages=27 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -599,10 +597,8 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 | Total | 141 836 941 | 43 383 377 | 27 000 000 | 1 179 639 207 | 1 391 859 525 | 15 000 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t408 pages=27 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -615,10 +611,8 @@ Pour parvenir à ce résultat, LADOM devra poursuivre, amplifier et améliorer l
 <!-- p. 28 -->
 <!-- entete-page: 28 Emploi outre-mer Programme n° 138 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p028-t237 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -649,10 +643,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p029-t352 pages=29-30 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p029-t352 pages=29-30 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -683,10 +676,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p031-t224 pages=31 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -696,10 +687,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 | Total | 144 468 089 | 1 216 594 588 | 1 361 062 677 | 144 468 089 | 1 216 886 695 | 1 361 354 784 |
 <!-- /tableau -->
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p031-t400 pages=31 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2015 | Emplois (ETPT) › Effet des mesures de périmètre pour 2016 | Emplois (ETPT) › Effet des mesures de transfert pour 2016 | Emplois (ETPT) › Effet des corrections techniques pour 2016 | Emplois (ETPT) › Impact des schémas d’emplois pour 2016 | Emplois (ETPT) › dont extension en année pleine des schémas d'emplois 2015 sur 2016 | Emplois (ETPT) › dont impact des schémas d'emplois 2016 sur 2016 | Emplois (ETPT) › Plafond demandé pour 2016 | Crédits › Demandés pour 2016 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,10 +707,9 @@ La montée en puissance du Service militaire adapté dans le cadre du plan dit �
 
 Le plafond d’emplois du SMA reste ainsi fixé à 5 309 ETPT en 2016.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p031-t677 pages=31 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p031-t677 pages=31 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -756,10 +744,8 @@ Volontaires : Les flux d’entrées-sorties des volontaires du SMA ne génèrent
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p032-t582 pages=32 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2015 ETPT | PLF 2016 ETPT |
 | --- | --- | --- |
@@ -779,10 +765,8 @@ Les emplois classés dans la catégorie « Autres » correspondent aux volontair
 <!-- p. 33 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 33 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p033-t136 pages=33 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -792,10 +776,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le plafond d’emplois indiqué pour le programme 138 correspond à celui du SMA, soit 5 309 ETPT pour 2016. Les dépenses de personnel civil et militaire de ce programme sont intégralement imputées sur l’action 02 « Aide à l’insertion et à la qualification professionnelle ».
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p033-t306 pages=33 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -820,10 +802,8 @@ Cet indicateur permet de singulariser la gestion et l’administration RH direct
 <!-- p. 34 -->
 <!-- entete-page: 34 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p034-t138 pages=34 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -835,10 +815,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Total Titre 2 (hors CAS pensions) | 99 133 950 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p034-t288 pages=34 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |
 | --- | --- |
@@ -889,10 +867,8 @@ La masse salariale hors CAS Pensions progresse ainsi de 2,2 % entre 2015 et 2016
 <!-- p. 35 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Emploi outre-mer Programme n° 138 35 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p035-t136 pages=35 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -913,10 +889,8 @@ Pour des raisons d’emplois fonctionnels, le personnel qui entre et sort des or
 
 Les mesures générales portent essentiellement sur les mesures dites « bas salaires » et concernent principalement les volontaires du SMA. Il est à noter que la rémunération des volontaires n’est pas « indicée » ; son évolution ne dépend pas de la progression du point d’indice de la fonction publique mais d’arrêtés spécifiques du ministère de la Défense. Néanmoins les volontaires bénéficient des mesures dites « bas salaires » qui sont évaluées à 0,7 M€ en 2016.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p035-t478 pages=35 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2016 | Coût 2016 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -946,10 +920,8 @@ Le GVT solde est donc estimé à 0,4 M€.
 <!-- p. 36 -->
 <!-- entete-page: 36 Emploi outre-mer Programme n° 138 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p036-t150 pages=36 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2015 | PLF 2016 |
 | --- | --- | --- |
@@ -969,10 +941,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale (CAS
 
 Le montant des cotisations sociales hors CAS Pensions est stable par rapport à 2015 et est évalué à 6,1 M€. Notamment, le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) est estimé à 95 000€ et le montant de la cotisation employeur au Fonds national d’aide au logement (FNAL) est estimé à 135 000€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p036-t499 pages=36 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2016 |
 | --- | --- | --- |
@@ -996,10 +966,8 @@ Aucun crédit destiné à l’action sociale n’est prévu sur ce programme. L�
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p037-t182 pages=37 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unités | Administration centrale | Administration centrale | Services déconcentrés | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1014,17 +982,16 @@ INDICATEURS IMMOBILIERS
 | + | 8 | Ratio entretien lourd*/SUB (parc domanial et quasi-propriété) | €/m² | AE | 0 | AE | 20,92 | AE | 20,92 |
 | + |  |  |  | CP | 0 | CP | 16,22 | CP | 16,22 |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État » et ceux financés sur le programme 309 « Entretien des bâtiments de l’État ».
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS « Gestion du patrimoine immobilier de l’État » et ceux financés sur le programme 309 « Entretien des bâtiments de l’État ».
 <!-- /tableau -->
 
 Le commandement du SMA en administration centrale, intégré au sein des locaux de la DGOM, est entièrement soutenu par le ministère des Outre-mer. Les items inscrits dans la colonne « services déconcentrés » correspondent aux dépenses effectués au profit des régiments du SMA.
 
 L’augmentation constatée par rapport à 2015 au niveau de la surface utile brute (SUB) et nette (SUN) du parc est le résultat d’un travail de mise à jour des données dans Chorus concernant le parc immobilier du SMA. Il en est de même pour la diminution constatée au niveau de la SUB du parc domanial.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p037-t503 pages=37 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p037-t503 pages=37 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -1042,20 +1009,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p038-t191 pages=38 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 63 234 636 |  | 1 273 557 658 | 1 261 512 459 | 70 710 522 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p038-t345 pages=38 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -1067,10 +1030,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 1 230 886 695 | 49 586 741 | 16 661 675 | 4 169 999 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p038-t564 pages=38 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -1096,10 +1057,8 @@ Les restes à payer portent pour l’essentiel sur :
 
 ACTION N° 01 81,6 %
 
-### Soutien aux entreprises
-
 <!-- tableau id=p039-t222 pages=39 -->
-Soutien aux entreprises
+- **Titre** : Soutien aux entreprises
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1109,10 +1068,8 @@ Soutien aux entreprises
 
 L’action n°01 finance les politiques publiques destinées à pallier les conséquences des spécificités structurelles des territoires ultramarins sur leur développement et vise à améliorer la compétitivité de leurs entreprises tout en encourageant la création d’emplois pérennes. Le dispositif d’allègement et d’exonération de cotisations patronales de sécurité sociale dont bénéficient les entreprises ultramarines constitue le principal axe financier d’intervention en matière de soutien à l’emploi. Il concourt pleinement à la lutte contre le chômage et à la compétitivité des entreprises ultra-marines grâce à la réduction du coût du travail. Dans le cadre de la réforme prévue en 2016, les exonérations de charges sociales patronales seront prioritairement ciblées sur les bas salaires, les très petites entreprises (TPE) et les entreprises des secteurs renforcés. Par ailleurs, une aide au fret spécifique aux entreprises situées dans les DOM, à Saint-Pierre-et-Miquelon, Saint-Martin, Saint-Barthélemy et Wallis-et-Futuna permet de favoriser le développement économique ultramarin, d’améliorer la compétitivité dans les DOM et de faire baisser in fine les prix à la consommation. Enfin, depuis 2014, sont mises en œuvre des mesures relatives au développement de l’économie sociale et solidaire et à la création d’emplois dans les TPE. En 2016, ces actions seront poursuivies et se porteront notamment sur le soutien au premier emploi.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t588 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1149,10 +1106,8 @@ La dotation totale allouée à l’ensemble de ces mesures d’aides est de 9 67
 
 ACTION N° 02 18,2 %
 
-### Aide à l'insertion et à la qualification professionnelle
-
 <!-- tableau id=p041-t297 pages=41 -->
-Aide à l'insertion et à la qualification professionnelle
+- **Titre** : Aide à l'insertion et à la qualification professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1172,10 +1127,8 @@ Par ailleurs, afin de maintenir au plus haut le taux d’insertion dans le cadre
 
 - les organismes de formation professionnelle pour adultes. Le ministère des outre-mer pilote également une politique publique en faveur de l’inclusion dans l’emploi des jeunes ultramarins. Cette dernière se matérialise par des actions aussi diverses que les dispositifs de formation professionnelle en mobilité destinés majoritairement aux jeunes des DOM et des mesures plus ciblées en faveur de l’emploi et de l’insertion professionnelle dans les collectivités du Pacifique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t643 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1350,10 +1303,8 @@ Le ministère des outre-mer participe financièrement au développement de la fo
 
 ACTION N° 03 0,2 %
 
-### Pilotage des politiques des outre-mer
-
 <!-- tableau id=p047-t164 pages=47 -->
-Pilotage des politiques des outre-mer
+- **Titre** : Pilotage des politiques des outre-mer
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1365,10 +1316,8 @@ Depuis 2013, le ministère de l’Intérieur a transféré au ministère des out
 
 Ces crédits de fonctionnement et d’intervention concernent les services du cabinet de la ministre, ceux de la direction générale des outre-mer (DGOM) et ceux de la délégation interministérielle à l’égalité des chances des Français d’outre-mer (DIECFOM).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t466 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1386,10 +1335,9 @@ Le ministère des outre-mer contribue à l’effort de productivité demandé à
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p048-t210 pages=48 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p048-t210 pages=48 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1405,10 +1353,8 @@ Les crédits de transferts (T6) sont uniquement destinés à l’Agence de l’o
 
 ### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF
 
-### DE FILE
-
 <!-- tableau id=p048-t489 pages=48 lignes=ETP|ETPT -->
-DE FILE
+- **Titre** : DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2015 › ETPT rémunérés par ce programme (2) | LFI 2015 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2015 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2015 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2016 › ETPT rémunérés par ce programme (2) | PLF 2016 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2016 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2016 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1427,10 +1373,8 @@ En PLF 2016, conformément à l’objectif de redressement des comptes publics, 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2016 OPÉRATEURS Emploi outre-mer Programme n° 138 49 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p049-t150 pages=49 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1559,10 +1503,9 @@ Ces différentes orientations s’inscrivent dans la stratégie de performance d
 
 Pour le programme 138, LADOM contribue, depuis 2010, à la réalisation de l’objectif stratégique « Lutter contre l’exclusion du marché du travail des publics les plus éloignés de l’emploi par des actions de formation professionnelle adaptées », associé à l’indicateur relatif au « taux d’insertion professionnelle des jeunes ayant bénéficié d’une mesure de formation professionnelle en mobilité, six mois après la sortie de la mesure ». Cet indicateur de performance est par ailleurs complété par des indicateurs d’activités précis.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p053-t498 pages=53 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p053-t498 pages=53 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | PLF 2016 › Autorisations d’engagement | PLF 2016 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,10 +1526,8 @@ En 2016, le montant des crédits versés par l’État s’élèvera à 72 028 7
 <!-- p. 54 -->
 <!-- entete-page: 54 Emploi outre-mer Programme n° 138 OPÉRATEURS PLF 2016 -->
 
-### BUDGET INITIAL 2015 DE L’OPÉRATEUR
-
 <!-- tableau id=p054-t159 pages=54 -->
-BUDGET INITIAL 2015 DE L’OPÉRATEUR
+- **Titre** : BUDGET INITIAL 2015 DE L’OPÉRATEUR
 
 | Compte de résultat › Charges | Compte financier 2014 (1) | Budget initial 2015 | Produits | Compte financier 2014 (1) | (en milliers d’euros) › Budget initial 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1620,8 +1561,9 @@ La répartition des dépenses de LADOM par mission dont elle a la charge est pr�
 
 Avertissement : les dépenses 2015 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les
 
-<!-- tableau id=p054-t694 pages=54 unite="(En milliers d’euros)" -->
-dépréciations d’actifs.
+<!-- tableau id=p054-t694 pages=54 -->
+- **Titre** : dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1633,10 +1575,8 @@ dépréciations d’actifs.
 <!-- p. 55 -->
 <!-- entete-page: PLF 2016 OPÉRATEURS Emploi outre-mer Programme n° 138 55 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p055-t138 pages=55 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | LFI 2015 (2) › ETPT | PLF 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -1728,7 +1668,7 @@ L’indicateur relatif à la « fluidité du parc de logement sociaux », mesure
 ### INDICATEUR 1.1 Fluidité du parc de logements sociaux
 
 <!-- tableau id=p060-t529 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1793,7 +1733,7 @@ Le ministère des outre-mer participe au financement de plusieurs dispositifs et
 ### INDICATEUR 2.1 Montant de l'investissement généré par un euro de subvention du programme 123
 
 <!-- tableau id=p062-t274 pages=62 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1825,10 +1765,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1843,10 +1781,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 | Total | 1 517 646 | 717 046 904 | 718 564 550 | 150 000 |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t487 pages=63 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2016 | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -1866,10 +1802,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -1884,10 +1818,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 | Total | 1 602 190 | 699 353 541 | 700 955 731 | 150 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t487 pages=64 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | Prévisions FDC et ADP 2015 |
 | --- | --- | --- | --- | --- |
@@ -1905,10 +1837,8 @@ Le ministère des outre-mer souhaite poursuivre sa démarche d’optimisation de
 <!-- p. 65 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conditions de vie outre-mer Programme n° 123 65 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t237 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1933,10 +1863,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2016 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2016. L'impact des dispositions fiscales de ce dernier sur les recettes 2016 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
-
-<!-- tableau id=p066-t352 pages=66-68 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
+<!-- tableau id=p066-t352 pages=66-68 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1969,10 +1898,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (15)
 <!-- p. 68 -->
 <!-- entete-page: 68 Conditions de vie outre-mer Programme n° 123 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
-
-<!-- tableau id=p068-t448 pages=68-69 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
+<!-- tableau id=p068-t448 pages=68-69 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage pour 2014 | Chiffrage pour 2015 | Chiffrage pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -1997,10 +1925,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p070-t224 pages=70 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2018,7 +1944,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p070-t511 pages=70 -->
-Génération CPER 2007-2014
+- **Titre** : Génération CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2027,7 +1953,7 @@ Génération CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p070-t605 pages=70 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant initial) | AE engagées au 31/12/2015 | CP réalisés au 31/12/2015 | AE demandées pour 2016 | CP demandés pour 2016 | CP sur engage-ments à couvrir après 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2036,7 +1962,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p070-t697 pages=70 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2016 | CP sur engagements à couvrir après 2016 |
 | --- | --- |
@@ -2046,10 +1972,9 @@ Total des crédits de paiement pour ce programme
 <!-- p. 71 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 71 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p071-t168 pages=71 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p071-t168 pages=71 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2016 | CP PLF 2016 |
 | --- | --- | --- |
@@ -2066,20 +1991,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p072-t191 pages=72 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 (RAP 2014) | Engagements sur années antérieures non couverts par des paiements au 31/12/2014 y.c. travaux de fin de gestion postérieurs au RAP 2014 | AE LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | CP LFI 2015 + reports 2014 vers 2015 + prévision de FDC et ADP + décret n°2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance + décret n°2015-639 du 9 juin 2015 portant annulation de crédits | Évaluation des engagements non couverts par des paiements au 31/12/2015 |
 | --- | --- | --- | --- | --- |
 | 1 579 274 729 |  | 691 179 445 | 688 832 167 | 1 561 622 007 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p072-t345 pages=72 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
@@ -2091,10 +2012,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 | Totaux | 702 142 709 | 448 244 516 | 401 706 647 | 728 242 685 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p072-t564 pages=72 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -2112,10 +2031,8 @@ Les travaux d’apurement des autorisations d’engagement menées annuellement 
 
 ACTION N° 01 34,5 %
 
-### Logement
-
 <!-- tableau id=p073-t222 pages=73 -->
-Logement
+- **Titre** : Logement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2154,10 +2071,8 @@ Les départements d’outre-mer se caractérisent par la persistance d’un habi
 
 La Guadeloupe et la Martinique sont fortement exposées au risque sismique. C’est pourquoi l’État incite les bailleurs sociaux à évaluer la résistance aux séismes de leur parc, puis à procéder, au vu de ce diagnostic, au confortement ou à la reconstruction des logements inadaptés. Il participe, sous forme de subventions, à la mise à niveau de ce parc.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t366 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2278,10 +2193,8 @@ Ces textes donnent aussi davantage de souplesse à l’action publique dans des 
 
 ACTION N° 02 20,1 %
 
-### Aménagement du territoire
-
 <!-- tableau id=p078-t164 pages=78 -->
-Aménagement du territoire
+- **Titre** : Aménagement du territoire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2299,10 +2212,8 @@ Cette action vise à contribuer au développement économique et social des terr
 
 À cette action sont également rattachés les crédits relatifs aux travaux d’études et d’évaluation des politiques publiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p078-t510 pages=78 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2484,10 +2395,8 @@ En 2016, 500 000 € en AE et CP seront alloués au fonctionnement de l'ensemble
 
 ACTION N° 03 5,9 %
 
-### Continuité territoriale
-
 <!-- tableau id=p083-t164 pages=83 -->
-Continuité territoriale
+- **Titre** : Continuité territoriale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2501,10 +2410,8 @@ Ces caractéristiques rendent nécessaire la mise en œuvre d’une politique de
 
 Il s’agit ainsi de favoriser le désenclavement et de faciliter les déplacements entre l’hexagone et les territoires ultramarins par des aides au transport sous conditions de ressources, mais également d’aider les collectivités fortement soumises aux contraintes géographiques d’éloignement, comme pour Saint-Pierre-et-Miquelon et Wallis-et-Futuna, à financer leur desserte maritime ou aérienne.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p083-t426 pages=83 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2546,7 +2453,7 @@ Seule la prise en charge du transport est financée sur le programme 123, les au
 L’aide à la continuité territoriale, qui est octroyée sans motif de déplacement particulier, a été réformée en 2015 (arrêté et décret du 13 février 2015) afin d’assurer sa soutenabilité budgétaire tout en préservant à l’identique les aides pour les étudiants et les stagiaires en formation professionnelle. Cette réforme de l’ACT s’est traduite par l’instauration d’un droit quadriennal, d’une diminution de 50 % des montants de l’aide à taux simple et du maintien des montants de l’aide majorée. Cependant, les plafonds de ressources rendant éligible à l’aide n’ont pas été modifiés.
 
 <!-- tableau id=p084-t480 pages=84 -->
-Le tableau ci-dessous recense les différents critères d’éligibilité du fonds de continuité territoriale.
+- **Titre** : Le tableau ci-dessous recense les différents critères d’éligibilité du fonds de continuité territoriale.
 
 |  | Aide à la continuité territoriale | Passeport pour la mobilité des études | Passeport pour la mobilité de la formation professionnelle |
 | --- | --- | --- | --- |
@@ -2615,10 +2522,8 @@ Depuis une décision de 2013, (l’exercice 2014 a porté les transferts des ann
 
 ACTION N° 04 2,5 %
 
-### Sanitaire, social, culture, jeunesse et sports
-
 <!-- tableau id=p086-t658 pages=86 -->
-Sanitaire, social, culture, jeunesse et sports
+- **Titre** : Sanitaire, social, culture, jeunesse et sports
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2653,10 +2558,8 @@ Dans le domaine de la culture, de la jeunesse et du sport, cette action recouvre
 
 - l'organisation de manifestations nationales, locales ou la participation à des événements internationaux.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p087-t570 pages=87 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2723,10 +2626,8 @@ Le ministère des outre-mer accorde des subventions à certaines associations su
 
 ACTION N° 06 27,7 %
 
-### Collectivités territoriales
-
 <!-- tableau id=p089-t450 pages=89 -->
-Collectivités territoriales
+- **Titre** : Collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2753,10 +2654,8 @@ L’action recouvre donc trois types de crédits concernant :
 <!-- p. 90 -->
 <!-- entete-page: 90 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p090-t151 pages=90 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2885,10 +2784,8 @@ L’ADECAL est une association créée le 20 janvier 1995 dont les membres de dr
 
 ACTION N° 07 0,1 %
 
-### Insertion économique et coopération régionales
-
 <!-- tableau id=p093-t367 pages=93 -->
-Insertion économique et coopération régionales
+- **Titre** : Insertion économique et coopération régionales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2898,10 +2795,8 @@ Insertion économique et coopération régionales
 
 Cette action vise à favoriser l’intégration et l’insertion économique des départements et collectivités d’outre-mer dans leur environnement régional tout en affirmant la présence française dans ces zones. Il s’agit notamment d’inciter les collectivités à réduire leur isolement et à développer les échanges avec leurs voisins.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p093-t520 pages=93 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2945,10 +2840,8 @@ Comme chaque année, la répartition de ces crédits fera l’objet d’une conc
 
 ACTION N° 08 5,6 %
 
-### Fonds exceptionnel d'investissement
-
 <!-- tableau id=p094-t557 pages=94 -->
-Fonds exceptionnel d'investissement
+- **Titre** : Fonds exceptionnel d'investissement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -2963,10 +2856,8 @@ Le programme de rattrapage en matière d’équipements structurants dans les ou
 <!-- p. 95 -->
 <!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Conditions de vie outre-mer Programme n° 123 95 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t151 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3016,10 +2907,8 @@ Les crédits inscrits sur le FEI s’élèvent pour 2015 à 40 000 000 M€ en A
 
 ACTION N° 09 3,7 %
 
-### Appui à l'accès aux financements bancaires
-
 <!-- tableau id=p096-t164 pages=96 -->
-Appui à l'accès aux financements bancaires
+- **Titre** : Appui à l'accès aux financements bancaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -3029,10 +2918,8 @@ Appui à l'accès aux financements bancaires
 
 L’objet du dispositif porté par cette action est de favoriser les investissements des acteurs publics en réduisant les coûts des ressources empruntées, et d’assurer une meilleure couverture des risques. Cette action est mise en œuvre par l’intermédiaire de l’agence française pour le développement (AFD), et de son intervention financière et technique d’accompagnement des collectivités ultramarines. Son appui se traduit par une bonification d’intérêt aux prêts accordés aux collectivités territoriales et aux personnes publiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p096-t341 pages=96 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

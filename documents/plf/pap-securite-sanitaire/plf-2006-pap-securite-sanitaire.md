@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -102,18 +101,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Sécurité sanitaire -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Sécurité sanitaire -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -124,12 +119,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Sécurité sanitaire -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,12 +142,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Sécurité sanitaire -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -179,7 +168,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 9 -->
 
 # Programme 228 :
 
@@ -187,16 +175,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -207,10 +192,8 @@ Autorisations d’engagement
 | Totaux |  | 86.406.094 | 17.656.498 | 104.062.592 | 183.161.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t416 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -223,14 +206,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -241,10 +221,8 @@ Autorisations d’engagement
 | Totaux | 91.301.071 | 24.817.793 | 116.118.864 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t346 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -257,12 +235,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -279,14 +254,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -309,7 +281,6 @@ Action n°04 (11,71%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -369,7 +340,6 @@ Il en va de même des conclusions qui seront tirées de la mission d’évaluati
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 15 -->
 
 ###### Structuration en actions :
 
@@ -431,7 +401,6 @@ Par exemple, 65 alertes ont été notifiées au bulletin quotidien des alertes d
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 16 -->
 
 - L’expertise, l’évaluation et la recherche.
 
@@ -483,7 +452,6 @@ Plus de 350 millions d’euros ont été consacrés à  la constitution de stock
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 17 -->
 
 ##### Action n° 03 : Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs
 
@@ -541,7 +509,6 @@ rechercher et de contacter individuellement des personnes en plus ou moins grand
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 18 -->
 
 \1. Présentation des partenaires.
 
@@ -577,12 +544,9 @@ La mesure de la pertinence et de l’efficacité des alertes (délai de réactio
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 19 -->
-
-###### Indicateur n° 1 : Impact des retours d’expérience sur les procédures
 
 <!-- tableau id=p019-t097 pages=19 -->
-Indicateur n° 1 : Impact des retours d’expérience sur les procédures
+- **Titre** : Indicateur n° 1 : Impact des retours d’expérience sur les procédures
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -595,10 +559,8 @@ Procédures créées ou modifiées suite à des alertes sanitaires ayant fait l�
 
 Sources des données : Département des situations d’urgence sanitaire (DESUS) de la DGS, DRASS et DDASS, Agences de sécurité sanitaire.
 
-###### Indicateur n° 2 : Pourcentage d’agents assurant des astreintes formés à la gestion des alertes sanitaires
-
 <!-- tableau id=p019-t324 pages=19 -->
-Indicateur n° 2 : Pourcentage d’agents assurant des astreintes formés à la gestion des alertes sanitaires
+- **Titre** : Indicateur n° 2 : Pourcentage d’agents assurant des astreintes formés à la gestion des alertes sanitaires
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -615,10 +577,8 @@ Sources des données : Bureau des services déconcentrés et agences (SD4B) de l
 
 Les plans opérationnels permettent une mise en œuvre plus rapide des actions et des moyens pour faire face à une menace sanitaire.
 
-###### Indicateur n° 1 : Conformité de l’avancement des travaux d’élaboration, de préparation, de diffusion et d’évaluation des plans nationaux aux calendriers de travail initiaux
-
 <!-- tableau id=p019-t586 pages=19 -->
-Indicateur n° 1 : Conformité de l’avancement des travaux d’élaboration, de préparation, de diffusion et d’évaluation des plans nationaux aux calendriers de travail initiaux
+- **Titre** : Indicateur n° 1 : Conformité de l’avancement des travaux d’élaboration, de préparation, de diffusion et d’évaluation des plans nationaux aux calendriers de travail initiaux
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -633,12 +593,9 @@ Sources des données : Département des situations d’urgence sanitaire (DESUS)
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 20 -->
-
-###### Indicateur n° 2 : Pourcentage de plans sur lesquels il y a eu soit retour d’expérience, soit exercice, au cours des trois dernières années
 
 <!-- tableau id=p020-t107 pages=20 -->
-Indicateur n° 2 : Pourcentage de plans sur lesquels il y a eu soit retour d’expérience, soit exercice, au cours des trois dernières années
+- **Titre** : Indicateur n° 2 : Pourcentage de plans sur lesquels il y a eu soit retour d’expérience, soit exercice, au cours des trois dernières années
 
 | Unités | 2003 › Réalisation | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -665,10 +622,8 @@ Un indicateur peut permettre de quantifier l’action des pouvoirs publics : ind
 
 Les indicateurs qui apparaissent disponibles aujourd’hui sont :
 
-###### Indicateur n° 1 : Nombre de professionnels de santé inscrits à la messagerie "DGS Urgent"
-
 <!-- tableau id=p020-t554 pages=20 -->
-Indicateur n° 1 : Nombre de professionnels de santé inscrits à la messagerie "DGS Urgent"
+- **Titre** : Indicateur n° 1 : Nombre de professionnels de santé inscrits à la messagerie "DGS Urgent"
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -681,10 +636,8 @@ L’indicateur (nombre d’inscrits volontaires dans la base de données) dépen
 
 ###### Source des données : DGS (Cellule communication)
 
-###### Indicateur n° 2 : Pourcentage de communiqués de presse repris par la presse.
-
 <!-- tableau id=p020-t714 pages=20 -->
-Indicateur n° 2 : Pourcentage de communiqués de presse repris par la presse.
+- **Titre** : Indicateur n° 2 : Pourcentage de communiqués de presse repris par la presse.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -694,7 +647,6 @@ Indicateur n° 2 : Pourcentage de communiqués de presse repris par la presse.
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 21 -->
 
 ###### Précisions méthodologiques :
 
@@ -722,10 +674,8 @@ Il faut distinguer deux catégories de saisines, celles qui s’inscrivent dans 
 
 Dans un premier temps, il apparaît important que l’effort soit concentré sur le processus de saisine faite par les administrations et d’expertise d’intérêt général.
 
-###### Indicateur n° 1 : Pourcentage d’avis permettant de conduire à des décisions dans les délais adaptés aux situations (ANMV,CDH, DGS)
-
 <!-- tableau id=p021-t482 pages=21 -->
-Indicateur n° 1 : Pourcentage d’avis permettant de conduire à des décisions dans les délais adaptés aux situations (ANMV,CDH, DGS)
+- **Titre** : Indicateur n° 1 : Pourcentage d’avis permettant de conduire à des décisions dans les délais adaptés aux situations (ANMV,CDH, DGS)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -733,10 +683,8 @@ Indicateur n° 1 : Pourcentage d’avis permettant de conduire à des décisions
 | % |  |  |  |  |  |  |
 <!-- /tableau -->
 
-###### Indicateur n° 2 : Evolution du taux de décisions explicitement prises suite à un avis (ANMV, CDH, DGS)
-
 <!-- tableau id=p021-t559 pages=21 -->
-Indicateur n° 2 : Evolution du taux de décisions explicitement prises suite à un avis (ANMV, CDH, DGS)
+- **Titre** : Indicateur n° 2 : Evolution du taux de décisions explicitement prises suite à un avis (ANMV, CDH, DGS)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -754,7 +702,6 @@ Les indicateurs sont en cours de construction ; les premières données relative
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 22 -->
 
 ###### Objectif n° 5 (du point de vue du citoyen) : Améliorer les performances des dispositifs de surveillance des effets des produits, des technologies et des pratiques après exposition.
 
@@ -762,10 +709,8 @@ L’amélioration des dispositifs de surveillance constitue un objectif essentie
 
 En ce qui concerne l’indicateur, il ne s’agit pas seulement d’un indicateur quantitatif mais bien d’un indicateur de performance. Traiter les signalements en provenance des professionnels suppose en effet que ces derniers soient informés de l’existence d’une procédure et la mettent en œuvre. Le nombre de signalements recueillis mesure ainsi le degré d’information et de formation des professionnels et l’opérationnalité du dispositif de circulation de l’information entre le réseau et l’opérateur en charge de l’évaluation et de la décision. Cet indicateur trouve toute sa pertinence compte tenu du caractère encore jeune des vigilances organisées.
 
-###### Indicateur n° 1 : Pourcentage de signalements traités dans le cadre des vigilances
-
 <!-- tableau id=p022-t297 pages=22 -->
-Indicateur n° 1 : Pourcentage de signalements traités dans le cadre des vigilances
+- **Titre** : Indicateur n° 1 : Pourcentage de signalements traités dans le cadre des vigilances
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -774,7 +719,7 @@ Indicateur n° 1 : Pourcentage de signalements traités dans le cadre des vigila
 <!-- /tableau -->
 
 <!-- tableau id=p022-t392 pages=22 -->
-Précisions méthodologiques : Dans un premier temps, seul le nombre de signalements effectué par les organismes collecteurs a été établi au titre de 2004, selon le détail suivant :
+- **Titre** : Précisions méthodologiques : Dans un premier temps, seul le nombre de signalements effectué par les organismes collecteurs a été établi au titre de 2004, selon le détail suivant :
 
 |  | Unités | 2004 › Réalisation |
 | --- | --- | --- |
@@ -796,12 +741,9 @@ Le nombre de détections d’anomalies rapporté au nombre de contrôles constit
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 23 -->
-
-###### Indicateur n° 1 : Nombre de détections d’anomalies / nombre de contrôles
 
 <!-- tableau id=p023-t097 pages=23 -->
-Indicateur n° 1 : Nombre de détections d’anomalies / nombre de contrôles
+- **Titre** : Indicateur n° 1 : Nombre de détections d’anomalies / nombre de contrôles
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -815,10 +757,8 @@ Précisions méthodologiques : Pour les contrôles d’urgence, il est normal qu
 
 L’AFSSAPS, dans le cadre de son projet d’établissement, met en place un chantier qualité permettant de formaliser, d’optimiser et de simplifier  ses principaux processus dans le souci de répondre aux préoccupations de ses principaux partenaires.
 
-###### Indicateur n° 1 : Délai de traitement des autorisations de mise sur le marché (AMM,...)
-
 <!-- tableau id=p023-t367 pages=23 -->
-Indicateur n° 1 : Délai de traitement des autorisations de mise sur le marché (AMM,...)
+- **Titre** : Indicateur n° 1 : Délai de traitement des autorisations de mise sur le marché (AMM,...)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,10 +778,8 @@ Pour information, le délai moyen de délivrance d’une A.M.M. nationale était
 
 La pénurie de greffons est structurelle. Un des objectifs de l’Agence de la biomédecine, qui a repris toutes les missions de l’Etablissement français des greffes au début 2005, est de promouvoir le don d’organes et l’activité de greffe. Ses principaux moyens d’action sont l’information du public et des équipes médicales et la gestion de la liste nationale des malades en attente de greffe. L’objectif est d’augmenter l’offre de greffons pour réaliser 4 000 greffes d’organes par an.
 
-###### Indicateur n° 1 : Nombre de greffes / nombre de greffes en attente
-
 <!-- tableau id=p023-t673 pages=23 -->
-Indicateur n° 1 : Nombre de greffes / nombre de greffes en attente
+- **Titre** : Indicateur n° 1 : Nombre de greffes / nombre de greffes en attente
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -850,7 +788,6 @@ Indicateur n° 1 : Nombre de greffes / nombre de greffes en attente
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 24 -->
 
 ###### Précisions méthodologiques :
 
@@ -866,16 +803,13 @@ Les projections ci-dessus sont basées sur les taux d’augmentation des activit
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 25 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p025-t240 pages=25 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -902,10 +836,8 @@ L’enveloppe fonds de concours rattachée à ce programme s’élève à 183,16
 
 ##### Action n° 01 : Veille, surveillance, expertise et alerte
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p025-t728 pages=25 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -915,16 +847,13 @@ Crédits demandés pour 2006
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 26 -->
 
 ##### Justification des éléments de la dépense par nature
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p026-t200 pages=26 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -946,10 +875,8 @@ Les crédits de fonctionnement courant inscrits sur cette action servent au fina
 
 -enquête de prévalence du saturnisme infantile ( étude de faisabilité).
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p026-t414 pages=26 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -975,10 +902,8 @@ Les crédits de subventions sur cette action se répartissent entre les agences 
 
 ##### DÉPENSES D’INTERVENTION
 
-##### TRANSFERTS AUX AUTRES COLLECTIVITES
-
 <!-- tableau id=p026-t703 pages=26 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES
 
 |  |  |
 | --- | --- |
@@ -988,7 +913,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 27 -->
 
 Les crédits d’intervention inscrits sur cette action servent au financement des principaux dispositifs suivants :
 
@@ -1008,10 +932,8 @@ Les crédits d’intervention inscrits sur cette action servent au financement d
 
 ##### Action n° 02 : Gestion des urgences, des situations exceptionnelles et des crises
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p027-t322 pages=27 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1023,10 +945,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p027-t486 pages=27 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -1052,12 +972,9 @@ Les crédits de fonctionnement courant inscrits sur cette action servent au fina
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 28 -->
-
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- tableau id=p028-t101 pages=28 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -1075,10 +992,8 @@ Les crédits de subventions sur cette action se répartissent entre les agences 
 
 ##### DÉPENSES D’INTERVENTION
 
-##### TRANSFERTS AUX AUTRES COLLECTIVITES
-
 <!-- tableau id=p028-t319 pages=28 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES
 
 |  |  |
 | --- | --- |
@@ -1094,10 +1009,8 @@ Les crédits d’intervention inscrits sur cette action servent au financement d
 
 ##### Action n° 03 : Production et mise en oeuvre de règles, de recommandations, de décisions et autres dispositifs
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p028-t530 pages=28 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1109,10 +1022,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p028-t694 pages=28 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -1122,7 +1033,6 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 29 -->
 
 Les crédits de fonctionnement courant inscrits sur cette action servent au financement des principaux dispositifs suivants :
 
@@ -1134,10 +1044,8 @@ Les crédits de fonctionnement courant inscrits sur cette action servent au fina
 
 -l’élaboration de protocoles de conservation de souches de légionelles.
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p029-t216 pages=29 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -1157,10 +1065,8 @@ Les crédits de subventions sur cette action se répartissent entre les agences 
 
 ##### DÉPENSES D’INTERVENTION
 
-##### TRANSFERTS AUX MENAGES
-
 <!-- tableau id=p029-t445 pages=29 -->
-TRANSFERTS AUX MENAGES
+- **Titre** : TRANSFERTS AUX MENAGES
 
 |  |  |
 | --- | --- |
@@ -1170,10 +1076,8 @@ TRANSFERTS AUX MENAGES
 
 Il s’agit essentiellement de la subvention accordée à l’établissement français du sang (EFS) au titre de son activité de gestion des contentieux transfusionnels (4,5 M €). L’EFS devra mener à bien un audit sur l’évolution de ces contentieux et la provision prévue pour y faire face. Une fraction des augmentations à venir du tarif des produits sanguins labiles vendus par l’établissement sera affectée à la provision constituée pour répondre à ces contentieux.
 
-##### TRANSFERTS AUX AUTRES COLLECTIVITES
-
 <!-- tableau id=p029-t599 pages=29 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES
 
 |  |  |
 | --- | --- |
@@ -1195,14 +1099,11 @@ Les crédits d’intervention inscrits sur cette action servent au financement d
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 30 -->
 
 ##### Action n° 04 : Information et formation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p030-t160 pages=30 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1214,10 +1115,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p030-t324 pages=30 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -1239,10 +1138,8 @@ Les crédits de fonctionnement courant inscrits sur cette action servent au fina
 
 -élaboration de guides et de plaquettes pour les établissements de santé, les services déconcentrés et les services communaux d’hygiène et de santé sur les risques sanitaires environnementaux.
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p030-t548 pages=30 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -1264,14 +1161,11 @@ Les crédits de subventions sur cette action se répartissent entre les agences 
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 31 -->
 
 ##### DÉPENSES D’INTERVENTION
 
-##### TRANSFERTS AUX AUTRES COLLECTIVITES
-
 <!-- tableau id=p031-t136 pages=31 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES
 
 |  |  |
 | --- | --- |
@@ -1285,10 +1179,8 @@ Les crédits d’intervention inscrits sur cette action servent au financement d
 
 -322 131 € pour les actions de formation.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p031-t332 pages=31 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1296,21 +1188,18 @@ Les crédits d’intervention inscrits sur cette action servent au financement d
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 104.062.592 |  | 103.639.500 | 423.092 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 32 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p032-t241 pages=32 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1319,10 +1208,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 92.972.150 | 92.972.150 | 81.684.926 | 81.684.926 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p032-t451 pages=32 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1332,7 +1219,7 @@ Consolidation des emplois
 <!-- /tableau -->
 
 <!-- tableau id=p032-t574 pages=32 -->
-Dans les tableaux de cette partie, les emplois sont exprimés en effectifs budgétaires (CDI et CDD).
+- **Titre** : Dans les tableaux de cette partie, les emplois sont exprimés en effectifs budgétaires (CDI et CDD).
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETP |
 | --- | --- |
@@ -1348,7 +1235,6 @@ Les chiffres de consolidation des emplois correspondent, en ce qui concerne les 
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 33 -->
 
 ### Présentation des principaux opérateurs
 
@@ -1416,7 +1302,6 @@ Aux termes de la loi n° 2004-806 du 9 août 2004 relative à la politique de sa
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 34 -->
 
 -Développer la communication auprès des professionnels et du public.
 
@@ -1432,10 +1317,8 @@ Un contrat d'objectifs et de moyens (COM) est en cours d’élaboration. Le cons
 
 Ce premier COM, qui devrait être signé en fin d’année 2005 pour pouvoir entrer en application au 1er janvier 2006, en cohérence avec l’entrée en vigueur pleine et entière de la LOLF, ne sera sans doute pas exhaustif.
 
-#### Financements de l’État
-
 <!-- tableau id=p034-t254 pages=34 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1458,7 +1341,9 @@ La subvention 2006 s’établit à 16,41 M€, elle prend en compte :
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p034-t526 pages=34 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p034-t526 pages=34 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -1468,7 +1353,9 @@ Budget prévisionnel 2005
 | 18 224 | 41,1 | 67 378,8 | 6452 | 92096 |
 <!-- /tableau -->
 
-<!-- tableau id=p034-t610 pages=34 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p034-t610 pages=34 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | 1.2 Surveillance | 6606 | 7288 | 1167 | 15061 |
@@ -1481,12 +1368,9 @@ Budget prévisionnel 2005
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 35 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p035-t127 pages=35 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1543,7 +1427,6 @@ Les orientations stratégiques de l’Institut sont :
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 36 -->
 
 4) Développer la connaissance et la surveillance épidémiologique des risques professionnels et environnementaux.
 
@@ -1555,10 +1438,8 @@ Ces orientations se traduiront dans le contrat d’objectif et de moyens (C.O.M.
 
 6) S’inscrire fortement dans le développement européen et International.
 
-#### Financements de l’État
-
 <!-- tableau id=p036-t216 pages=36 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1569,7 +1450,9 @@ Financements de l’État
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p036-t364 pages=36 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p036-t364 pages=36 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -1583,8 +1466,9 @@ Pour le budget prévisionnel 2005, le prélèvement sur fonds de roulement s’e
 
 Les mesures nouvelles au titre de 2006 sont de l’ordre de 4 M€ pour le fonctionnement. Elles sont financées principalement par redéploiements suite aux gains de productivité. Elles concernent essentiellement les plans santé travail, santé environnement, les maladies chroniques (dont maladies rares, renforcement des subventions aux registres et financement de l’enquête nationale nutrition santé) et les maladies infectieuses pour créer et renforcer les Centres Nationaux de Référence.
 
-<!-- tableau id=p036-t575 pages=36 unite="(en milliers  d’euros)" -->
-A ces mesures relatives au fonctionnement, il convient d’ajouter les mesures nouvelles d’investissement liées aux travaux à démarrer en 2006 d’un montant de 1,25 M€.
+<!-- tableau id=p036-t575 pages=36 -->
+- **Titre** : A ces mesures relatives au fonctionnement, il convient d’ajouter les mesures nouvelles d’investissement liées aux travaux à démarrer en 2006 d’un montant de 1,25 M€.
+- **Unité** : (en milliers d’euros)
 
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
@@ -1596,12 +1480,9 @@ A ces mesures relatives au fonctionnement, il convient d’ajouter les mesures n
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 37 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p037-t102 pages=37 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1658,16 +1539,13 @@ L’Agence de la biomédecine est placée sous la tutelle du ministre chargé de
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 38 -->
 
 \8. Structurer l'Agence de la biomédecine au meilleur coût.
 
 Le contrat d’objectifs et de moyens sera accompagné d’indicateurs d’activité et de performance pour chaque orientation stratégique. Leur suivi sera régulier mais devra prendre en compte le fait que la plupart des actions de l’ABM sont menées en association avec d’autres acteurs de la santé, notamment les établissements de santé et les praticiens (hospitaliers et libéraux).
 
-#### Financements de l’État
-
 <!-- tableau id=p038-t195 pages=38 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1693,7 +1571,7 @@ Les mesures nouvelles 2006 recouvrent :
 (en milliers  d’euros)
 
 <!-- tableau id=p038-t558 pages=38 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -1706,12 +1584,9 @@ Ressources de l’opérateur
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 39 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p039-t102 pages=39 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1762,7 +1637,6 @@ b) Développer les capacités de recherche et d’appui scientifique et techniqu
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 40 -->
 
 c) Structurer de façon pérenne l’Observatoire des résidus de pesticides (ORP). La création de cet ORP fait suite à une commande adressée par courriers des 4 Directeurs des Cabinets des ministères en charge de l’agriculture, de la
 
@@ -1808,12 +1682,9 @@ Un contrat d’objectifs et de moyens est en cours de finalisation entre la tute
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 41 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p041-t103 pages=41 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense › Action n° : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1829,7 +1700,7 @@ Les crédits versés par l’État participent au financement du coût lié au t
 (en milliers  d’euros)
 
 <!-- tableau id=p041-t321 pages=41 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -1844,10 +1715,8 @@ Les dépenses de l’opérateur sont retracées dans la section d’exploitation
 
 Par ailleurs, le tableau de financement mentionne des investissements corporels et incorporels pour un montant de 47,598 milliers d’euros.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p041-t558 pages=41 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1868,7 +1737,6 @@ C’est un groupement d’intérêt public (GIP) dont la convention constitutive
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 42 -->
 
 Les missions principales de l’établissement sont les suivantes :
 
@@ -1890,7 +1758,6 @@ Ses effectifs étaient en 2004 de 137,2 ETP (dont 34 personnels des universités
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 43 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1926,12 +1793,9 @@ Information et formation
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 228 : Veille et sécurité sanitaires -->
-<!-- pied-page: 44 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p044-t136 pages=44 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1957,7 +1821,6 @@ Les crédits de personnel, pour des raisons explicitées dans la présentation d
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 45 -->
 
 # Programme 206 :
 
@@ -1965,16 +1828,13 @@ Les crédits de personnel, pour des raisons explicitées dans la présentation d
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 46 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p046-t244 pages=46 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1988,10 +1848,8 @@ Autorisations d’engagement
 | Totaux |  | 238.684.612 | 156.933.977 | 1.860.000 | 439.801.676 | 837.280.265 | 35.782.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p046-t528 pages=46 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2007,14 +1865,11 @@ Crédits de paiement
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 47 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p047-t174 pages=47 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2028,10 +1883,8 @@ Autorisations d’engagement
 | Totaux |  | 218.167.264 | 210.554.358 | 1.580.000 | 142.030.534 | 572.332.156 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p047-t458 pages=47 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2047,12 +1900,9 @@ Crédits de paiement
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 48 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p048-t131 pages=48 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2077,14 +1927,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 49 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p049-t180 pages=49 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p049-t180 pages=49 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -2096,14 +1944,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 50 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p050-t222 pages=50 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2135,7 +1980,6 @@ Action n°07 (0,00%)
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 51 -->
 
 ### Présentation du programme
 
@@ -2165,7 +2009,6 @@ Le programme est structuré en 7 actions :
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 52 -->
 
 ### Présentation des actions
 
@@ -2203,7 +2046,6 @@ Les informations diffusées résultent de la valorisation du réseau de surveill
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 53 -->
 
 intentionnels (pollution des eaux, problèmes écotoxicologiques…).
 
@@ -2235,7 +2077,6 @@ Les principaux axes d’intervention sont les suivants : -La lutte contre les En
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 54 -->
 
 -La protection des animaux de rente et de compagnie dont la sensibilité médiatique est reconnue et pour laquelle le citoyen est de plus en plus exigeant à l’égard de l’implication des pouvoirs publics dans ce domaine compte tenu de l’évolution constatée des rapports entre l’homme et l’animal. Aussi, les conditions d’élevage et de transport font l’objet de règles relatives au bien-être des animaux au travers de textes harmonisés à l’échelle européenne.
 
@@ -2277,7 +2118,6 @@ Les principaux axes d’intervention sont les suivants :
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 55 -->
 
 -La surveillance de la contamination des denrées et la gestion des alertes est un poste en forte expansion depuis quelques années pour répondre à la demande croissante des consommateurs mais aussi à celle des professionnels et des autorités européennes. Déclinée dans des plans spécifiques (dioxines, radionucléides…), cette surveillance est par ailleurs exigée pour garantir l’acceptation des produits agro-alimentaires français à l’exportation. Nonobstant les efforts de prévention qui sont réalisés, des « alertes sanitaires » peuvent être enregistrées. Les cas de "non-conformités" des produits alimentaires mis sur le marché et les cas de pathologies humaines d’origine alimentaire identifiées doivent être traités avec toute la diligence et la réactivité nécessaires par l’administration et par les professionnels, chacun pour les responsabilités précises qui leur incombent.
 
@@ -2311,7 +2151,6 @@ Celle-ci prend la forme, d’une part, d’une prise en charge partielle du coû
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 56 -->
 
 ##### Action n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation
 
@@ -2353,7 +2192,6 @@ Le contexte dans lequel sont appelés à intervenir les gestionnaires publics es
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 57 -->
 
 -Une sensibilité croissante de la population aux risques alimentaires (maladies transmissibles, présence de germes ou de substances toxiques), à la “ maltraitance ” des animaux et au respect de l’environnement (pesticides) ; cette sensibilité est renforcée par une médiatisation forte du moindre incident.
 
@@ -2401,7 +2239,6 @@ Enfin, le levier intéressant l’organisation des services permettra d’optimi
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 58 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : S’assurer que les conditions de production des végétaux garantissent la santé publique et la protection de l’environnement.
 
@@ -2409,10 +2246,8 @@ Les pratiques agricoles mises en œuvre par les agriculteurs font largement appe
 
 Le contrôle de l’utilisation des pesticides constitue un outil de gestion des risques dont les résultats révèlent l’amélioration des pratiques des professionnels vers une protection responsable des cultures. Cette amélioration est une attente forte des citoyens qui demandent des résultats dans ce domaine. Cette attente justifie le choix du présent objectif de performance.
 
-###### Indicateur n° 1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires.
-
 <!-- tableau id=p058-t287 pages=58 -->
-Indicateur n° 1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires.
+- **Titre** : Indicateur n° 1 : Taux des non conformités au regard des bonnes pratiques d’utilisation des produits phytosanitaires.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2439,12 +2274,9 @@ Enfin les efforts déployés pour assurer l’éradication ou la surveillance de
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 59 -->
-
-###### Indicateur n° 1 : Taux d’incidence de l’encéphalopathie spongiforme bovine (ESB) et de la tremblante caprine.
 
 <!-- tableau id=p059-t097 pages=59 -->
-Indicateur n° 1 : Taux d’incidence de l’encéphalopathie spongiforme bovine (ESB) et de la tremblante caprine.
+- **Titre** : Indicateur n° 1 : Taux d’incidence de l’encéphalopathie spongiforme bovine (ESB) et de la tremblante caprine.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2460,10 +2292,8 @@ Pour le sous-indicateur « taux d’incidence de la tremblante caprine », les p
 
 Sources des données : Les données proviendront d'un système automatisé à partir de 2006 (logiciel SIGAL = Système d’Information Généralisé de l’Alimentation, en cours d’élaboration) Avant 2006 : comptage par agrégation de tableaux Excel transmis par les DDSV.
 
-###### Indicateur n° 2 : Taux de régions ayant testé favorablement un plan d’urgence contre une épizootie majeure
-
 <!-- tableau id=p059-t342 pages=59 -->
-Indicateur n° 2 : Taux de régions ayant testé favorablement un plan d’urgence contre une épizootie majeure
+- **Titre** : Indicateur n° 2 : Taux de régions ayant testé favorablement un plan d’urgence contre une épizootie majeure
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2500,7 +2330,6 @@ La mesure du taux d’élevages ne respectant pas ces normes traduit le résulta
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 60 -->
 
 Il a été retenu :
 
@@ -2508,10 +2337,8 @@ Il a été retenu :
 
 - de vérifier l’utilisation raisonnée des antibiotiques chez les porcins et le respect de l’interdiction des activateurs de croissance chez les veaux de boucherie et les jeunes bovins. Ces substances font l’objet d’une attention particulière des pouvoirs publics compte tenu de la sensibilité des citoyens à l’utilisation frauduleuse de substances interdites et aux trafics dont elles peuvent faire l’objet (activateurs de croissance) et des risques d’antibiorésistance évoqués en santé publique humaine.
 
-###### Indicateur n° 1 : Taux d’élevages ne respectant pas les normes de santé publique vétérinaires dans les domaines :
-
 <!-- tableau id=p060-t271 pages=60 -->
-Indicateur n° 1 : Taux d’élevages ne respectant pas les normes de santé publique vétérinaires dans les domaines :
+- **Titre** : Indicateur n° 1 : Taux d’élevages ne respectant pas les normes de santé publique vétérinaires dans les domaines :
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2544,7 +2371,6 @@ Les données proviendront d'un système automatisé à partir de 2006 (logiciel 
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 61 -->
 
 ###### Objectif n° 4 (du point de vue du citoyen) : Réduire les facteurs de risques des maladies transmises par les aliments d’origine animale.
 
@@ -2552,10 +2378,8 @@ L’objectif vise à mesurer l’impact sur les contaminations par les « zoonos
 
 Pour l’instant l’indicateur proposé (identique à celui de l’avant-projet annuel de performances 2005) est limité aux affections à Salmonella enteriditis dont le taux d’infection est le résultat des différentes actions entreprises (pression d’inspection par les services sur les élevages de poules pondeuses et mise en place d’une charte sanitaire).
 
-###### Indicateur n° 1 : Taux d’infection à Salmonella entériditis des élevages de poules pondeuses.
-
 <!-- tableau id=p061-t255 pages=61 -->
-Indicateur n° 1 : Taux d’infection à Salmonella entériditis des élevages de poules pondeuses.
+- **Titre** : Indicateur n° 1 : Taux d’infection à Salmonella entériditis des élevages de poules pondeuses.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2578,12 +2402,9 @@ Les contrôles physiques réalisés dans les postes d’inspection frontaliers v
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 62 -->
-
-###### Indicateur n° 1 : Dépense d’interception à l’importation dans le domaine vétérinaire.
 
 <!-- tableau id=p062-t097 pages=62 -->
-Indicateur n° 1 : Dépense d’interception à l’importation dans le domaine vétérinaire.
+- **Titre** : Indicateur n° 1 : Dépense d’interception à l’importation dans le domaine vétérinaire.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2602,10 +2423,8 @@ L’indicateur porte sur la mesure du coût des interceptions, c’est à dire d
 
 Dans l’attente de l’indicateur ci-dessus, qui nécessite “ l’opérationnalité ” des outils comptables prévue pour 2007, il est proposé d’utiliser un indicateur provisoire permettant déjà de piloter la performance des contrôles et mesurant le taux d’interceptions réalisées par rapport au nombre total de contrôles de produits alimentaires au sein des postes d’inspection frontalier français (PIF).
 
-###### Indicateur n° 2 : Performance des contrôles importations en provenance des pays tiers (indicateur transitoire)
-
 <!-- tableau id=p062-t446 pages=62 -->
-Indicateur n° 2 : Performance des contrôles importations en provenance des pays tiers (indicateur transitoire)
+- **Titre** : Indicateur n° 2 : Performance des contrôles importations en provenance des pays tiers (indicateur transitoire)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2626,16 +2445,13 @@ Lors de l’interdiction de leur utilisation dans l’alimentation animale, à l
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 63 -->
 
 Les capacités d’élimination ne permettent de faire face au flux que depuis le début de l’année 2004. Ce n’est donc qu’à partir de cette année qu’a pu être amorcée la résorption du stock.
 
 L’enjeu économique est aujourd’hui d’éliminer ce stock dans des conditions de coût et de délai optimales.
 
-###### Indicateur n° 1 : Dépense unitaire d’élimination des stocks de farines animales.
-
 <!-- tableau id=p063-t165 pages=63 -->
-Indicateur n° 1 : Dépense unitaire d’élimination des stocks de farines animales.
+- **Titre** : Indicateur n° 1 : Dépense unitaire d’élimination des stocks de farines animales.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2657,10 +2473,8 @@ Démontrer que les services de contrôle de la DGAL du MAP répondent à ces exi
 
 Les services de contrôle, pour remplir leur mission de garantie du respect de la sécurité et de la qualité sanitaire des végétaux, des animaux et de leurs produits, doivent s’assurer que leurs structures organisationnelles et leur fonctionnement sont conformes aux normes d’assurance qualité reconnues sur le plan international (17020), en pratiquant des évaluations externes et en se faisant accréditer par le COFRAC.
 
-###### Indicateur n° 1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable (EN17020)
-
 <!-- tableau id=p063-t670 pages=63 -->
-Indicateur n° 1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable (EN17020)
+- **Titre** : Indicateur n° 1 : Taux de services déconcentrés de la DGAL ayant été soumis à une évaluation favorable (EN17020)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2673,7 +2487,6 @@ L’indicateur mesure le taux d’évaluation qui doit permettre de prétendre �
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 64 -->
 
 Les évaluations sont pratiquées par une commission d’évaluation comprenant des personnalités externes à l’administration représentant les bénéficiaires du service. Cette commission s’appuiera sur les rapports d’auditeurs qualifiés selon le référentiel de la norme ISO 17020 et les rapports d’audit ou d’inspection émis par l’Office alimentaire et vétérinaire de l’Union Européenne ou autres organismes internationaux (agences ou services d’inspection de pays tiers, par exemple : USDA des USA).
 
@@ -2683,16 +2496,13 @@ Les évaluations sont pratiquées par une commission d’évaluation comprenant 
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 65 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p065-t240 pages=65 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2710,10 +2520,8 @@ Les évaluations sont pratiquées par une commission d’évaluation comprenant 
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p065-t588 pages=65 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2723,12 +2531,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | B et C techniques |  | 3.352 | 3.371 | \+19 | 121.575.115 |
 | Total |  | 5.223 | 5.218 | -5 | 238.684.612 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 66 -->
 
 ##### Éléments sur les effets de structure
 
@@ -2741,7 +2548,7 @@ L’année 2006 constituant la première année de décompte des emplois en ETPT
 ##### HYPOTHÈSES DE SORTIES
 
 <!-- tableau id=p066-t252 pages=66 -->
-Hors vacataires :
+- **Titre** : Hors vacataires :
 
 |  | Départs en retraite | Autres sorties(1) | Total |
 | --- | --- | --- | --- |
@@ -2760,7 +2567,7 @@ Hors vacataires :
 Les hypothèses de recrutement par concours ont été déterminées afin de permettre au ministère de réaliser les suppressions d’emplois prévues en 2006.
 
 <!-- tableau id=p066-t522 pages=66 -->
-Hors vacataires :
+- **Titre** : Hors vacataires :
 
 |  | Recrutements par concours | Autres entrées(1) | Total |
 | --- | --- | --- | --- |
@@ -2780,7 +2587,6 @@ Le GVT positif est estimé à 1,67 %, ce qui représente une progression de la m
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 67 -->
 
 ##### Éléments salariaux
 
@@ -2802,10 +2608,8 @@ Le montant de la cotisation employeur au compte d’affectation spéciale des pe
 
 Les mesures statutaires concernent principalement la réforme du statut des ingénieurs des travaux en liaison avec la fusion des trois corps d'ingénieur, la réforme du statut des attachés en liaison avec la fusion des trois corps d'attaché, la réforme de l'avancement de grade dans les administrations de l'État, ainsi que différents plans de requalification, notamment dans la filière administrative. Les mesures indemnitaires s'inscrivent dans la poursuite de la politique d'harmonisation qui vise notamment à réduire les écarts entre les filières administrative, technique et enseignante et entre l'administration centrale et les services déconcentrés.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p067-t407 pages=67 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 | Répartition des emplois par action / sous-action |  |
 | --- | --- |
@@ -2829,16 +2633,13 @@ L’action n°06 regroupe l’ensemble des personnels des directions départemen
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 68 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Prévention et gestion des risques inhérents à la production végétale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p068-t179 pages=68 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2880,7 +2681,6 @@ Les plans de surveillance sont opérés par le personnel des services régionaux
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 69 -->
 
 <!-- tableau id=p069-t078 pages=69 -->
 | Gestion des risques biotechnologiques |  |
@@ -2890,7 +2690,7 @@ Les plans de surveillance sont opérés par le personnel des services régionaux
 <!-- /tableau -->
 
 <!-- tableau id=p069-t187 pages=69 -->
-Cette activité concourt à la réalisation des contrats de Plan État-Régions :
+- **Titre** : Cette activité concourt à la réalisation des contrats de Plan État-Régions :
 
 | Surveillance de la pollution des eaux par les pesticides |  |
 | --- | --- |
@@ -2898,10 +2698,8 @@ Cette activité concourt à la réalisation des contrats de Plan État-Régions 
 | › Programmes d’action de la protection de l’eau : 122 bassins versants diagnostiqués avec plans d’action destinés à améliorer la qualité des eaux | 372 300 € |
 <!-- /tableau -->
 
-###### Contrôle des conditions de production des végétaux
-
 <!-- tableau id=p069-t280 pages=69 -->
-Contrôle des conditions de production des végétaux
+- **Titre** : Contrôle des conditions de production des végétaux
 
 | Homologation et mise sur le marché des intrants (pesticides, fertilisants) |  |
 | --- | --- |
@@ -2941,7 +2739,6 @@ Les bonnes pratiques agricoles font l’objet, au moyen des « avertissements ag
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 70 -->
 
 <!-- tableau id=p070-t101 pages=70 -->
 | Avertissements agricoles |  |
@@ -2960,10 +2757,8 @@ Les bonnes pratiques agricoles font l’objet, au moyen des « avertissements ag
 
 ##### DÉPENSES D’ÉQUIPEMENT AE : 850 000 € CP : 850 000 €
 
-###### Détection et surveillance des risques sanitaires et phytosanitaires
-
 <!-- tableau id=p070-t318 pages=70 -->
-Détection et surveillance des risques sanitaires et phytosanitaires
+- **Titre** : Détection et surveillance des risques sanitaires et phytosanitaires
 
 | Activités de diagnostic et de mises au point de méthodes |  |
 | --- | --- |
@@ -2992,10 +2787,8 @@ Dans le domaine de  la santé végétale, la gestion des foyers consiste à assu
 
 ##### Action n° 02 : Lutte contre les maladies animales et protection des animaux
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p070-t674 pages=70 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3005,7 +2798,6 @@ Crédits demandés pour 2006
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 71 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3020,7 +2812,7 @@ Les mesures de lutte contre les encéphalopathies spongiformes transmissibles co
 La lutte contre ces maladies comprend la surveillance des cas cliniques en élevage au travers d’un réseau de vétérinaires spécialisés, les tests de dépistage opérés dans les centres d’équarrissage sur les animaux morts ainsi que  les tests en abattoir sur les bovins de plus de 30 mois et les ovins et caprins de plus de 18 mois.
 
 <!-- tableau id=p071-t287 pages=71 -->
-Encéphalopathie Spongiforme bovine (ESB)
+- **Titre** : Encéphalopathie Spongiforme bovine (ESB)
 
 |  |  |
 | --- | --- |
@@ -3030,7 +2822,7 @@ Encéphalopathie Spongiforme bovine (ESB)
 <!-- /tableau -->
 
 <!-- tableau id=p071-t380 pages=71 -->
-Tremblante ovine et caprine
+- **Titre** : Tremblante ovine et caprine
 
 |  |  |
 | --- | --- |
@@ -3079,7 +2871,6 @@ L’éradication de ces maladies permet d’accéder au statut d’État officie
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 72 -->
 
 ###### AE = 31 171 740 €
 
@@ -3124,7 +2915,6 @@ Les conditions d’élevage des animaux font de plus en plus l’objet de règle
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 73 -->
 
 <!-- tableau id=p073-t078 pages=73 -->
 |  |  |
@@ -3186,12 +2976,9 @@ S’agissant de la lutte contre l’EST, le paiement des indemnités aux éleveu
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 74 -->
-
-###### II- Gestion des maladies hors EST
 
 <!-- tableau id=p074-t091 pages=74 -->
-II- Gestion des maladies hors EST
+- **Titre** : II- Gestion des maladies hors EST
 
 | Filière bovine |  |
 | --- | --- |
@@ -3216,7 +3003,7 @@ II- Gestion des maladies hors EST
 ###### L’identification des animaux
 
 <!-- tableau id=p074-t367 pages=74 -->
-Une participation est accordée aux établissements départementaux de l’élevage (EDE) pour la saisie, le traitement d’informations, la confessions des boucles et la délivrance de registres d’élevage.
+- **Titre** : Une participation est accordée aux établissements départementaux de l’élevage (EDE) pour la saisie, le traitement d’informations, la confessions des boucles et la délivrance de registres d’élevage.
 
 |  |  |
 | --- | --- |
@@ -3227,10 +3014,8 @@ Une participation est accordée aux établissements départementaux de l’élev
 
 ##### Action n° 03 : Prévention et gestion des risques sanitaires liés aux denrées alimentaires
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p074-t494 pages=74 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3248,7 +3033,6 @@ Les dépenses de fonctionnement correspondent essentiellement à la prise en cha
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 75 -->
 
 ###### I - Inspection sanitaire dans les abattoirs et les criées
 
@@ -3318,7 +3102,6 @@ Cette surveillance est par ailleurs exigée pour garantir la qualité des produi
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 76 -->
 
 Malgré les efforts de prévention, des non conformités se traduisant par des alertes sanitaires nécessitent parfois la mise en œuvre d’analyses en complément de celles réalisées par les opérateurs. Il est possible de répartir les dépenses prévisibles selon que les alertes sont de faible ampleur - cas isolés ou groupés de toxi-infections alimentaires - ou de grande ampleur - alertes communautaires de contamination terrestre ou maritime par des dioxines ou par des phycotoxines par exemple.
 
@@ -3357,10 +3140,8 @@ Ces dépenses dont le niveau est fonction du nombre de foyers, portent d’une p
 
 ##### Action n° 04 : Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p076-t577 pages=76 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3380,7 +3161,6 @@ L’évaluation des risques liés aux organismes génétiquement modifiés (OGM)
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 77 -->
 
 Aux niveaux communautaire et national, les OGM sont encadrés par un dispositif réglementaire qui subordonne toute dissémination dans l’environnement à une autorisation préalable. La commission du génie bio-moléculaire chargée d’évaluer les risques pour la santé et l’environnement liés à cette dissémination doit être systématiquement consultée avant toute décision d’autorisation d’essai ou de mise sur le marché. Son secrétariat est assuré par le MAP, assisté par le ministère de l’environnement.
 
@@ -3434,7 +3214,6 @@ Le CNA, chargé d’examiner tous les sujets d’actualité affectant la consomm
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 78 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC AE : 42 575 497 CP : 42 575 497
 
@@ -3449,14 +3228,14 @@ En 2006, la contribution du MAP s’établit à 43 530 730 € ; il convient de 
 L’AFSSA évalue les risques sanitaires et nutritionnels que peuvent présenter les aliments destinés à l’homme et aux animaux et peut, à ce titre, se saisir de toute question et proposer aux autorités compétentes toutes mesures de nature à préserver la santé publique.
 
 <!-- tableau id=p078-t310 pages=78 -->
-Les moyens alloués pour ce faire sont les suivants :
+- **Titre** : Les moyens alloués pour ce faire sont les suivants :
 
 |  |  |
 | --- | --- |
 | Contribution au financement des emplois de l’agence | 4 967 868 € |
 | › Contribution au fonctionnement de l’agence * | 1 360 257 € |
 
-* Cette dotation inclut la participation du MAP à la création d’un observatoire des résidus de pesticides (ORP).
+- **Note** : * Cette dotation inclut la participation du MAP à la création d’un observatoire des résidus de pesticides (ORP).
 <!-- /tableau -->
 
 ###### AE = 6 356 125 €
@@ -3472,7 +3251,7 @@ Elle exerce également une mission d’évaluation et de gestion des risques dan
 L’AFSSA mène, enfin, des programmes de recherche dans le domaine du génie vétérinaire et de la sécurité sanitaire des aliments.
 
 <!-- tableau id=p078-t516 pages=78 -->
-Les moyens mis à sa disposition pour la couverture de ces missions sont les suivants :
+- **Titre** : Les moyens mis à sa disposition pour la couverture de ces missions sont les suivants :
 
 |  |  |
 | --- | --- |
@@ -3490,10 +3269,8 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 ##### Action n° 05 : Elimination des farines et des coproduits animaux
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p078-t722 pages=78 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3503,7 +3280,6 @@ Crédits demandés pour 2006
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 79 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3547,14 +3323,11 @@ La dotation en CP doit permettre de payer les loyers à hauteur de 30 M€ et le
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 80 -->
 
 ##### Action n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p080-t147 pages=80 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3593,7 +3366,6 @@ Les actions nationales de communication concernent la participation au salon int
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 81 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3615,10 +3387,8 @@ Autorisations d’engagement
 
 Crédits de paiement
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p081-t414 pages=81 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3626,21 +3396,18 @@ Crédits de paiement
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 189.226.000 |  | 158.666.246 | 30.559.754 |
 |  | Total pour le programme | 1.026.506.265 |  | 538.312.612 | 488.193.653 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 82 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p082-t241 pages=82 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3651,10 +3418,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 Les crédits destinés à l’Agence française de sécurité sanitaire des aliments (AFSSA), intègre, dès 2005, les dotations des ministères chargés de la recherche (BCRD) et de la consommation (DGCCRF). Le transfert  ne devient effectif qu’en 2006.
 
-### Consolidation des emplois
-
 <!-- tableau id=p082-t436 pages=82 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3679,7 +3444,6 @@ Les subventions allouées à l’AFSSA sont destinées à financer les frais de 
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 83 -->
 
 Une triple tutelle administrative
 
@@ -3699,10 +3463,8 @@ L'AFSSA répond, par une évaluation scientifique des risques sanitaires, à des
 
 L’agence s’appuie sur ses laboratoires qui exercent des activités de recherche et d’appui scientifique et technique principalement destinées au MAP. Ces activités d’expertise sont menées  à l’appui de l’élaboration et de l’application de la réglementation sanitaire. Le réseau de laboratoires concentre des moyens importants qui ont permis la réalisation de 234 000 analyses et diagnostics et l’élaboration de 253 publications internationales à comités de lecture, ouvrages et chapitres d’ouvrage. La plupart de ces unités exercent un rôle de laboratoire national de référence, pour le compte du MAP, en ce qui concerne la sécurité sanitaire des aliments ou les maladies animales réglementées par le code rural : mise au point de méthodes officielles d’analyse, animation technique du réseau de laboratoires agréés, réalisation d’analyses officielles et, notamment, de confirmation de diagnostic, etc.
 
-#### Financements de l’État
-
 <!-- tableau id=p083-t579 pages=83 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3719,7 +3481,6 @@ Financements de l’État
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 84 -->
 
 <!-- tableau id=p084-t078 pages=84 -->
 | Programme ou action intéressé / nature de la dépense sécurité sanitaires | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
@@ -3737,7 +3498,9 @@ Sont intégrées dans les crédits destinés à l’Agence française de sécuri
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p084-t337 pages=84 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p084-t337 pages=84 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -3755,8 +3518,9 @@ Le niveau des recettes perçues connaît actuellement une stagnation résultant 
 
 Dans le cadre de ses missions prévues par l’article L 1323-2 du code de la santé publique, l’AFSSA conduit des programmes de recherche scientifique et technique et s’assure à cette fin le concours d’organisme publics ou privés de recherche ou de développement, d’universités ou d’autres établissements d’enseignement supérieur, de collectivités territoriales ou de personnes physiques et réalise des prestations d’analyse dont le tarif est fixé en Conseil d’administration.
 
-<!-- tableau id=p084-t638 pages=84 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p084-t638 pages=84 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3769,12 +3533,9 @@ Un prélèvement sur le fonds de roulement est effectué à hauteur de 525 187�
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 85 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p085-t102 pages=85 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3787,7 +3548,6 @@ En 2006, 26 ETPT correspondant à des agents du MAP actuellement mis à disposit
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 86 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3837,12 +3597,9 @@ BIODIVERSITÉ
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 87 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p087-t106 pages=87 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -3892,7 +3649,6 @@ Le programme bénéficie de crédits en provenance de l’action “Mise en œuv
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 206 : Sécurité et qualité sanitaires de l’alimentation -->
-<!-- pied-page: 88 -->
 
 - du programme spécifique de conduite et pilotage
 

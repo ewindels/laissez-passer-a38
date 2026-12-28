@@ -28,7 +28,6 @@ errata: []
 ###### Décembre 2025
 
 <!-- p. 2 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ## Sommaire
 
@@ -67,7 +66,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 3
@@ -105,7 +103,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ## Procédures et méthodes
 
@@ -127,7 +124,6 @@ Préparée par la première chambre, l’enquête a été conduite auprès de la
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Ces enquêtes ont porté sur la détection de la fraude fiscale des particuliers, dans le cadre d’un
 
@@ -140,7 +136,6 @@ M. Moscovici, Premier président, M. Hayez, rapporteur général, Mme Camby, M. 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ## Synthèse
 
@@ -152,7 +147,6 @@ Ce constat n’est pas nécessairement synonyme d’échec. Les résultats actue
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Le présent rapport de synthèse analyse les modalités et les résultats de la lutte contre la fraude fiscale sur la période 2015-2025, avec un accent particulier sur les réformes et les mesures portées par la loi du 23 octobre 2018 que sont la généralisation du croisement de données en masse et le renforcement du volet répressif. Il s’appuie sur plusieurs communications de la Cour intervenues depuis sa dernière publication d’ensemble sur le sujet en 20191, consacrées notamment à la détection de la fraude fiscale des particuliers2, à la direction nationale des enquêtes fiscales (Dnef)3, aux directions départementales des finances publiques dans leur fonction de contrôle4, à la direction nationale des vérifications internationales (DVNI)5 et à plusieurs impositions.
 
@@ -167,7 +161,6 @@ Il est donc indispensable que la DGFiP termine son estimation de l’écart fisc
 [^1]: 1 Cour des comptes, La fraude aux prélèvements obligatoires. Évaluer, prévenir, réprimer, communication au Premier ministre, novembre 2019. 2 Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public d’origine citoyenne, novembre 2023. 3 Cour des comptes, La direction nationale des enquêtes fiscales, observations définitives, novembre 2024. 4 Cour des comptes, Contrôle de la DRFiP de Bourgogne-Franche-Comté et des DDFiP du Doubs et de la Nièvre, observations définitives, juin 2025. 5 Cour des comptes, La direction nationale des vérifications internationales (DVNI), observations définitives, décembre 2025.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 SYNTHÈSE
 
@@ -191,7 +184,6 @@ Enfin, au terme d’une décennie de progrès importants en matière de coopéra
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Bien que les outils et procédures ayant sous-tendu ces transformations aient été déployés avec succès et fonctionnent de manière apparemment efficace, leur impact global sur le rendement et l’efficacité du contrôle fiscal n’est pas massif, comme le montrent les résultats de ce dernier depuis dix ans. La stratégie de détection des irrégularités et de contrôle fiscal ainsi rénovée doit encore faire la preuve de sa pleine efficacité.
 
@@ -208,7 +200,6 @@ Cette stratégie de conclusion apaisée s’appuie notamment sur les « règleme
 Jusqu’en 2018, l’autorité judiciaire n’était saisie des affaires de fraude fiscale par l’administration fiscale qu’à la discrétion de cette dernière en vertu du « verrou de Bercy ». La loi du 23 octobre 2018 a réformé ce dispositif : les faits les plus graves sont désormais transmis systématiquement à l’autorité judiciaire. À cet égard, le dispositif a rempli ses objectifs quantitatifs : le nombre de dossiers transmis a fortement augmenté (+ 125 % entre 2018 et 2024) et l’autorité judiciaire est désormais saisie chaque année d’environ 800 M€ d’impôts éludés, pour un montant moyen par dossier de l’ordre de 400 000 €.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 SYNTHÈSE
 
@@ -225,7 +216,6 @@ Au cours des dix dernières années, les échanges d’information et globalemen
 Comme la Cour l’a déjà exprimé, il est indispensable au regard de ces constats que l’administration fiscale engage plus résolument les travaux d’évaluation de nature à démontrer la pertinence et l’efficacité de ses choix stratégiques. Au-delà de cet impératif de pilotage et d’évaluation, chiffrer l’écart fiscal et sortir du flou quant à la réalité du montant de la fraude commise, détectée et réprimée est aussi une voie de consolidation du débat public sur l’impôt et sa juste répartition entre les contribuables.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ## Récapitulatif des recommandations
 
@@ -244,7 +234,6 @@ Les quatre recommandations formulées ci-dessous au titre du présent travail de
 [^7]: 7 Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public d’origine citoyenne, novembre 2023. 8 Cour des comptes, La direction nationale des enquêtes fiscales, observations définitives, novembre 2024. 9 Cour des comptes, La DRFiP de Bourgogne-Franche-Comté et des DDFiP du Doubs et de la Nièvre, observations définitives, juin 2025. 10 Cour des comptes, La direction nationale des vérifications internationales, observations définitives, décembre 2025.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ## Introduction
 
@@ -260,12 +249,10 @@ Ce double paradoxe n’est pas nécessairement synonyme d’échec. Les innovati
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Dans ce contexte, ce rapport revient sur les enjeux de la délimitation et du chiffrage de la fraude fiscale, trop approximatifs et lacunaires aujourd’hui pour favoriser un débat public informé et serein (chapitre I). Il examine ensuite la pertinence et la performance des outils mis en œuvre par l’administration pour détecter la fraude fiscale et bâtir sa stratégie de contrôle (chapitre II). Enfin, il analyse le volet répressif de la lutte contre la fraude fiscale (chapitre III).
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 # Chapitre I
 
@@ -283,7 +270,6 @@ En 2024, les recettes des administrations publiques françaises se sont élevée
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ###### Schéma n° 1 : des prélèvements obligatoires aux recettes fiscales recouvrées par l’administration fiscale en 2024
 
@@ -298,7 +284,6 @@ Cette évolution en courbe est différente de celle des recettes fiscales : alor
 [^12]: 12 L’inflexion entre 2021 et 2022 visible dans le graphique n° 1 correspond pour partie au transfert à la DGFiP de plusieurs taxes et droits : les taxes intérieures de consommation sur l’électricité (TICFE), sur le gaz naturel (TICGN) et sur les charbons, les houilles, les lignites et les cokes (TICC), la TVA à l’importation, le droit annuel de francisation et de navigation (DAFN) et le droit de passeport.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
@@ -316,7 +301,6 @@ Plusieurs phénomènes tenant au comportement des contribuables ont pour conséq
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ###### 1 - Fraude fiscale, optimisation fiscale, aléas de recouvrement, écart fiscal : de quoi parle-t-on ?
 
@@ -337,7 +321,6 @@ Les aléas de recouvrement désignent toutes les situations dans lesquelles l’
 Irrégularités involontaires, fraudes et aléas de recouvrement sont les composantes d’une notion plus large, appelée écart fiscal (« tax gap » selon la terminologie anglo-saxonne). Cette notion, le plus souvent utilisée par les économistes, correspond à la différence entre ce qui devrait être perçu si les textes fiscaux étaient appliqués sans aucun incident et ce qui est effectivement recouvré par l’administration fiscale. L’écart fiscal correspond donc, au-delà de la seule fraude, à l’ensemble du « manque à gagner » lié au non-respect de la législation fiscale.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
@@ -357,7 +340,6 @@ Cela signifie que la séparation entre irrégularités involontaires commises de
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ###### Schéma n° 3 : de la détection des anomalies à la répression de la fraude
 
@@ -376,7 +358,6 @@ Les services de recouvrement sont chargés de recouvrer les impôts dus par les 
 [^15]: 15 Cahier statistique annexé au rapport d’activité de la DGFiP pour 2024.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
@@ -400,7 +381,6 @@ Si le vérificateur n’a détecté aucun manquement du contribuable au cours de
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Dans le cadre de la procédure contradictoire, le contribuable peut répondre à la proposition de rectification par des observations17, auxquelles l’administration est tenue de répondre. Il peut également solliciter l’avis du supérieur hiérarchique du vérificateur, puis un échange avec un cadre de la direction chargée du contrôle fiscal. En dernier lieu, il peut saisir la commission départementale des impôts directs et des taxes sur le chiffre d’affaires, compétente en matière d’imposition des professionnels18. À partir de la réponse aux observations du contribuable et jusqu’à l’échange avec un cadre de la direction, voire parfois jusqu’à la mise en recouvrement19, l’administration peut consentir des atténuations des droits rappelés et des pénalités par la voie d’un règlement d’ensemble, ou des seules pénalités par la voie d’une transaction (cf. chapitre III, I.). Elle peut également répondre favorablement à une demande de sursis à paiement.
 
@@ -413,7 +393,6 @@ Alors que les recettes fiscales brutes recouvrées par la DGFiP ont crû de 44 %
 [^17]: 17 Sauf dans certains cas précisés par l’article 56 du LPF. 18 Ou, selon le motif de la rectification, la commission nationale des impôts directs et des taxes sur le chiffre d’affaires, la commission nationale des taxes aéronautiques, le comité de l’abus de droit fiscal ou le comité consultatif du crédit d’impôt recherche (articles L.59 à 59 D et 64 du LPF). 19 Un règlement d’ensemble peut consister à trouver un accord pendant un contrôle en cours ou sur un contrôle antérieur en phase contentieuse.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
@@ -423,10 +402,8 @@ LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
 Les résultats du contrôle fiscal, au niveau le plus agrégé, sont exprimés par quatre montants : les droits nets rappelés, les taxes et crédits d’impôts non remboursés aux contribuables, les intérêts de retard et les pénalités, et enfin les droits et pénalités liés à la régularisation volontaire des avoirs détenus à l’étranger.
 
-###### Tableau n° 1 : résultats du contrôle fiscal 2015-2024 (en Md€)
-
 <!-- tableau id=p025-t229 pages=25 -->
-Tableau n° 1 : résultats du contrôle fiscal 2015-2024 (en Md€)
+- **Titre** : Tableau n° 1 : résultats du contrôle fiscal 2015-2024 (en Md€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -437,19 +414,16 @@ Tableau n° 1 : résultats du contrôle fiscal 2015-2024 (en Md€)
 | Résultats totaux du contrôle fiscal | 21,19 | 19,47 | 17,90 | 16,15 | 13,87 | 10,22 | 15,66 | 17,64 | 18,49 | 20,05 |
 | Dont régularisation des avoirs détenus à l’étranger | 2,65 | 2,48 | 1,31 | 0,94 | 0,36 | - | - | - | - | - |
 
-* Il s’agit principalement de crédits d’impôt dont l’administration bloque le remboursement en cas de détection de fraude, par exemple, dans le cas d’un carrousel TVA. Source : cahiers statistiques annuels annexés aux rapports d’activité de la DGFiP 2015-2024
+- **Note** : * Il s’agit principalement de crédits d’impôt dont l’administration bloque le remboursement en cas de détection de fraude, par exemple, dans le cas d’un carrousel TVA. Source : cahiers statistiques annuels annexés aux rapports d’activité de la DGFiP 2015-2024
 <!-- /tableau -->
 
 Les rectifications de droits ont progressé de 8 % en euros courants au cours de la période 2015-2024, de 16,1 Md€ à 17,4 Md€, retrouvant en 2024 le niveau de 2015. Cette progression globale est nettement inférieure à celle du total des recettes fiscales encaissées par la DGFiP (44 %) : en réalité, les résultats du contrôle fiscal sont en baisse relative. Après une diminution significative entre 2015 et 2019 (- 35 %), accentuée, au cours de l’année 2020 par la suspension des contrôles sur place, les droits rectifiés ont toutefois repris une tendance ascendante (+ 28 % entre 2021 et 2024). Chaque année, l’impôt sur les sociétés représente le plus gros montant de droits rappelés, devant la TVA et, au cours des années les plus récentes, les droits d’enregistrement.
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
-
-###### Tableau n° 2 : répartition des droits nets rappelés par impôts (2015-2024, en Md€)
 
 <!-- tableau id=p026-t136 pages=26 -->
-Tableau n° 2 : répartition des droits nets rappelés par impôts (2015-2024, en Md€)
+- **Titre** : Tableau n° 2 : répartition des droits nets rappelés par impôts (2015-2024, en Md€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -461,9 +435,9 @@ Tableau n° 2 : répartition des droits nets rappelés par impôts (2015-2024, e
 | Impôts locaux | 0,51 | 0,68 | 0,59 | 0,53 | 0,50 | 0,35 | 0,57 | 0,51 | 0,47 | 0,49 |
 | Autres impôts | 1,50 | 1,61 | 1,29 | 1,07 | 0,92 | 1,00 | 1,30 | 1,24 | 1,37 | 1,19 |
 | Total | 14,61 | 13,68 | 12,38 | 10,78 | 9,53 | 7,13 | 11,06 | 11,95 | 12,63 | 14,04 |
-<!-- /tableau -->
 
-Source : cahiers statistiques annuels annexés aux rapports d’activité de la DGFiP 2015-2024 Note de lecture : du fait de difficultés de suivi statistique, les montants de 2015 à 2017, puis de 2020 excèdent les montants totaux de droits nets rappelés.
+- **Source** : cahiers statistiques annuels annexés aux rapports d’activité de la DGFiP 2015-2024 Note de lecture : du fait de difficultés de suivi statistique, les montants de 2015 à 2017, puis de 2020 excèdent les montants totaux de droits nets rappelés.
+<!-- /tableau -->
 
 Cette répartition des droits rappelés ne peut être lue comme un indicateur du caractère plus ou moins « fraudogène » des impositions en cause : elle reflète à titre principal l’intensité variable du contrôle fiscal, qui est nettement plus forte sur les grandes entreprises, et donc sur l’impôt sur les sociétés.
 
@@ -474,7 +448,6 @@ Enfin, la fraude détectée par l’administration fiscale dans le cadre des con
 Source : Cour des comptes à partir des données de la direction générale des finances publiques
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
@@ -494,7 +467,6 @@ Des arguments peuvent être mobilisés au soutien de chacune des deux hypothèse
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ### II - Chiffrer l’écart fiscal : un retard persistant de la France
 
@@ -509,7 +481,6 @@ Un premier chiffrage a été produit en 1996 dans un rapport sur les fraudes et 
 [^24]: 24 Seul l’écart fiscal touchant la TVA déclarée a fait l’objet d’une estimation récente par une méthode rigoureuse en septembre 2024. Une part de cet écart fiscal, dont l’importance ne peut être appréciée, manque encore : son champ d’étude n’inclut pas à ce jour l’évaluation des activités non déclarées (voir DGFiP Analyses n°7). 25 Charles de Courson et Gérard Léonard, Les fraudes et les pratiques abusives, janvier 1996. 26 Voir pour une description de ces contrôles, au point I.B.2 de ce chapitre.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
@@ -519,19 +490,17 @@ Un rapport produit en 2007 par le Conseil des prélèvements obligatoires (CPO) 
 
 Enfin, le syndicat « Solidaires finances publiques » a commencé à publier en janvier 2013 un rapport récurrent sur la fraude et l’évasion fiscales. La dernière édition de ce rapport, en 2018, concluait à une évaluation de « l’évitement illégal de l’impôt procédant de la fraude et de l’évasion fiscales », correspondant, en réalité à une estimation de l’écart fiscal, comprise entre 80 Md€ et 100 Md€, soit entre 3,5 % et 4,4 % du PIB, ou entre 7,7 % et 9,6 % des prélèvements obligatoires. Reposant sur des données antérieures à 2013, collectées par des professionnels, ce rapport n’explicite toutefois pas de manière détaillée la méthodologie qu’il met en œuvre. Par ailleurs, en associant fraude et évasion fiscale, mais sans désigner son chiffrage comme portant sur l’écart fiscal, il entretient une confusion entre agissements légaux et illégaux.
 
-###### Tableau n° 3 : trois estimations de l’écart fiscal en France
-
 <!-- tableau id=p029-t416 pages=29 -->
-Tableau n° 3 : trois estimations de l’écart fiscal en France
+- **Titre** : Tableau n° 3 : trois estimations de l’écart fiscal en France
 
 | Rapports | En Md€ | En % du PIB | En % des prélèvements obligatoires |
 | --- | --- | --- | --- |
 | Rapport de Courson-Léonard (1996) | Entre 17,4 et 22,7 | Entre 1,4 et 1,8 % | Entre 3,6 et 4,7 % |
 | › Rapport du CPO sur la fraude (2007) | Entre 20,5 et 25,6 | 1,1 à 1,4 % | 2,6 à 3,2 % |
 | ›› Rapport de Solidaires Finances publiques (2018 sur la base des données exploitées en 2013) | Entre 80 et 100 | 3,5 à 4,4 % | 7,7 à 9,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes Note de lecture : les montants d’estimation sont ceux figurant dans les rapports et n’ont pas été actualisés. Les pourcentages fournis permettent d’effectuer les comparaisons.
+- **Source** : Cour des comptes Note de lecture : les montants d’estimation sont ceux figurant dans les rapports et n’ont pas été actualisés. Les pourcentages fournis permettent d’effectuer les comparaisons.
+<!-- /tableau -->
 
 En définitive, les différents travaux disponibles livrent des évaluations divergentes sur des périmètres différents, peu comparables entre elles, et établies par des méthodes fragiles. Décomposées par impôts, les évaluations sont tout aussi disparates, reflétant la diversité des méthodes mises en œuvre et la technicité de l’exercice. On remarque toutefois que, dans les trois évaluations disponibles, l’écart fiscal sur l’impôt sur les sociétés pèse plus lourd dans l’écart fiscal total que le poids de cet impôt dans les recettes, à l’opposé de la TVA.
 
@@ -539,7 +508,6 @@ En définitive, les différents travaux disponibles livrent des évaluations div
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Par ailleurs, et en dépit des objectifs parfois affichés, ces rapports ne parviennent pas à chiffrer la fraude fiscale proprement dite, et offrent plutôt par défaut une estimation de l’écart fiscal. Extrapoler à l’ensemble des contribuables la seule fraude à partir des manquements détectés par l’administration soulève plusieurs difficultés de méthode : d’une part, les fraudes n’étant pas suivies au niveau statistique pour les contrôles sur pièces, se fonder seulement sur les contrôles sur place, qui reposent sur des suspicions de fraude, a pour effet de surestimer le nombre de fraudes dans la population ; d’autre part, se fonder sur les fraudes constatées à l’issue des contrôles suppose de corriger d’autres biais : toutes les fraudes détectées ne donnent pas lieu à l’application de pénalités (voir sur ce point le I.A.2 du chapitre III).
 
@@ -556,7 +524,6 @@ En France, les premiers travaux de chiffrage de l’écart fiscal ont été enga
 [^29]: 29 Internal Revenue Service, Income Tax Gap Compliance Research Estimates for 1973-1981. Un rapport précédent, sorti en 1979, évaluait les revenus non déclarés mais pas les taxes associées éludées. 30 Cour des comptes, La fraude aux prélèvements obligatoires. Évaluer, prévenir, réprimer, communication au Premier ministre, novembre 2019. 31 Ces travaux s’appuient aussi sur le rapport relatif à l’écart entre le montant des recettes réellement perçues et le montant théoriquement attendu en matière de taxe sur la valeur ajoutée remis au Parlement chaque année sur le fondement de l’article 25 de la loi de finances pour 2014. 32 Seuls les manquements détectés dans le cadre des contrôles sur pièces et des contrôles sur place sont analysés.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
@@ -582,7 +549,6 @@ L’écart fiscal ne peut être rigoureusement estimé de manière globale : les
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 En l’espèce, les moyens engagés par la DGFiP, à savoir trois statisticiens chargés, depuis septembre 2024, d’évaluer l’écart fiscal des principales impositions, sont aujourd’hui insuffisants pour rattraper son retard. L’avancement relativement modeste des travaux entrepris depuis 2022 le confirme. La constitution d’outils de productions statistiques robustes, reproductibles et dont la mise à jour pourra être régulière est primordiale. Elle constitue un préalable à tout chiffrage et n’a pas été suffisamment anticipée. Ainsi, si la DGFiP s’est initialement engagée à estimer un écart fiscal sur l’impôt sur les sociétés d’ici la fin de l’année 2025, ces travaux sont à l’heure actuelle au stade de la détermination du champ et des motifs pertinents, et se trouvent entravés par la rénovation de l’outil statistique. De même, alors que les travaux concernant l’impôt sur le revenu devaient également être entamés avant cette échéance, la réflexion prospective est encore en cours, notamment pour disposer de bases de données exploitables et d’une bonne maîtrise des règles de liquidation de l’impôt36. En effet, le caractère progressif de l’impôt sur le revenu et ses modalités de calcul différentes selon les catégories de revenu rend l’estimation de l’écart fiscal pour cette imposition plus ardue que pour un impôt proportionnel comme la TVA. En particulier, la prise en compte, dans une telle estimation, des dispositifs spécifiques à l’impôt sur le revenu français, et peu répandus à l’échelle internationale, tels que le quotient familial37, pourrait entraîner des difficultés supplémentaires.
 
@@ -595,7 +561,6 @@ La DGFiP envisage, parallèlement à ses recherches concernant l’écart fiscal
 [^36]: 36 En 2023, la Cour recommandait d’« établir d’ici à fin 2024, en partenariat avec l’Insee et sur la base des enseignements de l’estimation réalisée sur la fraude à la TVA, une méthodologie et un calendrier pour estimer la fraude fiscale des particuliers sur l’impôt sur le revenu » (Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public thématique, novembre 2023). 37 Le quotient familial est un mécanisme de calcul de l’impôt sur le revenu selon la situation familiale du foyer, en particulier le nombre de personnes à charge. Il permet de réduire l’impôt en tenant compte des charges de famille. Voir sur ce point Cour des comptes, La prise en compte de la famille dans la fiscalité, observations définitives, octobre 2023. 38 Les recettes fiscales collectées par l’administration fiscale au titre de la TVA, de l’impôt sur le revenu et de l’impôt sur les sociétés représentaient près de 70 % des recettes fiscales perçues par la DGFiP en 2024.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA FRAUDE FISCALE : UN PHÉNOMÈNE MAL CERNÉ ET NON CHIFFRÉ
 
@@ -623,7 +588,6 @@ Si ces recherches peuvent présenter un intérêt prospectif, leur portée opér
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ###### 3 - L’enjeu de procéder à des contrôles aléatoires
 
@@ -638,7 +602,6 @@ La mise en place de contrôles aléatoires présente néanmoins des contraintes.
 [^40]: 40 Les taux de rectification tirés des contrôles aléatoires menés dans le cadre de cette expérience – c’est-à-dire la part de ces contrôles qui ont conduit à une rectification – ne sont pas négligeables : ils s’élèvent à 23,7 %, contre 33,6 % pour les contrôles ciblés. Toutefois, les montants moyens rappelés par contrôle sont huit fois moins importants pour les contrôles aléatoires (17 592 €) que pour les contrôles ciblés (131 700 €), ce qui constitue une différence nette. 41 L’OCDE indique dans son rapport Administration fiscale 2024 que 63,8 % des pays interrogés réalisent des contrôles fiscaux aléatoires. Parmi ces États, 56,8 % réalisent ces contrôles pour mesurer l’écart fiscal, 75,7 % pour améliorer le système de gestion des risques, et 51,4 % à des fins de dissuasion (plusieurs réponses sont possibles). 42 Cour des comptes, La fraude aux prélèvements obligatoires. Évaluer, prévenir, réprimer, communication au Premier ministre, novembre 2019.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 # Chapitre II
 
@@ -658,7 +621,6 @@ Enfin, au terme d’une décennie de progrès importants en matière de coopéra
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Ces évolutions importantes ne se sont pas traduites par une progression importante des résultats du contrôle fiscal ou de la détection de la fraude fiscale. Il est en revanche notable que cette relative stagnation est survenue alors que les effectifs affectés au contrôle fiscal ont, selon la DGFiP, diminué de 19 % entre 2015 et 202445.
 
@@ -675,7 +637,6 @@ En dépit de la réduction significative des vérifications générales de compt
 [^45]: 45 La DGFiP souligne que, parallèlement à cette évolution des effectifs, le rendement du contrôle fiscal a progressé de 1,5 M€ en 2015 à 1,9 M€ en 2024. Cette progression de 27 % est cependant à mettre en regard de la progression plus importante encore des recettes fiscales analysée dans la partie 1. La Cour ne saurait donc en déduire une progression de la productivité des agents affectés au contrôle fiscal. 46 L’expression est utilisée par le directeur général des finances publiques dans une circulaire du 7 janvier 2020. 47 La circulaire du directeur général des finances publiques en date du 5 décembre 2017 indiquait que 10 % des vérifications générales de comptabilité effectuées en 2016 auraient pu faire l’objet d’une procédure plus rapide. 48 Voir sur ce point la circulaire du 5 décembre 2017 précitée. 49 Source : DGFiP, indicateur CF-42. Cet indicateur détermine la part de la programmation consacrée, en nombre de dossiers, aux dossiers à forts enjeux. Les dossiers à forts enjeux sont définis à partir de seuils de droits rappelés, qui diffèrent selon la catégorie de direction (locale ou nationale). Par exemple, au sein des directions locales, un dossier à forts enjeux se définit par des droits dus supérieurs à 67 500 €.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -699,7 +660,6 @@ La réalisation d’un contrôle est toujours précédée d’une phase de déte
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 - les vérificateurs s’appuient par ailleurs sur les renseignements externes, émanant notamment d’autres administrations. Par exemple, une direction locale fait état d’informations transmises par l’Urssaf concernant la découverte de remboursements de frais professionnels fictifs et de rémunérations ou d’avantages en nature non déclarés, l’identification de fausses domiciliations, ainsi que la détection d’activités occultes ;
 
@@ -718,7 +678,6 @@ Ces listes ne constituent pas une programmation nationale des contrôles mais un
 [^50]: 50 Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public thématique, novembre 2023. 51 À l’exception des grandes directions nationales (DVNI, DNVSF, Dnef) qui, si elles peuvent échanger avec le bureau SJCF-1D chargé du croisement de données en masse, disposent en interne des ressources pour effectuer des croisements de données sur leurs portefeuilles respectifs (grandes entreprises, personnes physiques les plus aisées ou médiatiques, détection des fraudes les plus complexes et les plus innovantes).
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -740,7 +699,6 @@ La cible de 50 % a été atteinte en 2022 pour les professionnels : en 2023, 56 
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Le croisement des données en masse étant désormais largement diffusé au sein de l’administration fiscale, l’objectif de 50 % est à présent conçu par l’administration fiscale plutôt comme un plafond que comme un plancher. Elle estime en effet qu’une utilisation excessive de cette technique pourrait conduire à délaisser les autres sources d’information et, in fine, à détériorer la couverture du tissu fiscal. Les agents affectés au contrôle fiscal doivent donc continuer à recourir à l’ensemble des méthodes à leur disposition pour identifier des dossiers à enjeux ou des suspicions de fraude fiscale.
 
@@ -759,7 +717,6 @@ Source : Cour des comptes d’après DGFiP Note de lecture : en 2023, les propos
 [^56]: 56 Cf. Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public thématique, novembre 2023. 57 Le dispositif « Pinel », introduit par la loi de finances pour 2015, offre une possibilité de bénéficier d’une réduction d’impôt sur le revenu à l’occasion d’un investissement locatif si l’investisseur s’engage à louer le logement nu en tant que résidence principale pour une durée minimale de six ans.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -779,7 +736,6 @@ Ainsi, en 2023, un contrôle issu d’une liste générée par un croisement de 
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Le poids relativement réduit des dossiers ayant été initiés à la suite d’un croisement de données en masse dans les recettes du contrôle fiscal interroge, alors que les outils ont atteint une forme de maturité. Aussi, de futures évaluations à échéances régulières et à champs constants pourraient permettre de mesurer avec précision les progrès effectués pour chaque imposition, voire d’identifier les éventuelles limites structurelles auxquelles le croisement de données en masse est confronté.
 
@@ -796,7 +752,6 @@ L’absence, pour l’heure, de généralisation de la facturation électronique
 Si l’usage de la facture électronique a déjà été rendu obligatoire à l’ensemble des fournisseurs du secteur public, la généralisation à venir de cette obligation aux échanges commerciaux interentreprises devrait permettre d’optimiser la programmation des contrôles ciblant les professionnels.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -824,7 +779,6 @@ La Cour a signalé à plusieurs reprises que l’architecture des systèmes info
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Ce diagnostic demeure largement d’actualité, et doit être réitéré compte tenu du développement du croisement de données en masse. En effet, l’optimisation de cet outil nécessite de pouvoir comparer les motifs de programmation, déterminés par l’algorithme, aux motifs effectifs de rectification. Or, la conception en silos des systèmes d’information de l’administration fiscale, globalement fondée sur des applications spécialisées par impôt ou par tâche, rend coûteuse la traçabilité des actions qui ponctuent un dossier de fraude, de la détection d’une anomalie à la rectification, puis au recouvrement des sommes éludées et des éventuelles pénalités.
 
@@ -841,7 +795,6 @@ Quels que soient les progrès effectués, à l’avenir, dans l’exploitation d
 [^64]: 64 CC, décision n° 99-424 DC du 29 décembre 1999.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -861,7 +814,6 @@ Face à une fraude en constante évolution, l’administration fiscale est autor
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 #### A - Des techniques d’enquête de plus en plus puissantes et qui s’adaptent à l’évolution de la fraude
 
@@ -878,7 +830,6 @@ Les aviseurs fiscaux sont des personnes qui dénoncent à l’administration, de
 [^71]: 71 Le montant de l’amende pour tout obstacle à l’accès aux pièces ou documents sur support informatique, y compris distant, à leur lecture ou à leur saisie a été relevé de 10 000 à 50 000 € (article 1735 quater du code général des impôts).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -898,7 +849,6 @@ Les coopérations interministérielles permettent à l’administration fiscale 
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ###### 1 - Des coopérations interministérielles variées
 
@@ -909,7 +859,6 @@ Au-delà de ces échanges au fil de l’eau, l’administration fiscale particip
 [^75]: 75 Tracfin, acronyme pour désigner le service de traitement du renseignement et de l’action contre les circuits financiers clandestins, est le service de renseignement financier français. L’essentiel de son activité consiste à traiter les déclarations de soupçon de blanchiment de capitaux ou de financement du terrorisme transmises par environ 230 000 professionnels (banques, compagnies d’assurance, notaires, casinos, greffiers des tribunaux de commerce, etc.). 76 Le projet de loi relatif à la lutte contre les fraudes sociales et fiscales déposé au Sénat le 14 octobre 2025 vise à renforcer ces échanges d’information. À titre d’illustration, le Gouvernement propose au Parlement d’autoriser des agents relevant du champ de la sécurité sociale à pouvoir accéder à trois fichiers gérés par la DGFiP : « Patuela » (ex « Patrim », retraçant les transactions immobilières), « Ficovie » (recensement des contrats de capitalisation et d’assurance-vie souscrits auprès d’établissements établis en France) et « BNDP » (informations patrimoniales). 77 En l’espèce, après le dépôt de plainte auprès du tribunal judiciaire de Paris, l’intervention de l’office central de lutte contre le travail illégal a permis la saisie de plus de 3 M€ d’avoirs, ainsi que des messageries WhatsApp contenant des informations exploitées par l’administration fiscale, à savoir notamment des données financières et comptables révélant l’utilisation d’un logiciel de facturation non homologué.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -929,7 +878,6 @@ Au total, en 2023, 579 contrôles fiscaux ont été réalisés grâce à des inf
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Une modalité de coopération pourrait cependant encore être approfondie. Il s’agit de l’obligation faite aux magistrats du siège81 comme du parquet de signaler à l’administration fiscale toute suspicion de fraude ou de tentative de fraude fiscale qu’ils auraient pu constater à l’occasion d’une procédure judiciaire, sur le fondement de l’article L. 101 du LPF.
 
@@ -942,7 +890,6 @@ Les relations entre l’autorité judiciaire et l’administration fiscale pourr
 [^81]: 81 Alors que les magistrats du parquet, tel le procureur, exercent l’action publique et requièrent l'application de la loi, les magistrats du siège rendent les décisions. Ces derniers disposent d'un statut spécifique leur garantissant une indépendance renforcée et l'inamovibilité, à la différence des magistrats du parquet, qui ne bénéficient pas de la garantie d’inamovibilité et relèvent de l’autorité hiérarchique du ministère de la justice s’agissant des instructions générales de politique pénale (les instructions individuelles étant prohibées). 82 Le tribunal judiciaire de Paris est le plus grand tribunal de France en nombre de magistrats, et, étant donnée la concentration en Île-de-France de l’activité économique et des patrimoines, instruit et juge des affaires de grande ampleur. C’est la raison pour laquelle l’administration fiscale y a établi physiquement un bureau des liaisons fiscales, afin de faciliter les échanges avec l’autorité judiciaire. 83 La Cour des comptes relève à cet égard que le législateur a adopté la loi du 31 mai 2024 visant à assurer une justice patrimoniale au sein de la famille. Cette dernière prévoit explicitement la possibilité pour un ex-conjoint d’effectuer un recours gracieux auprès de l’administration fiscale pour être déchargé de la solidarité fiscale qui s’exerce à l’encontre des époux ou des partenaires de PACS. Ce dispositif vise en particulier les ex-conjoints qui, bien que solidairement responsables pendant la durée de leur mariage ou de leur PACS, n’avaient pas connaissance de fraudes réalisées par leur conjoint d’alors et n’en avaient pas tiré avantage. 84 95 % des signalements réalisés auprès du bureau des liaisons fiscales étaient jugés exploitables par ce dernier.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -964,7 +911,6 @@ La version « DAC 2 »88 de la directive, adoptée en 2014, a accru les échange
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 La version « DAC 3 »91 de la directive, adoptée en 2015, donne aux administrations accès à une base de rescrits de portée internationale, appelés rulings92, et aux accords préalables sur les prix de transfert conclus entre des entités d’un même groupe et certains États membres93. La consultation de ces données facilite les contrôles des administrations fiscales et en prévient dans une certaine mesure la survenue, les administrations concentrant leurs efforts sur les questions restées ouvertes après cette consultation.
 
@@ -981,7 +927,6 @@ En parallèle de ces échanges automatiques d’information, les administrations
 [^91]: 91 Directive (UE) 2015/2376 du Conseil du 8 décembre 2015 modifiant la directive 2011/16/UE en ce qui concerne l'échange automatique et obligatoire d’informations dans le domaine fiscal. 92 L’adoption de cette directive a suivi la révélation de la pratique fiscale luxembourgeoise des tax rulings, favorable aux grandes entreprises internationales. 93 Pour une description de la pratique des accords préalables aux prix de transfert, voir le chapitre I, B.II.2. 94 Directive (UE) 2016/881 du Conseil du 25 mai 2016. 95 Directive (UE) 2018/822 du Conseil du 25 mai 2018. 96 Directive (UE) 2021/514 du Conseil du 22 mars 2021. 97 Directive (UE) 2023/2226 du Conseil du 17 octobre 2023. 98 Cour des comptes européenne, Échange d’information fiscale dans l’UE : le système est solide, mais sa mise en œuvre laisse à désirer, rapport spécial n° 3, janvier 2021.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -1003,20 +948,17 @@ L’administration française recourt avec parcimonie à ces outils européens d
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
-
-###### Tableau n° 4 : participation de la France aux contrôles multilatéraux (2016-2024)
 
 <!-- tableau id=p054-t136 pages=54 -->
-Tableau n° 4 : participation de la France aux contrôles multilatéraux (2016-2024)
+- **Titre** : Tableau n° 4 : participation de la France aux contrôles multilatéraux (2016-2024)
 
 | Types de contrôles multilatéraux | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contrôles simultanés | 16 | 22 | 13 | 13 | 10 | 8 | 13 |
 | Enquêtes administratives | 0 | 0 | 0 | 0 | 3 | 5 | 5 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Depuis 2022, le groupe de travail AIAC (Advanced International Administrative Cooperation) coordonne une plateforme de collaboration européenne des autorités compétentes des États membres pour développer le contrôle simultané ou conjoint et les enquêtes. L’examen des politiques de prix de transfert de groupes internationaux constitue la majorité des dossiers104, devant la fraude à la TVA intracommunautaire et les domiciliations fiscales des personnes physiques.
 
@@ -1031,7 +973,6 @@ Alors qu’au sein de l’Union européenne, les échanges d’information sont 
 [^104]: 104 Les projets de directive « Business in Europe : Framework for income taxation » dite Befit, ou « Head Offices Tax system for SMEs » dite Hot, qui visent la mise en place, respectivement, de règles communes d’imposition et de méthodes communes d’analyse des prix de transfert, faciliteraient à terme les contrôles multilatéraux au sein de l’Union. 105 Directive n° 2010/24/UE du Conseil du 16 mars 2010. 106 La Dnef a participé en 2024 à un contrôle multilatéral initié en 2019 par les Pays-Bas et associant neuf États membres, portant sur la période de 2015 à 2021. Il visait une plateforme de vente de produits digitaux en téléchargement (notamment des clés d’activation de jeux vidéo) dont une partie était domiciliée en France. L’administration a qualifié cet opérateur de redevable légal de la TVA, et mis en recouvrement près de 2,6 M€ de droits et près de 1,8 M€ de pénalités pour fraude. 107 Les conventions les plus poussées stipulent les modalités de calcul des prix de transfert, des bases ou des taux d’imposition.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 UNE STRATÉGIE DE DÉTECTION ET DE CONTRÔLE PROFONDÉMENT TRANSFORMÉE EN UNE DÉCENNIE
 
@@ -1051,7 +992,6 @@ L’accord multilatéral de l’OCDE sur le pilier II de cette réforme est le p
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Le résultat de l’exercice 2024 sera déclaré dans les 18 mois, soit en juin 2026. Il portera sur la seule activité française des multinationales, sans s’étendre à leur activité internationale comme le prévoyait l’accord de l’OCDE. La DGFiP est chargée d’échanger les informations fiscales découlant de cette réforme avec les pays tiers intéressés. L’exploitation de ces informations devrait conduire à engager de nouveaux contrôles, sous réserve de définir les modalités de coopération les plus appropriées avec ces pays tiers110.
 
@@ -1062,7 +1002,6 @@ Au niveau européen, la proposition de directive « Unshell » ou ATAD 3, qui av
 [^110]: 110 Vecteur potentiel d’une harmonisation fiscale, le pilier II exige de la DGFiP comme des sociétés contrôlées une charge administrative importante. Ce pilier est souvent perçu par les entreprises comme d’une technicité sans équivalent, obligeant à faire évoluer leurs systèmes d’information et à former leurs agents, alors que subsistent diverses incertitudes juridiques pouvant conduire chaque pays à des interprétations divergentes des règles BEPS. 111 Les obligations déclaratives prévues risquaient de doublonner avec celles de la directive 2011/16 « DAC 6 ». 112 Les États membres sont tenus de transposer cette directive au plus tard le 31 décembre 2028 pour une application à compter du 1er janvier 2030.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 # Chapitre III
 
@@ -1086,7 +1025,6 @@ Si le manquement que constate l’administration lui permet de caractériser le 
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Les dix dernières années ont été marquées par l’évolution du volet répressif de la lutte contre la fraude fiscale. Celle-ci a été initialement dictée par un objectif de plus grande sévérité, placé sans ambiguïté au fronton de la loi du 6 décembre 2013 relative à la lutte contre la fraude fiscale et la grande délinquance économique et financière113. Dans un second temps, le législateur a entendu articuler le volet répressif de la lutte contre la fraude fiscale autour d’une distinction claire entre fraude fiscale intentionnelle devant être réprimée plus sévèrement, et irrégularités involontaires ou commises de bonne foi pouvant être rectifiées sans recourir aux procédures et sanctions de l’arsenal anti-fraude.
 
@@ -1101,7 +1039,6 @@ Depuis 2018, l’administration fiscale recherche un nouvel équilibre entre le 
 [^113]: 113 Selon son exposé des motifs : « Conformément aux orientations fixées par le Président de la République, le présent projet de loi comporte plusieurs dispositions majeures, qui traduisent une plus grande sévérité et une plus grande détermination dans cette action, en complément des initiatives qui sont prises ou en préparation pour renforcer l'efficacité des outils de lutte contre l'évasion fiscale aux niveaux national, européen et international. ». 114 Le « verrou de Bercy » est maintenu pour les faits qui ne répondent pas aux critères de gravité justifiant la transmission obligatoire au ministère public : dans ce cas, l’administration fiscale conserve son pouvoir d’appréciation de l’opportunité de déposer plainte ou non, après avis de la commission des infractions fiscales. 115 Note n° 528/2018 du directeur général des finances publiques en date du 12 juillet 2019.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1123,7 +1060,6 @@ Le service de mise en conformité fiscale (SMEC) présente quelques similitudes 
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 #### A - Une baisse inexpliquée du recours aux sanctions exclusives de bonne foi
 
@@ -1140,7 +1076,6 @@ Les pénalités au taux de 40 % correspondent à un « manquement délibéré »
 [^119]: 119 La pénalité de 10 % est appliquée dès le manquement constaté pour les impositions prévues par l’article 1730 du CGI, dont l’impôt sur le revenu (cette majoration n’est pas toujours immédiate : pour les droits de succession, elle s’applique à partir du 13e mois suivant le décès de la personne). Cette majoration peut être évitée par le contribuable s’il réalise une déclaration rectificative ou en fournissant à l’administration des justificatifs dans les trente jours suivant la réception de la lettre de relance, qui relève d’une procédure de règlement amiable. Elle est relevée à 20 % si le contribuable se met en conformité avec ses obligations fiscales dans un délai de 30 jours suivant la réception de la mise en demeure, qui est un acte comminatoire, et à 40 % une fois ce délai passé, voire à 80 % en cas de découverte d’une activité occulte (article 1728 du CGI). Les autres impôts font l’objet de pénalité de retard de 5 % (article 1731 du CGI). 120 Cf. conclusions du rapporteur public Romain Victor sur CE, 25 octobre 2024, Ministre de l’économie et de la souveraineté industrielle et numérique c/ SCI Les Peupliers, n° 473809. 121 Ainsi, le président-directeur-général d’une grande entreprise est regardé comme connaissant nécessairement le régime des plus-values mobilières, de sorte que le manquement aux règles constituant ce régime sera regardé comme délibéré (CE, 26 novembre 1982, n° 24429, 36312). Il en est de même d’un notaire pour ce qui concerne le régime d’imposition des bénéfices non-commerciaux (CE, 28 avril 1982, n° 24488). 122 Voir, pour un exemple, CE, 3 septembre 2008, Sté International Leasure SA, n° 278120.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1164,7 +1099,6 @@ Entre 2015 et 2024, le montant total des pénalités mises en recouvrement a eu 
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ###### Graphique n° 4 : droits rectifiés (y compris taxes et crédits d’impôts non remboursés)
 
@@ -1181,7 +1115,6 @@ Le cas de la DVNI, qui applique d’importants montants de pénalités exclusive
 [^125]: 125 Dans un audit similaire réalisé en 2018, la part des dossiers qui auraient pu se voir appliquer des sanctions exclusives de bonne foi si la détection des potentiels manquements avait été réalisée plus tôt s’élevait à 20 %. 126 Cet audit croise, de manière prudente, deux méthodes. La première consiste à analyser des motifs de rehaussement non sanctionnés sur des échantillons de taille différente. La seconde estime, sur un nombre d’affaires comportant un grand nombre de points de contrôle problématiques mais pas de sanctions, celles qui auraient pu donner lieu à sanctions.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1199,7 +1132,6 @@ Ces sanctions sont aussi moins nombreuses lorsque les contrôles sont allégés 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Une application plus stricte des règles relatives aux sanctions exclusives de bonne foi aurait pour effet de mieux respecter l’intention du législateur de réserver les bénéfices de la « relation de confiance » et de la loi Essoc aux contribuables de bonne foi. Elle conduirait en outre à saisir le parquet pour dénonciation obligatoire à chaque fois que les conditions sont remplies, quelle que soit l’issue de la procédure de rectification obligatoire.
 
@@ -1216,7 +1148,6 @@ Si certaines de ces craintes peuvent paraître justifiées (cf. infra), il ne fa
 [^132]: 132 La consultation de la commission des infractions fiscales, avec avis conforme, est maintenue pour les faits autres que ceux donnant lieu à la transmission automatique au parquet, lorsque l’administration envisage de déposer plainte en présence, soit de dossiers de montants de droits éludés supérieurs à 100 000 € ayant donné lieu à des majorations de 40 % sans réitération de mêmes faits lors de précédents contrôles ; soit de dossiers de montants de droits éludés inférieurs à ce seuil et ayant donné lieu à des majorations.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1238,7 +1169,6 @@ L’exécution de ces règlements d’ensemble par le contribuable n’est pas g
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Pour autant, l’administration fiscale considère que les règlements d’ensemble ne créent pas plus de risque contentieux que toute autre conclusion amiable de la procédure de rectification contradictoire. Cette pratique est par ailleurs reconnue par les autres acteurs institutionnels participant à la lutte contre la fraude. Ainsi, les lignes directrices du procureur de la République financier sur la mise en œuvre de la convention judiciaire d’intérêt public en date du 16 janvier 2023 identifient le règlement d’ensemble comme l’expression d’une résolution du litige fiscal préalable à une telle convention139.
 
@@ -1251,7 +1181,6 @@ Cependant, la DGFiP s’éloigne dans certains cas de sa propre doctrine : les r
 [^139]: 139 Pour plus de détails sur la convention d’intérêt judiciaire public, voir l’encadré en fin de II.C.2 du présent chapitre. 140 Les conclusions qui découlent de l’analyse des prix de transfert font souvent l’objet de divergences d’interprétation qui ne constituent pas nécessairement des fraudes, et qui occasionnent des contestations de la part des entreprises. Or, ce sont souvent ces conclusions qui vont fonder la plupart des rectifications des bases imposables dans les dossiers de dimension internationale, et in fine les rehaussements des impôts dus. 141 À titre d’illustration, le contrôle d’un groupe domicilié en France et doté de filiales maltaises n’a finalement pas donné lieu au rehaussement envisagé initialement, car la démonstration d’une activité occulte en France restait incertaine. Un règlement d’ensemble s’y est substitué, qui a notamment réduit de 40 à 20 % le taux de la pénalité pour manquement délibéré dont étaient assortis les droits rappelés.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1271,7 +1200,6 @@ Le montant annuel moyen des minorations effectuées représente 61 % du montant 
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Plus largement, compte tenu du manque de traçabilité actuel sur les règlements d’ensemble, il n’est pas possible d’apprécier la façon dont cette modalité de conclusion des contrôles est utilisée dans les différentes directions, sauf à étudier chaque dossier ainsi réglé.
 
@@ -1288,7 +1216,6 @@ Les manquements aux règles fiscales peuvent être poursuivis par le juge pénal
 [^145]: 145 Dans son rapport annuel remis au Parlement sur les remises, transactions à titre gracieux et règlements d’ensemble en matière fiscale, la DGFiP précise que le règlement d’ensemble : « peut avoir lieu à partir de la réponse aux observations du contribuable jusqu’à l’interlocution [qui correspond à l’intervention de l’équipe de la direction] et autant que possible avant mise en recouvrement. Un règlement d’ensemble peut également consister à trouver un accord pendant un contrôle en cours ou sur un contrôle antérieur en phase contentieuse ». 146 Voir sur ce point les décisions du Conseil constitutionnel (CC, décision n° 2016-545 QPC du 24 juin 2016, et CC, décision n° 2016-546 QPC du 24 juin 2016) : le Conseil constitutionnel précise que la sanction pénale peut être cumulée avec la sanction administrative, mais que, au regard du principe de nécessité des délits et des peines, un tel cumul ne peut concerner que les « cas les plus graves de dissimulation frauduleuse de sommes soumises à l’impôt ». 147 Voir sur ce point la décision précitée du Conseil constitutionnel : « Les poursuites engagées sur le fondement de l’article 1741 [du code général des impôts] ont un caractère public qui leur confère une exemplarité et une portée dissuasive supplémentaire pour l’ensemble des personnes susceptibles de manquer frauduleusement à leurs obligations fiscales ».
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1316,7 +1243,6 @@ Avant la loi du 23 octobre 2018, la mise en œuvre de la justice pénale était 
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Ce « verrou de Bercy » a fait l’objet de critiques récurrentes, rappelées par la Cour dans un référé du 1er aout 2013151. En particulier, ce dispositif a conduit l’administration à concentrer ses plaintes sur les fraudes « faciles à sanctionner »152 alors que les dépôts de plainte concernant des dossiers complexes, notamment ceux des grandes entreprises et des particuliers « à forts enjeux », étaient rares. En laissant certaines fraudes échapper à la procédure pénale, un tel filtrage fragilisait donc tant l’efficacité du dispositif répressif que son égale application aux contribuables. Toutefois, les parquets, et notamment le parquet national financier (PNF), pouvaient lancer d’office, c’est-à-dire de leur propre initiative, des poursuites pour blanchiment de fraude fiscale ou pour escroquerie153.
 
@@ -1335,16 +1261,13 @@ D’autre part, le « verrou de Bercy » est maintenu pour les faits qui ne rép
 [^151]: 151 Cour des comptes, référé n° 67603 du 1er août 2013. 152 Dans le référé précité, la Cour relevait que près du tiers des plaintes déposées par l’administration fiscale en 2008 visait des entrepreneurs en bâtiment. Ce ratio s’élevait toujours à 30 % au titre de la période 2013-2015, puis à 20 % en 2017, selon le rapport annuel de la commission des infractions fiscales au titre de l’année 2018. 153 En revanche, le dispositif privait le ministère public de la capacité à poursuivre d’office des faits de fraude fiscale. 154 Cependant, un audit interne à la DGFiP souligne que l’objectif répressif n’est pas forcément recherché dans la programmation des contrôles fiscaux de certaines directions locales. Celles-ci n’exploitent pas la potentielle récidive d’un contribuable ayant déjà été sanctionné par une pénalité exclusive de bonne foi à hauteur de 40 % dans les six années qui précèdent. Le retard du projet informatique Pilat, outil unifié de pilotage et d’analyse de la chaîne du contrôle fiscal, dont la mise en service était prévue pour 2022, est à cet égard problématique : en son absence, les priorités diffèrent d’une direction de contrôle fiscal à l’autre.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
 71
 
-###### Tableau n° 5 : les modalités de saisine de l’autorité judiciaire en matière de fraude fiscale avant et après la loi du 23 octobre 2018
-
 <!-- tableau id=p071-t151 pages=71 -->
-Tableau n° 5 : les modalités de saisine de l’autorité judiciaire en matière de fraude fiscale avant et après la loi du 23 octobre 2018
+- **Titre** : Tableau n° 5 : les modalités de saisine de l’autorité judiciaire en matière de fraude fiscale avant et après la loi du 23 octobre 2018
 
 | Montants du rehaussement par l’administration fiscale | Mode de saisine du procureur de la République | Pouvoir discrétionnaire de l’administration fiscale | Nécessité d’un avis conforme de la CIF |
 | --- | --- | --- | --- |
@@ -1353,9 +1276,9 @@ Tableau n° 5 : les modalités de saisine de l’autorité judiciaire en matièr
 | Après la loi du 23 octobre 2018 |  |  |  |
 | › Rappels de droits supérieurs à 100 000 € ; pénalités égales ou supérieures à 40 % des droits | Dénonciation obligatoire par l’administration fiscale | Non | Non |
 | ›› Rappels de droits inférieurs à 100 000 €, ou supérieurs à 100 000 € mais ne comportant pas de pénalités égales ou supérieures à 40 % des droits | Dépôt de plainte par l’administration fiscale | Oui | Oui |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LPF (article L. 228)
+- **Source** : Cour des comptes d’après LPF (article L. 228)
+<!-- /tableau -->
 
 ###### 2 - Une augmentation attendue du nombre de dossiers transmis au ministère public
 
@@ -1365,7 +1288,6 @@ Logiquement, les dossiers transmis au parquet par l’administration fiscale ont
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ###### Graphique n° 6 : évolution du nombre de dossiers de fraude fiscale ayant fait l’objet d’une transmission au parquet (2018-2024)
 
@@ -1380,7 +1302,6 @@ Les plaintes transmises à la suite d’un avis de la commission des infractions
 [^156]: 156 Il est improbable qu’un contrôle sur pièces, seul, débouche sur des rappels de droits supérieurs à 100 000 €. 157 La grande majorité des situations de fraude donnant lieu à des manquements répétés, dont la majoration est de 40 %, ou à des manquements uniques, mais dont la majoration est de plus de 80 % se terminent par des contrôles fiscaux sur place, quand bien même ces fraudes auraient été détectées au départ par un contrôle sur pièces. 158 On note cependant, dans les plaintes transmises après avis conforme de la CIF, une sous-représentation de l’impôt sur les sociétés par rapport aux dénonciations fiscales obligatoires (31 % contre 68 %) et une légère sur-représentation de l’impôt sur le revenu (35 % contre 23 %).
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1388,10 +1309,8 @@ LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION 
 
 La distribution des enjeux financiers des dossiers transmis au parquet est inégale. Pour l’année 2024, concernant les seules dénonciations fiscales obligatoires, les dossiers de moins de 200 000 € de droits, soit environ un tiers des dossiers, totalisaient 67,5 M€ de droits, soit moins de 10 % du total des droits transmis dans ce cadre. À l’autre extrémité de la distribution, les 139 dossiers les plus importants, avec un enjeu financier supérieur à 1 M€ par dossier, représentent 280 M€. Cinq dossiers représentaient à eux seuls plus de 43 M€.
 
-###### Tableau n° 6 : distribution des droits des dossiers transmis à l’autorité judiciaire dans le cadre des dénonciations fiscales obligatoires en 2024 (M€)
-
 <!-- tableau id=p073-t244 pages=73 -->
-Tableau n° 6 : distribution des droits des dossiers transmis à l’autorité judiciaire dans le cadre des dénonciations fiscales obligatoires en 2024 (M€)
+- **Titre** : Tableau n° 6 : distribution des droits des dossiers transmis à l’autorité judiciaire dans le cadre des dénonciations fiscales obligatoires en 2024 (M€)
 
 | Droits rappelés par dossier | Nombre de dossiers › Nombre | Nombre de dossiers › En % | Montant cumulé › En M€ | Montant cumulé › En % |
 | --- | --- | --- | --- | --- |
@@ -1399,9 +1318,9 @@ Tableau n° 6 : distribution des droits des dossiers transmis à l’autorité j
 | De 200 000 € à moins de 500 000 € | 651 | 43 % | 205 M€ | 29 % |
 | De 500 000 € à moins de 1 M€ | 233 | 15 % | 158 M€ | 22 % |
 | Supérieurs à 1 M€ | 139 | 9 % | 280 M€ | 39 % |
-<!-- /tableau -->
 
-Source : DGFiP, retraitement par la Cour des comptes
+- **Source** : DGFiP, retraitement par la Cour des comptes
+<!-- /tableau -->
 
 #### C - Des moyens judiciaires qui demeurent modestes pour traiter les dossiers transmis par l’administration fiscale
 
@@ -1413,7 +1332,6 @@ Source : DGFiP, retraitement par la Cour des comptes
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 De fait, la répression pénale de la fraude fiscale reste marginale et les moyens qui y sont consacrés, modestes. En 2023, sur 4,3 millions d’affaires pénales enregistrées par le parquet, dont 91 % au titre de délits, 108 000 seulement concernaient les matières économique, financière ou sociale, et seules 2 865 portaient sur l’infraction de fraude fiscale à titre principal. Les affaires de fraude fiscale représentent donc 2,7 % des affaires de délinquance économique, financière ou sociale, et une part infinitésimale de l’activité pénale.
 
@@ -1436,7 +1354,6 @@ La plupart des dossiers portés à l’audience par la Junalco ou le PNF sont ju
 [^161]: 161 À la suite de la loi du 13 juin 2025 visant à sortir la France du piège du narcotrafic, la Junalco sera remplacée à compter du 1er janvier 2026 par un parquet national de lutte contre la criminalité organisée (Pnaco) qui disposera de compétences plus élargies que celles de la Junalco. Ce nouveau parquet sera placé, à l’instar du parquet national anti-terrorisme et du parquet national financier, sous l’autorité d’un procureur national de la République, distinct du procureur de la République près le tribunal judiciaire de Paris. 162 Office central de lutte contre la corruption et les infractions financières et fiscales, office national anti-fraude, office central pour la répression de la grande délinquance financière, brigade financière et anti-corruption, brigade nationale des enquêtes économiques.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1454,7 +1371,6 @@ L’augmentation du délai moyen entre la saisine du parquet et la décision de 
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Si le législateur a, par la loi du 23 octobre 2018, étendu la possibilité de recourir aux comparutions sur reconnaissance préalable de culpabilité (CRPC) et aux conventions judiciaires d’intérêt public (CJIP) dans les affaires de fraude fiscale167, la mise en œuvre de ces procédures ne pallie pas les difficultés tenant à la longueur des procédures dans un contexte de moyens limités. En matière de fraude fiscale, les CJIP sont peu nombreuses : elles sont juridiquement réservées à des personnes morales alors que ce sont généralement les personnes physiques responsables des obligations fiscales qui sont poursuivies.168. Ainsi, pas plus de deux CJIP par an ont été conclues entre 2019 et 2023, essentiellement par le PNF sur des affaires complexes et pour des montants significatifs (500 M€ pour Google en juillet 2019, 1,25 Md€ pour McDonald’s en juin 2022). Et si le recours aux CRPC a triplé entre 2019 et 2023, apportant des gains d’efficience, il ne concerne qu’un nombre encore réduit de dossiers de fraude fiscale : à titre d’illustration, les 57 dossiers ayant fait l’objet de cette procédure en 2023 correspondaient à 3 % des dossiers de fraude fiscale transmis au parquet au cours de cette année. Les CRPC restent donc marginales en matière de fraude fiscale, alors qu’elles représentent depuis 2022 le deuxième mode de poursuites correctionnelles pour l’ensemble de la délinquance.
 
@@ -1471,7 +1387,6 @@ La CJIP est ouverte uniquement aux personnes morales, alors que la CRPC peut aus
 [^167]: 167 La possibilité de CJIP était déjà ouverte pour les affaires de blanchiment de fraude fiscale depuis la loi du 9 décembre 2016, dite « Sapin 2 ». 168 Cass. crim., 5 janvier 2017, n° 15-82.435v 169 Parfois également appelées procédures de « plaider-coupable ». 170 Le tribunal correctionnel est la juridiction pénale chargée des délits. Il côtoie trois autres juridictions pénales : le tribunal de police pour les contraventions, la cour criminelle départementale et la cour d'assises pour les crimes.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1493,7 +1408,6 @@ Source : ministère de la justice, retraitement par la Cour des comptes
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Concernant la hausse des classements sans suite pour divers motifs touchant à la difficulté à établir l’infraction, il peut être observé qu’au contraire de la délinquance générale, pour laquelle, en 2023 près de la moitié des affaires étaient classées sans suite pour défaut d’élucidation, les auteurs présumés sont systématiquement connus dans les affaires de fraude fiscale172. L’explication de la proportion modérée d’affaires de fraude fiscale faisant l’objet de poursuites pénales se situe donc sur un autre plan. La qualité des dossiers transmis à l’autorité judiciaire pourrait être un élément explicatif : la majorité des dossiers ne fait plus l’objet d’un examen par la commission des infractions fiscales, et les informations fournies à l’autorité judiciaire dans le cadre des dénonciations fiscales obligatoires sont désormais plus succinctes (cf. supra). Il n’en demeure pas moins que les dossiers transmis à l’autorité judiciaire sont suivis conjointement entre l’administration fiscale et l’autorité judiciaire au niveau de chaque tribunal et que les magistrats peuvent toujours solliciter des éléments complémentaires, notamment au moyen de l’article 142 A du LPF.
 
@@ -1512,7 +1426,6 @@ Ces difficultés s’expliquent en partie par la faiblesse des moyens d’enquê
 [^172]: 172 En matière de fraude fiscale, en particulier à la TVA, l’utilisation de sociétés éphémères peut compliquer l’identification des personnes physiques effectivement bénéficiaires de la fraude. L’ampleur de ce phénomène dans les dossiers dont est saisie l’autorité judiciaire n’est cependant pas connue.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1534,7 +1447,6 @@ La part des condamnations comportant une amende a, quant à elle, connu une haus
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Au vu des délais de jugement et des données disponibles, il est difficile d’interpréter ces évolutions comme une conséquence de la réforme du « verrou de Bercy ». La loi du 23 octobre 2018 n’a pas modifié les peines d’emprisonnement mais a augmenté le montant des amendes encourues pour les porter au double du produit de l’infraction, alors qu’elles étaient auparavant plafonnées à 500 000 € (1 M€ en cas de fraude fiscale aggravée). Le montant moyen des amendes prononcé reste donc inférieur à la fois aux rehaussements de droits notifiés dans les dossiers de fraude fiscale transmis aux parquets175 et aux montants des amendes encourues176.
 
@@ -1549,7 +1461,6 @@ Une étude de l’Insee178, qui n’est disponible que pour l’année 2019, per
 [^175]: 175 En moyenne, 420 000 € pour les dossiers ayant fait l’objet d’une dénonciation fiscale obligatoire, 350 000 € pour les dossiers ayant fait l’objet d’une plainte de l’administration fiscale. 176 En complément de ces amendes, le juge peut prononcer des confiscations, qui viennent alourdir la sanction pénale. Ces peines de confiscation échappent au contrôle de proportionnalité entre le cumul des amendes fiscales et pénales, dans la mesure où elles ne sont pas considérées comme étant de même nature que ces dernières. Les systèmes d’information du ministère de la justice ne consolidant pas ces éléments, il n’est cependant pas possible de porter une appréciation générale quant à leur application. 177 Cf. par exemple CC, décision 2016-545 QPC du 24 juin 2016, M. Alec W. et autre. 178 Insee, « Vols sans violence » in Sécurité et société, 9 décembre 2021.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 LA RÉPRESSION DE LA FRAUDE FISCALE : UNE PRIORITÉ ACCORDÉE À LA RÉSOLUTION AMIABLE
 
@@ -1566,7 +1477,6 @@ Au regard de ces constats, la Cour observe que si la réforme du « verrou de Be
 [^179]: 179 Le projet de loi relatif à la lutte contre la fraude fiscale et sociale déposé le 14 octobre 2025 sur le bureau du Sénat prolonge cette volonté répressive. Il propose ainsi au Parlement de réhausser les peines d’emprisonnement et d’amende encourues pour les personnes proposant des instruments ou services permettant de faciliter la fraude fiscale.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ## Conclusion générale
 
@@ -1588,7 +1498,6 @@ Les fraudes les plus graves peuvent également faire l’objet de sanctions pén
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Face à cette situation, il convient que l’autorité judiciaire et l’administration fiscale dressent un bilan de la réforme portée par la loi du 23 octobre 2018 pour identifier précisément les raisons qui ont conduit à ce que la réponse pénale soit proportionnellement moins répressive aujourd’hui qu’il y a dix ans.
 
@@ -1607,7 +1516,6 @@ Au terme de ce travail de synthèse, tout en rappelant les 25 recommandations qu
 \4. Réaliser en 2026 un bilan de la réforme du « verrou de Bercy » portée par la loi du 23 octobre 2018 (ministre de la justice, ministre de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique).
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 85
 
@@ -1617,12 +1525,10 @@ AIAC ............. Advanced International Administrative Cooperation ATAD ......
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 Micaf ............. Mission interministérielle de coordination anti-fraude OCDE ............ Organisation de coopération et de développement économiques OCRGDF....... Office central pour la répression de la grande délinquance financière OCLCIFF ...... Office central de lutte contre la corruption et les infractions financières et fiscales Onaf ............... Office national anti-fraude PACS ............. Pacte civil de solidarité PIB ................ Produit intérieur brut PME .............. Petite et moyenne entreprise PNACO ......... Parquet national anticriminalité organisée PNF ............... Parquet national financier QPC ............... Question prioritaire de constitutionnalité SCI ................ Société civile immobilière SJCF .............. Service de la sécurité juridique et du contrôle fiscal SME .............. Small and medium enterprise STDR ............ Service de traitement des déclarations rectificatives TVA .............. Taxe sur la valeur ajoutée UE ................. Union européenne Urssaf ............ Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales VAT .............. Value added tax
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ## Annexes
 
@@ -1630,7 +1536,6 @@ Annexe n° 1 : rappel des recommandations formulées par la Cour dans ses derni�
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ##### Annexe n° 1 : rappel des recommandations formulées par la Cour dans ses dernières communications sur la fraude fiscale
 
@@ -1657,7 +1562,6 @@ La Cour invite le ministère de l’économie, des finances et de la souverainet
 \6. Veiller à ce que les procédures de recrutement et de mutation permettent de valoriser les métiers et les compétences spécifiques à la lutte contre la fraude fiscale au sein de le DGFiP.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ANNEXES
 
@@ -1701,7 +1605,6 @@ et des DDFiP du Doubs et de la Nièvre
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 La direction nationale des vérifications internationales
 
@@ -1730,7 +1633,6 @@ Orientation n°5 : Sécuriser les outils informatiques de la DVNI
 \6. Sécuriser l’emploi des logiciels d’initiative locale et les outils non propriétaires de la DVNI (DGFiP).
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ANNEXES
 
@@ -1756,7 +1658,6 @@ Source : Cour des comptes à partir des travaux de l’OCDE
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ###### II) L’utilité multiple des contrôles aléatoires
 
@@ -1775,7 +1676,6 @@ Source : Brian Erard et Jonathan Feinstein, 2011, Internal Revenue Service Note 
 La méthode britannique élabore son correctif à l’issue de plusieurs cycles d’évaluation, par consensus d’un panel d’experts, à défaut de trouver une méthode objective. Le Royaume-Uni a également utilisé pendant plusieurs décennies les multiplicateurs dérivés des travaux des États-Unis. Or, la valeur de ces correctifs dépend étroitement de la complexité et des spécificités de chaque régime fiscal : la reprise des multiplicateurs américains comporte nécessairement des limites.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La lutte contre la fraude fiscale - décembre 2025 -->
 
 ANNEXES
 

@@ -34,17 +34,15 @@ errata: []
 
 ## Infographies
 
-###### Évaluation du coût des dépenses fiscales pour l’année 2019 (Md€)
-
 <!-- tableau id=p002-t241 pages=2 -->
-Évaluation du coût des dépenses fiscales pour l’année 2019 (Md€)
+- **Titre** : Évaluation du coût des dépenses fiscales pour l’année 2019 (Md€)
 
 |  | Évaluation du PLF 2019 | Évaluation révisée du PLF 2020 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 98,19 | 99,40 | \+ 1,20 |
-<!-- /tableau -->
 
-Source : annexes Voies et moyens (tome II) des PLF pour 2019 et 2020
+- **Source** : annexes Voies et moyens (tome II) des PLF pour 2019 et 2020
+<!-- /tableau -->
 
 ###### Décomposition du chiffrage du coût des dépenses fiscales pour l’année 2019 (Md€)
 
@@ -163,17 +161,15 @@ Les 468 dispositions fiscales dérogatoires recensées dans l’annexe au PLF po
 
 Le PLF pour 2019 estimait à 98,19 Md€ le coût total des dépenses fiscales en 2019. Dans le PLF pour 2020, ces dépenses sont réévaluées à 99,40 Md€, soit une hausse de 1,20 Md€.
 
-###### Évaluation du coût des dépenses fiscales pour l’année 2019 (Md€)
-
 <!-- tableau id=p009-t369 pages=9 -->
-Évaluation du coût des dépenses fiscales pour l’année 2019 (Md€)
+- **Titre** : Évaluation du coût des dépenses fiscales pour l’année 2019 (Md€)
 
 |  | Évaluation du PLF 2019 | Évaluation révisée du PLF 2020 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 98,19 | 99,40 | \+ 1,20 |
-<!-- /tableau -->
 
-Source : PLF pour 2019 et 2020
+- **Source** : PLF pour 2019 et 2020
+<!-- /tableau -->
 
 Depuis 2016, le chiffrage du coût des dépenses fiscales en année n est systématiquement sous-évalué, en moyenne de 1,76 Md€ à périmètre courant, comparé au chiffrage en année n + 1. Les missions comportant les mesures les plus couteuses concentrent naturellement les écarts les plus importants.
 
@@ -182,10 +178,8 @@ Le chiffrage en n + 2 pour 2019 n’est pas encore connu. En 2017, le chiffrage 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### Le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2017, 2018 et 2019
-
 <!-- tableau id=p010-t206 pages=10 -->
-Le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2017, 2018 et 2019
+- **Titre** : Le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2017, 2018 et 2019
 
 | En Md€ | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -194,9 +188,9 @@ Le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2017, 20
 | révision année n +2 | \+ 0,45 | -1,19 | n.c. |
 | écart total d’estimation | \+ 3,55 | - 0,83 | n.c. |
 | chiffrage final | 93 ,43 | 98,98 | n.c. |
-<!-- /tableau -->
 
-Source : PLF pour 2017, 2018, 2019 et 2020
+- **Source** : PLF pour 2017, 2018, 2019 et 2020
+<!-- /tableau -->
 
 La révision du coût des dépenses fiscales pour 2018 dans le PLF pour 2020, est due à une mesure exceptionnelle de périmètre portant sur les dépenses fiscales relatives aux taux réduits de TVA à hauteur de 3,53 Md€, sensiblement supérieure aux hausses induites par des changements de méthode (1,02 Md€), une révision de l’évolution spontanée (1,27 Md€) et des mesures nouvelles (0,05 Md€).
 
@@ -382,19 +376,17 @@ Le coût estimé des dépenses fiscales s’établit à 4,3 % du PIB en 2019, le
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Coût des dépenses fiscales depuis 2013
-
 <!-- tableau id=p020-t194 pages=20 -->
-Coût des dépenses fiscales depuis 2013
+- **Titre** : Coût des dépenses fiscales depuis 2013
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,1 | 78,3 | 85,1 | 87,6 | 93,4 | 98,9 | 99,4 |
 | Coût (% PIB) | 3,4 | 3,6 | 3,9 | 3,9 | 4,1 | 4,3 | 4,3 |
 | Coût (% RFN) | 25,4 | 28,5 | 30,4 | 30,8 | 31,6 | 33,5 | 35,7 % |
-<!-- /tableau -->
 
-Source : PIB courant, PLF pour 2014 à 2020, * chiffrage PLF pour 2020
+- **Source** : PIB courant, PLF pour 2014 à 2020, * chiffrage PLF pour 2020
+<!-- /tableau -->
 
 ##### 1.2.1. Le CICE, transformé en allègement de cotisations sociales, amorce sa sortie du champ des dépenses fiscales
 
@@ -430,18 +422,16 @@ Hors CICE, les dépenses fiscales ont progressé de 8 Md€ depuis 201431, soit 
 
 Après une relative stabilité en 2014 et 2015, la hausse du coût des dépenses fiscales hors CICE a eu tendance à s’accentuer en 2016, 2017 et 2018, avant de se stabiliser à nouveau en 2019 (+ 0,75% seulement entre 2018 et 2019 selon le PLF 2020).
 
-###### Progression des dépenses fiscales hors CICE
-
 <!-- tableau id=p022-t344 pages=22 -->
-Progression des dépenses fiscales hors CICE
+- **Titre** : Progression des dépenses fiscales hors CICE
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Montant hors CICE (Md€) | 71,9 | 72,7 | 74,7 | 77,7 | 79,6 | 80,2 |
 | Variation (%) | - 0,33 | 1,16 | 2,77 | 3,99 | 2,44 | 0,75 |
-<!-- /tableau -->
 
-Source : PLF 2015 à 2020, retraitement Cour des comptes * données PLF pour 2020
+- **Source** : PLF 2015 à 2020, retraitement Cour des comptes * données PLF pour 2020
+<!-- /tableau -->
 
 ###### Évolution des dépenses hors CICE entre 2018 et 2019
 
@@ -481,25 +471,21 @@ Source : PLF 2015 à 2020, retraitement Cour des comptes * données PLF pour 202
 
 Le nombre de dépenses fiscales ayant eu un impact budgétaire en 2019 est estimé à 44136 par l’administration.
 
-###### Évolution du nombre de dépenses fiscales recensées
-
 <!-- tableau id=p024-t314 pages=24 -->
-Évolution du nombre de dépenses fiscales recensées
+- **Titre** : Évolution du nombre de dépenses fiscales recensées
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de dispositifs | 464 | 460 | 453 | 449 | 451 | 457 | 474 | 468 |
 | avec un impact budgétaire | 433 | 432 | 431 | 438 | 449 | 450 | 441 | 433 |
-<!-- /tableau -->
 
-Source : DLF
+- **Source** : DLF
+<!-- /tableau -->
 
 Le coût des dépenses fiscales est particulièrement concentré : les 15 premiers dispositifs représentent plus de 57,3 % du total estimé pour 2019, soit 56,95 Md€ selon le chiffrage du PLF pour 2020.
 
-###### Les 15 principales dépenses fiscales en 2019 (M€)
-
 <!-- tableau id=p024-t493 pages=24-25 -->
-Les 15 principales dépenses fiscales en 2019 (M€)
+- **Titre** : Les 15 principales dépenses fiscales en 2019 (M€)
 
 | N° DF | Impôt | Dispositif | PLF 2019 | PLF 2020 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -607,10 +593,8 @@ La mission Recherche et enseignement supérieur, ne compte que 15 dispositifs, m
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Coût total par mission dont le montant des dépenses fiscales est supérieur à 1 Md€ (PLF pour 2020)
-
 <!-- tableau id=p028-t206 pages=28 -->
-Coût total par mission dont le montant des dépenses fiscales est supérieur à 1 Md€ (PLF pour 2020)
+- **Titre** : Coût total par mission dont le montant des dépenses fiscales est supérieur à 1 Md€ (PLF pour 2020)
 
 | Mission budgétaire | Coût (Md€) | Nombre |
 | --- | --- | --- |
@@ -625,9 +609,9 @@ Coût total par mission dont le montant des dépenses fiscales est supérieur à
 | Sport, jeunesse et vie associative | 2,91 | 17 |
 | Outre-mer | 5,32 | 32 |
 | Culture | 1,08 | 25 |
-<!-- /tableau -->
 
-Source : PLF pour 2020, DLF
+- **Source** : PLF pour 2020, DLF
+<!-- /tableau -->
 
 À l’inverse, certaines missions comptent un nombre élevé de dépenses fiscales, mais pour un coût plus limité. La mission Culture dénombre ainsi 25 (en 2020 selon PLF 2020) dépenses fiscales, pour un coût chiffré à 1,11 Md€ en PLF pour 2020.
 
@@ -693,10 +677,8 @@ La LPFP 2018-2022 rompt avec cette logique : son article 20 fixe aussi un plafon
 
 Les recettes fiscales nettes s’élevant à 295,4 Md€, le rapport au titre de 2018 s’établit ainsi à 25,1 %45, ce qui respecte le plafond fixé dans la LPFP.
 
-###### Évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en % et en Md€)
-
 <!-- tableau id=p032-t286 pages=32 -->
-Évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en % et en Md€)
+- **Titre** : Évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en % et en Md€)
 
 | Année | 2018 | 2019 | 2020* | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -886,19 +868,17 @@ Pour la mission Sport, jeunesse et vie associative, il n'y a pas eu de travaux s
 
 Les dépenses fiscales en faveur de la Corse (mesures n°730306, taux particuliers applicables à divers produits et services consommés ou utilisés en Corse et n°210305, crédit d'impôt pour investissement en Corse), connaissent une augmentation sensible depuis plusieurs années. La mesure n°730306 dont le coût évalué à 210 M€ et le nombre de bénéficiaires à 10 000 pour l’année 2019 par le PLF 2020 n’a jamais fait l’objet d’une évaluation par le ministère de la Cohésion des territoires. La pertinence de ces dépenses fiscales ne fait toujours pas l’objet d’évaluation malgré les recommandations réitérées de la Cour54. La dernière évaluation, toujours évoquée en réponse par l’administration, remonte au rapport du comité d’évaluation des dépenses fiscales et des niches sociales de juin 2011 qui avait pourtant mis en doute leur efficacité.
 
-###### Dépenses fiscales de plus de 500 M€ jamais évaluées55
-
 <!-- tableau id=p042-t380 pages=42 -->
-Dépenses fiscales de plus de 500 M€ jamais évaluées55
+- **Titre** : Dépenses fiscales de plus de 500 M€ jamais évaluées55
 
 | Numéro de la mesure | Description | Coût/ bénéficiaires | Mission |
 | --- | --- | --- | --- |
 | 820203 | Tarif réduit de TICFE consommée sur des sites industriels électro-intensifs où sont exploitées des installations industrielles et pour l’électricité consommée par des entreprises industrielles électro intensives exploitant des installations industrielles. | 1035 M€/non déterminé | Économie |
 | 730221 | Taux de 10 % applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques | 2982 M€/non déterminé | Économie |
 | 730223 | Taux de 5,5 % pour les travaux d’amélioration de la qualité énergétique des locaux à usage d’habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés | 1200 M€/315 000 | Cohésion des territoires |
-<!-- /tableau -->
 
-Source : PLF 2020 Tome II
+- **Source** : PLF 2020 Tome II
+<!-- /tableau -->
 
 [^54]: 54 Cour des comptes, NEB 2018, mission Politiques des territoires 55 Aucune évaluation recensée par l’IGF dans son rapport de juin 2019 précité qu’il s’agisse de travaux des inspections, de la Cour ou du Parlement.
 
@@ -1122,10 +1102,8 @@ Recommandation n° 4 : à l’image de la charte de budgétisation qui s’appli
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### Annexe n° 1 : Extrait du programme d’évaluation présenté lors de l’examen du PLF 2020
-
 <!-- tableau id=p056-t204 pages=56 -->
-Annexe n° 1 : Extrait du programme d’évaluation présenté lors de l’examen du PLF 2020
+- **Titre** : Annexe n° 1 : Extrait du programme d’évaluation présenté lors de l’examen du PLF 2020
 
 | Programme d'évaluation des dépenses fiscales 2020-2023 | Programme d'évaluation des dépenses fiscales 2020-2023 | Programme d'évaluation des dépenses fiscales 2020-2023 |
 | --- | --- | --- |

@@ -308,10 +308,8 @@ L’autre caractéristique essentielle de la mission Santé réside dans le fait
 
 ### 1.1 Un schéma d’exécution qui présente en 2015 d’importantes similitudes avec l’exercice 2014
 
-##### Tableau n° 1 : Exécution des crédits de la mission en 2015
-
 <!-- tableau id=p014-t303 pages=14 -->
-Tableau n° 1 : Exécution des crédits de la mission en 2015
+- **Titre** : Tableau n° 1 : Exécution des crédits de la mission en 2015
 
 | En € | Programme 204 › AE | Programme 204 › CP | Programme 183 › AE | Programme 183 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -326,9 +324,9 @@ Tableau n° 1 : Exécution des crédits de la mission en 2015
 | Fonds de concours et att. produits | 9 653 500 | 9 653 500 |  |  | 9 653 500 | 9 653 500 |
 | Total des crédits disponibles | 503 631 254 | 478 073 704 | 774 002 735 | 774 002 735 | 1 277 633 989 | 1 252 076 440 |
 | Crédits consommés | 502 474 728 | 477 616 537 | 773 909 427 | 773 909 427 | 1 276 384 156 | 1 251 525 965 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 #### 1.1.1 D’importantes minorations de crédits sur le programme 204
 
@@ -357,10 +355,8 @@ L’exécution 2015 présente des similitudes avec l’exécution 2014 :
 
 -l’enveloppe de crédits affectée au programme 183 a dû être largement revue à la hausse en cours d’exercice (bien que dans une moindre proportion qu’en 2014), afin de tenir compte de la dynamique de la dépense d’AME de droit commun ; - le programme 204 a subi d’importantes annulations de crédits (d’une ampleur néanmoins plus limitée qu’en 2014), visant à assurer l’équilibre général des décrets d’avance et le respect de la norme de dépenses.
 
-##### Tableau n° 2 : Programmation et exécution comparée 2014 et 2015
-
 <!-- tableau id=p015-t588 pages=15 -->
-Tableau n° 2 :  Programmation et exécution comparée 2014 et 2015
+- **Titre** : Tableau n° 2 :  Programmation et exécution comparée 2014 et 2015
 
 | Crédits de paiement (CP) | programme 204 › 2014 | programme 204 › 2015 | programme 183 › 2014 | programme 183 › 2015 | mission › 2014 | mission › 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -381,10 +377,8 @@ Les crédits consommés sur le programme 183 ont connu une augmentation de 1,8% 
 
 Les crédits consommés sur le programme 204 ont connu une nette diminution (-24%), qui résulte des évolutions du périmètre du programme. Les transferts de charges opérés par le PLF 2015 minorent de 152,97 M€ les crédits portés par le programme, comme le montre le tableau ci-après.
 
-##### Tableau n° 3 : Impact en CP des mesures de périmètre et transferts de compétences
-
 <!-- tableau id=p016-t348 pages=16 -->
-Tableau n° 3 : Impact en CP des mesures de périmètre et transferts de compétences
+- **Titre** : Tableau n° 3 : Impact en CP des mesures de périmètre et transferts de compétences
 
 | Mesure ou transfert | Impact en CP (en M€) |
 | --- | --- |
@@ -394,23 +388,21 @@ Tableau n° 3 : Impact en CP des mesures de périmètre et transferts de compét
 | Transfert sur le programme 204 des frais de jury de certifications sanitaires | \+ 3,9 |
 | Transfert à l’assurance maladie du financement des CIDDIST | \+ 2, 4 |
 | Total | - 150,6 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 L’évolution des crédits du programme 204 entre l’exécution 2014 et 2015 est quasiment stable à périmètre constant.
 
-##### Tableau n° 4 : Évolution des CP du programme 204 à périmètre constant
-
 <!-- tableau id=p016-t609 pages=16 -->
-Tableau n° 4 : Évolution des CP du programme 204 à périmètre constant
+- **Titre** : Tableau n° 4 : Évolution des CP du programme 204 à périmètre constant
 
 | Crédits de paiement (CP) | 2014 2015 (périmètre PLF 2015) | 2015 (périmètre constant) |
 | --- | --- | --- |
 | Crédits consommés | 629,97 477,62 | 628,22 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION SANTÉ 17 -->
@@ -497,17 +489,15 @@ Il convient néanmoins de souligner quelques progrès par rapport aux exercices 
 <!-- p. 21 -->
 <!-- entete-page: MISSION SANTÉ 21 -->
 
-##### Tableau n° 5 : Montants de CP ouverts pour le programme 183 par les LFR (en M€)
-
 <!-- tableau id=p021-t196 pages=21 -->
-Tableau n° 5 : Montants de CP ouverts pour le programme 183 par les LFR (en M€)
+- **Titre** : Tableau n° 5 : Montants de CP ouverts pour le programme 183 par les LFR (en M€)
 
 | 2013 | 2014 | 2015 |
 | --- | --- | --- |
 | 156 | 155,1 | 87,6 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### Programme 204
 
@@ -562,10 +552,8 @@ Dans le cas du programme 204, le taux de 8% a été appliqué à l’ensemble de
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-##### Tableau n° 6 : Réserve de précaution initiale du programme 204
-
 <!-- tableau id=p024-t180 pages=24 -->
-Tableau n° 6 :   Réserve de précaution initiale du programme 204
+- **Titre** : Tableau n° 6 :   Réserve de précaution initiale du programme 204
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -573,18 +561,16 @@ Tableau n° 6 :   Réserve de précaution initiale du programme 204
 | › Réduction au titre des dépenses de personnel des opérateurs | - 9 772 976 € | - 9 772 976 € |
 | › Application dérogatoire de la réduction au titre des dépenses de personnel pour l’agence de Wallis et Futuna | -1 141 496 € | - 1 141 796€ |
 | › Mise en réserve 2015 initiale | 30 172 904 € | 30 172 904 € |
-<!-- /tableau -->
 
-Source : DRICE
+- **Source** : DRICE
+<!-- /tableau -->
 
 S'agissant  de la ventilation de cette réserve, elle a été répartie sur l'ensemble des dispositifs, à l’exception de l’EPRUS : le montant de la mise en réserve appliqué à cette agence a en effet été diminué de 666 666 €, diminution compensée par une augmentation équivalente de la réserve de précaution appliquée à 1'ABM9. L’opération n'a eu aucune incidence sur le montant total de la réserve de précaution.
 
 L’évolution de la réserve initiale en cours de gestion est résumée dans le tableau suivant :
 
-##### Tableau n° 7 : Gestion de la réserve du programme 204
-
 <!-- tableau id=p024-t462 pages=24 -->
-Tableau n° 7 :   Gestion de la réserve du programme 204
+- **Titre** : Tableau n° 7 :   Gestion de la réserve du programme 204
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -612,18 +598,16 @@ S'agissant de  la ventilation  de la réserve de précaution, l'AME « soins urg
 
 L’évolution de la réserve initiale en cours de gestion est résumée dans le tableau suivant :
 
-##### Tableau n° 8 : Gestion de la réserve du programme 183
-
 <!-- tableau id=p025-t362 pages=25 -->
-Tableau n° 8 :  Gestion de la réserve du programme 183
+- **Titre** : Tableau n° 8 :  Gestion de la réserve du programme 183
 
 | En € | AE | CP |
 | --- | --- | --- |
 | Réserve initiale | 54 914 018 | 54 914 018 |
 | Dégel de la réserve | 54 914 018 | 54 914 018 |
-<!-- /tableau -->
 
-Source : Cour, d’après les informations de la DFAS
+- **Source** : Cour, d’après les informations de la DFAS
+<!-- /tableau -->
 
 #### 1.3.2 De nombreux mouvements de crédits
 
@@ -648,10 +632,8 @@ M€, correspondant pour l’essentiel au montant versé par les banques SFIL et
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### Tableau n° 9 : Mouvements de crédits du programme 204
-
 <!-- tableau id=p026-t180 pages=26 -->
-Tableau n° 9 : Mouvements de crédits du programme 204
+- **Titre** : Tableau n° 9 : Mouvements de crédits du programme 204
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -674,10 +656,8 @@ Source Cour, d’après les informations de la DFAS
 
 Pour le programme 183, les projections actualisées ont conduit à solliciter une ouverture de crédits en LFR à hauteur de 87,7 M€ afin de compléter la dotation relative à l’AME de droit commun, qui s’est élevée au total à 722 M€ (sur 774 M€ de crédits ouverts pour l’ensemble du programme).
 
-##### Tableau n° 10 : Mouvements de crédits du programme 183
-
 <!-- tableau id=p026-t510 pages=26 -->
-Tableau n° 10 : Mouvements de crédits du programme 183
+- **Titre** : Tableau n° 10 : Mouvements de crédits du programme 183
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -726,18 +706,16 @@ Le taux de consommation de l’AME de droit commun est dépourvu de significatio
 
 En 2015, 2016 et 2017, les plafonds de crédits alloués à la mission Santé, hors contribution du budget général au compte d’affectation spéciale « Pensions », hors charge de la dette et hors remboursements et dégrèvements, ne peuvent, à périmètre constant, excéder les montants suivants, exprimés en milliards d’euros :
 
-##### Tableau n° 11 : Plafonds fixés par la LPFP
-
 <!-- tableau id=p028-t356 pages=28 -->
-Tableau n° 11 :  Plafonds fixés par la LPFP
+- **Titre** : Tableau n° 11 :  Plafonds fixés par la LPFP
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Mission Santé | 201411 | 2015 | 2016 | 2017 |
 | Plafond CP (en Md€) | 1,17 | 1,2 | 1,22 | 1,23 |
-<!-- /tableau -->
 
-Source : LPFP
+- **Source** : LPFP
+<!-- /tableau -->
 
 La loi de finances initiale pour 2014 fixait le montant des CP à 1 201 495 674 €, un montant compatible, à 1 M€ près, avec la trajectoire définie par la LPFP.
 
@@ -748,19 +726,17 @@ Cependant, les crédits ouverts en LFR ont permis, en 2015 comme en 2014, une co
 <!-- p. 29 -->
 <!-- entete-page: MISSION SANTÉ 29 -->
 
-##### Tableau n° 12 : Réalisation
-
 <!-- tableau id=p029-t180 pages=29 -->
-Tableau n° 12 :  Réalisation
+- **Titre** : Tableau n° 12 :  Réalisation
 
 |  | 2015 |
 | --- | --- |
 | Plafond LPFP | 1 200 M€ |
 | › CP consommés | 1 251 M€ |
 | › Insuffisance annuelle « AME de droit commun » vis-à-vis de la CNAMTS | 12,5M€ |
-<!-- /tableau -->
 
-Source : Cour, à partir d’informations DFAS
+- **Source** : Cour, à partir d’informations DFAS
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -771,10 +747,8 @@ Les dépenses de personnel de la mission étant supportées par le programme 124
 
 Depuis 2012, la structure de ces dépenses a été modifiée : les crédits alloués aux ARS sur l’action 18 « projets régionaux de santé » du programme 204, transitent désormais par le FIR et n’apparaissent plus comme une subvention pour charges de service public, mais comme une dépense d’intervention.
 
-##### Tableau n° 13 : Dépenses 2015 (LFI) par titre et catégorie (en CP)
-
 <!-- tableau id=p030-t351 pages=30 -->
-Tableau n° 13 :  Dépenses 2015 (LFI) par titre et catégorie (en CP)
+- **Titre** : Tableau n° 13 :  Dépenses 2015 (LFI) par titre et catégorie (en CP)
 
 | CP en € | Catégorie | Programme 204 | Programme 183 | Mission |
 | --- | --- | --- | --- | --- |
@@ -787,9 +761,9 @@ Tableau n° 13 :  Dépenses 2015 (LFI) par titre et catégorie (en CP)
 |  | 64 Transferts aux autres collectivités | 187 498 882 | 0 | 187 498 882 |
 |  | Total titre 6 | 189 398 882 | 686 425 230 | 875 824 112 |
 | Total |  | 515 070 444 | 686 425 230 | 1 201 495 674 |
-<!-- /tableau -->
 
-Source : PAP 2016
+- **Source** : PAP 2016
+<!-- /tableau -->
 
 En 2015, le titre 6 représente ainsi 72 % des dépenses de l’exercice. Si l’on y ajoute les subventions pour charges de service public versées aux opérateurs, on constate que les « transferts » représentent la quasi-totalité (98%) de la mission Santé.
 
@@ -845,9 +819,9 @@ Les moyens en personnels de la mission Santé étant - comme ceux des ARS - impu
 | INPES | 128 | 127 | 127 |
 | InVS | 402 | 392 | 392 |
 | Total emplois sous plafond | 2346 | 2299 | 2299 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 Les opérateurs de la mission ont contribué à l’effort de maîtrise de la masse salariale de l’Etat. Sept des huit opérateurs de la mission (les emplois de l’ANSES n’étant pas rattachés à la mission) ont subi une diminution de leur plafond d’emplois,  passé globalement de 2 346 (exécution 2014) à 2 299 (exécution 2014), soit -47 ETP. Seul l’EPRUS a maintenu ses effectifs, l’exception résultant de « l’importance de l’effort déjà demandé à l’agence en 2014 » (-4 ETP). .
 
@@ -860,10 +834,8 @@ Par ailleurs, quatre agences ont pu bénéficier d’une augmentation des effect
 <!-- p. 33 -->
 <!-- entete-page: MISSION SANTÉ 33 -->
 
-##### Tableau n° 15 : Évolution des emplois hors plafond des opérateurs
-
 <!-- tableau id=p033-t178 pages=33 -->
-Tableau n° 15 : Évolution des emplois hors plafond des opérateurs
+- **Titre** : Tableau n° 15 : Évolution des emplois hors plafond des opérateurs
 
 | (en ETPT) Opérateurs de la mission | Exécution 2014 | LFI 2015 |
 | --- | --- | --- |
@@ -897,16 +869,14 @@ Les SCSP allouées aux opérateurs du programme ont été amputées de près de 
 | › INPES | 24 100 000 | 21 195 101 | 24 000 000 | 22 313 309 | 23 791 200 |
 | › InVS | 55 500 000 | 49 469 450 | 54 300 000 | 52 117 403 | 55 652 220 |
 | Total | 315 011 424 | 265 916 296 | 300 994 000 | 271 457 670 | 285 478 599 |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 Le calcul de la réserve de précaution applique la répartition définie par la LFI, pour 2015, soit 0,5% pour les crédits de titre 2 (les frais de personnels) et 8% pour les crédits hors titre 2. L'assiette de référence est le budget prévisionnel approuvé pour 2015. Le montant de la SCSP nette reversée aux opérateurs est de 271,4 M€, qui résulte du calcul résumé par le tableau ci-après.
 
-##### Tableau n° 17 : Calcul de la SCSP nette reversée aux opérateurs
-
 <!-- tableau id=p033-t606 pages=33 -->
-Tableau n° 17 : Calcul de la SCSP nette reversée aux opérateurs
+- **Titre** : Tableau n° 17 : Calcul de la SCSP nette reversée aux opérateurs
 
 |  | Montant en € |
 | --- | --- |
@@ -916,9 +886,9 @@ Tableau n° 17 : Calcul de la SCSP nette reversée aux opérateurs
 | Transfert | 0,72 |
 | SCSP complémentaires à l’ANSèS et à l’ANSM | 1,63 |
 | SCSP nette | 271,46 |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -931,10 +901,8 @@ Certains opérateurs ont également bénéficié de compléments de SCSP au cour
 
 Le titre 3 est dominé par la catégorie 32, qui regroupe les subventions pour charges de service public versées aux huit opérateurs du programme 204. La catégorie 31, celle des dépenses de fonctionnement, est très réduite, en particulier parce que le programme support 124 dépend d’une autre mission. Elle concerne en 2015 le seul programme 204, aucun frais de gestion n’ayant été imputé au programme 183.
 
-##### Tableau n° 18 : Evolution des dépenses de fonctionnement
-
 <!-- tableau id=p034-t460 pages=34 -->
-Tableau n° 18 :  Evolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 18 :  Evolution des dépenses de fonctionnement
 
 |  | Exec. 2014 | Exec. 2015 |
 | --- | --- | --- |
@@ -964,10 +932,8 @@ Les dépenses d’intervention du programme 183 sont liées à l’aide médical
 
 Les dépenses du programme 183 ont évolué de la façon suivante :
 
-##### Tableau n° 19 : Evolution des dépenses du programme 183
-
 <!-- tableau id=p035-t429 pages=35 -->
-Tableau n° 19 :  Evolution des dépenses du programme 183
+- **Titre** : Tableau n° 19 :  Evolution des dépenses du programme 183
 
 | Catégorie | Exec. 2013 | Exec. 2014 | PLF 2015 | Exec. 2015 |
 | --- | --- | --- | --- | --- |
@@ -980,9 +946,9 @@ Tableau n° 19 :  Evolution des dépenses du programme 183
 | › FIVA | 0 | 0 | 10 000 000 | 9 200 000 |
 | Total | 1 746 625 | 2 707 610 | 14 900 000 | 11 929 633 |
 | Total des dépenses d’intervention | 743 980 405 | 759 902 939 | 687 554 415 | 773 909 427 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### Les facteurs d’évolution de la dépense
 
@@ -993,10 +959,8 @@ L’évolution de la dépense d’AME de droit commun résulte en premier lieu d
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-##### Tableau n° 20 : évolution du nombre de bénéficiaires et de consommants d’AME de droit commun
-
 <!-- tableau id=p036-t192 pages=36 -->
-Tableau n° 20 :  évolution du nombre de bénéficiaires et de consommants d’AME de droit commun
+- **Titre** : Tableau n° 20 :  évolution du nombre de bénéficiaires et de consommants d’AME de droit commun
 
 |  | Bénéficiaires | Consommants |
 | --- | --- | --- |
@@ -1005,9 +969,9 @@ Tableau n° 20 :  évolution du nombre de bénéficiaires et de consommants d’
 | 30 juin 2015 | 304 924 | 223 657 |
 | 30 sept 2015 | 309 907 | 228 167 |
 | 31 déc 2015 | NC | 233 066 |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 L’augmentation de la dépense a néanmoins été contenue, par rapport au tendanciel, par la mise en œuvre de diverses mesures d’économies :
 
@@ -1024,19 +988,17 @@ Les chiffres d’exécution du programme 183 ne reflètent pas la réalité de l
 
 Si la dette accumulée au titre des exercices précédents a fait l’objet d’un apurement par affectation à la CNAMTS d’une fraction de TVA, l’exécution de l’exercice 2015 a donné lieu à la reconstitution d’une dette de 12,5 M€.
 
-##### Tableau n° 21 : Evolution de la dette de l’Etat vis-à-vis de la CNAMTS
-
 <!-- tableau id=p037-t297 pages=37 -->
-Tableau n° 21 :  Evolution de la dette de l’Etat vis-à-vis de la CNAMTS
+- **Titre** : Tableau n° 21 :  Evolution de la dette de l’Etat vis-à-vis de la CNAMTS
 
 | Sommes dues par l'Etat à la CNAMTS au titre de l'AME (en M€) | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Insuffisance annuelle | 21,2 | 32,5 | 12,9 | 5,7 | 12,5 |
 | Opération d'apurement |  |  |  |  | -57,3 |
 | Dette cumulée au 31/12 | 6,2 | 38,7 | 51,7 | 57,3 | 12,5 |
-<!-- /tableau -->
 
-Source : Cour, à partir des NEB précédentes
+- **Source** : Cour, à partir des NEB précédentes
+<!-- /tableau -->
 
 Il faut de surcroît noter que seule l’AME de droit commun donne lieu à la comptabilisation d’une dette ; les soins urgents, pour lesquels l’Etat s’acquitte d’un forfait de 40 M€ quel que soit le niveau des dépenses engagées par la CNAMTS16, ne fait pas l’objet d’un système équivalent.
 
@@ -1049,10 +1011,8 @@ Les dépenses d’intervention du programme ont nettement diminué entre 2014 et
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-##### Tableau n° 22 : Evolution des dépenses d’intervention du programme
-
 <!-- tableau id=p038-t177 pages=38 -->
-Tableau n° 22 : Evolution des dépenses d’intervention du programme
+- **Titre** : Tableau n° 22 : Evolution des dépenses d’intervention du programme
 
 | 204 Catégorie | Exec. 2013 | Exec. 2014 | Exec. 2015 |
 | --- | --- | --- | --- |
@@ -1084,10 +1044,8 @@ Tableau n° 22 : Evolution des dépenses d’intervention du programme
 
 A périmètre constant (hors dotations à la HAS, aux ARS au titre de la formation médicale et prêt à l’agence de Wallis-et-Futuna), les dépenses d’intervention du programme apparaissent très stables.
 
-##### Tableau n° 23 : Evolution des dépenses d’intervention à périmètre constant
-
 <!-- tableau id=p038-t500 pages=38 -->
-Tableau n° 23 : Evolution des dépenses d’intervention à périmètre constant
+- **Titre** : Tableau n° 23 : Evolution des dépenses d’intervention à périmètre constant
 
 | Exécution 2013 | Exécution 2014 | Exécution 2015 |
 | --- | --- | --- |
@@ -1105,18 +1063,16 @@ Les 26 ARS ne sont pas des opérateurs de la mission Santé17. Elles bénéficie
 
 L’arrêté du 8 décembre 2015 a fixé le total versé aux ARS via le FIR au titre de la prévention à 114 296 897 €. De surcroît, 9 M€ de crédits ouverts via un fonds de concours ont été versés aux ARS au titre de l’accompagnement des établissements publics de santé dans la sécurisation de leurs prêts structurés.
 
-##### Tableau n° 24 : Evolution des dotations FIR
-
 <!-- tableau id=p039-t256 pages=39 -->
-Tableau n° 24 :  Evolution des dotations FIR
+- **Titre** : Tableau n° 24 :  Evolution des dotations FIR
 
 |  |
 | --- |
 | Exécution  2012 Exécution 2013 Exécution 2014 PLF 2015 Exécution 2015 |
 | 173 392 354 138 084 274 122 286 758 125 235 758 123 346 897 |
-<!-- /tableau -->
 
-Source : DFAS et PAP 2015
+- **Source** : DFAS et PAP 2015
+<!-- /tableau -->
 
 Il convient de souligner à cet égard la diminution continue des crédits de prévention versés aux ARS via le FIR, passés de 173 M€ en exécution 2012 à 114 M€ en exécution 2015. La diminution des crédits entre 2014 et 2015 résulte, selon le ministère, de la création par le PLFSS 2015 (article 47) de centres de dépistage financés par les crédits assurance maladie du FIR, en substitution des centres préexistants financés alternativement par des crédits assurance maladie, des crédits du programme 204 intégrés au FIR ou la dotation globale de décentralisation.
 
@@ -1144,10 +1100,8 @@ S’agissant de l’évaluation de leur efficience et de leur efficacité prévu
 <!-- p. 41 -->
 <!-- entete-page: MISSION SANTÉ 41 -->
 
-##### Tableau n° 25 : Evolution des dépenses fiscales de la mission Santé
-
 <!-- tableau id=p041-t198 pages=41 -->
-Tableau n° 25 :  Evolution des dépenses fiscales de la mission Santé
+- **Titre** : Tableau n° 25 :  Evolution des dépenses fiscales de la mission Santé
 
 | Programme | Mesure | Impôt concerné | Bénéficiaires | 2013 (PAP 2014) | 2014 (PAP 2015) | 2015 (PAP 2016) | 2016 (PAP 2016) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1165,9 +1119,9 @@ Tableau n° 25 :  Evolution des dépenses fiscales de la mission Santé
 |  | Déduction de l'actif successoral des indemnitésliées à un accident ou à une maladie | Droits timbre | Ménages | nc | nc | nc | nc |
 | Total 183 |  |  |  | 583 | 510 | 390 | 394 |
 | Total mission |  |  |  | 2485 | 3393 | 3313 | 3317 |
-<!-- /tableau -->
 
-Source : Cour, à partir des PAP 2015 et 2016
+- **Source** : Cour, à partir des PAP 2015 et 2016
+<!-- /tableau -->
 
 L’évaluation des dépenses fiscales demeure une nécessité. L’effort pourrait porter prioritairement sur les dépenses fiscales dont la justification n’apparaît pas manifeste (taux de TVA réduit pour les prestations de soins des établissements thermaux), qui relèvent de politiques publiques dont la rationalisation apparaît nécessaire ou dont l’adéquation des résultats aux objectifs reste à démontrer (déduction forfaitaire des recettes déclarées par les médecins conventionnels, exonération de la rémunération de la permanence des soins des médecins).
 
@@ -1247,10 +1201,8 @@ Ces objectifs sont déclinés en indicateurs, qui souvent, concernent directemen
 <!-- p. 45 -->
 <!-- entete-page: MISSION SANTÉ 45 -->
 
-##### Tableau n° 26 : Programme 204 - Objectifs, indicateurs, cibles et résultats
-
 <!-- tableau id=p045-t280 pages=45 -->
-Tableau n° 26 :  Programme 204 - Objectifs, indicateurs, cibles et résultats
+- **Titre** : Tableau n° 26 :  Programme 204 - Objectifs, indicateurs, cibles et résultats
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2013 | Cibles › 2014 | Cibles › 2015 | Résultats › 2013 | Résultats › 2014 | Résultats › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1264,19 +1216,17 @@ Tableau n° 26 :  Programme 204 - Objectifs, indicateurs, cibles et résultats
 | › Prévenir et maîtriser les risques sanitaires | 2.1 | Pourcentage d'unité de distribution d'eau alimentant en eau potable plus de 5000 habitants présentant de manière récurrente des dépassements des limites de qualité. | 2 | 1,25 | 2 | 1,5 | 1,25 | ND |
 | › | 2.2 | Nombre de signalements traités en 1h/nombre total de signalements | ND | 2 | 1,5 | NC | NC | ND |
 | › | 2.3 | Délai de traitement des autorisations de mise sur le marchés(AMM) | 130 | 140 | 160 | 150 | 140 | Pas disponible |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 Les objectifs et indicateurs du programme 183 visent à mesurer l’efficacité des dispositifs et la qualité de service associée ainsi que la nature des contrôles réalisés au titre de la lutte contre la fraude. Ils n’ont pas fait l’objet de modifications substantielles pour l’exercice 2015.
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-##### Tableau n° 27 : Programme 183 - Objectifs, indicateurs, cibles et résultats
-
 <!-- tableau id=p046-t192 pages=46 -->
-Tableau n° 27 : Programme 183 - Objectifs, indicateurs, cibles et résultats
+- **Titre** : Tableau n° 27 : Programme 183 - Objectifs, indicateurs, cibles et résultats
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2013 | Cibles › 2014 | Cibles › 2015 | Résultats › 2013 | Résultats › 2014 | Résultats › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1286,9 +1236,9 @@ Tableau n° 27 : Programme 183 - Objectifs, indicateurs, cibles et résultats
 | › FIVA | 2.1 | Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de 6 mois | 90 | 90 | 90 | 64 | 76 | 76 |
 | › | 2.2 | Pourcentage des offres payées aux victimes de pathologies graves dans le délai réglementaire de deux mois | 95 | 95 | 95 | 81 | 97 | 94 |
 | › | 2.2 | Pourcentage des offres payées aux victimes de pathologies bénignes dans le délai réglementaire de deux mois | 95 | 95 | 95 | 90 | 97 | 96 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 #### 3.3.2 Une utilité en termes d’efficience non avérée
 

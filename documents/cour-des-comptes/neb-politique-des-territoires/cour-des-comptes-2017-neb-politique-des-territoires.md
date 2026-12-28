@@ -252,10 +252,8 @@ Les crédits ouverts en LFI 2017 sur le programme 147 sont en augmentation par r
 
 Le projet de loi de finances initiale prévoyait un montant de crédits inférieur (416,16 M€ en AE et en CP). Les principaux amendements du PLF ont majoré les crédits ouverts en augmentant notamment de 100 M€ en AE et de 15 M€ en CP le financement du Nouveau programme national de renouvellement urbain (PNRU). Il convient également de mentionner un transfert de crédit de 2 M€ en AE et de 0,9 M€ en CP opéré par amendement vers le programme 162 de la même mission et son action 6 « plan gouvernemental pour le Marais-Poitevin-Poitou Charentes »2. L’essentiel des crédits ouverts au niveau du programme se concentre ainsi sur les actions territorialisées qui constituent le cœur d’action de la politique de la ville au travers notamment du financement des contrats de ville. Au total, 435 contrats ont été signés sur la période 2015-20203.
 
-###### Tableau n° 1 : Répartition des crédits par action (en M€)
-
 <!-- tableau id=p015-t469 pages=15 -->
-Tableau n° 1 : Répartition des crédits par action (en M€)
+- **Titre** : Tableau n° 1 : Répartition des crédits par action (en M€)
 
 | Par action/en CP | LFI 2016 | LFI 2017 | Évolution |
 | --- | --- | --- | --- |
@@ -264,9 +262,9 @@ Tableau n° 1 : Répartition des crédits par action (en M€)
 | Action 2 : Revitalisation économique et emploi | 57,6 | 48,5 | -15,8 % |
 | Action 3 : Stratégie, ressour-ces et évaluation | 32,5 | 29,9 | -7,6 % |
 | Action 4 : rénovation urbaine et amélioration du cadre de vie | 0,9 | 15 | \+ 1541,5 % |
-<!-- /tableau -->
 
-Source : charte de gestion du programme 147 (CGET)
+- **Source** : charte de gestion du programme 147 (CGET)
+<!-- /tableau -->
 
 [^1]: 1 Ces crédits correspondent au financement d’un appel à projet visant à favoriser le départ en vacances des jeunes de 16-25 ans résidant dans les quartiers prioritaires de la ville dans le cadre d’un partenariat entre le CGET et l’ANCV. 2 Deux autres amendements ont été adoptés concernant ce programme. L’un ouvre 194 000 € en AE et en CP pour les réserves parlementaires. Le second minore de 1,1 M€ les CP. 3 Ces contrats recouvrent 1 500 territoires et couvre une population d’environ 5,5 millions de personnes.
 
@@ -286,10 +284,8 @@ Les mouvements de crédits intervenus en cours d’année 2017 ont eu pour effet
 <!-- p. 17 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 17 -->
 
-###### Tableau n° 2 : Mouvements de crédits
-
 <!-- tableau id=p017-t194 pages=17 -->
-Tableau n° 2 : Mouvements de crédits
+- **Titre** : Tableau n° 2 : Mouvements de crédits
 
 | En M€ | Programme 112 › AE | Programme 112 › CP | Programme 147 › AE | Programme 147 › CP | Programme 162 › AE | Programme 162 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -314,9 +310,9 @@ Tableau n° 2 : Mouvements de crédits
 | Annulation de crédits gelés (d) | 34,47 | 18,20 | 9,95 | 4,29 | 2,64 | 6,41 | 47,06 | 28,90 |
 | Crédits disponibles | 355,79 | 222,04 | 369,92 | 369,92 | 47,76 | 67,25 | 773,47 | 659,21 |
 | Crédits consommés | 322,65 | 214,95 | 366,4 | 368,61 | 43,34 | 47,12 | 732,39 | 630,68 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données issues de Chorus
+- **Source** : Cour des comptes, d’après les données issues de Chorus
+<!-- /tableau -->
 
 ##### 1.2.1 L’ampleur sans précédent des annulations par décrets d’avances sur la mission
 
@@ -400,9 +396,9 @@ Réserve en fin de
 | › 51,96 | Dégels en |
 | ›› | gestion 31,84 |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -450,10 +446,8 @@ Le programme 147 est le seul programme de la mission dont la dépense diminue, �
 
 ##### 1.3.2 Un respect global de la norme de dépense
 
-###### Tableau n° 3 : Écart par rapport à la norme
-
 <!-- tableau id=p025-t222 pages=25 -->
-Tableau n° 3 : Écart par rapport à la norme
+- **Titre** : Tableau n° 3 : Écart par rapport à la norme
 
 | En CP (M€) | 2017 |
 | --- | --- |
@@ -465,9 +459,9 @@ Tableau n° 3 : Écart par rapport à la norme
 | Contribution de la mission au CAS pensions (e) | 2,79 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 600,23 |
 | Écart Exécution-LPFP (III=I-II) | 92,98 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les économies réalisées par rapport à la norme de dépense 2017 prévue dans la LPFP dépassent les 90 M€. Toutefois, compte non tenu des mesures de transfert dont a bénéficié le programme 112 en LFI, ces économies se limitent à 60 M€, en diminution par rapport à 2016.
 
@@ -482,10 +476,8 @@ La mission ne présente pas de risque majeur de soutenabilité, comme le soulign
 
 vis-à-vis de l’ACOSS, supportée par le programme 147. Par ailleurs, les restes à payer sont, globalement, en hausse sur la mission.
 
-###### Tableau n° 4 : Évolution des restes à payer de la mission
-
 <!-- tableau id=p026-t233 pages=26 -->
-Tableau n° 4 : Évolution des restes à payer de la mission
+- **Titre** : Tableau n° 4 : Évolution des restes à payer de la mission
 
 | En M€ | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -493,9 +485,9 @@ Tableau n° 4 : Évolution des restes à payer de la mission
 | Programme 147 | 5,81 | 6,19 | 4,36 |
 | Programme 162 | 209,11 | 209,66 | 206,70 |
 | Total mission | 676,46 | 623,87 | 727,53 |
-<!-- /tableau -->
 
-Source : RAP 2014 et 2015, CGET et DMAT pour 2016
+- **Source** : RAP 2014 et 2015, CGET et DMAT pour 2016
+<!-- /tableau -->
 
 ##### 1.4.1 Un niveau de restes à payer à surveiller sur les programme 112 et 162
 
@@ -503,10 +495,8 @@ Les restes à payer sont en hausse sur le programme 112 par rapport à 2016 (+ 2
 
 ###### Tableau n° 5 : Décomposition des restes à payer du programme 112
 
-###### par dispositif (en M€)
-
 <!-- tableau id=p026-t534 pages=26 -->
-par dispositif (en M€)
+- **Titre** : par dispositif (en M€)
 
 |  | Dispositif | RAP au 31/12/2017 |
 | --- | --- | --- |
@@ -519,9 +509,9 @@ par dispositif (en M€)
 | Business France |  | 0 |
 | Assistance technique et partenaires CGET |  | 0,93 |
 | Total |  | 516,47 |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 27 -->
@@ -532,10 +522,8 @@ Les restes à payer du programme 162 sont en légère baisse par rapport à 2016
 
 ###### Tableau n° 6 : Décomposition des restes à payer du PITE par action
 
-###### (en M€)
-
 <!-- tableau id=p027-t346 pages=27 -->
-(en M€)
+- **Titre** : (en M€)
 
 |  | Action | RAP au 31/12/2017 |
 | --- | --- | --- |
@@ -544,9 +532,9 @@ Les restes à payer du programme 162 sont en légère baisse par rapport à 2016
 | Action 06 |  | 3,80 |
 | Action 08 |  | 1,03 |
 | Total |  | 206,70 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le responsable de programme a adopté en 2017 un certain nombre de mesures pour mettre en œuvre la recommandation que la Cour lui avait adressée dans la NEB 2016 (améliorer le suivi pluriannuel des RAP sur le PEI Corse), ce qui a permis de diminuer les RAP (quoique très modérément, de - 1,38 % sur un an). Dans le prolongement des travaux de révision de la maquette financière du PEI ayant conduit à la signature du PEI 4, le Secrétariat général pour les affaires de Corse (SGAC) a organisé en 2017 un dialogue approfondi en lien avec les services en charge de la mise en œuvre des mesures, au moyen de revues de projets visant à assurer le partage des enjeux budgétaires à deux ans de la clôture de la programmation et à quatre ans de la clôture des engagements des maîtres d’ouvrages et de l’État. Grâce à ces revues de projets, vingt-et-une opérations ont fait l’objet de soldes en 2017 et ont été clôturées.
 
@@ -570,10 +558,8 @@ Afin de tenir compte de l’évolution à la hausse des prévisions, un mouvemen
 
 ###### Tableau n° 7 : Prévisions et réalisation des exonérations de charges
 
-###### sociales accordées dans le cadre des ZFU (en M€)
-
 <!-- tableau id=p029-t329 pages=29 -->
-sociales accordées dans le cadre des ZFU (en M€)
+- **Titre** : sociales accordées dans le cadre des ZFU (en M€)
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -582,9 +568,9 @@ sociales accordées dans le cadre des ZFU (en M€)
 | Paiement effectif | 69,10 | 42, 06 | 26,66 |
 | Besoin de financement | 5,60 | 16, 24 | 14,44 |
 | › Cumul | 5,60 | 21,84 | 36,28 |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 La transformation du dispositif en ZFU-TE (territoires entrepreneurs) aurait dû conduire à une extinction progressive du stock d’entreprises présentes dans l’ancien dispositif, celles-ci ayant intérêt à basculer dans le droit commun porté par le CICE. Cette évolution devait permettre une réduction progressive du coût du remboursement à l’ACOSS de ces exonérations8. La réduction annoncée n’est pas entrée dans les faits, alors que les perturbations liées aux écarts significatifs de prévisions demeurent.
 
@@ -606,19 +592,17 @@ Comme les années précédentes, en 2017, les dépenses de la mission sont en tr
 
 ###### Tableau n° 8 : Décomposition des dépenses de la mission par titre en
 
-###### 2017 (CP)
-
 <!-- tableau id=p031-t318 pages=31 -->
-2017 (CP)
+- **Titre** : 2017 (CP)
 
 | En M€ | Programme 112 | Programme 112 | Programme 147 | Programme 147 | Programme 162 | Programme 162 | Mission | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 19,93 | 9% | 2,04 | 1% | - | - | 21,97 | 3% |
 | Titre 3 | 18,59 | 9% | 34,53 | 9% | 2,22 | 5% | 55,34 | 9% |
 | Titre 6 | 176,32 | 82% | 329,42 | 89% | 44,85 | 95% | 550,59 | 87% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 ### 2.1 Des dépenses de personnel en légère augmentation
 
@@ -631,10 +615,8 @@ Seuls les programmes 112 et 147 comportent des emplois et des dépenses de titre
 
 ###### Tableau n° 9 : Évolution et exécution du plafond d’emplois de la
 
-###### mission
-
 <!-- tableau id=p032-t206 pages=32 -->
-mission
+- **Titre** : mission
 
 | en ETPT | 2015 | 2016 | 2017 | Évolution 2017/2016 |
 | --- | --- | --- | --- | --- |
@@ -642,9 +624,9 @@ mission
 | Transferts prévus en gestion | 0 | -282 | -280 | 2 |
 | Exécution du plafond d'emplois | 607 | 310 | 311 | 1 |
 | Écart entre plafond et exécution | -12 | -288 | -286 | 2 |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 ##### 2.1.1 Le personnel du CGET
 
@@ -655,10 +637,8 @@ Pour 2017, le solde des entrées et sorties intervenues jusqu’au 31 décembre 
 <!-- p. 33 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 33 -->
 
-###### Tableau n° 10 : Schéma d’emplois du CGET pour 2017
-
 <!-- tableau id=p033-t194 pages=33 -->
-Tableau n° 10 : Schéma d’emplois du CGET pour 2017
+- **Titre** : Tableau n° 10 : Schéma d’emplois du CGET pour 2017
 
 | Catégorie d’emplois | Sorties réalisées | dont départs en retraite | Entrées réalisées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- |
@@ -668,9 +648,9 @@ Tableau n° 10 : Schéma d’emplois du CGET pour 2017
 | Catégorie C | 2 | - | 6 | 4 |
 | Contractuels | 61 | 1 | 54 | -7 |
 | Total | 77 | 1 | 74 | -3 |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 En 2017, le montant total des dépenses de personnel du programme 112 s’élève à 19,93 M€ contre 19,54 M€ pour 2016, soit un écart de 0,39 M€.
 
@@ -712,17 +692,15 @@ Les dépenses de fonctionnement de la mission se sont portées, en 2017, à 55,3
 
 ###### Tableau n° 11 : Évolution des dépenses de fonctionnement sur la
 
-###### mission (en M€)
-
 <!-- tableau id=p035-t257 pages=35 -->
-mission (en M€)
+- **Titre** : mission (en M€)
 
 | En M€ | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement de l'État | 48,9 | 51,3 | 58,6 | 55,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 Les dépenses de fonctionnement imputées sur le programme 112 recouvrent les frais liés au fonctionnement du CGET, au fonctionnement des commissariats de massif, à l’immobilier, aux études et à la mise en œuvre de l’assistance technique des programmes européens. L’annulation de crédits courant juillet a contraint le responsable de programme à opérer des redéploiements en réduisant notamment les dotations allouées au fonctionnement global. Par conséquent, les prévisions faites en début de gestion 2017 ont été revues à la baisse conduisant, de fait, à une sous-consommation des crédits de fonctionnement.
 
@@ -730,10 +708,8 @@ Le CGET a emménagé sur le site de Ségur-Fontenoy (destiné à regrouper tous 
 
 ###### Tableau n° 12 : Dépenses de fonctionnement liées au déménagement
 
-###### du CGET (en M€)
-
 <!-- tableau id=p035-t568 pages=35 -->
-du CGET (en M€)
+- **Titre** : du CGET (en M€)
 
 |  | Objet de la dépense | Montant |
 | --- | --- | --- |
@@ -743,9 +719,9 @@ du CGET (en M€)
 | Dépenses d’espaces de stockage des meubles |  | 0,04 |
 | Frais de remise en état des anciens locaux |  | 0,98 |
 | TOTAL |  | 4,67 |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -758,19 +734,17 @@ L’EPIDe est placé sous la triple tutelle du ministère du travail, de l'emplo
 
 Il a été décidé suite aux attentats de janvier 2015 d’augmenter le nombre de places proposées dans ces établissements.  L’ouverture de 2 nouveaux établissements était ainsi prévue en 2017. Le nombre de places passerait ainsi de 2 085 places en janvier 2015 à 2 805 en janvier 2018, soit une hausse de 35 %.
 
-###### Tableau n° 13 : Évolution de la subvention à l’EPIDe
-
 <!-- tableau id=p036-t477 pages=36 -->
-Tableau n° 13 :  Évolution de la subvention à l’EPIDe
+- **Titre** : Tableau n° 13 :  Évolution de la subvention à l’EPIDe
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | BI 2017 | 2017 (07.17) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emploi | 57,16 | 41 | 48,49 | 48,51 | 46,94 | 47,07 | 45,94 | 47,64 | 45 | 57,16 | 55,38 | 55,38 |
 | Ville | 0 | 26 | 25,21 | 25,03 | 23,69 | 23,77 | 21,6 | 21,27 | 23,69 | 25 | 30,19 | 28,85 |
 | % de la part Ville | 0 % | 39% | 34% | 34% | 34% | 34% | 32% | 31% | 34% | 30% | 35% | 34% |
-<!-- /tableau -->
 
-Source : CGET
+- **Source** : CGET
+<!-- /tableau -->
 
 Ces crédits seront amenés à augmenter de manière significative à l’avenir. Le développement de l’activité de cet établissement est susceptible de peser à terme sur le budget de fonctionnement du programme 147, alors même que le lien entre l’activité de l’EPIDe et les actions de la politique de la ville demeure mais se distend néanmoins. La part des jeunes en provenance de QPV est en baisse et atteint seulement
 
@@ -785,10 +759,8 @@ Un transfert de la totalité de la subvention pour charge de service public acco
 
 ###### Tableau n° 14 : Évolution et décomposition des dépenses
 
-###### d’intervention de la mission (en M€)
-
 <!-- tableau id=p037-t405 pages=37 -->
-d’intervention de la mission (en M€)
+- **Titre** : d’intervention de la mission (en M€)
 
 | En M€ | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -796,9 +768,9 @@ d’intervention de la mission (en M€)
 | Dotations réglementées | 31,6 | 41,8 | 19,7 | 26,7 |
 | Dépenses discrétionnaires | 509,1 | 494,2 | 518,7 | 463,8 |
 | Total des dépenses d'intervention | 614,7 | 578,1 | 605,6 | 550,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 ##### 2.3.1 Des dépenses majoritairement discrétionnaires, accueillant en 2017 plusieurs nouveaux dispositifs
 
@@ -813,18 +785,16 @@ La gestion 2017 a été marquée par le transfert au programme 112 (intégraleme
 
 ###### Tableau n° 15 : Répartition de la DSIL en 2017 entre le programme
 
-###### 112 et le programme 119
-
 <!-- tableau id=p038-t317 pages=38 -->
-112 et le programme 119
+- **Titre** : 112 et le programme 119
 
 | Dispositif | Enveloppe et montant ouvert en LFI (AE, en M€) | Imputation et mode de gestion |
 | --- | --- | --- |
 | Pactes État-métropoles | 1ère part « Pactes État-métropole » = 130 M€ 2ème part « Grandes priorités d’investissement » = 440 M€ 3ème part « Grandes priorités d’aménagement = 30 M€ | Programme 119, géré par délégation par le CGET (convention de délégation de gestion entre la DGCL et le CGET) Programme 119, géré par la DGCL Programme 112, géré par le CGET |
 | › Contrats de ruralité | 1ère génération des contrats de ruralité = 212,19 M€ | Programme 112, géré par le CGET |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données fournies par le CGET
+- **Source** : Cour des comptes, d’après les données fournies par le CGET
+<!-- /tableau -->
 
 Au final, les dispositions de la LFI 2017 et de la circulaire du 24 janvier 2017 aboutissent à un montage particulièrement complexe, impliquant une co-gestion des composantes de la DSIL par le CGET et la DGCL, sur des programmes de deux missions distinctes. À ce titre, en 2017, le CGET a eu à gérer, sur le programme 112, deux enveloppes dotées respectivement de 30 M€ et de 212,19 M€ en AE, ainsi que, sur le programme 119, une dotation de 130 M€ en AE qui lui était confiée par délégation.
 
@@ -855,10 +825,8 @@ En 2017, le rythme de déploiement du dispositif des maisons de service au publi
 <!-- p. 41 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 41 -->
 
-###### Tableau n° 16 : Dépenses d’intervention du programme 112
-
 <!-- tableau id=p041-t378 pages=41 -->
-Tableau n° 16 : Dépenses d’intervention du programme 112
+- **Titre** : Tableau n° 16 : Dépenses d’intervention du programme 112
 
 | (en M€) | + | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -870,9 +838,9 @@ Tableau n° 16 : Dépenses d’intervention du programme 112
 | Contrats de ruralité |  | 212,19 | 25,47 | 145,09 | 7,28 |
 | Pacte État-métropole |  | 20,00 | 4,23 | 18,97 | 3,71 |
 |  | Total | 404,23 | 179,12 | 294,93 | 151,39 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dispositifs d’intervention financés par le programme 147 ont été fortement impactés par les annulations. Les plus importantes sont intervenues suite au décret du 20 juillet (hors ANRU) et portent sur les crédits d’intervention de la politique de ville (- 27,5 M€ en AE), dont 21,9 M€ sur les dotations des UO locales, ce qui a eu des conséquences directes sur les contrats de ville. Les annulations étaient en moyenne de 9 % pour chacun des départements et DRJSCS. Ces annulations ont réduit de manière significative les crédits consacrés par l’État aux contrats de ville, alors même qu’il s’agit d’un dispositif contractuel récent dont l’appropriation par les acteurs reste à consolider. Les réductions de crédits ont ainsi directement affecté les porteurs de projet financés dans le cadre des contrats de ville et de nombreux engagements de financement pris par l’État dans le cadre des négociations partenariales n’ont pu être honorés.
 
@@ -912,10 +880,8 @@ Les dépenses de titre 6 constituent également l’essentiel des dépenses du p
 
 Les dépenses de l’action 02 « Eau-agriculture en Bretagne » sont en diminution en 2017 : en effet, les retards pris dans l’instruction des dossiers relatifs aux mesures agro-environnementales et climatiques (MAEC), à la suite des difficultés de conventionnement avec l’ASP ont encore eu de lourdes conséquences en 2017 pour l’action 02, sur laquelle n’a pas pu être réalisée l’intégralité du transfert initialement prévu pour couvrir la campagne 2017. L’augmentation des dépenses de l’action 04, résulte d’une programmation plus soutenue des opérations dans l’objectif de la fin du PEI. L’action 06 « Plan gouvernemental pour le Marais Poitevin » a consommé l’intégralité des crédits mis à disposition. Enfin, l’action 08 « Plan chlordécone en Martinique et en Guadeloupe » a bénéficié de crédits pour le secteur de la pêche (report de 1,5 M€ des crédits surgelés en novembre 2016 et transfert de 0,4 M€ au titre de 2017).
 
-###### Tableau n° 17 : Dépenses d’intervention du programme 162 (en M€)
-
 <!-- tableau id=p043-t525 pages=43 -->
-Tableau n° 17 : Dépenses d’intervention du programme 162 (en M€)
+- **Titre** : Tableau n° 17 : Dépenses d’intervention du programme 162 (en M€)
 
 | Actions | AE › Exécuté 2016 | AE › LFI 2017 | AE › Exécuté 2017 | CP › Exécuté 2016 | CP › LFI 2017 | CP › Exécuté 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -924,9 +890,9 @@ Tableau n° 17 : Dépenses d’intervention du programme 162 (en M€)
 | 06 | 3,42 | 1,35 | 1,25 | 1,68 | 1,74 | 1,60 |
 | 08 | 1,82 | 2,03 | 3,83 | 2,18 | 2,03 | 3,81 |
 | Total | 38,64 | 54,89 | 48,65 | 36,34 | 49,30 | 47,12 |
-<!-- /tableau -->
 
-Source : DMAT. Les montants concernant les actions 04 et 06 ne correspondent qu’à des dépenses de titre 6. Les montants enregistrés sur les actions 02 et 08 intègrent également des dépenses imputées, pour l’essentiel par erreur, sur la catégorie 32
+- **Source** : DMAT. Les montants concernant les actions 04 et 06 ne correspondent qu’à des dépenses de titre 6. Les montants enregistrés sur les actions 02 et 08 intègrent également des dépenses imputées, pour l’essentiel par erreur, sur la catégorie 32
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
@@ -968,10 +934,8 @@ Le solde de trésorerie à fin décembre 2017 s’établit à 224 M€. La situa
 
 S’agissant des effectifs de l’établissement pour 2017, le schéma d’emploi prévoyait la suppression de deux postes. Le plafond d’emploi inscrit au PLF 2017 est donc de 96 ETPT sous plafond auxquels s’ajoutent 19,82 postes hors plafonds, dont 12 ETPT affectés aux PIA 1 et 214. Les dernières projections disponibles font état d’une exécution a fin d’année à hauteur de 95 postes sous plafond.
 
-###### Tableau n° 18 : Budget initial de l’opérateur 2017 en dépenses
-
 <!-- tableau id=p045-t514 pages=45 -->
-Tableau n° 18 :  Budget initial de l’opérateur 2017 en dépenses
+- **Titre** : Tableau n° 18 :  Budget initial de l’opérateur 2017 en dépenses
 
 | En milliers d’euros | AE | CP |
 | --- | --- | --- |
@@ -980,9 +944,9 @@ Tableau n° 18 :  Budget initial de l’opérateur 2017 en dépenses
 | Intervention | 230 000 | 913 459 |
 | Investissement | 2 904 | 2 904 |
 | Total | 262 129 | 944 290 |
-<!-- /tableau -->
 
-Source : PAP 2018.
+- **Source** : PAP 2018.
+<!-- /tableau -->
 
 S’agissant du pilotage de l’opérateur, aucun contrat d’objectif et de performance (COP) n’a été signé depuis le 31 décembre 2012. Il était prévu qu’un COP soit signé pour la période 2017-2019.  Toutefois, compte tenu 14 A ces postes s’ajoutent 3 ETPT pour des Renforts affectés au déploiement du NPNRU et 4,82 ETP pour des contrats aidés et d’insertion (travailleur handicapé).
 
@@ -1027,19 +991,17 @@ La subvention pour charges de service public (SCSP) versée à cet opérateur à
 
 ###### Tableau n° 19 : Subventions pour charge de service public versées à
 
-###### l’AFII puis à Business France à partir du programme 112 (en M€)
-
 <!-- tableau id=p048-t206 pages=48 -->
-l’AFII puis à Business France à partir du programme 112 (en M€)
+- **Titre** : l’AFII puis à Business France à partir du programme 112 (en M€)
 
 | 2013 |  | 2014 | 2015 | LFI 2016 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE |  |  | 7,27 |  | 6,12 |  |
 |  | 6,50 | 6,41 |  | 6,33 |  | 5,79 |
 | CP |  |  | 6,61 |  | 6,78 |  |
-<!-- /tableau -->
 
-Source : NEB 2016 et CGET
+- **Source** : NEB 2016 et CGET
+<!-- /tableau -->
 
 Depuis 2015, la Cour relève dans les NEB relatives à la mission Politique des territoires que les crédits de cet opérateur pourraient être regroupés sur le programme 134 pour une unité de programmation et de suivi, dans la mesure où les montants versés par le CGET sont limités. Le CGET a déjà eu l’occasion d’exprimer son opposition à cette perspective, considérant qu’une tutelle efficace sur Business France implique une vision intégrant l’aménagement du territoire dans les actions de cet opérateur. La Cour maintient néanmoins à l’identique son observation, en relevant que l’exercice de la tutelle et le versement de la subvention pour charge de service public pourraient tout à fait être décorrélés.
 
@@ -1113,10 +1075,8 @@ La NEB 2016 soulignait qu’en dépit du nombre élevé (une vingtaine) de dépe
 
 ###### Tableau n° 20 : Principales dépenses fiscales du programme 112
 
-###### (en M€)
-
 <!-- tableau id=p052-t206 pages=52 -->
-(en M€)
+- **Titre** : (en M€)
 
 | Numéro | Dépense fiscale | Chiffrage 2016 | Chiffrage 2017 | Chiffrage 2018 |
 | --- | --- | --- | --- | --- |
@@ -1125,9 +1085,9 @@ La NEB 2016 soulignait qu’en dépit du nombre élevé (une vingtaine) de dépe
 | 210305 | Crédit d’impôt pour investissement en Corse | 51 | 56 | 56 |
 | 220104 | Exonération d'impôt sur les bénéfices dans les zones de revitalisation rurale pour les entreprises créées ou reprises entre le 1er janvier 2011 et le 31 décembre 2020 | 46 | 55 | 61 |
 | 520112 | Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse | 20 | 21 | 21 |
-<!-- /tableau -->
 
-Source : PAP 2018
+- **Source** : PAP 2018
+<!-- /tableau -->
 
 L’ensemble des dépenses fiscales du programme représentent 466 M€, soit près du double des crédits de paiement ouverts en LFI. En outre, ce montant est en hausse continue et rapide depuis quelques années (+ 24 M€ par rapport à 2016, + 36 M€ par rapport à 2015). L’augmentation de ce chiffre par rapport à l’an dernier s’explique cependant en grande partie par l’entrée en vigueur au 1er juillet 2017 de la révision du zonage du dispositif d’exonération d’impôt sur les bénéfices des entreprises nouvelles dans les ZRR (dépense fiscale 220104, dont le coût estimé augmente de + 9 M€ entre 2016 et 2017).
 

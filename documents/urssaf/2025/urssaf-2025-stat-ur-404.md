@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Série labellisée par l’Autorité de la statistique publique (cf. Sources et méthodologie). -->
 
 # août 2025 – N°404
 
@@ -63,7 +62,6 @@ masse salariale et effectifs salariés du secteur privé au deuxième trimestre 
 
 <!-- p. 2 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 2 -->
 
 # GRAPHIQUES 1 glissement annuel (GA) et glissement trimestriel (GT) de la masse salariale et des effectifs salariés du secteur privé
 
@@ -71,10 +69,8 @@ masse salariale et effectifs salariés du secteur privé au deuxième trimestre 
 
 ### Source : Urssaf, Dares (effectifs intérimaires)
 
-# Évolutions de la masse salariale, des effectifs salariés et du SMPT* par grand secteur d’activité économique
-
 <!-- tableau id=p002-t260 pages=2 -->
-Évolutions de la masse salariale, des effectifs salariés et du SMPT* par grand secteur d’activité économique
+- **Titre** : Évolutions de la masse salariale, des effectifs salariés et du SMPT* par grand secteur d’activité économique
 
 | Grands secteurs | Niveau (Md€) 2025 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | GA 2025 T2 | Niveau (milliers) 2025 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | Niveau moyen (€) 2025 T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -108,14 +104,11 @@ La hausse des effectifs salariés concerne autant les hommes (+ 0,2 %, soit + 25
 
 <!-- p. 3 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 3 -->
 
 # ENCADRÉ 1
 
-# Evolutions des effectifs salariés du secteur privé selon les caractéristiques individuelles
-
 <!-- tableau id=p003-t101 pages=3 -->
-Evolutions des effectifs salariés du secteur privé selon les caractéristiques individuelles
+- **Titre** : Evolutions des effectifs salariés du secteur privé selon les caractéristiques individuelles
 
 | Caractéristiques individuelles | + | Effectifs salariés › Niveau (milliers) › 2025 T2 | Effectifs salariés › Evolutions en milliers › sur 3 mois › 2025 T1 2025 T2 2025 T2 | Effectifs salariés › Evolutions en milliers › sur 3 mois › 2025 T1 2025 T2 2025 T2 | Effectifs salariés › Evolutions en milliers › sur 1 an › 2025 T1 2025 T2 2025 T2 | Effectifs salariés › Evolutions en milliers › sur 1 an › 2025 T1 2025 T2 2025 T2 | Effectifs salariés › 2024 T2 2024 T3 2024 T4 2025 T1 2025 T2 | Effectifs salariés › Evolutions en pourcentage › GT › 2024 T2 2024 T3 2024 T4 2025 T1 2025 T2 | Effectifs salariés › Evolutions en pourcentage › GT › 2024 T2 2024 T3 2024 T4 2025 T1 2025 T2 | Effectifs salariés › Evolutions en pourcentage › GT › 2024 T2 2024 T3 2024 T4 2025 T1 2025 T2 | Effectifs salariés › Evolutions en pourcentage › GT › 2024 T2 2024 T3 2024 T4 2025 T1 2025 T2 | Effectifs salariés › Evolutions en pourcentage › GT › 2024 T2 2024 T3 2024 T4 2025 T1 2025 T2 | Effectifs salariés › Evolutions en pourcentage › GA › 2025 T2 | Effectifs salariés › 2025 T2 2025 T2 | Effectifs salariés › Contributions au… › GT › 2025 T2 2025 T2 | Effectifs salariés › Contributions au… › GA › 2025 T2 2025 T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -161,7 +154,6 @@ Source : Urssaf, Dares (effectifs intérimaires), Insee (CVS) * Le détail des �
 
 <!-- p. 4 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 4 -->
 
 # Le SMPT progresse de 0,5 % au deuxième trimestre 2025
 
@@ -195,7 +187,6 @@ Au deuxième trimestre 2025, les effectifs progressent dans un peu plus d’un t
 
 <!-- p. 5 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 5 -->
 
 Ils se contractent modérément dans les autres industries manufacturières (- 0,1 %, soit - 200 postes) et dans l’industrie chimique (- 0,2 %, soit - 300 postes).
 
@@ -231,7 +222,6 @@ Les effectifs intérimaires se redressent de 0,2 % (+ 1 300 postes), après neuf
 
 <!-- p. 6 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 6 -->
 
 # GRAPHIQUES 7 glissement annuel (GA) et glissement trimestriel (GT) de la masse salariale et des effectifs salariés dans des secteurs du tertiaire
 
@@ -269,12 +259,9 @@ Les effectifs salariés du secteur du commerce (3,3 millions de salariés, soit 
 
 <!-- p. 7 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 7 -->
-
-# TABLEAU 3 évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés
 
 <!-- tableau id=p007-t109 pages=7 -->
-TABLEAU 3 évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés
+- **Titre** : TABLEAU 3 évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés
 
 | Secteurs d’activité (NACE38 enrichie) | Niveau (Md€) 2025 T2 | Masse salariale * Evolutions en pourcentage GT GA 2024 2024 2024 2025 2025 2025 T2 T3 T4 T1 T2 T2 | Masse salariale * Evolutions en pourcentage GT GA 2024 2024 2024 2025 2025 2025 T2 T3 T4 T1 T2 T2 | Masse salariale * Evolutions en pourcentage GT GA 2024 2024 2024 2025 2025 2025 T2 T3 T4 T1 T2 T2 | Masse salariale * Evolutions en pourcentage GT GA 2024 2024 2024 2025 2025 2025 T2 T3 T4 T1 T2 T2 | Masse salariale * Evolutions en pourcentage GT GA 2024 2024 2024 2025 2025 2025 T2 T3 T4 T1 T2 T2 | Masse salariale * Evolutions en pourcentage GT GA 2024 2024 2024 2025 2025 2025 T2 T3 T4 T1 T2 T2 | Niveau (milliers) 2025 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés * Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2025 2024 2024 2024 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | Niveau moyen (€) 2025 T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -333,7 +320,6 @@ SMPT = salaire moyen par tête, GT = glissement trimestriel, GA=glissement annue
 
 <!-- p. 8 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 8 -->
 
 - 1,2 % après - 1,1 %. Sur un an, la baisse atteint 4,3 %, soit - 5 200 postes.
 
@@ -373,14 +359,11 @@ Note : les chiffres en gras portent sur le périmètre des régions administrati
 
 <!-- p. 9 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 9 -->
 
 # ENCADRÉ 2
 
-# Révisions par rapport à la précédente publication des évolutions trimestrielles de la masse salariale et des effectifs salariés sur les deux trimestres précédents
-
 <!-- tableau id=p009-t112 pages=9 -->
-Révisions par rapport à la précédente publication des évolutions trimestrielles de la masse salariale et des effectifs salariés sur les deux trimestres précédents
+- **Titre** : Révisions par rapport à la précédente publication des évolutions trimestrielles de la masse salariale et des effectifs salariés sur les deux trimestres précédents
 
 | Grands secteurs d’activité | Masse salariale › en points de pourcentage › 2024 T4 | Masse salariale › en points de pourcentage › 2025 T1 | Effectifs salariés › en milliers › 2024 T4 | Effectifs salariés › en milliers › 2025 T1 | Effectifs salariés › en points de pourcentage › 2024 T4 | Effectifs salariés › en points de pourcentage › 2025 T1 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -392,10 +375,9 @@ Révisions par rapport à la précédente publication des évolutions trimestrie
 | Total | 0,0 | 0,0 | 15,0 | -1,3 | 0,1 | 0,0 |
 | Total hors intérimaires | 0,0 | 0,0 | 13,0 | -1,3 | 0,1 | 0,0 |
 
-Source : Urssaf ; Dares (effectifs intérimaires)
+- **Source** : Urssaf ; Dares (effectifs intérimaires)
+- **Lecture** : par rapport à la publication du 28 mai 2025, l’évolution des effectifs salariés totaux a été révisée à la baisse de 1 300 postes pour le premier trimestre 2025 et à la hausse de 15 000 postes pour le quatrième trimestre 2024. En termes de pourcentage, l’évolution n’a pas été révisée pour le premier trimestre 2025 et est révisée à la hausse de 0,1 point pour le quatrième trimestre 2024.
 <!-- /tableau -->
-
-Note de lecture : par rapport à la publication du 28 mai 2025, l’évolution des effectifs salariés totaux a été révisée à la baisse de 1 300 postes pour le premier trimestre 2025 et à la hausse de 15 000 postes pour le quatrième trimestre 2024. En termes de pourcentage, l’évolution n’a pas été révisée pour le premier trimestre 2025 et  est révisée à la hausse de 0,1 point pour le quatrième trimestre 2024.
 
 <!-- tableau id=p009-t296 pages=9 -->
 | Secteurs d’activité (NACE38) | + | Masse salariale › en points de pourcentage › 2024 T4 | Masse salariale › en points de pourcentage › 2025 T1 | Effectifs salariés › en milliers › 2024 T4 | Effectifs salariés › en milliers › 2025 T1 | Effectifs salariés › en points de pourcentage › 2024 T4 | Effectifs salariés › en points de pourcentage › 2025 T1 |
@@ -438,14 +420,12 @@ Note de lecture : par rapport à la publication du 28 mai 2025, l’évolution d
 |  | Total | 0,0 | 0,0 | 15,0 | -1,3 | 0,1 | 0,0 |
 |  | Total hors intérim | 0,0 | 0,0 | 13,0 | -1,3 | 0,1 | 0,0 |
 
-Source : Urssaf ; Dares (effectifs intérimaires)
+- **Source** : Urssaf ; Dares (effectifs intérimaires)
+- **Lecture** : ce tableau présente les révisions globales au niveau sectoriel. Celles-ci intègrent les effets liés aux corrections sur les séries brutes et ceux relatifs à l’estimation de la CVS.
 <!-- /tableau -->
-
-Note de lecture : ce tableau présente les révisions globales au niveau sectoriel. Celles-ci intègrent les effets liés aux corrections sur les séries brutes et ceux relatifs à l’estimation de la CVS.
 
 <!-- p. 10 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 10 -->
 
 # ENCADRÉ 3
 
@@ -473,10 +453,8 @@ La prime Covid-19 s’adressait aux salariés particulièrement impliqués dans 
 
 0,62 milliard d’euros de PPV ont été versés aux salariés du secteur privé au deuxième trimestre 2025, contre 0,58 milliard d’euros au premier trimestre 2025 et 0,56 milliard d’euros au deuxième trimestre 2024. Les montants étant assez proches, la prise en compte de la PPV ne modifie pas les évolutions trimestrielles et annuelles de la masse salariale et du SMPT.
 
-# Tableau 3a - évolutions de la masse salariale, des effectifs salariés et du SMPT* par grand secteur d’activité économique (y compris les primes exceptionnelles de pouvoir d’achat et covid-19)
-
 <!-- tableau id=p010-t607 pages=10 -->
-Tableau 3a - évolutions de la masse salariale, des effectifs salariés et du SMPT* par grand secteur d’activité économique (y compris les primes exceptionnelles de pouvoir d’achat et covid-19)
+- **Titre** : Tableau 3a - évolutions de la masse salariale, des effectifs salariés et du SMPT* par grand secteur d’activité économique (y compris les primes exceptionnelles de pouvoir d’achat et covid-19)
 
 | Grands secteurs | Niveau (Md€) 2025 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | Masse salariale Evolutions en pourcentage GT 2024 2024 2024 2025 2025 T2 T3 T4 T1 T2 | GA 2025 T2 | Niveau (milliers) 2025 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | Effectifs salariés Evolutions en milliers Evolutions en pourcentage sur 3 mois sur 1 an GT GA 2025 2025 2024 2024 2024 2025 2025 2025 2025 T1 T2 T2 T2 T3 T4 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | SMPT GT GA (%) (%) 2025 2025 2025 T1 T2 T2 | Niveau moyen (€) 2025 T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -492,12 +470,9 @@ Tableau 3a - évolutions de la masse salariale, des effectifs salariés et du SM
 
 <!-- p. 11 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 11 -->
-
-# TABLEAU 3b - évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés (y compris prime de partage de la valeur, prime exceptionnelle de pouvoir d’achat et prime covid-19)
 
 <!-- tableau id=p011-t095 pages=11 -->
-TABLEAU 3b - évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés (y compris prime de partage de la valeur, prime exceptionnelle de pouvoir d’achat et prime covid-19)
+- **Titre** : TABLEAU 3b - évolutions de la masse salariale, des effectifs salariés et du SMPT par secteurs d’activité détaillés (y compris prime de partage de la valeur, prime exceptionnelle de pouvoir d’achat et prime covid-19)
 
 | Secteurs d’activité (NACE38 enrichie) | + | Masse salariale › Niveau (Md€) › 2025 › T2 | Masse salariale › Evolutions en pourcentage › GT › 2024 › T2 | Masse salariale › Evolutions en pourcentage › GT › 2024 › T3 | Masse salariale › Evolutions en pourcentage › GT › 2024 › T4 | Masse salariale › Evolutions en pourcentage › GT › 2025 › T1 | Masse salariale › Evolutions en pourcentage › GT › 2025 › T2 | Masse salariale › Evolutions en pourcentage › GA › 2025 › T2 | Effectifs salariés * › Niveau (milliers) › 2025 › T2 | Effectifs salariés * › Evolutions en milliers › sur 3 mois › 2025 › T1 | Effectifs salariés * › Evolutions en milliers › sur 3 mois › 2025 › T2 | Effectifs salariés * › Evolutions en milliers › sur 1 an › 2025 › T2 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 › T2 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 › T3 | Effectifs salariés * › Evolutions en pourcentage › GT › 2024 › T4 | Effectifs salariés * › Evolutions en pourcentage › GT › 2025 › T1 | Effectifs salariés * › Evolutions en pourcentage › GT › 2025 › T2 | Effectifs salariés * › Evolutions en pourcentage › GA › 2025 › T2 | SMPT › GT (%) › 2025 › T1 | SMPT › GT (%) › 2025 › T2 | SMPT › GA (%) › 2025 › T2 | SMPT › Niveau moyen (€) › 2025 › T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -557,7 +532,6 @@ SMPT = salaire moyen par tête, GT = glissement trimestriel, GA=glissement annue
 
 <!-- p. 12 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: 12 -->
 
 # CARTES 1b – Glissement trimestriel en % (glissement annuel entre parenthèses) de la masse salariale et des effectifs salariés du secteur privé (y compris la prime exceptionnelle de pouvoir d’achat) au deuxième trimestre 2025
 
@@ -593,7 +567,6 @@ La chaîne de production Urssaf qui alimente cette publication est également mo
 
 <!-- p. 13 -->
 <!-- entete-page: Stat’ur N°404 – août 2025 -->
-<!-- pied-page: service.statistique@acoss.fr -->
 
 correction de la multi-activité) les évolutions trimestrielles fournies par chacun des partenaires sur son champ respectif. Les séries d’emploi au sens du Bureau international du travail ainsi produites en trimestriel font ensuite l’objet de recalages annuels par l’Insee.
 

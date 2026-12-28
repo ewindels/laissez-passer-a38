@@ -194,7 +194,7 @@ Au-delà de 2024, les crédits de paiement ouverts en lois de finances au titre 
 ##### Indicateur 1.1 : Taux de consommation des crédits
 
 <!-- tableau id=p010-t420 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -218,7 +218,7 @@ Sur la mission « Plan de relance », il est prévu uniquement l’ouverture d
 ##### Indicateur 2.1 : Créations d'emplois liées aux mesures de relance
 
 <!-- tableau id=p011-t190 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -242,7 +242,7 @@ D’ici la fin de l’année 2023, le Comité publiera son rapport final d’év
 ##### Indicateur 2.2 : Réduction des émissions de CO2 en France
 
 <!-- tableau id=p011-t742 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,7 +447,7 @@ Enfin, les moyens déployés par ce programme ont pour objectif d’appuyer le d
 #### 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p020-t336 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,7 +477,7 @@ La rénovation thermique des bâtiments publics financée par le plan de relance
 #### 2.1 – Économie d’énergie attendue
 
 <!-- tableau id=p021-t192 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -511,7 +511,7 @@ En 2024, les aides à la rénovation énergétique des logements privés seront 
 #### 3.1 – Nombre de logements sortis du statut de « passoire thermique » grâce à MaPrimeRénov’
 
 <!-- tableau id=p022-t192 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -546,7 +546,7 @@ Dans le cadre du PAP 2020 et des plans de transformation ministériels, cet indi
 #### 4.1 – Part modale des transports non routiers
 
 <!-- tableau id=p023-t197 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,7 +567,7 @@ Pour l’évaluation de la part modale du vélo dans les trajets domicile-travai
 La part modale du vélo dans les trajets domicile-travail ne bénéficie pas des mêmes sources d’observations que celles permettant d’alimenter l’évaluation des valeurs prévisionnelles des autres parts modales des transports.
 
 <!-- tableau id=p023-t483 pages=23 -->
-Révision des données : Le Bilan annuel des transports de 2022 n’est pas encore publié, les données restent des estimations pour 2022.
+- **Titre** : Révision des données : Le Bilan annuel des transports de 2022 n’est pas encore publié, les données restent des estimations pour 2022.
 
 | Indicateurs | Réalisation 2021 RAP 2021 | Réalisation 2021 PAP 2023 | Réalisation 2021 RAP 2022 | Réalisation 2021 PAP 2024 | Réalisation 2022 RAP 2022 | Réalisation 2022 PAP 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -648,7 +648,7 @@ La politique française d’aides à l’acquisition de véhicules peu polluants
 #### 5.1 – Émissions moyennes de CO2 des véhicules neufs
 
 <!-- tableau id=p025-t588 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -687,10 +687,8 @@ La valeur inchangée jusqu’à fin 2024 de l’objectif d’émission fixé au 
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p027-t265 pages=27 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -716,10 +714,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p027-t573 pages=27-28 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -751,10 +747,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 29 -->
 <!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 362 Écologie 29 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p029-t227 pages=29 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -773,10 +767,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 |  |  | 562 722 062 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p029-t596 pages=29-30 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -813,10 +805,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p031-t261 pages=31 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -839,20 +829,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p032-t300 pages=32 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 8 770 687 384 | 0 | 138 093 972 | 6 571 391 657 | 5 100 000 000 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p032-t412 pages=32 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2024 |  | CP 2025 |  | CP 2026 |  | CP au-delà de 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -864,10 +850,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 Totaux 1 169 075 442 484 361 860 562 722 062 121 230 335
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p032-t645 pages=32 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -881,10 +865,8 @@ La prévision des engagements non couverts par des paiements est fondée sur une
 
 ### Justification par action
 
-#### ACTION 01 – Rénovation énergétique
-
 <!-- tableau id=p033-t215 pages=33 -->
-ACTION 01 – Rénovation énergétique
+- **Titre** : ACTION 01 – Rénovation énergétique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -894,10 +876,8 @@ ACTION 01 – Rénovation énergétique
 
 L’action rénovation énergétique regroupe les dépenses du plan de relance en faveur de la rénovation énergétique des bâtiments publics de l’État et des collectivités territoriales, des logements sociaux, des logements privés et des locaux des TPE/PME.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t410 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1014,10 +994,8 @@ Les prévisions de consommations pour les années suivantes se basent sur une cl
 
 La réglementation relative aux subventions à l’amélioration des logements locatifs sociaux prévoit que les travaux doivent être achevés dans un délai de deux ans à compter de la date de la notification de la subvention et que ce délai peut être prorogé dans la limite d’un an par le représentant de l’État (D. 323-8 du CCH). Par ailleurs, la demande de versement du solde de la subvention doit être présentée par le bénéficiaire au plus tard dans un délai de six mois après l’achèvement des travaux (D. 323-9 CCH). Les opérations financées au titre du Plan de relance en 2021 et 2022 pourront ainsi donner lieu à des paiements échelonnés sur la période 2021-2026.
 
-#### ACTION 02 – Biodiversité, lutte contre l'artificialisation
-
 <!-- tableau id=p036-t497 pages=36 -->
-ACTION 02 – Biodiversité, lutte contre l'artificialisation
+- **Titre** : ACTION 02 – Biodiversité, lutte contre l'artificialisation
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1032,10 +1010,8 @@ L’objectif est le maintien des écosystèmes terrestres, littoraux, maritimes 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 37 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t157 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1186,10 +1162,8 @@ La totalité des projets a été engagée en 2022. L’OFB a financé des projet
 
 Le recensement de l’avancement précis de chaque projet porté par les agences de l’eau est en cours, et permettra d’ajuster les prévisions de reports. Toutefois il est d’ores et déjà possible d’indiquer une prévision de reports de 30 % des crédits prévus initialement en 2023, du fait des difficultés rencontrées sur le terrain pour l’avancement des projets et du faible avancement global des paiements à ce stade de l’année. La prévision de consommation de CP en 2024 devrait ainsi s’établir à 4,8 M€.
 
-#### ACTION 03 – Décarbonation de l'industrie
-
 <!-- tableau id=p041-t362 pages=41 -->
-ACTION 03 – Décarbonation de l'industrie
+- **Titre** : ACTION 03 – Décarbonation de l'industrie
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1214,10 +1188,8 @@ En 2024, aucune ouverture de CP n’est prévue. Les versements intermédiaires 
 <!-- p. 42 -->
 <!-- entete-page: 42 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
-#### ACTION 04 – Économie circulaire et circuits courts
-
 <!-- tableau id=p042-t161 pages=42 -->
-ACTION 04 – Économie circulaire et circuits courts
+- **Titre** : ACTION 04 – Économie circulaire et circuits courts
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1284,10 +1256,8 @@ Les décaissements en 2023 seront notamment destinés aux centres de tri et le d
 
 Pour 2024, 74,5 M€ de CP devraient être nécessaires pour faire face à d’importantes échéances prévues pour la collecte des biodéchets (32 M€), les centres de tri (24 M€) et les CSR (18 M€).
 
-#### ACTION 05 – Transition agricole
-
 <!-- tableau id=p043-t600 pages=43 -->
-ACTION 05 – Transition agricole
+- **Titre** : ACTION 05 – Transition agricole
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1306,10 +1276,8 @@ L’action Transition agricole du plan de relance vise à accélérer la transfo
 <!-- p. 44 -->
 <!-- entete-page: 44 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t157 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1458,10 +1426,8 @@ C’est une mesure qui contribue au dispositif « quartiers fertiles » de l�
 
 Tous les crédits sont ouverts et engagés, la consommation des CP se poursuivra en 2024. Le montant de crédits de paiement à consommer est évalué à 6,4 M€ pour les deux volets.
 
-#### ACTION 06 – Mer
-
 <!-- tableau id=p047-t407 pages=47 -->
-ACTION 06 – Mer
+- **Titre** : ACTION 06 – Mer
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1474,10 +1440,8 @@ Cette action du plan de relance soutient le développement de solutions vertueus
 <!-- p. 48 -->
 <!-- entete-page: 48 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p048-t157 pages=48 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1535,10 +1499,8 @@ Les bénéficiaires sont des entreprises (micro entreprise, PME), des organismes
 
 Une partie des crédits de cette mesure est dédiée au financement des projets de promotion des métiers de la pêche et de l’aquaculture. Le dispositif est géré au niveau national directement par la direction générale des affaires maritimes, de la pêche et de l’aquaculture et, au niveau local, par les directions interrégionales de la mer.
 
-#### ACTION 07 – Infrastructures et mobilité vertes
-
 <!-- tableau id=p049-t436 pages=49 -->
-ACTION 07 – Infrastructures et mobilité vertes
+- **Titre** : ACTION 07 – Infrastructures et mobilité vertes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1551,10 +1513,8 @@ L’action Infrastructures et mobilités vertes finance des solutions de mobilit
 <!-- p. 50 -->
 <!-- entete-page: 50 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t157 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1631,10 +1591,8 @@ La prévision de consommation en CP pour 2024 est de 14,0 M€, essentiellement
 <!-- p. 52 -->
 <!-- entete-page: 52 Écologie Programme n° 362 Justification au premier euro PLF 2024 -->
 
-#### ACTION 08 – Énergies et technologies vertes
-
 <!-- tableau id=p052-t161 pages=52 -->
-ACTION 08 – Énergies et technologies vertes
+- **Titre** : ACTION 08 – Énergies et technologies vertes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1644,10 +1602,8 @@ ACTION 08 – Énergies et technologies vertes
 
 L’action «  Énergie et technologies vertes  » vise à positionner la France à la pointe des technologies de production d’hydrogène renouvelable, à soutenir les innovations au service de la transition écologique (via le PIA), à renforcer la compétitivité des entreprises dans la filière nucléaire tout en développant des solutions innovantes pour la gestion des déchets radioactifs et à aider les secteurs aéronautique et automobile.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t368 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1738,10 +1694,8 @@ Les 36 projets lauréats soutenus via ce dispositif et déployés jusqu’en 202
 
 Aucune ouverture de crédits n’est prévue en 2024 car le financement 2024 de ces projets sera assuré cette année par les reports de crédits 2023 sur 2024.
 
-#### ACTION 09 – Dotation régionale d'investissement
-
 <!-- tableau id=p054-t607 pages=54 -->
-ACTION 09 – Dotation régionale d'investissement
+- **Titre** : ACTION 09 – Dotation régionale d'investissement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1756,10 +1710,8 @@ Elle s’inscrit dans le cadre de l’Accord de méthode signé entre l’État 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2024 Justification au premier euro Programme n° 362 Écologie 55 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t157 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1843,7 +1795,7 @@ Enfin, le secteur culturel fait l’objet de mesures spécifiques de soutien et 
 #### 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p060-t336 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1873,7 +1825,7 @@ Ces interventions ont vocation à combler les défaillances du marché qui peuve
 #### 2.1 – Écart de taux de pérennité à 3 ans des entreprises aidées
 
 <!-- tableau id=p061-t192 pages=61 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,7 +1864,7 @@ Il convient toutefois de noter que l’évolution de cet indicateur est soumise 
 #### 2.2 – Suivi des volumes de capitaux déployés par les véhicules d’investissement bénéficiant de la garantie Bpifrance
 
 <!-- tableau id=p062-t187 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1961,7 +1913,7 @@ Cela passe également par un soutien aux projets de localisation de l’activit�
 #### 3.1 – Nombre d’emplois créés ou confortés grâce aux dispositifs de relocalisations sectorielles ou territoriales
 
 <!-- tableau id=p063-t546 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1989,7 +1941,7 @@ Les mesures du volet Export du Plan de relance ont visé à renforcer la force d
 #### 4.1 – Nombre de missions VIE engagées dans les PME et ETI
 
 <!-- tableau id=p064-t298 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2015,7 +1967,7 @@ Le nombre de chèques relance VIE attribués est de 889 en 2021, 810 en 2022. Le
 #### 4.2 – Taux d’impact en termes de courant d’affaire du chèque export
 
 <!-- tableau id=p064-t664 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2048,7 +2000,7 @@ La numérisation des entreprises est un enjeu de compétitivité et de productiv
 #### 5.1 – Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises
 
 <!-- tableau id=p065-t415 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2072,10 +2024,8 @@ Limites et biais :  cet indicateur concerne majoritairement les PME, et exclut l
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p066-t265 pages=66 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2093,10 +2043,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p066-t495 pages=66 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2117,10 +2065,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 67 -->
 <!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 363 Compétitivité 67 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p067-t227 pages=67 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2140,10 +2086,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 |  |  | 42 272 949 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p067-t558 pages=67-68 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2179,10 +2123,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p069-t261 pages=69 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2202,20 +2144,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p070-t300 pages=70 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2023 |
 | --- | --- | --- | --- | --- |
 | 1 740 709 226 | 0 | 331 934 171 | 2 166 224 862 | 730 000 000 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p070-t412 pages=70 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2024 |  | CP 2025 |  | CP 2026 |  | CP au-delà de 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2227,10 +2165,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 Totaux 65 985 600 69 304 542 42 272 949 10 893 011
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p070-t645 pages=70 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -2244,10 +2180,8 @@ La prévision des engagements non couverts par des paiements est fondée sur une
 
 ### Justification par action
 
-#### ACTION 01 – Financement des entreprises
-
 <!-- tableau id=p072-t215 pages=72 -->
-ACTION 01 – Financement des entreprises
+- **Titre** : ACTION 01 – Financement des entreprises
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2259,10 +2193,8 @@ Durant la crise sanitaire, les entreprises françaises ont largement bénéfici�
 
 Les dépenses pour 2024 seront financées par le report des crédits précédemment ouverts en lois de finances.
 
-#### ACTION 02 – Souveraineté technologique et résilience
-
 <!-- tableau id=p072-t509 pages=72 -->
-ACTION 02 – Souveraineté technologique et résilience
+- **Titre** : ACTION 02 – Souveraineté technologique et résilience
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2274,10 +2206,8 @@ Le Plan de relance comprend un axe relatif à la souveraineté technologique et 
 
 Afin de poursuivre la réalisation des mesures de ce volet en 2024, initiée pour partie dès 2020, 27,4 M€ en CP sont prévus en PLF.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t730 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2295,10 +2225,8 @@ Le Plan de relance comprend un axe relatif à la souveraineté technologique et 
 
 Des ouvertures de crédits de paiement sont proposées en 2024 sur le dispositif relocalisation des territoires pour 27,4 M€. Les derniers paiements devraient intervenir en 2023 au titre des relocalisations sectorielles. Ils s’achèveront en 2024 au titre des relocalisations territoriales.
 
-#### ACTION 03 – Plan de soutien à l'export
-
 <!-- tableau id=p073-t341 pages=73 -->
-ACTION 03 – Plan de soutien à l'export
+- **Titre** : ACTION 03 – Plan de soutien à l'export
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2310,10 +2238,8 @@ Le Plan de relance apporte un soutien financier aux entreprises, en particulier 
 
 8 M€ en CP sont prévus en 2024, au titre de la dotation aux fonds d’études et d’aide au secteur privé (titre 6).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p073-t604 pages=73 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2326,10 +2252,8 @@ Le Plan de relance apporte un soutien financier aux entreprises, en particulier 
 <!-- p. 74 -->
 <!-- entete-page: 74 Compétitivité Programme n° 363 Justification au premier euro PLF 2024 -->
 
-#### ACTION 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
-
 <!-- tableau id=p074-t175 pages=74 -->
-ACTION 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
+- **Titre** : ACTION 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2339,10 +2263,8 @@ ACTION 04 – Mise à niveau numérique de l'État, des territoires et des entre
 
 L’action n° 04 regroupe à la fois les crédits destinés à l’accompagnement au numérique des TPE, des PME et des ETI pour favoriser leur montée en gamme et leur compétitivité, et les crédits destinés à la transformation numérique de l’État et des territoires dans une perspective d’amélioration des services publics.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p074-t384 pages=74 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2374,10 +2296,8 @@ L’annuité 2024 permettra de finaliser les derniers dispositifs ouverts pour l
 
 De manière plus résiduelle, 2024 sera également marquée par les derniers paiements attendus au titre des actions menées au profit des ministères et des établissements sous tutelle ministérielle visant à développer une capacité nationale mutualisée de cybersécurité (proposition de solutions avancées de cyberdéfense « automatisées », déploiement des solutions de détection des cyberattaques supervisées par l’ANSSI). Ces dépenses sont effectuées pour partie en en titre 3 (0,2 M€) et en titre 5 (0,1 M€).
 
-#### ACTION 06 – Commandes militaires
-
 <!-- tableau id=p075-t285 pages=75 -->
-ACTION 06 – Commandes militaires
+- **Titre** : ACTION 06 – Commandes militaires
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2387,10 +2307,8 @@ ACTION 06 – Commandes militaires
 
 L’action 6 « commandes militaires » porte 10 M€ en CP en 2024 (titre 5). Ces crédits doivent permettre la poursuite du plan d’acquisition d’hélicoptères par la gendarmerie nationale afin de renforcer la capacité aérienne des forces.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p075-t479 pages=75 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2482,7 +2400,7 @@ Enfin, des efforts sont également consentis en faveur de la recherche (action n
 #### 1.1 – Taux de consommation des crédits
 
 <!-- tableau id=p080-t336 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2507,7 +2425,7 @@ Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du T
 #### 2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle
 
 <!-- tableau id=p080-t753 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2526,7 +2444,7 @@ Source des données :  Il s’agit du nombre d’entreprises ayant formulé une 
 #### 2.2 – Nombre de salariés concernés par l’activité partielle
 
 <!-- tableau id=p081-t299 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2542,7 +2460,7 @@ Sources des données :   Il s’agit du nombre maximal de salariés ayant fait l
 #### 2.3 – Nombre d’heures chômées financées par l’activité partielle
 
 <!-- tableau id=p081-t501 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2565,7 +2483,7 @@ Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du T
 #### 3.1 – Faciliter l'insertion dans l'emploi des jeunes
 
 <!-- tableau id=p082-t197 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2621,10 +2539,8 @@ Le programme 364 « Cohésion » ne portant plus de crédit du Ministère du T
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2023 ET 2024
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p084-t265 pages=84 lignes="LFI 2023|PLF 2024" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2636,10 +2552,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p084-t422 pages=84 lignes="LFI 2023|PLF 2024" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -2654,10 +2568,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 85 -->
 <!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Programme n° 364 Cohésion 85 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
-
 <!-- tableau id=p085-t227 pages=85 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2671,10 +2583,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 | + | Prévision indicative 2026 |  |  | 24 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
-
 <!-- tableau id=p085-t483 pages=85 lignes="LFI 2023|PLF 2024" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2697,10 +2607,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p086-t261 pages=86 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2722,20 +2630,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2023
-
 <!-- tableau id=p087-t298 pages=87 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2023
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 (RAP 2022) | 2 163 960 523 | Engagements sur années antérieures non couverts par des paiements au 31/12/2022 y.c. travaux de fin de gestion postérieurs au RAP 2022 | 0 | AE (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | 132 818 743 | CP (LFI + LFR + Décret d’avance) 2023 + Reports 2022 vers 2023 + Prévision de FdC et AdP | 1 670 751 203 | Évaluation des engagements non couverts par des paiements au 31/12/2023 | 1 420 000 000 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p087-t412 pages=87 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2024 |  | CP 2025 |  | CP 2026 |  | CP au-delà de 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2747,10 +2651,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 
 Totaux 178 900 000 105 182 353 24 000 000 6 931 934
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
-
 <!-- tableau id=p087-t645 pages=87 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2024
 
 | CP 2024 demandés sur AE nouvelles en 2024 / AE 2024 | CP 2025 sur AE nouvelles en 2024 / AE 2024 | CP 2026 sur AE nouvelles en 2024 / AE 2024 | CP au-delà de 2026 sur AE nouvelles en 2024 / AE 2024 |
 | --- | --- | --- | --- |
@@ -2764,10 +2666,8 @@ La prévision des engagements non couverts par des paiements est fondée sur une
 
 ### Justification par action
 
-#### ACTION 07 – Cohésion territoriale
-
 <!-- tableau id=p088-t199 pages=88 -->
-ACTION 07 – Cohésion territoriale
+- **Titre** : ACTION 07 – Cohésion territoriale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2779,10 +2679,8 @@ Le plan de relance se veut à la fois solidaire et territorial avec le souci d�
 
 Cette action rassemble les moyens du plan de relance dédiés au soutien des territoires et à la cohésion territoriale. Elle inclut notamment les garanties de recettes octroyées aux collectivités territoriales pour leur permettre de faire face aux impacts de la crise sanitaire, ainsi qu’un ensemble de dispositifs visant à soutenir l’activité dans les territoires et à renforcer leur résilience sur le long terme : développement du numérique, renforcement des infrastructures routières et notamment des ponts, rénovation des commerces de centre-ville, développement du tourisme durable.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p088-t510 pages=88 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

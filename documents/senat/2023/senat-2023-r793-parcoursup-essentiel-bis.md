@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 28 JUIN 2023 -->
 
 # L’ESSENTIEL
 
@@ -47,7 +46,6 @@ Le site Parcoursup et la procédure d’affectation associée ont indéniablemen
 [^1]: 1 Ce chiffre comprend les vœux et les sous-vœux.
 
 <!-- p. 2 -->
-<!-- pied-page: - 2 - -->
 
 Source : page extraite du site Parcoursup
 
@@ -62,7 +60,6 @@ Alors que les améliorations informationnelles et procédurales apportées à Pa
 [^1]: 1 En 2023, les lycéens pourront hiérarchiser leurs vœux placés sur liste d’attente du 30 juin au 3 juillet, en lieu et place du 15 au 18 juillet, en 2022. En outre, la phase principale prendra fin le 7 juillet 2023, en même temps que la fin de l’année scolaire, soit une semaine plus tôt que l’an dernier.
 
 <!-- p. 3 -->
-<!-- pied-page: - 3 - -->
 
 ## des usagers trouvent Parcoursup « stressant »1.
 
@@ -87,7 +84,6 @@ Comme le précise toutefois le Comité éthique et scientifique de Parcoursup da
 La masse d’informations disponible sur Parcoursup n’a de sens que si elle est comprise et exploitable par les usagers. Pour le rapporteur, l’enjeu n’est désormais plus celui de la quantité, mais celui de la qualité de l’information, c’est-à-dire son degré de clarté et d’intelligibilité. Les évolutions introduites en 2023 dans la fiche de présentation des formations, notamment s’agissant des critères d’analyse des candidatures, vont dans le bon sens, mais elles nécessitent un temps d’appropriation plus ou moins long selon les formations. Il appartient au ministère de l’enseignement supérieur de 1 Résultat de l’enquête Ipsos 2022, « L’opinion des néo-bacheliers à l’égard de Parcoursup ». 2 Comité ethnique et scientifique de Parcoursup, 5ème rapport annuel au Parlement, février 2023. 3 En Allemagne, Finlande, Suède, Danemark, Norvège, la pondération des critères utilisés par les formations est généralement rendue publique et explicitée. Cette approche facilite l’acceptation des décisions d’affectation, en limitant les soupçons d’arbitraire.
 
 <!-- p. 4 -->
-<!-- pied-page: - 4 - -->
 
 ### les accompagner dans ce travail en mettant à leur disposition, au moment du paramétrage des fiches de présentation, une « boîte à outils » partagée.
 
@@ -122,7 +118,6 @@ Le rapporteur salue les nouvelles modalités d’information sur les critères d
 [^1]: 1 Cf. rapport annuel 2021 du Comité éthique et scientifique de Parcoursup.
 
 <!-- p. 5 -->
-<!-- pied-page: - 5 - -->
 
 Dans les universités, l’existence d’un algorithme de pré-classement, non rendu public, est quasi systématique au vu du nombre très important de candidatures. Dans les lycées à CPGE, le traitement humain est prépondérant, avec un spectre de critères plus large à mesure que la sélectivité de l’établissement augmente, et dont la pondération quantitative reste parfois vague. Les écoles d’ingénieur partenaires du groupe Institut national des sciences appliquées (Insa) ont, quant à elles, recours au même algorithme « maison » de pré-classement, pour lequel n’est indiquée que la pondération des trois grandes masses le composant (dossier scolaire, notes du baccalauréat, note de l’entretien). Sciences Po Paris, à l’inverse, ne fait intervenir aucune formule mathématique de pré-sélection.
 
@@ -141,7 +136,6 @@ La prise en compte ou non du lycée d’origine dans les paramètres de classeme
 Substituer au critère du lycée d’origine un critère plus objectif, fondé sur l’écart de notation existant entre la moyenne du contrôle continu de terminale et les résultats au baccalauréat. 1 Résultats académiques ; compétences académiques ; acquis méthodologiques, savoir-faire, savoir-être ; motivation, connaissance de la formation et cohérence du projet ; engagements, activités et centres d’intérêt. 2 « Essentiel », « très important », « important », « complémentaire ». 3 Cour des comptes, « Un premier bilan de l’accès à l’enseignement supérieur dans le cadre de la loi Orientation et réussite des étudiants », février 2020. 4 Décision n° 2019-021.
 
 <!-- p. 6 -->
-<!-- pied-page: - 6 - -->
 
 ## D. MIEUX PRENDRE EN COMPTE CERTAINES CATÉGORIES DE CANDIDATS
 
@@ -170,7 +164,6 @@ Pour le rapporteur, ce constat est révélateur d’un modèle « linéaire » d
 [^1]: 1 Quotas de boursiers dans Parcoursup : le plancher a été fixé à 5 % pour toutes les formations dont la part de lycéens boursiers parmi les candidats était inférieure à ce chiffre. Pour les autres formations, le taux minimum est égal à la part de candidats bénéficiaires d’une bourse nationale de lycée, chiffre auquel s’ajoute systématiquement deux points. 2 Rapport précité. 3 Jusqu’à présent, la définition retenue est celle des bénéficiaires d’une bourse nationale de lycée. 4 Il n’existe pas de définition formelle de la catégorie des étudiants en reprise d’études. La notion de « reprise d’études » est toutefois associée à celle de formation tout au long de la vie. Sous le terme « candidats en reprises d’études », le service de statistiques et d’analyses (Sies) du ministère de l’enseignement supérieur retient la définition, très large, de candidats qui « n’étaient pas scolarisés l’année précédente ».
 
 <!-- p. 7 -->
-<!-- pied-page: - 7 - -->
 
 # 3. METTRE À DISPOSITION DES LYCÉENS UN SERVICE PUBLIC AMBITIEUX DE L’ACCOMPAGNEMENT À L’ORIENTATION : LE PENDANT INDISPENSABLE À PARCOURSUP ET À LA RÉFORME DU LYCÉE
 
@@ -201,7 +194,6 @@ Ces inégalités ne sont certes pas nouvelles, mais elles apparaissent plus dist
 [^1]: 1 Mmes Marie-Paule Couto et Marion Valarcher, sociologues, autrices de l’étude « La motivation au pied de la lettre. Construction et expression des aspirations scolaires sur Parcoursup » ; Mme Agnès Van Zanten, sociologue de l’éducation, directrice de recherche CNRS/Sciences-Po/Centre de recherche sur les inégalités sociales (CRIS) ; Mme Anne-Claudine Oller, sociologue, autrice du livre « Le coaching scolaire. Un marché de la réalisation de soi ».
 
 <!-- p. 8 -->
-<!-- pied-page: - 8 - -->
 
 Cette nécessité ne s’exprime pas que pour le choix des études supérieures, mais aussi pour le déroulement de la scolarité au lycée. La réforme du baccalauréat et du lycée, avec notamment la nouvelle organisation des enseignements de spécialité, ont rendu les choix d’orientation plus précoces – la détermination des spécialités s’effectuant dès la classe de seconde – et plus décisifs – les spécialités suivies en première et en terminale conditionnant largement l’orientation post-baccalauréat.
 

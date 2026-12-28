@@ -250,10 +250,8 @@ Les dépenses administratives progressent de + 2 Md€ par an en moyenne par rap
 
 La politique agricole commune est stabilisée au niveau actuel (augmentation de + 2 %). Alors que l’agriculture représentait 42 % du budget de l’UE entre 2007 et 2013, elle en représente 39 % dans le cadre 2014-2020.
 
-##### Comparaison entre les CFP 2007-2013 et 2014-2020
-
 <!-- tableau id=p010-t207 pages=10 -->
-Comparaison entre les CFP 2007-2013 et 2014-2020
+- **Titre** : Comparaison entre les CFP 2007-2013 et 2014-2020
 
 | CE en Md€ | 2007-2013 | 2014-2020 | Ecart en Md€ | Ecart en % |
 | --- | --- | --- | --- | --- |
@@ -268,7 +266,7 @@ Comparaison entre les CFP 2007-2013 et 2014-2020
 | TOTAL CE | 976 | 1 083 | 107 | 11% |
 | TOTAL CP | 926 | 1 024 | 98 | 11% |
 
-Source : décision du Parlement européen et du Conseil du 22 juillet 2013 (2013/419/UE), règlement CFP retraité
+- **Source** : décision du Parlement européen et du Conseil du 22 juillet 2013 (2013/419/UE), règlement CFP retraité
 <!-- /tableau -->
 
 en euros courants.
@@ -339,10 +337,8 @@ Lorsque la Commission considère qu’il est nécessaire de recourir à ces inst
 
 Elle doit au préalable examiner les possibilités de redéploiements au sein des rubriques concernées avant de les mobiliser, en tenant compte d’une éventuelle sous-consommation des crédits14.
 
-##### Plafonds des instruments spéciaux dans le cadre financier 2014-2020
-
 <!-- tableau id=p012-t637 pages=12 -->
-Plafonds des instruments spéciaux dans le cadre financier 2014-2020
+- **Titre** : Plafonds des instruments spéciaux dans le cadre financier 2014-2020
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -351,9 +347,9 @@ Plafonds des instruments spéciaux dans le cadre financier 2014-2020
 | FSUE | 531 | 541 | 552 | 563 | 574 | 586 | 598 | 3 945 |
 | Instrument de flexibilité | 500 | 510 | 520 | 676 | 689 | 703 | 717 | 4 315 |
 | Total instruments spéciaux | 1 487 | 1 516 | 1 547 | 1 746 | 1 781 | 1 816 | 1 853 | 11 745 |
-<!-- /tableau -->
 
-Source : direction du budget ; règlement CFP ; révision à mi-parcours du cadre financier pluriannuel.
+- **Source** : direction du budget ; règlement CFP ; révision à mi-parcours du cadre financier pluriannuel.
+<!-- /tableau -->
 
 [^12]: 12 Le RAL désigne les engagements non encore couverts par des paiements. 13 La marge pour imprévus a été mobilisée à hauteur de 1 164,4 M€ en crédits d’engagement pour la rubrique 3 (Sécurité et citoyenneté). COM(2016) 314 30.06.2016 14 L’AII ne prévoit toutefois pas explicitement cet examen pour le FEM.
 
@@ -432,10 +428,8 @@ Le 2 mai 2018, la Commission a présenté une communication relative à un « bu
 
 Dans la proposition de règlement établissant un cadre financier pluriannuel pour 2021-2027, la Commission propose un montant global de 1 279 M€ de crédits d’engagements (CE) en euros courants sous les plafonds, soit une augmentation de + 20 % par rapport au cadre précédent à périmètre comparable, dans un contexte où, par ailleurs, l’Union doit faire face au départ du troisième plus gros contributeur net au budget de l’Union, le Royaume-Uni. Le montant total du CFP avec les instruments hors plafonds s’élève à 1 309 Md€ dans la proposition de la Commission.
 
-##### Proposition de cadre financier pluriannuel 2021-2027 à périmètre courant (en M€ courants)
-
 <!-- tableau id=p015-t375 pages=15 -->
-Proposition de cadre financier pluriannuel 2021-2027 à périmètre courant (en M€ courants)
+- **Titre** : Proposition de cadre financier pluriannuel 2021-2027 à périmètre courant (en M€ courants)
 
 | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total | Crédit d'engagement 2021 2022 2023 2024 2025 2026 2027 Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -575,10 +569,8 @@ L’architecture du budget est largement modifiée par rapport au cadre précéd
 <!-- p. 19 -->
 <!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 19 -->
 
-##### Comparaison de la structure du CFP 2014-2020 et du CFP 2021-2027
-
 <!-- tableau id=p019-t137 pages=19 -->
-Comparaison de la structure du CFP 2014-2020 et du CFP 2021-2027
+- **Titre** : Comparaison de la structure du CFP 2014-2020 et du CFP 2021-2027
 
 | CFP 2014-2020 | CFP 2021-2027 |
 | --- | --- |
@@ -646,9 +638,9 @@ Comparaison de la structure du CFP 2014-2020 et du CFP 2021-2027
 | Aide humanitaire |  |
 | Politique étrangère et de sécurité commune |  |
 | › Rubrique 5 : « Administration » | Rubrique 7 : « Administration publique européenne » |
-<!-- /tableau -->
 
-Source : Commission européenne
+- **Source** : Commission européenne
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 20 -->
@@ -1340,10 +1332,8 @@ La nouvelle DRP diminue le taux de retenue sur les RPT de 25 % à 20 %, ce qui r
 <!-- p. 39 -->
 <!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 39 -->
 
-##### Tableau comparatif des rabais accordés selon la DRP 2007-2013 et la DRP 2014-2020
-
 <!-- tableau id=p039-t137 pages=39 -->
-Tableau comparatif des rabais accordés selon la DRP 2007-2013 et la DRP 2014-2020
+- **Titre** : Tableau comparatif des rabais accordés selon la DRP 2007-2013 et la DRP 2014-2020
 
 | Correction britannique et "rabais sur le rabais" › Rabais forfaitaires sur le RNB (en M€ 2004 pour la DRP 2007 et en M€ 2011 pour la DRP 2014) › Taux d'appel réduits de TVA | DRP 2007-2013 DRP 2014-2020 › Inchangé › 2 États membres bénéficient d'un rabais forfaitaire : Pays-Bas : 605 M€ Suède : 150 M€ › 0,225 % pour l’Autriche 0,15 % pour l’Allemagne 0,10 % pour les Pays-Bas et la Suède | DRP 2007-2013 DRP 2014-2020 › Inchangé › Les Pays Bas et la Suède gardent leur rabais : Pays-Bas : 695 M€ Suède : 185 M€ 2 autres États membres obtiennent un rabais : Autriche : 30 M€ en 2014, 20 M€ en 2015, 10 M€ en 2016 Danemark : 130 M€ › 0,15 % au lieu de 0,30 % pour l'Allemagne, les Pays-Bas et la Suède |
 | --- | --- | --- |
@@ -1389,10 +1379,8 @@ Source : Commission, projet de budget 2020
 
 Sur le long terme, la diminution de la part des ressources propres traditionnelles et de celle de la ressource TVA au profit de la contribution RNB constitue une tendance de fond.
 
-##### Évolution des recettes du budget de l’Union européenne entre 1996 et 2019
-
 <!-- tableau id=p040-t172 pages=40 -->
-Évolution des recettes du budget de l’Union européenne entre 1996 et 2019
+- **Titre** : Évolution des recettes du budget de l’Union européenne entre 1996 et 2019
 
 | En Md€ | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1402,7 +1390,7 @@ Sur le long terme, la diminution de la part des ressources propres traditionnell
 | Ressource RNB | 21,1 | 26,9 | 35,0 | 37,5 | 37,6 | 34,9 | 45,9 | 51,2 | 69,0 | 70,9 | 70,1 | 73,9 | 74,5 | 82,0 | 91,1 | 88,4 | 98,2 | 110,2 | 99,1 | 101,0 | 95,6 | 78,6 | 105,8 | 105,4 |
 | Total | 81,4 | 80,7 | 84,5 | 87,1 | 92,8 | 94,3 | 95,4 | 93,5 | 103,5 | 107,1 | 108,4 | 117,6 | 121,6 | 117,6 | 127,8 | 130,0 | 139,5 | 149,5 | 143,9 | 146,0 | 144,1 | 139,0 | 158,6 | 148,4 |
 
-* 2019 : prévisions. Source : Commission, rapport financier 2018 ; budget 2019 (dont BR 1 à 4)
+- **Note** : * 2019 : prévisions. Source : Commission, rapport financier 2018 ; budget 2019 (dont BR 1 à 4)
 <!-- /tableau -->
 
 ##### Composition des recettes du budget de l’Union européenne entre 1994 et 2019 (en %)
@@ -1414,10 +1402,8 @@ Sur le long terme, la diminution de la part des ressources propres traditionnell
 
 #### Contribution des États membres au financement du budget de l’UE
 
-##### Les ressources propres par État membre selon le rapport financier 2018
-
 <!-- tableau id=p041-t162 pages=41 -->
-Les ressources propres par État membre selon le rapport financier 2018
+- **Titre** : Les ressources propres par État membre selon le rapport financier 2018
 
 | En M€ | Ressource propre TVA (1) | Ressource propre RNB * (2) | Correction britannique (3) | Contribution nationale (A)=(1)+(2)+(3) › En M€ | Contribution nationale (A)=(1)+(2)+(3) › En % | Ressources propres traditionnelles (RPT) (B) › En M€ | Ressources propres traditionnelles (RPT) (B) › En % | TOTAL (A)+(B) › En M€ | TOTAL (A)+(B) › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1451,7 +1437,7 @@ Les ressources propres par État membre selon le rapport financier 2018
 | Malte | 18 | 78 | 6 | 103 | 0,1% | 13 | 0,1% | 115 | 0,1% |
 | Total UE- 28 | 17 625 | 104 498 | 1** | 122 124 | 100% | 20 232 | 100% | 142 355 | 100% |
 
-* Afin de simplifier la présentation, la ressource propre RNB inclut l’ajustement JAI (coût supporté par les autres États membres du fait de de la non-participation du Royaume-Uni, de l’Irlande et du Danemark à certains programmes), le paiement des rabais forfaitaires sur le RNB ainsi que quelques ajustements liés à l’application rétroactive de la DRP (mais pour des montants marginaux). ** Le total des paiements de la correction britannique n’est pas nécessairement égal à zéro, en raison de différences de taux de change. Source : calcul à partir des données établies par la Commission européenne dans son rapport financier annuel 2017. S'agissant des ressources propres, des écarts avec les chiffres en comptabilité budgétaire française (cf. supra) s'expliquent par des différences de comptabilisation.
+- **Note** : * Afin de simplifier la présentation, la ressource propre RNB inclut l’ajustement JAI (coût supporté par les autres États membres du fait de de la non-participation du Royaume-Uni, de l’Irlande et du Danemark à certains programmes), le paiement des rabais forfaitaires sur le RNB ainsi que quelques ajustements liés à l’application rétroactive de la DRP (mais pour des montants marginaux). ** Le total des paiements de la correction britannique n’est pas nécessairement égal à zéro, en raison de différences de taux de change. Source : calcul à partir des données établies par la Commission européenne dans son rapport financier annuel 2017. S'agissant des ressources propres, des écarts avec les chiffres en comptabilité budgétaire française (cf. supra) s'expliquent par des différences de comptabilisation.
 <!-- /tableau -->
 
 En 2018, l’Allemagne reste le premier contributeur en volume au budget de l’Union, suivie par la France, l’Italie et le Royaume-Uni (y compris rabais).
@@ -1459,10 +1445,8 @@ En 2018, l’Allemagne reste le premier contributeur en volume au budget de l’
 <!-- p. 42 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 42 -->
 
-##### Part relative de la contribution de chaque État membre dans le financement du budget de l'Union (en %)
-
 <!-- tableau id=p042-t137 pages=42 -->
-Part relative de la contribution de chaque État membre dans le financement du budget de l'Union (en %)
+- **Titre** : Part relative de la contribution de chaque État membre dans le financement du budget de l'Union (en %)
 
 | (en %) | 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019* 24,4% 22,6% 23,0% 21,3% 20,0% 20,0% 19,0% 19,2% 20,4% 20,0% 19,3% 20,3% 21,0% 21,2% 19,7% 20,7% 20,3% 20,6% 20,6% 17,9% 18,2% 18,1% 16,8% 16,7% 16,3% 15,9% 16,8% 17,4% 16,4% 16,3% 16,5% 16,7% 16,1% 15,4% 16,0% 15,3% 15,6% 15,6% 14,4% 14,5% 14,1% 14,5% 13,4% 13,2% 13,1% 14,1% 13,3% 12,9% 13,4% 12,8% 12,3% 12,2% 12,0% 11,9% 11,9% 12,0% 11,6% 9,6% 13,1% 11,9% 12,3% 12,1% 12,1% 12,7% 9,2% 8,7% 12,3% 11,5% 12,5% 12,2% 11,0% 15,7% 12,0% 11,9% 11,5% 11,5% 8,2% 8,4% 8,9% 8,8% 9,4% 9,6% 9,2% 9,3% 9,7% 8,5% 9,2% 8,3% 8,1% 8,5% 7,5% 8,4% 8,2% 8,3% 8,4% 6,8% 5,7% 5,9% 5,5% 5,9% 6,0% 4,8% 5,0% 5,0% 4,7% 4,9% 4,7% 4,7% 5,6% 5,1% 5,1% 5,7% 5,2% 5,3% 4,4% 3,9% 4,2% 4,0% 4,0% 4,1% 4,1% 4,3% 4,1% 4,0% 4,1% 4,1% 3,8% 4,1% 4,1% 4,3% 4,4% 4,2% 4,2% 2,9% 2,7% 3,0% 2,8% 2,6% 2,6% 2,3% 2,6% 2,4% 2,7% 2,8% 2,9% 3,0% 3,0% 2,7% 2,9% 2,9% 2,7% 2,7% 1,4% 2,3% 2,4% 2,6% 3,2% 2,7% 3,1% 3,0% 3,0% 3,0% 3,0% 3,2% 3,1% 3,2% 3,3% 3,5% | 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019* 24,4% 22,6% 23,0% 21,3% 20,0% 20,0% 19,0% 19,2% 20,4% 20,0% 19,3% 20,3% 21,0% 21,2% 19,7% 20,7% 20,3% 20,6% 20,6% 17,9% 18,2% 18,1% 16,8% 16,7% 16,3% 15,9% 16,8% 17,4% 16,4% 16,3% 16,5% 16,7% 16,1% 15,4% 16,0% 15,3% 15,6% 15,6% 14,4% 14,5% 14,1% 14,5% 13,4% 13,2% 13,1% 14,1% 13,3% 12,9% 13,4% 12,8% 12,3% 12,2% 12,0% 11,9% 11,9% 12,0% 11,6% 9,6% 13,1% 11,9% 12,3% 12,1% 12,1% 12,7% 9,2% 8,7% 12,3% 11,5% 12,5% 12,2% 11,0% 15,7% 12,0% 11,9% 11,5% 11,5% 8,2% 8,4% 8,9% 8,8% 9,4% 9,6% 9,2% 9,3% 9,7% 8,5% 9,2% 8,3% 8,1% 8,5% 7,5% 8,4% 8,2% 8,3% 8,4% 6,8% 5,7% 5,9% 5,5% 5,9% 6,0% 4,8% 5,0% 5,0% 4,7% 4,9% 4,7% 4,7% 5,6% 5,1% 5,1% 5,7% 5,2% 5,3% 4,4% 3,9% 4,2% 4,0% 4,0% 4,1% 4,1% 4,3% 4,1% 4,0% 4,1% 4,1% 3,8% 4,1% 4,1% 4,3% 4,4% 4,2% 4,2% 2,9% 2,7% 3,0% 2,8% 2,6% 2,6% 2,3% 2,6% 2,4% 2,7% 2,8% 2,9% 3,0% 3,0% 2,7% 2,9% 2,9% 2,7% 2,7% 1,4% 2,3% 2,4% 2,6% 3,2% 2,7% 3,1% 3,0% 3,0% 3,0% 3,0% 3,2% 3,1% 3,2% 3,3% 3,5% | 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019* 24,4% 22,6% 23,0% 21,3% 20,0% 20,0% 19,0% 19,2% 20,4% 20,0% 19,3% 20,3% 21,0% 21,2% 19,7% 20,7% 20,3% 20,6% 20,6% 17,9% 18,2% 18,1% 16,8% 16,7% 16,3% 15,9% 16,8% 17,4% 16,4% 16,3% 16,5% 16,7% 16,1% 15,4% 16,0% 15,3% 15,6% 15,6% 14,4% 14,5% 14,1% 14,5% 13,4% 13,2% 13,1% 14,1% 13,3% 12,9% 13,4% 12,8% 12,3% 12,2% 12,0% 11,9% 11,9% 12,0% 11,6% 9,6% 13,1% 11,9% 12,3% 12,1% 12,1% 12,7% 9,2% 8,7% 12,3% 11,5% 12,5% 12,2% 11,0% 15,7% 12,0% 11,9% 11,5% 11,5% 8,2% 8,4% 8,9% 8,8% 9,4% 9,6% 9,2% 9,3% 9,7% 8,5% 9,2% 8,3% 8,1% 8,5% 7,5% 8,4% 8,2% 8,3% 8,4% 6,8% 5,7% 5,9% 5,5% 5,9% 6,0% 4,8% 5,0% 5,0% 4,7% 4,9% 4,7% 4,7% 5,6% 5,1% 5,1% 5,7% 5,2% 5,3% 4,4% 3,9% 4,2% 4,0% 4,0% 4,1% 4,1% 4,3% 4,1% 4,0% 4,1% 4,1% 3,8% 4,1% 4,1% 4,3% 4,4% 4,2% 4,2% 2,9% 2,7% 3,0% 2,8% 2,6% 2,6% 2,3% 2,6% 2,4% 2,7% 2,8% 2,9% 3,0% 3,0% 2,7% 2,9% 2,9% 2,7% 2,7% 1,4% 2,3% 2,4% 2,6% 3,2% 2,7% 3,1% 3,0% 3,0% 3,0% 3,0% 3,2% 3,1% 3,2% 3,3% 3,5% |
 | --- | --- | --- | --- |
@@ -1494,9 +1478,9 @@ Part relative de la contribution de chaque État membre dans le financement du b
 | › Estonie |  | 0,1% 0,1% 0,1% 0,2% 0,1% 0,1% 0,1% 0,1% 0,1% 0,2% 0,2% 0,2% 0,2% 0,2% 0,2% 0,2% |  |
 | ›› Chypre |  | 0,1% 0,1% 0,1% 0,2% 0,2% 0,2% 0,2% 0,2% 0,1% | 0,1% 0,1% 0,2% 0,1% 0,1% 0,1% 0,1% |
 | › Malte |  | 0,0% 0% 0% 0,1% 0,1% 0,1% 0,1% 0,1% 0,1% | 0,1% 0,1% 0,1% 0,1% 0,1% 0,1% 0,1% |
-<!-- /tableau -->
 
-Source : Rapport financier 2018 ; budget 2019 y compris BR n° 1 à 4/2019.
+- **Source** : Rapport financier 2018 ; budget 2019 y compris BR n° 1 à 4/2019.
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 44 -->
@@ -1514,10 +1498,8 @@ Source : Rapport financier 2018 ; budget 2019 y compris BR n° 1 à 4/2019.
 
 Le montant de la contribution française au profit de l’Union européenne, constituée du prélèvement sur recettes et des ressources propres traditionnelles (RPT) nettes des frais d’assiette et de perception, a été multiplié par plus de deux en 40 ans, passant de 3,7 % des recettes fiscales françaises en 1982 à 7,9 % en 2020, à périmètre constant.
 
-##### La contribution de la France au budget de l’UE de 2007 à 2020
-
 <!-- tableau id=p045-t303 pages=45 -->
-La contribution de la France au budget de l’UE de 2007 à 2020
+- **Titre** : La contribution de la France au budget de l’UE de 2007 à 2020
 
 | en M€ | LFI | en M€ › LFI | en M€ › LFI | 2007 › LFI | 2008 › LFI | 2009 › LFI | 2010 › LFI | 2011 › LFI | 2012 › LFI | 2013 › LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1552,7 +1534,7 @@ La contribution de la France au budget de l’UE de 2007 à 2020
 | ›› |  | Nouveau périmètre (2010 - …) |  | 20 347 | 19 702 | 18 996 | 16 380 | 20 645 | 21 443 | 21 337 |
 |  |  | Part de la contribution française dans les recettes fiscales nettes |  | 7,9% | 7,6% | 7,3% | 6,1% | 7,6% | 8,3% | 7,9% |
 
-* Avant prise en compte des frais de perception Source : direction du budget. Depuis 2010, les ressources propres traditionnelles (droits de douane et cotisation sucre et isoglucose) ne sont plus intégrées au
+- **Note** : * Avant prise en compte des frais de perception Source : direction du budget. Depuis 2010, les ressources propres traditionnelles (droits de douane et cotisation sucre et isoglucose) ne sont plus intégrées au
 <!-- /tableau -->
 
 périmètre du PSR-UE. Celui-ci comprend uniquement la ressource TVA, la ressource RNB et les autres versements. Avant 2010, le PSR-UE intégrait les RPT ; son périmètre correspondait donc à celui de la contribution brute. La contribution nette est égale à la contribution brute diminuée des frais de perception reversés sous forme de recettes non fiscales au budget de l’État. N.B. : les versements exceptionnels de 2016 à 2018 correspondent au paiement de la part française de la première tranche de la facilité en faveur des réfugiés en Turquie.
@@ -1825,17 +1807,15 @@ La légère diminution observée entre la prévision de PSR-UE inscrite en LFI p
 
 ### Décembre
 
-### Février
-
 <!-- tableau id=p053-t521 pages=53 -->
-Février
+- **Titre** : Février
 
 |  |
 | --- |
 | Budgets rectificatifs en dépenses et en recettes toute l’année |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 <!-- p. 54 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 54 -->
@@ -1844,10 +1824,8 @@ Source : direction du budget.
 
 Les retours des différents États membres sont présentés chaque année par la Commission dans son rapport sur la répartition des dépenses de l’Union européenne. Les données suivantes tiennent compte du rapport financier 2018.
 
-##### Retours en France au titre des principales politiques communes entre 2000 et 2018
-
 <!-- tableau id=p054-t209 pages=54 -->
-Retours en France au titre des principales politiques communes entre 2000 et 2018
+- **Titre** : Retours en France au titre des principales politiques communes entre 2000 et 2018
 
 | en M€ | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1883,9 +1861,9 @@ en M€ 2014 2015 2016 2017 2018 Sous-rubrique 1a 1 797 2 221 2 216 2 593 2 533 
 | 128 | 190 | 315 | 172 | 168 |
 | - | - | - | - | - |
 | 13 140 10,9% 339 - 13 479 10,5% | 14 114 11,5% 329 26 14 468 11,1% | 10 912 9,9% 363 - 11 275 9,6% | 13 143 12,8% 359 2 13 505 12,1% | 14 301 11,7% 430 47 14 778 11,3% |
-<!-- /tableau -->
 
-Source : Commission européenne, rapports financiers 2000-2018.
+- **Source** : Commission européenne, rapports financiers 2000-2018.
+<!-- /tableau -->
 
 En 2018, les dépenses réalisées en France se sont élevées à 14,8 Md€, ce qui représente 11,3 % du total des dépenses réparties de l’Union (dépenses administratives incluses), soit 130,4 Md€. En volume, les retours sont restés relativement stables depuis les années 2000. On observe néanmoins une réduction progressive des retours en pourcentage.
 
@@ -1951,10 +1929,8 @@ En 2018, le solde net de la France est estimé à - 7 442 M€ selon la méthode
 
 En 2018, selon la méthode de la Commission, la France est le troisième contributeur net en volume, derrière l’Allemagne (- 13,4 Md€) et le Royaume-Uni (- 6,9 Md€), et devant l’Italie (- 5,1 Md€) et les Pays-Bas (- 2,4 Md€). La France fait ainsi partie des principaux contributeurs nets au budget de l’Union, tant en valeur qu’en pourcentage de son RNB. La France, l’Allemagne et le Royaume-Uni représentent à eux seuls plus des deux tiers (67,2 %) de l’ensemble des contributions nettes au budget de l’Union.
 
-##### Solde net français de 2000 à 2018 en millions d’euros et en pourcentage du RNB
-
 <!-- tableau id=p056-t336 pages=56 -->
-Solde net français de 2000 à 2018 en millions d’euros et en pourcentage du RNB
+- **Titre** : Solde net français de 2000 à 2018 en millions d’euros et en pourcentage du RNB
 
 | en M€ | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2207,10 +2183,8 @@ Le projet de budget de la Commission sert de référence aux discussions entre l
 
 Selon la Commission, le projet de budget pour 2020 a été conçu de façon à optimiser le financement des programmes existants et à assurer une transition optimale avec la nouvelle génération de programmes qui commencera en 2021.
 
-##### Tableau comparatif du budget 2019, du projet de budget 2020 et de la position du Conseil sur le projet de budget 2020
-
 <!-- tableau id=p060-t517 pages=60 -->
-Tableau comparatif du budget 2019, du projet de budget 2020 et de la position du Conseil sur le projet de budget 2020
+- **Titre** : Tableau comparatif du budget 2019, du projet de budget 2020 et de la position du Conseil sur le projet de budget 2020
 
 | en M€ › Rubrique 1a Rubrique 1b Rubrique 2 Rubrique 3 Rubrique 4 Rubrique 5 | Budget 2019 (dont BR 1 à 3) › CE CP › 23 435 20 522 57 192 47 035 59 642 57 400 3 787 3 527 11 319 9 358 9 943 9 945 | PB 2020 - Commission › CE CP › 24 716 22 109 58 612 50 042 59 995 58 014 3 729 3 724 10 308 8 986 10 324 10 327 | Position du Conseil sur PB 2020 › CE CP › 23 969 22 004 58 470 50 007 59 751 57 774 3 603 3 689 10 114 8 946 10 269 10 272 | Ecart PB 2020 / Budget 2019 › CE CP › \+ 5,5% + 7,7% + 2,5% + 6,4% + 0,6% + 1,1% - 1,5% + 5,6% - 8,9% - 4,0% + 3,8% + 3,8% |  | Ecart position Conseil / Budget 2019 › CE CP › \+ 2,3% + 7,2% + 2,2% + 6,3% + 0,2% + 0,7% - 4,9% + 4,6% - 10,6% - 4,4% + 3,3% + 3,3% |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2222,10 +2196,10 @@ Tableau comparatif du budget 2019, du projet de budget 2020 et de la position du
 | Marges (sens Commission) | 1 291 19 884 | 1 781 20 068 | 3 021 20 346 |  |  |  |  |
 | Montant en % du RNB | 1,01% 0,90% | 0,99% 0,90% | 0,98% 0,90% |  |  |  |  |
 
+- **Source** : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019.
+
 *Incluantlaréservepouraided’urgence lefondspourl’aideàlaMondialisationetlefondsdesolidaritédel’Unioneuropéenne.
 <!-- /tableau -->
-
-Source : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019.
 
 [^45]: 45 Aux termes de l’article 314 alinéa 5 du TFUE, le délai de la conciliation est fixé à 21 jours.
 
@@ -2369,7 +2343,7 @@ Dans le cadre du projet de budget pour l’année 2020, la Commission a présent
 | Autres instruments spéciaux | 12 | 0 | 12 | 12 | 0 | 12 |
 | Total | 6 927 | 2 864 | 9 791 | 7 013 | 3 122 | 10 136 |
 
-Source : Commission européenne, Document de travail n° 5, projet de budget 2020.
+- **Source** : Commission européenne, Document de travail n° 5, projet de budget 2020.
 <!-- /tableau -->
 
 Les recettes affectées de la rubrique 1a « Compétitivité pour la croissance et l’emploi »
@@ -2404,10 +2378,8 @@ Dans une déclaration annexée à la position sur le projet de budget 2020, le C
 
 #### Sous-rubrique 1a : Compétitivité pour la croissance et l’emploi
 
-##### Projet de budget pour 2020 de la rubrique 1a
-
 <!-- tableau id=p066-t176 pages=66 -->
-Projet de budget pour 2020 de la rubrique 1a
+- **Titre** : Projet de budget pour 2020 de la rubrique 1a
 
 | En M€ | Budget 2019 (dont BR 1 à 3) › CE | Budget 2019 (dont BR 1 à 3) › CP | Projet de budget 2020 › CE | Projet de budget 2020 › CP | Position du Conseil 2020 › CE | Position du Conseil 2020 › CP | Evolution PB 2020/Budget 2019 › CE | Evolution PB 2020/Budget 2019 › CP | Evolution Position Conseil/ Budget 2019 › CE | Evolution Position Conseil/ Budget 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2438,10 +2410,10 @@ Projet de budget pour 2020 de la rubrique 1a
 | Plafond | 23 082 |  | 25 191 |  | 25 191 |  |  |  |  |  |
 | Marge | 0 |  | 475 |  | 1 222 |  |  |  |  |  |
 
+- **Source** : Commission européenne, projet de budget 2020 du 5 juin 2019 ; position du Conseil du 3 septembre 2019
+
 *Dont dépenses de support et réalisation avant 2014
 <!-- /tableau -->
-
-Source : Commission européenne, projet de budget 2020 du 5 juin 2019 ; position du Conseil du 3 septembre 2019
 
 ##### Le projet de budget pour 2020 présenté par la Commission européenne
 
@@ -2464,10 +2436,8 @@ En outre, le Conseil a rejeté la proposition de la Commission de réengager des
 
 #### Sous-rubrique 1b : Cohésion économique, sociale et territoriale
 
-##### Projet de budget pour 2020 de la rubrique 1b
-
 <!-- tableau id=p067-t290 pages=67 -->
-Projet de budget pour 2020 de la rubrique 1b
+- **Titre** : Projet de budget pour 2020 de la rubrique 1b
 
 | En M€ | Budget 2019 (dont BR 1 à 3) › CE | Budget 2019 (dont BR 1 à 3) › CP | Projet de budget 2020 › CE | Projet de budget 2020 › CP | Position du Conseil 2020 › CE | Position du Conseil 2020 › CP | Evolution PB 2020/Budget 2019 › CE | Evolution PB 2020/Budget 2019 › CP | Evolution Position Conseil/ Budget 2019 › CE | Evolution Position Conseil/ Budget 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2486,9 +2456,9 @@ Projet de budget pour 2020 de la rubrique 1b
 | Marge globale en engagement |  |  | 142 |  | 0 |  |  |  |  |  |
 | Plafond |  |  | 58 470 |  | 58 470 |  |  |  |  |  |
 | Marge |  |  | 0 |  | 0 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019
+- **Source** : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2020 présenté par la Commission européenne
 
@@ -2511,10 +2481,8 @@ Les deux modifications proposées par le Conseil sur cette sous-rubrique concern
 
 #### Rubrique 2 : croissance durable : ressources naturelles
 
-##### Projet de budget pour 2020 de la rubrique 2
-
 <!-- tableau id=p068-t278 pages=68 -->
-Projet de budget pour 2020 de la rubrique 2
+- **Titre** : Projet de budget pour 2020 de la rubrique 2
 
 | En M€ | Budget 2019 (dont BR 1 à 3) › CE | Budget 2019 (dont BR 1 à 3) › CP | Projet de budget 2020 › CE | Projet de budget 2020 › CP | Position du Conseil 2020 › CE | Position du Conseil 2020 › CP | Evolution PB 2020/Budget 2019 › CE | Evolution PB 2020/Budget 2019 › CP | Evolution Position Conseil/ Budget 2019 › CE | Evolution Position Conseil/ Budget 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2530,9 +2498,9 @@ Projet de budget pour 2020 de la rubrique 2
 | Total | 59 642 | 57 400 | 59 995 | 58 014 | 59 751 | 57 774 | 353 | 614 | 109 | 375 |
 | Plafond |  |  | 60 421 |  | 60 421 |  |  |  |  |  |
 | Marge |  |  | 426 |  | 670 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Commission européenne, projet de budget 2020 du 5 juin 2019 ; position du Conseil du 3 septembre 2019
+- **Source** : Commission européenne, projet de budget 2020 du 5 juin 2019 ; position du Conseil du 3 septembre 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2020 présenté par la Commission européenne
 
@@ -2553,10 +2521,8 @@ On observe, entre la proposition de la Commission et la position du Conseil, une
 
 #### Rubrique 3 : Sécurité et citoyenneté
 
-##### Projet de budget pour 2020 de la rubrique 3
-
 <!-- tableau id=p069-t162 pages=69 -->
-Projet de budget pour 2020 de la rubrique 3
+- **Titre** : Projet de budget pour 2020 de la rubrique 3
 
 | En M€ | Budget 2019 (dont BR 1 à 3) › CE | Budget 2019 (dont BR 1 à 3) › CP | Projet de budget 2020 › CE | Projet de budget 2020 › CP | Position du Conseil 2020 › CE | Position du Conseil 2020 › CP | Evolution PB 2020/Budget 2019 › CE | Evolution PB 2020/Budget 2019 › CP | Evolution Position Conseil/ Budget 2019 › CE | Evolution Position Conseil/ Budget 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2580,9 +2546,9 @@ Projet de budget pour 2020 de la rubrique 3
 | Marge globale en engagement |  |  | 0 |  | 313 |  |  |  |  |  |
 | Plafond |  |  | 2 951 |  | 2 951 |  |  |  |  |  |
 | Marge globale en engagement |  |  | 0 |  | 0 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Commission européenne, projet de budget 2020 du 5 juin 2019 ; position du Conseil du 3 septembre 2019
+- **Source** : Commission européenne, projet de budget 2020 du 5 juin 2019 ; position du Conseil du 3 septembre 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2020 présenté par la Commission européenne
 
@@ -2605,10 +2571,8 @@ De plus, le Conseil propose la mise en réserve, sous forme de crédits provisio
 
 #### Rubrique 4 : L’Europe dans le Monde
 
-##### Projet de budget pour 2020 de la rubrique 4
-
 <!-- tableau id=p070-t162 pages=70 -->
-Projet de budget pour 2020 de la rubrique 4
+- **Titre** : Projet de budget pour 2020 de la rubrique 4
 
 | En M€ | Budget 2019 (dont BR 1 à 3) CE CP 2 423 1 708 2 677 2 060 3 190 2 796 154 100 197 159 377 321 | Budget 2019 (dont BR 1 à 3) CE CP 2 423 1 708 2 677 2 060 3 190 2 796 154 100 197 159 377 321 | Projet de budget 2020 CE CP 1 656 1 507 2 646 1 966 3 252 2 777 162 133 201 180 394 350 | Projet de budget 2020 CE CP 1 656 1 507 2 646 1 966 3 252 2 777 162 133 201 180 394 350 | Position du Conseil 2020 CE CP 1 625 1 497 2 623 1 956 3 182 2 757 154 133 197 180 394 350 | Position du Conseil 2020 CE CP 1 625 1 497 2 623 1 956 3 182 2 757 154 133 197 180 394 350 | Evolution PB 2020/Budget 2019 CE CP -767 -201 -31 -94 63 -20 8 34 5 20 17 28 | Evolution PB 2020/Budget 2019 CE CP -767 -201 -31 -94 63 -20 8 34 5 20 17 28 | Evolution Position Conseil/ Budget 2019 CE CP -798 -211 -54 -104 -7 -40 0 34 0 20 17 28 | Evolution Position Conseil/ Budget 2019 CE CP -798 -211 -54 -104 -7 -40 0 34 0 20 17 28 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2634,9 +2598,9 @@ Projet de budget pour 2020 de la rubrique 4
 | Marge globale d'engagement |  |  | 0 |  | 0 |  |  |  |  |  |
 | Plafond |  |  | 10 510 |  | 10 510 |  |  |  |  |  |
 | Marge |  |  | 202 |  | 396 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019
+- **Source** : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2020 présenté par la Commission européenne
 
@@ -2651,10 +2615,8 @@ Pour cette rubrique, le Conseil a également fixé des montants très proches de
 
 #### Rubrique 5 : Administration
 
-##### Projet de budget pour 2020 de la rubrique 5
-
 <!-- tableau id=p071-t162 pages=71 -->
-Projet de budget pour 2020 de la rubrique 5
+- **Titre** : Projet de budget pour 2020 de la rubrique 5
 
 | En M€ | Budget 2019 (dont BR 1 à 3) › CE | Budget 2019 (dont BR 1 à 3) › CP | Projet de budget 2020 › CE | Projet de budget 2020 › CP | Coupes Conseil | Coupes Conseil | Position du Conseil 2020 › CE | Position du Conseil 2020 › CP | Evolution PB 2020/Budget 2019 › CE | Evolution PB 2020/Budget 2019 › CP | Evolution Position Conseil 2020/ Budget 2019 › CE | Evolution Position Conseil 2020/ Budget 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2679,9 +2641,9 @@ Projet de budget pour 2020 de la rubrique 5
 | Plafond | 10 786 |  | 11 254 |  |  |  | 11 254 |  |  |  |  |  |
 | Marge pour imprévu | -254 |  | -252 |  |  |  | -252 |  |  |  |  |  |
 | Marge | 589 |  | 678 |  |  |  | 733 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019.
+- **Source** : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019.
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2020 présenté par la Commission européenne
 
@@ -2691,10 +2653,8 @@ L’augmentation globale de la rubrique par rapport au budget 2019 (en comprenan
 
 S’agissant de la Commission, le projet de budget pour 2020 se caractérise en particulier par une hausse des dépenses de personnel de + 111 M€ (+ 4,2%). Sur la période 2014-2020, ce poste de dépenses a connu une croissance continue de leur volume puisque, en 2014, les dépenses de personnel s’établissaient à 2,3 Md€ (contre 2,8 Md€ en 2020), soit une hausse sur 7 ans de + 20,3 %.
 
-##### Évolution des dépenses de la Commission européenne entre 2014 et 2020
-
 <!-- tableau id=p071-t602 pages=71 -->
-Évolution des dépenses de la Commission européenne entre 2014 et 2020
+- **Titre** : Évolution des dépenses de la Commission européenne entre 2014 et 2020
 
 | CE (M€) | Budget 2014 | Budget 2015 | Budget 2016 | Budget 2017 | Budget 2018 | Budget 2019 | PB 2020 | Evolution PB 2020/Budget 2019 | Ecart PB 2020/Budget 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2710,9 +2670,9 @@ S’agissant de la Commission, le projet de budget pour 2020 se caractérise en 
 | Dépenses administratives générales (équipement général, mobilier, dépenses informatiques…) | 151 | 148 | 151 | 156 | 171 | 173 | 169 | -2,3% | -4 |
 | Fonctionnement courant | 294 | 287 | 289 | 293 | 299 | 301 | 299 | -0,7% | -2 |
 | Total | 3261 | 3275 | 3357 | 3498 | 3565 | 3632 | 3761 | 3,6% | 67 |
-<!-- /tableau -->
 
-Source : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019.
+- **Source** : Commission européenne, projet de budget 2020 du 5 juin 2019 ; Position du Conseil du 3 septembre 2019.
+<!-- /tableau -->
 
 <!-- p. 72 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 72 -->
@@ -2757,10 +2717,8 @@ En 2018, après prise en compte de l’ensemble des budgets rectificatifs, repor
 <!-- p. 74 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 74 -->
 
-##### Exécution de la rubrique 1a « Compétitivité pour la croissance et l’emploi » en 2018
-
 <!-- tableau id=p074-t137 pages=74 -->
-Exécution de la rubrique 1a « Compétitivité pour la croissance et l’emploi » en 2018
+- **Titre** : Exécution de la rubrique 1a « Compétitivité pour la croissance et l’emploi » en 2018
 
 | En M€ Fonds européen pour les investissements stratégiques Galileo et Egnos ITER Copernicus Corps européen de solidarité (ESC) Sécurité et démantèlement nucléaires Horizon 2020 Programme de recherche et de formation d'Euratom | CE CP 2018 Budget initial Crédits ouverts au 31/12/2018 Exécution Taux d'exécution › CE | CP | CE | CP |  |  | CE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2798,10 +2756,8 @@ Au cours de l’exercice 2018, le RAL a augmenté de + 1,4 Md€, soit + 4 %, co
 <!-- p. 75 -->
 <!-- entete-page: Partie 2. Le cadre annuel : budgétisation, exécution, contrôle 75 -->
 
-##### Le RAL de la rubrique 1a « Compétitivité pour la croissance et l'emploi »
-
 <!-- tableau id=p075-t137 pages=75 -->
-Le RAL de la rubrique 1a « Compétitivité pour la croissance et l'emploi »
+- **Titre** : Le RAL de la rubrique 1a « Compétitivité pour la croissance et l'emploi »
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Au 31/12/2018 | Evolution 2018-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2826,9 +2782,9 @@ Le RAL de la rubrique 1a « Compétitivité pour la croissance et l'emploi »
 | Projets pilotes et actions préparatoires | 34 | 33 | 41 | 66 | 107 | 41 |
 | Agences décentralisées | 31 | 38 | 31 | 55 | 52 | -3 |
 | Total | 33 546 | 34 428 | 35 564 | 35 928 | 36 993 | 1 065 |
-<!-- /tableau -->
 
-Source : Commission européenne, tableau d'exécution au 31/12/2018
+- **Source** : Commission européenne, tableau d'exécution au 31/12/2018
+<!-- /tableau -->
 
 ### Sous-rubrique 1b : Cohésion économique, sociale et territoriale
 
@@ -2838,10 +2794,8 @@ Conformément aux années précédentes, les crédits d’engagement de la polit
 
 En ce qui concerne les crédits de paiement, ceux-ci ont été exécutés à 99,9 %, sachant que le niveau de crédits ouverts en fin d’exercice n’était supérieur que de 50 M€ par rapport au budget initial. Contrairement aux années précédentes, aucun budget rectificatif n’a été adopté afin de réviser le montant des besoins en crédits de paiements.
 
-##### Exécution de la rubrique 1b « Croissance économique, sociale et territoriale » en 2018
-
 <!-- tableau id=p075-t615 pages=75 -->
-Exécution de la rubrique 1b « Croissance économique, sociale et territoriale » en 2018
+- **Titre** : Exécution de la rubrique 1b « Croissance économique, sociale et territoriale » en 2018
 
 | En M€ | 2018 › Budget initial › CE | 2018 › Budget initial › CP | 2018 › Crédits ouverts au 31/12/2018 › CE | 2018 › Crédits ouverts au 31/12/2018 › CP | 2018 › Exécution › CE | 2018 › Exécution › CP | 2018 › Taux d'exécution › CE | 2018 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2872,10 +2826,8 @@ Au 1er janvier 2019, le RAL de la sous-rubrique 1b, lié à des engagements ant�
 
 Le RAL s’est accru de + 8,7 Md€ durant l’exercice 2018, ce qui représente une augmentation de + 5,4 % entre 2017 et 2018 (contre + 15,8 % entre 2016 et 2017). Le montant du RAL de la sous-rubrique 1b dans le RAL total à la fin de l’exercice s’est stabilisé depuis 2017 et est à 61 %.
 
-##### Le RAL de la rubrique 1b « Cohésion économique, sociale et territoriale»
-
 <!-- tableau id=p076-t346 pages=76 -->
-Le RAL de la rubrique 1b « Cohésion économique, sociale et territoriale»
+- **Titre** : Le RAL de la rubrique 1b « Cohésion économique, sociale et territoriale»
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Au 31/12/2018 | Evolution 2018-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2891,9 +2843,9 @@ Le RAL de la rubrique 1b « Cohésion économique, sociale et territoriale»
 | Mécanisme d'Interconnexion en Europe | 0 | 1 806 | 3 402 | 4 704 | 5 595 | 891 |
 | Projets pilotes et actions préparatoires | 11 | 11 | 15 | 22 | 20 | -2 |
 | Total | 46 073 | 126 376 | 139 319 | 161 262 | 169 985 | 8 723 |
-<!-- /tableau -->
 
-Source : Commission européenne, tableau d'exécution au 31/12/2018
+- **Source** : Commission européenne, tableau d'exécution au 31/12/2018
+<!-- /tableau -->
 
 <!-- p. 77 -->
 <!-- entete-page: Partie 2. Le cadre annuel : budgétisation, exécution, contrôle 77 -->
@@ -2904,10 +2856,8 @@ Source : Commission européenne, tableau d'exécution au 31/12/2018
 
 Conformément aux années précédentes, exception faite de l’année 2014 qui marquait le début de la nouvelle programmation 2014-2020, les crédits d’engagement de la rubrique 2 « Croissance durable : ressources naturelles » ont été consommés en quasi-intégralité. Concernant le FEADER et le FEAMP, le niveau très élevé d’exécution constaté sur ces deux lignes résulte de l’engagement automatique en début d’année des tranches annuelles prévues dans les programmations opérationnelles des États membres. Les crédits de paiement de la rubrique 2 ont été exécutés à près de 98,7 %.
 
-##### Exécution de la rubrique 2 « Croissance durable : ressources naturelles » en 2018
-
 <!-- tableau id=p077-t267 pages=77 -->
-Exécution de la rubrique 2 « Croissance durable : ressources naturelles » en 2018
+- **Titre** : Exécution de la rubrique 2 « Croissance durable : ressources naturelles » en 2018
 
 | En M€ | 2018 › Budget initial › CE | 2018 › Budget initial › CP | 2018 › Crédits ouverts au 31/12/2018 › CE | 2018 › Crédits ouverts au 31/12/2018 › CP | 2018 › Exécution › CE | 2018 › Exécution › CP | 2018 › Taux d'exécution › CE | 2018 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2931,10 +2881,8 @@ Au 1er janvier 2019, le montant des engagements restant à liquider relevant de 
 
 L’augmentation du RAL de la rubrique 2 s’explique notamment par la montée en puissance de la programmation FEADER 2014-2020. En effet, le second pilier de la PAC est mis en œuvre à travers des programmes opérationnels pluriannuels, dont les engagements au titre d’une année N sont payés au cours de plusieurs exercices. Les clés de décaissement de ce type de programmes entrainent mécaniquement un accroissement du RAL, les crédits d’engagement consommées au cours d’un exercice donnant lieu à des paiements sur une période de plusieurs années. Ainsi, la part du second pilier de la PAC dans le RAL total de la rubrique s’élève à plus de 86 %.
 
-##### Le RAL de la rubrique 2 «Croissance durable : ressources naturelles»
-
 <!-- tableau id=p077-t630 pages=77 -->
-Le RAL de la rubrique 2 «Croissance durable : ressources naturelles»
+- **Titre** : Le RAL de la rubrique 2 «Croissance durable : ressources naturelles»
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Au 31/12/2018 | Evolution 2018-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2948,9 +2896,9 @@ Le RAL de la rubrique 2 «Croissance durable : ressources naturelles»
 | Projets pilotes et actions préparatoires | 42 | 30 | 21 | 20 | 28 | 8 |
 | Actions relevant des prérogatives et compétences spécifiques de la Commission | 3 | 3 | 3 | 4 | 0 | -4 |
 | Total | 19 383 | 28 190 | 33 948 | 37 881 | 40 036 | 2 155 |
-<!-- /tableau -->
 
-Source : Commission européenne, tableau d'exécution au 31/12/2018
+- **Source** : Commission européenne, tableau d'exécution au 31/12/2018
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 78 -->
@@ -2963,10 +2911,8 @@ En 2018, le taux d’exécution des crédits de paiement de la rubrique 3 s’é
 
 S’agissant des crédits d’engagement, le taux d’exécution atteint 99,9 %, soit un niveau supérieur à celui de l’année 2017 (94,2%).Après un début de programmation difficile dû au retard pris dans la validation des programmes nationaux relevant du FAMI et du FSI (le taux d’exécution 2014 était de 67,4 %), les années 2015 et 2016 avaient été marquées par des taux d’exécution de près de 100 %. Cette baisse de consommation des engagements est notamment due à de faibles taux d’exécution du FAMI et du FSI (respectivement 87,2 % et 94,6 %).
 
-##### Exécution de la rubrique 3 « Sécurité et citoyenneté » en 2018
-
 <!-- tableau id=p078-t291 pages=78 -->
-Exécution de la rubrique 3 « Sécurité et citoyenneté » en 2018
+- **Titre** : Exécution de la rubrique 3 « Sécurité et citoyenneté » en 2018
 
 | En M€ | 2018 › Budget initial › CE | 2018 › Budget initial › CP | 2018 › Crédits ouverts au 31/12/2018 › CE | 2018 › Crédits ouverts au 31/12/2018 › CP | 2018 › Exécution › CE | 2018 › Exécution › CP | 2018 › Taux d'exécution › CE | 2018 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2999,10 +2945,8 @@ La part du RAL de la rubrique 3 dans le montant du RAL total a légèrement augm
 <!-- p. 79 -->
 <!-- entete-page: Partie 2. Le cadre annuel : budgétisation, exécution, contrôle 79 -->
 
-##### Le RAL de la rubrique 3 «Sécurité et Citoyenneté»
-
 <!-- tableau id=p079-t146 pages=79 -->
-Le RAL de la rubrique 3 «Sécurité et Citoyenneté»
+- **Titre** : Le RAL de la rubrique 3 «Sécurité et Citoyenneté»
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Au 31/12/2018 | Evolution 2018-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3023,9 +2967,9 @@ Le RAL de la rubrique 3 «Sécurité et Citoyenneté»
 | Projets pilotes et actions préparatoires | 26 | 29 | 31 | 24 | 24 | 0 |
 | Agences décentralisées | 107 | 105 | 41 | 136 | 242 | 106 |
 | Total | 2 581 | 3 137 | 4 167 | 5 203 | 5 834 | 631 |
-<!-- /tableau -->
 
-Source : Commission européenne, tableau d'exécution au 31/12/2018
+- **Source** : Commission européenne, tableau d'exécution au 31/12/2018
+<!-- /tableau -->
 
 ### Rubrique 4 : L’Europe dans le monde
 
@@ -3035,10 +2979,8 @@ Le taux d’exécution global de la rubrique 4 « Europe dans le monde » attein
 
 Le taux d’exécution de la politique étrangère et de sécurité commune (PESC) atteint 99,9 %, confirmant le mouvement d’augmentation initié depuis 2016 (95,6% en 2016, puis 99,7% en 2017 et enfin 100,0 % en 2018). L’assistance macro-financière voit son taux d’exécution en crédit de paiement chuter à nouveau à 50,1% en 2018, après une hausse en 2017 à 99,0 %.
 
-##### Exécution de la rubrique 4 « L’Europe dans le monde » en 2018
-
 <!-- tableau id=p079-t546 pages=79 -->
-Exécution de la rubrique 4 « L’Europe dans le monde » en 2018
+- **Titre** : Exécution de la rubrique 4 « L’Europe dans le monde » en 2018
 
 | En M€ | 2018 › Budget initial › CE | 2018 › Budget initial › CP | 2018 › Crédits ouverts au 31/12/2018 › CE | 2018 › Crédits ouverts au 31/12/2018 › CP | 2018 › Exécution › CE | 2018 › Exécution › CP | 2018 › Taux d'exécution › CE | 2018 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3074,10 +3016,8 @@ Le montant du RAL de la rubrique 4 était, au 1er janvier 2019, de 27 Md€. Ain
 
 Toutefois, la part du RAL de la rubrique 4 dans le montant du RAL total a légèrement diminué au cours de la programmation, passant de 10,5 % en 2016 à 9,8 % en 2018.
 
-##### Le RAL de la rubrique 4 « L'Europe dans le monde »
-
 <!-- tableau id=p080-t265 pages=80 -->
-Le RAL de la rubrique 4 « L'Europe dans le monde »
+- **Titre** : Le RAL de la rubrique 4 « L'Europe dans le monde »
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Au 31/12/2018 | Evolution 2018-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3100,18 +3040,16 @@ Le RAL de la rubrique 4 « L'Europe dans le monde »
 | Projets pilotes et actions préparatoires | 35 | 35 | 23 | 22 | 16 | -6 |
 | Agences décentralisées | 2 | 2 | 0 | 0 | 0 | 0 |
 | Total | 23 736 | 24 612 | 24 975 | 26 477 | 27 366 | 889 |
-<!-- /tableau -->
 
-Source : Commission européenne, tableau d'exécution au 31/12/2018
+- **Source** : Commission européenne, tableau d'exécution au 31/12/2018
+<!-- /tableau -->
 
 ### Rubrique 5 : Administration
 
 ##### Exécution 2018
 
-##### Exécution de la rubrique 5 « Administration » en 2018
-
 <!-- tableau id=p080-t569 pages=80 -->
-Exécution de la rubrique 5 « Administration » en 2018
+- **Titre** : Exécution de la rubrique 5 « Administration » en 2018
 
 | En M€ | 2018 › Budget initial › CE | 2018 › Budget initial › CP | 2018 › Crédits ouverts au 31/12/2018 › CE | 2018 › Crédits ouverts au 31/12/2018 › CP | 2018 › Exécution › CE | 2018 › Exécution › CP | 2018 › Taux d'exécution › CE | 2018 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3184,7 +3122,7 @@ Cette procédure de décharge peut donner lieu à trois situations : l’octroi,
 | Année N+1 dans l'année le 30 juin au plus tard le 15 octobre au plus tard le 15 novembre au plus tard | La Commission publie les comptes de l'année N et un rapport d'évaluation des finances de l'Union La Cour des comptes porte à la connaissance de la Commission et des institutions concernées les observations qui lui paraissent de nature à devoir figurer dans le rapport annuel Toutes les institutions adressent leurs réponses à la Cour des comptes La Cour des comptes transmet aux autorités responsables de la décharge et aux autres institutions son rapport annuel |
 | › Année N+2 dans les 60 jours 28 février | Les Etats membres adressent leurs réponses à la Commission La Commission transmet une synthèse de ces informations à la Cour des comptes, au Parlement et au Conseil Recommandation du Conseil Décision du Parlement européen |
 
-Source : TFUE et règlement financier n° 2018/1046 du 18 juillet 2018.
+- **Source** : TFUE et règlement financier n° 2018/1046 du 18 juillet 2018.
 <!-- /tableau -->
 
 La déclaration d’assurance (DAS) de la Cour des comptes doit permettre de garantir que les états financiers donnent une image fidèle du patrimoine de l’Union et que les opérations sous-jacentes ne comportent pas d’erreur manifeste. Elle constitue une assurance raisonnable, mais non exhaustive, dans la mesure où la Cour fait nécessairement face à un risque d’audit. Elle repose notamment sur la notion d’importance relative, qui implique de définir un seuil de signification, c’est-à-dire un taux maximal d’irrégularité ou d’illégalité jugé acceptable en fonction du risque inhérent à chaque catégorie de dépenses ou de recettes (fixé à 2 %).
@@ -3261,10 +3199,8 @@ Sur le plan budgétaire, l’équilibre de la sous-rubrique a été fortement af
 <!-- p. 88 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 88 -->
 
-##### Programmation de la sous-rubrique 1.a de 2014 à 2020
-
 <!-- tableau id=p088-t137 pages=88 -->
-Programmation de la sous-rubrique 1.a de 2014 à 2020
+- **Titre** : Programmation de la sous-rubrique 1.a de 2014 à 2020
 
 | CE (M€) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3414,10 +3350,8 @@ Dans sa proposition de budget pour 2020, la Commission européenne prévoit de n
 
 ### 3.1.2. Les retours français au titre des politiques de compétitivité
 
-##### Retours de la France au titre de la sous-rubrique 1a
-
 <!-- tableau id=p093-t163 pages=93 -->
-Retours de la France au titre de la sous-rubrique 1a
+- **Titre** : Retours de la France au titre de la sous-rubrique 1a
 
 | Retours francais (M€) | 2014 › France | 2014 › % du total UE 28 | 2015 › France | 2015 › % du total UE 28 | 2016 › France | 2016 › % du total UE 28 | 2017 › France | 2017 › % du total UE 28 | 2018 › France | 2018 › % du total UE 28 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3445,9 +3379,9 @@ Retours de la France au titre de la sous-rubrique 1a
 | Actions relevant des prérogatives et compétences spécifiques de la Commission | 10 | 8,6% | 7 | 6,4% | 8 | 7,8% | 9 | 8,0% | 8 | 7,1% |
 | Corps européen de solidarité | - |  | - |  | - |  | - |  | 0 | 1,7% |
 | TOTAL RUBRIQUE 1A | 1797 | 18,6% | 2221 | 17,0% | 2216 | 15,3% | 2593 | 16,6% | 2533 | 15,5% |
-<!-- /tableau -->
 
-Source : Commission européenne, rapports financiers 2014 à 2018.
+- **Source** : Commission européenne, rapports financiers 2014 à 2018.
+<!-- /tableau -->
 
 En 2018, 16,3 Md€ de dépenses européennes ont été réalisées au titre de la sous-rubrique 1a, dont 2,5 Md€ ont bénéficié à la France. Le taux de retour français sur les dépenses de la sous-rubrique atteint ainsi 15,5 % en 2018, contre 16,6 %, en 2017. Ce taux est en baisse mais reste néanmoins supérieur à la moyenne constatée au cours de la période 2007-2013 (13,8 %).
 
@@ -3498,10 +3432,8 @@ La politique de cohésion est le deuxième poste de dépenses du budget de l’U
 <!-- p. 96 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 96 -->
 
-##### Programmation de la sous-rubrique 1b de 2014 à 2020
-
 <!-- tableau id=p096-t137 pages=96 -->
-Programmation de la sous-rubrique 1b de 2014 à 2020
+- **Titre** : Programmation de la sous-rubrique 1b de 2014 à 2020
 
 | CE (M€) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3511,7 +3443,7 @@ Programmation de la sous-rubrique 1b de 2014 à 2020
 | Instrument de flexibilité | 89 | 83 | - | - | - | - | - | 173 |
 | Marge globale en engagements **** | - | - | - | 500 | 351 | 350 | 142 | 1 373 |
 
-* Règlement du Conseil du 21 avril 2015 modifiant le règlement (UE, Euratom) n° 1311/2013 fixant le cadre financier pluriannuel pour la période
+- **Note** : * Règlement du Conseil du 21 avril 2015 modifiant le règlement (UE, Euratom) n° 1311/2013 fixant le cadre financier pluriannuel pour la période
 <!-- /tableau -->
 
 2014-2020 ** Ajustement technique des enveloppes de la politique de cohésion conformément à l’article 7 du règlement CFP (cf. infra). *** Budgets exécutés de 2014 à 2018 ; budget voté pour 2019 avec les budgets rectificatifs 1 à 3 ; projet de budget pour 2020. **** La MGE a été mobilisée à partir de 2017 afin de financer 1,2 Md€ de crédits d’engagement supplémentaires en faveur de l’initiative pour l’emploi des jeunes (IEJ), et ce conformément à l’accord intervenue sur la révision à mi-parcours. En dépit de cet accord, la Commission a proposé, dans son projet de budget 2020, d’allouer 142 M€ supplémentaires à l’IEJ via la MGE.
@@ -3561,7 +3493,7 @@ Le Fonds de cohésion ne bénéficie, quant à lui, qu’aux États membres dont
 ### La gestion des fonds structurels en France
 
 <!-- tableau id=p098-t177 pages=98-99 -->
-Au cours de la période 2014-2020, la France gère de façon partagée 53 programmes opérationnels (PO) au titre de la politique de cohésion.
+- **Titre** : Au cours de la période 2014-2020, la France gère de façon partagée 53 programmes opérationnels (PO) au titre de la politique de cohésion.
 
 |  | FEDER | FSE | Montant (M€) | Autorité de gestion |
 | --- | --- | --- | --- | --- |
@@ -3627,7 +3559,7 @@ Au cours de la période 2014-2020, la France gère de façon partagée 53 progra
 | PO FEDER CTE Interreg Europe | x |  | 359,3 | Conseil régional |
 | PO FEDER CTE URBACT III | x |  | 74,3 | Etat |
 
-* Programmes dont l'autorité de gestion (AG) est située en France, la France peut par ailleurs prendre part à des PO dont elle n'est pas l'AG. Source : www.europe-en-France.gouv.fr. Ces montants n’intèrent pas les 161 M€ d’IEJ supplémentaires octoyés à la France dans le cadre de la révision à mi-parcours.
+- **Note** : * Programmes dont l'autorité de gestion (AG) est située en France, la France peut par ailleurs prendre part à des PO dont elle n'est pas l'AG. Source : www.europe-en-France.gouv.fr. Ces montants n’intèrent pas les 161 M€ d’IEJ supplémentaires octoyés à la France dans le cadre de la révision à mi-parcours.
 <!-- /tableau -->
 
 <!-- p. 99 -->
@@ -3703,10 +3635,8 @@ Le total des dépenses réparties pour les 28 États membres s’élève, en 201
 
 S’élevant à 2,1 Md€ de en 2018, les retours de la France connaissent une hausse par rapport à 2017 (+ 867 M€). En part relative, ce résultat est également en légère hausse : la France représente, en 2018, près de 4,5 % des retours UE-28, contre 4,1 % en 2017 (mais 4,9 % en moyenne annuelle sur le cadre 2007-2013).
 
-##### Retours de la France au titre de la sous-rubrique 1b
-
 <!-- tableau id=p101-t293 pages=101 -->
-Retours de la France au titre de la sous-rubrique 1b
+- **Titre** : Retours de la France au titre de la sous-rubrique 1b
 
 | en M€ | Moyenne annuelle 2007-2013 › France | Moyenne annuelle 2007-2013 › Total UE-28 | Moyenne annuelle 2007-2013 › Part France (%) | 2016 › France | 2016 › Total UE-28 | 2016 › Part France (%) | 2017 › France | 2017 › Total UE-28 | 2017 › Part France (%) | 2018 › France | 2018 › Total UE-28 | 2018 › Part France (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3721,7 +3651,7 @@ Retours de la France au titre de la sous-rubrique 1b
 | Assistance technique & autres | 4 | 70 | 5,9% | 4 | 132 | 2,9% | 5 | 106 | 4,5% | 13 | 833 | 1,5% |
 | TOTAL R1b | 2 014 | 41 473 | 4,9% | 1 028 | 37 579 | 2,7% | 1 227 | 29 660 | 4,1% | 2 095 | 46 413 | 4,5% |
 
-* Régions ultrapériphériques (en France il s’agit des départements et régions d’outre-mer - DROM). Source : Commission européenne, rapports financiers 2007 à 2018.
+- **Note** : * Régions ultrapériphériques (en France il s’agit des départements et régions d’outre-mer - DROM). Source : Commission européenne, rapports financiers 2007 à 2018.
 <!-- /tableau -->
 
 En 2018, la France se place en huitième position des pays bénéficiaires des crédits de la politique de cohésion, loin derrière la Pologne, premier bénéficiaire en volume avec près de 11,5 Md€ (24,7 % du total). Le deuxième bénéficiaire, la Hongrie, reçoit 61 % de moins que la Pologne avec une dotation de 4,4 Md€ (9,6 % du total).
@@ -3731,10 +3661,8 @@ L’appréciation des retours par pays peut néanmoins être nuancée en rapport
 <!-- p. 102 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 102 -->
 
-##### Retours en valeur absolue, en valeur relative et en euros par habitant en 2018
-
 <!-- tableau id=p102-t137 pages=102 -->
-Retours en valeur absolue, en valeur relative et en euros par habitant en 2018
+- **Titre** : Retours en valeur absolue, en valeur relative et en euros par habitant en 2018
 
 | 2018 › Rang | 2018 › Pays | 2018 › Montant en M€ | 2018 › en % du Total |  | 2018 › rang | 2018 › Pays | 2018 › Montant en M€ | 2018 › en €/habitant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3768,9 +3696,9 @@ Retours en valeur absolue, en valeur relative et en euros par habitant en 2018
 | 28 | Luxembourg | 64 | 0,1% |  | 28 | Pays-Bas | 172 | 10 € |
 | Total UE-28 |  | 46 413 | 100% | Total | Total UE-28 |  | 46 413 | 91 € |
 | Total UE-15 |  | 19 982 | 43% |  | Total UE-15 |  | 29 352 | 72 € |
-<!-- /tableau -->
 
-Source : Commission européenne, rapport financier 2018.
+- **Source** : Commission européenne, rapport financier 2018.
+<!-- /tableau -->
 
 En 2018, les montants versés par le budget de l’Union au titre de la politique de cohésion représentaient près de 0,3 % du RNB de l’Union. La part que représentent les fonds de la politique de cohésion dans le RNB des États membres varie néanmoins fortement selon les pays. En Hongrie, par exemple, les fonds perçus au titre de la politique de cohésion représentaient, en 2018, près de 3,5 % du RNB contre seulement 0,8 % pour la Roumanie et environ 0,1 % pour la France, la Belgique, l’Irlande, la Finlande, la Suède, l’Allemagne, l’Autriche, le Royaume-Uni, le Danemark et les Pays-Bas.
 
@@ -3802,10 +3730,8 @@ Avec un plafond de 420 Md€ pour la période 2014-2020, la rubrique 2 « Croiss
 
 Le budget pour 201974 de la rubrique 2 s’élève à 59,6 Md€ en crédits d’engagement, soit 36% du budget de l’Union, et 57,4 Md€ en crédits de paiement, soit 39 % des paiements de l’Union.
 
-##### Programmation de la rubrique 2 de 2014 à 2020
-
 <!-- tableau id=p104-t366 pages=104 -->
-Programmation de la rubrique 2 de 2014 à 2020
+- **Titre** : Programmation de la rubrique 2 de 2014 à 2020
 
 | CE (M€) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3815,7 +3741,7 @@ Programmation de la rubrique 2 de 2014 à 2020
 | Marge globale en engagements | - | - | - | - 575 | - | - | - | - 575 |
 | Marge sous plafond | 114,1 | 815 | 1 793 | 1 047 | 1 028 | 702 | 426 | 5 924 |
 
-* Règlement du Conseil du 21 avril 2015 modifiant le règlement (UE, Euratom) n° 1311/2013 fixant le cadre financier pluriannuel pour la période
+- **Note** : * Règlement du Conseil du 21 avril 2015 modifiant le règlement (UE, Euratom) n° 1311/2013 fixant le cadre financier pluriannuel pour la période
 <!-- /tableau -->
 
 2014-2020 ** Budgets exécutés de 2014 à 2018, budget voté pour 2019 avec les budgets rectificatifs 1 à 3 et projet de budget pour 2020.
@@ -3987,10 +3913,8 @@ Inversement, les taux de retour du premier pilier ont augmenté au cours des der
 
 Concernant le second pilier, les retours français s’élèvent pour 2018 à 1,6 Md€, soit 13,6% des retours UE-28.
 
-##### Retours de la France au titre de la rubrique 2
-
 <!-- tableau id=p109-t419 pages=109 -->
-Retours de la France au titre de la rubrique 2
+- **Titre** : Retours de la France au titre de la rubrique 2
 
 | en M€ Aides directes et dépenses de marché | France 7 687 | 2014 UE-28 42 903 | Part France (%) 17,9% | France 8 130 | 2015 UE-28 43 861 | Part France (%) 18,5% | France 6 613 | 2016 UE-28 41 963 | Part France (%) 15,8% | France 7 338 | 2017 UE-28 42 611 | Part France (%) 17,2% | France 7 774 | 2018 UE-28 43 165 | Part France (%) 18,0% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4000,9 +3924,9 @@ Retours de la France au titre de la rubrique 2
 | Autres programmes | 2 | 18 | 13,1% | 2 | 20 | 8,7% | 3 | 11 | 23,4% | 1 | 7 | 10,4% | 0 | 7 | 5,7% |
 | Agences décentralisées | - | 53 | 0,0% | 0 | 52 | 0,8% | 0 | 47 | 0,6% | 0 | 54 | 0,4% | 2 | 59 | 2,9% |
 | TOTAL R2 | 8 533 | 54 990 | 15,5% | 9 032 | 56 486 | 16,0% | 7 353 | 54 733 | 13,4% | 9 151 | 54 358 | 16,8% | 9506 | 56 104 | 16,9% |
-<!-- /tableau -->
 
-Source : Commission européenne, rapports financiers 2014 à 2018.
+- **Source** : Commission européenne, rapports financiers 2014 à 2018.
+<!-- /tableau -->
 
 [^82]: 82 Le montant des aides directes pour les États membres ayant adhéré au 1er mai 2004 était de 25 % du montant unitaire en 2004. Ce taux est passé à 30 % en 2005, puis augmentera de 10 % par an jusqu’en 2014, date à laquelle les exploitants agricoles des dix États ayant adhéré en 2004 bénéficieront d’aides à taux plein.
 
@@ -4045,10 +3969,8 @@ La hausse des retours français constatée depuis 2017 s’explique en partie pa
 <!-- p. 111 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 111 -->
 
-##### Retours en valeur absolue, en valeur relative et en euros par habitant en 2018 au titre de la PAC
-
 <!-- tableau id=p111-t137 pages=111 -->
-Retours en valeur absolue, en valeur relative et en euros par habitant en 2018 au titre de la PAC
+- **Titre** : Retours en valeur absolue, en valeur relative et en euros par habitant en 2018 au titre de la PAC
 
 | 2018 › Rang | 2018 › Pays | 2018 › Montant en M€ | 2018 › en % du total | 2018 › Rang | 2018 › Pays | 2018 › Montant en M€ | 2018 › en € / habitant |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4083,9 +4005,9 @@ Retours en valeur absolue, en valeur relative et en euros par habitant en 2018 a
 | TOTAL UE-28 |  | 55 222 | 100,0% | TOTAL UE-28 |  | 55 222 | 108 € |
 | TOTAL UE-15 |  | 41 140 | 74,5% | TOTAL UE-15 |  | 41 140 | 101 € |
 | Moyenne |  | 1 972 | 3,6% | Moyenne |  | 1 972 | 108 € |
-<!-- /tableau -->
 
-Source : Commission européenne, rapport financier 2018 et Eurostat.
+- **Source** : Commission européenne, rapport financier 2018 et Eurostat.
+<!-- /tableau -->
 
 L’appréciation des retours par pays peut être nuancée en rapportant leur volume à la population de chaque État membre. L’Irlande est ainsi le premier État bénéficiaire en termes d’allocation par habitant avec 319 € par habitant en 2018 (près de trois fois la moyenne européenne). Les principaux bénéficiaires après l’Irlande sont la Lituanie (253 € par habitant), la Grèce (249 € par habitant), la Lettonie (222 € par habitant) et l’Estonie (193 € par habitant). La France se classe au 11ème rang avec 141 € par habitant.
 
@@ -4105,7 +4027,7 @@ Les aides payées par les offices agricoles sont calculées sur la base d’un e
 ##### Répartition par organisme payeur des dépenses agricoles financées par le FEADER et le FEAGA depuis
 
 <!-- tableau id=p112-t308 pages=112 -->
-2009 (hors apurements et pénalités)
+- **Titre** : 2009 (hors apurements et pénalités)
 
 | (en M€) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4115,10 +4037,9 @@ Les aides payées par les offices agricoles sont calculées sur la base d’un e
 | ODARC | 9 | 15 | 7 | 13 | 16 | 14 | 16 | 1 | 23 | 18 | 17 |
 | TOTAL | 9 913 | 9 615 | 9 593 | 9 582 | 9 576 | 9 506 | 9 095 | 7 888 | 9 747 | 9 698 | 9 609 |
 
-* Les chiffres pour l'année 2019 sont basés sur les dépenses réelles jusqu’au 30 juin pour le FEAGA et jusqu’au 31 mars pour le FEADER ainsi que sur des prévisions pour le reste de l’exercice.
+- **Note** : * Les chiffres pour l'année 2019 sont basés sur les dépenses réelles jusqu’au 30 juin pour le FEAGA et jusqu’au 31 mars pour le FEADER ainsi que sur des prévisions pour le reste de l’exercice.
+- **Source** : Agence de services et de paiement.
 <!-- /tableau -->
-
-Source : Agence de services et de paiement.
 
 ### Les refus d’apurement83
 
@@ -4182,10 +4103,8 @@ La chronique initiale des plafonds en crédits d’engagement de la rubrique a �
 
 En outre, afin de faire face aux dépenses liées à l’évolution de la situation migratoire en Europe, les budgets 2015 à 2019 et le projet de budget 2020 recourent à l’instrument de flexibilité et/ou à la marge pour imprévus, pour un montant total de 6,1 Md€ au-delà des plafonds annuels du CFP. La dernière programmation financière de la Commission, présentée avec le projet de budget pour 2020, prévoit en outre des dépenses excédant de 0,8 Md€ les plafonds de l’année 2020. Ce dépassement se traduisent par des marges négatives qui requerront, pour garantir le respect des plafonds globaux du CFP, le recours à certaines des flexibilités prévues par le règlement CFP (cf. partie 1.1.3).
 
-##### Programmation de la rubrique 3 de 2014 à 2020
-
 <!-- tableau id=p114-t462 pages=114 -->
-Programmation de la rubrique 3 de 2014 à 2020
+- **Titre** : Programmation de la rubrique 3 de 2014 à 2020
 
 | CE (M€) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4257,10 +4176,8 @@ L’Autorité européenne du travail (AET), créée en 2019 et dont le siège es
 
 ### 3.4.2. Les retours français au titre des politiques de liberté, sécurité et justice et de citoyenneté
 
-##### Retours de la France au titre de la rubrique 3
-
 <!-- tableau id=p117-t177 pages=117 -->
-Retours de la France au titre de la rubrique 3
+- **Titre** : Retours de la France au titre de la rubrique 3
 
 | en M€ | 2014 › Total UE-28 | 2014 › France | 2014 › % du total UE-28 | 2015 › Total UE-28 | 2015 › France | 2015 › % du total UE-28 | 2016 › Total UE-28 | 2016 › France | 2016 › % du total UE-28 | 2017 › Total UE-28 | 2017 › France | 2017 › % du total UE-28 | 2018 › Total UE-28 | 2018 › France | 2018 › % du total UE-28 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4298,10 +4215,8 @@ Les taux de retour du FAMI et le FSI, au titre des enveloppes pré-allouées, so
 <!-- p. 118 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 118 -->
 
-##### Retours par État membre en valeur absolue et en valeur relative en 2017 et 2018
-
 <!-- tableau id=p118-t137 pages=118 -->
-Retours par État membre en valeur absolue et en valeur relative en 2017 et 2018
+- **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2017 et 2018
 
 | 2018 › Rang | 2018 › Pays | 2018 › Montant en M€ | 2018 › En % du total | 2018 › Rang | 2018 › Pays | 2018 › Montant en M€ | 2018 › en € / habitant |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4336,9 +4251,9 @@ Retours par État membre en valeur absolue et en valeur relative en 2017 et 2018
 | UE (28 pays) |  | 2 905 | 100,0% | UE (28 pays) |  | 2905 | 5,7 |
 | UE (15 pays) |  | 2 453 | 84,4% | UE (15 pays) |  | 2453 | 6,0 |
 | Moyenne |  | 104 | 3,6% | Moyenne |  | 104 | 14,6 |
-<!-- /tableau -->
 
-Source : Commission européenne, rapport financiers 2017 et 2018
+- **Source** : Commission européenne, rapport financiers 2017 et 2018
+<!-- /tableau -->
 
 En 2018, la France se situe, en montant, au septième rang des États bénéficiaires des politiques de sécurité, liberté et justice et de citoyenneté, alors qu’elle était au sixième rang en 2017. Elle perçoit un montant par habitant inférieur à la moyenne européenne (2,5 €/habitant contre 5,7 €/habitant pour la moyenne européenne).
 
@@ -4384,10 +4299,8 @@ La rubrique 4 « Europe dans le monde » regroupe l’ensemble des instruments d
 
 La dotation financière maximale agrée lors du Conseil européen des 7 et 8 février 2013 s’élève à 66,3 Md€ pour la période 2014-2020, ce qui représente une progression de + 18 % par rapport au précédent cadre financier pluriannuel (CFP).
 
-##### Programmation de la rubrique 4 de 2014 à 2020
-
 <!-- tableau id=p120-t275 pages=120 -->
-Programmation de la rubrique 4 de 2014 à 2020
+- **Titre** : Programmation de la rubrique 4 de 2014 à 2020
 
 | CE (M€) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4464,10 +4377,8 @@ En 2018, un nouveau programme a été créé : le Fonds européen pour le dével
 
 La rubrique 5 « Administration » regroupe les dépenses administratives (personnel et fonctionnement) des institutions de l’Union européenne (Commission, Conseil, Parlement européen, Cour de justice, Cour des comptes européenne, Médiateur européen, Comité économique et social, Comité des régions, Contrôleur européen de la protection des données et Service européen pour l’action extérieure) et des offices rattachés à la Commission, les pensions de l’ensemble des personnels ainsi que la contribution au budget des écoles européennes. Dotée de 69,6 Md€ dans le cadre financier pluriannuel (CFP) 2014-2020, la rubrique 5 représente 6 % des plafonds en crédits d’engagement du CFP, soit une augmentation de + 25 % par rapport au précédent CFP (2007-2013).
 
-##### Programmation de la rubrique 5 de 2014 à 2020
-
 <!-- tableau id=p123-t312 pages=123 -->
-Programmation de la rubrique 5 de 2014 à 2020
+- **Titre** : Programmation de la rubrique 5 de 2014 à 2020
 
 | CE en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4578,10 +4489,8 @@ Dans ses lignes directrices pour le projet de budget 2020, le Conseil a invité 
 <!-- p. 127 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 127 -->
 
-##### Évolution des plafonds d'emplois du tableau des effectifs de fonctionnaires et agents temporaires des institutions et autres organismes entre 2012 et 2019
-
 <!-- tableau id=p127-t148 pages=127 -->
-Évolution des plafonds d'emplois du tableau des effectifs de fonctionnaires et agents temporaires des institutions et autres organismes entre 2012 et 2019
+- **Titre** : Évolution des plafonds d'emplois du tableau des effectifs de fonctionnaires et agents temporaires des institutions et autres organismes entre 2012 et 2019
 
 |  | 2012* | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | PB 2020 | Evolution 2020-2019 | Evolution 2020-2012 | Position Conseil | Ecart position Conseil - 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4603,7 +4512,7 @@ Dans ses lignes directrices pour le projet de budget 2020, le Conseil a invité 
 | Sous total autres organismes | 6 502 | 6 893 | 6 962 | 7 125 | 7 166 | 7 440 | 7 633 | 8 362 | 8 792 | 5,1% | 35,2% | 8 792 | 430 |
 | Total institutions et autres organismes | 46 122 | 46 181 | 45 863 | 45 647 | 45 331 | 46 768 | 46 817 | 47 492 | 47 969 | 1,0% | 4,0% | 47 892 | 400 |
 
-* La base 2012 est retraitée dans le PB 2017 des 140 postes liés à l'élargissement à la Croatie et des 1015 postes des groupes politiques du PE ** dont plafond des deux agences autofinancées (hors Conseil de résolution unique créé en 2014) Source : Commission européenne – projet de budget pour 2020, position du Conseil du 3 septembre 2019
+- **Note** : * La base 2012 est retraitée dans le PB 2017 des 140 postes liés à l'élargissement à la Croatie et des 1015 postes des groupes politiques du PE ** dont plafond des deux agences autofinancées (hors Conseil de résolution unique créé en 2014) Source : Commission européenne – projet de budget pour 2020, position du Conseil du 3 septembre 2019
 <!-- /tableau -->
 
 S’agissant de la Commission européenne, en 2019, outre les 23 613 ETP décomptés dans son tableau des effectifs108 (fonctionnaires et agents temporaires), l’institution (hors agences exécutives) rémunère également 7 850 autres agents (ETP) (agents contractuels, agents de droit local, experts nationaux détachés et personnel des agences exécutives notamment), soit 25 % du total de ses effectifs. En comptabilisant l’ensemble des catégories de personnels, ce sont au total plus de 61 303 ETP qui travailleraient pour les institutions européennes en 2019.
@@ -4672,10 +4581,8 @@ Le Conseil a réduit la contribution de l’UE aux agences de - 37 M€ en créd
 <!-- p. 131 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 131 -->
 
-##### Position du Conseil sur la contribution de l'UE aux agences décentralisées dans le projet de budget 2020
-
 <!-- tableau id=p131-t137 pages=131 -->
-Position du Conseil sur la contribution de l'UE aux agences décentralisées dans le projet de budget 2020
+- **Titre** : Position du Conseil sur la contribution de l'UE aux agences décentralisées dans le projet de budget 2020
 
 | Crédits d'engagement, en M€ | 2019 › Budget › Recettes totales | 2019 › Budget › Dont Contribution totale de l'UE | 2019 › Budget › Contributions UE dont › Subvention budget UE | 2019 › Budget › Contributions UE dont › Recettes affectées | 2020 › Projet de budget › Recettes totales | 2020 › Projet de budget › Dont Contribution totale de l'UE | 2020 › Projet de budget › Contributions UE dont › Subvention budget UE | 2020 › Projet de budget › Contributions UE dont › Recettes affectées | 2020 › Position du Conseil › Subvention budget UE | Evolution E l ti › Classification PB 2020 Position du Conseil / Budget 2019 Evolution PB 2020 / Budget 2019 › Subvention budget UE | Evolution E l ti › Subvention budget UE | Evolution E l ti |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4729,10 +4636,10 @@ Position du Conseil sur la contribution de l'UE aux agences décentralisées dan
 | TOTAL AGENCES DECENTRALISEES | 10 626,2 | 1 618,9 | 1 555,1 | 63,7 | 11 054,7 | 1 776,5 | 1 737,9 | 38,8 | 1 700,9 | 182,8 | 145,8 |  |
 | TOTAL AGENCES DECENTRALISEES (hors autofinancées) | 2 286,0 | 1 618,9 | 1 555,1 | 63,7 | 2 448,1 | 1 776,5 | 1 737,9 | 38,8 | 1 700,9 | 182,8 | 145,8 |  |
 
+- **Source** : Commission, projet de budget pour 2020 ; Conseil, procédure budgétaire, position du Conseil du 5 juillet 2019
+
 *Budget initial + budget rectificatif n° 1 à 3/2019
 <!-- /tableau -->
-
-Source : Commission, projet de budget pour 2020 ; Conseil, procédure budgétaire, position du Conseil du 5 juillet 2019
 
 <!-- p. 132 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 132 -->
@@ -4745,10 +4652,8 @@ En octobre 2013, la Commission a présenté au Parlement européen et au Conseil
 
 La délégation de gestion s’accompagne en 2020 d’une réduction du nombre de postes inscrits dans les tableaux des effectifs de la Commission. Afin de garantir un transfert de ressources budgétaire neutre vers les agences exécutives, 38 ETP (21 postes libérés, un poste gelé et 16 autres équivalents temps plein) ont été réduits à la Commission, de même qu'un ETP dans les agences exécutives. En termes de composition du personnel, l'augmentation de personnel des agences exécutives (+ 92 ETP) concerne principalement des agents contractuels.
 
-##### Position du Conseil sur la contribution de l'UE aux agences exécutives dans le projet de budget pour 2020
-
 <!-- tableau id=p132-t452 pages=132 -->
-Position du Conseil sur la contribution de l'UE aux agences exécutives dans le projet de budget pour 2020
+- **Titre** : Position du Conseil sur la contribution de l'UE aux agences exécutives dans le projet de budget pour 2020
 
 | CE (M€) | Budget 2018 | Budget 2019* | PB 2020 | Position du Conseil | Evolution PB 2020 / Budget 2019 | Evolution Conseil/ Budget 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4799,10 +4704,8 @@ Pour la période 2007-2013, sept entreprises communes avaient été créées et 
 
 Outre ces huit entreprises communes, a été créé en mars 2008, sur la base de l’article 173 du TFUE, l’Institut européen d’innovation et de technologie (EIT). Cet organisme, doté de la personnalité juridique et recevant une contribution du budget de l’UE, a pour objectif principal de contribuer à une croissance économique et une compétitivité européennes durables grâce au développement de la capacité d’innovation de l’Union et des États membres, en favorisant l’intégration du « triangle de la connaissance » (enseignement supérieur, recherche et innovation). L’EIT sélectionne et finance notamment des « communautés de la connaissance et de l’innovation », regroupant des établissements d’enseignement supérieur, des instituts de recherche, des entreprises et d’autres parties prenantes.
 
-##### Contribution de l'UE aux entreprises communes et autres organismes dans le projet de budget pour 2019
-
 <!-- tableau id=p134-t252 pages=134 -->
-Contribution de l'UE aux entreprises communes et autres organismes dans le projet de budget pour 2019
+- **Titre** : Contribution de l'UE aux entreprises communes et autres organismes dans le projet de budget pour 2019
 
 | en CE, en M€ | Budget 2018 › Recettes totales prévues | Budget 2018 › Dont BG 2018 Contribution UE | Budget 2019 › Recettes totales prévues | Budget 2019 › Dont BG 2019 Contribution UE | PB 2020 › Recettes totales prévues | PB 2020 › Dont PB 2020 Contribution UE | Position du Conseil 2020 Contribution UE | Evolution (PB 2020/ Budget 2019) › Contribution UE | Evolution (Position Conseil / Budget 2019) › Contribution UE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5029,10 +4932,8 @@ Il existe deux types d’apurement :
 
 -un apurement comptable, qui fait suite à un examen annuel des comptes de chaque organisme payeur et des différents systèmes de contrôle mis en place ; - un apurement de conformité, basé sur un suivi pluriannuel de la conformité aux règles de l’Union européenne (contrôle de la légalité et régularité des opérations). Il résulte d’une analyse ex post, par les services de la Commission, qui prend le plus souvent la forme d’une enquête sur le terrain, doublée d’une analyse des pièces au niveau de l’organisme payeur.
 
-##### Corrections financières pour la France pour la période 1998-2018 (exercice financier agricole)
-
 <!-- tableau id=p141-t535 pages=141 -->
-Corrections financières pour la France pour la période 1998-2018 (exercice financier agricole)
+- **Titre** : Corrections financières pour la France pour la période 1998-2018 (exercice financier agricole)
 
 | en M€ | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | TOTAL 1999-2008 | Moyenne 1999-2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5051,9 +4952,9 @@ Corrections financières pour la France pour la période 1998-2018 (exercice fin
 | TOTAL corrections | 66 | 99 | 34 | 68 | 45 | 428 | 512 | 656 | 582 | 317 | 2 806 | 281 |
 | Soutiens reçus | 9 913 | 9 615 | 9 594 | 9 582 | 9 576 | 9 506 | 9 094 | 7 888 | 9 747 | 9 698 | 94 212 | 9 421 |
 | Corrections / soutiens reçus (en %) | 0,7% | 1,0% | 0,4% | 0,7% | 0,5% | 4,5% | 5,6% | 8,3% | 6,0% | 3,3% | 3,0% | 3,0% |
-<!-- /tableau -->
 
-Source : Agence de services et de paiement.
+- **Source** : Agence de services et de paiement.
+<!-- /tableau -->
 
 <!-- p. 142 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 142 -->
@@ -5110,9 +5011,9 @@ Corrections financières notifiées aux États membres entre 2007 et 2018 dans l
 | EE | 2 | 0,1% | 28 |
 | MT | 0 | 0,2% | 25 |
 | TOTAL UE 27 | 11 600 | 1,8% |  |
-<!-- /tableau -->
 
-Source : décisions d'exécution de la Commission européenne relatives à l’apurement de conformité (« ad hoc ») entre 2007 et 2018, données retraitées par la Direction du Budget.
+- **Source** : décisions d'exécution de la Commission européenne relatives à l’apurement de conformité (« ad hoc ») entre 2007 et 2018, données retraitées par la Direction du Budget.
+<!-- /tableau -->
 
 La France demeure l’État membre dont le montant des corrections financières imputées entre 2007 et 2018 au titre des apurements de conformité est le plus élevé (2 706 Md€ au total, soit en moyenne 225 M€ par an). Le montant des corrections financières notifiées à la France au cours de cette période représente, en moyenne, 2,4 % des retours du pays au titre de la PAC, contre 1,8 % en moyenne pour l’ensemble des États de l’Union européenne. Après la Grèce, le Royaume-Uni et le Portugal, la France se situe au 4e rang des États pour lesquels les corrections financières représentent la part la plus élevée des soutiens reçus au titre de la PAC.
 
@@ -5202,7 +5103,7 @@ Total 130 436 100,0% Total 130 436 Source : rapport financier 2018 * y compris r
 Solde net 2018 définition comptable Solde net 2018 définition correction UK Solde net 2018 définition opérationnelle
 
 <!-- tableau id=p147-t164 pages=147 -->
-rang Pays en M€ en €/habitant rang Pays en M€ en €/habitant rang Pays en M€ en €/habitant 1 Luxembourg 1 631 2 710 1 Luxembourg 1 629 2 705 1 Lituanie 1 705 607
+- **Titre** : rang Pays en M€ en €/habitant rang Pays en M€ en €/habitant rang Pays en M€ en €/habitant 1 Luxembourg 1 631 2 710 1 Luxembourg 1 629 2 705 1 Lituanie 1 705 607
 
 |  |
 | --- |
@@ -5296,7 +5197,7 @@ rang Pays en M€ en €/habitant rang Pays en M€ en €/habitant rang Pays en
 ##### Évolution des soldes nets par État membre 2007-2013
 
 <!-- tableau id=p147-t470 pages=147 -->
-Définition comptable
+- **Titre** : Définition comptable
 
 | 2007 › en M€ | 2007 › Solde net | 2007 › en % du RNB | Solde net par État membre 2007-2013 (définition comptable) 2008 2009 2010 2011 › Solde net | Solde net par État membre 2007-2013 (définition comptable) 2008 2009 2010 2011 › en % du RNB | Solde net par État membre 2007-2013 (définition comptable) 2008 2009 2010 2011 › Solde net | Solde net par État membre 2007-2013 (définition comptable) 2008 2009 2010 2011 › en % du RNB | Solde net par État membre 2007-2013 (définition comptable) 2008 2009 2010 2011 › Solde net | Solde net par État membre 2007-2013 (définition comptable) 2008 2009 2010 2011 › en % du RNB | Solde net par État membre 2007-2013 (définition comptable) 2008 2009 2010 2011 › Solde net | Solde net par État membre 2007-2013 (définition comptable) 2008 2009 2010 2011 › en % du RNB | 2012 › Solde net | 2012 › en % du RNB | 2013 › Solde net | 2013 › en % du RNB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5334,7 +5235,7 @@ Définition comptable
 <!-- entete-page: Relations Financières avec l’Union européenne 148 -->
 
 <!-- tableau id=p148-t137 pages=148 -->
-Définition correction britannique
+- **Titre** : Définition correction britannique
 
 | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% | Solde net par État membre 2007-2013 (définition correction britannique) 2007 2008 2009 2010 2011 2012 2013 en M€ Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Solde net en % du RNB Allemagne - 7 489 -0,30% - 8 943 -0,35% - 9 004 -0,37% - 10 426 -0,41% - 10 200 -0,39% - 13 237 -0,48% - 15 243 -0,54% Autriche - 652 -0,24% - 439 -0,16% - 535 -0,20% - 822 -0,29% - 962 -0,32% - 1 232 -0,40% - 1 418 -0,46% Belgique 2 574 0,76% 2 865 0,82% 2 387 0,70% 2 616 0,73% 3 018 0,80% 2 919 0,77% 2 967 0,78% Bulgarie 327 1,15% 652 1,93% 637 1,87% 890 2,54% 716 1,91% 1 320 3,37% 1 520 3,88% Chypre - 16 -0,11% - 25 -0,16% 5 0,03% 9 0,05% 3 0,02% - 29 -0,17% 44 0,27% Danemark - 736 -0,32% - 702 -0,30% - 879 -0,39% - 697 -0,29% - 923 -0,37% - 1 218 -0,48% - 1 378 -0,53% Espagne 2 962 0,29% 1 985 0,19% 1 374 0,13% 3 617 0,34% 2 438 0,23% 3 516 0,35% 2 554 0,25% Estonie 223 1,52% 222 1,45% 582 4,30% 674 4,86% 350 2,31% 784 4,72% 768 4,31% Finlande - 284 -0,16% - 459 -0,25% - 490 -0,28% - 378 -0,21% - 745 -0,38% - 746 -0,39% - 696 -0,36% France - 4 127 -0,22% - 5 228 -0,27% - 5 330 -0,28% - 6 371 -0,32% - 7 227 -0,36% - 9 121 -0,44% - 9 374 -0,45% Grèce 5 243 2,38% 6 104 2,66% 3 182 1,39% 3 509 1,57% 4 546 2,18% 4 484 2,30% 5 278 2,90% Hongrie 1 551 1,65% 1 043 1,05% 2 751 3,12% 2 725 2,92% 4 386 4,64% 3 253 3,54% 4 917 5,29% Irlande 583 0,36% 468 0,30% 23 0,02% 770 0,61% 352 0,28% 639 0,48% 232 0,17% Italie - 2 946 -0,19% - 5 236 -0,34% - 4 478 -0,30% - 5 151 -0,34% - 6 614 -0,42% - 5 696 -0,37% - 4 443 -0,29% Lettonie 482 1,75% 395 1,27% 512 1,90% 674 2,50% 1 362 4,61% 1 506 4,72% 1 504 4,51% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5369,7 +5270,7 @@ Définition correction britannique
 <!-- /tableau -->
 
 <!-- tableau id=p148-t444 pages=148 -->
-Définition opérationnelle, dite de la Commission
+- **Titre** : Définition opérationnelle, dite de la Commission
 
 | 2007 › en M€ | 2007 › Solde net | 2007 › en % du RNB | Solde net par État membre 2007-2013 (définition opérationnelle, dite de la Commission) 2008 2009 2010 2011 › Solde net | Solde net par État membre 2007-2013 (définition opérationnelle, dite de la Commission) 2008 2009 2010 2011 › en % du RNB | Solde net par État membre 2007-2013 (définition opérationnelle, dite de la Commission) 2008 2009 2010 2011 › Solde net | Solde net par État membre 2007-2013 (définition opérationnelle, dite de la Commission) 2008 2009 2010 2011 › en % du RNB | Solde net par État membre 2007-2013 (définition opérationnelle, dite de la Commission) 2008 2009 2010 2011 › Solde net | Solde net par État membre 2007-2013 (définition opérationnelle, dite de la Commission) 2008 2009 2010 2011 › en % du RNB | Solde net par État membre 2007-2013 (définition opérationnelle, dite de la Commission) 2008 2009 2010 2011 › Solde net | Solde net par État membre 2007-2013 (définition opérationnelle, dite de la Commission) 2008 2009 2010 2011 › en % du RNB | 2012 › Solde net | 2012 › en % du RNB | 2013 › Solde net | 2013 › en % du RNB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5520,9 +5421,9 @@ Définition opérationnelle, dite de la Commission
 | Slovaquie | 994 | 1,35% | 3 077 | 4,04% | 2 019 | 2,53% | 980 | 1,17% | 1 683 | 1,90% |
 | Suède | - 1 982 | -0,45% | - 1 874 | -0,41% | - 1 569 | -0,33% | - 1 404 | -0,29% | - 1 525 | -0,32% |
 | Croatie | 167 | 0,40% | 217 | 0,50% | 529 | 1,20% | 262 | 0,55% | 661 | 1,31% |
-<!-- /tableau -->
 
-Source : Commission européenne, rapports financiers 2007 à 2018.
+- **Source** : Commission européenne, rapports financiers 2007 à 2018.
+<!-- /tableau -->
 
 <!-- p. 151 -->
 <!-- entete-page: Partie 4. Annexes 151 -->
@@ -5541,10 +5442,8 @@ Le ratio entre le RAL et les CP indique le temps nécessaire pour couvrir l’en
 
 La sous-rubrique 1b concentre 60 % du stock de RAL avec un niveau estimé à 189 Md€ fin 2020. Les rubriques 1a, 2 et 4 affichent également des volumes importants de RAL avec respectivement 43 Md€, 44 Md€ et 31 Md€ estimés fin 2020.
 
-##### Évolution du RAL depuis le début du CFP
-
 <!-- tableau id=p151-t483 pages=151 -->
-Évolution du RAL depuis le début du CFP
+- **Titre** : Évolution du RAL depuis le début du CFP
 
 |  | RAL à fin 2014 | RAL à fin 2015 | RAL à fin 2016 | RAL à fin 2017 | RAL à fin 2018 (1) | CE 2019 (2) | CP 2019 (3) | Estimation du RAL à fin 2019 (4)=(1)+(2)-(3) | RAL à fin 2019 - RAL à fin 2018 | CE 2020 (5) | CP 2020 (6) | Estimation du RAL à fin 2020 (7)=(4)+(5)-(6) | RAL à fin 2020- RAL à fin 2019 | RAL à fin 2020 / CP 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5557,7 +5456,7 @@ La sous-rubrique 1b concentre 60 % du stock de RAL avec un niveau estimé à 189
 | Instruments spéciaux | 0 | 1 | 0 | 0 | 0 | 871 | 705 | 166 | 166 | 588 | 419 | 335 | 169 | 0,8 |
 | Total | 189 585 | 217 693 | 238 758 | 266 750 | 280 588 | 166 189 | 148 492 | 298 285 | 17 697 | 168 272 | 153 621 | 312 936 | 14 651 | 2,0 |
 
-Source : Commission, Comptes annuels consolidés de l'Union européenne 2014 à 2016 ; projet de budget 2020
+- **Source** : Commission, Comptes annuels consolidés de l'Union européenne 2014 à 2016 ; projet de budget 2020
 <!-- /tableau -->
 
 En 2019, le RAL devrait augmenter de + 18 Md€ par rapport à 2018 (+ 6 %), soit un accroissement un peu plus faible que celui constaté entre 2015 et 2017 (+10 % entre 2015 et 2016 et +12 % entre 2016 et 2017). Ce ralentissement de l’augmentation du RAL s’explique par la légère accélération des paiements de la nouvelle programmation, et en particulier de la rubrique 1b.
@@ -5571,10 +5470,8 @@ En 2020, le RAL devrait augmenter de + 15 Md€ (+ 5 %). Cette croissance proche
 
 Le RAL a augmenté fortement depuis 2007 passant de 139 Md€ à 312 Md€ estimés à fin 2020 soit + 126 %. Si la sous-rubrique 1b représente toujours plus de la moitié du RAL, les rubriques 1a, 2 et 3 sont celles qui ont progressé le plus rapidement.
 
-##### Évolution du RAL de 2007 à 2020
-
 <!-- tableau id=p152-t209 pages=152 -->
-Évolution du RAL de 2007 à 2020
+- **Titre** : Évolution du RAL de 2007 à 2020
 
 | volume (en M€) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Estimation 2019 | Estimation 2020 | Variation 2007 - 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5600,7 +5497,7 @@ Le RAL a augmenté fortement depuis 2007 passant de 139 Md€ à 312 Md€ estim
 | › Instruments spéciaux | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | Total | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
 
-Source : Commissi
+- **Source** : Commissi
 <!-- /tableau -->
 
 ### Les négociations du CFP 2014-2020 et le RAL
@@ -5643,10 +5540,8 @@ L’année 2018 est marquée par une augmentation du volume des garanties qui es
 <!-- p. 154 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 154 -->
 
-##### Risque total supporté par le budget de l’Union européenne au 31 décembre 2018
-
 <!-- tableau id=p154-t137 pages=154 -->
-Risque total supporté par le budget de l’Union européenne au 31 décembre 2018
+- **Titre** : Risque total supporté par le budget de l’Union européenne au 31 décembre 2018
 
 | (M€) | 31/12/2018 | 31/12/2017 | Variation % |
 | --- | --- | --- | --- |
@@ -5657,9 +5552,9 @@ Risque total supporté par le budget de l’Union européenne au 31 décembre 20
 | AMF | 4 388 | 3 924 | 12% |
 | Euratom | 254 | 250 | 2% |
 | Total | 104 507 | 97 167 | 8% |
-<!-- /tableau -->
 
-Source : Comptes annuels consolidés pour 2018.
+- **Source** : Comptes annuels consolidés pour 2018.
+<!-- /tableau -->
 
 ### Les instruments financiers au sein des programmes
 
@@ -5678,10 +5573,8 @@ Le tableau ci-dessous présente un panorama des instruments financiers créés p
 <!-- p. 155 -->
 <!-- entete-page: Partie 4. Annexes 155 -->
 
-##### Instruments financiers - Situation au 31 décembre 2018
-
 <!-- tableau id=p155-t137 pages=155 -->
-Instruments financiers - Situation au 31 décembre 2018
+- **Titre** : Instruments financiers - Situation au 31 décembre 2018
 
 | (M €) | CFP de création | Type | Instrument | Au 31 décembre 2018 › CE cumulés | Au 31 décembre 2018 › CP cumulés | Au 31 décembre 2017 › CE cumulés | Au 31 décembre 2017 › CP cumulés | Evolution en 2018 › CE cumulés | Evolution en 2018 › CP cumulés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5717,7 +5610,7 @@ Instruments financiers - Situation au 31 décembre 2018
 | + |  |  |  | 24 | 13 | 13 | 13 | 11 | - |
 |  |  |  | Total | 7 427 | 4 632 | 10 476 | 6 748 | - 3 049 | - 2 116 |
 
-Source:Documentdetravailn°10annexéauprojetdebudgetpour2020
+- **Source** : Documentdetravailn°10annexéauprojetdebudgetpour2020
 <!-- /tableau -->
 
 Les instruments financiers relevant du précédent cadre financier pluriannuel ne font plus l’objet de dotations nouvelles en CE. Beaucoup d’entre eux disposent d’instruments « successeurs » dans le nouveau cadre financier. En 2018, les crédits budgétaires consacrés aux instruments financiers ont diminué de - 3,0 Md€ en engagements et de - 2,1 Md€ en paiements.
@@ -5773,10 +5666,8 @@ Au 19 août 2019, le budget de l’Union européenne participait à hauteur de 4
 <!-- p. 158 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 158 -->
 
-## ANNEXE N° 8 : GLOSSAIRE
-
 <!-- tableau id=p158-t148 pages=158-162 -->
-ANNEXE N° 8 : GLOSSAIRE
+- **Titre** : ANNEXE N° 8 : GLOSSAIRE
 
 | Sigle en français | Signification | Sigle en anglais |
 | --- | --- | --- |

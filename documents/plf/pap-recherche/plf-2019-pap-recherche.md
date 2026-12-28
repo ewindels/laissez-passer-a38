@@ -144,10 +144,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
-
 <!-- tableau id=p007-t331 pages=7 -->
-RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
+- **Titre** : RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
 |  |  |
 | --- | --- |
@@ -265,7 +263,7 @@ Un travail a été initié entre les acteurs concernés pour donner aux responsa
 ### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p012-t442 pages=12 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -274,10 +272,9 @@ Plafonds de la mission * (en millions d’euros)
 
 * hors contribution de l’État au CAS pensions
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
-<!-- tableau id=p012-t576 pages=12 unite="(en millions d’euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+<!-- tableau id=p012-t576 pages=12 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Unité** : (en millions d’euros)
 
 | Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -303,7 +300,7 @@ Cette stratégie est mise en œuvre avec les industriels du secteur aéronautiqu
 ### OBJECTIF MRA.1 (P150.1) : Répondre aux besoins de qualification supérieure par la formation tout au long de la vie
 
 <!-- tableau id=p013-t370 pages=13 -->
-Indicateur MRA.1.1 : Pourcentage d'insertion professionnelle des jeunes diplômés (du point de vue de l'usager)
+- **Titre** : Indicateur MRA.1.1 : Pourcentage d'insertion professionnelle des jeunes diplômés (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -342,7 +339,7 @@ Pour les diplômés de master, l’enquête a été réalisée à partir de déc
 ### Indicateur P150.1.1 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en
 
 <!-- tableau id=p014-t330 pages=14 -->
-formation initiale (du point de vue du citoyen)
+- **Titre** : formation initiale (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,7 +362,7 @@ Les contrats d’objectifs et de performance (COP) des opérateurs de la mission
 L’indicateur proposé permet d’observer la place de la recherche française et son évolution dans les productions scientifiques européenne et mondiale, par le suivi de la production scientifique des opérateurs de la MIRES, tous domaines scientifiques confondus, qu’ils soient ou non directement associés aux recherches menées dans le cadre des défis de société. À titre d’exemple et sans être exhaustifs, on peut citer les mathématiques et la physique au sens large.
 
 <!-- tableau id=p015-t224 pages=15 -->
-Indicateur MRA.2.1 : Production scientifique des opérateurs de la mission (du point de vue du citoyen)
+- **Titre** : Indicateur MRA.2.1 : Production scientifique des opérateurs de la mission (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -397,7 +394,7 @@ L’évolution de la production scientifique de la France par rapport à celle d
 ### Indicateur MRA.2.2 : Performances bibliométriques des périmètres scientifiques portant les défis de la stratégie
 
 <!-- tableau id=p016-t149 pages=16 -->
-nationale de recherche (SNR) (du point de vue du citoyen)
+- **Titre** : nationale de recherche (SNR) (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -464,7 +461,7 @@ L’observation de l’évolution de la position de la France par défi n’est 
 | Une ambition spatiale pour l’Europe | % | * | * | * | * | * | * |  |
 | Liberté et sécurité de l’Europe, de ses citoyens et de ses résidents | % | 18,9 | 21,0 | 21,9 | 21,2 | 20,0 | 20,4 | 20,0 |
 
-* Défi « Une ambition spatiale pour l’Europe » : en l’absence d’indicateurs comparables, se référer au programme 193.
+- **Note** : * Défi « Une ambition spatiale pour l’Europe » : en l’absence d’indicateurs comparables, se référer au programme 193.
 <!-- /tableau -->
 
 Les valeurs des indicateurs relatifs aux différents défis de la SNR peuvent varier d’une actualisation à l’autre, en raison de l’évolution du périmètre des revues recensées dans la base de publications de l’OST. Cette évolution reflète la dynamique de la production scientifique mondiale qui entraîne d’une part la création de revues, d’autre part l’intégration de plus de revues pré-existantes dans la base de publications de l’OST. Les estimations sont calculées sur les données disponibles résultant de la dernière actualisation. Les valeurs de ces indicateurs peuvent évoluer dans le temps ce qui explique les éventuelles différences observées d’une année à l’autre entre estimations et réalisations.
@@ -505,7 +502,7 @@ L’indicateur propose mesure la participation aux projets sélectionnés par le
 ### Indicateur MRA.3.1 : Présence des opérateurs de la mission dans les projets financés par le PCRD de l'Union
 
 <!-- tableau id=p018-t428 pages=18 -->
-européenne (du point de vue du citoyen)
+- **Titre** : européenne (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -539,7 +536,7 @@ La stratégie Europe 2020 a succédé à la stratégie de Lisbonne dont l’obje
 L’indicateur proposé pour une mesure de l’impact des politiques de soutien à la R&D des entreprises françaises renseigne sur la part du secteur privé dans l’effort total de recherche et dans la dépense intérieure de R&D.
 
 <!-- tableau id=p019-t550 pages=19 -->
-Indicateur MRA.4.1 : Effort de la recherche de la France (du point de vue du citoyen)
+- **Titre** : Indicateur MRA.4.1 : Effort de la recherche de la France (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -824,10 +821,8 @@ Le Processus de Bologne initié en 1999 par la France avec l’Allemagne, l’It
 <!-- p. 34 -->
 <!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p034-t155 pages=34 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -877,7 +872,7 @@ La rapidité des évolutions scientifiques et technologiques, la fréquence des 
 ### Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale
 
 <!-- tableau id=p036-t342 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,7 +905,7 @@ La répartition par âge des DUT, BTS et licence est connue mais la répartition
 <!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 37 -->
 
 <!-- tableau id=p037-t145 pages=37 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 | Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur | Unité | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,7 +931,7 @@ Afin de favoriser l’obtention d’un diplôme de l’enseignement supérieur e
 ### INDICATEUR 1.2 Insertion professionnelle des diplômés en formation initiale
 
 <!-- tableau id=p037-t622 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,9 +987,9 @@ Limites et biais connus :
 | Diplômés DUT | 87% | 87% | 88% | 89% | 89% | 88% |
 | › Diplômés Licence professionnelle | 31% | 26% | 34% | 32% | 29% | 30% |
 | › Diplômés Master | 38% | 38% | 40% | 40% | 38% | 37% |
-<!-- /tableau -->
 
-Source : enquête sur l’insertion professionnelle des diplômés de l’université.
+- **Source** : enquête sur l’insertion professionnelle des diplômés de l’université.
+<!-- /tableau -->
 
 -L’indicateur du taux d’insertion apporte une mesure à un instant t de la situation vis-à-vis du marché du travail. Il n’apporte d’éléments ni sur le processus d’insertion (temps de recherche d’emploi) ni sur le type d'emploi occupé (type de contrat, statut, niveau de l’emploi).
 
@@ -1040,7 +1035,7 @@ Les prévisions sont fixées en cohérence avec l’ambition d’améliorer les 
 ### INDICATEUR 1.3 Formation continue
 
 <!-- tableau id=p040-t171 pages=40 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,7 +1059,7 @@ Le premier sous-indicateur décrit toute l’activité de formation continue, qu
 Les valeurs des trois sous-indicateurs pour l’année n sont disponibles au RAP de l’année n+1.
 
 <!-- tableau id=p040-t532 pages=40 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 | FTLV | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 | Réalisation 2012 | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalistaion 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1100,7 +1095,7 @@ La construction de l’espace européen de l’enseignement supérieur se fonde 
 ### INDICATEUR 2.1 Jeunes sortant de l’enseignement supérieur sans diplôme post-bac
 
 <!-- tableau id=p042-t465 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,7 +1122,7 @@ L’échantillon de sortants ayant interrompu leurs études dans l’enseignemen
 <!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 43 -->
 
 <!-- tableau id=p043-t146 pages=43 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | unité | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1143,7 +1138,7 @@ La cible 2020 anticipe les effets positifs de l’accompagnement et de l’orien
 ### INDICATEUR 2.2 Mesures de la réussite étudiante
 
 <!-- tableau id=p043-t446 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1187,7 +1182,7 @@ Limites et biais connus :
 - Concernant le sous-indicateur relatif au taux de réussite en doctorat, la mesure propose une vision partielle de la réussite en doctorat puisqu’elle ne porte que sur les thèses soutenues et donc sur les doctorants ayant abouti sur le parcours en doctorat. Le sous-indicateur ne permet pas de statuer sur la réussite globale de l’ensemble des inscrits en doctorat puisque ne sont pas comptabilisés les doctorants n’ayant pas soutenu pour diverses raisons, qui ne sont d’ailleurs pas toujours significatives d’un échec dans le parcours de formation et peuvent relever par exemple d’une insertion professionnelle anticipée.
 
 <!-- tableau id=p044-t436 pages=44 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | Unité | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1214,7 +1209,7 @@ Les résultats présentés reprennent les améliorations effectuées pour le PAP
 <!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 45 -->
 
 <!-- tableau id=p045-t139 pages=45 -->
-La loi sur l’enseignement supérieur et la recherche du 22 juillet 2013 affirme l’orientation préférentielle des bacheliers technologiques vers les filières des IUT.
+- **Titre** : La loi sur l’enseignement supérieur et la recherche du 22 juillet 2013 affirme l’orientation préférentielle des bacheliers technologiques vers les filières des IUT.
 
 | Périodicité du suivi de la cohorte | unité › % | 2011 › 2008-2011 | 2012 › 2009-2012 | 2013 › 2010-2013 | 2014 › 2011-2014 | 2015 › 2012-2015 | 2016 › 2013-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1236,7 +1231,7 @@ Le calcul de l’indicateur a été automatisé afin d’assurer une homogénéi
 La réussite en Master en 2 ans a progressé régulièrement entre les années 2010 et 2013 mais enregistre une baisse en 2014 et 2015. Une légère hausse est à nouveau observée en 2016. Hommes et femmes ont des taux de réussite très proches en Master. La réussite dans les disciplines relevant des Lettres, Langues, Arts et des Sciences humaines et sociales est nettement inférieure à celle des autres disciplines et notamment des sciences (43 % contre 63 %). La réussite reste fortement corrélée au parcours scolaire antérieur mais les différences liées au type de baccalauréat obtenu sont nettement moindres que pour la Licence : la réussite des bacheliers professionnels, qui représentent 1% des inscrits en Master, est de 45 % et celle des bacheliers technologiques (9% des effectifs) de 50 % contre 55 % pour les bacheliers généraux.
 
 <!-- tableau id=p045-t533 pages=45 -->
-Durées des thèses soutenues
+- **Titre** : Durées des thèses soutenues
 
 | ANNÉE | moins de 40 mois › Nb de docteurs | moins de 40 mois › Pourcentage | de 40 mois à moins de 52 mois › Nb de docteurs | de 40 mois à moins de 52 mois › Pourcentage | de 52 mois à moins de 72 mois › Nb de docteurs | de 52 mois à moins de 72 mois › Pourcentage | plus de 6 ans › Nb de docteurs | plus de 6 ans › Pourcentage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1284,7 +1279,7 @@ Les trois premiers sous-indicateurs mesurent la part des publications de référ
 ### INDICATEUR 3.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p047-t244 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1318,7 +1313,7 @@ Commentaires :
 <!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 <!-- tableau id=p048-t138 pages=48 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | Résultats 2007 | Résultats 2008 | Résultats 2009 | Résultats 2010 | Résultats 2011 | Résultats 2012 | Résultats 2013 | Résultats 2014 | Résultats 2015 | Résultats 2016 | Résultats 2017 provisoire s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1330,7 +1325,7 @@ Historique des valeurs de l'indicateur :
 Le double trait du tableau exprime que l'on ne peut faire d'évolution entre deux années appartenant à deux volets différents (nouveau périmètre et nouvelle méthode de repérage). L’indicateur de la part des publications dans l’ensemble resserré sur la production France/Allemagne/Royaume-Uni permet de comparer des pays caractérisés par la maturité de leur recherche. Les opérateurs du programme sont positionnés dans un ensemble de maturité scientifique comparable.
 
 <!-- tableau id=p048-t448 pages=48 -->
-Historique des valeurs de l'indicateur d'impact relatif à deux ans :
+- **Titre** : Historique des valeurs de l'indicateur d'impact relatif à deux ans :
 
 |  | Résultats 2013 nouvelle valeur | Résultats 2014 nouvelle valeur | Résultats 2015 nouvelle valeur | Résultats 2016 nouvelle valeur | Résultats 2017 provisoires nouvelle valeur |
 | --- | --- | --- | --- | --- | --- |
@@ -1357,7 +1352,7 @@ Les regroupements d'établissements (COMUEs, fusions, associations) promus par l
 ### INDICATEUR 4.1 Montant des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p049-t463 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1386,7 +1381,7 @@ En raison du changement de la méthodologie d'enquête pour le secteur public en
 <!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 <!-- tableau id=p050-t130 pages=50 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | unité de mesure | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1401,7 +1396,7 @@ La cible 2020 avait été fixée par rapport aux derniers résultats antérieurs
 ### INDICATEUR 4.2 Montant des contrats de recherche passés avec les entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p050-t440 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1430,7 +1425,7 @@ En raison du changement de la méthodologie d'enquête pour le secteur public en
 <!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 51 -->
 
 <!-- tableau id=p051-t133 pages=51 -->
-Historique des valeurs de l’indicateur (en k€) :
+- **Titre** : Historique des valeurs de l’indicateur (en k€) :
 
 |  | Réalisé 2006 | Réalisé 2007 | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1455,7 +1450,7 @@ C’est désormais à l’échelle de l’Europe que la science française devra
 ### INDICATEUR 5.1 Part des étudiants étrangers inscrits en Master et en Doctorat sur l'ensemble des étudiants de ces mêmes formations
 
 <!-- tableau id=p052-t438 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1480,7 +1475,7 @@ Limites et biais connus :
 Pour approcher la population des étudiants étrangers venus en France spécifiquement pour faire des études, on se limite aux seuls étudiants étrangers non titulaires d'un baccalauréat français.
 
 <!-- tableau id=p052-t720 pages=52 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | Unité | Périodicit é | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1498,7 +1493,7 @@ Deux facteurs amènent à modérer les perspectives en matière d’attractivit�
 ### INDICATEUR 5.2 Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
 <!-- tableau id=p053-t299 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1520,7 +1515,7 @@ Le périmètre de la population des professeurs d’université inclut la popula
 Historique des valeurs de l'indicateur :
 
 <!-- tableau id=p053-t592 pages=53 -->
-1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
+- **Titre** : 1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1530,7 +1525,7 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- tableau id=p053-t694 pages=53 -->
-2- Historique des données primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
+- **Titre** : 2- Historique des données primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,7 +1544,7 @@ La cible 2020 est fixée pour traduire par des recrutements statutaires permanen
 ### INDICATEUR 5.3 Coopération internationale
 
 <!-- tableau id=p054-t311 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1585,7 +1580,7 @@ Les co-publications internationales sont considérées comme des indicateurs fia
 Historique des valeurs de l'indicateur :
 
 <!-- tableau id=p055-t196 pages=55 -->
-Nombre d’inscriptions annuelles de doctorants en cotutelle internationale de thèse :
+- **Titre** : Nombre d’inscriptions annuelles de doctorants en cotutelle internationale de thèse :
 
 |  | réalisé 2006 | réalisé 2007 | réalisé 2008 | réalisé 2009 | réalisé 2010 | réalisé 2011 | réalisé 2012 | réalisé 2013 | réalisé 2014 | réalisé 2015 | réalisé 2016 | réalisé 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1597,7 +1592,7 @@ Nombre d’inscriptions annuelles de doctorants en cotutelle internationale de t
 Au cours de l’année universitaire 2017/2018, 1 109 inscriptions en 1ère année de doctorat ont fait l’objet d’une co-tutelle internationale, soit 6,6 % des inscriptions en première année (données provisoires). 39 % de ces co-tutelles sont conclues avec un pays européen, 29 % avec un pays africain, 15 % avec un pays américain, 16 % avec un pays asiatique et 1 % avec un pays d’Océanie (données provisoires 2017/2018).
 
 <!-- tableau id=p055-t354 pages=55 -->
-Part des articles co-publiés avec un pays membre de l'Union européenne dans les articles des opérateurs du programme
+- **Titre** : Part des articles co-publiés avec un pays membre de l'Union européenne dans les articles des opérateurs du programme
 
 | libellé | Réalisé 2013 valeur recalculée | Réalisé 2014 valeur recalculée | Réalisé 2015 valeur recalculé | Réalisé 2016 valeur recalculée | Réalisé 2017 valeur provisoire |
 | --- | --- | --- | --- | --- | --- |
@@ -1614,7 +1609,7 @@ La cible 2020 du sous-indicateur 5.3.1 est fixée en lien avec l’incitation do
 ### INDICATEUR 5.4 Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union Européenne
 
 <!-- tableau id=p056-t183 pages=56 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1639,7 +1634,7 @@ Commentaire :
 Le titre de l'indicateur « Taux de  Présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne » est modifié en « Présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne ». L’ancien titre pouvait porter à confusion car le « Taux de présence » recouvre une notion d'indicateur en tant que telle, qui est différente de celles que recouvrent les sous-indicateurs « Taux de participation » et « Taux de coordination ». L’évolution des cet indicateur en données annualisées permettra une évaluation plus pertinente de l’évolution de la participation des équipes françaises au PCRD. Pour interpréter les résultats, il convient de souligner la spécificité française : alors que dans les autres pays de l’Union européenne et du monde, la recherche se fait essentiellement, voire uniquement dans les universités, en France, la recherche se fait dans les universités et les organismes de recherche. Or, la base utilisée ne permet pas actuellement d’assigner systématiquement les projets à toutes les tutelles des laboratoires impliqués. Dans cette mesure, les variations des indicateurs peuvent être partiellement dues à ces difficultés de repérage.
 
 <!-- tableau id=p056-t713 pages=56 -->
-Historique des valeurs :
+- **Titre** : Historique des valeurs :
 
 | libellé | 8ème PCRD › Réalisation › 2014 | 8ème PCRD › Réalisation › 2015 | 8ème PCRD › Réalisation › 2016 | 8ème PCRD › Réalisation › 2017 |
 | --- | --- | --- | --- | --- |
@@ -1674,7 +1669,7 @@ L’optimisation de la gestion des établissements constitue le corollaire de l�
 ### INDICATEUR 6.1 Part des mentions à faibles effectifs (L et M)
 
 <!-- tableau id=p058-t256 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1695,7 +1690,7 @@ Est rapporté le nombre de couples domaine-mention licence par établissement (e
 Limites et biais : L’indicateur est très sensible aux effets de seuil, ce qui, en période de baisse tendancielle de la démographie étudiante, entraîne mécaniquement une évolution défavorable de la valeur de l’indicateur. La mention est complémentaire au domaine puisqu'elle précise celui-ci dans l'intitulé des diplômes qui figurent sur les arrêtés d'habilitation. L'observation porte donc sur l'agrégat domaine/mention. Il est à noter qu'à l’intérieur d'une mention l'enseignement des parcours est très souvent mutualisé ce qui permet une réduction des coûts. Le passage à la nouvelle nomenclature de mentions de master à partir de 2015 s’est accompagné de l’abandon des spécialités. Pour maintenir un affichage différencié, les anciennes mentions à multiples spécialités ont souvent été converties en plusieurs mentions de la nouvelle nomenclature. Le passage à la nouvelle nomenclature des masters a donc entraîné, de facto, l’augmentation du nombre de mentions, et, par conséquent, l’augmentation de la part de mentions à faible effectifs.
 
 <!-- tableau id=p058-t627 pages=58-59 -->
-Historique des valeurs de l'indicateur :
+- **Titre** : Historique des valeurs de l'indicateur :
 
 |  | Mentions à faibles effectifs Licence inférieur à 50 › Part en % | Mentions à faibles effectifs Licence inférieur à 50 › Nombre | Pour info: Étudiants inscrits dans les mentions à faibles effectifs Licence : inférieur à 50 › Part en % | Pour info: Étudiants inscrits dans les mentions à faibles effectifs Licence : inférieur à 50 › Effectifs | Part des mentions à faibles effectifs Master : inférieur à 30 › Part en % | Part des mentions à faibles effectifs Master : inférieur à 30 › Nombre | Part des étudiants inscrits dans les mentions à faibles effectifs Master : inférieur à 30 › Part en % | Part des étudiants inscrits dans les mentions à faibles effectifs Master : inférieur à 30 › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1723,7 +1718,7 @@ Les cibles 2020 sont fixées dans le cadre des nomenclatures de formation en vig
 ### INDICATEUR 6.2 Accès aux services et ressources documentaires de l'ESR
 
 <!-- tableau id=p059-t608 pages=59 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1753,7 +1748,7 @@ La mesure de l’accès aux services et ressources documentaires de l’ESR se d
 Historique des valeurs de l'indicateur :
 
 <!-- tableau id=p060-t242 pages=60 -->
-Sous-indicateur 1 : Fréquentation physique des bibliothèques :
+- **Titre** : Sous-indicateur 1 : Fréquentation physique des bibliothèques :
 
 | Réalisations › Années | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 Provisoire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1763,7 +1758,7 @@ Sous-indicateur 1 : Fréquentation physique des bibliothèques :
 <!-- /tableau -->
 
 <!-- tableau id=p060-t412 pages=60 -->
-Sous-indicateur 2 : Consultation des ressources numériques :
+- **Titre** : Sous-indicateur 2 : Consultation des ressources numériques :
 
 | Réalisations › Années | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Prévision › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1783,7 +1778,7 @@ Concernant le sous-indicateur relatif à la fréquentation physique des biblioth
 ### INDICATEUR 6.3 Qualité de la gestion immobilière
 
 <!-- tableau id=p061-t181 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1839,10 +1834,8 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1858,10 +1851,8 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 | Total | 526 808 533 | 12 661 486 014 | 46 800 500 | 109 416 566 | 180 405 151 | 13 524 916 764 | 15 000 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t499 pages=63 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1882,10 +1873,8 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1901,10 +1890,8 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 | Total | 513 152 364 | 12 549 037 451 | 49 990 500 | 105 167 438 | 220 450 932 | 13 437 798 685 | 30 000 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t498 pages=64 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1923,10 +1910,8 @@ Concernant le sous-indicateur relatif au taux d'occupation des locaux, une certa
 <!-- p. 65 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t237 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1957,10 +1942,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
-
-<!-- tableau id=p066-t352 pages=66 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
+<!-- tableau id=p066-t352 pages=66 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1981,10 +1965,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p067-t224 pages=67 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2086,10 +2068,8 @@ Les étudiants boursiers étant exonérés du paiement des droits d’inscriptio
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p069-t609 pages=69 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2103,10 +2083,8 @@ MESURES DE TRANSFERTS
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p070-t176 pages=70 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2018 (1) | Effet des mesures de périmètre pour 2019 (2) | Effet des mesures de transfert pour 2019 (3) | Effet des corrections techniques pour 2019 (4) | Impact des schémas d’emplois pour 2019 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2018 sur 2019 (7) | dont impact des schémas d'emplois 2019 sur 2019 (8) | Plafond demandé pour 2019 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2131,10 +2109,9 @@ Des transferts viennent augmenter le plafond d’emplois à hauteur de 12 ETPT :
 
 Enfin, une mesure de périmètre conduit à une variation du plafond d’emplois de + 15 ETPT. Elle correspond à la reprise d’activité de la plate-forme Parcoursup par un service à compétence nationale créé au 1 er septembre 2018.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p070-t624 pages=70 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p070-t624 pages=70 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2160,10 +2137,8 @@ Les entrées, estimées à 392 en 2018, correspondent principalement au remplace
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p071-t298 pages=71 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2018 ETPT | PLF 2019 ETPT |
 | --- | --- | --- |
@@ -2184,10 +2159,8 @@ Le transfert de 1 ETPT pour la création d’un support de DGS à la COMUE Sorbo
 
 La rubrique autres regroupe des structures rattachées à l’administration centrale n’ayant pas la qualité ≪ ≫ d’opérateurs : HCERES, Bureau des longitudes, Académie de médecine et Institut de France.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p071-t633 pages=71 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -2205,10 +2178,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 72 -->
 <!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p072-t138 pages=72 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -2229,10 +2200,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le montant de l’aide au retour à l’emploi (ARE) s’élève à 1,5 M€ pour 118 bénéficiaires
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p072-t389 pages=72 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p072-t389 pages=72 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -2288,10 +2258,8 @@ Le montant de la GIPA (garantie individuelle du pouvoir d’achat) devrait conce
 
 Le GVT solde de 2,2 M€ intègre un GVT positif de 6,6 M€ et un GVT négatif de -4,4 M€ (soit respectivement + 1,8 % et - 1,2 % du montant total hors CAS Pensions).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p073-t480 pages=73 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2303,10 +2271,8 @@ COÛTS ENTRÉE-SORTIE
 | Personnels des bibliothèques et des musées | 32 751 | 35 847 | 38 732 | 27 360 | 30 456 | 33 341 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p073-t658 pages=73 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2019 | Coût 2019 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2342,10 +2308,8 @@ Pour 2019, le besoin total en financement de ces 13 PPP s’élève à 34,12 M�
 
 Le contrat pour l’université Paris IV, signé le 29 juillet 2009 avec la société SOPHI (Bouygues Bâtiment Île-de-France, Exprimm – filiales de Bouygues Construction –, le fonds SEIEF et Dexia Crédit local) pour une durée de 28 ans, consiste en la reconstruction du site de la rue Francis de Croisset dans le 18 ème arrondissement de Paris afin de porter au meilleur standard de qualité les conditions d’enseignement du site Sorbonne-Clignancourt. Le projet comprend la démolition des bâtiments existants et la construction en deux phases d’un nouveau bâtiment de 21 000 m² qui abrite 8 amphithéâtres (dont un de 500 places), une bibliothèque de 4 500 m², un ensemble sportif de 1 500 m², un important pôle de musicologie et une cafétéria. Il présente un coût d’investissement de 72 M€ (y compris 12 M€ de crédits CPER), dont 3,2 M€ de surcoût lié à la dépollution des sols et 4,4 M€ de premier équipement. Les redevances sont financées par le biais de crédits budgétaires depuis la livraison de la 1 ère tranche de travaux intervenue en juillet 2011 et celle de la 2ème tranche au printemps 2013.
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p074-t664 pages=74 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2390,10 +2354,8 @@ Le contrat de partenariat de l’Université de Versailles-Saint-Quentin, d’un
 
 La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement des redevances à partir de cette date.
 
-### Programmation 2008-2019 (en millions d’euros)
-
 <!-- tableau id=p075-t614 pages=75 -->
-Programmation 2008-2019 (en millions d’euros)
+- **Titre** : Programmation 2008-2019 (en millions d’euros)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2415,7 +2377,9 @@ En 2019, les crédits nécessaires à la couverture des loyers d’investissemen
 
 Le contrat de partenariat portant sur la rénovation du parc zoologique de Vincennes a été signé par le MNHN le 24 février 2010 avec la société CHRYSALYS SAS composée, au moment de la signature du contrat, des filiales du groupe Bouygues (Bouygues Bâtiment Ile de France, SODEARIF, Exprimm), le Fideppp, la Caisse des dépôts, Icade) pour une phase d’exploitation de 25 ans. La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture en 2008 et à imposer une profonde rénovation avec la conception et la réalisation d’un ensemble de cinq biozones, une sixième étant prévue ultérieurement. Le contrat, d’un montant de 136 M€ HT, est principalement financé par les ressources issues de l’exploitation du parc, l’État intervenant pour un montant forfaitaire de 30 M€, soldé en 2013. Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
-<!-- tableau id=p076-t288 pages=76 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p076-t288 pages=76 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 30 | 0 |  | 0 | 0 | 0 | 30 |
@@ -2438,10 +2402,8 @@ Des crédits d’ingénierie (travaux d’assistance) et de procédure (indemnit
 
 Les mises en service des locaux se sont étalées de mars 2015 à fin 2016. La première mise à disposition de locaux intervenue en mars 2015 a impliqué le paiement de redevances à partir de cette date.
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p076-t659 pages=76 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2468,10 +2430,8 @@ L’AE mise en place par l’Etat lors de la signature du contrat s’élève à
 
 La mise à disposition de locaux étant intervenue entre mai et juin 2015, le paiement de redevances a commencé à partir du 2ème trimestre 2015.
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p077-t345 pages=77 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2495,10 +2455,8 @@ Le montant global de l’investissement s’élève à 16 M€ HT dont 13 M€ p
 
 Le paiement des redevances a débuté en 2016, les locaux ayant été mis à disposition des locaux au 1er trimestre 2016.
 
-### Programmation 2008-2019 (en millions d’euros)
-
 <!-- tableau id=p077-t690 pages=77 -->
-Programmation 2008-2019 (en millions d’euros)
+- **Titre** : Programmation 2008-2019 (en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2525,10 +2483,8 @@ L’Etat ne finance sur le programme 150 que le volet immobilier du contrat. Le 
 
 Le premier versement de redevances est intervenu fin 2015 à la mise à disposition des locaux.
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p078-t334 pages=78 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2554,10 +2510,8 @@ Le montant global de l’investissement s’élève à 53,2 M€ HT. Après pris
 
 La mise à disposition des locaux, réalisée de façon échelonnée à partir de mi 2016, a impliqué le versement de redevances dès 2016.
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p078-t718 pages=78 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2584,10 +2538,8 @@ Le coût global de l’investissement s’élève à 32,55 M€ HT dont 31,41 M�
 
 Des redevances ont été versées à partir de 2017, la mise à disposition des locaux étant intervenue en septembre 2017.
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p079-t362 pages=79 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2611,10 +2563,8 @@ Le coût global de l’investissement s’élève à 43,67 M€ HT dont 43,15 M�
 
 La mise à disposition des locaux est intervenue en mai 2018, impliquant le versement des redevances à partir de cette date.
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p079-t702 pages=79 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2641,10 +2591,8 @@ Le coût global de l’investissement s’élève à 43,3 M€ HT financé par l
 
 La mise à disposition des locaux, après des travaux réalisés en trois phases, est prévue en 2019, année où seront versés les premières redevances.
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p080-t406 pages=80 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2677,10 +2625,8 @@ La mise à disposition des locaux, prévue en 2019, impliquera le versement des 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2019 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 81 -->
 
-### Programmation 2008-2019(en millions d’euros)
-
 <!-- tableau id=p081-t144 pages=81 -->
-Programmation 2008-2019(en millions d’euros)
+- **Titre** : Programmation 2008-2019(en millions d’euros)
 
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2697,7 +2643,7 @@ En 2019, les crédits nécessaires à la couverture des loyers d’investissemen
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p081-t345 pages=81 -->
-CPER 2007-2014
+- **Titre** : CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2707,7 +2653,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p081-t453 pages=81 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,10 +2680,9 @@ Les priorités du MESRI ont été retenues pour prendre en compte le besoin de r
 
 - programme 150 : 554,71 M€ en AE et 196,06 M€ en CP - programme 231 : 68,92 M€ en AE et 52,71 M€ en CP. Le taux d’exécution du CPER 2015-2020 en autorisations d’engagement sur la base de l’enveloppe contractualisée de 1 033,3 M€ devrait ainsi atteindre 60,4 % fin 2018 (dont 59,4 % sur le programme 150 et 69,2 % sur le programme 231). L’enveloppe inscrite en 2019 sur le P150 pour les CPER 2015-2020 est de 153,7 M€ en AE et de 180,13 M€ en CP.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p082-t690 pages=82-84 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p082-t690 pages=82-84 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -2837,20 +2782,16 @@ Le montant des subventions pour charges de service public inscrit au projet de l
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p085-t191 pages=85 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 1 107 679 158 |  | 13 051 022 173 | 12 962 077 440 | 1 193 196 709 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p085-t304 pages=85 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2862,10 +2803,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 Totaux 13 095 638 720 208 707 000 156 090 667 745 868 553
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p085-t527 pages=85 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -2888,10 +2827,8 @@ Pour 2018, le montant prévisionnel des engagements prévus au titre de la nouve
 
 ACTION N° 01 24,3 %
 
-### Formation initiale et continue du baccalauréat à la licence
-
 <!-- tableau id=p087-t222 pages=87 -->
-Formation initiale et continue du baccalauréat à la licence
+- **Titre** : Formation initiale et continue du baccalauréat à la licence
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2907,10 +2844,8 @@ Au titre de l’année universitaire 2017-2018, le premier cycle de l’enseigne
 
 - favoriser la formation continue tout au long de la vie. L’amélioration de la réussite des étudiants dans le premier cycle constitue la priorité du programme 150 dans les années à venir.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p087-t536 pages=87 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2936,10 +2871,8 @@ Les crédits prévus au titre des subventions pour charges de service public pou
 
 ACTION N° 02 18,7 %
 
-### Formation initiale et continue de niveau master
-
 <!-- tableau id=p088-t177 pages=88 -->
-Formation initiale et continue de niveau master
+- **Titre** : Formation initiale et continue de niveau master
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2949,10 +2882,8 @@ Formation initiale et continue de niveau master
 
 Le cursus master assure la formation des cadres supérieurs nécessaires au développement social, économique, scientifique et culturel du pays, en leur dispensant à la fois un enseignement scientifique de haut niveau et une spécialisation professionnelle. Il se traduit par une offre de formation étroitement liée aux mondes de la recherche et de l’entreprise. Qu’elles soient assurées dans les universités ou dans des écoles supérieures, les formations de niveau master se caractérisent ainsi par un adossement à la recherche, une longue période de stage et l’ouverture à l’international qui suppose la maîtrise d’au moins une langue étrangère.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p088-t401 pages=88 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2990,10 +2921,8 @@ Les dépenses d’intervention s’élèvent à 1,7 M€ en autorisations d’en
 
 ACTION N° 03 2,8 %
 
-### Formation initiale et continue de niveau doctorat
-
 <!-- tableau id=p089-t299 pages=89 -->
-Formation initiale et continue de niveau doctorat
+- **Titre** : Formation initiale et continue de niveau doctorat
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3003,10 +2932,8 @@ Formation initiale et continue de niveau doctorat
 
 Le cursus doctoral forme des spécialistes et des chercheurs de haut niveau qui rejoignent le service public d’enseignement supérieur et de recherche, les administrations et, de plus en plus, les entreprises. Cette formation repose sur des écoles doctorales accréditées et qui s’insèrent dans des sites et des réseaux d’excellence. La France comptait, en 2017-2018, 73 500 doctorants, pour plus de 14 700 thèses soutenues en 2017. Un grand nombre de doctorants bénéficient d’un contrat doctoral qui constitue un contrat de travail et permet à son titulaire de mener à bien sa recherche dans de bonnes conditions. La qualité scientifique de l’offre de formation est garantie par un processus d’accréditation qui vérifie, après évaluation du Haut conseil de l’évaluation de la recherche et de l’enseignement (HCERES) et dans le cadre du contrat pluriannuel de site, la qualité des équipes et de l’encadrement des doctorants.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p089-t547 pages=89 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3050,10 +2977,8 @@ Ces crédits sont destinés notamment à l’association Bernard Gregory (ABG In
 
 ACTION N° 04 0,6 %
 
-### Établissements d'enseignement privés
-
 <!-- tableau id=p090-t502 pages=90 -->
-Établissements d'enseignement privés
+- **Titre** : Établissements d'enseignement privés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3072,10 +2997,8 @@ Des contrats pluriannuels sont conclus avec chacun des établissements recevant 
 
 En outre, les EESPIG, au même titre que les établissements publics et les écoles consulaires, bénéficieront de la contribution vie étudiante, acquittée par l’ensemble des étudiants, et destinée à favoriser l'accueil et l'accompagnement social, sanitaire, culturel et sportif des étudiants et à conforter les actions de prévention et d'éducation à la santé réalisées à leur intention.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p091-t364 pages=91 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3125,10 +3048,8 @@ Ces conventions ont été signées en 2014, le montant de la subvention étant f
 
 ACTION N° 05 3,3 %
 
-### Bibliothèques et documentation
-
 <!-- tableau id=p092-t471 pages=92 -->
-Bibliothèques et documentation
+- **Titre** : Bibliothèques et documentation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3141,10 +3062,8 @@ Les politiques documentaires font partie des stratégies de formation et de rech
 <!-- p. 93 -->
 <!-- entete-page: PLF 2019 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 93 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p093-t156 pages=93 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3218,10 +3137,8 @@ françaises), ADBU (Association des directeurs de bibliothèques universitaires)
 
 ACTION N° 13 0,9 %
 
-### Diffusion des savoirs et musées
-
 <!-- tableau id=p095-t177 pages=95 -->
-Diffusion des savoirs et musées
+- **Titre** : Diffusion des savoirs et musées
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3235,10 +3152,8 @@ Cette action comprend essentiellement des moyens consacrés :
 
 - aux opérations d’informatisation et de mise en réseau des collections des musées scientifiques nationaux et des muséums d’histoire naturelle en région.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t379 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3280,10 +3195,8 @@ Un montant de 0,3 M€ est dédié aux acquisitions du musée du quai Branly (EP
 
 ACTION N° 14 8,7 %
 
-### Immobilier
-
 <!-- tableau id=p096-t548 pages=96 -->
-Immobilier
+- **Titre** : Immobilier
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3304,10 +3217,8 @@ Les crédits de l’action 14 (hors titre 2 et masse salariale versée aux étab
 
 - des constructions nouvelles, des restructurations ou réhabilitations, qu’elles soient inscrites dans des CPER ou financées hors CPER, réalisées sous le régime du code des marchés publics (loi MOP) ou faisant l’objet d’un contrat de partenariat public-privé (PPP), - des actions de maintenance et de logistique immobilière financées essentiellement par des crédits intégrés dans les dotations globales de fonctionnement, - des opérations de mise en sécurité des locaux universitaires, y compris la rénovation du campus de Jussieu dont la maîtrise d’ouvrage est assurée par l’Établissement public d’aménagement universitaire de la région Île-de-France (EPAURIF), - le financement de dotations de dévolution pour les universités ayant bénéficié d’un transfert de propriété du patrimoine de l’État en 2011.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p097-t406 pages=97 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3333,10 +3244,8 @@ Les crédits de l’action « immobilier » (hors dépenses de personnel) sont i
 <!-- p. 98 -->
 <!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### Ventilation de la dépense immobilière : 1 128,87 M€ en AE et 1 205 M€ en CP
-
 <!-- tableau id=p098-t152 pages=98 -->
-Ventilation de la dépense immobilière : 1 128,87 M€  en AE et 1 205 M€ en CP
+- **Titre** : Ventilation de la dépense immobilière : 1 128,87 M€  en AE et 1 205 M€ en CP
 
 |  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Opérations financières › AE | Opérations financières › CP | TOTAL PLF 2019 › AE | TOTAL PLF 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3416,10 +3325,8 @@ Le montant en dépenses de fonctionnement consacré au financement de la dévolu
 
 ACTION N° 15 11,6 %
 
-### Pilotage et support du programme
-
 <!-- tableau id=p101-t484 pages=101 -->
-Pilotage et support du programme
+- **Titre** : Pilotage et support du programme
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3442,10 +3349,8 @@ Cette action comprend essentiellement les moyens consacrés :
 <!-- p. 102 -->
 <!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p102-t156 pages=102 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3504,10 +3409,8 @@ Les dépenses d’intervention sur cette action s’élèvent à 18,95 M€ et p
 
 ACTION N° 17 29,1 %
 
-### Recherche
-
 <!-- tableau id=p103-t614 pages=103 -->
-Recherche
+- **Titre** : Recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3532,10 +3435,8 @@ Les crédits destinés à la recherche universitaire sont alloués aux opérateu
 
 Les alliances visent à améliorer la coordination entre les acteurs d'un même champ de recherche, et à bâtir une réflexion prospective de long terme. Elles ont pour objectifs d'accroître la performance, la visibilité, le rayonnement international et de valoriser la recherche française. Pour cela, elles favorisent les partenariats de recherche et les synergies entre les acteurs publics (organismes, universités et écoles) et privés du secteur, conçoivent des programmes thématiques de recherche et développement cohérents avec la stratégie nationale de recherche, participent à la construction de l'espace européen de la recherche et à la coordination des efforts de recherche publique à l'international. Elles contribuent également à l'élaboration de la programmation de l'Agence nationale de la recherche (ANR). A ces alliances s’ajoute une thématique liée à la recherche interdisciplinaire et transversale des objets scientifiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p104-t292 pages=104 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3554,7 +3455,7 @@ Les crédits ouverts au PLF au titre des dépenses de fonctionnement autres que 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- tableau id=p104-t500 pages=104 -->
-La subvention pour charges de service public se décline de la manière suivante (en euros) :
+- **Titre** : La subvention pour charges de service public se décline de la manière suivante (en euros) :
 
 |  |  |  |
 | --- | --- | --- |
@@ -3581,17 +3482,17 @@ Les crédits prévus au PLF 2019 au titre des subventions pour charges de servic
 <!-- p. 106 -->
 <!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2019 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p106-t127 pages=106 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p106-t267 pages=106 unite="(en milliers d’euros)" -->
+<!-- tableau id=p106-t267 pages=106 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 12 519 570 | 12 519 570 | 12 649 856 | 12 649 856 |
@@ -3634,10 +3535,8 @@ Ces différents résultats sont synthétisés dans les trois graphiques ci-desso
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p108-t199 pages=108 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3681,10 +3580,8 @@ Sont également intégrés les transferts suivants : Transferts entrants - 61 ET
 
 La prévision des ETPT hors-plafond (27 179 ETPT) est en légère diminution (-0,8 %) par rapport à la prévision inscrite au PLF 2018 (27 397). Cette baisse prévisionnelle se fonde principalement sur la diminution, constatée fin 2017 et au premier semestre 2018, de la consommation d’emplois contractuels financés sur ressources propres (contrats doctoraux et post-doctoraux notamment), liée notamment aux PIA. Ces chiffres intègrent les contrats aidés, soit 215 ETPT.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p109-t314 pages=109 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -3786,10 +3683,9 @@ Les données relatives aux effectifs de la rentrée 2016-2017 sont issues des sy
 <!-- p. 114 -->
 <!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p114-t159 pages=114 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p114-t159 pages=114 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3823,10 +3719,9 @@ Le tableau du financement de l’État est renseigné à partir des données pro
 
 Les données présentées ci-dessous sont des données déclaratives des établissements recueillies lors de l'enquête qui leur a été adressée pour le PAP 2019.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p114-t657 pages=114 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p114-t657 pages=114 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -3897,10 +3792,9 @@ Pour toute précision méthodologique relative au tableau ci-dessus, se reporter
 <!-- p. 117 -->
 <!-- entete-page: PLF 2019 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 117 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p117-t159 pages=117 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p117-t159 pages=117 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3921,10 +3815,9 @@ Le tableau du financement de l’État est renseigné à partir des données pro
 
 Les données présentées ci-dessous sont des données déclaratives des établissements recueillies lors de l'enquête qui leur a été adressée pour le PAP 2019.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p117-t498 pages=117 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p117-t498 pages=117 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4000,10 +3893,9 @@ Tous ces opérateurs disposent de l’autonomie pédagogique, administrative et 
 
 Pour toute précision méthodologique relative au tableau ci-dessus, se reporter à la partie « Universités et assimilés »
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p119-t364 pages=119 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p119-t364 pages=119 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4043,10 +3935,9 @@ Le tableau du financement de l’État est renseigné à partir des données pro
 
 Les données présentées ci-dessous sont des données déclaratives des établissements recueillies lors de l'enquête qui leur a été adressée pour le PAP 2019.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p120-t225 pages=120 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p120-t225 pages=120 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4130,10 +4021,9 @@ Ses missions sont les suivantes :
 
 - Une plateforme de MOOC (Massive Open Online Courses ou Cours en ligne ouverts à tous) dénommée FUN MOOC a été créée en 2013 pour les établissements d'enseignement supérieur. Dans l'objectif de pérenniser ce dispositif, le ministère a lancé un appel à manifestation d'intérêt à l'automne 2014 afin de confier le portage et le pilotage de cette plateforme à un groupement d'établissements. La convention constitutive du GIP FUN MOOC a été approuvée par arrêté du 19 août 2015 et modifiée par arrêté du 11 mai 2016. Ce projet de GIP a été élaboré avec un consortium d'établissements pour consolider et poursuivre le développement de l'offre de MOOC éditée par les établissements , répondant ainsi à des enjeux stratégiques pour la transformation de l'enseignement supérieur par le numérique. Cette offre de formation répond à une demande des espaces francophones et des acteurs économiques.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p122-t534 pages=122 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p122-t534 pages=122 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4154,10 +4044,9 @@ Les données présentées ci-dessous sont des données déclaratives des établi
 <!-- p. 123 -->
 <!-- entete-page: PLF 2019 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 123 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p123-t149 pages=123 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p123-t149 pages=123 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4198,10 +4087,9 @@ En 2019, l’EPAURIF poursuivra les dernières opérations de réhabilitation du
 
 Le ministère alloue à l’EPAURIF les crédits de fonctionnement et d’investissement inscrits en loi de finances selon les informations que l'établissement lui communique périodiquement sur la gestion de l’année en cours et le déroulement des chantiers. Les aléas de programmation peuvent cependant occasionner des modifications dans le rythme et le montant des crédits versés à l’établissement en cours de gestion.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p124-t272 pages=124 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p124-t272 pages=124 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4214,10 +4102,9 @@ FINANCEMENT DE L’ÉTAT
 
 L'importante évolution en CP des dotations en fonds propres (catégorie 72) de l'EPAURIF au PLF 2019 par rapport à la LFI 2018 (+4580K€) s'explique notamment par la nécessité de couvrir financièrement les autorisations d'engagement ouvertes en 2018 (3990K€) pour les travaux de parachèvement de la restructuration du Campus de Jussieu.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p124-t490 pages=124 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p124-t490 pages=124 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4257,10 +4144,9 @@ Pour toute précision méthodologique relative au tableau ci-dessus, se reporter
 <!-- p. 126 -->
 <!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p126-t159 pages=126 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p126-t159 pages=126 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4278,10 +4164,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 56 793 | 58 659 | 53 465 | 53 465 | 55 996 | 55 996 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p126-t440 pages=126 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p126-t440 pages=126 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4502,7 +4387,7 @@ Permettre la réussite de tous les étudiants, quelle que soit la situation de l
 ### INDICATEUR 1.1 Accès à l'enseignement supérieur des jeunes de 20/21 ans selon leur origine sociale
 
 <!-- tableau id=p132-t475 pages=132 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4554,7 +4439,7 @@ A la rentrée 2018, 17 000 places sont créées dans les universités, 4 000 pla
 ### INDICATEUR 1.2 Evolution de la représentation des origines socio-professionnelles des étudiants selon le niveau de formation
 
 <!-- tableau id=p134-t183 pages=134 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4593,7 +4478,7 @@ Les aides directes permettent également de réduire la proportion d’étudiant
 ### INDICATEUR 1.3 Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
 <!-- tableau id=p135-t257 pages=135 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4619,7 +4504,7 @@ Cet indicateur permet d’apprécier l’adéquation des moyens mis en œuvre av
 ### INDICATEUR 1.4 Pourcentage d'étudiants boursiers en Classes Préparatoires aux Grandes Ecoles
 
 <!-- tableau id=p135-t683 pages=135 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4659,7 +4544,7 @@ Depuis quelques années, dans le domaine de la restauration, le réseau des œuv
 ### INDICATEUR 2.1 Couverture des besoins en logements pour les étudiants boursiers
 
 <!-- tableau id=p137-t171 pages=137 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4685,7 +4570,7 @@ Le logement étudiant : Le développement du logement étudiant est une priorit�
 ### INDICATEUR 2.2 Bilan des enquêtes de satisfaction sur le logement et la restauration relevant du réseau des oeuvres
 
 <!-- tableau id=p137-t607 pages=137 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4711,7 +4596,7 @@ Les efforts qualitatifs sur le logement et la restauration universitaires seront
 ### INDICATEUR 2.3 Taux de couverture des dépenses d'hébergement et de restauration par des ressources propres
 
 <!-- tableau id=p138-t286 pages=138 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4831,7 +4716,7 @@ Les services universitaires de médecine préventive et de promotion de la sant�
 ### INDICATEUR 3.1 Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel
 
 <!-- tableau id=p141-t171 pages=141 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4865,10 +4750,8 @@ Malgré l’augmentation du nombre de centres de santé, il semble difficile d�
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p142-t255 pages=142 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4879,10 +4762,8 @@ Malgré l’augmentation du nombre de centres de santé, il semble difficile d�
 | Total | 350 233 716 | 14 764 097 | 2 244 376 059 | 95 220 167 | 2 704 594 039 | 2 500 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p142-t428 pages=142 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4898,10 +4779,8 @@ Malgré l’augmentation du nombre de centres de santé, il semble difficile d�
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p143-t255 pages=143 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4912,10 +4791,8 @@ Malgré l’augmentation du nombre de centres de santé, il semble difficile d�
 | Total | 333 389 050 | 14 764 800 | 2 251 127 671 | 95 220 167 | 2 694 501 688 | 5 000 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p143-t428 pages=143 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4929,10 +4806,8 @@ Malgré l’augmentation du nombre de centres de santé, il semble difficile d�
 <!-- p. 144 -->
 <!-- entete-page: 144 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p144-t237 pages=144 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -4961,10 +4836,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p145-t352 pages=145 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p145-t352 pages=145 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -4981,10 +4855,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 <!-- p. 146 -->
 <!-- entete-page: 146 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p146-t148 pages=146 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p146-t148 pages=146 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -4998,10 +4871,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p147-t224 pages=147 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5015,7 +4886,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p147-t448 pages=147 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5024,17 +4895,16 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p147-t542 pages=147 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2019 | CP sur engagements à couvrir après 2019 |
 | --- | --- |
 | 16 149 300 | 14 835 500 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p147-t661 pages=147-148 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p147-t661 pages=147-148 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -5064,20 +4934,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p149-t191 pages=149 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 50 043 237 |  | 2 709 052 296 | 2 717 420 048 | 41 675 485 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p149-t304 pages=149 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5089,10 +4955,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 Totaux 2 708 479 239 36 585 820 3 705 168 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p149-t527 pages=149 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -5110,10 +4974,8 @@ S’agissant de la couverture des engagements sur les années 2020 et 2021, les 
 
 ACTION N° 01 83,5 %
 
-### Aides directes
-
 <!-- tableau id=p150-t222 pages=150 -->
-Aides directes
+- **Titre** : Aides directes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5142,10 +5004,8 @@ L’action 01 comporte l’ensemble des crédits relatifs aux aides directes aux
 
 - de l'aide pour les personnes inscrites dans les formations labellisées de la Grande École du Numérique : La Grande École du numérique (GEN) labellise des formations courtes et qualifiantes qui préparent aux métiers du numérique et permettent d’acquérir un socle professionnalisant de compétences numériques susceptibles d’offrir des débouchés aux apprenants. Elles s’adressent à des personnes diplômées en situation de recherche d’emploi ou dépourvues de qualification professionnelle ou de diplôme. Des aides peuvent être accordées aux apprenants de la GEN ne disposant pas par ailleurs d’aides au titre de la formation et de l’insertion professionnelles, selon les mêmes modalités d’attribution que pour les bourses sur critères sociaux. Le réseau des œuvres universitaires est chargé de l’instruction des demandes et du paiement de l’aide.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p151-t280 pages=151 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5258,10 +5118,8 @@ Les réseaux bancaires qui offrent ce type de prêts sont les Caisses d’éparg
 
 ACTION N° 02 10,5 %
 
-### Aides indirectes
-
 <!-- tableau id=p154-t281 pages=154 -->
-Aides indirectes
+- **Titre** : Aides indirectes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5277,10 +5135,8 @@ Cette action concerne essentiellement le logement étudiant et la restauration u
 
 La stratégie immobilière, mise en œuvre par le Centre national des œuvres universitaires et scolaires (CNOUS), est déclinée au niveau des CROUS, notamment dans leurs schémas directeurs immobiliers. Celle-ci vise à mettre à disposition de l’ensemble de la population étudiante des structures de logement et de restauration rénovées et performantes. L’action du réseau s'inscrit dans le cadre de ces plans de construction ainsi que dans la modernisation et la réhabilitation des structures de restauration et de logements via des financements divers (CPER, bailleurs sociaux, collectivités territoriales).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p154-t666 pages=154 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5351,10 +5207,8 @@ Le réseau des œuvres universitaires est l’un des principaux acteurs en mati�
 
 ACTION N° 03 2,2 %
 
-### Santé des étudiants et activités associatives, culturelles et sportives
-
 <!-- tableau id=p156-t447 pages=156 -->
-Santé des étudiants et activités associatives, culturelles et sportives
+- **Titre** : Santé des étudiants et activités associatives, culturelles et sportives
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5371,10 +5225,8 @@ Par ailleurs, le temps des études doit être aussi celui du développement pers
 
 Enfin, les établissements d’enseignement supérieur sont dotés de services d’activités physiques et sportives ainsi que d’associations sportives qui offrent de nombreuses activités collectives ou individuelles et encouragent les étudiants à la pratique sportive de loisir ou de compétition.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p157-t342 pages=157 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5452,10 +5304,8 @@ Un montant de4,95 M€  est alloué à la Fédération Française du Sport Unive
 
 ACTION N° 04 3,7 %
 
-### Pilotage et animation du programme
-
 <!-- tableau id=p159-t338 pages=159 -->
-Pilotage et animation du programme
+- **Titre** : Pilotage et animation du programme
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5473,10 +5323,8 @@ Le prochain contrat d’objectifs et de performance (2019-2022) de l’opérateu
 
 - de l'observatoire de la vie étudiante (OVE) : cette instance, adossée au CNOUS, est chargée de fournir des données et des informations complètes et détaillées sur les conditions de vie des étudiants et sur la manière dont ils appréhendent le déroulement de leurs études, de manière à éclairer la réflexion politique et sociale et aider la prise de décisions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p159-t673 pages=159 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5503,17 +5351,17 @@ Cette enveloppe de 2,63 M€ inscrite en dotations en fonds propres pour le CNOU
 <!-- p. 161 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 231 Vie étudiante 161 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p161-t127 pages=161 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p161-t267 pages=161 unite="(en milliers d’euros)" -->
+<!-- tableau id=p161-t267 pages=161 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 313 328 | 313 328 | 347 103 | 347 103 |
@@ -5524,10 +5372,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p161-t465 pages=161 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5539,10 +5385,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p161-t624 pages=161 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -5617,10 +5461,9 @@ Le réseau s’attache à développer une politique d’innovation (diversificat
 
 L’indicateur de performance 2.3 du programme détaille le taux de couverture sur ressources propres des dépenses de restauration qui devrait légèrement diminué en 2019.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p163-t460 pages=163 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p163-t460 pages=163 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5646,10 +5489,9 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 164 -->
 <!-- entete-page: 164 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p164-t149 pages=164 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p164-t149 pages=164 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -5785,7 +5627,7 @@ Le dernier sous-indicateur bibliométrique est qualitatif : il exprime l’influ
 ### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p169-t547 pages=169 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5846,7 +5688,7 @@ Les entreprises sont quant à elles symétriquement incitées à accroître leur
 ### INDICATEUR 2.1 Part des redevances sur titre de propriété intellectuelle dans les ressources des opérateurs
 
 <!-- tableau id=p171-t657 pages=171 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5884,7 +5726,7 @@ S’agissant du sous-indicateur « Part des ressources apportées aux opérateur
 ### INDICATEUR 2.2 Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs
 
 <!-- tableau id=p172-t625 pages=172 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5918,7 +5760,7 @@ Concernant le sous-indicateur « Part des contrats de recherche passés avec des
 ### INDICATEUR 2.3 Mesures de l'impact du crédit d'impôt recherche (CIR)
 
 <!-- tableau id=p173-t563 pages=173 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6010,7 +5852,7 @@ Les publications écrites en collaboration (indicateur 3.3) marquent la capacit�
 ### INDICATEUR 3.1 Présence des opérateurs du programme dans les projets financés par le PCRD de l'Union européenne
 
 <!-- tableau id=p176-t221 pages=176 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6050,7 +5892,7 @@ Sous-indicateur « Taux de sélection des projets des équipes françaises » Le
 ### INDICATEUR 3.2 Part du PCRD attribuée à des équipes françaises
 
 <!-- tableau id=p177-t679 pages=177 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6077,7 +5919,7 @@ La participation aux réseaux européens qui est demandée aux opérateurs doit 
 ### INDICATEUR 3.3 Part des articles co-publiés avec un pays membre de l'Union européenne (UE 28) dans les articles des opérateurs du programme
 
 <!-- tableau id=p178-t400 pages=178 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6131,7 +5973,7 @@ Le changement global, les risques naturels et les pressions anthropiques affecte
 ### INDICATEUR 4.1 Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires
 
 <!-- tableau id=p180-t171 pages=180 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6161,7 +6003,7 @@ Des mesures en faveur de l'attractivité sont inscrites dans la loi n°2016-274 
 ### INDICATEUR 4.2 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p181-t183 pages=181 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6191,10 +6033,8 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p182-t255 pages=182 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -6215,10 +6055,8 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 <!-- p. 183 -->
 <!-- entete-page: PLF 2019 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 183 -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p183-t256 pages=183 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -6241,10 +6079,8 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p184-t255 pages=184 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -6262,10 +6098,8 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 | Total | 5 342 687 051 | 1 343 778 081 | 34 218 916 | 6 720 684 048 | 1 000 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p184-t614 pages=184-185 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -6289,10 +6123,8 @@ La politique volontariste de partenariat avec les pays du Sud qui se traduit par
 <!-- p. 186 -->
 <!-- entete-page: 186 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p186-t237 pages=186 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -6319,10 +6151,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p187-t352 pages=187 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p187-t352 pages=187 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -6340,10 +6171,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p188-t224 pages=188 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6370,10 +6199,8 @@ Le programme 172 « Recherches scientifiques et technologiques pluridisciplinair
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p189-t182 pages=189 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6387,7 +6214,7 @@ Sur le programme 172, il est procédé au transfert vers le P148 de 0,078 M€ a
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p189-t388 pages=189 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6429,10 +6256,9 @@ Les investissements réalisés par l’État, les régions, les autres collectiv
 
 - soutenir une politique de site dynamique et cohérente. Le montant prévu au titre des CPER intègre les contrats de développement des collectivités d’Outre-Mer (2 M€) et le contrat de plan interrégional État-régions (CPIER) Vallée de la Seine (3 M€), impliquant la région Normandie ainsi que l’Île-de-France qui émargent à la même enveloppe
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p190-t491 pages=190-191 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p190-t491 pages=190-191 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -6487,20 +6313,16 @@ Note : une partie des crédits ouverts sur l’action 1 du programme 172 est ins
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p192-t191 pages=192 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 729 893 297 |  | 6 721 807 614 | 6 768 331 062 | 683 369 849 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p192-t308 pages=192 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -6512,10 +6334,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 6 939 078 490 | 569 269 579 | 7 537 413 | 6 651 902 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p192-t522 pages=192 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -6531,10 +6351,8 @@ Sur le programme 172 sont concernés par des restes à payer fin 2018 les transf
 
 ACTION N° 01 3,0 %
 
-### Pilotage et animation
-
 <!-- tableau id=p193-t222 pages=193 -->
-Pilotage et animation
+- **Titre** : Pilotage et animation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6553,10 +6371,8 @@ Elle fixe les orientations de la politique scientifique et les priorités nation
 <!-- p. 194 -->
 <!-- entete-page: 194 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p194-t156 pages=194 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6692,10 +6508,8 @@ Les dispositifs de CST financés par le MESR sont les suivants :
 
 ACTION N° 02 11,2 %
 
-### Agence nationale de la recherche
-
 <!-- tableau id=p198-t232 pages=198 -->
-Agence nationale de la recherche
+- **Titre** : Agence nationale de la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6711,10 +6525,8 @@ L’Agence nationale de la recherche (ANR) oriente son action vers les établiss
 
 - d’aider à la mise en œuvre des priorités gouvernementales. Sous la conduite stratégique du MESRI, agissant en tant que pilote interministériel et en concertation avec ses partenaires, l’ANR élabore un plan d’action annuel destiné à présenter à l’ensemble des communautés scientifiques les axes de recherche et les instruments de financement mobilisables. Un accent particulier est mis sur l’articulation de la programmation nationale de l’ANR avec les programmations européennes et internationales. Une partie du montant des aides allouées par l’ANR dans le cadre des procédures d'appel d'offres revient à l’organisme de recherche dans lequel le porteur du projet exerce ses fonctions. Cet abondement, appelé « préciput », constitue un mécanisme de reconnaissance du rôle assuré par les établissements de recherche, dans la mise en place, autour des porteurs de projets sélectionnés par l’ANR, d’un environnement de travail leur permettant d’être performants.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p198-t653 pages=198 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6734,10 +6546,8 @@ L’enveloppe complémentaire prévue au PLF 2019 est détaillée dans le volet 
 
 ACTION N° 11 0,9 %
 
-### Recherches interdisciplinaires et transversales
-
 <!-- tableau id=p199-t220 pages=199 -->
-Recherches interdisciplinaires et transversales
+- **Titre** : Recherches interdisciplinaires et transversales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6747,10 +6557,8 @@ Recherches interdisciplinaires et transversales
 
 La démarche scientifique porte en soi le besoin de croisements et d’interactions entre les connaissances, les méthodes et les outils que les progrès scientifiques ont permis de développer pour l’étude de chaque objet et champ disciplinaire. S’appuyant sur une expertise approfondie et renouvelée dans chaque domaine, la dynamique interdisciplinaire est ainsi une des grandes caractéristiques de la recherche scientifique du XXIème siècle. La définition d’objectifs ambitieux accompagnée de politiques incitatives adaptées est nécessaire pour mobiliser une partie de l’activité des diverses communautés scientifiques sur des sujets communs et leur offrir un cadre de travail adapté. Les efforts des opérateurs (CNRS, CEA notamment) sont orientés en ce sens dans leurs contrats d'objectifs et de performance.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p199-t444 pages=199 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6765,10 +6573,8 @@ La démarche scientifique porte en soi le besoin de croisements et d’interacti
 
 ACTION N° 12 2,2 %
 
-### Diffusion, valorisation et transfert des connaissances et des technologies
-
 <!-- tableau id=p199-t687 pages=199 -->
-Diffusion, valorisation et transfert des connaissances et des technologies
+- **Titre** : Diffusion, valorisation et transfert des connaissances et des technologies
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6783,10 +6589,8 @@ L’ambition de doter la France d'une stratégie autour de l'Open Science amène
 
 Afin d’accompagner le développement de l’Open Science au niveau national, européen, international, le MESRI fait évoluer le dispositif de la Bibliothèque scientifique numérique (BSN), qui se transforme en Comité pour la Science ouverte, dont les missions sont de coordonner, d’impulser et d’accompagner les mutations vers et pour une Science ouverte, sur la base d’une stratégie définie ; de favoriser l’Open Science (et notamment l’Open Access et l’Open Data) dans les thématiques des publications, données de la recherche, formation, évaluation, modèles d’acquisitions, archivage, services et outils en appui de la recherche, en lien avec le contexte européen et international. Le Comité pour la Science ouverte reste le premier cadre pour organiser la mutualisation : un cadre structuré de coopération organismes/universités et un programme d’actions concourant à la mise en place d’une politique nationale. Les programmes phares initiés et conclus ces dernières années sont poursuivis et adaptés et constituent autant d’exemples de mutualisation : ISTEX , le marché d’abonnements avec Elsevier , le marché d’abonnement à des bases de données bibliographiques et à des outils d’analyse bibliométriques avec les fournisseurs Thomson (WOS) et Elsevier (Scopus), le soutien aux plates-formes de libre accès comme HAL, STAR (dépôt national des thèses électroniques), Open Edition, Persée. Le ministère poursuit son engagement dans le plan de soutien à l’édition française en sciences humaines et sociales, décidé par le Gouvernement au moment du vote de la loi pour une République numérique, en liaison avec le ministère chargé de la culture. Les travaux sont conduits sous l’autorité du comité de suivi de l’édition scientifique française, qui va piloter notamment une étude sur l’économie et l’organisation éditoriale des plates-formes et des agrégateurs de revues scientifiques françaises.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p200-t414 pages=200 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6801,10 +6605,8 @@ Dépenses de fonctionnement : subventions pour charges de service public (titre 
 
 ACTION N° 13 3,9 %
 
-### Grandes infrastructures de recherche
-
 <!-- tableau id=p200-t753 pages=200 -->
-Grandes infrastructures de recherche
+- **Titre** : Grandes infrastructures de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6817,10 +6619,8 @@ Grandes infrastructures de recherche
 
 Les infrastructures de recherche sont des outils dont le premier objectif est de mener une recherche d’excellence et d’assurer une mission de service pour une ou plusieurs communautés scientifiques. Ces infrastructures constituent des outils de recherche mutualisés à la frontière des connaissances technologiques et scientifiques. Leur coût de construction et d’exploitation est tel qu’il justifie un processus de décision et de financement concerté au niveau national et éventuellement européen ou international. La stratégie nationale des infrastructures de recherche a abouti en mai 2018, à l’issue d’un travail concerté avec l’ensemble des organismes et alliances de recherche, à la quatrième édition de la feuille de route nationale qui identifie 99 infrastructures labellisées par le comité directeur des TGIR. La diversité des outils et des dispositifs concernés a conduit à distinguer, selon les niveaux de décision politique et d’engagements financiers, trois catégories d’infrastructures : les organisations internationales (OI), les très grandes infrastructures de recherche (TGIR) et les infrastructures de recherche (IR). Chaque catégorie présente un mode de gouvernance et un pilotage différencié, les OI et les TGIR faisant de plus l’objet d’un suivi individualisé au niveau de l’État. Les actualisations régulières de la feuille de route permettent de maintenir la cohérence de nos infrastructures nationales avec la politique européenne de la recherche. En écho à la démarche de l’ESFRI (European Scientific Forum for Research Infrastructures) nombre d’entre elles sont les composantes françaises d’infrastructures européennes en réseau. L’édition 2018 de la feuille de route nationale a intégré en particulier une première approche sur la gestion des données massives générées par les infrastructures. Elle s’est également accompagnée d’un exercice d’évaluation des coûts complets, demandé à toutes les infrastructures labellisées. Ce schéma s’appuie sur un Comité directeur des TGIR qui prépare et propose au ministre chargé de la recherche les décisions en matière d’infrastructures de recherche. Ce comité est assisté d’un Haut Conseil Scientifique des TGIR couvrant tous les champs disciplinaires, qu’il saisit pour avis scientifique et stratégique. Le dispositif fait l’objet d’une programmation budgétaire pluriannuelle. La DGRI décline la politique gouvernementale dans le domaine des TGIR et des OI, en coordonnant et en suivant sa mise en œuvre. Les opérateurs de recherche, responsables du fonctionnement opérationnel des TGIR et des IR, participent à la réflexion sur les nouveaux investissements et les retraits de service de certaines infrastructures. Les alliances veillent à renforcer la structuration de leur domaine scientifique, assurent le suivi des projets d’infrastructures et peuvent proposer la création ou la fermeture de TGIR. Dans ce schéma, l’action 13 regroupe désormais uniquement les TGIR nationales, les participations françaises aux TGIR à caractère international et les projets de TGIR internationales.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p201-t590 pages=201 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6841,7 +6641,7 @@ Les infrastructures de recherche sont des outils dont le premier objectif est de
 Bien que partie intégrante des subventions pour charges de service public des opérateurs du programme, les crédits destinés aux très grandes infrastructures de recherches (TGIR) font l’objet d’un pilotage et d’un suivi particuliers (voir supra).
 
 <!-- tableau id=p202-t200 pages=202-203 -->
-La part des subventions pour charges de service public des opérateurs du programme destinée au financement des TGIR, et relevant de ce fait de l’action 13, est explicitée dans le tableau qui suit :
+- **Titre** : La part des subventions pour charges de service public des opérateurs du programme destinée au financement des TGIR, et relevant de ce fait de l’action 13, est explicitée dans le tableau qui suit :
 
 |  |  |
 | --- | --- |
@@ -6908,10 +6708,8 @@ Dépenses d’intervention : transferts aux autres collectivités (titre 6, cat�
 
 ACTION N° 14 13,4 %
 
-### Moyens généraux et d'appui à la recherche
-
 <!-- tableau id=p204-t177 pages=204 -->
-Moyens généraux et d'appui à la recherche
+- **Titre** : Moyens généraux et d'appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6921,10 +6719,8 @@ Moyens généraux et d'appui à la recherche
 
 Cette action concerne les moyens que les opérateurs de recherche doivent administrer pour gérer et optimiser les processus de production des connaissances et des technologies. Ils viennent en appui à l’activité de recherche pour assurer son efficacité et sa performance, sans se confondre avec elle. Cette action représente les coûts indirects qui ne sont pas a priori imputables à un domaine de recherche particulier.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p204-t365 pages=204 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6939,10 +6735,8 @@ Dépenses de fonctionnement : subventions pour charges de service public (titre 
 
 ACTION N° 15 17,8 %
 
-### Recherches scientifiques et technologiques en sciences de la vie et de la santé
-
 <!-- tableau id=p204-t740 pages=204 -->
-Recherches scientifiques et technologiques en sciences de la vie et de la santé
+- **Titre** : Recherches scientifiques et technologiques en sciences de la vie et de la santé
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6955,10 +6749,8 @@ Recherches scientifiques et technologiques en sciences de la vie et de la santé
 
 Face aux perspectives ouvertes par le décryptage des génomes et à l’enjeu majeur que constitue l’impact prévisible des changements sociétaux et climatiques sur les espèces vivantes, la priorité en sciences de la vie est la mise en œuvre d’une modélisation du vivant. L’observation et la démarche expérimentale restent les sources de données et les références scientifiques. Cependant l’approche théorique apparaît aujourd’hui nécessaire pour modéliser les évolutions en cours et anticiper les perturbations qui en résultent. Elle implique une approche fonctionnelle, dont la production de modèles intégrant les phénomènes humains, animaux ou végétaux à toutes les échelles, depuis la molécule jusqu’à l’écosystème complexe. Les recherches scientifiques en sciences de la vie possèdent un fort potentiel de développement d’applications innovantes dans les domaines des biotechnologies, des technologies pour la santé, de la pharmaceutique, des industries de santé en général et de leurs interfaces avec la recherche clinique, les politiques de santé publique et de prévention et la prise en charge des patients tout au long de leur parcours de soin. Les modalités d’action sont centrées sur le développement d’une approche pluridisciplinaire des objets de recherche, sur l’incitation à des partenariats scientifiques transdisciplinaires, et sur l’ouverture vers la valorisation médicale et industrielle. Les opérateurs principaux de cette action sont le CNRS et l’INSERM, ainsi que les Instituts Pasteur et Curie, les centres anticancéreux et les différents groupements d’intérêt public de recherche relevant du domaine, en étroite collaboration avec les centres hospitaliers, les universités et écoles correspondantes. Cette action prend aussi en compte les recherches du CEA en sciences de la vie qui font appel aux mêmes techniques d’intégration à toutes les échelles du vivant et utilisent les spécificités des technologies nucléaires (marquage isotopique et imagerie par résonance magnétique nucléaire – RMN – ou tomographie par émission de positons – TEP). Ces acteurs sont réunis au sein de l’alliance AVIESAN, créée en 2009, afin d’accroître les performances de la recherche française dans ces domaines, en favorisant la cohérence et la créativité scientifique des grandes thématiques de recherche, transversales à tous les organismes, grâce à la coordination opérationnelle des projets, des ressources et des moyens. Le recours aux infrastructures de recherche nationales et européennes et à la mise en place de réseaux nationaux et internationaux en science de la vie et de la santé sont appelés à s’intensifier.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p205-t486 pages=205 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6999,10 +6791,8 @@ Fondation à but non lucratif créée par Marie Curie en 1909 et reconnue d’ut
 
 ACTION N° 16 14,4 %
 
-### Recherches scientifiques et technologiques en sciences et techniques de l'information
-
 <!-- tableau id=p207-t533 pages=207 -->
-Recherches scientifiques et technologiques en sciences et techniques de l'information
+- **Titre** : Recherches scientifiques et technologiques en sciences et techniques de l'information
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7017,10 +6807,8 @@ Cette action a pour but d’intensifier des recherches fondamentales en mathéma
 
 Les principaux opérateurs de cette action sont le CEA, le CNRS et l’INRIA, particulièrement engagés dans la coordination de la recherche avec les universités et les écoles d’ingénieurs. L’Alliance pour les sciences et technologies du numérique, ALLISTENE, promeut la concertation et la coordination de ces grands opérateurs, ainsi que les interactions avec les autres Alliances Elle accompagne la création de nouvelles infrastructures de recherche pour les sciences du numérique, comme l’intelligence artificielle et le calcul intensif, l’Internet des objets et l’informatique en nuage, la robotique et la réalité augmentée, les mathématiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p208-t242 pages=208 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7037,7 +6825,7 @@ Dépenses de fonctionnement : subventions pour charges de service public (titre 
 - Centre international de mathématiques pures et appliquées (CIMPA) : 0,251 M€ Centre de l’UNESCO, le CIMPA est une association internationale créée à Nice en 1978. Son objectif est de promouvoir la coopération internationale au profit des pays en développement, dans le domaine de l’enseignement supérieur et la recherche en mathématiques et dans les disciplines connexes, l’informatique notamment
 
 <!-- tableau id=p208-t668 pages=208 -->
-ACTION N° 17 10,9 % Recherches scientifiques et technologiques dans le domaine de l'énergie
+- **Titre** : ACTION N° 17 10,9 % Recherches scientifiques et technologiques dans le domaine de l'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7050,10 +6838,8 @@ ACTION N° 17 10,9 % Recherches scientifiques et technologiques dans le domaine 
 
 Cette action a pour objectifs tout autant le développement des connaissances sur les lois fondamentales dans les sciences de la matière et sur les procédés que leurs applications dans les domaines des énergies alternatives, des technologies bas carbone, de l’ingénierie des nouveaux matériaux, des systèmes et des interfaces notamment avec les biotechnologies et la chimie. Elle prépare les ruptures technologiques de demain. Elle a également pour vocation d’irriguer les autres domaines scientifiques par la création de nouveaux concepts et par la mise au point d’une instrumentation de plus en plus élaborée. Cette action comporte également le développement du calcul haute performance (calcul distribué, calcul intensif) dans le cadre des approches multi-physiques et multi-échelles nécessaires à la compréhension des systèmes énergétiques complexes. L’Alliance nationale de coordination de la recherche pour l’énergie (ANCRE) contribue à identifier les grandes questions de recherche et à renforcer les synergies entre les grands opérateurs du domaine. Cette action a aussi pour but d’explorer la physique des particules élémentaires, leurs interactions fondamentales, leur assemblage en noyaux atomiques et d’étudier les propriétés de ces noyaux. Pour cette exploration, les instruments sont des détecteurs de particules placés auprès de grands accélérateurs de haute énergie. Ce sont aussi des instruments en profondeur sous la surface de la Terre agissant comme blindage, au sol ou embarqués observant les rayons cosmiques de haute énergie émanant de phénomènes violents observés dans l’Univers ou les manifestations cosmologiques des événements observés par  la physique des particules. Les deux principaux grands accélérateurs (financés respectivement en partie ou en totalité par la France) où se développent ces recherches sont celui du CERN et celui du GANIL (Grand accélérateur national d’ions lourds) à Caen et bientôt l’accélérateur FAIR (Facility for Antiproton and Ion Research) en construction en Allemagne. Ces recherches se font dans un cadre européen (ESFRI) et international. La contribution française au CERN figure dans cette action. L’opérateur principal de cette action est le CNRS. Ces recherches sont également conduites dans les laboratoires du CEA (direction de la recherche fondamentale et direction de la recherche technologique) et en partenariat avec le CNRS. Des écoles d’ingénieurs, des universités et, dans leurs domaines d’expertise, l’INRA, le BRGM et l’IFREMER y contribuent également. L’action porte en outre, via le CEA, la contribution de l’État au projet de réacteur expérimental à fusion nucléaire ITER. L’alliance pour la recherche sur l’énergie ANCRE  favorise la convergence programmatique des grands opérateurs dans le domaine. Ces disciplines font largement appel aux très grandes infrastructures de recherche européennes telles que la source de neutrons ILL (Institut Laue Langevin), et le synchrotron source de lumière ESRF (European Synchrotron Radiation Facility) à Grenoble, ou la station de lumière dure XFEL à Hambourg (Allemagne). La future source de neutrons à spallation (ESS à Lund, Suède) commencera à contribuer à produire des connaissances vers les années 2020 et au-delà.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p209-t584 pages=209 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7092,10 +6878,8 @@ L’ESRF a lancé en 2015 un projet d’upgrade (EBS, Extremely Brilliant Source
 
 ACTION N° 18 16,4 %
 
-### Recherches scientifiques et technologiques dans le domaine de l'environnement
-
 <!-- tableau id=p211-t443 pages=211 -->
-Recherches scientifiques et technologiques dans le domaine de l'environnement
+- **Titre** : Recherches scientifiques et technologiques dans le domaine de l'environnement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7110,10 +6894,8 @@ Dans le cadre de cette action, les différentes disciplines coopèrent pour comp
 
 L’alliance pour l’environnement ALLENVI (Alimentation, Eau, Climat, Territoires) favorise la convergence programmatique des grands opérateurs dans le domaine, ainsi que leur articulation avec les établissements d’enseignement supérieur. ALLENVI contribue à la préparation des orientations des grands programmes européens, bilatéraux et internationaux, et des programmes nationaux comme ceux de l’ANR. L’action repose largement sur de grandes infrastructures de recherche nationales, européennes (notamment ESFRI) et internationales pour toutes les observations et expérimentation des milieux naturels : terre interne, atmosphère, océans, eaux, surfaces continentales, écosystèmes et biodiversité et sur des programmes de recherche internationaux (World Climate Research Programme - WCRP, et le programme mondial « Future Earth » dont une partie du secrétariat exécutif est porté par la France). Cette action inclut les programmes,  infrastructures et contributions françaises aux projets scientifiques internationaux dans le domaine de l’astronomie et de l’astrophysique. Pour les sciences de l’univers, les enjeux des prochaines décennies seront de répondre aux grandes questions sur la nature de la matière noire et de l’énergie noire, de décrire la formation et l’évolution des premières étoiles, galaxies et trous noirs et de caractériser les exoplanètes, ouvrant parallèlement la voie à des recherches en exobiologie. Ces enjeux sont principalement liés aux instrumentations de pointe comme celles portées par l’Observatoire européen austral (European Southern Observatory – ESO ; organisation internationale) dont le futur projet phare est le très grand télescope à construire au Chili, l’E-ELT (European Extremely Large Telescope). Elle repose également sur d’autres très grandes infrastructures de recherche multilatérales parmi lesquelles l'IRAM (Institut radioastronomique millimétrique) dont la plus grande part des antennes se situe sur le sol français. Le principal opérateur est le CNRS.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p212-t453 pages=212 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7156,10 +6938,8 @@ La contribution française est apportée par le CNRS et le CEA, qui se verront v
 
 ACTION N° 19 5,9 %
 
-### Recherches scientifiques et technologiques en sciences humaines et sciences sociales
-
 <!-- tableau id=p214-t164 pages=214 -->
-Recherches scientifiques et technologiques en sciences humaines et sciences sociales
+- **Titre** : Recherches scientifiques et technologiques en sciences humaines et sciences sociales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7169,10 +6949,8 @@ Recherches scientifiques et technologiques en sciences humaines et sciences soci
 
 Les sciences humaines et sociales (SHS) sont indispensables pour comprendre les enjeux et les évolutions des sociétés ainsi que les relations qu’elles entretiennent avec leur environnement physique et social. La structuration du domaine SHS est une priorité qui suppose une coordination et une répartition des rôles entre les établissements d'enseignement supérieur (universités et écoles) et les organismes de recherche (e.g. CNRS, INED), et donc une politique active de contractualisation. Cette coordination est la mission essentielle de l'alliance ATHENA. Pour accomplir leurs missions de recherche, accroître le caractère vérifiable de leurs hypothèses et augmenter leur impact économique, sociétal et culturel, les SHS doivent pouvoir s'appuyer, non seulement sur l’accès aux « terrains » et aux bibliothèques, mais aussi sur des banques de données textuelles, iconographiques et statistiques (e.g. au travers d’enquêtes longitudinales). C'est la raison pour laquelle elles recourent, de façon croissante, à de très grandes infrastructures de recherche (Humanum, Progedo), à la fois dans le domaine des humanités à l’instar du domaine des « humanités numériques », à la croisée des SHS et de l'informatique, aujourd'hui en plein développement et dans celui des sciences sociales (infrastructures de données relatives au vieillissement, à la situation économique des citoyens et à leurs représentations idéologiques). La convergence et l’« appariement » entre ces dernières infrastructures au niveau européen (e.g. SHARE et ESS dans la feuille de route ESFRI) et les banques de données concernant l'état de santé et les contextes environnementaux ouvrent, en Europe, un terrain d’étude prometteur pour la prochaine décennie.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p214-t510 pages=214 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7195,17 +6973,17 @@ Dépenses d’intervention : transferts aux autres collectivités (titre 6, cat�
 <!-- p. 216 -->
 <!-- entete-page: 216 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2019 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p216-t127 pages=216 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p216-t267 pages=216 unite="(en milliers d’euros)" -->
+<!-- tableau id=p216-t267 pages=216 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 5 298 108 | 5 298 108 | 5 329 484 | 5 329 484 |
@@ -7219,10 +6997,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p217-t186 pages=217 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7250,10 +7026,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 218 -->
 <!-- entete-page: 218 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2019 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p218-t151 pages=218 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -7303,10 +7077,9 @@ Bénéficiant du financement de l’État, elle est rattachée au programme 172.
 
 Concernant les locaux, les travaux de rénovation du Grand Palais qui auront lieu en 2020, entraînent la recherche des nouveaux locaux dédiés à l’Académie des technologies dans le cadre d’une maison nationale des technologies en cours avec l’association nationale de la recherche et de la technologie (ANRT).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p219-t631 pages=219 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p219-t631 pages=219 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7322,10 +7095,9 @@ Relevant de l’action 1 « Pilotage et animation » du programme, la subvention
 <!-- p. 220 -->
 <!-- entete-page: 220 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p220-t149 pages=220 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p220-t149 pages=220 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7353,10 +7125,9 @@ Le rapport d’exécution du Plan d’action est une disposition prévue par le 
 
 L’appel à projets générique du plan d’action 2018 a été lancé courant septembre 2017.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p220-t621 pages=220-221 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p220-t621 pages=220-221 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7383,10 +7154,9 @@ La subvention perçue effectivement par l’ANR et inscrite dans son budget init
 
 La dotation d’intervention est en augmentation de 32,7 M€ en autorisations d’engagement et de 86,23 M€ en crédits de paiement : ces crédits complémentaires doivent permettre de poursuivre l’amélioration du taux de sélection des projets financés par l’agence et de répondre aux échéances de paiement pour 2019. Les crédits alloués par les programmes 421 «Soutenir les progrès de l'enseignement et de la recherche » et 422 «  Valoriser la recherche » de la mission « Investissement d’avenir » s’élèvent  à 327,5 M€ en CP. Ils correspondent à la couverture des AE  engagées en 2017 selon la programmation définie dans le cadre du PIA 3.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p221-t418 pages=221 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p221-t418 pages=221 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7439,10 +7209,9 @@ Ils sont destinés à interagir avec quatre enjeux de portée socio-économique 
 
 \1. La gestion et la protection durables des ressources en eau souterraine. 2. L’intégration des risques liés au sol et au sous-sol pour l’aménagement durable des territoires, y compris les risques liés à l’après-mine. 3. Les énergies et technologies du sous-sol dans la transition énergétique. 4. La gestion durable des ressources minérales dans un contexte d’économie circulaire.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p222-t563 pages=222 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p222-t563 pages=222 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7467,10 +7236,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (SCSP) allouée à l’établissement pour 2019 sur le programme 172 est globalement stable.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p223-t200 pages=223 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p223-t200 pages=223 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7540,10 +7308,9 @@ Le CEA est membre fondateur de quatre alliances nationales de recherche dans les
 
 Le CEA participe par ailleurs au projet de réacteur expérimental à fusion thermonucléaire ITER, lancé en 2007 sur le site de Cadarache dans les Bouches-du-Rhône, et visant à long terme à l’utilisation industrielle de la fusion nucléaire pour la production d’électricité. L’administrateur général du CEA, en sa qualité de "Haut représentant de l’État pour la réalisation en France du projet ITER », préside le Comité de coordination nationale dédié au projet. Le CEA consolide également au sein de son budget, bien que faisant l’objet d’une comptabilité séparée, la contribution de la France au projet, ainsi que les moyens dédiés à l’agence ITER-France, créée par le décret n° 2006-752 du 29 juin 2006 et chargée du suivi et de la mise en œuvre des engagements pris par la France en vue de l’implantation du projet.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p225-t244 pages=225 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p225-t244 pages=225 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7578,10 +7345,9 @@ Le CEA bénéficiera également en 2019 de financement du programme d’investis
 <!-- p. 226 -->
 <!-- entete-page: 226 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p226-t149 pages=226 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p226-t149 pages=226 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7630,10 +7396,9 @@ Le CIRAD est membre fondateur d’ALLENVI, Alliance nationale de recherche pour 
 
 A la suite de la Cop21, le CIRAD a participé activement au lancement de l’initiative française 4 ‰ signée par 37 pays lors de la Cop22 à Marrakech qui acte l’importance du rôle des sols pour le changement climatique.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p227-t303 pages=227 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p227-t303 pages=227 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7652,10 +7417,9 @@ La subvention pour charges de service public (SCSP) inscrite au budget initial 2
 
 La subvention pour charges de service public (SCSP) allouée à l’établissement pour 2019 sur le programme 172 et son plafond d’emploi sont globalement stables.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p227-t574 pages=227 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p227-t574 pages=227 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7711,10 +7475,9 @@ Le conseil d’administration du 22 juin 2017 s’est vu présenter un état d�
 <!-- p. 229 -->
 <!-- entete-page: PLF 2019 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 229 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p229-t159 pages=229 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p229-t159 pages=229 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7741,10 +7504,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (SCSP) allouée à l’établissement pour 2019 sur le programme 172 est majorée au titre de mesures salariales (PPCR, RIFSEEP, IC CSG).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p229-t540 pages=229 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p229-t540 pages=229 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7769,10 +7531,9 @@ Selon sa convention constitutive, Genopole constitue un pôle de recherche et de
 
 Parc d’innovation centré sur les sciences du génome, Genopole rassemble en un même lieu 2 400 personnes, réparties au sein de 17 laboratoires académiques, de 27 plates-formes mais aussi de 87 entreprises dont Genopole a soutenu la création, le développement ou l’implantation sur le site. En une quinzaine d’années, Genopole est devenu le premier bioparc français entièrement dédié à la recherche en génétique et génomique, et au développement des biotechnologies et biothérapies. Ses objectifs sont multiples et visent principalement à créer et soutenir des entreprises de biotechnologie et le transfert de technologies vers le secteur industriel, favoriser le développement de la recherche en génomique, post-génomique et sciences associées et développer des enseignements de haut niveau dans ces domaines.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p230-t318 pages=230 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p230-t318 pages=230 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7785,10 +7546,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (SCSP) allouée à GENOPOLE pour 2019 sur le programme 172 s’élève à 3,00 M€ (identique à celui de la SCSP attribuée au titre de 2017). Le plafond d’emplois est stable à 50 ETPT.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p230-t526 pages=230 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p230-t526 pages=230 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7819,10 +7579,9 @@ Ces ambitions se déclinent dans un nouveau contrat d’objectifs et de performa
 
 A noter que 2019 sera la première année de fonctionnement de l’Institut avec son siège désormais situé à Brest-Plouzané, dans le contexte d’une re-stabilisation de ses services centraux qui devront, dans une phase de transition qui durera vraisemblablement jusqu’en 2020, reconstruire des compétences et refonder une culture commune après le transfert, tenant compte de la perte de certains repères.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p231-t390 pages=231 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p231-t390 pages=231 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7847,10 +7606,9 @@ La subvention pour charges de service public (SCSP) allouée à l’établisseme
 <!-- p. 232 -->
 <!-- entete-page: 232 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p232-t149 pages=232 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p232-t149 pages=232 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7901,10 +7659,9 @@ Les chantiers structurants pour le développement de l’institut ouverts en 201
 <!-- p. 233 -->
 <!-- entete-page: PLF 2019 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 233 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p233-t159 pages=233 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p233-t159 pages=233 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7917,10 +7674,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention est reconduite à 1,547 M€ et le plafond d’emplois se maintient à 10 ETPT.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p233-t354 pages=233 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p233-t354 pages=233 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7953,10 +7709,9 @@ Le développement de ses partenariats, européens et internationaux, se concrét
 
 Dans le cadre de la mise en place des communautés d’universités et établissements (COMUE) instituées par la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, l’Ined est membre des COMUE « Université Sorbonne Paris Cité » et « HeSam université ». Surtout, l’Ined est engagé dans le projet du Campus Condorcet Paris-Aubervilliers, futur pôle de référence des sciences humaines et sociales en Île-de-France, impliquant un transfert complet du siège de l’établissement sur ce site d’ici le second semestre 2019. Le contrat d’objectifs et de performance entre l’État et l’Ined fixe, pour la période quinquennale 2016-2020, les cinq orientations de l’établissement en cohérence avec les grandes orientations stratégiques de l’État : réussir l’implantation sur le campus Condorcet ; renforcer l’engagement européen et les actions à l’international pour développer les activités et pérenniser les partenariats ; développer la valorisation des travaux de l’Ined ; investir dans les données et les infrastructures de recherche ; poursuivre la modernisation de la gestion de l’Ined et consolider les financements.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p234-t572 pages=234 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p234-t572 pages=234 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7978,10 +7733,9 @@ La subvention pour charges de service public (SCSP) allouée à l’établisseme
 <!-- p. 235 -->
 <!-- entete-page: PLF 2019 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 235 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p235-t162 pages=235 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p235-t162 pages=235 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -8036,10 +7790,9 @@ Elle est également déclinée au sein de son contrat d’objectifs et de perfor
 
 Enfin, par lettre de mission en date du 6 février 2018 du Ministre de l’Agriculture et de l’Alimentation et du Ministre de l’Enseignement Supérieur, de la Recherche et de l’Innovation, les deux PDG de l’INRA et de l’IRSTEA se sont vus confier une mission de rapprochement des deux instituts, sous la forme d’un établissement unique, afin d’affirmer une ambition renouvelée de recherche dans les domaines qu’ils couvrent, dont les enjeux sociétaux sont majeurs, et de développer de nouvelles synergies entre leurs communautés scientifiques. L’échéance de création du nouvel établissement est programmée au 1er janvier 2020.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p236-t425 pages=236 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p236-t425 pages=236 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8067,10 +7820,9 @@ La subvention pour charges de service public (SCSP) allouée à l’établisseme
 <!-- p. 237 -->
 <!-- entete-page: PLF 2019 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 237 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p237-t149 pages=237 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p237-t149 pages=237 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -8184,10 +7936,9 @@ Le SPSI d’INRIA fait l’objet d’une réactualisation. Plusieurs implantatio
 
 - le déplacement du centre de recherche de Grenoble sur le campus de l’Université de Grenoble.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p239-t427 pages=239 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p239-t427 pages=239 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8200,10 +7951,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (SCSP) allouée à l’établissement pour 2019 sur le programme 172 est majorée au titre de mesures salariales (PPCR, RIFSEEP, IC CSG). Le plafond d’emplois est stable.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p239-t622 pages=239 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p239-t622 pages=239 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -8253,10 +8003,9 @@ En matière de valorisation, l’INSERM et sa filiale INSERM-Transfert participe
 
 L'ANRS (Agence nationale de recherche sur le sida et les hépatites virales), agence interne de l’INSERM depuis 2012, coordonne le projet Equipex « Hepather », large cohorte de patients traités pour une hépatite B ou C. Elle est également partenaire et principal soutien du Labex « Vaccine Research Institute » (VRI) et contribue au projet « IDMIT », infrastructure nationale en biologie-santé pour la modélisation des maladies infectieuses. Ces trois projets d'avenir relèvent directement des priorités de l'agence dans les domaines de la prévention du VIH et de la recherche translationnelle pour le traitement des hépatites virales.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p241-t272 pages=241 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p241-t272 pages=241 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8271,10 +8020,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (SCSP) allouée à l’établissement pour 2019 sur le programme 172 est majorée au titre de mesures salariales (PPCR, RIFSEEP, IC CSG). En outre, la SCSP est minorée d’une mesure de transfert (-0,08M€). Le plafond d’emplois est stable.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p241-t519 pages=241 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p241-t519 pages=241 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -8305,10 +8053,9 @@ En 2017, l’IPEV a soutenu 80 projets scientifiques et campagnes océanographiq
 
 Objet d’une collaboration à parité entre la France et l’Italie, la station Concordia est la 3ème base permanente présente sur le plateau continental antarctique. Son exploitation a permis le lancement de projets de recherche à forte connotation sociétale, en lien en particulier avec les changements climatiques : reconstitution des climats du passé, étude de la composition chimique des basses et hautes couches de l’atmosphère, évolution du trou d’ozone au-dessus de l’Antarctique... Concordia est aussi le lieu de la mise en place d’observatoires dans les domaines de l’astronomie et des sciences de la terre ou bien encore de l’analyse du comportement humain en milieu confiné, en collaboration notamment avec l’Agence Spatiale Européenne.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p242-t487 pages=242 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p242-t487 pages=242 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8324,10 +8071,9 @@ La subvention pour charges de service public (SCSP) allouée à l’IPEV pour 20
 <!-- p. 243 -->
 <!-- entete-page: PLF 2019 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 243 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p243-t149 pages=243 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p243-t149 pages=243 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -8362,10 +8108,9 @@ L’IRD est également impliqué dans la mise en place des communautés d’univ
 <!-- p. 244 -->
 <!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p244-t159 pages=244 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p244-t159 pages=244 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8382,10 +8127,9 @@ PERSPECTIVES 2019
 
 La subvention pour charges de service public (SCSP) allouée à l’établissement pour 2019 sur le programme 172 est majorée au titre de mesures salariales (PPCR, RIFSEEP, IC CSG). Par ailleurs, la SCSP est minorée de 0,078 M€ au titre d’une mesure de transfert. Le plafond d’emplois est stable.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p244-t420 pages=244 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p244-t420 pages=244 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -8434,10 +8178,9 @@ L’évaluation fait également un certain nombre de recommandations qui sont co
 
 - Faire établissement et mettre en place un pilotage plus clair et simplifié. Les rapports d’activités des 350 agents en cours d’évaluation ont été remis fin juin 2018. Les comités de visite pour les agents se dérouleront à l’automne.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p245-t677 pages=245-246 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p245-t677 pages=245-246 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8459,10 +8202,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (SCSP) allouée à l’établissement pour 2019 sur le programme 172 est majorée au titre de mesures salariales (PPCR, RIFSEEP, IC CSG). Le plafond d’emplois est stable.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p246-t335 pages=246 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p246-t335 pages=246 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -8530,10 +8272,8 @@ Alternativement, certains programmes spatiaux ambitieux sont développés en coo
 
 Enfin, concernant l’aval et les services, le marché des applications, stratégique pour la filière amont, commence à se développer mais peine encore à construire des modèles économiques viables. Le CNES a déjà noué plusieurs accords de partenariats avec des acteurs industriels, comme la SNCF, mais aussi des régions utilisatrices et a déployé des efforts pour commencer à mettre en place des outils d’aide à la diffusion et à l’utilisation des capacités et données spatiales. En complément, le COSPACE a lancé en janvier 2016 quatre premiers « boosters », dispositifs d’accélération de projets regroupant des acteurs du spatial, du numérique et des domaines applicatifs. Ces outils, portés par des pôles de compétitivité, ont pour mission de faire émerger des projets innovants valorisant les données spatiales, de créer un environnement favorable au rapprochement des acteurs de différents secteurs et d’accompagner les entreprises qui développent et commercialisent ces nouveaux services. Les quatre premiers boosters ont su développer un nouvel écosystème dans les territoires concernés (Occitanie, Provence-Alpes-Côte d’Azur, Bretagne et Île de France-Normandie). En juin 2018, trois nouveaux boosters ont été labellisés (Auvergne Rhône Alpes, Guyane Développement-innovation, pôle métropolitain Strasbourg-Mulhouse-Colmar).
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p250-t352 pages=250 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -8571,7 +8311,7 @@ Les techniques spatiales contribuent de manière essentielle aux progrès de la 
 ### INDICATEUR 1.1 Production scientifique des opérateurs du programme
 
 <!-- tableau id=p251-t482 pages=251 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8612,7 +8352,7 @@ De nouvelles missions comme CHEOPS (CHaracterising ExOPlanet Satellite) du progr
 ### INDICATEUR 1.2 Chiffre d'affaires à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années
 
 <!-- tableau id=p253-t183 pages=253 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8655,7 +8395,7 @@ Les indicateurs choisis s’appliquent, en conséquence, aux lanceurs mis en œu
 ### INDICATEUR 2.1 Part du marché « ouvert » des lancements de satellites prise par Arianespace
 
 <!-- tableau id=p254-t171 pages=254 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8677,7 +8417,7 @@ Depuis 2006 Arianespace a pu avoir une cadence réellement opérationnelle avec 
 ### INDICATEUR 2.2 Coût moyen du lancement de satellites par le lanceur Ariane 5
 
 <!-- tableau id=p254-t543 pages=254 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8706,7 +8446,7 @@ L’indicateur mesure la qualité de la maîtrise d’ouvrage du CNES, qui est a
 ### INDICATEUR 3.1 Tenue des coûts, des délais et des performances pour les 10 projets phares du CNES
 
 <!-- tableau id=p255-t258 pages=255 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8749,7 +8489,7 @@ La mise en place de systèmes spatiaux d’application de services constitue un 
 ### INDICATEUR 4.1 Nombre d’instruments spatiaux développés ou co-développés par la France utilisés à des fins applicatives
 
 <!-- tableau id=p256-t493 pages=256 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8781,7 +8521,7 @@ Un programme spatial sous pilotage français ou européen est souvent conçu en 
 ### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- tableau id=p257-t270 pages=257 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8813,10 +8553,8 @@ La proportion du budget CNES consacrée à des programmes en coopération europ�
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p258-t255 pages=258 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8830,10 +8568,8 @@ La proportion du budget CNES consacrée à des programmes en coopération europ�
 | Total | 566 554 739 | 1 256 458 051 | 1 823 012 790 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p258-t523 pages=258 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8852,10 +8588,8 @@ La proportion du budget CNES consacrée à des programmes en coopération europ�
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p259-t255 pages=259 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -8869,10 +8603,8 @@ La proportion du budget CNES consacrée à des programmes en coopération europ�
 | Total | 569 774 926 | 1 048 328 827 | 1 618 103 753 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p259-t523 pages=259 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -8889,10 +8621,8 @@ La proportion du budget CNES consacrée à des programmes en coopération europ�
 <!-- p. 260 -->
 <!-- entete-page: 260 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p260-t237 pages=260 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -8908,10 +8638,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p261-t224 pages=261 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8940,10 +8668,9 @@ L’ESA (European Space Agency) est une agence intergouvernementale coordonnant 
 
 La France contribue aux programmes de satellites météorologiques développés par EUMETSAT et participe à des opérations d’investissement lourdes, partagées entre l’ensemble des trente États membres et l’État coopérant (Serbie). EUMETSAT est principalement financée par les contributions versées par ses États membres, calculées proportionnellement au revenu national brut (RNB) des différents États pour les activités obligatoires. Le budget global prévisionnel 2019 d’EUMETSAT s’établit à 732,1 M€, en hausse par rapport à celui de 2018 (719,6 M€), représentant un appel à contribution française de 87,163 M€ (dont 2,800 pris en charge par Météo-France). L’année 2019, suivie par 2020 correspondent toujours au pic de contributions attendu lié aux phases de développement actives des trois programmes Météosat Third Generation (MTG), Eumetsat Polar System Second Génération (EPS-SG) et Jason-CS dont les premiers lancements sont prévus à partir de fin 2020. A compter de 2021, les contributions devraient décroître fortement. La contribution française au fonctionnement de l’organisation représente 13,9% du total des contributions des États membres, hors programmes optionnels. L’enveloppe inscrite au PLF 2019 est en baisse de -2,2% par rapport à la LFI 2018 (83,329 M€).
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p262-t378 pages=262 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p262-t378 pages=262 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -8963,20 +8690,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p263-t187 pages=263 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | 1 618 103 753 | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | 1 618 103 753 | Évaluation des engagements non couverts par des paiements au 31/12/2018 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p263-t304 pages=263 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2019 |  | CP 2020 |  | CP 2021 |  | CP au-delà de 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8988,10 +8711,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 Totaux 1 823 012 790 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p263-t527 pages=263 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -9005,10 +8726,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 12,6 %
 
-### Développement de la technologie spatiale au service de la science
-
 <!-- tableau id=p264-t222 pages=264 -->
-Développement de la technologie spatiale au service de la science
+- **Titre** : Développement de la technologie spatiale au service de la science
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9022,10 +8741,8 @@ Les programmes financièrement les plus importants (par exemple, les missions GA
 
 En complément, le CNES mène des programmes nationaux ou en coopération bilatérale, comme par exemple le satellite « MICROSCOPE » d’étude du principe d’équivalence, lancé en 2016, ou l’atterrisseur MASCOT avec le DLR, qui est monté sur la sonde HAYABUSA-2 de la JAXA.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p264-t536 pages=264 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9051,10 +8768,8 @@ Les dépenses d’intervention (158,625 M€) correspondent à la part de contri
 
 ACTION N° 02 17,9 %
 
-### Développement de la technologie spatiale au service de l'observation de la terre
-
 <!-- tableau id=p265-t177 pages=265 -->
-Développement de la technologie spatiale au service de l'observation de la terre
+- **Titre** : Développement de la technologie spatiale au service de l'observation de la terre
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9070,10 +8785,8 @@ Le programme européen « Copernicus » de surveillance mondiale pour l’enviro
 
 Une nouvelle thématique forte porte sur la compréhension et le suivi du changement climatique, pour lequel le spatial a intrinsèquement un apport majeur. Au-delà des contributions à des programmes vol dans un cadre de coopération bilatérale (projets Merlin et Microcarb) ou européen (future Sentinel de Copernicus), la France et le CNES ont pris depuis le « One Planet Summit » fin 2017 le leadership au niveau des agences spatiales sur cette thématique avec la proposition de développement d’un Space Climate Observatory afin de diffuser et tirer au mieux partie de la donnée spatiale.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p265-t585 pages=265 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9099,10 +8812,8 @@ Les dépenses d’intervention (159,800 M€) correspondent à la part de contri
 
 ACTION N° 03 8,6 %
 
-### Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
-
 <!-- tableau id=p266-t258 pages=266 -->
-Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
+- **Titre** : Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9118,10 +8829,8 @@ Les activités de télécommunications peuvent être conduites sous l’égide d
 
 Le programme européen «GALILEO» de navigation-localisation-synchronisation, mené initialement conjointement par l’ESA et l’Union européenne, marque l’implication de cette dernière dans ce domaine. Depuis 2007, le programme « GALILEO» est ainsi intégralement financé par l’Union européenne ; des activités de R&T sont toutefois encore menées sur financement national (par le CNES ou via l’ESA) pour préparer les futures générations de satellites (programme NEMESIS). La constellation « GALILEO » compte actuellement 22 satellites en orbite (18 opérationnels) les quatre prochains seront lancés par Ariane 5 en juillet 2018. La responsabilité de l’exploitation de GALILEO a été transférée à la GSA en 2017. « GALILEO » est complété par le programme « EGNOS » de complément européen au GPS, permettant une garantie d’intégrité et une précision de mesure suffisante pour autoriser l’usage de ces systèmes par l’aviation civile comme moyen exclusif. Le CNES, en leader d’un vaste consortium de partenaires européens sous contrat de la GSA, assure un monitoring des performances de « GALILEO » et « EGNOS ».
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p266-t703 pages=266 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9147,10 +8856,8 @@ Les dépenses d’intervention (126,900 M€) correspondent à la part de contri
 
 ACTION N° 04 37,0 %
 
-### Maîtrise de l'accès à l'espace
-
 <!-- tableau id=p267-t361 pages=267 -->
-Maîtrise de l'accès à l'espace
+- **Titre** : Maîtrise de l'accès à l'espace
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9171,10 +8878,8 @@ L’enjeu actuel est double :
 <!-- p. 268 -->
 <!-- entete-page: 268 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p268-t156 pages=268 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9197,10 +8902,8 @@ Les dépenses d’intervention (539,325 M€) correspondent à la part de contri
 
 ACTION N° 05 14,7 %
 
-### Maîtrise des technologies orbitales et de l'innovation technologique
-
 <!-- tableau id=p268-t493 pages=268 -->
-Maîtrise des technologies orbitales et de l'innovation technologique
+- **Titre** : Maîtrise des technologies orbitales et de l'innovation technologique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9223,10 +8926,8 @@ Hormis la station spatiale internationale, qui est un programme international au
 <!-- p. 269 -->
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 269 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p269-t156 pages=269 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9249,10 +8950,8 @@ Les dépenses d’intervention (152,750 M€) correspondent à la part de contri
 
 ACTION N° 06 4,8 %
 
-### Moyens généraux et d'appui à la recherche
-
 <!-- tableau id=p269-t506 pages=269 -->
-Moyens généraux et d'appui à la recherche
+- **Titre** : Moyens généraux et d'appui à la recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9262,10 +8961,8 @@ Moyens généraux et d'appui à la recherche
 
 Cette action porte sur le fonctionnement général du CNES et les investissements associés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p269-t657 pages=269 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9291,10 +8988,8 @@ Les dépenses d’intervention (37,600 M€) correspondent à la part de contrib
 
 ACTION N° 07 4,5 %
 
-### Développement des satellites de météorologie
-
 <!-- tableau id=p270-t345 pages=270 -->
-Développement des satellites de météorologie
+- **Titre** : Développement des satellites de météorologie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9310,10 +9005,8 @@ Les Etats contribuent au prorata de leur PNB, il n’y a pas de retour géograph
 
 S’ajoutent à cela quelques programmes facultatifs, tels que JASON-CS (satellite océanographique altimétrique), en coopération entre EUMETSAT, ESA et l’Union européenne.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p270-t682 pages=270 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9327,17 +9020,17 @@ Les dépenses d’intervention (81,458 M€) correspondent à la part de contrib
 <!-- p. 271 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Recherche spatiale Programme n° 193 271 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p271-t127 pages=271 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p271-t267 pages=271 unite="(en milliers d’euros)" -->
+<!-- tableau id=p271-t267 pages=271 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 569 775 | 569 775 | 566 555 | 566 555 |
@@ -9348,10 +9041,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p271-t454 pages=271 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9361,10 +9052,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p271-t618 pages=271 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -9414,10 +9103,9 @@ Fin 2016, ASL a acquis les parts d’Arianespace détenues par le CNES et se dé
 
 - en 2017, tous lanceurs confondus (Ariane 5, Soyouz et Vega), ArianeGroup (nouveau nom d’Arianespace suite à l’acquisition par ASL des parts détenues par le CNES) a procédé à 11 lancements, à partir de la base spatiale guyanaise. Aucun retard dû à l’ensemble de support au lancement sous responsabilité du CSG n’a été constaté, ce qui démontre une excellente disponibilité de la base.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p273-t479 pages=273 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p273-t479 pages=273 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9442,10 +9130,9 @@ Le plafond d’emplois est stable à 2 417 ETPT.
 <!-- p. 274 -->
 <!-- entete-page: 274 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p274-t149 pages=274 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p274-t149 pages=274 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -9562,10 +9249,8 @@ Les opérateurs du programme sont des établissements publics, agences de moyens
 <!-- p. 279 -->
 <!-- entete-page: PLF 2019 Recherche dans les domaines de l'énergie, du développement et de la PROJET ANNUEL DE PERFORMANCES mobilité durables Programme n° 190 279 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p279-t181 pages=279 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -9599,7 +9284,7 @@ L’indicateur 1.2 mesure la part des financements européens dans les recettes 
 ### INDICATEUR 1.1 Production scientifique des instituts de recherche du programme
 
 <!-- tableau id=p280-t513 pages=280 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9636,10 +9321,8 @@ Disponibilité : Il convient de noter que la mesure de cet indicateur impose un 
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-### Sous-indicateur 1.1.1 :
-
 <!-- tableau id=p281-t468 pages=281 -->
-Sous-indicateur 1.1.1 :
+- **Titre** : Sous-indicateur 1.1.1 :
 
 | Unités : nombre de publications/cherc heur | Établissement | 2017 › Prévision PAP 2017 | 2017 › Exécution 2017 | 2018 › Prévision 2018 | 2018 › Prévision actualisée 2018 | 2019 › Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9681,7 +9364,7 @@ Sous-indicateur 1.1.2 : La stabilité de ce sous-indicateur est souhaitée.
 ### INDICATEUR 1.2 Part des financements européens dans les ressources totales de recherche des instituts de recherche
 
 <!-- tableau id=p282-t748 pages=282 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9703,10 +9386,8 @@ Dénominateur : recettes totales de recherche des établissements concernés hor
 
 Cet indicateur ne prend pas en compte la totalité des recettes des instituts de recherche, mais uniquement le total des recettes de recherche (contrats de recherche + subvention pour charges de service public+ taxe affectée à l’IRSN).
 
-### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
-
 <!-- tableau id=p283-t296 pages=283 -->
-JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
+- **Titre** : JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 | Part des contrats européens | Etablissement | 2017 › Prévision PAP 2017 | 2017 › Exécution 2017 | 2018 › Prévision 2018 | 2018 › Prévision actualisée 2018 | 2019 › Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9740,7 +9421,7 @@ L’unique indicateur de cet objectif mesure le niveau de prise en compte par le
 ### INDICATEUR 2.1 Part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche
 
 <!-- tableau id=p284-t278 pages=284 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9795,10 +9476,8 @@ Mode de calcul : Part du financement des industriels dans le domaine des nouvell
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-### Sous indicateurs 2.1.1 et 2.1.2 :
-
 <!-- tableau id=p285-t401 pages=285 -->
-Sous indicateurs 2.1.1 et 2.1.2 :
+- **Titre** : Sous indicateurs 2.1.1 et 2.1.2 :
 
 | Sous indicateur 2.1.1 › Montant annuel des | Sous indicateur 2.1.1 › Établissement | 2017 › Prévision PAP 2017 | 2017 › Exécution 2017 | 2018 › Prévision 2018 | 2018 › Prévision actualisée 2018 | 2019 › Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9880,7 +9559,7 @@ Le sous indicateur 2.1.8 (Taux de participation des industriels et des partenair
 ### INDICATEUR 2.2 Part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle
 
 <!-- tableau id=p287-t628 pages=287 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9913,7 +9592,7 @@ L’indicateur porte sur la maîtrise du déroulement de certains grands projets
 ### INDICATEUR 3.1 Maîtrise du déroulement de certains grands projets du CEA
 
 <!-- tableau id=p288-t360 pages=288 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9948,7 +9627,7 @@ Le degré d’atteinte de cet objectif est mesuré par un indicateur portant sur
 ### INDICATEUR 4.1 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN
 
 <!-- tableau id=p289-t236 pages=289 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9992,7 +9671,7 @@ En cohérence avec le COP pour la période 2019-2023, l’indicateur porte sur l
 ### INDICATEUR 5.1 Taux de satisfaction des bénéficiaires de l'expertise de l'IRSN (services de l'État et autorités de sûreté)
 
 <!-- tableau id=p290-t330 pages=290 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10022,10 +9701,8 @@ Suite à une mise à jour des données de satisfaction, le taux de satisfaction 
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p291-t255 pages=291-292 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -10068,10 +9745,8 @@ Suite à une mise à jour des données de satisfaction, le taux de satisfaction 
 <!-- p. 293 -->
 <!-- entete-page: PLF 2019 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 293 -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p293-t256 pages=293-294 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -10116,10 +9791,8 @@ Suite à une mise à jour des données de satisfaction, le taux de satisfaction 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p295-t255 pages=295-296 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -10157,10 +9830,8 @@ Suite à une mise à jour des données de satisfaction, le taux de satisfaction 
 <!-- p. 296 -->
 <!-- entete-page: 296 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p296-t288 pages=296-297 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -10201,10 +9872,8 @@ Suite à une mise à jour des données de satisfaction, le taux de satisfaction 
 <!-- p. 298 -->
 <!-- entete-page: 298 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p298-t237 pages=298 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -10224,10 +9893,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p299-t224 pages=299-300 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10277,10 +9944,8 @@ L’action 16 « Recherche dans le domaine de l’énergie nucléaire »   : qui
 
 L’action 17 « Recherche dans le domaine des nouvelles technologies de l’énergie »   : consacrée au financement des actions de recherche dans le domaine des nouvelles technologies de l’énergie (NTE) par le CEA et l’IFPEN. Ce financement est focalisé sur le développement des recherches sur les énergies renouvelables afin de lutter contre le changement climatique et de proposer des alternatives aux hydrocarbures. Ces nouvelles approches énergétiques sont étudiées afin de renforcer l’efficacité et la résilience de nouveaux systèmes énergétiques tels que le photovoltaïque, les systèmes de stockage énergétique, l’utilisation de l’hydrogène, la production de biocarburants, l’éolien, les énergies marines, etc.
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p300-t578 pages=300 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10300,10 +9965,9 @@ La chronique de transfert d'emplois de l'IRSN vers l'ASN a débuté en 2013. Le 
 <!-- p. 301 -->
 <!-- entete-page: PLF 2019 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 301 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p301-t168 pages=301 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p301-t168 pages=301 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -10332,20 +9996,16 @@ Un écart de 14,54 M€ est constaté entre la partie opérateurs et la justific
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p302-t191 pages=302 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 208 825 469 |  | 1 761 461 187 | 1 734 154 531 | 234 860 283 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p302-t308 pages=302 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -10356,10 +10016,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 1 726 956 147 | 93 818 526 | 72 408 363 | 108 969 710 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p302-t522 pages=302 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -10385,10 +10043,8 @@ Les restes à payer de l’action 14 concernent les subventions de soutien à la
 
 ACTION N° 11 10,1 %
 
-### Recherche dans le domaine des risques
-
 <!-- tableau id=p303-t222 pages=303 -->
-Recherche dans le domaine des risques
+- **Titre** : Recherche dans le domaine des risques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10398,10 +10054,8 @@ Recherche dans le domaine des risques
 
 Cette action a pour but de développer la connaissance des risques industriels tels que le rayonnement ionisant ou les substances toxiques, par les travaux de recherche de l’institut de radioprotection et de sûreté nucléaire (IRSN) et de l’Institut national de l’environnement industriel et des risques (INERIS). Les résultats obtenus permettent d’optimiser les systèmes de prévention des risques et de renforcer la qualité des activités d’expertise de ces deux organismes, en appui aux pouvoirs publics.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p303-t408 pages=303 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10510,10 +10164,8 @@ Enfin, pour ce qui concerne l’application par la France des traités internati
 
 ACTION N° 12 5,8 %
 
-### Recherche dans le domaine des transports, de la construction et de l'aménagement
-
 <!-- tableau id=p307-t670 pages=307 -->
-Recherche dans le domaine des transports, de la construction et de l'aménagement
+- **Titre** : Recherche dans le domaine des transports, de la construction et de l'aménagement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10532,10 +10184,8 @@ Cette action correspond au soutien financier de l’État aux activités de rech
 
 Dans leurs champs de compétences couvrant les domaines des transports, de la construction et de l’aménagement, les programmes de recherche des deux établissements mettent l’accent sur la prévention du changement climatique et l’adaptation à ses effets, sur la mise en œuvre de la transition énergétique et de la transition écologique ainsi que sur l’adaptation au vieillissement des ouvrages et des constructions.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p308-t211 pages=308 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10602,10 +10252,8 @@ Le COP pour la période 2014-2017 entre l’État et le CSTB a été prolongé j
 
 ACTION N° 13 0,1 %
 
-### Recherche partenariale dans le développement et l'aménagement durable
-
 <!-- tableau id=p310-t164 pages=310 -->
-Recherche partenariale dans le développement et l'aménagement durable
+- **Titre** : Recherche partenariale dans le développement et l'aménagement durable
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10615,10 +10263,8 @@ Recherche partenariale dans le développement et l'aménagement durable
 
 Cette action a pour but de favoriser la recherche dans le développement et la mobilité durables par les actions incitatives de recherche menées par le MTES. Elle finance également l’Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (ANSES), qui lance des appels à projets dans le cadre du programme environnement – santé – travail.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p310-t332 pages=310 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10648,10 +10294,8 @@ L’essentiel de ces actions correspondait à des conventions pluriannuelles de 
 
 ACTION N° 14 7,6 %
 
-### Recherche et développement dans le domaine de l'aéronautique civile
-
 <!-- tableau id=p311-t224 pages=311 -->
-Recherche et développement dans le domaine de l'aéronautique civile
+- **Titre** : Recherche et développement dans le domaine de l'aéronautique civile
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10676,10 +10320,8 @@ Le secteur, qui bénéficiait en outre du programme d’investissements d’aven
 <!-- p. 312 -->
 <!-- entete-page: 312 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p312-t156 pages=312 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10722,10 +10364,8 @@ La durée des programmes de développement, et donc de l’échelonnement des pa
 
 Par ailleurs, l’État s’est engagé en 2007 à soutenir la filière des PME sous-traitantes de l’industrie aéronautique via Bpifrance Financement. Les engagements pris dans ce cadre s’élèvent à 78,7 M€. La part non couverte par des paiements au 31/12/2018 devra faire l’objet de paiements ultérieurs, notamment en 2019, dans la mesure des appels de fonds que Bpifrance Financement effectuera sur présentation de ses états de consommation.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p313-t331 pages=313 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | 2018 (au 30 juin 2018 ) › Titre 2 | 2018 (au 30 juin 2018 ) › Hors Titre 2 | 2018 (au 30 juin 2018 ) › Total | 2019 › Titre 2 | 2019 › Hors Titre 2 | 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10741,10 +10381,8 @@ Cette stratégie est mise en œuvre avec les industriels du secteur aéronautiqu
 
 ACTION N° 15 41,9 %
 
-### Charges nucléaires de long terme des installations du CEA
-
 <!-- tableau id=p313-t588 pages=313 -->
-Charges nucléaires de long terme des installations du CEA
+- **Titre** : Charges nucléaires de long terme des installations du CEA
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10759,10 +10397,8 @@ L’action 15 « Charges nucléaires de long terme des installations du CEA » e
 <!-- p. 314 -->
 <!-- entete-page: 314 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p314-t156 pages=314 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10795,10 +10431,8 @@ Conformément à la programmation moyen-long terme, l’établissement s’attac
 
 ACTION N° 16 24,5 %
 
-### Recherche dans le domaine de l'énergie nucléaire
-
 <!-- tableau id=p314-t687 pages=314 -->
-Recherche dans le domaine de l'énergie nucléaire
+- **Titre** : Recherche dans le domaine de l'énergie nucléaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10811,10 +10445,8 @@ Cette action a pour principal objectif de financer les activités de recherche d
 <!-- p. 315 -->
 <!-- entete-page: PLF 2019 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 315 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p315-t156 pages=315 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10859,10 +10491,8 @@ L'État a souhaité mettre en place un dispositif visant à assurer la reprise, 
 
 ACTION N° 17 10,0 %
 
-### Recherche dans le domaine des nouvelles technologies de l'énergie
-
 <!-- tableau id=p316-t547 pages=316 -->
-Recherche dans le domaine des nouvelles technologies de l'énergie
+- **Titre** : Recherche dans le domaine des nouvelles technologies de l'énergie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10872,10 +10502,8 @@ Recherche dans le domaine des nouvelles technologies de l'énergie
 
 L’action 17 « Recherche dans le domaine des nouvelles technologies de l’énergie » est suivie par la direction générale de l’énergie et du climat (DGEC). Elle retrace les crédits du programme concourant à la couverture des actions de recherche menées par le CEA et par l’IFPEN pour les nouvelles technologies de l’énergie.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p316-t715 pages=316 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10954,17 +10582,17 @@ Par ailleurs, l’IFPEN poursuivra en 2019, en partenariat avec l’Iris, le pro
 <!-- p. 320 -->
 <!-- entete-page: 320 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLF 2019 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p320-t127 pages=320 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p320-t267 pages=320 unite="(en milliers d’euros)" -->
+<!-- tableau id=p320-t267 pages=320 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public Dotation en fonds propres Transferts | 1 611 354 | 1 611 354 | 1 617 247 | 1 617 247 |
@@ -10973,10 +10601,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p320-t470 pages=320 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10993,10 +10619,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 321 -->
 <!-- entete-page: PLF 2019 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 321 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p321-t151 pages=321 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -11046,10 +10670,9 @@ L’IFPEN dépose près de 200 nouveaux brevets chaque année dont la moitié po
 
 Le modèle économique de l’IFPEN repose sur la valorisation industrielle des technologies développées par ses chercheurs. Ce transfert technologique vers l’industrie est générateur d’emplois et d’activités en favorisant le développement économique des filières liées aux secteurs de la mobilité, de l’énergie et des éco-industries. Il contribue ainsi à la création de richesses et d'emplois au travers de partenariats avec des industriels (aussi bien des grands groupes que des PME) et les filiales de son groupe. Sur des marchés émergents ou matures, L’IFPEN crée des sociétés ou prend des participations dans des entreprises prometteuses, que ce soit directement ou par le biais de structures de capital investissement. L’IFPEN accompagne également le développement technologique de PME-PMI innovantes dans le cadre d'accords de collaboration leur permettant de bénéficier de son savoir-faire technique et juridique.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p322-t636 pages=322 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p322-t636 pages=322 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11063,10 +10686,9 @@ La subvention pour charge de service public figure au budget initial 2018 de l�
 <!-- p. 323 -->
 <!-- entete-page: PLF 2019 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 323 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p323-t149 pages=323 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p323-t149 pages=323 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -11123,10 +10745,9 @@ L’Ifsttar est membre du projet FUTURE d’Université Paris-Est qui a été la
 
 Un travail de réorganisation des fonctions supports a été conduit en 2015, tant pour se mettre en conformité avec la gestion budgétaire et comptable (GBCP) mise en place depuis le 1 er janvier 2016, que pour adapter les équipes aux besoins des services opérationnels et à l’évolution de la politique contractuelle. La rationalisation des dépenses de fonctionnement est un sujet suivi par l'Ifsttar depuis sa fusion au 1er janvier 2011, avec la définition de la politique des achats. Aussi, les périodes de renouvellement de marchés sont propices à la redéfinition des besoins et à la recherche des achats groupés avec les autres EPST, notamment en ayant recours à l'Union de groupement des achats publics (UGAP) ou à la Direction des achats de l’Etat (DAE).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p324-t367 pages=324 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p324-t367 pages=324 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11138,10 +10759,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (SCSP) inscrite au BI 2018 s’élève à 86,0 M€, correspondant au montant du PLF après prise en compte de la réserve de précaution. Les recettes de l’Ifsttar proviennent à 80 % de la SCSP qui finance notamment les dépenses de personnel pour les emplois sous plafond.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p324-t576 pages=324 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p324-t576 pages=324 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -11199,10 +10819,9 @@ En ce qui concerne sa stratégie immobilière, l’établissement travaille actu
 
 Par ailleurs, afin d’assurer la soutenabilité pluriannuelle de son budget, l’IRSN s’attachera à mettre en œuvre les orientations stratégiques 2019-23 validées par son conseil d’administration, visant à renforcer le pilotage technique et financier de ses activités pour mieux les adapter aux ressources disponibles, la réduction des dépenses de fonctionnement, la maîtrise de la masse salariale et l’augmentation des ressources partenariales dans le domaine de la recherche.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p326-t222 pages=326 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p326-t222 pages=326 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11221,10 +10840,9 @@ La subvention pour charges de service public inscrite au BI 2018 de l’établis
 
 À ces financements directs de l’État, il convient d’ajouter la taxe affectée acquittée par les exploitants d’installations nucléaires de base (INB), instaurée par la loi de finances rectificative 2010. Cette taxe affectée est plafonnée dans le cadre du PLF 2019 à hauteur de 62,5 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p326-t513 pages=326 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p326-t513 pages=326 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -11349,10 +10967,8 @@ Les quatre objectifs de performance retenus dans le cadre du programme assurent 
 
 -le développement de l’innovation, qui est recherché par la poursuite de l’objectif n° 3 « Contribuer au développement des entreprises technologiquement innovantes ».
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p331-t343 pages=331 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -11384,7 +11000,7 @@ Les pôles de compétitivité figurent parmi les leviers importants qui concoure
 ### INDICATEUR 1.1 Impact de la politique des pôles de compétitivité sur les entreprises et les territoires
 
 <!-- tableau id=p332-t414 pages=332 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11419,7 +11035,7 @@ Cet objectif est associé à l’action « Organismes de formation supérieure e
 ### INDICATEUR 2.1 Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche
 
 <!-- tableau id=p333-t571 pages=333 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11448,7 +11064,7 @@ Un taux de ressources propres en recherche légèrement inférieur à 50 % est s
 ### INDICATEUR 2.2 Bibliométrie des écoles
 
 <!-- tableau id=p334-t396 pages=334 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11477,7 +11093,7 @@ L’innovation et l’intégration de nouvelles technologies dans les produits e
 ### INDICATEUR 3.1 Écart entre la croissance des entreprises aidées par Bpifrance Financement et celle des entreprises comparables
 
 <!-- tableau id=p335-t250 pages=335 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11502,7 +11118,7 @@ Une analyse approfondie des résultats de cet indicateur montre cependant sa gra
 ### INDICATEUR 3.2 Taux de pérennité à trois ans des entreprises technologiques aidées par les écoles
 
 <!-- tableau id=p336-t171 pages=336 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11528,7 +11144,7 @@ Les indicateurs de performance associés à cet objectif concernent l’ensemble
 ### INDICATEUR 4.1 Coût unitaire de formation par étudiant
 
 <!-- tableau id=p336-t661 pages=336 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11553,7 +11169,7 @@ Cet indicateur concerne, en 2017, les 14 370 élèves inscrits dans les écoles,
 ### INDICATEUR 4.2 Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
 <!-- tableau id=p337-t260 pages=337 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11579,7 +11195,7 @@ Indicateurs 4.2.1 et 4.2.2 : les prévisions et cibles correspondent à des situ
 ### INDICATEUR 4.3 Ratio ressources propres sur ressources totales des écoles
 
 <!-- tableau id=p337-t748 pages=337 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11606,10 +11222,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p339-t255 pages=339 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11619,10 +11233,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 | Total | 105 851 219 | 231 804 248 | 337 496 876 | 3 304 000 | 678 456 343 | 86 992 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p339-t431 pages=339 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11637,10 +11249,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p340-t255 pages=340 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11650,10 +11260,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 | Total | 105 362 546 | 228 609 232 | 402 915 276 | 1 670 000 | 738 557 054 | 32 000 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p340-t431 pages=340 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11666,10 +11274,8 @@ L’objectif est une croissance maîtrisée du taux de ressources propres dans l
 <!-- p. 341 -->
 <!-- entete-page: PLF 2019 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 341 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p341-t237 pages=341 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -11699,10 +11305,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
-
-<!-- tableau id=p342-t352 pages=342-343 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
+<!-- tableau id=p342-t352 pages=342-343 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -11736,10 +11341,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (9)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p344-t224 pages=344 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11761,10 +11364,8 @@ Le périmètre du programme 192 ne sera pas modifié en 2019.
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p344-t582 pages=344 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2018 (1) | Effet des mesures de périmètre pour 2019 (2) | Effet des mesures de transfert pour 2019 (3) | Effet des corrections techniques pour 2019 (4) | Impact des schémas d’emplois pour 2019 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2018 sur 2019 (7) | dont impact des schémas d'emplois 2019 sur 2019 (8) | Plafond demandé pour 2019 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11792,10 +11393,9 @@ Le plafond d’emplois a été construit sur la base des éléments suivants :
 
 - l’extension année pleine des suppressions figurant dans le PAP 2018, soit -16 ETP : l’effet année courante 2018 de ces suppressions étant estimé à - 4 ETPT, l’extension année pleine s’établit pour 2019 à - 12 ETPT.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p345-t375 pages=345 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p345-t375 pages=345 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11810,10 +11410,8 @@ Le schéma d’emplois 2019 se traduit par une baisse de 16 ETP (à périmètre 
 
 Pour l’année 2019, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
-#### Hypothèses de sorties
-
 <!-- tableau id=p345-t550 pages=345 -->
-Hypothèses de sorties
+- **Titre** : Hypothèses de sorties
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Totaux |
 | --- | --- | --- | --- | --- | --- |
@@ -11832,10 +11430,8 @@ Les dates moyennes de sortie sont estimées comme intervenant au mois de juillet
 <!-- p. 346 -->
 <!-- entete-page: 346 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-#### Hypothèses d’entrées
-
 <!-- tableau id=p346-t132 pages=346 -->
-Hypothèses d’entrées
+- **Titre** : Hypothèses d’entrées
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Totaux |
 | --- | --- | --- | --- | --- | --- |
@@ -11852,10 +11448,8 @@ Les dates moyennes d’entrée sont estimées comme intervenant au mois de juin 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p346-t392 pages=346 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2018 ETPT | PLF 2019 ETPT |
 | --- | --- | --- |
@@ -11868,10 +11462,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 1 119 | 1 108 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p346-t552 pages=346 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -11904,10 +11496,8 @@ Le périmètre retenu intègre, pour les écoles des mines :
 
 En revanche, ne sont pas comptabilisés les effectifs rémunérés par ces établissements publics,
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p347-t623 pages=347 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -11931,10 +11521,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le montant prévu par le Groupe Mines Télécom pour l’allocation d’aide au retour à l’emploi (ARE) est de 0,09 M€ pour 15 bénéficiaires. En ce qui concerne le GENES, l’ARE est gérée par l’Insee.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p348-t191 pages=348 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p348-t191 pages=348 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -11984,10 +11573,8 @@ Les personnels du programme connaissent une évolution de leur rémunération li
 
 Le GVT solde ressort ainsi à 736 k€ et 1 % de la masse salariale hors CAS « Pensions ».
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p349-t213 pages=349 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12005,10 +11592,8 @@ Les personnels sortants dans les écoles des mines sont principalement des contr
 
 Les coûts globaux du GMT prévus pour le PAP 2019 sont ceux constatés lors du RAP 2017 ; cela explique la différence de plus de 10 % par rapport à ceux du PAP 2018 pour certaines catégories.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p349-t486 pages=349 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2019 | Coût 2019 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12036,7 +11621,7 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p350-t286 pages=350 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12045,7 +11630,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p350-t387 pages=350 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2019 | CP sur engagements à couvrir après 2019 |
 | --- | --- |
@@ -12054,10 +11639,9 @@ Total des crédits de paiement pour ce programme
 
 Les écoles des mines et des télécoms intégrées dans le Groupe Mines-Télécom sont inscrites dans les CPER 2015-2020 des régions dans lesquelles elles sont implantées. Les contributions inscrites au nom de l’État sont financées par les ressources propres des écoles. Elles concernent à la fois des opérations d’investissements scientifiques ou de recherche industrielle tels XEMIS 2 : développement d’une caméra pour imagerie médicale, AVEROES : amélioration des robots sous-marins E-Drones, Climibio : études sur le changement climatique, la dynamique de l’atmosphère et les impacts sur la biodiversité et la santé humaine) ainsi que des opérations de construction des bâtiments d’enseignement, tel le campus « Les apprentis créatifs » (CREAPP) à Alès ou de rénovation de bâtiments existants.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p350-t591 pages=350-351 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p350-t591 pages=350-351 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -12094,20 +11678,16 @@ L’évolution des crédits entre la LFI 2018 et le PLF 2019 se caractérise pri
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p352-t191 pages=352 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 815 500 151 |  | 666 812 032 | 739 950 261 | 744 973 158 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p352-t308 pages=352 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -12119,10 +11699,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 714 957 091 | 78 677 684 | 77 715 093 | 533 220 414 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p352-t522 pages=352 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -12143,10 +11721,8 @@ Afin de couvrir les restes à payer du programme Nano 2017 qui s’échelonnent 
 
 ACTION N° 01 47,6 %
 
-### Organismes de formation supérieure et de recherche
-
 <!-- tableau id=p354-t222 pages=354 -->
-Organismes de formation supérieure et de recherche
+- **Titre** : Organismes de formation supérieure et de recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12173,10 +11749,8 @@ Par ailleurs, l’action 1 finance le GIP Grande école du numérique (GIP GEN).
 <!-- p. 355 -->
 <!-- entete-page: PLF 2019 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 355 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p355-t169 pages=355 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12191,7 +11765,7 @@ Par ailleurs, l’action 1 finance le GIP Grande école du numérique (GIP GEN).
 <!-- /tableau -->
 
 <!-- tableau id=p355-t358 pages=355 -->
-Les dépenses de fonctionnement regroupent les subventions pour charges de service public (SCSP) versées aux écoles du programme, soit 210,0M€ (AE=CP) en 2019, ventilés de la manière suivante :
+- **Titre** : Les dépenses de fonctionnement regroupent les subventions pour charges de service public (SCSP) versées aux écoles du programme, soit 210,0M€ (AE=CP) en 2019, ventilés de la manière suivante :
 
 | Opérateurs | AE=CP |
 | --- | --- |
@@ -12225,10 +11799,8 @@ L’ENSCI dispose sur le programme 192 d’une dotation de 0,2 M€ afin de lui 
 
 ACTION N° 02 50,4 %
 
-### Soutien et diffusion de l'innovation technologique
-
 <!-- tableau id=p356-t177 pages=356 -->
-Soutien et diffusion de l'innovation technologique
+- **Titre** : Soutien et diffusion de l'innovation technologique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12271,10 +11843,8 @@ Les droits de propriété industrielle faisant l’objet d’une cession ou d’
 
 La mesure a bénéficié à 300 entreprises en 2015, pour un coût évalué à 660 M€ en 2017 (dépense fiscale 320 139).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p357-t300 pages=357 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12340,10 +11910,8 @@ En 2017, 3 441 PME ont bénéficié de l’aide du programme CAP’TRONIC sous s
 
 ACTION N° 03 2,0 %
 
-### Soutien de la recherche industrielle stratégique
-
 <!-- tableau id=p359-t164 pages=359 -->
-Soutien de la recherche industrielle stratégique
+- **Titre** : Soutien de la recherche industrielle stratégique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12359,10 +11927,8 @@ Cette action est mise en œuvre par la Direction Générale des Entreprises (DGE
 
 Les projets labellisés par les 66 pôles de compétitivité, qui rassemblent dans les territoires des entreprises de toutes tailles, des unités de recherche et des centres de formations, dont les projets de R&D sont sélectionnés à partir d’appels à projets interministériels, seront financés par le Programme d’investissement d’avenir (PIA).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p359-t661 pages=359 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12428,17 +11994,17 @@ Les crédits de paiement demandés au titre de la politique des pôles de compé
 <!-- p. 362 -->
 <!-- entete-page: 362 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2019 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p362-t127 pages=362 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p362-t267 pages=362 unite="(en milliers d’euros)" -->
+<!-- tableau id=p362-t267 pages=362 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 228 609 | 228 609 | 231 804 | 231 804 |
@@ -12449,10 +12015,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p362-t470 pages=362 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12479,10 +12043,8 @@ Cette baisse s’explique principalement par :
 
 Ce mouvement explique la hausse temporaire du plafond d’emploi du GENES. Dans un second temps, un groupement d’intérêt public (GIP) devrait ensuite être créé, possiblement d’ici janvier 2019, qui reprendra les salariés du GENES affectés au CASD ; ce second temps conduira donc à une diminution des emplois sous plafond
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
-
 <!-- tableau id=p363-t192 pages=363 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) | LFI 2018 (3) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -12492,10 +12054,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p363-t341 pages=363 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -12567,10 +12127,9 @@ L’Ensae-Ensai Formation Continue (ex Cepe) forme près de 1 200 stagiaires par
 <!-- p. 366 -->
 <!-- entete-page: 366 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p366-t159 pages=366 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p366-t159 pages=366 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12587,10 +12146,9 @@ La hausse de crédits entre la LFI 2018 et le PLF 2019 (+ 104 k€) s’explique
 
 - une augmentation de 10 k€ des crédits d’intervention permettant de couvrir l’évolution du besoin au titre des bourses sociales.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p366-t427 pages=366 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p366-t427 pages=366 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -12637,10 +12195,9 @@ Faits marquants de la politique immobilière : La poursuite des travaux du futur
 <!-- p. 369 -->
 <!-- entete-page: PLF 2019 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 369 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p369-t159 pages=369 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p369-t159 pages=369 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12657,10 +12214,9 @@ FINANCEMENT DE L’ÉTAT
 
 Pour 2019, la SCSP portée par le P192 connaîtra une hausse de 5,8 M€. Celle-ci s’explique essentiellement par une dotation exceptionnelle de 6,3 M€ pour accompagner le déménagement de la direction de l’IMT, de Télécom Paristech et d’une partie de Télécom SudParis vers le campus de Saclay.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p369-t435 pages=369 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p369-t435 pages=369 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -12701,10 +12257,9 @@ Les grands axes du contrat d’objectifs du LNE 2017-2020 sont les suivants :
 
 La rationalisation des achats se poursuit en 2018 : suivi strict des engagements, mutualisation des achats et professionnalisation de la fonction achat grâce à l’accompagnement de la direction des achats de l’État.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p370-t570 pages=370 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p370-t570 pages=370 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12725,10 +12280,9 @@ Pour 2019, une dotation en fonds propres sera attribuée au LNE sur ces crédits
 
 La subvention de l’État (23 929 k€ en LFI 2018 après mise en réserve) est affectée à du fonctionnement (ressources du compte de résultat) pour 17 150 k€, à de l’investissement (dotations en fonds propres du tableau de financement) pour 2 500 k€ et à des dépenses d’intervention (enregistrées en compte de tiers) pour 4 279 k€. La variation d’une année à l’autre dépend de la répartition de ces crédits, validée par le conseil d’administration du LNE, indépendamment de l’évolution de la SCSP.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p371-t259 pages=371 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p371-t259 pages=371 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -12807,7 +12361,7 @@ Il s’agit, dans le cadre d’une concertation et d’une coopération du minis
 ### INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- tableau id=p375-t428 pages=375 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12831,10 +12385,8 @@ La prévision 2019 est maintenue à 87%.
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p376-t255 pages=376 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12845,10 +12397,8 @@ La prévision 2019 est maintenue à 87%.
 | Total | 73 145 045 | 106 374 122 | 179 519 167 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p376-t452 pages=376 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12864,10 +12414,8 @@ La prévision 2019 est maintenue à 87%.
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p377-t255 pages=377 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -12878,10 +12426,8 @@ La prévision 2019 est maintenue à 87%.
 | Total | 73 145 045 | 106 374 122 | 179 519 167 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p377-t452 pages=377 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -12895,10 +12441,8 @@ La prévision 2019 est maintenue à 87%.
 <!-- p. 378 -->
 <!-- entete-page: 378 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p378-t237 pages=378 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -12914,10 +12458,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p379-t224 pages=379 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12941,10 +12483,9 @@ Les crédits de la contribution du budget de la défense au CEA sont versés dir
 
 Le tableau récapitulatif des subventions de ces opérateurs est présenté dans le projet annuel de performance de leur programme chef de file (programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » pour le CEA, programme 193 « Recherche spatiale » pour le CNES).
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p380-t244 pages=380 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p380-t244 pages=380 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -12967,10 +12508,8 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p381-t187 pages=381 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13015,10 +12554,8 @@ au-delà de 2021 sur AE nouvelles en 2019
 
 Totaux 179 519 167
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p381-t527 pages=381 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -13032,10 +12569,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 ACTION N° 01 4,4 %
 
-### Recherche duale en sciences du vivant
-
 <!-- tableau id=p382-t222 pages=382 -->
-Recherche duale en sciences du vivant
+- **Titre** : Recherche duale en sciences du vivant
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13082,10 +12617,8 @@ Pour le volet NRBC-E, l’effort de recherche portera sur les développements de
 
 ### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p383-t443 pages=383 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13096,10 +12629,8 @@ Pour le volet NRBC-E, l’effort de recherche portera sur les développements de
 
 ACTION N° 02 5,0 %
 
-### Recherche duale en sciences et techniques de l'information et de la communication
-
 <!-- tableau id=p383-t588 pages=383 -->
-Recherche duale en sciences et techniques de l'information et de la communication
+- **Titre** : Recherche duale en sciences et techniques de l'information et de la communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13157,10 +12688,8 @@ En 2019, le domaine cybersécurité restera stable comparativement à 2018. Le d
 <!-- p. 385 -->
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 385 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p385-t292 pages=385 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13171,10 +12700,8 @@ En 2019, le domaine cybersécurité restera stable comparativement à 2018. Le d
 
 ACTION N° 03 83,7 %
 
-### Recherche duale dans le domaine aérospatial
-
 <!-- tableau id=p385-t437 pages=385 -->
-Recherche duale dans le domaine aérospatial
+- **Titre** : Recherche duale dans le domaine aérospatial
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13228,10 +12755,8 @@ Le projet ANGELS (Argos Neo on a Generic Economical and Light Satellite), visant
 
 ### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p387-t466 pages=387 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13244,10 +12769,8 @@ Le projet ANGELS (Argos Neo on a Generic Economical and Light Satellite), visant
 
 ACTION N° 04 7,0 %
 
-### Autres recherches et développements technologiques duaux
-
 <!-- tableau id=p387-t638 pages=387 -->
-Autres recherches et développements technologiques duaux
+- **Titre** : Autres recherches et développements technologiques duaux
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13276,10 +12799,8 @@ Les autres orientations principales des recherches duales hors NRBC-E porteront 
 
 ### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p388-t728 pages=388 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13398,7 +12919,7 @@ Universcience accueille, sur ses deux sites, une part très importante de jeune 
 ### INDICATEUR 1.1 Évolution du nombre annuel de visiteurs physiques d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p393-t425 pages=393 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13431,7 +12952,7 @@ Les différentes prévisions ne tiennent en revanche pas compte des effets poten
 ### INDICATEUR 1.2 Taux de satisfaction des visiteurs d'Universcience
 
 <!-- tableau id=p394-t184 pages=394 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13457,7 +12978,7 @@ Le ministère de la Culture s'engage à améliorer le taux de ressources propres
 ### INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p394-t694 pages=394 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13486,10 +13007,8 @@ Conformément aux objectifs assignés à l’établissement dans le cadre de son
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p396-t255 pages=396 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13498,10 +13017,8 @@ Conformément aux objectifs assignés à l’établissement dans le cadre de son
 | Total | 104 415 292 | 503 125 | 4 692 058 | 1 148 190 | 110 758 665 | 1 443 995 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p396-t395 pages=396 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13515,10 +13032,8 @@ Conformément aux objectifs assignés à l’établissement dans le cadre de son
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p397-t255 pages=397 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13527,10 +13042,8 @@ Conformément aux objectifs assignés à l’établissement dans le cadre de son
 | Total | 103 530 763 | 503 125 | 4 780 783 | 3 148 190 | 111 962 861 | 2 011 605 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p397-t394 pages=397 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13542,10 +13055,8 @@ Conformément aux objectifs assignés à l’établissement dans le cadre de son
 <!-- p. 398 -->
 <!-- entete-page: 398 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p398-t237 pages=398 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -13570,10 +13081,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p399-t216 pages=399 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -13584,10 +13093,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p399-t395 pages=399 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13598,10 +13105,9 @@ MESURES DE TRANSFERTS
 
 Un transfert de 100 000 € est effectué par mesure de cohérence depuis le programme 224 « Transmission des savoirs et démocratisation de la culture », au titre du regroupement de l’ensemble des crédits dédiés à la CSTI (culture scientifique, technique et industrielle) sur le programme 186.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p399-t579 pages=399 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p399-t579 pages=399 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -13627,20 +13133,16 @@ Le programme 186 subventionne également l’institut national d’histoire de l
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p400-t191 pages=400 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 1 369 129 |  | 115 345 530 | 115 160 083 | 1 554 576 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p400-t308 pages=400 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -13652,10 +13154,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 111 425 968 | 2 331 268 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p400-t527 pages=400 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -13673,10 +13173,8 @@ La prévision de consommation des CP en 2019 sur AE engagées antérieurement s�
 
 ACTION N° 01 10,0 %
 
-### Recherche culturelle
-
 <!-- tableau id=p401-t222 pages=401 -->
-Recherche culturelle
+- **Titre** : Recherche culturelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13722,10 +13220,8 @@ Les recherches menées grâce au financement de cette action transversale contri
 <!-- p. 403 -->
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 403 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p403-t169 pages=403 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13838,7 +13334,7 @@ Hors accord-cadre avec le CNRS, les crédits d’intervention en faveur de la re
 Par ailleurs, un transfert de 0,1 M€ en AE et en CP, opéré en PLF 2019 depuis le programme 224« Transmission des savoirs et démocratisation de la Culture » vers le programme 186 afin de permettre une meilleure visibilité de l’action de la CSTI. Ces crédits permettront de mener des opérations de valorisation de la recherche dans le cadre de la diffusion de la culture scientifique (Fête de la Science et Nuit européenne des chercheurs).
 
 <!-- tableau id=p407-t627 pages=407 -->
-ACTION N° 03 90,0 % Culture scientifique et technique
+- **Titre** : ACTION N° 03 90,0 % Culture scientifique et technique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13869,10 +13365,8 @@ L’établissement assure les missions suivantes :
 
 - concourir à la recherche scientifique et en diffuser les résultats dans les domaines de l’histoire des sciences et des techniques, de la muséologie, des rapports entre science et société et entre science et art.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p408-t541 pages=408 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13901,17 +13395,17 @@ La dotation en fonds propres comprend des crédits d’équipement courant desti
 <!-- p. 410 -->
 <!-- entete-page: 410 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLF 2019 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p410-t127 pages=410 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p410-t267 pages=410 unite="(en milliers d’euros)" -->
+<!-- tableau id=p410-t267 pages=410 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 100 251 | 100 251 | 100 251 | 100 251 |
@@ -13924,10 +13418,8 @@ Le programme 186 subventionne également l’institut national d’histoire de l
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p410-t508 pages=410 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13942,10 +13434,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 411 -->
 <!-- entete-page: PLF 2019 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 411 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p411-t151 pages=411 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -14016,10 +13506,9 @@ La programmation de la saison 2018-2019 sera tournée vers l’actualité et l�
 
 Les années 2018 et 2019 sont marquées par la préparation et la mise en œuvre de travaux structurants pour chacun des deux sites, qui conduisent à programmer un important effort d’investissement (schéma d’aménagement du site du Grand Palais ; rénovation de la Géode en 2019-2020 ; projet de réaménagement de la bibliothèque des sciences et de l’industrie fondé sur un décloisonnement des espaces permettant une modernisation des services aux publics).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p413-t356 pages=413 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p413-t356 pages=413 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14037,10 +13526,9 @@ Le niveau de la subvention pour charges de service public est reconduit en PLF 2
 
 La dotation en fonds propres s’élève à 1 148 k€. Elle enregistre une diminution de 2 M€ par rapport à 2017 au titre de la contribution de l’établissement à la trajectoire de redressement des finances publiques.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p413-t639 pages=413 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p413-t639 pages=413 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -14140,7 +13628,7 @@ L’efficacité socio-économique de l’enseignement supérieur agricole et vé
 ### INDICATEUR 1.1 Taux d’insertion des diplômés
 
 <!-- tableau id=p419-t376 pages=419 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14176,7 +13664,7 @@ Le niveau d’atteinte de cet objectif est mesuré au travers du coût unitaire 
 ### INDICATEUR 2.1 Coût unitaire de formation par étudiant pour l'Etat (cursus de référence)
 
 <!-- tableau id=p420-t307 pages=420 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14213,7 +13701,7 @@ Le but est de maintenir une part suffisante de l’activité en faveur de l’ap
 ### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques
 
 <!-- tableau id=p421-t282 pages=421 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14237,10 +13725,8 @@ Pour contrebalancer la tendance à un développement trop exclusif de la recherc
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p422-t255 pages=422 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14249,10 +13735,8 @@ Pour contrebalancer la tendance à un développement trop exclusif de la recherc
 | Total | 222 244 448 | 67 213 843 | 46 814 683 | 15 780 263 | 352 053 237 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p422-t403 pages=422 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14266,10 +13750,8 @@ Pour contrebalancer la tendance à un développement trop exclusif de la recherc
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p423-t255 pages=423 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14278,10 +13760,8 @@ Pour contrebalancer la tendance à un développement trop exclusif de la recherc
 | Total | 216 327 354 | 66 185 486 | 46 828 665 | 15 780 263 | 345 121 768 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p423-t402 pages=423 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14293,10 +13773,8 @@ Pour contrebalancer la tendance à un développement trop exclusif de la recherc
 <!-- p. 424 -->
 <!-- entete-page: 424 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p424-t237 pages=424 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -14324,10 +13802,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p425-t352 pages=425 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p425-t352 pages=425 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -14335,10 +13812,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Coût total des dépenses fiscales13 |  | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p425-t516 pages=425 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p425-t516 pages=425 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -14355,10 +13831,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p426-t224 pages=426 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14369,10 +13843,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p426-t415 pages=426 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14385,10 +13857,8 @@ Les mesures de transfert correspondent sur le titre 2 au transfert d'un ETPT d'e
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p426-t608 pages=426 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2018 (1) | Effet des mesures de périmètre pour 2019 (2) | Effet des mesures de transfert pour 2019 (3) | Effet des corrections techniques pour 2019 (4) | Impact des schémas d’emplois pour 2019 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2018 sur 2019 (7) | dont impact des schémas d'emplois 2019 sur 2019 (8) | Plafond demandé pour 2019 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14405,8 +13875,9 @@ La répartition par catégories d'emplois a fait l’objet de divers ajustements
 <!-- p. 427 -->
 <!-- entete-page: PLF 2019 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 427 -->
 
-<!-- tableau id=p427-t138 pages=427 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p427-t138 pages=427 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14430,10 +13901,8 @@ Le nombre de primo-recrutements ne peut être déterminé a priori. Il sera ajus
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p427-t494 pages=427 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2018 ETPT | PLF 2019 ETPT |
 | --- | --- | --- |
@@ -14448,10 +13917,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 2 733 ETPT relèvent de la catégorie « Opérateurs », qui correspond aux établissements d’enseignement supérieur et de recherche agricoles. La ligne « Autres » comprend 54 ETPT affectés dans ces mêmes établissements mais non imputés sur leurs dotations (chefs de projet, doctorants) ou affectés à l'Institut agronomique, vétérinaire et forestier de France (IAVFF).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p427-t717 pages=427 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -14467,10 +13934,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 « Conduite et pilotage des politiques de l’agriculture ». Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p428-t214 pages=428 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -14491,10 +13956,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Il est prévu un versement d’allocations d’aide au retour à l’emploi à hauteur de 0,3 M€ pour 69 bénéficiaires.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p428-t465 pages=428 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p428-t465 pages=428 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -14534,10 +13998,8 @@ Les dépenses de personnel du programme 142 sont fixées pour le PLF 2019 à 148
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » correspond aux avancements d'échelon 2017 dont la mise en œuvre a été reportée sur 2018. Le glissement vieillesse technicité (GVT) positif est estimé à 3,1 M€ (soit +2,1%). L'économie générée par l'écart entre le coût des départs et le coût des arrivées (GVT négatif) est évaluée à -1,0 M€ (soit -0,7%). La ligne « Autres » de la rubrique « Autres variations des dépenses de personnel » comprend les mesures catégorielles 2017 reportées en 2018 ainsi que l'économie générée en 2019 par la suppression progressive de l'IECSG par le décret n°2015-492 du 29 avril 2015.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p429-t275 pages=429 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14548,10 +14010,8 @@ COÛTS ENTRÉE-SORTIE
 | Enseignants | 37 373 | 61 650 | 43 916 | 28 937 | 52 087 | 34 040 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p429-t404 pages=429 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2019 | Coût 2019 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14578,7 +14038,7 @@ Concernant les autres mesures catégorielles, elles sont gérées suivant des or
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p430-t190 pages=430 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14588,17 +14048,16 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p430-t304 pages=430 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2019 | CP sur engagements à couvrir après 2019 |
 | --- | --- |
 | 9 468 000 | 2 952 518 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p430-t423 pages=430 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p430-t423 pages=430 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -14624,20 +14083,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p431-t191 pages=431 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 10 721 845 |  | 217 513 351 | 129 657 135 | 10 018 061 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p431-t308 pages=431 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -14648,10 +14103,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 130 671 510 | 6 481 000 | 2 171 279 | 503 061 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p431-t522 pages=431 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -14670,7 +14123,7 @@ Le solde des engagements non couverts par des paiements au 31/12/2017 se déclin
 ### JUSTIFICATION PAR ACTION
 
 <!-- tableau id=p432-t175 pages=432 -->
-ACTION N° 01 89,4 % Enseignement supérieur
+- **Titre** : ACTION N° 01 89,4 % Enseignement supérieur
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14680,10 +14133,8 @@ ACTION N° 01 89,4 % Enseignement supérieur
 
 L’action 1 « Enseignement supérieur » comporte quatre objets : l’enseignement supérieur public, la formation initiale des agents de l’État, l’enseignement supérieur sous contrat et l'action sociale étudiante.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p432-t385 pages=432 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14793,10 +14244,8 @@ AE :  8 350 000 €   CP : 9 100 000 € Les contrats de plan État - Région co
 
 ACTION N° 02 10,6 %
 
-### Recherche, développement et transfert de technologie
-
 <!-- tableau id=p435-t306 pages=435 -->
-Recherche, développement et transfert de technologie
+- **Titre** : Recherche, développement et transfert de technologie
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14806,10 +14255,8 @@ Recherche, développement et transfert de technologie
 
 Cette action se partage entre l’appui à la recherche, d’une part, les aides au transfert de technologie et au développement agricole, d’autre part.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p435-t469 pages=435 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14860,17 +14307,17 @@ Des éléments de justification complémentaires figurent dans la partie «Opér
 <!-- p. 437 -->
 <!-- entete-page: PLF 2019 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 437 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p437-t127 pages=437 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p437-t267 pages=437 unite="(en milliers d’euros)" -->
+<!-- tableau id=p437-t267 pages=437 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 66 035 | 66 035 | 67 064 | 67 064 |
@@ -14881,10 +14328,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p437-t470 pages=437 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14898,10 +14343,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 438 -->
 <!-- entete-page: 438 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2019 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p438-t152 pages=438 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -14935,10 +14378,9 @@ Les deux contrats d’objectifs (un pour chacune des deux associations) ont ét�
 
 Le ministère souhaite rationaliser les réseaux existants, renforcer l’excellence de la recherche effectuée dans les instituts et centres techniques et développer leurs liens avec la recherche et la formation. À cet effet, en application de la loi n°2006-11 du 5 janvier 2006 d’orientation agricole, le ministère a élaboré une procédure de qualification des instituts et centres techniques (la qualification de l’ACTA et de l’ACTIA a été renouvellée en 2018 pour une période de 5 ans) et promeut de nouvelles formes de partenariat avec les organismes de recherche et d’enseignement supérieur (unités mixtes technologiques et réseaux mixtes technologiques).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p439-t602 pages=439 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p439-t602 pages=439 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14963,10 +14405,9 @@ Il existe des écarts entre les financements attribués à l’ACTA et l’ACTIA
 
 - pour les crédits du programme 776, de la même manière, les montants devant être reversés aux partenaires sont comptabilisés uniquement en compte de tiers. L’arrêté d’attribution paraît en fin d’année n pour des projets dont les travaux ont lieu sur l'année n+1, n+2 et n+3 ; les subventions attribuées sont comptabilisées en recettes au fur et à mesure de la perception des fonds et de l’avancée des travaux afin de couvrir les dépenses tout au long des projets.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p440-t359 pages=440 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p440-t359 pages=440 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -15001,10 +14442,9 @@ Les établissements d’enseignement supérieur agricole publics, énumérés à
 
 Les établissements publics d’enseignement supérieur sont principalement financés par l’action 01 « enseignement supérieur » du programme 142. Cette action permet de soutenir leur fonctionnement ainsi que leurs investissements. Par ailleurs, les établissements bénéficient de subventions destinées à favoriser la formation des étudiants par la recherche : ces financements sont attribués à des unités de recherche, soit relevant en propre des établissements, soit associées à des organismes de recherche, formant ainsi des unités mixtes de recherche (UMR) ; ces subventions sont inscrites sur l’action 2, « développement et transfert de technologie ».
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p441-t491 pages=441 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p441-t491 pages=441 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15042,10 +14482,9 @@ Le tableau « financement de l’État » appelle les précisions suivantes :
 
 Les montants indiqués ont été consolidés à partir des données inscrites aux comptes financiers 2017 et aux budgets initiaux 2018 de chacun des établissements. Outre les subventions de l’État, les établissements de l’enseignement supérieur agricole bénéficient de subventions de la part des collectivités territoriales. Dans la catégorie des ressources propres, les recettes sont principalement liées aux droits de scolarité des étudiants, à l’hébergement et la restauration pour certains établissements, aux conventions de recherche, à la formation continue, aux produits des exploitations agricoles ou viticoles et aux activités des cliniques vétérinaires. Les ressources de l’État indiquées dans les budgets initiaux tiennent compte de la mise en réserve appliquée sur les dotations de 2018. Concernant les investissements, les ressources de l’État ne sont pas toutes inscrites au stade du budget initial du fait que le calendrier de vote des conseils d’administration ne permet pas de disposer des décisions définitives de financement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p442-t538 pages=442 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p442-t538 pages=442 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |

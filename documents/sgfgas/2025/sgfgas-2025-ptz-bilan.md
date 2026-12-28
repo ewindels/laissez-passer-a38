@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 13 RUE AUBER • 75009 PARIS • 01 44 71 88 11 -->
 
 # JUIN 2026
 
@@ -29,7 +28,6 @@ SOCIETE DE GESTION DES FINANCEMENTS ET DE LA GARANTIE DE L’ACCESSION SOCIALE A
 SOCIÉTÉ ANONYME AU CAPITAL DE 825 015 € • R.C. PARIS B 390 818 235
 
 <!-- p. 2 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 2 -->
 
 # SOMMAIRE
 
@@ -58,7 +56,6 @@ SOCIÉTÉ ANONYME AU CAPITAL DE 825 015 € • R.C. PARIS B 390 818 235
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 3 -->
 
 # 1. SYNTHÈSE
 
@@ -85,7 +82,6 @@ Les données secondaires aberrantes sont exclues des analyses statistiques.
 [^1]: 1 A compter du 1er avril 2025, le PTZ a été élargi au financement d’acquisitions neuves sur l’ensemble du territoire, pour les maisons individuelles comme pour les appartements.
 
 <!-- p. 4 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 4 -->
 
 Compte tenu des réformes intervenues en avril 2024 puis avril 2025, les comparaisons de la production 2025 avec celle de 2024 sont parfois restreintes et doivent être interprétées avec prudence.
 
@@ -95,10 +91,8 @@ Pour mémoire, le PTZ est destiné au financement de la résidence principale de
 
 Le montant maximum du PTZ est défini par l’application d’une quotité réglementaire au coût d’opération. Cette quotité dépend du niveau de revenu et du type d’opération :
 
-# Tableau 1a – Les quotités par tranches et opérations (de janvier à mars 2025)
-
 <!-- tableau id=p004-t251 pages=4 -->
-Tableau 1a – Les quotités par tranches et opérations (de janvier à mars 2025)
+- **Titre** : Tableau 1a – Les quotités par tranches et opérations (de janvier à mars 2025)
 
 | Tranche de revenu | Quotité standard | HLM |
 | --- | --- | --- |
@@ -108,10 +102,8 @@ Tableau 1a – Les quotités par tranches et opérations (de janvier à mars 202
 | 4 | 20% | 20% |
 <!-- /tableau -->
 
-# Tableau 1b – Les quotités par tranches et opérations (depuis le 1er avril 2025)
-
 <!-- tableau id=p004-t384 pages=4 -->
-Tableau 1b – Les quotités par tranches et opérations (depuis le 1er avril 2025)
+- **Titre** : Tableau 1b – Les quotités par tranches et opérations (depuis le 1er avril 2025)
 
 | Tranche de revenu | Quotité standard | Maison individuelle neuve (*) | HLM |
 | --- | --- | --- | --- |
@@ -125,10 +117,8 @@ Tableau 1b – Les quotités par tranches et opérations (depuis le 1er avril 20
 
 Les coûts d’opérations à prendre en compte sont plafonnés selon la zone et la taille du ménage :
 
-# Tableau 2 - Les plafonds d’opération par taille de ménage
-
 <!-- tableau id=p004-t584 pages=4 -->
-Tableau 2 - Les plafonds d’opération par taille de ménage
+- **Titre** : Tableau 2 - Les plafonds d’opération par taille de ménage
 
 | Taille de ménage | Zone A | Zone B1 | Zone B2 | Zone C |
 | --- | --- | --- | --- | --- |
@@ -142,12 +132,9 @@ Tableau 2 - Les plafonds d’opération par taille de ménage
 Les conditions de remboursement du PTZ sont déterminées en fonction des ressources de l’emprunteur, de la taille du ménage et de la localisation du logement.
 
 <!-- p. 5 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 5 -->
-
-# Tableau 3 - Les plafonds par tranche de ressources
 
 <!-- tableau id=p005-t078 pages=5 -->
-Tableau 3 - Les plafonds par tranche de ressources
+- **Titre** : Tableau 3 - Les plafonds par tranche de ressources
 
 | Tranche | Zones A | Zones B1 | Zones B2 | Zones C |
 | --- | --- | --- | --- | --- |
@@ -157,10 +144,8 @@ Tableau 3 - Les plafonds par tranche de ressources
 | Tranche 4 | ≤ 49 000 € | ≤ 34 500 € | ≤ 31 500 € | ≤ 28 500 € |
 <!-- /tableau -->
 
-# Tableau 4 - Les durées par tranche de ressources
-
 <!-- tableau id=p005-t220 pages=5 -->
-Tableau 4 - Les durées par tranche de ressources
+- **Titre** : Tableau 4 - Les durées par tranche de ressources
 
 | Tranche | Durée du différé | Durée d’amortissement |
 | --- | --- | --- |
@@ -193,7 +178,6 @@ La figure page suivante recense les évolutions annuelles depuis 2012. Seules y 
 # − 1er avril 2025 : réouverture du dispositif aux opérations finançant les maisons individuelles (avec une quotité de PTZ réduite) ainsi qu’aux opérations dans le neuf collectif en zones détendues
 
 <!-- p. 6 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 6 -->
 
 # Figure 2 - Historique des PTZ
 
@@ -204,7 +188,6 @@ Au 31 mars 2026, la production totale pour 2025 est de 72 906 PTZ pour un montan
 # Figure 3 - Répartition des PTZ selon le type d’opération (en effectif)
 
 <!-- p. 7 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 7 -->
 
 Le poids du neuf a significativement augmenté du fait de l’éligibilité retrouvée de la maison individuelle et des logements collectifs en zones détendues (B2 et C).
 
@@ -223,12 +206,9 @@ La production de PTZ a été très dynamique lors du second semestre 2025, et le
 Le rebond de fin d’année s’explique non seulement par un marché dynamique mais aussi par la nécessité pour les banques d’établir leurs offres sur la base des revenus N-2, conformément aux conditions retenues lors des simulations préalables, ainsi que par les incertitudes liées à l’évolution du dispositif dans un contexte gouvernemental complexe en fin d’année 2025.
 
 <!-- p. 8 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 8 -->
-
-# Tableau 5 - PTZ selon le type d’opération
 
 <!-- tableau id=p008-t075 pages=8 -->
-Tableau 5 - PTZ selon le type d’opération
+- **Titre** : Tableau 5 - PTZ selon le type d’opération
 
 | Description | Neuf 2024 | Neuf 2024 |  | Ancien avec travaux › 2024 | HLM 2024 | HLM 2024 | Neuf 2025 | Neuf 2025 |  | Ancien avec travaux › 2025 | HLM 2025 | HLM 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -250,7 +230,6 @@ Tableau 5 - PTZ selon le type d’opération
 La figure ci-après illustre l’évolution de la production trimestrielle par type d’opérations. La réintroduction de l’éligibilité des maisons individuelles, comptabilisées ci-après dans les constructions avec/sans terrain, a dynamisé la production depuis avril 2025.
 
 <!-- p. 9 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 9 -->
 
 # Figure 5 - Émissions trimestrielles de PTZ en 2025
 
@@ -258,10 +237,8 @@ La figure ci-après illustre l’évolution de la production trimestrielle par t
 
 # 4.3.1. Caractéristiques par type de logement
 
-# Tableau 6 - Coût moyen d’opération et montant moyen du PTZ par type d’opération à compter du 1er avril 2025 :
-
 <!-- tableau id=p009-t524 pages=9 -->
-Tableau 6 - Coût moyen d’opération et montant moyen du PTZ par type d’opération à compter du 1er avril 2025 :
+- **Titre** : Tableau 6 - Coût moyen d’opération et montant moyen du PTZ par type d’opération à compter du 1er avril 2025 :
 
 | Type d'opération | Montant moyen d'opération | Quotité réelle du PTZ (%) | Montant moyen du PTZ |
 | --- | --- | --- | --- |
@@ -277,7 +254,6 @@ Tableau 6 - Coût moyen d’opération et montant moyen du PTZ par type d’opé
 L’écart du montant moyen du PTZ dans le neuf entre l’individuel et le collectif est important compte tenu de la quotité du PTZ, minorée pour la maison individuelle neuve. La quotité devrait être de 20% en HLM, mais elle est minorée par les effets de plafonnement.
 
 <!-- p. 10 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 10 -->
 
 # 4.3.2. Zone géographique
 
@@ -295,10 +271,8 @@ En septembre 2025, certaines communes ont changé de zone, 249 communes ont ét�
 
 Ces statistiques sont élaborées selon la commune du bien financé à la date d’offre.
 
-# Tableau 7 - Caractéristiques des opérations par zone géographique à compter du 1er avril 2025 :
-
 <!-- tableau id=p010-t368 pages=10 -->
-Tableau 7 - Caractéristiques des opérations par zone géographique à compter du 1er avril 2025 :
+- **Titre** : Tableau 7 - Caractéristiques des opérations par zone géographique à compter du 1er avril 2025 :
 
 | Zone | Effectifs | Montant moyen d'opération | Montant moyen du PTZ |
 | --- | --- | --- | --- |
@@ -324,7 +298,6 @@ Les cadres et les retraités, représentant 20% de la production, affichent les 
 Ce diagramme représente la réparation par tranche de remboursement des PTZ octroyés en 2024 et 2025.
 
 <!-- p. 11 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 11 -->
 
 # Figure 6 - Répartition des PTZ 2024 2025 par tranches du barème (en nombre)
 
@@ -335,7 +308,6 @@ La répartition selon les déciles de revenu fiscal de l’ensemble des foyers f
 # Figure 7 - Répartition des revenus de référence des emprunteurs PTZ (par déciles des revenus fiscaux de l’ensemble des foyers en 2022 et par déciles des revenus fiscaux des propriétaires occupants en 2022)
 
 <!-- p. 12 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 12 -->
 
 La répartition selon les déciles de RFR des propriétaires occupants des PTZ illustre la vocation sociale des PTZ.
 
@@ -346,7 +318,6 @@ La courbe suivante illustre l’évolution du montant d’opération avec les re
 # Figure 8 - Montant moyen d’opération selon le revenu mensuel N (en nombre de SMIC)
 
 <!-- p. 13 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 13 -->
 
 # Figure 9 - Répartition des opérations selon le revenu mensuel N2 (en nombre de SMIC) et l’année d’émission
 
@@ -357,7 +328,6 @@ Le taux d’effort correspond à la première mensualité consolidée (calculée
 [^2]: 2 Cette variable, bien que déclarée par les établissements de crédit, n’intervient pas dans l’octroi du PTZ et n’est donc pas contrôlée. Le premier et le centième centiles ont été exclus des calculs faisant intervenir le revenu N (notamment taux d’effort et reste à vivre).
 
 <!-- p. 14 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 14 -->
 
 # Figure 10 - Taux d’effort des ménages dans le cadre de l’opération PTZ
 
@@ -370,7 +340,6 @@ Les taux d’effort moyens illustrés à la Figure 12 sont restés presque stabl
 Le reste à vivre pour les emprunteurs PTZ est calculé en soustrayant la première mensualité du revenu mensuel de l’année N, puis en divisant le résultat par le nombre de personnes composant le ménage.
 
 <!-- p. 15 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 15 -->
 
 # Figure 13 - Reste à vivre des ménages dans le cadre de l’opération PTZ (ramené au nombre de personne occupant le bien)
 
@@ -381,7 +350,6 @@ Le reste à vivre pour les emprunteurs PTZ est calculé en soustrayant la premi�
 Le graphique suivant retrace l’évolution du taux d’aide perçue par les ménages, calculé comme le rapport entre l’aide de taux conférée et le coût d’opération, et du taux moyen du prêt principal depuis 2011.
 
 <!-- p. 16 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 16 -->
 
 # Figure 16 - Aide moyenne perçue par les ménages et taux d’intérêt moyen du prêt principal
 
@@ -394,7 +362,6 @@ La baisse sensible du rapport aide de taux/coût d’opération s’explique en 
 Le taux d’apport personnel estimé (en calculant la différence entre le montant d’opération et le montant de tous les prêts déclarés) est illustré sur le graphique ci-après.
 
 <!-- p. 17 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 17 -->
 
 # Figure 17 - Décomposition mensuelle du montant d’opération des PTZ émis en 2025
 
@@ -413,7 +380,6 @@ Quel que soit le type de prêt, la durée est supérieure dans le neuf (cf. Anne
 Seuls 2,3 % des prêts principaux sont à taux variables.
 
 <!-- p. 18 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 18 -->
 
 # 4.5.3. Garanties
 
@@ -421,10 +387,8 @@ La garantie accordée par un organisme de cautionnement reste majoritaire et aug
 
 Le taux de recours à la garantie du FGAS en cas d’hypothèque diminue. La caution s’impose comme mécanisme de garantie privilégié pour les PTZ.
 
-# Tableau 8 - Type de garantie du prêt principal par année d’émission 2024-2025
-
 <!-- tableau id=p018-t171 pages=18 -->
-Tableau 8 - Type de garantie du prêt principal par année d’émission 2024-2025
+- **Titre** : Tableau 8 - Type de garantie du prêt principal par année d’émission 2024-2025
 
 | Type d'opération | Effectifs 2024 | Part (%) 2024 | Effectifs 2025 | Part (%) 2025 |
 | --- | --- | --- | --- | --- |
@@ -444,7 +408,6 @@ En 2025, la moyenne nationale est de 10,9 prêts pour 10 000 habitants3 contre 6
 3 Source INSEE : estimation de la population au 1er janvier 2026 pour le nombre d’habitants 2025
 
 <!-- p. 19 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 19 -->
 
 # Figure 19 - Répartition des PTZ émis en 2025 par département
 
@@ -459,7 +422,6 @@ Les communes des DROM se situant en zones A (pour certaines communes depuis octo
 Aucune distribution n’est intervenue à Mayotte en 2025.
 
 <!-- p. 20 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 20 -->
 
 # Figure 20 - Répartition départementale (en effectif) des PTZ DROM en 2025
 
@@ -476,6 +438,5 @@ En comparaison avec la métropole, les emprunteurs dans les DROM :
 Les caractéristiques principales des PTZ émis dans les DROM sont reprises dans les annexes 14 et 15.
 
 <!-- p. 21 -->
-<!-- pied-page: PTZ - BILAN ANNUEL 2025 21 -->
 
 # Figure 21 - Répartition des bénéficiaires de PTZ en 2025 selon leur tranche d’âge

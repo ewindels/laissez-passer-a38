@@ -587,10 +587,8 @@ Les mesures d’économies arbitrées en gestion sur le programme 103 s’élèv
 
 ###### Tableau n° 3 : mesures d’économies arbitrées et exécutées
 
-###### sur les programmes 103 et 102 (en M€)
-
 <!-- tableau id=p031-t230 pages=31 -->
-sur les programmes 103 et 102 (en M€)
+- **Titre** : sur les programmes 103 et 102 (en M€)
 
 | N | Programm e | Mesures › Arbitrage intervenus en avril | AE | Arbitrage › AE | Arbitrage › CP | AE | Réalisation | Réalisation › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -610,9 +608,9 @@ sur les programmes 103 et 102 (en M€)
 |  |  | Arbitrage en loi du 8 décembre 2025 de finances de fin de gestion |  |  |  |  |  |  |
 | › 12 | 103 | Baisse de la dotation France Compétences |  | -182 | -182 |  | -182 | -182 |
 |  |  | Total |  | -599 | -531 |  | -546 | -476 |
-<!-- /tableau -->
 
-Source: direction du budget et DGEFP pour l’arbitrage, DB pour la réalisation. La réalisation des mesures d’économies repose sur une estimation à la date du début du mois de février 2026. Note : Les mesures n° 3 à 5 n’ont pas été réalisées (NR). La mesure n° 10 relative à l’ACRE ne sera mise en œuvre qu’en 2026, à compter de l’entrée en vigueur de la LFSS pour 2026. La mesure n° 11 relative à la proratisation de l’aide aux employeurs ne fait pas l’objet d’une estimation à date.
+- **Source** : direction du budget et DGEFP pour l’arbitrage, DB pour la réalisation. La réalisation des mesures d’économies repose sur une estimation à la date du début du mois de février 2026. Note : Les mesures n° 3 à 5 n’ont pas été réalisées (NR). La mesure n° 10 relative à l’ACRE ne sera mise en œuvre qu’en 2026, à compter de l’entrée en vigueur de la LFSS pour 2026. La mesure n° 11 relative à la proratisation de l’aide aux employeurs ne fait pas l’objet d’une estimation à date.
+<!-- /tableau -->
 
 [^33]: 33 Comme en programmation initiale, la DB considère que la notion d’économie correspond à une mesure positive et doit être distinguée des sous-exécutions observées en raison d’un tendanciel baissier. Pour certains dispositifs, à propos de la réalisation des économies, l’analyse de la DGEFP diffère de celle de la DB. C’est notamment le cas pour les économies relatives à l’IAE (10 M€ en AE et CP réalisées selon la DGEFP).
 
@@ -939,10 +937,8 @@ Le recours aux emplois aidés est en nette diminution depuis l’année 2018. L�
 
 L’année 2025 a marqué une nouvelle baisse majeure de l’enveloppe dédiée aux contrats aidés, avec des crédits ouverts en LFI s’élevant à 80,4 M€ en AE et 154,3 M€ en CP (contre 334,7 M€ et 312,9 M€ en CP en 2024). Ainsi, 32 000 contrats aidés étaient prévus en LFI pour 202542 avec un taux de prise en charge de la part État à hauteur de 37 % pour l’Hexagone et à hauteur de 43,5 % pour les Outre-mer.
 
-###### Tableau n° 4 : modalités de prise en charge des contrats PEC et CIE en 2025
-
 <!-- tableau id=p044-t318 pages=44 -->
-Tableau n° 4 :  modalités de prise en charge des contrats PEC et CIE en 2025
+- **Titre** : Tableau n° 4 :  modalités de prise en charge des contrats PEC et CIE en 2025
 
 |  | 2025 › PEC › Notifié (tous contrats aidés confondus) | 2025 › PEC › Réalisé | 2025 › CIE jeunes › Réalisé | 2025 › CIE Tous publics › Réalisé |
 | --- | --- | --- | --- | --- |
@@ -951,9 +947,9 @@ Tableau n° 4 :  modalités de prise en charge des contrats PEC et CIE en 2025
 | aux moyen de prise en charge du SMIC | 37% en métropole et 43,5% en outre-mer (39,37% en moyenne) | 49,5% | 33,8% | 37,1% |
 | durée hebdomadaire en heures | 21 h | 21,7 h | 23,2 h | 25,4 h |
 | part des contrats financés par les départements | 17% | 28% | 10% | 27,0% |
-<!-- /tableau -->
 
-Source : DGEFP Note : données provisoires à la date du 10 janvier 2026.
+- **Source** : DGEFP Note : données provisoires à la date du 10 janvier 2026.
+<!-- /tableau -->
 
 À la fin de l’année 2025, 24 629 PEC et 2 405 CIE ont été réalisés (dont 538 CIE Jeunes et 1 867 CIE tous publics, contrats aidés exceptionnels mahorais et réunionnais inclus), soit une sous-prescription d’environ 10 % par rapport à l’objectif notifié dans la circulaire FIE de début d’année43.
 
@@ -992,10 +988,8 @@ Depuis 2020, l’accroissement du nombre de postes devait être facilité par de
 
 ###### Tableau n° 5 : évolution entre 2018 et 2025 des réalisations en matière d’aides
 
-###### au poste dans le champ de l’insertion par l’activité économique
-
 <!-- tableau id=p046-t149 pages=46 -->
-au poste dans le champ de l’insertion par l’activité économique
+- **Titre** : au poste dans le champ de l’insertion par l’activité économique
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1025,7 +1019,7 @@ au poste dans le champ de l’insertion par l’activité économique
 |  |  |  |  |  |  |  | 227 |  |  |  |
 | ETP réalisés | 70 970 | 63 206 | 79 430 | 75 431 |  | 85 065 |  | 84 614 |  | 82 432 |
 
-* Les données pour l’année 2025 correspondent aux données arrêtées en février 2025 Source : Cour des comptes, d’après données de la DGEFP
+- **Note** : * Les données pour l’année 2025 correspondent aux données arrêtées en février 2025 Source : Cour des comptes, d’après données de la DGEFP
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1140,10 +1134,8 @@ La Cour rappelle également sa recommandation aux ministères chargés du travai
 
 ###### Tableau n° 6 : écart entre prévision et exécution des crédits compensant
 
-###### des exonérations de cotisations sociales – hors alternance (CP, en M€)
-
 <!-- tableau id=p051-t463 pages=51 -->
-des exonérations de cotisations sociales – hors alternance (CP, en M€)
+- **Titre** : des exonérations de cotisations sociales – hors alternance (CP, en M€)
 
 | Dispositifs | 2023 › LFI | 2023 › Exéc. | 2023 › Écart | 2023 › en % | 2024 › LFI | 2024 › Exéc. | 2024 › Écart | 2024 › en % | 2025 › LFI | 2025 › Exéc. | 2025 › Écart | 2025 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1153,9 +1145,9 @@ des exonérations de cotisations sociales – hors alternance (CP, en M€)
 | Déduction forfaitaire services à la personne | 407 | 382 | -25 | -6,1% | 383 | 383 | 0 | 0,0% | 390 | 375 | 15 | -3,8% |
 | Exonérations territoriales | 89 | 98 | 9 | 10,1% | 74 | 89 | 15 | 20,3% | 89 | 85 | 4 | -4,5% |
 | Total | 3 601 | 3 758 | 157 | 4,4% | 3 820 | 3 787 | -33 | -0,9% | 3801 | 3944 | 143 | 3,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des données DB et DGEFP (montants non retraités des REJB)
+- **Source** : Cour des comptes, sur la base des données DB et DGEFP (montants non retraités des REJB)
+<!-- /tableau -->
 
 [^50]: 50 Les niches sociales des compléments de salaire : un nécessaire rapprochement du droit commun, rapport annuel sur les lois de financement de la Sécurité sociale (p. 153-186), mai 2024.
 
@@ -1190,10 +1182,8 @@ Au total,  l’exécution des dépenses sur le programme 103 en faveur de l’al
 
 ###### Tableau n° 7 : dépenses totales d’alternance des programmes de la mission TEAMS
 
-###### et de la mission Plan de relance (en M€)
-
 <!-- tableau id=p053-t298 pages=53 -->
-et de la mission Plan de relance (en M€)
+- **Titre** : et de la mission Plan de relance (en M€)
 
 |  | AE | Exécution 2023 › AE | Exécution 2023 › CP | AE | Exécution 2024 › AE | Exécution 2024 › CP | AE | Exécution 2025 › AE | Exécution 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1212,9 +1202,9 @@ et de la mission Plan de relance (en M€)
 | Dotation France compétences P364* |  | 0 | 0 |  | 0 | 0 |  |  |  |
 | TOTAL |  | 6 742 | 7 438 |  | 5 949 | 7 321 |  | 5 687 | 6 427 |
 | dont Relance |  | -74 | 362 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des données DGEFP, DB* et DLF** (prévision 2025, incluant l’exonération du salaire des apprentis et des gratifications versées aux stagiaires).
+- **Source** : Cour des comptes, sur la base des données DGEFP, DB* et DLF** (prévision 2025, incluant l’exonération du salaire des apprentis et des gratifications versées aux stagiaires).
+<!-- /tableau -->
 
 [^56]: 56 Décret n° 2024-392 du 27 avril 2024 portant suppression de l'aide exceptionnelle aux employeurs de salariés en contrat de professionnalisation.
 
@@ -1331,10 +1321,8 @@ La mission Travail, emploi et administration des ministères sociaux a, en l’a
 
 ###### Tableau n° 8 : cumul des plafonds d’emplois des programmes 155 et 124 de 2021 à 2025
 
-###### des programmes 155 et 124 (en ETPT)
-
 <!-- tableau id=p058-t576 pages=58 -->
-des programmes 155 et 124 (en ETPT)
+- **Titre** : des programmes 155 et 124 (en ETPT)
 
 | en ETPT | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1356,9 +1344,9 @@ POINTS D’ATTENTION PAR PROGRAMME
 | Plafond d'emploi actualisé (LFI + LFR + gestion) | 13 356 | 12 925 | 12 865 | 12 880 | 12 760 | 120 |
 | Exécution du plafond d'emplois | 13 298 | 12 760 | 12 787 | 12 792 | 12 552 | 239 |
 | Écart entre plafond et exécution | - 58 | - 165 | - 78 | - 88 | - 208 | - 120 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DFAS
+- **Source** : Cour des comptes, données DFAS
+<!-- /tableau -->
 
 L’exécution du plafond d’emplois traduit une diminution significative par rapport à 2022 (- 208), après deux années de légère hausse (+ 32 ETPT entre 2022 et 2024).
 
@@ -1379,10 +1367,8 @@ Au total, les mesures catégorielles ont eu un effet inflationniste limité sur 
 
 Les données relatives à l’exécution du schéma d’emploi61 (- 49 ETP) indiquent qu’elle est supérieure à la cible fixée en LFI (- 90 ETP dans le projet annuel de performance (PAP) pour 2025).
 
-###### Tableau n° 9 : schéma d’emploi de 2021 à 2025, en ETP - effectifs physiques
-
 <!-- tableau id=p060-t189 pages=60 -->
-Tableau n° 9 : schéma d’emploi de 2021 à 2025, en ETP - effectifs physiques
+- **Titre** : Tableau n° 9 : schéma d’emploi de 2021 à 2025, en ETP - effectifs physiques
 
 | Schéma d'emplois en ETP | Exécution 2021 | Exécution 2022 | Exécution 2023 | Exécution 2024 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1390,9 +1376,9 @@ Tableau n° 9 : schéma d’emploi de 2021 à 2025, en ETP - effectifs physiques
 | dont sorties pour retraite | 691 | 629 | 538 | 461 | 445 |
 | Entrées | 1 458 | 1 995 | 2 086 | 1 913 | 1 632 |
 | Variation des ETP (entrées moins sorties totales) | -398 | 73 | 221 | -78 | - 49 |
-<!-- /tableau -->
 
-Source : DFAS, calculs cours des comptes avant 2023 Note : avant 2025, les données correspondent à la somme des schémas d’emplois exécutés sur les programmes 124 et 155.
+- **Source** : DFAS, calculs cours des comptes avant 2023 Note : avant 2025, les données correspondent à la somme des schémas d’emplois exécutés sur les programmes 124 et 155.
+<!-- /tableau -->
 
 Le début de l’année 2025 a vu une dynamique de consommation d’emplois modérée, en raison des mesures de freinage sur les recrutements intervenus au deuxième semestre 202462 et des restrictions aux recrutements en période de services votés (cf. supra, partie I). Le nombre d’entrées diminue significativement, de janvier à mars 2025, par rapport à 2024 et 2025.
 
@@ -1408,9 +1394,9 @@ Tableau n° 10 : nombre d’entrées par mois
 | 2023 | 139,70 | 256,80 | 232,20 | 139,90 |
 | 2024 | 121,00 | 284,60 | 333,90 | 159,60 |
 | 2025 |  | 177,70 | 204,50 | 69,40 |
-<!-- /tableau -->
 
-Source : CBCM. Note : avant 2025, e périmètre concerne les programmes 155 et 124.
+- **Source** : CBCM. Note : avant 2025, e périmètre concerne les programmes 155 et 124.
+<!-- /tableau -->
 
 Cependant, la dynamique de recrutements observée au dernier trimestre 2025 marque une accélération notable. L’objectif du schéma d’emploi en programmation initiale pour les ministères sociaux (- 90 ETP) de mars 2025, conforme à la LFI, était repris dans les comptes rendus de gestion (CRG) 1 de mai et CRG 2 d’août 2025. Le schéma d’emploi est cependant
 
@@ -1449,10 +1435,8 @@ Au total, les dépenses hors T2 exécutées sur le programme 155 se sont élevé
 
 ###### Tableau n° 11 : ventilation par action des dépenses hors titre 2 du programme 155
 
-###### (en €)
-
 <!-- tableau id=p062-t307 pages=62 -->
-(en €)
+- **Titre** : (en €)
 
 | Libellé Action | LFI 2025 | Exécuté | Variation |
 | --- | --- | --- | --- |
@@ -1467,9 +1451,9 @@ Au total, les dépenses hors T2 exécutées sur le programme 155 se sont élevé
 | Études, statistiques, évaluation et recherche | 19 586 160 | 14 806 863 | -24,4 % |
 | Concours du fonds social |  | 9 370 667 |  |
 | Total | 933 605 582 | 922 293 253 | -1,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 Comme l’an dernier, les dépenses hors T2 exécutées sur le programme 155 (922,3 M€) sont inférieures aux crédits ouverts en LFI (933,6 M€). La DFAS indique que l’écart s’explique notamment par les « taxations supportées par le programme, […] dont le plan eau à Mayotte (7 M €), le soutien à la santé mentale (0,8 M €) et les travaux du Centre national des archives (0,8 M €). »
 
@@ -1516,10 +1500,8 @@ Le nombre de dépenses fiscales rattachées à la mission TEAMS65 est passé de 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 12 : dépenses fiscales supprimées (2018-2025)
-
 <!-- tableau id=p066-t135 pages=66 -->
-Tableau n° 12 :  dépenses fiscales supprimées (2018-2025)
+- **Titre** : Tableau n° 12 :  dépenses fiscales supprimées (2018-2025)
 
 | N° de la dépense fiscale | Libellé | Référence légale de la suppression ou du bornage | Impôt | Base légale |
 | --- | --- | --- | --- | --- |
@@ -1528,9 +1510,9 @@ Tableau n° 12 :  dépenses fiscales supprimées (2018-2025)
 | 120306 | Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an | 6° du I de l'article 30 (LFI pour 2019) | IR | Article 83 du CGI (3° - 3e alinéa) |
 | › 210320 | Crédit d’impôt en faveur de l’intéressement | Périmé par Décret n°2019-559 du 6 juin 2019 - art. 1 | IR et IS | CGI, art. 244 quater T et 199 ter R |
 | 120507 | Étalement sur quatre ans de l’imposition des droits issus d’un CET et des indemnités de départ, transférés vers un dispositif d’épargne salariale ou retraite | Art. 29 de la LFI pour 2020 | IR | CGI 163 A |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DLF
+- **Source** : Cour des comptes, données DLF
+<!-- /tableau -->
 
 Le programme 103 concentre 11 des 18 dépenses fiscales attachées à la mission TEAMS en 2025, pour un coût de 10,6 Md€, contre 9,8 Md€ en 2024, soit 90 % du coût total des dépenses fiscales de la mission (11,8 Md€). Ces dépenses concernent majoritairement le secteur des services à la personne, pour un coût total de 7,4 Md€ contre 6,8 Md€ en 2024, incluant notamment le crédit d’impôt sur le revenu  au titre de l’emploi d’un salarié à domicile, pour un coût estimé à 7,03 Md€ en 2025, en hausse de 609 M€ par rapport à la réalisation 2024, qui est la deuxième dépense fiscale la plus coûteuse dans le budget de l’État ; et l’exonération de TVA pour les services rendus aux personnes physiques par les associations agréées en application de l’article L. 7232-1 du code du travail, pour un coût estimé à 245 M€ en 2025, stable par rapport à la réalisation 2024.
 
@@ -1604,15 +1586,15 @@ Source : Cour des comptes, d’après données budgétaires
 0
 
 <!-- tableau id=p068-t256 pages=68 -->
-P155 P111 P102 P103
+- **Titre** : P155 P111 P102 P103
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 0 | 1,132 | 0,037 | 10,634 |
 | Dépenses budgétaires | 1,96 | 0,079 | 6,65 | 11,75 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données budgétaires
+- **Source** : Cour des comptes d’après données budgétaires
+<!-- /tableau -->
 
 L’exécution 2025 fait ressortir un écart de + 847 M€ entre le montant inscrit en PLF 2026 (11,80 Md€) et la prévision PLF 2025 (10,96 Md€). Cet écart significatif traduit la difficulté à piloter les dépenses fiscales rattachées à la mission. Il correspond selon la DLF à une évolution de + 249 M€ dite « spontanée », principalement pour la dépense relative au crédit d'impôt au titre de l'emploi d'un salarié à domicile du programme 103 (+ 173 M€, qui résulte de la montée en puissance de l’avance immédiate et révision à la hausse de + 5% du nombre de bénéficiaires) et à une hausse de + 598 M€ au titre de changements de méthode. Ces changements de méthode correspondent principalement à la dépense relative à l’exonération de l’impôt sur le revenu des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019 (+ 420 M€) et à celle relative à l’exonération du salaire des apprentis et des gratifications versées aux stagiaires versées à compter du 12 juillet 2014 (+ 160 M€).
 
@@ -1700,19 +1682,17 @@ En 2025, les plafonds d’emplois cumulés diminuent de 415 ETPT (64 077 en 2025
 
 ###### Tableau n° 13 : plafond d’emplois des opérateurs de la mission TEAMS et exécution,
 
-###### 2020-2025 (en ETPT)
-
 <!-- tableau id=p072-t460 pages=72 -->
-2020-2025 (en ETPT)
+- **Titre** : 2020-2025 (en ETPT)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois (LFI) | 62 569 | 65 040 | 64 406 | 64 339 | 64 683 | 64 457 |
 | Exécution | 62 976 | 64 531 | 63 947 | 64 192 | 64 492 | 64 077 |
 | Écart | 407 | -509 | -459 | -147 | -191 | -380 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après réponses des administrations
+- **Source** : Cour des comptes, d’après réponses des administrations
+<!-- /tableau -->
 
 #### A - France Travail : une stabilisation des ressources dans le contexte
 
@@ -1800,10 +1780,8 @@ La stabilisation des ressources de l’opérateur observée en 2025 va de pair a
 
 Les effectifs hors plafond de l’opérateur s’élèvent en exécution à 3 808 ETPT, en diminution par rapport à 2024 (3 808 ETPT) et par rapport à 2023 (4 463 ETPT), à un niveau qui reste largement supérieur à la période antérieure à la pandémie de Covid-19 (2 183 ETPT en 2020).
 
-###### Tableau n° 14 : programmation et consommation des emplois hors plafond et sous plafond de France Travail (en ETPT), 2021-2025
-
 <!-- tableau id=p076-t346 pages=76 -->
-Tableau n° 14 :  programmation et consommation des emplois hors plafond et sous plafond de France Travail (en ETPT), 2021-2025
+- **Titre** : Tableau n° 14 :  programmation et consommation des emplois hors plafond et sous plafond de France Travail (en ETPT), 2021-2025
 
 | en ETPT | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1811,9 +1789,9 @@ Tableau n° 14 :  programmation et consommation des emplois hors plafond et sous
 | Exécution | 47 661 | 48 727 | 48 852 | 48 845 | 49 122 | 49 128 |
 | Écart | - 283 | - 51 | - 26 | - 2 | 25 | 19 |
 | Hors plafond (exécution) | 2 183 | 3 690 | 4 055 | 4 463 | 4 094 | 3 808 |
-<!-- /tableau -->
 
-Source : France Travail
+- **Source** : France Travail
+<!-- /tableau -->
 
 Depuis 2020, des moyens humains importants ont été attribués à France Travail pour faire face à l’augmentation du nombre de demandeurs d’emploi pendant la crise sanitaire, comme pour mettre en œuvre la réforme France Travail et le suivi renforcé de l’ensemble des personnes sans emploi. Si l’année 2025 marque une stabilisation à un niveau élevé, la LFI pour 2026 engage une diminution des effectifs (diminution du plafond d’emploi de 515 ETPT en LFI pour 2026), alors que la situation sur le marché du travail se dégrade.
 
@@ -1850,10 +1828,8 @@ En 2024, l’État avait maintenu son soutien à France compétences avec une do
 
 En 2025, la loi de finances initiale prévoit une dotation de 850,3 M€ en AE et CP. Ce montant inclut, d’une part, le « soclage » des mesures d’économies intervenues en 2024 et, d’autre part, plusieurs mesures de réduction de la dotation intervenues à l’occasion de l’examen du PLF. Ces mesures ont été déclinées en des mesures d’économies pour un total de 1 095 M€ (cf. Tableau n° 15 :), dont les principales portent sur le la baisse des financements PRIC (- 325 M€) et le reste à charge de 750 € mis en place pour les contrats d’apprentissage préparant un diplôme au moins égal à Bac+377. En conséquence, de nouveaux sous-jacents sont retenus pour 2025 dans un budget rectificatif du 27 novembre 2025 (baisse du volume des entrées en apprentissage, impact de la participation obligatoire des employeurs au financement de la formation des apprentis, impact du versement du NPEC au prorata temporis de la durée effective du contrat en jours).
 
-###### Tableau n° 15 : mesures d’économies relatives à France compétences en 2025
-
 <!-- tableau id=p078-t333 pages=78 -->
-Tableau n° 15 : mesures d’économies relatives à France compétences en 2025
+- **Titre** : Tableau n° 15 : mesures d’économies relatives à France compétences en 2025
 
 | Mesures d’économies | Montant (en M€) › AE | Montant (en M€) › CP |
 | --- | --- | --- |
@@ -1867,9 +1843,9 @@ Tableau n° 15 : mesures d’économies relatives à France compétences en 2025
 | Baisse PRIC | 325 | 325 |
 | Reversement PRIC à FC | 115 | 115 |
 | Total | 1 015 | 1 015 |
-<!-- /tableau -->
 
-Source : DGEFP, DB
+- **Source** : DGEFP, DB
+<!-- /tableau -->
 
 Aux crédits en LFI s’ajoutent 700 M€ en AE et CP reportés, portant le total des crédits disponibles à 1 550 M€ en AE et CP. La loi de fin de gestion a cependant annulé 562,3 M€ en AE et CP, portant à 988 M€ les crédits disponibles. Enfin, afin de respecter le schéma de fin de gestion, le dernier versement prévu en décembre de 138 M€ n’a pas été effectué. Cette situation a conduit l’opérateur à emprunter 400 M€, correspondant à son besoin en fonds de roulement,
 
@@ -2118,18 +2094,16 @@ La subvention pour charges de service public des ARS s’élève à 612,75 M€ 
 
 Le CBCM indique cependant que seuls 610,6 M€ ont effectivement été répartis entre les ARS, en raison « d’une répartition inaboutie des effets des amendements parlementaires sur le programme ». Par ailleurs, la DFAS précise que la répartition entre les ARS de la diminution de la SCSP des ARS, intervenue par amendement lors de la discussion du PLF pour 2025, s’est appuyée sur les reconstitutions de trésorerie constatées à l’occasion des comptes financiers 2024.
 
-###### Tableau n° 18 : crédits alloués à l’ensemble des ARS
-
 <!-- tableau id=p089-t522 pages=89 -->
-Tableau n° 18 : crédits alloués à l’ensemble des ARS
+- **Titre** : Tableau n° 18 : crédits alloués à l’ensemble des ARS
 
 | En M€ | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 562,1 | 594,2 | 593,1 | 624,15 | 630,2 | 612,75 |
 | Exécution | 574,9 | 592,7 | 582,8 | 612,9 | 609,1 | 594,96 |
-<!-- /tableau -->
 
-Source : DFAS. Note : les crédits présentés dans le tableau concernent la SCSP ainsi que la subvention pour charges d’investissement .
+- **Source** : DFAS. Note : les crédits présentés dans le tableau concernent la SCSP ainsi que la subvention pour charges d’investissement .
+<!-- /tableau -->
 
 [^87]: 87 Arrêté du 22 janvier 2025 relatif à la contribution des régimes obligatoires d'assurance maladie au financement des agences régionales de santé pour l'année 2025. 88 Le RAP 2023 indiquait « qu’au regard de l’instruction du 20 décembre 2023 relative aux « modalités d’imputation des subventions pour charges d’investissement, catégorie budgétaire 53 », […] les ARS n’ont pas vocation à réaliser d’investissement consécutif à l’exécution de politiques publiques confiées par l’État qui nécessiterait la formalisation d’une subvention pour charges d’investissement distincte. Par conséquent, en application de cette instruction, le montant estimatif inscrit à titre informatif en PLF (8,8 M€) n’est pas confirmé en exécution 2023. Seule une subvention pour charges de service public a été versée. » En 2024, le RAP indique à nouveau que « le montant estimatif inscrit à titre informatif de la subvention pour charges d’investissement (SCI) en PLF (8,4 M€) n’a pas été confirmé en exécution 2024. Seule une subvention pour charges de service public a été versée. »
 
@@ -2146,19 +2120,17 @@ Le niveau de trésorerie des agences est estimé par la DFAS à 18 jours de fonc
 
 La LFI 2025 a fixé le plafond d’emplois des ARS à 8 273 ETPT, soit une diminution de 69 ETPT par rapport à la LFI 2024 (8 342 ETPT). Cette diminution traduit la première phase de retrait des 118 emplois relevant du Ségur de la santé (- 59 ETPT en 2025) ainsi que le retrait de 15 ETPT alloués pour l’organisation des Jeux olympiques et paralympiques en 2024. Par ailleurs, les effectifs chargé du contrôle dans le champ du handicap augmentent de 5 ETPT.
 
-###### Tableau n° 19 : plafond et schéma d’emplois des ARS
-
 <!-- tableau id=p090-t535 pages=90 -->
-Tableau n° 19 : plafond et schéma d’emplois des ARS
+- **Titre** : Tableau n° 19 : plafond et schéma d’emplois des ARS
 
 | En ETPT | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma d'emplois | - 157 |  | 84 | 22,5 | 27,5 | - 118 |
 | Plafond d'emplois (LFI) | 8 122 | 8 473 | 8 329 | 8 298 | 8 342 | 8 273 |
 | Plafond d’emploi (exécution) | 8 029 | 8 299 | 8 153 | 8 196 | 8 249 | 7 971 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 [^89]: 89 Le taux de mise en réserve initiale est de 5,5 % hors titre 2.
 
@@ -2321,10 +2293,8 @@ ANNEXES
 
 ##### Annexe n° 2 : suivi des recommandations formulées
 
-##### au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p097-t161 pages=97-98 -->
-au titre de l’exécution budgétaire 2024
+- **Titre** : au titre de l’exécution budgétaire 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciati on par la Cour du degré de mise en |
 | --- | --- | --- | --- | --- | --- |
@@ -2360,10 +2330,8 @@ Dans le cadre du régime des services votés, « les dépenses prévues par les 
 
 Un travail de catégorisation des dépenses, selon qu’elles relèvent ou non de la continuité du service public, a ainsi été effectué dans le cadre d’un dialogue important entre le responsable de programme, la direction du budget (DB), dont le CBCM. L’avis du CBCM sur la prévision de dépense du DGEFP du 31 janvier 2025, daté du 2 février 2025, traduit cette catégorisation à partir de la prévision de dépenses transmise par le DGEFP pour le premier trimestre 2025 (tableaux n°29 et n°30).
 
-###### Tableau n° 20 : prévision de dépenses, programme 102 (en M€)
-
 <!-- tableau id=p100-t353 pages=100 -->
-Tableau n° 20 :  prévision de dépenses, programme 102 (en M€)
+- **Titre** : Tableau n° 20 :  prévision de dépenses, programme 102 (en M€)
 
 |  | Dépenses de guichet › AE | Dépenses de guichet › CP | Opérateurs › AE | Opérateurs › CP | Continuité du service public › AE | Continuité du service public › CP | Autres › AE | Autres › CP | Dont CAP/RAP CP | Total › Total (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2380,9 +2348,9 @@ Tableau n° 20 :  prévision de dépenses, programme 102 (en M€)
 | Contrats aidés |  |  |  |  |  |  | 51,2 | 61,98 | 61,98 | 61,98 |
 | Divers |  |  |  |  |  |  | 0,95 | 1,89 | 1,1 | 1,89 |
 | Total | 445,09 | 445,09 | 224,7 | 175,5 | 1116,02 | 1035,34 | 52,15 | 63,87 | 354,77 | 1 719,78 |
-<!-- /tableau -->
 
-Source: CBCM, premier trimestre 2025. La catégorisation des dépenses repose sur les chiffrages transmis par la DGEFP
+- **Source** : CBCM, premier trimestre 2025. La catégorisation des dépenses repose sur les chiffrages transmis par la DGEFP
+<!-- /tableau -->
 
 [^91]: 91 Article 1er de l’arrêté du 30 décembre 2024 relatif à la gestion budgétaire pendant la période de mise en œuvre de la loi n° 2024-1188 du 20 décembre 2024 spéciale prévue par l'article 45 de la loi organique du 1er août 2001 relative aux lois de finances. 92 Article 7.
 
@@ -2394,10 +2362,8 @@ ANNEXES
 
 Les dépenses indispensables à la continuité du service public représentent 60,2 % de la prévision de dépense pour le programme 102 et 24,3 % pour le programme 103.
 
-###### Tableau n° 21 : prévision de dépenses, programme 103 (en M€)
-
 <!-- tableau id=p101-t175 pages=101 -->
-Tableau n° 21 :  prévision de dépenses, programme 103 (en M€)
+- **Titre** : Tableau n° 21 :  prévision de dépenses, programme 103 (en M€)
 
 | Programme 103 | Dépenses de guichet › AE | Dépenses de guichet › CP | Opérateurs › AE | Opérateurs › CP | Continuité du service public › AE | Continuité du service public › CP | Autres › AE | Autres › CP | Dont CAP/RAP CP | Total (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2415,9 +2381,9 @@ Tableau n° 21 :  prévision de dépenses, programme 103 (en M€)
 | FNE |  |  |  |  |  |  | 0 | 48,87 | 48,87 | 48,87 |
 | Divers |  |  |  |  |  |  | 13,1 | 40,83 | 27,49 | 40,83 |
 | Total | 1761,35 | 2495,16 | 1135 | 1135 | 165,68 | 99,5 | 123,52 | 363,47 | 1317,28 | 4093,13 |
-<!-- /tableau -->
 
-Source : CBCM, premier trimestre 2025. La catégorisation des dépenses repose sur les chiffrages transmis par la DGEFP
+- **Source** : CBCM, premier trimestre 2025. La catégorisation des dépenses repose sur les chiffrages transmis par la DGEFP
+<!-- /tableau -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
@@ -2443,7 +2409,7 @@ Transfert de crédits sortants à destination du P104 "Intégration et accès à
 Financement des dispositifs InserJeunes, InserSup et de la plateforme «C'est qui le pro ?» Total -3 457 500 -3 457 500
 
 <!-- tableau id=p102-t354 pages=102 -->
--120 000 -120 000 Décret de transfert n° 2025-1158 du 3 décembre 2025
+- **Titre** : -120 000 -120 000 Décret de transfert n° 2025-1158 du 3 décembre 2025
 
 | P155 (T2) | T2 hors CAS › AE | CP | T2 CAS › AE | CP | TOTAL HCAS + T2 CAS › AE | TOTAL HCAS + T2 CAS › CP | Référence du décret | Objet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2480,9 +2446,9 @@ ANNEXES
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transfert de crédits sortants à destination du P214 "Soutien de la politique de l'éducation nationale" | -402 000 | -402 000 | 0 | 0 | -402 000 | -402 000 | Décret de transfert n° 2025-1158 du 3 décembre 2025 | Mouvements de personnel et/ou de leur masse salariale, à des mesures catégorielles ou à la mobilisation du Fonds pour la transformation de l'action publique (FTAP) |
 | Total | 321 101 | 321 101 | -89 000 | 89 000 | 232 101 | 232 101 |  |  |
-<!-- /tableau -->
 
-Note : La DB précise que le montant total de transfert de crédits entrants en provenance du P147 à destination du P155  de +837 000€ se décompose en +655 000€ HCAS et +182 000€ CAS au titre du dispositif des délégués du préfet représentant 13,9 ETPT , mais la ventilation n’est pas précisée dans les décrets de transferts correspondants. Cette répartition affecte  les totaux : T2 hors CAS = 139 101 € en AE et CP, et T2 CAS = 93 000€ en AE et CP.
+- **Note** : La DB précise que le montant total de transfert de crédits entrants en provenance du P147 à destination du P155 de +837 000€ se décompose en +655 000€ HCAS et +182 000€ CAS au titre du dispositif des délégués du préfet représentant 13,9 ETPT , mais la ventilation n’est pas précisée dans les décrets de transferts correspondants. Cette répartition affecte les totaux : T2 hors CAS = 139 101 € en AE et CP, et T2 CAS = 93 000€ en AE et CP.
+<!-- /tableau -->
 
 <!-- tableau id=p103-t272 pages=103-104 -->
 | P155 (hors T2) | AE | CP | Référence du décret | Objet |
@@ -2567,10 +2533,8 @@ Concrètement, l’article 16 de la LFSS pour 2024 modifie le code de la sécuri
 
 ###### au titre des pertes de recettes liées aux exonérations de cotisation sociales,
 
-###### fixés par l’arrêté du 27 décembre 2023 (en Md€)
-
 <!-- tableau id=p108-t217 pages=108 -->
-fixés par l’arrêté du 27 décembre 2023 (en Md€)
+- **Titre** : fixés par l’arrêté du 27 décembre 2023 (en Md€)
 
 | 2023 | Exercice budgétaire › 2023 | 2 ,00 | Montant prélevé › 2 ,00 |
 | --- | --- | --- | --- |
@@ -2578,9 +2542,9 @@ fixés par l’arrêté du 27 décembre 2023 (en Md€)
 | 2025 |  |  | 3,35 |
 | 2026 |  |  | 4,10 |
 | Total sur la période |  |  | 12,05 |
-<!-- /tableau -->
 
-Source : Légifrance
+- **Source** : Légifrance
+<!-- /tableau -->
 
 Par ce prélèvement de plus de 12 Md€ en quatre ans sur les ressources de l’Unédic, l’État ajoute un mécanisme budgétaire complexe au financement des politiques d’emploi et de formation, nuisant encore à lisibilité de l’ensemble.
 
@@ -2710,10 +2674,8 @@ Les tableaux ci-dessous mettent en évidence les moyens affectés au développem
 
 ###### Tableau n° 23 : coût de l’alternance au périmètre de la mission TEAMS
 
-###### et de la mission Plan de Relance de 2023 à 2025 (en M€)
-
 <!-- tableau id=p113-t254 pages=113 -->
-et de la mission Plan de Relance de 2023 à 2025 (en M€)
+- **Titre** : et de la mission Plan de Relance de 2023 à 2025 (en M€)
 
 | en M€ | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -2729,19 +2691,17 @@ et de la mission Plan de Relance de 2023 à 2025 (en M€)
 | Aide aux contrats de professionnalisation (CP exécutés) | 0 | -158 |  |
 | Programme 364 | 436 | -80 | 0 |
 | Total | 7 525 | 7 318 | 6 442,85 |
-<!-- /tableau -->
 
-Note : la subvention exceptionnelle à France compétences est considérée comme étant motivée uniquement par le développement de l’apprentissage, comme présenté par le Gouvernement. Source : Cour des comptes
+- **Note** : la subvention exceptionnelle à France compétences est considérée comme étant motivée uniquement par le développement de l’apprentissage, comme présenté par le Gouvernement. Source : Cour des comptes
+<!-- /tableau -->
 
 [^101]: 101 Contrats d’apprentissage, contrats de professionnalisation et Pro-A.
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
 
-###### Tableau n° 24 : coût total de l’alternance pour les finances publiques de 2023 à 2025
-
 <!-- tableau id=p114-t137 pages=114 -->
-Tableau n° 24 : coût total de l’alternance pour les finances publiques de 2023 à 2025
+- **Titre** : Tableau n° 24 : coût total de l’alternance pour les finances publiques de 2023 à 2025
 
 | Financeur | 2023 (en M€) | 2024 (en M€) | 2025 (en M€) |
 | --- | --- | --- | --- |
@@ -2754,9 +2714,9 @@ Tableau n° 24 : coût total de l’alternance pour les finances publiques de 20
 | fonctionnement (pour l’essentiel via les | 9 916 | 9 442 |  |
 | Opco) |  |  | 8 723 |
 | Total | 17 810 | 17 076 | 15 471 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données d’exécution du budget de l’État et les données d’exécution prévisionnelles du budget 2025 de France compétence, actualisées à novembre 2025
+- **Source** : Cour des comptes, d’après les données d’exécution du budget de l’État et les données d’exécution prévisionnelles du budget 2025 de France compétence, actualisées à novembre 2025
+<!-- /tableau -->
 
 <!-- p. 115 -->
 
@@ -2816,10 +2776,8 @@ Revue de dépense IGAS-IGF :
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
 
-###### 1. Baisses de dépenses budgétaires
-
 <!-- tableau id=p118-t133 pages=118 -->
-\1. Baisses de dépenses budgétaires
+- **Titre** : 1. Baisses de dépenses budgétaires
 
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 et rapport sur les modalités de financement des centres de formation des apprentis juillet 2023 | Budget Mission TEAMS Exécution 2025 |
 | --- | --- | --- | --- |
@@ -2847,10 +2805,8 @@ ANNEXES
 | ››› Lutter contre la fraude au CPF. | RPT formation 2023, référé FC 2022 | Pas de mesure en ce sens | Des mesures de lutte contre la fraude ont été mises en œuvre. |
 <!-- /tableau -->
 
-###### 2. Baisses de dépenses fiscales
-
 <!-- tableau id=p119-t645 pages=119-120 -->
-\2. Baisses de dépenses fiscales
+- **Titre** : 2. Baisses de dépenses fiscales
 
 | Mesure d’économie proposée par la Cour | Travaux de la Cour | Revue de dépenses Igas-IGF mars 2024 | Budget Mission TEAMS Exécution 2025 |
 | --- | --- | --- | --- |
@@ -2867,10 +2823,8 @@ ANNEXES
 
 121
 
-##### Annexe n° 9 : exécution du plafond d'emplois des opérateurs de la mission Travail, emploi et administration des ministères sociaux, 2020-2025 (en ETPT)
-
 <!-- tableau id=p121-t177 pages=121-122 -->
-Annexe n° 9 : exécution du plafond d'emplois des opérateurs de la mission Travail, emploi et administration des ministères sociaux, 2020-2025 (en ETPT)
+- **Titre** : Annexe n° 9 : exécution du plafond d'emplois des opérateurs de la mission Travail, emploi et administration des ministères sociaux, 2020-2025 (en ETPT)
 
 |  | en ETPT | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 2025/24 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

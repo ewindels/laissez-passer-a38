@@ -160,7 +160,7 @@ Recommandation n°4 : pour le programme 158, les indemnisations versées aux orp
 ### A - Aperçu général de l’exécution des crédits
 
 <!-- tableau id=p009-t310 pages=9 -->
-Mission Anciens combattants, mémoires et liens avec la nation – programmes 167 et 169 aperçu général de l’exécution en AE et en CP
+- **Titre** : Mission Anciens combattants, mémoires et liens avec la nation – programmes 167 et 169 aperçu général de l’exécution en AE et en CP
 
 | Programmes |  | Programmes | Aperçu général de l'exécution 2012 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2012 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2012 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- | --- |
@@ -502,10 +502,8 @@ Programme 169 : Les dépenses fiscales de la mission sont rattachées au seul pr
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-#### Les dépenses fiscales du programme 169
-
 <!-- tableau id=p026-t187 pages=26-27 -->
-Les dépenses fiscales du programme 169
+- **Titre** : Les dépenses fiscales du programme 169
 
 | M€ | Libellé | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -589,7 +587,7 @@ La mission interministérielle Anciens combattants, mémoire et liens avec la Na
 Programmes 167 et 169 :
 
 <!-- tableau id=p030-t417 pages=30 -->
-Cibles et résultats des indicateurs des programmes 167 et 169
+- **Titre** : Cibles et résultats des indicateurs des programmes 167 et 169
 
 | Objectif › Sensibiliser chaque classe d'âge à l'esprit de défense par une | Indicateur › N° › 167- | Indicateur › Intitulé › Taux de satisfaction de | Cibles › 2010 | Cibles › 2011 | Cibles › 2012 | Résultats › 2010 | Résultats › 2011 | Résultats › 2012 * |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -624,10 +622,8 @@ Programmes 158 : Les objectifs affichés en termes de cibles comparés aux résu
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-#### Cibles et résultats du programme
-
 <!-- tableau id=p032-t212 pages=32 -->
-Cibles et résultats du programme
+- **Titre** : Cibles et résultats du programme
 
 | Objectif | Sous-indicateurs | Sous-indicateurs | cibles › 201 0 | cibles › 201 1 | cibles › 201 2 | résultats › 201 0 | résultats › 201 1 | résultats › 201 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -34,10 +34,8 @@ errata: []
 
 ## Recettes fiscales de l’État
 
-##### Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2021
-
 <!-- tableau id=p002-t246 pages=2 -->
-Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2021
+- **Titre** : Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2021
 
 | Md€ | Révisé 2020 (PLF 2021) | Exéc. 2020 | LFI 2021 | LFR I 2021 | Révisé 2021 (PLF 2022) | LFR II 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,9 +45,9 @@ Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’Ét
 | Taxe sur la valeur ajoutée nette | 111,3 | 113,8 | 85,5 | 88,3 | 92,4 | 92,0 | 95,5 |
 | Autres recettes fiscales | 25,3 | 25,0 | 51,1 | 49,8 | 55,3 | 54,7 | 56,9 |
 | Recettes fiscales nettes | 246,8 | 256,0 | 257,9 | 259,0 | 278,6 | 277,6 | 295,7 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 3 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 3 -->
@@ -272,10 +270,8 @@ Source : ministère de l’économie, des finances et de la relance. Nota bene :
 
 Le produit de la quasi-totalité des lignes de recettes augmente à l’exception de la TVA qui fait l’objet de transferts d’ampleur inédite : à partir de 2021, près de la moitié de la TVA nette est transférée à d’autres administrations publiques que l’État (54 Md€ à la sécurité sociale et 37 Md€ aux collectivités locales) et cette taxe ne représente en 2021 plus qu’un tiers des recettes de l’État. Les autres grands impôts croissent fortement, en particulier l’IS sous la reprise d’activité et la TICPE, qui bénéficie de la rebudgétisation de la part qui était auparavant affectée au CAS « Transition énergétique ». L’IR progresse de 4,6 Md€, et les autres recettes fiscales nettes rebondissent, sous l’effet notamment de la disparition du dégrèvement qui finançait jusqu’en 2020 la réforme de la taxe d’habitation.
 
-##### Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
-
 <!-- tableau id=p011-t342 pages=11 -->
-Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
+- **Titre** : Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
 
 | Md€ | Exécution 2019 | Exécution 2020 | Exécution 2021 | Écart 2021-2020 |
 | --- | --- | --- | --- | --- |
@@ -285,9 +281,9 @@ Tableau n° 2 : recettes fiscales nettes de l’État (Md€)
 | Taxe sur la valeur ajoutée nette | 129,0 | 113,8 | 95,5 | -18,2 |
 | Autres recettes fiscales (hors correction) | 35,8 | 25,0 | 56,9 | \+31,9 |
 | Recettes fiscales nettes | 281,3 | 256,0 | 295,7 | \+39,8 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -373,10 +369,8 @@ Un tiers de la croissance spontanée des recettes fiscales en 2021 résulte du d
 <!-- p. 15 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 15 -->
 
-##### Tableau n° 3 : croissance des principaux impôts en 2021 (en Md€ sauf indication contraire)
-
 <!-- tableau id=p015-t202 pages=15 -->
-Tableau n° 3 : croissance des principaux impôts en 2021 (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 3 : croissance des principaux impôts en 2021 (en Md€ sauf indication contraire)
 
 |  | 2020 | Évolution spontanée Md€ % | Mesures nouvelles | 2021 |
 | --- | --- | --- | --- | --- |
@@ -387,7 +381,7 @@ Tableau n° 3 : croissance des principaux impôts en 2021 (en Md€ sauf indicat
 | Autres RFN | 25,0 | 9,5 37,9 % | 22,4 | 56,9 |
 | Total | 256,0 | 46,0 18,0 % | -6,3 | 295,7 |
 
-Source : ministère de l’économie, des finances et de la relance Graphique n° 6 : croissance spontanée des principaux impôts et du PIB (en %) 45% 30% 15% 0% 2013 2014 2015 2016 2017 2018 2019 2020 2021 -15% -30% IR IS TVA PIB TICPE
+- **Source** : ministère de l’économie, des finances et de la relance Graphique n° 6 : croissance spontanée des principaux impôts et du PIB (en %) 45% 30% 15% 0% 2013 2014 2015 2016 2017 2018 2019 2020 2021 -15% -30% IR IS TVA PIB TICPE
 <!-- /tableau -->
 
 Source : ministère de l’économie, des finances et de la relance
@@ -429,10 +423,8 @@ Les collectivités locales bénéficient donc désormais d’une ressource dynam
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-##### Tableau n° 4 : mesures de périmètre et de transfert en 2021 (Md€)
-
 <!-- tableau id=p018-t186 pages=18 -->
-Tableau n° 4 : mesures de périmètre et de transfert en 2021 (Md€)
+- **Titre** : Tableau n° 4 : mesures de périmètre et de transfert en 2021 (Md€)
 
 |  | Impôt | Mesure nouvelle › Transfert aux départements et EPCI en | Montant |
 | --- | --- | --- | --- |
@@ -449,9 +441,9 @@ Tableau n° 4 : mesures de périmètre et de transfert en 2021 (Md€)
 |  | Autres | Reclassement comptable de la CRIS | 0,5 |
 |  | Autres | Autres | -0,2 |
 |  | Total |  | -4,0 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 #### B - D’autres mesures nouvelles qui affectent essentiellement le rendement de l’IS
 
@@ -462,10 +454,8 @@ En plus de ces mesures de transfert et de périmètre, d’autres mesures nouvel
 <!-- p. 19 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 19 -->
 
-##### Tableau n° 5 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2021 (Md€)
-
 <!-- tableau id=p019-t245 pages=19 -->
-Tableau n° 5 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2021 (Md€)
+- **Titre** : Tableau n° 5 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2021 (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -481,9 +471,9 @@ Tableau n° 5 : mesures nouvelles et de transfert dans le champ des recettes fis
 |  | Autres | Réforme des paiements fractionnés de droits de succession | -0,3 |
 | › | IR | Impact de la réforme du barème de l’IR | -0,4 |
 |  | Total |  | -2,3 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 S’agissant de l’IS, la poursuite de la trajectoire de baisse du taux d’imposition a amputé les recettes de 3,7 Md€ et les aménagements apportés au dispositif des reports en arrière de déficit pendant la crise ont au total diminué les recettes de 0,3 Md€. La LFR III pour 2020 a en effet autorisé les entreprises à demander, dès la liquidation en 2021 de l’IS au titre 2020, le remboursement immédiat de leurs stocks de créances de reports en arrière de déficits et de celles constatées en 2020. La LFR I pour 2021 permet jusqu’au 30 septembre 2021 de déplafonner les créances et de reporter en arrière le déficit sur les trois dernières années au lieu d’une seule.
 
@@ -562,10 +552,8 @@ Source : ministère de l’économie, des finances et de la relance
 
 Un écart massif entre la prévision initiale et l’exécution est constaté sur chacun des grands impôts, mais tout particulièrement sur l’IS, avec des recouvrements supérieurs à la prévision de LFI 2021 de 15,3 Md€, ainsi que sur la TVA (écart de 10,0 Md€).
 
-##### Tableau n° 6 : prévision et exécution des recettes fiscales en 2021 (Md€)
-
 <!-- tableau id=p023-t288 pages=23 -->
-Tableau n° 6 : prévision et exécution des recettes fiscales en 2021 (Md€)
+- **Titre** : Tableau n° 6 : prévision et exécution des recettes fiscales en 2021 (Md€)
 
 |  | PLF | LFI | LFR 1 | LFR 2 | Exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -575,9 +563,9 @@ Tableau n° 6 : prévision et exécution des recettes fiscales en 2021 (Md€)
 |  | 89,0 | 85,5 | 88,3 | 92,0 | 95,5 |
 |  | 51,2 | 51,1 | 49,8 | 54,7 | 56,9 |
 |  | 271,2 | 257,9 | 259,0 | 277,6 | 295,7 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 L’année 2021 est marquée par un contexte sanitaire et économique très incertain, qui a conduit le Gouvernement à modifier plusieurs fois ses prévisions, et ce dès les débats du PLF 2021, à l’automne 2020.
 
@@ -729,10 +717,8 @@ Les recettes fiscales en 2020 se sont élevées à 256,0 Md€, en hausse de 6,8
 
 Les principaux écarts entre l’évaluation de LFR pour 2020 et l’exécution définitive de 2020 concernent, comme en 2021, la taxe sur la valeur ajoutée et l’impôt sur les sociétés. Ces éléments ont été intégrés dans la première LFR de 2021.
 
-##### Tableau n° 7 : évaluation révisée en LFR et exécution définitive pour 2020 (Md€)
-
 <!-- tableau id=p028-t511 pages=28 -->
-Tableau n° 7 : évaluation révisée en LFR et exécution définitive pour 2020 (Md€)
+- **Titre** : Tableau n° 7 : évaluation révisée en LFR et exécution définitive pour 2020 (Md€)
 
 |  | Évaluation de LFR IV pour 2020 | Exécution 2020 | Écart |
 | --- | --- | --- | --- |
@@ -742,9 +728,9 @@ Tableau n° 7 : évaluation révisée en LFR et exécution définitive pour 2020
 | › TICPE | 6,4 | 6,9 | 0,5 |
 | › Taxe sur la valeur ajoutée nette | 112,0 | 113,8 | 1,7 |
 | › Autres recettes fiscales nettes | 24,8 | 25,0 | 0,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 29 -->
@@ -766,10 +752,8 @@ Au total, la plus-value de 18,2 Md€ par rapport à la prévision de la LFR II 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Tableau n° 8 : estimation par la Cour des révisions en 2021 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
-
 <!-- tableau id=p030-t339 pages=30 -->
-Tableau n° 8 : estimation par la Cour des révisions en 2021 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
+- **Titre** : Tableau n° 8 : estimation par la Cour des révisions en 2021 des hypothèses d’évolution spontanée et d’élasticité des recettes fiscales
 
 |  | PIB vol. | PIB val. | évolution spontanée › Total RFN | évolution spontanée › IR net | évolution spontanée › IS net | évolution spontanée › TVA nette | évolution spontanée › TICPE | évolution spontanée › Autres RFN | Élasticité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -779,9 +763,9 @@ Tableau n° 8 : estimation par la Cour des révisions en 2021 des hypothèses d�
 | Révisé 2021 | 6,0 % | 6,5 % | 11,1 % | 3,6 % | 10,5 % | 10,5 % | 35,0 % | 29,6 % | 1,7 |
 | LFR II 2021 | 6,3 % | 6,7 % | 11,3 % | 3,7 % | 10,4 % | 11,2 % | 34,9 % | 28,9 % | 1,7 |
 | Exéc. 2021 | 7,0 % | 7,9 % | 18,0 % | 5,9 % | 36,1 % | 14,4 % | 38,0 % | 37,9 % | 2,3 |
-<!-- /tableau -->
 
-Source : Direction du budget, direction générale du Trésor et direction générale des finances publiques, Cour des comptes (notamment pour la LFR I), à partir des données des documents budgétaires.
+- **Source** : Direction du budget, direction générale du Trésor et direction générale des finances publiques, Cour des comptes (notamment pour la LFR I), à partir des données des documents budgétaires.
+<!-- /tableau -->
 
 Jusqu’en 2016, l’élasticité des recettes fiscales nettes au PIB était inférieure à la prévision retenue en PLF. Depuis, l’élasticité a souvent été plus haute que les estimations initiales, avec un écart particulièrement marqué en 2017 et 2021, qui sont deux années durant lesquelles la croissance a redémarré.
 
@@ -790,10 +774,8 @@ Jusqu’en 2016, l’élasticité des recettes fiscales nettes au PIB était inf
 <!-- p. 31 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 31 -->
 
-##### Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2021
-
 <!-- tableau id=p031-t202 pages=31 -->
-Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2021
+- **Titre** : Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2021
 
 |  | PLF › PIB en valeur | PLF › Élasticité | Exécution › PIB en valeur | Exécution › Élasticité |
 | --- | --- | --- | --- | --- |
@@ -806,9 +788,9 @@ Tableau n° 9 : croissance du PIB en valeur et élasticité des recettes fiscale
 | 2019 | 3,0 % | 1,2 | 3,1 % | 1,1 |
 | 2020 | 2,6 % | 1,3 | -5,5 % | 1,5 |
 | 2021 | 8,3 % | 1,5 | 7,9 % | 2,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : projets de lois de finances n+2 pour les années 2013-2016 ; ministère de l’économie et des finances et Insee à partir de 2017).
+- **Source** : Cour des comptes (données : projets de lois de finances n+2 pour les années 2013-2016 ; ministère de l’économie et des finances et Insee à partir de 2017).
+<!-- /tableau -->
 
 #### C - Un impact limité des révisions des mesures nouvelles
 
@@ -973,10 +955,8 @@ La crise est donc indirectement responsable d’un contrecoup positif très impo
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-##### Tableau n° 10 : produits des principales autres recettes fiscales nettes
-
 <!-- tableau id=p040-t186 pages=40 -->
-Tableau n° 10 : produits des principales autres recettes fiscales nettes
+- **Titre** : Tableau n° 10 : produits des principales autres recettes fiscales nettes
 
 |  | 2020 | 2021 | Évolution › Md€ | Évolution › % |
 | --- | --- | --- | --- | --- |
@@ -991,9 +971,9 @@ Tableau n° 10 : produits des principales autres recettes fiscales nettes
 | Produits des jeux exploités par La Française des jeux (hors paris sportifs) | 2,1 | 2,7 | 0,6 | 28,8 % |
 | Prélèvements sur le produit des jeux dans les casinos | 0,5 | 0,4 | -0,1 | -18,9 % |
 | Total | 27,9 | 32,6 | 4,7 | 16,8 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 La forte croissance des autres recettes fiscales nettes résulte aussi d’un effet transitoire, lié à un moindre coût des contentieux en 2021, après une année 2020 au cours de laquelle les décaissements de contentieux de séries avaient été particulièrement élevés (2,2 Md€ pour le contentieux OPCVM contre 2,2 Md€ en 2021 et 1,5 Md€ pour le précompte contre un coût presque nul en 2021, y compris intérêts moratoires). Ce ralentissement est cependant temporaire : des montants importants sont encore provisionnés dans les comptes de l’État et le contentieux précompte fait encore l’objet de jugements en cours.
 
@@ -1127,10 +1107,8 @@ Source : documents budgétaires, traitement Cour des comptes
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-##### Tableau n° 11 : gains et pertes liés à la réforme, par agent (Md€)
-
 <!-- tableau id=p048-t186 pages=48 -->
-Tableau n° 11 : gains et pertes liés à la réforme, par agent (Md€)
+- **Titre** : Tableau n° 11 : gains et pertes liés à la réforme, par agent (Md€)
 
 |  |  | État | Collectivités locales | Entreprises |
 | --- | --- | --- | --- | --- |
@@ -1171,10 +1149,8 @@ La réforme de la TH explique aussi l’importante diminution des remboursements
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-##### Tableau n° 12 : gains et pertes liés à la réforme, par agent économique (Md€)
-
 <!-- tableau id=p050-t199 pages=50 -->
-Tableau n° 12 : gains et pertes liés à la réforme, par agent économique (Md€)
+- **Titre** : Tableau n° 12 : gains et pertes liés à la réforme, par agent économique (Md€)
 
 |  | État | Collectivités locales |
 | --- | --- | --- |
@@ -1187,9 +1163,9 @@ Tableau n° 12 : gains et pertes liés à la réforme, par agent économique (Md
 | Compensation complémentaire via un coefficient correcteur | -0,5 | 0,5 |
 | Compensation TSE et frais de gestion de TH via autres dotations budgétaires | -0,5 | 0,5 |
 | Total | -3,5 | 0,0 |
-<!-- /tableau -->
 
-Source : Ministère de l’économie, des finances et de la relance *En 2020, les collectivités territoriales percevaient encore 8,4 Md€ de taxe d’habitation sur les résidences principales : la disparition de cette recette en 2021 est intégralement compensée par le transfert de 23 Md€ de TVA qui vient de se substituer à la totalité de la TH RP auparavant perçue par les collectivités. Par ailleurs, le rendement de la TH RP a baissé de 3,5 Md€ entre 2020 et 2021 avec la poursuite de cette réforme : seuls 4,9 Md€ sur les 8,4 Md€ abondent donc en 2021 le budget de l’État qui subit ainsi une perte nette de 3,5 Md€.
+- **Source** : Ministère de l’économie, des finances et de la relance *En 2020, les collectivités territoriales percevaient encore 8,4 Md€ de taxe d’habitation sur les résidences principales : la disparition de cette recette en 2021 est intégralement compensée par le transfert de 23 Md€ de TVA qui vient de se substituer à la totalité de la TH RP auparavant perçue par les collectivités. Par ailleurs, le rendement de la TH RP a baissé de 3,5 Md€ entre 2020 et 2021 avec la poursuite de cette réforme : seuls 4,9 Md€ sur les 8,4 Md€ abondent donc en 2021 le budget de l’État qui subit ainsi une perte nette de 3,5 Md€.
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 51 -->
@@ -1257,31 +1233,27 @@ Enfin, un décret29 en 2020 avait aussi permis de réduire de six mois à trois 
 
 ### Annexe n° 3 : L’impôt sur le revenu
 
-##### Tableau n° 13 : prévision et exécution de l’impôt sur le revenu en 2021 (Md€)
-
 <!-- tableau id=p054-t235 pages=54 -->
-Tableau n° 13 : prévision et exécution de l’impôt sur le revenu en 2021 (Md€)
+- **Titre** : Tableau n° 13 : prévision et exécution de l’impôt sur le revenu en 2021 (Md€)
 
 | Exéc. 2020 | PLF 2021 | LFI 2021 | LFR I | LFR II | Exéc. 2021 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart › 2021 › /2020 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 74,0 | 74,9 | 73,3 | 76,3 | 77,0 | 78,7 | 5,4 | 7 % | 1,6 | 2 % | 4,6 | 6 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-##### Tableau n° 14 : décomposition de l’évolution de l’impôt sur le revenu en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p054-t356 pages=54 -->
-Tableau n° 14 : décomposition de l’évolution de l’impôt sur le revenu en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 14 : décomposition de l’évolution de l’impôt sur le revenu en 2021 en prévision et en exécution (Md€)
 
 | IR | 2020 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2021 | 73,2* | -0,4 | 0,5 | 0,5 |  | 73,3 |
 | Exécution | 74,0 | 4,4 | 0,3 | 0,3 | - | 78,7 |
 | Écart | 0,8 | 4,8 | -0,2 | -0,2 | - | 5,4 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+<!-- /tableau -->
 
 Tel que prévu en LFI 2021, le rendement de l’impôt sur le revenu devait être stable entre 2020 et 2021. Cette évolution reposait sur une croissance spontanée de l’IR net légèrement négative : elle avait en effet été revue en forte baisse pendant les débats parlementaires du projet de loi de finances pour 2021, afin de tenir compte d’un scénario macroéconomique dégradé prévoyant une croissance modérée de l’évolution de la masse salariale. La prévision de masse salariale sous-jacente à ce nouveau scénario macroéconomique n’avait pas été rendue publique. En contrepartie de cette évolution spontanée dégradée, la disparition du CITE devait améliorer le rendement net de l’IR de +0,6 Md€.
 
@@ -1298,10 +1270,8 @@ L’effet des mesures nouvelles sur les recettes d’IR net n’est plus que de 
 
 Au total, les principales mesures nouvelles sont donc les suivantes :
 
-##### Tableau n° 15 : mesures nouvelles relatives à l’IR net en 2021 (Md€)
-
 <!-- tableau id=p055-t476 pages=55 -->
-Tableau n° 15 :  mesures nouvelles relatives à l’IR net en 2021 (Md€)
+- **Titre** : Tableau n° 15 :  mesures nouvelles relatives à l’IR net en 2021 (Md€)
 
 |  | Mesures | Montant |
 | --- | --- | --- |
@@ -1311,9 +1281,9 @@ Tableau n° 15 :  mesures nouvelles relatives à l’IR net en 2021 (Md€)
 | Impact de la réforme du barème de l’IR |  | -0,4 |
 | Disparition du CICE |  | 0,2 |
 | Total |  | 0,3 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 En tenant compte de ces mesures nouvelles, l’IR a crû spontanément de 5,9 % (+4,4 Md€), un peu moins vite que le PIB (7,9 % en valeur) mais bien plus rapidement que la masse salariale 2021 soumise à cotisations sociales (+3,8 %30).
 
@@ -1377,31 +1347,27 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ### Annexe n° 4 : L’impôt sur les sociétés
 
-##### Tableau n° 16 : prévision et exécution de l’impôt sur les sociétés en 2021 (Md€)
-
 <!-- tableau id=p058-t230 pages=58 -->
-Tableau n° 16 :  prévision et exécution de l’impôt sur les sociétés en 2021 (Md€)
+- **Titre** : Tableau n° 16 :  prévision et exécution de l’impôt sur les sociétés en 2021 (Md€)
 
 | Exéc. 2020 | PLF 2021 | LFI 2021 | LFR I | LFR II | Exéc. 2021 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart En 2021/202 % 0 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 36,3 | 37,8 | 31,0 | 25,2 | 36,4 | 46,3 | 15,4 | 50% | 9,9 | 27% | 10,0 | 27% |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-##### Tableau n° 17 : décomposition de l’évolution de l’impôt sur les sociétés en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p058-t349 pages=58 -->
-Tableau n° 17 :  décomposition de l’évolution de l’impôt sur les sociétés en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 17 :  décomposition de l’évolution de l’impôt sur les sociétés en 2021 en prévision et en exécution (Md€)
 
 | IR | 2020 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2021 | 32,7* | 2,7 | -4,4 | -4,4 |  | 31,0 |
 | Exécution | 36,3 | 13,1 | -3,1 | -3,2 |  | 46,3 |
 | Écart | 3,6 | 10,4 | 1,3 | 1,2 |  | 15,3 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+<!-- /tableau -->
 
 La LFI pour 2021 anticipait une baisse de 1,7 Md€ des recettes de l’impôt sur les sociétés par rapport à l’évaluation de LFR IV pour 2020 alors que le PLF 2021 prévoyait une hausse de 7,9 Md€ sur la base de prévisions d’évolution de bénéfice fiscal en 2020 et en 2021 respectivement de -24 % et +31,5 %. Les hypothèses de croissance du bénéfice fiscal sous-jacente à la LFI n’ont pas été rendues publiques. En tout état de cause, l’évolution spontanée, initialement prévue à 31,4 % en PLF 2021 a été abaissée à 7 % environ en LFI 2021. Elle était négative en LFR I (-9 %) avant d’être relevée à +10 % en LFR II, en retenant une prévision de bénéfice fiscal 2021 de +11,5 % et sur la base des encaissements et des données déclaratives qui indiquaient une évolution du bénéfice fiscal de -14,6 % entre 2020 et 2021.
 
@@ -1425,10 +1391,8 @@ Enfin, la loi du 6 août 2015 pour la croissance, l’activité et l’égalité
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-##### Tableau n° 18 : mesures nouvelles à l’impôt sur les sociétés (Md€)
-
 <!-- tableau id=p060-t187 pages=60 -->
-Tableau n° 18 : mesures nouvelles à l’impôt sur les sociétés (Md€)
+- **Titre** : Tableau n° 18 : mesures nouvelles à l’impôt sur les sociétés (Md€)
 
 |  | Mesure nouvelle | Montant |
 | --- | --- | --- |
@@ -1441,19 +1405,17 @@ Tableau n° 18 : mesures nouvelles à l’impôt sur les sociétés (Md€)
 | Crédit d’impôt bailleurs |  | -0,1 |
 | Autres |  | -0,1 |
 | Total |  | -3,2 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Le rendement de l’IS a pu aussi être affecté par deux facteurs non recensés dans les mesures nouvelles mais jouant en sens contraire. D’une part, le coût des imputations de CIR diminue de -0,8 Md€ car les entreprises n’ont pu, lors de la liquidation en 2021 de leur IS 2020 imputer des montants importants de crédits d’impôts sur leurs versements de solde. L’IS au titre de 2020 liquidé en 2021 est en effet très faible en raison de la chute du bénéfice fiscal en 2020 (-14,6 %). En contrepartie, une restitution individuelle exceptionnelle de report en arrière de déficit ampute de 0,8 Md€ les recettes d’IS net.
 
 <!-- p. 61 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 61 -->
 
-##### Tableau n° 19 : imputations et restitutions de CICE et de CIR sur l’IS entre 2020 et 2021 (Md€)
-
 <!-- tableau id=p061-t202 pages=61 -->
-Tableau n° 19 :  imputations et restitutions de CICE et de CIR sur l’IS entre 2020 et 2021 (Md€)
+- **Titre** : Tableau n° 19 :  imputations et restitutions de CICE et de CIR sur l’IS entre 2020 et 2021 (Md€)
 
 |  | Exécution 2020 | Exécution 2021 |
 | --- | --- | --- |
@@ -1463,9 +1425,9 @@ Tableau n° 19 :  imputations et restitutions de CICE et de CIR sur l’IS entre
 | › Imputations | 3,0 | 2,1 |
 | › Restitutions | 4,9 | 4,5 |
 | CIR | 7,8 | 6,6 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Enfin, des effets comportementaux, difficiles à identifier et à chiffrer, ont également pu influer sur les recettes d’IS en 2021.
 
@@ -1569,31 +1531,27 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ### Annexe n° 5 : La TICPE
 
-##### Tableau n° 20 : prévision et exécution de la TICPE en 2021 (Md€)
-
 <!-- tableau id=p064-t222 pages=64 -->
-Tableau n° 20 : prévision et exécution de la TICPE en 2021 (Md€)
+- **Titre** : Tableau n° 20 : prévision et exécution de la TICPE en 2021 (Md€)
 
 | Exéc. 2020 | PLF 2021 | LFI 2021 | LFR I | LFR II | Exéc. 2021 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart › 2021/ › 2020 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 6,9 | 18,3 | 17,1 | 17,0 | 17,5 | 18,3 | 1,3 | 7 % | 0,9 | 5 % | 11,5 | 167% |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-##### Tableau n° 21 : décomposition de l’évolution de la TICPE en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p064-t349 pages=64 -->
-Tableau n° 21 : décomposition de l’évolution de la TICPE en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 21 : décomposition de l’évolution de la TICPE en 2021 en prévision et en exécution (Md€)
 
 | IR | 2020 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2021 | 6,4 | 1,6 | 9,1 | 2,0 | 7,1 | 17,1 |
 | Exécution | 6,9 | 2,6 | 8,9 | 1,6 | 7,3 | 18,3 |
 | Écart | 0,5 | 1,0 | -0,2 | -0,4 | 0,2 | 1,3 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+<!-- /tableau -->
 
 Selon la LFI 2021, la TICPE (part État) devait augmenter de 10,7 Md€, sous l’effet cumulé :
 
@@ -1608,19 +1566,17 @@ Au cours de l’année 2021, la prévision de TICPE État a ensuite été revue 
 
 L’impact des mesures nouvelles a été révisé de +0,2 Md€ pour s’établir à +8,9 Md€, principalement en raison de la diminution plus forte des transferts à l’AFITF et aux collectivités locales (0,6 Md€ de moindres transferts entre la LFI et l’exécution, soit une diminution totale des transferts entre 2020 et 2021 de 1,7 Md€). En contrepartie, la LFR I pour 2021 a décalé la mesure de hausse de TICPE sur le GNR à horizon 2023 (-0,5 Md€, hors effet retour de +0,2 Md€ sur l’IR et l’IS). La réaffectation à l’État de la part auparavant reversée au CAS « Transition énergétique » s’établit finalement à 7,4 Md€ : le montant inscrit en mesures nouvelles correspond cependant par convention au montant 2020 affecté au CAS TE, soit 6,8 Md€.
 
-##### Tableau n° 22 : mesures nouvelles et de transfert de TICPE en 2021 (Md€)
-
 <!-- tableau id=p065-t385 pages=65 -->
-Tableau n° 22 :  mesures nouvelles et de transfert de TICPE en 2021 (Md€)
+- **Titre** : Tableau n° 22 :  mesures nouvelles et de transfert de TICPE en 2021 (Md€)
 
 |  | Mesure › Rebudgétisation de la TICPE affectée au CAS TE | Montant › 6,8, |
 | --- | --- | --- |
 | Transferts | Ajustement de la TICPE affectée à l’AFIFT et aux collectivités locales | 1,7 |
 |  | Contrecoup de la trimestrialisation en 2020 des remboursements de TICPE | 0,3 |
 |  | Total | 8,9 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Une fois les mesures nouvelles et de transfert de +8,9 Md€ neutralisées, l’augmentation spontanée de la TICPE État en exécution est de +2,6 Md€ (+38,0 %) soit une augmentation très supérieure à celle du PIB (7,0 % en volume). L’augmentation du produit net de TICPE se décompose entre une très forte croissance spontanée de l’impôt brut (+30,0 %), et une évolution spontanée modérée des remboursements et dégrèvements (+ 6,6 %).
 
@@ -1693,10 +1649,8 @@ Source : documents budgétaires – synthèse Cour des comptes
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-##### Tableau n° 23 : décomposition de l’évolution de la TICPE
-
 <!-- tableau id=p068-t187 pages=68 -->
-Tableau n° 23 :  décomposition de l’évolution de la TICPE
+- **Titre** : Tableau n° 23 :  décomposition de l’évolution de la TICPE
 
 | (a) TICPE brute totale Transferts aux collectivités (b) territoriales Transfert CAS "Transition ( c) énergétique" (d) Transfert à l'AFIFT Transfert Ile-de -France ( e) Mobilités (g) TICPE brute État dont rattachement à 2021 d'une recette 2020 sur (f) compte d'attente Rattachement à 2022 d'une recette 2021 sur compte d'attente (h) R&D de TICPE dont impact de la (i) trimestrialisation (j) dont autres | + | Exécution › 2020 › 28,6 32,3 13% 11,2 10,9 6,8 0,0 1,6 1,3 0,0 0,0 9,1 20,2 0,0 0,4 0,2 2,2 1,9 0,3 0,0 1,9 1,9 | 28,6 32,3 13% 11,2 10,9 6,8 0,0 1,6 1,3 0,0 0,0 9,1 20,2 0,0 0,4 0,2 2,2 1,9 0,3 0,0 1,9 1,9 | Exécution › 2021 › 28,6 32,3 13% 11,2 10,9 6,8 0,0 1,6 1,3 0,0 0,0 9,1 20,2 0,0 0,4 0,2 2,2 1,9 0,3 0,0 1,9 1,9 | évolution › 28,6 32,3 13% 11,2 10,9 6,8 0,0 1,6 1,3 0,0 0,0 9,1 20,2 0,0 0,4 0,2 2,2 1,9 0,3 0,0 1,9 1,9 |
 | --- | --- | --- | --- | --- | --- |
@@ -1710,7 +1664,7 @@ Tableau n° 23 :  décomposition de l’évolution de la TICPE
 | (n) |  | 6,9 |  | 9,4 | 38 % |
 | (o ) | TICPE nette État hors mesures et hors effets transitoires (n)-(f)+(i) | 7,6 | 9,2 |  | 21 % |
 
-* l'évolution de la TICPE nette État hors mesures nouvelles et de transferts
+- **Note** : * l'évolution de la TICPE nette État hors mesures nouvelles et de transferts
 <!-- /tableau -->
 
 est l'évolution spontanée de la TICPE
@@ -1720,31 +1674,27 @@ est l'évolution spontanée de la TICPE
 
 ### Annexe n° 6 : La TVA
 
-##### Tableau n° 24 : prévision et exécution de la TVA en 2021 (Md€)
-
 <!-- tableau id=p069-t226 pages=69 -->
-Tableau n° 24 : prévision et exécution de la TVA en 2021 (Md€)
+- **Titre** : Tableau n° 24 : prévision et exécution de la TVA en 2021 (Md€)
 
 | Exéc. 2020 | PLF 2021 | LFI 2021 | LFR I |  | LFR II |  | Exéc. 2021 | Écart à la LFI | En % | Écart à la LFR2 | Écart En 2021 % /2020 |  | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 113,8 | 89,0 | 85,5 |  | 89,5 |  | 92,0 | 95,5 | 10,0 | 12% | 3,5 | 4% | -18,2 | -16 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-##### Tableau n° 25 : décomposition de l’évolution de la TVA en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p069-t345 pages=69 -->
-Tableau n° 25 : décomposition de l’évolution de la TVA en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 25 : décomposition de l’évolution de la TVA en 2021 en prévision et en exécution (Md€)
 
 | IR | 2020 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2021 | 112,0* | 6,9 | -33,4 | -0,2 | -33,2 | 85,5 |
 | Exécution | 113,8 | 16,4 | -34,7 | -0,1 | -34,6 | 95,5 |
 | Écart | 1,7 | 9,5 | -1,3 | 0,1 | -1,4 | 10,0 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+<!-- /tableau -->
 
 La LFI 2021 prévoyait une diminution de - 26,5 Md€ des recettes de TVA en 2021 par rapport à la prévision de LFR pour 2020, principalement liée :
 
@@ -1763,10 +1713,8 @@ L’évolution spontanée est beaucoup plus élevée qu’anticipé initialement
 
 Avec ce transfert supplémentaire, le total des mesures nouvelles, de périmètre et de transfert s’élève donc au final à -34,7 Md€.
 
-##### Tableau n° 26 : mesures nouvelles et de transfert relatives à la TVA en 2021 (Md€)
-
 <!-- tableau id=p070-t310 pages=70 -->
-Tableau n° 26 : mesures nouvelles et de transfert relatives à la TVA en 2021 (Md€)
+- **Titre** : Tableau n° 26 : mesures nouvelles et de transfert relatives à la TVA en 2021 (Md€)
 
 |  | Mesure | Montant |
 | --- | --- | --- |
@@ -1775,9 +1723,9 @@ Tableau n° 26 : mesures nouvelles et de transfert relatives à la TVA en 2021 (
 | Ajustement des transferts de TVA à la Sécurité Sociale en LFR II 2021 |  | -1,4 |
 | Autres |  | -0,3 |
 | Total |  | -34,7 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Un transfert de 9,8 Md€ compense tout d’abord tout le manque à gagner pour les régions de la baisse des impôts de production mise en œuvre dans le cadre du Plan de Relance. En 2021, le montant de TVA transféré était égal au produit de la CVAE perçu par les régions en 2020. À compter de 2022, cette fraction est calculée en appliquant aux recettes nettes de TVA de l’année en cours, un taux correspondant au rapport entre : d’une part le produit de la CVAE perçu par les régions en 2020, et d’autre part les recettes nettes de TVA de l’année 2021. La fraction de TVA affectée aux régions est versée par douzièmes à partir du compte d’avances aux collectivités territoriales. Aucune clause de garantie n’est toutefois prévue pour cette part.
 
@@ -1847,10 +1795,8 @@ Source : ministère de l’économie, des finances et de la relance, traitement 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-##### Tableau n° 27 : sous-jacents à la TVA
-
 <!-- tableau id=p074-t186 pages=74 -->
-Tableau n° 27 : sous-jacents à la TVA
+- **Titre** : Tableau n° 27 : sous-jacents à la TVA
 
 |  | LFI 2021 | Exécution 2021 |
 | --- | --- | --- |
@@ -1858,9 +1804,9 @@ Tableau n° 27 : sous-jacents à la TVA
 | › dont croissance des emplois taxables hors effets de structure | \+6,2 % | \+9,1 % |
 | ›› Effets de structure | 0 % | 1,6 % |
 | › dont « inexpliqué » par le modèle utilisé | \+0,6 % | \+4,0 % |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 ##### Graphique n° 18 : recettes budgétaires de TVA (Md€)
 
@@ -1902,31 +1848,27 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ### Annexe n° 7 : Les autres recettes fiscales
 
-##### Tableau n° 28 : prévision et exécution des autres recettes fiscales en 2021 (Md€)
-
 <!-- tableau id=p075-t238 pages=75 -->
-Tableau n° 28 : prévision et exécution des autres recettes fiscales en 2021 (Md€)
+- **Titre** : Tableau n° 28 : prévision et exécution des autres recettes fiscales en 2021 (Md€)
 
 | Exéc. › 2020 | PLF › 2021 | LFI › 2021 | LFR › I | LFR › II | Exéc. Écart à En % › 2021 | Exéc. Écart à En % › la LFI |  | Écart En à la % LFR2 |  | Écart 2021 › /2020 | En % › /2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25,0 | 51,2 | 51,1 | 51,1 | 54,8 | 56,9 | 5,8 | 11% | 2,1 | 4 % | 31,9 | 128% |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-##### Tableau n° 29 : décomposition de l’évolution des autres recettes fiscales nettes en 2021 en prévision et en exécution (Md€)
-
 <!-- tableau id=p075-t360 pages=75 -->
-Tableau n° 29 : décomposition de l’évolution des autres recettes fiscales nettes en 2021 en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 29 : décomposition de l’évolution des autres recettes fiscales nettes en 2021 en prévision et en exécution (Md€)
 
 | IR | 2020 | Évolution spontanée | Total mesures | Dont mesures nouvelles | Dont mesures de périmètre et de transfert | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2021 | 24,8 | 3,9 | 22,4 | 2,3 | 20,1 | 51,1 |
 | Exécution | 25,0 | 9,5 | 22,4 | 2,5 | 19,9 | 56,9 |
 | Écart | 0,1 | 5,6 | - | 0,2 | -0,2 | 5,8 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR IV pour 2020
+<!-- /tableau -->
 
 Les autres recettes fiscales devaient s’élever en 2021 à 51,1 Md€ selon la prévision de la LFI 2021. En effet, elles devaient augmenter sous l’effet d’une évolution spontanée dynamique (+15,6 %) mais aussi d’importants transferts :
 
@@ -1950,10 +1892,8 @@ En revanche, les recettes des taxes intérieures sur les consommations finales d
 <!-- p. 77 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 77 -->
 
-##### Tableau n° 30 : impôts dont le produit a été touché par la crise sanitaire (en Md€ sauf indication contraire)
-
 <!-- tableau id=p077-t210 pages=77 -->
-Tableau n° 30 : impôts dont le produit a été touché par la crise sanitaire (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 30 : impôts dont le produit a été touché par la crise sanitaire (en Md€ sauf indication contraire)
 
 | Libellé | 2020 | 2021 | Évolution › En Md€ | Évolution › En % |
 | --- | --- | --- | --- | --- |
@@ -1964,16 +1904,14 @@ Tableau n° 30 : impôts dont le produit a été touché par la crise sanitaire 
 | Produits des jeux exploités par La Française des jeux (hors paris sportifs) | 2,1 | 2,7 | 0,6 | 28,8 % |
 | Prélèvements sur le produit des jeux dans les casinos | 0,5 | 0,4 | -0,1 | -18,9 % |
 | Total | 16,1 | 18,9 | 2,8 | 17,7 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 La hausse des autres recettes fiscales brutes s’explique aussi par la croissance spontanée forte de plusieurs impôts qui avaient semblé pourtant peu pénalisés en 2020 par la crise sanitaire.
 
-##### Tableau n° 31 : produit des impôts non affectés en 2020 par la crise sanitaire (en Md€ sauf indication contraire)
-
 <!-- tableau id=p077-t540 pages=77 -->
-Tableau n° 31 : produit des impôts non affectés en 2020 par la crise sanitaire (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 31 : produit des impôts non affectés en 2020 par la crise sanitaire (en Md€ sauf indication contraire)
 
 |  | 2020 | 2021 | Évolution › Md€ | Évolution › % |
 | --- | --- | --- | --- | --- |
@@ -1982,9 +1920,9 @@ Tableau n° 31 : produit des impôts non affectés en 2020 par la crise sanitair
 | Droits de donation | 2,5 | 3,9 | 1,4 | 55,8 % |
 | Droits de succession | 12,6 | 14,8 | 2,2 | 17,3 % |
 | Total | 27,9 | 32,6 | 4,7 | 16,8 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 L’impôt sur la fortune immobilière, qui repose sur la valeur des biens immobiliers des assujettis au 1er janvier 2021 est assez stable entre 2020 et 2021. Le prélèvement de solidarité, assis sur les revenus et plus-values du capital a en revanche progressé, de même que les droits de mutation à titre gratuit, particulièrement dynamiques. En tenant compte de l’impact de la réforme des crédits de paiement accordés par l’État qui pèse sur les recettes des successions à hauteur de - 0.3 Md€, les évolutions spontanées de ces deux impôts sont respectivement, de +55,8 % pour les donations et de +19,4 % pour les successions, contrecoup du ralentissement dans le traitement des dossiers en 2020 compte-tenu des confinements successifs. Une partie des recettes s’explique également par la croissance des prix de l’immobilier et par quelques opérations exceptionnelles
 
@@ -1993,10 +1931,8 @@ L’impôt sur la fortune immobilière, qui repose sur la valeur des biens immob
 
 Enfin, les remboursements et dégrèvements d’impôts d’État diminuent sous l’effet de la baisse des remboursements opérés dans le cadre du contentieux de série Précompte (diminution de son coût de 1,4 Md€). Les intérêts moratoires versés dans le cadre du contentieux OPCVM ont également diminué, de 0,2 Md€. Enfin, un contentieux individuel avait accru de 0,5 Md€ les intérêts moratoires versés en 2020 et implique un contrecoup du même montant en 2021.
 
-##### Tableau n° 32 : autres recettes fiscales nettes (en Md€ sauf indication contraire)
-
 <!-- tableau id=p078-t418 pages=78 -->
-Tableau n° 32 : autres recettes fiscales nettes (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 32 : autres recettes fiscales nettes (en Md€ sauf indication contraire)
 
 |  | 2020 | 2021 | Évolution › Md€ | Évolution › % |
 | --- | --- | --- | --- | --- |
@@ -2004,9 +1940,9 @@ Tableau n° 32 : autres recettes fiscales nettes (en Md€ sauf indication contr
 | Remboursements et dégrèvement des autres impôts d'État (2) | 10,0 | 8,1 | -2,0 | -19,8 % |
 | Remboursements et dégrèvement d'impôts locaux (3) | 22,9 | 8,1 | -14,8 | -64,7 % |
 | Autres recettes fiscales nettes = (1) - (2) - (3) | 25,0 | 56,9 | 31,9 | \+127,8 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Note bene : les remboursements et dégrèvements d’impôts d’État excluent les remboursements et dégrèvements sur la TVA, l’IR, l’IS et la TICPE.
 

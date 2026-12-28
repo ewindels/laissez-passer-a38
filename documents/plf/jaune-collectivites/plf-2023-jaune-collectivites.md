@@ -528,7 +528,7 @@ PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 Deux sous-ensembles de ressources fiscales peuvent être identifiés :
 
 <!-- tableau id=p017-t142 pages=17 -->
-o La fiscalité directe locale est constituée de dix taxes, dont le produit s’est élevé à 65,5 Md€ en 2021 :
+- **Titre** : o La fiscalité directe locale est constituée de dix taxes, dont le produit s’est élevé à 65,5 Md€ en 2021 :
 
 | Année 2021 | Ensemble des collectivités |
 | --- | --- |
@@ -612,7 +612,7 @@ PLF 2023
 Transferts financiers de l’État aux collectivités territoriales
 
 <!-- tableau id=p020-t102 pages=20 -->
-PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
+- **Titre** : PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
 |  |
 | --- |
@@ -854,7 +854,7 @@ PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 ###### et des difficultés de trésorerie par strate de collectivités
 
 <!-- tableau id=p028-t174 pages=28 -->
-Sont identifiées en risque de trésorerie (trésorerie nette estimée après remboursement des crédits de trésorerie négative) les collectivités suivantes :
+- **Titre** : Sont identifiées en risque de trésorerie (trésorerie nette estimée après remboursement des crédits de trésorerie négative) les collectivités suivantes :
 
 |  | Nombre de collectivités en situation en risque de trésorerie au 30 août 2021 | Nombre de collectivités en situation en risque de trésorerie au 30 août 2022 |
 | --- | --- | --- |
@@ -1017,7 +1017,7 @@ Enfin, des reprises financières ont été appliquées pour les collectivités d
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales 33 -->
 
 <!-- tableau id=p033-t092 pages=33 -->
-PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
+- **Titre** : PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022
 
 |  | en M€ | 2018 2019 |
 | --- | --- | --- |
@@ -1604,7 +1604,7 @@ Source : PLF pour 2023
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 61 -->
 
 <!-- tableau id=p061-t109 pages=61 -->
-AE=CP ; en M€ LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023
+- **Titre** : AE=CP ; en M€ LFI 2012 LFI 2013 LFI 2014 LFI 2015 LFI 2016 LFI 2017 LFI 2018 LFI 2019 LFI 2020 LFI 2021 LFI 2022 PLF 2023
 
 | Dotation globale de fonctionnement (DGF) Dotation spéciale instituteur (DSI) Compensation de pertes de base de taxe professionnelle et de redevances des mines des communes et de leurs groupements Fonds de compensation pour la TVA (FCTVA) Compensations d'exonérations relatives à la fiscalité locale Dotation pour transferts de compensations d'exonérations de fiscalité directe locale (« dot. carrée ») › Prélèvement sur les recettes de l'État au titre de la Dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) › Dotation élu local (DEL) Prélèvement sur les recettes de l'Etat au profit de la collectivité territoriale de Corse et des départements de Corse Fonds de mobilisation départementale pour l'insertion (FMDI) Dotation départementale d'équipement des collèges (DDEC) Dotation régionale d'équipement scolaire (DRES) Dotation globale de construction et d'équipement scolaire (DGCES) | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 447 370 292 193 163 51 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 | 41390 41505 40121 36607 33222 30860 26960 26948 26847 26758 26 798 26 612 24 22 21 19 17 15 13 11 8 7 6 5 59 52 25 25 74 74 74 74 50 50 50 50 5507 5627 5769 5961 6047 5524 5612 5649 6000 6546 6 500 6 700 1847 1831 1751 1826 1637 2053 2079 2310 2669 540 581 598 875 814 744 655 629 536 530 500 451 413 388 362 › 65 65 65 65 65 65 65 65 93 101 101 109 41 41 41 41 41 41 41 41 63 63 57 43 500 500 500 500 500 500 500 492 467 466 440 434 326 326 326 326 326 326 326 326 326 326 326 326 661 661 661 661 661 661 661 661 661 661 661 661 3 3 3 3 3 3 3 3 3 3 3 3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2328,7 +2328,7 @@ Source : Direction du Budget
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 2 : SYNTHÈSE ET ÉVOLUTION DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS 92 -->
 
 <!-- tableau id=p092-t139 pages=92 -->
-Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
+- **Titre** : Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
 
 | Evolution de la fiscalité transférée en exécution | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2788,7 +2788,7 @@ urbaine (DPU)
 Fonds départemental de péréquation de la taxe professionnelle
 
 <!-- tableau id=p116-t391 pages=116 -->
-(FDPTP)
+- **Titre** : (FDPTP)
 
 |  |  |
 | --- | --- |
@@ -3261,7 +3261,7 @@ Cependant, toutes les taxes et impositions versées à ces bénéficiaires ne do
 Impôts
 
 <!-- tableau id=p137-t514 pages=137 -->
-Mise en recouvrement Majoration
+- **Titre** : Mise en recouvrement Majoration
 
 | 31 août 15 octobre Taxes foncières | 31 août 15 octobre Taxes foncières | 31 août 15 octobre Taxes foncières |
 | --- | --- | --- |
@@ -3433,10 +3433,8 @@ Source : Direction du Budget Note : Les résultats 2010 et 2020 sont atypiques e
 
 ### Annexe 2. Descriptifs des compensations d’exonérations et dotations de compensations d’exonérations.
 
-#### 1. Description des compensations d’exonérations et des dotations de compensations d’exonérations
-
 <!-- tableau id=p145-t175 pages=145 -->
-\1. Description des compensations d’exonérations et des dotations de compensations d’exonérations
+- **Titre** : 1. Description des compensations d’exonérations et des dotations de compensations d’exonérations
 
 | Compensations versées au titre de l'exonération | Compensations versées au titre de l'exonération | Compensations versées au titre de l'exonération | Modes d'évolution | Références juridiques | Modalités de calcul de la compensation | Collectivités bénéficiaires |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3472,7 +3470,7 @@ le taux 2205) évoluant chaque année selon le taux de
 EPCI
 
 <!-- tableau id=p145-t584 pages=145 -->
-croissance de la DGF
+- **Titre** : croissance de la DGF
 
 |  |  |  |
 | --- | --- | --- |
@@ -3506,7 +3504,7 @@ Source : Direction du Budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p146-t109 pages=146 -->
-Compensations versées au titre de l'exonération
+- **Titre** : Compensations versées au titre de l'exonération
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3533,7 +3531,7 @@ TP/CET) Source : Direction du Budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p147-t109 pages=147 -->
-Dotations de compensations d'anciennes compensations d'exonération
+- **Titre** : Dotations de compensations d'anciennes compensations d'exonération
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3568,7 +3566,7 @@ DEGREVEMENTS
 Allègements fiscaux
 
 <!-- tableau id=p148-t161 pages=148 -->
-Bénéficiaires Dispositifs
+- **Titre** : Bénéficiaires Dispositifs
 
 | Taxe professionnelle / Contribution économique territoriale | Plafonnement en fonction de la Valeur Ajoutée (PVA) | Art 1647 B sexies du Code Général des Impôts | Personnes physiques et morales | Le Plafonnement en fonction de la Valeur Ajoutée de la Contribution Economique Territoriale se substitue au PVA de la Taxe Professionnelle à/c de 2010. L'esprit du dispositif reste identique (seuil de plafonnement à 3% de la valeur ajoutée) et vise à adapter le montant de la contribution aux capacités contributives des contribuables. |
 | --- | --- | --- | --- | --- |
@@ -3591,7 +3589,7 @@ DEGREVEMENTS
 Allègements fiscaux
 
 <!-- tableau id=p149-t137 pages=149 -->
-Bénéficiaires Dispositifs
+- **Titre** : Bénéficiaires Dispositifs
 
 | Taxes foncières | Dégrèvement partiel de la taxe foncière sur les propriétés non bâties pour les pertes de recoltes | Art 1398 du Code Général des Impôts | Propriétaires fonciers | Dégrèvement accordé sur réclamation, en cas de pertes de récoltes ou de pertes de betails. |
 | --- | --- | --- | --- | --- |
@@ -3861,10 +3859,8 @@ Le tableau suivant dresse la liste des délibérations relatives à la fiscalit�
 
 ### Annexe 4. Les dotations de l’État aux collectivités territoriales (périmètre : PLF pour 2023)
 
-#### 1. Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
-
 <!-- tableau id=p157-t178 pages=157 -->
-\1. Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
+- **Titre** : 1. Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
 
 | Dotation globale de fonctionnement (DGF) |
 | --- |
@@ -4365,10 +4361,8 @@ Principales évolutions proposées dans le PLF pour 2023 Aucune évolution propo
 | PSR exceptionnels de soutien aux collectivités intervenus dans le cadre de la crise sanitaire et |
 <!-- /tableau -->
 
-###### du plan de relance
-
 <!-- tableau id=p166-t522 pages=166 -->
-du plan de relance
+- **Titre** : du plan de relance
 
 | Soutien exceptionnel de l'Etat au profit des collectivités du bloc communal | Soutien exceptionnel de l'Etat au profit des collectivités du bloc communal |
 | --- | --- |
@@ -4478,10 +4472,8 @@ du plan de relance
 <!-- p. 169 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 169 -->
 
-#### 2. La mission « Relations avec les collectivités territoriales Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements
-
 <!-- tableau id=p169-t145 pages=169 -->
-\2. La mission « Relations avec les collectivités territoriales Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements
+- **Titre** : 2. La mission « Relations avec les collectivités territoriales Programme 119 : Concours financiers aux collectivités territoriales et à leurs groupements
 
 | Dotation d’équipement des territoires ruraux (DETR) Montant PLF 2023 1 Md€ (AE) - 906 M€ (CP) Montant LFI 2022 1 Md€ (AE) - 902 M€ (CP) Montant Exécution 2021 931 M€ (AE) - 831 M€ (CP) Références juridiques Articles L. 2334-32 et s. et L. 5211-23 du CGCT. Principales caractéristiques Programme 119 "Concours financiers aux collectivités territoriales et à leurs groupements " Date de création 2011 Catégorie Dotation d'investissement Objet Soutenir les dépenses d'investissement local en milieu rural. Bénéficiaires Communes et EPCI À titre principal : - Les EPCI à fiscalité propre dans les départements de métropole qui ne forment pas un ensemble de plus de 75 000 habitants d'un seul tenant et sans enclave autour d'une ou de plusieurs communes centre de plus de 20 000 habitants, en prenant en compte la population issue du dernier recensement ; - Les EPCI à fiscalité propre dans les DOM et le Département de Mayotte qui ne forment pas un ensemble de plus de 150 000 habitants d'un seul tenant et sans enclave autour d'une ou de plusieurs communes centres de plus de 85 000 habitants, en prenant en compte la population issue du dernier recensement. Critères d'éligibilité - Les communes : (i) dont la population n'excède pas 2 000 habitants dans les départements de métropole et 3 500 habitants dans les départements d'outre-mer, (ii) dont la population est supérieure à 2 000 habitants dans les départements de métropole et 3 500 habitants dans les départements d'outre-mer et n'excède pas 20 000 habitants dans les départements de métropole et 35 000 habitants dans les départements d'outre-mer et dont le potentiel financier par habitant est inférieur à 1,3 fois le potentiel financier moyen par habitant de l'ensemble des communes dont la population est supérieure à 2 000 habitants et n'excède pas 20 000 habitants. Modalités de répartition Sélection des projets par le préfet de département. |
 | --- |
@@ -4772,10 +4764,8 @@ du plan de relance
 <!-- p. 175 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 175 -->
 
-###### Programme 122 : Concours spécifiques et administration
-
 <!-- tableau id=p175-t117 pages=175 -->
-Programme 122 : Concours spécifiques et administration
+- **Titre** : Programme 122 : Concours spécifiques et administration
 
 | Subventions exceptionnelles | Subventions exceptionnelles |
 | --- | --- |
@@ -4865,7 +4855,7 @@ Références juridiques Loi du 19 juillet 2021 de finances rectificative pour 20
 Programme 122 "Concours spécifiques et administration " Date de création 2021 Catégorie Dotation d'accompagnement financier Objet Financer les reconstructions nécessires à la suite de la tempête Alex Bénéficiaires Collectivités des Alples Maritimes Critères d'éligibilité Modalités de répartition Modalités d'évolution
 
 <!-- tableau id=p176-t491 pages=176 -->
-Principales évolutions proposées dans le PLF pour 2023 + 38 M€ en CP pour parachever l'alimentation du fonds doté de 150 M€ au total
+- **Titre** : Principales évolutions proposées dans le PLF pour 2023 + 38 M€ en CP pour parachever l'alimentation du fonds doté de 150 M€ au total
 
 | Dotations Outre-mer (DGD + dotations de compensation) |
 | --- |
@@ -4892,10 +4882,8 @@ Principales évolutions proposées dans le PLF pour 2023 + 38 M€ en CP pour pa
 
 ### Annexe 5. Les subventions des ministères versées aux collectivités locales (fiches par missions)
 
-#### 1. La mission « Travail et emploi » Exécution 2021 : 2 Md€ en AE et 1,2 Md€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p177-t194 pages=177 -->
-\1. La mission « Travail et emploi » Exécution 2021 : 2 Md€ en AE et 1,2 Md€  en CP destinés aux collectivités territoriales.
+- **Titre** : 1. La mission « Travail et emploi » Exécution 2021 : 2 Md€ en AE et 1,2 Md€  en CP destinés aux collectivités territoriales.
 
 | Objet de la mission Récapitulatif des crédits en exécution 2021 (CP) | Objet de la mission Récapitulatif des crédits en exécution 2021 (CP) | Objet de la mission Récapitulatif des crédits en exécution 2021 (CP) |
 | --- | --- | --- |
@@ -4922,10 +4910,8 @@ Le plan d’investissement dans les compétences (PIC) renforce l’effort de fo
 <!-- p. 178 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 178 -->
 
-#### 2. La mission « Outre-mer » Exécution 2021 : 678,7 M€ en AE et 476,9 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p178-t143 pages=178 -->
-\2. La mission « Outre-mer » Exécution 2021 : 678,7 M€ en AE et 476,9 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 2. La mission « Outre-mer » Exécution 2021 : 678,7 M€ en AE et 476,9 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -4955,10 +4941,8 @@ L’action 2 « Aide à l’insertion et à la qualification professionnelle » 
 <!-- p. 180 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 180 -->
 
-#### 3. La mission « Economie » Exécution 2021 : 12 M€ en AE et 447,7 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p180-t149 pages=180 -->
-\3. La mission « Economie » Exécution 2021 : 12 M€ en AE et 447,7 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 3. La mission « Economie » Exécution 2021 : 12 M€ en AE et 447,7 M€ en CP destinés aux collectivités territoriales.
 
 |  |  |
 | --- | --- |
@@ -4999,10 +4983,8 @@ Le processus d’attribution des financements de l’État s’effectue en deux 
 <!-- p. 182 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 182 -->
 
-#### 4. La mission « Cohésion des territoires » Exécution 2021 : 448 M€ en AE et 429 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p182-t143 pages=182 -->
-\4. La mission « Cohésion des territoires » Exécution 2021 : 448 M€ en AE et 429 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 4. La mission « Cohésion des territoires » Exécution 2021 : 448 M€ en AE et 429 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5056,10 +5038,8 @@ vulnérables » En 2021, 94.5 M€ en AE et en CP ont été versés aux collecti
 <!-- p. 185 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 185 -->
 
-#### 5. La mission « Écologie, développement et mobilité durables » Exécution 2021 : 572 M€ en AE et 350 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p185-t143 pages=185 -->
-\5. La mission « Écologie, développement et mobilité durables » Exécution 2021 : 572 M€ en AE et 350 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 5. La mission « Écologie, développement et mobilité durables » Exécution 2021 : 572 M€ en AE et 350 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) |
 | --- | --- | --- | --- |
@@ -5091,10 +5071,8 @@ c. Programme 205 « Affaires maritimes » 4,1 M€ en CP destinés à être tran
 <!-- p. 187 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 187 -->
 
-#### 6. La mission « Financement des aides aux collectivités pour l’électrification rurale » Exécution 2021 : 344 M€ en AE et en CP destinés aux collectivités.
-
 <!-- tableau id=p187-t158 pages=187 -->
-\6. La mission « Financement des aides aux collectivités pour l’électrification rurale » Exécution 2021 : 344 M€ en AE et en CP destinés aux collectivités.
+- **Titre** : 6. La mission « Financement des aides aux collectivités pour l’électrification rurale » Exécution 2021 : 344 M€ en AE et en CP destinés aux collectivités.
 
 | Objet de la mission Récapitulatif des crédits en exécution 2021 (CP) | Objet de la mission Récapitulatif des crédits en exécution 2021 (CP) | Objet de la mission Récapitulatif des crédits en exécution 2021 (CP) |
 | --- | --- | --- |
@@ -5187,10 +5165,8 @@ L’État verse des subventions aux écoles supérieures d’art et aux établis
 <!-- p. 192 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 192 -->
 
-#### 9. La mission « Enseignement scolaire » Exécution 2021 : 163 M€ en AE et en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p192-t144 pages=192 -->
-\9. La mission « Enseignement scolaire » Exécution 2021 : 163 M€ en AE et en CP destinés aux collectivités territoriales.
+- **Titre** : 9. La mission « Enseignement scolaire » Exécution 2021 : 163 M€ en AE et en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5249,10 +5225,8 @@ Les crédits versés aux collectivités territoriales par le programme 143 « En
 <!-- p. 195 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 195 -->
 
-#### 10. La mission « Sécurités » Exécution 2021 : 122,6 M€ en AE et 124,8 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p195-t153 pages=195 -->
-\10. La mission « Sécurités » Exécution 2021 : 122,6 M€ en AE et 124,8 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 10. La mission « Sécurités » Exécution 2021 : 122,6 M€ en AE et 124,8 M€ en CP destinés aux collectivités territoriales.
 
 |  |  |
 | --- | --- |
@@ -5298,10 +5272,8 @@ d. Programme 207 « Sécurité et éducation routière » En 2021, les collectiv
 <!-- p. 197 -->
 <!-- entete-page: PLF 2023 Transferts financiers de l’État aux collectivités territoriales PARTIE 5 : ANNEXES 197 -->
 
-#### 11. La mission « Agriculture, alimentation, forêt et affaires rurales » Exécution 2021 : 10,2 M€ en AE et 8,3 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p197-t158 pages=197 -->
-\11. La mission « Agriculture, alimentation, forêt et affaires rurales » Exécution 2021 : 10,2 M€ en AE et 8,3 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 11. La mission « Agriculture, alimentation, forêt et affaires rurales » Exécution 2021 : 10,2 M€ en AE et 8,3 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) | Récapitulatif des crédits en exécution 2021 (CP) |
 | --- | --- | --- | --- | --- |

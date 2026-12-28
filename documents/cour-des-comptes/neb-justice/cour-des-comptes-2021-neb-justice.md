@@ -152,10 +152,8 @@ La mission Justice fait partie des missions prioritaires depuis 2012 et connait 
 
 En 2021, le budget de la mission Justice, hors CAS pensions, est en forte augmentation en CP (+ 8,15 % par rapport à 2020).
 
-###### Tableau n° 1 : Tendanciel en CP de la mission Justice en M€
-
 <!-- tableau id=p007-t399 pages=7 -->
-Tableau n° 1 : Tendanciel en CP de la mission Justice en M€
+- **Titre** : Tableau n° 1 : Tendanciel en CP de la mission Justice en M€
 
 | En CP | LFI 2020 | Mesures de périmètre et de transfert | Tendan-ciel* | Mesures nouvelles | LFI 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -163,9 +161,9 @@ Tableau n° 1 : Tendanciel en CP de la mission Justice en M€
 | CAS pensions | 1 803 | 1,55 | 1 853,55 |  | 1 855,11 |
 | HT2 | 3 650 | -3,74 | 3 762,52 | 351,29 | 4 110,07 |
 | Total mission hors CAS pensions | 7 585 | 10,24 | 7 793,06 | 399,78 | 8 203,08 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI, ministère de la justice et CBCM Note : * la direction du budget indique qu’elle ne partage pas le montant du tendanciel et des mesures nouvelles transmises par le ministère de la justice.
+- **Source** : Cour des comptes d’après LFI, ministère de la justice et CBCM Note : * la direction du budget indique qu’elle ne partage pas le montant du tendanciel et des mesures nouvelles transmises par le ministère de la justice.
+<!-- /tableau -->
 
 #### A - Les mesures de transfert et de périmètre
 
@@ -218,10 +216,8 @@ Sur les crédits HT2, le taux de consommation des AE est de 70,2 % par rapport a
 
 MISSION JUSTICE 11
 
-###### Tableau n° 3 : Crédits HT2 consommés par rapport aux crédits votés en LFI et aux crédits disponibles en M€
-
 <!-- tableau id=p011-t212 pages=11 -->
-Tableau n° 3 : Crédits HT2 consommés par rapport aux crédits votés en LFI et aux crédits disponibles en M€
+- **Titre** : Tableau n° 3 : Crédits HT2 consommés par rapport aux crédits votés en LFI et aux crédits disponibles en M€
 
 |  | LFI AE | CP | Crédits disponibles AE | CP | Crédits consommés AE | CP | d'exécution/LFI AE | Taux CP | d'exécution / disponibles AE | Taux CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -232,9 +228,9 @@ Tableau n° 3 : Crédits HT2 consommés par rapport aux crédits votés en LFI e
 | 310 - Conduite et pilotage de la politique de la justice | 275,09 | 346,58 | 494,73 | 339,00 | 314,73 | 337,26 | 114,41% | 97,31% | 63,62% | 99,49% |
 | 335 - Conseil supérieur de la magistrature | 1,29 | 2,12 | 1,23 | 2,039786 | 0,87457788 | 1,72017817 | 68,02% | 80,96% | 70,85% | 84,33% |
 | Total HT2 | 6 126,00 | 4 110,07 | 5 322,55 | 3 984,34 | 4 299,92 | 3 967,16 | 70,19% | 96,52% | 80,79% | 99,57% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CBCM
+- **Source** : Cour des comptes, d’après données CBCM
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -277,10 +273,8 @@ En très nette baisse, les économies liées aux périodes de confinement de l�
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 4 : surcoûts liés à la crise sanitaire au sein de la mission Justice, en CP, en M€
-
 <!-- tableau id=p014-t200 pages=14 -->
-Tableau n° 4 : surcoûts liés à la crise sanitaire au sein de la mission Justice, en CP, en M€
+- **Titre** : Tableau n° 4 : surcoûts liés à la crise sanitaire au sein de la mission Justice, en CP, en M€
 
 |  | 2020 | 2021 | fiabilité du chiffrage |
 | --- | --- | --- | --- |
@@ -293,9 +287,9 @@ Tableau n° 4 : surcoûts liés à la crise sanitaire au sein de la mission Just
 | Versement d'une prime Covid-19 pour les salariés du SAH | 1,90 |  |  |
 | Dépenses informatiques | 37,21 | 32,46 | forte |
 | Total | 77,09 | 50,95 |  |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: MISSION JUSTICE 15 -->
@@ -444,10 +438,8 @@ L’effectif de la mission Justice s’élevant à 89 461 ETPT (soit un écart d
 <!-- p. 23 -->
 <!-- entete-page: MISSION JUSTICE 23 -->
 
-###### Tableau n° 5 : évolution du plafond d’emplois en ETPT entre 2019 et 2021
-
 <!-- tableau id=p023-t198 pages=23 -->
-Tableau n° 5 :  évolution du plafond d’emplois en ETPT entre 2019 et 2021
+- **Titre** : Tableau n° 5 :  évolution du plafond d’emplois en ETPT entre 2019 et 2021
 
 | en ETPT | 2019 | 2020 | 2021 | Évolution 2021/2020 |
 | --- | --- | --- | --- | --- |
@@ -455,9 +447,9 @@ Tableau n° 5 :  évolution du plafond d’emplois en ETPT entre 2019 et 2021
 | Transferts prévus en gestion | 38 | 36 | 27 | -9 |
 | Exécution du plafond d'emplois | 85 339 | 86 917 | 89 489 | \+2 543 |
 | Écart entre plafond et exécution | -1 113 | -700 | -393 | \+278 |
-<!-- /tableau -->
 
-Source : ministère de la justice – données prévisionnelles pour l’exécution 2021
+- **Source** : ministère de la justice – données prévisionnelles pour l’exécution 2021
+<!-- /tableau -->
 
 ###### Graphique n° 7 : plafond d’emplois et exécution (en ETPT pour la mission)
 
@@ -470,10 +462,8 @@ Le schéma d’emplois de la LFI 2021 prévoyait une hausse de 1 500 ETP. Le dé
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : exécution du schéma d’emplois de 2019 à 2021 (en ETP)
-
 <!-- tableau id=p024-t245 pages=24 -->
-Tableau n° 6 : exécution du schéma d’emplois de 2019 à 2021 (en ETP)
+- **Titre** : Tableau n° 6 : exécution du schéma d’emplois de 2019 à 2021 (en ETP)
 
 |  | Exécution 2019 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- |
@@ -481,9 +471,9 @@ Tableau n° 6 : exécution du schéma d’emplois de 2019 à 2021 (en ETP)
 | dont sorties pour retraite | -1 902 | -1 839 | 2 116 | 1 602 |
 | Entrées | 9 688 | 9 591 | 8 916 | 10 602 |
 | Variation des ETP (entrées moins sorties totales) | 1 086 | 2 419 | 1 500 | 1 901 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 En effet, le schéma d’emploi de la LFI 2021 autorisait un solde de +318 recrutements pour le programme 166 – Justice judiciaire dont 150 au titre de la justice de proximité, volet pénal. En cours de gestion, le schéma d’emploi du programme 166 a été ajusté pour tenir compte des postes notamment obtenus dans le cadre du volet civil de la justice de proximité. Ainsi, la cible a été portée à +793 ETP pour le programme 166 : +318 ETP (LFI 2021) -25 ETP (recrutements par anticipation sur 2020) +500 ETP (augmentation en cours de gestion).
 
@@ -498,10 +488,8 @@ En 2021, l’exécution du titre 2 (hors CAS pensions) de la mission Justice s�
 <!-- p. 25 -->
 <!-- entete-page: MISSION JUSTICE 25 -->
 
-###### Tableau n° 7 : Facteurs d’évolution de la masse salariale entre 2020 et 2021 (en M€)
-
 <!-- tableau id=p025-t199 pages=25 -->
-Tableau n° 7 : Facteurs d’évolution de la masse salariale entre 2020 et 2021 (en M€)
+- **Titre** : Tableau n° 7 : Facteurs d’évolution de la masse salariale entre 2020 et 2021 (en M€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -513,9 +501,9 @@ Tableau n° 7 : Facteurs d’évolution de la masse salariale entre 2020 et 2021
 | Mesures individuelles - GVT positif |  | \+49,5 |
 | Autres mesures, rebasages |  | \+14,9 |
 |  | Dépenses de personnel 2021 | 4 102,9 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Cette augmentation intègre un montant de 1 M€ au titre des mesures générales et 59 M€ au titre des mesures catégorielles dont la majeure partie (43,16 M€, soit 73 %) est portée par les programme 107 – Administration pénitentiaire et 166 – Justice judiciaire.
 
@@ -546,10 +534,8 @@ Pour le programme 182 – Protection judiciaire de la jeunesse, les mesures cat�
 
 À ces mesures s’ajoutent 8,1 M€ au titre de la mise en œuvre du RIFSEEP pour la filière sociale.
 
-###### Tableau n° 8 : facteurs d’évolution de la masse salariale entre 2020 et 2021, par programme, en €
-
 <!-- tableau id=p026-t412 pages=26 -->
-Tableau n° 8 : facteurs d’évolution de la masse salariale entre 2020 et 2021, par programme, en €
+- **Titre** : Tableau n° 8 : facteurs d’évolution de la masse salariale entre 2020 et 2021, par programme, en €
 
 |  | P166 | P107 | P182 | P310 | P335 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -560,9 +546,9 @@ Tableau n° 8 : facteurs d’évolution de la masse salariale entre 2020 et 2021
 | GVT-solde | -6 492 542 | 8 389 766 | -880 247 | -1 440 878 | - | -423 900 |
 | Autres mesures/rebasage | 22 772 246 | -15 114 871* | 41 344 | 7 194 811 | 27 149 | 14 920 679 |
 | Dépenses de personnel 2021 | 1 750 370 732 | 1 796 209 979 | 400 545 021 | 153 582 599 | 2 188 823 | 4 102 897 156 |
-<!-- /tableau -->
 
-Source : ministère de la justice Note : * la direction du budget indique ne pas disposer des données permettant de confirmer ce montant
+- **Source** : ministère de la justice Note : * la direction du budget indique ne pas disposer des données permettant de confirmer ce montant
+<!-- /tableau -->
 
 Le GVT solde de la DAP (programme 107), constaté à hauteur de 8,39 M€ en 2021, est structurellement positif en comparaison des autres programmes, en raison, selon le ministère, d’un GVT positif important dans sa composante indemnitaire du fait de la prime de sujétions spéciales (PSS) dont bénéficient les personnels pénitentiaires des services déconcentrés, les surveillants en particulier. Malgré son caractère indemnitaire, cette dépense évolue proportionnellement au niveau indiciaire des agents, ce qui induit un effet amplificateur sur le GVT.
 
@@ -577,19 +563,17 @@ En 2021, les crédits, bien qu’ayant augmenté de 189 M€, n’ont pas été 
 
 Cette surconsommation résulte en majeure partie du programme 310, et notamment de l’informatique, en raison de l’avancement de la mise en œuvre du plan de transformation numérique (PTN), et du programme 107, qui a abondé de façon exceptionnelle le compte de commerce 912, « cantine et travail des détenus dans le cadre pénitentiaire » et qui a par ailleurs attribué une subvention de téléphonie aux détenus pour contrebalancer la fermeture des parloirs lors de la pandémie.
 
-###### Tableau n° 9 : Évolution des dépenses de fonctionnement de la mission Justice* (CP)
-
 <!-- tableau id=p027-t492 pages=27 -->
-Tableau n° 9 : Évolution des dépenses de fonctionnement de la mission Justice* (CP)
+- **Titre** : Tableau n° 9 : Évolution des dépenses de fonctionnement de la mission Justice* (CP)
 
 | En M€ | LFI 2020 | Exéc. 2020 | LFI 2020 format 2021 | Exéc 2020 format 2021 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement de l'État (catégorie 31) | 2 032,41 | 2 121,72 | 2 032,41 | 2 121,72 | 2 221,42 | 2 342,32 |
 | Subventions pour charge de service public (catégorie 32) | 80,87 | 76,67 | 80,87 | 76,67 | 79,85 | 76,86 |
 | Total dépenses de fonctionnement de l'État | 2 113,3 | 2 198,4 | 2 113,3 | 2 198,4 | 2 301,3 | 2 419,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI, Chorus et ministère de la justice Note : comme pour les exercices précédents, les chiffres de la LFI 2019 et de l’exécuté 2019 correspondent à ceux de 2019, format 2020, puisque les mesures de transfert et de périmètre ayant affecté la mission « justice » concernent essentiellement les titres 2 et 6.
+- **Source** : Cour des comptes d’après LFI, Chorus et ministère de la justice Note : comme pour les exercices précédents, les chiffres de la LFI 2019 et de l’exécuté 2019 correspondent à ceux de 2019, format 2020, puisque les mesures de transfert et de périmètre ayant affecté la mission « justice » concernent essentiellement les titres 2 et 6.
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -709,10 +693,8 @@ Depuis leur mise en service, ces ouvrages constituent une composante importante 
 
 PPP est de 242 M€ en AE et 274,4 M€ en CP dont 53,7 M€ en AE du titre 5 et 80,5 M€ en AE du titre 5.
 
-###### Tableau n° 10 : exécution des crédits relatifs aux opérations immobilières réalisées dans le cadre des PPP en 2021
-
 <!-- tableau id=p033-t232 pages=33 -->
-Tableau n° 10 : exécution des crédits relatifs aux opérations immobilières réalisées dans le cadre des PPP en 2021
+- **Titre** : Tableau n° 10 : exécution des crédits relatifs aux opérations immobilières réalisées dans le cadre des PPP en 2021
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -721,9 +703,9 @@ Tableau n° 10 : exécution des crédits relatifs aux opérations immobilières 
 | ›› Programme 166 | -6,6 19,6 | 30,3 30,3 0,69 0,98 | 24,6 24,5 |
 | ››› Programme 107 | 60,3 60,9 | 92,8 98,4 0 0 | 40 39,7 |
 | ›› Total | 53,7 80,5 | 123,1 128,7 0,69 0,98 | 64,6 64,2 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Le ministère de la justice précise que les deux retraits d’engagement de 6,6 M€ sur la part investissement des contrats de partenariat judiciaires relatifs au tribunal de Paris et au palais de justice de Caen sont intervenus en 2021 correspondent à la minoration, au titre et à l’issue de l’année 2020, du solde de l’indemnité de dédit qui pourrait être due au partenaire dans l’hypothèse, théorique, d’une résiliation anticipée de ces contrats. Ces retraitements d’AE qui n’ont donc pas vocation en principe à être couverts par des CP doivent intervenir chaque année jusqu’à la fin de l’exécution de ces contrats de longue durée (27 ans).
 
@@ -751,10 +733,8 @@ Elles relèvent principalement des programmes 101 – Accès au droit et à la j
 <!-- p. 35 -->
 <!-- entete-page: MISSION JUSTICE 35 -->
 
-###### Tableau n° 11 : Évolution des dépenses d’intervention (CP en M€)
-
 <!-- tableau id=p035-t186 pages=35 -->
-Tableau n° 11 : Évolution des dépenses d’intervention (CP en M€)
+- **Titre** : Tableau n° 11 : Évolution des dépenses d’intervention (CP en M€)
 
 |  | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- |
@@ -766,9 +746,9 @@ Tableau n° 11 : Évolution des dépenses d’intervention (CP en M€)
 | › Accès au droit et médiation | 17,3 | 16,6 | 19,1 | 18,3 |
 | › Autres | 15,4 | 16,7 | 24,1 | 22,6 |
 | Total | 794,7 | 716,0 | 877,5 | 861,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus, les LFI et le ministère de la justice
+- **Source** : Cour des comptes d’après Chorus, les LFI et le ministère de la justice
+<!-- /tableau -->
 
 Les dépenses d’intervention progressent régulièrement depuis plusieurs années, toutes catégories confondues.
 
@@ -1177,17 +1157,15 @@ Les dépenses fiscales de la mission Justice concernent uniquement le programme 
 
 La principale mesure porte sur la franchise en base pour les avocats et les avocats au Conseil d'État et à la Cour de cassation dont le chiffre d’affaires n’excède pas 42 900 € (cf. article 293 B du CGI). Cette dépense est en forte diminution depuis 2018 et ne correspond pas aux chiffres inscrits les années précédentes dans les PLF. Ces variations importantes entre les documents budgétaires s’expliquent, selon la direction du budget, par la modification de la méthode de comptabilisation des franchises en 2019 opérée par la DGFiP.
 
-###### Tableau n° 12 : Évolution du coût des dépenses fiscales (en M €)
-
 <!-- tableau id=p054-t545 pages=54 -->
-Tableau n° 12 :  Évolution du coût des dépenses fiscales (en M €)
+- **Titre** : Tableau n° 12 :  Évolution du coût des dépenses fiscales (en M €)
 
 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28 | 29 | 28 | 38 | 42 | 14 | 15* | 16* | 16* |
-<!-- /tableau -->
 
-Source : RAP, PLF 2020 et ministère de la justice. Note : * chiffrages provisoires.
+- **Source** : RAP, PLF 2020 et ministère de la justice. Note : * chiffrages provisoires.
+<!-- /tableau -->
 
 Quatre autres mesures fiscales concernent certaines victimes d’actes de terrorisme (dégrèvement de taxe d’habitation en cas de décès ; décharge de paiement d’impôt sur le revenu en cas de décès ; exonération de droits de mutation des dons en numéraires reçus par les victimes d’actes terroristes ou, en cas de décès, par leurs proches ; dégrèvement de contribution pour l’audiovisuel public en cas de décès).
 
@@ -1218,10 +1196,8 @@ Les opérateurs de la mission Justice sont les suivants :
 
 Ces opérateurs bénéficient de 79.9 M€ en LFI (contre 80,9 M€ en 2020). La dotation de l’ENM a été revue à la baisse (-1,5 M€) pour tenir compte d’un ajustement des dépenses de personnels et de fonctionnement.
 
-###### Tableau n° 13 : Dotation pour charge de service public par opérateur
-
 <!-- tableau id=p055-t552 pages=55 -->
-Tableau n° 13 : Dotation pour charge de service public par opérateur
+- **Titre** : Tableau n° 13 : Dotation pour charge de service public par opérateur
 
 | En M€ | 2020 › LFI | 2020 › Exécution | 2021 › LFI | 2021 › Exécution |
 | --- | --- | --- | --- | --- |
@@ -1230,9 +1206,9 @@ Tableau n° 13 : Dotation pour charge de service public par opérateur
 | APIJ | 13,4 | 13,4 | 13,4 | 13,2 |
 | MRDJ | 0,1 | 0,1 | 0,1 | 0,1 |
 | Total | 80,9 | 78.3 | 79.9 | 76.7 |
-<!-- /tableau -->
 
-Source :  Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
@@ -1264,19 +1240,17 @@ Cette structure a fusionné avec l’Institut des hautes études sur la justice 
 <!-- p. 57 -->
 <!-- entete-page: MISSION JUSTICE 57 -->
 
-###### Tableau n° 14 : Plafond d’emplois prévisionnels et exécutés par les opérateurs en ETPT
-
 <!-- tableau id=p057-t199 pages=57 -->
-Tableau n° 14 : Plafond d’emplois prévisionnels et exécutés par les opérateurs en ETPT
+- **Titre** : Tableau n° 14 : Plafond d’emplois prévisionnels et exécutés par les opérateurs en ETPT
 
 | en ETPT | 2019 | 2020 | 2021 | Évolution 2021/2020 |
 | --- | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs (LFI) | 617 | 646 | 649 | \+3 |
 | Effectifs sous plafond d'emplois opérateurs | 588 | 629 | 629 | 0 |
 | Écart | -29 | -17 | -20 | -3 |
-<!-- /tableau -->
 
-Source : Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 ## III - Les fonds sans personnalité juridique
 
@@ -1350,10 +1324,8 @@ Source : Cour des comptes (données LFI 2021)
 
 MISSION JUSTICE 61
 
-### Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p061-t211 pages=61 -->
-Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1364,7 +1336,7 @@ Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécutio
 <!-- p. 62 -->
 
 <!-- tableau id=p062-t166 pages=62 -->
-62 COUR DES COMPTES
+- **Titre** : 62 COUR DES COMPTES
 
 |  | correspondant aux opérations immobilières financées en partenariat public-privé (PPP) couvrent, au plus tard à la livraison, l’intégralité de l’engagement de l’État, investissements et loyers de financement et d’exploitation. | conformes à l’arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Ce recueil précise notamment, s’agissant des règles de consommation des AE et des CP des (AOT-LOA et contrat de partenariat) : « Les modalités de couverture des engagements du ministère de la justice correspondant aux opérations immobilières financées en PPP sont conformes à l’arrêté du 16 juillet 2014 relatif aux règles de la comptabilité budgétaire de l’Etat pris en application de l’article 54 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique ». | pas à la réalité des engagements auprès des prestataires puisqu’il n’intègre ni les remboursements du financement (pourtant arrêté après cristallisation des taux) ni ceux se rapportant au fonctionnement. |  |
 | --- | --- | --- | --- | --- |

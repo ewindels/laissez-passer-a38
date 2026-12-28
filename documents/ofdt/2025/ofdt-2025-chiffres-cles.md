@@ -19,7 +19,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: Observatoire français 2025 Tendances Hors-série international -->
-<!-- pied-page: OFDT.FR -->
 
 ###### des drogues et des tendances addictives
 

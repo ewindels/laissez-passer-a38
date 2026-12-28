@@ -155,10 +155,8 @@ En 2015, le rattachement à la mission du Centre national du cinéma et de l’i
 
 Par l’effet des deux décrets d’avance, la mission a connu en 2017 une diminution de 4,3 % de ses AE et de 4,7 % de ses CP, semblable aux annulations de 2016 (-4,9 % en AE et – 4,5 %). En 2015, les annulations de crédit n’avaient porté que sur 1,6 % des crédits de la mission, à hauteur de 11,8 M€. Ciblées principalement sur les aides à la presse, les annulations de 2017 (24,78 M€ en AE et 26,85 M€ en CP) sont inférieures au montant total de la réserve.
 
-###### Tableau n° 1 : La programmation initiale en M€
-
 <!-- tableau id=p010-t504 pages=10 -->
-Tableau n° 1 :  La programmation initiale en M€
+- **Titre** : Tableau n° 1 :  La programmation initiale en M€
 
 | CP en € | LFI 2016 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -169,9 +167,9 @@ Tableau n° 1 :  La programmation initiale en M€
 | dont programme 313 | 29,2 | -29,2 | 0 | 0 | 0 |
 | dont programme 334 | 276,5 | -3,2 | 0,4 | 3 | 276, 7 |
 | Total mission hors CAS | 561,1 | 0 | -4,2 | 12,4 | 569,3 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 11 -->
@@ -288,10 +286,8 @@ Source : DGMIC
 
 En 2017, 97,7 % des AE et 96,3 % des CP inscrits en LFI ont été consommés (93 % des AE et 93,7 % des CP en 2016). Pour les AE et les CP finalement disponibles, le taux remonte à 98 %. 10,8 M€ n’ont pas été consommés contre 19,8 M€ l’année précédente.
 
-###### Tableau n° 2 : Programmation et exécution des crédits en 2016
-
 <!-- tableau id=p017-t282 pages=17 -->
-Tableau n° 2 :  Programmation et exécution des crédits en 2016
+- **Titre** : Tableau n° 2 :  Programmation et exécution des crédits en 2016
 
 | En M€ | Programme 180 | Programme 180 › AE | Programme 180 › CP | Programme 334 | Programme 334 › AE | Programme 334 › CP | Total mission MLIC › AE | Total mission MLIC › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -316,9 +312,9 @@ Tableau n° 2 :  Programmation et exécution des crédits en 2016
 | Annulation de crédits gelés ( d ) |  | 18,6 | 20,6 |  | 6,2 | 6,2 | 24,8 | 26,8 |
 | Crédits disponibles |  | 291,1 | 283,2 |  | 277,8 | 276,3 | 568,8 | 559,5 |
 | Crédits consommés |  | 281,6 | 274,6 |  | 276,8 | 274,1 | 558,4 | 548,7 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -339,9 +335,9 @@ Réserve en fin de
 | › | Dégels en gestion |
 |  | Dégel initial |
 | › Réserve | Utilisation |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 La mise en réserve initiale de la mission (34,9 M€) a été accentuée à plusieurs reprises par un surgel des reports (17,8 M€) et par d’autres surgels (3 M€). L’ensemble de ces gels de crédits a représenté 9,8 % en 2017 (8,5 % en 2016) des crédits de la mission (55,7 M€ en 2017 contre 47,6 M€ en 2016) alors que la réserve initiale gelait 6,1 % de ces crédits, comme en 2016. Sur les 55,7 M€ de gel, 26,8 M€ ont été annulés, soit 4,7 % des crédits de la mission (4,1 % en 2016). Les annulations ont inégalement pesé sur les deux programmes : 20,6 M€ sur le programme 180 et 6,2 M€ sur le programme 334.
 
@@ -418,10 +414,8 @@ Le programme 334, du fait de divers abondements à la BnF notamment, dépasse ce
 <!-- p. 23 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 23 -->
 
-###### Tableau n° 3 : Comparaison LPFP – exécution 2017
-
 <!-- tableau id=p023-t194 pages=23 -->
-Tableau n° 3 : Comparaison LPFP – exécution 2017
+- **Titre** : Tableau n° 3 : Comparaison LPFP – exécution 2017
 
 | En CP (M€) | P180 | P334 | MLIC |
 | --- | --- | --- | --- |
@@ -433,9 +427,9 @@ Tableau n° 3 : Comparaison LPFP – exécution 2017
 | Contribution de la mission au CAS pensions (e) |  |  | 0,00 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 274,55 | 274,13 | 548,68 |
 | Ecart Exécution-LPFP (III=I-II) | 10,45 | -6,03 | 4,41 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Les crédits budgétaires de la mission sont complétés par 470 M€ de dépenses fiscales (337 M€ en 2016) et 710 M€ de taxes affectées (712 M€ en 2016), soit un total de 1 750 M€ attribués à cette mission contre 1612 M€ en 2016. La fin du financement budgétaire de France Télévisions aurait dû, à périmètre constant, faire diminuer les crédits totaux de 160 M€. Or ceux-ci augmentent rapidement du fait des taxes affectées et du dynamisme des dépenses fiscales rattachées à la mission. Les crédits budgétaires ne représentent d’ailleurs plus qu’un tiers des dépenses de la mission.
 
@@ -443,19 +437,17 @@ Les crédits budgétaires de la mission sont complétés par 470 M€ de dépens
 
 Le report de charge de la mission est présenté dans le tableau suivant. Il exclut les restes à payer liés au programme de réhabilitation du quadrilatère Richelieu (48,4 M€) et au programme de rénovation de la BPI (8,4 M€) couverts par des CP programmées dans l’échéancier de l’opération.
 
-###### Tableau n° 4 : restes à payer en fin d'exercice (en M€)
-
 <!-- tableau id=p023-t594 pages=23 -->
-Tableau n° 4 : restes à payer en fin d'exercice (en M€)
+- **Titre** : Tableau n° 4 : restes à payer en fin d'exercice (en M€)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Programme 180 | 55,1 | 71,4 | 60,7 | 38,4 | 36,8 |
 | Programme 334 |  |  |  | 2,7 | 3,3 |
 | Total | 55,1 | 71,4 | 60,7 | 41,1 | 40,1 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -524,10 +516,8 @@ S’agissant plus spécialement du programme 334, l’échéancier actualisé de
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Echéancier de l’opération Richelieu
-
 <!-- tableau id=p028-t194 pages=28 -->
-Tableau n° 5 : Echéancier de l’opération Richelieu
+- **Titre** : Tableau n° 5 : Echéancier de l’opération Richelieu
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -535,18 +525,16 @@ Tableau n° 5 : Echéancier de l’opération Richelieu
 | PLF 2018 | 4,1 | 16 |
 | Après 2018 | 0 | 36,6 |
 | Total | 155,6 | 155,6 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Sur le programme 334, 9,9 M€ ont été payés en 2016 et 6 M€ en 2017 et 16 M€ de CP sont prévus en 2018.
 
 Le chantier est divisé en deux phases. La première a été inaugurée en avril 2016. La deuxième phase a débuté. Le 10ème avenant fait apparaître la répartition suivante entre les deux phases.
 
-###### Tableau n° 6 : Restauration du quadrilatère Richelieu (en M€)
-
 <!-- tableau id=p028-t383 pages=28 -->
-Tableau n° 6 :  Restauration du quadrilatère Richelieu (en M€)
+- **Titre** : Tableau n° 6 :  Restauration du quadrilatère Richelieu (en M€)
 
 | AE=CP (M€) | Phase 1 | Phase 2 | Total |
 | --- | --- | --- | --- |
@@ -557,9 +545,9 @@ Tableau n° 6 :  Restauration du quadrilatère Richelieu (en M€)
 | Clos et couvert (MCC) (P175) | 17,60 | 16,57 | 34,17 |
 | Total | 125,14 | 108,07 | 233,21 |
 | dont part Culture | 82,50 | 108,04 | 190,54 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 L’avenant n°10, adopté au conseil d’administration de l’OPPIC du 27 juin 2017, a complété le programme en intégrant des études d’aménagement et de restauration de la salle Ovale, et a abondé, à cet effet, le budget de la convention de 0,8 M€ supplémentaires, exclusivement issus de recettes de mécénat. Ces crédits sont versés à l'OPPIC par la BnF via un fonds de concours du programme 334.
 
@@ -593,19 +581,17 @@ L’ensemble de ces opérateurs est rattaché au programme 334.
 
 ###### Tableau n° 7 : Évolution des crédits budgétaires dévolus à la BNF et
 
-###### à la BPI (en M€)
-
 <!-- tableau id=p030-t206 pages=30 -->
-à la BPI (en M€)
+- **Titre** : à la BPI (en M€)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2016/2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF | 202,9 | 201,6 | 197,7 | 198 | 195 | 200,1 | 198,6 | 205,6 | \+ 3,5 % |
 | BPI | 6,6 | 8,4 | 7,1 | 6,8 | 7,1 | 7,3 | 8,2 | 9,1 | \+ 11 % |
 | Total | 209,5 | 209,9 | 204,7 | 204,7 | 202 | 207,4 | 206,8 | 214,7 | \+ 3,8 % |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Les crédits budgétaires qui financent la BnF et la BPI augmentent de 7,9 M€ dont 4,1 M€ au titre de la subvention pour charge de service public de la BnF dont l’exécution passe de 177 M€ en 2016 à 181,1 M€ en 2017 notamment du fait de la revalorisation du point d’indice et de la compensation des dépenses induites par l’augmentation des mesures de sécurité. Contrairement aux baisses des années précédentes, le plafond d’emploi de la BnF est stable entre 2016 et 2017 à 2249 ETPT. Toujours inférieur au plafond (-67 ETPT) en 2017, le nombre d’emplois en 2017 augmente toutefois de 10 ETPT.
 
@@ -626,10 +612,8 @@ Le Centre national du cinéma et de l’image animée et la cinémathèque fran�
 
 Ce montant de recettes élevé doit être mis en regard avec les 160 M€ de dépenses fiscales dévolues à la production cinématographique et audiovisuelle.
 
-###### Tableau n° 8 : Recettes fiscales du CNC (M€)
-
 <!-- tableau id=p031-t245 pages=31 -->
-Tableau n° 8 : Recettes fiscales du CNC (M€)
+- **Titre** : Tableau n° 8 : Recettes fiscales du CNC (M€)
 
 |  | 2015 | 2016 | 2017* |
 | --- | --- | --- | --- |
@@ -640,9 +624,9 @@ Tableau n° 8 : Recettes fiscales du CNC (M€)
 | Taxes sur les ventes | 19,4 | 17,66 | 16,21 |
 | Recettes diverses | 0,68 | 0 | 0,02 |
 | Total produit des taxes | 664,66 | 678,71 | 675,02 |
-<!-- /tableau -->
 
-Source : Ministère de la culture et de la communication ; *les données 2017 sont antérieures à la clôture des comptes, qui sera soumise à l’approbation du conseil d’administration du CNC fin mars.
+- **Source** : Ministère de la culture et de la communication ; *les données 2017 sont antérieures à la clôture des comptes, qui sera soumise à l’approbation du conseil d’administration du CNC fin mars.
+<!-- /tableau -->
 
 ### 2.6 Les dépenses fiscales
 

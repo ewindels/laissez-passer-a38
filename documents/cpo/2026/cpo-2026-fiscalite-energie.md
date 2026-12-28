@@ -24,12 +24,10 @@ errata: []
 Juin 2026 (rapport approuvé le 21 mai 2026)
 
 <!-- p. 2 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
 <!-- p. 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 QUEL AVENIR POUR LA FISCALITE DE L’ENERGIE ? 1
 
@@ -50,7 +48,6 @@ Le CPO peut être chargé, à la demande du Premier ministre ou des commissions 
 Le CPO est indépendant. A cette fin, les membres du Conseil « ne peuvent solliciter ou recevoir aucune instruction du Gouvernement ou de toute autre personne publique ou privée ». Le secret professionnel s’impose à eux (article L.411-12 du CJF).
 
 <!-- p. 4 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -65,14 +62,11 @@ Le CPO fait appel à des rapporteurs habilités, comme ses membres, à se faire 
 Les rapports et études sont rendus publics et sont consultables sur le site internet www.ccomptes.fr/CPO.
 
 <!-- p. 5 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 QUEL AVENIR POUR LA FISCALITE DE L’ENERGIE ? 3
 
-## Les rapports du Conseil des prélèvements obligatoires
-
 <!-- tableau id=p005-t133 pages=5 -->
-Les rapports du Conseil des prélèvements obligatoires
+- **Titre** : Les rapports du Conseil des prélèvements obligatoires
 
 |  |  |
 | --- | --- |
@@ -94,7 +88,6 @@ Les rapports du Conseil des prélèvements obligatoires
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 4 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -131,7 +124,6 @@ Octobre 2009 Les prélèvements obligatoires dans une économie globalisée
 Mars 2009 Le patrimoine des ménages
 
 <!-- p. 7 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 QUEL AVENIR POUR LA FISCALITE DE L’ENERGIE ? 5
 
@@ -170,14 +162,11 @@ Juillet 2021 Note n° 2 - Les enjeux pour la France des négociations à l’OCD
 Juillet 2021 Note n° 1 - Quel taux pour l’impôt sur les sociétés en France ?
 
 <!-- p. 8 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 6 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
-## Les rapports du Conseil des impôts
-
 <!-- tableau id=p008-t118 pages=8 -->
-Les rapports du Conseil des impôts
+- **Titre** : Les rapports du Conseil des impôts
 
 |  |  |
 | --- | --- |
@@ -208,7 +197,6 @@ Les rapports du Conseil des impôts
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 QUEL AVENIR POUR LA FISCALITE DE L’ENERGIE ? 7
 
@@ -253,7 +241,6 @@ En sont membres :
 -M. Jacques CREYSSEL, membre du conseil exécutif et co-président de la commission économie et finances du MEDEF
 
 <!-- p. 10 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -272,7 +259,6 @@ Par ailleurs, ont été auditionnés par le Conseil :
 -Mme Emmanuelle WARGON, présidente de la commission de régulation de l’énergie
 
 <!-- p. 11 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
     - QUEL AVENIR POUR LA FISCALITE DE L’ENERGIE ? — p. 9
@@ -296,7 +282,6 @@ Par ailleurs, ont été auditionnés par le Conseil :
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
   - 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES 1.2. De multiples autres conséquences de la hausse du prix du pétrole sur les finances publiques — p. 78
@@ -321,7 +306,6 @@ Par ailleurs, ont été auditionnés par le Conseil :
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 QUEL AVENIR POUR LA FISCALITE DE L’ENERGIE ? 11
 
@@ -337,7 +321,6 @@ Le Conseil des prélèvements obligatoires (CPO) n’est pas compétent pour app
 
 <!-- p. 14 -->
 <!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Bien que confrontée à ce double défi des incertitudes géopolitiques et de la décarbonation, la fiscalité de l’énergie reste d’abord guidée par des logiques de rendement budgétaire et de soutien sectoriel, et peu adaptée à la prise en charge à court terme d’une fonction de lissage des prix ou à plus long terme de considérations climatiques.
 
@@ -349,7 +332,6 @@ L’utilisation de l’accise à des fins, non plus conjoncturelles de lissage d
 
 <!-- p. 15 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 13 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 À l’échelle européenne, les systèmes d’échange de quotas d’émission (SEQE ou ETS, en anglais) constituent les vecteurs à privilégier pour augmenter la tarification du carbone sans dégrader la position compétitive de la France dans le marché intérieur.
 
@@ -363,7 +345,6 @@ Les fluctuations des prix de l’énergie à court terme ont des effets complexe
 
 <!-- p. 16 -->
 <!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Les modifications attendues de la structure énergétique française (mix énergétique et niveau de consommation) auront des impacts beaucoup plus importants à terme sur les recettes fiscales adossées à l’énergie : en utilisant des hypothèses préliminaires de la SNBC 3, la direction générale du Trésor prévoit – à tarifs fiscaux constants – une baisse des recettes nettes d’accise sur les énergies de 7 à 10 Md€ en 2030 et de 15 à 30 Md€ en 2050. Cette baisse porterait principalement sur le secteur du transport. Ces projections devraient être complétées par une analyse de l’évolution des recettes de TVA et par un bouclage macro-économique tenant compte des effets sur l’activité de la transition écologique.
 
@@ -371,7 +352,6 @@ Les marchés carbone européens offrent des relais de recettes, mais de façon t
 
 <!-- p. 17 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 15 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Une grande partie des entreprises concernées par la diminution des quotas gratuits du premier marché carbone et la mise en place du second bénéficient de tarifs réduits d’accise sur les carburants, le gaz ou l’électricité. En outre, le MACF a vocation à se substituer progressivement aux quotas gratuits alloués aux secteurs les plus exposés, mais suscite des inquiétudes des industriels tant sur sa complexité de gestion que sur ses risques de contournement et sur ses effets sur la compétitivité à l’exportation hors Union européenne pour les entreprises transformant en Europe des intrants frappés par le MACF. Des ajustements récents, notamment l’introduction d’un seuil d’exemption fondé sur la masse annuelle d’importations, visent à alléger les contraintes administratives. Certains secteurs industriels concernés (aluminium notamment) considèrent que ces modifications ne répondent pas à leurs inquiétudes et demandent le maintien des quotas gratuits tant que le MACF n’a pas fait la preuve de son efficacité. En réponse, la Commission a ouvert des discussions sur une possible extension du MACF vers certains produits aval et une diminution plus progressive des quotas gratuits.
 
@@ -379,7 +359,6 @@ Une grande partie des entreprises concernées par la diminution des quotas gratu
 
 <!-- p. 18 -->
 <!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Trois orientations pour concilier accompagnement de la transition énergétique, compétitivité économique, équilibre des finances publiques et acceptabilité sociale
 
@@ -391,13 +370,11 @@ Afin de concilier accompagnement de la transition énergétique, compétitivité
 
 <!-- p. 19 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 17 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 La mise en œuvre de l’ensemble de ces mesures laisserait subsister une perte d’accise sur l’énergie à l’issue de la transition énergétique, dont rien ne permet d’affirmer qu’elle puisse être compensée spontanément par d’autres effets de la transition énergétique. Pour y faire face, les autorités publiques ne pourront se reposer sur un seul instrument. Elles devront combiner une diminution des dépenses publiques, la sollicitation d’autres impositions portant sur les usages de l’énergie, sur d’autres produits dont la demande est peu élastique au prix ou plus globalement sur la consommation. Un arbitrage explicite et précoce permettrait de créer un cadre prévisible pour les ménages et les entreprises.
 
 <!-- p. 21 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 19 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 # Synthèse des constats
 
@@ -415,7 +392,6 @@ Constat n° 6 : Lorsque les prix de l’énergie hors taxes augmentent, le rende
 
 <!-- p. 22 -->
 <!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### et sous l’hypothèse d’un retour du prix du pétrole à 80 $/baril à la fin de l’année.
 
@@ -435,13 +411,11 @@ Constat n° 12 : La structure actuelle des taux normaux de l’accise sur les é
 
 <!-- p. 23 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 21 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Constat n° 14 : Une différenciation des tarifs d’accise sur l’électricité des particuliers en fonction de l’usage n’est pas souhaitable pendant la transition. À plus long terme, elle nécessiterait une base juridique européenne et des évolutions technologiques des compteurs.
 
 <!-- p. 25 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 23 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 # Synthèse des recommandations
 
@@ -463,7 +437,6 @@ Recommandation n° 6 : Pour améliorer l’acceptabilité de la transition éner
 
 <!-- p. 26 -->
 <!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### À long terme
 
@@ -471,7 +444,6 @@ Recommandation n° 7 : Définir une stratégie à long terme pour faire face aux
 
 <!-- p. 27 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 25 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 # Introduction
 
@@ -483,7 +455,6 @@ Dans ce contexte, le Conseil des prélèvements obligatoires (CPO) entend poursu
 
 <!-- p. 28 -->
 <!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 1 : Les principaux rapports récents abordant la fiscalité de l’énergie
 
@@ -493,7 +464,6 @@ Dans ses rapports de 2019 et 20222, le CPO concluait que, malgré l’introducti
 
 <!-- p. 29 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 27 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Le rendement de l’ensemble des prélèvements sur les produits énergétiques9 représente, sur la période 2017-2024, entre 50 et 60 Md€ (59,7 Md€ en 2024) par an. Ce rendement est très concentré sur l’accise sur les énergies (39,5 Md€ en 2024) et sur la TVA (17,6 Md€ en 2024).
 
@@ -509,7 +479,6 @@ Il s’appuie sur des échanges avec les différentes administrations concernée
 
 <!-- p. 31 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 29 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 # Chapitre I - La fiscalité de l’énergie au
 
@@ -523,7 +492,6 @@ La diminution et la décarbonation de la consommation énergétique ont commenc�
 
 <!-- p. 32 -->
 <!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ### 1.1. Réduction et décarbonation de la consommation énergétique sont déjà engagées, pour de multiples raisons
 
@@ -537,7 +505,6 @@ Note : Les données publiées par le service des données et études statistique
 
 <!-- p. 33 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 31 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Le premier choc pétrolier (1973-1975) interrompt brutalement la dynamique héritée des Trente Glorieuses. La hausse du prix du pétrole provoque un ralentissement de la consommation finale d’énergie et, surtout, engage un mouvement durable de baisse de l’intensité énergétique. Si la consommation d’énergie finale repart fortement à la hausse dans les années qui suivent, elle baisse à nouveau à la suite du second choc pétrolier (1979-1983), pour atteindre un niveau proche de celui connu après le premier choc. Après le contre-choc de la seconde moitié des années 1980, les années 1990 et la première partie des années 2000 correspondent à une phase de reprise de la consommation finale d’énergie. La consommation d’énergie continuera d’augmenter jusqu’à atteindre son pic en 2004.
 
@@ -551,7 +518,6 @@ Le premier choc pétrolier a en effet provoqué une réévaluation de la dépend
 
 <!-- p. 34 -->
 <!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Ainsi, si en 1970, la part des énergies fossiles représentait 84,1 % de la consommation finale d’énergie, cette part a progressivement diminué et est revenue à 60,0 % en 2024. Cette baisse de la part du charbon et du pétrole s’est faite principalement au profit de l’électricité (24,6 % en 2024 contre 8,7 % en 1970) mais aussi du gaz naturel (16,8 % en 2024, contre 4,8 % en 1970) malgré une baisse dans la période récente. Cette déformation du bouquet final est d’abord l’empreinte de la stratégie d’indépendance énergétique et des prix relatifs post-chocs, bien en amont de la contrainte carbone. Cette question d’indépendance énergétique retrouve une forte actualité depuis 2022 dans un contexte de tensions géopolitiques accrues.
 
@@ -561,7 +527,6 @@ Source : Données SDES, Bilan énergétique de la France en 2024.
 
 <!-- p. 35 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 33 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### 1.1.3. Une mutation de l’économie en lien avec les modifications observées de consommation d’énergie
 
@@ -573,7 +538,6 @@ Cette transformation structurelle pèse à la baisse sur l’intensité énergé
 
 <!-- p. 36 -->
 <!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 3 : La consommation énergétique finale en France métropolitaine par secteur d’activité de 1970 à 2024
 
@@ -591,7 +555,6 @@ S’agissant de la consommation d’énergie, le HCC met en évidence des mécan
 
 <!-- p. 37 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 35 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 L’année 2023 confirme que la demande d’énergie recule sous l’effet combiné des prix, des arbitrages de réduction de consommation et d’un contexte industriel sous contrainte. Le HCC note, pour l’ensemble du système énergétique, une consommation d’électricité toujours inférieure à la moyenne pré-Covid, une fois les effets climatiques neutralisés. Il insiste aussi sur l’effet-prix, en particulier dans l’industrie, pour expliquer la moindre demande, en notant que les politiques climatiques jouent un rôle d’appoint mais ne dominent pas l’explication de court terme.
 
@@ -601,7 +564,6 @@ Parmi les politiques publiques d’incitation à la décarbonation, plusieurs é
 
 <!-- p. 38 -->
 <!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ### 1.2. Une évolution appelée à s’accélérer dans un contexte de volatilité des prix de l’énergie
 
@@ -617,7 +579,6 @@ Dans le cadre du Pacte vert pour l’Europe, l’Union européenne a fixé pour 
 
 <!-- p. 39 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 37 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 \2050. Afin de planifier l’atteinte de ces objectifs, chaque pays doit faire parvenir à la Commission européenne un plan national intégré énergie-climat à jour. Le plan français est construit à partir de trois documents :
 
@@ -633,7 +594,6 @@ Le troisième Plan national d’adaptation au changement climatique (PNACC-3), p
 
 <!-- p. 40 -->
 <!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Enfin, le Plan national intégré énergie-climat (PNIEC) est la traduction, vis-à-vis de l’Union européenne, de l’ensemble de cette stratégie. Le premier PNIEC français datait de 2019. La version finale actualisée du PNIEC 2021-2030 de la France a été transmise à la Commission européenne en juillet 2024.
 
@@ -649,29 +609,24 @@ Pour que la France suive une trajectoire compatible avec la neutralité carbone,
 
 <!-- p. 41 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 39 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Les scénarios prospectifs énergie-climat-air proposent des trajectoires AME et AMS différentes, notamment en ce qui concerne la quantité d’énergie consommée : à horizon 2050, l’écart de consommation d’énergie entre ces deux scénarios est de près de 11%.
 
-##### Tableau n° 1 : Quantité d’énergie finale consommée à horizon 2030 et 2050 selon les scénarios AME et AMS (en TWh)
-
 <!-- tableau id=p041-t187 pages=41 -->
-Tableau n° 1 : Quantité d’énergie finale consommée à horizon 2030 et 2050 selon les scénarios AME et AMS (en TWh)
+- **Titre** : Tableau n° 1 : Quantité d’énergie finale consommée à horizon 2030 et 2050 selon les scénarios AME et AMS (en TWh)
 
 |  | AME | AMS | Écart entre AMS et AME | Écart entre AMS et AME (%) |
 | --- | --- | --- | --- | --- |
 | 2030 | 1 440 | 1 48116 | \+ 41 | \+2,8 % |
 | 2050 | 1 337 | 1 195 | - 142 | - 10,6 % |
-<!-- /tableau -->
 
-Source : Scénarios prospectifs énergie-climat-air juin 2025 pour AME ; données DGEC de mai 2026 pour AMS.
+- **Source** : Scénarios prospectifs énergie-climat-air juin 2025 pour AME ; données DGEC de mai 2026 pour AMS.
+<!-- /tableau -->
 
 Ces différences en termes de quantité consommée d’énergie s’accompagnent d’un mix énergétique différent, proposant une énergie beaucoup plus décarbonée dans le scénario AMS.
 
-##### Tableau n° 2 : Mix-énergétique de la consommation finale à horizon 2030 selon les scénarios AME et AMS
-
 <!-- tableau id=p041-t367 pages=41 -->
-Tableau n° 2 : Mix-énergétique de la consommation finale à horizon 2030 selon les scénarios AME et AMS
+- **Titre** : Tableau n° 2 : Mix-énergétique de la consommation finale à horizon 2030 selon les scénarios AME et AMS
 
 |  | AME 2030 | AMS 2030 | Écart |
 | --- | --- | --- | --- |
@@ -679,20 +634,17 @@ Tableau n° 2 : Mix-énergétique de la consommation finale à horizon 2030 selo
 | Electricité et chaleur | 39,5 % | 46,1 % | \+ 6,6 |
 | Renouvelables thermiques | 10,2 % | 12,4 % | \+ 3,6 |
 | Hydrogène | 0,2 % | 0,3 % | \+ 0,1 |
-<!-- /tableau -->
 
-Source : Scénarios prospectifs énergie-climat-air mis à jour en juin 2025 pour AME ; données DGEC de mai 2026 pour AMS.
+- **Source** : Scénarios prospectifs énergie-climat-air mis à jour en juin 2025 pour AME ; données DGEC de mai 2026 pour AMS.
+<!-- /tableau -->
 
 [^16]: 16 Le scénario AMS présente un niveau de consommation énergétique supérieur à celui du scénario AME à horizon 2030, car la SNBC 3 intègre une trajectoire de réindustrialisation de la France, à laquelle s'ajoute le déploiement des centres de données sur le territoire national.
 
 <!-- p. 42 -->
 <!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 3 : Mix-énergétique de la consommation finale à horizon 2050 selon les scénarios AME et AMS
 
 <!-- tableau id=p042-t121 pages=42 -->
-Tableau n° 3 : Mix-énergétique de la consommation finale à horizon 2050 selon les scénarios AME et AMS
+- **Titre** : Tableau n° 3 : Mix-énergétique de la consommation finale à horizon 2050 selon les scénarios AME et AMS
 
 |  | AME 2050 | AMS 2050 | Ecart |
 | --- | --- | --- | --- |
@@ -700,9 +652,9 @@ Tableau n° 3 : Mix-énergétique de la consommation finale à horizon 2050 selo
 | Electricité et chaleur | 55,4 % | 78,2 % | \+ 22,8 |
 | Renouvelables thermiques | 9,5 % | 19,9 % | \+ 10,4 |
 | Hydrogène | 0,6 % | 1,7 % | \+ 1,1 |
-<!-- /tableau -->
 
-Source : Pour les données AME, Scénarios prospectifs énergie-climat-air mis à jour en juin 2025 ; Pour les données AMS, données DGEC.
+- **Source** : Pour les données AME, Scénarios prospectifs énergie-climat-air mis à jour en juin 2025 ; Pour les données AMS, données DGEC.
+<!-- /tableau -->
 
 À horizon 2030, entre les scénarios AME et AMS, la part de produits énergétiques fossiles dans le mix-énergétique français diffère de 10,3 points. À horizon 2050, il diffère de 34,2 points.
 
@@ -714,7 +666,6 @@ Le budget carbone 2019-2023 fixé par la SNBC-2 a été globalement respecté. A
 
 <!-- p. 43 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 41 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 4 : émissions carbone annuelles en millions de tonnes équivalent CO2
 
@@ -752,7 +703,6 @@ La période 2019-2023 a cependant été marquée par des événements exceptionn
 
 <!-- p. 44 -->
 <!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 5 : Prix de marché de l’électricité en gros en France et du pétrole (brent) – mai 2021/mai 2026
 
@@ -764,7 +714,6 @@ La nouvelle hausse des prix des énergies fossiles enregistrée à la fin du pre
 
 <!-- p. 45 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 43 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ## 2. Une fiscalité de rendement peu adaptée à des objectifs de décarbonation et de stabilisation des prix
 
@@ -782,7 +731,6 @@ L’évolution de cette taxe a conduit à y intégrer de nouveaux objectifs, pou
 
 <!-- p. 46 -->
 <!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 En premier lieu, un ensemble de régimes d’exonérations et tarifs particuliers et réduits a été prévu pour soutenir divers secteurs économiques (transport, bâtiment et travaux publics, agriculture, etc.).
 
@@ -800,7 +748,6 @@ Une composante carbone a été introduite dans les tarifs des taxes sur les éne
 
 <!-- p. 47 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 45 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 En troisième lieu, pour clarifier les circuits de financement de l’électrification, l’accise a été révisée à plusieurs reprises ces dernières années pour y intégrer d’anciennes taxes ou dispositifs budgétaires, dans une logique de simplification de la taxation de l’énergie et de sécurisation juridique de sa structure au regard du droit de l’Union européenne.
 
@@ -814,7 +761,6 @@ En dernier lieu, l’accise sur les énergies a été mobilisée pour répondre 
 
 <!-- p. 48 -->
 <!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 La taxe sur la valeur ajoutée (TVA) s’applique en outre à toutes les ventes de produits énergétiques, y compris pour des prestations portant sur des produits non soumis à l’accise (vente de bois de chauffage, de chaleur commercialisée, etc.)20. Le taux de TVA applicable est de 20 % du prix de vente (intégrant le montant de l’accise), sauf en Corse et dans les territoires ultramarins où certains taux réduits ou exonérations sont appliqués. En outre-mer, la TVA sur les produits pétroliers n’est pas applicable mais l’octroi de mer et l’octroi de mer régional s’y appliquent sur l’ensemble des produits pétroliers importés et vendus dans ces territoires. Leur taux sont définis par chaque collectivité.
 
@@ -826,7 +772,6 @@ La CTA, due sur les tarifs des réseaux de gaz et d’électricité depuis 2004,
 
 <!-- p. 49 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 47 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 M. Roland Lescure, a fait part du souhait du Gouvernement de diminuer d’environ un quart la CTA.
 
@@ -842,7 +787,6 @@ Deux nouveaux prélèvements sont entrés en vigueur en 2026. La politique publi
 
 <!-- p. 50 -->
 <!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 D’une part, l’ancien dispositif d’accès régulé à l’électricité nucléaire (ARENH) a été remplacé par un versement nucléaire universel (VNU). L’ARENH, instauré en 201023, a permis de faire bénéficier l’ensemble des consommateurs de la compétitivité du parc nucléaire historique indépendamment du choix du fournisseur. Néanmoins, l’ARENH a peu permis de développer la concurrence sur le marché de la production, selon l’Autorité de la concurrence24. Au surplus, comme l’a notamment relevé la Cour des comptes, ce dispositif a donné lieu à des « comportements opportunistes » de la part des fournisseurs alternatifs25, au détriment du consommateur. Dans ce contexte, le VNU prévoit le prélèvement d’une partie des revenus générés par le parc nucléaire historique de la société EDF au profit des autres fournisseurs qui doivent répercuter ce gain au consommateur final d’électricité.
 
@@ -852,7 +796,6 @@ D’autre part, une taxe de répartition des coûts du mécanisme de capacité e
 
 <!-- p. 51 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 49 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Pour répondre à ces défauts, un nouveau dispositif est prévu à compter de novembre 2026. Il reposera sur une acquisition directe, par le gestionnaire de réseau, des engagements de disponibilité correspondant à ses besoins auprès des producteurs. Ce nouveau dispositif sera financé par une taxe de répartition des coûts du mécanisme de capacité, acquittée par les fournisseurs d'électricité, en proportion de la consommation de leurs clients pendant les périodes de tension qui s'exercent sur le système électrique.
 
@@ -864,7 +807,6 @@ Le rendement des prélèvements sur les produits énergétiques26 représente 59
 
 <!-- p. 52 -->
 <!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 6 : Évolution du rendement de la fiscalité sur l'énergie entre 2018 et 2024 par type de prélèvement (en Md€)
 
@@ -874,7 +816,6 @@ Après un premier recul en 2020 consécutif à la crise sanitaire mais lié surt
 
 <!-- p. 53 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 51 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 7 : Évolution du rendement de la fiscalité sur les produits pétroliers raffinés, sur l’électricité et sur le gaz naturel entre 2018 et 2024 (en Md€)
 
@@ -888,7 +829,6 @@ Les énergies fossiles ont représenté une part très majoritaire du rendement 
 
 <!-- p. 54 -->
 <!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 8 : Évolution du rendement de la fiscalité sur l'énergie entre 2018 et 2024 par grands types de produit énergétique (en Md€)
 
@@ -902,7 +842,6 @@ La fiscalité sur les produits énergétiques (accise sur l’énergie, TVA et C
 
 <!-- p. 55 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 53 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 9 : Ventilation du prix des carburants au détail en France continentale (en €/L)
 
@@ -912,7 +851,6 @@ Pour les carburants, la fiscalité représentait au 15 mai 2026 environ 50 % du 
 
 <!-- p. 56 -->
 <!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 7 : Les certificats d’économie d’énergie
 
@@ -922,7 +860,6 @@ Pour l’électricité et le gaz naturel, la fiscalité représentait un peu moi
 
 <!-- p. 57 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 55 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 10 : décomposition du prix des énergies consommées par les ménages en 2025 (en €/MWh)
 
@@ -932,7 +869,6 @@ Constat n° 2 : Mi-mai 2026, la fiscalité représentait 50 % du prix de l’ess
 
 <!-- p. 58 -->
 <!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ### 2.2. Une volonté contrariée de mise en cohérence de l’accise avec les enjeux environnementaux
 
@@ -948,7 +884,6 @@ Cette directive ne concerne ni les produits énergétiques ne faisant pas l’ob
 
 <!-- p. 59 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 57 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Cette directive laisse également des marges de manœuvre aux États membres pour prévoir, à la condition qu’ils respectent des minima fixés par la directive, des taux différenciés pour certains produits (électricité d’origine solaire ou hydraulique, gaz naturel liquéfié, biocarburants, etc.), entre consommation professionnelle et consommation non professionnelle, pour les grands consommateurs d’énergie ou pour certaines utilisations (transports publics, taxis, certains services publics, etc.), ou pour des « raisons de politique spécifique », sur autorisation préalable du Conseil.
 
@@ -960,7 +895,6 @@ La DTE actuelle taxe les nouveaux carburants et combustibles à moindre intensit
 
 <!-- p. 60 -->
 <!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 La DTE n’a pas harmonisé la fiscalité au niveau européen. Ainsi, en 2021, avant les mesures mises en place par beaucoup d’États pour faire face à l’augmentation des prix de l’énergie en 2022-2023, la part de la fiscalité de l’énergie dans le PIB des États membres de l’Espace économique européen variait entre 0,7 % (Irlande) et 3,1 % du PIB (Grèce). Avec 1,8 % du PIB, la France était proche de la moyenne de l’Union européenne (1,7 % du PIB).
 
@@ -970,7 +904,6 @@ L’adoption à court terme de cette révision reste toutefois très incertaine 
 
 <!-- p. 61 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 59 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### 2.2.2. Un alourdissement des tarifs de l’accise sur les énergies fossiles interrompu entre 2019 et 2023
 
@@ -980,12 +913,9 @@ Suite au mouvement de contestation sociale intervenu à l’automne 2018 (Gilets
 
 <!-- p. 62 -->
 <!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 4 : Tarifs normaux d’accise sur les carburants
 
 <!-- tableau id=p062-t108 pages=62 -->
-Tableau n° 4 :  Tarifs normaux d’accise sur les carburants
+- **Titre** : Tableau n° 4 :  Tarifs normaux d’accise sur les carburants
 
 |  | Tarif normal jusqu'au 31/07/25 (en €/MWh) | Tarif normal du 01/08/25 au 28/02/26 (en €/MWh) | Tarif normal depuis le 01/03/26 (en €/MWh) |
 | --- | --- | --- | --- |
@@ -994,9 +924,9 @@ Tableau n° 4 :  Tarifs normaux d’accise sur les carburants
 | Essences | 76,826 | 77,647 | 77,647 |
 | Gaz de pétrole liquéfiés | 16,208 | 16,208 | 16,208 |
 | Gaz naturels | 5,23 | 5,23 | 5,23 |
-<!-- /tableau -->
 
-Source : Conseil des prélèvements obligatoires, d’après l’article L. 312-35 du CIBS.
+- **Source** : Conseil des prélèvements obligatoires, d’après l’article L. 312-35 du CIBS.
+<!-- /tableau -->
 
 Pour les autres catégories fiscales (combustibles et électricité), différentes modifications ont également été apportées en 2025 et 2026. L’accise sur le gaz et l’électricité a été allégée en 2025 pour compenser le relèvement du taux de TVA applicable aux abonnements de gaz et d’électricité. Afin de favoriser l’électrification des usages, l’article 71 de la LFI 2026 prévoit, à compter du 1er août 2026, un passage du tarif normal d’accise sur les énergies combustibles hors GPL de 10,54 à 10,73 €/MWh, tandis que le tarif normal sur l’électricité pour les ménages passera à la même date de 25,09 à 24,69 €/MWh, puis rebaissera à nouveau à 24,38 €/MWh au 1er février 2027.
 
@@ -1010,7 +940,6 @@ Pour l’année 2024, 38 régimes d’exonérations, tarifs particuliers et tari
 
 <!-- p. 63 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 61 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 11 : Panorama des exonérations, tarifs réduits et tarifs particuliers
 
@@ -1022,7 +951,6 @@ Le montant cumulé de ces différents régimes particuliers d’accise s’élev
 
 <!-- p. 64 -->
 <!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 12 : évolution du coût total des régimes particuliers d’accise sur l’énergie sur la période 2004 – 2024 (M€)
 
@@ -1032,7 +960,6 @@ Le coût de ces régimes particuliers est concentré sur dix régimes qui repré
 
 <!-- p. 65 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 63 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 13 : Les dix exonérations, tarifs particuliers et tarifs réduits d’accise sur l’énergie les plus coûteux en 2024
 
@@ -1040,7 +967,6 @@ Source : CPO. En raison du déclassement de ces dépenses fiscales depuis 2017, 
 
 <!-- p. 66 -->
 <!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 14 : Ventilation sectorielle du coût des exonérations, tarifs particuliers et tarifs réduits d’accise sur l’énergie en 2024 (réalisé) et en 2026 (prévisionnel)
 
@@ -1052,7 +978,6 @@ Cette multiplication des taux réduits, qui n’est pas propre à la France, lim
 
 <!-- p. 67 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 65 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ### 2.3. Des expériences peu concluantes d’utilisation de l’outil fiscal pour contrer la volatilité du prix de l’énergie
 
@@ -1066,7 +991,6 @@ En 2023, dans son rapport sur la TVA32, le CPO avait approuvé la décision du G
 
 <!-- p. 68 -->
 <!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Plusieurs États européens (Allemagne, Italie, Portugal, Suède) ont de leur côté annoncé des baisses des tarifs d’accise sur les carburants en réponse à la hausse du prix du pétrole de mars 2026. La France a connu par le passé deux expériences peu concluantes d’utilisation de l’accise pour porter des mesures de soutien du pouvoir d’achat en période d’augmentation du prix de l’énergie.
 
@@ -1078,7 +1002,6 @@ Pendant l’épisode inflationniste qui a suivi l’invasion de l’Ukraine en 2
 
 <!-- p. 69 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 67 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Constat n° 4 : Les mesures fiscales ne sont pas des outils pertinents de compensation des fluctuations des prix de l’énergie :  elles ne se répercutent pas intégralement dans la consommation et l’investissement, ne permettent pas de cibler les ménages et les entreprises les plus exposés et sont difficiles à retirer.
 
@@ -1090,7 +1013,6 @@ Pour parvenir à l’objectif de neutralité carbone en 2050 que s’est fixée 
 
 <!-- p. 70 -->
 <!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 (CGDD) permet d’analyser la tarification effective du carbone en France et prend en compte depuis 2023 l’intégralité des émissions de GES.
 
@@ -1102,7 +1024,6 @@ Selon ce modèle, la tarification effective moyenne du carbone en 2023 est estim
 
 <!-- p. 71 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 69 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Cette structure centrée sur l’accise a pour conséquence que la tarification carbone effective des émissions d’origine énergétique varie de manière importante selon les secteurs d’activités, du fait des exonérations et des tarifs réduits applicables. Par exemple, pour les gazoles, le gazole non routier (GNR) agricole a une taxation effective d’environ 15 €/tCO2éq, contre 170 pour le gazole utilisé pour le transport routier de marchandises et 230 pour le reste du transport routier.
 
@@ -1110,7 +1031,6 @@ Cette structure centrée sur l’accise a pour conséquence que la tarification 
 
 <!-- p. 72 -->
 <!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 16 : Tarification effective du carbone en France en 2025, ordonnée par niveau croissant de tarification
 
@@ -1120,7 +1040,6 @@ Le protocole de Kyoto, signé le 11 décembre 1997 et entré en vigueur en 2005,
 
 <!-- p. 73 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 71 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 8 : Marché carbone ou taxe carbone ?
 
@@ -1136,7 +1055,6 @@ Le but du marché carbone est de restreindre le volume des gaz à effet de serre
 
 <!-- p. 74 -->
 <!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 9 : Fonctionnement de la réserve de stabilité (SEQE/ETS 1)
 
@@ -1146,7 +1064,6 @@ Pendant une longue période (2013-2017), le prix du quota était faible, autour 
 
 <!-- p. 75 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 73 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ### 3.2. Les finalités du second marché carbone européen (SEQE ou ETS 2)
 
@@ -1160,7 +1077,6 @@ Le second marché carbone applique une logique amont : ce sont les fournisseurs 
 
 <!-- p. 76 -->
 <!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Pour y accéder, chaque État membre soumet un plan social pour le climat (PSC). La Commission n’effectue des paiements que si les jalons et cibles fixés dans le plan sont atteints. Les plans devaient être transmis au plus tard le 30 juin 2025 et le Fonds opère de 2026 à 2032. Toutefois, seule la Suède a transmis son plan dans les délais. Le FSC est alimenté par une part des quotas vendus sur le second marché carbone et par 100 millions de quotas prélevés sur le premier. Avec une contribution nationale complémentaire et minimale de 25 % du coût des plans, l’enveloppe publique mobilisée atteint au moins 81,25 Md€ sur la période 2026-2032.
 
@@ -1168,7 +1084,6 @@ Pour y accéder, chaque État membre soumet un plan social pour le climat (PSC).
 
 <!-- p. 77 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 75 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 # Chapitre II - Les effets du choc conjoncturel de prix et du choc structurel de décarbonation sur la
 
@@ -1182,7 +1097,6 @@ Ce chapitre explore les conséquences sur le niveau et la répartition de la fis
 
 <!-- p. 78 -->
 <!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ## 1. Des effets ambivalents de la hausse du prix du pétrole sur les finances publiques
 
@@ -1198,7 +1112,6 @@ L’accise sur les produits raffinés est assise sur les quantités consommées 
 
 <!-- p. 79 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 77 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Mais, assez rapidement, la consommation de carburants a tendance à se réduire quand les prix augmentent fortement. Une étude publiée par l’Insee en 2023 estime l’élasticité de la consommation de carburants pour le transport à son prix TTC entre -0,2 et -0,4 sur la base d’une analyse des données bancaires entre septembre 2021 et janvier 202342. Dans une étude antérieure de 2019, le Conseil d’analyse économique avait retenu une élasticité de -0,4543.
 
@@ -1210,7 +1123,6 @@ En 2025, la consommation de gazole a représenté 27 millions de tonnes sur laqu
 
 <!-- p. 80 -->
 <!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 En année pleine, compte tenu de ses effets négatifs sur la consommation de ces produits, l’augmentation des prix du pétrole induit donc globalement une augmentation très modérée de la fiscalité des carburants, de l’ordre de 200 M€, sous l’hypothèse d’un maintien des prix à la pompe à leur niveau de mi-mai 2026. Par ailleurs, la TVA et l’accise sont réparties entre l’État, les administrations de sécurité sociale et les collectivités territoriales. En 2026, il était prévu que l’État reçoive 51 % de l’accise et 50,6 % de la TVA. Compte tenu de ces proportions, le gain pour l’État lié aux conséquences de la hausse du pétrole sur la fiscalité des carburants serait de l’ordre de 100 M€ en année pleine avant mesures.
 
@@ -1224,7 +1136,6 @@ Les évolutions de la fiscalité des carburants sont loin d’épuiser les cons�
 
 <!-- p. 81 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 79 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 -sur le solde primaire (c’est-à-dire le solde hors charge de la dette), en valeur absolue, par l’augmentation des prélèvements obligatoires assis sur des assiettes en valeur et celle des dépenses obligatoires indexées sur les prix ;
 
@@ -1238,7 +1149,6 @@ Selon le rapport d’avancement annuel (RAA) du programme budgétaire et structu
 
 <!-- p. 82 -->
 <!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Constat n° 6 : Lorsque les prix de l’énergie hors taxes augmentent, le rendement de l’accise diminue en raison de la baisse de consommation en réaction à la hausse des prix, tandis que les recettes de TVA progressent. En faisant l’hypothèse d’un maintien du prix à son niveau de mi-mai 2026 et en appliquant les élasticités de la consommation au prix constatées lors du précédent choc de 2022-2023, l’effet de la hausse du prix du pétrole sur la fiscalité des carburants serait de l’ordre de 200 M€ en année pleine. L’effet global sur les finances publiques serait fortement négatif, à hauteur de 4,4 Md€ en 2026 selon le Gouvernement, avant prise en compte des mesures de soutien aux ménages et aux entreprises et des dépenses militaires supplémentaires, et sous l’hypothèse d’un retour du prix du pétrole à 80 $/baril à la fin de l’année.
 
@@ -1252,7 +1162,6 @@ Selon des simulations effectuées par la direction générale du Trésor47, à f
 
 <!-- p. 83 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 81 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 La notion de « double dividende » traduit l’idée que la mise en place d’une tarification du carbone (taxe carbone ou quotas échangeables mis aux enchères) peut permettre simultanément deux améliorations pour la collectivité. Le premier « dividende » est la réduction de dommages de pollution découlant directement de l’effet incitatif du signal-prix sur les comportements. Le second « dividende » serait un gain collectif, disjoint du bénéfice environnemental, permis par une utilisation pertinente des recettes budgétaires générées par la taxe environnementale ou les enchères, sous réserve qu’elle compense la perte de bien-être découlant du prélèvement. Cette utilisation pertinente pourrait être une baisse d’autres impositions jugées plus distorsives48.
 
@@ -1266,7 +1175,6 @@ En 2019, année de référence choisie pour neutraliser les effets des crises sa
 
 <!-- p. 84 -->
 <!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 L’électrification est le premier moteur micro-économique du recul des recettes, l’électricité étant moins taxée que les énergies fossiles. À ce différentiel de taxation s’ajoute un effet d’assiette : l’électrification s’accompagne de gains d’efficacité qui réduisent la quantité d’énergie finale nécessaire et donc la base taxable. Autrement dit, même à fiscalité équivalente, la montée des véhicules électriques et des systèmes électriques de chauffage érode le rendement des accises.
 
@@ -1276,7 +1184,6 @@ Sur cette base, en prenant en compte l’augmentation des recettes de l’accise
 
 <!-- p. 85 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 83 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 20 : Perte de recettes d’accise sur les énergies dans
 
@@ -1290,7 +1197,6 @@ En outre, dans le scénario AMS, elles supposent un respect de la SNBC 3. À tit
 
 <!-- p. 86 -->
 <!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 1,43 aujourd’hui) et une augmentation de la part de voitures électriques dans le parc roulant à 15 % en 2030, contre 3,1 % au 30 juin 2025, ce qui suppose que la part de voitures électriques dans les ventes de véhicules neufs augmente rapidement, pour atteindre 66 % en 2030, contre 20 % en 2025. En mars 2026, les ventes de voitures électriques totalisent 49 406 véhicules, soit 28 % de part de marché.
 
@@ -1306,7 +1212,6 @@ La répartition des recettes issues des enchères de quotas d’émission entre 
 
 <!-- p. 87 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 85 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 22 : Recette des enchères de quotas de CO2 pour la France
 
@@ -1316,26 +1221,21 @@ Selon la Commission européenne, les quotas mis aux enchères et alloués à la 
 
 <!-- p. 88 -->
 <!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 5 : Quota de CO2 mis aux enchères et alloués à la France sur la période 2026 - 2030
 
 <!-- tableau id=p088-t151 pages=88 -->
-Tableau n° 5 : Quota de CO2 mis aux enchères et alloués à la France sur la période 2026 - 2030
+- **Titre** : Tableau n° 5 : Quota de CO2 mis aux enchères et alloués à la France sur la période 2026 - 2030
 
 |  | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- |
 | Quota total | 20,1 | 16,0 | 19,1 | 25,4 | 24,0 |
-<!-- /tableau -->
 
-Source : Commission européenne, ETS cap breakdown, mai 2023.
+- **Source** : Commission européenne, ETS cap breakdown, mai 2023.
+<!-- /tableau -->
 
 Selon une analyse faite par Carbon Pulse, qui a synthétisé le prix du carbone estimé par différents acteurs, ce dernier pourrait varier entre 110 € et 200 € par tonne de CO2, à horizon 2030. À partir de ces éléments, il est possible d’estimer des recettes issues du SEQE 1 pour la France entre 2,6 et 4,8 Md€ en 2030, soit une hausse potentielle des recettes comprise entre 1,8 et 4 Md€ par rapport à 2019. Cette augmentation serait plus lente en cas de lissage du rythme de diminution des quotas gratuits, comme envisagé par la Commission dans ses propositions de décembre 2025, mais la diminution de la consommation d’énergies et la diminution de l’accise pourraient dans ce cas être également moins rapides.
 
-##### Tableau n° 6 : Estimation des recettes françaises du SEQE/ETS 1 en 2030 (en Md€)
-
 <!-- tableau id=p088-t371 pages=88 -->
-Tableau n° 6 :  Estimation des recettes françaises du SEQE/ETS 1 en 2030 (en Md€)
+- **Titre** : Tableau n° 6 :  Estimation des recettes françaises du SEQE/ETS 1 en 2030 (en Md€)
 
 |  |  | 2030 |
 | --- | --- | --- |
@@ -1343,13 +1243,12 @@ Tableau n° 6 :  Estimation des recettes françaises du SEQE/ETS 1 en 2030 (en M
 | Estimation de la recette minimale |  | 2,6 |
 |  | Estimation sur la base du prix moyen | 3,0 |
 |  | Estimation sur la base du prix médian | 2,9 |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de la commission européenne et de Carbone Pulse
+- **Source** : CPO, à partir des données de la commission européenne et de Carbone Pulse
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 87 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 10 : La France bénéficie du Fonds pour l’innovation mais pas du Fonds de modernisation
 
@@ -1363,12 +1262,9 @@ En ce qui concerne le second marché carbone, d’après la Commission européen
 
 <!-- p. 90 -->
 <!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 7 : Recettes françaises potentielles du SEQE 2 en 2030 selon le prix du quota
 
 <!-- tableau id=p090-t127 pages=90 -->
-Tableau n° 7 :  Recettes françaises potentielles du SEQE 2 en 2030 selon le prix du quota
+- **Titre** : Tableau n° 7 :  Recettes françaises potentielles du SEQE 2 en 2030 selon le prix du quota
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1388,7 +1284,6 @@ Au-delà des effets de la décarbonation sur l’accise et des recettes des ench
 
 <!-- p. 91 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 89 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Le rapport sur la situation et les perspectives des finances publiques de la Cour des comptes de 202452 estime les effets de la transition bas-carbone sur le ratio d’endettement à horizon 2030, en prenant en compte les effets directs des dépenses publiques de décarbonation et de l’érosion des recettes fiscales sur les énergies fossiles, ainsi que l’effet indirect négatif de la décarbonation sur la croissance du PIB avec une réduction du taux de croissance de 0,1 point par an. Deux scénarios sont proposés : un scénario optimiste sans érosion des recettes d’accise sur les énergies (qui seraient compensées par de nouvelles recettes) et avec une dépense publique modérée ; un scénario pessimiste avec une érosion des recettes d’accise sur les énergies non compensée et une hausse importante des dépenses publiques. Par rapport à un scénario tendanciel sans politique de décarbonation, le scénario pessimiste augmenterait le ratio d’endettement de presque 7 points de PIB en 2030, tandis qu’il augmenterait d’environ 4 points dans le scénario optimiste.
 
@@ -1398,7 +1293,6 @@ Dans son rapport sur les enjeux de la transition économique vers la neutralité
 
 <!-- p. 92 -->
 <!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Les effets macroéconomiques de la décarbonation et les politiques menées pour l’accompagner auront ainsi des impacts sur les finances publiques qui sont difficiles à tous chiffrer mais qu’il convient de prendre en compte en complément des effets attendus sur la fiscalité de l’énergie.
 
@@ -1414,12 +1308,9 @@ En fonction de leur mix énergétique mais aussi des dépenses fiscales dont ils
 
 <!-- p. 93 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 91 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 8 : Prix de la consommation finale d’énergie par secteur d’activité en €/MWh
 
 <!-- tableau id=p093-t151 pages=93 -->
-Tableau n° 8 : Prix de la consommation finale d’énergie par secteur d’activité en €/MWh
+- **Titre** : Tableau n° 8 : Prix de la consommation finale d’énergie par secteur d’activité en €/MWh
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,9 +1320,9 @@ Tableau n° 8 : Prix de la consommation finale d’énergie par secteur d’acti
 | Tertiaire | 82 | 86 | 86 | 91 | 116 | 173 |
 | Agriculture – pêche | 73 | 75 | 63 | 74 | 104 | 111 |
 | Consommation finale énergétique (hors charbon et hauts-fourneaux) | 97 | 99 | 93 | 103 | 133 | 147 |
-<!-- /tableau -->
 
-Source : SDES, bilan énergétique de la France en 2024
+- **Source** : SDES, bilan énergétique de la France en 2024
+<!-- /tableau -->
 
 ##### 2.2.2. Les répercussions du prix du carbone sur les entreprises
 
@@ -1445,13 +1336,11 @@ Une étude de la Fabrique de l’industrie a tenté de calculer les répercussio
 
 <!-- p. 94 -->
 <!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 17 : Surcoût carbone par secteur, en % du chiffre d’affaires
 
 <!-- p. 95 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 93 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Ces données représentent une mesure « brute » de l’impact de la tarification du carbone sans prendre en compte les apports possibles du progrès technologique55, les effets de substitution entre secteurs ni les reports ou les diminutions de la demande finale adressée à chaque secteur. Le déplacement global de l’offre et de la demande sous l’effet du « coût carbone » dépendra également d’autres paramètres tels que l’inflation et ses effets comportementaux, la compétitivité des entreprises face à la concurrence, le coût d’opportunité relatif des investissements pour limiter les émissions de CO2 et les dispositifs d’accompagnement.
 
@@ -1467,7 +1356,6 @@ L'expérience européenne a ouvert la voie à la création d'autres systèmes de
 
 <!-- p. 96 -->
 <!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 À cette date, l’éventail des prix explicites du carbone est très large : il oscille entre 1 centime de USD pour la Basse Californie (Mexique) et 160 USD par tonne de CO2eq en Uruguay. Seules 20 % des émissions couvertes sont tarifées conformément aux recommandations de la commission Stern-Stiglitz57, qui estimait en 2017 qu’un signal-prix pleinement incitatif nécessitait un niveau compris entre 40 et 80 USD/tCO₂e d’ici 2020 et entre 50 et 100 USD/tCO₂e d’ici 2030. Environ 74 % des émissions couvertes sont aujourd’hui soumises à un prix inférieur à 20 USD/tCO₂e.
 
@@ -1479,7 +1367,6 @@ Sous le régime du SEQE/ETS 1, les mécanismes qui existent pour faire face au r
 
 <!-- p. 97 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 95 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Toutefois, même si elle contribue à prévenir les fuites de carbone, l’allocation de quotas à titre gratuit affaiblit le signal-prix du SEQE/ETS 1 par rapport à la mise aux enchères intégrale et a donc une incidence négative sur l’incitation à investir dans une réduction supplémentaire des émissions de gaz à effet de serre.
 
@@ -1491,7 +1378,6 @@ ado about nothing. Dechezleprêtre A., C. Gennaioli, R. Martin, M. Muûls et T. 
 
 <!-- p. 98 -->
 <!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 premières servant à fabriquer les produits couverts). Ces secteurs ont été sélectionnés pour leur forte intensité carbone et leur exposition à la concurrence internationale, caractérisant leur exposition au risque de fuite de carbone.
 
@@ -1505,7 +1391,6 @@ Le MACF repose, pour l’essentiel, sur des données déclaratives fournies par 
 
 <!-- p. 99 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 97 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 2023 sur plusieurs points structurants. Les importateurs dont le volume total d’importations de marchandises MACF n’excède pas 50 tonnes nettes par an sont désormais exemptés de l’ensemble des obligations MACF. Selon les travaux préparatoires, ce nouveau seuil devrait exempter 90% des importateurs, en particulier les petites et moyennes entreprises, tout en conservant la quasi-totalité des émissions couvertes par le MACF, concentrées sur un nombre limité de grands importateurs. Par ailleurs, afin d’alléger la contrainte opérationnelle pesant sur les importateurs, le règlement de 2025 fixe la date limite de dépôt de la déclaration annuelle MACF et de restitution des certificats au 30 septembre de l’année suivant l’année d’importation, offrant ainsi un délai pour la collecte et la vérification des données ainsi que pour l’achat des certificats.
 
@@ -1515,7 +1400,6 @@ Au-delà des cas de fraude, il existe un risque de contournement par un déplace
 
 <!-- p. 100 -->
 <!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 En théorie, le MACF est conçu pour compenser la disparition des allocations gratuites : à mesure que les producteurs européens paient pleinement le prix du carbone, les importations doivent supporter un coût carbone équivalent, de manière à préserver un traitement égal. Si, dans la pratique, le MACF venait à être contourné par certains pays tiers, ce compromis serait remis en cause : les entreprises européennes se retrouveraient alors à supporter le plein coût du carbone sans bénéficier de la protection attendue sur le marché intérieur. Les producteurs européens verraient alors leurs marges comprimées et leurs parts de marché menacées, sans qu’il y ait pour autant de bénéfice climatique global, les émissions étant simplement déplacées hors d’Europe.
 
@@ -1527,7 +1411,6 @@ Constat n° 9 : Le mécanisme d’ajustement carbone aux frontières, entré en 
 
 <!-- p. 101 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 99 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ### 2.3. À fiscalité inchangée, des taux d’effort énergétiques des ménages appelés à diminuer sous l’effet de la décarbonation mais durablement hétérogènes
 
@@ -1541,7 +1424,6 @@ Le taux d’effort énergétique varie selon l’énergie principale de chauffag
 
 <!-- p. 102 -->
 <!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 23 : Taux d’effort énergétique des ménages français en 2019
 
@@ -1551,7 +1433,6 @@ Par cinquième de niveau de vie
 
 <!-- p. 103 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 101 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Selon la catégorie de commune
 
@@ -1565,21 +1446,18 @@ Ainsi le taux d’effort qui était de 8,5 % en 2019 diminuerait dans le scénar
 
 <!-- p. 104 -->
 <!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
-
-##### Tableau n° 9 : Évolution du taux d’effort énergétique entre 2019 et 2030
 
 <!-- tableau id=p104-t145 pages=104 -->
-Tableau n° 9 : Évolution du taux d’effort énergétique entre 2019 et 2030
+- **Titre** : Tableau n° 9 : Évolution du taux d’effort énergétique entre 2019 et 2030
 
 | En % de niveau de vie | Taux d’effort total | Dont fiscalité | Dont SEQE/ETS 2 |
 | --- | --- | --- | --- |
 | 2019 | 8,5 | 4,0 | 0,0 |
 | 2030-AME | 7,2 | 2,3 | 0,363 |
 | 2030-AMS | 7,1 | 2,1 | 0,3 |
-<!-- /tableau -->
 
-Source : CGDD, modèle Prometheus, hypothèses SNBC 3, avril 2026
+- **Source** : CGDD, modèle Prometheus, hypothèses SNBC 3, avril 2026
+<!-- /tableau -->
 
 Ces résultats s’expliquent par les effets de l’électrification du parc automobile (l’électricité représentant une source d’énergie moins taxée que les carburants fossiles pour le transport) et des efforts d’efficacité énergétique pour le chauffage. Le taux d’effort diminue plus fortement pour les ménages dont le niveau de vie est le plus faible et pour ceux qui habitent en zone rurale, mais reste fortement hétérogène.
 
@@ -1589,7 +1467,6 @@ Cette simulation qui repose sur l’atteinte des objectifs d’efficacité éner
 
 <!-- p. 105 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 103 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 24 : Répartition du taux d'effort énergétique des ménages français en 2030, scénario AMS avec SEQE 2/ETS2
 
@@ -1601,7 +1478,6 @@ Source : CGDD, modèle Prometheus, hypothèses SNBC 3, avril 2026
 
 <!-- p. 106 -->
 <!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Constat n° 10 : Sous les hypothèses de la troisième stratégie nationale bas carbone, et hors coûts d’investissement pour réaliser la transition, la décarbonation de la consommation énergétique des ménages permettrait une baisse de leur taux d’effort énergétique moyen à horizon 2030 en raison notamment de la moindre taxation de l’électricité par rapport aux carburants. En revanche, le prix de l’énergie et le taux d’effort augmenteraient fortement pour les ménages qui continueraient à utiliser des énergies fossiles et ne réduiraient pas leur consommation.
 
@@ -1613,7 +1489,6 @@ Ces éléments tendent à conforter la faisabilité d’un déploiement du secon
 
 <!-- p. 107 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 105 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 # Chapitre III - Les pistes d’évolution de
 
@@ -1633,7 +1508,6 @@ La mise en œuvre de l’ensemble de ces mesures laisserait subsister une perte 
 
 <!-- p. 108 -->
 <!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ## 1. À court terme, ne pas utiliser l’outil fiscal pour compenser l’augmentation du prix des énergies fossiles
 
@@ -1649,7 +1523,6 @@ De façon générale, la politique monétaire doit rester l’outil privilégié
 
 <!-- p. 109 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 107 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Les éventuelles mesures de soutien aux entreprises et aux ménages les plus exposés doivent prendre la forme d’instruments de trésorerie en cas de choc de très court terme.
 
@@ -1665,7 +1538,6 @@ Face à la hausse des prix de l’énergie consécutive à l’invasion russe de
 
 <!-- p. 110 -->
 <!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 La contribution de solidarité n’a permis d’encaisser en France que 69 M€ en 2023. Cette situation s’explique par l’importance des pertes reportables du principal acteur du secteur sur son activité française, situation qui reste identique en 2026.
 
@@ -1679,7 +1551,6 @@ Les personnes utilisant une voiture privée pour se rendre sur leur lieu de trav
 
 <!-- p. 111 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 109 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Ce barème forfaitaire, fixé par arrêté du ministre chargé du budget, dépend de la puissance administrative du véhicule en chevaux fiscaux (CV) et de la distance parcourue (article 83 du CGI).
 
@@ -1691,7 +1562,6 @@ La méthode de calcul des frais kilométriques a été critiquée dans un docume
 
 <!-- p. 112 -->
 <!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Le barème des indemnités kilométriques est toutefois un outil d’évaluation simplifié permettant une meilleure appréciation de la capacité contributive des ménages. Il n’a donc pas vocation à porter une politique incitative ou redistributive.
 
@@ -1707,7 +1577,6 @@ En revanche, l’étude de cas-types met en évidence que ce barème, censé rep
 
 <!-- p. 113 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 111 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ## 2. À moyen terme, adapter la fiscalité au déploiement des marchés carbone
 
@@ -1725,14 +1594,11 @@ D’autre part, des majorations régionales d’accise optionnelles (mais souven
 
 <!-- p. 114 -->
 <!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Malgré ces deux mises en conformité, trois taux réduits d’accise sur les taxis, les aménagements et entretiens de pistes et routes dans les massifs montagneux et les véhicules d’intervention des services départementaux d’incendie et de secours demeurent non-conformes au cadre européen.
 
-##### Tableau n° 11 : Suivi des tarifs réduits d’accise sur les énergies incompatibles avec la directive sur la taxation de l’énergie
-
 <!-- tableau id=p114-t217 pages=114 -->
-Tableau n° 11 : Suivi des tarifs réduits d’accise sur les énergies incompatibles avec la directive sur la taxation de l’énergie
+- **Titre** : Tableau n° 11 : Suivi des tarifs réduits d’accise sur les énergies incompatibles avec la directive sur la taxation de l’énergie
 
 | Type de consommation | Catégorie fiscale au sens du CIBS | Tarif d'accise national 2025 (en €/MWh) (a) | Tarif minimum européen (en €/MWh)* (b) | Différence entre les deux tarifs (a-b) | Gain pour l'État attendu du réalignement tarifaire pour l'activité (en M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -1740,9 +1606,9 @@ Tableau n° 11 : Suivi des tarifs réduits d’accise sur les énergies incompat
 | Aménagements et entretien de pistes et routes dans les massifs montagneux |  | 18,82 | 33 | -14,18 | 3,5 |
 | Intervention des véhicules des services d'incendie et de secours |  | 0 | 33 | -33 | 10,8 |
 |  | Essences carburant | 0 | 40,388 | -40,388 |  |
-<!-- /tableau -->
 
-Source : Calculs CPO, sur le fondement de la directive 2003/96/CE du 27 octobre 2003 (notamment son annexe I), du CIBS et du tome II des Voies et moyens du PLF 2026.
+- **Source** : Calculs CPO, sur le fondement de la directive 2003/96/CE du 27 octobre 2003 (notamment son annexe I), du CIBS et du tome II des Voies et moyens du PLF 2026.
+<!-- /tableau -->
 
 Méthode : Conversions réalisées sur le fondement des articles 2-1 à 2-4 de l’arrêté du 13 13 décembre 2022 constatant divers tarifs et seuils de régime d'impositions relatifs à certaines impositions sur les biens et services.
 
@@ -1756,14 +1622,11 @@ Afin de soutenir le développement des biocarburants, quatre tarifs réduits d�
 
 <!-- p. 115 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 113 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ED95. La réduction des tarifs par rapport aux carburants « classiques » est comprise entre 2,25 €/MWh (pour le SP95-E10) et 59,753 €/MWh (pour l’E85).
 
-##### Tableau n° 12 : Tarifs d’accise sur les biocarburants en France
-
 <!-- tableau id=p115-t157 pages=115 -->
-Tableau n° 12 :  Tarifs d’accise sur les biocarburants en France
+- **Titre** : Tableau n° 12 :  Tarifs d’accise sur les biocarburants en France
 
 | Bio-carburant | Tarif en 20225 (€/Mwh) | Écart au tarif normal | Coût en 2019 | Coût en 2024 | Croissance du coût 2019-2024 | Publics |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1771,9 +1634,9 @@ Tableau n° 12 :  Tarifs d’accise sur les biocarburants en France
 | E85 | 17,894 | -59,753 | 185 | 501 | 271% |  |
 | B100 | 12,905 | -32,285 | 2 | 148 | 7 400% | Transport routier de marchan-dises |
 | ED95 | 12,119 | -33,071 | 0,5 | 2 | 400% |  |
-<!-- /tableau -->
 
-Source : Calculs CPO, sur le fondement des articles L. 312-80 à L. 312-84 du CIBS et du tome II des Voies et moyens annexés au PLF 2021 et au PLF 2026.
+- **Source** : Calculs CPO, sur le fondement des articles L. 312-80 à L. 312-84 du CIBS et du tome II des Voies et moyens annexés au PLF 2021 et au PLF 2026.
+<!-- /tableau -->
 
 Méthode : Au 1er mars 2026, le tarif normal de l’accise sur les carburants était de 60,75 €/MWh pour les gazoles et de 77,647 €/MWh pour les essences. Le tarif réduit pour le transport routier était de 45,19 €/MWh.
 
@@ -1785,7 +1648,6 @@ En premier lieu, comme l’a déjà relevé la Cour des comptes, la méthode de 
 
 <!-- p. 116 -->
 <!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 En deuxième lieu, ces tarifs réduits favorisent très majoritairement des biocarburants conventionnels, à concurrence alimentaire (à 78 % pour le biodiésel et 69 % pour les bio-essences).
 
@@ -1801,7 +1663,6 @@ D’une part, le tarif réduit des biocarburants pourrait être révisé afin de
 
 <!-- p. 117 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 115 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 objectives de surcoût afin de fonder les réductions d’accise sur les biocarburants sur des données objectives.
 
@@ -1811,7 +1672,6 @@ D’autre part, les incitations au développement des biocarburants pourraient �
 
 <!-- p. 118 -->
 <!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Recommandation n° 2 : Aligner les taux d’accise qui ne respecteraient pas les minima prévus par la directive taxation de l’énergie avec ces minimas et mettre en conformité les incitations au développement des biocarburants avec la directive RED III.
 
@@ -1827,7 +1687,6 @@ Une première option pourrait être de neutraliser la diminution des quotas grat
 
 <!-- p. 119 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 117 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Une seconde option pourrait être de prévoir le maintien à moyen terme des taux réduits et exonérations applicables à certains secteurs concernés par l’évolution de la tarification du premier marché carbone et la création du second. Pour éviter les effets d’aubaine et assurer un cadre de concurrence équitable au niveau international, les taux réduits et exonérations pourraient être ciblés sur les secteurs très exposés à la concurrence internationale et ayant une consommation importante d’énergie rapportée à leur coût de production. Cette option présenterait plusieurs avantages. D’une part, elle permettrait de garantir une plus grande stabilité pour les entreprises concernées. La date exacte de sortie de ce régime pourrait être définie à l’avance par le législateur afin de donner à ces entreprises une visibilité sur le cadre fiscal applicable à leur consommation d’énergie. D’autre part, elle permettrait de renforcer la place des marchés carbone dans la tarification effective du carbone et ainsi de mieux couvrir les émissions non énergétiques de gaz à effet de serre.
 
@@ -1835,7 +1694,6 @@ Cette option serait également conciliable avec une sortie plus rapide des tarif
 
 <!-- p. 120 -->
 <!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 25 : Exposition internationale par secteur d’activité en fonction du ratio consommation d’énergie/production en 2023
 
@@ -1847,7 +1705,6 @@ Source : CPO, d’après la méthode de l’Insee Grand Est (exposition internat
 
 <!-- p. 121 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 119 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Les régimes dérogatoires d’accise sur les énergies fossiles bénéficiant à des secteurs ayant une faible exposition internationale et une faible intensité énergétique auraient vocation à être remises en cause assez rapidement.
 
@@ -1863,7 +1720,6 @@ La transition de ce secteur est en effet essentielle pour garantir le respect de
 
 <!-- p. 122 -->
 <!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 26 : Répartition modale du transport intérieur de marchandises en Europe en 2022
 
@@ -1875,7 +1731,6 @@ Compte tenu de l’arrivée à maturité d’une alternative technologique et du
 
 <!-- p. 123 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 121 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 L’engagement d’une hausse anticipée de ce tarif réduit au niveau national risquerait à l’inverse d’aggraver le différentiel de concurrence du transport routier international de marchandises français par rapport à ses concurrents européens. En effet, bien que bénéficiant d’un tarif réduit de 45,19 €/MWh85, le gazole commercial utilisé pour le transport de marchandises est plus coûteux que celui vendu dans le reste de l’UE (37,91 €/MWh en moyenne pour l’année 2024). Seule la Finlande dispose d’un niveau d’un tarif d’accise plus élevé pour le transport routier de marchandises.
 
@@ -1889,7 +1744,6 @@ Les gazoles dits « non routiers » (GNR), également appelés gazoles « rouges
 
 <!-- p. 124 -->
 <!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Afin de soutenir la transition écologique, l’article 60 de la loi de finances pour 2020 prévoyait la suppression progressive en trois étapes du tarif réduit sur le GNR agricole et non agricole entre 2020 et 202287, avec en parallèle des mesures d’accompagnement, notamment la mise en œuvre de dispositifs de suramortissement visant à faciliter l’acquisition d’engins recourant à des énergies alternatives et à soutenir les petites et moyennes entreprises distribuant uniquement du GNR.
 
@@ -1903,7 +1757,6 @@ En outre, une révision de l’accise ne répondrait que partiellement aux enjeu
 
 <!-- p. 125 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 123 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Ce maintien à moyen terme du tarif applicable début 202689 ne préjugerait pas de ses modalités de mise en œuvre, le mécanisme de remise intégrale dès la facturation devant faire l’objet d’une évaluation de son efficacité dans la lutte contre la fraude.
 
@@ -1919,7 +1772,6 @@ Au niveau national, la taxe sur les billets d’avion (TSBA) a été révisée d
 
 <!-- p. 126 -->
 <!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Au niveau international, plusieurs propositions sont envisagées.
 
@@ -1929,7 +1781,6 @@ D’une part, au niveau de l’Union européenne, le projet de révision initial
 
 <!-- p. 127 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 125 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 D’autre part, plusieurs mécanismes internationaux de réduction ou de compensation des émissions de CO2 ont été adoptés ou sont en cours d’adoption.
 
@@ -1943,7 +1794,6 @@ Ces mécanismes européens ou internationaux, bien qu’imparfaits, sont à priv
 
 <!-- p. 128 -->
 <!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### 2.2.4. Des tarifs réduits sur l’industrie déjà conditionnés à des critères d’exposition internationale
 
@@ -1955,20 +1805,17 @@ Dans un contexte où le SEQE/ETS 2 aura vocation à s’appliquer à l’ensembl
 
 <!-- p. 129 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 127 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
-
-##### Graphique n° 27 : prix de l’électricité et du gaz dans l’industrie en Chine, en Europe et aux États-Unis en 2024
 
 <!-- tableau id=p129-t121 pages=129 -->
-Graphique n° 27 :  prix de l’électricité et du gaz dans l’industrie en Chine, en Europe et aux États-Unis en 2024
+- **Titre** : Graphique n° 27 :  prix de l’électricité et du gaz dans l’industrie en Chine, en Europe et aux États-Unis en 2024
 
 | En USD/MWh | Chine | États-Unis | France |
 | --- | --- | --- | --- |
 | Électricité | 88 | 81,3 | 208,45 |
 | Gaz naturel | 55 | 14,37 | 81,58 |
-<!-- /tableau -->
 
-Source :AIE, 2026
+- **Source** : AIE, 2026
+<!-- /tableau -->
 
 Au sein de l’Union européenne, en 2024, le prix du gaz naturel pour les entreprises en France est supérieur à la moyenne européenne avec un niveau de taxes proche de cette moyenne. En revanche, le prix de l’électricité pour les entreprises en France est significativement inférieur à la moyenne de l’Union européenne en 2024, notamment en raison de taxes qui n’étaient pas revenues à leur niveau d’avant l’épisode d’inflation de 2022-2023.
 
@@ -1980,7 +1827,6 @@ Source : SDES, Eurostat
 
 <!-- p. 130 -->
 <!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 29 : prix du gaz naturel hors TVA (en € par MWh)
 
@@ -1992,7 +1838,6 @@ Recommandation n° 3 : Dans le contexte du déploiement du second marché carbon
 
 <!-- p. 131 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 129 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ### 2.3. Poursuivre graduellement la révision de la structure des taux normaux d’accise sur l’énergie pour accompagner la transition énergétique
 
@@ -2008,7 +1853,6 @@ Un véhicule essence consomme davantage pour une distance similaire et émet 11 
 
 <!-- p. 132 -->
 <!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Dans ce contexte et afin d’atteindre la neutralité carbone en 2050, le plan climat élaboré en 2017 prévoyait notamment en son axe 4 d’assurer « la convergence de la fiscalité essence-diésel au cours du quinquennat ». À partir de 2018 et à la suite du mouvement des gilets jaunes, ce rattrapage n’a pas eu lieu dans le calendrier escompté.
 
@@ -2024,7 +1868,6 @@ Le prix moyen toutes taxes comprises de l’électricité pour les ménages rapp
 
 <!-- p. 133 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 131 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 30 : décomposition du prix de l’électricité et des combustibles fossiles pour les ménages en 2024
 
@@ -2038,7 +1881,6 @@ Constat n° 12 : La structure actuelle des taux normaux de l’accise sur les é
 
 <!-- p. 134 -->
 <!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Le projet de révision de la directive taxation de l’énergie prévoit notamment de réviser les minima de taxation garantis par la directive, afin de s’assurer que ces minima soient plus cohérents avec la transition énergétique et notamment que le minimum sur l’électricité soit plus faible que celui sur le gaz naturel. Si les débats sur ce projet de directive sont toujours en cours au Conseil, cette disposition figure encore dans le projet de compromis présenté pour discussion au Conseil par la présidence danoise en novembre 2025 et la Commission européenne a annoncé pour mai 2026 une nouvelle proposition de texte visant à abaisser les taxes sur l’électricité et les frais de réseau.
 
@@ -2054,7 +1896,6 @@ Recommandation n° 5 : Engager, à l’échéance de l’actuelle période de d�
 
 <!-- p. 135 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 133 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Pour tenir compte de la situation des ménages qui ne pourraient financer un changement de leur mode de chauffage, des aides à l’investissement devront être déployées (cf. chapitre II).
 
@@ -2068,7 +1909,6 @@ En revanche, à l’horizon de la fin de la transition énergétique, même en r
 
 <!-- p. 136 -->
 <!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ### 3.1. Une augmentation d’autres taxes indirectes ne doit pas être écartée a priori
 
@@ -2084,7 +1924,6 @@ Au niveau agrégé, le rendement d'une hausse uniforme de TVA serait principalem
 
 <!-- p. 137 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 135 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Cette exposition différente au relèvement de la TVA doit néanmoins être mise en regard des évolutions des taux d’effort énergétique permises notamment par le niveau de taxation plus faible de l’électricité par rapport aux carburants. Les simulations du CGDD présentées au chapitre II mettent en évidence, dans le scénario AMS de la SNBC 3, une baisse moyenne du taux d’effort énergétique de 1,4 point en 2030 ; celle-ci atteint 2,5 points pour le premier cinquième de niveau de vie, malgré la mise en œuvre du SEQE/ETS 2, contre seulement 0,7 point pour le cinquième le plus aisé.
 
@@ -2100,7 +1939,6 @@ Cette propriété qui reste en partie vraie à court terme l’est de moins en m
 
 <!-- p. 138 -->
 <!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 11 : Une taxation des contenus audiovisuels numériques au rendement limité
 
@@ -2112,7 +1950,6 @@ La fiscalité des carburants joue aujourd’hui un rôle important dans la tarif
 
 <!-- p. 139 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 137 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### 3.2.1. Des externalités négatives du transport routier en baisse mais moins bien couvertes par la fiscalité après la décarbonation
 
@@ -2128,7 +1965,6 @@ En milieu urbain, la fiscalité de l’usage passe également par les redevances
 
 <!-- p. 140 -->
 <!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Enfin, l’usage de certaines infrastructures routières fait l’objet de péages, qui sont juridiquement des redevances. Le code de la voirie routière pose le principe de la gratuité des autoroutes, tout en prévoyant la possibilité d’instaurer des péages lorsque la construction ou l’exploitation est concédée à un tiers, ou lorsque le péage est affecté au financement d’ouvrages particuliers. Les péages autoroutiers perçus sur le réseau concédé couvrent ainsi les coûts d’exploitation, d’entretien et d’investissement, ainsi que la rémunération des capitaux investis par les concessionnaires, sous le contrôle de l’État et de l’Autorité de régulation des transports qui veille, notamment, au respect des règles de fixation des tarifs. Ces redevances contribuent à renchérir l’usage de l’automobile sur certains axes, en particulier les grands itinéraires interurbains, et constituent un élément important du coût de la mobilité routière pour les usagers.
 
@@ -2140,7 +1976,6 @@ Enfin, l’usage de certaines infrastructures routières fait l’objet de péag
 
 <!-- p. 141 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 139 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Graphique n° 31 : Taux de couverture des externalités liées à l’usage des véhicules routiers dans le scénario AMS
 
@@ -2156,7 +1991,6 @@ Chaque kilomètre parcouru génère des coûts pour la collectivité : émission
 
 <!-- p. 142 -->
 <!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Le cadre de toute taxe ou redevance kilométrique applicable aux véhicules routiers est déterminé par la directive 1999/62/CE, dite « Eurovignette », modifiée en dernier lieu par la directive (UE) 2022/362. Ce texte fixe les règles communes applicables aux États membres lorsqu’ils choisissent de faire payer les usagers pour l’utilisation de certaines infrastructures routières. Le texte prohibe le cumul de plusieurs instruments sur un même tronçon pour une même catégorie de véhicules. En revanche, un péage unique peut comprendre plusieurs composantes (coûts d’infrastructure, coûts externes de pollution et de bruit, voire congestion), dès lors qu’elles respectent, s’agissant des poids lourds, les plafonds et les méthodes de calcul fixés par le droit de l’Union et qu’elles n’aboutissent pas à une discrimination directe ou indirecte fondée sur la nationalité ou l’origine des transports. Une « taxe kilométrique » sur les voitures particulières, lorsqu’elle est liée à l’usage de l’infrastructure, s’analyse, au regard de la directive, comme un péage fondé sur la distance parcourue.
 
@@ -2168,7 +2002,6 @@ Du fait de la réforme opérée par la directive (UE) 2022/362, les États membr
 
 <!-- p. 143 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 141 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### Encadré 12 : Les taxes kilométriques en Allemagne, en Islande et au Royaume-Uni
 
@@ -2182,7 +2015,6 @@ Le projet de loi-cadre relatif au développement des transports prévoit le main
 
 <!-- p. 144 -->
 <!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Les possibilités de développement d’une taxe kilométrique ne concerneraient donc que le réseau non concédé, dans le cadre de projets portés par les collectivités territoriales. L’échec passé de l’écotaxe en France, malgré des réussites à l’étranger, montre l’importance d’une réflexion fine en amont sur les caractéristiques du réseau soumis à taxation pour faciliter l’acceptation de la taxe et, dans le cas d’un système nécessitant des infrastructures lourdes de collecte, l’importance d’une stabilité du droit applicable pour amortir les équipements.
 
@@ -2192,7 +2024,6 @@ La création d’une taxe kilométrique pour les poids lourds en Allemagne (LKW-
 
 <!-- p. 145 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 143 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### 3.2.3. Des marges d’évolution de la fiscalité des véhicules routiers
 
@@ -2206,7 +2037,6 @@ La fiscalité liée à la détention se caractérise par une dissymétrie marqu�
 
 <!-- p. 146 -->
 <!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 1ᵉʳ janvier 2024 la taxe annuelle sur les émissions de polluants atmosphériques. S’y ajoute une taxe annuelle incitative au verdissement des flottes de plus de 100 véhicules, instaurée par la LFI pour 2025. À côté de ces taxes pesant sur les véhicules de tourisme, la détention de véhicules lourds de transport de marchandises reste soumise à une imposition annuelle spécifique (taxe annuelle sur les véhicules lourds de transport de marchandises), héritière de l’ancienne « taxe à l’essieu ».
 
@@ -2220,7 +2050,6 @@ Tout en possédant les mêmes avantages de simplicité de mise en œuvre et de g
 
 <!-- p. 147 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 145 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 ##### 3.2.4. L’augmentation de l’accise sur l’électricité ne saurait être anticipée au risque de bloquer la transition du transport
 
@@ -2230,7 +2059,6 @@ Cette perspective se heurte aujourd’hui à l’absence de solution technique p
 
 <!-- p. 148 -->
 <!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 L’électricité constitue un flux homogène : le réseau ne distingue pas, par nature, les kWh destinés à l’éclairage, au chauffage, à l’industrie ou à la recharge d’un véhicule électrique. La différenciation ne peut intervenir qu’au niveau des installations terminales et des dispositifs de mesure qui y sont associés. Pour les bornes publiques ou semi-publiques (voirie, parkings, commerces, entreprises ouvertes au public), la quantité d’électricité délivrée à chaque session est déjà mesurée et fait l’objet d’une facturation spécifique, ce qui n’est pas le cas pour l’ensemble des bornes privées. Dans la grande majorité des logements, la recharge s’effectue soit sur des prises domestiques classiques, soit via des bornes murales raccordées au tableau général. Le compteur principal mesure la consommation globale du site sans ventilation par usage. Pour que l’administration fiscale puisse appliquer une accise spécifique à la seule consommation liée aux véhicules, il serait nécessaire d’isoler ces consommations par un dispositif de comptage dédié et certifié.
 
@@ -2240,7 +2068,6 @@ Si une solution technique semble donc exister, des obstacles juridiques et prati
 
 <!-- p. 149 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 147 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 En termes de politique publique, une hausse trop précoce de l’accise sur l’électricité pour les recharges de véhicules pourrait entraîner des difficultés dans l’électrification du parc automobile, pourtant indispensable à la décarbonation. Cela réduirait directement l’avantage économique de la voiture électrique à l’usage. Aujourd’hui, une partie de l’attractivité des véhicules électriques repose sur un coût au kilomètre inférieur à celui d’un véhicule thermique, grâce à une électricité moins taxée que les carburants fossiles. En renchérissant l’électricité, on réduit l’écart entre le « plein » électrique et le plein de carburant : le signal prix en faveur de l’électrique devient moins lisible. Pour un ménage, surtout modeste, l’arbitrage entre garder un véhicule thermique amorti ou investir dans un véhicule électrique plus cher à l’achat devient alors moins favorable au basculement.
 
@@ -2252,7 +2079,6 @@ Si elle est envisageable en fin de période, l’augmentation de l’accise sur 
 
 <!-- p. 150 -->
 <!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Constat n° 14 : Une différenciation des tarifs d’accise sur l’électricité en fonction de l’usage n’est pas souhaitable pendant la transition. À plus long terme, elle nécessiterait une base juridique européenne et des évolutions technologiques des compteurs.
 
@@ -2270,7 +2096,6 @@ Recommandation n° 6 : Définir une stratégie à long terme pour faire face aux
 
 <!-- p. 151 -->
 <!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 149 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 # Conclusion
 
@@ -2284,7 +2109,6 @@ Les ménages qui auront pu mener à bien les investissements de d’efficacité 
 
 <!-- p. 152 -->
 <!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Quel avenir pour la fiscalité de l'énergie ? - juin 2026 Conseil des prélèvements obligatoires -->
 
 Les effets de la diminution des quotas gratuits du premier marché carbone et de la mise en place du second se feront également sentir sur les entreprises qui bénéficient aujourd’hui, pour nombre d’elles, de tarifs réduits d’accise sur les carburants, le gaz ou l’électricité. La maturité et la compétitivité des alternatives technologiques aux énergies fossiles dans ces secteurs et l’exposition internationale des entreprises concernées devront être prises en compte dans la réévaluation des dépenses fiscales favorables aux énergies fossiles.
 

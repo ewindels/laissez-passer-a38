@@ -82,7 +82,7 @@ tions alimentaires d’une journée entière, lors d’interviews téléphonique
 ### questions complémentaires.
 
 <!-- tableau id=p003-t326 pages=3 -->
-À l’issue de l’étude vous recevrez, si vous le souhaitez, un bilan alimentaire gratuit com-parant vos consommations alimentaires aux recommandations nationales actuelles.
+- **Titre** : À l’issue de l’étude vous recevrez, si vous le souhaitez, un bilan alimentaire gratuit com-parant vos consommations alimentaires aux recommandations nationales actuelles.
 
 |  |
 | --- |

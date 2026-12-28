@@ -32,7 +32,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 ##### Octobre 2022
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Sommaire
 
@@ -64,7 +63,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 <!-- sommaire -->
 - II - Avis de la Cour sur la cohérence du tableau patrimonial au 31 décembre 2021 — p. 87
@@ -98,7 +96,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -135,7 +132,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 <!-- sommaire -->
 - II - Des droits à redéfinir — p. 251
@@ -170,7 +166,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 7
@@ -183,7 +178,6 @@ FINANCES ET COMPTES PUBLICS LA SÉCURITÉ
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Procédures et méthodes
 
@@ -199,7 +193,6 @@ La préparation du rapport est assurée, au sein de la Cour, par la chambre char
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité
 
@@ -216,7 +209,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 Le projet de rapport soumis à la chambre du conseil a été préparé par la sixième chambre de la Cour des comptes, présidée par M. Morin, président de chambre, et composée de MM. Diricq, Viola, Machard, Rabaté, de la Guéronnière, Colcombet, Fulachier, Appia, Mmes Hamayon, Mondoloni, MM. Feltesse, Chastenet de Géry, Seiller, Burckel, Fourrier, conseillers maîtres et M. Guégano, conseiller maître en service extraordinaire.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -243,7 +235,6 @@ Le projet de rapport a été examiné et approuvé le 8 juin et le 12 juillet 20
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Délibéré
 
@@ -270,7 +261,6 @@ Mme Wirgin, secrétaire générale, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 20 septembre 2022.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Récapitulatif des recommandations
 
@@ -284,7 +274,6 @@ Fait à la Cour, le 20 septembre 2022.
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 \5. Définir une stratégie pluriannuelle de négociations conventionnelles, conformément aux objectifs de coordination et de gradation des soins fixés par la stratégie nationale de santé, et ajuster à cet effet le cadre législatif et réglementaire (ministère chargé de la santé et des affaires sociales, Cnam) ;
 
@@ -303,7 +292,6 @@ Fait à la Cour, le 20 septembre 2022.
 \12. Objectiver les charges que les forfaits techniques ont pour objet de couvrir et mettre en place dans les applications de l’assurance maladie un système assurant le comptage du nombre de ces forfaits facturés au cours de l’exercice (ministère chargé de la santé, Cnam) ;
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -327,7 +315,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 \20. Publier l’arrêté rendant obligatoire pour les employeurs publics la déclaration des accidents de service et maladies professionnelles à la CNRACL, ainsi qu’à la Cnam afin de faciliter la coordination de la prévention des risques professionnels dans l’ensemble du secteur médico-social (ministère chargé de la santé et des affaires sociales, DGAFP, DGCL, CNRACL) ;
 
@@ -346,7 +333,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 [^2]: 2 Cf. recommandation n° 9 du rapport de la Cour des comptes, « La prise en charge médicale des personnes âgées en Ehpad : un nouveau modèle à construire », février 2022.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -368,7 +354,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 \34. Parmi les possibilités d’utilisation des données du DRM, privilégier celle permettant de sécuriser le paiement à bon droit des prestations sociales pour leurs bénéficiaires et les organismes sociaux ; à ce titre, autoriser dans le droit positif l’usage du DRM pour le contrôle a posteriori des prestations versées, que celles-ci aient ou non été liquidées avec son concours (ministère chargé de la sécurité sociale, organismes sociaux) ;
 
@@ -385,7 +370,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \40. Élargir l’assiette des cotisations à la part des dividendes versés aux dirigeants des SAS et SASU et aux gérants non associés, minoritaires ou égalitaires de SARL qui dépasse un certain seuil, en adaptant à cette fin le dispositif en vigueur pour les gérants majoritaires de SARL (ministère chargé de la sécurité sociale).
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Introduction générale
 
@@ -403,7 +387,6 @@ Comme la Cour l’a rappelé à l’occasion de l’analyse de la situation et d
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### Une situation financière dégradée, un redressement à engager (Partie I)
 
@@ -418,7 +401,6 @@ En 2022, le déficit de la sécurité sociale continuerait à se réduire grâce
 En raison de leur nature et pour ne pas faire peser sur les générations futures la charge de leur financement, les dépenses sociales ne sauraient être durablement financées par emprunt. Il convient donc d’engager rapidement les réformes et mesures à même d’assurer un retour effectif de la sécurité sociale à l’équilibre financier.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -444,7 +426,6 @@ De 2010 à 2021, hors médicament et dépenses de biologie, la croissance des d�
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Alors que l’assurance maladie engage la renégociation des conventions avec certaines professions, la Cour propose de faire évoluer le cadre et le contenu de cet exercice.
 
@@ -461,7 +442,6 @@ Le recours aux actes d’imagerie médicale se développe sous l’effet de l’
 Le secteur est cependant marqué par certains handicaps : une prise en compte trop lente de l’innovation dans la liste des actes remboursés par l’assurance maladie ; une activité hospitalière en difficulté croissante du fait d’une préférence de plus en plus marquée des radiologues pour l’exercice libéral, moins contraignant et nettement plus rémunérateur ; enfin, des difficultés d’accès aux soins, du fait d’une répartition territoriale inégalitaire, auxquelles la réforme récente du régime des autorisations apporte des remèdes qui paraissent encore insuffisants.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -489,7 +469,6 @@ L’enquête conduite par la Cour éclaire de manière inédite la gravité de l
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 La prévention des risques professionnels, pour laquelle la Cour formule plusieurs recommandations, constitue donc un enjeu prioritaire d’amélioration de l’attractivité du secteur médico-social et de la qualité du service rendu aux usagers.
 
@@ -506,7 +485,6 @@ Les trois chapitres de cette troisième partie du rapport d’application des lo
 Le bilan dressé est contrasté. Il illustre, dans chaque cas, la nécessité de poursuivre les efforts de réforme, qu’il s’agisse de la prestation d’accueil du jeune enfant (chapitre VIII), des modalités de calcul et de versement des prestations sociales sous condition de ressources (chapitre IX) ou de l’intégration au régime général de la gestion des prestations de sécurité sociale versées aux travailleurs indépendants (chapitre X).
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -530,7 +508,6 @@ La Cour a analysé les apports du dispositif de ressources mensuelles (DRM) à t
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Poursuivre la transformation de la sécurité sociale
 
@@ -543,14 +520,12 @@ Cette opération, préparée et mise en œuvre avec méthode, a été menée à 
 [^6]: 6 Cour des comptes, La Mutualité sociale agricole, rapport public thématique, mai 2020.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Première partie
 
 # Une situation financière dégradée, un redressement à engager
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre I
 
@@ -562,7 +537,6 @@ Cette opération, préparée et mise en œuvre avec méthode, a été menée à 
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -577,7 +551,6 @@ Pour 2022, les prévisions de recettes et de dépenses de la LFSS 2022 s’avèr
 Le présent rapport analyse le redressement limité des finances sociales en 2021 (I), leurs perspectives pour 2022 (II) et les conditions d’une trajectoire de retour à l’équilibre à partir de 2023, qui nécessite la réalisation de réformes à même de contenir l’évolution des dépenses et de prévenir un transfert continu de déficits aux générations futures (III).
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -601,7 +574,6 @@ La LFSS 2022, qui prenait en compte les hypothèses de conjoncture de la deuxiè
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 À périmètre constant9, le déficit du régime général et du FSV s’est réduit de 14,0 Md€ par rapport à 2020, le report de recettes de prélèvements sociaux des travailleurs indépendants de 2020 à 2021 expliquant toutefois ce progrès à hauteur de 10 Md€10.
 
@@ -616,7 +588,6 @@ Source : Cour des comptes d’après les comptes définitifs des régimes de sé
 [^9]: 9 Dans l’ensemble de ce chapitre, le terme « à périmètre constant » signifie : en prenant en compte pour 2020 la caisse nationale de solidarité pour l’autonomie (CNSA) afin de permettre une comparaison homogène des données 2020 et 2021. En 2021, le périmètre du régime général s’est élargi à la cinquième branche autonomie, gérée par la CNSA. 10 Les cotisations et contributions sociales des travailleurs indépendants ont été appelées et comptabilisées en 2020 sur la base de la moitié du dernier revenu professionnel connu. De ce fait, 5 Md€ de recettes de 2020 ont été enregistrées en 2021. Voir Cour des comptes, rapport de certification des comptes du régime général de sécurité sociale, exercice 2021, mai 2022, ainsi que l’annexe au présent chapitre.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -624,10 +595,8 @@ LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAI
 
 Comme le montre le tableau ci-après, la branche maladie porte l’essentiel du déficit. Par rapport à 2019, la branche vieillesse et le FSV, pris ensemble, ont réalisé un moindre déficit, tandis que les branches AT-MP et famille ont dégagé des excédents accrus.
 
-###### Tableau n° 1 : comparaison des soldes 2021 à la prévision initiale et aux soldes 2020 et 2019 (en Md€)
-
 <!-- tableau id=p035-t277 pages=35 -->
-Tableau n° 1 : comparaison des soldes 2021 à la prévision initiale et aux soldes 2020 et 2019 (en Md€)
+- **Titre** : Tableau n° 1 : comparaison des soldes 2021 à la prévision initiale et aux soldes 2020 et 2019 (en Md€)
 
 |  | Réalisé 2021 | LFSS 2021 | Écart | Réalisé 2020 pro forma | Effets de périmètre | Réalisé 2020 | Écart au pro forma | Réalisé 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,12 +621,9 @@ Tableau n° 1 : comparaison des soldes 2021 à la prévision initiale et aux sol
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
-
-###### Tableau n° 2 : produits nets 2021 du régime général et du FSV par branches (en Md€)
 
 <!-- tableau id=p036-t191 pages=36 -->
-Tableau n° 2 : produits nets 2021 du régime général et du FSV par branches (en Md€)
+- **Titre** : Tableau n° 2 : produits nets 2021 du régime général et du FSV par branches (en Md€)
 
 |  | Réalisé 2021 | LFSS 2021 | Écart | Écart | Réalisé 2020 pro forma | Effets de périmètre | Réalisé 2020 | Écart au pro forma | Écart au pro forma | Réalisé 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -675,10 +641,8 @@ Nota : Le pro forma 2020 intègre les recettes propres de la CNSA (écart de pé
 
 Par nature de recettes, l’évolution très favorable des produits nets en 2021 a trois origines principales : les effets du rebond de l’économie sur les principales assiettes de financement de la sécurité sociale (masse salariale au premier chef, consommation et revenus du capital), la stabilité du montant des recettes à caractère non récurrent, ainsi que la chute des charges liées au recouvrement des prélèvements sociaux11.
 
-###### Tableau n° 3 : produits nets 2021 du régime général et du FSV par natures de recettes (en Md€)
-
 <!-- tableau id=p036-t469 pages=36 -->
-Tableau n° 3 : produits nets 2021 du régime général et du FSV par natures de recettes (en Md€)
+- **Titre** : Tableau n° 3 : produits nets 2021 du régime général et du FSV par natures de recettes (en Md€)
 
 |  | Réalisé 2021 | LFSS 2021 | Écart | Écart | Réalisé 2020 | Écart | Écart | Réalisé 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,14 +655,13 @@ Tableau n° 3 : produits nets 2021 du régime général et du FSV par natures de
 | Transferts nets reçus | 4,1 | 2,2 | 1,9 | 88,3 % | 8,9 | - 4,8 | - 53,4 % | 4,0 |
 | Autres produits nets | 9,8 | 8,2 | 1,6 | 19,4 % | 8,3 | 1,5 | 17,9 % | 6,7 |
 | Total produits RG + FSV | 435,2 | 407,9 | 27,3 | 6,7 % | 390,8 | 44,5 | 11,4 % | 402,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2021 et de la DSS
+- **Source** : Cour des comptes, d’après les données de la LFSS 2021 et de la DSS
+<!-- /tableau -->
 
 [^11]: 11 Elles sont passées de 7,5 Md€, en 2020 à 0,5 Md€ en 2021 en raison de la baisse du taux moyen de dépréciation des créances sur les cotisants après le déploiement de plans d’apurement pour les créances constituées pendant la crise sanitaire et en raison de la correction d’un excès de dotations en 2020, estimé entre 1 et 1,5 Md€.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -722,7 +685,6 @@ En dehors d’un effet de périmètre mineur15, la forte progression des recette
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 (- 0,8 %, contre + 14,2 % en 2020) reflète les impacts de sens opposé de l’effet en année pleine 2021 de la dernière augmentation des droits de novembre 2020 et de la reprise des achats transfrontaliers.
 
@@ -741,16 +703,13 @@ En 2020, les charges nettes du régime général (RG) et du FSV avaient fortemen
 [^16]: 16 Cette soulte avait été versée par les IEG en 2005, dans le cadre de l’adossement de leur régime spécial de retraite aux régimes de droit commun des salariés.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
 39
 
-###### Tableau n° 4 : charges nettes des branches du RG et du FSV (en Md€)
-
 <!-- tableau id=p039-t197 pages=39 -->
-Tableau n° 4 : charges nettes des branches du RG et du FSV (en Md€)
+- **Titre** : Tableau n° 4 : charges nettes des branches du RG et du FSV (en Md€)
 
 |  | Réalisé 2021 | LFSS 2021 | Écart | Écart | Réalisé 2020 pro forma | Effets de périmètre | Réalisé 2020 | Écart au pro forma | Écart au pro forma |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -762,9 +721,9 @@ Tableau n° 4 : charges nettes des branches du RG et du FSV (en Md€)
 | Total régime général | 458,0 | 442,0 | 16,0 | 3,6 % | 431,6 | 3,9 | 427,8 | 26,4 | 6,1 % |
 | FSV | 19,3 | 19,2 | 0,1 | 0,3 % | 19,1 |  | 19,1 | 0,1 | 0,7 % |
 | Régime général + FSV | 459,6 | 443,7 | 15,9 | 3,6 % | 433,3 | 3,9 | 429,4 | 26,3 | 6,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction de la sécurité sociale et LFSS 2021
+- **Source** : Cour des comptes d’après les données de la direction de la sécurité sociale et LFSS 2021
+<!-- /tableau -->
 
 ##### 1 - Un Ondam en dépassement de 14,4 Md€, du fait de sous-évaluations et d’un fort niveau de dépenses de crise
 
@@ -778,7 +737,6 @@ Le ministère chargé de la sécurité sociale a modifié en 2021 l’affectatio
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 La frontière entre les sous-objectifs des établissements de santé et du
 
@@ -788,10 +746,8 @@ Selon des données provisoires18, le montant des dépenses relevant de l’Ondam
 
 Cette hausse conduit à un dépassement de 14,4 Md€ par rapport à l’objectif prévu par la LFSS 2021 (contre 13,9 Md€ en 2020). Ce dépassement provient principalement des dépenses supplémentaires liées à la crise sanitaire (13,9 Md€). Son ampleur a été atténuée par des remises et contributions, versées par les entreprises pharmaceutiques, plus élevées (+ 1,7 Md€) que prévu, en raison notamment de l’activation en 2021 de la clause de sauvegarde19.
 
-###### Tableau n° 5 : exécution 2021 de l’Ondam comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
-
 <!-- tableau id=p040-t443 pages=40 -->
-Tableau n° 5 : exécution 2021 de l’Ondam comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
+- **Titre** : Tableau n° 5 : exécution 2021 de l’Ondam comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
 
 |  | Réalisé 2021 provisoire | Objectif 2021 LFSS 2021 | Écart | Écart | Réalisé 2020 définitif | Écart | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -808,7 +764,6 @@ Nota : l’exécution 2020 est présentée selon le périmètre des dépenses de
 [^17]: 17 La LFSS 2022 a par ailleurs prévu que le FIR soit renommé fonds d’intervention régional et au soutien à l’investissement (Firsi). 18 L’Ondam définitif n’est arrêté qu’en année n+2, après connaissance du montant définitif des remises pharmaceutiques et des dépenses de soins rattachées à l’exercice. 19 Les entreprises pharmaceutiques sont tenues de verser une contribution à l’assurance maladie lorsque leur chiffre d’affaires au titre des médicaments remboursables est supérieur à un seuil déterminé par la loi. Il existe aussi une clause de sauvegarde pour certains dispositifs médicaux.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -832,12 +787,9 @@ Comme en 2020, certaines dépenses de crise ne sont toujours pas considérées c
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
-
-###### Tableau n° 6 : exécution 2021 des dépenses de crise comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
 
 <!-- tableau id=p042-t195 pages=42 -->
-Tableau n° 6 : exécution 2021 des dépenses de crise comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
+- **Titre** : Tableau n° 6 : exécution 2021 des dépenses de crise comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
 
 |  | Réalisé 2021 provisoire | Objectif 2021 LFSS 2021 | Écart | Réalisé 2020 définitif | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -847,9 +799,9 @@ Tableau n° 6 : exécution 2021 des dépenses de crise comparée à l’objectif
 | Fonds d'intervention régional | 0,4 |  | 0,4 | 0,3 | 0,1 |
 | Autres prises en charge | 4,3 | 0,8 | 3,4 | 4,8 | - 0,5 |
 | Total dépenses liées à la crise sanitaire | 18,0 | 4,3 | 13,7 | 18,3 | - 0,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction de la sécurité sociale
+- **Source** : Cour des comptes d’après les données de la direction de la sécurité sociale
+<!-- /tableau -->
 
 En 2021, les 18,2 Md€ de dépenses de crise ont recouvert pour l’essentiel les tests diagnostiques (7,1 Md€ en ville et à l’hôpital, contre 2,6 Md€ en 2020), la campagne vaccinale (5,0 Md€, en ville et à l’hôpital), des surcoûts dans les établissements de santé et médico-sociaux (3,6 Md€), des dotations à Santé publique France (SPF) hors vaccination et tests (1,1 Md€) et les indemnités journalières dérogatoires (0,9 Md€).
 
@@ -862,7 +814,6 @@ En 2021, la campagne de vaccination a coûté 5,0 Md€, dont 3,0 Md€ pour l�
 [^21]: 21 Cour des comptes, Les dépenses publiques pendant la crise et le bilan opérationnel de leur utilisation, communication à la commission des finances de l’Assemblée nationale, juillet 2021.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -890,7 +841,6 @@ La transformation et la revalorisation des métiers des soignants (pilier 1) est
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 S’agissant des investissements dans les établissements et du numérique en santé (pilier 2), près de 1,1 Md€ aurait été engagé (contre 1,2 Md€ prévu en LFSS 2021). Au titre de ce pilier d’un montant de 6 Md€, relevant du plan « France relance » et financé par l’Union européenne, il est prévu de consacrer 2,5 Md€ (sur cinq ans) aux projets hospitaliers prioritaires23, 1,4 Md€ (sur 3 ans) au rattrapage du retard sur le numérique en santé à l’hôpital et en ville et 2,1 Md€ (sur cinq ans) à la modernisation des Ehpad et des résidences autonomie.
 
@@ -901,16 +851,13 @@ Les dépenses de soins de ville, d’un montant de 105 Md€, ont augmenté de 1
 [^23]: 23 Tels que des travaux de modernisation et de rénovation immobilières, de renouvellement du mobilier et de mise en conformité d’installations.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
 45
 
-###### Tableau n° 7 : exécution 2021 des soins de ville comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
-
 <!-- tableau id=p045-t209 pages=45 -->
-Tableau n° 7 : exécution 2021 des soins de ville comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
+- **Titre** : Tableau n° 7 : exécution 2021 des soins de ville comparée à l’objectif initial de la LFSS 2021 et à l’exécution 2020 (en Md€)
 
 |  | Réalisé 2021 provisoire | Objectif 2021 LFSS 2021 | Écart | Écart | Réalisé 2020 définitif | Écart | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -945,7 +892,6 @@ Nota : l’exécution 2020 est présentée selon le périmètre des dépenses de
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Hors crise sanitaire, l’activité a renoué avec son dynamisme d’avant-crise : les dépenses d’honoraires de médecins spécialistes et de chirurgiens-dentistes, de soins infirmiers et de masso-kinésithérapie, et de transports de patients ont été particulièrement dynamiques.
 
@@ -962,7 +908,6 @@ L’évolution des dépenses relatives aux établissements de santé prévue par
 [^24]: 24 Cf. Cour des comptes, La réforme du 100% Santé, communication à la commission des affaires sociales du Sénat, juillet 2022. 25 Instruction n° DGOS/R4/2021/252 du 14 décembre 2021 relative à la mise en œuvre de la mesure 5 du pacte de refondation des urgences.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -984,7 +929,6 @@ La hausse des dépenses a également été soutenue par le maintien en 2021 du d
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 e)  Des dépenses du secteur médico-social soutenues par le Ségur de la santé et des améliorations dans la prise en charge de résidents
 
@@ -1001,7 +945,6 @@ S’agissant du sous-objectif du fonds d’intervention régional (FIR), les dé
 [^28]: 28 Développement de l’accès aux structures de répit pour les proches aidants, prime pour la formation des aides-soignants, création de nouvelles places, etc.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1021,12 +964,9 @@ En 2021, les charges nettes de la branche vieillesse du régime général ont at
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
-
-###### Tableau n° 8 : prestations légales de la branche vieillesse du régime général (en Md€)
 
 <!-- tableau id=p050-t195 pages=50 -->
-Tableau n° 8 : prestations légales de la branche vieillesse du régime général (en Md€)
+- **Titre** : Tableau n° 8 : prestations légales de la branche vieillesse du régime général (en Md€)
 
 | M€ | 2021 › Droits propres | 2021 › Droits dérivés | 2021 › Total | 2020 › Droits propres | 2020 › Droits dérivés | 2020 › Total | Écart | Écart (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,9 +975,9 @@ Tableau n° 8 : prestations légales de la branche vieillesse du régime génér
 | vieillesse |  |  |  |  |  |  |  | 1,5% |
 | Majorations | 4,2 | 0,7 | 4,9 | 4,2 | 0,7 | 4,9 | 0,0 | 0,8% |
 | Total | 123,1 | 12,3 | 135,4 | 120,4 | 12,2 | 132,6 | 2,8 | 2,1% |
-<!-- /tableau -->
 
-Source : comptes de la branche vieillesse du régime général
+- **Source** : comptes de la branche vieillesse du régime général
+<!-- /tableau -->
 
 Le nombre de bénéficiaires de pensions de droit propre (14,9 millions fin 2021) a augmenté de 1 % par rapport à 2020 (+ 0,3 % l’année précédente). Le nombre de demandes de liquidation des droits à retraite s’est élevé à un peu plus de 660 000 (+ 3 % par rapport à 2020).
 
@@ -1054,7 +994,6 @@ En 2021, les charges nettes de la branche famille se sont élevées à 48,9 Md�
 [^30]: 30 Les prestations de retraite avaient été revalorisées au 1er janvier 2020 de 1 % lorsque leur montant total (toutes prestations tous régimes de base et complémentaires confondus) était inférieur à 2 000 € et de 0,3 % pour celles dépassant ce seuil.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1064,10 +1003,8 @@ Les dépenses de prestations légales ont baissé par rapport à 2020 (- 0,6 % �
 
 La diminution des allocations en faveur de la famille reflète la baisse du nombre d’enfants couverts par les prestations31, le relèvement (+ 0,9 %) des plafonds de ressources de l’ensemble des prestations et une faible revalorisation (+ 0,1 %) de la base mensuelle des allocations familiales (BMAF et la non-reconduction de la majoration de 100 € appliquée en 2020 à l’allocation de rentrée scolaire.
 
-###### Tableau n° 9 : prestations légales de la branche famille (en Md€)
-
 <!-- tableau id=p051-t301 pages=51 -->
-Tableau n° 9 : prestations légales de la branche famille (en Md€)
+- **Titre** : Tableau n° 9 : prestations légales de la branche famille (en Md€)
 
 |  | 2021 | 2020 | Écart | Écart | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1076,9 +1013,9 @@ Tableau n° 9 : prestations légales de la branche famille (en Md€)
 | Autres prestations | 0,3 | 1,4 | - 1,1 | - 80,4 % | 1,3 |
 | Sous-total hors AEEH | 30,0 | 30,1 | - 0,2 | - 0,6 % | 30,3 |
 | Total prestations légales | 30,0 | 31,3 | - 0,1 | - 0,4 % | 31,4 |
-<!-- /tableau -->
 
-Source : Comptes de la branche famille et CCSS de juillet 2022
+- **Source** : Comptes de la branche famille et CCSS de juillet 2022
+<!-- /tableau -->
 
 L’évolution des dépenses de la prestation d’accueil du jeune enfant (Paje)32, traduit des effets de sens contraires selon ses quatre composantes : alignement à la baisse des montants et plafonds de l’allocation de base sur ceux du complément familial pour les naissances à compter d’avril 2018 ; réduction continue du recours à la prestation partagée d'éducation de l'enfant (Prépare) ; effet haussier de l’avancement du versement de la prime à la naissance du 2ème mois après la naissance au 7ème mois de grossesse ; contrecoup en 2021, pour le complément de libre choix du mode de garde, de la baisse exceptionnelle du recours aux gardes à domicile et aux assistantes-maternelles en 2020 pendant la crise sanitaire.
 
@@ -1088,7 +1025,6 @@ Les prestations extra-légales d’action sociale se sont élevées à 5,6 Md€
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ## II - En 2022, une poursuite de la réduction du déficit grâce à la seule dynamique des recettes
 
@@ -1107,7 +1043,6 @@ L’augmentation du prix des matières premières, les ruptures dans les chaîne
 [^33]: 33 En application de la loi organique relative aux lois de financement de la sécurité sociale du 14 mars 2022, les PLFSS soumettent à l’approbation du Parlement des tableaux d’équilibre relatifs à l’ensemble des régimes de base de sécurité sociale et au FSV, mais plus de tableau d’équilibre propre au seul régime général.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1129,7 +1064,6 @@ L’effet favorable sur les recettes du dynamisme de la masse salariale en 2022 
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En dehors des droits sur les tabacs (- 5,5 %), les autres recettes que celles assises sur les revenus du travail seraient également très dynamiques : CSG sur les revenus du capital (+ 9,2 %), taxe sur les salaires (+ 7,3 %), TVA (+ 5,1 %) et CSG sur les revenus de remplacement (+ 2,6 % sur l’ensemble de ces revenus et + 4,9 % sur les seules retraites).
 
@@ -1148,7 +1082,6 @@ Le montant de l’Ondam prévu par la LFSS 2022 intégrait une provision de 4,9 
 [^34]: 34 Contribution versée à l'assurance maladie quand la progression du chiffre d'affaires des laboratoires pharmaceutiques au titre des spécialités remboursables en France dépasse un seuil fixé par la loi de financement de la sécurité sociale. 35 Dont 2,5 Md€ de dotations à Santé publique France (SPF) pour l’achat de vaccins, 0,1 Md€ à SPF hors vaccination, 1,6 Md€ de tests de dépistage et 0,7 Md€ au titre de la campagne vaccinale.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1172,7 +1105,6 @@ Malgré le niveau élevé de progression des dépenses hors covid pris en compte
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Le maintien d’une activité des établissements de santé publics et privés non-lucratifs à un niveau inférieur à celui de l’avant crise sanitaire n’a pas d’effet modérateur sur les dépenses du fait de la reconduction de la garantie de financement37 jusqu’à la fin de l’année 2022. Selon la CCSS de septembre, les dépenses relatives aux établissements de santé publics et privés seraient néanmoins inférieures de 0,4 Md€ à la prévision initiale, malgré les mesures relatives aux urgences et aux soins non programmés, sous l’effet d’une évolution plus modérée des dépenses relatives aux produits de la liste en sus, nettes de remises.
 
@@ -1191,16 +1123,13 @@ Le déficit connaîtrait ainsi une réduction importante par rapport à 2021 (de
 [^37]: 37 Ce dispositif garantit aux établissements de santé dont l’activité a baissé par rapport à l’avant crise sanitaire le maintien de leurs recettes antérieures de séjours et de séances, majorées des augmentations de tarifs intervenues depuis lors.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
 57
 
-###### Tableau n° 10 : prévisions de produits nets, charges nettes et soldes 2022 des régimes de base de sécurité sociale et du FSV (en Md€)
-
 <!-- tableau id=p057-t205 pages=57 -->
-Tableau n° 10 : prévisions de produits nets, charges nettes et soldes 2022 des régimes de base de sécurité sociale et du FSV (en Md€)
+- **Titre** : Tableau n° 10 : prévisions de produits nets, charges nettes et soldes 2022 des régimes de base de sécurité sociale et du FSV (en Md€)
 
 |  | PLFSS 2023 | LFSS 2022 | Écart | Écart | Réalisé 2021 | Écart | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1227,9 +1156,9 @@ Tableau n° 10 : prévisions de produits nets, charges nettes et soldes 2022 des
 | FSV | 1,3 | -1,7 | 3,0 |  | -1,5 | 2,8 |  |
 | Vieillesse + FSV | -1,7 | -4,7 | 3,0 |  | -2,6 | 0,9 |  |
 | Total soldes ROBSS + FSV | -17,8 | -21,4 | 3,6 |  | -24,3 | 6,5 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la CCSS de septembre 2022 et la LFSS 2022
+- **Source** : Cour des comptes d’après la CCSS de septembre 2022 et la LFSS 2022
+<!-- /tableau -->
 
 ##### 2 - Hors dépenses liées à la crise sanitaire, un déficit 2022 de même niveau qu’en 2021, malgré le dynamisme des recettes
 
@@ -1237,7 +1166,6 @@ Pour importante qu’elle soit, la réduction en 2022 par rapport à 2021 du dé
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Ainsi, la progression des dépenses non liées à la crise sanitaire (+ 28,8 Md€, soit + 5,2 %) absorberait entièrement la forte augmentation des recettes permise par le dynamisme de l’emploi et des salaires.
 
@@ -1252,7 +1180,6 @@ Les développements de cette sous-partie procèdent de la prise de connaissance 
 Le projet de loi de financement de la sécurité sociale (PLFSS) pour 2023, adopté par le conseil des ministres le 26 septembre, prévoit que le déficit des régimes de base de sécurité sociale et du FSV continuerait à se réduire en 2023, mais repartirait à la hausse en 2024.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1272,7 +1199,6 @@ S’agissant des prévisions de dépenses, le HCFP a en revanche estimé qu’el
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En particulier, le PLFSS pour 2023 anticipe une quasi-disparition des dépenses d’assurance maladie liées à la crise sanitaire, dont le montant ne s’élèverait plus qu’à 1 Md€38, contre 11,5 Md€ anticipés pour 2022. Grâce à cette évolution, les dépenses de l’Ondam diminueraient légèrement en valeur absolue (- 0,8 %). Le HCFP a estimé que cette estimation, qui suppose notamment une chute massive des dépenses de tests (division par 20 par rapport à 2021), « risque de se révéler très insuffisante ».
 
@@ -1289,7 +1215,6 @@ La hausse du déficit serait concentrée sur le sous-ensemble constitué par la 
 [^38]: 38 Dont 0,6 Md€ au titre de la vaccination (0,4 Md€ pour les achats de vaccins et 0,2 Md€ pour leur administration) et 0,4 Md€ au titre des tests de dépistage.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1311,7 +1236,6 @@ Le déficit de la branche maladie se réduirait quant à lui à moins de 3 Md€
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’effort de maîtrise des dépenses nécessaire à la réalisation de cet objectif serait d’autant plus significatif qu’il ferait suite à une hausse de grande ampleur des dépenses hors covid depuis 2019, qui a conduit à augmenter le montant de l’Ondam en valeur absolue de près d’un quart en quatre ans. En effet, en 2023, le montant des dépenses de l’Ondam hors covid atteindrait 243,1 Md€, contre 200,3 Md€ en 2019 (+ 21,4 %, à comparer à une hausse des prix hors tabac de 12,9 % en cumul). Pour près d’un tiers, cette hausse traduit l’incidence des mesures du Ségur de la santé, entendu au sens large (+ 13,4 Md€ de dépenses en cumul en 2023, dont 10,9 Md€ de dépenses pérennes de revalorisations salariales dans les établissements de santé et médico-sociaux).
 
@@ -1322,16 +1246,13 @@ Enfin, dans son avis relatif au projet de loi de programmation des finances publ
 [^40]: 40 Les périmètres ne sont pas parfaitement comparables. Si on retirait les dépenses médico-sociales de l’Ondam, l’évolution des dépenses serait encore plus ralentie.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
 63
 
-###### Tableau n° 11 : principales hypothèses de l’annexe B du PLFSS 2023
-
 <!-- tableau id=p063-t197 pages=63 -->
-Tableau n° 11 : principales hypothèses de l’annexe B du PLFSS 2023
+- **Titre** : Tableau n° 11 : principales hypothèses de l’annexe B du PLFSS 2023
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -1340,9 +1261,9 @@ Tableau n° 11 : principales hypothèses de l’annexe B du PLFSS 2023
 | › Masse salariale privée | 8,6 % | 5,0 % | 3,9 % | 3,6 % | 3,4 % |
 | › Ondam | 2,7 % | 4,1 % | 2,7 % | 2,7 % | 2,6 % |
 | › Ondam hors crise sanitaire | 5,6 % | 3,7 % | 2,7 % | 2,7 % | 2,6 % |
-<!-- /tableau -->
 
-Source : annexe B du PLFSS 2023
+- **Source** : annexe B du PLFSS 2023
+<!-- /tableau -->
 
 #### B - Un risque d’augmentation continue de la dette sociale à prévenir
 
@@ -1358,14 +1279,11 @@ L’accumulation des déficits expose l’Acoss à des risques croissants de ref
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Des décrets ont fixé les versements de la Cades à l’Acoss à 20 Md€ en 2020, 40 Md€ en 2021 et 40 Md€ en 2022. Le tableau ci-après donne la répartition par exercice et par nature d’opérations des versements intervenus depuis 2021, ainsi que de ceux pouvant être anticipés pour 2023.
 
-###### Tableau n° 12 : montants repris par la Cades par exercices et par catégories d’opérations (en Md€)
-
 <!-- tableau id=p064-t378 pages=64 -->
-Tableau n° 12 : montants repris par la Cades par exercices et par catégories d’opérations (en Md€)
+- **Titre** : Tableau n° 12 : montants repris par la Cades par exercices et par catégories d’opérations (en Md€)
 
 |  | 2020 | 2021 | 2022 | 2023 (p) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1375,16 +1293,15 @@ Tableau n° 12 : montants repris par la Cades par exercices et par catégories d
 | Dette établissements de santé |  | 5,0 | 5,0 | 3,0 | 13,0 |
 | Reste pour reprise déficits 2022 et 2023 |  |  |  | 31,3 | 31,3 |
 | Total | 20,0 | 40,0 | 40,0 | 36,0 | 136,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes des exercices 2020 et 2021, les décrets n° 020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-19 du 10 janvier 2022 et la LFSS 2022
+- **Source** : Cour des comptes d’après les comptes des exercices 2020 et 2021, les décrets n° 020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-19 du 10 janvier 2022 et la LFSS 2022
+<!-- /tableau -->
 
 La Cades n’a finalement pas repris les déficits 2020 de la branche vieillesse et de la branche famille, au motif que les situations nettes de ces branches restaient excédentaires à fin 2020 après l’imputation des déficits 202042. Les seuls déficits repris pour l’exercice 2020 ont été ceux de la branche maladie et du FSV. Il en serait de même en 2023 pour la reprise des déficits 2021, la branche vieillesse conservant une situation nette positive à fin 2021.
 
 [^42]: 42 Décret n° 2022-23 du 11 janvier 2022.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1398,19 +1315,17 @@ La crise sanitaire a interrompu cette évolution favorable. La dette sociale por
 
 Au regard des soldes pour l’année 2022 prévus par le PLFSS pour 2023, la dette sociale progresserait à nouveau de 4,9 Md€ en 2022, pour atteindre 159,6 Md€ en fin d’année, soit un niveau plus élevé, en valeur absolue, que le point haut précédemment atteint en 2014 (158,3 Md€).
 
-###### Tableau n° 13 : évolution de la dette sociale portée par la Cades et par l’Acoss (2018-2021, en Md€)
-
 <!-- tableau id=p065-t435 pages=65 -->
-Tableau n° 13 : évolution de la dette sociale portée par la Cades et par l’Acoss (2018-2021, en Md€)
+- **Titre** : Tableau n° 13 : évolution de la dette sociale portée par la Cades et par l’Acoss (2018-2021, en Md€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 (p) |
 | --- | --- | --- | --- | --- | --- |
 | Situation nette négative Cades | 105,3 | 89,1 | 93,0 | 115,2 | 136,6 |
 | Cumul déficits non repris par la Cades (hors branche AT-MP) et maintenus à l’Acoss | 22,7 | 25,6 | 47,6 | 39,5 | 23,0 |
 | Total dette sociale (déficits non amortis) | 128,0 | 114,7 | 140,6 | 154,7 | 159,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes 2018 à 2021, les décrets n° 020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-19 du 10 janvier 2022 et la CCSS de septembre 2022
+- **Source** : Cour des comptes d’après les comptes 2018 à 2021, les décrets n° 020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-19 du 10 janvier 2022 et la CCSS de septembre 2022
+<!-- /tableau -->
 
 Au vu des prévisions du PLFSS 2023, la sécurité sociale recommencerait à se désendetter en 2023 et continuerait à le faire entre 2024 et 2026, les déficits annuels, bien qu’en augmentation à partir de 2024, restant inférieurs aux résultats excédentaires annuels de la Cades43. Comme il a été souligné, des incertitudes affectent cependant ces prévisions.
 
@@ -1418,7 +1333,6 @@ Au vu des prévisions du PLFSS 2023, la sécurité sociale recommencerait à se 
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 3 - Un allongement prévisible de la durée de vie de la Cades à conditionner à une trajectoire de retour à l’équilibre
 
@@ -1433,7 +1347,6 @@ La Cour considère cependant que la mise en œuvre de nouveaux transferts de dé
 [^44]: 44 La CCSS de septembre 2022 prévoit des déficits de 20,3 Md€ pour la branche maladie et de 1,8 Md€ pour la branche vieillesse en 2022, et de 9,8 Md€ pour la branche maladie et de 2,3 Md€ pour la branche vieillesse en 2023, tandis que le FSV serait en excédent de 2,1 Md€ sur les deux exercices. Le déficit cumulé des deux branches maladie et vieillesse sur les deux exercices est donc estimé à 34,2 Md€ (32,1 Md€ y compris FSV), soit un peu plus que la capacité de reprise de déficits de la Cades.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1459,7 +1372,6 @@ Une part importante des revenus des ménages prend ainsi en France la forme de p
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 S’agissant des prestations familiales et, plus généralement, des aides aux familles, les pouvoirs publics avaient décidé d’en moduler plus fortement les règles d’attribution et de calcul en fonction des revenus des ménages et de renforcer ainsi la redistribution verticale qu’elles opèrent entre les différents niveaux de revenus46. À partir de 2023 toutefois, selon l’annexe B du PLFSS 2023, la progression des dépenses de la branche redeviendrait très dynamique47, sous l’effet de l’indexation des prestations sur l’inflation, de l’augmentation de montants ou de l’extension du champ de prestations48 et de transferts de prise en charge au bénéfice de la branche maladie (2 Md€ au titre des indemnités journalières maternité en 2023).
 
@@ -1470,7 +1382,6 @@ Pour leur part, les dépenses de santé (plus de 11 % du PIB au sens internation
 [^46]: 46 Cf. supra I.C.4 et Cour des comptes, « L’évolution des dépenses de prestations familiales et d’assurance retraite : des réformes et des effets importants pour les assurés », in rapport sur l’application des lois de financement de la sécurité sociale, octobre 2020. 47 Elle progresserait de 8,6 % en 2023 puis de 3,6 % par an en moyenne jusqu’en 2026, alors que la dépense avait été stable de 2018 à 2022. 48 En 2023, une augmentation de l’allocation de soutien familial et une extension du complément de libre choix de mode de garde (CMG) pour répondre en particulier aux besoins des familles monoparentales, pour un coût total estimé à 0,9 Md€. 49 Cour des comptes, « Continuer à adapter le système de retraite pour résorber les déficits et renforcer l’équité », octobre 2021. 50 Cour des comptes, « Santé : garantir l’accès à des soins de qualité et résorber le déficit de l’assurance maladie », décembre 2021.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1490,7 +1401,6 @@ La réorganisation du système hospitalier par une réduction des capacités et 
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Le dynamisme des rémunérations des professionnels de santé
 
@@ -1505,7 +1415,6 @@ La norme d’évolution de dépenses de l’Ondam appliquée avant la crise sani
 [^55]: 55 Cour des comptes, « Les groupements hospitaliers de territoire : un bilan en demi-teinte, une réforme à poursuivre », in Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2020. 56 Cour des comptes, « Les dépenses d’assurance maladie : une régulation à rénover », in Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2021
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1525,7 +1434,6 @@ Pour la famille, et notamment l’accueil du jeune enfant, la France consacre de
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En matière de retraite, l’âge moyen de départ en France est relativement faible, en raison en particulier de la fréquence des départs anticipés à la retraite : il était estimé en 2019 à 62,3 ans en moyenne pour les hommes et à 62,2 ans pour les femmes, contre 64 ans et 63,5 ans dans l’Union européenne. Le système de retraite continuerait à connaître des déficits pendant au moins dix ans, bien que de moindre ampleur que ceux anticipés il y a trente ans, avant les réformes intervenues depuis lors.
 
@@ -1538,7 +1446,6 @@ Concernant les dépenses de santé et d’assurance-maladie, l’effort devrait 
 [^59]: 59 Chapitre II du présent rapport, « Le financement de la sécurité sociale, des règles à stabiliser et à clarifier ». 60 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques, juillet 2022. 61 Cour des comptes, « Santé : garantir l’accès à des soins de qualité et résorber le déficit de l’assurance maladie », décembre 2021.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA SITUATION FINANCIÈRE DE LA SÉCURITÉ SOCIALE : UN REDRESSEMENT SOUS CONTRAINTES, MAIS NÉCESSAIRE
 
@@ -1552,7 +1459,6 @@ Sur un autre plan, enfin, la part des dépenses de santé socialisées par l’a
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1567,13 +1473,11 @@ Afin de prévenir la perpétuation d’une dette sociale pesant sur les généra
 Un retour à l’équilibre financier de la sécurité sociale appelle ainsi la mise en œuvre d’un programme pluriannuel de réformes dans les domaines de l’assurance-maladie et des retraites. Les pouvoirs nouveaux conférés au Parlement par la récente loi organique relative aux lois de financement de la sécurité sociale sont de nature à l’associer plus étroitement à la définition du contenu et du calendrier de ces réformes et à lui permettre d’en contrôler la mise en œuvre effective.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Avis de la Cour sur la cohérence des tableaux d’équilibre et du tableau patrimonial de la sécurité sociale pour l’exercice 2021
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -1592,7 +1496,6 @@ Sous certaines observations portant sur leur présentation et sur la fiabilité 
 [^65]: 65 La loi organique n° 2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale, entrée en vigueur le 1er septembre 2022, prévoit l’application des dispositions antérieures pour l’approbation des tableaux au 31 décembre 2021. 66 La combinaison désigne la consolidation des comptes d’entités sans lien en capital entre elles, mais entretenant des relations suffisamment étroites pour justifier que soient établis des comptes communs dans lesquels sont éliminées leurs opérations réciproques.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -1610,7 +1513,6 @@ Le tableau d’équilibre de l’ensemble des régimes obligatoires de base regr
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Une partie de ces régimes, fermés ou ayant fait l’objet d’un transfert ou d’une fusion, n’a pas enregistré de dépenses ou recettes en 202170..
 
@@ -1629,7 +1531,6 @@ La Cour n’a pas été rendue destinataire par la direction de la sécurité so
 [^70]: 70 À la suite de leur intégration à la branche des accidents du travail et des maladies professionnelles respectivement du régime général et de la mutualité sociale agricole (MSA), c’est le cas des fonds communs des accidents du travail des salariés non agricoles (Fcat) et des salariés agricoles (Fcata). Il en est de même depuis 2018, à la suite de sa clôture du régime des chemins de fer de l’Hérault (un seul bénéficiaire en 2019), de l’intégration du port autonome de Bordeaux à la Cnam et de la fusion du régime des accidents du travail du département de Paris avec le régime accident du travail de la Mairie de Paris. 71 Comme c’est le cas, par exemple, dans la comptabilité budgétaire de l’État. 72 Depuis 1996, les organismes de sécurité sociale doivent tenir leur comptabilité en droits constatés. 73 En application de l’article 9 de la loi organique n°2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -1644,7 +1545,7 @@ Toutefois, comme la Cour l’a relevé dans le rapport de certification des comp
 ###### Tableau n° 14 : tableau d’équilibre du régime général de sécurité sociale au titre de 2021
 
 <!-- tableau id=p079-t471 pages=79 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Produits | Charges | Solde |
 | --- | --- | --- | --- |
@@ -1655,32 +1556,31 @@ En Md€
 | Autonomie | 32,8 | 32,6 | 0,3 |
 | Toutes branches (hors transferts entre branches) en net | 435,1 | 457,9 | - 22,8 |
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse en net | 435,1 | 459,5 | - 24,4 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale75
+- **Source** : direction de la sécurité sociale75
+<!-- /tableau -->
 
 [^74]: 74 Voir Cour des comptes, Certification des comptes du régime général de sécurité sociale - exercice 2021, mai 2022. 75 Les soldes ne correspondent pas systématiquement à la différence des montants, en raison de l’application des règles d’arrondis. Les montants totaux de produits et de charges ne correspondent pas à la somme des produits et des charges, compte tenu de l’élimination des produits et charges réciproques liés à des transferts entre branches ou avec le FSV.
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Tableau n° 15 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale
 
 <!-- tableau id=p080-t222 pages=80 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Produits | Charges | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 17,7 | 19,3 | - 1,5 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 ###### Tableau n° 16 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2021
 
 <!-- tableau id=p080-t334 pages=80 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1691,9 +1591,9 @@ En Md€
 | Autonomie | 32,8 | 32,6 | 0,3 |
 | Toutes branches (hors transferts entre branches) en net | 544,2 | 567,0 | - 22,7 |
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse, en net76 | 543,0 | 567,3 | - 24,3 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale77
+- **Source** : direction de la sécurité sociale77
+<!-- /tableau -->
 
 #### B - Avis de la Cour
 
@@ -1702,7 +1602,6 @@ Conformément aux dispositions organiques du code de la sécurité sociale et du
 [^76]: 76 Pour les recettes et pour les dépenses, sont déduites du total agrégé les opérations réciproques entre les régimes obligatoires de base de sécurité sociale et le FSV. 77 Les soldes ne correspondent pas systématiquement à la différence des montants, en raison de l’application des règles d’arrondis. Les montants totaux de produits et de charges ne correspondent pas à la somme des produits et des charges, compte tenu de l’élimination des produits et charges réciproques liés à des transferts entre branches ou avec le FSV.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -1724,7 +1623,6 @@ En application des dispositions de l’article LO. 111-3 du code de la sécurit�
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 \3. les tableaux d’équilibre sont établis en procédant à des
 
@@ -1743,7 +1641,6 @@ Cet effet de périmètre conduit à majorer de 5 Md€ le résultat 2021 du rég
 [^79]: 79 Lors de l’audit des comptes du régime général, afin d’assurer la comparabilité des exercices 2020 et 2021, la Cour avait préconisé de neutraliser l’effet de périmètre lié à la minoration des montants de prélèvements sociaux appelés en 2020, en corrigeant le bilan d’ouverture 2021 et en établissant un compte de résultat pro forma 2020. Cette demande n’a pas été suivie. Si elle l’avait été, il aurait été constaté, pour le régime général, un déficit pro forma pour 2020 de 31,2 Md€ et un déficit pour 2021 de 27,8 Md€. Le déficit ne se serait réduit entre 2020 et 2021 que de 3,4 Md€, au lieu de 13,4 Md€ dans les comptes arrêtés au titre de 2021.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -1765,12 +1662,9 @@ La Cour relève que, pour l’exercice 2021, huit rapports ne lui avaient pas é
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
-
-###### Tableau n° 17 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2021 des régimes obligatoires de base et du FSV
 
 <!-- tableau id=p084-t222 pages=84 -->
-Tableau n° 17 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2021 des régimes obligatoires de base et du FSV
+- **Titre** : Tableau n° 17 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2021 des régimes obligatoires de base et du FSV
 
 |  | Branches du régime général | Autres régimes | En % des charges brutes 2021 |
 | --- | --- | --- | --- |
@@ -1778,12 +1672,11 @@ Tableau n° 17 : synthèse des opinions exprimées par les auditeurs externes su
 | Absence de réserve (régimes sans personnalité morale distincte) | - | Régime des pensions des agents de l’État Régime de retraite de l’Assemblée nationale | 8,7 |
 | Certification avec réserve(s) | Les cinq branches (maladie, AT-MP, vieillesse, famille et autonomie) du régime général | MSA, Enim, FSV | 82,8 |
 | Refus de certifier | Activité de recouvrement du régime général |  | N/A (montants intégrés aux produits des organismes attributaires) |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -1799,7 +1692,6 @@ S’agissant des autres régimes, les comptes pour lesquels la Cour a été dest
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 3 - Des modalités d’élaboration des tableaux d’équilibre non conformes au cadre normatif en vigueur
 
@@ -1824,7 +1716,6 @@ De ce fait, elles minorent les montants des produits et des charges par rapport 
 Ainsi, les soldes figurant dans les tableaux d’équilibre correspondent à l’agrégation des soldes des comptes de résultats des régimes et de leurs branches, mais la présentation des produits et des charges diffère de celle arrêtée selon le référentiel comptable des organismes de sécurité sociale.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -1846,7 +1737,6 @@ Le périmètre du tableau patrimonial est moins étendu que celui de la loi de f
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En 2021, le périmètre du tableau patrimonial comprend désormais la Caisse nationale de solidarité pour l’autonomie (CNSA), organisme gestionnaire de la cinquième branche autonomie, nouvellement créée. L’incidence sur les soldes du bilan patrimonial est toutefois de faible ampleur (+ 0,4 Md€ sur le total du bilan) dans la mesure où la majeure partie de son activité était auparavant retracée dans les comptes des branches maladie et famille.
 
@@ -1857,16 +1747,13 @@ Le tableau patrimonial au 31 décembre 2021 présenté ci-après figurera à l�
 [^85]: 85 Au 31 décembre 2021, le total du bilan de la caisse de retraites des anciens sénateurs s’élève à 620 M€ et celui de la caisse de retraites du personnel à 736 M€. 86 Étant précisé que la liste triennale annexée au projet de loi de financement pour 2021 fait mention des caisses de l’Assemblée nationale mais non de celles du Sénat. 87 En application de l’article 9 de la loi organique n°2022-354 du 14 mars 2022 relative aux lois de financement de la sécurité sociale.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
 89
 
-###### Tableau n° 18 : tableau patrimonial au 31 décembre 2021 (en Md€)88
-
 <!-- tableau id=p089-t201 pages=89-90 -->
-Tableau n° 18 : tableau patrimonial au 31 décembre 2021 (en Md€)88
+- **Titre** : Tableau n° 18 : tableau patrimonial au 31 décembre 2021 (en Md€)88
 
 | ACTIF (en Md€) | 2021 | 2020 | Écart | PASSIF (en Md€) | 2021 | 2020 | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,20 +1809,17 @@ Tableau n° 18 : tableau patrimonial au 31 décembre 2021 (en Md€)88
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 [^88]: 88 Les sous-totaux et totaux affichés ne correspondent pas systématiquement à la somme des montants, en raison de l’application des règles d’arrondis.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
 <!-- tableau id=p091-t179 pages=91 -->
-91
+- **Titre** : 91
 
 | ACTIF (en Md€) | 2021 | 2020 | Écart | PASSIF (en Md€) | 2021 | 2020 | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1957,13 +1841,12 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 | Produits à recevoir de l'État | 1,5 | 1,9 | - 0,4 |  |  |  |  |
 | Autres actifs (débiteurs divers, comptes d'attente et de régul.) | 6,9 | 5,5 | 1,4 | Autres passifs (créditeurs divers, comptes d'attente et de régul.) (y.c. charges à payer) | 11,2 | 14,2 | -3,1 |
 | TOTAL DE L'ACTIF | 179,2 | 177,0 | 2,2 | TOTAL DU PASSIF | 179,2 | 177,0 | 2,2 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Le tableau patrimonial au 31 décembre 2021 traduit la dégradation de la situation patrimoniale de la sécurité sociale, dans le contexte de deux exercices marqués par les conséquences financières de la crise sanitaire. Il est établi à partir des comptes publiés par les organismes nationaux des régimes de base de sécurité sociale, notamment ceux du régime général, affectés par les traitements retenus pour comptabiliser les cotisations et contributions sociales des travailleurs indépendants, qui conduisent à ne pas donner une image fidèle de la répartition du déficit du régime général entre les deux exercices 2020 et 2021 (cf. avis sur les tableaux d’équilibre supra). Cette distorsion affecte le montant total des fonds propres au 31 décembre 2020, mais plus au 31 décembre 2021 ; leur ventilation entre le report à nouveau et le résultat de l’exercice 2021 s’en trouve cependant affectée.
 
@@ -1982,7 +1865,6 @@ D’une part, le résultat net d’ensemble montre un redressement (- 4,9 Md€,
 [^89]: 89 Rapport de certification des comptes du régime général de sécurité sociale pour 2021, mai 2022. 90 Ces derniers n’ont toutefois pas pour objet de compenser les résultats déficitaires des régimes et du FSV relatifs au même exercice. La Cades a pour mission d’amortir les
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -2004,7 +1886,6 @@ déficits qui lui ont été transférés, son résultat annuel excédentaire ét
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Cette hausse recouvre notamment :
 
@@ -2029,7 +1910,6 @@ Conformément aux dispositions organiques du code de la sécurité sociale et du
 [^95]: 95 Les titres de créances négociables ont diminué (9,3 Md€ contre 10,5 Md€ en 2020), tandis que les emprunts obligataires ont fortement progressé (114 Md€ contre 92,5 Md€). 96 Sous l’effet principalement de la diminution des opérations de trésorerie et interbancaires (-2,9 Md€) et des diminutions de dépôts de garantie (- 1,4 Md€).
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -2049,7 +1929,6 @@ En application des dispositions de l’article LO. 111-3 du code de la sécurit�
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Par ailleurs, la Cour appelle l’attention sur les cinq éléments suivants, nécessaires à la compréhension des informations procurées par le tableau patrimonial au regard de celles portées dans les états financiers de plusieurs entités majeures de son périmètre :
 
@@ -2064,7 +1943,6 @@ Par ailleurs, la Cour appelle l’attention sur les cinq éléments suivants, n�
 [^101]: 101 Les actifs ainsi transférés à compter du 1er janvier 2018 comprenaient l’avance initiale de 2 Md€ de titres de placement et 0,9 Md€ de trésorerie adossée à la réserve spéciale, auxquels se sont ajoutées deux dotations complémentaires en trésorerie, provenant de l’affectation à la réserve spéciale d’une partie du bénéfice de la Banque de France, de 0,7 Md€ et de 1,0 Md€ respectivement, au titre de 2017 et de 2018.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -2076,7 +1954,6 @@ de financer le paiement des pensions réglementaires non couvertes par les reven
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### C - Motivations détaillées de l’avis de la Cour
 
@@ -2091,7 +1968,6 @@ S’agissant des entités comprises dans le champ du tableau patrimonial, mais n
 [^107]: 107 Le rapport des commissaires aux comptes 2021 de la Cades a été remis le 1er avril 2022, avant la publication par la Cour, le 24 mai, du rapport de certification des comptes du régime général pour l’exercice 2021.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -2113,7 +1989,6 @@ Les travaux menés par la Cour afin de vérifier la cohérence des tableaux d’
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Ce nouveau calendrier suppose que les éléments nécessaires à ces travaux soient fournis dans des délais permettant leur audit. S’agissant du tableau patrimonial, une avancée importante a été réalisée, la majeure partie des documents ayant été communiquée dès la mi-avril 2022 Concernant toutefois les tableaux d’équilibre relatifs à l’exercice 2021, malgré des efforts significatifs de la direction de la sécurité sociale et de plusieurs régimes, la Cour avait uniquement reçu à la mi-mai 2022 :
 
@@ -2132,7 +2007,6 @@ Les modalités d’élaboration des tableaux d’équilibre et le calendrier de 
 à l’article LO. 111-4-4 2° du code de la sécurité sociale) présentant un tableau retraçant la situation patrimoniale, au 31 décembre du dernier exercice clos, des régimes obligatoires de base de sécurité sociale et des organismes concourant à leur financement, à l’amortissement de leur dette (Cades) ou à la mise en réserve de recettes à leur profit (FRR). Le tableau d’équilibre du régime général de sécurité sociale est supprimé. En application de l’article LO. 111-4-6 du code de la sécurité sociale, la Cour rend un avis sur la cohérence de ces tableaux d’équilibre ainsi que sur la cohérence du tableau de situation patrimoniale. Intégré au rapport sur l’application des lois de financement de la sécurité sociale (en application de l’article LO. 132-3 du code des juridictions financières), cet avis est transmis au Parlement conjointement au dépôt du projet de loi d’approbation des comptes de la sécurité sociale. 109 À cette date le tableau d’équilibre n’intégrait pas les comptes des régimes de retraite de l’ex-Seita, de l’Assemblée Nationale et du Sénat, ainsi que des fonds de petite taille. 110 Ces dates sont fixées au 15 mars pour les comptes de résultats et bilans définitifs et au 15 avril pour les états financiers complets comprenant l’annexe aux comptes.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
@@ -2150,12 +2024,9 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
-
-###### Tableau n° 19 : liste des régimes intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche
 
 <!-- tableau id=p102-t223 pages=102 -->
-Tableau n° 19 : liste des régimes intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche
+- **Titre** : Tableau n° 19 : liste des régimes intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT-MP |
 | --- | --- | --- | --- |
@@ -2173,12 +2044,11 @@ Tableau n° 19 : liste des régimes intégrés au tableau d’équilibre de l’
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2021
 
 <!-- tableau id=p103-t179 pages=103 -->
-103
+- **Titre** : 103
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT-MP |
 | --- | --- | --- | --- |
@@ -2192,7 +2062,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 (*) Régime ne comprenant aucun bénéficiaire en 2019 Source : liste des régimes annexée au PLFSS 2021, complétée
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre II
 
@@ -2202,7 +2071,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2219,7 +2087,6 @@ L’architecture financière de la sécurité sociale (567 Md€ de charges nett
 [^111]: 111 Voir, dans le présent rapport, chapitre X « La protection sociale des travailleurs indépendants à la suite de la suppression du RSI : des objectifs globalement atteints, de nouvelles évolutions à envisager ».
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2243,7 +2110,6 @@ Toutes branches confondues, la part des cotisations (266,1 Md€ en 2021) dans l
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Les autres recettes comprennent principalement des impôts (207,6 Md€ en 2021) : la contribution sociale généralisée (CSG) qui représente une part stable des recettes depuis le début des années 2000 (19,7 % en 2021), la TVA (8,2 %) et d’autres impôts et taxes affectés (Itaf, 10,3 %) dont les parts ont, au contraire, beaucoup augmenté. Elles intègrent aussi la contribution d’équilibre de l’État (« contributions publiques ») au régime des pensions des fonctionnaires, assimilée à des cotisations employeur (7,8 %). Le solde (4 %) est constitué de transferts, d’autres produits techniques et de divers autres produits (produits financiers notamment).
 
@@ -2254,7 +2120,6 @@ Source : Cour des comptes d’après les rapports de la CCSS et les LFSS 2021 et
 La chute de la part des cotisations traduit la volonté des pouvoirs publics d’élargir l’assiette du financement de la sécurité sociale au-delà des revenus du travail, afin de répondre à trois objectifs dont l’importance relative a varié selon les législatures : alléger le coût du travail faiblement
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2272,14 +2137,12 @@ En outre, à partir de 1993, les politiques de soutien à l’emploi marchand et
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Depuis la LFSS pour 2011, les allègements généraux sont, en principe, compensés par des affectations de recettes fiscales de l’État dits « pour solde de tout compte », notamment par une fraction de TVA (44,3 Md€ au total en 2021) et par la totalité du produit de la taxe sur les salaires (15,4 Md€ en 2021). Les exonérations ciblées sont, elles, compensées à l’euro près par des crédits budgétaires, selon le principe posé par l’article L. 131-7 du code de la sécurité sociale (loi « Veil » du 27 juillet 1994117). La loi de financement peut cependant y déroger (ainsi, l’exonération de cotisations salariales sur les heures supplémentaires, soit 1,8 Md€ en 2021, décidée par la LFSS pour 2019, n’est pas compensée). D’autres modalités ont également été appliquées, notamment le transfert à l’État du financement de prestations non contributives118.
 
 [^116]: 116 Les méthodologies utilisées conduisent à sous-estimer les montants de pertes brutes de cotisations. Cour des comptes, « Les niches sociales : des dispositifs dynamiques et insuffisamment encadrés, une rationalisation à engager », Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019. 117 Loi n° 94-637 du 25 juillet 1994 relative à la sécurité sociale. 118 Pour compenser les pertes de recettes liées au pacte de responsabilité et de solidarité, la branche famille a cessé en 2015 de financer une partie des aides au logement.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2291,10 +2154,8 @@ des évolutions contrastées du financement par cotisations
 
 Les modes de financement de la protection sociale en Europe reflètent encore aujourd’hui la diversité des systèmes, indépendamment du niveau des dépenses. Au Royaume-Uni, en Irlande et dans les pays scandinaves, les cotisations ne représentaient que 38 % des recettes de protection sociale en 2019. À l’inverse, ce taux s’élèvait à 68 % pour l’Allemagne, l’Autriche et les pays d’Europe centrale. La France se rapproche des pays du sud de l’Europe (Italie, Espagne, Portugal, Grèce) dans lesquels les cotisations sont de l’ordre de la moitié des recettes.
 
-###### Tableau n° 20 : évolution de la part des cotisations dans les recettes de la protection sociale en Europe
-
 <!-- tableau id=p111-t357 pages=111 -->
-Tableau n° 20 : évolution de la part des cotisations dans les recettes de la protection sociale en Europe
+- **Titre** : Tableau n° 20 : évolution de la part des cotisations dans les recettes de la protection sociale en Europe
 
 |  | 2019 › Total des recettes de protection sociale (% du PIB) | 2019 › Part des cotisations dans les recettes | 2010 › Total des recettes de protection sociale (% du PIB) | 2010 › Part des cotisations dans les recettes | Évolution 2010 - 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2304,15 +2165,14 @@ Tableau n° 20 : évolution de la part des cotisations dans les recettes de la p
 | › France | 34,4 % | 54,5 % | 32,2 % | 62,2 % | - 7,7 % |
 | › Italie | 30,1 % | 51,5 % | 28,9 % | 52,2 % | - 0,8 % |
 | › UE - 27 | 29,3 % | 57,3 % | 29,3 % | 57,7 % | - 0,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Eurostat, janvier 2022
+- **Source** : Cour des comptes d’après Eurostat, janvier 2022
+<!-- /tableau -->
 
 Les évolutions sont aussi différentes. En France, la part des cotisations sociales dans les recettes de la protection sociale a baissé de 7,7 points entre 2010 et 2019. La Belgique a connu une évolution similaire, quoique moins marquée. En Espagne et en Allemagne au contraire, la part des cotisations a augmenté de 3 % sur la période. En Allemagne, cette croissance s’inscrit dans le contexte d’une politique de strict équilibre des comptes sociaux et d’un financement des prestations contributives par les seules cotisations, dont les taux sont restés stables.
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 2 - Sauf exception, des niveaux de financement par cotisations ou par impôts en cohérence incertaine avec les prestations servies
 
@@ -2327,7 +2187,6 @@ Source : Commission des comptes de la sécurité sociale et calculs Cour des com
 Pour les prestations contributives (retraites, indemnités journalières, pensions d’invalidité et rentes AT-MP), un financement par des cotisations prélevées sur les revenus du travail correspond à une logique de revenu différé : lorsque le risque que les prestations ont pour objet de couvrir se matérialise, les prestations sont conditionnées par l’existence de périodes cotisées au préalable et proportionnées à la durée de ces périodes et aux revenus d’activité sur lesquels ont porté les cotisations. Pour les prestations à caractère universel (remboursements de frais de santé par l’assurance maladie et prestations familiales), une assiette limitée aux revenus d’activité serait en revanche trop étroite et inéquitable.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2341,7 +2200,6 @@ Concernant la branche maladie (77,3 Md€ de cotisations en 2021), la création 
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Le poids des cotisations apparaît en revanche très élevé pour la branche famille124, qui verse exclusivement des prestations non contributives125. Certaines prestations, qui favorisent la conciliation entre vie familiale et vie professionnelle et soutiennent ainsi le taux d’activité des femmes, procurent certes des avantages aux entreprises. En 2021, elles ne comptaient toutefois que pour 33,9 % des charges nettes de la branche (16,5 Md€), à comparer à la part du financement par cotisations, à la seule charge des employeurs et des travailleurs indépendants, qui s’élevait à 61,3 % (32 Md€).
 
@@ -2356,25 +2214,22 @@ Selon la nature de ces droits et prestations, leur financement est assuré par l
 [^124]: 124 Ce poids est un héritage ancien des sur-salaires versés par les employeurs avant la création de la sécurité sociale en 1945. 125 La loi du 24 décembre 1974 a supprimé toute condition d’activité pour bénéficier des prestations familiales. Leurs règles d’attribution et de calcul ne dépendent plus que de la situation familiale et du niveau des ressources.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
 115
 
-###### Tableau n° 21 : financeurs des droits et prestations non contributifs de retraite
-
 <!-- tableau id=p115-t210 pages=115 -->
-Tableau n° 21 : financeurs des droits et prestations non contributifs de retraite
+- **Titre** : Tableau n° 21 : financeurs des droits et prestations non contributifs de retraite
 
 | Financeurs | Droits et prestations |
 | --- | --- |
 | Régimes de retraite | Majorations versées aux retraités dont les droits sont insuffisants pour atteindre les minima de pensions (minimum contributif du régime général, minimum garanti du régime des fonctionnaires) Majorations de durée d’assurance pour charges de famille Majorations pour conjoint à charge (avant 2011) et tierce personne Majoration pour service civil hors d’Europe ou campagne militaire Anticipation du droit de départ à la retraite à taux plein en cas d’inaptitude liée ou non à une invalidité, de handicap, de carrière longue ou de pénibilité au travail Anticipation du droit de départ à la retraite pour les assurés appartenant à des catégories dites actives (police, cheminots…) |
 | › FSV | Périodes non cotisées assimilées à des périodes d’assurance : chômage, maladie-maternité, AT-MP, invalidité, apprentissage, formation professionnelle des chômeurs, service civique, préretraite Prestations du minimum vieillesse (Aspa et autres) |
 | › Branche famille | Assurance vieillesse des parents au foyer (AVPF) Majorations de pensions pour trois enfants et plus (pour le régime général et les régimes agricoles) |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En particulier, les droits familiaux de retraite126 ont deux financeurs. Les régimes de retraites financent les majorations de durées d’assurance pour enfant, alors que l’assurance vieillesse des parents au foyer et les majorations de pensions pour trois enfants sont financées par la branche famille, sauf exceptions127. Cette diversité de situations affaiblit la justification d’un financement d’une partie des majorations par la branche famille, à caractère universel.
 
@@ -2384,7 +2239,6 @@ L’ensemble des financements que la branche famille prend ainsi en charge au ti
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### B - Des circuits de financement peu lisibles et instables
 
@@ -2407,7 +2261,6 @@ Le montant des prises en charge de cotisations par le FSV découle de formules a
 [^128]: 128 Un taux de réfaction insuffisamment actualisé est appliqué aux effectifs de chômeurs non indemnisés afin de refléter le fait que la carrière d’une partie d’entre eux sera complète indépendamment de l’attribution de périodes assimilées. En revanche, aucune réfaction n’est appliquée aux effectifs de chômeurs indemnisés.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2425,7 +2278,6 @@ L’annexe 6 au projet de loi de financement de la sécurité sociale pour 2022 
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Au cours des années récentes, les LFSS ont affecté la plupart des Itaf à une seule branche130. Les flux financiers ont ainsi été simplifiés et rendus plus cohérents. Certains Itaf ont cependant été réaffectés en fonction d’objectifs d’évolution des soldes des branches concernées, dans des conditions opaques131. Le retrait régulier de CSG et d’autres impôts des recettes de la branche famille a renforcé l’inadéquation de sa structure de financement à la nature de ses prestations, en faisant croître la part relative des cotisations.
 
@@ -2436,7 +2288,6 @@ La part affectée à la branche maladie, inexistante jusqu’en 2016, devrait re
 [^130]: 130 Le forfait social à la branche vieillesse depuis 2016, la C3S et sa contribution additionnelle à cette même branche depuis 2017 et les droits sur les tabacs à la branche maladie depuis 2017. 131 Cour des comptes, « Le pilotage de la trajectoire financière de la sécurité sociale : créer les conditions d’un équilibre durable », Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017. 132 Les deux autres sont les droits sur les tabacs, affectés à la branche maladie sauf une fraction résiduelle (0,5 %) destinée au régime de retraite des débitants de tabac, et les droits sur les alcools, répartis entre les branches du régime agricole des non-salariés.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2456,7 +2307,6 @@ Chaque année, des rééquilibrages de financements sont assurés entre branches
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Des transferts répétés de recettes ont été opérés au profit de la branche maladie, y compris au détriment de la branche vieillesse et du FSV, pourtant structurellement déficitaires134.
 
@@ -2473,7 +2323,6 @@ Pour autant, les redéploiements de recettes et affectations de dépenses nouvel
 [^134]: 134 Cour des comptes, « Le pilotage de la trajectoire financière de la sécurité sociale : créer les conditions d’un équilibre durable », Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, op.cit.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2497,7 +2346,6 @@ L’affectation de certains impôts et taxes à la sécurité sociale se justifi
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Des impositions affectées exclusivement à la branche maladie concourent directement à la réalisation d’objectifs de maîtrise des dépenses de santé et d’assurance maladie (remises sur les prix publics des médicaments et des dispositifs médicaux versées par les entreprises du secteur pharmaceutique et les producteurs et distributeurs de dispositifs médicaux, taxes et clauses de sauvegarde sur les médicaments, contributions spécifiques sur les entreprises du secteur pharmaceutique et impositions sur les contrats des complémentaires santé).
 
@@ -2512,7 +2360,6 @@ L’organisation financière de la sécurité sociale est rendue complexe par l�
 [^136]: 136 Taxe sur les véhicules de société (branche famille, 756 M€), prélèvements sur les jeux et paris en ligne hors CSG (branche famille, 328 M€ et Santé publique France), redevances sur les licences UMTS (branche vieillesse du régime général, 13 M€ et État). 137 Impôt sur le chiffre d’affaires qui devait compenser les effets de la croissance du salariat sur les recettes de cotisations affectées aux retraites des indépendants, aujourd’hui intégrées au régime général.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2532,12 +2379,9 @@ actuellement affectés au FSV et à la branche famille qui financent le minimum 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
-
-###### Tableau n° 22 : le financement des prestations contributives et des droits et prestations non contributifs dans des sections distinctes
 
 <!-- tableau id=p124-t210 pages=124 -->
-Tableau n° 22 : le financement des prestations contributives et des droits et prestations non contributifs dans des sections distinctes
+- **Titre** : Tableau n° 22 : le financement des prestations contributives et des droits et prestations non contributifs dans des sections distinctes
 
 | Section comptable 2 Section comptable 1 Droits et prestations non Prestations contributives contributifs | Section comptable 2 Section comptable 1 Droits et prestations non Prestations contributives contributifs | Section comptable 2 Section comptable 1 Droits et prestations non Prestations contributives contributifs |
 | --- | --- | --- |
@@ -2545,9 +2389,9 @@ Tableau n° 22 : le financement des prestations contributives et des droits et p
 | › Prestations de droit propre et de droit dérivé (attribuées et calculées à partir de droits contributifs et non contributifs) | Prestations non contributives (minimum vieillesse) + Cotisations Transfert à la + section 1 au titre du Transfert de la coût dans l’année section 2 des droits (coût dans l’année non contributifs des droits non (AVPF, périodes contributifs) assimilées, certaines majorations de pensions pour 3 enfants et plus) | Impôts |
 | Excédent 1 ou déficit 1 Excédent 2 ou déficit 2 |  |  |
 | Excédent ou déficit 1 + excédent ou déficit 2 => excédent ou déficit de la branche |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Sous réserve de leur harmonisation préalable entre les régimes, le financement de certains droits non contributifs par les régimes pourrait être transféré dans un deuxième temps de la section 1 à la section 2. Le financement des droits non contributifs non harmonisés entre régimes continuerait à relever exclusivement de la section 1.
 
@@ -2556,7 +2400,6 @@ De manière alternative, le financement des prestations non contributives du min
 Dans un cas ou dans l’autre, le FSV, privé d’objet, pourrait être supprimé. Cela serait d’autant plus justifié que ce fonds, créé en 1994, ne peut être tenu pour un véritable fonds de financement : il a été en déficit au cours de 21 des 28 années de son existence.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2578,7 +2421,6 @@ Pour leur part, les cotisations qui cesseraient d’être affectées à la branc
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### B - Redéfinir les conditions du pilotage financier des branches selon la nature de leurs prestations
 
@@ -2595,7 +2437,6 @@ Au regard de ces constats, il pourrait être envisagé de regrouper dans une mê
 [^140]: 140 Dans son rapport de juin 2021, remis au Parlement et au Gouvernement, la commission prévue à l’article L. 176-2 du code de la sécurité sociale évalue l’impact de cette sous-déclaration entre 1 230 M€ et 2 112 M€ au détriment de la branche maladie et en faveur de la branche AT-MP. 141 Cour des comptes, « Les indemnités journalières : des dépenses croissantes pour le risque maladie, une nécessaire maîtrise des arrêts de travail » et « Les pensions d’invalidité : une modernisation indispensable au service d’un accompagnement renforcé des assurés », Rapport annuel sur l’application des lois de financement de la sécurité sociale, octobre 2019. 142 Une proposition proche a déjà été formulée dans un rapport au Premier ministre : Plus de prévention, d’efficacité, d’équité et de maîtrise des arrêts de travail, Neuf constats, vingt propositions par J.L. Bérard, S. Oustric et S. Seiller, janvier 2019.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2619,7 +2460,6 @@ Pour les branches contributives (retraites) ou à vocation assurantielle (pour l
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En conséquence, ces branches auraient vocation à être étanches par rapport aux autres en recettes comme en dépenses. Pour assurer leur équilibre de moyen-terme, des mécanismes d’ajustement prédéfinis pourraient être introduits dans l’évolution des paramètres des prestations et des cotisations145. Une fois la dette sociale amortie, les éventuels excédents auraient vocation à être mis en réserve afin de lisser les impacts de la conjoncture économique sur les recettes.
 
@@ -2634,7 +2474,6 @@ En définitive, la mise en œuvre des évolutions proposées dans les développe
 [^145]: 145 Le panorama des pensions 2021 de l’OCDE recommande à la France la mise en place de mécanismes d’ajustement automatique portant sur l’âge de la retraite, le montant des pensions ou celui des cotisations, que les deux tiers de ses États-membres ont déjà adoptés.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2650,7 +2489,6 @@ L’accent ainsi placé sur la norme de dépense pour les branches à caractère
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -2667,7 +2505,6 @@ La Cour formule ainsi, à l’attention des ministères chargés de la sécurit�
 \2. simplifier le financement des droits non contributifs de retraite, en supprimant le FSV et les transferts de la branche famille et en mettant les dépenses correspondantes à la charge de sections comptables spécifiques des régimes de retraite, financées par des impôts affectés ; alternativement, centraliser leur financement à la Cnav, également par la voie d’impôts affectés ;
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LE FINANCEMENT DE LA SÉCURITÉ SOCIALE : DES RÈGLES À CLARIFIER ET À STABILISER
 
@@ -2682,7 +2519,6 @@ La mise en œuvre de ces recommandations devrait être précédée d’une conce
 Enfin, la Cour estime qu’il conviendrait d’envisager le regroupement de l’ensemble des prestations en espèces pour raison de santé dans une même branche, financée par cotisations, afin de favoriser la mise en œuvre d’une politique cohérente de prévention des interruptions de travail et d’accompagnement du retour au travail.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre III
 
@@ -2696,7 +2532,6 @@ Enfin, la Cour estime qu’il conviendrait d’envisager le regroupement de l’
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2711,7 +2546,6 @@ Si les nouvelles mesures conventionnelles représentent près de 15 % de la prog
 [^146]: 146 Permanence des soins, répartition géographique, coordination des professionnels et télémédecine, notamment.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -2731,7 +2565,6 @@ L’article L. 162-14-1 du code de la sécurité sociale définit le contenu des
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ## I - Une prise en compte encore limitée des enjeux de maîtrise des dépenses
 
@@ -2748,7 +2581,6 @@ Relevant strictement du champ des relations conventionnelles, les honoraires mé
 [^149]: 149 Cf. Cour des comptes, « Les dépenses d’assurance maladie entre 2010 et 2019 : des progrès dans la maîtrise globale des dépenses, des réformes à intensifier », in La sécurité sociale » in Rapport d’application des lois de financement de la sécurité sociale, octobre 2020. 150 Parmi lesquels près d’1,8 Md€ sont liés à l’évolution conventionnelle des modes de rémunération des pharmaciens.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -2763,9 +2595,9 @@ Tableau n° 23 : évolution des honoraires des professions libérales
 | Dont honoraires médicaux et dentaires | 18 017 | 18 563 | 19 055 | 19 697 | 22 905 | 6,3 % |
 | Dont honoraires paramédicaux | 8 883 | 9 294 | 9 655 | 10 010 | 11 802 | 7,5 % |
 | Dont laboratoires | 2 843 | 2 901 | 2 934 | 2 901 | 3 281 | 3,8 % |
-<!-- /tableau -->
 
-Source : rapports de la commission des comptes de la sécurité sociale – TCAM : taux de croissance annuel moyen
+- **Source** : rapports de la commission des comptes de la sécurité sociale – TCAM : taux de croissance annuel moyen
+<!-- /tableau -->
 
 ###### Une absence de suivi du coût propre des conventions
 
@@ -2779,7 +2611,6 @@ Cependant, au-delà de l’effet prix, l’effet volume lié notamment au vieill
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### B - Des dispositifs conventionnels de régulation des dépenses circonscrits et peu répandus
 
@@ -2796,7 +2627,6 @@ Des clauses dites de sauvegarde peuvent aussi être prévues par les partenaires
 L’article L. 162-14-1-1 du code de la sécurité sociale, créé par la loi de financement de la sécurité sociale pour 2008, prévoit une entrée en vigueur différée de six mois des mesures conventionnelles comportant des conséquences financières. Leur effet budgétaire est donc simplement reporté sur l’exercice suivant.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -2818,7 +2648,6 @@ Les discussions conventionnelles n’ont fait l’objet d’un cadrage financier
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### L’absence de cadrage systématique des dépenses
 
@@ -2833,7 +2662,6 @@ Associée à la définition d’objectifs de dépenses collectifs opposables aux
 [^152]: 152 La direction de la sécurité sociale a estimé le coût de l’avenant n° 9 à la convention des médecins – conclu le 21 juillet 2021 – à 800 M€ sur trois ans (2021-2023) dont 500 M€ pour l’assurance maladie obligatoire. L’avenant n° 8 à la convention des infirmiers – conclu le 9 novembre 2021 – a vu la somme annuelle destinée au bilan de soins infirmiers portée à 217 M€, contre 122 M€ annuels initialement prévus dans l’avenant n° 6. 153 Une opposition du ministre doit être justifiée par des motifs strictement définis, relevant de la non-conformité aux lois et règlements en vigueur, de la santé publique, de la sécurité sanitaire ou du principe d’égal accès aux soins.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -2857,7 +2685,6 @@ Le paiement à l’acte, très majoritaire, est caractéristique du système de 
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Or, un paiement principalement à l’acte présente des limites bien connues, tout à fait comparables à celles largement évoquées dans le cas de la tarification à l’activité (T2A) dans le secteur hospitalier. Les professionnels peuvent piloter leurs revenus en définissant le contenu de leurs prestations156, la durée de leurs consultations, leurs horaires ou le nombre d’actes réalisés157, ce qui peut entraîner une dérive inflationniste des dépenses. Par ailleurs, ce mode de rétribution n’est pas propice au déploiement de la prévention158.
 
@@ -2868,7 +2695,6 @@ Note de lecture : les dépassements d’honoraire sont inclus dans la rémunéra
 [^156]: 156 Op. cit., Pierre-Louis Bras. 157 « Modes de rémunération des médecins » Lettre Trésor-Eco n°42, septembre 2008. 158 « How payment systems affect physicians’provision behavior — An experimental investigation » Reinhard Selten, DanielWiesen ; Journal of Health Economics Volume 30, Issue 4, July 2011.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -2886,7 +2712,6 @@ Ainsi, l’objectif de part de la population concernée par un dépistage du can
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Graphique n° 8 : évolution des rémunérations forfaitaires
 
@@ -2899,7 +2724,6 @@ Par ailleurs, les rémunérations sur objectifs de santé publique (médecins, c
 [^159]: 159 Selon les données de la Cnam issues de l’annexe 3 des rapports Charges et produits.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -2923,7 +2747,6 @@ Le modèle économique de la rémunération des médecins généralistes, fondé
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Ce mouvement mériterait d’être amplifié en rendant le revenu des médecins moins sensible à la réalisation d’actes à faible valeur ajoutée médicale. Cette perspective reçoit un assentiment croissant au sein des syndicats de médecins et du Conseil national de l’ordre des médecins (Cnom) qui plaident de plus en plus souvent pour l’accroissement de la forfaitisation de leur rémunération164. Il pourrait en particulier être intéressant, dans le cadre des négociations de la prochaine convention médicale, d’offrir aux praticiens qui le souhaitent la possibilité d’opter pour une rémunération avec une composante forfaitaire plus marquée sous réserve qu’ils s’inscrivent dans un exercice coordonné.
 
@@ -2936,7 +2759,6 @@ En 2017, l’avenant n° 11 a eu pour objectif de transférer, sur une période 
 [^164]: 164 « Soigner demain », Ordre national des médecins, février 2022.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -2962,7 +2784,6 @@ L’efficience de ce mode d’organisation des soins doit toutefois être mise e
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Afin d’accélérer le développement de l’exercice coordonné, le législateur a confié aux partenaires conventionnels le soin de déterminer « les conditions de modulation de la rémunération des professionnels de santé en fonction de leur participation à un cadre d’exercice coordonné »167. Dans ses orientations relatives à l’avenant n° 7 à la convention médicale, le ministre a précisé que ce sujet serait abordé par profession, au fur et à mesure des cycles de négociation, en commençant par les médecins.
 
@@ -2977,7 +2798,6 @@ Afin de répondre aux difficultés d’accès aux soins, après 20 heures et le 
 [^167]: 167 Art. L. 162-14-1 du code de la sécurité sociale. 168 Un mécanisme similaire figure dans l’avenant n° 21 à la convention pharmaceutique, l’exercice coordonné devenant un prérequis de la Rosp attribuée aux officinaux. 169 Mesurée à partir des données de la Cnam comme le nombre de médecins généralistes, hors médecins à exercice particulier et hors médecins salariés, ayant reçu au moins une rémunération au titre de la permanence des soins au cours de l’exercice.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -2987,7 +2807,6 @@ En parallèle, les partenaires conventionnels ont favorisé financièrement les 
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 3 - Une maîtrise insuffisante des dépassements de tarif
 
@@ -2998,7 +2817,6 @@ Depuis la mise en place de ces deux options, le nombre de médecins adhérents a
 [^170]: 170 Art. 40 à 58. 171 Créé par l’avenant n° 8 à la convention médicale de 2011, signé le 25 octobre 2012, le contrat d’accès aux soins est souscrit sur la base du volontariat par les médecins en secteur 2 ou bénéficiant d’un droit permanent à dépassement. En contrepartie d’engagements sur un taux moyen de 100% de dépassement d’honoraires, de stabilisation de leurs tarifs et d’une part d’activité à tarifs opposables croissantes, les médecins adhérents aux CAS bénéficient d’une prise en charge de leurs cotisations sociales pour les tarifs pratiqués à tarifs opposables, dans les mêmes conditions que les médecins de secteur 1. 172 Cour des comptes, Les relations conventionnelles entre l’assurance maladie et les professions de santé libérales, Communication à la Commission des affaires sociales du sénat, juillet 2014. 173 La prime Optam est calculée chaque année au prorata de l’activité réalisée au tarif opposable par le médecin en référence à un taux fixé par spécialité dans la convention. En l’absence d’écart, la prime est versée à 100 % ; si un écart de plus de cinq points est observé, la prime n’est pas versée.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -3010,7 +2828,6 @@ Source : Cnam
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Cette double évolution positive s’inscrit cependant dans un mouvement plus large d’augmentation de la proportion de médecins pratiquant des dépassements d’honoraires, qui s’élevait à 50 % (hors généralistes) à la fin de 2020 contre environ 45 % en 2016. En outre, le forfait moyen Optam a presque doublé de 2017 à 2020, passant de 3 891 € à 6 912 €, les dépassements d’honoraires continuant cependant à augmenter.
 
@@ -3029,7 +2846,6 @@ Principalement issu de la loi n° 2004-810 du 13 août 2004 portant réforme de 
 [^174]: 174 Ces pratiques sont appréciées par les partenaires conventionnels à partir d’un ensemble de critères définis à l’article 85 de la convention. 175 Dont 46 % d’ophtalmologues. 176 Dont 15 % d’ophtalmologues et 22,5 % de gynécologues (médicaux et obstétriciens).
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -3049,7 +2865,6 @@ Toutefois, certaines questions restent encore imparfaitement prises en compte pa
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### B - Une activité foisonnante, sans stratégie d’ensemble
 
@@ -3068,7 +2883,6 @@ Le recours à des avenants s’explique en grande partie par les modalités de l
 [^181]: 181 Dont certains sont en attente d’approbation ministérielle. 182 Celle des médecins, celle de chirurgiens-dentistes et l’accord national des centres de santé. 183 Article L. 162-14-2 du code de la sécurité sociale.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -3086,7 +2900,6 @@ En effet, l’Acip n’est applicable à une profession donnée que s’il est s
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Des organisations syndicales fragilisées
 
@@ -3103,7 +2916,6 @@ La prise en compte des enjeux de ces nouveaux modes d’exercice reste, aujourd�
 [^187]: 187 L’exercice libéral exclusif a diminué de 11 % chez les médecins généralistes et de 6 % chez les autres médecins spécialistes depuis 2015.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -3127,7 +2939,6 @@ Ce séquencement souligne le défaut d’articulation et de programmation entre 
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 2 - Un développement limité des accords conventionnels interprofessionnels
 
@@ -3140,7 +2951,6 @@ Pour ce faire, les modalités de négociation des ACI, qui impliquent aujourd’
 Enfin, les partenaires conventionnels ne se sont pas encore saisis de la possibilité de conclure des ACI intégrant les seules professions directement concernées. Ce type d’accord faciliterait la mise en œuvre des décisions des pouvoirs publics concernant le transfert de compétences, les partages d’actes et la construction de parcours de soins coordonnés. Il aurait pu être mobilisé pour soutenir la restructuration de la filière visuelle, ou devrait l’être pour organiser des partages de compétences entre les médecins et les sages-femmes. Depuis décembre 2021, des groupes de travail réunissant des médecins et des pharmaciens ont été constitués, à la demande des principales organisations syndicales, pour préparer certaines des évolutions de la convention pharmaceutique. Cette voie est prometteuse.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -3162,7 +2972,6 @@ Cette évolution du cadre conventionnel devrait aussi faciliter le recueil préa
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -3181,7 +2990,6 @@ C’est pourquoi, la Cour formule les recommandations suivantes :
 \7. systématiser l’élaboration des lettres ministérielles d’orientation adressées au directeur général de l’Uncam, et renforcer les pouvoirs de régulation des ministres chargés de la santé et de la sécurité sociale (ministère chargé de la santé et des affaires sociales) ;
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MALADIE : UNE CONTRIBUTION À L’EFFICIENCE DES DÉPENSES À RENFORCER
 
@@ -3192,14 +3000,12 @@ LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MAL
 \9. accroître la part forfaitaire de la rémunération des médecins généralistes ; introduire une part forfaitaire dans la rémunération des autres professions, ou accroître son niveau (ministère chargé de la santé et des affaires sociales, Cnam).
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Deuxième partie
 
 # Des réformes nécessaires, des enjeux à mieux prendre en compte
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre IV
 
@@ -3209,7 +3015,6 @@ LES CONVENTIONS ENTRE LES PROFESSIONNELS DE SANTÉ DE VILLE ET L’ASSURANCE MAL
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3224,7 +3029,6 @@ Cette année, la Cour a examiné dans quelle mesure il a été remédié à ces 
 [^191]: 191 Cour des comptes, L’imagerie médicale, communication de la Cour à la commission des affaires sociales du Sénat, avril 2016.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 167
 
@@ -3250,7 +3054,6 @@ L’imagerie médicale est marquée par une vague de progrès technologiques don
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### La question de la pertinence d’un examen de dépistage du cancer du poumon par scanner
 
@@ -3267,7 +3070,6 @@ Alors que l’innovation technique est foisonnante et rapide, seule une trentain
 [^195]: 195 Enquête dite NLST. 196 Sachant néanmoins que les améliorations qui peuvent en découler sur le plan de la prise en charge précoce des patients sont en partie contrebalancées par des risques de surdiagnostic (diagnostic de lésions cancéreuses indolentes ou qui ne seraient jamais devenues symptomatiques) et de détection de faux-positifs pouvant générer une anxiété, des examens complémentaires, des traitements et des risques accrus de complication.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 169
 
@@ -3283,7 +3085,6 @@ Les nouveaux usages de l’imagerie se traduisent par un besoin croissant en éq
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 positons (+ 39 % en 2020 et + 54 % d’ici 2023 par rapport à 2015) et, dans une moindre mesure, pour les scanographes à utilisation médicale ou scanners (+ 18 % en 2020 et + 30 % d’ici 2023 par rapport à 2015). L’augmentation du nombre d’appareils est observée, tant dans les secteurs public et privé non lucratif que dans le secteur privé commercial. Ce dernier concentre 64 % du parc d’IRM, 49 % des scanners et 42 % des TEP200.
 
@@ -3300,7 +3101,6 @@ Elles ont ainsi connu une augmentation cumulée de 5,9 % de 2017 à 2019201, ava
 [^200]: 200 Par souci de simplification, ont été inclus dans le secteur public, outre les établissements de santé privés non lucratifs, les groupements de coopération sanitaire (GCS) de droit public. Dans le secteur privé, figurent les cliniques privées ainsi que toutes les formes de coopération des médecins libéraux autres que les GCS de droit public. 201 Soit un taux de croissance annuel moyen de 2,9 %, supérieur à ce qui a prévalu pour l’ensemble des soins de ville (2,4 %).
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 171
 
@@ -3316,7 +3116,6 @@ Les échographies constituent le premier poste de dépenses (1,4 Md€202 en 202
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Des dépenses d’origine et de nature multiples
 
@@ -3333,7 +3132,6 @@ Sur la période 2015-2021, la démographie des professionnels spécialisés dans
 [^205]: 205 L’angioplastie est un procédé thérapeutique, chirurgical ou non, ayant pour but de rétablir la circulation sanguine dans une ou plusieurs artères coronaires obstruées. 206 La radiologie interventionnelle permet, par exemple, de détruire des nodules tumoraux visibles en échographie sans introduction d’aiguille grâce à la focalisation du faisceau ultrasonore sur la lésion, qu’il détruit, plutôt que de devoir recourir à la chirurgie. 207 Il en va différemment pour la médecine nucléaire, pour laquelle les forfaits techniques représentent un peu moins de 40 % de la dépense, en raison du fait que seule une partie des examens (ceux effectués au moyen des TEP, à l’exclusion de ceux effectués par gamma-caméras) est concernée. 208 Selon les représentants des radiologues, les capacités de formation resteraient néanmoins sous-utilisées puisqu’elles permettraient d’accueillir 350 internes, au lieu de 250 actuellement en formation.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 173
 
@@ -3349,7 +3147,6 @@ Source : Centre national de gestion des praticiens hospitaliers et des personnel
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Parmi les facteurs explicatifs de la désaffection pour l’exercice hospitalier qui touche aussi la profession des manipulateurs en électroradiologie médicale (MEM)214, figure, comme pour d’autres spécialités, l’obligation de permanence des soins (gardes et astreintes), à laquelle les radiologues libéraux ne sont pas soumis, ainsi qu’une charge de travail supérieure liée à la prise en charge de pathologies plus lourdes (polytraumatologie, polypathologie…). À ces éléments, s’ajoute le niveau des revenus qui varie presque du simple au double215 entre les praticiens du secteur public et les radiologues libéraux, nettement mieux rémunérés que la moyenne des spécialistes.
 
@@ -3360,7 +3157,6 @@ Source : Caisse autonome de retraite des médecins de France (Carmf)
 [^214]: 214 Cette profession participe, sous la supervision des radiologues, à la réalisation des examens nécessaires à l’établissement d’un diagnostic mettant en œuvre des rayonnements ionisants ou d’autres agents physiques. 215 97 000 € brut dans le public en 2016 (dernière donnée disponible du centre national de gestion des praticiens hospitaliers et des personnels de direction de la fonction publique hospitalière) contre 180 000 € de revenu brut médian en libéral en 2019 (données de la caisse autonome de retraite des médecins de France). 216 Médiane des revenus de 61 400 généralistes, de 54 189 spécialistes, de 6 063 radiologues et de 427 médecins nucléaires (2019).
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 175
 
@@ -3378,7 +3174,6 @@ Les disparités territoriales demeurent préoccupantes. Elles touchent tout part
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Carte n° 1 : densité en IRM et en scanner en nombre pour 100 000 habitants (2021)
 
@@ -3391,7 +3186,6 @@ Source : Cour des comptes à partir des données de la DGOS (Arghos) et de l’I
 [^220]: 220 Paris dispose de 7,4 % des IRM, l’Île-de-France de 21,7 %, le reste de la France métropolitaine de 75,7 % et l’outre-mer de 2,7 %. 221 Paris dispose de 5,9 % des scanners, l’Île-de-France de 19,8 %, le reste de la France métropolitaine de 77,8 % et l’outre-mer de 2,5 %.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 177
 
@@ -3409,7 +3203,6 @@ De manière à mieux en répartir la charge au sein des territoires entre hôpit
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Par ailleurs, compte tenu de l’insuffisance des indicateurs dont disposent les ARS, la réforme portée par le ministère chargé de la santé pourrait conduire, à rebours de l’objectif poursuivi, à fragiliser un peu plus le secteur hospitalier et à accentuer les disparités territoriales, le secteur libéral, mieux pourvu en ressources humaines, étant plus en situation de solliciter de nouvelles installations d’imagerie médicale.
 
@@ -3426,7 +3219,6 @@ L’enjeu d’une plus grande pertinence des examens d’imagerie, déjà signal
 [^224]: 224 Cf. Cour des comptes, L’avenir de l’assurance maladie, rapport public thématique, novembre 2017. 225 En 2020, sous l’effet de la crise sanitaire, les volumes se sont contractés (- 10,3 %), ce mouvement ayant été particulièrement net pour la radiologie conventionnelle (- 14,4 %).
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 179
 
@@ -3444,7 +3236,6 @@ Le ministère de la santé (direction générale de l’offre de soins) s’est 
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 2 - Des actions à relancer
 
@@ -3463,7 +3254,6 @@ La rémunération des praticiens libéraux effectuant des examens d’imagerie c
 [^228]: 228 Académie nationale de médecine, Relations entre clinique et imagerie – état de la situation actuelle et propositions d’amélioration, rapport adopté le 9 mars 2021 229 Cour des comptes, « La télésanté, des outils à mettre au service de la coordination des soins », in Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2021.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 181
 
@@ -3481,7 +3271,6 @@ Selon la convention entre l’Uncam et les médecins232, les forfaits techniques
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Pour approcher au mieux ces coûts, l’article 99 de la LFSS pour 2017 a institué, au profit de l’Uncam, une procédure de révision des forfaits techniques qui inclut la possibilité, si nécessaire, de les fixer de manière unilatérale233 : la législation confie à l’Uncam le soin d’étudier l’évolution des charges puis d’ajuster le montant des forfaits techniques, après avis d’une commission des équipements lourds d’imagerie médicale (Cemlim)234. Cependant, l’Uncam n’a pas accès aux données comptables des exploitants d’appareils, ce qui l’empêche de connaître le niveau réel des coûts en question.
 
@@ -3494,7 +3283,6 @@ Les contrôles par les caisses primaires d’assurance maladie (CPAM) des règle
 [^233]: 233 La mise en œuvre de cette procédure, prévue à l’article L. 162-1-9-1 du code de la sécurité sociale, a été précédée de la mise en œuvre d’un dispositif dérogatoire, également issu de l’article 99 de la LFSS et applicable uniquement à l’exercice 2017, ayant autorisé l’Uncam à modifier le montant des forfaits techniques sans avoir à recueillir l’avis de la commission des équipements lourds. Au titre de l’exercice 2017, des économies ont été réalisées à hauteur de 26,5 M€ selon la Cnam. 234 Présidée par le directeur général de l’Uncam, cette commission comprend des représentants des radiologues et des spécialistes en médecine nucléaire (libéraux et hospitaliers), des fédérations hospitalières représentatives, ainsi que de l’Uncam.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 183
 
@@ -3516,7 +3304,6 @@ Dans une optique de régulation pluriannuelle des dépenses, un protocole avait 
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Un bilan de l’application de ce protocole a été dressé dans le rapport de la commission des comptes de la sécurité sociale de juin 2021235. Il en ressort que les objectifs relatifs à la pertinence des actes n’ont été que partiellement atteints (60 % en 2018 et 30 % en 2019236). Or, cette insuffisance de résultats n’a pas été compensée par des mesures tarifaires.
 
@@ -3533,7 +3320,6 @@ La Cour a constaté qu’un dispositif de protocole, reposant sur une logique pr
 [^235]: 235 Rapport de la Commission des comptes de la sécurité sociale – éclairage sur les radiologues libéraux (juin 2021). 236 Les objectifs relatifs aux radiographies du thorax, de l’abdomen sans préparation et du crâne, ainsi que sur les produits de contraste, n’ont pas été atteints. En revanche, les objectifs afférents aux examens en cas de lombalgie l’ont été globalement. 237 Selon les éléments communiqués par la Cnam, des négociations ont été entamées au dernier trimestre de l’année 2020 mais elles n’avaient pas encore abouti au moment de l’enquête de la Cour. 238 Article L. 162-14-1 du code de la sécurité sociale. 239 Cour des comptes, « Les dépenses de biologie médicale : des efforts d’efficience encore insuffisants », in Rapport d’application des lois de financement de la sécurité sociale, octobre 2021.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 185
 
@@ -3543,7 +3329,6 @@ Enfin, alors que l’imagerie médicale a un rôle de plus en plus incontournabl
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3560,7 +3345,6 @@ La Cour recommande de :
 \10. doter les ARS d’outils de suivi du taux d’utilisation des équipements, des volumes produits et des délais d’attente pour accéder aux plateaux d’imagerie lourde, en imposant à leurs exploitants la production de ces informations, dont le contenu aura été défini au préalable au niveau national (ministère chargé de la santé) ;
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 187
 
@@ -3573,7 +3357,6 @@ L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 
 \14. engager des négociations avec les représentants des radiologues en vue de la conclusion d’un protocole prix/volumes fixant, sur plusieurs années, une enveloppe de dépenses en imagerie diagnostique compatible avec une trajectoire de retour à l’équilibre des comptes de la branche maladie ; étendre ce mode de régulation aux autres professionnels de santé pratiquant des échographies (Cnam).
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre V
 
@@ -3583,7 +3366,6 @@ L’IMAGERIE MÉDICALE : DES ÉVOLUTIONS EN COURS, DES RÉFORMES INDISPENSABLES 
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3598,7 +3380,6 @@ L’offre de soins en radiothérapie, marquée par la rapidité des progrès tec
 [^240]: 240 Les autres centres autorisés sont : six établissements de santé privés lucratifs et cinq groupements de coopération sanitaire (GCS).
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3616,7 +3397,6 @@ L’évolution des pratiques en radiothérapie a toujours eu pour but « d’obt
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### L’acquisition des accélérateurs : l’intérêt de grouper les commandes
 
@@ -3631,7 +3411,6 @@ Cette modernisation a permis de doubler le nombre de patients traités avec modu
 [^245]: 245 La radiothérapie conformationnelle vise à faire correspondre le volume irradié au volume de la tumeur et à épargner les tissus sains avoisinants en jouant sur les faisceaux et les caches de l’accélérateur. La radiothérapie conformationnelle par modulation d’intensité (RCMI) permet de moduler la dose délivrée de chaque faisceau en cours de traitement pour minimiser l’impact sur les tissus sains.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3639,18 +3418,16 @@ LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
 traités en conditions stéréotaxiques246 sur la période 2015-2020. Ces techniques offrent une grande précision du traitement et rendent possibles les traitements hypofractionnés247, qui intensifient la dose délivrée sur la tumeur à chaque séance, afin d’en réduire le nombre total. La proportion des patients traités selon ces méthodes constitue donc un indicateur de la diffusion de l’innovation au sein des centres de radiothérapie.
 
-###### Tableau n° 24 : diffusion de la RCMI et de la radiothérapie en conditions stéréotaxiques
-
 <!-- tableau id=p193-t305 pages=193 -->
-Tableau n° 24 : diffusion de la RCMI et de la radiothérapie en conditions stéréotaxiques
+- **Titre** : Tableau n° 24 : diffusion de la RCMI et de la radiothérapie en conditions stéréotaxiques
 
 |  | Nombre de patients traités en 2015 | Nombre de patients traités en 2020 | Proportion des centres équipés en 2020 |
 | --- | --- | --- | --- |
 | RCMI | 25 % des patients de radiothérapie | 47 % des patients de radiothérapie248 | 98 % |
 | › Radiothérapie stéréotaxique | 4,8 % des patients de radiothérapie | 8,7 % des patients de radiothérapie249 | 64 % pour des irradiations intracrâniennes 59 % pour des irradiations extracrâniennes |
-<!-- /tableau -->
 
-Source : Cour des comptes, observatoire national de la radiothérapie
+- **Source** : Cour des comptes, observatoire national de la radiothérapie
+<!-- /tableau -->
 
 Alors que le rapport Charges et produits de la caisse nationale d’assurance maladie de 2016 évoquait le risque d’une insuffisante diffusion des avancées technologiques (la RCMI ne représentait que 22 % des traitements en 2014), il apparaît que les centres de radiothérapie, quel que soit leur statut, ont investi ces nouvelles techniques entre 2015 et 2020.
 
@@ -3658,7 +3435,6 @@ Alors que le rapport Charges et produits de la caisse nationale d’assurance ma
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### B - Des soins spécialisés et très encadrés
 
@@ -3675,7 +3451,6 @@ L’autorisation d’activité de soins délivrée par l’ARS pour une durée d
 [^250]: 250 En 2020, les effectifs des services de radiothérapie étaient répartis entre : 979 oncologues-radiothérapeutes (RPPS), 766 physiciens médicaux (observatoire national de la radiothérapie) et environs 3 300 manipulateurs en électroradiologie médicale (MEM) ; sources : Adeli et Observatoire national de la radiothérapie. 251 Dans les CHU, les CH et les CLCC, le taux de vacance moyen pour les oncologues-radiothérapeutes était de 2,5 % en 2020. 252 Le vieillissement et l’accroissement de la population française (+ 1,2 M habitants d’ici 2040 selon l’Insee), l’augmentation attendue de l’incidence du cancer en Europe et les avancées thérapeutiques à l’origine de l’allongement de la survie après cancer (avec risque de ré-irradiation) devraient conduire à une progression du nombre de patients à prendre en charge et à suivre. En outre, les nouvelles techniques de radiothérapie adaptative exigent un temps de préparation médical plus long (Livre Blanc SFRO, 2013). La conjonction de ces quatre facteurs pourrait aboutir à accroître la tension sur les besoins en professionnels spécialisés. 253 La reconnaissance des physiciens médicaux et des dosimétristes est inscrite dans la loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé, mais les décrets d’application n’ont pas encore été pris.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3695,7 +3470,6 @@ Enfin, les visites de certification organisées par la Haute autorité de santé
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 2 - Des exigences évolutives
 
@@ -3714,7 +3488,6 @@ L’ASN a établi, dans une décision d’avril 2021, les obligations à respect
 [^255]: 255 Article L. 1333-19. 256 Le principe de justification vise à s’assurer de la pertinence de l’acte au regard des bonnes pratiques professionnelles. L’optimisation se définit comme l’ensemble des actions médicales et techniques, qui, au cas par cas, permettent d’obtenir le meilleur rapport bénéfice/risque, c’est-à-dire de délivrer dans un temps adapté une dose optimale dans la tumeur, et la dose la plus faible possible. 257 Définition précisée par la directive 97/43 Euratom. 258 IRSN, Guide pour l’appropriation d’un changement technique ou matériel en radiothérapie.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3734,7 +3507,6 @@ En effet, le sous-objectif « Établissement de santé » et le sous-objectif «
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Graphique n° 13 : montants remboursés par l’assurance maladie de 2015 à 2020 en fonction du secteur d’activité
 
@@ -3753,7 +3525,6 @@ Dans le secteur public ou privé non lucratif, la hausse du montant remboursé p
 [^259]: 259 De 2015 à 2020, le montant remboursé par patient dans le secteur public ou privé non lucratif est passé de 5 740 € à 6 534 €, soit une augmentation de 14 %.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3777,7 +3548,6 @@ En 2005, dans le cadre du premier plan cancer, l’Inca a lancé un appel à pro
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Cette tarification est avantageuse262. Compensant largement les
 
@@ -3798,7 +3568,6 @@ La tarification applicable en ville est moins bien valorisée que la tarificatio
 [^262]: 262 D’après les tarifs GHM 2021, une séance de radiothérapie conformationnelle avec modulation d’intensité est valorisée 191,54 € (GHS 9622) contre 405,29 € (GHS 9625) si elle est réalisée sur une machine dédiée. Une séance d’irradiation en condition stéréotaxique est valorisée 826,42 € (GHS 9623) contre 1 461,59 € (GHS 9621) si elle est réalisée sur une machine dédiée. 263 D’après les données 2020 de l’enquête de l’Observatoire national de la radiothérapie, les établissements public ou privé non lucratif ont acquis 84 équipements dédiés (sur 202 acquisitions) au cours des dix dernières années contre 15 pour le secteur libéral (sur 171). 264 De 2015 à 2020, le montant remboursé par patient dans le secteur libéral est passé de 5 383 € à 7 634 €, ce qui représente 42 % d’augmentation. 265 Rapport Charges et produits 2016 de l’assurance maladie.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3820,7 +3589,6 @@ S’agissant du secteur libéral, la définition des actes prévus par la nomenc
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’activité est remboursée en fonction de la dose prescrite, du champ considéré et de la puissance de l’équipement, ce qui ne correspond plus aux pratiques actuelles, qui tendent à minimiser la dose et le champ d’irradiation, et ne permet pas d’analyser les pratiques. La nomenclature, qui, de surcroît, ne permet pas d’identifier la nature de l’acte réalisé, apparaît ainsi obsolète.
 
@@ -3837,7 +3605,6 @@ D’après une enquête réalisée par le Centre national de gestion hospitaliè
 [^269]: 269 Assurance maladie : honoraires des professionnels de santé libéraux APE par région en 2020. Les spécialités qui viennent juste après sont : la médecine nucléaire pour 980 387 € individuellement par an et l’anatomo-cyto-pathologie pour 608 002 € individuellement par an. 270 La rémunération en libéral imposable après déduction des charges des praticiens libéraux est en effet estimée en moyenne à 426 000 €, d’après les données issues du recensement de 204 praticiens et résultant de l’appariement des données de l’Insee, de la direction générale des finances publiques (DGFiP) et de la Cnam. 271 Enquête sur les rémunérations des personnels médicaux, odontologistes et pharmaceutiques dans les établissements publics de santé au 31 décembre 2016. 272 Une différence de rémunération entre les deux secteurs pour les physiciens médicaux et les manipulateurs en électroradiologie médicale a de même été observée, de l’ordre de 20 à 50 % en fonction de l’ancienneté, des régions et des tensions sur le marché de l’emploi.
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3863,7 +3630,6 @@ Les règles de financement des activités de radiothérapie et les instruments d
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### A - Une réforme de la tarification à mener à son terme
 
@@ -3878,7 +3644,6 @@ Le recueil à blanc réalisé en 2018, via un outil ad hoc développé par l’A
 [^276]: 276 Direction générale de l’organisation des soins (DGOS), direction de la sécurité sociale, HAS, Inca, ATIH, Société française de radiothérapie-oncologie (SFRO), société française des physiciens médicaux (SFPM), Syndicat national de radiothérapie-oncologie (SNRO), fédérations hospitalières. 277 Selon le ministère, l’adoption de forfaits identiques, prenant en compte la technique et non plus la machine, la dose délivrée ou la séance, doit permettre de mieux « réguler le taux de croissance des coûts de l'activité de radiothérapie, d’être incitatif aux bonnes pratiques, de garantir la qualité et la sécurité des soins, de tenir compte des évolutions des techniques et des protocoles de prise en charge et d’assurer une meilleure transparence de l'activité réalisée » (réponse du ministère des affaires sociales et de la santé publiée dans le JO Sénat du 5 mai 2016). 278 Ils comprennent un forfait technique et de physique médicale (FTPM), lui-même constitué d’une partie préparation (FTPM-P) et d’une partie traitement (FTPM-T), et un forfait médical (FM).
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3902,7 +3667,6 @@ La gestion de la situation de crise après les accidents d’Épinal et de Toulo
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Il a été remplacé, après 2013, par le groupe national de suivi de la radiothérapie (GNSR)282, qui n’a pas d’existence règlementaire mais qui se réunit chaque année, sous l’égide de l’Inca, dans le cadre du suivi des actions du plan cancer. Il traite de sujets d’organisation des soins, de formation, de recherche ou encore de sécurité des pratiques.
 
@@ -3921,7 +3685,6 @@ En considérant les 207 000 patients traités par radiothérapie externe en 2020
 [^282]: 282 DGS, DGOS, ANSM, ASN, HAS, IRSN, Conseil national professionnel d’oncologie (CNPO), Société française des physiciens médicaux (SFPM), Société française de radiothérapie oncologique (SFRO), Syndicat national des radiothérapeutes oncologues (SNRO), Association française de la qualité et sécurité des soins en radiothérapie (AFQSR), Association française du personnel paramédical d’électroradiologie (AFPPE), Union hospitalière privée de cancérologie (UNHPC), Fédération hospitalière de France (FHF) et Fédération des CLCC (Unicancer). 283 Overview of national guidelines for infrastructure and staffing of radiotherapy, ESTRO-QUARTS: Work package 1, Slotman, Radiotherapy and oncology, 2005
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3939,7 +3702,6 @@ La planification et la régulation territoriale de l’offre de traitement du ca
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Une graduation des soins de radiothérapie à organiser
 
@@ -3952,7 +3714,6 @@ Les ARS ne sont cependant pas en mesure d’évaluer finement les besoins du ter
 284 Les professionnels rencontrés estiment à 15 % la part de patients atteints de cancer nécessitant des soins relevant d’expertises et de matériels innovants. 285 Structure interrégionale et pluridisciplinaire qui associe des équipes de recherche, des services de soins orientés vers l'innovation et des plateformes technologiques. Selon l’Inca, les sept cancéropôles ont pour vocation de coordonner les efforts en matière de recherche, en amont et jusqu'à l'innovation. Ils ont également une dimension européenne de recherche et nouent des partenariats internationaux. 286 Les bases de données de l’assurance maladie ne permettent pas d’identifier le service prescripteur de transports. Les dépenses de transport induites par les séances de radiothérapie ne sont donc pas disponibles. Les distances moyennes parcourues par les patients pris en charge en radiothérapie ne sont  pas non plus connues et ne peuvent pas être analysées pour apprécier l’accessibilité géographique de l’offre. 287 Ce recueil est propre aux établissements, n’est colligé que partiellement ou ponctuellement par une instance nationale ou territoriale et n’est pas informatisé. Par exemple, l’Inca collecte le délai de mise en traitement pour trois pathologies dans le cadre de son enquête annuelle déclarative, avec une visée seulement informative puisqu’aucune cible n’est fixée. Il est en outre le résultat d’une recherche manuelle de la date de la réunion de consultation pluridisciplinaire validant le traitement (dans le dossier cancer communiquant) et de la date de la première séance de radiothérapie (dans le dossier médical du patient).
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -3970,7 +3731,6 @@ La HAS, qui se fonde sur des référentiels méthodologiques internationaux, sou
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Les difficultés des évaluations des soins de radiothérapie
 
@@ -3989,7 +3749,6 @@ L’évaluation des innovations doit donc être anticipée dès la phase de rech
 [^290]: 290 Neuf avis favorables, deux avis insuffisants, un avis non déterminé. Cinq demandes ont fait l’objet en 2011 d’une seule saisine concernant l’irradiation intracrânienne. 291 Ce projet, déposé par la SFRO et la SFPM, a été labellisé fin 2018 pour trois ans.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -4003,7 +3762,6 @@ Sous la responsabilité de l’Inca, une première étape pourrait servir à mie
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -4016,7 +3774,6 @@ L’absence de données structurées sur les caractéristiques des prises en cha
 Au niveau national comme sur le plan territorial, l’enjeu est donc de renforcer le pilotage de cette spécialité de pointe, afin d’assurer une meilleure adéquation entre l’offre de soins et les besoins des patients.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA RADIOTHÉRAPIE : UNE OFFRE DYNAMIQUE À MIEUX RÉGULER
 
@@ -4037,7 +3794,6 @@ La Cour formule à cet effet les recommandations suivantes :
 [^293]: 293 Une telle évolution a été envisagée à plusieurs reprises par le ministère de la santé ou par la Cnam, qui en avait notamment fait la proposition dans son rapport Charges et produits de juillet 2016.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre VI
 
@@ -4051,7 +3807,6 @@ La Cour formule à cet effet les recommandations suivantes :
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4066,7 +3821,6 @@ L’enquête conduite par la Cour souligne que la fréquence des AT-MP dans le s
 [^294]: 294 Cour des comptes, « Les personnes âgées hébergées dans les Ehpad », Rapport public annuel 2022, et La prise en charge médicale des personnes âgées dépendantes en Ehpad, communication à la commission des affaires sociales du Sénat, février 2022. 295 Source : Agence nationale d’appui à la performance (Anap).
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4090,7 +3844,6 @@ La seule donnée agrégée donnant une vision globale du risque dans le secteur 
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 1 - Une connaissance fragmentaire des risques des ESMS publics
 
@@ -4105,7 +3858,6 @@ La Cnam recueille quant à elle les données de sinistralité concernant les sal
 [^296]: 296 Accidents de travail pour les salariés et accidents de service pour les agents de la fonction publique. Malgré des règles différentes de reconnaissance de l’origine professionnelle de l’accident, l’impact en journées de travail perdues peut s’additionner. 297 Art. 21 bis de la loi n° 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires, créé par l’ordonnance n° 2017-53 du 19 janvier 2017 portant diverses dispositions relatives au compte personnel d'activité, à la formation et à la santé et la sécurité au travail dans la fonction publique. 298 CNRACL, Base nationale de données, Rapport statistique, Données générales, 2019, page 3.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4121,7 +3873,6 @@ Source : Cour des comptes, données Cnam et Drees
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 2 - Le secteur public médico-social, assureur en propre sans visibilité sur ses risques
 
@@ -4134,7 +3885,6 @@ En dépit des insuffisances qui affectent les données, la Cour s’est efforcé
 [^299]: 299 En cas d’arrêt de travail, en raison d’un accident du travail ou d’une maladie professionnelle, la branche AT-MP finance 60 % du salaire (80 % au-delà de 28 jours) des salariés au titre desquels leur employeur est tenu de cotiser pour le risque AT-MP. 300 Immatriculation au titre du fichier national des établissements sanitaires et sociaux (Finess), attribuée à chaque structure autorisée, par site d’implantation (Finess ET).
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4156,7 +3906,6 @@ Elle est notamment nettement supérieure à celle constatée pour la catégorie 
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 La sévérité des accidents du secteur médico-social est certes moins prononcée que celle du secteur du bâtiment et des travaux publics (BTP), mais elle se situe toutefois à un niveau élevé.
 
@@ -4173,16 +3922,13 @@ Par ailleurs, c’est dans les structures du secteur privé commercial pour pers
 [^303]: 303 Cour des comptes, « La reconnaissance et la réparation des accidents du travail et des maladies professionnelles : un dispositif complexe à moderniser», Rapport annuel sur l’application des lois de financement de la sécurité sociale, octobre 2020. 304 Les structures médico-sociales doivent communiquer à l’Anap les informations définies par l’arrêté du 10 avril 2019 relatif à la généralisation du tableau de bord de la performance dans le secteur médico-social, modifié par l’arrêté du 6 juillet 2020, au titre des articles R. 314-29, R. 314-17, R. 314-49, R. 314-223 et R. 314-232 du code de l’action sociale et des familles. 305 Plan de mobilisation nationale en faveur des métiers du grand âge 2020-2024, Myriam El Khomri, page 37.
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
 223
 
-###### Tableau n° 25 : nombre de jours d’absence AT-MP rapporté aux équivalents temps plein306
-
 <!-- tableau id=p223-t213 pages=223 -->
-Tableau n° 25 : nombre de jours d’absence AT-MP rapporté aux équivalents temps plein306
+- **Titre** : Tableau n° 25 : nombre de jours d’absence AT-MP rapporté aux équivalents temps plein306
 
 | Publics accueillis | Statuts Juridiques | 2016 | 2017 | 2018 | 2019 | Évolution 2016-2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4192,9 +3938,9 @@ Tableau n° 25 : nombre de jours d’absence AT-MP rapporté aux équivalents te
 |  | Organismes privés à but non lucratif | 3,2 | 3,4 | 3,6 | 3,8 | 19 % |
 | › Handicap | Organismes privés à caractère commercial | 4,4 | 3,7 | 3,1 | 6,9 | 58 % |
 |  | Secteur public | 3,7 | 3,7 | 4,2 | 5,0 | 34 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, données Anap
+- **Source** : Cour des comptes, données Anap
+<!-- /tableau -->
 
 En 2019, les risques professionnels expliquent 19 % des journées d’absence dans les ESMS pour personnes âgées (soit 2,7 millions de jours d’absence sur un total de 14,3 millions) et 11 % dans le secteur des enfants et adultes handicapés (soit 746 000 journées sur un total de 6,7 millions). Si l’on ajoute les arrêts pour maladie, l’Anap estime globalement à 10,8 % l’absentéisme total dans les ESMS. Ce taux signifie que, pour chaque ETP, une journée d’absence est constatée tous les 10 jours. Cette situation affecte le fonctionnement des structures, ainsi que la qualité et la continuité de l’accompagnement des usagers et les relations avec leurs proches.
 
@@ -4202,12 +3948,9 @@ En 2019, les risques professionnels expliquent 19 % des journées d’absence da
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
-
-###### Tableau n° 26 : évolution de l’absentéisme des salariés du secteur médico-social (toutes causes, en journées d’absence)
 
 <!-- tableau id=p224-t210 pages=224 -->
-Tableau n° 26 : évolution de l’absentéisme des salariés du secteur médico-social (toutes causes, en journées d’absence)
+- **Titre** : Tableau n° 26 : évolution de l’absentéisme des salariés du secteur médico-social (toutes causes, en journées d’absence)
 
 | Publics accueillis | Types de congés | 2016 | 2017 | 2018 | 2019 | Évolution 2016-2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4246,14 +3989,13 @@ Tableau n° 26 : évolution de l’absentéisme des salariés du secteur médico
 | + |  |  | 834 | 843 | 474 |  |
 |  | Évolution |  | 9 % | 7 % | 4 % |  |
 | Total |  | 18 121 592 | 20 410 803 | 21 487 761 | 21 127 894 | 17 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, données Anap
+- **Source** : Cour des comptes, données Anap
+<!-- /tableau -->
 
 Les arrêts maladie de durée moyenne (entre six jours et six mois) représentent 25 % des journées d’absence dans le secteur du grand âge et
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4275,7 +4017,6 @@ L’exercice auprès de certaines personnes en situation complexe, comme par exe
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Graphique n° 15 : comparaison de la sinistralité des différentes catégories d’ESMS
 
@@ -4288,7 +4029,6 @@ Les maladies professionnelles présentent la même surreprésentation dans les q
 [^308]: 308 L’accident de trajet concerne les allers-retours entre le domicile du salarié et ses lieux de travail. Si le salarié passe sur un site de l’ESMS (bureaux ou structure d’accueil ou d’hébergement) avant d’aller au domicile d’une personne accompagnée, il s’agit alors d’un accident de mission.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4312,7 +4052,6 @@ Les données de l’Anap permettent d’établir un rapport entre le taux d’en
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Un meilleur taux d’encadrement permet par exemple aux aides-soignants d’intervenir à deux, là où une intervention seul expose à des risques, notamment lors de transferts de résidents, pour les toilettes ou le passage de la position allongée à la position assise. Le temps consacré aux relations avec chaque résident et ses proches ne peut que s’en trouver amélioré.
 
@@ -4327,7 +4066,6 @@ Le virage dit « domiciliaire », encouragé depuis plusieurs années, doit pren
 [^310]: 310 Modèle Tobit, avec une valeur p inférieure à 0,0001. 311Arrêté du 5 octobre 2020 relatif à l’expérimentation de dispositifs renforcés de soutien au domicile (Drad) pour les personnes âgées. Il s’agit d’une expérimentation au titre de l’article 51 de la LFSS 2018.
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4345,7 +4083,6 @@ Les tensions sur les métiers du secteur médico-social vont aussi être aggrav�
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Le recours aux contrats à durée déterminée
 
@@ -4358,7 +4095,6 @@ Certains ESMS employant 50 ETP concluent près de 450 CDD par an, phénomène ob
 [^316]: 316 Dares Analyses n° 25, « Qui sont les signataires des contrats courts ? », mai 2021, Dares Analyses n°18, « Quels sont les usages des contrats courts ? », mai 2021 et Dares, Rapport d’études n° 003, « À quels besoins correspond l’usage intensif des contrats courts, approche comparée de l’hôtellerie-restauration et du secteur médico-social », mai 2021. 317 Dares, op. cit. 318 Pôle Emploi, données de février 2022. 16 060 aides-soignants inscrits en catégorie A (absence d’activité) et 22 800 en catégories B et C (activité partielle). 71,5 % en catégorie A ont une durée d’inscription au chômage inférieure à un an.
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4378,7 +4114,6 @@ Les contrats pluriannuels d’objectifs et de moyens conclus par les services de
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Des documents de référence pour accentuer la connaissance du risque et sa prévention devraient être élaborés et diffusés.
 
@@ -4395,7 +4130,6 @@ Enfin, les arrêts de travail pour maladie et ceux résultant d’AT-MP représe
 [^323]: 323 Cnam, rapport Charges et produits 2017, page 87.
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4417,7 +4151,6 @@ Cependant, pour les ESMS publics, ces évolutions des règles de tarification ne
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### C - Faire de la maîtrise des risques professionnels dans les ESMS une priorité nationale
 
@@ -4430,7 +4163,6 @@ Toutefois, le pilotage national de ces moyens n’apparaît pas organisé. La DG
 [^328]: 328 La conférence des métiers du social et du médico-social du 18 février 2022 a octroyé 1 Md€ avec un financement partagé entre l’État et les départements, et 500 M€ pour l’unification des conventions collectives. 329 Accords du Ségur de la santé. 330 La prévention primaire consiste à réduire les risques (adapter les locaux et les postes de travail avec des matériels adaptés) ; la prévention secondaire porte sur les actions collectives et organisationnelles (formation par exemple) ; la prévention tertiaire relève des mesures individuelles (reclassement). 331 Secteur plus large que le seul secteur médico-social.
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4450,7 +4182,6 @@ Les CPOM, conclus avec chaque organisme gestionnaire d’ESMS, apparaissent plus
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Faire du risque professionnel une des priorités des CPOM
 
@@ -4469,7 +4200,6 @@ La fréquence de l’absentéisme au titre des AT-MP s’avère ainsi plus élev
 [^333]: 333 Les formations Prap ont été modélisées et déployées par l’institut national de recherche en sécurité (INRS). 334 Pôle emploi, « Statistiques, Études et Évaluation », n° 52 avril 2019, page 6.
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4487,7 +4217,6 @@ Les projets régionaux de santé (PRS) peuvent comporter des objectifs quantitat
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4504,7 +4233,6 @@ La Cour formule les recommandations suivantes :
 [^336]: 336 Cf. Communication à la commission des affaires sociales du Sénat, La prise en charge médicale des personnes âgées en Ehpad : un nouveau modèle à construire, février 2022 (recommandation n° 9).
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS ET SERVICES POUR PERSONNES ÂGÉES ET PERSONNES EN SITUATION DE HANDICAP
 
@@ -4517,7 +4245,6 @@ LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS E
 \24. élaborer des recommandations sur la prévention et la santé au travail des aides-soignants, accompagnants éducatifs et sociaux, et leurs faisant fonction, exerçant dans les ESMS (ministère chargé de la santé et des affaires sociales, Cnam, Anact, société française de médecine du travail).
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre VII
 
@@ -4529,7 +4256,6 @@ LES ENJEUX DE LA MAÎTRISE DES RISQUES PROFESSIONNELS DANS LES ÉTABLISSEMENTS E
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -4540,7 +4266,6 @@ Mis en place il y a cinquante ans ou plus, dans un contexte familial marqué par
 Le présent chapitre met en lumière la diversité et la complexité des droits familiaux de retraite, l’importance des enjeux qui leur sont attachés, la mauvaise connaissance de ces droits par leurs bénéficiaires et les difficultés de leur gestion (I). Ces droits ont des effets qui ne sont pas toujours prédictibles sur les montants de pension. Il importe de les simplifier et de les rendre plus homogènes (II).
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4570,7 +4295,6 @@ Dans le régime général, la MDA se compose de deux majorations de quatre trime
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Ces trimestres sont attribués automatiquement, même en l’absence de réduction ou d’interruption de l’activité professionnelle. Cependant, aussi bien au titre du congé de maternité ou d’adoption que lorsque l’un ou l’autre parent interrompt ou réduit son activité pour s’occuper de son enfant durant ses trois premières années, des attributions de trimestres supplémentaires compensent, de surcroît, ces périodes effectives de moindre activité.
 
@@ -4585,16 +4309,13 @@ L’affiliation à l’AVPF est en principe conditionnée à trois critères : p
 [^339]: 339 L’AVPF reporte au compte de l’assuré un montant équivalent au Smic ou à une fraction de celui-ci, qui accroît le revenu de l’année susceptible d’être retenu pour le calcul du revenu de référence et qui permet d’acquérir des trimestres (un trimestre est validé pour un revenu équivalent à 150 Smic horaires). 340 Un ordre de priorité entre ces prestations détermine celle qui ouvre droit à l’AVPF. 341 Cependant, des personnes isolées peuvent travailler à temps plein et il n’y a pas de condition de ressources pour les proches aidants par exemple.
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
 245
 
-###### Tableau n° 27 : conditions d’affiliation à l’AVPF en métropole, hors proches aidants, au 1er janvier 2022
-
 <!-- tableau id=p245-t210 pages=245 -->
-Tableau n° 27 : conditions d’affiliation à l’AVPF en métropole, hors proches aidants, au 1er janvier 2022
+- **Titre** : Tableau n° 27 : conditions d’affiliation à l’AVPF en métropole, hors proches aidants, au 1er janvier 2022
 
 | Condition n° 1 : prestation autorisant l’affiliation | Condition n° 2 : activité réduite ou plafond de revenus annuels | Condition n° 2 : activité réduite ou plafond de revenus annuels | Condition n° 3 : plafond de ressources du ménage342 | Condition n° 3 : plafond de ressources du ménage342 |
 | --- | --- | --- | --- | --- |
@@ -4603,9 +4324,9 @@ Tableau n° 27 : conditions d’affiliation à l’AVPF en métropole, hors proc
 | ›› Allocation de base de la Paje |  |  |  | Plafond de l’ARS |
 | ››› Prépare à taux plein | Pas de condition |  |  | Plafond du CF |
 | ›››› Prépare à taux partiel | Pas de condition | Revenus ≤ 25 916 € |  |  |
-<!-- /tableau -->
 
-Notes : CF versé aux familles d’au moins 3 enfants âgés entre 3 ans et moins de 21 ans ; allocation de base de la Paje pour un enfant de moins de 3 ans ; prestation partagée d’éducation de l’enfant (Prépare) versée aux parents ayant au moins un enfant de moins de 3 ans en congé parental à temps plein ou à temps partiel, sans condition de ressources, contrairement aux deux autres prestations. Source : Cour des comptes
+- **Note** : CF versé aux familles d’au moins 3 enfants âgés entre 3 ans et moins de 21 ans ; allocation de base de la Paje pour un enfant de moins de 3 ans ; prestation partagée d’éducation de l’enfant (Prépare) versée aux parents ayant au moins un enfant de moins de 3 ans en congé parental à temps plein ou à temps partiel, sans condition de ressources, contrairement aux deux autres prestations. Source : Cour des comptes
+<!-- /tableau -->
 
 ##### 3 - Une majoration des pensions des parents de famille nombreuse
 
@@ -4617,7 +4338,6 @@ Le taux de la majoration s’élève à 10 % dans la majorité des régimes, mai
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Les conditions d’éligibilité diffèrent selon les régimes. Au régime général, la MPE est accordée de droit aux parents d’au moins trois enfants lorsque la filiation est directe (parents biologiques ou adoptants pléniers) et, à défaut de filiation directe, sous réserve d’avoir assumé la charge effective de l’enfant au moins neuf ans avant son seizième anniversaire. Dans la fonction publique, la condition de charge effective durant au moins neuf ans s’applique dans tous les cas et jusqu’à l’âge au-delà duquel l’enfant n’ouvre plus droit aux prestations familiales (20 ans) ; mais, contrairement au régime général, la MPE n’est attribuée qu’à partir du seizième anniversaire du plus jeune enfant.
 
@@ -4640,7 +4360,6 @@ Environ 90 % des femmes retraitées se sont vues attribuées des trimestres pour
 [^343]: 343 Le régime général est généralement en charge de l’attribution mais, lorsque le retraité est également affilié à un régime spécial (tel que les régimes de fonctionnaires), c’est ce régime qui est chargé de l’attribution.
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4664,7 +4383,6 @@ Selon les travaux de la Drees344, les droits familiaux représentaient 19,9 Md�
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Les majorations s’appliquant proportionnellement aux pensions, la masse financière des MPE allouées aux mères (3 Md€) est moins importante que celle qui concerne les pères (5 Md€) dont les pensions sont plus élevées. Les MPE contribuent ainsi à ce qu’à la retraite, les hommes bénéficient de plus du quart des prestations liées aux droits familiaux et les parents de famille nombreuse de plus de 80 % des mêmes prestations.
 
@@ -4679,7 +4397,6 @@ En phase de montée en charge de l’AVPF, ce financement procure à la Cnav une
 [^345]: 345 À ce montant s’ajoutent 1,2 Md€ de MPE portant sur les pensions de réversion. 346 Le solde correspond principalement aux départs anticipés pour les fonctionnaires ayant au moins quinze ans de services et parents de trois enfants. Ce dispositif est maintenu uniquement pour ceux qui en remplissaient les conditions avant 2012. 347 Soit, pour chaque bénéficiaire de l’AVPF, le taux de cotisation multiplié par le salaire porté au compte de l’assuré qui correspond au Smic ou à une fraction de celui-ci.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4703,7 +4420,6 @@ Enfin, les majorations de pension pour enfants sont versées automatiquement, sa
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 2 - Des difficultés de gestion pour les organismes
 
@@ -4726,7 +4442,6 @@ Actuellement, une coordination entre les régimes est indispensable, en généra
 [^350]: 350 Le stock de données sera récupéré selon trois moyens : dès avril 2022, par déclaration spontanée de l’assuré, avant que l’information ne soit renseignée dans le RGCU ; par déversement dans le RGCU des données des enfants déjà détenues par certains régimes (ceux de la fonction publique principalement) ; par recours à la communication électronique des données de l’état civil (Comedec).
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4748,7 +4463,6 @@ Certains trimestres résultant des MDA et de l’AVPF sont sans effet sur le mon
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Selon les projections de la Cnav, sous l’effet du bénéfice de ces trimestres et de leurs carrières plus complètes, les femmes des générations nées à partir de 1978, pourraient partir à la retraite plus tôt que les hommes grâce à une durée d’assurance supérieure.
 
@@ -4765,7 +4479,6 @@ Selon la Drees355, elle est en moyenne de 18 % pour les femmes nées en 1946 et 
 [^354]: 354 Dont neuf jusqu’aux trois ans du benjamin, via l’allocation de base de la Paje, puis douze jusqu’aux vingt-et-un ans de l’aîné, via le complément familial. 355 Les évaluations ont été réalisées à âge de départ à la retraite inchangé selon deux méthodes différentes : par la Drees qui a retiré un à un les dispositifs en estimant à chaque étape l’effet sur le montant de la pension (l’estimation dépend de l’ordre retenu pour le retrait des dispositifs) et par la Cnav qui a estimé directement l’écart entre la pension de l’assuré et celle qu’il percevrait si le droit familial considéré n’existait pas. 356 Les données sur les droits individuels portent principalement sur des personnes parties à la retraite récemment : les nouveaux retraités de 2019 pour la Cnav et, pour la Drees, les retraités nés en 1946 et en 1950 – générations les plus jeunes entièrement parties à la retraite dans les bases de données utilisées.
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4785,7 +4498,6 @@ Note de lecture : le gain de pension au régime général lié à la MDA pour un
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En 2019, selon la Cnav, parmi les nouvelles retraitées ayant des droits à l’AVPF, 13 % ne bénéficient d’aucun effet sur le montant de la pension perçue du régime général360, mais un quart voit ce montant doubler grâce à ces droits.
 
@@ -4804,7 +4516,6 @@ Les objectifs assignés aux droits familiaux de retraite apparaissent datés et 
 [^360]: 360 Lorsque les faibles revenus portés au compte des bénéficiaires de l’AVPF sont retenus parmi les vingt-cinq meilleurs revenus annuels de la carrière, l’AVPF peut même conduire à diminuer ce montant (pour environ 2 500 personnes en 2019). 361 Article 22 : « Dans les six mois suivant la promulgation de la présente loi, le gouvernement remet au parlement un rapport sur l’évolution des droits familiaux afin de mieux compenser les effets de l’arrivée d’enfants au foyer sur la carrière et les pensions des femmes ». La rédaction de ce rapport (« Les droits familiaux de retraite ») a été confiée en 2015 à M. Fragonard, alors président du Haut conseil de la famille.
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4830,7 +4541,6 @@ Accordés dans le but de compenser, à la retraite, les effets sur la carrière 
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### D’autres objectifs plus discutés
 
@@ -4845,7 +4555,6 @@ Au total, le principal constat est que les droits familiaux de retraite réponde
 [^366]: 366 Retraites : droits familiaux et conjugaux sixième rapport du conseil d’orientation des retraites, décembre 2008. 367 Pauline Girardot-Buffard, « Le patrimoine des ménages retraités », dans Les revenus et le patrimoine des ménages édition 2009, Insee. Selon cette étude, à niveau de vie identique, le nombre d’enfants aurait un impact négatif sur le niveau du patrimoine, significatif à partir de quatre enfants. Sur des données plus récentes (2018), le patrimoine médian des ménages retraités présente un profil en cloche en fonction du nombre d’enfants, avec un maximum pour deux enfants.
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4865,7 +4574,6 @@ Il importe, par ailleurs, d’assurer que les règles relatives aux droits famil
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### C - Des aménagements ou une refonte d’ensemble
 
@@ -4886,7 +4594,6 @@ Pour ne pas écarter durablement les mères du marché du travail et favoriser a
 [^371]: 371 En outre, ces conditions de ressources du ménage peuvent exclure du bénéfice de l’AVPF des femmes dont le mari a des revenus élevés mais qui, au moment de la retraite, se retrouvent seules. 372 Les droits familiaux de retraite, Bertrand Fragonard, février 2015.
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4912,7 +4619,6 @@ L’attribution de trimestres au titre de l’éducation devrait être individua
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Les majorations pour enfants devraient également être harmonisées entre les régimes et étendues aux professions libérales qui n’en bénéficient pas aujourd’hui.
 
@@ -4934,7 +4640,6 @@ Enfin, dans une même perspective d’harmonisation entre régimes, le principe 
 [^374]: 374 Voir le chapitre VIII précité du présent rapport.
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4960,7 +4665,6 @@ La majoration de pension servie à partir du troisième enfant pourrait être au
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En dehors les dispositions en faveur des plus faibles pensions, une telle réforme serait proche de celle qui était envisagée par le législateur dans le cadre du système universel de retraite, et dont l’étude d’impact montrait que les masses financières des droits familiaux auraient été de niveau similaire, voire un peu inférieur au-delà de 2040, à celles sans réforme.
 
@@ -4971,7 +4675,6 @@ Des simulations seraient toutefois nécessaires pour calibrer les paramètres, �
 Une accélération de ce calendrier préservant les droits des générations proches de la retraite supposerait de revoir, précisément, les droits attachés à des enfants déjà nés. Si la réforme s’appliquait à partir de la génération 1970 et pour les enfants nés à partir de 2000, sa montée en charge se ferait en diminuant progressivement le nombre de trimestres de MDA par enfant, à partir des enfants nés en 2000 et en l’annulant pour les enfants nés à partir de 2022, en diminuant de façon analogue le pourcentage de majoration de la MPE, à partir des troisièmes enfants nés en 2000 et en l’annulant pour ceux nés à partir de 2022. Enfin, serait augmentée parallèlement la nouvelle majoration de pension par enfant, qui atteindrait sa valeur cible pour les enfants nés à partir de 2022.
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES DROITS FAMILIAUX DE RETRAITE : DES DISPOSITIFS À SIMPLIFIER ET À HARMONISER
 
@@ -4993,21 +4696,18 @@ Des ajustements techniques sont en tout état de cause indispensables. La Cour f
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 \27. conduire à son terme le projet de constitution d’une base de données relatives aux enfants dans le répertoire de gestion des carrières unique (RGCU), dès 2022 s’agissant des informations relatives aux enfants nés antérieurement et à compter de 2024 s’agissant de celles relatives aux naissances intervenues à compter de la première de ces deux dates ;
 
 \28. prévoir un droit conditionnel d’affiliation à l’AVPF afin de respecter le principe de non-cumul entre les trimestres d’AVPF et les trimestres de retraite compensant les interruptions d’activité dans la limite de trois ans par enfant prévus aux articles L. 351-5 du code de la sécurité sociale et L. 9 du code des pensions civiles et militaires de retraite.
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Troisième partie
 
 # Des mesures récentes au bilan contrasté
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre VIII
 
@@ -5019,7 +4719,6 @@ Des ajustements techniques sont en tout état de cause indispensables. La Cour f
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -5036,7 +4735,6 @@ Des résultats en demi-teinte du dispositif de libre choix du mode de garde, en 
 [^377]: 377 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale, 2020.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5060,7 +4758,6 @@ La Paje regroupe trois prestations soumises à condition de ressources qui compl
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Les composantes de la Paje : des objectifs et des conditions
 
@@ -5079,7 +4776,6 @@ La prestation partagée d’éducation de l’enfant (Prépare), qui correspond 
 [^380]: 380 Montants mensuels et après précompte de la CRDS, au 1er avril 2022. 381 42 978 € pour un couple avec un enfant à charge et deux revenus ou un parent isolé, en 2022. 382 Dans la suite du développement, « prime à la naissance » désigne également, sauf indication contraire, la prime à l’adoption. 383 En application de la loi n° 2014-873 du 4 août 2014 pour l’égalité réelle entre les hommes et les femmes.
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5089,10 +4785,8 @@ a) Une baisse continue du nombre des bénéficiaires de la Paje
 
 Le nombre des bénéficiaires d’au moins une prestation de la Paje a baissé de 14,3 % depuis 2014, pour s’établir à un peu moins de deux millions. La dépense globale s’est réduite, durant la même période, de 16,9 %.
 
-###### Tableau n° 28 : évolution du nombre des bénéficiaires de la Paje et de la dépense totale (2014-2021)
-
 <!-- tableau id=p271-t283 pages=271 -->
-Tableau n° 28 : évolution du nombre des bénéficiaires de la Paje et de la dépense totale (2014-2021)
+- **Titre** : Tableau n° 28 : évolution du nombre des bénéficiaires de la Paje et de la dépense totale (2014-2021)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Évol. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5103,9 +4797,9 @@ Tableau n° 28 : évolution du nombre des bénéficiaires de la Paje et de la d�
 | CMG | 863 | 862 | 861 | 836 | 928 | 910 | 845 | 874 | \+1,3 % |
 | Dépense (Md€) | 13,0 | 12, 5 | 12,4 | 11,9 | 11,5 | 11,2 | 10,5 | 10,8 | - 16,9 % |
 | Dépense/ bénéficiaire | 5 645 | 5 669 | 5 733 | 5 718 | 5 361 | 5 367 | 5 229 | 5 494 | - 2,7 % |
-<!-- /tableau -->
 
-Sources : Rapport d’évaluation des politiques de sécurité sociale (Repss) 2020 et 2021 (bénéficiaires) et Cnaf (dépenses). Champ : France entière, tous régimes * La Cour a annualisé (x12) les données relatives à la prime à la naissance et à l’adoption figurant dans les Repss, qui sont celles du seul mois de décembre avant 2018, et celles de juin ensuite.
+- **Source** : Rapport d’évaluation des politiques de sécurité sociale (Repss) 2020 et 2021 (bénéficiaires) et Cnaf (dépenses). Champ : France entière, tous régimes * La Cour a annualisé (x12) les données relatives à la prime à la naissance et à l’adoption figurant dans les Repss, qui sont celles du seul mois de décembre avant 2018, et celles de juin ensuite.
+<!-- /tableau -->
 
 b) La coexistence de dispositifs fiscaux aux objectifs proches
 
@@ -5119,7 +4813,6 @@ Deux autres contribuent à réduire, de manière indirecte, le coût de la garde
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 La coexistence de ces aides fiscales et sociales avec le dispositif de la Paje rend difficile, pour les familles, l’appréciation de leur incidence sur le coût final des solutions de garde.
 
@@ -5140,7 +4833,6 @@ Les simulateurs mis à la disposition des bénéficiaires, encore peu ergonomiqu
 [^385]: 385 Art. 99 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015. Cette déduction s’applique à toutes les activités de service à la personne soumises à agrément. 386 Servi aux familles ayant un enfant âgé de trois à cinq ans et non, comme en métropole, aux familles modestes ayant au moins trois enfants âgés de trois à vingt-et-un ans. 387 Instruction interministérielle n° DSS/SD2B/2020-226 du 14 décembre 2020. 388 Circulaire interministérielle n° DSS/SD2B n° 2013-416 du 19 décembre 2013.
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5160,7 +4852,6 @@ Pour autant, la dématérialisation contribue à simplifier et à sécuriser le 
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### B - Une baisse continue des montants versés, des effets redistributifs limités
 
@@ -5181,7 +4872,6 @@ Le nombre des bénéficiaires de prestations de la Paje s’est réduit de 329 0
 [^393]: 393 Jusqu’à la crise sanitaire (de 2014 à 2019), ces taux étaient, respectivement, de 5,9%, 12,8% et 13,7 %. 394 Insee, Âge moyen de la mère à l’accouchement, Chiffres-clés, 18 janvier 2022.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5195,10 +4885,8 @@ Les principaux changements ont été la scission selon deux montants (taux plein
 
 La Cour a recensé vingt-six modifications395 des paramètres de la Paje de 2014 à 2021396 et a relevé les effets attendus de ces mesures sur la dépense pour chacune de ces années, évalués ex ante par l’administration.
 
-###### Tableau n° 29 : effets attendus ex-ante des mesures nouvelles sur le niveau de la dépense (2014-2021)
-
 <!-- tableau id=p275-t424 pages=275 -->
-Tableau n° 29 : effets attendus ex-ante des mesures nouvelles sur le niveau de la dépense (2014-2021)
+- **Titre** : Tableau n° 29 : effets attendus ex-ante des mesures nouvelles sur le niveau de la dépense (2014-2021)
 
 | M€ courants | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5208,15 +4896,14 @@ Tableau n° 29 : effets attendus ex-ante des mesures nouvelles sur le niveau de 
 | CMG | - 6 | - 17 | - 27 | - 45 | - 60 | - 34 | - 35 | 70 |
 | BMAF | 0 | 0 | 0 | 0 | 0 | - 57 | - 121 | - 139 |
 | Total | - 138 | - 755 | - 877 | - 1 336 | - 1 699 | - 1 998 | - 2 288 | - 2 254 |
-<!-- /tableau -->
 
-Source : Cnaf, calculs Cour des comptes * Pour la Prépare, la Cour a retenu, en l’absence d’évaluation ex ante disponible, les montants de baisse effective sur la période. Les économies correspondent aux effets cumulés attendus par rapport à 2013.
+- **Source** : Cnaf, calculs Cour des comptes * Pour la Prépare, la Cour a retenu, en l’absence d’évaluation ex ante disponible, les montants de baisse effective sur la période. Les économies correspondent aux effets cumulés attendus par rapport à 2013.
+<!-- /tableau -->
 
 [^395]: 395 Par exemple, les plafonds de base de ressources ont diminué depuis le 1er janvier 2014 : de - 23,3% (AB à taux plein, - 10,5% (AB à taux partiel), - 8,35% (prime à la naissance) et de - 2,97% (CMG – tranche 1 pour 3 enfants à charge). 396 En parallèle, une évolution des plafonds de ressources conditionnant l’accès aux prestations de la Paje et de la base mensuelle des allocations familiales (BMAF) moins rapide que l’inflation hors tabac et que le salaire moyen par tête (SMPT) a contribué à contenir la dépense. De 2014 à 2022, la BMAF a augmenté de 4,6,7 %, l’inflation hors tabac de 7,2 % et le SMPT de 13,5 %.
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Comme le montre ce récapitulatif, l’effet attendu des modifications des règles d’attribution et de revalorisation des prestations de la Paje était le plus souvent de moindres dépenses397. La réduction des montants de prestations versés au titre de la Paje depuis 2014 a concerné la plupart de ses composantes, sauf pour le CMG, qui a connu une augmentation régulière jusqu’en 2019398.
 
@@ -5231,7 +4918,6 @@ En prenant en compte la Prépare, l’effet des réformes et des modifications d
 [^397]: 397 À partir du montant de dépense effective de 2013 (13,1 Md€), la prise en compte des effets de ces mesures évalués ex-ante conduirait à une dépense de 10,8 Md€ en 2021, année pour laquelle la dépense observée a été égale à ce montant. 398 Avant de fléchir en 2020 du fait de la crise sanitaire. 399 Source : Commission des comptes de la sécurité sociale, Les comptes de la sécurité sociale, juin 2019.
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5253,7 +4939,6 @@ La comparaison de la répartition des dépenses par décile de niveau de vie ent
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Graphique n° 19 : répartition des montants d’allocation de base, de CMG et de Prépare par déciles de niveau de vie (2019, en %)
 
@@ -5268,7 +4953,6 @@ Aussi ces familles ont-elles fait l’objet de mesures destinées à accroître 
 Dans ce contexte, les rapports d’évaluation des politiques publiques « Famille annexés » aux PLFSS pourraient utilement présenter l’évolution de la répartition des prestations versées au titre de la Paje selon le niveau de vie des allocataires.
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5292,7 +4976,6 @@ La durée du versement varie selon le rang de l’enfant : 6 mois par parent au 
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Des variantes répondent à des situations spécifiques, mais dans des
 
@@ -5311,7 +4994,6 @@ La création de la Prépare devait permettre aux pères qui le souhaitent de pre
 [^404]: 404 La « Prépare prolongée », réservée aux familles avec au moins deux enfants et dont le parent bénéficie encore de la Prépare le mois précédant les trois ans de l’enfant, couvre, au-delà des trois ans de l’enfant, la période précédant l’entrée à l’école. Elle n’était versée qu’à six familles nombreuses monoparentales fin 2020. 405 L’enfant doit avoir entre 18 et 29 mois ; le parent doit conserver un droit à la Prépare. 406 À 693,58 €, pour une durée limitée à huit mois, jusqu’au premier anniversaire du dernier enfant. Le long congé de maternité au troisième enfant est imputé sur cette durée, réduite de ce fait à quatre mois. 407 Calcul de la Cour à partir de cas type du rapport HCFEA - – Voies de réforme des congés parentaux dans une stratégie globale d’accueil de la petite enfance- Février 2019. 408 Exposé des motifs du projet de loi pour l'égalité réelle entre les femmes et les hommes (2013). 409 Idem.
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5339,14 +5021,11 @@ Si le souhait d’une garde413 par l’un des parents reste fort pendant les six
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Tableau n° 30 : nombre des bénéficiaires (milliers) et montants (M€)
 
-###### de la Prépare/CLCA
-
 <!-- tableau id=p282-t210 pages=282 -->
-de la Prépare/CLCA
+- **Titre** : de la Prépare/CLCA
 
 |  | 2014 | 2019* | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -5355,9 +5034,9 @@ de la Prépare/CLCA
 | dont : taux plein | 265 | 141 | 139 | 118 |
 | dont : taux partiel** | 230 | 130 | 116 | 109 |
 | Montants | 1 963 | 922 | 868 | 770 |
-<!-- /tableau -->
 
-Source : Cnaf tous régimes (CAF, MSA, RATP, SNCF, IEG) * Rupture de série, à partir de 2019, les données sont celles du mois de juin, contre décembre antérieurement. ** Et autres cas (couples, intéressement). *** Régime général seulement, la donnée tous régimes pour 2021 n’étant pas disponible.
+- **Source** : Cnaf tous régimes (CAF, MSA, RATP, SNCF, IEG) * Rupture de série, à partir de 2019, les données sont celles du mois de juin, contre décembre antérieurement. ** Et autres cas (couples, intéressement). *** Régime général seulement, la donnée tous régimes pour 2021 n’étant pas disponible.
+<!-- /tableau -->
 
 Indépendamment de la baisse du nombre d’enfants, le nombre d’allocataires a reculé régulièrement, de 3 % par an entre 2010 et 2014 et de 4 % par an de 2018 à 2020. Cette désaffection croissante fait suite au passage d’une durée de 36 mois au plus pour un parent à partir du deuxième enfant, prévue par le CLCA, à 24 mois au plus pour chaque parent au titre de la Prépare. Cette dernière évolution n’a pas augmenté le recours des pères à cette prestation414, tout en réduisant fortement le nombre des mères allocataires pendant la troisième année de l’enfant, dont la part a chuté de 20,6 % à 5,7 % pour la Prépare à taux plein415.
 
@@ -5370,7 +5049,6 @@ L’incitation à la garde par les pères, objectif premier de la Prépare, tout
 [^414]: 414 Recours resté inchangé pour le temps plein et passé seulement de 0,7 % à 0,9 % pour le temps partiel. OFCE, Policy brief 88, avril 2021. 415 Le taux de recours ne descend pas à zéro, car les mères isolées préservent les droits jusqu’à trois ans et d’autres mères bénéficient de la Prépare pour un enfant suivant.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5392,7 +5070,6 @@ Plus récemment, la directive 2019/1158 de l’Union européenne du 20 juin 2019
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Un tel raccourcissement de la période d’indemnisation éviterait que le parent recourant à la Prépare reste longtemps éloigné de l’emploi et favoriserait le passage à un mode de garde externe contribuant à la socialisation de l’enfant. En parallèle à une durée plus courte, le niveau de la prestation serait rehaussé, le forfait actuel ayant montré ses limites. La question du maintien d’une option longue et moins bien indemnisée, que pourraient souhaiter certains parents, se poserait dans un tel schéma.
 
@@ -5409,7 +5086,6 @@ La direction de la sécurité sociale (DSS) a étudié comment mieux accorder la
 [^420]: 420 Revue des dépenses socio-fiscales en faveur de la politique familiale, rapport Igas-IGF, juillet 2021. 421 Selon le HCFEA et hors perte de prélèvements sociaux et fiscaux des parents réduisant leur activité.
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5427,7 +5103,6 @@ Les interactions entre la suspension d’activité à l’occasion de la naissan
 
 <!-- p. 286 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### B - Le complément de libre choix du mode de garde :
 
@@ -5446,7 +5121,6 @@ Le montant mensuel résultant de ces calculs est plafonné. Les montants maximau
 [^423]: 423 Ainsi qu’aux étudiants, chômeurs indemnisés, allocataires de l’allocation de solidarité spécifique (ASS), de l’allocation adulte handicapé (AAH) ou de l’allocation temporaire d’attente (ATA), volontaires du service civique. 424 895 000 places, dont 744 000 pour les enfants de moins de trois ans. Les assistantes maternelles gardent de quatre à six enfants à leur domicile ou en Maisons d’assistantes maternelles, avec la possibilité de passer quelques heures dans la semaine avec leurs enfants dans un relai petite enfance (RPE). 425 Les gardes à domicile n’ont pas besoin d’agrément et négocient leur contrat avec les parents. Elles gardent 47 800 enfants de moins de trois ans. 426 Avec 57 000 places, en régime Paje, ou communale en PSU. 427 Relèvent de la tranche 1 les familles des deux premiers déciles de revenu (1 enfant) et les familles des quatre premiers déciles de revenus (4 enfants) ; de la tranche 2, celles du troisième au septième décile (1 enfant) ou du cinquième au neuvième (4 enfants); de la tranche 3, celles au-delà du huitième décile (1 enfant) ou des cinq derniers centiles (4 enfants). 428 Ils sont divisés par deux si le CMG est cumulé avec une Prépare à temps partiel ou versé pour un enfant de plus de trois ans, majorés de 10 % pour garde de nuit, de dimanche ou de jour férié, et de 30 % si l’un des parents est attributaire de l’AAH, si la famille bénéficie de l’AEEH ou en cas de parent isolé.
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5470,7 +5144,6 @@ La combinaison de trois tranches de revenu et de montants maximaux différents s
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 D’une manière générale, l’accès à un mode de garde externe est plus faible pour les familles modestes, quel que soit le type de garde considéré. Ce constat vaut également pour les établissements d’accueil financés par la PSU434. En l’absence d’offre locale financièrement accessible, les ménages modestes peuvent être conduits à compléter ou à remplacer une garde externe de courte durée par une solution familiale.
 
@@ -5483,7 +5156,6 @@ Source : Observatoire national de la petite enfance en 2020 (Édition 2021) Note
 [^434]: 434 Les enfants des 20 % de familles aux revenus les plus faibles y occupent 16 % des places, soit deux fois moins en proportion que pour ceux des 20 % de familles aux revenus les plus élevés.
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5503,7 +5175,6 @@ Le coût d’un tel alignement des barèmes avoisinerait 300 M€. Une forme de 
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 3 - Mieux prendre en compte les nouvelles configurations familiales et professionnelles et simplifier le dispositif
 
@@ -5524,7 +5195,6 @@ Dans le même but, la perception plus rapide du crédit d’impôt au titre de l
 [^442]: 442 Conseil d'État, 1ère - 4ème chambres réunies, 19 mai 2021, n° 435429. 443 Sa suppression coûterait 10 M€ par an selon la direction de la sécurité sociale.
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PRESTATION D’ACCUEIL DU JEUNE ENFANT (PAJE) : DES OBJECTIFS INÉGALEMENT ATTEINTS, UNE COHÉRENCE À RESTAURER
 
@@ -5550,14 +5220,12 @@ La Cour formule les recommandations suivantes :
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 \31. adapter le CMG aux nouvelles configurations familiales ou professionnelles et permettre le paiement direct du CMG aux structures de garde, ainsi que la perception directe du crédit d’impôt pour garde d’enfant (ministères chargés de la sécurité sociale et des comptes publics, Cnaf, Acoss/Pajemploi) ;
 
 \32. prendre acte de l’inadaptation des caractéristiques de la Prépare et préparer une refonte, à coût constant pour la branche famille, de l’indemnisation de la suspension d’activité visant à augmenter le niveau d’indemnisation pendant une durée raccourcie (ministères chargés de la sécurité sociale et des comptes publics).
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre IX
 
@@ -5571,7 +5239,6 @@ La Cour formule les recommandations suivantes :
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -5586,7 +5253,6 @@ Ainsi, les prestations versées en fonction des ressources de leurs bénéficiai
 [^445]: 445 Ce montant comprend toutes les prestations versées par les CAF pour leur compte (notamment les allocations familiales et la prestation d’accueil du jeune enfant) et celui de l’État (aides au logement, prime d’activité, allocation aux adultes handicapés) ou des départements (revenu de solidarité active). Il intègre des retraites (pension de réversion du régime de retraite de base, allocation veuvage et allocation de soutien aux personnes âgées), des droits (complémentaire santé solidaire et aide médicale d’État) et prestations (allocation supplémentaire d’invalidité) servis par les caisses d’assurance maladie et une prestation versée par Pôle emploi pour le compte de l’État (allocation de solidarité spécifique). Il inclut enfin des prestations accordées par les départements (aide sociale à l’hébergement et allocation personnalisée pour l’autonomie).
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5610,7 +5276,6 @@ Le deuxième type de bases ressources (33 % de la dépense), dans une logique d�
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Le dernier type de base ressources concerne les prestations destinées aux personnes retraitées ou invalides (12 % de la dépense) : pension de réversion du régime de retraite de base, allocation veuvage, allocation de solidarité aux personnes âgées (Aspa) et allocation supplémentaire d’invalidité (ASI). Pour ces prestations, les ressources prises en compte sont les éventuels revenus professionnels (calculés sur leur montant brut, comme les cotisations sociales), les prestations de retraite (de droit propre ou de droit dérivé) ou d’invalidité, ainsi que les revenus du patrimoine pour l’Aspa et l’ASI.
 
@@ -5625,7 +5290,6 @@ Les ressources prises en compte pour apprécier l’éligibilité d’un demande
 En principe, les revenus salariaux devraient être les plus simples à appréhender. Toutefois, pour les prestations dont la base ressources repose sur le revenu imposable, les revenus sont pris en compte après déduction des abattements prévus par la législation fiscale, notamment au titre des frais professionnels. Par ailleurs, certains revenus, par exemple ceux liés
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5641,7 +5305,6 @@ Les revenus du patrimoine sont également appréhendés par la déclaration fisc
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 La situation n’est pas moins complexe pour les revenus tirés de prestations sociales. Certaines sont imposables et donc comprises dans les bases-ressources, comme les pensions de retraite de droit direct, les pensions de réversion ou l’ASS. À l’inverse, les prestations qui visent à compenser certaines charges particulières, comme les prestations familiales, sont exclues des bases-ressources. Cependant, la plupart des prestations familiales ainsi qu’un forfait représentatif des aides au logement sont inclus dans la base ressource du RSA.
 
@@ -5658,7 +5321,6 @@ Pour la plupart des prestations, la période de référence est annuelle et corr
 À l’inverse, pour le RSA, la prime d’activité et l’AAH, la période de référence correspond aux trois mois précédant le mois au titre duquel la prestation est versée, dans l’objectif de procéder à une appréciation contemporaine de la situation des bénéficiaires de ces prestations. Pour l’Aspa et l’ASI, il s’agit des trois ou des 12 derniers mois, selon la mesure la plus favorable à l’allocataire. Pour les aides personnelles au logement, depuis janvier 2021, la période de référence est de 12 mois glissants, appréciés à partir du deuxième mois précédant le premier mois au titre duquel la prestation est versée (M-2 à M-13). Depuis janvier 2022, il en va
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5682,7 +5344,6 @@ Ces prestations intègrent en effet des éléments de revenu qui ne figurent pas
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Par ailleurs, pour toutes les prestations, les personnes démarrant une activité non salariée doivent déclarer leurs revenus tant que ceux-ci ne sont pas encore connus par l’administration fiscale.
 
@@ -5703,7 +5364,6 @@ Les personnes qui bénéficient de plusieurs prestations doivent déclarer tant�
 Enfin, la composition du foyer du bénéficiaire influe sur le montant de la prestation versée. Outre les déclarations de ressources de leur foyer, les allocataires doivent déclarer les changements dans leur situation familiale, quelle que soit la prestation concernée : séparation ou reprise d’une vie conjugale, décès, naissance ou émancipation d’un enfant, accueil ou départ du foyer d’un ascendant, ainsi que les éventuels revenus d’activité des personnes rattachées mineures.
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5723,7 +5383,6 @@ Depuis 2018, toutes les CAF envoient des lettres de mise en garde à des allocat
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 2 - Des contrôles à renforcer
 
@@ -5742,7 +5401,6 @@ Quelles que soient les prestations considérées, les indus non détectés au bo
 [^458]: 458 Elles consistent en la réalisation de contrôles sur place sur des échantillons de dossiers d’allocataires choisis en fonction de leur représentativité statistique. 459 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2021.
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5758,7 +5416,6 @@ Le dispositif ressources mensuelles (DRM) permet aux organismes sociaux d’acqu
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Le dispositif ressources mensuelles
 
@@ -5775,7 +5432,6 @@ Depuis juillet 2020, les données du DRM sont affichées dans le portail nationa
 [^460]: 460 Cour des comptes, La mise en œuvre du prélèvement à la source, observations définitives, novembre 2021. 461 Certains employeurs publics n’utiliseront la DSN qu’en 2023. 462 Les API, pour application programming interface, sont des programmes qui mettent à disposition des données par internet, à la demande et selon un format défini.
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5799,7 +5455,6 @@ Contrairement à la MSA, dont le système d’information est moins ancien, la C
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Cette réforme avait pour objectif d’adapter plus rapidement les aides au logement à l’évolution des ressources des bénéficiaires de ces prestations464. Alors que la période de référence prise en compte pour le calcul était auparavant l’année N-2, elle porte désormais sur 12 mois glissants465. Au lieu d’être actualisées chaque année, les aides au logement le sont désormais chaque trimestre.
 
@@ -5810,7 +5465,6 @@ Pour mettre en œuvre cette réforme, la branche famille a été autorisée à u
 [^464]: 464 En 2020, 6,1 millions de foyers bénéficiaient des allocations logement, pour 16,6 Md€ de dépenses. 465 M-13 à M-2, M étant le premier mois au titre duquel le droit à la prestation est ouvert ou son montant est recalculé. L’allocation est versée le 5 du mois suivant (M+1) aux allocataires. Les bailleurs sociaux perçoivent directement les aides au logement de leurs locataires en tiers payant, le 25 du mois M. 466 Ce néologisme désigne la prise en compte des ressources disponibles les plus proches de la situation financière courante du bénéficiaire. 467 Au total, les dépenses du programme 109 du budget de l’État Aide à l’accès au logement ont baissé de 13,9 Md€ en 2020 à 12,4 Md€ en 2021, sous l’effet de la réforme des aides au logement et d’autres facteurs jouant à la hausse ou à la baisse. 468 Ce traitement de données à caractère personnel a été autorisé par l’article 78 de la LFSS pour 2019. 469 Pour les allocataires ayant des revenus d’activité.
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5834,7 +5488,6 @@ Avant la réforme des aides au logement, les allocataires n’avaient à effectu
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Depuis la réforme, 17 % des allocataires doivent désormais effectuer des déclarations annuelles (793 000 allocataires) ou trimestrielles (240 000471) pour continuer à percevoir les aides au logement.
 
@@ -5851,7 +5504,6 @@ Premiers organismes sociaux à utiliser les données du DRM pour calculer des pr
 [^471]: 471 Cette donnée comprend les travailleurs indépendants en début d’activité et la première année de celle-ci qui doivent déclarer le chiffre d’affaires mensuel des 12 derniers mois jusqu’à récupération des données fiscales de manière automatisée auprès de la DGFiP.
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5871,7 +5523,6 @@ Selon les cas, les anomalies sont détectées ou non par les bénéficiaires de 
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En 2019, la Cnaf évaluait le coût ponctuel en personnel de la mise en œuvre de la réforme à venir des aides au logement à 1 723 ETP pour la première année473. En 2022, elle estime que plus de 2 000 ETP ont été mobilisés en 2021 (dont 318 pour rectifier des anomalies).
 
@@ -5886,7 +5537,6 @@ Afin de remédier à cette dégradation du paiement à bon droit des aides au lo
 [^473]: 473 Ces besoins en ETP étaient évalués à 574 pour 2022 et à 232 pour 2023, avant de devenir nuls en 2024. 474 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2021.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5906,7 +5556,6 @@ La direction de la sécurité sociale n’a ainsi confié à la Cnav, opérateur
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 De manière générale, la répartition des responsabilités et les niveaux de décisions ne sont pas clairement établis et évoluent en réaction à la survenance de difficultés.
 
@@ -5923,7 +5572,6 @@ Or, l’utilisation du DRM pour liquider directement des prestations dont la pé
 [^479]: 479 4,5 millions de foyers et 8,8 millions de personnes couvertes par la prime d’activité, 1,95 million de foyers et 3,9 millions de personnes couvertes par le RSA. 480 11,7 Md€ pour le RSA et 9,5 Md€ pour la prime d’activité versés par les CAF en 2021.
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5947,7 +5595,6 @@ La mise à jour du RSA et de la prime d’activité présenterait ainsi des risq
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Une option, alternative à une liquidation directe à partir des données du DRM, serait de maintenir des déclarations trimestrielles de ressources qui présenteraient aux bénéficiaires des montants de salaires et de prestations sociales préremplis à partir des données du DRM.
 
@@ -5962,7 +5609,6 @@ Le ministère des solidarités et de la santé indique qu’en tout état de cau
 [^482]: 482 Dans le projet d’utilisation des données du DRM pour le calcul des pensions de réversion, il est prévu que les données de ressources annuelles soient pré-remplies dans les champs du formulaire de demande et que le demandeur en valide le montant.
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -5982,7 +5628,6 @@ L’utilisation des données du DRM à des fins de contrôle des déclarations e
 
 <!-- p. 316 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 #### C - Parallèlement à l’utilisation du DRM, des simplifications nécessaires
 
@@ -6001,7 +5646,6 @@ Par rapport à une déclaration manuscrite, une déclaration saisie sur support 
 En revanche, les branches vieillesse et maladie n’ont que récemment ouvert des services de demande en ligne de droits ou prestations à forte volumétrie, comme les pensions de réversion (juillet 2020) et la C2S (fin 2018). Ce chantier demeure à engager pour l’Aspa et les pensions d’invalidité. Il conditionne une utilisation efficiente des données du DRM, et donc les gains de productivité pour les caisses comme l’amélioration du service rendu aux bénéficiaires.
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -6023,7 +5667,6 @@ Tout en permettant de limiter les versements indus et les rappels de prestations
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 3 - Simplifier et homogénéiser les réglementations des prestations
 
@@ -6050,7 +5693,6 @@ Aides des proches : prise en compte uniquement à partir d’un seuil, comme c�
 [^487]: 487 Conseil d’État, Les conditions de ressources dans les prestations sociales : plus de simplicité, plus de cohérence, juillet 2021.
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -6068,7 +5710,6 @@ Quelle que soit la définition des éléments de salaires qui serait finalement 
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -6085,7 +5726,6 @@ Les conditions de mise en œuvre de la réforme des aides au logement montrent t
 Des choix devront être faits entre simplicité et exhaustivité de l’assiette des ressources, de même qu’entre rapidité d’adaptation et prévisibilité du montant des prestations pour leurs bénéficiaires. Eu égard à son ampleur et à la sensibilité des questions qu’il aborde, ce chantier doit être conduit dans un calendrier de moyen terme, dans une double préoccupation d’équité et de maîtrise des dépenses de prestations.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LES PRESTATIONS SOCIALES VERSÉES EN FONCTION DES RESSOURCES DE LEURS BÉNÉFICIAIRES : SIMPLIFIER POUR MIEUX GÉRER
 
@@ -6100,7 +5740,6 @@ La Cour formule ainsi les recommandations suivantes :
 \35. assurer la transmission simultanée aux organismes sociaux des déclarations modifiant la composition des foyers bénéficiaires de prestations (ministère chargé de la sécurité sociale, organismes sociaux).
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Chapitre X
 
@@ -6116,7 +5755,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 324 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### ____________________ PRÉSENTATION489 ____________________
 
@@ -6131,7 +5769,6 @@ L’intégration des activités du RSI au sein du régime général a été men�
 [^489]: 489 Pour la réalisation de cette enquête, la Cour a bénéficié du concours de deux auditeurs de la mission nationale de contrôle de la direction de la sécurité sociale. 490 Cour des comptes, « Le régime social des indépendants et l’interlocuteur social unique », Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2012. 491 Cour des comptes, Simplifier la collecte des prélèvements des entreprises, rapport public thématique, juillet 2016.
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6155,7 +5792,6 @@ La réforme a concerné les professions libérales uniquement pour les rembourse
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Conformément à la loi, l’ensemble des salariés des caisses du RSI, ainsi que ceux des organismes conventionnés par le RSI (19 mutuelles et une société d’assurance qui se consacraient à titre principal à la gestion des remboursements de frais de santé et aux indemnités journalières), soit plus de 6 500 salariés au total, ont vu leur contrat de travail transféré au sein d’un organisme du régime général. Les branches du régime général ont aussi reçu le patrimoine immobilier, mobilier et informatique du RSI.
 
@@ -6186,7 +5822,6 @@ Moyens matériels (intégrés au 1er janvier 2020)
 [^54]: 54 immeubles de bureaux (35 en propriété et 19 en location), soit 137 000 m2
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6206,7 +5841,6 @@ Pour la branche vieillesse du régime général, le transfert des activités du 
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 L’intégration des activités du RSI dans l’assurance maladie s’est inscrite dans un mouvement plus vaste, d’autres opérations de transfert de gestion concernant 13 mutuelles d’étudiants et de fonctionnaires étant par ailleurs engagées par la Cnam. S’agissant de l’opération relative au RSI, les salariés concernés (2 772 personnes physiques, dont 1 595 pour les organismes conventionnés et 1 177 pour le RSI) représentaient en moyenne 4,5 % de ceux de l’ensemble de l’assurance maladie, mais plus de 10 % pour un quart des CPAM (près de 40 % pour la Mayenne et le Cher). Devaient être transférées la gestion de droits et de remboursements de frais de santé identiques à ceux du régime général, mais aussi celle de prestations monétaires spécifiques (indemnités journalières, pensions d’invalidité et capitaux-décès), requérant des processus de gestion particuliers.
 
@@ -6221,7 +5855,6 @@ Créé au 1er janvier 2019, le CPSTI exerce des missions consultatives, de gesti
 Contrairement à ceux des conseils d’administration des caisses du RSI, les représentants des travailleurs indépendants aux assemblées générales du CPSTI et des Irpsti ne sont pas élus, mais désignés par les organisations professionnelles représentatives. Comme l’était celui de la caisse nationale du RSI, le directeur du CPSTI est nommé par le Gouvernement.
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6241,7 +5874,6 @@ Afin d’éviter que ne s’appliquent des dispositions des conventions collecti
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Dans le cadre de ces dispositions, les conditions de l’affectation des salariés du RSI ont été fixées par un accord de méthode conclu par l’Ucanss avec l’ensemble des organisations représentatives du personnel du RSI (février 2018) et par un cadrage par l’Ucanss (septembre 2018) des décisions unilatérales prises par les organismes du régime général à la suite de l’opposition majoritaire de deux organisations à un second accord dit d’accompagnement.
 
@@ -6254,7 +5886,6 @@ Aucun conflit social national ou local n’est intervenu au titre de l’intégr
 [^495]: 495 Octroi de points de compétence et, s’ils ne suffisaient pas, versement d’une indemnité mensuelle appelée à diminuer en cas de promotion interne.
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6276,7 +5907,6 @@ Dès le début de l’année 2018, les organismes nationaux du régime général
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Par ailleurs, la transformation des systèmes d’information (292 applications informatiques du RSI) a été confiée jusqu’à la fin 2022 à un groupement d’intérêt économique « Systèmes d'information sécu-indépendants » regroupant la CNDSSTI et les trois organismes nationaux du régime général. Aucun incident critique n’a affecté la continuité du service des prestations ou du recouvrement des prélèvements sociaux. Fin 2021, 207 applications étaient décommissionnées498. Sauf exception, aucun outil du RSI ne sera conservé. Pour certains de ces outils, le décommissionnement interviendra après 2022. C’est notamment le cas de l’outil Asur, utilisé pour liquider certaines des retraites des travailleurs indépendants, dans l’attente de la mise en service d’un nouvel outil retraite du régime général.
 
@@ -6293,7 +5923,6 @@ Le législateur a entendu assurer la continuité de la couverture sociale d’as
 [^498]: 498 Processus consistant à mettre fin à l’utilisation d’applications informatiques.
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6313,7 +5942,6 @@ Un nombre croissant d’indépendants bénéficie de services numériques enrich
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Par ailleurs, l’offre de service aux cotisants499 a été enrichie : les artisans-commerçants peuvent désormais régler les prélèvements par carte bancaire, comme c’était déjà le cas pour les professions libérales ; les micro-entrepreneurs peuvent consulter leur compte cotisant depuis un téléphone portable.
 
@@ -6330,7 +5958,6 @@ Les services en ligne ont pu connaître des régressions : la Cnav prévoit de r
 [^499]: 499 Depuis 2016, « Mon compte » au RSI permettait de déclarer les revenus professionnels et de régler les prélèvements sociaux.
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6352,7 +5979,6 @@ Organisées par types de cotisants, les activités des Urssaf tiennent compte, p
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 dans le prolongement d’une action du RSI (guide des créateurs), l’Acoss a généralisé l’accompagnement pendant un an des indépendants venant de créer leur entreprise502. Selon l’Acoss, près de 295 000 créateurs ont été suivis en 2020 et 2021 (soit 7 % des créations en 2020 et 21 % en 2021). En 2021, selon un sondage, 88 % des bénéficiaires de ce service s’en disaient satisfaits.
 
@@ -6369,7 +5995,6 @@ Le réseau des Urssaf a généralisé fin 2021 le programme « Help », qui vise
 [^502]: 502 Contacté par l’Urssaf dans les 60 jours suivant la création de l’entreprise, le cotisant bénéficie d’une adresse mail de contact et d’un numéro de ligne d’appel directe, reçoit un memento d’accueil du cotisant et se voit proposer un suivi personnalisé.
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6389,7 +6014,6 @@ Selon une précédente enquête de 2020 (BVA), les indépendants se renseignent 
 
 <!-- p. 338 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Enfin, les sites gérés par le réseau des Urssaf sont appréciés : 88 %
 
@@ -6406,7 +6030,6 @@ D’autres effets ne pourront être appréciés qu’à moyen terme, comme ceux 
 [^503]: 503 Indemnité de résidence francilienne ; prime de résultats pour les employés et cadres ; proratisation de l’allocation de vacances ; dispositifs d’aide à la mobilité et d’épargne salariale ; conditions du maintien du salaire durant le congé de maternité ou de paternité ; montant de la gratification liée à la remise de la médaille d’honneur du travail ; avantages en nature ; congés supplémentaires d’ancienneté ; modalités d’octroi des jours de réduction du temps de travail ; certains congés pour événements familiaux ; abondement employeur en matière d’épargne salariale dans le régime général lorsque le salarié transfère sur son plan d’épargne pour la retraite collectif (Perco) des jours préalablement épargnés sur son compte épargne temps.
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6424,7 +6047,6 @@ La réduction des missions de la Cipav laisse entrevoir la possibilité d’un �
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 1 - Une réduction des missions de la Cipav à consolider et à étendre à terme aux caisses de professionnels libéraux réglementés
 
@@ -6441,7 +6063,6 @@ La LFSS pour 2022 a encore réduit le périmètre des missions de la Cipav, en t
 [^508]: 508 Cour des comptes, « La Cipav : une gestion désordonnée, un service aux assurés déplorable », Rapport public annuel, février 2014 (p. 253-334) et « La Cipav : une qualité de service encore médiocre, une réforme précipitée », Rapport public annuel, février 2017 (p. 415-455). 509 Il est à noter que, s’agissant de l’assurance vieillesse de base, la réduction de la base de cotisants entraîne une réduction de la participation de la CNAVPL à la compensation démographique généralisée. 510 Les Urssaf recouvraient déjà les prélèvements des 287 000 micro-entrepreneurs. 511 En fin d’année, les taux de recouvrement s’élevaient à 75 % en 2015, 79 % en 2016, 87 % en 2017, 82 % en 2018, 83 % en 2019 et 80 % en 2020.
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6463,7 +6084,6 @@ Comme la Cour l’a souligné513, l’organisation de la MSA (26,3 Md€ de pres
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En outre, en intégrant le RSI au régime général, les pouvoirs publics ont écarté une autre voie d’évolution : un regroupement du RSI avec la Mutualité sociale agricole (MSA) pour constituer un régime des indépendants élargi aux exploitants agricoles. Ce scénario, tourné vers la sauvegarde du réseau de caisses locales de la MSA par le renfort de missions et d’assurés, aurait été moins efficient que les choix arrêtés par la LFSS pour 2018.
 
@@ -6476,7 +6096,6 @@ Dans les départements et régions d’outre-mer, il n’existe pas de régime a
 La prise en charge des missions du RSI par les branches du régime général n’a réglé qu’une partie des difficultés qui affectent l’organisation et la gestion de la protection sociale des travailleurs indépendants. La normalisation du recouvrement des prélèvements sociaux, leur simplification et le rapprochement des prestations et prélèvements des indépendants relevant du régime général avec ceux des salariés sont des chantiers majeurs qui sont à engager ou à faire aboutir.
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6500,7 +6119,6 @@ En 2021, les indépendants (hors micro-entrepreneurs) relevant des secteurs part
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Sur 22 Md€ de prélèvements appelés par les Urssaf en 2020 auprès des indépendants (toutes catégories confondues), 6,7 Md€ n’étaient pas encaissés fin 2020, soit 30,4 % des montants dus (contre 6,8 % des montants appelés en 2019 fin 2019). Sur 31,6 Md€ appelés en 2021, 8,4 Md€ n’étaient pas encaissés fin 2021, soit 26,7 % des montants dus. La hausse considérable des montants appelés en 2021 traduit le contrecoup, à la suite de la déclaration de leurs revenus 2020 par les indépendants, d’une base d’appels provisionnels réduite de moitié en 2020 (voir encadré supra).
 
@@ -6515,7 +6133,6 @@ L’assiette des cotisations et contributions des indépendants non micro-entrep
 [^515]: 515 Plus-values et moins-values professionnelles à long terme ; reports déficitaires ; coefficient multiplicateur en cas de non-recours à un expert-comptable ou à un centre de gestion agréé ; déduction des cotisations versées aux régimes facultatifs de prévoyance « loi Madelin » ; déduction des versements effectués sur les nouveaux plans d’épargne retraite ; totalité des exonérations fiscales ; déduction des frais professionnels de 10 % ; déduction au réel des frais, droits et intérêts d'emprunt exposés pour acquérir ou souscrire des parts ou des actions de la société dans laquelle exerce l’indépendant. 516 Cour des comptes, Simplifier la collecte des prélèvements versés par les entreprises, rapport public thématique, juillet 2016.
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6539,7 +6156,6 @@ En 2021, les contrôles partiels d’assiette sur pièces des Urssaf restaient t
 
 <!-- p. 346 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Sans remettre en cause l’intérêt d’actions préventives (comme celle à l’égard des créateurs d’entreprise, voir supra), un renforcement des contrôles au-delà de leur niveau d’avant la crise sanitaire apparaît nécessaire. À cet égard, la déclaration fiscale et sociale commune devrait avoir pour corollaire la définition de périmètres concertés de contrôles entre la DGFiP et les Urssaf. Il serait en outre souhaitable que les Urssaf communiquent régulièrement à la DGFiP les informations sur les redressements qu’elles effectuent et que la DGFiP adresse aux Urssaf des informations mieux adaptées à leurs besoins sur ceux qu’elle opère.
 
@@ -6552,7 +6168,6 @@ L’assiette des cotisations des indépendants non micro-entrepreneurs est le re
 Cette double circularité du calcul de l’assiette des prélèvements contribue à le rendre peu intelligible (40 % des répondants de l’enquête BVA précitée disent ne pas le comprendre). Elle favorise des erreurs, malgré le simulateur de calcul mis en place par l’Acoss en 2020. Enfin, elle amoindrit la part des prélèvements qui ouvrent droit à des prestations pour les indépendants. En effet, comparée à celle des salariés, l’assiette de la CSG est plus large que celle des cotisations pour les indépendants, ce qui surpondère la CSG dans le total de leurs prélèvements. Or, la CSG finance exclusivement des prestations non contributives (remboursements de frais de santé, dépendance, prestations familiales), tandis que les cotisations financent aussi des prestations contributives (indemnités journalières, retraites). La hausse continue du taux de la CSG a accentué ce phénomène.
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6572,7 +6187,6 @@ Les employeurs de salariés autoliquident chaque mois les prélèvements sociaux
 
 <!-- p. 348 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Plusieurs dispositifs visent à atténuer cet effet. Depuis 2012, les cotisants peuvent demander une fois par an la prise en compte d’un revenu estimé de l’année en cours (un peu plus de 174 000 cotisants en 2021). Depuis 2015, ils peuvent effectuer une déclaration anticipée de leurs revenus, ce qui permet d’anticiper de six mois le remboursement d’excès d’acomptes, qui intervenait auparavant en novembre ou décembre.
 
@@ -6587,7 +6201,6 @@ Depuis l’instauration par la LFSS pour 2021 d’une couverture obligatoire des
 Pour couvrir les accidents de travail et de trajet et les maladies professionnelles, les artisans-commerçants et les professionnels libéraux peuvent souscrire une assurance privée ou s'assurer volontairement auprès de la branche AT-MP. À l’instar de l’assurance obligatoire des salariés et
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6607,7 +6220,6 @@ Les exploitants agricoles sont obligatoirement couverts contre les risques profe
 
 <!-- p. 350 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ##### 2 - Réduire les écarts d’effort contributif par rapport aux salariés
 
@@ -6622,7 +6234,6 @@ Sous réserve des cotisations minimales, les taux effectifs de cotisation du gra
 [^521]: 521 La progressivité des taux au début de l’échelle des revenus traduit l’allègement dégressif jusqu’à 1,6 Smic. Les cotisations maladie connaissent un ressaut à 2,5 Smic (de 7 % à 13 %) et les cotisations famille à 3,5 Smic (de 3,45 % à 5,25 %). 522 Le revenu net moyen 2019 des indépendants non agricoles non micro-entrepreneurs était de 37 300 €. 12 % des revenus étaient nuls ou déficitaires, 44 % inférieurs au Smic net et 12 % supérieurs à 70 000 €. Par ailleurs, le chiffre d’affaires net moyen des micro-entrepreneurs pour 2019 s’élevait à 6 100 € ; ce montant prend en compte 32 % de cotisants n’ayant pas déclaré de chiffre d’affaires ou ayant déclaré un montant nul.
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6636,7 +6247,6 @@ Source : Cour des comptes. Légende : AC : artisans commerçants ; PL : professi
 
 <!-- p. 352 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En outre, les indépendants ne versent pas la contribution de solidarité pour l’autonomie (0,3 %) et la cotisation du Fonds national des aides au logement (0,1 % sous plafond), qui financent des prestations non contributives auxquelles ils ont droit. S’agissant en revanche de la CSG, les indépendants ne sont pas avantagés par rapport aux salariés : outre que l’assiette de la CSG sur les revenus d’activité est plus large que celle des salariés (elle inclut les cotisations), une part importante de la CSG sur les revenus d’activité (1,47 point sur 9,2) est affectée à l’assurance-chômage, dont les indépendants bénéficient peu.
 
@@ -6649,7 +6259,6 @@ En outre, le constat d’un moindre effort des indépendants pour le financement
 [^524]: 524 Cet abattement aurait pour objet de représenter le poids des prélèvements sociaux dans la situation actuelle. 525 L’étude d’impact du projet de loi instituant un régime universel de retraite mentionnait un abattement de 30 % dans la limite du plafond annuel de sécurité sociale.
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LA PROTECTION SOCIALE DES TRAVAILLEURS INDÉPENDANTS À LA SUITE DE LA SUPPRESSION DU RSI : DES OBJECTIFS GLOBALEMENT ATTEINTS, DE NOUVELLES ÉVOLUTIONS À ENVISAGER
 
@@ -6673,7 +6282,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 354 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Alors qu’est désormais engagée la résorption des dettes massives de prélèvements sociaux accumulées par les travailleurs indépendants au cours de la crise sanitaire, sous l’effet des mesures gouvernementales en leur faveur, les enjeux relatifs au périmètre et au niveau de leurs prestations et prélèvements reviennent au premier plan.
 
@@ -6688,7 +6296,6 @@ Par ailleurs, la réussite du transfert des missions du RSI et le transfert enga
 Enfin, d’autres enjeux portent sur l’intelligibilité et l’équité de l’assiette des cotisations et contributions des indépendants, le niveau relatif de leurs cotisations par rapport à celles des salariés à droits sociaux comparables et le caractère facultatif de la couverture de leurs risques professionnels. Au-delà de celles déjà mises en œuvre, de nouvelles évolutions seront nécessaires afin de réduire les écarts d’effort contributif et de couverture sociale entre les différentes catégories de travailleurs indépendants et entre ces derniers et les salariés.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Liste des abréviations
 
@@ -6750,7 +6357,6 @@ ARS  ............. Agence régionale de santé
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ARS .............. Allocation de rentrée scolaire
 
@@ -6821,7 +6427,6 @@ CICE ............ Crédit d’impôt pour la compétitivité des entreprises
 CLCA ........... Complément de libre choix d’activité
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -6897,7 +6502,6 @@ CROP  .......... Régime de retraite de l’Opéra national de Paris
 
 <!-- p. 358 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 CRPCEN  ..... Caisse de retraite et de prévoyance des clercs
 
@@ -6970,7 +6574,6 @@ FNMR .......... Fédération nationale des médecins radiologues
 FIR ............... Fonds d’intervention régional
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -7046,7 +6649,6 @@ LPFP ............ Loi de programmation des finances publiques
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Lura .............. Liquidation unique des régimes alignés
 
@@ -7117,7 +6719,6 @@ Pimm ............ Plateau d’imagerie médicale mutualisé
 PL ................. Professions libérales
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -7195,7 +6796,6 @@ SAS .............. Société par actions simplifiée
 
 <!-- p. 362 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Sasu .............. Société par action simplifiée unipersonnelle
 
@@ -7260,12 +6860,10 @@ Urssaf  .......... Union pour le recouvrement des cotisations de sécurité
 sociale et d’allocations familiales
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 # Réponses des administrations et organismes concernés
 
 <!-- p. 365 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ### Sommaire
 
@@ -7283,12 +6881,9 @@ Destinataires n’ayant pas d’observation Monsieur le directeur du Conseil de 
 
 <!-- p. 366 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
-
-### Destinataires n’ayant pas répondu
 
 <!-- tableau id=p366-t204 pages=366 -->
-Destinataires n’ayant pas répondu
+- **Titre** : Destinataires n’ayant pas répondu
 
 |  |
 | --- |
@@ -7298,7 +6893,6 @@ Destinataires n’ayant pas répondu
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSE COMMUNE DU MINISTRE DE LA SANTÉ ET DE LA PRÉVENTION, DU MINISTRE DU TRAVAIL, DU PLEIN EMPLOI ET DE L’INSERTION, DU MINISTRE DES SOLIDARITÉS, DE L’AUTONOMIE ET DESPERSONNES
 
@@ -7312,7 +6906,6 @@ Le rapport de la Cour mentionne ainsi plusieurs chantiers qui sont au cœur des 
 
 <!-- p. 368 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 En premier lieu, le retour à l'équilibre financier de la sécurité sociale appelle une amélioration de la gestion du risque maladie pour garantir une plus grande efficacité de la dépense, par rapport aux défis actuels du système de santé. À cet égard, la révision en profondeur du cadrage et des processus de pilotage financier des négociations conventionnelles conduites par l'Assurance maladie que vous appelez de vos vœux doit se combiner à la souplesse permise par ce type d'outils alors que les enjeux à venir sur le champ de la réforme du système de santé sont nombreux. Le cadre conventionnel actuel pourrait ainsi être adapté pour contribuer plus efficacement à la transformation du système de santé et à l'amélioration de l'efficience des dépenses, en particulier à la promotion de l'exercice coordonné ou pluri professionnel et au renforcement de la part des rémunérations forfaitaires en complément des rémunérations à l'acte. Par ailleurs, nous partageons l'avis de la Cour quant à la nécessité d'actualiser et de mieux objectiver les coûts de l'activité de radiothérapie afin de faire évoluer le modèle de financement de cette activité. Des travaux ont été engagés en ce sens. Nous partageons également l'objectif d'une meilleure régulation des dépenses d'imagerie médicale. La conférence des parties prenantes qui s'ouvrira prochainement sera l'occasion de porter dans le débat public les enjeux du système de santé et donc également les questions des moyens engagés pour son fonctionnement.
 
@@ -7321,7 +6914,6 @@ En deuxième lieu, le Gouvernement fait de l'accueil du jeune enfant une priorit
 En troisième lieu, la simplification des prestations sociales versées en fonction des ressources et l'amélioration de l'utilisation des données sociales pour leur versement sont au cœur des préoccupations du Gouvernement, à travers le chantier de la « solidarité à la source ». Nous partageons le constat de la Cour du besoin de renforcer la transversalité
 
 <!-- p. 369 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7337,7 +6929,6 @@ En sixième et dernier lieu, l'architecture financière de la sécurité sociale
 
 <!-- p. 370 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE NATIONALE D’ASSURANCE MALADIE (CNAM)
 
@@ -7350,7 +6941,6 @@ Ce chapitre répond à une recherche de clarification et de stabilisation des r�
 Je constate que l’ensemble des analyses développées s’enracinent dans la volonté de revenir, jusque dans la construction des branches et dans la détermination de leurs ressources, à une pureté du partage classique entre logique « bismarkienne » et « beveridgienne ». Il me semble que cette grille de lecture est largement désuète, tant en ce qui concerne les recettes que les dépenses. Le mélange des logiques doit en réalité être vu comme bénéfique, en ce qu’il a précisément pour vocation d’injecter de la solidarité dans l’assurance et vice-versa, ce qui me semble faire la force de notre système de sécurité sociale.
 
 <!-- p. 371 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7366,7 +6956,6 @@ S’agissant enfin de l’architecture de financement des différentes branches,
 
 <!-- p. 372 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Toutefois la proposition plus générale de rationalisation et clarification des recettes affectées à la branche maladie m’apparaît bienvenue. Si le pilotage financier dual, norme de dépense et solde, a eu des résultats jusqu’à la crise sanitaire, sa lisibilité et sa transparence s’agissant des affectations de recettes aux différentes branches restent très largement perfectibles. Une simplification de ces mécanismes d’affectation, sans aller jusqu’à une mutualisation inter-branches, me semble constituer un préalable indispensable à un pilotage par le solde clarifié et assaini.
 
@@ -7379,7 +6968,6 @@ L’Assurance Maladie rejoint par ailleurs la Cour sur la nécessité de clarifi
 En revanche, l’Assurance Maladie est en désaccord avec certaines préconisations du rapport quant à la manière d’intégrer dans les préoccupations des négociateurs le respect d’un cadrage financier. En particulier, la piste consistant à prévoir explicitement que les ministres puissent s’opposer pour des motifs financiers aux dispositions négociées serait de nature à entraîner une déresponsabilisation du négociateur. Par ailleurs une modification unilatérale des conditions financières par les ministres au moment de l’approbation reviendrait à priver le dialogue conventionnel de sa légitimité et à remettre en cause l’équilibre qui existe nécessairement entre les différentes mesures qui composent une convention ou ses avenants.
 
 <!-- p. 373 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7403,7 +6991,6 @@ Au regard des règles d’associations d’actes et de cumuls de FT, l’Assuran
 
 <!-- p. 374 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Si ces évolutions peuvent tendre à améliorer le suivi des activités et la régulation des dépenses, ces contrôles ne s’effectueront dans tous les cas qu’a posteriori de la facturation.
 
@@ -7414,7 +7001,6 @@ A titre d’exemple, afin de simplifier le parcours de soins des patients et de 
 Enfin, la Cnam voit positivement la recommandation de la Cour d’imposer aux détenteurs de scanners de communiquer aux ARS des données sur leurs taux d’utilisation, les volumes produits et les délais d’attente. Ces données constitueraient un outil intéressant également pour alimenter les discussions conventionnelles afin de mobiliser tous les leviers d’amélioration de l’accès pertinent à l’imagerie médicale.
 
 <!-- p. 375 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7432,7 +7018,6 @@ Enfin, comme pour l’imagerie, les nouvelles données sur le secteur que la Cou
 
 <!-- p. 376 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### Chapitre VI relatif aux enjeux de la maîtrise des risques professionnels dans les établissements et services pour personnes âgées et personnes en situation de handicap
 
@@ -7445,7 +7030,6 @@ Ce dispositif n’est pas duplicable exactement au sein du secteur public qui ne
 Je prends par ailleurs bonne note de la recommandation portant sur la mise en œuvre d’une tarification incitative à la prévention des risques professionnels pour les ESMS privés actuellement soumis à une tarification collective. Cette recommandation pourrait en effet être un levier supplémentaire de prévention. Celle-ci nécessiterait une concertation avec les partenaires sociaux, déjà saisis du sujet grâce à un rapport de la Cour en 2019. De plus, la Cnam partage la prudence émise par la Cour sur une mise en œuvre nécessairement accompagnée et progressive d’une telle mesure qui pourrait conduire à une augmentation substantielle des cotisations pour certains établissements.
 
 <!-- p. 377 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7471,7 +7055,6 @@ Caisse Nationale des Allocations Familiales :
 
 <!-- p. 378 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 \3. Délimiter l’objet du financement de la branche famille par cotisations patronales, en ajustant le niveau de celui-ci à hauteur des dépenses visant à concilier vies familiale et professionnelle, transférer l’excédent de cotisations résultant de cet ajustement à la branche vieillesse ou bien au financement des prestations en espèces maladie et réaffecter à due concurrence à la branche famille des impôts finançant ces branches ; regrouper le financement des congés maternité et paternité dans une seule et même branche (famille, ou bien maladie)
 
@@ -7490,7 +7073,6 @@ La Cnaf est favorable à la clarification et la stabilisation des conditions de 
 \28. Prévoir un droit conditionnel d’affiliation à l’AVPF afin de respecter le principe de non-cumul entre les trimestres d’AVPF et les trimestres de retraite compensant les interruptions d’activité dans la limite de trois ans par enfant prévus aux articles L. 351-5 du code de la sécurité sociale et L. 9 du code des pensions civiles et militaires de retraite
 
 <!-- p. 379 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7518,7 +7100,6 @@ RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 <!-- p. 380 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 <!-- tableau id=p380-t154 pages=380 -->
 |  |
@@ -7536,7 +7117,6 @@ La CNSA souhaite toutefois attirer l’attention de la Cour sur les risques que 
 Concernant la seconde partie, relative à la maîtrise des risques professionnels dans les établissements et services pour les personnes âgées et personnes en situation de handicap (chapitre VI), la CNSA souhaite transmettre les chiffres actualisés suivants, qui pourront alimenter les constats effectués notamment en pages 34 et 35 :
 
 <!-- p. 381 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7558,7 +7138,6 @@ La CNSA souscrit par ailleurs à la nécessité d’une meilleure prévention de
 
 <!-- p. 382 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 (EHPAD et établissements accueillant des personnes handicapées).
 
@@ -7573,7 +7152,6 @@ Dans le cadre de votre rapport intitulé La sécurité sociale – Rapport sur l
 La HAS rappelle qu’elle évalue les actes professionnels (notamment de radiothérapie) uniquement en vue du remboursement par l’Assurance maladie, conformément aux articles L162-1-7 et L.161-37 du Code de la sécurité sociale. Elle ne réalise pas d’évaluation en vue d’une autorisation de pratique. Si la HAS ne reçoit pas de saisine en vue du remboursement d’un acte, rien n’empêche le professionnel de réaliser cet acte (sauf si autorisation de pratique spécifique requise). Le fait d’avoir des actes non évalués par la HAS n'est donc pas anormal.
 
 <!-- p. 383 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7593,7 +7171,6 @@ La HAS rappelle que l’absence de technique alternative n’est pas spécifique
 
 <!-- p. 384 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 La HAS rappelle qu’une évaluation basée uniquement sur la mesure d’un paramètre unique d’irradiation n’est pas méthodologiquement recevable pour évaluer le service attendu/amélioration du service attendu d’un acte professionnel. Comme pour toute technique de traitement du cancer (et même pour d’autres pathologies), il est nécessaire de connaître les conséquences du traitement en termes techniques et également en termes cliniques pour le patient : survie globale, sans progression, sans récidive, qualité de vie, impact transitoire ou permanent sur les fonctions physiologique de l’organe traité (incontinence/impuissance lors du traitement du cancer de la prostate par exemple). La réalisation d’études cliniques comparatives utilisant ces critères de jugement est d’ailleurs fréquemment réalisée aux Etats-Unis en radiothérapie.
 
@@ -7612,7 +7189,6 @@ La HAS est en accord avec le constat de la faible implication des fabricants d�
 Enfin, pour apprécier l’efficacité des traitements en radiothérapie et évaluer les effets secondaires à long terme, des registres seraient nécessaires pour un meilleur suivi épidémiologique des patients, dix à vingt ans après leur traitement. La mise en œuvre de tels registres impose de dégager des financements et une organisation appropriée. »
 
 <!-- p. 385 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7636,7 +7212,6 @@ La HAS propose une la nouvelle version suivante pour cette recommandation :
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 ###### RÉPONSE DU DIRECTEUR DE L’AGENCE CENTRALE
 
@@ -7671,7 +7246,6 @@ Au-delà de l’accompagnement des créateurs d’entreprise, plusieurs des réa
 -Déploiement de la procédure fil rouge garantissant la prise en charge des travailleurs indépendants en très grande difficulté ;
 
 <!-- p. 387 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -7701,7 +7275,6 @@ Les taux ainsi fixés au titre des frais de gestion des attributaires distinguen
 
 <!-- p. 388 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 Les textes ne prévoient pas la mise en œuvre d’un suivi analytique des coûts engagés pour chaque attributaire au titre de la gestion du recouvrement, ni de révision périodique du niveau des frais appliqués forfaitairement. Ces dispositions sont identiques à celles appliquées par l’Etat aux attributaires des recettes collectées par les administrations fiscale et douanière (collectivités locales, organismes et régimes de sécurité sociale…).
 
@@ -7718,7 +7291,6 @@ La recommandation consistant à systématiser la transmission par la DGFIP aux U
 Les progrès accomplis en matière de ciblage, de verbalisation et de redressement du travail dissimulé dans le cadre des contrôles des travailleurs indépendants sont très significatifs (33% des contrôles ciblés LCTI concernaient des travailleurs indépendants en 2021 contre 10% en 2015) et doivent être poursuivis. D’ailleurs, la priorité ne nous semble pas devoir porter sur les contrôles partiels d’assiette sur pièces, mais bien sur des contrôles « répressifs » sur place et sur pièces, à la faveur de la montée en compétence des contrôleurs du recouvrement qui sont désormais habilités (suite à l’arrêté du 17/07/2019) à constater les infractions en matière de travail dissimulé.
 
 <!-- p. 389 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2022 – octobre 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 

@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -100,18 +99,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Gestion et contrôle des finances publiques -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Gestion et contrôle des finances publiques -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -124,12 +119,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Gestion et contrôle des finances publiques -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -157,12 +149,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Gestion et contrôle des finances publiques -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -192,7 +181,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 9 -->
 
 # Programme 156 :
 
@@ -200,16 +188,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -227,10 +212,8 @@ Autorisations d’engagement
 | Totaux |  | 6.602.120.960 | 1.249.207.087 | 457.454.664 | 80.000 | 8.308.862.711 | 9.277.400 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t516 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -250,14 +233,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -273,10 +253,8 @@ Autorisations d’engagement
 | Totaux | 6.368.635.270 | 1.134.861.676 | 330.582.712 | 80.000 | 7.834.159.658 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t419 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -294,12 +272,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -323,14 +298,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 13 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p013-t180 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p013-t180 pages=13 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -345,14 +318,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 14 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p014-t222 pages=14 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -390,7 +360,6 @@ Action n°09 (32,01%)
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 15 -->
 
 ### Présentation du programme
 
@@ -454,7 +423,6 @@ S’agissant des actions 5 à 8, relatives à la gestion financière et comptabl
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 16 -->
 
 Enfin, l’action 9, « soutien », regroupe le coût des fonctions transversales, des dépenses indivises et du programme COPERNIC.
 
@@ -494,7 +462,6 @@ Ainsi, l’administration fiscale a-t-elle entrepris de rapprocher ses centres e
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 17 -->
 
 Ces restructurations en profondeur visent à mettre en place un véritable service fiscal des professionnels, de nature à améliorer la qualité du service rendu et à mieux exercer les missions fiscales, grâce à une organisation moins cloisonnée, plus souple et plus réactive. Elles doivent contribuer à renforcer le civisme fiscal, par une information plus ciblée et plus proche des entreprises. L’interlocuteur fiscal unique (IFU) regroupe la tenue des fichiers, les travaux d’assiette des impôts professionnels, le recouvrement de la TVA et, depuis 2004, de l’impôt sur les sociétés et de la taxe sur les salaires.
 
@@ -534,7 +501,6 @@ Parallèlement, grâce à la mise en œuvre progressive du programme COPERNIC, l
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 18 -->
 
 Dans le même temps, le Trésor public s’est mobilisé pour développer le prélèvement automatique de l’impôt, en s’appuyant sur une meilleure prise en compte des attentes des contribuables à l’égard des différentes modalités de prélèvement et sur une politique de communication adaptée à leur promotion.
 
@@ -578,7 +544,6 @@ Le réseau comptable secondaire de la DGDDI compte 784 ETPT compétents pour l�
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 19 -->
 
 La fonction de recouvrement de recettes exercée par la DGDDI se caractérise par la diversité des impositions et la variété des bénéficiaires. En 2004, elle a perçu 58,8 milliards d’euros.
 
@@ -624,7 +589,6 @@ Cette fonction fait en outre l’objet d’une modernisation accrue, en partenar
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 20 -->
 
 Garant de la régularité des dépenses de l’Etat, le Trésor public contribue au pilotage de la dépense publique et à la sécurité juridique de la chaîne des procédures de dépense à travers ses missions de contrôle financier des dépenses déconcentrées, de paiement des dépenses centrales et déconcentrées (355,4 milliards d’euros au titre du budget général 2004) et de contrôle externe de l’utilisation de fonds publics (notamment les organismes de sécurité sociale et les associations bénéficiant de financements publics).
 
@@ -680,7 +644,6 @@ aspects sociaux (qualité du service à rendre aux usagers), de la perspective d
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 21 -->
 
 La gestion des pensions doit concilier trois finalités :
 
@@ -734,7 +697,6 @@ L’exercice des métiers du secteur public local repose sur les unités opérat
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 22 -->
 
 La modernisation de l’exercice de ces métiers prendra appui sur la refonte complète et l’unification des applications informatiques dédiées au secteur local, mise en œuvre à travers le programme HELIOS, appelé à être déployé progressivement à partir de fin 2005.
 
@@ -800,7 +762,6 @@ Le Domaine, dont les services relèvent de la DGI, intervient, en qualité d’e
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 23 -->
 
 L’activité du Trésor public a été profondément recentrée entre 2001 et 2003, à la suite de l’arrêt des prestations offertes aux particuliers (cessation de la tenue de comptes de dépôts de fonds des particuliers fin 2001, arrêt de la distribution des produits de la CNP fin 2003).
 
@@ -844,7 +805,6 @@ Les huit objectifs correspondent aux trois grandes finalités d’intérêt gén
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 24 -->
 
 Déclarer ses revenus, puis s’acquitter de son impôt, est l’expression concrète du consentement à l’impôt qui fonde le pacte républicain. C’est pourquoi les deux administrations s’attachent à améliorer le civisme fiscal, c’est-à-dire l’accomplissement volontaire de leurs obligations par les contribuables, en offrant aux usagers une offre de service mieux adaptée, des démarches simplifiées et une administration d’une qualité de service de haut niveau, devenue plus accessible grâce aux nouvelles technologies.
 
@@ -888,7 +848,6 @@ Trois objectifs de qualité de service ont été définis pour répondre à ces 
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 25 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Favoriser l’accomplissement volontaire de leurs démarches et obligations fiscales par les usagers (civisme fiscal).
 
@@ -896,16 +855,14 @@ Le civisme fiscal s’exprime par l’accomplissement volontaire de leurs démar
 
 Les indicateurs traduisent la mise en œuvre de l’objectif en mesurant le civisme de paiement des impôts d’Etat par les usagers professionnels (indicateur 1), le civisme déclaratif des particuliers (indicateur 2) et le civisme de paiement des contribuables par le taux net de recouvrement des impôts sur rôle (indicateur 3).
 
-###### Indicateur n° 1 : Part d’usagers professionnels s’acquittant de leurs impôts dans le délai légal.
-
 <!-- tableau id=p025-t260 pages=25 -->
-Indicateur n° 1 : Part d’usagers professionnels s’acquittant de leurs impôts dans le délai légal.
+- **Titre** : Indicateur n° 1 : Part d’usagers professionnels s’acquittant de leurs impôts dans le délai légal.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 98,2 | 98-98,5 | 98,47 | 98-98,5 | 98-98,5 | 98-98,5* |
 
-* Chiffres provisoires : contrat de performance en cours de mise au point.
+- **Note** : * Chiffres provisoires : contrat de performance en cours de mise au point.
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
@@ -918,32 +875,28 @@ Compte tenu des enjeux financiers pour l’Etat, la cible est d’abord de conso
 
 Cet indicateur est décliné dans chaque DSF et fait l’objet d’une mesure tous les trimestres. Il sera modifié pour intégrer l’impôt sur les sociétés, la taxe sur les salaires et les droits d’enregistrement.
 
-###### Indicateur n° 2 : Part d’usagers particuliers respectant leurs obligations en matière d’impôt sur le revenu.
-
 <!-- tableau id=p025-t486 pages=25 -->
-Indicateur n° 2 : Part d’usagers particuliers respectant leurs obligations en matière d’impôt sur le revenu.
+- **Titre** : Indicateur n° 2 : Part d’usagers particuliers respectant leurs obligations en matière d’impôt sur le revenu.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 97,5 | 97,6 | 97,75 | 97,8 | 97,8 | 97,8* |
 
-* Chiffres provisoires : contrat de performance en cours de mise au point. Précisions méthodologiques :
+- **Note** : * Chiffres provisoires : contrat de performance en cours de mise au point. Précisions méthodologiques :
 <!-- /tableau -->
 
 ###### Source des données : DGI
 
 Exprimé en taux, cet indicateur comprend au numérateur la population connue pour avoir déposé une déclaration de revenus dans les délais et au dénominateur l’ensemble des foyers de particuliers répertoriés comme devant respecter cette obligation déclarative.
 
-###### Indicateur n° 3 : Taux net de recouvrement des impôts sur rôle.
-
 <!-- tableau id=p025-t648 pages=25 -->
-Indicateur n° 3 : Taux net de recouvrement des impôts sur rôle.
+- **Titre** : Indicateur n° 3 : Taux net de recouvrement des impôts sur rôle.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % * | 98,54 | 98,61 | 98,76 | 98,76 | 98,80 | 98,85 |
 
-* l’indicateur est ici présenté à périmètre constant 2003-2006 afin de neutraliser l’effet du transfert du recouvrement de l’impôt sur les sociétés
+- **Note** : * l’indicateur est ici présenté à périmètre constant 2003-2006 afin de neutraliser l’effet du transfert du recouvrement de l’impôt sur les sociétés
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
@@ -954,7 +907,6 @@ Indicateur n° 3 : Taux net de recouvrement des impôts sur rôle.
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 26 -->
 
 en charge, net des cotes en suspension légale de poursuites et en suspension administrative de poursuites, sur lesquelles les comptables ne peuvent pas agir. Cet indicateur est décliné à l'échelon départemental et constitue l'un des outils de base dans l'animation de la mission du recouvrement par les trésoreries du Trésor public.
 
@@ -966,26 +918,22 @@ Par ailleurs, et grâce à la refonte de leurs systèmes d’information, la DGI
 
 Les indicateurs associés à cet objectif mesurent la mise en œuvre effective des engagements du programme «Pour vous faciliter l’impôt» (indicateur 1) et le développement des procédures dématérialisées (indicateur 2).
 
-###### Indicateur n° 1 : Niveau de mise en oeuvre effective des engagements du programme « Pour vous faciliter l’impôt », commun à la DGI et à la DGCP.
-
 <!-- tableau id=p026-t331 pages=26 -->
-Indicateur n° 1 : Niveau de mise en oeuvre effective des engagements du programme « Pour vous faciliter l’impôt », commun à la DGI et à la DGCP.
+- **Titre** : Indicateur n° 1 : Niveau de mise en oeuvre effective des engagements du programme « Pour vous faciliter l’impôt », commun à la DGI et à la DGCP.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Note sur 5 | ND | 3 | 4 | 4 | 4,5 | 5* |
 
-* Chiffre provisoire : contrat de performance en cours de mise au point.
+- **Note** : * Chiffre provisoire : contrat de performance en cours de mise au point.
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
 
 L’indicateur correspond à l’agrégation pondérée des résultats de la mesure des 11 engagements du programme « Pour vous faciliter l’impôt » (PVFI). Chacun des engagements du programme est affecté d’un coefficient représentatif de son importance relative au sein du programme (cf. détail dans le tableau ci-dessous). Son résultat final est représenté par une note choisie dans une échelle allant de 1 à 5 selon le niveau croissant de performance atteint, avec la grille de notation suivante :
 
-###### 0 %-< 60 % = 1 ; 60 %-< 70 % = 2 ; 70 %-< 80 % = 3 ; 80 %-< 85 % = 4 ; 85 %- < 90% = 4,5 ; 90 %-100 % = 5
-
 <!-- tableau id=p026-t499 pages=26 -->
-0 %-< 60 % = 1 ; 60 %-< 70 % = 2 ; 70 %-< 80 % = 3 ; 80 %-< 85 % = 4 ; 85 %- < 90% = 4,5 ; 90 %-100 % = 5
+- **Titre** : 0 %-< 60 % = 1 ; 60 %-< 70 % = 2 ; 70 %-< 80 % = 3 ; 80 %-< 85 % = 4 ; 85 %- < 90% = 4,5 ; 90 %-100 % = 5
 
 | Indicateur PVFI | Engagement concerné du programme PVFI | Poids relatif retenu dans l'indicateur composite |
 | --- | --- | --- |
@@ -1007,12 +955,9 @@ Source des données : Selon les engagements du programme PVFI, les mesures sont 
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 27 -->
-
-###### Indicateur n° 2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
 
 <!-- tableau id=p027-t097 pages=27 -->
-Indicateur n° 2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
+- **Titre** : Indicateur n° 2 : Niveau de développement des procédures dématérialisées, commun à la DGI et à la DGCP.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1049,52 +994,45 @@ Il s’agit d’autre part de dynamiser le recouvrement offensif des amendes, en
 
 Les trois indicateurs évaluent les résultats obtenus dans l’atteinte de l’objectif en mesurant le pourcentage des contrôles réprimant les fraudes les plus graves (indicateur 1), le taux brut de recouvrement des créances de contrôle fiscal (indicateur 2) et le taux de recouvrement contentieux des amendes et condamnations pécuniaires (indicateur 3).
 
-###### Indicateur n° 1 : Pourcentage des contrôles réprimant les fraudes les plus graves.
-
 <!-- tableau id=p027-t673 pages=27 -->
-Indicateur n° 1 : Pourcentage des contrôles réprimant les fraudes les plus graves.
+- **Titre** : Indicateur n° 1 : Pourcentage des contrôles réprimant les fraudes les plus graves.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 18,1 | 16,5 | 20,3 | 17 | 15-16 * | 15-16* |
 
-* Pour 2006 et 2008, les modalités de calcul de l’indicateur sont plus exigeantes ; le taux prévisionnel correspond à une stabilité du niveau atteint en 2004, selon les modalités antérieures de détermination (chiffres provisoires : contrat de performance en cours de mise en point). Précisions méthodologiques :
+- **Note** : * Pour 2006 et 2008, les modalités de calcul de l’indicateur sont plus exigeantes ; le taux prévisionnel correspond à une stabilité du niveau atteint en 2004, selon les modalités antérieures de détermination (chiffres provisoires : contrat de performance en cours de mise en point). Précisions méthodologiques :
 <!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 28 -->
 
 Cet indicateur, exprimé en taux, comprend au dénominateur, le nombre des opérations de contrôle fiscal sur place réalisées au cours d’une année, et au numérateur, les opérations dites à caractère répressif, c’est-à-dire ayant abouti à l’application d’un niveau élevé de sanctions exclusives de bonne foi, défaillance déclarative, et/ou ayant donné lieu à propositions de poursuites pénales. Commun à toutes les catégories d’usagers, cet indicateur est décliné dans chaque direction des services fiscaux et fait l’objet d’une mesure chaque trimestre.
 
 ###### Source des données : DGI
 
-###### Indicateur n° 2 : Taux de recouvrement des créances de contrôle fiscal, commun à la DGI et à la DGCP.
-
 <!-- tableau id=p028-t196 pages=28 -->
-Indicateur n° 2 : Taux de recouvrement des créances de contrôle fiscal, commun à la DGI et à la DGCP.
+- **Titre** : Indicateur n° 2 : Taux de recouvrement des créances de contrôle fiscal, commun à la DGI et à la DGCP.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 43,77 * | ND | 47,02 * | 41,50 | 42 | 42** |
 
-* Les valeurs réalisées en 2003 et 2004 ont été recalculées à partir de la nouvelle définition introduite pour 2006. ** Chiffres provisoires : contrat de performance en cours de mise au point. Précisions sur les performances 2005 et 2006 : Jusqu'en 2005, les créances de contrôle fiscal sur des entreprises faisant l'objet d'une procédure de redressement judiciaire ou de liquidation judiciaire étaient exclues du champ de l'indicateur. La décision de les intégrer à compter de 2006, répond au souci de disposer d'un indicateur global sur la performance du contrôle fiscal externe, notamment en termes de recouvrement. Toutefois, en raison de leur nature particulière, ces créances présentent des perspectives de recouvrement affectées d'un fort aléa, sur lesquelles les comptables de l'Etat ne disposent quasiment pas de leviers d'action. Cela se traduit par une révision de la performance attendue, qui représente environ 8 à 10 points par rapport à la définition antérieure de l'indicateur. Sur le long terme, et bien qu'en retrait par rapport aux performances 2003-2004 (exceptionnellement élevées), les cibles 2005-2006 traduisent néanmoins une progression continue de la performance des administrations fiscales. Précisions méthodologiques :
+- **Note** : * Les valeurs réalisées en 2003 et 2004 ont été recalculées à partir de la nouvelle définition introduite pour 2006. ** Chiffres provisoires : contrat de performance en cours de mise au point. Précisions sur les performances 2005 et 2006 : Jusqu'en 2005, les créances de contrôle fiscal sur des entreprises faisant l'objet d'une procédure de redressement judiciaire ou de liquidation judiciaire étaient exclues du champ de l'indicateur. La décision de les intégrer à compter de 2006, répond au souci de disposer d'un indicateur global sur la performance du contrôle fiscal externe, notamment en termes de recouvrement. Toutefois, en raison de leur nature particulière, ces créances présentent des perspectives de recouvrement affectées d'un fort aléa, sur lesquelles les comptables de l'Etat ne disposent quasiment pas de leviers d'action. Cela se traduit par une révision de la performance attendue, qui représente environ 8 à 10 points par rapport à la définition antérieure de l'indicateur. Sur le long terme, et bien qu'en retrait par rapport aux performances 2003-2004 (exceptionnellement élevées), les cibles 2005-2006 traduisent néanmoins une progression continue de la performance des administrations fiscales. Précisions méthodologiques :
 <!-- /tableau -->
 
 Exprimé en taux, cet indicateur comprend au dénominateur, le total des créances issues du contrôle fiscal externe, au titre d’une année et, au numérateur, les droits et pénalités encaissés sur lesdites créances, total arrêté au 31 décembre de la 2e année suivant celle de la prise en charge. Cette mesure de la qualité du contrôle fiscal porte sur la totalité des créances y compris celles en procédures collectives, mais à l’exception des créances relatives aux impôts directs locaux. Par rapport à l’indicateur présenté dans l’avant-PAP 2005, cet indicateur est plus exigeant (intégration des créances en procédures collectives).
 
 ###### Source des données : DGI et DGCP
 
-###### Indicateur n° 3 : Taux de recouvrement contentieux des amendes et condamnations pécuniaires.
-
 <!-- tableau id=p028-t491 pages=28 -->
-Indicateur n° 3 : Taux de recouvrement contentieux des amendes et condamnations pécuniaires.
+- **Titre** : Indicateur n° 3 : Taux de recouvrement contentieux des amendes et condamnations pécuniaires.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 38,19 * | ND | 34,24 | 36 | 38 | 42 |
 
-* Le taux de réalisation pour 2003 se rapportant aux prises en charge de 2002 (nettes des annulations), a été sensiblement affecté par la loi d’amnistie de 2002. Précisions méthodologiques :
+- **Note** : * Le taux de réalisation pour 2003 se rapportant aux prises en charge de 2002 (nettes des annulations), a été sensiblement affecté par la loi d’amnistie de 2002. Précisions méthodologiques :
 <!-- /tableau -->
 
 Le taux de recouvrement contentieux des amendes rapporte les recettes effectivement perçues au titre du recouvrement des amendes au 31/12/N+1, aux prises en charge correspondantes (nettes des annulations) effectuées au cours de l’exercice N. Il est intitulé taux de recouvrement contentieux car en matière d’amendes, les opérations de recouvrement confiées au réseau du Trésor public se rapportent soit à des amendes forfaitaires dites « majorées », lesquelles s’entendent à la suite de l’échec des procédures de paiement spontané, soit à des décisions de justice (condamnations pécuniaires).
@@ -1107,16 +1045,13 @@ Les administrations financières s’engagent à améliorer les conditions dans 
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 29 -->
 
 La production annuelle des taux d’intervention (indicateurs 1 et 2) permet de mesurer le rapport entre les coûts des administrations financières et les masses financières qu’elles sont chargées de collecter ou de payer. Initiée dès 1999 dans le domaine fiscal (taux d’intervention sur l’impôt), cette démarche a été étendue aux recettes non fiscales des collectivités locales, aux recettes douanières et, enfin, au paiement des dépenses publiques.
 
 La mesure des gains de productivité réalisés, quelle que soit leur source (dispositions législatives ou réglementaires, projets de modernisation conduits en interne, modification des méthodes de travail…) est évaluée à travers l'évolution comparée des principales charges et des emplois affectés aux missions, désormais traduite, depuis 2005, dans un nouvel indice synthétique (indicateur 3). Cet indice synthétique de productivité est calculé selon une base méthodologique homogène, dans chacun des deux réseaux de la DGI et de la DGCP, ce qui permet d’agréger les indices de chaque réseau, en les pondérant, pour former un indice synthétique d’ensemble, représentatif de l’évolution globale de la productivité de ces deux administrations.
 
-###### Indicateur n° 1 : Taux d’intervention sur les recettes.
-
 <!-- tableau id=p029-t232 pages=29 -->
-Indicateur n° 1 : Taux d’intervention sur les recettes.
+- **Titre** : Indicateur n° 1 : Taux d’intervention sur les recettes.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,7 +1095,6 @@ Ce taux concerne l’ensemble des recettes non fiscales recouvrées pour le comp
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 30 -->
 
 Coûts de gestion des impôts (DGI, DGCP et DGDDI) :
 
@@ -1174,10 +1108,8 @@ Ce sous indicateur indique la valeur absolue du numérateur du taux d’interven
 
 ###### Source des données : DGDDI
 
-###### Indicateur n° 2 : Taux d’intervention sur les dépenses.
-
 <!-- tableau id=p030-t309 pages=30 -->
-Indicateur n° 2 : Taux d’intervention sur les dépenses.
+- **Titre** : Indicateur n° 2 : Taux d’intervention sur les dépenses.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1207,12 +1139,9 @@ Ces sous-indicateurs indiquent la valeur absolue du numérateur des deux premier
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 31 -->
-
-###### Indicateur n° 3 : Indice synthétique de productivité, commun à la DGI et à la DGCP.
 
 <!-- tableau id=p031-t122 pages=31 -->
-Indicateur n° 3 : Indice synthétique de productivité, commun à la DGI et à la DGCP.
+- **Titre** : Indicateur n° 3 : Indice synthétique de productivité, commun à la DGI et à la DGCP.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1243,16 +1172,13 @@ Ainsi, la DGCP pilote l’amélioration de la qualité comptable de l’Etat, gr
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 32 -->
 
 En matière de comptabilité du secteur public local, déjà doté de plans comptables respectant les principes de la comptabilité patrimoniale, l’enjeu est de consolider les acquis, notamment en rénovant les procédures de contrôle comptable et en développant le partenariat comptable autour d’un diagnostic partagé. La mise en place d‘un indice synthétique relatif au suivi qualitatif des comptes locaux (indicateur 3) s’inscrit pleinement dans cette logique visant à mettre la qualité comptable au cœur des préoccupations des ordonnateurs et des comptables du secteur local.
 
 Il est en outre précisé qu’au delà de cette novation, la DGCP continue par ailleurs à piloter, grâce à un indicateur spécifique suivi dans les BOP locaux, la rapidité de production des données comptables aux ordonnateurs du secteur public local en fin de gestion, de sorte de leur permettre d’élaborer leur budget pour l’année à venir dans les meilleures conditions.
 
-###### Indicateur n° 1 : Nombre de jours - anomalies constatés dans la comptabilité de l’Etat.
-
 <!-- tableau id=p032-t201 pages=32 -->
-Indicateur n° 1 : Nombre de jours - anomalies constatés dans la comptabilité de l’Etat.
+- **Titre** : Indicateur n° 1 : Nombre de jours - anomalies constatés dans la comptabilité de l’Etat.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1267,10 +1193,8 @@ L’indicateur mesure le délai de régularisation des anomalies constatées sur
 
 ###### Source des données : DGCP
 
-###### Indicateur n° 2 : Volumes financiers des processus comptables fiabilisés par l’audit comptable et financier.
-
 <!-- tableau id=p032-t407 pages=32 -->
-Indicateur n° 2 : Volumes financiers des processus comptables fiabilisés par l’audit comptable et financier.
+- **Titre** : Indicateur n° 2 : Volumes financiers des processus comptables fiabilisés par l’audit comptable et financier.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1283,10 +1207,8 @@ Cet indicateur, mis en place en 2006, parallèlement au volet comptable de la LO
 
 ###### Source des données : DGCP
 
-###### Indicateur n° 3 : Indice agrégé de suivi qualitatif des comptes locaux.
-
 <!-- tableau id=p032-t565 pages=32 -->
-Indicateur n° 3 : Indice agrégé de suivi qualitatif des comptes locaux.
+- **Titre** : Indicateur n° 3 : Indice agrégé de suivi qualitatif des comptes locaux.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1303,7 +1225,6 @@ Pondérés en fonction des enjeux propres à chacune des comptabilités (populat
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 33 -->
 
 ###### Source des données : DGCP
 
@@ -1319,10 +1240,8 @@ Les deux premiers sous indicateurs sont relatifs aux délais global et moyen de 
 
 Le troisième sous-indicateur mesure le délai moyen de paiement par les comptables des dépenses du secteur public local. Il s’agit d’un indicateur entièrement rénové, qui se substituera à des mesures partielles, effectuées jusqu’à présent sur échantillon et sur une période limitée. La mise en place de ce nouvel indicateur interviendra progressivement en lien avec le déploiement de l’application Hélios.
 
-###### Indicateur n° 1 : Délai de paiement des dépenses publiques.
-
 <!-- tableau id=p033-t380 pages=33 -->
-Indicateur n° 1 : Délai de paiement des dépenses publiques.
+- **Titre** : Indicateur n° 1 : Délai de paiement des dépenses publiques.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,7 +1268,6 @@ Acteur de la décentralisation, le Trésor public oriente ses actions autour de 
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 34 -->
 
 service comptable et financier (CSCF) vise à apporter une réponse globale aux attentes des collectivités concernées, s’appuyant sur la formalisation d’objectifs contractualisés entre l’ordonnateur et le comptable et la définition de plans d’actions et d’indicateurs attestant de la réalisation effective des actions. Le contenu des conventions s’articule, de manière modulaire et personnalisée, autour des différents axes et leviers de modernisation que sont principalement : la reconfiguration des chaînes de recettes et de dépenses, le développement de la monétique, la dématérialisation, la qualité comptable, l’offre de conseil, d’expertise et d’outils d’aide à la décision.
 
@@ -1359,10 +1277,8 @@ Par ailleurs et de manière plus générale, la promotion de la dématérialisat
 
 Le potentiel ciblé de la dématérialisation est constitué de près de 4600 unités, soit pour chaque domaine, les collectivités et établissements publics locaux les plus importants au sein desquels la diffusion de procédures dématérialisées représente un intérêt et un enjeu privilégiés. La mise en place de la dématérialisation nécessitant une concertation des différents partenaires et des mises au point techniques, la cible de couverture de la dématérialisation, qui fera l’objet d’une déclinaison via les BOP locaux, s'entend sur la période 2006-2008 et n'est pas déclinée annuellement.
 
-###### Indicateur n° 1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF).
-
 <!-- tableau id=p034-t378 pages=34 -->
-Indicateur n° 1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF).
+- **Titre** : Indicateur n° 1 : Taux de réalisation des actions des conventions de service comptable et financier (CSCF).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1379,10 +1295,8 @@ Les sous-indicateurs 2 et 3 rapportent le nombre d’actions de modernisation de
 
 ###### Source des données : DGCP
 
-###### Indicateur n° 2 : Taux de couverture de la dématérialisation dans le secteur public local.
-
 <!-- tableau id=p034-t669 pages=34 -->
-Indicateur n° 2 : Taux de couverture de la dématérialisation dans le secteur public local.
+- **Titre** : Indicateur n° 2 : Taux de couverture de la dématérialisation dans le secteur public local.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1395,7 +1309,6 @@ Cet indicateur rapporte le nombre total de conventions de dématérialisation qu
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 35 -->
 
 ###### Source des données : DGCP
 
@@ -1413,10 +1326,8 @@ Le troisième indicateur mesure la capacité du service à répondre aux usagers
 
 Dans les prochaines années, le Service des Pensions aura à faire face aux conséquences du « papy-boom » de la fonction publique. De 2003 à 2008, le nombre annuel de départs en retraite devrait passer de 85.000 à 98.000. Dans ces conditions, les cibles de résultats doivent être fixées à des niveaux réalistes, le maintien ou une progression limitée de la valeur des cibles des indicateurs de qualité de service représentant, dans un tel contexte d’accroissement des dossiers à traiter, un niveau de performance élevé.
 
-###### Indicateur n° 1 : Pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines.
-
 <!-- tableau id=p035-t473 pages=35 -->
-Indicateur n° 1 : Pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines.
+- **Titre** : Indicateur n° 1 : Pourcentage de dossiers de départs en retraite urgents traités dans le délai de deux semaines.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,10 +1340,8 @@ Mode de calcul : L’indicateur prend en compte les dossiers en instance un mois
 
 Source des données : service des pensions.
 
-###### Indicateur n° 2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine.
-
 <!-- tableau id=p035-t636 pages=35 -->
-Indicateur n° 2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine.
+- **Titre** : Indicateur n° 2 : Pourcentage de dossiers de demandes de pensions de réversion traités dans le délai d’une semaine.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1447,12 +1356,9 @@ Source des données : service des pensions.
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 36 -->
-
-###### Indicateur n° 3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
 
 <!-- tableau id=p036-t107 pages=36 -->
-Indicateur n° 3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
+- **Titre** : Indicateur n° 3 : Pourcentage des courriers traités dans le délai de trois semaines, pour les correspondances classiques, et de 48 heures, pour les messages électroniques.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1468,7 +1374,7 @@ L’indicateur inclut :
 - les messages électroniques traités par le bureau 1B dans le délai de 48 heures.
 
 <!-- tableau id=p036-t275 pages=36 -->
-Poids relatif des deux items dans l'indicateur :
+- **Titre** : Poids relatif des deux items dans l'indicateur :
 
 |  |  |
 | --- | --- |
@@ -1480,16 +1386,13 @@ Source des données : service des pensions.
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 37 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p037-t240 pages=37 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1511,10 +1414,8 @@ Source des données : service des pensions.
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p037-t574 pages=37 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1524,12 +1425,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  | 60.521 | 59.023 | -1.498 | 2.167.187.996 |
 | Total |  | 133.826 | 131.541 | -2.285 | 6.522.786.069 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 38 -->
 
 ##### Éléments sur les effets de structure
 
@@ -1557,10 +1457,8 @@ Pour l’année 2006, l’évolution des emplois du programme est retracée dans
 
 HYPOTHESES DE SORTIES
 
-###### Les hypothèses de sorties sont les suivantes :
-
 <!-- tableau id=p038-t421 pages=38 -->
-Les hypothèses de sorties sont les suivantes :
+- **Titre** : Les hypothèses de sorties sont les suivantes :
 
 |  | Cat. A+ | Cat. A | Cat. B | Cat. C |
 | --- | --- | --- | --- | --- |
@@ -1574,7 +1472,7 @@ Il est précisé que le schéma retenu pour les prévisions de départ prend en 
 Au total, les flux de sorties sont donc estimés à 5 752 ETPT.
 
 <!-- tableau id=p038-t619 pages=38 -->
-HYPOTHESES D’ENTREES Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
+- **Titre** : HYPOTHESES D’ENTREES Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
 
 |  | Cat. A+ | Cat. A | Cat. B | Cat. C |
 | --- | --- | --- | --- | --- |
@@ -1589,12 +1487,11 @@ Les réformes conduites au sein du programme et les efforts de productivité per
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 39 -->
 
 Cependant, et compte tenu du caractère prioritaire des missions du service des pensions, des créations d’emplois ont été prévues à hauteur de 15 ETPT. Ces créations visent à renforcer le contrôle des informations communiquées aux fonctionnaires dans le cadre du projet CIR (compte individuel de retraite). Cet effectif ne permettra qu’un contrôle par échantillonnage sur les renseignements issus des employeurs ; une procédure d’assurance qualité avec un contrôle très léger devra être mise en œuvre avec les plus grands employeurs.
 
 <!-- tableau id=p039-t165 pages=39 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 |  | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -1628,12 +1525,9 @@ Le PLF 2006 prévoit également une provision pour la mise en place d’un dispo
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 40 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p040-t122 pages=40 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -1691,7 +1585,6 @@ Ces crédits permettent la mise en œuvre de prestations interministérielles à
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 41 -->
 
 Sur ce programme, ces crédits s’élèvent pour 2006 à 1,48 M€.
 
@@ -1707,10 +1600,9 @@ Le programme « Gestion fiscale et financière de l’Etat et du secteur public 
 
 o le programme Copernic o le programme Hélios
 
-###### 1 Le programme Copernic
-
-<!-- tableau id=p041-t305 pages=41 unite="(en millions  d’euros)" -->
-1  Le programme Copernic
+<!-- tableau id=p041-t305 pages=41 -->
+- **Titre** : 1  Le programme Copernic
+- **Unité** : (en millions d’euros)
 
 | Programme Copernic | Crédits hors dépenses de personnel › Titre 3 | Crédits hors dépenses de personnel › Titre 5 | Crédits hors dépenses de personnel › Total |
 | --- | --- | --- | --- |
@@ -1741,7 +1633,6 @@ En matière de fiscalité personnelle, l’application d’assiette existante se
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 42 -->
 
 ###### Chantiers transversaux :
 
@@ -1751,10 +1642,9 @@ Les crédits du titre 3 du programme Copernic correspondent aux loyers et charge
 
 Les autorisations d’engagement et crédits de paiement correspondants sont imputés sur l’action soutien dont la présentation figure dans la JPE par action.
 
-###### 2 Le programme Hélios
-
-<!-- tableau id=p042-t280 pages=42 unite="(en millions  d’euros)" -->
-2  Le programme Hélios
+<!-- tableau id=p042-t280 pages=42 -->
+- **Titre** : 2  Le programme Hélios
+- **Unité** : (en millions d’euros)
 
 | Programme Hélios | Crédits hors dépenses de personnel › Titre 3 | Crédits hors dépenses de personnel › Titre 5 | Crédits hors dépenses de personnel › Total |
 | --- | --- | --- | --- |
@@ -1785,7 +1675,6 @@ En 2007, HELIOS sortira du mode projet. La reprise en gestion par les services t
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 43 -->
 
 Les prévisions complémentaires portent sur 3 postes de dépenses :
 
@@ -1809,10 +1698,8 @@ Les autorisations d’engagement et crédits de paiement correspondants sont imp
 
 ##### Action n° 01 : Fiscalité des grandes entreprises
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p043-t366 pages=43 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1820,10 +1707,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 8.027.934 | 55.503.542 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p043-t486 pages=43 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -1854,7 +1739,6 @@ Ont été ajoutés les ouvriers du service national de documentation du cadastre
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 44 -->
 
 Soit un total de  932 ETPT.
 
@@ -1879,10 +1763,8 @@ Les dépenses d’investissement concourant à cette action sont des dépenses i
 | Action n° 02 : Fiscalité des PME |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p044-t491 pages=44 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1890,10 +1772,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 0 | 1.714.325.452 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p044-t594 pages=44 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -1912,7 +1792,6 @@ Une enquête annuelle est réalisée auprès des services de la DGI afin d’est
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 45 -->
 
 - le réseau comptable,
 
@@ -1980,16 +1859,13 @@ Parmi elles, 3 613 405 sont imposables à la TVA, selon la décomposition suivan
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 46 -->
 
 Ces chiffres constituent l’un des éléments de référence utilisés dans le cadre du dialogue de gestion.
 
 ##### Action n° 03 : Fiscalité des particuliers et fiscalité directe locale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p046-t160 pages=46 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1997,10 +1873,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 57.500.000 | 1.959.767.994 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p046-t263 pages=46 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2055,7 +1929,6 @@ S’agissant de la DGCP, la ventilation des effectifs sur cette action s’appr�
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 47 -->
 
 Précisions sur l’organisation du recouvrement dans le Trésor public.
 
@@ -2064,7 +1937,7 @@ Les activités opérationnelles de recouvrement sont majoritairement exercées d
 Les trésoreries générales départementales (et les éventuelles recettes des finances) exercent quant à elles des tâches opérationnelles de comptabilité et prise en charge des impôts, mais ont aussi un rôle d’animation et de soutien aux unités opérationnelles, de coordination avec les services de la DGI, de suivi des dossiers contentieux complexes, de pilotage des poursuites, et de contrôle de la redevance audiovisuelle.
 
 <!-- tableau id=p047-t229 pages=47 -->
-Explicitation de la ventilation prévue des ETPT.
+- **Titre** : Explicitation de la ventilation prévue des ETPT.
 
 |  |  |
 | --- | --- |
@@ -2097,10 +1970,8 @@ Les dépenses d’investissement concourant à cette action sont des dépenses i
 
 ##### Action n° 04 : Fiscalité des marchandises et des moyens de transport
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p047-t725 pages=47 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2110,12 +1981,9 @@ Crédits demandés pour 2006
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 48 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p048-t139 pages=48 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2142,10 +2010,8 @@ Les dépenses concourant à cette action sont des dépenses indivises inscrites 
 
 ##### Action n° 05 : Gestion financière de l’État hors fiscalité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p048-t583 pages=48 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2155,12 +2021,9 @@ Crédits demandés pour 2006
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 49 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p049-t105 pages=49 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2215,7 +2078,6 @@ L’action n° 05 mobilise 6,75 % des crédits du titre 2 du programme compte te
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 50 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2236,10 +2098,8 @@ Les autres dépenses d’investissement contribuant à cette action sont des dé
 | Action n° 06 : Gestion des pensions |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p050-t483 pages=50 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2247,10 +2107,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 7.750.972 | 66.020.381 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p050-t586 pages=50 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2263,10 +2121,9 @@ Ventilation des effectifs
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 51 -->
 
 <!-- tableau id=p051-t107 pages=51 -->
-Explicitation de la ventilation des ETPT de l’action.
+- **Titre** : Explicitation de la ventilation des ETPT de l’action.
 
 |  | ETPT |
 | --- | --- |
@@ -2312,7 +2169,6 @@ En sensibilisant les occupants du parc domanial de l'Etat au coût de leur occup
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 52 -->
 
 Cette expérimentation sur le programme « Gestion fiscale et financière de l’Etat et du secteur public local », pilotée par le ministère chargé du budget, porte également sur les programmes « Régulation et sécurisation des échanges de biens et services » et « Conduite et pilotage des politiques économique, financière et industrielle ».
 
@@ -2322,10 +2178,8 @@ Les dépenses d’investissement contribuant à cette action sont des dépenses 
 
 ##### Action n° 07 : Gestion financière du secteur public local hors fiscalité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p052-t258 pages=52 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2333,10 +2187,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 23.750.000 | 1.262.112.446 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p052-t361 pages=52 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2350,7 +2202,7 @@ Ventilation des effectifs
 Symétriquement à l’action n° 05 Gestion financière de l’Etat hors fiscalité, l’action n° 07 s’appuie sur l’exercice de 4 métiers pour le compte des partenaires du secteur public local (collectivités territoriales, hôpitaux, établissements médico-sociaux, offices d’HLM). Ces métiers s’exercent très majoritairement dans les unités opérationnelles que sont les trésoreries. Plus de 3 000 trésoreries exercent des missions pour le compte du secteur public local, dont près de 550 en mode spécialisé et près de 2 500 en mode polyvalent. Les services des trésoreries générales assurent principalement un rôle de soutien et d’animation des unités de base, ainsi qu’un rôle opérationnel en matière de contrôle administratif des comptes des petites collectivités.
 
 <!-- tableau id=p052-t580 pages=52 -->
-Le découpage prévisionnel par métier des ETPT propres à cette action est le suivant :
+- **Titre** : Le découpage prévisionnel par métier des ETPT propres à cette action est le suivant :
 
 |  |  |
 | --- | --- |
@@ -2373,7 +2225,6 @@ Nombre de dépenses du secteur public local payées :
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 53 -->
 
 L’action n° 07 mobilise 18,76 % du total des crédits du titre 2 du programme, compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie.
 
@@ -2391,10 +2242,8 @@ Les dépenses d’investissement contribuant à cette action sont des dépenses 
 
 ##### Action n° 08 : Gestion des fonds déposés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p053-t390 pages=53 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2402,10 +2251,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 0 | 72.813.585 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p053-t494 pages=53 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -2428,7 +2275,6 @@ Au sein du réseau du trésor public, les activités opérationnelles correspond
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 54 -->
 
 Nombres de comptes des clientèles CDC (comptes à vue) = 50 700
 
@@ -2448,10 +2294,8 @@ Les dépenses d’investissement contribuant à cette action sont des dépenses 
 
 ##### Action n° 09 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p054-t396 pages=54 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2459,10 +2303,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 1.378.276.845 | 2.451.461.599 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p054-t500 pages=54 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | Action n° 09 | Sous-action n° 01 Soutien Copernic | Sous-action n° 02 Soutien autre que Copernic |
 | --- | --- | --- | --- |
@@ -2491,7 +2333,6 @@ Pour ce qui concerne la DGCP, la sous action Soutien autre que Copernic  compren
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 55 -->
 
 L’action n° 09 mobilise 16,26 % des crédits du titre 2 du programme compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie.
 
@@ -2523,7 +2364,6 @@ Cette expérimentation sur le programme « Gestion fiscale et financière de l�
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 56 -->
 
 3) moyens de fonctionnement : fournitures, frais de déplacement des agents, formation professionnelle des agents du Trésor public, documentations professionnelles – abonnements. Ces dépenses contribuent à l’exercice des missions de service public. Ces moyens représentent 11,5 % du total.
 
@@ -2537,10 +2377,8 @@ La justification des crédits demandés figure dans la rubrique « grands projet
 
 Pour la sous-action Soutien autre que Copernic, les dépenses du titre 5 relèvent de la notion de « dépenses indivises » présentées dans la justification des crédits de fonctionnement (cf. ci-dessus). Outre certains achats de matériels que leur valeur ou leur destination classe dans la catégorie des dépenses d’investissement (véhicules automobiles par exemple), les crédits demandés sur le titre 5 pour cette action correspondent aux dépenses d’investissement immobilier (70 M€) et d’investissement informatique (65,91 M€).
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p056-t380 pages=56 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2548,7 +2386,7 @@ Pour la sous-action Soutien autre que Copernic, les dépenses du titre 5 relève
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 247.194.000 |  | 165.550.000 | 81.644.000 |
 |  | Total pour le programme | 8.556.056.711 |  | 8.100.176.711 | 455.880.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
 
 - l'incidence des autorisations de programme engagées avant 2006 a été calculée au 1er août 2005, les montants mentionnés sont donc susceptibles d'évoluer d'ici au 31 décembre 2005 ; ces montants tiennent compte des opérations immobilières dont la maîtrise d'ouvrage est assurée par la direction du personnel, de la modernisation et de l'administration pour le compte de la DGI et de la DGCP ;
@@ -2571,7 +2409,6 @@ Ce même phénomène existe pour les grands projets transversaux Copernic et Hé
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 57 -->
 
 Les dépenses du titre 2 sont budgétisées en AE=CP.
 
@@ -2585,7 +2422,6 @@ Pour le programme Copernic, la budgétisation des crédits du titre 5 a été co
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 58 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2631,12 +2467,9 @@ Soutien
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 59 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p059-t136 pages=59 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2676,7 +2509,6 @@ L’action inclut enfin les crédits du programme COPERNIC, commun à la DGI et 
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 156 : Gestion fiscale et financière de l’État et du secteur public local -->
-<!-- pied-page: 60 -->
 
 Modalités de rapprochement et de ventilation des dépenses de soutien dans les actions du programme « Gestion fiscale et financière de l’Etat et du secteur public local ».
 
@@ -2728,7 +2560,6 @@ La part correspondante des coûts de la DGDDI inscrits sur l’action « Soutien
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 61 -->
 
 # Programme 218 :
 
@@ -2738,16 +2569,13 @@ La part correspondante des coûts de la DGDDI inscrits sur l’action « Soutien
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 62 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p062-t244 pages=62 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2759,10 +2587,8 @@ Autorisations d’engagement
 | Totaux |  | 358.532.899 | 341.345.032 | 20.415.600 | 720.293.531 | 5.970.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p062-t421 pages=62 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2776,14 +2602,11 @@ Crédits de paiement
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 63 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p063-t174 pages=63 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2795,10 +2618,8 @@ Autorisations d’engagement
 | Totaux | 334.001.713 | 337.435.556 | 13.200.000 | 684.637.269 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p063-t351 pages=63 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2812,12 +2633,9 @@ Crédits de paiement
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 64 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p064-t131 pages=64 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2838,14 +2656,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 65 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p065-t222 pages=65 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2871,7 +2686,6 @@ Action n°05 (42,37%)
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 66 -->
 
 ### Présentation du programme
 
@@ -2937,7 +2751,6 @@ Ce programme est structuré autour de  cinq actions :
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 67 -->
 
 \4. Contribution au respect du droit et à la sécurité juridique : activités prises en charge par la direction des affaires juridiques.
 
@@ -2985,7 +2798,6 @@ La politique ministérielle d’action sociale, conduite au bénéfice de l’en
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 68 -->
 
 Fondée sur un dispositif réglementaire et s’appuyant sur un réseau pluridisciplinaire (médecins de prévention, inspecteurs d’hygiène et de sécurité), la politique d'hygiène, de sécurité et de prévention médicale a pour objectif de surveiller la sécurité de l'ensemble des 7 500 sites du ministère, et d'assurer la protection de la santé des personnels dans le cadre professionnel. Mise en œuvre par les comités d’hygiène et de sécurité, (départementaux ou spéciaux), dans le cadre d’orientations nationales définies par le comité d’hygiène et de sécurité ministériel, elle est également un élément substantiel du dialogue social.
 
@@ -3027,7 +2839,6 @@ Le conseil général des technologies de l’information (CGTI) est compétent e
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 69 -->
 
 la gestion du corps interministériel des ingénieurs des télécommunications, le secrétariat général du conseil stratégique des technologies de l’information ainsi que le secrétariat permanent de la commission chargée de délivrer le label « école de l’Internet ».
 
@@ -3091,7 +2902,6 @@ Le SIRCOM répond, par exemple, aux demandes de cette clientèle interne en mati
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 70 -->
 
 - amélioration de la formation des acteurs de communication des services et des réseaux locaux.
 
@@ -3149,7 +2959,6 @@ Le regroupement des fonctions support de l’ensemble des services centraux vise
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 71 -->
 
 ###### Mise en œuvre de l’action
 
@@ -3173,7 +2982,6 @@ Parallèlement à l’exercice de ces fonctions support des services centraux, l
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 72 -->
 
 responsables de budgets opérationnels de programme (BOP).
 
@@ -3213,7 +3021,6 @@ Les objectifs qui découlent de ces axes stratégiques permettent de prendre en 
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 73 -->
 
 La finalité première du programme est de développer la qualité des actions qu’il assure, au profit de l’ensemble du ministère, à coûts optimisés.  Les cinq objectifs « Améliorer l’information des publics et faciliter les relations de l’usager avec l’administration », « Améliorer la qualité des prestations de conseil et d’audit », « Développer l’accès des agents du Minéfi à une solution de restauration collective », « Mettre en œuvre une gestion personnalisée des ressources humaines » et « Maîtriser le coût des fonctions support » concernent donc la « qualité de service » et sont articulés autour des différents publics des prestations.
 
@@ -3243,12 +3050,9 @@ Pour la médiation, l’indicateur retenu, composé de deux sous-indicateurs, pe
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 74 -->
-
-###### Indicateur n° 1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
 
 <!-- tableau id=p074-t097 pages=74 -->
-Indicateur n° 1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
+- **Titre** : Indicateur n° 1 : Taux de notoriété moyen des projets ou actions du Minéfi auprès du grand public.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3269,10 +3073,8 @@ L'interprétation de l'évolution de l'indicateur n°1 sur les trois années pas
 
 La prévision 2005 est en léger retrait par rapport à 2004, année jugée non significative en terme de résultat mais en hausse significative par rapport à 2003.
 
-###### Indicateur n° 2 : Taux de connaissance déclaré par les agents des évolutions du Minéfi.
-
 <!-- tableau id=p074-t382 pages=74 -->
-Indicateur n° 2 : Taux de connaissance déclaré par les agents des évolutions du Minéfi.
+- **Titre** : Indicateur n° 2 : Taux de connaissance déclaré par les agents des évolutions du Minéfi.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3304,7 +3106,6 @@ Il n’apparaît pas possible de bâtir un indicateur synthétique mesurant rigo
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 75 -->
 
 - il serait délicat d'établir une moyenne ou autre agrégation des évaluations des divers dispositifs car les indicateurs diffèrent par les bases interrogées, la collecte et la nature des données, la construction, et les valeurs moyennes de référence.
 
@@ -3312,10 +3113,8 @@ Le seul outil de mesure global relativement satisfaisant sur le plan technique r
 
 Les deux indicateurs du SIRCOM présentent donc l'avantage d'être construits sur la base de données recueillies de façon rigoureuse et comparable d'une mesure à l'autre. En revanche, leur interprétation doit être très prudente. Ils fournissent en effet une mesure indirecte, partielle et approximative de l'impact des actions de communication.
 
-###### Indicateur n° 3 : Impact de l’activité du médiateur pour l’usager et pour l’administration.
-
 <!-- tableau id=p075-t206 pages=75 -->
-Indicateur n° 3 : Impact de l’activité du médiateur pour l’usager et pour l’administration.
+- **Titre** : Indicateur n° 3 : Impact de l’activité du médiateur pour l’usager et pour l’administration.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3345,7 +3144,6 @@ Le premier indicateur vise à mesurer la satisfaction des commanditaires sur les
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 76 -->
 
 Le second indicateur a trait au suivi des préconisations formulées par les contrôleurs généraux économiques et financiers à l’occasion de leur suivi des organismes relevant du contrôle général économique et financier (CGEFI).
 
@@ -3353,10 +3151,8 @@ Le troisième indicateur vise à mesurer l’efficacité de la qualité du servi
 
 Le taux de satisfaction et de suivi des préconisations mesuré par ces trois indicateurs constitue ainsi un instrument important de mesure de l’appréciation par leurs bénéficiaires afin de leur permettre d’adapter leur action en conséquence et d’améliorer la qualité de leurs prestations de conseil et d’audit.
 
-###### Indicateur n° 1 : Taux de satisfaction des commanditaires des missions d’inspection de l’IGF.
-
 <!-- tableau id=p076-t207 pages=76 -->
-Indicateur n° 1 : Taux de satisfaction des commanditaires des missions d’inspection de l’IGF.
+- **Titre** : Indicateur n° 1 : Taux de satisfaction des commanditaires des missions d’inspection de l’IGF.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3371,10 +3167,8 @@ Chaque item est noté de 3 (« très bon ») à 0 (« très insuffisant »). L�
 
 ###### Source des données : IGF
 
-###### Indicateur n° 2 : Taux de suivi des préconisations du CGEFI.
-
 <!-- tableau id=p076-t370 pages=76 -->
-Indicateur n° 2 : Taux de suivi des préconisations du CGEFI.
+- **Titre** : Indicateur n° 2 : Taux de suivi des préconisations du CGEFI.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3391,10 +3185,8 @@ Le calcul de cet indicateur comprend :
 
 ###### Source des données : CGEFI
 
-###### Indicateur n° 3 : Taux de satisfaction des structures clientes notamment sur les délais de traitement des consultations juridiques (envoi d’un questionnaire de satisfaction).
-
 <!-- tableau id=p076-t550 pages=76 -->
-Indicateur n° 3 : Taux de satisfaction des structures clientes notamment sur les délais de traitement des consultations juridiques (envoi d’un questionnaire de satisfaction).
+- **Titre** : Indicateur n° 3 : Taux de satisfaction des structures clientes notamment sur les délais de traitement des consultations juridiques (envoi d’un questionnaire de satisfaction).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3413,7 +3205,6 @@ La restauration collective constitue la première priorité de l’action social
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 77 -->
 
 Dans ce contexte, les leviers d’action spécifiques permettant la réalisation de cet objectif sont les suivants :
 
@@ -3425,10 +3216,8 @@ Dans ce contexte, les leviers d’action spécifiques permettant la réalisation
 
 L’indicateur retenu pour le suivi de cet objectif doit permettre, dans un premier temps, de mesurer la part des agents du Minéfi ayant accès à une solution de restauration collective. A compter de 2007, cet indicateur sera enrichi par les résultats des enquêtes de satisfaction qui seront menées annuellement auprès des usagers.
 
-###### Indicateur n° 1 : Part des agents du Minéfi ayant accès à une solution de restauration collective.
-
 <!-- tableau id=p077-t235 pages=77 -->
-Indicateur n° 1 : Part des agents du Minéfi ayant accès à une solution de restauration collective.
+- **Titre** : Indicateur n° 1 : Part des agents du Minéfi ayant accès à une solution de restauration collective.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3463,12 +3252,9 @@ Les leviers permettant d’atteindre ces objectifs résultent du rôle de coordi
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 78 -->
-
-###### Indicateur n° 1 : Nombre d’entretiens d’évaluation-notation réalisés au premier trimestre rapporté à l’effectif total.
 
 <!-- tableau id=p078-t097 pages=78 -->
-Indicateur n° 1 : Nombre d’entretiens d’évaluation-notation réalisés au premier trimestre rapporté à l’effectif total.
+- **Titre** : Indicateur n° 1 : Nombre d’entretiens d’évaluation-notation réalisés au premier trimestre rapporté à l’effectif total.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3493,10 +3279,8 @@ L’indicateur sera livré en mai 2006 (réalisation des entretiens pour l’ann
 
 Les premières données relatives à l’année 2005 seront disponibles dans le PAP annexé au PLF 2007.
 
-###### Indicateur n° 2 : Part des agents de catégorie C ayant suivi au moins une formation dans l’année.
-
 <!-- tableau id=p078-t373 pages=78 -->
-Indicateur n° 2 : Part des agents de catégorie C ayant suivi au moins une formation dans l’année.
+- **Titre** : Indicateur n° 2 : Part des agents de catégorie C ayant suivi au moins une formation dans l’année.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3527,14 +3311,11 @@ Par ailleurs, les dépenses de structures liées à l’immobilier représentant
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 79 -->
 
 une optimisation des ressources humaines affectées à ces activités au sein de l’ensemble des services du ministère. Cet indicateur est également transverse à l’ensemble des directions du ministère.
 
-###### Indicateur n° 1 : Gains réalisés par la globalisation et la standardisation des achats.
-
 <!-- tableau id=p079-t132 pages=79 -->
-Indicateur n° 1 : Gains réalisés par la globalisation et la standardisation des achats.
+- **Titre** : Indicateur n° 1 : Gains réalisés par la globalisation et la standardisation des achats.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3551,10 +3332,8 @@ NB : Cet indicateur, en cours de construction, ne sera réellement opérationnel
 
 Source des données : Agence centrale des achats.
 
-###### Indicateur n° 2 : Dépenses de fonctionnement du plateau technique de base par agent.
-
 <!-- tableau id=p079-t354 pages=79 -->
-Indicateur n° 2 : Dépenses de fonctionnement du plateau technique de base par agent.
+- **Titre** : Indicateur n° 2 : Dépenses de fonctionnement du plateau technique de base par agent.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3569,10 +3348,8 @@ L’indicateur actuel traduit une première approche de cette mesure à partir d
 
 ###### Source des données : DPMA.
 
-###### Indicateur n° 3 : Effectifs affectés à la gestion des ressources humaines et à la gestion des fonctions logistiques rapportés à l’effectif total.
-
 <!-- tableau id=p079-t579 pages=79 -->
-Indicateur n° 3 : Effectifs affectés à la gestion des ressources humaines et à la gestion des fonctions logistiques rapportés à l’effectif total.
+- **Titre** : Indicateur n° 3 : Effectifs affectés à la gestion des ressources humaines et à la gestion des fonctions logistiques rapportés à l’effectif total.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3587,7 +3364,6 @@ Cet indicateur se décompose en deux sous-indicateurs : l’un se rapportant aux
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 80 -->
 
 ###### Précisions méthodologiques :
 
@@ -3607,16 +3383,13 @@ Le second sous-indicateur rapporte :
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 81 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p081-t240 pages=81 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3632,10 +3405,8 @@ Le second sous-indicateur rapporte :
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p081-t491 pages=81 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -3645,7 +3416,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  | 2.442 | 2.164 | -278 | 101.940.310 |
 | Total |  | 5.555 | 5.213 | -342 | 334.371.064 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -3658,7 +3429,6 @@ Le tableau ci-dessus décrit la structure d’emploi du seul programme « Condui
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 82 -->
 
 - la mise en œuvre des mesures transversales décidées dans le cadre du PLF 2006 au titre des mises à disposition des fonctionnaires de l’Etat auprès d’organismes tiers (-21 ETPT) ;
 
@@ -3676,10 +3446,8 @@ Pour l’année 2006, l’évolution des emplois du programme est retracée dans
 
 HYPOTHESES DE SORTIES
 
-###### Les hypothèses de sorties sont les suivantes :
-
 <!-- tableau id=p082-t398 pages=82 -->
-Les hypothèses de sorties sont les suivantes :
+- **Titre** : Les hypothèses de sorties sont les suivantes :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -3695,7 +3463,7 @@ Au total, les flux de sorties sont donc estimés à 507 ETPT.
 ##### HYPOTHESES D’ENTRÉES
 
 <!-- tableau id=p082-t606 pages=82 -->
-Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
+- **Titre** : Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -3712,10 +3480,9 @@ Ce programme réalise au contraire un effort important de réductions d’effect
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 83 -->
 
 <!-- tableau id=p083-t107 pages=83 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 | Coût moyen annuel non chargé en € | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -3757,12 +3524,9 @@ Il est également prévu le financement en année pleine  de la revalorisation d
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 84 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p084-t122 pages=84 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -3814,16 +3578,13 @@ Les crédits qui lui sont consacrés sont inscrits sur le titre 3 du programme �
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 85 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Etat-major, médiation et politiques transversales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p085-t179 pages=85 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3859,7 +3620,6 @@ Le compte rendu détaillé de l’exécution de ces crédits sera fourni dans le
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 86 -->
 
 ###### 2 – Crédits relatifs à l’action sociale
 
@@ -3907,14 +3667,11 @@ Les investissements prévus s’élèvent à 0,900 M€ en AE et 0,300 M€ en C
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 87 -->
 
 ##### Action n° 02 : Expertise, audit, évaluation et contrôle
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p087-t147 pages=87 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3930,10 +3687,8 @@ Crédits demandés pour 2006
 | Action n° 03 : Promotion de l’action du ministère |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p087-t478 pages=87 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3959,7 +3714,6 @@ Les crédits inscrits sur cette action correspondent aux moyens directement mis 
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 88 -->
 
 Ces dernières, qui représentent plus de 95 % des dépenses de fonctionnement inscrites sur l’action, regroupent à la fois les actions récurrentes de communication et les grandes campagnes de communication, ponctuelles ou limitées dans le temps.
 
@@ -3973,10 +3727,8 @@ Ces dernières, qui représentent plus de 95 % des dépenses de fonctionnement i
 
 ##### Action n° 04 : Contribution au respect du droit et à la sécurité juridique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p088-t363 pages=88 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3996,16 +3748,13 @@ Les crédits de fonctionnement inscrits sur cette action représentent les moyen
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 89 -->
 
 Les autres moyens de fonctionnement courant de la DAJ sont, pour des raisons liées à la gestion et à l’exécution comptable des dépenses de fonctionnement courant des services centraux du ministère de l’économie, des finances et de l’industrie, inscrits sur l’action 05 Prestations d’appui et de support (cf. infra).
 
 ##### Action n° 05 : Prestations d’appui et support
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p089-t188 pages=89 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4045,7 +3794,6 @@ La modernisation de plusieurs applications, comme Rébecca (archivage), est sour
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 90 -->
 
 Les serveurs utilisés par la DPMA sont progressivement consolidés afin d'en diminuer le nombre, de rendre leur gestion plus facile et de réduire les coûts.
 
@@ -4085,7 +3833,6 @@ b) Les dépenses courantes liées aux locaux intègrent également toutes les d�
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 91 -->
 
 Ces dépenses recouvrent les prestations suivantes :
 
@@ -4135,7 +3882,6 @@ Ces dépenses sont fonction d’éléments et de contraintes extérieurs. Dans u
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 92 -->
 
 c) Le montant des crédits au titre du PLF 2006 s’élève à 35,949 M€ en AE et 32,778 M€ en CP.
 
@@ -4179,7 +3925,6 @@ La réalisation de la 2ème tranche de détection incendie représentera une dé
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 93 -->
 
 ###### 3 – Les dépenses liées à la conception de type modulable du site de Bercy
 
@@ -4199,10 +3944,8 @@ L’installation des services sur ce site à compter de juillet 2006 va induire 
 
 - coûts indirects : l'installation des services va induire des opérations dites « tiroirs » sur les autres sites de l’administration centrale. Des déménagements en cascade sont donc à prévoir ; leur coût peut être estimé à 1,000 M€ en AE et en CP.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p093-t413 pages=93 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4210,7 +3953,7 @@ L’installation des services sur ce site à compter de juillet 2006 va induire 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 19.800.000 |  | 14.680.000 | 5.120.000 |
 |  | Total pour le programme | 740.093.531 |  | 715.398.604 | 24.694.927 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
 
 l’incidence des autorisations de programmes engagées avant 2006 a été calculée au 1er août 2005 ; les montants mentionnés sont donc susceptibles d’évoluer d’ici au 31 décembre 2005 ;
@@ -4229,7 +3972,6 @@ Le montant des crédits de paiements (CP) demandés en 2006 au titre de ces auto
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 94 -->
 
 - diverses opérations de rénovation en cours pour 1M€.
 
@@ -4253,7 +3995,6 @@ Seuls subsisteront les écarts liés aux opérations véritablement pluri-annuel
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 95 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4329,12 +4070,9 @@ DEVELOPPEMENT
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 96 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p096-t130 pages=96 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -4380,7 +4118,6 @@ Placé sous l’autorité du directeur du personnel, de la modernisation et de l
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 218 : Conduite et pilotage des politiques économique, financière et industrielle -->
-<!-- pied-page: 97 -->
 
 (SIRCOM)  : communication interne et externe pour favoriser l’adhésion des publics aux politiques ministérielles.
 

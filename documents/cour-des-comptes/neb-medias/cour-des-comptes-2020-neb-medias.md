@@ -124,10 +124,8 @@ La LFI 2020 dotait la mission de crédits budgétaires à hauteur de 586,8 M€,
 
 ###### La loi de finances initiale (LFI) pour 2020 fixait les autorisations d’engagements à 576,9 M€, en légère augmentation par rapport à 2019 (566,06 M€).
 
-###### Tableau n° 1 : Evolution entre la LFI 2019 et la LFI 2020 (CP, M€)
-
 <!-- tableau id=p013-t304 pages=13 -->
-Tableau n° 1 : Evolution entre la LFI 2019 et la LFI 2020 (CP, M€)
+- **Titre** : Tableau n° 1 : Evolution entre la LFI 2019 et la LFI 2020 (CP, M€)
 
 |  | LFI 2019 | Périmètre et transfert | Tendan-ciel | Econo -mies | Mesures nouvelles | LFI 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -135,9 +133,9 @@ Tableau n° 1 : Evolution entre la LFI 2019 et la LFI 2020 (CP, M€)
 | dt prog. 180 | 280,05 | 0,00 | 0,35 | - | - | 280,40 |
 | dt prog. 334 | 299,40 | 0,54 | -1,58 | - | 8,00 | 306,35 |
 | Mission hors CAS | 579,45 | 0,54 | -1,23 | - | 8,00 | 586,75 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 ###### Les crédits de paiement de la mission suivent une évolution similaire, à 586,8 M€, en progression de 1,3 %, par rapport à l’exercice précédent (579,5 M€ en 2019).
 
@@ -183,10 +181,8 @@ Dans le rapport annuel de performances 2019, le ministère de la culture a insé
 
 ###### S’y ajoute le déficit résiduel du compte de l’opérateur postal, chiffré à 170 M€ en 2019, mais dont le montant 2020 n’est pas encore disponible.
 
-###### Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
-
 <!-- tableau id=p015-t212 pages=15 -->
-Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
+- **Titre** : Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
 
 | CP en M€ | 2019 | LFI 2020 | LFI 2021 |
 | --- | --- | --- | --- |
@@ -199,9 +195,9 @@ Tableau n° 2 : Récapitulatif aides à la presse (toutes missions)
 | Dispositifs fiscaux | 190,0 | 176,00 | 162,00 |
 | Dispositifs sociaux | NC | 114,00 | 114,00 |
 | TOTAL | 540,8 | 632,3 | 615,8 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Dans la perspective de la préparation du nouveau cadre du transport postal de presse, à l’issue du contrat d’entreprise État-La Poste 2018-2022, et dans le cadre d’une réflexion globale à mener sur les aides à la presse, la Cour réitère sa recommandation, dont elle espère qu’elle sera mise en œuvre dans un délai désormais bref :
 
@@ -216,10 +212,8 @@ Conformément à la recommandation précédemment formulée par la Cour, un tabl
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)
-
 <!-- tableau id=p016-t182 pages=16 -->
-Tableau n° 3 : Récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)
+- **Titre** : Tableau n° 3 : Récapitulatif des crédits consacrés au livre et à la lecture (toutes missions)
 
 | Réalisé 2020 (M€) | AE 2020 | CP 2020 |
 | --- | --- | --- |
@@ -342,10 +336,8 @@ Ces secteurs ont bénéficié des dispositifs nationaux tels que le chômage par
 
 ###### Tableau n° 4 : Crédits ouverts en gestion pour le programme 180 – Presse et Médias
 
-###### Tableau n° 5 : Crédits ouverts en gestion pour le programme 334 –
-
 <!-- tableau id=p021-t208 pages=21 -->
-Tableau n° 5 : Crédits ouverts en gestion pour le programme 334 –
+- **Titre** : Tableau n° 5 : Crédits ouverts en gestion pour le programme 334 –
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,10 +357,8 @@ Tableau n° 5 : Crédits ouverts en gestion pour le programme 334 –
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Livre et industries culturelles
-
 <!-- tableau id=p022-t170 pages=22 -->
-Tableau n° 6 : Livre et industries culturelles
+- **Titre** : Tableau n° 6 : Livre et industries culturelles
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -383,9 +373,9 @@ Tableau n° 6 : Livre et industries culturelles
 | ›› LFR3 | 34,06 | 1,94 |  | 43,00 | 85,00 | 50,00 |  |  |  |  |  |  | 214,00 |
 | ›› Antériorité du dispositif | Création du dispositif en LFR 3 2020 | Création du dispositif en LFR 3 2020 |  | Création du dispositif en LFR 3 2020 | Création du dispositif en LFR 3 2020 | ion du dispositif en LFR 3 |  |  |  |  |  |  |  |
 | Intitulé | Aides aux librairies et aux maisons d'édition - CNL | Aides aux librairies et aux maisons d'édition - DRAC | de services et de paiement librairies - prise en charge des frais postaux - Agence Aide exceptionnelle aux (ASP) | CNM - Fonds de secours secteur musique | d'intervention IFCIC - Fonds | CNC - Fonds tournages | CNC - Compensation baisses de jauges | CNM - Compensation baisses de jauges | établissements publics Primes COVID | CNC - compensation reconfinement couvre-feu et | CNM - compensation reconfinement couvre-feu et | exploitants, distributeurs CNC - soutien d'urgence et producteurs | TOTAL P334 |
-<!-- /tableau -->
 
-Source : DGCMI en réponse au questionnaire
+- **Source** : DGCMI en réponse au questionnaire
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 23 -->
@@ -421,7 +411,7 @@ Les crédits de paiement du programme 180 – Presse et médias, ont ainsi augme
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 25 -->
 
 <!-- tableau id=p025-t146 pages=25 -->
-Tableau n° 7 : Crédits disponibles et exécution 2020 (M€)
+- **Titre** : Tableau n° 7 : Crédits disponibles et exécution 2020 (M€)
 
 | AE | P180 | P334 | Total mission |
 | --- | --- | --- | --- |
@@ -440,18 +430,16 @@ Tableau n° 7 : Crédits disponibles et exécution 2020 (M€)
 | Exécution 2020 | 411,40 | 735,06 | 1 146,46 |
 | Reliquat 2020 | 38,91 | 14,59 | 53,50 |
 | Taux d'exécution crédits disponibles | 91% | 98% | 96% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses au questionnaire
+- **Source** : Cour des comptes à partir des réponses au questionnaire
+<!-- /tableau -->
 
 ### 1.3 Analyse de l’évolution de la dépense et de ses composantes
 
 ###### Conséquence des mesures exceptionnelles prises en réponse à la crise sanitaire, l’exécution 2020 représente près de deux fois la norme de dépense prévue pour la mission (579 M€) par la LPFP pour l’exercice.
 
-###### Tableau n° 8 : Respect de la norme de dépense
-
 <!-- tableau id=p025-t484 pages=25 -->
-Tableau n° 8 : Respect de la norme de dépense
+- **Titre** : Tableau n° 8 : Respect de la norme de dépense
 
 | En CP (M€) | P 180 | P334 | MLIC |
 | --- | --- | --- | --- |
@@ -463,9 +451,9 @@ Tableau n° 8 : Respect de la norme de dépense
 | › Contribution de la mission au CAS pensions (e) | 0,00 |  | 0,00 |
 | › Exécution 2020 hors fonds de concours et pensions (II=c-d-e) | 411,40 | 731,61 | 1 143,01 |
 | › Ecart LPFP - Exécution (III=I-II) | -131,36 | -432,21 | -563,56 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -531,10 +519,8 @@ Avec 2 161 ETPT, la BnF est en retrait de 55 ETPT par rapport à son plafond d�
 
 Les dépenses d’intervention ont représenté 752,5 M€ en 2020, correspondant à une exécution en augmentation de 472 M€ par rapport à l’exécution 2019 sur ce seul titre 6, et supérieure de 462 M€ au montant inscrit en loi de finances (290,55 M€).
 
-###### Tableau n° 9 : Dépenses d’intervention (CP en M€)
-
 <!-- tableau id=p029-t663 pages=29-30 -->
-Tableau n° 9 : Dépenses d’intervention (CP en M€)
+- **Titre** : Tableau n° 9 : Dépenses d’intervention (CP en M€)
 
 | En M€ | LFI 2019 | Exéc. 2019 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- |
@@ -671,10 +657,8 @@ L’avenant de novembre 2020 complète le programme de l’opération11, une par
 
 ###### L’échéancier actualisé de l’opération Richelieu, concernant les crédits du programme 334 est actuellement le suivant :
 
-###### Tableau n° 10 : Échéancier de l’opération Richelieu pour le P 334
-
 <!-- tableau id=p035-t344 pages=35 -->
-Tableau n° 10 : Échéancier de l’opération Richelieu pour le P 334
+- **Titre** : Tableau n° 10 : Échéancier de l’opération Richelieu pour le P 334
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -682,9 +666,9 @@ Tableau n° 10 : Échéancier de l’opération Richelieu pour le P 334
 | 2020 (y compris fonds de concours BnF) | 6,9 | 14,5 |
 | Après 2020 (y compris fonds de concours BnF) | 1,5 | 13,4 |
 | Total | 164,8 | 164,8 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 ###### En LFI 2021, la subvention d’investissement de la BnF a été augmentée de 4 M€ en AE et en CP pour des dépenses exceptionnelles hors mandat de l’OPPIC, liées à la réouverture de Richelieu.
 
@@ -713,10 +697,8 @@ Ces travaux, dont le montant est estimé à 19,3 M€ dans l’avenant 3 conclu 
 
 À ce jour, un total de 14,97 M€ d’AE ont été ouvertes sur le programme 334 : 10 M€ d’AE au titre de la LFI 2015, complétés par 1,13 M€ d’AE en 2018 et 3,84 M€ en 2020. Sur la période 2016-2020, 9,86 M€ de crédits de paiement ont été versés. Fin 2020, 5,1 M€ restaient à verser à la Bpi, dont 3,05 M€ en 2021.
 
-###### Tableau n° 11 : Échéancier de l’opération Bpi pour le P 334
-
 <!-- tableau id=p036-t614 pages=36 -->
-Tableau n° 11 : Échéancier de l’opération Bpi pour le P 334
+- **Titre** : Tableau n° 11 : Échéancier de l’opération Bpi pour le P 334
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -729,15 +711,15 @@ Tableau n° 11 : Échéancier de l’opération Bpi pour le P 334
 <!-- p. 37 -->
 
 <!-- tableau id=p037-t155 pages=37 -->
-MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 37
+- **Titre** : MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 37
 
 |  |  |  |
 | --- | --- | --- |
 | Après 2021 |  | 2,06 |
 | Total | 14,97 | 14,97 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 #### 1.3.6 Le financement des opérateurs
 
@@ -745,10 +727,8 @@ La mission comprend désormais trois types d’opérateurs selon leur mode de fi
 
 ###### Tous ces opérateurs sont rattachés au programme 334 – Livre et industries culturelles.
 
-###### Tableau n° 12 : Crédits budgétaires des opérateurs – CP (M€)
-
 <!-- tableau id=p037-t347 pages=37 -->
-Tableau n° 12 : Crédits budgétaires des opérateurs – CP (M€)
+- **Titre** : Tableau n° 12 : Crédits budgétaires des opérateurs – CP (M€)
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | LFI 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,9 +737,9 @@ Tableau n° 12 : Crédits budgétaires des opérateurs – CP (M€)
 | CNL |  |  |  |  |  |  | 23,8 | 53,63 | 24,7 |
 | CNM |  |  |  |  |  |  |  | 161 | 15,8 |
 | Total | 204,7 | 202 | 207,4 | 206,8 | 214,7 | 213,4 | 237,0 | 432,2 | 267,8 |
-<!-- /tableau -->
 
-Source : rapports annuels de performance et DGMIC
+- **Source** : rapports annuels de performance et DGMIC
+<!-- /tableau -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -807,16 +787,14 @@ Pour le programme 334 – Livre et lecture, hors dépenses liées aux opération
 
 Sur les quelques 1 200 M€ de crédits de paiement ouverts pour la mission en 2020, seuls 53,5 M€ étaient éligibles au report sur 2021 (moins de 6 M€ en 2019, mais 19,8 M€ en 2016), dont 30,5 M€ en attente de la validation d’un nouveau dispositif par la commission européenne.
 
-###### Graphique n° 10 : Évolution des reports
-
 <!-- tableau id=p038-t534 pages=38 -->
-Graphique n° 10 : Évolution des reports
+- **Titre** : Graphique n° 10 : Évolution des reports
 
 |  |  |  |
 | --- | --- | --- |
 | 150 100 17,8 8,9 10,8 50 8,8 0 10,4 4 23,4 18,9 2016 2017 2018 2019 AE CP | 5,8 7,3 2020 | 53,4 43,3 2021 |
 
-Source : Cour des comptes à partir de données DGMIC
+- **Source** : Cour des comptes à partir de données DGMIC
 <!-- /tableau -->
 
 ###### Pour le programme 180 – Presse et médias, les reports prévisionnels sur 2021 représentent 32,71 M€ en AE et 38,91 M€ en CP. Ils
@@ -861,9 +839,9 @@ Afin de contrer le risque systémique sur l’ensemble de la filière presse, l�
 | › Soutien à la diffusion de la presse française l’étranger | 0,79 M€ pour France messageries (0,06 M€ pour MLP) (LFI2020) |  |
 | › Prêt FDES France Messagerie |  | 12 M€ |
 | › Renoncement de l’État aux créances de Presstalis auprès du FDES |  | 86 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses aux questionnaires et des avis des commissions parlementaires
+- **Source** : Cour des comptes à partir des réponses aux questionnaires et des avis des commissions parlementaires
+<!-- /tableau -->
 
 ###### Pour 2020, le coût budgétaire direct de la gestion de la crise de Presstalis s’élève donc à près de 115 M€, auxquels il faut ajouter 47 M€ de prêts et surtout 86 M€ de renoncement de créances.
 
@@ -935,10 +913,8 @@ L’allocation de ces moyens est récapitulée en annexe à la convention de dé
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Le plan de relance pour les secteurs MLIC
-
 <!-- tableau id=p046-t170 pages=46 -->
-Tableau n° 14 : Le plan de relance pour les secteurs MLIC
+- **Titre** : Tableau n° 14 : Le plan de relance pour les secteurs MLIC
 
 | Dispositif | AE 2021 | CP 2021 |
 | --- | --- | --- |
@@ -1042,10 +1018,8 @@ L’application d’une assiette réduite pour le calcul de la taxe sur la publi
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 15 : Dépenses fiscales du programme 180 (en M€)
-
 <!-- tableau id=p050-t170 pages=50 -->
-Tableau n° 15 : Dépenses fiscales du programme 180 (en M€)
+- **Titre** : Tableau n° 15 : Dépenses fiscales du programme 180 (en M€)
 
 | Intitulé (n° de dépense fiscale) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 prév. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,9 +1033,9 @@ Tableau n° 15 : Dépenses fiscales du programme 180 (en M€)
 | CI premier abonnement (110267) |  |  |  |  |  | NC |
 | TVA 10 % sur les abonnements TV (730233) |  |  |  |  | 320 | 320 |
 | Total | 166 | 233 | 196 | 181 | 472 | 482 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après VEM 2
+- **Source** : Cour des comptes d’après VEM 2
+<!-- /tableau -->
 
 ###### En 201521, deux dépenses fiscales ont été introduites, dont la Cour demande la suppression depuis 2018 :
 
@@ -1095,10 +1069,8 @@ En 2020, cinq dépenses fiscales étaient rattachées au programme 334 pour un m
 
 l’administration fiscale de ventiler de façon fiable les crédits d’impôt audiovisuel et cinéma. Les chiffrages prévisionnels figurant dans le Voies et moyens 2021 (repris dans le tableau ci-après pour les années 2019-21) résultent d’une méthode d’estimation transitoire permettant de résorber ces écarts.
 
-###### Tableau n° 16 : Dépenses fiscales du programme 334 (M€)
-
 <!-- tableau id=p052-t245 pages=52 -->
-Tableau n° 16 : Dépenses fiscales du programme 334 (M€)
+- **Titre** : Tableau n° 16 : Dépenses fiscales du programme 334 (M€)
 
 | Intitulé (n° DF) | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (prev.) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,9 +1081,9 @@ Tableau n° 16 : Dépenses fiscales du programme 334 (M€)
 | CIPP (320128) | 11 | 11 | 11 | 11 | 11 | 11 |
 | CIAC redevance organismes gestion collective (320144) |  |  |  |  | NC | NC |
 | Total | 163 | 356 | 352 | 316 | 347 | 318 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de 2019-2021 : VEM2 2021 ; 2018 chiffrage CNC en réponse au questionnaire ; années antérieures VEM 2
+- **Source** : Cour des comptes à partir de 2019-2021 : VEM2 2021 ; 2018 chiffrage CNC en réponse au questionnaire ; années antérieures VEM 2
+<!-- /tableau -->
 
 Trois crédits d’impôts, mis en place à compter de 2004, soutiennent la production d’œuvres cinématographiques et audiovisuelles. Moins que par les ajustements d’assiette prévus en LFI 2020, le niveau de la dépense fiscale a été affecté par l’arrêt des tournages entre mars et mai 2020 (-11 %) :
 
@@ -1174,10 +1146,8 @@ La LFI 2020 a harmonisé les taux de la TST-E et de la TSV à 5,15 % (antérieur
 
 ###### Dans le contexte 2020, cette réforme a sécurisé les recettes du CNC27 et permis d’éviter que les effets de la crise sanitaire n’accroissent les distorsions concurrentielles entre acteurs historiques et plateformes.
 
-###### Tableau n° 17 : Recettes fiscales du CNC
-
 <!-- tableau id=p055-t384 pages=55 -->
-Tableau n° 17 : Recettes fiscales du CNC
+- **Titre** : Tableau n° 17 : Recettes fiscales du CNC
 
 |  | 2016 | 2017 | 2018 | 2019 | Estimation initiale 2020 | Estimation 2020 (BR4) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1187,9 +1157,9 @@ Tableau n° 17 : Recettes fiscales du CNC
 | Dont TST-Distributeurs | 235 | 220 | 203 | 193,7 | 202 | 223,5 |
 | Taxe sur les ventes (taxe vidéo et VOD) | 18 | 16 | 26 | 34,2 | 66 | 77,1 |
 | Total | 679 | 675 | 672 | 682,6 | 676 | 582,9 |
-<!-- /tableau -->
 
-Source : DGMIC et VEM
+- **Source** : DGMIC et VEM
+<!-- /tableau -->
 
 En principe, cette fiscalité spécifique est intégralement affectée au financement des acteurs du secteur via le fonds de soutien géré par le CNC (soutiens automatiques visant la consolidation industrielle de la filière de création et soutiens sélectifs destinés à renouveler les talents et à aider la diversité culturelle).
 
@@ -1382,10 +1352,8 @@ Les 400 M€ prévus seront mobilisés sur 5 ans, sous forme de subventions (ess
 <!-- p. 65 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 65 -->
 
-#### Annexe n° 3 : Tableau récapitulatif des aides à la presse
-
 <!-- tableau id=p065-t181 pages=65 -->
-Annexe n° 3 : Tableau récapitulatif des aides à la presse
+- **Titre** : Annexe n° 3 : Tableau récapitulatif des aides à la presse
 
 |  | LFI 2020 | LFI 2021 |
 | --- | --- | --- |
@@ -1426,10 +1394,8 @@ Annexe n° 3 : Tableau récapitulatif des aides à la presse
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-#### Annexe n° 4 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p066-t192 pages=66 -->
-Annexe n° 4 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 4 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- | --- |

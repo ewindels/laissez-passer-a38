@@ -186,10 +186,8 @@ S’y ajoutent des crédits s’inscrivant dans une logique de projet au sein du
 
 ###### Programme 367 – Financement des opérations patrimoniales envisagées en 2024 sur le compte d’affectation spéciale « Participations financières de l’État »
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
-
 <!-- tableau id=p012-t275 pages=12 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2024/LFI 2023 | CP | Évolution LFI 2024/LFI 2023 |
 | --- | --- | --- | --- | --- |
@@ -199,9 +197,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre c
 | Programme 343 | 96,94 | 31% | 464,47 | 6% |
 | Programme 367 | 0,00 | 0% | 0,00 | 0% |
 | Mission | 4 233,38 | -44% | 4 293,25 | -46% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Graphique n° 1 : exécution des dépenses de la mission par programme (CP, en M€)
 
@@ -546,10 +544,8 @@ Les subventions et rémunérations versées à La Poste s’établissent à 949,
 
 Concernant le service postal universel, la part de compensation conditionnée aux objectifs de délais d’acheminement des « Lettres vertes »24 n’a pas été versée en 2024, conduisant à une diminution de 20 M€ par rapport à 2023.
 
-###### Tableau n° 2 : Montants versés au groupe La Poste en dépenses d’intervention sur les crédits de la mission Économie (M€, CP)
-
 <!-- tableau id=p023-t461 pages=23 -->
-Tableau n° 2 :  Montants versés au groupe La Poste en dépenses d’intervention sur les crédits de la mission Économie (M€, CP)
+- **Titre** : Tableau n° 2 :  Montants versés au groupe La Poste en dépenses d’intervention sur les crédits de la mission Économie (M€, CP)
 
 |  | 2022 | 2023 | 2024 | Évolution (M€, %) | Évolution (M€, %) |
 | --- | --- | --- | --- | --- | --- |
@@ -558,9 +554,9 @@ Tableau n° 2 :  Montants versés au groupe La Poste en dépenses d’interventi
 | Contribution à l’aménagement du territoire (P134) | 147 | 105 | 120 | 15 | 14,3 % |
 | Accessibilité bancaire (P305) | s.o. | 303 | 287 | -16 | -5,3 % |
 | Total | 751 | 968 | 949,8 | -18,2 | -1,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données des responsables de programme
+- **Source** : Cour des comptes d’après données des responsables de programme
+<!-- /tableau -->
 
 La compensation de la mission d’aménagement du territoire de La Poste, qui lui impose des obligations de couverture territoriale et le portage de certains espaces « France
 
@@ -709,10 +705,8 @@ Les subventions pour charge de service public (Agence nationale des fréquences,
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 3 : subventions pour charge de service public et rémunérations versées aux opérateurs de la mission Economie de 2019 à 2024 (CP, M€)
-
 <!-- tableau id=p028-t152 pages=28 -->
-Tableau n° 3 :  subventions pour charge de service public et rémunérations versées aux opérateurs de la mission Economie de 2019 à 2024 (CP, M€)
+- **Titre** : Tableau n° 3 :  subventions pour charge de service public et rémunérations versées aux opérateurs de la mission Economie de 2019 à 2024 (CP, M€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -722,9 +716,9 @@ Tableau n° 3 :  subventions pour charge de service public et rémunérations ve
 | Rémunération Bpifrance AE (P134) | 45,6 | 45,9 | 46,4 | 46,8 | 77,33 | 80,3 | 3,8% |
 | Rémunération Banque de France (P305) | 240,7 | 229,6 | 222 | 217,6 | 200,7 | 195,3 | -2,7% |
 | Total | 417,4 | 404,5 | 402,8 | 388,3 | 445,0 | 50,7 | 4,2% |
-<!-- /tableau -->
 
-Source : Cour des comptes. SCSP : subvention pour charge de service public. ANCT : agence nationale de la cohésion des territoires, ANFr : Agence nationale des fréquences
+- **Source** : Cour des comptes. SCSP : subvention pour charge de service public. ANCT : agence nationale de la cohésion des territoires, ANFr : Agence nationale des fréquences
+<!-- /tableau -->
 
 Les dépenses de fonctionnement de l’Insee (P220) diminuent de 13 % (-6,8 M€) et s’établissent à 45,9 M€. Les dépenses de fonctionnement du programme 305 hors rémunération de la Banque de France s’élèvent à 45,4 M€ en hausse de 3,3 %.
 
@@ -736,10 +730,8 @@ Le montant des crédits de paiement autorisés par la loi de finances 2025 s’�
 
 Si le montant des crédits prévus en LFI (3,5 Md€) est ainsi inférieur au plafond 2025 de la LPFP 2023-2027 (3,9 Md€)30, il intègre plusieurs dépenses supplémentaires ajoutées par amendements lors de l’examen du projet de loi au Parlement, pour un total de 76,4 M€ (cf. tableau n°4).
 
-###### Tableau n° 4 : principales majorations de crédits adoptées par amendement au PLF pour 2025 concernant la mission Économie
-
 <!-- tableau id=p028-t631 pages=28 -->
-Tableau n° 4 :  principales majorations de crédits adoptées par amendement au PLF pour 2025 concernant la mission Économie
+- **Titre** : Tableau n° 4 :  principales majorations de crédits adoptées par amendement au PLF pour 2025 concernant la mission Économie
 
 |  | Amendemen t |  | Origine de l'amendement | Montant › AE | Montant › CP | Objet |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -768,9 +760,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 |  |  | Assemblée Nationale |  | 1 | 1 | French tech - Tremplin |
 |  |  | Assemblée Nationale |  | 1 | 1 | French Tech - Femmes |
 | Total |  |  |  | 113,9 | 76,4 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes. Majorations hors dispositif de décarbonation de l’industrie (cf. IV.B infra).
+- **Source** : Cour des comptes. Majorations hors dispositif de décarbonation de l’industrie (cf. IV.B infra).
+<!-- /tableau -->
 
 Face à ces dépenses, les diminutions de crédits adoptées par amendement ne sont quasiment pas documentées et n’apparaissent pas crédibles à ce stade. Le gouvernement avait ainsi prévu une diminution de 220,1 M€ en crédits de paiement (207,2 M€ en AE)31 dont seuls 3,3 M€ étaient documentés, par une mesure qui n’a finalement pas été adoptée32. Il a par ailleurs retiré le gage de 14 M€ prévu sur le programme 22033. De même, les gages formels prévus par les amendements du Sénat n’ont pas été intégrés au montant des crédits finalement votés.
 
@@ -834,10 +826,8 @@ La Cour formule la recommandation suivante :
 
 Au sein du programme 134, le soutien de l’État aux entreprises grandes consommatrices d’électricité repose sur cinq dispositifs pérennes : quatre tarifs réduits d’accise sur l’électricité (dépenses fiscales) et une aide compensant aux entreprises électro-intensives une partie des coûts des quotas carbone intégrés au prix de l’électricité (dépense budgétaire). À ces mesures s’est ajouté de 2022 à 2024 un guichet d’aide au paiement des factures de gaz et d’électricité des entreprises grandes consommatrices d’énergie.
 
-###### Tableau n° 5 : dispositifs d’aide aux entreprises électro-intensives et grandes consommatrices d’électricité rattachés au programme 134 (Md€, CP)
-
 <!-- tableau id=p033-t516 pages=33 -->
-Tableau n° 5 :  dispositifs d’aide aux entreprises électro-intensives et grandes consommatrices d’électricité rattachés au programme 134 (Md€, CP)
+- **Titre** : Tableau n° 5 :  dispositifs d’aide aux entreprises électro-intensives et grandes consommatrices d’électricité rattachés au programme 134 (Md€, CP)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Prév. 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -845,9 +835,9 @@ Tableau n° 5 :  dispositifs d’aide aux entreprises électro-intensives et gra
 | Aide au titre de la compensation carbone des entreprises électro-intensives (dépense budgétaire) | 0,1 | 0,1 | 0,3 | 0,4 | 0,3 | 0,8 | 0,9 | 1,1 |
 | Aide au paiement des factures de gaz et d'électricité (dépense budgétaire) |  |  |  |  | 0,1 | 1,1 | 1,0 | n.c. |
 | Total | 1,4 | 1,7 | 1,8 | 1,8 | 1,8 | 3,3 | 3,3 | 2,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Prévision pour 2025. Note* : mesures n°820201, 820202, 820203, 820206. Le coût des tarifs réduits d’accise est estimatif pour 2022 à 2024, la baisse générale du tarif d’accise (« bouclier tarifaire ») ayant remplacé ces dépenses fiscales sur ces exercices. La Cour conserve pour ces exercices le montant de la dépense fiscale constatée en 2021.
+- **Source** : Cour des comptes. Prévision pour 2025. Note* : mesures n°820201, 820202, 820203, 820206. Le coût des tarifs réduits d’accise est estimatif pour 2022 à 2024, la baisse générale du tarif d’accise (« bouclier tarifaire ») ayant remplacé ces dépenses fiscales sur ces exercices. La Cour conserve pour ces exercices le montant de la dépense fiscale constatée en 2021.
+<!-- /tableau -->
 
 Les périmètres des entreprises concernées par ces aides se recoupent partiellement. L’administration indique qu’elle n’est cependant pas en mesure d’identifier directement les entreprises aidées par les tarifs réduits d’accise sur l’électricité, car les consommations éligibles à cette aide lui sont déclarées par les fournisseurs d’énergie. Le coût cumulé de ces dispositifs a atteint 3,3 Md€ en 2023 et 2024.
 
@@ -936,10 +926,8 @@ Hors titre 2, les dépenses du programme 305 diminuent de 3,4 % par rapport à 2
 
 Au total, les dépenses réalisées au profit de la Banque Postale, de la Banque de France et des instituts d’émission (IEDOM64 et IEOM65) représentent toujours plus de 92 % des crédits de paiement hors titre 2 du programme 305. Les dépenses de titre 2 (141,1 M€), en hausse de 5 % par rapport à 2023, ne représentent que 20 % du total des crédits de ce programme qui porte essentiellement les effectifs de la direction générale du Trésor.
 
-###### Tableau n° 6 : ventilation des crédits du programme 305 (en exécution)
-
 <!-- tableau id=p038-t374 pages=38 -->
-Tableau n° 6 :  ventilation des crédits du programme 305 (en exécution)
+- **Titre** : Tableau n° 6 :  ventilation des crédits du programme 305 (en exécution)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -947,9 +935,9 @@ Tableau n° 6 :  ventilation des crédits du programme 305 (en exécution)
 | › Hors Titre 2 |  | 550,9 M€ |  | Banque de France IEOM-IEDOM La Banque Postale | 508,8 M€ |  |  |  |
 | › |  |  |  | Autres | 42,1 M€ | ESSR | 20,1 M€ |  |
 | › |  |  |  |  |  | Autres | 22 M€ | APE : 8,4 M€ Admin. Centrale et fonctionnement courant : 6,8 M€ AFT : 1,3 M€ Divers : 5,5 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 #### A - La rémunération de la Banque de France diminue moins que prévu
 
@@ -1027,10 +1015,8 @@ Le PAP 2025 indique un montant d’AE non couvertes par des CP au 31/12/24 de 75
 
 Depuis 2023, la gestion administrative et financière du plan est assurée par l’Agence nationale de la cohésion des territoires (ANCT).
 
-###### Tableau n° 7 : évolution de la trésorerie de l’ANCT au titre du plan France THD en 2024
-
 <!-- tableau id=p042-t366 pages=42 -->
-Tableau n° 7 :  évolution de la trésorerie de l’ANCT au titre du plan France THD en 2024
+- **Titre** : Tableau n° 7 :  évolution de la trésorerie de l’ANCT au titre du plan France THD en 2024
 
 |  | Montant perçu par l’ANCT | Montant décaissé par l’ANCT |
 | --- | --- | --- |
@@ -1038,9 +1024,9 @@ Tableau n° 7 :  évolution de la trésorerie de l’ANCT au titre du plan Franc
 | Action 2 | 1,5 | 4,9 |
 | Action 3 | 7,1 | 0,1 |
 | Total | 206,7 | 258,8 |
-<!-- /tableau -->
 
-Source : ANCT, Chorus
+- **Source** : ANCT, Chorus
+<!-- /tableau -->
 
 S’agissant des actions 1 et 2, le montant décaissé est supérieur au montant perçu par l’ANCT. Le différentiel s’explique par la trésorerie résiduelle de 107,3 M€ issue de l’exercice 2023. Cette trésorerie est le résultat du contrôle des pièces justificatives nécessaires au versement des subventions par l’ANCT. Les exigences, qui se traduisent dans les contrôles, amène le Programme France Très Haut Débit à rejeter une part des demandes qui sont effectuées.
 
@@ -1148,10 +1134,8 @@ Cependant, au PLF pour 2025, 12 dépenses fiscales demeurent non chiffées pour 
 
 Dans certains cas, l’administration ne propose pas d’estimations au PLF, pour l’exercice qui le concerne, s’agissant de mesures dont les coûts antérieurs semblent pourtant offrir une fourchette estimative relativement fiable. S’il appartient à la DLF d’apprécier le niveau de fiabilité nécessaire pour qu’un chiffrage intègre le PLF, ces lacunes portent sur des dépenses dont le coût est important, et limitent l’information disponible au moment de l’examen du projet de lois de finances (cf. tableau n°8).
 
-###### Tableau n° 8 : principales mesures fiscales non chiffrées pour 2024 au PLF 2024 (M€)
-
 <!-- tableau id=p047-t436 pages=47 -->
-Tableau n° 8 :  principales mesures fiscales non chiffrées pour 2024 au PLF 2024 (M€)
+- **Titre** : Tableau n° 8 :  principales mesures fiscales non chiffrées pour 2024 au PLF 2024 (M€)
 
 | Libellé simplifié de la mesure | Estimation 2023 au PLF 2024 | Estimation 2024 au PLF 2024 | Estimation 2024 au PLF 2025 | Estimation 2025 au PLF 2025 |
 | --- | --- | --- | --- | --- |
@@ -1162,9 +1146,9 @@ Tableau n° 8 :  principales mesures fiscales non chiffrées pour 2024 au PLF 20
 | Exonération des dividendes capitalisés sur un plan d'épargne en actions (140117) | non chiffré* | non chiffré | 479 | non chiffré |
 | Abattement majoré sur les plus-values de cessions de titres acquis moins de dix ans après création d'une PME (150518) | 245 | non chiffré | 215 | 215 |
 | Total | 2 147 | 0 | 2 530 | 215 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de la direction de la législation fiscale. Note* : sur la période 20213-2022, l’estimation définitive du coût de cette mesure est en moyenne de 207 M€, au sein d’une fourchette allant de 265 M€ à 300 M€.
+- **Source** : Cour des comptes d’après données de la direction de la législation fiscale. Note* : sur la période 20213-2022, l’estimation définitive du coût de cette mesure est en moyenne de 207 M€, au sein d’une fourchette allant de 265 M€ à 300 M€.
+<!-- /tableau -->
 
 [^77]: 77 Ces taux s’établissent selon à la Cour à 81 % pour les dépenses 2024 (51 mesures chiffrées sur 63 au total) et 75 % pour 2025 (49/66).
 
@@ -1197,10 +1181,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION ÉCONOMIE
 
 49
 
-###### Tableau n° 9 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation (en M€)
-
 <!-- tableau id=p049-t152 pages=49 -->
-Tableau n° 9 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation (en M€)
+- **Titre** : Tableau n° 9 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulation (en M€)
 
 |  | Exécution 2023 | Exécution 2024 | Évolution 24/23 |
 | --- | --- | --- | --- |
@@ -1212,9 +1194,9 @@ Tableau n° 9 : ressources budgétaires des opérateurs au titre du programme 13
 | Dont SCSP | 28,2 | 29,1 | 3,2% |
 | Total | 172,7 | 186,4 | 7,9% |
 | Dont SCSP | 167,1 | 175,1 | 4,8% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 #### A - L’ANFr
 
@@ -1294,10 +1276,8 @@ Encadrée par la LOLF86, la création de taxes affectées constitue une dérogat
 
 Pour la mission Économie, les principaux affectataires sont le fonds de garantie des victimes d’acte terroriste (FGTI) et le Fonds de garantie des assurances obligatoires de dommages (FGAO), l’INPI, les chambres de commerce et d’industrie régionales (CCI-R), les chambres des métiers et de l’artisanat de région (CMAR), les centres techniques industriels (CTI) et organismes assimilés ainsi que l’Autorité des marchés de financiers (AMF)87 et la Banque de France88.
 
-###### Tableau n° 10 : produit des taxes affectées versé aux organismes rattachés à la mission Économie après plafonnement (en M€)
-
 <!-- tableau id=p052-t430 pages=52 -->
-Tableau n° 10 :  produit des taxes affectées versé aux organismes rattachés à la mission Économie après plafonnement (en M€)
+- **Titre** : Tableau n° 10 :  produit des taxes affectées versé aux organismes rattachés à la mission Économie après plafonnement (en M€)
 
 |  | 2023 | 2024 |
 | --- | --- | --- |
@@ -1309,9 +1289,9 @@ Tableau n° 10 :  produit des taxes affectées versé aux organismes rattachés 
 | CCI-R | 525,1 | 523,4 |
 | CTI | 737,2 | 801,5 |
 | Total | 2 562,3 | 2 672,0 |
-<!-- /tableau -->
 
-Source : évaluation des voies et moyens, tome 1, PLF 2025 et direction du budget. Pour 2024, les données sont provisoires.
+- **Source** : évaluation des voies et moyens, tome 1, PLF 2025 et direction du budget. Pour 2024, les données sont provisoires.
+<!-- /tableau -->
 
 [^86]: 86 Art. 2 de la loi organique n° 2001-692 du 1 août 2001 relative aux lois de finances. 87 Droits et contributions pour frais de contrôle. 88 Contributions pour frais de contrôle. 89 L’INPI figure dans le tableau relatif aux organismes bénéficiaires de taxes affectées dans le tome 1 de l’évaluation des voies et moyens établi par la direction du budget. Il s’agit en réalité d’une redevance pour service rendu.
 
@@ -1351,10 +1331,8 @@ La Cour formule la recommandation suivante :
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p056-t161 pages=56 -->
-Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -1368,10 +1346,8 @@ ANNEXES
 
 57
 
-##### Annexe n° 2 : estimation des dépenses fiscales de la mission Économie en 2023
-
 <!-- tableau id=p057-t143 pages=57 -->
-Annexe n° 2 :  estimation des dépenses fiscales de la mission Économie en 2023
+- **Titre** : Annexe n° 2 :  estimation des dépenses fiscales de la mission Économie en 2023
 
 |  |  |
 | --- | --- |
@@ -1392,6 +1368,6 @@ Annexe n° 2 :  estimation des dépenses fiscales de la mission Économie en 202
 | n° 730221 | 2 217 |
 | Coût total 2024 estimé pour l'État | 9 662 |
 | Cout total 2023 estimé par la Cour pour l'ensemble des administrations publiques | 12 562 |
-<!-- /tableau -->
 
-Source : PLF 2025 et Cour des comptes. ASSO : administrations de sécurité sociale. APUL : administrations publiques locales
+- **Source** : PLF 2025 et Cour des comptes. ASSO : administrations de sécurité sociale. APUL : administrations publiques locales
+<!-- /tableau -->

@@ -76,7 +76,7 @@ En 2013, un prélèvement sur l’impôt sur le revenu avait été opéré pour 
 <!-- p. 5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
-LES RECETTES FISCALES EN 2014 5
+- **Titre** : LES RECETTES FISCALES EN 2014 5
 
 |  |
 | --- |
@@ -240,19 +240,17 @@ source : direction du budget ; INSEE – comptes nationaux
 
 L’élasticité des recettes fiscales au PIB, définie comme le rapport du taux de croissance spontanée des recettes fiscales au taux de croissance du PIB en valeur, enregistre des valeurs faibles (et négatives) depuis 2012, très inférieures à celles des années antérieures.
 
-###### Elasticité des recettes sur la période 2003-2014
-
 <!-- tableau id=p010-t246 pages=10 -->
-Elasticité des recettes sur la période 2003-2014
+- **Titre** : Elasticité des recettes sur la période 2003-2014
 
 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1,8 | -0,1 | 0,1 | 1,7 | 1,5 | 2 | 1,3 |
 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | 1,0 | 4,53 | 1,6 | 1,6 | -0,2 | -1,6 | -0,1 |
-<!-- /tableau -->
 
-Sources : Rapport économique social et financier du PLF n+2 pour l’élasticité de l’année n ; direction du budget pour l’année 2014.
+- **Source** : Rapport économique social et financier du PLF n+2 pour l’élasticité de l’année n ; direction du budget pour l’année 2014.
+<!-- /tableau -->
 
 Les valeurs très faibles de l’élasticité depuis 2012 conduisent à s’interroger sur les facteurs qui en sont à l’origine.
 
@@ -273,17 +271,15 @@ Si les valeurs de l’élasticité en 2012 et 2014 ont déjà été observées p
 
 La diminution des recettes fiscales par rapport à 2013 est essentiellement la conséquence de nombreuses mesures ayant eu un impact globalement négatif de -9,35 Md€ sur leur rendement, notamment de mesures antérieures à la loi de finances initiale pour 2014 (-9,09 Md€).
 
-###### Impact des mesures sur les recettes fiscales en 2014 (Md€)
-
 <!-- tableau id=p011-t535 pages=11 -->
-Impact des mesures sur les recettes fiscales en 2014 (Md€)
+- **Titre** : Impact des mesures sur les recettes fiscales en 2014 (Md€)
 
 | mesures antérieures à la LFI | mesures nouvelles LFI et LFR | mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- |
 | -9,09 | 1,70 | -1,95 | -9,35 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 De nombreuses mesures ont contribué à diminuer les recettes fiscales de l’Etat. Les principales sont les suivantes :
 
@@ -354,10 +350,8 @@ La loi de finances initiale pour 2014 reposait sur une prévision de recettes fi
 
 compétitivité et de l’emploi, qui devait diminuer les recettes fiscales de 9,76 Md€ en 2014.
 
-###### Prévision des recettes fiscales 2014 dans la LFI 2014 (Md€)
-
 <!-- tableau id=p014-t221 pages=14 -->
-Prévision des recettes fiscales 2014 dans la LFI 2014 (Md€)
+- **Titre** : Prévision des recettes fiscales 2014 dans la LFI 2014 (Md€)
 
 |  | Prévision révisée pour 2013 | Evolution spontanée | Mesures antérieures à la LFI 2014 | Mesures nouvelles de la LFI 2014 | mesures de périmètre et de transfert | Prévision pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -368,7 +362,7 @@ Prévision des recettes fiscales 2014 dans la LFI 2014 (Md€)
 | Autres recettes fiscales nettes | 19,73 | 0,75 | -2,57 | 1,85 | -1,40 | 18,37 |
 | Recettes fiscales nettes | 287,50 | 8,61 | -14,79 | 4,85 | -1,82 | 284,35 |
 
-* : il s’agit pour 3,0 Md€ d’une affectation de TVA aux organismes de sécurité sociale, qui relève davantage d’une mesure de transfert Source : direction du budget
+- **Note** : * : il s’agit pour 3,0 Md€ d’une affectation de TVA aux organismes de sécurité sociale, qui relève davantage d’une mesure de transfert Source : direction du budget
 <!-- /tableau -->
 
 ##### 1 - Une hypothèse d’évolution spontanée peu réaliste
@@ -384,10 +378,8 @@ D’autre part, cette hypothèse supposait un redressement significatif des rece
 <!-- p. 15 -->
 <!-- entete-page: LES RECETTES FISCALES 15 -->
 
-###### Hypothèses de croissance du PIB en valeur et de croissance spontanée des recettes fiscales dans le PLF pour 2014
-
 <!-- tableau id=p015-t203 pages=15 -->
-Hypothèses de croissance du PIB en valeur et de croissance spontanée des recettes fiscales dans le PLF pour 2014
+- **Titre** : Hypothèses de croissance du PIB en valeur et de croissance spontanée des recettes fiscales dans le PLF pour 2014
 
 |  | 2013 révisé | 2014 |
 | --- | --- | --- |
@@ -396,9 +388,9 @@ Hypothèses de croissance du PIB en valeur et de croissance spontanée des recet
 | ›› IR | 1,3% | 3,8% |
 | ›› IS | -9,5% | 6,9% |
 | › TVA | 0,6% | 1,3% |
-<!-- /tableau -->
 
-source : PLF 2014, tome 1 de l’annexe Voies et moyens, tome 1 du Rapport économique, social et financier
+- **Source** : PLF 2014, tome 1 de l’annexe Voies et moyens, tome 1 du Rapport économique, social et financier
+<!-- /tableau -->
 
 Dans son rapport public annuel de février 2014, la Cour avait émis des doutes sur ces hypothèses. En ce qui concerne l’impôt sur le revenu, la Cour relevait notamment que les données fournies par le ministère des finances ne permettaient pas d’envisager une croissance de ces revenus nettement supérieure à 1,5 %, la croissance des salaires (qui en constituent la partie la plus importante) étant prévue à 1,2 % en 2013. Un rebond du produit de la taxation des plus-values, mobilières et immobilières, n’était pas de nature à influencer sensiblement le taux de croissance, dans la mesure où les plus-values représentent moins de 5 % du revenu imposable à l’impôt sur le revenu.
 
@@ -525,10 +517,8 @@ Cette baisse était principalement due à :
 
 #### C - Une exécution 2014 en retrait de 10 Md€ par rapport à la LFI
 
-###### Montants des recettes fiscales en 2014 en prévision et en exécution (Md€)
-
 <!-- tableau id=p020-t245 pages=20 -->
-Montants des recettes fiscales en 2014 en prévision et en exécution (Md€)
+- **Titre** : Montants des recettes fiscales en 2014 en prévision et en exécution (Md€)
 
 |  | Base 2013 | Evolution spontanée | Mesures antérieures à la LFI pour 2014 | Mesures nouvelles LFI et LFR pour 2014 | Mesures de périmètre et de transfert | Montant 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -536,7 +526,7 @@ Montants des recettes fiscales en 2014 en prévision et en exécution (Md€)
 | Exécution 2014 | 284,01 | -0,35 | -9,09 | 1,70 | -1,95 | 274,31 |
 | Ecart | -3,50 | -8,96 | 5,69 | -3,15 | -0,13 | -10,05 |
 
-* : prévision de la LFR pour 2013 source : direction du budget
+- **Note** : * : prévision de la LFR pour 2013 source : direction du budget
 <!-- /tableau -->
 
 En exécution, les recettes fiscales nettes ont atteint 274,3 Md€ en 2014. Ce rendement est finalement supérieur de 1,9 Md€ à la prévision de la seconde loi de finances rectificative, notamment pour les raisons suivantes :
@@ -613,19 +603,17 @@ Les autres écarts sont de moindre ampleur. S’agissant de la TVA, le rendement
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Coût des contentieux de série en 2013 et 2014 (Md€)
-
 <!-- tableau id=p024-t258 pages=24 -->
-Coût des contentieux de série en 2013 et 2014 (Md€)
+- **Titre** : Coût des contentieux de série en 2013 et 2014 (Md€)
 
 |  | Montant 2013 | augmentation (mesures antérieures) | Montant 2014 |
 | --- | --- | --- | --- |
 | LFI 2014 | 1,0 | 1,7 | 2,8 |
 | Exécution 2014 | 0,2 | 0,6 | 0,8 |
 | Ecart | -0,9 | -1,1 | -2,0 |
-<!-- /tableau -->
 
-Note de lecture : dans la LFI 2014, la prévision du coût des contentieux en 2014 était de 2,8 Md€, qui se décomposait en un montant de 1,0 Md€ prévu pour 2013 et une augmentation de 1,7 Md€ (classée dans les mesures antérieures) ; en exécution, le coût des contentieux n’a été que de 0,2 Md€ en 2013 et 0,8 Md€ en 2014, l’augmentation entre les deux années n’étant donc que de 0,6 Md€. Source : direction du budget
+- **Lecture** : dans la LFI 2014, la prévision du coût des contentieux en 2014 était de 2,8 Md€, qui se décomposait en un montant de 1,0 Md€ prévu pour 2013 et une augmentation de 1,7 Md€ (classée dans les mesures antérieures) ; en exécution, le coût des contentieux n’a été que de 0,2 Md€ en 2013 et 0,8 Md€ en 2014, l’augmentation entre les deux années n’étant donc que de 0,6 Md€. Source : direction du budget
+<!-- /tableau -->
 
 ##### 4 - Un rendement des mesures nouvelles inférieur à la prévision initiale
 
@@ -693,34 +681,30 @@ La loi de programmation des finances publiques pour les années 2012-2017 prése
 
 L’exécution 2014 étant en retrait de 10 Md€ par rapport à la LFI 2014, la divergence avec la trajectoire de la loi de programmation s’est accentuée, les recettes fiscales effectivement constatées étant inférieures de 35,1 Md€ à celles qui étaient prévues selon la loi de programmation.
 
-###### Recettes fiscales dans la loi de programmation 2012-2017 et en exécution (Md€)
-
 <!-- tableau id=p028-t258 pages=28 -->
-Recettes fiscales dans la loi de programmation 2012-2017 et en exécution (Md€)
+- **Titre** : Recettes fiscales dans la loi de programmation 2012-2017 et en exécution (Md€)
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | trajectoire de la LPFP 2012-2017 | 270,3 | 298,6 | 309,4 |
 | Exécution | 268,4 | 284,0 | 274,3 |
 | Ecart | -1,9 | -14,6 | -35,1 |
-<!-- /tableau -->
 
-Source : LPFP 2012-2017 ; direction du budget pour l’exécution
+- **Source** : LPFP 2012-2017 ; direction du budget pour l’exécution
+<!-- /tableau -->
 
 L’écart constaté à la fin de l’année 2014 peut en partie s’expliquer par les hypothèses de croissance du PIB en valeur, qui se sont révélées très supérieures aux réalisations, avec notamment un écart de 2,5 points en 2014. Les hypothèses faites sur l’élasticité ont également été optimistes, la loi de programmation supposant une croissance des recettes de l’Etat « légèrement plus dynamique que le PIB » alors que l’élasticité a été de -1,6 en 2013 et -0,1 en 2014.
 
-###### Croissance du PIB en valeur : hypothèses de la loi de programmation et réalisation
-
 <!-- tableau id=p028-t474 pages=28 -->
-Croissance du PIB en valeur : hypothèses de la loi de programmation et réalisation
+- **Titre** : Croissance du PIB en valeur : hypothèses de la loi de programmation et réalisation
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | LPFP 2012-2017 | 2,0 % | 2,6 % | 3,8 % |
 | › Exécution19 | 1,3 % | 1,4 % | 0,8 % |
-<!-- /tableau -->
 
-Source : LPFP 2012-2017 – INSEE, comptes nationaux
+- **Source** : LPFP 2012-2017 – INSEE, comptes nationaux
+<!-- /tableau -->
 
 Si la loi de programmation ne pouvait pas anticiper toutes les mesures de la LFI 2014, les hypothèses sur lesquelles elle reposait étaient extrêmement optimistes. La croissance économique moins forte que prévu,  conjuguée à une élasticité particulièrement faible, a conduit à créer une divergence importante entre les trajectoires pluri-annuelles prévues et exécutées.
 
@@ -735,22 +719,18 @@ Si la loi de programmation ne pouvait pas anticiper toutes les mesures de la LFI
 
 Le rendement de l’impôt sur le revenu en 2014 a été de 69,22 Md€, inférieur de 5,22 Md€ à la prévision de la LFI 2014.
 
-###### Prévisions et exécution du rendement de l’impôt sur le revenu en 2014 (Md€)
-
 <!-- tableau id=p029-t294 pages=29 -->
-Prévisions et exécution du rendement de l’impôt sur le revenu en 2014 (Md€)
+- **Titre** : Prévisions et exécution du rendement de l’impôt sur le revenu en 2014 (Md€)
 
 | LFI 2014 | LFR1 | LFR2 2014 | Exécution 2014 | Ecart exécution - LFI | Ecart exécution - LFR2 |
 | --- | --- | --- | --- | --- | --- |
 | 74,36 | 71,18 | 68,30 | 69,22 | -5,14 | 0,92 |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-source : direction du budget
-
-###### Décomposition de l’évolution de l’impôt sur le revenu en prévision et en exécution 2014 (Md€)
-
 <!-- tableau id=p029-t407 pages=29 -->
-Décomposition de l’évolution de l’impôt sur le revenu en prévision et en exécution 2014 (Md€)
+- **Titre** : Décomposition de l’évolution de l’impôt sur le revenu en prévision et en exécution 2014 (Md€)
 
 |  | LFI 2014 | Exécution 2014 | Ecart |
 | --- | --- | --- | --- |
@@ -760,9 +740,9 @@ Décomposition de l’évolution de l’impôt sur le revenu en prévision et en
 | mesures nouvelles LFI et LFR | 2,80 | 1,03 | -1,77 |
 | mesures de périmètre et de transfert | 0,00 | 0,10 | 0,10 |
 | Exécution 2014 | 74,36 | 69,22 | -5,14 |
-<!-- /tableau -->
 
-source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ##### 1 - La prévision initiale
 
@@ -833,10 +813,8 @@ Ce prélèvement ne devrait toutefois plus se produire à compter de 2015. L’a
 
 Le rendement de l’impôt sur les sociétés en 2014 a été de 35,33 Md€, inférieur de 3,52 Md€ à la prévision de la LFI 2014.
 
-###### Prévisions et exécution du rendement de l’impôt sur les sociétés en 2014 (Md€)
-
 <!-- tableau id=p032-t622 pages=32 -->
-Prévisions et exécution du rendement de l’impôt sur les sociétés en 2014 (Md€)
+- **Titre** : Prévisions et exécution du rendement de l’impôt sur les sociétés en 2014 (Md€)
 
 | LFI 2014 | LFR1 | LFR2 2014 | Exécution 2014 | Ecart exécution - LFI | Ecart exécution - LFR2 |
 | --- | --- | --- | --- | --- | --- |
@@ -846,10 +824,8 @@ Prévisions et exécution du rendement de l’impôt sur les sociétés en 2014 
 <!-- p. 33 -->
 <!-- entete-page: LES RECETTES FISCALES 33 -->
 
-###### Décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution 2014 (Md€)
-
 <!-- tableau id=p033-t203 pages=33 -->
-Décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution 2014 (Md€)
+- **Titre** : Décomposition de l’évolution de l’impôt sur les sociétés en prévision et en exécution 2014 (Md€)
 
 |  | LFI 2014 | Exécution 2014 | Ecart |
 | --- | --- | --- | --- |
@@ -915,22 +891,18 @@ Les mesures nouvelles ont eu un rendement inférieur de 1,45 Md€ à la prévis
 
 Le rendement de la TICPE en 2014 a été de 13,23 Md€, conforme à la prévision de la LFI 2014.
 
-###### Prévisions et exécution du rendement de la TICPE en 2014 (Md€)
-
 <!-- tableau id=p035-t369 pages=35 -->
-Prévisions et exécution du rendement de la TICPE en 2014 (Md€)
+- **Titre** : Prévisions et exécution du rendement de la TICPE en 2014 (Md€)
 
 | LFI 2014 | LFR1 | LFR2 2014 | Exécution 2014 | Ecart exécution - LFI | Ecart exécution - LFR2 |
 | --- | --- | --- | --- | --- | --- |
 | 13,31 | 13,55 | 13,33 | 13,23 | -0,08 | -0,11 |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-source : direction du budget
-
-###### Décomposition de l’évolution de la TICPE en prévision et en exécution 2014 (Md€)
-
 <!-- tableau id=p035-t487 pages=35 -->
-Décomposition de l’évolution de la TICPE en prévision et en exécution 2014 (Md€)
+- **Titre** : Décomposition de l’évolution de la TICPE en prévision et en exécution 2014 (Md€)
 
 |  | LFI 2014 | Exécution 2014 | Ecart |
 | --- | --- | --- | --- |
@@ -940,9 +912,9 @@ Décomposition de l’évolution de la TICPE en prévision et en exécution 2014
 | mesures nouvelles LFI | 0,06 | 0,06 | 0,00 |
 | mesures de périmètre et de transfert | -0,46 | -0,58 | -0,11 |
 | Exécution 2014 | 13,31 | 13,23 | -0,08 |
-<!-- /tableau -->
 
-source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La prévision initiale de TICPE était de 13,3 Md€. Elle reposait sur une hypothèse de croissance spontanée nulle. Elle intégrait des mesures pour un rendement global de -0,34 Md€, dont -0,46 Md€ pour les mesures de transfert qui incluaient notamment le transfert aux régions 0,3 Md€ de TICPE dans la cadre du remplacement de la dotation générale de décentralisation de la formation professionnelle par des taxes affectées.
 
@@ -955,22 +927,18 @@ Les lois de finances rectificatives ont très peu modifié la prévision de TICP
 
 Le rendement de la TVA en 2014 a été de 138,35 Md€, inférieur de 1,12 Md€ à la prévision de la LFI 2014.
 
-###### Prévisions et exécution du rendement de la TVA en 2014 (Md€)
-
 <!-- tableau id=p036-t284 pages=36 -->
-Prévisions et exécution du rendement de la TVA en 2014 (Md€)
+- **Titre** : Prévisions et exécution du rendement de la TVA en 2014 (Md€)
 
 | LFI 2014 | LFR1 | LFR2 2014 | Exécution 2014 | Ecart exécution - LFI | Ecart exécution - LFR2 |
 | --- | --- | --- | --- | --- | --- |
 | 139,47 | 140,00 | 137,67 | 138,35 | -1,12 | 0,68 |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-Source : direction du budget
-
-###### Décomposition de l’évolution de la TVA en prévision et en exécution 2014 (Md€)
-
 <!-- tableau id=p036-t385 pages=36 -->
-Décomposition de l’évolution de la TVA en prévision et en exécution 2014 (Md€)
+- **Titre** : Décomposition de l’évolution de la TVA en prévision et en exécution 2014 (Md€)
 
 |  | LFI 2014 | Exécution 2014 | Ecart |
 | --- | --- | --- | --- |
@@ -980,9 +948,9 @@ Décomposition de l’évolution de la TVA en prévision et en exécution 2014 (
 | mesures nouvelles LFI | -3,23 | -3,33 | -0,10 |
 | mesures de périmètre et de transfert | 0,04 | -0,06 | -0,10 |
 | Exécution 2014 | 139,47 | 138,35 | -1,12 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ##### 1 - La prévision initiale
 
@@ -1022,22 +990,18 @@ Le rendement des autres recettes fiscales en 2014 a atteint 18,2 Md€, soit 0,2
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Prévisions et exécution du rendement des autres recettes fiscales en 2014 (Md€)
-
 <!-- tableau id=p038-t203 pages=38 -->
-Prévisions et exécution du rendement des autres recettes fiscales en 2014 (Md€)
+- **Titre** : Prévisions et exécution du rendement des autres recettes fiscales en 2014 (Md€)
 
 | LFI 2014 | LFR1 | LFR2 2014 | Exécution 2014 | Ecart exécution - LFI | Ecart exécution - LFR2 |
 | --- | --- | --- | --- | --- | --- |
 | 18,37 | 18,33 | 18,50 | 18,19 | -0,17 | -0,30 |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-source : direction du budget
-
-###### Décomposition de l’évolution des autres recettes fiscales en prévision et en exécution 2014 (Md€)
-
 <!-- tableau id=p038-t322 pages=38 -->
-Décomposition de l’évolution des autres recettes fiscales en prévision et en exécution 2014 (Md€)
+- **Titre** : Décomposition de l’évolution des autres recettes fiscales en prévision et en exécution 2014 (Md€)
 
 |  | LFI 2014 | Exécution 2014 | Ecart |
 | --- | --- | --- | --- |
@@ -1047,9 +1011,9 @@ Décomposition de l’évolution des autres recettes fiscales en prévision et e
 | mesures nouvelles LFI | 1,85 | 2,01 | 0,16 |
 | mesures de périmètre et de transfert | -1,40 | -1,42 | -0,02 |
 | Exécution 2014 | 18,37 | 18,18 | -0,19 |
-<!-- /tableau -->
 
-source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les autres recettes fiscales rassemblent un grand nombre de recettes de nature diverse. Elles regroupent également, en moindres recettes, les remboursements et dégrèvements sur les impôts d’Etat autres que l’IR, l’IS et la TVA, ainsi que l’ensemble des remboursements et dégrèvements sur les impôts locaux. Les dépenses relatives aux contentieux communautaires (précompte, OPCVM), qui sont rattachées aux remboursements et dégrèvements, viennent ainsi en déduction des autres recettes fiscales.
 
@@ -1114,10 +1078,8 @@ Le montant total des autres recettes fiscales en exécution (18,2 Md€) est tr�
 <!-- p. 41 -->
 <!-- entete-page: LES RECETTES FISCALES 41 -->
 
-###### Montants des autres recettes fiscales (Md€)
-
 <!-- tableau id=p041-t191 pages=41 -->
-Montants des autres recettes fiscales (Md€)
+- **Titre** : Montants des autres recettes fiscales (Md€)
 
 |  | 2013 | LFI 2014 | Réalisé 2014 | Ecart /LFI |
 | --- | --- | --- | --- | --- |
@@ -1130,9 +1092,9 @@ Montants des autres recettes fiscales (Md€)
 | Remboursement et dégrèvements d'impôts locaux | 11,6 | 11,5 | 11,5 | 0,0 |
 | TOTAL | 18 | 19,9 | 18,4 | -1,5 |
 | Autres recettes fiscales nettes | 19,9 | 18,4 | 18,2 | -0,2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les principaux écarts sont les suivants :
 
@@ -1157,10 +1119,8 @@ Les principaux écarts sont les suivants :
 
 - économie de 2 Md€ sur les contentieux communautaires mais quelques surcoûts par rapport à la LFI, pour 0,5 Md€, notamment +0,3 Md€ sur les ANV23.
 
-###### Impact des contentieux communautaires sur les recettes fiscales de l’Etat (Md€)
-
 <!-- tableau id=p042-t282 pages=42 -->
-Impact des contentieux communautaires sur les recettes fiscales de l’Etat (Md€)
+- **Titre** : Impact des contentieux communautaires sur les recettes fiscales de l’Etat (Md€)
 
 |  | LFI 2014 | Exécution 2014 | Ecart exéc./LFI |
 | --- | --- | --- | --- |
@@ -1168,9 +1128,9 @@ Impact des contentieux communautaires sur les recettes fiscales de l’Etat (Md�
 | précompte recettes | 0,232 | 0,091 | -0,141 |
 | OPCVM | -2,000 | -0,798 | 1,202 |
 | Total | -2,768 | -0,789 | 1,979 |
-<!-- /tableau -->
 
-source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ### IV - Les recommandations de la Cour
 

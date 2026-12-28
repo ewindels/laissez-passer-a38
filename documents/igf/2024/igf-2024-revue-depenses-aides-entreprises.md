@@ -61,7 +61,6 @@ Inspecteur général des finances
 
 <!-- p. 3 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 1 - -->
 
 #### NOTE DE SYNTHÈSE
 
@@ -77,7 +76,6 @@ La mission a conduit ses travaux entre décembre 2023 et mars 2024, à l’issue
 
 <!-- p. 4 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 2 - -->
 
 ###### 1. L’État et les organismes de sécurité sociale ont accordé 99 milliards d’euros d’aides aux entreprises en 2022
 
@@ -111,7 +109,6 @@ Afin d’estimer le montant des aides aux entreprises, la mission a exploité le
 
 <!-- p. 5 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 3 - -->
 
 En 2022, selon le périmètre défini précédemment, les aides aux entreprises financées par le budget de l’État et celui des organismes de sécurité se sont élevées à environ 88 milliards d’euros (Md€) (cf. figure 1) et correspondent à environ 380 dispositifs. Sur ces 88 Md€, 86 Md€ ont été financés sur le budget de l’État, dont 15 Md€ correspondant à des dispositifs en extinction3 et 7 Md€ à des compensations de dépenses sociales. Les travaux de la mission ont porté sur les 64 Md€ d’aides fiscales (36 Md€) et budgétaires (28 Md€) financées par l’État.
 
@@ -127,7 +124,6 @@ Note de lecture : les aides des administrations de sécurité sociale sont const
 
 <!-- p. 6 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 4 - -->
 
 Graphique 1 : Ventilation des aides aux entreprises sous forme d’aides au fonctionnement et à
 
@@ -147,7 +143,6 @@ Ces 9 à 10 Md€ correspondent à un minimum, car la mission n’a pu identifie
 
 <!-- p. 7 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 5 - -->
 
 Figure 2 : Aides de l’Union européenne versées aux entreprises
 
@@ -175,14 +170,13 @@ La mission s’est concentrée sur les aides relevant des ministères listés da
 
 <!-- p. 8 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 6 - -->
 
 - des transports : environ 6,9 Md€ en 2022, dont 78 % d’aides budgétaires ;
 
 - de la transition écologique : environ 2,0 Md€ en 2022 dont 54 % d’aides budgétaires.
 
 <!-- tableau id=p008-t130 pages=8 -->
-Tableau 1 : Répartition des aides aux entreprises entre cinq ministères en 2022
+- **Titre** : Tableau 1 : Répartition des aides aux entreprises entre cinq ministères en 2022
 
 | Ministère chargé de l’économie et des | Nombre de dispositifs d'aides › Aides › budgétaires | Nombre de dispositifs d'aides › Aides › fiscales | Montant des dispositifs d'aides › Aides › budgétaires | Montant des dispositifs d'aides › Aides › fiscales |
 | --- | --- | --- | --- | --- |
@@ -193,9 +187,9 @@ Tableau 1 : Répartition des aides aux entreprises entre cinq ministères en 202
 | des transports de la transition écologique | 10 | 6 | 5,3 | 1,5 |
 |  | 11 | 33 | 1,1 | 0,9 |
 | Total | 80 | 90 | 17,5 | 18,1 |
-<!-- /tableau -->
 
-Source : Mission à partir des données de la direction du budget et de la direction de la législation fiscale.
+- **Source** : Mission à partir des données de la direction du budget et de la direction de la législation fiscale.
+<!-- /tableau -->
 
 Ce périmètre représente un total de 35,7 Md€ d’aides en 2022, auxquels la mission a soustrait 12,9 Md€ d’aides budgétaires constituées de :
 
@@ -223,7 +217,6 @@ Sur le périmètre présenté supra (22,9 Md€ d’aides), la mission elle a ap
 
 <!-- p. 9 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 7 - -->
 
 - est-ce que le dispositif concerne des entreprises situées dans une région économique spécifique au sens du TFUE ?
 
@@ -256,7 +249,6 @@ Ainsi, les économies suivantes pourraient être envisagées (cf. tableau 2) :
 
 <!-- p. 10 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 8 - -->
 
 -Bpifrance à travers son activité d’accompagnement (y compris celle portée par le plan Quartier 2030) (environ 130 M€) ;
 
@@ -283,7 +275,6 @@ est perçue sous la forme d’une taxe additionnelle à la cotisation sur la val
 
 <!-- p. 11 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 9 - -->
 
 - les taux réduits de la taxe sur la valeur ajoutée (TVA) (cf. annexe III) ;
 - 4 Md€ en supprimant certains taux réduits (restauration, hôtellerie, services de télévision, accès aux enceintes sportives, eaux en bouteille) ;
@@ -292,7 +283,7 @@ est perçue sous la forme d’une taxe additionnelle à la cotisation sur la val
 Tableau 2 : Montant estimé des pistes d’économies relatives aux aides aux entreprises, réparti
 
 <!-- tableau id=p011-t170 pages=11 -->
-par ministère
+- **Titre** : par ministère
 
 | Ministère | Estimation des dépenses budgétaires économisées (M€) | Estimation des dépenses fiscales économisées (M€) – hors mesures TVA |
 | --- | --- | --- |
@@ -300,9 +291,9 @@ par ministère
 | Ministère de l’enseignement supérieur, de la recherche et de l’innovation | 0 | 450 |
 | Ministère de la transition écologique et de la cohésion des territoires | 15 | 0 |
 | Total | 935 | 1 880 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 3. Un approfondissement des données et des évaluations disponibles s’impose
 
@@ -322,7 +313,6 @@ Ensuite, la mission a pu constater le manque de suivi des aides aux entreprises 
 
 <!-- p. 12 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 10 - -->
 
 Sur le premier point, la direction générale des entreprises développe un outil de recensement des aides perçues entreprise par entreprise qui permet de vérifier que le montant cumulé sur trois exercices fiscaux glissants ne dépasse pas 300 000 €, comme prévu par le régime européen des aides d’État8. La mission estime que cet outil, via une interface de programmation d’application (API), pourrait également servir à la direction du budget à renforcer le suivi des aides aux entreprises financées par l’État.
 
@@ -340,7 +330,6 @@ Enfin, la mission rappelle que la mise en place de tout dispositif d’aides aux
 
 <!-- p. 13 -->
 <!-- entete-page: Note de synthèse -->
-<!-- pied-page: - 11 - -->
 
 À Paris, le 5 avril 2024 Les membres de la mission,
 
@@ -424,12 +413,9 @@ LES TARIFS RÉDUITS D’ACCISE SUR L’ÉLECTRICITÉ DES ENTREPRISES ÉLECTRO-IN
 
 <!-- p. 16 -->
 <!-- entete-page: Fiche 1 -->
-<!-- pied-page: - 1 - -->
-
-##### Fiche technique sur le fonds d’étude et d’aide au secteur privé (FASEP)
 
 <!-- tableau id=p016-t125 pages=16 -->
-Fiche technique sur le fonds d’étude et d’aide au secteur privé (FASEP)
+- **Titre** : Fiche technique sur le fonds d’étude et d’aide au secteur privé (FASEP)
 
 | Type de dépense › Programme budgétaire | Budgétaire/Fiscale › P110 - Aide économique et financière au développement |
 | --- | --- |
@@ -457,20 +443,19 @@ Un comité interministériel, composé de la direction générale du Trésor, du
 Les crédits du FASEP sont comptabilisés dans les crédits de l’aide publique au développement (APD).
 
 <!-- tableau id=p016-t580 pages=16 -->
-Tableau 1 : Synthèse des paramètres pour être éligible au FASEP
+- **Titre** : Tableau 1 : Synthèse des paramètres pour être éligible au FASEP
 
 | Paramètres | Critères |
 | --- | --- |
 | Montant | 100 000 à 800 000 € |
 | › Conditions d’éligibilité | - Le bénéficiaire final doit être une entité publique<br>- Le projet comporte 85% de part française |
 | › Pays éligibles | Pays dans la liste des receveurs de l’aide publique au développement (APD) |
-<!-- /tableau -->
 
-Source : Mission, d’après la direction générale du Trésor.
+- **Source** : Mission, d’après la direction générale du Trésor.
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: Fiche 1 -->
-<!-- pied-page: - 2 - -->
 
 ###### 1.2. Mise en œuvre effective
 
@@ -520,7 +505,6 @@ En 2018, une évaluation des retombées économiques du FASEP a été menée à 
 
 <!-- p. 18 -->
 <!-- entete-page: Fiche 1 -->
-<!-- pied-page: - 3 - -->
 
 L’évaluation constate également, qu’entre 2000 et 2018, seuls 42 % des études financées par le FASEP ont donné lieu à une réalisation, française ou non. Parmi ces réalisations, seuls 41 % se font avec une participation d’entreprises françaises, soit 17 % du total des études financées préalablement à un projet aboutissent à la réalisation dudit projet par une entreprise française.
 
@@ -528,10 +512,8 @@ Elle a également montré que certains bureaux d’étude bénéficient plusieur
 
 En 2022, la Cour des comptes a jugé que la portée du FASEP, en tant qu’outil du soutien à l’export, est limitée, en raison du nombre d’opérations financées et du montant budgétaire1.
 
-###### 2.2. Évaluation de la mission
-
 <!-- tableau id=p018-t262 pages=18 -->
-2.2. Évaluation de la mission
+- **Titre** : 2.2. Évaluation de la mission
 
 | Politique publique | Conformité au régime d’aides d’État | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -564,14 +546,11 @@ Ainsi, une suppression des crédits dédiés au FASEP devra être compensée pou
 
 <!-- p. 19 -->
 <!-- entete-page: Fiche 2 -->
-<!-- pied-page: - 1 - -->
 
 ##### Exonération d’impôt sur les bénéfices pour les entreprises créées ou
 
-##### reprises en zone de revitalisation rurale (ZRR)
-
 <!-- tableau id=p019-t141 pages=19 -->
-reprises en zone de revitalisation rurale (ZRR)
+- **Titre** : reprises en zone de revitalisation rurale (ZRR)
 
 | Type de dépense › Programme budgétaire › Fondement juridique | Fiscale › P112 (Impulsion et coordination de la politique d'aménagement du territoire) › Article 44 quindecies du code général des impôts |
 | --- | --- |
@@ -616,21 +595,20 @@ L'exonération d'impôts sur les bénéfices est plafonnée à 300 000 € sur t
 
 <!-- p. 20 -->
 <!-- entete-page: Fiche 2 -->
-<!-- pied-page: - 2 - -->
 
 Entre 2018 et 2022, le dispositif a vu son coût augmenter de 126 % pour atteindre 326 M€ en 2022 (cf. tableau 1).
 
 <!-- tableau id=p020-t126 pages=20 -->
-Tableau 1 : Coût de la dépense fiscale et nombre de bénéficiaires entre 2018 et 2022
+- **Titre** : Tableau 1 : Coût de la dépense fiscale et nombre de bénéficiaires entre 2018 et 2022
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | Évolution en % entre 2018 et 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût (en M€) | 144 | 178 | 223 | 236 | 326 | 126% |
 | Bénéficiaires | 23 800 | 28 400 | 33 600 | 33 600 | 38 100 | 60% |
 | Coût moyen par bénéficiaire | 6 050 | 6 268 | 6 637 | 7 024 | 8 556 | 41% |
-<!-- /tableau -->
 
-Source : Annexes Voies et moyen PLF 2020 à 2024, mission.
+- **Source** : Annexes Voies et moyen PLF 2020 à 2024, mission.
+<!-- /tableau -->
 
 ###### 2. Évaluation du dispositif
 
@@ -642,10 +620,8 @@ Par ailleurs en 2009, un rapport établi par l’IGF, l’IGAS, le CGEDD et le C
 
 En 2018, une mission parlementaire confiée aux députées Anne Blanc et Véronique Louwagie sur l’efficacité du dispositif des ZRR a conclu qu’il ne fallait pas reconduire le dispositif d’exonération d’IR ou d’IS après 2020. Ce rapport soulignait que ce sont les professions médicales et para-médicales les principales bénéficiaires du dispositif et dénonçait des comportements de « chasseurs de prime de la part des médecins bénéficiaires du dispositif », sans que la mission n’ait pu mesuré le nombre de déménagement de ces professions à l’issue des cinq, six, sept ou huit premières années d’installation.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p020-t583 pages=20 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -658,7 +634,6 @@ En 2018, une mission parlementaire confiée aux députées Anne Blanc et Véroni
 
 <!-- p. 21 -->
 <!-- entete-page: Fiche 2 -->
-<!-- pied-page: - 3 - -->
 
 ###### 2.3. Positions des parties prenantes
 
@@ -673,10 +648,8 @@ La suppression de l’exonération d’IR ou d’IS pour les entreprises implant
 <!-- p. 22 -->
 <!-- entete-page: Fiche 3 -->
 
-##### Réduction d’impôt pour frais de comptabilité et d’adhésion à un organisme de gestion agréé (OGA)
-
 <!-- tableau id=p022-t141 pages=22 -->
-Réduction d’impôt pour frais de comptabilité et d’adhésion à un organisme de gestion agréé (OGA)
+- **Titre** : Réduction d’impôt pour frais de comptabilité et d’adhésion à un organisme de gestion agréé (OGA)
 
 | Type de dépense › Programme budgétaire › Fondement juridique | Fiscale › P156 › Article 199 quater B du code général des impôts |
 | --- | --- |
@@ -752,16 +725,16 @@ Le montant moyen par bénéficiaire est de 497 € en 2022 (environ 500€).
 Tableau 1 : Évolution du coût de la réduction d’impôt et du nombre de bénéficiaires, entre 2018 et
 
 <!-- tableau id=p024-t101 pages=24 -->
-2022
+- **Titre** : 2022
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | Évolution en % entre 2018 et 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût (en M€) | 80 | 91 | 110 | 112 | 122 | 53% |
 | Bénéficiaires | 169 715 | 186 142 | 205 955 | 231 382 | 245 402 | 45% |
 | Montant moyen par bénéficiaire | 471 | 489 | 534 | 484 | 497 | 6% |
-<!-- /tableau -->
 
-Source : Annexes Voies et moyens PLF de 2020 à 2024.
+- **Source** : Annexes Voies et moyens PLF de 2020 à 2024.
+<!-- /tableau -->
 
 ###### 1.3. Dispositifs existants au sein de l’UE ou des collectivités qui soutiennent le même objectif
 
@@ -790,10 +763,8 @@ Sur la pertinence de la dépense fiscale, la Cour des comptes émet un avis crit
 
 - il fait double emploi avec le caractère déductible des dépenses et complexifie inutilement le calcul de l’impôt. En effet, les frais de comptabilité et d’adhésion constituent de toute manière une charge déductible du bénéfice, même si la réduction d’impôt demeure plus intéressante que la déductibilité. Le dispositif actuel complexifie la déclaration fiscale et peut être source d’erreur : l’entrepreneur doit ainsi réintégrer dans le calcul du bénéfice la réduction d’impôt qu’il perçoit et déduire le surplus au-delà de 915 €. Il serait plus simple de supprimer la réduction d’impôt de manière à ce que l’ensemble des frais de tenue de comptabilité et d’adhésion à un organisme agréé constituent des charges déductibles. Dans un objectif de simplification et de réduction des niches fiscales, la réduction d’impôt pour frais de comptabilité et d’adhésion à un organisme agréé devrait être supprimée. Le gain de cette suppression représenterait de l’ordre de 40 M€ par an pour l’État et cette mesure toucherait environ 70 000 entreprises. »
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p025-t292 pages=25 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’État | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -823,10 +794,8 @@ La réduction d’impôt pourrait être supprimée pour un gain attendu d’envi
 <!-- p. 26 -->
 <!-- entete-page: Fiche 4 -->
 
-##### Fiche technique – crédit d’impôt pour les entreprises de création de jeux vidéos
-
 <!-- tableau id=p026-t141 pages=26 -->
-Fiche technique – crédit d’impôt pour les entreprises de création de jeux vidéos
+- **Titre** : Fiche technique – crédit d’impôt pour les entreprises de création de jeux vidéos
 
 | Type de dépense | Fiscale |
 | --- | --- |
@@ -882,10 +851,8 @@ Entre 2017 et 2022, plus de 260M€ ont été versés aux entreprises de créati
 
 Aucune évaluation de l’efficacité sur le maintien en France de studios de développement n’a été menée. Toutefois il existe des évaluations menées par l’IGF ou le CNC sur des aspects généraux comme la compétitivité du secteur du jeu vidéo ou la croissance de ce secteur.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p027-t275 pages=27 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -928,10 +895,8 @@ La suppression du crédit d’impôt jeux vidéo permettait une économie annuel
 <!-- p. 29 -->
 <!-- entete-page: Fiche 5 -->
 
-##### Pacte Dutreil
-
 <!-- tableau id=p029-t125 pages=29 -->
-Pacte Dutreil
+- **Titre** : Pacte Dutreil
 
 | Type de dépense › Programme budgétaire › Fondement juridique | Fiscale › P134 (développement des entreprises et régulations) › Articles 787 B et 787 C du code général des impôts |
 | --- | --- |
@@ -954,7 +919,7 @@ Après les modifications significatives de 2005, plusieurs lois ont successiveme
 L’objectif économique du pacte Dutreil est d’assurer la pérennité des entreprises en allégeant le coût de leur transmission.
 
 <!-- tableau id=p029-t532 pages=29 -->
-Tableau 1 : Barème de droit commun des donations en ligne directe
+- **Titre** : Tableau 1 : Barème de droit commun des donations en ligne directe
 
 | Part taxable après abattement | Barème d'imposition |
 | --- | --- |
@@ -965,20 +930,20 @@ Tableau 1 : Barème de droit commun des donations en ligne directe
 | › De 552 325 € à 902 838 € | 30 % |
 | › De 902 839 € à 1 805 677 € | 40 % |
 | › Plus de 1 805 677 € | 45 % |
+
+- **Source** : DGFIP, mission.
 <!-- /tableau -->
 
-Source : DGFIP, mission.
-
 <!-- tableau id=p029-t675 pages=29 -->
-Tableau 2 : Barème de droit commun des donations en ligne collatérale et entre non-parents
+- **Titre** : Tableau 2 : Barème de droit commun des donations en ligne collatérale et entre non-parents
 
 | Situation | Barème d'imposition |
 | --- | --- |
 | Donation entre parents jusqu'au 4e degré inclus | 55 % |
 | › Donation entre parents au-delà du 4e degré ou entre personnes non parentes | 60 % |
-<!-- /tableau -->
 
-Source : DGFIP, mission.
+- **Source** : DGFIP, mission.
+<!-- /tableau -->
 
 - 1 -
 
@@ -1020,10 +985,8 @@ Le rapport n° 2022-M-021 de l’IGF relatif au suivie et à la mesure de la per
 
 - « le poids de la fiscalité des transmissions dans son ensemble. Le conseil des prélèvements obligatoires indiquait en 2009 que l’ensemble des dispositifs associés contribuent efficacement à la transmission d’entreprise : « au prix d’une certaine complexité législative, la fiscalité n’apparaît plus être un frein à la transmission d’entreprises ». Or, depuis 2009, cette fiscalité s’est dans l’ensemble allégée, notamment du fait de l’évolution de l’impôt sur la fortune (ISF) en impôt sur la fortune immobilière (IFI). Dans un rapport publié en octobre 20152, Bpifrance cite un notaire qui indique que la France est devenue un « paradis fiscal de la transmission d’entreprises ». De fait, le dispositif français est devenu plus incitatif que le dispositif allemand, qui accordait des abattements de 85% à 100% selon les cas mais a été révisé à la suite d’une décision de censure prie par la cour constitutionnelle de Karlsruhe le 17 décembre 2014. En particulier, le dispositif allemand révisé prévoit une dégressivité de l’abattement en fonction de la valeur de l’entreprise ainsi que des conditions de maintien de la masse salariale3 ».
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p031-t421 pages=31 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1046,7 +1009,7 @@ Le pacte Dutreil fait partie d’un ensemble de mesures, toutes sous forme de d�
 <!-- entete-page: Fiche 5 -->
 
 <!-- tableau id=p032-t089 pages=32 -->
-Tableau 3 : Dépenses fiscales concourant à la reprise et à la transmission d’entreprises
+- **Titre** : Tableau 3 : Dépenses fiscales concourant à la reprise et à la transmission d’entreprises
 
 | Numéro | Libellé législatif | 2020 | 2021 | 2022 | n° Programme |
 | --- | --- | --- | --- | --- | --- |
@@ -1059,9 +1022,9 @@ Tableau 3 : Dépenses fiscales concourant à la reprise et à la transmission d�
 | 520209 | Abattement de 300 000 € sur la valeur du fonds ou de la clientèle d’une entreprise individuelle ou de parts ou actions de société pour la liquidation des droits de mutation à titre gratuit en cas de donations aux salariés | nc | nc | nc | 134 |
 | 530211 | Exonération de droit d'enregistrement pour les acquisitions de droits sociaux effectués par une société créée en vue de racheter une autre société | nc | nc | nc | 134 |
 | 530212 | Application d'un abattement de 300 000 € sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d'une entreprise individuelle ou de parts ou actions d'une société | nc | nc | nc | 134 |
-<!-- /tableau -->
 
-Source : Fichier Excel de suivi des dépenses fiscales du Tome 2 Voies et moyens pour 2022, tableau des mesures identifiés comme des dépenses fiscales par le document de travail 2013/06 de la direction générale du Trésor.
+- **Source** : Fichier Excel de suivi des dépenses fiscales du Tome 2 Voies et moyens pour 2022, tableau des mesures identifiés comme des dépenses fiscales par le document de travail 2013/06 de la direction générale du Trésor.
+<!-- /tableau -->
 
 ###### 2.3. Positions des parties prenantes
 
@@ -1091,10 +1054,8 @@ Il n’est pas possible de chiffrer l’impact de ces ajustements.
 <!-- p. 34 -->
 <!-- entete-page: Fiche 6 -->
 
-##### Exonération d’imposition sur les plus-values professionnelles en cas de départ à la retraite du dirigeant
-
 <!-- tableau id=p034-t141 pages=34 -->
-Exonération d’imposition sur les plus-values professionnelles en cas de départ à la retraite du dirigeant
+- **Titre** : Exonération d’imposition sur les plus-values professionnelles en cas de départ à la retraite du dirigeant
 
 | Type de dépense › Programme budgétaire › Fondement juridique | Fiscale › P134 (développement des entreprises et régulations) › Article 151 septies A du code général des impôts |
 | --- | --- |
@@ -1146,10 +1107,8 @@ Ainsi les dépenses fiscales incitatives à la transmission en cas de départ à
 
 Enfin, les études de l’observatoire des PME ont montré que, depuis 2005, année de création de ces dépenses fiscales, de plus en plus de PME et ETI avaient un dirigeant âgé de plus de 60 ans3.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p035-t488 pages=35 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1190,10 +1149,8 @@ La mission estime nécessaire :
 <!-- p. 37 -->
 <!-- entete-page: Fiche 7 -->
 
-##### Fiche technique sur le crédit d’impôt en faveur de la recherche (CIR)
-
 <!-- tableau id=p037-t125 pages=37 -->
-Fiche technique sur le crédit d’impôt en faveur de la recherche (CIR)
+- **Titre** : Fiche technique sur le crédit d’impôt en faveur de la recherche (CIR)
 
 | Type de dépense | Fiscale |
 | --- | --- |
@@ -1324,7 +1281,7 @@ En 2021, 16 341 entreprises ont été bénéficiaires du CIR. Les grandes entrep
 Tableau 1 : Comparaison des distributions par effectif des entreprises bénéficiaires du CIR au titre
 
 <!-- tableau id=p041-t101 pages=41 -->
-des dépenses de recherche en 2021
+- **Titre** : des dépenses de recherche en 2021
 
 | Type d’entreprise | Nombre d'entreprises bénéficiaires | Nombre d'entreprises bénéficiaires | Dépenses déclarées | Dépenses déclarées | Créance | Créance | Taux moyen du CIR (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1337,9 +1294,9 @@ des dépenses de recherche en 2021
 | intermédiaire (ETI) |  |  |  |  |  |  |  |
 | Grandes entreprises | 201 | 1% | 8 925 | 38% | 2 435 | 36% | 27,3 |
 | Total général | 16 341 | 100% | 23 652 | 100% | 6 859 | 100% | 29,0 |
-<!-- /tableau -->
 
-Source : MESRI-DGRI-SITTAR, INSEE, répertoire SIRENE, GECIR juin 2023.
+- **Source** : MESRI-DGRI-SITTAR, INSEE, répertoire SIRENE, GECIR juin 2023.
+<!-- /tableau -->
 
 ###### 1.3. Dispositifs existants au sein de l’UE ou des collectivités qui soutiennent le même objectif
 
@@ -1375,7 +1332,7 @@ Dans son rapport sur la fiscalité de l’innovation publié en 2021, le CPO a p
 Tableau 2 : Rapport du CPO sur la fiscalité de l’innovation, impact budgétaire des pistes de
 
 <!-- tableau id=p042-t247 pages=42 -->
-rationalisation du CIR
+- **Titre** : rationalisation du CIR
 
 | Modifications | Économie budgétaire |
 | --- | --- |
@@ -1387,9 +1344,9 @@ rationalisation du CIR
 | › Suppression des dépenses de fonctionnement, sans compensation | 1 670 M€ |
 | › Suppression des dépenses de fonctionnement, compensée avec un taux à 40 % | 110M€ |
 | › Suppression du crédit d’impôt collection | 40 M€ |
-<!-- /tableau -->
 
-Source : Rapport du conseil des prélèvements obligatoires (CPO) sur la fiscalité de l’innovation, 2021.
+- **Source** : Rapport du conseil des prélèvements obligatoires (CPO) sur la fiscalité de l’innovation, 2021.
+<!-- /tableau -->
 
 Par ailleurs, le CPO indique dans un autre rapport publié en 2021 relatif à l’impôt des sociétés en France8 que le taux nominal d’imposition des sociétés (IS) constitue un indicateur important pour les investisseurs français et étrangers dans leurs choix d’implantation et de transfert de bénéfices. La CNEPI estime ainsi que le CIR procure aux entreprises qui y ont recourt une baisse comprise entre 5 et 15 points de taux d’imposition implicite selon le niveau d’imposition de l’entreprise9.
 
@@ -1410,10 +1367,8 @@ Par ailleurs, le CPO indique dans un autre rapport publié en 2021 relatif à l�
 
 - harmonisation des taux minimaux d’imposition sur les sociétés multinationales à 15 % depuis le 1er janvier 2024 dans les pays de l’OCDE.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p043-t228 pages=43 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1425,7 +1380,7 @@ Le taux d’impôt sur les sociétés a baissé entre 2008 et 2024, passant de 3
 Par ailleurs, le CIR présente un dispositif relatif aux jeunes docteurs qui conduit l’État à prendre en charge 120 % du coût d’emploi d’un jeune docteur sur les deux premières années de son contrat si ce dernier passait 100 % de son temps sur des activités de R&D (cf. tableau 3).
 
 <!-- tableau id=p043-t419 pages=43 -->
-Tableau 3 : Coût d’un jeune docteur pour son employeur après crédit d’impôt
+- **Titre** : Tableau 3 : Coût d’un jeune docteur pour son employeur après crédit d’impôt
 
 |  | Ingénieur classique | Jeune docteur |
 | --- | --- | --- |
@@ -1439,11 +1394,10 @@ Tableau 3 : Coût d’un jeune docteur pour son employeur après crédit d’imp
 | Montant de CIR (en €) ((F) x taux de CIR applicable) | 30 245 | 84 600 |
 | Cout de l'ETP après CIR (en €) | 40 256 | - 14 100 |
 | Cout de l'ETP après CIR (en %) | 57% | -20% |
+
+- **Source** : Mission.
+- **Lecture** : le temps passé par un jeune docteur est multiplié par 2 pour le calcul de la ligne E.
 <!-- /tableau -->
-
-Source : Mission.
-
-Note de lecture : le temps passé par un jeune docteur est multiplié par 2 pour le calcul de la ligne E.
 
 Enfin chacun des éléments de l’assiette du CIR que l’entreprise souhaite prendre en compte doit faire l’objet de pièces justificatives financières mais également d’un dossier technique présentant le ou les projets de recherche concerné par les dépenses éligibles au CIR. La production des divers documents communiqués à l‘administration fiscale peut amener les entreprises à faire appel à des cabinets de conseil pour sécuriser leurs déclarations d’impôt sur les bénéfices, sans que la mission n’ait pu mesurer le coût relatif à ces prestations extérieures.
 
@@ -1488,10 +1442,8 @@ Source : Mission.
 <!-- p. 46 -->
 <!-- entete-page: Fiche 8 -->
 
-##### Fiche technique sur la taxation au taux de 10 % des revenus issus de certains actifs de propriété intellectuelle (patent box)
-
 <!-- tableau id=p046-t141 pages=46 -->
-Fiche technique sur la taxation au taux de 10 % des revenus issus de certains actifs de propriété intellectuelle (patent box)
+- **Titre** : Fiche technique sur la taxation au taux de 10 % des revenus issus de certains actifs de propriété intellectuelle (patent box)
 
 | Type de dépense | Fiscale |
 | --- | --- |
@@ -1572,10 +1524,8 @@ Aucune évaluation de la taxation à 10 % n’est disponible, cette mesure ayant
 
 La mission n’a pas trouvé d’étude mettant en avant un lien existant entre le pays où sont protégés les innovations et le pays où sont localisées les activités de recherche et de développement (R&D) qui ont abouti à ces innovations.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p048-t346 pages=48 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1596,12 +1546,9 @@ Une taxation à 15 % permettrait de diminuer le montant de la dépense fiscale.
 
 <!-- p. 49 -->
 <!-- entete-page: Fiche 9 -->
-<!-- pied-page: - 1 - -->
-
-##### Fiche technique sur la réduction d’impôt IR-PME FCPI
 
 <!-- tableau id=p049-t124 pages=49 -->
-Fiche technique sur la réduction d’impôt IR-PME FCPI
+- **Titre** : Fiche technique sur la réduction d’impôt IR-PME FCPI
 
 | Type de dépense › Programme budgétaire › Fondement juridique | Budgétaire/Fiscale › P134 › Article L. 214-30 du code monétaire et financier et alinéas VI à VI ter À de l’article 199 terdecies-0 A du code général des impôts |
 | --- | --- |
@@ -1633,7 +1580,6 @@ Le montant de l’investissement éligible à la réduction est de 12 000€ pou
 
 <!-- p. 50 -->
 <!-- entete-page: Fiche 9 -->
-<!-- pied-page: - 2 - -->
 
 - Dynamique sur la période 2013-2023 : nombre de bénéficiaires + montant du dispositif
 
@@ -1651,12 +1597,9 @@ La mission IGF a par ailleurs relevé que « si l’objectif est de compléter l
 
 <!-- p. 51 -->
 <!-- entete-page: Fiche 9 -->
-<!-- pied-page: - 3 - -->
-
-###### 2.2. Grille d’analyse de la mission
 
 <!-- tableau id=p051-t097 pages=51 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’État | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1679,12 +1622,9 @@ Le rapport de l’inspection générale des finances remis au Parlement en janvi
 
 <!-- p. 52 -->
 <!-- entete-page: Fiche 10 -->
-<!-- pied-page: - 1 - -->
-
-##### Fiche technique sur la réduction d’impôt IR-PME FIP
 
 <!-- tableau id=p052-t125 pages=52 -->
-Fiche technique sur la réduction d’impôt IR-PME FIP
+- **Titre** : Fiche technique sur la réduction d’impôt IR-PME FIP
 
 | Type de dépense › Programme budgétaire › Fondement juridique | Budgétaire/Fiscale › P134 › Article L. 214-31 du code monétaire et financier Alinéas VI à VI ter de l’article 199 terdecies-0 A du code général des impôts |
 | --- | --- |
@@ -1714,7 +1654,6 @@ Le montant de l’investissement éligible à la réduction est de 12 000€ pou
 
 <!-- p. 53 -->
 <!-- entete-page: Fiche 10 -->
-<!-- pied-page: - 2 - -->
 
 La collecte des FIP a fortement décrue depuis 2017 : 446 M€ collectés contre 110 M€ en 2021 et 20221. Sur la période récente environ 6 véhicules sont levés chaque année dont le tiers visent spécifiquement la Corse et l’Outre-mer.
 
@@ -1728,10 +1667,8 @@ Les travaux menés par l’IGF sur les FIP, ont fait apparaître qu’avec un mo
 
 La mission IGF a par ailleurs relevé que « si l’objectif est de compléter les tours de table dans des segments de marché présentant des défaillances, bpifrance joue aujourd’hui un rôle dominant avec davantage d’efficience dans l’allocation des moyens publics. Les dépenses fiscales consenties au titre des FIP […] représentent un coût immédiat pour les finances publiques alors que les investissements de bpifrance représentent un coût sous forme d’une prise de risque pari passu avec des acteurs de marché permettant d’espérer in fine une rentabilité positive du portefeuille ».
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p053-t506 pages=53 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’État | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1750,7 +1687,6 @@ La suppression de l’avantage fiscal a été présenté aux parties prenantes e
 
 <!-- p. 54 -->
 <!-- entete-page: Fiche 10 -->
-<!-- pied-page: - 3 - -->
 
 Cette mission a préconisé d’informer les gérants au moins 18 mois avant de la suppression de la réduction d’impôt afin de réduire les effets déstabilisateurs sur les acteurs de la gestion des FIP compte tenu de leur profil (7 gérants ont été identifiés dont 4 ayant pour principale activité la gestion de fonds destinés aux particuliers assortis d’un avantage fiscal). Les gérants devront s’adapter et mettre en place des solutions de nature à garantir la continuité de gestion des portefeuilles existants.
 
@@ -1762,12 +1698,9 @@ Le rapport de l’inspection générale des finances remis au Parlement en janvi
 
 <!-- p. 55 -->
 <!-- entete-page: Fiche 11 -->
-<!-- pied-page: - 1 - -->
-
-##### Fiche technique – Tarifs réduits d’accise sur les biocarburants
 
 <!-- tableau id=p055-t125 pages=55 -->
-Fiche technique – Tarifs réduits d’accise sur les biocarburants
+- **Titre** : Fiche technique – Tarifs réduits d’accise sur les biocarburants
 
 | Type de dépense › Numéro de dépense fiscale › Fondement juridique | - Fiscale ›<br>- 800212 (E10)<br>- 800214 (ED95)<br>- 800215 (B100)<br>- 800216 (E85) › Code des impositions sur les biens et services, articles L. 312-79 à L. 312-84 et L. 312-86. |
 | --- | --- |
@@ -1791,7 +1724,7 @@ Les lois de finances rectificatives pour 2015 et 2016 ainsi que la loi de financ
 - décroissent avec la part d’énergie renouvelable contenue dans le carburant est importante : le tarif est ainsi plus avantageux pour l’E85 (qui contient entre 65 % et 85 % d’éthanol) que pour l’E10 (qui en contient moins de 10 %).
 
 <!-- tableau id=p055-t591 pages=55 -->
-Tableau 1 : Tarifs réduits d’accise applicables aux biocarburants en 2022
+- **Titre** : Tableau 1 : Tarifs réduits d’accise applicables aux biocarburants en 2022
 
 | Catégorie | Part d’énergie | Matière première principale | Produit | Génération | Numéro de dépense | Tarif réduit en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1810,7 +1743,6 @@ Tableau 1 : Tarifs réduits d’accise applicables aux biocarburants en 2022
 
 <!-- p. 56 -->
 <!-- entete-page: Fiche 11 -->
-<!-- pied-page: - 2 - -->
 
 <!-- tableau id=p056-t071 pages=56 -->
 | Catégorie | Part d’énergie renouvelable | Matière première principale | Produit | Génération | Numéro de dépense fiscale | Tarif réduit en 2022 (€/MWh) |
@@ -1854,7 +1786,6 @@ Cet article est actuellement en cours de modification :
 
 <!-- p. 57 -->
 <!-- entete-page: Fiche 11 -->
-<!-- pied-page: - 3 - -->
 
 ###### 1.2. Mise en œuvre effective
 
@@ -1888,7 +1819,6 @@ La taxe incitative à l’utilisation d’énergie renouvelable dans le transpor
 
 <!-- p. 58 -->
 <!-- entete-page: Fiche 11 -->
-<!-- pied-page: - 4 - -->
 
 Seuls les biocarburants ou les carburants d’origine renouvelable répondant à des critères de durabilité stricts peuvent être pris en compte pour le calcul de la réduction du taux de la taxe. Les biocarburants provenant de palme sont interdits depuis le 1er janvier 2020, ceux à partir de soja depuis le 1er janvier 2022. En outre, depuis le 1er janvier 2022, la fourniture d’électricité au transport routier via des bornes publiques permet de générer des crédits de minoration de la taxe, apportant ainsi un complément de rémunération pour ces bornes de recharge. Pour 2024, les objectifs d’incorporation sont les suivants :
 
@@ -1907,10 +1837,8 @@ Source : Ministère de la transition écologique et solidaire, guide 2024 sur la
 
 Dans son rapport sur la politique de développement des biocarburants8, la Cour des comptes insiste sur le fait que les tarifs réduits d’accises sur les biocarburants sont décorrélés du coût de revient réel de production : « ces réductions de taxe […] conduisent en fait à une surcompensation significative de ces surcoûts, qui n’est pas conforme à la règlementation européenne ».
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p058-t512 pages=58 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1929,7 +1857,6 @@ Dans le cadre juridique actuel, les tarifs réduits sur les biocarburants prése
 
 <!-- p. 59 -->
 <!-- entete-page: Fiche 11 -->
-<!-- pied-page: - 5 - -->
 
 - les quatre tarifs réduits ne s’appliquent pas à la proportion d’énergie renouvelable réellement contenue dans les produits mais à leurs seules spécifications techniques : à titre d’exemple, pour être qualifié d’E10, un litre d’essence peut contenir entre 0 % et 10 % de bioéthanol ; or quel que soit le pourcentage de bioéthanol réellement contenu, le litre d’E10 bénéficiera du même tarif réduit (74,58 %) ;
 
@@ -1957,14 +1884,11 @@ L’impact de cette mesure sur les prix à la pompe n’a pu être déterminé, 
 
 <!-- p. 60 -->
 <!-- entete-page: Fiche 12 -->
-<!-- pied-page: - 1 - -->
 
 ##### Fiche technique – Tarif réduit d’accise sur le gazole utilisé par les
 
-##### véhicules de transport public collectif de voyageurs
-
 <!-- tableau id=p060-t141 pages=60 -->
-véhicules de transport public collectif de voyageurs
+- **Titre** : véhicules de transport public collectif de voyageurs
 
 | Type de dépense | Fiscale |
 | --- | --- |
@@ -2000,7 +1924,6 @@ Le coût budgétaire de ce tarif réduit s’élève à 175 M€ en 2022, soit c
 
 <!-- p. 61 -->
 <!-- entete-page: Fiche 12 -->
-<!-- pied-page: - 2 - -->
 
 Graphique 1 : : Évolution de l’impact budgétaire du tarif réduit d’accise sur le gazole utilisé par le
 
@@ -2032,10 +1955,8 @@ La mission n’a pas eu connaissance de dispositifs similaires dans un autre Ét
 
 La mission n’a pu trouver d’évaluation du dispositif.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p061-t523 pages=61 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2052,7 +1973,6 @@ Toutefois ce dispositif :
 
 <!-- p. 62 -->
 <!-- entete-page: Fiche 12 -->
-<!-- pied-page: - 3 - -->
 
 ###### 2.3. Positions des parties prenantes
 
@@ -2091,10 +2011,8 @@ Le taux du versement mobilité, prélèvement obligatoire assis sur la masse sal
 <!-- p. 63 -->
 <!-- entete-page: Fiche 13 -->
 
-##### Fiche technique – Tarif réduit (remboursement) pour les carburants utilisés par les taxis
-
 <!-- tableau id=p063-t141 pages=63 -->
-Fiche technique – Tarif réduit (remboursement) pour les carburants utilisés par les taxis
+- **Titre** : Fiche technique – Tarif réduit (remboursement) pour les carburants utilisés par les taxis
 
 | Type de dépense | Fiscale |
 | --- | --- |
@@ -2222,10 +2140,8 @@ La mission n’a pas eu connaissance de dispositifs similaires dans un autre Ét
 
 Le rapport de l’Inspection générale des finances relatif à l’adaptation de la fiscalité aux exigences de la transition écologique6a identifié ce dispositif comme constituant une dépense fiscale défavorable à l’environnement et recommande la convergence du tarif réduit vers le tarif normal de gazole selon une trajectoire linéaire étalée entre le 1er janvier 2024 et le 1er janvier 2030.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p065-t341 pages=65 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2263,14 +2179,11 @@ La mission préconise la suppression des tarifs réduits applicables au gazole e
 
 <!-- p. 67 -->
 <!-- entete-page: Fiche 14 -->
-<!-- pied-page: - 1 - -->
 
 ##### Fiche technique – Prime à la conversion au bénéfice des personnes
 
-##### morales
-
 <!-- tableau id=p067-t141 pages=67 -->
-morales
+- **Titre** : morales
 
 | Type de dépense › Programme budgétaire › Fondement juridique | Budgétaire › 174 – Énergie, climat et après-mines › Articles D. 251-4 à D. 251-4-4 du code de l’énergie |
 | --- | --- |
@@ -2299,7 +2212,6 @@ Le cadre d’octroi de la prime à la conversion est fixé par l’article D 251
 
 <!-- p. 68 -->
 <!-- entete-page: Fiche 14 -->
-<!-- pied-page: - 2 - -->
 
 ###### 1.2. Mise en œuvre effective
 
@@ -2331,10 +2243,9 @@ Pour bénéficier de l’aide, l’entreprise peut alternativement :
 
 <!-- p. 69 -->
 <!-- entete-page: Fiche 14 -->
-<!-- pied-page: - 3 - -->
 
 <!-- tableau id=p069-t089 pages=69 -->
-Tableau 1 : Montant et nombre de bénéficiaires personnes morales de la prime à la conversion
+- **Titre** : Tableau 1 : Montant et nombre de bénéficiaires personnes morales de la prime à la conversion
 
 | Type de véhicule | Prime à la conversion › Nombre de véhicules bénéficiaires | Prime à la conversion › Coût en 2023(en M€) | Évolution en 2024 |
 | --- | --- | --- | --- |
@@ -2344,9 +2255,9 @@ Tableau 1 : Montant et nombre de bénéficiaires personnes morales de la prime �
 |  | 200 | 0 | Inchangé |
 | roues et quadricycles |  |  |  |
 | Total | 3 648 | 19 | ≃ 15 |
-<!-- /tableau -->
 
-Source : Direction générale de l’énergie et du climat (DGEC), bureau du verdissement des véhicules et de l’immatriculation, février 2024.
+- **Source** : Direction générale de l’énergie et du climat (DGEC), bureau du verdissement des véhicules et de l’immatriculation, février 2024.
+<!-- /tableau -->
 
 ###### 1.3. Dispositifs existants au sein de l’UE ou des collectivités qui soutiennent le même objectif
 
@@ -2357,7 +2268,7 @@ Neuf régions sur treize proposent des aides à l’acquisition de véhicules pr
 Tableau 2 : Recensement des régions dans lesquelles il existe des aides locales (région,
 
 <!-- tableau id=p069-t415 pages=69 -->
-département, commune…) à l’acquisition de véhicules propres pour les entreprises
+- **Titre** : département, commune…) à l’acquisition de véhicules propres pour les entreprises
 
 |  | Existence d'une ou plusieurs aides | Existence d'une ou plusieurs aides |
 | --- | --- | --- |
@@ -2377,13 +2288,12 @@ département, commune…) à l’acquisition de véhicules propres pour les entr
 | › Pays de la Loire | N | N |
 | › Provence-Alpes-Côte d'Azur | O | N |
 | › Nombre total de régions où il existe des aides locales | 9 | 7 |
-<!-- /tableau -->
 
-Source : Ministère de la transition énergétique, simulateur des aides locales soutenant le passage à une mobilité propre « Je change ma voiture » ; url : https://jechangemavoiture.gouv.fr/jcmv/aide-achat.html?content=aides-locales; site consulté le 8 février 2024.
+- **Source** : Ministère de la transition énergétique, simulateur des aides locales soutenant le passage à une mobilité propre « Je change ma voiture » ; url : https://jechangemavoiture.gouv.fr/jcmv/aide-achat.html?content=aides-locales; site consulté le 8 février 2024.
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: Fiche 14 -->
-<!-- pied-page: - 4 - -->
 
 ###### En outre, au niveau européen plusieurs outils juridiques poursuivent le même objectif que les aides à l’acquisition de véhicules propres :
 
@@ -2417,12 +2327,9 @@ La Cour des comptes souligne quant à elle la complexité croissante des différ
 
 <!-- p. 71 -->
 <!-- entete-page: Fiche 14 -->
-<!-- pied-page: - 5 - -->
-
-###### 2.2. Grille d’analyse de la mission
 
 <!-- tableau id=p071-t097 pages=71 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature du dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2461,14 +2368,11 @@ Le gain annuel attendu à partir de 2025 sera d’environ 15 M€.
 
 <!-- p. 72 -->
 <!-- entete-page: Fiche 15 -->
-<!-- pied-page: - 1 - -->
 
 ##### Fiche technique – Tarifs réduits d’accises sur l’électricité pour les
 
-##### entreprises électro-intensives
-
 <!-- tableau id=p072-t141 pages=72 -->
-entreprises électro-intensives
+- **Titre** : entreprises électro-intensives
 
 | Type de dépense | Fiscale |
 | --- | --- |
@@ -2502,7 +2406,6 @@ En ce qui concerne le premier critère, est considérée comme électro-intensiv
 
 <!-- p. 73 -->
 <!-- entete-page: Fiche 15 -->
-<!-- pied-page: - 2 - -->
 
 Le calcul est effectué à l’échelle de l’entreprise, ou d’une subdivision autonome de l’entreprise (le redevable choisit le mode de calcul le plus favorable).
 
@@ -2519,7 +2422,7 @@ Pour le second critère, deux cas de figure se présentent :
 Le CIBS fixe sept tarifs d’accise en fonction du niveau d’électro-intensité et de l’appartenance ou non à un secteur exposé à la concurrence internationale (cf. tableau 1).
 
 <!-- tableau id=p073-t418 pages=73 -->
-Tableau 1 : Tarifs réduits d’accise sur l’électricité pour les entreprises électro-intensives
+- **Titre** : Tableau 1 : Tarifs réduits d’accise sur l’électricité pour les entreprises électro-intensives
 
 | Catégorie d’entreprises | Consommations prises en compte pour l’application du tarif réduit | Niveau minimal d’électro-intensité | Tarif réduit (€/MWh) | Coût pour l’État en 2022 (en M€) |
 | --- | --- | --- | --- | --- |
@@ -2540,9 +2443,9 @@ Tableau 1 : Tarifs réduits d’accise sur l’électricité pour les entreprise
 | ››› Entreprises « hyper | consommations des |  |  |  |
 | ››› |  |  | 0,5 |  |
 | ››› électro-intensives » | installations industrielles |  |  |  |
-<!-- /tableau -->
 
-Source : Article L. 312-65 du code des impositions sur les biens et services ; annexes « Voies et Moyens – tome II » aux projets de lois de finances pour les années 2014 à 2024.
+- **Source** : Article L. 312-65 du code des impositions sur les biens et services ; annexes « Voies et Moyens – tome II » aux projets de lois de finances pour les années 2014 à 2024.
+<!-- /tableau -->
 
 Jusqu’en 2015, la taxation de l’électricité reposait sur une contribution au service public de l’électricité (CSPE) acquittée par l’ensemble des consommateurs finaux d’électricité ; la loi prévoyait toutefois trois catégories de réduction de la CSPE pour certains consommateurs :
 
@@ -2552,7 +2455,6 @@ Encadré 1 : Réforme du régime de taxation de l’électricité
 
 <!-- p. 74 -->
 <!-- entete-page: Fiche 15 -->
-<!-- pied-page: - 3 - -->
 
 - pour l’ensemble des consommateurs (qu’ils soient ou non industriels et grands consommateurs d’énergie), le montant de contribution était plafonné à 627 783 € par site de consommation ; ce plafonnement a représenté un coût total de 2,0 Md€ sur la période 2003-2015 (soit un coût moyen de 154 M€/an) ;
 - pouvaient également bénéficier d'une exonération de CSPE, les producteurs d'électricité pour leur propre usage, dans la limite 240 GWh par an et par site de production ; ce plafonnement a représenté un coût total de 0,1 Md€ sur la période 2003-2015 (soit un coût moyen de 8 M€/an). Pour se conformer au droit européen – la taxation de l’électricité faisant l’objet d’une harmonisation2 - la CSPE a basculé au 1er janvier 20163 vers la taxe intérieure de consommation finale d’électricité (TICFE), nommée « fraction de l’accise perçue sur l’électricité » depuis le 1er janvier 2022. Cette nouvelle mouture ne permettait toutefois pas de conserver à l’identique les avantages dont bénéficiaient les trois catégories de consommateurs précitées. En effet, dès 2014, la Commission européenne avait informé la France de ses doutes sur la comptabilité avec le droit européen du plafonnement de CSPE par site d’une part et du seuil de 7 GWh d’autre part, incompatibilité qu’elle a confirmé ultérieurement4. Les différents plafonnements de CSPE ont ainsi été transformé en tarifs réduits de TICFE : les avantages fiscaux ont globalement été conservés, modulo certains effets à la hausse (suppression du seuil de 7 GWh, qui a élargi la population éligible à l’avantage fiscal à de plus petits consommateurs d’énergie ; exonération totale de certains secteurs de l’industrie lourde – chimie, métallurgie, minéralogie, électrolyse) et à la baisse (augmentation du tarif d’un euro par MWh).
@@ -2583,7 +2485,6 @@ Du fait de cette interposition du fournisseur, l’administration n’a pas la c
 
 <!-- p. 75 -->
 <!-- entete-page: Fiche 15 -->
-<!-- pied-page: - 4 - -->
 
 Lors de travaux conduits en 2022, la DLF a toutefois obtenu des données de la part d’EDF relatives aux tarifs réduits pour les entreprises relevant de secteurs non exposés à la concurrence internationale (dépense fiscale n° 820203) et ayant bénéficié de ce tarif directement lors de la fourniture d’électricité (et non via remboursement). Ces données montrent que 11 % des consommations ayant bénéficié d’un tarif réduit au titre des tarifs réduits applicables aux entreprises industrielles électro-intensives non exposées à la concurrence internationale sont sans lien avec l’industrie.
 
@@ -2625,7 +2526,6 @@ Dans le cadre du plan de résilience économique et sociale, le gouvernement ava
 
 <!-- p. 76 -->
 <!-- entete-page: Fiche 15 -->
-<!-- pied-page: - 5 - -->
 
 ###### 2. Évaluation du dispositif
 
@@ -2633,10 +2533,8 @@ Dans le cadre du plan de résilience économique et sociale, le gouvernement ava
 
 La mission n’a pu trouver d’évaluations du dispositif.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p076-t199 pages=76 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2659,7 +2557,6 @@ La direction générale des entreprises n’est pas défavorable à un resserrem
 
 <!-- p. 77 -->
 <!-- entete-page: Fiche 15 -->
-<!-- pied-page: - 6 - -->
 
 ###### 3. Proposition d’économies
 
@@ -2675,12 +2572,9 @@ La mission estime ainsi que les effets de contagion, subrogation et segmentation
 
 <!-- p. 78 -->
 <!-- entete-page: Fiche 16 -->
-<!-- pied-page: - 1 - -->
-
-##### Fiche technique – Aide à l’exploitation de services de wagons isolés
 
 <!-- tableau id=p078-t125 pages=78 -->
-Fiche technique – Aide à l’exploitation de services de wagons isolés
+- **Titre** : Fiche technique – Aide à l’exploitation de services de wagons isolés
 
 | Type de dépense › Programme budgétaire › Fondement juridique | - Budgétaire › 203 – Infrastructures et services de transport ›<br>- Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021<br>- Décret n° 2022-399 du 18 mars 2022 approuvant la stratégie pour le développement du fret ferroviaire |
 | --- | --- |
@@ -2713,7 +2607,6 @@ Toutes les entreprises ferroviaires de l’Union européenne régulièrement adm
 
 <!-- p. 79 -->
 <!-- entete-page: Fiche 16 -->
-<!-- pied-page: - 2 - -->
 
 Pour en bénéficier, les entreprises doivent répondre à un appel à manifestation d’intérêt. Chaque bénéficiaire touche en année N une avance sur le trafic prévu pour l’année N ainsi que le solde au titre du trafic de l’année N-1.
 
@@ -2722,16 +2615,16 @@ Depuis l’introduction du dispositif en 2021, l’aide a bénéficié chaque an
 Tableau 1 : Évolution du nombre de bénéficiaires de l’aide au wagon isolé et des dépenses
 
 <!-- tableau id=p079-t183 pages=79 -->
-réalisées sur la période 2021-2023
+- **Titre** : réalisées sur la période 2021-2023
 
 | Année | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
 | Nombre de bénéficiaires | 8 | 8 | 8 |
 | Crédits ouverts (en M€) | 61 | 70 | 70 |
 | Crédits consommés (en M€) | 44 | 77 | Non disponible (N.D.) |
-<!-- /tableau -->
 
-Source : Rapports annuels de performance du programme budgétaire 203 « Infrastructures et services de transport pour les exercices 2021, 2022 et 2023.
+- **Source** : Rapports annuels de performance du programme budgétaire 203 « Infrastructures et services de transport pour les exercices 2021, 2022 et 2023.
+<!-- /tableau -->
 
 ###### 1.3. Dispositifs existants au sein de l’UE ou des collectivités qui soutiennent le même objectif
 
@@ -2755,7 +2648,6 @@ D’autres États-membres comme la Belgique et l’Autriche ont mis en place des
 
 <!-- p. 80 -->
 <!-- entete-page: Fiche 16 -->
-<!-- pied-page: - 3 - -->
 
 ###### 2. Évaluation du dispositif
 
@@ -2763,10 +2655,8 @@ D’autres États-membres comme la Belgique et l’Autriche ont mis en place des
 
 La mesure 40 de la stratégie nationale pour le développement du fret ferroviaire prévoit la réalisation d’un bilan à l’issue de la période 2022-2024, alimenté par un dispositif de suivi annuel. À ce stade, aucune évaluation n’a été réalisée sur ce dispositif.
 
-###### 2.2. Grille d’analyse de la mission
-
 <!-- tableau id=p080-t225 pages=80 -->
-2.2. Grille d’analyse de la mission
+- **Titre** : 2.2. Grille d’analyse de la mission
 
 | Politique publique | Conformité au régime d’aides d’Etat | Contexte inchangé | Secteur soumis à concurrence internationale | Nature dispositif adaptée | Redondance avec d’autres dispositifs | Critères d’éligibilité simples |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2795,7 +2685,6 @@ L’efficacité de l’aide au fonctionnement des services de wagons isolés est
 
 <!-- p. 81 -->
 <!-- entete-page: Fiche 16 -->
-<!-- pied-page: - 4 - -->
 
 ###### 2.3. Positions des parties prenantes
 
@@ -2879,7 +2768,6 @@ ANNEXE II : LES AIDES RELEVANT DES POLITIQUES DE L’ÉNERGIE, DES TRANSPORTS ET
 
 <!-- p. 87 -->
 <!-- entete-page: Annexe I 1 -->
-<!-- pied-page: - 1 - -->
 
 La présente annexe s’intéresse aux trois aides budgétaires relevant du ministère de l’économie et des finances suivantes :
 
@@ -2927,7 +2815,6 @@ Le Conseil d’État distingue trois formes d’accompagnement :
 
 <!-- p. 88 -->
 <!-- entete-page: 2 Annexe I -->
-<!-- pied-page: - 2 - -->
 
 Certains programmes d’accompagnement des entreprises combinent ces différentes formes, comme les incubateurs d’entreprises ou encore les « accélérateurs », qui prennent en charge des dirigeants d’entreprise, dans une logique de cohorte, pendant plusieurs mois (généralement de 12 à 24 mois) et les font bénéficier de conseils, d’actions de formation et d’une mise en réseau.
 
@@ -2955,7 +2842,6 @@ En outre ils peuvent réaliser eux-mêmes les prestations d’accompagnement (av
 
 <!-- p. 89 -->
 <!-- entete-page: Tableau 1 : Nature de l’accompagnement proposé par les différentes catégories d’acteurs Annexe I publics 3 -->
-<!-- pied-page: - 3 - -->
 
 <!-- tableau id=p089-t101 pages=89 -->
 |  |  | Nature de l’accompagnement | Nature de l’accompagnement |
@@ -2983,9 +2869,9 @@ En outre ils peuvent réaliser eux-mêmes les prestations d’accompagnement (av
 | › | CMA |  |  |
 | › |  | Spécialisé (sur les enjeux |  |
 | ›› | CPDE | technologiques de la filière) |  |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 1.1.2.1. L’accompagnement généraliste est principalement porté par les collectivités territoriales, Bpifrance et le réseau des chambres consulaires (CCI et CMA)
 
@@ -3005,7 +2891,6 @@ Les collectivités territoriales peuvent également s’appuyer sur des agences 
 
 <!-- p. 90 -->
 <!-- entete-page: 4 Annexe I -->
-<!-- pied-page: - 4 - -->
 
 ###### L’activité de Bpifrance se décline quant à elle en trois volets :
 
@@ -3063,7 +2948,6 @@ la forme d’une société d’économie mixte (SEM), d’une société publique
 
 <!-- p. 91 -->
 <!-- entete-page: Annexe I 5 -->
-<!-- pied-page: - 5 - -->
 
 Les autres missions d’intérêt général réalisées par les CCI ne correspondent pas à la définition d’accompagnement des entreprises retenue dans cette annexe ; elles recouvrent :
 
@@ -3078,7 +2962,7 @@ Enfin les CMA proposent des prestations d’accompagnement similaires à celles 
 Tableau 2 : Correspondances entre les missions d’intérêt général et les programmes de la
 
 <!-- tableau id=p091-t298 pages=91 -->
-« mission A - Appui aux entreprises » des CCI
+- **Titre** : « mission A - Appui aux entreprises » des CCI
 
 | Missions d’intérêt général › Entreprendre et transmettre › Accompagner la transition écologique des entreprises et le développement durable des territoires | Correspond à un programme de la mission A (O/N) › O | Programme(s) de la mission A correspondant(s) › Création transmission reprise › Développement durable et environnement |
 | --- | --- | --- |
@@ -3089,9 +2973,9 @@ Tableau 2 : Correspondances entre les missions d’intérêt général et les pr
 | ›› Accompagner les entreprises à l’international | O | Développement international |
 | ›› Représenter les intérêts des entreprises | N | - |
 | ›› Anticiper, orienter, former et recruter | O | Formalités |
-<!-- /tableau -->
 
-Source : Mission, d’après la comptabilité analytique de CCI France.
+- **Source** : Mission, d’après la comptabilité analytique de CCI France.
+<!-- /tableau -->
 
 ###### 1.1.2.2. Plusieurs opérateurs (Ademe, Bpifrance, chambres consulaires) proposent de l’accompagnement à la transition écologique et énergétique (TEE)
 
@@ -3104,7 +2988,6 @@ Trois acteurs principaux proposent une offre d’accompagnement à la transition
 
 <!-- p. 92 -->
 <!-- entete-page: 6 Annexe I -->
-<!-- pied-page: - 6 - -->
 
 - l’Ademe a également conclu un partenariat avec Bpifrance7 pour distribuer une offre de prestations de conseils appelées « diagnostics actions » (analyses de cycle de vie d’un produit ou d’un service, bilan des flux de matières premières, déchets, eau et énergie, bilan de gaz à effet de serre, étude de performance énergétique, etc.) ; pour distribuer ces prestations, Bpifrance s’appuie lui-même sur des prestataires extérieurs (bureaux d’études co-sélectionnés par l’Ademe et Bpifrance) ; outre ces diagnostics, l’ADEME finance un accélérateur « décarbonation et transition écologique » déployé par Bpifrance ainsi que l’aide « volontariat territorial en entreprise vert » (VTE Vert)8 ;
 
@@ -3146,7 +3029,6 @@ Ces prestations relèvent d’actions en propre des réseaux consulaires ou d’
 
 <!-- p. 93 -->
 <!-- entete-page: Annexe I 7 -->
-<!-- pied-page: - 7 - -->
 
 - la promotion de l’attractivité du territoire national, via sa filiale Business France Invest.
 
@@ -3178,14 +3060,13 @@ Depuis le 1er janvier 2024, Bpifrance gère pour le compte de l’État le dispo
 
 <!-- p. 94 -->
 <!-- entete-page: 8 Annexe I -->
-<!-- pied-page: - 8 - -->
 
 Le réseau CCI France disposent d’un réseau en région doté d’environ 130 conseillers dit « internationaux ». Ils réalisent principalement des missions de préparation à l’export11. S’agissant de la projection à l’international, les conseillers internationaux redirigent les entreprises vers Business France12. Cependant, l’offre des CCI est hétérogène et diffère entre chaque CCI. À titre d’exemple, la CCI Nouvelle Aquitaine propose 21 produits dédiés à l’export quand la CCI Auvergne-Rhône-Alpes développe une offre de 13 produits sur cette même thématique (cf. tableau 3).
 
 Tableau 3 : Différence dans l’offre dédiée au développement à l’international proposée dans
 
 <!-- tableau id=p094-t203 pages=94 -->
-une sélection de CCI régionales
+- **Titre** : une sélection de CCI régionales
 
 | Géographie | Nombre d’offres dédiées à l’export |
 | --- | --- |
@@ -3193,9 +3074,9 @@ une sélection de CCI régionales
 | Auvergne-Rhône-Alpes | 13 |
 | Bretagne | 8 |
 | Occitanie | 18 |
-<!-- /tableau -->
 
-Source : Mission, d’après sites des CCI régionales.
+- **Source** : Mission, d’après sites des CCI régionales.
+<!-- /tableau -->
 
 Le rôle des conseillers internationaux est similaire à celui des conseillers internationaux en région de Business France. Les deux opérateurs ont par ailleurs signé un accord stratégique pour la mise en œuvre de la TFE afin de mutualiser les équipes, les moyens, les méthodes et les outils.
 
@@ -3215,7 +3096,6 @@ Le rôle des conseillers internationaux est similaire à celui des conseillers i
 
 <!-- p. 95 -->
 <!-- entete-page: Annexe I 9 -->
-<!-- pied-page: - 9 - -->
 
 Depuis 2018, la Team France Export (TFE) regroupe sous forme de partenariat les acteurs publics de l’accompagnement à l’export, dans une logique de guichet unique (cf. schéma 1). Toute entreprise qui souhaite exporter bénéficie d’un accompagnement apporté par un interlocuteur unique :
 
@@ -3239,7 +3119,6 @@ Schéma 1 : Schéma d’organisation de la Team France Export
 
 <!-- p. 96 -->
 <!-- entete-page: 10 Annexe I -->
-<!-- pied-page: - 10 - -->
 
 Source : Mission.
 
@@ -3260,7 +3139,7 @@ Les six opérateurs publics réalisant une activité d’accompagnement ont reç
 Tableau 4 : Synthèse des dotations de l’État reçues par les six opérateurs publics au titre de leur
 
 <!-- tableau id=p096-t405 pages=96 -->
-activité d’accompagnement en 2022
+- **Titre** : activité d’accompagnement en 2022
 
 |  | Dotations reçues de l’État en 2022 (en M€) | Dotations reçues de l’État en 2022 (en M€) | Dotations reçues de l’État en 2022 (en M€) | Dotations reçues de l’État en 2022 (en M€) |
 | --- | --- | --- | --- | --- |
@@ -3275,9 +3154,9 @@ activité d’accompagnement en 2022
 | › CMA | 13 |  | 215 | ≃230 |
 | › CPDE | - | - | 65 | 65 |
 | Total | ≃250 | 24 | ≃800 | ≃1 080 |
-<!-- /tableau -->
 
-Source : Données transmises par Bpifrance, l’ADEME et la DGE ; Cour des comptes, Rapport d’observations définitives sur Business France, 2021.
+- **Source** : Données transmises par Bpifrance, l’ADEME et la DGE ; Cour des comptes, Rapport d’observations définitives sur Business France, 2021.
+<!-- /tableau -->
 
 ###### 1.2.1. Les taxes affectées, représentant 22 % des ressources des CCI et des CMA ont diminué de 41 % depuis 2017 pour atteindre 667 M€ en 2024
 
@@ -3291,7 +3170,6 @@ Les ressources des CCI reposent essentiellement sur quatre sources de financemen
 
 <!-- p. 97 -->
 <!-- entete-page: Annexe I 11 -->
-<!-- pied-page: - 11 - -->
 
 - la taxe pour frais de chambre (TFC), taxe affectée aux CCI pour financer leurs missions de d’intérêt général (cf. encadré 1) ; cette ressource s’élève à 52519 M€ en 2022. Elle est constituée de la taxe additionnelle sur la CFE et de la taxe additionnelle sur la CVAE ;
 
@@ -3302,7 +3180,7 @@ Les ressources des CCI reposent essentiellement sur quatre sources de financemen
 L’ensemble de ces ressources s’élève à 2,4 Md€ en 2022 ; la TFC représente 22 % de ce total.
 
 <!-- tableau id=p097-t242 pages=97 -->
-Tableau 5 : Décomposition des ressources des CCI en 2022
+- **Titre** : Tableau 5 : Décomposition des ressources des CCI en 2022
 
 | Ressources | Montant (en M€) | ressources Part dans le total des |
 | --- | --- | --- |
@@ -3316,9 +3194,9 @@ Tableau 5 : Décomposition des ressources des CCI en 2022
 | Produits financiers | 56 | 2 % |
 | Produits exceptionnels | 303 | 13 % |
 | Total | 2 422 | 100 % |
-<!-- /tableau -->
 
-Source : Mission d’après données transmises par la DGE.
+- **Source** : Mission d’après données transmises par la DGE.
+<!-- /tableau -->
 
 Sur la période 2013-2022, la TFC affectée aux CCI a diminué de 62 %, passant de 1,3 Md€ à 525 M€ (cf. graphique 2). Si l’on considère uniquement la période 2017-2022, la baisse est de 35 %. Une trajectoire de diminution progressive de 100 M€ du plafond de la TFC est prévue d’ici 2027, à raison de 25 M€ par an entre 2024 et 202720.
 
@@ -3340,7 +3218,6 @@ TACFE TACVAE
 
 <!-- p. 98 -->
 <!-- entete-page: 12 Annexe I -->
-<!-- pied-page: - 12 - -->
 
 Source : Mission, d’après données DGE.
 
@@ -3358,16 +3235,16 @@ La TACFE est due par les redevables de la cotisation foncière des entreprises (
 Source : Article 1600 du code général des impôts ; article 55 de la loi de finances initiale pour 2023.
 
 <!-- tableau id=p098-t346 pages=98 -->
-Tableau 6 : Les deux taxes affectées aux CCI composant la taxe pour frais de chambre (TFC)
+- **Titre** : Tableau 6 : Les deux taxes affectées aux CCI composant la taxe pour frais de chambre (TFC)
 
 | Taxes | Source juridique | Champ d’application | Taux en 2023 | Montant affecté aux CCI en 2023 (en M€) |
 | --- | --- | --- | --- | --- |
 | TACVAE | Article 1600 du code général des | Fraction de la CVAE Part de CFE ajouté au montant initial de CFE | 6,92 % | 245 |
 | TACFE | impôts |  | 0,89 %* | 280 |
 | TFC (= TACVAE + TACFE) |  |  |  | 525 |
-<!-- /tableau -->
 
-Note : Le taux diffère selon les régions mais il est appelé à converger vers 0,89 %. Source : Mission, d’après code général des impôts.
+- **Note** : Le taux diffère selon les régions mais il est appelé à converger vers 0,89 %. Source : Mission, d’après code général des impôts.
+<!-- /tableau -->
 
 Les ressources des CMA reposent quant à elles principalement sur trois grandes sources de financement (cf. tableau 7) :
 
@@ -3389,12 +3266,11 @@ Depuis 2016, la TFCMA affectée aux CMA est resté stabilisée à 203 M€23. Da
 
 <!-- p. 99 -->
 <!-- entete-page: Annexe I 13 -->
-<!-- pied-page: - 13 - -->
 
 En sommant la TFC et la TFCMA, on observe que les ressources affectées aux missions d’intérêt général des CCI et des CMA ont diminué de 41 % depuis 2017, passant de 1 128 € en 2017 à 667 M€ en 2024.
 
 <!-- tableau id=p099-t140 pages=99 -->
-Tableau 7 : Décomposition des ressources des CMA en 2021
+- **Titre** : Tableau 7 : Décomposition des ressources des CMA en 2021
 
 | Ressources | Ressources | Ressources | Ressources | Montant (en M€) | Part dans le total des ressources |
 | --- | --- | --- | --- | --- | --- |
@@ -3409,9 +3285,9 @@ Tableau 7 : Décomposition des ressources des CMA en 2021
 | Produits financiers |  |  |  | 1 | 2 % |
 | Produits exceptionnels |  |  |  | 73 | 13 % |
 | Total |  |  |  | 1 002 | 100 % |
-<!-- /tableau -->
 
-Source : Mission d’après données transmises par la DGE.
+- **Source** : Mission d’après données transmises par la DGE.
+<!-- /tableau -->
 
 Encadré 2 : La taxe pour frais de chambres de métiers et artisanat (TFCMA) et son acquittement
 
@@ -3432,7 +3308,6 @@ en Alsace-Moselle
 
 <!-- p. 100 -->
 <!-- entete-page: 14 Annexe I -->
-<!-- pied-page: - 14 - -->
 
 La TFCMA dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle comprend uniquement un droit fixe, égal à 31 €. Des frais de gestion s'ajoutent à cette taxe et s'élèvent à 5 % du montant de la taxe.
 
@@ -3441,16 +3316,16 @@ Source : Articles 1601 et 1601-0 A du code général des impôts ; article 55 de
 En considérant les taxes affectées et les subventions d’exploitation versées par l’État, le coût total pour l’État de l’activité d’accompagnement des CCI et CMA s’élève à environ 830 M€ (cf. tableau 8).
 
 <!-- tableau id=p100-t192 pages=100 -->
-Tableau 8 : Synthèse du coût pour l’État de l’activité d’accompagnement des CCI et CMA en 2022
+- **Titre** : Tableau 8 : Synthèse du coût pour l’État de l’activité d’accompagnement des CCI et CMA en 2022
 
 | Catégorie d’acteurs | Année considérée | Taxes affectées (en M€) | Subventions de l’État (en M€) | Coût total pour l’État (en M€) |
 | --- | --- | --- | --- | --- |
 | CCI | 2022 | 525 | 72 | 595 |
 | CMA | 2021 | 215 | 13 | 228 |
 | Total |  | ≃740 | ≃90 | ≃830 |
-<!-- /tableau -->
 
-Source : Mission, d’après données DGE.
+- **Source** : Mission, d’après données DGE.
+<!-- /tableau -->
 
 ###### 1.2.2. Le coût pour l’État de l’activité d’accompagnement de Bpifrance a été multiplié par onze entre 2019 et 2024, pour atteindre 128 M€ de dotations (dont 84 M€ de crédits pour le plan « Quartiers 2030 »)
 
@@ -3470,7 +3345,6 @@ En 2019, une première enveloppe de 50M€ HT (soit 60 M€ TTC) a été accord�
 
 <!-- p. 101 -->
 <!-- entete-page: Annexe I 15 -->
-<!-- pied-page: - 15 - -->
 
 - le programme budgétaire 425 « financement structurel des écosystèmes d’innovation », support du PIA 4 : 3 M€ TTC en 2023 uniquement ;
 
@@ -3481,7 +3355,7 @@ Sur la période 2019-2024, les dotations de l’État (réemploi de dividendes n
 Tableau 9 : Évolution des dotations publiques et privées reçues pour le financement de
 
 <!-- tableau id=p101-t225 pages=101 -->
-l’activité d’accompagnement entre 2017 et 2024 (en M€) hors Quartiers 2030
+- **Titre** : l’activité d’accompagnement entre 2017 et 2024 (en M€) hors Quartiers 2030
 
 | Origine des dotations publiques et privées | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3498,9 +3372,9 @@ l’activité d’accompagnement entre 2017 et 2024 (en M€) hors Quartiers 203
 | Union européenne | - | - | - | - | - | 1 | 2 | 4 |
 | Autres (fédérations professionnelles, opérateurs de compétences) | 1 | 1 | 2 | 1 | 2 | 1 | 1 | - |
 | Total | 2 | 3 | 13 | 17 | 36 | 79 | 79 | 80 |
-<!-- /tableau -->
 
-Source : Mission d’après retraitement des données transmises par Bpifrance.
+- **Source** : Mission d’après retraitement des données transmises par Bpifrance.
+<!-- /tableau -->
 
 Graphique 3 : Évolution des dotations publiques et privées reçues pour le financement de
 
@@ -3524,7 +3398,6 @@ Le tableau 10 présente quant à lui l’évolution des dotations publiques reç
 
 <!-- p. 102 -->
 <!-- entete-page: 16 Annexe I -->
-<!-- pied-page: - 16 - -->
 
 Le programme « Entreprenariat pour tous » a été créé en 2019 dans le but de développer une offre d’accompagnement à la création d’entreprises pour des porteurs de projets situés dans les quartiers prioritaires des la politique de la ville (QPV). Ce programme était financé majoritairement par la Banque des territoires (65 M€ sur la période 2019-2023, soit 76 % des ressources du programme), complétés par 20,7 M€ de dotations de l’État (sur le programme budgétaire 103 « Accompagnement des mutations économiques et développement de l’emploi »).
 
@@ -3557,7 +3430,6 @@ Les ressources affectées au plan « Quartiers 2030 » sont ainsi sept fois plus
 
 <!-- p. 103 -->
 <!-- entete-page: « Entreprenariat pour tous » entre 2017 et 2023 puis du plan Quartiers 2030 en 2024 (en M€) Tableau 10 : Évolution des dotations publiques reçues pour le financement du plan Annexe I 17 -->
-<!-- pied-page: - 17 - -->
 
 <!-- tableau id=p103-t101 pages=103 -->
 | Origine des dotations | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
@@ -3576,9 +3448,9 @@ Les ressources affectées au plan « Quartiers 2030 » sont ainsi sept fois plus
 | Total | - | - | 17 | 17 | 17 | 17 | 17 | 114 |
 | dont actions d'accompagnement | - | - | - | - | - | - | - | 83 |
 | dont actions de financement | - | - | - | - | - | - | - | 31 |
-<!-- /tableau -->
 
-Source : Mission d’après retraitement des données transmises par Bpifrance.
+- **Source** : Mission d’après retraitement des données transmises par Bpifrance.
+<!-- /tableau -->
 
 Graphique 4 : Évolution des dotations publiques reçues pour le financement du plan « Entreprenariat pour tous » entre 2017 et 2023 puis du plan Quartiers 2030 en 2024 (en M€)
 
@@ -3602,7 +3474,6 @@ Si l’on considère l’ensemble de l’activité d’accompagnement de Bpifran
 
 <!-- p. 104 -->
 <!-- entete-page: 18 l’État, y compris du plan « Quartiers 2030 » (ex plan « Entreprenariat pour tous ») entre 2017 Graphique 5 : Évolution du coût de l’activité d’accompagnement pour le budget général de Annexe I -->
-<!-- pied-page: - 18 - -->
 
 et 2024 (en M€)
 
@@ -3631,16 +3502,16 @@ La mission évalue à environ 40 M€ le coût pour l’État de l’activité d
 Tableau 11 : Estimation du coût pour l’État de l’activité d’accompagnement réalisée par l’Ademe
 
 <!-- tableau id=p104-t482 pages=104 -->
-en 2022
+- **Titre** : en 2022
 
 | Programme budgétaire | Montants des engagements juridiques en 2022 (en M€) |
 | --- | --- |
 | 181 « Prévention des risques » | 28 |
 | 362 « Écologie » | 11 |
 | Total | 39 |
-<!-- /tableau -->
 
-Source : Mission d’après retraitement des données transmises par l’ADEME28.
+- **Source** : Mission d’après retraitement des données transmises par l’ADEME28.
+<!-- /tableau -->
 
 ###### 1.3. La suppression des taxes affectées aux CCI et CMA (667 M€ en 2024) impliquerait de mettre fin à leur mission d’accompagnement, mais pas à leurs autres missions
 
@@ -3652,7 +3523,6 @@ En ce qui concerne les CCI, le tableau 12 présente la ventilation de ces ressou
 
 <!-- p. 105 -->
 <!-- entete-page: Annexe I 19 -->
-<!-- pied-page: - 19 - -->
 
 L’activité d’accompagnement des entreprises des CCI, portée par la « mission A – Appui aux entreprises » (à l’exclusion de l’activité de formation, qui est portée par la mission B) est financée à 72 % par la TFC (411 M€, soit 78 % du montant total de la TFC affectée aux CCI). En cas de suppression de la TFC, cette activité ne pourrait plus être assurée.
 
@@ -3667,7 +3537,7 @@ Si cette activité devait disparaître la mission estime que :
 Les autres activités des CCI seraient également impactées par la suppression de la TFC, mais dans une moindre mesure de sorte qu’elles pourraient continuer à être assurées : 114 M€ de TFC était en effet affectée à ces trois missions en 2022. Les 55 M€ de subventions publiques actuellement affectées à la mission A pourraient être redéployées vers les missions B à D pour combler une partie de la perte de ressources. Le reste de cette perte pourrait être absorbé par une hausse des produits commerciaux (et donc de la facturation aux entreprises) ou par une diminution de l’activité.
 
 <!-- tableau id=p105-t369 pages=105 -->
-Tableau 12 : Origine des financements des missions réalisées par les CCI (A – Appui aux entreprises ; B – Formation et emploi ; C – Appui aux territoires ; D – Représentation) en 2022
+- **Titre** : Tableau 12 : Origine des financements des missions réalisées par les CCI (A – Appui aux entreprises ; B – Formation et emploi ; C – Appui aux territoires ; D – Représentation) en 2022
 
 | Origine des financements | Mission | A | B | C | D | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3694,9 +3564,9 @@ Tableau 12 : Origine des financements des missions réalisées par les CCI (A �
 | Total | (en M€) | 574 | 650 | 529 | 22 | 647 | 2 422 |
 | › | Part des ressources | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
 | ›› Nombre d’ETP |  | 3 501 | 3 593 | 2 327 | 124 | - | 10 549 |
-<!-- /tableau -->
 
-Source : Mission d’après données transmises par la DGE.
+- **Source** : Mission d’après données transmises par la DGE.
+<!-- /tableau -->
 
 La suppression de la mission d’appui aux entreprises nécessiterait une importante réorganisation des ressources humaines.
 
@@ -3708,7 +3578,6 @@ Le coût d’un plan de départ volontaire pour environ 3 500 agents ne peut êt
 
 <!-- p. 106 -->
 <!-- entete-page: 20 Annexe I -->
-<!-- pied-page: - 20 - -->
 
 Dès lors, si la mission d’appui aux entreprises des CCI est supprimée au PLF 2026, le réseau consulaire appuyé de sa tutelle, la DGE, devra d’ici mi-2025 préparer et fait adopter un plan de départ volontaire ainsi qu’un plan de fusion entre CCI le cas échéant afin de pouvoir supprimer dès 2026 le financement de ces missions.
 
@@ -3716,14 +3585,13 @@ En ce qui concerne les CMA, la mission n’a pu récupérer de données de compt
 
 <!-- p. 107 -->
 <!-- entete-page: Annexe I 21 -->
-<!-- pied-page: - 21 - -->
 
 ###### 2. L’État verse chaque année une compensation au groupe La Poste pour la réalisation de quatre missions de service public
 
 Par la loi n° 2010-123 du 9 février 2010 relative à l’entreprise publique La Poste et aux activités postales, l’Etat a confié quatre missions de service public au groupe La Poste : le service universel postal ; la contribution à l’aménagement du territoire ; le transport et la distribution de la presse  ; l’accessibilité bancaire (cf. tableau 13). L’article 6 de la loi précitée indique que les objectifs de ces missions de service public sont déterminés dans un contrat d’entreprise conclu entre l’État et l’entreprise publique, dont le dernier en date couvre la période 2023-2027.
 
 <!-- tableau id=p107-t241 pages=107 -->
-Tableau 13 : Synthèse des quatre missions de service public
+- **Titre** : Tableau 13 : Synthèse des quatre missions de service public
 
 | Mission | Définition | Cadre | Echéance |
 | --- | --- | --- | --- |
@@ -3731,9 +3599,9 @@ Tableau 13 : Synthèse des quatre missions de service public
 | Aménagement du territoire | Réseau de points de contact |  |  |
 | Transport postal de la presse | Distribution de la presse posté | Protocole d’accord signé le 14 février 2022 entre la presse, La Poste et l’État | 2026 |
 | Accessibilité bancaire | Inclusion bancaire par l’ouverture d’un livret A | Convention conclue le 23 novembre 2021 entre l’État et la Banque Postale | 2026 |
-<!-- /tableau -->
 
-Note de lecture : Toutes les missions sont régies par le contrat d’entreprise 2023-2027 liant le groupe La Poste et l’État qui devra faire l’objet d’un avenant pour chacune des missions d’ici 2026. Source : Mission.
+- **Lecture** : Toutes les missions sont régies par le contrat d’entreprise 2023-2027 liant le groupe La Poste et l’État qui devra faire l’objet d’un avenant pour chacune des missions d’ici 2026. Source : Mission.
+<!-- /tableau -->
 
 ###### 2.1. Le groupe La Poste réalise quatre missions de service public
 
@@ -3751,7 +3619,6 @@ Cette dernière a ensuite été modifiée à deux reprises :
 
 <!-- p. 108 -->
 <!-- entete-page: 22 Annexe I -->
-<!-- pied-page: - 22 - -->
 
 La directive définit le service universel postal (SUP) comme une offre de services postaux de qualité déterminée fournis de manière permanente en tout point du territoire à des prix abordables30 pour tous les utilisateurs.
 
@@ -3783,23 +3650,22 @@ L’article 19 de la loi du 9 février 2010 précitée a confirmé l’attributi
 
 <!-- p. 109 -->
 <!-- entete-page: Annexe I 23 -->
-<!-- pied-page: - 23 - -->
 
 ###### 2.1.1.3. La baisse des volumes de courrier envoyé a dégradé les comptes du SUP, entraînant une compensation annuelle par l’État depuis 2021
 
 Les comptes du SUP sont restés excédentaires jusqu’en 2017. L’année 2018 constitue une rupture où les comptes du SUP sont devenus déficitaires à hauteur de 365 M€. Par la suite, la crise sanitaire a aggravé la situation avec une baisse du volume de courrier échangé plus forte entre 2019 et 2020 (environ 2,1 millions de courrier) que la baisse annuelle constatée depuis 2008, d’environ 0,7 million par an. Si une légère hausse du volume de courrier échangé (+0,1 million) entre 2020 et 2021 a permis une baisse du déficit avant compensation, le niveau de déficit avant compensation a tout de même atteint 703 M€ en 2022.
 
 <!-- tableau id=p109-t229 pages=109 -->
-Tableau 14 : Comptes du SUP entre 2015 et 2022 (en M€)
+- **Titre** : Tableau 14 : Comptes du SUP entre 2015 et 2022 (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat avant compensation | \+ 290 | \+ 175 | \+ 146 | -365 | -526 | -782 | -617 | -703 |
 | Compensation | 0 | 0 | 0 | 0 | 0 | 0 | 520 | 520 |
 | Résultat net | \+ 290 | \+ 175 | \+ 146 | -365 | -526 | -782 | -97 | -183 |
-<!-- /tableau -->
 
-Source : Mission, d’après les données fournies par la DGE.
+- **Source** : Mission, d’après les données fournies par la DGE.
+<!-- /tableau -->
 
 Cette dégradation des comptes est principalement due à une baisse de 55 % du volume de courrier échangée entre 2013et 2023. En 10 ans, le volume est passé de 13 668 millions de courrier échangé à 6 116 millions (cf. graphique 6).
 
@@ -3837,7 +3703,6 @@ Même si tous les colis de l’offre « Colissimo » sont expédiés par des par
 
 <!-- p. 110 -->
 <!-- entete-page: 24 Annexe I -->
-<!-- pied-page: - 24 - -->
 
 En constante croissance entre 2013 et 2021, l’activité Colis s’est contractée de 10 % entre 2021 et 2022 (cf. graphique 7). Le groupe La Poste justifie cette baisse par un lien avec le fléchissement de la consommation des ménages ainsi que par un effet de base défavorable due au confinement32.
 
@@ -3887,7 +3752,6 @@ Comme prévu par l’article R.1-1-8 du CPCE, une partie de ce montant (20 M€)
 
 <!-- p. 111 -->
 <!-- entete-page: Graphique 8 : Montant de la compensation budgétaire versée au groupe La Poste au titre du SUP entre 2021 et 2025 (en M€) Annexe I 25 -->
-<!-- pied-page: - 25 - -->
 
 525
 
@@ -3931,12 +3795,11 @@ La qualité de service se matérialise par les objectifs fixés au groupe La Pos
 
 <!-- p. 112 -->
 <!-- entete-page: 26 Annexe I -->
-<!-- pied-page: - 26 - -->
 
 Néanmoins, ces objectifs de livraison nécessitent des moyens supplémentaires par rapport à ceux nécessaires à la  distribution classique du courrier depuis la réforme de la distribution du courrier (suppression du J+1 et passage au J+3). Par ailleurs, la presse représente ainsi 22% du poids de la sacoche des facteurs, 8 % du volume du courrier et 4 % du chiffre d'affaires courrier de La Poste36.
 
 <!-- tableau id=p112-t166 pages=112 -->
-Tableau 15 : Objectifs fixés au groupe La Poste en matière d’acheminement
+- **Titre** : Tableau 15 : Objectifs fixés au groupe La Poste en matière d’acheminement
 
 | Type de produit | Objectifs de livraison |
 | --- | --- |
@@ -3945,9 +3808,9 @@ Tableau 15 : Objectifs fixés au groupe La Poste en matière d’acheminement
 | › Presse en J+2 | 92 % |
 | › Presse non urgente en J+4 | 95 % |
 | › Presse économique en J+7 | 95 % |
-<!-- /tableau -->
 
-Source : Mission, d’après le protocole d’accord entre la presse, La Poste et l’État portant réforme et programmation du service public de distribution de la presse papier abonnée pour les années 2022-2026. Note de lecture : 97 % des abonnés doivent recevoir leur quotidien dans un délai inférieur ou égal à un jour.
+- **Source** : Mission, d’après le protocole d’accord entre la presse, La Poste et l’État portant réforme et programmation du service public de distribution de la presse papier abonnée pour les années 2022-2026. Note de lecture : 97 % des abonnés doivent recevoir leur quotidien dans un délai inférieur ou égal à un jour.
+<!-- /tableau -->
 
 En complément de ces tarifs préférentiels, le secteur de la presse bénéficie d’autres aides directes et indirectes représentant un total de près de 400 M€ en 2023 (cf. encadré 3).
 
@@ -3973,10 +3836,9 @@ Ce secteur bénéficie également de sept dépenses fiscales représentant un to
 
 <!-- p. 113 -->
 <!-- entete-page: Annexe I 27 -->
-<!-- pied-page: - 27 - -->
 
 <!-- tableau id=p113-t096 pages=113 -->
-Tableau 16 : Dépenses fiscales en faveur de la presse
+- **Titre** : Tableau 16 : Dépenses fiscales en faveur de la presse
 
 | Numéro fiscal - Type de dépenses | Réalisation 2022 (en M€) | Prévision 2023 (en M€) | Prévision 2024 (en M€) |
 | --- | --- | --- | --- |
@@ -3988,9 +3850,9 @@ Tableau 16 : Dépenses fiscales en faveur de la presse
 | 320131 – Réduction d’impôt pour souscription au capital des sociétés de presse | < 0,5 | < 0,5 | < 0,5 |
 | 110263 – Réduction d'impôt accordée au titre des souscriptions en numéraire au capital d'entreprises de presse | - | - | - |
 | Total | 83 | 72 | 69 |
-<!-- /tableau -->
 
-Source : Mission, d’après voies et moyens tome II du PLF 2024. Note : Les montants tiennent compte, pour les dépenses fiscales en matière de TVA, de la seule incidence de ces dispositifs sur la part des recettes nettes de TVA restant à l’État, c’est-à-dire diminuées des recettes de TVA transférées aux collectivités territoriales et organismes de sécurité sociale.
+- **Source** : Mission, d’après voies et moyens tome II du PLF 2024. Note : Les montants tiennent compte, pour les dépenses fiscales en matière de TVA, de la seule incidence de ces dispositifs sur la part des recettes nettes de TVA restant à l’État, c’est-à-dire diminuées des recettes de TVA transférées aux collectivités territoriales et organismes de sécurité sociale.
+<!-- /tableau -->
 
 ###### 2.1.2.2. Le groupe La Poste distribue près de 30 % de la presse écrite par abonnement dont 24 % dans le cadre de sa mission de transport et de distribution
 
@@ -4002,7 +3864,6 @@ Hormis pour la presse gratuite, la diffusion de la presse imprimée se réalise 
 
 <!-- p. 114 -->
 <!-- entete-page: 28 Graphique 9 : Répartition des canaux de distribution de la presse écrite en 2023 (en %) Annexe I -->
-<!-- pied-page: - 28 - -->
 
 32 %
 
@@ -4052,7 +3913,6 @@ Source : Mission, d’après les données issues de l’Observatoire du courrier
 
 <!-- p. 115 -->
 <!-- entete-page: Annexe I 29 -->
-<!-- pied-page: - 29 - -->
 
 Le groupe La Poste assure le postage de la presse :
 
@@ -4096,7 +3956,6 @@ Source : Mission, d’après les données fournies par la DGE.
 
 <!-- p. 116 -->
 <!-- entete-page: 30 Encadré 4 : La CPPAP Annexe I -->
-<!-- pied-page: - 30 - -->
 
 La Commission paritaire des publications et agences de presse (CPPAP) est une instance dont les missions, l’organisation et la composition sont prévues par le décret n°97-1065 du 20 novembre 1997.  Son rôle est de :
 
@@ -4105,7 +3964,7 @@ La Commission paritaire des publications et agences de presse (CPPAP) est une in
 - reconnaître la qualité de services de presse en ligne. L’instance est composée de représentants de l’État et de professionnels de la presse. Pour le premier point, l’avis favorable de la CPPAP donne lieu à la délivrance d’un certificat et d’un numéro d’inscription, valable pour une durée limitée qui ne peut excéder 5 ans et renouvelable sur demande expresse. Cette certification ouvre le droit au taux de TVA à 2,1 % et à bénéficier des tarifs de la mission de transport et distribution postale. Dans le cas contraire, le titre de presse se voit appliquer un taux de TVA de 20 % et les tarifs du SUP.
 
 <!-- tableau id=p116-t317 pages=116 -->
-Tableau 17 : Répartition des publications inscrites à la CPPAP par typologie
+- **Titre** : Tableau 17 : Répartition des publications inscrites à la CPPAP par typologie
 
 | Typologie | Nombre de publications |
 | --- | --- |
@@ -4118,9 +3977,9 @@ Tableau 17 : Répartition des publications inscrites à la CPPAP par typologie
 | Presse dérogatoire | 980 |
 | Presse étrangère | 414 |
 | TOTAL | 6 050 |
-<!-- /tableau -->
 
-Source : Rapport d’activité de la CPPAP.
+- **Source** : Rapport d’activité de la CPPAP.
+<!-- /tableau -->
 
 La CPPAP est également compétente pour se prononcer sur la qualification de presse d’IPG. L’article D.19-2 du code des postes et des communications électroniques (CPCE) définit trois critères cumulatifs pour caractériser la notion d’IPG :
 
@@ -4140,7 +3999,6 @@ En 2022, le déficit net pour le groupe La Poste s’est élevé à 254 M€ con
 
 <!-- p. 117 -->
 <!-- entete-page: Tableau 18 : Evolution des couts de la mission de service public de distribution de la presse entre 2008 et 2022 (en M€) Annexe I 31 -->
-<!-- pied-page: - 31 - -->
 
 <!-- tableau id=p117-t101 pages=117 -->
 |  | Coûts attribuables (A) | Chiffre d’affaires éditeurs (B) | Déficit commercial (C)=(B)+(A) | Compensation budgétaire (D) | Déficit net (C)+(D) |
@@ -4160,9 +4018,9 @@ En 2022, le déficit net pour le groupe La Poste s’est élevé à 254 M€ con
 | › annuel composé sur la | -4,5 % | -5,4 % | -3,7 % | -8,8 % |  |
 | › période |  |  |  |  | -0,9 % |
 | 2012-2022 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Mission, d’après la réponse à la question n°203 du questionnaire sur le PLF 2024 de la commission des affaires économiques du Sénat.
+- **Source** : Mission, d’après la réponse à la question n°203 du questionnaire sur le PLF 2024 de la commission des affaires économiques du Sénat.
+<!-- /tableau -->
 
 Depuis 1991, l’État verse une compensation au groupe La Poste pour le transport et la distribution postal de la presse. Le contrat de plan entre l’État et le groupe La Poste pour la période 1991-1994 explicitait les modalités de cette compensation. Elle avait été définie à deux milliards de francs pour l’année 1992 sur un coût total évalué à cinq milliards de francs38, soit environ 500 millions d’euros sur total de 1 250 millions d’euros39.
 
@@ -4180,7 +4038,6 @@ Suite à la réforme entrée en vigueur au 1er janvier 2023, la compensation du 
 
 <!-- p. 118 -->
 <!-- entete-page: 32 Graphique 12 : Trajectoire de la compensation versée par l’État français au groupe La Poste au titre de la mission « distribution de la presse » entre 2018 et 2026 (en M€) Annexe I -->
-<!-- pied-page: - 32 - -->
 
 140
 
@@ -4222,7 +4079,6 @@ La loi n° 2010-123 du 9 février 2010 relative à l'entreprise publique La Post
 
 <!-- p. 119 -->
 <!-- entete-page: Annexe I 33 -->
-<!-- pied-page: - 33 - -->
 
 Ainsi, La Poste doit respecter les trois règles cumulatives suivantes :
 
@@ -4243,16 +4099,16 @@ La mission d’accessibilité au titre du SUP est représentée dans un réseau 
 Tableau 19 : Evolution du nombre de points de contact du réseau du groupe La
 
 <!-- tableau id=p119-t540 pages=119 -->
-Poste (2018-2022)
+- **Titre** : Poste (2018-2022)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Réseau accessible | 7 589 | 7 569 | 6 622 | 6 582 | 6 696 |
 | Réseau complémentaire | 9 494 | 9 451 | 10 739 | 10 439 | 10 477 |
 | Nombre de points | 17 083 | 17 020 | 17 001 | 17 021 | 17 173 |
-<!-- /tableau -->
 
-Note de lecture : La méthode de modélisation a été modifiée en 2021 conduisant à transférer 911 points de contact du périmètre du réseau accessible vers le réseau complémentaire | Source : ARCEP, d’après données du groupe La Poste.
+- **Lecture** : La méthode de modélisation a été modifiée en 2021 conduisant à transférer 911 points de contact du périmètre du réseau accessible vers le réseau complémentaire | Source : ARCEP, d’après données du groupe La Poste.
+<!-- /tableau -->
 
 Deux types de mode de gestion co-existent dans le réseau des points de contact.
 
@@ -4264,12 +4120,11 @@ Deux types de mode de gestion co-existent dans le réseau des points de contact.
 
 <!-- p. 120 -->
 <!-- entete-page: 34 Annexe I -->
-<!-- pied-page: - 34 - -->
 
 Les bureaux gérés en propre par le groupe La Poste proposent l’ensemble des opérations, produits ou services des trois activités principales du groupe (courrier, colis et banque). Au 30 juin 2022, il y avait 7 158 bureaux en propre : 5 246 relevant du réseau accessible (SUP) et 1 912 relevant du réseau complémentaire. Le nombre de bureaux en propre est en constante diminution du fait de leur transformation en points partenaires (cf. tableau 20).
 
 <!-- tableau id=p120-t172 pages=120 -->
-Tableau 20 : Données relatives à la taille du réseau de points de contact
+- **Titre** : Tableau 20 : Données relatives à la taille du réseau de points de contact
 
 | Type de point | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -4279,9 +4134,9 @@ Tableau 20 : Données relatives à la taille du réseau de points de contact
 | dont points partenaires | 8 793 | 9 072 | 9 319 | 9 525 | 10 015 |
 | La Poste Agence Communale | 6 054 | 6 184 | 6 337 | 6 441 | 6 832 |
 | La Poste Relais | 2 739 | 2 888 | 2 982 | 3 084 | 3 183 |
-<!-- /tableau -->
 
-Source : Mission, d’après données ARCEP.
+- **Source** : Mission, d’après données ARCEP.
+<!-- /tableau -->
 
 Le réseau complémentaire se caractérise par une proportion plus importante de points partenaires qu’au sein du réseau accessible. En effet, seulement 18 % des points de contact du réseau complémentaire sont des bureaux en propre contre 78 % dans le réseau accessible.
 
@@ -4325,7 +4180,6 @@ Les bureaux gérés en partenariat permettent d’accéder à un nombre restrein
 
 <!-- p. 121 -->
 <!-- entete-page: Annexe I 35 -->
-<!-- pied-page: - 35 - -->
 
 - les points « La Poste Agence Communale » sont gérés par les mairies ou les intercommunalités. Ces points de contact proposent l’essentiel des services du groupe La Poste, en particulier le retrait d’espèces pour les clients de La Banque Postale ;
 
@@ -4337,7 +4191,6 @@ Source : ARCEP, d’après les données du groupe La Poste.
 
 <!-- p. 122 -->
 <!-- entete-page: 36 Graphique 15 : Cartographie des points de contact postaux du réseau dit complémentaire en 2022 en France métropolitaine Annexe I -->
-<!-- pied-page: - 36 - -->
 
 Source : ARCEP, d’après les données du groupe La Poste.
 
@@ -4349,7 +4202,6 @@ Source : ARCEP, d’après les données du groupe La Poste.
 
 <!-- p. 123 -->
 <!-- entete-page: Annexe I 37 -->
-<!-- pied-page: - 37 - -->
 
 ###### 2.1.3.3. La compensation de l’État à la mission aménagement du territoire est financée par un fonds postal national de péréquation territoriale doté de 177 M€ maximum sur la période 2023-2025
 
@@ -4370,7 +4222,7 @@ Les ressources du fonds sont d’un montant maximal de 177 M€ par an composé 
 Tableau 21 : Evolution du mode de financement du fonds de péréquation territoriale entre
 
 <!-- tableau id=p123-t597 pages=123 -->
-2018 et 2027
+- **Titre** : 2018 et 2027
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4379,13 +4231,12 @@ Tableau 21 : Evolution du mode de financement du fonds de péréquation territor
 | dont compensation budgétaire | 0 | 0 | 0 | 73 | 74 | 105 | 140 | 140 | 140 | 140 |
 | Financement par le groupe La Poste | 60 | 60 | 164 | 174 | 178 | N.D. | 156 | 146 | 136 | 120 |
 | Total | 231 | 231 | 325 | 348 | 348 | N.D. | 330 | 330 | 330 | 330 |
-<!-- /tableau -->
 
-Source : Mission, d’après la réponse à la question n°36 du questionnaire sur le PLF 2024 de la commission des affaires économiques du Sénat et des données fournies par la DGE.
+- **Source** : Mission, d’après la réponse à la question n°36 du questionnaire sur le PLF 2024 de la commission des affaires économiques du Sénat et des données fournies par la DGE.
+<!-- /tableau -->
 
 <!-- p. 124 -->
 <!-- entete-page: 38 Encadré 6 : La modification du financement du fonds postal national de péréquation suite à la suppression de la CVAE Annexe I -->
-<!-- pied-page: - 38 - -->
 
 Jusqu’en 2021, le fonds était financé à 80 % par un abattement sur la cotisation sur la valeur ajoutée des entreprises (CVAE) et à 20 % par des abattements sur la taxe foncière et les contributions économiques territoriales dues par La Poste. Le taux des abattements était arrêté chaque année par décret.
 
@@ -4420,7 +4271,6 @@ La Poste Agence Intercommunale ;
 
 <!-- p. 125 -->
 <!-- entete-page: Annexe I 39 -->
-<!-- pied-page: - 39 - -->
 
 ###### 2.1.4. La mission d’accessibilité bancaire (MAB) participe à la domiciliation bancaire des personnes les plus vulnérables
 
@@ -4455,7 +4305,6 @@ Toutefois, le titulaire d’un livret A ne dispose pas de moyens de paiement (ch
 
 <!-- p. 126 -->
 <!-- entete-page: 40 Tableau 22 : Historique du nombre de clients MAB et des entrées/sorties entre 2018 et 2022 Annexe I -->
-<!-- pied-page: - 40 - -->
 
 <!-- tableau id=p126-t089 pages=126 -->
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
@@ -4464,9 +4313,9 @@ Toutefois, le titulaire d’un livret A ne dispose pas de moyens de paiement (ch
 | Clients MAB relevant du périmètre de compensation | 1 231 522 | 1 162 339 | 1 052 279 | 1 039 869 | 984 533 |
 | Entrées | 653 724 | 643 737 -681 039 urnies par la direction | 593 868 -721 938 générale du Tréso | 673 100 | 654 346 |
 | Sorties | 653 724 -643 100 s données | 643 737 -681 039 fournies par la direction | 593 868 -721 938 générale du Tréso | -645 027 | -669 507 |
-<!-- /tableau -->
 
-Source : Mission, d’après les données fournies par la direction générale du Trésor.
+- **Source** : Mission, d’après les données fournies par la direction générale du Trésor.
+<!-- /tableau -->
 
 Le contrat d’entreprise signé entre l’État et le groupe La Poste prévoit un accompagnement en, guichet des personnes relevant de la MAB, sous la forme de prestations de dépôts, de remise et de consultation au guichet. Selon le groupe La Poste, l’accompagnement se matérialise par 75 % de conseillers supplémentaires par rapport à l’accompagnement mis en place pour les titulaires d’un compte courant.
 
@@ -4481,7 +4330,7 @@ Le coût de la MAB est calculé par un modèle contrefactuel reposant sur les hy
 - la banque serait amener à supprimer ou modifier certains services non rentables. Les économies liées à la suppression ou à la modification des services non rentables sont considérées comme égales au surcoût engendré par la mission de service public. Comme pour la mission d’aménagement du territoire, le groupe La Poste ne dispose pas de compte de résultat spécifique pour cette mission de service public. Cette absence fait l’objet d’une récente recommandation de la Cour des comptes47.
 
 <!-- tableau id=p126-t553 pages=126 -->
-Tableau 23 : Décomposition du coût de la MAB en 2022
+- **Titre** : Tableau 23 : Décomposition du coût de la MAB en 2022
 
 | Hypothèses du contrefactuel | Cout 2022 (en M€) |
 | --- | --- |
@@ -4502,16 +4351,15 @@ Tableau 23 : Décomposition du coût de la MAB en 2022
 
 <!-- p. 127 -->
 <!-- entete-page: Annexe I 41 -->
-<!-- pied-page: - 41 - -->
 
 <!-- tableau id=p127-t071 pages=127 -->
 | Hypothèses du contrefactuel | (en M€) |
 | --- | --- |
 | Impacts de l’arrêt des services MAB sur les coûts indirects et gain sur le traitement informatique | 30 |
 | Coût total de la mission | 392 |
-<!-- /tableau -->
 
-Source : Mission, d’après les données fournies par la direction générale du Trésor. Note : Les coûts négatifs indiquent les investissements nécessaires en cas de suppression de la MAB. A titre d’exemple, la ligne extension à de nouveaux DAB-GAB correspond à l’extension du parc d’automates pour compenser la suppression du service au guichet.
+- **Source** : Mission, d’après les données fournies par la direction générale du Trésor. Note : Les coûts négatifs indiquent les investissements nécessaires en cas de suppression de la MAB. A titre d’exemple, la ligne extension à de nouveaux DAB-GAB correspond à l’extension du parc d’automates pour compenser la suppression du service au guichet.
+<!-- /tableau -->
 
 Fin 2022, pour la clientèle des particuliers, près de 50 % des Livrets A de La Banque Postale, soit environ 6,9 millions de comptes, avaient un encours inférieur ou égal à 150 euros. Ces livrets, qui représentent 0,2 % des encours, totalisaient 45,4 % des opérations effectuées sur les livrets A ouverts à la banque postale.
 
@@ -4522,16 +4370,16 @@ La compensation versée au groupe La Poste au titre de la MAB a été fixée pou
 Jusqu’en 2022, en contrepartie de la mise en œuvre de cette mission de service public, le groupe La Poste était destinataire d’une compensation de l’État prélevée sur le fonds d’épargne, sur lequel sont centralisés les dépôts des livrets A.
 
 <!-- tableau id=p127-t434 pages=127 -->
-Tableau 24 : Coûts des livrets A relevant de la MAB entre 2018 et 2022 (en M€)
+- **Titre** : Tableau 24 : Coûts des livrets A relevant de la MAB entre 2018 et 2022 (en M€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Coût net avant compensation | -337 | -406 | -386 | -379 | -394 |
 | Compensation | 320 | 350 | 330 | 338 | 321 |
 | Déficit net | -18 | -56 | -56 | -41 | -73 |
-<!-- /tableau -->
 
-Source : Mission, d’après les données du groupe La Poste.
+- **Source** : Mission, d’après les données du groupe La Poste.
+<!-- /tableau -->
 
 L’article 184 de la loi n°2022-1726 du 30 décembre 2022 de finances pour 2023 a modifié l’article L221-6 du code de monétaire et financier pour faire évoluer le financement de la MAB.
 
@@ -4539,7 +4387,6 @@ La MAB est financée directement par le budget général de l’État. La compen
 
 <!-- p. 128 -->
 <!-- entete-page: 42 Graphique 17 : Montant de la compensation à La Banque Postale fixée pour la mission d’accessibilité bancaire entre 2023 et 2026 (en M€) Annexe I -->
-<!-- pied-page: - 42 - -->
 
 350
 
@@ -4575,7 +4422,6 @@ Le groupe La Poste est une société anonyme depuis la loi n° 2010-123 du 9 fé
 
 <!-- p. 129 -->
 <!-- entete-page: Graphique 18 : Actionnariat du groupe La Poste Annexe I 43 -->
-<!-- pied-page: - 43 - -->
 
 34%
 
@@ -4633,14 +4479,13 @@ Source : Mission, d’après des données fournies par le groupe La Poste.
 
 <!-- p. 130 -->
 <!-- entete-page: 44 Annexe I -->
-<!-- pied-page: - 44 - -->
 
 Le chiffre d’affaires du groupe La Poste s’élevait à 35 392 M€ en 2022, en augmentation de 2,3 % par rapport à 2021. Cette croissance est essentiellement portée par la branche Geopost / DPDgroup, opérant principalement à l’international.
 
 Tableau 25 : Répartition du chiffre d’affaires et du résultat d’exploitation par branche du
 
 <!-- tableau id=p130-t151 pages=130 -->
-groupe La Poste entre 2021 et 2022
+- **Titre** : groupe La Poste entre 2021 et 2022
 
 | Branches | Résultat d’exploitation › 2021 › (en M€) | Résultat d’exploitation › 2022 › (en M€) | Résultat d’exploitation › Evolution (en %) | Chiffre d’affaires › 2021 (en M€) | Chiffre d’affaires › 2022 › (en M€) | Chiffre d’affaires › Evolution › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4663,7 +4508,7 @@ Les capitaux propres du groupe s’élèvent à 17 546 M€ diminuant de 3 386 M
 En conséquence de ces mouvements, le ratio dette nette sur capitaux propres est de 58 % en 2022, en hausse de 9 points par rapport à la situation 2021.
 
 <!-- tableau id=p130-t456 pages=130 -->
-Tableau 26 : Eléments d’appréciation de la structure financière du groupe
+- **Titre** : Tableau 26 : Eléments d’appréciation de la structure financière du groupe
 
 | Eléments | 2021 | 2022 | Evolution |
 | --- | --- | --- | --- |
@@ -4677,7 +4522,7 @@ Le groupe la Poste possède les meilleures notations financières parmi la séle
 Source : Mission, d’après les résultats 2022 du groupe La Poste
 
 <!-- tableau id=p130-t629 pages=130-131 -->
-Tableau 27 : Comparaison des notations de crédit émises par les Fitch Ratings et Standard & Poor’s pour une sélection de groupes postaux européens à date de décembre 2023
+- **Titre** : Tableau 27 : Comparaison des notations de crédit émises par les Fitch Ratings et Standard & Poor’s pour une sélection de groupes postaux européens à date de décembre 2023
 
 | Entreprise | Notation long terme | Notation long terme |
 | --- | --- | --- |
@@ -4692,11 +4537,9 @@ Tableau 27 : Comparaison des notations de crédit émises par les Fitch Ratings 
 
 <!-- p. 131 -->
 <!-- entete-page: Annexe I 45 -->
-<!-- pied-page: - 45 - -->
 
 <!-- p. 130 -->
 <!-- entete-page: 44 Annexe I -->
-<!-- pied-page: - 44 - -->
 
 [^50]: 50 Cette catégorie comprend les activités de La Poste Immobilier, des couts liées aux supports des structures (coûts du siège, des directions et des services mutualisés et de la gestion de la flotte de véhicules) ainsi qu’une partie des coûts des missions de service universel postal et d’aménagement du territoire, les charges liées aux dispositifs de fin de carrière transverses au groupe, ainsi qu’une part de la dotation versée au titre de la compensation du service universel postale.
 
@@ -4704,7 +4547,6 @@ Tableau 27 : Comparaison des notations de crédit émises par les Fitch Ratings 
 
 <!-- p. 131 -->
 <!-- entete-page: Annexe I 45 -->
-<!-- pied-page: - 45 - -->
 
 Source : Mission, d’après les notations produites par agences de notation sélectionnées.
 
@@ -4772,7 +4614,6 @@ Par la suite, la compensation du SUP de 520 M€ a permis de résorber en partie
 
 <!-- p. 132 -->
 <!-- entete-page: 46 Graphique 21 : Part du déficit supporté sur le chiffre d’affaires du groupe La Poste entre 2017 et 2022 (en %) Annexe I -->
-<!-- pied-page: - 46 - -->
 
 4,5%
 
@@ -4830,7 +4671,6 @@ Néanmoins, d’après une note de septembre 2023 de la direction générale des
 
 <!-- p. 133 -->
 <!-- entete-page: Annexe I 47 -->
-<!-- pied-page: - 47 - -->
 
 ###### 2.3.1.2. La mission de transport postal de la presse a été transformé en 2021 pour favoriser le portage et diminuer ainsi les charges reposant sur le groupe La Poste au titre du transport posté
 
@@ -4851,16 +4691,16 @@ La réforme contient deux ajustements majeurs :
 Tableau 28 : Comparaison des tarifs de presse entre le tarif unique issu de la réforme et le tarif
 
 <!-- tableau id=p133-t425 pages=133 -->
-du SUP dit « Publissimo »
+- **Titre** : du SUP dit « Publissimo »
 
 | Type de tarif | Urgent J+1 (en €) | Non urgent J+4 (en €) | Economique J+7 (en €) |
 | --- | --- | --- | --- |
 | Tarif unique | 1,15 | 0,89 | 0,85 |
 | Tarif du SUP « Publissimo » dit intégral | 1,77 | 1,43 | 1,03 |
 | Différence entre les deux tarifs (en %) | 53,9% | 60,7% | 21,2% |
-<!-- /tableau -->
 
-Source : Mission, d’après le simulateur tarifaire Presse du groupe La Poste. Note : Le produit sélectionné par la mission est le même pour les deux tarifs. Il s’agit de la liasse directe quartier lettre standard sans option de dépôt de 500 grammes pour une quantité égal à un objet.
+- **Source** : Mission, d’après le simulateur tarifaire Presse du groupe La Poste. Note : Le produit sélectionné par la mission est le même pour les deux tarifs. Il s’agit de la liasse directe quartier lettre standard sans option de dépôt de 500 grammes pour une quantité égal à un objet.
+<!-- /tableau -->
 
 (ii) la revue du système d’aides aux éditeurs pour compenser l’augmentation des coûts de distribution due à l’alignement des tarifs sur le plus élevé des trois tarifs. Deux aides directes ont été créés :
 
@@ -4876,7 +4716,6 @@ Source : Mission, d’après le simulateur tarifaire Presse du groupe La Poste. 
 
 <!-- p. 134 -->
 <!-- entete-page: 48 Annexe I -->
-<!-- pied-page: - 48 - -->
 
 - une aide à l’exemplaire « porté » par les éditeurs de presse ou une société de portage. Elle est calculée de sorte à créer une incitation pour les titres à recourir au portage.
 
@@ -4896,7 +4735,6 @@ En conclusion, il semble nécessaire d’évaluer les missions de service public
 
 <!-- p. 135 -->
 <!-- entete-page: Annexe I 49 -->
-<!-- pied-page: - 49 - -->
 
 ###### 3. En tant que « préposé de l’administration » pour la vente de tabac, les débitants bénéficient d’engagements financiers de la part de l’État cadrés par des protocoles d’accord pluriannuels
 
@@ -4913,7 +4751,7 @@ Le réseau des buralistes se distingue par la diversité des activités existant
 Tableau 29 : Ventilation par secteur d’activités des entreprises ayant reçu une livraison de
 
 <!-- tableau id=p135-t413 pages=135 -->
-tabac en 2019
+- **Titre** : tabac en 2019
 
 | Secteur d’activité | En part d’unités légales | En part de la commission tabac |
 | --- | --- | --- |
@@ -4924,9 +4762,9 @@ tabac en 2019
 | ›› Commerces d’alimentation générale | 4 % | 1 % |
 | ›› Autres | 4 % | 5 % |
 | Total | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Mission, d’après rapport de l’IGF de 2022.
+- **Source** : Mission, d’après rapport de l’IGF de 2022.
+<!-- /tableau -->
 
 Cependant, la principale source de valeur ajoutée (VA) demeure la vente de tabac. La part de la VA due au tabac60 dans la VA totale des débits de tabac est de 63 % en 2021.
 
@@ -4938,7 +4776,6 @@ Cependant, la principale source de valeur ajoutée (VA) demeure la vente de taba
 
 <!-- p. 136 -->
 <!-- entete-page: 50 Annexe I -->
-<!-- pied-page: - 50 - -->
 
 Cette part est en augmentation depuis 2011 où elle était de 46 %, soit une hausse de 17 points en 10 ans. Cette hausse est observée pour tous les secteurs d’activité. Néanmoins, la part de VA due au tabac est variable selon l’activité principale du débitant de tabac. Elle fluctue entre 43 % pour les commerces de détail de journaux et papeterie à 69 % pour les commerces de détail de produit à base de tabac.
 
@@ -4972,7 +4809,6 @@ Les activités de vente de tabac sont également associées à deux autres activ
 
 <!-- p. 137 -->
 <!-- entete-page: Graphique 23 : Part des principales commissions dans la valeur ajoutée totale des débits Annexe I 51 -->
-<!-- pied-page: - 51 - -->
 
 90%
 
@@ -5011,19 +4847,18 @@ D’autres produits annexes s’ajoutent dans l’offre des buralistes. Ils rass
 Tableau 30 : Exemples d’activités autres que la vente de tabac, et de presse, la restauration et
 
 <!-- tableau id=p137-t452 pages=137 -->
-l’hébergement pouvant être exercées par les buralistes
+- **Titre** : l’hébergement pouvant être exercées par les buralistes
 
 | Type | Activités |
 | --- | --- |
 | Activités de service public | - Points de ventes agrées par la DGFiP ;<br>- Vente de timbres fiscaux ;<br>- Paiement de proximité : paiement chez un buraliste du montant d’un impôt ou d’une taxe locale, d’amendes majorées, de factures émises par des services publics locaux (stationnement, crèche, cantine, santé…). |
 | › Activités commerciales | - produits de vapotage ;<br>- produits de loisir ;<br>- produits et services liés à la téléphonie ;<br>- snacking ;<br>- services bancaires ;<br>- cartouche de fusil ;<br>- services postaux ;<br>- services colis. |
-<!-- /tableau -->
 
-Source : Mission, d’après le rapport de l’IGF « Préparation de la suite du protocole avec la Confédération des buralistes ».
+- **Source** : Mission, d’après le rapport de l’IGF « Préparation de la suite du protocole avec la Confédération des buralistes ».
+<!-- /tableau -->
 
 <!-- p. 138 -->
 <!-- entete-page: 52 Annexe I -->
-<!-- pied-page: - 52 - -->
 
 ###### 3.1.2. La situation financière des buralistes apparaît plus favorable que celle de l’ensemble du secteur du commerce de détail
 
@@ -5069,7 +4904,6 @@ Néanmoins, l’écart de revenus s’est réduit de 5 points entre 2021 et 2022
 
 <!-- p. 139 -->
 <!-- entete-page: Graphique 25 : Décomposition prix-volume de l'évolution de la somme des remises nettes des débitants de tabac entre 2005 et 2023 Annexe I 53 -->
-<!-- pied-page: - 53 - -->
 
 20%
 
@@ -5189,7 +5023,6 @@ Source : Mission, d’après données DGDDI de livraisons de tabac, base de donn
 
 <!-- p. 140 -->
 <!-- entete-page: 54 Annexe I -->
-<!-- pied-page: - 54 - -->
 
 La rémunération moyenne des buralistes masque également une hétérogénéité selon la localisation des débits. En 2022, la rémunération moyenne, toutes activités confondues et aides comprises, des débitants de l’aire urbaine de Paris était de 85 000 € en moyenne annuelle contre 40 000 € pour les débitants exerçant dans des communes isolées.
 
@@ -5243,7 +5076,6 @@ Ces aides au fonctionnement et à l’investissement figurent dans des contrats 
 
 <!-- p. 141 -->
 <!-- entete-page: Encadré 9 : Le protocole 2023-2027 Annexe I 55 -->
-<!-- pied-page: - 55 - -->
 
 Le protocole pour la période 2023-2027 a été signé le jeudi 19 janvier. Il prolonge sur cinq ans les aides aux buralistes pour un montant programmée de 301 M€, soit une baisse de 77 M€ par rapport à l’ancien protocole. Les aides au fonctionnement diminuent et sont désormais réservées aux plus petits débitants (CA tabac de moins de 400 k€). Les aides à la diversification sont en hausse de 50 M€ alors que l’aide à la sécurité voit son enveloppe diminuer de près de 45 M€. Outre les aides prévues par ce protocole, il indique également une hausse du taux de remise nette de 0,20 points entre 2023 et 2025, passant ainsi de 8,15 % à 8,35 %.
 
@@ -5255,9 +5087,9 @@ Le protocole pour la période 2023-2027 a été signé le jeudi 19 janvier. Il p
 | Sécurité | 119,5 | 23,9 | 75,0 15,0 |  | -44,5 -8,9 |
 | Indemnité de fin d'activité | 7,4 | 1,5 | 3,5 0,7 |  | -3,9 -0,8 |
 | Total | 378,1 | 75,6 | 301,3 60,3 |  | -76,8 -15,4 |
-<!-- /tableau -->
 
-Source : Mission, d’après les données fournies par la direction du budget.
+- **Source** : Mission, d’après les données fournies par la direction du budget.
+<!-- /tableau -->
 
 Entre 2016 et 2022, les aides ont représenté en moyenne 3 % de la rémunération annuelle des débitants, sur leur activité de vente de tabacs (cf. graphique 28).
 
@@ -5287,7 +5119,6 @@ Source : pôle Science des données de l’IGF.
 
 <!-- p. 142 -->
 <!-- entete-page: 56 Annexe I -->
-<!-- pied-page: - 56 - -->
 
 ###### 3.2.1. Le protocole d’accord 2023-2027 prévoit 24 M€ par an d’aides au fonctionnement s’ajoutant ainsi à une rémunération déjà plus favorable que le reste du commerce de détail
 
@@ -5300,7 +5131,7 @@ Les aides annuels au fonctionnement représentent 24 M€, soit 40 % de l’enve
 - un dispositif conjoncturel dit « filet de sécurité » (<1 M€ par an) est prévu en cas de baisse anormale du CA. Elle est égale à 1 % du CA tabac du débit au cours du semestre de l’année en cours et est plafonnée à 3 000 € par semestre. Pour bénéficier de cette aide, le CA tabac du débitant doit connaître entre le semestre de l’année N et le même semestre de l’année N-1, une baisse semestrielle de moins de 20 % par rapport à l’évolution annuelle du CA tabac national entre l’année N-1 et l’année N-2. L’aide est uniquement versée si le débitant est implanté dans une commune où le CA tabac de l’ensemble des débits suit la même évolution sur la période considérée.
 
 <!-- tableau id=p142-t463 pages=142 -->
-Tableau 32 : Synthèse des modalités concernant les aides au fonctionnement
+- **Titre** : Tableau 32 : Synthèse des modalités concernant les aides au fonctionnement
 
 |  | Conditions financières |  | Montant |
 | --- | --- | --- | --- |
@@ -5323,13 +5154,12 @@ Tableau 32 : Synthèse des modalités concernant les aides au fonctionnement
 | ››› Filet de |  |  | 3 000 € par |
 | ››› |  | Aucune |  |
 | ››› sécurité |  |  | semestre |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 <!-- p. 143 -->
 <!-- entete-page: Annexe I 57 -->
-<!-- pied-page: - 57 - -->
 
 ###### 3.2.2. Le protocole d’accord 2023-207 prévoit 35 M€ par an d’aides à l’investissement qui bénéficient principalement aux plus grands débitants (CA tabac > 400 k€)
 
@@ -5342,7 +5172,7 @@ Les aides à l’investissement représentent 35 M€, soit 58 % de l’envelopp
 S’agissant de l’aide à la sécurité, le nouveau protocole pour la période 2023-2027 ne restreint pas le dispositif pour les plus grands débitants mais abaisse le plafond à 10 000 €63. Le débitant peut donc désormais bénéficier de 20 000 € maximum en deux demandes de 10 000 € chacune sur une période de 5 ans plutôt que 15 000 € maximum en une demande sur une période de 4 ans (cf. tableau 34).
 
 <!-- tableau id=p143-t399 pages=143 -->
-Tableau 33 : Synthèse des changements entre l’ancien et le nouveau protocole d’accord
+- **Titre** : Tableau 33 : Synthèse des changements entre l’ancien et le nouveau protocole d’accord
 
 | Modalités | Protocole d’accord 2016-2021 | Protocole d’accord 2023-2027 |
 | --- | --- | --- |
@@ -5364,7 +5194,6 @@ Le rapport de l’IGF de 202264 a également relevé l’existence de pratiques 
 
 <!-- p. 144 -->
 <!-- entete-page: 58 Tableau 34 : Analyse des bénéficiaires de l’aide à la sécurité sur la période 2018-2021 Annexe I -->
-<!-- pied-page: - 58 - -->
 
 <!-- tableau id=p144-t089 pages=144 -->
 | Montant du CA tabac en 2022 | Nombre de bénéficiaires | Nombre total de débits | Part des débits bénéficiaires pour chaque tranche de CA | Part des débits bénéficiaires | Montant total de l’aide (k€) | Part du montant | Montant moyen perçu (en €) |
@@ -5376,29 +5205,28 @@ Le rapport de l’IGF de 202264 a également relevé l’existence de pratiques 
 | >1 000 k€ | 624 | 7 295 | 86% | 42% | 41 824 | 45 % | 6 693 |
 | Inconnues | 11 | N.A. | N.A. | 0% | 86 | 0 % | 7 859 |
 | Total | 14 892 | 23 471 | 63% | 100% | 92 001 | 100 % | 6 178 |
-<!-- /tableau -->
 
-Note de lecture :  CA s’entend ici par le CA tabac issu des livraisons annuelles de tabac. Source : Mission, d’après rapport IGF de 2022.
+- **Lecture** : CA s’entend ici par le CA tabac issu des livraisons annuelles de tabac. Source : Mission, d’après rapport IGF de 2022.
+<!-- /tableau -->
 
 S’agissant du fonds de transformation, le nouveau protocole d’accord pour la période 2023-2027 ne restreint pas l’accès à ce fonds pour les débitants dont le CA est supérieur à 500 000 €. Néanmoins, le taux de prise en charge est désormais relevé à 50 % des dépenses éligibles (contre 40 % dans le précèdent protocole) pour les débitants ayant un CA inférieur à 500 k€.
 
 <!-- tableau id=p144-t379 pages=144 -->
-Tableau 35 : Synthèse des changements entre l’ancien et le nouveau protocole d’accord
+- **Titre** : Tableau 35 : Synthèse des changements entre l’ancien et le nouveau protocole d’accord
 
 | Modalités › Débitants éligible | Ancien protocole d’accord › Ensemble des débitants | Nouveau protocole d’accord › Débits n'ayant pas déjà bénéficié du fonds de transformation. |
 | --- | --- | --- |
 | Montant maximum de l’aide | 33 000 € | 33 000 € |
 | › Taux de prise en charges des dépenses | - 30 % des dépenses pour les débits ayant un CA tabac N-1 supérieur à 500 k€ ;<br>- 40 % pour les débits ayant un CA tabac N-1 inférieur à 500 k€. | - 30 % des dépenses pour les débits ayant un CA tabac N-1 supérieur à 500 k€ ;<br>- 50 % pour les débits ayant un CA tabac N-1 inférieur à 500 k€. |
 | › Plafond de l’enveloppe totale | 20 M€ dont 0,5 M€ à la Confédération des buralistes | 20 M€ dont 0,5 M€ à la Confédération des buralistes |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Une analyse des bénéficiaires de l’aide à la transformation sur la période allant de 2019 à 2022 montre que cette aide bénéficie principalement aux plus grands débitants (cf. tableau 37). Les débitants ayant un CA tabac de plus de 1 000 k€ représentent 31 % des bénéficiaires et 55 % du montant total de l’aide sur cette période contre 18 % des bénéficiaires et 1 % du montant total pour les débitants ayant un CA tabac de moins de 250 k€
 
 <!-- p. 145 -->
 <!-- entete-page: Tableau 36 : Analyse des bénéficiaires de l’aide à la transformation sur la période 2019-2022 Annexe I 59 -->
-<!-- pied-page: - 59 - -->
 
 <!-- tableau id=p145-t089 pages=145 -->
 | Montant du CA tabac en 2022 | Nombre de bénéficiaires | Nombre total de débits | Part des débits bénéficiaires pour chaque tranche de CA | Part des débits bénéficiaires | Montant total (k€) | Part du montant | Montant moyen perçu (en €) |
@@ -5410,9 +5238,9 @@ Une analyse des bénéficiaires de l’aide à la transformation sur la période
 | >1 000 k€ | 923 | 7 295 | 13 % | 31 % | 19 409 | 55 % | 21 029 |
 | Inconnues | 356 | N.A. | N.A. | 0 % | 6 687 | 19 % | 18 505 |
 | Total | 1 787 | 23 471 | 8 % | 100 % | 35 197 | 100 % | 19 696 |
-<!-- /tableau -->
 
-Note de lecture :  CA s’entend ici par le CA tabac issu des livraisons annuelles de tabac. Source : Mission, d’après rapport IGF 2022.
+- **Lecture** : CA s’entend ici par le CA tabac issu des livraisons annuelles de tabac. Source : Mission, d’après rapport IGF 2022.
+<!-- /tableau -->
 
 Comme indiqué dans la partie 1 infra, la part de la VA due au tabac dans la VA totale des débits de tabac est en augmentation depuis 2011. La création du fonds de transformation ne semble pas avoir eu l’effet escompté.
 
@@ -5438,7 +5266,6 @@ Le nombre de demandeurs a baissé de 95 % pour l’IFA classique et de 75 % pour
 
 <!-- p. 146 -->
 <!-- entete-page: 60 Tableau 37 : Nombres de demandeurs de l’IFA Annexe I -->
-<!-- pied-page: - 60 - -->
 
 <!-- tableau id=p146-t089 pages=146 -->
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
@@ -5446,9 +5273,9 @@ Le nombre de demandeurs a baissé de 95 % pour l’IFA classique et de 75 % pour
 | Classique | 57 | 56 | 50 | 71 | 75 | 60 | 59 | 22 | 41 | 24 | 16 | 3 |
 | Rurale | 16 | 26 | 14 | 29 | 39 | 33 | 26 | 23 | 17 | 24 | 7 | 4 |
 | Total | 73 | 82 | 64 | 100 | 114 | 93 | 85 | 45 | 58 | 48 | 23 | 7 |
-<!-- /tableau -->
 
-Source : Mission, d’après rapport IGF de 2022.
+- **Source** : Mission, d’après rapport IGF de 2022.
+<!-- /tableau -->
 
 ###### 3.3. Une suppression des aides au fonctionnement versées aux buralistes et une limitation des aides à la transformation aux débits les plus fragiles pourrait dégager 50 M€ environ
 
@@ -5489,7 +5316,6 @@ Les conclusions du rapport annuel 2017 de la Cour des Comptes préconisent de su
 
 <!-- p. 149 -->
 <!-- entete-page: 1 Annexe II -->
-<!-- pied-page: - 1 - -->
 
 Les aides aux entreprises considérées dans cette annexe regroupent l’ensemble des dispositifs de soutien relevant des politiques de l’énergie, des transports et de la transition écologique et solidaire, à l’exception des dispositifs conjoncturels.
 
@@ -5500,7 +5326,7 @@ Ces dépenses représentent un total de 17,6 milliards d’euros (Md€) de dép
 - 3,4 Md€ de dépenses fiscales, principalement composées de tarifs réduits d’accises sur le gazole, l’électricité et le gaz naturel.
 
 <!-- tableau id=p149-t245 pages=149 -->
-Tableau 1 : Synthèse des aides budgétaires et fiscales considérées dans l’annexe
+- **Titre** : Tableau 1 : Synthèse des aides budgétaires et fiscales considérées dans l’annexe
 
 | Crédits consommés en 2022 (en M€) | Dépenses budgétaires | Dépenses fiscales | Total |
 | --- | --- | --- | --- |
@@ -5537,13 +5363,12 @@ Tableau 1 : Synthèse des aides budgétaires et fiscales considérées dans l’
 | Autres | 0 | 21 | 21 |
 | Autres dispositifs | 291 | 274 | 565 |
 | Total général | 14 251 | 3 362 | 17 613 |
-<!-- /tableau -->
 
-Source : Mission d’après les rapports annuels de performance des programmes 181 « Prévention des risques », 174 « Énergie, climat et après-mines », 203 « Infrastructures et services de transport » et 345 « Service public de l’énergie » pour l’exercice 2022 ; annexe « Voies et moyens – tome II » du projet de loi de finances pour 2024.
+- **Source** : Mission d’après les rapports annuels de performance des programmes 181 « Prévention des risques », 174 « Énergie, climat et après-mines », 203 « Infrastructures et services de transport » et 345 « Service public de l’énergie » pour l’exercice 2022 ; annexe « Voies et moyens – tome II » du projet de loi de finances pour 2024.
+<!-- /tableau -->
 
 <!-- p. 150 -->
 <!-- entete-page: Annexe II 2 -->
-<!-- pied-page: - 2 - -->
 
 ###### 1. Aides budgétaires (14,2 Md€ en 2022)
 
@@ -5577,7 +5402,6 @@ Sur la période 2012-2022, les CSPE ont systématiquement été positives, entra
 
 <!-- p. 151 -->
 <!-- entete-page: 3 Annexe II -->
-<!-- pied-page: - 3 - -->
 
 En 2022, la somme des CSPE reste globalement positive (et donc continue de représenter une dépense pour l’État) mais les différentes composantes ont connu des évolutions divergentes. En raison de l’augmentation des prix de marché du gaz et de l’électricité (et donc de la diminution des surcoûts à compenser), les charges de service public de l’énergie au titre du soutien aux énergies renouvelables électriques ont globalement été négatives (-1 855 M€), constituant ainsi non pas une dépense mais une recette pour l’État. Cet effet est toutefois contrebalancé par des charges positives au titre de la péréquation tarifaire en ZNI (+2 486 M€), du soutien à la cogénération (+660 M€) et à l’effacement (+72 M€).
 
@@ -5612,7 +5436,6 @@ Encadré 1 : Mécanisme de compensation des CSPE
 
 <!-- p. 152 -->
 <!-- entete-page: Annexe II 4 -->
-<!-- pied-page: - 4 - -->
 
 Ces différents surcoûts peuvent être positifs ou négatifs : lorsqu’ils sont négatifs, les entreprises auxquelles sont assignées les obligations de service public doivent alors reverser les montants perçus à l’État (recette pour l’État) ; lorsqu’ils sont positifs, ils sont compensés par l’État, via le programme budgétaire 345 « Service public de l’énergie ».
 
@@ -5630,7 +5453,6 @@ Source : Mission.
 
 <!-- p. 153 -->
 <!-- entete-page: 5 Schéma 3 : Mécanisme des contrats de complément de rémunération Annexe II -->
-<!-- pied-page: - 5 - -->
 
 Source : Mission.
 
@@ -5650,7 +5472,6 @@ Depuis 2009, les planteurs reçoivent désormais une prime de 14,50 € par tonn
 
 <!-- p. 154 -->
 <!-- entete-page: Annexe II 6 -->
-<!-- pied-page: - 6 - -->
 
 - les sucreries fournissent gratuitement la bagasse à l’énergéticien ; en contrepartie, l’énergéticien fournit gratuitement la vapeur et l’électricité nécessaires au fonctionnement de la sucrerie (les centrales d’Albioma sont généralement adossées aux sucreries) ;
 
@@ -5681,7 +5502,6 @@ Cette aide correspond cependant un complément de revenu pour les planteurs, don
 
 <!-- p. 155 -->
 <!-- entete-page: 7 Annexe II -->
-<!-- pied-page: - 7 - -->
 
 En 2021, à La Réunion (qui concentre près des deux tiers de la production de canne à sucre en 202311), le résultat courant avant impôts (RCAI) par équivalent temps plein (ETP) non salarié s’élevait à 20 851 €, soit 1,1 SMIC brut annuel, selon l’enquête annuelle réalisée par le service statistique du ministère en charge de l’agriculture (Agreste)12. Les données recueillies dans le cadre de cette enquête annuelle ne sont pas aussi fiables dans les autres départements d’outre-mer.
 
@@ -5703,7 +5523,6 @@ Ces deux dispositifs représentaient un coût de 308 M€ en 2022 et de 405 M€
 
 <!-- p. 156 -->
 <!-- entete-page: Annexe II 8 -->
-<!-- pied-page: - 8 - -->
 
 Créée en 201513, la prime à la conversion a pour but d’inciter financièrement les particuliers, les entreprises et les administrations à remplacer leur véhicule polluant par un véhicule plus performant sur le plan environnemental. Cette prime constitue un levier dans la politique d’amélioration de la qualité de l’air et d’accompagnement de la mise en place des zones à faibles émissions.
 
@@ -5731,7 +5550,6 @@ Alors que le niveau de la prime à la conversion au bénéfice des personnes phy
 
 <!-- p. 157 -->
 <!-- entete-page: 9 Annexe II -->
-<!-- pied-page: - 9 - -->
 
 Deux options permettraient de réduire cet effet aubaine :
 
@@ -5758,9 +5576,9 @@ morales en 202320
 |  |  |  | en 202321 |  |  | en 2023 |
 | › Vélos, deux-trois roues et quadricycles | 13 404 | 13 | Inchangé | 200 | 0 | Inchangé |
 | Total | 105 420 | 386 | ≃ 80 | 3 648 | 19 | ≃ 15 |
-<!-- /tableau -->
 
-Source : Direction générale de l’énergie et du climat (DGEC), bureau du verdissement des véhicules et de l’immatriculation, février 2024.
+- **Source** : Direction générale de l’énergie et du climat (DGEC), bureau du verdissement des véhicules et de l’immatriculation, février 2024.
+<!-- /tableau -->
 
 ###### 1.4. Les aides à l’exploitation des services de fret ferroviaire (125 M€ en 2022) pallient un défaut de compétitivité par rapport au fret routier (notamment soutenu par un tarif réduit d’accise sur le gazole)
 
@@ -5777,7 +5595,6 @@ Les services de fret ferroviaire peuvent prendre trois formes distinctes, corres
 
 <!-- p. 158 -->
 <!-- entete-page: Annexe II 10 -->
-<!-- pied-page: - 10 - -->
 
 - l’acheminement par « wagons isolés » : ce mode s’adresse à des industriels transportant des plus petites quantités de marchandises, occupant un ou plusieurs wagons ; ces différents wagons sont chargés au niveau de plusieurs installations terminales embranchées (ITE)22 puis assemblés dans des gares de triage avant d’être acheminés puis dégroupés vers les ITE de destination ; ce mode s’adresse traditionnellement aux industries transportant des matières dangereuses (chimie, pétrochimie, nucléaire) ;
 
@@ -5809,7 +5626,6 @@ Ces aides s’inscrivent dans la stratégie de développement du fret ferroviair
 
 <!-- p. 159 -->
 <!-- entete-page: 11 Annexe II -->
-<!-- pied-page: - 11 - -->
 
 - un défaut de compétitivité hors-prix par rapport au mode routier, considéré par les chargeurs comme plus souple, régulier et ponctuel que le mode ferroviaire ; ce défaut de qualité de service est accentué par la concurrence du fret ferroviaire avec le plan de régénération du réseau et le développement du transport de voyageurs de nuit.
 
@@ -5841,7 +5657,6 @@ L’efficacité de l’aide au fonctionnement des services de wagons isolés est
 
 <!-- p. 160 -->
 <!-- entete-page: Annexe II 12 -->
-<!-- pied-page: - 12 - -->
 
 Enfin la mission recommande que des travaux supplémentaires soient menés par une ou plusieurs inspections générales pour examiner la répartition actuelle du fret entre les trois modes de déplacement terrestre (routier, ferroviaire et fluvial) établir les raisons examiner l’ensemble des leviers pouvant concourir au report modal du fret – de la route vers le ferroviaire ou le fluvial –
 
@@ -5875,7 +5690,6 @@ Ce soutien repose sur une grille de tarifs réduits d’accises sur les différe
 
 <!-- p. 161 -->
 <!-- entete-page: 13 Annexe II -->
-<!-- pied-page: - 13 - -->
 
 - pour les tarifs réduits d’accise sur l’électricité, l’entreprise est considérée comme exposée à la concurrence internationale si elle exerce une des activités limitativement énumérées à l’article L. 312-72 du code des impositions sur les biens et services (CIBS)30
 - pour les tarifs réduits d’accises sur le gaz, les charbons et les produits énergétiques autres, ce critère est apprécié au regard de la soumission ou non de l’entreprise au système d’échange de quotas d’émission de gaz à effet de serre de l’Union européenne (SEQE-UE) ; les entreprises non soumises au SEQE-UE mais dont le secteur d’activité est considéré comme exposé à un risque important de fuite carbone au sens du droit européen31 bénéficient également d’un tarif réduit.
@@ -5886,7 +5700,6 @@ Ce soutien repose sur une grille de tarifs réduits d’accises sur les différe
 
 <!-- p. 162 -->
 <!-- entete-page: Tableau 3 : Tarifs réduits d’accises sur l’électricité, le gaz et les charbons utilisés par les entreprises énergo-intensives Annexe II 14 -->
-<!-- pied-page: - 14 - -->
 
 <!-- tableau id=p162-t101 pages=162 -->
 | Énergie | Numéro de dépense fiscale | Entreprises ciblées | Consommations prises en compte pour l'application du tarif réduit | Niveau minimal d'intensité énergétique32 | Tarif réduit | Coût pour l'État (en › M€) | Coût pour l'État (en › M€) |
@@ -5934,15 +5747,14 @@ Ce soutien repose sur une grille de tarifs réduits d’accises sur les différe
 |  |  |  |  |  | Dépend du produit et de |  |  |
 | Tarif normal d'accise sur les produits énergétiques |  |  |  |  | l’usage (combustible ou carburant) |  |  |
 | Total |  |  |  |  |  | 1 955 | 908 |
-<!-- /tableau -->
 
-Source : Articles L. 312-65 à L. 312-77 du code des impositions sur les biens et services ; annexes « Voies et Moyens – tome II » aux projets de lois de finances pour l’année 2024.
+- **Source** : Articles L. 312-65 à L. 312-77 du code des impositions sur les biens et services ; annexes « Voies et Moyens – tome II » aux projets de lois de finances pour l’année 2024.
+<!-- /tableau -->
 
 [^32]: 32 Ou d’électro-intensité pour les tarifs réduits d’accise sur l’électricité.
 
 <!-- p. 163 -->
 <!-- entete-page: 15 Annexe II -->
-<!-- pied-page: - 15 - -->
 
 Jusqu’en 2022, les tarifs réduits d’accise sur l’électricité représentaient la majeure partie (71 %) des dépenses fiscales en faveur des entreprises énergo-intensives. Le 1er février 2022, dans le cadre de la mise en place du bouclier tarifaire sur l’électricité, l’ensemble des tarifs d’accise sur l’électricité ont été ramenés à 0,5 €/MWh (pour les ménages, petites et moyennes entreprises et entreprises relevant de la catégorie « haute puissance »). Le bouclier tarifaire est toujours en vigueur pour les hautes puissances à la date de la mission, d’où les projections de dépenses nulles ou quasi-nulles pour les années 2023 et 2024 (cf. graphique 5).
 
@@ -5990,7 +5802,6 @@ Trois mécanismes expliquent le détournement des tarifs réduits d’accise sur
 
 <!-- p. 164 -->
 <!-- entete-page: Annexe II 16 -->
-<!-- pied-page: - 16 - -->
 
 - l’effet « subrogation » : les entreprises électro-intensives (quel que soit leur niveau d’électro-intensité et leur degré d’exposition à la concurrence internationale) peuvent proposer à un consommateur d’électricité (ménage, entreprise) d’acquérir à l’électricité à sa place, en lui vendant une prestation de service énergétique ; l’électricité de ces consommateurs non industriels bénéficie de facto d’un tarif réduit d’accise ;
 
@@ -6006,7 +5817,6 @@ La mission n’a pas été en mesure de récupérer la liste des bénéficiaires
 
 <!-- p. 165 -->
 <!-- entete-page: 17 Annexe II -->
-<!-- pied-page: - 17 - -->
 
 Il est cependant possible d’estimer un ordre de grandeur de l’impact budgétaire de ces trois mécanismes en s’appuyant sur l’écart observé entre le coût des tarifs réduits avant et après réforme de la taxation de l’électricité intervenue en 2016 :
 
@@ -6042,7 +5852,6 @@ Encadré 2 : Réforme du régime de taxation de l’électricité
 
 <!-- p. 166 -->
 <!-- entete-page: Annexe II 18 -->
-<!-- pied-page: - 18 - -->
 
 Cette nouvelle mouture ne permettait toutefois pas de conserver à l’identique les avantages dont bénéficiaient les trois catégories de consommateurs précitées. En effet, dès 2014, la Commission européenne avait informé la France de ses doutes sur la comptabilité avec le droit européen du plafonnement de CSPE par site d’une part et du seuil de 7 GWh d’autre part, incompatibilité qu’elle a confirmé ultérieurement38. Les différents plafonnements de CSPE ont ainsi été transformé en tarifs réduits de TICFE : les avantages fiscaux ont globalement été conservés, modulo certains effets à la hausse (suppression du seuil de 7 GWh, qui a élargi la population éligible à l’avantage fiscal à de plus petits consommateurs d’énergie ; exonération totale de certains secteurs de l’industrie lourde – chimie, métallurgie, minéralogie, électrolyse) et à la baisse (augmentation du tarif d’un euro par MWh).
 
@@ -6065,7 +5874,7 @@ Ces tarifs, présentés dans le tableau 4 :
 Sur la période 2016-2022, le soutien aux biocarburants via les tarifs réduits d’accise est passé de 69 M€ à 694 M€, soit une multiplication par dix (cf. graphique 7). En 2022, le soutien aux biocarburants de première génération représente entre 90 et 100 %39 du coût de ces tarifs réduits.
 
 <!-- tableau id=p166-t573 pages=166-167 -->
-Tableau 4 : Tarifs réduits d’accise applicables aux biocarburants en 2022
+- **Titre** : Tableau 4 : Tarifs réduits d’accise applicables aux biocarburants en 2022
 
 | Catégorie | Part d’énergie renouvelable | Matière première | Produit | Génération | Numéro de dépense | Tarif réduit en 2022 | Dépenses fiscales en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6088,11 +5897,9 @@ Tableau 4 : Tarifs réduits d’accise applicables aux biocarburants en 2022
 
 <!-- p. 167 -->
 <!-- entete-page: 19 Annexe II -->
-<!-- pied-page: - 19 - -->
 
 <!-- p. 166 -->
 <!-- entete-page: Annexe II 18 -->
-<!-- pied-page: - 18 - -->
 
 [^38]: 38 Décision (UE) 2019/797 de la Commission du 31 juillet 2018 concernant l’aide d’État SA.36511 (2014/C) mise à l’exécution par la France du plafonnement de la CSPE.
 
@@ -6100,7 +5907,6 @@ Tableau 4 : Tarifs réduits d’accise applicables aux biocarburants en 2022
 
 <!-- p. 167 -->
 <!-- entete-page: 19 Annexe II -->
-<!-- pied-page: - 19 - -->
 
 Source : Code des impositions sur les biens et services, articles L. 312-79 à L. 312-84 et L. 312-86.
 
@@ -6136,7 +5942,6 @@ L’article 44 du règlement général d’exemption par catégorie (RGEC)42 enc
 
 <!-- p. 168 -->
 <!-- entete-page: Annexe II 20 -->
-<!-- pied-page: - 20 - -->
 
 Cet article est actuellement en cours de modification :
 
@@ -6168,7 +5973,6 @@ Ces tarifs sont en outre moins efficaces sur le plan budgétaire et environnemen
 
 <!-- p. 169 -->
 <!-- entete-page: 21 Annexe II -->
-<!-- pied-page: - 21 - -->
 
 Sur le plan budgétaire, contrairement aux tarifs réduits d’accise, la TIRUERT (cf. encadré 3) ne représente pas une dépense mais une recette – nulle dès lors que les objectifs d’incorporation sont atteints, mais qui peut être plus conséquente lorsque les cibles ne sont pas atteintes (comme ce fut le cas en 2022, avec 531 M€ de recettes de TIRUERT).
 
@@ -6193,7 +5997,6 @@ Source : Ministère de la transition écologique et solidaire, guide 2024 sur la
 
 <!-- p. 170 -->
 <!-- entete-page: Annexe II 22 -->
-<!-- pied-page: - 22 - -->
 
 ###### 2.3. Les tarifs réduits d’accise sur le carburant des taxis (45 M€ en 2022), qui constituent une dépense fiscale défavorable à l’environnement, ne respectent pas les minima de taxation européens
 
@@ -6233,7 +6036,6 @@ Source : Site officiel d’information administrative pour les entreprises ; url
 
 <!-- p. 171 -->
 <!-- entete-page: 23 Annexe II -->
-<!-- pied-page: - 23 - -->
 
 ###### 2.4. L’impact d’une suppression du tarif réduit d’accise sur le gazole utilisé par le transport collectif routier (175 M€ en 2022) dépendrait du type de services considérés (conventionnés ou librement organisés)
 
@@ -6277,7 +6079,6 @@ Quatre cas ont été considérés (cf. tableau 5) :
 
 <!-- p. 172 -->
 <!-- entete-page: Annexe II 24 -->
-<!-- pied-page: - 24 - -->
 
 - (cas n° 1) un trajet Lyon-Grenoble (environ 100 km) à bord d’un autocar de 63 places rempli à 95 % (60 passagers) ;
 
@@ -6327,7 +6128,6 @@ En outre, en ce qui concerne les services conventionnés, l’hypothèse de rép
 
 <!-- p. 173 -->
 <!-- entete-page: 25 Annexe II -->
-<!-- pied-page: - 25 - -->
 
 Le taux du versement mobilité, prélèvement obligatoire assis sur la masse salariale des employeurs publics et privés et qui finance à plus de 40 % les AOM (47 % en 201957) est fixé par les AOM dans la limite de taux plafonds définis par la loi. L’absorption du surcoût par le versement mobilité nécessiterait ainsi une modification législative et se heurterait à certaines limites (le versement mobilité est en effet assimilable à un impôt de production, identifié comme l’un des facteurs pénalisant la compétitivité des entreprises).
 
@@ -6336,7 +6136,7 @@ L’impact du surcoût devrait donc être partiellement absorbé par les marges 
 Tableau 5 : Simulation de l’impact de la suppression du tarif réduit d’accise sur le prix des
 
 <!-- tableau id=p173-t222 pages=173 -->
-billets
+- **Titre** : billets
 
 | Cas étudiés › Ville de départ › Ville d'arrivée | Cas n°1 › Lyon › Grenoble | Cas n°2 › Lyon › Grenoble | Cas n°3 › Paris › Marseille | Cas n°4 › Paris › Marseille |
 | --- | --- | --- | --- | --- |
@@ -6362,9 +6162,9 @@ billets
 | Surcoût par passager ramené au prix du billet (en %) - | 0 % |  |  |  |
 |  |  | 1 % | 2 % | 3 % |
 | prix haut |  |  |  |  |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 <!-- p. 174 -->
 
@@ -6405,7 +6205,6 @@ Source : Mission.
 
 <!-- p. 176 -->
 <!-- entete-page: 1 Annexe III -->
-<!-- pied-page: - 1 - -->
 
 ###### 1. La taxe sur la valeur ajoutée (TVA) constitue la première recette fiscale de l’État avec un rendement de 101 milliards d’euros en 2022
 
@@ -6443,7 +6242,6 @@ Toutes les activités ne sont pas soumises à la TVA. Les activités hors champ 
 
 <!-- p. 177 -->
 <!-- entete-page: Annexe III 2 -->
-<!-- pied-page: - 2 - -->
 
 Enfin le Conseil des prélèvements obligatoires (CPO) rappelle que la TVA est neutre du point de vue de l’efficacité productive : les échanges entre entreprises s’opèrent hors TVA et les consommations intermédiaires ne sont pas taxées, ce qui ne perturbe pas l’arbitrage des entreprises dans leur choix de production2.
 
@@ -6479,7 +6277,6 @@ En 2024, le droit de l’Union européenne autorise les pays membres à applique
 
 <!-- p. 178 -->
 <!-- entete-page: 3 Tableau 1 : Structure des possibilités de taux réduits de TVA pour les états-membres Annexe III -->
-<!-- pied-page: - 3 - -->
 
 <!-- tableau id=p178-t089 pages=178 -->
 | Paramètres › Structure des taux | Taux super-réduit (0-5 %) › Un taux à 0 % et un taux entre 0 et 5 % | Taux réduit (5-15%) › Deux taux | Taux normal (>15 %) › Un taux plein |
@@ -6492,7 +6289,7 @@ Le taux normal le plus bas est actuellement pratiqué par le Luxembourg (17 %). 
 Source : Mission d’après les directives 2006/112/CE et 2022/542/UE.
 
 <!-- tableau id=p178-t281 pages=178 -->
-Tableau 2 : Taux de TVA applicables au 1er janvier 2024 dans les 27 pays de l’UE
+- **Titre** : Tableau 2 : Taux de TVA applicables au 1er janvier 2024 dans les 27 pays de l’UE
 
 | Taux normal | Pays |
 | --- | --- |
@@ -6506,9 +6303,9 @@ Tableau 2 : Taux de TVA applicables au 1er janvier 2024 dans les 27 pays de l’
 | 19 % | Allemagne, Chypre, Roumanie |
 | 18 % | Malte |
 | 17 % | Luxembourg |
-<!-- /tableau -->
 
-Source : Mission d’après les données de la Commission européenne (Taxud.c.1(2021) – EN).
+- **Source** : Mission d’après les données de la Commission européenne (Taxud.c.1(2021) – EN).
+<!-- /tableau -->
 
 ###### 1.1.3. La France possède une structure à cinq taux
 
@@ -6528,7 +6325,6 @@ La France utilise également les possibilités offertes par le droit européen e
 
 <!-- p. 179 -->
 <!-- entete-page: Encadré 1 : Taux de TVA applicables en Corse et dans les départements et régions d’outre-mer Annexe III 4 -->
-<!-- pied-page: - 4 - -->
 
 L’article 297 du code général des impôts définit la structure de taux applicable en Corse. Le taux normal demeure à 20 % sauf pour les ventes de produits pétroliers livrés en Corse (13 %). Le taux super-réduit à 2,1 % voit sa liste de biens et services éligibles élargies par les opérations visées au 1°, 1°-00 bis, 1°-0 bis et 3° du A de l'article 278-0 bis et à l'article 278 bis et par les prestations de services visées aux B, C, et E à H de l'article 278-0 bis et aux a à b nonies de l'article 279. Le taux super-réduit à 2,1 % passe à 0,9 % pour les livraisons d’animaux de boucherie vivants à des personnes non assujetties et les 140 premières représentations théâtrales.
 
@@ -6539,7 +6335,7 @@ S’agissant des départements et régions d’outre-mer, la situation est varia
 Source : Articles 294 à 297 du code général des impôts ; Conseil des prélèvements obligatoires, février 2023, rapport particulier n° 4, « La taxe sur la valeur ajoutée comme outil de politique économique ».
 
 <!-- tableau id=p179-t336 pages=179 -->
-Tableau 3 : Taux de TVA applicables en France au 1er janvier 2024
+- **Titre** : Tableau 3 : Taux de TVA applicables en France au 1er janvier 2024
 
 | Territoire | Taux normal | Taux réduit* › Taux › Intermédiaire (**) | Taux réduit* › Taux réduit (**) | Taux super-réduit* › Taux particuliers (**) | Taux super-réduit* › Taux zéro (**) |
 | --- | --- | --- | --- | --- | --- |
@@ -6547,9 +6343,9 @@ Tableau 3 : Taux de TVA applicables en France au 1er janvier 2024
 | › Corse | 20 % 13 % (produits pétroliers) | 10 % | 5,5 % 2,1 % | 0,9 % |  |
 | ›› Guadeloupe Martinique Réunion | 8,5 % | 2,1 % | 2,1 % 1,75 % | 1,05 % |  |
 | ›› Guyane Mayotte | TVA non appliquée |  |  |  |  |
-<!-- /tableau -->
 
-Note : (*) Dénomination de la directive 2006/112/CE (**) Dénomination du CGI. Source : Mission, d’après le code général des impôts.
+- **Note** : (*) Dénomination de la directive 2006/112/CE (**) Dénomination du CGI. Source : Mission, d’après le code général des impôts.
+<!-- /tableau -->
 
 ###### 1.1.4. La France possède un des taux moyens de TVA les plus faibles de l’Union européenne
 
@@ -6561,7 +6357,6 @@ Note : (*) Dénomination de la directive 2006/112/CE (**) Dénomination du CGI. 
 
 <!-- p. 180 -->
 <!-- entete-page: 5 Graphique 2 : Ecart entre taux normal de TVA et taux effectif dans l’UE en 2021 Annexe III -->
-<!-- pied-page: - 5 - -->
 
 30
 
@@ -6613,7 +6408,6 @@ Source : Mission, d’après les données issues du rapport particulier n°3 du 
 
 <!-- p. 181 -->
 <!-- entete-page: Annexe III 6 -->
-<!-- pied-page: - 6 - -->
 
 - l’administration fiscale estime quant à elle un taux moyen de TVA en France à 12,5 %. Ce dernier est calculé par le rapport entre la TVA brute collectée numérateur et la somme des opérations taxées et non taxées. Dans une note de la direction de la législation fiscale en date du d’avril 2022, ce taux est jugé comme l’un des plus bas dans l’UE. La principale cause citée est le large recourt par la France aux possibilités d’application de taux réduits.
 
@@ -6628,7 +6422,7 @@ Les biens et les services éligibles à un taux réduit de TVA sont strictement 
 La France applique ainsi un taux réduit à 21 items sur une possibilité de 24 maximum (cf. tableau 4).
 
 <!-- tableau id=p181-t465 pages=181 -->
-Tableau 4 : Listes des items pouvant bénéficier d’un taux réduit de TVA
+- **Titre** : Tableau 4 : Listes des items pouvant bénéficier d’un taux réduit de TVA
 
 | Item au sens de la directive européenne | Numéro | Item dit prioritaire | Taux appliqué en France |
 | --- | --- | --- | --- |
@@ -6648,7 +6442,6 @@ Tableau 4 : Listes des items pouvant bénéficier d’un taux réduit de TVA
 
 <!-- p. 182 -->
 <!-- entete-page: 7 Annexe III -->
-<!-- pied-page: - 7 - -->
 
 <!-- tableau id=p182-t071 pages=182 -->
 | La fourniture et l’installation de panneaux solaires sur et en annexe des logements privés et des bâtiments publics | 10 quater | prioritaire › Oui | en France › Oui |
@@ -6674,13 +6467,12 @@ Tableau 4 : Listes des items pouvant bénéficier d’un taux réduit de TVA
 | Les équipements utilisés pour le sauvetage et les soins de premiers secours fournis aux organismes publics et associations caritatives | 28 | Non | Non |
 | Les services en lien avec les phares et le sauvetage en mer | 29 | Non | Non |
 | Total | 33 items | 7 items | 21 items appliqués en France |
-<!-- /tableau -->
 
-Source : Mission, d’après l’annexe III de la directive 2006/112/CE modifiée par la directive 2022/542/CE.
+- **Source** : Mission, d’après l’annexe III de la directive 2006/112/CE modifiée par la directive 2022/542/CE.
+<!-- /tableau -->
 
 <!-- p. 183 -->
 <!-- entete-page: Annexe III 8 -->
-<!-- pied-page: - 8 - -->
 
 S’agissant des taux super réduits, l’annexe III de de la directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée modifiée par la directive 2022/542 du Conseil du 5 avril 2022 identifie une liste de sept items dit prioritaires (cf. tableau 4). La France recourt au maximum des possibilités proposées par la réglementation européenne, à savoir l’application de ces taux à sept items maximum (cf. tableau 5) :
 
@@ -6689,7 +6481,7 @@ S’agissant des taux super réduits, l’annexe III de de la directive 2006/112
 - trois items hors liste qui sont maintenus à un taux super réduit en application des clauses de gel.
 
 <!-- tableau id=p183-t226 pages=183 -->
-Tableau 5 : Biens et services éligibles au taux super réduit en France
+- **Titre** : Tableau 5 : Biens et services éligibles au taux super réduit en France
 
 | Numéro d’item | Régime d’application | Biens et services éligibles au taux | Taux |
 | --- | --- | --- | --- |
@@ -6700,9 +6492,9 @@ Tableau 5 : Biens et services éligibles au taux super réduit en France
 | 7 | Ex-clause de gel | 140 premières représentations théâtrales |  |
 | › 8 |  | Contribution à l’audiovisuel public |  |
 | 11 |  | Livraisons d’animaux de boucherie vivants à des personnes non assujetties |  |
-<!-- /tableau -->
 
-Source : Mission, d’après l’annexe III de la directive 2006/112/CE modifiée par la directive 2022/542/CE.
+- **Source** : Mission, d’après l’annexe III de la directive 2006/112/CE modifiée par la directive 2022/542/CE.
+<!-- /tableau -->
 
 Les biens et services qui relèvent de ces 25 items (21 pour un taux réduit et 4 pour un taux super-réduit) au sens de la directive 2006/112/CE font l’objet de 67 dispositifs fiscaux recensés par la mission :
 
@@ -6720,7 +6512,6 @@ Sur l’ensemble des taux réduits, 23 ne sont pas considérés comme des dépen
 
 <!-- p. 184 -->
 <!-- entete-page: 9 Tableau 6 : Synthèse des dépenses fiscales et non fiscales liées à la TVA et recensées par la Annexe III mission -->
-<!-- pied-page: - 9 - -->
 
 <!-- tableau id=p184-t101 pages=184 -->
 | Catégorie | Nombre de dispositifs | Coût en 2022 (en M€) |
@@ -6734,12 +6525,12 @@ Sur l’ensemble des taux réduits, 23 ne sont pas considérés comme des dépen
 | dont régimes particuliers | 3 | 100 |
 | Hors dépenses fiscales | 23 | 39 910 |
 | Total | 67 | 50 230 |
+
+- **Source** : Mission, d’après le tome II du projet de loi de finances de 2024 et note d’exécution budgétaire de la Cour des comptes.
 <!-- /tableau -->
 
-Source : Mission, d’après le tome II du projet de loi de finances de 2024 et note d’exécution budgétaire de la Cour des comptes.
-
 <!-- tableau id=p184-t291 pages=184 -->
-Tableau 7 : Mesures concernant la TVA et considérées comme des dépenses fiscales
+- **Titre** : Tableau 7 : Mesures concernant la TVA et considérées comme des dépenses fiscales
 
 | Catégorie | Numéro | Taux | Coût 2022 (en M€) |
 | --- | --- | --- | --- |
@@ -6757,7 +6548,6 @@ Tableau 7 : Mesures concernant la TVA et considérées comme des dépenses fisca
 
 <!-- p. 185 -->
 <!-- entete-page: Annexe III 10 -->
-<!-- pied-page: - 10 - -->
 
 <!-- tableau id=p185-t071 pages=185-187 -->
 | Catégorie Numéro | Taux | (en M€) |
@@ -6806,12 +6596,11 @@ Tableau 7 : Mesures concernant la TVA et considérées comme des dépenses fisca
 
 <!-- p. 187 -->
 <!-- entete-page: Annexe III 12 -->
-<!-- pied-page: - 12 - -->
 
 Source : Mission, d’après le tome II du projet de loi de finances de 2024.
 
 <!-- tableau id=p187-t331 pages=187-188 -->
-Tableau 8 : Mesures non considérées comme des dépenses fiscales
+- **Titre** : Tableau 8 : Mesures non considérées comme des dépenses fiscales
 
 | Taux | Coût 2022 (en M€) |
 | --- | --- |
@@ -6846,7 +6635,6 @@ Tableau 8 : Mesures non considérées comme des dépenses fiscales
 
 <!-- p. 188 -->
 <!-- entete-page: 13 Annexe III -->
-<!-- pied-page: - 13 - -->
 
 Source : Mission, d’après note d’exécution budgétaire de la Cour des comptes.
 
@@ -6856,7 +6644,6 @@ Dans la suite de l’annexe, la mission indique des estimations du coût pour l�
 
 <!-- p. 189 -->
 <!-- entete-page: Annexe III 14 -->
-<!-- pied-page: - 14 - -->
 
 ###### 2.1. La suppression de taux ciblés jugés inefficaces ou inefficients pourrait engendrer un peu plus de 2 milliards d’euros d’économies
 
@@ -6881,7 +6668,7 @@ Tableau 9 : Tableau récapitulatif des taux applicables pour les ventes à empor
 produits alimentaires préparés en vue d’une consommation immédiate, en fonction des
 
 <!-- tableau id=p189-t486 pages=189-190 -->
-produits et des situations
+- **Titre** : produits et des situations
 
 | Produit | Taux | Commentaire |
 | --- | --- | --- |
@@ -6964,23 +6751,19 @@ produits et des situations
 
 <!-- p. 190 -->
 <!-- entete-page: 15 Annexe III -->
-<!-- pied-page: - 15 - -->
 
 <!-- p. 189 -->
 <!-- entete-page: Annexe III 14 -->
-<!-- pied-page: - 14 - -->
 
 [^15]: 15 Contrat d’avenir signé le 28 avril 2009 entre les organisations professionnelles et l’Etat en faveur des consommateurs, des salariés et de la modernisation du secteur de la restauration.
 
 <!-- p. 190 -->
 <!-- entete-page: 15 Annexe III -->
-<!-- pied-page: - 15 - -->
 
 Source : Mission, d’après BOI-ANNX-000495.
 
 <!-- p. 191 -->
 <!-- entete-page: Annexe III 16 -->
-<!-- pied-page: - 16 - -->
 
 - l’objectif de baisse des prix n’a été atteint que partiellement. En effet, d’après l’INSEE, le taux de transmission de la mesure sur les prix a été de 20 % entre juillet 2009 et décembre 2011, soit une baisse des prix de 2,4 %16. L’Institut des politiques publiques (IPP) a estimé en mai 2018 que la baisse du taux de TVA a permis une diminution des prix de 1,9 %, une augmentation des salaires de 4,1 % et de 5 % pour les fournitures ainsi qu’une augmentation des bénéfices des propriétaires de 24 %17. Alors que, lors du passage du taux intermédiaire de 7 % à 10 %, la répercussion sur les prix à la consommation a été une hausse de 75 %18 ;
 
@@ -7010,7 +6793,6 @@ Une suppression de ce taux réduit pourrait engendrer une recette supplémentair
 
 <!-- p. 192 -->
 <!-- entete-page: 17 Tableau 10 : Fiche synthétique Annexe III -->
-<!-- pied-page: - 17 - -->
 
 <!-- tableau id=p192-t089 pages=192 -->
 |  |  |  |
@@ -7026,9 +6808,9 @@ Une suppression de ce taux réduit pourrait engendrer une recette supplémentair
 | Chiffrage (en M€) | 2022 | 1 533 |
 |  | Prévision 2023 | 1 430 |
 |  | Prévision 2024 | 1 536 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 2.1.2. Le taux de 10 % pour la fourniture de logement dans les hôtels (440 M€)
 
@@ -7038,7 +6820,6 @@ Comme pour le taux réduit de 10 % applicable à la fourniture de logements dans
 
 <!-- p. 193 -->
 <!-- entete-page: Annexe III 18 -->
-<!-- pied-page: - 18 - -->
 
 La mission n’a recensé aucun objectif pour ce dispositif, constat partagé par le rapport de l’IGF portant sur le suivi et la mesure de la performance des dépenses fiscales du programme 134 paru en juin 2022. Toutefois le programme annuel de performances (PAP) du programme 134 présente une section rassemblant le taux de 10 % pour la fourniture de logements dans les hôtels et le taux de 10 % applicable à la fourniture de logements dans les terrains de camping classés. Elle évoque deux objectifs poursuivis par ces dispositifs :
 
@@ -7055,7 +6836,7 @@ La suppression du taux réduit conduirait à une augmentation :
 - du prix de vente TTC d’une nuitée de 9 %, toutes choses égales par ailleurs.
 
 <!-- tableau id=p193-t369 pages=193 -->
-Tableau 11 : Données sur le nombre et le prix moyen d’une nuitée d’hôtel
+- **Titre** : Tableau 11 : Données sur le nombre et le prix moyen d’une nuitée d’hôtel
 
 | Catégorie d'hôtel | Nombre de nuitées en 2021 (en | Part des nuitées étrangères | Prix moyen HT en 2021 (en €) | Prix moyen › TTC (TVA à 10%) en | Prix TTC (TVA à 20%) |
 | --- | --- | --- | --- | --- | --- |
@@ -7068,12 +6849,12 @@ Tableau 11 : Données sur le nombre et le prix moyen d’une nuitée d’hôtel
 | 5 étoiles standard |  | 56% | 273 | 300 | 327 |
 |  | 9 |  |  |  |  |
 | 5 étoiles supérieur |  |  | 385 | 424 | 462 |
+
+- **Source** : Mission d’après données Insee.
 <!-- /tableau -->
 
-Source : Mission d’après données Insee.
-
 <!-- tableau id=p193-t535 pages=193 -->
-Tableau 12 : Fiche synthétique
+- **Titre** : Tableau 12 : Fiche synthétique
 
 |  |  |
 | --- | --- |
@@ -7090,7 +6871,6 @@ Tableau 12 : Fiche synthétique
 
 <!-- p. 194 -->
 <!-- entete-page: 19 Annexe III -->
-<!-- pied-page: - 19 - -->
 
 <!-- tableau id=p194-t071 pages=194 -->
 |  |  | IGF, juin 2011, « Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales » |
@@ -7098,9 +6878,9 @@ Tableau 12 : Fiche synthétique
 | Chiffrage (en M€) | 2022 | 440 |
 |  | Prévision 2023 | 410 |
 |  | Prévision 2024 | 440 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 2.1.3. Le taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien, autres que les travaux de rénovation énergétiques (2 240 M€)
 
@@ -7119,7 +6899,7 @@ Ce taux a été adopté en 2000 en transposition de la directive 1999/85/CE du 2
 Cette expérimentation devait s’achever au 31 décembre 2002. A l’issue de la période expérimentale, prolongée à de nombreuses reprises, le taux réduit est devenu permanent en 2009 lors de l’entrée en vigueur de la directive 2009/47/CE du 5 mai 2009. Le taux réduit a ensuite été relevé à 7 % en 2012 puis à 10 % en 2014. L’article 9 de la loi de finances pour 2014 a dissocié deux catégories de travaux en créant le taux réduit de TVA applicable aux autres travaux énergétiques.
 
 <!-- tableau id=p194-t567 pages=194 -->
-Tableau 13 : Evolution des taux de TVA applicables dans les travaux de rénovation de logement
+- **Titre** : Tableau 13 : Evolution des taux de TVA applicables dans les travaux de rénovation de logement
 
 | Type de travaux | Avant 1999 | 1999-2011 | 2012-2013 | Depuis 2014 |
 | --- | --- | --- | --- | --- |
@@ -7127,15 +6907,14 @@ Tableau 13 : Evolution des taux de TVA applicables dans les travaux de rénovati
 | › transformation, d’aménagement et |  |  |  | 10,0 % |
 | ›› d’entretien Travaux d’amélioration de la | Taux normal | 5,5 % | 7,0 % |  |
 | › qualité énergétique des locaux à usage d’habitation |  |  |  | 5,5 % |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 En 2003, suite à l’expérimentation, la Commission européenne a demandé à chaque État-membre d’effectuer une évaluation de l’expérimentation. Dans son rapport transmis en octobre 2002, la France a évalué que la baisse ciblée de la TVA aurait eu un effet bénéfique sur le secteur, les prix et l’emploi : 40 000 emplois (tous services de l’expérimentation confondus) auraient ainsi été créés pour un coût brut par emploi crée compris de 90 000 €.
 
 <!-- p. 195 -->
 <!-- entete-page: Annexe III 20 -->
-<!-- pied-page: - 20 - -->
 
 En 2011, le Comité d’évaluation des dépenses fiscales et des niches sociales24 évoquait une création ou une sauvegarde de 32 000 emplois, dont 14 000 dans le bâtiment, soit 22 % de moins que l’évaluation présentée par la France. Le coût brut par emploi créé ou maintenu a été évalué à 160 000 € par emploi, soit 70 000 € de plus que l’évaluation française.
 
@@ -7158,7 +6937,7 @@ Il est par conséquent difficile d’établir une corrélation entre la baisse d
 Tableau 14 : Répartition du gain par ménage bénéficiant du taux de TVA réduit dans les travaux
 
 <!-- tableau id=p195-t468 pages=195 -->
-d’aménagement, d’entretien et de rénovation de logements
+- **Titre** : d’aménagement, d’entretien et de rénovation de logements
 
 | Décile de revenu par unité de consommation | Part des ménages touchés | Gain par ménage touché | Part dans le revenu | Part dans le gain de la mesure |
 | --- | --- | --- | --- | --- |
@@ -7166,9 +6945,9 @@ d’aménagement, d’entretien et de rénovation de logements
 | › 5 | 25 % | 468 € | 1,7 % | 5,6 % |
 | › 10 | 40 % | 1367 € | 1,8 % | 27,9 % |
 | › Tous ménages | 27 % | 769 € | 2,0 % | 100 % |
-<!-- /tableau -->
 
-Source : L'incidence économique de la TVA, rapport particulier n°4, juin 2015, CPO d’après rapport du comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011. Note : Le taux réduit était de 5,5 %.
+- **Source** : L'incidence économique de la TVA, rapport particulier n°4, juin 2015, CPO d’après rapport du comité d’évaluation des dépenses fiscales et des niches fiscales, juin 2011. Note : Le taux réduit était de 5,5 %.
+<!-- /tableau -->
 
 [^24]: 24 Ce comité, mis en place en avril 2010, a été chargé d’évaluer le coût et l’efficacité de l’ensemble des dépenses fiscales et des niches sociales, conformément à l’article 12 de la loi de programmation des finances publiques pour les années 2009 à 2012, du 9 février 2009.
 
@@ -7180,7 +6959,6 @@ Source : L'incidence économique de la TVA, rapport particulier n°4, juin 2015,
 
 <!-- p. 196 -->
 <!-- entete-page: 21 Annexe III -->
-<!-- pied-page: - 21 - -->
 
 ###### La mission constate que cette mesure :
 
@@ -7193,7 +6971,7 @@ La mission n’a néanmoins pas eu connaissance d’autre évaluation concernant
 Une suppression de ce taux réduit pourrait engendrer une recette supplémentaire correspondant au coût actuel de la dépense fiscale (2 240 M€). La mission n’a pas été en mesure de chiffrer la baisse de la demande concernant les travaux d’aménagement, d’entretien et de rénovation de logements, induite par une hausse du taux.
 
 <!-- tableau id=p196-t254 pages=196 -->
-Tableau 15 : Fiche synthétique
+- **Titre** : Tableau 15 : Fiche synthétique
 
 |  |  |  |
 | --- | --- | --- |
@@ -7208,9 +6986,9 @@ Tableau 15 : Fiche synthétique
 | Chiffrage (en M€) | 2022 | 2 240 |
 |  | Prévision 2023 | 2 090 |
 |  | Prévision 2024 | 2 240 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 2.1.4. Le taux de 10 % applicable aux abonnements souscrits pour recevoir des services de télévision (175 M€)
 
@@ -7222,7 +7000,6 @@ Le taux réduit de TVA applicable aux abonnements souscrits pour recevoir des se
 
 <!-- p. 197 -->
 <!-- entete-page: Annexe III 22 -->
-<!-- pied-page: - 22 - -->
 
 Il a été créé en 198630 pour soutenir le développement d’une quatrième chaîne hertzienne, ayant la particularité d’être payante. Le législateur national s’était appuyé sur le règlement communautaire en vigueur31 qui autorisait l'application du taux réduit de TVA aux services de télévision.
 
@@ -7258,7 +7035,6 @@ S’agissant des services de télévision n’utilisant pas la voie hertzienne t
 
 <!-- p. 198 -->
 <!-- entete-page: 23 Annexe III -->
-<!-- pied-page: - 23 - -->
 
 Les services de médias audiovisuels à la demande (SMAD) (i.e. Disney+, Netflix, Amazon Prime Vidéo) doivent quant à eux consacrer chaque année une part de leur chiffre d'affaires annuel net de l'exercice précédent à des dépenses contribuant au développement de la production d'œuvres cinématographiques et audiovisuelles, européennes ou d'expression originale française, au moins égale à :
 
@@ -7318,7 +7094,6 @@ Cette hausse du taux pourra donner lieu à une modification à la baisse de la p
 
 <!-- p. 199 -->
 <!-- entete-page: Tableau 16 : Fiche synthétique Annexe III 24 -->
-<!-- pied-page: - 24 - -->
 
 <!-- tableau id=p199-t089 pages=199 -->
 |  |  |  |
@@ -7334,9 +7109,9 @@ Cette hausse du taux pourra donner lieu à une modification à la baisse de la p
 | Chiffrage (en M€) | 2022 | 175 |
 |  | Prévision 2023 | 160 |
 |  | Prévision 2024 | 175 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 2.1.5. Le taux de 5,5 % sur l’eau vendue en bouteille (ordre de grandeur : 100 M€)
 
@@ -7356,7 +7131,6 @@ Ce taux réduit bénéficie principalement aux ménages les plus aisés : selon 
 
 <!-- p. 200 -->
 <!-- entete-page: 25 Annexe III -->
-<!-- pied-page: - 25 - -->
 
 En outre, ce taux favorise la consommation d’un produit dont les effets néfastes sur l’environnement et plus récemment sur la santé ont été soulignés par plusieurs études et rapports.
 
@@ -7386,7 +7160,6 @@ L’eau non additionnée de sucre ou d’édulcorants, ni aromatisée, est ident
 
 <!-- p. 201 -->
 <!-- entete-page: Tableau 17 : Estimation de l’impact sur les finances publiques de l’application d’un taux réduit de 5,5 % sur les ventes d’eau en bouteille Annexe III 26 -->
-<!-- pied-page: - 26 - -->
 
 <!-- tableau id=p201-t101 pages=201 -->
 |  | Situation actuelle : application d’un taux réduit (5,5 %) | Hypothèse : application du |
@@ -7403,12 +7176,12 @@ L’eau non additionnée de sucre ou d’édulcorants, ni aromatisée, est ident
 | › Surplus de recettes pour l’État | - |  |
 | › |  | Entre 200 et 300 |
 | › (en M€) |  |  |
+
+- **Note** : * Donnée 2022 - y compris consommations intermédiaires, hors restauration ** Hypothèse de la mission, en l’absence de données sur l’élasticité-prix | Source : Mission d’après l’étude de marché Xerfi, « La production et le marché des eaux en bouteille », février 2024.
 <!-- /tableau -->
 
-Notes : * Donnée 2022 - y compris consommations intermédiaires, hors restauration ** Hypothèse de la mission, en l’absence de données sur l’élasticité-prix | Source : Mission d’après l’étude de marché Xerfi, « La production et le marché des eaux en bouteille », février 2024.
-
 <!-- tableau id=p201-t286 pages=201 -->
-Tableau 18 : Fiche synthétique
+- **Titre** : Tableau 18 : Fiche synthétique
 
 | N° dépense fiscale | N° dépense fiscale | Non applicable – Le taux réduit n’est pas considéré comme une dépense fiscale. |
 | --- | --- | --- |
@@ -7421,9 +7194,9 @@ Tableau 18 : Fiche synthétique
 | Chiffrage (en M€) | 2022 | ≈ 200 - 300 |
 |  | Prévision 2023 | ≈ 200 - 300 |
 |  | Prévision 2024 | ≈ 200 - 300 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 2.1.6. Le taux de 5,5 % pour les droits d’entrée aux réunions sportives (60 M€)
 
@@ -7433,7 +7206,6 @@ Le taux réduit de 5,5 % applicable aux droits d’entrée aux réunions sportiv
 
 <!-- p. 202 -->
 <!-- entete-page: 27 Annexe III -->
-<!-- pied-page: - 27 - -->
 
 Ce taux réduit est venu remplacer l'impôt sur les spectacles afférent aux réunions sportives. Institué en 1941 par la loi n° 5495 du 31 décembre 1941 modifiant le régime fiscal des spectacles (codifié aux articles 1559 à 1661 du code général des impôts). Le taux s’élevait à 8 % pour les réunions sportives sauf pour les courses automobiles et les spectacles de tir aux pigeons qui étaient taxés à 14 %. Les conseils municipaux pouvaient décider une majoration allant jusqu'à 50 %. 48 disciplines sportives42 bénéficiaient d’une exonération totale au titre de l’article 126 F de l’annexe IV du code général des impôts résultant d’un arrêté du 27 mai 2005. Le produit de la taxe était attribué aux communes sur le territoire desquelles les spectacles étaient donnés.
 
@@ -7467,12 +7239,11 @@ S’agissant du taux applicable, le taux réduit de 5,5 % était rendu possible 
 
 <!-- p. 203 -->
 <!-- entete-page: Annexe III 28 -->
-<!-- pied-page: - 28 - -->
 
 La suppression du taux réduit permettrait une recette supplémentaire comprise entre 90 et 150 M€, selon le nombre de billets d’entrée aux manifestations sportives qui sera écoulé annuellement. Elle pourrait intervenir au PLF 2025, après que les Jeux olympiques et paralympiques de Paris se sont déroulés. La suppression du taux réduit revient à une augmentation de 14 %environ du prix de vente du billet, toutes choses égales par ailleurs. À titre d’illustration, un billet d’entrée à un match – facturé 100 € hors taxes – verrait son prix de vente passer de 105,50 € à 120 € (cf. tableau 19).
 
 <!-- tableau id=p203-t191 pages=203 -->
-Tableau 19 : Prix d’un billet d’entrée à un match de sport
+- **Titre** : Tableau 19 : Prix d’un billet d’entrée à un match de sport
 
 | Prix hors taxe | Taux de TVA | Prix toute taxe comprise |
 | --- | --- | --- |
@@ -7480,14 +7251,14 @@ Tableau 19 : Prix d’un billet d’entrée à un match de sport
 | › | 20 % | 120,00 € |
 | 45 € | 5,5 % | 47,50 € |
 |  | 20 % | 54,00 € |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 La loi de finances pour 202446 a étendu le taux réduit de 5,5 % aux droits d’entrée des spectateurs aux compétitions de jeux vidéo (e-sport), qui s’applique depuis le 1er janvier 2024. La mission recommande la suppression de ce taux réduit au même titre que celui sur les autres compétitions sportives.
 
 <!-- tableau id=p203-t361 pages=203 -->
-Tableau 20 : Fiche synthétique
+- **Titre** : Tableau 20 : Fiche synthétique
 
 |  |  |  |
 | --- | --- | --- |
@@ -7502,9 +7273,9 @@ Tableau 20 : Fiche synthétique
 | Chiffrage (en M€) | 2022 | 60 |
 |  | Prévision 2023 | 56 |
 |  | Prévision 2024 | 60 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 2.1.7. Le taux de 10 % applicable à la fourniture de logements dans les terrains de camping classés (135 M€)
 
@@ -7514,7 +7285,6 @@ Le taux de 10 % applicable à la fourniture de logements dans les terrains de ca
 
 <!-- p. 204 -->
 <!-- entete-page: 29 Annexe III -->
-<!-- pied-page: - 29 - -->
 
 Avant 2018, pour pouvoir bénéficier du taux de TVA réduit, les campings devaient respecter deux conditions :
 
@@ -7525,7 +7295,7 @@ Avant 2018, pour pouvoir bénéficier du taux de TVA réduit, les campings devai
 En France, 79 % des établissements de camping sont classés. Ils représentent 96 % des nuitées totales en camping (cf. tableau 21).
 
 <!-- tableau id=p204-t235 pages=204 -->
-Tableau 21 : Données sur le parc et la fréquentation des campings en 2022 selon le classement
+- **Titre** : Tableau 21 : Données sur le parc et la fréquentation des campings en 2022 selon le classement
 
 | Type d'hébergement | Nombre d'établissements | Nombre d'emplacements (en K) | Taux d'occupation (en %) | Nuitées totales (en M) | Nuitées étrangères (en M) |
 | --- | --- | --- | --- | --- | --- |
@@ -7536,9 +7306,9 @@ Tableau 21 : Données sur le parc et la fréquentation des campings en 2022 selo
 | 4 étoiles | 1 175 | 203 | 45,8 | 53 | 13 |
 | 5 étoiles | 243 | 79 | 54,7 | 26 | 10 |
 | Ensemble | 6 554 | 645 | 39,5 | 136 | 39 |
-<!-- /tableau -->
 
-Source : Mission, d’après données INSEE.
+- **Source** : Mission, d’après données INSEE.
+<!-- /tableau -->
 
 La mission a recensé deux évaluations disponibles :
 
@@ -7562,7 +7332,6 @@ Parmi les trois objectifs cités en sus, l’objectif d’équité fiscale tout 
 
 <!-- p. 205 -->
 <!-- entete-page: Annexe III 30 -->
-<!-- pied-page: - 30 - -->
 
 - l’objectif de soutien au développement de l’hôtellerie en plein air a été également atteint. Ce segment est désormais le leader dans le secteur de l’hébergement marchand en France. En effet, les campings représentaient 36 % de l’offre marchande d’hébergement touristique en France en 2023. Cependant, ce taux ne semblerait pas être déterminant dans l’atteinte de cette position pour les campings puisque l’intégralité de l’hôtellerie bénéficie d’un taux de 10 %. Ce dispositif ne représente donc pas un avantage compétitif favorisant cette offre plutôt qu’une autre ;
 
@@ -7587,7 +7356,7 @@ Note : Hors logements de particuliers loués via des plateformes sur internet et
 Ainsi la suppression du taux réduit ferait passer le coût d’un séjour de 8 jours pour une famille de deux adultes et deux enfants de 840 € à 917 €, soit une augmentation de 9 % environ.
 
 <!-- tableau id=p205-t603 pages=205 -->
-Tableau 22 : Fiche synthétique
+- **Titre** : Tableau 22 : Fiche synthétique
 
 |  |  |
 | --- | --- |
@@ -7604,7 +7373,6 @@ Tableau 22 : Fiche synthétique
 
 <!-- p. 206 -->
 <!-- entete-page: 31 Annexe III -->
-<!-- pied-page: - 31 - -->
 
 <!-- tableau id=p206-t071 pages=206 -->
 |  |  | IGF, juin 2011, « Rapport du Comité d'évaluation des dépenses fiscales et des niches sociales » |
@@ -7613,9 +7381,9 @@ Tableau 22 : Fiche synthétique
 | Chiffrage (en M€) | 2022 | 135 |
 |  | Prévision 2023 | 126 |
 |  | Prévision 2024 | 136 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 ###### 2.1.8. Le taux de 5,5 % applicable aux théâtres, cirques, concerts, spectacles de variété, sur les droits d’entrée dans les salles de cinéma et des parcs zoologiques (280 M€)
 
@@ -7628,7 +7396,7 @@ La suppression de ce taux réduit permettrait une économie comprise entre 200 e
 La mission note qu’au Royaume-Uni la TVA sur les billets de spectacle a été abaissée à 5 % en juillet 2020 en raison des difficultés économiques liées à la pandémie puis remontée à 12,5 % en octobre 2021 et au taux normal de 20 % en 2022.
 
 <!-- tableau id=p206-t458 pages=206 -->
-Tableau 23 : Fiche synthétique
+- **Titre** : Tableau 23 : Fiche synthétique
 
 |  |  |  |
 | --- | --- | --- |
@@ -7644,13 +7412,12 @@ Tableau 23 : Fiche synthétique
 | Chiffrage (en M€) |  |  |
 |  | Prévision 2023 260 |  |
 |  | 2022 Prévision 2023 Prévision 2024 | 280 260 280 |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 <!-- p. 207 -->
 <!-- entete-page: Annexe III 32 -->
-<!-- pied-page: - 32 - -->
 
 ###### 2.2. Un relèvement du taux intermédiaire de TVA de 10 à 12,5 % permettrait un gain potentiel de 3 milliards d’euros environ
 
@@ -7661,7 +7428,7 @@ Le taux réduit à 10 % concerne 24 dispositifs dont treize sont considérés co
 Tableau 24 : Liste des biens et services bénéficiant du taux intermédiaire à 10 % et considérés
 
 <!-- tableau id=p207-t275 pages=207-208 -->
-comme dépenses fiscales en PLF 2024
+- **Titre** : comme dépenses fiscales en PLF 2024
 
 | Taux | Numéro | Réalisation › 2022 › (en M€) |
 | --- | --- | --- |
@@ -7710,24 +7477,21 @@ comme dépenses fiscales en PLF 2024
 
 <!-- p. 208 -->
 <!-- entete-page: 33 Annexe III -->
-<!-- pied-page: - 33 - -->
 
 <!-- p. 207 -->
 <!-- entete-page: Annexe III 32 -->
-<!-- pied-page: - 32 - -->
 
 [^49]: 49 Conseil des prélèvements obligatoires, février 2023, rapport particulier n° 4, « La taxe sur la valeur ajoutée (TVA) comme outil de politique économique ».
 
 <!-- p. 208 -->
 <!-- entete-page: 33 Annexe III -->
-<!-- pied-page: - 33 - -->
 
 Source : Mission, d’après Voies et moyens PLF 2024.
 
 Tableau 25 : Liste des biens et services bénéficiant du taux intermédiaire à 10 % et non
 
 <!-- tableau id=p208-t236 pages=208 -->
-considérés comme dépenses fiscales
+- **Titre** : considérés comme dépenses fiscales
 
 |  | Coût 2022 (en M€) |
 | --- | --- |
@@ -7745,15 +7509,14 @@ considérés comme dépenses fiscales
 | Taux de 10 % pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale ou départementale | N.D. |
 | Taux de 10 % pour les travaux sylvicoles et d'exploitation forestière réalisés au profit d'exploitants agricoles | N.D. |
 | Total – 11 dispositifs | 3 666 |
-<!-- /tableau -->
 
-Source : Mission, d’après note d’exécution budgétaire de la Cour des comptes.
+- **Source** : Mission, d’après note d’exécution budgétaire de la Cour des comptes.
+<!-- /tableau -->
 
 Parmi les pays européens disposant de deux taux réduits, la France choisit d’appliquer un taux (10 %) qui se situe à la douzième position. La moyenne non pondérée de ces taux réduits est de 11,6 %.
 
 <!-- p. 209 -->
 <!-- entete-page: Graphique 6 : Taux intermédiaires dans l’UE Annexe III 34 -->
-<!-- pied-page: - 34 - -->
 
 20
 
@@ -8430,7 +8193,6 @@ La hausse du niveau du premier taux réduit (passage de 10 % à 12,5 %) permettr
 
 <!-- p. 225 -->
 <!-- entete-page: Pièce jointe 2 -->
-<!-- pied-page: - 1 - -->
 
 #### Paris, le O 9 NOV. 2123
 

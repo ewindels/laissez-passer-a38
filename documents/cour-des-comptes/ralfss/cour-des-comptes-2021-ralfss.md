@@ -32,7 +32,6 @@ errata: []
 ###### Octobre 2021
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Sommaire
 
@@ -64,7 +63,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 <!-- sommaire -->
 - II - Avis de la Cour sur la cohérence du tableau patrimonial au 31 décembre 2020 — p. 97
@@ -94,7 +92,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -128,7 +125,6 @@ errata: []
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 <!-- sommaire -->
 - Troisième partie Relancer et accélérer les chantiers de réforme et d’amélioration de la gestion — p. 263
@@ -160,7 +156,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 7
@@ -177,7 +172,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Procédures et méthodes
 
@@ -195,7 +189,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -214,7 +207,6 @@ Le rapporteur général était M. Seiller, conseiller maître, et son adjoint é
 Le projet de rapport a été délibéré par la sixième chambre de la Cour les 22 et 25 janvier, 12, 19, 24 et 29 mars, 2 et 12 avril, 12, 17, 19 mai, 22 et 25 juin, 14 septembre 2021.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -231,7 +223,6 @@ Le projet de rapport a été examiné et approuvé, le 1er juin et les 6 et 15 j
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour des comptes et des autres juridictions financières : www.ccomptes.fr. Ils sont diffusés par La Documentation française.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Délibéré
 
@@ -256,7 +247,6 @@ M. Thornary, secrétaire général, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 30 septembre 2021.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Introduction générale
 
@@ -276,7 +266,6 @@ Après le rapport sur la situation et les perspectives des finances publiques1 e
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Contenir les dépenses et l’endettement de la sécurité sociale
 
@@ -293,7 +282,6 @@ La forte augmentation des dépenses de santé, avec la dégradation des recettes
 Pour contribuer à mieux maîtriser l’évolution des dépenses sociales, des améliorations de l’organisation et du périmètre des lois de financement de la sécurité sociale pourraient être utiles (chapitre II). Apparaît par ailleurs indispensable une articulation plus rigoureuse entre les objectifs de maîtrise des dépenses d’assurance maladie et les actions visant à une meilleure satisfaction des besoins de santé de la population par des soins plus pertinents et de qualité (chapitre III).
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -317,7 +305,6 @@ Dès à présent, il est certain que le plafond de 92 Md€ d’autorisation de 
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Le fonctionnement de la sécurité sociale devrait reposer sur le principe consistant à ne pas financer par l’emprunt, et donc par un déport sur les générations futures, la couverture des risques sociaux d’aujourd’hui. Le retour à l’équilibre des comptes est à cet égard un impératif de bonne gestion des finances sociales.
 
@@ -332,7 +319,6 @@ Incluse dans le projet de loi qui fixe le cadre financier de l’année à venir
 Plusieurs évolutions pourraient par ailleurs s’attacher à corriger certaines limites de la loi de financement proprement dite. Parmi les plus importantes, figureraient : l’obligation faite au Gouvernement de déposer, en cours d’exercice, un projet de loi rectificative en cas de remise en cause substantielle des prévisions de résultats votés à l’automne précédent, comme cela est fait pour le budget de l’État ; l’extension de l’exercice de prévision à l’ensemble des dépenses de protection sociale, notamment celles d’assurance retraite complémentaire et d’assurance chômage ; le renforcement de la cohérence entre les LFSS et la programmation pluriannuelle des dépenses publiques adoptée par le Parlement ou transmise à la Commission européenne ; l’inclusion dans la loi de
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -354,7 +340,6 @@ Les marges de manœuvre des Agences régionales de santé méritent en particuli
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### La sortie nécessaire des modes de gestion de crise
 
@@ -379,7 +364,6 @@ et la coordination entre professionnels de santé
 Comparée à d’autres pays, la France a plutôt anticipé l’émergence de la télésanté, un cadre juridique ayant été défini pour son usage dès la fin
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -401,7 +385,6 @@ De manière plus générale, différentes réformes au début de la précédente
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Relancer et accélérer les chantiers de réforme et d’amélioration de la gestion (Partie III)
 
@@ -412,7 +395,6 @@ La transformation du système de santé doit en effet viser une meilleure prise 
 Ces enjeux sont illustrés à travers quatre chapitres qui soulignent l’importance de la nécessaire adaptation des méthodes de financement des établissements de santé ou des établissements et services médico-sociaux (chapitre VII), de la dématérialisation des prescriptions médicales (chapitre VIII), ou de la gestion de certains dispositifs de sécurité sociale ou de solidarité, comme la reconnaissance et la réparation des accidents de travail et des maladies professionnelles (chapitre IX) ou l’allocation de solidarité aux personnes âgées et l’allocation de rentrée scolaire (chapitre X).
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -438,7 +420,6 @@ La loi du 24 juillet 2019 relative à l’organisation et à la transformation d
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Pour que le système de santé bénéficie pleinement de la prescription électronique, l’obligation de dématérialisation doit être appliquée à l’ensemble des prescriptions médicales, y compris celles effectuées à l’hôpital et exécutées en ville. En outre, la priorité devrait être donnée à l’aboutissement des chantiers techniques de codage et de structuration des données de prescription, dont dépend une grande partie des gains attendus de la dématérialisation.
 
@@ -451,7 +432,6 @@ La branche des accidents de travail et des maladies professionnelles, dite « br
 Certains aspects singuliers caractérisent ce contexte de gestion particulier. Ainsi, l’application du principe de présomption à certaines maladies, dont les causes sont généralement d’origines multiples et non exclusivement professionnelles, conduit à ce que les troubles musculo-squelettiques représentent plus de 80 % des maladies professionnelles reconnues en France, ce qui la démarque fortement des autres pays européens. Doit également être noté le fait que les décisions de reconnaissance prises par les caisses sont régulièrement contestées par les entreprises de grande taille, dans le but de réduire l’impact financier qu’ont les sinistres subis par leurs salariés sur les cotisations dont elles sont redevables.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -470,7 +450,6 @@ Des évolutions des dispositifs semblent cependant souhaitables.
 En particulier, les règles d’attribution du minimum vieillesse, très complexes, mériteraient d’être simplifiées, ce qui permettrait de réduire les causes d’erreurs et de fraudes, mais également de faciliter l’information du public sur cette allocation, caractérisée par une proportion importante de personnes qui ne font pas valoir leurs droits. Le bénéfice de l’allocation de rentrée scolaire pourrait être recentré sur les familles aux revenus les plus bas, et le barème de l’allocation de rentrée scolaire gagnerait à être ajusté, à coût constant, pour mieux couvrir les dépenses liées à la scolarité des enfants les plus âgés.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 # Récapitulatif des recommandations
 
@@ -488,7 +467,6 @@ En particulier, les règles d’attribution du minimum vieillesse, très complex
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Chapitre II – Les lois de financement de la sécurité sociale : un cadre à réformer
 
@@ -505,7 +483,6 @@ En particulier, les règles d’attribution du minimum vieillesse, très complex
 \8. Améliorer les conditions de l’exercice par le Parlement de sa mission constitutionnelle de contrôle des finances sociales, notamment en détaillant à un niveau approprié les dépenses et les recettes par nature, en explicitant l’ensemble des hypothèses sous-jacentes à la trajectoire
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -531,7 +508,6 @@ financière pluriannuelle et en exprimant l’ensemble des données en millions 
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### DEUXIÈME PARTIE
 
@@ -554,7 +530,6 @@ financière pluriannuelle et en exprimant l’ensemble des données en millions 
 \19. Accompagner le développement de la télésanté dans une logique de coordination des soins en mobilisant prioritairement les GHT, les hôpitaux de proximité et les structures d’exercice coordonné et en prévoyant, dans les chantiers de réforme tarifaire, des modes de
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -582,7 +557,6 @@ financement autres que le paiement à l’acte (ministère chargé de la sécuri
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### TROISIÈME PARTIE
 
@@ -605,7 +579,6 @@ financement autres que le paiement à l’acte (ministère chargé de la sécuri
 \33. Étendre le champ de l’obligation de dématérialisation des prescriptions, à tous les actes, biens et produits de santé prescrits et effectués ou dispensés par l’ensemble des acteurs du système de santé en ville et à l’hôpital, en remédiant à plusieurs omissions (arrêts de travail prescrits en établissement de santé, transports effectués en taxi
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -629,7 +602,6 @@ conventionné et dispositifs médicaux commercialisés par des prestataires de s
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Chapitre X – Le minimum vieillesse et l’allocation de rentrée scolaire : une contribution forte à la réduction de la pauvreté, des performances de gestion contrastées
 
@@ -648,14 +620,12 @@ conventionné et dispositifs médicaux commercialisés par des prestataires de s
 \44. Mettre à l’étude, dans un souci de cohérence et de simplification, la suppression de la réduction d’impôt pour frais de scolarité dans l’enseignement secondaire et le redéploiement de la dépense, à coût budgétaire constant, pour ajuster les montants de l’ARS attribuée aux collégiens et lycéens des familles modestes (ministère chargé de la sécurité sociale, ministère chargé du budget).
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Première partie
 
 ## Contenir les dépenses et l’endettement de la sécurité sociale
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre I
 
@@ -666,7 +636,6 @@ conventionné et dispositifs médicaux commercialisés par des prestataires de s
 ## conséquences de la crise sanitaire
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -684,7 +653,6 @@ En 2020, la sécurité sociale a enregistré un déficit sans précédent (I), E
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### I - La dégradation des finances sociales en 2020
 
@@ -705,7 +673,6 @@ La crise de la covid 19 est à l’origine d’une rupture dans la trajectoire f
 [^6]: 6 Le FSV finance une partie des droits non contributifs de retraite.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -721,12 +688,9 @@ Toutes les branches ont enregistré des déficits, même les branches famille et
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
-
-###### Tableau n° 1 : soldes 2020 comparés à la prévision initiale et à 2019
 
 <!-- tableau id=p042-t205 pages=42 -->
-Tableau n° 1 : soldes 2020 comparés à la prévision initiale et à 2019
+- **Titre** : Tableau n° 1 : soldes 2020 comparés à la prévision initiale et à 2019
 
 | En Md€ | Réalisé 2020 | LFSS 2020 | Écart | Réalisé 2019 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -740,9 +704,9 @@ Tableau n° 1 : soldes 2020 comparés à la prévision initiale et à 2019
 | Total RG + FSV | - 38,7 | - 5,4 | - 33,2 | - 1,9 | - 36,8 |
 | Régimes obligatoires de base | - 37,3 | - 4,5 | - 32,8 | - 0,1 | - 37,2 |
 | Total ROB + FSV | - 39,7 | - 5,9 | - 33,8 | - 1,7 | - 38,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFSS 2020 et les comptes définitifs 2019 et 2020 Note : la ligne relative aux régimes obligatoires de base inclut le régime général.
+- **Source** : Cour des comptes d’après la LFSS 2020 et les comptes définitifs 2019 et 2020 Note : la ligne relative aux régimes obligatoires de base inclut le régime général.
+<!-- /tableau -->
 
 Le déficit de la branche maladie (30,4 Md€ en 2020 contre 1,5 Md€ en 2019) représente la plus grande partie du déficit global. Cette branche a subi à la fois une chute des produits (- 6,9 Md€ par rapport à 2019) et une hausse massive des charges (+ 22,2 Md€) expliquant l’essentiel de la hausse des dépenses du régime général.
 
@@ -753,7 +717,6 @@ Si le déficit de l’ensemble des régimes de base de sécurité sociale et du 
 [^7]: 7 La loi n° 2020-992 du 7 août 2020 relative à la dette sociale et à l’autonomie a prévu le versement intégral en 2020 par le fonds de réserve des retraites (FRR) à la branche vieillesse de la fraction de la soulte versée en 2005 par les IEG au titre de l’adossement à celle-ci de leur régime spécial de retraite.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -775,12 +738,9 @@ Les produits du régime général et du FSV, nets de charges de recouvrement, on
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
-
-###### Tableau n° 2 : produits nets 2020 du régime général et du FSV par nature
 
 <!-- tableau id=p044-t218 pages=44 -->
-Tableau n° 2 : produits nets 2020 du régime général et du FSV par nature
+- **Titre** : Tableau n° 2 : produits nets 2020 du régime général et du FSV par nature
 
 | En Md€ | Réalisé 2020 | LFSS 2020 | Écart | Écart en % | Réalisé 2019 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -801,23 +761,20 @@ Tableau n° 2 : produits nets 2020 du régime général et du FSV par nature
 | Transferts nets reçus | 8,9 | 3,7 | 5,2 | 140,5 % | 4,0 | 4,9 | 122,5 % |
 | Autres produits nets | 8,3 | 6,3 | 2,0 | 31,7 % | 6,7 | 1,6 | 23,9 % |
 | Total produits RG + FSV | 390,8 | 409,6 | - 18,8 | - 4,6 % | 402,6 | - 11,8 | - 2,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2020 et de la CCSS de juin 2021
+- **Source** : Cour des comptes, d’après les données de la LFSS 2020 et de la CCSS de juin 2021
+<!-- /tableau -->
 
 En dehors de la branche vieillesse, qui a bénéficié du versement de la soulte des IEG, les produits de l’ensemble des branches, ainsi que ceux du FSV, ont diminué par rapport à 2019.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
 45
 
-###### Tableau n° 3 : produits nets 2020 du régime général et du FSV
-
 <!-- tableau id=p045-t210 pages=45 -->
-Tableau n° 3 : produits nets 2020 du régime général et du FSV
+- **Titre** : Tableau n° 3 : produits nets 2020 du régime général et du FSV
 
 | En Md€ | Réalisé 2020 | LFSS 2020 | Écart | Écart en % | Réalisé 2019 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -828,9 +785,9 @@ Tableau n° 3 : produits nets 2020 du régime général et du FSV
 | Régime général | 391,6 | 409,4 | - 17,9 | - 4,4 % | 402,4 | - 10,9 | - 2,7 % |
 | FSV | 16,7 | 18,2 | - 1,5 | - 8,2 % | 17,2 | - 0,5 | - 3,0 % |
 | RG+FSV | 390,8 | 409,6 | - 18,8 | - 4,6 % | 402,6 | - 11,8 | - 2,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2020 et de la CCSS de juin 2021
+- **Source** : Cour des comptes, d’après les données de la LFSS 2020 et de la CCSS de juin 2021
+<!-- /tableau -->
 
 L’évolution défavorable des produits nets a quatre causes essentielles : les effets de la récession économique ; le recours massif à l’activité partielle par les employeurs de salariés ; la réduction drastique des montants de prélèvements sociaux appelés auprès des travailleurs indépendants ; la hausse des charges de dépréciations de créances de prélèvements sociaux sur les employeurs et les travailleurs indépendants.
 
@@ -846,7 +803,6 @@ Les recettes de TVA, qui représentent un cinquième de celles de la branche mal
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La crise a par ailleurs eu des effets contrastés entre la CSG sur les revenus du patrimoine, stables ou presque (- 0,6 %), et celle sur les revenus de placement (- 11 %), qui ont subi l’effet de la chute brutale des cours boursiers en mars 2020, suivie d’une remontée progressive.
 
@@ -863,7 +819,6 @@ En dehors de l’activité partielle, le dynamisme de la CSG sur les revenus de 
 cotisations au 1er janvier 2019, n’est plus assurée par une fraction de taxe sur les salaires, mais par une fraction de TVA. 14 Le calcul précis supposerait de prendre en compte la diversité des dispositifs d’allègements généraux ou spécifiques auxquels les entreprises auraient pu prétendre en l’absence d’activité partielle.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -887,7 +842,6 @@ La déclaration par les travailleurs indépendants de leurs revenus professionne
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 4 - La hausse des dépréciations de créances de prélèvements sociaux sur les cotisants
 
@@ -904,7 +858,6 @@ Enfin, celle des contributions autres que la CSG (+ 1,2 Md€, soit + 17,6 %) tr
 de leurs modalités particulières d’appel cette même année, par rapport à ceux issus des déclarations de revenus professionnels 2020 effectuées en 2021. Sur ce point, voir Cour des comptes, Certification des comptes du régime général de sécurité sociale - exercice 2020, mai 2021, La Documentation française, disponible sur www.ccomptes.fr. 16 Voir chapitre IV du présent rapport : « Les organismes de sécurité sociale dans la crise sanitaire, premiers constats ».
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -916,10 +869,8 @@ lors du confinement de la population leur a permis de réaliser certaines écono
 
 En 2020, les charges nettes du régime général et du FSV ont atteint 429,4 Md€, soit une hausse de 24,9 Md€ par rapport à 2019 (+ 6,2 %) et un dépassement de 14,6 Md€ de l’objectif de dépenses de la LFSS 2020 (+ 3,5 %). Cet écart se concentre sur la branche maladie, qui a porté l’essentiel des dépenses liées à des mesures de crise.
 
-###### Tableau n° 4 : charges nettes des branches du régime général et du FSV
-
 <!-- tableau id=p049-t362 pages=49 -->
-Tableau n° 4 : charges nettes des branches du régime général et du FSV
+- **Titre** : Tableau n° 4 : charges nettes des branches du régime général et du FSV
 
 | en Md€ | Réalisé 2020 | LFSS 2020 | Écart | Écart en % | Réalisé 2019 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,9 +881,9 @@ Tableau n° 4 : charges nettes des branches du régime général et du FSV
 | Total régime général | 427,8 | 413,2 | 14,6 | 3,5 % | 402,8 | 25,0 | 6,2 % |
 | FSV | 19,1 | 18,2 | 0,9 | 5,1 % | 18,8 | 0,3 | 1,7 % |
 | Régime général + FSV | 429,4 | 414,8 | 14,6 | 3,5 % | 404,5 | 24,9 | 6,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la LFSS 2020 et de la CCSS de juin 2021
+- **Source** : Cour des comptes, d’après les données de la LFSS 2020 et de la CCSS de juin 2021
+<!-- /tableau -->
 
 ###### 1 - Un dépassement de l’Ondam proche de 14 Md€
 
@@ -942,12 +893,9 @@ La LFSS 2020 avait fixé l’objectif national des dépenses d’assurance malad
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
-
-###### Tableau n° 5 : exécution 2020 de l’Ondam comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
 
 <!-- tableau id=p050-t262 pages=50 -->
-Tableau n° 5 : exécution 2020 de l’Ondam comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
+- **Titre** : Tableau n° 5 : exécution 2020 de l’Ondam comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
 
 | En M€ | Réalisé 2020 (p) | LFSS 2020 | Écart | Écart en % | Réalisé 2019 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -968,7 +916,6 @@ Depuis lors, le rapport de la commission des comptes de la sécurité sociale de
 [^19]: 19 Loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022. 20 L’Ondam définitif n’est arrêté qu’en année n+2, après connaissance du montant définitif des remises pharmaceutiques et des dépenses de soins rattachées à l’exercice.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -996,12 +943,9 @@ Les dépenses de soins de ville, d’un montant de 94,9 Md€, ont augmenté de 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
-
-###### Tableau n° 6 : exécution 2020 des soins de ville comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
 
 <!-- tableau id=p052-t217 pages=52 -->
-Tableau n° 6 : exécution 2020 des soins de ville comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
+- **Titre** : Tableau n° 6 : exécution 2020 des soins de ville comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
 
 | En M€ | Réalisé 2020 (p) | LFSS 2020 | Écart | Écart en % | Réalisé 2019 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,12 +968,11 @@ Tableau n° 6 : exécution 2020 des soins de ville comparée à l’objectif ini
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
 <!-- tableau id=p053-t176 pages=53 -->
-53
+- **Titre** : 53
 
 | En M€ | Réalisé 2020 (p) | LFSS 2020 | Écart | Écart en % | Réalisé 2019 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1056,7 +999,6 @@ Certaines professions ou activités font toutefois exception. C’est le cas des
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 De manière générale, les revalorisations d’honoraires décidées dans le cadre des négociations conventionnelles ont un effet important sur les dépenses (au moins + 0,65 Md€), y compris pour des professions affectées par une baisse de leur activité (chirurgiens-dentistes).
 
@@ -1069,7 +1011,6 @@ Enfin, les dépenses liées à des prolongations de droits décidées dans le co
 [^26]: 26 Une incertitude affecte l’intégration ou non de cet objectif de la Cnam à la construction de l’Ondam 2020.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1083,12 +1024,9 @@ Le taux de progression retenu par la LFSS 2020 pour les établissements de sant�
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
-
-###### Tableau n° 7 : exécution 2020 de l’Ondam hospitalier comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
 
 <!-- tableau id=p056-t217 pages=56 -->
-Tableau n° 7 : exécution 2020 de l’Ondam hospitalier comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
+- **Titre** : Tableau n° 7 : exécution 2020 de l’Ondam hospitalier comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
 
 | En M€ | Réalisé 2020 (p) | LFSS 2020 | Écart | Écart en % | Réalisé 2019 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,14 +1042,13 @@ Tableau n° 7 : exécution 2020 de l’Ondam hospitalier comparée à l’object
 | Total ES privés lucratifs | 15 312 | 14 403 | 909 | 6,3 % | 14 250 | 1 062 | 7,5 % |
 | Dotations non régulées | 250 | 247 | 3 | 1,2 % | 252 | - 2 | - 0,9 % |
 | FMESPP | 449 | 449 | 0 | 0,1 % | 647 | - 198 | - 30,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les informations de la direction de la sécurité sociale Note : la décomposition des missions d'intérêt général et d'aide à la contractualisation (Migac) entre secteurs n’est pas déterminée dans les objectifs.
+- **Source** : Cour des comptes d’après les informations de la direction de la sécurité sociale Note : la décomposition des missions d'intérêt général et d'aide à la contractualisation (Migac) entre secteurs n’est pas déterminée dans les objectifs.
+<!-- /tableau -->
 
 Cette forte augmentation est intervenue dans un contexte de diminution de l’activité lors des confinements. À la connaissance de la Cour, les économies potentielles découlant de cette baisse globale d’activité n’ont pas été évaluées et prises en compte dans la détermination des dotations supplémentaires aux établissements de santé.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1133,7 +1070,6 @@ Enfin, 1,1 Md€ ont été consacrés aux revalorisations de rémunérations dan
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 c) L’attribution de moyens supplémentaires au secteur médico-social
 
@@ -1141,19 +1077,17 @@ pour faire face aux conséquences de la crise sanitaire
 
 L’augmentation en LFSS 2020 des sous-objectifs médico-sociaux (+ 3,3 %) traduisait des objectifs d’amélioration de la prise en charge des personnes âgées et handicapées27. En raison de la crise sanitaire, les dépenses ont finalement augmenté de 3 Md€ (+ 14,5 %) par rapport à 2019. Les Ehpad ont été les principaux bénéficiaires de cette augmentation.
 
-###### Tableau n° 8 : exécution 2020 de l’Ondam médico-social comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
-
 <!-- tableau id=p058-t332 pages=58 -->
-Tableau n° 8 : exécution 2020 de l’Ondam médico-social comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
+- **Titre** : Tableau n° 8 : exécution 2020 de l’Ondam médico-social comparée à l’objectif initial de la LFSS 2020 et à l’exécution 2019
 
 | En M€ | Réalisé 2020 (p) | LFSS 2020 | Écart | Écart en % | Réalisé 2019 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes âgées | 11 958 | 9 958 | 2 000 | 20,1 % | 9 578 | 2 379 | 24,8 % |
 | Personnes handicapées | 12 012 | 11 668 | 344 | 2,9 % | 11 357 | 656 | 5,8 % |
 | ONDAM médico-social | 23 970 | 21 626 | 2 344 | 10,8 % | 20 935 | 3 035 | 14,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le rapport de la CCSS de juin 2021
+- **Source** : Cour des comptes d’après le rapport de la CCSS de juin 2021
+<!-- /tableau -->
 
 Initialement prévu à 23,2 Md€, l’objectif global de dépenses (OGD) géré par la Caisse nationale de solidarité pour l’autonomie (CNSA), qui intègre les sous-objectifs de l’Ondam, mais aussi les financements sur les ressources propres de cet organisme, a suivi une évolution parallèle. Il s’est ainsi établi à 25,5 Md€, soit + 3,2 Md€ ou + 14,1 % par rapport à 2019.
 
@@ -1162,7 +1096,6 @@ La hausse des dépenses de l’OGD intègre 2,6 Md€ de dépenses supplémentai
 [^27]: 27 Développement de l’accès aux structures de répit pour les proches aidants, prime pour la formation des aides-soignants, création de nouvelles places, poursuite de la stratégie nationale contre l’autisme.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1186,16 +1119,13 @@ En effet, les pensions d’invalidité (6,7 Md€) ont moins augmenté qu’en 2
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 3 - Des dépenses de la branche vieillesse peu affectées par la crise et toujours dynamiques
 
 En 2020, les charges nettes de la branche vieillesse du régime général ont atteint 139,6 Md€, en retrait de 2,1 Md€ par rapport à la LFSS, mais en hausse de 2,5 Md€ par rapport à 2019 (+ 1,9 %). En leur sein, les charges brutes de prestations légales ont crû de 2,6 %, comme en 2019.
 
-###### Tableau n° 9 : prestations légales du régime général
-
 <!-- tableau id=p060-t353 pages=60 -->
-Tableau n° 9 : prestations légales du régime général
+- **Titre** : Tableau n° 9 : prestations légales du régime général
 
 | M€ | 2020 › Droits › propres | 2020 › Droits › dérivés | 2020 › Total | 2019 › Droits › propres | 2019 › Droits › dérivés | 2019 › Total | Écart | Écart › (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1204,9 +1134,9 @@ Tableau n° 9 : prestations légales du régime général
 | Majorations | 4 202 | 663 | 4 865 | 4 144 | 665 | 4 809 | 56 | 1,2 % |
 | Autres |  |  | 1 |  |  | - 4 | 5 |  |
 | Total | 120 385 | 12 235 | 132 621 | 117 111 | 12 144 | 129 251 | 3 370 | 2,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes de la branche et le rapport de la CCSS de juin 2021
+- **Source** : Cour des comptes d’après les comptes de la branche et le rapport de la CCSS de juin 2021
+<!-- /tableau -->
 
 Tout d’abord, le nombre de bénéficiaires de pensions de droit propre (14,75 millions fin 2020) a peu augmenté (+ 0,3 % par rapport à fin 2019) : la crise sanitaire a ralenti le nombre de demandes de liquidation des droits à retraite (un peu plus de 634 000), tandis que les décès ont augmenté de 9 % par rapport à 2019.
 
@@ -1215,7 +1145,6 @@ En revanche, l’indexation a eu un impact plus important qu’en 2019 (+ 0,7 % 
 Enfin, le montant moyen des prestations, hors revalorisation, a lui aussi augmenté (+ 1,5 % pour les droits propres), les nouveaux pensionnés ayant en moyenne des carrières plus favorables que ceux déjà en paiement.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1229,10 +1158,8 @@ En 2020, les charges nettes de la branche famille ont atteint 50,0 Md€. Leur q
 
 Les charges brutes de prestations légales (31,3 Md€) ont légèrement baissé par rapport à 2019 (- 0,3 %).
 
-###### Tableau n° 10 : prestations légales de la branche famille
-
 <!-- tableau id=p061-t412 pages=61 -->
-Tableau n° 10 : prestations légales de la branche famille
+- **Titre** : Tableau n° 10 : prestations légales de la branche famille
 
 | (M€) | 2020 | 2019 | Écart | Écart (%) |
 | --- | --- | --- | --- | --- |
@@ -1248,15 +1175,14 @@ Tableau n° 10 : prestations légales de la branche famille
 | Autres prestations | 1 398 | 1 322 | 76 | 5,7 % |
 | Dont : allocation éducation enfant handicapé | 1 162 | 1 060 | 102 | 9,7 % |
 | Total des prestations légales | 31 295 | 31 407 | - 112 | - 0,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes de la branche et le rapport de la CCSS de juin 2021
+- **Source** : Cour des comptes d’après les comptes de la branche et le rapport de la CCSS de juin 2021
+<!-- /tableau -->
 
 [^31]: 31 Voir chapitre X du présent rapport, « Le minimum vieillesse et l’allocation de rentrée scolaire ».
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La stagnation des charges d’allocations en faveur de la famille reflète la baisse des naissances (- 1,8 %) et de celle de la population d’enfants âgés de moins de 3 ans (- 1,4 %) et une revalorisation (+ 0,3 %) de la base mensuelle des allocations familiales (BMAF) identique à celle de 2019 et inférieure à l’inflation constatée.
 
@@ -1275,7 +1201,6 @@ Selon les prévisions de la CCSS de septembre 2021, reprises par le projet de lo
 [^32]: 32 Cf. chapitre X du présent rapport, op.cit. 33 Par rapport au rapport de la CCSS, le PLFSS 2022 prévoit une amélioration de 0,5 Md€ du solde prévisionnel de la branche autonomie pour 2021 et une dégradation de même montant de celui de la branche maladie, sous l’effet d’un transfert de recettes de taxe sur les salaires visant à compenser des charges de la nouvelle branche (non recouvrement de créances de prélèvements sociaux et contribution à la couverture des frais de gestion du réseau des Urssaf).
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1283,10 +1208,8 @@ LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI
 
 une amélioration de 4,1 Md€ par rapport à son niveau constaté pour 2020 et de 1,2 Md€ par rapport à celui prévu par la LFSS 2021.
 
-###### Tableau n° 11 : prévisions de soldes 2021 pour les branches du régime général et le FSV
-
 <!-- tableau id=p063-t254 pages=63 -->
-Tableau n° 11 : prévisions de soldes 2021 pour les branches du régime général et le FSV
+- **Titre** : Tableau n° 11 : prévisions de soldes 2021 pour les branches du régime général et le FSV
 
 | En Md€ | PLFSS 2022 (p) | LFSS 2021 (p) | Écart | Réalisé 2020 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -1299,9 +1222,9 @@ Tableau n° 11 : prévisions de soldes 2021 pour les branches du régime génér
 | FSV | - 2,4 | - 2,4 | 0,0 | - 2,5 | 0,1 |
 | Vieillesse + FSV | - 6,1 | - 12,1 | 6,0 | - 6,2 | 0,1 |
 | Régime général et FSV | - 34,6 | - 35,8 | 1,2 | - 38,7 | 4,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le PLFSS 2022, la LFSS 2021 et les comptes 2020
+- **Source** : Cour des comptes d’après le PLFSS 2022, la LFSS 2021 et les comptes 2020
+<!-- /tableau -->
 
 Comme le prévoyait la LFSS 2021, les branches famille et AT-MP, qui partaient d’une situation excédentaire avant la crise, redeviendraient excédentaires en 2021 malgré l’incidence, pour la branche famille, de l’allongement du congé de paternité et d’accueil de l’enfant par la LFSS 202134. Le déficit de la branche vieillesse serait de 6 Md€ inférieur à la prévision et ceux du FSV et de la branche autonomie conformes au niveau attendu. En revanche, celui de la branche maladie serait beaucoup plus élevé que prévu.
 
@@ -1311,7 +1234,6 @@ Selon les prévisions de la CCSS de septembre 2021, reprises par le PLFSS 2022, 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 L’évolution du déficit du régime général et du FSV entre 2020 et 2021 traduit deux mouvements de sens contraire : une forte dynamique des recettes ; une progression presque aussi rapide des dépenses, sous l’effet des mesures du « Ségur de la santé », de dépenses exceptionnelles liées à la crise sanitaire sous-évaluées dans la LFSS 2021 et de dépassements d’autres dépenses, non compensés par des économies.
 
@@ -1326,16 +1248,13 @@ Hormis les transferts (contre-effet du transfert de la soulte IEG en 2020), tous
 [^35]: 35 Hors impacts de la création de la branche autonomie (qui augmente les recettes du régime général de 5,2 Md€, au titre des ressources propres de la CNSA) et du transfert de l’allocation supplémentaire d’invalidité (ASI) du budget de l’État à la branche maladie (compensé par une fraction supplémentaire de TVA de près de 0,3 Md€).
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
 65
 
-###### Tableau n° 12 : prévisions de recettes 2021 pour les branches du régime général et le FSV, par nature et destinataire
-
 <!-- tableau id=p065-t208 pages=65 -->
-Tableau n° 12 : prévisions de recettes 2021 pour les branches du régime général et le FSV, par nature et destinataire
+- **Titre** : Tableau n° 12 : prévisions de recettes 2021 pour les branches du régime général et le FSV, par nature et destinataire
 
 | En Md€ | PLFSS 2022 (p) | LFSS 2021 (p) | Écart | Écart en % | Réalisé 2020 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1355,9 +1274,9 @@ Tableau n° 12 : prévisions de recettes 2021 pour les branches du régime gén�
 | RG | 422,5 | 408,6 | 13,9 | 3,4 % | 391,6 | 30,9 | 7,9 % |
 | FSV | 17,2 | 16,7 | 0,5 | 3,0 % | 16,7 | 0,5 | 3,2 % |
 | RG + FSV | 421,7 | 407,9 | 13,8 | 3,4 % | 390,8 | 31,0 | 7,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le PLFSS 2022, la LFSS 2021 et les comptes 2020
+- **Source** : Cour des comptes d’après le PLFSS 2022, la LFSS 2021 et les comptes 2020
+<!-- /tableau -->
 
 Les recettes de l’exercice 2021 bénéficieront de l’effet base favorable de l’activité et de la masse salariale, qui se sont moins contractées que prévu en 2020, et, surtout, du rebond de l’activité économique en 2021.
 
@@ -1365,7 +1284,6 @@ En 2021, le PIB augmenterait de 6 % en volume. La masse salariale du secteur pri
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Les cotisations sociales brutes augmenteraient de 6,9 %, leur progression étant cependant atténuée par la reprise des allègements généraux induite par la baisse de l’activité partielle.
 
@@ -1386,7 +1304,6 @@ Enfin, la branche maladie bénéficie de recettes exceptionnelles : contribution
 Les recettes pourraient s’inscrire en 2021 à un niveau plus élevé que celui prévu par le projet de loi de financement de la sécurité sociale pour 2022 : dans son avis du 17 septembre 2021 relatif aux projets de loi de finances et de loi de financement de la sécurité sociale pour 2022, le Haut Conseil des finances publiques a estimé « les prévisions d’emploi et de masse salariale pour 2021, qui ne tiennent pas compte des toutes dernières
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1400,10 +1317,8 @@ Selon les prévisions de la CCSS de septembre 2021, reprises par le projet de lo
 
 Ce dépassement se concentre sur la branche maladie et, spécifiquement, sur l’Ondam. Il conduit à annuler pour l’essentiel l’effet favorable du surcroît attendu de recettes sur le niveau du déficit du régime général et du FSV.
 
-###### Tableau n° 13 : prévisions de dépenses nettes 2021 pour les branches du régime général et le FSV
-
 <!-- tableau id=p067-t441 pages=67 -->
-Tableau n° 13 : prévisions de dépenses nettes 2021 pour les branches du régime général et le FSV
+- **Titre** : Tableau n° 13 : prévisions de dépenses nettes 2021 pour les branches du régime général et le FSV
 
 | En Md€ | PLFSS 2022 (p) | LFSS 2021 (p) | Écart | Écart en % | Réalisé 2020 | Écart | Écart en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1415,15 +1330,14 @@ Tableau n° 13 : prévisions de dépenses nettes 2021 pour les branches du régi
 | RG | 454,7 | 442,0 | 12,7 | 2,9 % | 427,8 | 26,9 | 6,3 % |
 | FSV | 19,6 | 19,2 | 0,4 | 2,0 % | 19,1 | 0,5 | 2,4 % |
 | RG+FSV | 456,3 | 443,7 | 12,6 | 2,8 % | 429,4 | 26,9 | 6,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le PLFSS 2022, la LFSS 2021 et les comptes 2020
+- **Source** : Cour des comptes d’après le PLFSS 2022, la LFSS 2021 et les comptes 2020
+<!-- /tableau -->
 
 La LFSS 2021 avait fixé à 225,4 Md€ le montant prévisionnel de l’Ondam. Par rapport à 2020, les dépenses devaient augmenter de 5 Md€, soit + 2,3 % à champ courant, en renouant avec l’évolution prévue par la loi de programmation des finances publiques pour les années 2018 à 2022. Le projet de loi de financement de la sécurité sociale pour 2022 porte à 237,1 Md€ le montant de l’Ondam pour 2021, ce qui traduit une augmentation de 11,7 Md€ par rapport à la LFSS 2021.
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La construction de l’Ondam prenait en compte le retour de l’évolution des dépenses, hors covid et hors Ségur, à une trajectoire proche de celle d’avant-crise (+ 2,4 %), les dépenses supplémentaires liées au « Ségur de la santé », soit 7,9 Md€ au total36, et une forte réduction des dépenses exceptionnelles liées à la crise sanitaire, estimées à 4,3 Md€. La diminution des dépenses de crise devait ainsi compenser la montée en charge des dépenses supplémentaires du « Ségur de la santé ».
 
@@ -1431,10 +1345,8 @@ Le programme de stabilité (Pstab) adressé à la Commission européenne en avri
 
 ###### Tableau n° 14 : dépenses exceptionnelles liées à la crise sanitaire :
 
-###### actualisation de la prévision de l’Ondam 2021 par la commission des comptes de la sécurité sociale de septembre 2021
-
 <!-- tableau id=p068-t405 pages=68 -->
-actualisation de la prévision de l’Ondam 2021 par la commission des comptes de la sécurité sociale de septembre 2021
+- **Titre** : actualisation de la prévision de l’Ondam 2021 par la commission des comptes de la sécurité sociale de septembre 2021
 
 | En Md€ | Provision LFSS 2021 | Dépenses additionnelles | Total |
 | --- | --- | --- | --- |
@@ -1448,14 +1360,13 @@ actualisation de la prévision de l’Ondam 2021 par la commission des comptes d
 | FIR | - | 0,3 | 0,3 |
 | Masques | 0,7 | -0,5 | 0,2 |
 | Total mesures exceptionnelles | 4,3 | 10,5 | 14,8 |
-<!-- /tableau -->
 
-Source : commission des comptes de la sécurité sociale, septembre 2021
+- **Source** : commission des comptes de la sécurité sociale, septembre 2021
+<!-- /tableau -->
 
 [^36]: 36 Dont 6,3 Md€ au titre de la revalorisation et la transformation des métiers (pilier 1), en plus de 1,4 Md€ en 2020, 1,3 Md€ consacrés au financement d’investissements physiques dans les établissements de santé et du rattrapage numérique dans les domaines sanitaire et médico-social (pilier 2) et 0,3 Md€ pour la fédération des acteurs de santé dans les territoires (pilier 4). Par ailleurs, 0,5 Md€ du pilier 2 sont prévus pour le financement d’investissements dans les établissements médico-sociaux, hors périmètre de l’Ondam en 2021.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1477,7 +1388,6 @@ Le dépassement de la prévision de dépenses de l’Ondam de la LFSS 2021 n’e
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### III - La nécessaire définition d’une trajectoire de retour à l’équilibre axée sur la maîtrise des dépenses
 
@@ -1492,7 +1402,6 @@ Pour couvrir ses besoins d’emprunt, l’Acoss procède habituellement à des �
 [^38]: 38 Décrets n° 2020-327 du 25 mars 2020 et n° 2020-603 du 20 mai 2020. 39 Cela correspond à une couverture des besoins pour un mois au lieu de 5/7 jours.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1514,7 +1423,6 @@ La loi du 7 août 2020 relative à la dette sociale et à l’autonomie a ainsi 
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La durée prévisionnelle de vie de la Cades a été prolongée de 2024 à 2033 par une loi organique du 7 août 202040. À hauteur d’une année environ, cet allongement découle d’une réduction des recettes affectées à la Cades, de 2,3 Md€ en 2024, puis de 0,85 Md€ les années suivantes41.
 
@@ -1529,25 +1437,22 @@ Au regard des prévisions de solde des branches du régime général et du FSV d
 [^40]: 40 Loi organique n° 2020-991 du 7 août 2020 relative à la dette sociale et à l'autonomie. 41 Le versement du FRR a été prolongé pour un montant réduit de 2,1 Md€ par an entre 2011 et 2024 à 1,45 Md€ par an entre 2025 et 2033. En revanche, 0,15 point d’assiette de CSG (sur 0,6 point) est réaffecté en 2024 à la branche autonomie. 42 Sur l’opportunité de donner le monopole aux LFSS des lois de reprise des déficits par la Cades, voir le chapitre II du présent rapport, « Les lois de financement de la sécurité sociale : un cadre de prise de décision à réformer ». 43 Ce montant estimatif n’intègre pas les déficits 2020 et 2021 de la CNRACL.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
 73
 
-###### Tableau n° 15 : évolution de la dette sociale portée par la Cades et par l’Acoss (31 décembre 2017 - 31 décembre 2021, en Md€)
-
 <!-- tableau id=p073-t210 pages=73 -->
-Tableau n° 15 : évolution de la dette sociale portée par la Cades et par l’Acoss (31 décembre 2017 - 31 décembre 2021, en Md€)
+- **Titre** : Tableau n° 15 : évolution de la dette sociale portée par la Cades et par l’Acoss (31 décembre 2017 - 31 décembre 2021, en Md€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 (p) |
 | --- | --- | --- | --- | --- | --- |
 | Situation nette négative CADES | 120,8 | 105,3 | 89,1 | 93,0 | 115,6 |
 | Cumul déficits non repris par la Cades (branches maladie, famille, vieillesse, autonomie et FSV) et maintenus à l’Acoss | 20,9 | 22,7 | 25,6 | 47,6 | 49,9 |
 | Total dette sociales (déficits non amortis) | 141,6 | 128,1 | 114,7 | 140,6 | 165,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes des exercices 2017 à 2020, les prévisions de solde du rapport CCSS de septembre 2021, les décrets n° 020-1074 du 19 août 2020 et n°2021-40 du 19 janvier 2021 et l’objectif d’amortissement par la Cades fixé par la LFSS 2021
+- **Source** : Cour des comptes d’après les comptes des exercices 2017 à 2020, les prévisions de solde du rapport CCSS de septembre 2021, les décrets n° 020-1074 du 19 août 2020 et n°2021-40 du 19 janvier 2021 et l’objectif d’amortissement par la Cades fixé par la LFSS 2021
+<!-- /tableau -->
 
 Une part prépondérante de la dette sociale à fin 2021 serait portée par la Cades. En application des lois du 7 août 2020, la Cades a en effet repris en 2020 à l’Acoss 16,4 Md€ de déficits de la branche maladie et du FSV et 3,6 Md€ de déficits du régime agricole des non-salariés44. En 2021, sont programmés une reprise de 33,7 Md€ de déficits des branches du régime général et du FSV et de 1,3 Md€ de déficits de la CNRACL financés par l’Acoss, ainsi qu’un apport de 5 Md€ aux établissements de santé45. Fin 2021, la Cades aura ainsi repris tous les déficits 2019 et une partie des déficits 2020 du régime général et du FSV (23,8 Md€ sur 38,7 Md€).
 
@@ -1563,7 +1468,6 @@ Le projet de loi de financement de la sécurité sociale pour 2022 retient pour 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Au regard de ces prévisions, la crise sanitaire pourrait être à l’origine, à l’horizon 2025, d’environ 8 Md€ de pertes de recettes pour le régime général et le FSV par rapport à celles qui auraient été constatées si la crise sanitaire n’était pas survenue (10 Md€ pour l’ensemble des régimes et le FSV).
 
@@ -1580,7 +1484,6 @@ Ainsi, selon le PLFSS 2022, en l’absence de mesures d’économies, la forte r
 [^46]: 46 Conseil stratégique des industries de santé du 29 juin 2021.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1604,7 +1507,6 @@ L’ampleur des déficits 2020 à 2023 des branches du régime général et du F
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 2 - Un effort de redressement à axer sur les dépenses
 
@@ -1619,7 +1521,6 @@ Par ailleurs, des transferts éventuels de dettes de la sécurité sociale à l�
 [^48]: 48 « Une stratégie de finances publiques pour sortir de la crise : concilier soutien à l’activité et soutenabilité », juin 2021, disponible sur www.ccomptes.fr, 49 Réformes des paramètres des retraites en 2011 et 2014, réformes de la Paje à partir de 2014 et des allocations familiales en 2015, abaissement du rythme d’évolution annuelle de l’Ondam.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1637,7 +1538,6 @@ Le présent rapport souligne l’opportunité d’une régulation des dépenses 
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 une généralisation de la dématérialisation des prescriptions médicales au service de la qualité des prises en charge sanitaire des patients55.
 
@@ -1646,7 +1546,6 @@ Il importe aussi, comme l’a préconisé le Haut Conseil des finances publiques
 [^55]: 55 Chapitre VIII, « La dématérialisation des prescriptions médicales : un facteur d’efficience du système de santé, des chantiers ambitieux à faire aboutir ».
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TRAJECTOIRE FINANCIÈRE DE LA SÉCURITÉ SOCIALE À PARTIR DE 2020 : LE DÉFI DES CONSÉQUENCES DE LA CRISE SANITAIRE
 
@@ -1669,13 +1568,11 @@ Outre l’affectation à la réduction des déficits – et non à de nouvelles 
 La Cour renouvelle par conséquent ses recommandations sur la nécessité de mettre en œuvre ces actions, qu’elle a illustrées dans nombre de ses publications. Le niveau actuel et prévisible des déficits renforce l’enjeu qui s’attache à leur mise en œuvre.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Avis de la Cour sur la cohérence des tableaux d’équilibre et du tableau patrimonial de la sécurité sociale pour l’exercice 2020
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -1694,7 +1591,6 @@ Sous certaines observations portant sur leur présentation et sur la fiabilité 
 [^56]: 56 Le terme de combinaison désigne la consolidation des comptes d’entités qui n’ont pas de liens capitalistiques entre elles, mais qui entretiennent des relations suffisamment étroites pour justifier l’établissement de comptes communs dans lesquels sont éliminées leurs opérations réciproques.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -1714,7 +1610,6 @@ Les « recettes » et les « dépenses » ne correspondent pas à des recettes e
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 correspond à un résultat de comptabilité générale, et non à un solde de trésorerie.
 
@@ -1733,7 +1628,6 @@ Ce déficit aurait été plus important sans l’effet d’une opération non r�
 [^61]: 61 Une première version a été transmise le 30 juillet et une version définitive le 27 août. 62 Cette soulte avait été versée dans le cadre de l’adossement, en 2005, du financement du régime spécial de retraite des industries électriques et gazières (IEG), à la branche vieillesse du régime général.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -1742,7 +1636,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 ###### Tableau n° 16 : tableau d’équilibre du régime général de sécurité sociale au titre de 2020
 
 <!-- tableau id=p085-t232 pages=85 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Produits | Charges | Solde |
 | --- | --- | --- | --- |
@@ -1753,30 +1647,29 @@ En Md€
 | Toutes branches (hors transferts entre branches) en net | 391,6 | 427,8 | - 36,2 |
 | Fonds de solidarité vieillesse | 16,7 | 19,1 | - 2,5 |
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse en net | 390,8 | 429,4 | - 38,7 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 ###### Tableau n° 17 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale
 
 <!-- tableau id=p085-t500 pages=85 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Produits | Charges | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 16,7 | 19,1 | - 2,5 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale.
+- **Source** : direction de la sécurité sociale.
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Tableau n° 18 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2020
 
 <!-- tableau id=p086-t224 pages=86 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1787,9 +1680,9 @@ En Md€
 | Toutes branches (hors transferts entre branches) en net | 499,3 | 536,6 | - 37,3 |
 | Fonds de solidarité vieillesse | 16,7 | 19,1 | - 2,5 |
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse, en net63 | 497,2 | 537,0 | - 39,7 |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale
+- **Source** : direction de la sécurité sociale
+<!-- /tableau -->
 
 La liste triennale annexée au projet de loi de financement pour 2021 mentionne 29 régimes obligatoires de base de sécurité sociale, dont le détail est récapitulé en annexe. En dehors du régime général, les régimes obligatoires de base comprennent douze régimes d’assurance vieillesse, un régime d’assurance maladie, deux régimes d’accidents du travail-maladies professionnelles, un régime mixte d’assurance vieillesse et d’assurance maladie, cinq régimes mixtes d’assurance vieillesse et d’accidents du travail-maladies professionnelles ainsi que huit régimes mixtes d’assurance maladie, d’assurance vieillesse et d’accidents du travail-maladies professionnelles.
 
@@ -1798,7 +1691,6 @@ Plusieurs régimes et fonds ont vu leur modalités d’organisation évoluer dep
 [^63]: 63 Pour les recettes et pour les dépenses, sont déduites du total agrégé les opérations réciproques entre les régimes obligatoires de base de sécurité sociale et le FSV.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -1818,7 +1710,6 @@ En outre, l’appréciation de la Cour tient compte des opinions exprimées sur 
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité sociale, auquel renvoie l’article LO. 132-3 du code des juridictions financières, la Cour a procédé à des vérifications sur les tableaux d’équilibre de l’exercice 2020 établis par la direction de la sécurité sociale, qui seront soumis à l’approbation du Parlement à l’article premier du projet de loi de financement de la sécurité sociale pour 2022.
 
@@ -1837,7 +1728,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 Au-delà des neutralisations des produits et charges réciproques entre les entités comprises dans leur champ que doit décrire l’annexe 4 au projet de loi de financement, les tableaux d’équilibre sont présentés en regroupant en recettes les produits et charges qui concernent les prélèvements sociaux
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -1871,7 +1761,6 @@ Ainsi, les soldes figurant dans les tableaux d’équilibre correspondent à l�
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 - d’une certification par la Cour (régime général de sécurité sociale,
 
@@ -1886,16 +1775,13 @@ La Cour relève que, pour l’exercice 2020, la plupart des rapports des auditeu
 [^66]: 66 Régime des pensions civiles et militaires. 67 Au titre de son régime de retraite. Contrairement à celui de l’Assemblée nationale, le régime de retraite du Sénat n’est pas intégré au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale. 68 Régimes gérés par la Caisse des dépôts et consignations, à l’exception de la CNRACL, ainsi que le régime de retraite de la Banque de France.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
 91
 
-###### Tableau n° 19 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2020 des régimes obligatoires de base et du FSV
-
 <!-- tableau id=p091-t230 pages=91 -->
-Tableau n° 19 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2020 des régimes obligatoires de base et du FSV
+- **Titre** : Tableau n° 19 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2020 des régimes obligatoires de base et du FSV
 
 |  | Branches/ organismes nationaux du régime général | Autres régimes | En % des charges brutes 2020 |
 | --- | --- | --- | --- |
@@ -1903,15 +1789,14 @@ Tableau n° 19 : synthèse des opinions exprimées par les auditeurs externes su
 | Absence de réserve (régimes sans personnalité morale distincte) | - | Régime des pensions des agents de l’État ; régime de retraite de l’Assemblée nationale | 8,8 |
 | Certification avec réserve(s) | Les quatre branches (maladie, AT-MP, vieillesse et famille) du régime général | MSA | 78,5 |
 | Impossibilité de certifier | L’activité de recouvrement du régime général |  | N/A |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour le régime général de sécurité sociale, l’exercice 2020 est un exercice exceptionnel, marqué par le choc que constitue la crise sanitaire. Les conséquences de cette crise, dans ses différentes dimensions, sont considérables, y compris dans le domaine comptable.
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Sans méconnaître certaines avancées, au rythme des évolutions législatives et règlementaires ou des systèmes d’information69, la fiabilité des comptes de l’activité de recouvrement (réseau des Urssaf) et des branches de prestations du régime général de sécurité sociale (maladie, accidents du travail-maladies professionnelles, famille et vieillesse) a enregistré un important recul en 2020. Dans ces conditions, la trajectoire de levée des réserves, sur laquelle les organismes nationaux et leurs tutelles s’étaient engagés depuis plusieurs années70, s’est interrompue pour cet exercice.
 
@@ -1928,7 +1813,6 @@ Concernant l’activité de recouvrement, la Cour a constaté des incertitudes m
 [^70]: 70 Cette trajectoire avait permis à la Cour de certifier les comptes du régime général de sécurité sociale depuis l’exercice 2013, puis de réduire le nombre de ses réserves sur les comptes, passé de 33 pour l’exercice 2013 à 28 pour l’exercice 2019.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -1944,7 +1828,6 @@ Enfin, une partie des remises versées par les entreprises pharmaceutiques au ti
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Les incertitudes et désaccords relevés par la Cour sur les comptes de l’activité de recouvrement affectent la fiabilité des produits et créances de prélèvements sociaux comptabilisés par les branches de prestations.
 
@@ -1959,7 +1842,6 @@ En particulier, le risque de prise en charge de frais de santé non conformes au
 La justification des comptes de la branche maladie est affectée par des limitations aux travaux d’audit et des désaccords portant, notamment, sur des écritures d’inventaire relatives, en particulier, à la comptabilisation des provisions et des charges pour prestations de soins. Ainsi, l’absence d’informations, appropriées et suffisantes, sur les estimations comptables relatives aux dotations hospitalières et à l’activité tarifée des établissements de santé publics et privés non lucratifs (9,1 Md€) a induit une limitation à l’audit. Au titre des mesures exceptionnelles décidées dans le contexte de
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -1975,7 +1857,6 @@ Dans la branche vieillesse, les erreurs en faveur ou au détriment des assurés 
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 c) Les opinions exprimées par les commissaires aux comptes
 
@@ -1986,7 +1867,6 @@ Les comptes des autres régimes pour lesquels la Cour a été destinataire des r
 L’instauration, par la loi du 7 août 2020 relative à la dette sociale et à l’autonomie, de modalités d’amortissement par la Cades des déficits du Fonds de solidarité vieillesse (FSV), qui se traduisent par des dettes non rémunérées à l’égard de la branche vieillesse du régime général, dans l’attente de leur transfert à la Cades, a conduit le commissaire aux comptes de ce fonds à lever la réserve qu’il avait exprimée sur les comptes de ce dernier pour l’exercice 2019.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -2008,16 +1888,13 @@ Le périmètre du tableau patrimonial est moins étendu que celui de la loi de f
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ##### A - Le tableau patrimonial au 31 décembre 2020
 
 Le tableau patrimonial au 31 décembre 2020 présenté ci-après figurera à l’annexe A visée à l’article 2 du projet de loi de financement de la sécurité sociale pour 2022 soumis à l’approbation du Parlement.
 
-###### Tableau n° 20 : tableau patrimonial au 31 décembre 2020
-
 <!-- tableau id=p098-t287 pages=98 -->
-Tableau n° 20 : tableau patrimonial au 31 décembre 2020
+- **Titre** : Tableau n° 20 : tableau patrimonial au 31 décembre 2020
 
 | ACTIF (en Md€) | 2020 | 2019 | Variation | PASSIF (en Md€) | 2020 | 2019 | Variation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2056,12 +1933,11 @@ Tableau n° 20 : tableau patrimonial au 31 décembre 2020
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
 <!-- tableau id=p099-t184 pages=99 -->
-99
+- **Titre** : 99
 
 | ACTIF (en Md€) | 2020 | 2019 | Variation | PASSIF (en Md€) | 2020 | 2019 | Variation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2100,13 +1976,12 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 | Produits à recevoir de l’État | 1,9 | 0,6 | 1,2 |  |  |  |  |
 | Autres actifs (débiteurs divers, comptes d’attente et de régul.) | 5,5 | 6,3 | - 0,8 | Autres passifs (créditeurs divers, compte d’attente et de régul.) (yc charges à payer) | 14,2 | 16,5 | - 2,2 |
 | TOTAL DE L’ACTIF | 177,0 | 148,7 | 28,3 | TOTAL DU PASSIF | 177,0 | 148,7 | 28,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le projet transmis par la direction de la sécurité sociale
+- **Source** : Cour des comptes d’après le projet transmis par la direction de la sécurité sociale
+<!-- /tableau -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Le tableau patrimonial au 31 décembre 2020 traduit une forte dégradation de la situation patrimoniale de la sécurité sociale dans le contexte de la crise sanitaire.
 
@@ -2131,7 +2006,6 @@ D’autre part, le report à nouveau s’améliore (-108,1 Md€ au 31 décembre
 [^73]: 73 Ces derniers n’ont toutefois pas pour objet de compenser les résultats déficitaires des régimes et du FSV relatifs au même exercice. La Cades a pour mission d’amortir les déficits qui lui a été transférés, son résultat annuel excédentaire étant affecté à cet amortissement. Créé pour concourir au financement à long terme des régimes de retraite de base, le FRR verse annuellement 2,1 Md€ à la Cades entre 2011 à 2024 en application de la loi de financement de la sécurité sociale pour 2011. La loi du 7 août précitée prévoit, au-delà de 2024, un versement annuel de 1,45 Md€ du FRR à la Cades sans limitation de durée, et donc implicitement jusqu’à l’extinction du fonds.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -2155,7 +2029,6 @@ Conformément aux dispositions de la loi organique du 13 novembre 2010 relative 
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 En outre, l’appréciation de la Cour tient compte des opinions exprimées sur les comptes des régimes de sécurité sociale, du FSV, de la Cades et du FRR par leurs auditeurs externes (la Cour, s’agissant des branches et de l’activité de recouvrement du régime général, et les commissaires aux comptes respectifs des autres régimes, du FSV, de la Cades et du FRR).
 
@@ -2168,7 +2041,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 [^79]: 79 La détermination et le rapprochement des actifs et passifs réciproques sont justifiés par des accords de soldes, validés par les directeurs comptables et financiers, ou directement à partir des balances comptables auditées.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -2184,7 +2056,6 @@ Par ailleurs, la Cour appelle l’attention sur les cinq éléments suivants, n�
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 \4. une dette de 5,2 Md€ est comptabilisée en contrepartie du transfert à la caisse de réserve des employés de la Banque de France, non dotée de la personnalité morale, décidé par le conseil général de la Banque de France, des actifs représentatifs de la réserve spéciale pour les retraites instituée par l’établissement en 200785. En 2020, cette dette a diminué de 0,5 Md€, sous l’effet du prélèvement effectué au cours de l’exercice sur la réserve spéciale afin de financer le paiement des pensions réglementaires non couvertes par les revenus des portefeuilles de titres. La contrepartie de la réduction de l’avance consentie par la Banque de France est comptabilisée dans les produits de gestion technique ;
 
@@ -2199,7 +2070,6 @@ S’agissant du régime général de sécurité sociale, les données comptables
 [^85]: 85 Les actifs ainsi transférés à compter du 1er janvier 2018 comprenaient l’avance initiale de 2 Md€ de titres de placement et 0,9 Md€ de trésorerie adossée à la réserve spéciale, auxquels se sont ajoutées deux dotations complémentaires en trésorerie, provenant de l’affectation à la réserve spéciale d’une partie du bénéfice de la Banque de France, de 0,7 Md€ et de 1,0 Md€ respectivement, au titre de 2017 et de 2018. 86. Ces titres, essentiellement détenus par les régimes autres que le régime général, sont principalement portés par la CnavPL (1,4 Md€), la MSA (1,2 Md€), la CNBF (0,5 Md€), la CRPCEN (0,2 Md€) et la Banque de France (0,2 Md€). 87. Le plan comptable général (PCG) définit les valeurs de placement comme étant des titres acquis en vue de réaliser un gain à brève échéance, tandis que les titres de participation sont détenus de façon durable et permettent d’exercer une influence sur la société émettrice des titres ou d’en assurer le contrôle.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
@@ -2210,7 +2080,6 @@ les comptes 2019), et la réserve émise par les commissaires aux comptes de la 
 Concernant les entités qui sont comprises dans le champ du tableau patrimonial, mais non dans celui des tableaux d’équilibre, la Cour note que les états financiers du FRR au 31 décembre 2020 ont été certifiés sans réserve par ses commissaires aux comptes. Les états financiers de la Cades ont par ailleurs été certifiés sans réserve par son commissaire aux comptes.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -2230,7 +2099,6 @@ Or, s’agissant des tableaux d’équilibre relatifs à l’exercice 2020, la C
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 - le projet d’annexe 4 au projet de loi de financement qui contient des informations intéressant l’ensemble des tableaux d’équilibre (modalités d’établissement, détail des recettes et des dépenses, analyse des évolutions par rapport à 2019 et par rapport aux prévisions 2020).
 
@@ -2245,14 +2113,11 @@ La Cour formule les recommandations suivantes :
 \2. (recommandation réitérée) mettre fin aux contractions de produits et de charges dans les tableaux d’équilibre, non conformes au cadre normatif fixé par la loi organique relative aux lois de financement de la sécurité sociale, pour l’établissement des comptes des régimes obligatoires de base de sécurité sociale (ministère chargé de la sécurité sociale).
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Annexe
 
-###### Tableau n° 21 : liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche
-
 <!-- tableau id=p109-t295 pages=109-110 -->
-Tableau n° 21 : liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche
+- **Titre** : Tableau n° 21 : liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT-MP |
 | --- | --- | --- | --- |
@@ -2269,15 +2134,13 @@ Tableau n° 21 : liste des régimes (hors régime général) intégrés au table
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATRIMONIAL DE LA SÉCURITÉ SOCIALE POUR L’EXERCICE 2020
 
 <!-- tableau id=p111-t184 pages=111 -->
-111
+- **Titre** : 111
 
 |  | Risque Maladie | Risque Vieillesse | Risque AT-MP |
 | --- | --- | --- | --- |
@@ -2289,7 +2152,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 (*) Régime ne comprenant aucun bénéficiaire en 2019. Source :  liste des régimes annexée au PLFSS 2021.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre II
 
@@ -2298,7 +2160,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 ## sociale : un cadre à réformer
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2316,7 +2177,6 @@ Il apparaît ainsi nécessaire de renforcer les fonctions de constatation et de 
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### I - Renforcer les fonctions de constatation et de prévision annuelles des lois de financement de la sécurité sociale
 
@@ -2331,7 +2191,6 @@ Lorsque le Gouvernement soumet au Parlement le projet de loi de financement annu
 [^90]: 90 Cour des comptes, « Les lois de financement de la sécurité sociale : une ambition à élargir », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, septembre 2014, chapitre V, p. 153-175, La Documentation française, disponible sur www.ccomptes.fr. 91 Cour des comptes, « Les finances publiques : pour une réforme du cadre organique et de la gouvernance », novembre 2020, La Documentation française, disponible sur www.ccomptes.fr. 92 Assemblée nationale, proposition de loi organique nº 4111 (XVème législature) relative aux lois de financement de la sécurité sociale.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 117
 
@@ -2351,7 +2210,6 @@ L’annexe 4 au PLFSS annuel, à caractère informatif, précise l’objet des m
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Les produits et les charges : une information souvent très agrégée
 
@@ -2370,7 +2228,6 @@ Dans les PLFSS récents, l’actuelle annexe 7 relative à l’Ondam a été not
 Cependant, le lien de causalité entre ces déterminants et les évolutions des dépenses prévisionnelles et constatées de l’Ondam soumises à l’approbation du Parlement devrait être plus directement explicité. De
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 119
 
@@ -2388,7 +2245,6 @@ Malgré des améliorations, la représentation des pertes brutes98 de prélèvem
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 En outre, certaines « niches sociales » ont fait l’objet de dispositions juridiques de compensation, non par des dépenses du budget de l’État, mais selon d’autres modalités102, sans que l’information correspondante soit communiquée dans l’annexe 5.
 
@@ -2403,7 +2259,6 @@ L’actuelle annexe 2 aux PLFSS (« organismes de sécurité sociale : gestion, 
 [^102]: 102 Transferts de recettes fiscales à la sécurité sociale ou de dépenses de la sécurité sociale à l’État. C’est notamment le cas des allègements généraux de cotisations sociales (plus de 52 Md€ prévus en 2021 pour les seuls régimes de base de sécurité sociale). 103 Sur les impacts financiers de ces performances opérationnelles, voir Cour des comptes, Certification des comptes du régime général de sécurité sociale - exercice 2020, mai 2021, La Documentation française, disponible sur www.ccomptes.fr. 104 Au nombre de six (maladie, AT-MP, autonomie, famille, retraite et financement), ces documents, dénommés, jusqu’au PLFSS pour 2020, « programmes de qualité et d’efficience » (PQE), ont pour objet de fournir des éléments d’appréciation des résultats des politiques de sécurité sociale. Ils seraient joints au projet de loi d’approbation des comptes. 105 Cour des comptes, « La lutte contre les fraudes aux prestations sociales : des progrès trop lents, un changement d’échelle indispensable », septembre 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 121
 
@@ -2427,7 +2282,6 @@ La loi du 28 juillet 2011106 était rendue nécessaire par l’absence de mesure
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La loi du 8 août 2014107 a quant à elle prévu les dispositions
 
@@ -2444,7 +2298,6 @@ C’est aussi dans le PLFSS 2021, faute de loi de financement rectificative spé
 [^107]: 107 Loi n° 2014-892 du 8 août 2014 de financement rectificative de la sécurité sociale pour 2014. 108 Allègement dégressif des cotisations patronales jusqu’à 1,6 SMIC, réduction du taux des cotisations familiales, allègement des cotisations des travailleurs indépendants, abattement d’assiette de la contribution sociale de solidarité des sociétés. 109 Lois du 23 mars 2020, du 25 avril 2020, du 30 juillet 2020 et du 30 novembre 2020. 110 L’article LO. 111-9-2 du code de la sécurité sociale prévoit qu’en cas d'urgence, les plafonds d’emprunt prévu par la LFSS annuelle peuvent être relevés par décret pris en conseil des ministres après avis du Conseil d'État et information des commissions des affaires sociales de l’Assemblée nationale et du Sénat. La ratification des décrets correspondants doit être demandée au Parlement dans le plus prochain PLFSS.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 123
 
@@ -2462,7 +2315,6 @@ Sans en être, bien entendu, le principal facteur, le renforcement des fonctions
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### comptes ou une détérioration des perspectives financières dans une LFSS rectificative pourrait susciter des efforts d’économies moins tardifs.
 
@@ -2481,7 +2333,6 @@ Une extension du champ des LFSS à l’ensemble des régimes légalement obligat
 [^111]: 111 Cour des comptes, « La situation et les perspectives des finances publiques », juin 2021, La Documentation française, disponible sur www.ccomptes.fr. 112 Cour des comptes, « Les lois de financement de la sécurité sociale : une ambition à élargir », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, septembre 2014 et « Les finances publiques : pour une réforme du cadre organique et de la gouvernance », novembre 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 125
 
@@ -2501,7 +2352,6 @@ En application de l’article LO. 111-4 du CSS, le PLFSS annuel est accompagné 
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Ce rapport – l’actuelle annexe B de la LFSS – est soumis à l’approbation du Parlement. Toutefois, les hypothèses qu’il retient sont incomplètement explicitées. En outre, la cohérence réciproque des projections qui y figurent avec les documents de cadrage des finances publiques dans leur ensemble peut imparfaitement être appréciée. Par ailleurs, en dehors des modalités particulières de suivi de l’Ondam (avis du comité d’alerte proposant des mesures d’économies en cas de risque de dépassement notable de l’objectif)116, les suites à donner aux écarts éventuels par rapport aux prévisions et objectifs annuels et pluriannuels ne sont pas définies. Une révision du cadre normatif des LFSS pourrait favoriser une transparence accrue des choix publics, un suivi plus précis de la traduction qui leur est donnée et l’apport de correctifs en cas d’écart.
 
@@ -2516,7 +2366,6 @@ Aux termes de l’article LO. 111-4 du CSS, l’annexe B « précise les hypoth�
 [^116]: 116 Dans le contexte de crise sanitaire, la LFSS 2021 a suspendu ces dispositions pour l’année 2021. De fait, elles n’avaient pas non plus été appliquées en 2020. 117 Sur les faiblesses méthodologiques de la construction de l’Ondam, voir Cour des comptes, « Les dépenses d’assurance maladie entre 2010 et 2019 : des progrès dans la maîtrise globale des dépenses, des réformes à intensifier », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2020, chapitre II, p. 107-136, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 127
 
@@ -2536,7 +2385,6 @@ L’annexe B ne précise pas non plus si les prévisions de recettes par branche
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Alors que les transferts de recettes ont une incidence significative sur les soldes affichés au titre des différentes branches et du FSV, le silence gardé sur ces derniers peut induire des biais dans la compréhension des perspectives comparées d’évolution des soldes et de leurs déterminants et la communication sur ces sujets. Ainsi, avant la crise sanitaire de 2020, les perspectives de retour à l’équilibre de la branche maladie en 2023 ne résultaient pas seulement d’une évolution de l’Ondam moins rapide que la hausse spontanée des recettes (en fonction des hypothèses de masse salariale et de PIB), mais aussi de transferts continus de recettes en sa faveur.
 
@@ -2551,7 +2399,6 @@ Alors que l’article LO. 111-4 du CSS dispose que les prévisions de l’annexe
 [^120]: 120 Dans l’annexe B de la LFSS 2020, on pouvait ainsi observer, pour la branche famille, une baisse des recettes accompagnée d’un léger tassement de la prévision de solde excédentaire en 2021 et, pour les AT-MP, un plafonnement du solde excédentaire entre 2021 et 2023, la hausse des recettes étant calquée sur celle, ralentie, des dépenses.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 129
 
@@ -2575,7 +2422,6 @@ La comparabilité directe des objectifs de dépenses des régimes obligatoires d
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Quand on opère ce rapprochement, il apparaît cependant que les objectifs de dépenses fixés par les LFSS et les charges constatées tendent à s’inscrire à des niveaux plus élevés.
 
@@ -2592,7 +2438,6 @@ Lorsque la caisse d’amortissement de la dette sociale (Cades) a été créée 
 [^123]: 123 Cour des comptes, « Les finances publiques : pour une réforme du cadre organique et de la gouvernance », novembre 2020, La Documentation française, disponible sur www.ccomptes.fr. 124 Loi organique n° 2020-991 du 7 août 2020 relative à la dette sociale et à l'autonomie et loi n° 2020-992 du 7 août 2020 relative à la dette sociale et à l'autonomie.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 131
 
@@ -2612,7 +2457,6 @@ Les LFSS n’ont jamais comporté de prévision de solde structurel. Tout au plu
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Pour leur part, les LPFP et le Resf ne déclinent pas l’effort et le solde structurels relatifs aux Asso pour la principale composante de ces dernières : les régimes obligatoires de base de sécurité sociale et le FSV.
 
@@ -2629,7 +2473,6 @@ Au-delà de la reprise de 31 Md€ de déficits constatés au 31 décembre 2019 
 [^128]: 128 L'effort structurel correspond à l'incidence des mesures nouvelles sur les recettes et à la contribution des dépenses à l'évolution du solde structurel. 129 S’y ajoute le financement par la Cades de 13 Md€ de dotations aux établissements de santé publics et privés non lucratifs afin de favoriser leur désendettement et la réalisation de dépenses d’investissement.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES LOIS DE FINANCEMENT DE LA SÉCURITÉ SOCIALE : UN CADRE À RÉFORMER 133
 
@@ -2638,7 +2481,6 @@ contraire, un PLFSS rectificatif ou annuel aurait soumis à l’approbation du P
 Ces constats justifieraient que les dispositions organiques relatives aux lois de financement de la sécurité sociale soient modifiées afin d’étendre le champ exclusif des LFSS aux reprises de déficits par la Cades lorsque tout ou partie des déficits concernés par ces opérations présentent un caractère prévisionnel. En outre, la trajectoire de l’actuelle annexe B devrait être présentée dans le cadre de deux rubriques distinctes : avant et après mesures de redressement, y compris au titre des exercices postérieurs à l’exercice en cours et à celui à venir. Ces mesures seraient soumises à l’approbation du Parlement dans un rapport spécial.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -2658,7 +2500,6 @@ La Cour formule ainsi les recommandations suivantes à l’attention des minist�
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 \6. prévoir une obligation de dépôt d’un projet de loi de financement rectificative lorsque les conditions de l’équilibre financier adopté dans la loi de financement initiale se trouvent remises en cause ;
 
@@ -2667,7 +2508,6 @@ La Cour formule ainsi les recommandations suivantes à l’attention des minist�
 \8. améliorer les conditions de l’exercice par le Parlement de sa mission constitutionnelle de contrôle des finances sociales, notamment en détaillant à un niveau approprié les dépenses et les recettes par nature, en explicitant l’ensemble des hypothèses sous-jacentes à la trajectoire financière pluriannuelle et en exprimant l’ensemble des données en millions d’euros, dans les projets de loi de financement comme d’approbation des comptes.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre III
 
@@ -2676,7 +2516,6 @@ La Cour formule ainsi les recommandations suivantes à l’attention des minist�
 ## une régulation à rénover
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2686,7 +2525,6 @@ Les limites de la régulation des dépenses d’assurance maladie étaient déj�
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### I - Malgré les progrès permis par l’Ondam, un problème de soutenabilité accentué par la crise
 
@@ -2703,7 +2541,6 @@ Comme la Cour l’a déjà souligné, depuis 10 ans, les dépenses publiques de 
 [^130]: 130 Ce constat d’un niveau élevé de dépense en comparaison international reste valable après correction des différentiels de prix entre pays. 131 Ces estimations moyennes ne rendent pas compte de la diversité des situations : par exemple, en France, les assurances complémentaires ne sont obligatoires que pour les salariés du privé, limitant la mutualisation des risques entre classes d’âge ou statut sur le marché du travail ; de plus, l’exemption du ticket modérateur pour les affections de longue durée (ALD) induit des redistributions importantes entre patients.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 141
 
@@ -2721,7 +2558,6 @@ Créé en 1996 et voté chaque année par le Parlement depuis la première loi d
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 - les soins de ville et en établissements de santé (relevant de la branche maladie) ;
 
@@ -2742,7 +2578,6 @@ Cette très forte progression des dépenses combine trois dynamiques qu’il con
 [^133]: 133 Nettes des moindres remboursements liés à la baisse de l’activité hors covid 19. 134 Le solde correspond au plan d’investissement (voir ci-dessous). En régime de croisière à horizon 2022, ces contributions seront respectivement portées à 5,9 et 4,8 points.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 143
 
@@ -2758,14 +2593,11 @@ Les revalorisations salariales décidées dans le cadre du « Ségur »135 repr�
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Par ailleurs, l’assurance maladie a initié un nouveau cycle de négociations conventionnelles en 2020139, dont les effets viendront s’ajouter aux conventions passées.
 
-###### Tableau n° 22 : engagements pris par le Gouvernement avant la crise
-
 <!-- tableau id=p144-t311 pages=144 -->
-Tableau n° 22 : engagements pris par le Gouvernement avant la crise
+- **Titre** : Tableau n° 22 : engagements pris par le Gouvernement avant la crise
 
 | Négociations conventionnelles | Négociations en cours (mesures nouvelles s’élevant en moyenne à 540 M€ par an entre 2019-2021) |
 | --- | --- |
@@ -2775,16 +2607,15 @@ Tableau n° 22 : engagements pris par le Gouvernement avant la crise
 | › - hospitalisation à domicile (HAD) | Progression minimale des tarifs et du financement à la qualité de 1,5 % par an jusqu’en 2022 (vs 0,4 % pour les tarifs sur 2011-2019) |
 | › - soins de suite et de réadaptation (SSR) | Progression de l’objectif de dépenses (OD) de 1,9 % par an jusqu’en 2022 (vs 1,4 % sur 2011-2019) |
 | › - psychiatrie (PSY) | Progression de l’OD de 1,9 % par an jusqu’en 2022 (vs 1,0 % sur 2011-2019) |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le Gouvernement a enfin annoncé dans le cadre du Conseil stratégique des industries de santé (Csis)141 des mesures visant à soutenir l’industrie des produits de santé en France avec notamment un objectif de progression des dépenses de médicaments et produits de santé de 2,4 % par an contre 1,7 % sur la décennie précédente. Il a également apporté des garanties de maintien des financements pour les établissements sanitaires et médico-sociaux dans le cadre des réformes de financement en cours.
 
 [^139]: 139 Ce nouveau cycle s’est déjà traduit à l’été 2021 par l’avenant 9 à la convention avec les médecins (dont la durée de validité a été prolongée jusqu’à mars 2023 par l’article 62 LFSS 2021) pour un montant cumulé de dépenses supplémentaires de près de 800 M€. 140 Csis du 10 juillet 2018. 141 Csis du 29 juin 2021.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 145
 
@@ -2802,7 +2633,6 @@ Par ailleurs, bien que plusieurs rapports expliquent les difficultés rencontré
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 À titre d’exemple, pour la fixation du prix des médicaments, le mandat donné par le Gouvernement au Comité économique des produits de santé (CEPS)146 met l’accent sur les enjeux de politique industrielle (attractivité, sécurité des approvisionnements et innovation). L’accord-cadre du 5 mars 2021 entre le CEPS et les Entreprises du médicament (Leem) permet un prix facial plus élevé pour les produits innovants147 fabriqués en France. Il renforce les garanties de stabilité du prix en fonction des investissements réalisés dans l’UE. Il autorise également des hausses des prix en cas de relocalisation. Ces engagements qui se combinent avec l’objectif d’une progression des dépenses de produits de santé de +2,4 % par an annoncé dans le cadre du Csis (voir ci-dessous) font peser sur la branche maladie le coût de mesures relevant davantage de la politique industrielle que du soin.
 
@@ -2813,7 +2643,6 @@ S’il est encore trop tôt pour des conclusions définitives, des rapports conv
 [^146]: 146 Lettre de mission des ministres au président du CEPS, 19 février 2021. 147 Médicaments dont l’amélioration du service médical rendu (ASMR) a été considérée comme la plus élevée, soit sur une échelle de 1 à 5, classés ASMR 1 à 3. 148 Pittet D., Boone L., Moulin A-M., Briet R., Parneix P., Mission indépendante nationale sur l’évaluation de la gestion de la crise covid-19 et sur l’anticipation des risques pandémiques – Rapport final, 18 mai 2021 ; Borowczyk J., Ciotti E., Mission d’information sur l’impact, la gestion et les conséquences dans toutes ses dimensions de l’épidémie de coronavirus-covid 19, rapport d’information n° 3633, Assemblée nationale, 2 décembre 2020 ; Milon A., Deroche C., Jomier B., Vermeillet S., Commission d’enquête du Sénat pour l’évaluation des politiques publiques face aux grandes pandémies à la lumière de la crise sanitaire de la covid-19 et de sa gestion, rapport n° 199, Sénat, 8 décembre 2020.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 147
 
@@ -2831,7 +2660,6 @@ Comme la Cour a déjà eu l’occasion de le souligner, l’annualité de l’On
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 À titre d’exemple, grâce notamment à un système de régulation des dépenses de type prix-volume, les dépenses pharmaceutiques françaises (1,5 % du PIB soit 530 € PPA par habitant en 2018) sont proches de la moyenne européenne (1,4 % du PIB ; 490 € PPA par habitant)154. Cependant, la consommation médicamenteuse française en volume demeure supérieure à l’ensemble de nos voisins européens. Récemment, la Cour alertait notamment sur un niveau élevé de consommation d’antibiotiques, en soulignant qu’outre l’enjeu sanitaire (prévention de l’antibiorésistance), l’assurance maladie pourrait économiser 400 M€ par an si la consommation française était équivalente à celle des Pays-Bas155.
 
@@ -2844,7 +2672,6 @@ Parallèlement, la part des génériques dans le marché pharmaceutique françai
 Voir aussi : Cour des comptes, L’avenir de l’assurance maladie, rapport public thématique, novembre 2017 ; Aubert J-M., Réformes des modes de financement et de régulation : vers un modèle de paiement combiné – Rapport de la Task Force « Réforme du Financement du système de santé », 31 janvier 2019. 154 Drees, Les dépenses de santé en 2019, édition 2020. 155 Cour des comptes, La pertinence de la prescription des antibiotiques, référé, novembre 2018, disponible sur www.ccomptes.fr.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 149
 
@@ -2866,7 +2693,6 @@ Le virage ambulatoire – c’est-à-dire la réduction des nuitées à l’hôp
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La pertinence des parcours de soins implique plus largement de renforcer la coordination entre professionnels de santé : la mise en place des communautés professionnelles territoriales de santé (CPTS)161 est une action prioritaire de la stratégie « Ma santé 2022 » avec l’objectif d’une couverture intégrale du territoire au 1er juillet 2021 ; toutefois, au 31 mai 2021, 151 CPTS seulement avaient été validées par les ARS et enregistrées dans la base Finess.
 
@@ -2881,7 +2707,6 @@ Après un pic à 7,0 Md€ en 2012, les hôpitaux publics ont consacré 3,7 Md�
 [^160]: 160 Cour des comptes, Les parcours dans l’organisation des soins de psychiatrie, rapport thématique, février 2021, La Documentation française, disponible sur www.ccomptes.fr. 161 Créées par la loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé regroupent les professionnels de santé d’un même territoire autour d’un projet de santé, à leur initiative, notamment pour faciliter la coordination des soins. 162 Voir chapitre VIII du présent rapport. 163 Voir chapitre V du présent rapport.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 151
 
@@ -2899,7 +2724,6 @@ Source : OCDE, juin 2020
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Le plan d’investissement accompagnant les accords de Ségur
 
@@ -2912,14 +2736,11 @@ Ce plan prévoit 19 Md€ d’investissements décomposés en :
 [^165]: 165 Article 1er de la loi n° 2020-992 du 7 août 2020 relative à la dette sociale et à l'autonomie et article 50 de la LFSS pour 2021. 166 Le Fmis succède au fonds de modernisation des établissements de santé publics et privés (Fmespp) pour décloisonner les financements entre secteurs.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 153
 
-###### Tableau n° 23 : programmation du plan d’investissement (en M€)
-
 <!-- tableau id=p153-t194 pages=153 -->
-Tableau n° 23 : programmation du plan d’investissement (en M€)
+- **Titre** : Tableau n° 23 : programmation du plan d’investissement (en M€)
 
 |  |  |  |  | 2021 |  | 2022-2025 |  | 2026-2029 |  | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2932,9 +2753,9 @@ Tableau n° 23 : programmation du plan d’investissement (en M€)
 | › |  | Désendettement | 1 300 |  | 2 600 |  | 2 600 |  | 6 500 |  |
 | › |  | Réserve | 200 |  | 400 |  | 400 |  | 1 000 |  |
 | Total |  |  |  | 3 260 |  | 9 940 |  | 5 800 |  | 19 000 |
-<!-- /tableau -->
 
-Source : PLFSS 2021 et circulaire du 10 mars 2021.
+- **Source** : PLFSS 2021 et circulaire du 10 mars 2021.
+<!-- /tableau -->
 
 Ce dispositif complexe s’ajoute aux montants déjà consacrés par les ARS à l’investissement des établissements de santé dans le cadre du FIR et des aides à la contractualisation, estimés par la Cour à 1,5 Md€ en 2018167.
 
@@ -2946,7 +2767,6 @@ Toutefois, la Cour a déjà eu l’occasion de souligner la nécessité d’une 
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### La transformation du Copermo et le rehaussement des seuils d’avis
 
@@ -2969,7 +2789,6 @@ Parallèlement, la priorité donnée aux nouveaux projets sur l’assainissement
 [^169]: 169 Cour des comptes, La situation et les perspectives des finances publiques, juin 2020, La Documentation française, disponible sur www.ccomptes.fr. 170 Circulaire n° 6250/SG du 10 mars 2021 relative à la relance de l’investissement dans le système de santé dans le cadre du Ségur de la santé et de France Relance.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 155
 
@@ -2985,7 +2804,6 @@ Agrégat inter-branches permettant d’objectiver et de piloter l’effort publi
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Graphique n° 6 : Ondam et dépense courante de santé
 
@@ -2996,7 +2814,6 @@ C’est le cas notamment de l’exclusion de certaines dépenses (indemnités jo
 [^171]: 171 Voir chapitre IX du présent rapport. 172 Voir Cour des comptes, « Les financements par dotation aux établissements de santé (Migac et Fir) : une simplification nécessaire », op. cit. 173 Sans compter qu’il n’est pas applicable aux actions de prévention et aux prestations extra-légales des caisses. 174 Voir chapitre IX du présent rapport sur la nécessité d’engager plus fermement des actions de prévention de la désinsertion professionnelle.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 157
 
@@ -3012,7 +2829,6 @@ Pour limiter ces points de fuite et renforcer la cohérence de la régulation de
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 De plus, la focale mise par l’Ondam sur les dépenses d’assurance maladie obligatoire ne doit pas conduire à ignorer d’éventuels transferts ou reports de charges. Sur ce point, les LFSS n’ont plus prévu de mesures nouvelles de déremboursement depuis 2012. Une vigilance particulière s’impose en revanche s’agissant de la situation financière des hôpitaux, dont le taux d’endettement est en progression continue depuis 2002 et le résultat net négatif presque chaque année depuis 2006. La fixation de l’Ondam devrait ainsi être accompagnée d’objectifs complémentaires tels que le taux de couverture des dépenses de santé par l’assurance maladie et le taux d’endettement des établissements publics de santé.
 
@@ -3025,7 +2841,6 @@ Aucune de ces approches n’est sans inconvénient. Dans l’attente d’une év
 [^176]: 176 Tout en conservant le principe de l’exercice libéral, les honoraires des médecins intervenant en clinique, comme les salaires des médecins du secteur public, pourraient être couverts par les financements accordées aux cliniques (forfaits ou tarifs). De même, les transports de malades pourraient être plus systématiquement intégrés aux tarifs, et les paiements à l’épisode de soin ou au parcours davantage développés. 177 L’Ondam est aujourd’hui découpé en six sous-objectifs : soins de ville, établissements de santé, ESMS pour personnes âgées, ESMS pour personnes handicapées, Fir, et autres prises en charge.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 159
 
@@ -3045,7 +2860,6 @@ La loi organique du 17 décembre 2012 relative à la programmation et à la gouv
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Dans la pratique, les LPFP n’ont toutefois que peu orienté les décisions prises. D’une part, leurs objectifs ont été fortement révisés d’un exercice de programmation à l’autre. D’autre part, leur mise en œuvre s’en est sensiblement écartée. Jusqu’en 2016, dans un contexte de tensions répétées sur les finances publiques, les LFSS ont systématiquement révisé à la baisse les objectifs de progression des dépenses maladie, permettant une sous-exécution de l’Ondam par rapport aux LPFP. Depuis 2017, compte tenu de la volonté de redynamiser les revenus des acteurs du système de santé et des industriels180, elles l’ont rehaussé quasiment systématiquement, et l’exécution a dépassé l’objectif chaque année, mis à part l’exercice 2018. Comme pour l’annexe B des PLFSS, la dimension programmatique des LPFP est restée d’autant plus faible que très peu de précisions sur les mesures envisagées pour parvenir aux objectifs votés sont associées à la trajectoire retenue.
 
@@ -3056,7 +2870,6 @@ Note : l’Ondam 2020 réalisé est hors mesures de crise. Source : LPFP ; Elbau
 [^180]: 180 En 2017, convention médicale et mesures salariales décidées dans le champ de la fonction publique (revalorisation du point d’indice, mise en place du protocole « parcours professionnels, carrières et rémunérations »). En 2018, engagements pris à l’égard de l’industrie pharmaceutique. En 2019, engagements pris à l’égard des fédérations hospitalières, mesures salariales décidées à l’égard des personnels hospitaliers.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 161
 
@@ -3076,7 +2889,6 @@ Il ressort de l’analyse des PLFSS que l’effort réalisé a été proche de q
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 - la progression des actes de chirurgie en ambulatoire (400 M€ d’économies attendues) est restée en deçà de l’objectif (51,6 % des séjours en chirurgie étaient inférieurs à une journée en 2017 contre une cible de 57 %185) - les indemnités journalières ont progressé nettement plus que l’objectif retenu (masse salariale du secteur privé diminuée de 0,5 point) avec une progression de plus de 12 % entre 2014 et 2017 contre une cible de 6 %186 ;
 
@@ -3091,7 +2903,6 @@ Au total, à l’exception notable de la période 2015-2017, l’exercice de pro
 [^185]: 185 Source : Drees, Les établissements de santé, édition 2019. 186 Source : PQE pour 2019. 187 Source : rapports d’activité du CEPS en 2014 et en 2017. 188 Économies réalisées à hauteur de 597 M€, 457 M€, 708 M€ pour les années 2015, 2016 et 2017 (source : rapports de la Commission des comptes de la sécurité sociale). 189 Voir par exemple : Cour des comptes, « L’objectif national de dépenses d’assurance maladie : en 2016, un objectif atteint au prix de nombreux biais ; en 2017 et au-delà, des économies effectives à rechercher et à accentuer », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 163
 
@@ -3107,14 +2918,12 @@ L’organisme choisi devrait disposer d’informations suffisantes portant sur l
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Il conviendrait, à cet effet, d’y associer des indicateurs et des objectifs permettant de suivre la mise en œuvre de la stratégie nationale de santé et d’en mesurer l’impact en termes de transformation du système de soins et d’efficience. Un débat parlementaire sur la stratégie nationale de santé et la trajectoire pluriannuelle de l’Ondam pourrait être organisé sur cette base en amont de la LPFP.
 
 Cette gouvernance renforcée devrait s’appuyer sur le développement des capacités de projection des dépenses d’assurance maladie. À cet égard, il semble qu’un effort, modeste, de mise en cohérence des différents exercices existants (voir encadré ci-dessous) permettrait de parvenir, à un horizon rapproché, à un outil utile pour la conception des politiques de santé et leur suivi.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 165
 
@@ -3132,7 +2941,6 @@ Dans un système de santé fortement décentralisé et déterminé par l’offre
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 1 - Une large palette d’outils à optimiser et mettre en cohérence
 
@@ -3147,7 +2955,6 @@ En 2019, la Rosp a concerné 77 000 médecins libéraux environ (dont près de 5
 [^198]: 198 En ce sens, voir aussi : Cour des comptes, « Les dépenses de soins infirmiers et de masso-kinésithérapie en exercice libéral : une progression non maîtrisée, des mesures de régulation à prendre sans délai », in La Sécurité sociale – Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, La Documentation française, disponible sur www.ccomptes.fr. 199 Montant incluant la Rosp « médecin traitant de l’adulte » (263,8 M€ hors centres de santé et 4 M€ pour les centres de santé), « médecin traitant de l’enfant » (10,2 M€), « cardiologues » (9,2 M€), « gastro-entérologues » (2,9 M€) et « endocrinologues » (0,9 M€), ainsi que le « forfait structure » (154,5 M€) (source : Cnam).
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 167
 
@@ -3167,7 +2974,6 @@ Ces outils sont complémentaires d’un renforcement de l’accompagnement des a
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 communication de données personnalisées aux professionnels de santé ou encore lutte contre les erreurs de facturation et la fraude.
 
@@ -3182,7 +2988,6 @@ En matière de financement, l’approche mixte retenue par le ministère des sol
 [^206]: 206 Voir par exemple : Cour des comptes, « La régulation des dépenses de dispositifs médicaux », op. cit. 207 Y compris centres de santé ; hors FIR. Source : états financiers régionaux des dépenses de santé 2019. 208 Cour des comptes, Les relations conventionnelles entre l’assurance maladie et les professions libérales de santé, Communication à la commission des affaires sociales du Sénat, juin 2014, La Documentation française, disponible sur www.ccomptes.fr. Voir aussi : « La médecine libérale de spécialité : contenir la dynamique des dépenses, améliorer l’accès aux soins », in La Sécurité sociale – Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017 ; « Les soins bucco-dentaires : une action publique à restaurer, une prise en charge à refonder », in La Sécurité sociale – Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2016 ; « Les dépenses de soins infirmiers et de masso-kinésithérapie en exercice libéral : une progression non maîtrisée, des mesures de régulation à prendre sans délai », op. cit.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 169
 
@@ -3202,7 +3007,6 @@ Dans le sens des recommandations antérieures de la Cour, les mises en réserve 
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 devrait être conditionnée au respect de l’Ondam, et les montants correspondants gelés en début d’année216.
 
@@ -3217,7 +3021,6 @@ Ces disparités se retrouvent au niveau des dépenses d’assurance maladie : ai
 [^216]: 216 À l’heure actuelle, l’article L. 164-11-1-1 du code de la sécurité sociale prévoit seulement une entrée en vigueur reportée au 1er janvier de l’année suivante si le comité d’alerte constate un risque sérieux de dépassement de l’Ondam sur l’exercice en cours. Il ne permet pas de réagir en cas de dépassement du seul objectif « soins de ville », ni de garantir le respect d’une trajectoire pluriannuelle de l’Ondam. 217 Voir notamment : « Vingt ans de recomposition territoriale de l’offre de soins : un bilan décevant », in La Sécurité sociale – Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2015, La Documentation française, disponible sur www.ccomptes.fr ; L’avenir de l’assurance maladie, op. cit. ; « Les financements par dotation aux établissements de santé (Migac et FIR) : une simplification nécessaire », op. cit. 218 Source : Drees, SAE 2018 ; Insee, estimation de la population au 1er janvier 2018. 219 Source : Sniiram 2018, EGB 2018, Cnam ; populations par sexe et âge 2016, distancier Metric, Insee ; traitements Drees.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 171
 
@@ -3235,7 +3038,6 @@ Les réformes engagées dans les champs de la psychiatrie et des soins de suite 
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 critères objectifs à définir par chaque ARS227. Il importe de les mener à terme, mais surtout d’en étendre et d’en amplifier le principe, pour mettre les ARS pleinement en capacité de décliner, au niveau territorial, les orientations définies au niveau national dans le cadre de l’Ondam.
 
@@ -3244,7 +3046,6 @@ La déconcentration de la régulation suppose parallèlement de remédier aux fa
 [^227]: 227 Voir chapitre VII du présent rapport. 228 Cour des comptes, Constats issus des premiers contrôles des cliniques privées, référé, mars 2019, disponible sur www.ccomptes.fr. 229 Voir notamment le chapitre VI du présent rapport et Cour des comptes, L’ordre des infirmiers, référé, janvier 2021, disponible sur www.ccomptes.fr. 230 Igas, op. cit. ; Grelier J-C, Firmin-Le Bodo A., 10 ans des ARS – Un bilan en demi-teinte, Mission d’information, Assemblée nationale, 16 juin 2021.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES D’ASSURANCE MALADIE : UNE RÉGULATION À RÉNOVER 173
 
@@ -3266,7 +3067,6 @@ La Cour formule ainsi les recommandations suivantes :
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 \12. conditionner les revalorisations au respect de l’Ondam, et mettre en réserve chaque année les montants correspondants (ministère chargé de la sécurité sociale et de la santé, ministère chargé du budget) ;
 
@@ -3277,14 +3077,12 @@ La Cour formule ainsi les recommandations suivantes :
 - des dotations régionales, créées par étape à partir du FIR et mobilisées de manière flexible par les ARS pour faciliter les transformations locales des différents secteurs d’activité nécessaires à des soins mieux gradués et coordonnés (ministère chargé de la sécurité sociale et de la santé, ministère chargé du budget).
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Deuxième partie
 
 ## Sortir des modes de gestion de crise
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre IV
 
@@ -3293,7 +3091,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## dans la crise sanitaire, premiers constats
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -3309,7 +3106,6 @@ Alors qu’ils étaient peu préparés à la soudaineté et à l’ampleur du pr
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### I - Une adaptation dans l’urgence, un service du public globalement assuré
 
@@ -3328,7 +3124,6 @@ Dans l’ensemble des branches, ces cellules ont alors piloté l’actualisation
 Les premiers jours de gestion de crise ont fait apparaître quatre difficultés majeures, progressivement surmontées au cours des semaines suivantes. Ainsi, le télétravail n’était pas pratiqué dans tous les organismes
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 181
 
@@ -3348,7 +3143,6 @@ Sur l’ensemble de l’année 2020, la capacité de production des caisses d’
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Selon les informations communiquées par les organismes nationaux du régime général, la crise sanitaire les a conduits à effectuer 184 M€ de dépenses exceptionnelles en 2020, dont 104 M€ de dépenses de personnels (recrutement de CDD, prime « Covid », indemnités de télétravail, heures supplémentaires), 46 M€ de dépenses de fonctionnent courant (dont des recrutements d’intérimaires) et 34 M€ de dépenses d’investissement (achats d’équipements informatiques et téléphoniques, réaménagements).
 
@@ -3361,7 +3155,6 @@ Afin de prévenir les risques d’interruption d’accès aux droits et de ruptu
 Les organismes locaux ont redéployé des effectifs vers ces missions prioritaires. Dans les branches de prestations, ont été réduits les effectifs des accueils physiques, du service social et des fonctions de recouvrement et de contrôle, tandis qu’ont été renforcés ceux des accueils téléphoniques et maintenus ou renforcés ceux de la gestion des droits et des prestations. Les redéploiements se sont cependant heurtés au manque de polyvalence des agents. Des dispositifs d’entraide entre caisses ont alors été activés.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 183
 
@@ -3385,7 +3178,6 @@ Ces mesures ont prolongé les droits et prestations attribués pour un temps lim
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 - Logement : report de trois mois des échéances génératrices de suspensions des droits aux aides au logement (absence de fourniture d’un plan d’apurement, des justificatifs attestant le respect d’un plan en cours ou de la notification d’une aide du fonds de solidarité pour le logement) ;
 
@@ -3406,7 +3198,6 @@ a) L’assurance maladie, des délais maîtrisés en moyenne annuelle
 Sur l’ensemble de l’année 2020, les délais de remboursement par l’assurance maladie aux professionnels et aux établissements de santé des frais de santé en tiers payant sont restés compris entre 6 et 8 jours, pour les 10 % des délais les plus longs. Cela n’est pas étonnant : sauf exception, ces remboursements, qui sont issus de feuilles de soins électroniques (FSE), sont entièrement automatisés. Les délais moyens de remboursement aux assurés pour les seules feuilles de soins non dématérialisées, qui ne représentent plus
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 185
 
@@ -3426,7 +3217,6 @@ Il a fait l’objet d’un recours massif : 1,4 million de demandes d’IJ pour 
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 156 000 forfaits d’IJ (de mars à juillet 2020). Selon la Cnam, les indemnités journalières dérogatoires ont représenté une charge de 1,22 Md€ pour les salariés du régime général et 0,3 Md€ pour les non-salariés.
 
@@ -3443,7 +3233,6 @@ Les mesures législatives de prolongation de droits aux prestations et celles, i
 [^239]: 239 Le dispositif « garde d’enfants » a été réactivé le 1er septembre et le dispositif « cas contact » le 3 octobre. Le 13 novembre, un nouveau dispositif pour personnes dites "vulnérables" a été ouvert.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 187
 
@@ -3461,7 +3250,6 @@ Ces résultats s’expliquent notamment, pour les droits propres, par une forte 
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 2 - Des contacts rendus plus difficiles avec le public
 
@@ -3482,7 +3270,6 @@ En 2020, l’assurance maladie a reçu plus de 27 millions d’appels, soit prè
 [^240]: 240 Voir Cour des comptes, « Le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis », in La sécurité sociale, rapport d’application sur les lois de financement de la sécurité sociale 2020, octobre 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 189
 
@@ -3500,7 +3287,6 @@ Dans le contexte d’une réduction des appels d’employeurs de salariés (6,1 
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 c) Un report partiel vers les services numériques
 
@@ -3519,7 +3305,6 @@ Malgré le report vers les services numériques, la fermeture des accueils physi
 Les réclamations sont un indicateur important de la qualité du service perçue par les assurés et les cotisants voire, dans certaines circonstances, de dysfonctionnements des organismes de sécurité sociale.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 191
 
@@ -3545,7 +3330,6 @@ La réduction des possibilités d’emploi, notamment en contrat à durée déte
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 CAF ont versé 12,1 Md€ au titre du RSA241, financé par les départements ou l’État242, soit + 8,8 % par rapport à 2019. Fin 2020 (voir graphique infra), selon des données encore provisoires, près de 2 millions de foyers étaient allocataires du RSA, contre 1,85 million fin 2019 (+7,6 %). En 2020, en moyenne annuelle, près de 4 millions de personnes243 ont été couvertes par le RSA, contre 3,8 millions en 2019 (+5,6 %).
 
@@ -3558,7 +3342,6 @@ En outre, les CAF ont versé au printemps et à l’automne 2020 à quatre milli
 [^241]: 241 Et, accessoirement, du revenu de solidarité pour les DOM. 242 Lorsque le financement du RSA a été recentralisé (La Réunion, Guyane et Mayotte). 243 Selon la Drees, un foyer allocataire du RSA comprenait en moyenne 2,03 personnes en 2017. 244 En mai : une allocation de 150 € aux titulaires du RSA (ou du revenu de solidarité pour les DOM) ; une allocation de 100 € par enfant à charge de moins de 20 ans à ces mêmes titulaires et à ceux titulaires d’une aide au logement ; en juin : une aide de 200 € aux jeunes de moins de 25 ans, non étudiants et titulaires d’une aide au logement ; en novembre : les mêmes aides, ramenées à 150 € pour les jeunes et les étudiants et étendues à tous les étudiants titulaires d’une bourse sur critères sociaux. 245 Cf. chapitre X du présent rapport.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 193
 
@@ -3574,7 +3357,6 @@ En outre, les actions habituelles visant à favoriser le recours aux droits n’
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 346 000 « rendez-vous des droits » avec des allocataires, qui ont débouché sur près de 72 000 ouvertures de droits (contre 305 000 et 82 000 en 2019).
 
@@ -3589,7 +3371,6 @@ L’assurance maladie s’est fortement investie dans cette nouvelle mission de 
 [^246]: 246 Nouvel article L. 261-1 du code de la sécurité sociale. 247 Des estimations anciennes et non actualisées situent le non-recours au RSA à plus d’un tiers de ses bénéficiaires potentiels (2011) ; pour la prime d’activité, il en représenterait plus du quart (2016). Le taux de non-recours à la complémentaire santé solidaire (CSS) serait quant à lui compris entre 40 % et 50 %, ou de près de 30 % quand on retranche les personnes couvertes par un contrat d’assurance. 248 La Cnam souligne que le nombre de reproduction du virus, naturellement proche de 3, n’a jamais excédé 1,5.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 195
 
@@ -3607,7 +3388,6 @@ Si le nombre de personnes diagnostiquées positives à contacter est resté inf�
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Des adaptations du dispositif de Contact tracing
 
@@ -3622,7 +3402,6 @@ Enfin, à la suite d’une expérimentation à partir de fin mars 2021 dans deux
 Le contact tracing a donc nécessité de la part de l’assurance maladie une forte réactivité dans sa mise en place, une réorganisation en profondeur d’une partie de ses autres activités afin de dégager des ressources à lui consacrer et un constant effort d’adaptation à l’évolution de l’épidémie. Le niveau des moyens qui seront consacrés au cours des prochains mois au contact tracing dépend, notamment, de l’impact de la vaccination sur l’évolution des nouvelles infections.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 197
 
@@ -3644,7 +3423,6 @@ La crise sanitaire s’est accompagnée d’un développement considérable de l
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 2 - Des contrôles par l’assurance maladie très limités
 
@@ -3657,7 +3435,6 @@ S’agissant des professionnels de ville, une reprise plus affirmée des contrô
 Le Dipa s’applique aux périodes du 16 mars au 30 juin et du 15 octobre au 31 décembre 2020. Il consiste en une prise en charge par l’assurance maladie des charges fixes sur les honoraires perçus en moins en 2020 par rapport à 2019, de laquelle sont ôtées les aides perçues par ailleurs (indemnités journalières dérogatoires, allocations d’activité partielle et aides du fonds de solidarité). L’aide est plafonnée à 0,8 M€.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 199
 
@@ -3681,7 +3458,6 @@ Le montant des erreurs affectant les prestations du fait de données erronées d
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ##### C - Normaliser progressivement le recouvrement social
 
@@ -3698,7 +3474,6 @@ S’agissant des employeurs de salariés, le Gouvernement a décidé la suspensi
 [^255]: 255 Hors praticiens et auxiliaires médicaux et micro-entrepreneurs.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 201
 
@@ -3718,7 +3493,6 @@ La loi de finances rectificative du 30 juillet 2020 a fait bénéficier les empl
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Fin août 2021, les employeurs de salariés avaient déclaré 4,7 Md€
 
@@ -3735,7 +3509,6 @@ Ces restes à recouvrer ne représentent toutefois qu’une partie des sommes du
 En 2020, les Urssaf ont appliqué des mesures qui, tout en soutenant les acteurs économiques, ont, en grande partie, mis entre parenthèses, à l’exception des cas de travail dissimulé, la portée contraignante du recouvrement des prélèvements sociaux : possibilités générales de report du paiement des prélèvements lors de la période du premier confinement, par la suite modulées en fonction de la taille des entreprises et des secteurs et zones géographiques affectés par des décisions venant restreindre l’activité économique ; suspension générale des procédures normales de recouvrement amiable et forcé ; absence générale (sauf en cas de répression du travail dissimulé) de majorations de retard, en l’absence de règlement dans les délais des prélèvements dus ; pour les travailleurs indépendants, suspension générale de 6 mois d’échéance (de mars à août), puis des prélèvements automatisés (novembre et décembre).
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 203
 
@@ -3753,14 +3526,12 @@ Alors que l’apurement des dettes sociales nécessitera plusieurs années pour 
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 « France recouvrement », créée en septembre 2019, a pour objet de piloter les travaux nécessaires au développement de nouvelles synergies et de coopérations entre les sphères fiscale et sociale et à la mutualisation, à cet effet, de certaines données, l’Acoss et la DGFiP auraient vocation à engager un chantier juridique et informatique visant à permettre aux Urssaf d’exploiter en masse les données infra-annuelles relatives aux ventes déclarées par une grande partie des cotisants dans leurs déclarations mensuelles ou trimestrielles de TVA. Les Urssaf disposeraient ainsi au fil de l’eau d’éléments d’appréciation pertinents sur l’assiette économique servant à acquitter les prélèvements sociaux, notamment pour les entreprises qui effectuent des prestations de service et déclarent la TVA sur les encaissements (sauf option de leur part pour les ventes facturées).
 
 L’enjeu d’une adaptation des actions de recouvrement à la situation économique des cotisants est d’autant plus vif que, dans l’attente de la proposition ou de l’exécution des plans d’apurement, les restes à recouvrer au titre de sommes dues pour les mois de mars 2020 et suivants et non réglées à fin 2020 demeurent considérables à la mi-septembre (6,6 Md€ pour les employeurs du secteur privé et 4,1 Md€ pour les travailleurs indépendants, avant impact de la déclaration des revenus professionnels 2020). De plus, d’importants montants de restes à recouvrer se sont constitués depuis le début de l’année 2021 au titre des prélèvements sociaux dus en 2021. S’agissant des employeurs du secteur privé, ils atteignent 4,9 Md€ au 5 septembre, soit un taux de restes à recouvrer de 2,5 %. Pour les travailleurs indépendants, 2,4 Md€ de nouvelles dettes se sont constituées entre janvier et août, soit 30,5 % de restes à recouvrer.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES ORGANISMES DE SÉCURITÉ SOCIALE DANS LA CRISE SANITAIRE, PREMIERS CONSTATS 205
 
@@ -3782,7 +3553,6 @@ Enfin, et surtout, la plus grande attention doit désormais être accordée à l
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La Cour formule ainsi les recommandations suivantes :
 
@@ -3797,7 +3567,6 @@ La Cour formule ainsi les recommandations suivantes :
 \18. afin d’assurer le paiement à bon droit de l’indemnité pour perte d’activité des professionnels de santé conventionnés (Dipa), vérifier systématiquement la conformité des déclarations de ses bénéficiaires aux données des administrations ayant versé les concours financiers entrant dans le calcul de cette aide et mettre en recouvrement l’ensemble des indus constatés (ministère chargé de la sécurité sociale, Cnam).
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre V
 
@@ -3806,7 +3575,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## au service de la coordination des soins
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3822,7 +3590,6 @@ Ces faits nouveaux ont amené la Cour, qui s’était déjà penchée en 2017 su
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### I - Des atouts potentiels considérables, encore insuffisamment exploités
 
@@ -3837,7 +3604,6 @@ La téléexpertise consiste dans la demande d’expertise d’un professionnel d
 [^262]: 262 Les psychologues peuvent également accompagner la téléconsultation ; les recommandations de la Haute Autorité de santé (HAS) prévoient aussi que le patient peut être accompagné par un professionnel de santé ou par un proche. 263 Ces actes ont été, de façon transitoire et à des fins de continuité des soins, autorisés et rendus pour la plupart éligibles au remboursement par l’assurance maladie au cours de la période d’urgence sanitaire du premier trimestre 2020, avant que le décret n°2021-707 du 3 juin 2021 relatif à la télésanté et l’arrêté du 3 juin 2021 définissant les activités de télésoin précisent les activités éligibles, leurs conditions de mise en œuvre et de prise en charge. 264 Le décret précité du 3 juin 2021 ouvre le recours à la téléexpertise aux auxiliaires médicaux et aux pharmaciens.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 211
 
@@ -3853,7 +3619,6 @@ En ce qu’elle permet la communication des professionnels de santé entre eux e
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La télésanté peut aussi favoriser le décloisonnement de l’offre de soins, entre la ville, l’hôpital et le secteur médico-social, et ainsi être utile à la prise en charge des malades chroniques, qui nécessitent un suivi au long cours associant de nombreux professionnels. Elle peut éviter aux patients des transports et des hospitalisations et améliorer la qualité de leur suivi, par la télésurveillance ou par des téléconsultations intervenant entre deux rendez-vous de contrôle. Compte tenu de la hausse de la prévalence de ces maladies266, les enjeux sont significatifs. Le déploiement de la télésanté peut donc s’accompagner d’importants gains d’efficience, déjà relevés par la Cour en 2017267, à condition qu’il aille de pair avec une réorganisation des soins par le moyen d’un renforcement de la coordination des professionnels de santé autour du patient.
 
@@ -3866,7 +3631,6 @@ Cette offre de télémédecine régionale est cependant discutable à plusieurs 
 [^266]: 266 18 % des personnes affiliées au régime général étaient en affection de longue durée (ALD) en 2019 contre environ 14 % en 2008. 267 Cour des comptes, « La télémédecine », Ibid. 268 Les ARS s’appuient sur leurs groupements régionaux d’appui à la e-santé (Grades), créés en 2018 pour renforcer les capacités régionales techniques en matière de santé numérique.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 213
 
@@ -3886,7 +3650,6 @@ Le manque de données recueillies dans le cadre des expérimentations n’a pas 
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La prise en charge des téléconsultations a été conditionnée au respect du parcours de soins coordonné269 et à la connaissance préalable du patient par le professionnel de santé. Cela conduit à soustraire au remboursement les téléconsultations et les téléconseils dispensés par certaines plateformes commerciales opérant sur tout le territoire.
 
@@ -3899,7 +3662,6 @@ L’inscription des téléconsultations et des téléexpertises au remboursement
 [^269]: 269 Dans une logique de qualité des prises en charge et d’efficience, ce parcours consiste à confier au médecin traitant la coordination des soins pour le suivi médical. 270 À titre d’exemple, le groupe Axa déclare 20 000 téléconsultations réalisées sur sa plateforme en 2018 et la société suédoise Livi en déclare plus de 20 000 entre septembre 2018 et août 2019. 271 Environ 22 000 et 30 000 téléconsultations respectivement en novembre et décembre 2019 puis 40 000 en janvier 2020.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 215
 
@@ -3917,7 +3679,6 @@ Plus largement, entre 2017 et 2019, les patients de plus de 60 ans, surreprésen
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Si le faible nombre d’actes de télémédecine n’a pas pu modifier sensiblement l’accès aux soins dans les zones déficitaires en offre de soins, on constate néanmoins que la télémédecine y a été, entre 2017 et 2019, développée de façon préférentielle : la part des téléconsultations dans les zones d’intervention prioritaire273 a atteint 19 % des téléconsultations remboursées, soit quatre points de plus que la part qu’y représentaient l’ensemble des consultations.
 
@@ -3936,7 +3697,6 @@ Le nombre de téléconsultations remboursées est passé de moins de 140 000 en 
 [^272]: 272 Selon le ministère de la justice, les extractions de détenus pour raison médicale coûtent environ 50 M€ par an et une extraction de moins de vingt-quatre heure 459 € en moyenne. 273 Zones où le nombre de consultations accessibles par an par habitant est inférieur à 2,5 et qui sont éligibles aux aides de l’assurance maladie à l’installation et au maintien des médecins.
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 217
 
@@ -3952,7 +3712,6 @@ L’essor généralisé des téléconsultations sur l’ensemble du territoire e
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### L’usage des téléconsultations pendant la crise sanitaire en Europe
 
@@ -3967,7 +3726,6 @@ Pour assurer la continuité des soins et à compter du mois de mars 2020, des me
 La télésurveillance a aussi été mobilisée pour assurer le suivi à distance des patients atteints de la covid 19 ou susceptibles de l’être, dans le but d’améliorer la qualité de leur prise en charge médicale et de diminuer la pression exercée sur les services hospitaliers. En mars 2020 a été créé l’acte de télésuivi des patients atteints de la covid 19 et maintenus à domicile. Réalisé par des infirmiers, il peut être effectué par vidéotransmission ou téléphone, y compris en l’absence de connaissance préalable des patients. Il a représenté 75 000 actes remboursés entre mars et septembre 2020, surtout dans des territoires denses et urbains.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 219
 
@@ -3989,7 +3747,6 @@ L’essor de la télésanté à l’occasion de la crise sanitaire, loin d’êt
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Les téléconsultations accompagnées par des infirmiers ou des pharmaciens d’officine ne se sont pas non plus développées pendant la crise, bien qu’admises au remboursement en 2020. Les premiers n’ont réalisé que 54 469 actes en 2020275, soit 0,3 % des téléconsultations, dont seulement 8 000 actes pendant la première phase épidémique en mars-avril 2020 et les seconds 11 337 actes de janvier à septembre 2020. Ces résultats modestes s’expliquent notamment par la nécessité de mettre en place des articulations et des agendas partagés entre médecins consultants et auxiliaires médicaux. Les actes ont été concentrés dans une quinzaine de départements ruraux et à faible densité médicale276, ce qui témoigne toutefois de leur intérêt pour des publics nécessitant davantage d’accompagnement.
 
@@ -4004,7 +3761,6 @@ Alors que ces dernières doivent être réalisées par vidéotransmission pour o
 [^275]: 275 7 479 au domicile du patient, 36 726 dans un lieu dédié et 10 264 lors d’un soin. 276 En particulier, l’Yonne (14 % des actes), la Haute-Marne (12 %) et la Manche (9 %). 277 Patients présentant les symptômes de l’infection ou étant reconnus atteint de la covid 19, âgés de plus de 70 ans, reconnus atteint d’une affection grave et patientes enceintes.
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 221
 
@@ -4022,7 +3778,6 @@ Les mesures dérogatoires relatives aux outils numériques ont très probablemen
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 À compter du 20 mars 2020, l’ensemble des actes de téléconsultations ont, par ailleurs, été remboursés à 100 % par l’assurance maladie, au lieu de 70 % selon les conditions de droit commun qui s’appliquent notamment aux consultations physiques. Cette mesure, prorogée jusqu’au 31 décembre 2020, puis jusqu’au 31 décembre 2021 par la LFSS 2021, aurait incité les deux-tiers des médecins ne pratiquant pas la télémédecine à recourir aux téléconsultations279. La plupart des actes de télésoin ont également été pris en charge à 100 %280. Justifiée par le délai nécessaire aux professionnels pour acquérir des solutions techniques permettant le paiement à distance du ticket modérateur par le patient, cette mesure ne doit pas perdurer, les actes de télémédecine n’ayant pas vocation à être remboursés à un niveau supérieur à leurs équivalents réalisés au cabinet des professionnels ou au domicile des patients.
 
@@ -4035,7 +3790,6 @@ L’effet de ces assouplissements méritera d’être observé de manière atten
 [^279]: 279 Étude de la société Odoxa pour l’ANS, janvier 2021. 280 À l’exception de ceux dispensés par les psychomotriciens, les diététiciens et les ergothérapeutes. 281 Zones prévues par l’article L. 1434-4 du code de la santé publique, parfois qualifiées de zones sous-denses en offre de soins, voire de « déserts médicaux ».
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 223
 
@@ -4057,7 +3811,6 @@ Parmi ses autres principales clauses, cet avenant prévoit aussi de supprimer po
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 3 - Des effets d’aubaine non maîtrisés
 
@@ -4070,7 +3823,6 @@ Les actions de contrôle de la Cnam doivent prendre en compte les risques associ
 [^283]: 283 Études de la société Odoxa pour l’ANS. 284 Article L. 1111-3-4 du code de la santé publique 285 Article R. 4127-53 du code de la santé publique.
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 225
 
@@ -4090,7 +3842,6 @@ La télésanté doit aussi être prise en compte dans l’offre de soins hospita
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 2 - Un accompagnement et une formation à renforcer
 
@@ -4105,7 +3856,6 @@ La formation des professionnels de santé à l’élaboration de projets de tél
 [^288]: 288 Ce montant exclut les dépenses des ARS consacrées aux expérimentations « Étapes », financées par une enveloppe spécifique du fonds d’intervention régional.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 227
 
@@ -4123,7 +3873,6 @@ Face à cet enjeu, l’ANS a élaboré un cadre d’interopérabilité des syst�
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ##### B - Adapter le cadre financier pour servir l’objectif de coordination des soins
 
@@ -4136,14 +3885,11 @@ Jusqu’en 2019, les dépenses publiques de télésanté étaient faibles et ess
 [^291]: 291 Ces remboursements concernent les actes de téléconsultation et de téléexpertise à compter de la signature de l’avenant n°6 à la convention médicale, mais aussi, auparavant, les actes de téléconsultation pour les patients entrant en Ehpad et de téléexpertise pour les résidents en Ehpad, introduits par l’avenant no 2 à cette même convention, signé en 2017. 292 De façon plus spécifique, les actes de dépistage de la rétinopathie diabétique par les ophtalmologues et les orthoptistes, consistant en un examen à distance par l’ophtalmologue de la rétinographie réalisée par l’orthoptiste, et le forfait de dialyse péritonéale à domicile ont donné lieu respectivement à 1 M€ entre 2017 et 2019 et 24 M€ de dépenses entre 2017 et 2020. 293 À partir de 2019, le forfait structure des cabinets de médecins libéraux et des centres de santé inclut des indicateurs pour les outils de vidéotransmission et les outils connectés.
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 229
 
-###### Tableau n° 24 : dépenses relatives aux actes de téléconsultation, téléexpertise et télésurveillance de 2017 à 2020 (en milliers d’euros)
-
 <!-- tableau id=p229-t210 pages=229 -->
-Tableau n° 24 : dépenses relatives aux actes de téléconsultation, téléexpertise et télésurveillance de 2017 à 2020 (en milliers d’euros)
+- **Titre** : Tableau n° 24 : dépenses relatives aux actes de téléconsultation, téléexpertise et télésurveillance de 2017 à 2020 (en milliers d’euros)
 
 |  | Téléconsultations | Téléexpertises | Expérimentations Étapes de télésurveillance |
 | --- | --- | --- | --- |
@@ -4152,9 +3898,9 @@ Tableau n° 24 : dépenses relatives aux actes de téléconsultation, téléexpe
 | 2019 | 2 968 | 46 | 7 616 |
 | 2020 | 473 733 | 303 | 14 109 |
 | Total | 476 875 | 374 | 22 908 |
-<!-- /tableau -->
 
-Source : système national des données de santé (SNDS), calculs de la Cnam (années 2017 à 2019) et de la Cour des comptes (année 2020), données en date de remboursement, France entière
+- **Source** : système national des données de santé (SNDS), calculs de la Cnam (années 2017 à 2019) et de la Cour des comptes (année 2020), données en date de remboursement, France entière
+<!-- /tableau -->
 
 Ces dépenses sont appelées à croître, du fait de la forte augmentation des usages amorcée depuis le début de la crise sanitaire ainsi que des perspectives d’inscription de nouveaux actes au remboursement par l’assurance maladie. Ainsi, dès 2020, les dépenses de téléconsultations ont connu une très forte augmentation, atteignant 474 M€. Les équipements de télésanté acquis en 2020 par les cabinets médicaux, centres de santé, pharmacies et cabinets infirmiers devraient donner lieu en 2021 à des dépenses importantes294, dont le montant n’est pas encore connu.
 
@@ -4166,7 +3912,6 @@ Enfin, l’inscription au remboursement de la télésurveillance est prévue com
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Si certaines de ces dépenses n’induisent pas de coût net pour l’assurance maladie, du fait d’effets de substitution297, des risques de surcoût sont néanmoins possibles. Les coûts associés à la télésurveillance, par exemple, sont aujourd’hui difficiles à prévoir car ils dépendront du déploiement concret de cette activité, alors que les gains d’efficience associés sont incertains car conditionnés à des changements organisationnels. Ils doivent donc être favorisés par des modèles financiers qui soutiennent de tels changements.
 
@@ -4179,7 +3924,6 @@ En établissement de santé, les actes de télémédecine pour des patients hosp
 [^296]: 296 Les patients remplissent des questionnaires sur leur état de santé, dont les réponses sont traitées par un algorithme qui génère des alertes transmises aux professionnels de santé. 297 Les dépenses de téléconsultations de 2020 ne compensent pas la forte diminution des dépenses de consultations induites par la crise sanitaire. 298 Cet avenant pérennise l’ouverture des téléexpertises à l’ensemble des patients qui avait été décidée pendant la crise sanitaire.
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 231
 
@@ -4191,7 +3935,6 @@ Le développement de la télésanté dans les établissements devrait donc être
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Par ailleurs, le financement à l’acte de la télésanté n’incite pas non plus à l’apparition d’organisations de coopération entre professionnels de santé ou entre secteurs des soins de ville, hospitaliers et médico-sociaux, qui sont pourtant indispensables à des pratiques porteuses de gains de qualité et d’efficience. Pour cela, des modèles de financements alternatifs sont nécessaires. Certains sont actuellement expérimentés, qui se substituent au paiement à l’acte303 : le financement à l’épisode de soins, partagé entre la ville et l’hôpital ; l’intéressement, fondé sur des indicateurs de qualité et de dépenses, de regroupements de professionnels de santé libéraux, en sus de leur rémunération conventionnelle individuelle ; ou encore la rémunération d’une structure de soins de ville, comme une maison de santé, pour une patientèle donnée, en fonction notamment de la qualité de la prise en charge.
 
@@ -4200,7 +3943,6 @@ Pour que la télésanté se développe de façon plus efficiente, son financemen
 [^303]: 303 Notamment dans le cadre du dispositif mis en place par l’article 51 de la LFSS 2018.
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA TÉLÉSANTÉ, DES OUTILS À METTRE AU SERVICE DE LA COORDINATION DES SOINS 233
 
@@ -4218,7 +3960,6 @@ Enfin, en soutien de ces deux objectifs et des usages souhaités, les pouvoirs p
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La Cour formule ainsi les cinq recommandations suivantes :
 
@@ -4233,7 +3974,6 @@ La Cour formule ainsi les cinq recommandations suivantes :
 \23. mettre fin à la prise en charge à 100 % (ministère chargé de la sécurité sociale et de la santé, Cnam) et élaborer un plan de contrôle a posteriori de la facturation de ces actes (Cnam).
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre VI
 
@@ -4244,7 +3984,6 @@ La Cour formule ainsi les cinq recommandations suivantes :
 ## encore insuffisants
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4260,12 +3999,10 @@ Dans une communication307 de 2013, adressée au Sénat avant la ratification de 
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La régulation des dépenses s’est progressivement essoufflée, avant d’être suspendue dans le contexte de la crise épidémique de 2020 (I). La réforme de la biologie médicale, si elle a suscité des évolutions profondes du secteur, n’a que partiellement atteint ses objectifs en termes d’efficience (II). La prise en charge par l’assurance maladie d’un flux nourri d’innovations demeure marquée par un blocage persistant (III).
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 239
 
@@ -4287,7 +4024,6 @@ Cependant, il est regrettable que l’ajustement tarifaire nécessaire au respec
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Par ailleurs, aucun de ces trois types d’action n’est du ressort exclusif des syndicats de biologistes cosignataires du protocole308. Il y aura lieu, pour encourager les biologistes médicaux à être acteurs de la maîtrise de la dépense de biologie, de modifier les termes du protocole, de manière à se référer à des actions qui dépendent de leur action effective, comme par exemple le pouvoir de substitution qui leur est accordé par l’article L. 6211-8 du code de la santé publique, mais dont la mise en œuvre n’est pas facilité pour l’instant.
 
@@ -4304,7 +4040,6 @@ Dans les faits, le déploiement de la prescription électronique310 devrait faci
 [^308]: 308 Ces actions relèvent également des médecins prescripteurs, avec lesquels l’Uncam devait également négocier les mesures et supposent la rédaction des référentiels par la Haute Autorité de santé (HAS). 309 Ces adaptations par le biologiste médical peuvent désormais être effectuées, sauf mention expresse contraire du prescripteur. 310 Cf. chapitre 5 du présent rapport, « La dématérialisation des prescriptions médicales : un facteur d’efficience du système de santé, des chantiers ambitieux à faire aboutir ».
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 241
 
@@ -4328,7 +4063,6 @@ La maîtrise des dépenses de biologie médicale reste un objectif important dan
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Une fois la crise épidémique surmontée, les organismes d’assurance maladie devront reprendre les efforts en matière d’action sur les comportements de prescription. Il serait souhaitable qu’ils puissent s’appuyer sur des référentiels que la HAS devra définir pour les actes courants, porteurs des enjeux financiers les plus significatifs.
 
@@ -4345,7 +4079,6 @@ Les baisses de cotation, dont le choix est confié aux syndicats signataires, on
 [^312]: 312 Cour des comptes, « Les dépenses d’assurance maladie entre 2010 et 2019 : des progrès dans la maîtrise globale des dépenses, des réformes à intensifier », in La Sécurité sociale – rapport d’application des lois de financement de la sécurité sociale, octobre 2020, La Documentation française, disponible sur www.ccomptes.fr. 313 Net de l’impact de l’institution d’un forfait de prise en charge de pré-analytique et d’autres suppléments tarifaires.
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 243
 
@@ -4367,7 +4100,6 @@ En 2020, les dépenses ont été de 4,96 Md€, ayant ainsi connu une augmentati
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Un accès aux tests facilité, une efficacité limitée par la vigueur des vagues épidémiques
 
@@ -4380,7 +4112,6 @@ Face à cette situation exceptionnelle, les dépenses non liées à la crise ép
 [^318]: 318 Dans un ordre de priorité décroissant les personnes symptomatiques sur autorisation médicale, les cas contact, le personnel, les patients, résidents et visiteurs d’un établissement médical ou médico-social. 319 Le conseil scientifique dans son avis du 22 septembre 2020 avait relevé que « Avec plus de 10.000 cas par jour, le traçage manuel des contacts devient très difficile à effectuer de façon rapide et exhaustive ». Dans son avis du 28 octobre 2020, le conseil scientifique évaluait ce seuil d’efficacité à 5000 contaminations par jour, pour contrôler la circulation du virus. 320 Soit -4,7% par rapport à 2019 selon le rapport de la commission des comptes de la sécurité sociale de juin 2021, compte tenu d’une forte contraction de l’activité de biologie médicale durant le confinement du printemps 2020. 321 Décision de l’Uncam du 5 mars 2021 relative à la liste des actes et prestations pris en charge par l'assurance maladie.
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 245
 
@@ -4396,18 +4127,15 @@ Le tarif du test RT-PCR a été fixé initialement par arrêté322 à 73,59 €,
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
-
-###### Tableau n° 25 : tarifs des tests RT-PCR en France
 
 <!-- tableau id=p246-t200 pages=246 -->
-Tableau n° 25 : tarifs des tests RT-PCR en France
+- **Titre** : Tableau n° 25 : tarifs des tests RT-PCR en France
 
 | De mai 2020 au 12 décembre 2020 | Du 12 décembre au 16 mars 2021* | Du 17 au 31 mars 2021* | Du 1er avril au 31 mai 2021* | Depuis le 1er juin 2021* |
 | --- | --- | --- | --- | --- |
 | 63,99 € | 63,99 € | 58,59 € | 55,89 € | 41,04 € |
 
-* Résultat renseigné dans les 24 heures dans Sidep Source : Cour des comptes
+- **Note** : * Résultat renseigné dans les 24 heures dans Sidep Source : Cour des comptes
 <!-- /tableau -->
 
 Ces baisses de tarif sont globalement intervenues tardivement alors que les investissements des laboratoires en automates étaient déjà largement amortis fin 2020. Une économie de l’ordre de 800 M€325 aurait été réalisée, si le tarif appliqué depuis juin 2021 l’avait été six mois plus tôt.
@@ -4425,7 +4153,6 @@ L’accréditation, qui est obligatoire depuis la réforme de 2010, comprend l�
 [^325]: 325 Ces estimations portent sur la totalité des tests RT-PCR, y compris ceux pratiqués à l’hôpital. 326 La norme NF EN Iso 15189. 327 Extrait du rapport au Président de la République relatif à l’ordonnance no 2010-49 du 13 janvier 2010 relative à la biologie médicale « L’accréditation, qui se place dans des procédures européennes volontairement non commerciales, est la modalité internationalement reconnue d’amélioration et de contrôle continu de la qualité ».
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 247
 
@@ -4441,7 +4168,6 @@ Si l’accréditation a bien rempli son office en donnant, à ceux qui l’ont o
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Les lacunes du contrôle national de qualité
 
@@ -4454,7 +4180,6 @@ Les OEEQ exercent leur mission de contrôle sans être soumis à une obligation 
 Le rôle de l’ANSM dans sa fonction d’inspection des OEEQ doit être réaffirmé. Une obligation d’accréditation pour les OEEQ, auprès du Cofrac, et un renforcement du pouvoir de contrôle de l’ANSM sur les OEEQ sont nécessaires. À cet effet, l’Agence doit pouvoir être mieux informée du contenu et des contrôles réalisés par les OEEQ sur les laboratoires. Une modification de l’article D. 6221-20 du code de la santé publique serait également souhaitable, pour prévoir une obligation de télétransmission des données collectées par les OEEQ à l’ANSM.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 249
 
@@ -4470,7 +4195,6 @@ Depuis plus de 10 ans, le mouvement de concentration capitalistique du secteur e
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Graphique n° 13 : évolution de la répartition des LBM extra hospitaliers selon leur taille
 
@@ -4485,7 +4209,6 @@ Le suivi des mouvements de concentration et d’implantation par le ministère d
 Le mouvement de concentration des sites d’analyse, engagé depuis 2013, a permis aux laboratoires de réaliser des gains de productivité : grâce aux économies d’échelle résultant de la mutualisation des plateaux techniques, des achats (réactifs et matières premières) et des fonctions
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 251
 
@@ -4507,7 +4230,6 @@ La loi a fixé au ministère chargé de la santé l’objectif d’« assurer la
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 - une opération de fusion ou d’acquisition ne permette pas au laboratoire de dépasser le seuil de 25 % du total des examens de biologie médicale réalisés sur une zone infrarégionale ;
 
@@ -4526,7 +4248,6 @@ Ainsi, entre 2013 et 2020, en dépit de la concentration du secteur, la relative
 [^338]: 338 L’outil Bio 2 (anciennement Biomed), purement déclaratif, n’est pas assez fiable. 339 Ensemble des priorités que l'Agence régionale de santé met en œuvre avec ses partenaires pour améliorer l'état de santé des habitants de la région. 340 Communication à la commission des affaires sociales du Sénat. « La biologie médicale », Cour des comptes, p.88.
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 253
 
@@ -4550,7 +4271,6 @@ Les ARS pourraient ainsi se consacrer pleinement aux considérations exclusiveme
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### III - Une incapacité persistante à assimiler les innovations dans le cadre tarifaire
 
@@ -4567,7 +4287,6 @@ En France, ce n’est qu’en juillet 2019, plus de trois ans après les précon
 [^342]: 342 Plan France génomique 2025, Aviesan, 22 juin 2016, page 5 : « La France avec une capacité annuelle de 20 000 examens et 10 000 génomes accuse un retard sensible par rapport à ces pays (ndlr : Les États-Unis, le Royaume-Uni, la Chine (…) ». 343 Séquoia (AP-HP et CLCC Gustave Roussy) en Ile de France et Auragen (Hospices civils de Lyon et CLCC Léon Bérard). 344 Une indication est la pathologie pour laquelle l’examen est réalisé.
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 255
 
@@ -4593,7 +4312,6 @@ L’espoir d’une intégration rapide dans la NABM de ces 700 actes innovants a
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Une question qui trouve son origine dans la mise en place de la tarification à l’activité (T2A) dans les hôpitaux en 2003
 
@@ -4612,7 +4330,6 @@ Enfin une troisième liste fermée et vouée à s’éteindre, dite liste compl�
 [^348]: 348 Le CHU de Montpellier et les sociétés savantes de biologie en assurait la gestion et la maintenance. 349 Sans lien avec la lettre-clé B de la NABM. 350 Instruction n° DGOS/PF4/2015/258 du 31 juillet 2015 relative aux modalités d’identification, de recueil des actes de biologie médicale et d’anatomocytopathologie hors nomenclature éligibles au financement au titre de la Merri G03.
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 257
 
@@ -4634,7 +4351,6 @@ Cette situation s’explique par les retards du processus d’évaluation du ser
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Sur cette base, 24 années de travail seraient nécessaires à l’évaluation des 687 actes en attente. Pour surmonter cette difficulté, la Haute Autorité a hiérarchisé la tâche à accomplir, en estimant que 70 actes prioritaires feraient l’objet d’une évaluation classique sous deux à trois ans. Ce travail a commencé en 2019 ; il a permis à la fois des radiations et des inscriptions. La crise épidémique de l’année 2020 a cependant stoppé temporairement ce mouvement.
 
@@ -4651,7 +4367,6 @@ Les tarifs devraient également être réduits pour les actes de séquençage g�
 Des règles de révision automatique des tarifs dans un délai déterminé après l’inscription de l’acte devraient donc être définies afin de permettre à l’assurance maladie de bénéficier des gains de productivité. Les premières années de l’inscription en NABM sont en effet souvent celles où les économies d’échelle sont les plus fortes. Faute de révision des tarifs dans des délais rapides, les rendements d’échelle considérables, découlant d’une
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 259
 
@@ -4665,7 +4380,6 @@ L’incitation des acteurs privés et publics à investir a pu en être affecté
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4686,7 +4400,6 @@ Dans cette perspective, la Cour formule les recommandations suivantes :
 \25. pour favoriser la maîtrise des volumes, dans une optique de pertinence, produire les référentiels concernant les examens courants
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LES DÉPENSES DE BIOLOGIE MÉDICALE : DES EFFORTS D’ÉFFICIENCE ENCORE INSUFFISANTS 261
 
@@ -4697,14 +4410,12 @@ porteurs des enjeux financiers les plus significatifs (ministère chargé de la 
 \27. tenir à jour et de façon coordonnée les données afférentes à l’implantation territoriale des laboratoires, à leur situation économique, et aux mouvements de restructuration et de concentration en vue de préserver une biologie de proximité (ministère chargé de la sécurité sociale et de la santé, ministère chargé du budget, Cnam).
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Troisième partie
 
 ## Relancer et accélérer les chantiers de réforme et d’amélioration de la gestion
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre VII :
 
@@ -4723,7 +4434,6 @@ porteurs des enjeux financiers les plus significatifs (ministère chargé de la 
 ## et services
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4737,12 +4447,10 @@ Au cours de la décennie 2010-2020, ces quatre chantiers ont été menés de fro
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 S’il est trop tôt pour tirer un bilan complet, les progrès enregistrés restent très partiels au bout de dix ans (I). Or l’absence ou l’insuffisance des progrès de réformes du financement serait dommageable à la stratégie de gradation des soins ou de transformation vers des modalités plus inclusives. Dans les deux domaines sanitaires examinés, psychiatrie et SSR, où de nombreux arbitrages restent pendants, comme pour les deux réformes tarifaires du champ médico-social, encore inachevées, il paraît indispensable de perfectionner les modèles et d’adopter une méthode de pilotage rénovée (II).
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 269
 
@@ -4764,7 +4472,6 @@ Si les besoins des personnes concernées sont évidemment différents (convalesc
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Les modèles de financement orientent aussi, au moins en partie, le comportement des professionnels de santé et des gestionnaires d’établissements, en complément des autres leviers réglementaires que sont notamment les autorisations d’activités ou la contractualisation entre les tutelles et les établissements.
 
@@ -4775,14 +4482,11 @@ Un système de financement peut ainsi générer des effets dommageables, contrai
 En 2019, dans le champ sanitaire, l’assurance maladie versait 18,4 Md€ aux établissements de santé, publics ou privé (sans ou à but lucratif), autorisés au titre des soins de suite et de réadaptation ou de la santé mentale.
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 271
 
-###### Tableau n° 26 : dépenses d’assurance maladie pour les établissements de soins de suite et de réadaptation et de psychiatrie (en M€)363
-
 <!-- tableau id=p271-t220 pages=271 -->
-Tableau n° 26 : dépenses d’assurance maladie pour les établissements de soins de suite et de réadaptation et de psychiatrie (en M€)363
+- **Titre** : Tableau n° 26 : dépenses d’assurance maladie pour les établissements de soins de suite et de réadaptation et de psychiatrie (en M€)363
 
 |  |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Évolu-tion 2011-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4799,9 +4503,9 @@ Tableau n° 26 : dépenses d’assurance maladie pour les établissements de soi
 | › | DAF | 8385 | 8512 | 8665 | 8692 | 8763 | 8797 | 8897 | 8921 | 9026 | 0,9 % |
 | › | OQN | 606 | 635 | 654 | 676 | 688 | 701 | 709 | 724 | 765 | 2,9 % |
 | Total : |  | 16674 | 17021 | 17367 | 17675 | 17775 | 17813 | 18151 | 18161 | 18403 | 1,2 % |
-<!-- /tableau -->
 
-Source : États financiers des ARS
+- **Source** : États financiers des ARS
+<!-- /tableau -->
 
 Dans le secteur médico-social, les dépenses de l’assurance maladie atteignaient 20 Md € en 2019 au titre des Ehpad et des ESMS. La dépense publique est toutefois encore plus importante, si sont également prises en compte celles des conseils départementaux, destinées à couvrir l’allocation personnalisée pour l’autonomie versée aux résidents en Ehpad présentant une perte d’autonomie, ainsi que l’aide sociale aux personnes ne disposant pas des ressources suffisantes pour faire face aux frais d’hébergement en établissement médico-social.
 
@@ -4809,12 +4513,9 @@ Dans le secteur médico-social, les dépenses de l’assurance maladie atteignai
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
-
-###### Tableau n° 27 : dépenses publiques pour les établissements médico-sociaux (2011-2019)
 
 <!-- tableau id=p272-t210 pages=272 -->
-Tableau n° 27 : dépenses publiques pour les établissements médico-sociaux (2011-2019)
+- **Titre** : Tableau n° 27 : dépenses publiques pour les établissements médico-sociaux (2011-2019)
 
 | En M€ | + | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution 2011-19 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4827,9 +4528,9 @@ Tableau n° 27 : dépenses publiques pour les établissements médico-sociaux (2
 |  | ESAT | 1398 | 1416 | 1438 | 1451 | 1462 | 1469 | 1518 | 1534 | 1584 | 1,6 % |
 |  | Aide sociale à l’hébergement (2) | 4319 | 4477 | 4570 | 4780 | 4919 | 5020 | 5127 | 5116 | 5204 | 2,4 % |
 | Total |  | 24192 | 24898 | 25748 | 26542 | 27166 | 27684 | 28272 | 28754 | 29532 | 2,5 % |
-<!-- /tableau -->
 
-Note : les dépenses d’APA et ASH incluent également celles versées au titre de résidents en Ehpad, USLD et résidence autonomie Source : états financiers des ARS, Drees enquête aide sociale. (1) Les dépenses d’ASH sont nettes des récupérations sur tiers payants et successions. (2) y compris accueil de jour
+- **Note** : les dépenses d’APA et ASH incluent également celles versées au titre de résidents en Ehpad, USLD et résidence autonomie Source : états financiers des ARS, Drees enquête aide sociale. (1) Les dépenses d’ASH sont nettes des récupérations sur tiers payants et successions. (2) y compris accueil de jour
+<!-- /tableau -->
 
 ###### 3 - Des réformes aux objectifs multiples
 
@@ -4840,7 +4541,6 @@ Fondés sur des bases historiques, ces financements ne permettaient pas une allo
 Il s’agissait de parvenir à des financements plus équilibrés, entre acteurs et entre territoires, et de mieux mobiliser les moyens en favorisant le développement de l’activité des établissements de soins de SSR et psychiatriques à travers des tarifs. Il s’agissait également, pour le secteur
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 273 sanitaire, de mettre fin à la dichotomie existant avec le secteur privé, financé principalement par des prix de journées.
 
@@ -4858,7 +4558,6 @@ Les premiers bilans de mise en œuvre du modèle de la T2A, dans le champ MCO ap
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Divers effets pervers ont, ensuite, été mis en avant, avec des
 
@@ -4873,14 +4572,11 @@ De la sorte, un cadre d’ensemble semble susceptible d’être trouvé, applica
 Le bilan établi de manière synthétique par la Cour fait apparaître la lenteur des avancées par rapport aux objectifs fixés au début des années 2010, ainsi révisés : le système des dotations historiques demeure prépondérant en 2021. La seule exception est celle du secteur des Ehpad, majoritairement financé par l’assurance maladie et les conseils départementaux, en fonction des capacités d’accueil, du taux d’occupation et de la lourdeur relative des prises en charge, financements ainsi indirectement liés à la réalité de l’activité des établissements.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 275
 
-###### Tableau n° 28 : structure de financement des établissements
-
 <!-- tableau id=p275-t208 pages=275 -->
-Tableau n° 28 : structure de financement des établissements
+- **Titre** : Tableau n° 28 : structure de financement des établissements
 
 |  | 2010 › Activité | 2010 › Forfaits | 2021 › Activité | 2021 › Forfaits |
 | --- | --- | --- | --- | --- |
@@ -4888,9 +4584,9 @@ Tableau n° 28 : structure de financement des établissements
 | › Psychiatrie | 7 % | 93 % | 8 % | 92 % |
 | › Ehpad | 0 % | 100 % | 90 % | 10 % |
 | › Personnes Handicapées | 0 % | 100 % | 0 % | 100 % |
-<!-- /tableau -->
 
-Source : estimations Cour des comptes Note : pour les Ehpad l’estimation recouvre à la fois les parties soins et dépendance ; les dotations prenant en compte la lourdeur des cas sont considérées comme assises sur l’activité.
+- **Source** : estimations Cour des comptes Note : pour les Ehpad l’estimation recouvre à la fois les parties soins et dépendance ; les dotations prenant en compte la lourdeur des cas sont considérées comme assises sur l’activité.
+<!-- /tableau -->
 
 L’analyse de chacun des quatre chantiers étudiés par la Cour ne peut être détaillée ici. Quelques éléments méritent cependant d’être rappelés, qui reflètent les efforts déployés au cours de la décennie pour essayer d’adapter les modèles de financement, d’abord selon l’activité, puis à partir de 2018 en « combinaison » avec d’autres paramètres.
 
@@ -4902,7 +4598,6 @@ La réforme du financement des SSR a été engagée en 2009, inspirée directeme
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Un modèle cible a ainsi été fixé par la loi de financement de la sécurité sociale pour 2016. Il s’agissait de verser aux établissements des dotations modulées selon leur activité, lissée sur trois ans. Quatre compléments de dotation devaient être également attribués368. Cette réforme devait entrer en vigueur progressivement à partir de 2017. Pourtant, le processus de mise en œuvre s’est interrompu, en raison de l’importance des effets de transferts de ressources entre établissements « gagnants » et « perdants » et d’une nomenclature des groupes homogènes de malades, jugée encore trop imparfaite selon les fédérations professionnelles d’établissements369. En conséquence, seule la première étape de la transition a été mise en œuvre, si bien qu’en 2019 seulement 10 % des financements attribués l’étaient selon les règles du modèle défini en 2016.
 
@@ -4915,7 +4610,6 @@ Inscrite dans la continuité de premiers travaux engagés dans les années 1990,
 [^368]: 368 Pour assurer le financement des molécules pharmaceutiques onéreuses, celui de plateaux techniques spécifiques (balnéothérapie, assistance robotisée des membres inférieurs ou supérieurs…) et celui de missions d’intérêt général. En outre, un financement au titre de l’amélioration de la qualité et de la sécurité des soins a été prévu, à l’image de celui introduit en MCO (dotation dite « Ifaq », ou « incitation financière à la qualité »). 369 La nomenclature fait l’objet de travaux d’enrichissement qui se poursuivaient en 2020 (voir infra). 370 Cette dotation fait l’objet de plusieurs phases de répartition : à partir de critères démographiques pondérés, entre les régions (ce qui permet de progressivement réduire les disparités), puis au sein des régions, entre territoires de santé ou directement entre établissements, selon les choix des régions et sans doute l’importance relative des activités, dans la région ou les territoires concernés.
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 277
 
@@ -4935,7 +4629,6 @@ Le financement des Ehpad est réparti depuis la fin des années 1990 entre trois
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 L’étape suivante a consisté à calculer les forfaits finançant les soins et la dépendance directement à partir d’équations fondées sur des mesures périodiques des besoins des résidents, évalués selon les grilles Aggir et Pathos. Une première tentative de réforme en ce sens, en 2009, n’a pas abouti, faute de publication du décret d’application pourtant transmis au Conseil d’État372. Fin 2015, la loi dite « d’adaptation de la société au vieillissement » a confirmé ce principe de tarification : les mesures réglementaires d’application, publiées fin 2016, prévoyaient une mise en œuvre progressive de 2017 à 2023373. Mais les nouvelles modalités de calcul du forfait dépendance générant des pertes de recettes pour 20 à 25 % des établissements, des tensions sociales sont survenues à l’automne 2017, nécessitant l’intervention d’une médiation. Le Gouvernement a décidé de poursuivre la réforme, l’assurance maladie étant sollicitée pour financer des versements complémentaires aux établissements perdants374, pour un surcoût cumulé annuel d’environ 130 M€ en 2021375.
 
@@ -4946,14 +4639,11 @@ Les établissements et services médico-sociaux qui accueillent des personnes ha
 [^372]: 372 Le caractère automatique de la formule avait généré des interrogations, dans la mesure où elle ne laissait plus de place à la négociation avec l’autorité tarificatrice. 373 Calendrier avancé par la suite à 2021 pour la section relative aux soins conduisant à un écart à la cible pour cette section de l’ordre de 2 % pour les convergences à la baisse et de 3 % pour les convergence à la hausse (source Hapi CNSA). 374 Selon le dossier de presse 30 mai 2018 « feuille de route grand âge autonomie », le ministère s’est engagé « à ce que leurs ressources financières soient maintenues au minimum à leur hauteur actuelle pour les années 2018 et 2019 ». 375 Des moyens nouveaux ont été alloués : 29 M€ de financements complémentaires en 2018 (circulaire budgétaire 2018), 17,6 M€ en 2019 (circulaire budgétaire 2019) et 47,1 M€ en 2020 (circulaire budgétaire 2020). 376 Il présente de manière résumée une partie des données publiées par la CNSA, à partir des comptes administratifs des établissements de 2016. Ont été retenues ici les catégories pour lesquelles l’échantillon d’établissements était le plus nombreux.
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 279
 
-###### Tableau n° 29 : dispersion des coûts nets moyens annuels par usager selon les structures (en K €)
-
 <!-- tableau id=p279-t220 pages=279 -->
-Tableau n° 29 : dispersion des coûts nets moyens annuels par usager selon les structures (en K €)
+- **Titre** : Tableau n° 29 : dispersion des coûts nets moyens annuels par usager selon les structures (en K €)
 
 | Catégories377 | 1er décile | médiane | 9e décile | D9/D1 |
 | --- | --- | --- | --- | --- |
@@ -4963,9 +4653,9 @@ Tableau n° 29 : dispersion des coûts nets moyens annuels par usager selon les 
 | IME (internat) | 30,6 | 39,7 | 59,9 | 1,96 |
 | IME(sans internat) | 21,3 | 30,2 | 44,1 | 2,07 |
 | Itep | 36,2 | 47,7 | 59,3 | 1,64 |
-<!-- /tableau -->
 
-Source : CNSA 2019, analyse des comptes administratifs de 2016
+- **Source** : CNSA 2019, analyse des comptes administratifs de 2016
+<!-- /tableau -->
 
 La réforme du financement des établissements médico-sociaux pour personnes handicapées (ESMS-PH) a été engagée en 2013, à la suite de deux rapports conjoints de l’IGF et de l’Igas, de 2012378 et 2013379. Le second soulignait la complexité du financement et identifiait sept chantiers prioritaires380. Au vu de la complexité de ces chantiers, il recommandait de procéder par étapes, étalées sur sept à huit années. Il préconisait aussi d’ouvrir deux chantiers complémentaires, l’un visant à adopter pour tous les ESMS le principe d’un financement en dotation globale et l’autre visant à procéder à une refonte du système de production des indicateurs.
 
@@ -4975,7 +4665,6 @@ D’emblée programmé pour une durée longue, le chantier dit « Serafin-PH381 
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 actualisés présentés en novembre 2019 et arbitrés un an après, fin 2020, prévoient un déploiement à partir de 2024, après des expérimentations programmées en 2022. À fin 2020, une nomenclature indicative des « besoins et des prestations » avait été adoptée, mais l’objectif initialement prioritaire « de création d’un outil partagé de mesure des besoins » n’est pas identifié parmi les arbitrages à venir.
 
@@ -4998,7 +4687,6 @@ Des enquêtes de coûts, relativement lourdes, ont également été menées par 
 [^382]: 382 Mais pas encore pour le secteur des personnes handicapées. Un décret de mars 2018 autorise à décrire de manière plus exhaustive l'activité et la consommation de soins dans les établissements ou services médico-sociaux, permettant de fait l’extension de l’outil dit « Resid-Ehpad » au reste des ESMS. Mais l’outil n’est pas encore disponible, sa réalisation ayant été plusieurs fois reportée. 383 L’Agence a mené ces enquêtes d’abord pour les SSR depuis 2009, puis pour la psychiatrie, à partir de 2016, et également pour les Ehpad et les ESMS accueillant des personnes handicapées (depuis 2015).
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 281 mieux connaître la formation des coûts. Ils révèlent l’importance relative des coûts indirects, liés aux transports ou à l’usage des locaux384.
 
@@ -5012,7 +4700,6 @@ La dotation Ifaq est calculée en fonction du niveau et de l’évolution, quand
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### II - Des retards pénalisants
 
@@ -5033,7 +4720,6 @@ Dans les établissements de psychiatrie, le projet de réforme prévoit qu’une
 [^388]: 388 Une telle mesure revêtant d’ailleurs un intérêt thérapeutique incontesté, les « évaluations fonctionnelles » étant à la base des plans individualisés de traitement déployés dans le secteur sanitaire comme dans le secteur médico-social. 389 C’est-à-dire une évaluation des besoins des résidents à une date donnée. 390 Le renforcement de la prise en compte des besoins dans les modalités de financement des Ehpad a en effet accompagné la progression de la dépendance des résidents hébergés.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 283
 
@@ -5053,7 +4739,6 @@ Une tarification, fondée sur une appréciation de la sévérité, est de nature
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 3 - Des soins plus coûteux dans le public, des niveaux de rentabilité singuliers dans le privé
 
@@ -5068,7 +4753,6 @@ L’évolution très favorable de la rentabilité du secteur privé à but lucra
 [^395]: 395 Et, partiellement encore, pour les Ehpad tant que la réforme n’est pas totalement achevée. 396 La différence de patientèle, telle que mesurée par l’âge, le score physique et cognitif, le besoin de recours à des actes de rééducation et de réadaptation ou la part de séjour post opératoire, ne permettent d’expliquer qu’environ un quart de l’écart de coût des GME, entre les secteurs financés en prix de journée et ceux financés en dotation globale. 397 On relève que le niveau moyen de rentabilité dépasse en 2018 le seuil de 8 %, qui sert de référence indicative à la Commission européenne pour apprécier le risque de « surcompensation » des charges liées à l’intérêt général, dans le cadre du régime des Services d’intérêt économique général (SIEG), retenu pour les établissements sanitaires privés à but lucratif par l’article 111 de la loi du 26 janvier 2016.
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 285
 
@@ -5088,7 +4772,6 @@ Ces dotations de l’assurance maladie représenteraient selon les présentation
 
 <!-- p. 286 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Ce mode de répartition présente des avantages pour ce qui concerne un premier niveau de répartition, entre les régions ou même en leur sein entre territoires (1). À ce stade, cependant, les modalités plus fines d’attribution des dotations aux établissements, paraissent encore pour une part indéterminées (2).
 
@@ -5101,7 +4784,6 @@ Selon le code de la sécurité sociale, la dotation populationnelle a notamment 
 [^400]: 400 Cf. rapport précité de la Task Force « Réforme du financement du système de santé », janvier 2019. 401 Article L. 162-22-18 (I) du code de la sécurité sociale, introduit par l’article 34 de la LFSS pour 2020, qui précise les modalités pour la psychiatrie. Il prévoit également une phase de transition. Selon les simulations présentées, la trajectoire retenue visait à corriger la moitié des écarts en cinq années. 402 Plusieurs simulations ont été faites déjà pour la psychiatrie, tenant compte notamment de la structure par âge, des revenus, du type de logement. Une correspondance globalement satisfaisante avait été mise en évidence entre les besoins de santé mentale et de soins en psychiatrie avec ce type d’indicateurs ; cf. « Modelling Needs for Mental Healthcare from Epidemiological Surveys”, Viviane Kovess, Clinical Practice & Epidemiology in Mental Health, 2015, Volume 11 3.
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 287
 
@@ -5115,7 +4797,6 @@ Pour les ESMS, le rapport d’évaluation et de performance de la branche « aut
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 2 - Un outil d’orientation fine des financements encore en devenir
 
@@ -5128,7 +4809,6 @@ Pour satisfaire ce besoin de cohérence, il est nécessaire qu’un cadre nation
 [^403]: 403 La dispersion des dépenses moyennes pour 1000 habitants des ESMS destinés aux adultes handicapés n’était que de 14 % autour de la moyenne nationale, mesurée pour les régions, mais atteignait jusqu’à 121 % pour les départements. 404 Article L. 314.3 (II) du code de l’action sociale et des familles. 405 Cependant , pour les personnes âgées, la mise en œuvre de critères d’allocation homogènes à travers l’équation tarifaire a pour objet de tendre vers une équité entre établissements. 406 Rapport d’information sur le financement de l’accompagnement social des personnes handicapées, octobre 2018 (rapporteur M. Philippe Mouiller). 407 Article L. 162-22-19.-I. du CSS pour la seule psychiatrie. 408 La loi ajoute « 2° (et) tenant compte de l'activité de l'établissement et, le cas échéant, des missions spécifiques qu'il assure ou auxquelles il participe ».
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 289 transformation de l’offre, visant à des soins gradués et plus inclusifs. La fixation d’un tel cadre parait d’autant plus indispensable que la loi de financement a prévu pour la psychiatrie, selon un dispositif étendu par décret aux SSR et aux structures d’urgence, que les critères mis en œuvre par les ARS soient soumis aux représentants des fédérations professionnelles au sein d’un comité consultatif d'allocation des ressources409.
 
@@ -5142,7 +4822,6 @@ Champ : régimes d’assurance publics et obligatoires (données 2017, avec en o
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Au total, l’inflexion des chantiers de financement dans le sens des priorités stratégiques fixées par les pouvoirs publics suppose encore des travaux complémentaires, pour un enrichissement des modèles par des outils de mesure du besoin individuel en soins, et pour décrire la cible d’offre graduée vers laquelle chaque territoire devrait converger.
 
@@ -5159,7 +4838,6 @@ Le principe retenu pour chacun des chantiers de réforme du financement est de r
 Mais la concertation qui en découle est organisée sans que soient présentés aux parties prenantes, en particulier aux fédérations d’établissements ou aux associations de personnels, des projets cohérents et complets. Cette pratique présente en conséquence l’inconvénient de n’être encadrée, ni dans son calendrier, qui a été souvent glissant, ni dans son périmètre, qui est souvent resté flou. La frontière entre ce qui est soumis à concertation et ce qui constitue un
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 291
 
@@ -5177,12 +4855,10 @@ D’autre part, le risque est que les modèles de financement soient rendus exce
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 [^412]: 412 S’il s’agit, par exemple, de réduire la part des hospitalisations de longue durée inadéquates, les indicateurs associés aux CPOM, ou le régime des autorisations peuvent contribuer aux évolutions attendues, parfois mieux qu’un signal au sein du modèle de financement peu souple et peu individualisable. 413 Il est par exemple désormais possible d’enrichir le contenu des CPOM et de leur donner une plus grande force en les liant à une possibilité de révision des autorisations.
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES ÂGÉES DÉPENDANTES ET DES PERSONNES HANDICAPÉES : DIX ANS DE RÉFORMES INABOUTIES DU FINANCEMENT DES ÉTABLISSEMENTS ET SERVICES 293
 
@@ -5200,7 +4876,6 @@ Ces efforts de méthode devraient enfin inclure une amélioration des pratiques 
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Pour ces motifs, la Cour formule les cinq recommandations qui suivent :
 
@@ -5215,7 +4890,6 @@ Pour ces motifs, la Cour formule les cinq recommandations qui suivent :
 \32. adopter un cadre méthodologique rigoureux pour les simulations financières et les concertations relatives aux projets de réforme et les insérer dans un calendrier préfixé d’une durée raisonnable (ministère chargé de la sécurité sociale et de la santé).
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre VIII
 
@@ -5230,7 +4904,6 @@ Pour ces motifs, la Cour formule les cinq recommandations qui suivent :
 ## ambitieux à faire aboutir
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -5250,7 +4923,6 @@ Alors que les échéances d’entrée en vigueur de ces obligations sont proches
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### I - De fortes attentes à l’égard de la dématérialisation des prescriptions, mais un développement encore limité en France
 
@@ -5265,7 +4937,6 @@ La dématérialisation des prescriptions médicales pourrait procurer des gains 
 [^415]: 415 L’ENS comprendra notamment le DMP, une messagerie sécurisée pour échanger avec les professionnels et établissements de santé et des accès à des services de télésanté.
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 299
 
@@ -5285,7 +4956,6 @@ La consultation du DMP par les médecins de ville ou hospitaliers avant de nouve
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Les prescriptions dématérialisées auront d’autant plus d’intérêt pour les patients si, comme le prévoit la feuille de route gouvernementale du numérique en santé, ceux-ci peuvent progressivement accéder à des services à valeur ajoutée à partir de leurs espaces numériques en santé personnels, dont l’ouverture est prévue en 2022 : alertes, applications numériques développées par les éditeurs de logiciels et les start-ups, applications et dispositifs médicaux connectés développés par les industriels (permettant par exemple de suivre le rythme cardiaque ou le taux de glycémie dans le sang).
 
@@ -5302,7 +4972,6 @@ Par ailleurs, la dématérialisation des prescriptions doit fournir à l’assur
 [^417]: 417 En application de l’article R. 5125-55 du code de la santé publique, la prescription en DC comporte le principe actif du médicament désigné par sa DC, le dosage en principe actif, la voie d'administration et la forme pharmaceutique (comprimé, gélule…).
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 301
 
@@ -5318,7 +4987,6 @@ La prescription dématérialisée supprime certains risques d’irrégularités 
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 En outre, le professionnel qui exécute la prescription ne peut la modifier sans justification (substitution d’un médicament à un autre).
 
@@ -5335,7 +5003,6 @@ Pour l’assurance maladie, la dématérialisation des prescriptions permet de r
 [^421]: 421 Voir Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2020, mai 2021, La Documentation française, disponible sur www.ccomptes.fr. 422 Ibid.
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 303
 
@@ -5357,7 +5024,6 @@ Depuis fin 2011, les médecins peuvent saisir en ligne les arrêts de travail ma
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 En 2019, la Cnam a amélioré l’ergonomie du service afin d’en faciliter l’utilisation. Selon un test de l’Agence du numérique en santé auprès de 31 médecins, la saisie du nouvel avis d’arrêt de travail prend en moyenne 1 minute et 5 secondes sur le serveur de l’assurance maladie.
 
@@ -5372,14 +5038,11 @@ Depuis 2018, les taux de réalisation se sont rapprochés des cibles ainsi redé
 [^424]: 424 Le service ne peut être utilisé pour certains assurés, notamment pour les agents de la fonction publique, une partie des organismes délégataires de la gestion des prestations maladie (MGEN par exemple) n’étant pas connectés à Amelipro. Dans ce cas, un imprimé Cerfa est remis au patient. Le médecin peut toutefois saisir l’ensemble des données sur le formulaire du portail Amelipro. 425 Jean Luc Bérard, Pr. Stéphane Oustric et Stéphane Seiller, Plus de prévention, d’efficacité, d’équité et de maîtrise des arrêts de travail. Neuf constats, vingt propositions, Rapport fait à la demande du Premier ministre, janvier 2019.
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 305
 
-###### Tableau n° 30 : cibles et taux de réalisation de la dématérialisation des avis d’arrêt de travail maladie et maternité (en %)
-
 <!-- tableau id=p305-t226 pages=305 -->
-Tableau n° 30 : cibles et taux de réalisation de la dématérialisation des avis d’arrêt de travail maladie et maternité (en %)
+- **Titre** : Tableau n° 30 : cibles et taux de réalisation de la dématérialisation des avis d’arrêt de travail maladie et maternité (en %)
 
 | Années | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5387,9 +5050,9 @@ Tableau n° 30 : cibles et taux de réalisation de la dématérialisation des av
 | Cible COG | - | - | - | 30,0 | 40,0 | 50,0 | 60,0 | 40,0 | 50,0 | 60,0 |
 | Taux de réalisation | 4,5 | 11,4 | 19,8 | 23,7 | Nc | 25,4 | 35,0 | 38,2 | 45,1 | 54,2 |
 | Écart en points | - 5,5 | \+ 1,4 | - 5,2 | - 6,3 | Nc | - 24,6 | - 25,0 | - 1,8 | - 4,9 | - 5,8 |
-<!-- /tableau -->
 
-Source : COG 2014-2017 et 2018-2022 et Cnam
+- **Source** : COG 2014-2017 et 2018-2022 et Cnam
+<!-- /tableau -->
 
 Ces taux de réalisation sont des moyennes nationales, qui recouvrent de fortes disparités entre les caisses locales. Les CPAM atteignent inégalement les objectifs individualisés que leur fixe la Cnam426. Ainsi, celle de l’Ariège connaît un retard persistant, de l’ordre de 8 à 10 points depuis 2011 ; d’autres, comme la CPAM de la Marne, dépassent leurs objectifs, pourtant parmi les plus ambitieux.
 
@@ -5405,21 +5068,18 @@ Les COG 2014-2017 et 2018-2022 ont fixé des objectifs chiffrés de dématérial
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
-
-###### Tableau n° 31 : cibles et taux de réalisation de la dématérialisation des certificats médicaux d’accidents du travail – maladies professionnelles (en %)
 
 <!-- tableau id=p306-t218 pages=306 -->
-Tableau n° 31 : cibles et taux de réalisation de la dématérialisation des certificats médicaux d’accidents du travail – maladies professionnelles (en %)
+- **Titre** : Tableau n° 31 : cibles et taux de réalisation de la dématérialisation des certificats médicaux d’accidents du travail – maladies professionnelles (en %)
 
 | Années | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Cible COG | 30,0 | 40,0 | 17,0 | 21,0 | 26,0 |
 | Taux de réalisation | 10,6 | 17,9 | 22,7 | 27,8 | 35,3 |
 | Écart en point | - 19,4 | - 22,1 | \+ 2,7 | \+ 6,8 | \+ 10,7 |
-<!-- /tableau -->
 
-Source : COG 2014-2017 et 2018-2022 et Cnam
+- **Source** : COG 2014-2017 et 2018-2022 et Cnam
+<!-- /tableau -->
 
 La loi de financement de la sécurité sociale pour 2021 a prévu l’intégration des prescriptions initiales d’arrêt de travail, dématérialisées ou en version papier, des AT-MP au formulaire d’avis d’arrêt de travail, qui deviendra ainsi commun aux risques maladie-maternité et AT-MP. L’injection automatisée de ce formulaire dans l’application de gestion des indemnités journalières doit raccourcir les délais de mise en paiement de ces prestations (près de 50 jours en moyenne pour les AT-MP, contre moins de 30 pour les risques maladie et maternité pour les indemnités non subrogées par l’employeur). Cette mesure impliquant une refonte du certificat médical AT-MP, ainsi que de l’avis d’arrêt de travail, elle sera applicable à compter du 1er novembre 2021.
 
@@ -5430,16 +5090,13 @@ Cependant, malgré ces progrès, au vu des résultats 2020 et de l’absence, à
 Depuis mai 2017, la Cnam propose aux médecins de ville un service de prescription électronique (SPE), qui leur permet de créer, de consulter et de gérer une prescription médicale de transport en ligne pour les assurés dont la prise en charge des frais de santé est gérée par le régime général. Depuis cette même année, l’assurance maladie expérimente un service de prescription électronique des transports intégré (SPEi), destiné aux établissements de santé. Le nombre de médecins qui utilisent SPE augmente
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 307
 
 lentement, stagne ou recule selon les départements et reste très minoritaire. Seuls sept établissements participent à l’expérimentation de SPEi427.
 
-###### Tableau n° 32 : un recours très limité à la e-prescription des transports de patients (2020)
-
 <!-- tableau id=p307-t270 pages=307 -->
-Tableau n° 32 : un recours très limité à la e-prescription des transports de patients (2020)
+- **Titre** : Tableau n° 32 : un recours très limité à la e-prescription des transports de patients (2020)
 
 | Catégories | Nombre de prescripteurs | Nombre de prescriptions |
 | --- | --- | --- |
@@ -5447,9 +5104,9 @@ Tableau n° 32 : un recours très limité à la e-prescription des transports de
 | Médecins spécialistes | 2 166 | 32 967 |
 | Établissements et Samu | 26 | 6 008 |
 | Total | 19 372 | 276 629 |
-<!-- /tableau -->
 
-Source : Cnam
+- **Source** : Cnam
+<!-- /tableau -->
 
 L’utilisation généralisée de SPEi par les établissements de santé comporte un préalable : la mise en place d’une plateforme de commande de prestations de transport en lien avec le dossier patient informatisé, comme seuls l’ont à ce jour les CHU de Dijon et de Montpellier.
 
@@ -5463,7 +5120,6 @@ Les médicaments représentent environ la moitié des prescriptions. La prescrip
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Néanmoins, des travaux sont engagés afin que la dématérialisation des prescriptions s’étende, outre aux arrêts de travail et aux transports de patients, aux médicaments, aux dispositifs médicaux, aux actes des auxiliaires médicaux et aux examens biologiques.
 
@@ -5478,7 +5134,6 @@ En Belgique, la dématérialisation est limitée à la prescription des produits
 [^428]: 428 La Cour s’est référée aux sources d’information suivantes : Cnam, e-prescription. Analyse des mécanismes en place dans plusieurs pays, mars 2018 ; direction des affaires européennes et internationales (DAEI) des ministères sociaux, La prescription électronique, […] Contributions des conseillers pour les affaires sociales (CAS) Allemagne, Espagne, Italie, Québec, Norvège, Royaume-Uni, mars 2018. La Cour a par ailleurs interrogé, par l’intermédiaire de la DAEI, les ambassades de France en Allemagne, Espagne, Italie et au Royaume-Uni. Pour la Belgique, la Cour a bénéficié d’informations de la part de la Cour des comptes belge. 429 En Espagne, où chaque communauté territoriale a son propre système de e-prescription, un système national d’interopérabilité permet la délivrance des produits de santé en tout lieu, indépendamment de celui de la prescription.
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 309
 
@@ -5498,7 +5153,6 @@ La prescription dématérialisée de médicaments et de produits pharmaceutiques
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 En Espagne, le décret 1718/2010 du 17 décembre 2010 a uniformisé
 
@@ -5521,7 +5175,6 @@ Cette nouvelle expérimentation comporte néanmoins une différence essentielle 
 [^430]: 430 Un module supplémentaire sur le Lap des médecins participant à l’expérimentation générait l’impression sur l’ordonnance papier d’un QR code contenant l’ensemble des informations relatives à la prescription. Le pharmacien scannait le QR code, accédait au contenu de la prescription et assurait la dispensation.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 311
 
@@ -5541,7 +5194,6 @@ La Cnam a pour objectif d’ouvrir un téléservice de prescription des médicam
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 codifier un vaste champ de données selon des normes communes, en évitant d’installer des modalités durablement dégradées. À cette fin, les acteurs du système de santé devront être plus fortement accompagnés par le ministère chargé de la santé et la Cnam.
 
@@ -5558,16 +5210,13 @@ Par ailleurs, l’obligation de dématérialisation des arrêts de travail fixé
 L’exclusion, en droit ou en pratique, des prescriptions hospitalières de la dématérialisation des prescriptions exécutées en ville compromettrait une grande partie des apports attendus de la dématérialisation à la maîtrise des dépenses de soins de ville. En 2019, les prescriptions d’origine hospitalière, avec 19,5 Md€ de dépenses pour le régime général d’assurance maladie, représentaient 22 % des prescriptions exécutées en ville ainsi que des indemnités journalières maladie et maternité, contre 17 % en 2004 (voir tableau infra).
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 313
 
 ###### Tableau n° 33 : part des prescriptions d’origine hospitalière (en M€)
 
-###### dans les dépenses de soins de ville, en 2019 (en dates de soins)
-
 <!-- tableau id=p313-t226 pages=313 -->
-dans les dépenses de soins de ville, en 2019 (en dates de soins)
+- **Titre** : dans les dépenses de soins de ville, en 2019 (en dates de soins)
 
 |  | Dépenses totales de soins de ville, en M€ | dont dépenses prescrites à l'hopital, en M€ | Part prescrite à l'hopital |
 | --- | --- | --- | --- |
@@ -5588,15 +5237,14 @@ dans les dépenses de soins de ville, en 2019 (en dates de soins)
 | Honoraires des dentistes | 3 400 | 10 | 0 % |
 | Honoraires des médecins | 18 610 | 30 | 0 % |
 | Total | 90 200 | 19 540 | 22 % |
-<!-- /tableau -->
 
-Source : commission des comptes de la sécurité sociale, décembre 2020
+- **Source** : commission des comptes de la sécurité sociale, décembre 2020
+<!-- /tableau -->
 
 Pour que les prescriptions hospitalières exécutées en ville soient effectivement dématérialisées, il convient donc que les textes soient adaptés afin d’étendre le champ de l’obligation de dématérialisation des arrêts de travail à ceux prescrits en établissement de santé et que les systèmes d’information hospitaliers soient raccordés aux téléservices de dématérialisation développés par la Cnam.
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 2 - Combler les lacunes de l’obligation de dématérialisation des prescriptions exécutées en ville
 
@@ -5617,7 +5265,6 @@ La prescription dématérialisée procure un niveau supplémentaire de fiabilit�
 S’agissant des transports sanitaires, la conjonction de l’avenant n° 10 précité et de l’obligation de prescription dématérialisée va permettre de garantir effectivement cette conformité, alors que seule une part infime des facturations de transport sont dématérialisées (0,1 %). Il importe qu’un progrès identique soit réalisé pour les transports par taxi conventionné, ce qui nécessite de mener à bien l’expérimentation de l’utilisation de Sefi, de rendre cette utilisation obligatoire et de la coupler avec une obligation de prescrire de manière dématérialisée.
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 315
 
@@ -5637,7 +5284,6 @@ Pour assurer la mise en place d’une solution opérationnelle de prescription d
 
 <!-- p. 316 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 L’assurance maladie prévoit également d’utiliser la prescription unifiée pour dématérialiser les prescriptions d’actes d’auxiliaires médicaux et de biologie médicale, elles aussi non codifiées dans des bases.
 
@@ -5650,7 +5296,6 @@ L’interopérabilité sémantique des systèmes d’information désigne à la 
 [^434]: 434 La prescription unifiée doit permettre aux médecins d’utiliser un seul service de prescription en ligne : d’un côté, les médicaments et certains dispositifs médicaux déjà codifiés seront prescrits numériquement ; de l’autre, les autres dispositifs médicaux, les plus nombreux, ainsi que les posologies et durées de prise des médicaments seront saisis en texte libre. Les cahiers des charges de la prescription unifiée ont été diffusés aux éditeurs de logiciels en juillet 2020. Les premiers tests, une fois les logiciels autorisés, sont prévus au deuxième semestre 2021 et s’étaleront sur plusieurs mois.
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 317
 
@@ -5672,7 +5317,6 @@ De manière générale, le niveau d’exigence des règles fixées par les réf�
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Il est regrettable à cet égard que la Cnam n’ait pas utilisé pour les expérimentations de la prescription dématérialisée des médicaments les standards et profils d’interopérabilité, pourtant déjà connus des industriels et des éditeurs de logiciels et que l’Agence du numérique en santé lui avait recommandés.
 
@@ -5693,7 +5337,6 @@ Selon la direction générale de l’offre de soins (DGOS), l’application de l
 [^437]: 437 Pour assurer le transfert de données du prescripteur au prescrit, l’ANS a ainsi retenu le standard Integrating the Healthcare Enterprise (IHE), qui permet de rapprocher les données de celles sous le standard européen HL 7 utilisé par nos voisins. 438 Au vu des résultats de l’outil « Convergence » de l’ANS, qui permet aux éditeurs de logiciels d’évaluer la conformité de leurs solutions aux principes d’interopérabilité.
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 319
 
@@ -5715,7 +5358,6 @@ S’agissant des soins de ville, des modules devront être ajoutés aux logiciel
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Dans le cadre d’une enveloppe de 300 M€, prévue par l’avenant 9 à la convention médicale conclu le 30 juillet 2021 et consacrée au développement des usages du numérique en santé, la Cnam prévoit en particulier qu’en 2023 une valorisation de 40 points du forfait structure (voir encadré) serait accordée aux médecins pour l’atteinte d’un taux de 50 % de prescription dématérialisée de produits de santé réalisé via la service e-prescription.
 
@@ -5730,7 +5372,6 @@ S’agissant des établissements de santé, depuis 2011, le programme Hôpital n
 Il convient de prévoir les financements nécessaires au raccordement des systèmes d’information hospitaliers aux services de prescription dématérialisée mis en place par l’assurance maladie et au déploiement de solutions d’authentification des professionnels à l’hôpital. Ils relèvent logiquement des enveloppes arbitrées par le Gouvernement en faveur des investissements à l’hôpital au titre du Ségur de la santé et du programme qui succèdera à Hop’en en 2023.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 321
 
@@ -5744,7 +5385,6 @@ En 2019, l’assurance maladie comptait 521 CIS au total. Leur répartition entr
 
 <!-- p. 322 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ____________
 
@@ -5759,7 +5399,6 @@ Pour les autres prescriptions, l’échéance de fin 2024 pourrait encore être 
 Ce faisant, ce serait renoncer à une grande partie des apports possibles de la dématérialisation des prescriptions : l’amélioration de la qualité et de la sécurité des soins aux patients par la consultation de données structurées du dossier médical partagé avant de nouvelles prescriptions ; l’effectivité de la prescription des médicaments en dénomination commune internationale et une prescription plus étendue des médicaments génériques ; une efficience renforcée des dépenses liées à la maîtrise des
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA DÉMATÉRIALISATION DES PRESCRIPTIONS MÉDICALES : UN FACTEUR D’EFFICIENCE DU SYSTÈME DE SANTÉ, DES CHANTIERS AMBITIEUX À FAIRE ABOUTIR 323
 
@@ -5776,7 +5415,6 @@ La Cour formule ainsi les recommandations suivantes :
 \35. dans le cadre du programme qui succèdera à Hop’en en 2023, garantir le raccordement des systèmes d’information hospitaliers aux services de prescription dématérialisée mis en place par l’assurance maladie et une authentification individuelle effective des professionnels prescripteurs à l’hôpital (ministère chargé de la sécurité sociale et de la santé, Cnam).
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre IX
 
@@ -5789,7 +5427,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## complexe à moderniser
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION _______________________
 
@@ -5803,7 +5440,6 @@ Des réformes récentes ont à la fois clarifié les procédures de prise en cha
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### I - Un dispositif complexe, une structure de dépenses spécifique
 
@@ -5820,7 +5456,6 @@ En 2019, près de 1 500 000 accidents du travail ou de trajet ont été déclar�
 [^442]: 442 Sur l’organisation du réseau local de l’assurance maladie, cf. Cour des comptes, « L’organisation territoriale des réseaux de caisses de sécurité sociale du régime général : des évolutions nécessaires », in la Sécurité sociale, rapport d’application des lois de financement de la sécurité sociale, octobre 2020, La Documentation française, disponible sur www.ccomptes.fr. 443 Du fait de la crise, et du ralentissement de l’activité économique, le nombre d’accidents de travail et de trajet a été ramené à un peu plus de 1 150 000. 444 Le certificat médical initial (CMI).
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 329
 
@@ -5838,7 +5473,6 @@ Dans le cas où la maladie est inscrite à un tableau des maladies professionnel
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Globalement, pour l’ensemble des voies d’instruction des demandes de reconnaissance, 61,4% des décisions rendues en 2019 au titre des maladies professionnelles ont été favorables. Les décisions prises au titre du dispositif complémentaire confirment dans 40% des cas l’origine professionnelle de la maladie.
 
@@ -5847,7 +5481,6 @@ Les troubles musculo-squelettiques (TMS) constituent, et de très loin, les prin
 [^449]: 449 De l’article L. 461-1 du code de la sécurité sociale. 450 Ces comités sont composés du médecin conseil régional de l’assurance maladie, du médecin inspecteur régional du travail et d’un praticien hospitalier qualifié.
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 331
 
@@ -5867,7 +5500,6 @@ Eurogip est un Gip, financé par la branche AT-MP, à gouvernance paritaire, qui
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Globalement, pour 100 000 assurés, 258 maladies professionnelles sont reconnues en France, contre 81 en Allemagne. Cet écart s’explique essentiellement par la mise en œuvre, en France, du principe de présomption à travers les tableaux pour des maladies dont les causes sont pourtant multifactorielles, en particulier pour les TMS (comme par exemple les lombalgies ou des syndromes du canal carpien), 227 cas sont reconnus en France pour 100 000 assurés contre seulement 4 en Allemagne.
 
@@ -5888,7 +5520,6 @@ En application du principe de l’indépendance des parties, les décisions favo
 [^453]: 453 Cf. décrets n°2009-938 et 2019-356 des 29 juillet 2009 et 23 avril 2019 relatifs à la procédure d'instruction des déclarations d'accidents du travail et maladies professionnelles (la réforme de 2009 pouvait être source d’incertitudes tenant à la réception par les caisses, au plus tard avant le jour de la décision, des réserves le cas échéant conservatoires, de l’employeur).
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 333
 
@@ -5908,7 +5539,6 @@ En 2020, la branche AT-MP a versé 9,3 Md€ de prestations aux victimes d’acc
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Les prestations servies aux victimes d’accidents de travail et de maladies professionnelles sont constituées, pour l’essentiel, des versements de prestations en espèces au titre de l’incapacité temporaire ou permanente.
 
@@ -5925,7 +5555,6 @@ Outre la prise en charge intégrale des frais de santé déjà mentionnée, les 
 [^457]: 457 En 2019, 7 552 sinistres concernaient des assurés bénéficiant d’un versement d’indemnités journalières de plus de trois ans, représentant 532 M€. Pour 865 sinistres, les indemnités journalières étaient versées continûment depuis au moins 5 ans. 458 Indemnisation plafonnée en 2021 à 205,84 €/j jusqu’au 28ème jour puis à 274,46 €/j à partir du 29ème jour.
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 335
 
@@ -5941,7 +5570,6 @@ Par exception législative au principe de la réparation partielle, une réparat
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### La faute inexcusable de l’employeur
 
@@ -5960,7 +5588,6 @@ Les dépenses ont ainsi progressé depuis 2013 au rythme moyen de 1,15% par an, 
 [^462]: 462 Données excluant la comparaison au PIB de 2020. À la deuxième décimale, elles varient selon les années, entre 0,36 % et 0,41%. 463 À long terme, la sinistralité évolue en fonction des efforts de prévention et de la déformation de la structure sectorielle de l’économie : le recul des activités manufacturières a contribué, durant les années quatre-vingt, à une forte réduction de l’indice de fréquence des accidents de travail. 464 Les rentes sont calculées sur la base des rémunération moyenne des 12 mois civils précédant l'arrêt de travail.
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 337
 
@@ -5976,7 +5603,6 @@ En revanche, les dépenses de rentes sont beaucoup plus inertes, 94 % des montan
 
 <!-- p. 338 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Graphique n° 18 : évolution des prestations servies (en M€)
 
@@ -5995,7 +5621,6 @@ Des efforts particuliers doivent être mis en œuvre pour favoriser la contribut
 En 1946, lors de son intégration à la sécurité sociale, la branche AT-MP a notamment reçu mission de faciliter la « reconstitution de la capacité de travail » du salarié en arrêt de travail, suite à un accident ou à une maladie professionnelle.
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 339
 
@@ -6011,7 +5636,6 @@ Les dispositifs étrangers, sensiblement plus avancés, s’articulent autour de
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Le retour à l’emploi - Les bonnes pratiques en Europe
 
@@ -6032,7 +5656,6 @@ S’inspirant de ces modèles, un dispositif pour une réinsertion durable de sa
 [^467]: 467 Schweizerische Unfallversicherunganstalt : caisse d’assurance suisse en cas d’accidents.
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 341
 
@@ -6054,7 +5677,6 @@ Les création, modification ou abrogation des tableaux sont préparées par le C
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Depuis 2018, chaque projet de création ou de révision donne lieu à une saisine de l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses)470, afin de faire réaliser par un comité d’experts une revue de la littérature scientifique sur le lien entre la pathologie et une exposition professionnelle. Au vu du rapport de l’Anses, la CS4 propose aux ministères chargés du travail, des affaires sociales et du budget de créer ou de faire évoluer les tableaux. L'avis de la CS4, non contraignant, est en pratique très largement suivi par l’administration.
 
@@ -6067,7 +5689,6 @@ Enfin, aux délais des travaux d’élaboration des tableaux472, s’ajoutent de
 [^470]: 470 La saisine, le cas échéant, d’une autre structure offrant des garanties équivalentes d’expertise scientifique et d’indépendance est également possible. 471 Il est établi par le ministère du travail, après avis de la commission. 472 En 2015, le directeur général du travail notait que « la révision du tableau 57 avait nécessité 22 réunions de groupes de travail, 8 présentations de rapports, durant quatre ans et sept mois, pour modifier cinq paragraphes, l’administration ayant pour sa part dû arbitrer à trois reprises ».
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 343
 
@@ -6087,7 +5708,6 @@ Le contrôle interne mis en œuvre par les services du contrôle médical couvre
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Dans ce contexte de barème indicatif et de contrôle interne imparfait, le comité d’actualisation des barèmes AT-MP, institué par décret en 2016, doit s’attacher à proposer sans retard une mise à jour des barèmes, avec des fourchettes de taux réduites et des indications d’usage plus explicites, ainsi qu’un coefficient professionnel applicable de manière harmonisée à des situations limitativement énumérées. Cette révision devrait en outre avoir pour effet de réduire les contentieux.
 
@@ -6102,7 +5722,6 @@ Des objectifs de délais de traitement sont fixés aux caisses primaires par la 
 La détermination par le médecin conseil du taux de l’incapacité permanente, au moment où il rend son avis sur la consolidation, réduirait sensiblement les délais. Pour 2021, la Cnam a donné pour objectif au
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 345
 
@@ -6118,7 +5737,6 @@ Un programme national de la Cnam, portant sur les rentes accidents du travail et
 
 <!-- p. 346 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 2 - Une dématérialisation à accélérer
 
@@ -6139,7 +5757,6 @@ Les modalités de détermination du salaire de référence pour le calcul des in
 480Pour la branche maladie, moins de 45% de l’ensemble avis d’arrêt de travail étaient dématérialisés. Cf. chapitre VII du présent rapport.
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 347
 
@@ -6155,7 +5772,6 @@ Le déploiement à venir d’un nouvel applicatif médico-administratif entre le
 
 <!-- p. 348 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Enfin, des synergies entre services administratifs et médicaux sont à rechercher dans l’organisation territoriale de l’assurance maladie. La gestion administrative des rentes d’incapacité permanente a été mutualisée dans le cadre du programme « Travail en réseau de l’assurance maladie (Tram) »486, autour de 24 pôles inter-caisses487. Toutefois, chacun de ces pôles doit toujours interagir avec l’ensemble des services médicaux des ressorts des caisses participantes. L’organisation asymétrique des services administratif et médical complique le processus d’attribution des rentes.
 
@@ -6164,7 +5780,6 @@ Pour la gestion de la reconnaissance des maladies professionnelles et la gestion
 [^486]: 486 Cf. Cour des comptes, « L’organisation territoriale des réseaux de caisses de sécurité sociale du régime général : des évolutions nécessaires », in la Sécurité sociale, rapport d’application des lois de financement de la sécurité sociale, octobre 2020. En matière d’AT-MP, dans le cadre du Tram, trois prestations sont mutualisées : les pensions d’invalidité, les rentes AT-MP et les capitaux décès. La gestion des recours contre les tiers à l’origine d’accidents, notamment routiers, pour la récupération des frais de santé est également mutualisée localement, pour les deux branches maladie et AT-MP. 487 La caisse dite « prenante » se charge des opérations de liquidation et de la mise à jour des dossiers. Les opérations d’enregistrement des charges en comptabilité, de suivi des indus et de la gestion des contentieux sont gérées par la caisse dite « cédante ».
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LA RECONNAISSANCE ET LA REPARATION DES ACCIDENTS DU TRAVAIL ET DES MALADIES PROFESSIONNELLES : UN DISPOSITIF COMPLEXE À MODERNISER 349
 
@@ -6185,7 +5800,6 @@ La Cour formule ainsi les recommandations suivantes :
 \39. rendre plus efficace l’accompagnement à la reprise du travail par une intervention précoce auprès des salariés, en lien avec leur médecin traitant, en associant durant l’arrêt de travail l’employeur et les services de santé au travail (ministère chargé de la sécurité sociale et de la santé, secrétariat d’État chargé des retraites et de la santé au travail, Cnam).
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Chapitre X
 
@@ -6200,7 +5814,6 @@ La Cour formule ainsi les recommandations suivantes :
 ## contrastées
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### _____________________ PRÉSENTATION ___________________
 
@@ -6215,7 +5828,6 @@ L’ARS apparaît, par contraste, simple dans ses conditions d’attribution et 
 [^488]: 488 Cour des comptes, chapitre III : « L’évolution des dépenses de prestations familiales et d’assurance retraite : des réformes et des effets importants pour les assurés » et chapitre VII : « Les minima de pension de retraite : un système complexe à la logique devenue incertaine », in La Sécurité sociale - rapport sur l’application des lois de financement de la sécurité sociale, octobre 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ### I - L’allocation de solidarité aux personnes âgées : une contribution forte à la réduction de la pauvreté, une qualité de liquidation et un accès aux droits mal assurés
 
@@ -6235,7 +5847,6 @@ L’allocation de solidarité aux personnes âgées (Aspa) n’est, en dépit de
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Graphique n° 19 : évolution du nombre des bénéficiaires des allocations constitutives du minimum vieillesse (2007-2020)
 
@@ -6246,22 +5857,19 @@ En 2020, 3,95 Md€ ont été consacrés au minimum vieillesse, au bénéfice de
 [^490]: 490 Allocations pour les vieux travailleurs salariés et non-salariés (AVTS et AVTNS), allocations prévues aux articles L. 814-1 du code de la sécurité sociale (Saspa), L. 814-2, L. 643-1 (CnavPL), secours viager et allocation mères de familles. 491 Allocation supplémentaire du minimum vieillesse (ASV) prévue à l’art. L. 815-2 du code de la sécurité sociale, qui porte les ressources au niveau du minimum vieillesse. 492 Aucun nouvel allocataire n’est entré depuis 2007 dans les dispositifs antérieurs et leur âge moyen est désormais proche de 85 ans. 493 Le nombre d’allocations servies (cf. tableau n° 1) est supérieur à celui des bénéficiaires, puisqu’environ 50 000 personnes perçoivent encore deux allocations de l’ancien dispositif.
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 357
 
-###### Tableau n° 34 : dépenses et nombre d’allocations constitutives du minimum vieillesse versées en 2020
-
 <!-- tableau id=p357-t229 pages=357 -->
-Tableau n° 34 : dépenses et nombre d’allocations constitutives du minimum vieillesse versées en 2020
+- **Titre** : Tableau n° 34 : dépenses et nombre d’allocations constitutives du minimum vieillesse versées en 2020
 
 |  | Total (1) | Aspa | Niveau 1 | Niveau 2 (ASV) |
 | --- | --- | --- | --- | --- |
 | Dépenses (M€) | 3 946 | 2 669 | 415 | 862 |
 | Nombre | 797 328 | 460 720 | 161 929 | 174 679 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données du FSV (1) : y compris l’allocation spéciale aux personnes âgées à Mayotte 494(18,5 M€).
+- **Source** : Cour des comptes, à partir des données du FSV (1) : y compris l’allocation spéciale aux personnes âgées à Mayotte 494(18,5 M€).
+<!-- /tableau -->
 
 L’Aspa est soumise à une condition de subsidiarité (avoir fait valoir tous ses droits à pension), à une condition d’âge (65 ans495), à une condition de résidence en France d’au moins six mois durant l’année civile de versement de la prestation et à une condition de régularité du séjour s’agissant des demandeurs étrangers résidant en France.
 
@@ -6275,7 +5883,6 @@ Comme les allocations du minimum vieillesse, l’Aspa donne lieu à une récupé
 
 <!-- p. 358 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 b) Des dépenses financées par le FSV, en augmentation depuis 2018
 
@@ -6290,7 +5897,6 @@ Source : Cour des comptes, données FSV
 [^499]: 499 Soit 7 354,12 € par an pour une personne seule et 9 838,68 € pour un couple. 500 Cavimac, CnavPL, CNRACL, SNCF, CRPCEN. 501 Le Saspa était géré par la Caisse des dépôts jusqu’à fin 2019. 502 Pour le FSV, elles représentent environ 80 % des prises en charge de prestations et 20 % du total des charges de solidarité (prises en charge de prestations et de cotisations).
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 359
 
@@ -6308,7 +5914,6 @@ Or, bien qu’il soit indexé sur l’inflation comme les minima de pension, le 
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Graphique n° 21 : évolution du minimum vieillesse, du seuil du Mico, du seuil de pauvreté et du Smic (2007-2020)
 
@@ -6327,7 +5932,6 @@ et aux carrières incomplètes
 [^504]: 504 Allocataires de l’ASV et de l’Aspa de 62 ans et plus. Rapport Les retraités et les retraites – 2021. Drees.
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 361
 
@@ -6345,7 +5949,6 @@ L’Aspa est, avec l’allocation pour les adultes handicapés (AAH), le minimum
 
 <!-- p. 362 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Au total, le taux de pauvreté parmi les retraités de 65 ans et plus, défini comme la proportion de personnes dont le niveau de vie est inférieur au seuil de pauvreté, n’était parmi les retraités de 65 ans et plus que de 8,7 % en 2018511, taux sensiblement inférieur à celui de l’ensemble de la population (14,8 %). Parmi les huit pays européens étudiés par le COR, le taux de pauvreté des personnes de 65 ans ou plus est le plus bas en France. Il y est inférieur de plus de dix points au taux de pauvreté des moins de 18 ans512, comme en Italie et en Espagne.
 
@@ -6356,7 +5959,6 @@ Source : Rapport annuel du COR, novembre 2020. Données Eurostat
 [^511]: 511 Ce taux de pauvreté s’est très fortement réduit entre 1970 et 1995, et stabilisé depuis. 512 Selon l’OCDE, le taux de pauvreté des plus de 65 ans (au seuil de 50 % du revenu médian) est supérieur au taux de pauvreté de l’ensemble de la population aux États-Unis (23,1 %), au Japon, au Royaume-Uni et en Suède, et très proche au Canada et en Allemagne. Il lui était inférieur dans les autres pays, notamment en Espagne (de 6,1 points), en France (de 4,9 points, à 3,4 %) et aux Pays-Bas (de 5,2 points, à 3,1 %).
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 363
 
@@ -6378,7 +5980,6 @@ La fréquence des erreurs a continué d’augmenter en 2020, atteignant 23,8 % p
 
 <!-- p. 364 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Cette situation, qui concerne également la CCMSA, tient en partie à la complexité des règles d’éligibilité et à des échanges d’informations encore non-dématérialisés avec le demandeur.
 
@@ -6395,7 +5996,6 @@ Par ailleurs, le respect des conditions de résidence et de régularité du séj
 [^515]: 515 Circulaire DSS du 14 janvier 1975 et circulaire Cnav 69-88 du 7 juin 1988. 516 Dispositif mis en place par la caisse nationale des allocations familiales, qui rassemble des informations sur les ressources des allocataires. 517 Pour les ressortissants français, résider en France ou séjourner de façon principale en France pendant plus de six mois (ou 180 jours) l'année concernée. Pour les ressortissants étrangers, résider régulièrement en France (foyer permanent ou séjour principal pendant plus de six mois) et relever d’une des situations précisées par les textes.
 
 <!-- p. 365 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 365
 
@@ -6419,7 +6019,6 @@ Les allocataires du minimum vieillesse géré par le Saspa sont souvent plus âg
 
 <!-- p. 366 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La maîtrise insuffisante des risques par les caisses du réseau de la MSA a fait l’objet de plusieurs constats dans le rapport que la Cour a récemment consacré à la MSA519. Près d’un tiers des anomalies et fraudes détectées par les caisses de la MSA dans le champ des retraites concernent le minimum vieillesse. Les contrôles effectués fin 2020 par la direction comptable et financière de la CCMSA sur un échantillon de dossiers gérés par le Saspa ont montré que 8 % d’entre eux comportaient au moins une erreur ayant une incidence financière (avec un taux d’erreur représentant 2,1 % des montants versés), trois quarts de ces erreurs étant liées à la saisie, en l’absence de télé-procédures. Ces constats appelaient la mise en place d’actions de contrôle portant spécifiquement sur le minimum vieillesse et le Saspa, que la caisse centrale indique avoir engagées depuis lors.
 
@@ -6436,7 +6035,6 @@ Cette synthèse et les recommandations formulées souffrent du manque d’exhaus
 [^519]: 519 La Cour avait constaté que les niveaux élevés d’erreurs affectant les prestations résultaient en large partie du manque de contrôles automatisés dans les systèmes d’information, de l’hétérogénéité des organisations et des capacités de gestion des caisses locales et de l’accompagnement perfectible par la caisse centrale de celles qui présentent des résultats dégradés. Cf. Rapport public thématique : « La Mutualité sociale agricole », mai 2020. La Documentation française.
 
 <!-- p. 367 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 367
 
@@ -6456,7 +6054,6 @@ L’année suivante, dans le cadre de travaux de data mining destinés à identi
 
 <!-- p. 368 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Constatant le caractère partiel de ces données, la Drees a engagé une étude transverse sur le non-recours au minimum vieillesse à partir des données de l’échantillon inter-régimes de retraités (EIR-2016) et de données fiscales, dont les résultats sont attendus à la fin de l’année 2021.
 
@@ -6473,7 +6070,6 @@ La récupération sur succession porte sur la partie de l’actif net de la succ
 [^522]: 522 Rapport sur les Retraites et retraités modestes de MM. L. Causse et N. Turquois, députés, remis le 10 mai 2021.
 
 <!-- p. 369 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 369
 
@@ -6493,7 +6089,6 @@ La revalorisation du montant de l’allocation depuis 2012 a conforté la place 
 
 <!-- p. 370 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 1 - Une dépense stable hors majoration exceptionnelle, une allocation essentielle parmi les aides à la scolarité
 
@@ -6508,7 +6103,6 @@ Sous l’effet de l’indexation des plafonds de ressources529 sur l’inflation
 [^526]: 526 Le coût global de cette revalorisation s'est élevé à 372 M€. 527 L’ARS est indexé sur l’évolution de la base mensuelle de calcul des allocations familiales (BMAF), révisée depuis 2016 selon l’inflation des douze derniers mois. 528 Cette majoration s’inscrit dans le cadre des aides octroyées aux familles et aux foyers modestes, comme l’aide exceptionnelle de solidarité de 150 euros versée en mai 2020 pour les foyers percevant le revenu de solidarité active (RSA) ou l’allocation spécifique de solidarité (ASS) et l’aide de 200 euros versée en juin 2020 et fléchée vers les jeunes. 529 Ils s’élèvent en 2021 à 25 319 euros pour un enfant, 31 162 euros pour deux enfants, 37 005 euros pour trois enfants, majorés de 5 843 euros par enfant supplémentaire.
 
 <!-- p. 371 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 371
 
@@ -6526,7 +6120,6 @@ Par ailleurs, la dépense d’ARS (hors majoration exceptionnelle) est plus de d
 
 <!-- p. 372 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### Les aides financières des collectivités territoriales à la scolarité
 
@@ -6543,7 +6136,6 @@ En 2019, 46 % des familles affiliées au régime général ayant au moins un enf
 [^532]: 532 L’Observatoire des finances et de la gestion publique locales, Les coûts locaux de l’éducation, enseignement et périscolaire – Collecter Analyser Partager n°10, Novembre 2019.
 
 <!-- p. 373 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 373
 
@@ -6563,7 +6155,6 @@ L’ARS bénéficie en 2020, pour la moitié de ses allocataires, aux familles m
 
 <!-- p. 374 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Les textes n’affectant pas l’ARS à certaines dépenses, elle doit permettre de couvrir la diversité des coûts liés à la rentrée scolaire : fournitures scolaires, dépenses concernant l’habillement, l’assurance, la cantine, le transport, l’ameublement ou l’équipement informatique et numérique537. Elle contribue ainsi à réduire la précarité des familles modestes, alors que le taux de pauvreté des enfants reste supérieur à la moyenne nationale (21 %, contre 14,8 % en 2018)538.
 
@@ -6584,7 +6175,6 @@ L’accès simplifié et largement automatique à l’ARS permet de couvrir tout
 [^537]: 537 Sondage réalisé en 2013 à l’initiative de la Cnaf auprès de 2 000 familles allocataires. 538 Selon la Cnaf, l’ARS diminue de 2,5 points en 2019 la part de personnes vivant sous le seuil de pauvreté parmi ses bénéficiaires, qui baisse ainsi de 41,2 % à 38,7 %. 539 Source Eurostat. Ce taux est de 9 % à 16 % en Irlande, 5 % à 7 % au Portugal, 5 % à 11 % au Luxembourg, 4 % en Pologne, 1 % à 5 % en Belgique. La Bulgarie se distingue par un niveau très supérieur (41 %).
 
 <!-- p. 375 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 375
 
@@ -6608,7 +6198,6 @@ Pour autant, les contrôles des pièces justificatives, telle que l’attestatio
 
 <!-- p. 376 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 b) Le calcul des revenus et les modalités de versement
 
@@ -6629,7 +6218,6 @@ Depuis l’étude réalisée en 2015 par le ministère de l’éducation nationa
 [^541]: 541 Les ruptures familiales (séparation, décès) et la perte de revenus entre N-2 et N, consécutives au chômage, au passage aux minima sociaux (RSA, AAH), à la cessation d’activité pour élever un enfant, au passage en activité partielle, ou au départ à la retraite, peuvent être actualisées (neutralisation ou abattement forfaitaire de 30 %). 542 Comme le pratiquent l’Autriche et le Portugal (majorations), la Belgique et le Luxembourg (versement en même temps). 543 Dispositif retenu en Allemagne et en Bulgarie. 544 Allocations familiales attribuées à partir du second enfant, contrairement à l’ARS. 545 Selon le ministère de l’Éducation nationale (Depp), la dépense moyenne des familles pour une année d’études d’un enfant était, en 2015, de 580 € pour un écolier, de 890 € pour un collégien et de 1 160 € pour un lycéen. Une scolarité en lycée professionnel coûtait en moyenne 130 € de plus qu’en lycée général ou technologique.
 
 <!-- p. 377 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 377
 
@@ -6649,7 +6237,6 @@ Or, le premier confinement a mis en lumière, malgré un taux d’équipement tr
 
 <!-- p. 378 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Cependant, la modulation des montants de l’ARS selon les classes d’âge, plus marquée qu’en France dans plusieurs pays européens547, ne peut s’apprécier qu’en tenant compte des autres aides à la scolarité.
 
@@ -6664,7 +6251,6 @@ Enfin, indépendamment de l’ARS, une réduction d'impôt pour frais de scolari
 [^547]: 547 Le montant de l’aide à la scolarité est modulé selon l’âge des élèves, dans un rapport de 1 à 2 au Luxembourg et en Irlande et de 1 à 4 en Belgique. Il est, en revanche, indépendant de l’âge ou du niveau de scolarisation de l’enfant en Allemagne, en Pologne et en Autriche, au Portugal, au Canada et au Royaume-Uni. 548 En 2020 les plafonds de ressources annuelles étaient inférieurs à ceux des bénéficiaires de l’ARS de 38 % pour les collégiens et de 25 à 38 % pour les lycéens. 549 Prime de 341,71 euros (montant 2020) pour l'achat du premier équipement de base.
 
 <!-- p. 379 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 379
 
@@ -6674,7 +6260,6 @@ allocataires exposées aux dépenses les plus élevées550. Elle serait égaleme
 
 <!-- p. 380 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -6687,7 +6272,6 @@ Sur le plan de la gestion, les règles d’éligibilité, de calcul et de liquid
 La fiabilisation de la gestion de l’Aspa suppose un renforcement des dispositifs de contrôle interne, une simplification des règles, dont la Cnav a engagé l’étude en 2020, et un accès élargi aux données détenues par les administrations relatives à la situation et aux ressources des allocataires. La mise en place du dispositif ressources mensuelles (DRM), qui doit également permettre la prise en compte de revenus contemporains pour les bénéficiaires de l’ARS, est essentielle à cet égard.
 
 <!-- p. 381 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LE MINIMUM VIEILLESSE ET L’ALLOCATION DE RENTRÉE SCOLAIRE : UNE CONTRIBUTION FORTE À LA RÉDUCTION DE LA PAUVRETÉ, DES PERFORMANCES DE GESTION CONTRASTÉES 381
 
@@ -6708,7 +6292,6 @@ La Cour formule les recommandations suivantes :
 \44. Mettre à l’étude, dans un souci de cohérence et de simplification, la suppression de la réduction d’impôt pour frais de scolarité dans l’enseignement secondaire et le redéploiement de la dépense, à coût budgétaire constant, pour ajuster les montants de l’ARS attribuée aux collégiens et lycéens des familles modestes (ministère chargé du budget).
 
 <!-- p. 383 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Liste des abréviations
 
@@ -6716,7 +6299,6 @@ AAH ................ Allocation aux adultes handicapés AAT ................ Avi
 
 <!-- p. 384 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Cades ............... Caisse d’amortissement de la dette sociale CAF ................. Caisse d’allocations familiales CANSSM ........ Caisse autonome nationale de sécurité sociale dans les mines Carmf .............. Caisse autonome de retraite des médecins de France Carsat .............. Caisse d'assurance retraite et de la santé au travail Cavimac  ......... Caisse d’assurance vieillesse, invalidité et maladie des cultes CCMSA  ......... Caisse centrale de la mutualité sociale agricole CCSS  .............. Commission des comptes de la sécurité sociale Cesu ................ Chèque emploi service universel CEPS ............... Comité économique des produits de santé CHU  ............... Centre hospitalier universitaire
 
@@ -6727,7 +6309,6 @@ CIS ................. Code identifiant de spécialité CIS ................. Con
 Copermo) CNMSS  .......... Caisse nationale militaire de sécurité sociale CNoCP  ........... Conseil de normalisation des comptes publics CNRACL  ....... Caisse nationale de retraites des agents des collectivités locales CNSA  ............. Caisse nationale de solidarité pour l’autonomie Coct ………. Conseil d’orientation sur les conditions de travail Cofrac………Comité français d’accréditation COG ................ Convention d’objectifs et de gestion
 
 <!-- p. 385 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -6737,12 +6318,10 @@ Copermo.......... Comité interministériel de la performance et de la modernisa
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Ehpad  ............. Établissement d’hébergement pour personnes âgées dépendantes EIRR  .............. Échanges inter-régimes de retraites ELSM  ............. Échelons locaux du service médical de l’assurance maladie ENIM .............. Établissement national des invalides de la marine ENS ................. Espace numérique de santé EPI .................. Équipements de protection individuels ESMS .............. Établissements et services médico-sociaux ETP ................. Équivalent temps plein Fatiacl ............. Fonds de l’allocation temporaire d’invalidité des agents des collectivités locales FEH ................. Fonds pour l’emploi hospitalier FCAT .............. Fonds commun des accidents du travail Fcata ................ Fonds commun des accidents du travail agricole FLCA .............. Fonds de lutte contre les addictions Finess .............. Fichier national des établissements sanitaires et sociaux FIR .................. Fonds d’intervention régional Fmespp ............ Fonds de modernisation des établissements de santé publics et privés (remplacé par le Fmis au 1er janvier 2021) Fmis ................ Fonds pour la modernisation et l’investissement en santé FRR ................. Fonds de réserve pour les retraites FSE ................. Feuille de soins électronique FSPOEIE ......... Fonds spécial des pensions des ouvriers des établissements industriels de l’État FSV ................. Fonds de solidarité vieillesse GHM ............... Groupe homogène de malades GHS ................ Groupe homogène de séjours GHT ................ Groupement hospitalier de territoire GIP .................. Groupement d'intérêt public GME ............... Groupe médicoéconomique HAD ................ Hospitalisation à domicile HAS ................ Haute Autorité de santé Hcaam ............. Haut conseil pour l’avenir de l’assurance maladie HCfips .…... Haut conseil du financement de la protection sociale HCFP .............. Haut Conseil des finances publiques HPV ................ Virus du papillome humain Ifaq  ................. Incitation financière à l’amélioration de la qualité
 
 <!-- p. 387 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -6752,17 +6331,14 @@ Igas .................. Inspection générale des affaires sociales IGF ........
 
 <!-- p. 388 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Ratocem  ......... Rentes accidents du travail des ouvriers civils des établissements militaires Repss ............... Rapport d’évaluation des politiques de sécurité sociale RG ................... Régime général RGCU ............. Répertoire de gestion des carrières unique Rihn ................. Référentiel des actes innovants hors nomenclatures Risp  ................ Régime d’indemnisation des sapeurs-pompiers communaux non professionnels Robss ............... Régime obligatoire de base de sécurité sociale Rosp ................ Rémunération sur objectifs de santé publique RSA ................. Revenu de solidarité active RSI .................. Régime social des indépendants RT-PCR .......... Transcription inverse – réaction en chaîne par polymérase SAE ................. Statistique annuelle des établissements de santé Sars-CoV-2 ..... Coronavirus 2 du syndrome respiratoire aigu sévère Saspa  .............. Service de l’allocation de solidarité aux personnes âgées SGPI ................ Secrétariat général pour l’investissement SNCF .............. Société nationale des chemins de fer français SNGI ............... Système national de gestion des identifiants SSR ................. Soins de suite et de réadaptation SRE ................. Service des retraites de l’État T2A ................. Tarification à l’activité Tese  ................ Titre emploi service entreprise TMS ................ Troubles musculo-squelettiques TO ................... Taxations d’office TVA ................ Taxe sur la valeur ajoutée Uncam ............. Unité nationale des caisses d’assurance maladie Urssaf  ............. Union pour le recouvrement des cotisations de sécurité sociale et d’allocations familiales USLD  ............. Unité de soins de longue durée VPN ................ Réseau privé virtuel
 
 <!-- p. 389 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ## Réponses des administrations et organismes concernés
 
 <!-- p. 391 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 #### Sommaire
 
@@ -6778,7 +6354,6 @@ Ratocem  ......... Rentes accidents du travail des ouvriers civils des établiss
 Destinataires n’ayant pas d’observation Le président du fonds de solidarité vieillesse (FSV) Le directeur de l’Acoss Le directeur général de la Cnaf Le directeur de la Cnav
 
 <!-- p. 393 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE,
 
@@ -6792,7 +6367,6 @@ L'ensemble des comptes du régime général pour 2020 n'a malheureusement pas pu
 
 <!-- p. 394 -->
 <!-- entete-page: 394 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 S'agissant de la perspective d'une avancée du calendrier de communication par la Cour au Parlement de ses avis sur la cohérence des tableaux d'équilibre et du tableau patrimonial, en lien avec la réforme du cadre organique des lois de financement de la sécurité sociale, nous partageons le souhait que nos services, en liaison avec les vôtres, engagent la réflexion sur l'adaptation qui s'ensuivrait des conditions d'établissement et de communication des données et éléments d'informations relatifs à ces états.
 
@@ -6803,7 +6377,6 @@ Sur l'action des organismes de sécurité sociale dans la crise sanitaire, le Go
 La Cour relève à juste titre l'enjeu de la qualité de la réponse téléphonique. Les comportements des assurés sociaux connaissent une évolution qui a été accélérée par la crise sanitaire : recours accru aux outils numériques, baisse de l'accueil physique, évolutions contrastées sur le téléphone. S'il est aujourd'hui délicat de se prononcer sur l'ampleur et la pérennité de ces tendances, notamment en matière d'accueil physique, il
 
 <!-- p. 395 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 395
 
@@ -6817,7 +6390,6 @@ S'agissant des dépenses de biologie médicale, fortement impactées par la poli
 
 <!-- p. 396 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Vous consacrez la troisième partie de votre rapport aux chantiers de réformes structurelles.
 
@@ -6826,7 +6398,6 @@ Sur les réformes du financement des soins de suite et de réadaptation (SSR) et
 S'agissant des outils et méthodes devant permettre la déclinaison des financements définis au niveau d'un territoire, comme les dotations populationnelles, vers les établissements, il s'agit d'un sujet bien identifié qui fait l'objet de travaux concertés pour outiller de manière harmonisée les comités régionaux d'allocation des ressources propres à chaque champ d'activité qui seront en charge de ces répartitions. S'agissant des SSR, l'essentiel des travaux relatifs à la dotation populationnelle a été conduit au cours du premier quadrimestre 2021. Elle se composera de plusieurs volets qui ont vocation à décrire précisément les déterminants du besoin en SSR. Le modèle d'allocation des ressources entre régions, basé sur des données populationnelles (données socio-démographiques) et sur des données descriptives de l'état de santé des populations (à partir de la cartographie des pathologies produite par la CNAM), a été présenté au mois de juin 2021 aux fédérations. S'agissant de la psychiatrie, les critères de répartition nationaux de la dotation populationnelle sont fixés depuis près d'un an et ont été largement partagés avec les acteurs. Ils figurent dans le projet de décret soumis très prochainement au Conseil d'État. L'application de ces critères a donné lieu à de premières simulations également partagées avec les fédérations et les ARS.
 
 <!-- p. 397 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 397
 
@@ -6842,14 +6413,12 @@ Concernant la reconnaissance et la réparation des accidents du travail et des m
 
 <!-- p. 398 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 En matière de réparation, nous partageons vos constats et recommandations quant à l'actualisation des barèmes d'évaluation de l'incapacité permanente, dans le double objectif de tenir compte de l'évolution des connaissances scientifiques et médicales, et d'homogénéiser les pratiques sur le territoire. En particulier, la mise en place d'un barème d'appréciation du retentissement professionnel, qui constitue une composante à part entière du taux d'incapacité permanente, permettrait une prise en compte harmonisée de l'impact d'un AT-MP sur la vie professionnelle de l'assuré. Les travaux sont en cours avec les partenaires sociaux à ce sujet.
 
 S'agissant de la prévention de la désinsertion professionnelle (PDP), le Gouvernement partage le constat de la Cour : la précocité de la détection et de l'accompagnement des assurés en risque de désinsertion professionnelle, la bonne coordination des multiples acteurs de la PDP et l'implication de l'employeur dans la démarche, sont des facteurs déterminants de la réussite de la PDP. À ce titre, l'assurance maladie a lancé en juin 2021, une expérimentation de plateformes PDP, dont le volet préfigurateur, mis en place dès mars 2020, avait déjà permis de renforcer la coordination entre l'assurance maladie et les services de santé au travail. De même, les échanges d'informations prévus entre ces deux acteurs par la loi du 2 août 2021, qui s'appliqueront à compter du 1er janvier 2024, permettront d'améliorer la coordination de leurs interventions. Dans ce cadre, pourront notamment être proposés les dispositifs PDP de l'assurance maladie, en particulier le contrat de rééducation professionnelle en entreprise qui permettra désormais à un assuré de tester un poste dans une autre entreprise, sans avoir à démissionner de son entreprise d'origine. L'ensemble de ces évolutions, dont le bilan devra être effectué au cours des prochaines années, devrait permettre d'améliorer le maintien en emploi des assurés en arrêt de travail — que ce dernier soit ou non d'origine professionnelle, conformément aux engagements retenus dans les conventions d'objectifs et de gestion des branches maladie et AT-MP.
 
 <!-- p. 399 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 399
 
@@ -6865,7 +6434,6 @@ Le contexte dans lequel intervient ce rapport est bien évidemment exceptionnel 
 
 <!-- p. 400 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 S’agissant de la ROSP, qui constitue en effet l’un des leviers permettant de concentrer les dépenses sur les soins les plus pertinents, la Cour recommande d’en augmenter la part dans la rémunération des généralistes et d’en étendre l’application aux médecins spécialistes ainsi qu’aux autres professionnels de santé habilités à prescrire. Je tiens à signaler que la Cnam, qui porte fortement ce dispositif, a prévu de le revoir en profondeur à l’occasion de la prochaine convention, notamment pour le simplifier et le rendre plus lisible. La Cnam engage également avec le ministère chargé de la santé une réflexion plus globale sur la valorisation de la qualité au sein des établissements de santé et du dispositif IFAQ qui est un levier important.
 
@@ -6878,7 +6446,6 @@ S’agissant de la gestion de crise, la Cnam a su activer rapidement la généra
 Je tiens également à souligner le maintien d’un haut niveau de qualité sur les missions socles de l’Assurance Maladie, dans un contexte d’accroissement des arrêts de travail et de tension inédite sur les canaux de contact liés notamment aux dispositifs de prise en charge des indemnités journalières (IJ) dérogatoires. La mobilisation du réseau de l’Assurance Maladie lui a permis de prendre en charge de nouveaux dispositifs tout en rétablissant rapidement les délais de traitement des prestations habituelles. Ainsi les délais de traitement des IJ non subrogées ont été maintenus à un niveau proche des 30 jours bien que les volumes d’IJ aient connu une croissance sans précédent, avec des pics allant jusqu’à 1,2 million de prescription d’arrêts de travail dérogatoires en une semaine.
 
 <!-- p. 401 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 401
 
@@ -6892,7 +6459,6 @@ Je tiens donc à souligner, en premier lieu, la prise en charge par l’Assuranc
 
 <!-- p. 402 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Au-delà de l’activité de contact tracing, l’Assurance Maladie a apporté son concours à la stratégie de vaccination avec de nombreuses démarches d’« aller vers », pour inciter les personnes les plus fragiles et éloignées du système de santé à se faire vacciner. Des actions massives ont été conduites en direction des personnes âgées ou porteuses de pathologies les plus à risque de développer des formes graves de la cCovid-19, en particulier celles ne disposant pas d’un médecin traitant.
 
@@ -6905,7 +6471,6 @@ Enfin, la Cour critique le caractère « très limité » des actions de contrô
 L’enquête de la Cour s’est inscrite dans un contexte totalement inédit. La crise sanitaire a conduit les acteurs du système de santé à innover et à bousculer les modes de prise en charge ayant permis un
 
 <!-- p. 403 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 403
 
@@ -6923,7 +6488,6 @@ S’agissant de l’accompagnement des acteurs de santé dans le déploiement de
 
 <!-- p. 404 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Enfin, la Cour estime que la politique d’accompagnement des acteurs territoriaux doit être plus articulée selon les publics ou les zones concernés (recommandation n° 20). Les dispositions conventionnelles prévoient d’ores et déjà une politique de soutien à l’accès aux soins notamment via la téléconsultation plus particulièrement renforcée pour les patients ou dans les territoires en difficultés (possibilité de déroger au principe de territorialité des soins pour la prise en charge des téléconsultations pour les patients résidant dans les zones sous-denses).
 
@@ -6932,7 +6496,6 @@ Enfin, la Cour estime que la politique d’accompagnement des acteurs territoria
 S’agissant des dépenses liées à la crise sanitaire, la Cour souligne dans son rapport le montant important des dépenses liées aux tests de dépistage de la Covid-19 et s’inquiète du risque d’une absence d’efficience, estimant par ailleurs trop tardif l’ajustement des tarifs de ces tests. A titre liminaire, je souhaite souligner que, comme le rapport l’énonce lui-même, les tests de dépistage constituent un outil absolument indispensable dans la lutte contre l’épidémie, et un pilier de la stratégie Tester Alerter Protéger. Ils ont ainsi une pleine utilité tant au niveau individuel (pour la prise en charge de la personne testée positive) que collectif (utilisation des résultats des tests, via Sidep, pour mener les actions de contact tracing) et permettent également un suivi des évolutions de l’épidémie. S’agissant des tarifs je rappelle que celui du test RT-PCR fixé à l’origine à 54€ était proche de celui des autres RT PCR (48,60€) inscrits à la nomenclature des actes de biologie médicale et des prix internationaux, et qu’il a permis d’accompagner un investissement significatif des laboratoires de biologie dans les capacités de tests. Par ailleurs, la rémunération des tests a été indexée dès le 12 décembre 2020 à la rapidité de restitution des résultats, avec un tarif de référence à 43,20 € qui a connu plusieurs baisses successives le portant à 27€ au 1er juin 2021. Le levier tarifaire a également contribué à la réactivité avec laquelle les pouvoirs publics, ont mobilisé les acteurs afin de mettre en place l’obligation de procéder au criblage de l’ensemble des échantillons positifs, ce qui a permis d’adapter et renforcer les actions de tracing sur les variants d’intérêt, et de déceler les territoires particulièrement touchés nécessitant d’ajuster la stratégie vaccinale. Par ailleurs, les pouvoirs publics ont annoncé l’évolution des conditions de remboursement des tests à compter du 15 octobre, à l’appui de la montée en puissance de la vaccination et de l’application de la loi d’urgence sanitaire mettant en place le pass sanitaire. S’agissant plus généralement de la régulation des dépenses de biologie,
 
 <!-- p. 405 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 405
 
@@ -6944,7 +6507,6 @@ S’agissant de l’impact de la concentration d’une partie des laboratoires l
 
 <!-- p. 406 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### 5. Chapitre VIII relatif à la dématérialisation des prescriptions médicales
 
@@ -6961,7 +6523,6 @@ S’agissant des incertitudes sur l’imputation des frais de santé à la branc
 [^552]: 552 En 2023, valorisation de 40 points pour l’atteinte d’un taux de 50% de e-prescription de produits de santé réalisées via le service e-prescription
 
 <!-- p. 407 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 407
 
@@ -6981,7 +6542,6 @@ Faisant suite à votre courrier en date du 23 juillet, je vous prie de bien voul
 
 <!-- p. 408 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Concernant la réforme de la tarification des EHPAD, comme l’indique le projet de chapitre VII dans son § I-B.3, les réflexions portant sur un modèle de financement lié à l’activité pour les EHPAD ont certes débuté dès le début des années 2000. C’est toutefois bien la loi d’adaptation de la société au vieillissement (ASV), promulguée le 29 décembre 2015, qui a définitivement acté un financement par équations tarifaires basée sur le GIR moyen pondéré (GMP) et le PATHOS moyen pondéré (PMP) pour la dotation soins et le GMP pour le forfait dépendance, dans un cadre précisé par décret du 21 décembre 2016.
 
@@ -7001,7 +6561,6 @@ Concernant la réforme de la tarification des EHPAD, comme l’indique le projet
 En effet, si près de 80 % des places d’EHPAD étaient encore financées sur la base d’une dotation soins inférieure à la dotation plafond
 
 <!-- p. 409 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 409
 
@@ -7018,7 +6577,6 @@ La CNSA tient à souligner que cette évolution est proche des estimations qui a
 Aussi, si le chapitre VII porte principalement sur les aspects méthodologiques de la conduite des réformes tarifaires, il nous semblerait éclairant qu’il puisse rendre compte de la traduction concrète de leurs effets pour ce qui concerne les EHPAD, dont il n’est rendu compte que très succinctement dans » la dernière phrase du § II-A-1 et selon une formulation très en-deçà des impacts positifs de la réforme tels que mesurés ci-dessus : l’alourdissement significatif et mesuré du besoin de soin des résidents manifeste bien l’absence de sélection, comme d’ailleurs visé par la réforme.
 
 <!-- p. 411 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 411
 
@@ -7040,7 +6598,6 @@ Cette dernière partie n’exclut pas la prise en compte d’objectif péréquat
 
 <!-- p. 412 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 ###### RÉPONSE DE LA PRÉSIDENTE DU COLLÈGE DE LA HAUTE AUTORITÉ DE SANTÉ (HAS)
 
@@ -7057,7 +6614,6 @@ Pour compléter, il nous semble opportun de souligner que le sujet de la pertine
 La pertinence des interventions de santé peut être définie comme la bonne intervention de santé, au bon moment, au bon endroit, pour le bon patient. Elle se focalise sur les indications et non indications des interventions de santé. Le terme d’intervention de santé désigne toute activité visant à préserver ou améliorer la santé d’une population, promotion de la santé, prévention, action diagnostique, action thérapeutique, etc.
 
 <!-- p. 413 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 413
 
@@ -7075,7 +6631,6 @@ La Cour écrit « La France s’est mobilisée tardivement, comme l’illustre l
 
 <!-- p. 414 -->
 <!-- entete-page: 414 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 L’ambition du Plan France Médecine Génomique est surtout d’introduire la Médecine Génomique dans la prise en charge des patients, en commençant par les patients atteints de maladie rares ou de cancer. Donc une démarche médicale et non uniquement technique. Il s’agit donc, au-delà de la génération de la séquence d’ADN du patient ou de la tumeur, d’organiser de manière parfaitement opérationnelle l’ensemble du parcours du patient, de la prescription de l’examen de séquençage jusqu’à l’annonce et explication du diagnostic aux patients, intégrant les étapes de prélèvement, de préparation de ce dernier, de séquençage, d’analyse des données, de détermination du diagnostic et de rendu de résultats.
 
@@ -7088,7 +6643,6 @@ Au total, il a effectivement fallu 3 ans pour mettre en place ex nihilo l’orga
 La Cour écrit « Sur la base des tout premiers travaux de ces deux plateformes, [...] près de 51 indications diagnostiques ont pu définies. ». Cette assertion est imprécise. Une indication correspond à une situation clinique pour laquelle il a été préalablement démontré que le STHD apporte un bénéfice pour le patient que celui-ci soit d’ordre clinique, économique ou social. Ceci implique donc une démonstration préalable et comparative à l’aide d’étude et de données robustes, dans chaque situation clinique proposée. À ce jour, nous ne disposons pas encore d’une telle démonstration. Il n’y a donc pas « d’indications diagnostiques définies » pour le STHD actuellement. En revanche, il a été identifié des situations cliniques pour lesquelles : (i) le STHD est susceptible d’apporter un bénéfice au patients (compte tenu des données cliniques disponibles), (ii)
 
 <!-- p. 415 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 415
 
@@ -7106,7 +6660,6 @@ La Cour écrit « Afin d’apurer le stock d’actes innovants qui s’était co
 
 <!-- p. 416 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La Cour écrit « Six ans après sa création, le RIHN comporte encore 238 actes : seuls sept actes ont été inscrits depuis 2015 dont cinq en 2016, et deux en sont sortis. » Il est rappelé que les actes sont pris en charge au titre du RIHN s’ils présentent un caractère innovant. Cette prise en charge est conditionnée au recueil des données critiques manquantes par les demandeurs afin de pouvoir permettre en aval une évaluation par la HAS en vue d’une prise en charge pérenne au titre de la NABM.
 
@@ -7115,7 +6668,6 @@ La HAS n’est donc pas impliquée dans la gestion des entrées du RIHN à ce jo
 La Cour écrit « Le nombre d’actes inscrits à la liste complémentaire n’a quant à lui baissé que de 5 %, très loin de l’extinction totale inscrite dans l’instruction de 2015. Cette situation regrettable s’explique par les retards du processus, géré par la Haute autorité de santé, d’évaluation du service rendu, préalable nécessaire à l’inscription à la NABM. ». Si cette situation est effectivement regrettable, il est inexact de considérer qu’elle n’est causée que par le retard du processus d’évaluation par la HAS. Ainsi, si le nombre d’actes radiés de la liste complémentaire ne représente que 5% du total, cela ne signifie pas que la HAS n’a évalué que 5 % des actes. En effet, il est rappelé que pour que les actes soient retirés de la liste complémentaire, il faut d’une part une évaluation par la HAS, et en cas d’avis favorable, une hiérarchisation et tarification par l’UNCAM et les partenaires conventionnels. À ce jour la HAS a rendu une quarantaine d’avis favorables ou défavorables pouvant conduire à la radiation d’actes de la liste complémentaire. Tous n’ont pas été encore tarifés en cas d’avis favorable. Parfois, le processus de tarification peut-être très long en cas de désaccord entre les différents acteurs impliqués dans la tarification : la détection BCR-ABL ou le dosage de l’hormone anti-müllérienne ont ainsi été inscrits à la NABM en 2021 alors que les avis HAS correspondants datent de 2017.
 
 <!-- p. 417 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 417
 
@@ -7125,7 +6677,6 @@ Notons également que les évaluations d’actes de la liste complémentaire, de
 
 <!-- p. 418 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 La HAS précise également que tous les actes de la liste complémentaire ne nécessitent pas forcément d’évaluation HAS, puisque l’existence de l’acte en liste complémentaire n’est pas motivée par une raison médicale mais par une raison tarifaire ou organisationnelle : c’est le cas notamment de l’acte G065 (cytométrie en flux) ou d’actes de typages HLA553.
 
@@ -7138,7 +6689,6 @@ La Cour écrit : « Une délégation d’une partie de ces évaluations à des s
 [^553]: 553 Les actes en question sont parfaitement validés scientifiquement et inscrits en NABM mais avec des limites (moins de 8 anticorps pour l’acte 1103 en CCAM vs moins de 24 anticorps pour le G065 ; 6 modalités de prise en charge différentes pour les tests HLA qu’il conviendrait de simplifier).
 
 <!-- p. 419 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 419
 
@@ -7164,7 +6714,6 @@ La couverture du risque de fraude ou de fausse déclaration ;
 
 <!-- p. 420 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 L’exactitude des données détenues par la MSA tout au long de la vie du dossier au sein du régime agricole.
 
@@ -7191,7 +6740,6 @@ Ainsi, l’ensemble de ces dispositifs garantissent une maîtrise efficace des r
 Nous vous remercions pour l’envoi de l’extrait du rapport intitulé : La sécurité sociale – Rapport sur l’application des lois de financement de la sécurité sociale 2021 (RALFSS) – Chapitre VIII La dématérialisation des prescriptions médicales : un facteur d’efficience du système, des chantiers ambitieux à faire aboutir.
 
 <!-- p. 421 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 421
 
@@ -7213,6 +6761,5 @@ Avec un objectif de généraliser le partage fluide et sécurisé de données de
 
 <!-- p. 422 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes- @Courdescomptes Sécurité sociale 2021 – octobre 2021 -->
 
 Issu d’une démarche portée et construite avec l’implication des acteurs de l’écosystème (institutionnel, professionnels de santé, fournisseurs de solutions logicielles ...), organisée en couloir (hôpital, biologie, imagerie, médecine de ville, pharmacie d’officine, secteur médicosocial), ce volet se propose de s’appuyer sur deux modalités de financements que sont, d’une part un financement à l’équipement et d’autre part un financement à l’usage. Dans le cadre du financement à l’équipement, l’État met en place à travers un système ouvert et non sélectif (SONS), un mécanisme d’achat ouvert au bénéfice des acteurs de l’offre de soins via un financement direct des éditeurs de logiciels.

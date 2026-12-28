@@ -150,10 +150,8 @@ Par ailleurs, le programme 218 – Conduite et pilotage des politiques économiq
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
-
 <!-- tableau id=p012-t187 pages=12 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2024/LFI 2023 | CP | Évolution LFI 2024/LFI 2023 |
 | --- | --- | --- | --- | --- |
@@ -161,9 +159,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre c
 | Programme 218 | 991,37 | - 8,7 % | 1 054,76 | \+ 9,2 % |
 | Programme 302 | 1 739,39 | \+ 8,0 % | 1 706,95 | \+ 6,5 % |
 | Mission | 10 811,38 | - 1,1 % | 10 899,84 | \+ 3,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -253,10 +251,8 @@ L’année 2024 se singularise par d’importantes annulations décidées par le
 
 La direction du budget a en effet procédé au gel transversal de 5,5 % des crédits hors dépenses de personnel. Ce taux a été modulé au sein du MEFSIN au détriment de la mission Gestion des finances publiques qui a vu ce gel relevé à 6 % sur deux de ses programmes (n° 156 et 218) et à 5,7 % sur le troisième (n° 302). Jusque-là les programmes soumis à contrat d’objectifs et de moyens, comme c’est le cas du programme 302, avaient bénéficié de taux de mise en réserve initiale plus favorables.
 
-###### Tableau n° 2 : taux initial de mise en réserve 2024
-
 <!-- tableau id=p016-t326 pages=16 -->
-Tableau n° 2 : taux initial de mise en réserve 2024
+- **Titre** : Tableau n° 2 : taux initial de mise en réserve 2024
 
 | Programme | Hors | Titre |
 | --- | --- | --- |
@@ -264,9 +260,9 @@ Tableau n° 2 : taux initial de mise en réserve 2024
 | 156 - Gestion fiscale et financière de l'État et du secteur public local | 6,0 % | 0,5 % |
 | 218 - Conduite et pilotage des politiques économiques et financières | 6,0 % | 0,5 % |
 | 302 - Facilitation et sécurisation des échanges | 5,7 % | 0,5 % |
-<!-- /tableau -->
 
-Source : Secrétariat général (SG) du MESFIN
+- **Source** : Secrétariat général (SG) du MESFIN
+<!-- /tableau -->
 
 ###### reports de crédits
 
@@ -376,10 +372,8 @@ Le schéma d’emplois réalisé en 2024 présente une diminution de 127,6 ETP, 
 
 Par rapport à la prévision en LFI, les flux de sortie observés sur la mission sont légèrement plus importants (+ 0,6 %), en dépit de départs à la retraite moins nombreux qu’anticipé (- 2,6 %). Les entrées ont également été plus faibles que prévu (- 0,5 %).
 
-###### Tableau n° 3 : schéma d’emplois de la mission (périmètre courant, en ETP)
-
 <!-- tableau id=p019-t594 pages=19 -->
-Tableau n° 3 :  schéma d’emplois de la mission (périmètre courant, en ETP)
+- **Titre** : Tableau n° 3 :  schéma d’emplois de la mission (périmètre courant, en ETP)
 
 | En ETP | Exécution 2021 | Exécution 2022 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -387,9 +381,9 @@ Tableau n° 3 :  schéma d’emplois de la mission (périmètre courant, en ETP)
 | dont sorties pour retraite | 5 189 | 5 026 | 4 791 | 4 056 | 3 952 |
 | Entrées | 6 285 | 6 879 | 7 272 | 7 644 | 7 606 |
 | Variation | - 1 981 | - 1 549 | - 1 004 | - 44 | - 128 |
-<!-- /tableau -->
 
-Note :la variation des ETP est obtenue par différence des entrées et des sorties totales. Source : SG MEFSIN
+- **Note** : la variation des ETP est obtenue par différence des entrées et des sorties totales. Source : SG MEFSIN
+<!-- /tableau -->
 
 Au total, la réduction du nombre d’emplois sur la mission est sensiblement inférieure aux années précédentes, à périmètre courant, alors que la mission contribuait jusqu’à présent de manière importante à la maîtrise de l’emploi public au sein de l’État.
 
@@ -427,10 +421,8 @@ Le ministère estime que cet écart correspond à la vacance frictionnelle, iné
 
 Or, le seuil de 1 % reste dépassé en 2024, malgré les ajustements du plafond déjà réalisés, notamment la correction de -556 ETPT intervenue par amendement du Gouvernement au PLF 2024 en application de l’article 12 précité. La mise en cohérence du plafond des autorisations d’emplois devra donc se poursuivre.
 
-###### Tableau n° 4 : plafonds d’emplois de la mission et exécution (2022-2024)
-
 <!-- tableau id=p020-t565 pages=20 -->
-Tableau n° 4 : plafonds d’emplois de la mission et exécution (2022-2024)
+- **Titre** : Tableau n° 4 : plafonds d’emplois de la mission et exécution (2022-2024)
 
 | en ETPT | 2022 | 2023 | 2024 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- |
@@ -439,9 +431,9 @@ Tableau n° 4 : plafonds d’emplois de la mission et exécution (2022-2024)
 | Exécution du plafond d'emplois | 114 119 | 112 783 | 112 379 | - 404 |
 | Écart entre plafond et exécution | - 2 246 | - 2 217 | - 1 903 | 314 |
 | Écart en % | - 1,9 % | - 1,9 % | - 1,7 % | - |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 21 -->
 
@@ -476,19 +468,17 @@ En 2024, la part du personnel couvert par le RIFSEEP est de 1,2 % pour le progra
 
 Malgré les annulations de crédits, le programme 156 a bénéficié de trois mouvements de fongibilité asymétrique (40 M€, 48,2 M€ et 7,5 M€), pour un total de 95,7 M€ en AE/CP, soit 40,83 M€ supplémentaires par rapport à l’année 2023, évolution à mettre en lien avec l’absence de versement de la GIPA initialement budgétée en 2024 à hauteur de 38 M€. Exceptionnellement, le programme 302 a également pu procéder à 2,4 M€ de fongibilité asymétrique.
 
-###### Tableau n° 5 : mouvements de fongibilité asymétrique sur la mission
-
 <!-- tableau id=p022-t485 pages=22 -->
-Tableau n° 5 :  mouvements de fongibilité asymétrique sur la mission
+- **Titre** : Tableau n° 5 :  mouvements de fongibilité asymétrique sur la mission
 
 | Montants en M€ (AE=CP) | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Programme 156 | 49,15 | 48,31 | 50,00 | 54,87 | 95,7 |
 | Programme 302 | - | - | - | - | 2,4 |
 | Programme 218 | 4,3 | - | - | - | - |
-<!-- /tableau -->
 
-Source :  SG MESFIN, DGFiP et DGDDI
+- **Source** : SG MESFIN, DGFiP et DGDDI
+<!-- /tableau -->
 
 Pour le programme 156, le recours récurrent à la fongibilité asymétrique, qui atteint désormais 2 % des crédits votés, traduit une surbudgétisation chronique du titre 2 qui a permis de compenser les annulations de crédits sur le budget informatique. L’an dernier, la DGFIP avait indiqué avoir l’intention de mettre en œuvre cette observation de la Cour, or elle reconnaît qu’« une partie de ces économies, identifiées en cours de gestion, était connue lors de la préparation budgétaire 2025 ». L’ensemble de ces constats interrogent sur la qualité de la budgétisation du titre 2 du programme 156. Le ministère précise que le taux de recours à la fongibilité après neutralisation de l’impact de l’annulation de la GIPA s’élève à 1 %, soit un
 
@@ -688,10 +678,8 @@ L’investissement s’est concentré principalement sur l’informatique et l�
 
 L'ensemble des programmes de la mission présente une sous-exécution des dépenses d’investissement par rapport aux prévisions, tant en AE qu'en CP. En particulier, les programmes 218 – Conduite et pilotage des politiques économiques et financières et 302 – Facilitation et sécurisation des échanges affichent une exécution largement inférieure aux chiffres de la LFI 2024.
 
-###### Tableau n° 6 : dépenses d’investissement (en M€)
-
 <!-- tableau id=p026-t214 pages=26 -->
-Tableau n° 6 :  dépenses d’investissement (en M€)
+- **Titre** : Tableau n° 6 :  dépenses d’investissement (en M€)
 
 | Programme | AE › LFI 2024 | AE › Exécution 2024 | AE › Taux d’exécution | CP › LFI 2024 | CP › Exécution 2024 | CP › Taux d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -699,9 +687,9 @@ Tableau n° 6 :  dépenses d’investissement (en M€)
 | P. 218 | 62,3 | 36,4 | 58,4 % | 93,6 | 36,0 | 38,5 % |
 | P. 302 | 84,8 | 55,8 | 65,8 % | 81,3 | 42,7 | 52,5 % |
 | Mission | 293,1 | 216,0 | 73,7 % | 310,5 | 212,3 | 68,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour le programme 156, les dépenses exécutées atteignent 123,8 M€ en AE et 133,6 M€ en CP, contre une prévision en LFI 2024 de 146,0 M€ et 136,0 M€, soit un taux d’exécution de 84,8 % et 98,5 %. Les investissements informatiques représentent 88,73 M€ en AE et 93,12 M€ en CP, un niveau inférieur aux anticipations en raison d’une réduction des achats de serveurs et de baies de stockage, ces équipements ayant fait l’objet d’un renouvellement massif en 2023. L’immobilier constitue le second poste d’investissement, avec 32,01 M€ en AE et 36,55 M€ en CP, principalement consacrés à la modernisation du réseau de proximité des finances publiques et à la relocalisation de services. Parmi les projets notables figurent la construction d’une nouvelle direction locale à Basse-Terre, la relocalisation d’un service d’appui à la publicité foncière à Mont-de-Marsan et des travaux de désamiantage et de rénovation à Marseille et Nancy. Les dépenses d’investissement en fonctionnement courant affichent une forte baisse, conséquence d’un repli des acquisitions de véhicules après une vague d’achats exceptionnels en 2023.
 
@@ -740,10 +728,8 @@ Au 31 décembre 2024, les charges à payer, résultant des engagements ayant don
 
 Après deux années de hausse (+1 M€ et + 9 M€ en 2022 et 2023), les charges à payer enregistrent ainsi une baisse de 6,3 M€ (- 7,5 %), portée pour 56 % par le programme 302 (- 3,5 M€) et pour un tiers par le programme 156 (- 2,1 M€). Cette évolution s’explique principalement par une meilleure exécution des dépenses en fin de gestion 2024.
 
-###### Tableau n° 7 : charges à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p028-t326 pages=28 -->
-Tableau n° 7 :  charges à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 7 :  charges à payer en fin d’exercice (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 23-24 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -751,9 +737,9 @@ Tableau n° 7 :  charges à payer en fin d’exercice (en M€)
 | P. 218 | 24,7 | 22 | 22,6 | 22,1 | 20,2 | 25,8 | 25,1 | - 2,7 % |
 | P. 302 | 14,6 | 13,5 | 17,5 | 12 | 10,7 | 13,8 | 10,3 | - 25,4 % |
 | Total de la mission | 65,3 | 60 | 76,6 | 73,7 | 74,7 | 83,7 | 77,4 | - 7,5 % |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN
+- **Source** : secrétariat général du MEFSIN
+<!-- /tableau -->
 
 Les restes à payer s’établissent à 1 513,7 M€. Résultant d’engagements non couverts par des paiements en fin d’exercice, ils poursuivent leur progression en 2024, mais à un rythme infléchi par rapport à l’année précédente (+ 4,1 % en 2024 contre + 12,0 % en 2023). Leur dynamique est contrastée selon les programmes :
 
@@ -769,10 +755,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 29
 
-###### Tableau n° 8 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p029-t134 pages=29 -->
-Tableau n° 8 :  restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 8 :  restes à payer en fin d’exercice (en M€)
 
 | Programme | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution 23-24 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -780,9 +764,9 @@ Tableau n° 8 :  restes à payer en fin d’exercice (en M€)
 | P 218 | 301,5 | 301,7 | 295,9 | 283,2 | 276,3 | 301,8 | 281,6 | - 6,7 % |
 | P 302 | 139,1 | 166,8 | 174,9 | 169,9 | 185,3 | 208,8 | 247,9 | \+ 18,7 % |
 | Total de la mission | 901,1 | 1 002,8 | 1 085,8 | 1 128,3 | 1 216,1 | 1 454,1 | 1513,7 | \+ 4,1 % |
-<!-- /tableau -->
 
-Source : secrétariat général du MEFSIN
+- **Source** : secrétariat général du MEFSIN
+<!-- /tableau -->
 
 Ces évolutions des restes à payer correspondent à des dépenses repoussées sur les exercices 2025 et suivants (v. supra), dont une partie seulement pourra être financée par le report des crédits correspondants. En dépit de la forte proportion des dépenses informatiques et immobilières dont le rythme d’engagement est souvent pluriannuel, la croissance régulière des restes à payer pour les programmes 156 et 302 et leur part importante pour le programme 218, doit conduire les responsables de programme à une vigilance accrue, puisqu’elle rigidifie la dépense pour les prochains exercices budgétaires. Les restes à payer correspondaient à 74 % des crédits exécutés hors titre 2, en 2023, et à 75 % en 2024. Il en résulte que la soutenabilité budgétaire doit rester un point d’attention pour les programmes de la mission.
 
@@ -806,10 +790,8 @@ Le programme 156, placé sous la responsabilité de la directrice générale des
 
 Les dépenses du programme 156 s’élèvent à 7,96 Md€ en CP en 2024 (+ 1,13 % par rapport à 2023) et à 8,00 Md€ en AE (- 0,76 %). Elles se décomposent en 6,75 Md€ de crédits de titre 2 (+ 0,84 %) et 1,22 Md€ de crédits hors titre 2 (+ 2,75 %), dont 1,08 Md€ de dépenses de fonctionnement (+ 3,39 %).
 
-###### Tableau n° 9 : évolution des dépenses du programme 156 – exécution (M€ en CP)
-
 <!-- tableau id=p030-t472 pages=30 -->
-Tableau n° 9 : évolution des dépenses du programme 156 – exécution (M€ en CP)
+- **Titre** : Tableau n° 9 : évolution des dépenses du programme 156 – exécution (M€ en CP)
 
 |  | Exécution 2023 | Exécution 2024 | Écart (M€) | Écart (%) |
 | --- | --- | --- | --- | --- |
@@ -820,9 +802,9 @@ Tableau n° 9 : évolution des dépenses du programme 156 – exécution (M€ e
 | titre 5 | 133,66 | 133,61 | - 0,05 | - 0,04 % |
 | titre 6 | 1,25 | 0,54 | - 0,71 | - 56,80 % |
 | TOTAL P. 156 | 7 870,46 | 7 959,20 | \+ 88,74 | \+ 1,13 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La baisse du plafond d’emplois autorisé de la DGFiP se poursuit en 2024 (‑775 ETPT), mais de façon beaucoup moins marquée qu’au cours des huit années précédentes puisque de 2016 à 2023, la réduction globale du plafond a été de 14 452 ETPT, soit - 1 807 ETPT par an en moyenne.
 
@@ -886,19 +868,17 @@ En 2024, les dépenses informatiques réalisées par la DGFiP s’élèvent, en 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 10 : dépenses de la brique « informatique » du programme 156 (en M€)
-
 <!-- tableau id=p034-t134 pages=34 -->
-Tableau n° 10 : dépenses de la brique « informatique » du programme 156 (en M€)
+- **Titre** : Tableau n° 10 : dépenses de la brique « informatique » du programme 156 (en M€)
 
 |  | AE › Exécution 2023 | AE › LFI 2024 | AE › Exécution 2024 | CP › Exécution 2023 | CP › LFI 2024 | CP › Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnement | 370,7 | 367,3 | 400,1 | 334,4 | 370,0 | 366,8 |
 | Investissement | 131,0 | 102,0 | 88,7 | 82,4 | 98,0 | 93,1 |
 | Total | 501,7 | 469,3 | 488,8 | 416,8 | 468,0 | 459,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le montant des engagements sur l’année 2024 s’élève à 400,1 M€ pour le fonctionnement et 88,7 M€ pour l’investissement, soit un total de 488,8 M€, en diminution de 12,9 M€ par rapport à 2023. Cette évolution résulte d’une hausse de 31,6 M€ au titre du fonctionnement, alimentée par des mouvements de fongibilité asymétrique ayant permis la conclusion d’un contrat de marché pluriannuel de maintenance de logiciels plus avantageux économiquement, et d’une baisse de 44,5 M€ au titre de l’investissement. Par rapport à la prévision en LFI 2024, les engagements sont en forte augmentation pour le fonctionnement (+ 29,4 M€) et en diminution pour l’investissement (-29,0 M€).
 
@@ -920,10 +900,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 Le tableau de suivi des grands projets de la DGFiP pour 2024 fait apparaître une dérive des coûts autant que des délais. Le coût complet actualisé des six projets passe ainsi de 382,8 M€ par rapport aux dernières références validées par la DINUM à 442,16 M€ (+ 16 %), tandis que la durée totale passe de 384 à 487 mois cumulés (+ 27 %), les derniers chiffres fournis étant issus d’une auto-évaluation de la DGFiP. Le projet « facturation électronique » a fait l’objet d’un redimensionnement, en octobre 2024, pour permettre un atterrissage dans les délais. Au moins sur le projet « gérer mes biens immobiliers » (GMBI), sorti du tableau de suivi en novembre 2023, la Cour est parvenue à un chiffrage très supérieur à celui de la DGFiP.12
 
-###### Tableau n° 11 : coûts et durées des principaux projets informatiques de la DGFiP13
-
 <!-- tableau id=p035-t317 pages=35 -->
-Tableau n° 11 : coûts et durées des principaux projets informatiques de la DGFiP13
+- **Titre** : Tableau n° 11 : coûts et durées des principaux projets informatiques de la DGFiP13
 
 | Nom du projet | Coût complet (M€) › Référence validée DINUM | Coût complet (M€) › Actua-lisation* | Coût complet (M€) › Variation (%) | Durée totale (mois) › Référence DINUM | Durée totale (mois) › Actua-lisation* | Durée totale (mois) › Variation (%) | Calendrier › Début | Calendrier › Fin estimée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -934,9 +912,9 @@ Tableau n° 11 : coûts et durées des principaux projets informatiques de la DG
 | Paysage | 39,3 | 59,1 | 50% | 74 | 129 | 74% | Octobre 2014 | Juillet 2025 |
 | Unification du recouvrement fiscal | 34,6 | 35,0 | 1% | 72 | 96 | 33% | Janvier 2020 | Décembre 2027 |
 | Total | 382,8 | 442,5 | 16% | 384 | 487 | 27% |  |  |
-<!-- /tableau -->
 
-Note : les chiffres correspondant à l’actualisation sont issus d’une auto-évaluation réalisée par la DGFiP. Source : DGFiP
+- **Note** : les chiffres correspondant à l’actualisation sont issus d’une auto-évaluation réalisée par la DGFiP. Source : DGFiP
+<!-- /tableau -->
 
 Cette dérive des coûts et des délais, déjà identifiée par la Cour en 201914, a également été soulignée dans un rapport de l’inspection générale des finances relatif au contrat d’objectifs et de moyens 2020-2022 de la DGFiP15. Plus récemment, la Cour a mis en évidence le pilotage défaillant du projet « gérer mes biens immobiliers » (GMBI), ayant conduit à un triplement de son coût initial, ainsi que les lourdes conséquences financières des erreurs de liquidation de certains impôts.
 
@@ -979,18 +957,16 @@ Le PAP 2024 intégrait six nouveaux indicateurs issus du COM, remplaçant ou él
 
 Au-delà du meilleur alignement des indicateurs, la soutenabilité budgétaire du cadre d'objectifs et de moyens soulève des interrogations au regard de la trajectoire de crédits et d’emplois pour la période 2023-2027 présentée en seconde partie de ce document. En effet, les réductions d’emplois sont fixées à 3 000 sur la période quinquennale, avec une stabilisation en 2025, suivie par une reprise des suppressions au rythme de 850 par an en 2026 et 2027. Toutefois, ces suppressions ne sont pas documentées.
 
-###### Tableau n° 12 : schéma d’emplois pluriannuel (en ETP)
-
 <!-- tableau id=p037-t508 pages=37 -->
-Tableau n° 12 : schéma d’emplois pluriannuel (en ETP)
+- **Titre** : Tableau n° 12 : schéma d’emplois pluriannuel (en ETP)
 
 |  | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
 | Cadre d’objectifs et de moyens | - 850 | - 450 | 0 | - 850 | - 850 |
 | Réalisations / LFI 2025 | - 1 048 | - 247 | - 550 | Non communiqué |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2023, la baisse des ETP prévue au schéma d’emplois pluriannuel a été dépassée de 198 ; en 2024, on observe une dynamique inverse, avec 203 suppressions de moins que prévu. Ainsi, la baisse cumulée sur ces deux années est de 1 295, ce qui reste très proche de la cible (1 300 ETP). Pour 2025, la LFI prévoit une diminution supplémentaire de 550 ETP par rapport à la trajectoire (stabilité). Le ministère n’a pas été en mesure d’indiquer si cet effort s’ajoute ou bien anticipe l’objectif de réduction de 3 000 ETP sur la programmation 2023-2027 : la DGFiP n'étant plus sous contrat, elle estime que la trajectoire de ses effectifs devra désormais être revue annuellement au moment des exercices budgétaires.
 
@@ -1029,23 +1005,19 @@ recouvrement de l’accise interviendra à compter du 1er janvier 2027. De la m�
 
 Dans ce cadre, il a été décidé par le ministre des Comptes publics, en septembre 2024, qu'aucun transfert d'effectifs de la DGDDI vers la DGFIP ne serait effectué en 2025 et que ce sujet serait traité ultérieurement concernant les années suivantes.
 
-###### Tableau n° 13 : transferts d’effectifs à la DGFiP au titre des missions fiscales (réalisé jusqu’en 2024)
-
 <!-- tableau id=p039-t262 pages=39 -->
-Tableau n° 13 : transferts d’effectifs à la DGFiP au titre des missions fiscales (réalisé jusqu’en 2024)
+- **Titre** : Tableau n° 13 : transferts d’effectifs à la DGFiP au titre des missions fiscales (réalisé jusqu’en 2024)
 
 |  | 2022 | Réalisé | Réalisé › 2023 | Réalisé › 2024 | LFI 2025 | 2026-2027 | Total prévu |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP |  | -144 | -35 | -52 | 0 | non communiqué | -443 |
 | Titre 2 (en M€) |  | -9,68 | -2,14 | -3,24 |  |  |  |
+
+- **Source** : DGDDI, PLF 2024
 <!-- /tableau -->
 
-Source : DGDDI, PLF 2024
-
-###### Tableau n° 14 : calendrier des transferts prévu par les lois de finances
-
 <!-- tableau id=p039-t415 pages=39-40 -->
-Tableau n° 14 : calendrier des transferts prévu par les lois de finances
+- **Titre** : Tableau n° 14 : calendrier des transferts prévu par les lois de finances
 
 |  | Taxes déjà transférées |  | Année |
 | --- | --- | --- | --- |
@@ -1071,10 +1043,8 @@ Depuis 2017, la décision de porter le prix moyen du paquet de cigarettes à 10 
 
 Les dépenses pour 2024 au titre du nouveau protocole s’élèvent à 44,8 M€ en AE et 39,4 M€ en CP pour une prévision de la LFI 2024 à 59,1 M€ (en AE = CP). Les prévisions de la DGDDI se sont avérées être trop optimistes sur les demandes d’aides déposées par les buralistes en particulier pour le fonds de transformation et l’aide à la sécurité.
 
-###### Tableau n° 15 : aides en faveur des buralistes (M€)
-
 <!-- tableau id=p040-t410 pages=40 -->
-Tableau n° 15 :  aides en faveur des buralistes (M€)
+- **Titre** : Tableau n° 15 :  aides en faveur des buralistes (M€)
 
 | Nouveau protocole 2023-2027 | LFI 2024 › AE = CP | Exécution 2024 › AE | Exécution 2024 › CP |
 | --- | --- | --- | --- |
@@ -1085,9 +1055,9 @@ Tableau n° 15 :  aides en faveur des buralistes (M€)
 | Indemnité de fin d'activité | 0,5 | 0,1 | 0,1 |
 | Aide conjoncturelle | 0,6 | 0,2 | 0,2 |
 | Total | 59,1 | 44,8 | 39,4 |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 La Cour encourage la DGDDI à fiabiliser sa prévision budgétaire à la fois sur les AE mais aussi en adoptant une clé d’écoulement pluriannuel des paiements plus proche de l’exécution constatées.
 
@@ -1130,19 +1100,17 @@ Le programme a bénéficié de 18,8 M€ à compter de 2020 au titre du fonds de
 
 L’exécution budgétaire sur le programme 302 est la suivante :
 
-###### Tableau n° 17 : VDD – exécution budgétaire sur le programme 302
-
 <!-- tableau id=p042-t601 pages=42 -->
-Tableau n° 17 :  VDD – exécution budgétaire sur le programme 302
+- **Titre** : Tableau n° 17 :  VDD – exécution budgétaire sur le programme 302
 
 | en M€ | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 1,46 | 0,74 | 2,55 | 1,02 | 2,72 | 2,86 |
 | Dépenses d’investissement | 0,49 | 0,38 | 0,26 | 0,25 | 0,99 | 1,05 |
 | Total | 1,95 | 1,12 | 2,81 | 1,27 | 3,71 | 3,91 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le financement du programme par le FTAP ayant pris fin en 2023, il a été complétement internalisé sur le programme 302 à compter de 2024.
 
@@ -1251,19 +1219,17 @@ La seconde dépense fiscale (DF n° 710109 « Exclusion de la base d’impositio
 
 Le coût estimé à 95 M€ jusqu’au PLF 2023 a brusquement été revu à 25 M€ sans modification législative. La DGDDI indique que la variation résulte d’une part d’une évolution spontanée à la baisse des montants résultant des données déclaratives et, d’autre part, la fiabilisation du chiffrage de ce dispositif a conduit à ne plus avoir recours à un arrondi à 5 M€ près du coût affiché.
 
-###### Tableau n° 18 : coût budgétaire des dépenses fiscales rattachées à la mission 2022-2025 (M€)
-
 <!-- tableau id=p048-t262 pages=48 -->
-Tableau n° 18 : coût budgétaire des dépenses fiscales rattachées à la mission 2022-2025 (M€)
+- **Titre** : Tableau n° 18 : coût budgétaire des dépenses fiscales rattachées à la mission 2022-2025 (M€)
 
 | Dépense fiscale | Objectif | Réalisation 2022 | Réalisation 2023 | Prévision 2024 PLF2024 | Prévision 2024 PLF2025 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | DF 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréée | Orienter certains contribuables vers les centres de gestion ou une association agréée (art. 199 quater B du CGI) | 122 | 131 | 126 | 140 | 140 |
 | DF 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion | Exclure de la base d’imposition de la TVA les marges commerciales postérieures à la fabrication ou à l’importation des tabacs manufacturés dans les départements d’outre-mer (art. 298 sexdecies du CGI) | 25 | 17 | 25 | 17 | 18 |
 | TOTAL |  | 147 | 148 | 151 | 157 | 158 |
-<!-- /tableau -->
 
-Source : annexes au PLF 2024 et 2025, Évaluation des voies et moyens (tome 2)
+- **Source** : annexes au PLF 2024 et 2025, Évaluation des voies et moyens (tome 2)
+<!-- /tableau -->
 
 [^22]: 22 Selon la jurisprudence de la cour administrative d’appel de Bordeaux, si les opérations portant sur les tabacs manufacturés sont, à chacun des stades du circuit de commercialisation, soumises à la TVA à laquelle sont soumises les ventes de tabacs manufacturés réalisées dans les conditions du droit commun, demeurent exclues de l’assiette de la TVA à laquelle sont soumises les ventes de tabacs manufacturés réalisées dans ces trois départements, les marges commerciales prises postérieurement à la fabrication ou à l'importation de ces tabacs.
 
@@ -1324,10 +1290,8 @@ ANNEXES
 
 53
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p053-t161 pages=53 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |

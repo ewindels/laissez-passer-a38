@@ -147,10 +147,8 @@ Les modalités d’exécution budgétaire ont évolué : création d’une unit�
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
 
-## I - Les dépenses de l’exercice et la gestion des crédits
-
 <!-- tableau id=p008-t223 pages=8 -->
-I  -  Les dépenses de l’exercice et la gestion des crédits
+- **Titre** : I  -  Les dépenses de l’exercice et la gestion des crédits
 
 | M€ | 216 – CPPI › AE | 216 – CPPI › CP | 232 - VPCA › AE | 232 - VPCA › CP | 307- AT › AE | 307- AT › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -166,18 +164,16 @@ I  -  Les dépenses de l’exercice et la gestion des crédits
 | FDC et ADP | 10,9 | 10,9 | 0,0 | 0,0 | 73,9 | 73,9 | 84,8 | 84,8 |
 | Total des crédits disponibles | 684,5 | 708,5 | 164,6 | 163,2 | 1 838,5 | 1 779,2 | 2 687,6 | 2 650,9 |
 | Crédits consommés | 674,2 | 704,5 | 151,8 | 150,7 | 1 751,5 | 1 752,0 | 2 577,5 | 2 607,2 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 ### A - L’exécution des crédits de la mission en 2013
 
 La mission AGTE a été dotée de 2,52 Md€ d’autorisations d’engagement (AE) et 2,56 Md€ de crédits de paiement (CP). Finalement, 2,69 Md€ d’AE et 2,65 Md€ de CP ont été ouverts. Le montant de crédits consommés est légèrement supérieur à celui des crédits ouverts en LFI : 2,58 Md€ d’AE (2,38 % de plus) et 2,61 Md€ de CP (1,95 % de plus).
 
-##### Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
-
 <!-- tableau id=p008-t593 pages=8 -->
-Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
+- **Titre** : Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
 
 | M€ | 216 - CPPI | 232 -VPCA | 307- AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -194,10 +190,8 @@ Source : ministère de l’intérieur
 
 MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT                      9
 
-##### Mission AGTE – Aperçu général de la consommation des crédits de paiement
-
 <!-- tableau id=p009-t203 pages=9 -->
-Mission AGTE – Aperçu général de la consommation des crédits de paiement
+- **Titre** : Mission AGTE – Aperçu général de la consommation des crédits de paiement
 
 | M€ | 216 - CPPI | 232-VPCA | 307-AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -212,10 +206,8 @@ a LFI + solde des mouvements de toutes natures + FDC et ADP Source : ministère 
 
 Ils ont représenté 4,1 % des AE et 1,6 % des CP.
 
-##### Crédits non consommés
-
 <!-- tableau id=p009-t380 pages=9 -->
-Crédits non consommés
+- **Titre** : Crédits non consommés
 
 | M€ | 216 – CPPI | 232 - VPCA | 307- AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -263,10 +255,8 @@ Ces variations s’expliquent :
 <!-- p. 11 -->
 <!-- entete-page: MISSION 11 ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT -->
 
-##### Évolution des crédits par titre entre 2012 et 2013
-
 <!-- tableau id=p011-t218 pages=11 -->
-Évolution des crédits par titre entre 2012 et 2013
+- **Titre** : Évolution des crédits par titre entre 2012 et 2013
 
 |  | 216 - CPPI | 232 - VPCA | 307- AT | Mission |
 | --- | --- | --- | --- | --- |
@@ -274,9 +264,9 @@ Ces variations s’expliquent :
 | › Titre 3 | 5,6 % | -63,8 % | -13,0 % | -21,0 % |
 | ›› Titre 5 | -36,5 % | 55,2 % | 0,2 % | -24,2 % |
 | › Titre 6 | -95,7 % | -36,5 % | 24 187,7 % | -14,3 % |
-<!-- /tableau -->
 
-Source : contrôle budgétaire et comptable ministériel
+- **Source** : contrôle budgétaire et comptable ministériel
+<!-- /tableau -->
 
 ### B - La programmation des crédits
 
@@ -322,10 +312,8 @@ c) La programmation des dépenses de contentieux
 
 La direction des libertés publiques et des affaires juridiques (DLPAJ) estime à 109 M€ le besoin annuel récurrent de crédits (moyenne des dépenses 2009-2012, hors dossiers particuliers) afin de couvrir les dépenses de contentieux. La LFI pour 2013, comme celle pour 2012, n’a ouvert que 82 M€.
 
-##### Évolution des crédits de contentieux
-
 <!-- tableau id=p013-t282 pages=13 -->
-Évolution des crédits de contentieux
+- **Titre** : Évolution des crédits de contentieux
 
 | M€ | LFI (I) | Réalisation (II) | Écart (II) – (I) |
 | --- | --- | --- | --- |
@@ -336,9 +324,9 @@ La direction des libertés publiques et des affaires juridiques (DLPAJ) estime �
 | 2012 | 82,0 | 102,5 | 20,5 |
 | 2013 | 82,0 | 100,6 | 18,6 |
 | 2014 (PLF) | 82,0 |  |  |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 L’inspection générale de l’administration (IGA) explique que les dépenses exécutées de contentieux depuis 2011 sont « artificiellement limitées par le montant des ressources disponibles »4, ce qui amène le ministère à en reporter une partie (18,4 M€ de 2012 sur 20135).
 
@@ -357,10 +345,8 @@ La programmation budgétaire des dépenses de contentieux ne peut être considé
 
 La LFI pour 2014 a ouvert le même montant qu’en 2013, malgré une prévision de dépenses plus élevées du ministère de l’intérieur (voir tableau ci-dessous).
 
-##### Ventilation des dépenses de contentieux en 2013 et 2014
-
 <!-- tableau id=p014-t300 pages=14 -->
-Ventilation des dépenses de contentieux en 2013 et 2014
+- **Titre** : Ventilation des dépenses de contentieux en 2013 et 2014
 
 | M€ | 2013 (exécution) | 2014 (DPG) |
 | --- | --- | --- |
@@ -372,9 +358,9 @@ Ventilation des dépenses de contentieux en 2013 et 2014
 | Autres mises en cause de l’État | 6,4 | 11,0 |
 | Dispositif LFR pour les régies de recettes |  |  |
 | Total | 100,6 | 109 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur (DPG = document prévisionnel de gestion)
+- **Source** : ministère de l’intérieur (DPG = document prévisionnel de gestion)
+<!-- /tableau -->
 
 Plusieurs mesures peuvent permettre une meilleure maîtrise des dépenses de contentieux et doivent précéder toute modification du montant programmé en LFI. Le rapport de la mission IGA formule plusieurs recommandations, notamment le renforcement du rôle de responsable de BOP de la DLPAJ, la coopération accrue entre les directions les plus concernées (DLPAJ, direction des ressources et des compétences de la police nationale et la DGEF), l’élaboration et de la mise en œuvre d’une stratégie nationale contentieuse assorti d’indicateurs spécifiques.
 
@@ -529,10 +515,8 @@ En 2013, le plafond d’emplois de la mission a été augmenté de 592 ETPT et s
 
 Le plafond d’emplois voté en LFI a été complété par des transferts en gestion (pour un solde positif de 98 ETPT), y compris internes à la mission (tel celui de 90 emplois du programme 216 - CPPI vers le programme 307 – AT mentionné précédemment).
 
-##### Évolution et exécution des plafonds d’emplois
-
 <!-- tableau id=p021-t512 pages=21 -->
-Évolution et exécution des plafonds d’emplois
+- **Titre** : Évolution et exécution des plafonds d’emplois
 
 | en ETPT | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -540,28 +524,26 @@ Le plafond d’emplois voté en LFI a été complété par des transferts en ges
 | Transferts prévus en gestion (2) | 90 | 55 | 98 |
 | Exécution du plafond d'emplois (3) | 32 840 | 32 549 | 33 235 |
 | Écart entre plafond et exécution (3) – [(1) + (2)] | - 652 | - 521 | - 470 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Le schéma d’emplois prévoyait, pour l’ensemble de la mission AGTE, 2 736 entrées et 3 290 sorties, soit une diminution de 554 ETP. Si la diminution a été supérieure à celle prévue en LFI (- 608 ETP), les entrées comme les sorties ont été beaucoup plus nombreuses que prévues.
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-##### Exécution du schéma d’emploi 2013
-
 <!-- tableau id=p022-t191 pages=22 -->
-Exécution du schéma d’emploi 2013
+- **Titre** : Exécution du schéma d’emploi 2013
 
 |  | 216 – CPPI › LFI 2013 | 216 – CPPI › Exécution | 307 – AT › LFI 2013 | 307 – AT › Exécution | Total › LFI 2013 | Total › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
 | Entrées | 802 | 939 | 1 934 | 6 057 | 2 736 | 7 603 |
 | Sorties | 906 | 1 097 | 2 384 | 6 506 | 3 290 | 1 186 |
 | Total | - 104 | - 158 | - 450 | -450 | - 554 | - 608 |
-<!-- /tableau -->
 
-NB : le programme 232 – VPCA n’est pas concerné par un schéma d’emplois Source : ministère de l’intérieur
+- **Note** : le programme 232 – VPCA n’est pas concerné par un schéma d’emplois Source : ministère de l’intérieur
+<!-- /tableau -->
 
 #### 2 - La masse salariale
 
@@ -569,10 +551,8 @@ NB : le programme 232 – VPCA n’est pas concerné par un schéma d’emplois 
 
 Le ministère estime le coût de la hausse du SMIC et du rehaussement des indices planchers de la fonction publique prévu par le décret n° 2013-33 du 10 janvier 2013 à 30 074 € (hors CAS Pensions).
 
-##### Évolution de la masse salariale en 2013
-
 <!-- tableau id=p022-t457 pages=22 -->
-Évolution de la masse salariale en 2013
+- **Titre** : Évolution de la masse salariale en 2013
 
 |  | 216 - CPPI | 232 - VPCA | 307 - AT |
 | --- | --- | --- | --- |
@@ -594,18 +574,16 @@ Par ailleurs, six préfets placés dans la position « hors cadre » sont identi
 
 ### B - Les autres dépenses de fonctionnement
 
-##### Évolution des dépenses de fonctionnement
-
 <!-- tableau id=p023-t218 pages=23 -->
-Évolution des dépenses de fonctionnement
+- **Titre** : Évolution des dépenses de fonctionnement
 
 | M€ | 2011 › Exécution | 2012 › Exécution | 2013 › LFI | 2013 › Exécution |
 | --- | --- | --- | --- | --- |
 | Périmètre courant | 567,0 | 715,7 | 498,5 | 570,2 |
 | Périmètre constant | 495,2 | 469,4 | 418,7 | 472,8 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 À périmètre constant, c’est-à-dire sans tenir compte des dépenses exceptionnelles dues aux élections présidentielle et législatives de 2012, les dépenses de fonctionnement sont en légère hausse (+0,7 %) ce qui contraste avec la baisse enregistrée entre 2011 et 2012 (-6,0 %).
 
@@ -626,10 +604,8 @@ Les dépenses d’intervention portées par le programme 216 - CPPI s’élèven
 
 − des prestations d’action sociale (3 % des CP).
 
-##### Dépenses d’intervention 2013
-
 <!-- tableau id=p024-t359 pages=24 -->
-Dépenses d’intervention 2013
+- **Titre** : Dépenses d’intervention 2013
 
 | Catégorie | Liste | Montant 2013 (M€) |
 | --- | --- | --- |
@@ -645,9 +621,9 @@ Dépenses d’intervention 2013
 | Dotations réglementées | Contentieux régies de recettes | 0,4 |
 | Dotation ANTS |  | 34,8 |
 | Total des dépenses d’intervention |  | 107,8 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 ### D - Les dépenses d’investissement
 
@@ -658,10 +634,8 @@ Les dépenses d’investissement portées par la mission AGTE sont principalemen
 <!-- p. 25 -->
 <!-- entete-page: MISSION 25 ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT -->
 
-##### Dépenses d’investissement de la mission (M€)
-
 <!-- tableau id=p025-t192 pages=25 -->
-Dépenses d’investissement de la mission (M€)
+- **Titre** : Dépenses d’investissement de la mission (M€)
 
 |  | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP |
 | --- | --- | --- | --- | --- |
@@ -669,9 +643,9 @@ Dépenses d’investissement de la mission (M€)
 | 232 – VPCA | 3,9 | 3,9 | 0,4 | 0,8 |
 | 307 – AT | 41,1 | 53,9 | 35,6 | 37,5 |
 | Total | 55,1 | 74,6 | 41,6 | 47,1 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Le programme 307 - AT porte la majorité des dépenses d’investissement de la mission (35,6 M€ d’AE et 37,8 M€). Il s’agit principalement de dépenses immobilières, qui représentent 88 % des dépenses d’investissement du programme. Le ministère indique que « le parc immobilier des sous-préfectures connaît un sous-entretien chronique dû à la contrainte budgétaire du programme». Il précise que les opérations financées relèvent de la « conservation, […] dans l’attente de la réalisation des opérations programmées » et ajoute que les mesures de gel supplémentaire de 4 M€ réalisé en 2013 sur les crédits immobiliers et programmé en loi de finances initiale 2014 « limit[e] la possibilité d’investir dans de nouvelles opérations ».
 
@@ -703,10 +677,8 @@ Il était prévu que l’ANTS se chargerait de la production de ce nouveau titre
 
 Si l’abandon de la CNIé devait être confirmé, une réflexion sur les financements croisés devrait alors être engagée.
 
-##### Flux de financement croisés entre l’ANTS et le programme 307 - AT
-
 <!-- tableau id=p027-t372 pages=27 -->
-Flux de financement croisés entre l’ANTS et le programme 307 - AT
+- **Titre** : Flux de financement croisés entre l’ANTS et le programme 307 - AT
 
 | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS |
 | --- | --- | --- |
@@ -717,9 +689,9 @@ Flux de financement croisés entre l’ANTS et le programme 307 - AT
 | ›› | remboursement des dépenses supportées par le programme 307 pour produire et acheminer la carte nationale d’identité | 16,8 M€ (AE/CP) |
 | ››› 2013 | participation aux dépenses supportées par l'administration territoriale pour la production des titres sécurisés | 1,9 M€ (AE/CP) |
 | ›› | remboursement des dépenses supportées par le programme 307 pour produire et acheminer la carte nationale d’identité | 16,9 M€ (AE/CP) |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Enfin, il est à noter que le budget primitif pour 2014 de l’opérateur inclut 12,4 M€ pour l’achèvement de l’application FAETON, nécessaire à la production des permis de conduire sécurisés rendus obligatoires par une directive européenne12. La mise en production de ces permis n’a pu débuter, comme le prévoyait la directive, en janvier 2013, en raison des difficultés de fonctionnement de l’application. Le ministre a dû délivrer 1,6 million de permis temporaires13 entre janvier et septembre 2013 pour un coût que le ministère estime à 1,2 M€. La production de titres conformes a débuté mais se réalise à partir de l’ancienne application (SNPC), l’application FAETON et sa version FAETON 2 connaissant encore des difficultés de fonctionnement. Une mission a été confiée à l’inspection générale de l’administration et à la direction interministérielle des systèmes d'information et de communication (DISIC). Celle-ci devrait rendre ses conclusions sur la qualité et le caractère exploitable de l’application au premier trimestre 2014.
 
@@ -796,10 +768,8 @@ Les années précédentes, en contradiction avec l’article 42 de la loi du 11 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-#### Fonctionnaires mis à disposition au 31 décembre 2013
-
 <!-- tableau id=p032-t193 pages=32 -->
-Fonctionnaires mis à disposition au 31 décembre 2013
+- **Titre** : Fonctionnaires mis à disposition au 31 décembre 2013
 
 | Affectation | À titre gracieux › HF | À titre gracieux › Autre | Contre remboursement › HF | Contre remboursement › Autre | Total › HF | Total › Autre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -931,10 +901,8 @@ remboursement d’un surloyer correspondant aux travaux d’aménagement et de s
 
 Les restes à payer du programme 307 - AT correspondent à des opérations immobilières d’un montant de 18,3 M€, à des restes à payer des BOP déconcentrés pour 14,2 M€ et à des dépenses liées à la carte nationale d’identité pour 13,7 M€.
 
-##### Restes à payer au 31 décembre (M€)
-
 <!-- tableau id=p038-t336 pages=38 -->
-Restes à payer au 31 décembre (M€)
+- **Titre** : Restes à payer au 31 décembre (M€)
 
 | M€ | 2012 › Estimé | 2012 › réel | 2013 › Estimé | 2013 › Réel |
 | --- | --- | --- | --- | --- |
@@ -942,9 +910,9 @@ Restes à payer au 31 décembre (M€)
 | 232 – VPCA | 7,5 | 6,8 | 8,1 | 6,1 |
 | 307 – AT | 76,2 | 41,5 | 66,0 | 46,3 |
 | Total | 695,7 | 661,4 | 663,2 | 634,6 |
-<!-- /tableau -->
 
-Source : PLF des années N+1 et ministère de l’intérieur
+- **Source** : PLF des années N+1 et ministère de l’intérieur
+<!-- /tableau -->
 
 Les restes à payer ont diminué de 4 % entre 2012 et 2013. En revanche, le ratio CP N+1 demandés sur AE nouvelles N+1/ AE totales N+1 diminue pour le programme 216 – CPPI : il passe de 92,2 % dans le projet annuel de performances (PAP) de la mission AGTE annexé au PLF 2013 à 64,2 % dans le PAP annexé au PLF 2014.
 
@@ -963,10 +931,8 @@ S’agissant des dépenses d’investissement du programme 307 - AT, le ministè
 
 Les dépenses d’intervention sont rigides : elles se composent quasi exclusivement de dépenses de guichet (65,5 %) et de la dotation à l’ANTS, bien que celle-ci n’ait pas été programmée en LFI (32,3 %).
 
-##### Degré de rigidité des dépenses d’intervention
-
 <!-- tableau id=p039-t397 pages=39 -->
-Degré de rigidité des dépenses d’intervention
+- **Titre** : Degré de rigidité des dépenses d’intervention
 
 | Catégorie | Exécution 2011 | Exécution 2012 | Exécution 2013 |
 | --- | --- | --- | --- |
@@ -975,9 +941,9 @@ Degré de rigidité des dépenses d’intervention
 | Dotations réglementées | 28,0 | 14,3 | 0,4 |
 | ANTS | 0 | 0 | 34,8 |
 | Total des dépenses d'intervention | 113,9 | 117,6 | 107,8 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 ## IV - Les recommandations de la Cour
 

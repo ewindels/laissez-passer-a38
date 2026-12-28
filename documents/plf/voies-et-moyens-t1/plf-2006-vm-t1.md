@@ -23,7 +23,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 1 -->
 
 # PROJET DE LOI DE FINANCES
 
@@ -37,7 +36,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 3 -->
 
 ### Table des matières
 
@@ -54,13 +52,11 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 5 -->
 
 # Evaluation des recettes du budget général
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 6 -->
 
 ### Méthode générale d'évaluation des recettes de 2006
 
@@ -77,7 +73,7 @@ Cette révision est fondée sur les éléments d’information actuellement disp
 - des données macro-économiques les plus récentes pour l’année 2004 (compte provisoire) et pour l’année 2005 (hypothèses révisées) ;
 
 <!-- tableau id=p006-t444 pages=6 -->
-♦ de l’incidence sur les recettes de 2005 des textes législatifs et réglementaires adoptés depuis le vote des lois de finances initiale et rectificatives pour 2004.
+- **Titre** : ♦ de l’incidence sur les recettes de 2005 des textes législatifs et réglementaires adoptés depuis le vote des lois de finances initiale et rectificatives pour 2004.
 
 |  | PIB en valeur | PIB en volume | Moyenne des prix hors tabac |
 | --- | --- | --- | --- |
@@ -103,7 +99,6 @@ Il s’agit des mesures législatives figurant, sauf exception dûment signalée
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 7 -->
 
 ### Les mesures de périmètre au sein des recettes fiscales et non fiscales
 
@@ -119,7 +114,6 @@ Un certain nombre de mesure de périmètre modifie de façon importante la struc
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 8 -->
 
 <!-- tableau id=p008-t087 pages=8 -->
 | Mesures de périmètres en recettes et transferts de recettes | Non fiscal | Fiscal |
@@ -162,12 +156,10 @@ Un certain nombre de mesure de périmètre modifie de façon importante la struc
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 9 -->
 
-### Evolution des recettes du budget général
-
-<!-- tableau id=p009-t114 pages=9 unite="(en millions d'euros)" -->
-Evolution des recettes du budget général
+<!-- tableau id=p009-t114 pages=9 -->
+- **Titre** : Evolution des recettes du budget général
+- **Unité** : (en millions d'euros)
 
 | Désignation des recettes | Evaluations › initiales pour 2005 | Evaluations › révisées pour 2005 | Ecarts entre les évaluations proposées pour 2006 › Effet de l'évolution spontanée | Ecarts entre les évaluations proposées pour 2006 › Autres facteurs de variation | pour 2005 et proposées pour 2006 › Aménagement des droits | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -199,12 +191,10 @@ Evolution des recettes du budget général
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 10 -->
 
-### Tableau récapitulatif des aménagements de droits
-
-<!-- tableau id=p010-t124 pages=10 unite="(en milliers d'euros)" -->
-Tableau récapitulatif des aménagements de droits
+<!-- tableau id=p010-t124 pages=10 -->
+- **Titre** : Tableau récapitulatif des aménagements de droits
+- **Unité** : (en milliers d'euros)
 
 | Identifiant | Aménagement des droits 2006 |  |
 | --- | --- | --- |
@@ -239,7 +229,6 @@ Tableau récapitulatif des aménagements de droits
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 11 -->
 
 <!-- tableau id=p011-t080 pages=11 -->
 | Identifiant | Aménagement des droits 2006 | (en milliers d'euros) |
@@ -286,9 +275,10 @@ Tableau récapitulatif des aménagements de droits
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 12 -->
 
-<!-- tableau id=p012-t090 pages=12-13 unite="(en milliers d'euros)" -->
+<!-- tableau id=p012-t090 pages=12-13 -->
+- **Unité** : (en milliers d'euros)
+
 | Identifiant | Aménagement des droits 2006 |  |
 | --- | --- | --- |
 | 1764 | Droit de consommation sur les alcools | -1.908.000 |
@@ -363,28 +353,23 @@ Tableau récapitulatif des aménagements de droits
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 13 -->
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 15 -->
 
 # Développement et analyse des évaluations de recettes
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 17 -->
 
 ## I. Recettes fiscales
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 18 -->
 
-### 1. Impôt sur le revenu
-
-<!-- tableau id=p018-t122 pages=18 unite="(en milliers d'euros)" -->
-\1. Impôt sur le revenu
+<!-- tableau id=p018-t122 pages=18 -->
+- **Titre** : 1. Impôt sur le revenu
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +378,6 @@ Tableau récapitulatif des aménagements de droits
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 19 -->
 
 ### Impôt sur le revenu (ligne 1101)
 
@@ -429,7 +413,6 @@ Hors contributions représentatives du droit au bail, les recouvrements d’imp�
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 20 -->
 
 ###### La révision des estimations pour 2005
 
@@ -441,7 +424,6 @@ Hors CRL, les recouvrements d’impôt sur le revenu prévus pour 2006 à légis
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 21 -->
 
 En milliers d'euros
 
@@ -535,7 +517,6 @@ Mesures de la loi de finances pour 2005
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 22 -->
 
 <!-- tableau id=p022-t080 pages=22-25 -->
 |  | transports de marchandises et déplafonnement anticipé au 2ème semestre 2004 (article 33 II) |  |
@@ -634,16 +615,13 @@ Mesures de la loi de finances pour 2005
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 25 -->
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 26 -->
 
-### 2. Autres impôts directs perçus par voie d’émission de rôles
-
-<!-- tableau id=p026-t122 pages=26 unite="(en milliers d'euros)" -->
-\2. Autres impôts directs perçus par voie d’émission de rôles
+<!-- tableau id=p026-t122 pages=26 -->
+- **Titre** : 2. Autres impôts directs perçus par voie d’émission de rôles
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -652,14 +630,13 @@ Mesures de la loi de finances pour 2005
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 27 -->
 
 ### Autres impôts directs perçus par voie d’émission de rôles (ligne 1201)
 
 ###### Les émissions de rôles
 
 <!-- tableau id=p027-t154 pages=27 -->
-(milliers d’euros)
+- **Titre** : (milliers d’euros)
 
 |  | LFI 2005 | Évaluations révisées pour 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -693,12 +670,10 @@ En 2006, il est fait l’hypothèse d’une diminution des recouvrements d’imp
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 28 -->
 
-### 3. Impôt sur les sociétés et CSB
-
-<!-- tableau id=p028-t122 pages=28 unite="(en milliers d'euros)" -->
-\3. Impôt sur les sociétés et CSB
+<!-- tableau id=p028-t122 pages=28 -->
+- **Titre** : 3. Impôt sur les sociétés et CSB
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -709,7 +684,6 @@ En 2006, il est fait l’hypothèse d’une diminution des recouvrements d’imp
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 29 -->
 
 ### Impôt sur les sociétés (ligne 1301)
 
@@ -725,7 +699,6 @@ Pour la perception de l’impôt sur les sociétés, les sociétés versent quat
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 30 -->
 
 ###### Les tendances récentes
 
@@ -741,7 +714,6 @@ Avant intervention des aménagements de droit, l’IS net (hors contribution sur
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 31 -->
 
 En milliers d'euros
 
@@ -823,7 +795,6 @@ Mesures de la loi de finances pour 2005
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 32 -->
 
 <!-- tableau id=p032-t086 pages=32-34 -->
 |  |  |  |
@@ -905,16 +876,13 @@ Mesures de la loi de finances pour 2005
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 34 -->
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 36 -->
 
-### 4. Autres impôts directs et taxes assimilées
-
-<!-- tableau id=p036-t122 pages=36 unite="(en milliers d'euros)" -->
-\4. Autres impôts directs et taxes assimilées
+<!-- tableau id=p036-t122 pages=36 -->
+- **Titre** : 4. Autres impôts directs et taxes assimilées
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -941,7 +909,6 @@ Mesures de la loi de finances pour 2005
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 37 -->
 
 ### Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes (ligne 1402)
 
@@ -971,10 +938,8 @@ Mesures de la loi de finances pour 2004
 
 67.000
 
-### Prélèvement exceptionnel de 25% sur les distributions de bénéfices (ligne 1405)
-
 <!-- tableau id=p037-t484 pages=37 -->
-Prélèvement exceptionnel de 25% sur les distributions de bénéfices (ligne 1405)
+- **Titre** : Prélèvement exceptionnel de 25% sur les distributions de bénéfices (ligne 1405)
 
 | Effet de l'incidence en 2006 des mesures prises antérieurement | En milliers d'euros |
 | --- | --- |
@@ -995,7 +960,6 @@ La loi de finances initiale pour 2005 estimait le montant d’impôt sur la fort
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 38 -->
 
 ###### L’évaluation proposée pour 2006
 
@@ -1044,12 +1008,11 @@ Avant intervention des aménagements de droits, l’évaluation de la taxe sur l
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 39 -->
 
 ### Contribution des institutions financières (ligne 1415)
 
 <!-- tableau id=p039-t276 pages=39 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 | Effet de l'incidence en 2006 des mesures prises antérieurement |  |
 | --- | --- |
@@ -1060,12 +1023,10 @@ En milliers d'euros
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 40 -->
 
-### 5. Taxe intérieure sur les produits pétroliers
-
-<!-- tableau id=p040-t122 pages=40 unite="(en milliers d'euros)" -->
-\5. Taxe intérieure sur les produits pétroliers
+<!-- tableau id=p040-t122 pages=40 -->
+- **Titre** : 5. Taxe intérieure sur les produits pétroliers
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1074,7 +1035,6 @@ En milliers d'euros
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 41 -->
 
 ### Taxe intérieure sur les produits pétroliers (ligne 1501)
 
@@ -1106,7 +1066,7 @@ Hors changement de périmètre (transfert de recettes aux régions:  - 0,3 Md€
 <!-- /tableau -->
 
 <!-- tableau id=p041-t672 pages=41 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |
 | --- | --- |
@@ -1118,7 +1078,6 @@ En milliers d'euros
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 42 -->
 
 <!-- tableau id=p042-t086 pages=42 -->
 | Effet de l'incidence en 2006 des mesures prises antérieurement |  |
@@ -1130,12 +1089,10 @@ En milliers d'euros
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 44 -->
 
-### 6. Taxe sur la valeur ajoutée
-
-<!-- tableau id=p044-t122 pages=44 unite="(en milliers d'euros)" -->
-\6. Taxe sur la valeur ajoutée
+<!-- tableau id=p044-t122 pages=44 -->
+- **Titre** : 6. Taxe sur la valeur ajoutée
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1144,7 +1101,6 @@ En milliers d'euros
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 45 -->
 
 ### Taxe sur la valeur ajoutée (ligne 1601)
 
@@ -1166,7 +1122,6 @@ La progression économique de la TVA nette est estimée à 4,0% (+4,8 Md€). Me
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 46 -->
 
 Les recettes nettes de TVA pour 2006 s’élèveraient à 125,79 Md€ (162,72 Md€ de TVA brute et 36,94 Md€ de remboursements de crédits de TVA).
 
@@ -1200,12 +1155,10 @@ Loi pour le soutien à la consommation et à l’investissement
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 48 -->
 
-### 7. Enregistrement, timbre, autres contributions et taxes indirectes
-
-<!-- tableau id=p048-t104 pages=48-49 unite="(en milliers d'euros)" -->
-\7. Enregistrement, timbre, autres contributions et taxes indirectes
+<!-- tableau id=p048-t104 pages=48-49 -->
+- **Titre** : 7. Enregistrement, timbre, autres contributions et taxes indirectes
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1259,11 +1212,9 @@ Loi pour le soutien à la consommation et à l’investissement
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 49 -->
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 50 -->
 
 ### Mutations à titre onéreux de créances, rentes, prix d’offices (ligne 1701)
 
@@ -1314,7 +1265,7 @@ Loi pour le soutien à la consommation et à l’investissement
 ### Mutations à titre onéreux d’immeubles et droits immobiliers (ligne 1704)
 
 <!-- tableau id=p050-t513 pages=50 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 | Effet de l'incidence en 2006 des mesures prises antérieurement |  |
 | --- | --- |
@@ -1335,7 +1286,6 @@ Suite à l’instauration d’un régime spécifique entre 1999 et juin 2001 sur
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 51 -->
 
 La loi de finances initiale pour 2005 a estimé le montant des droits sur les donations à 1,2 Md€, correspondant à une diminution des recouvrements de – 4,4 % par rapport à 2004. Le montant révisé pour 2005 dans ce présent PLF est de 1,26 Md€ soit + 0,06 Md€ par rapport à la LFI. Cette révision à la hausse tient compte de la tendance observée en gestion.
 
@@ -1403,7 +1353,6 @@ Mesures de la loi de finances pour 2004
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 52 -->
 
 ### Mutations à titre gratuit par décès (ligne 1706)
 
@@ -1471,7 +1420,6 @@ Mesures de la loi de finances rectificative pour 2004
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 53 -->
 
 ### Taxe spéciale sur les conventions d’assurance (ligne 1714)
 
@@ -1528,12 +1476,11 @@ Aménagement des droits 118.495
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 54 -->
 
 ### Actes et écrits assujettis au timbre de dimension (ligne 1723)
 
 <!-- tableau id=p054-t112 pages=54 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |
 | --- | --- |
@@ -1558,10 +1505,8 @@ Aménagement des droits -7.000
 
 -7.000
 
-### Taxe sur les primes d’assurance automobile (ligne 1741)
-
 <!-- tableau id=p054-t348 pages=54 -->
-Taxe sur les primes d’assurance automobile (ligne 1741)
+- **Titre** : Taxe sur les primes d’assurance automobile (ligne 1741)
 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
@@ -1572,7 +1517,7 @@ Taxe sur les primes d’assurance automobile (ligne 1741)
 ### Taxe sur les contributions patronales au financement de la prévoyance complémentaire (ligne 1742)
 
 <!-- tableau id=p054-t473 pages=54 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |
 | --- | --- |
@@ -1582,10 +1527,8 @@ En milliers d'euros
 | › Transfert de recettes fiscales à la sécurité sociale | -520.000 |
 <!-- /tableau -->
 
-### Autres taxes intérieures (ligne 1753)
-
 <!-- tableau id=p054-t566 pages=54 -->
-Autres taxes intérieures (ligne 1753)
+- **Titre** : Autres taxes intérieures (ligne 1753)
 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
@@ -1593,10 +1536,8 @@ Autres taxes intérieures (ligne 1753)
 | › Mesure de périmètre: affectation de la TICGN à l’ADEME | -170.000 |
 <!-- /tableau -->
 
-### Autres droits et recettes accessoires (ligne 1754)
-
 <!-- tableau id=p054-t660 pages=54 -->
-Autres droits et recettes accessoires (ligne 1754)
+- **Titre** : Autres droits et recettes accessoires (ligne 1754)
 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
@@ -1606,12 +1547,11 @@ Autres droits et recettes accessoires (ligne 1754)
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 55 -->
 
 ### Taxe générale sur les activités polluantes (ligne 1756)
 
 <!-- tableau id=p055-t112 pages=55 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |
 | --- | --- |
@@ -1626,7 +1566,7 @@ En milliers d'euros
 ### Droit de licence sur la rémunération des débitants de tabacs (ligne 1758)
 
 <!-- tableau id=p055-t237 pages=55 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | --- | --- |
@@ -1638,7 +1578,7 @@ En milliers d'euros
 ### Taxe et droits de consommation sur les tabacs (ligne 1761)
 
 <!-- tableau id=p055-t331 pages=55 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |
 | --- | --- |
@@ -1657,7 +1597,7 @@ En milliers d'euros
 ### Droit de circulation sur les vins, cidres, poirés et hydromels (ligne 1762)
 
 <!-- tableau id=p055-t456 pages=55 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | --- | --- |
@@ -1668,7 +1608,7 @@ En milliers d'euros
 ### Droit de consommation sur les produits intermédiaires (ligne 1763)
 
 <!-- tableau id=p055-t551 pages=55 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | --- | --- |
@@ -1676,10 +1616,8 @@ En milliers d'euros
 | › Transfert de recettes fiscales à la sécurité sociale | -126.000 |
 <!-- /tableau -->
 
-### Droit de consommation sur les alcools (ligne 1764)
-
 <!-- tableau id=p055-t629 pages=55 -->
-Droit de consommation sur les alcools (ligne 1764)
+- **Titre** : Droit de consommation sur les alcools (ligne 1764)
 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
@@ -1689,12 +1627,11 @@ Droit de consommation sur les alcools (ligne 1764)
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 56 -->
 
 ### Droit sur les bières et les boissons non alcoolisées (ligne 1765)
 
 <!-- tableau id=p056-t112 pages=56 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 | Effet des mesures du présent projet de loi de finances pour 2006 |  |
 | --- | --- |
@@ -1708,18 +1645,15 @@ En milliers d'euros
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 57 -->
 
 ## II. Remboursements et dégrèvements
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 58 -->
 
-### Remboursements et dégrèvements
-
-<!-- tableau id=p058-t100 pages=58-59 unite="(en milliers d'euros)" -->
-Remboursements et dégrèvements
+<!-- tableau id=p058-t100 pages=58-59 -->
+- **Titre** : Remboursements et dégrèvements
+- **Unité** : (en milliers d'euros)
 
 | Groupe › Ligne Ss-ligne | Intitulé | Evaluations › initiales pour 2005 | Evaluations › révisées pour 2005 | Ecarts entre les et proposées pour 2006 › Effet de l'évolution spontanée | évaluations révisées pour 2005 et proposées pour 2006 › Autres facteurs de variation | évaluations révisées pour 2005 et proposées pour 2006 › Aménagements des droits | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1771,7 +1705,6 @@ Remboursements et dégrèvements
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 59 -->
 
 Des crédits inscrits au programme « Remboursements et dégrèvements d’impôts d’Etat » : Les remboursements et dégrèvements ont la particularité de venir en atténuation des recettes du budget général. Ils correspondent à des crédits évaluatifs du programme « Remboursements et dégrèvements d’impôts d’Etat » au sein de la mission « Remboursements et dégrèvements ». Ils sont en partie constitués des remboursements d’impôt sur les sociétés et de TVA dont l’examen détaillé figure dans les commentaires relatifs aux impôts auxquels ils se rapportent (cf. pages 32 et 47). Les remboursements et dégrèvements autres que ceux concernant la TVA et l’impôt sur les sociétés sont pour l’essentiel composés :
 
@@ -1793,7 +1726,6 @@ La présentation du programme, des actions, des objectifs et des indicateurs cor
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 60 -->
 
 Des crédits inscrits au programme « Remboursements et dégrèvements d’impôts locaux » : Les remboursements et dégrèvements ont la particularité de venir en atténuation des recettes du budget général. Ils correspondent à des crédits évaluatifs du programme « Remboursements et dégrèvements d’impôts locaux » au sein de la mission « Remboursements et dégrèvements ».
 
@@ -1831,7 +1763,6 @@ En tendanciel, la loi de finances initiale pour 2005 avait supposé que l’ense
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 61 -->
 
 Ces réestimations reposent essentiellement sur les niveaux de remboursements et dégrèvements constatés à fin juillet 2005 et sur le niveau des remboursements 2004.
 
@@ -1863,12 +1794,11 @@ L’évaluation pour 2006 est de 2,4 Md€, en progression de 0,33 Md€ par rap
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 62 -->
 
 #### PPE: 01
 
 <!-- tableau id=p062-t109 pages=62 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |
 | --- | --- |
@@ -1918,10 +1848,8 @@ Mesures de la loi de finances pour 2004
 
 - Réforme du régime fiscal des distributions: suppression de la restitution de l’avoir fiscal pour les personnes physiques résidentes titulaires d’un PEA ou d’un PEE (coût dû à la création du crédit d’impôt ) (art 93)
 
-#### Impôt sur le revenu et contributions sociales - Versements en application des conventions fiscales bilatérales: 03
-
 <!-- tableau id=p062-t520 pages=62 -->
-Impôt sur le revenu et contributions sociales - Versements en application des conventions fiscales bilatérales: 03
+- **Titre** : Impôt sur le revenu et contributions sociales - Versements en application des conventions fiscales bilatérales: 03
 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
@@ -1943,7 +1871,6 @@ La loi de finances initiales pour 2005 faisait l’hypothèse d’une stabilisat
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 63 -->
 
 Pour 2005, il est fait l’hypothèse d’une diminution des restitutions d’IS par rapport au révisé 2005. Le montant prévu pour 2006 est ainsi de 7,04 Mds€. Cette évaluation tient compte de la mesure d’aménagement du crédit d’impôt recherche (CIR) pour 0,03 Md€.
 
@@ -2009,10 +1936,8 @@ Mesures de la loi de finances rectificative pour 2004
 
 ### Taxe sur la valeur ajoutée
 
-#### Taxe sur la valeur ajoutée - Versements en application de conventions fiscales bilatérales: 04
-
 <!-- tableau id=p063-t655 pages=63 -->
-Taxe sur la valeur ajoutée - Versements en application de conventions fiscales bilatérales: 04
+- **Titre** : Taxe sur la valeur ajoutée - Versements en application de conventions fiscales bilatérales: 04
 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
@@ -2022,7 +1947,6 @@ Taxe sur la valeur ajoutée - Versements en application de conventions fiscales 
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 64 -->
 
 ### Autres produits directs, indirects et divers
 
@@ -2092,10 +2016,8 @@ Mesures de la loi de finances rectificative pour 2001 du 28 décembre 2001
 
 3.000
 
-#### Autres impôts directs (dont majorations et pénalités sur l’impôt sur le revenu): 08
-
 <!-- tableau id=p064-t640 pages=64 -->
-Autres impôts directs (dont majorations et pénalités sur l’impôt sur le revenu): 08
+- **Titre** : Autres impôts directs (dont majorations et pénalités sur l’impôt sur le revenu): 08
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2108,12 +2030,9 @@ Autres impôts directs (dont majorations et pénalités sur l’impôt sur le re
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 65 -->
-
-#### Produits et remboursements divers (dont ceux sur la contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions, dont compte de partage de Monaco en 2005): 11
 
 <!-- tableau id=p065-t118 pages=65 -->
-Produits et remboursements divers  (dont ceux sur la contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions, dont compte de partage de Monaco en 2005): 11
+- **Titre** : Produits et remboursements divers  (dont ceux sur la contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions, dont compte de partage de Monaco en 2005): 11
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2123,10 +2042,8 @@ Produits et remboursements divers  (dont ceux sur la contribution des organismes
 | › Mesure de périmètre: réaffectation du compte de partage de Monaco | -135.250 |
 <!-- /tableau -->
 
-#### Intérêts moratoires: 15
-
 <!-- tableau id=p065-t223 pages=65 -->
-Intérêts moratoires: 15
+- **Titre** : Intérêts moratoires: 15
 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
@@ -2134,10 +2051,8 @@ Intérêts moratoires: 15
 | › Mesure de périmètre: affectation de crédits du chapitre 15-03 | 145.000 |
 <!-- /tableau -->
 
-#### Remises de débets: 16
-
 <!-- tableau id=p065-t312 pages=65 -->
-Remises de débets: 16
+- **Titre** : Remises de débets: 16
 
 | Effet des mesures du présent projet de loi de finances pour 2006 | En milliers d'euros |
 | --- | --- |
@@ -2177,7 +2092,6 @@ Mesures de la loi de finances pour 2003
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 66 -->
 
 ### Taxe foncière
 
@@ -2199,18 +2113,15 @@ Mesures de la loi de finances pour 2001
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 67 -->
 
 ## III. Recettes non fiscales
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 68 -->
 
-### Récapitulation des recettes non fiscales
-
-<!-- tableau id=p068-t115 pages=68 unite="(en milliers d'euros)" -->
-Récapitulation des recettes non fiscales
+<!-- tableau id=p068-t115 pages=68 -->
+- **Titre** : Récapitulation des recettes non fiscales
+- **Unité** : (en milliers d'euros)
 
 |  | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2227,7 +2138,6 @@ Récapitulation des recettes non fiscales
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 69 -->
 
 ###### Évaluations pour 2005
 
@@ -2261,7 +2171,6 @@ Avec la prise en compte des mesures nouvelles proposées dans le cadre du PLF et
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 70 -->
 
 <!-- tableau id=p070-t071 pages=70 -->
 | Recettes non fiscales (hors recettes d’ordre) | en M€ |
@@ -2296,12 +2205,10 @@ Avec la prise en compte des mesures nouvelles proposées dans le cadre du PLF et
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 72 -->
 
-### 1. Exploitations industrielles et commerciales et établissements publics à caractère financier
-
-<!-- tableau id=p072-t121 pages=72 unite="(en milliers d'euros)" -->
-\1. Exploitations industrielles et commerciales et établissements publics à caractère financier
+<!-- tableau id=p072-t121 pages=72 -->
+- **Titre** : 1. Exploitations industrielles et commerciales et établissements publics à caractère financier
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2320,7 +2227,6 @@ Avec la prise en compte des mesures nouvelles proposées dans le cadre du PLF et
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 73 -->
 
 ### Produits des participations de l’Etat dans des entreprises financières (ligne 2110)
 
@@ -2370,12 +2276,10 @@ Les montants correspondent, principalement, aux reversements des excédents des 
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 76 -->
 
-### 2. Produits et revenus du domaine de l’Etat
-
-<!-- tableau id=p076-t107 pages=76 unite="(en milliers d'euros)" -->
-\2. Produits et revenus du domaine de l’Etat
+<!-- tableau id=p076-t107 pages=76 -->
+- **Titre** : 2. Produits et revenus du domaine de l’Etat
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2392,7 +2296,6 @@ Les montants correspondent, principalement, aux reversements des excédents des 
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 77 -->
 
 ### Produits et revenus du domaine encaissés par les comptables des impôts (ligne 2207)
 
@@ -2432,12 +2335,10 @@ Effet des mesures du présent projet de loi de finances pour 2006 -340.000
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 78 -->
 
-### 3. Taxes, redevances et recettes assimilées
-
-<!-- tableau id=p078-t122 pages=78-79 unite="(en milliers d'euros)" -->
-\3. Taxes, redevances et recettes assimilées
+<!-- tableau id=p078-t122 pages=78-79 -->
+- **Titre** : 3. Taxes, redevances et recettes assimilées
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2476,11 +2377,9 @@ Effet des mesures du présent projet de loi de finances pour 2006 -340.000
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 79 -->
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 80 -->
 
 ### Frais d’assiette et de recouvrement des impôts et taxes établis ou perçus au profit des collectivités locales et de divers organismes (ligne 2309)
 
@@ -2522,7 +2421,6 @@ Effet des mesures du présent projet de loi de finances pour 2006 -60.000
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 81 -->
 
 ### Prélèvements sur le produit des jeux dans les casinos régis par la loi du 15 juin 1907 (ligne 2314)
 
@@ -2570,7 +2468,6 @@ Les sommes enregistrées sur cette ligne correspondent à la rémunération des 
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 82 -->
 
 ### Rémunération des prestations rendues par divers services ministériels (ligne 2331)
 
@@ -2620,7 +2517,6 @@ La budgétisation du compte d’affectation spéciale n°902-00 (“ Fonds natio
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 83 -->
 
 <!-- tableau id=p083-t79 pages=83 -->
 |  | En milliers d'euros |
@@ -2647,7 +2543,7 @@ La clôture du Compte d’affectation spéciale n°902-25  “ Fonds d’interve
 ### Produit de la taxe sur certaines dépenses publicitaires (ligne 2345)
 
 <!-- tableau id=p083-t444 pages=83 -->
-Il est proposé dans le présent PLF de budgétiser le Compte d’Affectation Spéciale « Fonds de Modernisation de la Presse ». Cela se traduirait en 2006 par une recette de 29 M€. au budget général.
+- **Titre** : Il est proposé dans le présent PLF de budgétiser le Compte d’Affectation Spéciale « Fonds de Modernisation de la Presse ». Cela se traduirait en 2006 par une recette de 29 M€. au budget général.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2657,12 +2553,10 @@ Il est proposé dans le présent PLF de budgétiser le Compte d’Affectation Sp
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 84 -->
 
-### 4. Intérêts des avances, des prêts et dotations en capital
-
-<!-- tableau id=p084-t107 pages=84 unite="(en milliers d'euros)" -->
-\4. Intérêts des avances, des prêts et dotations en capital
+<!-- tableau id=p084-t107 pages=84 -->
+- **Titre** : 4. Intérêts des avances, des prêts et dotations en capital
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2682,7 +2576,6 @@ Il est proposé dans le présent PLF de budgétiser le Compte d’Affectation Sp
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 85 -->
 
 ### Intérêts des dotations en capital et des avances d’actionnaire accordées par l’Etat (ligne 2407)
 
@@ -2710,12 +2603,10 @@ Effet des mesures du présent projet de loi de finances pour 2006 0
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 86 -->
 
-### 5. Retenues et cotisations sociales au profit de l’Etat
-
-<!-- tableau id=p086-t122 pages=86 unite="(en milliers d'euros)" -->
-\5. Retenues et cotisations sociales au profit de l’Etat
+<!-- tableau id=p086-t122 pages=86 -->
+- **Titre** : 5. Retenues et cotisations sociales au profit de l’Etat
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,7 +2625,6 @@ Effet des mesures du présent projet de loi de finances pour 2006 0
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 87 -->
 
 ### Retenues pour pensions civiles et militaires (part agent) (ligne 2501)
 
@@ -2779,7 +2669,7 @@ Les évolutions des marchés immobiliers (niveaux et volume des transactions) d�
 Les Budgets Annexes des ouvriers de l’État contribuent à la cotisation employeur via une subvention qui apparaissait auparavant dans les charges communes en dépense, et en recette au budget général sur cette ligne de recette. Il est proposé dans le présent PLF d’affecter cette subvention directement au Compte d’Affectation Spéciale « Pensions ».
 
 <!-- tableau id=p087-t660 pages=87 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |
 | --- | --- |
@@ -2794,7 +2684,6 @@ En vertu de l'article 30 de la loi n° 90-568 du 3 juillet 1990 relative à l'or
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 88 -->
 
 En milliers d'euros
 
@@ -2822,12 +2711,10 @@ Effet des mesures du présent projet de loi de finances pour 2006 -837.000
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 90 -->
 
-### 6. Recettes provenant de l’extérieur
-
-<!-- tableau id=p090-t122 pages=90 unite="(en milliers d'euros)" -->
-\6. Recettes provenant de l’extérieur
+<!-- tableau id=p090-t122 pages=90 -->
+- **Titre** : 6. Recettes provenant de l’extérieur
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2841,7 +2728,6 @@ Effet des mesures du présent projet de loi de finances pour 2006 -837.000
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 91 -->
 
 ### Produits des chancelleries diplomatiques et consulaires (ligne 2601)
 
@@ -2859,12 +2745,10 @@ Chaque État membre bénéficie du remboursement des frais de perception des res
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 92 -->
 
-### 7. Opérations entre administrations et services publics
-
-<!-- tableau id=p092-t122 pages=92 unite="(en milliers d'euros)" -->
-\7. Opérations entre administrations et services publics
+<!-- tableau id=p092-t122 pages=92 -->
+- **Titre** : 7. Opérations entre administrations et services publics
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2877,7 +2761,6 @@ Chaque État membre bénéficie du remboursement des frais de perception des res
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 93 -->
 
 ### Opérations diverses (ligne 2799)
 
@@ -2891,12 +2774,10 @@ Effet des mesures du présent projet de loi de finances pour 2006 -1.000
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 94 -->
 
-### 8. Divers
-
-<!-- tableau id=p094-t129 pages=94 unite="(en milliers d'euros)" -->
-\8. Divers
+<!-- tableau id=p094-t129 pages=94 -->
+- **Titre** : 8. Divers
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2924,7 +2805,6 @@ Effet des mesures du présent projet de loi de finances pour 2006 -1.000
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 95 -->
 
 ##### Prélèvements sur les fonds d’épargne gérés par la Caisse des Dépôts et Consignations (lignes 813, 814 et 815)
 
@@ -2968,7 +2848,6 @@ Cette ligne enregistre, pour l’essentiel, les recettes sur coupons courus per�
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 96 -->
 
 <!-- tableau id=p096-t133 pages=96 -->
 | Prévision pour 2006 | (en M €) |
@@ -3019,7 +2898,6 @@ Les recettes en atténuation de trésorerie en provenance du Fonds de stabilisat
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 97 -->
 
 ### Versements de l’établissement public prévu à l’article 46 de la loi de finances pour 1997 (n° 96-1181 du 30 décembre 1996) (ligne 2818)
 
@@ -3065,18 +2943,15 @@ Effet des mesures du présent projet de loi de finances pour 2006 4.890
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 99 -->
 
 ## IV. Prélèvements sur les recettes de l'Etat
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 100 -->
 
-### 1. Prélèvements sur les recettes de l’Etat au profit des collectivités locales
-
-<!-- tableau id=p100-t107 pages=100 unite="(en milliers d'euros)" -->
-\1. Prélèvements sur les recettes de l’Etat au profit des collectivités locales
+<!-- tableau id=p100-t107 pages=100 -->
+- **Titre** : 1. Prélèvements sur les recettes de l’Etat au profit des collectivités locales
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3095,7 +2970,6 @@ Effet des mesures du présent projet de loi de finances pour 2006 4.890
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 101 -->
 
 ### Prélèvement sur les recettes de l’Etat au titre de la dotation globale de fonctionnement (ligne 3101)
 
@@ -3137,7 +3011,6 @@ Le montant de cette dotation, dissociée de la DGF depuis 1986, est indexé comm
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 102 -->
 
 <!-- tableau id=p102-t79 pages=102 -->
 |  | En milliers d'euros |
@@ -3185,7 +3058,6 @@ Ce prélèvement a été institué par la loi de finances pour 1992 pour compens
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 103 -->
 
 458 millions € au titre de la compensation de la réduction progressive à compter de 2003 de la fraction des recettes prises en compte dans les bases de taxe professionnelle des titulaires des bénéfices non commerciaux. 385 millions € au titre des compensations de la taxe foncière ; 330 millions € au titre des compensations des parts régionales et départementales de la taxe foncière sur les propriétés non bâties ; 100 millions € au titre des compensations d’exonérations de taxe professionnelle résultant de diverses dispositions législatives en faveur de l’aménagement du territoire ; 66 millions € au titre des compensations en Corse des allégements de base de taxe professionnelle et de taxe foncière sur les propriétés non bâties agricoles ainsi qu’au titre des exonérations de taxe professionnelle dans le cadre de la zone franche. Au titre des mesures prévues par le présent projet de loi de finances, le prélèvement est majoré de 140 M€  du fait de la mesure de compensation, au profit des communes et des établissements de coopération intercommunale à fiscalité propre, de l’exonération de 20% de la part communale de la taxe foncière sur les propriétés non bâties (TFPNB) en faveur des agriculteurs exploitants. Au total, ce prélèvement s’établit à 2.699,35 millions € en PLF 2006.
 
@@ -3204,7 +3076,7 @@ Aménagement des droits 140.000
 ### Dotation élu local (ligne 3108)
 
 <!-- tableau id=p103-t429 pages=103 -->
-En application de la loi relative au statut de l’élu local, une dotation de 38 millions € a été instaurée en 1993. Indexée comme la DGF, son montant s’établit à 50,044 millions € en PLF 2006.
+- **Titre** : En application de la loi relative au statut de l’élu local, une dotation de 38 millions € a été instaurée en 1993. Indexée comme la DGF, son montant s’établit à 50,044 millions € en PLF 2006.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3233,12 +3105,10 @@ Le montant de 115,824 M€ de cette dotation indexée comme la DGF correspond à
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 104 -->
 
-### 2. Prélèvements sur les recettes de l’Etat au profit des Communautés européennes
-
-<!-- tableau id=p104-t115 pages=104 unite="(en milliers d'euros)" -->
-\2. Prélèvements sur les recettes de l’Etat au profit des Communautés européennes
+<!-- tableau id=p104-t115 pages=104 -->
+- **Titre** : 2. Prélèvements sur les recettes de l’Etat au profit des Communautés européennes
+- **Unité** : (en milliers d'euros)
 
 | Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3247,7 +3117,6 @@ Le montant de 115,824 M€ de cette dotation indexée comme la DGF correspond à
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 105 -->
 
 ### Prélèvement sur les recettes de l’Etat au profit du budget des Communautés européennes (ligne 3201)
 
@@ -3257,10 +3126,9 @@ Le financement du budget des Communautés européennes est assuré par des resso
 
 Pour 2005, la prévision d’exécution s’établit à ce stade de l’année à 17,340 milliards d’euros. Ce montant représente une hausse de 770 millions d’euros par rapport à la LFI dont les principales causes sont : une sous-exécution du budget communautaire en 2004 nettement inférieure aux prévisions associées à la LFI, qui se traduit par une augmentation de la contribution française de 501 millions d’euros ; des dépenses à financer en hausse de 1,020 milliards d’euros par rapport au PLF 2005 (+161 millions d’euros pour la contribution française) ; un accroissement de la quote-part française dans l’assiette TVA et la base PNB de l’Union à 25 en 2005 (+231 millions d’euros pour la contribution française).
 
-###### Ventilation du prélèvement pour 2005
-
-<!-- tableau id=p105-t301 pages=105 unite="(en M €)" -->
-Ventilation du prélèvement pour 2005
+<!-- tableau id=p105-t301 pages=105 -->
+- **Titre** : Ventilation du prélèvement pour 2005
+- **Unité** : (en M €)
 
 |  |  |
 | --- | --- |
@@ -3277,10 +3145,9 @@ Ventilation du prélèvement pour 2005
 
 Le prélèvement sur recettes au profit de l’Union européenne est évalué à 18,0 milliards d’euros en 2006. Cette estimation repose sur l’avant-projet de budget adopté par la Commission le 27 avril 2005, avec toutefois deux modifications importantes afin tenir compte de variations prévisibles en exécution. Les prévisions de recouvrement au titre des ressources propres traditionnelles retenues pour le PLF sont celles de l’administration française, plus précises que les prévisions communautaires. Un report de solde excédentaire de l’exercice 2005 de 4,9 milliards d’euros est par ailleurs anticipé sur la base d’une analyse de l’exécution du budget communautaire au 31 juillet 2005. Il viendrait réduire la ressource PNB due par la France en 2006 de près de 777 millions d’euros par rapport à ce que la France devrait verser sur la base du projet de budget pour 2005. Au total le montant proposé est en hausse de 3,8 % par rapport à la prévision d’exécution du prélèvement sur recettes pour 2005. Cette évolution traduit la montée en puissance des dépenses liées à l’élargissement et l’hypothèse d’une meilleure consommation des crédits en 2005 qui limiterait le solde excédentaire reporté en 2006.
 
-###### Ventilation du prélèvement pour 2006
-
-<!-- tableau id=p105-t607 pages=105 unite="(en M €)" -->
-Ventilation du prélèvement pour 2006
+<!-- tableau id=p105-t607 pages=105 -->
+- **Titre** : Ventilation du prélèvement pour 2006
+- **Unité** : (en M €)
 
 |  |  |
 | --- | --- |
@@ -3301,18 +3168,15 @@ Ventilation du prélèvement pour 2006
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 107 -->
 
 ## V. Fonds de concours
 
 <!-- p. 108 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 108 -->
 
-### Fonds de concours et recettes assimilées
-
-<!-- tableau id=p108-t121 pages=108-112 unite="(en euros)" -->
-Fonds de concours et recettes assimilées
+<!-- tableau id=p108-t121 pages=108-112 -->
+- **Titre** : Fonds de concours et recettes assimilées
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2005 | Autorisations d’engagement › PLF 2006 | Crédits de LFI 2005 | paiement › PLF 2006 |
 | --- | --- | --- | --- | --- |
@@ -3486,17 +3350,14 @@ Fonds de concours et recettes assimilées
 
 <!-- p. 112 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 112 -->
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 113 -->
 
 # Produit des impôts affectés à des personnes morales autres que l’Etat
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 114 -->
 
 Le II de l’article premier de la loi de finances pour 1986 demande que soit publié chaque année en annexe des « voies et moyens »,  le produit pour la dernière année connue, de chacun des impôts , affectés aux établissements publics et organismes divers habilités à les percevoir, autres que les taxes parafiscales visées par le 4° de l’article 32 de l’ordonnance n°59-2 du 2 janvier 1959, présentées, jusqu’au PLF 2003, à l’état E annexé au projet de loi de finances. Cette obligation d’information a été renforcée ces dernières années. Au III de l’article 40 de la LFR du 13 juillet 2000, il est demandé que soit évalué, « pour la dernière année connue, l’année en cours et l’année à venir », le produit de chacune des taxes affectées. Par ailleurs, l’article 51-1° de la loi organique relative aux lois de finances du 1er août 2001 prévoit l’extension de la liste et l’évaluation des taxes affectées à toutes celles perçues par des personnes morales autres que l’État à compter du projet de loi de finances 2006. Les tableaux qui suivent répondent à cette obligation. Ceux-ci distinguent ainsi les taxes affectées :
 
@@ -3526,12 +3387,9 @@ Le II de l’article premier de la loi de finances pour 1986 demande que soit pu
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 115 -->
-
-### Secteur social
 
 <!-- tableau id=p115-t119 pages=115-121 -->
-Secteur social
+- **Titre** : Secteur social
 
 | Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
 | --- | --- | --- | --- |
@@ -3760,7 +3618,6 @@ Secteur social
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 121 -->
 
 - association pour le développement de la formation professionnelle dans les transports (AFT)
 
@@ -3770,7 +3627,6 @@ Secteur social
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 122 -->
 
 <!-- tableau id=p122-t084 pages=122 -->
 | Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
@@ -3806,7 +3662,6 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 123 -->
 
 <!-- tableau id=p123-t091 pages=123 -->
 | Organismes consulaires › Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
@@ -3840,7 +3695,6 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 124 -->
 
 <!-- tableau id=p124-t091 pages=124-126 -->
 | Secteur de l’équipement, du logement et des Description | transports › Recettes nettes (M €) › 2004 | transports › Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
@@ -3945,7 +3799,6 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 126 -->
 
 - Personnes publiques ou privées exploitant des aérodromes
 
@@ -3955,12 +3808,9 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 127 -->
-
-### Secteur agricole
 
 <!-- tableau id=p127-t119 pages=127-130 -->
-Secteur agricole
+- **Titre** : Secteur agricole
 
 | Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
 | --- | --- | --- | --- |
@@ -4087,16 +3937,12 @@ Secteur agricole
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 130 -->
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 131 -->
-
-### Collectivités locales
 
 <!-- tableau id=p131-t119 pages=131-132 -->
-Collectivités locales
+- **Titre** : Collectivités locales
 
 | Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
 | --- | --- | --- | --- |
@@ -4170,7 +4016,6 @@ Collectivités locales
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 132 -->
 
 ###### Organismes bénéficiaires :
 
@@ -4182,7 +4027,6 @@ Collectivités locales
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 133 -->
 
 <!-- tableau id=p133-t084 pages=133-138 -->
 | Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
@@ -4378,7 +4222,6 @@ Collectivités locales
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 138 -->
 
 ###### Nom de l’imposition :
 
@@ -4394,7 +4237,6 @@ Droit départemental de passage pour les ouvrages d’art reliant le continent a
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 139 -->
 
 <!-- tableau id=p139-t091 pages=139-140 -->
 | Divers › Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
@@ -4474,13 +4316,11 @@ Droit départemental de passage pour les ouvrages d’art reliant le continent a
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 140 -->
 
 - Institut national de recherche en archéologie préventive (INRAP) et les services locaux d’archéologie
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Voies et Moyens -->
-<!-- pied-page: 141 -->
 
 <!-- tableau id=p141-t084 pages=141 -->
 | Description | Recettes nettes (M €) › 2004 | Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |

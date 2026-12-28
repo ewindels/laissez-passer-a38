@@ -170,10 +170,8 @@ Les crédits disponibles en AE et en CP au titre de la mission ont été légèr
 <!-- p. 9 -->
 <!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 9 -->
 
-##### Tableau n°1 : Synthèse de l’exécution des crédits de la mission en AE
-
 <!-- tableau id=p009-t191 pages=9 -->
-Tableau n°1 :  Synthèse de l’exécution des crédits de la mission en AE
+- **Titre** : Tableau n°1 :  Synthèse de l’exécution des crédits de la mission en AE
 
 | Autorisations d'engagements | Programme | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- |
@@ -191,14 +189,12 @@ Tableau n°1 :  Synthèse de l’exécution des crédits de la mission en AE
 | Fonds de concours et att. produits |  |  |  |  | 0,00 |
 | Total des crédits disponibles | 525,82 | 254,87 | 278,04 | 148,22 | 1 206,95 |
 | Crédits consommés | 510,06 | 254,72 | 277,81 | 148,22 | 1 190,82 |
+
+- **Source** : Chorus et DGMIC
 <!-- /tableau -->
 
-Sources : Chorus et DGMIC
-
-##### Tableau n°2 : Synthèse de l’exécution des crédits de la mission en CP
-
 <!-- tableau id=p009-t365 pages=9 -->
-Tableau n°2 :  Synthèse de l’exécution des crédits de la mission en CP
+- **Titre** : Tableau n°2 :  Synthèse de l’exécution des crédits de la mission en CP
 
 | Crédits de paiement (en M€) | Programme 180 | Programme 334 | Programme 313 | Programme 115 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -215,9 +211,9 @@ Tableau n°2 :  Synthèse de l’exécution des crédits de la mission en CP
 | Fonds de concours et att. produits |  |  |  |  | 0,00 |
 | Total des crédits disponibles | 517,78 | 259,08 | 278,04 | 148,22 | 1 203,11 |
 | Crédits consommés | 512,97 | 258,73 | 277,81 | 148,22 | 1 197,73 |
-<!-- /tableau -->
 
-Sources : Chorus et DGMIC
+- **Source** : Chorus et DGMIC
+<!-- /tableau -->
 
 Le taux d’exécution des crédits de la mission est élevé (98,7 % pour les AE et 99,6 % pour les CP). Chacun des programmes a fait l’objet d’une consommation supérieure à 97 % de ses crédits.
 
@@ -345,10 +341,8 @@ Les crédits du programme 334 – Livre et industries culturelles mis en réserv
 
 Au niveau de la mission, 25,6 % des AE et 25,5 % des CP mis en réserve ont donc été annulés.
 
-##### Tableau n°3 : : Utilisation des crédits mis en réserve
-
 <!-- tableau id=p017-t239 pages=17 -->
-Tableau n°3 :  : Utilisation des crédits mis en réserve
+- **Titre** : Tableau n°3 :  : Utilisation des crédits mis en réserve
 
 |  | Levée de la réserve / total des crédits mis en réserve › AE | Levée de la réserve / total des crédits mis en réserve › CP | Annulation de crédits / total des crédits mis en réserve › AE | Annulation de crédits / total des crédits mis en réserve › CP |
 | --- | --- | --- | --- | --- |
@@ -358,7 +352,7 @@ Tableau n°3 :  : Utilisation des crédits mis en réserve
 | › Programme 115 | -94% | -94% | -6% | -6% |
 | › Mission | -74% | -75% | -26% | -25% |
 
-Source:DGMIC
+- **Source** : DGMIC
 <!-- /tableau -->
 
 ##### 2- Les mouvements effectués par voie réglementaire ou législative
@@ -403,10 +397,8 @@ Un fonds de concours a été ouvert en 2011 pour recevoir la contribution except
 
 Au 31décembre 2012, il restait un montant de 3,2 M€ en AE, affecté et non engagé. Ces AE ont été reportées et entièrement consommées en 2013.
 
-##### Tableau n°4 : Fonds de concours (contribution exceptionnelle de la Bibliothèque nationale de France au financement de l'opération de réaménagement du quadrilatère Richelieu) – Consommation de crédits (en M€)
-
 <!-- tableau id=p019-t270 pages=19 -->
-Tableau n°4 : Fonds de concours (contribution exceptionnelle de la Bibliothèque nationale de France au financement de l'opération de réaménagement du quadrilatère Richelieu) – Consommation de crédits (en M€)
+- **Titre** : Tableau n°4 : Fonds de concours (contribution exceptionnelle de la Bibliothèque nationale de France au financement de l'opération de réaménagement du quadrilatère Richelieu) – Consommation de crédits (en M€)
 
 |  | Ouverture › AE | Report entrant › AE | Report entrant › CP | Affecté › AE | Engagé › AE | Perçu (titre émis sur la BnF) › CP | Versé à l'OPPIC (sur fonds de concours) › AE | Versé à l'OPPIC (sur fonds de concours) › CP | Report sortant › AE | Report sortant › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,9 +406,9 @@ Tableau n°4 : Fonds de concours (contribution exceptionnelle de la Bibliothèqu
 | 2012 |  | 3,2 |  |  |  | 10,0 |  | 10,0 | 3,2 | 0,0 |
 | 2013 |  | 3,2 |  |  | 3,2 |  | 3,2 |  | 0,0 | 0,0 |
 | Total | 12,0 |  |  | 12,0 | 12,0 | 12,0 | 12,0 | 12,0 |  |  |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 ##### 3- Les opérations de fin de gestion
 
@@ -448,17 +440,15 @@ En 2013, l’Agence a bénéficié de la hausse de 1,8 % sur le montant découla
 <!-- p. 21 -->
 <!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 21 -->
 
-##### Tableau n°5 : Évolution de la dotation versée à l’AFP entre 2009 et 2013 (en M€)
-
 <!-- tableau id=p021-t203 pages=21 -->
-Tableau n°5 : Évolution de la dotation versée à l’AFP entre 2009 et 2013 (en M€)
+- **Titre** : Tableau n°5 : Évolution de la dotation versée à l’AFP entre 2009 et 2013 (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | Evolution entre 2009 et 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFP | 111,4 | 113,4 | 115,4 | 117,9 | 119,6 | 7,4% |
-<!-- /tableau -->
 
-Sources : Rapports annuels de performance et Chorus
+- **Source** : Rapports annuels de performance et Chorus
+<!-- /tableau -->
 
 A la suite d’une plainte déposée par l’agence de presse allemande DAPD, la Commission européenne examine la compatibilité du financement public de l’AFP avec le régime communautaire des aides d'État. Afin de clarifier la relation financière entre l'État et l'AFP, l’article 13 du statut de l’agence a été modifié par la loi n°2012-387 du 22 mars 2012 (article 100). Jusqu’alors, ses ressources étaient constituées uniquement du produit de la vente des documents et services d'information à ses clients. La loi du 22 mars 2012 introduit « une compensation financière par l'État des coûts nets générés par l'accomplissement de ses missions d'intérêt général ».
 
@@ -477,18 +467,16 @@ Le volume des crédits d’intervention du programme 180 a été multiplié par 
 
 2008 (+ 84,5 M€, soit + 51,3 %), comme le montrent le tableau et le graphique ci-dessous.
 
-##### Tableau n°6 : Evolution des dépenses (en CP et en M€) du programme 180 – Presse (hors AFP)
-
 <!-- tableau id=p022-t234 pages=22 -->
-Tableau n°6 : Evolution des dépenses (en CP et en M€) du programme 180 – Presse (hors AFP)
+- **Titre** : Tableau n°6 : Evolution des dépenses (en CP et en M€) du programme 180 – Presse (hors AFP)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | 2008 | 2009 | 2010 | 2011 | Ecart entre 2008 et 2013 2012 2013 (à périmètre Périmètre Périmètre constant) constant courant |
 | 165 | 324 | 329 | 298 | 267 249 392 84,5 51,3% |
-<!-- /tableau -->
 
-Source : documents budgétaires et Chorus
+- **Source** : documents budgétaires et Chorus
+<!-- /tableau -->
 
 L’exercice 2013 constitue la deuxième année de la mise en œuvre des réformes des aides à la presse écrite et notamment la mise en place du fonds stratégique pour le développement de la presse (FSDP) qui se substitue au fonds d’aide à la modernisation de la presse, au fonds d’aide au développement des services de presse en ligne et au fonds d'aide à la distribution et à la promotion de la presse française à l'étranger. En 2014, les trois sections qui constituent le FSDP sont fusionnées.
 
@@ -505,19 +493,17 @@ Les crédits d'intervention du programme 334 sont, pour une large part, mobilis�
 
 Le programme 313 ne comprend que des dépenses d’intervention, à l’exception de 5 649 € de crédits de fonctionnement pour le Fonds de soutien à l’expression radiophonique.
 
-##### Tableau n°7 : Évolution des crédits consommés sur le programme 313 (en M€) à périmètre constant
-
 <!-- tableau id=p023-t318 pages=23 -->
-Tableau n°7 : Évolution des crédits consommés sur le programme 313 (en M€) à périmètre constant
+- **Titre** : Tableau n°7 : Évolution des crédits consommés sur le programme 313 (en M€) à périmètre constant
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 | Variation 2009-2013 | Variation 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France Télévisions | 415,0 | 423,3 | 361,9 | 435,9 | 248,8 | -40% | -43% |
 | Soutien à l'expression radiophonique locale | 27,6 | 28,7 | 29,1 | 29,3 | 29,0 | 5% | -1% |
 | Programme 313 | 442,6 | 452,0 | 391,0 | 465,2 | 277,8 | -37% | -40% |
-<!-- /tableau -->
 
-Source : DGMIC et rapports annuels de performance et direction du budget
+- **Source** : DGMIC et rapports annuels de performance et direction du budget
+<!-- /tableau -->
 
 En 2013, les crédits consommés ont diminué de 40 % du fait de la forte baisse des crédits de l’action 1 France Télévisions qui représente près de 90 % des crédits du programme.
 
@@ -584,19 +570,17 @@ S’agissant de la BnF et de la Bpi, les subventions pour charges de service pub
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### Tableau n°8 : Évolution des subventions pour charge de service public (en M€) versées à la BnF et à la Bpi sur 5 ans.
-
 <!-- tableau id=p026-t203 pages=26 -->
-Tableau n°8 : Évolution des subventions pour charge de service public (en M€) versées à la BnF et à la Bpi sur 5 ans.
+- **Titre** : Tableau n°8 : Évolution des subventions pour charge de service public (en M€) versées à la BnF et à la Bpi sur 5 ans.
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | Evolution entre 2012 et 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | BnF | 203,3 | 202,9 | 201,6 | 197,7 | 198,0 | 0,1% |
 | Bpi | 6,5 | 6,6 | 8,4 | 7,1 | 6,8 | -3,8% |
 | Total | 209,8 | 209,5 | 209,9 | 204,7 | 204,7 | 0,0% |
-<!-- /tableau -->
 
-Sources: Rapports annuels de performance et Chorus
+- **Source** : Rapports annuels de performance et Chorus
+<!-- /tableau -->
 
 ### I - Les dépenses fiscales
 
@@ -654,48 +638,42 @@ L’évolution des dotations de France Télévisions, ainsi que celles allouées
 
 Ainsi, France Télévisions enregistre une baisse de 1 % de la consommation des crédits entre 2012 et 2013.
 
-##### Tableau n°9 : Évolution des crédits publics alloués à France Télévisions (en M€)
-
 <!-- tableau id=p028-t515 pages=28 -->
-Tableau n°9 : Évolution des crédits publics alloués à France Télévisions (en M€)
+- **Titre** : Tableau n°9 : Évolution des crédits publics alloués à France Télévisions (en M€)
 
 | France Télévisions | Exécution 2012 | Exécution 2013 | Ecart Exécution 2013 / 2012 |
 | --- | --- | --- | --- |
 | Programme 841 (HT) | 2 091,6 | 2 253,0 | 7,7% |
 | Programme 313 - action 1 | 435,9 | 248,8 | -42,9% |
 | Total | 2 527,5 | 2 501,8 | -1,0% |
-<!-- /tableau -->
 
-Sources : DGMIC et Chorus
+- **Source** : DGMIC et Chorus
+<!-- /tableau -->
 
 La société chargée de l’audiovisuel extérieur (Audiovisuel Extérieur de la France devenue France Médias France) enregistre une baisse de la consommation de ses crédits entre 2012 et 2013 (− 4,8 %).
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION INTERMINISTERILLE MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 29 -->
 
-##### Tableau n°10 : Évolution des crédits publics alloués à France Médias Monde anciennement Audiovisuel Extérieur de la France (en M€ HT)
-
 <!-- tableau id=p029-t203 pages=29 -->
-Tableau n°10 : Évolution des crédits publics alloués à France Médias Monde anciennement Audiovisuel Extérieur de la France (en M€ HT)
+- **Titre** : Tableau n°10 : Évolution des crédits publics alloués à France Médias Monde anciennement Audiovisuel Extérieur de la France (en M€ HT)
 
 |  | Action Extérieure Audiovisuelle Exécution 2012 | France Médias Monde Exécution 2013 | Ecart Exécution 2011 / 2012 |
 | --- | --- | --- | --- |
 | Programme 844 | 167,9 | 165,8 | -1,3% |
 | Programme 115 (hors dotation à TV5 et subvention au CIRT) | 82,0 | 72,2 | -11,9% |
 | Total | 249,9 | 238,0 | -4,8% |
-<!-- /tableau -->
 
-Sources : DGMIC et Chorus
+- **Source** : DGMIC et Chorus
+<!-- /tableau -->
 
 En 2013, s’agissant de l’audiovisuel public en général, les crédits effectivement consommés par les sociétés de l’audiovisuel public regroupant les crédits inscrits à la mission Avances à l’audiovisuel public (3 448 M€ TTC soit 3 376,8 M€ HT) et les crédits destinés à France Télévisions, France Médias Monde, TV5 monde et le CIRT inscrits à la mission Médias, livre et industries culturelles (397 M€) représentent 3 773,8 M€ HT et sont en baisse de 43,5 M€, soit – 1,1 % par rapport à 2012 (+ 154 M€ HT pour la mission Avances à l’audiovisuel public et – 197,5 M€ pour la mission du budget général).
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Tableau n°11 : Évolution de l’exécution des dotations allouées à l’audiovisuel public entre 2012 et 2013
-
 <!-- tableau id=p030-t203 pages=30 -->
-Tableau n°11 : Évolution de l’exécution des dotations allouées à l’audiovisuel public entre 2012 et 2013
+- **Titre** : Tableau n°11 : Évolution de l’exécution des dotations allouées à l’audiovisuel public entre 2012 et 2013
 
 | en M€ HT pour les crédits des progrmmes de la mission Avance à l'audiovisuel public | + | Exécution 2012 | Exécution 2013 | Ecart Exécution 2013 / 2012 |
 | --- | --- | --- | --- | --- |
@@ -713,9 +691,9 @@ Tableau n°11 : Évolution de l’exécution des dotations allouées à l’audi
 |  | CIRT) |  |  |  |
 |  | Total | 250 | 238 | -4,8% |
 | Total "audiovisuel" |  | 3 817 | 3 774 | -1,1% |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 La direction du budget indique que la « dynamique baissière » engagée depuis 2013 devrait se poursuivre en 2014 et 2015. La DGMIC indique, pour sa part, qu’elle est opposée, par principe, à l’application de la norme de dépense à l’audiovisuel public.
 
@@ -730,19 +708,17 @@ Recommandation n°4 : poursuivre l’application de la norme d’évolution de l
 
 L’application de la norme d’évolution de la dépense à l’audiovisuel devrait s’accompagner d’un bilan de la réglementation relative à la publicité sur France Télévisions issue de la réforme de 2009. En effet, l’augmentation des ressources publiques allouées à France Télévisions entre 2008 et 2013 a été supérieure au manque à gagner lié à la nouvelle réglementation sur la publicité, comme cela ressort du tableau n°9 ci-dessous.
 
-##### Tableau n°12 : Évolution des recettes (ressources publiques et recettes publicitaires et parrainage) de France Télévisions
-
 <!-- tableau id=p031-t294 pages=31 -->
-Tableau n°12 : Évolution des recettes (ressources publiques et recettes publicitaires et parrainage) de France Télévisions
+- **Titre** : Tableau n°12 : Évolution des recettes (ressources publiques et recettes publicitaires et parrainage) de France Télévisions
 
 | (en M€) | 2008 | 2009 | 2010 | 2011 | 2012 | 2013* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ressources publiques | 1 945 | 2 412 | 2 472 | 2 465 | 2 528 | 2 502 |
 | Publicité et parrainage | 619 | 409 | 441 | 424 | 372 | 321 |
 | Total | 2 564 | 2 821 | 2 913 | 2 888 | 2 900 | 2 823 |
-<!-- /tableau -->
 
-Sources : rapports financiers de 2009 et de 2010 et rapport annuel de 2012 de France Télévisions. Ressources publiques exécutées et Publicité et parrainage inscrites dans le COM 2011-2015 de France Télévisions pour l’année 2012.
+- **Source** : rapports financiers de 2009 et de 2010 et rapport annuel de 2012 de France Télévisions. Ressources publiques exécutées et Publicité et parrainage inscrites dans le COM 2011-2015 de France Télévisions pour l’année 2012.
+<!-- /tableau -->
 
 * prévisions
 

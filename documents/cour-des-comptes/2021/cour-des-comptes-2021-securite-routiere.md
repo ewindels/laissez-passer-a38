@@ -26,7 +26,6 @@ errata: []
 ##### Juin 2021
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Sommaire
 
@@ -58,7 +57,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 <!-- sommaire -->
   - C - La contribution de l’État au développement du véhicule autonome se concentre sur les adaptations réglementaires nécessaires à son expérimentation — p. 64
@@ -87,7 +85,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -115,7 +112,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Procédures et méthodes
 
@@ -135,7 +131,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 La présente enquête, qui n’était pas un contrôle mais une évaluation,
 
@@ -170,7 +165,6 @@ Les diligences effectuées ont reposé sur une revue approfondie de la littérat
 3°) une étude inédite mettant à contribution la DSR et recensant l’ensemble des mesures incluses dans les plans de sécurité routière depuis 2006, examinant leur mise en œuvre et évaluant leur impact ;
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -192,7 +186,6 @@ Il a été examiné et approuvé, le 23 mars 2021, par le comité du rapport pub
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne
 
@@ -201,7 +194,6 @@ sur le site internet de la Cour et des chambres régionales et territoriales des
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Délibéré
 
@@ -215,7 +207,6 @@ Ont participé au délibéré : M. Moscovici, Premier président, MM. Morin, And
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Ont été entendus :
 
@@ -232,7 +223,6 @@ M. Thornary, secrétaire général, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 15 juin 2021.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Synthèse
 
@@ -248,7 +238,6 @@ Ces données ne remettent pas en cause le succès sur la longue période de la p
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Elle a retenu pour cette évaluation la période 2008-2019, afin de disposer d’un champ suffisamment large autour de l’année charnière que semble être l’année 2013. Cela lui a permis d’analyser les instruments du succès de long terme que traduit la baisse du nombre de morts jusqu’à cette date, tout en s’interrogeant sur les causes de l’interruption apparente de cette dynamique dans la période qui suit, en cherchant s’il est possible de renouer avec elle et par quels moyens.
 
@@ -263,7 +252,6 @@ La politique de sécurité routière est mise en œuvre, dans ses dimensions de 
 Au total, l’estimation d’un budget supérieur à 11 Md€ consacré annuellement à la politique de sécurité routière, qui semble stable sur la période étudiée, ne fournit qu’un ordre de grandeur imparfait.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 SYNTHÈSE
 
@@ -285,7 +273,6 @@ La connaissance des déterminants de l’accidentalité routière a fait, depuis
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’option centrale d’une action sur les comportements est en outre confortée par deux facteurs ; d’une part, du fait de l’existence d’un outil performant et efficient pour servir ce choix à un coût limité : le contrôle radar automatisé ; d’autre part, du fait que l’État ne disposait que d’une capacité d’action limitée sur les deux autres familles de facteurs, en particulier l’infrastructure routière à présent dévolue pour l’essentiel aux départements.
 
@@ -298,7 +285,6 @@ S’agissant des infrastructures, la dynamique de décentralisation de la gestio
 Par ailleurs, les progrès dans la conception et l’équipement des véhicules qui les rendent plus sûrs reposent essentiellement sur la capacité d’innovation des constructeurs automobiles eux-mêmes. L’État ne peut agir que de façon indirecte dans ce domaine, en s’engageant dans des coopérations public-privé, en soutenant les efforts de certification et de cotation au niveau européen des dispositifs d’aide à la conduite et en adaptant la règlementation, pour faciliter le développement des dispositifs d’assistance à la conduite et de sécurité qu’il comporte, en attendant la conduite automatisée et connectée. Il s’agit néanmoins d’un axe de progrès prometteur dont la politique de sécurité routière doit pleinement tenir compte.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 SYNTHÈSE
 
@@ -320,7 +306,6 @@ Les objectifs de la politique de sécurité routière restent trop focalisés su
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 La priorité accordée aux contrôles automatisés doit s’accompagner d’une clarification du volume, des modalités et des objectifs de ces outils et d’une concertation accrue sur leur implantation avec les collectivités territoriales. Elle doit aussi s’accompagner d’une présence maintenue, active ou dissuasive, des forces de sécurité au bord des routes et dans les flux de circulation, en particulier de la part de la police nationale, dont l’implication directe dans la politique de sécurité routière a sensiblement diminué à la faveur du développement des contrôles automatisés.
 
@@ -333,7 +318,6 @@ En facteur commun de ces constats, se trouve la problématique de l’adhésion 
 Or, l’adhésion des citoyens est une condition de succès incontournable. L’étude qualitative suscitée par la Cour à travers des « groupes de discussion » animés, selon la méthode des « focus groups », par l’Institut français d’opinion publique (IFOP) dans le cadre de l’évaluation, montre qu’au-delà d’une adhésion de principe, la politique menée suscite des réticences et ambiguïtés fortes. Il est souhaitable, dans ces conditions, que les outils de communication, d’association ou d’engagement susceptibles de renforcer l’adhésion du public soient davantage mobilisés.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 SYNTHÈSE
 
@@ -353,7 +337,6 @@ L’approche française gagnerait par ailleurs à s’appuyer davantage sur les 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Dans le cadre de l’évaluation, la Cour a comparé trois paires de départements aux résultats contrastés en matière de sécurité routière, en dépit de caractéristiques socio-géographiques très proches ; elle en a tiré cinq facteurs-clés de succès : « l’existence de politiques locales explicites et claires » ; « la qualité des échanges et de la coopération entre le réseau associatif, la préfecture et le conseil départemental » ; « la continuité des actions de prévention menées par les acteurs locaux » ; « l’engagement de l’éducation nationale » ; « la disponibilité et le partage d’une information de qualité sur l’accidentalité du département ». Ces conclusions rejoignent celles tirées de l’observation des meilleures pratiques étrangères, qui font ressortir un rôle décisif de la qualité des échanges entre acteurs et du consensus atteint autour des grands choix de la politique de sécurité routière.
 
@@ -362,7 +345,6 @@ Le pilotage d’ensemble de la politique de sécurité routière doit également
 La connaissance des coûts engagés à l’appui de la politique de sécurité routière peut également être sensiblement améliorée. Conçu au départ pour donner au public l’assurance que le produit des amendes issues du contrôle automatisé serait affecté à la politique de sécurité routière, le compte d’affectation spéciale (CAS) « contrôle de la circulation et du stationnement routier » a atteint un degré de complexité qui l’empêche d’atteindre cet objectif, ce qui a conduit la Cour à recommander sa suppression. Elle propose, à la place du CAS, de rendre plus exhaustif et lisible le document de politique transversale (DPT) « sécurité routière » afin d’améliorer la connaissance des coûts de la politique, en tout état de cause très supérieurs au produit des amendes figurant dans le CAS, et de rendre ainsi mieux compte au public du contenu et des moyens de la politique.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 SYNTHÈSE
 
@@ -373,7 +355,6 @@ Enfin, pour réorienter la politique française vers une approche plus cohérent
 Au total, un renouvellement conceptuel et pratique de la politique de sécurité routière apparaît à la Cour nécessaire et possible. Il doit permettre de prolonger le succès historique enregistré au cours des décennies passées pour franchir une nouvelle étape, qui porterait la France au niveau de résultats de ses partenaires européens les plus performants.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Récapitulatif des recommandations
 
@@ -391,7 +372,6 @@ Au total, un renouvellement conceptuel et pratique de la politique de sécurité
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ##### Rechercher une plus grande adhésion
 
@@ -418,7 +398,6 @@ Au total, un renouvellement conceptuel et pratique de la politique de sécurité
 \17. Supprimer le compte d’affectation spéciale (CAS) « Contrôle de la circulation et de stationnement routier » et regrouper l’ensemble des dépenses de sécurité routière dans une annexe budgétaire unique, permettant de faire un lien avec les plans de sécurité routière et préservant une identification de l’usage du produit des amendes de circulation (DSR, DB).
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -433,7 +412,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \14. Dans les départements, remplacer la commission consultative des usagers de la route et la commission départementale de la sécurité routière par un conseil territorial de la sécurité routière (CTSR) exerçant des compétences consultatives plus larges et associant l’ensemble des parties prenantes de cette politique, à l’instar du Conseil national de la sécurité routière (DSR).
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Introduction
 
@@ -449,7 +427,6 @@ Dès 1973-1974 d’autres décisions fortes sont prises : obligation du port de 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Au début du XXIème siècle, si le nombre de décès a significativement diminué (8 100 en 2001), la France reste néanmoins en retard par rapport aux autres pays européens. Les années 2000 marquent une inflexion forte. Le 14 juillet 2002, la sécurité routière devient un des trois chantiers présidentiels, au même titre que la lutte contre le cancer et l’insertion des personnes handicapées. La loi de 2003 renforçant la lutte contre la violence routière4 porte des évolutions structurantes : l’aggravation des peines ; l’automatisation des sanctions grâce au développement des radars ; l’instauration du permis probatoire. Les résultats sont spectaculaires : en 2010, le nombre de personnes tuées sur les routes passe pour la première fois sous le seuil de 4 000. Il atteint des niveaux historiquement bas en France métropolitaine en 2018 et 2019, de 3 248 et 3 244 respectivement, même si les comparaisons européennes invitent à relativiser les résultats dans la période évaluée.
 
@@ -462,7 +439,6 @@ Par ailleurs les difficultés rencontrées, révélatrices des imperfections du 
 [^4]: 4 Loi n° 2003-495 du 12 juin 2003.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 INTRODUCTION
 
@@ -480,12 +456,10 @@ Dans un deuxième temps seront explorées les différentes explications possible
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Enfin, la troisième partie du rapport tentera de définir les conditions du nécessaire renouvellement de la politique de sécurité routière, en tirant les leçons d’autres modèles observés à l’étranger, des meilleures pratiques constatées dans les territoires et en soulignant l’importance de la dimension interministérielle ainsi que de la transparence sur les coûts.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Chapitre I
 
@@ -501,7 +475,6 @@ L’importance prépondérante du premier de ces trois facteurs justifie que les
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ## I - Des études convergentes montrent l’importance prépondérante du comportement dans l’explication des accidents graves
 
@@ -516,7 +489,6 @@ Par exemple, Najm et al. (2002) ont conduit une étude de grande ampleur en adop
 [^5]: 5 Voir par exemple AUSTROADS (1994), Otte et al. (2009) ou bien encore Dingus et al. (2016), pour ne citer que les articles focalisés sur l’Europe et les États-Unis. 6 On verra par exemple Vogel et Bester, 2005, sur 404 accidents survenus sur un tronçon de 25 km de route en Afrique du Sud. Vogel L., C.J. Bester (2005), A Relationship Between Accident Types And Causes, Proceedings of the 24 Southern African Transport Conference (SATC). 7 Campbell B.N., Smith J.D., Najm W.G. (2003), Examination of Crash Contributing Factors Using National Crash Databases, U.S. Department of Transportation, National Highway Traffic Safety Administration, Washington DC. DOT HS 809 664, October.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -536,7 +508,6 @@ Connaître les déterminants des accidents pour identifier les gisements de prog
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Il convient de rappeler que l’accidentalité est le plus souvent caractérisée par plusieurs facteurs qui, combinés, entraînent une issue tragique. Ainsi on ne rapporte qu’un seul facteur en jeu dans seulement 9,2 % des accidents mortels, la situation la plus fréquente étant celle où trois facteurs se cumulent.
 
@@ -547,7 +518,6 @@ Source : étude FLAM
 [^10]: 10 Cf. annexe 5. 11 La base FLAM assemble des informations issues de la lecture des procès-verbaux d’accidents mortels survenus en 2015. Leur nature permet une analyse fine des différentes familles de facteurs de l’accidentalité, ainsi que des conditions dynamiques de l’accident. Au total, 2 878 accidents mortels y sont recensés sur les 3 300 accidents mortels de l’année 2015 ce qui autorise une précision à 1 % dans un intervalle de confiance de 95% pour les statistiques produites. 12 Ces dernières regroupant des facteurs d’ambiance comme la luminosité, la météorologie, la densité du trafic, etc.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -565,7 +535,6 @@ Source : étude FLAM
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Pour ce qui est des infrastructures et des conditions de circulation, trois facteurs sont très présents : l’adéquation aux contraintes dynamiques des infrastructures, la visibilité et l’absence de possibilités d’évitement et de récupération. Ils apparaissent beaucoup moins que les facteurs humains (dans 1 095 accidents sur 2 878, la vitesse est relevée, soit 38 % des cas, tandis que la mauvaise adéquation des infrastructures ne l’est que dans 8,2 % des cas).
 
@@ -578,7 +547,6 @@ Les jeunes et les permis récemment obtenus payent un lourd tribut à la route, 
 [^14]: 14 L’analyse exclut ici tous les accidents où un autre type de véhicule est impliqué, par exemple un véhicule léger et un deux-roues motorisé. Dès lors qu’on retient tous les accidents où au moins un véhicule léger est impliqué, cette proportion remonte à 17 %.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -600,14 +568,11 @@ Le nombre de radars a augmenté régulièrement, passant de 257 en 2004, à 2 30
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Parallèlement, les radars se sont diversifiés, permettant de verbaliser des infractions différentes (vitesse, franchissement de feux…) et de mieux identifier le véhicule en infraction en différenciant les véhicules de tourisme et les camions dont les vitesses maximales autorisées sont différentes. La récente loi d’orientation des mobilité (LOM) n° 2019-1428 du 29 décembre 2019 a poursuivi cette démarche et ouvert de nouvelles possibilités de verbalisation automatisée17. Désormais plus de huit types de radars différents sont déployés sur les routes françaises.
 
-###### Tableau n° 1 : évolution du nombre et des caractéristiques des radars (2008-2019)
-
 <!-- tableau id=p038-t319 pages=38 -->
-Tableau n° 1 : évolution du nombre et des caractéristiques des radars (2008-2019)
+- **Titre** : Tableau n° 1 : évolution du nombre et des caractéristiques des radars (2008-2019)
 
 | Radars | 2008 | 2013 | 2016 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -620,16 +585,15 @@ Tableau n° 1 : évolution du nombre et des caractéristiques des radars (2008-2
 | Autonomes (chantiers) | 0 | 0 | 203 | 262 | 249 |
 | Tourelle | 0 | 0 | 0 | 0 | 375 |
 | Total | 2 300 | 4 097 | 4 398 | 4 428 | 4 094 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après rapports annuels de performance 2008,2013,2018 et 2019
+- **Source** : Cour des comptes d’après rapports annuels de performance 2008,2013,2018 et 2019
+<!-- /tableau -->
 
 Le déploiement des radars a été soutenu par une volonté politique, qui ne s’est pas démentie sur la période évaluée : en 2008, il est prévu de déployer 500 dispositifs de contrôle sanction automatisé supplémentaires chaque année de 2008 à 2012 ; les plans de sécurité routière de 2010 et 2011 prévoient la diversification du parc de radars ainsi que la suppression de l’information des automobilistes en amont de la localisation des radars. Les plans de 2015 totalisent plus de 10 mesures concernant le contrôle sanction automatisé tandis que le plan 2018 en adopte une nouvelle. Le soutien apporté à ces mesures est constant et les résultats sont réels.
 
 [^17]: 17 Loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités, qui ouvre la voie à l’usage des radars pour la verbalisation d’infractions en lien avec les questions de circulation en général, mais hors sécurité routière : usage des voies réservées, respect des zones à faible émission, par exemple.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -637,10 +601,8 @@ UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES
 
 Parallèlement au déploiement des équipements, le nombre d’infractions relevées par le contrôle sanction automatisé a plus que doublé entre 2008 et 201718. Ce contrôle est désormais le principal outil au service du contrôle des vitesses excessives et la France se situe parmi la demi-douzaine de pays les plus utilisateurs.
 
-###### Tableau n° 2 : évolution du nombre d’infractions à la vitesse entre 2001 et 2018 (en millions de relevés d’infractions)
-
 <!-- tableau id=p039-t283 pages=39 -->
-Tableau n° 2 : évolution du nombre d’infractions à la vitesse entre 2001 et 2018 (en millions de relevés d’infractions)
+- **Titre** : Tableau n° 2 : évolution du nombre d’infractions à la vitesse entre 2001 et 2018 (en millions de relevés d’infractions)
 
 |  | 2001 | 2005 | 2008 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -649,11 +611,9 @@ Tableau n° 2 : évolution du nombre d’infractions à la vitesse entre 2001 et
 | Polices municipales | 0 | 0 | 0 | 0,4 | 0,4 |
 | Total | 1,23 | 8,96 | 9,09 | 17,8 | 14,8 |
 <!-- /tableau -->
-
-###### Tableau n° 3 : évolution du nombre d’infractions à la vitesse entre 2001 et 2018 (en millions de relevés d’infractions)
 
 <!-- tableau id=p039-t414 pages=39 -->
-Tableau n° 3 : évolution du nombre d’infractions à la vitesse entre 2001 et 2018 (en millions de relevés d’infractions)
+- **Titre** : Tableau n° 3 : évolution du nombre d’infractions à la vitesse entre 2001 et 2018 (en millions de relevés d’infractions)
 
 |  | 2001 | 2005 | 2008 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -661,9 +621,9 @@ Tableau n° 3 : évolution du nombre d’infractions à la vitesse entre 2001 et
 | Forces de sécurité intérieure | 1,23 | 4,7 | 1,28 | 0,8 | 0,7 |
 | Polices municipales | 0 | 0 | 0 | 0,4 | 0,4 |
 | Total | 1,23 | 8,96 | 9,09 | 17,8 | 14,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de l’ONISR
+- **Source** : Cour des comptes, d’après les données de l’ONISR
+<!-- /tableau -->
 
 L’efficacité du traitement des infractions a été soutenue par un opérateur spécialisé, l’ANTAI.
 
@@ -673,7 +633,6 @@ Dans le contexte d’une priorité donnée au contrôle sanction automatisé et 
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Dès 2003, la responsabilité du contrôle automatisé a été confiée à un opérateur privé, le centre national de traitement (CNT). La responsabilité de pilotage des contrats d’équipement et de prestation mis en œuvre par le CNT est confié depuis 2011 à l’agence nationale du traitement automatisé des infractions (ANTAI)20, dont la tutelle est exercée depuis 2013 par la délégation à la sécurité routière.
 
@@ -684,7 +643,6 @@ Si l’on exclut les années 2013, 2018 et 2019, au cours desquelles les radars 
 [^20]: 20 Décret n° 2011-348 du 29 mars 2011 portant création de l’Agence nationale de traitement automatisé des infractions. 21 Le taux de disponibilité des radars est le rapport entre le nombre d’équipements disponibles au cours de l’année considérée et le nombre d’équipements en service au cours de l’année considérée. 22 Le délai moyen d’envois des avis de contravention est la différence entre la date d’envoi de l'avis de contravention initial et la date d'intégration du message d'infraction dans le système d’information de l’ANTAI, pour tous les dossiers pour lesquels l’avis de contravention initial a été envoyé au cours de l’année considérée. 23 Ces pays sont depuis 2013 : la Belgique, le Luxembourg, la Suisse ; depuis 2014 : l’Allemagne, les Pays-Bas ; depuis 2015 : l’Espagne, la Pologne, la Roumanie ; depuis 2016 : l’Italie, l’Autriche ; depuis 2017 : la Hongrie, la Slovaquie, la République Tchèque, le Portugal ; depuis 2018 : l’Estonie, la Lettonie, la Lituanie ; depuis 2019 : le Royaume-Uni, la Suède, l’Irlande.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -702,7 +660,6 @@ Selon les données de l’observatoire des vitesses de l’ONISR27 pour les véh
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 2 : évolution de la moyenne des vitesses pratiquées des véhicules de tourisme en km/h (2009-2019)
 
@@ -715,7 +672,6 @@ Enfin, on peut citer des travaux récents du CEREMA tendant notamment à évalue
 [^28]: 28 Viallon, V. et Laumont, B. (2013), Fractions of fatal crashes attributable to speeding: Evolution for the period 2001–2010 in France, Accident Analysis and Prevention, 52, pp.250-256.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -735,7 +691,6 @@ Fondée sur les données de l’ANTAI30, elle visait à apprécier comment le co
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Sur les 39 mois de l’étude, la Cour a caractérisé le lien de causalité entre le taux de disponibilité des radars et l’amplitude des excès de vitesse constatés. Cette relation est clairement négative : plus les radars sont disponibles (et donc, visiblement en bon état), moins la vitesse constatée au-delà de la VMA est élevée (cf. graphique n° 4).
 
@@ -748,7 +703,6 @@ En bleu marine, chaque point représente l’excès de vitesse moyen observé po
 Le graphique n° 4 laisse peu de doute quant au lien entre la disponibilité des radars et le comportement plus ou moins laxiste par rapport à la vitesse dont témoignent les usagers : dans la partie gauche du graphique, les radars sont peu disponibles, les excès de vitesse sont relativement plus importants que dans la partie droite, où les radars sont aptes à capturer la plupart des infractions. La relation statistique est significative, et son signe est négatif : plus les radars sont présents (et aptes à fonctionner), moins les excès de vitesse moyens sont de grande ampleur.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -766,7 +720,6 @@ La Cour a tenté de comparer le niveau des dépassements de vitesse avant la cri
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 5 : moyenne des excès de vitesse par groupe de départements / mois
 
@@ -779,7 +732,6 @@ Cet ensemble de résultats suggère qu’en l’état, le maintien d’une polit
 [^32]: 32 Le comportement observé durant cet épisode est entaché d’endogénéité, la propension « naturelle » à rouler plus vite quand les radars sont inopérants préexistant à cette crise (cf. graphique n° 4).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -787,25 +739,22 @@ UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES
 
 La politique de contrôle sanction automatisé est portée par le programme budgétaire 751 – Structures et dispositifs de sécurité routière au sein du compte d’affectation spéciale Contrôle de la circulation et du stationnement routier, dont les dépenses se montent en 2019 à 294,1 M€. Au sein de ce programme les dépenses affectées à la production des messages d’infraction33 ont augmenté, parallèlement à l’augmentation de la verbalisation mais le coût de production d’un message a fortement diminué sur la période, passant de 18 euros en 2008 à environ 13 euros en 2015, chiffre pratiquement maintenu en 2016 et 201734. Dans le même temps, le nombre d’infractions relevées a été multiplié par deux. Au total, le contrôle sanction automatisé s’est imposé comme un outil indispensable au service de la politique de sécurité routière.
 
-###### Tableau n° 4 : évolution du rapport entre les dépenses du programme 751 et le nombre d’infractions relevées
-
 <!-- tableau id=p047-t367 pages=47 -->
-Tableau n° 4 : évolution du rapport entre les dépenses du programme 751 et le nombre d’infractions relevées
+- **Titre** : Tableau n° 4 : évolution du rapport entre les dépenses du programme 751 et le nombre d’infractions relevées
 
 |  | 2008 | 2013 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Message d'infractions relevés par les radars (en millions de messages) | 7,81 | 12,13 | 14,21 | 16,10 | 17,10 | 14,10 |
 | Dépenses exécutées en CP des actions 1, 2 et 3 du programme 751 (en M€) | 147,1 | 218,7 | 182,4 | 216,1 | 227,7 | 263,7 |
 | Coût d'un message d'infraction ( en €) | 18,8 | 18,02 | 12,83 | 13,42 | 13,31 | 18,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DPT 2010,2015,2019, 2020 et rapports statistiques de l’ONISR: : « Le comportement des usagers de la route », 2008 et « Les infractions au code de la route et au code des transports – l’impact sur le permis à points », 2013, 2017 et 2018
+- **Source** : Cour des comptes, d’après DPT 2010,2015,2019, 2020 et rapports statistiques de l’ONISR: : « Le comportement des usagers de la route », 2008 et « Les infractions au code de la route et au code des transports – l’impact sur le permis à points », 2013, 2017 et 2018
+<!-- /tableau -->
 
 [^33]: 33 Un « message d’infraction » (MIF) est le relevé d’une infraction par un radar, transmis au CNT en vue de l’établissement d’un « avis de contravention » (ACO). 34 Il a été choisi en revanche de maintenir l’ensemble des dépenses des actions de communication, même si certaines d’entre elles ne sont pas exclusivement au service du CSA, compte tenu du relatif faible montant des dépenses et du fait que cette action a, dès la création du programme, été incluse dans celui-ci et contribue aux indicateurs d’efficacité du programme.
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ## III - La politique menée depuis 2008 vise à modifier les comportements en recourant à la norme
 
@@ -826,7 +775,6 @@ Au-delà de la multiplicité des priorités et des leviers, la politique de séc
 La politique de sécurité porte sur les domaines du comportement des usagers, des infrastructures, des équipements des véhicules et de la gouvernance conformément aux orientations de la Commission européenne et des instances internationales.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -850,7 +798,6 @@ La politique de sécurité routière concerne les citoyens dans leur vie quotidi
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 La politique de sécurité routière doit apporter une réponse à ces situations, ce qui contribue à expliquer le nombre important de mesures adoptées.
 
@@ -863,7 +810,6 @@ La gouvernance de la politique a été plusieurs fois revue et les conditions de
 Le graphique ci-dessous recense l’ensemble des mesures adoptées dans les plans 2006-2019, regroupées au sein de 21 catégories d’actions. Au-delà de la priorité accordée à la vitesse (43 mesures) et au permis de conduire (43 mesures, compte tenu d’un plan consacré à sa réforme, en 2009), il montre la diversité des priorités retenues au cours des treize dernières années.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -877,7 +823,6 @@ Source : Cour des comptes d’après CISR (1) Ont été regroupées sous la dén
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 7 : nombre de mesures par « leviers d’actions »
 
@@ -892,7 +837,6 @@ La lutte contre les comportements dangereux représente près de 40 % de l’ens
 La construction des plans de sécurité routière, fondée sur la causalité des accidents graves, explique en grande partie ces choix. Le fait que les études de causalité n’identifient pas les facteurs impliqués dans la gravité des accidents indépendamment de leurs causes immédiates contribue à valoriser les facteurs telles que la vitesse au détriment d’autres facteurs (par exemple les obstacles latéraux) qui interviennent peu dans les causes d’accident mais sont essentiels dans la gravité de leurs conséquences (42 % des usagers de véhicules ont été tués après un choc contre obstacle fixe en 2018 en France, chiffre constant sur la période 2008-2019).
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -906,7 +850,6 @@ Le regroupement des leviers d’actions par thèmes met également en valeur les
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 9 : nombre de mesures par groupe de leviers d’action
 
@@ -919,7 +862,6 @@ Cette ligne est constante sur la période. La lutte contre les comportements dan
 La faible part prise par la formation (19 % des mesures en 2006, mais moins de 5 % dans les différents plans à compter de 2010) peut être expliquée par le fait que les principes de l’éducation à la sécurité routière, toujours d’actualité, ont été définis au début des années 2000, en dehors de la période étudiée.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -939,7 +881,6 @@ La mise en œuvre de la politique de sécurité routière ne fait pas l’objet 
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les autres actions prioritaires affichent des taux de réalisation voisins de 60 % (comportements [59 %], approche géographique [61 %], permis de conduire [62 %] parmi les principales priorités. Au sein des leviers d’action, les écarts sont plus importants et varient entre un taux de mise en œuvre supérieur à 71 % pour la production de nouvelles normes et de 28 % pour les actions de prévention.
 
@@ -956,7 +897,6 @@ Avec le premier Gouvernement Ayrault en mai 2012, le ministre de l’intérieur 
 [^35]: 35 Loi n° 2002-1094 du 29 août 2002. 36 Décret n° 2017-1071 du 24 mai 2017.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -984,21 +924,18 @@ La gestion des infrastructures routières a été majoritairement confiée aux d
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 6 : répartition du réseau routier par gestionnaires
 
 <!-- tableau id=p058-t319 pages=58 -->
-Tableau n° 6 : répartition du réseau routier par gestionnaires
+- **Titre** : Tableau n° 6 : répartition du réseau routier par gestionnaires
 
 | Type de réseau routier | Gestion du réseau | Nombre de kilomètre |
 | --- | --- | --- |
 | National | État, via les directions interdépartementales des routes (DIR) Concessionnaires | 12 000 km 8 000 km |
 | › Départemental | 101 départements | 377 000 km |
 | ›› Communal et intercommunal | 1 200 intercommunalités et plus de 30 000 communes | 673 000 km |
-<!-- /tableau -->
 
-Source : observatoire du réseau routier, 2019
+- **Source** : observatoire du réseau routier, 2019
+<!-- /tableau -->
 
 #### B - La loi de 2004 ne s’est pas accompagnée des procédures de compte rendu nécessaires
 
@@ -1007,7 +944,6 @@ Tout en étendant considérablement le périmètre des compétences des départe
 [^38]: 38 Cour des comptes La route Centre Europe Atlantique, référé, 29 mai 2018. 39 Loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -1027,14 +963,12 @@ Pour traiter la problématique spécifique des infrastructures routières, les p
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Pour encourager une coopération entre tous les gestionnaires de routes, la décision a été prise par ailleurs, en janvier 2015, de créer un « observatoire national de la route ». Rapprochant dans un partenariat complexe l’État, les départements et les intercommunalités volontaires, les industriels et entrepreneurs de la route et l’institut des routes, des rues et des infrastructures de la mobilité (IDRRIM), cet organisme a pour mission, d’une part, de partager l’expertise disponible sur la gestion économe des réseaux routiers et, d’autre part, d’objectiver l’état des réseaux routiers. Il contribue à l’objectif de sécurité routière, mais sa gouvernance illustre les limites de l’intervention de l’État sur les infrastructures routières.
 
 De leur côté, la DSR et son observatoire national interministériel de la sécurité routière (ONISR) en sont réduits à proposer des actions d’animation à un réseau de correspondants que les conseils départementaux et les agglomérations et métropoles sont libres de désigner ou non. Après la décentralisation de 2004, les départements ont reçu, contre paiement, une licence du logiciel d’analyse des accidents Concerto, qui devait leur permettre de mettre en place leurs propres observatoires, avec l’appui gratuit des centres d’études techniques de l’équipement (CETE, devenus CEREMA). Selon le CEREMA, tous n’ayant pas saisi cette opportunité, la coopération avec l’État a été inégale. Le département des Bouches-du-Rhône, de son côté, précise que « le déploiement du logiciel n’a pas pu se faire, car il était incompatible avec les mises à jour et les évolutions de nos système informatiques ». À partir de 2016, l’ONISR, avec l’appui du CEREMA, a relancé une dynamique de réseau, mais il peine à fédérer plus de 25 départements autour de lui. Avec les agglomérations, les liens sont mieux établis : une quinzaine d’entre elles participent, par exemple, aux trois journées d’études organisées chaque année à leur intention par le CEREMA, en partenariat avec l’ONISR.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -1054,7 +988,6 @@ Les pouvoirs publics ne sont pas absents de cette dynamique industrielle, qu’i
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’action de l’État passe aussi par le soutien financier qu’il apporte à Euro-NCAP, association de droit belge qui évalue et compare chaque année les performances d’une quarantaine de modèles produits en Europe, en ayant recours à une cotation à étoiles. Ces tests consuméristes entretiennent une concurrence vive, encourageant le « mieux-disant sécuritaire ». Les constructeurs sont d’autant plus incités à s’adapter aux standards de sécurité les plus élevés ainsi identifiés que les réglementations nationales applicables aux véhicules, transposant des normes européennes, rendent en général obligatoires les meilleures pratiques du marché, quelques années après leur prise en compte dans les tests d’Euro-NCAP. Ainsi ont été imposés, dès 2018, le contrôle électronique de stabilité (Electronic Stability Control, ESC), et, pour les poids lourds et les autocars, les systèmes d’alerte en cas de déviation de trajectoire, qui étaient déjà utilisés comme référence par Euro-NCAP. Le Règlement général n° 2019/2144 de l’Union européenne sur la sécurité des véhicules et sur la sécurité des piétons rend désormais obligatoire, d’une part, un large éventail d’équipements standards pour différents types de véhicules, et, d’autre part, de nouveaux dispositifs de sécurité rendus possibles par le progrès technologique, selon un calendrier échelonné commençant le 6 juillet 2022.
 
@@ -1063,7 +996,6 @@ L’action de l’État passe aussi par le soutien financier qu’il apporte à 
 Les gains susceptibles d’être apportés à la sécurité routière par le progrès technique, en dehors du cas de deux-roues motorisés, sont attendus aujourd’hui d’un processus continu d’automation de la conduite, qui passe par le perfectionnement et la multiplication des dispositifs automatisés d’assistance, communément appelés Advanced Driver Assistance System (ADAS). Ces dispositifs n’abolissent pas l’intervention du conducteur, mais ils la rendent plus facile et plus sûre. Le plus connu des ADAS est le
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -1081,7 +1013,6 @@ Il est encore tôt pour mesurer tous les effets sur la sécurité routière de c
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 #### C - La contribution de l’État au développement du véhicule autonome se concentre sur les adaptations réglementaires nécessaires à son expérimentation
 
@@ -1094,7 +1025,6 @@ Dans l’immédiat, le but poursuivi par les pouvoirs publics est de créer un c
 Début 2021, l’essor du véhicule autonome semble plus lent qu’envisagé auparavant, dans un contexte où sa capacité à l’amélioration de la sécurité routière est davantage débattue. Le défi industriel majeur de la transition énergétique rend par ailleurs moins prioritaires pour les constructeurs les projets de développement de véhicules autonomes.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UNE POLITIQUE DÉFINIE DANS LES ANNÉES 2000, CENTRÉE SUR LES COMPORTEMENTS DES USAGERS
 
@@ -1116,7 +1046,6 @@ Le centrage de la politique de sécurité routière sur le comportement des usag
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 À la fin des années 2010, la politique menée continue d’appliquer les principes définis avec pertinence quinze ans auparavant, qui, privilégient l’action sur les comportements par le recours à la norme, dont l’efficacité est vérifiée et le coût modéré. Tel est l’axe central des plans de sécurité routière adoptés depuis 2006, au-delà de la diversité des domaines d’action qu’ils abordent. Il n’est pas surprenant, dans ce contexte, que le ministère de l’intérieur ait acquis progressivement un rôle central dans le pilotage de la politique de sécurité routière.
 
@@ -1127,7 +1056,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 \2. dans les mesures et les moyens des plans de sécurité routière, maintenir le soutien apporté par les pouvoirs publics au développement de l’assistance automatisée à la conduite (DSR, DGE, SGPI).
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Chapitre II
 
@@ -1143,7 +1071,6 @@ Concentrée historiquement sur des objectifs ambitieux de diminution du nombre d
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 #### A - Les objectifs sont focalisés historiquement sur la diminution du nombre des tués
 
@@ -1162,7 +1089,6 @@ Le plan de sécurité routière de 2008 avait défini des objectifs concernant d
 La persistance des difficultés spécifiques de ces populations et l’évolution préoccupante des accidents subis par les piétons, les cyclistes et les personnes âgées ont conduit à introduire, dans les plans de 2015 et 2018, des objectifs relatifs aux « usagers vulnérables ». Non chiffrés, ils demeurent généraux : « protéger les plus vulnérables » (plans des 26 janvier et 23 octobre 2015), « protéger tous les usagers de la route » (plan du 9 janvier 2018).
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1180,7 +1106,6 @@ Une recherche engagée récemment semble prometteuse. Elle vise à extraire auto
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’enjeu de la connaissance des conséquences des accidents de la route au-delà de la mortalité est important. Selon les données partielles disponibles, le nombre de blessés graves était estimé en France en 2016 à 25 000, ce qui correspond à un ratio de sept blessés graves pour un tué, qui est supérieur à la moyenne européenne de cinq blessés graves pour une personne tuée. Par ailleurs, selon les données de l’ONISR, 1 % des blessés garderont des séquelles graves et 34 % des séquelles mineures ou modérées. Ce dernier chiffre est vraisemblablement sous-estimé, compte tenu de la difficulté de mesurer la part des séquelles « invisibles » (troubles psycho-affectifs et émotionnel notamment).
 
@@ -1195,7 +1120,6 @@ La France n’est naturellement pas le seul pays développé à considérer la d
 L’Allemagne a ainsi construit un « programme de sécurité du trafic » couvrant la période 2011-2020, segmenté en trois axes : hommes, infrastructures, techniques automobiles. Son objectif fédérateur est de faire décroître la mortalité de 40 %. De même, les Pays-Bas, dans leur plan stratégique de sécurité routière révisé pour la période 2008-2020, affichent l’objectif de faire passer le nombre de morts de 750 en 2008 à 500 en 2020. L’Espagne, quant à elle, a fait du nombre des tués par million d’habitants le premier indicateur de performance de son plan de sécurité routière 2010-2020, et lui a affecté une valeur cible de 37. La Suède a retenu un objectif de 220 morts en 2020, contre 260 en 2010, repoussant la diminution de 50 % à 2030, dans un souci de réalisme. Au Royaume-Uni, le plan stratégique de 2015 ne définit pas d’objectif chiffré, mais fait référence au nombre de morts par million d’habitants, critère selon lequel le Royaume-Uni (28 en 2019) se situe au deuxième rang de l’Union européenne, derrière la Suède (22).
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1215,7 +1139,6 @@ On observe une forte diminution des décès entre 2008 et 201346, année où le 
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 10 : évolution du nombre de morts par million d’habitants en Europe et en France (2008-2019)
 
@@ -1224,7 +1147,6 @@ Source : Cour des comptes, d’après données Européen Transports
 [^47]: 47 La Cour a conservé le Royaume-Uni dans les analyses statistiques concernant l’Union européenne sur la période 2008-2019. Les résultats et comparaison effectués par l’ONISR excluent dès 2019 le Royaume-Uni des pays de l’Union européenne, ce qui explique une position relative plus favorable de la France.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1242,7 +1164,6 @@ Le graphique ci-dessous montre que les deux pays (Espagne et Luxembourg) qui ava
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 12 : évolution du nombre de morts par million d’habitants – comparaison entre la France et les pays similaires
 
@@ -1253,7 +1174,6 @@ Dans ces conditions la France, contrairement à l’Espagne et au Luxembourg, n�
 [^49]: 49 Il s’agit d’une heuristique d’apprentissage non supervisée dite k-moyennes. Cf. Hartigan, J. A. and Wong, M. A. (1979). Algorithm AS 136: A K-means clustering algorithm. Applied Statistics, 28, pp. 100–108. 50 Les données utilisées, pour le nombre de morts par pays, provient du rapport précité de l’ETSC Ranking EU progress on road safety, 14th Road Safety Performance Index Report, juin 2020. Le nombre d’habitants par pays est la chronique de la population moyenne par État européen disponible sur EUROSTAT. Le nombre de trois clusters est optimal, ce qui a été vérifié en appliquant la méthode du « coude », voir Joshi K D and Nalwade P S 2013 Modified K-Means for Better Initial Cluster Centres. International Journal of Computer Science and Mobile Computing II 7 p. 2.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1271,7 +1191,6 @@ Ce constat rappelle que les politiques des pays membres de l’Union se rapproch
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ##### 2 - Des évolutions préoccupantes pour certaines catégories
 
@@ -1288,7 +1207,6 @@ Ces résultats sont insuffisants pour atteindre les objectifs que la France s’
 [^52]: 52 Plan Vélo et mobilités actives, présenté le 14 septembre 2018 par le Premier ministre. 53 Est appelée moto lourde une motocyclette ou un scooter de plus de 125cm3. 54 ONISR, La sécurité routière en France – bilan 2018 , p. 68.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1298,10 +1216,8 @@ l’objectif était une réduction de 50 %. L’objectif de réduire par trois l
 
 L’évolution de l’accidentalité des piétons, favorable, est cependant en retrait par rapport l’évolution moyenne française tous moyens de transports confondus. Enfin, deux populations sont à risque en fonction de l’âge : les jeunes de 19 à 24 ans, qui représentent 17 % de la mortalité routière en 2019, soit plus de deux fois plus que leur part dans la population (8 %) ; les seniors, catégorie dans laquelle le nombre de personnes décédées augmente fortement, à rebours de l’évolution générale. Ceux-ci représentent 26 % des personnes tuées en 2019 alors qu’ils constituent 20 % de la population. Ils sont surreprésentés dans la mortalité des cyclistes et des piétons.
 
-###### Tableau n° 7 : résultats de sécurité routière par catégorie d’usagers
-
 <!-- tableau id=p077-t381 pages=77 -->
-Tableau n° 7 : résultats de sécurité routière par catégorie d’usagers
+- **Titre** : Tableau n° 7 : résultats de sécurité routière par catégorie d’usagers
 
 |  |  | 2008 | 2013 | 2017 | 2018 | 2019 | 2008-2019 | 2008-2013 | 2013-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1311,9 +1227,9 @@ Tableau n° 7 : résultats de sécurité routière par catégorie d’usagers
 |  | Morts | 886 | 790 | 786 | 760 | 749 | -30% | -27,30% | -3,80% |
 | › Piétons | Hospit | 5 039 | 4 199 | 4 439 | ND | ND | -12% | -6,70% | -11,90% |
 |  | Morts | 548 | 465 | 484 | 470 | 483 | -11,90% | -5,10% | \+3,90% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ONISR France métropolitaine- BAAC 2008-2019
+- **Source** : Cour des comptes d’après ONISR France métropolitaine- BAAC 2008-2019
+<!-- /tableau -->
 
 b) Une mortalité masculine supérieure à celle des femmes
 
@@ -1321,7 +1237,6 @@ En 2018 comme en 2008, plus des trois quarts des décès sur les routes concerne
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 c) Une évolution du nombre de blessés hospitalisés inquiétante
 
@@ -1329,17 +1244,15 @@ sur la période la plus récente
 
 En France, l’analyse longitudinale du nombre de blessés graves n’est possible qu’à partir des données sur le nombre d’hospitalisation, dont l’analyse a été interrompue en 2018 dans les bilans de l’ONISR. Sur ce seul critère, on constate une diminution de 19 % du nombre de personnes hospitalisées entre 2008 et 2017, proche de celle du nombre de décès, mais une augmentation de près de 15 % entre 2013 et 2017. Malgré l’imperfection de l’indicateur, l’évolution de ces dernières années est préoccupante.
 
-###### Tableau n° 8 : nombre de blessés et évolution en France sur la période 2008-2017
-
 <!-- tableau id=p078-t364 pages=78 -->
-Tableau n° 8 : nombre de blessés et évolution en France sur la période 2008-2017
+- **Titre** : Tableau n° 8 : nombre de blessés et évolution en France sur la période 2008-2017
 
 |  | 2008 | 2010 | 2013 | 2017 | 2008-2017 | 2008-2013 | 2013-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Blessés hospitalisés | 36 179 | 30 390 | 25 732 | 29 413 | -18,70% | -28,80% | \+14,80% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données ONISR France métropolitaine
+- **Source** : Cour des comptes à partir des données ONISR France métropolitaine
+<!-- /tableau -->
 
 #### C - Les différences de résultats entre départements demeurent largement inexpliquées
 
@@ -1348,7 +1261,6 @@ En 2006, le constat de l’hétérogénéité des résultats avait conduit la DS
 [^55]: 55 Les départements sont représentés sur le schéma par leur numéro (1 pour l’Ain, par exemple).
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1364,7 +1276,6 @@ Ce schéma, qui montre la diversité des situations départementales, suggère q
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Afin de tenir compte de l’impact des caractéristiques différentes des départements sur le plan géographique, socioéconomique et des modes de déplacements, la DSR a défini des familles de départements, revues en 2017. Ces départements ont été classés selon 68 critères de nature économique, populationnelle, géographique, qui intègrent également des données sur le parc de véhicules, le linéaire routier et le débit moyen.
 
@@ -1372,10 +1283,8 @@ Parmi les sept classes de départements ainsi définies, des études spécifique
 
 Au sein de la classe 1, la comparaison entre les Ardennes et l’Eure montre des écarts importants, du simple au double pour les blessés, quelle que soit la gravité, et de plus du double pour les accidents mortels. Au sein de la classe 2, la comparaison entre l’Yonne et la Charente montre des écarts moindres, allant cependant de + 40 % pour le taux de personnes hospitalisées à + 81 %, si l’on considère l’ensemble des personnes blessées. Les différences sont très significatives au sein de la classe 7, allant du simple au triple pour le nombre d’accidents corporels ou le nombre de blessés.
 
-###### Tableau n° 9 : résultats de sécurité routière entre deux départements des classes 1, 2 et 3
-
 <!-- tableau id=p080-t473 pages=80 -->
-Tableau n° 9 : résultats de sécurité routière entre deux départements des classes 1, 2 et 3
+- **Titre** : Tableau n° 9 : résultats de sécurité routière entre deux départements des classes 1, 2 et 3
 
 |  |  | Acc Corp | Acc mortel | Tués | Bléssés hosp. | Tous bléssés | Morts par million d'habitants |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1388,12 +1297,11 @@ Tableau n° 9 : résultats de sécurité routière entre deux départements des 
 |  | Gironde | 1 116 | 68 | 73 | 537 | 1 529 | 49,9 |
 | › Classe 7 | % suppl. | 331 | 64 | 73 | 306 | 338 | 30 |
 |  | Bouches du Rhône | 3 841 | 112 | 122 | 1 644 | 5 180 | 63,7 |
+
+- **Source** : Cour des comptes, à partir des données ONIRS
 <!-- /tableau -->
 
-Source : Cour des comptes, à partir des données ONIRS
-
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1407,19 +1315,17 @@ L’analyse de l’évolution des causes d’accidents mesurées sur la période
 
 Selon les bilans annuels de l’ONISR, on observe une grande stabilité sur la période 2012-201856 dans les responsabilités attribuées aux différents facteurs dans les accidents mortels.
 
-###### Tableau n° 10 : part des facteurs impliqués dans les accidents mortels sur la période 2012-2018
-
 <!-- tableau id=p081-t445 pages=81 -->
-Tableau n° 10 : part des facteurs impliqués dans les accidents mortels sur la période 2012-2018
+- **Titre** : Tableau n° 10 : part des facteurs impliqués dans les accidents mortels sur la période 2012-2018
 
 | % | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vitesse | 25 | 25 | 26 | 32 | 31 | 30 | 29 |
 | Alcool | 20 | 20 | 19 | 21 | 19 | 20 | 19 |
 | Stupéfiant | 4 | 4 | 5 | 9 | 9 | 9 | 9 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données ONISR
+- **Source** : Cour des comptes à partir des données ONISR
+<!-- /tableau -->
 
 Les données ne permettent pas d’effectuer une analyse similaire sur les accidents corporels, l’indicateur « vitesse » ayant été retiré des bulletins d’analyse des accidents de la circulation (BAAC) dans les années 2000, au vu du constat des progrès accomplis grâce au déploiement des radars. Il a été réintégré par le guide méthodologique paru en 2018.
 
@@ -1429,12 +1335,9 @@ Les données BAAC sont par contre disponibles pour les facteurs alcool et stupé
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 11 : évolution des résultats de sécurité routière par type de causes (2008-2018)
 
 <!-- tableau id=p082-t291 pages=82 -->
-Tableau n° 11 : évolution des résultats de sécurité routière par type de causes (2008-2018)
+- **Titre** : Tableau n° 11 : évolution des résultats de sécurité routière par type de causes (2008-2018)
 
 |  |  | 2008 | 2018 | Évolution |
 | --- | --- | --- | --- | --- |
@@ -1455,7 +1358,6 @@ Le contrôle sanction automatisé a connu de nombreuses évolutions, qu’il s�
 La politique de contrôle automatisé a permis d’alléger l’activité des forces de sécurité intérieure. Appelées sur d’autres priorités, celles-ci ont diminué de manière importante leurs moyens affectés à la sécurité routière, une tendance qu’il est nécessaire d’inverser.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1481,7 +1383,6 @@ La décision de confier à des sociétés privées la conduite de véhicules con
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Le type d’infractions susceptibles d’être verbalisées de manière automatisée a été étendu, en 2016, 2018 puis en 2019. Il est désormais légalement possible de relever 12 catégories d’infractions de sécurité routière59 de manière automatisée. Cependant, le déploiement des radars nécessaire pour la verbalisation de ces infractions a connu des reports dès 2016 compte tenu de difficultés techniques touchant les équipements et leur installation, puis de la dégradation des radars en 2018 et 2019. Début 2021, la verbalisation automatisée des nouvelles infractions (téléphone tenu en main, franchissement de ligne continue…) n’est pas mise en œuvre.
 
@@ -1496,7 +1397,6 @@ Jusqu’en 2011, l’implantation d’un radar faisait l’objet d’une informa
 [^59]: 59 Le non-respect des signalisation imposant l’arrêt (feu rouge, stop.. ) ; le non-respect des vitesses maximales autorisées ; le non-respect des distances de sécurité entre véhicules ; l’usage non conforme des voies et des chaussées réservées à certaines catégories de véhicules ; le défaut de port de la ceinture de sécurité ; l’usage du téléphone portable tenu en main ; la circulation, l’arrêt, et le stationnement sur les bandes d’arrêt d’urgence ; le chevauchement et le franchissement des lignes continues ; le non-respect des règles de dépassement ; le non-respect des sas vélos ; le défaut de port du casque à deux-roues motorisé ; le délit de défaut d’assurance.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1520,7 +1420,6 @@ La politique nationale de contrôle ne comporte pas de position affirmée sur l�
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Selon une étude du CEREMA62, les effets sur la vitesse sont réels aux abords des radars pédagogiques, dès lors que la politique est dynamique et que le dispositif change de lieu d’implantation régulièrement : la réduction des infractions va jusqu’à 50 % et la part des conducteurs en infraction diminue de 4 % à 30 % selon les lieux. Ce dispositif est bien accepté. « Selon des études menées aux États-Unis, (…) [les usagers] sont 95 % à déclarer qu'ils baisseraient leur vitesse s'ils rencontraient un radar pédagogique indiquant qu'ils sont au-dessus de la limite autorisée ». Selon une étude effectuée par la métropole de Grenoble, qui a un usage important de ces dispositifs, l’implantation d’un radar pédagogique sur un axe dont la vitesse limite est 30 km/h fait, dans un premier temps, sensiblement baisser les vitesses pratiquées. Le respect de la vitesse limite autorisée diminue légèrement au fil du temps, tout en restant en deçà de la situation initiale.
 
@@ -1537,7 +1436,6 @@ Les contrôles confiés aux seules FSI ont également connu des évolutions maje
 [^62]: 62 CEREMA, Fiche n°30 Les radars pédagogiques en milieu urbain – Savoirs de base en sécurité routière, Collection L’essentiel, mise à jour en novembre 2014.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1557,7 +1455,6 @@ Au cours de la période étudiée, la disponibilité des équipes des FSI consac
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Dans ces conditions, l’activité consacrée à la sécurité routière s’est-elle dégradée, ou s’est-elle redéployée à la faveur de l’évolution technique et juridique ?
 
@@ -1570,7 +1467,6 @@ La diffusion régulière d’instructions par la DGGN et les directions de la po
 [^66]: 66 Hors préfecture de police de Paris qui a indiqué ne pas être en mesure d’apporter ces données. 67 Dans la DCCRS, le ratio du nombre infractions relevées par agent est passé de 186 en 2008 à 252 en 2018, en progression de 35 %. 68 Les données sur les stupéfiants attestent des améliorations apportées par les évolutions techniques mais sont peu signifiantes dans une comparaison d’activité entre 2008 et 2018. 69 Le taux de positivité n’a pas varié sur la période. 70 Hors préfecture de police de Paris.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1588,7 +1484,6 @@ En France, la diminution de la présence des forces de sécurité intérieure su
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 De leur côté, les polices municipales contribuent de plus en plus à la sécurité routière, tendance amplifiée par la loi de modernisation de la justice du XXIe siècle71. Désormais les réunions d’échange prévues par les conventions de coordination devront « systématiquement » faire « un état des résultats enregistrés en matière de sécurité routière ».
 
@@ -1605,7 +1500,6 @@ La localisation des radars est un sujet de critiques et de méfiance récurrente
 [^71]: 71 Loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle. 72 Cognac, Angoulême notamment. 73 Décision n° 2011-625 DC du Conseil constitutionnel du 10 mars 2011. 74 ORSI Évaluation des politiques de sécurité routière Enquête sur le rapport à la règle chez les automobilistes - IFFSTAR, département AME, CEREMA Ouest, département mobilité et infrastructures, 13 décembre 2018.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1623,7 +1517,6 @@ Il reste néanmoins que les collectivités territoriales pourraient être mieux 
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ##### 2 - Des verbalisations inégales selon les catégories de véhicules
 
@@ -1631,22 +1524,19 @@ Le contrôle sanction par radar a considérablement amélioré le taux de transf
 
 Dans le contexte de destruction des radars lié à des actions de vandalisme, ce taux de transformation a été abaissé à 66,5 % en 2018 et 65,1 % en 2019, annulant les efforts de redressement effectués par l’ANTAI en 2017.
 
-###### Tableau n° 12 : ratio ACO/MIF (2011-2019)
-
 <!-- tableau id=p092-t495 pages=92 -->
-Tableau n° 12 : ratio ACO/MIF (2011-2019)
+- **Titre** : Tableau n° 12 : ratio ACO/MIF (2011-2019)
 
 |  | 2011 | 2013 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Ratio ACO/MIF plaques françaises (Vitesse uniquement) | 68,5% | 76,5% | 75,8% | 66,5% | 65,1% |
-<!-- /tableau -->
 
-Source : ANTAI-DAC
+- **Source** : ANTAI-DAC
+<!-- /tableau -->
 
 [^75]: 75 Le taux de paiement au stade de l’amende forfaitaire (incluant la France et les pays étrangers partenaires et non partenaires) pour le contrôle automatisé est en diminution. Il s’élève à 74,8 % sur la période juillet 2018 – juin 2019, 76,1 % sur la période juillet 2017 – juin 2018 et 77,7 % sur la période juillet 2016 – juin 2017. Il est également en diminution pour l’amende forfaitaire majorée, puisque ce taux s’élève à 25,8 % pour la période juillet 2017 – juin 2018, en baisse de 3,7 points par rapport à la période juillet 2016 – juin 2017 (29,5 %).
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1666,12 +1556,9 @@ La puissance de contrôle apportée par le contrôle sanction automatisé a fait
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 13 : évolution du nombre d’infractions contraventionnelles (en millions) de 2008 à 2017
 
 <!-- tableau id=p094-t210 pages=94 -->
-Tableau n° 13 : évolution du nombre d’infractions contraventionnelles (en millions) de 2008 à 2017
+- **Titre** : Tableau n° 13 : évolution du nombre d’infractions contraventionnelles (en millions) de 2008 à 2017
 
 |  | 2008 | 2017 | Évolution (%) |
 | --- | --- | --- | --- |
@@ -1684,9 +1571,9 @@ Tableau n° 13 : évolution du nombre d’infractions contraventionnelles (en mi
 | › Alcool | 0.1 | 0.08 | -20% |
 | › Autres | 0.34 | 0.13 | -62% |
 | Total | 13.59 | 21.32 | 57% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ONISR
+- **Source** : Cour des comptes d’après données ONISR
+<!-- /tableau -->
 
 Or, si la vitesse excessive est la première cause de mortalité, l’alcool est une des causes dans 19 % des cas et 30 % des décès interviennent alors qu’au moins une des parties impliquées avait un taux d’alcool supérieur taux légal. L’usage de stupéfiants est une des causes dans 9 % des cas, mais 23 % des décès routiers interviennent lors d’un accident impliquant au moins un conducteur testé positif. Au total, 43,5 % des décès interviennent dans un accident avec au moins un conducteur sous influence d’alcool ou de stupéfiants79.
 
@@ -1695,7 +1582,6 @@ Or, si la vitesse excessive est la première cause de mortalité, l’alcool est
 [^79]: 79 ONISR, La sécurité routière en France, bilan de l’accidentalité 2018, p.7.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1715,7 +1601,6 @@ Ainsi, à propos de la lutte contre la conduite en état d’ivresse, par exempl
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Cette pression du court terme peut conduire retenir des mesures à forte portée symbolique, dont le réalisme n’est pas toujours assuré. Ainsi la décision d’imposer la présence d’éthylotest dans les véhicules a été annulée par le plan de 2018. La politique en faveur de la diminution de la mortalité des deux-roues motorisés a également subi des à-coups, faute d’une préparation suffisante avec les principaux intéressés : alors que le plan 2011 prévoyait trois mesures80 en faveur de la sécurité des deux-roues motorisés, l’une d’entre elle a été définitivement abandonnée, compte tenu de l’opposition suscitée et les deux autres, un temps écartées, ont été reprises en 2015.
 
@@ -1730,7 +1615,6 @@ La mesure de l’abaissement à 80 km/h de la vitesse maximale autorisée (VMA) 
 [^80]: 80 Formation obligatoire pour les motards ayant arrêté de conduire un deux-roues pendant plus de cinq ans, port d’un équipement retro-réfléchissant, augmentation de la taille des plaques d’immatriculation. 81 Cf. Point 3.1 de la Proposition d’une stratégie pour diviser par deux le nombre de personnes tuées ou blessées gravement d’ici 2020 présentée par le comité des experts à la séance plénière du CNSR du 29 novembre 2013.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1744,7 +1628,6 @@ Dès son annonce par le Premier ministre, la mesure devint un des étendards du 
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Cette situation conduisit le Gouvernement à assouplir la mesure dans le cadre de la loi LOM, en laissant aux gestionnaires de voirie la possibilité de revenir à 90 km/h. Selon certaines sources, dont le CEREMA et la presse locale, sur les 400 000 km de voies concernées, environ 15 000 km seraient revenus à 90 km/h et concerneraient moins d’une trentaine de départements. Une consolidation de ces chiffres était attendue pour la fin de l’année 2020.
 
@@ -1757,7 +1640,6 @@ La capacité à donner un sens à la politique publique, fondé sur des valeurs 
 [^83]: 83 CEREMA, Abaissement de la vitesse maximale autorisée à 80 km/h, rapport final d’évaluation, 1er juillet 2020. 84 Notamment : étude CEREMA-IFFSTARR déjà citée.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1783,7 +1665,6 @@ Des enjeux facultatifs, susceptibles d’être retenus au niveau départemental 
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Si la démarche des DGO est formellement mise en œuvre, elle se heurte à de réelles difficultés.
 
@@ -1796,7 +1677,6 @@ Source : Cour des comptes d’après DGO 2008-2018 – Stup : stupéfiants ; RRP
 Les échanges menés par la Cour dans les départements étudiés ont montré que les grandes étapes de la méthode d’élaboration proposée par les circulaires (analyse statistique, réunion de groupes de travail notamment) étaient respectées, mais qu’au-delà du moment fécond de son élaboration, le DGO ne restait pas un document suffisamment vivant, susceptible de guider l’action des acteurs durant cinq ans.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1816,7 +1696,6 @@ La DSR n’a disposé de données relatives à la mise en œuvre des plans de s�
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Pour les besoins de l’analyse, la Cour a considéré que toute mesure ayant fait l’objet des textes prévus avait été mise en œuvre, ce qui conduit à en maximiser le taux d’application. Selon son étude, 58 % des 307 mesures ont été mises en œuvre, 15 % ont été partiellement mises en œuvre et 25 % ne l’ont pas été. La mise en œuvre de quelques mesures n’a pu être évaluée. Les plans de 2006 et 2008 sont ceux dont le taux de mise en œuvre est le plus élevé (respectivement 75 % et 76 %), tandis que le plan de 2011 a rencontré de grandes difficultés d’application (43 % de mesures mises en œuvre plus de huit ans après son adoption). Les plans les plus récents de 2015 et 2018 présentent des taux de mise en œuvre de 54 % et 48 %. Cependant, si on prend en compte les mesures partiellement mises en œuvre, ces taux atteignent 73 % et 78 %. Le plan de 2018 a été particulièrement dépendant de la loi LOM, adoptée fin 201986 et certains textes d’application sont en cours de mise au point.
 
@@ -1827,7 +1706,6 @@ L’analyse de la Cour montre qu’il était nécessaire de mieux préparer cert
 [^85]: 85 Décret n° 2012-537 du 20 avril 2012. 86 Loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités (LOM).
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1847,7 +1725,6 @@ En revanche, l’axe relatif à « la lutte contre le non-respect du code de la 
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 La réactivation en 2016, après trois années de sommeil, de l’observatoire des comportements, créé en 2010 au sein de l’ONISR, est susceptible de permettre de mesurer plus efficacement l’impact de mesures concernant, par exemple, les distracteurs.
 
@@ -1860,7 +1737,6 @@ Entre 2012 et 2014, 50 % des lycées ont organisé, pour une partie de leurs él
 La Cour a recensé, parmi les mesures mises en œuvre, celles faisant l’objet d’un suivi et dont l’impact était mesurable. Sur les 198 mesures ainsi définies, 61 % font l’objet d’un suivi, mais seules 81 mesures – la moitié – font l’objet d’un suivi permettant d’en mesurer le résultat.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1882,12 +1758,9 @@ Les résultats présentés ci-dessous sont donc partiels, puisqu’ils concernen
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 14 : évaluation de l’impact de 71 mesures des plans de sécurité routière (2006-2018)
 
 <!-- tableau id=p106-t210 pages=106 -->
-Tableau n° 14 : évaluation de l’impact de 71 mesures des plans de sécurité routière (2006-2018)
+- **Titre** : Tableau n° 14 : évaluation de l’impact de 71 mesures des plans de sécurité routière (2006-2018)
 
 |  | 2006 | 2008 | 2009 | 2010 | 2011 | 2015 | 2018 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1895,9 +1768,9 @@ Tableau n° 14 : évaluation de l’impact de 71 mesures des plans de sécurité
 | Bon | 7 | 8 | 10 | 7 | 1 | 11 | 3 | 47 |
 | Partiellement bon | 1 | 3 | 2 | 2 | 0 | 4 | 1 | 13 |
 | Total | 9 | 12 | 13 | 9 | 2 | 21 | 5 | 71 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Parmi les mesures qui enregistrent de bons résultats, on peut noter la réduction des inégalités de traitement entre contrevenants français et étrangers, la plupart des campagnes de communication évaluées, la mise en œuvre de tests salivaires pour le contrôle des stupéfiants, les mesures relatives au contrôle sanction automatique, l’ouverture de l’examen du permis aux candidats de 17 ans et demi.
 
@@ -1908,7 +1781,6 @@ L’analyse des mesures cotées avec un mauvais résultat met en lumière les li
 Cette étude montre que les mesures qui sont anticipées et dont le périmètre est suffisamment précis pour faire l’objet d’une mise en œuvre effective et d’une évaluation d’impact ont globalement des résultats positifs. Elle montre également l’intérêt qu’il y aurait à resserrer les plans sur ces mesures et à supprimer les mesures les moins opérationnelles.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1928,29 +1800,25 @@ Dans la note de 2007, l’objectif de réduire le nombre de personnes tuées sur
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les directives les plus contraignantes, bien que non chiffrées sur la période, sont issues des instructions sur les primes accordées aux préfets qui, à compter de 2014, voient leur part variable augmenter dans le total indemnitaire. Un quart de cette part variable repose sur les indicateurs de la sécurité routière. Ces derniers sont définis comme « l’évolution du nombre de morts et de blessés sur les routes en année glissante ». Cette démarche a cependant été abandonnée en 2018, au profit d’une évaluation de chaque préfet (de région et de département) au regard de la mise en œuvre de leurs lettres d'objectifs.
 
 L’analyse des DGO sur la période 2008-2018 montre que très peu de départements ont défini des cibles chiffrées. On constate une diminution du nombre de départements qui fixent des objectifs chiffrés sur la période, parallèle à l’atténuation de l’incitation dans les instructions. En 2008, près de 25 % des départements ont transcrit la cible de moins 8 % de personnes tuées en moyenne sur les routes. Dans les deux DGO suivants, seuls environ 10 % des départements se fixent des objectifs chiffrés en termes de nombre de personnes tuées sur les routes.
 
-###### Tableau n° 15 : chiffrage des objectifs dans les DGO
-
 <!-- tableau id=p108-t500 pages=108 -->
-Tableau n° 15 : chiffrage des objectifs dans les DGO
+- **Titre** : Tableau n° 15 : chiffrage des objectifs dans les DGO
 
 | Présence d’objectifs chiffrés | DGO 2008-2012 | DGO 2013-2017 | DGO 2018-2022 |
 | --- | --- | --- | --- |
 | Oui | 24% | 9% | 11% |
 | › Non | 76% | 91% | 89% |
-<!-- /tableau -->
 
-Source : Cour des comptes-Analyse des DGO 2008-2018
+- **Source** : Cour des comptes-Analyse des DGO 2008-2018
+<!-- /tableau -->
 
 Par ailleurs le nombre d’orientations retenues au service des objectifs est trop élevé pour en permettre le suivi. Les circulaires qui définissent le cadre d’élaboration des DGO décrivent la méthode pour élaborer les orientations d’actions. Celle-ci est très précise et complète en particulier pour le DGO 2018 et son application conduit les départements à retenir un nombre d’orientations très élevé. Si la grande majorité des DGO contenaient moins de 50 orientations d’action sur les deux premières générations, cette tendance s’inverse en 2018 avec près de 40 % des DGO comptant entre 50 et 100 orientations d’action et 18 % en comptant plus de 100.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -1970,7 +1838,6 @@ Depuis une vingtaine d’années, pendant que la politique de sécurité routiè
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Ce changement, contemporain d’un recentrage des politiques publiques sur les déplacements de proximité, a été rendu possible par le haut niveau d’équipement qu’a atteint du territoire national en matière d’autoroutes et de lignes à grande vitesse.
 
@@ -1987,7 +1854,6 @@ En juin 2013, le rapport de commission « Mobilité 21 », accentue encore la pr
 [^91]: 91 Schéma prévu par la loi n° 2009-967 du 3 août 2009 relative à la mise en œuvre du Grenelle de l’environnement.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -2007,7 +1873,6 @@ Dans ce mouvement historique de convergence de la politique de transition écolo
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Le CIADT du 18 décembre 2003 citait, certes, « l’impératif de la sécurité routière ». Il évoquait la baisse historique du nombre de morts et de blessés, sous l’effet du message du Président de la République de juillet 2002 et de la mise en place des radars automatiques. Mais son enjeu, conformément à la tradition planificatrice française, demeure la programmation des investissements à réaliser dans les infrastructures de transport.
 
@@ -2018,7 +1883,6 @@ Le rapport de la commission « Mobilité 21 » de juin 2013, quant à lui, n’a
 À rebours des constats précédents, les Assises de la mobilité de décembre 2017 avaient spécialisé l’un de leur six groupes d’experts sur les « mobilités plus sûres ». La ligne qui se dégageait des travaux de ce groupe était la recommandation d’intégrer davantage la gestion des infrastructures dans la politique de sécurité routière. Des propositions précises avaient été faites pour rapprocher les différents gestionnaires d’infrastructures. La création d’une Agence routière nationale était préconisée, qui serait présidée alternativement par l’État, les départements et les communes, afin de partager la connaissance du réseau et les retours d’expériences, mutualiser les expertises d’accidentalité, ainsi que les standards et les priorités d’entretien et de maintenance.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -2038,7 +1902,6 @@ Ainsi, comme l’écrit à la Cour la directrice du département des déplacemen
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Le directeur général des services de Grenoble Alpes Métropole, de son côté, signale dans une réponse à un questionnaire de la Cour que sa collectivité mène depuis dix années, « une politique globale de sécurité des déplacements (intégrant les enjeux de sécurité de tous les modes de déplacements et de tous les usagers de l'espace public) ». Une compétence particulière en matière de sécurité des déplacements.
 
@@ -2049,7 +1912,6 @@ La prise en compte de la politique de sécurité routière est, quant à elle, a
 [^93]: 93 Lois n° 2010-1563 du 16 décembre 2010 de réforme des collectivités territoriales, n° 2014-58 « MAPTAM » du 27 janvier 2014, et n° 2017-257 du 28 février 2017. La France compte 19 métropoles au statut de droit commun et trois métropoles à statut particulier (Grand Paris, Aix Marseille Provence et Lyon). 94 Art. 1214-3 du code des transports. 95 Article L. 1231-1 du code des transports. 96 Article L. 1111-1 du code des transports. 97 Lois n° 82-1153 du 30 décembre 1982 d’orientation des transports intérieurs (LOTI) et n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (SRU). Article 1214-2 du code des transports.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -2069,7 +1931,6 @@ Au carrefour des problématiques de sécurité et d’écologie s’est dévelop
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Dès 1990, une politique d’abaissement de la vitesse de circulation a été engagée en milieu urbain. Ainsi, la vitesse autorisée a été réduite de 60 km/h à 50 km/h lors des traversées d’agglomérations100. Le même texte donnait aux villes la possibilité de créer des zones limitées à 30 km/h.
 
@@ -2086,7 +1947,6 @@ Le premier résultat de la réflexion été un texte102 prévoyant l’aménagem
 [^100]: 100 Décret no 90-1060 du 29 novembre 1990 modifiant certaines dispositions du code de la route. 101 Délégation à la sécurité routière, brochure La démarche « code de la rue » en France. Premiers résultats, octobre 2008. 102 Décret n° 2008-754 du 30 juillet 2008 portant diverses dispositions de sécurité routière. 103 Article R. 110-2 du code de la route.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -2102,7 +1962,6 @@ Quoi qu’il en soit, le concept de « code de la rue », même s’il ne marque
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2119,7 +1978,6 @@ La doctrine d’emploi du contrôle sanction automatisé doit évoluer dans le s
 L’examen des plans de sécurité routière adoptés au cours de la période étudiée met en évidence le volontarisme qui a continué d’animer la politique. Il montre aussi leur caractère irrégulier et le foisonnement des mesures qu’ils contiennent. L’absence d’un cadre stratégique pluriannuel formalisé se fait sentir. Cela plaide en faveur d’une plus grande hiérarchisation des objectifs et des leviers d’action. Le manque de régularité et de formalisation, dans la définition de la politique nationale contraste avec la programmation quinquennale et le suivi annuel demandés aux territoires et complique les efforts d’évaluation.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 UN MODÈLE QUI DOIT ÉVOLUER
 
@@ -2140,7 +1998,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 \7. définir dans les plans de sécurité routière un plan d'évaluation intégrant la mise en œuvre des mesures et, chaque fois que possible, le suivi de leur impact (DSR).
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Chapitre III
 
@@ -2156,7 +2013,6 @@ L’évolution nécessaire du modèle sur lequel a été conçue, dans les anné
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ## I - La gouvernance de la sécurité routière pourrait mieux associer les parties prenantes
 
@@ -2173,7 +2029,6 @@ Pendant la période prise en compte par la présente enquête, le CISR ne s’es
 [^105]: 105 Décret n° 72-608 du 5 juillet 1972, révisé par le décret n° 75-360 du 15 mai 1975. 106 Décret n° 2020-561 du 12 mai 2020 modifiant le décret n° 75-360 du 15 mai 1975 modifié relatif au comité interministériel de sécurité routière. 107 Le CISR s’est réuni le 13 février 2008, le 13 janvier 2009, le 18 février 2010, le 11 mai 2011, le 2 octobre 2015, le 9 janvier 2018.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2193,7 +2048,6 @@ Enfin, depuis une modification introduite en janvier 2020110, le texte souligne 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Concrètement, la délégation à la sécurité routière (DSR), héritière de la délégation à la circulation et à la sécurité routière (DCSR)111, tire l’essentiel de sa légitimité et de ses moyens, humains, matériels et financiers, du ministère de l’intérieur. Elle s’appuie pour exercer son action sur une équipe de près de 200 personnes ainsi que sur le CEREMA et l’Université Gustave Eiffel. Elle exerce par ailleurs la tutelle de l’agence nationale de traitement automatisé des infractions (ANTAI).
 
@@ -2210,7 +2064,6 @@ Le ministère chargé de l’éducation nationale contribue à la politique de s
 [^111]: 111 C’est le décret n° 2017-667 du 27 avril 2017 qui transforme la DCSR en DSR, après la fermeture, en mai 2016, du centre national d’information routière (CNIR) et des centres régionaux d’information et de coordination routières routière (CRICR).
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2236,7 +2089,6 @@ Dans les territoires, les initiatives des écoles et des EPLE au-delà du contin
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 En Charente, le partenariat entre les chefs d’établissement, les forces de l’ordre et les associations de prévention routière est étroit ; la sécurité routière est fréquemment intégrée dans les actions menées par les comités d’éducation à la santé et à la citoyenneté (CESC) constitués au sein des collèges et des lycées115. Dans l’Yonne, la coopération entre la préfecture de département et les services de l’éducation nationale mériterait d’être développée. Dans les Bouches-du-Rhône, le chargé de mission « sécurité routière » de l’éducation nationale constate une très grande hétérogénéité des pratiques dans les écoles et établissements scolaires, que le ministère explique par la diversité des besoins des populations scolaires.
 
@@ -2249,7 +2101,6 @@ Dans le champ de la sécurité routière, la compétence du ministère de la san
 [^115]: 115 Articles R. 421-46 et 421-47 du code de l’éducation. 116 Selon une étude menée par l’IFSTTAR en collaboration avec le ministère chargé de l’éducation nationale et la délégation à la circulation et la sécurité routière, 68 % des professeurs, à l’école élémentaire, ont offert l’enseignement à la sécurité routière (ESR) à leurs élèves au cours des années scolaires 2016-2017 et 2017-2018, à hauteur de 8 heures par an en moyenne. Source : Qualité de l’attestation scolaire de première éducation à la route (QASPER), Rapport final, novembre 2018, Eduscol. 117 Cf. étude PERLE, citée supra, chapitre II-III-C.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2275,7 +2126,6 @@ Plusieurs responsabilités spécifiques incombent au préfet en matière de séc
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Enfin, la commission consultative des usagers de la route pour la signalisation routière fonctionne de façon diverse selon les territoires. À l’inverse, la commission départementale de sécurité routière est réunie régulièrement, dans l’ensemble des départements visités, essentiellement pour exercer les deux compétences pour lesquelles son avis est resté obligatoire :
 
@@ -2296,7 +2146,6 @@ En réalité, dans l’esprit de beaucoup d’élus départementaux, les rôles 
 [^118]: 118 Article R. 411-10.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2320,7 +2169,6 @@ La composition du CNSR reflète en principe la diversité des parties prenantes 
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 - le collège des gestionnaires de voierie (3 membres) ;
 
@@ -2345,7 +2193,6 @@ Dans le département des Ardennes, les groupes de travail continuent à se réun
 [^120]: 120 Article 8 du décret n° 2016-1511 du 8 novembre 2016 relatif au conseil national de la sécurité routière.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2365,7 +2212,6 @@ L’adhésion à une norme est un processus en trois temps. La norme doit d’ab
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Du point de vue de la politique publique, l’acceptabilité est favorisée par le sens donné aux mesures prises. Le contrôle sera d’autant plus efficace qu’il aura du sens. La sanction financière porte, à elle-seule, peu de sens et c’est la compréhension de la sanction qui permet de modifier durablement le comportement. De la même manière, les mesures emblématiques insérées dans une stratégie globale auront davantage de sens pour l’usager si cette stratégie lui semble équilibrée. Les « groupes de discussion » rassemblés lors de cette évaluation ont montré que les personnes interrogées considéraient plus favorablement une politique décloisonnée et équilibrée entre contrôle, sanction, éducation et prévention.
 
@@ -2378,7 +2224,6 @@ Il existe par ailleurs une ambivalence propre à la politique de sécurité rout
 [^123]: 123 Sondage BVA, Les Français et la sécurité routière, tris à plat, mai 2019.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2396,7 +2241,6 @@ Le rapport à la norme varie d’un pays à l’autre. L’étude cherche à app
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Étude E-survey of Road User’s Attitudes (ESRA) – 2ème vague (2018)
 
@@ -2411,7 +2255,6 @@ Pour ce qui concerne la France, cette étude souligne une plus faible perception
 En dehors des instruments et procédures à leur disposition pour favoriser la concertation avec les parties prenantes, tant au niveau national (CNSR) que local, à travers l’action du préfet de département, la DSR peut agir, pour stimuler l’adhésion à la politique de sécurité routière, en faisant appel à des outils de communication, d’une part, et à des outils d’association et d’engagement, d’autre part.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2427,7 +2270,6 @@ Ces outils d’association ou démarches engageantes pourraient être imaginés 
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 La volonté de la DSR lors du CISR de janvier 2018, de valoriser les comportements exemplaires va également dans ce sens, même si, à ce jour, ses traductions concrètes sont encore en nombre limité125.
 
@@ -2444,7 +2286,6 @@ Dès 1995126, la sécurité routière en Suède a bénéficié de l’adoption, 
 [^125]: 125 Il convient de mentionner toutefois la « Charte des sept engagements pour une route plus sûre » signée par 1 500 chefs d’entreprise, ou encore les « semaines de la sécurité routière au travail » qui ont fêté en 2020 leur 4ème anniversaire. 126 Ce programme a été élaboré par un groupe d’experts relevant du Vågverkeht (administration qui fait partie aujourd’hui du Tafikverket, l’agence suédoise pour les transports), placé sous l’autorité du directeur de la sécurité routière Claes Tingvall. Il a fait l’objet d’un travail partenarial approfondi avec la police, les collectivités locales et les régions, ainsi qu’avec la National Society for Road Safety. Il a été adopté à une large majorité par le Parlement en octobre 1997 et a bénéficié d’un soutien politique fort.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2466,7 +2307,6 @@ Dans l’approche qui fonde le « système sûr », agir sur les causes principa
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’un des principes essentiels du système sûr est celui de la « route pardonnante ». Contrairement à ce que pourrait suggérer le terme « pardonnant », le concept n’est pas associé à une plus grande tolérance des comportements déviants. L’ambition impose que des règles strictes soient posées dans la définition des vitesses maximales autorisées, de la consommation d’alcool ou de stupéfiants et de l’attention au volant. Leur respect est contrôlé, afin de protéger l’usager, quel que soit son mode de déplacement ou son âge. La route pardonnante est celle qui est aménagée de telle façon qu’en cas d’accident les conséquences matérielles et corporelles soient minimisées.
 
@@ -2479,7 +2319,6 @@ Par rapport à cette approche, la politique de sécurité routière française a
 - d’indicateurs diversifiés mêlant des objectifs de sécurité routière, de respect de l’environnement, d’efficacité économique et de santé publique ;
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2499,7 +2338,6 @@ Selon une étude de l’IRTAD127, en 2019, 16 pays avaient adopté le « systèm
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Le plan espagnol suit cette démarche. Prévu pour dix ans (2011-2020), il a bénéficié d’une évaluation suivie de révisions à mi-parcours en 2015. Il débute par une présentation schématique de l’ensemble des politiques dont la sécurité routière est indissociable : l’écologie, avec des objectifs de réduction de la pollution de l’air, d’économie d’énergie ou de réduction des nuisances sonores ; la santé, avec des objectifs de réduction des blessures et handicaps et le soutien au déplacement de publics vulnérables tels que les jeunes ou les personnes âgées ; le bien être, avec la promotion des modes actifs de déplacement ; l’économie, avec la volonté d’assurer des conditions de transport optimales, notamment par la fluidité des trafics ; le respect des droits de la population, notamment le droit de se déplacer même si on ne dispose pas de véhicule, le droit de disposer de transports en commun à un coût acceptable, etc.
 
@@ -2516,7 +2354,6 @@ La France pourrait trouver dans cette démarche des réponses aux difficultés q
 [^128]: 128 Idem.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2534,7 +2371,6 @@ La prise en compte des bonnes pratiques constatées dans les territoires et leur
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les coordonnateurs départementaux sont réunis en principe deux fois par an à Paris, pour des réunions où interviennent les différentes composantes de la DSR. Pour animer le réseau des coordonnateurs départementaux, la DSR s’appuie sur les animateurs régionaux. Ils sont principalement chargés de répartir les crédits dus aux préfectures de département au titre des PDASR, de lancer des actions de formation à destination des acteurs locaux de la sécurité routière et de prendre des initiatives sur la thématique du risque routier professionnel, en liaison avec les DIRECCTE et les CARSAT. Leur rôle d’animation des coordonnateurs départementaux se trouve néanmoins limité par l’absence de tout lien hiérarchique avec eux et par la modestie des moyens humains à leur disposition.
 
@@ -2545,7 +2381,6 @@ La diffusion horizontale des bonnes pratiques passe en réalité principalement 
 L’ensemble de ces outils et méthodes contribuent à faire connaître aux correspondants de la DSR dans les préfectures des pratiques professionnelles nouvelles, à enrichir leur réflexion et à rendre leur action plus efficace. Il apparaît souhaitable de multiplier les groupes restreints de volontaires motivés, réunis sur une base thématique ou géographique, dans l’animation desquels la DSR s’engagerait directement. À ces groupes devraient être associés de façon systématique fonctionnaires des préfectures, agents des collectivités territoriales, voire bénévoles du monde associatif, afin d’impliquer, dans ce travail de diffusion des bonnes pratiques, tous les acteurs locaux de la politique de sécurité routière.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2567,10 +2402,9 @@ Les deux facteurs clés de succès les plus importants (auxquels un poids de 3/1
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 <!-- tableau id=p144-t219 pages=144 -->
-Les études menées dans les départements ont conduit à identifier les éléments qui permettaient qu’un FCS puisse être considéré comme acquis ou partiellement acquis.
+- **Titre** : Les études menées dans les départements ont conduit à identifier les éléments qui permettaient qu’un FCS puisse être considéré comme acquis ou partiellement acquis.
 
 |  | Facteur clé de succès |  | Critères |
 | --- | --- | --- | --- |
@@ -2588,7 +2422,6 @@ Les DGO décrivent la politique départementale menée sous l’autorité du pr�
 La dynamique des échanges ne se décrète pas et un cadre formel ne suffit pas à en assurer la réalisation. Les difficultés rencontrées pour acquérir ce FCS très qualitatif sont liées au caractère parfois moins impliqué d’associations qui ont des difficultés à recruter des bénévoles et au fait que le vivier des IDSR ne se renouvèle parfois que difficilement. Elles sont accentuées lorsque les acteurs de préfectures et des collectivités territoriales responsables de la politique de sécurité routière changent régulièrement. L’animation d’un vivier de collaborateurs potentiels, bénévoles ou non, à la politique de sécurité routière, est indispensable pour faire vivre cette politique publique. L’organisation régulière d’échanges partagés avec la population (sous forme de réunion annuelle, de réunions de quartier, etc.) est un moyen utile pour favoriser les coopérations et animer les réseaux.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2603,7 +2436,7 @@ Dans certains départements, les préfectures ont fait le choix d’effectuer de
 <!-- /tableau -->
 
 <!-- tableau id=p145-t334 pages=145 -->
-Un suivi du nombre d’années durant lesquelles une action est menée et du nombre de participants est possible et utile.
+- **Titre** : Un suivi du nombre d’années durant lesquelles une action est menée et du nombre de participants est possible et utile.
 
 | Facteur clé de succès | Critères |
 | --- | --- |
@@ -2624,7 +2457,6 @@ Lors des déplacements de la Cour à l’occasion de cette évaluation, il a ét
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les collectivités territoriales (y compris les conseils départementaux) ne sont pas systématiquement destinataires des procès-verbaux d’accidents, y compris lorsqu’ils en font la demande131. L’incompatibilité entre les logiciels entrave parfois l’échange des informations issus des BAAC et leur retraitement par les collectivités territoriales. Ces situations nuisent à l’implication des collectivités dans la politique de contrôle qui, si elle reste principalement de la responsabilité de l’État, doit se déployer avec le soutien de ses partenaires.
 
@@ -2639,7 +2471,6 @@ Trois des cinq FCS (« engagement de l’éducation nationale », « continuité
 [^131]: 131 L’article 1 du code de procédure pénale prévoit que les gestionnaires de voirie aient accès aux procès-verbaux sous réserve de l’accord du procureur de la République, mais il n’existe pas de processus formalisé d’accès automatisé et localement les réponses des FSI sont variables. 132 Coefficient de variation de 51 %. 133 Coefficient de variation de 42 %.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2657,7 +2488,6 @@ Les statistiques portant sur l’insécurité routière se nourrissent tradition
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les forces de l’ordre, lorsqu’elles interviennent sur un accident corporel relevant de leur réseau routier de compétence (gendarmerie, sécurité publique, CRS, police de l’air et des frontière, préfecture de police), dressent un procès-verbal qui sert de base pour d’éventuelles procédures pénales et l’indemnisation des victimes. Elles renseignent le BAAC, dont la formule a été standardisée plusieurs fois137, notamment pour tenir compte des spécificités de la conduite en agglomération (2005). À cet effet, elles utilisent un logiciel de saisie qui leur est propre (PULSAR, pour la gendarmerie, PROCEA pour la police nationale).
 
@@ -2678,7 +2508,6 @@ Ces bulletins, dont chacun reçoit un numéro d’identification unique, sont en
 [^137]: 137 Circulaire du ministre de l’intérieur n° INT-S17-11116-J du 18 avril 2017.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2696,7 +2525,6 @@ Si une partie de la puissance de TRAxy est offerte au plus grand nombre, les don
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 TRAxy constitue donc une avancée notable qu’il convient de saluer, propre à faciliter le recours à des statistiques décisionnelles actuelles, pertinentes et fiables, pour de nombreux acteurs de la sécurité routière. Ce système pourrait également, au-delà des personnes qu’il touche actuellement, nourrir la réflexion des acteurs de la sécurité routière, associatifs, chercheurs, et favoriser l’adhésion des citoyens, sous les réserves précédemment mentionnées.
 
@@ -2717,7 +2545,6 @@ a) Les dépenses de l’État, relevant principalement du ministère de l’int�
 Les dépenses de l’État, estimées à 4 Md€, sont identifiées dans le document de politique transversale (DPT) « Sécurité routière » annexé au projet de loi de finances. Leur suivi longitudinal est cependant complexe car les programmes budgétaires inclus dans le DPT ne sont pour la plupart pas consacrés essentiellement à la politique de sécurité routière. Ils
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2729,10 +2556,8 @@ Ces modifications de périmètre du DPT entre 2008 et 2019 expliquent les princi
 
 ###### Tableau n° 16 : évolution des budgets consacrés par l’État à la politique de sécurité routière (2008-2019) en exécution (CP)
 
-###### en M€
-
 <!-- tableau id=p151-t326 pages=151 -->
-en M€
+- **Titre** : en M€
 
 |  | 2008 |  | 2009 | 2010 | 2011 | 2012 | 2013 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2740,9 +2565,9 @@ en M€
 | Évolutions annuelles |  | 13,2 |  | \+ 2.1 |  |  | 30,1 |  |  | -5.3 | \+1.7 |  |  |  | -0,6 |
 | (%) |  |  |  | 3,1 |  | \+ 0.3 |  | -1.6 |  |  | 12 |  | \+2.3 |  |  |
 | Évolution sur la période (%) | \+ 70 % (< 9 % hors évolutions de périmètre) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DPT 2010-2020
+- **Source** : Cour des comptes d’après DPT 2010-2020
+<!-- /tableau -->
 
 Par ailleurs la méthode d’évaluation des dépenses présente des faiblesses139. Certaines actions décrites dans le DPT ne font pas l’objet d’évaluation budgétaire. Tel est le cas, dans le DPT 2020, comme dans les précédents, des programmes 109 - Administration pénitentiaire et 111 - Amélioration de la qualité de l'emploi et des relations du travail.
 
@@ -2752,7 +2577,6 @@ Enfin, la subvention que l’État accorde chaque année à l’Agence de financ
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les crédits accordés par l’État à la sécurité routière sont essentiellement portés par le ministère de l’intérieur (2 558,2 M€, soit 69 % des dépenses, selon le DPT) et dans une moindre mesure le ministère de la transition écologique et solidaire (894,2 M€, 24 % des dépenses). Deux autres ministères ont une contribution annuelle supérieure à 100 M€ (ministère de la justice : 141 M€, 3,8 % des dépenses de sécurité routière, ministère chargé de l’éducation nationale : 107 M€, 2,9 % des dépenses de sécurité routière). Les autres ministères ont une contribution budgétaire marginale, inférieure ou égale à 0,01 % pour les ministères de la santé et des sports. Cette situation est stable globalement sur la période étudiée.
 
@@ -2767,7 +2591,6 @@ La connaissance des dépenses de prévention en santé en lien avec la sécurit�
 Évaluer le coût lié à l’intervention des secours en cas d’accident nécessite d’identifier les dépenses des SMUR et des SAMU, en lien avec les accidents de la route ainsi que les dépenses des services départementaux d’incendie et de secours (SDIS) intervenant sur les lieux des accidents et participant aux transports. Les recueils des SAMU et SMUR ne permettent pas d’identifier les dépenses au service de la sécurité routière. Les interventions des SDIS étaient estimées à 337 M€ en 2014 (192 M€ pour
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2795,7 +2618,6 @@ Sur les seules données spécifiquement affectées à la sécurité routière pa
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ##### 2 - Une absence de lisibilité des données qui ne facilite pas l’adhésion de la population
 
@@ -2812,7 +2634,6 @@ Ainsi, la comparaison des trois documents annexés au PLF concernant la sécurit
 [^143]: 143 Voir sur ce point les notes d’analyse budgétaire de la Cour des comptes sur le CAS « Circulation et stationnement routier » 2018-2019-2020.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2828,7 +2649,6 @@ Pour faciliter l’affectation des dépenses aux sein des programmes et permettr
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ##### 3 - Des analyses socioéconomiques relatives à la sécurité routière à encourager par l’État
 
@@ -2843,7 +2663,6 @@ Le chiffrage des coûts, en ce qui concerne les externalités, se fait en utilis
 [^144]: 144 Loi n° 82-1153 du 30 décembre 1982 d’orientation des transports intérieurs et décret n° 84-617 du 17 juillet 1984. 145 Loi n°2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017. 146 Commissariat général à la stratégie et à la prospective, mission présidée par Émile Quinet, Évaluation socio-économique des investissements publics, septembre 2013.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2879,7 +2698,6 @@ La sécurisation se fait, principalement, soit par une mise en impasse de la voi
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Pendant la période 2011-2018 (cf. graphique n° 15), en moyenne annuelle, 109 collisions ont été constatées, occasionnant 30 tués et 14 blessés graves. L’immense majorité de ces accidents (90 %) sont intervenus entre un train et un véhicule léger de moins de 3,5 tonnes. Le comportement des automobilistes était en cause dans 98 % des cas, qu’ils aient été impatients, que leur vigilance ait été prise en défaut, qu’ils aient enfreint le code de la route.
 
@@ -2894,7 +2712,6 @@ La SNCF évalue le coût de la suppression d’un passage à niveaux, selon le c
 Au regard de ces coûts de sécurisation, la valeur statistique des vies humaines épargnées, d’un strict point de vue économique, est faible.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -2914,7 +2731,6 @@ Ces chiffres, toutefois, ne sont donnés qu’à titre indicatif.
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 On ne peut en effet :
 
@@ -2933,16 +2749,13 @@ De nombreux exemples d’études socioéconomiques centrées sur l’opportunit�
 [^147]: 147 Entre autres : 1° Réduction des vitesses sur les routes : Analyse coûts bénéfices, CGDD, THEMA, mars 2018. 2° Abaissement de la vitesse maximale, autorisée à 80 km/h, CEREMA, Rapport final d’évaluation, 1er juillet 2020. 148 Les chiffres reportés dans ce rapport sont ceux du rapport du CEREMA. Ils n’ont pas donné lieu à une instruction par la Cour et ne sont mentionnés qu’à titre d’illustration de la démarche socioéconomique.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
 161
 
-###### Tableau n° 17 : calcul du bilan économique total à partir des bilans annuels sur la sécurité routière, les temps de parcours, l’environnement et les coûts liés à la mesure
-
 <!-- tableau id=p161-t222 pages=161 -->
-Tableau n° 17 : calcul du bilan économique total à partir des bilans annuels sur la sécurité routière, les temps de parcours, l’environnement et les coûts liés à la mesure
+- **Titre** : Tableau n° 17 : calcul du bilan économique total à partir des bilans annuels sur la sécurité routière, les temps de parcours, l’environnement et les coûts liés à la mesure
 
 | Bilan socioéconomique monétarisé : somme des avantages en M€ HT 2015 à l'année 2018 | Hypothèse basse de circulation sur le réseau considéré | Hypothèse haute de circulation sur le réseau considéré |
 | --- | --- | --- |
@@ -2957,9 +2770,9 @@ Tableau n° 17 : calcul du bilan économique total à partir des bilans annuels 
 | Coûts de communication | - 6 | - 6 |
 | › Bilan Coûts | - 6,2 | - 6,2 |
 | Total | 780,3 | 667,2 |
-<!-- /tableau -->
 
-Source : CEREMA
+- **Source** : CEREMA
+<!-- /tableau -->
 
 Le rapprochement de ces travaux fait ressortir un écart assez grand qui signale d’éventuelles sous-estimations du bilan net par le CGDD ou surestimations par le CEREMA. Ils invitent cependant à considérer la décision prise par le Gouvernement dans un cadre d’analyse global où la rationalité économique présente, au-delà des considérations de sécurité des personnes et des arguments, contestés par certains, une balance claire en faveur de l’abaissement de la vitesse maximum autorisée.
 
@@ -2971,7 +2784,6 @@ Deux outils seraient susceptibles d’améliorer l’évaluation des plans reten
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 D’une part, un « diagramme d’impact » devrait idéalement leur être adjoint, afin de clarifier dès l’origine les réalisations planifiées (par exemple, « des actions de communication engageantes »), les résultats qu’on en espère (une « modification des attitudes des jeunes conducteurs ») et, enfin, les impacts attendus (une « réduction du nombre d’infractions au code de la route pour cette catégorie de conducteurs »). Cela irait dans le sens d’une clarification des attendus et pourrait jouer un rôle à tout le moins pédagogique.
 
@@ -2984,7 +2796,6 @@ L’analyse conduite à son terme, on peut donc distinguer deux groupes (R et NR
 [^149]: 149 Stamatiadis, N. et J. A. Deacon (1997), Quasi-induced exposure: methodology and insight, Accident Analysis & Prevention, 29 (1), pp. 37–52. 150 Smith, H. et R. Popham (1951), Blood alcohol levels in relation to driving. Canadian Medical Association Journal, 65, pp. 325–328, suivis par des contributions abondantes.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -3002,7 +2813,6 @@ La construction de contrefactuels est par essence difficile, mais dans la perspe
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les exemples de mobilisation de ce dispositif sont nombreux. Pour n’en citer que quelques-unes (103 expérimentations ont été lancées ou conclues sur la période 2017-2019 sur le fondement de cet article), six ont été votées par la loi de réforme de la justice151, six également par la loi PACTE152. Antérieurement, c’est également sur cette base que le RSA a été lancé, son expérimentation ayant été inscrite dans la loi de finances de 2007 dans l’optique d’une évaluation sous un délai de trois ans, assurant la faisabilité de cet exercice. Il est à ce titre remarquable que l’association des différents acteurs de l’évaluation ait été prévue très en amont de la généralisation de la mesure.
 
@@ -3011,7 +2821,6 @@ La politique publique de sécurité routière est également concernée par ce d
 [^151]: 151 Loi n° 2018-2022 du 23 mars 2019 de programmation et de réforme pour la justice. 152 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises. 153 Les expérimentations : comment innover dans la conduite des politiques publiques, Conseil d’État, 2019, page 26. 154Arrêté du 22 février 2019. Cette expérimentation, fondée sur l’article 37-1 de la Constitution, dérogeait aux dispositions des articles 8 et 10 de l'arrêté du 24 novembre 1967 et des articles 113-3 et 118 de l'instruction du 22 octobre 1963.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -3033,7 +2842,6 @@ Dans sa réponse à la Cour, la secrétaire générale du Gouvernement soutient 
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Pour rétablir un équilibre dans la prise en charge de cette politique par l’appareil central de l’État, il convient à tout le moins de rattacher la DSR aux deux ministères chargés des transports et de l’intérieur. Cette réforme limitée accompagnerait utilement une meilleure prise en compte par la DGITM de sa responsabilité générale sur les infrastructures, tous réseaux confondus. Elle aurait par ailleurs le mérite de lier administrativement l’enjeu de transition écologique et l’enjeu de sécurité routière, que rapproche désormais la problématique commune de la sécurité des mobilités. Il conviendra également de réfléchir à la manière d’associer plus étroitement les ministères de l’éducation nationale et de l’enseignement supérieur à l’action de la DSR.
 
@@ -3042,7 +2850,6 @@ L’exécutif, par ailleurs, s’il veut obtenir l’adhésion de toute la natio
 Rendue ainsi plus cohérente au sein de l’État, la politique de sécurité routière gagnerait grandement à être conçue, portée et mise en œuvre en coopération étroite avec les collectivités territoriales. Tel est notamment le souhait de l’Assemblé des départements de France, qui, dans sa réponse à la Cour, affirme que : « La politique de sécurité routière doit être co-construite avec les collectivités territoriales et notamment avec les départements gestionnaires de la grande majorité du réseau routier ». Dans une République à l’organisation décentralisée, où certaines compétences confiées aux conseils régionaux, mais surtout aux conseils départementaux, communes et intercommunalités, ont un lien direct avec la sécurité routière, les grandes orientations de la sécurité routière, sans être nécessairement décidées en commun, mériteraient d’être portées à la connaissance des représentants des élus locaux dès l’étape préparatoire où elles sont encore des projets, afin que ceux-ci puissent les enrichir de leurs remarques et de leurs avis. À cette fin, une commission pourrait être avantageusement mise en place au sein même du CNSR, réunissant par exemple les principaux ministres concernés et les responsables de Régions de France, de l’Assemblée des départements de France et de l’Association des maires de France. Cette commission serait saisie pour avis sur le plan d’action à long terme et sur le document d’étape à mi-parcours, parallèlement à la consultation sur les mêmes projets des instances ordinaires du CNSR, où se rassemblent les « forces vives » impliquées dans la politique de sécurité routière, et cela avant la présentation au Parlement.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -3052,7 +2859,6 @@ Cette nouvelle architecture nationale devrait trouver un écho dans chaque dépa
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3069,7 +2875,6 @@ Une comparaison du cas français avec celui des autres pays européens met en é
 Le « système sûr », promu par le Forum international des transports (FIT) et qui a pour origine les démarches mises en œuvre en Suède et aux Pays-Bas dans les années 1990, représente l’approche globale la plus aboutie. Mais qu’ils décalquent le modèle du « système sûr » où qu’ils l’adaptent aux contingences locales, la plupart des pays qui, en Europe, obtiennent les meilleurs résultats dans le domaine de sécurité routière s’appuient sur une vision de long terme, multidimensionnelle et portée par une pluralité de forces politiques, économiques et sociales. Une telle conception de l’action publique pourrait utilement servir de référence pour renouveler la politique française de sécurité routière.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’OPPORTUNITÉ D’UN RENOUVELLEMENT CONCEPTUEL ET PRATIQUE
 
@@ -3093,7 +2898,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 \12. placer la délégation à la sécurité routière sous l’autorité conjointe des ministres chargés de l’intérieur et des transports (SGG) ;
 
@@ -3108,7 +2912,6 @@ En conséquence, la Cour formule les recommandations suivantes :
 \17. supprimer le compte d’affectation spéciale (CAS) « Contrôle de la circulation et de stationnement routier » et regrouper l’ensemble des dépenses de sécurité routière dans une annexe budgétaire unique, permettant de faire un lien avec les plans de sécurité routière et préservant une identification de l’usage du produit des amendes de circulation (DSR, DB).
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Liste des abréviations
 
@@ -3116,14 +2919,12 @@ ACC .................. Adaptative Cruise control ACO ................. Avis de c
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 CGCL ............... Code général des collectivités locales CGDD ............... Commissariat général au développement durable CIADT .............. Comité interministériel d’aménagement et de développement des territoires CISR ................. Comité interministériel de la sécurité routière CNEN ............... Centre national d’évaluation des normes CNIR ................ Centre national d’information routière CNSR ............... Conseil national de sécurité routière CNT .................. Centre national de traitement CoTITA ............ Conférence technique interdépartementale des transports et de l’aménagement CRICR .............. Centre régional d’information et de coordination routière CRS .................. Compagnie républicaine de sécurité CRSA ............... Compagnie républicaine spécialisée dans la surveillance des autoroutes CSA .................. Contrôle sanction automatisé CSP ................... Catégorie socio professionnelle CTSR ................ Conseil territorial de sécurité routière DASEN ............. Directeur académique des services de l’éducation nationale DB .................... Direction du budget DDE .................. Direction départementale de l’équipement DDSP ................ Direction départementale de sécurité publique DDT .................. Direction départementale des territoires DGCL ............... Direction générale des collectivités locales DGE .................. Direction générale des entreprises DGEC ............... Direction générale de l’énergie et du climat DGESCO .......... Direction générale de l’enseignement scolaire DGGN .............. Direction générale de la gendarmerie nationale DGO ................. Document général d’orientation DGPN ............... Direction générale de la police nationale DGS .................. Direction générale de la santé DGTIM ............. Direction générale des infrastructures de transport et de la mer DIRECCTE ...... Direction régionale des entreprises, de la concurrence,
 
 de la consommation, du travail et de l'emploi
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -3133,12 +2934,10 @@ DIR .................... Direction interdépartementale des routes DISR ........
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ODSR ............... Observatoire départemental de la sécurité routière ONISR .............. Observatoire national de la sécurité routière ONU ................. Organisation des nations unies PCA .................. Post crash clinical analysis PDASR ............. Plan départemental d’action de sécurité routière PDCR ............... Plan départemental de contrôle routier PDU .................. Plan de déplacement urbain PERLE .............. Prévention et éduction routière au lycée, évaluation des actions PLF ................... Projet de loi de finances PIB .................... Produit intérieur brut RCB .................. Rationalisation de choix budgétaires RNIL ................. Route nationale d’intérêt local RPU .................. Résumé de passage aux urgence SAM ................. Sans accident mortel SAMU .............. Service d’aide médicale urgente SDIS ................. Service départemental d’incendie et de secours SGG .................. Secrétariat général du Gouvernement SGPI ................. Secrétariat général pour les investissements SMUR ............... Service médical d’urgence et de réanimation SNBC ............... Stratégie nationale bas carbone SNIT ................. Schéma national des infrastructures de transport TCSP ................ Transport collectif en site propre TDRF ................ Taux de disponibilité des radars fonctionnels TP ..................... Titre professionnel UMZ ................. Unité motorisée zonale UTAC ............... Unité technique de l’automobile, du motocycle et du cycle VMA ................. Vitesse maximale autorisée
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Annexes
 
@@ -3153,7 +2952,6 @@ ODSR ............... Observatoire départemental de la sécurité routière ONIS
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ### Annexe n° 1 : la méthodologie générale de l’évaluation
 
@@ -3167,7 +2965,6 @@ La pertinence compare les besoins servis par la politique publique de sécurité
 
 <!-- p. 177 -->
 <!-- entete-page: ANNEXES 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 L’utilité rapporte les résultats aux besoins. Or, les besoins liés à la sécurité routière sont par nature très variée, puisqu’elle vise tant la sécurité des personnes, quels que soient leur âge et leurs modalités de déplacement, que la sécurité de l’approvisionnement des entreprises et de la distribution. Le choix a été fait de privilégier la sécurité des personnes.
 
@@ -3187,7 +2984,6 @@ Les impacts (outcomes) sont abordés sous l’angle des résultats globaux, et p
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Enfin, la durabilité de la politique est appréciée en analysant les ressorts de son acceptabilité, de l’internalisation des règles qui la structurent, par les usagers. Les ateliers citoyens, comme l’analyse de sondages d’opinion, sous-tendent cette analyse.
 
@@ -3213,7 +3009,6 @@ L’application des principes retenus pour évaluer la politique de sécurité r
 
 <!-- p. 179 -->
 <!-- entete-page: ANNEXES 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### 4°) Des études territoriales, selon trois modalités :
 
@@ -3227,7 +3022,6 @@ L’application des principes retenus pour évaluer la politique de sécurité r
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ### Annexe n° 2 : la méthode d’analyse des mesures inscrites dans les plans de sécurité routière adoptés entre 2006 et 2019
 
@@ -3247,7 +3041,6 @@ Difficultés rencontrées et choix effectués
 
 <!-- p. 181 -->
 <!-- entete-page: ANNEXES 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 2- L’énoncé de certaines mesures comprend plusieurs sous-mesures
 
@@ -3263,14 +3056,11 @@ Difficultés rencontrées et choix effectués
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Ainsi définie, la classification adoptée est présentée dans les tableaux ci-dessous :
 
-###### Thématiques prioritaires et actions prioritaires
-
 <!-- tableau id=p182-t234 pages=182 -->
-Thématiques prioritaires et actions prioritaires
+- **Titre** : Thématiques prioritaires et actions prioritaires
 
 |  | Thématiques prioritaires |  | Actions prioritaires |
 | --- | --- | --- | --- |
@@ -3285,10 +3075,8 @@ Thématiques prioritaires et actions prioritaires
 | Stratégie |  |  |  |
 <!-- /tableau -->
 
-###### Leviers d’action et leviers d’actions prioritaires
-
 <!-- tableau id=p182-t453 pages=182 -->
-Leviers d’action et leviers d’actions prioritaires
+- **Titre** : Leviers d’action et leviers d’actions prioritaires
 
 |  | Leviers d’action |  | Leviers d’action prioritaires |
 | --- | --- | --- | --- |
@@ -3305,7 +3093,6 @@ Leviers d’action et leviers d’actions prioritaires
 
 <!-- p. 183 -->
 <!-- entete-page: ANNEXES 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ### Annexe n° 3 : les critères de choix des départements étudiés
 
@@ -3327,7 +3114,6 @@ Un bref retour sur la méthodologie utilisée par SOPRA-STERIA doit être tout d
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 - parc de véhicules (nombre de véhicules légers, VU, PL, TC, pourcentage ménages équipés d’au moins un véhicule) ;
 - immatriculations (nombre de 2RM immatriculés par an par exemple) ;
@@ -3350,7 +3136,6 @@ Ainsi, il est préférable d’accorder un poids plus important au taux moyen de
 
 <!-- p. 185 -->
 <!-- entete-page: ANNEXES 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Nous avons fait le choix pour la création du dendogramme d’accorder un poids de 0,75 à la distance entre chaque combinaison de département du taux moyen par million d’habitants en 2017, et un poids de 0,25 à la distance agrégée des autres critères de sécurité routière. Il est à noter que le poids de 0,75 confère à la variable « taux moyen par millions » un poids discriminant dans le choix des départements. L’algorithme du dendrogramme assemble les éléments qui lui sont soumis en raison de leur proximité. Or, nous nous intéressons à la dissimilarité des départements quant à leurs résultats de sécurité routière. Nous avons donc transformé la mesure de proximité en mesure d’éloignement en en prenant l’inverse. Le dendrogramme est alors appliqué sur cette distance modifiée.
 
@@ -3372,7 +3157,6 @@ On peut voir que la population jeune est surreprésentée par rapport à la moye
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Schéma n° 4 : dendogramme de la classe 1
 
@@ -3384,12 +3168,9 @@ La comparaison de ces départements deux à deux nous mène à choisir l’Eure 
 
 <!-- p. 187 -->
 <!-- entete-page: ANNEXES 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 18 : départements choisis de la classe 1
 
 <!-- tableau id=p187-t198 pages=187 -->
-Tableau n° 18 : départements choisis de la classe 1
+- **Titre** : Tableau n° 18 : départements choisis de la classe 1
 
 |  | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3414,7 +3195,6 @@ Le nombre de permis passés est peu élevé (peut-être parce que la population 
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 La population y est plutôt vieillissante avec un pourcentage de moins de 17 ans dans la moyenne des départements français mais avec des pourcentages d’habitants entre 18 et 54 ans bien en dessous de celle-ci et des pourcentages dans les plus de 55 ans en revanche plutôt élevés. La part des agriculteurs, des ouvriers et des retraités sont proches des maxima alors que la part des cadres et professions supérieures, des professions intermédiaires et des employés sont proches des minima ce qui explique le PIB peu élevé de ces départements.
 
@@ -3428,16 +3208,13 @@ Le schéma ci-dessous représente les distances maximales entre chaque départem
 
 <!-- p. 189 -->
 <!-- entete-page: ANNEXES 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Schéma n° 5 : dendogramme de la classe 2
 
 La comparaison de ces départements deux à deux nous mène à choisir l’Yonne et la Charente comme département significativement différents selon les critères de sécurité routière. Le tableau n° 19 ci-dessous établit des comparaisons entre ceux départements et renforce la lecture du dendrogramme.
 
-###### Tableau n° 19 : départements choisis de la classe 2
-
 <!-- tableau id=p189-t455 pages=189 -->
-Tableau n° 19 : départements choisis de la classe 2
+- **Titre** : Tableau n° 19 : départements choisis de la classe 2
 
 |  | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3456,7 +3233,6 @@ Les autres couples de départements mis en évidence dans le dendogramme ci-dess
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Analyse de la classe 7
 
@@ -3476,7 +3252,6 @@ Le schéma suivant expose les distances maximales des combinaisons de départeme
 
 <!-- p. 191 -->
 <!-- entete-page: ANNEXES 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Schéma n° 6 : dendogramme de la classe 7
 
@@ -3486,12 +3261,9 @@ Il est cependant important de relativiser nos interprétations concernant l’an
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 20 : départements au distance maximale de la classe 7
 
 <!-- tableau id=p192-t198 pages=192 -->
-Tableau n° 20 : départements au distance maximale de la classe 7
+- **Titre** : Tableau n° 20 : départements au distance maximale de la classe 7
 
 |  | (1) | (2) | (3) | (4) | (5) | (6) | (7) | (8) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3508,14 +3280,11 @@ Les Bouches-du-Rhône avec la métropole de Marseille et ses alentours semblent 
 
 <!-- p. 193 -->
 <!-- entete-page: ANNEXES 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ### Annexe n° 4 : principales mesures de sécurité routière dans les pays de l’Union européenne
 
-###### Les limitations de vitesse
-
 <!-- tableau id=p193-t241 pages=193-194 -->
-Les limitations de vitesse
+- **Titre** : Les limitations de vitesse
 
 | Pays | Vitesse maximale autorisée sur l'autoroute (ou les "voies rapides") | Vitesse maximale autorisée sur les "voies non urbaines" |
 | --- | --- | --- |
@@ -3551,7 +3320,6 @@ Les limitations de vitesse
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Le taux d'alcool autorisé au volant
 
@@ -3567,7 +3335,6 @@ En Croatie, en Allemagne, en Italie, en Slovénie et en Lituanie, si l'alcool es
 
 <!-- p. 195 -->
 <!-- entete-page: ANNEXES 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### L’usage de substances psychoactives
 
@@ -3599,7 +3366,6 @@ D'autres pays ne devraient pas tarder à l'adopter, tel que la Suède. Contraire
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ### Annexe n° 5 : étude FLAM menée en partenariat avec le CEREMA sur l’accidentalité mortelle 2015 en France
 
@@ -3619,7 +3385,6 @@ Ce travail est organisé de la façon suivante : une première section fait un p
 
 <!-- p. 197 -->
 <!-- entete-page: ANNEXES 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### A. Analyse de la littérature
 
@@ -3631,7 +3396,6 @@ Quelques modulations à ce cadre tri-factoriel méritent d’être mentionnées.
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Najm et al. (2002) conduisent par exemple une étude de grande ampleur, analysant 992 000 accidents, en s’affranchissant de ce cadre pour lui préférer celui d’une grille d’analyse en 5 causes critiques (alcool + drogues, réaction inappropriée du conducteur, distraction, vitesse, délit de fuite) ; leur résultat met en évidence le rôle important de la vitesse dans l’accidentalité (environ 35 % des situations d’accidents sur autoroute contre 22,6 % hors autoroute).
 
@@ -3645,7 +3409,6 @@ On peut également citer des extensions du cadre tri-factoriel qui apparaît dan
 
 <!-- p. 199 -->
 <!-- entete-page: ANNEXES 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Quel que soit le cadre proposé, les résultats convergent vers la mise en exergue d’un rôle déterminant du comportement humain dans l’accidentalité grave, au rang duquel la vitesse, l’alcool, la prise de stupéfiants tiennent une place centrale. La méthodologie dans ces études n’est pas sophistiquée et consiste le plus souvent à s’en tenir à des tris à plat. En revanche, la sélection des échantillons, comme le travail sur les bases de données, sont conséquents.
 
@@ -3655,7 +3418,6 @@ Ces travaux doivent cependant être pris avec un peu de distance, comme l’indi
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### B. Description de la base de données et statistiques descriptives concernant l’accidentalité en France en 2015
 
@@ -3677,7 +3439,6 @@ Le CEREMA est gestionnaire du BAAC. Ce dernier est disponible via une base intit
 
 <!-- p. 201 -->
 <!-- entete-page: ANNEXES 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Au total, 2 878 accidents mortels sont recensés dans FLAM sur les 3300 accidents mortels de l’année 2015. Cette perte d’environ 13 % des accidents s’expliquent notamment par divers facteurs :
 
@@ -3721,12 +3482,9 @@ Le tableau n° 21 présente une ventilation des décès de 2015 selon la catégo
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 21 : catégorisation des personnes décédées en 2015 sur le territoire français
 
 <!-- tableau id=p202-t210 pages=202 -->
-Tableau n° 21 : catégorisation des personnes décédées en 2015 sur le territoire français
+- **Titre** : Tableau n° 21 : catégorisation des personnes décédées en 2015 sur le territoire français
 
 |  |  | Féminin | Féminin | % Total colonne | Masculin | Masculin | % Total colonne | Total | % Total colonne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3760,7 +3518,6 @@ Un premier développement empirique est dédié à la mise en évidence de quelq
 
 <!-- p. 203 -->
 <!-- entete-page: ANNEXES 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Analyse de l’âge et de l’ancienneté : meurt-on vraiment jeune et inexpérimenté ?
 
@@ -3776,7 +3533,6 @@ Dans le graphique ci-dessous, la médiane s’établit à 38 ans (50% des conduc
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 19 : ancienneté du permis de conduire des conducteurs décédés
 
@@ -3788,7 +3544,6 @@ Deux effets sont donc clairement à l’œuvre165 : l’âge des conducteurs et 
 
 <!-- p. 205 -->
 <!-- entete-page: ANNEXES 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Les lieux des accidents mortels :
 
@@ -3814,13 +3569,11 @@ Les différences entre la carte n° 2 et la carte n° 3 permettent de nuancer no
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Carte n° 2 : ratio d’accidentalité
 
 <!-- p. 207 -->
 <!-- entete-page: ANNEXES 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Carte n° 3 : ratio de mortalité
 
@@ -3834,12 +3587,9 @@ Le tableau n° 22 ci-dessous propose une analyse détaillée des décès en 2015
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 22 : mortalité par type de voies
 
 <!-- tableau id=p208-t198 pages=208 -->
-Tableau n° 22 : mortalité par type de voies
+- **Titre** : Tableau n° 22 : mortalité par type de voies
 
 | Type de voies | Personnes décédées dans véhicule | % de la population | Nb piétons décédés | % de la population | Nb total de personnes décédées |
 | --- | --- | --- | --- | --- | --- |
@@ -3868,12 +3618,9 @@ L’analyse brute de cette table de données nous permet d’identifier que le n
 
 <!-- p. 209 -->
 <!-- entete-page: ANNEXES 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 23 : accidentalité mortelle, en/hors agglomération
 
 <!-- tableau id=p209-t198 pages=209 -->
-Tableau n° 23 : accidentalité mortelle, en/hors agglomération
+- **Titre** : Tableau n° 23 : accidentalité mortelle, en/hors agglomération
 
 | Milieu géographique | Nb conducteurs décédés | Nb piétons décédés | Nb total décédés |
 | --- | --- | --- | --- |
@@ -3901,12 +3648,9 @@ La mortalité hors intersections y est respectivement de 8.5% pour les piétons 
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 24 : accidentalité mortelle, intersection/hors intersection
 
 <!-- tableau id=p210-t198 pages=210 -->
-Tableau n° 24 : accidentalité mortelle, intersection/hors intersection
+- **Titre** : Tableau n° 24 : accidentalité mortelle, intersection/hors intersection
 
 | Type de voies | Nb conducteurs décédés | Nb piétons décédés | Nb total décédés |
 | --- | --- | --- | --- |
@@ -3934,12 +3678,9 @@ L’analyse brute fournit des résultats ininterprétables d’un point de vue p
 
 <!-- p. 211 -->
 <!-- entete-page: ANNEXES 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 25 : personnes impliquées dans un accident mortel de la circulation par catégorie de véhicules
 
 <!-- tableau id=p211-t210 pages=211 -->
-Tableau n° 25 : personnes impliquées dans un accident mortel de la circulation par catégorie de véhicules
+- **Titre** : Tableau n° 25 : personnes impliquées dans un accident mortel de la circulation par catégorie de véhicules
 
 | Types de véhicules | Nb de personnes impliquées | Fréquence |
 | --- | --- | --- |
@@ -3960,12 +3701,9 @@ Il est important de préciser que cette analyse ne tient pas compte du nombre de
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 26 : étapes de construction du score de dangerosité relative (normé par le parc de véhicules motorisés en France)
 
 <!-- tableau id=p212-t210 pages=212 -->
-Tableau n° 26 : étapes de construction du score de dangerosité relative (normé par le parc de véhicules motorisés en France)
+- **Titre** : Tableau n° 26 : étapes de construction du score de dangerosité relative (normé par le parc de véhicules motorisés en France)
 
 | Type de véhicule | Nb conducteurs | Nb de véhicules en France | % conducteurs | % véhicules | Rapport des % |
 | --- | --- | --- | --- | --- | --- |
@@ -3977,10 +3715,8 @@ Tableau n° 26 : étapes de construction du score de dangerosité relative (norm
 | Somme | 3665 | 42534700 | 1 | 1 |  |
 <!-- /tableau -->
 
-###### Tableau n° 27 : matrice de dangerosité relative des véhicules
-
 <!-- tableau id=p212-t398 pages=212 -->
-Tableau n° 27 : matrice de dangerosité relative des véhicules
+- **Titre** : Tableau n° 27 : matrice de dangerosité relative des véhicules
 
 |  | Moto > 125 cm3 | PL > 7,5T | Scooter > 125 cm3 | Véhicule utilitaire (-3,5T) | Véhicules légers |
 | --- | --- | --- | --- | --- | --- |
@@ -3997,7 +3733,6 @@ En reprenant la même logique que précédemment, on estime le nombre de km tota
 
 <!-- p. 213 -->
 <!-- entete-page: ANNEXES 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Attitude au volant, quelques repères
 
@@ -4015,7 +3750,6 @@ Une analyse de la distribution des âges des personnes ayant ou non de l’alcoo
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 22 : densité nombre de morts / âge
 
@@ -4025,7 +3759,6 @@ Le graphique n° 23 permet de visualiser la distribution sous forme de boîte à
 
 <!-- p. 215 -->
 <!-- entete-page: ANNEXES 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### La prise de stupéfiants
 
@@ -4043,7 +3776,6 @@ Le graphique n° 26, sous forme d’une boîte à moustache, vient confirmer cet
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 25 : densité nombre de morts / âge
 
@@ -4051,7 +3783,6 @@ Le graphique n° 26, sous forme d’une boîte à moustache, vient confirmer cet
 
 <!-- p. 217 -->
 <!-- entete-page: ANNEXES 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Les distracteurs au volant
 
@@ -4069,7 +3800,6 @@ On retrouve ces résultats dans la distribution qui est bien plus étalée pour 
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 28 : densité nombre de morts / âge
 
@@ -4077,7 +3807,6 @@ On retrouve ces résultats dans la distribution qui est bien plus étalée pour 
 
 <!-- p. 219 -->
 <!-- entete-page: ANNEXES 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### C. Déterminants de l’accidentalité : une analyse des facteurs prépondérants
 
@@ -4125,7 +3854,6 @@ Ces 16 APAM sont :
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les APAM sont mis de côté dans l’analyse car redondant avec les facteurs. L’objectif était uniquement de déterminer quelles sont les causes liées à l’auteur de l’accident.
 
@@ -4135,10 +3863,8 @@ Sur les 2 878 accidents mortels en 2015, il existe 110 facteurs d’accidents di
 
 Un dénombrement des facteurs par famille donne les résultats présentés au tableau n° 28.
 
-###### Tableau n° 28 : fréquence observée pour une famille de facteurs dans les accidents mortels
-
 <!-- tableau id=p220-t385 pages=220 -->
-Tableau n° 28 : fréquence observée pour une famille de facteurs dans les accidents mortels
+- **Titre** : Tableau n° 28 : fréquence observée pour une famille de facteurs dans les accidents mortels
 
 |  | FLAM | Treat 79, overall* |
 | --- | --- | --- |
@@ -4158,16 +3884,13 @@ Le facteur véhicule, quant à lui, apparaît plus présent dans FLAM que dans T
 
 <!-- p. 221 -->
 <!-- entete-page: ANNEXES 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Les combinaisons de facteurs
 
 Le tableau n° 29 présente le dénombrement des accidents ayant combiné un, deux, trois ou quatre familles de facteurs. 15 cas sont donc possibles.
 
-###### Tableau n° 29 : nombre et pourcentages de cas où 1 ou n facteurs (globaux) sont à l’œuvre
-
 <!-- tableau id=p221-t285 pages=221 -->
-Tableau n° 29 : nombre et pourcentages de cas où 1 ou n facteurs (globaux) sont à l’œuvre
+- **Titre** : Tableau n° 29 : nombre et pourcentages de cas où 1 ou n facteurs (globaux) sont à l’œuvre
 
 | H | I | V | C |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4190,7 +3913,6 @@ Les accidents où seuls des facteurs humains sont impliqués représentent près
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Le schéma n° 9 présente un graphique de Venn qui met en évidence la prépondérance du facteur humain dans les causes des accidents mortels.
 
@@ -4200,12 +3922,9 @@ Il est opportun de rappeler que les causes d’un accident mortel sont multifact
 
 <!-- p. 223 -->
 <!-- entete-page: ANNEXES 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 30 : nombre de facteurs globaux par accident mortel issu de la base FLAM (52,4% des accidents mortels impliquent 1, 2 ou 3 causes cumulées)
 
 <!-- tableau id=p223-t222 pages=223 -->
-Tableau n° 30 : nombre de facteurs globaux par accident mortel issu de la base FLAM (52,4% des accidents mortels impliquent 1, 2 ou 3 causes cumulées)
+- **Titre** : Tableau n° 30 : nombre de facteurs globaux par accident mortel issu de la base FLAM (52,4% des accidents mortels impliquent 1, 2 ou 3 causes cumulées)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4225,12 +3944,9 @@ Si on s’attarde sur les 10 facteurs qui reviennent le plus on observe que 8 d�
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 31 : dix facteurs les plus présents dans la base FLAM, toutes familles confondues
 
 <!-- tableau id=p224-t210 pages=224 -->
-Tableau n° 31 : dix facteurs les plus présents dans la base FLAM, toutes familles confondues
+- **Titre** : Tableau n° 31 : dix facteurs les plus présents dans la base FLAM, toutes familles confondues
 
 |  | Type | certains (1) | probables (2) | (1 + 2) | Part certains | Part probables | Part totale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4250,12 +3966,9 @@ Quel que soit le facteur, ceux ayant trait au véhicule ne sont présents qu’a
 
 <!-- p. 225 -->
 <!-- entete-page: ANNEXES 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 32 : détail par famille de facteurs des causes les plus souvent relevées
 
 <!-- tableau id=p225-t210 pages=225 -->
-Tableau n° 32 : détail par famille de facteurs des causes les plus souvent relevées
+- **Titre** : Tableau n° 32 : détail par famille de facteurs des causes les plus souvent relevées
 
 | Comportement (H : 16) | Véhicule (V : 11) | Infrastructures (I : 17) | Conditions de circulation (C : 7) |
 | --- | --- | --- | --- |
@@ -4274,7 +3987,6 @@ Pour rappel les trois plus importants par ordre décroissant :
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Les facteurs certains versus potentiels
 
@@ -4288,7 +4000,6 @@ Facteurs certains
 
 <!-- p. 227 -->
 <!-- entete-page: ANNEXES 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Facteurs probables
 
@@ -4308,13 +4019,11 @@ Les facteurs globaux ressortent à des niveaux comparables à ceux obtenus sur l
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Schéma n° 11 : diagrammes de Venn pour la composition des facteurs, tous facteurs, certains et probables, base FLAM réduite aux accidents où 1 véhicule léger au moins est impliqué
 
 <!-- p. 229 -->
 <!-- entete-page: ANNEXES 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les facteurs certains et probables sont quasi identiques dans le Cas 1 et pour l’analyse globale bien que de valeur légèrement inférieure ou égale (ce qui corrobore le résultat précédent).
 
@@ -4324,7 +4033,6 @@ Le schéma n° 12 confirme bien l’intuition identifiée précédemment (schém
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Schéma n° 12 : diagrammes de Venn pour la composition des facteurs, certains et probables, base FLAM réduite aux accidents où seuls des véhicules légers sont impliqués
 
@@ -4334,7 +4042,6 @@ Facteurs probables
 
 <!-- p. 231 -->
 <!-- entete-page: ANNEXES 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 La distinction facteurs certains facteurs probables n’apporte pas vraiment d’élément nouveau.
 
@@ -4362,7 +4069,6 @@ Pour rappel, parmi eux, les trois plus importants par ordre décroissant :
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Cas 2 :
 
@@ -4378,7 +4084,6 @@ Pour rappel, parmi eux, les trois plus importants par ordre décroissant :
 
 <!-- p. 233 -->
 <!-- entete-page: ANNEXES 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 33 : décomposition des facteurs par famille, base FLAM limitée au Cas 2 ; dans le sens des aiguilles d’une montre, en partant du premier cadrant en haut à droite, H, V, I, C
 
@@ -4390,7 +4095,6 @@ L’accident mortel frappe les véhicules légers dans des conditions de trafic 
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Les accidents ont tendance à survenir plutôt en fin de semaine et sur la plage 12h-18h. Pour ce qui est du Cas 2 particulièrement, on note une accidentalité nocturne élevée les vendredis et samedis.
 
@@ -4404,7 +4108,6 @@ Enfin, pour ce qui relève des conditions météorologiques, si l’écrasante m
 
 <!-- p. 235 -->
 <!-- entete-page: ANNEXES 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 37 : conditions atmosphériques, base FLAM filtrée selon le Cas 1 ou le Cas 2
 
@@ -4414,7 +4117,6 @@ La distribution des âges des personnes impliquées dans un accident mortel conc
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 38 : âge et sexe des accidentés, base FLAM filtrée selon le Cas 1 ou le Cas 2
 
@@ -4424,7 +4126,6 @@ La relative surreprésentation des jeunes dans les accidents mortels impliquant 
 
 <!-- p. 237 -->
 <!-- entete-page: ANNEXES 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Conclusion
 
@@ -4440,7 +4141,6 @@ Enfin le facteur véhicule paraît très lié aux près de 750 décès pour les 
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 La dangerosité des 2RM est également révélée par quelques chiffres simples, qui mériteraient d’être affinés, mais dont le sens est cohérent avec les connaissances disponibles : les 2RM de plus de 125 cm3 représentent 4% des véhicules sur les routes mais près de 13 % des morts. Si on reprend ces chiffres en incluant le kilométrage moyen de chaque type de véhicule, le constat est sans appel, le rapport de dangerosité des 2RM par rapport aux véhicules légers étant quasiment de 14 pour 1.
 
@@ -4450,7 +4150,6 @@ Enfin, les routes secondaires totalisent le plus de mort (c’est également le 
 
 <!-- p. 239 -->
 <!-- entete-page: ANNEXES 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 <!-- tableau id=p239-t154 pages=239 -->
 |  |
@@ -4474,7 +4173,6 @@ Treat J.R., Tumbas N.S., McDonald S.T., Shinar D., Hume R.D., Mayer R.E, Stansif
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Treat, J.R., Joscelyn, K.B. (1971), A Study to Determine the Relationship Between Vehicle Defects and Crashes. Mimeo, Indiana University, Bloomington IN.
 
@@ -4484,12 +4182,9 @@ Vogel L., C.J. Bester (2005), A Relationship Between Accident Types And Causes, 
 
 <!-- p. 241 -->
 <!-- entete-page: ANNEXES 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 33 : addendum 1 : mortalité selon le type de voies
 
 <!-- tableau id=p241-t198 pages=241 -->
-Tableau n° 33 : addendum 1 : mortalité selon le type de voies
+- **Titre** : Tableau n° 33 : addendum 1 : mortalité selon le type de voies
 
 | Type de voies | Nb conducteu rs décédés | Nb piétons décédés | Nb passagers décédés | Nb total décédés |
 | --- | --- | --- | --- | --- |
@@ -4512,10 +4207,8 @@ Tableau n° 33 : addendum 1 : mortalité selon le type de voies
 | Total général | 2205 | 393 | 516 | 3114 |
 <!-- /tableau -->
 
-###### Tableau n° 34 : addendum 2 : mortalité selon la situation de circulation
-
 <!-- tableau id=p241-t456 pages=241 -->
-Tableau n° 34 : addendum 2 : mortalité selon la situation de circulation
+- **Titre** : Tableau n° 34 : addendum 2 : mortalité selon la situation de circulation
 
 | Type de voies | Nb conducteurs décédés | Nb piétons décédés | Nb passagers décédés | Nb total décédés |
 | --- | --- | --- | --- | --- |
@@ -4537,7 +4230,6 @@ La table détaillée ci-dessus apporte une analyse plus précise des situations 
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ### Annexe n° 6 : étude sur l’effectivité de la politique de contrôle sanction automatisée menée sur les données de l’ANTAI
 
@@ -4555,7 +4247,6 @@ L’article est organisé de la façon suivante. Dans une première partie, nous
 
 <!-- p. 243 -->
 <!-- entete-page: ANNEXES 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### A. Bases conceptuelles pour l’étude
 
@@ -4576,7 +4267,6 @@ On remarquera que nous ne nous intéressons pas à la vitesse moyenne observée 
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Cela implique donc :
 
@@ -4596,7 +4286,6 @@ une fois relevées les dossiers d’infractions (DIF), c’est-à-dire la mesure
 
 <!-- p. 245 -->
 <!-- entete-page: ANNEXES 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 - pour les différentes études prévues (globale ou par type de route), d’analyser le nombre et l’ampleur des excès de vitesse constatés pour les groupes tests et témoin. Une étude par différence de différences est mise en œuvre pour contrôler les évolutions endogènes qui se seraient produites en absence du choc « gilet jaunes », autant que possible.
 
@@ -4638,7 +4327,6 @@ La base de l’ONISR est celle du BAAC consolidé.
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Parmi les nombreuses informations qui y figurent, on dispose des :
 
@@ -4664,7 +4352,6 @@ L’estimation de la forme réduite du modèle est exécutée sur les dates alla
 
 <!-- p. 247 -->
 <!-- entete-page: ANNEXES 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Ainsi, par construction l’estimateur 𝛽 des modèles 1 et 2 (infra) est très probablement sous-estimé.
 
@@ -4676,7 +4363,6 @@ Dès lors, nous estimons un taux de corrélation non paramétrique en utilisant 
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 41 : association entre les variables « disponibilité » et « excès »
 
@@ -4694,12 +4380,9 @@ ln (𝑌)𝑖,𝑘= 𝛼+ 𝛽 ln (𝐹𝑖,𝑘) + 𝜖𝑖,𝑘  (Modèle 2)
 
 <!-- p. 249 -->
 <!-- entete-page: ANNEXES 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 35 : résultats de l’estimation des modèles 1 et 2
 
 <!-- tableau id=p249-t198 pages=249 -->
-Tableau n° 35 : résultats de l’estimation des modèles 1 et 2
+- **Titre** : Tableau n° 35 : résultats de l’estimation des modèles 1 et 2
 
 | β | Modèle 1 (effets fixes) › -9.0179 *** (0.1738) | Modèle 2 › -0.2381 *** (0.0057) |
 | --- | --- | --- |
@@ -4709,7 +4392,7 @@ Tableau n° 35 : résultats de l’estimation des modèles 1 et 2
 | › Chi deux statistic | 2692.51 | 1754 |
 | P value | 0.0000 | 0.0000 |
 
-*** p < 0.001; ** p < 0.01; * p < 0.05.
+- **Note** : *** p < 0.001; ** p < 0.01; * p < 0.05.
 <!-- /tableau -->
 
 L’interprétation du modèle 2 est la suivante : une variation de 1% du taux de disponibilité moyen s’accompagne d’une diminution de la sévérité des excès de vitesse de -0,24%. Son R2 ajusté est de très bon niveau, 31% de l’information contenue dans le nuage de points étant restitué par le modèle.
@@ -4724,7 +4407,6 @@ C’est une analyse délicate car la crise sociale a pu avoir au moins deux effe
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Nous commençons par tester une éventuelle rupture de la relation excès de vitesse / disponibilité des radars à l’occasion de la crise des GJ à l’aide du test de Chow. Celui-ci permet de comparer les estimations de la régression entre deux sous-groupes. L’hypothèse nulle est l’égalité de tous les coefficients estimés. On travaille ici sur des fenêtres de 6 mois allant d’octobre à mars pour les années 2016-2017 (fenêtre 1, avant 1), 2017-2018 (fenêtre 2, avant 2) et 2018-2019 (fenêtre 3, pendant) afin de contrer le phénomène de saisonnalité et d’éviter de travailler sur des données de panel.
 
@@ -4738,12 +4420,9 @@ On pose maintenant un modèle pour expliquer les excès de vitesse moyens sur l�
 
 <!-- p. 251 -->
 <!-- entete-page: ANNEXES 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 36 : analyse économétrique, modèles 3 et 4
 
 <!-- tableau id=p251-t198 pages=251 -->
-Tableau n° 36 : analyse économétrique, modèles 3 et 4
+- **Titre** : Tableau n° 36 : analyse économétrique, modèles 3 et 4
 
 | α β | Modèle 3 › 26.3597 *** (2.5370) › -20.6708 *** (3.7398) | Modèle 4 › 20.5050 *** (0.2780) › -11.11837 *** (0.2827) |
 | --- | --- | --- |
@@ -4757,7 +4436,7 @@ Tableau n° 36 : analyse économétrique, modèles 3 et 4
 | › F statistic / Chi | 42.48 | 2933.9 |
 | P value | 0.0000 | 0.0000 |
 
-*** p < 0.001; ** p < 0.01; * p < 0.05 ; (°) p<0.1
+- **Note** : *** p < 0.001; ** p < 0.01; * p < 0.05 ; (°) p<0.1
 <!-- /tableau -->
 
 β est négatif comme attendu, une plus grande disponibilité des radars ayant un effet dissuasif pour les excès de vitesse. δ est également négatif. Cela suggère que durant cette période, les automobilistes n’ont pas pu pleinement accélérer en raison de la seule destruction des radars (auquel cas, δ eût été nul, voire positif) peut-être en raison de condition de trafic dégradées (présence de manifestants sur les voies, barrages aux ronds-points). Autrement dit, on ne peut pas montrer à ce stade que le mouvement social ait intrinsèquement modifié les comportements routiers (fors l’accélération induite par la moindre disponibilité des radars). Par ailleurs, θ (qui revient à comparer des pentes de régression) laisse penser que le comportement des usagers au volant en raison de la disponibilité des radars a été modifié.
@@ -4768,7 +4447,6 @@ Donc, sur la fenêtre temporelle « avant », la variation du TDRF est associée
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Le coefficient pour le terme d’interaction (θ = 4,83) représente la différence de l’effet du TDRF sur les excès de vitesse « avant » la période critique en référence à celui observé « pendant » cette dernière. Durant l’épisode critique, l’effet du TDRF sur les excès de vitesse est donc (-11,11+4.83) soit -6,28.
 
@@ -4784,7 +4462,6 @@ Le travail s’attache maintenant à calculer la disponibilité standard des rad
 
 <!-- p. 253 -->
 <!-- entete-page: ANNEXES 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 42 : histogramme sur 2 fois 6 mois (Avant)
 
@@ -4794,7 +4471,6 @@ Cette disponibilité moyenne des équipements présente une certaine volatilité
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 43 : fonction de répartition sur 2 fois 6 mois (Avant)
 
@@ -4808,7 +4484,6 @@ On adapte maintenant le graphique n° 44 en y incluant le taux de transformation
 
 <!-- p. 255 -->
 <!-- entete-page: ANNEXES 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 45 : taux moyen de transformation moyen observé sur chaque fenêtre de 6 mois (Avant et Pendant)
 
@@ -4818,7 +4493,6 @@ Pour la sélection des groupes test et témoins nous procédons à ce stade de l
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Or, ce département n’est pas le seul en cause. Pour les identifier, nous avons calculé les valeurs centrales et de dispersion de la variable « attrition du taux de transformation » entre les deux premières fenêtres temporelles (hors gilets jaunes) sur les 94 départements français. Cette variable est distribuée normalement. Le test de Shapiro ne permet pas de rejeter l’hypothèse nulle de normalité (p.value = 0.22801).
 
@@ -4830,7 +4504,6 @@ La même méthode est ensuite utilisée en s’intéressant à la variation du n
 
 <!-- p. 257 -->
 <!-- entete-page: ANNEXES 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 47 : histogramme sur 2 fois 6 mois (Avant / Pendant)
 
@@ -4840,7 +4513,6 @@ La même méthode est ensuite utilisée en s’intéressant à la variation du n
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Comme précédemment, on cherche à identifier les départements où la variation du taux de disponibilité des radars se situent dans les queues de distribution (par exemple, le « 92 »). Les seuils retenus pour qualifier la forte volatilité dans ce cas est fixé à 1,96.
 
@@ -4854,7 +4526,6 @@ Pour obtenir 2 groupes de départements de 20 unités, on se concentre sur les 3
 
 <!-- p. 259 -->
 <!-- entete-page: ANNEXES 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Deux listes de 20 départements sont ainsi identifiées.
 
@@ -4876,7 +4547,6 @@ On se reportera à l’addendum 1 pour les tests.
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Le comportement des automobilistes est-il différencié dans ces deux groupes de département durant l’épisode « gilets jaunes » ?
 
@@ -4892,7 +4562,6 @@ Les distributions n’étant pas normales, nous effectuons un test non paramétr
 
 <!-- p. 261 -->
 <!-- entete-page: ANNEXES 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 De même, on calcule selon les mêmes modalités la productivité moyenne des radars (cette dernière étant calculée comme le rapport du nombre de dossiers d’infraction dans un département par le nombre de radars qui y sont au moins partiellement fonctionnels).
 
@@ -4904,7 +4573,6 @@ L’évidence graphique, si elle ne suffit pas, suggère que la dynamique des ex
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Pour dépasser cette analyse visuelle, nous proposons de conduire une analyse économétrique. L’idée est d’établir si l’effet « global », qui affecte les deux groupes, c’est-à-dire l’augmentation de la sévérité des excès de vitesse à compter de novembre 2018 est significative d’une part, et si le comportement des automobilistes dans les départements tests ont été, comme semble l’indiquer le graphique, plus excessifs que ceux ayant prévalu dans le groupe témoin.
 
@@ -4934,7 +4602,6 @@ L’estimateur du coefficient qui l’affecte, noté par la suite γ, correspond
 
 <!-- p. 263 -->
 <!-- entete-page: ANNEXES 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 - du croisement les deux précédentes variables 𝑋𝑖,𝑘𝐷𝑖,𝑘.
 
@@ -4966,16 +4633,13 @@ Les résultats de l’estimation des modèles 3.0 et 3.1 sont présentés dans l
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Pour le modèle 3.0 :
 
 θ est l’estimateur de la double différence définie comme la différence moyenne de l’excès de vitesse dans le groupe test avant l’épisode gilet jaune et pendant cet épisode, moins la différence de l’excès de vitesse dans le groupe témoin à ces deux mêmes dates.
 
-###### Tableau n° 37 : résultats du modèle 3.0 et 3.1
-
 <!-- tableau id=p264-t275 pages=264 -->
-Tableau n° 37 : résultats du modèle 3.0 et 3.1
+- **Titre** : Tableau n° 37 : résultats du modèle 3.0 et 3.1
 
 | α | Modèle 3.0 › 13.7693 *** (0.5118) | Modèle 3.1 › 624.990 *** (106.978) |
 | --- | --- | --- |
@@ -4991,7 +4655,7 @@ Tableau n° 37 : résultats du modèle 3.0 et 3.1
 | › Chi deux | 416.38 | 287.17 |
 | P value | 0.0000 | 0.0000 |
 
-*** p < 0.001; ** p < 0.01; * p < 0.05.
+- **Note** : *** p < 0.001; ** p < 0.01; * p < 0.05.
 <!-- /tableau -->
 
 γ est l’estimateur de l’excès de vitesse moyen sur toute la période étudiée (avant et pendant gilets jaunes) des tests par rapport aux témoins. Il n’est pas significativement différent de zéro, ce qui parait évident.
@@ -5004,7 +4668,6 @@ On notera que le R2 corrigé pour ce modèle est très satisfaisant puisqu’il 
 
 <!-- p. 265 -->
 <!-- entete-page: ANNEXES 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Pour le modèle 3.1 :
 
@@ -5034,7 +4697,6 @@ On vient de voir que la période dite des gilets jaunes a bien été accompagné
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Grade 4 (E/VMA importants) :
 
@@ -5062,18 +4724,14 @@ Un premier résultat est à mentionner : durant la période critique, le nombre 
 
 <!-- p. 267 -->
 <!-- entete-page: ANNEXES 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 54 : évolution du nombre moyen d'excès de vitesse par grade et par département
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 38 : analyse de l'évolution de la sévérité des infractions
 
 <!-- tableau id=p268-t198 pages=268 -->
-Tableau n° 38 : analyse de l'évolution de la sévérité des infractions
+- **Titre** : Tableau n° 38 : analyse de l'évolution de la sévérité des infractions
 
 |  | Grade 1 | Grade 2 | Grade 3 | Grade 4 | Grade 5172 |
 | --- | --- | --- | --- | --- | --- |
@@ -5091,7 +4749,7 @@ Tableau n° 38 : analyse de l'évolution de la sévérité des infractions
 | › Chi2/F statistic | 835.432 | 172.313 | 25.937 | 42.741 | 9.1933 |
 | P value | 0.000 | 0.000 | 0.000 |  | 0.0000 |
 
-*** p < 0.001; ** p < 0.01; * p < 0.05.
+- **Note** : *** p < 0.001; ** p < 0.01; * p < 0.05.
 <!-- /tableau -->
 
 Avec les réserves mentionnées précédemment, l’effet de translation d’une partie des excès de vitesse de grade 1 vers le grade 5 fait peu de doute. La différence de différence est quant à elle significative pour le grade 1 et le grade 4. L’analyse globale de ces résultats montre que la crise des gilets jaunes, en lien avec la destruction des radars, a libéré les comportements des automobilistes contrevenants qui ont adopté alors une attitude plus répréhensible alors qu’ils percevaient un risque de sanction amoindri.
@@ -5102,7 +4760,6 @@ Cela suggère qu’en l’état la politique répressive est nécessaire, et que
 
 <!-- p. 269 -->
 <!-- entete-page: ANNEXES 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Analyse de la mortalité
 
@@ -5118,7 +4775,6 @@ On teste donc l’égalité des moyennes dans ces deux distributions à l’aide
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Une seconde question consiste à vérifier si on peut mettre en évidence un lien sévérité de l’excès de vitesse/mortalité en général.
 
@@ -5132,12 +4788,9 @@ L’analyse de la causalité met en évidence un lien positif entre ces excès e
 
 <!-- p. 271 -->
 <!-- entete-page: ANNEXES 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 39 : analyse économétrique, modèles 5.1 et 5.2
 
 <!-- tableau id=p271-t194 pages=271 -->
-Tableau n° 39 : analyse économétrique, modèles 5.1 et 5.2
+- **Titre** : Tableau n° 39 : analyse économétrique, modèles 5.1 et 5.2
 
 | α β | Model 5.1 › 0.8737 ** (0.2963) › 0.1967 *** (0.0198) | Model 5.2 (log) › -1.1713 *** (0.2026) › 0.8552 *** (0.0764) |
 | --- | --- | --- |
@@ -5147,17 +4800,15 @@ Tableau n° 39 : analyse économétrique, modèles 5.1 et 5.2
 | F statistic | 15.8217 | 16.1843 |
 | P value | 0.0000 | 0.0000 |
 
-*** p < 0.001; ** p < 0.01; * p < 0.05.
+- **Note** : *** p < 0.001; ** p < 0.01; * p < 0.05.
 <!-- /tableau -->
 
 Le coefficient β dans le modèle 5.2 log-linéarisé s’établit à 0,8552 (significatif a seuil de 1 pour mille), indique qu’une augmentation de la vitesse de 1% s’accompagne d’une augmentation du nombre de morts de 0,85 % ce qui paraît en première lecture excessif. Les variations du nombre de morts entre 2016 et 2018 sont expliquées à hauteur de 5,6 % par les variations d’excès de vitesse moyens.
 
 Une troisième question consiste à explorer cette relation sur les fenêtres temporelles avant et pendant l’épisode critique. On ne travaille donc pas en logarithmes (modèles 6.1 et 6.2).
 
-###### Tableau n° 40 : analyse économétrique, modèles 6.1 et 6.2
-
 <!-- tableau id=p271-t455 pages=271 -->
-Tableau n° 40 : analyse économétrique, modèles 6.1 et 6.2
+- **Titre** : Tableau n° 40 : analyse économétrique, modèles 6.1 et 6.2
 
 |  | Modèle 6.1 (pendant) | Modèle 6.2 (avant) |
 | --- | --- | --- |
@@ -5171,7 +4822,7 @@ Tableau n° 40 : analyse économétrique, modèles 6.1 et 6.2
 | F statistic | 13.7346 | 16.5727 |
 | P value | 0.0003 | 0.0000 |
 
-*** p < 0.001; ** p < 0.01; * p < 0.05.
+- **Note** : *** p < 0.001; ** p < 0.01; * p < 0.05.
 <!-- /tableau -->
 
 Cette relation est toujours significative et sensiblement identique dans les deux fenêtres temporelles.
@@ -5180,7 +4831,6 @@ Or, on sait que les excès au-delà de la VMA ont effectivement augmenté en moy
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 57 : personnes décédées
 
@@ -5190,12 +4840,9 @@ On tente cependant une modélisation économétrique de la relation destruction 
 
 <!-- p. 273 -->
 <!-- entete-page: ANNEXES 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
-
-###### Tableau n° 41 : analyse économétrique, modèles 7.0 et 7.1
 
 <!-- tableau id=p273-t198 pages=273 -->
-Tableau n° 41 : analyse économétrique, modèles 7.0 et 7.1
+- **Titre** : Tableau n° 41 : analyse économétrique, modèles 7.0 et 7.1
 
 | α | Modèle 7.0 › 3.0117 *** (0.3550) | Modèle 7.1 › 136.6278 *** (34.4171) |
 | --- | --- | --- |
@@ -5211,7 +4858,7 @@ Tableau n° 41 : analyse économétrique, modèles 7.0 et 7.1
 | › F statistic | -0.6332 | 5.033 |
 | › P value | 1 | 0.16939 |
 
-*** p < 0.001; ** p < 0.01; * p < 0.05 ;
+- **Note** : *** p < 0.001; ** p < 0.01; * p < 0.05 ;
 <!-- /tableau -->
 
 Les modèles 7.0 et 7.1 ne permettent pas de mettre en évidence le moindre lien de causalité entre l’épisode gilets jaunes et l’appartenance à un groupe plus ou moins affecté par la destruction des radars et le nombre de décédés comme de dommages à la population. Leurs résultats sont particulièrement mauvais (R2, p.value). Ce résultat pourrait paraître contradictoire avec celui que nous obtenons au modèle 5.1 et 5.2 qui mettent en évidence la causalité de l’excès de vitesse moyen sur ces grandeurs. Toutefois, les modèles 7.1 et 7.2 ne prennent pas en compte le trafic qui a pu être notablement affecté durant la période gilets jaunes. Or, si ce dernier a effectivement baissé en volume, cette variation peut masquer l’effet des évènements étudiés. Nous ne disposons pas des données de trafic.
@@ -5220,7 +4867,6 @@ Il vient que nous sommes donc dans l’impossibilité de confirmer ou d’infirm
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Conclusion
 
@@ -5236,7 +4882,6 @@ Enfin, cette étude met en lumière la dégradation des dispositifs techniques d
 
 <!-- p. 275 -->
 <!-- entete-page: ANNEXES 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Bibliographie
 
@@ -5254,7 +4899,6 @@ Treat, J.R., Joscelyn, K.B. (1971), A Study to Determine the Relationship Betwee
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 #### Addendum 1 : constitution des groupes « test »
 
@@ -5278,7 +4922,6 @@ On compare la distribution des groupes témoins (gris) et tests (orange) sur les
 
 <!-- p. 277 -->
 <!-- entete-page: ANNEXES 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Ces distributions sont très similaires, seul le TDRF présente une moyenne significativement supérieure chez les tests par rapport aux témoins.
 
@@ -5304,7 +4947,6 @@ Cette dégradation est-elle vraiment significative d’un point de vue statistiq
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 61 : comparaison des densités de distribution de l’attrition du taux de transformation des groupes témoin et test « pendant »
 
@@ -5326,7 +4968,6 @@ Pour rappel, la distance agrégée correspond à la somme de la dégradation nor
 
 <!-- p. 279 -->
 <!-- entete-page: ANNEXES 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Graphique n° 62 : distance normalisée entre les deux groupes de départements
 
@@ -5343,7 +4984,6 @@ Ces éléments nous permettent de conclure que les groupes « tests » et « té
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 #### Addendum 2 : structure de la base
 
@@ -5351,10 +4991,8 @@ La base de donnée sur laquelle nous travaillons est constituée de 40 départem
 
 La variable d’intérêt est la vitesse moyenne des excès constatés dans un département un mois donné ou la productivité moyenne des radars dans ce département le même mois.
 
-###### Tableau n° 42 : base de donnée de l’analyse dichotomique croisée
-
 <!-- tableau id=p280-t294 pages=280 -->
-Tableau n° 42 : base de donnée de l’analyse dichotomique croisée
+- **Titre** : Tableau n° 42 : base de donnée de l’analyse dichotomique croisée
 
 | Observations | Variable d’intérêt | Gilets jaunes | Type département | Gilets jaunes*Type département | Mois 1 | Mois 1 | Mois 1 | Mois 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5377,7 +5015,6 @@ L’indice i prend 40 valeurs différentes (départements étudiés), l’indice
 
 <!-- p. 281 -->
 <!-- entete-page: ANNEXES 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 #### Addendum 3
 
@@ -5397,7 +5034,6 @@ Les modèles 3.0’ et 3.1’ sont également entachés d’hétéroscédasticit
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### Résultats
 
@@ -5420,18 +5056,16 @@ Les résultats du modèle 3.0’ sont en ligne avec ceux du modèle 3.0, l’est
 | › F statistic | 17.3833 | 10.3106 |
 | P value | 0.0000 | 0.0000 |
 
-*** p < 0.001; ** p < 0.01; * p < 0.05.
+- **Note** : *** p < 0.001; ** p < 0.01; * p < 0.05.
 <!-- /tableau -->
 
 Le modèle 3.1’ diffère dans ses résultats de ceux du modèle 3.1 en ceci que δ n’est pas significatif, ce qui découle probablement du regroupement en fenêtres temporelles contrastant le taux de productivité moyen observé sur les territoires « tests » et « témoins ».
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 # Réponses des administrations et organismes concernés
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ### Sommaire
 
@@ -5448,7 +5082,6 @@ Le modèle 3.1’ diffère dans ses résultats de ceux du modèle 3.1 en ceci qu
 Destinataires n’ayant pas d’observation Monsieur le président du conseil départemental des Ardennes Monsieur le président du conseil départemental de l’Eure Monsieur le président du conseil départemental de l’Yonne Monsieur le président de Bordeaux Métropole Madame la présidente de la Métropole Aix-Marseille Provence Monsieur le président de la Métropole Européenne de Lille Monsieur le président de Grenoble-Alpes Métropole Madame la présidente de Nantes Métropole
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -5470,7 +5103,6 @@ Elle recommande en substance une stratégie globale et multidimensionnelle, au t
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 En termes organisationnels, la Cour propose une gouvernance rénovée et élargie de la politique de sécurité routière, comportant une dimension interministérielle plus marquée. Elle recommande notamment le rattachement conjoint de la délégation à la sécurité routière aux ministères chargés de l’Intérieur et des Transports.
 
@@ -5489,7 +5121,6 @@ Je relève aussi que la Cour, tout en ayant pris acte de l’efficacité des rad
 Ceux-ci ont en effet toujours mis en avant le caractère préventif du contrôle automatisé, rappelant à la fois le rôle local d’un équipement de terrain sur l’accidentalité et la portée nationale du parc de radars sur le comportement général des usagers de la route. Ces deux effets sont documentés. Ainsi, la « publicité locale » (panneaux d’avertissement) est complétée par une information nationale (carte des radars). La circonstance que les modalités du porter-à-connaissance du public ont pu évoluer ne signifie pas que la doctrine générale a subi des variations qui en auraient rendu plus difficile la compréhension par le grand public.
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -5511,7 +5142,6 @@ Bien que d’autres États membres présentent un taux inférieur, cela n’a pa
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 3°- Concernant plus précisément les recommandations figurant dans le projet de rapport, elles appellent de ma part les observations suivantes.
 
@@ -5528,7 +5158,6 @@ S'agissant de la recommandation n°4 : « Dans le cadre de la réforme de la ré
 De plus, avec l’adoption définitive de la loi Sécurité globale, 2 000 réservistes issus de la société civile devraient être formés en 2022. Certains seront affectés dans les unités autoroutières des CRS où ils recevront une semaine de formation supplémentaire, en plus des trois semaines de formation initiale que tous les réservistes suivront, une fois sélectionnés.
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -5550,7 +5179,6 @@ La police nationale dispose d’une panoplie d’actions informatives de préven
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 S’agissant des gendarmes, cette recommandation découle d’une observation sur la baisse d’effectifs enregistrée en matière de sécurité routière et sur la baisse des actions de prévention de 20 % en dix ans. Cette recommandation paraît judicieuse puisque son application permettrait d’assurer une meilleure coordination de la politique de prévention au niveau départemental.
 
@@ -5565,7 +5193,6 @@ J’y suis réticent car cette nouvelle commission complexifierait une « comito
 S'agissant de la recommandation n° 13 proposant « dans les départements, [de] remplacer la commission consultative des usagers de la route et la commission départementale de la sécurité routière par un conseil territorial de la sécurité routière (CTSR) exerçant des compétences consultatives plus larges et associant l'ensemble des parties prenantes de cette politique, à l'instar du Conseil national de la sécurité routière (CNSR) », elle est bienvenue, car de nature à simplifier et à rationaliser la « comitologie », en concentrant les sujets relatifs à la sécurité routière au sein d'une même instance réunissant tous les acteurs.
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -5589,7 +5216,6 @@ Ainsi, la mise en place de plans nationaux et départementaux, comme préconisé
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Je prends note de la recommandation n°16 : de « Supprimer le compte d’affectation spéciale (CAS), le Contrôle de la circulation et de stationnement routier » et « regrouper l’ensemble des dépenses de sécurité routière dans une annexe budgétaire unique, permettant de faire un lien avec les plans de sécurité routière et préservant une identification de l’usage du produit des amendes de circulation ».
 
@@ -5600,7 +5226,6 @@ En tout état de cause, toute réflexion sur une évolution devra tenir compte d
 La Cour recommande « pour certaines mesures pour lesquelles l’adhésion des citoyens est déterminante, [de] procéder à des expérimentations sur la base de l’article 37-1 de la Constitution » (recommandation n° 17). Cette recommandation générale est intéressante et la Cour relève qu’elle a déjà fait l’objet d’au moins une application. C’est au cas par cas que cette proposition doit être mise en œuvre, dans le respect des conditions définies par le Conseil constitutionnel (en particulier décisions n° 2004-503 DC du 12 août 2004, cons. 14, et n° 2011-635 DC du 4 août 2011, cons. 17 et suiv.).
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -5622,7 +5247,6 @@ Cet exemple suffit à illustrer une absence évidente de concertation, une réti
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Comme le projet de rapport, je constate également que la politique nationale de sécurité routière est marquée par certains biais qui nuisent à son efficacité :
 
@@ -5637,7 +5261,6 @@ Je tiens par ailleurs à souligner la nécessité de conserver une parfaite lisi
 Enfin, il est décisif de favoriser le développement d’innovations, d’expérimentations de comparaisons internationales dans tous les domaines concernés (infrastructures, comportement des conducteurs, véhicules…). Pour cela l’aide du CEREMA s’avère indispensable, car elle met à disposition de l’ensemble des maîtres d’ouvrages routiers et des autres acteurs une expertise de haut niveau qui doit veiller à rester indépendante.
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -5667,7 +5290,6 @@ Les organismes communaux et intercommunaux emploient 1,4 million d’agents et s
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 - l’urbanisme et l’organisation des transports,
 
@@ -5690,7 +5312,6 @@ Sur les actions de sensibilisation, de formation et afin d’encourager les admi
 Enfin, la mise en œuvre par les collectivités territoriales des recommandations ambitieuses de la Cour, ne pourra se faire qu’avec l’appui technique et financier de l’État pour encourager une meilleure gouvernance de la sécurité routière.
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -5716,7 +5337,6 @@ Même si le Conseil départemental des Bouches-du-Rhône n’a que peu d’actio
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 Avec notamment l’action « Partage ta route » à destination des collégiens, le Conseil départemental des Bouches-du-Rhône s’attache à impliquer et sensibiliser la population dès le plus jeune âge pour agir le plus efficacement possible sur les générations futures et limiter tant que faire se peut les comportements dangereux conduisant à des accidents parfois dramatiques dont on sait que les jeunes (16-24 ans) en sont souvent victimes ou acteurs.
 
@@ -5735,7 +5355,6 @@ Cela permet au Conseil départemental des Bouches-du-Rhône d’évaluer réguli
 Néanmoins, les difficultés que nous rencontrons parfois pour obtenir toutes les informations utiles sur les circonstances d’un accident sont des freins quant à une plus grande efficacité de notre dispositif. Comme vous le précisez dans le rapport, une meilleure collaboration notamment avec les services de secours et de maintien de l’ordre serait d’une réelle utilité pour l’ensemble des acteurs et pour l’Intérêt Général.
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -5761,7 +5380,6 @@ Le Département tient à saluer particulièrement votre analyse et à vous remer
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 ###### RÉPONSE DU PRÉSIDENT DU CONSEIL DÉPARTEMENTAL DE LA GIRONDE
 
@@ -5776,7 +5394,6 @@ le département de la Gironde travaille déjà en lien étroit avec la Préfectu
 par ailleurs, le département participe à différents réseaux (COTITA, Club SER...) source de veille technique et réglementaire ainsi que d’échanges de bonnes pratiques ou expérimentations qu’il convient de maintenir ;
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
@@ -5792,7 +5409,6 @@ Enfin, le département de la Gironde aimerait revenir sur la problématique des 
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La politique publique de sécurité routière - juin 2021 -->
 
 <!-- tableau id=p304-t154 pages=304 -->
 |  |

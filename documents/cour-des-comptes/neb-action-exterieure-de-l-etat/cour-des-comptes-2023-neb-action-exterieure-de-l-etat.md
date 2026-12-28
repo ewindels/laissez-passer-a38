@@ -151,10 +151,8 @@ La mission Action extérieure de l’État représente 0,56 % du budget de l’�
 
 Le budget de la mission connaît une hausse à périmètre courant de 5,21 % en CP (+ 4,5 % en 2022). Cette évolution est marquée par une hausse en CP du programme 105 (+ 6,61 %), du programme 151 (+ 4,44 %) et du programme 185 (+ 1,77 %).
 
-###### crédits ouverts en LFI pour 2023 par programme à périmètre courant, en CP en M€
-
 <!-- tableau id=p011-t574 pages=11 -->
-crédits ouverts en LFI pour 2023 par programme à périmètre courant, en CP en M€
+- **Titre** : crédits ouverts en LFI pour 2023 par programme à périmètre courant, en CP en M€
 
 | En M€ | AE | Évolution LFI 2023/LFI 2022 | CP | Évolution LFI 2023/LFI 2022 |
 | --- | --- | --- | --- | --- |
@@ -162,9 +160,9 @@ crédits ouverts en LFI pour 2023 par programme à périmètre courant, en CP en
 | Programme 151 | 391,64 | \+ 4,74 % | 391,41 | \+ 4,44% |
 | Programme 185 | 743,76 | \+ 1,77 % | 743,76 | \+ 1,77 % |
 | Mission Action extérieure de l’État | 3 220,17 | \+ 5,38 % | 3 218,13 | \+ 5,21 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -234,10 +232,8 @@ En LFI 2023, les crédits de la mission (3 218,13 M€ en CP) augmentent de 159,
 
 Sur la période 2019-2023, à périmètre courant pour l’ensemble de la mission, les crédits LFI ont augmenté de 12,06 % en AE et 12,19 % en CP.
 
-###### décomposition des hypothèses de programmation de la mission AEE en CP (en M€)
-
 <!-- tableau id=p013-t413 pages=13 -->
-décomposition des hypothèses de programmation de la mission AEE en CP (en M€)
+- **Titre** : décomposition des hypothèses de programmation de la mission AEE en CP (en M€)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -245,9 +241,9 @@ décomposition des hypothèses de programmation de la mission AEE en CP (en M€
 | › | 0 M€ | 33 M€ | 102 M€ | 0 M€ | 0 M€ | 57 M€ |  |  |  |
 | ›› |  |  |  |  |  |  | -33 M€ | -83 M€ |  |
 | ››› LFI 2022 | Périmètre et transfert | FDC et ADP | Evolution des dépenses ou inéluctables obligatoires | Autre évolution tendancielle | exceptionnelles Dépenses | Nouvelles dépenses pérennes | structurelles Economies | non reconductibles Economies | LFI 2023 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données MEAE
+- **Source** : Cour des comptes d’après données MEAE
+<!-- /tableau -->
 
 Plusieurs mesures nouvelles ont été votées HT2 en LFI 2023 sur les trois programmes. Le recensement ci-dessous de ces mesures nouvelles, qui a pour source les données fournies par le MEAE, fait l’objet d’une différence d’approches entre le MEAE et la direction du budget (DB) sur certains points. S’agissant des dépenses de fonctionnement, la DB considère par exemple que « les facteurs économiques exogènes comme l’inflation ne sont comptabilisés en tant que « tendanciel », au cours de la préparation du PLF, que lorsqu’un lien direct (tel qu’une indexation contractuelle) existe entre ce facteur de coût et la dépense sous-jacente ». La DB, selon laquelle le MEAE minore la part des évolutions de la dépense dues à des choix budgétaires, ne fournit pas pour autant de contre-expertise détaillée et exhaustive de la présentation par le MEAE des mesures nouvelles.
 
@@ -311,10 +307,8 @@ Le nouveau montant total versé au programme prend aussi en compte le changement
 
 Sur le titre 2, sur l’enveloppe de mesures catégorielles arbitrées en LFI 2023, hors mesures interministérielles destinées à améliorer le pouvoir d’achat et mesures catégorielles classiques annuelles du ministère (revalorisation des agents de droit local et mesures individuelles de cartographie), les mesures nouvelles significatives, pérennes, de la mission Action extérieure de l’État sont réparties de la façon suivante :
 
-###### mesures nouvelles T2 mission AEE 2023
-
 <!-- tableau id=p015-t427 pages=15 -->
-mesures nouvelles T2 mission AEE 2023
+- **Titre** : mesures nouvelles T2 mission AEE 2023
 
 |  | Mission AEE 2023 – Mesures nouvelles | Coût |
 | --- | --- | --- |
@@ -327,9 +321,9 @@ mesures nouvelles T2 mission AEE 2023
 | ›› 2e tranche du plan de convergence des rémunérations entre agents titulaires et contractuels affectés à l'étranger (autres fonctions) |  | 238 602,02 € |
 | ›› Revalorisation indemnité supplémentaire VI |  | 779 000,00 € |
 | Total |  | 4 241 673,87 € |
-<!-- /tableau -->
 
-Source : données MEAE
+- **Source** : données MEAE
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -469,15 +463,15 @@ Sur le programme 185, l’ensemble des crédits a été programmé en AE=CP.
 3 218,13
 
 <!-- tableau id=p020-t241 pages=20 -->
-3 114,77
+- **Titre** : 3 114,77
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 69,46 | 3,69 |  | 2,60 | 1,77 |  |  |  |  |
 | LFI 2023 | attributions de produits Fonds de concours et | Reports de dépenses de 2022 vers 2023 | Sous-budgétisations | Aléas de gestion | Nouvelles dépenses | Economies de constatation | discrétionnaires Economies | Reports de dépenses de 2023 vers 2024 | Exécution 2023 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### A - Des taux de mise en réserve relevés en cours de gestion pour atteindre les objectifs de soutenabilité des finances publiques en 2023
 
@@ -492,10 +486,8 @@ Sur le titre 2 : Le taux de réserve légal est de 0,5 % des crédits LFI des tr
 <!-- p. 21 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
-###### Tableau n°3 : taux de mise en réserve T2 par programme
-
 <!-- tableau id=p021-t116 pages=21 -->
-Tableau n°3 : taux de mise en réserve T2 par programme
+- **Titre** : Tableau n°3 : taux de mise en réserve T2 par programme
 
 | Crédits T2 | Crédits LFI 2023 | Réserve de précaution | Ratio |
 | --- | --- | --- | --- |
@@ -503,9 +495,9 @@ Tableau n°3 : taux de mise en réserve T2 par programme
 | › P151 | 250 332 832 € | 1 251 664 € | 0,5% |
 | ›› P185 | 72 584 671 € | 362 924 € | 0,5% |
 | › Mission AEE | 1 097 629 076 € | 5 488 146 € | 0,5% |
-<!-- /tableau -->
 
-Source : données MEAE
+- **Source** : données MEAE
+<!-- /tableau -->
 
 Pour le programme 185, sur les SCSP des trois opérateurs (AEFE, Campus France, Institut Français), un taux de 0,5% a aussi été retenu sur la part de SCSP relevant de dépenses de personnel.
 
@@ -692,10 +684,8 @@ Ces redéploiements ont également permis de réaliser, en fin de gestion, un pa
 
 b) T2
 
-###### taux de consommation du T2 de la mission AEE
-
 <!-- tableau id=p028-t280 pages=28-29 -->
-taux de consommation du T2 de la mission AEE
+- **Titre** : taux de consommation du T2 de la mission AEE
 
 |  | Crédits T2-Programme 105 |  | Total |
 | --- | --- | --- | --- |
@@ -738,10 +728,8 @@ a) T2
 
 La mission laisse un solde de crédits T2 en fin de gestion de 35,82 M€, dont 9,13 M€ de crédits CAS, lié au gain au change et à des mesures catégorielles qui n’ont pu être exécutées en cours d’année 2023.
 
-###### soldes crédits non consommés T2
-
 <!-- tableau id=p029-t362 pages=29 -->
-soldes crédits non consommés T2
+- **Titre** : soldes crédits non consommés T2
 
 | Crédits T2 - Mission AEE | HCAS | CAS | Total |
 | --- | --- | --- | --- |
@@ -754,9 +742,9 @@ soldes crédits non consommés T2
 | ›› Crédits disponibles après dégel RP | 939 801 520 € | 167 233 391 € | 1 107 034 911 € |
 | › Exécution 2023 | 913 104 160 € | 158 108 040 € | 1 071 212 200 € |
 | › Solde de fin de gestion après dégel RP | 26 697 360 € | 9 125 351 € | 35 822 711 € |
-<!-- /tableau -->
 
-Source : données MEAE, présentation Cour
+- **Source** : données MEAE, présentation Cour
+<!-- /tableau -->
 
 b) HT2
 
@@ -841,26 +829,22 @@ Les crédits de titre 2 votés en loi de finances initiale pour 2023 pour la mis
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### exécution des crédits de titre 2
-
 <!-- tableau id=p032-t116 pages=32 -->
-exécution des crédits de titre 2
+- **Titre** : exécution des crédits de titre 2
 
 |  | Programme 105 › AE | Programme 105 › CP | Programme 151 › AE | Programme 151 › CP | Programme 185 › AE | Programme 185 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 774 711 573 € | 774 711 573 € | 232 042 058 € | 232 042 058 € | 72 584 671 € | 72 584 671 € | 1 097 629 076 € | 1 097 629 076 € |
 | › Crédits disponibles | 774 669 520 € | 774 669 520 € | 228 597 955 € | 228 597 955 € | 79 786 364 € | 79 786 364 € | 1 107 034 911 € | 1 107 034 911 € |
 | › Crédits consommés | 742 542 019 € | 742 542 019 € | 250 368 851 € | 250 368 851 € | 78 301 330 € | 78 301 330 € | 1 071 212 200 € | 1 071 212 200 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 La mission laisse un solde de fin de gestion de 35,8 M€. Cette sous-exécution s’explique notamment par le gain au change et des mesures catégorielles qui n’ont pu être exécutées en cours d’année 2023.
 
-###### facteurs d’évolution de la masse salariale
-
 <!-- tableau id=p032-t317 pages=32 -->
-facteurs d’évolution de la masse salariale
+- **Titre** : facteurs d’évolution de la masse salariale
 
 | Facteurs d'évolution de la masse salariale hors en M€ CAS Pensions de 2021 à 2022 › Dépenses de personnel 2022 869,75 |  |
 | --- | --- |
@@ -875,9 +859,9 @@ facteurs d’évolution de la masse salariale
 | Rebasages de dépenses au profil atypique | 1,37 |
 | Autres variations de dépenses | 13,03 |
 | Dépenses de personnel 2023 913,1 |  |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Le socle d’exécution 2023 hors compte d’affectation spéciale (CAS) Pensions du MEAE s’élève à 1 056,2 M€.
 
@@ -886,10 +870,8 @@ Le ministère bénéficie en 2023 d’une enveloppe catégorielle de 15,76 M€,
 <!-- p. 33 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
-###### mesures catégorielles exécutées en 2023
-
 <!-- tableau id=p033-t116 pages=33 -->
-mesures catégorielles exécutées en 2023
+- **Titre** : mesures catégorielles exécutées en 2023
 
 |  | Mesures catégorielles | Exécution 2023 |
 | --- | --- | --- |
@@ -914,9 +896,9 @@ mesures catégorielles exécutées en 2023
 | ›› Fluidification du déroulement des carrières |  | 1 009 115 € |
 | ›› Valorisation des fonctions d’expertise |  | 203 916 € |
 | TOTAL |  | 13 349 847 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Le plafond d’emplois de la mission Action extérieure de l’État était prévu en LFI à 12 173 ETPT, soit une évolution de +65 ETPT par rapport au plafond fixé en LFI 2022 (12 108 ETPT).
 
@@ -935,18 +917,16 @@ Au cours de l’année 2023, l’évolution du plafond d’emplois de l’ensemb
 
 Le regroupement auprès du ministère de l’Europe et des affaires étrangères des effectifs chargés du soutien au sein des réseaux de l’État à l’étranger est intervenu en 2019. Le plafond d’emplois a été exécuté à hauteur de 12 114 ETPT (8 186 ETPT sur le P105, 3 164 ETPT sur le P151 et 764 ETPT sur le P185).
 
-###### plafond d’emplois et exécution (en ETPT pour la mission)
-
 <!-- tableau id=p034-t373 pages=34 -->
-plafond d’emplois et exécution (en ETPT pour la mission)
+- **Titre** : plafond d’emplois et exécution (en ETPT pour la mission)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d’emplois de la mission (LFI+ LFG + mouvements en gestion) | 11 888 | 12 115 | 12 088 | 12 105 | 12 108 | 12 173 |
 | Emplois de la mission exécutés | 11 851 | 12 076 | 12 018 | 12 080 | 12 097 | 12 114 |
-<!-- /tableau -->
 
-Source : données Chorus, présentation Cour des comptes
+- **Source** : données Chorus, présentation Cour des comptes
+<!-- /tableau -->
 
 ###### plafond d’emplois et exécution (en EPTP pour la mission)
 
@@ -1016,9 +996,9 @@ schéma d’emplois de la mission AEE 2021-2023
 | dont sorties pour retraite | 142 | 151 | 192 | 143 |
 | Entrées | 3 033 | 2 866 | 2 816 | 2 815 |
 | Variation des ETP (entrées moins sorties totales) | 66 | -81 | 101 | 107 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Le schéma d’emplois de 107 ETP s’est traduit par des recrutements qui se sont échelonnés au cours de l’année, selon trois modalités de recrutements ayant un impact en ETPT différent :
 
@@ -1033,10 +1013,8 @@ Le schéma d’emplois de 107 ETP s’est traduit par des recrutements qui se so
 
 - enfin, les postes à pourvoir dans des directions requérant des compétences spécialisées (immobilier ou numérique par exemple) ont été pourvus par des contractuels, le MEAE ne disposant pas systématiquement des compétences en interne.
 
-###### exécution du schéma d’emploi
-
 <!-- tableau id=p036-t255 pages=36 -->
-exécution du schéma d’emploi
+- **Titre** : exécution du schéma d’emploi
 
 | Catégories d'emplois | Schéma d'emplois › 2023 en ETP |
 | --- | --- |
@@ -1045,9 +1023,9 @@ exécution du schéma d’emploi
 | G4 – Militaires | -1 |
 | G5 – ADL | -38 |
 | Total | \+107 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Les contraintes décrites ci-dessus ont justifié un recrutement composé en grande partie de contractuels. Cela s’explique par la création de postes dans des directions nécessitant des compétences très spécialisées, en matière de numérique ou d’immobilier notamment, non disponibles en interne et qui ont donc été pourvus par des contractuels.
 
@@ -1062,10 +1040,8 @@ Les motifs du recours à des emplois de contractuels en 2023 sont donc liés à 
 
 Les crédits inscrits en LFI 2023 au titre des dépenses de fonctionnement (879,5 M€) sont en baisse de 3,2 % par rapport à ceux figurant en LFI 2022 (908,6 M€). En exécution, les dépenses sont en hausse de 10 M€ par rapport à l’an dernier.
 
-###### crédits du titre 3 (M€)
-
 <!-- tableau id=p037-t205 pages=37 -->
-crédits du titre 3 (M€)
+- **Titre** : crédits du titre 3 (M€)
 
 | En M€ |  | AE | CP |
 | --- | --- | --- | --- |
@@ -1079,9 +1055,9 @@ crédits du titre 3 (M€)
 | + | 2023 | 518,9 | 517,4 |
 |  | Variation | -1,7% | -2% |
 | Total mission 2022 |  | 898,6 | 893,3 |
-<!-- /tableau -->
 
-Source : données AEBE
+- **Source** : données AEBE
+<!-- /tableau -->
 
 a) Programme 105
 
@@ -1112,19 +1088,17 @@ En LFI 2023, le titre 6 de la mission représente 1 132,3 M€ en AE=CP, soit un
 
 Sur l’ensemble de la mission, les dépenses d’intervention ont été exécutées à hauteur de 1 069,3 M€, soit une quasi stabilité par rapport à l’exécution 2022. Les dépenses d’intervention ont représenté, en CP, 64,4 % des dépenses du programme 105, 89,1 % du programme 151 et 21,9 % du programme 185.
 
-###### dépenses d’intervention
-
 <!-- tableau id=p038-t479 pages=38 -->
-dépenses d’intervention
+- **Titre** : dépenses d’intervention
 
 | En CP, en M€ | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- |
 | Dépenses de guichet | 113,3 | 137,4 | 152,5 |
 | Dépenses discrétionnaires | 870,2 | 937,6 | 915 |
 | Total des dépenses d'intervention | 998,2 | 1 075 | 1 069,3 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 a) Programme 105
 
@@ -1215,18 +1189,16 @@ En définitive, la hausse de 2,5 M€ est principalement liée à une reprise de
 
 Les dépenses d’investissement du programme 105 ont connu une forte augmentation durant l’exercice 2023. Les dépenses progressent ainsi de 25,4 M€ en AE et de 11,7 M€ en CP, soit une croissance de 93,7 % en AE et de 20,6 % en CP. Le niveau d’exécution s’établit à 108,41 M€ en AE et 70,4 M€ en CP. Cette forte croissance, notamment en AE, s’explique par la reprise des opérations de travaux en sortie de la pandémie de COVID et par l’augmentation du coût des marchés sous l’effet de l’inflation mondiale. Elle est également la conséquence d’un renforcement des moyens du ministère alloués en PLF 2023 à la sécurisation des emprises à l’étranger (+5 M€) et à la rénovation du patrimoine immobilier (+15 M€). Ces dépenses d’investissement répondent à une programmation établie selon les besoins signalés et les aléas divers survenant au cours de l’année (catastrophes naturelles, dégradation sécuritaire).
 
-###### dépenses d’investissement de la mission AEE
-
 <!-- tableau id=p041-t513 pages=41 -->
-dépenses d’investissement de la mission AEE
+- **Titre** : dépenses d’investissement de la mission AEE
 
 | En CP, en M€ | LFI 2022 | Exéc. 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- |
 | Investissements (AE) | 82,4 | 56 | 101,6 | 108,4 |
 | Investissements (CP) | 78,7 | 57,2 | 92,6 | 70,4 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 a) Les dépenses immobilières
 
@@ -1349,7 +1321,7 @@ Le volume d’engagements qui donnera lieu à des décaissements futurs est d’
 ###### 2 - Les charges à payer
 
 <!-- tableau id=p045-t240 pages=45 -->
-Le montant des charges à payer mis à jour au 2 janvier 2024 est détaillé ci-dessous par programme :
+- **Titre** : Le montant des charges à payer mis à jour au 2 janvier 2024 est détaillé ci-dessous par programme :
 
 |  | Programme | CP |
 | --- | --- | --- |
@@ -1357,16 +1329,16 @@ Le montant des charges à payer mis à jour au 2 janvier 2024 est détaillé ci-
 |  | 151 | 524 051 € |
 |  | 185 | 35 266 € |
 | Total |  | 6 445 114 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Les 6,4 M€ de charges à payer, constitués essentiellement de factures non encore réceptionnées ou de services faits réalisés après la fin de gestion, seront sollicités en reports et exécutés en 2024.
 
 ###### 3 - Les restes à payer
 
 <!-- tableau id=p045-t461 pages=45 -->
-Les engagements non couverts par des paiements s’élèvent à 171,7 M€, l’échéancier de paiement mis à jour au 10 janvier 2022 se décomposant comme suit :
+- **Titre** : Les engagements non couverts par des paiements s’élèvent à 171,7 M€, l’échéancier de paiement mis à jour au 10 janvier 2022 se décomposant comme suit :
 
 |  | Engagements non couverts par des paiements au 31/12/2023 | CP 2024 sur engagements antérieurs à 2024 | CP 2025 sur engagements antérieurs à 2024 | CP 2026 et au-delà sur engagements antérieurs à 2024 |
 | --- | --- | --- | --- | --- |
@@ -1374,9 +1346,9 @@ Les engagements non couverts par des paiements s’élèvent à 171,7 M€, l’
 | › Programme 151 | 1 117380 € | 644 673 € | 472 707 € | - € |
 | ›› Programme 185 | 1 991 096 € | 1 230 139 € | 760 957 € | - € |
 | Total | 171 689 949 € | 51 058 143 € | 51 298 625 € | 69 064 961 € |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Pour le programme 105, les restes à payer concernent :
 
@@ -1404,9 +1376,9 @@ Pour la période 2022-2023, l’évolution tendancielle des dépenses de la miss
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission AEE | 3 055 713 556 € | 3 058 628 529 € | 3 220 167 697 € | 3 218 125 876 € | 5,38% | 5,21% |
 | › Mission AEE HT2 | 2 029 548 921 € | 2 032 463 894 € | 2 122 538 621 € | 2 120 496 800 € | 4,58% | 4,33% |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 À périmètre constant, pour l’ensemble de la mission AAE, l’évolution tendancielle est de 6,54 % en AE et 6,38 % en CP. Pour les crédits hors titre 2, cette augmentation est respectivement de 6,33 % en AE et 6,08 % en CP.
 
@@ -1415,9 +1387,9 @@ Source : MEAE
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission AEE | 3 055 713 556 € | 3 058 628 529 € | 3 255 658 717 € | 3 253 616 896 € | 6,54 % | 6,38 % |
 | › Mission AEE HT2 | 2 029 548 921 € | 2 032 463 894 € | 2 158 029 641 € | 2 155 987 820 € | 6,33 % | 6,08 % |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 ### VI - L’incidence des dépenses sur l’environnement
 
@@ -1576,10 +1548,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À SA POLITIQUE D’ACTION EXTÉRIEURE
 
 55
 
-###### le financement des opérateurs (en M€, hors Atout France)
-
 <!-- tableau id=p055-t138 pages=55 -->
-le financement des opérateurs (en M€, hors Atout France)
+- **Titre** : le financement des opérateurs (en M€, hors Atout France)
 
 | En CP, en M€ | LFI 2021* | Exécution 2021 | LFI 2022* | Exécution 2022 | LFI 2023* | Exécution 2023** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1592,9 +1562,9 @@ le financement des opérateurs (en M€, hors Atout France)
 | Dépenses | 1 193,28 | 1 091,18 | 1 186,54 | 1 172,88 | 1 244,67 | 1 265,50 |
 | dont personnels (titre 2) | 813,12 | 787,90 | 822,16 | 826,73 | 867,63 | 870,23 |
 | dont autres (hors titre 2) | 380,16 | 303,28 | 364,38 | 346,15 | 377,04 | 395,28 |
-<!-- /tableau -->
 
-Source : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données du dernier budget rectificatif de l’opérateur
+- **Source** : Cour des comptes – *montant inscrit en LFI retraité de la réserve de précaution, **données du dernier budget rectificatif de l’opérateur
+<!-- /tableau -->
 
 ###### emplois sous plafond prévus et réalisés des opérateurs de la mission Action extérieure de l’État (hors Atout France)
 
@@ -1814,10 +1784,8 @@ ANNEXES
 
 65
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p065-t143 pages=65 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -1865,7 +1833,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t134 pages=68 -->
-2- Exécution par titres
+- **Titre** : 2- Exécution par titres
 
 | En M€ | Mission AEE › En M€ | AE | T2 › AE | T2 › CP | AE | T3 › AE | T3 › CP | AE | T5 › AE |  | T5 › CP | AE | T6 | T6 › CP | AE | T7 |  | T7 › CP |  | AE | TOTAL | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1884,7 +1852,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 | Total mission 2023 |  |  |  |  | 908,63 |  | 903,37 |  |  | 109,62 | 70,38 | 1 067,87 |  | 1 069,28 |  |  | 0,19 |  | 0,19 | 2 086,32 |  | 2 043,22 |
 | Restitution Chorus inf-bud-40 réalisée le 4 janvier 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-* Les montants indiqués en exécution ne sont pas corrigés des éventuelles erreurs d'imputation.
+- **Note** : * Les montants indiqués en exécution ne sont pas corrigés des éventuelles erreurs d'imputation.
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -1894,7 +1862,7 @@ ANNEXES
 69
 
 <!-- tableau id=p069-t122 pages=69-70 -->
-3- Exécution par action et sous-action
+- **Titre** : 3- Exécution par action et sous-action
 
 |  | Mission AEE HT2 › En M€ | Exécuté 2022 › AE | Exécuté 2022 › CP | Exécuté 2023 › AE | Exécuté 2023 › CP | Evolution exécution › AE | Evolution exécution › CP | Evolution exécution en % › AE | Evolution exécution en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1961,7 +1929,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p071-t096 pages=71 -->
-71
+- **Titre** : 71
 
 | Mission AEE HT2 | Exécuté 2022 | Exécuté 2023 | Evolution exécution | Evolution exécution en % |
 | --- | --- | --- | --- | --- |
@@ -1973,7 +1941,7 @@ ANNEXES
 <!-- entete-page: 72 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t122 pages=72 -->
-4- Taux d’exécution des crédits disponibles
+- **Titre** : 4- Taux d’exécution des crédits disponibles
 
 | M€ | + | Gestion 2022 › Crédits disponibles | Gestion 2022 › Crédits consommés | Gestion 2022 › Taux de consommation | Gestion 2023 › Crédits disponibles | Gestion 2023 › Crédits consommés | Gestion 2023 › Taux de consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1985,9 +1953,9 @@ ANNEXES
 |  | CP | 751,79 | 749,49 | 99,7 % | 745,50 | 740,71 | 99,4 % |
 | Total mission | AE | 3 144,10 | 3 045,07 | 96,9 % | 3 280,99 | 3 156,93 | 96,2 % |
 |  | CP | 3 111,86 | 3 040,23 | 97,7 % | 3 223,31 | 3 113,83 | 96,6 % |
-<!-- /tableau -->
 
-Source : données MEAE et LFEXE, présentation Cour
+- **Source** : données MEAE et LFEXE, présentation Cour
+<!-- /tableau -->
 
 <!-- p. 73 -->
 
@@ -2049,7 +2017,7 @@ Le rattachement de crédits de fonds de concours et attributions de produits sur
 Par ailleurs, 80 000 € en AE=CP ont été annulés sur le fonds de concours 1-3-00559 « Participation de tiers non métropolitains aux projets liés à la diplomatie culturelle et d’influence ».
 
 <!-- tableau id=p074-t225 pages=74 -->
-La liste des fonds de concours et attributions de produits figure ci-après :
+- **Titre** : La liste des fonds de concours et attributions de produits figure ci-après :
 
 | Programme | N° | Taux de restitution | LIBELLE FDC › Participation de la Commission européenne aux |
 | --- | --- | --- | --- |
@@ -2075,7 +2043,7 @@ La liste des fonds de concours et attributions de produits figure ci-après :
 ANNEXES
 
 <!-- tableau id=p075-t096 pages=75 -->
-75
+- **Titre** : 75
 
 | Programme | N° | Taux de restitution | LIBELLE FDC |
 | --- | --- | --- | --- |
@@ -2096,9 +2064,9 @@ ANNEXES
 | › | 2-3-00002 | 100% | d’établissements culturels et d’enseignement situés à l’étranger |
 | › 185 |  |  | Produit des recettes perçues au titre de l'activité de la |
 | › | 2-3-00585 | 100% | diplomatie culturelle et d'influence de la France à l'étranger (ex EAF) |
-<!-- /tableau -->
 
-Source : données MEAE, présentation Cour
+- **Source** : données MEAE, présentation Cour
+<!-- /tableau -->
 
 Le suivi de l’exécution en recettes et en dépenses donne lieu à des échanges réguliers entre la sous-direction du budget, la sous-direction de la comptabilité et les services prescripteurs pour vérifier l’exécution de ces crédits au regard des restitutions Chorus. Les différents exercices budgétaires sont l’occasion d’actualiser les prévisions de rattachement et d’exécution.
 
@@ -2147,10 +2115,8 @@ ANNEXES
 
 77
 
-###### Transferts entrants (HT2) :
-
 <!-- tableau id=p077-t116 pages=77 -->
-Transferts entrants (HT2) :
+- **Titre** : Transferts entrants (HT2) :
 
 | Programme récepteur | Programme émetteur | Ministère › Économie, finances et | Objet du mouvement › Frais de mission du cabinet du représentant personnel du Président | AE (€) | CP (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -2195,7 +2161,7 @@ Transferts entrants (HT2) :
 ANNEXES
 
 <!-- tableau id=p079-t096 pages=79 -->
-79
+- **Titre** : 79
 
 | Programme récepteur | Programme émetteur | Ministère | Objet du mouvement | AE (€) | CP (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -2211,17 +2177,15 @@ ANNEXES
 | 185 | 310 | Justice |  | 46 141 | 46 141 |
 | › |  |  | Frais de mission |  |  |
 | 185 | 224 | Culture | collaborateurs M. Martinez Cambodge | 25 000 | 25 000 |
-<!-- /tableau -->
 
-Source : données MEAE, présentation Cour
+- **Source** : données MEAE, présentation Cour
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-###### Transfert sortants (HT2) :
-
 <!-- tableau id=p080-t116 pages=80 -->
-Transfert sortants (HT2) :
+- **Titre** : Transfert sortants (HT2) :
 
 | Programme › récepteur | Programme › émetteur | Ministère | Objet du mouvement | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2243,7 +2207,7 @@ Transfert sortants (HT2) :
 ANNEXES
 
 <!-- tableau id=p081-t096 pages=81 -->
-81
+- **Titre** : 81
 
 | Programme › récepteur | Programme › émetteur | Ministère | Objet du mouvement | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2251,14 +2215,12 @@ ANNEXES
 | 178 | 105 | Armées | Commande auprès du titulaire d'un marché porté par le ministère des Armées | 76 479 | 76 479 |
 | 224 | 185 | Culture | Préparation des Etats généraux de l'Information | 150 000 | 150 000 |
 | 224 | 185 | Culture | Contribution MEAE au projet « archives d’Entrecasteaux » | 17 500 | 17 500 |
+
+- **Source** : données MEAE, présentation Cour
 <!-- /tableau -->
 
-Source : données MEAE, présentation Cour
-
-###### Crédits annulés par la LOI n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 :
-
 <!-- tableau id=p081-t366 pages=81 -->
-Crédits annulés par la LOI n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 :
+- **Titre** : Crédits annulés par la LOI n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 :
 
 | Programme | AE annulées | CP annulés |
 | --- | --- | --- |
@@ -2266,6 +2228,6 @@ Crédits annulés par la LOI n° 2023-1114 du 30 novembre 2023 de finances de fi
 | 151 | 2 009 172,00 | 2 052 712,00 |
 | 185 | 15 900 000,00 | 15 900 000,00 |
 | Total mission | 72 909 172,00 | 82 952 712,00 |
-<!-- /tableau -->
 
-Source : données MEAE, présentation Cour
+- **Source** : données MEAE, présentation Cour
+<!-- /tableau -->

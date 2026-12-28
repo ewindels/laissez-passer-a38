@@ -390,10 +390,8 @@ REP.
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -415,10 +413,8 @@ REP.
 | Totaux y.c. FDC et ADP ouverts | 15 690 920 089 | 70 845 512 | 15 761 765 601 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t542 pages=21 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -445,10 +441,8 @@ REP.
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -462,10 +456,8 @@ REP.
 | Totaux |  | 15 685 258 510 | 69 669 747 | 444 517 | 1 172 359 | 15 756 545 133 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t463 pages=22 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -526,10 +518,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 25 -->
 <!-- entete-page: PLR 2006 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 25 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p025-t237 pages=25 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -554,10 +544,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p025-t635 pages=25 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -571,20 +559,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## DÉCRETS DE VIREMENT
-
 <!-- tableau id=p026-t274 pages=26 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 | 26 000 000 |  | 26 000 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-## DÉCRETS D’AVANCE
-
 <!-- tableau id=p026-t369 pages=26 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -592,10 +576,8 @@ DÉCRETS D’AVANCE
 | 02/08/2006 |  |  |  |  |  | 3 165 164 |  | 3 165 164 |
 <!-- /tableau -->
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p026-t477 pages=26 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,10 +589,8 @@ ARRÊTÉS DE REPORT
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p027-t236 pages=27 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -679,10 +659,8 @@ ACTION n° 07 : Personnels en situations diverses
 
 Commentaires techniques : Cet indicateur n’est pas encore chiffrable. Une première approche des valeurs des deux sous-indicateurs -établie à partir d’une évaluation sur échantillon- devrait être disponible pour le PAP 2008. Par la suite, ces sous-indicateurs devraient être établis sur la base des taux de validation, au niveau du deuxième palier, du socle commun de connaissances et de compétences, taux qui seront fiabilisés par comparaison avec les résultats d’évaluation sur échantillon représentatif.
 
-## INDICATEUR 1.2 : Proportion d’élèves entrant en sixième avec au moins un an de retard
-
 <!-- tableau id=p029-t459 pages=29 -->
-INDICATEUR 1.2 : Proportion d’élèves entrant en sixième avec au moins un an de retard
+- **Titre** : INDICATEUR 1.2 : Proportion d’élèves entrant en sixième avec au moins un an de retard
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -691,10 +669,8 @@ INDICATEUR 1.2 : Proportion d’élèves entrant en sixième avec au moins un an
 
 Commentaires techniques : Cet indicateur est provisoire (dans l'attente des valeurs du précédent).
 
-## INDICATEUR 1.3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
-
 <!-- tableau id=p029-t598 pages=29 -->
-INDICATEUR 1.3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
+- **Titre** : INDICATEUR 1.3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -706,10 +682,8 @@ INDICATEUR 1.3 : Proportion d’élèves ayant atteint en langue étrangère le 
 <!-- p. 30 -->
 <!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 1.5 : Proportion d’élèves ayant atteint, à l’issue de leur scolarité primaire, le niveau 1 du Brevet Informatique et Internet (B2i)
-
 <!-- tableau id=p030-t166 pages=30 -->
-INDICATEUR 1.5 : Proportion d’élèves ayant atteint, à l’issue de leur scolarité primaire, le niveau 1 du Brevet Informatique et Internet (B2i)
+- **Titre** : INDICATEUR 1.5 : Proportion d’élèves ayant atteint, à l’issue de leur scolarité primaire, le niveau 1 du Brevet Informatique et Internet (B2i)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -725,10 +699,8 @@ Le seul indicateur global disponible pour apprécier les avancées réalisées a
 
 ## OBJECTIF n° 2 : Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers (du point de vue du citoyen)
 
-## INDICATEUR 2.1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant les compétences de base en français et en mathématiques
-
 <!-- tableau id=p031-t211 pages=31 -->
-INDICATEUR 2.1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant les compétences de base en français et en mathématiques
+- **Titre** : INDICATEUR 2.1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant les compétences de base en français et en mathématiques
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -738,10 +710,8 @@ INDICATEUR 2.1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maî
 
 Commentaires techniques : Indicateur non encore chiffrable. Une première approche des valeurs de cet indicateur -établie à partir d’une évaluation sur échantillon- devrait être disponible pour le PAP 2008.
 
-## INDICATEUR 2.2 : Rapport, entre ZEP-REP et hors ZEP-REP, des proportions d’élèves entrant en 6ème avec au moins un an de retard
-
 <!-- tableau id=p031-t378 pages=31 -->
-INDICATEUR 2.2 : Rapport, entre ZEP-REP et hors ZEP-REP, des proportions d’élèves entrant en 6ème avec au moins un an de retard
+- **Titre** : INDICATEUR 2.2 : Rapport, entre ZEP-REP et hors ZEP-REP, des proportions d’élèves entrant en 6ème avec au moins un an de retard
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -749,7 +719,7 @@ INDICATEUR 2.2 : Rapport, entre ZEP-REP et hors ZEP-REP, des proportions d’él
 <!-- /tableau -->
 
 <!-- tableau id=p031-t475 pages=31 -->
-Commentaires techniques : Pour information, valeurs de réalisation des proportions d'élèves entrant en 6ème avec au moins un an de retard
+- **Titre** : Commentaires techniques : Pour information, valeurs de réalisation des proportions d'élèves entrant en 6ème avec au moins un an de retard
 
 |  | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- |
@@ -759,10 +729,8 @@ Commentaires techniques : Pour information, valeurs de réalisation des proporti
 
 Les réseaux « ambition réussite » ayant été créés postérieurement à la conception du PAP 2006, les données relatives aux élèves de ces réseaux  ne sont pas ici isolées mais elles sont incluses dans les données relatives aux ZEP-REP et la catégorie « hors ZEP-REP » exclut également ces réseaux. La distinction réseau ambition réussite / autres territoires de l’éducation prioritaire (EP) / hors tout dispositif EP sera effective dans le PAP 2008 et le RAP 2007.
 
-## INDICATEUR 2.3 : Ecart des taux d’encadrement (E/C) (nombre d’élèves par classe) en ZEP-REP et hors ZEP-REP.
-
 <!-- tableau id=p031-t620 pages=31 -->
-INDICATEUR 2.3 : Ecart des taux d’encadrement (E/C) (nombre d’élèves par classe) en ZEP-REP et hors ZEP-REP.
+- **Titre** : INDICATEUR 2.3 : Ecart des taux d’encadrement (E/C) (nombre d’élèves par classe) en ZEP-REP et hors ZEP-REP.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -776,10 +744,8 @@ Commentaires techniques : Indicateur non chiffrable du fait de l’absence de do
 <!-- p. 32 -->
 <!-- entete-page: 32 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 2.4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
-
 <!-- tableau id=p032-t166 pages=32 -->
-INDICATEUR 2.4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
+- **Titre** : INDICATEUR 2.4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -788,10 +754,8 @@ INDICATEUR 2.4 : Proportion d’élèves primo arrivants non francophones passan
 
 Commentaires techniques : La construction -complexe- de cet indicateur, prévue lors de l'élaboration du PAP 2006, n'a pas été poursuivie du fait de l'abandon de l'indicateur pour le PAP 2007.
 
-## INDICATEUR 2.5 : Proportion d’élèves handicapés parmi les élèves de l’école primaire.
-
 <!-- tableau id=p032-t312 pages=32 -->
-INDICATEUR 2.5 : Proportion d’élèves handicapés parmi les élèves de l’école primaire.
+- **Titre** : INDICATEUR 2.5 : Proportion d’élèves handicapés parmi les élèves de l’école primaire.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -809,10 +773,8 @@ Cet objectif renvoyant à la responsabilité de l’école à l’égard des él
 <!-- p. 33 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 33 -->
 
-## INDICATEUR 3.1 : Proportion d’enseignants inspectés au cours des cinq dernières années
-
 <!-- tableau id=p033-t443 pages=33 -->
-INDICATEUR 3.1 : Proportion d’enseignants inspectés au cours des cinq dernières années
+- **Titre** : INDICATEUR 3.1 : Proportion d’enseignants inspectés au cours des cinq dernières années
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -821,10 +783,8 @@ INDICATEUR 3.1 : Proportion d’enseignants inspectés au cours des cinq derniè
 
 Commentaires techniques : La valeur de réalisation 2004 mentionnée ici corrige la première estimation qui avait été faite pour le PAP 2006, sur la base de laquelle avait été conçue la prévision 2006. Le mode de calcul ayant été affiné pour la préparation du PAP 2007, cette valeur de réalisation 2004 s'est révélée moins élevée : 71,3% au lieu de 76,55%, d'où une révision dans le PAP 2007 de la prévision 2006 : 72% au lieu de 78%.
 
-## INDICATEUR 3.2 : Part du volume de formation consacrée aux priorités nationales
-
 <!-- tableau id=p033-t598 pages=33 -->
-INDICATEUR 3.2 : Part du volume de formation consacrée aux priorités nationales
+- **Titre** : INDICATEUR 3.2 : Part du volume de formation consacrée aux priorités nationales
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -836,10 +796,8 @@ Commentaires techniques : La prévision 2006 proposée dans le PAP 2006 -38%- av
 <!-- p. 34 -->
 <!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 3.3 : Part des crédits de formation consacrée à la spécialisation des personnels d’adaptation et d’intégration scolaires (AIS)
-
 <!-- tableau id=p034-t166 pages=34 -->
-INDICATEUR 3.3 : Part des crédits de formation consacrée à la spécialisation des personnels d’adaptation et d’intégration scolaires (AIS)
+- **Titre** : INDICATEUR 3.3 : Part des crédits de formation consacrée à la spécialisation des personnels d’adaptation et d’intégration scolaires (AIS)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -848,20 +806,16 @@ INDICATEUR 3.3 : Part des crédits de formation consacrée à la spécialisation
 
 Commentaires techniques : Les crédits mobilisés pour ces actions de formation sont en fait essentiellement les crédits de financement des déplacements et d'hébergement des stagiaires. C'est donc une vision partielle de l'effort de formation fait dans un domaine très sensible que donne cet indicateur, vision faussée en outre pour les académies de la région parisienne en particulier puisque le centre national s'y trouve localisé et que les déplacements vers les IUFM n'y sont pas défrayés. Par ailleurs, les besoins de remboursement des frais de déplacement des personnels itinérants, en augmentation, limitent, de fait, le financement des autres actions. Ces différents motifs plaident pour une révision de l'indicateur pour le PAP 2008.
 
-## INDICATEUR 3.4 : Taux de remplacement (congés pour maladie ou maternité).
-
 <!-- tableau id=p034-t358 pages=34 -->
-INDICATEUR 3.4 : Taux de remplacement (congés pour maladie ou maternité).
+- **Titre** : INDICATEUR 3.4 : Taux de remplacement (congés pour maladie ou maternité).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 90,87 | 91,7 | 91 | 91 | 92 | 93 |
 <!-- /tableau -->
 
-## INDICATEUR 3.5 : Taux de rendement du remplacement
-
 <!-- tableau id=p034-t465 pages=34 -->
-INDICATEUR 3.5 : Taux de rendement du remplacement
+- **Titre** : INDICATEUR 3.5 : Taux de rendement du remplacement
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -885,10 +839,8 @@ Il s'agit de faire en sorte que les élèves aient effectivement en face d’eux
 
 - Quant au taux de rendement du remplacement, il est, depuis une dizaine d’années, en constante amélioration mais la progression est moins forte que souhaitée. En 2005, ce taux a été inférieur à la prévision (78.8 % contre 80 %) et le constat 2006 fait apparaître un nouveau déficit par rapport à une prévision encore plus ambitieuse (82%). Une application, plus conforme aux textes, des règles d'indemnisation du remplacement et la responsabilisation des responsables académiques en matière de gestion de la masse salariale ont pu localement avoir une influence sur la mobilisation des remplaçants. OBJECTIF n° 4 : Promouvoir un aménagement équilibré du territoire éducatif (du point de vue du contribuable)
 
-## INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée.
-
 <!-- tableau id=p035-t713 pages=35 -->
-INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée.
+- **Titre** : INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -900,10 +852,8 @@ Commentaires techniques : La dotation de chaque académie étant rapportée à c
 <!-- p. 36 -->
 <!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 4.2 : Part du potentiel enseignant en responsabilité d’une classe
-
 <!-- tableau id=p036-t183 pages=36 -->
-INDICATEUR 4.2 : Part du potentiel enseignant en responsabilité d’une classe
+- **Titre** : INDICATEUR 4.2 : Part du potentiel enseignant en responsabilité d’une classe
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -925,10 +875,8 @@ Le point de vue du contribuable et celui du citoyen se rejoignent dans cet objec
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p037-t252 pages=37 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -943,7 +891,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p037-t489 pages=37 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -955,10 +903,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 38 -->
 <!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## CONSOMMATION
-
 <!-- tableau id=p038-t131 pages=38 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -973,10 +919,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -5 661 579 | \+441 111 | -5 220 468 | -5 661 579 | -623 457 | -6 285 036 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p038-t378 pages=38 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -996,10 +940,8 @@ DÉPENSES DE PERSONNEL
 | FDC et ADP prévus |  |  |  |  |
 <!-- /tableau -->
 
-## ÉVOLUTION DES EMPLOIS
-
 <!-- tableau id=p038-t660 pages=38 -->
-ÉVOLUTION DES EMPLOIS
+- **Titre** : ÉVOLUTION DES EMPLOIS
 
 | Catégorie | Plafond 2006 | Exécution 2006 | Ecart |
 | --- | --- | --- | --- |
@@ -1044,10 +986,8 @@ Les entrées correspondent aux titularisations d’enseignants stagiaires à l�
 | Total | 33 334 | 29 547 | -3 787 |
 <!-- /tableau -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p040-t234 pages=40 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -1163,10 +1103,8 @@ LFI) et 6% des instituteurs affectés dans des classes relevant de l’action 03
 
 - de la même manière, les droits de reprographie n’ont pas fait l’objet d’une répartition sur les actions « Enseignement pré-élémentaire » (0,867 M€) et « Enseignement élémentaire » (1,292 M€). Le montant versé en 2006, qui correspond globalement à celui prévu par le PAP (2,159 M€), a été intégralement imputé sur l’action 02. La consommation ajustée des imputations incorrectes en crédits de paiement hors titre 2 s’établit en conséquence ainsi qu’il suit :
 
-## 2006 / CRÉDITS DE PAIEMENT HORS TITRE 2
-
 <!-- tableau id=p044-t267 pages=44 -->
-2006 / CRÉDITS DE PAIEMENT HORS TITRE 2
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT HORS TITRE 2
 
 | Numéro et intitulé de l’action / sous-action | + | LFI | Consommation ajustée des imputations incorrectes |
 | --- | --- | --- | --- |
@@ -1205,10 +1143,8 @@ Les dépenses relatives à la rémunération des instituteurs de la collectivit�
 <!-- p. 46 -->
 <!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t170 pages=46 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1239,10 +1175,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Enseignement pré-élémentaire
-
 <!-- tableau id=p047-t204 pages=47 -->
-ACTION n° 01 : Enseignement pré-élémentaire
+- **Titre** : ACTION n° 01 : Enseignement pré-élémentaire
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1252,10 +1186,8 @@ ACTION n° 01 : Enseignement pré-élémentaire
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p047-t355 pages=47 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1277,10 +1209,8 @@ Le montant des frais de déplacement imputés sur cette action concerne les ense
 <!-- p. 48 -->
 <!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t150 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1299,10 +1229,8 @@ Les crédits d’intervention prévus en LFI 2006 concernent la rémunération d
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p048-t520 pages=48 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1328,10 +1256,8 @@ Les droits de reprographie de l’action 01 ayant été imputés en totalité su
 
 Le remboursement des frais de déplacement (2,5 M€ au lieu de 0,3 M€ en LFI 2006) concerne les enseignants qui sont en service partagé sur deux ou plusieurs écoles ainsi que les intervenants extérieurs, notamment pour l’apprentissage des langues vivantes. Les raisons de cette forte augmentation de la dépense sont exposées dans l’analyse de l’exécution. S’agissant du niveau de consommation des AE, il convient de noter que la subvention versée à la collectivité départementale de Mayotte a été imputée sur le titre 3 tandis que les CP correspondants ont été imputés sur le titre 6.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p049-t328 pages=49 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1340,10 +1266,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement (0,85 M€) consommés sur le titre 5 concernent l’achat de matériels informatiques destinés aux directeurs d’écoles dans le cadre du développement du système d’information du premier degré (« Base élèves») et des opérations visant à favoriser le développement des TICE à l’école.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p049-t483 pages=49 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1364,10 +1288,8 @@ Les autres crédits d’intervention de cette action sont destinés à subventio
 <!-- p. 50 -->
 <!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## ACTION n° 03 : Besoins éducatifs particuliers
-
 <!-- tableau id=p050-t147 pages=50 -->
-ACTION n° 03 : Besoins éducatifs particuliers
+- **Titre** : ACTION n° 03 : Besoins éducatifs particuliers
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1377,10 +1299,8 @@ ACTION n° 03 : Besoins éducatifs particuliers
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t299 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1395,10 +1315,8 @@ Les dépenses pédagogiques se sont élevées à 0,555 M€, se répartissant ai
 
 - activités de littérature et de lecture : 79 785 € - apprentissage des langues vivantes : 6 039 € - activités artistiques et culturelles : 24 662 € - apprentissage des sciences et de l’environnement : 6 890 € - développement des technologies de l’information et de la communication pour l’enseignement (TICE) : 30 654 € - actions éducatives transversales : 407 235 € Frais de déplacement : 3,457 M€ Les dépenses de frais de déplacement se sont élevées à 3,457 M€ et concernent les personnels participant aux réseaux d’aides spécialisées aux élèves en difficultés (RASED) qui exercent sur plusieurs écoles. Ce montant correspond à celui inscrit dans le PAP 2006 (3,40 M€).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t621 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1412,10 +1330,8 @@ Les crédits d’intervention prévus dans la LFI 2006 concernent la rémunérat
 <!-- p. 51 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 51 -->
 
-## ACTION n° 04 : Formation des personnels enseignants
-
 <!-- tableau id=p051-t147 pages=51 -->
-ACTION n° 04 : Formation des personnels enseignants
+- **Titre** : ACTION n° 04 : Formation des personnels enseignants
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1425,10 +1341,8 @@ ACTION n° 04 : Formation des personnels enseignants
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t299 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1440,10 +1354,8 @@ Les crédits de l’action 04 « Formation des personnels enseignants » recouvr
 
 - 85 % pour le DEPS (diplôme d’Etat de psychologue scolaire), - 8,5 % pour le CAPA-SH (certificat d’aptitude professionnelle pour les aides spécialisées, les enseignements adaptés et la scolarisation des élèves en situation de handicap), - 6,5 % pour le DDEAS (diplôme de directeur d’établissements d’éducation adaptée et spécialisée). Le coût unitaire d’une journée stagiaire est estimé à 13 €.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p051-t644 pages=51 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1456,10 +1368,8 @@ Les crédits consommés sur le titre 6 correspondent à la subvention versée à
 <!-- p. 52 -->
 <!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## ACTION n° 05 : Remplacement
-
 <!-- tableau id=p052-t147 pages=52 -->
-ACTION n° 05 : Remplacement
+- **Titre** : ACTION n° 05 : Remplacement
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1467,10 +1377,8 @@ ACTION n° 05 : Remplacement
 | Crédits de paiement | 1 273 942 585 | 0 | 1 268 505 448 | 0 | 1 268 505 448 |
 <!-- /tableau -->
 
-## ACTION n° 06 : Pilotage et encadrement pédagogique
-
 <!-- tableau id=p052-t266 pages=52 -->
-ACTION n° 06 : Pilotage et encadrement pédagogique
+- **Titre** : ACTION n° 06 : Pilotage et encadrement pédagogique
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1480,10 +1388,8 @@ ACTION n° 06 : Pilotage et encadrement pédagogique
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p052-t417 pages=52 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1567,10 +1473,8 @@ RECHERCHE UNIVERSITAIRE
 <!-- p. 54 -->
 <!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLR 2006 -->
 
-## VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p054-t171 pages=54 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1799,10 +1703,8 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p065-t254 pages=65 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1834,10 +1736,8 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- p. 66 -->
 <!-- entete-page: 66 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p066-t254 pages=66 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1871,10 +1771,8 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p067-t255 pages=67 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1898,10 +1796,8 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 <!-- p. 68 -->
 <!-- entete-page: 68 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t254 pages=68 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1983,10 +1879,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 71 -->
 <!-- entete-page: PLR 2006 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 71 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p071-t237 pages=71 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2012,10 +1906,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p071-t656 pages=71 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2029,20 +1921,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## DÉCRETS DE VIREMENT
-
 <!-- tableau id=p072-t274 pages=72 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 |  |  |  |  | 28 000 000 |  | 28 000 000 |  |
 <!-- /tableau -->
 
-## DÉCRETS D’AVANCE
-
 <!-- tableau id=p072-t369 pages=72 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2050,20 +1938,16 @@ DÉCRETS D’AVANCE
 | 02/08/2006 |  |  |  |  |  | 8 858 845 |  | 8 858 845 |
 <!-- /tableau -->
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p072-t477 pages=72 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 145 285 |  | 145 285 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-## OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p072-t572 pages=72 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2072,10 +1956,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 | 04/02/2007 | 474 406 | 0 | 474 406 | 0 |  |  |  |  |
 <!-- /tableau -->
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p072-t692 pages=72 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2091,17 +1973,18 @@ Avertissement
 
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p073-t331 pages=73 unite="(En millions d’euros)" -->
+<!-- tableau id=p073-t331 pages=73 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 30 | 25 | 30 |
 |  | Nombre de bénéficiaires 2005: 1.200.000 Ménages |  |  |  |
 <!-- /tableau -->
 
-## DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p073-t455 pages=73 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p073-t455 pages=73 -->
+- **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
@@ -2118,10 +2001,8 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p074-t236 pages=74 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2234,20 +2115,16 @@ ACTION n° 14 : Subventions globalisées aux EPLE
 
 Commentaires techniques : Le taux d'accès au baccalauréat est la proportion de bacheliers dans une génération fictive de personnes qui auraient, à chaque âge, les taux de candidature et de réussite observés l'année considérée. Ce nombre est obtenu en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d'âge sont différents selon la série de baccalauréat pour tenir compte de parcours scolaires différents.
 
-## INDICATEUR 1.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
-
 <!-- tableau id=p077-t484 pages=77 -->
-INDICATEUR 1.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
+- **Titre** : INDICATEUR 1.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 16,4 | 17,4 | 17,1 | 17,9 | 18,1 | 19,7 |
 <!-- /tableau -->
 
-## INDICATEUR 1.3 : Taux de sorties au niveaux VI et V bis.
-
 <!-- tableau id=p077-t591 pages=77 -->
-INDICATEUR 1.3 : Taux de sorties au niveaux VI et V bis.
+- **Titre** : INDICATEUR 1.3 : Taux de sorties au niveaux VI et V bis.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2256,10 +2133,8 @@ INDICATEUR 1.3 : Taux de sorties au niveaux VI et V bis.
 
 Commentaires techniques : Le chiffrage de cet indicateur n’est pas encore disponible pour 2006.
 
-## INDICATEUR 1.4 : Proportion d’une classe d’âge obtenant le brevet.
-
 <!-- tableau id=p077-t728 pages=77 -->
-INDICATEUR 1.4 : Proportion d’une classe d’âge obtenant le brevet.
+- **Titre** : INDICATEUR 1.4 : Proportion d’une classe d’âge obtenant le brevet.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2271,10 +2146,8 @@ INDICATEUR 1.4 : Proportion d’une classe d’âge obtenant le brevet.
 
 Commentaires techniques : Cet indicateur, renommé « taux d’accès au brevet » dans le PAP 2007, est construit comme l'indicateur 1.1.
 
-## INDICATEUR 1.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
-
 <!-- tableau id=p078-t196 pages=78 -->
-INDICATEUR 1.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
+- **Titre** : INDICATEUR 1.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2284,10 +2157,8 @@ INDICATEUR 1.5 : Proportion d’élèves maîtrisant, en fin de collège, les co
 
 Commentaires techniques : Indicateur non encore chiffrable. Une première estimation -établie à partir d’une évaluation sur échantillon- devrait être disponible pour le PAP 2008.
 
-## INDICATEUR 1.6 : Proportion d’élèves ayant atteint dans une langue étrangère le niveau B1 du cadre européen commun de référence, en fin de collège.
-
 <!-- tableau id=p078-t353 pages=78 -->
-INDICATEUR 1.6 : Proportion d’élèves ayant atteint dans une langue étrangère le niveau B1 du cadre européen commun de référence, en fin de collège.
+- **Titre** : INDICATEUR 1.6 : Proportion d’élèves ayant atteint dans une langue étrangère le niveau B1 du cadre européen commun de référence, en fin de collège.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2296,10 +2167,8 @@ INDICATEUR 1.6 : Proportion d’élèves ayant atteint dans une langue étrangè
 
 Commentaires techniques : Indicateur non encore chiffrable. Une première estimation -établie à partir d’une évaluation sur échantillon- pourrait être disponible pour le PAP 2008.
 
-## INDICATEUR 1.7 : Proportion d’élèves ayant obtenu, au terme de leur scolarité au collège, le niveau 2 du brevet informatique et internet (B2i)
-
 <!-- tableau id=p078-t502 pages=78 -->
-INDICATEUR 1.7 : Proportion d’élèves ayant obtenu, au terme de leur scolarité au collège, le niveau 2 du brevet informatique et internet (B2i)
+- **Titre** : INDICATEUR 1.7 : Proportion d’élèves ayant obtenu, au terme de leur scolarité au collège, le niveau 2 du brevet informatique et internet (B2i)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2308,10 +2177,8 @@ INDICATEUR 1.7 : Proportion d’élèves ayant obtenu, au terme de leur scolarit
 
 Commentaires techniques : Indicateur non encore chiffrable, sera établi à partir du système d'information du 2nd degré, en cours d'adaptation.
 
-## INDICATEUR 1.8 : Taux de réussite au Brevet
-
 <!-- tableau id=p078-t639 pages=78 -->
-INDICATEUR 1.8 : Taux de réussite au Brevet
+- **Titre** : INDICATEUR 1.8 : Taux de réussite au Brevet
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2323,10 +2190,8 @@ Commentaires techniques : Cet indicateur, présenté comme provisoire dans le PA
 <!-- p. 79 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 79 -->
 
-## INDICATEUR 1.9 : Pourcentage de jeunes en difficulté de lecture aux tests passés lors de la JAPD (journée d’appel de préparation à la défense).
-
 <!-- tableau id=p079-t166 pages=79 -->
-INDICATEUR 1.9 : Pourcentage de jeunes en difficulté de lecture aux tests passés lors de la JAPD (journée d’appel de préparation à la défense).
+- **Titre** : INDICATEUR 1.9 : Pourcentage de jeunes en difficulté de lecture aux tests passés lors de la JAPD (journée d’appel de préparation à la défense).
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2336,10 +2201,8 @@ INDICATEUR 1.9 : Pourcentage de jeunes en difficulté de lecture aux tests pass�
 
 Commentaires techniques : Les valeurs des réalisations 2006, non encore disponibles, devraient l’être pour le PAP 2008.
 
-## INDICATEUR 1.10 : Proportion d’élèves entrés en 2nde GT et obtenant un baccalauréat général ou technologique.
-
 <!-- tableau id=p079-t323 pages=79 -->
-INDICATEUR 1.10 : Proportion d’élèves entrés en 2nde GT et obtenant un baccalauréat général ou technologique.
+- **Titre** : INDICATEUR 1.10 : Proportion d’élèves entrés en 2nde GT et obtenant un baccalauréat général ou technologique.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2348,10 +2211,8 @@ INDICATEUR 1.10 : Proportion d’élèves entrés en 2nde GT et obtenant un bacc
 
 Commentaires techniques : Cet indicateur, difficile à calculer tel quel sera transformé, dans le PAP 2008, en taux d’accès des élèves de seconde GT  à un baccalauréat général ou technologique.
 
-## INDICATEUR 1.11 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
-
 <!-- tableau id=p079-t469 pages=79 -->
-INDICATEUR 1.11 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
+- **Titre** : INDICATEUR 1.11 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2360,10 +2221,8 @@ INDICATEUR 1.11 : Proportion d’élèves de BEP obtenant le baccalauréat profe
 
 Commentaires techniques : Cet indicateur, difficile à calculer tel quel sera transformé, dans le PAP 2008, en taux d’accès à un baccalauréat professionnel des élèves de seconde professionnelle.
 
-## INDICATEUR 1.12 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel
-
 <!-- tableau id=p079-t615 pages=79 -->
-INDICATEUR 1.12 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel
+- **Titre** : INDICATEUR 1.12 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2375,30 +2234,24 @@ Commentaires techniques : Cet indicateur, conçu comme provisoire en attendant l
 <!-- p. 80 -->
 <!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 1.13 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
-
 <!-- tableau id=p080-t154 pages=80 -->
-INDICATEUR 1.13 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
+- **Titre** : INDICATEUR 1.13 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 43,1 | 43,4 | 43,6 | 43,6 | 43,5 | 45 |
 <!-- /tableau -->
 
-## INDICATEUR 1.14 : Proportion de filles en classes terminales des filières scientifiques et techniques.
-
 <!-- tableau id=p080-t260 pages=80 -->
-INDICATEUR 1.14 : Proportion de filles en classes terminales des filières scientifiques et techniques.
+- **Titre** : INDICATEUR 1.14 : Proportion de filles en classes terminales des filières scientifiques et techniques.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 37,5 | 38 | 39,4 | 39,4 | 38,8 | 45 |
 <!-- /tableau -->
 
-## INDICATEUR 1.15 : Proportion d’élèves apprenant l’allemand
-
 <!-- tableau id=p080-t367 pages=80 -->
-INDICATEUR 1.15 : Proportion d’élèves apprenant l’allemand
+- **Titre** : INDICATEUR 1.15 : Proportion d’élèves apprenant l’allemand
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2432,10 +2285,8 @@ Les résultats enregistrés pour cet objectif, majeur, du programme sont plutôt
 
 ## OBJECTIF n° 2 : Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers (du point de vue du citoyen)
 
-## INDICATEUR 2.1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques.
-
 <!-- tableau id=p082-t211 pages=82 -->
-INDICATEUR 2.1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques.
+- **Titre** : INDICATEUR 2.1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maîtrisant, en fin de collège, les compétences de bases en français et en mathématiques.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2445,10 +2296,8 @@ INDICATEUR 2.1 : Ecarts ZEP-REP - hors ZEP-REP des proportions d’élèves maî
 
 Commentaires techniques : Indicateur non encore chiffrable. Une première estimation -établie à partir d’une évaluation sur échantillon- devrait être disponible pour le PAP 2008.
 
-## INDICATEUR 2.2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-REP.
-
 <!-- tableau id=p082-t357 pages=82 -->
-INDICATEUR 2.2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-REP.
+- **Titre** : INDICATEUR 2.2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-REP.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2459,10 +2308,8 @@ INDICATEUR 2.2 : Ecart des taux de réussite au brevet en ZEP-REP / hors ZEP-REP
 
 Commentaires techniques : Les réseaux « ambition réussite » ayant été créés postérieurement à la conception du PAP 2006, les données relatives aux élèves de ces réseaux  ne sont pas ici isolées mais elles sont incluses dans les données relatives aux ZEP-REP et la catégorie « hors ZEP-REP » exclut également ces réseaux. La distinction réseau ambition réussite / autres territoires de l’éducation prioritaire (EP) / hors tout dispositif EP sera effective dans le PAP 2008 et le RAP 2007.
 
-## INDICATEUR 2.3 : Ecart des taux d’encadrement (E/D) en ZEP-REP et hors ZEP-REP.
-
 <!-- tableau id=p082-t560 pages=82 -->
-INDICATEUR 2.3 : Ecart des taux d’encadrement (E/D) en ZEP-REP et hors ZEP-REP.
+- **Titre** : INDICATEUR 2.3 : Ecart des taux d’encadrement (E/D) en ZEP-REP et hors ZEP-REP.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2476,10 +2323,8 @@ Commentaires techniques : Les réseaux « ambition réussite » ayant été cré
 <!-- p. 83 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 83 -->
 
-## INDICATEUR 2.4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
-
 <!-- tableau id=p083-t166 pages=83 -->
-INDICATEUR 2.4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
+- **Titre** : INDICATEUR 2.4 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2488,10 +2333,8 @@ INDICATEUR 2.4 : Proportion d’élèves primo arrivants non francophones passan
 
 Commentaires techniques : La construction -complexe- de cet indicateur, prévue lors de l'élaboration du PAP 2006, n'a pas été poursuivie du fait de l'abandon de l'indicateur pour le PAP 2007.
 
-## INDICATEUR 2.5 : Proportion d’élèves handicapés parmi les élèves du 2nd degré.
-
 <!-- tableau id=p083-t302 pages=83 -->
-INDICATEUR 2.5 : Proportion d’élèves handicapés parmi les élèves du 2nd degré.
+- **Titre** : INDICATEUR 2.5 : Proportion d’élèves handicapés parmi les élèves du 2nd degré.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2509,10 +2352,8 @@ Cet objectif renvoyant à la responsabilité de l’école à l’égard des él
 
 - Quant à la "proportion d'élèves handicapés parmi les élèves du second degré", la valeur de réalisation actuellement disponible (valeur 2005) montre, par rapport à 2004, une augmentation relative de 50%, plus forte que prévue (prévision 2005 : 0,8). La prévision significative qui avait été faite (+33%) étant à la fois cohérente avec les impulsions données pour le développement des UPI et prudente compte tenu des inconnues concernant les répercussions sur l'appareil éducatif des débuts de mise en œuvre des dispositions de la loi de 2005. Cette augmentation est certainement composite et vraisemblablement plus importante que ne le montrent ces chiffres. D'une part, la notion de handicap étant désormais mieux cadrée, ne sont plus (ou ne doivent plus être) comptabilisés dans le public concerné les élèves relevant plutôt de l'adaptation scolaire. D'autre part, les informations qualitatives disponibles ne font pas état d'un nombre significatif de non réponses aux demandes de scolarisation instruites par les MDPH. Enfin, l'intégration individuelle d'élèves handicapés semble une réponse de plus en plus privilégiée. Ce constat 2005 s’explique principalement par le niveau très bas de la scolarisation individuelle des élèves handicapés en collège, et bien plus encore en lycée, avant la promulgation de la loi. Il s’explique aussi par les premiers effets du plan de montée en charge des ouvertures d’unités pédagogiques d’intégration (UPI) qui prévoit, selon la perspective tracée par le Gouvernement, de disposer à terme d’une UPI pour deux CLIS, répartis harmonieusement sur le territoire ce qui conduit à un doublement du nombre de ces dispositifs entre 2005 et 2010, à raison de 200 ouvertures par an en moyenne. Toutefois, une forte disparité dans les taux d’augmentation entre les académies révèle là aussi, la plus ou moins forte mobilisation des académies sur ce point. Il convient cependant de tempérer cette explication en raison du fait que les besoins objectifs peuvent être plus ou moins importants d’une académie à l’autre. Une faible augmentation peut ainsi coïncider avec une mobilisation encore fragile mais aussi parfois avec des besoins réellement mesurés. OBJECTIF n° 3 : Diversifier les modalités de formation professionnelle (du point de vue du citoyen)
 
-## INDICATEUR 3.1 : Proportion d’apprentis dans les formations en apprentissage des lycées.
-
 <!-- tableau id=p084-t466 pages=84 -->
-INDICATEUR 3.1 : Proportion d’apprentis dans les formations en apprentissage des lycées.
+- **Titre** : INDICATEUR 3.1 : Proportion d’apprentis dans les formations en apprentissage des lycées.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2521,10 +2362,8 @@ INDICATEUR 3.1 : Proportion d’apprentis dans les formations en apprentissage d
 
 Commentaires techniques : Les valeurs de réalisations 2004 et 2005 sont modifiées en raison, d’une part, d’un recalage année scolaire - année budgétaire, harmonisé avec les correspondances adoptées pour les autres indicateurs calculés sur les mêmes périodes (cf. 1.13 ou 1.14 par exemple)et, d’autre part d’un affinement des modalités de calcul et de la prise en compte de l’ensemble des modalités de formation par apprentissage (UFA notamment). De ce fait, les prévisions qui avaient été faites pour le PAP 2006 puis pour le PAP 2007 ne sont plus pertinentes. Le calcul de cet indicateur demandant d’intégrer des données relatives à l'ensemble des apprentis et donc en grande partie externes à l’éducation nationale, le chiffrage 2006 n’est pas encore disponible.
 
-## INDICATEUR 3.2 : Taux d’obtention d’une certification (CAP, BEP, Bac pro, BTS) à l’issue d’une formation par apprentissage.
-
 <!-- tableau id=p084-t661 pages=84 -->
-INDICATEUR 3.2 : Taux d’obtention d’une certification (CAP, BEP, Bac pro, BTS) à l’issue d’une formation par apprentissage.
+- **Titre** : INDICATEUR 3.2 : Taux d’obtention d’une certification (CAP, BEP, Bac pro, BTS) à l’issue d’une formation par apprentissage.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2538,10 +2377,8 @@ Commentaires techniques : Cet indicateur n’est pas encore chiffrable.
 <!-- p. 85 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 85 -->
 
-## INDICATEUR 3.3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
-
 <!-- tableau id=p085-t154 pages=85 -->
-INDICATEUR 3.3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
+- **Titre** : INDICATEUR 3.3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2552,10 +2389,8 @@ INDICATEUR 3.3 : Ecart des taux de réussite entre "apprentis" et "scolaires"
 
 Commentaires techniques : Valeurs de réalisation 2006 non encore disponibles.
 
-## INDICATEUR 3.4 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI).
-
 <!-- tableau id=p085-t312 pages=85 -->
-INDICATEUR 3.4 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI).
+- **Titre** : INDICATEUR 3.4 : Impact des actions d’insertion des jeunes de plus de 16 ans (MGI).
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2574,10 +2409,8 @@ L’enjeu représenté par cet objectif est d’importance car il s’agit là d
 <!-- p. 86 -->
 <!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
-
 <!-- tableau id=p086-t307 pages=86 -->
-INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
+- **Titre** : INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2586,20 +2419,16 @@ INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement
 
 Commentaires techniques : Valeur de réalisation 2006 non encore disponible.
 
-## INDICATEUR 4.2 : Taux de poursuite des bacheliers technologiques en STS.
-
 <!-- tableau id=p086-t444 pages=86 -->
-INDICATEUR 4.2 : Taux de poursuite des bacheliers technologiques en STS.
+- **Titre** : INDICATEUR 4.2 : Taux de poursuite des bacheliers technologiques en STS.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 44,1 | 44 | 45,2 | 45,2 | 42,7 | 50 |
 <!-- /tableau -->
 
-## INDICATEUR 4.3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
-
 <!-- tableau id=p086-t563 pages=86 -->
-INDICATEUR 4.3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
+- **Titre** : INDICATEUR 4.3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2615,10 +2444,8 @@ Les données disponibles ne permettent guère une appréciation de la performanc
 
 La valeur de réalisation 2006 de l'indicateur 4.1 devrait être disponible pour l'élaboration du PAP 2008. Les évolutions des deux indicateurs 4.1 et 4.2 pourront être analysées dans ce cadre et donner lieu si besoin est à une redéfinition des cibles et à une précision des stratégies porteuses en la matière. OBJECTIF n° 5 : Contribuer au développement de l’éducation et à la formation tout au long de la vie (du point de vue du citoyen)
 
-## INDICATEUR 5.1 : Taux de certification des bénéficiaires du dispositif VAE.
-
 <!-- tableau id=p087-t270 pages=87 -->
-INDICATEUR 5.1 : Taux de certification des bénéficiaires du dispositif VAE.
+- **Titre** : INDICATEUR 5.1 : Taux de certification des bénéficiaires du dispositif VAE.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2646,10 +2473,8 @@ Ce résultat global indique un effort important des DAVA pour mettre en œuvre d
 
 L'évolution la plus importante à suivre est bien celle des diplômes délivrés qui illustre l'impact positif de la mise en œuvre de la politique impulsée par le Gouvernement. La proportion de non validation est également à suivre, car elle fait apparaître soit une erreur dans le choix du diplôme, (domaine et/ou niveau choisi) soit un accompagnement déficient, soit encore une insuffisante appropriation de ces nouvelles modalités de certification par des jurys dont certains membres peuvent encore être réfractaires à cette voie supplémentaire d’accès aux diplômes. Ces chiffres sont à mettre en corrélation avec celui des dossiers examinés pour être à même de mesurer les évolutions des flux traités. OBJECTIF n° 6 : Disposer d’un potentiel d’enseignants qualitativement adapté (du point de vue du citoyen et du contribuable)
 
-## INDICATEUR 6.1 : Proportion d’enseignants inspectés au cours de cinq dernières années
-
 <!-- tableau id=p088-t345 pages=88 -->
-INDICATEUR 6.1 : Proportion d’enseignants inspectés au cours de cinq dernières années
+- **Titre** : INDICATEUR 6.1 : Proportion d’enseignants inspectés au cours de cinq dernières années
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2658,10 +2483,8 @@ INDICATEUR 6.1 : Proportion d’enseignants inspectés au cours de cinq dernièr
 
 Commentaires techniques : Le principal biais de l’indicateur est lié à la variation du stock des enseignants au cours de la période d’observation de 5 ans. Les académies ayant inspecté des enseignants qui quittent l’académie perdent le bénéfice de leurs efforts d’inspection. L’indicateur n’est donc qu’une photographie de l’effectif d’enseignants actuellement en position d’activité dans l’académie ayant une note pédagogique récente et ce, quelque soit l’académie dans laquelle ils ont été inspectés.
 
-## INDICATEUR 6.2 : Part du volume de formation consacrée aux priorités nationales.
-
 <!-- tableau id=p088-t509 pages=88 -->
-INDICATEUR 6.2 : Part du volume de formation consacrée aux priorités nationales.
+- **Titre** : INDICATEUR 6.2 : Part du volume de formation consacrée aux priorités nationales.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2670,10 +2493,8 @@ INDICATEUR 6.2 : Part du volume de formation consacrée aux priorités nationale
 
 Commentaires techniques : Du fait de la création récente de cet indicateur, la fiabilité des données de base est encore à accroître : l’effort de codage ad hoc des modules de formation dans le système d’information se faisant de façon progressive, avec des problèmes parfois importants dans certaines académies.
 
-## INDICATEUR 6.3 : Taux de remplacement (des congés pour maladie ou maternité)
-
 <!-- tableau id=p088-t655 pages=88 -->
-INDICATEUR 6.3 : Taux de remplacement (des congés pour maladie ou maternité)
+- **Titre** : INDICATEUR 6.3 : Taux de remplacement (des congés pour maladie ou maternité)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2685,10 +2506,8 @@ Commentaires techniques : Cet indicateur mesure le nombre de journée d’absenc
 <!-- p. 89 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 89 -->
 
-## INDICATEUR 6.4 : Taux de rendement du remplacement
-
 <!-- tableau id=p089-t154 pages=89 -->
-INDICATEUR 6.4 : Taux de rendement du remplacement
+- **Titre** : INDICATEUR 6.4 : Taux de rendement du remplacement
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2710,10 +2529,8 @@ Cet objectif représente un enjeu fort de la gestion du programme, auquel les us
 
 ## OBJECTIF n° 7 : Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués (du point de vue de l’usager et du contribuable)
 
-## INDICATEUR 7.1 : Nombre d’académies bénéficiant d’une dotation équilibrée
-
 <!-- tableau id=p090-t199 pages=90 -->
-INDICATEUR 7.1 : Nombre d’académies bénéficiant d’une dotation équilibrée
+- **Titre** : INDICATEUR 7.1 : Nombre d’académies bénéficiant d’une dotation équilibrée
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2722,20 +2539,16 @@ INDICATEUR 7.1 : Nombre d’académies bénéficiant d’une dotation équilibr�
 
 Commentaires techniques : La dotation de chaque académie étant rapportée à celles des autres académies qui se trouvent dans une situation comparable, la fiabilité de cet indicateur est soumise à celles des critères démographiques et socio-économiques à partir desquels est construite la typologie des académies (indicateurs INSEE : population rurale, rurale isolée, densité des 2-6 ans au KM2 pour les critères territoriaux  et  taux de RMI, taux de chômage, poids des catégories sociales défavorisées pour les critères sociaux),
 
-## INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
-
 <!-- tableau id=p090-t375 pages=90 -->
-INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
+- **Titre** : INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 85,2 | 85 | > 85 | > 85 | 84,75 | > 85 |
 <!-- /tableau -->
 
-## INDICATEUR 7.3 : Pourcentage d’heures d’enseignement non assurées
-
 <!-- tableau id=p090-t482 pages=90 -->
-INDICATEUR 7.3 : Pourcentage d’heures d’enseignement non assurées
+- **Titre** : INDICATEUR 7.3 : Pourcentage d’heures d’enseignement non assurées
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2745,10 +2558,8 @@ INDICATEUR 7.3 : Pourcentage d’heures d’enseignement non assurées
 
 Commentaires techniques : Cet indicateur est construit à partir d'une enquête sur échantillon représentatif au niveau national qui ne peut donner d'informations sur les disparités territoriales.
 
-## INDICATEUR 7.4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
-
 <!-- tableau id=p090-t657 pages=90 -->
-INDICATEUR 7.4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
+- **Titre** : INDICATEUR 7.4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2759,10 +2570,8 @@ INDICATEUR 7.4 : Pourcentage de collèges et de LP à faibles effectifs (= étab
 <!-- p. 91 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 91 -->
 
-## INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
-
 <!-- tableau id=p091-t176 pages=91 -->
-INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
+- **Titre** : INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2797,10 +2606,8 @@ L'évolution des valeurs du deuxième sous-indicateur pose question : alors que 
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p093-t252 pages=93 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2822,7 +2629,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p093-t633 pages=93 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2834,10 +2641,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 94 -->
 <!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## CONSOMMATION
-
 <!-- tableau id=p094-t131 pages=94 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2859,10 +2664,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -31 710 962 | \+27 857 183 | -3 853 779 | -31 710 962 | \+26 273 861 | -5 437 101 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p094-t523 pages=94 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2887,10 +2690,8 @@ DÉPENSES DE PERSONNEL
 <!-- p. 95 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 95 -->
 
-## ÉVOLUTION DES EMPLOIS
-
 <!-- tableau id=p095-t137 pages=95 -->
-ÉVOLUTION DES EMPLOIS
+- **Titre** : ÉVOLUTION DES EMPLOIS
 
 | Catégorie | Plafond 2006 | Exécution 2006 | Ecart |
 | --- | --- | --- | --- |
@@ -2943,10 +2744,8 @@ En ce qui concerne les entrées des personnels ATOS, l’écart par rapport à l
 | Total | 31 360 | 28 579 | -2 781 |
 <!-- /tableau -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p096-t517 pages=96 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -3143,7 +2942,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p103-t349 pages=103 -->
-27 609 769 376
+- **Titre** : 27 609 769 376
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -3195,10 +2994,8 @@ sur 2007
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Enseignement en collège
-
 <!-- tableau id=p104-t204 pages=104 -->
-ACTION n° 01 : Enseignement en collège
+- **Titre** : ACTION n° 01 : Enseignement en collège
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3208,10 +3005,8 @@ ACTION n° 01 : Enseignement en collège
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p104-t355 pages=104 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3221,10 +3016,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 3 134 980 € (cf. coûts synthétiques transversaux).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p104-t498 pages=104 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3234,10 +3027,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Cette dépense d'immobilisation correspond à la conception d'une application informatique concernant le passage des épreuves d’attestation scolaire de sécurité routière. Cette application comprend deux volets : un volet de gestion permettant l'organisation des épreuves et un volet d'examen permettant le déroulement des épreuves.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p104-t673 pages=104 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3261,10 +3052,8 @@ Les académies n'ayant pas utilisé les actions 06 et 14 ont mandaté les crédi
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p105-t499 pages=105 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3274,10 +3063,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 724 568 € (cf. coûts synthétiques transversaux).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p105-t642 pages=105 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3287,10 +3074,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 106 -->
 <!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p106-t150 pages=106 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3309,10 +3094,8 @@ Polynésie Française : 92 000 € (cf. coûts synthétiques transversaux). Les 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p106-t521 pages=106 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3321,10 +3104,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 293 115 € (cf. coûts synthétiques transversaux).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p106-t651 pages=106 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3334,10 +3115,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 107 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 107 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p107-t150 pages=107 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3356,20 +3135,16 @@ Polynésie Française : 94 000 € (cf. coûts synthétiques transversaux). Les 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p107-t571 pages=107 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 47 779 |  | 6 230 |
 <!-- /tableau -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p107-t675 pages=107 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3396,10 +3171,8 @@ Les subventions versées aux CFA à recrutement national qui sont, soit des entr
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p108-t503 pages=108 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3408,10 +3181,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 66 555 € (cf. coûts synthétiques transversaux).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p108-t633 pages=108 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3424,10 +3195,8 @@ Polynésie Française : 65 000 € (cf. coûts synthétiques transversaux). Les 
 <!-- p. 109 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 109 -->
 
-## ACTION n° 06 : Besoins éducatifs particuliers
-
 <!-- tableau id=p109-t160 pages=109 -->
-ACTION n° 06 : Besoins éducatifs particuliers
+- **Titre** : ACTION n° 06 : Besoins éducatifs particuliers
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3437,20 +3206,16 @@ ACTION n° 06 : Besoins éducatifs particuliers
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p109-t312 pages=109 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel |  | 389 267 |  | 464 613 |
 <!-- /tableau -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p109-t416 pages=109 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3466,7 +3231,7 @@ Cette action concerne les crédits consacrés aux besoins éducatifs pour la sco
 <!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p110-t198 pages=110 -->
-Le nombre d’élèves primo arrivants scolarisés dans des classes spécifiques reste stable. Il est de l’ordre de 20 300 élèves. ACTION n° 07 : Aide à l’insertion professionnelle
+- **Titre** : Le nombre d’élèves primo arrivants scolarisés dans des classes spécifiques reste stable. Il est de l’ordre de 20 300 élèves. ACTION n° 07 : Aide à l’insertion professionnelle
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3476,10 +3241,8 @@ Le nombre d’élèves primo arrivants scolarisés dans des classes spécifiques
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p110-t350 pages=110 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3490,10 +3253,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 5,7 M€ ont été dépensés au titre de la contribution du ministère chargé de l'éducation nationale au Fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP), institué par la loi n° 2005-102 du 11 février 2005. Les 4 M€ de fonds de concours attendus du fonds social européen (FSE) n’ont pas été rattachés à l’action 07 du programme 141 en gestion 2006. En effet, ces versements ont été suspendus à la suite de contrôles opérés par la communauté européenne relatifs à la traçabilité des dépenses mises en œuvre au titre du FSE (Mission générale d’insertion). En ajoutant les dépenses d’intervention (6,5 M€) aux dépenses de fonctionnement (0,8 M€), les dépenses réalisées au titre de la mission générale d’insertion (MGI) se sont élevées à 7,3 M€, ce qui représente un coût moyen par élève de 202 € pour 36 080 élèves accueillis en 2006.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p110-t639 pages=110 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3519,10 +3280,8 @@ Le dispositif  « Ingénieurs pour l'école » (IPE) cofinancé par l’Etat et 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p111-t362 pages=111 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3531,10 +3290,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 1 095 736 € (cf. coûts synthétiques transversaux). Le solde de crédits consommés correspond aux dépenses réalisées par les académies de Bordeaux et Rennes au titre du fonctionnement des CIO. En effet, les crédits de ces deux académies - qui ont expérimenté la mise en œuvre de la LOLF en 2004 et 2005 - ont été budgétés sur ce programme. Le transfert de ces crédits vers le programme « Soutien de la politique de l’éducation nationale » est prévu par la LFI 2007.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p111-t554 pages=111 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3543,10 +3300,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les académies de Bordeaux et Rennes ont réalisé des dépenses d'immobilisations à destination des CIO.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t684 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3558,10 +3313,8 @@ Polynésie Française : 45 000 € au titre de frais de déplacement.
 <!-- p. 112 -->
 <!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## ACTION n° 09 : Formation continue des adultes et validation des acquis de l’expérience
-
 <!-- tableau id=p112-t147 pages=112 -->
-ACTION n° 09 : Formation continue des adultes et validation des acquis de l’expérience
+- **Titre** : ACTION n° 09 : Formation continue des adultes et validation des acquis de l’expérience
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3571,10 +3324,8 @@ ACTION n° 09 : Formation continue des adultes et validation des acquis de l’e
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p112-t299 pages=112 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3585,10 +3336,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les 3 M€ de fonds de concours attendus du fonds social européen (FSE) n’ont pas été rattachés à l’action 09 du programme 141 en gestion 2006. En effet, ces versements ont été suspendus à la suite de contrôles opérés par la communauté européenne relatifs à la traçabilité des dépenses mises en œuvre au titre du FSE (validation des acquis de l’expérience). Les dépenses de fonctionnement de l’action 09 se répartissent entre les dispositifs suivants : Validation des acquis de l’expérience : 0,1 M€ Formation continue des adultes : 0,6 M€ Centres nationaux de ressources : 0,12 M€ Les crédits destinés à la validation des acquis de l'expérience ont été consommés sur les titres de fonctionnement (0,1 M€) et d'intervention (3,8 M€) à hauteur de 3,9 M€, soit plus de 10 % d’augmentation au regard des crédits prévus à ce titre en LFI. En 2006, les dispositifs académiques ont accueilli 67 883 personnes soit un coût moyen par personne de 57 €. 22 367 candidats ont vu leurs dossiers examinés, ce qui représente un coût moyen par dossier de 174 €. Les crédits destinés à la formation continue des adultes, incluant la subvention exceptionnelle aux GRETA de 16,4 M€ ont été consommés sur les titres de fonctionnement (0,6 M€) et d'intervention (17,7 M€) à hauteur de 18,3 M€. Enfin, le ministère verse directement aux centres nationaux de ressources chargés de collecter et de diffuser des données qualitatives et quantitatives sur la formation des adultes une subvention pour un montant total de 0,2 M€ répartie entre titre 3 (121 959 €) et titre 6 (77 133 €).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p112-t729 pages=112 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3610,10 +3359,8 @@ Polynésie Française : 61 500 € (cf. coûts synthétiques transversaux). Les 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t505 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3628,10 +3375,8 @@ Ainsi, en 2006, le volume de formation dans le second degré a été de l'ordre 
 <!-- p. 114 -->
 <!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p114-t150 pages=114 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3648,10 +3393,8 @@ Polynésie Française : 72 000 € (voir coûts synthétiques transversaux). Les
 | Crédits de paiement | 1 027 996 660 | 0 | 1 311 045 005 | 0 | 1 311 045 005 |
 <!-- /tableau -->
 
-## ACTION n° 12 : Pilotage, administration et encadrement pédagogique
-
 <!-- tableau id=p114-t464 pages=114 -->
-ACTION n° 12 : Pilotage, administration et encadrement pédagogique
+- **Titre** : ACTION n° 12 : Pilotage, administration et encadrement pédagogique
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3661,10 +3404,8 @@ ACTION n° 12 : Pilotage, administration et encadrement pédagogique
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p114-t615 pages=114 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3676,10 +3417,8 @@ Frais de déplacement : 5 493 478 € (cf. coûts synthétiques transversaux). P
 <!-- p. 115 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 115 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p115-t150 pages=115 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3695,10 +3434,8 @@ Polynésie Française : 90 000 € (cf. coûts synthétiques transversaux). Remb
 | Crédits de paiement | 208 075 405 | 0 | 143 455 397 | 0 | 143 455 397 |
 <!-- /tableau -->
 
-## ACTION n° 14 : Subventions globalisées aux EPLE
-
 <!-- tableau id=p115-t515 pages=115 -->
-ACTION n° 14 : Subventions globalisées aux EPLE
+- **Titre** : ACTION n° 14 : Subventions globalisées aux EPLE
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3708,10 +3445,8 @@ ACTION n° 14 : Subventions globalisées aux EPLE
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p115-t666 pages=115 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3722,10 +3457,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 116 -->
 <!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p116-t150 pages=116 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3739,10 +3472,8 @@ Polynésie Française : 6 007 901 € (cf. coûts synthétiques transversaux). C
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p117-t221 pages=117 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3752,10 +3483,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  |  |  | 2 178 447 | 1 855 655 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p117-t396 pages=117 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -3801,7 +3530,7 @@ Les données présentées concernent l’exercice 2005 car seuls les chiffres co
 ## RESSOURCES DE L’OPÉRATEUR
 
 <!-- tableau id=p119-t179 pages=119 -->
-Exécution 2005 (En milliers d’euros)
+- **Titre** : Exécution 2005 (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3811,17 +3540,15 @@ Exécution 2005 (En milliers d’euros)
 ## DÉPENSES DE L’OPÉRATEUR
 
 <!-- tableau id=p119-t306 pages=119 -->
-Exécution 2005 (En milliers d’euros)
+- **Titre** : Exécution 2005 (En milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 41 500 | 33 300 | 1 100 | 75 900 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p119-t401 pages=119 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -3905,10 +3632,8 @@ LA RECHERCHE
 <!-- p. 121 -->
 <!-- entete-page: PLR 2006 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 121 -->
 
-## VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p121-t171 pages=121 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -3978,10 +3703,8 @@ Le montant total des dépenses exécuté en 2006 diffère du montant des crédit
 <!-- p. 124 -->
 <!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2006 -->
 
-## DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p124-t143 pages=124 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -4148,10 +3871,8 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p132-t254 pages=132 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4171,10 +3892,8 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 | Totaux y.c. FDC et ADP ouverts | 4 202 020 840 | 1 693 910 095 | 5 895 930 935 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p132-t517 pages=132 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4199,10 +3918,8 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p133-t255 pages=133 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4214,10 +3931,8 @@ Pour ce programme comme pour les deux autres placés sous la responsabilité du 
 | Totaux |  | 4 180 560 166 | 215 046 206 | 399 253 | 1 497 163 965 | 5 893 169 590 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p133-t438 pages=133 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4272,10 +3987,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 136 -->
 <!-- entete-page: 136 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p136-t237 pages=136 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4301,10 +4014,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p136-t656 pages=136 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4318,10 +4029,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## DÉCRETS DE VIREMENT
-
 <!-- tableau id=p137-t274 pages=137 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4329,30 +4038,24 @@ DÉCRETS DE VIREMENT
 | 08/12/2006 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## DÉCRETS D’AVANCE
-
 <!-- tableau id=p137-t381 pages=137 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 3 375 368 |  | 3 375 368 |
 <!-- /tableau -->
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p137-t477 pages=137 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 2 085 944 |  | 2 085 944 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p137-t572 pages=137 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4368,7 +4071,9 @@ Avertissement
 
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
-<!-- tableau id=p138-t331 pages=138 unite="(En millions d’euros)" -->
+<!-- tableau id=p138-t331 pages=138 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité | 220 | 390 (secondaire | 220 |
@@ -4377,10 +4082,9 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 |  | 2005: 2.700.000 Ménages |  |  |  |
 <!-- /tableau -->
 
-## DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p138-t512 pages=138 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p138-t512 pages=138 -->
+- **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
@@ -4397,10 +4101,8 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p139-t236 pages=139 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4460,10 +4162,8 @@ ACTION n° 05 : Accueil et service aux élèves
 
 Commentaires techniques : Pour chaque niveau considéré, le taux d'absentéisme calculé en 2006 est la moyenne pondérée du nombre d’élèves absents à partir de quatre demi-journées non-régularisées au cours du mois de janvier rapporté aux effectifs d'élèves des établissements concernés ; l'actualisation cette année de cette définition, plus extensive que la précédente (nombre d’élèves absents plus de quatre demi-journées non-régularisées) accroît nécessairement les nombres d'élèves pris en compte. Le mois de janvier a été choisi comme mois de repérage car c'est le mois de l’année scolaire qui connaît le moins de vacances et qui, par rapport à la majorité des mois de l’année scolaire, présente un niveau intermédiaire d’absentéisme.
 
-## INDICATEUR 1.2 : Proportions d’actes de violence grave signalés.
-
 <!-- tableau id=p141-t486 pages=141 -->
-INDICATEUR 1.2 : Proportions d’actes de violence grave signalés.
+- **Titre** : INDICATEUR 1.2 : Proportions d’actes de violence grave signalés.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4521,10 +4221,8 @@ L'insuffisance du taux de réalisation du bilan de santé à 6 ans qui se consta
 
 - des effectifs insuffisants en médecins, avec de plus en plus de difficultés pour recruter des médecins vacataires, particulièrement dans certains départements très ruraux, difficultés liées à un problème général d’absence de médecins dans certaines régions rurales ou de montagne, - le choix de privilégier le suivi d’enfants repérés comme étant en difficulté, - les modifications intervenues dans le domaine législatif, qui ont augmenté la charge de travail des médecins dans les domaines suivants : l’intégration des enfants handicapés en augmentation progressive mais nette, la prise en charge des élèves malades bénéficiant de projets d’accueil individualisé (PAI), les avis d’aptitude pour les élèves qui pourront être conduits, dans le cadre de leur orientation, à travailler sur machines dangereuses. S'agissant de l'évolution du pourcentage de lycées "non fumeurs", on peut considérer que pour 2006, l’objectif est atteint : les établissements se sont réellement investis, sur plusieurs années, dans cette démarche de prévention en faveur des élèves, préparant ainsi la situation actuelle découlant de l'application du décret n° 2006-1386 du 15 novembre 2006 qui interdit de fumer dans les lieux à usage collectif. OBJECTIF n° 3 : Favoriser l’apprentissage de la responsabilité et de la vie collective (du point de vue du citoyen)
 
-## INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS).
-
 <!-- tableau id=p143-t508 pages=143 -->
-INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS).
+- **Titre** : INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestation de formation aux premiers secours (AFPS).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4533,10 +4231,8 @@ INDICATEUR 3.1 : Proportion d’élèves ayant obtenu au collège l’attestatio
 
 Commentaires techniques : Indicateur non calculable actuellement – données trop partielles
 
-## INDICATEUR 3.2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
-
 <!-- tableau id=p143-t645 pages=143 -->
-INDICATEUR 3.2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
+- **Titre** : INDICATEUR 3.2 : Taux de participation des lycéens aux élections des "Comités de vie lycéenne".
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4550,10 +4246,8 @@ Commentaires techniques : Pour le calcul de cet indicateur qui a pour objet de m
 <!-- p. 144 -->
 <!-- entete-page: 144 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 3.3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
-
 <!-- tableau id=p144-t154 pages=144 -->
-INDICATEUR 3.3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
+- **Titre** : INDICATEUR 3.3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4570,10 +4264,8 @@ L'implication des élèves dans la vie de leur établissement et/ou dans les act
 <!-- p. 145 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 145 -->
 
-## INDICATEUR 4.1 : Proportion d’élèves handicapés bénéficiant d’un accompagnement par un auxiliaire de vie scolaire.
-
 <!-- tableau id=p145-t270 pages=145 -->
-INDICATEUR 4.1 : Proportion d’élèves handicapés bénéficiant d’un accompagnement par un auxiliaire de vie scolaire.
+- **Titre** : INDICATEUR 4.1 : Proportion d’élèves handicapés bénéficiant d’un accompagnement par un auxiliaire de vie scolaire.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4583,10 +4275,8 @@ INDICATEUR 4.1 : Proportion d’élèves handicapés bénéficiant d’un accomp
 
 Commentaires techniques : La valeur de réalisation 2004 indiquée dans le PAP 2006, n’est pas reprise ici car elle ne portait, accompagnement individuel et collectif totalisés, que sur le 1er degré alors que les sous-indicateurs établis pour 2005 (et en cours de calcul pour 2006) distinguent accompagnement individuel et accompagnement collectif mais sans distinction 1er et second degré. Les valeurs de réalisation 2006 devraient être disponibles pour le PAP 2008.
 
-## INDICATEUR 4.2 : Pourcentage des fonds sociaux utilisés par les établissements en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
-
 <!-- tableau id=p145-t456 pages=145 -->
-INDICATEUR 4.2 : Pourcentage des fonds sociaux utilisés par les établissements en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
+- **Titre** : INDICATEUR 4.2 : Pourcentage des fonds sociaux utilisés par les établissements en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4597,10 +4287,8 @@ INDICATEUR 4.2 : Pourcentage des fonds sociaux utilisés par les établissements
 
 Commentaires techniques : Le chiffrage 2006 de cet indicateur n'est pas encore disponible car il nécessite l'exploitation des comptes financiers 2006 des EPLE dont la transmission est légalement prévue pour le 30 mai 2007.
 
-## INDICATEUR 4.3 : Proportion de personnels d’assistance sociale exerçant en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
-
 <!-- tableau id=p145-t651 pages=145 -->
-INDICATEUR 4.3 : Proportion de personnels d’assistance sociale exerçant en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
+- **Titre** : INDICATEUR 4.3 : Proportion de personnels d’assistance sociale exerçant en ZEP-REP rapporté au pourcentage d’élèves en ZEP-REP.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4625,10 +4313,8 @@ L'indisponibilité, pour des raisons calendaires, des valeurs de réalisation 20
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p147-t252 pages=147 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4641,7 +4327,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p147-t456 pages=147 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4650,10 +4336,8 @@ LOI DE FINANCES INITIALE
 | Totaux | 4 202 020 840 | 1 693 910 095 | 5 895 930 935 | 4 202 020 840 | 1 693 910 095 | 5 895 930 935 |
 <!-- /tableau -->
 
-## CONSOMMATION
-
 <!-- tableau id=p147-t607 pages=147 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4669,10 +4353,8 @@ CONSOMMATION
 <!-- p. 148 -->
 <!-- entete-page: 148 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p148-t143 pages=148 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4691,10 +4373,8 @@ DÉPENSES DE PERSONNEL
 | FDC et ADP prévus |  |  |  |  |
 <!-- /tableau -->
 
-## ÉVOLUTION DES EMPLOIS
-
 <!-- tableau id=p148-t414 pages=148 -->
-ÉVOLUTION DES EMPLOIS
+- **Titre** : ÉVOLUTION DES EMPLOIS
 
 | Catégorie | Plafond 2006 | Exécution 2006 | Ecart |
 | --- | --- | --- | --- |
@@ -4717,10 +4397,8 @@ Les sorties des personnels du programme « Vie de l’élève » s’élèvent g
 
 Les entrées correspondent essentiellement aux titularisations à la rentrée 2006 des conseillers principaux d’éducation stagiaires et aux recrutements de personnels du secteur médico-social. Le solde des entrées-sorties s’établit à  -5 336 ETP en 2006, hors transferts internes au ministère.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p149-t283 pages=149 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -4863,10 +4541,8 @@ Une dotation de 5,3 M€ était prévue en 2006 pour prendre en charge les frais
 <!-- p. 154 -->
 <!-- entete-page: 154 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p154-t170 pages=154 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4896,10 +4572,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Vie scolaire et éducation à la responsabilité
-
 <!-- tableau id=p155-t204 pages=155 -->
-ACTION n° 01 : Vie scolaire et éducation à la responsabilité
+- **Titre** : ACTION n° 01 : Vie scolaire et éducation à la responsabilité
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4909,10 +4583,8 @@ ACTION n° 01 : Vie scolaire et éducation à la responsabilité
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p155-t355 pages=155 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4928,10 +4600,8 @@ La consommation des 147 M€ d’AE résulte d’erreurs d’imputation (cf. ana
 
 - 13,8 M€ ont été dépensés dans le cadre de la mise en œuvre des dispositions du titre IV du code de la sécurité sociale principalement sous la forme de versement d’arrérages de rente aux élèves ayant eu un accident avant 1985.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p155-t616 pages=155 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4978,10 +4648,8 @@ Sur l’action 01 du programme « Vie de l’élève », il était prévu de rem
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p158-t180 pages=158 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4990,10 +4658,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Frais de déplacement : 2,9 M€ Cf. coûts synthétiques transversaux.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p158-t324 pages=158 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5009,7 +4675,7 @@ La LFI 2006 prévoyait un montant de 1,17 M€ à ce titre, pour couvrir les dé
 - s’agissant de la convention Nouvelle-Calédonie, la signature tardive de la convention passée entre l’Etat et la
 
 <!-- tableau id=p158-t597 pages=158 -->
-Province Sud n’a pas permis la prise en charge de l’intégralité de la dépense relevant de l’exercice 2006. La dépense constatée est de 0,143 M€. ACTION n° 03 : Accompagnement des élèves handicapés
+- **Titre** : Province Sud n’a pas permis la prise en charge de l’intégralité de la dépense relevant de l’exercice 2006. La dépense constatée est de 0,143 M€. ACTION n° 03 : Accompagnement des élèves handicapés
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5022,10 +4688,8 @@ Province Sud n’a pas permis la prise en charge de l’intégralité de la dép
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p159-t180 pages=159 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5039,10 +4703,8 @@ Le montant des crédits hors titre 2 prévus en LFI 2006 au titre de la formatio
 
 Les achats de matériels à destination des élèves handicapés estimés à 20,1 M€ dans le PAP 2006, se sont élevés à 10 M€ (titre 3 et titre 5) en gestion. Cette consommation est du même ordre que celle constatée en 2005. Ceci s’explique dans la mesure où le renouvellement de ce matériel, dont la quantité s’est progressivement développée dans le cadre du plan « Handiscol », génère une dépense moins importante que la dépense d’acquisition initiale. Sur l’année scolaire 2005-2006, dans l’enseignement public, 15 187 élèves bénéficiaient d’un équipement adapté, dont 3 200 nouveaux équipés par rapport à l’année précédente. La dépense peut donc être estimée à 3 125 euros par élève équipé.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p159-t531 pages=159 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5054,10 +4716,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Cette dépense correspond à l’acquisition de matériel destiné à des élèves handicapés dont le coût unitaire est supérieur au seuil des immobilisations.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p159-t712 pages=159 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5090,10 +4750,8 @@ Sur le hors titre 2 de l’action 03, une dépense de 55,3 M€ de crédits de p
 <!-- p. 161 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 161 -->
 
-## ACTION n° 04 : Action sociale
-
 <!-- tableau id=p161-t147 pages=161 -->
-ACTION n° 04 : Action sociale
+- **Titre** : ACTION n° 04 : Action sociale
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5103,10 +4761,8 @@ ACTION n° 04 : Action sociale
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p161-t299 pages=161 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5117,10 +4773,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Cf. coûts synthétiques transversaux.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p161-t447 pages=161 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5186,10 +4840,8 @@ Alors que la loi de finances pour 2006 prévoyait 57,1 M€ pour les fonds socia
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p163-t653 pages=163 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5199,10 +4851,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 164 -->
 <!-- entete-page: 164 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p164-t150 pages=164 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5264,10 +4914,8 @@ Accueil et service aux élèves
 <!-- p. 166 -->
 <!-- entete-page: 166 Vie de l’élève Programme n° 230 ANALYSE DES COÛTS PLR 2006 -->
 
-## VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p166-t147 pages=166 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -5303,10 +4951,8 @@ Le montant total des dépenses exécuté en 2006 diffère du montant des crédit
 <!-- p. 167 -->
 <!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 230 Vie de l’élève 167 -->
 
-## DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p167-t143 pages=167 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2006 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2006 après ventilation externe | Écart à la prévision 2006 | Écart à l’exécution 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -5486,10 +5132,8 @@ Informatique et Internet (B2i).
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p176-t254 pages=176 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5519,10 +5163,8 @@ Informatique et Internet (B2i).
 <!-- p. 177 -->
 <!-- entete-page: PLR 2006 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 177 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p177-t254 pages=177 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5554,10 +5196,8 @@ Informatique et Internet (B2i).
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p178-t255 pages=178 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -5579,10 +5219,8 @@ Informatique et Internet (B2i).
 <!-- p. 179 -->
 <!-- entete-page: PLR 2006 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 179 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p179-t254 pages=179 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -5658,10 +5296,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 182 -->
 <!-- entete-page: 182 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p182-t237 pages=182 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5684,10 +5320,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p182-t600 pages=182 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5701,10 +5335,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## DÉCRETS DE VIREMENT
-
 <!-- tableau id=p183-t274 pages=183 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 |  | Ouvertures | Ouvertures | Ouvertures | Ouvertures | Annulations | Annulations | Annulations | Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5713,30 +5345,24 @@ DÉCRETS DE VIREMENT
 | 08/12/2006 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## DÉCRETS D’AVANCE
-
 <!-- tableau id=p183-t369 pages=183 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 1 696 726 |  | 1 696 726 |
 <!-- /tableau -->
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p183-t465 pages=183 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 1 949 967 |  | 1 949 967 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p183-t560 pages=183 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5748,10 +5374,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p184-t236 pages=184 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -5850,10 +5474,8 @@ ACTION n° 12 : Soutien
 
 Commentaires techniques : Cet indicateur est en cours de construction par la direction des études, de la prospective et de la performance (DEPP) et n’est pas encore chiffrable. Une première approche des valeurs des deux sous indicateurs -établie à partir d’une évaluation sur échantillon- devrait être disponible pour le PAP 2008. Par la suite, ces sous indicateurs devraient être établis sur la base des taux de validation, au niveau du deuxième palier, des piliers du socle commun de connaissance et de compétences, taux qui seront fiabilisés par comparaison avec les résultats d’évaluation sur échantillon représentatif.
 
-## INDICATEUR 1.2 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard.
-
 <!-- tableau id=p187-t459 pages=187 -->
-INDICATEUR 1.2 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard.
+- **Titre** : INDICATEUR 1.2 : Proportion d’élèves venant du privé et entrant en sixième avec au moins un an de retard.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5864,10 +5486,8 @@ INDICATEUR 1.2 : Proportion d’élèves venant du privé et entrant en sixième
 
 Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des élèves, qu’ils soient scolarisés dans le privé ou dans le public. Cet indicateur, conçu comme provisoire (dans l'attente des valeurs du précédent), n'a pas fait l'objet de la détermination d’une cible.
 
-## INDICATEUR 1.3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
-
 <!-- tableau id=p187-t638 pages=187 -->
-INDICATEUR 1.3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
+- **Titre** : INDICATEUR 1.3 : Proportion d’élèves ayant atteint en langue étrangère le niveau A1 du cadre européen de référence.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5879,10 +5499,8 @@ Commentaires techniques : Cet indicateur est en cours de construction par la dir
 <!-- p. 188 -->
 <!-- entete-page: 188 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 1.4 : Proportion d’élèves apprenant l’allemand.
-
 <!-- tableau id=p188-t154 pages=188 -->
-INDICATEUR 1.4 : Proportion d’élèves apprenant l’allemand.
+- **Titre** : INDICATEUR 1.4 : Proportion d’élèves apprenant l’allemand.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5891,10 +5509,8 @@ INDICATEUR 1.4 : Proportion d’élèves apprenant l’allemand.
 
 Commentaires techniques : Le résultat de 2006 est en cours d’exploitation par la direction générale de l’enseignement scolaire (DGESCO) ; la valeur devrait être renseignée dans le PAP de 2008.
 
-## INDICATEUR 1.5 : Proportion d’élèves ayant atteint, à l’issue de la scolarité primaire, le niveau 1 du B2i (Brevet informatique et internet).
-
 <!-- tableau id=p188-t312 pages=188 -->
-INDICATEUR 1.5 : Proportion d’élèves ayant atteint, à l’issue de la scolarité primaire, le niveau 1 du B2i (Brevet informatique et internet).
+- **Titre** : INDICATEUR 1.5 : Proportion d’élèves ayant atteint, à l’issue de la scolarité primaire, le niveau 1 du B2i (Brevet informatique et internet).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5910,10 +5526,8 @@ Le seul indicateur global disponible pour apprécier les avancées réalisées a
 
 ## OBJECTIF n° 2 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants (du point de vue du citoyen)
 
-## INDICATEUR 2.1 : Taux d’accès au baccalauréat.
-
 <!-- tableau id=p189-t210 pages=189 -->
-INDICATEUR 2.1 : Taux d’accès au baccalauréat.
+- **Titre** : INDICATEUR 2.1 : Taux d’accès au baccalauréat.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5925,10 +5539,8 @@ INDICATEUR 2.1 : Taux d’accès au baccalauréat.
 
 Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des élèves, qu’ils soient scolarisés dans le privé ou dans le public. Le taux d'accès au baccalauréat est la proportion de bacheliers dans une génération fictive de personnes qui auraient, à chaque âge, les taux de candidature et de réussite observés l'année considérée. Ce nombre est obtenu en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge, et en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais les classes ou regroupements d'âge sont différents selon la série de baccalauréat pour tenir compte de parcours scolaires différents.
 
-## INDICATEUR 2.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
-
 <!-- tableau id=p189-t429 pages=189 -->
-INDICATEUR 2.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
+- **Titre** : INDICATEUR 2.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5937,10 +5549,8 @@ INDICATEUR 2.2 : Proportion de bacheliers généraux parmi les enfants de famill
 
 Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des élèves, qu’ils soient scolarisés dans le privé ou dans le public.
 
-## INDICATEUR 2.3 : Taux de sorties aux niveaux VI et V bis.
-
 <!-- tableau id=p189-t566 pages=189 -->
-INDICATEUR 2.3 : Taux de sorties aux niveaux VI et V bis.
+- **Titre** : INDICATEUR 2.3 : Taux de sorties aux niveaux VI et V bis.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5949,10 +5559,8 @@ INDICATEUR 2.3 : Taux de sorties aux niveaux VI et V bis.
 
 Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des élèves, qu’ils soient scolarisés dans le privé ou dans le public. Cet indicateur est en cours de construction par la direction des études, de la prospective et de la performance (DEPP) et ne peut être renseigné pour 2006.
 
-## INDICATEUR 2.4 : Proportion d’une classe d’âge obtenant le brevet.
-
 <!-- tableau id=p189-t712 pages=189 -->
-INDICATEUR 2.4 : Proportion d’une classe d’âge obtenant le brevet.
+- **Titre** : INDICATEUR 2.4 : Proportion d’une classe d’âge obtenant le brevet.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5964,10 +5572,8 @@ Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des él
 <!-- p. 190 -->
 <!-- entete-page: 190 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
-## INDICATEUR 2.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mahématiques.
-
 <!-- tableau id=p190-t166 pages=190 -->
-INDICATEUR 2.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mahématiques.
+- **Titre** : INDICATEUR 2.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mahématiques.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5976,10 +5582,8 @@ INDICATEUR 2.5 : Proportion d’élèves maîtrisant, en fin de collège, les co
 
 Commentaires techniques : Cet indicateur est en cours de construction par la direction des études, de la prospective et de la performance (DEPP) et ne peut être renseigné pour 2006. Une première estimation -établie à partir d’une évaluation sur échantillon- devrait être disponible pour le PAP 2008.
 
-## INDICATEUR 2.6 : Proportion d’élèves ayant atteint en langue étrangère le niveau B1 du cadre européen commun de référence en fin de collège .
-
 <!-- tableau id=p190-t324 pages=190 -->
-INDICATEUR 2.6 : Proportion d’élèves ayant atteint en langue étrangère le niveau B1 du cadre européen commun de référence en fin de collège .
+- **Titre** : INDICATEUR 2.6 : Proportion d’élèves ayant atteint en langue étrangère le niveau B1 du cadre européen commun de référence en fin de collège .
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5988,10 +5592,8 @@ INDICATEUR 2.6 : Proportion d’élèves ayant atteint en langue étrangère le 
 
 Commentaires techniques : Cet indicateur est en cours de construction par la direction générale de l’enseignement scolaire (DGESCO) et la direction des études, de la prospective et de la performance (DEPP) et ne peut être renseigné pour 2006. Une première estimation -établie à partir d’une évaluation sur échantillon- devrait être disponible pour le PAP 2008.
 
-## INDICATEUR 2.7 : Proportion d’élèves ayant obtenu au terme de leur scolarité au collège le niveau 2 du Brevet Informatique et Internet (B2i).
-
 <!-- tableau id=p190-t490 pages=190 -->
-INDICATEUR 2.7 : Proportion d’élèves ayant obtenu au terme de leur scolarité au collège le niveau 2 du Brevet Informatique et Internet (B2i).
+- **Titre** : INDICATEUR 2.7 : Proportion d’élèves ayant obtenu au terme de leur scolarité au collège le niveau 2 du Brevet Informatique et Internet (B2i).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6013,10 +5615,8 @@ Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des él
 <!-- p. 191 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 191 -->
 
-## INDICATEUR 2.9 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
-
 <!-- tableau id=p191-t154 pages=191 -->
-INDICATEUR 2.9 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
+- **Titre** : INDICATEUR 2.9 : Proportion d’élèves de BEP obtenant le baccalauréat professionnel.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6025,10 +5625,8 @@ INDICATEUR 2.9 : Proportion d’élèves de BEP obtenant le baccalauréat profes
 
 Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des élèves, qu’ils soient scolarisés dans le privé ou dans le public. Cet indicateur, difficile à calculer tel quel sera transformé, dans le PAP 2008, en taux d’accès à un baccalauréat professionnel des élèves de seconde professionnelle.
 
-## INDICATEUR 2.10 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel (public+privé).
-
 <!-- tableau id=p191-t300 pages=191 -->
-INDICATEUR 2.10 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel (public+privé).
+- **Titre** : INDICATEUR 2.10 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel (public+privé).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6037,20 +5635,16 @@ INDICATEUR 2.10 : Taux de poursuite des élèves de BEP vers le baccalauréat pr
 
 Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des élèves, qu’ils soient scolarisés dans le privé ou dans le public. Cet indicateur, conçu comme provisoire en attendant le chiffrage du précédent, n’a pas fait l’objet de détermination d’une cible 2010 puisqu’à ce moment l’indicateur principal devrait être disponible.
 
-## INDICATEUR 2.11 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
-
 <!-- tableau id=p191-t454 pages=191 -->
-INDICATEUR 2.11 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
+- **Titre** : INDICATEUR 2.11 : Proportion d’élèves en classes terminales des filières scientifiques et techniques.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 40,3 | 40,7 | 41,2 | 41,2 | 40,8 | 45 |
 <!-- /tableau -->
 
-## INDICATEUR 2.12 : Proportion de filles en classes terminales des filières scientifiques et techniques.
-
 <!-- tableau id=p191-t561 pages=191 -->
-INDICATEUR 2.12 : Proportion de filles en classes terminales des filières scientifiques et techniques.
+- **Titre** : INDICATEUR 2.12 : Proportion de filles en classes terminales des filières scientifiques et techniques.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6060,10 +5654,8 @@ INDICATEUR 2.12 : Proportion de filles en classes terminales des filières scien
 | pour info : Série STL | % | 56,8 | 54,4 |  | - | 56,6 |  |
 <!-- /tableau -->
 
-## INDICATEUR 2.13 : Proportion d’élèves apprenant l’allemand.
-
 <!-- tableau id=p191-t701 pages=191 -->
-INDICATEUR 2.13 : Proportion d’élèves apprenant l’allemand.
+- **Titre** : INDICATEUR 2.13 : Proportion d’élèves apprenant l’allemand.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6083,10 +5675,8 @@ Les résultats enregistrés pour cet objectif, majeur, du programme sont plutôt
 <!-- p. 193 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 193 -->
 
-## INDICATEUR 3.1 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
-
 <!-- tableau id=p193-t539 pages=193 -->
-INDICATEUR 3.1 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
+- **Titre** : INDICATEUR 3.1 : Proportion d’élèves primo arrivants non francophones passant dans une classe ordinaire correspondant à leur âge à l’issue d’un an au plus de scolarisation en structure spécifique.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6096,10 +5686,8 @@ INDICATEUR 3.1 : Proportion d’élèves primo arrivants non francophones passan
 
 Commentaires techniques : La construction -complexe- de cet indicateur, prévue lors de l'élaboration du PAP 2006, n'a pas été poursuivie du fait de l'abandon de l'indicateur pour le PAP 2007.
 
-## INDICATEUR 3.2 : Proportion d’élèves handicapés intégrés parmi les élèves.
-
 <!-- tableau id=p193-t694 pages=193 -->
-INDICATEUR 3.2 : Proportion d’élèves handicapés intégrés parmi les élèves.
+- **Titre** : INDICATEUR 3.2 : Proportion d’élèves handicapés intégrés parmi les élèves.
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6116,10 +5704,8 @@ Commentaires techniques : La valeur de réalisations 2006, non encore disponible
 
 Cet objectif renvoyant à la responsabilité de l’école à l’égard des élèves les plus vulnérables en raison de leurs caractéristiques individuelles ou en raison du contexte social et culturel dans lequel ils évoluent, les indicateurs associés portent sur l'éducation prioritaire et la scolarisation des élèves handicapés. C'est justement parce que les efforts de réduction des inégalités scolaires n'y ont pas encore porté tous les fruits attendus et pour renforcer l'efficacité de l'action éducative au bénéfice des collèges qui connaissent objectivement le plus de difficultés (sociales, scolaires …) qu'a été conçu le plan de relance de l’éducation prioritaire du 8 février 2006 qui a défini pour le privé 10 collèges « ambition réussite », centres de réseaux répartis sur six académies où à la concentration de moyens nouveaux seront associées à compter de 2006-2007 de nouvelles démarches de projet, de contrat, de nouvelles pratiques dont il est attendu un impact positif plus marqué. En ce qui concerne la « proportion d'élèves handicapés intégrés parmi les élèves », les valeurs de réalisation actuellement disponibles (valeur 2005) montrent, par rapport à 2004, des augmentations relatives de 125% (1er degré) et 66% (2nd degré), plus fortes que prévues (prévision 2005 : 0,4 % pour le 1er degré, 0,3% pour le 2nd degré). Le statu quo au niveau des prévisions était justifié compte tenu des inconnues concernant les répercussions sur l'appareil éducatif des débuts de mise en œuvre des dispositions de la loi de 2005. Cette augmentation est vraisemblablement plus importante que ne le montrent ces chiffres car la notion de handicap étant désormais mieux cadrée, ne sont plus comptabilisés dans le public concerné les élèves relevant plutôt de l'adaptation scolaire. Par ailleurs, il apparaît que les maisons départementales des personnes handicapées (MDPH) privilégient désormais l'intégration individuelle d'élèves handicapés conformément aux orientations de la loi sur le handicap qui fixe pour principe la scolarisation des élèves handicapés en milieu scolaire ordinaire. OBJECTIF n° 4 : Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire (du point de vue du citoyen)
 
-## INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
-
 <!-- tableau id=p194-t542 pages=194 -->
-INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
+- **Titre** : INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6128,10 +5714,8 @@ INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement
 
 Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des élèves, qu’ils soient scolarisés dans le privé ou dans le public. Chiffrage de la valeur de réalisation 2006 non encore disponible.
 
-## INDICATEUR 4.2 : Taux de poursuite des bacheliers technologiques en STS.
-
 <!-- tableau id=p194-t688 pages=194 -->
-INDICATEUR 4.2 : Taux de poursuite des bacheliers technologiques en STS.
+- **Titre** : INDICATEUR 4.2 : Taux de poursuite des bacheliers technologiques en STS.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6143,10 +5727,8 @@ Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des él
 <!-- p. 195 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 195 -->
 
-## INDICATEUR 4.3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
-
 <!-- tableau id=p195-t166 pages=195 -->
-INDICATEUR 4.3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
+- **Titre** : INDICATEUR 4.3 : Proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6157,10 +5739,8 @@ Commentaires techniques : Le champ de cet indicateur couvre l’ensemble des él
 
 Les données disponibles ne permettent guère une appréciation de la performance réalisée au titre de cet objectif. En effet, l'évolution du « taux de poursuite des bacheliers technologiques en STS » -évolution à analyser et à surveiller puisqu'une forte diminution est constatée (-2,5 points par rapport à la prévision, soit environ -3%) qui laisse présager des difficultés pour atteindre la cible 2010 fixée- devrait être interprétée à la lumière, notamment, de l'évolution du «taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur » qui n'est pas encore connue. La valeur de réalisation 2006 de l'indicateur 4.1 devrait être disponible pour l'élaboration du PAP 2008. Les évolutions des deux indicateurs 4.1 et 4.2 pourront être analysées dans ce cadre et donner lieu si besoin est à une redéfinition des cibles et à une précision des stratégies porteuses en la matière. OBJECTIF n° 5 : Disposer d’un potentiel d’enseignants qualitativement adapté. (du point de vue du citoyen et de l’usager)
 
-## INDICATEUR 5.1 : Proportion d’enseignants inspectés au cours des 5 dernières années.
-
 <!-- tableau id=p195-t554 pages=195 -->
-INDICATEUR 5.1 : Proportion d’enseignants inspectés au cours des 5 dernières années.
+- **Titre** : INDICATEUR 5.1 : Proportion d’enseignants inspectés au cours des 5 dernières années.
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6169,10 +5749,8 @@ INDICATEUR 5.1 : Proportion d’enseignants inspectés au cours des 5 dernières
 
 Commentaires techniques : Cet indicateur est en cours de construction par la direction des affaires financières (DAF) et ne peut être renseigné pour 2006. Une première estimation -établie à partir d’une enquête déclarative- devrait être disponible pour le PAP 2008.
 
-## INDICATEUR 5.2 : Taux de remplacement (des congés maladie ou maternité).
-
 <!-- tableau id=p195-t700 pages=195 -->
-INDICATEUR 5.2 : Taux de remplacement (des congés maladie ou maternité).
+- **Titre** : INDICATEUR 5.2 : Taux de remplacement (des congés maladie ou maternité).
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6193,10 +5771,8 @@ Cet objectif représente un enjeu fort de la gestion du programme, auquel les us
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p197-t252 pages=197 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6216,7 +5792,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p197-t584 pages=197 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6228,10 +5804,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 198 -->
 <!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## CONSOMMATION
-
 <!-- tableau id=p198-t131 pages=198 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6251,10 +5825,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -9 816 532 | \+7 158 715 | -2 657 817 | -9 816 532 | \+4 750 423 | -5 066 109 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p198-t473 pages=198 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6280,10 +5852,8 @@ Le dépassement constaté en matière d’ETPT consommés sur le plafond d’emp
 <!-- p. 199 -->
 <!-- entete-page: PLR 2006 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 199 -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p199-t272 pages=199 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -6383,7 +5953,7 @@ AE affectées non engagées au 31/12/2006 (*)
 CP ouverts en 2006 (**)
 
 <!-- tableau id=p203-t349 pages=203 -->
-7 001 029 005
+- **Titre** : 7 001 029 005
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2005 (1) | AE engagées en 2006 (2) | Total des engagements réalisés au 31/12/2006 (3) = (1) + (2) |
 | --- | --- | --- |
@@ -6435,10 +6005,8 @@ sur 2007
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Enseignement pré-élémentaire
-
 <!-- tableau id=p204-t204 pages=204 -->
-ACTION n° 01 : Enseignement pré-élémentaire
+- **Titre** : ACTION n° 01 : Enseignement pré-élémentaire
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6446,10 +6014,8 @@ ACTION n° 01 : Enseignement pré-élémentaire
 | Crédits de paiement | 562 365 331 | 0 | 370 770 794 | 0 | 370 770 794 |
 <!-- /tableau -->
 
-## ACTION n° 02 : Enseignement élémentaire
-
 <!-- tableau id=p204-t322 pages=204 -->
-ACTION n° 02 : Enseignement élémentaire
+- **Titre** : ACTION n° 02 : Enseignement élémentaire
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6459,10 +6025,8 @@ ACTION n° 02 : Enseignement élémentaire
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p204-t474 pages=204 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6478,10 +6042,8 @@ La somme de 23 000 €, qui correspond à une subvention au titre de la réserve
 | Crédits de paiement | 1 771 726 305 | 0 | 1 801 573 211 | 0 | 1 801 573 211 |
 <!-- /tableau -->
 
-## ACTION n° 04 : Enseignement général et technologique en lycée
-
 <!-- tableau id=p204-t748 pages=204 -->
-ACTION n° 04 : Enseignement général et technologique en lycée
+- **Titre** : ACTION n° 04 : Enseignement général et technologique en lycée
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6492,10 +6054,8 @@ ACTION n° 04 : Enseignement général et technologique en lycée
 <!-- p. 205 -->
 <!-- entete-page: PLR 2006 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 205 -->
 
-## ACTION n° 05 : Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p205-t173 pages=205 -->
-ACTION n° 05 : Enseignement professionnel sous statut scolaire
+- **Titre** : ACTION n° 05 : Enseignement professionnel sous statut scolaire
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6503,10 +6063,8 @@ ACTION n° 05 : Enseignement professionnel sous statut scolaire
 | Crédits de paiement | 728 521 771 | 0 | 637 298 774 | 0 | 637 298 774 |
 <!-- /tableau -->
 
-## ACTION n° 06 : Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p205-t292 pages=205 -->
-ACTION n° 06 : Enseignement post-baccalauréat en lycée
+- **Titre** : ACTION n° 06 : Enseignement post-baccalauréat en lycée
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6514,10 +6072,8 @@ ACTION n° 06 : Enseignement post-baccalauréat en lycée
 | Crédits de paiement | 247 448 484 | 0 | 105 819 957 | 0 | 105 819 957 |
 <!-- /tableau -->
 
-## ACTION n° 07 : Dispositifs spécifiques de scolarisation
-
 <!-- tableau id=p205-t410 pages=205 -->
-ACTION n° 07 : Dispositifs spécifiques de scolarisation
+- **Titre** : ACTION n° 07 : Dispositifs spécifiques de scolarisation
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6525,10 +6081,8 @@ ACTION n° 07 : Dispositifs spécifiques de scolarisation
 | Crédits de paiement | 142 859 593 | 0 | 121 292 327 | 0 | 121 292 327 |
 <!-- /tableau -->
 
-## ACTION n° 08 : Actions sociales en faveur des élèves
-
 <!-- tableau id=p205-t529 pages=205 -->
-ACTION n° 08 : Actions sociales en faveur des élèves
+- **Titre** : ACTION n° 08 : Actions sociales en faveur des élèves
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6538,10 +6092,8 @@ ACTION n° 08 : Actions sociales en faveur des élèves
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p205-t680 pages=205 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6553,10 +6105,8 @@ Ce montant d’autorisations d’engagement (AE) identifiées en dépenses de fo
 <!-- p. 206 -->
 <!-- entete-page: 206 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p206-t150 pages=206 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6593,10 +6143,8 @@ La couverture des restes à payer de 2005 sur 2006 en gestion 2006 ainsi que des
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p207-t412 pages=207 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6606,10 +6154,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 De même que pour l’action 08 « Actions sociales en faveur des élèves », l’existence de consommations en AE sur le titre 3 (dépenses de fonctionnement) est due à une erreur d’imputation. A l’exception du montant versé au Centre français d’exploitation du droit de copie (soit 340 667 € en AE et en CP) correspondant à une redevance et payé, de ce fait, en titre 3, l’action 09 recouvre divers dispositifs financés uniquement par des dépenses d’intervention (transferts aux collectivités territoriales ou transferts aux autres collectivités). Ces 130,5 M€ d’AE, en conséquence, se sont traduits par une consommation en CP au titre des dépenses d’intervention.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p207-t614 pages=207 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6671,10 +6217,8 @@ Conformément à la convention du 19 juillet 1999, la Polynésie française reç
 <!-- p. 210 -->
 <!-- entete-page: 210 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## ACTION n° 10 : Formation initiale et continue des enseignants
-
 <!-- tableau id=p210-t147 pages=210 -->
-ACTION n° 10 : Formation initiale et continue des enseignants
+- **Titre** : ACTION n° 10 : Formation initiale et continue des enseignants
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6684,10 +6228,8 @@ ACTION n° 10 : Formation initiale et continue des enseignants
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p210-t299 pages=210 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6696,10 +6238,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 De même que pour les actions 08 et 09, l’existence de consommations en AE sur le titre 3 (dépenses de fonctionnement : 1 125 500 €) est due à des erreurs d’imputations. L’action 10 « Formation initiale et continue des enseignants » recouvre des dispositifs financés uniquement par des dépenses d’intervention (transferts aux collectivités territoriales ou transferts aux autres collectivités), comme en atteste la consommation des CP.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p210-t465 pages=210 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6717,7 +6257,7 @@ L’article L 914-1 du code de l’éducation prévoit que les charges afférant
 <!-- entete-page: PLR 2006 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 211 -->
 
 <!-- tableau id=p211-t199 pages=211 -->
-Enfin, 31,2 M€ ont été versés au titre de la formation continue des maîtres aux associations de formation. ACTION n° 11 : Remplacement
+- **Titre** : Enfin, 31,2 M€ ont été versés au titre de la formation continue des maîtres aux associations de formation. ACTION n° 11 : Remplacement
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6725,10 +6265,8 @@ Enfin, 31,2 M€ ont été versés au titre de la formation continue des maître
 | Crédits de paiement | 149 374 349 | 0 | 179 159 005 | 0 | 179 159 005 |
 <!-- /tableau -->
 
-## ACTION n° 12 : Soutien
-
 <!-- tableau id=p211-t318 pages=211 -->
-ACTION n° 12 : Soutien
+- **Titre** : ACTION n° 12 : Soutien
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6738,10 +6276,8 @@ ACTION n° 12 : Soutien
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p211-t469 pages=211 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6827,10 +6363,8 @@ RECHERCHE UNIVERSITAIRE
 <!-- p. 214 -->
 <!-- entete-page: 214 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2006 -->
 
-## VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p214-t158 pages=214 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -7047,10 +6581,8 @@ La résorption des restes à payer 2005 reportés en 2006 a été engagée par l
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p225-t254 pages=225 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7078,10 +6610,8 @@ La résorption des restes à payer 2005 reportés en 2006 a été engagée par l
 <!-- p. 226 -->
 <!-- entete-page: 226 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p226-t254 pages=226 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7111,10 +6641,8 @@ La résorption des restes à payer 2005 reportés en 2006 a été engagée par l
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p227-t255 pages=227 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7131,10 +6659,8 @@ La résorption des restes à payer 2005 reportés en 2006 a été engagée par l
 | Totaux |  | 1 295 217 703 | 549 224 464 | 45 562 611 | 68 617 499 | 1 999 996 | 1 960 622 273 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p227-t523 pages=227 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7204,10 +6730,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 230 -->
 <!-- entete-page: 230 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p230-t237 pages=230 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7239,10 +6763,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 231 -->
 <!-- entete-page: PLR 2006 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 231 -->
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p231-t237 pages=231 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7256,10 +6778,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p232-t274 pages=232 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7270,20 +6790,16 @@ DÉCRETS DE TRANSFERT
 | 09/12/2006 |  | 351 600 |  | 351 600 |  |  |  |  |
 <!-- /tableau -->
 
-## DÉCRETS DE VIREMENT
-
 <!-- tableau id=p232-t417 pages=232 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/12/2006 | 2 000 000 |  | 2 000 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-## DÉCRETS D’AVANCE
-
 <!-- tableau id=p232-t513 pages=232 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7292,10 +6808,8 @@ DÉCRETS D’AVANCE
 | 06/12/2006 |  |  |  |  |  | 14 711 873 |  | 14 109 557 |
 <!-- /tableau -->
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p232-t632 pages=232 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7303,10 +6817,8 @@ ARRÊTÉS DE REPORT
 | 31/03/2006 |  | 6 830 012 |  | 6 830 012 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-## OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p232-t740 pages=232-233 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7372,10 +6884,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 234 -->
 <!-- entete-page: 234 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2006 -->
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p234-t137 pages=234 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7387,10 +6897,8 @@ LOI DE FINANCES RECTIFICATIVE
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p235-t236 pages=235 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -7493,10 +7001,8 @@ ACTION n° 10 : Transports scolaires
 
 Commentaires techniques : Source des données : SG-DGRH (*) Pour le second degré, le mode de calcul a changé ce qui explique l’écart entre 2004 et 2005. Désormais, tous les postes non pourvus sont comptabilisés. Le réajustement de périmètre conduit à modifier les prévisions. La durée moyenne de vacances de poste, exprimée en jour, est le temps moyen nécessaire pour affecter un enseignant sur un poste non pourvu à la rentrée. Cet indicateur pour les enseignants du premier degré sera disponible au PLF 2008.
 
-## INDICATEUR 1.2 : Nombre d’épreuves d’examens et de concours annulées et reportées et effectifs des candidats concernés
-
 <!-- tableau id=p238-t513 pages=238 -->
-INDICATEUR 1.2 : Nombre d’épreuves d’examens et de concours annulées et reportées et effectifs des candidats concernés
+- **Titre** : INDICATEUR 1.2 : Nombre d’épreuves d’examens et de concours annulées et reportées et effectifs des candidats concernés
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7515,10 +7021,8 @@ Commentaires techniques : Source des données : DGESCO/SG-DGRH Les effectifs de 
 <!-- p. 239 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 239 -->
 
-## INDICATEUR 1.3 : Coût des examens des élèves et des concours de personnels par candidat présent
-
 <!-- tableau id=p239-t154 pages=239 -->
-INDICATEUR 1.3 : Coût des examens des élèves et des concours de personnels par candidat présent
+- **Titre** : INDICATEUR 1.3 : Coût des examens des élèves et des concours de personnels par candidat présent
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7536,10 +7040,8 @@ INDICATEUR 1.3 : Coût des examens des élèves et des concours de personnels pa
 
 Commentaires techniques : Source des données : DGESCO/SG-DGRH Les dépenses constitutives du coût des concours comprennent l’indemnisation des frais de déplacement, la rémunération des membres de jury et les frais d’organisation. Données de l’enquête SICEC (système d’information relatif aux coûts des examens et concours) pour les examens des élèves et les concours des personnels enseignants. Pour les enseignants du second degré, l’indicateur mesure le coût, rapporté au nombre de candidats présents des concours des personnels enseignants, d’éducation et d’orientation, public et privé. Pour chaque examen et concours (sauf les concours de recrutement des personnels enseignants du second degré), le coût moyen est déterminé en rapportant les coûts de la session aux effectifs de candidats présents à cette session. Pour les concours des personnels enseignants du second degré (source SG-DGRH), un coût moyen a été calculé au niveau national. Les indicateurs concernant les concours ATOSS ont été abandonnés à partir du PAP 2007.
 
-## INDICATEUR 1.4 : Dispersion académique des emplois administratifs par rapport à la moyenne nationale
-
 <!-- tableau id=p239-t482 pages=239 -->
-INDICATEUR 1.4 : Dispersion académique des emplois administratifs par rapport à  la moyenne nationale
+- **Titre** : INDICATEUR 1.4 : Dispersion académique des emplois administratifs par rapport à  la moyenne nationale
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7601,10 +7103,8 @@ Préalablement à l’analyse des résultats, il est nécessaire de préciser qu
 
 - la définition de critères de charges objectifs (exemples : nombre d’élèves, d’EPLE, d’agents gérés ou de candidats inscrits). Cet outil devrait être disponible en fin d’année 2007. Les écarts de dotation en emplois administratifs entre académies en 2006 sont quasi identiques à 2005. L’effort de redéploiement envisagé n’a pas été opéré compte tenu des changements opérationnels et structurels auxquels les académies ont eu à faire face au cours de cet exercice dont notamment la gestion du transfert auprès des collectivités territoriales des TOS et gestionnaires de TOS dans le cadre de la décentralisation, la mise en œuvre de la LOLF et l’adaptation des structures des services académiques. OBJECTIF n° 2 : Assurer l’adéquation des compétences aux qualifications requises (du point de vue du citoyen, de l’usager et du contribuable)
 
-## INDICATEUR 2.1 : Taux de sélectivité des concours de personnels enseignants (public et privé)
-
 <!-- tableau id=p241-t732 pages=241-242 -->
-INDICATEUR 2.1 : Taux de sélectivité des concours de personnels enseignants (public et privé)
+- **Titre** : INDICATEUR 2.1 : Taux de sélectivité des concours de personnels enseignants (public et privé)
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7619,10 +7119,8 @@ INDICATEUR 2.1 : Taux de sélectivité des concours de personnels enseignants (p
 
 Commentaires techniques : Indicateur non disponible en 2006 et abandonné dans le PAP 2007
 
-## INDICATEUR 2.2 : Taux d’emploi de personnes handicapées recrutées par catégorie de personnels (enseignants, non enseignants)
-
 <!-- tableau id=p242-t277 pages=242 -->
-INDICATEUR 2.2 : Taux d’emploi de personnes handicapées recrutées par catégorie de personnels (enseignants, non enseignants)
+- **Titre** : INDICATEUR 2.2 : Taux d’emploi de personnes handicapées recrutées par catégorie de personnels (enseignants, non enseignants)
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7633,10 +7131,8 @@ INDICATEUR 2.2 : Taux d’emploi de personnes handicapées recrutées par catég
 
 Commentaires techniques : Sources des données : SG-DGRH-MIPH L’ensemble des bases de données de gestion des personnels (EPP, AGAPE, POPPEE et AGORA) a été modifié de façon à renseigner cet indicateur et les services procèdent actuellement à la saisie du stock. Dans l’attente de remontées d’information consolidées, une enquête effectuée par sondage au cours du premier semestre 2006, et portant sur les effectifs de 2005, a été réalisée auprès d’un échantillon de 15 002 personnels enseignants et non enseignants. Le taux de réponse aux questionnaires a été de 54 % (8 113 agents). Le taux de bénéficiaires de l’obligation d’emploi obtenu par ce sondage est le rapport entre le nombre d’effectifs de personnels relevant de la loi de 1987  en faveur de l’emploi des travailleurs handicapés et le nombre total d’agent enquêtés. Pour l’année 2006, il n’est pas encore possible de communiquer les résultats car les académies procèdent aux mises à jour des bases de données. Un état plus complet de ces statistiques pourrait être présenté fin juin 2007.
 
-## INDICATEUR 2.3 : Stabilité des enseignants en établissement difficile
-
 <!-- tableau id=p242-t500 pages=242 -->
-INDICATEUR 2.3 : Stabilité des enseignants en établissement difficile
+- **Titre** : INDICATEUR 2.3 : Stabilité des enseignants en établissement difficile
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7645,10 +7141,8 @@ INDICATEUR 2.3 : Stabilité des enseignants en établissement difficile
 
 Commentaires techniques : Sources des données : SG-DGRH Le pourcentage de stabilité des enseignants en établissement du réseau de l’éducation prioritaire est le rapport ente le nombre d’enseignants qui obtiennent une mutation après être restés moins de cinq ans en établissement du réseau de l’éducation prioritaire et le nombre total d’enseignants affectés depuis moins de cinq ans dans ces mêmes établissements.
 
-## INDICATEUR 2.4 : Nombre de personnes gérées par gestionnaire de personnels des services académiques
-
 <!-- tableau id=p242-t654 pages=242 -->
-INDICATEUR 2.4 : Nombre de personnes gérées par gestionnaire de personnels des services académiques
+- **Titre** : INDICATEUR 2.4 : Nombre de personnes gérées par gestionnaire de personnels des services académiques
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7663,10 +7157,8 @@ Commentaires techniques : Sources des données : SG-SAAM Les données sont issue
 <!-- p. 243 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 243 -->
 
-## INDICATEUR 2.5 : Pourcentage d’agents nouvellement nommés à la rentrée scolaire ne percevant pas une rémunération complète en octobre
-
 <!-- tableau id=p243-t166 pages=243 -->
-INDICATEUR 2.5 : Pourcentage d’agents nouvellement nommés à la rentrée scolaire ne percevant pas une rémunération complète en octobre
+- **Titre** : INDICATEUR 2.5 : Pourcentage d’agents nouvellement nommés à la rentrée scolaire ne percevant pas une rémunération complète en octobre
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2010 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7681,10 +7173,8 @@ Commentaires techniques : Sources des données : SG-DAF L’indicateur est const
 
 - enseignants du second degré public : 0,87 au lieu de 1,01 - enseignants du second degré privé : 14,85 au lieu de 15,15 - ATOS : 0,97 au lieu de 1,42
 
-## INDICATEUR 2.6 : Part des surnombres disciplinaires
-
 <!-- tableau id=p243-t451 pages=243 -->
-INDICATEUR 2.6 : Part des surnombres disciplinaires
+- **Titre** : INDICATEUR 2.6 : Part des surnombres disciplinaires
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7720,10 +7210,8 @@ Commentaires techniques : Sources des données : SG-DGRH
 
 Sont considérés comme surnombres disciplinaires les enseignants recensés au-delà des besoins d’enseignement et de remplacement pour une année scolaire donnée. Le dénombrement s’effectue par académie et pas discipline en équivalent temps plein. La somme de ces surnombres est ensuite calculée, par discipline, au niveau national et rapportée au nombre total d’enseignants de la discipline. Pour une année n, la date d’observation est en juin de l’année n+1. La liste des disciplines mentionnées est limitée à celles qui présentent chaque année les plus forts volumes d’effectifs en surnombre, y compris dans l’enseignement professionnel où le nombre de spécialités des différents concours de recrutement s’élève à 327.
 
-## INDICATEUR 2.7 : Mobilisation des surnombres disciplinaires
-
 <!-- tableau id=p244-t210 pages=244 -->
-INDICATEUR 2.7 : Mobilisation des surnombres disciplinaires
+- **Titre** : INDICATEUR 2.7 : Mobilisation des surnombres disciplinaires
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2008 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7790,10 +7278,8 @@ Si l’objectif est de mieux prévoir les besoins, le MENESR s’engage égaleme
 
 ## OBJECTIF n° 3 : Optimiser les moyens de fonctionnement (du point de vue de l’usager et du contribuable)
 
-## INDICATEUR 3.1 : Dépense de fonctionnement par agent
-
 <!-- tableau id=p248-t187 pages=248 -->
-INDICATEUR 3.1 : Dépense de fonctionnement par agent
+- **Titre** : INDICATEUR 3.1 : Dépense de fonctionnement par agent
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7808,10 +7294,8 @@ Commentaires techniques : Sources des données : SG-SAAM (Données financières 
 
 - pour les services déconcentrés, des dépenses de fonctionnement général (hors loyers, hors frais de déplacement et hors rémunérations des personnels) rapportées aux effectifs d’agents rattachés aux structures administratives émargeant sur ces dépenses. La valeur cible pour les deux premiers sous-indicateurs est donnée en euros constants.
 
-## INDICATEUR 3.2 : Disponibilité des applications nationales
-
 <!-- tableau id=p248-t404 pages=248 -->
-INDICATEUR 3.2 : Disponibilité des applications nationales
+- **Titre** : INDICATEUR 3.2 : Disponibilité des applications nationales
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7826,10 +7310,8 @@ Commentaires techniques : Sources des données : SG-STSI L’indicateur retrace 
 
 - Application AGORA : gestion des personnels ATOSS et ITRF à gestion déconcentrée - Application EPP : gestion des personnels du second degré - Application KHEOPS : gestion financière - Application OCEAN : gestion des examens et concours Les indicateurs des applications nationales (AGORA, EPP, KHEOPS, OCEAN) sont issus des sources académiques (chacun calculant les applications d’heures d’indisponibilité sur une période donnée). Il s’agit donc d’une mesure technique qui ne reflète pas entièrement la qualité du service rendu à l’utilisateur. L’indicateur de la messagerie en administration centrale (l’intranet) est issu également d’un graphe tenu quotidiennement au sein de la SDITE et qui permet de constater le taux de disponibilité sur une période donnée.
 
-## INDICATEUR 3.3 : Economies réalisées sur les achats
-
 <!-- tableau id=p248-t683 pages=248 -->
-INDICATEUR 3.3 : Economies réalisées sur les achats
+- **Titre** : INDICATEUR 3.3 : Economies réalisées sur les achats
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7858,10 +7340,8 @@ Les écarts observés concernant les taux de disponibilité des applications nat
 
 Cette mesure technique ne reflète pas entièrement la qualité du service rendu à l’utilisateur. Dans ces conditions, il est proposé qu’il soit abandonné pour 2008. OBJECTIF n° 4 : Développer l’évaluation des politiques éducatives et celle des structures qui les mettent en oeuvre (du point de vue du citoyen et de l’usager)
 
-## INDICATEUR 4.1 : Pourcentage de résultats positifs de l’intervention du médiateur de l’éducation nationale
-
 <!-- tableau id=p250-t245 pages=250 -->
-INDICATEUR 4.1 : Pourcentage de résultats positifs de l’intervention du médiateur de l’éducation nationale
+- **Titre** : INDICATEUR 4.1 : Pourcentage de résultats positifs de l’intervention du médiateur de l’éducation nationale
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2006 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7884,10 +7364,8 @@ Cible PAP 2006
 
 %
 
-## INDICATEUR 4.3 : Délai moyen de réponse de la direction des affaires juridiques aux demandes de consultation sur les projets de textes
-
 <!-- tableau id=p250-t491 pages=250 -->
-INDICATEUR 4.3 : Délai moyen de réponse de la direction des affaires juridiques aux demandes de consultation sur les projets de textes
+- **Titre** : INDICATEUR 4.3 : Délai moyen de réponse de la direction des affaires juridiques aux demandes de consultation sur les projets de textes
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7905,10 +7383,8 @@ Objectif indisponible en 2006 et abandonné dans le PAP 2007.
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p251-t252 pages=251 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7926,7 +7402,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p251-t543 pages=251 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7938,10 +7414,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 252 -->
 <!-- entete-page: 252 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## CONSOMMATION
-
 <!-- tableau id=p252-t131 pages=252 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7959,10 +7433,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -10 935 918 | -98 863 975 | -109 799 893 | -10 935 918 | -7 536 295 | -18 472 213 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p252-t432 pages=252 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7988,10 +7460,8 @@ DÉPENSES DE PERSONNEL
 <!-- p. 253 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 253 -->
 
-## ÉVOLUTION DES EMPLOIS
-
 <!-- tableau id=p253-t142 pages=253 -->
-ÉVOLUTION DES EMPLOIS
+- **Titre** : ÉVOLUTION DES EMPLOIS
 
 | Catégorie | Plafond 2006 | Exécution 2006 | Ecart |
 | --- | --- | --- | --- |
@@ -8032,7 +7502,7 @@ Les entrées s’élèvent globalement à 2 331. La même raison que pour les so
 <!-- entete-page: 254 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p254-t147 pages=254 -->
-Entrées Prévu Réalisé Ecart
+- **Titre** : Entrées Prévu Réalisé Ecart
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -8042,10 +7512,8 @@ Entrées Prévu Réalisé Ecart
 | Total | 1 937 | 2 331 | 394 |
 <!-- /tableau -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p254-t254 pages=254 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -8164,10 +7632,8 @@ La gestion 2006 du programme « Soutien de la politique de l’éducation nation
 <!-- p. 258 -->
 <!-- entete-page: 258 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p258-t170 pages=258 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -8197,10 +7663,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Pilotage et mise en oeuvre des politiques éducatives et de recherche
-
 <!-- tableau id=p259-t204 pages=259 -->
-ACTION n° 01 : Pilotage et mise en oeuvre des politiques éducatives et de recherche
+- **Titre** : ACTION n° 01 : Pilotage et mise en oeuvre des politiques éducatives et de recherche
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8210,10 +7674,8 @@ ACTION n° 01 : Pilotage et mise en oeuvre des politiques éducatives et de rech
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p259-t355 pages=259 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8225,10 +7687,8 @@ Les dépenses de fonctionnement imputées sur cette action correspondent notamme
 
 - des agents académiques convoqués sur initiative de l’administration centrale pour ce qui relève de l’enseignement supérieur, - des agents chargés de participer ponctuellement aux séances du CNESER ou aux autres commissions à vocation nationale. Enfin, dans le cadre du plan d’urgence Banlieues, le ministère de l’éducation nationale a financé l’opération « Egalité des chances dans l’accès aux formations d’excellence ». Une partie de ce financement a consisté en des subventions aux universités, sous la forme de subvention pour charge de service public (titre 3), à hauteur de 2,60 M€ imputés sur l’action 01.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p259-t622 pages=259 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8263,10 +7723,8 @@ Dans le cadre du plan d’urgence Banlieues, le ministère de l’éducation nat
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p260-t556 pages=260 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8291,10 +7749,8 @@ Sur cette action figurent les crédits de fonctionnement destinés à la réalis
 
 L’écart entre la prévision LFI et la consommation réelle concerne les frais de déplacement de l’Inspection Générale qui, initialement budgétisés sur l’action 8, ont été imputés sur l’action 2 à hauteur de 1,36 M€ (environ 6 500 missions).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p261-t188 pages=261 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8304,10 +7760,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Aucun crédit n’avait été budgétisé en LFI sur le titre 5. Toutefois, s’agissant d’achats d’une valeur supérieure à 10 000€, la charge d’immobilisations corporelles (matériel informatique, de télécommunications et de mobilier) et incorporelles (logiciels acquis ou créés en interne) s’impute automatiquement sur ce titre.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p261-t363 pages=261 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8325,10 +7779,8 @@ Aucun crédit n’avait été budgétisé en LFI sur le titre 6. Toutefois, s’
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p261-t671 pages=261 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8350,10 +7802,8 @@ Les dépenses (fonctionnement et intervention) réalisées sur cette action, à 
 
 - les dépenses réalisées au titre de l’information et de la veille documentaire, ainsi que de l’édition graphique sont de l’ordre de 1,75 M€. Certaines opérations, dont le financement avait été prévu, n’ont finalement pas été menées en 2006 (pour un montant de 0,8 M€). En fin de gestion, il a ainsi été possible de redéployer 1,4 M€ de crédits, afin de poursuivre les efforts de résorption des restes à payer sur d’autres dispositifs.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p262-t375 pages=262 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8361,10 +7811,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités |  | 113 000 |  | 113 000 |
 <!-- /tableau -->
 
-## ACTION n° 04 : Expertise juridique
-
 <!-- tableau id=p262-t494 pages=262 -->
-ACTION n° 04 : Expertise juridique
+- **Titre** : ACTION n° 04 : Expertise juridique
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8374,10 +7822,8 @@ ACTION n° 04 : Expertise juridique
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p262-t645 pages=262 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8399,20 +7845,16 @@ Les dépenses de fonctionnement (CP) imputées sur l’action Expertise juridiqu
 
 - au paiement des consultations juridiques (règlement des frais et honoraires versés aux avocats, protection juridique) pour un montant de 0,4 M€. La différence constatée sur cette action entre la consommation d’AE et celle de CP résulte de rejets de dossiers de liquidation au niveau des paieries.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p263-t239 pages=263 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux ménages |  | 500 |  |  |
 <!-- /tableau -->
 
-## ACTION n° 05 : Action internationale
-
 <!-- tableau id=p263-t345 pages=263 -->
-ACTION n° 05 : Action internationale
+- **Titre** : ACTION n° 05 : Action internationale
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8422,10 +7864,8 @@ ACTION n° 05 : Action internationale
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p263-t497 pages=263 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8438,10 +7878,8 @@ Sur cette action, 0,16 M€ a été dépensé au titre du fonctionnement courant
 <!-- p. 264 -->
 <!-- entete-page: 264 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p264-t150 pages=264 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8450,10 +7888,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Ces dépenses constatées en titre 5 concernent le CIEP. En effet, certaines dépenses ont été réalisées afin de financer des opérations d’investissement sur lesquelles des autorisations de programme avaient été ouvertes en 2005.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p264-t280 pages=264 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8488,10 +7924,8 @@ Association Française pour le Développement de l’Enseignement Technique (AFD
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p265-t180 pages=265 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8537,10 +7971,8 @@ Les crédits de fonctionnement courant de cette action couvrent les frais de cha
 <!-- p. 267 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 267 -->
 
-## Constat 2006 du coût moyen d’une journée de formation par stagiaire (hors ESEN)
-
 <!-- tableau id=p267-t139 pages=267 -->
-Constat 2006 du coût moyen d’une journée de formation par stagiaire (hors ESEN)
+- **Titre** : Constat 2006 du coût moyen d’une journée de formation par stagiaire (hors ESEN)
 
 |  | Journées/ stagiaires | Coût journée formation | Coût total |
 | --- | --- | --- | --- |
@@ -8619,10 +8051,8 @@ Les prestations ministérielles (actions sociales d’initiative académique) co
 <!-- p. 269 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 269 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p269-t150 pages=269 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8633,10 +8063,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Le ministère a participé en 2006 au financement de projets interministériels de restauration agréés par le comité interministériel d’action sociale (CIAS) qui concerne principalement la construction, la restructuration ou la mise aux normes d’hygiène et de sécurité de restaurants inter administratifs. A ce titre, 0,23 M€ a été transféré au ministère de la fonction publique qui est en charge de la gestion de ces projets de rénovation. Le reste qui concerne les investissements sociaux a été imputé sur l’action 8 – « Logistique, système d’information, immobilier ». La dépense sur ce titre correspond à une erreur d’imputation.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p269-t391 pages=269 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8645,10 +8073,8 @@ DÉPENSES D’INTERVENTION
 
 Aucun crédit n’avait été budgétisé en LFI sur le titre 6. Toutefois s’agissant de remboursements à des Etablissements publics locaux d’enseignement ayant fait l’avance de matériaux lors de l’organisation d’épreuves de concours dans leurs locaux, la dépense s’impute automatiquement sur ce titre.
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p269-t535 pages=269 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8656,7 +8082,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- /tableau -->
 
 <!-- tableau id=p269-t667 pages=269 -->
-Il s’agit d’une erreur d’imputation de la part d’une académie. ACTION n° 07 : Établissements d’appui de la politique éducative
+- **Titre** : Il s’agit d’une erreur d’imputation de la part d’une académie. ACTION n° 07 : Établissements d’appui de la politique éducative
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8669,10 +8095,8 @@ Il s’agit d’une erreur d’imputation de la part d’une académie. ACTION n
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p270-t180 pages=270 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8689,10 +8113,8 @@ Sont imputées sur l’action 7, les subventions pour charges de service public 
 
 - le Centre national d’enseignement à distance. Les crédits ouverts sur l’action 7, après retrait de la réserve de précaution, s’élevaient à 153,56 M€ en AE et en CP. Ils ont été consommés en totalité. Des éléments de justification figurent dans la partie « Opérateurs » du présent rapport.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p270-t430 pages=270 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8710,10 +8132,8 @@ Certaines dépenses ont été effectuées en dehors de la subvention pour charge
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p270-t734 pages=270 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8739,9 +8159,9 @@ L’exécution retracée dans le tableau ci-après exclut les frais de déplacem
 | Convocations des personnels des services académiques à l’initiative de la centrale | 12 868 | 245,35€ | 3 157 184€ |
 | Déplacements des personnels de centrale (hors IG) | 4 500 | 426,34€ | 1 918 532 € |
 | TOTAL | 69 095 | 129,59€ | 8 953 871 € |
-<!-- /tableau -->
 
-NB : le coût moyen par mission passe à 136,40€ si l’on ajoute les dépenses de l’Inspection Générale.
+- **Note** : le coût moyen par mission passe à 136,40€ si l’on ajoute les dépenses de l’Inspection Générale.
+<!-- /tableau -->
 
 ## 3/ Fonctionnement courant de l’administration centrale et des services académiques (69,14 M€)
 
@@ -8760,10 +8180,8 @@ Le fonctionnement courant a fait l’objet d’une correction de périmètre de 
 | TOTAL | 37 625 279 | 349 883 | 107,54 |
 <!-- /tableau -->
 
-## Charges, maintenance et entretien :
-
 <!-- tableau id=p272-t276 pages=272 -->
-Charges, maintenance et entretien :
+- **Titre** : Charges, maintenance et entretien :
 
 |  | Dépenses en € | Surfaces en m² | Coût en €/ m² |
 | --- | --- | --- | --- |
@@ -8782,10 +8200,8 @@ La dépense de 41,36 M€ se répartit de la manière suivante :
 
 - achats non stockés : 17,04 M€ (postes de travail, serveurs, imprimantes et autres matériels informatiques et de télécom, fournitures informatiques) - assistance à la maîtrise d’ouvrage informatique et assistance à la maîtrise d’œuvre informatique : 7,08 M€ - infogérance : 5,11 M€ (externalisation d'une partie des services auprès d’un prestataire informatique) - entretien des logiciels et des matériels informatiques : 5,09 M€ Par ailleurs, il est précisé que 6,25 M€ de crédits informatiques ont été imputés sur le titre 5. Si l’on prend en compte l’ensemble des dépenses informatiques de l’action 8 (titres 3 et 5), la consommation s’élève à 47,62 M€ et est conforme aux prévisions inscrites en loi de finances initiale.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p272-t683 pages=272 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8847,10 +8263,8 @@ Au titre de la maintenance courante des bâtiments administratifs propriété Et
 
 La totalité des crédits informatiques avaient été budgétisée sur le titre 3. Toutefois s’agissant d’immobilisations, la dépense de 6,25 M€ doit automatiquement s’imputer sur ce titre. 2,80 M€ ont été consommés au titre des immobilisations corporelles (matériels informatiques appartenant à l’Etat) et 3,45 M€ au titre des immobilisations incorporelles (logiciels, concessions et droits similaires, licences, redevances…).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p274-t507 pages=274 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8876,10 +8290,8 @@ Guadeloupe : 2,6 M€ Guyane : 4,24 M€ Martinique : 0,32 M€ La Réunion : 1,
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p275-t536 pages=275 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8897,10 +8309,8 @@ Au sein des dépenses de titre 2, 46,2 M€ ont été consacrés au règlement d
 
 - la mise en place d’une démarche « qualité de service » au niveau des divisions des examens et concours académiques qui s’est traduite par une maîtrise des délais, une standardisation et une fiabilisation des procédures internes. Les économies induites, augmentées par des redéploiements de crédits, a permis de réduire notablement les restes à payer constatés en début de gestion 2006. En effet, le montant des restes à payer au titre des examens et concours a diminué de 5,85 M€, passant de 10,63 M€ à 4,78 M€. Toutefois, les difficultés relevées en fin de gestion n’ont pas permis de consommer en totalité les crédits.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p276-t324 pages=276 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8910,10 +8320,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses d’investissement imputées sur cette action ont notamment permis le financement par le SIEC de travaux destinés à améliorer l’accessibilité des bâtiments aux personnes handicapées, ainsi que l’acquisition de matériel de bureau, de matériels informatiques et de logiciels.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p276-t499 pages=276 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8922,7 +8330,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p276-t644 pages=276 -->
-Ces dépenses correspondent à la couverture des frais d’organisation d’examens engagés par des EPLE. ACTION n° 10 : Transports scolaires
+- **Titre** : Ces dépenses correspondent à la couverture des frais d’organisation d’examens engagés par des EPLE. ACTION n° 10 : Transports scolaires
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8935,10 +8343,8 @@ Ces dépenses correspondent à la couverture des frais d’organisation d’exam
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p277-t180 pages=277 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8947,10 +8353,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Une collectivité d’outre-mer a engagé par erreur les AE liées à leurs transports scolaires sur le titre 3 au lieu du titre 6. Les CP ont été mandatés sur le titre 6.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p277-t322 pages=277 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8975,10 +8379,8 @@ Les crédits d’intervention de cette action couvrent les subventions allouées
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p278-t221 pages=278 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8988,10 +8390,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 167 466 494 | 167 424 494 | 164 781 259 | 164 781 259 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p278-t396 pages=278 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -9000,10 +8400,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) |  | 4 764 |  |
 <!-- /tableau -->
 
-## EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p278-t530 pages=278 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Prévision › Rémunérés par le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9048,10 +8446,9 @@ Le CEREQ est un établissement public national placé sous la double tutelle du 
 <!-- p. 281 -->
 <!-- entete-page: PLR 2006 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 281 -->
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p281-t150 pages=281 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p281-t150 pages=281 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9060,10 +8457,8 @@ FINANCEMENT DE L’ÉTAT
 | Total TTC4 |  |  | 7 014 | 7 014 | 6 800 | 6 800 |
 <!-- /tableau -->
 
-## RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p281-t306 pages=281 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -9072,10 +8467,8 @@ RESSOURCES DE L’OPÉRATEUR
 | › 5 686 Les ressources de | 2 5026 l’opérateur sont présentées | hors taxes | 1 103 | 9 291 |
 <!-- /tableau -->
 
-## DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p281-t481 pages=281 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -9086,10 +8479,8 @@ DÉPENSES DE L’OPÉRATEUR
 
 Les dépenses de l’opérateur sont présentées hors taxes
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p281-t630 pages=281 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -9108,10 +8499,9 @@ Le CIEP est un établissement public national placé sous la tutelle du ministè
 
 -un centre implanté à Sèvres ; - un centre local à la Réunion. Le CIEP contribue à la mise en œuvre des programmes de coopération en éducation, assure la formation et le perfectionnement des spécialités de l’enseignement du français langue étrangère et favorise le développement des échanges pédagogiques internationaux. En matière de coopération en éducation et notamment de réponse à des études ou audits, la qualité de la réponse française confortée par le savoir faire de cet établissement a permis de remporter trois nouveaux projets (Bulgarie, Tunisie et Sénégal). L’évaluation des compétences en français des publics non francophones fait partie des missions de l’opérateur. Le test de connaissance du français (TCF) permet de déterminer le niveau et le profil linguistique des candidats (en 2006, plus de 37 000 candidats ont été accueillis dans 431 centres de passation implantés dans 130 pays). Parallèlement à ce test, le diplôme initial de langue française (DILF), les diplômes d’études en langue française (DELF) et les diplômes approfondis de langue française (DALF), s’adressent à des publics non francophones soucieux de faire valider leur connaissance du français. L’établissement a par ailleurs effectué les travaux nécessaires à la gestion du DILF qui a pour vocation d’évaluer le niveau acquis à l’issue des formations offertes dans le cadre du contrat d’accueil et d’intégration des étrangers en situation régulière nouvellement arrivés en France. En 2006, plus de 197 000 diplômes (DELF et DALF) ont été délivrés sur 161 pays. L’année 2007 sera mise à profit pour conclure un nouveau contrat d’objectifs pour la période 2007-2010.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p282-t507 pages=282 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p282-t507 pages=282 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9120,10 +8510,8 @@ FINANCEMENT DE L’ÉTAT
 | Total |  |  | 8 908 | 8 908 | 8 598 | 8 598 |
 <!-- /tableau -->
 
-## RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p282-t664 pages=282 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -9135,10 +8523,8 @@ RESSOURCES DE L’OPÉRATEUR
 <!-- p. 283 -->
 <!-- entete-page: PLR 2006 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 283 -->
 
-## DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p283-t140 pages=283 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -9147,10 +8533,8 @@ DÉPENSES DE L’OPÉRATEUR
 | › 10 113 | 7 226 | 838 | 18 177 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p283-t290 pages=283 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -9167,10 +8551,9 @@ L’ONISEP est un établissement public national placé sous la tutelle du minis
 <!-- p. 284 -->
 <!-- entete-page: 284 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2006 -->
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p284-t150 pages=284 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p284-t150 pages=284 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9179,10 +8562,8 @@ FINANCEMENT DE L’ÉTAT
 | Total |  |  | 27 668 | 27 668 | 27 125 | 27 125 |
 <!-- /tableau -->
 
-## RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p284-t319 pages=284 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -9191,10 +8572,8 @@ RESSOURCES DE L’OPÉRATEUR
 | › 27 125 | 2 599 |  | 8 737 | 38 461 |
 <!-- /tableau -->
 
-## DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p284-t497 pages=284 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -9203,10 +8582,8 @@ DÉPENSES DE L’OPÉRATEUR
 | › 24 448 | 11 772 | 1 603 | 37 823 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p284-t634 pages=284 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -9223,10 +8600,9 @@ Le CNED est un établissement public national placé sous la tutelle du ministè
 
 -une direction générale implantée sur le site du Futuroscope à Poitiers ; - Un réseau de huit instituts situés à Grenoble, Lille, Lyon, Poitiers, Rennes, Rouen, Toulouse et Vanves. Le CNED dispense et promeut un enseignement à distance, notamment en faisant appel aux techniques modernes de communication, à tous les niveaux de formation en valorisant le continuum pédagogique qui s’étend de l’école primaire jusqu’aux formations supérieures en passant par l’enseignement professionnel. Il a vocation à contribuer à la formation initiale, notamment à destination des élèves empêchés dont il assure la scolarisation (97 300 inscrits de l’élémentaire au baccalauréat en 2006) mais également à développer et à promouvoir une offre de formation sur le marché de la formation tout au long de la vie. Dans ce cadre, il développe une offre de formation adaptée aux nouvelles attentes des publics de la formation initiale et continue en s’appuyant sur les nouveaux dispositifs de formation (validation des acquis de l’expérience, droit individuel à la formation…). 269 000 usagers ont eu recours aux services de formation du CNED en 2006. Le CNED assure également des formations à distance pour l’accès aux concours de la fonction publique (67 700 inscrits en 2006 dont  50 800 au titre des concours enseignants). Dans le cadre d’un renforcement du dialogue de gestion avec l’établissement, le ministère de tutelle et le CNED ont amorcé en 2006 la préparation du premier contrat d’objectifs de l’opérateur, qui fixera les axes prioritaires à développer pour les quatre ans à venir.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p285-t496 pages=285 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p285-t496 pages=285 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9235,10 +8611,8 @@ FINANCEMENT DE L’ÉTAT
 | Total |  |  | 28 121 | 28 121 | 27 240 | 27 240 |
 <!-- /tableau -->
 
-## RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p285-t653 pages=285 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -9250,10 +8624,8 @@ RESSOURCES DE L’OPÉRATEUR
 <!-- p. 286 -->
 <!-- entete-page: 286 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2006 -->
 
-## DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p286-t140 pages=286 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -9262,10 +8634,8 @@ DÉPENSES DE L’OPÉRATEUR
 | › 57 928 | 32 070 | 4 116 | 94 114 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p286-t290 pages=286 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -9282,10 +8652,9 @@ Le CNDP et les CRDP constituant le réseau SCEREN (Service culture, éditions, r
 <!-- p. 287 -->
 <!-- entete-page: PLR 2006 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 287 -->
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p287-t175 pages=287 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p287-t175 pages=287 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9294,10 +8663,8 @@ FINANCEMENT DE L’ÉTAT
 | Total |  |  | 95 713 | 95 713 | 92 393 | 92 393 |
 <!-- /tableau -->
 
-## RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p287-t332 pages=287 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -9306,10 +8673,8 @@ RESSOURCES DE L’OPÉRATEUR
 | › 92 3938 | 18 451 |  | 39 100 | 149 944 |
 <!-- /tableau -->
 
-## DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p287-t497 pages=287 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
@@ -9318,10 +8683,8 @@ DÉPENSES DE L’OPÉRATEUR
 | › 98 354 | 47 512 | 4 855 | 150 721 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p287-t647 pages=287 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -9407,10 +8770,8 @@ RECHERCHE SPATIALE
 <!-- p. 289 -->
 <!-- entete-page: PLR 2006 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 289 -->
 
-## VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p289-t171 pages=289 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |
@@ -9642,10 +9003,8 @@ MAP
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p299-t254 pages=299 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9666,10 +9025,8 @@ MAP
 | Totaux y.c. FDC et ADP ouverts | 856 212 427 | 417 671 179 | 1 273 883 606 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p299-t527 pages=299 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9695,10 +9052,8 @@ MAP
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p300-t255 pages=300 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9711,10 +9066,8 @@ MAP
 | Totaux |  | 822 745 560 | 27 128 607 | 50 418 | 414 361 286 | 1 264 285 871 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p300-t470 pages=300 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9771,10 +9124,8 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- p. 303 -->
 <!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 303 -->
 
-## PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p303-t237 pages=303 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9802,10 +9153,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p303-t681 pages=303 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2005 | Autorisations d’engagement › Prévues en LFI pour 2006 | Autorisations d’engagement › Ouvertes en 2006 | Crédits de paiement › Ouverts en 2005 | Crédits de paiement › Prévus en LFI pour 2006 | Crédits de paiement › Ouverts en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9819,20 +9168,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-## DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p304-t274 pages=304 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 22/08/2006 | 10 610 026 |  | 10 610 026 |  |  |  |  |  |
 <!-- /tableau -->
 
-## DÉCRETS D’AVANCE
-
 <!-- tableau id=p304-t369 pages=304 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9841,10 +9186,8 @@ DÉCRETS D’AVANCE
 | 06/12/2006 |  |  |  |  | 10 000 000 |  | 10 000 000 |  |
 <!-- /tableau -->
 
-## ARRÊTÉS DE REPORT
-
 <!-- tableau id=p304-t489 pages=304 -->
-ARRÊTÉS DE REPORT
+- **Titre** : ARRÊTÉS DE REPORT
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9852,10 +9195,8 @@ ARRÊTÉS DE REPORT
 | 31/03/2006 |  | 813 521 |  | 852 445 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-## LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p304-t596 pages=304 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9871,7 +9212,9 @@ Avertissement
 
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
 
-<!-- tableau id=p305-t331 pages=305 unite="(En millions d’euros)" -->
+<!-- tableau id=p305-t331 pages=305 -->
+- **Unité** : (En millions d’euros)
+
 | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | + | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité | 220 | 390 (secondaire | 220 |
@@ -9887,10 +9230,8 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p306-t236 pages=306 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -9959,10 +9300,8 @@ ACTION n° 05 : Moyens communs à l’enseignement technique agricole, public et
 
 Commentaires techniques : L’indicateur «Taux de réussite aux examens » est le rapport entre le nombre de candidats ayant été admis après l’ensemble des épreuves d’examen et le nombre de candidats présents aux examens. Ce taux de réussite comprend tous les candidats (élèves, adultes et apprentis) aux examens par épreuves terminales avec ou sans contrôle en cours de formation. Par contre, ce taux ne prend pas en compte les examens par unités capitalisables, relatifs seulement à l’apprentissage et à la formation continue. Il prend en compte la session de juin et la session de septembre. Les données sont issues de la base nationale de données des examens gérée par la Direction générale de l’enseignement et de la recherche auxquelles sont ajoutées les données des examens gérés par l’Education nationale (Bac S et quelques bacs professionnels). Ce taux de réussite est calculé par type de diplôme. Un taux de réussite global est calculé en effectuant la moyenne des taux de réussite de chacun des examens, pondéré par le nombre de présents à chacun des examens.
 
-## INDICATEUR 1.2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
-
 <!-- tableau id=p308-t557 pages=308 -->
-INDICATEUR 1.2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
+- **Titre** : INDICATEUR 1.2 : Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9980,10 +9319,8 @@ Commentaires techniques : L’indicateur « Taux d’insertion professionnelle 4
 
 Un taux d’insertion pour chaque niveau de diplôme est obtenu et un taux moyen pour l’ensemble des diplômes est calculé par pondération par les effectifs de chacun des diplômes dans la population enquêtée.
 
-## INDICATEUR 1.3 : Pourcentage de jeunes en situation d’emploi 7 mois après la sortie de scolarité (hors ceux qui poursuivent des études)
-
 <!-- tableau id=p309-t195 pages=309 -->
-INDICATEUR 1.3 : Pourcentage de jeunes en situation d’emploi 7 mois après la sortie de scolarité (hors ceux qui poursuivent des études)
+- **Titre** : INDICATEUR 1.3 : Pourcentage de jeunes en situation d’emploi 7 mois après la sortie de scolarité (hors ceux qui poursuivent des études)
 
 | Dont niveau 3 | Unité › % | 2004 Réalisation › NS | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10001,10 +9338,8 @@ L’efficacité de l’enseignement agricole est mesurée par le taux de réussi
 
 ## OBJECTIF n° 2 : Optimiser la gestion de la formation initiale scolaire (du point de vue de l’usager et du contribuable)
 
-## INDICATEUR 2.1 : Dépense moyenne de formation par élève et par établissement public (crédits de l’Etat)
-
 <!-- tableau id=p310-t199 pages=310 -->
-INDICATEUR 2.1 : Dépense moyenne de formation par élève et par établissement public (crédits de l’Etat)
+- **Titre** : INDICATEUR 2.1 : Dépense moyenne de formation par élève et par établissement public (crédits de l’Etat)
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10014,10 +9349,8 @@ INDICATEUR 2.1 : Dépense moyenne de formation par élève et par établissement
 
 Commentaires techniques : L’indicateur «Dépense de formation par élève et par établissement » (crédits de l’Etat) a été mis en place en 2006. Cette dépense a été calculée pour les établissements publics. Elle prend en compte les agents payés par le MAP et les crédits attribués aux établissements. Le montant des crédits attribués à chaque établissement a fait l’objet d’une enquête auprès des DRAF. En ce qui concerne les agents payés par le MAP, des coûts standards ont été utilisés par catégorie d’agents. Ces coûts sont ceux retenus dans la Loi de finances, c’est à dire avec charges y compris pour le compte d’affectation spéciale « Pensions ». Pour chaque catégorie d’agents (enseignants, vie scolaire, direction, personnel administratif, etc…), des prorata ont été retenus pour ne prendre en compte que les dépenses de formation au sens strict. Pour le personnel de la vie scolaire par exemple, il a été tenu compte des effectifs d’internes et de demi-pensionnaires pour établir la quote-part de la dépense de cette catégorie de personnel qui devait être affectée à la formation proprement dite. Pour déterminer la dépense au titre de l’année civile 2006, tant pour les effectifs d’élèves que pour les agents payés par le MAP, une répartition sur la base des deux tiers pour l’année scolaire 2005-2006 et un tiers pour l’année scolaire 2006-2007 a été retenue. Les agents TOS, transférés à partir du 1er janvier 2007 aux régions, n’ont pas été pris en compte pour permettre des comparaisons avec les valeurs des années ultérieures. Une dépense par élève pour chaque établissement a été calculée et la valeur moyenne nationale a été obtenue en faisant la moyenne pondérée par l’effectif de chacun des établissements.
 
-## INDICATEUR 2.2 : Taux d’heures d’enseignement délivrées devant moins de 10 élèves (enseignement public)
-
 <!-- tableau id=p310-t539 pages=310 -->
-INDICATEUR 2.2 : Taux d’heures d’enseignement délivrées devant moins de 10 élèves (enseignement public)
+- **Titre** : INDICATEUR 2.2 : Taux d’heures d’enseignement délivrées devant moins de 10 élèves (enseignement public)
 
 |  | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2007 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10036,10 +9369,8 @@ Commentaires techniques : L’indicateur «Taux d’heures devant 10 élèves et
 <!-- p. 311 -->
 <!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 143 Enseignement technique agricole 311 -->
 
-## INDICATEUR 2.3 : Taux de satisfaction des usagers de l’enseignement agricole (voie scolaire)
-
 <!-- tableau id=p311-t154 pages=311 -->
-INDICATEUR 2.3 : Taux de satisfaction des usagers de l’enseignement agricole (voie scolaire)
+- **Titre** : INDICATEUR 2.3 : Taux de satisfaction des usagers de l’enseignement agricole (voie scolaire)
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10055,10 +9386,8 @@ Le niveau d’atteinte de cet objectif est mesuré par trois indicateurs : deux 
 
 ## OBJECTIF n° 3 : Promouvoir la formation tout au long de la vie, notamment par l’apprentissage, la formation professionnelle continue et les partenariats avec les branches professionnelles (du point de vue du citoyen)
 
-## INDICATEUR 3.1 : Part des apprentis et adultes dans le flux d’inscription aux diplômes et titres délivrés par le MAP
-
 <!-- tableau id=p312-t222 pages=312 -->
-INDICATEUR 3.1 : Part des apprentis et adultes dans le flux d’inscription aux diplômes et titres délivrés par le MAP
+- **Titre** : INDICATEUR 3.1 : Part des apprentis et adultes dans le flux d’inscription aux diplômes et titres délivrés par le MAP
 
 | Unité | 2004 Réalisation | 2005 Réalisation | 2006 Prévision PAP 2006 | 2006 Prévision PAP 2007 | 2006 Réalisation | 2009 Cible PAP 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10115,10 +9444,8 @@ L’indicateur prévu pour mesurer l’atteinte de l’objectif relatif à l’o
 
 ## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-## LOI DE FINANCES INITIALE
-
 <!-- tableau id=p314-t252 pages=314 -->
-LOI DE FINANCES INITIALE
+- **Titre** : LOI DE FINANCES INITIALE
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP prévus | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10131,7 +9458,7 @@ LOI DE FINANCES INITIALE
 <!-- /tableau -->
 
 <!-- tableau id=p314-t504 pages=314 -->
-(*) hors FDC et ADP CRÉDITS OUVERTS
+- **Titre** : (*) hors FDC et ADP CRÉDITS OUVERTS
 
 |  | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10143,10 +9470,8 @@ LOI DE FINANCES INITIALE
 <!-- p. 315 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 315 -->
 
-## CONSOMMATION
-
 <!-- tableau id=p315-t131 pages=315 -->
-CONSOMMATION
+- **Titre** : CONSOMMATION
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10159,10 +9484,8 @@ CONSOMMATION
 | Crédits consommés - crédits ouverts |  | -33 466 867 | \+23 869 132 | -9 597 735 | -33 466 867 | \+23 585 380 | -9 881 487 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p315-t394 pages=315 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2005 | Emplois exprimés en ETPT › LFI 2006 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › Ecart à la LFI 2006 (après transferts) | Dépenses › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10189,7 +9512,7 @@ DÉPENSES DE PERSONNEL
 ## ÉVOLUTION DES EMPLOIS
 
 <!-- tableau id=p316-t186 pages=316 -->
-Les entrées et les sorties se décomposent ainsi : Entrées :
+- **Titre** : Les entrées et les sorties se décomposent ainsi : Entrées :
 
 | Catégorie | ETP |
 | --- | --- |
@@ -10201,10 +9524,8 @@ Les entrées et les sorties se décomposent ainsi : Entrées :
 | Total | 393,3 |
 <!-- /tableau -->
 
-### Sorties :
-
 <!-- tableau id=p316-t320 pages=316 -->
-Sorties :
+- **Titre** : Sorties :
 
 | Catégorie | ETP |
 | --- | --- |
@@ -10218,10 +9539,8 @@ Sorties :
 
 Le GVT positif en 2006 s’élève à 1,50% de la masse indiciaire.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p316-t491 pages=316 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision en ETPT | Transfert de gestion en ETPT | Réalisation en ETPT |
 | --- | --- | --- | --- | --- |
@@ -10314,10 +9633,8 @@ L’enseignement technique agricole (programme 143) a consommé en dépenses hor
 <!-- p. 319 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 319 -->
 
-## SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p319-t174 pages=319 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -10345,10 +9662,8 @@ Les autorisations de programmes (AP), engagées avant le 31/12/2005, concernent 
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Mise en oeuvre de l’enseignement dans les établissements publics
-
 <!-- tableau id=p320-t204 pages=320 -->
-ACTION n° 01 : Mise en oeuvre de l’enseignement dans les établissements publics
+- **Titre** : ACTION n° 01 : Mise en oeuvre de l’enseignement dans les établissements publics
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10358,10 +9673,8 @@ ACTION n° 01 : Mise en oeuvre de l’enseignement dans les établissements publ
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p320-t355 pages=320 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10388,10 +9701,8 @@ Les dépenses de fonctionnement de cette action portent sur le recrutement et la
 
 Ces subventions sont destinées aux quatre EPN (CEZ Rambouillet, CNPR, CEP Florac, CEMPAMA) pour leur permettre d’assurer leurs missions d’appui à la politique d’enseignement agricole du ministère. Ils sont décrits dans la partie « opérateurs » du présent RAP. La subvention versée comprend notamment les 0,7 M€ en AE=CP obtenus par fongibilité asymétrique fin 2006, ainsi que les 577 126 € en AE=CP versés au CEZ de Rambouillet pour gager le remboursement d'un trop-perçu au titre du FSE 2006 (cf plus haut). 58 000 € en AE=CP proviennent également d’une subvention destinée au lycée de Sartène attribuée en fin de gestion 2006 (crédits provenant du titre 2 par fongibilité asymétrique) et versée aux opérateurs étant donné qu'une délégation aux services déconcentrés n'était plus possible. La subvention 2007 aux opérateurs sera donc diminuée d’un montant global de 635 126 €, considérés comme des avances sur 2007. Le différentiel avec la LFI s'explique par des avances faites fin 2005 sur les subventions 2006 de ces établissements et qui sont venues diminuer les sommes versées au titre des subvention 2006.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p321-t412 pages=321 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10402,10 +9713,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les lycées agricoles des Collectivités d’Outre-Mer [LPA de Wallis, LEGTA d’Opunohu en Polynésie Française, LEGTA de Pouembout en Nouvelle Calédonie et LPA de Mayotte] ne sont pas décentralisés et demeurent entièrement à la charge de l’Etat, tant pour ce qui concerne leur fonctionnement que les investissements. Ces dépenses ont été imputées à tort sur le titre 6. RAPPEL : Réserve de précaution initiale : AE : 0 € CP : 19 538 €
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p321-t683 pages=321 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10452,10 +9761,8 @@ La différence entre les crédits prévus en LFI et l’exécution globale affic
 <!-- p. 323 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 323 -->
 
-## ACTION n° 02 : Mise en oeuvre des enseignements dans les établissements privés
-
 <!-- tableau id=p323-t147 pages=323 -->
-ACTION n° 02 : Mise en oeuvre des enseignements dans les établissements privés
+- **Titre** : ACTION n° 02 : Mise en oeuvre des enseignements dans les établissements privés
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10465,10 +9772,8 @@ ACTION n° 02 : Mise en oeuvre des enseignements dans les établissements privé
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p323-t299 pages=323 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10478,10 +9783,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les consommations affichées au titre des dépenses de fonctionnement sont dues à des erreurs d’imputation et auraient dû apparaître en dépenses d’intervention. Elles seront donc analysées en même temps que ces dernières ci-après.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p323-t452 pages=323 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10515,10 +9818,8 @@ La subvention de fonctionnement est calculée d’après un nombre théorique de
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p325-t180 pages=325 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10528,10 +9829,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses affichées en  « dépenses de fonctionnement » résultent d’une erreur d’imputation et auraient dû apparaître en « dépenses d’intervention » où elles seront analysées ci-après.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p325-t322 pages=325 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10540,10 +9839,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses affichées en  « dépenses d’investissement » dans le tableau ci-dessus résultent d’une erreur d’imputation et auraient dû être imputées comme dépenses de transferts aux ménages, où elles seront donc analysées ci-après.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p325-t476 pages=325 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10569,7 +9866,7 @@ Le niveau de la dépense résulte du nombre d’élèves de l’enseignement tec
 Le fonds social lycéen a permis d’aider des familles à faire face à des situations difficiles que peuvent connaître les lycéens ou leurs familles pour assumer les dépenses de scolarité et de vie scolaire. La dépense annuelle a été répartie entre les régions au prorata du nombre de bourses de chaque région. Les crédits sont répartis par les DRAF entre les établissements selon les mêmes critères. En l’absence d’un fonds social pour les cantines, ces crédits permettent de régler des frais d’internat. L’écart entre la LFI 2006 et l’exécution (1,37 M€) s’explique par un transfert de ce montant réalisé en gestion vers les bourses de stages à l’installation (action 4) et feront l’objet d’une affectation prioritaire lors de l’inscription des reports de crédits 2006 sur 2007 (à hauteur de 6 M€ pour l’ensemble du programme 143). RAPPEL :
 
 <!-- tableau id=p326-t552 pages=326 -->
-Réserve de précaution initiale :  AE : 3 765 500 € CP : 3 765 500 € Réserve entièrement levée en cours de gestion. ACTION n° 04 : Évolution des compétences et dynamique territoriale
+- **Titre** : Réserve de précaution initiale :  AE : 3 765 500 € CP : 3 765 500 € Réserve entièrement levée en cours de gestion. ACTION n° 04 : Évolution des compétences et dynamique territoriale
 
 | (y.c. FDC et ADP) | Prévision › Titre 2 | Prévision › Autres titres | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10579,10 +9876,8 @@ Réserve de précaution initiale :  AE : 3 765 500 € CP : 3 765 500 € Réser
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p326-t704 pages=326 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10594,10 +9889,8 @@ Les dépenses affichées en  « dépenses de fonctionnement » résultent d’un
 <!-- p. 327 -->
 <!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 327 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p327-t150 pages=327 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10639,10 +9932,8 @@ Ce programme est cofinancé par le FSE. D/ Les actions d’insertion, d’adapta
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p329-t180 pages=329 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10663,10 +9954,8 @@ Dans le cadre de ses activités, l'ONEA a bénéficié de moyens logistiques afi
 
 La différence entre AE et CP (25 000 €), en consommation, s’explique par le fait qu'une partie des 0,058 M€ de crédits destinés à l'inspection de l'enseignement agricole en services déconcentrés évoqués plus haut n’a pu être traitée en fin de gestion 2006. RAPPEL : Réserve de précaution initiale :  AE : 188 107 € CP : 188 107 € Mise en réserve non levée en gestion 2006.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p330-t252 pages=330 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10675,10 +9964,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les dépenses affichées en  « dépenses d’investissement » résultent d’une erreur d’imputation et auraient dû apparaître en « dépenses de fonctionnement » où elles sont analysées.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p330-t395 pages=330 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10697,10 +9984,8 @@ DÉPENSES D’INTERVENTION
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p331-t221 pages=331 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10710,10 +9995,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 3 985 180 | 3 985 180 | 16 216 416 | 6 273 203 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p331-t396 pages=331 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -10722,10 +10005,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs (hors plafond d’emplois du ministère) |  | 113 | 116 |
 <!-- /tableau -->
 
-## EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p331-t517 pages=331 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l’opérateur | Prévision › Rémunérés par le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10759,10 +10040,9 @@ Les quatre établissements publics nationaux sont les suivants :
 
 ## CENTRES D’APPUI À L’ENSEIGNEMENT TECHNIQUE AGRICOLE
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p333-t240 pages=333 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p333-t240 pages=333 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10775,10 +10055,8 @@ FINANCEMENT DE L’ÉTAT
 | Totaux |  |  | 3 109 | 3 109 | 4 072 | 4 072 |
 <!-- /tableau -->
 
-## RESSOURCES DE L’OPÉRATEUR
-
 <!-- tableau id=p333-t471 pages=333 -->
-RESSOURCES DE L’OPÉRATEUR
+- **Titre** : RESSOURCES DE L’OPÉRATEUR
 
 | Prévision › Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | (En milliers d’euros) › Total |
 | --- | --- | --- | --- | --- |
@@ -10787,27 +10065,23 @@ RESSOURCES DE L’OPÉRATEUR
 | › 4 072 | 530 | 0 | 7 210 | 11 812 |
 <!-- /tableau -->
 
-## DÉPENSES DE L’OPÉRATEUR
-
 <!-- tableau id=p333-t636 pages=333 -->
-DÉPENSES DE L’OPÉRATEUR
+- **Titre** : DÉPENSES DE L’OPÉRATEUR
 
 | Prévision › Personnel | Fonctionnement | Investissement | (En milliers d’euros) › Total |
 | --- | --- | --- | --- |
 | 4 406 Exécution | 5 386 | 1 243 | 11 035 (En milliers d’euros) |
 | Personnel | Fonctionnement | Investissement | Total |
 | › 4 380 | 5 730 | 560 | 10 670 |
-<!-- /tableau -->
 
-NB : Les dépenses d'interventions ne sont pas comptabilisées dans le tableau ci-dessus.
+- **Note** : Les dépenses d'interventions ne sont pas comptabilisées dans le tableau ci-dessus.
+<!-- /tableau -->
 
 <!-- p. 334 -->
 <!-- entete-page: 334 Enseignement technique agricole Programme n° 143 OPÉRATEURS PLR 2006 -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p334-t141 pages=334 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2005 | Prévision 2006 | Réalisation 2006 |
 | --- | --- | --- | --- |
@@ -10863,10 +10137,8 @@ Moyens communs à l’enseignement technique agricole, public et privé
 <!-- p. 336 -->
 <!-- entete-page: 336 Enseignement technique agricole Programme n° 143 ANALYSE DES COÛTS PLR 2006 -->
 
-## VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p336-t147 pages=336 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2006 Crédits directs y.c. FDC et ADP | LFI 2006 après ventilation interne | LFI 2006 après ventilation externe |
 | --- | --- | --- | --- |

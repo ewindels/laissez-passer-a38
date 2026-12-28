@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page:  www.ccomptes.fr -->
 
 # Mission Crédits non répartis
 
@@ -34,7 +33,6 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: 2 COUR DES COMPTES -->
-<!-- pied-page: 2 -->
 
 ## Mission Crédits non répartis
 
@@ -43,7 +41,6 @@ errata: []
 #### Programme 552 - Dépenses accidentelles et imprévisibles
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 MISSION CRÉDITS NON RÉPARTIS 3
 
@@ -53,10 +50,8 @@ MISSION CRÉDITS NON RÉPARTIS 3
 
 Sur les 335 M€ en autorisations d’engagement (AE) et 35 M€ en crédits de paiement (CP) ouverts en LFI, 91 M€ en AE et 11 M€ en CP ont été répartis en exécution en 2016 Les crédits ont été répartis aux fins d’une prise à bail, du versement des primes d’accompagnement de la réforme territoriale et d’opérations des services spéciaux. La mission a fait l’objet d’une annulation de 244 M€ d’AE et 24 M€ de CP, prévus principalement pour les prises à bail urgentes des administrations, par le décret d’avance du 2 décembre 2016 et la loi de finances rectificative du 29 décembre 2016.
 
-#### Les principales observations
-
 <!-- tableau id=p003-t362 pages=3 -->
-Les principales observations
+- **Titre** : Les principales observations
 
 |  |
 | --- |
@@ -74,7 +69,6 @@ Réduire le niveau des AE pour les prises à bail à un montant proche du maximu
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 4 -->
 
 ## Sommaire
 
@@ -95,7 +89,6 @@ Suivi de la recommandation pour 2015 ................................ 10
 Recommandation pour 2016 ................................................ 10
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 MISSION CRÉDITS NON RÉPARTIS 5
 
@@ -117,14 +110,11 @@ Cette procédure évite les consultations préalables prévues pour les décrets
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: 6 -->
 
 # 1 EXÉCUTION DES DEPENSES
 
-##### Tableau n° 1 : Synthèse de l’exécution 2016
-
 <!-- tableau id=p006-t212 pages=6 -->
-Tableau n° 1 : Synthèse de l’exécution 2016
+- **Titre** : Tableau n° 1 : Synthèse de l’exécution 2016
 
 | M€ | AE | CP |
 | --- | --- | --- |
@@ -132,9 +122,9 @@ Tableau n° 1 : Synthèse de l’exécution 2016
 | crédits répartis en exécution | 91 | 11 |
 | crédits annulés | 244 | 24 |
 | solde | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 Sur les 335 M€ en autorisations d’engagement (AE) et 35 M€ en crédits de paiement (CP) ouverts en LFI sur la dotation « dépenses accidentelles et imprévisibles », 91 M€ en AE et 11 M€ CP ont été consommés en 2016.
 
@@ -147,7 +137,6 @@ L’exercice 2016 a donné lieu à trois opérations de répartition de crédits
 [^2]: 2 Pris conformément à l’article 11 de la LOLF.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 MISSION CRÉDITS NON RÉPARTIS 7
 
@@ -167,7 +156,6 @@ En 2016, les crédits sont répartis directement par amendements en cours d’ex
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: 8 -->
 
 ### 2.2 Des besoins largement surévalués
 
@@ -190,7 +178,6 @@ Dans le programme 552 - Dépenses accidentelles et imprévisibles, 300 M€ d’
 [^5]: 5 Auquel peut s’ajouter le montant forfaitaire du complément à la mobilité du conjoint. 6 Décret n° 2015-1120
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 MISSION CRÉDITS NON RÉPARTIS 9
 
@@ -206,7 +193,6 @@ On peut noter qu’à la différence de l’exercice 2015, le décret d’avance
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 10 -->
 
 # 3 RECOMMANDATIONS DE LA COUR
 

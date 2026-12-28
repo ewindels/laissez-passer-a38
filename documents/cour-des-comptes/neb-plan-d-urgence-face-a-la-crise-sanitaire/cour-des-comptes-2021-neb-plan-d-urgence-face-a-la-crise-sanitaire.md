@@ -501,10 +501,8 @@ Le financement du dispositif d’activité partielle de longue durée instauré 
 
 202034, devaient quant à eux être intégralement assurés par le programme 364.
 
-###### Tableau n° 1 : Modalités de financement des dispositifs d’activité partielle retenues dans le PLF 2021
-
 <!-- tableau id=p031-t245 pages=31 -->
-Tableau n° 1 : Modalités de financement des dispositifs d’activité partielle retenues dans le PLF 2021
+- **Titre** : Tableau n° 1 : Modalités de financement des dispositifs d’activité partielle retenues dans le PLF 2021
 
 |  | Exécution 2020 | LFI 2021 |
 | --- | --- | --- |
@@ -512,9 +510,9 @@ Tableau n° 1 : Modalités de financement des dispositifs d’activité partiell
 | › Activité partielle d’urgence | Programme 356 | Programme 356 : restes à payer au titre de 2020 |
 | ›› Activité partielle de longue durée | Programme 356 | Programme 356 : Restes à payer au titre de 2020 Programme 364 pour toutes les nouvelles dépenses |
 | › Activité partielle de droit commun (taux minorés) |  | Programme 364 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après LFI pour 2021
+- **Source** : Cour des comptes, d’après LFI pour 2021
+<!-- /tableau -->
 
 2.1.3 Une gestion 2021 marquée par d’importants mouvements de crédits
 
@@ -573,17 +571,15 @@ En fin de gestion, compte-tenu de la décrue du recours à l’activité partiel
 
 2,61 Md€ ont été exécutés en 2021. Le montant des dépenses d’activité partielle de crise portées par le programme s’élève à 1,06 Md€. 240 M€ ont été consacrés à la prise en charge de l’indemnisation des congés payés de certains salariés. L’aide aux permittents a mobilisé 1,31 Md€. Le taux d’exécution des crédits ouverts s’établit à un peu plus des deux tiers.
 
-###### Tableau n° 2 : Taux d’exécution du programme 356 (en AE et en CP, en Md€ et en pourcentage)
-
 <!-- tableau id=p034-t414 pages=34 -->
-Tableau n° 2 : Taux d’exécution du programme 356 (en AE et en CP, en Md€ et en pourcentage)
+- **Titre** : Tableau n° 2 : Taux d’exécution du programme 356 (en AE et en CP, en Md€ et en pourcentage)
 
 | Crédits ouverts | Exécution 2021 | Taux d'exécution |
 | --- | --- | --- |
 | 3,81 | 2,61 | 68,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus
+- **Source** : Cour des comptes d’après les données Chorus
+<!-- /tableau -->
 
 Le montant des crédits non consommés à la fin de l’année en 2021 s’établit donc à 1,2 Md€.
 
@@ -604,10 +600,8 @@ Considérant les différents mouvements intervenus en gestion, le montant des cr
 
 Le coût réel de l’activité partielle de crise pour l’État s’est ainsi élevé, en 2021, à 4,8 Md€. Moins d’un quart de cette dépense (22,1 %) a été financé par le programme 356. Le coût total des dépenses d’activité partielle de crise s’est établi à 7,2 Md€ (y compris la contribution de l’Unedic), et celui d’APLD à 1,1 Md€ au lieu des 4,4 Md€ initialement prévus.
 
-###### Tableau n° 3 : Montant total des crédits budgétaires consacrés au financement des dispositifs d’activité partielle en 2021
-
 <!-- tableau id=p035-t544 pages=35 -->
-Tableau n° 3 : Montant total des crédits budgétaires consacrés au financement des dispositifs d’activité partielle en 2021
+- **Titre** : Tableau n° 3 : Montant total des crédits budgétaires consacrés au financement des dispositifs d’activité partielle en 2021
 
 |  | P. 356 | P.364 | Total crédits État | Unedic | Coût total |
 | --- | --- | --- | --- | --- | --- |
@@ -616,9 +610,9 @@ Tableau n° 3 : Montant total des crédits budgétaires consacrés au financemen
 | Indemnisation des congés payés | 0,24 | 0 | 0,24 | 0 | 0,2 |
 | Aide permittents | 1,31 | 0 | 1,31 | 0 | 1,3 |
 | Total | 2,61 | 4,45 | 7,06 | 2,7 | 9,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DGEFP
+- **Source** : Cour des comptes d’après la DGEFP
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -627,18 +621,16 @@ Source : Cour des comptes d’après la DGEFP
 
 Aux crédits budgétaires non exécutés, il convient d’ajouter le niveau de trésorerie disponible à l’ASP pour le financement des différents dispositifs d’activité partielle. Il est significativement plus faible au 31 décembre 2021 que fin 2020.
 
-###### Tableau n° 4 : Niveau de la trésorerie de l’ASP sur les dispositifs d’activité partielle (en M€), au 31 décembre
-
 <!-- tableau id=p036-t286 pages=36 -->
-Tableau n° 4 : Niveau de la trésorerie de l’ASP sur les dispositifs d’activité partielle (en M€), au 31 décembre
+- **Titre** : Tableau n° 4 : Niveau de la trésorerie de l’ASP sur les dispositifs d’activité partielle (en M€), au 31 décembre
 
 |  | Programme 356 › 2020 | Programme 356 › 2021 | Programme 364 › 2021 |
 | --- | --- | --- | --- |
 | Activité partielle d’urgence | 2 682,72 | 210,63 | 0,0034 |
 | APLD | 25,66 | 0 | 76,08 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données communiquées par la DGEFP
+- **Source** : Cour des comptes d’après les données communiquées par la DGEFP
+<!-- /tableau -->
 
 Pour mesurer les dépenses réelles d’activité partielle en 2021, il convient donc d’ajouter aux crédits budgétaires 2021 de l’État et à la contribution de l’Unedic (7,2 Md€) le montant de la trésorerie de l’ASP utilisée pour verser les allocations aux employeurs en 2021 (2,47 Md€), soit un total de 9,67 Md€.
 
@@ -715,10 +707,8 @@ La Cour estime que les besoins au titre du fonds de solidarité auraient dû êt
 
 En complément, 1,02 M€ de crédits issus des contributions des collectivités territoriales sont également venus abonder le programme 357 Fonds de solidarité en 2021. Ces contributions ont essentiellement permis de financer les dépenses liées au stock de dossiers déposés au titre du volet 2 bis du fonds. En comparaison, les contributions reçues de tiers avaient été significativement supérieures en 2020 (877,6 M€ au total).
 
-###### Tableau n° 5 : Contributions reçues de tiers au fonds de solidarité (en M€)
-
 <!-- tableau id=p041-t370 pages=41 -->
-Tableau n° 5 : Contributions reçues de tiers au fonds de solidarité (en M€)
+- **Titre** : Tableau n° 5 : Contributions reçues de tiers au fonds de solidarité (en M€)
 
 |  | 2020 | 2021 |
 | --- | --- | --- |
@@ -727,9 +717,9 @@ Tableau n° 5 : Contributions reçues de tiers au fonds de solidarité (en M€)
 | › Autres collectivités | 2 | 1 |
 | › Entreprises | 3,1 | 0 |
 | Total | 877,6 | 1 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 En cours de gestion, la constatation de besoins complémentaires a amené le Gouvernement à adopter un décret d’avance54 afin de procéder notamment à l’ouverture de 6,7 Md€ au titre du programme 357 Fonds de solidarité (voir 1.2.1.) et à abonder le programme à hauteur de 3,6 Md€ en loi de finances rectificative en juillet 202155.
 
@@ -770,10 +760,8 @@ Source : Chorus, traitement Cour des comptes
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Nombre de dossiers payés et montants versés en 2021 (en Md€)
-
 <!-- tableau id=p044-t206 pages=44 -->
-Tableau n° 6 : Nombre de dossiers payés et montants versés en 2021 (en Md€)
+- **Titre** : Tableau n° 6 : Nombre de dossiers payés et montants versés en 2021 (en Md€)
 
 | Volet/aide | Nombre de dossiers payés 2021 | Montants versés en 2021 |
 | --- | --- | --- |
@@ -791,9 +779,9 @@ Tableau n° 6 : Nombre de dossiers payés et montants versés en 2021 (en Md€)
 | Total | 4 502 147 | 26,9 |
 | Retablissements de crédits |  | 0,1 |
 | Crédits consommés |  | 26,8 |
-<!-- /tableau -->
 
-Source : DGFiP, traitement Cour des comptes
+- **Source** : DGFiP, traitement Cour des comptes
+<!-- /tableau -->
 
 #### 2.2.5 Une sous-consommation de 2,5 Md€
 
@@ -968,10 +956,8 @@ Les travailleurs indépendants ont également bénéficié des trois dispositifs
 <!-- p. 55 -->
 <!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 55 -->
 
-###### Tableau n° 7 : Montants des réductions de cotisations exigibles mises en œuvre pour les travailleurs indépendants
-
 <!-- tableau id=p055-t216 pages=55 -->
-Tableau n° 7 : Montants des réductions de cotisations exigibles mises en œuvre pour les travailleurs indépendants
+- **Titre** : Tableau n° 7 : Montants des réductions de cotisations exigibles mises en œuvre pour les travailleurs indépendants
 
 | Secteurs | LFR3 2020 | LFSS 2021 | LFSS 2021 | LFR1 2021 |
 | --- | --- | --- | --- | --- |
@@ -980,9 +966,9 @@ Tableau n° 7 : Montants des réductions de cotisations exigibles mises en œuvr
 | ›› S2 | 1 800€ forfaitaires | 600€ forfaitaires par mois d’éligibilité (nov 2020, fév 2021 et /ou mars 2021) | 600€ forfaitaires par mois d’éligibilité | Exclu |
 | ››› Cotisations concernées | Cotisations 2020, pas de report possible sur 2021 | Cotisations 2020, reliquat imputable sur les cotis 2021 | Cotis 2021, pas de report possible sur 2022 |  |
 | ›››› |  | Pour les TI ayant débuté leur activité au 1er trim 2021, réduction imputée sur les cotis 2021 | Pour les mois éligibles aux deux dispositifs, application du dispositif le plus favorable |  |
-<!-- /tableau -->
 
-Source : Urssaf
+- **Source** : Urssaf
+<!-- /tableau -->
 
 Sous réserve de leur imputation anticipée sur les montants provisionnels de prélèvements sociaux appelés courant 2020, les réductions 2020 ont été appliquées aux montants de prélèvements sociaux appelés à la suite des déclarations de revenus professionnels au titre de 2020, effectuées en mai 2021, qui ont permis de régulariser les montants dus au titre de 2020. De même, les réductions 2021, hors celles des mois de janvier et février, qui ont été intégrées dans la régularisation de mai 2021, prendront effet à la suite de la déclaration des revenus professionnels au titre de 2021, en mai 2022.
 
@@ -1044,10 +1030,8 @@ Le tableau ci-après donne la répartition des crédits à verser selon cette cl
 <!-- p. 59 -->
 <!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 59 -->
 
-###### Tableau n° 8 : répartition entre organismes des crédits budgétaires versés pour la compensation des exonérations et réductions de prélèvements sociaux
-
 <!-- tableau id=p059-t222 pages=59 -->
-Tableau n° 8 : répartition entre organismes des crédits budgétaires versés pour la compensation des exonérations et réductions de prélèvements sociaux
+- **Titre** : Tableau n° 8 : répartition entre organismes des crédits budgétaires versés pour la compensation des exonérations et réductions de prélèvements sociaux
 
 |  | 2020 | 2021 | Cumul |
 | --- | --- | --- | --- |
@@ -1068,9 +1052,9 @@ Tableau n° 8 : répartition entre organismes des crédits budgétaires versés 
 | CPSSPM | 0 | 1 | 1 |
 | Total versé directement | 462 | 309 | 771 |
 | Total global | 2 300 | 1 600 | 3 900 |
-<!-- /tableau -->
 
-Source : Acoss
+- **Source** : Acoss
+<!-- /tableau -->
 
 Les montants finalement répartis sur les 7,9 Md€ payés par l’État en 2020 et en 2021 ont été de 6,946 Md€ à l’Acoss (dont 3,186 Md€ au titre des exonérations et 3,76 Md€ au titre de l’aide au paiement), 0,485 M€ à la CCMSA, 0,467 Md€ à l’Unédic, 1 M€ à l’établissement national des invalides de la marine (Enim) et 1 M€ à la Caisse de prévoyance sociale de Saint-Pierre et Miquelon (CPSSPM).
 
@@ -1268,10 +1252,8 @@ Si le montant total moyen d’aides versées aux entreprises s’établit à un 
 <!-- p. 71 -->
 <!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 71 -->
 
-###### Tableau n° 9 : Nombre d’entreprises et montants reçus par tranche de montant total d’aides versées (en M€)
-
 <!-- tableau id=p071-t245 pages=71 -->
-Tableau n° 9 : Nombre d’entreprises et montants reçus par tranche de montant total d’aides versées (en M€)
+- **Titre** : Tableau n° 9 : Nombre d’entreprises et montants reçus par tranche de montant total d’aides versées (en M€)
 
 | Tranche de montant total versé par entreprise | Nombre d'entreprises | Montant versé en M€ |
 | --- | --- | --- |
@@ -1280,9 +1262,9 @@ Tableau n° 9 : Nombre d’entreprises et montants reçus par tranche de montant
 | De 50 001 à 100 000 € | 152 700 | 10 989,6 |
 | Plus de 100 001 € | 41 400 | 11 401,4 |
 | Total | 2 039 500 | 38 697,5 |
-<!-- /tableau -->
 
-Source : DGFiP, traitement Cour des comptes
+- **Source** : DGFiP, traitement Cour des comptes
+<!-- /tableau -->
 
 ###### 3.1.1.3 Programme n°358 - Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire
 
@@ -1377,10 +1359,8 @@ L’information disponible sur la performance du programme est dégradée dans l
 
 Ainsi que la Cour l’avait déjà relevé l’an passé, « les indicateurs retenus sont, pour l’essentiel, des indicateurs de gestion, portant sur la performance de l’administration dans la mise en œuvre du dispositif »94. La Cour souligne que le seul indicateur d’impact du programme, qui portait sur le nombre d’emplois sauvegardés grâce aux aides du fonds, a été supprimé dans le projet annuel de performance (PAP) 2021 du programme, car la DGFiP n’était pas en mesure de le renseigner.
 
-###### Tableau n° 10 : Objectifs et indicateurs de performance du programme 357 – Fonds de solidarité
-
 <!-- tableau id=p076-t440 pages=76 -->
-Tableau n° 10 : Objectifs et indicateurs de performance du programme 357 – Fonds de solidarité
+- **Titre** : Tableau n° 10 : Objectifs et indicateurs de performance du programme 357 – Fonds de solidarité
 
 | Objectifs | Indicateurs |
 | --- | --- |
@@ -1390,9 +1370,9 @@ Tableau n° 10 : Objectifs et indicateurs de performance du programme 357 – Fo
 | › 2. Contribuer à la pérennité des entreprises les plus affectées par la crise sanitaire | 2.1. Nombre d'entreprises bénéficiaires d'une aide du fonds de solidarité |
 | › | 2.2. Nombre d'entreprises ayant bénéficié à tort d'une aide du fonds de solidarité |
 | › | 2.3. Durée du soutien apporté par le fonds de solidarité |
-<!-- /tableau -->
 
-Source : PAP 2021 du programme
+- **Source** : PAP 2021 du programme
+<!-- /tableau -->
 
 La Cour relève qu’une partie des indicateurs devenus sans objet n’ont pas pour autant été modifiés, et ne sont donc plus renseignés. C’est le cas :
 

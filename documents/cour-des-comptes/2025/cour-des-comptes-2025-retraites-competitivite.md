@@ -28,7 +28,6 @@ IMPACTS DU SYSTÈME DE RETRAITES SUR LA COMPÉTITIVITÉ
 ##### Avril 2025
 
 <!-- p. 3 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -66,7 +65,6 @@ IMPACTS DU SYSTÈME DE RETRAITES SUR LA COMPÉTITIVITÉ
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 III - AGIR SUR LES CONDITIONS D’INDEXATION DES PENSIONS DE RETRAITE ........................... 71 A - Un très faible impact négatif sur l’emploi d’une sous-indexation des pensions par rapport à l’inflation ........ 72 B - Une nécessaire réflexion sur les modalités d’indexation des pensions  ........................................................... 73
 
@@ -75,7 +73,6 @@ CONCLUSION .....................................................................
 LISTE DES ABRÉVIATIONS ET DÉFINITIONS .......................................................................................... 79
 
 <!-- p. 5 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -97,7 +94,6 @@ Par une lettre datée du 20 janvier 2025, le Premier ministre a confié à la Co
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Conformément à la demande du Premier ministre, le rapport documente l’impact économique
 
@@ -110,7 +106,6 @@ Il a ensuite été examiné et approuvé le 8 avril 2025 par le comité du rappo
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 7 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -128,7 +123,6 @@ En France, la réforme des retraites de 2010, qui a porté l’âge de départ �
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant des femmes, la réforme des retraites de 2010 a eu des effets comparables à ceux observés pour les hommes, avec une augmentation de l’emploi après 60 ans. Cependant, cette poursuite de l’emploi s’est davantage faite à temps partiel que pour les hommes. Enfin, au-delà de 55 ans, les femmes sont plus souvent « ni en emploi ni en retraite » que les hommes, fréquemment en raison de contraintes familiales ou personnelles.
 
@@ -149,7 +143,6 @@ Le montant des cotisations sociales appliquées sur les rémunérations les plus
 La France consacre près de 14 points de son produit intérieur brut (PIB) aux dépenses publiques de retraite, soit deux points et demi de plus que la moyenne de la zone euro (mais moins que l’Italie). L’écart avec l’Allemagne s’explique pour moitié par la différence de
 
 <!-- p. 9 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -171,12 +164,10 @@ Les principaux leviers qui peuvent être mobilisés pour modifier les paramètre
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces considérations conduisent nos partenaires à mobiliser, en même temps, plusieurs de ces leviers. Nos trois principaux voisins (Allemagne, Italie, Espagne) ont ainsi mis en place différents outils d’équilibrage de leur système de retraites. Les modalités d’association des partenaires sociaux à la gouvernance de ces dispositifs sont variables selon les pays européens et reflètent les traditions de dialogue social qui leur sont propres. Ces dispositifs prévoient, par exemple, d’ajuster l’âge de la retraite en fonction des gains d’espérance de vie ou de revaloriser les pensions en tenant compte des conditions démographiques et économiques. L’Italie et l’Allemagne revalorisent ainsi les pensions en fonction de l’évolution des salaires en appliquant un facteur de soutenabilité qui tient compte du rapport entre actifs et retraités et entre les ressources et les charges du système de retraites, de manière à ajuster ces dernières à la capacité des actifs à les financer. Une telle règle permettrait d’équilibrer dans la durée le système de retraites.
 
 <!-- p. 11 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -198,7 +189,6 @@ Ces règles sont spécifiques au système français mais des comparaisons avec d
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 France, qui ont en outre des modèles sociaux et en particulier de retraites proches du modèle français : Allemagne, Italie et Espagne. Avec la France, ces pays représentent 70 % du PIB de la zone euro.
 
@@ -211,7 +201,6 @@ Conformément à la demande du Premier ministre, ces analyses sont centrées sur
 [^3]: 3 Il est également possible de calculer la compétitivité-prix d’une économie en comparant l’évolution des prix d’exportation à celle de ses partenaires, notamment via l’évolution du taux de change effectif réel. Le taux de change étant fixe au sein de la zone euro, le présent rapport se concentre sur la compétitivité coût. 4 Commission européenne, La compétitivité à long terme de l’UE : se projeter au-delà de 2030, communication, COM (2023) 168 final, 2023. 5 Déclaration de Budapest sur le nouveau pacte pour la compétitivité européenne - Consilium
 
 <!-- p. 13 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -231,7 +220,6 @@ Le « rapport sur le vieillissement » (Ageing report) publié par les instituti
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 1 : évolution du ratio de dépendance dans les quatre principales économies européennes entre 2022 et 2050 (en %)
 
@@ -246,7 +234,6 @@ En France, l’espérance de vie à la naissance était de 78 ans pour les homme
 [^7]: 7 L’Espagne va notamment voir sa population âgée de plus de 65 ans passer de 20 % à 33 % de sa population totale entre 2022 et 2070, en raison d’un taux de fécondité qui est resté élevé (supérieur à 2) jusqu’au début des années 1980 avant de devenir inférieur à 1,5 au début des années 1990. 8 De 2015 à 2020, le taux net d’immigration a représenté 0,2 % de la population pour la France, 0,3 % pour l’Italie, 0,4 % pour l’Espagne et 0,6 % pour l’Allemagne. Il a cependant augmenté nettement en 2022 en Espagne et en Allemagne avec respectivement des taux d’1,2 et 1,8 %. Les projections sont fondées sur des taux nets de migration compris entre 0,1 % (pour la France) et 0,5 % (Italie) entre 2025 et 2050.
 
 <!-- p. 15 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 15
 
@@ -268,7 +255,6 @@ Dans un pays donné, les personnes qui participent au marché du travail constit
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Un taux d’emploi qui a retrouvé le niveau des années 1980 mais reste inférieur à celui de nos partenaires européens
 
@@ -285,7 +271,6 @@ En 2023, 28,0 millions de personnes de 15 à 64 ans exerçaient un emploi, soit 
 [^14]: 14 En 2024, le taux d’activité atteint 74,4 % et le taux d’emploi 68,8 %, soit + 0,5 point de pourcentages par rapport à 2023. Pour les 50-64 ans, ces taux augmentent de 1,5 point et atteignent respectivement 72,0 % et 68,4 % en 2024. Les données détaillées par âge quinquennal et les données pour les autres pays européens étant indisponibles pour l’année 2024, les analyses qui suivent dans ce rapport se fondent sur les données relatives à 2023.
 
 <!-- p. 17 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 17
 
@@ -301,7 +286,6 @@ Source : d’après Insee.
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Entre 1995 et 2023, à l’inverse, c’est l’augmentation du taux d’emploi qui a été la principale source des créations d’emploi, les taux d’emploi des hommes de 55 ans et plus retrouvant désormais leur niveau du début des années 1980.
 
@@ -316,7 +300,6 @@ Note : en 2023, le taux d’emploi des personnes de 15 à 64 ans en France est i
 La population en âge de travailler est en France plus jeune et plus féminisée qu’en Allemagne, en Espagne, en Italie, et dans la zone euro dans son ensemble. Les jeunes et les
 
 <!-- p. 19 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 19
 
@@ -324,10 +307,8 @@ UN FAIBLE TAUX D’EMPLOI ET UNE COMPÉTITIVITÉ DÉGRADÉE
 
 femmes étant moins fréquemment en emploi que le reste de la population17, cela peut expliquer une partie de la faiblesse du taux d’emploi en France. Cependant, si on neutralise ces différences (on parle d’effet de « composition de la population en âge de travailler »), la majorité des écarts de taux d’emploi entre les pays s’explique par des différences de taux d’emploi pour une même classe d’âge et un même sexe (effet « marché du travail »).
 
-###### Tableau n° 1 : décomposition des écarts de taux d’emploi avec la France en 2023
-
 <!-- tableau id=p019-t219 pages=19 -->
-Tableau n° 1 : décomposition des écarts de taux d’emploi avec la France en 2023
+- **Titre** : Tableau n° 1 : décomposition des écarts de taux d’emploi avec la France en 2023
 
 |  | Taux d’emploi (en %) | Écart | Effet | Effet « marché du travail » (en pts) | Effet « marché du travail » (en pts) | Effet « marché du travail » (en pts) | Effet « marché du travail » (en pts) | Effet « marché du travail » (en pts) | Effet « marché du travail » (en pts) | Effet « marché du travail » (en pts) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,9 +322,9 @@ Tableau n° 1 : décomposition des écarts de taux d’emploi avec la France en 
 | Zone euro | 70,0 | \+ 1,6 | \+ 1,2 | \+ 0,4 | \+ 0,1 | \+ 0,0 | \+ 0,0 | - 0,9 | \+ 1,0 | \+ 0,1 |
 | Espagne | 65,3 | - 3,1 | \+ 2,0 | - 5,1 | - 1,1 | - 1,0 | - 1,1 | - 1,9 | \+ 0,6 | - 0,5 |
 | Italie | 61,5 | - 7,0 | \+ 1,8 | - 8,7 | - 1,2 | - 1,5 | - 0,8 | - 4,7 | \+ 0,8 | - 1,2 |
-<!-- /tableau -->
 
-Lecture : H pour hommes ; F pour femmes. Source : Cour des comptes, d’après données Eurostat
+- **Lecture** : H pour hommes ; F pour femmes. Source : Cour des comptes, d’après données Eurostat
+<!-- /tableau -->
 
 En Allemagne, quelle que soit la classe d’âge, la part de personnes en emploi est plus élevée qu’en France. Cette différence est particulièrement marquée parmi les personnes de 55 ans et plus, si bien que 40 % de l’écart de taux d’emploi entre les deux pays (+ 3,6 points sur l’écart constaté de + 8,8 points) est dû à cette plus forte proportion de personnes en emploi parmi les seniors outre-Rhin18. Elle est également relativement importante chez les jeunes (+ 2,3 points).
 
@@ -355,12 +336,9 @@ L’Allemagne se distingue par un fort recours aux emplois à faible quotité de
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 2 : part des emplois à temps partiel en 2023 (en %)
 
 <!-- tableau id=p020-t138 pages=20 -->
-Tableau n° 2 : part des emplois à temps partiel en 2023 (en %)
+- **Titre** : Tableau n° 2 : part des emplois à temps partiel en 2023 (en %)
 
 |  | Hommes › France | Hommes › Allemagne | Femmes › France | Femmes › Allemagne |
 | --- | --- | --- | --- | --- |
@@ -368,9 +346,9 @@ Tableau n° 2 : part des emplois à temps partiel en 2023 (en %)
 | De 25 à 54 ans | 5,7 | 9,7 | 23,7 | 47,4 |
 | De 55 à 64 ans | 11,1 | 11,1 | 31,7 | 53,4 |
 | Ensemble | 7,7 | 11,5 | 25,8 | 47,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d'après données Eurostat
+- **Source** : Cour des comptes, d'après données Eurostat
+<!-- /tableau -->
 
 En combinant l’information sur la durée effective de travail en emploi et sur la proportion de personnes en emploi, il est possible de calculer un taux d’emploi en équivalent temps plein. Il en ressort que la totalité de l’écart de taux d’emploi pour les femmes et environ 15 % de l’écart de taux d’emploi pour les hommes s’expliquent par ce plus fort recours à des emplois de faible durée de travail outre-Rhin
 
@@ -381,7 +359,6 @@ L’Espagne et l’Italie, qui affichent un taux d’emploi inférieur à la Fra
 [^20]: 20 DG Trésor, Quels seraient les effets sur les finances sociales d’un alignement du taux d’emploi français sur celui de l’Allemagne ?, septembre 2024.
 
 <!-- p. 21 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 21
 
@@ -395,10 +372,8 @@ La participation au marché du travail des 65 ans et plus en Europe
 
 En France, en 2023, 11 % des personnes âgées de 65 à 69 ans sont en activité contre 3 % vingt ans plus tôt. Cette augmentation traduit un « décalage » des taux d’activité des seniors : le taux d’activité observé à l’âge de 65 ans en 2023 (une personne sur six est active à cet âge) était observé à l’âge de 64 ans en 2018 et 61 ans en 200721.
 
-###### Tableau n° 3 : taux d’activité par classe d’âge en 2023 (en %)
-
 <!-- tableau id=p021-t481 pages=21 -->
-Tableau n° 3 : taux d’activité par classe d’âge en 2023 (en %)
+- **Titre** : Tableau n° 3 : taux d’activité par classe d’âge en 2023 (en %)
 
 |  | 55 à 59 ans | 60 à 64 ans | 65 à 69 ans | 70 à 74 ans | 75 ans et plus |
 | --- | --- | --- | --- | --- | --- |
@@ -407,9 +382,9 @@ Tableau n° 3 : taux d’activité par classe d’âge en 2023 (en %)
 | Allemagne | 84,8 | 67,1 | 20,8 | 9,2 | 2,4 |
 | Espagne | 77,0 | 56,0 | 10,8 | 1,8 | 0,4 |
 | Italie | 72,0 | 46,2 | 15,1 | 4,3 | 1,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Eurostat
+- **Source** : Cour des comptes, d’après données Eurostat
+<!-- /tableau -->
 
 Cette hausse du taux d’activité des personnes de 65 ans ou plus s’observe également dans les pays européens de taille comparable à la France, si bien qu’en 2023, parmi 100 personnes âgées de 65 à 69 ans, 21 participent au marché du travail en Allemagne, 15 en Italie, et 11 personnes en Espagne comme en France. On constate même en Allemagne une augmentation du taux d’activité des personnes âgées de 70 à 74 ans.
 
@@ -419,7 +394,6 @@ Hormis en Espagne, le taux de chômage est faible parmi les 65 ans ou plus. En 2
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Une augmentation du taux d’emploi qui améliorerait le financement du système de retraites
 
@@ -438,7 +412,6 @@ Il convient cependant de noter que ce travail est purement théorique. L’étud
 [^22]: 22 DG Trésor, Quels seraient les effets sur les finances sociales d’un alignement du taux d’emploi français sur celui de l’Allemagne ? , septembre 2024. 23 1,3 millions d’emplois salariés ont été créés entre 2019 et 2023. 24 Dans une étude parue en mars 2025, Rexecode calcule un déficit de 2,8 millions d’emplois par rapport à l’Allemagne et d’un gain de 5 % du PIB atteignable en cas d’alignement du taux d’emploi de la France sur le taux d’emploi allemand. Rexecode, Augmenter la quantité de travail en France: enjeux et leviers, 10 mars 2025. 25 Cette hausse serait de 5,3 % dans un scénario de productivité moyenne inchangée. 26 Montant calculé via une hausse de 3,2 % du total de prélèvements obligatoires en 2023. 27 Ce montant est calculé en appliquant la part des cotisations sociales (hors allègements généraux) affectées à la branche vieillesse (régimes de base et complémentaires) à l’effet du choc d’emploi sur l’ensemble des recettes.
 
 <!-- p. 23 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 23
 
@@ -462,7 +435,6 @@ M. Draghi a donc proposé un agenda de compétitivité dont le principal objecti
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant des retraites plus spécifiquement, M. Draghi constate que le sous-développement des fonds de pension est l’une des causes de la faiblesse de la part des capitaux à long terme sur les marchés de capitaux européens31. Il invite donc les États membres à envisager l’introduction de mécanismes de retraites complémentaires, intégrant une part de capitalisation, sur le modèle des mécanismes existant aux Pays-Bas, au Danemark et en Suède.
 
@@ -475,7 +447,6 @@ Au-delà de l’examen du solde de la balance des échanges de biens et services
 [^31]: 31 En 2022, les actifs gérés par les fonds de pensions représentaient 32 % du PIB au sein de l’UE, contre 142 % du PIB aux Etats-Unis et 100 % au Royaume-Uni. 32 À l’inverse, la balance des échanges de services est structurellement excédentaire. En 2024, cet excédent a atteint 49 Md€ selon les données de la Banque de France, principalement tiré par les services financiers et le tourisme. 33 Rexecode, La compétitivité française en 2024, document de travail n° 94, février 2025. Rexecode, centre de recherche pour l’expansion de l’économie et le développement des entreprises, est un institut d’études économiques privé. Il est financé, notamment, par le Medef et l’UIMM. 34 Ce constat ne suffit bien sûr pas à établir que le coût macroéconomique de la perte de compétitivité française enregistrée depuis 2000 serait de 12 points de PIB. Un surcroît d’exportations induit également un surcroît d’importations, ce qui atténue le coût macroéconomique. Par ailleurs, pour apprécier finement l’impact macroéconomique de la perte de compétitivité française à l’export, il est indispensable d’en identifier la ou les causes structurelles, qui peuvent avoir un impact macroéconomique plus large.
 
 <!-- p. 25 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 25
 
@@ -501,7 +472,6 @@ On mesure traditionnellement la compétitivité coût par les coûts salariaux u
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 7 : coût salarial unitaire, industrie manufacturière, base 100 en 2000
 
@@ -512,7 +482,6 @@ Cependant, les coûts salariaux directs ne constituent qu’une composante de la
 Les consommations intermédiaires du secteur industriel sont notamment affectées par l’évolution des coûts salariaux unitaires dans l’ensemble de l’économie. Or, sur ce périmètre, les coûts salariaux unitaires ont évolué en France nettement plus rapidement qu’en Allemagne au cours des années 2000. Sous l’effet notamment des politiques de baisse du coût du travail impulsées à partir de 2013 avec le crédit d’impôt pour la compétitivité et l’emploi (CICE), l’écart s’est progressivement résorbé, de manière concomitante avec un net infléchissement des pertes de parts de marché à l’exportation, jusqu’à s’annuler juste avant la crise sanitaire puis s’inverser.
 
 <!-- p. 27 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 27
 
@@ -530,14 +499,11 @@ Enfin, compte tenu de l’importance de la dépense publique en France (56,4 poi
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 4 : structure des prélèvements obligatoires qui s’exercent
 
-###### sur les entreprises (sociétés financières et non financières) dans les principales économies de la zone euro en 2023 (en points de PIB)
-
 <!-- tableau id=p028-t165 pages=28 -->
-sur les entreprises (sociétés financières et non financières) dans les principales économies de la zone euro en 2023 (en points de PIB)
+- **Titre** : sur les entreprises (sociétés financières et non financières) dans les principales économies de la zone euro en 2023 (en points de PIB)
 
 |  | Cotisations sociales employeurs | Impôts sur la production | Impôts sur les bénéfices | Total |
 | --- | --- | --- | --- | --- |
@@ -545,9 +511,9 @@ sur les entreprises (sociétés financières et non financières) dans les princ
 | Espagne | 7,6 | 1,2 | 2,6 | 11,4 |
 | France | 8,7 | 3,1 | 2,8 | 14,6 |
 | Italie | 7,3 | 1,7 | 2,7 | 11,7 |
-<!-- /tableau -->
 
-Source : Eurostat, retraitements Cour des comptes Note : Les prélèvements obligatoires calculés par Eurostat incluent les crédits d’impôt.
+- **Source** : Eurostat, retraitements Cour des comptes Note : Les prélèvements obligatoires calculés par Eurostat incluent les crédits d’impôt.
+<!-- /tableau -->
 
 ###### 2 - Une faible compétitivité hors-coût
 
@@ -560,7 +526,6 @@ Cette perte d’innovation est également observée au niveau européen. Le rapp
 [^38]: 38 Elle est stable autour de 40 % selon les données du CEPII. 39 Programme international pour le suivi des acquis des élèves. 40 Programme pour l'évaluation internationale des compétences des adultes (PIAAC).
 
 <!-- p. 29 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 29
 
@@ -580,7 +545,6 @@ En raison notamment de la multiplicité des facteurs susceptibles d’affecter l
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -595,7 +559,6 @@ Concernant le taux d’emploi, M. Draghi insiste sur celui des femmes et des jeu
 Le second levier à activer est celui de la productivité. Cela implique une formation adéquate des Européens, et ce à tous les âges de la vie, afin d’augmenter la productivité de l’économie et de rester compétitifs par rapport aux concurrents américains et chinois. Cet enjeu est particulièrement prégnant pour la France, qui souffre d’une baisse tendancielle de sa productivité et d’une dégradation de sa compétitivité hors-coût, c’est-à-dire d’un positionnement en milieu de gamme de ses exportations et d’un décrochage scientifique. Ce dernier se traduit par une perte de capacité d’innovation pour l’économie française.
 
 <!-- p. 31 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -617,7 +580,6 @@ Comme la Cour l’a montré dans le rapport remis au Premier ministre le 20 fév
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans le cas général, la liquidation de la pension de retraite de base sans décote est soumise à la double condition de l’atteinte de l’âge d’ouverture des droits et de la durée d’assurance requise ou, à défaut, de l’âge d’obtention automatique du taux plein. La liquidation des pensions par les régimes complémentaires, qui fonctionnent par points, suit les mêmes paramètres légaux44. Cette réglementation est atypique. Dans la majorité des pays européens, la pension est liquidée avant un âge légal unique généralement compris entre 65 et 69 ans.
 
@@ -630,7 +592,6 @@ Malgré cette augmentation de l’âge effectif de départ à la retraite, le sy
 [^43]: 43 La réforme de 2023 a conservé un âge d’ouverture des droits à 62 ans dans ces cas, et la pension est liquidée sans décote même si la durée d’assurance requise n’est pas atteinte. 44 Certaines modalités techniques peuvent être différentes. Par exemple, la minoration de la pension complémentaire Agirc-Arrco est de 1 % par trimestre manquant de durée d’assurance, contre 1,25 % pour la pension du régime général. D’autre part, la décote dépend uniquement de l’âge, et non de la durée d’assurance dans certains régimes complémentaires de professions libérales. 45 Défini ici comme l’âge moyen de départ pour une génération qui aurait, à chaque âge (entre 50 et 70 ans), la même proportion de retraités que celle observée au cours de l’année considérée. Son évolution ne dépend pas des effets des différences de taille entre les générations qui se succèdent et du calendrier de montée en charge des réformes, contrairement à celle de l’âge moyen de départ à la retraite (moyenne des âges de départ à la retraite des nouveaux retraités de l’année). 46 Les pays dont l’âge effectif de départ à la retraite est inférieur à la France (62,6 ans) sont la Slovaquie (62,4), la Slovénie (62,3), la Tchéquie (62,2), l’Autriche (62,2) et le Luxembourg (60,7). Source : Ageing Report, 2024 (données 2022)
 
 <!-- p. 33 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -640,10 +601,8 @@ LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA CO
 
 Les dépenses publiques françaises (58,3 % du PIB) en 2022 sont supérieures de huit points à la moyenne de la zone euro. Au sein de ces dépenses publiques, les dépenses de protection sociale le sont d’environ quatre points et les dépenses de retraite de deux points et demi : 13,5 % en France contre 11 % au sein de la zone euro47. Seule l’Italie a des dépenses publiques de retraite plus élevées que la France, rapportées à sa richesse nationale. Le surcroît de dépense publique française en matière de retraite par rapport à la moyenne des pays de la zone euro représentait plus de 66 Md€ en 2022. L’écart est de 118 Md€ par rapport à l’Allemagne.
 
-###### Tableau n° 5 : dépenses publiques de la France par rapport à la moyenne de la zone euro ainsi qu’aux principaux pays européens (en % du PIB, en 2022)
-
 <!-- tableau id=p033-t301 pages=33 -->
-Tableau n° 5 : dépenses publiques de la France par rapport à la moyenne de la zone euro ainsi qu’aux principaux pays européens (en % du PIB, en 2022)
+- **Titre** : Tableau n° 5 : dépenses publiques de la France par rapport à la moyenne de la zone euro ainsi qu’aux principaux pays européens (en % du PIB, en 2022)
 
 |  | Dépenses publiques | Dépenses de protection sociale | Dépenses publiques de retraite (hors invalidité) | Écart à la moyenne zone euro › En % du PIB national | Écart à la moyenne zone euro › En Md€ |
 | --- | --- | --- | --- | --- | --- |
@@ -652,9 +611,9 @@ Tableau n° 5 : dépenses publiques de la France par rapport à la moyenne de la
 | Espagne | 47,4 % | 18,8 % | 12,0 % | \+ 1,0 | \+ 13,7 Md€ |
 | France | 58,3 % | 23,8 % | 13,5 % | \+ 2,5 | \+ 66,4 Md€ |
 | Italie | 56,1 % | 21,9 % | 15,2 % | \+ 4,2 | \+ 83,9 Md€ |
-<!-- /tableau -->
 
-Note : les dépenses publiques de retraite n’incluent pas les dépenses d’’invalidité (qui sont parfois incluses dans certaines comparaisons internationales) Source : Eurostat et Ageing Report 2024
+- **Note** : les dépenses publiques de retraite n’incluent pas les dépenses d’’invalidité (qui sont parfois incluses dans certaines comparaisons internationales) Source : Eurostat et Ageing Report 2024
+<!-- /tableau -->
 
 La Cour a décomposé l’écart de dépenses des retraites en part de PIB entre la France et l’Allemagne. Ce n’est pas la différence de situation démographique qui explique cet écart. Il est lié quasiment à part égale à la différence de richesse entre la France et l’Allemagne (1,9 point de PIB) et à des dépenses de retraite rapportées à la population de plus de 65 ans plus élevées en France (2,2 points de PIB).
 
@@ -662,7 +621,6 @@ La Cour a décomposé l’écart de dépenses des retraites en part de PIB entre
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 9 : contribution des différentes composantes à l’écart de dépenses de retraite en pourcentage du PIB en France et en Allemagne en 2022
 
@@ -677,7 +635,6 @@ L’ensemble des pays européens ont réformé leurs systèmes de retraites, au 
 [^48]: 48 Voir Les dépenses de retraite en France et en Allemagne et leurs déterminants, séance du 21 novembre 2024. 49 Tous les autres facteurs restant inchangés.
 
 <!-- p. 35 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -703,7 +660,6 @@ L’âge moyen de départ à la retraite constitue un levier important de l’é
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 10 : taux d’emploi des 60 à 64 ans et âge de sortie du marché du travail dans la zone euro en 2022
 
@@ -712,7 +668,6 @@ Source : d’après Eurostat et Ageing Report 2024
 Depuis les années 1990, de nombreux pays européens ont entrepris des réformes pour retarder l'âge de départ à la retraite, afin de répondre au défi démographique et assurer la soutenabilité de leurs régimes de retraite. Ces réformes se sont accompagnées d’une augmentation du taux d’emploi des seniors.
 
 <!-- p. 37 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -726,12 +681,9 @@ Des nombreuses études ont cependant essayé d’isoler un lien de causalité en
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 6 : effet à court terme des réformes visant à augmenter l’âge minimal de départ à la retraite ou l’âge permettant de bénéficier d’une pré-retraite, selon différentes études économiques, en points de pourcentage
 
 <!-- tableau id=p038-t165 pages=38 -->
-Tableau n° 6 : effet à court terme des réformes visant à augmenter l’âge minimal de départ à la retraite ou l’âge permettant de bénéficier d’une pré-retraite, selon différentes études économiques, en points de pourcentage
+- **Titre** : Tableau n° 6 : effet à court terme des réformes visant à augmenter l’âge minimal de départ à la retraite ou l’âge permettant de bénéficier d’une pré-retraite, selon différentes études économiques, en points de pourcentage
 
 |  | Probabilité d'être… › … en retraite | Probabilité d'être… › … en emploi | Probabilité d'être… › … au chômage | Probabilité d'être… › … dans une autre situation (invalidité, maladie, inactivité) |
 | --- | --- | --- | --- | --- |
@@ -749,14 +701,13 @@ Tableau n° 6 : effet à court terme des réformes visant à augmenter l’âge 
 | › Femmes (60 → 67 ans)62 | - 27 | \+ 7 | \+ 10 |  |
 | Pays-Bas (65→ 66 ans et 4 mois) |  |  |  |  |
 | › Hommes et femmes63 | - 60 | \+ 21 | \+ 4 | \+ 35 |
-<!-- /tableau -->
 
-Lecture : la réforme des retraites en Allemagne, en augmentant l’âge de départ pour les femmes de 60 à 63 ans, a réduit de 25 points de pourcentage la probabilité d’être à la retraite autour de 60 ans et a augmenté celle d’être en emploi de 14 points, celle d’être au chômage de 5 points et celles d’être dans une autre situation (invalidité, maladie, inactivité) de 6 points. * Dans ces études, les situations ne sont pas mutuellement exclusives (une personne pouvant être considérée à la fois en emploi et en retraite). Source : Cour des comptes, d’après les différentes études citées en note de bas de page
+- **Lecture** : la réforme des retraites en Allemagne, en augmentant l’âge de départ pour les femmes de 60 à 63 ans, a réduit de 25 points de pourcentage la probabilité d’être à la retraite autour de 60 ans et a augmenté celle d’être en emploi de 14 points, celle d’être au chômage de 5 points et celles d’être dans une autre situation (invalidité, maladie, inactivité) de 6 points. * Dans ces études, les situations ne sont pas mutuellement exclusives (une personne pouvant être considérée à la fois en emploi et en retraite). Source : Cour des comptes, d’après les différentes études citées en note de bas de page
+<!-- /tableau -->
 
 [^57]: 57 L’étude porte sur la suppression d’un dispositif de pré-retraites pour les femmes nées après 1951 mis en œuvre dans le cadre des réformes du régime de retraites allemand de la fin des années 1990. Johannes Geyer, Clara Welteke, « Closing Routes to Retirement: How Do People Respond? », 2017. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2945263 58 Stefan Staubli, Josef Zweimüller, “Does Raising the Early Retirement Age Increase Employment of Older Workers?”, Journal of Public Economics, 2013. https://doi.org/10.1016/j.jpubeco.2013.09.003 59 Simon Rabaté et Julie Rochut, « Employment and Substitution Effects of Raising the Statutory Retirement Age in France. », Journal of Pension Economics & Finance (2020). https://www.cambridge.org/core/journals/journal-of-pension-economics-and-finance/article/abs/employment-and-substitution-effects-of-raising-the-statutory-retirement-age-in-france/4286104DFC75D283D1652996120C2B1C 60 Yves Dubois et Malik Koubi, « Relèvement de l'âge de départ à la retraite : quel impact sur l'activité des seniorseniors de la réforme des retraites de 2010 ? », Insee, 2016. https://www.insee.fr/fr/statistiques/2121629 61 Chiara Ardito, « The unequal impact of raising the retirement age: Employment response and program substitution », IZA Journal of Labor Economic (2021), https://www.econstor.eu/bitstream/10419/298392/1/1789460018.pdf 62 Manuel Serrano-Alarcón et al. « Health and labor market effects of an unanticipated rise in retirement age. Evidence from the 2012 Italian pension reform », Health economics, 2023. https://onlinelibrary.wiley.com/doi/full/10.1002/hec.4749 63 Simon Rabaté, Egbert Jongen, and Tilbe Atav, « Increasing the Retirement Age: Policy Effects and Underlying Mechanisms », American Economic Journal, 2024. https://www.aeaweb.org/articles?id=10.1257/pol.20210101
 
 <!-- p. 39 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -772,7 +723,6 @@ En France également, le taux d’emploi des seniors a progressé depuis 1993. A
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 11 : taux d’emploi des hommes par âge (en%)
 
@@ -785,7 +735,6 @@ Plusieurs études74 ont essayé de mettre en évidence un lien de causalité ent
 [^72]: 72 France Stratégie, Les seniors, l’emploi et la retraite, 2018 et Cour des comptes, Les fins de carrière, 2019. 73 L’embauche et le maintien des seniors dans l’emploi sont favorisés grâce aux dispositifs généraux d’accompagnement des entreprises face aux mutations économiques, au Plan d’investissement dans les compétences, à l’expérimentation « Territoire zéro chômeur de longue durée » ou encore aux dispositifs d’accompagnement et de formation délivrés par France Travail. 74 Yves Dubois et Malik Koubi, 2017. Simon Rabaté et Julie Rochut, 2020.Michaël Zemmour, Les effets du report de l’âge minimal de la retraite à 62 ans : une approche par catégories socio-professionnelles, 2024, https://sciencespo.hal.science/hal-04534855v1.
 
 <!-- p. 41 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -803,7 +752,6 @@ Champ : ouvertures de droit initiales en 2008 et 2022 après 6 mois d'interrupti
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au total, la Drees note que la part des personnes « ni en emploi ni à la retraite » a diminué de 2005 à 2012 (de 19 % à 14,6 %), puis est restée relativement stable autour de 15 % de 2013 à 202278.
 
@@ -822,7 +770,6 @@ En 2006, des économistes ont montré, à partir de données sur le marché du t
 [^78]: 78 Drees, Les retraités et les retraites, édition 2024, fiche 20. 79Antoine d’Autume, Jean-Paul Betbèze et Jean-Olivier Hairault, Les seniors et l’emploi en France, Conseil d’analyse économique, 2006. https://www.cae-eco.fr/Les-seniors-et-l-emploi-en-France 80 Patrick Aubert, « L'« effet horizon » : de quoi parle-t-on ? », Revue française des affaires sociales, 2012. 81 Jean-Olivier Hairault, François Langot, Thepthida Sopraseuth, « Les effets à rebours de l’âge de la retraite sur le taux d’emploi des seniors », Revue Économie et statistique, 2006. https://www.persee.fr/doc/estat_0336-1454_2006_num_397_1_7126 82 Patrick Aubert, The Indirect Impact of Pension Systems on Employment prior to the Minimal Retirement Age: A New Estimation, 2016. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2574365 83 Simon Rabaté et Julie Rochut, 2020.
 
 <!-- p. 43 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -846,7 +793,6 @@ Les seniors sont moins concernés par le chômage que les plus jeunes : le taux 
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les règles d’assurance chômage pour les seniors
 
@@ -863,7 +809,6 @@ En 2023, 1,9 million de personnes âgées de 55 à 64 ans sont à la retraite ou
 [^88]: 88 Voir notamment Dalle, Axana, Wybo, Toon, Baert, Stijn, Verhaest, Dieter, Age Discrimination, Apprenticeship Training and Hiring: Evidence from a Scenario Experiment, 2023. https://www.econstor.eu/bitstream/10419/305667/1/dp17225.pdf et David Neumark, Ian Burn, Patrick Button, « Is It Harder for Older Workers to Find Jobs? New and Improved Evidence from a Field Experiment », Journal of Political Economy, 2019. https://www.journals.uchicago.edu/doi/abs/10.1086/701029 89 Laetitia Challe, Florent Fremigacci, François Langot, Yannick L'Horty, Loic Du Parquet, et Pascale Petit, Accès à l'emploi selon l'âge et le genre : les résultats d'une expérience contrôlée, 2015. https://hal.science/hal-01292173v1 90 Tomi Kyyrä, Hanna Pesola, Long-Term Effects of Extended Unemployment Benefits for Older Workers, Institute of Labor Economics, 2017. https://doi.org/10.1016/j.labeco.2019.101777 91 Éliette Castelain, « En 2021, une personne de 55 à 69 ans sur six ni en emploi ni à la retraite, une situation le plus souvent subie », Insee, 2023. https://www.insee.fr/fr/statistiques/7617420# 92 P. Aubert, 2022.
 
 <!-- p. 45 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -889,7 +834,6 @@ Or, pour le même type d’emploi, les salariés seniors se forment moins que le
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutefois, un tiers des seniors en emploi met en avant l’absence de soutien ou le refus par leur employeur d’une telle démarche97 et la Dares a montré que les personnes de plus de 50 ans ont moins de chances que les plus jeunes d’être retenues pour des formations alors qu’elles se présentent plus souvent aux convocations98. Cette sélection réalisée au détriment des seniors réduit leur probabilité d’être embauchés, étant donné qu’indiquer avoir participé à une formation en lien avec le poste sur lequel on candidate améliore la probabilité d’être recruté, quel que soit l’âge du candidat99.
 
@@ -900,7 +844,6 @@ Le système des retraites affecte également la  compétitivité coût des écon
 [^95]: 95 Tarek Khaskhoussi et François Langot, « La proximité de l’âge de la retraite - Quels effets sur l’accumulation du capital humain et sur la recherche d’emploi ? », Revue économique, 2008. 96 Hippolyte d’Albis, Les seniors et l’emploi, 2022. 97 Dominique Demailly, 2016. 98 Dares, d’après données Cap métiers, rapport du comité scientifique de l’évaluation du Plan d’investissement dans les compétences. 99 Dalle, Axana, Wybo, Toon, Baert, Stijn, Verhaest, Dieter, Age Discrimination, Apprenticeship Training and Hiring: Evidence from a Scenario Experiment, 2023. https://www.econstor.eu/bitstream/10419/305667/1/dp17225.pdf 100 Vidlund M., Mielonen A., Väänänen N., Lavigne A., Pension contribution levels and cost-sharing in statutory and occupational pensions: a cross-national study of eight European countries, Finnish Centre for Pensions, 2022. ⟨halshs-03902122⟩.
 
 <!-- p. 47 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -932,12 +875,9 @@ Les cotisations sociales affectées au financement des retraites représentent e
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 7 : poids des prélèvements affectés aux systèmes de retraite dans les principaux pays de la zone euro en 2022 (en points de PIB)
 
 <!-- tableau id=p048-t219 pages=48 -->
-Tableau n° 7 : poids des prélèvements affectés aux systèmes de retraite dans les principaux pays de la zone euro en 2022 (en points de PIB)
+- **Titre** : Tableau n° 7 : poids des prélèvements affectés aux systèmes de retraite dans les principaux pays de la zone euro en 2022 (en points de PIB)
 
 | En pts de PIB | Cotisations retraite | Financements de l’État employeur | Autres financements |
 | --- | --- | --- | --- |
@@ -945,9 +885,9 @@ Tableau n° 7 : poids des prélèvements affectés aux systèmes de retraite dan
 | Espagne* | 9,5 | 1,8 | 0,7 |
 | France | 9,5 | 1,6 | 2,4 |
 | Italie* | 10,7 | 0,0 | 4,5 |
-<!-- /tableau -->
 
-Source : Ageing report 2024 * La part des cotisations finançant les dépenses d’invalidité de manière mutualisée avec les retraites, soit 5,8 % en Allemagne, 11,8 % en Espagne et 2 % en Italie, a été déduite du taux calculé pour ces trois pays Note de lecture. En France, les cotisations sociales (y compris cotisations sociales salariales et employeurs de la fonction publique hospitalière et territoriale et cotisations salariales de la fonction publique d’État) affectées au système de retraites représentent 9,5 points de PIB. L’équilibrage par le budget de l’État (CAS Pensions) du régime de retraite de ses fonctionnaires titulaires s’élève à 1,6 point de PIB. Enfin, le système de retraites bénéficie d’autres financements (impôts notamment) à hauteur de 2,4 points de PIB.
+- **Source** : Ageing report 2024 * La part des cotisations finançant les dépenses d’invalidité de manière mutualisée avec les retraites, soit 5,8 % en Allemagne, 11,8 % en Espagne et 2 % en Italie, a été déduite du taux calculé pour ces trois pays Note de lecture. En France, les cotisations sociales (y compris cotisations sociales salariales et employeurs de la fonction publique hospitalière et territoriale et cotisations salariales de la fonction publique d’État) affectées au système de retraites représentent 9,5 points de PIB. L’équilibrage par le budget de l’État (CAS Pensions) du régime de retraite de ses fonctionnaires titulaires s’élève à 1,6 point de PIB. Enfin, le système de retraites bénéficie d’autres financements (impôts notamment) à hauteur de 2,4 points de PIB.
+<!-- /tableau -->
 
 Au total, la France et l’Italie, qui ont les dépenses publiques de retraite les plus élevées par rapport à leur richesse nationale, se distinguent à la fois par un poids des cotisations sociales élevé dans la richesse nationale et par une part importante des financements autres que les cotisations sociales dans les ressources du système de retraites. Cette répartition reflète l’affectation au système de retraites de financements alternatifs aux prélèvements pesant sur le travail en vue de couvrir la croissance des dépenses, particulièrement dans le cas français où la fiscalité et le budget de l’État ont dû compenser les moindres recettes liées à la politique d’allègements de cotisations sociales (voir infra).
 
@@ -958,16 +898,13 @@ Le taux facial105 des cotisations sociales retraite en France est le plus élev�
 [^105]: 105 Le taux facial désigne le taux de cotisations sociales avant prise en compte des dispositifs d’exonération de cotisations employeurs.
 
 <!-- p. 49 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
 49
 
-###### Tableau n° 8 : taux de cotisations d’assurance retraite dans le secteur privé dans les principaux pays européens comparables (en % du salaire) en 2022
-
 <!-- tableau id=p049-t151 pages=49 -->
-Tableau n° 8 : taux de cotisations d’assurance retraite dans le secteur privé dans les principaux pays européens comparables (en % du salaire) en 2022
+- **Titre** : Tableau n° 8 : taux de cotisations d’assurance retraite dans le secteur privé dans les principaux pays européens comparables (en % du salaire) en 2022
 
 |  | Part salarié | Part employeur | Taux global | Plafond (en €) | Taux global sur la partie des revenus supérieurs au plafond |
 | --- | --- | --- | --- | --- | --- |
@@ -977,9 +914,9 @@ Tableau n° 8 : taux de cotisations d’assurance retraite dans le secteur priv�
 | Italie (taux équivalent) |  |  |  | 119 650 € |  |
 | › | 9,01 % | 23,33 % | 32,34 % |  | 0 |
 | › |  |  |  | 111 |  |
-<!-- /tableau -->
 
-Sources : OCDE et Ageing report 2024 Note : Les taux affichés dans ce tableau sont obtenus en déduisant de ce taux de cotisation global la part représentative des dépenses d’invalidité : soit 5,8 % du total en Allemagne, 11,8 % en Espagne et 2 % en Italie. Le taux affiché pour la France n’est pas retraité, l’invalidité n’étant pas financée par les cotisations retraite (sauf pour les fonctionnaires de l’État, dont les pensions ne sont pas financées par les cotisations retraite de droit commun) : il s’agit de la somme des cotisations salariales et patronales au régime général et aux régimes complémentaires Agirc-Arrco.
+- **Source** : OCDE et Ageing report 2024 Note : Les taux affichés dans ce tableau sont obtenus en déduisant de ce taux de cotisation global la part représentative des dépenses d’invalidité : soit 5,8 % du total en Allemagne, 11,8 % en Espagne et 2 % en Italie. Le taux affiché pour la France n’est pas retraité, l’invalidité n’étant pas financée par les cotisations retraite (sauf pour les fonctionnaires de l’État, dont les pensions ne sont pas financées par les cotisations retraite de droit commun) : il s’agit de la somme des cotisations salariales et patronales au régime général et aux régimes complémentaires Agirc-Arrco.
+<!-- /tableau -->
 
 Ce taux facial élevé des cotisations d’assurance retraite en France est minoré en pratique par l’ampleur des allégements des cotisations sociales employeurs, ciblés sur les bas salaires. Ceux-ci permettent de limiter l’impact négatif des cotisations sociales sur l’emploi. La littérature économique conclut en effet que la demande de travail par les entreprises est la plus sensible au coût du travail à proximité du salaire minimum112.
 
@@ -989,7 +926,6 @@ Ces allègements, qui ont été progressivement augmentés en France depuis le d
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le coût de ces allégements pour l’ensemble des cotisations patronales est estimé à 75 Md€ en 2023, ce qui représente environ 2,8 points de PIB dont la charge a été transférée à l’État qui en finance la compensation à la sécurité sociale par d’autres ressources, notamment fiscales et budgétaires114. La baisse des cotisations sociales patronales spécifiquement retraite permise par le dispositif d’allégement général est chiffré à 20,4 Md€ pour le système de retraites, dont 13,2 Md€ pour le régime général et 7,2 Md€ pour les régimes complémentaires115. Sans ces allégements, le poids des cotisations sociales affectées au système de retraites en France serait supérieur de 0,86 point de PIB, et atteindrait près de 10,35 points de PIB.
 
@@ -1002,7 +938,6 @@ Au total, il résulte de la combinaison de taux de cotisations élevés, des dis
 [^113]: 113 La France est l’un des trois pays de la zone euro (avec le Portugal et la Slovénie) dans lequel le salaire minimum représente plus de 60 % du salaire médian (données OCDE pour 2023). 114 Sur la base des travaux conduits par A. Bozio et E. Wasmer, la loi de financement de la sécurité sociale pour 2025 a prévu une réforme de ces allègements qui s’échelonnera sur deux ans et impliquera une baisse des allégements de 1,6 Md€ en 2025 (contre 4 Md€ par an dans le projet initial du gouvernement). En 2026, les trois dispositifs d’allègement de cotisations patronales existants seraient fusionnés en une seule réduction dégressive, qui diminuerait le taux maximal d’exonération au niveau du Smic et s’appliquerait aux rémunérations inférieures à trois fois le Smic. 115 Voir annexe 4 du PLFSS pour 2025 116 Voir Bozio A., Wasmer E., Les politiques d'exonérations de cotisations sociales : une inflexion nécessaire, rapport au Premier ministre, octobre 2024. Les secteurs industriels ou les services aux entreprises (activités juridiques, comptables, d’ingénierie et architecture, activités informatiques, recherche et développement), dans lesquels les rémunérations sont en moyenne plus élevées, ont des taux d’exonération moindres, inférieurs à 10 %, contre plus de 20 % dans la restauration, par exemple. 117 60 % des salariés français sont rémunérés en dessous de 1,6 Smic en 2022, contre 46,3 % en 1994.
 
 <!-- p. 51 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -1022,7 +957,6 @@ Ce niveau de prélèvement sur l’emploi qualifié traduit le choix d’une soc
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette structure de financement, en réduisant le salaire net versé et en augmentant le coût du travail pour les activités à haute valeur ajoutée (industries de pointe, R&D, finance…) pourrait avoir pour effet à moyen-long terme de limiter la montée en gamme du système productif et nuire à la compétitivité hors-coût de l’économie française. C’est pour éviter cet effet que l’Italie a choisi en 1995 de ne pas prélever de cotisations sociales au-delà d’un niveau de salaire équivalent à trois plafonds annuels de sécurité sociale français. Cependant, à la différence des pays anglo-saxons, il n’existe quasiment aucune étude sur le cas français permettant de confirmer l’existence de cet effet122.
 
@@ -1035,7 +969,6 @@ En France, l’épargne retraite est nettement moins développée : elle concern
 [^122]: 122 Pour des développements détaillés, notamment des travaux anglo-saxons sur le sujet, cf. Bozio A., Wasmer E., Chapitre 2 – Ce que l’on sait et ce que l’on ne sait pas : analyse économique et évaluation de politiques publiques in Bozio A., Wasmer E., Les politiques d'exonérations de cotisations sociales : une inflexion nécessaire, rapport au Premier ministre, octobre 2024 123 Ces fonds gèrent un actif total d’environ 500 Md€. 124 Au niveau du plafond de la sécurité sociale français (41 136 € en 2022), l’écart de taux de cotisations retraite de 10,18 points existant entre les deux pays se traduit par un écart annuel d’environ 4 200 € de cotisations. Cet écart s’annulerait pour un salarié allemand ayant un salaire moyen français (équivalent au niveau du plafond annuel de la sécurité sociale français) et qui cotiserait au maximum possible au régime de retraite par capitalisation de son entreprise. En revanche, un écart croissant réapparaît pour les salaires supérieurs à ce niveau. 125 Cour des comptes, L’épargne retraite, Évaluation de politiques publiques, novembre 2024
 
 <!-- p. 53 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES SINGULARITÉS DU SYSTÈME DE RETRAITES ET LEUR EFFET SUR L’EMPLOI ET LA COMPÉTITIVITÉ
 
@@ -1050,7 +983,6 @@ Les cotisations sociales présentent, en France, un profil atypique. Trois déce
 [^126]: 126 Cour des comptes, Les fins de carrière : un risque de précarité pour les seniors exclus du marché du travail, un coût croissant pour la solidarité, Référé au Premier ministre, 2019 127 Antoine Bozio et Etienne Wasmer, 2024
 
 <!-- p. 55 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1072,7 +1004,6 @@ La présente partie propose une analyse des effets attendus sur l’emploi et la
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les modalités de pilotage des systèmes de retraites en Europe
 
@@ -1099,7 +1030,6 @@ En France, la réforme des retraites de 2003 ambitionnait de maintenir constant 
 [^128]: 128 Une commission de garantie des retraites avait été créée par la loi du 21 août 2003 portant réforme des retraites qui rendait des avis sur les évolutions nécessaires des durées d'assurances et de services rendus, compte tenu de l'allongement de l'espérance de vie. La réforme de 2010 a ensuite confié ce rôle au COR qui a rendu un avis technique chaque année de 2011 à 2013. Cette procédure a été supprimée par la réforme de 2014.
 
 <!-- p. 57 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1119,7 +1049,6 @@ Comme exposé précédemment, le système de retraites est financé aux deux-tie
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Schématiquement, une hausse des cotisations sociales de l’employeur augmente l’écart entre le coût du travail pour l’employeur et le salaire net après impôt sur le revenu perçu par le salarié. L’augmentation du coût du travail induite a, à court terme, un impact négatif sur l’emploi et sur la compétitivité. Elle se répercute également en partie à la hausse sur les coûts de production et sur les prix à la consommation. Dans un second temps, les négociations salariales intègrent la hausse des prix à la consommation, ce qui conduit à une hausse des salaires, laquelle amplifie et alimente la hausse initiale des coûts et de prix de production. On parle alors de boucle prix-salaires133 qui augmente l’effet négatif sur l’emploi et la compétitivité. Ces effets s’atténuent progressivement. En effet, l’augmentation du chômage tempérant progressivement les demandes de hausses de salaires, la boucle prix-salaires est interrompue, ce qui évite l’apparition d’une spirale inflationniste, mais conduit à une perte de pouvoir d’achat des salariés et donc à une baisse de la consommation.
 
@@ -1130,7 +1059,6 @@ Les nombreuses évaluations empiriques menées sur les politiques d’allègemen
 [^133]: 133 La boucle prix-salaires désigne le mécanisme auto-entretenu par lequel une hausse initiale des prix dégrade le pouvoir d’achat des salaires et incite les salariés à demander des augmentations lors des négociations annuelles, augmentations qui accroissent les coûts de production des entreprises qui les répercutent dans leurs prix de vente, ce qui dégrade encore le pouvoir d’achat des salariés et suscite de nouvelles négociations etc. 134 Cf. notamment : Crépon B., Desplatz R. (2001), Une nouvelle évaluation des effets des allégements de charges sociales sur les bas salaires suivi de commentaires de Yannick L'Horty et Guy Lacroix, Economie et statistique, 348(1), 3-34 ; Jamet S. (2005) « De l'impact sectoriel à l'effet macro-économique des allégements de cotisations sociales », Revue française d'économie, volume 19, n°3, 2005. pp. 57-90 ; Gafsi I., L'Horty Y., Mihoubi F. (2005), « Réformer les exonérations de cotisations sociales sur les bas salaires », Revue française d'économie, volume 19, n°3, 2005. pp. 91-116 ; Cahuc P., Carcillo S. (2012), « Les conséquences des allégements généraux de cotisations patronales sur les bas salaires », Revue française d’économie, 122(2), 19-61 ; Bunel M., Emond C., L’Horty Y. (2012), « Évaluer les réformes des exonérations générales de cotisations sociales », Revue de l'OFCE, 126(7), 57-103 ; Cottet S. (2024), “Payroll tax reductions for minimum wage workers: Relative labor cost or cash windfall effects?”, CESIfo working paper No. 11076, Munich.
 
 <!-- p. 59 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1154,7 +1082,6 @@ D’après le modèle Mésange, une hausse permanente de 1 point des cotisations
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les mécanismes économiques à l’œuvre dans l’hypothèse alternative d’une hausse équivalente des cotisations sociales salariales présentent une certaine forme de symétrie dans le cadre du modèle Mésange. À court terme, cette hausse dégraderait le revenu net des salariés (baisse de 1,25 % du salaire net) et pèserait donc sur la consommation des ménages. Au bout de deux ans, la consommation serait inférieure de 0,35 point et l’activité économique serait inférieure de 0,15 point. Dans ce contexte de moindre demande, l’emploi diminuerait (- 32 000 postes), alors que les prix et les exportations seraient quasiment inchangés.
 
@@ -1163,7 +1090,6 @@ Les négociations salariales permettraient toutefois aux salariés de récupére
 [^138]: 138 Les effets sur le coût du travail d’une hausse de cotisations sociales peuvent être toutefois atténués si les salariés perçoivent que cette hausse est associée à des droits plus importants (existence d’un lien contributif conduisant à une hausse du salaire différé). En effet, dans ce cas, le salaire brut peut s’ajuster à la baisse, comme le montre « Does Tax-Benefit Linkage Matter for the Incidence of Payroll Taxes? », A. Bozio, T. Breda, J. Grenet, A .Guillouzouic, PSE Working Paper 2024.
 
 <!-- p. 61 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1179,7 +1105,6 @@ Les écarts avec le modèle Mésange proviennent d’hypothèses différentes su
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces écarts de fonctionnement des modèles montrent à quel point ils sont sensibles à certaines hypothèses, notamment sur le fonctionnement du marché du travail : leurs résultats doivent donc être considérés avec prudence.
 
@@ -1196,7 +1121,6 @@ Les mécanismes de la CSG sur les salaires sont identiques à ceux d’une hauss
 [^139]: 139 Cette hypothèse peut être critiquée car le modèle Mésange ne modélise par exemple pas de possible impact macroéconomique de la fiscalité du capital, qui pourrait notamment affecter la dynamique de l’investissement.
 
 <!-- p. 63 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1214,7 +1138,6 @@ Dans son rapport de février 2025, la Cour avait examiné deux leviers qui perme
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Un départ postérieur à l’âge d’ouverture des droits pour les plus modestes et les plus aisés
 
@@ -1241,7 +1164,6 @@ L’âge désiré de départ à la retraite était il y a dix ans142 globalement
 140 Source : Drees, Les retraités et les retraites, fiche 17, 2024. https://drees.solidarites-sante.gouv.fr/sites/default/files/2024-10/RR24.pdf 141 Patrick Aubert, 2022. 142 Eurofound, Extending working life: What do workers want ?, 2017, ef1732.pdf
 
 <!-- p. 65 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1263,7 +1185,6 @@ Note : les retraités sont classés par vingtile de pension croissant, de ceux �
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, parmi les personnes parties à la retraite entre 2018 et 2020, alors que 89 % des cadres qui prennent leur retraite à 65 ans ou plus sont en emploi l’année qui précède leur retraite, ce n’est le cas que de 25 % des employés qualifiés et de 35 % des ouvriers non qualifiés.
 
@@ -1282,7 +1203,6 @@ Lecture : En moyenne dans l’ensemble de la population, la durée passée en em
 [^147]: 147 Patrick Aubert, 2022.
 
 <!-- p. 67 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1302,7 +1222,6 @@ Dès lors, les personnes ayant le plus de difficultés de santé ont été celle
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 3 - Après 55 ans, les femmes également plus fréquemment ni en emploi, ni en retraite
 
@@ -1317,7 +1236,6 @@ Cette augmentation du taux d’activité à cet âge a eu pour principale consé
 [^152]: 152 Patrick Aubert, « Les personnes ayant des incapacités quittent le marché du travail plus jeunes mais liquident leur retraite plus tard », Drees 2020. https://www.drees.solidarites-sante.gouv.fr/sites/default/files/er1143.pdf 153 Éliette Castelain, 2023. 154 36 % des femmes âgées entre 55 et 61 ans qui ne sont ni en emploi, ni à la retraite, ni au chômage, ni inactives pour une raison de santé, indiquent souhaiter « rester au foyer », contre 6 % des hommes de cette classe d’âge. Elles sont 17 % à citer les contraintes personnelles ou familiales comme principale raison de non emploi, contre 11 % des hommes. Source : Éliette Castelain, Aurélie Delaporte, Nathan Rémila, « La situation des seniors sur le marché du travail en 2023 », Insee, 2024. https://www.insee.fr/fr/statistiques/7767123?sommaire=7767424#onglet-2 155 Haut Conseil de la famille, de l’enfance et de l’âge, L’implication des femmes seniors dans l’aide à un proche en situation de handicap ou de perte d’autonomie et dans l’aide grand parentale, 2019 156 Cet effet est encore plus marqué pour les femmes qui étaient déjà actives à 55 ans (+27 points, contre + 22 points pour l’ensemble des femmes).
 
 <!-- p. 69 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1339,7 +1257,6 @@ Si la progression salariale avant 55 ans est une tendance commune à de nombreux
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 20 : estimation des salaires annuels bruts des hommes en fonction de l'âge et de la classe sociale
 
@@ -1350,7 +1267,6 @@ Cette progression des salaires en France après 55 ans pose la question de la pr
 [^159]: 159 Leonie Westhoff, Erzsébet Bukodi, John H. Goldthorpe, « Research in Social Stratification and Mobility », Research in Social Stratification and Mobility, 2022. https://doi.org/10.1016/j.rssm.2022.100726
 
 <!-- p. 71 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1370,7 +1286,6 @@ En France, les pensions sont revalorisées en fonction de l’inflation164 depui
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Un très faible impact négatif sur l’emploi d’une sous-indexation des pensions par rapport à l’inflation
 
@@ -1387,7 +1302,6 @@ Si l’on prend en compte les enjeux d’équité, on notera qu’en France, la 
 [^166]: 166 Salaires moyens par tête dans les branches marchandes non agricoles, note de conjoncture de l’Insee 18.03.2025. 167 La propension marginale à consommer désigne la part consommée d’une unité de revenu supplémentaire. 168 Revenu disponible brut entamé de la consommation des ménages, rapporté au revenu disponible brut. 169 Il n’est en effet pas possible de croiser les données d’âge, de catégorie socio-professionnelle et de revenus disponibles. 170 Qu’il soit égal à la moyenne de l’ensemble de la population, c’est-à-dire 17% ou plus élevé (25 %). 171 Parmi les 10 % des ménages les moins aisés, 15 % sont retraités (individu de référence du ménage) alors que ces derniers représentent 24 % de la population totale (Insee, Les revenus et le patrimoine des ménages, édition 2024).
 
 <!-- p. 73 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1407,7 +1321,6 @@ Cependant, une valorisation des pensions de retraite sur les salaires peut entra
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Tel est en particulier le choix qui a été fait par l’Allemagne avec une indexation sur les salaires moyens, nets des cotisations retraites, ajustée par un facteur de soutenabilité (Nachhalitgkeitsfaktor). Celui-ci permet de tenir compte de l’évolution de la démographie : lorsque le nombre de retraités par rapport aux cotisants augmente, le taux d’indexation diminue178. Par ailleurs, dans la plupart des pays qui ont opté pour cette solution, des mécanismes ont été mis en place qui interdisent de diminuer les pensions sur une année donnée. Ainsi, en Allemagne, la clause de protection (Schutzklausel) prévoit que, si l’application du coefficient correcteur de soutenabilité implique une baisse des pensions, celle-ci est lissée par une moindre revalorisation les années suivantes.
 
@@ -1416,7 +1329,6 @@ Enfin, une indexation des pensions tenant compte de l’évolution des salaires 
 [^178]: 178 Il est calculé en rapportant le nombre de retraités « équivalent moyen » au nombre de cotisants « équivalent moyen » qui tient compte des durées de cotisations et de travail. Par ailleurs, seuls 25% des changements annuels du ratio sont intégrés à la formule. Au total, le facteur de soutenabilité s’exprime de la façon suivante : Facteur de soutenabilité de l’année n = 1 + 25 % x (1 – (ratio de dépendance standardisé de l’année n-1)/(ratio de dépendance standardisé de l’année n-2) )
 
 <!-- p. 75 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES EFFETS SUR L’EMPLOI ET LA COMPÉTITIVITÉ DES PRINCIPAUX LEVIERS DE RÉFORME
 
@@ -1429,7 +1341,6 @@ Les principaux leviers qui peuvent être mobilisés pour modifier les paramètre
 L’indexation automatique des pensions de retraite sur l’inflation a fait l’objet de débats récents. En cas de chocs économiques, et notamment d’un choc d’inflation importée, elle conduit en effet à ajuster à la hausse plus rapidement les pensions de retraites que les salaires. Une indexation sur les salaires – qui pourrait être modulée en fonction de l’évolution du rapport cotisants/retraités, comme c’est le cas dans d’autres pays européens – présenterait l’avantage de faciliter le pilotage du système de retraites, en rendant le solde du système moins dépendant de la croissance. Cette modalité d’indexation permettrait de mieux lier les évolutions pour les retraités et les actifs en cas d’aléa économique et faciliterait, une fois atteint l’équilibre du système de retraites, son maintien.
 
 <!-- p. 77 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Conclusion
 
@@ -1446,7 +1357,6 @@ Par ailleurs, cette progression du taux d’emploi des seniors, notamment après
 Compte tenu des évolutions démographiques à venir et pour tenir compte des enjeux d’équité, plusieurs pays ont introduit des mécanismes dans la gestion de leurs systèmes de retraites pour que le niveau des cotisations, celui des pensions et l’âge de départ à la retraite soient, le cas échéant, ajustés en fonction de l’évolution de plusieurs indicateurs démographiques ou économiques. Ces mécanismes, comparables à celui mis en place par les partenaires sociaux pour l’évolution des retraites complémentaires (Agirc-Arrco), doivent permettre des adaptations prévisibles, progressives et concertées des systèmes de retraites aux évolutions démographiques et aux circonstances économiques, notamment lorsque celles-ci sont défavorables.
 
 <!-- p. 79 -->
-<!-- pied-page: Impacts du système de retraites sur la compétitivité et l’emploi - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations et définitions
 

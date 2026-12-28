@@ -43,7 +43,6 @@ Source : FNA. Données brutes. Champ : allocations et aides de l'assurance chôm
 
 <!-- p. 2 -->
 <!-- entete-page: LES DÉPENSES D'INDEMNISATION CHÔMAGE AU 2E TRIMESTRE 2026 Novembre 2026 -->
-<!-- pied-page: 2/2 -->
 
 La répartition par motif de fin de contrat illustre comment les parcours préalables des allocataires se reflètent dans les dépenses d’indemnisation. Le versement d’allocations après un licenciement pour motif personnel représente 25 % des dépenses au 2e trimestre 2026. Les dépenses d’indemnisation relatives à des ruptures conventionnelles représentent 24 % de l’ensemble. Cette répartition des dépenses selon les motifs de fin de contrat n’est pas figée : par exemple, après leur mise en place en 2008, les ruptures conventionnelles ont représenté une part croissante des dépenses1. Les nouvelles règles mises en place le du 1er septembre 2026 devraient entraîner une baisse de ces dépenses2.
 

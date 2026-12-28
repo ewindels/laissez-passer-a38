@@ -141,17 +141,15 @@ Le coût des dépenses fiscales de l’année 2022 a ainsi été chiffré à deu
 
 Les 465 dispositions fiscales dérogatoires recensées dans l’annexe au PLF pour 2023 induisent une diminution des recettes fiscales de l’État dont le coût est chiffré à 94,2 Md€ en 2022. Ce coût constitue encore une évaluation dans le PLF pour 2023 et fera l’objet d’un chiffrage définitif dans l’annexe au PLF pour 2024.
 
-###### Tableau n° 1 : évaluation du coût des dépenses fiscales pour l’année 2022 (Md€)
-
 <!-- tableau id=p009-t486 pages=9 -->
-Tableau n° 1 :  évaluation du coût des dépenses fiscales pour l’année 2022 (Md€)
+- **Titre** : Tableau n° 1 :  évaluation du coût des dépenses fiscales pour l’année 2022 (Md€)
 
 |  | Évaluation du PLF 2022 | Évaluation révisée du PLF 2023 pour 2022 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 91,4 | 94,2 | \+2,8 |
-<!-- /tableau -->
 
-Source : annexes Voies et moyens (tome II) des PLF pour 2022 et 2023
+- **Source** : annexes Voies et moyens (tome II) des PLF pour 2022 et 2023
+<!-- /tableau -->
 
 [^1]: 1 À l’exception de celles jugées non chiffrables.
 
@@ -178,19 +176,17 @@ Entre 2013 et 2022 (estimation PLF pour 2023), le montant des dépenses fiscales
 
 Le coût estimé des dépenses fiscales s’établit à 3,6 % du PIB en 2022, le montant des dépenses fiscales en pourcentage des recettes fiscales nettes (RFN) s’établissant à 29,1 %, soit le ratio le plus bas atteint depuis 2014. La baisse de plus de sept points de ce ratio entre 2020 et 2022 s’explique essentiellement par la forte hausse des recettes fiscales, les dépenses fiscales augmentant sur un rythme moindre.
 
-###### Tableau n° 2 : coût des dépenses fiscales depuis 2013
-
 <!-- tableau id=p011-t605 pages=11 -->
-Tableau n° 2 :  coût des dépenses fiscales depuis 2013
+- **Titre** : Tableau n° 2 :  coût des dépenses fiscales depuis 2013
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,1 | 78,3 | 85,1 | 87,6 | 93,4 | 99,0 | 99,9 | 92,7 | 89,6 | 94,2 |
 | Coût (% PIB) | 3,4 | 3,6 | 3,9 | 3,9 | 4,1 | 4,2 | 4,1 | 4,0 | 3,6 | 3,6 |
 | Coût (% RFN) | 25,4 | 28,6 | 30,4 | 30,8 | 31,6 | 33,5 | 35,5 | 36,2 | 30,3 | 29,1 |
-<!-- /tableau -->
 
-Source : PIB courant, PLF pour 2014 à 2023 * estimation PLF pour 2023 – RFN : Recettes fiscales nettes
+- **Source** : PIB courant, PLF pour 2014 à 2023 * estimation PLF pour 2023 – RFN : Recettes fiscales nettes
+<!-- /tableau -->
 
 [^2]: 2 Chiffrage sur la base de l’indice annuel des prix à la consommation publié par l’Insee en janvier 2023.
 
@@ -261,18 +257,16 @@ Après une relative stabilité en 2014 et 2015, le coût des dépenses fiscales 
 
 Hors CICE, les dépenses fiscales ont progressé de 16,1 Md€ depuis 20145, soit 22,5 % en valeur nominale sur la période.
 
-###### Tableau n° 3 : progression des dépenses fiscales hors CICE
-
 <!-- tableau id=p013-t578 pages=13 -->
-Tableau n° 3 :  progression des dépenses fiscales hors CICE
+- **Titre** : Tableau n° 3 :  progression des dépenses fiscales hors CICE
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 * |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant hors CICE (Md€) | 71,9 | 72,7 | 74,7 | 77,7 | 79,6 | 80,7 | 84,1 | 82,7 | 88,0 |
 | Variation (%) | -0,26 | 1,09 | 2,81 | 4,02 | 2,37 | 1,42 | 4,21 | -1,69 | 6,51 |
-<!-- /tableau -->
 
-Source : PLF 2015 à 2023, retraitement Cour des comptes * estimation PLF pour 2023
+- **Source** : PLF 2015 à 2023, retraitement Cour des comptes * estimation PLF pour 2023
+<!-- /tableau -->
 
 [^5]: 5 Cette variation ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre.
 
@@ -338,17 +332,15 @@ recettes fiscales d’impôt sur les sociétés qui auraient été perçues en l
 
 Le PLF pour 2022 estimait à 91,4 Md€ le coût total des dépenses fiscales en 2022. Dans le PLF pour 2023, ces dépenses sont réévaluées à 94,2 Md€, soit une hausse de 2,8 Md€.
 
-###### Tableau n° 4 : évaluation du coût des dépenses fiscales pour l’année 2022 (Md€)
-
 <!-- tableau id=p016-t286 pages=16 -->
-Tableau n° 4 :  évaluation du coût des dépenses fiscales pour l’année 2022 (Md€)
+- **Titre** : Tableau n° 4 :  évaluation du coût des dépenses fiscales pour l’année 2022 (Md€)
 
 |  | Évaluation du PLF 2022 | Évaluation révisée du PLF 2023 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 91,4 | 94,2 | \+2,8 |
-<!-- /tableau -->
 
-Source : PLF pour 2022 et 2023
+- **Source** : PLF pour 2022 et 2023
+<!-- /tableau -->
 
 À l’exception de l’année 2020, depuis le début de la LPFP 2018-2022, le chiffrage du coût des dépenses fiscales en année n s’est révélé inférieur, en moyenne de 2,3 Md€ à périmètre courant, comparé au chiffrage en année n + 1. Par ailleurs, à l’exception de l’année 2018, le chiffrage définitif en n+2 s’est toujours révélé supérieur à l’estimation initiale.
 
@@ -364,10 +356,8 @@ LE COÛT DES DÉPENSES FISCALES AUGMENTE À NOUVEAU EN 2022, APRÈS DEUX ANNÉES
 
 17
 
-###### Tableau n° 5 : le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2018, 2019, 2020, 2021, 2022 et 2023
-
 <!-- tableau id=p017-t152 pages=17 -->
-Tableau n° 5 :  le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2018, 2019, 2020, 2021, 2022 et 2023
+- **Titre** : Tableau n° 5 :  le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2018, 2019, 2020, 2021, 2022 et 2023
 
 | En Md€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -377,9 +367,9 @@ Tableau n° 5 :  le chiffrage du coût des dépenses fiscales d’un PLF à l’
 | révision PLF N+2 par rapport à PLF N+1 | -1,2 | \+0,5 | \+ 3,6 | -0,7 | n.c. | n.c. |
 | écart total d’estimation par rapport au PLF N | -0,8 | \+1,7 | \+2,7 | \+3,7 | n.c. | n.c. |
 | chiffrage final | 99,0 | 99,9 | 92,7 | 89,6 | n.c. | n.c. |
-<!-- /tableau -->
 
-Source : PLF pour 2018, 2019, 2020, 2021, 2022 et 2023
+- **Source** : PLF pour 2018, 2019, 2020, 2021, 2022 et 2023
+<!-- /tableau -->
 
 Depuis l’exercice 2018, des modifications de périmètre liées à des classements ou déclassements de taux réduits de TVA ont joué un rôle majeur dans l’évolution du coût des dépenses fiscales (cf. annexe 2).
 
@@ -443,18 +433,16 @@ Le nombre de dépenses fiscales ayant eu un impact budgétaire13 en exécution 2
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 6 : évolution du nombre de dépenses fiscales recensées en PLF
-
 <!-- tableau id=p020-t172 pages=20 -->
-Tableau n° 6 :  évolution du nombre de dépenses fiscales recensées en PLF
+- **Titre** : Tableau n° 6 :  évolution du nombre de dépenses fiscales recensées en PLF
 
 |  | PLF | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de dépenses fiscales |  | 449 | 451 | 457 | 474 | 468 | 475 | 471 | 465 |
 | dont ayant un impact budgétaire (N-2) |  | 438 | 449 | 450 | 441 | 433 | 428 | 418 | 423 |
-<!-- /tableau -->
 
-Source : DLF
+- **Source** : DLF
+<!-- /tableau -->
 
 Le coût des dépenses fiscales est particulièrement concentré : les 15 premiers dispositifs représentent 56,3 % du total estimé pour 2022, soit 53,1 Md€ selon le chiffrage du PLF pour 2023. Le poids des 15 premières dépenses fiscales est supérieur de 4,9 Md€ à son niveau de 2021.
 
@@ -464,18 +452,16 @@ LE COÛT DES DÉPENSES FISCALES AUGMENTE À NOUVEAU EN 2022, APRÈS DEUX ANNÉES
 
 21
 
-###### Tableau n° 7 : les 15 principales dépenses fiscales en 2022 (M€)
-
 <!-- tableau id=p021-t133 pages=21 -->
-Tableau n° 7 :  les 15 principales dépenses fiscales en 2022 (M€)
+- **Titre** : Tableau n° 7 :  les 15 principales dépenses fiscales en 2022 (M€)
 
 | N° DF 200302 210324 110246 120401 730213 730221 320119 710103 › 220107 120108 730223 120202 110201 120146 | Impôt IR/IS IR/IS IR IR TVA TVA IS TVA › IR et IS IR TVA IR IR IR | Dispositif CIR CICE Crédit d'impôt pour l'emploi d'un salarié à domicile […] Abattement de 10 % sur les pensions et retraites Taux de 10 % pour les travaux d’amélioration, de transformation, d’aménagement et d’entretien […] Taux de 10 % pour la restauration commerciale Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires Niveau des taux en Guadeloupe, en Martinique et à la Réunion › Exonération des aides versées par le fonds de solidarité d’impôt sur le revenu, d’impôt sur les sociétés et de toutes les contributions et cotisations sociales Exonération des sommes versées au titre de la participation, de l'intéressement […] aux plans d'épargne salariale et aux PERCO Taux de 5,5% pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans Exonération des prestations familiales et de l'allocation aux adultes handicapés Réduction d'impôt au titre des dons Exonération […] des heures supplémentaires et complémentaires | PLF 2022 7 430 6 423 4 850 4 187 3 720 3 424 52 3 150 › 2 600 2 350 1 460 2 045 1600 1667 | PLF 2023 7 031 6 183 5 730 4 420 4 330 3 984 3 810 3 350 › 3 300 2 060 1 910 1 820 1745 1 707 | Écart -399 -240 880 233 610 560 3 758 200 › 700 -290 450 -225 145 40 |
 | --- | --- | --- | --- | --- | --- |
 | 130201 | IR | Déduction des revenus fonciers des dépenses de réparations et d'amélioration | 1 700 | 1 700 | 0 |
 | Total (en M€) |  |  | 46 658 | 53 080 | 6 422 |
-<!-- /tableau -->
 
-Source : PLF pour 2023
+- **Source** : PLF pour 2023
+<!-- /tableau -->
 
 En 2022, 24 dépenses fiscales14 sur les 465 recensées étaient d’un montant supérieur ou égal à 1 Md€ (ce chiffre était de 27 en 2021 et 26 en 2020). Le coût global de ces mesures est chiffré à 64,5 Md€ en 2022 dans le PLF pour 2023.
 
@@ -550,10 +536,8 @@ crédit impôt recherche (CIR) rattaché au programme budgétaire 172-Recherches
 
 Plusieurs missions connaissent sur longue période une augmentation continue. Ainsi, pour la mission Sport, jeunesse et vie associative, le coût total des dépenses fiscales s’élevait à 1,5 Md€ en 2009 et est estimé à 3,4 Md€ en 2022, soit une hausse de 134 %.
 
-###### Tableau n° 8 : coût total des dépenses fiscales pour les principales missions en 2022 (PLF pour 2023)
-
 <!-- tableau id=p023-t314 pages=23 -->
-Tableau n° 8 :  coût total des dépenses fiscales pour les principales missions en 2022 (PLF pour 2023)
+- **Titre** : Tableau n° 8 :  coût total des dépenses fiscales pour les principales missions en 2022 (PLF pour 2023)
 
 | Mission budgétaire | Coût (Md€) | Nombre | % Total |
 | --- | --- | --- | --- |
@@ -569,9 +553,9 @@ Tableau n° 8 :  coût total des dépenses fiscales pour les principales mission
 | Agriculture, alimentation, forêt et affaires rurales | 2,4 | 32 | 2,6% |
 | Santé | 1,1 | 9 | 1,1% |
 | Total des dépenses fiscales | 94,2 |  |  |
-<!-- /tableau -->
 
-Source : PLF pour 2023, DLF
+- **Source** : PLF pour 2023, DLF
+<!-- /tableau -->
 
 #### B - Un niveau élevé de dépenses fiscales qui réduit le rendement des impôts
 
@@ -612,10 +596,8 @@ Source : PLF pour 2023, retraitement Cour des comptes
 
 La concentration des dépenses fiscales sur certains impôts affecte fortement le rendement de ces derniers. Ainsi, le montant des dispositifs associés au seul impôt sur le revenu est équivalent à plus de 40 % du rendement net de cet impôt. De même, en l’absence de dépenses fiscales, le rendement de la TICPE pour l’État serait supérieur de plus d’un tiers à son niveau actuel.
 
-###### Tableau n° 9 : poids des dépenses fiscales par rapport au rendement net des différents impôts (2022)
-
 <!-- tableau id=p024-t497 pages=24 -->
-Tableau n° 9 :  poids des dépenses fiscales par rapport au rendement net des différents impôts (2022)
+- **Titre** : Tableau n° 9 :  poids des dépenses fiscales par rapport au rendement net des différents impôts (2022)
 
 |  | Impôt net (Md€) | Dépenses fiscales (Md€) | En % du rendement de l'impôt |
 | --- | --- | --- | --- |
@@ -625,9 +607,9 @@ Tableau n° 9 :  poids des dépenses fiscales par rapport au rendement net des d
 | TVA | 102,1 | 20,516 | 20,1% |
 | TICPE | 18,0 | 6,6 | 36,8% |
 | Autres | 49,3 | 2,3 | 4,7% |
-<!-- /tableau -->
 
-Source : PLF pour 2023 * Il existe de nombreuses dépenses affectant conjointement les recettes d’IR et d’IS. Le coût de l’ensemble des dépenses fiscales associées à l’IR et à l’IS excède par conséquent la somme des coûts des dépenses pesant sur l’IR seul et sur l’IS seul.
+- **Source** : PLF pour 2023 * Il existe de nombreuses dépenses affectant conjointement les recettes d’IR et d’IS. Le coût de l’ensemble des dépenses fiscales associées à l’IR et à l’IS excède par conséquent la somme des coûts des dépenses pesant sur l’IR seul et sur l’IS seul.
+<!-- /tableau -->
 
 [^16]: 16 Le rapport du CPO publié en février 2023 estime que l’ensemble des taux réduits de TVA, qui ne sont pas tous comptabilisés comme des dépenses fiscales, ampute les recettes fiscales à hauteur de 47 Md€.
 
@@ -703,19 +685,17 @@ Les recettes fiscales nettes s’élevant à 296 Md€, le rapport au titre de 2
 
 Au titre de l’année 2022, le coût des dépenses fiscales étant évalué à 94,2 Md€ et celui des recettes nettes fiscales nettes à 323,3 Md€, le rapport entre le coût de dépense fiscales et la somme des recettes fiscales nettes et des dépenses fiscales serait également de 22,6 %, ce qui respecte le plafond fixé dans la LPFP comme les années précédentes depuis 2018.
 
-###### Tableau n° 10 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
-
 <!-- tableau id=p028-t484 pages=28 -->
-Tableau n° 10 :  évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
+- **Titre** : Tableau n° 10 :  évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Plafond (%) | 28% | 28% | 27% | 26% | 25% |
 | Coût (%) | 25,1% | 26,2% | 26,6% | 23,2% | 22,6% |
 | Coût (Md€) | 99 | 99,9 | 92,7 | 89,6 | 94,2 |
-<!-- /tableau -->
 
-Source : PLF 2018 à 2023, retraitement Cour des comptes
+- **Source** : PLF 2018 à 2023, retraitement Cour des comptes
+<!-- /tableau -->
 
 [^18]: 18 Article 19 : I. Le montant annuel des dépenses fiscales ne peut excéder 80,6 milliards d'euros en 2015, 81,8 milliards d'euros en 2016 et 86 milliards d'euros en 2017. En vue de l'appréciation du respect de cette orientation pluriannuelle, le calcul de la variation de ce montant d'une année sur l'autre comprend exclusivement l'incidence de la croissance spontanée et des créations, modifications et suppressions des dépenses mentionnées au premier alinéa du présent I. 19 Le tome I du Voies et Moyens annexé au PLF définit ainsi la prévision des recettes fiscales nettes : elle « consiste à définir le comportement de l’assiette de l’impôt au regard des indicateurs macroéconomiques pertinents, à calculer les droits qui en découlent (barèmes, taux) en tenant compte de la législation fiscale et enfin à reproduire la mécanique du recouvrement (taux de recouvrement courant, éventuels effets de bord entre exercices, etc.) ». Les recettes fiscales nettes comprennent : l’impôt net sur le revenu, l’impôt net sur les sociétés, la taxe intérieure de consommation sur les produits énergétiques nette, la taxe sur la valeur ajoutée nette, les autres recettes fiscales nettes.
 
@@ -1132,7 +1112,7 @@ ANNEXES
 49
 
 <!-- tableau id=p049-t114 pages=49 -->
-Liste dépenses fiscales - PLF 2023 (M€)
+- **Titre** : Liste dépenses fiscales - PLF 2023 (M€)
 
 |  |  | attentats commis sur le territoire national en 2015 › Exonération de la prestation de compensation servie aux |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,7 +1132,7 @@ Liste dépenses fiscales - PLF 2023 (M€)
 <!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t114 pages=50 -->
-Liste dépenses fiscales - PLF 2023 (M€)
+- **Titre** : Liste dépenses fiscales - PLF 2023 (M€)
 
 |  | Taxe sur la | d’organismes d’HLM ou de certaines sociétés foncières › Exonération des prestations de services et des livraisons de biens qui leur sont étroitement liées, effectuées dans le cadre de la garde |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1184,10 +1164,8 @@ ANNEXES
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Annexe n° 2. des taux réduits de TVA, non considérés comme des dépenses fiscales
-
 <!-- tableau id=p052-t153 pages=52 -->
-Annexe n° 2. des taux réduits de TVA, non considérés comme des dépenses fiscales
+- **Titre** : Annexe n° 2. des taux réduits de TVA, non considérés comme des dépenses fiscales
 
 | Taux réduits de TVA non considérés comme des dépenses fiscales | Coût 2022 (M€) |
 | --- | --- |
@@ -1225,9 +1203,9 @@ ANNEXES
 | Taux réduit de 5,5 % pour les prestations de services exclusivement liées aux gestes essentiels de la vie quotidienne des personnes handicapées et des personnes âgées dépendantes qui sont dans l'incapacité de les accomplir, fournies par des associations, des entreprises ou des organismes déclarés en application de l'article L. 7232-1 du même code, dont la liste est fixée par décret, à titre exclusif, ou à titre non exclusif pour celles qui bénéficient d'une dérogation à la condition d'activité exclusive selon l'article L. 7232-1-2 du même code | 181 |
 | Taux réduit de 5,5 % pour les masques et les tenues de protection adaptés à la lutte contre la propagation du covid-19 | nc |
 | Taux réduit de 5,5 % pour les produits destinés à l'hygiène corporelle et adaptés à la lutte contre la propagation du covid-19 | nc |
-<!-- /tableau -->
 
-Source : DLF, modèle DG Trésor, compte semi-définitif 2020
+- **Source** : DLF, modèle DG Trésor, compte semi-définitif 2020
+<!-- /tableau -->
 
 Dès lors que l’application de taux réduits ne résulte pas d’une obligation communautaire, c’est le caractère incitatif du taux réduit qui détermine si la mesure est classée en dépenses fiscale, selon les critères définis en 2003 par le Conseil des impôts (actuellement Conseil des prélèvements obligatoires) : sont traitées comme des règles générales, les dispositions qui, pour l’ensemble des contribuables visés, « contribue à rendre supportable cet impôt sur la consommation ou qui ont pour effet de préserver l’accès de tous à certains produits ou services ». Lorsque les taux réduits de TVA ont pour objet « de soutenir économiquement un secteur », ils sont alors classés en dépenses fiscales. Selon la DLF, dans le prolongement de recommandations de la Cour visant à améliorer les critères de classement des dépenses fiscales, ont été opérés dans le PLF 2019 un classement dans les dépenses fiscales de quatre dispositifs de la mission Outre-Mer relatifs à la TVA et, dans le PLF 2020, le remplacement de six dispositifs de TVA à taux réduit par six autres32.
 
@@ -1252,10 +1230,8 @@ ANNEXES
 
 55
 
-##### Annexe n° 3. dépenses fiscales supérieures à 1 Md€ non répertoriées parmi les 15 principales dépenses fiscales
-
 <!-- tableau id=p055-t176 pages=55 -->
-Annexe n° 3. dépenses fiscales supérieures à 1 Md€ non répertoriées parmi les 15 principales dépenses fiscales
+- **Titre** : Annexe n° 3. dépenses fiscales supérieures à 1 Md€ non répertoriées parmi les 15 principales dépenses fiscales
 
 | Numéro | Impôt | Intitulé du dispositif › Réduction du champ de l'accise sur les produits énergétiques à usage carburants, dans les collectivités | Montant 2022 (M€) |
 | --- | --- | --- | --- |
@@ -1277,10 +1253,8 @@ Annexe n° 3. dépenses fiscales supérieures à 1 Md€ non répertoriées parm
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### Annexe n° 4. extrait du programme d’évaluation des dépenses fiscales (2020-2023) présenté lors de l’examen du PLF 2020
-
 <!-- tableau id=p056-t176 pages=56 -->
-Annexe n° 4. extrait du programme d’évaluation des dépenses fiscales (2020-2023) présenté lors de l’examen du PLF 2020
+- **Titre** : Annexe n° 4. extrait du programme d’évaluation des dépenses fiscales (2020-2023) présenté lors de l’examen du PLF 2020
 
 | Année d'évaluation | Évaluations à conduire | Dépenses fiscales concernées |
 | --- | --- | --- |

@@ -83,7 +83,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -120,18 +119,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Développement et régulation économiques -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Développement et régulation économiques -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | + | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -145,12 +140,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Développement et régulation économiques -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -191,12 +183,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Développement et régulation économiques -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -237,7 +226,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 9 -->
 
 # Programme 134 :
 
@@ -245,16 +233,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,10 +255,8 @@ Autorisations d’engagement
 | Totaux |  | 262.410.180 | 295.838.537 | 1.500.000 | 608.363.812 | 1.168.112.529 | 12.780.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t496 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -291,14 +274,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -314,10 +294,8 @@ Autorisations d’engagement
 | Totaux |  | 236.821.108 | 303.179.060 | 1.500.000 | 623.202.141 | 1.164.702.309 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t426 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -335,12 +313,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -366,14 +341,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 13 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p013-t180 pages=13-16 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p013-t180 pages=13-16 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -462,22 +435,18 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 16 -->
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 13 -->
 
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 16 -->
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p016-t354 pages=16 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p016-t354 pages=16 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -490,14 +459,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 17 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p017-t222 pages=17 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -529,7 +495,6 @@ Action n°07 (20,80%)
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 18 -->
 
 ### Présentation du programme
 
@@ -595,7 +560,6 @@ Au niveau local, le BOP central du réseau du Minéfi à l’étranger et du com
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 19 -->
 
 UO par direction régionale du commerce extérieur (DRCE) (26) et une UO par mission économique (118), tandis que le BOP confié à la DCASPL comporte 106 UO, confiées aux préfets pour la mise en œuvre des crédits d’intervention des délégations régionales au commerce et à l’artisanat (DRCA) et des contrats de plan État-région. Par ailleurs, le BOP formation comporte une UO par école des mines et une UO pour le Groupe des écoles de télécommunication (GET), l’école supérieure d’électricité (Supélec) et l’école nationale supérieure de création industrielle (ENSCI).
 
@@ -645,7 +609,6 @@ La DGEMP veille à la sécurité des approvisionnements ainsi qu’à l’utilis
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 20 -->
 
 (BRGM) et l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME). Elle étudie les interactions entre la politique de l'énergie et des matières premières et les politiques mises en œuvre par d’autres ministères comme, par exemple, celui de l'environnement.
 
@@ -707,7 +670,6 @@ Celles-ci empruntent différents canaux et reposent sur une connaissance approfo
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 21 -->
 
 -encourager l’investissement en fonds propres. Dans ce but, l’État abonde des fonds de garantie au sein d’OSEO-sofaris, qui interviennent en couverture des investissements réalisés par certains fonds de capital risque ;
 
@@ -761,7 +723,6 @@ L’action est mise en œuvre par la direction générale des entreprises et rep
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 22 -->
 
 L'identification des priorités passe par des analyses et des études techniques, économiques et sociales à caractère prospectif sur les secteurs et les technologies concernés, complétées par des visites ou des échanges avec les entreprises et leurs relais.
 
@@ -821,7 +782,6 @@ Dans ce cadre, l'action a pour objet de :
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 23 -->
 
 -favoriser l’appropriation, par les entreprises et les particuliers, des technologies, des services et des contenus numériques en renforçant la confiance des utilisateurs ainsi que la sécurité des réseaux et des transactions informatiques ;
 
@@ -879,7 +839,6 @@ Ces établissements forment des ingénieurs possédant des compétences scientif
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 24 -->
 
 Les écoles des mines (5 100 élèves) et celles des télécommunications (4 400 élèves) offrent en plus des formations spécialisées (à bac + 6) conduisant à la délivrance de mastères, ainsi que des formations doctorales. Elles forment également des ingénieurs pour l’administration (ingénieurs des mines, ingénieurs des télécommunications, ingénieurs de l'industrie et des mines). SUPELEC accueille 1 440 étudiants, 170 doctorants et environ 1 500 stagiaires de la formation continue.
 
@@ -931,7 +890,6 @@ Pour les entreprises industrielles, l’action est mise en œuvre par la directi
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 25 -->
 
 Outre des moyens spécifiques d'intervention tels que les dispositifs de conversion industrielle ou les fonds d'industrialisation, la DGE met en œuvre des actions d'anticipation ou d'accompagnement des mutations affectant les entreprises ou les territoires :
 
@@ -979,7 +937,6 @@ La mission de l’agence française pour les investissements internationaux (AFI
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 26 -->
 
 ###### Éléments caractéristiques des activités et des moyens mobilisés
 
@@ -1031,7 +988,6 @@ Les objectifs et indicateurs sont structurés comme suit :
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 27 -->
 
 Le choix des objectifs et des indicateurs répond à la double préoccupation de :
 
@@ -1057,12 +1013,9 @@ Les entreprises industrielles structurent les territoires, notamment ceux où el
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 28 -->
-
-###### Indicateur n° 1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables
 
 <!-- tableau id=p028-t107 pages=28 -->
-Indicateur n° 1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables
+- **Titre** : Indicateur n° 1 : Ecart entre le taux de croissance des entreprises aidées par l’Etat et le taux de croissance des entreprises comparables
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1099,12 +1052,9 @@ Sources des données : OSEO-sofaris et base DIANE.
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 29 -->
-
-###### Indicateur n° 2 : Taux de survie à trois ans des entreprises aidées
 
 <!-- tableau id=p029-t097 pages=29 -->
-Indicateur n° 2 : Taux de survie à trois ans des entreprises aidées
+- **Titre** : Indicateur n° 2 : Taux de survie à trois ans des entreprises aidées
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,7 +1076,7 @@ Le taux de survie à trois ans des entreprises créées en France est calculé p
 NB : L’indicateur porte sur les entreprises dont la date de création est connue.
 
 <!-- tableau id=p029-t448 pages=29 -->
-Afin de faciliter la lecture des résultats obtenus, les taux de survie pris en compte dans le calcul du sous indicateur sont indiqués ci-dessous :
+- **Titre** : Afin de faciliter la lecture des résultats obtenus, les taux de survie pris en compte dans le calcul du sous indicateur sont indiqués ci-dessous :
 
 |  | Unités | 2003 › Réalisation | 2004 › Réalisation Réalisation |
 | --- | --- | --- | --- |
@@ -1152,7 +1102,6 @@ Sources des données : croisement d’une enquête menée par la DCASPL à parti
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 30 -->
 
 - Sous-indicateur c : Taux de survie à 3 ans des entreprises aidées dans le cadre des mutations industrielles.
 
@@ -1182,10 +1131,8 @@ Les deux premiers indicateurs mesurent la qualité du service rendu aux entrepri
 
 La montée en puissance des grands pays d’Asie et d’Amérique latine est un défi pour l’Europe comme pour la France. Elle nécessite un effort exceptionnel pour défendre nos parts de marché et ouvrir de nouvelles voies d’exportation, en particulier vers les pays à fort potentiel de croissance. L’action du programme a été renforcée dans 25 pays jugés prioritaires2 afin d’accroître le poids de ces marchés dans les exportations françaises, insuffisamment développé en l’état. L’écart entre la croissance des exportations françaises vers 25 pays prioritaires et la croissance totale des ventes françaises à l’étranger permet d’apprécier les effets du ciblage de ces 25 pays prioritaires (indicateur n°3). Une valeur positive de cet indicateur traduit l’efficacité du ciblage des pays prioritaires.
 
-###### Indicateur n° 1 : Nombre d’entreprises clientes des prestations payantes du réseau international du Minéfi et d’UBIFRANCE
-
 <!-- tableau id=p030-t602 pages=30 -->
-Indicateur n° 1 : Nombre d’entreprises clientes des prestations payantes du réseau international du Minéfi et d’UBIFRANCE
+- **Titre** : Indicateur n° 1 : Nombre d’entreprises clientes des prestations payantes du réseau international du Minéfi et d’UBIFRANCE
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,7 +1147,6 @@ Mode de calcul : nombre d’entreprises distinctes hors administration ayant bé
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 31 -->
 
 Afin d’éviter les doubles comptabilisations d’une même entreprise, les entreprises clientes sont décomptées sur la base du numéro SIRET, pour les entités domiciliées en France, et de l'identifiant de l'entreprise, indiqué sur la base de données ATHENA de la DGTPE, pour les entreprises à l’étranger.
 
@@ -1208,10 +1154,8 @@ Afin d’éviter les doubles comptabilisations d’une même entreprise, les ent
 
 La collecte des données de base est réalisée par le système automatisé de gestion et d’information interne à la DGTPE (base de données ATHENA). La périodicité de la mesure est trimestrielle. Le calcul est effectué sur les douze derniers mois.
 
-###### Indicateur n° 2 : Niveau de satisfaction des entreprises clientes par rapport aux prestations payantes fournies par le réseau international du MINEFI et UBIFRANCE
-
 <!-- tableau id=p031-t196 pages=31 -->
-Indicateur n° 2 : Niveau de satisfaction des entreprises clientes par rapport aux prestations payantes fournies par le réseau international du MINEFI et UBIFRANCE
+- **Titre** : Indicateur n° 2 : Niveau de satisfaction des entreprises clientes par rapport aux prestations payantes fournies par le réseau international du MINEFI et UBIFRANCE
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1228,10 +1172,8 @@ Cet indicateur ne porte actuellement que sur les actions d’information, presta
 
 Contrôle et validation de l’indicateur : Cet indicateur, et le mode de calcul retenu pour l’établir, seront validés chaque année au moyen d’une enquête téléphonique par sondage effectuée à l’initiative d’UBIFRANCE auprès d’un échantillon représentatif d’entreprises composant la clientèle d’UBIFRANCE et du réseau international du MINEFI. Le mode de calcul retenu pour cette enquête consiste à établir une moyenne pondérée des résultats par lignes de produits permettant de calculer un pourcentage synthétique de clients satisfaits et très satisfaits.  La dernière enquête, effectuée en 2004 par l’institut IPSOS, a donné un taux de satisfaction de 96 %, comparable au taux de 95 % qui ressort des questionnaires d’évaluation de la satisfaction retournés par les clients de prestations payantes et saisis dans la base de données ATHENA.
 
-###### Indicateur n° 3 : Différence entre la croissance des exportations françaises vers les 25 pays cibles et la croissance totale des ventes françaises à l’étranger
-
 <!-- tableau id=p031-t550 pages=31 -->
-Indicateur n° 3 : Différence entre la croissance des exportations françaises vers les 25 pays cibles et la croissance totale des ventes françaises à l’étranger
+- **Titre** : Indicateur n° 3 : Différence entre la croissance des exportations françaises vers les 25 pays cibles et la croissance totale des ventes françaises à l’étranger
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1250,7 +1192,6 @@ La maîtrise de la consommation d’énergie constitue la première des quatre p
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 32 -->
 
 Le dispositif des certificats d’économie d’énergie vise à encourager l’investissement dans le domaine des économies d’énergie. Il impose aux fournisseurs d’électricité, de gaz et de fioul domestique ainsi qu’aux producteurs de chaleur ou de froid de réaliser des économies d’énergie en vue d’atteindre un objectif national. Les professionnels s’en acquittent en obtenant des certificats délivrés par les pouvoirs publics. La valeur des certificats est fonction de l’offre (le nombre de certificats délivrés) et de la demande (émanant des professionnels). En cas de non respect des objectifs assignés les professionnels sont tenus d’acquitter au Trésor un versement libératoire.
 
@@ -1260,10 +1201,8 @@ L’Etat a fixé comme mission à l’ADEME de financer des opérations permetta
 
 Les modalités de fixation des valeurs pour 2005, 2006 et l’année cible sont expliquées, pour l’indicateur n° 1, dans le mode de calcul et, pour l’indicateur n° 2, dans le tableau des valeurs absolues.
 
-###### Indicateur n° 1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats)
-
 <!-- tableau id=p032-t347 pages=32 -->
-Indicateur n° 1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats)
+- **Titre** : Indicateur n° 1 : Effet des certificats d’économies d’énergie (économies d’énergie générées par les fournisseurs d’énergie grâce à la mise en place des certificats d’économies d’énergie rapportées aux consommations de l’année en cours concernées par les certificats)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1278,10 +1217,8 @@ Mode de calcul : La consommation d’énergie dans le secteur « résidentiel-te
 
 Sources des données : Observatoire de l’énergie (DGEMP).
 
-###### Indicateur n° 2 : Efficience des programmes de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) en matière d’utilisation rationnelle de l’énergie (énergie économisée grâce aux programmes de l’ADEME relatifs à l’utilisation rationnelle de l’énergie dans les différents secteurs, rapporté au coût de ces programmes)
-
 <!-- tableau id=p032-t552 pages=32 -->
-Indicateur n° 2 : Efficience des programmes de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) en matière d’utilisation rationnelle de l’énergie (énergie économisée grâce aux programmes de l’ADEME relatifs à l’utilisation rationnelle de l’énergie dans les différents secteurs, rapporté au coût de ces programmes)
+- **Titre** : Indicateur n° 2 : Efficience des programmes de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) en matière d’utilisation rationnelle de l’énergie (énergie économisée grâce aux programmes de l’ADEME relatifs à l’utilisation rationnelle de l’énergie dans les différents secteurs, rapporté au coût de ces programmes)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1298,10 +1235,9 @@ Le contrat de plan Etat-ADEME arrivant à échéance en 2006, et aucune hypothè
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 33 -->
 
 <!-- tableau id=p033-t091 pages=33 -->
-Afin de faciliter la lecture de l’indicateur, les valeurs absolues permettant son calcul sont fournies à titre d’information :
+- **Titre** : Afin de faciliter la lecture de l’indicateur, les valeurs absolues permettant son calcul sont fournies à titre d’information :
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,10 +1257,8 @@ Pour ce qui est du secteur thermique, l’objectif est  d’augmenter, d’ici 2
 
 Les indicateurs portent sur les principaux leviers de cette action, qui sont, pour la production électrique, les procédures d’appels d’offre et de tarifs réglementés (en cas d’obligation d’achat), et, pour la production de chaleur, les aides financières de l’ADEME ainsi que le crédit d’impôt.
 
-###### Indicateur n° 1 : Effet des procédures d’appel d’offre et tarifs réglementés sur la production d’électricité d’origine renouvelable
-
 <!-- tableau id=p033-t397 pages=33 -->
-Indicateur n° 1 : Effet des procédures d’appel d’offre et tarifs réglementés sur la production d’électricité d’origine renouvelable
+- **Titre** : Indicateur n° 1 : Effet des procédures d’appel d’offre et tarifs réglementés sur la production d’électricité d’origine renouvelable
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1340,12 +1274,9 @@ Source des données : Observatoire de l’énergie (DGEMP) - Le volume de la pro
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 34 -->
-
-###### Indicateur n° 2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
 
 <!-- tableau id=p034-t107 pages=34 -->
-Indicateur n° 2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
+- **Titre** : Indicateur n° 2 : Accroissement annuel de la production d’énergie renouvelable thermique résultant des aides de l’ADEME et du crédit d’impôt pour les particuliers
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1380,12 +1311,9 @@ La qualité de l’enseignement et de la recherche pratiquée dans les établiss
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 35 -->
-
-###### Indicateur n° 1 : Evolution de la productivité des écoles d’ingénieurs
 
 <!-- tableau id=p035-t097 pages=35 -->
-Indicateur n° 1 : Evolution de la productivité des écoles d’ingénieurs
+- **Titre** : Indicateur n° 1 : Evolution de la productivité des écoles d’ingénieurs
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1402,10 +1330,8 @@ La productivité de l’année n se calcule en faisant le rapport entre le nombr
 
 Les écoles, sur la base du nombre de leurs élèves diplômés (ingénieur, master et mastère) et de leur budget.
 
-###### Indicateur n° 2 : Taux de placement à 6 mois des élèves diplômés des écoles d’ingénieurs et des stagiaires des instituts de promotion commerciale, des chambres de commerce et d’industrie (CCI) et de l’Institut de formation commerciale permanente (IFOCOP)
-
 <!-- tableau id=p035-t317 pages=35 -->
-Indicateur n° 2 : Taux de placement à 6 mois des élèves diplômés des écoles d’ingénieurs et des stagiaires des instituts de promotion commerciale, des chambres de commerce et d’industrie (CCI) et de l’Institut de formation commerciale permanente (IFOCOP)
+- **Titre** : Indicateur n° 2 : Taux de placement à 6 mois des élèves diplômés des écoles d’ingénieurs et des stagiaires des instituts de promotion commerciale, des chambres de commerce et d’industrie (CCI) et de l’Institut de formation commerciale permanente (IFOCOP)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,10 +1354,8 @@ a) statistiques des écoles ;
 
 b) et c) éléments fournis annuellement par les organismes concernés.
 
-###### Indicateur n° 3 : Proportion d’élèves étrangers diplômés dans les écoles d’ingénieurs relevant du programme
-
 <!-- tableau id=p035-t590 pages=35 -->
-Indicateur n° 3 : Proportion d’élèves étrangers diplômés dans les écoles d’ingénieurs relevant du programme
+- **Titre** : Indicateur n° 3 : Proportion d’élèves étrangers diplômés dans les écoles d’ingénieurs relevant du programme
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1446,7 +1370,6 @@ Source des données : statistiques des écoles.
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 36 -->
 
 ###### Objectif n° 6 (du point de vue de l’usager) : Répondre aux besoins des entrepreneurs en simplifiant l’environnement administratif des entreprises.
 
@@ -1456,10 +1379,8 @@ Dans ce contexte, répondre aux attentes des entrepreneurs, en simplifiant l’e
 
 L’indicateur permet de déterminer si les nouvelles règles édictées produisent les effets attendus du point de vue de la simplification des démarches liées à la création d’entreprises. Il mesure auprès du grand public le degré de complexité administrative ressenti au moment de la création d'entreprise. En 2004, 72% des personnes interrogées en France par l’institut Gallup étaient d’accord ou tout à fait d’accord avec l'opinion « il est difficile de créer sa propre affaire à cause de la complexité des procédures administratives » alors que le taux moyen pour les 15 pays de l’Union européenne était de 69%. Cet indicateur a été retenu, afin de permettre une comparaison avec les autres pays de l’Union.
 
-###### Indicateur n° 1 : Complexité administrative ressentie au moment de la création d’entreprise
-
 <!-- tableau id=p036-t307 pages=36 -->
-Indicateur n° 1 : Complexité administrative ressentie au moment de la création d’entreprise
+- **Titre** : Indicateur n° 1 : Complexité administrative ressentie au moment de la création d’entreprise
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1475,16 +1396,13 @@ Source des données : FLASH EUROBAROMETRE « l'esprit d'entreprise », sondage t
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 37 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p037-t240 pages=37 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1502,10 +1420,8 @@ Source des données : FLASH EUROBAROMETRE « l'esprit d'entreprise », sondage t
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p037-t556 pages=37 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1515,12 +1431,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  | 1.907 | 1.881 | -26 | 74.981.200 |
 | Total |  | 4.016 | 3.967 | -49 | 243.287.121 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 38 -->
 
 ##### Éléments sur les effets de structure
 
@@ -1535,7 +1450,7 @@ L’écart entre le montant total du titre 2 et le montant des « crédits deman
 Pour l’année 2006, l’évolution des emplois du programme est retracée dans les tableaux ci-après :
 
 <!-- tableau id=p038-t276 pages=38 -->
-Les hypothèses de sorties sont les suivantes :
+- **Titre** : Les hypothèses de sorties sont les suivantes :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -1548,7 +1463,7 @@ Il est précisé que le schéma retenu pour les prévisions de départ prend en 
 Au total, les flux de sorties sont donc estimés à 153 ETPT.
 
 <!-- tableau id=p038-t436 pages=38 -->
-Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
+- **Titre** : Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
 
 |  | Cat. A + | Cat. A | Cat. B | Cat. C |
 | --- | --- | --- | --- | --- |
@@ -1559,7 +1474,7 @@ Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau c
 Au total les flux d’entrées sont estimés à 104 ETPT.
 
 <!-- tableau id=p038-t557 pages=38 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 |  | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -1577,7 +1492,6 @@ D’autres effets de structure ont un impact sur l’évolution de la masse sala
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 39 -->
 
 ##### Éléments salariaux
 
@@ -1597,10 +1511,8 @@ Elle permettra par ailleurs le financement en année pleine de la revalorisation
 
 Le PLF 2006 prévoit également une provision pour la mise en place d’un dispositif d’intéressement prévoyant que dès lors qu’un nombre suffisant d’objectifs représentatifs de l’activité et de la qualité de service d’une direction sera atteint, l’ensemble de ses agents bénéficiera d’un intéressement forfaitaire. Pour l’année 2006, ce dispositif concerne les directions à réseau du Minefi.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p039-t454 pages=39 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1624,7 +1536,6 @@ S’agissant de l’action n° 02, les effectifs réels de la DCASPL ont diminu�
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 40 -->
 
 Les effectifs de l’action n° 03 (direction générale des entreprises) participent aux actions 04, 05 et 06 du programme « Développement des entreprises », ainsi qu’au programme « Recherche industrielle ». Les réformes conduites au sein de cette direction et les efforts de productivité réalisés ont permis de proposer des suppressions d’emplois.
 
@@ -1650,10 +1561,8 @@ Les crédits qui lui sont consacrés sont inscrits au Titre 3 du programme « Co
 
 ##### Action n° 01 : Politique de l’énergie et des matières premières
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p040-t597 pages=40 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1669,10 +1578,9 @@ Les dépenses de fonctionnement de l’action sont fixées à 24 868 400 € en 
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 41 -->
 
 <!-- tableau id=p041-t101 pages=41 -->
-Les dépenses de fonctionnement autre que personnel (catégorie 31) de l’action 1 s’élèvent à 4 886 000 € en AE et  3 000 000 € en CP. Elles concernent trois dispositifs :
+- **Titre** : Les dépenses de fonctionnement autre que personnel (catégorie 31) de l’action 1 s’élèvent à 4 886 000 € en AE et  3 000 000 € en CP. Elles concernent trois dispositifs :
 
 | Dispositifs | AE (en €) | CP (en€) |
 | --- | --- | --- |
@@ -1713,10 +1621,9 @@ Les sujets exacts sont en cours de définition et les montants prévisionnels af
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 42 -->
 
 <!-- tableau id=p042-t101 pages=42 -->
-Les subventions pour charges de service public (catégorie 32) s’élèvent à 19 982 400 € en AE=CP. Elles concernent deux bénéficiaires.
+- **Titre** : Les subventions pour charges de service public (catégorie 32) s’élèvent à 19 982 400 € en AE=CP. Elles concernent deux bénéficiaires.
 
 | Opérateur | AE (en €) | CP (en€) |
 | --- | --- | --- |
@@ -1757,7 +1664,6 @@ Le SNOI rembourse la société par utilisation de crédits provenant de deux imp
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 43 -->
 
 L’obligation pour la France de supporter sur fonds nationaux le remboursement de la TVA inhérente aux dépenses d’exploitation et de rénovation de la partie française du réseau des pipelines interallié est inscrite dans la Charte de l’OTAN ratifiée par la loi n°54-1195 du 3 décembre 1954.
 
@@ -1772,7 +1678,7 @@ La convention Etat-TRAPIL prévoit pour 2005 un montant de TVA égal à 11 535 0
 Les transferts aux autres collectivités (64) de l’action sont fixés à 19 407 250 € en AE et 20 944 750 € en CP.
 
 <!-- tableau id=p043-t246 pages=43 -->
-Ces transferts correspondent aux dispositifs suivants :
+- **Titre** : Ces transferts correspondent aux dispositifs suivants :
 
 | Dispositif | AE (en €) | CP (en €) |
 | --- | --- | --- |
@@ -1799,7 +1705,6 @@ Ils recouvrent :
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 44 -->
 
 - la Fondation Énergie pour le monde (FONDEM). Il s’agit d’une action prioritaire en matière de coopération internationale avec une association reconnue d’utilité publique (ONG) qui a été créée il y a une dizaine d’année sous l’impulsion de la DGEMP en vue de réaliser des programmes d’électrification rurale décentralisée (ERD) à partir des énergies renouvelables - la contribution française au Forum international de l’Énergie dont le secrétariat permanent a pour fonction de soutenir institutionnellement le dialogue entre les pays producteurs et les pays consommateurs d’énergie, notamment entre les conférences ministérielles qui se réunissent tous les deux ans.
 
@@ -1813,10 +1718,8 @@ Ils recouvrent :
 
 ##### Action n° 02 : Développement des PME, du commerce, de l’artisanat et des professions libérales
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p044-t457 pages=44 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1836,7 +1739,6 @@ Cette action comporte deux branches complémentaires, l’une, dite de « Soutie
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 45 -->
 
 <!-- tableau id=p045-t078 pages=45 -->
 | Dispositifs | AE | CP |
@@ -1872,7 +1774,6 @@ Les crédits de politique économique sont fixés à  2 870 000 € en AE et CP.
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 46 -->
 
 Les crédits pour la politique de formation et d’accompagnement sont fixés à 1 190 000 € en AE et CP. Les actions menées par le ministère des PME, du commerce, de l’artisanat et des professions libérales s’organisent principalement en liaison avec trois types d’acteurs : l’APCM (assemblée permanente des chambres de métiers : 839 000 €) avec qui une convention destinée à renforcer la qualité de l’apprentissage et à développer la formation professionnelle continue a été signée, les CFA (centres nationaux de formation des apprentis : 222 000 €), qui reçoivent des subventions de fonctionnement (charges salariales et frais de fonctionnement) et des organismes favorisant la formation et la promotion de l’ensemble des métiers de l’artisanat :  le Comité d'organisation des expositions du travail (COET : 49 000 €) et le Comité français des Olympiades des métiers (COFOM : 80 000 €).
 
@@ -1894,7 +1795,6 @@ Deux dispositifs complémentaires ont été mis en place : l’aide au départ d
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 47 -->
 
 - Proposer des prêts et garanties aux PME (il est prévu à ce titre 22 120 000 € en AE et CP).
 
@@ -1917,7 +1817,7 @@ La dotation accordée à OSEO-Sofaris pour 2006 permettra :
 1 - de répondre à l'évolution de la demande de garanties sofaris, en hausse constante.
 
 <!-- tableau id=p047-t492 pages=47 -->
-Pour 2006, il est prévu une augmentation de 6 % du nombre d'entreprises aidées par la Sofaris.
+- **Titre** : Pour 2006, il est prévu une augmentation de 6 % du nombre d'entreprises aidées par la Sofaris.
 
 | Année | Nombre d'entreprises bénéficiaires de la garantie Sofaris | Montant des concours garantis (en M€) |
 | --- | --- | --- |
@@ -1939,16 +1839,13 @@ L'enveloppe budgétaire 2006 permettra de continuer à soutenir l’effort gouve
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 48 -->
 
 La dotation permettra la continuation de l'activité du fonds Biotech. Elle financera aussi d'autres mesures prévues en faveur de l'innovation, dont le financement du FEI développement technologique qui permet la garantie des FCPI et FCPR dédiés technologie, dans un contexte de reprise de l'activité de capital risque en France. Un fonds développement innovation, dédié aux prêts bancaires destinés à financer des projets d'innovation portés par des entreprises de plus de 3 ans, sera créé.
 
 ##### Action n° 03 : Environnement et compétitivité des entreprises industrielles
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p048-t208 pages=48 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1978,7 +1875,6 @@ D’ores et déjà, a été annoncé par le ministre, le lancement du plan « TI
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 49 -->
 
 Les projets sélectionnés font l’objet de soutien financier, sous forme de subventions. Le montant moyen d’intervention pour un projet, qui réunit plusieurs partenaires, est compris entre 300 000 et 700 000 €. S’agissant d’actions « collectives », la part des aides versées directement aux entreprises est assez faible, de l’ordre de 20% des sommes consacrées à des appels d’offres, quand bien même les bénéficiaires finaux des actions sont bien des PME.
 
@@ -1988,10 +1884,8 @@ Les dépenses d’intervention sous forme de transferts aux autres collectivité
 
 ##### Action n° 04 : Développement des télécommunications, des postes et de la société de l’information
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p049-t358 pages=49 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2019,7 +1913,6 @@ Les dépenses d’intervention sous forme de transferts aux autres collectivité
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 50 -->
 
 - des subventions à des associations (1210 000 € en AE et CP) qui accompagnent le développement des télécommunications et de la société de l’information, aussi bien en tant que relais ou complément de l’action des pouvoirs publics qu’au titre de la défense des intérêts des « consommateurs » ou des utilisateurs, sous forme de subvention annuelle. Sont concernés notamment :
 
@@ -2031,10 +1924,8 @@ Les dépenses d’intervention sous forme de transferts aux autres collectivité
 
 ##### Action n° 05 : Offre de formation aux entreprises
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p050-t251 pages=50 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2070,14 +1961,11 @@ Les dépenses d’intervention de l’action (transferts aux ménages) s’étab
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 51 -->
 
 ##### Action n° 06 : Accompagnement des mutations industrielles
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p051-t147 pages=51 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2118,16 +2006,13 @@ La répartition prévisionnelle des AE par domaine d’actions est la suivante :
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 52 -->
 
 - Stratégie de développement (promotion, prospection, communication, études stratégiques…) : 5 % - Compétences (formation, transferts de technologie…) : 10 % En raison de l’importance des actions déjà accomplies, le FIBM n’a pas vocation à être pérennisé sauf pour les bassins dont la fermeture est récente. L’utilisation des CP de l’action (34 440 000 M€) est justifiée par la couverture des AE engagées et non encore soldées de ces 3 types d’interventions avant 2006 et celles de 2006 ainsi que par la couverture engagements précédemment contractés pour assurer l’industrialisation de la Lorraine, à travers le fonds d’industrialisation de la Lorraine(FIL), qui doivent encore faire l’objet de versements (CP) en gestion 2006.
 
 ##### Action n° 07 : Développement international de l’économie française
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p052-t271 pages=52 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2148,7 +2033,7 @@ Les principaux postes de dépenses sont : déplacements, informatique, parc auto
 70% des dépenses sont effectuées à l’étranger, à partir de crédits qui seront gérés par des UO locales. Hors zone EURO ou Franc CFA, une grande partie de ces dépenses effectuées dans des devises tierces (environ 55%) se trouvent soumises aux aléas liés à la variation des taux de change.
 
 <!-- tableau id=p052-t594 pages=52-53 -->
-Le tableau ci-dessous détaille les principaux postes de dépense :
+- **Titre** : Le tableau ci-dessous détaille les principaux postes de dépense :
 
 | Postes de dépense | Détail des postes | 2005 (M€) | Total 2005 (M€) | Prévision 2006 (M€) |
 | --- | --- | --- | --- | --- |
@@ -2179,7 +2064,6 @@ Le tableau ci-dessous détaille les principaux postes de dépense :
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 53 -->
 
 Les principaux postes de dépense appellent les commentaires suivants :
 
@@ -2208,7 +2092,7 @@ Par ailleurs, le parc de logement dont la DGTPE est propriétaire génère des r
 Elles sont stables et continueront d’être un poste important de dépense lié à la nature internationale de la DGTPE et aux impératifs de sécurité qui en découlent en matière de protection des données.
 
 <!-- tableau id=p053-t656 pages=53 -->
-Etat du parc :
+- **Titre** : Etat du parc :
 
 |  |  |
 | --- | --- |
@@ -2219,7 +2103,7 @@ Etat du parc :
 <!-- /tableau -->
 
 <!-- tableau id=p053-t728 pages=53-54 -->
-Evolution des coûts :
+- **Titre** : Evolution des coûts :
 
 |  | 2004 | 2005 | 2006 | commentaires |
 | --- | --- | --- | --- | --- |
@@ -2235,7 +2119,6 @@ Evolution des coûts :
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 54 -->
 
 ###### Subventions aux opérateurs (32) : 55 254 909 € en AE = CP.
 
@@ -2277,12 +2160,9 @@ Par ailleurs, UBIFRANCE perçoit des subventions destinées à financer des acti
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 55 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p055-t160 pages=55 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2290,21 +2170,18 @@ Par ailleurs, UBIFRANCE perçoit des subventions destinées à financer des acti
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 211.031.421 |  | 44.411.772 | 166.619.649 |
 |  | Total pour le programme | 1.379.143.950 |  | 1.162.654.029 | 216.489.921 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 56 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p056-t241 pages=56 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2315,10 +2192,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 Il s’agit des crédits versés à l’AFII, à l’ADEME, à UBIFRANCE, à l’ANDRA, aux Ecoles des mines, à l’ANFR, à SUPELEC, au GET, au LNE, à l’AFNOR, à l’ENSCI, à l’EPARECA, à l’APCE, au FNPCA.
 
-### Consolidation des emplois
-
 <!-- tableau id=p056-t430 pages=56 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2327,10 +2202,8 @@ Consolidation des emplois
 | Total général |  | 9.196 | 9.179 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p056-t572 pages=56-57 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -2353,7 +2226,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 57 -->
 
 ### Présentation des principaux opérateurs
 
@@ -2383,7 +2255,6 @@ L’ADEME intervient dans la mise en œuvre de l’action « Politique de l’é
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 58 -->
 
 Elle bénéficie dans ce cadre de 30,7 M€ d’AE et de 33,20 M€ de CP.
 
@@ -2413,10 +2284,8 @@ Dans le cadre du PAP du programme « Développement des entreprises », la perfo
 
 -Indicateur n°2-2 : Niveau de satisfaction des entreprises clientes par rapport aux prestations payantes fournies par le réseau international du Minéfi et UBIFRANCE.
 
-#### Financements de l’État
-
 <!-- tableau id=p058-t551 pages=58 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2428,14 +2297,13 @@ Financements de l’État
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 59 -->
 
 #### Budget prévisionnel 2005
 
 (en milliers  d’euros)
 
 <!-- tableau id=p059-t129 pages=59 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État (LFI) | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -2447,10 +2315,8 @@ Ressources de l’opérateur
 34 702 116 486 1 429 152 617
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p059-t312 pages=59 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2493,7 +2359,6 @@ L’ANDRA est placée sous la triple tutelle des ministères chargés de l'indus
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 60 -->
 
 -assurer l'exploitation du laboratoire souterrain de Meuse/Haute-Marne tout en l'ouvrant à la communauté scientifique ;
 
@@ -2505,10 +2370,8 @@ L’ANDRA est placée sous la triple tutelle des ministères chargés de l'indus
 
 Le contrat d'objectifs de l'ANDRA contient trois types d'indicateurs : des indicateurs qualitatifs pour lesquels des objectifs chiffrés sont assignés, des indicateurs de jalonnement fixant la date de réalisation d'une action donnée, des indicateurs de suivi qui permettent de disposer d'une vision plus complète de l'activité de l’agence.
 
-#### Financements de l’État
-
 <!-- tableau id=p060-t229 pages=60 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense › Action n° 01 : Politique de l’énergie et des matières premières › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | 1 525 000 1 525 000 | LFI 2005 › Autorisations d’engagement › 1 525 000 1 525 000 | LFI 2005 › Crédits de paiement › 1 525 000 1 525 000 | 2 000 000 2 000 000 | PLF 2006 › Autorisations d’engagement › 2 000 000 2 000 000 | PLF 2006 › Crédits de paiement › 2 000 000 2 000 000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2517,7 +2380,9 @@ Financements de l’État
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p060-t394 pages=60 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p060-t394 pages=60 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -2527,7 +2392,9 @@ Budget prévisionnel 2005
 | 1 525 | 0 | 0 | 192 093 | 193 618 |
 <!-- /tableau -->
 
-<!-- tableau id=p060-t478 pages=60 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p060-t478 pages=60 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Inventaire et information sur les déchets radioactifs | 984 | 1 724 | 0 | 2 708 |
@@ -2537,10 +2404,8 @@ Budget prévisionnel 2005
 | Total | 32 552 | 110 894 | 52 765 | 196 211 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p060-t652 pages=60 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2551,7 +2416,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 61 -->
 
 ##### Ecoles des Mines
 
@@ -2597,12 +2461,9 @@ Elles mettent en œuvre un plan stratégique baptisé OSEM (Orientations straté
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 62 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p062-t103 pages=62 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2616,26 +2477,25 @@ Financements de l’État
 | Totaux |  |  | 62 022 679 | 63 522 769 | 67 600 417 | 67 350 417 |
 <!-- /tableau -->
 
-###### Budget de l’opérateur (2005)
-
-<!-- tableau id=p062-t353 pages=62 unite="(en milliers  d’euros)" -->
-Budget de l’opérateur (2005)
+<!-- tableau id=p062-t353 pages=62 -->
+- **Titre** : Budget de l’opérateur (2005)
+- **Unité** : (en milliers d’euros)
 
 | Budget prévisionnel 2005 | Ressources de l’opérateur › Subventions de l’Etat (LFI) | Ressources de l’opérateur › Autres subventions et dotations | Ressources de l’opérateur › Ressources fiscales | Ressources de l’opérateur › Ressources propres et autres | Ressources de l’opérateur › Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 63 523 | 24 124 | 3 280 | 17 666 | 108 593 |
 <!-- /tableau -->
 
-<!-- tableau id=p062-t446 pages=62 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p062-t446 pages=62 -->
+- **Unité** : (en milliers d’euros)
+
 | Budget prévisionnel 2005 | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Total | 33 402 | 34 357 | 42 593 | 110 352 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p062-t563 pages=62 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -2653,7 +2513,6 @@ Les principales missions du GET sont la formation initiale d'ingénieurs, la for
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 63 -->
 
 En matière de formation, le GET se positionne comme une fédération d'écoles à taille humaine et complémentaires répondant à la diversité des besoins en cadres supérieurs des technologies de l'information et de la communication.
 
@@ -2691,10 +2550,9 @@ Le GET avait adopté un plan stratégique pour la période 2001-2005 visant une 
 |  | Total | 93 910 000 | 93 910 000 | 96 901 294 | 96 901 294 |
 <!-- /tableau -->
 
-###### Budget de l’opérateur (2005)
-
-<!-- tableau id=p063-t657 pages=63 unite="(en milliers  d’euros)" -->
-Budget de l’opérateur (2005)
+<!-- tableau id=p063-t657 pages=63 -->
+- **Titre** : Budget de l’opérateur (2005)
+- **Unité** : (en milliers d’euros)
 
 | Budget prévisionnel 2005 | Ressources de l’opérateur › Subventions de l’Etat (LFI) | Ressources de l’opérateur › Autres subventions et dotations | Ressources de l’opérateur › Ressources fiscales | Ressources de l’opérateur › Ressources propres et autres | Ressources de l’opérateur › Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2703,18 +2561,17 @@ Budget de l’opérateur (2005)
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 64 -->
 
-<!-- tableau id=p064-t089 pages=64 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p064-t089 pages=64 -->
+- **Unité** : (en milliers d’euros)
+
 | Budget prévisionnel 2005 | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Total | 82 040 | 35 960 | 3 000 | 121 000 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p064-t189 pages=64 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -2739,10 +2596,8 @@ SUPELEC est lié par une convention de fonctionnement à l'Etat (industrie, ense
 
 #### Financements de l’État
 
-###### Opérateur financé par un seul programme :
-
 <!-- tableau id=p064-t688 pages=64 -->
-Opérateur financé par un seul programme :
+- **Titre** : Opérateur financé par un seul programme :
 
 | Actions intéressées / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2752,12 +2607,10 @@ Opérateur financé par un seul programme :
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 65 -->
 
-###### Budget de l’opérateur (2005)
-
-<!-- tableau id=p065-t110 pages=65 unite="(en milliers d’euros)" -->
-Budget de l’opérateur (2005)
+<!-- tableau id=p065-t110 pages=65 -->
+- **Titre** : Budget de l’opérateur (2005)
+- **Unité** : (en milliers d’euros)
 
 | Budget prévisionnel 2005 | Subventions de l’Etat (LFI) | Autres subventions et dotations | Ressources de l’opérateur | Ressources de l’opérateur › Ressources fiscales | Ressources de l’opérateur › Ressources propres et autres | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2768,10 +2621,8 @@ Budget de l’opérateur (2005)
 | Total | 20 700 |  |  | 6 688 | 3 325 |  | 29 713 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p065-t312 pages=65 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -2796,7 +2647,6 @@ o promouvoir la propriété industrielle, soutenir l'innovation et la compétiti
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 66 -->
 
 Le suivi de ces objectifs se fera par l'intermédiaire d'indicateurs.
 
@@ -2814,26 +2664,25 @@ o frais de personnels : 31 % ; o rapport de recherche dans le cadre de la procé
 
 #### Financements de l’État (néant)
 
-###### Budget de l’opérateur (2005)
-
-<!-- tableau id=p066-t306 pages=66 unite="(en milliers  d’euros)" -->
-Budget de l’opérateur (2005)
+<!-- tableau id=p066-t306 pages=66 -->
+- **Titre** : Budget de l’opérateur (2005)
+- **Unité** : (en milliers d’euros)
 
 | Budget prévisionnel 2005 | Ressources de l’opérateur › Subventions de l’Etat (LFI) | Ressources de l’opérateur › Autres subventions et dotations | Ressources de l’opérateur › Ressources fiscales | Ressources de l’opérateur › Ressources propres et autres | Ressources de l’opérateur › Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 0 | 202 | 0 | 130 657 | 130 859 |
 <!-- /tableau -->
 
-<!-- tableau id=p066-t400 pages=66 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p066-t400 pages=66 -->
+- **Unité** : (en milliers d’euros)
+
 | Budget prévisionnel 2005 | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Total | 40 621 | 83 265 | 5 464 | 129 350 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p066-t500 pages=66 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -2854,7 +2703,6 @@ Elle reçoit une subvention du MINEFI qui s'élève à 1,43 M€.
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 67 -->
 
 ##### Laboratoire national de métrologie et d’essais
 
@@ -2884,10 +2732,8 @@ Depuis 2004, grâce à l'intégration du G-Med (essais de conformité dans le ca
 
 #### Financements de l’État
 
-###### Opérateur financé par plusieurs programmes :
-
 <!-- tableau id=p067-t536 pages=67 -->
-Opérateur financé par plusieurs programmes :
+- **Titre** : Opérateur financé par plusieurs programmes :
 
 |  | Actions intéressées / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -2906,16 +2752,18 @@ La subvention versée au LNE inclut les 210 000 € du programme 127.
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 68 -->
 
-<!-- tableau id=p068-t089 pages=68 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p068-t089 pages=68 -->
+- **Unité** : (en milliers d’euros)
+
 | Budget prévisionnel 2005 | Ressources de l’opérateur › Subventions de l’Etat (LFI) | Ressources de l’opérateur › Autres subventions et dotations | Ressources de l’opérateur › Ressources fiscales | Ressources de l’opérateur › Ressources propres et autres | Ressources de l’opérateur › Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 32 357 | 0 | 0 | 41 730 | 74 087 |
 <!-- /tableau -->
 
-<!-- tableau id=p068-t198 pages=68 unite="(en milliers  d’euros)" -->
-.
+<!-- tableau id=p068-t198 pages=68 -->
+- **Titre** : .
+- **Unité** : (en milliers d’euros)
 
 | Budget prévisionnel 2005 | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
@@ -2924,10 +2772,8 @@ La subvention versée au LNE inclut les 210 000 € du programme 127.
 
 La rubrique « personnel » comprend les 11 personnes du BNM transférées au LNE. En revanche, les rubriques « fonctionnement » et « investissement » ne concernent que le LNE.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p068-t342 pages=68 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -2958,12 +2804,9 @@ Le contrat d’objectifs passé par l'AFNOR avec l'Etat expire à la fin 2005, s
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 69 -->
-
-#### Financements de l’État
 
 <!-- tableau id=p069-t119 pages=69 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Actions intéressées / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2971,17 +2814,18 @@ Financements de l’État
 | Total | 18 456 494 | 18 456 494 | 18 116 834 | 18 116 834 |
 <!-- /tableau -->
 
-###### Budget de l’opérateur (2005)
-
-<!-- tableau id=p069-t250 pages=69 unite="(en milliers  d’euros)" -->
-Budget de l’opérateur (2005)
+<!-- tableau id=p069-t250 pages=69 -->
+- **Titre** : Budget de l’opérateur (2005)
+- **Unité** : (en milliers d’euros)
 
 | Budget prévisionnel 2005 | Ressources de l’opérateur › Subventions de l’Etat (LFI) | Ressources de l’opérateur › Autres subventions et dotations | Ressources de l’opérateur › Ressources fiscales | Ressources de l’opérateur › Ressources propres et autres | Ressources de l’opérateur › Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 18 456 | 0 | 0 | 57 445 | 75 901 |
 <!-- /tableau -->
 
-<!-- tableau id=p069-t343 pages=69 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p069-t343 pages=69 -->
+- **Unité** : (en milliers d’euros)
+
 | Budget prévisionnel 2005 | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Total | 24 484 | 44 875 | 8 000 | 81 359 |
@@ -2989,10 +2833,8 @@ Budget de l’opérateur (2005)
 
 L’investissement est financé sur fonds propres.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p069-t443 pages=69 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- |
@@ -3003,7 +2845,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 70 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3061,12 +2902,9 @@ INDUSTRIEL
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 71 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p071-t106 pages=71 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -3106,7 +2944,6 @@ Toutefois, 23 agents de la DGEMP travaillent au service des 2 autres programmes 
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 72 -->
 
 Les agents des écoles des mines participent pour partie à l’action « Recherche publique sur les technologies de base » du programme « Recherche industrielle » mais pour des raisons de rationalisation de la gestion de ces effectifs, l’ensemble des personnels des écoles des mines a été inscrit sur le programme « Développement des entreprises ».
 
@@ -3162,7 +2999,6 @@ Les coûts engagés par la DGE dans l’action « Environnement et compétitivit
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 134 : Développement des entreprises -->
-<!-- pied-page: 73 -->
 
 - 16,11 % pour l’action « Développement des télécommunications, des postes et de la société de l’information » ;
 
@@ -3216,7 +3052,6 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 75 -->
 
 # Programme 127 :
 
@@ -3226,16 +3061,13 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 76 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p076-t244 pages=76 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3248,10 +3080,8 @@ Autorisations d’engagement
 | Totaux |  | 149.485.496 | 43.189.000 | 4.790.000 | 74.331.300 | 271.795.796 | 3.230.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p076-t446 pages=76 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3266,14 +3096,11 @@ Crédits de paiement
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 77 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p077-t174 pages=77 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3285,10 +3112,8 @@ Autorisations d’engagement
 | Totaux | 154.937.558 | 43.679.751 | 2.002.000 | 59.264.311 | 259.883.620 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p077-t375 pages=77 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3302,12 +3127,9 @@ Crédits de paiement
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 78 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p078-t131 pages=78 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3333,14 +3155,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 79 -->
 
 #### Évaluation des dépenses fiscales3
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p079-t180 pages=79 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p079-t180 pages=79 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -3351,14 +3171,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 80 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p080-t222 pages=80 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3384,7 +3201,6 @@ Action n°05 (29,99%)
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 81 -->
 
 ### Présentation du programme
 
@@ -3440,7 +3256,6 @@ Le programme comprend les cinq actions suivantes :
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 82 -->
 
 - Développement industriel, consistant à accompagner le développement des entreprises et à favoriser celui d’un environnement favorable à leur compétitivité et à celle des territoires.
 
@@ -3484,7 +3299,6 @@ La DARQSI représente le ministère délégué à l’industrie dans les différ
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 83 -->
 
 ##### Action n° 02 : Contrôles techniques de sécurité et de métrologie
 
@@ -3538,7 +3352,6 @@ Ces divisions sont relayées au niveau départemental ou interdépartemental par
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 84 -->
 
 ##### Action n° 03 : Contrôle de la sûreté nucléaire et de la radioprotection
 
@@ -3613,7 +3426,6 @@ Au plan fiscal, le montant total de la taxe sur les installations nucléaires de
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 85 -->
 
 L’ASN s’est dotée d’un plan stratégique pluriannuel inclus dans le « rapport sur la sûreté nucléaire et la radioprotection », présenté à la presse tous les ans par son Directeur général et disponible sur le site Internet
 
@@ -3671,7 +3483,6 @@ A l'instar des autres services du MINEFI, les DRIRE font notamment partie du Pô
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 86 -->
 
 ##### Action n° 05 : Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement
 
@@ -3729,7 +3540,6 @@ Le programme met en œuvre plus spécifiquement les politiques de contrôle et d
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 87 -->
 
 La direction générale des entreprises (DGE), la direction de l'action régionale, de la qualité et de la sécurité industrielle (DARQSI) du MINEFI et la direction générale de la sûreté nucléaire et de la radioprotection (DGSNR), qui relève du MINEFI, du MEDD et du MSS, participent au pilotage des différentes actions du programme.
 
@@ -3771,16 +3581,13 @@ L’une des principales attentes des bénéficiaires de l’action est que soit 
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 88 -->
 
 Les facteurs d’accidents sont multiples. Ils peuvent aussi bien provenir de travaux effectués par des tiers, d’un enchaînement de circonstances, d’événements non prévisibles (météorologiques par exemple), ou d’une défaillance technique. Par ailleurs, l’expérience montre que ce genre d’accidents est peu fréquent. Pour que l’indicateur ait un sens, il est donc nécessaire de choisir une échelle de temps suffisamment large. Une période de trois ans paraît convenir.
 
 Les principaux leviers d’action mis en œuvre pour atteindre cet objectif sont le dispositif d’agrément et d’habilitation des organismes de contrôle et la surveillance de ces organismes.
 
-###### Indicateur n° 1 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
-
 <!-- tableau id=p088-t207 pages=88 -->
-Indicateur n° 1 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
+- **Titre** : Indicateur n° 1 : Nombre d’accidents dus aux produits, équipements et installations soumis aux contrôles techniques sur une période donnée.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3806,12 +3613,9 @@ Pour réaliser cet objectif et atteindre la cible fixée, les moyens d’action 
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 89 -->
-
-###### Indicateur n° 1 : Coût unitaire de fonctionnement d’une inspection de l’action « prévention des nuisances et des risques industriels ».
 
 <!-- tableau id=p089-t107 pages=89 -->
-Indicateur n° 1 : Coût unitaire de fonctionnement d’une inspection de l’action « prévention des nuisances et des risques industriels ».
+- **Titre** : Indicateur n° 1 : Coût unitaire de fonctionnement d’une inspection de l’action « prévention des nuisances et des risques industriels ».
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3840,10 +3644,8 @@ Par le passé, le contrôle des instruments était directement effectué par les
 
 Ces actions constituent les leviers d’action spécifiques de l’objectif et consistent en opérations de surveillance du "parc" des instruments en service chez les détenteurs.
 
-###### Indicateur n° 1 : Proportion des instruments trouvés conformes à la réglementation lors de leur vérification périodique pour les catégories dont le taux de vérification est d’au moins 80 %.
-
 <!-- tableau id=p089-t632 pages=89 -->
-Indicateur n° 1 : Proportion des instruments trouvés conformes à la réglementation lors de leur vérification périodique pour les catégories dont le taux de vérification est d’au moins 80 %.
+- **Titre** : Indicateur n° 1 : Proportion des instruments trouvés conformes à la réglementation lors de leur vérification périodique pour les catégories dont le taux de vérification est d’au moins 80 %.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3856,14 +3658,11 @@ Mode de calcul : Nombre d’instruments trouvés conformes à la réglementation
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 90 -->
 
 Sources des données : La surveillance du parc des instruments de mesure réglementés en service, est réalisée par les DRIRE à l’échelle départementale puis régionale. Les données sont donc collectées par les DRIRE, synthétisées par la DARQSI.
 
-###### Indicateur n° 2 : Réduction du préjudice financier pour les consommateurs usagers des ensembles de mesurage routier (pompes à essences), obtenu par la réduction des erreurs de mesurage grâce aux contrôles réalisés par l’Etat.
-
 <!-- tableau id=p090-t170 pages=90 -->
-Indicateur n° 2 : Réduction du préjudice financier pour les consommateurs usagers des ensembles de mesurage routier (pompes à essences), obtenu par la réduction des erreurs de mesurage grâce aux contrôles réalisés par l’Etat.
+- **Titre** : Indicateur n° 2 : Réduction du préjudice financier pour les consommateurs usagers des ensembles de mesurage routier (pompes à essences), obtenu par la réduction des erreurs de mesurage grâce aux contrôles réalisés par l’Etat.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3912,7 +3711,6 @@ L’ASN a effectué en 2004 plus de 750 inspections relatives à la sûreté nuc
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 91 -->
 
 - les inspections de chantier, qui permettent d’assurer une présence importante de l’ASN sur les sites à l’occasion des arrêts de tranche des REP, voire d’autres travaux, notamment en phase de démantèlement.
 
@@ -3920,10 +3718,8 @@ Par ses actions de réglementation, d'autorisation et d'inspection, l'ASN contri
 
 La plupart des demandes d’autorisations déposées par les exploitants nécessitent un examen technique préalable à la décision. Cet examen, fondé pour partie sur des critères objectifs, pour partie sur des jugements d’experts, peut durer de quelques heures à plusieurs années selon la complexité des sujets, les incertitudes et les débats qu’ils soulèvent. L’ASN se doit de rendre les décisions prévisibles pour les exploitants, notamment en termes de délai.
 
-###### Indicateur n° 1 : Nombre d’incidents ou d’accidents (selon leur classement sur l’échelle internationale des événements nucléaires - INES).
-
 <!-- tableau id=p091-t227 pages=91 -->
-Indicateur n° 1 : Nombre d’incidents ou d’accidents (selon leur classement sur l’échelle internationale des événements nucléaires - INES).
+- **Titre** : Indicateur n° 1 : Nombre d’incidents ou d’accidents (selon leur classement sur l’échelle internationale des événements nucléaires - INES).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3949,10 +3745,8 @@ Mode de calcul : Evénements déclarés au cours de l’année N et classés sur
 
 Source des données : Autorité de sûreté nucléaire (ASN).
 
-###### Indicateur n° 2 : Réduction des doses de rayonnements ionisants reçues
-
 <!-- tableau id=p091-t543 pages=91 -->
-Indicateur n° 2 : Réduction des doses de rayonnements ionisants reçues
+- **Titre** : Indicateur n° 2 : Réduction des doses de rayonnements ionisants reçues
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3968,7 +3762,6 @@ Il est à noter que les différentes lignes de l’indicateur seront régulière
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 92 -->
 
 Par ailleurs, elles devront être ajustées pour gagner en pertinence, à mesure que la connaissance des doses sera affinée.
 
@@ -3986,10 +3779,8 @@ Par ailleurs, elles devront être ajustées pour gagner en pertinence, à mesure
 
 ###### Source des données : IRSN et ASN.
 
-###### Indicateur n° 3 : Maîtrise des délais de publication des décrets et arrêtés individuels et des décisions de l’Autorité de sûreté nucléaire.
-
 <!-- tableau id=p092-t336 pages=92 -->
-Indicateur n° 3 : Maîtrise des délais de publication des décrets et arrêtés individuels et des décisions de l’Autorité de sûreté nucléaire.
+- **Titre** : Indicateur n° 3 : Maîtrise des délais de publication des décrets et arrêtés individuels et des décisions de l’Autorité de sûreté nucléaire.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4003,10 +3794,8 @@ Mode de calcul : Le calcul du délai de publication court à compter du dépôt 
 
 ###### Source des données : ASN.
 
-###### Indicateur n° 4 : Ancienneté moyenne des décisions de l’Autorité de sûreté nucléaire non rendues au 31 décembre.
-
 <!-- tableau id=p092-t531 pages=92 -->
-Indicateur n° 4 : Ancienneté moyenne des décisions de l’Autorité de sûreté nucléaire non rendues au 31 décembre.
+- **Titre** : Indicateur n° 4 : Ancienneté moyenne des décisions de l’Autorité de sûreté nucléaire non rendues au 31 décembre.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4027,7 +3816,6 @@ Mode de calcul : Le calcul du délai court à compter du dépôt d'une demande c
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 93 -->
 
 d’installations nucléaires de base (INB) à la suite des inspections réalisées par l’ASN est publié sur son site Internet asn.gouv.fr ; il en va de même du « rapport sur la sûreté nucléaire et la radioprotection en France » qu’élabore chaque année l’ASN. Cette politique doit encore être développée. Les indicateurs choisis permettent d’apprécier l’impact de cette politique auprès des différentes cibles.
 
@@ -4035,10 +3823,8 @@ L’Autorité de sûreté nucléaire (ASN) a mis en place en 2005 un baromètre 
 
 Le baromètre de l’ASN prévoit également de mesurer la satisfaction des Français concernant la communication de l’ASN ; la mission d’informer les publics faisant partie, avec le réglementaire et le contrôle, de ses 3 missions essentielles.
 
-###### Indicateur n° 1 : Taux de notoriété de l’ASN auprès du grand public et taux de satisfaction sur sa mission d’information des publics.
-
 <!-- tableau id=p093-t248 pages=93 -->
-Indicateur n° 1 : Taux de notoriété de l’ASN auprès du grand public et taux de satisfaction sur sa mission d’information des publics.
+- **Titre** : Indicateur n° 1 : Taux de notoriété de l’ASN auprès du grand public et taux de satisfaction sur sa mission d’information des publics.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4075,16 +3861,13 @@ L’instrument principal dont disposera le programme pour favoriser l’accès d
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 94 -->
 
 - le nombre d’entreprises accompagnées dans le cadre d’actions collectives par rapport au nombre d’entreprises du bassin économique concerné. Cet indicateur permet de mesurer l’adéquation des actions menées avec les besoins des PMI locales ;
 
 - les financements totaux engagés sur les actions collectives rapportés aux financements spécifiques engagés par les DRIRE. Cet indicateur, qui mesure l’effet de levier des financements de l’Etat, indique le degré d'adhésion et de participation des partenaires aux actions financées.
 
-###### Indicateur n° 1 : Nombre de PME impliquées dans des actions collectives régionales / nombre de PME (suivi régional).
-
 <!-- tableau id=p094-t181 pages=94 -->
-Indicateur n° 1 : Nombre de PME impliquées dans des actions collectives régionales / nombre de PME (suivi régional).
+- **Titre** : Indicateur n° 1 : Nombre de PME impliquées dans des actions collectives régionales / nombre de PME (suivi régional).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4095,10 +3878,8 @@ Indicateur n° 1 : Nombre de PME impliquées dans des actions collectives régio
 
 Source des données : Les données sont établies par les DRIRE qui mettent en place et suivent les actions en région. A chaque fin d’action, les entreprises aidées doivent en effet rendre un rapport permettant de collecter les données de l’indicateur. Elles sont transmises à la DGE qui en réalise la synthèse.
 
-###### Indicateur n° 2 : Financements totaux des actions collectives rapportés aux financements engagés par les DRIRE.
-
 <!-- tableau id=p094-t322 pages=94 -->
-Indicateur n° 2 : Financements totaux des actions collectives rapportés aux financements engagés par les DRIRE.
+- **Titre** : Indicateur n° 2 : Financements totaux des actions collectives rapportés aux financements engagés par les DRIRE.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4129,12 +3910,9 @@ Pour réaliser cet objectif et atteindre la cible fixée, les moyens d’action 
 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 95 -->
-
-###### Indicateur n° 1 : Part des crédits du programme (hors DGSNR) consacrés aux fonctions soutien.
 
 <!-- tableau id=p095-t097 pages=95 -->
-Indicateur n° 1 : Part des crédits du programme (hors DGSNR) consacrés aux fonctions soutien.
+- **Titre** : Indicateur n° 1 : Part des crédits du programme (hors DGSNR) consacrés aux fonctions soutien.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4155,16 +3933,13 @@ L’indicateur pourra être suivi régulièrement et consolidé définitivement 
 
 <!-- p. 96 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 96 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p096-t240 pages=96 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4180,10 +3955,8 @@ L’indicateur pourra être suivi régulièrement et consolidé définitivement 
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p096-t507 pages=96 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4193,7 +3966,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  |  | 746 | 727 | -19 | 29.072.852 |
 |  | Total |  | 2.481 | 2.443 | -38 | 139.564.883 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -4208,7 +3981,6 @@ La colonne « variation 2006/2005 » (-38 ETPT) du tableau ci-dessus comprend :
 
 <!-- p. 97 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 97 -->
 
 - le transfert d’emplois vers le ministère de l’écologie et du développement durable au titre de l’inspection des installations classées pour -46 ETPT.
 
@@ -4220,10 +3992,8 @@ Comme l’indique le tableau ci-dessus, la structure des emplois du programme se
 
 Pour l’année 2006, l’évolution des emplois du programme est retracée dans les tableaux ci-après.
 
-###### o Les hypothèses de sorties sont les suivantes :
-
 <!-- tableau id=p097-t218 pages=97 -->
-o Les hypothèses de sorties sont les suivantes :
+- **Titre** : o Les hypothèses de sorties sont les suivantes :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -4237,7 +4007,7 @@ Il est précisé que le schéma retenu pour les prévisions de départ prend en 
 Au total, les flux de sorties sont donc estimés à 105 ETPT.
 
 <!-- tableau id=p097-t418 pages=97 -->
-o Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
+- **Titre** : o Les hypothèses d’entrées sont, quant à elles détaillées dans le tableau ci-après :
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -4253,10 +4023,9 @@ Par ailleurs et dans le cadre du plan pluriannuel de renforcement des effectifs 
 
 <!-- p. 98 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 98 -->
 
 <!-- tableau id=p098-t107 pages=98 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 |  | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -4286,10 +4055,8 @@ Elle permettra par ailleurs le financement en année pleine de la revalorisation
 
 Le PLF 2006 prévoit également une provision pour la mise en place d’un dispositif d’intéressement prévoyant que dès lors qu’un nombre suffisant d’objectifs représentatifs de l’activité et de la qualité de service d’une direction sera atteint, l’ensemble de ses agents bénéficiera d’un intéressement forfaitaire. Pour l’année 2006, ce dispositif concerne les directions à réseau du MINEFI.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p098-t625 pages=98 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -4305,7 +4072,6 @@ Action n° 01 : les effectifs correspondant à l’activité inspection des inst
 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 99 -->
 
 Le programme « Contrôle et prévention des risques technologiques et développement industriel » ne comportera, en prévision 2006, ni effectifs ni crédits rattachés à cette action. En effet, le MEDD procèdera sur ce programme à un transfert en gestion des effectifs et crédits correspondants pour assurer cette activité.
 
@@ -4355,7 +4121,6 @@ Ces crédits permettent la mise en œuvre de prestations interministérielles à
 
 <!-- p. 100 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 100 -->
 
 - l’action sociale du ministère
 
@@ -4367,10 +4132,8 @@ Les crédits qui lui sont consacrés sont inscrits au titre 3 du programme « Co
 
 ##### Action n° 01 : Prévention des nuisances et des risques industriels
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p100-t279 pages=100 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4392,10 +4155,8 @@ La connaissance de ces éléments se fera dans le cadre du rapport annuel de per
 
 ##### Action n° 02 : Contrôles techniques de sécurité et de métrologie
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p100-t606 pages=100 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4405,12 +4166,9 @@ Crédits demandés pour 2006
 
 <!-- p. 101 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 101 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p101-t110 pages=101 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -4461,7 +4219,6 @@ En ce qui concerne le respect des directives européennes, les résultats des op
 
 <!-- p. 102 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 102 -->
 
 Les crédits correspondants s’établissent à 0,50 M€ en AE et en CP.
 
@@ -4469,10 +4226,8 @@ Au coût actuel des prestations dans ce domaine, ces crédits permettront d’en
 
 ##### Action n° 03 : Contrôle de la sûreté nucléaire et de la radioprotection
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p102-t240 pages=102 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4480,10 +4235,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 4.105.000 | 34.166.586 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p102-t348 pages=102 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -4512,7 +4265,6 @@ L’ASN inscrit son action dans le cadre d’un plan stratégique pluriannuel 20
 
 <!-- p. 103 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 103 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -4558,7 +4310,6 @@ Pour diversifier ses expertises ainsi que pour bénéficier d’autres compéten
 
 <!-- p. 104 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 104 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4570,10 +4321,8 @@ En 2006, l’ASN soutiendra, à hauteur de 156.000 € en AE et CP, les actions 
 
 ##### Action n° 04 : Développement industriel
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p104-t274 pages=104 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4581,10 +4330,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 63.237.650 | 93.038.456 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p104-t382 pages=104 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -4613,7 +4360,6 @@ Les études sont en effet une contribution essentielle à ces deux axes politiqu
 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 105 -->
 
 - Les pôles régionaux (pôles « gestion publique et développement économique ») ont reçu pour mission de développer leur connaissance du tissu local et de rechercher les modalités d’un accompagnement renforcé du développement des entreprises. Le réseau des DRIRE va être particulièrement mobilisé à cet égard en 2006, et le principe de diagnostics du tissu industriel a été généralisé. L’anticipation des mutations donne lieu en outre à des travaux plus spécifiques (bassins, filières …).
 
@@ -4661,7 +4407,6 @@ Dans le cadre de la labellisation des 67 pôles de compétitivité intervenue lo
 
 <!-- p. 106 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 106 -->
 
 - pour les 6 pôles mondiaux, une équipe de 3 personnes (0,30 M€) par an, auxquels il convient d’ajouter 0,04 M€ de moyens de fonctionnement (locaux, matériel, frais de déplacement). Soit au total 0,34 M€ par pôle majeur ;
 
@@ -4674,7 +4419,7 @@ Tous les pôles n’auront pas vocation à être aidés, au taux maximal, sur le
 -b- Des actions sur-mesure qui résulteront de la négociation des contrats de pôles ; en effet, l’aboutissement de ces contrats conduira très certainement à la définition d’actions spécifiques à tel ou tel pôle : soutien au démarrage d’une pépinière d’entreprises, action collective pour une mise à niveau technologique ou logistique (plate-forme informatique de grande puissance) de PME du tissu local, pour les mettre en position de participer au flux d’activité généré par les activités du pôle… L’exemple d’ADER (plan d’accompagnement de la sous-traitance aéronautique en Midi-Pyrénées) est à ce titre très représentatif de ce genre d’actions.
 
 <!-- tableau id=p106-t273 pages=106 -->
-Le montant total estimé pour les pôles de compétitivité en 2006 est de 25,32 M€ en AE.
+- **Titre** : Le montant total estimé pour les pôles de compétitivité en 2006 est de 25,32 M€ en AE.
 
 | Nombre | Structure de gouvernance | Frais de fonctionnement | Comité de pilotage | Actions sur-mesure | Subvention (80 %) |
 | --- | --- | --- | --- | --- | --- |
@@ -4711,7 +4456,6 @@ Le tableau suivant présente un calendrier par type de procédure des délais mo
 
 <!-- p. 107 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 107 -->
 
 <!-- tableau id=p107-t088 pages=107 -->
 |  | Justification 1ère dépense | Fin du programme | Délai total |
@@ -4724,7 +4468,7 @@ Le tableau suivant présente un calendrier par type de procédure des délais mo
 <!-- /tableau -->
 
 <!-- tableau id=p107-t288 pages=107 -->
-Pour les aides en phase stabilisée, un certain nombre de dossiers ne vont pas au terme ou peuvent coûter moins cher que prévu initialement. Ceci implique que les CP restent inférieurs aux AE demandés.
+- **Titre** : Pour les aides en phase stabilisée, un certain nombre de dossiers ne vont pas au terme ou peuvent coûter moins cher que prévu initialement. Ceci implique que les CP restent inférieurs aux AE demandés.
 
 | Intitulé du dispositif ou du regroupement de dispositifs d’intervention | Titre 6 – catégorie 2 |
 | --- | --- |
@@ -4736,10 +4480,8 @@ Pour les aides en phase stabilisée, un certain nombre de dossiers ne vont pas a
 
 ##### Action n° 05 : Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p107-t483 pages=107 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4747,10 +4489,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 40.730.000 | 81.733.269 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p107-t591 pages=107 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -4769,7 +4509,6 @@ o fonction d’état major : 41 ETPT ; o fonctions de pilotage et de gestion des
 
 <!-- p. 108 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 108 -->
 
 * Il s’agit principalement des techniciens du MINEFI redéployés dans d’autres administrations dans le cadre de l’externalisation du contrôle technique des véhicules poids-lourds, ainsi que des agents déployés au sein d’autres structures (laboratoire national de métrologie et d’essai, direction régionale du commerce et de l’artisanat…).)
 
@@ -4807,7 +4546,6 @@ Depuis 2004, un programme immobilier a ainsi été engagé (tant en investisseme
 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 109 -->
 
 Sur cette base, la budgétisation en AE est de 2,30 M€ en 2006 et celle des CP de 5,14 M€. La différence entre AE et CP s’explique par le fait que le dimensionnement des crédits prend en compte les opérations déjà engagées en 2006, ainsi que les projets nouveaux, étudiés au cas par cas.
 
@@ -4819,10 +4557,8 @@ Sur cette base, la budgétisation en AE est de 2,30 M€ en 2006 et celle des CP
 | › dont crédits de paiement au titre des engagements nouveaux |  | 3 400 000 € |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p109-t285 pages=109 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4830,7 +4566,7 @@ Sur cette base, la budgétisation en AE est de 2,30 M€ en 2006 et celle des CP
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 50.840.000 |  | 50.840.000 | 0 |
 |  | Total pour le programme | 322.635.796 |  | 260.648.146 | 61.987.650 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
 
 - l'incidence des autorisations de programme engagées avant 2006 a été calculée au 1er août 2005, les montants mentionnés sont donc susceptibles d'évoluer d'ici au 31 décembre 2005 ;
@@ -4857,7 +4593,6 @@ Ainsi, sur la base d’un montant d’AE de 74,62 M€, le montant de CP à ouvr
 
 <!-- p. 110 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 110 -->
 
 Action n°05 Soutien aux DRIRE
 
@@ -4883,16 +4618,13 @@ Pour cette première année de budgétisation des AE, les dépenses courantes on
 
 <!-- p. 111 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 111 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p111-t241 pages=111 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4903,10 +4635,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 Il s’agit des crédits versés à l’institut national de l’environnement industriel et des risques (INERIS)
 
-### Consolidation des emplois
-
 <!-- tableau id=p111-t425 pages=111 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -4935,7 +4665,6 @@ dans le domaine de l’hygiène des industries extractives :
 
 <!-- p. 112 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 112 -->
 
 - assistance pour l’application de la réglementation sur le contrôle des accidents majeurs mettant en cause des canalisations de gaz, d’hydrocarbures ou de produits chimiques : études de sécurité, justification des mesures préventives, études des mesures de protection en matière d’urbanisme.
 
@@ -4997,7 +4726,6 @@ La présentation complète de cet opérateur, ainsi que les crédits qui y sont 
 
 <!-- p. 113 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 113 -->
 
 ##### Institut de radioprotection et de sûreté nucléaire (IRSN)
 
@@ -5029,7 +4757,6 @@ La présentation complète de cet opérateur figure dans le projet annuel de per
 
 <!-- p. 114 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 114 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -5075,12 +4802,9 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 115 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p115-t130 pages=115 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -5132,7 +4856,6 @@ Placé sous la responsabilité du directeur du personnel, de la modernisation et
 
 <!-- p. 116 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 116 -->
 
 \05. Prestations d’appui et de support ;
 
@@ -5178,13 +4901,11 @@ Pour ce qui est de l’action réalisée pour le compte du MEDD, la traçabilit�
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2006 Programme 127 : Contrôle et prévention des risques technologiques et développement industriel -->
-<!-- pied-page: 117 -->
 
 Enfin, la répartition de la part des coûts de masse salariale des effectifs de la direction générale de l’énergie et des matières premières rattachés à l’action « Politique de l’énergie et des matières premières » du programme « Développement des entreprises » concourant à la réalisation de l’action « Contrôle technique de sécurité et de métrologie » du programme « Contrôle et prévention des risques technologiques et développement industriel » est effectuée au prorata des équivalents temps plein rémunérés (ETPR) participant à sa mise en oeuvre.
 
 <!-- p. 119 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 119 -->
 
 # Programme 199 :
 
@@ -5192,16 +4913,13 @@ Enfin, la répartition de la part des coûts de masse salariale des effectifs de
 
 <!-- p. 120 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 120 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p120-t244 pages=120 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5217,10 +4935,8 @@ Autorisations d’engagement
 | Totaux |  | 1.249.352.458 | 207.675.327 | 33.232.050 | 384.258.775 | 1.874.518.610 | 24.713.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p120-t522 pages=120 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5238,14 +4954,11 @@ Crédits de paiement
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 121 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p121-t174 pages=121 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5261,10 +4974,8 @@ Autorisations d’engagement
 | Totaux | 1.205.527.737 | 172.722.329 | 27.200.000 | 10.153.911 | 1.415.603.977 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p121-t452 pages=121 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5282,12 +4993,9 @@ Crédits de paiement
 
 <!-- p. 122 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 122 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p122-t131 pages=122 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5314,14 +5022,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 123 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 123 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p123-t222 pages=123 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5359,7 +5064,6 @@ Action n°09 (18,41%)
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 124 -->
 
 ### Présentation du programme
 
@@ -5421,7 +5125,6 @@ Les finalités du programme conduisent à l’organiser en neuf actions :
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 125 -->
 
 -L’action « Régulation des communications électroniques et des postes », mise en œuvre par l’Autorité de régulation des communications électroniques et des postes (ARCEP), vise, dans le secteur des communications électroniques, à favoriser l’exercice de la concurrence, à veiller à la fourniture et au financement du service public et, en matière de régulation postale, à concilier le service universel et l’introduction de la concurrence.
 
@@ -5465,7 +5168,6 @@ Afin de garantir aux consommateurs et aux professionnels la qualité des produit
 
 <!-- p. 126 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 126 -->
 
 La DGCCRF soutient la normalisation et les signes officiels de qualité, notamment en collaborant avec l’Agence française de normalisation (AFNOR), avec laquelle elle a conclu une convention financière, et le Comité français d’accréditation (COFRAC), qui a pour fonction de vérifier la compétence des organismes de contrôle, en vue de leur accorder une accréditation.
 
@@ -5501,7 +5203,6 @@ La conduite de l’action par la DGDDI s’organise autour de cinq axes stratég
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 127 -->
 
 -Développer et adapter le dispositif d’information et d’aide aux entreprises, à travers la mise à disposition d’informations statistiques et réglementaires sur le commerce international par des moyens dématérialisés ;
 
@@ -5553,7 +5254,6 @@ Dans le cadre de sa participation aux missions de sécurité et de sûreté, la 
 
 <!-- p. 128 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 128 -->
 
 Ces activités de lutte contre la fraude s’exercent dans un environnement international de plus en plus ouvert et imprévisible, dans lequel les circuits de fraude et les modes opératoires des organisations criminelles évoluent en fonction de leur capacité d’adaptation et de leur réactivité pour déjouer les dispositifs répressifs.
 
@@ -5595,7 +5295,6 @@ A titre d’exemple, concernant les produits non alimentaires, les contrôles pe
 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 129 -->
 
 - Eléments caractéristiques des activités et des moyens mobilisés
 
@@ -5651,7 +5350,6 @@ Pour assurer une application homogène du droit communautaire de la concurrence 
 
 <!-- p. 130 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 130 -->
 
 ##### Action n° 07 : Régulation et contrôle des marchés de l’énergie (CRE)
 
@@ -5701,7 +5399,6 @@ L’Autorité de régulation des communications électroniques et des postes (AR
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 131 -->
 
 -veiller « à la fourniture et au financement de l’ensemble des composantes du service public des télécommunications » dont la loi a réaffirmé le principe dans un environnement concurrentiel. La concurrence doit être compatible avec l’égal accès de tous au service téléphonique. La désignation de l’opérateur ou des opérateurs en charge du service universel se fait désormais sur appel à candidatures ;
 
@@ -5763,7 +5460,6 @@ Pour la DGDDI, le périmètre de l'action «  soutien » correspond :
 
 <!-- p. 132 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 132 -->
 
 - aux services dédiés, tant au niveau central que local, aux fonctions précitées, qu'il s'agisse du pilotage des politiques et services ou de la gestion des moyens (par exemple : commandement et secrétariat général des directions territoriales régionales, services de l'administration centrale, etc.), y compris ceux en charge de la formation professionnelle et des systèmes d'information ;
 
@@ -5811,7 +5507,6 @@ Les neuf objectifs correspondent aux finalités d’intérêt général du progr
 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 133 -->
 
 - Améliorer l’efficacité de la lutte contre les fraudes douanières et la contrebande, en orientant l’action des services douaniers vers les secteurs à hauts risques sociaux et économiques : produits stupéfiants et contrebande de tabacs et d’alcools (objectif n° 4) ;
 
@@ -5855,18 +5550,15 @@ L’indicateur n°4, nombre d’indices de pratiques anticoncurrentielles dans u
 
 <!-- p. 134 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 134 -->
-
-###### Indicateur n° 1 : Montant des saisies de marchandises de contrefaçon.
 
 <!-- tableau id=p134-t097 pages=134 -->
-Indicateur n° 1 : Montant des saisies de marchandises de contrefaçon.
+- **Titre** : Indicateur n° 1 : Montant des saisies de marchandises de contrefaçon.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | M€ | 116,5 |  | 184* | 115 | 125 | 135** |
 
-* Au cours de l’année 2004, la DGDDI a saisi de manière exceptionnelle près de 3,5 millions d’articles contrefaisants, soit 75% de plus qu’en 2003 et près de 3 fois plus qu’en 2002. **La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
+- **Note** : * Au cours de l’année 2004, la DGDDI a saisi de manière exceptionnelle près de 3,5 millions d’articles contrefaisants, soit 75% de plus qu’en 2003 et près de 3 fois plus qu’en 2002. **La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
@@ -5883,10 +5575,8 @@ Les prévisions sont établies à partir des résultats constatés et en consid�
 
 Source des données : système d’information de la DGDDI.
 
-###### Indicateur n° 2 : Taux de mise en conformité après contrôles effectués à la suite de rappels à règlementation
-
 <!-- tableau id=p134-t407 pages=134 -->
-Indicateur n° 2 : Taux de mise en conformité après contrôles effectués à la suite de rappels à règlementation
+- **Titre** : Indicateur n° 2 : Taux de mise en conformité après contrôles effectués à la suite de rappels à règlementation
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5915,12 +5605,9 @@ Source des données : système d’information de la DGCCRF.
 
 <!-- p. 135 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 135 -->
-
-###### Indicateur n° 3 : Taux de suite opérationnelle des indices transmis aux services spécialisés
 
 <!-- tableau id=p135-t097 pages=135 -->
-Indicateur n° 3 : Taux de suite opérationnelle des indices transmis aux services spécialisés
+- **Titre** : Indicateur n° 3 : Taux de suite opérationnelle des indices transmis aux services spécialisés
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5944,10 +5631,8 @@ Cet indicateur est complété par la mention des valeurs absolues associées aux
 
 Source des données : Système d’information de la DGCCRF.
 
-###### Indicateur n° 4 : Nombre d’indices de pratiques anticoncurrentielles dans un secteur défini/nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB)
-
 <!-- tableau id=p135-t404 pages=135 -->
-Indicateur n° 4 : Nombre d’indices de pratiques anticoncurrentielles dans un secteur défini/nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB)
+- **Titre** : Indicateur n° 4 : Nombre d’indices de pratiques anticoncurrentielles dans un secteur défini/nombre total d’indices recueillis (comparé à la part de ce secteur dans le PIB)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | (*) cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5970,7 +5655,6 @@ Source des données : système d’information de la DGCCRF.
 
 <!-- p. 136 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 136 -->
 
 ###### Objectif n° 2 (du point de vue de l’usager) : Rendre des décisions de qualité dans les délais.
 
@@ -5982,10 +5666,8 @@ Pour l’ARCEP et la CRE, qui connaissent une forte augmentation des dossiers à
 
 Les deux premiers indicateurs mesurent  les délais moyens de réponse des trois AAI, tandis que le troisième porte sur la qualité finale des décisions, mesurée par le taux d’annulation des décisions sur la forme.
 
-###### Indicateur n° 1 : Délai moyen de réponse aux demandes d’avis
-
 <!-- tableau id=p136-t319 pages=136 -->
-Indicateur n° 1 : Délai moyen de réponse aux demandes d’avis
+- **Titre** : Indicateur n° 1 : Délai moyen de réponse aux demandes d’avis
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6007,10 +5689,8 @@ Conseil de la concurrence : pas de délai légal, sauf le délai de 3 mois pour 
 
 ###### Source des données : AAI.
 
-###### Indicateur n° 2 : Délai de traitement des différends et plaintes
-
 <!-- tableau id=p136-t601 pages=136 -->
-Indicateur n° 2 : Délai de traitement des différends et plaintes
+- **Titre** : Indicateur n° 2 : Délai de traitement des différends et plaintes
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6029,16 +5709,13 @@ Commission de régulation de l’énergie : délai légal de 2 mois, avec possib
 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 137 -->
 
 Conseil de la concurrence : pas de délai légal, le sous-indicateur mesure le délai moyen de traitement des contentieux.
 
 ###### Source des données : AAI.
 
-###### Indicateur n° 3 : Taux d’annulation sur la forme des décisions prononcées dans l’année
-
 <!-- tableau id=p137-t155 pages=137 -->
-Indicateur n° 3 : Taux d’annulation sur la forme des décisions prononcées dans l’année
+- **Titre** : Indicateur n° 3 : Taux d’annulation sur la forme des décisions prononcées dans l’année
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6052,7 +5729,7 @@ Indicateur n° 3 : Taux d’annulation sur la forme des décisions prononcées d
 Les taux rapportent le nombre de décisions annulées au nombre de décisions rendues.
 
 <!-- tableau id=p137-t306 pages=137 -->
-Afin de faciliter la lecture de cet indicateur, les valeurs absolues associées aux résultats obtenus sont communiquées ci-après :
+- **Titre** : Afin de faciliter la lecture de cet indicateur, les valeurs absolues associées aux résultats obtenus sont communiquées ci-après :
 
 |  | 2003 | 2004 |
 | --- | --- | --- |
@@ -6070,10 +5747,8 @@ ARCEP CRÉ Conseil de la concurrence
 
 L’objectif est d’obtenir que les produits (non alimentaires ou alimentaires) dangereux pour la sécurité physique du consommateur disparaissent du marché. Cet objectif, qui contribue ainsi à la réduction des accidents domestiques, est  un objectif socio-économique lié à une directive communautaire et à un règlement qui entre en application, pour les produits alimentaires, en 2005 (pour la plupart des autres produits courants destinés au consommateur final, c’est obligatoire depuis 2004). Les professionnels ont ainsi l’obligation de signaler les produits dangereux à la DGCCRF, cette dernière devant réagir très rapidement au cas par cas (ex : analyse du produit, mesure réglementaire de retrait de la vente, contrôle complémentaire dans l’entreprise). L’indicateur permet de s’assurer que le délai maximal (30 jours) de traitement de cette nouvelle procédure sera respecté. Le traitement consiste pour chaque direction régionale concernée à transmettre une fiche de conclusion (en indiquant notamment si une contre-visite pour vérification sur place est effectuée) à l’unité d’alerte située en administration centrale.
 
-###### Indicateur n° 1 : Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours et taux de contre-visites chez les entreprises déclarant le signalant
-
 <!-- tableau id=p137-t624 pages=137 -->
-Indicateur n° 1 : Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours et taux de contre-visites chez les entreprises déclarant le signalant
+- **Titre** : Indicateur n° 1 : Taux de fiches de conclusion transmises à l’unité d’alerte dans les 30 jours et taux de contre-visites chez les entreprises déclarant le signalant
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6083,7 +5758,6 @@ Indicateur n° 1 : Taux de fiches de conclusion transmises à l’unité d’ale
 
 <!-- p. 138 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 138 -->
 
 ###### Précisions méthodologiques :
 
@@ -6117,12 +5791,9 @@ Sur le plan opérationnel, l’action répressive de la DGDDI s’inscrit dans l
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 139 -->
-
-###### Indicateur n° 1 : Montant des saisies de stupéfiants, de tabacs et d’alcools de contrebande (valeur des marchandises saisies).
 
 <!-- tableau id=p139-t107 pages=139 -->
-Indicateur n° 1 : Montant des saisies de stupéfiants, de tabacs et d’alcools de contrebande (valeur des marchandises saisies).
+- **Titre** : Indicateur n° 1 : Montant des saisies de stupéfiants, de tabacs et d’alcools de contrebande (valeur des marchandises saisies).
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6163,14 +5834,11 @@ Cette démarche prolonge les orientations et réglementations fixées au niveau 
 
 <!-- p. 140 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 140 -->
 
 L’indicateur rend compte du niveau d’incidence directe de l’intervention de la DGDDI sur les flux de marchandises, au moment de leur placement sous un régime douanier. L’objectif est de réduire progressivement ce délai et de tendre vers une harmonisation nationale.
 
-###### Indicateur n° 1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
-
 <!-- tableau id=p140-t159 pages=140 -->
-Indicateur n° 1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
+- **Titre** : Indicateur n° 1 : Délai moyen d’immobilisation des marchandises dédouanées dans la journée
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6198,10 +5866,8 @@ Cet objectif vise à répondre aux demandes d’information des publics externes
 
 - S’agissant de l’évaluation de la satisfaction des usagers, et compte tenu de caractéristiques spécifiques à la DGDDI et à la DGCCRF en ce qui concerne les modes de communication avec les usagers, deux mesures distinctes sont retenues : la qualité de l’accueil dans les services pour la DGDDI, et la qualité des réponses aux demandes d’information écrites pour la DGCCRF.
 
-###### Indicateur n° 1 : Taux de prise en charge des appels reçus par les centres nationaux d’appel et d’information
-
 <!-- tableau id=p140-t605 pages=140 -->
-Indicateur n° 1 : Taux de prise en charge des appels reçus par les centres nationaux d’appel et d’information
+- **Titre** : Indicateur n° 1 : Taux de prise en charge des appels reçus par les centres nationaux d’appel et d’information
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6219,16 +5885,13 @@ Pour la DGDDI, les résultats attendus correspondent à la phase de lancement et
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 141 -->
 
 Pour la DGCCRF, les prévisions 2005 à 2008 tiennent compte du fait que le service interministériel d’accueil téléphonique « 3939 » vient en support de premier niveau.
 
 Source des données : Systèmes d’information de la DGDDI et de la DGCCRF.
 
-###### Indicateur n° 2 : Taux de satisfaction des usagers
-
 <!-- tableau id=p141-t165 pages=141 -->
-Indicateur n° 2 : Taux de satisfaction des usagers
+- **Titre** : Indicateur n° 2 : Taux de satisfaction des usagers
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6262,18 +5925,15 @@ Pour faire progresser le ratio temps consacré aux enquêtes rapporté au temps 
 
 <!-- p. 142 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 142 -->
-
-###### Indicateur n° 1 : Taux de disponibilité opérationnelle des unités de surveillance (DGDDI).
 
 <!-- tableau id=p142-t097 pages=142 -->
-Indicateur n° 1 : Taux de disponibilité opérationnelle des unités de surveillance (DGDDI).
+- **Titre** : Indicateur n° 1 : Taux de disponibilité opérationnelle des unités de surveillance (DGDDI).
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 62,5 |  | 64,7 | 66 | 67 | 68* |
 
-* La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
+- **Note** : * La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
@@ -6286,10 +5946,8 @@ Les prévisions sont établies à partir de l’évaluation du renforcement des 
 
 Source des données : système d’information de la DGDDI.
 
-###### Indicateur n° 2 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF)
-
 <!-- tableau id=p142-t366 pages=142 -->
-Indicateur n° 2 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF)
+- **Titre** : Indicateur n° 2 : Temps consacré aux enquêtes (concurrence et marchés publics, protection économique du consommateur, qualité loyauté, sécurité du consommateur) rapporté au temps total travaillé (DGCCRF)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6304,16 +5962,14 @@ La recherche du meilleur équilibre entre la fluidité des trafics commerciaux e
 
 L’efficience des contrôles est mesurée par le montant moyen des droits ou taxes redressés par agent ou par enquête. L’évolution du montant des droits redressés par agent ou par enquête est en effet en partie liée à l’efficacité des contrôles exercés et à la part des effectifs qui leur est consacrée.
 
-###### Indicateur n° 1 : Montant moyen des droits ou taxes redressés par agent.
-
 <!-- tableau id=p142-t670 pages=142 -->
-Indicateur n° 1 : Montant moyen des droits ou taxes redressés par agent.
+- **Titre** : Indicateur n° 1 : Montant moyen des droits ou taxes redressés par agent.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | 70 650 |  | 80 325 | 83 000 | 85 000 | 86 000* |
 
-* La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
+- **Note** : * La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
@@ -6322,22 +5978,19 @@ L’indicateur est disponible trimestriellement et annuellement.
 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 143 -->
 
 Les prévisions sont établies sur la base d’un maintien de l’effort soutenu des services de contrôle, tout en tenant compte de l’incidence sur les résultats de la tendance à la baisse de certaines taxations entrant dans le calcul de l’indicateur, notamment les droits de douane et assimilés.
 
 Source des données : système d’information de la DGDDI.
 
-###### Indicateur n° 2 : Montant moyen des droits redressés par enquête.
-
 <!-- tableau id=p143-t202 pages=143 -->
-Indicateur n° 2 : Montant moyen des droits redressés par enquête.
+- **Titre** : Indicateur n° 2 : Montant moyen des droits redressés par enquête.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | 18 000 |  | 21 400 | 21 500 | 22 000 | 22 500* |
 
-* La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
+- **Note** : * La cible de résultats est susceptible d’être ajustée dans le cadre du contrat de performance 2006-2008 de la DGDDI, en préparation.
 <!-- /tableau -->
 
 ###### Précisions méthodologiques :
@@ -6356,10 +6009,8 @@ S’agissant de la mission de contrôle du service universel de La Poste,  l’A
 
 La CRÉ est en charge de l'évaluation de la contribution au service public de l’électricité (CSPE) et du suivi de son recouvrement en liaison avec la Caisse des Dépôts et Consignations. La CRÉ assure le contrôle des déclarations reçues et la relance des sites de consommations identifiés comme étant en défaut de paiement. La Caisse des des dépôts et consignations réalise, par ailleurs, le recouvrement de la CSPE. La performance de l’action de la CRÉ dans l’optimisation de la collecte des contributions au service public de l’électricité, est mesurée par sa réactivité dans la réalisation des relances (indicateur n°2).
 
-###### Indicateur n° 1 : Taux de recouvrement des différentes taxes et redevances perçues par l’ARCEP
-
 <!-- tableau id=p143-t655 pages=143 -->
-Indicateur n° 1 : Taux de recouvrement des différentes taxes et redevances perçues par l’ARCEP
+- **Titre** : Indicateur n° 1 : Taux de recouvrement des différentes taxes et redevances perçues par l’ARCEP
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6368,14 +6019,13 @@ Indicateur n° 1 : Taux de recouvrement des différentes taxes et redevances per
 
 <!-- p. 144 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 144 -->
 
 ###### Précisions méthodologiques :
 
 Le taux rapporte les montants encaissés en année n aux montants facturés en année n. Certains montants encaissés en année n ont pu être facturés dans les années antérieures à l’année n.
 
 <!-- tableau id=p144-t153 pages=144 -->
-Afin de faciliter la lecture de cet indicateur, les valeurs absolues associées aux résultats obtenus sont communiquées ci-après :
+- **Titre** : Afin de faciliter la lecture de cet indicateur, les valeurs absolues associées aux résultats obtenus sont communiquées ci-après :
 
 |  | Unités | 2003 › Réalisation | 2004 › Réalisation |
 | --- | --- | --- | --- |
@@ -6385,10 +6035,8 @@ Afin de faciliter la lecture de cet indicateur, les valeurs absolues associées 
 
 ###### Source des données : ARCEP.
 
-###### Indicateur n° 2 : Délai moyen de relance des contributeurs déclarés à la contribution au service public de l’électricité (CSPE) en défaut de paiement
-
 <!-- tableau id=p144-t286 pages=144 -->
-Indicateur n° 2 : Délai moyen de relance des contributeurs déclarés à la contribution au service public de l’électricité (CSPE) en défaut de paiement
+- **Titre** : Indicateur n° 2 : Délai moyen de relance des contributeurs déclarés à la contribution au service public de l’électricité (CSPE) en défaut de paiement
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6403,16 +6051,13 @@ Il s’agit du délai moyen entre l'expiration du délai de déclaration et l'en
 
 <!-- p. 145 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 145 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p145-t240 pages=145 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6432,10 +6077,8 @@ Il s’agit du délai moyen entre l'expiration du délai de déclaration et l'en
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p145-t589 pages=145 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -6445,12 +6088,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  | 9.124 | 8.724 | -400 | 410.160.144 |
 | Total |  | 23.049 | 22.784 | -265 | 1.229.614.876 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 146 -->
 
 ##### Éléments sur les effets de structure
 
@@ -6476,10 +6118,8 @@ Comme l’indique le tableau ci-dessus la structure des emplois du programme se 
 
 Pour l’année 2006, l’évolution des emplois du programme est retracée dans les tableaux ci-après.
 
-##### LES HYPOTHÈSES DE SORTIES SONT LES SUIVANTES
-
 <!-- tableau id=p146-t348 pages=146 -->
-LES HYPOTHÈSES DE SORTIES SONT LES SUIVANTES
+- **Titre** : LES HYPOTHÈSES DE SORTIES SONT LES SUIVANTES
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -6492,10 +6132,8 @@ Il est précisé que le schéma retenu pour les prévisions de départ prend en 
 
 Au total, les flux de sorties sont donc estimés à 1 538 ETPT.
 
-##### LES HYPOTHÈSES D’ENTRÉES SONT, QUANT À ELLES, DÉTAILLÉES DANS LE TABLEAU CI-APRÈS
-
 <!-- tableau id=p146-t530 pages=146 -->
-LES HYPOTHÈSES D’ENTRÉES SONT, QUANT À ELLES, DÉTAILLÉES DANS LE TABLEAU CI-APRÈS
+- **Titre** : LES HYPOTHÈSES D’ENTRÉES SONT, QUANT À ELLES, DÉTAILLÉES DANS LE TABLEAU CI-APRÈS
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -6511,10 +6149,9 @@ Cependant, et compte tenu du caractère prioritaire, des créations d’emplois 
 
 <!-- p. 147 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 147 -->
 
 <!-- tableau id=p147-t091 pages=147 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 |  | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -6550,12 +6187,9 @@ Le PLF 2006 prévoit également une provision pour la mise en place d’un dispo
 
 <!-- p. 148 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 148 -->
-
-##### Effectifs et activité des services
 
 <!-- tableau id=p148-t122 pages=148 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -6597,7 +6231,6 @@ Concernant la Commission de régulation de l’énergie : cinq ans après sa cr�
 
 <!-- p. 149 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 149 -->
 
 L’ensemble des effectifs de catégorie A représente 92,5% du total des emplois. Cette répartition, effectuée selon le critère de l’indice moyen de ces catégories, s’explique par le fait que la majorité des effectifs de la CRE est constituée de cadres recrutés sur des emplois de contractuels.
 
@@ -6639,7 +6272,6 @@ Les dépenses liées à l’action sociale interministérielle sont estimées, p
 
 <!-- p. 150 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 150 -->
 
 o l’action sociale du ministère L'action sociale ministérielle est mise en oeuvre dans le cadre d'une politique ministérielle, s'adressant à l'ensemble des agents, quel que soit leur programme de rattachement. Elle est animée et conduite par la direction du personnel, de la modernisation et de l’administration.
 
@@ -6649,10 +6281,8 @@ Les crédits qui lui sont consacrés sont inscrits au Titre 3 du programme « Co
 
 ##### Action n° 01 : Régulation concurrentielle des marchés
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p150-t276 pages=150 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6660,10 +6290,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 0 | 55.088.527 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p150-t379 pages=150 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -6690,14 +6318,11 @@ Les crédits d’investissement de l’action n°01 sont inscrits dans l’actio
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 151 -->
 
 ##### Coûts synthétiques
 
-###### Dépenses par nature
-
 <!-- tableau id=p151-t122 pages=151 -->
-Dépenses par nature
+- **Titre** : Dépenses par nature
 
 | Action n°1 | Nombre d'unités d'œuvre | Coût unitaire moyen |
 | --- | --- | --- |
@@ -6718,10 +6343,8 @@ Définition d’une action de contrôle : il s’agit d’un contrôle sur un pr
 
 ##### Action n° 02 : Protection économique du consommateur
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p151-t437 pages=151 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6729,10 +6352,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 12.200.000 | 106.202.566 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p151-t540 pages=151 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -6749,7 +6370,6 @@ Outre les crédits de rémunérations afférents à ces effectifs, cette action 
 
 <!-- p. 152 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 152 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -6783,10 +6403,8 @@ En PLF 2006, les crédits destinés aux associations de consommateurs et au CRED
 
 ##### Coûts synthétiques
 
-###### Dépenses par nature
-
 <!-- tableau id=p152-t617 pages=152 -->
-Dépenses par nature
+- **Titre** : Dépenses par nature
 
 | Action n°2 | Nombre d'unités d'œuvre | Coût unitaire moyen |
 | --- | --- | --- |
@@ -6799,16 +6417,13 @@ Les coûts présentés dans le tableau ci-dessus sont calculés à partir des cr
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 153 -->
 
 Le nombre de jours enquêteurs sur le terrain pour l’action n° 02 est issu du logiciel « AGAT ».
 
 ##### Action n° 03 : Maîtrise et régulation des flux de marchandises
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p153-t160 pages=153 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6816,10 +6431,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 410.356.235 | 750.345.197 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p153-t263 pages=153 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -6864,7 +6477,6 @@ Un montant de 2,67 M€ est inscrit au titre des dépenses informatiques relativ
 
 <!-- p. 154 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 154 -->
 
 Le solde des crédits de fonctionnement (1,01 M€) correspond aux dépenses prévues au titre des achats de véhicules et de matériels divers.
 
@@ -6902,12 +6514,9 @@ La ventilation par action des crédits hors titre 2 a été effectuée par une a
 
 <!-- p. 155 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 155 -->
-
-###### Déterminants physiques de la dépense :
 
 <!-- tableau id=p155-t107 pages=155 -->
-Déterminants physiques de la dépense :
+- **Titre** : Déterminants physiques de la dépense :
 
 |  |  |
 | --- | --- |
@@ -6927,10 +6536,8 @@ Déterminants physiques de la dépense :
 
 ##### Action n° 04 : Protection de l’espace national et européen
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p155-t463 pages=155 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -6940,12 +6547,9 @@ Crédits demandés pour 2006
 
 <!-- p. 156 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 156 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p156-t105 pages=156 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  |  |  |
 | --- | --- | --- |
@@ -6998,7 +6602,6 @@ L’année 2006 verra également la poursuite des chantiers de construction des 
 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 157 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -7010,10 +6613,8 @@ La subvention qui sera versée à la collectivité départementale de Mayotte (c
 
 ###### Dépenses par nature
 
-###### Déterminants physiques de la dépense :
-
 <!-- tableau id=p157-t230 pages=157 -->
-Déterminants physiques de la dépense :
+- **Titre** : Déterminants physiques de la dépense :
 
 |  |  |
 | --- | --- |
@@ -7035,14 +6636,11 @@ Le coût direct économique de chaque service opérationnel de la surveillance i
 
 <!-- p. 158 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 158 -->
 
 ##### Action n° 05 : Sécurité du consommateur
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p158-t147 pages=158 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7050,10 +6648,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 250.000 | 39.019.069 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p158-t250 pages=158 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -7084,12 +6680,9 @@ Les crédits d’investissement de l’action n°05 sont inscrits dans l’actio
 
 <!-- p. 159 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 159 -->
-
-##### Coûts synthétiques
 
 <!-- tableau id=p159-t105 pages=159 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Action n°5 | Nombre d'unités d'œuvre | Coût unitaire moyen |
 | --- | --- | --- |
@@ -7104,10 +6697,8 @@ Le nombre de jours enquêteurs sur le terrain pour l’action n° 05 est issu du
 
 ##### Action n° 06 : Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p159-t337 pages=159 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7115,10 +6706,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 2.541.027 | 11.430.205 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p159-t440 pages=159 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -7145,7 +6734,6 @@ En PLF 2006, le Conseil de la concurrence propose de reconduire sa dotation au n
 
 <!-- p. 160 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 160 -->
 
 Pour 2006, les dépenses de fonctionnement courant sont estimées à 735 500 €, soit 29 % du total des dépenses de fonctionnement. Parmi ces dépenses, 173 500 € seront dédiés à l’aménagement du site Opéra et au déménagement du site de Valois (130 000 € au titre du mobilier, 28 500 € au titre du matériel technique et de bureau et 15 000 € au titre des véhicules).
 
@@ -7185,10 +6773,8 @@ La ventilation des dépenses informatiques, hors coût des réseaux s’élevant
 
 ##### Action n° 07 : Régulation et contrôle des marchés de l’énergie (CRE)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p160-t514 pages=160 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7196,10 +6782,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 7.390.000 | 17.659.819 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p160-t618 pages=160 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -7214,7 +6798,6 @@ Outre les crédits de rémunérations afférents à ces effectifs, cette action 
 
 <!-- p. 161 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 161 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -7268,7 +6851,6 @@ La superficie des  locaux de la CRE est prévue pour accueillir les effectifs qu
 
 <!-- p. 162 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 162 -->
 
 ##### DÉPENSES D’INFORMATIQUE (HORS CONSOMMABLES LIÉS À LA BUREAUTIQUE INCLUS DANS LES DEPENSES DE
 
@@ -7295,7 +6877,7 @@ Les dépenses informatiques de la CRE pour 2006 s’élèveront à 275 200 €, 
 Les crédits de fonctionnement de la CRE s’élèveront en 2006 à 7,39 M€.
 
 <!-- tableau id=p162-t395 pages=162 -->
-Rapporté à ses effectifs, le coût moyen annuel par agent des dépenses de fonctionnement a évolué, depuis 2001, de la façon suivante :
+- **Titre** : Rapporté à ses effectifs, le coût moyen annuel par agent des dépenses de fonctionnement a évolué, depuis 2001, de la façon suivante :
 
 |  |  |
 | --- | --- |
@@ -7312,10 +6894,8 @@ L’essentiel des dépenses de fonctionnement de la Commission est constitué de
 
 ##### Action n° 08 : Régulation des communications électroniques et des postes (ARCEP)
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p162-t611 pages=162 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7325,12 +6905,9 @@ Crédits demandés pour 2006
 
 <!-- p. 163 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 163 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p163-t105 pages=163 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  |  |  |
 | --- | --- | --- |
@@ -7385,14 +6962,11 @@ Les autres dépenses immobilières concernent les frais d’aménagement pour un
 
 <!-- p. 164 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 164 -->
 
 ##### Action n° 09 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p164-t147 pages=164 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -7400,10 +6974,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 94.073.660 | 334.927.655 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p164-t250 pages=164 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -7442,7 +7014,6 @@ Cette action porte également les dépenses de fonctionnement relatives à l’a
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 165 -->
 
 Les moyens matériels attribués pour les enquêtes et le pilotage comptent cinq catégories principales de dépenses de fonctionnement :
 
@@ -7478,7 +7049,6 @@ Cette expérimentation sur le programme « régulation et sécurisation des éch
 
 <!-- p. 166 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 166 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -7524,14 +7094,11 @@ Concernant la DGCCRF, les coûts présentés dans le tableau ci-dessous sont cal
 
 <!-- p. 167 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 167 -->
 
 Ces coûts représentent des ratios indicatifs des frais de fonctionnement nécessaires à l’activité « cœur de métier » de la DGCCRF, à savoir faire respecter les règles de concurrence, celles relatives à la protection économique du consommateur et de la sécurité des produits alimentaires afin de développer un marché loyal.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p167-t181 pages=167 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -7539,7 +7106,7 @@ Ces coûts représentent des ratios indicatifs des frais de fonctionnement néce
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 54.967.330 |  | 24.461.999 | 30.505.331 |
 |  | Total pour le programme | 1.929.485.940 |  | 1.861.168.610 | 68.317.330 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. Il est précisé que :
 <!-- /tableau -->
 
 - l'incidence des autorisations de programme engagées avant 2006 a été calculée au 1er août 2005, les montants mentionnés sont donc susceptibles d'évoluer d'ici au 31 décembre 2005 ; ces montants tiennent compte des opérations immobilières dont la maîtrise d'ouvrage est assurée par la direction du personnel, de la modernisation et de l'administration pour le compte de la DGCCRF (0,2M€) et de la DGDDI (0,4M€) ;
@@ -7576,7 +7143,6 @@ Les crédits demandés permettront également de poursuivre la construction de d
 
 <!-- p. 168 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 168 -->
 
 2) En outre, une partie du programme d’études 2006 de l’Autorité de régulation des communications électroniques et des postes, action 08 Régulation des télécommunications électroniques et des postes, fera l’objet d’autorisations d’engagement en fin d’exercice. Il s’agit notamment des études et analyses de marchés qui seront effectuées dans le domaine postal. Ces études seront engagées au quatrième trimestre 2006 et payées en 2006 et 2007. Il est prévu en 2006, l’ouverture au titre des analyses et études de 1,7 M€ en AE et 1,3 M€ en CP.
 
@@ -7586,16 +7152,13 @@ Pour cette première année de budgétisation des AE, les dépenses ont été ca
 
 <!-- p. 169 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 169 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p169-t241 pages=169 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7616,10 +7179,8 @@ L’Institut réalise des essais comparatifs, il conduit des études économique
 
 Ses travaux participent à l’accroissement de la qualité des produits et des services, et à l’évolution de la législation.
 
-### Consolidation des emplois
-
 <!-- tableau id=p169-t554 pages=169 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -7628,10 +7189,8 @@ Consolidation des emplois
 | Total général |  | 23.124 | 22.859 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p169-t686 pages=169 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -7641,7 +7200,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 170 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 170 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -7691,12 +7249,9 @@ Soutien
 
 <!-- p. 171 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 171 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p171-t136 pages=171 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -7738,7 +7293,6 @@ Pour la DGCCRF, cette action comprend des dépenses des services exerçant des f
 
 <!-- p. 172 -->
 <!-- entete-page: PLF 2006 Programme 199 : Régulation et sécurisation des échanges de biens et services -->
-<!-- pied-page: 172 -->
 
 ###### Présentation des fonctions de soutien du programme « Conduite et pilotage des politiques économique, financière et industrielle ».
 
@@ -7792,7 +7346,6 @@ La part des coûts de la DGDDI inscrits sur l’action « Soutien » du programm
 
 <!-- p. 173 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 173 -->
 
 # Programme 174 :
 
@@ -7800,16 +7353,13 @@ La part des coûts de la DGDDI inscrits sur l’action « Soutien » du programm
 
 <!-- p. 174 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 174 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p174-t244 pages=174 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7820,10 +7370,8 @@ Autorisations d’engagement
 | Totaux |  | 13.224.000 | 14.000.000 | 647.894.453 | 675.118.453 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p174-t416 pages=174 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7836,14 +7384,11 @@ Crédits de paiement
 
 <!-- p. 175 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 175 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p175-t174 pages=175 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -7854,10 +7399,8 @@ Autorisations d’engagement
 | Totaux | 14.321.000 | 17.000.000 | 625.124.000 | 656.445.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p175-t346 pages=175 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -7870,12 +7413,9 @@ Crédits de paiement
 
 <!-- p. 176 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 176 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p176-t131 pages=176 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7894,14 +7434,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 177 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 177 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p177-t222 pages=177 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7924,7 +7461,6 @@ Action n°04 (86,83%)
 
 <!-- p. 178 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 178 -->
 
 ### Présentation du programme
 
@@ -7978,7 +7514,6 @@ Le premier BOP, dirigé par le responsable de programme, rassemble l’ensemble 
 
 <!-- p. 179 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 179 -->
 
 Le second, confié au Directeur de l’Action Régionale, de la Qualité et de la Sécurité Industrielle, rassemble les crédits de la DARQSI. Vingt-cinq unités opérationnelles gèrent ces crédits : une pour l’administration centrale et une par DRIRE.
 
@@ -8028,7 +7563,6 @@ Au total, 50% des sites diagnostiqués à risque font l’objet d’une prescrip
 
 <!-- p. 180 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 180 -->
 
 ###### Organisation mise en place
 
@@ -8078,7 +7612,6 @@ Jusqu’en 1994, les sociétés minières pouvaient légalement introduire dans 
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 181 -->
 
 Depuis la loi après-mines du 30 mars 1999, l’Etat indemnise les biens grevés d’une telle clause dès lors que leur propriétaire, à condition qu’il soit une collectivité locale ou une personne physique, subit un sinistre minier.
 
@@ -8130,7 +7663,6 @@ Pour répondre aux finalités de l’action, l’Etat a mis en place des pôles 
 
 <!-- p. 182 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 182 -->
 
 ##### Action n° 04 : Prestations à certains retraités des mines
 
@@ -8178,7 +7710,6 @@ Partant des attentes des bénéficiaires et de l’analyse des finalités du pro
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 183 -->
 
 Le programme poursuit une finalité consistant à assurer l’arrêt de l’exploitation minière dans les meilleures conditions possibles en tenant compte, notamment, des besoins de sécurité des personnes et des biens exprimés par les citoyens et les collectivités territoriales. Pour répondre à ce besoin, un des leviers majeurs du programme mis en œuvre est la mise en place de plans de prévention des risques miniers (PPRM) sur les sites à risques qui consistent notamment à assurer la sécurité sur ces sites.
 
@@ -8192,10 +7723,8 @@ Trois étapes sont nécessaires à la satisfaction de l’objectif :
 
 La performance relative à cet objectif est appréciée, d’une part à travers la mesure de la qualité de l’identification des risques par les études d’aléa (indicateur n°1), d’autre part à travers l’effectivité de la mise en sécurité des concessions après travaux (indicateur n°2).
 
-###### Indicateur n° 1 : Nombre de sinistres constatés sur des terrains miniers inventoriés et non réputés à risque.
-
 <!-- tableau id=p183-t293 pages=183 -->
-Indicateur n° 1 : Nombre de sinistres constatés sur des terrains miniers inventoriés et non réputés à risque.
+- **Titre** : Indicateur n° 1 : Nombre de sinistres constatés sur des terrains miniers inventoriés et non réputés à risque.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8214,10 +7743,8 @@ Terrain minier inventorié et non réputé à risque : terrain sur lequel a ét�
 
 Source des données : Les données seront collectées par les DRIRE.
 
-###### Indicateur n° 2 : Nombre de sinistres constatés sur des concessions mises en sécurité
-
 <!-- tableau id=p183-t489 pages=183 -->
-Indicateur n° 2 : Nombre de sinistres constatés sur des concessions mises en sécurité
+- **Titre** : Indicateur n° 2 : Nombre de sinistres constatés sur des concessions mises en sécurité
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8242,7 +7769,6 @@ Il s’agit d’améliorer la qualité de l’action de l’administration tant 
 
 <!-- p. 184 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 184 -->
 
 Un bon diagnostic, en permettant de prévoir correctement les travaux à réaliser, est un préalable indispensable au démarrage de la procédure sur de bonnes bases.
 
@@ -8252,10 +7778,8 @@ Enfin, un cadrage et un suivi rigoureux du travail de l’entreprise, permettant
 
 Cette performance sera mesurée par un indicateur de maîtrise du coût des travaux (indicateur n°1) et par un indicateur de maîtrise des délais de réalisation des travaux (indicateur n°2).
 
-###### Indicateur n° 1 : Ecart moyen entre les devis et le coût des travaux in fine pour les chantiers achevés dans l’année.
-
 <!-- tableau id=p184-t223 pages=184 -->
-Indicateur n° 1 : Ecart moyen entre les devis et le coût des travaux in fine pour les chantiers achevés dans l’année.
+- **Titre** : Indicateur n° 1 : Ecart moyen entre les devis et le coût des travaux in fine pour les chantiers achevés dans l’année.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8266,10 +7790,8 @@ Indicateur n° 1 : Ecart moyen entre les devis et le coût des travaux in fine p
 
 Source des données : Les données seront collectées par les DRIRE.
 
-###### Indicateur n° 2 : Ecart moyen entre le nombre de mois prévus et le nombre de mois constatés pour la réalisation des travaux pour les chantiers achevés dans l’année
-
 <!-- tableau id=p184-t344 pages=184 -->
-Indicateur n° 2 : Ecart moyen entre le nombre de mois prévus et le nombre de mois constatés pour la réalisation des travaux pour les chantiers achevés dans l’année
+- **Titre** : Indicateur n° 2 : Ecart moyen entre le nombre de mois prévus et le nombre de mois constatés pour la réalisation des travaux pour les chantiers achevés dans l’année
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8288,10 +7810,8 @@ La satisfaction des usagers est liée tant au délai dans lesquels ils sont inde
 
 Pour autant, satisfaire l’usager à n’importe quel coût ne traduit pas une performance, d’où la nécessité de veiller à rester dans une fourchette de coûts jugés raisonnables (indicateurs n°3).
 
-###### Indicateur n° 1 : Délai moyen d’indemnisation des expropriés.
-
 <!-- tableau id=p184-t614 pages=184 -->
-Indicateur n° 1 : Délai moyen d’indemnisation des expropriés.
+- **Titre** : Indicateur n° 1 : Délai moyen d’indemnisation des expropriés.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8306,12 +7826,9 @@ Mode de calcul : nombre moyen de mois constaté, pour l’ensemble des expropri�
 
 <!-- p. 185 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 185 -->
-
-###### Indicateur n° 2 : Pourcentage des expropriations réglées à l’amiable.
 
 <!-- tableau id=p185-t097 pages=185 -->
-Indicateur n° 2 : Pourcentage des expropriations réglées à l’amiable.
+- **Titre** : Indicateur n° 2 : Pourcentage des expropriations réglées à l’amiable.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8324,10 +7841,8 @@ Source des données : Les données seront collectées par les DRIRE.
 
 Le nombre d’expropriations réalisées est fourni à titre d’information pour compléter la lecture de l’indicateur : 19 expropriations réalisées en 2004 ; 90 prévues en 2005.
 
-###### Indicateur n° 3 : Ecart moyen entre l’indemnisation effectivement versée aux expropriés, dans le cadre d’expropriations réglées à l’amiable, et l’estimation des domaines.
-
 <!-- tableau id=p185-t244 pages=185 -->
-Indicateur n° 3 : Ecart moyen entre l’indemnisation effectivement versée aux expropriés, dans le cadre d’expropriations réglées à l’amiable, et l’estimation des domaines.
+- **Titre** : Indicateur n° 3 : Ecart moyen entre l’indemnisation effectivement versée aux expropriés, dans le cadre d’expropriations réglées à l’amiable, et l’estimation des domaines.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8348,10 +7863,8 @@ A cette fin sont mesurés d’une part le rapport entre les coûts de gestion et
 
 Le souci de l’efficience se traduit également par un quatrième indicateur mesurant le taux de recouvrement des créances.
 
-###### Indicateur n° 1 : Coût de gestion/encours des prestations
-
 <!-- tableau id=p185-t536 pages=185 -->
-Indicateur n° 1 : Coût de gestion/encours des prestations
+- **Titre** : Indicateur n° 1 : Coût de gestion/encours des prestations
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8370,12 +7883,9 @@ Source des données : Système d’information de l’agence nationale pour la g
 
 <!-- p. 186 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 186 -->
-
-###### Indicateur n° 2 : Pourcentage des bénéficiaires dont les prestations de logement et de chauffage en espèce ont été ordonnancées dans le trimestre de leur cessation d’activité.
 
 <!-- tableau id=p186-t107 pages=186 -->
-Indicateur n° 2 : Pourcentage des bénéficiaires dont les prestations de logement et de chauffage en espèce ont été ordonnancées dans le trimestre de leur cessation d’activité.
+- **Titre** : Indicateur n° 2 : Pourcentage des bénéficiaires dont les prestations de logement et de chauffage en espèce ont été ordonnancées dans le trimestre de leur cessation d’activité.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8386,10 +7896,8 @@ Indicateur n° 2 : Pourcentage des bénéficiaires dont les prestations de logem
 
 Sources des données : Système d’information de l’agence nationale pour la garantie des droits des mineurs.
 
-###### Indicateur n° 3 : Pourcentage des personnels entrant en congé charbonnier de fin de carrière dont le paiement des prestations a été ordonnancé dans les trente jours suivant l’obtention de ce droit.
-
 <!-- tableau id=p186-t231 pages=186 -->
-Indicateur n° 3 : Pourcentage des personnels entrant en congé charbonnier de fin de carrière dont le paiement des prestations a été ordonnancé dans les trente jours suivant l’obtention de ce droit.
+- **Titre** : Indicateur n° 3 : Pourcentage des personnels entrant en congé charbonnier de fin de carrière dont le paiement des prestations a été ordonnancé dans les trente jours suivant l’obtention de ce droit.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8400,18 +7908,16 @@ Indicateur n° 3 : Pourcentage des personnels entrant en congé charbonnier de f
 
 Sources des données : Système d’information de l’agence nationale pour la garantie des droits des mineurs.
 
-###### Indicateur n° 4 : Taux de recouvrement des créances (créances recouvrées/créances constatées).
-
 <!-- tableau id=p186-t344 pages=186 -->
-Indicateur n° 4 : Taux de recouvrement des créances (créances recouvrées/créances constatées).
+- **Titre** : Indicateur n° 4 : Taux de recouvrement des créances (créances recouvrées/créances constatées).
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Unités | Réalisation | Prévision | Réalisation | Prévision | Prévision | Cible |
 | % |  |  |  |  |  |  |
-<!-- /tableau -->
 
-N.B. : L’ANGDM a été créée le 1er janvier 2005 et un contrat d’objectifs est en cours d’élaboration pour entrer en vigueur en 2006. Par conséquent, et compte tenu également d’un manque de visibilité sur les prestations reprises par l’Agence et assurées auparavant par d’autres organismes, notamment la Caisse Autonome Nationale de Sécurité Sociale des Mineurs (CANSSM), il n’est pas possible d’établir une prévision 2005 sur des bases rigoureuses. La prévision 2006 devrait être élaborée dans le cadre du contrat d’objectifs qui sera conclu avec l’ANGDM.
+- **Note** : L’ANGDM a été créée le 1er janvier 2005 et un contrat d’objectifs est en cours d’élaboration pour entrer en vigueur en 2006. Par conséquent, et compte tenu également d’un manque de visibilité sur les prestations reprises par l’Agence et assurées auparavant par d’autres organismes, notamment la Caisse Autonome Nationale de Sécurité Sociale des Mineurs (CANSSM), il n’est pas possible d’établir une prévision 2005 sur des bases rigoureuses. La prévision 2006 devrait être élaborée dans le cadre du contrat d’objectifs qui sera conclu avec l’ANGDM.
+<!-- /tableau -->
 
 ###### Précisions méthodologiques :
 
@@ -8421,16 +7927,13 @@ Source des données : Système d’information de l’agence nationale pour la g
 
 <!-- p. 187 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 187 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p187-t240 pages=187 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8445,10 +7948,8 @@ Source des données : Système d’information de l’agence nationale pour la g
 
 ##### Action n° 01 : Gestion de l’après-mines
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p187-t509 pages=187 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8474,7 +7975,6 @@ Missions et déplacements : 270 000 € TTC
 
 <!-- p. 188 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 188 -->
 
 Locations : 145 000 € TTC
 
@@ -8523,7 +8023,6 @@ L’Entreprise Minière et Chimique (EMC) doit être dissoute en 2006. Dans ce c
 
 <!-- p. 189 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 189 -->
 
 <!-- tableau id=p189-t078 pages=189 -->
 | Besoin de financement prévisionnel des MDPA 2006 (en euros) |  | Besoin de financement prévisionnel des MDPA 2006 (en euros) |
@@ -8570,10 +8069,8 @@ Un crédit de 76 000 € a été alloué pour 2006.
 
 ##### Action n° 02 : Indemnisation liée aux sinistres de l’après-mines
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p189-t632 pages=189 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8583,7 +8080,6 @@ Crédits demandés pour 2006
 
 <!-- p. 190 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 190 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -8595,10 +8091,8 @@ Ces dépenses sont estimées car elles résultent d’événements difficilement
 
 ##### Action n° 03 : Travaux de sécurité dans les mines et expropriations sur les sites miniers
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p190-t286 pages=190 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8623,7 +8117,7 @@ Sous cette action sont regroupées les catégories de dépenses suivantes :
 -Études préalables à des travaux de mise en sécurité à la charge de l’État ;
 
 <!-- tableau id=p190-t559 pages=190 -->
--Travaux de mise en sécurité à la charge de l’État.
+- **Titre** : -Travaux de mise en sécurité à la charge de l’État.
 
 | Répartition des dépenses (en M€) |  | AE | CP |
 | --- | --- | --- | --- |
@@ -8638,14 +8132,11 @@ Sous cette action sont regroupées les catégories de dépenses suivantes :
 
 <!-- p. 191 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 191 -->
 
 ##### Action n° 04 : Prestations à certains retraités des mines
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p191-t147 pages=191 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -8690,7 +8181,7 @@ Schéma directeur informatique : 500 000 €
 Le budget d'intervention de l'ANGDM en 2006 sera de 517 374 000 €, 3 000 000 € seront issus des propres ressources de l’agence.
 
 <!-- tableau id=p191-t652 pages=191-192 -->
-NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n’a pas de signification en raison de la très grande multiplicité des situations personnelles des bénéficiaires.
+- **Titre** : NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n’a pas de signification en raison de la très grande multiplicité des situations personnelles des bénéficiaires.
 
 | Prestations 2006 | + | Bénéficiaires (moyenne annuelle) | Montants (en €) |
 | --- | --- | --- | --- |
@@ -8731,12 +8222,9 @@ NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n
 
 <!-- p. 192 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 192 -->
-
-###### 2ème dispositif : prestations servies par la Caisse autonome nationale de Sécurité sociale dans les mines (CANSSM) : AE = CP = 42 320 000 €
 
 <!-- tableau id=p192-t535 pages=192-193 -->
-2ème dispositif : prestations servies par la Caisse autonome nationale de Sécurité sociale dans les mines  (CANSSM) : AE = CP = 42 320 000 €
+- **Titre** : 2ème dispositif : prestations servies par la Caisse autonome nationale de Sécurité sociale dans les mines  (CANSSM) : AE = CP = 42 320 000 €
 
 | Prestations 2006 | + | Bénéficiaires (moyenne annuelle) | Montants (en €) |
 | --- | --- | --- | --- |
@@ -8763,7 +8251,6 @@ NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n
 
 <!-- p. 193 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 193 -->
 
 NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n’a pas de signification en raison de la très grande multiplicité des situations personnelles des bénéficiaires.
 
@@ -8771,10 +8258,8 @@ NB : La notion de coût moyen annuel par bénéficiaire pour chaque prestation n
 
 La somme de 19 668 000 € versée à la CNIEG en 2006 au titre de la prise en charge en 2005 pour le compte de l’État des retraites garanties aux anciens agents des industries électriques et gazières d’Afrique du Nord concerne 3 300 bénéficiaires pour une prestation moyenne annuelle estimée de 5 960 €.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p193-t432 pages=193 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8782,23 +8267,19 @@ La somme de 19 668 000 € versée à la CNIEG en 2006 au titre de la prise en c
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 672.118.453 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 194 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 194 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p194-t241 pages=194 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8809,10 +8290,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 Les crédits de ce tableau sont versés à l’Agence Nationale pour la garantie des droits des mineurs (ANGDM), au GIP GEODERIS, et à l’Agence de prévention et de surveillance des risques miniers (APSRM).
 
-### Consolidation des emplois
-
 <!-- tableau id=p194-t430 pages=194 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -8823,10 +8302,8 @@ Consolidation des emplois
 
 Les emplois 2004 ne comportent pas l’opérateur ANDGM, créé le 1er janvier 2005, avec 140 ETPT.
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p194-t602 pages=194 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -8838,7 +8315,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 195 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 195 -->
 
 ### Présentation des principaux opérateurs
 
@@ -8856,10 +8332,8 @@ Cet objectif vise à répondre aux attentes des bénéficiaires en s’appuyant 
 
 La performance de cette activité est mesurée par 4 indicateurs, qui seront repris dans le contrat d’objectifs en cours d’élaboration et qui débutera en 2006. Ces indicateurs décris dans la partie performance de ce PAP ont été construits afin de mesurer tant la qualité de service (indicateurs 1 et 2) que l’efficience de la gestion (indicateurs 3 et 4) de l’agence.
 
-#### Financements de l’État
-
 <!-- tableau id=p195-t455 pages=195 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8871,7 +8345,9 @@ Financements de l’État
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p195-t623 pages=195 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p195-t623 pages=195 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -8883,9 +8359,10 @@ Budget prévisionnel 2005
 
 <!-- p. 196 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 196 -->
 
-<!-- tableau id=p196-t089 pages=196 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p196-t089 pages=196 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Destination 1 : prestations pour le compte de l’Etat aux anciens mineurs d’entreprises disparues |  | 541 921 | 0 | 541 921 |
@@ -8894,10 +8371,8 @@ Budget prévisionnel 2005
 | Total | 6 982 | 731 156 | 200 | 738 338 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p196-t258 pages=196 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -8932,7 +8407,6 @@ Les objectifs concernant la nouvelle mission du BRGM sur le programme « Passifs
 
 <!-- p. 197 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 197 -->
 
 ##### Groupement d’Intérêt Public INERIS/BRGM
 
@@ -8958,10 +8432,8 @@ Le programme de travail de GEODERIS est élaboré à partir de l’identificatio
 
 GEODERIS intervient directement dans le cadre de l’action 1 du programme « Gestion de l’après-mines », et indirectement dans le cadre des actions 2 « Indemnisation liée aux sinistres de l’après-mines » et 3 « Travaux de sécurité dans les mines et expropriations sur les sites miniers ».
 
-#### Financements de l’État
-
 <!-- tableau id=p197-t445 pages=197 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8972,7 +8444,9 @@ Financements de l’État
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p197-t601 pages=197 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p197-t601 pages=197 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -8984,19 +8458,18 @@ Budget prévisionnel 2005
 
 <!-- p. 198 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 198 -->
 
-<!-- tableau id=p198-t089 pages=198 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p198-t089 pages=198 -->
+- **Unité** : (en milliers d’euros)
+
 | Destination | Dépenses de l’opérateur › Personnel | Dépenses de l’opérateur › Fonctionnement | Dépenses de l’opérateur › Investissement | Dépenses de l’opérateur › Total |
 | --- | --- | --- | --- | --- |
 | Destination 1 : prestations d’expertise technique de l’État pour l’après mine | 2.595 | 6432 | 30 | 9.057 |
 | Total | 2.595 | 6432 | 30 | 9.057 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p198-t212 pages=198 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -9007,7 +8480,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 199 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 199 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -9045,12 +8517,9 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 
 <!-- p. 200 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 200 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p200-t130 pages=200 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -9102,7 +8571,6 @@ La détermination de la part du coût du programme « Développement des entrepr
 
 <!-- p. 201 -->
 <!-- entete-page: PLF 2006 Programme 174 : Passifs financiers miniers -->
-<!-- pied-page: 201 -->
 
  Identification des agents à compétences transversales sur l’ensemble de la Direction (encadrement et fonctions de soutien), calcul de leurs coûts sur la base de leur masse salariale réelle et répartition de ces coûts sur chaque action du programme au prorata des effectifs affectés directement.
 

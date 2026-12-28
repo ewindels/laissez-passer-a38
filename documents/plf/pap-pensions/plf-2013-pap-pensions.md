@@ -325,10 +325,8 @@ Les dépenses de pensions des fonctionnaires civils et militaires de l’État a
 
 Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte de forte augmentation des dépenses, les taux de contributions ont nettement progressé depuis la création du CAS. Les taux civils progressent en effet de 3,5 points de pourcentage par an en moyenne entre 2006 et 2013 et les taux militaires de 3,7 points.
 
-### Taux de contribution employeur de l’État
-
 <!-- tableau id=p011-t700 pages=11 -->
-Taux de contribution employeur de l’État
+- **Titre** : Taux de contribution employeur de l’État
 
 | Année | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,10 +418,8 @@ L’évolution des dépenses de pensions des ouvriers d’État est plus lente (
 
 Malgré l’augmentation des taux de contribution employeur et salarial, la diminution des effectifs de cotisations engendre une baisse des recettes de cotisations. De plus, la diminution des recettes de compensations démographiques et la hausse du nombre de pensionnés explique la progression de la subvention d’équilibre.
 
-### Subvention d’équilibre du budget général au FSPOEIE
-
 <!-- tableau id=p012-t542 pages=12 -->
-Subvention d’équilibre du budget général au FSPOEIE
+- **Titre** : Subvention d’équilibre du budget général au FSPOEIE
 
 | Année | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 (prévision) | 2013 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,10 +443,8 @@ La loi de finances initiale pour 2006 a doté le CAS Pensions de 1 Md€ de marg
 
 Parmi les indicateurs des programmes 741 et 742, les indicateurs reflétant les enjeux essentiels en terme de bonne gestion et en terme d’enjeux de politique publique sont les indicateurs de maîtrise des coûts de gestion (dont l’indicateur 741-1.1 relatif au coût unitaire d’une primo-liquidation) d’une part, et les indicateurs sur les besoins et sources de financement d’autre part (les indicateurs 741-2.1 et 742-1.1 restituant l’âge moyen à la date de radiation des cadres, et les indicateurs 741-2.2 et 742-1.2 fournissant la durée moyenne de cotisation). OBJECTIF : Maîtriser le coût de la gestion des pensions civiles et militaires de retraite et des ouvriers d’État
 
-### Indicateur 741-1.1 : Coût unitaire d’une primo-liquidation
-
 <!-- tableau id=p013-t285 pages=13 -->
-Indicateur 741-1.1 : Coût unitaire d’une primo-liquidation
+- **Titre** : Indicateur 741-1.1 : Coût unitaire d’une primo-liquidation
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 741) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -461,10 +455,8 @@ L'indicateur donnant la mesure du coût unitaire d’une primo-liquidation rappo
 
 ### OBJECTIF : Maîtriser le besoin de financement des programmes 741 et 742
 
-### Indicateur : Âge moyen à la date de radiation des cadres
-
 <!-- tableau id=p013-t443 pages=13 -->
-Indicateur : Âge moyen à la date de radiation des cadres
+- **Titre** : Indicateur : Âge moyen à la date de radiation des cadres
 
 | Sous-indicateurs (voir le détail dans la présentation du programme concerné) | Unité | Prévision 2013 | Cible 2015 |
 | --- | --- | --- | --- |
@@ -475,10 +467,8 @@ Indicateur : Âge moyen à la date de radiation des cadres
 
 Ces indicateurs sont calculés à partir des départs à la retraite au titre de la vieillesse et de l’invalidité sur le périmètre des titres définitifs et des avances. Ils prennent en compte les départs par anticipation (carrières longues, parents de trois enfants et, pour l’indicateur 742-1.1, la catégorie insalubre). Suite à la réforme des retraites de 2010, il est anticipé que l’âge moyen progresse pour tenir compte de l’allongement de la durée de cotisation pour une partie du flux annuel (une partie étant réalisé selon les conditions d’âge prévue dans le cadre de la réforme 2010). NB : pour l’indicateur 742-1.1, le système particulier de liquidations du FSPOEIE procédant par liquidations provisoires de pensions (pensions sous avance) avant de déterminer des titres définitifs conduit à générer des variations dans les prévisions ou réalisations indiquées dans les documents budgétaires en fonction de la date de calcul de l’indicateur. (Voir le détail dans la présentation de l’objectif n°1 du programme n° 742).
 
-### Indicateur : Durée moyenne de cotisation
-
 <!-- tableau id=p013-t651 pages=13 -->
-Indicateur : Durée moyenne de cotisation
+- **Titre** : Indicateur : Durée moyenne de cotisation
 
 | Sous-indicateurs (voir le détail dans la présentation du programme concerné) | Unité | Prévision 2013 | Cible 2015 |
 | --- | --- | --- | --- |
@@ -1074,7 +1064,7 @@ Source des données : DGFIP - Service des retraites de l’État.
 ### INDICATEUR 2.3 : Part des agents concernés par la décote et par la surcote
 
 <!-- tableau id=p033-t148 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,7 +1094,7 @@ En 2012, la prévision tient compte de la révision du taux d'inflation pour 201
 ### INDICATEUR 3.1 : Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution
 
 <!-- tableau id=p034-t178 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,10 +1116,8 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t254 pages=35 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1139,10 +1127,8 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 | Total |  | 51 798 500 000 | 500 000 | 51 799 000 000 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t429 pages=35 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1157,10 +1143,8 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1170,10 +1154,8 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 | Total |  | 50 353 500 000 | 500 000 | 50 354 000 000 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t429 pages=36 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1186,10 +1168,8 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- p. 37 -->
 <!-- entete-page: PLF 2013 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 37 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p037-t237 pages=37 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1205,10 +1185,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t221 pages=38 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1229,10 +1207,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p039-t196 pages=39 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1291,10 +1267,8 @@ AE nouvelles en 2013
 
 Totaux 500 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p039-t500 pages=39 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1309,7 +1283,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 ### ACTION n° 01 Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 <!-- tableau id=p040-t213 pages=40 -->
-80,4 %
+- **Titre** : 80,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1357,10 +1331,8 @@ de la réforme des retraites de 2010 : +950 M€ ;
 
 La prévision d'effectifs entrants pour 2012 comme pour 2013 tient compte des comportements de départs observés en 2011 et des observations du premier semestre 2012. Les prévisions d'effectifs utilisées pour prévoir l'impact financier des nouvelles entrées incluent les effets prévus de la réforme des retraites de 2010, à savoir principalement la mesure d'âge, la mise en extinction des départs de parents de trois enfants et le changement de la règle du traitement continué. Ils incluent aussi les effets attendus du décret 2012-847 du 2 juillet 2012 étendant l’accès au dispositif carrières longues. Ce sont ainsi 54 500 entrées en paiement de pensions qui sont prévues pour 2012 et 61 800 pour 2013. Les transferts de compensation entre régimes obligatoires de base de sécurité sociale sont estimés, pour 2013, à 563 M€ au titre des fonctionnaires civils de l’État. Les versements au régime général d’assurance vieillesse (CNAVTS), ainsi que les versements au régime complémentaire des agents non titulaires de l’État (IRCANTEC), au titre des fonctionnaires civils radiés des cadres avant quinze ans de services, nécessitent de transférer du CAS Pensions vers les régimes d’accueil les cotisations et contributions correspondant aux périodes concernées. La dépense relative à ces affiliations rétroactives est estimée, pour 2013, à 22 M€. Une dépense de 179 M€, correspondant au remboursement pour l’année 2013 des pensions et des dépenses de compensation démographique au titre des agents de l’État ayant opté pour le statut de fonctionnaire territorial, est prévue dans le cadre du dispositif de neutralisation financière des effets de la décentralisation entre la Caisse nationale de retraites des agents des collectivités locales (CNRACL) et le régime de la fonction publique d’État. Par ailleurs, une dépense de 5 M€ est inscrite sur 2013. Cette prévision, basée sur l’exécution constatée les années précédentes, comprend notamment les dépenses prévues d’intérêts moratoires, les remboursements aux agents des cotisations salariales acquittées à tort sur l’exercice ainsi que les remboursements aux employeurs des contributions acquittées à tort sur l’exercice.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t419 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1370,7 +1342,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### ACTION n° 02 Militaires relevant du code des pensions civiles et militaires de retraite
 
 <!-- tableau id=p041-t526 pages=41 -->
-19,3 %
+- **Titre** : 19,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1417,10 +1389,8 @@ La charge des pensions militaires de retraite est estimée, en exécution pour 2
 
 Les transferts de compensation entre régimes obligatoires de base de sécurité sociale sont estimées, pour 2013, à 102 M€ au titre des militaires. Les versements au régime général d’assurance vieillesse (CNAVTS) et au régime complémentaire des agents non titulaires de l’État (IRCANTEC), au titre des militaires quittant l’armée sans avoir acquis de droit à pension au titre du régime des PCMR, sont estimés à 245 M€. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t401 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1430,7 +1400,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### ACTION n° 03 Allocations temporaires d’invalidité
 
 <!-- tableau id=p042-t521 pages=42 -->
-0,3 %
+- **Titre** : 0,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1594,7 +1564,7 @@ La loi du 21 mars 1928 confie la gestion du régime des ouvriers d’État à la
 ### INDICATEUR 2.1 : Coût du processus de contrôle d’une liquidation
 
 <!-- tableau id=p047-t622 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1617,7 +1587,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 ### INDICATEUR 2.2 : Dépenses de gestion pour 1€ de pension
 
 <!-- tableau id=p048-t283 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1648,7 +1618,7 @@ L’indicateur « Taux de recouvrement des cotisations et contributions » a ét
 ### INDICATEUR 3.1 : Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p049-t148 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1664,7 +1634,7 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 ### INDICATEUR 3.2 : Taux de recouvrement des cotisations et contributions
 
 <!-- tableau id=p049-t370 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1691,7 +1661,7 @@ Cet indicateur de performance a été introduit pour la première fois dans le P
 ### INDICATEUR 4.1 : Dépenses de pensions des ouvriers des établissements industriels de l’État: écart entre la prévision et l’exécution
 
 <!-- tableau id=p050-t160 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1713,10 +1683,8 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t254 pages=51 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1727,10 +1695,8 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 | Total |  | 1 906 399 148 | 8 830 384 | 1 915 229 532 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t426 pages=51 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1746,10 +1712,8 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t255 pages=52 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1760,10 +1724,8 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 | Total |  | 1 818 762 874 | 8 755 720 | 1 827 518 594 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t426 pages=52 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1777,10 +1739,8 @@ Source des données : Caisse des dépôts et consignations (FSPOEIE).
 <!-- p. 53 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 742 Ouvriers des établissements industriels de l’État 53 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p053-t237 pages=53 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1796,10 +1756,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p054-t221 pages=54 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1866,10 +1824,8 @@ Total des CHARGES 61 Total des PRODUITS 61
 <!-- p. 56 -->
 <!-- entete-page: 56 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p056-t170 pages=56 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -1927,7 +1883,7 @@ AE nouvelles en 2013
 8 830 384 8 830 384
 
 <!-- tableau id=p056-t481 pages=56 -->
-Totaux 8 830 384
+- **Titre** : Totaux 8 830 384
 
 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2013 demandés sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2014 sur AE nouvelles en 2013 / AE 2013 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013 › CP 2015 sur AE nouvelles en 2013 / AE 2013 | CP au delà de 2015 sur AE nouvelles en 2013/AE 2013 |
 | --- | --- | --- | --- | --- |
@@ -1942,7 +1898,7 @@ Totaux 8 830 384
 ### ACTION n° 01 Prestations vieillesse et invalidité
 
 <!-- tableau id=p057-t213 pages=57 -->
-96,3 %
+- **Titre** : 96,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1965,7 +1921,7 @@ A la fin de l’année 2011, le nombre et l’évolution des pensions s’établ
 ### ACTION n° 03 Autres dépenses spécifiques
 
 <!-- tableau id=p057-t562 pages=57 -->
-0,1 %
+- **Titre** : 0,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1981,7 +1937,7 @@ Cette action retrace les autres dépenses, notamment les transferts financiers a
 ### ACTION n° 04 Gestion du régime
 
 <!-- tableau id=p058-t180 pages=58 -->
-0,4 %
+- **Titre** : 0,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1993,10 +1949,8 @@ Cette action retrace les dépenses de gestion administrative du FSPOEIE, engagé
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t371 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2006,7 +1960,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### ACTION n° 05 Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 <!-- tableau id=p058-t491 pages=58 -->
-3,2 %
+- **Titre** : 3,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2020,10 +1974,8 @@ Le fonds RATOCEM assure, pour le compte du ministère de la défense, le rôle d
 
 Le ministère de la défense verse au fonds (section n° 2 : ligne de recettes n° 72) les sommes nécessaires au paiement des rentes, ainsi que des frais de gestion administrative facturés au régime.
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t725 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2042,7 +1994,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 <!-- tableau id=p059-t370 pages=59 -->
-PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
+- **Titre** : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS MINISTRE CONCERNÉ : PIERRE MOSCOVICI, MINISTRE DE L’ÉCONOMIE ET DES FINANCES
 
 |  |  |
 | --- | --- |
@@ -2093,10 +2045,8 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p061-t254 pages=61 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -2110,10 +2060,8 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 | Total |  | 16 700 000 | 2 374 737 122 | 2 391 437 122 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p061-t479 pages=61 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -2132,10 +2080,8 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t255 pages=62 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2149,10 +2095,8 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 | Total |  | 15 900 000 | 2 438 840 995 | 2 454 740 995 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t480 pages=62 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2169,10 +2113,8 @@ Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs.
 <!-- p. 63 -->
 <!-- entete-page: PLF 2013 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 63 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p063-t237 pages=63 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2188,10 +2130,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p064-t221 pages=64 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2211,10 +2151,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Prestations sociales et allocations diverses | 16 700 000 |
 <!-- /tableau -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p064-t501 pages=64 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -2236,10 +2174,8 @@ Les crédits inscrits à cette action sont retracés au programme du budget gén
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p065-t196 pages=65 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2298,10 +2234,8 @@ AE nouvelles en 2013
 
 Totaux 2 374 737 122
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p065-t500 pages=65 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2316,7 +2250,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 ### ACTION n° 01 Reconnaissance de la Nation
 
 <!-- tableau id=p066-t213 pages=66 -->
-35,1 %
+- **Titre** : 35,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2335,10 +2269,8 @@ Cette action retrace les dépenses afférentes :
 
 Au 31 décembre 2011, 30 441 légionnaires susceptibles de percevoir un traitement étaient recensés ; le nombre de médaillés militaires pouvant bénéficier d’un traitement était quant à lui de 122 742. Il est à noter qu’un grand nombre d’ayants droits de la Légion d’honneur ne demandent pas leur traitement et, parmi ceux qui le font, nombreux sont ceux qui le reversent à la société d’entraide des membres de la Légion d’Honneur. Le programme n° 129 : « Coordination du travail gouvernemental », placé sous la responsabilité du Premier ministre, prévoit les crédits nécessaires au financement de ces traitements.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p067-t265 pages=67 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2348,7 +2280,7 @@ DÉPENSES D’INTERVENTION
 ### ACTION n° 02 Réparation
 
 <!-- tableau id=p067-t372 pages=67 -->
-62,9 %
+- **Titre** : 62,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2358,10 +2290,8 @@ DÉPENSES D’INTERVENTION
 
 Cette action est la plus importante du programme, en termes de montants. Elle retrace les pensions dues au titre du code des pensions militaires d’invalidité et victimes de guerre ainsi que les allocations rattachées. Ces pensions, accordées à des militaires victimes d’accidents imputables au service ou à des faits de guerre, sont également accordées à des victimes civiles de la guerre ou d’actes de terrorisme commis depuis le 1er  janvier 1982. Sous certaines conditions, ces pensions peuvent être versées aux ayants cause : conjoint survivant, orphelins ou même ascendants. L’essentiel des tâches de préparation et d’instruction administrative et médicale des dossiers incombe au ministère de la défense et des anciens combattants : sous-direction des pensions pour les militaires professionnels (de carrière et sous contrat) et leurs ayants cause et par l’Office national des anciens combattants et victimes de guerre (ONAC-VG) pour les militaires non professionnels et pour les victimes civiles et leurs ayants cause. Les droits sont vérifiés et les pensions sont concédées par le service des retraites de l’État et payées par les centres de gestion des retraites. Au 31 décembre 2011, le nombre de pensions militaires d’invalidité en paiement s'élevait à 295 073. Le service des retraites de l’État a concédé 3 179 nouvelles pensions militaires d’invalidité et de victimes de guerre en 2011. Le programme n° 169 « Reconnaissance et réparation en faveur du monde combattant » (mission « Anciens combattants, mémoire et liens avec la nation »), à l’action « Administration de la dette viagère », intègre les crédits nécessaires au financement des pensions militaires d’invalidité et victimes de guerre ; il détaille par ailleurs, au sein de son projet annuel de performance, l’activité de gestion inhérente à cette action et propose dans ce cadre plusieurs objectifs accompagnés d’indicateurs de résultats.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p067-t745 pages=67 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2374,7 +2304,7 @@ DÉPENSES D’INTERVENTION
 ### ACTION n° 03 Pensions d’Alsace-Lorraine
 
 <!-- tableau id=p068-t159 pages=68 -->
-0,7 %
+- **Titre** : 0,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2397,7 +2327,7 @@ Le régime des pensions d’Alsace-Lorraine est un héritage de la législation 
 Ce régime bénéficie, au 31 décembre 2011, à 841 personnes pour 1 382 ministres des cultes gérés et rémunérés par le ministère de l’Intérieur, de l’outre-mer et des collectivités territoriales. Le programme n° 216 : « Conduite et pilotage des politiques intérieures », placé sous la responsabilité du ministre de l’intérieur, de l’outre-mer, des collectivités territoriales et de l'immigration, et inscrit au sein de la mission « Administration générale et territoriale de l’État », prévoit les crédits nécessaires au financement de ces pensions. ACTION n° 04 Allocations de reconnaissance des anciens supplétifs
 
 <!-- tableau id=p068-t642 pages=68 -->
-0,7 %
+- **Titre** : 0,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2418,10 +2348,8 @@ Dans le cadre de la loi du 23 février 2005, les bénéficiaires ont pu opter po
 
 - un versement d’un capital unique de 30 000 €. Au 31 décembre 2011, 6214 rentes étaient attribuées par les services départementaux de l’office national des anciens combattants (ONAC), dont 598 pour la première option et 5 616 pour la seconde. L’action « Rapatriés », inscrite sur le programme n° 177 : « Prévention de l’exclusion et insertion des personnes vulnérables » de la mission « Ville et logement », comprend les crédits nécessaires au financement de ces dépenses. Le versement de cette allocation est réalisé par le CAS Pensions, qui procède à des appels de fonds auprès de la Mission interministérielle aux rapatriés (MIR), de façon à ce que les versements de la MIR au CAS Pensions équilibrent les dépenses de cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t406 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2431,7 +2359,7 @@ DÉPENSES D’INTERVENTION
 ### ACTION n° 05 Pensions des anciens agents du chemin de fer franco-éthiopien
 
 <!-- tableau id=p069-t526 pages=69 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2441,10 +2369,8 @@ DÉPENSES D’INTERVENTION
 
 En application de la convention signée le 30 mars 1993 entre l’État et la caisse des dépôts et consignations (CDC), la gestion de la compagnie du chemin de fer franco-éthiopien a été confiée à la CDC, cette dernière acceptant de procéder, au nom de l’État, aux opérations de paiement de pensions aux retraités justifiant de la nationalité française. Afin de financer ces pensions (15 pensionnés au 31 décembre 2011), l’État verse à la CDC une subvention. Le programme n° 198 : « Régimes sociaux et de retraite des transports terrestres », inscrit dans la mission « Régimes sociaux et de retraite» (budget général), intègre cette dépense.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t713 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2457,7 +2383,7 @@ DÉPENSES D’INTERVENTION
 ### ACTION n° 06 Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
 
 <!-- tableau id=p070-t159 pages=70 -->
-0,5 %
+- **Titre** : 0,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2467,10 +2393,8 @@ DÉPENSES D’INTERVENTION
 
 Cette action retrace les dépenses de pensions d’invalidité et de réversion, les allocations et rentes d’invalidité, les rentes de réversion et de pensions temporaires d’orphelins, dues au titre du régime d’indemnisation spécifique des sapeurs-pompiers volontaires, institué par la loi n° 75-1258 du 27 décembre 1975. La gestion de ce régime a été confiée à la Caisse des dépôts et consignations (CDC), qui reçoit une subvention de l'État chaque année, afin de financer ces pensions (1 860 pensionnés au 31 décembre 2011). Le programme n° 128 : «coordination des moyens de secours », relevant de la mission « Sécurité civile », placé sous la responsabilité du ministre de l’intérieur, de l’outre-mer, des collectivités territoriales et de l'immigration, supporte cette dépense. Au 31 décembre 2011,  28 pensions d’invalidité et de veuves, régies par la loi n° 62-873 du 31 juillet 1962 et calculées sur les bases des pensions accordées aux victimes civiles de la guerre, sont en paiement. La gestion de ces pensions a été confiée à la Caisse des dépôts et consignations. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p070-t463 pages=70 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2480,7 +2404,7 @@ DÉPENSES D’INTERVENTION
 ### ACTION n° 07 Pensions de l’ORTF
 
 <!-- tableau id=p070-t608 pages=70 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2499,10 +2423,8 @@ A l’issue de la dissolution de l'ORTF, le 1er janvier 1975, la gestion des op�
 
 - d’allocations surcomplémentaires de retraite : à la suite de la dissolution de l’office, les agents ont été affiliés à des régimes de retraite complémentaire ARRCO. Certains agents, âgés d’au moins 55 ans, ont été mis en position spéciale. A ce titre, l’arrêté du 26 juin 1980 a admis les anciens agents non journalistes de l’ORTF placés en position spéciale au bénéfice des prestations viagères de retraite « surcomplémentaire » prévues par l’Institution paritaire de retraites interprofessionnelle des salariés (IPRIS) et ce à compter du 1er janvier 1976. Ce même arrêté a prévu que ces prestations seraient liquidées et payées par l’association pour la prévoyance collective (APC). Une convention établie entre l’État et l’APC a fixé les tâches confiées à l’APC pour le compte de l’État, ainsi que les dispositions financières. Au 31 décembre 2011, 223 allocataires bénéficiaient de ce dispositif. Le financement de ces deux catégories de pensions s’effectue à partir de crédits inscrits au programme n° 195 : « Régime de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite », à l’action « Versements liés à la liquidation de l’ORTF ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t335 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

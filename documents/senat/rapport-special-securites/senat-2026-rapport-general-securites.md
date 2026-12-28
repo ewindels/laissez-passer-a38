@@ -288,17 +288,18 @@ Le budget du ministère de l’Intérieur, qui porte sur trois missions budgéta
 
 Au total, la hausse cumulée de crédits sur les cinq années 2023-2027 doit atteindre 15,3 milliards d’euros.
 
-<!-- tableau id=p013-t379 pages=13 unite="(en millions d’euros, en crédits de paiement)" -->
-Trajectoire budgétaire proposée par le projet de loi LOPMI pour le ministère de l’Intérieur pour les années 2023 à 20273
+<!-- tableau id=p013-t379 pages=13 -->
+- **Titre** : Trajectoire budgétaire proposée par le projet de loi LOPMI pour le ministère de l’Intérieur pour les années 2023 à 20273
+- **Unité** : (en millions d’euros, en crédits de paiement)
 
 | CRÉDITS DE PAIEMENT ET PLAFONDS DES TAXES AFFECTÉES hors compte d’affectation spéciale « Pensions » | 2022 (pour mémoire) | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Budget du ministère de l’Intérieur, en millions d’euros (hors programme 232 « Vie politique », hors programmes outre-mer et hors programmes du « CAS Radars » n° 754 et 755) | 20 784 | 22 094 | 22 974 | 24 074 | 24 724 | 25 354 |
 | Évolution (N / N - 1), en millions d’euros | - | 1 310 | 880 | 1 100 | 650 | 630 |
 | Taux d’évolution (N / N - 1) | - | 6,3 % | 4,0 % | 4,8 % | 2,7 % | 2,5 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat (d’après la LOPMI : article 2). Les montants pour le budget du ministère de l’Intérieur (deuxième ligne) résultent de l’article 2 ; les calculs (troisième et dernière lignes) sont ceux de la commission des finances
+- **Source** : commission des finances du Sénat (d’après la LOPMI : article 2). Les montants pour le budget du ministère de l’Intérieur (deuxième ligne) résultent de l’article 2 ; les calculs (troisième et dernière lignes) sont ceux de la commission des finances
+<!-- /tableau -->
 
 [^1]: 1 La LOPMI couvre trois missions (« Sécurités », « Administration générale et territoriale de l’État », et « Immigration, asile et intégration »), le compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » et les taxes affectées à l’ANTS (Agence nationale des titres sécurisés). Sont toutefois exclus du périmètre de la LOPMI le programme 232 « Vie politique » de la mission « Administration générale et territoriale de l’État », les programmes 754 et 755 du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers », et les programmes « Outre-mer ». 2 https://www.assemblee-nationale.fr/dyn/16/amendements/0343/CION_LOIS/CL540. Sur le fond, cette hausse du financement était justifiée par les auteurs de l’amendement par la nécessité de renforcer de 60 millions d’euros par an le financement des centres de rétention administrative (CRA). 3 Hors contributions au compte d’affectation spéciale « Pensions » et hors programme 232 « Vie politique » de la mission « Administration générale et territoriale de l’État », programmes 754 et 755 du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers », et programmes « Outre-mer ».
 
@@ -309,8 +310,9 @@ Source : commission des finances du Sénat (d’après la LOPMI : article 2). Le
 
 Il prévoit notamment la trajectoire suivante pour les programmes 176 « Police nationale » et 152 « Gendarmerie nationale » :
 
-<!-- tableau id=p014-t284 pages=14 unite="(en millions d’euros, en crédits de paiement)" -->
-Trajectoire budgétaire indicative prévue pour les années 2023 à 2027 par la LOPMI pour le programme 176 « Police nationale », hors « CAS pensions »
+<!-- tableau id=p014-t284 pages=14 -->
+- **Titre** : Trajectoire budgétaire indicative prévue pour les années 2023 à 2027 par la LOPMI pour le programme 176 « Police nationale », hors « CAS pensions »
+- **Unité** : (en millions d’euros, en crédits de paiement)
 
 | CRÉDITS DE PAIEMENT hors compte d’affectation spéciale « Pensions » | 2022 (pour mémoire) | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -318,16 +320,17 @@ Trajectoire budgétaire indicative prévue pour les années 2023 à 2027 par la 
 | Dont dépenses « hors titre 2 » | 1 435 | 1 539 | 1 629 | 1 826 | 1 826 | 2 029 |
 | Évolution du programme (N / N - 1), en millions d’euros | - | 476 | 283 | 330 | 25 | 261 |
 | Taux d’évolution du programme (N / N - 1) | - | 5,6 % | 3,2 % | 3,6 % | 0,3 % | 2,7 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat (d’après la LOPMI : rapport annexé). Les montants pour le programme (deuxième ligne) résultent du rapport annexé ; les calculs (troisième et dernière lignes) sont ceux de la commission des finances
+- **Source** : commission des finances du Sénat (d’après la LOPMI : rapport annexé). Les montants pour le programme (deuxième ligne) résultent du rapport annexé ; les calculs (troisième et dernière lignes) sont ceux de la commission des finances
+<!-- /tableau -->
 
 Trajectoire budgétaire indicative prévue pour les années 2023 à 2027
 
 par la LOPMI pour le programme 152 « Gendarmerie nationale »,
 
-<!-- tableau id=p014-t567 pages=14 unite="(en millions d’euros, en crédits de paiement)" -->
-hors « CAS pensions »
+<!-- tableau id=p014-t567 pages=14 -->
+- **Titre** : hors « CAS pensions »
+- **Unité** : (en millions d’euros, en crédits de paiement)
 
 | CRÉDITS DE PAIEMENT hors compte d’affectation spéciale « Pensions » | 2022 (pour mémoire) | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -335,9 +338,9 @@ hors « CAS pensions »
 | Dont dépenses « hors titre 2 » | 1 555 | 1 555 | 1 528 | 1 596 | 1 838 | 1 904 |
 | Évolution du programme (N / N - 1), en millions d’euros | - | 294 | 173 | 142 | 308 | 120 |
 | Taux d’évolution du programme (N / N - 1) | - | 5,0 % | 2,8 % | 2,2 % | 4,7 % | 1,8 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat (d’après la LOPMI : rapport annexé). Les montants pour le programme (deuxième ligne) résultent du rapport annexé ; les calculs (troisième et dernière lignes) sont ceux de la commission des finances
+- **Source** : commission des finances du Sénat (d’après la LOPMI : rapport annexé). Les montants pour le programme (deuxième ligne) résultent du rapport annexé ; les calculs (troisième et dernière lignes) sont ceux de la commission des finances
+<!-- /tableau -->
 
 [^1]: 1 Voir supra.
 
@@ -352,8 +355,9 @@ B. UNE HAUSSE CUMULÉE DE 2,6 % SUR LES DEUX PROGRAMMES…
 
 Les crédits demandés pour les programmes 176 « Police nationale » et 152 « Gendarmerie nationale » sont en hausse en cumulé par rapport à 2025, tant en AE (+ 1,4 %, + 346 millions d’euros), qu’en CP (+ 2,6 %, + 637 millions d’euros)1. Ils s’établissent à 25,5 milliards d’euros en AE et à 25,0 milliards d’euros en CP. Cette hausse doit être saluée dans le contexte général de redressement des finances publiques.
 
-<!-- tableau id=p015-t420 pages=15 unite="(en millions d’euros, en %)" -->
-Comparaison des crédits ouverts en 2025 et demandés en 2026
+<!-- tableau id=p015-t420 pages=15 -->
+- **Titre** : Comparaison des crédits ouverts en 2025 et demandés en 2026
+- **Unité** : (en millions d’euros, en %)
 
 |  |  | Loi de finances initiale pour 2025 | Crédits demandés en 2026 | Évolution |
 | --- | --- | --- | --- | --- |
@@ -363,9 +367,9 @@ Comparaison des crédits ouverts en 2025 et demandés en 2026
 |  | CP | 10 891,8 | 11 091,9 | 1,8 % |
 | Total | AE | 25 156,0 | 25 502,1 | 1,4 % |
 |  | CP | 24 345,3 | 24 982,7 | 2,6 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat (d’après les documents budgétaires)
+- **Source** : commission des finances du Sénat (d’après les documents budgétaires)
+<!-- /tableau -->
 
 La hausse bénéficie davantage au programme 176 « Police nationale » (+ 514 millions d’euros en AE et + 437 millions d’euros en CP, soit respectivement + 3,7 % et + 3,3 %) qu’au programme 152 « Gendarmerie nationale » (- 168 millions d’euros en AE et + 200 millions d’euros en CP, soit respectivement - 1,5 % et + 1,8 %).
 
@@ -767,8 +771,9 @@ II. OBSERVATIONS SUR LE PROGRAMME 207 « SÉCURITÉ ET ÉDUCATION ROUTIÈRES »
 
 Le programme 207 « Sécurité et éducation routières », rattaché à la mission « Sécurités » depuis 2013 et qui ne porte pas de dépenses de personnel1, regroupe des crédits représentant environ 0,32 % de la mission en 2026. Ils sont principalement consacrés aux actions de communication, d’éducation, de prévention et à l’organisation du permis de conduire (fonctionnement et examens).
 
-<!-- tableau id=p035-t300 pages=35 unite="(en millions d’euros et en %)" -->
-Évolution des crédits par action du programme 207
+<!-- tableau id=p035-t300 pages=35 -->
+- **Titre** : Évolution des crédits par action du programme 207
+- **Unité** : (en millions d’euros et en %)
 
 |  |  | LFI 2025 | PLF 2026 | Évolution PLF 2026 / LFI 2025 (volume) | Évolution PLF 2026 / LFI 2025 (%) | FDC et ADP attendus en 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -802,16 +807,16 @@ Ils s’établissent toutefois à un niveau inférieur à ce qui était prévu d
 Trajectoire budgétaire indicative prévue pour les années 2023 à 2027 par la LOPMI pour le programme 207 « Sécurité et éducation routières
 
 <!-- tableau id=p036-t150 pages=36 -->
-(en millions d’euros, en crédits de paiement, », « hors CAS pensions »)
+- **Titre** : (en millions d’euros, en crédits de paiement, », « hors CAS pensions »)
 
 | CRÉDITS DE PAIEMENT hors compte d’affectation spéciale « Pensions » | 2022 (pour mémoire) | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 207 « Sécurité et éducation routières », dont l’intégralité « hors titre 2 » | 51 | 74 | 105 | 109 | 110 | 113 |
 | Évolution du programme (N / N - 1), en millions d’euros | - | 23 | 31 | 4 | 1 | 3 |
 | Taux d’évolution du programme (N / N - 1) | - | 45,1 % | 41,9 % | 3,8 % | 0,9 % | 2,7 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat (d’après la LOPMI : rapport annexé). Les montants pour le programme (deuxième ligne) résultent du rapport annexé ; les calculs (troisième et dernière lignes) sont ceux de la commission des finances
+- **Source** : commission des finances du Sénat (d’après la LOPMI : rapport annexé). Les montants pour le programme (deuxième ligne) résultent du rapport annexé ; les calculs (troisième et dernière lignes) sont ceux de la commission des finances
+<!-- /tableau -->
 
 Les dépenses de communication destinées au grand public représentent environ 18 millions d’euros en 2026. Ces moyens permettent de financer les campagnes nationales de sensibilisation (lutte contre l’alcool et les stupéfiants au volant, contre l’usage du téléphone, etc.), la communication numérique sur les réseaux sociaux et les sites dédiés, ainsi que diverses actions locales de communication.
 
@@ -945,8 +950,9 @@ La hausse des recettes du CAS provient des « AFM » et des « AF hors radars »
 
 Évolution des crédits de la mission « Contrôle de la circulation
 
-<!-- tableau id=p042-t210 pages=42 unite="(en millions d’euros et en pourcentage)" -->
-et du stationnement routiers »
+<!-- tableau id=p042-t210 pages=42 -->
+- **Titre** : et du stationnement routiers »
+- **Unité** : (en millions d’euros et en pourcentage)
 
 |  |  | LFI 2025 | PLF 2026 | Évolution PLF 2026 / LFI 2025 (volume) | Évolution PLF 2026 / LFI 2025 (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -988,7 +994,7 @@ Premièrement, le poste de dépenses principal du programme concerne l’action 
 Au 1er septembre 2025, le parc de radars était au total de 4 858 équipements opérationnels (contre 4 221 au 1er janvier 2021). Sur ce total, 4 160 sont actifs1. Leur taux de disponibilité s’est réduit récemment ; alors qu’il était de 90,7 % au 1er janvier 2023, il n’était que de 81,8 % au 1er janvier 2025. L’administration est néanmoins confiante sur le fait de tendre vers l’atteinte d’un objectif de 93 % en fin d’année, après un renouvellement des marchés d’entretien des radars. En outre, l’achèvement opérationnel de l’externalisation de la conduite des véhicules radars dans toutes les régions (hors Île-de-France) s’est opéré fin 20242.
 
 <!-- tableau id=p043-t419 pages=43 -->
-Évolution du nombre de radars entre 2021 et 2025
+- **Titre** : Évolution du nombre de radars entre 2021 et 2025
 
 | Date | Nombre total de radars | Radars fixes vitesse | Radars embarqués | Radars feu rouge | Radars passage à niveau | Radars autonomes | Radars Tourelles (Vitesse et franchissement) | Radars Urbains (Vitesse et franchissement) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -998,9 +1004,9 @@ Au 1er septembre 2025, le parc de radars était au total de 4 858 équipements o
 | 1er janvier 2024 | 4 597 | 1 283 | 991 | 526 | 71 | 453 | 1273 | 0 |
 | 1er janvier 2025 | 4 753 | 1 240 | 934 | 519 | 71 | 396 | 1519 | 74 |
 | 1er sept. 2025 | 4 858 | 1 239 | 944 | 511 | 69 | 495 | 1522 | 78 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les réponses au questionnaire budgétaire
+- **Source** : commission des finances du Sénat, d’après les réponses au questionnaire budgétaire
+<!-- /tableau -->
 
 [^1]: 1 Le parc « opérationnel » est à distinguer du parc « actif ». À la différence des radars fixes, les radars mobiles et les radars autonomes déplaçables ne sont pas utilisés en permanence. 2 Réponses de la délégation à la sécurité routière au questionnaire du rapporteur spécial.
 
@@ -1068,15 +1074,15 @@ Les montants des programmes 751 et 753 (370,5 millions d’euros) sont conformes
 Trajectoire budgétaire indicative prévue pour les années 2023 à 2027 par la LOPMI pour le « CAS Radars », programmes 751 et 753 (hors 754 et 755)
 
 <!-- tableau id=p046-t436 pages=46 -->
-(en millions d’euros, en crédits de paiement, « hors CAS Pensions »)
+- **Titre** : (en millions d’euros, en crédits de paiement, « hors CAS Pensions »)
 
 | CRÉDITS DE PAIEMENT hors compte d’affectation spéciale « Pensions » | 2022 (pour mémoire) | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programmes 751 « Structures et dispositifs de sécurité routière » et 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers », l’intégralité étant « hors titre 2 » | 366 | 366 | 366 | 366 | 366 | 366 |
 | Taux d’évolution du programme (N / N - 1) | - | 0 % | 0 % | 0 % | 0 % | 0 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat (d’après la LOPMI : rapport annexé). Les montants pour le programme (deuxième ligne) résultent du rapport annexé
+- **Source** : commission des finances du Sénat (d’après la LOPMI : rapport annexé). Les montants pour le programme (deuxième ligne) résultent du rapport annexé
+<!-- /tableau -->
 
 ## 3. Des crédits en faveur de l’équipement des collectivités territoriales et du désendettement de l’État en progression
 

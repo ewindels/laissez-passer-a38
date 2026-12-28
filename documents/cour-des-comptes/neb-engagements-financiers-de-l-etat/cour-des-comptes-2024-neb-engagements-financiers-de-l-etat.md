@@ -179,10 +179,8 @@ Source : Cour des comptes
 
 ###### Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre
 
-###### courant, M€
-
 <!-- tableau id=p012-t118 pages=12 -->
-courant, M€
+- **Titre** : courant, M€
 
 | En M€ | Autorisations d’engagement (AE) | Évolution entre les LFI 2023 et 2024 | Crédits de paiement (CP) | Évolution entre les LFI 2023 et 2024 |
 | --- | --- | --- | --- | --- |
@@ -195,9 +193,9 @@ courant, M€
 | Programme 355 | 807 | -10 % |  | -10 % |
 | Programme 369 | 0 | - | 6 475 | -2 % |
 | Mission | 54 155 | 0 % | 60 818 | -1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Mission Engagements financiers de l’État
 
@@ -340,10 +338,8 @@ Pour l’exécution 2024, les dépenses des programmes 117, 355 et 369, ont bais
 
 Dans le PLF pour 2025, les prévisions pour les années 2025 à 2027 sont croissantes (54,21 Md€ pour 2025, 59,40 Md€ pour 2026 et 69,03 Md€ pour 2027) en raison d’une estimation à la hausse de la charge d’intérêt2.
 
-###### Tableau n° 2 : exécution par programme 2020-2024 (CP en M€)
-
 <!-- tableau id=p017-t447 pages=17 -->
-Tableau n° 2 :  exécution par programme 2020-2024 (CP en M€)
+- **Titre** : Tableau n° 2 :  exécution par programme 2020-2024 (CP en M€)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -353,9 +349,9 @@ Tableau n° 2 :  exécution par programme 2020-2024 (CP en M€)
 | 2022 | 1 512 | 50 713 | 56 | 0 | - | 175 | 824 | 1 885 | 54 342 |
 | 2023 | 1 665 | 53 874 | 73 | - | - | 178 | 905 | 6 586 | 62 377 |
 | 2024 | 1 922 | 49 268 | 106 | - | - | 177 | 817 | 6 475 | 58 765 |
-<!-- /tableau -->
 
-Source : Cour des comptes, Chorus. * : programme créé en 2020 et rattaché à la mission en 2024.
+- **Source** : Cour des comptes, Chorus. * : programme créé en 2020 et rattaché à la mission en 2024.
+<!-- /tableau -->
 
 La budgétisation de l’amortissement de la dette covid en dépense de fonctionnement est liée au circuit financier mis en place, qui voit transiter la dépense de l’État par la Caisse de la dette publique (CDP), alors que, par nature et par destination, il s’agit d’une dépense de trésorerie ; ce faisant, elle fausse la lecture par titre du budget de l’État. Pour l’exécution de
 
@@ -501,19 +497,17 @@ En revanche, elle vient annuellement dégrader son solde budgétaire, puisque le
 
 Ce programme a été supprimé par la loi de finances initiale pour 2025 comme recommandé dans le rapport de la Cour sur le budget de l’État pour l’exécution de 2023. Cette suppression devrait impliquer l’annulation des autorisations d’engagement non couvertes, soit 150,05 Md€.
 
-###### Tableau n° 3 : restes à payer des programmes de la mission
-
 <!-- tableau id=p021-t250 pages=21 -->
-Tableau n° 3 :  restes à payer des programmes de la mission
+- **Titre** : Tableau n° 3 :  restes à payer des programmes de la mission
 
 | Programmes | Restes à payer (en M€) › Au › 31/12/2022 | Restes à payer (en M€) › Au › 31/12/2023 | Restes à payer (en M€) › Au › 31/12/2024 |
 | --- | --- | --- | --- |
 | P.145 – Épargne | 0,13 | 0,11 | 0,55 |
 | P.344 – Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 1 221 | 1 043 | 865 |
 | P. 369 – Amortissement de la dette de l'État liée à la covid 19 | 163 115 | 156 568 | 150 054 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor et direction générale des finances publiques
+- **Source** : direction générale du Trésor et direction générale des finances publiques
+<!-- /tableau -->
 
 Les restes à payer du programme 145 correspondent notamment aux frais et commissions de gestion des primes d’épargne logement du quatrième trimestre 2024 (AE engagées non payées).
 
@@ -560,10 +554,8 @@ Source : Cour des comptes
 
 L’essentiel des crédits budgétaires et des dépenses fiscales de la mission Engagements financiers de l’État n’est pas coté. Les programmes 117, 355 et 369 concernent des charges de la dette ou des amortissements de dettes qui ne relèvent pas du périmètre sur lequel les cotations sont réalisées. Aucun crédit n’est ouvert sur les programmes 336 et 338. Seuls les programmes 114, 145 et 344 entrent dans le champ des cotations du « budget vert ». Pour le PLF 2024, les crédits budgétaires et la majeure partie des dépenses fiscales concernées sont cotés comme ayant un impact neutre sur l’environnement.
 
-###### Tableau n° 4 : répartition des dépenses de la mission en fonction des cotations (en Md€)
-
 <!-- tableau id=p022-t568 pages=22 -->
-Tableau n° 4 :  répartition des dépenses de la mission en fonction des cotations (en Md€)
+- **Titre** : Tableau n° 4 :  répartition des dépenses de la mission en fonction des cotations (en Md€)
 
 | Montants cotés | Prévisions pour 2024 (PLF 2024) › Crédits budgétaires | Prévisions pour 2024 (PLF 2024) › Dépenses fiscales | Prévisions pour 2025 (PLF 2025) › Crédits budgétaires | Prévisions pour 2025 (PLF 2025) › Dépenses fiscales |
 | --- | --- | --- | --- | --- |
@@ -571,9 +563,9 @@ Tableau n° 4 :  répartition des dépenses de la mission en fonction des cotati
 | Neutres | 2,16 | 6,29 | 1,29 | 6,74 |
 | Défavorables | 0,0 | 0,07 | 0,0 | 0,08 |
 | Total cotés | 2,16 | 6,59 | 1,29 | 7,08 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données brutes accessibles en ligne des rapports sur l’impact environnemental du budget de l’État et du tome II des Voies et moyens annexés aux PLF 2024 et 2025, dénommés « budget vert ».
+- **Source** : Cour des comptes à partir des données brutes accessibles en ligne des rapports sur l’impact environnemental du budget de l’État et du tome II des Voies et moyens annexés aux PLF 2024 et 2025, dénommés « budget vert ».
+<!-- /tableau -->
 
 La cotation favorable de 0,06 Md€ de crédits budgétaires du programme 145 dans le PLF 2023 a été remplacée par une cotation neutre dans le PLF 2024, car les travaux de réparation et
 
@@ -593,10 +585,8 @@ Les dépenses fiscales favorables prévues au PLF 2024 s’élèvent à 0,23 Md�
 
 - l’exonération des intérêts des livrets bleus, à hauteur de 10 %, pour 7,8 M€.
 
-###### Tableau n° 5 : reconstitution des cycles 2023 et 2024 des dépenses favorables
-
 <!-- tableau id=p023-t371 pages=23 -->
-Tableau n° 5 :  reconstitution des cycles 2023 et 2024 des dépenses favorables
+- **Titre** : Tableau n° 5 :  reconstitution des cycles 2023 et 2024 des dépenses favorables
 
 | En M€ | Cycle 2023 › PLF 2023 (avant changement de méthode) | Cycle 2023 › LFI 2023 (PLF 2024) | Cycle 2023 › Exécution 2023 (PLF 2025) | Cycle 2024 › PLF 2024 | Cycle 2024 › LFI 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -604,9 +594,9 @@ Tableau n° 5 :  reconstitution des cycles 2023 et 2024 des dépenses favorables
 | Livrets A | - | 38,6 | 39,5 | 90,6 | 95,0 |
 | Livrets bleus | - | 3,5 | 3,6 | 7,8 | 8,0 |
 | Total | 161,0 | 98,5 | 100,9 | 229,4 | 237,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La cotation neutre des crédits des programmes 344 et 336 résulte, pour le premier, du fait que les collectivités territoriales ayant souscrit des prêts et contrats financiers structurés à risque n’étaient pas obligées, lors de leur souscription au fonds de soutien de l’État, d’engager des dépenses ayant un effet sur l’environnement, et pour le second, par l’absence de dépense.
 
@@ -684,10 +674,8 @@ Un encours garanti par l’État en hausse
 
 L’encours total sur lequel portent les garanties de l’État est de 1 061,7 Md€9, accru en 2024 de 33,3 Md€10. L’encours portant sur les dettes garanties a décru de 25,2 Md€, tandis que celui sur les garanties liées à des missions d’intérêt général a progressé de 59,1 Md€ et que les garanties de passif ont baissé de 0,6 Md€ (voir tableau suivant – données provisoires pour 2024). Composant de l’encours de dette garantie, l’encours des prêts garantis par l’État (PGE) et des PGE « Résilience » était de 32,5 Md€ au 31 décembre 2024 (montant non définitif).
 
-###### Tableau n° 6 : encours des engagements hors bilan de l’État (en Md€)
-
 <!-- tableau id=p028-t488 pages=28 -->
-Tableau n° 6 :  encours des engagements hors bilan de l’État (en Md€)
+- **Titre** : Tableau n° 6 :  encours des engagements hors bilan de l’État (en Md€)
 
 | Catégories d’engagements | Exemples | 2022 | 2023 | 2024* |
 | --- | --- | --- | --- | --- |
@@ -695,9 +683,9 @@ Tableau n° 6 :  encours des engagements hors bilan de l’État (en Md€)
 | Garanties liées à des missions d’intérêt général | Bpifrance Assurance export, CFDI, livrets d’épargne, Natixis… | 632,8 | 714,2 | 773,9 |
 | Garanties de passif | CNP, CNIEG, CNAVTS, SNPE, Puymorens | 29,4 | 28,1 | 27,5 |
 | Total |  | 969,1 | 1 028,4 | 1 061,7 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor, *données provisoires, la campagne de recensement étant en cours et des demandes de correction par la Cour des comptes sont en attente de traitement.
+- **Source** : direction générale du Trésor, *données provisoires, la campagne de recensement étant en cours et des demandes de correction par la Cour des comptes sont en attente de traitement.
+<!-- /tableau -->
 
 Le programme 114 se compose de quatre actions (cf. annexe n° 3) :
 
@@ -772,10 +760,8 @@ a) Les prêts garantis par l’État, une sinistralité en 2024 plus élevée qu
 
 Les estimations transmises par la Banque de France et Bpifrance à la direction générale du Trésor en août 2023 pour la préparation du PLF pour 2024 prévoyaient des décaissements d’appels en garantie sur l’année 2024 à hauteur de 1,443 Md€ pour l’action n° 3 sur la base des modélisations de la Banque de France (cf. encadré sur les modalités de projection infra), prévisions qui ont été ajustées à 1,543 Md€ en LFG pour 2024, avec un écart de 2 M€ par rapport à la sinistralité constatée.
 
-###### Tableau n° 7 : appels en garantie pour les PGE et PGER fin 2024 (en M€)
-
 <!-- tableau id=p031-t290 pages=31 -->
-Tableau n° 7 :  appels en garantie pour les PGE et PGER fin 2024 (en M€)
+- **Titre** : Tableau n° 7 :  appels en garantie pour les PGE et PGER fin 2024 (en M€)
 
 | Motif de l'appel en garantie de l’État | Nombre cumulé de dossiers | Montant cumulé du nominal | Montant cumulé garanti (jusqu’à 90 % du nominal) | Montant cumulé des appels en garantie |
 | --- | --- | --- | --- | --- |
@@ -793,9 +779,9 @@ Tableau n° 7 :  appels en garantie pour les PGE et PGER fin 2024 (en M€)
 | Rétablissement professionnel | 73 | 1,39 | 1,25 | 0,82 |
 | Sauvegarde16 | 2 930 | 744 | 670 | 502 |
 | Total général | 94 389 | 8 457 | 7 612 | 5 026 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor, retraitement Cour des comptes
+- **Source** : direction générale du Trésor, retraitement Cour des comptes
+<!-- /tableau -->
 
 [^15]: 15 La déchéance du terme est une mesure qui peut être prise par une banque ou par un organisme de crédit si un emprunteur ne paie pas ses mensualités à bonne date. 16 La sauvegarde (ordinaire ou accélérée) est une procédure préventive qui doit permettre de traiter les difficultés insurmontables d'une entreprise avant qu'elle soit en état de cessation de paiement. Elle a pour but, par la mise en place d'un plan de sauvegarde, de permettre à l'entreprise de continuer son activité (au besoin en procédant à sa réorganisation), de maintenir l'emploi et de payer ses dettes.
 
@@ -810,10 +796,8 @@ Le taux de défaillance est de 11,73 % en 2024 (contre 7,3 % en 2023) en rapport
 
 ###### Tableau n° 8 : répartition en nombre et en montant des dossiers de prêt
 
-###### garanti par l’État octroyés par taille d’entreprise – 31 décembre 2024
-
 <!-- tableau id=p032-t362 pages=32 -->
-garanti par l’État octroyés par taille d’entreprise – 31 décembre 2024
+- **Titre** : garanti par l’État octroyés par taille d’entreprise – 31 décembre 2024
 
 | Taille | Octroi › Nb de dossiers de PGE | Octroi › Encours (Md€) | Remboursement › Nb restant de dossiers de PGE et part du total* (en %) | Remboursement › Part (en %) de PGE remboursés en intégralité | Remboursement › Capital restant dû en Md€ | Remboursement › % de PGE avec durée maximale de rembour-sement | Remboursement › Part (en %) d’entreprises avec différé supplémen-taire | Appels en garantie cumulés (M€, % du montant octroyé) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -821,9 +805,9 @@ garanti par l’État octroyés par taille d’entreprise – 31 décembre 2024
 | ETI | 15 293 | 39,96 | 8 940 (1,59 %) | 41,11 % | 11,17 | 56,8 % | 50 % | 923 (2,31 %) |
 | PME-TPE | 788 640 | 89,00 | 552 068 (98,39 %) | 29,62 % | 24,22 | 71,5 % | 56 % | 4 024,2 (4,52 %) |
 | Total | 804 299 | 145,13 | 564 044 (70,12 %) | 29,87 % | 38,25 | 71,2 % | 54 % | 5 026 |
-<!-- /tableau -->
 
-Source : Bpifrance, à partir des remontées des banques. Les données incluent les PGE « Résilience ».  (*) Ne sont pris en compte que les PGE non remboursés totalement et non mise en jeu.
+- **Source** : Bpifrance, à partir des remontées des banques. Les données incluent les PGE « Résilience ». (*) Ne sont pris en compte que les PGE non remboursés totalement et non mise en jeu.
+<!-- /tableau -->
 
 Le capital restant dû des PGE et PGE « Résilience » est de 38,25 Md€ au 31 décembre 2024 selon les données de Bpifrance, ce qui ne représente plus que 26,36 % de l’encours octroyé. Cet encours bénéficie en valeur absolue aux PME et aux TPE. La répartition par taille d’entreprise du nombre de PGE et de l’encours octroyé est plus précise pour la Banque de France, qui s’appuie sur la typologie Fiben, que celle utilisée par Bpifrance.
 
@@ -886,10 +870,8 @@ En comptabilité générale, le suivi des dossiers de PGE par Bpifrance relayé 
 
 ###### Tableau n° 9 : Garanties appelées et recettes constatées pour les PGE
 
-###### et PGER entre 2020 et 2024 (en M€)
-
 <!-- tableau id=p035-t276 pages=35 -->
-et PGER entre 2020 et 2024 (en M€)
+- **Titre** : et PGER entre 2020 et 2024 (en M€)
 
 | Années | Garanties appelées › Constaté Chorus (déc. N – nov. N+1) | Garanties appelées › Garanties appelées dans l’année | Recettes constatées › Constaté Chorus (déc. N – nov. N+1) | Recettes constatées › Recettes rattachées à l’année |
 | --- | --- | --- | --- | --- |
@@ -901,9 +883,9 @@ et PGER entre 2020 et 2024 (en M€)
 | 2025* | 247,4 | - | 5,4 | - |
 | Total | 5 026,4 | 5 026,4 | 2 948,1 | 2 948,1 |
 | Coût net 2024 |  |  | 2 078,3 | 2 078,3 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor. (*) : versement de novembre et décembre 2024
+- **Source** : direction générale du Trésor. (*) : versement de novembre et décembre 2024
+<!-- /tableau -->
 
 Bien que la probabilité que les entreprises ayant appelé une garantie sur un PGE reviennent à meilleure fortune ne soit pas encore estimée, les appels en garantie au titre des PGE sont comptabilisés en indemnisations de pertes, non en avances. Seuls quelques reversements réalisés par les banques ont été constatés, pour des montants modiques. Bpifrance les traite depuis 2020 comme des reversements exceptionnels à l’État19. Ces pertes sont estimées à plus de 150 M€ en cumulé depuis 2020 selon Bpifrance et la DGFiP.
 
@@ -941,10 +923,8 @@ Concernant les autres garanties que les PGE dans l’action 3 « financement des
 
 ###### Tableau n° 10 : garanties émises par l’État en réponse à la crise de la covid
 
-###### (en M€)
-
 <!-- tableau id=p037-t286 pages=37 -->
-(en M€)
+- **Titre** : (en M€)
 
 | Dispositifs | Maximal garanti | Nominal sur lequel portent les garanties | Nominal Fin 2022 | Nominal Fin 202321 |  | Appels et dépenses budgétaires en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -959,9 +939,9 @@ Concernant les autres garanties que les PGE dans l’action 3 « financement des
 | Programme européen SURE26 | UE : 25 000 ; France : 4 40827 | 24 623 pour l’UE 4 341 pour la France au 31 décembre 2022 | 24 597 pour l’UE 4 336 pour la France |  |  | 0 |
 | Fonds de garantie contrats fourniture d’énergie | 2 000 | Jusqu’au 31/12/2023 | 0 | 0 |  | 0 |
 | Total garanti (France) | 318 608 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 [^21]: 21 Les montants 2024 ne seront disponibles qu’à l’issue de la campagne de recensement en cours 22 Le PGE « aéronautique » bénéficie aux fournisseurs et aux plateformes de la filière, pour lesquels le plafond d’emprunt, qui tient compte du montant des stocks, a été relevé. 23 Versés à la Caisse des dépôts et consignations sur la base d’une convention de 2011. 24 30 % de l’encours du principal des créances acquises par les fonds (20 000 M€) 25 La quote-part de la France au fonds (19,28 %) est appliquée pour obtenir le montant pour la France 26 Soutien temporaire à l'atténuation des risques de chômage en situation d'urgence. 27 La quote-part française dans le revenu national brut de l'UE, tel qu'inscrit dans le budget de l'UE, est de 17,63 %.
 
@@ -978,10 +958,8 @@ Au total, les dépenses budgétaires pour ces dispositifs se sont élevées à 1
 
 ###### Tableau n° 11 : dispositifs précédant la crise sanitaire et dépense budgétaire
 
-###### 2024 (en M€)
-
 <!-- tableau id=p038-t362 pages=38 -->
-2024 (en M€)
+- **Titre** : 2024 (en M€)
 
 | Dispositifs | Dispositifs | Dispositifs | Montant maximal garanti | Montant effectivement garanti (au 31/12/2024*) | CP en LFI basés sur la sinistralité | Montant appelé / dépense budgétaire en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,9 +980,9 @@ Au total, les dépenses budgétaires pour ces dispositifs se sont élevées à 1
 | Prêt au FMI |  |  | 2 500 | Ppal (2 500) et intérêts | Pas de tirage | 0 |
 | Relèvement du plafond d'autorisation prêt FMI |  |  | 500 | Non pertinent | Non activé | 0 |
 | Total garanti |  |  | ≤ 9 160 |  |  |  |
-<!-- /tableau -->
 
-Source : direction générale du Trésor. (*) Données toujours provisoires, la campagne de recensement étant en cours et des demandes de correction par la Cour des comptes sont en attente de traitement
+- **Source** : direction générale du Trésor. (*) Données toujours provisoires, la campagne de recensement étant en cours et des demandes de correction par la Cour des comptes sont en attente de traitement
+<!-- /tableau -->
 
 [^28]: 28 Société de gestion des financements et de la garantie de l’accession sociale à la propriété. 29 Société nationale des poudres et explosifs.
 
@@ -1044,19 +1022,17 @@ Fin 2024, le fonds est engagé à hauteur de 2,51 Md€, 25 M€ ayant été con
 
 ###### Tableau n° 12 : engagements budgétaires et restes à payer au 31/12/2024
 
-###### (en M€)
-
 <!-- tableau id=p040-t307 pages=40 -->
-(en M€)
+- **Titre** : (en M€)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Engagements budgétaires (AE) non couverts par des paiements | 1 707 | 1 396 | 1 221 | 1 043 | 865 |
 | Restes à payer par rapport aux conventions signées (CP) | 1 583 | 1 388 | 1 206 | 1 022 | 839 |
 | Différentiel | 124 | 8 | 15 | 21 | 26 |
-<!-- /tableau -->
 
-Source : direction générale des finances publiques
+- **Source** : direction générale des finances publiques
+<!-- /tableau -->
 
 Un montant de 187,67 M€ de crédits de paiement a été ouvert en LFI pour 2024, auquel s’ajoute le montant du fonds de concours de 11,5 M€ (ensuite annulé35). Des crédits gelés à hauteur de 21,76 M€ (correspondant à la réserve de précaution de 11,24 M€ et à un surgel de 10,52 M€)36 ont été annulés en fin de gestion.
 
@@ -1098,19 +1074,17 @@ Lui sont par conséquent rattachées les dépenses fiscales liées aux produits 
 
 Le programme est doté de 71,07 M€ en AE et CP en LFI pour 2024. Les crédits budgétaires ont été exécutés à hauteur de 106,0 M€ en CP, soit une exécution supérieure de 0,8 % aux crédits totaux ouverts pour l’exercice qui étaient de 106,89 M€. Pour garantir le versement des primes d’épargne logement aux titulaires ayant clôturé leurs plans d’épargne logement (PEL) ou mobilisé leurs comptes-épargne-logement (CEL), 0,58 M€ de CP ont d’abord été reportés sur 2024 par arrêté du 12 mars 2024. Ensuite, 35,24 M€ de CP complémentaires ont été ouverts par décret du 30 août 2024 pris en application de l’article 11 de la Lolf, alors que l’usage de la dotation pour dépense accidentelle et imprévisible doit être réservée à des événements réellement imprévisibles, ce qui n’était pas le cas en l’espèce 38.
 
-###### Tableau n° 13 : exécution du programme sur les dix dernières années
-
 <!-- tableau id=p042-t398 pages=42 -->
-Tableau n° 13 :  exécution du programme sur les dix dernières années
+- **Titre** : Tableau n° 13 :  exécution du programme sur les dix dernières années
 
 | Exécution – CP - M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01- Épargne logement | 382,8 | 251,3 | 121,4 | 95,7 | 100,0 | 72,3 | 57,7 | 64,6 | 55,9 | 72,7 | 105,9 |
 | 02- Instruments de financement du logement | 2,6 | 2,2 | 1,7 | 1,3 | 1,0 | 0,5 | 0,1 | 0,3 | 0,08 | 0,08 | 0,1 |
 | Total | 385,4 | 253,5 | 123,1 | 97,1 | 101,0 | 72,9 | 57,8 | 64,9 | 56,0 | 72,8 | 106,0 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 La dépense budgétaire a baissé de 2010 à 2022, avant d’augmenter de nouveau39. La baisse des taux observable depuis le milieu des années 2010 a pu pousser les épargnants à conserver ces produits ayant gardé des taux de rendement positifs et relativement élevés par rapport aux autres produits d’épargne. La suppression de celle-ci ne pouvait qu’avoir un effet budgétaire très limité, voire quasi-nul, durant les quatre premières années suivant l’entrée en vigueur de la loi de finances de 2018, soit jusqu’en 2023, compte tenu des conditions temporelles nécessaires pour être éligible à la prime d’État pour les PEL et CEL (et de la prépondérance du produit PEL). Dans la logique du produit PEL et de sa phase d’épargne, les premières données pour 2023 ont laissé entrevoir un nombre relativement faible de clôtures de PEL des générations 2018 et suivantes.
 
@@ -1225,10 +1199,8 @@ La répartition par grandes finalités de ces dépenses fiscales donne la priori
 
 ###### Tableau n° 14 : dépenses fiscales rattachées au programme 145 –
 
-###### Épargne
-
 <!-- tableau id=p049-t496 pages=49 -->
-Épargne
+- **Titre** : Épargne
 
 | En M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1240,9 +1212,9 @@ La répartition par grandes finalités de ces dépenses fiscales donne la priori
 | Épargne retraite |  |  |  |  | 145** | 243** | 320** | 332** | 285** | 264** |
 | Autres | 125 | 149 | 124 | 119 | 99 | 89 | 53 | 39 | 40 | 55 |
 | Total | 5 639 | 5 588 | 5 544 | 6 116 | 5 634 | 5 935 | 5 147 | 5 364 | 5 698 | 6 752 |
-<!-- /tableau -->
 
-Source : Cour des comptes avec données PLF - Tome II - Voies et moyens actualisées à partir des données actualisées issues du rapport annuel de performance pour 2024. * Société à prépondérance immobilière à capital variable. **Dépense fiscale rattachée au programme à compter de 2025, non comprise dans le total de chaque exercice. L’agrégat de l’épargne salariale comprend les dépenses fiscales n°120108, 140109, 150701, 140309 et 120139. L’agrégat des livrets se compose des dépenses fiscales n° 140102, 140103, 140104, 140105 et 140106 et 140123. L’agrégat des autres dépenses fiscales comprend les dépenses n° 120503, 120506, 140120, 110205, 300209, 120128, 150704, 150705, 150707, 150706, 530213, 530214, 530218, 150713, 550106 et 580103.
+- **Source** : Cour des comptes avec données PLF - Tome II - Voies et moyens actualisées à partir des données actualisées issues du rapport annuel de performance pour 2024. * Société à prépondérance immobilière à capital variable. **Dépense fiscale rattachée au programme à compter de 2025, non comprise dans le total de chaque exercice. L’agrégat de l’épargne salariale comprend les dépenses fiscales n°120108, 140109, 150701, 140309 et 120139. L’agrégat des livrets se compose des dépenses fiscales n° 140102, 140103, 140104, 140105 et 140106 et 140123. L’agrégat des autres dépenses fiscales comprend les dépenses n° 120503, 120506, 140120, 110205, 300209, 120128, 150704, 150705, 150707, 150706, 530213, 530214, 530218, 150713, 550106 et 580103.
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
@@ -1298,10 +1270,8 @@ ANNEXES
 
 ##### Annexe n° 2 : suivi des recommandations formulées au titre de
 
-##### l’exécution budgétaire 2023
-
 <!-- tableau id=p053-t161 pages=53 -->
-l’exécution budgétaire 2023
+- **Titre** : l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1411,10 +1381,8 @@ ANNEXES
 
 57
 
-##### Annexe n° 4 : dispositifs et montant maximal de garanties associé en 2024
-
 <!-- tableau id=p057-t161 pages=57 -->
-Annexe n° 4 :  dispositifs et montant maximal de garanties associé en 2024
+- **Titre** : Annexe n° 4 :  dispositifs et montant maximal de garanties associé en 2024
 
 | Objet et bénéficiaire de la garantie de l'État ou du fonds de garantie › Garantie de l’État à la Banque de France au titre du prêt de droits de tirage spéciaux que celle-ci peut accorder, à compter du 1er janvier 2024, au fonds fiduciaire pour la résilience et la durabilité du FMI (article 177 de la LFI pour 2024) | Maximal garanti › 3,8 Md de DTS |
 | --- | --- |
@@ -1427,6 +1395,6 @@ Annexe n° 4 :  dispositifs et montant maximal de garanties associé en 2024
 | › Garantie de l’État à la Société Générale Côte d’Ivoire, pour le prêt consenti en 2023 au groupe scolaire L’Avenue des Enfants d’Abidjan | 4, 480 Md€ |
 | ›› Garantie de l’État au prochain prêt de soutien budgétaire par l’Agence française de développement à la République du Bénin | 60 M€ |
 | › Garantie de l’État au prêt octroyé à l’École Francophone Antoine de Saint-Exupéry de Kigali pour financer partiellement et refinancer la construction du bâtiment de l’établissement scolaire | 1,521 Md€ |
-<!-- /tableau -->
 
-Source : direction générale du Trésor ; *données provisoires en février 2024, la campagne de recensement étant en cours.
+- **Source** : direction générale du Trésor ; *données provisoires en février 2024, la campagne de recensement étant en cours.
+<!-- /tableau -->

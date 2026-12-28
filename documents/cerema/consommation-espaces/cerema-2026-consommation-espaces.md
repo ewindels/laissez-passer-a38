@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Produit conçu avec le système de management de la qualité certifié AFAQ ISO 9001 -->
 
 # Analyse de la consommation d’espaces naturels agricoles et forestiers
 
@@ -32,7 +31,6 @@ errata: []
 #### mai 2026
 
 <!-- p. 2 -->
-<!-- pied-page: 2 /44 -->
 
 #### Le Cerema1, référent public en aménagement, accompagne l’État, les collectivités et les entreprises pour adapter les territoires au changement climatique.
 
@@ -45,7 +43,6 @@ Il joue un rôle clé dans l’élaboration et la mise en œuvre de politiques p
 [^1]: 1 Le Cerema est un établissement public relevant des ministères chargés de l’Aménagement du territoire et de la Transition écologique
 
 <!-- p. 3 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 3 / 44 -->
 
 Analyse de la consommation d’espaces naturels agricoles et forestiers Période du 1er janvier 2011 au 1er janvier 2025 Commanditaire : DGALN Auteur : Cerema Responsable du rapport
 
@@ -53,10 +50,8 @@ Magali DI SALVO – Direction Territoire et Villes  – Romain CADOT – Directi
 
 Cerema Hauts-de-France / 44ter rue Jean Bart - CS 20275 - 59019 LILLE CEDEX
 
-##### Historique des versions du document
-
 <!-- tableau id=p003-t322 pages=3 -->
-Historique des versions du document
+- **Titre** : Historique des versions du document
 
 | Version | Date | Commentaire |
 | --- | --- | --- |
@@ -64,10 +59,8 @@ Historique des versions du document
 | 2 | 18/05/26 | Relu DGALN |
 <!-- /tableau -->
 
-##### Références N° d’affaire / NOVA : 25-TV-0148
-
 <!-- tableau id=p003-t454 pages=3 -->
-Références N° d’affaire / NOVA : 25-TV-0148
+- **Titre** : Références N° d’affaire / NOVA : 25-TV-0148
 
 | Nom | Service | Rôle | Date | Visa Signature électronique ou initiales uniquement Ne pas mettre de signature manuscrite |
 | --- | --- | --- | --- | --- |
@@ -79,7 +72,6 @@ Références N° d’affaire / NOVA : 25-TV-0148
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 4 / 44 -->
 
 ##### Résumé de l’étude
 
@@ -90,7 +82,7 @@ Ce rapport analyse les grandes tendances de la consommation d’espaces naturels
 - 58 % sur la période 2011-2021 (62% de la consommation d’ENAF à usage d'habitat) ▸ 60% sur la période 2021-2025 (63% de la consommation d’ENAF à usage d'habitat) ▸ Les communes rurales, dites "de densité faible" dans la grille communale de densité de l'Insee3,
 
 <!-- tableau id=p004-t437 pages=4 -->
-représentent 88% des communes françaises en nombre ; elles contribuent à 65% de la consommation d’ENAF nationale sur 2011-2021 et 68% sur 2021-2025 5 à 10 mots clés à retenir de l’étude
+- **Titre** : représentent 88% des communes françaises en nombre ; elles contribuent à 65% de la consommation d’ENAF nationale sur 2011-2021 et 68% sur 2021-2025 5 à 10 mots clés à retenir de l’étude
 
 |  |  |
 | --- | --- |
@@ -118,7 +110,6 @@ Cette étude est capitalisée sur la plateforme documentaire CeremaDoc, via le d
 [^3]: 3 Produite par l’INSEE, la grille distingue 7 niveaux de densité : Grands centres urbains (densité forte); Centres urbains intermédiaires, Ceintures urbaines et Petites villes (densité intermédiaire) ; Bourgs ruraux, Rural à habitat dispersé et Rural à habitat très dispersé (densité faible)
 
 <!-- p. 5 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 5 / 44 -->
 
 <!-- sommaire -->
 - 1 Introduction — p. 6
@@ -146,7 +137,6 @@ Cette étude est capitalisée sur la plateforme documentaire CeremaDoc, via le d
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 6 / 44 -->
 
 # 1 INTRODUCTION
 
@@ -175,7 +165,6 @@ L’intégration d’une année supplémentaire dans une série de 14 ans ne mod
 [^4]: 4 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets
 
 <!-- p. 7 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 7 / 44 -->
 
 ## 1.2 Objectif du rapport
 
@@ -198,7 +187,6 @@ Ces traitements sont appliqués sur toute la période depuis 2011 et renforcent 
 Ces traitements présentent toutefois une limitation méthodologique pour la dernière année d'observation : cette dernière année ne bénéficie pas encore des reports de consommation d’ENAF des années suivantes, ce qui conduit pour le moment à une sous-estimation temporaire.
 
 <!-- p. 8 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 8 / 44 -->
 
 # 2 LA CONSOMMATION D’ENAF A L’ECHELLE NATIONALE
 
@@ -219,7 +207,6 @@ Comme lors de chaque mise à jour annuelle, les données de l'année la plus ré
 ##### Il convient de souligner que la consommation d’ENAF en 2024 représente près de la moitié de celle observée en 2011.
 
 <!-- p. 9 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 9 / 44 -->
 
 ## 2.2 Un équilibre entre habitat et activité maintenu
 
@@ -236,7 +223,6 @@ On constate une légère baisse de la part de la consommation d’ENAF issue des
 [^5]: 5 Un parking dans une zone d’activité sera ainsi compté comme « activité », alors qu’un parking de lotissement sera compté comme « habitat ». Pour plus d’information sur la méthode de comptage, il est possible de se référer à la méthodologie présente sur le portail national (https://artificialisation.developpement-durable.gouv.fr)
 
 <!-- p. 10 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 10 / 44 -->
 
 Figure 3 : Consommation d’ENAF annuelle par destination, en hectare. Source : Fichiers fonciers au 1er janvier 2025
 
@@ -247,7 +233,6 @@ Malgré la tendance baissière constatée, la part de chaque destination reste r
 Entre 2011 et 2025, toutes les destinations de la consommation d’ENAF baissent, néanmoins la baisse de la consommation d’ENAF liée à l’habitat est moins forte que celle liée à l’activité, qui est elle-même moins forte que celle liée aux infrastructures. La part de l’habitat dans la consommation d’ENAF reste stable sur la période.
 
 <!-- p. 11 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 11 / 44 -->
 
 ## 2.3 Une efficacité de construction qui évolue peu depuis 2021
 
@@ -264,7 +249,6 @@ Figure 4 : m2 de surface de plancher mises en chantier entre 2011 et 2023 – so
 [^6]: 6 L’efficacité de la construction est calculée à partir des surfaces de plancher mis en chantier qui ne sont disponibles que jusqu’à l’année 2023.
 
 <!-- p. 12 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 12 / 44 -->
 
 Figure 5 Evolution du rapport m² de surface de plancher commencées / m² d’ENAF consommés. - SDES/ base de données SITADEL 2025 en date réelle pour les autorisations d'urbanisme de logements et de locaux non-résidentiels ; CEREMA / fichiers fonciers au 1er janvier 2025 pour la consommation d’ENAF.
 
@@ -277,7 +261,6 @@ Figure 5 Evolution du rapport m² de surface de plancher commencées / m² d’E
 [^8]: 8 Cerema, Mesure de l’artificialisation induite par le logement social : expérimentation en Hauts-de-France, juin 2023, https://www.cerema.fr/fr/actualites/estimer-consommation-espace-induite-logement-social
 
 <!-- p. 13 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 13 / 44 -->
 
 # 3 LA CONSOMMATION D’ENAF A L’ECHELLE COMMUNALE
 
@@ -294,7 +277,6 @@ Figure 6 : histogramme de fréquence de la consommation d’ENAF 2011-2025 par c
 - Entre les périodes 2011-2021 et 2021-2025, la part des communes consommant plus de 2 ha par an est passée de 10% à 8%.
 
 <!-- p. 14 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 14 / 44 -->
 
 Figure 7 : part de la consommation d’ENAF des communes 2011-2025 - source : Fichiers fonciers au 1er janvier 2025
 
@@ -303,7 +285,6 @@ Que ce soit sur la période de référence où la première décennie d’applic
 Les communes françaises ont donc un comportement très hétérogène en matière de consommation d’ENAF.
 
 <!-- p. 15 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 15 / 44 -->
 
 ## 3.2 Une répartition géographique toujours polarisée sur le littoral et en bordure des métropoles
 
@@ -314,24 +295,20 @@ Ainsi, l’Ouest et le Sud de la France, ainsi que le contour des grandes métro
 [^9]: 9 Bocquet, M. & Cavailhès, J. (2020). “Conversion urbaine de terres et métropolisation du territoire”. Document de travail, INRAE.
 
 <!-- p. 16 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 16 / 44 -->
 
 Figure 8 : consommation d’ENAF totale par commune sur la période 2011-2021 – source : Fichiers fonciers au 1er janvier 2025
 
 <!-- p. 17 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 17 / 44 -->
 
 Figure 9 : : consommation d’ENAF totale par commune sur la période 2021-2025 – source : Fichiers fonciers au 1er janvier 2025
 
 <!-- p. 18 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 18 / 44 -->
 
 Figure 10 Consommation d’ENAF et évolution sur les 2 périodes, par commune, en ha sur la période 2011-2025– source : Fichiers fonciers au 1er janvier 2025
 
 741 communes soit environ 2% du total n’ont pas consommé d’espaces au cours de la période 2011-2025 ; cela peut s’expliquer par une absence totale de construction (pas de logements ni d’activités produites au cours de la période) ou par un mode de production de logement ou d’activités non consommateur d’espaces. Cela concerne donc aussi bien des communes très densément peuplées de la région parisienne, qui sont urbanisées en quasi-totalité voire en totalité, que des villages peu urbanisés.
 
 <!-- p. 19 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 19 / 44 -->
 
 Il est ainsi nécessaire de regarder, au cas par cas, ces communes avant de conclure sur l’efficacité de leurs modes de construction.
 
@@ -356,7 +333,6 @@ Figure 12 : consommation d’ENAF 2011-2025 pour l’activité
 [^10]: 10 Il faut toutefois rappeler que la méthode de repérage de la consommation d’ENAF due aux routes est minorée : certains espaces routiers et / ou consommation d’ENAF ne sont pas comptés dans ce total et les Fichiers Fonciers présentent parfois des retards de prise en compte sur ce thème. Les chiffres présentés doivent donc être considérés comme des chiffres planchers.
 
 <!-- p. 20 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 20 / 44 -->
 
 récentes sont très visibles sur la carte nationale, et peuvent peser de manière importante dans la consommation d’ENAF locale.
 
@@ -371,7 +347,6 @@ Figure 14 : consommation d’ENAF 2011-2025  pour le fer
 Figure 13 : consommation d’ENAF 2011-2025 pour les routes
 
 <!-- p. 21 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 21 / 44 -->
 
 ## 3.4 Une pression toujours forte sur le littoral et en bordure des métropoles
 
@@ -390,7 +365,6 @@ Il est possible de réaliser plusieurs comparaisons entre :
 Pour tous ces indicateurs, il peut y avoir des résultats négatifs : si un territoire consomme de l’espace tout en perdant des habitants, le résultat sera négatif. Dans toutes les cartes, les résultats négatifs (perte de ménages / population / ménages + emplois) ou nuls (pas de consommation d’ENAF sur la commune) sont présentés dans des catégories à part.
 
 <!-- p. 22 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 22 / 44 -->
 
 #### 3.4.1 La surface consommée par nouvel habitant est plus élevée sur le littoral et en bordure des métropoles
 
@@ -403,7 +377,6 @@ Figure 15 : Consommation d’ENAF et évolution de la population entre 2011 et 2
 Les fortes consommations d’ENAF par nouvel habitant sont réparties dans de nombreuses petites communes mais aussi le long du littoral et en bordure des métropoles.
 
 <!-- p. 23 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 23 / 44 -->
 
 #### 3.4.2 Plus de ménages accueillis par surface consommée pour l’habitat sur le littoral et en bordure de métropoles
 
@@ -428,12 +401,10 @@ Figure 16 : Contribution de chaque classe de densité à la production de logeme
 [^13]: 13 Cerema, La densité de logement dans les opérations d’aménagement en extension urbaine - Cadrage méthodologique et données nationales, juin 2022, https://artificialisation.developpement-durable.gouv.fr
 
 <!-- p. 24 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 24 / 44 -->
 
 Figure 17 : Nombre de ménages accueillis par ha consommé entre 2011 et 2022
 
 <!-- p. 25 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 25 / 44 -->
 
 #### 3.4.3 Plus de ménages et emplois accueillis par surface consommée sur le littoral et en centre de métropoles
 
@@ -456,12 +427,10 @@ On retrouve ainsi ces différences au niveau national : les centres des métropo
 Enfin, on peut noter que certains territoires, pourtant à caractère plus rural (Haut-Doubs, Charente…) peuvent tout de même présenter des rapports « ménages + emplois accueillis par ha consommé » importants. Une piste d’explication, à confirmer, pourrait venir du niveau des prix du foncier et de l’immobilier, élevés dans ces territoires.
 
 <!-- p. 26 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 26 / 44 -->
 
 Figure 18 : Nombre de nouveaux ménages et emplois entre 2011 et 2022 par hectare consommé
 
 <!-- p. 27 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 27 / 44 -->
 
 # 4 CONSOMMATION D’ENAF SELON LES TYPOLOGIES DE COMMUNE
 
@@ -476,7 +445,7 @@ Il s’agira ici, pour chaque catégorie, de classer chaque commune selon une ty
 ## 4.1 Des dynamiques très inégales selon la densité des communes
 
 <!-- tableau id=p027-t320 pages=27 -->
-Le caractère rural ou urbain d’une commune peut s’évaluer à l’aide de la grille de densité des communes. Produite par l’INSEE, la méthode distingue 7 niveaux de densité14 :
+- **Titre** : Le caractère rural ou urbain d’une commune peut s’évaluer à l’aide de la grille de densité des communes. Produite par l’INSEE, la méthode distingue 7 niveaux de densité14 :
 
 |  |  |
 | --- | --- |
@@ -487,28 +456,25 @@ Le caractère rural ou urbain d’une commune peut s’évaluer à l’aide de l
 | › Bourgs ruraux | Densité faible |
 | Rural à habitat dispersé |  |
 | Rural à habitat très dispersé |  |
-<!-- /tableau -->
 
-Source : grille de densité de l’INSEE
+- **Source** : grille de densité de l’INSEE
+<!-- /tableau -->
 
 Les communes classées dans les 3 derniers niveaux (bourgs ruraux, rural à habitat dispersé, rural à habitat très dispersé) constituent la définition officielle du rural, qui regroupe 88% des communes, en bleu et vert sur la carte ci-dessous.
 
 [^14]: 14 https://www.insee.fr/fr/information/8571524#
 
 <!-- p. 28 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 28 / 44 -->
 
 Figure 19 : Classement des communes selon la grille de densité INSEE et consommation ENAF 2011-2025
 
 <!-- p. 29 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 29 / 44 -->
 
 Figure 20 : Contribution à la consommation d’ENAF nationale selon la grille communale de densité INSEE sur la période 2011-2025
 
 Figure 21 : Répartition de la consommation d’ENAF 2011-2025 par densité de communes (Cerema, sur la base de la grille communale de densité de l’Insee)
 
 <!-- p. 30 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 30 / 44 -->
 
 ##### Afin de permettre une mise en perspective avec les évolutions de la population et de l'emploi (chiffres Insee disponibles sur la période 2011-2022), les indicateurs suivants sont calculés sur la période 2011-2022.
 
@@ -521,7 +487,6 @@ Les centres urbains intermédiaires, ceintures urbaines et petites villes dites 
 Les communes rurales dites « de densité faible » dans la grille communale de densité de l'Insee représentent 88% des communes françaises et elles mobilisent 65% de la consommation d’ENAF nationale tout en accueillant une part relativement limitée de nouveaux ménages et emplois (respectivement +30% et 5%) sur la période 2011-2022.
 
 <!-- p. 31 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 31 / 44 -->
 
 ## 4.2 Des écarts marqués entre types d’espaces ruraux et aires d’attraction des villes
 
@@ -534,14 +499,12 @@ Chaque aire est constituée d’un pôle, correspondant à la ville-centre et sa
 [^15]: 15 https://www.insee.fr/fr/information/4808607
 
 <!-- p. 32 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 32 / 44 -->
 
 Figure 23 : typologie des AAV – source INSEE
 
 Cette définition du périurbain doit cependant être maniée avec précautions. En effet, contrairement à des classements antérieurs, le rural n’est pas exclusif du périurbain : une commune peut être classée à la fois en rural (classement selon la grille communale de densité) et en périurbain (car sous influence d’un pôle). De plus, le classement en périurbain est très extensif : on peut ainsi y retrouver à la fois des villes moyennes peu éloignées du centre, des villes en continuité du centre urbain, ou des villages ruraux. Ainsi l’INSEE croise ces 2 zonages pour classer les communes en 4 catégories : l’urbain dense, l’urbain intermédiaire, le rural périurbain et le rural non périurbain.
 
 <!-- p. 33 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 33 / 44 -->
 
 Figure 24 :  répartition de la population, ménage et emplois, ainsi que l’évolution des ménages et emplois, comparé à la consommation d’ENAF par classe de densité et AAV sur la période 2011-2022 - sources : INSEE Couples-Familles-Ménages en 2022 Emploi-Population active en 2022 | Recensement de la population - Base des principaux indicateurs CEREMA | fichiers fonciers au 1er janvier 2025 pour la consommation d’ENAF
 
@@ -558,7 +521,6 @@ Chaque AAV est en outre caractérisée par sa population : l’INSEE détermine 
 \1. Les communes des pôles des AAV de moins de 200 000 habitants 2. Les communes des couronnes des AAV de moins de 200 000 habitants 3. Les communes des pôles des AAV de plus de 200 000 habitants 4. Les communes des couronnes des AAV de plus de 200 000 habitants 5. Les communes en dehors des AAV
 
 <!-- p. 34 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 34 / 44 -->
 
 ### Répartition des ménages, de la population, des emplois et de la consommation ENAF selon la typologie des AAV
 
@@ -669,7 +631,6 @@ Depuis 2011, la croissance des ménages y est faible (+ 4%), celle de la populat
 Elles contribuent cependant à 14% de la consommation d’ENAF nationale, pour une consommation d’ENAF totale relativement faible de 0.36 ha par an et par commune sur la période 2011-2022.
 
 <!-- p. 35 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 35 / 44 -->
 
 ## 4.3 La part de la consommation d’ENAF en zones détendues augmente
 
@@ -685,7 +646,6 @@ Figure 26 : répartition des communes selon le zonage ABC, source DHUP
 [^16]: 16 https://www.ecologie.gouv.fr/politiques-publiques/zonage-b-c
 
 <!-- p. 36 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 36 / 44 -->
 
 Les zones A et B sont considérées comme "tendues" du point de vue de l'offre de logements, tandis que la zone C est considérée comme "détendue".
 
@@ -711,7 +671,6 @@ Figure 27 : Consommation d’ENAF et zone ABC - source : Données Ministère 202
 Figure 28 : Consommation d’ENAF à usage habitat et zone ABC - source : Données Ministère 2025, fichiers fonciers au 1er janvier 2025
 
 <!-- p. 37 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 37 / 44 -->
 
 ## 4.4 Les communes en loi Montagne ont une consommation d’ENAF équivalente aux communes rurales
 
@@ -720,12 +679,10 @@ La loi n° 85-30 du 9 janvier 1985, dite "loi Montagne", définit un zonage spé
 Dans ces zones, l'urbanisation doit s'opérer en continuité avec les bourgs, villages, hameaux ou groupes de constructions traditionnelles existants, limitant l'étalement et préservant les espaces agricoles, pastoraux et remarquables. Les documents d'urbanisme (PLU, SCOT) doivent intégrer ces contraintes spécifiques.
 
 <!-- p. 38 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 38 / 44 -->
 
 Figure 29 : Consommation d’ENAF 2011-2025 des communes en loi Montagne- source : Données Ministère 2025, fichiers fonciers au 1er janvier 2025
 
 <!-- p. 39 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 39 / 44 -->
 
 <!-- tableau id=p039-t084 pages=39 -->
 | Zonage | Montagne | Hors montagne |
@@ -753,12 +710,10 @@ Elle s'appuie pour cela sur une protection graduée au fur et à mesure que l'on
 Elle s'applique aux communes riveraines de la mer, des océans, des étangs salés, des lacs de plus de 1000 hectares ainsi qu'à certaines communes riveraines d'estuaires et de deltas.
 
 <!-- p. 40 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 40 / 44 -->
 
 Figure 31 : Consommation d’ENAF  2011-2025 des communes en loi Littoral - : Données Ministère 2025, fichiers fonciers au 1er janvier 2025
 
 <!-- p. 41 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 41 / 44 -->
 
 <!-- tableau id=p041-t096 pages=41 -->
 | Zonage | littoral | hors littoral |
@@ -780,7 +735,6 @@ Les communes en loi littoral qui ne représentent que 3,3% des communes contribu
 Malgré une baisse sur la période 2021-2025, la consommation d’ENAF moyenne annuelle d’une commune littorale reste 3.5 fois plus élevée que sur le reste du territoire, sur les 2 périodes, et est plus élevée qu’en grand centre urbain, où la consommation ENAF est de 1,5 ha/an en moyenne sur 2011-2025).
 
 <!-- p. 42 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 42 / 44 -->
 
 # 5 TABLES DES ILLUSTRATIONS
 
@@ -814,7 +768,6 @@ Malgré une baisse sur la période 2021-2025, la consommation d’ENAF moyenne a
 <!-- /sommaire -->
 
 <!-- p. 43 -->
-<!-- pied-page: Analyse de la consommation d’ENAF Période du 1er janvier 2011 au 1er janvier 2025 43 / 44 -->
 
 ##### Figure 25 : répartition de la population, ménage et emplois, ainsi que l’évolution des ménages et
 
@@ -836,6 +789,5 @@ Malgré une baisse sur la période 2021-2025, la consommation d’ENAF moyenne a
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- pied-page: www.cerema.fr -->
 
 Siège social : 2 rue Antoine Charial - 69426 Lyon Cedex 03

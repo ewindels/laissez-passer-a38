@@ -40,7 +40,6 @@ million d’amendes forfaitaires délic-tuelles (AFD) ont été établies en Fra
 En France, le nombre d’AFD enregistrées par les services de sécurité chaque année a crû de façon marquée entre 2019 et 2024 (Figure 1). En 2024, 499 900 AFD ont été établies, soit près de 9 fois plus qu’en 2019 (57 300 AFD enregistrées cette année-là). Rapportées au total des délits enregistrés, les AFD représentent désormais 1 délit enregistré en France sur 10 en 2024, contre 1 sur 100 en 2019. L’élargissement progressif du dispositif AFD à de nouvelles catégories de délits chaque année et la sim-plification apportée par cette procédure peuvent expli-quer la forte croissance observée.
 
 <!-- p. 2 -->
-<!-- pied-page: P.2 Interstats Analyse • N° 76 • Juillet 2025 -->
 
 # Encadré 1 – Sources et méthode
 
@@ -85,7 +84,6 @@ Les informations concernant les mis en cause pour des infractions en dehors du c
 Sur l’ensemble de la période 2019-2024, le total des AFD établies est majoritairement porté par trois catégories de délits : le défaut d’assurance (45 % des AFD enregis-trées), l’usage illicite de stupéfiants (40 %) et le défaut de permis (10 %) [Figure 2]. En comparaison, le nombre d’AFD est résiduel pour le dépôt illégal de déchets et pour la détention ou l’usage de fumigènes dans une enceinte sportive (450 AFD ou moins sur la période).
 
 <!-- p. 3 -->
-<!-- pied-page: Interstats Analyse • N° 76 • Juillet 2025 P.3 -->
 
 # Figure 1 – Nombre d’amendes forfaitaires délictuelles (AFD) établies chaque année entre 2019 et 2024, en valeur absolue et rapporté à l’ensemble des délits enregistrés (en %)
 
@@ -132,10 +130,8 @@ Sur l’ensemble de la période 2019-2024, le total des AFD établies est majori
 
 Lecture : En 2024, 499 900 AFD ont été établies soit 10 % du total des délits enregistrés en France. Les effectifs ont été arrondis. Champ : France, délits enregistrés (routiers et non-routiers). Source : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
 
-# Figure 2 – Répartition des catégories de délits AFD enregistrées par la police et la gendarmerie depuis 2019 et en 2024
-
 <!-- tableau id=p003-t293 pages=3 -->
-Figure 2 – Répartition des catégories de délits AFD enregistrées par la police et la gendarmerie depuis 2019 et en 2024
+- **Titre** : Figure 2 – Répartition des catégories de délits AFD enregistrées par la police et la gendarmerie depuis 2019 et en 2024
 
 | Catégorie de délits sanctionnables par AFD | Année d’entrée dans le dispositif | Nombre d’AFD enregistrées depuis 2019 | Part de l’ensemble des AFD enregistrées depuis 2019 (%) | Nombre d’AFD enregistrées en 2024 | Part de l’ensemble des AFD enregistrées en 2024 (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -149,9 +145,9 @@ Figure 2 – Répartition des catégories de délits AFD enregistrées par la p
 | Vente à la sauvette | 2023 | 21 600 | 1 | 15 800 | 3 |
 | Vol simple | 2023 | 35 300 | 2 | 27 200 | 5 |
 | Ensemble* |  | 1 585 200 | 100 | 500 330 | 100 |
-<!-- /tableau -->
 
-Note : * Le nombre total d’AFD enregistrées est supérieur à la somme sur les différentes catégories car les nouveaux délits expérimentés en 2024 ne sont pas détaillés ici : port et transport d’armes de catégorie D, non-respect de la réglementation des enceintes sportives et entraves à la circulation (Encadré 1). Les effectifs ont également été arrondis. Lecture : 40 % des AFD enregistrées sur la période concernent l’usage illicite de stupéfiants soit 635 200 délits. En 2024, cette part est de 39 %. Champ : France, délits éligibles à l’AFD. Source : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
+- **Note** : * Le nombre total d’AFD enregistrées est supérieur à la somme sur les différentes catégories car les nouveaux délits expérimentés en 2024 ne sont pas détaillés ici : port et transport d’armes de catégorie D, non-respect de la réglementation des enceintes sportives et entraves à la circulation (Encadré 1). Les effectifs ont également été arrondis. Lecture : 40 % des AFD enregistrées sur la période concernent l’usage illicite de stupéfiants soit 635 200 délits. En 2024, cette part est de 39 %. Champ : France, délits éligibles à l’AFD. Source : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
+<!-- /tableau -->
 
 Cette répartition évolue toutefois légèrement dans le temps avec l’introduction de nouvelles catégories de délits. Ainsi, en 2024 les AFD sanctionnant un vol simple ou une vente à la sauvette, introduites en 2023, représentent désormais respectivement 5 % et 3 % de l’ensemble (contre 41 % pour la conduite sans assurance). Enfin, 8 600 AFD pour occupa-tion d’espaces communs d’immeuble ont été enregistrées en 2024, soit 2 % de l’ensemble des AFD pour cette année.
 
@@ -164,7 +160,6 @@ Pour toutes les catégories de délits, l’utilisation des AFD s’est accrue e
 Quelle que soit la catégorie de délit, la proportion d’AFD parmi l’ensemble des infractions enregistrées tend à croître au fil des années (Figure 3), à l’exception de cer-tains délits pour lesquels ce dispositif reste peu utilisé (cf. ci-dessus). En 2024, pour quatre catégories de délits, les AFD représentent désormais la majorité des infractions enregistrées : 95 % pour les occupations en réunion d’espaces communs d’immeuble, 77 % pour la conduite sans assurance, 76 % pour l’usage illicite de stupéfiants et 69 % pour la vente à la sauvette. À l’inverse, les AFD sont moins fréquentes parmi les vols simples (5 %), les installations en réunion sur le terrain d’autrui (2 %) et les dépôts illégaux de déchets (moins d’1 %) enregistrés.
 
 <!-- p. 4 -->
-<!-- pied-page: P.4 Interstats Analyse • N° 76 • Juillet 2025 -->
 
 Pour les vols simples en particulier, cette faible proportion peut s’expliquer par les conditions restrictives encadrant le recours aux AFD (Encadré 2). Ces limites expliquent notamment que les AFD pour vol simple sont, dans 98 % des cas, des vols à l’étalage. Ainsi, en réduisant l’analyse aux seuls vols à l’étalage, il apparaît que ces délits sont sanctionnés par une AFD dans 46 % des cas. Enfin, pour le défaut de permis et pour la détention ou l’usage de fumi-gènes dans une enceinte sportive, les AFD représentent respectivement 45 % et 41 % des délits enregistrés.
 
@@ -180,10 +175,8 @@ Le recours à la procédure AFD dans le cadre d’un usage illicite de stupéfia
 
 Au total, cette hétérogénéité territoriale dans l’utilisation des AFD s’explique en partie par leur concentration dans certaines zones géographiques plus denses, comme Paris ou les Bouches-du-Rhône. Elle traduit également des straté-gies de mise en œuvre des AFD différentes par les services de sécurité intérieure, comme par les parquets. Par ailleurs, elle pourrait aussi s’expliquer par un degré de familiarité variable avec le dispositif, souvent lié à des expérimen-tations locales menées avant son déploiement national. Mais cette dernière hypothèse n’est pas vérifiée pour les AFD dans le cadre d’un usage illicite de stupéfiants.
 
-# Figure 3 – Part des AFD parmi l’ensemble des délits enregistrés chaque année, entre 2019 et 2024, et par catégorie de délit (en %)
-
 <!-- tableau id=p004-t456 pages=4 -->
-Figure 3 – Part des AFD parmi l’ensemble des délits enregistrés chaque année, entre 2019 et 2024, et par catégorie de délit (en %)
+- **Titre** : Figure 3 – Part des AFD parmi l’ensemble des délits enregistrés chaque année, entre 2019 et 2024, et par catégorie de délit (en %)
 
 |  | 2019 | 2019 | 2020 | 2021 | 2021 |  | 2022 |  | 2023 | 2023 |  | 2024 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -196,9 +189,9 @@ Figure 3 – Part des AFD parmi l’ensemble des délits enregistrés chaque an
 | Usage illicite de stupéfiants |  |  | 26 | 59 |  |  | 67 |  | 71 |  |  | 76 |  |
 | Vente à la sauvette |  |  |  |  |  |  |  |  | 40 |  |  | 69 |  |
 | Vol simple |  |  |  |  |  |  |  | 1 |  |  | 5 |  |  |
-<!-- /tableau -->
 
-Lecture : Entre 2021 et 2024, la part d’AFD parmi les délits pour occupation en réunion d’espaces communs d’immeuble enregistrés est passée de 48 % à 95 %. Champ : France, délits éligibles à l’AFD. Source : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
+- **Lecture** : Entre 2021 et 2024, la part d’AFD parmi les délits pour occupation en réunion d’espaces communs d’immeuble enregistrés est passée de 48 % à 95 %. Champ : France, délits éligibles à l’AFD. Source : SSMSI, bases statistiques des infractions enregistrées ou élucidées par la police et la gendarmerie entre 2019 et 2024.
+<!-- /tableau -->
 
 # Encadré 2 – Dans la majorité des cas, les amendes forfaitaires délictuelles pour vol simple sont des vols à l’étalage
 
@@ -207,7 +200,6 @@ Les délits pour vol simple sont forfaitisables depuis la loi du 14 jan-vier 20
 Cependant, les conditions restrictives d’usage de la procédure, notamment l’identification et l’interpellation immédiates du mis en cause, donnent lieu à une application limitée des AFD : seuls les vols à l’étalage sont ainsi véritablement sanctionnés de cette manière. Ces limites expliquent que les AFD pour vol simple sont, dans 98 % des cas, des vols à l’étalage. Ainsi, bien que les AFD pour vols simples représentent seulement 5 % de ces délits en 2024, en réduisant l’ana-lyse aux seuls vols à l’étalage, il apparaît que ces délits sont sanction-nés par une AFD dans 46 % des cas.
 
 <!-- p. 5 -->
-<!-- pied-page: Interstats Analyse • N° 76 • Juillet 2025 P.5 -->
 
 # Figure 4 – Part des AFD parmi l’ensemble des délits pour conduite sans assurance enregistrés en 2024, par département de commission (en %)
 
@@ -218,7 +210,6 @@ Note : Les départements ont été répartis en quatre groupes de taille simila
 Note : Les départements ont été répartis en quatre groupes de taille similaire selon leur part d’AFD triée par ordre croissant ; la part des AFD est inférieure à 61 % pour environ un département sur quatre ; elle est supérieure à 75 % pour le même nombre de départements. Lecture : En 2024, moins de 61 % des délits pour usage illicite de stupéfiants dans les Pyrénées-Atlantiques ont été enregistrés via une AFD. Champ : France, délits pour usage illicite de stupéfiants enregistrés. Source : SSMSI, base statistique des infractions enregistrées ou élucidées par la police et la gendarmerie 2024.
 
 <!-- p. 6 -->
-<!-- pied-page: P.6 Interstats Analyse • N° 76 • Juillet 2025 -->
 
 ## Des données départementales en 2023 et 2024 sont dispo-nibles en annexe de cette publication.
 
@@ -304,7 +295,6 @@ Note : Les départements ont été répartis en quatre groupes de taille simila
 * Taux de croissance annuel moyen
 
 <!-- p. 7 -->
-<!-- pied-page: Interstats Analyse • N° 76 • Juillet 2025 P.7 -->
 
 # La part de mineurs mis en cause pour les délits éligibles est en forte baisse du fait de la mise en place des AFD
 
@@ -355,7 +345,6 @@ Français 73 76
 Lecture : 52 % des mis en cause pour défaut de permis ou d’assurance avaient entre 18 et 29 ans sur la période 2016-2018, contre 46 % en 2024. Champ : France. Source : SSMSI, bases statistiques des mis en cause pour des infractions élucidées par la police et la gendarmerie entre 2016 et 2024.
 
 <!-- p. 8 -->
-<!-- pied-page: P.8 Interstats Analyse • N° 76 • Juillet 2025 -->
 
 # Figure 8 – Répartition par âge des personnes mises en cause : comparaison entre la période 2016-2018 et l’année 2024 (en %)
 
@@ -406,7 +395,6 @@ En matière d’usage illicite de stupéfiants, les mis en cause plus âgés ont
 Pour presque toutes les catégories de délits éligibles au dispositif en 2024, la proportion de mis en cause ayant été sanctionnée par une AFD parmi ceux de nationalité fran-çaise est supérieure à celle observée parmi les mis en cause étrangers (voir cas particulier de la vente à la sauvette - Encadré 4). Cette différence s’explique notamment par les conditions nécessaires à l’établissement d’une AFD : la personne doit comprendre les faits qui lui sont reprochés et disposer d’une adresse postale en France.
 
 <!-- p. 9 -->
-<!-- pied-page: Interstats Analyse • N° 76 • Juillet 2025 P.9 -->
 
 # Figure 9 – Profil des mis en cause selon le type de procédure utilisée (classique ou AFD) en 2024
 

@@ -673,7 +673,7 @@ La contribution d’Action Logement au financement des agences était réduite d
 -Garantie des risques locatifs : 450 M€. La Garantie des risques locatifs (GRL) consiste en une extension du champ de couverture des assurances contre les impayés de loyer. La première version du dispositif, dite « GRL1 », a fait l’objet d’une refonte fin 2009.
 
 <!-- tableau id=p031-t188 pages=31 -->
-Décret enveloppes du 12 mars 2012 (dans sa version initiale) : Engagements (en millions d’euros)
+- **Titre** : Décret enveloppes du 12 mars 2012 (dans sa version initiale) : Engagements (en millions d’euros)
 
 | Emploi (millions d'euros) | Enveloppe minimale (décret) › 2012 | Enveloppe minimale (décret) › 2013 | Enveloppe minimale (décret) › 2014 | Enveloppe maximale (décret) › 2012 | Enveloppe maximale (décret) › 2013 | Enveloppe maximale (décret) › 2014 | Enveloppe cible › 2012 | Enveloppe cible › 2013 | Enveloppe cible › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,9 +860,9 @@ Les enveloppes minimales et maximales consacrées aux aides aux personnes morale
 | Logement locatif intermédiaire | Total logement intermédiaire | 112 | 114 | 116 | 118 | 120 | 160 | 163 | 166 | 169 | 172 |
 |  | Prêts PLI - logement familial et colocation |  |  |  |  |  |  |  |  |  |  |
 |  | Dotation F.P. Logement familial et colocation |  |  |  |  |  | 80 | 82 | 83 | 85 | 86 |
-<!-- /tableau -->
 
-Source : Convention État-UESL du 2 décembre 2014
+- **Source** : Convention État-UESL du 2 décembre 2014
+<!-- /tableau -->
 
 Les aides aux personnes physiques
 
@@ -872,7 +872,7 @@ Les montants maximaux des prêts « accession » et « travaux » sont à la bai
 <!-- entete-page: PLF 2019 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction 35 -->
 
 <!-- tableau id=p035-t142 pages=35 -->
-Les enveloppes minimales et maximales consacrées aux aides aux personnes physiques sont les suivantes :
+- **Titre** : Les enveloppes minimales et maximales consacrées aux aides aux personnes physiques sont les suivantes :
 
 | Emploi | Dénomination | enveloppes minimales › 2015 | enveloppes minimales › 2016 | enveloppes minimales › 2017 | enveloppes minimales › 2018 | enveloppes minimales › 2019 | enveloppes maximales › 2015 | enveloppes maximales › 2016 | enveloppes maximales › 2017 | enveloppes maximales › 2018 | enveloppes maximales › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -881,9 +881,9 @@ Les enveloppes minimales et maximales consacrées aux aides aux personnes physiq
 | Mobilité et recrutement | Avances Loca-pass Mobilipass Mobilijeunes Sécuri-pass |  |  |  |  |  |  |  |  |  |  |
 | Sécurisation locative | GRL sécurisation |  |  |  |  |  | 100 | 120 | 122 | 124 | 126 |
 | Aides très sociales | Autres aides (MEJ Loca-pass, etc.) |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Convention État-UESL du 2 décembre 2014
+- **Source** : Convention État-UESL du 2 décembre 2014
+<!-- /tableau -->
 
 Les emplois en faveur de l’AFL
 
@@ -892,14 +892,14 @@ Les emplois en faveur de l’AFL prennent la forme de prêts. Pour l’année 20
 Les contributions aux politiques publiques nationales
 
 <!-- tableau id=p035-t417 pages=35 -->
-La convention prévoit que les sommes suivantes soient consacrées aux politiques nationales :
+- **Titre** : La convention prévoit que les sommes suivantes soient consacrées aux politiques nationales :
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Enveloppe globale (en M€) | 1 209 | 1 009 | 909 | 709 | 509 |
-<!-- /tableau -->
 
-Source : Convention État-UESL du 2 décembre 2014
+- **Source** : Convention État-UESL du 2 décembre 2014
+<!-- /tableau -->
 
 Ces sommes comprennent le financement de l’ANRU (850 M€ par an sur 2015-2017, 700 M€ en 2018 et 500 M€ en 2019), de l’ANAH (50 M€ par an sur 2015-2017), du réseau ANIL-ADIL (9 M€ par an sur 2015-2019), au FNAL (300 M€ en 20158 et 100 M€ en 20169).
 
@@ -919,7 +919,7 @@ Cet avenant portait principalement sur l’extension de la garantie Visale aux j
 In fine les tableaux de répartition des emplois ont été ajustés pour tenir compte de ces éléments :
 
 <!-- tableau id=p036-t150 pages=36 -->
-Pour les aides aux personnes morales :
+- **Titre** : Pour les aides aux personnes morales :
 
 | Emploi (en M€) | Dénomination | enveloppes minimales › 2015 | enveloppes minimales › 2016 | enveloppes minimales › 2017 | enveloppes minimales › 2018 | enveloppes minimales › 2019 | enveloppes maximales › 2015 | enveloppes maximales › 2016 | enveloppes maximales › 2017 | enveloppes maximales › 2018 | enveloppes maximales › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -941,7 +941,7 @@ Pour les aides aux personnes morales :
 <!-- /tableau -->
 
 <!-- tableau id=p036-t441 pages=36 -->
-Pour les aides aux personnes physiques :
+- **Titre** : Pour les aides aux personnes physiques :
 
 | Emploi (en M€) | Dénomination | enveloppes minimales › 2015 | enveloppes minimales › 2016 | enveloppes minimales › 2017 | enveloppes minimales › 2018 | enveloppes minimales › 2019 | enveloppes maximales › 2015 | enveloppes maximales › 2016 | enveloppes maximales › 2017 | enveloppes maximales › 2018 | enveloppes maximales › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -978,7 +978,7 @@ La convention du 16 janvier 2018 précise ainsi les tableaux fixant les envelopp
 Aides aux personnes morales
 
 <!-- tableau id=p037-t192 pages=37 -->
-Emploi Dénomination enveloppes minimales enveloppes maximales
+- **Titre** : Emploi Dénomination enveloppes minimales enveloppes maximales
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1031,7 +1031,7 @@ Prêts Subventions
 * Nota : pour la fracture territoriale et la vente HLM, la répartition entre années est une évaluation indicative à date.
 
 <!-- tableau id=p037-t579 pages=37 -->
-Aides aux personnes physiques
+- **Titre** : Aides aux personnes physiques
 
 | Emploi | Dénomination | enveloppes minimales › 2018 | enveloppes minimales › 2019 | enveloppes minimales › 2020 | enveloppes minimales › 2021 | enveloppes minimales › 2022 | enveloppes maximales › 2018 | enveloppes maximales › 2019 | enveloppes maximales › 2020 | enveloppes maximales › 2021 | enveloppes maximales › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1040,21 +1040,21 @@ Aides aux personnes physiques
 | Rénovation énergétique au parc privé | Subventions* | 30 | 70 | 100 | 150 | 150 |  |  |  |  |  |
 | Autres emplois personnes physiques |  |  |  |  |  |  | 243 | 223 | 213 | 208 | 203 |
 
-* une utilisation sous forme de prêts serait le cas échéant comptabilisée en équivalent-subvention
+- **Note** : * une utilisation sous forme de prêts serait le cas échéant comptabilisée en équivalent-subvention
 <!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction PLF 2019 -->
 
 <!-- tableau id=p038-t132 pages=38 -->
-Politiques publiques nationales
+- **Titre** : Politiques publiques nationales
 
 | Emploi | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Programmes de rénovation urbaine * | 692 | 692 | 692 | 692 | 692 |
 | ANIL/ADIL | 9 | 9 | 9 | 9 | 9 |
 
-* Nota : La facilité de trésorerie pour l’ANRU de 180 M€ non versée en 2017 sera décaissable à tout moment.
+- **Note** : * Nota : La facilité de trésorerie pour l’ANRU de 180 M€ non versée en 2017 sera décaissable à tout moment.
 <!-- /tableau -->
 
 ### f) Situation financière d’Action logement et perspectives d’évolution des réserves

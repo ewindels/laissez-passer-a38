@@ -140,18 +140,16 @@ Constitués par zone de défense, les sept BOP locaux sont placés sous la respo
 
 La mission s’exécute dans le cadre fixé par la loi du 14 mars 2011 d'orientation et de programmation pour la performance de la sécurité intérieure (LOPPSI) qui succède à la loi d'orientation et de programmation pour la sécurité intérieure (LOPSI) du 29 août 2002, mise en œuvre de 2002 à 2007. Fondée sur le Livre blanc sur la défense et la sécurité nationale, la LOPPSI n’est plus limitée à la police et la gendarmerie nationales, mais intègre aussi la sécurité civile. Elle distingue au sein des CP annuels de la mission Sécurité ceux consacrés à la modernisation.
 
-##### Crédits de paiement LOPPSI hors comptes d'affectation spéciale
-
 <!-- tableau id=p010-t445 pages=10 -->
-Crédits de paiement LOPPSI  hors comptes d'affectation spéciale
+- **Titre** : Crédits de paiement LOPPSI  hors comptes d'affectation spéciale
 
 | (En millions d'euros) | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Sécurité | 11 | 11 | 11 | 11 | 11 |
 |  | 456 | 437 | 526 | 478 | 451 |
-<!-- /tableau -->
 
-Source : LOPPSI
+- **Source** : LOPPSI
+<!-- /tableau -->
 
 En 2011, les crédits, hors CAS Pensions (11 523 M€) ont été ouverts par la LFI pour un montant presque identique à celui prévu par la LOPPSI (11 526 M€). Toutefois, les crédits consommés ont atteint 11 592 €, soit un surplus de 66 M€.
 
@@ -176,10 +174,8 @@ Sur le programme Police nationale, la consommation des AE a été inférieure de
 
 En cours d’exercice, les crédits du titre 2 ont été réduits, de manière relativement plus marquée pour la gendarmerie que pour la police, et les crédits hors titre 2 sensiblement augmentés.
 
-##### Evolution des crédits de paiement consommés
-
 <!-- tableau id=p011-t475 pages=11 -->
-Evolution des crédits de paiement consommés
+- **Titre** : Evolution des crédits de paiement consommés
 
 | En € | T2 › PN | T2 › GN | HT2 › PN | HT2 › GN |
 | --- | --- | --- | --- | --- |
@@ -211,17 +207,15 @@ Source: INDIA LOLF et FARANDOLE
 
 En LFI, les AE (+ 1,0 %) mais surtout les CP (+ 2,6 %) ont été arrêtés en hausse par rapport à l’année précédente. En gestion, le fort taux de consommation des crédits a abouti à une croissance de 2,7 % des AE comme des CP consommés.
 
-##### Mission sécurité - Evolution des crédits entre 2010 et 2011
-
 <!-- tableau id=p012-t407 pages=12 -->
-Mission sécurité - Evolution des crédits entre 2010 et 2011
+- **Titre** : Mission sécurité - Evolution des crédits entre 2010 et 2011
 
 |  | Variation des AE en LFI | Var. des CP en LFI | Var. des AE consommées | Var. des CP consommés |
 | --- | --- | --- | --- | --- |
 | Total (€) | 173 437 869 | 421 132 116 | 439 081 883 | 433 769 736 |
-<!-- /tableau -->
 
-Source: Cour des comptes d’après INDIA-LOLF
+- **Source** : Cour des comptes d’après INDIA-LOLF
+<!-- /tableau -->
 
 La mission Sécurité a donc été exonérée de l’application de la double norme de dépense, particulièrement contraignante, de l’exercice 2011.
 
@@ -230,19 +224,17 @@ Sur le programme 152 Gendarmerie nationale, les AE ont été prévues initialeme
 <!-- p. 13 -->
 <!-- entete-page: MISSION SECURITE 13 -->
 
-##### Programme 152 – Evolution des crédits entre 2010 et 2011
-
 <!-- tableau id=p013-t191 pages=13 -->
-Programme 152 – Evolution des crédits entre 2010 et 2011
+- **Titre** : Programme 152 – Evolution des crédits entre 2010 et 2011
 
 | (€) | Variation des AE en LFI | Var. des CP en LFI | Var. des AE consommée s | Var. des CP consommés |
 | --- | --- | --- | --- | --- |
 | Titre 2 | 127 304 964 | 127 304 964 | 143 032 527 | 143 032 527 |
 | HT2 | -204 587 223 | -39 020 135 | 46 009 398 | 62 623 587 |
 | total | -77 282 259 | 88 284 829 | 193 662 157 | 205 656 114 |
-<!-- /tableau -->
 
-Source: Cour des comptes d’après INDIA-LOLF
+- **Source** : Cour des comptes d’après INDIA-LOLF
+<!-- /tableau -->
 
 Les dépenses de personnel ont été autorisées en hausse de 2,0 % (soit + 127 M€) mais cette dernière a atteint 2,3 % en exécution (soit +143 M€).
 
@@ -252,19 +244,17 @@ Sur le programme 176-Police nationale, les AE avaient été prévues en hausse d
 
 Les crédits du titre 2 avait été prévus en hausse de 400 M€ (5,2 %) dans la LFI du fait d’un « rebasage » de 150 M€ destiné à couvrir le dépassement des prévisions constaté en 2010. C’est pourquoi ces derniers ont augmenté en 2011 de 256 M€ (3,3 %). L’évolution des dépenses de personnel de la police a donc été plus forte que celle de la gendarmerie.
 
-##### Programme 176 – Evolution des crédits entre 2010 et 2011
-
 <!-- tableau id=p013-t540 pages=13 -->
-Programme 176 – Evolution des crédits entre 2010 et 2011
+- **Titre** : Programme 176 – Evolution des crédits entre 2010 et 2011
 
 | (€) | Variation des AE en LFI | Var. des CP en LFI | Var. des AE consommées | Var. des CP consommés |
 | --- | --- | --- | --- | --- |
 | Titre 2 | 400 297 481 | 400 297 481 | 256 320 830 | 256 320 830 |
 | HT2 | -149 577 353 | -67 450 194 | -14 077 202 | -28 207 208 |
 | Total | 250 720 128 | 332 847 287 | 245 419 727 | 228 113 622 |
-<!-- /tableau -->
 
-Source: Cour des comptes d’après INDIA-LOLF
+- **Source** : Cour des comptes d’après INDIA-LOLF
+<!-- /tableau -->
 
 La programmation des dépenses de fonctionnement et d’investissement avait été établie sur la base d’une réduction de 12,8 % des AE et de 6, 5 % des CP afin de compenser partiellement la hausse des dépenses de personnel. En gestion, cet engagement n’a pas été respecté puisque la réduction des dépenses n’a été  que de 1,3 % en AE et de 2,7 % en CP.
 
@@ -300,10 +290,8 @@ Le transfert des missions a donc été réalisé dans des conditions de programm
 
 Le programme 152-Gendarmerie nationale ne décompte pas dans son plafond d’emplois les gendarmes dits « hors budget ». Le responsable du programme se fonde, pour ce faire, sur un alinéa du PAP 2006 relatif au plafond ministériel d'emplois autorisé : « les militaires de la Gendarmerie en position hors budget sont exclus du PMEA du ministère de la défense [dont la gendarmerie dépendait alors] puisqu'ils sont comptabilisés dans les PMEA des autres ministères employeurs ou participent à la performance d'autres organismes publics ». La portée juridique de ce texte et son caractère annuel ne paraissent toutefois pas suffisant pour fonder une pratique pérenne.
 
-##### Personnels de la gendarmerie mis à disposition
-
 <!-- tableau id=p015-t421 pages=15 -->
-Personnels de la gendarmerie mis à disposition
+- **Titre** : Personnels de la gendarmerie mis à disposition
 
 | Bénéficiaire | Officiers | Sous-officiers | Volont-aires | Civils | Total ETP | Total T2 (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -312,9 +300,9 @@ Personnels de la gendarmerie mis à disposition
 | Autres programmes | 86 | 426 | 1 | 0 | 513 | 72,66 |
 | Hors budget de l'Etat | 45 | 871 | 33 | 7 | 956 | 57,67 |
 | Total | 376 | 3 258 | 586 | 9 | 4 229 | 325,23 |
-<!-- /tableau -->
 
-Source: DGGN
+- **Source** : DGGN
+<!-- /tableau -->
 
 Les effectifs ainsi mis à disposition sont de 4 229 ETPT, soit 4 % des emplois du programme 152 et plus de deux fois l’écart existant entre le nombre d’emplois réalisés et le plafond d’emplois.
 
@@ -327,10 +315,8 @@ La répartition de ces effectifs par nature des liens établis avec les organism
 
 ##### Répartition des mis à disposition par nature des organismes et des
 
-##### relations établies
-
 <!-- tableau id=p016-t234 pages=16 -->
-relations établies
+- **Titre** : relations établies
 
 | Bénéficiaire | Régime | Effectifs concernés |
 | --- | --- | --- |
@@ -342,9 +328,9 @@ relations établies
 | Dont ministère de l’intérieur |  | 32 |
 | Opérateurs de l’Etat | Conventions / Rétablissement de crédits | 115 |
 | Autres personnes morales | Conventions / Rétablissement de crédit | 841 |
-<!-- /tableau -->
 
-Source: Cour des comptes d’après données de la DGGN
+- **Source** : Cour des comptes d’après données de la DGGN
+<!-- /tableau -->
 
 La répartition détaillée des services d’affectation est précisée en annexe.
 
@@ -443,10 +429,8 @@ a) Le programme 152-Gendarmerie nationale
 
 Les crédits de personnel consommés par la gendarmerie nationale ont été en retrait de 58,5 M€ par rapport aux crédits ouverts, soit un taux de consommation de 99,1 %. La gestion de l’exercice a conduit à abonder de 125 M€ les AE et de 57 M€ les CP prévus pour les dépenses hors titre 2.
 
-##### Programme 152 – Crédits (M€) prévus et consommés en 2011
-
 <!-- tableau id=p021-t264 pages=21 -->
-Programme 152 – Crédits (M€) prévus et consommés en 2011
+- **Titre** : Programme 152 – Crédits (M€) prévus et consommés en 2011
 
 | Titre | Catégorie | AE LFI | CP LFI | AE Consommées | CP consommés |
 | --- | --- | --- | --- | --- | --- |
@@ -465,9 +449,9 @@ Programme 152 – Crédits (M€) prévus et consommés en 2011
 | + | 64 | 0,007 | 0,007 |  | 0,14 |
 | Total |  | 14, 66 | 12, 27 | 10, 97 | 11, 045 |
 | Total |  | 7 666, 50 | 7 741,76 | 7 733, 29 | 7 720, 64 |
-<!-- /tableau -->
 
-Source : INDIA Lolf et FARANDOLE au 8 mars 2012
+- **Source** : INDIA Lolf et FARANDOLE au 8 mars 2012
+<!-- /tableau -->
 
 Les crédits de fonctionnement courant ont été majorés en AE et en CP respectivement de 93 M€ et 82 M€. Les crédits d’investissement ont été abondés en AE de 37 M€ mais minorés en CP de 23 M€. Les crédits d’intervention n’ont pas été intégralement consommés à hauteur de 5 M€ en AE et de 1 M€ en CP.
 
@@ -480,10 +464,8 @@ Sur le titre 2, les CP consommés ont été en retrait de 41,3 M€ par rapport 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-##### Programme 176 – Crédits (M€) prévus et consommés en 2011
-
 <!-- tableau id=p022-t191 pages=22 -->
-Programme 176 – Crédits (M€) prévus et consommés en 2011
+- **Titre** : Programme 176 – Crédits (M€) prévus et consommés en 2011
 
 | Titre | Caté gorie | AE LFI | CP LFI | AE Consommées | CP consommés |
 | --- | --- | --- | --- | --- | --- |
@@ -505,9 +487,9 @@ Programme 176 – Crédits (M€) prévus et consommés en 2011
 | + | 73 |  |  |  | - |
 | Total Titre 7 |  |  |  | 0,01 | 0,001 |
 | Total |  | 9 137,71 | 9 083, 35 | 9 120,78 | 9 086,18 |
-<!-- /tableau -->
 
-Source : INDIA-LOLF et FARANDOLE  le 8 mars 2012
+- **Source** : INDIA-LOLF et FARANDOLE le 8 mars 2012
+<!-- /tableau -->
 
 En cours de gestion, les crédits de fonctionnement courant ont été majorés de 5 M€ en AE mais minorés de 8 M€ en CP. Les crédits d’investissement ont été abondés respectivement de 58 M€ en AE et 88 M€ en CP.
 
@@ -585,10 +567,8 @@ Les avances sur marchés versées à l’Union des groupements d’achats public
 
 Selon la direction de l’évaluation de la performance, des affaires financières et immobilières (DEPAFI), le passage à CHORUS et l’abandon d’Orchidée ont retardé l’identification des charges à payer10 reportées de l’exercice 2011 sur 2012.
 
-##### Charges à payer en M€
-
 <!-- tableau id=p026-t306 pages=26 -->
-Charges à payer en M€
+- **Titre** : Charges à payer en M€
 
 |  |  | Fin 2010 | Fin 2011 |
 | --- | --- | --- | --- |
@@ -597,9 +577,9 @@ Charges à payer en M€
 | Programme 152 Gendarmerie nationale | Titre 2 | 24,0 | 18,2 |
 |  | Hors titre 2 | 62,2 | 67,0 |
 | Total |  | 192,3 | 178,8 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 La gendarmerie indique que les charges constatées d’avance en 2011 par rapport à l’exercice 2012 sont nulles.
 
@@ -648,10 +628,8 @@ Les deux programmes n’ont pas été assujettis à la double norme de dépenses
 
 a) Le programme Police nationale
 
-##### Programme 176 - Plafond d’emplois et réalisation en 2011
-
 <!-- tableau id=p029-t267 pages=29 -->
-Programme 176 - Plafond d’emplois et réalisation en 2011
+- **Titre** : Programme 176 - Plafond d’emplois et réalisation en 2011
 
 | Catégorie d’emploi (ETPT) | Plafond d'emplois 2010 | Transferts de gestion 2010 | Réalisation 2010 | LFI 2011 | Transferts de gestion 2011 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -663,9 +641,9 @@ Programme 176 - Plafond d’emplois et réalisation en 2011
 | Pers. scientifiques | 1 735 |  | 1 518 | 1 579 |  | 1 611 |
 | ADS | 9 477 |  | 8 947 | 11 115 |  | 11 205 |
 | Total | 144 790 | 4 | 144 218 | 145 434 | 17 | 145 061 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2010 et DEPAFI
+- **Source** : Cour des comptes d’après RAP 2010 et DEPAFI
+<!-- /tableau -->
 
 Dans la LFI pour 2011, le plafond d’emplois du programme Police nationale a été relevé de 644 ETPT par rapport à celui de l’année précédente du fait de l’accroissement prévu (1 638 ETPT) des effectifs d’adjoints de sécurité (ADS). Leur part relative dans les effectifs devait passer de 6,5 à 7,6 %.
 
@@ -678,10 +656,8 @@ La réalisation s’est soldée par la quasi saturation du plafond d’emplois (
 
 Cette stratégie a conduit essentiellement à substituer à des emplois de fonctionnaires, gardiens de la paix, des emplois précaires, moins qualifiés et moins rémunérés, en vue de rendre la police plus visible à un moindre coût.
 
-##### Programme 176 - Evolution des emplois réalisés (ETPT)
-
 <!-- tableau id=p030-t294 pages=30 -->
-Programme 176 - Evolution des emplois réalisés (ETPT)
+- **Titre** : Programme 176 - Evolution des emplois réalisés (ETPT)
 
 | Catégorie d’emplois | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -693,9 +669,9 @@ Programme 176 - Evolution des emplois réalisés (ETPT)
 | Personnels scientifiques | 1 171 | 1 262 | 1 453 | 1 518 | 1 611 |
 | ADS | 11 251 | 10 212 | 9 074 | 8 947 | 11 205 |
 | Totaux | 148 410 | 147 650 | 145 670 | 144 218 | 145 061 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP et DEPAFI
+- **Source** : Cour des comptes d’après RAP et DEPAFI
+<!-- /tableau -->
 
 Sur moyenne période, le nombre d’ETPT a baissé de 3 349, soit de 2,3 %. En 2011, le nombre et la part des ADS sont revenus à leur niveau de 2007 après avoir fortement baissé en 2008 et 2009. Le CEA a perdu 2 308 ETPT, soit 2,2% de ses effectifs. Les corps les plus touchés sont ceux de commissaires et d’officiers qui perdent 2 180 ETPT, soit 15,4 % de leurs effectifs.
 
@@ -706,10 +682,8 @@ b) Le programme gendarmerie nationale
 <!-- p. 31 -->
 <!-- entete-page: MISSION SECURITE 31 -->
 
-##### Programme 152- Plafond d’emplois et réalisation en 2011
-
 <!-- tableau id=p031-t191 pages=31 -->
-Programme 152- Plafond d’emplois et réalisation en 2011
+- **Titre** : Programme 152- Plafond d’emplois et réalisation en 2011
 
 | Catégorie d’emploi | LFI 2010 | Transferts de gestion 2010 | Réalisation 2010 (a) | LFI 2011 (c) | Transferts de gestion 2011 (d) | Réalisation 2011 (e) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -720,9 +694,9 @@ Programme 152- Plafond d’emplois et réalisation en 2011
 | SOG | 74 505 |  | 74 211 | 73 464 | 3 | 72 209 |
 | GAV | 13 908 |  | 12 828 | 13 570 |  | 13 427 |
 | Total | 98 155 | - 3 | 96 179 | 97 068 | 3 | 95 237 |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 Contrairement à la police nationale, le plafond d’emplois dans la gendarmerie a été abaissé dans la LFI de 2011 de 1 087 ETPT, soit 1,1 % (en très faible partie du fait du transfert au ministère de la justice des missions de transfèrements judiciaires). Les emplois de sous-officiers devaient baisser de 1 041 ETPT (soit 1,4 %), ceux de gendarmes volontaires de 338 ETPT (2,4 %) et ceux d’officiers de 103 ETPT (2,5 %). Les effectifs de personnels administratifs et techniques devaient augmenter respectivement de 285 ETPT (21,2 %) et 182 ETPT (29,4 %).
 
@@ -733,10 +707,8 @@ Au cours des deux derniers exercices, la gendarmerie n’a pas saturé son plafo
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-##### Programme 152 – - Evolution des emplois réalisés (ETPT)
-
 <!-- tableau id=p032-t191 pages=32 -->
-Programme 152 –  - Evolution des emplois réalisés (ETPT)
+- **Titre** : Programme 152 –  - Evolution des emplois réalisés (ETPT)
 
 | Catégorie d’emploi | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -747,9 +719,9 @@ Programme 152 –  - Evolution des emplois réalisés (ETPT)
 | Militaires du rang | 112 | 300 |  |  |  |  |
 | GAV | 14 154 | 13 615 | 14 004 | 13 828 | 12 828 | 13 427 |
 | Total | 99 546 | 100410 | 100 542 | 98 634 | 96 179 | 95 237 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP et DEPAFI
+- **Source** : Cour des comptes d’après RAP et DEPAFI
+<!-- /tableau -->
 
 Entre 2007 et 2011, le programme 152 a perdu 5 173 ETPT, soit 5,2 % de ses emplois. La baisse a atteint 6 406 ETPT (8,1 %) dans la catégorie de sous-officiers. Au contraire, les emplois d’officiers ont crû de 598 ETPT (9,9 %), dans le cadre du programme PAGRE. Les emplois administratifs et techniques ont doublé de 1 106 ETPT en 2007 à 2 291 ETPT en 2011. Les emplois de gendarmes volontaires ont fortement reculé en 2009 et 2010, mais l’exercice 2011 leur a permis de se rapprocher de leur niveau de 2007, à 188 ETPT près (1,4%).
 
@@ -768,58 +740,50 @@ Ainsi, la gendarmerie et la police présentent deux structures d’emplois diff�
 
 La mission Sécurité n’a pas respecté au cours de l’exercice 2011 la règle du non remplacement d’un départ à la retraite sur deux.
 
-##### Schémas d’emploi prévisionnel (PAP)
-
 <!-- tableau id=p033-t313 pages=33 -->
-Schémas d’emploi prévisionnel (PAP)
+- **Titre** : Schémas d’emploi prévisionnel (PAP)
 
 | En ETPE | Entrées prévues | Sorties prévues | Dont départs en retraite | Schéma d'emploi du programme |
 | --- | --- | --- | --- | --- |
 | Police nationale | 6 005 | 6 717 | 3 418 | -712 |
 | Gendarmerie nationale | 9 108 | 9 204 | 2 654 | -96 |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 Ce premier schéma d’emploi prévisionnel a été modifié pour tenir compte de l’amendement apporté au PLF sur les transfèrements judiciaires (cf. supra).
 
-##### Schémas d’emploi en LFI
-
 <!-- tableau id=p033-t494 pages=33 -->
-Schémas d’emploi en LFI
+- **Titre** : Schémas d’emploi en LFI
 
 | En ETPE | Schéma d'emploi initial du programme | Transferts | Transfèrements judiciaires | Total variation d'ETP 2011 |
 | --- | --- | --- | --- | --- |
 | Police nationale | -712 | -59 | -70 | -841 |
 | Gendarmerie nationale | -96 | -33 | -130 | -259 |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 La réalisation des schémas d’emploi a subi l’impact du « plan de mobilisation des forces de sécurité » arrêté en juin 2011. Selon les services, les schémas d’emploi réalisés ont été proches de ceux « arbitrés » compte tenu des 800 ADS et 200 GAV supplémentaires, qui aboutissaient à une baisse de 41 ETPE dans la police et 59 ETPE dans la gendarmerie, puisque les baisses effectives ont été de 42 ETPE et 31 ETPE.
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-##### Schémas d’emploi réalisés
-
 <!-- tableau id=p034-t191 pages=34 -->
-Schémas d’emploi réalisés
+- **Titre** : Schémas d’emploi réalisés
 
 | En ETPE | Entrées réalisées | Sorties réalisées | dont départs en retraite | Schéma d'emploi du programme réalisé |
 | --- | --- | --- | --- | --- |
 | Police nationale | 8 099 | 8 141 | 2 525 | -42 |
 | Gendarmerie nationale | 12 351 | 12 382 | 3 272 | -31 |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 Au cours de la période 2009-2011, la règle du « un sur deux » a été relativement appliquée en moyenne dans la gendarmerie mais pas dans la police.
 
-##### Programme 152 – Application de la règle du « 1 sur 2 »
-
 <!-- tableau id=p034-t361 pages=34 -->
-Programme 152 – Application de la règle du « 1 sur 2 »
+- **Titre** : Programme 152 – Application de la règle du « 1 sur 2 »
 
 | Mouvements d'emplois (ETP) | 2009 | 2010 | 2011 | 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -830,19 +794,17 @@ Programme 152 – Application de la règle du « 1 sur 2 »
 | Taux de remplacement (5) = 1 + [(4)/(2)] | 1 % | 60 % | 99 % | 57 % |
 | › "1 sur 2" théorique (6) = (2)/2 | -1 284 | -1 612 | -1 636 | -4 531 |
 | › Ecart avec "1 sur 2" théorique = (4)-(6) | -1 251 | 326 | 1 605 | 679 |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 Même si la tendance a été au relâchement dans l’application de la règle, le taux de remplacement (GAV compris) des départs à la retraite s’est limité à 57 % en moyenne dans la gendarmerie au cours de la période 2009-2011.
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION SECURITE 35 -->
 
-##### Programme 176 – Application de la règle du « 1 sur 2 »
-
 <!-- tableau id=p035-t191 pages=35 -->
-Programme 176 – Application de la règle du « 1 sur 2 »
+- **Titre** : Programme 176 – Application de la règle du « 1 sur 2 »
 
 | Mouvements d'emplois (ETP) | 2009 | 2010 | 2011 | 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -853,9 +815,9 @@ Programme 176 – Application de la règle du « 1 sur 2 »
 | Taux de remplacement (5) = 1 + [(4)/(2)] | 51 % | 100 % | 98 % | 82 % |
 | › « 1 sur 2 » théorique (6) = (2)/2 | -1 437 | -1 376 | -1 262 | -4 074 |
 | › Ecart avec "1 sur 2" théorique = (4)-(6) | 32 | 1 371 | 1 221 | 2 623 |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 Dans la police le taux de remplacement (ADS compris) a atteint 82 %. La règle du « un sur deux » n’a été respectée qu’en 2009.
 
@@ -865,10 +827,8 @@ b) Une règle globalement respectée hors personnels contractuels
 
 L’analyse est différente si le taux de remplacement est calculé hors ADS ou hors GAV. Ces agents qui représentent 8,5 % des effectifs dans la police et 14 % dans la gendarmerie sont des contractuels en situation précaire, ne connaissant pas par hypothèse de départs à la retraite, dont le contrat est renouvelable annuellement pour une durée limitée.
 
-##### Programme 176 - Application de la règle du « 1 sur 2 » - hors ADS
-
 <!-- tableau id=p035-t565 pages=35-36 -->
-Programme 176 - Application de la règle du « 1 sur 2 » - hors ADS
+- **Titre** : Programme 176 - Application de la règle du « 1 sur 2 » - hors ADS
 
 | Mouvements d'emplois hors ADS (ETP) | 2009 | 2010 | 2011 | 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -888,10 +848,8 @@ Source : Calculs Cour des comptes d’après données du ministère de l’inté
 
 Si la « règle » du « un sur deux », mal définie, est entendue comme le non remplacement, par des fonctionnaires, d’un fonctionnaire sur deux partant à la retraite, il apparaît que la police a appliqué en moyenne, au cours de la période 2009-2011, cette règle en raison du taux de remplacement particulièrement faible du dernier exercice. Cependant, le renforcement des effectifs d’ADS à hauteur d’environ 2 700 ETPE est venu compenser partiellement le non remplacement des quelque 4 000 fonctionnaires partis à la retraite au cours de cette période.
 
-##### Programme 152 - Application de la règle du « 1 sur 2 » - hors GAV
-
 <!-- tableau id=p036-t379 pages=36 -->
-Programme 152 - Application de la règle du « 1 sur 2 » - hors GAV
+- **Titre** : Programme 152 - Application de la règle du « 1 sur 2 » - hors GAV
 
 | Mouvements d'emplois hors GAV (ETP) | 2009 | 2010 | 2011 | 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -902,9 +860,9 @@ Programme 152 - Application de la règle du « 1 sur 2 » - hors GAV
 | Taux de remplacement = 1 + (4)/(2) | 8 % | 52 % | 84 % | 50 % |
 | › « 1 sur 2 » théorique(6) = (2)/2 | -1 284 | - 1 567 | -1 594 | -4 445 |
 | › Ecart avec "1 sur 2" théorique = (4)-(6) | -1 077 | 51 | 1 098 | 71 |
-<!-- /tableau -->
 
-Source : Calculs Cour des comptes d’après données du ministère de l’intérieur
+- **Source** : Calculs Cour des comptes d’après données du ministère de l’intérieur
+<!-- /tableau -->
 
 Dans la gendarmerie, un taux de remplacement de 50 %, presque identique à celui de la police, a été obtenu au cours de la période 2009-2011 dans des conditions très différentes toutefois, marquées par une dégradation progressive et forte de l’application de la règle du « un sur deux ». En revanche, le non remplacement de quelques 4 400 fonctionnaires partis à la retraite ne s’est accompagné d’aucune augmentation significative des effectifs de GAV.
 
@@ -975,19 +933,17 @@ Avec l’augmentation du nombre d’accidents et de blessés, les résultats en 
 
 Si les écarts d’exécution par rapport au budget triennal ont été marginaux en 2009, ils se sont creusés au cours des exercices suivants. La surconsommation de l’année 2009 a surtout été permise par des reports15 (73 M€) et par les ouvertures de crédits au titre du plan de relance (68 M€). En 2010, les dépenses ont été inférieures à la programmation triennale. En 2011, les écarts entre l’exécution et la programmation triennale ont été dus à la participation de la gendarmerie à l’effort de réduction des dépenses publiques.
 
-##### Programme 152 – Programmation triennale et réalisation
-
 <!-- tableau id=p039-t516 pages=39 -->
-Programme 152 – Programmation triennale et réalisation
+- **Titre** : Programme 152 – Programmation triennale et réalisation
 
 | M€ | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
 | Triennal 2009-2011 | 7 617,3 AE 7 614,4 CP | 7 807,4 AE 7 715,2 CP | 8 103,8 AE 7 877,3 CP |
 | › Exécuté | 7 644,0 AE 7 663,1 CP | 7 525,9 AE 7 496,6 CP | 7 716,3 AE 7 694,5 CP |
 | ›› Ecarts Exécuté - triennal | \+ 26,7 AE + 48,7 CP | - 281,5 AE - 218,6 CP | - 387,5 AE - 182,8 CP |
-<!-- /tableau -->
 
-Source : DEPAFI - hors fonds de concours
+- **Source** : DEPAFI - hors fonds de concours
+<!-- /tableau -->
 
 ###### b) Programme 176 - Police nationale
 
@@ -1005,16 +961,16 @@ En revanche, les mouvements règlementaires opérés en gestion sur les crédits
 ##### Programme 176 – Programmation triennale et réalisation hors titre
 
 <!-- tableau id=p040-t366 pages=40 -->
-2
+- **Titre** : 2
 
 | M€ | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
 | Triennal 2009-2011 | 955, 9 AE 1 029, 8 CP | 1 031,4 AE 1 047,3 CP | 1 071,3 AE 1 029,6 CP |
 | › LFI | 955,9 AE 1 029,8 CP | 1 177,7 AE 1 038,6 CP | 1 021,3 AE 967,0 CP |
 | ›› Exécution | 1 037,5 AE 1 131,7 CP | 1 061,3 AE 1 037,7 CP | 1 044,1 AE 1 008,5 CP |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 #### 2 - L’exercice 2011 au regard du budget triennal 2011-2013
 
@@ -1027,19 +983,17 @@ Par rapport à la précédente loi de programmation des finances publiques, le b
 <!-- p. 41 -->
 <!-- entete-page: MISSION SECURITE 41 -->
 
-##### Programme 152 Comparaison des deux programmes triennaux
-
 <!-- tableau id=p041-t227 pages=41 -->
-Programme 152 Comparaison des deux programmes triennaux
+- **Titre** : Programme 152 Comparaison des deux programmes triennaux
 
 | Budget 2011 (en M€) | AE | CP |
 | --- | --- | --- |
 | Projet de LPFP (Triennal 2009-2011) | 8 103,8 | 7 877,3 |
 | Projet de LPFP (Triennal 2011-2013) | 7 675,5 | 7 731,2 |
 | Ecart | -428,3 | -146,1 |
-<!-- /tableau -->
 
-Source : DEPAFI - hors fonds de concours
+- **Source** : DEPAFI - hors fonds de concours
+<!-- /tableau -->
 
 Suite à une décision intervenue après le dépôt du PLF, la LFI pour 2011 a pris en compte la première annuité du transfert de ressources au ministère de la justice pour les missions de transfèrements par l’administration pénitentiaire17. Le même amendement a introduit une réduction de 1 M€ (en AE et CP) des crédits hors titre 2, gagés au titre de besoins extérieurs à la mission.
 
@@ -1047,10 +1001,8 @@ Hors titre 2, les ressources actualisées de 2011 proviennent principalement des
 
 ##### Programme 152 – Comparaison triennal 2011-2013, LFI 2011
 
-##### et exécuté
-
 <!-- tableau id=p041-t465 pages=41 -->
-et exécuté
+- **Titre** : et exécuté
 
 | Budget 2011 (en M€) | AE | CP |
 | --- | --- | --- |
@@ -1058,9 +1010,9 @@ et exécuté
 | LFI 2011 | 7 666,5 | 7 722,1 |
 | Exécuté 2011 | 7 716,3 | 7 694,5 |
 | Ecart Exécuté – PLF | 40,8 | -36,7 |
-<!-- /tableau -->
 
-Source : DEPAFI - hors fonds de concours
+- **Source** : DEPAFI - hors fonds de concours
+<!-- /tableau -->
 
 Sur le titre 2, le principal écart correspond au transfert de 48 M€ au programme Régimes de retraite des mines, de la SEITA et divers en fait destinés au CAS Pension.
 
@@ -1075,10 +1027,8 @@ Les montants plafonds du budget triennal 2011-2013 se traduisent par une baisse,
 
 ##### Programme 176 – Comparaison triennal 2011-2013, LFI et
 
-##### exécution 2011
-
 <!-- tableau id=p042-t204 pages=42 -->
-exécution 2011
+- **Titre** : exécution 2011
 
 | En M€ | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -1088,9 +1038,9 @@ exécution 2011
 | ››› | 967,0 CP | 956,5 CP |  |
 | ›› Exécution | 1 044,1 AE |  |  |
 | › | 1 008,5 CP |  |  |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 Le dégel intégral de la réserve (54 M€) dès le début de la gestion et le plan d’optimisation opérationnelle (20,5 M€) ont permis en 2011 de consommer un montant de CP supérieur de 43,3 M€ (soit 4,2 %) aux prévisions du budget triennal.
 
@@ -1132,10 +1082,8 @@ Les autorisations d’AE et de CP ont été réduites respectivement de 26,8 % e
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-##### Programme 152 Evolution des crédits de titre 6
-
 <!-- tableau id=p044-t191 pages=44 -->
-Programme 152 Evolution des crédits de titre 6
+- **Titre** : Programme 152 Evolution des crédits de titre 6
 
 | (En M€) | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1143,18 +1091,16 @@ Programme 152 Evolution des crédits de titre 6
 | Consommations AE Après reports et redéploiements internes | 8,9 | 13,8 | 6,2 | 8,9 | 9,3 |
 | Dotation CP (LFI) | 20,7 | 17,3 | 16,2 | 16 | 12,27 |
 | Consommations CP Après reports et redéploiements internes | 6,9 | 8 | 13,9 | 10,5 | 10,9 |
-<!-- /tableau -->
 
-Source : DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 Selon les services, les écarts entre le montant prévisionnel et la consommation des crédits s'expliquent par le retard ou l’abandon des projets par les collectivités territoriales concernées, notamment au regard du montant de la subvention défini par les textes. La notification des subventions et la consommation des AE correspondantes ne sont pas nécessairement effectuées au cours du même exercice.
 
 Les crédits d'intervention du dernier budget triennal doivent permettre la livraison d’environ 350 EUL par an en moyenne.
 
-##### Programme 152 Mise en chantier et livraisons d'EUL
-
 <!-- tableau id=p044-t438 pages=44 -->
-Programme 152 Mise en chantier et livraisons d'EUL
+- **Titre** : Programme 152 Mise en chantier et livraisons d'EUL
 
 | Année | Mises en chantier (EUL)1 | Livraisons (EUL)2 |
 | --- | --- | --- |
@@ -1163,9 +1109,9 @@ Programme 152 Mise en chantier et livraisons d'EUL
 | 2009 | 177 | 544 |
 | 2010 | 291 | 267 |
 | 20113 | 638 | 307 |
-<!-- /tableau -->
 
-Source: DEPAFI
+- **Source** : DEPAFI
+<!-- /tableau -->
 
 ###### c) Dépenses d’interventions et logique de performance
 
@@ -1190,25 +1136,21 @@ Les dépenses d’intervention concernent, au titre de la coopération internati
 
 -la contribution au budget spécial de la préfecture de police de Paris (30 M€) qui correspond au remboursement des salaires des agents de la ville assurant des missions au profit de la préfecture de police (17,2 M€) et aux contributions de l’Etat au fonctionnement de l’infirmerie psychiatrique (6,7 M€) et aux charges des immeubles mis à disposition des services de police par la ville de Paris.
 
-##### Programme 176 – Crédits d’intervention 2011 en €
-
 <!-- tableau id=p045-t633 pages=45 -->
-Programme 176 – Crédits d’intervention 2011 en €
+- **Titre** : Programme 176 – Crédits d’intervention 2011 en €
 
 | En € | AE › Prévues | AE › Consommées | CP › Prévus | CP › Consommés |
 | --- | --- | --- | --- | --- |
 | Titre 6 | 44 398 308 | 8 888 552 | 44 398 308 | 9 394 740 |
-<!-- /tableau -->
 
-Source : DEPAFI b) Evolution des dépenses d’interventions (2007-2011) Les écarts entre les crédits prévus et les crédits consommés sur le titre 6 résultent d’une politique erratique d’inscription et d’imputation des dépenses. Ainsi, en 2008, les dépenses réalisées pour partie sur le titre 6 avaient été initialement prévues sur le titre 3. En 2010, en revanche, la contribution au budget spécial de la préfecture de police prévue sur le titre 6 a été exécutée sur le titre 3 des différentes actions du programme en fonction de clés de répartition liées à l’activité des services. En 2012, sur instruction de la direction de budget, le responsable de programme a demandé expressément à la préfecture de police de Paris d’exécuter la subvention en titre 6.
+- **Source** : DEPAFI b) Evolution des dépenses d’interventions (2007-2011) Les écarts entre les crédits prévus et les crédits consommés sur le titre 6 résultent d’une politique erratique d’inscription et d’imputation des dépenses. Ainsi, en 2008, les dépenses réalisées pour partie sur le titre 6 avaient été initialement prévues sur le titre 3. En 2010, en revanche, la contribution au budget spécial de la préfecture de police prévue sur le titre 6 a été exécutée sur le titre 3 des différentes actions du programme en fonction de clés de répartition liées à l’activité des services. En 2012, sur instruction de la direction de budget, le responsable de programme a demandé expressément à la préfecture de police de Paris d’exécuter la subvention en titre 6.
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-##### Programme 176 - Evolution des dépenses d’intervention
-
 <!-- tableau id=p046-t336 pages=46 -->
-Programme 176 - Evolution des dépenses d’intervention
+- **Titre** : Programme 176 - Evolution des dépenses d’intervention
 
 | En € | AE › Prévues | AE › Consommées | CP › Prévus | CP › Consommés |
 | --- | --- | --- | --- | --- |
@@ -1217,9 +1159,9 @@ Programme 176 - Evolution des dépenses d’intervention
 | 2009 | 42 500 | 13 023 781 | 42 500 | 13 196 374 |
 | 2010 | 43 071 614 | 5 236 120 | 43 075 518 | 6 069 693 |
 | 2011 | 44 398 308 | 8 888 552 | 44 398 308 | 9 394 740 |
-<!-- /tableau -->
 
-Source : RAP et DEPAFI
+- **Source** : RAP et DEPAFI
+<!-- /tableau -->
 
 Selon le guide de transposition budgétaire et comptable du site de la performance publique, les contributions aux frais de fonctionnement des organisations internationales, le financement des subventions aux organisations syndicales et les subventions aux associations relèvent des transferts aux autres collectivités (catégorie 4 du titre 6). L’inscription et l’imputation de ces dépenses doit donc être réalisée sur ce titre. Il est plus difficile de caractériser la contribution au budget spécial de la préfecture de police.
 
@@ -1227,10 +1169,8 @@ En tout état de cause, il conviendrait de définir les règles d’inscription 
 
 ##### Programme 176 Contribution au budget spécial de la préfecture de
 
-##### police
-
 <!-- tableau id=p046-t640 pages=46-47 -->
-police
+- **Titre** : police
 
 | En € | Prévus | Consommés |
 | --- | --- | --- |
@@ -1286,19 +1226,17 @@ Les subventions versées à l’INPS ont augmentées de 9,4 % entre 2007 et 2011
 <!-- p. 49 -->
 <!-- entete-page: MISSION SECURITE 49 -->
 
-##### Evolution des subventions aux opérateurs en AE (M€)
-
 <!-- tableau id=p049-t191 pages=49 -->
-Evolution des subventions aux opérateurs en AE (M€)
+- **Titre** : Evolution des subventions aux opérateurs en AE (M€)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
 | INPS | 8 | 8,1 | 10,491 | 8,450 | 8,750 |
 | ENSP | 2,176 | 9,786 | 9,492 | 8,834 | 9,309 |
 | Total | 10,176 | 17,886 | 29,983 | 17,284 | 18,059 |
-<!-- /tableau -->
 
-Source : RAP et DEPAFI
+- **Source** : RAP et DEPAFI
+<!-- /tableau -->
 
 Les ressources accordées par l’Etat à l’ENSP ont été multipliées par quatre en 2008 quand il a pris en charge la rémunération de ses personnels.
 
@@ -1417,10 +1355,8 @@ Les 32 personnels mis à disposition d’autres programmes du ministère de l’
 
 ##### Personnel de la gendarmerie mis à disposition du ministère de la
 
-##### défense et des anciens combattants
-
 <!-- tableau id=p054-t352 pages=54 -->
-défense et des anciens combattants
+- **Titre** : défense et des anciens combattants
 
 |  | Effectifs | Montants T2 (M€) |
 | --- | --- | --- |
@@ -1430,14 +1366,12 @@ défense et des anciens combattants
 | Programme 167 « Liens entre la Nation et son armée » | 60 | 4,51 |
 | Programme 212 « Soutien de la politique de défense » | 196 | 14 |
 | Total | 2 728 | 192,96 |
+
+- **Source** : DGGN
 <!-- /tableau -->
 
-Source : DGGN
-
-##### Personnels mis à disposition d’autres administrations
-
 <!-- tableau id=p054-t494 pages=54 -->
-Personnels mis à disposition d’autres administrations
+- **Titre** : Personnels mis à disposition d’autres administrations
 
 |  | Effectifs | Montants T2 (M€) |
 | --- | --- | --- |
@@ -1451,17 +1385,15 @@ Personnels mis à disposition d’autres administrations
 | Ministère du travail | 4 | 0,18 |
 | 1er Ministre | 69 | 3,99 |
 | Total | 513 | 72,66 |
-<!-- /tableau -->
 
-Source : DGGN
+- **Source** : DGGN
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION SECURITE 55 -->
 
-##### Personnels mis à disposition d’autres organismes
-
 <!-- tableau id=p055-t191 pages=55 -->
-Personnels mis à disposition d’autres organismes
+- **Titre** : Personnels mis à disposition d’autres organismes
 
 | Organismes | Effectifs | Montants T2 (M€) |
 | --- | --- | --- |
@@ -1475,6 +1407,6 @@ Personnels mis à disposition d’autres organismes
 | Institut de Saint Louis | 10 | 0,28 |
 | SNCF | 1 | 0,1 |
 | Total | 956 | 57,67 |
-<!-- /tableau -->
 
-Source : DGGN
+- **Source** : DGGN
+<!-- /tableau -->

@@ -177,7 +177,7 @@ pour la budgétisation, la programmation et le pilotage de l’exécution, au pr
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
 <!-- tableau id=p011-t296 pages=11 -->
-L’exécution et la gestion des crédits de la mission Régimes sociaux et de retraite sont résumées dans le tableau suivant (en M€) :
+- **Titre** : L’exécution et la gestion des crédits de la mission Régimes sociaux et de retraite sont résumées dans le tableau suivant (en M€) :
 
 |  | Programme 198 › AE | Programme 198 › CP | Programme 197 › AE | Programme 197 › CP | Programme 195 › AE | Programme 195 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,10 +608,8 @@ ANNEXE
 
 Liste des caisses, régimes et dispositifs subventionnés par les
 
-##### programmes de la mission Régimes sociaux et de retraite
-
 <!-- tableau id=p033-t258 pages=33 -->
-programmes de la mission Régimes sociaux et de retraite
+- **Titre** : programmes de la mission Régimes sociaux et de retraite
 
 |  | N° du program me | Crédits en LFI 2012 | Exécution 2012 |
 | --- | --- | --- | --- |

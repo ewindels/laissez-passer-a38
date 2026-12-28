@@ -29,7 +29,7 @@ Les recettes fiscales nettes recouvrées par la DGFiP progressent de 7,1 % entr
 Cette forte augmentation des recettes, supérieure à celle du PIB en valeur (2 % en 2025), tient d’abord à l’évolution des impôts existants. En particulier, les montants collectés au titre de l’impôt sur le revenu, des taxes intérieures sur la consommation d’énergie (fin du bouclier tarifaire) et des droits de mutation à titre onéreux et d’enregistrement croissent nettement. La mise en place de mesures fiscales introduites par la loi de finances pour 2025 participe aussi à la progression des recettes : la contribution exceptionnelle sur les bénéfices des grandes entreprises, la contribution différentielle sur les hauts revenus (CDHR) et la taxe sur les rachats d’actions rapportent ensemble 8,4 Md€ en 2025.
 
 <!-- tableau id=p001-t428 pages=1 -->
-Enfin, ces recettes fiscales nettes collectées par la DGFiP se répartissent entre l’État (57 %), les collectivités territoriales (26 %) et les administrations de sécurité sociale (17 %).
+- **Titre** : Enfin, ces recettes fiscales nettes collectées par la DGFiP se répartissent entre l’État (57 %), les collectivités territoriales (26 %) et les administrations de sécurité sociale (17 %).
 
 |  |
 | --- |
@@ -121,10 +121,8 @@ vite que le PIB en 2025
 
 Les recettes fiscales d’imposition du patrimoine augmentent de 5,2 % en 2025 grâce à des droits de mutation à titre onéreux et d’enregistrement particulièrement dynamiques (+18,0 %). L’augmentation de ces droits est liée à la reprise du marché de l’immobilier et à la possibilité offerte aux départements de relever jusqu’à 0,5 point (de 4,5 % à 5 %) le taux applicable à certaines transactions. Les recettes de taxes foncières et taxes annexes à celles-ci progressent quant à elles de 3,0 %.
 
-## Tableau 1 : Recettes fiscales nettes collectées par la DGFiP en 2025
-
 <!-- tableau id=p003-t232 pages=3 -->
-Tableau 1 : Recettes fiscales nettes collectées par la DGFiP en 2025
+- **Titre** : Tableau 1 : Recettes fiscales nettes collectées par la DGFiP en 2025
 
 |  | 2024 (Md€) | 2025 (Md€) | Évolution 2024-2025 (%) | Prévision LFI 2025 (Md€) | Part allouée en 2025 au profti de › l'État (%) | Part allouée en 2025 au profti de › adm. publiques locales (%) | Part allouée en 2025 au profti de › adm. de sécurité sociale (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -167,7 +165,7 @@ Tableau 1 : Recettes fiscales nettes collectées par la DGFiP en 2025
 | Taxe sur les rachats d'actions | . | 0,5 | . | 0,4 | 100 | 0 | 0 |
 | Remboursements et dégrèvements (hors TVA, IR, IS) | -15,7 | -15,0 | -4,4 |  | 100 | 0 | 0 |
 
-Source:DGFiPdonnéesbudgétaires
+- **Source** : DGFiPdonnéesbudgétaires
 <!-- /tableau -->
 
 - La DGFiP n'a collecté qu'une partie des accises sur les tabacs et l'alcool du 1er trimestre 2024. Les évolutions 2024-2025 sont donc calculées à champ constant, en excluant ces accises. † Net des remboursements et dégrèvements * Comprend notamment la surtaxe sur les billets d’avion
@@ -192,10 +190,8 @@ Les recettes fiscales collectées par la DGFiP sont réparties entre trois affec
 
 L’État a reçu 340 Md€ de recettes collectées par la DGFiP en 2025, soit 55,6 % de celles-ci contre 53,8 % en 2024. Le dynamisme des recettes affectées à l’État, en particulier l’impôt sur le revenu des ménages et des sociétés, a mécaniquement fait baisser la part de celles attribuées aux collectivités locales avec 25,3 % (contre 26,4 % en 2024) et des administrations de sécurité sociale avec 19,1 % (contre 19,8 % en 2024).
 
-## Tableau 2 : Répartition par administrations publiques des recettes fiscales collectées par la DGFiP
-
 <!-- tableau id=p004-t527 pages=4 -->
-Tableau 2 : Répartition par administrations publiques des recettes fiscales collectées par la DGFiP
+- **Titre** : Tableau 2 : Répartition par administrations publiques des recettes fiscales collectées par la DGFiP
 
 | Md€ | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -203,9 +199,9 @@ Tableau 2 : Répartition par administrations publiques des recettes fiscales co
 | État | 302,9 | 306,7 | 339,5 |
 | Administrations publiques locales | 144,8 | 150,7 | 154,8 |
 | Administrations de sécurité sociale | 95,1 | 112,6 | 116,5 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Si la plupart des impôts sont affectés entièrement à l’une ou l’autre catégories des administrations publiques, certains sont répartis entre affectataires. C’est notamment le cas de la TVA : 48 % de cette imposition est affectée à l’État alors que 25 % de celle-ci abonde les comptes des collectivités locales et 27 % ceux des administrations de sécurité sociale, une répartition inchangée par rapport à 2024.
 

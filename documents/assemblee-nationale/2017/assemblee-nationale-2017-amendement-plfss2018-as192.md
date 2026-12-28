@@ -40,7 +40,7 @@ Sibille ----------
 La première phrase du II de l’article 1613 ter du code général des impôts est remplacée par un alinéa ainsi rédigé :
 
 <!-- tableau id=p001-t416 pages=1 -->
-« II. – Le montant de la contribution est fixé à :
+- **Titre** : « II. – Le montant de la contribution est fixé à :
 
 | Quantité de sucre (en g / L) | Montant de la contribution (en € / hL) |
 | --- | --- |

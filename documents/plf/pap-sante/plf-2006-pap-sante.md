@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -108,18 +107,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Santé -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Santé -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits par programme
+- **Titre** : Récapitulation des crédits par programme
 
 | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -131,12 +126,9 @@ Récapitulation des crédits par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Santé -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -157,12 +149,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Santé -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -185,7 +174,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 9 -->
 
 # Programme 204 :
 
@@ -193,16 +181,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -213,10 +198,8 @@ Autorisations d’engagement
 | Totaux |  | 71.570.098 | 199.503.285 | 271.073.383 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t400 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -229,14 +212,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -247,10 +227,8 @@ Autorisations d’engagement
 | Totaux | 57.583.668 | 55.887 | 152.798.082 | 210.437.637 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t330 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -263,12 +241,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -288,14 +263,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 13 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p013-t180 pages=13 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p013-t180 pages=13 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -312,14 +285,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 14 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p014-t222 pages=14 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -342,7 +312,6 @@ Action n°04 (2,33%)
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 15 -->
 
 ### Présentation du programme
 
@@ -406,7 +375,6 @@ Cette politique s ‘inscrit dans une perspective de pluri-annualisation des act
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 16 -->
 
 ### Présentation des actions
 
@@ -476,7 +444,6 @@ La mise en œuvre de la politique de santé publique sur le terrain (dans les r�
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 17 -->
 
 ###### 3. Observation, programmation, suivi et évaluation des programmes
 
@@ -530,7 +497,6 @@ Il s’agit de lutter contre l’alcoolisme et contre les consommations à risqu
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 18 -->
 
 ###### 2. Tabac
 
@@ -564,7 +530,6 @@ Des actions programmées sont engagées dans le cadre de la mise en place d’un
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 19 -->
 
 ##### Action n° 03 : Pathologies à forte morbidité/mortalité
 
@@ -608,7 +573,6 @@ Cette sous action vise notamment à subventionner :
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 20 -->
 
 ###### 4. Le cancer
 
@@ -644,7 +608,6 @@ Cette action recouvre les pathologies jugées à moindre mortalité qui s’insc
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 21 -->
 
 ###### La politique réglementaire et fiscale
 
@@ -708,7 +671,6 @@ Cette sous-action regroupe deux priorités de l’amélioration de la qualité d
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 22 -->
 
 ##### Objectifs et indicateurs
 
@@ -720,10 +682,8 @@ Les objectifs associés au programme sont essentiellement de deux ordres. D’un
 
 Cet objectif porte sur la capacité de l’administration à préparer et diffuser les textes d’application des lois votées. Il apparaît illustratif du travail législatif et réglementaire assuré par ce programme en regard de la finalité 1 (fonction de pilotage de la politique de santé publique). L’objectif doit pouvoir être atteint grâce au suivi opéré au sein de la DGS sur la production réglementaire (contrôle de gestion) et l’amélioration du fonctionnement en mode projet.
 
-###### Indicateur n° 1 : Nombre et pourcentage de textes d’application publiés rapporté au nombre total de textes à publier.
-
 <!-- tableau id=p022-t342 pages=22 -->
-Indicateur n° 1 : Nombre et pourcentage de textes d’application publiés rapporté au nombre total de textes à publier.
+- **Titre** : Indicateur n° 1 : Nombre et pourcentage de textes d’application publiés rapporté au nombre total de textes à publier.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,10 +699,8 @@ Source des données : Direction Générale de la Santé.
 
 Cet objectif porte sur l’implication des usagers et le partenariat avec les associations où la loi prévoit leur participation. Il conditionne la représentativité des usagers dans les structures de pilotage de la politique de santé publique, leur adhésion aux objectifs de la politique de santé publique et les actions engagées. Deux indicateurs sont proposés, le premier, qui est en construction, s’attache à mesurer la participation effective des représentants des associations d’usagers dans les instances nouvelles de la politique de santé publique (CNS, CRS, agences de l’Etat, CNAM, ONIAM, CRCI et instances hospitalières, etc.) ; le second s’attache à mesurer l’effort d’évaluation des actions des associations subventionnées, en se limitant aux associations qui reçoivent les financements les plus importants.
 
-###### Indicateur n° 1 : Taux de participation des associations aux instances où elles doivent participer.
-
 <!-- tableau id=p022-t694 pages=22 -->
-Indicateur n° 1 : Taux de participation des associations aux instances où elles doivent participer.
+- **Titre** : Indicateur n° 1 : Taux de participation des associations aux instances où elles doivent participer.
 
 | Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision › Non | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -753,7 +711,6 @@ Indicateur n° 1 : Taux de participation des associations aux instances où elle
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 23 -->
 
 La participation effective d’une association agréée est mesurée par la présence effective aux séances plénières et de travail dans les instances. Les instances concernées sont les principales instances dans lesquelles les représentants des usagers sont prévus par la Loi (CNS, CRS, agences de l’Etat, CNAM, ONIAM, CRCI et instances hospitalières, etc.).
 
@@ -761,10 +718,8 @@ La participation effective d’une association agréée est mesurée par la pré
 
 Cet indicateur est actuellement à l’étude. Il n’est pas encore disponible à la date de la rédaction de ce document.
 
-###### Indicateur n° 2 : Proportion des associations subventionnées dont les activités ont fait l’objet d’une évaluation.
-
 <!-- tableau id=p023-t192 pages=23 -->
-Indicateur n° 2 : Proportion des associations subventionnées dont les activités ont fait l’objet d’une évaluation.
+- **Titre** : Indicateur n° 2 : Proportion des associations subventionnées dont les activités ont fait l’objet d’une évaluation.
 
 | Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision › Non | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -783,10 +738,8 @@ Pour se doter d’une capacité de suivi du nombre de décès de la population �
 
 L’indicateur proposé vise à suivre le délai moyen de traitement et d’analyse des certificats de décès.
 
-###### Indicateur n° 1 : Délai moyen de traitement des certificats de décès
-
 <!-- tableau id=p023-t514 pages=23 -->
-Indicateur n° 1 : Délai moyen de traitement des certificats de décès
+- **Titre** : Indicateur n° 1 : Délai moyen de traitement des certificats de décès
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -806,7 +759,6 @@ L’indication obtenue permettra de suivre et d’analyser rapidement la mortali
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 24 -->
 
 ###### Source des données : INSERM, Direction Générale de la Santé
 
@@ -814,10 +766,8 @@ L’indication obtenue permettra de suivre et d’analyser rapidement la mortali
 
 Les indicateurs retenus concernent l’alcool, le tabac et la consommation de cannabis chez les jeunes.
 
-###### Indicateur n° 1 : Consommation annuelle d’alcool par habitant de plus de 15 ans.
-
 <!-- tableau id=p024-t250 pages=24 -->
-Indicateur n° 1 : Consommation annuelle d’alcool par habitant de plus de 15 ans.
+- **Titre** : Indicateur n° 1 : Consommation annuelle d’alcool par habitant de plus de 15 ans.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -832,10 +782,8 @@ Le suivi de cet indicateur pose difficulté dans la mesure où les données sont
 
 Source des données : World Drink Trend, WARC Ltd, 2004.
 
-###### Indicateur n° 2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes)
-
 <!-- tableau id=p024-t466 pages=24 -->
-Indicateur n° 2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes)
+- **Titre** : Indicateur n° 2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -858,12 +806,9 @@ Deux sous-indicateurs concernent plus particulièrement  la population féminine
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 25 -->
-
-###### Indicateur n° 3 : Prévalence de la consommation régulière de cannabis chez les jeunes scolarisés de 17 ans
 
 <!-- tableau id=p025-t097 pages=25 -->
-Indicateur n° 3 : Prévalence de la consommation régulière de cannabis chez les jeunes scolarisés de 17 ans
+- **Titre** : Indicateur n° 3 : Prévalence de la consommation régulière de cannabis chez les jeunes scolarisés de 17 ans
 
 | Unités | 2003 › Réalisation | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -890,10 +835,8 @@ En ce qui concerne le saturnisme, un indicateur a été retenu pour suivre l'év
 
 Les cas d’intoxications au monoxyde de carbone ne sont pas suffisamment identifiés ni investigués ; il a donc été décidé de mettre en place un système de surveillance des cas avérés d’intoxications par le monoxyde de carbone sur l’ensemble du territoire national. Ce dispositif mis en place en 2005 se substitue à un précédent dispositif moins performant. L’indicateur retenu vise dans un premier temps à apprécier la montée en puissance du nouveau système de surveillance qui repose sur une meilleure coordination des intervenants susceptibles de signaler les intoxications et une plus grande rigueur dans les enquêtes destinées à identifier les causes des intoxications et à permettre ainsi une meilleure prévention. Dans un second temps, il permettra de suivre les résultats de cette prévention améliorée.
 
-###### Indicateur n° 1 : Rendement du dépistage du saturnisme chez les enfants mineurs.
-
 <!-- tableau id=p025-t563 pages=25 -->
-Indicateur n° 1 : Rendement du dépistage du saturnisme chez les enfants mineurs.
+- **Titre** : Indicateur n° 1 : Rendement du dépistage du saturnisme chez les enfants mineurs.
 
 | Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision | 2006 › Prévision | 2008 › Cible en |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -910,14 +853,11 @@ L’indicateur est en construction : les données de l’année n sont recueilli
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 26 -->
 
 Source des données : système national de surveillance du saturnisme piloté par l'InVS (les résultats de plombémies transmis par les laboratoires d'analyses aux centres anti-poisons sont collectés par l’InVS).
 
-###### Indicateur n° 2 : Nombre de cas d’exposition au monoxyde de carbone.
-
 <!-- tableau id=p026-t192 pages=26 -->
-Indicateur n° 2 : Nombre de cas d’exposition au monoxyde de carbone.
+- **Titre** : Indicateur n° 2 : Nombre de cas d’exposition au monoxyde de carbone.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -937,10 +877,8 @@ Source des données : Comptage manuel des affaires par les services déconcentr�
 
 Les indicateurs n° 1 et n° 2 sont les seuls disponibles annuellement mais concernent uniquement les jeunes. Ceci constitue une vision partielle des actions et de leur impact. Ils seront complétés par les données relatives au comportement de la population générale et des populations spécifiques, qui font l’objet d’enquêtes lourdes effectuées une à deux fois par décennie.
 
-###### Indicateur n° 1 : Pourcentage des jeunes de 15 à 26 ans ayant utilisé un préservatif lors de leur premier rapport.
-
 <!-- tableau id=p026-t643 pages=26 -->
-Indicateur n° 1 : Pourcentage des jeunes de 15 à 26 ans ayant utilisé un préservatif lors de leur premier rapport.
+- **Titre** : Indicateur n° 1 : Pourcentage des jeunes de 15 à 26 ans ayant utilisé un préservatif lors de leur premier rapport.
 
 | Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -955,12 +893,9 @@ Les chiffres 2000 résultent du dernier baromètre santé. La valeur de l’indi
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 27 -->
-
-###### Indicateur n° 2 : Pourcentage des jeunes de 18 à 24 ans ayant utilisé un préservatif lors de leur dernier rapport.
 
 <!-- tableau id=p027-t097 pages=27 -->
-Indicateur n° 2 : Pourcentage des jeunes de 18 à 24 ans ayant utilisé un préservatif lors de leur dernier rapport.
+- **Titre** : Indicateur n° 2 : Pourcentage des jeunes de 18 à 24 ans ayant utilisé un préservatif lors de leur dernier rapport.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,10 +909,8 @@ Les chiffres 2000 résultent du dernier baromètre santé. La valeur de l’indi
 
 Source des données : INPES (baromètre santé).
 
-###### Indicateur n° 3 : Taux de reconnaissance des campagnes de prévention SIDA par les publics cibles.
-
 <!-- tableau id=p027-t290 pages=27 -->
-Indicateur n° 3 : Taux de reconnaissance des campagnes de prévention SIDA par les publics cibles.
+- **Titre** : Indicateur n° 3 : Taux de reconnaissance des campagnes de prévention SIDA par les publics cibles.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -998,7 +931,7 @@ Données 2003 :
 Données 2004 :
 
 <!-- tableau id=p027-t497 pages=27 -->
-Tout public Standard SIG Homosexuels Migrants
+- **Titre** : Tout public Standard SIG Homosexuels Migrants
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1039,7 +972,6 @@ Tout public Standard SIG Homosexuels Migrants
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 28 -->
 
 Le Baromètre santé est une enquête qui porte sur les connaissances, attitudes et comportement en matière de santé des personnes résidant en France. Sa répétition dans le temps permet de suivre les évolutions pour chaque thématique étudiée, au total, plus de douze sujets liés à la santé. Les chiffres 2000 résultent du dernier baromètre santé.
 
@@ -1075,10 +1007,8 @@ Cet indicateur ne pourra être mis en place que pour le PAP 2007.
 
 ###### 2007.
 
-###### Indicateur n° 1 : Taux de participation au dépistage du cancer du sein dans la population cible.
-
 <!-- tableau id=p028-t564 pages=28 -->
-Indicateur n° 1 : Taux de participation au dépistage du cancer du sein dans la population cible.
+- **Titre** : Indicateur n° 1 : Taux de participation au dépistage du cancer du sein dans la population cible.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1093,12 +1023,9 @@ Source des données : L’INSEE pour le dénominateur, les structures de gestion
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 29 -->
-
-###### Indicateur n° 2 : Coût unitaire du dépistage organisé du cancer du sein.
 
 <!-- tableau id=p029-t097 pages=29 -->
-Indicateur n° 2 : Coût unitaire du dépistage organisé du cancer du sein.
+- **Titre** : Indicateur n° 2 : Coût unitaire du dépistage organisé du cancer du sein.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1114,10 +1041,8 @@ Pour cet indicateur, il s’agit du coût unitaire global d’un acte de mammogr
 
 Source des données : les DRASS ; la DGS pour la synthèse des données et la validation de l’indicateur.
 
-###### Indicateur n° 3 : Pour la classe d’âge 50-74 ans, ratio : nombre de mammographies de dépistage organisé par rapport au nombre de mammographies de dépistage individuel et de dépistage organisé.
-
 <!-- tableau id=p029-t348 pages=29 -->
-Indicateur n° 3 : Pour la classe d’âge 50-74 ans, ratio : nombre de mammographies de dépistage organisé par rapport au nombre de mammographies de dépistage individuel et de dépistage organisé.
+- **Titre** : Indicateur n° 3 : Pour la classe d’âge 50-74 ans, ratio : nombre de mammographies de dépistage organisé par rapport au nombre de mammographies de dépistage individuel et de dépistage organisé.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,10 +1055,8 @@ Il s’agit d’un indicateur permettant de suivre la rationalisation de l’org
 
 Source des données : Observatoire de la sénologie, CNAMTS (nombre de mammographies réalisées) structures de gestion (nombre de mammographies réalisées en dépistage organisé), l’InVS pour la synthèse des données et la validation de l’indicateur.
 
-###### Indicateur n° 4 : Indicateur sur la ventilation en % des dépenses du plan cancer par nature par rapport aux objectifs initiaux du plan.
-
 <!-- tableau id=p029-t541 pages=29 -->
-Indicateur n° 4 : Indicateur sur la ventilation en % des dépenses du plan cancer par nature par rapport aux objectifs initiaux du plan.
+- **Titre** : Indicateur n° 4 : Indicateur sur la ventilation en % des dépenses du plan cancer par nature par rapport aux objectifs initiaux du plan.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,10 +1070,8 @@ Cet indicateur est en construction.
 
 ###### Source des données : en construction.
 
-###### Indicateur n° 5 : Indicateur sur la fonction de coordination de l’InCA.
-
 <!-- tableau id=p029-t687 pages=29 -->
-Indicateur n° 5 : Indicateur sur la fonction de coordination de l’InCA.
+- **Titre** : Indicateur n° 5 : Indicateur sur la fonction de coordination de l’InCA.
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,7 +1081,6 @@ Indicateur n° 5 : Indicateur sur la fonction de coordination de l’InCA.
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 30 -->
 
 ###### Précisions méthodologiques :
 
@@ -1170,16 +1090,13 @@ Source des données : A définir avec l’InCA.
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 31 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p031-t240 pages=31 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1212,16 +1129,13 @@ Les crédits du programme servent principalement à la mise en œuvre des plans 
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 32 -->
 
 ### Justification par action
 
 ##### Action n° 01 : Pilotage de la politique de santé publique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p032-t215 pages=32 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1233,10 +1147,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p032-t386 pages=32 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -1266,12 +1178,9 @@ Ces crédits servent également au développement d’études portant sur les co
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 33 -->
-
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- tableau id=p033-t108 pages=33 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -1283,10 +1192,8 @@ Ces crédits correspondent à une part de la subvention à l’INPES, le reste d
 
 ##### DÉPENSES D’INTERVENTION
 
-##### TRANSFERTS AUX MENAGES
-
 <!-- tableau id=p033-t291 pages=33 -->
-TRANSFERTS AUX MENAGES
+- **Titre** : TRANSFERTS AUX MENAGES
 
 |  |  |
 | --- | --- |
@@ -1296,10 +1203,8 @@ TRANSFERTS AUX MENAGES
 
 Il s’agit de crédits d’indemnisation (1,425 M €).
 
-##### TRANSFERTS AUX AUTRES COLLECTIVITES
-
 <!-- tableau id=p033-t408 pages=33 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES
 
 |  |  |
 | --- | --- |
@@ -1323,14 +1228,11 @@ On trouve parmi ces actions des interventions sanitaires en direction de publics
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 34 -->
 
 ##### Action n° 02 : Déterminants de santé
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p034-t147 pages=34 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1342,10 +1244,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p034-t318 pages=34 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -1355,10 +1255,8 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 
 Il s’agit de crédits de fonctionnement pour la réalisation d’action concernant les déterminants de santé (essentiellement crédits couvrant des dépenses de communication et du matériel de prévention dans le cadre de la lutte contre la sécurité routière au niveau local) (253 787 € ).
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p034-t445 pages=34 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -1370,10 +1268,8 @@ Ces crédits correspondent à une part de la subvention à l’INPES, le reste d
 
 ##### DÉPENSES D’INTERVENTION
 
-##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
-
 <!-- tableau id=p034-t634 pages=34 -->
-TRANSFERTS AUX AUTRES COLLECTIVITÉS
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 |  |  |
 | --- | --- |
@@ -1389,7 +1285,6 @@ Il s’agit en particulier de mettre en œuvre la partie sanitaire du plan gouve
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 35 -->
 
 . 3 502 008 € pour la mise en œuvre du plan national de lutte pour limiter l’impact sur la santé de la violence qui constitue l’un des cinq plans stratégiques prévus par la loi du 9 août 2004 relative à la politique de santé publique.
 
@@ -1417,10 +1312,8 @@ Il s’agit en particulier de la mise en place des dispositifs de surveillance e
 
 ##### Action n° 03 : Pathologies à forte morbidité/mortalité
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p035-t542 pages=35 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1432,10 +1325,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p035-t696 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -1447,12 +1338,9 @@ Il s’agit essentiellement de crédits correspondant à des dépenses de foncti
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 36 -->
-
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 <!-- tableau id=p036-t092 pages=36 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -1464,10 +1352,8 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 ##### DÉPENSES D’INTERVENTION
 
-##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
-
 <!-- tableau id=p036-t274 pages=36 -->
-TRANSFERTS AUX AUTRES COLLECTIVITÉS
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 |  |  |
 | --- | --- |
@@ -1499,7 +1385,6 @@ Sont en particulier conduites des actions de formation au repérage des troubles
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 37 -->
 
 1,2 M € servent pour tous les plans inscrits dans cette action et en particulier le plan national stratégique maladies rares (pour son volet prévention).
 
@@ -1507,10 +1392,8 @@ Enfin, 42 M € correspondent au financement des actions recentralisées en appl
 
 ##### Action n° 04 : Qualité de la vie et handicaps
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p037-t294 pages=37 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1522,10 +1405,8 @@ Crédits demandés pour 2006
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
-##### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p037-t448 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -1535,10 +1416,8 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 
 80 000 €  correspondent à des dépenses de fonctionnement courant, relatives à des dépenses de communication dans leur totalité.
 
-##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p037-t555 pages=37 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -1550,14 +1429,11 @@ Ces crédits correspondent à une part de la subvention à l’INPES, le reste d
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 38 -->
 
 ##### DÉPENSES D’INTERVENTION
 
-##### TRANSFERTS AUX AUTRES COLLECTIVITES
-
 <!-- tableau id=p038-t144 pages=38 -->
-TRANSFERTS AUX AUTRES COLLECTIVITES
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITES
 
 |  |  |
 | --- | --- |
@@ -1577,10 +1453,8 @@ Ces 3,7 M € servent au développement des plans et programmes de santé publiq
 
 -0,25 M € pour les actions concernant la santé de l’enfant et les troubles de l’apprentissage.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p038-t436 pages=38 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1588,21 +1462,18 @@ Ces 3,7 M € servent au développement des plans et programmes de santé publiq
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 | 0 |
 |  | Total pour le programme | 271.073.383 |  | 259.621.030 | 11.452.353 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 39 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p039-t241 pages=39 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1613,10 +1484,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 
 Commentaires : Deux opérateurs, l’INPES et l’INCA, reçoivent des crédits du programme “ Santé Publique et Prévention ”. L’Institut national du cancer (INCA) est institué par l’article 33 de la loi du 9 août 2004 relative à la politique de santé publique, insérant les articles L. 1415-2 à L. 1415-6 dans le code de la santé publique. La loi prévoit que l’INCA est constitué sous forme d’un groupement d’intérêt public entre l’Etat et les personnes morales publiques et privées intervenant dans le domaine du cancer. Dans l’attente de la mise en place de l’INCA, il a été constitué entre l’Etat et la Caisse des dépôts et consignations un groupement d’intérêt public (GIP) dénommé GIP de préfiguration de l’Institut national du cancer. Créé pour une durée d’un an par arrêté du 5 juillet 2004 approuvant sa convention constitutive, il a pour objectifs de préparer la mise en place de l’Institut et d’assurer à titre temporaire les missions confiées à ce même institut par le plan national de mobilisation. Le GIP de préfiguration a été financé au titre de l’année 2004 par une subvention du ministère de la santé et de la protection sociale d’un montant de 11 millions d’euros. La convention constitutive de l’Institut national du cancer (INCA) a été approuvée par arrêté du 22 juin 2005. Au titre de l’année 2005, il est financé par une dotation de 35,23 millions du ministère de la santé et des solidarités.  Il reçoit une dotation équivalente du ministère chargé de la recherche.
 
-### Consolidation des emplois
-
 <!-- tableau id=p039-t638 pages=39 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1627,12 +1496,9 @@ Consolidation des emplois
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 40 -->
-
-#### Tableau des emplois des opérateurs – année 2004
 
 <!-- tableau id=p040-t099 pages=40 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -1685,7 +1551,6 @@ Description des principaux objectifs et indicateurs de l’opérateurs qui conco
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 41 -->
 
 <!-- tableau id=p041-t077 pages=41 -->
 | Objectifs opérationnels | Indicateurs de performance |
@@ -1720,7 +1585,6 @@ Description des principaux objectifs et indicateurs de l’opérateurs qui conco
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 42 -->
 
 Commentaires : La répartition des crédits par action n’est qu’indicative. Un financement de certaines actions 2006 par la Caisse Nationale de Solidarité Autonomie à hauteur de 3 M€ est envisagé.
 
@@ -1730,7 +1594,9 @@ Les mesures nouvelles financées en 2006 sont de 100 000 €, alloués au titre 
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p042-t224 pages=42 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p042-t224 pages=42 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -1744,18 +1610,17 @@ En 2006, l’opérateur devrait pouvoir bénéficier de ressources propres compl
 
 *Subventions initiales de l’Etat (abondées par des transferts ultérieurs complémentaires à hauteur de 173 Keuros pour la téléphonie santé et les maladies rares).
 
-<!-- tableau id=p042-t421 pages=42 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p042-t421 pages=42 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 8 671 | 90 416 | 810 | 99 897 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p042-t546 pages=42 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1776,7 +1641,6 @@ public ; la coordination et le développement de l’effort de recherche sur le 
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 43 -->
 
 - L’Institut est constitué, dans des conditions prévues par le décret n° 2005-419 du 3 mai 2005, sous forme d’un groupement d’intérêt public entre l’Etat et les différents acteurs de la lutte contre le cancer (caisses nationales d’assurance maladie, INSERM, CNRS, fédérations hospitalières et associations de patients). L’Etat est représenté par le ministère de la Santé et des Solidarités (directions générales de la Santé, de la Sécurité sociale et de l’Hospitalisation et de l’offre de soins) et par le ministère chargé de la recherche.
 
@@ -1803,7 +1667,9 @@ NC : non connu
 
 #### Budget prévisionnel 2005
 
-<!-- tableau id=p043-t492 pages=43 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p043-t492 pages=43 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2005
@@ -1813,8 +1679,9 @@ Budget prévisionnel 2005
 | 70230 | 0 | 0 | 6670 | 76900 |
 <!-- /tableau -->
 
-<!-- tableau id=p043-t592 pages=43 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p043-t592 pages=43 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -1823,12 +1690,9 @@ Dépenses de l’opérateur
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 44 -->
-
-#### Consolidation des emplois de l’opérateur
 
 <!-- tableau id=p044-t102 pages=44 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -1841,7 +1705,6 @@ La très forte augmentation du nombre des emplois entre 2004 et 2006 s’expliqu
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 45 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1869,10 +1732,8 @@ Pathologies à forte morbidité/ mortalité
 
 Qualité de la vie et handicaps
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p045-t511 pages=45 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -1892,7 +1753,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
-<!-- pied-page: 46 -->
 
 ##### Observations
 
@@ -1902,7 +1762,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 47 -->
 
 # Programme 171 :
 
@@ -1910,16 +1769,13 @@ répartis analytiquement entre les différents programmes de politique publique 
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 48 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p048-t244 pages=48 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1929,10 +1785,8 @@ Autorisations d’engagement
 | Totaux |  | 26.831.984 | 73.978.016 | 100.810.000 | 0 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p048-t379 pages=48 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1944,14 +1798,11 @@ Crédits de paiement
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 49 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p049-t174 pages=49 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -1961,10 +1812,8 @@ Autorisations d’engagement
 | Totaux | 23.996.822 | 80.374.641 | 104.371.463 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p049-t309 pages=49 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- |
@@ -1976,12 +1825,9 @@ Crédits de paiement
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 50 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p050-t131 pages=50 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1999,14 +1845,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 51 -->
 
 #### Évaluation des dépenses fiscales4
 
-#### Dépenses fiscales dont l’objet principal contribue au programme
-
-<!-- tableau id=p051-t180 pages=51 unite="(en millions d’euros)" -->
-Dépenses fiscales dont l’objet principal contribue au programme
+<!-- tableau id=p051-t180 pages=51 -->
+- **Titre** : Dépenses fiscales dont l’objet principal contribue au programme
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -2019,14 +1863,11 @@ Dépenses fiscales dont l’objet principal contribue au programme
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 52 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p052-t222 pages=52 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2046,7 +1887,6 @@ Action n°03 (29,25%)
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 53 -->
 
 ### Présentation du programme
 
@@ -2098,7 +1938,6 @@ Un BOP permettra le pilotage de la mise en œuvre du programme par les divers ac
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 54 -->
 
 Il doit veiller à ce que l’offre de soins soit dispensée dans de bonnes conditions et porter son attention sur la sécurité, la qualité et l’adaptation de la prise en charge sanitaire, l’amélioration constante des performances de soins, la sécurité du personnel et des patients et le respect des droits de ces derniers, notamment au travers d’une transparence accrue. Il doit, par ailleurs, anticiper et aider à la diffusion des innovations diagnostiques et thérapeutiques et favoriser le progrès médical (bonnes pratiques, techniques, etc.). Ces objectifs doivent être poursuivis, dans le contexte financier difficile que traverse l’assurance maladie, dans le souci d’une allocation optimale des moyens disponibles et dans la recherche constante d’une amélioration de l’efficience des établissements de santé.
 
@@ -2174,7 +2013,6 @@ Concrètement, les objectifs sont donc de :
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 55 -->
 
 2.1. Simplifier et moderniser le dispositif de l’organisation des soins, pour accroître l’adaptabilité du système de soins à l’évolution des besoins de santé, en tenant compte des ressources humaines et financières disponibles :
 
@@ -2254,7 +2092,6 @@ Dans cette perspective, mener des actions spécifiques dans certains secteurs ou
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 56 -->
 
 A terme et conformément aux orientations retenues pour le traitement des opérateurs de l’Etat dans le cadre de la mise en œuvre de la loi organique du 1er août 2001, les subventions globales aux opérateurs s’imputeront sur les différentes actions conformément à la répartition indicative notifiée à l’opérateur.
 
@@ -2306,16 +2143,13 @@ La mesure la plus globale de satisfaction de cet objectif est donc le taux de co
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 57 -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Optimiser le pilotage de l’offre de soins.
 
 L’amélioration du niveau et de la qualité de l’offre de soins, tant hospitalière que libérale, est confiée sur le plan opérationnel aux ARH. L’Etat passe actuellement des conventions triennales avec ces dernières, dans le but de cadrer leur activité par des objectifs communs à chacune d’entre elles et des objectifs spécifiques propres à la situation sanitaire de chaque région. Il est donc apparu possible de relier les dotations versées aux ARH par l’Etat et l’atteinte globale des objectifs nationaux qui leur sont assignés par le moyen d’un indicateur global mesurant le taux d’atteinte de l’ensemble de ces objectifs.
 
-###### Indicateur n° 1 : Taux d’atteinte des objectifs nationaux figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH)
-
 <!-- tableau id=p057-t298 pages=57 -->
-Indicateur n° 1 : Taux d’atteinte des objectifs nationaux figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH)
+- **Titre** : Indicateur n° 1 : Taux d’atteinte des objectifs nationaux figurant dans les contrats passés entre l’Etat et les Agences régionales de l’hospitalisation (ARH)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2348,12 +2182,9 @@ L’indicateur proposé permet de mesurer dans sa globalité le taux de mise en 
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 58 -->
-
-###### Indicateur n° 1 : Taux de recommandations de la Haute autorité de santé (HAS) suivies
 
 <!-- tableau id=p058-t122 pages=58 -->
-Indicateur n° 1 : Taux de recommandations de la Haute autorité de santé (HAS) suivies
+- **Titre** : Indicateur n° 1 : Taux de recommandations de la Haute autorité de santé (HAS) suivies
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2373,10 +2204,8 @@ La formation pratique des étudiants de troisième cycle de médecine et de phar
 
 - “ stages chez le praticien ”, dispositif permettant aux futurs médecins généralistes de s’initier à tous les aspects de leur future profession auprès d’un médecin généraliste volontaire et agréé par les autorités universitaires.
 
-###### Indicateur n° 1 : Taux de satisfaction, mesuré à un an et à dix ans après la fin des études, relatif aux diverses modalités de stages extrahospitaliers de troisième cycle (année recherche, autres stages d’internat extrahospitaliers, stages chez le praticien)
-
 <!-- tableau id=p058-t437 pages=58 -->
-Indicateur n° 1 : Taux de satisfaction, mesuré à un an et à dix ans après la fin des études, relatif aux diverses modalités de stages extrahospitaliers de troisième cycle (année recherche, autres stages d’internat extrahospitaliers, stages chez le praticien)
+- **Titre** : Indicateur n° 1 : Taux de satisfaction, mesuré à un an et à dix ans après la fin des études, relatif aux diverses modalités de stages extrahospitaliers de troisième cycle (année recherche, autres stages d’internat extrahospitaliers, stages chez le praticien)
 
 |  | 2003 | 2004 | 2004 | 2005 | 2006 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2393,16 +2222,13 @@ L’indicateur est en construction. Les premières données, relatives à l’an
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 59 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p059-t240 pages=59 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action / sous-action 01 Niveau et qualité de l’offre de soins 02 Accessibilité de l’offre de soins 03 Soutien Total | 70.110.060 70.110.060 › 1.218.000 1.218.000 › 29.481.940 29.481.940 | Autorisations d’engagement › Titre 2 › 70.110.060 70.110.060 › 1.218.000 1.218.000 › 29.481.940 29.481.940 | Autorisations d’engagement › Autres titres › 70.110.060 70.110.060 › 1.218.000 1.218.000 › 29.481.940 29.481.940 | Autorisations d’engagement › Total › 70.110.060 70.110.060 › 1.218.000 1.218.000 › 29.481.940 29.481.940 | 70.110.060 70.110.060 › 1.218.000 1.218.000 › 31.054.940 31.054.940 | Crédits de paiement › Titre 2 › 70.110.060 70.110.060 › 1.218.000 1.218.000 › 31.054.940 31.054.940 | Crédits de paiement › Autres titres › 70.110.060 70.110.060 › 1.218.000 1.218.000 › 31.054.940 31.054.940 | Crédits de paiement › Total › 70.110.060 70.110.060 › 1.218.000 1.218.000 › 31.054.940 31.054.940 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2418,10 +2244,8 @@ L’indicateur est en construction. Les premières données, relatives à l’an
 | Action n° 01 : Niveau et qualité de l’offre de soins |
 <!-- /tableau -->
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p059-t584 pages=59 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2439,7 +2263,6 @@ Ils se décomposent en moyens consacrés à l’organisation de concours nationa
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 60 -->
 
 - Les crédits dédiés à la réalisation des concours s’élèvent à 2 546 000 € en AE et CP. Ils recouvrent les dépenses occasionnées par :
 
@@ -2450,7 +2273,7 @@ Ils se décomposent en moyens consacrés à l’organisation de concours nationa
 -le transport et le stockage sécurisés des copies.
 
 <!-- tableau id=p060-t247 pages=60 -->
-Les dépenses prévues sont ainsi réparties :
+- **Titre** : Les dépenses prévues sont ainsi réparties :
 
 | Objet | Coût |
 | --- | --- |
@@ -2479,7 +2302,6 @@ Les crédits d’intervention de cette action couvrent les dépenses assumées p
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 61 -->
 
 <!-- tableau id=p061-t078 pages=61 -->
 | Objet | Nombre | Coût unitaire annuel | Durée annuelle | Coût total | Catégorie |
@@ -2497,10 +2319,8 @@ Les crédits d’intervention de cette action couvrent les dépenses assumées p
 
 ##### Action n° 02 : Accessibilité de l’offre de soins
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p061-t342 pages=61 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2528,14 +2348,11 @@ En conformité avec la politique du ministère de la santé pour le développeme
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 62 -->
 
 ##### Action n° 03 : Soutien
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p062-t147 pages=62 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2569,14 +2386,13 @@ Créé en 1993, le GIP CPS a pour objet de créer et de gérer les conditions ga
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 63 -->
 
 ainsi que des représentants de mutuelles et de syndicats professionnels. A l’initiative des membres du GIP, des missions d’intérêt commun relatives à la gestion des données des professionnels de santé peuvent être confiées au groupement.
 
 La subvention du programme “ Offre de soins ” en 2006 pour le GIP CPS s’élève à 768 500 €.
 
 <!-- tableau id=p063-t150 pages=63 -->
-Soit :
+- **Titre** : Soit :
 
 | Subventions pour charge de service public | ARH | ATIH | GIP CPS | Titre 3 – catégorie 2 |
 | --- | --- | --- | --- | --- |
@@ -2590,10 +2406,8 @@ Les crédits d’intervention de cette action couvrent des subventions d’inves
 
 Ces financements concourent à la réhabilitation d’établissements de santé ou à l’édification de nouveaux bâtiments.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p063-t440 pages=63 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- |
@@ -2601,21 +2415,18 @@ Ces financements concourent à la réhabilitation d’établissements de santé 
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) | 4.423.000 |  | 1.573.000 | 2.850.000 |
 | Total pour le programme | 105.233.000 |  | 102.383.000 | 2.850.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 64 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p064-t241 pages=64 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2624,10 +2435,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 21.021.822 | 21.021.822 | 21.956.840 | 21.956.840 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p064-t409 pages=64 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2638,10 +2447,8 @@ Consolidation des emplois
 
 Il est prévu en 2006 la création de 2 emplois pour l’ATIH.
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p064-t584 pages=64 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -2652,7 +2459,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 65 -->
 
 ### Présentation des principaux opérateurs
 
@@ -2697,11 +2503,12 @@ Le processus de contractualisation contribue à un pilotage rénové des ARH. Il
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 66 -->
 
 #### Budget prévisionnel de l’opérateur
 
-<!-- tableau id=p066-t126 pages=66 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p066-t126 pages=66 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel de l’opérateur
@@ -2711,18 +2518,17 @@ Budget prévisionnel de l’opérateur
 | 19 211 | 8 624 |  | 1 034 | 28 869 |
 <!-- /tableau -->
 
-<!-- tableau id=p066-t226 pages=66 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p066-t226 pages=66 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 20 950 | 7 074 | 845 | 28 869 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p066-t368 pages=66 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2751,7 +2557,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 67 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2777,10 +2582,8 @@ Accessibilité de l’offre de soins
 
 Soutien
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p067-t502 pages=67 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2799,7 +2602,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
-<!-- pied-page: 68 -->
 
 ##### Observations
 
@@ -2809,7 +2611,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 69 -->
 
 # Programme 136 :
 
@@ -2817,16 +2618,13 @@ répartis analytiquement entre les différents programmes de politique publique 
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 70 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p070-t244 pages=70 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2836,10 +2634,8 @@ Autorisations d’engagement
 | Totaux |  | 12.130.000 | 25.200.000 | 37.330.000 | 1.200.000 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p070-t411 pages=70 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2851,14 +2647,11 @@ Crédits de paiement
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 71 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p071-t174 pages=71 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2868,10 +2661,8 @@ Autorisations d’engagement
 | Totaux |  | 12.800.000 | 25.235.000 | 38.035.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p071-t341 pages=71 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2883,12 +2674,9 @@ Crédits de paiement
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 72 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p072-t131 pages=72 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2904,14 +2692,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 73 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p073-t222 pages=73 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2931,7 +2716,6 @@ Action n°03 (3,21%)
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 74 -->
 
 ### Présentation du programme
 
@@ -2979,7 +2763,6 @@ Le programme s’articule autour de trois actions prioritaires :
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 75 -->
 
 - la coordination interministérielle des volets préventif, sanitaire et répressif, tant au niveau national que territorial ;
 
@@ -3023,7 +2806,6 @@ Le programme drogue et toxicomanie piloté par la MILDT s’inscrit dans cet obj
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 76 -->
 
 ### Présentation des actions
 
@@ -3071,7 +2853,6 @@ Il est demandé à ces chefs de projets de coordonner, sous l’autorité du pr�
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 77 -->
 
 <!-- tableau id=p077-t078 pages=77 -->
 |  |
@@ -3088,10 +2869,8 @@ Cet objectif revêt une double dimension : il permet d’assurer la cohérence d
 
 Afin de mesurer l’atteinte de cet objectif, a été retenu un indicateur qui permettra d’apprécier la mobilisation des ministères et de leurs services déconcentrés autour du nouveau plan gouvernemental de lutte contre les drogues illicites, le tabac et l’alcool. L’ indicateur destiné à mesurer l’engagement des administrations par rapport aux objectifs du plan vise à étudier les implications des programmes de chaque ministère dans le champ des drogues, à coordonner la réflexion des acteurs publics, à expérimenter des programmes innovants cofinancés par la MILDT et à évaluer la mise en œuvre et les résultats obtenus dans chaque domaine de façon à apprécier la contribution des divers leviers de l’action publique. Des indicateurs internes à la MILDT permettront dans le cadre du dialogue de gestion mis en œuvre entre la MILDT et son réseau territorial d’apprécier la capacité des chefs de projet départementaux à mobiliser les administrations déconcentrées autour de la création d’un plan départemental déclinant le plan gouvernemental sur ses trois volets, ainsi que de suivre à la demande expresse du Premier-ministre à la MILDT, l’amélioration du respect de l’interdiction de fumer dans les lieux publics, qui vise à apprécier la proportion de lieux publics et collectifs respectant la loi Evin en la matière, la priorité étant accordée aux établissements scolaires, avec comme objectif principal de réduire l’accès au tabac aux adolescents.
 
-###### Indicateur n° 1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales
-
 <!-- tableau id=p077-t472 pages=77 -->
-Indicateur n° 1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales
+- **Titre** : Indicateur n° 1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3114,16 +2893,13 @@ Cet objectif vise à renforcer le pilotage interministériel de la MILDT :
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 78 -->
 
 -Au travers de son réseau d’opérateurs et de son réseau des CIRDD, la MILDT offre un ensemble d’outils communs d’information de formation et de connaissances nécessaire à la conduite des actions portées par les ministères et leurs services déconcentrés.
 
 Cet objectif s’accompagne d’un ensemble de deux indicateurs, qui rend compte de l’implication et de l’adhésion des partenaires nationaux et locaux à la politique gouvernementale menée.
 
-###### Indicateur n° 1 : Degré d’articulation du plan quinquennal et des plans territoriaux avec les autres dispositifs nationaux et locaux (santé publique, prévention de la délinquance, sécurité routière, contrats de plan, politique de la ville…)
-
 <!-- tableau id=p078-t180 pages=78 -->
-Indicateur n° 1 : Degré d’articulation du plan quinquennal et des plans territoriaux avec les autres dispositifs nationaux et locaux (santé publique, prévention de la délinquance, sécurité routière, contrats de plan, politique de la ville…)
+- **Titre** : Indicateur n° 1 : Degré d’articulation du plan quinquennal et des plans territoriaux avec les autres dispositifs nationaux et locaux (santé publique, prévention de la délinquance, sécurité routière, contrats de plan, politique de la ville…)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3151,10 +2927,8 @@ Contrat de plan, contrat de ville, GRSP, CLSPD, plan départemental de sécurit�
 
 Sources des données : rapport d’activité des chefs de projet.
 
-###### Indicateur n° 2 : Effet levier des financements MILDT : capacité de la MILDT à susciter des financements additionnels
-
 <!-- tableau id=p078-t535 pages=78 -->
-Indicateur n° 2 : Effet levier des financements MILDT : capacité de la MILDT à susciter des financements additionnels
+- **Titre** : Indicateur n° 2 : Effet levier des financements MILDT : capacité de la MILDT à susciter des financements additionnels
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3170,7 +2944,6 @@ Sources des données : Rapport d’activité des chefs de projet.
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 79 -->
 
 ##### Action n° 02 : Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi
 
@@ -3217,10 +2990,8 @@ La MILDT n’a pas vocation à financer de façon pérenne les dispositifs de pr
 
 Afin de mesurer l’atteinte de cet objectif a été retenu un indicateur qui permettra de renseigner sur la capacité d’innovation et de pertinence des projets expérimentés ainsi que sur l’adhésion des autres administrations et partenaires aux dispositifs expérimentaux mis en œuvre. Un ensemble de référentiels d’évaluation, construit conjointement par les partenaires avec l’aide de l’OFDT, accompagné de comités de pilotage interministériel thématiques réguliers, permettent d’apprécier et de réorienter si nécessaire les projets.
 
-###### Indicateur n° 1 : Nombre de reprises de dispositifs expérimentaux jugés pertinents par d’autres administrations et partenaires
-
 <!-- tableau id=p079-t713 pages=79 -->
-Indicateur n° 1 : Nombre de reprises de dispositifs expérimentaux jugés pertinents par d’autres administrations et partenaires
+- **Titre** : Indicateur n° 1 : Nombre de reprises de dispositifs expérimentaux jugés pertinents par d’autres administrations et partenaires
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3229,7 +3000,6 @@ Indicateur n° 1 : Nombre de reprises de dispositifs expérimentaux jugés perti
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 80 -->
 
 Précisions méthodologiques : Chaque année la MILDT définit le nombre de dispositifs expérimentaux du plan qu’elle va mettre en œuvre, elle estime la durée d’expérimentation nécessaire ainsi que les modalités de l’évaluation et les repreneurs potentiels du dispositif.
 
@@ -3281,14 +3051,11 @@ L’action internationale revêt une importance particulière dans la mesure où
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 81 -->
 
 Afin d’améliorer les résultats attendus des actions d’assistance technique internationales, menées conjointement par la MILDT et les ministères des affaires étrangères et de l’intérieur, un comité de pilotage de la coopération internationale définit pour une période de trois ans les zones géographiques prioritaires dans lesquelles des actions d’assistance technique sont requises. Une évaluation au terme de trois années est menée par les administrations, concernant les protocoles d’échange techniques mis en œuvre. Un suivi, à moyen et long terme, des retombées en matière de retour en sécurité intérieure est envisagé.
 
-###### Indicateur n° 1 : Pertinence des actions coordonnées d’assistance technique dans les zones géographiques prioritaires
-
 <!-- tableau id=p081-t164 pages=81 -->
-Indicateur n° 1 : Pertinence des actions coordonnées d’assistance technique dans les zones géographiques prioritaires
+- **Titre** : Indicateur n° 1 : Pertinence des actions coordonnées d’assistance technique dans les zones géographiques prioritaires
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3301,16 +3068,13 @@ Précisions méthodologiques : zones prioritaires en 2005 : Etats de la CEI, Afr
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 82 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p082-t240 pages=82 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3333,10 +3097,8 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 
 ##### Action n° 01 : Coordination interministérielle des volets préventif, sanitaire et répressif
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p082-t683 pages=82 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3346,7 +3108,6 @@ Crédits demandés pour 2006
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 83 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3378,7 +3139,6 @@ L’association Toxibase organise la mise à disposition de nombreuses bases doc
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 84 -->
 
 Le GIP DATIS est un groupement d’intérêt général interministériel de téléphonie qui a pour vocation de conseiller et de prévenir sur les consommations et de rappeler l’interdit. Le GIP reçoit en moyenne 1.200 appels / jour et traite environ 210 appels à contenu, l’Internet reçoit environ 500 demandes d’informations par mois. En 2005, à la demande de la MILDT, l’ouverture de ligne “ écoute cannabis ”, qui a relayé la campagne menée par les pouvoirs publics, a généré durant cette campagne 44% d’appels supplémentaires à destination d’un large public (particulièrement des parents d’adolescent ayant de réels problèmes de consommation, des jeunes adultes souhaitant arrêter leur consommation..). Le maintien de la subvention 2006 au niveau de 2005 est lié à l’incidence des prochaines campagnes “ cannabis ” qui généreront un accroissement de l’activité similaire à celui de 2005.
 
@@ -3400,10 +3160,8 @@ Cette enveloppe a été calculée sur la base de critères épidémiologiques (p
 
 ##### Action n° 02 : Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p084-t653 pages=84 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3413,7 +3171,6 @@ Crédits demandés pour 2006
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 85 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3425,10 +3182,8 @@ Ces crédits d’intervention se décomposent en financements déconcentrés per
 
 ##### Action n° 03 : Coopération internationale
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p085-t316 pages=85 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3442,10 +3197,8 @@ Crédits demandés pour 2006
 
 Les crédits d’intervention de cette action couvrent l’approche transnationale de la lutte contre la drogue. Ils participent au développement de la coopération au sein des enceintes internationales, au développement d’actions d’assistances techniques par voie directe ou bilatérale en direction des pays qui n’ont pas encore adopté de dispositions anti drogue et qui sont confrontés à des problèmes importants. Ces crédits correspondent à 1,2 million d’euros (titre 6 – catégorie 4). Ils ont été calculés à partir des contributions volontaires aux organismes internationaux et au volume annuel consacré aux projets de coopération bilatérale dans les zones sensibles.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p085-t602 pages=85 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3453,21 +3206,18 @@ Les crédits d’intervention de cette action couvrent l’approche transnationa
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 37.330.000 |  | 37.330.000 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 86 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p086-t241 pages=86 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3476,10 +3226,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 9.000.000 | 9.000.000 | 9.000.000 | 9.000.000 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p086-t409 pages=86 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3488,10 +3236,8 @@ Consolidation des emplois
 | Total général |  | 95 | 95 |
 <!-- /tableau -->
 
-#### Tableau des emplois des opérateurs – année 2004
-
 <!-- tableau id=p086-t551 pages=86 -->
-Tableau des emplois des opérateurs – année 2004
+- **Titre** : Tableau des emplois des opérateurs – année 2004
 
 | Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT | A défaut : effectifs employés |
 | --- | --- | --- |
@@ -3504,7 +3250,6 @@ Tableau des emplois des opérateurs – année 2004
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 87 -->
 
 ### Présentation des principaux opérateurs
 
@@ -3538,7 +3283,9 @@ Créé en 1990, ce service téléphonique est placé sous l’autorité de la mi
 
 #### Budget prévisionnel 2006
 
-<!-- tableau id=p087-t668 pages=87 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p087-t668 pages=87 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2006
@@ -3550,20 +3297,18 @@ Budget prévisionnel 2006
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 88 -->
 
-<!-- tableau id=p088-t088 pages=88 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p088-t088 pages=88 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 3 543,1 | 1 072,8 | 63,6 | 4 679,5 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p088-t186 pages=88 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3602,11 +3347,12 @@ L’Etat est représenté par les ministères chargés : de la santé, des affai
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 89 -->
 
 #### Budget prévisionnel 2006
 
-<!-- tableau id=p089-t138 pages=89 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p089-t138 pages=89 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2006
@@ -3616,18 +3362,17 @@ Budget prévisionnel 2006
 | 516,0 | 100,0 (FCR) |  |  | 616,0 |
 <!-- /tableau -->
 
-<!-- tableau id=p089-t271 pages=89 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p089-t271 pages=89 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 4,7 | 602,7 | 8,6 | 616,0 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p089-t402 pages=89 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3652,7 +3397,6 @@ L’Etat est représenté par les ministères concernés par la lutte contre la 
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 90 -->
 
 #### Financements de l’État
 
@@ -3666,7 +3410,9 @@ L’Etat est représenté par les ministères concernés par la lutte contre la 
 
 #### Budget prévisionnel 2006
 
-<!-- tableau id=p090-t367 pages=90 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p090-t367 pages=90 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2006
@@ -3676,18 +3422,17 @@ Budget prévisionnel 2006
 | 3 353,9 | 110,0 (subv REITOX) |  | 15,0 | 3 478,9 |
 <!-- /tableau -->
 
-<!-- tableau id=p090-t498 pages=90 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p090-t498 pages=90 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 1 570,0 | 1 778,9 | 130,0 | 3 478,9 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p090-t630 pages=90 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3698,7 +3443,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 91 -->
 
 ##### Toxibase
 
@@ -3706,10 +3450,8 @@ L’association Toxibase a été crée en 1986 à la demande des pouvoirs public
 
 Au titre de l’action n° 01 du programme Drogue et toxicomanie, L’association Toxibase apporte les connaissances et les outils nécessaires au montage de projets dans le domaine de la lutte contre les drogues. Dans le cadre de la réorganisation territoriale de la MILDT, Toxibase devient le pilote technique de la fonction documentaire des CIRDD régionaux, sur la base d’un cahier des charges rédigé par la MILDT et dont la mise en œuvre lui a été confié. Toxibase est l’outil documentaire sur les 3 volets de la politique publique : prévention, respect de la loi, prise en charge sanitaire.
 
-#### Financements de l’État
-
 <!-- tableau id=p091-t330 pages=91 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 |  | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3720,7 +3462,9 @@ Financements de l’État
 
 #### Budget prévisionnel 2006
 
-<!-- tableau id=p091-t478 pages=91 unite="(en milliers  d’euros)" -->
+<!-- tableau id=p091-t478 pages=91 -->
+- **Unité** : (en milliers d’euros)
+
 Ressources de l’opérateur
 
 Budget prévisionnel 2006
@@ -3730,18 +3474,17 @@ Budget prévisionnel 2006
 | 442,0 |  |  | 33,0 (vente revues) | 475,0 |
 <!-- /tableau -->
 
-<!-- tableau id=p091-t577 pages=91 unite="(en milliers  d’euros)" -->
-Dépenses de l’opérateur
+<!-- tableau id=p091-t577 pages=91 -->
+- **Titre** : Dépenses de l’opérateur
+- **Unité** : (en milliers d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 318,0 | 157,0 |  | 475,0 |
 <!-- /tableau -->
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p091-t675 pages=91 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -3752,7 +3495,6 @@ Consolidation des emplois de l’opérateur
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 92 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3782,10 +3524,8 @@ prévention, de prise en charge et d’application de la loi
 
 Coopération internationale
 
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
-
 <!-- tableau id=p092-t522 pages=92 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -3804,7 +3544,6 @@ Présentation des crédits de paiement concourant à la mise en œuvre de la pol
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
-<!-- pied-page: 93 -->
 
 ##### Observations
 

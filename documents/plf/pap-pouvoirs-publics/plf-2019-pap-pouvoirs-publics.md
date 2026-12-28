@@ -179,10 +179,8 @@ Comme l’an dernier, le budget dont le détail vous est présenté ci-après es
 <!-- p. 13 -->
 <!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
-### Présentation du budget 2019
-
 <!-- tableau id=p013-t166 pages=13 -->
-Présentation du budget 2019
+- **Titre** : Présentation du budget 2019
 
 | DEPENSES | BUDGET 2018 › AE | CP | BUDGET 2019 › AE | CP | Part dans le budget › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -209,7 +207,7 @@ Présentation du budget 2019
 <!-- /tableau -->
 
 <!-- tableau id=p013-t540 pages=13 -->
-(1) hors dépenses calculées
+- **Titre** : (1) hors dépenses calculées
 
 | RECETTES | BUDGET 2018 | BUDGET 2019 |
 | --- | --- | --- |
@@ -235,7 +233,7 @@ Présentation du budget 2019
 ### DÉPENSES
 
 <!-- tableau id=p014-t176 pages=14 -->
-Les dépenses sont ventilées en quatre grandes catégories :
+- **Titre** : Les dépenses sont ventilées en quatre grandes catégories :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -456,7 +454,7 @@ Après une année 2018 qui devrait connaître une baisse sensible des dépenses 
 Le tableau ci-après donne les principaux postes du budget et leur évolution depuis 2017.
 
 <!-- tableau id=p022-t305 pages=22 -->
-Budget 2019 de l’Assemblée nationale (synthèse)
+- **Titre** : Budget 2019 de l’Assemblée nationale (synthèse)
 
 |  |  | Budget 2017 | Réalisé 2017 | Taux d’exécution | Budget 2018 (au 13 mars) | Budget 2019 | Variations 2019/2018 › en valeur absolue | Variations 2019/2018 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -482,9 +480,9 @@ Budget 2019 de l’Assemblée nationale (synthèse)
 | IV – Produits divers |  | 4 087 250 | 8 697 895 | 212,81 % | 3 907 840 | 3 179 800 | -728 040 | -18,63 % |
 | V – Prélèvement sur les disponibilités |  | 62 785 148 | 49 707 404 |  | 46 617 239 | 46 945 279 | 328 040 | 0,70 % |
 | DOTATION (III - IV - V) |  | 517 890 000 | 517 890 000 |  | 517 890 000 | 517 890 000 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2019 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
@@ -502,16 +500,16 @@ La dotation attendue de l’État étant reconduite à l’identique, la légèr
 L’Assemblée nationale ne fait pas de programmation budgétaire pluriannuelle. Le tableau et le graphique ci-après présentent l’évolution pluriannuelle des dépenses depuis 2012.
 
 <!-- tableau id=p023-t403 pages=23 -->
-Dépenses budgétaires de 2012 à 2019
+- **Titre** : Dépenses budgétaires de 2012 à 2019
 
 | (en M€) | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 budget au 13 mars | 2019 budget initial |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 520,1 | 518,3 | 505,3 | 508,0 | 506,2 | 544,1 | 539,5 | 540,8 |
 | Dépenses d’investissement | 21,6 | 12,3 | 14,1 | 17,2 | 18,0 | 32,2 | 28,9 | 27,3 |
 | Total | 541,7 | 530,6 | 519,4 | 525,2 | 524,3 | 576,3 | 568,4 | 568,0 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 Évolution des dépenses de l’Assemblée nationale depuis 2012
 
@@ -692,16 +690,16 @@ Les dépenses de fonctionnement du Sénat connaissent une baisse régulière dep
 L’exercice 2017 a été marqué par un effort d’investissement de grande ampleur : les dépenses d’investissement ont progressé de plus de 200 % avec 24,4 M€ contre 7,9 M€ en 2016. L’essentiel de cette évolution concerne les dépenses de construction (17,7 M€, +291 %) et celles consacrées aux installations techniques (3,8 M€, +147 %). Les principaux chantiers concernent la restructuration de l’immeuble de bureaux des sénateurs du 26/36 rue de Vaugirard, la construction d’un restaurant self-service au 36 rue de Vaugirard, la poursuite des travaux de restructuration de l’orangerie Auguste Comte, l’accessibilité et la sécurisation de l’hémicycle.
 
 <!-- tableau id=p029-t626 pages=29 -->
-Évolution des dépenses du Sénat depuis 2012
+- **Titre** : Évolution des dépenses du Sénat depuis 2012
 
 | (en M€) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 326,4 | 321,7 | 320,8 | 316,4 | 317,0 | 320,7 |
 | Dépenses d’investissement | 4,2 | 5,7 | 11,2 | 17,0 | 7,9 | 24,4 |
 | Total | 330,6 | 327,4 | 332,1 | 333,4 | 324,9 | 345,1 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2019 -->
@@ -738,7 +736,7 @@ Dans ce contexte, la dotation de l’État pour 2018, inchangée par rapport aux
 ### Le projet de budget pour 2019
 
 <!-- tableau id=p031-t294 pages=31 -->
-Crédits et exécution du budget du Sénat (ensemble des trois actions) 2017-2019
+- **Titre** : Crédits et exécution du budget du Sénat (ensemble des trois actions) 2017-2019
 
 |  | Budget 2017 | Exécuté 2017 | Taux d’exécution | Budget 2018 | Budget 2019 | Variation 2019/2018 › en valeur | Variation 2019/2018 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,9 +755,9 @@ Crédits et exécution du budget du Sénat (ensemble des trois actions) 2017-201
 | Produits | 10 320 600 | 13 086 805 | 126,80 % | 5 425 180 | 5 502 224 | 77 044 | 1,42 % |
 | Prélèvement sur les disponibilités | 29 299 464 | 8 450 764 | 28,84 % | 22 239 064 | 24 975 594 | 2 736 530 | 12,31 % |
 | Dotation du budget de l’État | 323 584 600 | 323 584 600 | 100,00 % | 323 584 600 | 323 584 600 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 Dans ce projet le total des dépenses (354,1 M€) progresse de 0,8 %.
 
@@ -1107,10 +1105,8 @@ Les dépenses de fonctionnement courant restent constantes.
 
 Les dépenses d’investissement correspondent en particulier à des investissements informatiques et à des travaux d’aménagement pour un montant de 1,450 M€ (1,703 M€ en 2018).
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2018 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p046-t401 pages=46 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2018 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2018 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |

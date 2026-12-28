@@ -154,10 +154,8 @@ Les actions de formation s'adressent à un large éventail de publics, la format
 
 <!-- p. 9 -->
 
-## Tableau 1. Dépense nationale par public bénéficiaire et financeur final en 2025 (p) (en Md€)
-
 <!-- tableau id=p009-t096 pages=9 -->
-Tableau 1. Dépense nationale par public bénéficiaire et financeur final en 2025 (p) (en Md€)
+- **Titre** : Tableau 1. Dépense nationale par public bénéficiaire et financeur final en 2025 (p) (en Md€)
 
 |  | Apprentis | Jeunes (hors apprentis) | Personnes en recherche d'emploi | Actifs occupés du privé | Formations sanitaires et sociales * | Ensemble hors fonctions publiques | Agents des Fonctions publiques | Ensemble | Répartition de l’ensemble (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,10 +195,8 @@ Les actions de régulation menées dans le champ de la formation professionnelle
 
 Les dépenses publiques représentent 61,5 % de l’ensemble de la dépense nationale. Hors fonction publique, elles étaient en hausse chaque année, de 2017 à 2024, sous l’effet notamment d’une augmentation des dépenses d’apprentissage, et du déploiement du CPF2. Elles diminuent en 2025, en grande partie suite à la baisse des aides à l’apprentissage et dans une moindre mesure, à la baisse des dépenses de formation pour les personnes en recherche d’emploi. Les dépenses des fonctions publiques pour leurs propres agents sont quant à elle stables (+0,2%) après plusieurs années de hausse.
 
-## Tableau 2. Dépense nationale pour la formation professionnelle continue et l’apprentissage par financeur final en 2024 et 2025 (p)
-
 <!-- tableau id=p010-t653 pages=10 -->
-Tableau 2. Dépense nationale pour la formation professionnelle continue et l’apprentissage par financeur final en 2024 et 2025 (p)
+- **Titre** : Tableau 2. Dépense nationale pour la formation professionnelle continue et l’apprentissage par financeur final en 2024 et 2025 (p)
 
 |  | Dépenses | Dépenses › 2024 › (en Md€) | Dépenses › 2025 (p) › (en Md€) | Evolution 2024/2025 | Evolution 2024/2025 › Taux › (en %) | Evolution 2024/2025 › Contribution › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -473,10 +469,8 @@ Ils contribuent également, directement ou via des opérateurs, au financement d
 
 En 2026, les engagements (AE) consacrés aux dispositifs retenus dans le périmètre de la formation professionnelle et de l’apprentissage s'établissent à 5,12 Md€ en LFI, contre 7,20 Md€ en 2025, soit une baisse de 29 %. Cette évolution est notamment portée par la baisse des engagements en faveur de l’alternance, de 5,45 Md€ à 4,16 Md€, et des structures participant à la formation professionnelle, de 1,17 Md€ à 637 M€.
 
-#### Tableau 2. Crédits Etat pour la formation professionnelle (dont dépenses fiscales)
-
 <!-- tableau id=p023-t215 pages=23 -->
-Tableau 2. Crédits Etat pour la formation professionnelle (dont dépenses fiscales)
+- **Titre** : Tableau 2. Crédits Etat pour la formation professionnelle (dont dépenses fiscales)
 
 |  |  |  | Exécution › 2025 › AE | Exécution › 2025 | Exécution › 2025 › CP | LFI 2026 | LFI 2026 › AE | LFI 2026 | LFI 2026 › CP | PLF 2027 | PLF 2027 › AE | PLF 2027 | PLF 2027 › CP |  | Variation › 2027/2026 › AE | Variation › 2027/2026 | Variation › 2027/2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -497,9 +491,9 @@ Tableau 2. Crédits Etat pour la formation professionnelle (dont dépenses fisca
 |  | France compétences |  | 850 |  | 850 |  | 472 |  | 472 |  | 0 |  | 0 |  | -472 |  | -472 |
 |  | AFPA |  | 311 |  | 311 |  | 124 |  | 124 |  | 181 |  | 181 |  | 57 |  | 57 |
 |  | Centre inffo |  | 4 |  | 4 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |  | 0 |
-<!-- /tableau -->
 
-Source : LFI 2026 (février) ; Budget rectificatif de France compétences (voté en avril 2026) Note : * hors FDC Lecture : les montants retracent les crédits budgétaires mobilisés par l’État sur les dispositifs concernés. Ils ne correspondent pas nécessairement à la dépense finale de formation, notamment lorsque les crédits sont transférés à un opérateur ou à un autre financeur. 2.2. Les financements versés aux opérateurs ou à d’autres financeurs
+- **Source** : LFI 2026 (février) ; Budget rectificatif de France compétences (voté en avril 2026) Note : * hors FDC Lecture : les montants retracent les crédits budgétaires mobilisés par l’État sur les dispositifs concernés. Ils ne correspondent pas nécessairement à la dépense finale de formation, notamment lorsque les crédits sont transférés à un opérateur ou à un autre financeur. 2.2. Les financements versés aux opérateurs ou à d’autres financeurs
+<!-- /tableau -->
 
 L’État peut transférer des crédits à des opérateurs ou à des partenaires auxquels il confie certaines missions.
 
@@ -528,10 +522,8 @@ Dans le champ de l’apprentissage, il s’agit notamment de l’exonération d�
 
 Ces dispositifs constituent un soutien financier public à l’apprentissage, mais ne correspondent pas directement au financement d’une action de formation.
 
-#### Tableau 3. Principales dépenses fiscales et sociales liées à l’apprentissage-données budgétaires
-
 <!-- tableau id=p024-t522 pages=24 -->
-Tableau 3. Principales dépenses fiscales et sociales liées à l’apprentissage-données budgétaires
+- **Titre** : Tableau 3. Principales dépenses fiscales et sociales liées à l’apprentissage-données budgétaires
 
 | M€ | 2025 | 2026 | 2027 (P) |
 | --- | --- | --- | --- |
@@ -567,10 +559,8 @@ Ces ressources financent principalement l'alternance, mais également le dévelo
 
 #### Contributions 2025 par catégorie d’effectifs d’entreprises
 
-## En M€
-
 <!-- tableau id=p026-t387 pages=26 -->
-En M€
+- **Titre** : En M€
 
 |  | - de 11 de 11 à 49 de 50 à 249 de 250 à 1999 2 000 et + Non répartis TOTAL | - de 11 de 11 à 49 de 50 à 249 de 250 à 1999 2 000 et + Non répartis TOTAL | - de 11 de 11 à 49 de 50 à 249 de 250 à 1999 2 000 et + Non répartis TOTAL | - de 11 de 11 à 49 de 50 à 249 de 250 à 1999 2 000 et + Non répartis TOTAL | - de 11 de 11 à 49 de 50 à 249 de 250 à 1999 2 000 et + Non répartis TOTAL | - de 11 de 11 à 49 de 50 à 249 de 250 à 1999 2 000 et + Non répartis TOTAL | - de 11 de 11 à 49 de 50 à 249 de 250 à 1999 2 000 et + Non répartis TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,7 +660,7 @@ L’établissement public est enfin chargé d'établir, diffuser et actualiser d
 #### Le budget de l’opérateur :
 
 <!-- tableau id=p031-t122 pages=31 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 (P) |
 | --- | --- | --- | --- | --- | --- |
@@ -712,9 +702,9 @@ en millions d'euros
 | Charges exceptionnelles | - 0 | 2 | - |  |  |
 | TOTAL EMPLOIS | 15 556 | 14 667 | 13 687 | 13 014 | 12 205 |
 | RESULTAT | - 546 | - 1 745 | - 622 | - 351 | 518 |
-<!-- /tableau -->
 
-Source : Comptes annuels de France Compétences de 2022 à 2025 et budget rectificatif d’avril 2026 pour 2026. NB : Les comptes de l’opérateur sont en engagements de dépenses. Le budget 2026 correspond au budget rectificatif voté par le conseil d’administration du 2 avril 2026. Il ne prend pas en compte la réfaction des dotations aux Régions opérée par l’arrêté ministériel du 28 mai 2026 ramenant les deux dotations respectivement de 90 à 22 millions d’euros et 44 à 11 millions d’euros.
+- **Source** : Comptes annuels de France Compétences de 2022 à 2025 et budget rectificatif d’avril 2026 pour 2026. NB : Les comptes de l’opérateur sont en engagements de dépenses. Le budget 2026 correspond au budget rectificatif voté par le conseil d’administration du 2 avril 2026. Il ne prend pas en compte la réfaction des dotations aux Régions opérée par l’arrêté ministériel du 28 mai 2026 ramenant les deux dotations respectivement de 90 à 22 millions d’euros et 44 à 11 millions d’euros.
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2027 Formation professionnelle 32 -->
@@ -724,7 +714,7 @@ La Péréquation interbranches (articles L. 6123-31 et R. 6123-33 du code du tra
 Couverture des dépenses par les contributions des entreprises et des non-salariés et par la subvention de l’Etat de 2022 à 2026 :
 
 <!-- tableau id=p032-t314 pages=32 -->
-2022 2023 2024 2025 2026 (P)
+- **Titre** : 2022 2023 2024 2025 2026 (P)
 
 |  |
 | --- |
@@ -823,10 +813,8 @@ S’agissant des moyens consacrés à la formation professionnelle des demandeur
 
 Dépenses liées aux dispositifs d’aides au développement des compétences de l’opérateur France Travail
 
-#### (en M€)
-
 <!-- tableau id=p036-t554 pages=36 -->
-(en M€)
+- **Titre** : (en M€)
 
 |  | 2024 (exécuté) | 2025 (exécuté) |
 | --- | --- | --- |
@@ -846,10 +834,8 @@ Dépenses liées aux dispositifs d’aides au développement des compétences de
 
 ### S’agissant de la performance de l’opérateur en matière de formation professionnelle :
 
-#### Dépenses Principaux indicateurs liés à la formation de l’opérateur
-
 <!-- tableau id=p037-t132 pages=37 -->
-Dépenses Principaux indicateurs liés à la formation de l’opérateur
+- **Titre** : Dépenses Principaux indicateurs liés à la formation de l’opérateur
 
 | Indicateur | Résultat à avril 2026 |
 | --- | --- |
@@ -859,10 +845,8 @@ Dépenses Principaux indicateurs liés à la formation de l’opérateur
 
 ### Source : tableau de pilotage RPE
 
-#### Ces indicateurs stratégiques sont ensuite déclinables en indicateurs d'éclairage
-
 <!-- tableau id=p037-t275 pages=37 -->
-Ces indicateurs stratégiques sont ensuite déclinables en indicateurs d'éclairage
+- **Titre** : Ces indicateurs stratégiques sont ensuite déclinables en indicateurs d'éclairage
 
 | Indicateur | Déclinaison | Résultats à avril 2026 |
 | --- | --- | --- |
@@ -902,10 +886,8 @@ L’Afpa met également en œuvre, au titre de ses missions de service public, d
 
 -Par convention avec l’Etat dans le cadre du PIC : « Prépa compétences », un bouquet de services permettant de faciliter l’accès des demandeurs d’emploi à la formation et à l’emploi, qui a accueilli 28 589 nouveaux bénéficiaires en 2025 ; - Par mandat de l’Etat dans le cadre des MNSP : « Déclic pour l’action », un bouquet d’ateliers à la carte destiné à remobiliser les 16-25 ans, à faciliter leur connaissance de l’écosystème de l’emploi et à participer à leur insertion vers la formation professionnelle ou l’emploi. 15 939 jeunes sont entrés dans le dispositif en 2025 dont 20 % de mineurs, 43 % de jeunes résidant en QPV et 27 % des jeunes déclarés en CEJ. - Par convention avec l’Etat dans le cadre du PIC : « la Promo 16-18 » un parcours adapté de 13 à 17 semaines qui consiste en un accompagnement et une immersion sur les plateaux techniques de l’Agence pour des jeunes orientés par les missions locales. 2 604 jeunes sont entrés dans le dispositif en 2025 dont 51% de jeunes résidant en QPV et 76% de jeunes sans diplôme. - L’Afpa, en partenariat avec l’ATIGIP, réalise des diagnostics socio-professionnels à l’entrée en détention. L’ATIGIP a décidé de généraliser l’expérimentation avec une convention annuelle et des cibles élargies.
 
-#### Figure 1. Indicateurs de résultats des dispositifs Prépa-compétences et Promo 16-18 en 2025
-
 <!-- tableau id=p038-t692 pages=38 -->
-Figure 1. Indicateurs de résultats des dispositifs Prépa-compétences et Promo 16-18 en 2025
+- **Titre** : Figure 1. Indicateurs de résultats des dispositifs Prépa-compétences et Promo 16-18 en 2025
 
 | Indicateurs de résultats 2025 | Prépa compétences | Promo 16-18 |
 | --- | --- | --- |
@@ -940,7 +922,7 @@ En qualité d’organisme de formation, l’Afpa dispense des formations ouverte
 Le nombre de demandeurs d’emploi entrés en formation a diminué de 25% en 2025, passant de 37 475 entrées en 2024 à 28 191 entrées en 2025. Le nombre de salariés entrés en formation a lui aussi diminué dans une moindre ampleur (-7%).
 
 <!-- tableau id=p039-t526 pages=39 -->
-Figure 2. Répartition du nombre de stagiaires (hors enseignement à distance) entrés en formation par profil
+- **Titre** : Figure 2. Répartition du nombre de stagiaires (hors enseignement à distance) entrés en formation par profil
 
 | Entrées stagiaires | 2023 | 2024 | 2025 | Var. 2024/2023 | Var. 2025/2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -948,9 +930,9 @@ Figure 2. Répartition du nombre de stagiaires (hors enseignement à distance) e
 | Salariés | 35 735 | 34 821 | 32 229 | -3% | -7% |
 | Autres | 423 | 470 | 382 | 11% | -19% |
 | Total | 85 988 | 72 766 | 60 802 | -7% | -15% |
-<!-- /tableau -->
 
-Source : Rapport de gestion 2025 – Afpa Après une baisse du poids des salariés en 2020 pendant la crise sanitaire, leur remontée à 53 % dans le total des entrées des personnes formées à l’Afpa en 2025 s’explique par une baisse continue des entrées des demandeurs d’emplois.
+- **Source** : Rapport de gestion 2025 – Afpa Après une baisse du poids des salariés en 2020 pendant la crise sanitaire, leur remontée à 53 % dans le total des entrées des personnes formées à l’Afpa en 2025 s’explique par une baisse continue des entrées des demandeurs d’emplois.
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2027 Formation professionnelle 40 -->
@@ -1048,10 +1030,8 @@ Champ d’intervention : L’EPIDE dispose d’un siège national et de vingt ce
 
 Public concerné : Les jeunes, âgés de 17 à 25 ans, sans diplôme, sans titre professionnel ou en voie de marginalisation sociale, ayant souscrit un contrat dit de « volontariat pour l’insertion ». Les jeunes accueillis à l’EPIDE se distinguent du public d’autres dispositifs d’accompagnement par leur grande vulnérabilité : lacunes dans les savoirs de base, situations personnelles complexes, grandes difficultés matérielles voire absence de logement et troubles psychosociaux.
 
-#### 4.3. Chiffres clés pour l’année 2025 (budget, montant des dotations, masse salariale dont ETPT)
-
 <!-- tableau id=p041-t672 pages=41 -->
-4.3. Chiffres clés pour l’année 2025 (budget, montant des dotations, masse salariale dont ETPT)
+- **Titre** : 4.3. Chiffres clés pour l’année 2025 (budget, montant des dotations, masse salariale dont ETPT)
 
 | Recettes totales | Dépenses totales | Masse salariale | ETPT |
 | --- | --- | --- | --- |
@@ -1073,10 +1053,8 @@ L’EPIDE a consommé 97% de son plafond d’emploi, soit 1 109 ETPT pour un pla
 
 -2 920 places ouvertes en moyenne, soit un taux d'occupation de 90%, en progression par rapport à 2024 (89,01%) et à 2021 (62%). - 3 708 volontaires intégrés en 2025 contre 3 674 en 2024 - Durée moyenne de parcours : 8,5 mois.
 
-#### Résultats de sortie 2025 (volontaires sortis dans l'année, hors rétractations) :
-
 <!-- tableau id=p042-t314 pages=42 -->
-Résultats de sortie 2025 (volontaires sortis dans l'année, hors rétractations) :
+- **Titre** : Résultats de sortie 2025 (volontaires sortis dans l'année, hors rétractations) :
 
 |  | Résultats 2024 | Résultats 2025 |
 | --- | --- | --- |
@@ -1091,10 +1069,8 @@ Le taux de sortie en formation recule en 2025 (18,02 % contre 19,6 % en 2024), e
 
 Le taux de sorties anticipées poursuit par ailleurs sa baisse, à 30,14 % en 2025 contre 31,7 % en 2024, confirmant la trajectoire visée par le COP (cible 2026 : 28 %).
 
-#### Profil des publics en 2025 :
-
 <!-- tableau id=p042-t612 pages=42 -->
-Profil des publics en 2025 :
+- **Titre** : Profil des publics en 2025 :
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1175,10 +1151,8 @@ Champ d’intervention : 58 E2C (152 sites-écoles) sont implantées dans 12 ré
 
 Public concerné : jeunes de 16 à 25 ans dépourvus de qualification professionnelle ou de diplômes et aux jeunes diplômés de niveau 4 (équivalant au baccalauréat), dépourvus d’expérience professionnelle ou d’expérience professionnelle probante et présentant un risque de non-accès à l’emploi.
 
-#### Chiffres clés pour l’année 2024 (dernières données disponibles)
-
 <!-- tableau id=p045-t505 pages=45 -->
-Chiffres clés pour l’année 2024 (dernières données disponibles)
+- **Titre** : Chiffres clés pour l’année 2024 (dernières données disponibles)
 
 | Recettes totales | Dépenses totales | Masse salariale | ETPT | Coût par jeune accueilli |
 | --- | --- | --- | --- | --- |
@@ -1225,10 +1199,8 @@ Le taux de sorties en formation recule légèrement en 2025 (24%, contre 26% en 
 
 Le taux de sorties sans solution progresse en parallèle (30% en 2025, contre 29% en 2024).
 
-#### Profil des publics en 2025 :
-
 <!-- tableau id=p046-t574 pages=46 -->
-Profil des publics en 2025 :
+- **Titre** : Profil des publics en 2025 :
 
 |  |  |  |
 | --- | --- | --- |
@@ -1340,10 +1312,8 @@ Associations paritaires, les OPCO sont gouvernés à parité par les organisatio
 
 Les 11 OPCO sont constitués selon un périmètre d’entreprises adhérentes respectant un champ d’activités économiques cohérent et distinct. Les onze OPCO couvrent 18 673 722 salariés et 2 325 308 établissements en 2025, soit 5 838 établissements de plus qu'en 2024 (+0,25 %), mais 39 179 salariés de moins (-0,21 %).
 
-#### Figure 1. Périmètre sectoriel et couvertures des 11 opérateurs de compétences
-
 <!-- tableau id=p050-t228 pages=50 -->
-Figure 1. Périmètre sectoriel et couvertures des 11 opérateurs de compétences
+- **Titre** : Figure 1. Périmètre sectoriel et couvertures des 11 opérateurs de compétences
 
 | OPCO | Périmètre sectoriel | Branches | Établissements couverts | Salariés couverts |
 | --- | --- | --- | --- | --- |
@@ -1359,9 +1329,9 @@ Figure 1. Périmètre sectoriel et couvertures des 11 opérateurs de compétence
 | OPCO Santé | Secteur privé de la santé, du social et du médico-social | 3 | 38 207 | 947 163 |
 | Uniformation | Cohésion sociale | 16 | 61 786 | 834 198 |
 | TOTAL |  |  | 2 325 308 | 18 673 722 |
-<!-- /tableau -->
 
-Source : états statistiques et financiers des OPCO (Processus 2.1), données 2025. Champ : ensemble des 11 OPCO Deux OPCO cumulent par ailleurs des fonctions au titre des publics non-salariés (cf. fiche FAF de non-salariés) :
+- **Source** : états statistiques et financiers des OPCO (Processus 2.1), données 2025. Champ : ensemble des 11 OPCO Deux OPCO cumulent par ailleurs des fonctions au titre des publics non-salariés (cf. fiche FAF de non-salariés) :
+<!-- /tableau -->
 
 -L’Afdas gère, en sa qualité d'OPCO, le fonds spécifique des artistes auteurs, créé sous l'initiative conjointe du ministère du travail et du ministre de la Culture et alimenté par les contributions spécifiques des artistes auteurs et des diffuseurs ; - Ocapiat, gère le fonds d’assurance formation (FAF) des dirigeants et indépendants du secteur de la pêche et des cultures marines. L’OPCO EP héberge l’Association Paritaire Nationale d'Information et d'Innovation (APNI) pour la gestion des fonds issus de la contribution spécifique des particuliers employeurs pour la formation de leurs salariés.
 
@@ -1397,9 +1367,9 @@ o Des frais annexes (frais d’hébergement, de restauration, de premier équipe
 | OPCO Santé | 188,93 | 170,56 | 14,56 | 165,72 | 2,14 | 2,48 | — | — |
 | Uniformation | 194,16 | 175,12 | 17,31 | 176,25 | 3,69 | 0,16 | 0,76 | 0,47 |
 | TOTAL | 8 539,78 | 7 946,14 | 417,36 | 7 508,79 | 223,79 | 14,77 | 47,98 | 81,46 |
-<!-- /tableau -->
 
-Source : états statistiques et financiers des OPCO (Processus 4), données 2025. Champ : ensemble des 11 OPCO Les charges de formation au titre de l’alternance s’établissent à 7,95 Md€ en 2025, en baisse de 8,1 % par rapport à 2024 (8,64 Md€), une évolution qui s’explique notamment par la contraction des volumes de contrats d’apprentissage sur la période.
+- **Source** : états statistiques et financiers des OPCO (Processus 4), données 2025. Champ : ensemble des 11 OPCO Les charges de formation au titre de l’alternance s’établissent à 7,95 Md€ en 2025, en baisse de 8,1 % par rapport à 2024 (8,64 Md€), une évolution qui s’explique notamment par la contraction des volumes de contrats d’apprentissage sur la période.
+<!-- /tableau -->
 
 [^9]: 9 Montants bruts, avant écriture négative en « autres charges de formation », prise en compte dans le total des charges de formation : −354,08 M€ pour OPCO EP, −31,26 M€ pour OPCO Santé et −30,68 M€ pour Uniformation.
 
@@ -1429,9 +1399,9 @@ En sus de l’apprentissage, les OPCO financent des actions de formation des sal
 | OPCO Santé | 9,19 | 11,68 | 122,95 | 108,31 | 232,75 | 208,70 |
 | Uniformation | 18,99 | 18,88 | 191,85 | 186,55 | 20,64 | 19,39 |
 | TOTAL | 577,26 | 630,32 | 815,68 | 719,42 | 962,56 | 898,88 |
-<!-- /tableau -->
 
-Source : états statistiques et financiers des OPCO (Processus 4), données 2025. Champ : ensemble des 11 OPCO Les ressources du plan de développement des compétences des entreprises de moins de 50 salariés (PDC-50) demeurent stables, la dotation versée par France compétences en 2025 étant identique à celle de 2024. Les produits de formation s'établissent à 577,26 M€ en 2025, contre 587,6 M€ en 2024 (-1,8 %). Les charges de formation progressent marginalement de 1,5% (620,8 M€ en 2024 contre 630,32 M€ en 2025).
+- **Source** : états statistiques et financiers des OPCO (Processus 4), données 2025. Champ : ensemble des 11 OPCO Les ressources du plan de développement des compétences des entreprises de moins de 50 salariés (PDC-50) demeurent stables, la dotation versée par France compétences en 2025 étant identique à celle de 2024. Les produits de formation s'établissent à 577,26 M€ en 2025, contre 587,6 M€ en 2024 (-1,8 %). Les charges de formation progressent marginalement de 1,5% (620,8 M€ en 2024 contre 630,32 M€ en 2025).
+<!-- /tableau -->
 
 [^10]: 10 L’Afdas enregistre, en plus du plan de développement des compétences des entreprises de moins de 50 salariés, 69,1 M€ de produits de formation et 100,9 M€ de charges de formation au titre du plan de développement des compétences des intermittents.
 
@@ -1490,10 +1460,8 @@ Par ailleurs, les OPCO concluent avec l'Etat des engagements de développement d
 
 En 2025, le nombre de conventions EDEC ayant fait l’objet d’un versement (crédits de paiement) par l’Etat aux onze OPCO, au niveau national et territorial, s’établit à 81. Le montant total des crédits de paiement versés par l’Etat aux OPCO s’est élevé à 4 115 327 €.
 
-#### Crédits de paiement versés en 2025 par l’Etat au titre des EDEC nationaux et territoriaux, par OPCO
-
 <!-- tableau id=p055-t532 pages=55 -->
-Crédits de paiement versés en 2025 par l’Etat au titre des EDEC nationaux et territoriaux, par OPCO
+- **Titre** : Crédits de paiement versés en 2025 par l’Etat au titre des EDEC nationaux et territoriaux, par OPCO
 
 | OPCO | Crédits de paiements versés en 2025 | % du total |
 | --- | --- | --- |
@@ -1568,9 +1536,9 @@ Leurs dépenses de fonctionnement sont plafonnées dans le cadre des conventions
 | OPCO Santé | 1,12 | 27,79 | 28,91 | 16,22 |
 | Uniformation | 1,60 | 19,05 | 20,65 | 14,74 |
 | TOTAL | 39,50 | 607,94 | 647,41 | 373,21 |
-<!-- /tableau -->
 
-Source : états statistiques et financiers des OPCO (Processus 4), données 2025. Champ : ensemble des 11 OPCO Les dépenses de fonctionnement sur les sections financières légales du plan de développement des entreprises de moins de 50 salariés et de l’alternance sont en hausse entre 2024 et 2025, passant de
+- **Source** : états statistiques et financiers des OPCO (Processus 4), données 2025. Champ : ensemble des 11 OPCO Les dépenses de fonctionnement sur les sections financières légales du plan de développement des entreprises de moins de 50 salariés et de l’alternance sont en hausse entre 2024 et 2025, passant de
+<!-- /tableau -->
 
 [^13]: 13 L’Afdas enregistre, en plus des dépenses de fonctionnement au titre du plan de développement des compétences des entreprises moins de 50 salariés, 5,0 M€ de dépenses de fonctionnement au titre du plan de développement des compétences des intermittents.
 
@@ -1687,7 +1655,7 @@ Le rôle des FAF s’inscrit dans l’objectif général de sécurisation des pa
 En assurant l’affectation et la gestion de contributions légales dédiées, les FAF constituent un outil de solidarisation des moyens financiers au profit de publics professionnels souvent confrontés à des contraintes spécifiques d’accès à la formation (manque de temps, perte de chiffre d’affaires, éloignement de l’offre, petite taille des structures). Leur action participe ainsi à l’égalité d’accès à la formation professionnelle, principe structurant de la politique publique du secteur.
 
 <!-- tableau id=p063-t275 pages=63 -->
-Champ d’intervention : national. Chaque FAF est compétent pour un champ professionnel donné.
+- **Titre** : Champ d’intervention : national. Chaque FAF est compétent pour un champ professionnel donné.
 
 |  | Fonds |  | Professions principales |
 | --- | --- | --- | --- |
@@ -1711,7 +1679,7 @@ Légende :
 - CPF : à hauteur de 11 % de la contribution - Conseil en Evolution Professionnelle (CEP) : à hauteur de 1 % de la contribution - FAF : à hauteur de 88 % de la contribution
 
 <!-- tableau id=p064-t434 pages=64 -->
-9.3. Chiffres clés pour l’année 2025 des travailleurs non-salariés (budget, montant des dotations, masse salariale dont ETPT)
+- **Titre** : 9.3. Chiffres clés pour l’année 2025 des travailleurs non-salariés (budget, montant des dotations, masse salariale dont ETPT)
 
 |  | Montant des contributions 2025 | Frais de Gestion, d’Information, d’Etudes et de Recherche (FGIER) | Masse salariale au sein des FGIER | ETPT |
 | --- | --- | --- | --- | --- |
@@ -1841,10 +1809,8 @@ Chaque année, les organismes de formation sont soumis à l’obligation d’adr
 
 En 2025, 98 % des organismes de formation relèvent du secteur privé et se répartissent entre organismes individuels19 (49 %), organismes à but lucratif (40,9 %) ou non lucratif (8,9 %). Alors qu’ils ne représentent que 1,4 % des organismes de formation, les organismes publics et parapublics réalisent 19 % du chiffre d’affaires global.
 
-#### Tableau 1. Effectif et chiffre d’affaires des organismes de formation en 2024 et 2025
-
 <!-- tableau id=p069-t693 pages=69 -->
-Tableau 1. Effectif et chiffre d’affaires des organismes de formation en 2024 et 2025
+- **Titre** : Tableau 1. Effectif et chiffre d’affaires des organismes de formation en 2024 et 2025
 
 | Effectif | Chiffre d'Affaires |
 | --- | --- |
@@ -1877,10 +1843,8 @@ Tableau 1. Effectif et chiffre d’affaires des organismes de formation en 2024 
 
 En 2025, 32,1 millions entrées en formation sont déclarées dans les BPF. 65 % de ces entrées ont été réalisées par des entreprises du secteur privé à but lucratif, 19% du secteur privé à but non lucratif, 11% pour le secteur public et 5% sont des particuliers ou indépendants (tableau 2).
 
-#### Tableau 2. Entrées en formation en 2022,2023, 2024, hors apprentissage
-
 <!-- tableau id=p070-t562 pages=70-71 -->
-Tableau 2. Entrées en formation en 2022,2023, 2024, hors apprentissage
+- **Titre** : Tableau 2. Entrées en formation en 2022,2023, 2024, hors apprentissage
 
 | Année | Formations › 2023 | Formations › 2024 | Formations › 2025 (p) | Evolution 2024-2025 du nombre de formations (en %) (p) |
 | --- | --- | --- | --- | --- |
@@ -1905,7 +1869,7 @@ Tableau 2. Entrées en formation en 2022,2023, 2024, hors apprentissage
 Six formations certifiantes sur dix dispensées par des organismes de formation visent un diplôme ou titre professionnel inscrit au répertoire national des qualifications professionnelles (RNCP) ; cette part est très hétérogène selon le type d’organisme de formation (48 % pour le privé à but lucratif contre 83 % pour le public). Le niveau de ces formations varie selon le secteur de l’organisme de formation : les organismes du public ou du parapublic dispensent très peu de formations de niveau 1 ou sans niveau (tableau 3).
 
 <!-- tableau id=p071-t520 pages=71-72 -->
-Tableau 3. Les entrées en formation certifiantes selon la certification préparée en 2025*, y compris apprentissage
+- **Titre** : Tableau 3. Les entrées en formation certifiantes selon la certification préparée en 2025*, y compris apprentissage
 
 | Formations visant… | Formations dispensées par un organisme de formation… (en milliers) › Individuels › Au plus un salarié et/ou un formate ur | Formations dispensées par un organisme de formation… (en milliers) › Individuels › Plus d'un salarié ou un format eur | Formations dispensées par un organisme de formation… (en milliers) › Individuels › Ense mble | Formations dispensées par un organisme de formation… (en milliers) › Privé à but lucratif › Au plus un salarié et/ou un formate ur | Formations dispensées par un organisme de formation… (en milliers) › Privé à but lucratif › Plus d'un salarié ou un format eur | Formations dispensées par un organisme de formation… (en milliers) › Privé à but lucratif › Ense mble | Formations dispensées par un organisme de formation… (en milliers) › Privé à but non lucratif | Formations dispensées par un organisme de formation… (en milliers) › Public et parapu blic | Formations dispensées par un organisme de formation… (en milliers) › Ensem ble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2290,16 +2254,14 @@ A fin 2025, tous dispositifs confondus et en cumul depuis le début de la progra
 | 2.a 2.f 3.g 9- FTJ* Total général | 3 770 990,95 € 1 175 178,47 € 20 372 521,35 € 68 399 100,00 € 93 717 790,77 € | 7 415 976,59 € 5 600 542,43 € 20 247 150,93 € 27 127 200,00 € 60 390 869,95 € | 10 912 829,88 € 4 624 603,23 € 134 376 932,69 € 42 299 932,00 € 192 214 297,80 € | 22 099 797,42 € 11 400 324,13 € 174 996 604,97 € 137 826 232,00 € 346 322 958,52 € |
 <!-- /tableau -->
 
-#### Montants consommés à fin 202522 – données à juin 2026
-
 <!-- tableau id=p085-t286 pages=85 -->
-Montants consommés à fin 202522 – données à juin 2026
+- **Titre** : Montants consommés à fin 202522 – données à juin 2026
 
 | Montant UE consommé | 2023 - € - € - € - € - € | 2024 940 702,23 € 2 42 361,70 € 3 107 762,29 € - € 4 290 826,22 € | 2025 3 536 141,35 € 2 863 545,67 € 16 463 791,56 € 445 810,91 € 23 309 289,49 € | Total général 3 971 302,87 € 3 016 130,73 € 19 571 553,85 € 445 810,91 € 27 004 798,36 € |
 | --- | --- | --- | --- | --- |
 | 2.a 2.f 3.g 9- FTJ* Total général |  |  |  |  |
 
-* Compte tenu  des conditions restrictives de financement prévues en début de programmation, les premiers conventionnements sur le FTJ sont intervenus en 2024 pour des engagements à compter de 2023. 2. Les Régions
+- **Note** : * Compte tenu des conditions restrictives de financement prévues en début de programmation, les premiers conventionnements sur le FTJ sont intervenus en 2024 pour des engagements à compter de 2023. 2. Les Régions
 <!-- /tableau -->
 
 #### 2.1. Les dépenses des Régions pour la formation professionnelle et l’apprentissage
@@ -2322,7 +2284,7 @@ Les dépenses d’apprentissage des Régions diminuent de 4,7 % par rapport à l
 Enfin, les dépenses consacrées aux formations sanitaires et sociales, qui couvrent à la fois des formations initiales et continues24, se stabilisent en 2025 à 1,5 Md€, une hausse de 1,0% par rapport à 2024. Leur part représente 37,1 % des dépenses des Régions pour la formation professionnelle et l’apprentissage.
 
 <!-- tableau id=p086-t229 pages=86 -->
-Tableau 1. Dépenses de l’ensemble des régions pour la formation professionnelle et l’apprentissage en 2024 (d) et 2025 (p)
+- **Titre** : Tableau 1. Dépenses de l’ensemble des régions pour la formation professionnelle et l’apprentissage en 2024 (d) et 2025 (p)
 
 |  | 2024 (d) | 2024 (d) › Montant › (en M€) | 2024 (d) › Structure › (en %) | 2025 (p) | 2025 (p) › Montant › (en M€) | 2025 (p) › Structure › (en %) | Évolution entre 2024 et 2025 (en%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2332,14 +2294,14 @@ Tableau 1. Dépenses de l’ensemble des régions pour la formation professionne
 | Formations sanitaires et sociales |  | 1 501,8 | 35% |  | 1 517,5 | 37,1% | 1,0% |
 | Dépenses non ventilables |  | 63,4 | 1,5% |  | 46,1 | 1,1% | -27,3% |
 | Ensemble |  | 4 293,2 | 100% |  | 4 086,5 | 100% | -4,8% |
-<!-- /tableau -->
 
-Note : Les règles de répartition des dépenses entre les catégories peuvent différer selon les Régions. * frais pédagogiques et de gestion, achats de biens non durables. ** personnes en recherche d’emploi. (d) : données définitives. (p) : données provisoires, susceptibles d’être révisées l’année prochaine. Source : Comptes administratifs des Régions ; traitement Dares. Champ : France hors Mayotte.
+- **Note** : Les règles de répartition des dépenses entre les catégories peuvent différer selon les Régions. * frais pédagogiques et de gestion, achats de biens non durables. ** personnes en recherche d’emploi. (d) : données définitives. (p) : données provisoires, susceptibles d’être révisées l’année prochaine. Source : Comptes administratifs des Régions ; traitement Dares. Champ : France hors Mayotte.
+<!-- /tableau -->
 
 Les dépenses des conseils régionaux pour la formation professionnelle varient d’une Région à l’autre (tableau 2). Elles diminuent fortement en Île-de-France en 2025 (-19,3 %) puis en Grand-Est et Centre Val de Loire (respectivement -7,9 % et -7,6 %). A l’inverse, ces dépenses sont en hausse pour la Martinique (+19,2 %), la Nouvelle-Aquitaine (+8,2 %) ou encore les Hauts de France (+4,9 %).
 
 <!-- tableau id=p086-t576 pages=86-87 -->
-Tableau 2. Montant des dépenses de chaque région pour la formation professionnelle et l’apprentissage en 2025 (en M€)
+- **Titre** : Tableau 2. Montant des dépenses de chaque région pour la formation professionnelle et l’apprentissage en 2025 (en M€)
 
 | Région | Formation professionnel le continue | Apprentissag e | Dont Investisse-ment | Formatio ns sanitaires et sociales | Non ventilable | Ensemble | Evolution entre 2024 et 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2381,10 +2343,8 @@ Note : les données 2025 sont provisoires. Les règles de répartition des dépe
 
 Les dépenses allouées à la formation professionnelle continue se décomposent en dépenses de fonctionnement25 (1 477 M€, soit 65 % du total, tableau 3), dépenses de rémunération des stagiaires26 (781,3 M€, soit 34,4 % du total) et dépenses d’investissement27 (13,4 M€, soit 0,6 %). Les dépenses de fonctionnement baissent de 9,6 % et les dépenses de rémunération baissent de 2,9 % entre 2024 et 2025. Les dépenses d’investissement chutent quant à elles de 47,7 %.
 
-#### Tableau 3. Dépenses des régions en faveur de la formation professionnelle continue en 2025 (en M€)
-
 <!-- tableau id=p087-t509 pages=87-88 -->
-Tableau 3. Dépenses des régions en faveur de la formation professionnelle continue en 2025 (en M€)
+- **Titre** : Tableau 3. Dépenses des régions en faveur de la formation professionnelle continue en 2025 (en M€)
 
 | Région | Fonctionnement* › Total | Fonctionnement* › En faveur des PRE ** | Fonctionnement* › Dont délégatio ns à France Travail*** | Fonctionnement* › En faveur des actifs occupés | Fonctionnement* › Autres dépense s **** | Rémuné ration des stagiaire s | Investi sseme nt ***** | Ensembl e de la formati on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2467,16 +2427,14 @@ En 2025, les dépenses de fonctionnement des Régions en faveur des personnes en
 | + |  | 40,1 |  | 59,4 | 20,9 | 19,7 | 100 |
 | + |  | 19,0 |  | 33,5 | 28,8 | 37,7 | 100 |
 |  | Ensemble | 1 306,1 |  | 65,9 | 27,4 | 6,7 | 100 |
-<!-- /tableau -->
 
-Note : les données 2025 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les Régions. * La Corse ne ventile pas ses dépenses de fonctionnement par type de formation. Elle alloue l’intégralité de ses dépenses à la catégorie « formation d’insertion sociale et professionnelle ». Source : Comptes administratifs des Régions ; traitement Dares. Champ : France hors Mayotte. 2.3. Les dépenses des Régions pour les formations sanitaires et sociales
+- **Note** : les données 2025 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les Régions. * La Corse ne ventile pas ses dépenses de fonctionnement par type de formation. Elle alloue l’intégralité de ses dépenses à la catégorie « formation d’insertion sociale et professionnelle ». Source : Comptes administratifs des Régions ; traitement Dares. Champ : France hors Mayotte. 2.3. Les dépenses des Régions pour les formations sanitaires et sociales
+<!-- /tableau -->
 
 En 2025, les dépenses des Régions en faveur des formations sanitaires et sociales (qui comprennent de la formation initiale et de la formation continue) progressent légèrement de 1 % par rapport à l’année précédente (tableau 5). Elles s’élèvent à 1,5 Md€ et sont majoritairement constituées de dépenses de fonctionnement (1,2 Md€, soit 78,8 % du total sur l’ensemble des Régions). Les dépenses de rémunération, qui comprennent notamment les bourses, représentent 0,2 Md€, soit 15,5 % du total.
 
-#### Tableau 5. Dépenses des régions en faveur des formations sanitaires et sociales en 2025 (en M€)
-
 <!-- tableau id=p089-t686 pages=89-90 -->
-Tableau 5. Dépenses des régions en faveur des formations sanitaires et sociales en 2025 (en M€)
+- **Titre** : Tableau 5. Dépenses des régions en faveur des formations sanitaires et sociales en 2025 (en M€)
 
 | Région | Dépenses de fonctionnement | Dépenses de rémunération (dont bourses) | Dépenses d'investissement | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -2548,7 +2506,7 @@ D’après l’Enquête Formation Employeur – annuelle (EFE-a), en 2025, les d
 Les dépenses brutes sont en légère hausse sur un an (+3 %), en raison de l’accroissement des dépenses intermédiées (+7 %). Cette tendance s’explique en partie par la croissance de la masse salariale32 (+4 %) (Tableau 3). Elle résulte également d’une augmentation des dépenses intermédiées rapportées à la masse salariale (+3 %), tirée par les versements conventionnels et volontaires.
 
 <!-- tableau id=p092-t241 pages=92 -->
-Tableau 1. Dépenses au titre de la formation professionnelle des entreprises et associations du secteur privé en 2023, 2024 et 2025 (p)
+- **Titre** : Tableau 1. Dépenses au titre de la formation professionnelle des entreprises et associations du secteur privé en 2023, 2024 et 2025 (p)
 
 | En milliards d’euros (% pour le taux de remboursement) | 2023 | 2024 | 2025 (p) | Taux d’évolution 2024-2025 |
 | --- | --- | --- | --- | --- |
@@ -2573,10 +2531,8 @@ Par ailleurs, en 2025, les employeurs ont reçu 1,2 Md€ de remboursements de l
 <!-- p. 93 -->
 <!-- entete-page: PLF 2027 Formation professionnelle 93 -->
 
-#### Tableau 2. Dépenses au titre de la formation professionnelle selon la taille de la structure en 2025 (p)
-
 <!-- tableau id=p093-t112 pages=93 -->
-Tableau 2. Dépenses au titre de la formation professionnelle selon la taille de la structure en 2025 (p)
+- **Titre** : Tableau 2. Dépenses au titre de la formation professionnelle selon la taille de la structure en 2025 (p)
 
 | En milliards d’euros (% pour le taux de remboursement) | Moins de 11 salariés | De 11 à 49 salariés | De 50 à 299 salariés | De 300 à 999 salariés | 1000 salariés ou plus | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2595,7 +2551,7 @@ Tableau 2. Dépenses au titre de la formation professionnelle selon la taille de
 Le taux de participation financière des entreprises et associations à la formation professionnelle rapporte les dépenses nettes au titre de la formation à la masse salariale brute. Il s’élève à 3,7 % en 2025 (Tableau 3).
 
 <!-- tableau id=p093-t510 pages=93 -->
-Tableau 3. Dépenses au titre de la formation professionnelle rapportées à la masse salariale en 2023, 2024 et 2025 (p)
+- **Titre** : Tableau 3. Dépenses au titre de la formation professionnelle rapportées à la masse salariale en 2023, 2024 et 2025 (p)
 
 |  | 2023 | 2024 | 2025 (p) | Taux d’évolution 2024-2025 |
 | --- | --- | --- | --- | --- |
@@ -2618,10 +2574,8 @@ Le taux de participation financière varie également selon le secteur d’activ
 
 L’enquête EFE-permet d’estimer à près de 9 millions, le nombre de salariés des entreprises et associations du secteur privé qui ont suivi au moins un cours ou stage de formation professionnelle continue au cours de l’année 2025. Cela représente 43 % des salariés du privé (Tableau 4), une part stable par rapport à 2024. En 2025, la durée moyenne de formation en cours et stages s’élève à 29 heures par salarié formé. Rapporté à l’ensemble des salariés, formés ou non, le volume de formation en cours et stages représente en moyenne 12,5 heures sur l’année.
 
-#### Tableau 4. Accès des salariés du privé à la formation professionnelle
-
 <!-- tableau id=p094-t369 pages=94 -->
-Tableau 4. Accès des salariés du privé à la formation professionnelle
+- **Titre** : Tableau 4. Accès des salariés du privé à la formation professionnelle
 
 |  | 2023 | 2024 | 2025 (p) |
 | --- | --- | --- | --- |
@@ -2635,7 +2589,7 @@ Tableau 4. Accès des salariés du privé à la formation professionnelle
 Les petites structures tendent à former moins mais à proposer des formations plus longues : 44 heures par salarié formé chez les employeurs de moins de 11 salariés contre 29 heures dans l’ensemble.
 
 <!-- tableau id=p094-t704 pages=94-95 -->
-Tableau 5. Accès des salariés du privé à la formation professionnelle, selon la taille de la structure en 2025 (p)
+- **Titre** : Tableau 5. Accès des salariés du privé à la formation professionnelle, selon la taille de la structure en 2025 (p)
 
 |  | Taux d'accès annuel à la formation* (en %) | Nombre moyen d'heures de formation dans l'année par salarié formé (en heures/an) | Nombre moyen d'heures de formation dans l'année par salarié (en heures/an) |
 | --- | --- | --- | --- |
@@ -2652,10 +2606,8 @@ Tableau 5. Accès des salariés du privé à la formation professionnelle, selon
 
 (p) données provisoires. * Il s’agit de la formation professionnelle sous la forme de cours ou stages. Source : Céreq-Dares-France compétences, Enquête Formation Employeur – annuelle (EFE-a) 2025 ; traitements Dares. Champ : entreprises et associations du secteur privé, France métropolitaine et DROM. Lecture : en 2025, parmi les structures de moins de 11 salariés, 17,9 % des salariés ont été formés dans l’année. Par ailleurs, la proportion de salariés formés varie nettement selon le secteur d’activité (tableau 6). La taille moyenne des structures dans chaque secteur, le degré de qualification de l’emploi ou encore le poids des formations obligatoires peuvent expliquer ces écarts. L’industrie connaît un taux d’accès à la formation professionnelle important, plus de la moitié de ses salariés bénéficient d’une formation. Le secteur de la construction forme plus d’un quart de ses salariés, tandis que le taux d’accès dans le tertiaire atteint 42 % des effectifs. Dans le tertiaire, le taux varie toutefois selon les activités exercées, passant de 18 % dans l’hébergement et la restauration, secteur composé de nombreuses petites entreprises, à 79 % dans les activités financières et d’assurance, caractérisées par une forte part de cadres.
 
-#### Tableau 6. Accès des salariés à la formation professionnelle selon le secteur d’activité en 2025 (p)
-
 <!-- tableau id=p095-t413 pages=95 -->
-Tableau 6. Accès des salariés à la formation professionnelle selon le secteur d’activité en 2025 (p)
+- **Titre** : Tableau 6. Accès des salariés à la formation professionnelle selon le secteur d’activité en 2025 (p)
 
 | Agriculture | Taux d'accès annuel à la formation* (en %) ns | Nombre moyen d'heures de formation dans l’année par salarié formé (en heures / an) ns | Nombre moyen d'heures de formation dans l'année par salarié (en heures/an) ns |
 | --- | --- | --- | --- |
@@ -2737,10 +2689,8 @@ En 2024, 6,8 millions de jours de formation professionnelle ont été dispensés
 
 Chaque agent a suivi en moyenne 4,1 jours de formation durant l’année 2024, se répartissant en 1,9 jours de formation statutaire et 2,2 jours de formation non statutaire.
 
-#### Figure 1 : Effectifs en formation et nombre de jours de formation par ministère en 2024
-
 <!-- tableau id=p098-t358 pages=98 -->
-Figure 1 : Effectifs en formation et nombre de jours de formation par ministère en 2024
+- **Titre** : Figure 1 : Effectifs en formation et nombre de jours de formation par ministère en 2024
 
 | Ministère | Formation statutaire › Effectifs en formation | Formation statutaire › Nombre de jours | Formation statutaire › Nombre moyen de jours par agent(1) | Formation non statutaire › Effectifs en formation | Formation non statutaire › Nombre de jours | Formation non statutaire › Nombre moyen de jours par agent(1) | Ensemble › Effectifs en formation | Ensemble › Nombre de jours | Ensemble › Nombre moyen de jours par agent(1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2757,9 +2707,9 @@ Figure 1 : Effectifs en formation et nombre de jours de formation par ministère
 | Ensemble, hors Éducation nationale | 483 300 | 2 888 100 | 5,5 | 1 116 800 | 1 750 100 | 3,3 | 1 600 100 | 4 638 200 | 8,8 |
 | Ensemble, y compris Éducation nationale2 | 645 900 | 3 109 500 | 1,9 | 2 537 500 | 3 707 400 | 2,2 | 3 183 400 | 6 816 900 | 4,1 |
 | Évolution 2024/2023 (en %)3 | 7,9 | 8,4 |  | 3,9 | 1,2 |  | 4,7 | 4,4 |  |
-<!-- /tableau -->
 
-Sources : Enquêtes annuelles Formation, DGAFP-SDessi ; Siasp, Insee. 1. Nombre de jours de formation suivis au cours de l’année 2024 rapporté aux effectifs physiques au 31 décembre de l’année 2024 (sources : Siasp, Insee). 2. Uniquement les agents ayant effectué des formations imputées sur l’action 4 du programme budgétaire 140 « Enseignement scolaire public du premier degré » et l’action 10 du programme 141 « Enseignement scolaire public du second degré » de la loi relative aux résultats de la gestion et portant approbation des comptes de l’année 2024. 3. Les évolutions ont été calculées à champ constant. Lecture : En 2024, les agents des ministères (hors Justice, Jeunesse et Sports, Enseignement supérieur et Recherche) ont suivi 4,1 jours de formation, dont 1,9 jour de formation statutaire et 2,2 jours de formation continue. La formation professionnelle statutaire
+- **Source** : Enquêtes annuelles Formation, DGAFP-SDessi ; Siasp, Insee. 1. Nombre de jours de formation suivis au cours de l’année 2024 rapporté aux effectifs physiques au 31 décembre de l’année 2024 (sources : Siasp, Insee). 2. Uniquement les agents ayant effectué des formations imputées sur l’action 4 du programme budgétaire 140 « Enseignement scolaire public du premier degré » et l’action 10 du programme 141 « Enseignement scolaire public du second degré » de la loi relative aux résultats de la gestion et portant approbation des comptes de l’année 2024. 3. Les évolutions ont été calculées à champ constant. Lecture : En 2024, les agents des ministères (hors Justice, Jeunesse et Sports, Enseignement supérieur et Recherche) ont suivi 4,1 jours de formation, dont 1,9 jour de formation statutaire et 2,2 jours de formation continue. La formation professionnelle statutaire
+<!-- /tableau -->
 
 La formation statutaire est une formation obligatoire définie dans le statut de certains agents publics.
 
@@ -2838,7 +2788,7 @@ La formation continue est destinée à maintenir ou à parfaire les compétences
 Selon la catégorie hiérarchique et le sexe des agents, la durée moyenne d’une action de formation non statutaire en 2024 varie entre 1,4 et 1,7 jour (Figure 4). Les agents de catégorie A sont ceux qui suivent les formations les plus courtes : 1,4 jour pour les femmes comme pour les hommes, durées en baisse par rapport à 2023 (− 0,1 jour).
 
 <!-- tableau id=p100-t572 pages=100 -->
-Figure 3 : Nombre moyen de jours de formation non statutaire par agent selon le dispositif et la catégorie hiérarchique en 2024
+- **Titre** : Figure 3 : Nombre moyen de jours de formation non statutaire par agent selon le dispositif et la catégorie hiérarchique en 2024
 
 |  | Catégorie A | Catégorie B | Catégorie C et ouvriers d’État | Ensemble des personnels | Répartition par dispositif |
 | --- | --- | --- | --- | --- | --- |
@@ -2858,7 +2808,7 @@ Figure 3 : Nombre moyen de jours de formation non statutaire par agent selon le 
 <!-- entete-page: PLF 2027 Formation professionnelle 101 -->
 
 <!-- tableau id=p101-t125 pages=101 -->
-Figure 4 : Durée moyenne d’une action de formation non statutaire selon la catégorie hiérarchique et le sexe de 2017 à 2024
+- **Titre** : Figure 4 : Durée moyenne d’une action de formation non statutaire selon la catégorie hiérarchique et le sexe de 2017 à 2024
 
 | Champ complet |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2892,10 +2842,8 @@ En 2024, les dépenses totales de formation supportées par les ministères sont
 
 Les dépenses de formation des ministères s’élevaient en 2017 à 3,30 milliards d’euros, ont fortement baissés en 2020 avec la crise covid et sont en progression continue depuis.
 
-#### Figure 6 : Dépenses de formation professionnelle et évolution depuis 2017
-
 <!-- tableau id=p102-t286 pages=102 -->
-Figure 6 : Dépenses de formation professionnelle et évolution depuis 2017
+- **Titre** : Figure 6 : Dépenses de formation professionnelle et évolution depuis 2017
 
 |  | Dépenses (en milliards d'euros) › Formation statutaire | Dépenses (en milliards d'euros) › Formation non statutaire | Dépenses (en milliards d'euros) › Ensemble | Evolution par rapport à l'année précedente (en %) › Formation statutaire | Evolution par rapport à l'année précedente (en %) › Formation non statutaire | Evolution par rapport à l'année précedente (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3231,7 +3179,7 @@ Sources : ANFH Rapport EP 2021_2025 Tous fonds confondus, les trois principaux d
 Sources : ANFH Rapport EP 2021_2025 La répartition par agrément des charges de formation de type Etudes Promotionnelles évolue peu par rapport à celle constatée en 2024, avec une baisse de -1 point pour le PLAN et une hausse de +1 point pour le FMEP.
 
 <!-- tableau id=p117-t369 pages=117 -->
-Figure 7 : Répartition des financements par agréments (en K€)
+- **Titre** : Figure 7 : Répartition des financements par agréments (en K€)
 
 | Agrément › PLAN FMEP CFP | 2025 › K€ › 333 558 247 018 11 297 | 2025 › % 56% 42% 2% |
 | --- | --- | --- |
@@ -3291,10 +3239,8 @@ Le développement de l’apprentissage s’est accompagné d’une évolution du
 
 Le développement de l’apprentissage s’est accompagné d’une forte progression des formations du supérieur. Cette bascule se traduit notamment par un recul de la proportion des formations dans l’enseignement secondaire (CAP, BAC) suivies par les apprentis. Selon le tableau ci-après, elles représentaient 61,7% des contrats commencés en 2018 contre 40,8% en 2025. Cette évolution doit toutefois être nuancée : le nombre d’entrées dans l’enseignement secondaire a également progressé en volume sur la période, passant d’environ 196 000 à 346 00040.
 
-#### Tableau 1. Evolution de la part des entrées en apprentissage entre 2018 et 2025
-
 <!-- tableau id=p120-t403 pages=120 -->
-Tableau 1. Evolution de la part des entrées en apprentissage entre 2018 et 2025
+- **Titre** : Tableau 1. Evolution de la part des entrées en apprentissage entre 2018 et 2025
 
 | Enseignement secondaire › Enseignement supérieur | 2018 › 60,9% (195 000 entrées) › 39,1% (126 000 entrées) | 2025 › 40,8% (346 000 entrées) › 59,2% (501 000 entrées) |
 | --- | --- | --- |
@@ -3358,9 +3304,9 @@ Parmi le tertiaire « Autres », on trouve l'ensemble des activités financière
 | - coiffure et soins de beauté | 16 212 | 26 389 |
 | - transports et entreposage | 10 095 | 24 739 |
 | - activités immobilières | 2 141 | 14 844 |
-<!-- /tableau -->
 
-Source : Estimation des volumes de nouveaux contrats privés en apprentissage par secteurs à partir des données de la DARES. Ces évolutions témoignent d’une recomposition sectorielle de l’apprentissage. En volume, la progression est générale : l’ensemble des principaux secteurs enregistrent une hausse du nombre de contrats entre 2018 et 2025, dans un contexte de forte augmentation du nombre total d’entrées en apprentissage. La progression est particulièrement marquée dans le commerce et la réparation d’automobiles et de motocycles (63 000 à 182 000 contrats), l’enseignement, la santé humaine et l’action sociale et l’administration publique (6 000 à 71 000) et l’hébergement-restauration (30 000 à 79 000). Les activités scientifiques et techniques et les services administratifs et de soutien connaissent également une forte progression, passant de 28 000 à 111 000 contrats.
+- **Source** : Estimation des volumes de nouveaux contrats privés en apprentissage par secteurs à partir des données de la DARES. Ces évolutions témoignent d’une recomposition sectorielle de l’apprentissage. En volume, la progression est générale : l’ensemble des principaux secteurs enregistrent une hausse du nombre de contrats entre 2018 et 2025, dans un contexte de forte augmentation du nombre total d’entrées en apprentissage. La progression est particulièrement marquée dans le commerce et la réparation d’automobiles et de motocycles (63 000 à 182 000 contrats), l’enseignement, la santé humaine et l’action sociale et l’administration publique (6 000 à 71 000) et l’hébergement-restauration (30 000 à 79 000). Les activités scientifiques et techniques et les services administratifs et de soutien connaissent également une forte progression, passant de 28 000 à 111 000 contrats.
+<!-- /tableau -->
 
 En proportion, ces évolutions traduisent une progression du poids de plusieurs activités tertiaires dans l’apprentissage, tandis que le poids relatif de certains secteurs traditionnels, notamment la construction et l’industrie, évolue moins rapidement. Ainsi, la construction voit ses effectifs d’apprentis progresser de près de 50 % entre 2018 et 2025, mais sa part dans l’ensemble des contrats diminue. À l’inverse, le commerce et les activités scientifiques et techniques/services administratifs combinent forte croissance en volume et gain de poids dans la structure de l’apprentissage.
 
@@ -3386,7 +3332,7 @@ Le financement public de l’apprentissage repose principalement sur quatre levi
 Tableau 3.  Les principales dépenses relatives à l’apprentissage (hors exonérations, ressources régionales, prime d’activité, allègements généraux, assurance chômage), en engagement et décaissement :
 
 <!-- tableau id=p123-t420 pages=123 -->
-Les montants sont exprimés en M€.
+- **Titre** : Les montants sont exprimés en M€.
 
 | Type de dépenses | Source de financement | Source de financement | Exécution 2024 | Exécution 2024 › AE | Exécution 2024 | Exécution 2024 › CP | Exécution 2025 | Exécution 2025 › AE | Exécution 2025 | Exécution 2025 › CP |  | Programmation (LFI) › 2026 › AE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3398,9 +3344,9 @@ Les montants sont exprimés en M€.
 | Enveloppe régions pour le financement des CFA | Budget FC |  | 268 |  | 268 |  | 268 |  | 268 |  | 33 |  |
 | Aide au permis |  | Budget FC |  | 38 |  | 38 |  | 36 |  | 38,8 |  | 5 |
 | Total |  |  |  | 12 834 |  | 13 209 |  | 11 392 |  | 12 416 |  | 9 612 |
-<!-- /tableau -->
 
-Source : Budget France compétences (budget rectificatif d’avril 2026, comptes clos 2024 et 2025), Exécution 2024 - Rapport annuel de performance (RAP) 2024 du programme 103, Exécution 2025 - Rapport annuel de performance (RAP) 2025 du programme 103, données DARES Lecture : sur les dépenses appartenant au budget de France compétences, les données en crédits de paiement correspondent à ce que FC a effectivement payé aux OPCO en année n, sans distinction de millésime.
+- **Source** : Budget France compétences (budget rectificatif d’avril 2026, comptes clos 2024 et 2025), Exécution 2024 - Rapport annuel de performance (RAP) 2024 du programme 103, Exécution 2025 - Rapport annuel de performance (RAP) 2025 du programme 103, données DARES Lecture : sur les dépenses appartenant au budget de France compétences, les données en crédits de paiement correspondent à ce que FC a effectivement payé aux OPCO en année n, sans distinction de millésime.
+<!-- /tableau -->
 
 <!-- p. 124 -->
 <!-- entete-page: PLF 2027 Formation professionnelle 124 -->
@@ -3419,10 +3365,8 @@ D’autre part, le décret n° 2025-1031 du 31 octobre 2025 a instauré à compt
 
 Enfin, le décret n° 2026-168 du 6 mars 2026 a rétabli une aide exceptionnelle pour les contrats conclus à compter du 8 mars 2026 et dont l’exécution débute avant le 1er janvier 2027. Le montant de l’aide est désormais modulé selon la taille de l’entreprise et le niveau de qualification préparé afin de concentrer le soutien public sur les premiers niveaux de diplôme.
 
-#### Tableau 4. Récapitulatif des aides aux entreprises selon leur taille
-
 <!-- tableau id=p124-t482 pages=124 -->
-Tableau 4. Récapitulatif des aides aux entreprises selon leur taille
+- **Titre** : Tableau 4. Récapitulatif des aides aux entreprises selon leur taille
 
 | Taille de l’entreprise (nombre de salariés) | Niveau 3 | Niveau 4 | Niveau 5 | Niveau 6 | Niveau 7 |
 | --- | --- | --- | --- | --- | --- |
@@ -3577,7 +3521,7 @@ Chiffres clés (moyens consacrés au dispositif, volume de bénéficiaires, volu
 <!-- entete-page: PLF 2027 Formation professionnelle 129 -->
 
 <!-- tableau id=p129-t125 pages=129 -->
-Nombre d’écoles de production reconnues par l’Etat et financements dédiés en loi de finances (dont la Fédération nationale des écoles de production) :
+- **Titre** : Nombre d’écoles de production reconnues par l’Etat et financements dédiés en loi de finances (dont la Fédération nationale des écoles de production) :
 
 | Années | Nombre d’écoles de production reconnues par l’Etat | Financements dédiés aux écoles de production reconnues par l’Etat (dont le financement dédié à la fédération nationale des écoles de production) |
 | --- | --- | --- |
@@ -4013,7 +3957,7 @@ En 2024, 93 256 contrats de professionnalisation ont été pris en charge par le
 Le coût unitaire d’un contrat de professionnalisation se compose principalement du coût pédagogique, des aides aux entreprises et du reste à charge employeur. Ce coût est stable depuis 2023, année à partir de laquelle il a beaucoup diminué, passant de 12 546 € en 2021 à 8 377 €. Cela s’explique par la révision du montant de l’aide à l’embauche, qui est passée de 8000 € à 6000 € pour les alternants majeurs au 1er janvier 2023. Le coût a continué de baisser avec La suppression de l’aide exceptionnelle à l’embauche au 1er avril 2024. Les aides perçues par les entreprises diminuent ainsi de 91% entre 2021 et 2024, en passant de 6083 € à 548 € en moyenne par contrat. Depuis 2024, la prise en charge du coût pédagogique constitue l’essentiel du coût d’un contrat de professionnalisation. En 2024 cela représente 73% du coût total.
 
 <!-- tableau id=p142-t558 pages=142-143 -->
-Tableau 1 : coût moyen de prise en charge des contrats de professionnalisation depuis 2021.
+- **Titre** : Tableau 1 : coût moyen de prise en charge des contrats de professionnalisation depuis 2021.
 
 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -4127,10 +4071,8 @@ En parallèle, le public du contrat de professionnalisation se recentre sur les 
 
 ### Stocks de contrats au 31 décembre
 
-#### Graphique 3 : entrées, stocks, effets emploi et chômage des contrats de professionnalisation 2023-2025
-
 <!-- tableau id=p145-t405 pages=145 -->
-Graphique 3 : entrées, stocks, effets emploi et chômage des contrats de professionnalisation 2023-2025
+- **Titre** : Graphique 3 : entrées, stocks, effets emploi et chômage des contrats de professionnalisation 2023-2025
 
 | Données DARES | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -4142,9 +4084,9 @@ Graphique 3 : entrées, stocks, effets emploi et chômage des contrats de profes
 | Dont >26 ans | 49 000 | 41 000 | 39 000 |
 | Effet emploi * | -4 000 | -13 000 | -4 000 |
 | Effet chômage | 3 000 | 10 000 | 3 000 |
-<!-- /tableau -->
 
-Source : Source : Système d'information sur les contrats de professionnalisation (SIP), Dares. Extraction du 10 juin 2026. * Les effets emploi et chômage mesurent la variation annuelle en fin d’année du nombre de personnes en emploi et au chômage directement imputable à une variation du nombre de bénéficiaires d’un dispositif. Ils sont estimés par rapport au glissement annuel du stock en fin d’année. Les effets ainsi estimés sont des effets de court terme, traduisant les changements de statut d’activité induits par les entrées et sorties dans les dispositifs : ils n’intègrent pas les effets éventuels à moyen ou plus long terme sur l’insertion professionnelle des bénéficiaires à leur sortie (voir Annexe pour plus d’explications). ** jeunes de moins de 26 ans Note : le nombre d’entrées et les stocks sont arrondis au millier, les effets emploi et chômage sont arrondis à la centaine quand ils sont inférieurs à 1000, au millier sinon. Lecture : fin 2026, le nombre de personnes en contrats de professionnalisation serait de 67 000 après 63 000 fin 2025. Cela se traduirait par une évolution de l’emploi total de + 2 000 personnes par rapport à fin 2025. Note : Les effets sur le chômage ont été mis à jour pour l’alternance, en s’appuyant sur les données décrivant la situation des bénéficiaires entrés en 2021 avant leur contrat. Le nombre d’entrées et les stocks sont arrondis au millier, les effets emploi et chômage sont arrondis à la centaine quand ils sont inférieurs à 1000, au millier sinon.
+- **Source** : Source : Système d'information sur les contrats de professionnalisation (SIP), Dares. Extraction du 10 juin 2026. * Les effets emploi et chômage mesurent la variation annuelle en fin d’année du nombre de personnes en emploi et au chômage directement imputable à une variation du nombre de bénéficiaires d’un dispositif. Ils sont estimés par rapport au glissement annuel du stock en fin d’année. Les effets ainsi estimés sont des effets de court terme, traduisant les changements de statut d’activité induits par les entrées et sorties dans les dispositifs : ils n’intègrent pas les effets éventuels à moyen ou plus long terme sur l’insertion professionnelle des bénéficiaires à leur sortie (voir Annexe pour plus d’explications). ** jeunes de moins de 26 ans Note : le nombre d’entrées et les stocks sont arrondis au millier, les effets emploi et chômage sont arrondis à la centaine quand ils sont inférieurs à 1000, au millier sinon. Lecture : fin 2026, le nombre de personnes en contrats de professionnalisation serait de 67 000 après 63 000 fin 2025. Cela se traduirait par une évolution de l’emploi total de + 2 000 personnes par rapport à fin 2025. Note : Les effets sur le chômage ont été mis à jour pour l’alternance, en s’appuyant sur les données décrivant la situation des bénéficiaires entrés en 2021 avant leur contrat. Le nombre d’entrées et les stocks sont arrondis au millier, les effets emploi et chômage sont arrondis à la centaine quand ils sont inférieurs à 1000, au millier sinon.
+<!-- /tableau -->
 
 <!-- p. 146 -->
 <!-- entete-page: PLF 2027 Formation professionnelle 146 -->
@@ -4333,7 +4275,7 @@ Répartition par type de formation
 <!-- entete-page: PLF 2027 Formation professionnelle 151 -->
 
 <!-- tableau id=p151-t090 pages=151 -->
-Durée des formations PRIC 2025
+- **Titre** : Durée des formations PRIC 2025
 
 | 1-39h | 40-150h | 151-300h | 301-500h | 501-700h | >700h |
 | --- | --- | --- | --- | --- | --- |
@@ -4522,9 +4464,9 @@ Concernant l’atteinte de l’objectif d’accès à la formation pour les dema
 | Inscrits à France Travail | 515 900 |
 | Non-inscrits à France Travail | 720 300 |
 | Total | 1 236 200 |
-<!-- /tableau -->
 
-Source : rapport d’activité 2025 caisse des dépôts et consignations
+- **Source** : rapport d’activité 2025 caisse des dépôts et consignations
+<!-- /tableau -->
 
 #### Principales caractéristiques des bénéficiaires du CPF en 2025
 
@@ -4549,9 +4491,9 @@ Source : rapport d’activité 2025 caisse des dépôts et consignations
 | › Bac ou brevet pro. | 22,6 % | 23,8 % | 21,8 % |
 | › Bac + 2 ou supérieur | 41,3 % | 33,7 % | 46,5 % |
 | › Non renseigné | 3,8 % | 4,4 % | 3,4 % |
-<!-- /tableau -->
 
-Source : rapport d’activité 2025 caisse des dépôts et consignations Le CPF 2025 s’inscrit pleinement dans une logique d’accès et de maintien dans l’emploi, avec une année 2025 marquée par une forte augmentation de la part de formations certifiantes (60% contre 51% en 2024) et une augmentation de la part de la VAE (de 1 à 3%).
+- **Source** : rapport d’activité 2025 caisse des dépôts et consignations Le CPF 2025 s’inscrit pleinement dans une logique d’accès et de maintien dans l’emploi, avec une année 2025 marquée par une forte augmentation de la part de formations certifiantes (60% contre 51% en 2024) et une augmentation de la part de la VAE (de 1 à 3%).
+<!-- /tableau -->
 
 ### Typologie des dossiers de formation souscrits en 2024 et 2025
 
@@ -4823,10 +4765,8 @@ Source : RUF France Compétences 2025 La gestion du PDC-50 par les OPCO assure u
 
 ## PDC-50 s'est élevé à 801 320, contre 729 450 en 2024, soit une hausse de 9,9 % du nombre d'actions, pour un coût total de 664,7 M€. Ces actions ont permis de former 1,48 M de stagiaires, soit 11,3 % de plus qu'en 2024, où 1,33 M de stagiaires avaient été formés.
 
-## Actions de formation des salariés au titre du PDC-50 en 2025
-
 <!-- tableau id=p168-t655 pages=168-169 -->
-Actions de formation des salariés au titre du PDC-50 en 2025
+- **Titre** : Actions de formation des salariés au titre du PDC-50 en 2025
 
 | OPCO | Nombre d'actions | Nombre de stagiaires | Coût (€) | Nombre d'heures |
 | --- | --- | --- | --- | --- |
@@ -4849,38 +4789,32 @@ Actions de formation des salariés au titre du PDC-50 en 2025
 
 Source : états statistiques et financiers des OPCO (Processus 2.1), données 2025.
 
-#### Répartition des stagiaires du PDC-50 par taille d’entreprise
-
 <!-- tableau id=p169-t347 pages=169 -->
-Répartition des stagiaires du PDC-50 par taille d’entreprise
+- **Titre** : Répartition des stagiaires du PDC-50 par taille d’entreprise
 
 | Moins de | De 11 à 19 |  | De 50 à | Non |
 | --- | --- | --- | --- | --- |
 | 11 |  | De 20 à 49 | 199 | répartis |
 | 658 430 | 291 126 | 489 122 | 22 613 | 24 868 |
 | 44,30% | 19,60% | 32,90% | 1,50% | 1,70% |
+
+- **Source** : états statistiques et financiers des OPCO (Processus 2.1), données 2025. Les entreprises de moins de 11 salariés représentent 44% des stagiaires de la formation professionnelle, en hausse par rapport à 2024 où elles n’étaient que 40%, l’année 2024 ayant cependant été marquée par un net recul des entreprises de moins de 11 salariés qui représentaient 50% des stagiaires en 2023.
 <!-- /tableau -->
 
-Source : états statistiques et financiers des OPCO (Processus 2.1), données 2025. Les entreprises de moins de 11 salariés représentent 44% des stagiaires de la formation professionnelle, en hausse par rapport à 2024 où elles n’étaient que 40%, l’année 2024 ayant cependant été marquée par un net recul des entreprises de moins de 11 salariés qui représentaient 50% des stagiaires en 2023.
-
-#### Profil des stagiaires du PDC-50 par catégorie socio-professionnelle
-
 <!-- tableau id=p169-t506 pages=169 -->
-Profil des stagiaires du PDC-50 par catégorie socio-professionnelle
+- **Titre** : Profil des stagiaires du PDC-50 par catégorie socio-professionnelle
 
 |  | Ouvriers | Employés | Agents de maîtrise / techniciens / professions intermédiaires | Ingénieurs et cadres | Non répartis |
 | --- | --- | --- | --- | --- | --- |
 | 2024 | 25% | 30% | 12% | 16% | 17% |
 | 2025 | 328 037 | 696 620 | 161 699 | 242 714 | 57 770 |
 |  | 22% | 47% | 11% | 16% | 4% |
+
+- **Source** : états statistiques et financiers des OPCO (Processus 2.1), données 2025. Les ouvriers et les employés restent les principaux bénéficiaires du PDC-50. La part non répartie est en net recul, passant de 17% en 2024 à 4% en 2025. L’amélioration de la couverture statistique contribue à l’augmentation significative de la part des employés (30% en 2024 contre 47%).
 <!-- /tableau -->
 
-Source : états statistiques et financiers des OPCO (Processus 2.1), données 2025. Les ouvriers et les employés restent les principaux bénéficiaires du PDC-50. La part non répartie est en net recul, passant de 17% en 2024 à 4% en 2025. L’amélioration de la couverture statistique contribue à l’augmentation significative de la part des employés (30% en 2024 contre 47%).
-
-#### Profil des stagiaires du PDC-50 par âge
-
 <!-- tableau id=p169-t696 pages=169 -->
-Profil des stagiaires du PDC-50 par âge
+- **Titre** : Profil des stagiaires du PDC-50 par âge
 
 |  | Moins de 25 ans | De 25 à 34 ans | De 35 à 44 ans | De 45 à 50 ans | 51 ans et plus | Non répartis |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4899,10 +4833,8 @@ Source : états statistiques et financiers des OPCO (Processus 2.1), données 20
 
 En 2025, la répartition géographique des stagiaires formés au titre du PDC reste concentrée en Île-de-France (244 922 stagiaires, soit 16,7 % du total), en Auvergne-Rhône-Alpes (199 307, 13,6 %), en Nouvelle-Aquitaine et en Occitanie (145 531 et 145 482, soit 9,9 % chacune). Ces quatre régions rassemblent à elles seules 50% des stagiaires formés, en lien avec le poids économique et démographique de ces régions dans le tissu des entreprises de moins de 50 salariés. Les territoires ultramarins de la Réunion, de la Guadeloupe, de la Martinique, de la Guyane et de Mayotte représentent 2,4 % du total (confer fiche XX sur l’action des OPCO en outre-mer).
 
-#### Répartition géographique des stagiaires du PDC-50
-
 <!-- tableau id=p170-t348 pages=170 -->
-Répartition géographique des stagiaires du PDC-50
+- **Titre** : Répartition géographique des stagiaires du PDC-50
 
 |  | Région | Nombre de stagiaires |
 | --- | --- | --- |
@@ -4950,9 +4882,9 @@ L’action de formation au titre du PDC-50 est financée en majorité par la dot
 | › OPCO Santé | 9 193 510 € | 8 959 654 € | 11 682 423 € | - 1 117 755 € |
 | › Uniformation | 18 985 915 € | 18 920 881 € | 18 884 277 € | - 1 604 491 € |
 | TOTAL | 577 257 133 € | 550 379 855 € | 630 334 829 € | -39 509 363 € |
-<!-- /tableau -->
 
-Source : états statistiques et financiers des OPCO (Processus 4), données 2025. En 2025, les 11 OPCO ont mobilisé 577,3 M€ de produits de formation au titre du plan de développement des compétences des entreprises de moins de 50 salariés (contre 587,6 M€ en 2024), pour 630,3 M€ de charges de formation (contre 619,7 M€ en 2024) et pour 39,5 M€ de dépenses de fonctionnement (contre 33,8 M€ en 2024).
+- **Source** : états statistiques et financiers des OPCO (Processus 4), données 2025. En 2025, les 11 OPCO ont mobilisé 577,3 M€ de produits de formation au titre du plan de développement des compétences des entreprises de moins de 50 salariés (contre 587,6 M€ en 2024), pour 630,3 M€ de charges de formation (contre 619,7 M€ en 2024) et pour 39,5 M€ de dépenses de fonctionnement (contre 33,8 M€ en 2024).
+<!-- /tableau -->
 
 ### Enjeux de la politique publique pour l'année 2026
 
@@ -5164,10 +5096,8 @@ Le conventionnement entre l’Etat et les régions au sein des Pactes Régionaux
 
 Dans le cadre du Plan régional d’insertion des travailleurs handicapés (PRITH) qui formalise l’engagement régional de l’Etat et de ses partenaires, l’un des quatre axes porte sur la formation professionnelle des personnes en situation de handicap. En 2026, le PRITH dispose d’une enveloppe nationale de 4M€ en AE et CP déléguée au DREETS. Plusieurs actions régionales sur le champ de l’accès à la formation professionnelle peuvent être citées. En Bourgogne France Comté, la DREETS et ses partenaires ont mis en place un accompagnement des organismes de formation et des CFA par les professionnels de la Ressource Handicap Formation pour développer l'accessibilité de l'appareil de formation ainsi que la promotion de la plateforme de prêt de matériel (AGEFIPH/FIPHFP) pour la formation et l'insertion en emploi ciblant les contrats courts et l’intérim. Dans la région Bretagne, des groupes de travail "Transitions Jeunes" ont été animés en coopération avec l'éducation nationale pour sécuriser les sorties de classe ULIS et identifier et mobiliser les référents handicap dans les organismes de formation. En région Centre Val-de-Loire, le PRITH a permis l’élaboration et la diffusion d'un livret sur le recrutement d'apprentis en situation de handicap en direction des conseillers en entreprises.
 
-#### Mobilisation des PRIC
-
 <!-- tableau id=p179-t639 pages=179 -->
-Mobilisation des PRIC
+- **Titre** : Mobilisation des PRIC
 
 | PRIC 2024 › Nombre d'entrées en formation | PRIC 2024 › Nombre d'entrées en formation au bénéfice d'un TH | PRIC 2025 › Nombre d'entrées en formation | PRIC 2025 › Nombre d'entrées en formation au bénéfice d'un TH |
 | --- | --- | --- | --- |
@@ -5347,7 +5277,7 @@ Nombre de projets financés.
 En 2025, plus de 14 700 PTP ont été financés soit quasiment 74% des demandes éligibles pour un montant moyen de 29 042 € pris en charge. Le montant de la dotation PTP pour l’année 2026 est stable par rapport à l’année 2025, avec une dotation de 435 M€ inscrits dans le budget initial de France compétences.
 
 <!-- tableau id=p185-t724 pages=185-186 -->
-Depuis la création du PTP, le nombre de dossiers financés a oscillé entre 14 000 et 20 000 PTP, comme en témoigne le tableau ci-dessous.
+- **Titre** : Depuis la création du PTP, le nombre de dossiers financés a oscillé entre 14 000 et 20 000 PTP, comme en témoigne le tableau ci-dessous.
 
 |  | Nombre de dossiers déposés (PTP uniquement) | Nombre de dossiers financés (PTP uniquement) |
 | --- | --- | --- |
@@ -5445,10 +5375,8 @@ Dans le cadre de l’utilisation du C2P pour réaliser une reconversion, le disp
 
 #### 3.3. Chiffres clés
 
-#### Figure 1 : Données 2025 sur les dispositifs usure professionnelle mis en œuvre par les CPIR
-
 <!-- tableau id=p188-t519 pages=188-189 -->
-Figure 1 : Données 2025 sur les dispositifs usure professionnelle mis en œuvre par les CPIR
+- **Titre** : Figure 1 : Données 2025 sur les dispositifs usure professionnelle mis en œuvre par les CPIR
 
 | Région | Dotation PTP-FIPU 2025 | Consommation C2P-PUR 2025 |
 | --- | --- | --- |
@@ -5511,10 +5439,8 @@ Le CEP s'inscrit à ce titre en complémentarité avec plusieurs dispositifs de 
 
 En 2025, 2,9 millions de nouvelles entrées en CEP ont été enregistrées. Le taux de recours au dispositif s’élève à 9 % de la population active. Les volumes d’entrées observés en 2025 sont inférieurs à ceux constatés les années précédentes.
 
-#### Figure 1 : Évolution du recours au CEP depuis 2022
-
 <!-- tableau id=p190-t232 pages=190 -->
-Figure 1 : Évolution du recours au CEP depuis 2022
+- **Titre** : Figure 1 : Évolution du recours au CEP depuis 2022
 
 | Année | Entrées en CEP (millions) | Taux de recours |
 | --- | --- | --- |
@@ -5523,17 +5449,15 @@ Figure 1 : Évolution du recours au CEP depuis 2022
 | 2024 | 3,4 | 11% |
 | 2025 | 2,9 | 9% |
 
-Source : France compétences, rapports sur l’usage des fonds 2022 à 2025 et données AGORA.
+- **Source** : France compétences, rapports sur l’usage des fonds 2022 à 2025 et données AGORA.
 <!-- /tableau -->
 
 Les volumes observés dans les régions métropolitaines suivent globalement ceux de leurs populations actives, avec des taux de recours relativement homogènes compris entre 8% et 10%.
 
 Les départements et régions d’outre-mer (Drom) se distinguent avec des taux de recours plus élevés. En 2025, 15 % de leur population active a eu recours au CEP. Cet écart avec la métropole s’explique en grande partie par les disparités de niveau de chômage entre les territoires, le CEP étant majoritairement mobilisé par des personnes en recherche d’emploi (92% en 2024)1.
 
-#### Figure 2 : Recours au CEP en 2025
-
 <!-- tableau id=p190-t429 pages=190 -->
-Figure 2 : Recours au CEP en 2025
+- **Titre** : Figure 2 : Recours au CEP en 2025
 
 | Région | Nombre d’entrées en CEP | Taux de recours |
 | --- | --- | --- |
@@ -5558,7 +5482,7 @@ Figure 2 : Recours au CEP en 2025
 | Mayotte | 7 719 | nd |
 | Non ventilé | 2 655 | nd |
 
-Source : Agora (extraction au 30/03/2026), Insee – Recensement de la population 2023, calculs France compétences Champ : France entière, nouvelles entrées en CEP
+- **Source** : Agora (extraction au 30/03/2026), Insee – Recensement de la population 2023, calculs France compétences Champ : France entière, nouvelles entrées en CEP
 <!-- /tableau -->
 
 <!-- p. 191 -->
@@ -5585,10 +5509,8 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir p
 <!-- p. 192 -->
 <!-- entete-page: PLF 2027 Formation professionnelle 192 -->
 
-#### Figure 4 : France compétences organise et finance le CEP à destination des actifs occupés
-
 <!-- tableau id=p192-t132 pages=192 -->
-Figure 4 : France compétences organise et finance le CEP à destination des actifs occupés
+- **Titre** : Figure 4 : France compétences organise et finance le CEP à destination des actifs occupés
 
 | Année | Montants engagés TTC | Nombre d’entrées en CEP |
 | --- | --- | --- |
@@ -5599,7 +5521,7 @@ Figure 4 : France compétences organise et finance le CEP à destination des�
 | 2024 | 90,96 M€ | 190 488 |
 | 2025 | 91,89 M€ | 193 950 |
 
-Source : France compétences, comptes annuels (montants engagés), EVOL (entrées en CEP)
+- **Source** : France compétences, comptes annuels (montants engagés), EVOL (entrées en CEP)
 <!-- /tableau -->
 
 #### 4.3. Mon CEP par Avenir Actifs : bilan d’activité et enjeux
@@ -5639,10 +5561,8 @@ En complément du service « Mon CEP » délivré par Avenir Actifs, le conseil 
 
 En 2025, ces opérateurs ont délivré au total 2,7 millions d’accompagnements CEP. France Travail concentre l'essentiel de l'activité avec 2,2 millions d’accompagnements CEP. Les Missions locales représentent 286 521 d’accompagnements CEP (16 %), tandis que l’accompagnement délivré par les organismes de placement spécialisés du réseau Cap emploi atteint 80 214. L'Apec a délivré 134 627accompagnements CEP en 2025.
 
-#### Figure 5 : Entrées en CEP en 2025 par réseau d'opérateurs (hors Avenir Actifs)
-
 <!-- tableau id=p193-t511 pages=193 -->
-Figure 5 : Entrées en CEP en 2025 par réseau d'opérateurs (hors Avenir Actifs)
+- **Titre** : Figure 5 : Entrées en CEP en 2025 par réseau d'opérateurs (hors Avenir Actifs)
 
 | Opérateur | Entrées en 2025 |
 | --- | --- |
@@ -5708,7 +5628,7 @@ Par le décret n° 2023-1396 du 28 décembre 2023 relatif à l’activité des o
 A fin juillet 2026, 38 organismes certificateurs sont autorisés ou accrédités par le COFRAC à délivrer la certification Qualiopi. 8 instances de labellisation sont reconnues par France Compétences et peuvent également délivrer la certification au titre de leur label.
 
 <!-- tableau id=p195-t450 pages=195 -->
-Le nombre d’organismes certifiés depuis mi-2022 est en augmentation sur 2026, après un plateau de 2023 à 2025 :
+- **Titre** : Le nombre d’organismes certifiés depuis mi-2022 est en augmentation sur 2026, après un plateau de 2023 à 2025 :
 
 | Années | Nombre d’organismes certifiés | Certification par catégorie d’actions › Action de formation | Certification par catégorie d’actions › Bilan de compétences | Certification par catégorie d’actions › Validation des acquis de l’expérience | Certification par catégorie d’actions › Action de formation par apprentissage |
 | --- | --- | --- | --- | --- | --- |
@@ -5717,9 +5637,9 @@ Le nombre d’organismes certifiés depuis mi-2022 est en augmentation sur 2026,
 | mi-2024 | 44 910 | 43 886 | 4 431 | 2 750 | 3 904 |
 | mi-2025 | 45 040 | 43 813 | 4 323 | 2 391 | 4 257 |
 | mi-2026 | 47 067 | 45 790 | 4 362 | 2 414 | 4 552 |
-<!-- /tableau -->
 
-Source : système d’information métier – DGEFP Ces chiffres témoignent de la bonne appropriation du dispositif par l’ensemble de l’écosystème, et de la visibilité de la marque Qualiopi qui tend à devenir, au-delà de l’obligation légale, une norme de marché et de la stabilité globale de l’offre.
+- **Source** : système d’information métier – DGEFP Ces chiffres témoignent de la bonne appropriation du dispositif par l’ensemble de l’écosystème, et de la visibilité de la marque Qualiopi qui tend à devenir, au-delà de l’obligation légale, une norme de marché et de la stabilité globale de l’offre.
+<!-- /tableau -->
 
 #### 4. Enjeux de la politique publique pour l’année N - actualités
 
@@ -5890,7 +5810,7 @@ L’exigence de qualité voulue par la loi du 5 septembre 2018 pour la liberté 
 Le travail d’instruction préalable de la direction de la certification professionnelle de France compétences est à la fois plus qualitatif et plus fluide. Cela se traduit par un délai d’instruction moyen au titre du RNCP de 4,3 mois au titre l’année 2025 contre 10,8 mois avant 2019. Le délai de traitement global d’un dossier d’enregistrement dans le répertoire national des certifications professionnelles (RNCP) et le répertoire spécifique (RS) est de 5,7 mois au 1er juillet 2026.
 
 <!-- tableau id=p201-t691 pages=201-202 -->
--Nombre de certifications professionnelles enregistrées dans le RNCP (au 1er juillet 2026)
+- **Titre** : -Nombre de certifications professionnelles enregistrées dans le RNCP (au 1er juillet 2026)
 
 |  |  |  |
 | --- | --- | --- |

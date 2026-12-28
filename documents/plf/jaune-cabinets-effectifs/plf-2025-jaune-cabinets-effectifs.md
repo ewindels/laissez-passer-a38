@@ -28,7 +28,7 @@ Gabriel Attal
 Premier ministre
 
 <!-- tableau id=p001-t005 feuille=01_1_Gabriel_Attal plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -321,7 +321,7 @@ Gabriel Attal
 Premier ministre
 
 <!-- tableau id=p002-t005 feuille=01_2_Gabriel_Attal plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -331,7 +331,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p002-t031 feuille=01_2_Gabriel_Attal plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 6 300 000 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 6 300 000 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 6 300 000 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -351,7 +351,7 @@ Bruno Le Maire
 Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique
 
 <!-- tableau id=p003-t005 feuille=02_1_Bruno_Le_Maire plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -378,7 +378,7 @@ Bruno Le Maire
 Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique
 
 <!-- tableau id=p004-t005 feuille=02_2_Bruno_Le_Maire plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -388,7 +388,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p004-t031 feuille=02_2_Bruno_Le_Maire plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 780 312 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 780 312 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 773 400 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -408,7 +408,7 @@ Gérald Darmanin
 Ministre de l'Intérieur et des Outre-mers
 
 <!-- tableau id=p005-t005 feuille=03_1_Gérald_Darmanin plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -435,7 +435,7 @@ Gérald Darmanin
 ministre de l'Intérieur et des Outre-mers
 
 <!-- tableau id=p006-t005 feuille=03_2_Gérald_Darmanin plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -445,7 +445,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p006-t031 feuille=03_2_Gérald_Darmanin plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 1 477 880 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 1 477 880 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 1 473 177 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -465,7 +465,7 @@ Catherine Vautrin
 Ministre du Travail, de la Santé et de la Solidarité
 
 <!-- tableau id=p007-t005 feuille=04_1_Catherine_Vautrin plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -492,7 +492,7 @@ Catherine Vautrin
 Ministre du Travail, de la Santé et de la Solidarité
 
 <!-- tableau id=p008-t005 feuille=04_2_Catherine_Vautrin plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,7 +502,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p008-t031 feuille=04_2_Catherine_Vautrin plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 1 103 052 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 1 103 052 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 637 260 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -522,7 +522,7 @@ Marc Fesneau
 Ministre de l'Agriculture et de la Souveraineté alimentaire
 
 <!-- tableau id=p009-t005 feuille=05_1_Marc_Fesneau plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,7 +549,7 @@ Marc Fesneau
 Ministre de l'Agriculture et de la Souveraineté alimentaire
 
 <!-- tableau id=p010-t005 feuille=05_2_Marc_Fesneau plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -559,7 +559,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p010-t031 feuille=05_2_Marc_Fesneau plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 696 276 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 696 276 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 684 505 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -579,7 +579,7 @@ Rachida Dati
 Ministre de la Culture
 
 <!-- tableau id=p011-t005 feuille=06_1_Rachida_Dati plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,7 +606,7 @@ Rachida Dati
 Ministre de la Culture
 
 <!-- tableau id=p012-t005 feuille=06_2_Rachida_Dati plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,7 +616,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p012-t031 feuille=06_2_Rachida_Dati plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 746 950 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 746 950 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 700 000 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -636,7 +636,7 @@ Sébastien Lecornu
 Ministre des Armées
 
 <!-- tableau id=p013-t005 feuille=07_1_Sébastien_Lecornu plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -927,7 +927,7 @@ Sébastien Lecornu
 Ministre des Armées
 
 <!-- tableau id=p014-t005 feuille=07_2_Sébastien_Lecornu plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -937,7 +937,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p014-t031 feuille=07_2_Sébastien_Lecornu plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 1 219 000 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 1 219 000 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 1 177 722 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -957,7 +957,7 @@ Eric Dupond Moretti
 Garde des sceaux, Ministre de la Justice
 
 <!-- tableau id=p015-t005 feuille=08_1_Eric_Dupond_Moretti plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -984,7 +984,7 @@ Eric Dupond Moretti
 Garde des sceaux, Ministre de la Justice
 
 <!-- tableau id=p016-t005 feuille=08_2_Eric_Dupond_Moretti plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -994,7 +994,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p016-t031 feuille=08_2_Eric_Dupond_Moretti plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 875 420 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 875 420 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 850 000 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1014,7 +1014,7 @@ Stéphane Séjourné
 Ministre de l'Europe et des Affaires étrangères
 
 <!-- tableau id=p017-t005 feuille=09_1_Stéphane_Séjourné plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1041,7 +1041,7 @@ Stéphane Séjourné
 Ministre de l'Europe et des Affaires étrangères
 
 <!-- tableau id=p018-t005 feuille=09_2_Stéphane_Séjourné plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,7 +1051,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p018-t031 feuille=09_2_Stéphane_Séjourné plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 1 050 804 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 1 050 804 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 1 141 200 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1071,7 +1071,7 @@ Christophe Béchu
 Ministre de la Transition écologique et de la Cohésion des territoires
 
 <!-- tableau id=p019-t005 feuille=10_1_Christophe_Béchu plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1098,7 +1098,7 @@ Christophe Béchu
 Ministre de la Transition écologique et de la Cohésion des territoires
 
 <!-- tableau id=p020-t005 feuille=10_2_Christophe_Béchu plage=A5:Y14 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,7 +1111,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p020-t031 feuille=10_2_Christophe_Béchu plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 760 126 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 760 126 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 579 520 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1131,7 +1131,7 @@ Sylvie Retailleau
 Ministre de l'Enseignement supérieur et de la Recherche
 
 <!-- tableau id=p021-t005 feuille=11_1_Sylvie_Retailleau plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,7 +1158,7 @@ Sylvie Retailleau
 Ministre de l'Enseignement supérieur et de la Recherche
 
 <!-- tableau id=p022-t005 feuille="11_2_Sylvie Retailleau" plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1168,7 +1168,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p022-t031 feuille="11_2_Sylvie Retailleau" plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 631 823 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 631 823 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 664 390 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1188,7 +1188,7 @@ Nicole Belloubet
 Ministre de l'Education nationale et de la Jeunesse
 
 <!-- tableau id=p023-t005 feuille=12_1_Nicole_Belloubet plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1215,7 +1215,7 @@ Nicole Belloubet
 Ministre de l'Education nationale et de la Jeunesse
 
 <!-- tableau id=p024-t005 feuille=12_2_Nicole_Belloubet plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1225,7 +1225,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p024-t031 feuille=12_2_Nicole_Belloubet plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 950 683 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 950 683 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 487 400 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1245,7 +1245,7 @@ Stanislas Guérini
 Ministre de la Transformation et de la Fonction publiques
 
 <!-- tableau id=p025-t005 feuille=13_1_Stanislas_Guérini plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,7 +1272,7 @@ Stanislas Guérini
 Ministre de la Transformation et de la Fonction publiques
 
 <!-- tableau id=p026-t005 feuille=13_2_Stanislas_Guérini plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,7 +1282,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p026-t031 feuille=13_2_Stanislas_Guérini plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 414 412 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 414 412 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 372 360 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1302,7 +1302,7 @@ Amélie Oudéa-Castera
 Ministre des Sports et des Jeux Olympiques et Paralympique
 
 <!-- tableau id=p027-t005 feuille=14_1_Amélie_Oudéa-Castera plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1329,7 +1329,7 @@ Amélie Oudéa-Castera
 Ministre des Sports et des jeux Olympiques et Paralympique
 
 <!-- tableau id=p028-t005 feuille=14_2_Amélie_Oudéa-Castera plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1339,7 +1339,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p028-t031 feuille=14_2_Amélie_Oudéa-Castera plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 447 984 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 447 984 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 454 600 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1359,7 +1359,7 @@ Prisca Thévenot
 Ministre délégueé auprès du Premier ministre, chargée du Renouveau démocratique, Porte-parole du Gouvernement
 
 <!-- tableau id=p029-t005 feuille=15_1_Prisca_Thévenot_ plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1386,7 +1386,7 @@ Prisca Thévenot
 Ministre déléguée auprès du Premier ministre, chargée du Renouveau démocratique, Porte-parole du Gouvernement
 
 <!-- tableau id=p030-t005 feuille=15_2_Prisca_Thévenot_ plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1396,7 +1396,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p030-t031 feuille=15_2_Prisca_Thévenot_ plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 350 000 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1416,7 +1416,7 @@ Marie Lebec
 Ministre déléguée auprès du Premier ministre, chargée des Relations avec le Parlement
 
 <!-- tableau id=p031-t005 feuille=16_1_Marie_Lebec plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,7 +1443,7 @@ Marie Lebec
 ministre déléguée auprès du Premier ministre, chargée des relations avec le Parlement
 
 <!-- tableau id=p032-t005 feuille=16_2_Marie_Lebec plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1453,7 +1453,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p032-t031 feuille=16_2_Marie_Lebec plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 350 000 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1473,7 +1473,7 @@ Aurore Bergé
 Ministre déléguée auprès du Premier ministre,  chargée de l'Egalité entre les femmes et les hommes, de la Diversité et de la Lutte contre les discriminations
 
 <!-- tableau id=p033-t005 feuille=17_1_Aurore_Bergé plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1500,7 +1500,7 @@ Aurore Bergé
 ministre déléguée auprès du Premier ministre,  chargée de l'Egalité entre les Femmes et les Hommes, de la Diversité et de la Lutte contre les discriminations
 
 <!-- tableau id=p034-t005 feuille=17_2_Aurore_Bergé plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1510,7 +1510,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p034-t031 feuille=17_2_Aurore_Bergé plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 350 000 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1530,7 +1530,7 @@ Roland Lescure
 Ministre délégué auprès du Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique chargé de l'Industrie
 
 <!-- tableau id=p035-t005 feuille=18_1_Roland_Lescure plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1557,7 +1557,7 @@ Roland Lescure
 Ministre délégué auprès du Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique chargé de l'Industrie
 
 <!-- tableau id=p036-t005 feuille=18_2_Roland_Lescure plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1567,7 +1567,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p036-t031 feuille=18_2_Roland_Lescure plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 446 500 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 446 500 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 460 300 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1587,7 +1587,7 @@ Olivia Grégoire
 ministre déléguée auprès du Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique chargée des Entreprises, du Tourisme et de la Consommation
 
 <!-- tableau id=p037-t005 feuille=19_1_Olivia_Grégoire plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1614,7 +1614,7 @@ Olivia Grégoire
 Ministre déléguée auprès du Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique chargée des Entreprises, du Tourisme et de la Consommation
 
 <!-- tableau id=p038-t005 feuille=19_2_Olivia_Grégoire plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1624,7 +1624,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p038-t031 feuille=19_2_Olivia_Grégoire plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 373 020 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 373 020 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 340 500 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1644,7 +1644,7 @@ Thomas Cazenave
 Ministre délégué auprès du Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique chargé des Comptes publics
 
 <!-- tableau id=p039-t005 feuille=20_1_Thomas_Cazenave plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1671,7 +1671,7 @@ Thomas Cazenave
 Ministre délégué auprès du Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique chargé des Comptes publics
 
 <!-- tableau id=p040-t005 feuille=20_2_Thomas_Cazenave plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1681,7 +1681,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p040-t031 feuille=20_2_Thomas_Cazenave plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 529 100 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 529 100 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1701,7 +1701,7 @@ Dominique Faure
 Ministre déléguée auprès du Ministre de l'Intérieur et des Outre-mer et du Ministre de la Transition écologique et de la Cohésion des territoires, chargée des Collectivités territoriales et de la Ruralité
 
 <!-- tableau id=p041-t005 feuille=21_1_Dominique_Faure plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1728,7 +1728,7 @@ Dominique Faure
 Ministre déléguée auprès du Ministre de l'Intérieur et des Outre-mer et du Ministre de la Transition écologique et de la Cohésion des territoires, chargée des Collectivités territoriales et de la Ruralité
 
 <!-- tableau id=p042-t005 feuille=21_2_Dominique_Faure plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,7 +1738,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p042-t031 feuille=21_2_Dominique_Faure plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 298 725 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 298 725 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 250 188 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1758,7 +1758,7 @@ Marie Guévenoux
 Ministre déléguée auprès du Ministre de l'Intérieur et des Outre-mer, chargée des Outre mer
 
 <!-- tableau id=p043-t005 feuille=22_1_Marie_Guévenoux plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1785,7 +1785,7 @@ Marie Guévenoux
 Ministre déléguée auprès du Ministre de l'Intérieur et des Outre-mer, chargée des Outre mer
 
 <!-- tableau id=p044-t005 feuille=22_2_Marie_Guévenoux plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet X352024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet X352024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet X352024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,7 +1795,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p044-t031 feuille=22_2_Marie_Guévenoux plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 550 491 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 550 491 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 487 752 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1815,7 +1815,7 @@ Sarah El Hairy
 Ministre déléguée auprès de la Ministre du Travail, de la Santé et de la Solidarité, de la Ministre de l'Education nationale et de la Jeunesse et du Garde des sceaux, Ministre de la Justice, chargée de l'Enfance, de la Jeunesse et des Familles
 
 <!-- tableau id=p045-t005 feuille=23_1_Sarah_El_Hairy plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1842,7 +1842,7 @@ Sarah El Hairy
 Ministre déléguée auprès de la Ministre du Travail, de la Santé et de la Solidarité, de la Ministre de l'Education nationale et de la Jeunesse et du Garde des sceaux, Ministre de la Justice, chargée de l'Enfance, de la Jeunesse et des Familles
 
 <!-- tableau id=p046-t005 feuille=23_2_Sarah_El_Hairy plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1852,7 +1852,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p046-t031 feuille=23_2_Sarah_El_Hairy plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 376 720 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 376 720 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1872,7 +1872,7 @@ Fatila Khattabi
 Ministre déléguée auprès de la Ministre du Travail, de la Santé et des Solidarités, chargée des Personnes âgées et des Personnes handicapées
 
 <!-- tableau id=p047-t005 feuille=24_1_Fatila_Khattabi plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1899,7 +1899,7 @@ Fatila Khattabi
 Ministre déléguée auprès de la Ministre du Travail, de la Santé et des Solidarités, chargée des Personnes âgées et des Personnes handicapées
 
 <!-- tableau id=p048-t005 feuille=24_2_Fatila_Khattabi plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1909,7 +1909,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p048-t031 feuille=24_2_Fatila_Khattabi plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 425 960 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 425 960 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 366 700 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1929,7 +1929,7 @@ Frédéric Valletoux
 Ministre délégué auprès de la Ministre du Travail, de la Santé et des Solidarités, chargé de la Santé et de la Prévention
 
 <!-- tableau id=p049-t005 feuille=25_1_Frédéric_Valletoux plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1956,7 +1956,7 @@ Frédéric Valletoux
 Ministre délégué auprès de la Ministre du Travail, de la Santé et des Solidarités, chargé de la Santé et de la Prévention
 
 <!-- tableau id=p050-t005 feuille=25_2_Frédéric_Valletoux plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1966,7 +1966,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p050-t031 feuille=25_2_Frédéric_Valletoux plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 476 780 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 476 780 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 519 120 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -1986,7 +1986,7 @@ Agnès Pannier-Runacher
 Ministre délégué auprès du Ministre de l'Agriculture et de la Souveraineté alimentaire
 
 <!-- tableau id=p051-t005 feuille=26_1_Agnès_Pannier-Runacher plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2013,7 +2013,7 @@ Agnès Pannier-Runacher
 Ministre délégué auprès du Ministre de l'Agriculture et de la Souveraineté alimentaire
 
 <!-- tableau id=p052-t005 feuille=26_2_Agnès_Pannier-Runacher plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2023,7 +2023,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p052-t031 feuille=26_2_Agnès_Pannier-Runacher plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 341 640 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 341 640 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2043,7 +2043,7 @@ Franck Riester
 Ministre délégué auprès du Ministre de l'Europe et des Affaires étrangères, chargé du Commerce extérieur, de l'Attractivité, de la Francophonie, et des Français de l'étranger
 
 <!-- tableau id=p053-t005 feuille=27_1_Franck_Riester plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2070,7 +2070,7 @@ Franck Riester
 Ministre délégué auprès du Ministre de l'Europe et des Affaires étrangères, chargé du Commerce extérieur, de l'Attractivité, de la Francophonie, et des Français de l'étranger
 
 <!-- tableau id=p054-t005 feuille=27_2_Franck_Riester plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2080,7 +2080,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p054-t031 feuille=27_2_Franck_Riester plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 314 224 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 314 224 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 343 300 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2100,7 +2100,7 @@ Jean-Noël Barrot
 Ministre délégué auprès du ministre de l'Europe et des Affaires étrangères, chargé de l'Europe
 
 <!-- tableau id=p055-t005 feuille=28_1_Jean-Noël_Barrot plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2127,7 +2127,7 @@ Jean-Noël Barrot
 Ministre délégué auprès du Ministre de l'Europe et des Affaires étrangères, chargé de l'Europe
 
 <!-- tableau id=p056-t005 feuille=28_2_Jean-Noël_Barrot plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2137,7 +2137,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p056-t031 feuille=28_2_Jean-Noël_Barrot plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 380 860 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 380 860 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 363 625 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2157,7 +2157,7 @@ Patrick Vergriete
 Ministre délégué auprès du Ministre de la Transition écologique et de la Cohésion des territoires, chargé des Transports
 
 <!-- tableau id=p057-t005 feuille=29_1_Patrick_Vergriete plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,7 +2184,7 @@ Patrick Vergriete
 Ministre délégué auprès du Ministre de la Transition écologique et de la Cohésion des territoires, chargé des Transports
 
 <!-- tableau id=p058-t005 feuille=29_2_Patrick_Vergriete plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2194,7 +2194,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p058-t031 feuille=29_2_Patrick_Vergriete plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 566 136 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 566 136 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 476 950 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2214,7 +2214,7 @@ Guillaume Kasbarian
 Ministre délégué auprès du Ministre de la Transition écologique et de la Cohésion des territoires, chargé du Logement
 
 <!-- tableau id=p059-t005 feuille=30_1_Guillaume_Kasbarian plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2241,7 +2241,7 @@ Guillaume Kasbarian
 Ministre délégué auprès du Ministre de la Transition écologique et de la Cohésion des territoires, chargé du Logement
 
 <!-- tableau id=p060-t005 feuille=30_2_Guillaume_Kasbarian plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2251,7 +2251,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p060-t031 feuille=30_2_Guillaume_Kasbarian plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 509 976 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 509 976 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 390 600 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2271,7 +2271,7 @@ Marina Ferrari
 Secrétaire d'Etat auprès du Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique, chargée du Numérique
 
 <!-- tableau id=p061-t005 feuille=31_1_Marina_Ferrari plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2298,7 +2298,7 @@ Marina Ferrari
 Secrétaire d'Etat auprès du Ministre de l'Economie et des Finances et de la Souveraineté industrielle et numérique, chargée du Numérique
 
 <!-- tableau id=p062-t005 feuille=31_2_Marina_Ferrari plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2308,7 +2308,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p062-t031 feuille=31_2_Marina_Ferrari plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 315 244 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 315 244 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2328,7 +2328,7 @@ Sabrina Agresti-Roubache
 Secrétaire d'Etat auprès du Ministre de l'intérieur et des Outre-mer et du Ministre de la Transition écologique et de la Cohésion des territoires, chargée de la Ville
 
 <!-- tableau id=p063-t005 feuille=32_1_Sabrina_Agresti-Roubache plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2355,7 +2355,7 @@ Sabrina Agresti-Roubache
 Secrétaire d'Etat auprès du Ministre de l'Intérieur et des Outre-mer et du Ministre de la Transition écologique et de la Cohésion des territoires, chargée de la Ville
 
 <!-- tableau id=p064-t005 feuille=32_2_Sabrina_Agresti-Roubache plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2365,7 +2365,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p064-t031 feuille=32_2_Sabrina_Agresti-Roubache plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 350 576 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 350 576 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 0 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2385,7 +2385,7 @@ Patricia Mirallès
 Secrétaire d'Etat auprès du Ministre des Amées, chargée des Anciens combattants et de la Mémoire
 
 <!-- tableau id=p065-t005 feuille=34_1_Patricia_Mirallès plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2412,7 +2412,7 @@ Patricia Mirallès
 Secrétaire d'Etat auprès du Ministre des Armées, chargée des Anciens combattants et de la Mémoire
 
 <!-- tableau id=p066-t005 feuille=34_2_Patricia_Mirallès plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2422,7 +2422,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p066-t031 feuille=34_2_Patricia_Mirallès plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 284 000 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 284 000 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 235 000 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2442,7 +2442,7 @@ Chrysoula Zacharopoulou
 Secrétaire d'Etat auprès du Ministre de l'Europe et des Affaires étrangères chargée du Développement, de la Francophonie et des Partenariats internationaux
 
 <!-- tableau id=p067-t005 feuille=35_1_Chrysoula_Zacharopoulou plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2469,7 +2469,7 @@ Chrysoula Zacharopoulou
 Secrétaire d'Etat auprès du Ministre de l'Europe et des Affaires étrangères chargée du Développement, de la Francophonie et des Partenariats internationaux
 
 <!-- tableau id=p068-t005 feuille=35_2_Chrysoula_Zacharopoulou plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2479,7 +2479,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p068-t031 feuille=35_2_Chrysoula_Zacharopoulou plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 286 036 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 286 036 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 302 300 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |
@@ -2499,7 +2499,7 @@ Hervé Berville
 Secrétaire d'Etat auprès du Ministre de la Transition Écologique et de la Cohésion des territoires, chargée de la Biodiversité
 
 <!-- tableau id=p069-t005 feuille=36_1_Hervé_Berville plage=A5:Q25 -->
-Effectifs physiques
+- **Titre** : Effectifs physiques
 
 |  | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Titulaires › Femmes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Hommes | Effectif physique au 1er juillet 2024 › Personnels affectés par le ministère › Contractuels › Femmes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Hommes | Effectif physique au 1er juillet 2024 › Personnels mis à disposition › Femmes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Hommes | Effectif physique au 1er juillet 2024 › Fonctionnaires détachés › Femmes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Hommes | Effectif physique au 1er juillet 2024 › Personnels sur contrat › Femmes | Effectif physique au 1er juillet 2024 › Total › Hommes | Effectif physique au 1er juillet 2024 › Total › Femmes | Effectif physique au 1er juillet 2024 › Total 2024 | 1er août 2023 › Total › Hommes | 1er août 2023 › Total › Femmes | 1er août 2023 › Total 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2526,7 +2526,7 @@ Hervé Berville
 Secrétaire d'Etat auprès du Ministre de la Transition Écologique et de la Cohésion des territoires, chargée de la Biodiversité
 
 <!-- tableau id=p070-t005 feuille=36_2_Hervé_Berville plage=A5:Y11 -->
-Rémunération des personnels
+- **Titre** : Rémunération des personnels
 
 |  | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Fonctionnaires affectés › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels issus de l'administration › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Personnels recrutés sur contrat › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Moyenne des 3 rémunérations maximales | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Rémunération moyenne | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › personnels mis à disposition › Montant brut annuel | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Effectif | Année 2024 (sur la base des effectifs au 1er juillet 2024) › Total › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels issus de l'administration › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Personnels recrutés sur contrat › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › personnels mis à disposition › Montant brut annuel | Année 2023 (sur la base des effectifs au 1er août 2023) › Moyenne des 3 rémunérations maximales | Année 2023 (sur la base des effectifs au 1er août 2023) › Rémunération moyenne | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Effectif | Année 2023 (sur la base des effectifs au 1er août 2023) › Total › Montant brut annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2536,7 +2536,7 @@ Rémunération des personnels
 <!-- /tableau -->
 
 <!-- tableau id=p070-t031 feuille=36_2_Hervé_Berville plage=A31:L43 -->
-Indemnité pour sujétions particulières
+- **Titre** : Indemnité pour sujétions particulières
 
 | 1. Dotation annuelle autorisée du cabinet en place (en euros) › 2. Consommation | 2024 › Dotation annuelle › 560 152 › Consommation du 1er janvier au 1er juillet 2024 | 2024 › Dotation annuelle › 560 152 › Consommation prévisionnelle 2024 | 2023 › Dotation annuelle › 350 000 › Consommation du 1er janvier au 31 décembre 2023 |
 | --- | --- | --- | --- |

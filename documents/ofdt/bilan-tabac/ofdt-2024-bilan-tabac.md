@@ -20,7 +20,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: Mai 2025 Résultats Bilan Marc-Antoine Douchet -->
-<!-- pied-page: À 17 ans 11 -->
 
 # ET ARRÊT DU TABAC
 
@@ -55,7 +54,6 @@ errata: []
 Fort recul du tabagisme chez les adolescents 11 Parmi les collégiens et lycéens 11
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 # L’OFFRE ET LE MARCHÉ DU TABAC
 
@@ -78,7 +76,6 @@ Les ventes de cigarettes sont de 25 544 tonnes en 2024 et celles de tabac à r
 \2. Le poids moyen en tabac d’une cigarette manufacturée retenu ici est de 1 g, ce qui est probablement surestimé. Toutefois, l’OFDT a choisi de se conformer à l’équivalence proposée par Logista France, pour être en cohérence avec le producteur des données. Un poids de 0,8 g serait sans doute plus proche de la réalité.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 Elles baissent dans des proportions similaires par rapport à 2023 (de 12,3 % pour les cigarettes et de 13,2 % pour le tabac à rouler). Les ventes d’autres produits du tabac augmentent quant à elles dans leur ensemble de 2 % avec des évolutions contrastées : diminution des ventes de cigares (− 5,4 %), du tabac à priser (− 7,2 %) et du tabac à mâcher (− 9,4 %), mais augmentation de 12,5 % des autres tabacs à fumer (narguilé, blunts, etc.). Les autres produits du tabac représentent ainsi 7 % de parts de marché en 2024 (contre 3 % en 2017), soit un doublement en sept ans (graphique 1).
 
@@ -93,7 +90,6 @@ Graphique 2. Évolution comparée des ventes de tabac dans les départements fro
 Source : DGDDI, exploitation OFDT Lecture : par rapport à 2017 (base 100), les volumes de tabac vendus dans le réseau des buralistes ont chuté plus fortement dans les départe-ments frontaliers (− 46,4 %) que non-frontaliers (− 38,4 %) en 2024.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Carte 1. Variation des quantités de tabac offertes à la consommation par département en France continentale (2017–2024)
 
@@ -104,7 +100,6 @@ L’analyse des quantités offertes à la consommation de tabac par habitant de 
 À l’échelle régionale, les diminutions les plus importantes sont localisées dans la région Grand Est (− 51,3 %) (carte 4). Comme pour les départements, l’analyse des quantités de tabac offertes à la consom-mation par habitant de 15 ans et plus montre des différences importantes selon les régions, allant d’environ 300 grammes par habitant dans la région Grand Est à presque 800 grammes par habitant dans la région PACA en 2024 (carte 5), en lien avec des comportements d’achats différenciés (Douchet et al., 2024).
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 Carte 2. Quantité de tabac (en kg) offerte à la consommation par habitant de 15 ans et plus selon le département en 2024
 
@@ -115,7 +110,6 @@ Carte 3. Densité de bureaux de tabac pour 100 000 habitants de 15 ans et plu
 Source : DGDDI, INSEE, exploitation OFDT Lecture : en 2024, le département de la Moselle comptait 22 bureaux de tabac pour 100 000 habitants âgés de 15 ans et plus. Celui de la Lozère en comptait 93 pour 100 000 habitants.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Carte 4. Variation des quantités de tabac offertes à la consommation par région de France continentale (2017-2024)
 
@@ -126,7 +120,6 @@ Carte 5. Quantité de tabac (en kg) offerte à la consommation par habitant de 
 Source : DGDDI, INSEE, exploitation OFDT Lecture : en 2024, la quantité de tabac moyenne offerte à consommation dans le réseau des buralistes était de 0,320 kg par habitant de 15 ans et plus dans la région Grand Est.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ### Valeur du marché, taxes et prix
 
@@ -139,14 +132,14 @@ Les buralistes constituent un réseau de 22 800 commerçants spécialisés qui d
 L’indice de chiffre d’affaires pour le commerce de détail de produits à base de tabac en magasin spécialisé a progressé de 100 points entre 2015 et 2023 (base 100) selon l’INSEE (voir tableau 1). Autrement dit, l’indice de chiffre d’affaires des buralistes a doublé entre 2015 et 2023.
 
 <!-- tableau id=p007-t320 pages=7 -->
-Tableau 1. Indice de chiffre d’affaires — Commerce de détail de produits à base de tabac en magasin spécialisé (NAF rév. 2, niv. sous-classe poste 47.26Z)
+- **Titre** : Tableau 1. Indice de chiffre d’affaires — Commerce de détail de produits à base de tabac en magasin spécialisé (NAF rév. 2, niv. sous-classe poste 47.26Z)
 
 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100 | 103,6 | 110,9 | 125,7 | 136,1 | 144 | 158,5 | 183,5 | 200 |
-<!-- /tableau -->
 
-Source : INSEE Lecture : entre 2015 et 2016, l’indice de chiffre d’affaires du commerce de détail de produits à base de tabac en magasin spécialisé a augmenté de 3,6 %.
+- **Source** : INSEE Lecture : entre 2015 et 2016, l’indice de chiffre d’affaires du commerce de détail de produits à base de tabac en magasin spécialisé a augmenté de 3,6 %.
+<!-- /tableau -->
 
 Le dispositif d’aide à la transformation des buralistes, créé en octobre 2018, a par ailleurs été reconduit pour la période 2023-2027* pour permettre au réseau de diversifier les produits et services proposés. Peuvent notamment être cités les nouveaux produits destinés aux fumeurs (dispositifs de tabac chauffé et vapotage, pour lequel les buralistes représentent 15 % à 20 % du marché dans l’Hexagone (données Xerfi 2024)), mais aussi les produits à base de CBD, le poppers et les sachets de nicotine. S’agissant de ces derniers, il est à noter que le gouvernement français a notifié un projet de règlementation à la Commission européenne pour leur éventuelle interdiction courant 2025. Les débitants réalisent par ailleurs une large partie du chiffre d’affaires des jeux d’argent et de hasard en points de vente physiques, avec une tendance à la hausse du volume des mises de paris sportifs (hors ligne), paris hippiques (hors ligne) et loterie (hors ligne) ces dernières années (24,8 Md€ en 2023 contre 21,7 Md€ en 2017) (ANJ, 2024). Les bureaux de tabac proposent également des services bancaires (à l’instar du compte Nickel commercialisé qui compte 3 millions de clients), des offres de snacking, de téléphonie mobile, des relais postaux, la vente de billets SNCF, l’encaissement des créances fiscales, des prestations locales de services publics (« points paiement de proximité »), ou encore des munitions et cartouches pour fusils de chasse.
 
@@ -157,7 +150,6 @@ Le gouvernement fixe les taxes, tandis que les prix sont proposés par les fabri
 Du 1er janvier 2024 au 1er décembre 2024, en France continentale, les cigarettes sont taxées à hauteur de 84 % du prix de vente (55 % d’accise proportionnelle et environ 16,7 % de TVA). On compte également 72,70 € d’accise fixe pour 1 000 cigarettes, soit 1,45 € par paquet de 20 cigarettes à 12 € (figure 1). En raison de cette accise fixe, les cigarettes les moins chères sont ainsi proportionnellement les plus taxées.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 Figure 1. Décomposition du prix d’un paquet de 20 cigarettes à 12 € au 1er décembre 2024
 
@@ -172,7 +164,6 @@ Graphique 3. Prix annuel moyen du paquet de cigarettes/tabac à rouler de la mar
 Source : DGDDI, exploitation OFDT Lecture : en moyenne sur l’ensemble de l’année 2024, le prix annuel du paquet de cigarettes de la marque la plus vendue s’élevait à 12,54 €.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 #### Le marché des produits du vapotage
 
@@ -197,7 +188,6 @@ Trois catégories de structuration se distinguent ainsi (DGDDI, 2025) :
 \3. Depuis le décret n° 2024-276 du 27 mars 2024, les quantités maximales de tabac qu’il est possible de ramener de l’étranger sont de 800 cigarettes et 1 kg de tabac à rouler, et à condition de prouver que ces produits sont destinés à un usage personnel.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 # LES USAGES
 
@@ -214,7 +204,6 @@ Sources : Baromètre de Santé publique France 2000-2022, EROPP 2023, OFDT Lect
 La photographie régionale du tabagisme quotidien est relativement homogène. Seules quatre régions se démarquent : la Bretagne et l’Île-de-France présentent les prévalences tabagiques les plus faibles (respectivement 19,5 % et 19,6 % d’usage quotidien) tandis que les régions Bourgogne-Franche-Comté et PACA ont les niveaux de tabagisme quotidien les plus élevés en France hexagonale (respectivement 26,8 % et 26,5 %) (carte 6) (Le Nézet et al., 2025).
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Carte 6. Prévalence du tabagisme quotidien parmi les 18-75 ans par région en 2023 en France hexagonale.
 
@@ -233,12 +222,11 @@ L’expérimentation de la cigarette amorcée au collège se généralise au lyc
 Selon les dernières données disponibles de l’Enquête sur la santé et les comportements lors de l’appel de préparation à la défense (ESCAPAD) de l’OFDT, menée en 2022 auprès de 23 701 adolescents de 17 ans, les niveaux d’usage de tabac chez les jeunes de 17 ans sont les plus bas mesurés depuis deux décennies (OFDT, 2023). Près d’un jeune de 17 ans sur quatre (25,1 %) déclare avoir consommé du tabac au cours des trente derniers jours, soit une baisse de 18,7 points par rapport à 2014. L’usage quotidien a fortement diminué entre 2017 et 2022 (15,6 % contre 25,1 %) avec une légère prédominance masculine (17,0 % parmi les garçons versus 14,2 % parmi les filles).
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 Conjointement à ce recul du tabagisme, les âges moyens d’expérimentation et de passage à l’usage quoti-dien ont été retardés (respectivement, de 14,4 ans à 14,5 ans et de 15,1 ans à 15,3 ans entre 2017 et 2022). Cette évolution satisfait l’objectif de retarder l’initiation tabagique fixé par les plans d’action gouverne-mentaux. Par ailleurs, en 2022, un jeune sur trois (33,3 %) avait déjà eu recours à la chicha (aussi appelé narguilé) au moins une fois dans sa vie, une nette baisse par rapport à 2017 (49,9 %). L’usage récent reste majoritairement masculin : en 2022, 13,1 % des garçons ont fumé la chicha au cours du mois précédant l’enquête, contre 7,9 % des filles.
 
 <!-- tableau id=p012-t191 pages=12 -->
-Tableau 2. Niveaux d’usages de tabac, de chicha et de cigarette électronique, par sexe à 17 ans en 2022 (%)
+- **Titre** : Tableau 2. Niveaux d’usages de tabac, de chicha et de cigarette électronique, par sexe à 17 ans en 2022 (%)
 
 | Produit | Usage | Garçons 2022 | Filles 2022 | Sex ratio |  | Ensemble 2022 | Ensemble 2017 | Évolution (en points) | Évolution (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -253,9 +241,9 @@ Tableau 2. Niveaux d’usages de tabac, de chicha et de cigarette électronique,
 | Expérimentation Récent (au moins un E-cigarette usage dans le mois) Quotidien |  | 57,8 | 55,9 | 1,03 ** |  | 56,9 | 52,4 | \+4,5 | \+9 % |
 |  |  | 29,7 | 31,8 | 0,94 *** |  | 30,7 | 16,8 | \+13,9 | \+83 % |
 |  |  | 6,0 | 6,3 | 0,95 ns |  | 6,2 | 1,9 | \+4,3 | \+226 % |
-<!-- /tableau -->
 
-Source : ESCAPAD, OFDT Lecture : en 2022, 46,2 % des garçons de 17 ans ont déjà expérimenté le tabac. Légende : Le sex ratio est le rapport du % parmi les garçons sur le % parmi les filles. *, **, *** : test du chi-2 significatif respectivement au seuil 0,05, 0,01 et 0,001. ns : non significatif. Les évolutions en points et en pourcentages ont été précisées entre 2017 et 2022 lorsque cela était possible (elles sont toutes statistiquement significatives).
+- **Source** : ESCAPAD, OFDT Lecture : en 2022, 46,2 % des garçons de 17 ans ont déjà expérimenté le tabac. Légende : Le sex ratio est le rapport du % parmi les garçons sur le % parmi les filles. *, **, *** : test du chi-2 significatif respectivement au seuil 0,05, 0,01 et 0,001. ns : non significatif. Les évolutions en points et en pourcentages ont été précisées entre 2017 et 2022 lorsque cela était possible (elles sont toutes statistiquement significatives).
+<!-- /tableau -->
 
 Par ailleurs, les inégalités sociales de santé apparaissent dès l’adolescence. Le tabac est le produit pour lequel les différences de consommation selon le statut scolaire à 17 ans sont les plus marquées : l’usage quotidien s’échelonne selon un gradient allant de 10,1 % parmi les élèves des lycées généraux et techno-logiques, 22,1 % parmi les élèves des lycées professionnels, 38,6 % chez les apprentis et jusqu’à 43,5 % parmi les jeunes sortis du système scolaire. Si l’usage quotidien de tabac est en baisse dans toutes les catégories entre 2017 et 2022, la baisse relative est plus marquée parmi les élèves de filière générale et technologique (−9 points, soit 39 %) que parmi les apprentis (−9 points, soit 19 %) et les jeunes non scola-risés (−13 points, soit 24 %), accroissant ainsi les différences selon le statut scolaire entre 2017 et 2022.
 
@@ -268,7 +256,6 @@ Enfin, les niveaux d’usage sont variables selon les régions : les jeunes viv
 Parmi les personnes âgées de 18 à 75 ans, 41,8 % déclarent avoir déjà essayé la cigarette électronique en 2023 (Le Nézet et al., 2025) alors qu’elles n’étaient que 25,7 % en 2014 (année de sa première estimation en France). Son utilisation actuelle (son usage au cours des 12 derniers mois) concerne 8,3 % des 18-75 ans, dont près des trois quarts en ont un usage quotidien (6,1 %). Ces prévalences sont en augmentation quasi continue depuis 2017 avec cependant une inflexion entre 2018 et 2020 où les niveaux n’ont pas évolué.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Le vapotage quotidien est légèrement plus fréquent chez les hommes (6,8 %) que chez les femmes (5,4 %). Il s’avère également plus fréquent chez les jeunes générations comparativement aux plus âgées, avec une prévalence de 8,7 % parmi les 25-34 ans et de 2,0 % parmi les 65-75 ans.
 
@@ -289,7 +276,6 @@ Graphique 5. Évolution de la structure de la consommation de tabac (cigarettes)
 Source : ESCAPAD, OFDT Lecture : en 2017, parmi les jeunes de 17 ans qui ont expérimenté la cigarette électronique, 41,6 % sont par ailleurs des usagers quotidiens de tabac. En 2022, ils étaient 26,7 % dans ce cas.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Par ailleurs, à l’âge de 17 ans, le vapotage quotidien concerne deux fois moins souvent les élèves de filière générale ou technologique que les apprentis (5,6 % contre 13,6 %).
 
@@ -308,7 +294,6 @@ S’agissant de l’aide à la réduction et à la sortie du tabagisme, la litt�
 Concernant le vapotage chez les plus jeunes, il existe des données scientifiques susceptibles d’alerter sur le risque éventuel d’entrée dans le tabagisme chez les jeunes non-fumeurs qui vapotent, bien que des recherches soient toujours en cours à ce sujet. Le vapotage à l’adolescence est associé à des risques de conséquences négatives sur la santé, notamment sur le plan respiratoire (Becker et Rice, 2022 ; Gilley et Beno, 2020). Par ailleurs, certains segments de l’offre des produits du vapotage tels que les puffs ne se positionnent pas comme des outils d’aide à la sortie du tabagisme et, à ce titre, elles constituent bien un risque de porte d’entrée vers la dépendance à la nicotine chez les non-fumeurs, et en particulier auprès des jeunes. En effet, les stratégies marketing ciblant explicitement les plus jeunes et les arômes ajoutés aux puffs (fruités, sucrés, etc.) sont démontrées dans la littérature scientifique comme des facteurs susceptibles de majorer les risques d’un comportement addictif. Depuis le 25 février 2025, la vente, la distribution et la détention en vue de la vente de cigarettes électroniques jetables (dites puffs) sont ainsi interdites en France. Le texte adopté vise à limiter l’exposition des jeunes à ces produits attractifs, à réduire les risques liés à la dépendance nicotinique et à répondre aux enjeux environnementaux posés par ces dispositifs à usage unique.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 # CONSÉQUENCES SANITAIRES ET SOCIALES
 
@@ -335,14 +320,11 @@ Source : GERS, exploitation OFDT Lecture : en 2024, environ 5,7 millions de t
 \5. On opère une traduction des ventes brutes de ces médicaments en nombre de mois de traitement. La durée moyenne de traitement est ici esti-mée à un mois (compte tenu des échecs précoces), soit 216 gommes, 160 comprimés, 28 timbres transdermiques, 60 comprimés de Zyban® ou de Champix® (estimation du Groupement pour l’élaboration et la réalisation de statistiques, GERS).
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 Les remboursements par l’Assurance maladie des traitements d’aide à l’arrêt du tabac suivent les tendances à la hausse du marché (tableau 3). Le nombre annuel de bénéficiaires uniques d’un remboursement de TNS sur l’ensemble de l’année 2024 est de 1 191 092, soit une hausse de 4,8 % par rapport à 2023 (1 136 875 en 2023 contre 1 020 678 en 2022). Cette augmentation concerne l’ensemble des régions de France hexagonale et des départements et régions d’outre-mer (DROM).
 
-##### Tableau 3. Nombre de bénéficiaires uniques d’un remboursement de TSN par région entre 2022 et 2024
-
 <!-- tableau id=p016-t184 pages=16 -->
-Tableau 3. Nombre de bénéficiaires uniques d’un remboursement de TSN par région entre 2022 et 2024
+- **Titre** : Tableau 3. Nombre de bénéficiaires uniques d’un remboursement de TSN par région entre 2022 et 2024
 
 |  | 2022 | 2023 | 2024 | Évolution 2023-2024 |
 | --- | --- | --- | --- | --- |
@@ -362,12 +344,11 @@ Tableau 3. Nombre de bénéficiaires uniques d’un remboursement de TSN par ré
 | Corse | 5 617 | 6 573 | 6 733 | 2,4 % |
 | Autres (non connu + St Barthélémy) | 1 340 | 1 424 | 1 575 | 10,6 % |
 | Total | 1 020 678 | 1 136 875 | 1 191 092 | 4,8 % |
+
+- **Source** : Caisse nationale d’assurance maladie, tous régimes Lecture : en 2024, 153 898 Franciliens ont bénéficié d’au moins un remboursement d’aide à l’arrêt du tabac au cours de l’année.
 <!-- /tableau -->
 
-Source : Caisse nationale d’assurance maladie, tous régimes Lecture : en 2024, 153 898 Franciliens ont bénéficié d’au moins un remboursement d’aide à l’arrêt du tabac au cours de l’année.
-
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ## Un recours accru à l’aide téléphonique
 
@@ -382,7 +363,6 @@ Source : Santé publique France Lecture : en 2024, 57 972 appels ont été t
 \6. La ligne Tabac Info Service dispose de deux niveaux de traitement des appels. Le premier niveau adresse de la documentation, répond à des questions simples sur le tabac et organise la prise de rendez-vous avec les tabacologues, qui assurent le niveau 2. Ces derniers accompagnent les fumeurs durant plusieurs entretiens dans leur arrêt du tabac.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 #### Sources et méthodologie
 
@@ -415,7 +395,6 @@ Santé publique France communique à l’OFDT les chiffres concernant le nombre 
 Les données brutes sont transmises par département et retraitées selon plusieurs modalités (avec notamment une distinction entre les 72 départements non frontaliers et les 22 départements frontaliers de France continentale). Pour comparer rigoureusement chaque mois à celui de l’année précédente, les évolutions des ventes sont calculées à nombre de jours de livraison constants (qui peuvent différer selon les jours ouvrés, faisant fluctuer l’activité des bureaux de tabac).
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 #### Bibliographie
 

@@ -254,10 +254,8 @@ Par amendement gouvernemental n° II-2183 du 18 janvier 2025, la loi de finances
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : évolution des crédits ouverts en LFI 2024, programmés en PLF 2025 et ouverts en LFI 2025 à périmètre courant (AE et CP, en M€ et en %)
-
 <!-- tableau id=p014-t149 pages=14 -->
-Tableau n° 1 : évolution des crédits ouverts en LFI 2024, programmés en PLF 2025 et ouverts en LFI 2025 à périmètre courant (AE et CP, en M€ et en %)
+- **Titre** : Tableau n° 1 : évolution des crédits ouverts en LFI 2024, programmés en PLF 2025 et ouverts en LFI 2025 à périmètre courant (AE et CP, en M€ et en %)
 
 | en M€ | LFI 2024 | PLF 2025 | LFI 2025 | LFI 2024/LFI 2025 |
 | --- | --- | --- | --- | --- |
@@ -269,9 +267,9 @@ Tableau n° 1 : évolution des crédits ouverts en LFI 2024, programmés en PLF 
 | › P.156 | 8 138 | 8 209 | 8 137 | -0,01 % |
 | › P.218 | 1 055 | 984 | 964,30 | -8,58 % |
 | › P.302 | 1 707 | 1 778 | 1 758 | 2,96 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### B - Des hypothèses de programmation reposant sur de fortes économies insuffisamment documentées
 
@@ -301,10 +299,8 @@ Les dépenses exceptionnelles et les nouvelles dépenses pérennes - qui se comp
 
 La gestion sous le régime des services votés a été conforme aux orientations de la circulaire du Premier ministre du 12 décembre 2024 et de la circulaire du 30 décembre 2024 du ministre chargé de l’économie et de la ministre chargée du budget. Une note conjointe du secrétariat général et du CBCM en date du 15 janvier 2025 a en effet limité la consommation des crédits à la stricte continuité du service public, listé les dépenses autorisées et rappelé l’obligation de mettre en place un contrôle interne utile à la demande d’arbitrages6, obligation respectée par les deux directions opérationnelles.
 
-###### Tableau n° 2 : exécution par programme des crédits en services votés (AE et CP, en M€ et en %)
-
 <!-- tableau id=p016-t340 pages=16 -->
-Tableau n° 2 :  exécution par programme des crédits en services votés (AE et CP, en M€ et en %)
+- **Titre** : Tableau n° 2 :  exécution par programme des crédits en services votés (AE et CP, en M€ et en %)
 
 |  | T2 › LFI 2024 | T2 › Plafond | T2 › Exécution | T2 › En % LFI 2024 | HT2 › LFI 2024 | HT2 › Plafond | HT2 › Mise à disposition | HT2 › Exécution | HT2 › En % LFI 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -318,9 +314,9 @@ Tableau n° 2 :  exécution par programme des crédits en services votés (AE et
 | P302 |  |  |  |  |  |  |  |  |  |
 | AE | 1 329,38 | 332,34 | Non fourni |  | 410,01 | 102,50 | 81,61 | 47,18 | 11,5 % |
 | CP | 1 329,38 | 332,34 | 224,22 | 16,9 % | 377,58 | 94,39 | 80,18 | 38,81 | 10,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Dans l’ensemble, pendant la période des services votés, les crédits consommés ont été très inférieurs aux crédits ouverts (25 % des crédits disponibles de la loi de finances pour 2024 majorés des reports de fonds de concours publiés). En dehors du titre 2, la consommation des crédits a été ralentie, sans que soient dégagées des économies sur l’exercice.
 
@@ -465,10 +461,8 @@ La LFI pour 2025 acte une reprise des réductions d’emplois (-515 ETP), essent
 
 Le schéma d’emplois réalisé en 2025 dépasse la cible prévue en LFI avec un solde négatif de 553 ETP. Les réductions d’emplois ont été finalement plus significatives sur le programme 218 (-57 ETP au lieu de -10) en raison d’un freinage des recrutements en début d’année et de mouvements importants dans les cabinets ministériels en fin d’année. Les arrivées en fin d’année, traitées en recourant au paiement d’acomptes, n’ont pas été prises en compte dans les emplois. Si ces entrées avaient été traitées « en gestion administrative », au même titre que les sorties, comme sur le reste de la mission, le schéma d’emploi aurait été respecté. Le responsable du programme 218 a prévu d’adopter cette méthode en 2026, au lieu de décompter les emplois sur la base des données réelles de paie. La montée en puissance des systèmes d’information de ressources humaines devrait le permettre dans des conditions techniques et opérationnelles sécurisées, en lien avec la direction du budget et en cohérence avec les normes budgétaires16.
 
-###### Tableau n° 3 : schéma d’emplois de la mission (périmètre courant, en ETP)
-
 <!-- tableau id=p021-t501 pages=21 -->
-Tableau n° 3 :  schéma d’emplois de la mission (périmètre courant, en ETP)
+- **Titre** : Tableau n° 3 :  schéma d’emplois de la mission (périmètre courant, en ETP)
 
 | Exécution | 2021 | 2022 | 2023 | 2024 | LFI 2025 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -476,9 +470,9 @@ Tableau n° 3 :  schéma d’emplois de la mission (périmètre courant, en ETP)
 | Programme 218 | -25 | -53 | 55 | 71 | -10 | -57 |
 | Programme 302 | -178 | 19 | -11 | 48 | 45 | 45 |
 | Total mission | -1 981 | -1 549 | -1 004 | -128 | -515 | -553 |
-<!-- /tableau -->
 
-Source : SG MEF
+- **Source** : SG MEF
+<!-- /tableau -->
 
 Le schéma d’emploi a été réalisé à un niveau proche de sa cible en 2025, le nombre d’emplois supprimés par rapport à 2024 étant en légère hausse. Bien que le plafond d’emplois ait été continument et significativement abaissé de 2021 à 2024. Il excédait de 1,9 % la consommation d’emplois constatée de 2022 à 2023, puis de 1,7 % en 2024 et 2025, ce qui reste contraire à l’article 12 de la loi de programmation des finances publiques 2023-202717. La mise en cohérence du plafond des autorisations d’emplois doit donc être réalisée car ce seuil dépasse la vacance frictionnelle et laisse certainement perdurer un volant important de postes vacants.
 
@@ -487,10 +481,8 @@ Le schéma d’emploi a été réalisé à un niveau proche de sa cible en 2025,
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 4 : évolution des effectifs de la mission à périmètre courant (en ETPT)
-
 <!-- tableau id=p022-t189 pages=22 -->
-Tableau n° 4 : évolution des effectifs de la mission à périmètre courant (en ETPT)
+- **Titre** : Tableau n° 4 : évolution des effectifs de la mission à périmètre courant (en ETPT)
 
 | en ETPT | 2022 | 2023 | 2024 | 2025 | Évolution 2025/2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -499,9 +491,9 @@ Tableau n° 4 : évolution des effectifs de la mission à périmètre courant (e
 | Exécution du plafond d'emplois | 114 119 | 112 783 | 112 380 | 112 216 | -163 |
 | Écart entre plafond et exécution | - 2 246 | - 2 217 | - 1 902 | -1 912 | -10 |
 | Écart en % | - 1,9 % | - 1,9 % | - 1, 7% | -1,7% | - |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Principale concernée, la DGFiP estime néanmoins nécessaire de conserver une vacance frictionnelle d'au moins 1 %, pour éviter de dépasser le plafond d’emploi quels que soient les flux de sortie, parfois mal anticipés18.
 
@@ -522,19 +514,17 @@ Les crédits de titre 2 ont toutefois été exécutés 159,9 M€ en-dessous des
 
 Ainsi, la fongibilité asymétrique reste importante sur le programme 156, et s’étend désormais au programme 302 – Facilitation et sécurisation des échanges. Comme les années précédentes, la DGFiP a financé ses projets informatiques à hauteur de 60 M€ en 2025 par fongibilité asymétrique, dont 50 M€ dès le mois d’avril. Ces mouvements résultent des marges dégagées, en exécution du titre 2, à la fois d’un moindre coût des mesures catégorielles et d’économies plus importantes que prévu sur les dépenses exceptionnelles (à la non-exécution de la mesure exceptionnelle de garantie individuelle du pouvoir d’achat pour 37,2 M€, au rachat du compte épargne-temps, aux primes de restructuration, etc.) et sur le glissement vieillesse-technicité « solde ». Au final, l’exécution du titre 2 sur ce programme est inférieure de 86,48 M€ au budget initial.
 
-###### Tableau n° 5 : mouvements de fongibilité asymétrique sur la mission (2020-2025)
-
 <!-- tableau id=p023-t605 pages=23 -->
-Tableau n° 5 : mouvements de fongibilité asymétrique sur la mission (2020-2025)
+- **Titre** : Tableau n° 5 : mouvements de fongibilité asymétrique sur la mission (2020-2025)
 
 | Montants en M€ (AE=CP) | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 156 | 49,15 | 48,31 | 50,00 | 54,87 | 95,7 | 60 |
 | Programme 302 | - | - | - | - | 2,4 | 7,8 |
 | Programme 218 | 4,3 | - | - | - | - | - |
-<!-- /tableau -->
 
-Source : SG MEF, DGFiP et DGDDI
+- **Source** : SG MEF, DGFiP et DGDDI
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -566,10 +556,8 @@ Les dépenses « métier » sont les plus conséquentes, avec 675,3 M€ de cré
 
 Au final, ce sont les autres dépenses de fonctionnement courant qui connaissent la plus forte baisse d’une exécution à l’autre, de 16,1 % en crédits de paiement et de 11,3 % en autorisations d’engagement.
 
-###### Graphique n° 8 : dépenses de fonctionnement par briques (en M€)
-
 <!-- tableau id=p025-t292 pages=25 -->
-Graphique n° 8 :  dépenses de fonctionnement par briques (en M€)
+- **Titre** : Graphique n° 8 :  dépenses de fonctionnement par briques (en M€)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -582,9 +570,9 @@ Graphique n° 8 :  dépenses de fonctionnement par briques (en M€)
 | › | LFI 2025 | 534,0 |  | 422,1 |  | 635,7 |  | 167,5 |  |
 | › | Exécution 2024 | 428,6 | 498,4 |  |  | 678,5 |  | 193,4 |  |
 | › | - | 200,0 400,0 Immobilier | 600,0 800,0 Informatique |  | 1 000,0 Métier | 1 200,0 1 400,0 Autres | 1 | 600,0 1 | 800,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces « autres dépenses » comprennent les dépenses de communication, en net recul en 2025. La campagne d’information sur l’impôt sur le revenu a été abandonnée, en raison des services votés (1,5 M€) puis du moratoire instauré par le Premier ministre par circulaire du 4 octobre 2025 à la suite de la mission « État efficace ». Ce moratoire a conduit à l’annulation de 5,0 M€ du budget (0,5 M€ à la DGFiP), qui n’avaient pas été préalablement gelés par le CBCM. Une dérogation a été accordée à la campagne de communication sur le déploiement de la facturation électronique en septembre 2026, après une réduction substantielle des coûts prévus, pour un montant engagé de 1,8 M€ (sur un total de 2,2 M€ pour le programme 156).
 
@@ -629,10 +617,8 @@ Source : Cour des comptes
 
 L’investissement s’est concentré principalement sur l’informatique et l’immobilier, avec des rythmes d’exécution différenciés selon les programmes.
 
-###### Tableau n° 6 : crédits d’investissement votés et exécutés en 2025 (en M€ et en %)
-
 <!-- tableau id=p026-t594 pages=26 -->
-Tableau n° 6 :  crédits d’investissement votés et exécutés en 2025 (en M€ et en %)
+- **Titre** : Tableau n° 6 :  crédits d’investissement votés et exécutés en 2025 (en M€ et en %)
 
 | Programme | AE › LFI | AE › Exécution | AE › Taux d’exécution | CP › LFI | CP › Exécution | CP › Taux d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -640,9 +626,9 @@ Tableau n° 6 :  crédits d’investissement votés et exécutés en 2025 (en M�
 | P. 218 | 38,1 | 19,8 | 52,9 % | 47,0 | 23,2 | 49,5 % |
 | P. 302 | 106,0 | 96,5 | 91,0 % | 87,7 | 66,2 | 75,5 % |
 | Mission | 286,4 | 258,7 | 90,3 % | 284,2 | 227,3 | 80,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
@@ -720,10 +706,8 @@ Pour le programme 218, la légère hausse de 1,1 % de ces charges provient surto
 
 Le montant des charges à payer du programme 302 s’établit à 8,9 M€ en 2025, soit un niveau inférieur de 13,6 % à celui arrêté fin 2024, attestant d’un paiement des factures des fournisseurs plus efficace.
 
-###### Tableau n° 7 : charges à payer en fin d’exercice (en M€ et en %)
-
 <!-- tableau id=p030-t442 pages=30 -->
-Tableau n° 7 :  charges à payer en fin d’exercice (en M€ et en %)
+- **Titre** : Tableau n° 7 :  charges à payer en fin d’exercice (en M€ et en %)
 
 | Programme | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025* | Évolution 24-25 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -731,9 +715,9 @@ Tableau n° 7 :  charges à payer en fin d’exercice (en M€ et en %)
 | P. 218 | 22 | 22,6 | 22,1 | 20,2 | 25,8 | 25,1 | 25,4 | 1,1 % |
 | P. 302 | 13,5 | 17,5 | 12 | 10,7 | 13,8 | 10,3 | 8,9 | -13,6 % |
 | Total de la mission | 60 | 76,6 | 73,7 | 74,7 | 83,7 | 77,4 | 82,6 | 6,7 % |
-<!-- /tableau -->
 
-Source : secrétariat général des MEF. *Données au 31 janvier 2026
+- **Source** : secrétariat général des MEF. *Données au 31 janvier 2026
+<!-- /tableau -->
 
 #### B - Des restes à payer significatifs
 
@@ -742,10 +726,8 @@ Les restes à payer correspondent à des dépenses engagées dont le paiement in
 <!-- p. 31 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
-###### Tableau n° 8 : restes à payer en fin d’exercice (en CP, en M€)
-
 <!-- tableau id=p031-t134 pages=31 -->
-Tableau n° 8 : restes à payer en fin d’exercice (en CP, en M€)
+- **Titre** : Tableau n° 8 : restes à payer en fin d’exercice (en CP, en M€)
 
 | Programme | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Évolution 24-25 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -753,9 +735,9 @@ Tableau n° 8 : restes à payer en fin d’exercice (en CP, en M€)
 | P 218 | 301,7 | 295,9 | 283,2 | 276,3 | 301,8 | 281,6 | 282,9 | 0,5 % |
 | P 302 | 166,8 | 174,9 | 169,9 | 185,3 | 208,8 | 247,9 | 290,5 | 17,2 % |
 | Total de la mission | 1 002,8 | 1 085,8 | 1 128,3 | 1 216,1 | 1 454,1 | 1 513,7 | 1 581,6 | 4,5 % |
-<!-- /tableau -->
 
-Source : secrétariat général des MEF. Le montant des restes à payer est corrigé de celui des avances payées non récupérées.
+- **Source** : secrétariat général des MEF. Le montant des restes à payer est corrigé de celui des avances payées non récupérées.
+<!-- /tableau -->
 
 Les restes à payer sont en hausse continue depuis 2019, ceux du programme 156 ayant presque doublé en sept exercices. Leur hausse de 25,6 M€ en 2025 provient de dépenses liées aux baux et travaux immobiliers, aux contrats énergétiques et aux engagements informatiques. Des travaux d’inventaire, non transmis aux rapporteurs, viendront selon la DGFiP préciser ces éléments : sur les 1 008,17 M€ restant à payer fin 2025, 487,12 M€ seront imputés en CP en 2026 pour consommer les AE engagées en 2025, de sorte que le stock des restes à payer devrait passer à 521,05 M€ en 2026, puis à 69,71 M€ en 2028 (correspondant aux dernières tranches d’un cycle de marchés), avant de repartir à la hausse de 219 M€.
 
@@ -792,10 +774,8 @@ Le programme 156 placé sous la responsabilité de la directrice générale des 
 
 Ce programme a consommé 8,02 Md€ d’AE et 8,00 Md€ de CP, en très légère hausse de 0,31 % en AE et de 0,53 % en CP par rapport à 2024. La consommation est de 6,81 Md€ (+0,9 %) de titre 2 et de 1,21 Md€ en AE et 1,19 Md€ en CP hors titre 2.
 
-###### Tableau n° 9 : évolution des dépenses du programme 156 – exécution (CP, en M€)
-
 <!-- tableau id=p033-t442 pages=33 -->
-Tableau n° 9 : évolution des dépenses du programme 156 – exécution (CP, en M€)
+- **Titre** : Tableau n° 9 : évolution des dépenses du programme 156 – exécution (CP, en M€)
 
 | P. 156 (CP) | Exécution 2024 | Exécution 2025 | Écart (M€) | Écart (%) |
 | --- | --- | --- | --- | --- |
@@ -805,9 +785,9 @@ Tableau n° 9 : évolution des dépenses du programme 156 – exécution (CP, en
 | Investissement (titre 5) | 133,61 | 137,82 | 4,21 | 3,15 % |
 | Intervention (titre 6) | 0,54 | 0,50 | -0,04 | -7,93 % |
 | Total | 7 959,20 | 8 001,32 | 42,20 | 0,53 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### A - Un cadre d’objectifs non contractuel
 
@@ -822,18 +802,16 @@ Au-delà des efforts de la DGFiP pour atteindre les objectifs qu’elle s’est 
 
 L’absence de cadre contraignant révèle ses limites. Ainsi, si le schéma d’emploi a été durci dans la LFI 2025, il a ensuite été adouci en 2026 par rapport à cette feuille de route.
 
-###### Tableau n° 10 : schéma d’emplois du programme 156
-
 <!-- tableau id=p034-t339 pages=34 -->
-Tableau n° 10 :  schéma d’emplois du programme 156
+- **Titre** : Tableau n° 10 :  schéma d’emplois du programme 156
 
 | Années | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
 | Cadre d’objectifs et de moyens | - 850 | - 450 | 0 | - 850 | - 850 |
 | Réalisations ou LFI | - 1 048 | - 247 | - 541 | -550 | nd |
-<!-- /tableau -->
 
-Source : SG des MEF, DGFiP et PLF 2026
+- **Source** : SG des MEF, DGFiP et PLF 2026
+<!-- /tableau -->
 
 La DGFiP recense trois cibles dont l’atteinte en 2027 est ambitieuse, qui constituent des points de vigilance :
 
@@ -863,10 +841,8 @@ La feuille de route de lutte contre toutes les fraudes aux finances publiques a 
 
 Depuis 2023, 780 emplois ont été implantés : 622 au titre de la lutte contre la fraude (incluant le contrôle fiscal et la prévention avec l’accompagnement des entreprises) et 158 pour mieux recouvrer les amendes. Un peu plus de 50 % de l’objectif de renforts pour 2027 a ainsi été réalisé.
 
-###### Tableau n° 11 : synthèse des renforts lutte contre la fraude et recouvrement des amendes (en ETPT)
-
 <!-- tableau id=p035-t564 pages=35 -->
-Tableau n° 11 :  synthèse des renforts lutte contre la fraude et recouvrement des amendes (en ETPT)
+- **Titre** : Tableau n° 11 :  synthèse des renforts lutte contre la fraude et recouvrement des amendes (en ETPT)
 
 | Années | 2023 | 2024 | 2025 | Cumul |
 | --- | --- | --- | --- | --- |
@@ -874,9 +850,9 @@ Tableau n° 11 :  synthèse des renforts lutte contre la fraude et recouvrement 
 | Accompagnement des entreprises | 46 | 21 | 0 | 67 |
 | Recouvrement des amendes | 64 | 75 | 19 | 158 |
 | Total | 281 | 352 | 147 | 780 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 En 2025, malgré la révision de la trajectoire d’emplois prévue pour la DGFiP en LFI (550 suppressions d’emplois), l’implantation des renforts au titre de la lutte contre la fraude s’est poursuivie avec 147 emplois supplémentaires affectés à la lutte contre la fraude et au recouvrement des amendes. À la fin de l’année 2025, c’est ainsi plus de 50 % de l’objectif affiché pour 2027 en termes de renfort pour la lutte contre la fraude qui a été réalisé.
 
@@ -907,19 +883,17 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 L’exécution des CP se décompose en 353,4 M€ de dépenses de fonctionnement et en 98,3 M€ d’investissements pour un total de 451,7 M€, en baisse de 1,8 % par rapport à l’exécution 2024, alors que l’exécution de 2024 avait crû de 43,1 M€. En conséquence de cette baisse, la quasi-totalité des CP de la programmation initiale a été consommée (99,3 %).
 
-###### Tableau n° 12 : dépenses de la brique informatique du programme 156 en 2025 (en M€)
-
 <!-- tableau id=p037-t225 pages=37 -->
-Tableau n° 12 : dépenses de la brique informatique du programme 156 en 2025 (en M€)
+- **Titre** : Tableau n° 12 : dépenses de la brique informatique du programme 156 en 2025 (en M€)
 
 | P. 156 › Informatique | AE › Exécution 2024 | AE › LFI 2025 | AE › Exécution 2025 | AE › Évol. Exec. | CP › Exécution 2024 | CP › LFI 2025 | CP › Exécution 2025 | CP › Évol. Exec. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnement | 400,1 | 348,52 | 350,62 | -12 % | 366,80 | 343,33 | 353,37 | -3,7 % |
 | Investissement | 88,7 | 104,28 | 94,14 | 6 % | 93,10 | 111,45 | 98,31 | 5,6 % |
 | Total | 488,8 | 452,81 | 444,76 | -9 % | 459,90 | 454,78 | 451,68 | -1,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces dépenses se sont concentrées principalement sur la maintenance en condition opérationnelle des applications (dépenses récurrentes d’infrastructures nécessaires au fonctionnement des systèmes), des supports techniques (équipement en logiciels et en matériel bureautique et portable), l’investissement dans les infrastructures (serveurs notamment) et les applications supports et transverses (référentiels métiers par exemple), enfin et surtout, dans la poursuite des huit grands projets identifiés par la direction interministérielle du numérique 25.
 
@@ -954,10 +928,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 Les gains attendus pour des projets d’importance comme « Ficoba 3 »35, dédié à la restitution des comptes bancaires, « Pilat » (outil de suivi et de contrôle du contrôle fiscal)36, Pilier 2 (pour le projet BEPS) ou « Paysage », visant à sécuriser l’outil de paie des fonctionnaires (dont la livraison était attendue en 2025), ne sont pas réalisés, achevés ou actualisés. Ceux relatifs au projet « recouvrement optimisé des créances du secteur public »37 ne sont pas précisés.
 
-###### Tableau n° 13 : coûts et durées des principaux projets informatiques de la DGFiP38
-
 <!-- tableau id=p039-t238 pages=39 -->
-Tableau n° 13 : coûts et durées des principaux projets informatiques de la DGFiP38
+- **Titre** : Tableau n° 13 : coûts et durées des principaux projets informatiques de la DGFiP38
 
 | Nom du projet | Coût complet (M€) › Référence validée DINUM | Coût complet (M€) › Actua-lisation | Coût complet (M€) › Variation (%) | Durée totale (mois) › Référence DINUM | Durée totale (mois) › Actua-lisation | Durée totale (mois) › Variation (%) | Fin estimée › En 2024 | Fin estimée › En 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,9 +942,9 @@ Tableau n° 13 : coûts et durées des principaux projets informatiques de la DG
 | Paysage | 41,7 | 74,5 | 79 % | 74 | 170 | 130 % | Juillet 2025 | Décembre 2028 |
 | Unification du recouvrement fiscal | 34,6 | 37,1 | 7 % | 72 | 96 | 33 % | Décembre 2027 | Décembre 2027 |
 | Total | 479,4 | 707,6 | 48 % | 524 | 748 | 43 % |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partie des données DGFiP. Note : l’actualisation est issue d’une auto-évaluation réalisée par la DGFiP.
+- **Source** : Cour des comptes à partie des données DGFiP. Note : l’actualisation est issue d’une auto-évaluation réalisée par la DGFiP.
+<!-- /tableau -->
 
 Le coût complet actualisé des huit projets passe de 479,4 M€ selon les dernières références validées par la DINUM à 707,6 M€ (+ 48 % contre 16 % en 2024), tandis que la durée totale passe de 524 à 748 mois cumulés (+ 43 % contre 27 % en 2024), les derniers chiffres fournis étant ceux du rapport annuel de performance pour 2025. Le projet « facturation électronique » a fait l’objet d’un redimensionnement de 2024 à 2025, passant de 231,0 M€ à 194,5 M€, pour permettre de respecter les délais imposés par la loi de finances pour 2024, avant d’être de nouveau actualisé à 288,1 M€ dans ce rapport.
 
@@ -1050,10 +1022,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 43
 
-###### Tableau n° 14 : liste des impositions transférées de la DGDDI à la DGFiP (2019-2025)
-
 <!-- tableau id=p043-t136 pages=43 -->
-Tableau n° 14 :  liste des impositions transférées de la DGDDI à la DGFiP (2019-2025)
+- **Titre** : Tableau n° 14 :  liste des impositions transférées de la DGDDI à la DGFiP (2019-2025)
 
 |  | Fiscalités transférées |  | Date |
 | --- | --- | --- | --- |
@@ -1074,26 +1044,24 @@ Tableau n° 14 :  liste des impositions transférées de la DGDDI à la DGFiP (2
 | ›› Taxes à transférer |  | Date |  |
 | ›› Majoration en outre-mer de la taxe sur le transport aérien de passagers (compétence de la DGAC) |  | 01/01/2026 |  |
 | › Accises sur les énergies (ex TICPE et TSC) : transfert de la déclaration, du recouvrement et du traitement de l’ensemble des demandes de remboursements |  | 01/01/2027 |  |
-<!-- /tableau -->
 
-Source : DGFiP, DGDDI
+- **Source** : DGFiP, DGDDI
+<!-- /tableau -->
 
 Pour lui permettre de faire face à ces nouvelles missions, les emplois associés à la mission fiscale de la douane sont progressivement transférés à la DGFiP. Le besoin en emplois de la DGFiP pour la reprise globale des taxes douanières transférées a été évalué à 392 ETP et la baisse de charge corrélative à la DGDDI à 495 ETP. Des gains d’emplois, estimés à 102 ETP, doivent être réalisés grâce aux dématérialisations et aux simplifications opérées.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 15 : chronique des transferts d’effectifs à la DGFiP au titre des missions fiscales
-
 <!-- tableau id=p044-t149 pages=44 -->
-Tableau n° 15 : chronique des transferts d’effectifs à la DGFiP au titre des missions fiscales
+- **Titre** : Tableau n° 15 : chronique des transferts d’effectifs à la DGFiP au titre des missions fiscales
 
 | (en ETPT) | LFI 2022 | LFI 2023 | LFI 2024 | LFI 2025 | PLF 2026 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Transferts de fiscalité | 144 | 35 | 52 | 0 | 26 | 257 |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 Toutefois, les mesures de transfert d’emplois effectuées ne s’étant pas traduites par des départs d’agents vers la DGFiP dans des proportions équivalentes (seuls 27 agents ont été détachés à la DGFiP), les transferts d’emplois ont eu pour effet d’atténuer l’effet positif du schéma d’emplois hors transferts.
 
@@ -1228,19 +1196,17 @@ La seconde dépense fiscale (DF n° 710109 « Exclusion de la base d’impositio
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 17 : coût budgétaire effectif et prévisionnel des dépenses fiscales rattachées à la mission 2023-2025 (M€)
-
 <!-- tableau id=p052-t149 pages=52 -->
-Tableau n° 17 : coût budgétaire effectif et prévisionnel des dépenses fiscales rattachées à la mission 2023-2025 (M€)
+- **Titre** : Tableau n° 17 : coût budgétaire effectif et prévisionnel des dépenses fiscales rattachées à la mission 2023-2025 (M€)
 
 | Dépense fiscale | Objectif | Réalisation 2023 | Prévision 2024 | Prévision › 2025 › PLF2025 | Prévision › 2025 › PLF 2026 |
 | --- | --- | --- | --- | --- | --- |
 | DF 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréée | Orienter certains contribuables vers les centres de gestion ou une association agréée (art. 199 quater B du CGI) | 131 | 136 | 140 | 143 |
 | DF 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion | Exclure de la base d’imposition de la TVA les marges commerciales postérieures à la fabrication ou à l’importation des tabacs manufacturés dans les départements d’outre-mer (art. 298 sexdecies du CGI) | 17 | 16 | 18 | 16 |
 | TOTAL |  | 148 | 151 | 157 | 158 |
-<!-- /tableau -->
 
-Source : annexes au PLF 2024 et 2025, Évaluation des voies et moyens (tome 2)
+- **Source** : annexes au PLF 2024 et 2025, Évaluation des voies et moyens (tome 2)
+<!-- /tableau -->
 
 ### II - L’évolution de la dépense totale sur moyenne période
 
@@ -1299,10 +1265,8 @@ ANNEXES
 
 55
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire
-
 <!-- tableau id=p055-t161 pages=55 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

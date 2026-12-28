@@ -33,7 +33,6 @@ errata: []
 # PLFSS 2019
 
 <!-- p. 3 -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 3 -->
 
 # SOMMAIRE
 
@@ -55,7 +54,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 • PLFSS 2019 - Annexe 6 -->
 
 L’article LO 111-4 III-6° du code de la sécurité sociale prévoit qu’est joint au projet de loi de financement de l’année une annexe « détaillant les mesures ayant affecté les champs respectifs d’intervention de la sécurité sociale, de l’Etat et des autres collectivités publiques, ainsi que l’effet de ces mesures sur les recettes, les dépenses et les tableaux d’équilibre de l’année des régimes obligatoires de base de sécurité sociale, du régime général et des organismes concourant au financement de ces régimes, et présentant les mesures destinées à assurer la neutralité des opérations pour compte de tiers effectuées par les régimes obligatoires de base de sécurité sociale et les organismes concourant à leur financement pour la trésorerie desdits régimes et organismes ».
 
@@ -69,7 +67,6 @@ L’article L. 139-2 du code de la sécurité sociale définit le principe de ne
 
 <!-- p. 5 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 5 -->
 
 # 1. Relations entre l’Etat et la sécurité sociale
 
@@ -89,12 +86,9 @@ L’augmentation des dépenses de prestations versées par la sécurité sociale
 
 <!-- p. 6 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 6 • PLFSS 2019 - Annexe 6 -->
-
-### Tableau 1 – Evolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
 
 <!-- tableau id=p006-t117 pages=6 -->
-Tableau 1 – Evolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
+- **Titre** : Tableau 1 – Evolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
 
 | Prestations versées | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -105,11 +99,10 @@ Tableau 1 – Evolution des montants des prestations versées par les organismes
 | FNAL | 8,5 | 8,4 | 9 | 13,8 | 17,9 | 18,4 |
 | ALT | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0 |
 | Total | 19,3 | 19,8 | 20,9 | 26,3 | 33,2 | 34,6 |
+
+- **Source** : DSS
+- **Note** : La prime d'activité est entrée en vigueur au 1er janvier 2016 et s'est substituée au RSA activité financé jusque-là par le FNSA. A compter de 2016, le montant intègre donc la prime d'activité et les coûts résiduels du RSA activité, du RSA jeunes, du RSA Mayotte du RSA contrats aidés et des primes de fin d'année.
 <!-- /tableau -->
-
-Source: DSS
-
-Note : La prime d'activité est entrée en vigueur au 1er janvier 2016 et s'est substituée au RSA activité financé jusque-là par le FNSA. A compter de 2016, le montant intègre donc la prime d'activité et les coûts résiduels du RSA activité, du RSA jeunes, du RSA Mayotte du RSA contrats aidés et des primes de fin d'année.
 
 Ces prestations donnent lieu, lorsque cela est prévu, à des frais de gestion, dont le montant peut varier en fonction des prestations.
 
@@ -125,7 +118,6 @@ Le mécanisme de compensation a pu prendre plusieurs formes : l’allocation de 
 
 <!-- p. 7 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 7 -->
 
 -A compter de 2006, il a été décidé de mettre en place un nouveau mécanisme reflétant le principe déjà envisagé lors de la création du FOREC, selon lequel des taxes affectées pourraient se substituer à la logique du remboursement par dotations budgétaires du coût des exonérations. La compensation a alors pris la forme d’un panier de recettes fiscales, dont la composition a évolué au fil des années pour refléter notamment l’évolution du coût des exonérations. Pour la première année, une clause de garantie était expressément prévue en comptabilité budgétaire, afin d'opérer, le cas échéant, un ajustement égal à l'écart entre les produits de recettes fiscales transférées à la sécurité sociale et les pertes de recettes liées aux allègements généraux. Pour les exercices suivants, la compensation n’était plus garantie à l’euro en comptabilité budgétaire, mais il était prévu qu’en cas d’écart supérieur à 2% entre le coût des exonérations et le montant des recettes du panier, un rapport soir remis à une commission ad hoc, chargée de donner son avis sur les ajustements à réaliser pour l’exercice suivant. En pratique, cette clause n’a jamais trouvé à s’appliquer, le bilan ayant été relativement équilibré, spontanément ou bien par l’ajustement en LFR des recettes du panier.
 
@@ -141,7 +133,6 @@ Encadré 1 – La rénovation des relations financières entre l’Etat et la s�
 
 <!-- p. 8 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 8 • PLFSS 2019 - Annexe 6 -->
 
 #### 1.1.1.3. Le versement par l’Etat de subventions d’équilibre pour certains régimes spéciaux
 
@@ -155,12 +146,9 @@ Seule la subvention versée à la SNCF est mentionnée dans l’état semestriel
 
 <!-- p. 9 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 9 -->
-
-### Tableau 2 – Subventions d’équilibre de l’Etat versées aux régimes spéciaux (en M€)
 
 <!-- tableau id=p009-t128 pages=9 -->
-Tableau 2 – Subventions d’équilibre de l’Etat versées aux régimes spéciaux (en M€)
+- **Titre** : Tableau 2 – Subventions d’équilibre de l’Etat versées aux régimes spéciaux (en M€)
 
 |  | 2016 | 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -171,9 +159,9 @@ Tableau 2 – Subventions d’équilibre de l’Etat versées aux régimes spéc
 | Subvention versée à la caisse SNCF | 3 266,5 | 3 271,4 | 3 283,5 | 3 303,0 |
 | Subvention versée à la caisse RATP | 636,6 | 680,6 | 709,3 | 736,2 |
 | Total régimes spéciaux | 6 099,2 | 6 151,4 | 6 150,0 | 6 104,9 |
-<!-- /tableau -->
 
-Source: PAP et RAP du PLF 2019
+- **Source** : PAP et RAP du PLF 2019
+<!-- /tableau -->
 
 ### 1.1.2. L’état semestriel des sommes restant dues par l’Etat aux régimes obligatoires de base de sécurité sociale
 
@@ -181,7 +169,6 @@ Encadré 2 – L’état semestriel En vertu de l'article LO. 111-10-1 du code d
 
 <!-- p. 10 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 10 • PLFSS 2019 - Annexe 6 -->
 
 ### Graphique 1 – Dette nette de l’Etat vis-à-vis de la sécurité sociale au 31 décembre depuis 2005 (en M€)
 
@@ -255,7 +242,6 @@ L’état semestriel au 30 juin retrace la situation au 31 décembre de l’ann�
 
 <!-- p. 11 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 11 -->
 
 Pour 2017, les versements effectués au titre des années antérieures n’ont pas été recensés dans l’état semestriel au 30 juin. Ce changement permet ainsi de ne plus scinder, arbitrairement, les versements en fonction de la date de leur réalisation prévisionnelle, conduisant à afficher une vision parfois peu lisible de l’état du respect des échéances. De plus, les versements effectués au titre des années antérieures venaient souvent réduire les montants destinés à financer les dépenses de l’année en cours, ce qui améliorait en apparence le solde de dette entre l’Etat et la sécurité sociale au 30 juin, mais le dégradait ensuite automatiquement dans l’état semestriel au 31 décembre suivant à due concurrence, en l’absence d’ouverture complémentaire de crédits par l’Etat en loi de finances rectificative.
 
@@ -269,12 +255,9 @@ Les corrections de solde portent donc uniquement sur les coûts des dispositifs.
 
 <!-- p. 12 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 12 • PLFSS 2019 - Annexe 6 -->
-
-### Tableau 3 - Situation arrêtée au 30 juin 2018 au titre des exercices 2017 et antérieurs, par caisse ou régime (en M€)
 
 <!-- tableau id=p012-t103 pages=12 -->
-Tableau 3 - Situation arrêtée au 30 juin 2018 au titre des exercices 2017 et antérieurs, par caisse ou régime (en M€)
+- **Titre** : Tableau 3 - Situation arrêtée au 30 juin 2018 au titre des exercices 2017 et antérieurs, par caisse ou régime (en M€)
 
 | NOM DU REGIME | r o g r a m m e | Situation nette au 31/12/2016 actualisée au 30/06/2017 (a) | Versements pour 2016 et antérieurs effectués entre le 1 janvier et le 31 décembre 2017 (b) | Coût total de la mesure en 2017 › [c] | Versements de l'Etat pour 2017 comptabilisés entre le 1er janvier et le 31 décembre 2017 (d) | Situation nette au 31 décembre 2017 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2018 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -305,20 +288,17 @@ Tableau 3 - Situation arrêtée au 30 juin 2018 au titre des exercices 2017 et a
 | ›› CANSSM |  | -1 152 010,86 € | -930 468,71 € | 5 356 458,02 € | 5 808 855,43 € | -673 939,56 € | 0,00 € | -673 939,56 € |
 | ›› AUTRES REGIMES |  | 208 194 691,85 € | 16 534 454,11 € | 5 351 075 902,89 € | 5 310 219 123,80 € | 232 517 016,83 € | 28 811 401,31 € | 261 328 418,14 € |
 | TOTAL GENERAL |  | 332 034 385,51 € | 276 028 537,87 € | 44 350 669 230,01 € | 43 785 313 127,72 € | 621 361 949,93 € | 28 811 401,31 € | 650 173 351,24 € |
-<!-- /tableau -->
 
-Note de lecture : Les montants positifs désignent une dette de l’Etat, les montants négatifs une créance.
+- **Lecture** : Les montants positifs désignent une dette de l’Etat, les montants négatifs une créance.
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 13 -->
 
 #### 1.1.2.3. Evolution de la situation nette de l’Etat arrêtée au 30 juin 2018 par catégorie de dispositifs
 
-### Tableau 4 - Situation arrêtée au 30 juin 2018 au titre des exercices 2015 et antérieurs, par dispositif (en M€)
-
 <!-- tableau id=p013-t121 pages=13-14 -->
-Tableau 4 - Situation arrêtée au 30 juin 2018 au titre des exercices 2015 et antérieurs, par dispositif (en M€)
+- **Titre** : Tableau 4 - Situation arrêtée au 30 juin 2018 au titre des exercices 2015 et antérieurs, par dispositif (en M€)
 
 | DISPOSITIFS | P r o g r a m m e s | Situation nette au 31/12/2016 actualisée au 30/06/2017 (a) | Versements pour 2016 et antérieurs effectués entre le 1 janvier et le 31 décembre 2017 (b) | Coût total de la mesure en 2017 › [c] | Versements de l'Etat pour 2017 comptabilisés entre le 1er janvier et le 31 décembre 2017 (d) | Situation nette au 31 décembre 2017 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2018 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -405,11 +385,9 @@ Tableau 4 - Situation arrêtée au 30 juin 2018 au titre des exercices 2015 et a
 
 <!-- p. 14 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 14 • PLFSS 2019 - Annexe 6 -->
 
 <!-- p. 15 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 15 -->
 
 P r o g
 
@@ -476,7 +454,7 @@ MISSION REGIMES SOCIAUX ET DE RETRAITE 95 832 667,70 -3 467 332,47 3 279 798 137
 Subvention versée à la SNCF 198 95 832 667,70 -3 467 332,47 3 279 798 137,02 3 274 867 332,47 104 230 804,72 0,00 104 230 804,72
 
 <!-- tableau id=p015-t301 pages=15 -->
-6/ DISPOSITIFS RESIDUELS -250 099 415,87 -75 423 495,58 629 983,10 9 258,88 -174 055 196,07 0,00 -174 055 196,07
+- **Titre** : 6/ DISPOSITIFS RESIDUELS -250 099 415,87 -75 423 495,58 629 983,10 9 258,88 -174 055 196,07 0,00 -174 055 196,07
 
 | Allocation de parent isolé (API) | -4 387 946,05 € 0,00 € 236 050,19 € 0,00 € -4 151 895,86 € | 0,00 € -4 151 895,86 € |
 | --- | --- | --- |
@@ -506,7 +484,6 @@ Après ces opérations croisées de reprise de dettes, une circulaire du minist�
 
 <!-- p. 16 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 16 • PLFSS 2019 - Annexe 6 -->
 
 ₋ les échéanciers limitent à trois le nombre des versements dans l’année à raison d’un versement par trimestre au cours des 3 premiers trimestres et au plus tard le 15 septembre (cette règle a été révisée notamment, pour reporter cette dernière échéance au 15 novembre, et en 2015 pour échelonner les versements les plus importants et optimiser la trésorerie de l’ACOSS) ;
 
@@ -528,7 +505,6 @@ Enfin, ce dispositif de conventionnement a été profondément remanié en 2013.
 
 <!-- p. 17 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 17 -->
 
 Outre la simplification pour les responsables de programme qui ne gèrent plus que des versements vers un affectataire unique, l’objectif poursuivi est de ne plus inscrire de dette ni de créance vis-à-vis d’autres régimes que le régime général dans l’état semestriel. Le régime général concentrera en effet le solde. En fin de gestion, et avant la clôture des comptes, il est prévu que l’ACOSS ajuste les versements aux autres régimes en fonction du coût définitif des mesures arrêté sur la base des informations transmises par les régimes et d’une clé établie par la direction de la sécurité sociale.
 
@@ -536,10 +512,8 @@ Outre la simplification pour les responsables de programme qui ne gèrent plus q
 
 L’article L. 131-7 du code de la sécurité sociale définit les mesures visant à garantir les ressources de la sécurité sociale dans le cadre de réductions ou d’exonérations de cotisations de sécurité sociale, prévoyant en particulier la « compensation intégrale aux régimes ». Cette compensation est effectuée dans le cadre de la loi de finances initiale par l’attribution de crédits budgétaires correspondant au montant estimé des avances de trésorerie effectuées par l’ACOSS pour le compte de l’Etat, et est ajustée lors de la loi de finances rectificative. La loi de finances peut également faire exception à l’application de l’article L. 131-7 à condition de prévoir une autre compensation -  le plus souvent par affectation de recette fiscale. Toute non-compensation ne peut être prise ou autorisée que par une disposition de loi de financement de la sécurité sociale, conformément aux dispositions du IV de l’article LO 111-3 du code de la sécurité sociale.
 
-### Tableau 5 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
-
 <!-- tableau id=p017-t371 pages=17 -->
-Tableau 5 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
+- **Titre** : Tableau 5 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’Etat (en Md€)
 
 | Coût des prestations et taux de couverture | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -548,22 +522,18 @@ Tableau 5 – Taux de couverture des dépenses de prestations versées par les o
 | Taux de couverture LFI | 98% | 97% | 97% | 88% |
 | › Remboursements de l’État réalisés | 20,6 | 25,8 | 32,6 | 34,5 |
 | Taux de couverture final | 99% | 98% | 98% | 100% |
+
+- **Source** : DSS.
+- **Lecture** : Le périmètre retenu pour le calcul est celui de l’AAH, de l’ASI, de l’AME, du FNSA, de la prime d’activité (à compter de 2016), du FNAL et de l’ALT. Ces dépenses représentaient en 2016, 99% de l'ensemble des dépenses de prestations effectuées pour le compte de l'Etat.
 <!-- /tableau -->
-
-Source: DSS.
-
-Note de lecture : Le périmètre retenu pour le calcul est celui de l’AAH, de l’ASI, de l’AME, du FNSA, de la prime d’activité (à compter de 2016), du FNAL et de l’ALT. Ces dépenses représentaient en 2016, 99% de l'ensemble des dépenses de prestations effectuées pour le compte de l'Etat.
 
 Le coût des mesures correspond aux dépenses exposées par les organismes de sécurité sociale pour le service des prestations mentionnées ci-dessus. Les remboursements de l’Etat prévus en LFI correspondent aux dotations prévues en LFI et les remboursements de l’Etat réalisés correspondent aux versements aux régimes effectués par l'Etat au titre de l'exercice comprenant les versements faits en application de la loi de finances rectificative (LFR) de l’année. Cela n’intègre pas en revanche les éventuelles opérations exceptionnelles d’apurement des dettes, comme celle réalisée fin 2015.
 
 <!-- p. 18 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 18 • PLFSS 2019 - Annexe 6 -->
-
-### Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
 
 <!-- tableau id=p018-t090 pages=18 -->
-Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
+- **Titre** : Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
 
 | Mesures d’exonérations et taux de couverture | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -572,9 +542,9 @@ Tableau 6 – Taux de couverture des mesures ciblées d’exonérations (en Md�
 | Taux de couverture LFI | 100% | 103% | 103% | 100% |
 | › Remboursements de l’État réalisés | 2,9- | 3,3 | 3,6 | 6,1 |
 | Taux de couverture final | 92% | 98% | 98% | 100% |
-<!-- /tableau -->
 
-Source: DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 Les remboursements de l’Etat réalisés correspondent aux montants des compensations d’exonérations effectivement versées aux régimes de base intégrant les versements effectués sur les dotations votées en LFI et les abondements éventuels votés en LFR. Cet indicateur ne prend pas en compte la compensation par affectation de recettes fiscales pour les déductions heures supplémentaires et services à la personne. L’ensemble est retracé dans l’état semestriel des montants restant dus par l’État aux régimes obligatoires de base (cf. supra).
 
@@ -588,7 +558,6 @@ La fraction de TVA se décompose de la manière suivante :
 
 <!-- p. 19 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 19 -->
 
 40 000,00
 
@@ -643,7 +612,6 @@ Il est également procédé à des transferts de recettes :
 
 <!-- p. 20 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: 20 • PLFSS 2019 - Annexe 6 -->
 
 -un montant de 40 M€ est prélevé sur la fraction de TSCA automobile affectée à la CNAF, à titre transitoire, pour financer un montant total de 140 M€ de dotation à Action logement, dans l’attente de la montée en charge de la TSCA sur une nouvelle assiette (convention assurance décès emprunteur) mise en œuvre en PLF. Cette perte est ainsi compensée à due concurrence ;
 
@@ -669,7 +637,6 @@ Ces transferts sont rendus possibles par l’amélioration de la conjoncture éc
 
 <!-- p. 21 -->
 <!-- entete-page: Relations entre l’Etat et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 21 -->
 
 ## 1.3. L’affectation et le recouvrement des recettes, prélèvements et des impôts et taxes de sécurité sociale (cf. tableaux annexes)
 
@@ -683,7 +650,6 @@ Les tableaux annexes « évolution de la répartition des impositions affectées
 
 <!-- p. 22 -->
 <!-- entete-page: Relations entre les autres collectivités publiques et la sécurité sociale -->
-<!-- pied-page: 22 • PLFSS 2019 - Annexe 6 -->
 
 # 2. Relations entre les autres collectivités publiques et la sécurité sociale
 
@@ -715,7 +681,6 @@ Cette avance a permis que la branche famille ne soit pas en découvert systémat
 
 <!-- p. 23 -->
 <!-- entete-page: Relations entre les autres collectivités publiques et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 23 -->
 
 \2010. Il n’y a pas eu d’actualisation (ou d’ajustement) de cette avance depuis et il a été convenu suite à concertation entre l’Etat, la CNAF et les départements, qu’à compter de l’exercice 2016, cette avance serait gelée mais que la charge financière ou le coût en trésorerie représenté par ce décalage serait facturé annuellement par les CAF à chaque département.
 
@@ -737,7 +702,6 @@ Jusqu’en 2016, l’ACOSS recouvrait notamment et comptabilisait en compte de t
 
 <!-- p. 24 -->
 <!-- entete-page: Relations entre les autres collectivités publiques et la sécurité sociale -->
-<!-- pied-page: 24 • PLFSS 2019 - Annexe 6 -->
 
 L’article 16 de la LFSS pour 2017 pose le principe d’une compétence partagée des deux réseaux du RSI et de l’activité de recouvrement dans l’exercice des principales missions de recouvrement des cotisations sociales dues par les travailleurs indépendants (l’accueil et l’information, la collecte et le traitement des déclarations de revenus, le calcul et l’appel des cotisations et contributions, le recouvrement amiable et contentieux, la gestion des réclamations et celle du contentieux du recouvrement).
 
@@ -765,7 +729,6 @@ Par ailleurs, le recouvrement de la contribution sociale de solidarité des soci
 
 <!-- p. 25 -->
 <!-- entete-page: Relations entre les autres collectivités publiques et la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 25 -->
 
 ### 2.2.2. Recouvrement pour le compte de l’Etat et d’autres entités publiques ou organismes tiers
 
@@ -793,7 +756,6 @@ La branche recouvrement du régime général est rémunérée pour cette mission
 
 <!-- p. 26 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: 26 • PLFSS 2019 - Annexe 6 -->
 
 # 3. Relations entre les organismes de sécurité sociale
 
@@ -819,7 +781,6 @@ Par ailleurs, les mécanismes de compensation au sein de la branche vieillesse o
 
 <!-- p. 27 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 27 -->
 
 Deux mécanismes de compensation subsistent au titre de la branche AT-MP : une compensation entre le régime général et le régime des salariés agricoles qui devrait représenter en 2016 encore 121 M€ et une surcompensation interprofessionnelle entre le régime général et le régime spécial de sécurité sociale dans les mines qui devait représenter en 2016 environ 289 M€. Dans les deux cas, ces mécanismes aboutissent au financement par le régime général d’une partie voire de l’intégralité des rentes AT-MP des salariés agricoles et de la CANSSM au titre de la compensation du déclin démographique de ces régimes.
 
@@ -845,7 +806,6 @@ La branche famille, unifiée, n’est pas concernée par les mécanismes de soli
 
 <!-- p. 28 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: 28 • PLFSS 2019 - Annexe 6 -->
 
 Enfin, la branche AT-MP opère un transfert vers la branche maladie au titre de la sous-déclaration des accidents du travail et maladies professionnelles, qui s’élève à 1 Md€.
 
@@ -879,15 +839,13 @@ Les mécanismes de transfert coexistent avec des mécanismes d’intégration fi
 | ››› Marins | Intégration financière - PUMA | Intégration financière (4) | Subvention d'équilibre (3) |
 | ›› CRPCEN | Intégration financière - PUMA |  |  |
 | › Banque de France |  |  | Contribution employeur |
+
+- **Source** : DSS (SDEPF, 5A, 6A)
+- **Lecture** : Les zones grisées indiquent que le risque n'est pas couvert par le régime. Les zones bleu clair indiquent qu’aucun mécanisme d’équilibrage n’est prévu et que les branches ou régimes ne sont pas équilibrés par des sources de financement extérieur ou des cotisations d’équilibre des employeurs. La branche famille ne figure pas dans ce tableau, ses comptes étant tous intégrés au régime général. En dehors du régime général, seuls les régimes vieillesse des professions libérales (CNAVPL), des agents des collectivités locales (CNRACL), de la caisse nationale des barreaux français (CNBF), les branches AT du régime des cultes et de la banque de France et les branches AT et vieillesse du régime des clercs et employés de notaire (CRPCEN) et du régime des exploitants agricoles ne bénéficient pas d’un mécanisme d’équilibrage. (1) La branche maladie du régime des fonctionnaires et des ouvriers de l'Etat et des collectivités locales ne sert que des prestations d'invalidité équilibrées par une contribution de l'employeur. Pour le risque maladie, les bénéficiaires de ces régimes sont rattachés à la CNAMTS. (2) L'intégration financière dans le cadre de la PUMA n'est pas intégrale. En effet, certaines prestations spécifiques aux régimes restent hors du périmètre d'équilibrage de la PUMA et sont financées principalement par une contribution à la charge de l'employeur. (3) Les subventions d'équilibre sont des transferts de l'Etat mais ne sont pas, à l’exception de la subvention versée à la SNCF, des dispositifs d’équilibrage au sens strict au sens où leurs montants, calculés sur la base d'un déficit prévisionnel du régime et arrêtés en loi de finances, ne garantissent pas l’équilibre des comptes. (4) Le risque AT-MP du régime des marins est rattaché à la branche maladie et donc financé par intégration financière au régime général dans le cadre de la PUMA.
 <!-- /tableau -->
-
-Source : DSS (SDEPF, 5A, 6A)
-
-Note de lecture : Les zones grisées indiquent que le risque n'est pas couvert par le régime. Les zones bleu clair indiquent qu’aucun mécanisme d’équilibrage n’est prévu et que les branches ou régimes ne sont pas équilibrés par des sources de financement extérieur ou des cotisations d’équilibre des employeurs. La branche famille ne figure pas dans ce tableau, ses comptes étant tous intégrés au régime général. En dehors du régime général, seuls les régimes vieillesse des professions libérales (CNAVPL), des agents des collectivités locales (CNRACL), de la caisse nationale des barreaux français (CNBF), les branches AT du régime des cultes et de la banque de France et les branches AT et vieillesse du régime des clercs et employés de notaire (CRPCEN) et du régime des exploitants agricoles ne bénéficient pas d’un mécanisme d’équilibrage. (1) La branche maladie du régime des fonctionnaires et des ouvriers de l'Etat et des collectivités locales ne sert que des prestations d'invalidité équilibrées par une contribution de l'employeur. Pour le risque maladie, les bénéficiaires de ces régimes sont rattachés à la CNAMTS. (2) L'intégration financière dans le cadre de la PUMA n'est pas intégrale. En effet, certaines prestations spécifiques aux régimes restent hors du périmètre d'équilibrage de la PUMA et sont financées principalement par une contribution à la charge de l'employeur. (3) Les subventions d'équilibre sont des transferts de l'Etat mais ne sont pas, à l’exception de la subvention versée à la SNCF, des dispositifs d’équilibrage au sens strict au sens où leurs montants, calculés sur la base d'un déficit prévisionnel du régime et arrêtés en loi de finances, ne garantissent pas l’équilibre des comptes. (4) Le risque AT-MP du régime des marins est rattaché à la branche maladie et donc financé par intégration financière au régime général dans le cadre de la PUMA.
 
 <!-- p. 29 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 29 -->
 
 Encadré 4 – La protection universelle maladie Les articles 32 et 59 de la LFSS pour 2016 ont créé la protection universelle maladie qui s’inscrit dans une démarche d’universalisation du risque et des droits attachés et d’unification de la gestion de la branche sur le modèle de la branche famille. L’achèvement de l’unification financière de l’assurance maladie a induit un processus d’intégration financière des derniers régimes non encore intégrés au régime général. Pour mémoire cette unification était alors quasiment aboutie : le régime général représente 86% du total des dépenses d’assurance maladie et 98% de ces mêmes dépenses si on lui adjoint les cinq régimes qui lui étaient financièrement intégrés (le régime social des indépendants, la branche maladie des exploitants agricoles, le régime des salariés agricoles, le régime des militaires et celui des marins). La mesure prise en LFSS 2016 représentait ainsi l’aboutissement d’un processus de rationalisation et d’unification du système déjà engagé et marqué ces dernières années par l’intégration de nombreux régimes au régime général dont notamment la branche maladie des exploitants agricoles en 2009 et la branche maladie et vieillesse du régime social des indépendants en 2014. La réforme a abouti ainsi à la suppression du mécanisme de compensation bilatérale maladie et à l’intégration des quatre régimes non encore intégrés et qui bénéficiaient de ce mécanisme de compensation (le régime des personnels de la SNCF, le régime des personnels de la RATP, le régime des clercs et employés de notaires et le régime des mines). L’ensemble de ces régimes bénéficient désormais d’une dotation d’équilibre de la CNAM au même titre que les autres régimes intégrés. La CNAM retrace, tout comme le fait la CNAF, les charges et les produits afférents des dépenses de frais de santé de tous les régimes d’assurance maladie dans les comptes combinés de la branche maladie du régime général. La CNAM inscrit également en charge ou en produits les dotations ou à l’inverse les versements liés à l’équilibrage des régimes sur le champ des autres prestations servies par les régimes (prestations en espèces ou droits spécifiques).
 
@@ -895,10 +853,9 @@ Les montants ci-dessous retracent les prévisions de transferts d’équilibre d
 
 <!-- p. 30 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: 30 • PLFSS 2019 - Annexe 6 -->
 
 <!-- tableau id=p030-t073 pages=30 -->
-En millions
+- **Titre** : En millions
 
 | PUMA - calcul des transferts d'équilibrage | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -928,9 +885,9 @@ En millions
 | ›› CANSSM |  |  |  |
 | ›› RATP |  | 12,0 |  |
 | ›› CRPCEN |  | 60,4 | 63,8 |
-<!-- /tableau -->
 
-Source : DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
+<!-- /tableau -->
 
 Les branches vieillesse et AT demeurent en revanche encore relativement peu intégrées. La branche vieillesse du régime des salariés agricoles, est, comme la branche maladie, intégrée au régime général depuis 1963, et bénéficie donc, en plus du produit de la compensation généralisée vieillesse, d’un transfert d’équilibrage de la CNAV. Par ailleurs, les branches vieillesse du régime social des indépendants ont été intégrées à compter de 2015 et au même titre que la branche maladie au régime général. Elles bénéficient aujourd’hui, en substitution de la contribution sociale de solidarité des sociétés (C3S), d’un transfert d’équilibrage de la CNAV.
 
@@ -940,7 +897,6 @@ La branche maladie du régime général n’a en effet pas vocation à équilibr
 
 <!-- p. 31 -->
 <!-- entete-page: Relations entre les organismes de sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 31 -->
 
 ## 3.2. Transferts entre organismes de sécurité sociale prévus dans les lois financières pour 2019
 
@@ -962,7 +918,6 @@ Enfin, la réaffectation à l’Etat des prélèvements sociaux sur le capital h
 
 <!-- p. 32 -->
 <!-- entete-page: Tableau annexe : schéma de la répartition des impositions affectées à la sécurité sociale en 2019 -->
-<!-- pied-page: 32 • PLFSS 2019 - Annexe 6 -->
 
 # 4. Tableau annexe : schéma de la répartition des impositions affectées à la sécurité sociale en 2019
 
@@ -1188,12 +1143,9 @@ Forfait social 5 408 dont CNIEG
 
 <!-- p. 33 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 33 -->
-
-# 5. Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale
 
 <!-- tableau id=p033-t095 pages=33-36 -->
-\5. Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale
+- **Titre** : 5. Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale
 
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2019 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 2013 |  | 2012 2011 | 2012 2011 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1247,11 +1199,9 @@ Forfait social 5 408 dont CNIEG
 
 <!-- p. 36 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: 36 • PLFSS 2019 - Annexe 6 -->
 
 <!-- p. 37 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: PLFSS 2019 - Annexe 6 • 37 -->
 
 <!-- tableau id=p037-t071 pages=37 -->
 |  | NATURE IMPOSITION › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Organisme en charge du recouvrement › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2019 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2019 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2018 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2017 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2016 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2015 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2014 2013 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2014 2013 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2012 2011 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2012 2011 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2010 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL |
@@ -1270,7 +1220,6 @@ Forfait social 5 408 dont CNIEG
 
 <!-- p. 38 -->
 <!-- entete-page: Tableaux annexes : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: 38 • PLFSS 2019 - Annexe 6 -->
 
 <!-- tableau id=p038-t071 pages=38 -->
 |  | NATURE IMPOSITION › CSG ET CRDS | Organisme en charge du recouvrement › CSG ET CRDS | Montants prévisions 2019 › CSG ET CRDS | CSG ET CRDS | 2019 › CSG ET CRDS | CSG ET CRDS | 2018 › CSG ET CRDS | 2017 › CSG ET CRDS | 2017 › CSG ET CRDS | 2016 › CSG ET CRDS | 2016 › CSG ET CRDS | 2015 › CSG ET CRDS | 2015 › CSG ET CRDS | 2014 2013 › CSG ET CRDS | 2014 2013 › CSG ET CRDS | 2014 2013 › CSG ET CRDS | 2014 2013 › CSG ET CRDS | 2012 2011 › CSG ET CRDS | 2012 2011 › CSG ET CRDS | 2012 2011 › CSG ET CRDS | 2012 2011 › CSG ET CRDS | 2010 › CSG ET CRDS | 2010 › CSG ET CRDS |

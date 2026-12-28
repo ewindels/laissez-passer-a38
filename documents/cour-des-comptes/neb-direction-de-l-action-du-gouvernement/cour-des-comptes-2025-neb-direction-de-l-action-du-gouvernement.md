@@ -222,10 +222,8 @@ Si le PLF présenté par le Gouvernement comportait une augmentation sur les deu
 
 La programmation des crédits de personnel (titre 2) est marquée par une évolution contenue avec une dynamique plus importante du programme 308 dans ce domaine (+ 6,4 % sur le programme 308 et +1,9 % sur le programme 129).
 
-###### Tableau n° 1 : crédits ouverts par programme en LFI pour 2025 (en M€)
-
 <!-- tableau id=p013-t652 pages=13-14 -->
-Tableau n° 1 :  crédits ouverts par programme en LFI pour 2025 (en M€)
+- **Titre** : Tableau n° 1 :  crédits ouverts par programme en LFI pour 2025 (en M€)
 
 | En Md€ | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | Évolution 2024 - 2025 › AE | Évolution 2024 - 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -249,10 +247,8 @@ Pour faire face à cette programmation très contrainte par rapport à l’exerc
 
 #### B - Une nouvelle évolution de périmètre et des mesures d’économies notables
 
-###### Tableau n° 2 : de la LFI 2024 à la LFI 2025 (en CP, en M€)
-
 <!-- tableau id=p014-t423 pages=14 -->
-Tableau n° 2 :  de la LFI 2024 à la LFI 2025 (en CP, en M€)
+- **Titre** : Tableau n° 2 :  de la LFI 2024 à la LFI 2025 (en CP, en M€)
 
 |  | LFI 2024 | LFI 2024 | Mesures de périmètre et de transfert | Mesures de périmètre et de transfert | Tendanciel | Tendanciel | Mesures nouvelles | Mesures nouvelles | LFI 2025 | LFI 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -279,9 +275,9 @@ Tableau n° 2 :  de la LFI 2024 à la LFI 2025 (en CP, en M€)
 | Part T2 | 33,9% | 16,0% | -40,5% | 3,5% | 35,8% |
 | Total Mission hors CAS Pensions | 1012,8 | 27,4 | -16,8 | -38,3 | 985,0 |
 | Total Mission | 1052,8 | 27,7 | -16,4 | -38,3 | 1025,8 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 Sur le T2 hors CAS Pensions, la hausse des crédits en LFI résulte des effets de périmètre (+4.1 M€) et du tendanciel (+3M€) lesquels sont en partie compensés par des mesures nouvelles d’économies (- 1,9 M€).
 
@@ -308,10 +304,8 @@ Les autres mesures de transferts d’ampleur plus limitée ont concerné le prog
 
 - hors titre 2, 4,3 M€ en AE et CP essentiellement à destination de la DINUM pour la prise en charge du réseau interministériel de l’État (RIE).
 
-###### Tableau n° 3 : LFI 2025 : détail des mesures nouvelles
-
 <!-- tableau id=p016-t452 pages=16 -->
-Tableau n° 3 :  LFI 2025 : détail des mesures nouvelles
+- **Titre** : Tableau n° 3 :  LFI 2025 : détail des mesures nouvelles
 
 |  |  |  |
 | --- | --- | --- |
@@ -325,9 +319,9 @@ Tableau n° 3 :  LFI 2025 : détail des mesures nouvelles
 |  | Économies structurelles | -2,1 |
 |  | Économies non reconductibles | -40,7 |
 | LFI 2025 |  | 1 025,8 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
@@ -357,10 +351,8 @@ Concernant la programmation initiale des crédits du programme 308, le CBCM a re
 
 ### II - La gestion des crédits et sa régularité
 
-###### Tableau n° 4 : de la LFI à l’exécution (en M€)
-
 <!-- tableau id=p018-t266 pages=18-19 -->
-Tableau n° 4 :  de la LFI à l’exécution (en M€)
+- **Titre** : Tableau n° 4 :  de la LFI à l’exécution (en M€)
 
 | En M€ | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Total des programmes et dotations › AE | Total des programmes et dotations › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -403,10 +395,8 @@ Source : Cour des comptes
 
 #### A - Des mises en réserve ayant permis de faire face aux annulations de crédits et aux aléas de gestion
 
-###### Tableau n° 5 : réserve de précaution, surgels et annulations
-
 <!-- tableau id=p020-t181 pages=20 -->
-Tableau n° 5 :  réserve de précaution, surgels et annulations
+- **Titre** : Tableau n° 5 :  réserve de précaution, surgels et annulations
 
 |  | Total Mission | Programme 129 | Programme 308 |
 | --- | --- | --- | --- |
@@ -419,9 +409,9 @@ Tableau n° 5 :  réserve de précaution, surgels et annulations
 | Dégels en gestion | 15,0 | 15,0 | 0,0 |
 | Annulations | 17,2 | 14,5 | 2,7 |
 | Réserve en fin de gestion | 1,8 | 1,5 | 0,3 |
-<!-- /tableau -->
 
-Source : Responsable de programme
+- **Source** : Responsable de programme
+<!-- /tableau -->
 
 Des mises en réserve ont été réalisées selon les deux mécanismes habituels de (i) une réserve de précaution initiale calculée sur la base d’un taux de 0,5 % sur les crédits de titre 2 et de 5,5 %5 pour les crédits hors titre 2, (ii) une réserve pour aléas de gestion (RAG) sur une partie des crédits hors titre 2. Pour le programme 129, un taux de 2,5 % a été appliqué, pour le programme 308 un taux de 1 % a été retenu.
 
@@ -511,19 +501,17 @@ Cet abondement de crédits en cours d’année au bénéfice des fonds spéciaux
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : évolution de la comparaison des crédits dévolus aux fonds spéciaux programmés et exécutés (en M€)
-
 <!-- tableau id=p024-t189 pages=24 -->
-Tableau n° 6 :  évolution de la comparaison des crédits dévolus aux fonds spéciaux programmés et exécutés (en M€)
+- **Titre** : Tableau n° 6 :  évolution de la comparaison des crédits dévolus aux fonds spéciaux programmés et exécutés (en M€)
 
 |  | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | Crédits votés en LFI | 76 | 76 | 76 | 67 |
 | Crédits consommés | 101 | 102 | 114 | 160 |
 | Sur exécution | 25 | 26 | 38 | 93 |
-<!-- /tableau -->
 
-Source : documents budgétaires et Chorus
+- **Source** : documents budgétaires et Chorus
+<!-- /tableau -->
 
 La direction du budget partage l’analyse et l’attention de la Cour sur le creusement de l’écart depuis 2022 entre les crédits prévus en LFI et ceux effectivement réalisés, liés au recours aux dépenses accidentelles et imprévisibles (DDAI). Veillant à rendre exceptionnel tout recours au DDAI, elle souligne le caractère sensible des fonds spéciaux et les marges limitées d’appréciation dont elle dispose, tant en budgétisation qu’en gestion. Le SGG rejoint également l’analyse de la Cour au regard de l’exécution réelle des crédits consacrés aux fonds spéciaux sur les cinq dernières années.
 
@@ -567,10 +555,8 @@ En complément des dispositions interministérielles, un tableau permettant de d
 
 Au regard des crédits en baisse prévus en PLF 2025, la mise à disposition de 25% de crédits de la LFI 2024 s’est avérée une contrainte relative, d’autant que la période transitoire a été de courte durée et que l’enveloppe des crédits ouverts tenait compte des crédits issus de la fusion prévue en PLF 2025 du programme 352 avec le programme 129 (71,1M€). Le responsable de programme avait d’ailleurs présenté au CBCM une programmation sur le programme 129 prévoyant des besoins inférieurs aux crédits mis à disposition.
 
-###### Tableau n° 7 : comparaison des consommations des crédits en AE et CP au 1er mars sur les exercices 2023 à 2025 (M€)
-
 <!-- tableau id=p026-t285 pages=26 -->
-Tableau n° 7 :  comparaison des consommations des crédits en AE et CP au 1er mars sur les exercices 2023 à 2025 (M€)
+- **Titre** : Tableau n° 7 :  comparaison des consommations des crédits en AE et CP au 1er mars sur les exercices 2023 à 2025 (M€)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -580,9 +566,9 @@ Tableau n° 7 :  comparaison des consommations des crédits en AE et CP au 1er m
 | 2024 | 193,8 | 115,4 | 60,0 | 23,7 |
 | (Mise à disposition janvier 2025) | 239,0 | 247,9 | 42,8 | 31,6 |
 | 2025 | 112,9 | 101,3 | 35,2 | 22,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes et responsable de programme
+- **Source** : Cour des comptes et responsable de programme
+<!-- /tableau -->
 
 La prudence du responsable de programme a été confirmée par le taux d’exécution des crédits de la mission au 1er mars. Le montant des crédits consommés était en effet nettement inférieur au montant des crédits consommés à la même date les années précédentes. Ce ralentissement n’a cependant pas conduit à une moindre consommation des crédits au terme de l’exercice. Les dépenses qui n’ont pas pu être engagées durant les six premières semaines ont été pour partie reportées ; en fin d’exercice des crédits devenus sans objet ont été annulés tandis que d’autres ont pu être redéployés au sein d’un même programme, sans qu’il soit possible d’identifier si la période de services votés a pu contribuer à ces mouvements.
 
@@ -747,10 +733,8 @@ En gestion, la prévision d’exécution est retraitée du complément indemnita
 
 ###### 2 - Une augmentation continue du plafond d’emplois
 
-###### Tableau n° 8 : évolution du plafond d’emplois -ETPT
-
 <!-- tableau id=p031-t255 pages=31 -->
-Tableau n° 8 :  évolution du plafond d’emplois -ETPT
+- **Titre** : Tableau n° 8 :  évolution du plafond d’emplois -ETPT
 
 |  |  | 2023 | 2024 | 2024 | 2025 | 2025 |  | Évolution 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -766,9 +750,9 @@ Tableau n° 8 :  évolution du plafond d’emplois -ETPT
 | › | Transferts prévus en gestion | 8 |  | 12 |  | 14 | 2 |  |
 | › | Exécution du plafond d'emplois | 3547 |  | 3733 |  | 3787 | 55 |  |
 | › | Écart entre plafond et exécution | -182 | -183 |  | -187 |  | -4 |  |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 En LFI 2025, le plafond d’emplois de la mission s’élevait à 3 961 ETPT en hausse de 57 ETPT par rapport à la LFI 2024 et de 240 ETPT par rapport au plafond de la LFI 2023.
 
@@ -841,10 +825,8 @@ La sous-consommation du plafond d’emplois du programme 308 est liée principal
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 9 : schéma d’emploi 2025 de la mission (périmètre courant, en ETP)
-
 <!-- tableau id=p034-t136 pages=34 -->
-Tableau n° 9 :  schéma d’emploi 2025 de la mission (périmètre courant, en ETP)
+- **Titre** : Tableau n° 9 :  schéma d’emploi 2025 de la mission (périmètre courant, en ETP)
 
 | En ETP | + | Exécution 2023 | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -860,9 +842,9 @@ Tableau n° 9 :  schéma d’emploi 2025 de la mission (périmètre courant, en 
 |  | dont sorties pour retraite | 57 | 72 | 55 | 42 |
 | › MISSION | Entrées | 1 463 | 1 518 | 1 332 | 1 232 |
 |  | Variation des ETP (entrées moins sorties totales) | 175 | 163 | -27 | 46 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 Le schéma d’emploi à l’échelle de la mission avait été arbitré à -27 ETP et révisé à la hausse sous l’effet d’évolutions importantes durant l’exercice sur le programme 129.
 
@@ -889,10 +871,8 @@ Le schéma d’emploi du programme 308 qui s’élevait à +13 ETP en LFI 2025 a
 
 ###### 3 - Une sous-exécution sensible de la masse salariale
 
-###### Tableau n° 10 : éxécution des crédits du titre 2
-
 <!-- tableau id=p035-t472 pages=35 -->
-Tableau n° 10 :  éxécution des crédits du titre 2
+- **Titre** : Tableau n° 10 :  éxécution des crédits du titre 2
 
 |  | En CP, en M€ | LFI 2024 | LFI 2025 | Exécution 2025 | taux d'exécution /LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -905,9 +885,9 @@ Tableau n° 10 :  éxécution des crédits du titre 2
 |  | Hors CAS Pensions | 317 | 326,1 | 318,4 | 97,6 % |
 | › Mission | CAS Pensions | 40 | 40,7 | 38,2 | 93,9 % |
 |  | Total T2 | 357 | 366,8 | 356,6 | 97,2 % |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -931,10 +911,8 @@ Sur le programme 308, la consommation des crédits de titre 2 s’élève, au 31
 
 5 M€ de crédits CAS. Les écarts entre la masse salariale exécutée et les crédits initiaux proviennent essentiellement des décalages de recrutement et de l’impact de l’amendement de réduction du schéma d’emplois.
 
-###### Tableau n° 11 : facteurs d’évolution des dépenses de personnel hors CAS Pensions (en M€)
-
 <!-- tableau id=p037-t210 pages=37 -->
-Tableau n° 11 :  facteurs d’évolution des dépenses de personnel hors CAS Pensions (en M€)
+- **Titre** : Tableau n° 11 :  facteurs d’évolution des dépenses de personnel hors CAS Pensions (en M€)
 
 |  | Total Mission | Programme 129 | Programme 308 |
 | --- | --- | --- | --- |
@@ -950,9 +928,9 @@ Tableau n° 11 :  facteurs d’évolution des dépenses de personnel hors CAS Pe
 | Rebasages de dépenses au profil atypique | 2,9 | 2,7 | 0,2 |
 | Autres variations de dépenses | 0,0 | 0,2 | -0,3 |
 | Dépenses de personnel 2025 | 318,4 | 258,1 | 60,3 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 Les facteurs principaux d’évolution des dépenses T2 hors CAS sont les mesures de transfert sur le programme 129 (+4,12M€) et les effets des schémas d’emplois (+5,17 M€ à part égale entre le P129 et le P308), le GVT positif
 
@@ -965,10 +943,8 @@ Les montants des mesures générales s’inscrivent dans une trajectoire de bais
 
 Les crédits de fonctionnement programmés représentaient 41,8 % des crédits de la missions programmés en 2025, soit 428,6 M€, en baisse de 2 % par rapport à 2024. La dotation du programme 129 diminuait notamment de 10 M€ du fait des mesures de maîtrise des dépenses publiques adoptées dans le cadre de la LFI 2025.
 
-###### Tableau n° 12 : évolution des dépenses de fonctionnement de la mission (en CP et M€)
-
 <!-- tableau id=p038-t294 pages=38 -->
-Tableau n° 12 :  évolution des dépenses de fonctionnement de la mission (en CP et M€)
+- **Titre** : Tableau n° 12 :  évolution des dépenses de fonctionnement de la mission (en CP et M€)
 
 |  | P 129 | P 308 | Mission |
 | --- | --- | --- | --- |
@@ -977,9 +953,9 @@ Tableau n° 12 :  évolution des dépenses de fonctionnement de la mission (en C
 | Exécution 2025 | 561,3 | 20,5 | 581,8 |
 | Taux d’exécution | 137,7 % | 97,7 % | 135,7 % |
 | Variation de l’exécution 2024/2025 | 12,1 % | 13,5 % | 12,2 % |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 Toutefois, les dépenses exécutées de la mission sont en augmentation par rapport à 2025, s’élevant à 581,8 M€, soit 54,3 % des crédits de paiement consommés en 2025 et 81,4 % des crédits hors titre 2 (71 % hors subventions pour charge de service public, soit une hausse de 7,6 points). La situation reste contrastée entre les deux programmes : le titre 3 représente 60 % des CP du programme 129, mais seulement 15,2 % des CP du programme 308. Sur l’ensemble des dépenses de fonctionnement, la part des subventions pour charge de service public s’élève à 10,6 % (76 M€) et concerne uniquement le programme 129. Le taux de sur-exécution de l’ensemble de la mission s’élève à 135,7 % contre 118,6 % en 2024.
 
@@ -988,10 +964,8 @@ Comme en 2024, les dépenses de fonctionnement du programme 129 sont sur-exécut
 <!-- p. 39 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
-###### Tableau n° 13 : évolution de certaines dépenses de fonctionnement (en CP et M€)
-
 <!-- tableau id=p039-t136 pages=39 -->
-Tableau n° 13 :  évolution de certaines dépenses de fonctionnement (en CP et M€)
+- **Titre** : Tableau n° 13 :  évolution de certaines dépenses de fonctionnement (en CP et M€)
 
 |  | Nature | Montant 2024 | Montant 2025 | Variation 2024/2025 | Variation 2024/2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1005,9 +979,9 @@ Tableau n° 13 :  évolution de certaines dépenses de fonctionnement (en CP et 
 |  | CNIL | 3,9 | 3,9 | 1 % |  |
 | › P 308 | HATVP | 3,3 | 5,5 | 66 % | ↗ |
 |  | CGLPL | 1,3 | 1,1 | -19 % | ↘ |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Les principales hausses concernent également :
 
@@ -1041,19 +1015,17 @@ Les crédits d’investissement ouverts en loi de finances initiale pour 2025 re
 <!-- p. 41 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
-###### Tableau n° 14 : évolution des dépenses d’investissement de la mission
-
 <!-- tableau id=p041-t136 pages=41 -->
-Tableau n° 14 :  évolution des dépenses d’investissement de la mission
+- **Titre** : Tableau n° 14 :  évolution des dépenses d’investissement de la mission
 
 | En M€ | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | Exécution 2025* › AE | Exécution 2025* › CP | Taux d'exécution › AE | Taux d'exécution › CP | Évolution 2024/2025 › AE | Évolution 2024/2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 129 | 28,3 | 29,8 | 135,0 | 127,7 | 23,0 | 15,8 | 17,1 % | 12,3% | -18,6 % | -47,1 % |
 | P308 | 0,04 |  | 0,02 | 0,02 | 0,12 | 0,16 | 609,0 % | 812,0 % | 199,9 % |  |
 | Mission | 28,3 | 29,8 | 135,0 | 127,7 | 23,1 | 15,9 | 17,1 % | 12,5 % | -18,2 % | -46,6 % |
-<!-- /tableau -->
 
-Source : responsable de programme - * À cette somme, se rajoutent 2,8 M€ en AE et CP payés par le programme 129 au titre de la subvention pour charges d’investissement de la Grande chancellerie de la Légion d’honneur, imputés à tort sur le titre 7.
+- **Source** : responsable de programme - * À cette somme, se rajoutent 2,8 M€ en AE et CP payés par le programme 129 au titre de la subvention pour charges d’investissement de la Grande chancellerie de la Légion d’honneur, imputés à tort sur le titre 7.
+<!-- /tableau -->
 
 En exécution, ces dépenses représentent une part toujours plus faible de la mission (2,2 % en AE et 1,5 % en CP), en net recul par rapport à 2024. La baisse est de 18,2 % en autorisations d’engagement (23,1 M€ contre 28,3 M€ en 2024) et de 46,6 % en crédits de paiement (15,9 M€ contre 29,8 M€ en 2024).
 
@@ -1078,19 +1050,17 @@ En 2025, les dépenses d’investissement du programme 308 ont concerné la Cnil
 
 En loi de finances initiale, les crédits d’intervention ouverts au profit de la mission étaient de 103,1 M€, en baisse de 4,6 % (- 5 M€).
 
-###### Tableau n° 15 : évolution des dépenses d’intervention de la mission
-
 <!-- tableau id=p042-t565 pages=42 -->
-Tableau n° 15 :  évolution des dépenses d’intervention de la mission
+- **Titre** : Tableau n° 15 :  évolution des dépenses d’intervention de la mission
 
 | En CP en M€ | Exécution 2024 | LFI pour 2025 | Exécution 2025 | Évolution 2024/2025 |
 | --- | --- | --- | --- | --- |
 | P 129 | 71,3 | 53,1 | 65,1 | -8,7 % |
 | P 308 | 51,4 | 50,0 | 49,2 | -4,3 % |
 | Mission | 122,7 | 103,1 | 114,3 | -6,8 % |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 En exécution, ces crédits représentent 10,7 % des dépenses totales (contre 12 % en 2024) et 16 % des dépenses hors titre 2 (contre 18 % en 2024). Après avoir progressé en 2023 et 2024, elles régressent de 6,8 % en 2025. Ces dépenses restent toutefois en sur-exécution par rapport à la programmation, mais leur financement a été rendu possible par différents mouvements en gestion et l’affectation de fonds de concours.
 
@@ -1116,19 +1086,17 @@ L’augmentation des charges à payer est essentiellement due aux dettes fournis
 
 La baisse des charges à payer du programme 308 (- 12 %) traduit une disparité entre les BOP (forte hausse pour le Défenseur des droits, avec l’apurement d’une dette relative à des dépenses informatiques, et la CNIL, avec une exécution tardive).
 
-###### Tableau n° 16 : charges à payer par programme (en M€)
-
 <!-- tableau id=p044-t292 pages=44 -->
-Tableau n° 16 :  charges à payer par programme (en M€)
+- **Titre** : Tableau n° 16 :  charges à payer par programme (en M€)
 
 | Programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | 129 | 11,6 | 14,0 | 18,4 | 20,8 |
 | 308 | 0,5 | 0,3 | 0,9 | 0,8 |
 | Total de la mission | 12,2 | 14,3 | 19,3 | 21,5 |
-<!-- /tableau -->
 
-Source : Responsable de programme / Note de lecture : pour l’année 2022, le montant total comporte également les charges à payer portées par le programme 359 – Présidence française de l’Union européenne, supprimé en LFI 2023 (0,1 M€).
+- **Source** : Responsable de programme / Note de lecture : pour l’année 2022, le montant total comporte également les charges à payer portées par le programme 359 – Présidence française de l’Union européenne, supprimé en LFI 2023 (0,1 M€).
+<!-- /tableau -->
 
 Le montant des restes à payer de la mission diminue de 3,2 % entre 2024 et 2025, soit de 11,9 M€.
 
@@ -1141,35 +1109,31 @@ L’échéancier prévisionnel des crédits de paiement, établis jusqu’à 202
 <!-- p. 45 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
-###### Tableau n° 17 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p045-t136 pages=45 -->
-Tableau n° 17 :  restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 17 :  restes à payer en fin d’exercice (en M€)
 
 | Programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | 129 | 401,3 | 360,7 | 311,5 | 288,8 |
 | 308 | 3,1 | 2,6 | 4,3 | 15,1 |
 | Total de la mission | 405,1 | 363,3 | 315,8 | 303,9 |
-<!-- /tableau -->
 
-Source : Responsable de programme / Note de lecture : pour l’année 2022, le montant total comporte également les restes à payer portés par le programme 359 – Présidence française de l’Union européenne, supprimé en LFI 2023 (0,7 M€).
+- **Source** : Responsable de programme / Note de lecture : pour l’année 2022, le montant total comporte également les restes à payer portés par le programme 359 – Présidence française de l’Union européenne, supprimé en LFI 2023 (0,7 M€).
+<!-- /tableau -->
 
 Le montant des autorisations d’engagement non engagées (AENE) disponible s’élève, à la clôture de l’exercice 2025, à 12,8 M€, un montant relativement stable par rapport à 2024 (12,3 M€). 4,3 M€ concernent le BOP SGDSN (travaux de menuiserie sur le bâtiment historique) et 5,5 M€ le BOP Soutien (essentiellement des travaux immobiliers et installations géo-énergétiques).
 
-###### Tableau n° 18 : évolution des AENE (en €)
-
 <!-- tableau id=p045-t347 pages=45 -->
-Tableau n° 18 :  évolution des AENE (en €)
+- **Titre** : Tableau n° 18 :  évolution des AENE (en €)
 
 | En M€ | 2023 | 2024 | 2025 | Var. 2024/2025 |
 | --- | --- | --- | --- | --- |
 | P 129 | 11,5 | 12,3 | 12,8 | 4 % |
 | P 308 | 0 | 0 | 0 | 0,0 % |
 | Total mission DAG | 11,5 | 12,3 | 12,8 | 4 % |
-<!-- /tableau -->
 
-Source : Responsable de programme
+- **Source** : Responsable de programme
+<!-- /tableau -->
 
 ### V - L’incidence des dépenses sur l’environnement
 
@@ -1234,10 +1198,8 @@ Ces quatre opérateurs sont soumis à un plafond d’emplois qui est sous-exécu
 
 #### A - Des subventions en légère baisse
 
-###### Tableau n° 19 : subventions attribuées par le programme 129 à ses opérateurs (charges de service public et d’investissement16)
-
 <!-- tableau id=p050-t178 pages=50 -->
-Tableau n° 19 :  subventions attribuées par le programme 129 à ses opérateurs (charges de service public et d’investissement16)
+- **Titre** : Tableau n° 19 :  subventions attribuées par le programme 129 à ses opérateurs (charges de service public et d’investissement16)
 
 | En M€ | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- |
@@ -1246,9 +1208,9 @@ Tableau n° 19 :  subventions attribuées par le programme 129 à ses opérateur
 | OFDT | 2,8 | 2,8 | 2,7 |
 | INSP | 39,7 | 39,8 | 38,9 |
 | Total sur P129 | 80,8 | 81,1 | 79,3 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 Pour tenir compte des amendements de réduction de crédits adoptés au cours du débat parlementaire pour le PLF 2025, les subventions attribuées aux opérateurs du programme 129 ont fait l’objet d’une baisse par rapport à la LFI 2024. Cette réduction s’élève à 0,2 M€ pour la GCLH, 0,3 M€ pour l’INSP, 0,7 M€ pour l’IHEDN et 0,1 M€ pour l’OFDT.
 
@@ -1266,10 +1228,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA MISSION
 
 #### B - Un plafond d’emplois sous-exécuté
 
-###### Tableau n° 20 : plafond d’emplois des opérateurs de 2023 à 2025
-
 <!-- tableau id=p051-t164 pages=51 -->
-Tableau n° 20 :  plafond d’emplois des opérateurs de 2023 à 2025
+- **Titre** : Tableau n° 20 :  plafond d’emplois des opérateurs de 2023 à 2025
 
 | En ETPT | 2023 | 2024 | 2025 | Évolution 2024/2025 |
 | --- | --- | --- | --- | --- |
@@ -1283,9 +1243,9 @@ Tableau n° 20 :  plafond d’emplois des opérateurs de 2023 à 2025
 | › IHEDN | 70,0 | 69,0 | 66,0 | -3,0 |
 | › OFDT | 24,8 | 27,0 | 28,0 | 1,0 |
 | › INSP |  | 455,0 | 433,0 | -22,0 |
-<!-- /tableau -->
 
-Source : responsable de programme
+- **Source** : responsable de programme
+<!-- /tableau -->
 
 Le plafond d’emplois de l’IHEDN a été diminué de cinq ETPT entre 2024 et 2025, de 71 à 66. Légèrement sous-exécuté en 2024 (69 ETPT), il est respecté en 2025, cette diminution ayant conduit à une réorganisation des services.
 

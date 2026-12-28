@@ -19,21 +19,18 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 # Bilan 2025
 
 ###### Janvier – décembre 2025
 
 <!-- p. 2 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 # Bilan au 4ème trimestre 2025
 
 ###### Janvier – décembre 2025
 
 <!-- p. 3 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ###### MaPrimeRénov’, mieux chez moi, mieux pour la planète
 
@@ -48,7 +45,6 @@ Propriétaires occupants et bailleurs pour des travaux en logement individuel (m
 Depuis le 1er janvier 2024, MaPrimeRénov’ permet de financer tous les parcours de rénovation, que ce soit les rénovations d’ampleur, dans le cadre d’un parcours accompagné, ou la rénovation par geste, non-accompagnée.
 
 <!-- p. 4 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## La rénovation énergétique d’ampleur et son parcours accompagné
 
@@ -61,7 +57,6 @@ Le nombre total de dépôts sur l’année 2025 reste ainsi supérieur à 2024 (
 Les projets financés permettent des rénovations de qualité, prioritairement au bénéfice de ménages touchés par la précarité énergétique : 93 % des dossiers concernent des logements avec une étiquette énergétique E, F ou G, l’aide moyenne d’un projet de travaux en logement individuel est de 40 429 €.
 
 <!-- p. 5 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## La rénovation par geste
 
@@ -84,7 +79,6 @@ Selon la dernière enquête de satisfaction (juin 2025) 89% des bénéficiaires 
 Enquête semestrielle réalisée par l’institut Via Voice, en juin 2025, auprès d’un échantillon représentatif de 6 400 ménages.
 
 <!-- p. 6 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## L’accompagnement des ménages : point sur France Rénov’ et les Accompagnateurs Rénov’
 
@@ -97,7 +91,6 @@ Le nombre d’Accompagnateurs Rénov’ agréés par l’Etat est de près de 4 
 Selon une enquête de satisfaction, 94% des bénéficiaires du parcours accompagné se déclarent satisfaits de leur Accompagnateur Rénov‘.
 
 <!-- p. 7 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ###### La principale aide à la rénovation énergétique
 
@@ -168,7 +161,6 @@ PROPRIÉTAIRES BAILLEURS
 * Rénovations d’ampleur sur le périmètre des propriétaires occupants, bailleurs et logements en copropriétés
 
 <!-- p. 8 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan 2025 (chiffres à la fin du 4e trimestre)
 
@@ -191,7 +183,6 @@ D’APPELS DÉCROCHÉS AU CENTRE D’APPEL EN MOYENNE
 MILLIONS D’EUROS D’AIDES ACCORDÉES
 
 <!-- p. 9 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan 2025 (chiffres à la fin du 4e trimestre)
 
@@ -254,7 +245,6 @@ DE PRIMES PAYÉES
 PROPRIÉTAIRES BAILLEURS
 
 <!-- p. 10 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan à la fin du 4ème trimestre 2025
 
@@ -309,7 +299,6 @@ Dynamiques de dépôts mensuelles
 [^50]: 50 000 40 000 30 000 20 000 10 000 0
 
 <!-- p. 11 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan à la fin du 4ème trimestre 2025
 
@@ -352,7 +341,6 @@ Données complémentaires en annexe
 NB : Certains dossiers engagés ont été déposés en 2024.
 
 <!-- p. 12 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan à la fin du 4ème trimestre 2025
 
@@ -384,7 +372,6 @@ RÉPARTITION DES DOSSIERS ACCORDES
 + 219 dossiers accordés pour des ménages aux niveaux de ressources supérieurs en Outre-Mer
 
 <!-- p. 13 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan à la fin du 4ème trimestre 2025
 
@@ -397,7 +384,6 @@ RÉPARTITION DES DOSSIERS ACCORDES
 *Y compris les rénovations énergétiques financées par Ma Prime Logement Décent, Loc’Avantages et MPR copropriétés
 
 <!-- p. 14 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan à la fin du 4ème trimestre 2025
 
@@ -435,7 +421,6 @@ DE MÉNAGES AUX REVENUS TRÈS MODESTES
 DE MÉNAGESAUX REVENUS MODESTES
 
 <!-- p. 15 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan à la fin du 4ème trimestre 2025
 
@@ -461,7 +446,6 @@ POUR LA RÉNOVATION DES COPROPRIETES
 par rapport à 2024
 
 <!-- p. 16 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan à la fin du 4ème trimestre 2025
 
@@ -476,7 +460,6 @@ DOSSIERS MAPRIMERÉNOV’ ENGAGÉS EN OUTRE-MER
 NB : sont pris en compte ici les dossiers engagés du 1er janvier au 31 décembre 2025, et les résultats sont affichés en nombre de logements
 
 <!-- p. 17 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ## Bilan à la fin du 4ème trimestre 2025
 
@@ -523,12 +506,10 @@ Certifié RGE
 Ces estimations ont été réalisées sur la base des ETP déclarés par les structures lors de leur demande d’agrément.
 
 <!-- p. 18 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 # Annexes MPR
 
 <!-- p. 19 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 TOP 3 des gestes de travaux parmi les dossiers Ma Prime Rénov’ accordés selon les revenus des ménages en 2025
 
@@ -578,12 +559,11 @@ ISOLATION DES MURS PAR L’EXTÉRIEUR
 
 <!-- p. 20 -->
 <!-- entete-page: Détail des gestes de travaux -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ###### parmi les dossiers Ma Prime Rénov’ accordés en 2025
 
 <!-- tableau id=p020-t102 pages=20 -->
-PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
+- **Titre** : PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
 
 |  |
 | --- |
@@ -615,7 +595,6 @@ PROPRIÉTAIRES OCCUPANTS ET BAILLEURS POUR TOUS NIVEAUX DE REVENUS ELIGIBLES
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 TOP 3 des gestes de travaux parmi les dossiers Ma Prime Rénov’ Parcours Accompagné selon les revenus du ménage en 2025
 
@@ -636,21 +615,19 @@ ISOLATION DU PLANCHER DES COMBLES PERDUS
 VENTILATION HYGRORÉGLABLE TYPE A OU B
 
 <!-- p. 22 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 # Bilan 4ème trimestre
 
 ###### Janvier – décembre 2025.
 
 <!-- p. 23 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 ##### MAPRIMEADAPT’
 
 Reporting mensuel 01/01/2025 au 31/12/2025 Période du
 
 <!-- tableau id=p023-t156 pages=23 -->
-Suivi de l’activité 2025 Dynamiques d’engagement (en nombre de logements)
+- **Titre** : Suivi de l’activité 2025 Dynamiques d’engagement (en nombre de logements)
 
 |  |  |
 | --- | --- |
@@ -715,7 +692,7 @@ Bilan 2025 des aides accordées au 31/12/2025
 36 740
 
 <!-- tableau id=p023-t423 pages=23 -->
-Dynamiques de dépôts, d’engagement et de solde Coûts et financements des dossiers PO
+- **Titre** : Dynamiques de dépôts, d’engagement et de solde Coûts et financements des dossiers PO
 
 |  |  |
 | --- | --- |
@@ -736,7 +713,6 @@ Dynamiques de dépôts, d’engagement et de solde Coûts et financements des do
 [^2]: 2 000
 
 <!-- p. 24 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 MAPRIMEADAPT’ Reporting mensuel
 
@@ -834,14 +810,12 @@ GIR 6
 [^90]: 90 - 99 ans
 
 <!-- p. 25 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 # Bilan 4ème trimestre
 
 ###### Janvier – décembre 2025.
 
 <!-- p. 26 -->
-<!-- pied-page: Agence nationale de l’habitat -->
 
 MA PRIME LOGEMENT DÉCENT Reporting mensuel
 

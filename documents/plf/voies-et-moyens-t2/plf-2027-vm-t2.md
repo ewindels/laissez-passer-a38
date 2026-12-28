@@ -308,7 +308,7 @@ Enfin, depuis le PLF 2024, les coûts indiqués des dépenses fiscales relatives
 <!-- entete-page: 12 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
 <!-- tableau id=p012-t158 pages=12 -->
-Le tableau ci-dessous recense les taux réduits de TVA qui ne sont actuellement pas classés comme des dépenses fiscales :
+- **Titre** : Le tableau ci-dessous recense les taux réduits de TVA qui ne sont actuellement pas classés comme des dépenses fiscales :
 
 | Mesures non considérées comme des dépenses fiscales | Art. du CIBS |
 | --- | --- |
@@ -424,7 +424,9 @@ En tenant compte des mesures proposées en PLF 2027, le nombre des dépenses fis
 
 La loi organique n° 2021-1836 du 28 décembre 2021 dispose qu’à compter du PLF 2023, soit présenté, par mission, le ratio entre le montant prévisionnel des dépenses fiscales et le montant des crédits budgétaires (3° du I de l’article 25) :
 
-<!-- tableau id=p015-t282 pages=15 unite="(en million d’euros)" -->
+<!-- tableau id=p015-t282 pages=15 -->
+- **Unité** : (en million d’euros)
+
 | Missions | 2025 | 2026 | 2027 | Nombre | CP HT 2 PLF 2027 | ratio |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l’État | nc | nc | nc | 1 | 2 071 | - |
@@ -458,7 +460,9 @@ Il est également demandé de présenter, pour chaque mission, l’évaluation d
 <!-- p. 16 -->
 <!-- entete-page: 16 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-<!-- tableau id=p016-t130 pages=16 unite="(en millions d’euros)" -->
+<!-- tableau id=p016-t130 pages=16 -->
+- **Unité** : (en millions d’euros)
+
 | Missions | Prévision PLF 2026 | Exécution PLF 2027 | Évolution spontanée | Changement de méthode | Commentaire |
 | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l’État | nc | Nc | 0 | 0 |  |
@@ -497,8 +501,9 @@ Il est également demandé de présenter, pour chaque mission, l’évaluation d
 <!-- p. 17 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 17 -->
 
-<!-- tableau id=p017-t146 pages=17 unite="(en millions d’euros)" -->
-Dépenses fiscales par impôt
+<!-- tableau id=p017-t146 pages=17 -->
+- **Titre** : Dépenses fiscales par impôt
+- **Unité** : (en millions d’euros)
 
 | Impôt | Nombre | Coût 2025 | Coût 2026 | Coût 2027 |
 | --- | --- | --- | --- | --- |
@@ -529,8 +534,9 @@ Un tableau détaillant l’ensemble des créations, augmentations, suppressions 
 
 ### Dépenses fiscales les plus coûteuses
 
-<!-- tableau id=p017-t701 pages=17-18 unite="(en millions d’euros)" -->
-Le coût des dépenses fiscales est extrêmement concentré. En effet, 15 dépenses représentent à elles seules plus de 50 % du coût total des dépenses fiscales.
+<!-- tableau id=p017-t701 pages=17-18 -->
+- **Titre** : Le coût des dépenses fiscales est extrêmement concentré. En effet, 15 dépenses représentent à elles seules plus de 50 % du coût total des dépenses fiscales.
+- **Unité** : (en millions d’euros)
 
 | Ordre | Numéro de la mesure | Mesure | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -555,8 +561,9 @@ Le coût des dépenses fiscales est extrêmement concentré. En effet, 15 dépen
 <!-- p. 18 -->
 <!-- entete-page: 18 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-<!-- tableau id=p018-t492 pages=18 unite="(en millions d’euros)" -->
-La répartition des dépenses fiscales par montants est la suivante :
+<!-- tableau id=p018-t492 pages=18 -->
+- **Titre** : La répartition des dépenses fiscales par montants est la suivante :
+- **Unité** : (en millions d’euros)
 
 | Montant de la dépense fiscale en 2026 | Nombre | Coût 2025 | Coût 2026 | Coût 2027 |
 | --- | --- | --- | --- | --- |
@@ -572,7 +579,7 @@ La répartition des dépenses fiscales par montants est la suivante :
 <!-- /tableau -->
 
 <!-- tableau id=p018-t693 pages=18 -->
-La chronique du dénombrement des dépenses fiscales en vigueur et ayant un impact budgétaire non nul depuis le PLF 2017 est la suivante :
+- **Titre** : La chronique du dénombrement des dépenses fiscales en vigueur et ayant un impact budgétaire non nul depuis le PLF 2017 est la suivante :
 
 | PLF | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -608,8 +615,9 @@ Enfin sont retracées dans cette section les mesures ayant fait l’objet d’un
 
 #### Créations votées
 
-<!-- tableau id=p020-t487 pages=20 unite="(en millions d’euros)" -->
-Les créations fiscales créées, c’est-à-dire les mesures votées depuis la parution de la précédente annexe « Dépenses fiscales », sont présentées dans le tableau ci-dessous.
+<!-- tableau id=p020-t487 pages=20 -->
+- **Titre** : Les créations fiscales créées, c’est-à-dire les mesures votées depuis la parution de la précédente annexe « Dépenses fiscales », sont présentées dans le tableau ci-dessous.
+- **Unité** : (en millions d’euros)
 
 | Impôt | Numéro | Créations votées › Fondement juridique | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -627,7 +635,9 @@ Les créations fiscales créées, c’est-à-dire les mesures votées depuis la 
 
 Les dépenses fiscales supprimées par le législateur, c’est-à-dire les mesures supprimées par un vote depuis la parution de la précédente annexe « Dépenses fiscales » sont présentées dans le tableau ci-dessous. Ces mesures peuvent continuer à représenter un coût budgétaire pendant plusieurs années.
 
-<!-- tableau id=p021-t207 pages=21 unite="(en millions d’euros)" -->
+<!-- tableau id=p021-t207 pages=21 -->
+- **Unité** : (en millions d’euros)
+
 | Impôt | Numéro | Dépenses fiscales supprimées par le législateur › Fondement juridique | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
 | TFPNB | 060105 | Exonération en faveur des zones humides Art. 17 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026 | 0 | 0 | 0 |
@@ -658,7 +668,9 @@ Les dépenses fiscales classées se définissent comme les mesures créées avan
 
 Au titre du présent Voies et moyens tome II, 1 classement de dépense fiscale a été opéré.
 
-<!-- tableau id=p022-t474 pages=22 unite="(en millions d’euros)" -->
+<!-- tableau id=p022-t474 pages=22 -->
+- **Unité** : (en millions d’euros)
+
 | Impôt | Numéro | Dépenses fiscales classées › Fondement juridique | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
 | IR | 120148 | Exonération des pourboires perçus par des salariés dont la rémunération mensuelle n’excède pas 1,6 SMIC (salaire minimum interprofessionnel de croissance) | 200 | 200 | 200 |
@@ -667,8 +679,9 @@ Au titre du présent Voies et moyens tome II, 1 classement de dépense fiscale a
 
 #### Déclassements
 
-<!-- tableau id=p022-t628 pages=22-23 unite="(en millions d’euros)" -->
-Au titre du présent Voies et moyens tome II, 4 déclassements de dépenses fiscales ont été opérés.
+<!-- tableau id=p022-t628 pages=22-23 -->
+- **Titre** : Au titre du présent Voies et moyens tome II, 4 déclassements de dépenses fiscales ont été opérés.
+- **Unité** : (en millions d’euros)
 
 | Impôt | Numéro | Dépenses fiscales déclassées › Fondement juridique | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -687,7 +700,7 @@ Au titre du présent Voies et moyens tome II, 4 déclassements de dépenses fisc
 Au titre du présent Voies et moyens tome II, suite à la recodification de la TVA dans le Code des impositions des biens et services, la présentation des dépenses fiscales en TVA connaît une importante évolution, entraînant des renumérotations des dispositifs.
 
 <!-- tableau id=p023-t308 pages=23-25 -->
-Le tableau suivant établit la correspondance entre les numérotations adoptées dans le présent tome II et le précédent.
+- **Titre** : Le tableau suivant établit la correspondance entre les numérotations adoptées dans le présent tome II et le précédent.
 
 | Numéro en PLF 2026 | Libellé en PLF 2027 | Référence (CGI sauf précision) | Référence CIBS | Numéro en PLF 202 7 | Sort |
 | --- | --- | --- | --- | --- | --- |
@@ -766,7 +779,7 @@ Aucune création de dépense fiscale n’est proposée en projet de loi de finan
 Le PLF 2027 propose l’augmentation de 6 dépenses fiscales ayant une incidence sur 2026 ou 2027.
 
 <!-- tableau id=p027-t290 pages=27 -->
-Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséquence de la mesure (en M€)
+- **Titre** : Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséquence de la mesure (en M€)
 
 | Impôt | Numéro | Augmentation de dépense fiscale proposée | 2026 | 2027 |
 | --- | --- | --- | --- | --- |
@@ -786,7 +799,7 @@ Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséq
 Le PLF 2027 propose la suppression de 2 dépenses fiscales.
 
 <!-- tableau id=p027-t612 pages=27 -->
-Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséquence de la mesure (en M€)
+- **Titre** : Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséquence de la mesure (en M€)
 
 | Impôt | Numéro | Suppressions de dépenses fiscales proposées | 2026 | 2027 |
 | --- | --- | --- | --- | --- |
@@ -803,7 +816,7 @@ Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséq
 Le tableau suivant recense les diminutions de dépenses fiscales proposées en PLF 2027 ayant une incidence sur 2026 ou 2027.
 
 <!-- tableau id=p028-t146 pages=28 -->
-Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséquence de la mesure (en M€)
+- **Titre** : Augmentation (+) ou diminution (-) des recettes fiscales de l’État en conséquence de la mesure (en M€)
 
 | Impôt | Numéro | Diminutions de dépenses fiscales proposées | 2026 | 2027 |
 | --- | --- | --- | --- | --- |
@@ -1058,7 +1071,10 @@ Pour l’année 2027, le programme d’évaluation se concentre sur les thémati
 
 ##### 100101 – Déduction des versements effectués en vue de la retraite mutualiste du combattant
 
-<!-- tableau id=p038-t275 pages=38 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p038-t275 pages=38 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les anciens combattants
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1067,21 +1083,24 @@ Finalité : Aider les anciens combattants
 <!-- /tableau -->
 
 <!-- champs id=p038-c01 -->
-- **Création** 1941
-- **Modification** 2001
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 124 000 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Impôt sur le revenu au barème progressif sans application de la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 156-II-5°
-- **Mission et programme** Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
+- **Création** : 1941
+- **Modification** : 2001
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 124 000 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Impôt sur le revenu au barème progressif sans application de la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 156-II-5°
+- **Mission et programme** : Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 <!-- /champs -->
 
 ##### 100102 – Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine et non productifs de revenus
 
-<!-- tableau id=p038-t483 pages=38 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p038-t483 pages=38 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1090,16 +1109,16 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /tableau -->
 
 <!-- champs id=p038-c02 -->
-- **Création** 1964
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 7 953 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Impôt sur le revenu au barème progressif sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 156-II-1° ter et 156 bis
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 1964
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 7 953 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Impôt sur le revenu au barème progressif sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 156-II-1° ter et 156 bis
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 <!-- p. 39 -->
@@ -1107,7 +1126,10 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 
 ##### 100105 – Déduction des avantages en nature consentis en l’absence d’obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable
 
-<!-- tableau id=p039-t155 pages=39 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p039-t155 pages=39 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider à la prise en charge familiale des personnes âgées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1116,21 +1138,24 @@ Finalité : Aider à la prise en charge familiale des personnes âgées
 <!-- /tableau -->
 
 <!-- champs id=p039-c01 -->
-- **Création** 1984
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 6 857 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Impôt sur le revenu au barème progressif sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 156-II-2° ter
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1984
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 6 857 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Impôt sur le revenu au barème progressif sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 156-II-2° ter
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 100114 – Déduction des travaux de grosses réparations supportés par les nus-propriétaires dans le cas de démembrements de propriété consécutifs à une succession ou une donation
 
-<!-- tableau id=p039-t353 pages=39 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p039-t353 pages=39 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider à l’amélioration du logement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1139,23 +1164,26 @@ Finalité : Aider à l’amélioration du logement
 <!-- /tableau -->
 
 <!-- champs id=p039-c02 -->
-- **Création** 2008
-- **Modification** 2016
-- **Fin du fait générateur** 2017
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** 899 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Impôt sur le revenu au barème progressif sans application de la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 156-II-2° quater
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2008
+- **Modification** : 2016
+- **Fin du fait générateur** : 2017
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : 899 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Impôt sur le revenu au barème progressif sans application de la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 156-II-2° quater
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 #### Abattements
 
 ##### 100201 – Abattement en faveur des personnes âgées ou invalides de condition modeste
 
-<!-- tableau id=p039-t560 pages=39 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p039-t560 pages=39 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes modestes âgées ou invalides
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1164,16 +1192,16 @@ Finalité : Aider les personnes modestes âgées ou invalides
 <!-- /tableau -->
 
 <!-- champs id=p039-c03 -->
-- **Création** 1972
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 6 991 438 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Impôt sur le revenu au barème progressif sans application de l’abattement
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 157 bis
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1972
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 6 991 438 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Impôt sur le revenu au barème progressif sans application de l’abattement
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 157 bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 <!-- p. 40 -->
@@ -1181,7 +1209,10 @@ Finalité : Aider les personnes modestes âgées ou invalides
 
 ##### 100202 – Abattement en faveur des contribuables ayant des enfants mariés ou chargés de famille rattachés à leur foyer fiscal
 
-<!-- tableau id=p040-t155 pages=40 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p040-t155 pages=40 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes ayant des enfants mariés à charge
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1190,16 +1221,16 @@ Finalité : Aider les personnes ayant des enfants mariés à charge
 <!-- /tableau -->
 
 <!-- champs id=p040-c01 -->
-- **Création** 1974
-- **Modification** 2009
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 2 579 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Impôt sur le revenu au barème progressif sans application de l’abattement
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 196 B
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 1974
+- **Modification** : 2009
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 2 579 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Impôt sur le revenu au barème progressif sans application de l’abattement
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 196 B
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 ### Calcul de l’impôt
@@ -1208,7 +1239,10 @@ Finalité : Aider les personnes ayant des enfants mariés à charge
 
 ##### 110102 – Demi-part supplémentaire pour les contribuables vivant seuls ayant eu à titre exclusif ou principal, en vivant seuls, la charge d’enfants pendant au moins cinq ans
 
-<!-- tableau id=p040-t428 pages=40 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p040-t428 pages=40 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes vivant seules et ayant eu des enfants à charge
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1217,21 +1251,24 @@ Finalité : Aider les personnes vivant seules et ayant eu des enfants à charge
 <!-- /tableau -->
 
 <!-- champs id=p040-c02 -->
-- **Création** 1945
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 352 028 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 195-1-a,b,e, 197-I-2
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 1945
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 352 028 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 195-1-a,b,e, 197-I-2
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 ##### 110103 – Demi-part supplémentaire pour les contribuables (et leurs conjoints survivants) de plus de 74 ans titulaires de la carte du combattant et pour les conjoints survivants de plus de 74 ans de personnes titulaires de la carte du combattant au moment de leur décès
 
-<!-- tableau id=p040-t637 pages=40 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p040-t637 pages=40 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les anciens combattants
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1240,16 +1277,16 @@ Finalité : Aider les anciens combattants
 <!-- /tableau -->
 
 <!-- champs id=p040-c03 -->
-- **Création** 1945
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 751 034 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 195-1-f, 195-6
-- **Mission et programme** Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
+- **Création** : 1945
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 751 034 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 195-1-f, 195-6
+- **Mission et programme** : Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 <!-- /champs -->
 
 <!-- p. 41 -->
@@ -1257,7 +1294,10 @@ Finalité : Aider les anciens combattants
 
 ##### 110104 – Demi-part supplémentaire pour les contribuables invalides
 
-<!-- tableau id=p041-t144 pages=41 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p041-t144 pages=41 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes invalides
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1266,21 +1306,24 @@ Finalité : Aider les personnes invalides
 <!-- /tableau -->
 
 <!-- champs id=p041-c01 -->
-- **Création** 1945
-- **Modification** 2002
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 514 669 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 195-1-c,d,d bis, 195-3 à 5
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1945
+- **Modification** : 2002
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 514 669 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 195-1-c,d,d bis, 195-3 à 5
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 110107 – Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge
 
-<!-- tableau id=p041-t331 pages=41 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p041-t331 pages=41 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes ayant des enfants à charge et dont le conjoint est décédé
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1289,21 +1332,24 @@ Finalité : Aider les personnes ayant des enfants à charge et dont le conjoint 
 <!-- /tableau -->
 
 <!-- champs id=p041-c02 -->
-- **Création** 1929
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 129 213 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 194
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 1929
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 129 213 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 194
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 ##### 110109 – Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d’invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d’invalidité
 
-<!-- tableau id=p041-t540 pages=41 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p041-t540 pages=41 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes ayant des enfants invalides à charge
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1312,16 +1358,16 @@ Finalité : Aider les personnes ayant des enfants invalides à charge
 <!-- /tableau -->
 
 <!-- champs id=p041-c03 -->
-- **Création** 1963
-- **Modification** 2002
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 339 670 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 195-2, 196 A bis
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1963
+- **Modification** : 2002
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 339 670 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 195-2, 196 A bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 <!-- p. 42 -->
@@ -1329,7 +1375,10 @@ Finalité : Aider les personnes ayant des enfants invalides à charge
 
 ##### 110110 – Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés
 
-<!-- tableau id=p042-t155 pages=42 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p042-t155 pages=42 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes vivant seules et ayant des enfants à charge
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1338,23 +1387,26 @@ Finalité : Aider les personnes vivant seules et ayant des enfants à charge
 <!-- /tableau -->
 
 <!-- champs id=p042-c01 -->
-- **Création** 1995
-- **Modification** 2002
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 733 557 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 194-II
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 1995
+- **Modification** : 2002
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 733 557 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 194-II
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 #### Réductions d’impôt et crédits d’impôt
 
 ##### 110201 – Réduction d’impôt au titre des dons
 
-<!-- tableau id=p042-t362 pages=42 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p042-t362 pages=42 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les associations d’intérêt général
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1363,21 +1415,24 @@ Finalité : Aider les associations d’intérêt général
 <!-- /tableau -->
 
 <!-- champs id=p042-c02 -->
-- **Création** 1948
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 5 826 003 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 200
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 1948
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 5 826 003 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 200
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 ##### 110202 – Crédit d’impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés et aux associations professionnelles nationales de militaires
 
-<!-- tableau id=p042-t560 pages=42 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p042-t560 pages=42 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les organisations syndicales
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1386,16 +1441,16 @@ Finalité : Aider les organisations syndicales
 <!-- /tableau -->
 
 <!-- champs id=p042-c03 -->
-- **Création** 1988
-- **Modification** 2015
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 319 598 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 quater C
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
+- **Création** : 1988
+- **Modification** : 2015
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 319 598 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 quater C
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
 <!-- /champs -->
 
 <!-- p. 43 -->
@@ -1403,7 +1458,10 @@ Finalité : Aider les organisations syndicales
 
 ##### 110203 – Crédit d’impôt pour frais de garde des enfants âgés de moins de 6 ans
 
-<!-- tableau id=p043-t144 pages=43 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p043-t144 pages=43 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider la garde des jeunes enfants
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1412,21 +1470,24 @@ Finalité : Aider la garde des jeunes enfants
 <!-- /tableau -->
 
 <!-- champs id=p043-c01 -->
-- **Création** 1988
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 948 887 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 200 quater B
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 1988
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 948 887 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 200 quater B
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 ##### 110205 – Réduction d’impôt au titre des primes des contrats de rente survie et des contrats d’épargne handicap
 
-<!-- tableau id=p043-t331 pages=43 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p043-t331 pages=43 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers la rente survie et l’épargne handicap
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1435,21 +1496,24 @@ Finalité : Orienter l’épargne vers la rente survie et l’épargne handicap
 <!-- /tableau -->
 
 <!-- champs id=p043-c02 -->
-- **Création** 1941
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 33 656 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 septies
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1941
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 33 656 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 septies
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 110210 – Réduction d’impôt au titre des investissements locatifs et de la souscription au capital de certaines sociétés réalisés jusqu’au 31/12/2017 et au titre des travaux de réhabilitation de logements réalisés jusqu’au 31/12/2029, dans les départements d’outre-mer, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises
 
-<!-- tableau id=p043-t551 pages=43 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p043-t551 pages=43 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1458,16 +1522,16 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p043-c03 -->
-- **Création** 2000
-- **Modification** 2023
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2036
-- **Bénéficiaires** 6 648 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 undecies A
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2000
+- **Modification** : 2023
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2036
+- **Bénéficiaires** : 6 648 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 undecies A
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 <!-- p. 44 -->
@@ -1475,7 +1539,10 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 
 ##### 110211 – Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés
 
-<!-- tableau id=p044-t144 pages=44 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p044-t144 pages=44 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter certains contribuables vers les centres de gestion agréés
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1484,21 +1551,24 @@ Finalité : Orienter certains contribuables vers les centres de gestion agréés
 <!-- /tableau -->
 
 <!-- champs id=p044-c01 -->
-- **Création** 1982
-- **Modification** 2025
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 251 089 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 quater B
-- **Mission et programme** Gestion des finances publiques et lutte contre les fraudes/ P156 Gestion fiscale et financière de l’État et du secteur public local
+- **Création** : 1982
+- **Modification** : 2025
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 251 089 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 quater B
+- **Mission et programme** : Gestion des finances publiques et lutte contre les fraudes/ P156 Gestion fiscale et financière de l’État et du secteur public local
 <!-- /champs -->
 
 ##### 110213 – Réduction d’impôt au titre des frais de dépendance et d’hébergement pour les personnes dépendantes accueillies en établissement spécialisé
 
-<!-- tableau id=p044-t351 pages=44 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p044-t351 pages=44 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes dépendantes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1507,21 +1577,24 @@ Finalité : Aider les personnes dépendantes
 <!-- /tableau -->
 
 <!-- champs id=p044-c02 -->
-- **Création** 1988
-- **Modification** 2010
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 442 482 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 quindecies
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1988
+- **Modification** : 2010
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 442 482 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 quindecies
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 110215 – Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire
 
-<!-- tableau id=p044-t538 pages=44 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p044-t538 pages=44 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les familles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1530,16 +1603,16 @@ Finalité : Aider les familles
 <!-- /tableau -->
 
 <!-- champs id=p044-c03 -->
-- **Création** 1992
-- **Modification** 2002
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 3 233 249 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 quater F
-- **Mission et programme** Enseignement scolaire/ P230 Vie de l’élève
+- **Création** : 1992
+- **Modification** : 2002
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 3 233 249 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 quater F
+- **Mission et programme** : Enseignement scolaire/ P230 Vie de l’élève
 <!-- /champs -->
 
 <!-- p. 45 -->
@@ -1547,7 +1620,10 @@ Finalité : Aider les familles
 
 ##### 110216 – Réduction d’impôt au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital de PME [européennes]
 
-<!-- tableau id=p045-t155 pages=45 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p045-t155 pages=45 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer le financement des entreprises sur capitaux
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1556,21 +1632,24 @@ Finalité : Développer le financement des entreprises sur capitaux
 <!-- /tableau -->
 
 <!-- champs id=p045-c01 -->
-- **Création** 1994
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 38 974 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 A-I, 199 terdecies-0-AA
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1994
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 38 974 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 A-I, 199 terdecies-0-AA
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 110218 – Réduction d’impôt au titre de la souscription de parts de fonds communs de placement dans l’innovation (FCPI), notamment investis dans des jeunes entreprises innovantes (JEI)
 
-<!-- tableau id=p045-t353 pages=45 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p045-t353 pages=45 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital-risque
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1579,21 +1658,24 @@ Finalité : Orienter l’épargne vers le capital-risque
 <!-- /tableau -->
 
 <!-- champs id=p045-c02 -->
-- **Création** 1996
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 20 176 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 A, VI et 199 terdecies-0 A bis, I, al. 4
-- **Mission et programme** Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
+- **Création** : 1996
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 20 176 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 A, VI et 199 terdecies-0 A bis, I, al. 4
+- **Mission et programme** : Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
 <!-- /champs -->
 
 ##### 110223 – Réduction d’impôt au titre de la prestation compensatoire versée en tout ou partie sous forme d’argent ou d’attributions de biens ou de droits ou sous forme de capital se substituant à des rentes
 
-<!-- tableau id=p045-t560 pages=45 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p045-t560 pages=45 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser le versement de la prestation compensatoire sous forme de capital
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1602,16 +1684,16 @@ Finalité : Favoriser le versement de la prestation compensatoire sous forme de 
 <!-- /tableau -->
 
 <!-- champs id=p045-c03 -->
-- **Création** 2000
-- **Modification** 2020
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 18 179 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 octodecies
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 2000
+- **Modification** : 2020
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 18 179 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 octodecies
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 <!-- p. 46 -->
@@ -1619,7 +1701,10 @@ Finalité : Favoriser le versement de la prestation compensatoire sous forme de 
 
 ##### 110224 – Réduction d’impôt sur le revenu à raison des investissements productifs réalisés dans les départements et collectivités d’outre-mer
 
-<!-- tableau id=p046-t155 pages=46 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p046-t155 pages=46 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1628,21 +1713,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p046-c01 -->
-- **Création** 2000
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 53 525 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 undecies B
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2000
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 53 525 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 undecies B
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 110228 – Réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité (FIP)
 
-<!-- tableau id=p046-t342 pages=46 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p046-t342 pages=46 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des PME d’un territoire donné
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1651,21 +1739,24 @@ Finalité : Orienter l’épargne vers le capital des PME d’un territoire donn
 <!-- /tableau -->
 
 <!-- champs id=p046-c02 -->
-- **Création** 2003
-- **Modification** 2025
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 8 274 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 A VI
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2003
+- **Modification** : 2025
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 8 274 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 A VI
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 110229 – Réduction d’impôt au titre des intérêts d’emprunts souscrits par une personne physique en vue de financer la reprise d’une entreprise exploitée sous forme de société soumise à l’impôt sur les sociétés
 
-<!-- tableau id=p046-t540 pages=46 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p046-t540 pages=46 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser les reprises d’entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1674,16 +1765,16 @@ Finalité : Favoriser les reprises d’entreprises
 <!-- /tableau -->
 
 <!-- champs id=p046-c03 -->
-- **Création** 2003
-- **Modification** 2008
-- **Fin du fait générateur** 2011
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 316 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 B
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2003
+- **Modification** : 2008
+- **Fin du fait générateur** : 2011
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 316 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 B
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 47 -->
@@ -1691,7 +1782,10 @@ Finalité : Favoriser les reprises d’entreprises
 
 ##### 110236 – Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur de l’aide aux personnes
 
-<!-- tableau id=p047-t144 pages=47 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p047-t144 pages=47 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes âgées ou handicapées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1700,21 +1794,24 @@ Finalité : Aider les personnes âgées ou handicapées
 <!-- /tableau -->
 
 <!-- champs id=p047-c01 -->
-- **Création** 2004
-- **Modification** 2024
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** 33 223 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 200 quater A
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2004
+- **Modification** : 2024
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : 33 223 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 200 quater A
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 110240 – Crédit d’impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement
 
-<!-- tableau id=p047-t331 pages=47 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p047-t331 pages=47 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1723,21 +1820,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p047-c02 -->
-- **Création** 2006
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 35 173 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 200 undecies
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2006
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 35 173 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 200 undecies
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 110241 – Réduction d’impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés
 
-<!-- tableau id=p047-t540 pages=47 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p047-t540 pages=47 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur sylvicole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1746,16 +1846,16 @@ Finalité : Aider le secteur sylvicole
 <!-- /tableau -->
 
 <!-- champs id=p047-c03 -->
-- **Création** 2006
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 5 259 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 200 decies A
-- **Mission et programme** Écologie, développement et mobilité durables/ P386 Forêt
+- **Création** : 2006
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 5 259 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 200 decies A
+- **Mission et programme** : Écologie, développement et mobilité durables/ P386 Forêt
 <!-- /champs -->
 
 <!-- p. 48 -->
@@ -1763,7 +1863,10 @@ Finalité : Aider le secteur sylvicole
 
 ##### 110242 – Réduction d’impôt pour frais de scolarité dans l’enseignement supérieur
 
-<!-- tableau id=p048-t144 pages=48 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p048-t144 pages=48 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer l’enseignement supérieur
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1772,21 +1875,24 @@ Finalité : Développer l’enseignement supérieur
 <!-- /tableau -->
 
 <!-- champs id=p048-c01 -->
-- **Création** 1992
-- **Modification** 2002
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 536 130 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 quater F
-- **Mission et programme** Recherche et enseignement supérieur/ P231 Vie étudiante
+- **Création** : 1992
+- **Modification** : 2002
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 536 130 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 quater F
+- **Mission et programme** : Recherche et enseignement supérieur/ P231 Vie étudiante
 <!-- /champs -->
 
 ##### 110244 – Réduction d’impôt au titre des souscriptions en numéraire, réalisées entre le 1er janvier 2006 et le 31 décembre 2029, au capital de sociétés anonymes agréées ayant pour seule activité le financement d’œuvres cinématographiques ou audiovisuelles (SOFICA)
 
-<!-- tableau id=p048-t353 pages=48 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p048-t353 pages=48 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur audiovisuel (production)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1795,21 +1901,24 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /tableau -->
 
 <!-- champs id=p048-c02 -->
-- **Création** 2006
-- **Modification** 2024
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 8 781 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 unvicies
-- **Mission et programme** Médias, livre et industries culturelles/ P334 Livre et industries culturelles
+- **Création** : 2006
+- **Modification** : 2024
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 8 781 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 unvicies
+- **Mission et programme** : Médias, livre et industries culturelles/ P334 Livre et industries culturelles
 <!-- /champs -->
 
 ##### 110245 – Réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité (FIP) investis dans les entreprises corses
 
-<!-- tableau id=p048-t551 pages=48 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p048-t551 pages=48 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des PME d’un territoire donné
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1818,16 +1927,16 @@ Finalité : Orienter l’épargne vers le capital des PME d’un territoire donn
 <!-- /tableau -->
 
 <!-- champs id=p048-c03 -->
-- **Création** 2006
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 4 234 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 A-VII
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2006
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 4 234 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 A-VII
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 49 -->
@@ -1835,7 +1944,10 @@ Finalité : Orienter l’épargne vers le capital des PME d’un territoire donn
 
 ##### 110246 – Crédit d’impôt au titre de l’emploi d’un salarié à domicile
 
-<!-- tableau id=p049-t144 pages=49 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p049-t144 pages=49 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer les emplois de service à la personne
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1844,21 +1956,24 @@ Finalité : Développer les emplois de service à la personne
 <!-- /tableau -->
 
 <!-- champs id=p049-c01 -->
-- **Création** 2006
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 5 190 866 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 sexdecies-1 à 4
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 2006
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 5 190 866 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 sexdecies-1 à 4
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 ##### 110248 – Réduction d’impôt sur le revenu au titre des travaux de conservation ou de restauration d’objets mobiliers classés monuments historiques
 
-<!-- tableau id=p049-t351 pages=49 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p049-t351 pages=49 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1867,21 +1982,24 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /tableau -->
 
 <!-- champs id=p049-c02 -->
-- **Création** 2007
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 826 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 duovicies-I
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 2007
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 826 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 duovicies-I
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 ##### 110249 – Réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR) : Nouveau dispositif Malraux
 
-<!-- tableau id=p049-t549 pages=49 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p049-t549 pages=49 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1890,16 +2008,16 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /tableau -->
 
 <!-- champs id=p049-c03 -->
-- **Création** 2008
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 4 733 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 tervicies
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 2008
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 4 733 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 tervicies
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 <!-- p. 50 -->
@@ -1907,7 +2025,10 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 
 ##### 110250 – Réduction d’impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle (dispositif Censi-Bouvard)
 
-<!-- tableau id=p050-t155 pages=50 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p050-t155 pages=50 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1916,21 +2037,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p050-c01 -->
-- **Création** 2008
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2035
-- **Bénéficiaires** 22 309 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 sexvicies
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2008
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2035
+- **Bénéficiaires** : 22 309 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 sexvicies
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 110251 – Réduction d’impôt sur le revenu en faveur de l’investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu’au 31 mars 2013 dans les zones présentant un déséquilibre entre l’offre et la demande de logements (sous conditions de loyer) : Dispositif SCELLIER
 
-<!-- tableau id=p050-t364 pages=50 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p050-t364 pages=50 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1939,21 +2063,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p050-c02 -->
-- **Création** 2008
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2051
-- **Bénéficiaires** 11 469 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 septvicies
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2008
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2051
+- **Bénéficiaires** : 11 469 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 septvicies
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 110252 – Réduction d’impôt sur le revenu majorée en faveur de l’investissement locatif du 1er janvier 2009 au 31 décembre 2012 et, sous conditions, jusqu’au 31 mars 2013 dans le secteur intermédiaire dans les zones présentant un déséquilibre entre l’offre et la demande de logements accompagnée d’une déduction spécifique sur les revenus tirés de ces logements (sous conditions de loyer plus strictes et conditions de ressources du locataire) : Dispositif SCELLIER intermédiaire
 
-<!-- tableau id=p050-t595 pages=50 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p050-t595 pages=50 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1962,16 +2089,16 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p050-c03 -->
-- **Création** 2008
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2051
-- **Bénéficiaires** 72 506 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 septvicies
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2008
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2051
+- **Bénéficiaires** : 72 506 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 septvicies
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 51 -->
@@ -1979,7 +2106,10 @@ Finalité : Augmenter l’offre de logements locatifs
 
 ##### 110256 – Réduction d’impôt au titre des investissements effectués dans le secteur du logement social dans les collectivités d’outre-mer et en Nouvelle-Calédonie
 
-<!-- tableau id=p051-t155 pages=51 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p051-t155 pages=51 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -1988,21 +2118,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p051-c01 -->
-- **Création** 2009
-- **Modification** 2024
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 833 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 undecies C
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2009
+- **Modification** : 2024
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 833 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 undecies C
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 110258 – Réduction d’impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer jusqu’au 31 décembre 2012 ou, sous conditions, jusqu’au 31 mars 2013 : dispositif SCELLIER outre-mer
 
-<!-- tableau id=p051-t353 pages=51 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p051-t353 pages=51 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2011,21 +2144,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p051-c02 -->
-- **Création** 2009
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2050
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 septvicies XI
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2009
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2050
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 septvicies XI
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 110259 – Réduction d’impôt sur le revenu en faveur des investissements locatifs réalisés outre-mer dans le secteur intermédiaire jusqu’au 31 décembre 2012 ou, sous conditions, jusqu’au 31 mars 2013 : dispositif SCELLIER intermédiaire outre-mer
 
-<!-- tableau id=p051-t562 pages=51 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p051-t562 pages=51 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2034,16 +2170,16 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p051-c03 -->
-- **Création** 2009
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2051
-- **Bénéficiaires** 1 114 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 septvicies XI
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2009
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2051
+- **Bénéficiaires** : 1 114 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 septvicies XI
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 <!-- p. 52 -->
@@ -2051,7 +2187,10 @@ Finalité : Augmenter l’offre de logements locatifs
 
 ##### 110260 – Réduction d’impôt au titre de la souscription de parts de fonds d’investissement de proximité investis dans des sociétés qui exercent leurs activités dans les départements et collectivités d’outre-mer (FIPOM)
 
-<!-- tableau id=p052-t155 pages=52 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p052-t155 pages=52 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2060,21 +2199,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p052-c01 -->
-- **Création** 2011
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 3 591 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 A-VI
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2011
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 3 591 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 A-VI
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 110261 – Réductions d’impôt sur le revenu en faveur de l’investissement locatif intermédiaire (dispositifs Duflot et Pinel)
 
-<!-- tableau id=p052-t342 pages=52 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p052-t342 pages=52 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2083,21 +2225,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p052-c02 -->
-- **Création** 2012
-- **Modification** 2020
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** 382 798 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 novovicies
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2012
+- **Modification** : 2020
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : 382 798 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 novovicies
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 110262 – Crédit d’impôt au titre d’investissements et travaux forestiers et cotisations d’assurance de bois et forêts
 
-<!-- tableau id=p052-t528 pages=52 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p052-t528 pages=52 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur sylvicole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2106,16 +2251,16 @@ Finalité : Aider le secteur sylvicole
 <!-- /tableau -->
 
 <!-- champs id=p052-c03 -->
-- **Création** 2013
-- **Modification** 2025
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 21 464 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 200 quindecies
-- **Mission et programme** Écologie, développement et mobilité durables/ P386 Forêt
+- **Création** : 2013
+- **Modification** : 2025
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 21 464 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 200 quindecies
+- **Mission et programme** : Écologie, développement et mobilité durables/ P386 Forêt
 <!-- /champs -->
 
 <!-- p. 53 -->
@@ -2123,7 +2268,10 @@ Finalité : Aider le secteur sylvicole
 
 ##### 110263 – Réduction d’impôt accordée au titre des souscriptions en numéraire au capital d’entreprises de presse
 
-<!-- tableau id=p053-t144 pages=53 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p053-t144 pages=53 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur de la presse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2132,21 +2280,24 @@ Finalité : Aider le secteur de la presse
 <!-- /tableau -->
 
 <!-- champs id=p053-c01 -->
-- **Création** 2015
-- **Modification** 2025
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 1 037 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies 0-C
-- **Mission et programme** Médias, livre et industries culturelles/ P180 Presse et médias
+- **Création** : 2015
+- **Modification** : 2025
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 1 037 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies 0-C
+- **Mission et programme** : Médias, livre et industries culturelles/ P180 Presse et médias
 <!-- /champs -->
 
 ##### 110265 – Réduction d’impôt en faveur de l’investissement locatif intermédiaire rénové (Dispositif Denormandie)
 
-<!-- tableau id=p053-t331 pages=53 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p053-t331 pages=53 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2155,21 +2306,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p053-c02 -->
-- **Création** 2018
-- **Modification** 2024
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2039
-- **Bénéficiaires** 2 769 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 novovicies-I-B-5°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2018
+- **Modification** : 2024
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2039
+- **Bénéficiaires** : 2 769 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 novovicies-I-B-5°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 110266 – Réduction d’impôt accordée au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital d’une société foncière solidaire
 
-<!-- tableau id=p053-t515 pages=53 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p053-t515 pages=53 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 110266 – Réduction d’impôt accordée au titre des souscriptions en numéraire au capital initial ou aux augmentations de capital d’une société foncière solidaire
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2178,16 +2332,16 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p053-c03 -->
-- **Création** 2019
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 7 285 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 AB
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2019
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 7 285 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 AB
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 <!-- p. 54 -->
@@ -2195,7 +2349,10 @@ Finalité : Augmenter l’offre de logements locatifs
 
 ##### 110268 – Crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique
 
-<!-- tableau id=p054-t130 pages=54 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p054-t130 pages=54 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 110268 – Crédit d’impôt destiné à l’acquisition et à la pose de systèmes de charge pour véhicule électrique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2204,21 +2361,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p054-c01 -->
-- **Création** 2020
-- **Modification** 2024
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** 53 256 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 200 quater C
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** : 2024
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : 53 256 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 200 quater C
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 110269 – Réduction d’impôt sur le revenu en faveur des logements donnés en location dans le cadre d’une convention ANAH (dispositif Loc’Avantages)
 
-<!-- tableau id=p054-t328 pages=54 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p054-t328 pages=54 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Accroître l’offre de logements locatifs à loyers abordables
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2227,21 +2387,24 @@ Finalité : Accroître l’offre de logements locatifs à loyers abordables
 <!-- /tableau -->
 
 <!-- champs id=p054-c02 -->
-- **Création** 2021
-- **Modification** 2025
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 6 575 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 tricies
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2021
+- **Modification** : 2025
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 6 575 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 tricies
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 110270 – Réduction d’impôt sur le revenu au titre des souscriptions en numéraire au capital de jeunes entreprises innovantes
 
-<!-- tableau id=p054-t526 pages=54 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p054-t526 pages=54 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne des ménages vers le capital des jeunes entreprises innovantes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2250,16 +2413,16 @@ Finalité : Orienter l’épargne des ménages vers le capital des jeunes entrep
 <!-- /tableau -->
 
 <!-- champs id=p054-c03 -->
-- **Création** 2024
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 5 840 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 A bis I, al. 1 à 3
-- **Mission et programme** Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
+- **Création** : 2024
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 5 840 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 A bis I, al. 1 à 3
+- **Mission et programme** : Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
 <!-- /champs -->
 
 <!-- p. 55 -->
@@ -2267,7 +2430,10 @@ Finalité : Orienter l’épargne des ménages vers le capital des jeunes entrep
 
 ##### 110271 – Réduction d’impôt sur le revenu au titre des souscriptions en numéraire au capital de jeunes entreprises innovantes de rupture (JEIR) et de jeunes entreprises innovantes à impact (JEII).
 
-<!-- tableau id=p055-t164 pages=55 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p055-t164 pages=55 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne des ménages vers le capital des jeunes entreprises innovantes qui réalisent un pourcentage de dépenses de recherche supérieur à 30 %
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2276,23 +2442,26 @@ Finalité : Orienter l’épargne des ménages vers le capital des jeunes entrep
 <!-- /tableau -->
 
 <!-- champs id=p055-c01 -->
-- **Création** 2024
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 6 600 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 199 terdecies-0 A ter
-- **Mission et programme** Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
+- **Création** : 2024
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 6 600 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 199 terdecies-0 A ter
+- **Mission et programme** : Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 110302 – Réduction, dans la limite d’un certain montant, pour les contribuables des départements d’outre-mer de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion ; 40 % en Guyane et à Mayotte)
 
-<!-- tableau id=p055-t393 pages=55 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p055-t393 pages=55 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2301,21 +2470,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p055-c02 -->
-- **Création** 1960
-- **Modification** 2018
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 616 756 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Impôt sur le revenu sans le bénéfice de la réduction de la cotisation résultant du barème prévue à l’article 197-I-3 du code général des impôts
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 197-I-3
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 1960
+- **Modification** : 2018
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 616 756 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Impôt sur le revenu sans le bénéfice de la réduction de la cotisation résultant du barème prévue à l’article 197-I-3 du code général des impôts
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 197-I-3
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 110307 – Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale
 
-<!-- tableau id=p055-t601 pages=55 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p055-t601 pages=55 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les secteurs artistique et sportif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2324,16 +2496,16 @@ Finalité : Aider les secteurs artistique et sportif
 <!-- /tableau -->
 
 <!-- champs id=p055-c03 -->
-- **Création** 1953
-- **Modification** 1994
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’imposition selon une moyenne triennale ou quinquennale
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 84 A, 100 bis
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 1953
+- **Modification** : 1994
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’imposition selon une moyenne triennale ou quinquennale
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 84 A, 100 bis
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 <!-- p. 56 -->
@@ -2341,7 +2513,10 @@ Finalité : Aider les secteurs artistique et sportif
 
 ##### 110308 – Décharge de paiement d’impôt sur le revenu en cas de décès du fait d’actes de terrorisme, de la participation à une opération extérieure ou de sécurité intérieure ou dans des circonstances ayant entraîné une citation à l’ordre de la Nation
 
-<!-- tableau id=p056-t166 pages=56 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p056-t166 pages=56 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes victimes d’actes terroristes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2350,16 +2525,16 @@ Finalité : Aider les personnes victimes d’actes terroristes
 <!-- /tableau -->
 
 <!-- champs id=p056-c01 -->
-- **Création** 2016
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 0 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de décharge de paiement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1691 ter
-- **Mission et programme** Justice/ P101 Accès au droit et à la justice
+- **Création** : 2016
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 0 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de décharge de paiement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1691 ter
+- **Mission et programme** : Justice/ P101 Accès au droit et à la justice
 <!-- /champs -->
 
 ### Traitements, salaires, pensions et rentes viagères
@@ -2368,7 +2543,10 @@ Finalité : Aider les personnes victimes d’actes terroristes
 
 ##### 120101 – Exonération du salaire différé de l’héritier d’un exploitant agricole ayant cessé de participer directement et gratuitement à l’exploitation avant le 1er juillet 2014
 
-<!-- tableau id=p056-t439 pages=56 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p056-t439 pages=56 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2377,21 +2555,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p056-c02 -->
-- **Création** 1939
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-3°
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1939
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-3°
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 120104 – Exonération du traitement attaché à la légion d’honneur et à la médaille militaire
 
-<!-- tableau id=p056-t626 pages=56 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p056-t626 pages=56 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2400,16 +2581,16 @@ Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 <!-- /tableau -->
 
 <!-- champs id=p056-c03 -->
-- **Création** 1939
-- **Modification** 2026
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-7°
-- **Mission et programme** Direction de l’action du Gouvernement/ P129 Coordination du travail gouvernemental
+- **Création** : 1939
+- **Modification** : 2026
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-7°
+- **Mission et programme** : Direction de l’action du Gouvernement/ P129 Coordination du travail gouvernemental
 <!-- /champs -->
 
 <!-- p. 57 -->
@@ -2417,7 +2598,10 @@ Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 
 ##### 120108 – Exonération des sommes versées au titre de la participation, de l’intéressement, de l’abondement, d’un partage de plus-value, des primes de partage de la valeur, d’un plan de partage de la valorisation de l’entreprise, aux plans d’épargne salariale et aux plans d’épargne retraite d’entreprise collectifs ou obligatoires
 
-<!-- tableau id=p057-t166 pages=57 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p057-t166 pages=57 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne des salariés vers le capital de leur entreprise
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2426,22 +2610,25 @@ Finalité : Orienter l’épargne des salariés vers le capital de leur entrepri
 <!-- /tableau -->
 
 <!-- champs id=p057-c01 -->
-- **Création** 1973
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 80 sexdecies, 81-18°-a, 81-18°-a bis, 81-18°-a ter, 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1973
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 80 sexdecies, 81-18°-a, 81-18°-a bis, 81-18°-a ter, 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 120109 – Exonération du salaire des apprentis et des gratifications versées aux stagiaires versées à compter du 12 juillet 2014
 
-<!-- tableau id=p057-t387 pages=57 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p057-t387 pages=57 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer l’apprentissage
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2450,22 +2637,25 @@ Finalité : Développer l’apprentissage
 <!-- /tableau -->
 
 <!-- champs id=p057-c02 -->
-- **Création** 1977
-- **Modification** 2015
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 309 081 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 81 bis
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 1977
+- **Modification** : 2015
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 309 081 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 81 bis
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 ##### 120111 – Exonération de la participation des employeurs au financement des titres-restaurant
 
-<!-- tableau id=p057-t597 pages=57 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p057-t597 pages=57 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises à financer la restauration de leurs salariés
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2474,17 +2664,17 @@ Finalité : Aider les entreprises à financer la restauration de leurs salariés
 <!-- /tableau -->
 
 <!-- champs id=p057-c03 -->
-- **Création** 1967
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 6 057 581 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 81-19°
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
+- **Création** : 1967
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 6 057 581 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 81-19°
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
 <!-- /champs -->
 
 <!-- p. 58 -->
@@ -2492,7 +2682,10 @@ Finalité : Aider les entreprises à financer la restauration de leurs salariés
 
 ##### 120112 – Exonération de la contribution patronale et de la participation financière du comité d’entreprise et des organismes à caractère social au financement des chèques vacances
 
-<!-- tableau id=p058-t155 pages=58 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p058-t155 pages=58 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises à financer les vacances de leurs salariés
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2501,21 +2694,24 @@ Finalité : Aider les entreprises à financer les vacances de leurs salariés
 <!-- /tableau -->
 
 <!-- champs id=p058-c01 -->
-- **Création** 1982
-- **Modification** 2009
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 4 800 000 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-19° bis
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1982
+- **Modification** : 2009
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 4 800 000 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-19° bis
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 120113 – Exonération partielle de la prise en charge par l’employeur, une collectivité territoriale ou l’opérateur France Travail, des frais de transport entre le domicile et le lieu de travail
 
-<!-- tableau id=p058-t353 pages=58 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p058-t353 pages=58 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Inciter les salariés à utiliser les transports en commun pour le trajet domicile-travail
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2524,21 +2720,24 @@ Finalité : Inciter les salariés à utiliser les transports en commun pour le t
 <!-- /tableau -->
 
 <!-- champs id=p058-c02 -->
-- **Création** 1948
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 6 100 000 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-19° ter
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
+- **Création** : 1948
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 6 100 000 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-19° ter
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
 <!-- /champs -->
 
 ##### 120116 – Exonération des gratifications allouées à l’occasion de la remise de la médaille d’honneur du travail
 
-<!-- tableau id=p058-t549 pages=58 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p058-t549 pages=58 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les allocataires de la médaille d’honneur du travail
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2547,16 +2746,16 @@ Finalité : Aider les allocataires de la médaille d’honneur du travail
 <!-- /tableau -->
 
 <!-- champs id=p058-c03 -->
-- **Création** 1948
-- **Modification** 2026
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** 300 000 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-6°
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
+- **Création** : 1948
+- **Modification** : 2026
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : 300 000 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-6°
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
 <!-- /champs -->
 
 <!-- p. 59 -->
@@ -2564,7 +2763,10 @@ Finalité : Aider les allocataires de la médaille d’honneur du travail
 
 ##### 120117 – Exonération totale pour les prestations et rentes viagères servies aux victimes d’accidents du travail et de maladies professionnelles et à hauteur de 50 % pour les indemnités temporaires
 
-<!-- tableau id=p059-t155 pages=59 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p059-t155 pages=59 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes allocataires d’indemnités pour accidents du travail ou maladies professionnelles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2573,21 +2775,24 @@ Finalité : Aider les personnes allocataires d’indemnités pour accidents du t
 <!-- /tableau -->
 
 <!-- champs id=p059-c01 -->
-- **Création** 1927
-- **Modification** 2009
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-8°
-- **Mission et programme** Santé/ P183 Protection maladie
+- **Création** : 1927
+- **Modification** : 2009
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-8°
+- **Mission et programme** : Santé/ P183 Protection maladie
 <!-- /champs -->
 
 ##### 120123 – Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires
 
-<!-- tableau id=p059-t342 pages=59 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p059-t342 pages=59 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les sapeurs-pompiers volontaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2596,21 +2801,24 @@ Finalité : Aider les sapeurs-pompiers volontaires
 <!-- /tableau -->
 
 <!-- champs id=p059-c02 -->
-- **Création** 1996
-- **Modification** 2004
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-29°
-- **Mission et programme** Sécurités/ P161 Sécurité civile
+- **Création** : 1996
+- **Modification** : 2004
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-29°
+- **Mission et programme** : Sécurités/ P161 Sécurité civile
 <!-- /champs -->
 
 ##### 120124 – Exonération totale ou partielle des sommes versées aux salariés détachés à l’étranger
 
-<!-- tableau id=p059-t528 pages=59 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p059-t528 pages=59 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les expatriés (salariés)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2619,16 +2827,16 @@ Finalité : Aider les expatriés (salariés)
 <!-- /tableau -->
 
 <!-- champs id=p059-c03 -->
-- **Création** 1976
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 12 198 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 81 A
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1976
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 12 198 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 81 A
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 60 -->
@@ -2636,7 +2844,10 @@ Finalité : Aider les expatriés (salariés)
 
 ##### 120126 – Exonération des pensions servies en vertu des dispositions du code des pensions militaires d’invalidité et des victimes de guerre, de la retraite du combattant, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre, de certaines allocations servies aux anciens harkis et assimilées ou à leurs ayant droits et de certaines prestations versées aux orphelins de guerre
 
-<!-- tableau id=p060-t177 pages=60 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p060-t177 pages=60 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les anciens combattants
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2645,21 +2856,24 @@ Finalité : Aider les anciens combattants
 <!-- /tableau -->
 
 <!-- champs id=p060-c01 -->
-- **Création** 1934
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 336 927 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-4° (a, b, c, d et e), 81-12°
-- **Mission et programme** Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
+- **Création** : 1934
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 336 927 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-4° (a, b, c, d et e), 81-12°
+- **Mission et programme** : Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 <!-- /champs -->
 
 ##### 120127 – Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat
 
-<!-- tableau id=p060-t385 pages=60 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p060-t385 pages=60 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter le nombre de réservistes, de personnes accomplissant un service civique ou une autre forme de volontariat
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2668,21 +2882,24 @@ Finalité : Augmenter le nombre de réservistes, de personnes accomplissant un s
 <!-- /tableau -->
 
 <!-- champs id=p060-c02 -->
-- **Création** 2000
-- **Modification** 2010
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-17°, DM
-- **Mission et programme** Défense/ P178 Préparation et emploi des forces
+- **Création** : 2000
+- **Modification** : 2010
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-17°, DM
+- **Mission et programme** : Défense/ P178 Préparation et emploi des forces
 <!-- /champs -->
 
 ##### 120128 – Exonération de la rente viagère lorsqu’un PEA se dénoue après 5 ans ou un PEP après 8 ans
 
-<!-- tableau id=p060-t572 pages=60 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p060-t572 pages=60 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2691,16 +2908,16 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p060-c03 -->
-- **Création** 1992
-- **Modification** 2000
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-5° ter, 157-22°
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1992
+- **Modification** : 2000
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-5° ter, 157-22°
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 61 -->
@@ -2708,7 +2925,10 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 
 ##### 120129 – Exonération de l’aide financière versée par l’État aux créateurs ou repreneurs d’entreprises (art. L. 5141-2 du code du travail)
 
-<!-- tableau id=p061-t155 pages=61 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p061-t155 pages=61 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser les créations et reprises d’entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2717,21 +2937,24 @@ Finalité : Favoriser les créations et reprises d’entreprises
 <!-- /tableau -->
 
 <!-- champs id=p061-c01 -->
-- **Création** 2003
-- **Modification** 2026
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** 750 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-35°
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 2003
+- **Modification** : 2026
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : 750 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-35°
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 ##### 120131 – Exonération temporaire des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l’exercice d’une activité professionnelle en France (primes d’impatriation), de la fraction de leur rémunération correspondant à l’activité exercée à l’étranger et de la rémunération des salariés et dirigeants de la Chambre de commerce internationale
 
-<!-- tableau id=p061-t385 pages=61 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p061-t385 pages=61 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Renforcer l’attractivité du territoire
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2740,21 +2963,24 @@ Finalité : Renforcer l’attractivité du territoire
 <!-- /tableau -->
 
 <!-- champs id=p061-c02 -->
-- **Création** 2003
-- **Modification** 2018
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 18 480 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 81 D, 155 B-I
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2003
+- **Modification** : 2018
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 18 480 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 81 D, 155 B-I
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 120132 – Exonération d’impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires
 
-<!-- tableau id=p061-t583 pages=61 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p061-t583 pages=61 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les étudiants qui travaillent. Développer l’emploi estudiantin.
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2763,16 +2989,16 @@ Finalité : Aider les étudiants qui travaillent. Développer l’emploi estudia
 <!-- /tableau -->
 
 <!-- champs id=p061-c03 -->
-- **Création** 2004
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-36°
-- **Mission et programme** Recherche et enseignement supérieur/ P231 Vie étudiante
+- **Création** : 2004
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-36°
+- **Mission et programme** : Recherche et enseignement supérieur/ P231 Vie étudiante
 <!-- /champs -->
 
 <!-- p. 62 -->
@@ -2780,7 +3006,10 @@ Finalité : Aider les étudiants qui travaillent. Développer l’emploi estudia
 
 ##### 120133 – Exonération des indemnités versées aux victimes de l’amiante
 
-<!-- tableau id=p062-t144 pages=62 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p062-t144 pages=62 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes victimes de l’amiante
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2789,21 +3018,24 @@ Finalité : Aider les personnes victimes de l’amiante
 <!-- /tableau -->
 
 <!-- champs id=p062-c01 -->
-- **Création** 2004
-- **Modification** 2004
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 13 733 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-33° bis
-- **Mission et programme** Santé/ P183 Protection maladie
+- **Création** : 2004
+- **Modification** : 2004
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 13 733 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-33° bis
+- **Mission et programme** : Santé/ P183 Protection maladie
 <!-- /champs -->
 
 ##### 120134 – Exonération de l’aide financière versée par l’employeur ou par le comité d’entreprise en faveur des salariés afin de financer des services à la personne
 
-<!-- tableau id=p062-t342 pages=62 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p062-t342 pages=62 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer les emplois de service à la personne
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2812,21 +3044,24 @@ Finalité : Développer les emplois de service à la personne
 <!-- /tableau -->
 
 <!-- champs id=p062-c02 -->
-- **Création** 2005
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-37°
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 2005
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-37°
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 ##### 120138 – Exonération sous plafond des indemnités reçues en cas de rupture du contrat de travail
 
-<!-- tableau id=p062-t538 pages=62 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p062-t538 pages=62 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la rupture conventionnelle du contrat de travail
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2835,16 +3070,16 @@ Finalité : Favoriser la rupture conventionnelle du contrat de travail
 <!-- /tableau -->
 
 <!-- champs id=p062-c03 -->
-- **Création** 2008
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 540 389 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 80 duodecies
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 2008
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 540 389 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 80 duodecies
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 <!-- p. 63 -->
@@ -2852,7 +3087,10 @@ Finalité : Favoriser la rupture conventionnelle du contrat de travail
 
 ##### 120139 – Exonération des sommes correspondant à des jours de congés non-pris ou prélevées sur un compte épargne-temps (CET) pour alimenter un PERCO ou un plan d’épargne retraite d’entreprise collectif ou obligatoire, dans la limite de dix jours par an
 
-<!-- tableau id=p063-t166 pages=63 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p063-t166 pages=63 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers la préparation de la retraite
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2861,21 +3099,24 @@ Finalité : Orienter l’épargne vers la préparation de la retraite
 <!-- /tableau -->
 
 <!-- champs id=p063-c01 -->
-- **Création** 2011
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 10 779 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-18°-b, 81-18°-b bis
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2011
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 10 779 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-18°-b, 81-18°-b bis
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 120140 – Exonération du pécule modulable d’incitation au départ des militaires
 
-<!-- tableau id=p063-t353 pages=63 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p063-t353 pages=63 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Inciter les militaires à une seconde carrière professionnelle
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2884,21 +3125,24 @@ Finalité : Inciter les militaires à une seconde carrière professionnelle
 <!-- /tableau -->
 
 <!-- champs id=p063-c02 -->
-- **Création** 2008
-- **Modification** 2019
-- **Fin du fait générateur** 2030
-- **Fin d’incidence budgétaire** 2031
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-30°
-- **Mission et programme** Défense/ P212 Soutien de la politique de la défense
+- **Création** : 2008
+- **Modification** : 2019
+- **Fin du fait générateur** : 2030
+- **Fin d’incidence budgétaire** : 2031
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-30°
+- **Mission et programme** : Défense/ P212 Soutien de la politique de la défense
 <!-- /champs -->
 
 ##### 120141 – Exonération de l’indemnité de départ volontaire versée dans le cadre d’une restructuration ou d’une réorganisation du ministère de la défense
 
-<!-- tableau id=p063-t551 pages=63 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p063-t551 pages=63 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Accompagner la politique de redéploiement des armées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2907,16 +3151,16 @@ Finalité : Accompagner la politique de redéploiement des armées
 <!-- /tableau -->
 
 <!-- champs id=p063-c03 -->
-- **Création** 2008
-- **Modification** 2018
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-30° bis
-- **Mission et programme** Défense/ P212 Soutien de la politique de la défense
+- **Création** : 2008
+- **Modification** : 2018
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-30° bis
+- **Mission et programme** : Défense/ P212 Soutien de la politique de la défense
 <!-- /champs -->
 
 <!-- p. 64 -->
@@ -2924,7 +3168,10 @@ Finalité : Accompagner la politique de redéploiement des armées
 
 ##### 120142 – Exonération de la prise en charge directe à titre de pensions alimentaires des dépenses d’hospitalisation ou d’hébergement en établissement : - des ascendants privés de ressources suffisantes par leurs enfants ou petits-enfants ; - des enfants majeurs infirmes dénués de ressources par leurs parents
 
-<!-- tableau id=p064-t166 pages=64 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p064-t166 pages=64 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes dépendantes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2933,21 +3180,24 @@ Finalité : Aider les personnes dépendantes
 <!-- /tableau -->
 
 <!-- champs id=p064-c01 -->
-- **Création** 1969
-- **Modification** 1969
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** BOFIP BOI-RSA-PENS-10-30
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1969
+- **Modification** : 1969
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : BOFIP BOI-RSA-PENS-10-30
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 120143 – Exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit
 
-<!-- tableau id=p064-t353 pages=64 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p064-t353 pages=64 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes victimes des essais nucléaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2956,21 +3206,24 @@ Finalité : Aider les personnes victimes des essais nucléaires
 <!-- /tableau -->
 
 <!-- champs id=p064-c02 -->
-- **Création** 2010
-- **Modification** 2010
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 183 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-33° ter
-- **Mission et programme** Direction de l’action du Gouvernement/ P129 Coordination du travail gouvernemental
+- **Création** : 2010
+- **Modification** : 2010
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 183 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-33° ter
+- **Mission et programme** : Direction de l’action du Gouvernement/ P129 Coordination du travail gouvernemental
 <!-- /champs -->
 
 ##### 120144 – Exonération de l’impôt sur le revenu des indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l’intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015
 
-<!-- tableau id=p064-t562 pages=64 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p064-t562 pages=64 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les militaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -2979,16 +3232,16 @@ Finalité : Aider les militaires
 <!-- /tableau -->
 
 <!-- champs id=p064-c03 -->
-- **Création** 2016
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-23° bis
-- **Mission et programme** Défense/ P178 Préparation et emploi des forces
+- **Création** : 2016
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-23° bis
+- **Mission et programme** : Défense/ P178 Préparation et emploi des forces
 <!-- /champs -->
 
 <!-- p. 65 -->
@@ -2996,7 +3249,10 @@ Finalité : Aider les militaires
 
 ##### 120145 – Exonération de l’impôt sur le revenu de l’indemnité journalière d’absence temporaire versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles
 
-<!-- tableau id=p065-t155 pages=65 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p065-t155 pages=65 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les policiers, gendarmes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3005,21 +3261,24 @@ Finalité : Aider les policiers, gendarmes
 <!-- /tableau -->
 
 <!-- champs id=p065-c01 -->
-- **Création** 2016
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 24 458 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-23° ter
-- **Mission et programme** Sécurités/ P176 Police nationale
+- **Création** : 2016
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 24 458 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-23° ter
+- **Mission et programme** : Sécurités/ P176 Police nationale
 <!-- /champs -->
 
 ##### 120146 – Exonération de l’impôt sur le revenu, sous certaines conditions et limites, des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019
 
-<!-- tableau id=p065-t353 pages=65 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p065-t353 pages=65 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser le recours aux heures supplémentaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3028,21 +3287,24 @@ Finalité : Favoriser le recours aux heures supplémentaires
 <!-- /tableau -->
 
 <!-- champs id=p065-c02 -->
-- **Création** 2018
-- **Modification** 2022
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81 quater
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 2018
+- **Modification** : 2022
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81 quater
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 ##### 120148 – Exonération des pourboires perçus par des salariés dont la rémunération mensuelle n’excède pas 1,6 SMIC (salaire minimum interprofessionnel de croissance)
 
-<!-- tableau id=p065-t560 pages=65 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p065-t560 pages=65 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Renforcer le soutien au pouvoir d’achat des salariés et l’attractivité de secteurs d’activité faisant face à des difficultés de recrutement.
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3051,16 +3313,16 @@ Finalité : Renforcer le soutien au pouvoir d’achat des salariés et l’attra
 <!-- /tableau -->
 
 <!-- champs id=p065-c03 -->
-- **Création** 2022
-- **Modification**
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 - article 5
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 2022
+- **Modification** :
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : Loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 - article 5
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 <!-- p. 66 -->
@@ -3070,7 +3332,10 @@ Finalité : Renforcer le soutien au pouvoir d’achat des salariés et l’attra
 
 ##### 120201 – Exonération de l’aide personnalisée au logement, de l’allocation de logement familiale et de l’allocation de logement sociale
 
-<!-- tableau id=p066-t171 pages=66 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p066-t171 pages=66 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les allocataires d’aides au logement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3079,21 +3344,24 @@ Finalité : Aider les allocataires d’aides au logement
 <!-- /tableau -->
 
 <!-- champs id=p066-c01 -->
-- **Création** 1971
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 5 809 000 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-2° et 2° bis
-- **Mission et programme** Cohésion des territoires/ P109 Aide à l’accès au logement
+- **Création** : 1971
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 5 809 000 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-2° et 2° bis
+- **Mission et programme** : Cohésion des territoires/ P109 Aide à l’accès au logement
 <!-- /champs -->
 
 ##### 120202 – Exonération des prestations familiales et de l’allocation aux adultes handicapés
 
-<!-- tableau id=p066-t358 pages=66 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p066-t358 pages=66 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider la garde des jeunes enfants
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3102,21 +3370,24 @@ Finalité : Aider la garde des jeunes enfants
 <!-- /tableau -->
 
 <!-- champs id=p066-c02 -->
-- **Création** 1926
-- **Modification** 2014
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-2°, 81-14° et 81-14° bis
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 1926
+- **Modification** : 2014
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-2°, 81-14° et 81-14° bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 ##### 120203 – Exonération des allocations, indemnités et prestations d’assistance et d’assurance et de la prime d’activité
 
-<!-- tableau id=p066-t544 pages=66 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p066-t544 pages=66 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les allocataires de prestations d’assistance et d’assurance
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3125,16 +3396,16 @@ Finalité : Aider les allocataires de prestations d’assistance et d’assuranc
 <!-- /tableau -->
 
 <!-- champs id=p066-c03 -->
-- **Création** 1939
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absent du barème de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-9° et 9° quinquies
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 1939
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absent du barème de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-9° et 9° quinquies
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 <!-- p. 67 -->
@@ -3142,7 +3413,10 @@ Finalité : Aider les allocataires de prestations d’assistance et d’assuranc
 
 ##### 120204 – Exonération des indemnités journalières de sécurité sociale servies au titre des maladies « longues et coûteuses »
 
-<!-- tableau id=p067-t155 pages=67 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p067-t155 pages=67 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité sociale
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3151,21 +3425,24 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /tableau -->
 
 <!-- champs id=p067-c01 -->
-- **Création** 1978
-- **Modification** 1996
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 80 quinquies
-- **Mission et programme** Santé/ P204 Prévention, sécurité sanitaire et offre de soins
+- **Création** : 1978
+- **Modification** : 1996
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 80 quinquies
+- **Mission et programme** : Santé/ P204 Prévention, sécurité sanitaire et offre de soins
 <!-- /champs -->
 
 ##### 120205 – Exonération de l’allocation personnalisée d’autonomie (APA)
 
-<!-- tableau id=p067-t342 pages=67 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p067-t342 pages=67 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes dépendantes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3174,21 +3451,24 @@ Finalité : Aider les personnes dépendantes
 <!-- /tableau -->
 
 <!-- champs id=p067-c02 -->
-- **Création** 2001
-- **Modification** 2003
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 392 676 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-2°
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2001
+- **Modification** : 2003
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 392 676 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-2°
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 120206 – Exonération de la prestation de compensation servie aux personnes handicapées en application de l’article L. 245-1 du code de l’action sociale et des familles
 
-<!-- tableau id=p067-t540 pages=67 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p067-t540 pages=67 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes handicapées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3197,17 +3477,17 @@ Finalité : Aider les personnes handicapées
 <!-- /tableau -->
 
 <!-- champs id=p067-c03 -->
-- **Création** 2005
-- **Modification** 2005
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 436 700 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 81-9° ter
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2005
+- **Modification** : 2005
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 436 700 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 81-9° ter
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 <!-- p. 68 -->
@@ -3217,7 +3497,10 @@ Finalité : Aider les personnes handicapées
 
 ##### 120401 – Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites
 
-<!-- tableau id=p068-t160 pages=68 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p068-t160 pages=68 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes retraitées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3226,21 +3509,24 @@ Finalité : Aider les personnes retraitées
 <!-- /tableau -->
 
 <!-- champs id=p068-c01 -->
-- **Création** 1977
-- **Modification** 1998
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 15 334 698 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu sans application de l’abattement
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 158-5-a
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1977
+- **Modification** : 1998
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 15 334 698 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu sans application de l’abattement
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 158-5-a
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 120402 – Abattements des articles 150-0 D ou 150-0 D ter du CGI au gain d’acquisition d’actions gratuites dont l’autorisation d’attribution par l’assemblée générale intervient du 8 août 2015 au 31 décembre 2017 et abattement de 50 % (ou le cas échéant de l’article 150-0 D ter) lorsque cette autorisation d’attribution intervient à compter du 1er janvier 2018.
 
-<!-- tableau id=p068-t380 pages=68 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p068-t380 pages=68 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer la distribution d’actions gratuites
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3249,23 +3535,26 @@ Finalité : Développer la distribution d’actions gratuites
 <!-- /tableau -->
 
 <!-- champs id=p068-c02 -->
-- **Création** 2015
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 17 362 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu sans application de l’abattement
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 80 quaterdecies, 200 A-3
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2015
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 17 362 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu sans application de l’abattement
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 80 quaterdecies, 200 A-3
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 #### Régimes spéciaux d’imposition
 
 ##### 120501 – Régime spécial d’imposition des assistants maternels et des assistants familiaux régis par les articles L. 421-1 et suivants et L. 423-1 et suivants du code de l’action sociale et des familles
 
-<!-- tableau id=p068-t599 pages=68 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p068-t599 pages=68 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les assistants maternels
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3274,16 +3563,16 @@ Finalité : Aider les assistants maternels
 <!-- /tableau -->
 
 <!-- champs id=p068-c03 -->
-- **Création** 1979
-- **Modification** 1981
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 80 sexies
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 1979
+- **Modification** : 1981
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 80 sexies
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 <!-- p. 69 -->
@@ -3291,7 +3580,10 @@ Finalité : Aider les assistants maternels
 
 ##### 120503 – Imposition, sous certaines conditions, aux taux forfaitaires de 41 %, 30 % ou 18 % des gains de levée d’options de souscription ou d’achat d’actions attribuées avant le 28 septembre 2012
 
-<!-- tableau id=p069-t155 pages=69 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p069-t155 pages=69 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer la distribution de stock-options
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3300,21 +3592,24 @@ Finalité : Développer la distribution de stock-options
 <!-- /tableau -->
 
 <!-- champs id=p069-c01 -->
-- **Création** 1989
-- **Modification** 2012
-- **Fin du fait générateur** 2012
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 000 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 80 bis, 150-0 A-II-1, 150-0 D-8, 163 bis C, 200 A-6
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1989
+- **Modification** : 2012
+- **Fin du fait générateur** : 2012
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 000 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 80 bis, 150-0 A-II-1, 150-0 D-8, 163 bis C, 200 A-6
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 120504 – Imposition aux taux forfaitaires de 19 % puis de 12,8 %, après application le cas échéant de l’abattement de l’article 150-0 D ter, des gains nets provenant de la cession des titres souscrits en exercice de bons de parts de créateur d’entreprise dont la souscription intervient avant le 1er janvier 2025 et imposition au taux forfaitaire de 12,8 % de l’avantage salarial (« gain d’acquisition ») provenant de l’exercice de ces mêmes titres dont la souscription intervient à compter du 1er janvier 2025
 
-<!-- tableau id=p069-t396 pages=69 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p069-t396 pages=69 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la cession d’entreprises par leurs créateurs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3323,21 +3618,24 @@ Finalité : Favoriser la cession d’entreprises par leurs créateurs
 <!-- /tableau -->
 
 <!-- champs id=p069-c02 -->
-- **Création** 1997
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 2 000 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 163 bis G
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1997
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 2 000 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 163 bis G
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 120506 – Imposition au taux forfaitaire de 30 % de l’avantage (« gain d’acquisition ») résultant de l’attribution d’actions gratuites avant le 28 septembre 2012
 
-<!-- tableau id=p069-t603 pages=69 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p069-t603 pages=69 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer la distribution d’actions gratuites
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3346,16 +3644,16 @@ Finalité : Développer la distribution d’actions gratuites
 <!-- /tableau -->
 
 <!-- champs id=p069-c03 -->
-- **Création** 2004
-- **Modification** 2012
-- **Fin du fait générateur** 2012
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 715 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 80 quaterdecies, 200 A-6 bis
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2004
+- **Modification** : 2012
+- **Fin du fait générateur** : 2012
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 715 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 80 quaterdecies, 200 A-6 bis
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 70 -->
@@ -3363,7 +3661,10 @@ Finalité : Développer la distribution d’actions gratuites
 
 ##### 120508 – Imposition au taux forfaitaire des prestations de retraite versées sous forme de capital : 12,8 % pour la part correspondant aux produits provenant d’un plan d’épargne retraite ; 7,5 % pour les autres prestations de retraite servies sous forme de capital
 
-<!-- tableau id=p070-t166 pages=70 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p070-t166 pages=70 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes retraitées à acquérir leur logement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3372,21 +3673,24 @@ Finalité : Aider les personnes retraitées à acquérir leur logement
 <!-- /tableau -->
 
 <!-- champs id=p070-c01 -->
-- **Création** 2006
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 123 582 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 158-5-b quinquies-2° et 163 bis
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2006
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 123 582 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 158-5-b quinquies-2° et 163 bis
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 120509 – Etalement sur quatre ans de l’imposition du montant des primes versées par l’État aux sportifs médaillés aux Jeux olympiques et paralympiques et à leur guide
 
-<!-- tableau id=p070-t374 pages=70 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p070-t374 pages=70 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3395,21 +3699,24 @@ Finalité : Aider les bénéficiaires de récompenses civiles et militaires
 <!-- /tableau -->
 
 <!-- champs id=p070-c02 -->
-- **Création** 2015
-- **Modification** 2015
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 163-0 A ter
-- **Mission et programme** Sport, jeunesse et vie associative/ P219 Sport
+- **Création** : 2015
+- **Modification** : 2015
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 163-0 A ter
+- **Mission et programme** : Sport, jeunesse et vie associative/ P219 Sport
 <!-- /champs -->
 
 ##### 120510 – Imposition au taux forfaitaire de 12,8 % des gains nets de cession acquis en contrepartie de l’exercice de leurs fonctions par des salariés ou des dirigeants, après application le cas échéant des abattements prévus aux articles 150-0 D et 150-0 D ter du CGI, dans la limite d’un montant déterminé par application à la valeur des titres à leur date d’acquisition ou de souscription d’un multiple de la performance financière de la société émettrice des titres, pour les cessions réalisées à compter du 15 février 2025
 
-<!-- tableau id=p070-t614 pages=70 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p070-t614 pages=70 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la croissance des entreprises en alignant les intérêts des cadres dirigeants sur ceux des actionnaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3418,16 +3725,16 @@ Finalité : Favoriser la croissance des entreprises en alignant les intérêts d
 <!-- /tableau -->
 
 <!-- champs id=p070-c03 -->
-- **Création** 2025
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 0 Ménages
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 163 bis H
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2025
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 0 Ménages
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu dans la catégorie « traitements et salaires » de l’ensemble des revenus perçus l’année d’imposition sans le bénéfice des régimes spéciaux
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 163 bis H
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 71 -->
@@ -3439,7 +3746,10 @@ Finalité : Favoriser la croissance des entreprises en alignant les intérêts d
 
 ##### 130101 – Exonération d’impôt sur le revenu au titre des revenus fonciers pour les associés personnes physiques des SCI d’accession progressive à la propriété
 
-<!-- tableau id=p071-t192 pages=71 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p071-t192 pages=71 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3448,23 +3758,26 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p071-c01 -->
-- **Création** 2016
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 16
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2016
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 16
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 #### Déductions
 
 ##### 130201 – Déduction des dépenses de réparations et d’amélioration
 
-<!-- tableau id=p071-t400 pages=71 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p071-t400 pages=71 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Conserver et améliorer le patrimoine immobilier. Faciliter l’accès de personnes handicapées. Protéger les locaux des effets de l’amiante
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3473,21 +3786,24 @@ Finalité : Conserver et améliorer le patrimoine immobilier. Faciliter l’acc�
 <!-- /tableau -->
 
 <!-- champs id=p071-c02 -->
-- **Création** 1989
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 994 668 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°-a, b et b bis et 31-I-2°-a pour les dépenses visées aux a, b et b bis du I-1°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1989
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 994 668 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°-a, b et b bis et 31-I-2°-a pour les dépenses visées aux a, b et b bis du I-1°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 130204 – Déduction dégressive sur les revenus des logements neufs loués à usage d’habitation principale : Dispositif PERISSOL
 
-<!-- tableau id=p071-t607 pages=71 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p071-t607 pages=71 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements loués sous conditions de ressources
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3496,16 +3812,16 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 <!-- /tableau -->
 
 <!-- champs id=p071-c03 -->
-- **Création** 1996
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2050
-- **Bénéficiaires** 18 300 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°-f
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1996
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2050
+- **Bénéficiaires** : 18 300 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°-f
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 72 -->
@@ -3513,7 +3829,10 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 
 ##### 130208 – Déduction dégressive sur les revenus des logements loués à usage d’habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 : Dispositifs ROBIEN classique et ROBIEN recentré
 
-<!-- tableau id=p072-t166 pages=72 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p072-t166 pages=72 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3522,21 +3841,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p072-c01 -->
-- **Création** 2003
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2042
-- **Bénéficiaires** 12 250 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°-h et 31 bis
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2003
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2042
+- **Bénéficiaires** : 12 250 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°-h et 31 bis
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 130209 – Déduction dégressive sur les revenus des logements neufs loués à usage d’habitation principale (sous conditions de loyer et de ressources du locataire à compter du 1er janvier 1999) pour les investissements réalisés jusqu’au 3 avril 2003 : Dispositif BESSON neuf
 
-<!-- tableau id=p072-t385 pages=72 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p072-t385 pages=72 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements loués sous conditions de ressources
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3545,21 +3867,24 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 <!-- /tableau -->
 
 <!-- champs id=p072-c02 -->
-- **Création** 1998
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2050
-- **Bénéficiaires** 1 340 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°-g
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1998
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2050
+- **Bénéficiaires** : 1 340 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°-g
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 130211 – Déduction sur les revenus des logements loués à usage d’habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR jusqu’en 2009 et SCELLIER ZRR à compter de 2009
 
-<!-- tableau id=p072-t592 pages=72 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p072-t592 pages=72 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements loués dans certaines zones
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3568,16 +3893,16 @@ Finalité : Augmenter l’offre de logements loués dans certaines zones
 <!-- /tableau -->
 
 <!-- champs id=p072-c03 -->
-- **Création** 2005
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2042
-- **Bénéficiaires** 7 200 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°-k
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2005
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2042
+- **Bénéficiaires** : 7 200 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°-k
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 73 -->
@@ -3585,7 +3910,10 @@ Finalité : Augmenter l’offre de logements loués dans certaines zones
 
 ##### 130213 – Déduction des dépenses d’amélioration afférentes aux propriétés non bâties
 
-<!-- tableau id=p073-t144 pages=73 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p073-t144 pages=73 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’entretien des espaces naturels
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3594,21 +3922,24 @@ Finalité : Favoriser l’entretien des espaces naturels
 <!-- /tableau -->
 
 <!-- champs id=p073-c01 -->
-- **Création** 2005
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 460 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-2°-c quater
-- **Mission et programme** Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
+- **Création** : 2005
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 460 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-2°-c quater
+- **Mission et programme** : Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
 <!-- /champs -->
 
 ##### 130214 – Déduction spécifique sur les revenus des logements neufs à usage d’habitation principale (sous conditions de loyer et de ressources du locataire) : Dispositif BORLOO populaire
 
-<!-- tableau id=p073-t351 pages=73 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p073-t351 pages=73 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements loués sous conditions de ressources
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3617,21 +3948,24 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 <!-- /tableau -->
 
 <!-- champs id=p073-c02 -->
-- **Création** 2006
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2051
-- **Bénéficiaires** 9 300 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°-l
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2006
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2051
+- **Bénéficiaires** : 9 300 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°-l
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 130215 – Déduction spécifique sur les revenus des logements donnés en location dans le cadre d’une convention ANAH : Dispositif BORLOO ancien
 
-<!-- tableau id=p073-t559 pages=73 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p073-t559 pages=73 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements loués sous conditions de ressources
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3640,16 +3974,16 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 <!-- /tableau -->
 
 <!-- champs id=p073-c03 -->
-- **Création** 2006
-- **Modification** 2023
-- **Fin du fait générateur** 2016
-- **Fin d’incidence budgétaire** 2033
-- **Bénéficiaires** 51 400 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°-m
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2006
+- **Modification** : 2023
+- **Fin du fait générateur** : 2016
+- **Fin d’incidence budgétaire** : 2033
+- **Bénéficiaires** : 51 400 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°-m
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 74 -->
@@ -3657,7 +3991,10 @@ Finalité : Augmenter l’offre de logements loués sous conditions de ressource
 
 ##### 130217 – Déduction des intérêts d’emprunt supportés par les nus-propriétaires de logements dont l’usufruit est détenu temporairement par un bailleur social (opérations "d’usufruit locatif social")
 
-<!-- tableau id=p074-t155 pages=74 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p074-t155 pages=74 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3666,21 +4003,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p074-c01 -->
-- **Création** 2008
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 3 300 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°-d
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2008
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 3 300 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°-d
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 130218 – Déduction spécifique sur les revenus fonciers des logements donnés en location dans le cadre d’une convention ANAH : dispositif COSSE
 
-<!-- tableau id=p074-t362 pages=74 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p074-t362 pages=74 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter l’offre de logements locatifs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3689,21 +4029,24 @@ Finalité : Augmenter l’offre de logements locatifs
 <!-- /tableau -->
 
 <!-- champs id=p074-c02 -->
-- **Création** 2016
-- **Modification** 2023
-- **Fin du fait générateur** 2022
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** 20 700 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 31-I-1°o
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2016
+- **Modification** : 2023
+- **Fin du fait générateur** : 2022
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : 20 700 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 31-I-1°o
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 130219 – Déduction sur les revenus des logements acquis neufs ou anciens avec travaux de réhabilitation loués à titre de résidence principale et à loyer abordable : dispositif « Relance Logement »
 
-<!-- tableau id=p074-t580 pages=74 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p074-t580 pages=74 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Relancer la construction de logements neufs et la réhabilitation de logements anciens afin d’augmenter l’offre de logements locatifs à loyer abordable
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3712,16 +4055,16 @@ Finalité : Relancer la construction de logements neufs et la réhabilitation de
 <!-- /tableau -->
 
 <!-- champs id=p074-c03 -->
-- **Création** 2026
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 0 Ménages
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 31-I-1°-i et j
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2026
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 0 Ménages
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu des revenus fonciers dont le montant est calculé sans application de la déduction
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 31-I-1°-i et j
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 75 -->
@@ -3731,7 +4074,10 @@ Finalité : Relancer la construction de logements neufs et la réhabilitation de
 
 ##### 130302 – Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine (immeubles bâtis)
 
-<!-- tableau id=p075-t182 pages=75 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p075-t182 pages=75 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3740,21 +4086,24 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /tableau -->
 
 <!-- champs id=p075-c01 -->
-- **Création** 1976
-- **Modification** 2020
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 2 600 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Imputation des déficits fonciers dans les limites de droit commun prévues à l’article 156 du code général des impôts
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 156-I-3° 1er alinéa,156 bis
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 1976
+- **Modification** : 2020
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 2 600 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Imputation des déficits fonciers dans les limites de droit commun prévues à l’article 156 du code général des impôts
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 156-I-3° 1er alinéa,156 bis
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 ##### 130304 – Doublement du plafond du déficit foncier imputable sur le revenu global pour les propriétaires bailleurs réalisant des travaux de rénovation énergétique
 
-<!-- tableau id=p075-t389 pages=75 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p075-t389 pages=75 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Promouvoir la rénovation énergétique des passoires thermiques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3763,17 +4112,17 @@ Finalité : Promouvoir la rénovation énergétique des passoires thermiques
 <!-- /tableau -->
 
 <!-- champs id=p075-c02 -->
-- **Création** 2023
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 7 900 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Imputation des déficits fonciers dans les limites habituelles prévues à l’article 156 du code général des impôts
-- **Méthode de chiffrage** Simulation
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 156-I-3° 4e alinéa
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2023
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 7 900 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Imputation des déficits fonciers dans les limites habituelles prévues à l’article 156 du code général des impôts
+- **Méthode de chiffrage** : Simulation
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 156-I-3° 4e alinéa
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 76 -->
@@ -3785,7 +4134,10 @@ Finalité : Promouvoir la rénovation énergétique des passoires thermiques
 
 ##### 140101 – Exonération des intérêts et primes versés dans le cadre de l’épargne logement
 
-<!-- tableau id=p076-t181 pages=76 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p076-t181 pages=76 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers l’immobilier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3794,21 +4146,24 @@ Finalité : Orienter l’épargne vers l’immobilier
 <!-- /tableau -->
 
 <!-- champs id=p076-c01 -->
-- **Création** 1978
-- **Modification** 2005
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-9° bis
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1978
+- **Modification** : 2005
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-9° bis
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 140102 – Exonération des intérêts des livrets A
 
-<!-- tableau id=p076-t368 pages=76 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p076-t368 pages=76 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers l’immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3817,21 +4172,24 @@ Finalité : Orienter l’épargne vers l’immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p076-c02 -->
-- **Création** 1952
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-7°
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1952
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-7°
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 140103 – Exonération des intérêts des livrets bleus
 
-<!-- tableau id=p076-t554 pages=76 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p076-t554 pages=76 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers l’immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3840,16 +4198,16 @@ Finalité : Orienter l’épargne vers l’immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p076-c03 -->
-- **Création** 1975
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-7°
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1975
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-7°
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 77 -->
@@ -3857,7 +4215,10 @@ Finalité : Orienter l’épargne vers l’immobilier social
 
 ##### 140104 – Exonération des intérêts des livrets de développement durable
 
-<!-- tableau id=p077-t144 pages=77 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p077-t144 pages=77 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers les projets de développement industriel ou durable
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3866,21 +4227,24 @@ Finalité : Orienter l’épargne vers les projets de développement industriel 
 <!-- /tableau -->
 
 <!-- champs id=p077-c01 -->
-- **Création** 1983
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-9° quater
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1983
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-9° quater
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 140105 – Exonération des intérêts des livrets d’épargne populaire
 
-<!-- tableau id=p077-t331 pages=77 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p077-t331 pages=77 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’épargne des contribuables modestes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3889,21 +4253,24 @@ Finalité : Favoriser l’épargne des contribuables modestes
 <!-- /tableau -->
 
 <!-- champs id=p077-c02 -->
-- **Création** 1982
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-7° ter
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1982
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-7° ter
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 140106 – Exonération des intérêts des livrets jeune
 
-<!-- tableau id=p077-t518 pages=77 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p077-t518 pages=77 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider l’épargne des jeunes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3912,16 +4279,16 @@ Finalité : Aider l’épargne des jeunes
 <!-- /tableau -->
 
 <!-- champs id=p077-c03 -->
-- **Création** 1996
-- **Modification** 2000
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-7° quater
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1996
+- **Modification** : 2000
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-7° quater
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 78 -->
@@ -3929,7 +4296,10 @@ Finalité : Aider l’épargne des jeunes
 
 ##### 140109 – Exonération des revenus provenant de l’épargne salariale (participation, plan d’épargne salariale et compartiment épargne salariale des plans d’épargne retraite)
 
-<!-- tableau id=p078-t155 pages=78 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p078-t155 pages=78 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne des salariés vers le capital de leur entreprise
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3938,21 +4308,24 @@ Finalité : Orienter l’épargne des salariés vers le capital de leur entrepri
 <!-- /tableau -->
 
 <!-- champs id=p078-c01 -->
-- **Création** 1986
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 13 000 000 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-18°, 163 bis AA, 163 bis B
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1986
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 13 000 000 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-18°, 163 bis AA, 163 bis B
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 140117 – Exonération des dividendes capitalisés sur un plan d’épargne en actions
 
-<!-- tableau id=p078-t342 pages=78 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p078-t342 pages=78 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3961,21 +4334,24 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p078-c02 -->
-- **Création** 1992
-- **Modification** 2014
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 7 293 637 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-5° bis, 150-0 A-II-2
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1992
+- **Modification** : 2014
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 7 293 637 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-5° bis, 150-0 A-II-2
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 140119 – Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d’assurance-vie
 
-<!-- tableau id=p078-t540 pages=78 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p078-t540 pages=78 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers des produits de moyen-long terme
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -3984,16 +4360,16 @@ Finalité : Orienter l’épargne vers des produits de moyen-long terme
 <!-- /tableau -->
 
 <!-- champs id=p078-c03 -->
-- **Création** 1982
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 125-0 A
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1982
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 125-0 A
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 79 -->
@@ -4001,7 +4377,10 @@ Finalité : Orienter l’épargne vers des produits de moyen-long terme
 
 ##### 140120 – Exonération des produits attachés à certains contrats d’assurance investis en actions ouverts avant le 1er janvier 2014
 
-<!-- tableau id=p079-t155 pages=79 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p079-t155 pages=79 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4010,21 +4389,24 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p079-c01 -->
-- **Création** 1998
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 125-0 A-I quater et I quinquies
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1998
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 125-0 A-I quater et I quinquies
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 140122 – Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital-risque (SCR)
 
-<!-- tableau id=p079-t353 pages=79 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p079-t353 pages=79 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital-risque
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4033,21 +4415,24 @@ Finalité : Orienter l’épargne vers le capital-risque
 <!-- /tableau -->
 
 <!-- champs id=p079-c02 -->
-- **Création** 1984
-- **Modification** 2001
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif à l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 163 quinquies B, 163 quinquies C
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1984
+- **Modification** : 2001
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif à l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 163 quinquies B, 163 quinquies C
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 140123 – Exonération des produits des plans d’épargne populaire
 
-<!-- tableau id=p079-t540 pages=79 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p079-t540 pages=79 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’épargne des contribuables modestes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4056,16 +4441,16 @@ Finalité : Favoriser l’épargne des contribuables modestes
 <!-- /tableau -->
 
 <!-- champs id=p079-c03 -->
-- **Création** 1992
-- **Modification** 2000
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif à l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 157-22°
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1992
+- **Modification** : 2000
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif à l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 157-22°
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 80 -->
@@ -4073,7 +4458,10 @@ Finalité : Favoriser l’épargne des contribuables modestes
 
 ##### 140126 – Exonération temporaire à hauteur de 50 % des revenus de capitaux mobiliers perçus à l’étranger par des personnes physiques impatriées
 
-<!-- tableau id=p080-t155 pages=80 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p080-t155 pages=80 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la capitalisation des entreprises françaises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4082,21 +4470,24 @@ Finalité : Favoriser la capitalisation des entreprises françaises
 <!-- /tableau -->
 
 <!-- champs id=p080-c01 -->
-- **Création** 2008
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 4 539 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Barème progressif à l’impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 155 B-II-a
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2008
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 4 539 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Barème progressif à l’impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 155 B-II-a
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 140127 – Exonération d’impôt sur le revenu des dividendes capitalisés sur un plan d’épargne avenir climat (PEAC)
 
-<!-- tableau id=p080-t351 pages=80 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p080-t351 pages=80 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Orienter l’épargne des ménages vers le capital des entreprises contribuant au financement de l’économie productive et de la transition écologique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4105,23 +4496,26 @@ Orienter l’épargne des ménages vers le capital des entreprises contribuant a
 <!-- /tableau -->
 
 <!-- champs id=p080-c02 -->
-- **Création** 2024
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 150-0 A-III-4 ter, 157 24°
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2024
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 150-0 A-III-4 ter, 157 24°
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 140308 – Prélèvement libératoire à taux réduit sur les produits de placement à revenus fixes abandonnés dans le cadre d’un mécanisme d’épargne solidaire
 
-<!-- tableau id=p080-t570 pages=80 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p080-t570 pages=80 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers les pays en développement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4130,16 +4524,16 @@ Finalité : Orienter l’épargne vers les pays en développement
 <!-- /tableau -->
 
 <!-- champs id=p080-c03 -->
-- **Création** 2007
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Barème progressif à l’impôt sur le revenu ou prélèvement forfaitaire libératoire
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 125 A
-- **Mission et programme** Aide publique au développement/ P110 Aide économique et financière au développement
+- **Création** : 2007
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Barème progressif à l’impôt sur le revenu ou prélèvement forfaitaire libératoire
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 125 A
+- **Mission et programme** : Aide publique au développement/ P110 Aide économique et financière au développement
 <!-- /champs -->
 
 <!-- p. 81 -->
@@ -4147,7 +4541,10 @@ Finalité : Orienter l’épargne vers les pays en développement
 
 ##### 140309 – Mécanisme d’imputation de la perte en capital subie en cas de non-remboursement de prêts participatifs, ou de minibons souscrits jusqu’au 10 novembre 2023, exclusivement sur les intérêts d’autres prêts participatifs ou d’autres minibons lorsque ceux-ci ont été souscrits jusqu’au 10 novembre 2023
 
-<!-- tableau id=p081-t166 pages=81 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p081-t166 pages=81 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises de divers secteurs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4156,16 +4553,16 @@ Finalité : Aider les entreprises de divers secteurs
 <!-- /tableau -->
 
 <!-- champs id=p081-c01 -->
-- **Création** 2015
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Imposition au barème progressif après neutralisation de l’imputation de la perte en capital
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 125-00 A
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2015
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Imposition au barème progressif après neutralisation de l’imputation de la perte en capital
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 125-00 A
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ### Plus-values des particuliers
@@ -4174,7 +4571,10 @@ Finalité : Aider les entreprises de divers secteurs
 
 ##### 150114 – Exonération de la première cession d’un logement en France par des personnes physiques non résidentes de France, ressortissantes d’un État membre de l’Espace économique européen (EEE), dans la limite de 150 000 € de plus-value nette imposable
 
-<!-- tableau id=p081-t450 pages=81 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p081-t450 pages=81 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’acquisition de logements
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4183,21 +4583,24 @@ Finalité : Favoriser l’acquisition de logements
 <!-- /tableau -->
 
 <!-- champs id=p081-c02 -->
-- **Création** 2003
-- **Modification** 2014
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 150 U-II-2°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2003
+- **Modification** : 2014
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 150 U-II-2°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 150117 – Exonération des plus-values de cession réalisées par des titulaires de pensions de vieillesse ou de la carte « mobilité inclusion » portant la mention « invalidité », sous conditions de revenus et de patrimoine
 
-<!-- tableau id=p081-t648 pages=81 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p081-t648 pages=81 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes modestes âgées ou invalides
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4206,16 +4609,16 @@ Finalité : Aider les personnes modestes âgées ou invalides
 <!-- /tableau -->
 
 <!-- champs id=p081-c03 -->
-- **Création** 2003
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 150 U-III
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2003
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 150 U-III
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 <!-- p. 82 -->
@@ -4223,7 +4626,10 @@ Finalité : Aider les personnes modestes âgées ou invalides
 
 ##### 150118 – Exonération des plus-values immobilières au titre des cessions d’immeubles effectuées jusqu’au 31 décembre 2027, sous conditions, au profit d’organismes en charge du logement social et de tout cessionnaire prenant l’engagement de réaliser des logements sociaux et/ou intermédiaires
 
-<!-- tableau id=p082-t166 pages=82 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p082-t166 pages=82 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4232,21 +4638,24 @@ Finalité : Aider le secteur immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p082-c01 -->
-- **Création** 2005
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 150 U-II-7°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2005
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 150 U-II-7°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 150119 – Exonération des plus-values immobilières au titre des cessions d’immeubles au profit des collectivités territoriales ou de certains établissements publics et sociétés en vue de leur cession par ceux-ci à des organismes en charge du logement social, réalisées jusqu’au 31 décembre 2027
 
-<!-- tableau id=p082-t375 pages=82 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p082-t375 pages=82 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4255,21 +4664,24 @@ Finalité : Aider le secteur immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p082-c02 -->
-- **Création** 2006
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 150 U-II-8°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2006
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 150 U-II-8°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 150120 – Exonération des plus-values immobilières au titre de la première cession d’un logement sous condition de remploi par le cédant d’une fraction du prix de cession à l’acquisition ou la construction d’un logement affecté à son habitation principale
 
-<!-- tableau id=p082-t584 pages=82 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p082-t584 pages=82 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développement et amélioration de l’offre de logement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4278,16 +4690,16 @@ Finalité : Développement et amélioration de l’offre de logement
 <!-- /tableau -->
 
 <!-- champs id=p082-c03 -->
-- **Création** 2011
-- **Modification** 2011
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 150 U-II 1° bis
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2011
+- **Modification** : 2011
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 150 U-II 1° bis
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 83 -->
@@ -4295,7 +4707,10 @@ Finalité : Développement et amélioration de l’offre de logement
 
 ##### 150121 – Exonération des plus-values immobilières réalisées par les personnes âgées ou handicapées à l’occasion de la cession de leur ancienne résidence principale avant leur entrée dans un établissement médicalisé
 
-<!-- tableau id=p083-t155 pages=83 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p083-t155 pages=83 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes âgées, modestes ou handicapées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4304,23 +4719,26 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /tableau -->
 
 <!-- champs id=p083-c01 -->
-- **Création** 2011
-- **Modification** 2011
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 150 U II-1° ter
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2011
+- **Modification** : 2011
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 150 U II-1° ter
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 #### Plus-values réalisées lors de la cession d’immeubles : Modalités de calcul
 
 ##### 150210 – Abattement exceptionnel de 60 %, 75 % ou 85 % applicable, sous conditions, aux plus-values de cessions réalisées jusqu’au 31 décembre 2029, de terrains à bâtir ou d’immeubles bâtis destinés à la construction, la démolition-reconstruction ou la réhabilitation, en vue de la création de logements
 
-<!-- tableau id=p083-t371 pages=83 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p083-t371 pages=83 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 150210 – Abattement exceptionnel de 60 %, 75 % ou 85 % applicable, sous conditions, aux plus-values de cessions réalisées jusqu’au 31 décembre 2029, de terrains à bâtir ou d’immeubles bâtis destinés à la construction, la démolition-reconstruction ou la réhabilitation, en vue de la création de logements
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4329,39 +4747,42 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /tableau -->
 
 <!-- champs id=p083-c02 -->
-- **Création** 2020
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 150 VE
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2020
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 150 VE
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 150211 – Dispense de reprise des amortissements admis en déduction dans le calcul de la plus-value de cession de locaux d’habitation loués meublés à titre non professionnel en faveur des logements situés dans certaines résidences ou établissements à destination des étudiants, des personnes âgées ou en situation de handicap
 
 Finalité : Conserver le plein avantage du régime fiscal des logements situés dans des résidences ou établissements spécialisés dans l’accueil de publics fragiles ou spécifiques (seniors ou des étudiants) loués meublés.
 
-<!-- tableau id=p083-t590 pages=83 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p083-t590 pages=83 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
 | --- | --- | --- |
 | - | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p083-c03 -->
-- **Création** 2025
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 0 Ménages
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de dispense de reprise
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 150 VB-III
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2025
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 0 Ménages
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de dispense de reprise
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 150 VB-III
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 84 -->
@@ -4371,7 +4792,10 @@ Finalité : Conserver le plein avantage du régime fiscal des logements situés 
 
 ##### 150403 – Exonération de la taxe forfaitaire sur les bijoux, objets d’art, de collection et d’antiquité en cas de vente aux musées bénéficiaires de l’appellation « musée de France » ou aux services d’archives et bibliothèques de l’État, d’une collectivité territoriale ou d’une autre personne publique
 
-<!-- tableau id=p084-t182 pages=84 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p084-t182 pages=84 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4380,21 +4804,24 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 <!-- /tableau -->
 
 <!-- champs id=p084-c01 -->
-- **Création** 1976
-- **Modification** 2003
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 478 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation aux taux de 11 % ou 6 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 150 VJ-1°, 2° et 3°
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 1976
+- **Modification** : 2003
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 478 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation aux taux de 11 % ou 6 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 150 VJ-1°, 2° et 3°
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 ##### 150405 – Exonération de la taxe forfaitaire pour les cessions et exportations de métaux précieux, bijoux, objets d’art, de collection et d’antiquité réalisées par des non-résidents
 
-<!-- tableau id=p084-t380 pages=84 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p084-t380 pages=84 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Renforcer l’attractivité du marché de l’art en France
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4403,21 +4830,24 @@ Finalité : Renforcer l’attractivité du marché de l’art en France
 <!-- /tableau -->
 
 <!-- champs id=p084-c02 -->
-- **Création** 2005
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au taux de 6 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 150 VJ-5°
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 2005
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au taux de 6 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 150 VJ-5°
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 ##### 150406 – Exonération temporaire des plus-values de cession d’un droit de surélévation réalisées par les particuliers en vue de la réalisation par le cessionnaire de locaux destinés à l’habitation
 
-<!-- tableau id=p084-t578 pages=84 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p084-t578 pages=84 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développement et amélioration de l’offre de logement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4426,16 +4856,16 @@ Finalité : Développement et amélioration de l’offre de logement
 <!-- /tableau -->
 
 <!-- champs id=p084-c03 -->
-- **Création** 2011
-- **Modification** 2025
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 150 U II 9°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2011
+- **Modification** : 2025
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 150 U II 9°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 85 -->
@@ -4445,7 +4875,10 @@ Finalité : Développement et amélioration de l’offre de logement
 
 ##### 150515 – Abattement fixe applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite
 
-<!-- tableau id=p085-t173 pages=85 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p085-t173 pages=85 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les dirigeants de PME partant à la retraite
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4454,21 +4887,24 @@ Finalité : Aider les dirigeants de PME partant à la retraite
 <!-- /tableau -->
 
 <!-- champs id=p085-c01 -->
-- **Création** 2005
-- **Modification** 2025
-- **Fin du fait générateur** 2031
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** 3 815 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 150-0 D ter
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2005
+- **Modification** : 2025
+- **Fin du fait générateur** : 2031
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : 3 815 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 150-0 D ter
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 150518 – Abattement majoré appliqué aux plus-values sur cessions de titres acquis moins de dix ans après la création d’une PME
 
-<!-- tableau id=p085-t371 pages=85 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p085-t371 pages=85 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la transmission d’entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4477,23 +4913,26 @@ Finalité : Favoriser la transmission d’entreprises
 <!-- /tableau -->
 
 <!-- champs id=p085-c02 -->
-- **Création** 2013
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 7 370 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème avec application de l’abattement de droit commun
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 150-0 D 1 quater
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2013
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 7 370 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème avec application de l’abattement de droit commun
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 150-0 D 1 quater
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 #### Gains de cessions de valeurs mobilières : Exonérations
 
 ##### 150701 – Exonération des gains réalisés lors des cessions à titre onéreux de titres acquis dans le cadre des dispositifs d’épargne salariale (participation, plan d’épargne salariale, y compris actionnariat salarié, et compartiment épargne salariale des plans d’épargne retraite)
 
-<!-- tableau id=p085-t601 pages=85 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p085-t601 pages=85 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne des salariés vers le capital de leur entreprise
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4502,16 +4941,16 @@ Finalité : Orienter l’épargne des salariés vers le capital de leur entrepri
 <!-- /tableau -->
 
 <!-- champs id=p085-c03 -->
-- **Création** 1978
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-18°, 150-0 A-III-4 et 4 bis
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1978
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-18°, 150-0 A-III-4 et 4 bis
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 86 -->
@@ -4519,7 +4958,10 @@ Finalité : Orienter l’épargne des salariés vers le capital de leur entrepri
 
 ##### 150704 – Exonération des gains retirés d’opérations de bourse effectuées par les clubs d’investissement durant leur existence. Création d’un régime simplifié d’imposition
 
-<!-- tableau id=p086-t155 pages=86 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p086-t155 pages=86 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4528,21 +4970,24 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p086-c01 -->
-- **Création** 1978
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** BOFIP BOI-RPPM-PVBMI-10-30-10
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1978
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : BOFIP BOI-RPPM-PVBMI-10-30-10
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 150705 – Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion
 
-<!-- tableau id=p086-t342 pages=86 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p086-t342 pages=86 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4551,21 +4996,24 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p086-c02 -->
-- **Création** 1999
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 150-0 A-III-2 et 3
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1999
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 150-0 A-III-2 et 3
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 150706 – Exonération des plus-values réalisées à l’occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions
 
-<!-- tableau id=p086-t540 pages=86 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p086-t540 pages=86 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital-risque
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4574,16 +5022,16 @@ Finalité : Orienter l’épargne vers le capital-risque
 <!-- /tableau -->
 
 <!-- champs id=p086-c03 -->
-- **Création** 1999
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 150-0 A-III-1
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1999
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 150-0 A-III-1
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 87 -->
@@ -4591,7 +5039,10 @@ Finalité : Orienter l’épargne vers le capital-risque
 
 ##### 150707 – Exonération des gains de cessions de valeurs mobilières et des profits réalisés par les non-résidents sur les marchés à terme d’instruments financiers et d’options négociables, sur les bons d’option et sur les parts de fonds communs d’intervention sur les marchés à terme d’instruments financiers
 
-<!-- tableau id=p087-t166 pages=87 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p087-t166 pages=87 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Encourager les placements des non-résidents dans l’économie française
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4600,21 +5051,24 @@ Finalité : Encourager les placements des non-résidents dans l’économie fran
 <!-- /tableau -->
 
 <!-- champs id=p087-c01 -->
-- **Création** 1987
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 150 ter et 244 bis C
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1987
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 150 ter et 244 bis C
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 150708 – Exonération des gains de cession de valeurs mobilières réalisés dans le cadre d’un plan d’épargne en actions
 
-<!-- tableau id=p087-t353 pages=87 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p087-t353 pages=87 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4623,21 +5077,24 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p087-c02 -->
-- **Création** 1992
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 7 293 637 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 150-0 A-II-2, 157-5° bis et 200 A-5
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1992
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 7 293 637 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 150-0 A-II-2, 157-5° bis et 200 A-5
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 150710 – Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
-<!-- tableau id=p087-t551 pages=87 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p087-t551 pages=87 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital-risque
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4646,16 +5103,16 @@ Finalité : Orienter l’épargne vers le capital-risque
 <!-- /tableau -->
 
 <!-- champs id=p087-c03 -->
-- **Création** 2000
-- **Modification** 2009
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 150-0 A-III-1 bis
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2000
+- **Modification** : 2009
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 150-0 A-III-1 bis
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 88 -->
@@ -4663,7 +5120,10 @@ Finalité : Orienter l’épargne vers le capital-risque
 
 ##### 150712 – Exonération temporaire à hauteur de 50 % des gains nets de cession de valeurs mobilières et de droits sociaux détenus à l’étranger par des personnes physiques impatriées
 
-<!-- tableau id=p088-t155 pages=88 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p088-t155 pages=88 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la capitalisation des entreprises françaises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4672,21 +5132,24 @@ Finalité : Favoriser la capitalisation des entreprises françaises
 <!-- /tableau -->
 
 <!-- champs id=p088-c01 -->
-- **Création** 2008
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 550 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 155 B-II-c
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2008
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 550 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 155 B-II-c
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 150714 – Exonération d’impôt sur le revenu des gains de cession de valeurs mobilières réalisés dans le cadre d’un plan d’épargne avenir climat (PEAC)
 
-<!-- tableau id=p088-t362 pages=88 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p088-t362 pages=88 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Orienter l’épargne des ménages vers le capital des entreprises contribuant au financement de l’économie productive et de la transition écologique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4695,16 +5158,16 @@ Orienter l’épargne des ménages vers le capital des entreprises contribuant a
 <!-- /tableau -->
 
 <!-- champs id=p088-c02 -->
-- **Création** 2024
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 150-0 A-III-4 ter, 157 24°
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2024
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 150-0 A-III-4 ter, 157 24°
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ### Bénéfices non commerciaux
@@ -4713,7 +5176,10 @@ Orienter l’épargne des ménages vers le capital des entreprises contribuant a
 
 ##### 160103 – Imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance
 
-<!-- tableau id=p088-t624 pages=88 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p088-t624 pages=88 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter les cessions de licences et brevets
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4722,16 +5188,16 @@ Finalité : Augmenter les cessions de licences et brevets
 <!-- /tableau -->
 
 <!-- champs id=p088-c03 -->
-- **Création** 1979
-- **Modification** 2018
-- **Fin du fait générateur** 2020
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Imputation des déficits dans la catégorie des bénéfices non commerciaux
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 156-I bis
-- **Mission et programme** Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
+- **Création** : 1979
+- **Modification** : 2018
+- **Fin du fait générateur** : 2020
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Imputation des déficits dans la catégorie des bénéfices non commerciaux
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 156-I bis
+- **Mission et programme** : Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
 <!-- /champs -->
 
 <!-- p. 89 -->
@@ -4741,7 +5207,10 @@ Finalité : Augmenter les cessions de licences et brevets
 
 ##### 160201 – Exonération des sommes perçues dans le cadre de l’attribution du prix Nobel ou de récompenses internationales de niveau équivalent au prix Nobel dans les domaines littéraire, artistique ou scientifique
 
-<!-- tableau id=p089-t171 pages=89 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p089-t171 pages=89 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les secteurs artistique et scientifique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4750,21 +5219,24 @@ Finalité : Aider les secteurs artistique et scientifique
 <!-- /tableau -->
 
 <!-- champs id=p089-c01 -->
-- **Création** 1986
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 92 A et DA : DB5G2222
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 1986
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 92 A et DA : DB5G2222
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 ##### 160204 – Exonération d’impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines
 
-<!-- tableau id=p089-t369 pages=89 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p089-t369 pages=89 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Réduire les zones à faible densité médicale
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4773,21 +5245,24 @@ Finalité : Réduire les zones à faible densité médicale
 <!-- /tableau -->
 
 <!-- champs id=p089-c02 -->
-- **Création** 2005
-- **Modification** 2005
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 10 730 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 151 ter
-- **Mission et programme** Santé/ P204 Prévention, sécurité sanitaire et offre de soins
+- **Création** : 2005
+- **Modification** : 2005
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 10 730 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 151 ter
+- **Mission et programme** : Santé/ P204 Prévention, sécurité sanitaire et offre de soins
 <!-- /champs -->
 
 ##### 160205 – Exonération, dans la limite de 14,5 % d’un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
-<!-- tableau id=p089-t567 pages=89 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p089-t567 pages=89 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les arbitres
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4796,16 +5271,16 @@ Finalité : Aider les arbitres
 <!-- /tableau -->
 
 <!-- champs id=p089-c03 -->
-- **Création** 2006
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 93-10
-- **Mission et programme** Sport, jeunesse et vie associative/ P219 Sport
+- **Création** : 2006
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 93-10
+- **Mission et programme** : Sport, jeunesse et vie associative/ P219 Sport
 <!-- /champs -->
 
 <!-- p. 90 -->
@@ -4813,7 +5288,10 @@ Finalité : Aider les arbitres
 
 ##### 160207 – Exonération des sommes perçues à titre de dédommagement par les aidants familiaux dans le cadre de la prestation de compensation handicap
 
-<!-- tableau id=p090-t155 pages=90 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p090-t155 pages=90 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes handicapées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4822,23 +5300,26 @@ Finalité : Aider les personnes handicapées
 <!-- /tableau -->
 
 <!-- champs id=p090-c01 -->
-- **Création** 2019
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 144 000 Ménages
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 81-9° ter-b
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2019
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 144 000 Ménages
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 81-9° ter-b
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 #### Déductions
 
 ##### 160301 – Déduction forfaitaire au titre du groupe III déclarée par les médecins conventionnés
 
-<!-- tableau id=p090-t362 pages=90 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p090-t362 pages=90 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4847,21 +5328,24 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 <!-- /tableau -->
 
 <!-- champs id=p090-c02 -->
-- **Création** 1963
-- **Modification** 2000
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 40 000 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** BOFIP BOI-BNC-SECT-40
-- **Mission et programme** Santé/ P204 Prévention, sécurité sanitaire et offre de soins
+- **Création** : 1963
+- **Modification** : 2000
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 40 000 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : BOFIP BOI-BNC-SECT-40
+- **Mission et programme** : Santé/ P204 Prévention, sécurité sanitaire et offre de soins
 <!-- /champs -->
 
 ##### 160302 – Déduction forfaitaire de 3 % déclarée par les médecins conventionnés
 
-<!-- tableau id=p090-t549 pages=90 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p090-t549 pages=90 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4870,16 +5354,16 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 <!-- /tableau -->
 
 <!-- champs id=p090-c03 -->
-- **Création** 1972
-- **Modification** 1972
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 40 940 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** BOFIP BOI-BNC-SECT-40
-- **Mission et programme** Santé/ P204 Prévention, sécurité sanitaire et offre de soins
+- **Création** : 1972
+- **Modification** : 1972
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 40 940 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : BOFIP BOI-BNC-SECT-40
+- **Mission et programme** : Santé/ P204 Prévention, sécurité sanitaire et offre de soins
 <!-- /champs -->
 
 <!-- p. 91 -->
@@ -4887,7 +5371,10 @@ Finalité : Inciter les médecins au conventionnement avec la sécurité sociale
 
 ##### 160303 – Déduction des dépenses exposées par les sportifs en vue de l’obtention d’un diplôme ou d’une qualification pour leur insertion ou conversion professionnelle
 
-<!-- tableau id=p091-t155 pages=91 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p091-t155 pages=91 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les sportifs à se réinsérer
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4896,23 +5383,26 @@ Finalité : Aider les sportifs à se réinsérer
 <!-- /tableau -->
 
 <!-- champs id=p091-c01 -->
-- **Création** 1948
-- **Modification** 2026
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 93-1-5°
-- **Mission et programme** Sport, jeunesse et vie associative/ P219 Sport
+- **Création** : 1948
+- **Modification** : 2026
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 93-1-5°
+- **Mission et programme** : Sport, jeunesse et vie associative/ P219 Sport
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 160406 – Abattement de 50 % sur le bénéfice imposable des jeunes artistes de la création plastique
 
-<!-- tableau id=p091-t362 pages=91 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p091-t362 pages=91 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique (jeunes artistes plastiques)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4921,16 +5411,16 @@ Finalité : Aider le secteur artistique (jeunes artistes plastiques)
 <!-- /tableau -->
 
 <!-- champs id=p091-c02 -->
-- **Création** 2005
-- **Modification** 2005
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 445 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 93-9
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 2005
+- **Modification** : 2005
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 445 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 93-9
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 ### Bénéfices agricoles
@@ -4939,7 +5429,10 @@ Finalité : Aider le secteur artistique (jeunes artistes plastiques)
 
 ##### 170106 – Déduction de précaution
 
-<!-- tableau id=p091-t624 pages=91 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p091-t624 pages=91 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4948,16 +5441,16 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p091-c03 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 26 733 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 73
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 26 733 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 73
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 92 -->
@@ -4965,7 +5458,10 @@ Finalité : Aider le secteur agricole
 
 ##### 170107 – Déduction fiscale pour valorisation du cheptel
 
-<!-- tableau id=p092-t144 pages=92 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p092-t144 pages=92 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Limiter les effets de l’inflation sur la détermination du résultat imposable des méthodes de valorisation des stocks de vaches laitières et allaitantes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -4974,47 +5470,53 @@ Limiter les effets de l’inflation sur la détermination du résultat imposable
 <!-- /tableau -->
 
 <!-- champs id=p092-c01 -->
-- **Création** 2024
-- **Modification**
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 203 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage** Simulation
-- **Référence** Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 - Article 70
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2024
+- **Modification** :
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 203 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** : Simulation
+- **Référence** : Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 - Article 70
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 170108 – Provision pour augmentation de la valeur des stocks de vaches laitières et allaitantes
 
 Finalité : Limiter les effets sur la détermination du résultat imposable des méthodes de valorisation de ces stocks en période de forte inflation, lutter contre la décapitalisation du cheptel bovin français et assurer la souveraineté alimentaire nationale.
 
-<!-- tableau id=p092-t340 pages=92 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p092-t340 pages=92 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p092-c02 -->
-- **Création** 2025
-- **Modification**
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2033
-- **Bénéficiaires** 3 432 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage**
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 73 A
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2025
+- **Modification** :
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2033
+- **Bénéficiaires** : 3 432 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** :
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 73 A
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 #### Abattements
 
 ##### 170201 – Abattement sur les bénéfices réalisés par les jeunes agriculteurs
 
-<!-- tableau id=p092-t561 pages=92 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p092-t561 pages=92 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5023,16 +5525,16 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p092-c03 -->
-- **Création** 1992
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 9 742 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 73 B
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1992
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 9 742 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 73 B
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 93 -->
@@ -5040,7 +5542,10 @@ Finalité : Aider le secteur agricole
 
 ##### 170202 – Exonération partielle des indemnités journalières versées aux exploitants agricoles au titre d’un régime d’assurance obligatoire contre les accidents du travail et les maladies professionnelles
 
-<!-- tableau id=p093-t155 pages=93 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p093-t155 pages=93 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les exploitants agricoles allocataires d’indemnités pour accidents du travail ou maladies professionnelles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5049,23 +5554,26 @@ Finalité : Aider les exploitants agricoles allocataires d’indemnités pour ac
 <!-- /tableau -->
 
 <!-- champs id=p093-c01 -->
-- **Création** 2024
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 72 A bis
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2024
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 72 A bis
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 #### Régimes spéciaux d’imposition
 
 ##### 170306 – Rattachement du revenu exceptionnel d’un exploitant agricole soumis à un régime réel d’imposition par fractions égales, aux résultats de l’exercice de sa réalisation et des six exercices suivants
 
-<!-- tableau id=p093-t374 pages=93 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p093-t374 pages=93 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5074,21 +5582,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p093-c02 -->
-- **Création** 2005
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 464 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation au barème progressif de l’impôt sur le revenu de l’intégralité des revenus perçus au titre de l’exercice de leur réalisation sans possibilité d’opter pour le rattachement, par fractions égales, aux résultats de l’exercice de leur réalisation et des six exercices suivants
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 75-0 A
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2005
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 464 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation au barème progressif de l’impôt sur le revenu de l’intégralité des revenus perçus au titre de l’exercice de leur réalisation sans possibilité d’opter pour le rattachement, par fractions égales, aux résultats de l’exercice de leur réalisation et des six exercices suivants
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 75-0 A
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 170307 – Report d’imposition de l’indemnité destinée à couvrir les dommages causés aux récoltes par des évènements climatiques à l’exercice de constatation de cette perte
 
-<!-- tableau id=p093-t591 pages=93 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p093-t591 pages=93 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5097,16 +5608,16 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p093-c03 -->
-- **Création** 2012
-- **Modification** 2012
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 405 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de report d’imposition
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 72 B
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2012
+- **Modification** : 2012
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 405 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de report d’imposition
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 72 B
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 94 -->
@@ -5118,7 +5629,10 @@ Finalité : Aider le secteur agricole
 
 ##### 180102 – Exonération accordée sous certaines conditions, aux personnes louant ou sous-louant en meublé, une partie de leur habitation principale jusqu’au 31 décembre 2026
 
-<!-- tableau id=p094-t192 pages=94 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p094-t192 pages=94 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la location d’une partie de son habitation
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5127,21 +5641,24 @@ Finalité : Favoriser la location d’une partie de son habitation
 <!-- /tableau -->
 
 <!-- champs id=p094-c01 -->
-- **Création** 1952
-- **Modification** 2024
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu des bénéfices imposables
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 35 bis-I et II
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1952
+- **Modification** : 2024
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu des bénéfices imposables
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 35 bis-I et II
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 180105 – Exonération des produits de la vente d’électricité issue de l’énergie radiative du soleil
 
-<!-- tableau id=p094-t379 pages=94 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p094-t379 pages=94 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Encourager la production d’énergies renouvelables
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5150,23 +5667,26 @@ Finalité : Encourager la production d’énergies renouvelables
 <!-- /tableau -->
 
 <!-- champs id=p094-c02 -->
-- **Création** 2008
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Barème progressif de l’impôt sur le revenu des bénéfices imposables
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 35 ter
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2008
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Barème progressif de l’impôt sur le revenu des bénéfices imposables
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 35 ter
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 180309 – Imputation sur le revenu global des déficits commerciaux supportés par les loueurs en meublé qui réalisent un montant de recettes annuelles excédant 23 000 € et le montant de leurs autres revenus d’activité
 
-<!-- tableau id=p094-t598 pages=94 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p094-t598 pages=94 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5175,17 +5695,17 @@ Finalité : Aider le secteur immobilier
 <!-- /tableau -->
 
 <!-- champs id=p094-c03 -->
-- **Création** 1981
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 6 755 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Non imputation sur le revenu global des déficits commerciaux supportés par les loueurs en meublé professionnels
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 151 septies-VII, 155-IV-2, 156-I-1° bis 1er alinéa
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1981
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 6 755 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Non imputation sur le revenu global des déficits commerciaux supportés par les loueurs en meublé professionnels
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 151 septies-VII, 155-IV-2, 156-I-1° bis 1er alinéa
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 95 -->
@@ -5197,7 +5717,10 @@ Finalité : Aider le secteur immobilier
 
 ##### 190208 – Exonération des plus-values professionnelles en cas de cession à titre onéreux d’une entreprise individuelle ou d’une activité par une société de personnes ou en cas de cessation d’un office d’avoué dans le cadre du départ à la retraite du cédant ou de l’associé de la société cédante
 
-<!-- tableau id=p095-t218 pages=95 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p095-t218 pages=95 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les dirigeants d’entreprises individuelles partant à la retraite
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5206,21 +5729,24 @@ Finalité : Aider les dirigeants d’entreprises individuelles partant à la ret
 <!-- /tableau -->
 
 <!-- champs id=p095-c01 -->
-- **Création** 2005
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 3 908 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 151 septies A
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2005
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 3 908 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 151 septies A
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 190212 – Exonérations des indemnités journalières de sécurité sociale servies au titre des maladies « longues et coûteuses »
 
-<!-- tableau id=p095-t416 pages=95 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p095-t416 pages=95 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité sociale
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5229,16 +5755,16 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 <!-- /tableau -->
 
 <!-- champs id=p095-c02 -->
-- **Création** 2016
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 154 bis A
-- **Mission et programme** Santé/ P204 Prévention, sécurité sanitaire et offre de soins
+- **Création** : 2016
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 154 bis A
+- **Mission et programme** : Santé/ P204 Prévention, sécurité sanitaire et offre de soins
 <!-- /champs -->
 
 <!-- p. 96 -->
@@ -5252,7 +5778,10 @@ Finalité : Aider les personnes en longue-maladie indemnisées par la sécurité
 
 ##### 200302 – Crédit d’impôt en faveur de la recherche
 
-<!-- tableau id=p096-t290 pages=96 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p096-t290 pages=96 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter les dépenses de recherche
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5261,21 +5790,24 @@ Finalité : Augmenter les dépenses de recherche
 <!-- /tableau -->
 
 <!-- champs id=p096-c01 -->
-- **Création** 1982
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 17 079 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater B, 199 ter B, 220 B, 223 O-1-b
-- **Mission et programme** Recherche et enseignement supérieur/ P172 Recherches scientifiques et technologiques pluridisciplinaires
+- **Création** : 1982
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 17 079 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater B, 199 ter B, 220 B, 223 O-1-b
+- **Mission et programme** : Recherche et enseignement supérieur/ P172 Recherches scientifiques et technologiques pluridisciplinaires
 <!-- /champs -->
 
 ##### 200307 – Application du taux réduit d’imposition aux répartitions d’actifs effectuées par des fonds communs de placement à risques (FCPR) dont le portefeuille est composé de manière prépondérante de titres de sociétés non cotées
 
-<!-- tableau id=p096-t500 pages=96 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p096-t500 pages=96 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital-risque
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5284,16 +5816,16 @@ Finalité : Orienter l’épargne vers le capital-risque
 <!-- /tableau -->
 
 <!-- champs id=p096-c02 -->
-- **Création** 1999
-- **Modification** 1999
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taxation au barème de l’impôt sur le revenu ou au taux normal de l’impôt sur les sociétés
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 38-5
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1999
+- **Modification** : 1999
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taxation au barème de l’impôt sur le revenu ou au taux normal de l’impôt sur les sociétés
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 38-5
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 97 -->
@@ -5301,7 +5833,10 @@ Finalité : Orienter l’épargne vers le capital-risque
 
 ##### 200310 – Crédit d’impôt en faveur de l’innovation
 
-<!-- tableau id=p097-t144 pages=97 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p097-t144 pages=97 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter les dépenses de recherche et d’innovation
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5310,21 +5845,24 @@ Finalité : Augmenter les dépenses de recherche et d’innovation
 <!-- /tableau -->
 
 <!-- champs id=p097-c01 -->
-- **Création** 2012
-- **Modification** 2025
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 11 566 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 244 quater B-II-k, 199 ter B, 220 B, 223 O-1-b
-- **Mission et programme** Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
+- **Création** : 2012
+- **Modification** : 2025
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 11 566 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 244 quater B-II-k, 199 ter B, 220 B, 223 O-1-b
+- **Mission et programme** : Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
 <!-- /champs -->
 
 ##### 200311 – Crédit d’impôt en faveur de la recherche collaborative
 
-<!-- tableau id=p097-t340 pages=97 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p097-t340 pages=97 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Encourager la recherche partenariale entre les entreprises et les organismes de recherche et de diffusion des connaissances (ORDC)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5333,23 +5871,26 @@ Finalité : Encourager la recherche partenariale entre les entreprises et les or
 <!-- /tableau -->
 
 <!-- champs id=p097-c02 -->
-- **Création** 2021
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** 354 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 244 quater B bis, 199 ter B bis, et 220 B bis et; 223 O 1 b bis
-- **Mission et programme** Recherche et enseignement supérieur/ P172 Recherches scientifiques et technologiques pluridisciplinaires
+- **Création** : 2021
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : 354 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 244 quater B bis, 199 ter B bis, et 220 B bis et; 223 O 1 b bis
+- **Mission et programme** : Recherche et enseignement supérieur/ P172 Recherches scientifiques et technologiques pluridisciplinaires
 <!-- /champs -->
 
 #### Déductions
 
 ##### 200401 – Déduction exceptionnelle de 40 % du prix de revient de certains biens limitativement énumérés, pratiquée sur la durée normale d’utilisation du bien
 
-<!-- tableau id=p097-t559 pages=97 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p097-t559 pages=97 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Améliorer la compétitivité des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5358,16 +5899,16 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p097-c03 -->
-- **Création** 2015
-- **Modification** 2018
-- **Fin du fait générateur** 2017
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** 64 766 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 decies
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2015
+- **Modification** : 2018
+- **Fin du fait générateur** : 2017
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : 64 766 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 decies
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 98 -->
@@ -5375,7 +5916,10 @@ Finalité : Améliorer la compétitivité des entreprises
 
 ##### 200402 – Déduction exceptionnelle en faveur des acquisitions de véhicules de 2,6 tonnes et plus fonctionnant exclusivement au gaz naturel, ou au biométhane, ou au carburant ED95, ou au B100, ou au dual fuel de type 1 A
 
-<!-- tableau id=p098-t155 pages=98 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p098-t155 pages=98 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5384,21 +5928,24 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 <!-- /tableau -->
 
 <!-- champs id=p098-c01 -->
-- **Création** 2015
-- **Modification** 2025
-- **Fin du fait générateur** 2030
-- **Fin d’incidence budgétaire** 2035
-- **Bénéficiaires** 465 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 decies A
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2015
+- **Modification** : 2025
+- **Fin du fait générateur** : 2030
+- **Fin d’incidence budgétaire** : 2035
+- **Bénéficiaires** : 465 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 decies A
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 200403 – Déduction exceptionnelle de 40 % en faveur des entreprises investissant dans des équipements de réfrigération et de traitement de l’air utilisant des fluides autres que les hydrofluorocarbures (HFC)
 
-<!-- tableau id=p098-t362 pages=98 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p098-t362 pages=98 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5407,16 +5954,16 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 <!-- /tableau -->
 
 <!-- champs id=p098-c02 -->
-- **Création** 2018
-- **Modification**
-- **Fin du fait générateur** 2022
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** 880 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 decies D
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2018
+- **Modification** :
+- **Fin du fait générateur** : 2022
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : 880 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 decies D
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 <!-- p. 99 -->
@@ -5428,7 +5975,10 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 ##### 210203 – Déduction sur cinq ans du prix d’acquisition des œuvres originales d’artistes vivants et d’instruments de musique
 
-<!-- tableau id=p099-t207 pages=99 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p099-t207 pages=99 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5437,23 +5987,26 @@ Finalité : Aider le secteur artistique
 <!-- /tableau -->
 
 <!-- champs id=p099-c01 -->
-- **Création** 1987
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2033
-- **Bénéficiaires** 5 377 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 238 bis AB
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 1987
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2033
+- **Bénéficiaires** : 5 377 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 238 bis AB
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 210305 – Crédit d’impôt pour investissement en Corse
 
-<!-- tableau id=p099-t425 pages=99 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p099-t425 pages=99 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Corse)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5462,21 +6015,24 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p099-c02 -->
-- **Création** 2002
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** 4 118 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater E, 199 ter D, 220 D, 223 O-1-d
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2002
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : 4 118 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater E, 199 ter D, 220 D, 223 O-1-d
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 210307 – Exonération des dons reçus par une entreprise ayant subi un sinistre survenu à la suite d’une catastrophe naturelle ou d’un événement ayant des conséquences dommageables
 
-<!-- tableau id=p099-t623 pages=99 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p099-t623 pages=99 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises ayant subi un sinistre
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5485,16 +6041,16 @@ Finalité : Aider les entreprises ayant subi un sinistre
 <!-- /tableau -->
 
 <!-- champs id=p099-c03 -->
-- **Création** 2002
-- **Modification** 2002
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 237 quater
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2002
+- **Modification** : 2002
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 237 quater
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 100 -->
@@ -5502,7 +6058,10 @@ Finalité : Aider les entreprises ayant subi un sinistre
 
 ##### 210308 – Crédit d’impôt famille
 
-<!-- tableau id=p100-t144 pages=100 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p100-t144 pages=100 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les familles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5511,21 +6070,24 @@ Finalité : Aider les familles
 <!-- /tableau -->
 
 <!-- champs id=p100-c01 -->
-- **Création** 2003
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 20 550 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater F, 199 ter E, 220 G, 223 O-1-f
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 2003
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 20 550 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater F, 199 ter E, 220 G, 223 O-1-f
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 ##### 210309 – Réduction d’impôt au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général
 
-<!-- tableau id=p100-t331 pages=100 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p100-t331 pages=100 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les associations d’intérêt général
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5534,21 +6096,24 @@ Finalité : Aider les associations d’intérêt général
 <!-- /tableau -->
 
 <!-- champs id=p100-c02 -->
-- **Création** 2003
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 178 673 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 238 bis
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 2003
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 178 673 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 238 bis
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 ##### 210313 – Crédits d’impôt « Prêt à taux zéro » et « Prêt à taux zéro renforcé PTZ+ »
 
-<!-- tableau id=p100-t518 pages=100 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p100-t518 pages=100 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider à l’acquisition de son logement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5557,16 +6122,16 @@ Finalité : Aider à l’acquisition de son logement
 <!-- /tableau -->
 
 <!-- champs id=p100-c03 -->
-- **Création** 2004
-- **Modification** 2025
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2033
-- **Bénéficiaires** 72 906 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater J, 199 ter I, 220 K, 223 O-1-k, 244 quater V, 199 ter T, 220 Z ter et 223 O-1 z bis
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2004
+- **Modification** : 2025
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2033
+- **Bénéficiaires** : 72 906 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater J, 199 ter I, 220 K, 223 O-1-k, 244 quater V, 199 ter T, 220 Z ter et 223 O-1 z bis
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 101 -->
@@ -5574,7 +6139,10 @@ Finalité : Aider à l’acquisition de son logement
 
 ##### 210315 – Crédit d’impôt au titre des dépenses engagées pour la formation du chef d’entreprise
 
-<!-- tableau id=p101-t144 pages=101 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p101-t144 pages=101 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la formation
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5583,21 +6151,24 @@ Finalité : Favoriser la formation
 <!-- /tableau -->
 
 <!-- champs id=p101-c01 -->
-- **Création** 2005
-- **Modification** 2025
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 206 779 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater M, 199 ter L, 220 N, 223 O-1-m
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 2005
+- **Modification** : 2025
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 206 779 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater M, 199 ter L, 220 N, 223 O-1-m
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 ##### 210316 – Crédit d’impôt en faveur des entreprises agricoles utilisant le mode de production biologique
 
-<!-- tableau id=p101-t340 pages=101 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p101-t340 pages=101 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole biologique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5606,21 +6177,24 @@ Finalité : Aider le secteur agricole biologique
 <!-- /tableau -->
 
 <!-- champs id=p101-c02 -->
-- **Création** 2006
-- **Modification** 2024
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 37 508 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater L, 199 ter K, 220 M, 223 O-1-n
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2006
+- **Modification** : 2024
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 37 508 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater L, 199 ter K, 220 M, 223 O-1-n
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 210318 – Crédit d’impôt en faveur des métiers d’art
 
-<!-- tableau id=p101-t527 pages=101 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p101-t527 pages=101 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5629,16 +6203,16 @@ Finalité : Aider le secteur artistique
 <!-- /tableau -->
 
 <!-- champs id=p101-c03 -->
-- **Création** 2005
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 3 413 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater O, 199 ter N, 220 P, 223 O-1-p
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 2005
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 3 413 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater O, 199 ter N, 220 P, 223 O-1-p
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 <!-- p. 102 -->
@@ -5646,7 +6220,10 @@ Finalité : Aider le secteur artistique
 
 ##### 210321 – Crédit d’impôt « Eco prêt à taux zéro »
 
-<!-- tableau id=p102-t144 pages=102 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p102-t144 pages=102 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer la consommation énergétique des logements
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5655,21 +6232,24 @@ Finalité : Diminuer la consommation énergétique des logements
 <!-- /tableau -->
 
 <!-- champs id=p102-c01 -->
-- **Création** 2008
-- **Modification** 2024
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2033
-- **Bénéficiaires** 126 403 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 244 quater U, 199 ter S, 220 Z, 223 O-1-y
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2008
+- **Modification** : 2024
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2033
+- **Bénéficiaires** : 126 403 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 244 quater U, 199 ter S, 220 Z, 223 O-1-y
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 210322 – Abattement applicable aux bénéfices des entreprises provenant d’exploitations situées dans les zones franches d’activité nouvelle génération (ZFANG) dans les départements d’outre-mer
 
-<!-- tableau id=p102-t342 pages=102 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p102-t342 pages=102 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5678,21 +6258,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p102-c02 -->
-- **Création** 2009
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 9 700 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 quaterdecies
-- **Mission et programme** Outre-mer/ P138 Emploi outre-mer
+- **Création** : 2009
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 9 700 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 quaterdecies
+- **Mission et programme** : Outre-mer/ P138 Emploi outre-mer
 <!-- /champs -->
 
 ##### 210324 – Crédit d’impôt en faveur de la compétitivité et de l’emploi
 
-<!-- tableau id=p102-t528 pages=102 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p102-t528 pages=102 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Améliorer la compétitivité des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5701,16 +6284,16 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p102-c03 -->
-- **Création** 2012
-- **Modification** 2021
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 521 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater C, 199 ter C, 220 C, 223 O-1-c
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2012
+- **Modification** : 2021
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 521 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater C, 199 ter C, 220 C, 223 O-1-c
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 103 -->
@@ -5718,7 +6301,10 @@ Finalité : Améliorer la compétitivité des entreprises
 
 ##### 210325 – Crédit d’impôt à raison des investissements productifs réalisés dans les départements d’outre-mer
 
-<!-- tableau id=p103-t144 pages=103 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p103-t144 pages=103 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains départements, territoires et collectivités d’Outre-mer
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5727,21 +6313,24 @@ Finalité : Aider certains départements, territoires et collectivités d’Outr
 <!-- /tableau -->
 
 <!-- champs id=p103-c01 -->
-- **Création** 2013
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 3 385 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater W, 199 ter U, 220 Z quater, 223 O
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2013
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 3 385 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater W, 199 ter U, 220 Z quater, 223 O
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 210326 – Taxation au taux de 10 % des revenus issus de certains actifs de propriété industrielle
 
-<!-- tableau id=p103-t331 pages=103 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p103-t331 pages=103 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Améliorer la compétitivité des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5750,21 +6339,24 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p103-c02 -->
-- **Création** 2018
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 243 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 219-I-a, 238 et 223 H
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2018
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 243 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 219-I-a, 238 et 223 H
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 210328 – Crédit d’impôt au titre des dépenses engagées par les PME pour la rénovation énergétique de leurs bâtiments à usage tertiaire
 
-<!-- tableau id=p103-t515 pages=103 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p103-t515 pages=103 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 210328 – Crédit d’impôt au titre des dépenses engagées par les PME pour la rénovation énergétique de leurs bâtiments à usage tertiaire
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5773,16 +6365,16 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p103-c03 -->
-- **Création** 2020
-- **Modification** 2025
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 651 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021-art.27 et Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023-art.51
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2020
+- **Modification** : 2025
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 651 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021-art.27 et Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023-art.51
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 104 -->
@@ -5790,7 +6382,10 @@ Finalité : Améliorer la compétitivité des entreprises
 
 ##### 210329 – Crédit d’impôt en faveur des entreprises agricoles qui n’utilisent pas de produits phytopharmaceutiques contenant la substance active du glyphosate au cours des années 2021 à 2023
 
-<!-- tableau id=p104-t141 pages=104 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p104-t141 pages=104 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 210329 – Crédit d’impôt en faveur des entreprises agricoles qui n’utilisent pas de produits phytopharmaceutiques contenant la substance active du glyphosate au cours des années 2021 à 2023
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5799,21 +6394,24 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p104-c01 -->
-- **Création** 2020
-- **Modification** 2023
-- **Fin du fait générateur** 2023
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 30 980 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021-art.140
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2020
+- **Modification** : 2023
+- **Fin du fait générateur** : 2023
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 30 980 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021-art.140
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 210330 – Crédit d’impôt en faveur des entreprises agricoles disposant d’une certification d’exploitation à haute valeur environnementale en cours de validité au 31 décembre 2021 ou délivrée au cours de l’une des années entre 2022 et 2027
 
-<!-- tableau id=p104-t337 pages=104 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p104-t337 pages=104 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 210330 – Crédit d’impôt en faveur des entreprises agricoles disposant d’une certification d’exploitation à haute valeur environnementale en cours de validité au 31 décembre 2021 ou délivrée au cours de l’une des années entre 2022 et 2027
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5822,21 +6420,24 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p104-c02 -->
-- **Création** 2020
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 4 846 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021-art.151
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2020
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 4 846 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : Loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021-art.151
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 210331 – Réduction d’impôt « Prêt à taux zéro » pour l’acquisition de véhicules légers peu polluants
 
-<!-- tableau id=p104-t524 pages=104 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p104-t524 pages=104 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Encourager l’acquisition de véhicules particuliers et utilitaires légers propres
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5845,16 +6446,16 @@ Finalité : Encourager l’acquisition de véhicules particuliers et utilitaires
 <!-- /tableau -->
 
 <!-- champs id=p104-c03 -->
-- **Création** 2021
-- **Modification** 2025
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 35 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets-art.107
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2021
+- **Modification** : 2025
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 35 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets-art.107
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 <!-- p. 105 -->
@@ -5862,7 +6463,10 @@ Finalité : Encourager l’acquisition de véhicules particuliers et utilitaires
 
 ##### 210332 – Faculté temporaire de déduction fiscale de l’amortissement du fonds commercial
 
-<!-- tableau id=p105-t153 pages=105 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p105-t153 pages=105 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Clarifier et adapter temporairement le traitement fiscal de l’amortissement comptable des fonds commerciaux afin d’encourager la reprise de fonds de commerce.
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5871,21 +6475,24 @@ Finalité : Clarifier et adapter temporairement le traitement fiscal de l’amor
 <!-- /tableau -->
 
 <!-- champs id=p105-c01 -->
-- **Création** 2021
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2039
-- **Bénéficiaires** 8 123 Entreprises
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence de déduction fiscale
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39-1-2°
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2021
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2039
+- **Bénéficiaires** : 8 123 Entreprises
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence de déduction fiscale
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39-1-2°
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 210333 – Crédit d’impôt au titre des investissements dans l’industrie verte (C3IV)
 
-<!-- tableau id=p105-t327 pages=105 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p105-t327 pages=105 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 210333 – Crédit d’impôt au titre des investissements dans l’industrie verte (C3IV)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5894,21 +6501,24 @@ Finalité : Clarifier et adapter temporairement le traitement fiscal de l’amor
 <!-- /tableau -->
 
 <!-- champs id=p105-c02 -->
-- **Création** 2024
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 8 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxables à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater I
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2024
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 8 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxables à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater I
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 210334 – Crédit d’impôt au titre des prêts avance mutation ne portant pas intérêt
 
-<!-- tableau id=p105-t514 pages=105 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p105-t514 pages=105 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Encourager la distribution de prêts avance mutation à taux zéro pour les ménages les plus modestes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5917,16 +6527,16 @@ Finalité : Encourager la distribution de prêts avance mutation à taux zéro p
 <!-- /tableau -->
 
 <!-- champs id=p105-c03 -->
-- **Création** 2024
-- **Modification**
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2033
-- **Bénéficiaires** 2 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater T, 199 ter V, 220 Z octies et 223 O I-1
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2024
+- **Modification** :
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2033
+- **Bénéficiaires** : 2 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater T, 199 ter V, 220 Z octies et 223 O I-1
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 106 -->
@@ -5938,7 +6548,10 @@ Finalité : Encourager la distribution de prêts avance mutation à taux zéro p
 
 ##### 220102 – Exonération du bénéfice réalisé par les entreprises qui exercent une activité dans une zone urbaine de 3e génération ou qui créent une activité dans une zone franche urbaine-territoire entrepreneur (ZFU-TE) entre le 1er janvier 2006 et le 31 décembre 2025
 
-<!-- tableau id=p106-t218 pages=106 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p106-t218 pages=106 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5947,21 +6560,24 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p106-c01 -->
-- **Création** 2006
-- **Modification** 2025
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2033
-- **Bénéficiaires** 12 000 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés des bénéfices imposables exonérés
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 octies A
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2006
+- **Modification** : 2025
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2033
+- **Bénéficiaires** : 12 000 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés des bénéfices imposables exonérés
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 octies A
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 ##### 220104 – Exonération d’impôt sur les bénéfices pour les entreprises créées ou reprises dans les ZRR
 
-<!-- tableau id=p106-t405 pages=106 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p106-t405 pages=106 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (espaces ruraux)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5970,21 +6586,24 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /tableau -->
 
 <!-- champs id=p106-c02 -->
-- **Création** 2011
-- **Modification** 2026
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** 52 100 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés des bénéfices imposables exonérés
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 quindecies
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2011
+- **Modification** : 2026
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : 52 100 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés des bénéfices imposables exonérés
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 quindecies
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 220109 – Exonération d’impôt sur les bénéfices pour les entreprises créées ou reprises dans les zones France Ruralités Revitalisation (FRR), ainsi que dans les communes anciennement classées en zone de revitalisation rurale (ZRR) et bénéficiant des effets du classement en FRR
 
-<!-- tableau id=p106-t614 pages=106 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p106-t614 pages=106 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir les créations et les reprises d’activité dans les territoires ruraux en difficulté
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -5993,16 +6612,16 @@ Finalité : Soutenir les créations et les reprises d’activité dans les terri
 <!-- /tableau -->
 
 <!-- champs id=p106-c03 -->
-- **Création** 2024
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2037
-- **Bénéficiaires** 950 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 quindecies A
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2024
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2037
+- **Bénéficiaires** : 950 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 quindecies A
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 107 -->
@@ -6010,7 +6629,10 @@ Finalité : Soutenir les créations et les reprises d’activité dans les terri
 
 ##### 220110 – Exonération d’impôt sur les bénéfices pour les activités commerciales, artisanales ou de santé créées ou reprises dans un quartier prioritaire de la politique de la ville (QPV)
 
-<!-- tableau id=p107-t155 pages=107 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p107-t155 pages=107 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir les créations et les reprises d’activité dans les territoires urbains en difficulté
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6019,16 +6641,16 @@ Finalité : Soutenir les créations et les reprises d’activité dans les terri
 <!-- /tableau -->
 
 <!-- champs id=p107-c01 -->
-- **Création** 2026
-- **Modification**
-- **Fin du fait générateur** 2030
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 44 octies B
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2026
+- **Modification** :
+- **Fin du fait générateur** : 2030
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 44 octies B
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 ### Dispositions communes à l’impôt sur le revenu (bénéfices industriels et commerciaux) et à l’impôt sur les sociétés
@@ -6037,7 +6659,10 @@ Finalité : Soutenir les créations et les reprises d’activité dans les terri
 
 ##### 230101 – Déduction des versements à fonds perdus effectués en faveur de certains organismes de construction
 
-<!-- tableau id=p107-t432 pages=107 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p107-t432 pages=107 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la construction de logements
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6046,21 +6671,24 @@ Finalité : Favoriser la construction de logements
 <!-- /tableau -->
 
 <!-- champs id=p107-c02 -->
-- **Création** 1953
-- **Modification** 1959
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 39 quinquies
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1953
+- **Modification** : 1959
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 39 quinquies
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 230102 – Déduction exceptionnelle en faveur de l’investissement des PME dans la robotique et la digitalisation industrielles
 
-<!-- tableau id=p107-t630 pages=107 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p107-t630 pages=107 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Améliorer la compétitivité des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6069,16 +6697,16 @@ Finalité : Améliorer la compétitivité des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p107-c03 -->
-- **Création** 2018
-- **Modification**
-- **Fin du fait générateur** 2020
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 522 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 decies B
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2018
+- **Modification** :
+- **Fin du fait générateur** : 2020
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 522 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 decies B
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 108 -->
@@ -6086,7 +6714,10 @@ Finalité : Améliorer la compétitivité des entreprises
 
 ##### 230103 – Déduction exceptionnelle en faveur des navires, bateaux ou équipements répondant à des enjeux écologiques
 
-<!-- tableau id=p108-t144 pages=108 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p108-t144 pages=108 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du transport maritime
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6095,21 +6726,24 @@ Finalité : Aider le secteur du transport maritime
 <!-- /tableau -->
 
 <!-- champs id=p108-c01 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2042
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 decies C
-- **Mission et programme** Écologie, développement et mobilité durables/ P205 Mer, pêche et aquaculture
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2042
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 decies C
+- **Mission et programme** : Écologie, développement et mobilité durables/ P205 Mer, pêche et aquaculture
 <!-- /champs -->
 
 ##### 230104 – Déduction exceptionnelle en faveur des simulateurs d’apprentissage de la conduite
 
-<!-- tableau id=p108-t327 pages=108 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p108-t327 pages=108 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 230104 – Déduction exceptionnelle en faveur des simulateurs d’apprentissage de la conduite
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6118,21 +6752,24 @@ Finalité : Aider le secteur du transport maritime
 <!-- /tableau -->
 
 <!-- champs id=p108-c02 -->
-- **Création** 2019
-- **Modification**
-- **Fin du fait générateur** 2021
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** 21 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 decies E
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2019
+- **Modification** :
+- **Fin du fait générateur** : 2021
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : 21 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 decies E
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 230105 – Déduction exceptionnelle en faveur de l’investissement des entreprises utilisatrices d’engins fonctionnant au GNR dans l’acquisition de matériels fonctionnant avec des carburants alternatifs
 
-<!-- tableau id=p108-t535 pages=108 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p108-t535 pages=108 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6141,16 +6778,16 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 <!-- /tableau -->
 
 <!-- champs id=p108-c03 -->
-- **Création** 2019
-- **Modification** 2024
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2031
-- **Bénéficiaires** 336 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 decies F
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2019
+- **Modification** : 2024
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2031
+- **Bénéficiaires** : 336 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 decies F
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 109 -->
@@ -6158,7 +6795,10 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 ##### 230106 – Déduction exceptionnelle en faveur de l’investissement des PME de commerce de détail de gazole non routier dans des installations de stockage, matériels de manutention et de distribution de gazole
 
-<!-- tableau id=p109-t155 pages=109 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p109-t155 pages=109 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6167,23 +6807,26 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 <!-- /tableau -->
 
 <!-- champs id=p109-c01 -->
-- **Création** 2019
-- **Modification**
-- **Fin du fait générateur** 2022
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** 9 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 decies G
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2019
+- **Modification** :
+- **Fin du fait générateur** : 2022
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : 9 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation à l’impôt sur le revenu ou à l’impôt sur les sociétés du résultat imposable des entreprises calculé en neutralisant la déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 decies G
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 #### Amortissements
 
 ##### 230303 – Majoration de la base de calcul des amortissements des immobilisations acquises au moyen de primes de développement régional, de développement artisanal ou d’aménagement du territoire
 
-<!-- tableau id=p109-t383 pages=109 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p109-t383 pages=109 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les bénéficiaires de subventions de développement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6192,23 +6835,26 @@ Finalité : Aider les bénéficiaires de subventions de développement
 <!-- /tableau -->
 
 <!-- champs id=p109-c02 -->
-- **Création** 1979
-- **Modification** 2002
-- **Fin du fait générateur** 2006
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 47 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de la majoration
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 quinquies FA
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 1979
+- **Modification** : 2002
+- **Fin du fait générateur** : 2006
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 47 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de la majoration
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 quinquies FA
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 #### Provisions
 
 ##### 230403 – Déduction spéciale prévue en faveur des entreprises de presse
 
-<!-- tableau id=p109-t591 pages=109 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p109-t591 pages=109 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur de la presse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6217,16 +6863,16 @@ Finalité : Aider le secteur de la presse
 <!-- /tableau -->
 
 <!-- champs id=p109-c03 -->
-- **Création** 1959
-- **Modification** 2024
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 58 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Non déductibilité de la provision
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 bis, 39 bis A, 39 bis B
-- **Mission et programme** Médias, livre et industries culturelles/ P180 Presse et médias
+- **Création** : 1959
+- **Modification** : 2024
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 58 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Non déductibilité de la provision
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 bis, 39 bis A, 39 bis B
+- **Mission et programme** : Médias, livre et industries culturelles/ P180 Presse et médias
 <!-- /champs -->
 
 <!-- p. 110 -->
@@ -6234,7 +6880,10 @@ Finalité : Aider le secteur de la presse
 
 ##### 230409 – Provision pour investissement des sommes excédant l’obligation légale de la participation et portées à la réserve spéciale de participation
 
-<!-- tableau id=p110-t155 pages=110 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p110-t155 pages=110 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer la participation des salariés aux résultats de l’entreprise
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6243,21 +6892,24 @@ Finalité : Développer la participation des salariés aux résultats de l’ent
 <!-- /tableau -->
 
 <!-- champs id=p110-c01 -->
-- **Création** 1986
-- **Modification** 2015
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 220 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Non déductibilité de la provision
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 237 bis A-II, III et IV
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1986
+- **Modification** : 2015
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 220 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Non déductibilité de la provision
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 237 bis A-II, III et IV
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 230410 – Provision pour charges exceptionnelles ou pour risques afférents aux opérations d’assurance-crédit des entreprises d’assurance et de réassurance (dont provisions pour égalisation et provisions des captives de réassurance)
 
-<!-- tableau id=p110-t364 pages=110 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p110-t364 pages=110 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur des assurances
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6266,21 +6918,24 @@ Finalité : Aider le secteur des assurances
 <!-- /tableau -->
 
 <!-- champs id=p110-c02 -->
-- **Création** 1974
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Non déductibilité de la provision
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1974
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Non déductibilité de la provision
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 230411 – Provision pour risque d’intervention du fonds de garantie des dépôts et de résolution
 
-<!-- tableau id=p110-t551 pages=110 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p110-t551 pages=110 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur des assurances
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6289,16 +6944,16 @@ Finalité : Aider le secteur des assurances
 <!-- /tableau -->
 
 <!-- champs id=p110-c03 -->
-- **Création** 2016
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu et impôt sur les sociétés
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 39 quinquies GF
-- **Mission et programme** Économie/ P305 Stratégies économiques
+- **Création** : 2016
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu et impôt sur les sociétés
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 39 quinquies GF
+- **Mission et programme** : Économie/ P305 Stratégies économiques
 <!-- /champs -->
 
 <!-- p. 111 -->
@@ -6308,7 +6963,10 @@ Finalité : Aider le secteur des assurances
 
 ##### 230510 – Exonération des plus-values de cession de bateaux affectés au transport fluvial de marchandises
 
-<!-- tableau id=p111-t160 pages=111 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p111-t160 pages=111 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser le secteur du transport fluvial
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6317,23 +6975,26 @@ Finalité : Favoriser le secteur du transport fluvial
 <!-- /tableau -->
 
 <!-- champs id=p111-c01 -->
-- **Création** 2011
-- **Modification** 2011
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absent du barème de impôt sur le revenu et impôt sur les sociétés
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 238 sexdecies
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2011
+- **Modification** : 2011
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absent du barème de impôt sur le revenu et impôt sur les sociétés
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 238 sexdecies
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 #### Régimes spéciaux d’imposition
 
 ##### 230601 – Application du taux réduit d’imposition aux distributions d’actifs effectués, directement ou indirectement, par certaines sociétés de capital-risque
 
-<!-- tableau id=p111-t378 pages=111 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p111-t378 pages=111 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital-risque
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6342,21 +7003,24 @@ Finalité : Orienter l’épargne vers le capital-risque
 <!-- /tableau -->
 
 <!-- champs id=p111-c02 -->
-- **Création** 1990
-- **Modification** 2000
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 39 terdecies-5
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1990
+- **Modification** : 2000
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 39 terdecies-5
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 230602 – Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent dans les zones d’aide à finalité régionale (ZAFR) ou qui sont créées entre le 1er janvier 1995 et le 31 décembre 2010 dans les zones de revitalisation rurale (ZRR) et de redynamisation urbaine (ZRU)
 
-<!-- tableau id=p111-t587 pages=111 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p111-t587 pages=111 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6365,16 +7029,16 @@ Finalité : Aider certains espaces géographiques
 <!-- /tableau -->
 
 <!-- champs id=p111-c03 -->
-- **Création** 1988
-- **Modification** 2023
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** 8 500 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 sexies
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 1988
+- **Modification** : 2023
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : 8 500 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 sexies
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 112 -->
@@ -6382,7 +7046,10 @@ Finalité : Aider certains espaces géographiques
 
 ##### 230604 – Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes à impact (existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2023)
 
-<!-- tableau id=p112-t155 pages=112 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p112-t155 pages=112 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter les dépenses de recherche des jeunes entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6391,21 +7058,24 @@ Finalité : Augmenter les dépenses de recherche des jeunes entreprises
 <!-- /tableau -->
 
 <!-- champs id=p112-c01 -->
-- **Création** 2003
-- **Modification** 2026
-- **Fin du fait générateur** 2023
-- **Fin d’incidence budgétaire** 2031
-- **Bénéficiaires** 325 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 sexies A, 44 sexies-0 A
-- **Mission et programme** Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
+- **Création** : 2003
+- **Modification** : 2026
+- **Fin du fait générateur** : 2023
+- **Fin d’incidence budgétaire** : 2031
+- **Bénéficiaires** : 325 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 sexies A, 44 sexies-0 A
+- **Mission et programme** : Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
 <!-- /champs -->
 
 ##### 230605 – Exonération du bénéfice réalisé par les entreprises créées en zones de restructuration de la défense (ZRD)
 
-<!-- tableau id=p112-t351 pages=112 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p112-t351 pages=112 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Accompagner la politique de redéploiement des armées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6414,21 +7084,24 @@ Finalité : Accompagner la politique de redéploiement des armées
 <!-- /tableau -->
 
 <!-- champs id=p112-c02 -->
-- **Création** 2008
-- **Modification** 2020
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2034
-- **Bénéficiaires** 135 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 terdecies
-- **Mission et programme** Défense/ P212 Soutien de la politique de la défense
+- **Création** : 2008
+- **Modification** : 2020
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2034
+- **Bénéficiaires** : 135 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 terdecies
+- **Mission et programme** : Défense/ P212 Soutien de la politique de la défense
 <!-- /champs -->
 
 ##### 230606 – Exonération d’impôt sur les bénéfices pour les entreprises qui exercent ou créent une activité dans les bassins d’emploi à redynamiser (BER)
 
-<!-- tableau id=p112-t549 pages=112 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p112-t549 pages=112 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (difficultés d’emploi)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6437,16 +7110,16 @@ Finalité : Aider certains espaces géographiques (difficultés d’emploi)
 <!-- /tableau -->
 
 <!-- champs id=p112-c03 -->
-- **Création** 2006
-- **Modification** 2025
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** 600 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 duodecies
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2006
+- **Modification** : 2025
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : 600 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 duodecies
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 113 -->
@@ -6454,7 +7127,10 @@ Finalité : Aider certains espaces géographiques (difficultés d’emploi)
 
 ##### 230607 – Exonération des bénéfices réalisés en France et des revenus de source française perçus par des organismes chargés de l’organisation en France d’une compétition sportive internationale et de leurs filiales, directement liés à l’organisation de la compétition sportive internationale.
 
-<!-- tableau id=p113-t166 pages=113 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p113-t166 pages=113 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir le secteur sportif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6463,21 +7139,24 @@ Finalité : Soutenir le secteur sportif
 <!-- /tableau -->
 
 <!-- champs id=p113-c01 -->
-- **Création** 2014
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 1655 septies
-- **Mission et programme** Sport, jeunesse et vie associative/ P219 Sport
+- **Création** : 2014
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 1655 septies
+- **Mission et programme** : Sport, jeunesse et vie associative/ P219 Sport
 <!-- /champs -->
 
 ##### 230608 – Exonération d’impôt sur les bénéfices pour les entreprises créées dans les bassins urbains à dynamiser (BUD)
 
-<!-- tableau id=p113-t353 pages=113 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p113-t353 pages=113 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6486,21 +7165,24 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p113-c02 -->
-- **Création** 2017
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2033
-- **Bénéficiaires** 330 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 sexdecies
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2017
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2033
+- **Bénéficiaires** : 330 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 sexdecies
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 230609 – Exonération d’impôt sur les bénéfices pour les entreprises créées dans les zones de développement prioritaire (ZDP)
 
-<!-- tableau id=p113-t551 pages=113 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p113-t551 pages=113 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6509,16 +7191,16 @@ Finalité : Aider certains espaces géographiques
 <!-- /tableau -->
 
 <!-- champs id=p113-c03 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** 2030
-- **Fin d’incidence budgétaire** 2035
-- **Bénéficiaires** 100 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 44 septdecies
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : 2030
+- **Fin d’incidence budgétaire** : 2035
+- **Bénéficiaires** : 100 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés ou barème progressif de l’impôt sur le revenu
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 44 septdecies
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 114 -->
@@ -6530,7 +7212,10 @@ Finalité : Aider certains espaces géographiques
 
 ##### 250201 – Exonération des plus-values et profits constatés à raison de la perception d’indemnités d’abattage
 
-<!-- tableau id=p114-t196 pages=114 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p114-t196 pages=114 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité :
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6539,23 +7224,26 @@ Finalité :
 <!-- /tableau -->
 
 <!-- champs id=p114-c01 -->
-- **Création** 2026
-- **Modification**
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taxation au barème de l’impôt sur le revenu ou à l’impôt sur les sociétés
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 75-0 D et 208 octies
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2026
+- **Modification** :
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taxation au barème de l’impôt sur le revenu ou à l’impôt sur les sociétés
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 75-0 D et 208 octies
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 #### Crédits d’impôt
 
 ##### 250301 – Crédit d’impôt au titre des dépenses de mécanisation collective
 
-<!-- tableau id=p114-t404 pages=114 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p114-t404 pages=114 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la mutualisation du matériel agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6564,16 +7252,16 @@ Finalité : Favoriser la mutualisation du matériel agricole
 <!-- /tableau -->
 
 <!-- champs id=p114-c02 -->
-- **Création** 2026
-- **Modification**
-- **Fin du fait générateur** 2030
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taxation au barème de l’impôt sur le revenu ou à l’impôt sur les sociétés
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 244 quater K et o du 1 du 223 O
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2026
+- **Modification** :
+- **Fin du fait générateur** : 2030
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taxation au barème de l’impôt sur le revenu ou à l’impôt sur les sociétés
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 244 quater K et o du 1 du 223 O
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 115 -->
@@ -6587,7 +7275,10 @@ Finalité : Favoriser la mutualisation du matériel agricole
 
 ##### 300101 – Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d’entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions
 
-<!-- tableau id=p115-t297 pages=115 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p115-t297 pages=115 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les coopératives dans les secteurs agricole, artisanal et du transport
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6596,21 +7287,24 @@ Finalité : Aider les coopératives dans les secteurs agricole, artisanal et du 
 <!-- /tableau -->
 
 <!-- champs id=p115-c01 -->
-- **Création** 1948
-- **Modification** 1983
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 002 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 207-1-2°, 3° et 3° bis
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1948
+- **Modification** : 1983
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 002 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 207-1-2°, 3° et 3° bis
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 300102 – Exonération des organismes d’HLM et des offices publics d’aménagement et de construction (OPAC)
 
-<!-- tableau id=p115-t484 pages=115 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p115-t484 pages=115 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6619,16 +7313,16 @@ Finalité : Aider le secteur immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p115-c02 -->
-- **Création** 2003
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 207-1-4°, 221 bis
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2003
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 207-1-4°, 221 bis
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 116 -->
@@ -6636,7 +7330,10 @@ Finalité : Aider le secteur immobilier social
 
 ##### 300106 – Exonération des sociétés immobilières pour le commerce et l’industrie et des sociétés agréées pour le financement des télécommunications
 
-<!-- tableau id=p116-t155 pages=116 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p116-t155 pages=116 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises de divers secteurs
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6645,22 +7342,25 @@ Finalité : Aider les entreprises de divers secteurs
 <!-- /tableau -->
 
 <!-- champs id=p116-c01 -->
-- **Création** 1969
-- **Modification** 1999
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 208-3° quater et 3° quinquies
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 1969
+- **Modification** : 1999
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 208-3° quater et 3° quinquies
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 300109 – Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l’étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu’ils représentent
 
-<!-- tableau id=p116-t366 pages=116 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p116-t366 pages=116 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les organisations syndicales
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6669,21 +7369,24 @@ Finalité : Aider les organisations syndicales
 <!-- /tableau -->
 
 <!-- champs id=p116-c02 -->
-- **Création** 2001
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 207-1-1° bis
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
+- **Création** : 2001
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 207-1-1° bis
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P111 Amélioration de la qualité de l’emploi et des relations du travail
 <!-- /champs -->
 
 ##### 300110 – Exonération des unions d’économie sociale
 
-<!-- tableau id=p116-t563 pages=116 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p116-t563 pages=116 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir l’économie sociale
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6692,16 +7395,16 @@ Finalité : Soutenir l’économie sociale
 <!-- /tableau -->
 
 <!-- champs id=p116-c03 -->
-- **Création** 2005
-- **Modification** 2005
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 207-1-4° quater
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2005
+- **Modification** : 2005
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 207-1-4° quater
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 117 -->
@@ -6711,7 +7414,10 @@ Finalité : Soutenir l’économie sociale
 
 ##### 300203 – Exonération des sociétés de capital-risque (SCR)
 
-<!-- tableau id=p117-t160 pages=117 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p117-t160 pages=117 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital-risque
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6720,45 +7426,51 @@ Finalité : Orienter l’épargne vers le capital-risque
 <!-- /tableau -->
 
 <!-- champs id=p117-c01 -->
-- **Création** 1985
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 107 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 208-3° septies
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1985
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 107 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 208-3° septies
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 300204 – Exonération d’impôt sur les sociétés de la valeur nette de l’avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d’un bien meuble ou immeuble
 
 Finalité : Harmoniser la situation des personnes qui ont la disposition d’un lieu (appartement meublé, parking…) sous couvert d’une société et celle des personnes ayant la possession directe de ces biens
 
-<!-- tableau id=p117-t392 pages=117 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p117-t392 pages=117 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p117-c02 -->
-- **Création** 1975
-- **Modification** 2025
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 239 octies
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1975
+- **Modification** : 2025
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 239 octies
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 300206 – Exonérations des produits retirés par les sociétés d’investissements immobiliers cotées, ainsi que par leurs filiales ou des filiales de sociétés de placement à prépondérance immobilière à capital variable ou des filiales conjointes de ces dernières sociétés, et provenant de la location d’immeubles, de la sous-location des immeubles pris en crédit-bail ou dont la jouissance a été conférée à titre temporaire par l’État, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession
 
-<!-- tableau id=p117-t634 pages=117 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p117-t634 pages=117 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6767,16 +7479,16 @@ Finalité : Aider le secteur immobilier
 <!-- /tableau -->
 
 <!-- champs id=p117-c03 -->
-- **Création** 2002
-- **Modification** 2014
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 224 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 208 C
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2002
+- **Modification** : 2014
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 224 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 208 C
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 118 -->
@@ -6784,7 +7496,10 @@ Finalité : Aider le secteur immobilier
 
 ##### 300208 – Exonération des établissements publics de recherche, des établissements publics d’enseignement supérieur, des personnes morales créées pour la gestion d’un pôle de recherche et d’enseignement supérieur et des fondations d’utilité publique du secteur de la recherche pour leurs revenus tirés d’activités relevant d’une mission de service public
 
-<!-- tableau id=p118-t177 pages=118 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p118-t177 pages=118 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter les dépenses de recherche (universités)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6793,21 +7508,24 @@ Finalité : Augmenter les dépenses de recherche (universités)
 <!-- /tableau -->
 
 <!-- champs id=p118-c01 -->
-- **Création** 2006
-- **Modification** 2015
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 152 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 207-1-9°, 10° et 11°
-- **Mission et programme** Recherche et enseignement supérieur/ P172 Recherches scientifiques et technologiques pluridisciplinaires
+- **Création** : 2006
+- **Modification** : 2015
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 152 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 207-1-9°, 10° et 11°
+- **Mission et programme** : Recherche et enseignement supérieur/ P172 Recherches scientifiques et technologiques pluridisciplinaires
 <!-- /champs -->
 
 ##### 300209 – Exonération des droits d’adhésion perçus par les sociétés d’assurance mutuelles
 
-<!-- tableau id=p118-t364 pages=118 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p118-t364 pages=118 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur des mutuelles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6816,21 +7534,24 @@ Finalité : Aider le secteur des mutuelles
 <!-- /tableau -->
 
 <!-- champs id=p118-c02 -->
-- **Création** 1998
-- **Modification** 1998
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 21 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 209-IV
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1998
+- **Modification** : 1998
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 21 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 209-IV
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 300210 – Exonération des sociétés de placement à prépondérance immobilière à capital variable (SPPICAV)
 
-<!-- tableau id=p118-t551 pages=118 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p118-t551 pages=118 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers l’immobilier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6839,16 +7560,16 @@ Finalité : Orienter l’épargne vers l’immobilier
 <!-- /tableau -->
 
 <!-- champs id=p118-c03 -->
-- **Création** 2005
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 262 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 208-3° nonies
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2005
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 262 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 208-3° nonies
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 119 -->
@@ -6856,7 +7577,10 @@ Finalité : Orienter l’épargne vers l’immobilier
 
 ##### 300211 – Exonération en matière d’impôt sur les sociétés des revenus patrimoniaux perçus par les fondations reconnues d’utilité publique et les fonds de dotation au titre des activités non lucratives
 
-<!-- tableau id=p119-t155 pages=119 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p119-t155 pages=119 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les organismes sans but lucratif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6865,23 +7589,26 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /tableau -->
 
 <!-- champs id=p119-c01 -->
-- **Création** 2004
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 5 454 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taxation des revenus patrimoniaux au taux de droit commun de 24 % ou de 10 % pour les titres de créance
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 206-1 bis et 5
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 2004
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 5 454 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taxation des revenus patrimoniaux au taux de droit commun de 24 % ou de 10 % pour les titres de créance
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 206-1 bis et 5
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 #### Exonérations géographiques
 
 ##### 300303 – Exonération, sur agrément, des bénéfices réinvestis dans l’entreprise pour les sociétés de recherche et d’exploitation minière dans les départements d’outre-mer
 
-<!-- tableau id=p119-t374 pages=119 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p119-t374 pages=119 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6890,16 +7617,16 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p119-c02 -->
-- **Création** 1960
-- **Modification** 2021
-- **Fin du fait générateur** 2001
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1655 bis
-- **Mission et programme** Outre-mer/ P138 Emploi outre-mer
+- **Création** : 1960
+- **Modification** : 2021
+- **Fin du fait générateur** : 2001
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1655 bis
+- **Mission et programme** : Outre-mer/ P138 Emploi outre-mer
 <!-- /champs -->
 
 ### Provisions et amortissements
@@ -6908,7 +7635,10 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 
 ##### 310206 – Amortissement exceptionnel sur cinq ans des investissements réalisés dans les petites et moyennes entreprises innovantes
 
-<!-- tableau id=p119-t633 pages=119 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p119-t633 pages=119 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 310206 – Amortissement exceptionnel sur cinq ans des investissements réalisés dans les petites et moyennes entreprises innovantes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6917,16 +7647,16 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p119-c03 -->
-- **Création** 2016
-- **Modification**
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2031
-- **Bénéficiaires** 119 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’amortissement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 217 octies
-- **Mission et programme** Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
+- **Création** : 2016
+- **Modification** :
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2031
+- **Bénéficiaires** : 119 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’amortissement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 217 octies
+- **Mission et programme** : Recherche et enseignement supérieur/ P192 Recherche et enseignement supérieur en matière économique et industrielle
 <!-- /champs -->
 
 <!-- p. 120 -->
@@ -6936,7 +7666,10 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 
 #### 320105 – Taxation à taux réduit de certains revenus mobiliers perçus par des organismes sans but lucratif
 
-<!-- tableau id=p120-t203 pages=120 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p120-t203 pages=120 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les organismes sans but lucratif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6945,21 +7678,24 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /tableau -->
 
 <!-- champs id=p120-c01 -->
-- **Création** 1951
-- **Modification** 2009
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 6 431 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taux de droit commun de 24 % applicable aux organismes sans but lucratif
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 219 bis 1° et 2°
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 1951
+- **Modification** : 2009
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 6 431 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taux de droit commun de 24 % applicable aux organismes sans but lucratif
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 219 bis 1° et 2°
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 #### 320113 – Déduction des investissements productifs réalisés dans les départements et collectivités d’outre-mer et des souscriptions au capital de sociétés qui réalisent de tels investissements
 
-<!-- tableau id=p120-t401 pages=120 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p120-t401 pages=120 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6968,21 +7704,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p120-c02 -->
-- **Création** 1985
-- **Modification** 2024
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 829 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 217 undecies, 217 duodecies
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 1985
+- **Modification** : 2024
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 829 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 217 undecies, 217 duodecies
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 #### 320115 – Non-assujettissement à l’impôt sur les sociétés des résultats des activités des associations conventionnées (art. L. 5132-7 du code du travail) et des associations de services aux personnes agréées (art. L. 7232-1 du code du travail) ou autorisées (art. L. 313-1 du code de l’action sociale et des familles) et taxation au taux réduit des revenus de leur patrimoine foncier, agricole et mobilier
 
-<!-- tableau id=p120-t621 pages=120 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p120-t621 pages=120 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer les emplois de service à la personne
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -6991,16 +7730,16 @@ Finalité : Développer les emplois de service à la personne
 <!-- /tableau -->
 
 <!-- champs id=p120-c03 -->
-- **Création** 1987
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 5 246 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 206-5 bis
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 1987
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 5 246 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 206-5 bis
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 <!-- p. 121 -->
@@ -7008,7 +7747,10 @@ Finalité : Développer les emplois de service à la personne
 
 #### 320116 – Franchise d’impôt sur les sociétés pour les activités lucratives accessoires de certains organismes sans but lucratif lorsque les recettes correspondantes n’excèdent pas une limite indexée, chaque année, sur la prévision de l’indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances
 
-<!-- tableau id=p121-t166 pages=121 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p121-t166 pages=121 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les organismes sans but lucratif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7017,21 +7759,24 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /tableau -->
 
 <!-- champs id=p121-c01 -->
-- **Création** 1948
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 206-1 bis
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 1948
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 206-1 bis
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 #### 320118 – Réduction d’impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l’achat de Trésors Nationaux et autres biens culturels spécifiques
 
-<!-- tableau id=p121-t364 pages=121 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p121-t364 pages=121 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7040,21 +7785,24 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 <!-- /tableau -->
 
 <!-- champs id=p121-c02 -->
-- **Création** 2002
-- **Modification** 2004
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 7 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 238 bis-0 A
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 2002
+- **Modification** : 2004
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 7 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 238 bis-0 A
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 #### 320119 – Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires
 
-<!-- tableau id=p121-t562 pages=121 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p121-t562 pages=121 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du transport maritime
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7063,16 +7811,16 @@ Finalité : Aider le secteur du transport maritime
 <!-- /tableau -->
 
 <!-- champs id=p121-c03 -->
-- **Création** 2002
-- **Modification** 2014
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 83 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Détermination du résultat fiscal imposable des entreprises de transport maritime selon les règles de droit commun fixées aux articles 34 à 45, 53A à 57, 237 ter A et 302 septies A du code général des impôts
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 209-0 B
-- **Mission et programme** Écologie, développement et mobilité durables/ P205 Mer, pêche et aquaculture
+- **Création** : 2002
+- **Modification** : 2014
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 83 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Détermination du résultat fiscal imposable des entreprises de transport maritime selon les règles de droit commun fixées aux articles 34 à 45, 53A à 57, 237 ter A et 302 septies A du code général des impôts
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 209-0 B
+- **Mission et programme** : Écologie, développement et mobilité durables/ P205 Mer, pêche et aquaculture
 <!-- /champs -->
 
 <!-- p. 122 -->
@@ -7080,7 +7828,10 @@ Finalité : Aider le secteur du transport maritime
 
 #### 320121 – Crédit d’impôt pour dépenses de production déléguée d’œuvres cinématographiques ou audiovisuelles
 
-<!-- tableau id=p122-t144 pages=122 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p122-t144 pages=122 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur audiovisuel (production)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7089,21 +7840,24 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /tableau -->
 
 <!-- champs id=p122-c01 -->
-- **Création** 2003
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 178 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 220 sexies, 220 F
-- **Mission et programme** Médias, livre et industries culturelles/ P334 Livre et industries culturelles
+- **Création** : 2003
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 178 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 220 sexies, 220 F
+- **Mission et programme** : Médias, livre et industries culturelles/ P334 Livre et industries culturelles
 <!-- /champs -->
 
 #### 320122 – Déduction pour les groupements d’employeurs des sommes inscrites à un compte d’affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales
 
-<!-- tableau id=p122-t342 pages=122 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p122-t342 pages=122 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7112,21 +7866,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p122-c02 -->
-- **Création** 2005
-- **Modification** 2015
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 116 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 214-1-8°
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 2005
+- **Modification** : 2015
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 116 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 214-1-8°
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 #### 320128 – Crédit d’impôt pour la production phonographique
 
-<!-- tableau id=p122-t538 pages=122 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p122-t538 pages=122 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique (industrie musicale)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7135,16 +7892,16 @@ Finalité : Aider le secteur artistique (industrie musicale)
 <!-- /tableau -->
 
 <!-- champs id=p122-c03 -->
-- **Création** 2006
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 686 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 220 octies, 220 Q, 223 O-1-q
-- **Mission et programme** Médias, livre et industries culturelles/ P334 Livre et industries culturelles
+- **Création** : 2006
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 686 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 220 octies, 220 Q, 223 O-1-q
+- **Mission et programme** : Médias, livre et industries culturelles/ P334 Livre et industries culturelles
 <!-- /champs -->
 
 <!-- p. 123 -->
@@ -7152,7 +7909,10 @@ Finalité : Aider le secteur artistique (industrie musicale)
 
 #### 320129 – Crédit d’impôt pour dépenses de production d’œuvres audiovisuelles
 
-<!-- tableau id=p123-t144 pages=123 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p123-t144 pages=123 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur audiovisuel (production)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7161,21 +7921,24 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /tableau -->
 
 <!-- champs id=p123-c01 -->
-- **Création** 2004
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 433 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 220 sexies, 220 F, 223 O-1-g
-- **Mission et programme** Médias, livre et industries culturelles/ P334 Livre et industries culturelles
+- **Création** : 2004
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 433 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 220 sexies, 220 F, 223 O-1-g
+- **Mission et programme** : Médias, livre et industries culturelles/ P334 Livre et industries culturelles
 <!-- /champs -->
 
 #### 320131 – Réduction d’impôt pour souscription au capital des sociétés de presse
 
-<!-- tableau id=p123-t331 pages=123 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p123-t331 pages=123 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur de la presse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7184,21 +7947,24 @@ Finalité : Aider le secteur de la presse
 <!-- /tableau -->
 
 <!-- champs id=p123-c02 -->
-- **Création** 2020
-- **Modification** 2025
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 220 undecies, 46 quater-0 YZD de l’Annexe III
-- **Mission et programme** Médias, livre et industries culturelles/ P180 Presse et médias
+- **Création** : 2020
+- **Modification** : 2025
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 220 undecies, 46 quater-0 YZD de l’Annexe III
+- **Mission et programme** : Médias, livre et industries culturelles/ P180 Presse et médias
 <!-- /champs -->
 
 #### 320135 – Crédit d’impôt pour les entreprises de création de jeux vidéo
 
-<!-- tableau id=p123-t518 pages=123 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p123-t518 pages=123 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur audiovisuel
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7207,16 +7973,16 @@ Finalité : Aider le secteur audiovisuel
 <!-- /tableau -->
 
 <!-- champs id=p123-c03 -->
-- **Création** 2007
-- **Modification** 2025
-- **Fin du fait générateur** 2031
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** 113 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 220 terdecies, 220 X, 223 O-1-w
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2007
+- **Modification** : 2025
+- **Fin du fait générateur** : 2031
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : 113 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 220 terdecies, 220 X, 223 O-1-w
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 124 -->
@@ -7224,7 +7990,10 @@ Finalité : Aider le secteur audiovisuel
 
 #### 320136 – Crédit d’impôt à raison des investissements effectués dans le secteur du logement social dans les départements d’outre-mer
 
-<!-- tableau id=p124-t155 pages=124 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p124-t155 pages=124 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains départements, territoires et collectivités d’Outre-mer
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7233,21 +8002,24 @@ Finalité : Aider certains départements, territoires et collectivités d’Outr
 <!-- /tableau -->
 
 <!-- champs id=p124-c01 -->
-- **Création** 2013
-- **Modification** 2024
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 61 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 244 quater X, 220 Z quinquies et 223 O
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2013
+- **Modification** : 2024
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 61 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 244 quater X, 220 Z quinquies et 223 O
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 #### 320138 – Déduction de la part des excédents mis en réserves impartageables par les sociétés coopératives d’intérêt collectif
 
-<!-- tableau id=p124-t353 pages=124 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p124-t353 pages=124 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser le renforcement des fonds propres des sociétés coopératives d’intérêt collectif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7256,21 +8028,24 @@ Finalité : Favoriser le renforcement des fonds propres des sociétés coopérat
 <!-- /tableau -->
 
 <!-- champs id=p124-c02 -->
-- **Création** 2007
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 64 Entreprises
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 209-VIII
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2007
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 64 Entreprises
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 209-VIII
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 #### 320140 – Crédit d’impôt pour dépenses de production exécutive d’œuvres cinématographiques et audiovisuelles étrangères
 
-<!-- tableau id=p124-t551 pages=124 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p124-t551 pages=124 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur audiovisuel (production)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7279,16 +8054,16 @@ Finalité : Aider le secteur audiovisuel (production)
 <!-- /tableau -->
 
 <!-- champs id=p124-c03 -->
-- **Création** 2008
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 75 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 220 quaterdecies, 220 Z bis, 223 O-1-z
-- **Mission et programme** Médias, livre et industries culturelles/ P334 Livre et industries culturelles
+- **Création** : 2008
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 75 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 220 quaterdecies, 220 Z bis, 223 O-1-z
+- **Mission et programme** : Médias, livre et industries culturelles/ P334 Livre et industries culturelles
 <!-- /champs -->
 
 <!-- p. 125 -->
@@ -7296,7 +8071,10 @@ Finalité : Aider le secteur audiovisuel (production)
 
 #### 320141 – Imposition au taux réduit de 19 % des plus-values de cession de locaux professionnels ou de terrains à bâtir, situés dans les zones les plus tendues, au profit d’une personne morale, sous réserve que le cessionnaire s’engage à transformer ces immeubles en locaux dont la surface d’habitation représente au moins 75 % ou à y construire de tels locaux dans un délai de 4 ans, ou un délai de 6 ans s’agissant des programmes immobiliers les plus importants. Une prolongation de ce délai, n’excédant pas une année et renouvelable une fois, peut être accordée sur demande de l’acquéreur
 
-<!-- tableau id=p125-t199 pages=125 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p125-t199 pages=125 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développement et amélioration de l’offre de logement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7305,21 +8083,24 @@ Finalité : Développement et amélioration de l’offre de logement
 <!-- /tableau -->
 
 <!-- champs id=p125-c01 -->
-- **Création** 2011
-- **Modification** 2024
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** 26 Entreprises
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux normal de l’impôt sur les sociétés
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 210 F
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2011
+- **Modification** : 2024
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : 26 Entreprises
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux normal de l’impôt sur les sociétés
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 210 F
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 #### 320142 – Crédit d’impôt pour dépenses de production de spectacles vivants
 
-<!-- tableau id=p125-t386 pages=125 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p125-t386 pages=125 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique (spectacles)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7328,21 +8109,24 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /tableau -->
 
 <!-- champs id=p125-c02 -->
-- **Création** 2015
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 661 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 220 quindecies, 220 S, 223 O-1-s
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 2015
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 661 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 220 quindecies, 220 S, 223 O-1-s
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 #### 320143 – Réduction d’impôt pour mise à disposition d’une flotte de vélos
 
-<!-- tableau id=p125-t573 pages=125 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p125-t573 pages=125 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Encourager la mobilité durable
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7351,16 +8135,16 @@ Finalité : Encourager la mobilité durable
 <!-- /tableau -->
 
 <!-- champs id=p125-c03 -->
-- **Création** 2015
-- **Modification** 2024
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 999 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 220 undecies A
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2015
+- **Modification** : 2024
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 999 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 220 undecies A
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 <!-- p. 126 -->
@@ -7368,7 +8152,10 @@ Finalité : Encourager la mobilité durable
 
 #### 320145 – Crédit d’impôt en faveur des représentations théâtrales d’œuvres dramatiques ou de cirques
 
-<!-- tableau id=p126-t144 pages=126 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p126-t144 pages=126 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du théâtre (œuvres dramatiques)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7377,21 +8164,24 @@ Finalité : Aider le secteur du théâtre (œuvres dramatiques)
 <!-- /tableau -->
 
 <!-- champs id=p126-c01 -->
-- **Création** 2020
-- **Modification** 2024
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 99 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 220 sexdecies, 220 T, 223 O-1-v
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 2020
+- **Modification** : 2024
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 99 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 220 sexdecies, 220 T, 223 O-1-v
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 #### 320146 – Réduction d’impôt sur les sociétés à raison des investissements productifs neufs et des investissements dans le secteur du logement intermédiaire et social réalisés dans les collectivités d’outre-mer et en Nouvelle-Calédonie
 
-<!-- tableau id=p126-t342 pages=126 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p126-t342 pages=126 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le développement économique des collectivités d’Outre-mer et de la Nouvelle-Calédonie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7400,21 +8190,24 @@ Finalité : Aider le développement économique des collectivités d’Outre-mer
 <!-- /tableau -->
 
 <!-- champs id=p126-c02 -->
-- **Création** 2020
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 69 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 244 quater Y, 220 Z sexies, 223 O
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2020
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 69 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 244 quater Y, 220 Z sexies, 223 O
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 #### 320147 – Créance d’impôt sur les sociétés en faveur du logement locatif intermédiaire
 
-<!-- tableau id=p126-t528 pages=126 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p126-t528 pages=126 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la production de logements locatifs intermédiaires dans les zones tendues par les investisseurs institutionnels
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7423,16 +8216,16 @@ Finalité : Favoriser la production de logements locatifs intermédiaires dans l
 <!-- /tableau -->
 
 <!-- champs id=p126-c03 -->
-- **Création** 2021
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 11 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de créance
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 220 Z septies
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2021
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 11 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de créance
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 220 Z septies
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 127 -->
@@ -7440,7 +8233,10 @@ Finalité : Favoriser la production de logements locatifs intermédiaires dans l
 
 #### 320148 – Crédit d’impôt pour dépenses d’édition d’œuvres musicales
 
-<!-- tableau id=p127-t144 pages=127 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p127-t144 pages=127 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir les investissements dans le secteur de l’édition musicale
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7449,21 +8245,24 @@ Finalité : Soutenir les investissements dans le secteur de l’édition musical
 <!-- /tableau -->
 
 <!-- champs id=p127-c01 -->
-- **Création** 2021
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 44 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence du crédit d’impôt
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 220 septdecies et 220 Q bis d
-- **Mission et programme** Médias, livre et industries culturelles/ P334 Livre et industries culturelles
+- **Création** : 2021
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 44 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence du crédit d’impôt
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 220 septdecies et 220 Q bis d
+- **Mission et programme** : Médias, livre et industries culturelles/ P334 Livre et industries culturelles
 <!-- /champs -->
 
 #### 320149 – Crédit d’impôt au titre des dépenses d’achat de carburants d’aviation durables
 
-<!-- tableau id=p127-t331 pages=127 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p127-t331 pages=127 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Encourager l’achat en France de carburants d’aviation durables pour certains vols commerciaux internationaux
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7472,16 +8271,16 @@ Finalité : Encourager l’achat en France de carburants d’aviation durables p
 <!-- /tableau -->
 
 <!-- champs id=p127-c02 -->
-- **Création** 2025
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 220 decies et 223 O
-- **Mission et programme** Contrôle et exploitation aériens/ P614 Transports aériens, surveillance et certification
+- **Création** : 2025
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 220 decies et 223 O
+- **Mission et programme** : Contrôle et exploitation aériens/ P614 Transports aériens, surveillance et certification
 <!-- /champs -->
 
 <!-- p. 128 -->
@@ -7493,7 +8292,10 @@ Finalité : Encourager l’achat en France de carburants d’aviation durables p
 
 #### 430101 – Exonération des retenues à la source prévues aux c et b du I de l’article 182 B du CGI et à l’article 119 bis du CGI à raison des bénéfices réalisés en France et des revenus de source française perçus par des organismes chargés de l’organisation en France d’une compétition sportive internationale et de leurs filiales, directement liés à l’organisation de la compétition sportive internationale
 
-<!-- tableau id=p128-t320 pages=128 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p128-t320 pages=128 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir le secteur sportif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7502,16 +8304,16 @@ Finalité : Soutenir le secteur sportif
 <!-- /tableau -->
 
 <!-- champs id=p128-c01 -->
-- **Création** 2014
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 1655 septies
-- **Mission et programme** Sport, jeunesse et vie associative/ P219 Sport
+- **Création** : 2014
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 1655 septies
+- **Mission et programme** : Sport, jeunesse et vie associative/ P219 Sport
 <!-- /champs -->
 
 ### Impôt sur la fortune immobilière
@@ -7520,7 +8322,10 @@ Finalité : Soutenir le secteur sportif
 
 ##### 440101 – Exonération des immeubles affectés à l’activité professionnelle principale du redevable ou à l’activité opérationnelle de l’entreprise dans laquelle le redevable exerce son activité professionnelle principale
 
-<!-- tableau id=p128-t593 pages=128 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p128-t593 pages=128 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les dirigeants d’entreprise
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7529,16 +8334,16 @@ Finalité : Aider les dirigeants d’entreprise
 <!-- /tableau -->
 
 <!-- champs id=p128-c02 -->
-- **Création** 2017
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 975
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2017
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 975
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 129 -->
@@ -7546,7 +8351,10 @@ Finalité : Aider les dirigeants d’entreprise
 
 ##### 440102 – Exonération partielle des bois et forêts, des parts de groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
-<!-- tableau id=p129-t155 pages=129 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p129-t155 pages=129 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur sylvicole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7555,21 +8363,24 @@ Finalité : Aider le secteur sylvicole
 <!-- /tableau -->
 
 <!-- champs id=p129-c01 -->
-- **Création** 2017
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 26 719 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 976
-- **Mission et programme** Écologie, développement et mobilité durables/ P386 Forêt
+- **Création** : 2017
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 26 719 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 976
+- **Mission et programme** : Écologie, développement et mobilité durables/ P386 Forêt
 <!-- /champs -->
 
 ##### 440103 – Limitation de l’imposition à l’IFI à raison des seuls biens situés en France des personnes qui n’ont pas été fiscalement domiciliées en France au cours des cinq années civiles précédant celle au cours de laquelle elles ont élu domicile en France
 
-<!-- tableau id=p129-t364 pages=129 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p129-t364 pages=129 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Renforcer l’attractivité du territoire
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7578,21 +8389,24 @@ Finalité : Renforcer l’attractivité du territoire
 <!-- /tableau -->
 
 <!-- champs id=p129-c02 -->
-- **Création** 2017
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 964
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2017
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 964
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 440104 – Exonération en faveur des petits porteurs détenant moins de 5 % du capital ou des droits de vote d’une société d’investissements immobiliers cotée (SIIC)
 
-<!-- tableau id=p129-t562 pages=129 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p129-t562 pages=129 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital des entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7601,16 +8415,16 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 <!-- /tableau -->
 
 <!-- champs id=p129-c03 -->
-- **Création** 2017
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 972 ter
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2017
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 972 ter
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 130 -->
@@ -7620,7 +8434,10 @@ Finalité : Orienter l’épargne vers le capital des entreprises
 
 ##### 440201 – Réduction d’impôt au titre de certains dons
 
-<!-- tableau id=p130-t160 pages=130 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p130-t160 pages=130 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les organismes sans but lucratif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7629,16 +8446,16 @@ Finalité : Aider les organismes sans but lucratif
 <!-- /tableau -->
 
 <!-- champs id=p130-c01 -->
-- **Création** 2017
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 36 641 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction d’impôt
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 978
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 2017
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 36 641 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction d’impôt
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 978
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 <!-- p. 131 -->
@@ -7650,7 +8467,10 @@ Finalité : Aider les organismes sans but lucratif
 
 #### 500101 – Exonération de droits d’enregistrement et de timbre des sociétés coopératives agricoles de céréales, d’insémination artificielle et d’utilisation de matériel agricole
 
-<!-- tableau id=p131-t270 pages=131 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p131-t270 pages=131 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les coopératives du secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7659,21 +8479,24 @@ Finalité : Aider les coopératives du secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p131-c01 -->
-- **Création** 1936
-- **Modification** 1982
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 1030, 1031
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1936
+- **Modification** : 1982
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 1030, 1031
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 #### 500102 – Réduction de 50 % des tarifs des droits d’enregistrement et de timbre en Guyane
 
-<!-- tableau id=p131-t457 pages=131 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p131-t457 pages=131 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7682,16 +8505,16 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p131-c02 -->
-- **Création** 1998
-- **Modification** 1999
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1043 A
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 1998
+- **Modification** : 1999
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1043 A
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 <!-- p. 132 -->
@@ -7701,7 +8524,10 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 
 #### 510101 – Exonération des mutations à titre gratuit ou onéreux portant sur des œuvres d’art, livres, objets de collection ou documents de haute valeur artistique ou historique et agréés, dont le nouveau propriétaire fait don à l’État
 
-<!-- tableau id=p132-t176 pages=132 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p132-t176 pages=132 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7710,16 +8536,16 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 <!-- /tableau -->
 
 <!-- champs id=p132-c01 -->
-- **Création** 1968
-- **Modification** 1968
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 0 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1131
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 1968
+- **Modification** : 1968
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 0 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1131
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 ### Mutations à titre gratuit
@@ -7728,7 +8554,10 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 
 ##### 520104 – Exonération des mutations en faveur de certaines collectivités locales, de certains organismes, établissements publics ou d’utilité publique, ou de personnes morales ou d’organismes étrangers situés dans un État membre de l’Union européenne ou partie à l’Espace économique européen dont les objectifs et caractéristiques sont similaires
 
-<!-- tableau id=p132-t471 pages=132 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p132-t471 pages=132 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains organismes publics et collectivités locales
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7737,16 +8566,16 @@ Finalité : Aider certains organismes publics et collectivités locales
 <!-- /tableau -->
 
 <!-- champs id=p132-c02 -->
-- **Création** 1923
-- **Modification** 2021
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 794, 795-2°, 4°, 5°, 11° et 14°, 795-0 A
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 1923
+- **Modification** : 2021
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 794, 795-2°, 4°, 5°, 11° et 14°, 795-0 A
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 <!-- p. 133 -->
@@ -7754,7 +8583,10 @@ Finalité : Aider certains organismes publics et collectivités locales
 
 ##### 520105 – Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature
 
-<!-- tableau id=p133-t155 pages=133 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p133-t155 pages=133 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7763,21 +8595,24 @@ Finalité : Aider les propriétaires à protéger le patrimoine culturel privé
 <!-- /tableau -->
 
 <!-- champs id=p133-c01 -->
-- **Création** 1988
-- **Modification** 1994
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 12 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 795 A
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 1988
+- **Modification** : 1994
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 12 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 795 A
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 ##### 520107 – Exonération sous certaines conditions et dans certaines limites des immeubles neufs acquis entre le 1er juin 1993 et le 31 décembre 1994 ou entre le 1er août et le 31 décembre 1995, et des immeubles anciens acquis entre le 1er août 1995 et le 31 décembre 1996
 
-<!-- tableau id=p133-t364 pages=133 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p133-t364 pages=133 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7786,21 +8621,24 @@ Finalité : Aider le secteur immobilier
 <!-- /tableau -->
 
 <!-- champs id=p133-c02 -->
-- **Création** 1993
-- **Modification** 2000
-- **Fin du fait générateur** 1996
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 793-2-4° à 6°, 793 ter
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1993
+- **Modification** : 2000
+- **Fin du fait générateur** : 1996
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 793-2-4° à 6°, 793 ter
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 520108 – Exonération de droits de mutation pour les successions des victimes d’opérations militaires ou d’actes de terrorisme
 
-<!-- tableau id=p133-t562 pages=133 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p133-t562 pages=133 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider la famille des victimes d’opérations militaires ou d’actes de terrorisme
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7809,16 +8647,16 @@ Finalité : Aider la famille des victimes d’opérations militaires ou d’acte
 <!-- /tableau -->
 
 <!-- champs id=p133-c03 -->
-- **Création** 1939
-- **Modification** 2020
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 796-I-1° à 7°
-- **Mission et programme** Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
+- **Création** : 1939
+- **Modification** : 2020
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 796-I-1° à 7°
+- **Mission et programme** : Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 <!-- /champs -->
 
 <!-- p. 134 -->
@@ -7826,7 +8664,10 @@ Finalité : Aider la famille des victimes d’opérations militaires ou d’acte
 
 ##### 520109 – Exonération partielle de droits de mutation des bois et forêts, des sommes déposées sur un compte d’investissement forestier et d’assurance (CIFA), des parts d’intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
-<!-- tableau id=p134-t177 pages=134 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p134-t177 pages=134 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur sylvicole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7835,21 +8676,24 @@ Finalité : Aider le secteur sylvicole
 <!-- /tableau -->
 
 <!-- champs id=p134-c01 -->
-- **Création** 1959
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 793-1-3° et 4°, 793-2-2° et 3°, 793-3, 793 bis et 848 bis
-- **Mission et programme** Écologie, développement et mobilité durables/ P386 Forêt
+- **Création** : 1959
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 793-1-3° et 4°, 793-2-2° et 3°, 793-3, 793 bis et 848 bis
+- **Mission et programme** : Écologie, développement et mobilité durables/ P386 Forêt
 <!-- /champs -->
 
 ##### 520110 – Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d’entreprises exploitées sous la forme individuelle ou détenues sous forme sociale
 
-<!-- tableau id=p134-t375 pages=134 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p134-t375 pages=134 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser les reprises d’entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7858,21 +8702,24 @@ Finalité : Favoriser les reprises d’entreprises
 <!-- /tableau -->
 
 <!-- champs id=p134-c02 -->
-- **Création** 1999
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 787 B, 787 C
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1999
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 787 B, 787 C
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 520111 – Exonération des dons et legs consentis à des associations d’utilité publique de protection de l’environnement et de défense des animaux
 
-<!-- tableau id=p134-t573 pages=134 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p134-t573 pages=134 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les associations de protection de l’environnement ou des animaux
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7881,16 +8728,16 @@ Finalité : Aider les associations de protection de l’environnement ou des ani
 <!-- /tableau -->
 
 <!-- champs id=p134-c03 -->
-- **Création** 1923
-- **Modification** 2020
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 795-4°
-- **Mission et programme** Écologie, développement et mobilité durables/ P217 Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables
+- **Création** : 1923
+- **Modification** : 2020
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 795-4°
+- **Mission et programme** : Écologie, développement et mobilité durables/ P217 Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables
 <!-- /champs -->
 
 <!-- p. 135 -->
@@ -7898,7 +8745,10 @@ Finalité : Aider les associations de protection de l’environnement ou des ani
 
 ##### 520112 – Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse
 
-<!-- tableau id=p135-t155 pages=135 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p135-t155 pages=135 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Corse)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7907,21 +8757,24 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p135-c01 -->
-- **Création** 2002
-- **Modification** 2025
-- **Fin du fait générateur** 2037
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1135 bis
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2002
+- **Modification** : 2025
+- **Fin du fait générateur** : 2037
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1135 bis
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 520114 – Abattement sur la part nette de l’héritier à concurrence du montant des dons effectués au profit de fondations, de certaines associations, de certains organismes reconnus d’utilité publique, des organismes mentionnés à l’article 794 du C.G.I., de l’État et de ses établissements publics
 
-<!-- tableau id=p135-t364 pages=135 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p135-t364 pages=135 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les organismes d’utilité publique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7930,21 +8783,24 @@ Finalité : Aider les organismes d’utilité publique
 <!-- /tableau -->
 
 <!-- champs id=p135-c02 -->
-- **Création** 1973
-- **Modification** 2020
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 788-III
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 1973
+- **Modification** : 2020
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 788-III
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 ##### 520116 – Exonération de droits de mutation des successions des sapeurs-pompiers décédés en opération de secours et des personnes décédées dans l’exercice de missions de sécurité civile
 
-<!-- tableau id=p135-t562 pages=135 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p135-t562 pages=135 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les sapeurs-pompiers
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7953,16 +8809,16 @@ Finalité : Aider les sapeurs-pompiers
 <!-- /tableau -->
 
 <!-- champs id=p135-c03 -->
-- **Création** 2004
-- **Modification** 2021
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 796-I-8° et 11°
-- **Mission et programme** Sécurités/ P161 Sécurité civile
+- **Création** : 2004
+- **Modification** : 2021
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 796-I-8° et 11°
+- **Mission et programme** : Sécurités/ P161 Sécurité civile
 <!-- /champs -->
 
 <!-- p. 136 -->
@@ -7970,7 +8826,10 @@ Finalité : Aider les sapeurs-pompiers
 
 ##### 520118 – Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites Natura 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
-<!-- tableau id=p136-t177 pages=136 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p136-t177 pages=136 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la transmission des biens situés dans les espaces naturels protégés
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -7979,21 +8838,24 @@ Finalité : Favoriser la transmission des biens situés dans les espaces naturel
 <!-- /tableau -->
 
 <!-- champs id=p136-c01 -->
-- **Création** 2005
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 793-2-7°
-- **Mission et programme** Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
+- **Création** : 2005
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 793-2-7°
+- **Mission et programme** : Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
 <!-- /champs -->
 
 ##### 520121 – Exonération au bénéfice du donataire des dons ouvrant droit, pour le donateur, à la réduction d’impôt sur la fortune immobilière
 
-<!-- tableau id=p136-t375 pages=136 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p136-t375 pages=136 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les organismes d’intérêt général
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8002,22 +8864,25 @@ Finalité : Aider les organismes d’intérêt général
 <!-- /tableau -->
 
 <!-- champs id=p136-c02 -->
-- **Création** 2007
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code général des impôts 757 C
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 2007
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code général des impôts 757 C
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 ##### 520122 – Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l’accomplissement de leur mission
 
-<!-- tableau id=p136-t586 pages=136 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p136-t586 pages=136 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les familles des policiers, gendarmes et agents des douanes décédés
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8026,16 +8891,16 @@ Finalité : Aider les familles des policiers, gendarmes et agents des douanes d�
 <!-- /tableau -->
 
 <!-- champs id=p136-c03 -->
-- **Création** 2009
-- **Modification** 2015
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 12 Ménages
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 796-I-9° et 10°
-- **Mission et programme** Sécurités/ P176 Police nationale
+- **Création** : 2009
+- **Modification** : 2015
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 12 Ménages
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 796-I-9° et 10°
+- **Mission et programme** : Sécurités/ P176 Police nationale
 <!-- /champs -->
 
 <!-- p. 137 -->
@@ -8043,7 +8908,10 @@ Finalité : Aider les familles des policiers, gendarmes et agents des douanes d�
 
 ##### 520123 – Exonération de droits de succession sur les immeubles non bâtis ou les droits portant sur ces immeubles, de faible valeur et indivis au sein d’une parcelle cadastrale, pour lesquels le droit de propriété du défunt n’a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
-<!-- tableau id=p137-t166 pages=137 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p137-t166 pages=137 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la transmission de biens nécessitant la reconstitution du titre de propriété
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8052,21 +8920,24 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /tableau -->
 
 <!-- champs id=p137-c01 -->
-- **Création** 2013
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 797
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2013
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 797
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 520126 – Exonération partielle de droits de mutation à titre gratuit des immeubles et droits immobiliers, à concurrence de 50 % de leur valeur, à raison de la première transmission à titre gratuit postérieure à la reconstitution des titres de propriété y afférents et régulièrement constatés entre le 1er octobre 2014 et le 31 décembre 2037
 
-<!-- tableau id=p137-t375 pages=137 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p137-t375 pages=137 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la transmission de biens nécessitant la reconstitution du titre de propriété
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8075,21 +8946,24 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /tableau -->
 
 <!-- champs id=p137-c02 -->
-- **Création** 2014
-- **Modification** 2025
-- **Fin du fait générateur** 2037
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 793-2-8°
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2014
+- **Modification** : 2025
+- **Fin du fait générateur** : 2037
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 793-2-8°
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 520127 – Exonération de droits de mutation des dons en numéraires reçus par les victimes d’actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches
 
-<!-- tableau id=p137-t584 pages=137 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p137-t584 pages=137 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes victimes d’actes terroristes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8098,16 +8972,16 @@ Finalité : Aider les personnes victimes d’actes terroristes
 <!-- /tableau -->
 
 <!-- champs id=p137-c03 -->
-- **Création** 2015
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 796 bis
-- **Mission et programme** Justice/ P101 Accès au droit et à la justice
+- **Création** : 2015
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 796 bis
+- **Mission et programme** : Justice/ P101 Accès au droit et à la justice
 <!-- /champs -->
 
 <!-- p. 138 -->
@@ -8115,7 +8989,10 @@ Finalité : Aider les personnes victimes d’actes terroristes
 
 ##### 520128 – Exonération temporaire de certaines mutations portant sur les immeubles et les droits immobiliers situés à Mayotte réalisées entre le 1er janvier 2018 et le 31 décembre 2028
 
-<!-- tableau id=p138-t155 pages=138 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p138-t155 pages=138 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8124,21 +9001,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p138-c01 -->
-- **Création** 2017
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 1135 ter
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2017
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 1135 ter
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 520129 – Exonération temporaire de droits de mutation à titre gratuit (DMTG) dans la limite de 300 000 € des dons de sommes d’argent consentis dans le cadre familial entre le 15 février 2025 et le 31 décembre 2026 sous condition d’affectation des sommes reçues par le bénéficiaire à l’acquisition d’un logement neuf ou à des travaux et dépenses de rénovation énergétique
 
-<!-- tableau id=p138-t375 pages=138 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p138-t375 pages=138 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’acquisition et la rénovation de logements
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8147,21 +9027,24 @@ Finalité : Favoriser l’acquisition et la rénovation de logements
 <!-- /tableau -->
 
 <!-- champs id=p138-c02 -->
-- **Création** 2025
-- **Modification**
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 790 A bis
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2025
+- **Modification** :
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 790 A bis
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 520130 – Exonération de droits de mutation par décès de la transmission résultant des restitutions aux ayants-droit du défunt des biens qui lui ont été spoliés dans le contexte des persécutions antisémites perpétrées entre le 30 janvier 1933 et le 8 mai 1945
 
-<!-- tableau id=p138-t584 pages=138 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p138-t584 pages=138 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Accompagner la restitution aux ayants-droit du défunt des biens spoliés à celui-ci
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8170,16 +9053,16 @@ Finalité : Accompagner la restitution aux ayants-droit du défunt des biens spo
 <!-- /tableau -->
 
 <!-- champs id=p138-c03 -->
-- **Création** 2024
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 796-0 quinquies
-- **Mission et programme** Monde combattant, mémoire et liens avec la Nation/ P158 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
+- **Création** : 2024
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 796-0 quinquies
+- **Mission et programme** : Monde combattant, mémoire et liens avec la Nation/ P158 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 <!-- /champs -->
 
 <!-- p. 139 -->
@@ -8189,7 +9072,10 @@ Finalité : Accompagner la restitution aux ayants-droit du défunt des biens spo
 
 ##### 520201 – Abattement effectué sur l’actif taxable aux droits de mutation revenant à tout héritier, légataire ou donataire handicapé physique ou mental
 
-<!-- tableau id=p139-t171 pages=139 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p139-t171 pages=139 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes handicapées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8198,21 +9084,24 @@ Finalité : Aider les personnes handicapées
 <!-- /tableau -->
 
 <!-- champs id=p139-c01 -->
-- **Création** 1968
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 779-II
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1968
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 779-II
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 520209 – Abattement de 500 000 € sur la valeur du fonds ou de la clientèle d’une entreprise individuelle ou de parts ou actions de société pour la liquidation des droits de mutation à titre gratuit en cas de donations aux salariés
 
-<!-- tableau id=p139-t369 pages=139 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p139-t369 pages=139 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la transmission d’entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8221,23 +9110,26 @@ Finalité : Favoriser la transmission d’entreprises
 <!-- /tableau -->
 
 <!-- champs id=p139-c02 -->
-- **Création** 2003
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 790 A
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2003
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 790 A
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 #### Réductions de droits
 
 ##### 520302 – Réduction de droits en raison de la qualité du donataire ou de l’héritier (mutilé, etc.)
 
-<!-- tableau id=p139-t576 pages=139 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p139-t576 pages=139 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les anciens combattants
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8246,16 +9138,16 @@ Finalité : Aider les anciens combattants
 <!-- /tableau -->
 
 <!-- champs id=p139-c03 -->
-- **Création** 1949
-- **Modification** 2000
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 777 (2e al.), 778, 782
-- **Mission et programme** Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
+- **Création** : 1949
+- **Modification** : 2000
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 777 (2e al.), 778, 782
+- **Mission et programme** : Monde combattant, mémoire et liens avec la Nation/ P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 <!-- /champs -->
 
 <!-- p. 140 -->
@@ -8265,7 +9157,10 @@ Finalité : Aider les anciens combattants
 
 ##### 520401 – Déduction de l’actif successoral des rentes ou indemnités versées ou dues en réparation de dommages corporels liés à un accident ou une maladie
 
-<!-- tableau id=p140-t171 pages=140 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p140-t171 pages=140 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes victimes d’accidents et de maladies
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8274,21 +9169,24 @@ Finalité : Aider les personnes victimes d’accidents et de maladies
 <!-- /tableau -->
 
 <!-- champs id=p140-c01 -->
-- **Création** 1992
-- **Modification** 2006
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 775 bis
-- **Mission et programme** Santé/ P183 Protection maladie
+- **Création** : 1992
+- **Modification** : 2006
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 775 bis
+- **Mission et programme** : Santé/ P183 Protection maladie
 <!-- /champs -->
 
 ##### 520402 – Déduction de l’actif successoral des frais de reconstitution de titres de propriété d’immeubles ou de droits immobiliers pour lesquels le droit de propriété du défunt n’a pas été constaté avant son décès, sous condition de reconstitution des titres de propriété
 
-<!-- tableau id=p140-t380 pages=140 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p140-t380 pages=140 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la transmission de biens nécessitant la reconstitution du titre de propriété
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8297,21 +9195,24 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /tableau -->
 
 <!-- champs id=p140-c02 -->
-- **Création** 2013
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 775 sexies
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2013
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 775 sexies
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 520403 – Déduction de la valeur déclarée d’immeubles ou de droits immobiliers transmis par donation, des frais de reconstitution des titres de propriété y afférents engagés dans les vingt-quatre mois précédant la donation et mis à la charge du donateur par le notaire, sous condition de reconstitution des titres de propriété.
 
-<!-- tableau id=p140-t589 pages=140 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p140-t589 pages=140 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la transmission de biens nécessitant la reconstitution du titre de propriété
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8320,16 +9221,16 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 <!-- /tableau -->
 
 <!-- champs id=p140-c03 -->
-- **Création** 2014
-- **Modification** 2014
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 776 quater
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2014
+- **Modification** : 2014
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 776 quater
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 141 -->
@@ -8341,7 +9242,10 @@ Finalité : Favoriser la transmission de biens nécessitant la reconstitution du
 
 ##### 530101 – Application d’un droit fixe de 125 € pour les transferts de biens de toute nature opérés entre organismes HLM, sociétés de crédit immobilier ou leurs unions, sociétés d’économie mixte exerçant une activité de construction ou de gestion dans le secteur du logement social au sens de l’article L. 411-1 du code de la construction et de l’habitation et organismes bénéficiant de l’agrément maîtrise d’ouvrage (article L. 365-2 du code de la construction et de l’habitation)
 
-<!-- tableau id=p141-t225 pages=141 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p141-t225 pages=141 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8350,21 +9254,24 @@ Finalité : Aider le secteur immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p141-c01 -->
-- **Création** 1963
-- **Modification** 2014
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taxe de publicité foncière
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 1051-1°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1963
+- **Modification** : 2014
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taxe de publicité foncière
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 1051-1°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 530102 – Application d’un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d’intérêt public au profit d’un établissement reconnu d’utilité publique effectuée dans un but d’intérêt général ou de bonne administration
 
-<!-- tableau id=p141-t434 pages=141 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p141-t434 pages=141 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser les dons aux organismes d’intérêt général
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8373,23 +9280,26 @@ Finalité : Favoriser les dons aux organismes d’intérêt général
 <!-- /tableau -->
 
 <!-- champs id=p141-c02 -->
-- **Création** 1969
-- **Modification** 1996
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 1020 et 1039
-- **Mission et programme** Économie/ P305 Stratégies économiques
+- **Création** : 1969
+- **Modification** : 1996
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 1020 et 1039
+- **Mission et programme** : Économie/ P305 Stratégies économiques
 <!-- /champs -->
 
 #### Mutations de biens meubles
 
 ##### 530202 – Exonération des acquisitions d’actions de sociétés d’économie mixte et de fonds de commerce par les collectivités locales ou certains établissements publics
 
-<!-- tableau id=p141-t653 pages=141 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p141-t653 pages=141 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Inciter les collectivités locales à participer au financement de l’aménagement des territoires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8398,16 +9308,16 @@ Finalité : Inciter les collectivités locales à participer au financement de l
 <!-- /tableau -->
 
 <!-- champs id=p141-c03 -->
-- **Création** 1982
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 165 Entreprises
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Droit d’enregistrement de 0,1 % ou de 5 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1042
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1982
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 165 Entreprises
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Droit d’enregistrement de 0,1 % ou de 5 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1042
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 142 -->
@@ -8415,7 +9325,10 @@ Finalité : Inciter les collectivités locales à participer au financement de l
 
 ##### 530203 – Exonération des cessions de parts de fonds communs de placement à risques, de certains fonds professionnels spécialisés, de fonds professionnels de capital investissement et de sociétés de libre partenariat
 
-<!-- tableau id=p142-t168 pages=142 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p142-t168 pages=142 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Orienter l’épargne vers le capital-risque
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8424,21 +9337,24 @@ Finalité : Orienter l’épargne vers le capital-risque
 <!-- /tableau -->
 
 <!-- champs id=p142-c01 -->
-- **Création** 1983
-- **Modification** 1983
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Droit d’enregistrement de 0,1 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 730 quater
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1983
+- **Modification** : 1983
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Droit d’enregistrement de 0,1 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 730 quater
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 530206 – Exonération du droit budgétaire de 2 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d’aménagement du territoire
 
-<!-- tableau id=p142-t366 pages=142 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p142-t366 pages=142 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8447,21 +9363,24 @@ Finalité : Aider certains espaces géographiques
 <!-- /tableau -->
 
 <!-- champs id=p142-c02 -->
-- **Création** 1995
-- **Modification** 2008
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 3 581 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Droit budgétaire de 2 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 722 bis
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 1995
+- **Modification** : 2008
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 3 581 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Droit budgétaire de 2 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 722 bis
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 530207 – Application du droit d’enregistrement de 0,1 % pour les actes constatant les cessions d’actions de sociétés d’économie mixte exerçant une activité de construction ou de gestion de logements sociaux, d’organismes d’HLM ou de certaines sociétés foncières solidaires
 
-<!-- tableau id=p142-t575 pages=142 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p142-t575 pages=142 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8470,16 +9389,16 @@ Finalité : Aider le secteur immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p142-c03 -->
-- **Création** 1948
-- **Modification** 2021
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 24 Entreprises
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Droit de 5 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 726-I-2°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1948
+- **Modification** : 2021
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 24 Entreprises
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Droit de 5 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 726-I-2°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 143 -->
@@ -8487,7 +9406,10 @@ Finalité : Aider le secteur immobilier social
 
 ##### 530208 – Exonération des acquisitions et des cessions réalisées par les SAFER.
 
-<!-- tableau id=p143-t144 pages=143 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p143-t144 pages=143 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8496,21 +9418,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p143-c01 -->
-- **Création** 1998
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 15 000 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 1028 bis et 1028 ter
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1998
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 15 000 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 1028 bis et 1028 ter
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 530212 – Application d’un abattement de 500 000 € sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d’une entreprise individuelle ou de parts ou actions de société
 
-<!-- tableau id=p143-t353 pages=143 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p143-t353 pages=143 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la transmission d’entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8519,21 +9444,24 @@ Finalité : Favoriser la transmission d’entreprises
 <!-- /tableau -->
 
 <!-- champs id=p143-c02 -->
-- **Création** 2008
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 582 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 732 ter
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2008
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 582 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 732 ter
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 530213 – Exonération des cessions de droits sociaux résultant des opérations de pension portant sur des titres financiers
 
-<!-- tableau id=p143-t540 pages=143 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p143-t540 pages=143 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les formes particulières de transmission de titres financiers
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8542,16 +9470,16 @@ Finalité : Aider les formes particulières de transmission de titres financiers
 <!-- /tableau -->
 
 <!-- champs id=p143-c03 -->
-- **Création** 1994
-- **Modification** 2009
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Droit commun des cessions de droits sociaux
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 726-II
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1994
+- **Modification** : 2009
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Droit commun des cessions de droits sociaux
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 726-II
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 144 -->
@@ -8559,7 +9487,10 @@ Finalité : Aider les formes particulières de transmission de titres financiers
 
 ##### 530214 – Exonération des acquisitions de droits sociaux réalisées dans le cadre du rachat de ses propres titres par une société destinés à être cédés aux adhérents d’un plan d’épargne entreprise
 
-<!-- tableau id=p144-t155 pages=144 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p144-t155 pages=144 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir le développement des plans d’épargne entreprise
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8568,21 +9499,24 @@ Finalité : Soutenir le développement des plans d’épargne entreprise
 <!-- /tableau -->
 
 <!-- champs id=p144-c01 -->
-- **Création** 2012
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Application d’un droit proportionnel
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 726-II-a
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2012
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Application d’un droit proportionnel
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 726-II-a
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ##### 530215 – Exonération des acquisitions de droits sociaux de sociétés en difficulté ou entre sociétés d’un même groupe
 
-<!-- tableau id=p144-t342 pages=144 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p144-t342 pages=144 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir les entreprises en favorisant les reprises d’entreprises en difficulté et les restructurations au sein d’un même groupe
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8591,21 +9525,24 @@ Finalité : Soutenir les entreprises en favorisant les reprises d’entreprises 
 <!-- /tableau -->
 
 <!-- champs id=p144-c02 -->
-- **Création** 2012
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Droit commun des cessions de droits sociaux
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 726-II-b et c
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2012
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Droit commun des cessions de droits sociaux
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 726-II-b et c
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 530216 – Régimes spéciaux bénéficiant aux groupements et sociétés à objet agricole
 
-<!-- tableau id=p144-t528 pages=144 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p144-t528 pages=144 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8614,16 +9551,16 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p144-c03 -->
-- **Création** 1979
-- **Modification** 2020
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Droit proportionnel applicable aux cessions de droits sociaux
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 730 bis, 730 ter
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1979
+- **Modification** : 2020
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Droit proportionnel applicable aux cessions de droits sociaux
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 730 bis, 730 ter
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 145 -->
@@ -8631,7 +9568,10 @@ Finalité : Aider le secteur agricole
 
 ##### 530217 – Exonération des cessions de fonds agricoles
 
-<!-- tableau id=p145-t144 pages=145 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p145-t144 pages=145 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8640,21 +9580,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p145-c01 -->
-- **Création** 1979
-- **Modification** 2020
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Droit commun applicable aux cessions de fonds de commerce ou de clientèle
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 732
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1979
+- **Modification** : 2020
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Droit commun applicable aux cessions de fonds de commerce ou de clientèle
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 732
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 530218 – Exonération des cessions de parts ou d’actions des organismes de placement collectif immobilier et des organismes professionnels de placement collectif immobilier
 
-<!-- tableau id=p145-t342 pages=145 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p145-t342 pages=145 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’activité de financement de certains organismes de placement collectif immobilier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8663,23 +9606,26 @@ Finalité : Favoriser l’activité de financement de certains organismes de pla
 <!-- /tableau -->
 
 <!-- champs id=p145-c02 -->
-- **Création** 2005
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Régime de droit commun applicable aux cessions de droits sociaux
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 730 quinquies
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2005
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Régime de droit commun applicable aux cessions de droits sociaux
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 730 quinquies
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ### Partages et opérations assimilées
 
 #### 550102 – Exonération du droit de 2,50 % sur les actes de partage des copropriétés
 
-<!-- tableau id=p145-t615 pages=145 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p145-t615 pages=145 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la réorganisation des copropriétés
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8688,16 +9634,16 @@ Finalité : Favoriser la réorganisation des copropriétés
 <!-- /tableau -->
 
 <!-- champs id=p145-c03 -->
-- **Création** 1996
-- **Modification** 2011
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 749 A
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1996
+- **Modification** : 2011
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 749 A
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 146 -->
@@ -8705,7 +9651,10 @@ Finalité : Favoriser la réorganisation des copropriétés
 
 #### 550104 – Exonération du droit de partage de 2,5 % pour les actes de partage de succession et les licitations de biens héréditaires survenus entre le 1er janvier 2017 et le 31 décembre 2037 à hauteur de la valeur des immeubles situés en Corse
 
-<!-- tableau id=p146-t166 pages=146 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p146-t166 pages=146 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Corse)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8714,21 +9663,24 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p146-c01 -->
-- **Création** 2017
-- **Modification** 2025
-- **Fin du fait générateur** 2037
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 750 bis B
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2017
+- **Modification** : 2025
+- **Fin du fait générateur** : 2037
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 750 bis B
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 #### 550105 – Exonération du droit de partage de 2,5 % à hauteur de la valeur des immeubles situés dans les collectivités régies par l’article 73 de la Constitution, dans les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon pour les partages de succession et les licitations de biens héréditaires établis entre le 1er janvier 2018 et le 31 décembre 2038
 
-<!-- tableau id=p146-t386 pages=146 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p146-t386 pages=146 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8737,21 +9689,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p146-c02 -->
-- **Création** 2017
-- **Modification** 2024
-- **Fin du fait générateur** 2038
-- **Fin d’incidence budgétaire** 2039
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 750 bis C
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2017
+- **Modification** : 2024
+- **Fin du fait générateur** : 2038
+- **Fin d’incidence budgétaire** : 2039
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 750 bis C
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 #### 550106 – Exonération des rachats de parts de fonds communs de placement et de parts de fonds de placement immobilier
 
-<!-- tableau id=p146-t584 pages=146 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p146-t584 pages=146 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’activité de financement de certains organismes de placement collectif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8760,16 +9715,16 @@ Finalité : Favoriser l’activité de financement de certains organismes de pla
 <!-- /tableau -->
 
 <!-- champs id=p146-c03 -->
-- **Création** 1979
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Régime de droit commun des partages (application d’un droit proportionnel)
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 749
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 1979
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Régime de droit commun des partages (application d’un droit proportionnel)
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 749
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 <!-- p. 147 -->
@@ -8781,7 +9736,10 @@ Finalité : Favoriser l’activité de financement de certains organismes de pla
 
 ##### 570202 – Gratuité de l’enregistrement applicable à certaines opérations concernant les sociétés transparentes et les sociétés civiles immobilières régies par l’article L. 443-6-2 et suivants du Code de la construction et de l’habitation
 
-<!-- tableau id=p147-t203 pages=147 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p147-t203 pages=147 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8790,23 +9748,26 @@ Finalité : Aider le secteur immobilier
 <!-- /tableau -->
 
 <!-- champs id=p147-c01 -->
-- **Création** 1963
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Droit de partage de 2,5 %
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 828-I-2° et 4°
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1963
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Droit de partage de 2,5 %
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 828-I-2° et 4°
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ### Prélèvement sur l’assurance vie
 
 #### 580102 – Suppression du prélèvement de 20 % sur les capitaux décès lorsque le bénéficiaire est exonéré de droit de mutation à titre gratuit
 
-<!-- tableau id=p147-t460 pages=147 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p147-t460 pages=147 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8815,16 +9776,16 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 <!-- /tableau -->
 
 <!-- champs id=p147-c02 -->
-- **Création** 2005
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Prélèvement prévu à l’article 990 I du code général des impôts
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 795, 990 I-I, 795-0 A, 796-0 bis, 796-0 ter
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 2005
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Prélèvement prévu à l’article 990 I du code général des impôts
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 795, 990 I-I, 795-0 A, 796-0 bis, 796-0 ter
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 <!-- p. 148 -->
@@ -8832,7 +9793,10 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 
 #### 580103 – Application d’un abattement d’assiette proportionnel de 20 % aux contrats d’assurance-vie en unités de compte dénommés « vie-génération » dont les actifs sont investis en partie dans le logement social ou intermédiaire, l’économie sociale et solidaire, le capital-risque ou dans des entreprises de taille intermédiaire
 
-<!-- tableau id=p148-t166 pages=148 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p148-t166 pages=148 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’investissement vers des actifs plus risqués et plus ciblés vers secteurs prioritaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8841,16 +9805,16 @@ Finalité : Favoriser l’investissement vers des actifs plus risqués et plus c
 <!-- /tableau -->
 
 <!-- champs id=p148-c01 -->
-- **Création** 2013
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 990 I - I bis
-- **Mission et programme** Engagements financiers de l’État/ P145 Épargne
+- **Création** : 2013
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 990 I - I bis
+- **Mission et programme** : Engagements financiers de l’État/ P145 Épargne
 <!-- /champs -->
 
 ### Taxe d’archéologie préventive
@@ -8859,7 +9823,10 @@ Finalité : Favoriser l’investissement vers des actifs plus risqués et plus c
 
 ##### 590101 – Exonérations de taxe d’archéologie préventive
 
-<!-- tableau id=p148-t414 pages=148 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p148-t414 pages=148 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 590101 – Exonérations de taxe d’archéologie préventive
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8868,16 +9835,16 @@ Finalité : Favoriser l’investissement vers des actifs plus risqués et plus c
 <!-- /tableau -->
 
 <!-- champs id=p148-c02 -->
-- **Création** 2022
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 235 ter ZG
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 2022
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 235 ter ZG
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 <!-- p. 149 -->
@@ -8891,7 +9858,10 @@ Finalité : Favoriser l’investissement vers des actifs plus risqués et plus c
 
 ##### 710101 – Taux de 0 % applicable au transport maritime et aérien de personnes et de marchandises au sein des territoires de Guadeloupe, Martinique et La Réunion
 
-<!-- tableau id=p149-t286 pages=149 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p149-t286 pages=149 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8900,21 +9870,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p149-c01 -->
-- **Création** 1961
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux réduit de 2,1 % pour les prestations de transport de voyageurs et taux normal de 8,5 % pour les prestations de fret
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-197 et L. 213-203
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 1961
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux réduit de 2,1 % pour les prestations de transport de voyageurs et taux normal de 8,5 % pour les prestations de fret
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-197 et L. 213-203
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 710102 – Taux de 0 % applicable à certains produits et matières premières et exonération dérogatoire applicable à certains produits énergétiques en Guadeloupe, en Martinique et à La Réunion
 
-<!-- tableau id=p149-t494 pages=149 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p149-t494 pages=149 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8923,16 +9896,16 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p149-c02 -->
-- **Création** 1951
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux applicables dans les DOM
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-173 et L. 251-16
-- **Mission et programme** Outre-mer/ P138 Emploi outre-mer
+- **Création** : 1951
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux applicables dans les DOM
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-173 et L. 251-16
+- **Mission et programme** : Outre-mer/ P138 Emploi outre-mer
 <!-- /champs -->
 
 <!-- p. 150 -->
@@ -8940,7 +9913,10 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 
 ##### 710103 – Niveau des taux en Guadeloupe, en Martinique et à La Réunion (8,5 % pour le taux normal et 2,1 % pour le taux réduit)
 
-<!-- tableau id=p150-t155 pages=150 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p150-t155 pages=150 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8949,21 +9925,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p150-c01 -->
-- **Création** 1966
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 92 079 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux applicables en France métropolitaine
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-151
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 1966
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 92 079 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux applicables en France métropolitaine
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-151
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 710105 – Non applicabilité de la TVA en Guyane et à Mayotte
 
-<!-- tableau id=p150-t342 pages=150 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p150-t342 pages=150 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8972,21 +9951,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p150-c02 -->
-- **Création** 1948
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Application de la TVA
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 211-7
-- **Mission et programme** Outre-mer/ P138 Emploi outre-mer
+- **Création** : 1948
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Application de la TVA
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 211-7
+- **Mission et programme** : Outre-mer/ P138 Emploi outre-mer
 <!-- /champs -->
 
 ##### 710108 – Exonération des livraisons de biens dans certaines communes de Guadeloupe ou de Martinique réalisées auprès des touristes effectuant une croisière
 
-<!-- tableau id=p150-t540 pages=150 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p150-t540 pages=150 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -8995,16 +9977,16 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p150-c03 -->
-- **Création** 2019
-- **Modification** 2023
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** Loi n° 2004-639 du 2 juillet 2004 relative à l’octroi de mer-art.41 septies
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2019
+- **Modification** : 2023
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : Loi n° 2004-639 du 2 juillet 2004 relative à l’octroi de mer-art.41 septies
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 <!-- p. 151 -->
@@ -9012,7 +9994,10 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 
 ##### 710109 – Exclusion de la base d’imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à La Réunion
 
-<!-- tableau id=p151-t155 pages=151 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p151-t155 pages=151 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9021,23 +10006,26 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p151-c01 -->
-- **Création** 1976
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exclusion
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 251-27
-- **Mission et programme** Gestion des finances publiques et lutte contre les fraudes/ P302 Facilitation et sécurisation des échanges
+- **Création** : 1976
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exclusion
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 251-27
+- **Mission et programme** : Gestion des finances publiques et lutte contre les fraudes/ P302 Facilitation et sécurisation des échanges
 <!-- /champs -->
 
 #### Corse
 
 ##### 710201 – Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse
 
-<!-- tableau id=p151-t362 pages=151 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p151-t362 pages=151 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Corse)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9046,21 +10034,24 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p151-c02 -->
-- **Création** 1967
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 11 143 Entreprises
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux applicables en France continentale
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-151, 158, 159, 166, 168 et suivants, 189, 191 et suivants, 197, 202, 206, 207, 219, 221, 222, 226, 231, 232, 233, 235, 239, 240, 252 et suivants, 260, 263 et 264
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 1967
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 11 143 Entreprises
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux applicables en France continentale
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-151, 158, 159, 166, 168 et suivants, 189, 191 et suivants, 197, 202, 206, 207, 219, 221, 222, 226, 231, 232, 233, 235, 239, 240, 252 et suivants, 260, 263 et 264
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 710202 – Taux de 0 % applicable à la partie du trajet effectuée à l’intérieur de l’espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse
 
-<!-- tableau id=p151-t580 pages=151 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p151-t580 pages=151 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Corse)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9069,16 +10060,16 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p151-c03 -->
-- **Création** 1978
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux réduit de 10 % pour les prestations de transport de voyageurs et taux normal de 20 % pour les prestations de fret
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-197 et L. 213-202
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 1978
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux réduit de 10 % pour les prestations de transport de voyageurs et taux normal de 20 % pour les prestations de fret
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-197 et L. 213-202
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 152 -->
@@ -9090,7 +10081,10 @@ Finalité : Aider certains espaces géographiques (Corse)
 
 ##### 730101 – Taux de 10 % pour les services d’aide à la personne fournis par des associations, des entreprises ou des organismes déclarés en application de l’article L. 7232-1-1 du code du travail
 
-<!-- tableau id=p152-t192 pages=152 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p152-t192 pages=152 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer les emplois de service à la personne
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9099,21 +10093,24 @@ Finalité : Développer les emplois de service à la personne
 <!-- /tableau -->
 
 <!-- champs id=p152-c01 -->
-- **Création** 1999
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-188
-- **Mission et programme** Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
+- **Création** : 1999
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-188
+- **Mission et programme** : Travail, emploi et administration des ministères sociaux/ P103 Accompagnement des mutations économiques et développement de l’emploi
 <!-- /champs -->
 
 ##### 730102 – Taux de 10 % pour les soins dispensés au moyen de pratiques thermales dans les établissements thermaux autorisés
 
-<!-- tableau id=p152-t400 pages=152 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p152-t400 pages=152 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur thermal
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9122,23 +10119,26 @@ Finalité : Aider le secteur thermal
 <!-- /tableau -->
 
 <!-- champs id=p152-c02 -->
-- **Création** 1990
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-189
-- **Mission et programme** Santé/ P204 Prévention, sécurité sanitaire et offre de soins
+- **Création** : 1990
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-189
+- **Mission et programme** : Santé/ P204 Prévention, sécurité sanitaire et offre de soins
 <!-- /champs -->
 
 #### Communication, culture, loisirs
 
 ##### 730224 – Taux de 5,5 % applicable au droit pour un spectateur d’assister à une manifestation ou une compétition sportives
 
-<!-- tableau id=p152-t618 pages=152 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p152-t618 pages=152 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir le secteur sportif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9147,16 +10147,16 @@ Finalité : Soutenir le secteur sportif
 <!-- /tableau -->
 
 <!-- champs id=p152-c03 -->
-- **Création** 2014
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 2 766 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-234
-- **Mission et programme** Sport, jeunesse et vie associative/ P219 Sport
+- **Création** : 2014
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 2 766 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-234
+- **Mission et programme** : Sport, jeunesse et vie associative/ P219 Sport
 <!-- /champs -->
 
 <!-- p. 153 -->
@@ -9164,7 +10164,10 @@ Finalité : Soutenir le secteur sportif
 
 ##### 730228 – Taux de 5,5 % applicable aux objets d’art, de collection ou d’antiquité
 
-<!-- tableau id=p153-t144 pages=153 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p153-t144 pages=153 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9173,21 +10176,24 @@ Finalité : Aider l’acquisition d’œuvres par les institutions culturelles
 <!-- /tableau -->
 
 <!-- champs id=p153-c01 -->
-- **Création** 2019
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-223
-- **Mission et programme** Culture/ P175 Patrimoines
+- **Création** : 2019
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-223
+- **Mission et programme** : Culture/ P175 Patrimoines
 <!-- /champs -->
 
 ##### 730230 – Taux de 10 % applicable au droit pour un visiteur d’être admis dans une exposition, un site ou une installation à caractère culturel, ludique, éducatif et professionnel ainsi qu’au droit de participer aux jeux forains
 
-<!-- tableau id=p153-t342 pages=153 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p153-t342 pages=153 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique (spectacles)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9196,21 +10202,24 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /tableau -->
 
 <!-- champs id=p153-c02 -->
-- **Création** 2020
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 8 566 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-240
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 2020
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 8 566 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-240
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 ##### 730231 – Taux de 5,5 % applicable au droit pour un spectateur d’assister à la représentation d’un spectacle de théâtre, cirque, concert, spectacle de variété, à la projection d’une œuvre cinématographique ou d’une compétition de jeux vidéo ainsi que le droit pour un visiteur d’être admis dans un établissement zoologique
 
-<!-- tableau id=p153-t551 pages=153 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p153-t551 pages=153 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique (spectacles)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9219,16 +10228,16 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /tableau -->
 
 <!-- champs id=p153-c03 -->
-- **Création** 2020
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 11 653 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-232 et L. 213-239
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 2020
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 11 653 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-232 et L. 213-239
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 <!-- p. 154 -->
@@ -9236,7 +10245,10 @@ Finalité : Aider le secteur artistique (spectacles)
 
 ##### 730233 – Taux de 10 % applicable aux services de télévision
 
-<!-- tableau id=p154-t144 pages=154 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p154-t144 pages=154 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur audiovisuel
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9245,21 +10257,24 @@ Finalité : Aider le secteur audiovisuel
 <!-- /tableau -->
 
 <!-- champs id=p154-c01 -->
-- **Création** 2019
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 70 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-235
-- **Mission et programme** Médias, livre et industries culturelles/ P180 Presse et médias
+- **Création** : 2019
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 70 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-235
+- **Mission et programme** : Médias, livre et industries culturelles/ P180 Presse et médias
 <!-- /champs -->
 
 ##### 730235 – Taux de 5,5 % pour l’enseignement ou la pratique de l’équitation, l’animation ou l’activité de démonstration aux fins de découverte de l’environnement équestre et de familiarisation avec celui-ci ainsi que l’accès aux installations sportives destinées à l’utilisation des équidés
 
-<!-- tableau id=p154-t353 pages=154 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p154-t353 pages=154 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : aider les centres équestres
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9268,21 +10283,24 @@ Finalité : aider les centres équestres
 <!-- /tableau -->
 
 <!-- champs id=p154-c02 -->
-- **Création** 2024
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 532 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-238
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2024
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 532 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-238
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 730237 – Taux de 2,10 % applicable à certains journaux ou écrits périodiques et aux services d’intermédiation dans la fourniture de ces publications
 
-<!-- tableau id=p154-t551 pages=154 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p154-t551 pages=154 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur de la presse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9291,16 +10309,16 @@ Finalité : Aider le secteur de la presse
 <!-- /tableau -->
 
 <!-- champs id=p154-c03 -->
-- **Création** 1976
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 412 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux réduit de 5,5 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-213
-- **Mission et programme** Médias, livre et industries culturelles/ P180 Presse et médias
+- **Création** : 1976
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 412 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux réduit de 5,5 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-213
+- **Mission et programme** : Médias, livre et industries culturelles/ P180 Presse et médias
 <!-- /champs -->
 
 <!-- p. 155 -->
@@ -9308,7 +10326,10 @@ Finalité : Aider le secteur de la presse
 
 ##### 730238 – Taux de 2,10 % applicable au droit pour un spectateur d’assister à l’une des 140 premières représentations payantes de certains spectacles
 
-<!-- tableau id=p155-t155 pages=155 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p155-t155 pages=155 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique (spectacles)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9317,23 +10338,26 @@ Finalité : Aider le secteur artistique (spectacles)
 <!-- /tableau -->
 
 <!-- champs id=p155-c01 -->
-- **Création** 1970
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 2 374 Entreprises
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux réduit de 5,5 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-231
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 1970
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 2 374 Entreprises
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux réduit de 5,5 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-231
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 #### Alimentation & agriculture
 
 ##### 730302 – Taux de 2,10 % applicable aux livraisons d’animaux de boucherie et de charcuterie vivants aux agriculteurs franchisés
 
-<!-- tableau id=p155-t374 pages=155 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p155-t374 pages=155 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9342,21 +10366,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p155-c02 -->
-- **Création** 1970
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 524 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux réduit de 5,5 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-169
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1970
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 524 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux réduit de 5,5 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-169
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 730304 – Taux de 0 % applicable au poisson vendu, frais ou conservé en l’état, par la personne qui l’a péché en mer
 
-<!-- tableau id=p155-t560 pages=155 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p155-t560 pages=155 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur piscicole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9365,16 +10392,16 @@ Finalité : Aider le secteur piscicole
 <!-- /tableau -->
 
 <!-- champs id=p155-c03 -->
-- **Création** 1934
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux réduit de 5,5 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-158 et 213-164
-- **Mission et programme** Écologie, développement et mobilité durables/ P205 Mer, pêche et aquaculture
+- **Création** : 1934
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux réduit de 5,5 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-158 et 213-164
+- **Mission et programme** : Écologie, développement et mobilité durables/ P205 Mer, pêche et aquaculture
 <!-- /champs -->
 
 <!-- p. 156 -->
@@ -9382,7 +10409,10 @@ Finalité : Aider le secteur piscicole
 
 ##### 730308 – Taux de 10 % applicable aux engrais, aux amendements du sol ou élément nutritif pouvant être utilisé en production biologique et produits phytopharmaceutiques utilisables en agriculture biologique et aux matières fertilisantes ou supports de culture d’origine organique agricole
 
-<!-- tableau id=p156-t166 pages=156 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p156-t166 pages=156 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9391,23 +10421,26 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p156-c01 -->
-- **Création** 1966
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-170
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1966
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-170
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 #### Énergies, transport, environnement
 
 ##### 730401 – Taux de 5,5 % pour la chaleur et le froid distribués par réseaux
 
-<!-- tableau id=p156-t374 pages=156 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p156-t374 pages=156 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Augmenter la part des énergies renouvelables dans la consommation
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9416,21 +10449,24 @@ Finalité : Augmenter la part des énergies renouvelables dans la consommation
 <!-- /tableau -->
 
 <!-- champs id=p156-c02 -->
-- **Création** 2006
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-192 et L. 213-192-1 (et art. 93 LF 2026)
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2006
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-192 et L. 213-192-1 (et art. 93 LF 2026)
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 730402 – Taux de 10 % applicable aux livraisons de bois ou produits de bois dont les caractéristiques objectives le destinent à être brûlé
 
-<!-- tableau id=p156-t572 pages=156 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p156-t572 pages=156 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur sylvicole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9439,16 +10475,16 @@ Finalité : Aider le secteur sylvicole
 <!-- /tableau -->
 
 <!-- champs id=p156-c03 -->
-- **Création** 2019
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-193
-- **Mission et programme** Écologie, développement et mobilité durables/ P386 Forêt
+- **Création** : 2019
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-193
+- **Mission et programme** : Écologie, développement et mobilité durables/ P386 Forêt
 <!-- /champs -->
 
 <!-- p. 157 -->
@@ -9456,7 +10492,10 @@ Finalité : Aider le secteur sylvicole
 
 ##### 730403 – Taux de 5,5 % applicable aux prestations de collecte séparée, de collecte en déchetterie, de tri et de valorisation matière des déchets des ménages et assimilés
 
-<!-- tableau id=p157-t155 pages=157 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p157-t155 pages=157 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9465,23 +10504,26 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /tableau -->
 
 <!-- champs id=p157-c01 -->
-- **Création** 2018
-- **Modification**
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux réduit de 10 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 278-0 bis - M
-- **Mission et programme** Écologie, développement et mobilité durables/ P181 Prévention des risques
+- **Création** : 2018
+- **Modification** :
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux réduit de 10 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 278-0 bis - M
+- **Mission et programme** : Écologie, développement et mobilité durables/ P181 Prévention des risques
 <!-- /champs -->
 
 #### Logement
 
 ##### 730501 – Taux de 5,5 % pour les travaux légers de rénovation énergétique sur un logement qui n’est pas neuf
 
-<!-- tableau id=p157-t362 pages=157 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p157-t362 pages=157 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer la consommation énergétique des logements
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9490,21 +10532,24 @@ Finalité : Diminuer la consommation énergétique des logements
 <!-- /tableau -->
 
 <!-- champs id=p157-c02 -->
-- **Création** 2013
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 101 124 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-247
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2013
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 101 124 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-247
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 730502 – Taux de 10 % pour les travaux légers (autre que de rénovation énergétique) sur un logement qui n’est pas neuf
 
-<!-- tableau id=p157-t549 pages=157 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p157-t549 pages=157 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider à l’amélioration du logement
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9513,16 +10558,16 @@ Finalité : Aider à l’amélioration du logement
 <!-- /tableau -->
 
 <!-- champs id=p157-c03 -->
-- **Création** 1999
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 305 284 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-248
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1999
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 305 284 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-248
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 158 -->
@@ -9530,7 +10575,10 @@ Finalité : Aider à l’amélioration du logement
 
 ##### 730503 – Taux de 5,5 % pour la livraison et l’installation, dans les logements, d’équipements de production d’électricité utilisant l’énergie radiative du soleil d’une puissance inférieure ou égale à 9 kilowatts-crête respectant des critères environnementaux fixés par arrêté
 
-<!-- tableau id=p158-t166 pages=158 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p158-t166 pages=158 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’installation dans les logements des équipements de production d’électricité visés.
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9539,21 +10587,24 @@ Finalité : Favoriser l’installation dans les logements des équipements de pr
 <!-- /tableau -->
 
 <!-- champs id=p158-c01 -->
-- **Création** 2025
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-249
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2025
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-249
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 730504 – Taux de 5,5 % pour la pose, l’installation et l’entretien d’infrastructures de recharge pour véhicules électriques répondant à des exigences techniques
 
-<!-- tableau id=p158-t350 pages=158 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p158-t350 pages=158 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 730504 – Taux de 5,5 % pour la pose, l’installation et l’entretien d’infrastructures de recharge pour véhicules électriques répondant à des exigences techniques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9562,23 +10613,26 @@ Finalité : Favoriser l’installation dans les logements des équipements de pr
 <!-- /tableau -->
 
 <!-- champs id=p158-c02 -->
-- **Création** 2023
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 53 256 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-250
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2023
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 53 256 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-250
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 #### Hébergement et restauration
 
 ##### 730601 – Taux de 10 % applicable à la fourniture d’un hébergement touristique ou professionnel ou à usage de résidence ainsi que la location d’un bien immeuble destiné à un tel usage ainsi qu’à la mise à disposition d’un terrain de camping et caravanage classé
 
-<!-- tableau id=p158-t580 pages=158 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p158-t580 pages=158 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur hôtelier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9587,16 +10641,16 @@ Finalité : Aider le secteur hôtelier
 <!-- /tableau -->
 
 <!-- champs id=p158-c03 -->
-- **Création** 1966
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-260 1° et 2°
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 1966
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-260 1° et 2°
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 159 -->
@@ -9604,7 +10658,10 @@ Finalité : Aider le secteur hôtelier
 
 ##### 730602 – Taux de 10 % applicable aux services de restauration y compris ceux fournis dans les cantines d’entreprises et d’administrations
 
-<!-- tableau id=p159-t155 pages=159 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p159-t155 pages=159 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’emploi dans le secteur de la restauration
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9613,23 +10670,26 @@ Finalité : Favoriser l’emploi dans le secteur de la restauration
 <!-- /tableau -->
 
 <!-- champs id=p159-c01 -->
-- **Création** 2009
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-262
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2009
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-262
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 #### Biens immeubles
 
 ##### 730701 – Taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social pour les logements financés par un prêt locatif aidé d’intégration (PLAI), pour les logements financés par un prêt locatif à usage social (PLUS) lorsqu’ils relèvent de la politique de renouvellement urbain, ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain
 
-<!-- tableau id=p159-t396 pages=159 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p159-t396 pages=159 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9638,22 +10698,25 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p159-c02 -->
-- **Création** 2006
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code des impositions sur les biens et les services L. 231-69 à 71, L. 231-78 à 81 et L. 231-84 à 89
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2006
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code des impositions sur les biens et les services L. 231-69 à 71, L. 231-78 à 81 et L. 231-84 à 89
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 730702 – Taux de 10 % dans le secteur du logement locatif social pour les opérations qui ne sont pas éligibles au taux réduit de 5,5 %
 
-<!-- tableau id=p159-t607 pages=159 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p159-t607 pages=159 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9662,17 +10725,17 @@ Finalité : Aider le secteur immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p159-c03 -->
-- **Création** 1998
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Changement de méthode de chiffrage** x
-- **Référence** code des impositions sur les biens et les services L. 231-72
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1998
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Changement de méthode de chiffrage** : x
+- **Référence** : code des impositions sur les biens et les services L. 231-72
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 <!-- p. 160 -->
@@ -9680,7 +10743,10 @@ Finalité : Aider le secteur immobilier social
 
 ##### 730703 – Taux de 10 % pour les ventes et livraisons à soi-même, à des investisseurs dotés de la personnalité morale, de logements locatifs intermédiaires situés dans des zones caractérisées par un déséquilibre important entre l’offre et la demande de logement ou en cours de revitalisation et de réindustrialisation, lorsqu’ils répondent à des critères de mixité avec des logements locatifs sociaux, ainsi que pour les livraisons de logements locatifs intermédiaires à l’association foncière logement, ou aux sociétés qu’elle contrôle, lorsqu’ils sont situés dans des quartiers ciblés de la politique de la ville ou à leur proximité
 
-<!-- tableau id=p160-t199 pages=160 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p160-t199 pages=160 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Développer l’offre de logements intermédiaires
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9689,21 +10755,24 @@ Finalité : Développer l’offre de logements intermédiaires
 <!-- /tableau -->
 
 <!-- champs id=p160-c01 -->
-- **Création** 2013
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 25 084 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 231-73, L. 231-74 et L. 231-82
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 2013
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 25 084 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 231-73, L. 231-74 et L. 231-82
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 730704 – Taux de 2,10 % applicable à certaines opérations relatives au logement social outre-mer qui sont éligibles soit aux prêts locatifs sociaux, soit au crédit d’impôt sur les sociétés en faveur de l’investissement dans les logements neufs outre-mer
 
-<!-- tableau id=p160-t408 pages=160 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p160-t408 pages=160 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9712,21 +10781,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p160-c02 -->
-- **Création** 2009
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Taux normal de 8,5 % applicable dans les DOM
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 231-75
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2009
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Taux normal de 8,5 % applicable dans les DOM
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 231-75
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 730705 – Taux de 5,5 % dans le secteur social et médico-social
 
-<!-- tableau id=p160-t595 pages=160 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p160-t595 pages=160 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes âgées, modestes ou handicapées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9735,16 +10807,16 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 <!-- /tableau -->
 
 <!-- champs id=p160-c03 -->
-- **Création** 2004
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taux normal de 20 %
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 231-92 à 99
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2004
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taux normal de 20 %
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 231-92 à 99
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 <!-- p. 161 -->
@@ -9754,7 +10826,10 @@ Finalité : Aider les personnes âgées, modestes ou handicapées
 
 #### 740102 – Exonération dérogatoire applicable aux opérations réalisées par les avocats et les avocats au Conseil d’État et à la Cour de cassation franchisés dont le chiffre d’affaires n’excède pas la limite fixée au III de l’article 293 B du CGI / L. 223-110 du CIBS
 
-<!-- tableau id=p161-t187 pages=161 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p161-t187 pages=161 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du conseil juridique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9763,21 +10838,24 @@ Finalité : Aider le secteur du conseil juridique
 <!-- /tableau -->
 
 <!-- champs id=p161-c01 -->
-- **Création** 1990
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 3 109 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 223-10
-- **Mission et programme** Justice/ P101 Accès au droit et à la justice
+- **Création** : 1990
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 3 109 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 223-10
+- **Mission et programme** : Justice/ P101 Accès au droit et à la justice
 <!-- /champs -->
 
 #### 740103 – Exonération dérogatoire applicable aux opérations réalisées par les auteurs et les interprètes des œuvres de l’esprit franchisés dont le chiffre d’affaires n’excède pas la limite fixée au III de l’article 293 B du CGI / L. 223-110 du CIBS
 
-<!-- tableau id=p161-t396 pages=161 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p161-t396 pages=161 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur artistique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9786,21 +10864,24 @@ Finalité : Aider le secteur artistique
 <!-- /tableau -->
 
 <!-- champs id=p161-c02 -->
-- **Création** 1992
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 910 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 223-10
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 1992
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 910 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 223-10
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 #### 740105 – Exonération dérogatoire applicable aux activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n’excèdent pas un seuil de chiffre d’affaires, indexé, chaque année, sur la prévision de l’indice des prix à la consommation, hors tabac, retenue dans le projet de loi de finances de l’année
 
-<!-- tableau id=p161-t605 pages=161 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p161-t605 pages=161 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Aider les organismes sans but lucratif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9809,16 +10890,16 @@ Aider les organismes sans but lucratif
 <!-- /tableau -->
 
 <!-- champs id=p161-c03 -->
-- **Création** 1975
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 213-105
-- **Mission et programme** Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
+- **Création** : 1975
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 213-105
+- **Mission et programme** : Sport, jeunesse et vie associative/ P163 Jeunesse et vie associative
 <!-- /champs -->
 
 <!-- p. 162 -->
@@ -9826,7 +10907,10 @@ Aider les organismes sans but lucratif
 
 #### 740107 – Exonération dérogatoire applicable aux exploitants agricoles franchisés
 
-<!-- tableau id=p162-t144 pages=162 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p162-t144 pages=162 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir les opérateurs ayant une activité agricole de faible ampleur
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9835,16 +10919,16 @@ Finalité : Soutenir les opérateurs ayant une activité agricole de faible ampl
 <!-- /tableau -->
 
 <!-- champs id=p162-c01 -->
-- **Création** 1968
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 35 060 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 255-22
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1968
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 35 060 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 255-22
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 163 -->
@@ -9858,7 +10942,10 @@ Finalité : Soutenir les opérateurs ayant une activité agricole de faible ampl
 
 ##### 800117 – Tarif réduit (nul) pour les produits énergétiques (hors gaz naturels et charbons) utilisés pour la navigation intérieure à des fins commerciales ou pour les besoins des autorités publiques
 
-<!-- tableau id=p163-t286 pages=163 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p163-t286 pages=163 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser le secteur du transport fluvial
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9867,21 +10954,24 @@ Finalité : Favoriser le secteur du transport fluvial
 <!-- /tableau -->
 
 <!-- champs id=p163-c01 -->
-- **Création** 2011
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-54
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2011
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-54
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 800118 – Tarif particulier (nul) pour divers gaz à usage combustible (gaz de houille, gaz à l’eau, gaz pauvres et gaz similaires)
 
-<!-- tableau id=p163-t471 pages=163 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p163-t471 pages=163 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 800118 – Tarif particulier (nul) pour divers gaz à usage combustible (gaz de houille, gaz à l’eau, gaz pauvres et gaz similaires)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9890,16 +10980,16 @@ Finalité : Favoriser le secteur du transport fluvial
 <!-- /tableau -->
 
 <!-- champs id=p163-c02 -->
-- **Création** 2016
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de tarif particulier
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 312-79 et L. 312-85
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2016
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de tarif particulier
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 312-79 et L. 312-85
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 <!-- p. 164 -->
@@ -9907,7 +10997,10 @@ Finalité : Favoriser le secteur du transport fluvial
 
 ##### 800119 – Tarif réduit (nul) pour les produits énergétiques (hors gaz naturels et charbons) destinés aux moteurs d’aéronefs et de navires lorsqu’ils sont utilisés dans le cadre de la construction, du développement, de la mise au point, des essais ou de l’entretien des aéronefs et navires et de leurs moteurs
 
-<!-- tableau id=p164-t166 pages=164 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p164-t166 pages=164 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les secteurs du transport maritime et aérien
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9916,21 +11009,24 @@ Finalité : Aider les secteurs du transport maritime et aérien
 <!-- /tableau -->
 
 <!-- champs id=p164-c01 -->
-- **Création** 2017
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-64 et L. 312-69
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2017
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-64 et L. 312-69
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 800120 – Tarif réduit (nul) pour les gazoles et essences consommés pour les besoins de la propulsion des véhicules d’incendie et de secours
 
-<!-- tableau id=p164-t364 pages=164 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p164-t364 pages=164 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir les services d’incendie et de secours
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9939,23 +11035,26 @@ Finalité : Soutenir les services d’incendie et de secours
 <!-- /tableau -->
 
 <!-- champs id=p164-c02 -->
-- **Création** 2023
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-78-1 et L. 312-78-2
-- **Mission et programme** Sécurités/ P161 Sécurité civile
+- **Création** : 2023
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-78-1 et L. 312-78-2
+- **Mission et programme** : Sécurités/ P161 Sécurité civile
 <!-- /champs -->
 
 #### Tarifs réduits
 
 ##### 800201 – Tarif réduit des gazoles non routiers autres que celui utilisé pour les usages agricoles
 
-<!-- tableau id=p164-t558 pages=164 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p164-t558 pages=164 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 800201 – Tarif réduit des gazoles non routiers autres que celui utilisé pour les usages agricoles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9964,16 +11063,16 @@ Finalité : Soutenir les services d’incendie et de secours
 <!-- /tableau -->
 
 <!-- champs id=p164-c03 -->
-- **Création** 1970
-- **Modification** 2024
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Tarif applicable au produit d’indice 22 conformément au 1 du tableau B de l’article 265 du code des douanes après application de la réfaction de 1,15 euro par hectolitre prévue au 2e alinéa du 2 du même article
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-35, al.3
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 1970
+- **Modification** : 2024
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Tarif applicable au produit d’indice 22 conformément au 1 du tableau B de l’article 265 du code des douanes après application de la réfaction de 1,15 euro par hectolitre prévue au 2e alinéa du 2 du même article
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-35, al.3
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 <!-- p. 165 -->
@@ -9981,7 +11080,10 @@ Finalité : Soutenir les services d’incendie et de secours
 
 ##### 800209 – Tarif réduit (remboursement) pour les gazoles utilisés pour les engins à l’arrêt équipant les véhicules de transport de marchandises et les véhicules à usages spéciaux (dépanneuses, camions-grues…)
 
-<!-- tableau id=p165-t155 pages=165 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p165-t155 pages=165 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publics
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -9990,21 +11092,24 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 <!-- /tableau -->
 
 <!-- champs id=p165-c01 -->
-- **Création** 2007
-- **Modification** 2024
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Tarif applicable au produit d’indice 22 conformément au 1 du tableau B de l’article 265 du code des douanes après application de la réfaction de 1,15 euro par hectolitre prévue au 2e alinéa du 2 du même article
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-35, al.3
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2007
+- **Modification** : 2024
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Tarif applicable au produit d’indice 22 conformément au 1 du tableau B de l’article 265 du code des douanes après application de la réfaction de 1,15 euro par hectolitre prévue au 2e alinéa du 2 du même article
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-35, al.3
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 800212 – Tarif particulier pour l’E10, carburant essence pouvant contenir jusqu’à 10 % d’éthanol
 
-<!-- tableau id=p165-t348 pages=165 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p165-t348 pages=165 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 800212 – Tarif particulier pour l’E10, carburant essence pouvant contenir jusqu’à 10 % d’éthanol
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10013,21 +11118,24 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 <!-- /tableau -->
 
 <!-- champs id=p165-c02 -->
-- **Création** 2015
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif particulier
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-79 et L. 312-83
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2015
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif particulier
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-79 et L. 312-83
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 800214 – Tarif particulier pour le carburant ED95, carburant diesel comportant entre 90 % et 95 % d’éthanol
 
-<!-- tableau id=p165-t521 pages=165 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p165-t521 pages=165 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 800214 – Tarif particulier pour le carburant ED95, carburant diesel comportant entre 90 % et 95 % d’éthanol
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10036,16 +11144,16 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 <!-- /tableau -->
 
 <!-- champs id=p165-c03 -->
-- **Création** 2016
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif particulier
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-79 et L. 312-80
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2016
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif particulier
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-79 et L. 312-80
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 <!-- p. 166 -->
@@ -10053,7 +11161,10 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 
 ##### 800215 – Tarif particulier pour le B100, carburant diesel synthétisé à partir d’acides gras
 
-<!-- tableau id=p166-t130 pages=166 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p166-t130 pages=166 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 800215 – Tarif particulier pour le B100, carburant diesel synthétisé à partir d’acides gras
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10062,21 +11173,24 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 <!-- /tableau -->
 
 <!-- champs id=p166-c01 -->
-- **Création** 2017
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif particulier
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-79 et L. 312-81
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2017
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif particulier
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-79 et L. 312-81
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 800216 – Tarif particulier pour le superéthanol E85, carburant essence comprenant au moins 65 % d’éthanol
 
-<!-- tableau id=p166-t304 pages=166 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p166-t304 pages=166 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 800216 – Tarif particulier pour le superéthanol E85, carburant essence comprenant au moins 65 % d’éthanol
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10085,21 +11199,24 @@ Finalité : Aider le secteur agricole et le secteur du bâtiment et travaux publ
 <!-- /tableau -->
 
 <!-- champs id=p166-c02 -->
-- **Création** 2017
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif particulier
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-79 et L. 312-84
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2017
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif particulier
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-79 et L. 312-84
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 800220 – Tarif réduit (remboursement) pour les carburants utilisés par les taxis
 
-<!-- tableau id=p166-t491 pages=166 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p166-t491 pages=166 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur des taxis
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10108,16 +11225,16 @@ Finalité : Aider le secteur des taxis
 <!-- /tableau -->
 
 <!-- champs id=p166-c03 -->
-- **Création** 1982
-- **Modification** 2007
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 28 656 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-52
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 1982
+- **Modification** : 2007
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 28 656 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-52
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 <!-- p. 167 -->
@@ -10125,7 +11242,10 @@ Finalité : Aider le secteur des taxis
 
 ##### 800221 – Tarif réduit (remboursement) pour les gazoles utilisés comme carburant par les véhicules routiers de transport de marchandises d’au moins 7,5 tonnes
 
-<!-- tableau id=p167-t155 pages=167 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p167-t155 pages=167 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du transport routier
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10134,21 +11254,24 @@ Finalité : Aider le secteur du transport routier
 <!-- /tableau -->
 
 <!-- champs id=p167-c01 -->
-- **Création** 1999
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 33 271 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-53
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 1999
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 33 271 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-53
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 800222 – Tarif réduit (remboursement) pour les gazoles utilisés comme carburant des véhicules de transport public collectif de voyageurs
 
-<!-- tableau id=p167-t353 pages=167 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p167-t353 pages=167 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises de transport public
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10157,21 +11280,24 @@ Finalité : Aider les entreprises de transport public
 <!-- /tableau -->
 
 <!-- champs id=p167-c02 -->
-- **Création** 2001
-- **Modification** 2013
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 620 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-51
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2001
+- **Modification** : 2013
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 620 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-51
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 800224 – Tarif réduit (remboursement) pour les gazoles utilisés dans les massifs montagneux pour le damage des pistes et le déneigement des voies ouvertes à la circulation publique
 
-<!-- tableau id=p167-t537 pages=167 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p167-t537 pages=167 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 800224 – Tarif réduit (remboursement) pour les gazoles utilisés dans les massifs montagneux pour le damage des pistes et le déneigement des voies ouvertes à la circulation publique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10180,16 +11306,16 @@ Finalité : Aider les entreprises de transport public
 <!-- /tableau -->
 
 <!-- champs id=p167-c03 -->
-- **Création** 2019
-- **Modification** 2022
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 92 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-60 et L. 312-63
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2019
+- **Modification** : 2022
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 92 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-60 et L. 312-63
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 <!-- p. 168 -->
@@ -10197,7 +11323,10 @@ Finalité : Aider les entreprises de transport public
 
 ##### 800225 – Tarif réduit pour les gazoles utilisés pour le transport ferroviaire de personnes ou de marchandises sur le réseau ferré national ou sur toute autre ligne ferroviaire ouverte à la circulation publique
 
-<!-- tableau id=p168-t155 pages=168 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p168-t155 pages=168 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du transport ferroviaire
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10206,21 +11335,24 @@ Finalité : Aider le secteur du transport ferroviaire
 <!-- /tableau -->
 
 <!-- champs id=p168-c01 -->
-- **Création** 2019
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-49
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2019
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-49
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 800226 – Tarif réduit pour les gazoles utilisés pour réaliser des travaux statiques ou de terrassement pour les besoins de certaines activités extractives soumises à une forte concurrence internationale (niveau d’intensité énergétique de l’entreprise au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
-<!-- tableau id=p168-t350 pages=168 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p168-t350 pages=168 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 800226 – Tarif réduit pour les gazoles utilisés pour réaliser des travaux statiques ou de terrassement pour les besoins de certaines activités extractives soumises à une forte concurrence internationale (niveau d’intensité énergétique de l’entreprise au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10229,21 +11361,24 @@ Finalité : Aider le secteur du transport ferroviaire
 <!-- /tableau -->
 
 <!-- champs id=p168-c02 -->
-- **Création** 2019
-- **Modification** 2022
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 47 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-64 et L. 312-70-1
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2019
+- **Modification** : 2022
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 47 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-64 et L. 312-70-1
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 800227 – Tarif réduit pour les gazoles utilisés pour réaliser des travaux statiques ou de terrassement pour les besoins de l’activité de manutention portuaire dans les ports maritimes et certains ports fluviaux exposés à la concurrence internationale (niveau d’intensité énergétique de l’entreprise au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
-<!-- tableau id=p168-t571 pages=168 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p168-t571 pages=168 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du transport maritime
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10252,16 +11387,16 @@ Finalité : Aider le secteur du transport maritime
 <!-- /tableau -->
 
 <!-- champs id=p168-c03 -->
-- **Création** 2019
-- **Modification** 2022
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 23 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-57-1
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2019
+- **Modification** : 2022
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 23 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-57-1
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 <!-- p. 169 -->
@@ -10269,7 +11404,10 @@ Finalité : Aider le secteur du transport maritime
 
 ##### 800228 – Minoration de tarif d’accise normal pour les essences, les gazoles et les gaz de pétrole liquéfiés combustibles commercialisés en Corse
 
-<!-- tableau id=p169-t155 pages=169 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p169-t155 pages=169 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Corse)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10278,21 +11416,24 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p169-c01 -->
-- **Création** 2000
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation aux tarifs applicables en France continentale
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-41
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2000
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation aux tarifs applicables en France continentale
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-41
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 800229 – Tarif réduit (remboursement ou application dès la facturation) pour les gazoles, les fiouls lourds et les gaz de pétrole liquéfiés utilisés pour les travaux agricoles et forestiers
 
-<!-- tableau id=p169-t353 pages=169 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p169-t353 pages=169 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10301,23 +11442,26 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p169-c02 -->
-- **Création** 2004
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 102 461 Entreprises
-- **Fiabilité du réalisé** Bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-60 et L. 312-61
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2004
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 102 461 Entreprises
+- **Fiabilité du réalisé** : Bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-60 et L. 312-61
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 800401 – Réduction du champ de l’accise sur les produits énergétiques à usage carburants, dans les collectivités régies par l’article 73 de la Constitution, aux seuls essences et gazoles et faculté pour ces collectivités de minorer les tarifs
 
-<!-- tableau id=p169-t583 pages=169 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p169-t583 pages=169 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10326,16 +11470,16 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p169-c03 -->
-- **Création** 2001
-- **Modification** 2001
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Application de la taxe intérieure de consommation sur les produits pétroliers applicable en France Métropolitaine et absence de la taxe spéciale sur la consommation prévue à l’article 266 quater du code des douanes
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-10 et L. 312-38
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2001
+- **Modification** : 2001
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Application de la taxe intérieure de consommation sur les produits pétroliers applicable en France Métropolitaine et absence de la taxe spéciale sur la consommation prévue à l’article 266 quater du code des douanes
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-10 et L. 312-38
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 <!-- p. 170 -->
@@ -10347,7 +11491,10 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 
 ##### 820201 – Tarifs réduits pour l’électricité consommée par les entreprises particulièrement exposée au prix de l’électricité dont les produits présentent la plus forte exposition à la concurrence internationale ou constituent des intrants dans la production de tels produits
 
-<!-- tableau id=p170-t203 pages=170 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p170-t203 pages=170 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10356,21 +11503,24 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 <!-- /tableau -->
 
 <!-- champs id=p170-c01 -->
-- **Création** 2015
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-65 et L. 312-72
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2015
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-65 et L. 312-72
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 820202 – Tarif réduit pour l’électricité consommée par les installations hyperélectro-intensives (niveau d’électro-intensité au moins égal à 13,5 %)
 
-<!-- tableau id=p170-t401 pages=170 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p170-t401 pages=170 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10379,21 +11529,24 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 <!-- /tableau -->
 
 <!-- champs id=p170-c02 -->
-- **Création** 2015
-- **Modification** 2025
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-65 et L. 312-73
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2015
+- **Modification** : 2025
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-65 et L. 312-73
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 820203 – Tarif réduit pour l’électricité consommée par les entreprises électro-intensives pour les besoins des activités industrielles
 
-<!-- tableau id=p170-t599 pages=170 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p170-t599 pages=170 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10402,16 +11555,16 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 <!-- /tableau -->
 
 <!-- champs id=p170-c03 -->
-- **Création** 2015
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-65 et L. 312-71
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2015
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-65 et L. 312-71
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 171 -->
@@ -10419,7 +11572,10 @@ Finalité : Aider les entreprises grandes consommatrices d’énergie
 
 ##### 820204 – Tarif réduit pour l’électricité consommée par les transports collectifs routiers et les transports guidés de personnes ou de marchandises
 
-<!-- tableau id=p171-t155 pages=171 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p171-t155 pages=171 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises de transport public
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10428,21 +11584,24 @@ Finalité : Aider les entreprises de transport public
 <!-- /tableau -->
 
 <!-- champs id=p171-c01 -->
-- **Création** 2015
-- **Modification** 2016
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48, L. 312-50 et L. 312-51
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2015
+- **Modification** : 2016
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48, L. 312-50 et L. 312-51
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 820205 – Tarif réduit pour l’électricité consommée par les exploitants d’aérodromes électro-intensifs ouverts à la circulation aérienne publique (niveau d’électro-intensivité au moins égal à 0,5 %)
 
-<!-- tableau id=p171-t353 pages=171 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p171-t353 pages=171 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du transport aérien
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10451,21 +11610,24 @@ Finalité : Aider le secteur du transport aérien
 <!-- /tableau -->
 
 <!-- champs id=p171-c02 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-59
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-59
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 820206 – Tarif réduit pour l’électricité consommée par les centres de stockage de données numériques performants sur le plan énergétique
 
-<!-- tableau id=p171-t551 pages=171 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p171-t551 pages=171 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur numérique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10474,16 +11636,16 @@ Finalité : Aider le secteur numérique
 <!-- /tableau -->
 
 <!-- champs id=p171-c03 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-64 et L. 312-70
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-64 et L. 312-70
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 <!-- p. 172 -->
@@ -10491,7 +11653,10 @@ Finalité : Aider le secteur numérique
 
 ##### 820207 – Tarif réduit pour l’électricité directement fournie, lors de leur stationnement à quai dans les ports, aux navires utilisés à des fins commerciales ou pour les besoins des autorités publiques
 
-<!-- tableau id=p172-t155 pages=172 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p172-t155 pages=172 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du transport maritime
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10500,21 +11665,24 @@ Finalité : Aider le secteur du transport maritime
 <!-- /tableau -->
 
 <!-- champs id=p172-c01 -->
-- **Création** 2019
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2027
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-56
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2019
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2027
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-56
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 820208 – Tarif réduit pour l’électricité consommée pour les besoins de l’activité de manutention portuaire dans les ports maritimes et certains ports fluviaux exposés à la concurrence internationale (niveau d’intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
-<!-- tableau id=p172-t364 pages=172 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p172-t364 pages=172 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur du transport maritime
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10523,21 +11691,24 @@ Finalité : Aider le secteur du transport maritime
 <!-- /tableau -->
 
 <!-- champs id=p172-c02 -->
-- **Création** 2019
-- **Modification** 2022
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-57-2
-- **Mission et programme** Écologie, développement et mobilité durables/ P205 Mer, pêche et aquaculture
+- **Création** : 2019
+- **Modification** : 2022
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-57-2
+- **Mission et programme** : Écologie, développement et mobilité durables/ P205 Mer, pêche et aquaculture
 <!-- /champs -->
 
 ##### 820209 – Tarif réduit pour l’électricité fournie aux aéronefs lors de leur stationnement dans les aérodromes ouverts à la circulation aérienne publique
 
-<!-- tableau id=p172-t562 pages=172 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p172-t562 pages=172 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutenir l’électrification du secteur du transport aérien
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10546,16 +11717,16 @@ Finalité : Soutenir l’électrification du secteur du transport aérien
 <!-- /tableau -->
 
 <!-- champs id=p172-c03 -->
-- **Création** 2021
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2028
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit de taxe intérieure sur la consommation finale d’électricité
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 312-48 et L. 312-58-1
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2021
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2028
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit de taxe intérieure sur la consommation finale d’électricité
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 312-48 et L. 312-58-1
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 <!-- p. 173 -->
@@ -10563,7 +11734,10 @@ Finalité : Soutenir l’électrification du secteur du transport aérien
 
 ##### 820210 – Tarif particulier d’accise sur l’électricité d’origine renouvelable produite par de petites installations pour la part consommée par le producteur ou par les consommateurs participant à une opération d’autoconsommation collective
 
-<!-- tableau id=p173-t166 pages=173 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p173-t166 pages=173 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser l’électricité d’origine renouvelable
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10572,16 +11746,16 @@ Finalité : Favoriser l’électricité d’origine renouvelable
 <!-- /tableau -->
 
 <!-- champs id=p173-c01 -->
-- **Création** 2017
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de tarif particulier (tarifs d’accises prévus à l’article L. 312-37 du CIBS
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 312-79 et L. 312-87
-- **Mission et programme** Écologie, développement et mobilité durables/ P345 Service public de l’énergie
+- **Création** : 2017
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de tarif particulier (tarifs d’accises prévus à l’article L. 312-37 du CIBS
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 312-79 et L. 312-87
+- **Mission et programme** : Écologie, développement et mobilité durables/ P345 Service public de l’énergie
 <!-- /champs -->
 
 ### Gaz naturels
@@ -10590,7 +11764,10 @@ Finalité : Favoriser l’électricité d’origine renouvelable
 
 ##### 830101 – Tarif particulier (nul) de l’usage combustible du biogaz non injecté dans le réseau de gaz naturel
 
-<!-- tableau id=p173-t428 pages=173 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p173-t428 pages=173 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur énergétique - biomasse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10599,23 +11776,26 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /tableau -->
 
 <!-- champs id=p173-c02 -->
-- **Création** 2020
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif particulier
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-79 et L. 312-86
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif particulier
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-79 et L. 312-86
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 #### Tarifs réduits
 
 ##### 830201 – Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS pour les installations fixes (niveau d’intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
-<!-- tableau id=p173-t656 pages=173 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p173-t656 pages=173 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 830201 – Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS pour les installations fixes (niveau d’intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10624,16 +11804,16 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /tableau -->
 
 <!-- champs id=p173-c03 -->
-- **Création** 2020
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-75 et L. 312-76
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-75 et L. 312-76
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 <!-- p. 174 -->
@@ -10641,7 +11821,10 @@ Finalité : Aider le secteur énergétique - biomasse
 
 ##### 830202 – Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d’énergie exerçant une activité considérée comme fortement exposée à la concurrence internationale (niveau d’intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
-<!-- tableau id=p174-t177 pages=174 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p174-t177 pages=174 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 830202 – Tarif réduit pour les gaz naturels consommés comme combustible dans les installations grandes consommatrices d’énergie exerçant une activité considérée comme fortement exposée à la concurrence internationale (niveau d’intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10650,21 +11833,24 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /tableau -->
 
 <!-- champs id=p174-c01 -->
-- **Création** 2020
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-75 et L. 312-77
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-75 et L. 312-77
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 830203 – Tarif réduit sur les gaz naturels consommés comme combustibles pour les besoins de la déshydratation de légumes et plantes aromatiques
 
-<!-- tableau id=p174-t375 pages=174 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p174-t375 pages=174 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10673,21 +11859,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p174-c02 -->
-- **Création** 2020
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-60 et L. 312-62
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2020
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-60 et L. 312-62
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 830204 – Tarif réduit (remboursement) pour les gaz naturels utilisés comme carburants ou combustibles pour les travaux agricoles et forestiers
 
-<!-- tableau id=p174-t573 pages=174 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p174-t573 pages=174 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10696,16 +11885,16 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p174-c03 -->
-- **Création** 2013
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 719 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-60 et L. 312-61
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2013
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 719 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-60 et L. 312-61
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 175 -->
@@ -10717,7 +11906,10 @@ Finalité : Aider le secteur agricole
 
 ##### 840101 – Tarif réduit (nul) pour les charbons consommés pour les besoins de la valorisation de la biomasse par les entreprises soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (ou à un dispositif poursuivant des objectifs équivalents) et dont les achats de combustibles et d’électricité utilisés pour cette valorisation représentent au moins 3 % de leur valeur de production
 
-<!-- tableau id=p175-t214 pages=175 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p175-t214 pages=175 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur énergétique - biomasse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10726,23 +11918,26 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /tableau -->
 
 <!-- champs id=p175-c01 -->
-- **Création** 2007
-- **Modification** 2022
-- **Fin du fait générateur** 2026
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-75 et L. 312-78
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2007
+- **Modification** : 2022
+- **Fin du fait générateur** : 2026
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-75 et L. 312-78
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 #### Tarifs réduits
 
 ##### 840201 – Tarif réduit pour les charbons consommés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS pour les installations fixes (niveau d’intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
-<!-- tableau id=p175-t431 pages=175 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p175-t431 pages=175 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 840201 – Tarif réduit pour les charbons consommés dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS pour les installations fixes (niveau d’intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10751,16 +11946,16 @@ Finalité : Aider le secteur énergétique - biomasse
 <!-- /tableau -->
 
 <!-- champs id=p175-c02 -->
-- **Création** 2020
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 312-75 et L. 312-76
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 312-75 et L. 312-76
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 <!-- p. 176 -->
@@ -10774,7 +11969,10 @@ Finalité : Aider le secteur énergétique - biomasse
 
 ##### 900101 – Crédit d’impôt (prélèvement sur le produit brut des jeux dans les casinos) au titre des manifestations artistiques de qualité organisées par les casinos durant la saison des jeux
 
-<!-- tableau id=p176-t286 pages=176 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p176-t286 pages=176 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Contribuer à la promotion et à la diffusion de spectacles ou d’œuvres accessibles au public
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10783,16 +11981,16 @@ Finalité : Contribuer à la promotion et à la diffusion de spectacles ou d’�
 <!-- /tableau -->
 
 <!-- champs id=p176-c01 -->
-- **Création** 2014
-- **Modification** 2019
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de crédit d’impôt
-- **Méthode de chiffrage**
-- **Référence** Code général des collectivités territoriales L. 2333-55-3
-- **Mission et programme** Culture/ P131 Création
+- **Création** : 2014
+- **Modification** : 2019
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de crédit d’impôt
+- **Méthode de chiffrage** :
+- **Référence** : Code général des collectivités territoriales L. 2333-55-3
+- **Mission et programme** : Culture/ P131 Création
 <!-- /champs -->
 
 ### Taxe annuelle sur les véhicules lourds de transport de marchandises
@@ -10801,7 +11999,10 @@ Finalité : Contribuer à la promotion et à la diffusion de spectacles ou d’�
 
 ##### 930101 – Exonération pour les véhicules utilisés pour certains services publics et missions d’intérêt général (la défense nationale, la protection civile, la lutte contre les incendies, les secours, le maintien de l’ordre et l’entretien des voies de circulation)
 
-<!-- tableau id=p176-t597 pages=176 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p176-t597 pages=176 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer le coût d’utilisation des véhicules pour certaines missions régaliennes ou liées de sécurité
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10810,16 +12011,16 @@ Finalité : Diminuer le coût d’utilisation des véhicules pour certaines miss
 <!-- /tableau -->
 
 <!-- champs id=p176-c02 -->
-- **Création** 2020
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-149 et L. 421-150
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2020
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-149 et L. 421-150
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 <!-- p. 177 -->
@@ -10827,7 +12028,10 @@ Finalité : Diminuer le coût d’utilisation des véhicules pour certaines miss
 
 ##### 930102 – Exonération pour les véhicules de collection
 
-<!-- tableau id=p177-t144 pages=177 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p177-t144 pages=177 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer le coût d’utilisation des véhicules présentant un intérêt historique
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10836,21 +12040,24 @@ Finalité : Diminuer le coût d’utilisation des véhicules présentant un int�
 <!-- /tableau -->
 
 <!-- champs id=p177-c01 -->
-- **Création** 2020
-- **Modification**
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-147
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2020
+- **Modification** :
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-147
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ##### 930103 – Exonération pour les véhicules utilisés pour les besoins des jeux et manèges forains, des cirques, des centres équestres et des activités agricoles ou forestières
 
-<!-- tableau id=p177-t342 pages=177 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p177-t342 pages=177 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer le coût d’utilisation des véhicules de transport de marchandises pour certaines professions
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10859,16 +12066,16 @@ Finalité : Diminuer le coût d’utilisation des véhicules de transport de mar
 <!-- /tableau -->
 
 <!-- champs id=p177-c02 -->
-- **Création** 2020
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-152 à L. 421-155
-- **Mission et programme** Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
+- **Création** : 2020
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-152 à L. 421-155
+- **Mission et programme** : Écologie, développement et mobilité durables/ P203 Infrastructures et services de transports
 <!-- /champs -->
 
 ### Taxe sur la masse en ordre de marche sur les véhicules de tourisme
@@ -10877,7 +12084,10 @@ Finalité : Diminuer le coût d’utilisation des véhicules de transport de mar
 
 ##### 940101 – Exonération pour les véhicules accessibles en fauteuil roulant et pour les véhicules acquis par les personnes titulaires d’une carte d’invalidité
 
-<!-- tableau id=p177-t615 pages=177 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p177-t615 pages=177 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer les coûts d’acquisition des véhicules pour les personnes à mobilité réduite ou titulaires d’une carte d’invalidité
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10886,16 +12096,16 @@ Finalité : Diminuer les coûts d’acquisition des véhicules pour les personne
 <!-- /tableau -->
 
 <!-- champs id=p177-c03 -->
-- **Création** 2020
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 18 Véhicules
-- **Fiabilité du réalisé** Ordre de grandeur
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 421-76 et L. 421-80
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2020
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 18 Véhicules
+- **Fiabilité du réalisé** : Ordre de grandeur
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 421-76 et L. 421-80
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 <!-- p. 178 -->
@@ -10903,7 +12113,10 @@ Finalité : Diminuer les coûts d’acquisition des véhicules pour les personne
 
 ##### 940102 – Exonération pour les véhicules dont la source d’énergie est exclusivement l’électricité, l’hydrogène ou une combinaison des deux
 
-<!-- tableau id=p178-t155 pages=178 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p178-t155 pages=178 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Exonérer les véhicules dits « propres »
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10912,21 +12125,24 @@ Finalité : Exonérer les véhicules dits « propres »
 <!-- /tableau -->
 
 <!-- champs id=p178-c01 -->
-- **Création** 2020
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 362 342 Véhicules
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-79
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 362 342 Véhicules
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-79
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 940104 – Exonération pour les véhicules exclusivement affectés aux missions de protection des services d’incendie et de secours et des associations agréées de protection civile
 
-<!-- tableau id=p178-t353 pages=178 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p178-t353 pages=178 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux services de secours
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10935,23 +12151,26 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 <!-- /tableau -->
 
 <!-- champs id=p178-c02 -->
-- **Création** 2023
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-81-1
-- **Mission et programme** Sécurités/ P161 Sécurité civile
+- **Création** : 2023
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-81-1
+- **Mission et programme** : Sécurités/ P161 Sécurité civile
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 940201 – Abattement de 200 kg par enfant à charge ou accueilli au titre de l’aide sociale, lorsque le nombre d’enfants au sein du foyer est d’au moins trois
 
-<!-- tableau id=p178-t572 pages=178 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p178-t572 pages=178 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer le coût d’acquisition des véhicules pour les familles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10960,16 +12179,16 @@ Finalité : Diminuer le coût d’acquisition des véhicules pour les familles
 <!-- /tableau -->
 
 <!-- champs id=p178-c03 -->
-- **Création** 2020
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 421-81
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
+- **Création** : 2020
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 421-81
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P304 Inclusion sociale et protection des personnes
 <!-- /champs -->
 
 <!-- p. 179 -->
@@ -10977,7 +12196,10 @@ Finalité : Diminuer le coût d’acquisition des véhicules pour les familles
 
 ##### 940202 – Abattement de 500 kg pour les véhicules comportant au moins huit places assises dont disposent les personnes morales
 
-<!-- tableau id=p179-t155 pages=179 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p179-t155 pages=179 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser le transport collectif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -10986,21 +12208,24 @@ Finalité : Favoriser le transport collectif
 <!-- /tableau -->
 
 <!-- champs id=p179-c01 -->
-- **Création** 2020
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 11 673 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 421-77
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 11 673 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 421-77
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 940203 – Minoration du montant de la taxe de manière à ce que, cumulé avec le malus CO2, il n’excède pas le montant maximal dudit malus
 
-<!-- tableau id=p179-t353 pages=179 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p179-t353 pages=179 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Éviter d’entraver la production de certains véhicules lourds
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11009,21 +12234,24 @@ Finalité : Éviter d’entraver la production de certains véhicules lourds
 <!-- /tableau -->
 
 <!-- champs id=p179-c02 -->
-- **Création** 2020
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 384 Véhicules
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de minoration
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 421-74
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 384 Véhicules
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de minoration
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 421-74
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 940204 – Abattement de 100kg pour les véhicules hybrides non rechargeables à l’exclusion des micro-hybrides
 
-<!-- tableau id=p179-t540 pages=179 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p179-t540 pages=179 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer les coûts d’acquisition des véhicules hybrides
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11032,16 +12260,16 @@ Finalité : Diminuer les coûts d’acquisition des véhicules hybrides
 <!-- /tableau -->
 
 <!-- champs id=p179-c03 -->
-- **Création** 2024
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 670 098 Véhicules
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 421-79-1
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2024
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 670 098 Véhicules
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 421-79-1
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 <!-- p. 180 -->
@@ -11049,7 +12277,10 @@ Finalité : Diminuer les coûts d’acquisition des véhicules hybrides
 
 ##### 940205 – Abattement de 200 kg, dans la limite de 15 % de la masse en ordre de marche, pour les véhicules hybrides rechargeables présentant une autonomie en mode tout électrique supérieure à 50 km
 
-<!-- tableau id=p180-t155 pages=180 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p180-t155 pages=180 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : soutenir l’achat des véhicules les moins émissifs, qui n’entrent pas dans le champ de l’exonération prévue à l’article L. 421-79 CIBS
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11058,23 +12289,26 @@ Finalité : soutenir l’achat des véhicules les moins émissifs, qui n’entre
 <!-- /tableau -->
 
 <!-- champs id=p180-c01 -->
-- **Création** 2025
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 108 897 Véhicules
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-79-1
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2025
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 108 897 Véhicules
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-79-1
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ### Malus CO2 sur les véhicules de tourisme
 
 #### 970102 – Exonération pour les véhicules accessibles en fauteuil roulant et pour les véhicules acquis par les personnes titulaires d’une carte d’invalidité
 
-<!-- tableau id=p180-t439 pages=180 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p180-t439 pages=180 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes handicapées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11083,21 +12317,24 @@ Finalité : Aider les personnes handicapées
 <!-- /tableau -->
 
 <!-- champs id=p180-c02 -->
-- **Création** 2019
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 18 Véhicules
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-65 et L. 421-69
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2019
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 18 Véhicules
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-65 et L. 421-69
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 #### 970103 – Réduction des émissions de CO2, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 40 %, ou de deux CV, pour certains véhicules de tourisme dont la source d’énergie comprend le superéthanol E85
 
-<!-- tableau id=p180-t635 pages=180 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p180-t635 pages=180 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 970103 – Réduction des émissions de CO2, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 40 %, ou de deux CV, pour certains véhicules de tourisme dont la source d’énergie comprend le superéthanol E85
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11106,16 +12343,16 @@ Finalité : Aider les personnes handicapées
 <!-- /tableau -->
 
 <!-- champs id=p180-c03 -->
-- **Création** 2019
-- **Modification** 2020
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 11 301 Véhicules
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code des impositions sur les biens et les services L. 421-68
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2019
+- **Modification** : 2020
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 11 301 Véhicules
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code des impositions sur les biens et les services L. 421-68
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 <!-- p. 181 -->
@@ -11123,7 +12360,10 @@ Finalité : Aider les personnes handicapées
 
 #### 970104 – Réduction des émissions, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 20 grammes par kilomètre, ou d’un CV, par enfant à charge ou accueilli au titre de l’aide sociale, lorsque le nombre d’enfants au sein du foyer est d’au moins trois
 
-<!-- tableau id=p181-t166 pages=181 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p181-t166 pages=181 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les familles
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11132,21 +12372,24 @@ Finalité : Aider les familles
 <!-- /tableau -->
 
 <!-- champs id=p181-c01 -->
-- **Création** 2019
-- **Modification** 2024
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 2 710 Véhicules
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 421-70
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2019
+- **Modification** : 2024
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 2 710 Véhicules
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 421-70
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 #### 970105 – Réduction des émissions, ou de la puissance administrative, prises en compte dans le barème du malus à hauteur de 80 grammes par kilomètre, ou de 4 CV, pour les véhicules comportant au moins 8 places assises dont disposent les personnes morales
 
-<!-- tableau id=p181-t375 pages=181 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p181-t375 pages=181 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser le transport collectif
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11155,21 +12398,24 @@ Finalité : Favoriser le transport collectif
 <!-- /tableau -->
 
 <!-- champs id=p181-c02 -->
-- **Création** 2020
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 11 673 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-66
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2020
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 11 673 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-66
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 #### 970107 – Exonération pour les véhicules exclusivement affectés aux missions de protection des services d’incendie et de secours et des associations agréées de protection civile
 
-<!-- tableau id=p181-t573 pages=181 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p181-t573 pages=181 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux services de secours
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11178,16 +12424,16 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 <!-- /tableau -->
 
 <!-- champs id=p181-c03 -->
-- **Création** 2023
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 421-70-1
-- **Mission et programme** Sécurités/ P161 Sécurité civile
+- **Création** : 2023
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 421-70-1
+- **Mission et programme** : Sécurités/ P161 Sécurité civile
 <!-- /champs -->
 
 <!-- p. 182 -->
@@ -11199,7 +12445,10 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 
 ##### 990101 – Déductibilité de la composante "émissions dans l’air" des contributions ou dons de toute nature versés aux associations agréées de surveillance de la qualité de l’air
 
-<!-- tableau id=p182-t178 pages=182 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p182-t178 pages=182 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 990101 – Déductibilité de la composante "émissions dans l’air" des contributions ou dons de toute nature versés aux associations agréées de surveillance de la qualité de l’air
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11208,23 +12457,26 @@ Finalité : Diminuer les coûts d’acquisition des véhicules affectés aux ser
 <!-- /tableau -->
 
 <!-- champs id=p182-c01 -->
-- **Création** 1999
-- **Modification** 1999
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 514 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de déduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des douanes 266 decies-2
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 1999
+- **Modification** : 1999
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 514 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de déduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des douanes 266 decies-2
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 #### Tarifs réduits
 
 ##### 990201 – Tarif réduit de la taxe sur les déchets incinérés pour les résidus issus des opérations de tri performantes
 
-<!-- tableau id=p182-t386 pages=182 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p182-t386 pages=182 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11233,21 +12485,24 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /tableau -->
 
 <!-- champs id=p182-c02 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 37 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 433-89 et L. 433-90
-- **Mission et programme** Écologie, développement et mobilité durables/ P181 Prévention des risques
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 37 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 433-89 et L. 433-90
+- **Mission et programme** : Écologie, développement et mobilité durables/ P181 Prévention des risques
 <!-- /champs -->
 
 ##### 990202 – Tarifs réduits de la taxe sur les déchets mis en décharge applicables dans les collectivités d’outre-mer relevant de l’article 73 de la Constitution pour les déchets non dangereux
 
-<!-- tableau id=p182-t584 pages=182 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p182-t584 pages=182 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer le coût de gestion des déchets outre-mer
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11256,16 +12511,16 @@ Finalité : Diminuer le coût de gestion des déchets outre-mer
 <!-- /tableau -->
 
 <!-- champs id=p182-c03 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** 2034
-- **Fin d’incidence budgétaire** 2035
-- **Bénéficiaires** 7 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de tarifs réduits
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 433-62
-- **Mission et programme** Écologie, développement et mobilité durables/ P181 Prévention des risques
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : 2034
+- **Fin d’incidence budgétaire** : 2035
+- **Bénéficiaires** : 7 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de tarifs réduits
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 433-62
+- **Mission et programme** : Écologie, développement et mobilité durables/ P181 Prévention des risques
 <!-- /champs -->
 
 <!-- p. 183 -->
@@ -11273,7 +12528,10 @@ Finalité : Diminuer le coût de gestion des déchets outre-mer
 
 ##### 990203 – Tarifs réduits de la taxe sur les déchets mis en décharge applicables en Corse pour les déchets non dangereux
 
-<!-- tableau id=p183-t144 pages=183 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p183-t144 pages=183 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Diminuer le coût de gestion des déchets en Corse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11282,21 +12540,24 @@ Finalité : Diminuer le coût de gestion des déchets en Corse
 <!-- /tableau -->
 
 <!-- champs id=p183-c01 -->
-- **Création** 2025
-- **Modification** 2026
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de tarif réduit
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 433-61
-- **Mission et programme** Écologie, développement et mobilité durables/ P181 Prévention des risques
+- **Création** : 2025
+- **Modification** : 2026
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de tarif réduit
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 433-61
+- **Mission et programme** : Écologie, développement et mobilité durables/ P181 Prévention des risques
 <!-- /champs -->
 
 ##### 990204 – Tarifs réduits de la taxe sur les déchets incinérés applicables en Corse pour les déchets non dangereux
 
-<!-- tableau id=p183-t331 pages=183 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p183-t331 pages=183 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Prendre en compte les spécificités de la Corse dans la gestion des déchets non dangereux
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11305,21 +12566,24 @@ Finalité : Prendre en compte les spécificités de la Corse dans la gestion des
 <!-- /tableau -->
 
 <!-- champs id=p183-c02 -->
-- **Création** 2026
-- **Modification**
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Taxation des déchets réceptionnés dans une installation de traitement thermique en fonction de la nature des déchets et de la performance énergétique de l’installation
-- **Méthode de chiffrage**
-- **Référence** code des impositions sur les biens et les services L. 433-92 du CIBS
-- **Mission et programme** Écologie, développement et mobilité durables/ P181 Prévention des risques
+- **Création** : 2026
+- **Modification** :
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Taxation des déchets réceptionnés dans une installation de traitement thermique en fonction de la nature des déchets et de la performance énergétique de l’installation
+- **Méthode de chiffrage** :
+- **Référence** : code des impositions sur les biens et les services L. 433-92 du CIBS
+- **Mission et programme** : Écologie, développement et mobilité durables/ P181 Prévention des risques
 <!-- /champs -->
 
 ##### 990205 – Tarifs réduits de la taxe sur les déchets incinérés applicables dans les collectivités d’outre-mer relevant de l’article 73 de la Constitution pour les déchets non dangereux
 
-<!-- tableau id=p183-t538 pages=183 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p183-t538 pages=183 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Prendre en compte les spécificités ultramarines dans la gestion des déchets non dangereux
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11328,16 +12592,16 @@ Finalité : Prendre en compte les spécificités ultramarines dans la gestion de
 <!-- /tableau -->
 
 <!-- champs id=p183-c03 -->
-- **Création** 2026
-- **Modification**
-- **Fin du fait générateur** 2034
-- **Fin d’incidence budgétaire** 2035
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Taxation des déchets réceptionnés dans une installation de traitement thermique en fonction de la nature des déchets
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 433-93
-- **Mission et programme** Écologie, développement et mobilité durables/ P181 Prévention des risques
+- **Création** : 2026
+- **Modification** :
+- **Fin du fait générateur** : 2034
+- **Fin d’incidence budgétaire** : 2035
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Taxation des déchets réceptionnés dans une installation de traitement thermique en fonction de la nature des déchets
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 433-93
+- **Mission et programme** : Écologie, développement et mobilité durables/ P181 Prévention des risques
 <!-- /champs -->
 
 <!-- p. 184 -->
@@ -11347,7 +12611,10 @@ Finalité : Prendre en compte les spécificités ultramarines dans la gestion de
 
 ##### 990301 – Exonération de la taxe sur les déchets incinérés pour les déchets non dangereux réceptionnés dans une installation classée autorisée au titre de la co-incinération
 
-<!-- tableau id=p184-t171 pages=184 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p184-t171 pages=184 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Soutien aux procédés de productions recourant à la co-incinération
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11356,16 +12623,16 @@ Finalité : Soutien aux procédés de productions recourant à la co-incinérati
 <!-- /tableau -->
 
 <!-- champs id=p184-c01 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 4 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code des impositions sur les biens et les services L. 433-78
-- **Mission et programme** Écologie, développement et mobilité durables/ P181 Prévention des risques
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 4 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code des impositions sur les biens et les services L. 433-78
+- **Mission et programme** : Écologie, développement et mobilité durables/ P181 Prévention des risques
 <!-- /champs -->
 
 <!-- p. 185 -->
@@ -11379,7 +12646,10 @@ Finalité : Soutien aux procédés de productions recourant à la co-incinérati
 
 ##### 040101 – Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI
 
-<!-- tableau id=p185-t286 pages=185 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p185-t286 pages=185 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (espaces ruraux)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11388,21 +12658,24 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /tableau -->
 
 <!-- champs id=p185-c01 -->
-- **Création** 2009
-- **Modification** 2025
-- **Fin du fait générateur** 2023
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 1 880 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1465 A, 1586 nonies-III
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2009
+- **Modification** : 2025
+- **Fin du fait générateur** : 2023
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 1 880 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1465 A, 1586 nonies-III
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 040107 – Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l’absence de délibération contraire d’une commune ou d’un établissement public de coopération intercommunale
 
-<!-- tableau id=p185-t518 pages=185 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p185-t518 pages=185 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11411,16 +12684,16 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p185-c02 -->
-- **Création** 2009
-- **Modification** 2025
-- **Fin du fait générateur** 2014
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 4 672 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1466 A-I sexies, 1586 nonies-III
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2009
+- **Modification** : 2025
+- **Fin du fait générateur** : 2014
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 4 672 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1466 A-I sexies, 1586 nonies-III
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 <!-- p. 186 -->
@@ -11428,7 +12701,10 @@ Finalité : Aider certains espaces géographiques (urbains)
 
 ##### 040108 – Abattement en faveur des entreprises dont les établissements situés dans les départements d’outre-mer peuvent bénéficier d’un abattement sur leurs bases nettes imposables à la CFE
 
-<!-- tableau id=p186-t155 pages=186 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p186-t155 pages=186 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11437,21 +12713,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p186-c01 -->
-- **Création** 2009
-- **Modification** 2025
-- **Fin du fait générateur** 2023
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 3 360 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1466 F, 1586 nonies-IV
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2009
+- **Modification** : 2025
+- **Fin du fait générateur** : 2023
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 3 360 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1466 F, 1586 nonies-IV
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 040109 – Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2015 dans un quartier prioritaire de la politique de la ville (QPV) ou créés ou étendues entre le 1er janvier 2015 et le 31 décembre 2023 dans un QPV peuvent être exonérés de CFE
 
-<!-- tableau id=p186-t364 pages=186 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p186-t364 pages=186 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11460,21 +12739,24 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p186-c02 -->
-- **Création** 2014
-- **Modification** 2025
-- **Fin du fait générateur** 2023
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 543 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 1466 A-I septies, 1586 nonies-III
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2014
+- **Modification** : 2025
+- **Fin du fait générateur** : 2023
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 543 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 1466 A-I septies, 1586 nonies-III
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 ##### 040110 – Exonération de cotisation sur la valeur ajoutée en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes
 
-<!-- tableau id=p186-t573 pages=186 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p186-t573 pages=186 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur de la presse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11483,16 +12765,16 @@ Finalité : Aider le secteur de la presse
 <!-- /tableau -->
 
 <!-- champs id=p186-c03 -->
-- **Création** 2016
-- **Modification** 2025
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 1 980 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1458 bis, 1586 ter
-- **Mission et programme** Médias, livre et industries culturelles/ P180 Presse et médias
+- **Création** : 2016
+- **Modification** : 2025
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 1 980 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1458 bis, 1586 ter
+- **Mission et programme** : Médias, livre et industries culturelles/ P180 Presse et médias
 <!-- /champs -->
 
 <!-- p. 187 -->
@@ -11500,7 +12782,10 @@ Finalité : Aider le secteur de la presse
 
 ##### 040111 – Exonération en faveur des établissements créés dans un bassin urbain à dynamiser (BUD) pouvant bénéficier de l’exonération de CFE
 
-<!-- tableau id=p187-t155 pages=187 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p187-t155 pages=187 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11509,21 +12794,24 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p187-c01 -->
-- **Création** 2017
-- **Modification** 2025
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 90 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 1463 A et 1586 ter
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2017
+- **Modification** : 2025
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 90 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 1463 A et 1586 ter
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 040112 – Exonération en faveur des établissements dans une zone de développement prioritaire (ZDP) pouvant bénéficier de l’exonération de CFE
 
-<!-- tableau id=p187-t340 pages=187 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p187-t340 pages=187 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 040112 – Exonération en faveur des établissements dans une zone de développement prioritaire (ZDP) pouvant bénéficier de l’exonération de CFE
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11532,21 +12820,24 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p187-c02 -->
-- **Création** 2018
-- **Modification** 2025
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1463 B et 1586 ter
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2018
+- **Modification** : 2025
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1463 B et 1586 ter
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 040113 – Exonération en faveur des établissements exerçant une activité commerciale dans une zone de revitalisation des commerces en milieu rural (ZoRCoMiR) pouvant bénéficier de l’exonération de cotisation foncière des entreprises
 
-<!-- tableau id=p187-t548 pages=187 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p187-t548 pages=187 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (espaces ruraux)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11555,16 +12846,16 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /tableau -->
 
 <!-- champs id=p187-c03 -->
-- **Création** 2019
-- **Modification** 2023
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 0 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1464 G et 1586 ter
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2019
+- **Modification** : 2023
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 0 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1464 G et 1586 ter
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 188 -->
@@ -11576,7 +12867,10 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 
 ##### 050101 – Exonération en faveur des personnes âgées ou de condition modeste
 
-<!-- tableau id=p188-t181 pages=188 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p188-t181 pages=188 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes âgées ou modestes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11585,21 +12879,24 @@ Finalité : Aider les personnes âgées ou modestes
 <!-- /tableau -->
 
 <!-- champs id=p188-c01 -->
-- **Création** 1965
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 1 690 000 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1390, 1391, 1391 B bis
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 1965
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 1 690 000 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1390, 1391, 1391 B bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 050102 – Exonération en faveur des immeubles à caractère social
 
-<!-- tableau id=p188-t368 pages=188 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p188-t368 pages=188 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11608,21 +12905,24 @@ Finalité : Aider le secteur immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p188-c02 -->
-- **Création** 1936
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 2 720 000 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1384, 1384-0 A, 1384 A à D
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1936
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 2 720 000 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1384, 1384-0 A, 1384 A à D
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 050106 – Abattement en faveur des immeubles en ZUS (jusqu’en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016)
 
-<!-- tableau id=p188-t566 pages=188 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p188-t566 pages=188 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11631,16 +12931,16 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p188-c03 -->
-- **Création** 2000
-- **Modification** 2024
-- **Fin du fait générateur** 2030
-- **Fin d’incidence budgétaire** 2031
-- **Bénéficiaires** 2 220 000 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1388 bis
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2000
+- **Modification** : 2024
+- **Fin du fait générateur** : 2030
+- **Fin d’incidence budgétaire** : 2031
+- **Bénéficiaires** : 2 220 000 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1388 bis
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 <!-- p. 189 -->
@@ -11648,7 +12948,10 @@ Finalité : Aider certains espaces géographiques (urbains)
 
 ##### 050107 – Abattement en faveur des immeubles anti-sismiques des départements d’outre-mer
 
-<!-- tableau id=p189-t144 pages=189 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p189-t144 pages=189 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11657,21 +12960,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p189-c01 -->
-- **Création** 2003
-- **Modification** 2016
-- **Fin du fait générateur** 2021
-- **Fin d’incidence budgétaire** 2026
-- **Bénéficiaires** 903 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1388 ter
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2003
+- **Modification** : 2016
+- **Fin du fait générateur** : 2021
+- **Fin d’incidence budgétaire** : 2026
+- **Bénéficiaires** : 903 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1388 ter
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 050109 – Abattement sur la base d’imposition des établissements situés dans les zones franches d’activité nouvelle génération (ZFANG) dans les départements d’outre-mer
 
-<!-- tableau id=p189-t342 pages=189 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p189-t342 pages=189 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11680,21 +12986,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p189-c02 -->
-- **Création** 2009
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 5 023 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1388 quinquies
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2009
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 5 023 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1388 quinquies
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 050110 – Exonération des immeubles situés dans un quartier prioritaire de la politique de la ville (QPV) et rattachés à un établissement implanté dans un QPV pouvant bénéficier de l’exonération de cotisation foncière des entreprises
 
-<!-- tableau id=p189-t540 pages=189 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p189-t540 pages=189 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11703,16 +13012,16 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p189-c03 -->
-- **Création** 2014
-- **Modification** 2026
-- **Fin du fait générateur** 2030
-- **Fin d’incidence budgétaire** 2036
-- **Bénéficiaires** 827 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absent du barème de impôts locaux
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1383 C ter
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2014
+- **Modification** : 2026
+- **Fin du fait générateur** : 2030
+- **Fin d’incidence budgétaire** : 2036
+- **Bénéficiaires** : 827 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absent du barème de impôts locaux
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1383 C ter
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 <!-- p. 190 -->
@@ -11720,7 +13029,10 @@ Finalité : Aider certains espaces géographiques (urbains)
 
 ##### 050111 – Exonération des immeubles situés dans un bassin urbain à dynamiser (BUD) et rattachés à un établissement implanté dans un BUD pouvant bénéficier de l’exonération de CFE
 
-<!-- tableau id=p190-t155 pages=190 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p190-t155 pages=190 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11729,21 +13041,24 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p190-c01 -->
-- **Création** 2017
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2039
-- **Bénéficiaires** 99 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1383 F
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2017
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2039
+- **Bénéficiaires** : 99 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1383 F
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ##### 050112 – Exonération des immeubles situés dans une zone de développement prioritaire (ZDP) et rattachés à un établissement implanté dans une ZDP pouvant bénéficier de l’exonération de CFE
 
-<!-- tableau id=p190-t353 pages=190 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p190-t353 pages=190 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11752,21 +13067,24 @@ Finalité : Aider certains espaces géographiques
 <!-- /tableau -->
 
 <!-- champs id=p190-c02 -->
-- **Création** 2018
-- **Modification** 2023
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** 0 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1383 J
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2018
+- **Modification** : 2023
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : 0 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1383 J
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 050113 – Exonération des immeubles situés dans une zone de revitalisation des commerces en milieu rural (ZoRCoMiR) et rattachés à un établissement implanté dans une ZoRCoMiR pouvant bénéficier de l’exonération de cotisation foncière des entreprises
 
-<!-- tableau id=p190-t562 pages=190 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p190-t562 pages=190 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (espaces ruraux)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11775,16 +13093,16 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /tableau -->
 
 <!-- champs id=p190-c03 -->
-- **Création** 2019
-- **Modification** 2023
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 0 Locaux
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1382 I
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2019
+- **Modification** : 2023
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 0 Locaux
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1382 I
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 191 -->
@@ -11794,7 +13112,10 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 
 ##### 050201 – Dégrèvement d’office en faveur des personnes de condition modeste 65-75 ans
 
-<!-- tableau id=p191-t160 pages=191 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p191-t160 pages=191 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes âgées et modestes
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11803,21 +13124,24 @@ Finalité : Aider les personnes âgées et modestes
 <!-- /tableau -->
 
 <!-- champs id=p191-c01 -->
-- **Création** 2000
-- **Modification** 2023
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 413 003 Ménages
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1391 B, 1391 B bis
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2000
+- **Modification** : 2023
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 413 003 Ménages
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1391 B, 1391 B bis
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 050202 – Dépenses pour faciliter l’accessibilité pour personnes handicapées
 
-<!-- tableau id=p191-t346 pages=191 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p191-t346 pages=191 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les personnes handicapées
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11826,21 +13150,24 @@ Finalité : Aider les personnes handicapées
 <!-- /tableau -->
 
 <!-- champs id=p191-c02 -->
-- **Création** 2001
-- **Modification** 2010
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 10 783 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 1391 C
-- **Mission et programme** Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
+- **Création** : 2001
+- **Modification** : 2010
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 10 783 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 1391 C
+- **Mission et programme** : Solidarité, insertion et égalité des chances/ P157 Handicap et dépendance
 <!-- /champs -->
 
 ##### 050203 – Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques
 
-<!-- tableau id=p191-t533 pages=191 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p191-t533 pages=191 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11849,16 +13176,16 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 <!-- /tableau -->
 
 <!-- champs id=p191-c03 -->
-- **Création** 2003
-- **Modification** 2010
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 21 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données autres que fiscales
-- **Référence** code général des impôts 1391 D
-- **Mission et programme** Écologie, développement et mobilité durables/ P181 Prévention des risques
+- **Création** : 2003
+- **Modification** : 2010
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 21 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données autres que fiscales
+- **Référence** : code général des impôts 1391 D
+- **Mission et programme** : Écologie, développement et mobilité durables/ P181 Prévention des risques
 <!-- /champs -->
 
 <!-- p. 192 -->
@@ -11866,7 +13193,10 @@ Finalité : Aider les entreprises pour leurs travaux de prévention de risques
 
 ##### 050204 – Dégrèvement égal au quart des dépenses à raison des travaux d’économie d’énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
-<!-- tableau id=p192-t155 pages=192 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p192-t155 pages=192 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier public pour travaux d’économies d’énergie
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11875,16 +13205,16 @@ Finalité : Aider le secteur immobilier public pour travaux d’économies d’�
 <!-- /tableau -->
 
 <!-- champs id=p192-c01 -->
-- **Création** 2005
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 7 029 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1391 E
-- **Mission et programme** Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
+- **Création** : 2005
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 7 029 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1391 E
+- **Mission et programme** : Écologie, développement et mobilité durables/ P174 Énergie, climat et après-mines
 <!-- /champs -->
 
 ### Taxe foncière sur les propriétés non bâties
@@ -11893,7 +13223,10 @@ Finalité : Aider le secteur immobilier public pour travaux d’économies d’�
 
 ##### 060102 – Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 30 %
 
-<!-- tableau id=p192-t417 pages=192 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p192-t417 pages=192 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11902,21 +13235,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p192-c02 -->
-- **Création** 2005
-- **Modification** 2025
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1394 B bis
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 2005
+- **Modification** : 2025
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1394 B bis
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 060103 – Exonération en faveur des terrains plantés en bois
 
-<!-- tableau id=p192-t604 pages=192 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p192-t604 pages=192 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur sylvicole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11925,16 +13261,16 @@ Finalité : Aider le secteur sylvicole
 <!-- /tableau -->
 
 <!-- champs id=p192-c03 -->
-- **Création** 1941
-- **Modification** 2001
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 451 000 Parcelles
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1395
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1941
+- **Modification** : 2001
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 451 000 Parcelles
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1395
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 193 -->
@@ -11942,7 +13278,10 @@ Finalité : Aider le secteur sylvicole
 
 ##### 060104 – Exonération totale en faveur des terres agricoles situées en Corse
 
-<!-- tableau id=p193-t144 pages=193 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p193-t144 pages=193 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Corse)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11951,21 +13290,24 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p193-c01 -->
-- **Création** 1994
-- **Modification** 1994
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1394 B
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1994
+- **Modification** : 1994
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1394 B
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 060105 – Exonération en faveur des zones humides
 
-<!-- tableau id=p193-t317 pages=193 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p193-t317 pages=193 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 060105 – Exonération en faveur des zones humides
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11974,21 +13316,24 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p193-c02 -->
-- **Création** 2016
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2032
-- **Bénéficiaires** 0 Parcelles
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 1395 B bis
-- **Mission et programme** Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
+- **Création** : 2016
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2032
+- **Bénéficiaires** : 0 Parcelles
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 1395 B bis
+- **Mission et programme** : Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
 <!-- /champs -->
 
 ##### 060106 – Exonération en faveur des parcelles Natura 2000
 
-<!-- tableau id=p193-t504 pages=193 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p193-t504 pages=193 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Favoriser la protection des espaces naturels
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -11997,16 +13342,16 @@ Finalité : Favoriser la protection des espaces naturels
 <!-- /tableau -->
 
 <!-- champs id=p193-c03 -->
-- **Création** 2005
-- **Modification** 2005
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 56 000 Parcelles
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1395 E
-- **Mission et programme** Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
+- **Création** : 2005
+- **Modification** : 2005
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 56 000 Parcelles
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1395 E
+- **Mission et programme** : Écologie, développement et mobilité durables/ P113 Paysages, eau et biodiversité
 <!-- /champs -->
 
 <!-- p. 194 -->
@@ -12014,7 +13359,10 @@ Finalité : Favoriser la protection des espaces naturels
 
 ##### 060108 – Exonération partielle des terres agricoles situées dans les départements d’outre-mer
 
-<!-- tableau id=p194-t144 pages=194 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p194-t144 pages=194 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12023,23 +13371,26 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p194-c01 -->
-- **Création** 2009
-- **Modification** 2018
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 209 600 Parcelles
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1395 H
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2009
+- **Modification** : 2018
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 209 600 Parcelles
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1395 H
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 #### Dégrèvements à la charge de l’État
 
 ##### 060201 – Pertes de récoltes ou de bétail
 
-<!-- tableau id=p194-t351 pages=194 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p194-t351 pages=194 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12048,21 +13399,24 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p194-c02 -->
-- **Création** 1807
-- **Modification** 2000
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 837 000 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1398
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1807
+- **Modification** : 2000
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 837 000 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1398
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ##### 060202 – Dégrèvement pour les associations foncières pastorales
 
-<!-- tableau id=p194-t538 pages=194 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p194-t538 pages=194 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12071,16 +13425,16 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p194-c03 -->
-- **Création** 1995
-- **Modification** 2024
-- **Fin du fait générateur** 2029
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 1 912 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1398 A
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1995
+- **Modification** : 2024
+- **Fin du fait générateur** : 2029
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 1 912 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1398 A
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 <!-- p. 195 -->
@@ -12088,7 +13442,10 @@ Finalité : Aider le secteur agricole
 
 ##### 060203 – Dégrèvement d’office jeunes agriculteurs
 
-<!-- tableau id=p195-t144 pages=195 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p195-t144 pages=195 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur agricole
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12097,16 +13454,16 @@ Finalité : Aider le secteur agricole
 <!-- /tableau -->
 
 <!-- champs id=p195-c01 -->
-- **Création** 1991
-- **Modification** 2001
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 50 080 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1647-00 bis
-- **Mission et programme** Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Création** : 1991
+- **Modification** : 2001
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 50 080 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1647-00 bis
+- **Mission et programme** : Agriculture et alimentation/ P149 Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
 <!-- /champs -->
 
 ### Taxe d’habitation
@@ -12115,7 +13472,10 @@ Finalité : Aider le secteur agricole
 
 ##### 070201 – Dégrèvement d’office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées
 
-<!-- tableau id=p195-t417 pages=195 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p195-t417 pages=195 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur immobilier social
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12124,21 +13484,24 @@ Finalité : Aider le secteur immobilier social
 <!-- /tableau -->
 
 <!-- champs id=p195-c02 -->
-- **Création** 1998
-- **Modification** 2025
-- **Fin du fait générateur** 2025
-- **Fin d’incidence budgétaire** 2025
-- **Bénéficiaires** 26 300 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1414-II
-- **Mission et programme** Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
+- **Création** : 1998
+- **Modification** : 2025
+- **Fin du fait générateur** : 2025
+- **Fin d’incidence budgétaire** : 2025
+- **Bénéficiaires** : 26 300 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1414-II
+- **Mission et programme** : Cohésion des territoires/ P135 Urbanisme, territoires et amélioration de l’habitat
 <!-- /champs -->
 
 ##### 070205 – Dégrèvement au bénéfice des non-résidents au titre de l’année de leur retour en France d’un pays pour lequel un appel à quitter la zone ou une opération de retour collectif a été décidé
 
-<!-- tableau id=p195-t615 pages=195 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p195-t615 pages=195 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Faciliter le retour en France des non-résidents provenant d’une zone de crise
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12147,16 +13510,16 @@ Finalité : Faciliter le retour en France des non-résidents provenant d’une z
 <!-- /tableau -->
 
 <!-- champs id=p195-c03 -->
-- **Création** 2024
-- **Modification**
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** Non déterminé
-- **Fiabilité du réalisé**
-- **Norme fiscale de référence** Absence de dégrèvement
-- **Méthode de chiffrage**
-- **Référence** code général des impôts 1414 A
-- **Mission et programme** Action extérieure de l’État/ P151 Français à l’étranger et affaires consulaires
+- **Création** : 2024
+- **Modification** :
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : Non déterminé
+- **Fiabilité du réalisé** :
+- **Norme fiscale de référence** : Absence de dégrèvement
+- **Méthode de chiffrage** :
+- **Référence** : code général des impôts 1414 A
+- **Mission et programme** : Action extérieure de l’État/ P151 Français à l’étranger et affaires consulaires
 <!-- /champs -->
 
 <!-- p. 196 -->
@@ -12168,7 +13531,10 @@ Finalité : Faciliter le retour en France des non-résidents provenant d’une z
 
 ##### 090101 – Exonération en faveur de certaines opérations réalisées dans les ZRR
 
-<!-- tableau id=p196-t181 pages=196 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p196-t181 pages=196 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (espaces ruraux)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12177,21 +13543,24 @@ Finalité : Aider certains espaces géographiques (espaces ruraux)
 <!-- /tableau -->
 
 <!-- champs id=p196-c01 -->
-- **Création** 2009
-- **Modification** 2023
-- **Fin du fait générateur** 2024
-- **Fin d’incidence budgétaire** 2030
-- **Bénéficiaires** 25 898 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1465 A
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2009
+- **Modification** : 2023
+- **Fin du fait générateur** : 2024
+- **Fin d’incidence budgétaire** : 2030
+- **Bénéficiaires** : 25 898 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1465 A
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 090104 – Réduction de 25 % des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales
 
-<!-- tableau id=p196-t379 pages=196 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p196-t379 pages=196 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Corse)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12200,21 +13569,24 @@ Finalité : Aider certains espaces géographiques (Corse)
 <!-- /tableau -->
 
 <!-- champs id=p196-c02 -->
-- **Création** 2009
-- **Modification** 2009
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 32 301 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence de réduction
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1472 A ter
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2009
+- **Modification** : 2009
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 32 301 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence de réduction
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1472 A ter
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 ##### 090107 – Exonération en faveur des établissements existants au 1er janvier 2006 dans les zones franches urbaines (ZFU) de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de ZFU
 
-<!-- tableau id=p196-t588 pages=196 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p196-t588 pages=196 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (espaces urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12223,16 +13595,16 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /tableau -->
 
 <!-- champs id=p196-c03 -->
-- **Création** 2009
-- **Modification** 2011
-- **Fin du fait générateur** 2014
-- **Fin d’incidence budgétaire** 2029
-- **Bénéficiaires** 3 939 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1466 A-I sexies
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2009
+- **Modification** : 2011
+- **Fin du fait générateur** : 2014
+- **Fin d’incidence budgétaire** : 2029
+- **Bénéficiaires** : 3 939 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1466 A-I sexies
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 <!-- p. 197 -->
@@ -12240,7 +13612,10 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 
 ##### 090108 – Abattement sur la base nette imposable des établissements situés dans les zones franches d’activité nouvelle génération (ZFANG) dans les départements d’outre-mer
 
-<!-- tableau id=p197-t155 pages=197 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p197-t155 pages=197 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (Outre-mer)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12249,21 +13624,24 @@ Finalité : Aider certains espaces géographiques (Outre-mer)
 <!-- /tableau -->
 
 <!-- champs id=p197-c01 -->
-- **Création** 2009
-- **Modification** 2026
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 10 634 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’abattement
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1466 F
-- **Mission et programme** Outre-mer/ P123 Conditions de vie outre-mer
+- **Création** : 2009
+- **Modification** : 2026
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 10 634 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’abattement
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1466 F
+- **Mission et programme** : Outre-mer/ P123 Conditions de vie outre-mer
 <!-- /champs -->
 
 ##### 090109 – Exonération en faveur des établissements commerciaux créés ou étendus entre le 1er janvier 2017 et le 31 décembre 2025 dans un quartier prioritaire de la politique de la ville (QPV) et des établissements commerciaux, artisanaux et de santé créés ou repris entre le 1er janvier 2026 et le 31 décembre 2030 dans un QPV
 
-<!-- tableau id=p197-t375 pages=197 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p197-t375 pages=197 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (espaces urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12272,21 +13650,24 @@ Finalité : Aider certains espaces géographiques (espaces urbains)
 <!-- /tableau -->
 
 <!-- champs id=p197-c02 -->
-- **Création** 2014
-- **Modification** 2026
-- **Fin du fait générateur** 2030
-- **Fin d’incidence budgétaire** 2039
-- **Bénéficiaires** 4 226 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1466 A I septies
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2014
+- **Modification** : 2026
+- **Fin du fait générateur** : 2030
+- **Fin d’incidence budgétaire** : 2039
+- **Bénéficiaires** : 4 226 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1466 A I septies
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 ##### 090110 – Exonération en faveur des entreprises dont les établissements vendent au public des écrits périodiques en qualité de mandataires inscrits à la commission du réseau de la diffusion de la presse et revêtent la qualité de diffuseurs de presse spécialistes
 
-<!-- tableau id=p197-t584 pages=197 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p197-t584 pages=197 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider le secteur de la presse
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12295,16 +13676,16 @@ Finalité : Aider le secteur de la presse
 <!-- /tableau -->
 
 <!-- champs id=p197-c03 -->
-- **Création** 2016
-- **Modification** 2021
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 4 798 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1458 bis
-- **Mission et programme** Médias, livre et industries culturelles/ P180 Presse et médias
+- **Création** : 2016
+- **Modification** : 2021
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 4 798 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1458 bis
+- **Mission et programme** : Médias, livre et industries culturelles/ P180 Presse et médias
 <!-- /champs -->
 
 <!-- p. 198 -->
@@ -12312,7 +13693,10 @@ Finalité : Aider le secteur de la presse
 
 ##### 090111 – Exonération en faveur des établissements créés dans un bassin urbain à dynamiser (BUD)
 
-<!-- tableau id=p198-t144 pages=198 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p198-t144 pages=198 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques (urbains)
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12321,21 +13705,24 @@ Finalité : Aider certains espaces géographiques (urbains)
 <!-- /tableau -->
 
 <!-- champs id=p198-c01 -->
-- **Création** 2017
-- **Modification** 2026
-- **Fin du fait générateur** 2028
-- **Fin d’incidence budgétaire** 2039
-- **Bénéficiaires** 850 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1463 A
-- **Mission et programme** Cohésion des territoires/ P147 Politique de la ville
+- **Création** : 2017
+- **Modification** : 2026
+- **Fin du fait générateur** : 2028
+- **Fin d’incidence budgétaire** : 2039
+- **Bénéficiaires** : 850 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1463 A
+- **Mission et programme** : Cohésion des territoires/ P147 Politique de la ville
 <!-- /champs -->
 
 ##### 090112 – Exonération de la cotisation minimum de CFE des redevables réalisant un très faible chiffre d’affaires
 
-<!-- tableau id=p198-t331 pages=198 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p198-t331 pages=198 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider les entreprises
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12344,21 +13731,24 @@ Finalité : Aider les entreprises
 <!-- /tableau -->
 
 <!-- champs id=p198-c02 -->
-- **Création** 2017
-- **Modification** 2017
-- **Fin du fait générateur** non borné
-- **Fin d’incidence budgétaire** non bornée
-- **Bénéficiaires** 2 120 562 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Simulation
-- **Référence** code général des impôts 1647 D
-- **Mission et programme** Économie/ P134 Développement des entreprises et régulations
+- **Création** : 2017
+- **Modification** : 2017
+- **Fin du fait générateur** : non borné
+- **Fin d’incidence budgétaire** : non bornée
+- **Bénéficiaires** : 2 120 562 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Simulation
+- **Référence** : code général des impôts 1647 D
+- **Mission et programme** : Économie/ P134 Développement des entreprises et régulations
 <!-- /champs -->
 
 ##### 090113 – Exonération en faveur des établissements créés dans une zone de développement prioritaire (ZDP)
 
-<!-- tableau id=p198-t518 pages=198 unite="millions d’euros" titre="Impact budgétaire (en millions d’euros)" -->
+<!-- tableau id=p198-t518 pages=198 -->
+- **Titre** : Impact budgétaire (en millions d’euros)
+- **Unité** : millions d’euros
+
 Finalité : Aider certains espaces géographiques
 
 | Réalisation › 2025 | Prévision › 2026 | Prévision › 2027 |
@@ -12367,16 +13757,16 @@ Finalité : Aider certains espaces géographiques
 <!-- /tableau -->
 
 <!-- champs id=p198-c03 -->
-- **Création** 2018
-- **Modification** 2026
-- **Fin du fait générateur** 2027
-- **Fin d’incidence budgétaire** 2038
-- **Bénéficiaires** 3 Entreprises
-- **Fiabilité du réalisé** Très bonne
-- **Norme fiscale de référence** Absence d’exonération
-- **Méthode de chiffrage** Reconstitution de base taxable à partir de données déclaratives fiscales
-- **Référence** code général des impôts 1463 B
-- **Mission et programme** Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
+- **Création** : 2018
+- **Modification** : 2026
+- **Fin du fait générateur** : 2027
+- **Fin d’incidence budgétaire** : 2038
+- **Bénéficiaires** : 3 Entreprises
+- **Fiabilité du réalisé** : Très bonne
+- **Norme fiscale de référence** : Absence d’exonération
+- **Méthode de chiffrage** : Reconstitution de base taxable à partir de données déclaratives fiscales
+- **Référence** : code général des impôts 1463 B
+- **Mission et programme** : Cohésion des territoires/ P112 Impulsion et coordination de la politique d’aménagement du territoire
 <!-- /champs -->
 
 <!-- p. 199 -->
@@ -12394,10 +13784,9 @@ Les listes suivantes constituent un extrait du support dématérialisé intitul�
 
 ### Action extérieure de l’État
 
-#### P151 – Français à l’étranger et affaires consulaires
-
-<!-- tableau id=p200-t303 pages=200 unite="(en millions d’euros)" -->
-P151 – Français à l’étranger et affaires consulaires
+<!-- tableau id=p200-t303 pages=200 -->
+- **Titre** : P151 – Français à l’étranger et affaires consulaires
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12406,10 +13795,9 @@ P151 – Français à l’étranger et affaires consulaires
 
 ### Agriculture et alimentation
 
-#### P149 – Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
-
-<!-- tableau id=p200-t425 pages=200-201 unite="(en millions d’euros)" -->
-P149 – Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+<!-- tableau id=p200-t425 pages=200-201 -->
+- **Titre** : P149 – Compétitivité et durabilité de l’agriculture et de l’agroalimentaire
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12452,10 +13840,9 @@ P149 – Compétitivité et durabilité de l’agriculture et de l’agroaliment
 
 ### Aide publique au développement
 
-#### P110 – Aide économique et financière au développement
-
-<!-- tableau id=p201-t478 pages=201 unite="(en millions d’euros)" -->
-P110 – Aide économique et financière au développement
+<!-- tableau id=p201-t478 pages=201 -->
+- **Titre** : P110 – Aide économique et financière au développement
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12464,10 +13851,9 @@ P110 – Aide économique et financière au développement
 
 ### Culture
 
-#### P175 – Patrimoines
-
-<!-- tableau id=p201-t600 pages=201-202 unite="(en millions d’euros)" -->
-P175 – Patrimoines
+<!-- tableau id=p201-t600 pages=201-202 -->
+- **Titre** : P175 – Patrimoines
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12488,10 +13874,9 @@ P175 – Patrimoines
 <!-- p. 202 -->
 <!-- entete-page: 202 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-#### P131 – Création
-
-<!-- tableau id=p202-t296 pages=202 unite="(en millions d’euros)" -->
-P131 – Création
+<!-- tableau id=p202-t296 pages=202 -->
+- **Titre** : P131 – Création
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12511,10 +13896,9 @@ P131 – Création
 
 ### Défense
 
-#### P178 – Préparation et emploi des forces
-
-<!-- tableau id=p202-t625 pages=202 unite="(en millions d’euros)" -->
-P178 – Préparation et emploi des forces
+<!-- tableau id=p202-t625 pages=202 -->
+- **Titre** : P178 – Préparation et emploi des forces
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12525,10 +13909,9 @@ P178 – Préparation et emploi des forces
 <!-- p. 203 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 203 -->
 
-#### P212 – Soutien de la politique de la défense
-
-<!-- tableau id=p203-t156 pages=203 unite="(en millions d’euros)" -->
-P212 – Soutien de la politique de la défense
+<!-- tableau id=p203-t156 pages=203 -->
+- **Titre** : P212 – Soutien de la politique de la défense
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12539,10 +13922,9 @@ P212 – Soutien de la politique de la défense
 
 ### Économie
 
-#### P134 – Développement des entreprises et régulations
-
-<!-- tableau id=p203-t358 pages=203-205 unite="(en millions d’euros)" -->
-P134 – Développement des entreprises et régulations
+<!-- tableau id=p203-t358 pages=203-205 -->
+- **Titre** : P134 – Développement des entreprises et régulations
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12607,10 +13989,9 @@ P134 – Développement des entreprises et régulations
 <!-- p. 205 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 205 -->
 
-#### P305 – Stratégies économiques
-
-<!-- tableau id=p205-t399 pages=205 unite="(en millions d’euros)" -->
-P305 – Stratégies économiques
+<!-- tableau id=p205-t399 pages=205 -->
+- **Titre** : P305 – Stratégies économiques
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12620,10 +14001,9 @@ P305 – Stratégies économiques
 
 ### Direction de l’action du Gouvernement
 
-#### P129 – Coordination du travail gouvernemental
-
-<!-- tableau id=p205-t542 pages=205 unite="(en millions d’euros)" -->
-P129 – Coordination du travail gouvernemental
+<!-- tableau id=p205-t542 pages=205 -->
+- **Titre** : P129 – Coordination du travail gouvernemental
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12633,10 +14013,9 @@ P129 – Coordination du travail gouvernemental
 
 ### Engagements financiers de l’État
 
-#### P145 – Épargne
-
-<!-- tableau id=p205-t672 pages=205-206 unite="(en millions d’euros)" -->
-P145 – Épargne
+<!-- tableau id=p205-t672 pages=205-206 -->
+- **Titre** : P145 – Épargne
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage › 2027 |
 | --- | --- | --- |
@@ -12679,10 +14058,9 @@ P145 – Épargne
 
 ### Enseignement scolaire
 
-#### P230 – Vie de l’élève
-
-<!-- tableau id=p206-t744 pages=206 unite="(en millions d’euros)" -->
-P230 – Vie de l’élève
+<!-- tableau id=p206-t744 pages=206 -->
+- **Titre** : P230 – Vie de l’élève
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12694,20 +14072,18 @@ P230 – Vie de l’élève
 
 ### Gestion des finances publiques et lutte contre les fraudes
 
-#### P156 – Gestion fiscale et financière de l’État et du secteur public local
-
-<!-- tableau id=p207-t166 pages=207 unite="(en millions d’euros)" -->
-P156 – Gestion fiscale et financière de l’État et du secteur public local
+<!-- tableau id=p207-t166 pages=207 -->
+- **Titre** : P156 – Gestion fiscale et financière de l’État et du secteur public local
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
 | 110211 | Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | - |
 <!-- /tableau -->
 
-#### P302 – Facilitation et sécurisation des échanges
-
-<!-- tableau id=p207-t254 pages=207 unite="(en millions d’euros)" -->
-P302 – Facilitation et sécurisation des échanges
+<!-- tableau id=p207-t254 pages=207 -->
+- **Titre** : P302 – Facilitation et sécurisation des échanges
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12716,10 +14092,9 @@ P302 – Facilitation et sécurisation des échanges
 
 ### Justice
 
-#### P101 – Accès au droit et à la justice
-
-<!-- tableau id=p207-t375 pages=207 unite="(en millions d’euros)" -->
-P101 – Accès au droit et à la justice
+<!-- tableau id=p207-t375 pages=207 -->
+- **Titre** : P101 – Accès au droit et à la justice
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12730,10 +14105,9 @@ P101 – Accès au droit et à la justice
 
 ### Médias, livre et industries culturelles
 
-#### P180 – Presse et médias
-
-<!-- tableau id=p207-t557 pages=207 unite="(en millions d’euros)" -->
-P180 – Presse et médias
+<!-- tableau id=p207-t557 pages=207 -->
+- **Titre** : P180 – Presse et médias
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12749,10 +14123,9 @@ P180 – Presse et médias
 <!-- p. 208 -->
 <!-- entete-page: 208 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-#### P334 – Livre et industries culturelles
-
-<!-- tableau id=p208-t144 pages=208 unite="(en millions d’euros)" -->
-P334 – Livre et industries culturelles
+<!-- tableau id=p208-t144 pages=208 -->
+- **Titre** : P334 – Livre et industries culturelles
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12766,10 +14139,9 @@ P334 – Livre et industries culturelles
 
 ### Monde combattant, mémoire et liens avec la Nation
 
-#### P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
-
-<!-- tableau id=p208-t342 pages=208 unite="(en millions d’euros)" -->
-P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
+<!-- tableau id=p208-t342 pages=208 -->
+- **Titre** : P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12780,10 +14152,9 @@ P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire e
 | 520302 | Réduction de droits en raison de la qualité du donataire ou de l’héritier (mutilé, etc.) | ε |
 <!-- /tableau -->
 
-#### P158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
-
-<!-- tableau id=p208-t542 pages=208 unite="(en millions d’euros)" -->
-P158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
+<!-- tableau id=p208-t542 pages=208 -->
+- **Titre** : P158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12792,10 +14163,9 @@ P158 – Indemnisation des victimes des persécutions antisémites et des actes 
 
 ### Outre-mer
 
-#### P138 – Emploi outre-mer
-
-<!-- tableau id=p208-t671 pages=208 unite="(en millions d’euros)" -->
-P138 – Emploi outre-mer
+<!-- tableau id=p208-t671 pages=208 -->
+- **Titre** : P138 – Emploi outre-mer
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12808,10 +14178,9 @@ P138 – Emploi outre-mer
 <!-- p. 209 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 209 -->
 
-#### P123 – Conditions de vie outre-mer
-
-<!-- tableau id=p209-t144 pages=209 unite="(en millions d’euros)" -->
-P123 – Conditions de vie outre-mer
+<!-- tableau id=p209-t144 pages=209 -->
+- **Titre** : P123 – Conditions de vie outre-mer
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12843,10 +14212,9 @@ P123 – Conditions de vie outre-mer
 
 ### Recherche et enseignement supérieur
 
-#### P231 – Vie étudiante
-
-<!-- tableau id=p209-t764 pages=209 unite="(en millions d’euros)" -->
-P231 – Vie étudiante
+<!-- tableau id=p209-t764 pages=209 -->
+- **Titre** : P231 – Vie étudiante
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage |
 | --- | --- | --- |
@@ -12858,16 +14226,17 @@ P231 – Vie étudiante
 <!-- p. 210 -->
 <!-- entete-page: 210 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-<!-- tableau id=p210-t128 pages=210 unite="(en millions d’euros)" -->
+<!-- tableau id=p210-t128 pages=210 -->
+- **Unité** : (en millions d’euros)
+
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
 | 120132 | Exonération d’impôt sur le revenu (sur option) des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires | 358 |
 <!-- /tableau -->
 
-#### P172 – Recherches scientifiques et technologiques pluridisciplinaires
-
-<!-- tableau id=p210-t223 pages=210 unite="(en millions d’euros)" -->
-P172 – Recherches scientifiques et technologiques pluridisciplinaires
+<!-- tableau id=p210-t223 pages=210 -->
+- **Titre** : P172 – Recherches scientifiques et technologiques pluridisciplinaires
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12876,10 +14245,9 @@ P172 – Recherches scientifiques et technologiques pluridisciplinaires
 | 300208 | Exonération des établissements publics de recherche, des établissements publics d’enseignement supérieur, des personnes morales créées pour la gestion d’un pôle de recherche et d’enseignement supérieur et des fondations d’utilité publique du secteur de la recherche pour leurs revenus tirés d’activités relevant d’une mission de service public | nc |
 <!-- /tableau -->
 
-#### P192 – Recherche et enseignement supérieur en matière économique et industrielle
-
-<!-- tableau id=p210-t352 pages=210 unite="(en millions d’euros)" -->
-P192 – Recherche et enseignement supérieur en matière économique et industrielle
+<!-- tableau id=p210-t352 pages=210 -->
+- **Titre** : P192 – Recherche et enseignement supérieur en matière économique et industrielle
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12894,10 +14262,9 @@ P192 – Recherche et enseignement supérieur en matière économique et industr
 
 ### Santé
 
-#### P204 – Prévention, sécurité sanitaire et offre de soins
-
-<!-- tableau id=p210-t582 pages=210 unite="(en millions d’euros)" -->
-P204 – Prévention, sécurité sanitaire et offre de soins
+<!-- tableau id=p210-t582 pages=210 -->
+- **Titre** : P204 – Prévention, sécurité sanitaire et offre de soins
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12912,10 +14279,9 @@ P204 – Prévention, sécurité sanitaire et offre de soins
 <!-- p. 211 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 211 -->
 
-#### P183 – Protection maladie
-
-<!-- tableau id=p211-t160 pages=211 unite="(en millions d’euros)" -->
-P183 – Protection maladie
+<!-- tableau id=p211-t160 pages=211 -->
+- **Titre** : P183 – Protection maladie
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12926,10 +14292,9 @@ P183 – Protection maladie
 
 ### Sécurités
 
-#### P176 – Police nationale
-
-<!-- tableau id=p211-t398 pages=211 unite="(en millions d’euros)" -->
-P176 – Police nationale
+<!-- tableau id=p211-t398 pages=211 -->
+- **Titre** : P176 – Police nationale
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12937,10 +14302,9 @@ P176 – Police nationale
 | 520122 | Exonération de droits de mutation des successions des policiers, des gendarmes et des agents des douanes décédés dans l’accomplissement de leur mission | ε |
 <!-- /tableau -->
 
-#### P161 – Sécurité civile
-
-<!-- tableau id=p211-t514 pages=211 unite="(en millions d’euros)" -->
-P161 – Sécurité civile
+<!-- tableau id=p211-t514 pages=211 -->
+- **Titre** : P161 – Sécurité civile
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12953,10 +14317,9 @@ P161 – Sécurité civile
 
 ### Solidarité, insertion et égalité des chances
 
-#### P304 – Inclusion sociale et protection des personnes
-
-<!-- tableau id=p211-t716 pages=211-212 unite="(en millions d’euros)" -->
-P304 – Inclusion sociale et protection des personnes
+<!-- tableau id=p211-t716 pages=211-212 -->
+- **Titre** : P304 – Inclusion sociale et protection des personnes
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -12976,10 +14339,9 @@ P304 – Inclusion sociale et protection des personnes
 <!-- p. 212 -->
 <!-- entete-page: 212 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-#### P157 – Handicap et dépendance
-
-<!-- tableau id=p212-t343 pages=212 unite="(en millions d’euros)" -->
-P157 – Handicap et dépendance
+<!-- tableau id=p212-t343 pages=212 -->
+- **Titre** : P157 – Handicap et dépendance
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13009,10 +14371,9 @@ P157 – Handicap et dépendance
 
 ### Sport, jeunesse et vie associative
 
-#### P219 – Sport
-
-<!-- tableau id=p213-t166 pages=213 unite="(en millions d’euros)" -->
-P219 – Sport
+<!-- tableau id=p213-t166 pages=213 -->
+- **Titre** : P219 – Sport
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13024,10 +14385,9 @@ P219 – Sport
 | 730224 | Taux de 5,5 % applicable au droit pour un spectateur d’assister à une manifestation ou une compétition sportives | 70 |
 <!-- /tableau -->
 
-#### P163 – Jeunesse et vie associative
-
-<!-- tableau id=p213-t385 pages=213 unite="(en millions d’euros)" -->
-P163 – Jeunesse et vie associative
+<!-- tableau id=p213-t385 pages=213 -->
+- **Titre** : P163 – Jeunesse et vie associative
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13045,10 +14405,9 @@ P163 – Jeunesse et vie associative
 
 ### Écologie, développement et mobilité durables
 
-#### P203 – Infrastructures et services de transports
-
-<!-- tableau id=p213-t702 pages=213-214 unite="(en millions d’euros)" -->
-P203 – Infrastructures et services de transports
+<!-- tableau id=p213-t702 pages=213-214 -->
+- **Titre** : P203 – Infrastructures et services de transports
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13077,10 +14436,9 @@ P203 – Infrastructures et services de transports
 <!-- p. 214 -->
 <!-- entete-page: 214 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-#### P205 – Mer, pêche et aquaculture
-
-<!-- tableau id=p214-t543 pages=214 unite="(en millions d’euros)" -->
-P205 – Mer, pêche et aquaculture
+<!-- tableau id=p214-t543 pages=214 -->
+- **Titre** : P205 – Mer, pêche et aquaculture
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13090,10 +14448,9 @@ P205 – Mer, pêche et aquaculture
 | 820208 | Tarif réduit pour l’électricité consommée pour les besoins de l’activité de manutention portuaire dans les ports maritimes et certains ports fluviaux exposés à la concurrence internationale (niveau d’intensité énergétique au moins égal à 3 % en valeur de production ou 0,5 % en valeur ajoutée) | 1 |
 <!-- /tableau -->
 
-#### P113 – Paysages, eau et biodiversité
-
-<!-- tableau id=p214-t688 pages=214 unite="(en millions d’euros)" -->
-P113 – Paysages, eau et biodiversité
+<!-- tableau id=p214-t688 pages=214 -->
+- **Titre** : P113 – Paysages, eau et biodiversité
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13106,10 +14463,9 @@ P113 – Paysages, eau et biodiversité
 <!-- p. 215 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 215 -->
 
-#### P181 – Prévention des risques
-
-<!-- tableau id=p215-t144 pages=215 unite="(en millions d’euros)" -->
-P181 – Prévention des risques
+<!-- tableau id=p215-t144 pages=215 -->
+- **Titre** : P181 – Prévention des risques
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13123,10 +14479,9 @@ P181 – Prévention des risques
 | 990301 | Exonération de la taxe sur les déchets incinérés pour les déchets non dangereux réceptionnés dans une installation classée autorisée au titre de la co-incinération | 2 |
 <!-- /tableau -->
 
-#### P174 – Énergie, climat et après-mines
-
-<!-- tableau id=p215-t361 pages=215-216 unite="(en millions d’euros)" -->
-P174 – Énergie, climat et après-mines
+<!-- tableau id=p215-t361 pages=215-216 -->
+- **Titre** : P174 – Énergie, climat et après-mines
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13167,30 +14522,27 @@ P174 – Énergie, climat et après-mines
 <!-- p. 216 -->
 <!-- entete-page: 216 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-#### P345 – Service public de l’énergie
-
-<!-- tableau id=p216-t474 pages=216 unite="(en millions d’euros)" -->
-P345 – Service public de l’énergie
+<!-- tableau id=p216-t474 pages=216 -->
+- **Titre** : P345 – Service public de l’énergie
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
 | 820210 | Tarif particulier d’accise sur l’électricité d’origine renouvelable produite par de petites installations pour la part consommée par le producteur ou par les consommateurs participant à une opération d’autoconsommation collective | nc |
 <!-- /tableau -->
 
-#### P217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables
-
-<!-- tableau id=p216-t569 pages=216 unite="(en millions d’euros)" -->
-P217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables
+<!-- tableau id=p216-t569 pages=216 -->
+- **Titre** : P217 – Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
 | 520111 | Exonération des dons et legs consentis à des associations d’utilité publique de protection de l’environnement et de défense des animaux | 1 |
 <!-- /tableau -->
 
-#### P386 – Forêt
-
-<!-- tableau id=p216-t663 pages=216 unite="(en millions d’euros)" -->
-P386 – Forêt
+<!-- tableau id=p216-t663 pages=216 -->
+- **Titre** : P386 – Forêt
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13206,10 +14558,9 @@ P386 – Forêt
 
 ### Travail, emploi et administration des ministères sociaux
 
-#### P103 – Accompagnement des mutations économiques et développement de l’emploi
-
-<!-- tableau id=p217-t187 pages=217 unite="(en millions d’euros)" -->
-P103 – Accompagnement des mutations économiques et développement de l’emploi
+<!-- tableau id=p217-t187 pages=217 -->
+- **Titre** : P103 – Accompagnement des mutations économiques et développement de l’emploi
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13226,10 +14577,9 @@ P103 – Accompagnement des mutations économiques et développement de l’empl
 | 730101 | Taux de 10 % pour les services d’aide à la personne fournis par des associations, des entreprises ou des organismes déclarés en application de l’article L. 7232-1-1 du code du travail | 88 |
 <!-- /tableau -->
 
-#### P111 – Amélioration de la qualité de l’emploi et des relations du travail
-
-<!-- tableau id=p217-t485 pages=217 unite="(en millions d’euros)" -->
-P111 – Amélioration de la qualité de l’emploi et des relations du travail
+<!-- tableau id=p217-t485 pages=217 -->
+- **Titre** : P111 – Amélioration de la qualité de l’emploi et des relations du travail
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13242,10 +14592,9 @@ P111 – Amélioration de la qualité de l’emploi et des relations du travail
 
 ### Cohésion des territoires
 
-#### P109 – Aide à l’accès au logement
-
-<!-- tableau id=p217-t679 pages=217 unite="(en millions d’euros)" -->
-P109 – Aide à l’accès au logement
+<!-- tableau id=p217-t679 pages=217 -->
+- **Titre** : P109 – Aide à l’accès au logement
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13255,10 +14604,9 @@ P109 – Aide à l’accès au logement
 <!-- p. 218 -->
 <!-- entete-page: 218 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-#### P135 – Urbanisme, territoires et amélioration de l’habitat
-
-<!-- tableau id=p218-t144 pages=218-219 unite="(en millions d’euros)" -->
-P135 – Urbanisme, territoires et amélioration de l’habitat
+<!-- tableau id=p218-t144 pages=218-219 -->
+- **Titre** : P135 – Urbanisme, territoires et amélioration de l’habitat
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13316,10 +14664,9 @@ P135 – Urbanisme, territoires et amélioration de l’habitat
 <!-- p. 219 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales 219 -->
 
-#### P112 – Impulsion et coordination de la politique d’aménagement du territoire
-
-<!-- tableau id=p219-t664 pages=219-220 unite="(en millions d’euros)" -->
-P112 – Impulsion et coordination de la politique d’aménagement du territoire
+<!-- tableau id=p219-t664 pages=219-220 -->
+- **Titre** : P112 – Impulsion et coordination de la politique d’aménagement du territoire
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13353,10 +14700,9 @@ P112 – Impulsion et coordination de la politique d’aménagement du territoir
 <!-- p. 220 -->
 <!-- entete-page: 220 Annexe au PLF – Évaluation des voies et moyens tome 2 : dépenses fiscales -->
 
-#### P147 – Politique de la ville
-
-<!-- tableau id=p220-t634 pages=220-221 unite="(en millions d’euros)" -->
-P147 – Politique de la ville
+<!-- tableau id=p220-t634 pages=220-221 -->
+- **Titre** : P147 – Politique de la ville
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13377,10 +14723,9 @@ P147 – Politique de la ville
 
 ### Contrôle et exploitation aériens
 
-#### P614 – Transports aériens, surveillance et certification
-
-<!-- tableau id=p221-t347 pages=221 unite="(en millions d’euros)" -->
-P614 – Transports aériens, surveillance et certification
+<!-- tableau id=p221-t347 pages=221 -->
+- **Titre** : P614 – Transports aériens, surveillance et certification
+- **Unité** : (en millions d’euros)
 
 | Numéro | Dépense fiscale | Chiffrage 2027 |
 | --- | --- | --- |
@@ -13395,7 +14740,7 @@ P614 – Transports aériens, surveillance et certification
 Avertissement
 
 <!-- tableau id=p222-t249 pages=222-231 -->
-La liste suivante correspond à l’onglet « Références juridiques » du support dématérialisé intitulé « Liste des dépenses fiscales ». Les modalités de calcul de l’impôt sont grisées.
+- **Titre** : La liste suivante correspond à l’onglet « Références juridiques » du support dématérialisé intitulé « Liste des dépenses fiscales ». Les modalités de calcul de l’impôt sont grisées.
 
 | Code général des impôts | Dépense fiscale |
 | --- | --- |

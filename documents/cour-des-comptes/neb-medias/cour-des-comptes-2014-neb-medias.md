@@ -42,10 +42,8 @@ errata: []
 
 ### Programme 313 – Contribution à l’audiovisuel et à la diversité radiophonique
 
-### Programme 115 – Action audiovisuelle extérieure
-
 <!-- tableau id=p002-t401 pages=2 -->
-Programme 115 – Action audiovisuelle extérieure
+- **Titre** : Programme 115 – Action audiovisuelle extérieure
 
 | LFI | Crédits ouverts | Exécution |
 | --- | --- | --- |
@@ -75,10 +73,8 @@ Les dépenses de la mission Médias, livre et industries culturelles sont infér
 
 Le report de charges du programme 180 – Presse doit faire l’objet d’une surveillance, sa part relative ayant tendance à croître.
 
-### Appréciation d’ensemble
-
 <!-- tableau id=p003-t427 pages=3 -->
-Appréciation d’ensemble
+- **Titre** : Appréciation d’ensemble
 
 |  |
 | --- |
@@ -171,7 +167,7 @@ Deux programmes voient leurs crédits diminuer de moitié, le programme 180, du 
 Cette diminution des crédits fait suite à deux exercices également en baisse. Ces crédits initiaux ont en outre été corrigés à la baisse par l’effet d’une loi de finances rectificative et par un décret d’avance intervenant dans le cadre de la fin de gestion.
 
 <!-- tableau id=p007-t366 pages=7 -->
-Tableau n°1 : programmation et exécution des crédits en 2014 - Autorisations d'engagements en millions d'euros
+- **Titre** : Tableau n°1 : programmation et exécution des crédits en 2014 - Autorisations d'engagements en millions d'euros
 
 | Autorisations d'engagements | Programme | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- |
@@ -188,14 +184,12 @@ Tableau n°1 : programmation et exécution des crédits en 2014 - Autorisations 
 | Fonds de concours et att. produits |  |  |  |  | 0,00 |
 | Total des crédits disponibles | 266,72 | 304,45 | 132,78 | 150,64 | 854,59 |
 | Crédits consommés | 252,03 | 304,45 | 132,59 | 150,64 | 839,71 |
+
+- **Source** : DGMIC et Chorus
 <!-- /tableau -->
 
-Source : DGMIC et Chorus
-
-###### Tableau n°2 : programmation et exécution des crédits en 2014 – Crédits de paiement en millions d'euros
-
 <!-- tableau id=p007-t543 pages=7 -->
-Tableau n°2 :   programmation et exécution des crédits en 2014 – Crédits de paiement en millions d'euros
+- **Titre** : Tableau n°2 :   programmation et exécution des crédits en 2014 – Crédits de paiement en millions d'euros
 
 | Crédits de paiement (en M€) | Programme 180 | Programme 334 | Programme 313 | Programme 115 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -212,9 +206,9 @@ Tableau n°2 :   programmation et exécution des crédits en 2014 – Crédits d
 | Fonds de concours et att. produits |  |  |  |  | 0,00 |
 | Total des crédits disponibles | 261,88 | 250,86 | 132,78 | 150,64 | 796,17 |
 | Crédits consommés | 254,88 | 250,78 | 132,59 | 150,64 | 788,90 |
-<!-- /tableau -->
 
-Source : DGMIC et Chorus
+- **Source** : DGMIC et Chorus
+<!-- /tableau -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
@@ -315,7 +309,7 @@ Cette présentation n’appelle pas de remarques particulières.
 ##### 1 - La réserve de précaution
 
 <!-- tableau id=p013-t255 pages=13 -->
-Tableau n°3 : réserve de précaution en autorisation d’engagements (en euros)
+- **Titre** : Tableau n°3 : réserve de précaution en autorisation d’engagements (en euros)
 
 | AE en M€ | LFI 2014 › HT2 | Mise en réserve initiale* › HT2 | État de la réserve avant le décret d'avance › HT2 | Réserve / LFI › HT2 | Crédits annulés par le décret d'avance › HT2 | % de l'annulation prise dans la réserve › HT2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -324,14 +318,12 @@ Tableau n°3 : réserve de précaution en autorisation d’engagements (en euros
 | Contribution à l'audiovisuel et à la diversité radiophonique | 141 662 529 | 9 904 995 | 9 904 995 | 6,99% | 0 | 0,00% |
 | action audiovisuelle extérieure | 150 637 827 | 10 544 648 | 10 544 648 | 7,00% | 0 | 0,00% |
 | Total | 864 964 038 | 52 047 229 | 38 047 229 | 4,40% | 8 862 578 | 23,29% |
+
+- **Source** : DGMIC
 <!-- /tableau -->
 
-Source : DGMIC
-
-###### Tableau n°4 : réserve de précaution en crédits de paiement (en euros)
-
 <!-- tableau id=p013-t442 pages=13 -->
-Tableau n°4 : réserve de précaution en crédits de paiement (en euros)
+- **Titre** : Tableau n°4 : réserve de précaution en crédits de paiement (en euros)
 
 | CP en M€ | LFI 2014 › HT2 | Mise en réserve initiale › HT2 | État de la réserve avant le décret d'avance › HT2 | Réserve / LFI › HT2 | Crédits annulés par le décret d'avance › HT2 | % de l'annulation prise dans la réserve › HT2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -340,9 +332,9 @@ Tableau n°4 : réserve de précaution en crédits de paiement (en euros)
 | Contribution à l'audiovisuel et à la diversité radiophonique | 141 662 529 | 9 904 995 | 9 904 995 | 6,99% |  | 0,00% |
 | action audiovisuelle extérieure | 150 637 827 | 10 544 648 | 10 544 648 | 7,00% |  | 0,00% |
 | Total | 811 170 138 | 48 281 656 | 34 281 656 | 4,23% | 8 862 578 | 25,85% |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 La mise en réserve initiale de la mission a été atténuée en octobre par la décision de la lever partiellement pour un versement de 14 M€ à la société Presstalis. La faible proportion de crédits mis en réserve sur le programme 334 s’explique par le taux réduit de réserve appliqué à la part de titre 2 de la subvention pour charges de service public de la Bibliothèque nationale de France.
 
@@ -437,17 +429,15 @@ En 2013, l’Agence a bénéficié de la hausse de 1,8 % sur le montant découla
 
 En 2014, alors que la durée d’exécution du COM est achevée et que le nouveau contrat n’est pas entré en vigueur, l’AFP a disposé de 3,38 M€ supplémentaires pour son assujettissement prévisible à la taxe sur les salaires, pour la partie de sa dotation correspondant à la subvention allouée au titre de ses missions d'intérêt général (MIG). La dotation annuelle a donc crû de plus de 10 % en six ans.
 
-###### Tableau n°5 : Évolution de la dotation versée à l’AFP entre 2009 et 2014 (en M€)
-
 <!-- tableau id=p018-t511 pages=18 -->
-Tableau n°5 : Évolution de la dotation versée à l’AFP entre 2009 et 2014 (en M€)
+- **Titre** : Tableau n°5 : Évolution de la dotation versée à l’AFP entre 2009 et 2014 (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | Variation 2009 - 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFP | 111,4 | 113,4 | 115,4 | 117,9 | 119,6 | 123 | 10,4 % |
-<!-- /tableau -->
 
-Sources : Rapports annuels de performance et Chorus
+- **Source** : Rapports annuels de performance et Chorus
+<!-- /tableau -->
 
 A la suite d’une plainte déposée par l’agence de presse allemande DAPD, la Commission européenne examine la compatibilité du financement public de l’AFP avec le régime communautaire des aides d'État. Afin de clarifier la relation financière entre l'État et l'AFP, l’article 13 du statut de l’agence a été modifié par la loi n°2012-387 du 22 mars 2012 (article 100). Jusqu’alors, ses ressources étaient constituées uniquement du produit de la vente des documents et services d'information à ses clients. La loi du 22 mars 2012 introduit « une compensation financière par l'État des coûts nets générés par l'accomplissement de ses missions d'intérêt général ».
 
@@ -473,19 +463,17 @@ Pour les programmes 313 et 115, leurs dépenses d’intervention doivent être c
 
 En effet le programme 313 a été créé en 2009 dans le but d’apporter un complément de financement à France Télévisions pour compenser budgétairement la perte de recettes occasionnée par la disparition progressive de la publicité à partir de janvier 2009. À partir de 2013, ce financement est en baisse du fait de la participation de France Télévisions à l’effort de redressement des finances publiques. Sa part diminue d’autant plus que la revalorisation de la contribution de l’audiovisuel public de 2 euros, décidée en 2013 et consolidée en 2014 renforce les crédits du programme 841 – France Télévisions. En gestion 2014, le financement budgétaire de France Télévisions a encore été réduit de 9,1 M€ par la LFR du 8 août 2014. Ce financement budgétaire devrait s’éteindre en 2017.
 
-###### Tableau n°6 : Dotation de France Télévisions (en M€)
-
 <!-- tableau id=p020-t342 pages=20 -->
-Tableau n°6 : Dotation de France Télévisions (en M€)
+- **Titre** : Tableau n°6 : Dotation de France Télévisions (en M€)
 
 | Dotation de France Télévisions | Exécuté 2010 | Exécuté 2011 | Exécuté 2012 | Exécuté 2013 | Exécuté 2013 | Reprévision 2014 (post-LFR) |
 | --- | --- | --- | --- | --- | --- | --- |
 | issue du Programme 313 | 423,3 | 361,9 | 435,9 | 248,8 | 248,8 | 103,6 |
 | issue du Programme 841 (HT) | 2 049,2 | 2 102,3 | 2 091,6 | 2 253,0 | 2 253,0 | 2382,0 |
 | Total | 2 472,5 | 2 464,2 | 2 527,4 | 2 501,8 | 2 501,8 | 2485,6 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Les crédits d’intervention du programme 115 doivent aussi être lus au regard des programmes correspondants du compte de concours financier Avances à l’audiovisuel public.
 
@@ -511,10 +499,8 @@ L’exécution de la tranche 2014 a été conforme à la prévision. La Cour a r
 
 L’échéancier actualisé de l’opération est le suivant.
 
-###### Tableau n°8 : Echéancier de l’opération du quadrilatère Richelieu (en M€)
-
 <!-- tableau id=p022-t264 pages=22 -->
-Tableau n°8 : Echéancier de l’opération du quadrilatère Richelieu (en M€)
+- **Titre** : Tableau n°8 : Echéancier de l’opération du quadrilatère Richelieu (en M€)
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -522,9 +508,9 @@ Tableau n°8 : Echéancier de l’opération du quadrilatère Richelieu (en M€
 | PLF 2015 | 6,2 | 13,2 |
 | Après 2015 | 0,2 | 55,2 |
 | Total | 141,9 | 141,9 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 #### E - Les opérateurs
 
@@ -541,19 +527,17 @@ Ce plafonnement est appliqué avant prélèvement des frais d’assiette et de r
 <!-- p. 23 -->
 <!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 23 -->
 
-###### Tableau n°9 : évolution des subventions pour charges de service public (en M€)
-
 <!-- tableau id=p023-t203 pages=23 -->
-Tableau n°9 : évolution des subventions pour charges de service public (en M€)
+- **Titre** : Tableau n°9 : évolution des subventions pour charges de service public (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2013/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | BnF | 203,3 | 202,9 | 201,6 | 197,7 | 198 | 195 | -1,5 % |
 | BPI | 6,5 | 6,6 | 8,4 | 7,1 | 6,8 | 7,1 | 4,4 % |
 | Total | 209,8 | 209,5 | 209,9 | 204,7 | 204,7 | 202 | -1,3 % |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Les subventions pour charges de service public continuent de diminuer. La réserve de précaution de la BnF a été entièrement annulée, comme celle de de la BPI, du fait notamment de besoins d’investissement et d’études.
 
@@ -616,10 +600,8 @@ Recommandation n°2 : Mener une réflexion conjointe entre la DGMIC, le responsa
 
 Le report de charge de la mission est présenté dans le tableau suivant. Il exclut les restes à payer liés au programme de réhabilitation du quadrilatère Richelieu qui s’élèvent à 63,9 M€ couverts par des CP programmées dans l’échéancier de l’opération.
 
-###### Tableau n°10 : restes à payer en fin d'exercice
-
 <!-- tableau id=p026-t272 pages=26 -->
-Tableau n°10 : restes à payer en fin d'exercice
+- **Titre** : Tableau n°10 : restes à payer en fin d'exercice
 
 |  | 2013 | 2014 |
 | --- | --- | --- |
@@ -628,9 +610,9 @@ Tableau n°10 : restes à payer en fin d'exercice
 | Programme 313 |  |  |
 | Programme 115 |  |  |
 | Total | 55 190 326 | 71 418 295 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Les restes à payer du programme 180 sont liés au rythme de décaissement du fonds stratégique de développement de la presse.
 

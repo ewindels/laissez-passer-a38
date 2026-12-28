@@ -23,14 +23,12 @@ Premiers retours sur la hausse de TSBA de mars 2025 : baisse de compétitivité 
 
 <!-- p. 2 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.2 Novembre 2025 -->
 
 # Premiers retours sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français
 
 Cette étude propose d’observer les évolutions de l’économie du transport aérien en France depuis la mise en œuvre de la dernière hausse de fiscalité intervenue le 1er mars 2025. Cette dernière hausse concerne le tarif de solidarité, aussi appelé TSBA, dont les recettes ont été relevées de +850 millions d’euros annuellement concernant l’aviation commerciale. Cette hausse se répercute sur les acteurs du transport aérien, s’ajoutant à d’autres facteurs qui influent également l’économie de ce secteur. Par exemple, la moindre croissance économique en France que celle des autres pays européens a tendance à freiner l’activité du transport aérien. À l’inverse, une baisse sur les prix du carburant (kérosène) a tendance à réduire les prix et à accélérer l’activité. Malgré la difficulté à dégager l’effet propre de la hausse de fiscalité sur l’activité économique du transport aérien en France, la dernière hausse a sans nul doute influé sur les prix pour les passagers, sur les coûts pour les compagnies et sur une moindre dynamique de trafic aérien, étant donné les évolutions observées au deuxième et au troisième trimestre 2025. Par ailleurs, le pavillon français dans l’aviation d’affaires commerciale connaît une forte baisse au troisième trimestre. Au final, le transport aérien en France peut être considéré en croissance « molle » depuis la dernière hausse de TSBA, contrairement au reste de l’Europe.
 
 <!-- p. 3 -->
-<!-- pied-page: Novembre 2025 1 hors recettes liées à l’aviation d’affaires p.3 -->
 
 # Hausse de TSBA en mars 2025 en France positionnant la France parmi les pays européens taxant le plus le transport aérien
 
@@ -41,7 +39,7 @@ En cumulant l’ensemble des taxes, les recettes annuelles pour l’Etat frança
 # Taxe sur les billets d’avion en €/passager en 2025 (hors taxes sureté et sécurité) et évolution des tarifs par rapport à 2024
 
 <!-- tableau id=p003-t281 pages=3 -->
-Taux de change monnaies étrangères/€ - juillet 2025
+- **Titre** : Taux de change monnaies étrangères/€ - juillet 2025
 
 |  | Autriche | Belgique | Allemagne | Danemark | France (TAC) | France (TSBA) | Grèce | Italie | Pays-Bas | Norvège | Portugal | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,13 +55,12 @@ Taux de change monnaies étrangères/€ - juillet 2025
 | Évolution tarif taxe 2025/2024 % | 0% | 150% | 0% | nouveau | 1,8% | 433% | -75% | 0% | 0% | 3% | 0% | 0% |
 | › International long-courrier classe affaires | 12 | 5 | 70,8 | 40 | 9,25 | 120 | 3 | 6,5 | 29,4 | 28,7 | 2 | 259,8 |
 | Évolution tarif taxe 2025/2024 % | 0% | 150% | 0% | nouveau | 1,8% | 90% | -75% | 0% | 0% | 3% | 0% | 8% |
-<!-- /tableau -->
 
-Source : DGAC/DTA/SDE/SDE3
+- **Source** : DGAC/DTA/SDE/SDE3
+<!-- /tableau -->
 
 <!-- p. 4 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.4 Novembre 2025 -->
 
 ## Hausse de TSBA équivalente à 2 points supplémentaires d’inflation sur les prix des billets
 
@@ -86,7 +83,6 @@ Dans ce contexte, Air France, easyJet et Ryanair (3 principaux transporteurs en 
 Concernant l’aviation d’affaires commerciale, le nombre de mouvements est stable au troisième trimestre 2025, mais le pavillon français connaît une baisse d’activité de 21,8%, passant de 2 600 mouvements (T3-2024) à 2 000 (T3-2025), tandis que le pavillon étranger progresse de 4% durant cette même période.
 
 <!-- p. 5 -->
-<!-- pied-page: Novembre 2025 p.5 -->
 
 # Partie 1 : Hausse des prix des billets d’avion et une hausse des coûts de touchée des aéroports
 
@@ -106,7 +102,6 @@ D’autres facteurs expliquent l’évolution des prix (prix des carburants, év
 
 <!-- p. 6 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.6 Novembre 2025 2 Nonobstant la procédure en cours auprès de la Commission européenne pour l’exemption de la hausse des tarifs de la TSBA aux vols ultramarins -->
 
 ## Évolution de l’indice des prix du transport aérien - IPTAP
 
@@ -128,10 +123,8 @@ Les faisceaux long-courriers voient s’appliquer 3 tarifs différents rappelés
 
 Les tarifs les plus bas (assimilés à la zone Europe) concernent les vols ultramarins (représentés ici par « départ DOM »). En tenant compte de l’application de la TSBA aller/retour pour l’outre-mer contre une application au départ uniquement pour les pays étrangers, de la distance parcourue et du prix moyen par billet, le différentiel entre les deux indices (avec/sans TSBA) par les vols ultramarins est supérieur à celui des destinations intermé­ diaires (Moyen-Orient) mais supérieur à celui des destinations lointaines (Asie-Pacifique).
 
-## Tarifs TSBA 2024, 2025, différentiel en €/passager
-
 <!-- tableau id=p006-t582 pages=6 -->
-Tarifs TSBA 2024, 2025, différentiel en €/passager
+- **Titre** : Tarifs TSBA 2024, 2025, différentiel en €/passager
 
 |  |  | Tarifs TSBA LFI 2024 €/passager | Tarifs TSBA LFI 2025 €/passager | Différentiel de tarif €/passager | Impact sur le prix du billet €/passager pour un vol aller/retour |
 | --- | --- | --- | --- | --- | --- |
@@ -141,12 +134,11 @@ Tarifs TSBA 2024, 2025, différentiel en €/passager
 |  | Classe supérieure | 63,07 | 80,00 | 16,93 | 16,93 |
 | › Destination lointaine Ex: Asie-Pacifique | Classe éco | 7,51 | 40,00 | 32,49 | 32,49 |
 |  | Classe supérieure | 63,07 | 120,00 | 56,93 | 56,93 |
+
+- **Source** : DGACIDTAISDE3
 <!-- /tableau -->
 
-Source: DGACIDTAISDE3
-
 <!-- p. 7 -->
-<!-- pied-page: Novembre 2025 p.7 -->
 
 ## Différentiel (en points) variation IPTAP avec/sans TSBA
 
@@ -170,7 +162,6 @@ Pour les aéroports français, le coût de touchée en 2025 s’établit à 40,7
 
 <!-- p. 8 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.8 Novembre 2025 -->
 
 Cout de touchée - €/pax – A320 transporteur à bas coûts (TBC) – Années 2023 - 2024 – 2025
 
@@ -189,7 +180,6 @@ L’année 2025 a montré d’importantes divergences entre les différents pays
 Source : RDC ; Traitement des données : DGAC/DTA/SDE3
 
 <!-- p. 9 -->
-<!-- pied-page: Novembre 2025 p.9 -->
 
 - En 2025, le coût de touchée des aéroports français est légèrement inférieur à celui de l’ensemble du panel mais la dégradation du positionnement concurrentiel des aéroports français est particulièrement forte pour certaines catégories d’aéroports.
 
@@ -201,10 +191,8 @@ Les aéroports de proximité, quel que soit leur niveau de trafic, ont un positi
 
 Ces évolutions défavorables du positionnement concurrentiel des différentes catégories d’aéroports français proviennent de la hausse des coûts de touchée plus rapide en France sur la période que l’ensemble des autres pays européens. La TSBA représente une part majoritaire dans cette évolution entre 2023 et 2025.
 
-## Coût de touchée par passager (moyenne pondérée ensemble du panel en €)
-
 <!-- tableau id=p009-t368 pages=9 -->
-Coût de touchée par passager (moyenne pondérée ensemble du panel en €)
+- **Titre** : Coût de touchée par passager (moyenne pondérée ensemble du panel en €)
 
 |  | panel France › € par passager › A320 TBC | panel Europe (hors France) › € par passager › A320 TBC | panel Europe (hors France) › % écart Fr/Eur | panel Europe (hors France) › € par passager écart Fr/Eur | ensemble panel (Fr + Europe) › € par passager › A320 TBC |
 | --- | --- | --- | --- | --- | --- |
@@ -213,9 +201,9 @@ Coût de touchée par passager (moyenne pondérée ensemble du panel en €)
 | Proximité (>1M) | 41,9 | 37,3 | 12 | 4,6 | 38,1 |
 | Proximité (<1M) | 47,6 | 33,5 | 42 | 14,1 | 38,6 |
 | Ensemble | 40,7 | 41,9 | -3 | -1,2 | 41,7 |
-<!-- /tableau -->
 
-Source : RDC ; Traitement des données : DGAC/DTA/SDE3
+- **Source** : RDC ; Traitement des données : DGAC/DTA/SDE3
+<!-- /tableau -->
 
 ## LONG COURRIER (B777-300 ER)
 
@@ -229,7 +217,6 @@ La concurrence entre hubs se jouent sur de nombreux facteurs : position géograp
 
 <!-- p. 10 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.10 Novembre 2025 -->
 
 - La structure des coûts de touchée est marquée par le poids de la fiscalité en Europe.
 
@@ -254,7 +241,6 @@ Pour les aéroports internationaux (hors Europe) un double constat s’impose 
 Source : RDC, Traitement DGAC/DTA/SDE3 Aide à la lecture ; le coût de touchée de l’aé­ roport de DXB (Dubaï), en 2025, s’élève à 37 par rapport à un indice 100 défini par l’aéro­ port de CDG (Paris). L’écart de compétitivi­ té-prix entre les deux aéroports est d’environ 2/3
 
 <!-- p. 11 -->
-<!-- pied-page: Novembre 2025 p.11 -->
 
 # Partie 2 : Offre de sièges en hausse de 1,5 % contre +4,5 % dans le reste de l’Europe
 
@@ -270,7 +256,6 @@ Plusieurs éléments expliquent cet écart de croissance de l’offre entre les 
 
 <!-- p. 12 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.12 Novembre 2025 -->
 
 ## Offre de transport aérien commercial domestique et international au départ des principaux pays européens, en millions de sièges, par trimestre et jusqu’au 28 septembre 2025
 
@@ -289,7 +274,6 @@ Rappel méthodologique : l’évolution de l’offre de sièges (glissement tr
 - À compter du mois d’avril 2025 (Trimestre T2), l’offre de sièges au départ de France augmente trois fois moins vite que dans le reste de l’Europe5 et notamment par rapport à nos principaux voisins, pays les plus impor­ tants en termes d’offre (Royaume-Uni, Espagne, Allemagne et Italie) mais aussi par rapport aux marchés médi­ terranéens tournés vers l’économie du tourisme tels que la Grèce et la Turquie. La différence de croissance est particulièrement forte au T2 (3,3 points soit France + 1,4 % vs Europe + 4,7 %) et se poursuit au T3 (2,9 points soit France + 1,2 % vs Europe + 4,1 %).
 
 <!-- p. 13 -->
-<!-- pied-page: Novembre 2025 p.13 -->
 
 ## Offre de sièges, par pays, évolution trimestrielle 2025/2024
 
@@ -313,7 +297,6 @@ Source : OAG ; Traitement des données : DGAC/DTA/SDE3
 
 <!-- p. 14 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.14 Novembre 2025 -->
 
 ## Réseaux européens au départ de chaque pays - Offre de sièges, par pays, évolution trimestrielle 2025/2024
 
@@ -332,7 +315,6 @@ Source : OAG ; Traitement des données : DGAC/DTA/SDE3
 - Si la hausse des tarifs de la TSBA constitue un des facteurs explicatifs de la baisse de la croissance de l’offre au 2ème et 3ème trimestre sur le marché français, il n’est pas le seul facteur à prendre en compte. Chaque transporteur intègre différemment le facteur TSBA dans sa stratégie.
 
 <!-- p. 15 -->
-<!-- pied-page: Novembre 2025 p.15 -->
 
 Ryanair, easyJet et Wizzair sont les trois premiers transporteurs européens en termes de sièges offerts à la vente. Leur p sitionnement respectif sur le marché français diverge.
 
@@ -356,7 +338,6 @@ Au regard des données ci-dessous, l’impact de la TSBA sur le réseau d’easy
 
 <!-- p. 16 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.16 Novembre 2025 -->
 
 ## EasyJet - Offre de sièges, évolution trimestrielle 2025/2024
 
@@ -365,7 +346,6 @@ Source : OAG ; Traitement des données : DGAC/DTA/SDE3
 Wizzair, troisième transporteur européen, présente une évolution très différente avec un marché français plus dynamique que l’Europe pour les trimestres 2 et 3. Les taux de progression en France est à relativiser dans la mesure où l’Hexagone ne constitue que son 9ème marché. Néanmoins, Wizzair illustre l’exemple des transpor­ teurs qui continuent à miser sur le marché français malgré la hausse de la TSBA.
 
 <!-- p. 17 -->
-<!-- pied-page: Novembre 2025 p.17 -->
 
 ## Wizzair - Offre de sièges, évolution trimestrielle 2025/2024
 
@@ -379,7 +359,6 @@ Parmi les 20 plus importants transporteurs en France : certains transporteurs 
 
 <!-- p. 18 -->
 <!-- entete-page: Premier retour sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français -->
-<!-- pied-page: p.18 Novembre 2025 -->
 
 # 2c. Baisse de 21,8% du pavillon français dans l’aviation d’affaires commerciale au T3-2025
 

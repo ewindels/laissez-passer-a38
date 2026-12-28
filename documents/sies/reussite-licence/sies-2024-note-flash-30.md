@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Note Flash n°30 – novembre 2024 -->
 
 # N° 30 Novembre 2024
 
@@ -45,10 +44,8 @@ Les taux de réussite en licence varient fortement selon la série du baccalaur�
 
 Parmi les étudiants ayant eu une mention « Très bien » au baccalauréat, 74,9 % réussissent leur licence en 3 ou 4 ans. Ce taux est moins élevé pour ceux ayant obtenu une mention « Bien » (68,7 %) ou « Assez bien » (54,2 %).
 
-## Réussite à la licence en trois ou quatre ans des bacheliers 2019 inscrits en L1 à la rentrée 2019, selon leurs caractéristiques (en %)
-
 <!-- tableau id=p001-t448 pages=1 -->
-Réussite à la licence en trois ou quatre ans des bacheliers 2019 inscrits en L1 à la rentrée 2019, selon leurs caractéristiques (en %)
+- **Titre** : Réussite à la licence en trois ou quatre ans des bacheliers 2019 inscrits en L1 à la rentrée 2019, selon leurs caractéristiques (en %)
 
 | Caractéristiques › Homme | + | 39,1 27,4 38,4 60,9 38,7 50,5 | Part des inscrits › 39,1 27,4 38,4 60,9 38,7 50,5 | Réussite en 3 ans › 39,1 27,4 38,4 60,9 38,7 50,5 | Réussite en 3 ou 4 ans › 39,1 27,4 38,4 60,9 38,7 50,5 |
 | --- | --- | --- | --- | --- | --- |
@@ -83,7 +80,6 @@ Réussite à la licence en trois ou quatre ans des bacheliers 2019 inscrits en L
 Les étudiants sans mention réussissent moins bien que la moyenne avec un taux de réussite en 3 ou 4 ans de 34,8 % pour ceux qui ont eu leur baccalauréat directement (1er groupe) et de seulement 21,0 % pour ceux qui ont obtenu
 
 <!-- p. 2 -->
-<!-- pied-page: MESR-SIES / Systèmes d’information et études statistiques Directrice de la publication : Pierrette Schuhl Note Flash n°30 – novembre 2024 ISSN 2108-4033 -->
 
 ## leur baccalauréat à l’issue des épreuves de rattrapage (2nd groupe).
 
@@ -97,10 +93,8 @@ Les taux de réussite en licence en 3 ou 4 ans des bacheliers 2019 varient égal
 
 ## Réussite à la licence en trois ou quatre ans des bacheliers
 
-## 2019 inscrits en L1 à la rentrée 2019, selon leur discipline d’inscription en L1 (en %)
-
 <!-- tableau id=p002-t402 pages=2 -->
-2019 inscrits en L1 à la rentrée 2019, selon leur discipline d’inscription en L1 (en %)
+- **Titre** : 2019 inscrits en L1 à la rentrée 2019, selon leur discipline d’inscription en L1 (en %)
 
 | Discipline L1 | Part des inscrits | Part des bacheliers généraux | Part des mentions "bien" et "très bien" au baccalauréat | Réussite en 3 ans | Réussite en 3 ou 4 ans |
 | --- | --- | --- | --- | --- | --- |
@@ -114,9 +108,9 @@ Les taux de réussite en licence en 3 ou 4 ans des bacheliers 2019 varient égal
 | Sciences-santé | 17,0 | 88,1 | 21,9 | 30,3 | 43,8 |
 | STAPS | 9,4 | 82,9 | 10,9 | 35,5 | 46,2 |
 | Ensemble | 100 | 82,7 | 21,2 | 34,3 | 45,7 |
-<!-- /tableau -->
 
-Source : MESR-SIES, système d'information SISE
+- **Source** : MESR-SIES, système d'information SISE
+<!-- /tableau -->
 
 En sciences économiques - administration économique et sociale (AES), 45,8 % des bacheliers 2019 ont eu leur licence en 3 ou 4 ans. Cependant, seuls 39,6 % de ceux inscrits en AES sont diplômés de licence en 3 ou 4 ans contre 48,3 % en sciences économiques.
 

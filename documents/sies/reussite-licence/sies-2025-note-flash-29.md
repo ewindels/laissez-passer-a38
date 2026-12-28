@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Note Flash n°29 – novembre 2025 -->
 
 # N° 29 Novembre 2025
 
@@ -79,7 +78,6 @@ mention « Bien » (60,5 %) ou « Assez bien » (42,8 %). Les étudiants sans me
 Les femmes (plus de six bacheliers 2020 inscrits en L1 sur dix) obtiennent beaucoup plus souvent leur diplôme de licence en 3 ou 4 ans que les hommes (44,5 % contre 33,7 %). Par ailleurs, l’origine sociale a une influence importante sur la réussite des étudiants : 48,8 % des étudiants issus d’un milieu social « très favorisé »
 
 <!-- p. 2 -->
-<!-- pied-page: Directrice de la publication : Pierrette Schuhl Note Flash n°29 – novembre 2025 -->
 
 obtiennent leur diplôme en 3 ou 4 ans, contre 32,0 % de ceux issus d’un milieu social « défavorisé ». L’origine sociale est également abordée en annexe via la catégorie socioprofessionnelle (PCS) Ménage : 51,3 % des bacheliers 2020 s’orientant en L1 issus d’un ménage à dominante cadre obtiennent leur diplôme en 3 ou 4 ans. A l’opposé, 23,8 % de ceux issus d’un ménage d’inactifs obtiennent leur diplôme en 3 ou 4 ans.
 
@@ -89,10 +87,8 @@ Les taux de réussite en licence en 3 ou 4 ans des bacheliers 2020 varient égal
 
 ## Réussite à la licence en trois ou quatre ans des bacheliers
 
-## 2020 inscrits en L1 à la rentrée 2020, selon leur discipline d’inscription en L1 (en %)
-
 <!-- tableau id=p002-t294 pages=2 -->
-2020 inscrits en L1 à la rentrée 2020, selon leur discipline d’inscription en L1 (en %)
+- **Titre** : 2020 inscrits en L1 à la rentrée 2020, selon leur discipline d’inscription en L1 (en %)
 
 | Discipline L1 | Part des inscrits | Part des bacheliers généraux | Part des mentions "bien" et "très bien" au baccalauréat | Réussite en 3 ans | Réussite en 3 ou 4 ans |
 | --- | --- | --- | --- | --- | --- |

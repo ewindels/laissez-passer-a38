@@ -232,10 +232,8 @@ Pour le programme 216 – Conduite et pilotage des politiques de l’intérieur,
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : stock de rétablissements de crédits de T2 à la main du RPROG du 216 - CPPI
-
 <!-- tableau id=p014-t198 pages=14 -->
-Tableau n° 1 : stock de rétablissements de crédits de T2 à la main du RPROG du 216 - CPPI
+- **Titre** : Tableau n° 1 : stock de rétablissements de crédits de T2 à la main du RPROG du 216 - CPPI
 
 |  | T2 | Total |
 | --- | --- | --- |
@@ -390,10 +388,8 @@ La comparaison entre l’exécution 2019 et la LPFP pour 2018 – 2020 montre un
 <!-- p. 23 -->
 <!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 23 -->
 
-###### Tableau n° 2 : comparaison LPFP – exécution 2019 – Mission AGTE
-
 <!-- tableau id=p023-t186 pages=23 -->
-Tableau n° 2 : comparaison LPFP – exécution 2019 – Mission AGTE
+- **Titre** : Tableau n° 2 : comparaison LPFP – exécution 2019 – Mission AGTE
 
 |  | En CP (M€) | 2019 |
 | --- | --- | --- |
@@ -403,9 +399,9 @@ Tableau n° 2 : comparaison LPFP – exécution 2019 – Mission AGTE
 | Contribution de la mission au CAS pensions (d) |  | 584,83 |
 | Exécution 2019 hors fonds de concours et pensions (II = b - c - d) |  | 2 171,34 |
 | Écart Exécution-LPFP (III=I-II) |  | -34,60 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 ##### B - L’évolution des dépenses par titre
 
@@ -435,10 +431,8 @@ Le plafond d’emplois des opérateurs tend à augmenter, sous l’effet de l’
 
 Le schéma d’emplois pour l’année 2019 était encore exigeant cette année pour le programme 307 –Administration territoriale avec – 200 ETP auxquels s’est ajouté un transfert sortant de 171 ETP.
 
-###### Tableau n° 3 : schéma d’emplois de la mission de 2016 à 2019 (en ETP)
-
 <!-- tableau id=p025-t474 pages=25 -->
-Tableau n° 3 : schéma d’emplois de la mission de 2016 à 2019 (en ETP)
+- **Titre** : Tableau n° 3 : schéma d’emplois de la mission de 2016 à 2019 (en ETP)
 
 |  | Exécution 2016 | Exécution 2017 | Exécution 2018 | LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -446,9 +440,9 @@ Tableau n° 3 : schéma d’emplois de la mission de 2016 à 2019 (en ETP)
 | › Programme 307 - AT | \+31 | - 485 | - 415 | - 371 | - 371 |
 | › Programme 232 - VPCA | 0 | 0 | 0 | 0 | 0 |
 | › Programme 216 - CPPI | 8 | - 65 | - 35 | - 35 | - 35 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 ###### 2 - La masse salariale et la gestion des crédits de titre 2
 
@@ -461,10 +455,8 @@ Par ailleurs, le programme 216 – Conduite et pilotage des politiques de l’in
 
 ##### D - Les dépenses de fonctionnement
 
-###### Tableau n° 4 : dépenses de fonctionnement de la mission par programme 2018 - 2019
-
 <!-- tableau id=p026-t412 pages=26 -->
-Tableau n° 4 : dépenses de fonctionnement de la mission par programme 2018 - 2019
+- **Titre** : Tableau n° 4 : dépenses de fonctionnement de la mission par programme 2018 - 2019
 
 | En M€ | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- |
@@ -472,9 +464,9 @@ Tableau n° 4 : dépenses de fonctionnement de la mission par programme 2018 - 2
 | P307 | 126,0 | 165,8 | 122,1 | 157,3 |
 | P232 | 44,3 | 100,5 | 107,5 | 100,0 |
 | Mission AGTE | 485,7 | 610,0 | 529,0 | 603,4 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 L’évolution des dépenses de fonctionnement doit s’apprécier à l’aune du calendrier électoral d’une part, mais également, en exécution, à travers les ressources attendues en gestion qu’il s’agisse des reports pour le programme 232 –Vie politique, culturelle et associative ou des fonds de concours et attributions de produit pour le programme 307 – Administration territoriale essentiellement.
 
@@ -570,18 +562,16 @@ La DLPAJ pilote également la création d’une plateforme dédiée au traitemen
 
 ##### E - Les dépenses d’investissement
 
-###### Tableau n° 5 : dépenses d’investissement de la mission 2018 - 2019
-
 <!-- tableau id=p030-t619 pages=30 -->
-Tableau n° 5 : dépenses d’investissement de la mission 2018 - 2019
+- **Titre** : Tableau n° 5 : dépenses d’investissement de la mission 2018 - 2019
 
 | En M€ | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- |
 | AE | 85,7 | 72,1 | 124,3 | 65,7 |
 | CP | 112,3 | 75,0 | 139,4 | 68,5 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 31 -->
@@ -603,19 +593,17 @@ Les crédits immobiliers font l’objet d’un point d’attention au point 2.2.
 
 ##### F - Les dépenses d’intervention
 
-###### Tableau n° 6 : dépenses d’intervention de la mission 2018 - 2019
-
 <!-- tableau id=p032-t220 pages=32 -->
-Tableau n° 6 : dépenses d’intervention de la mission 2018 - 2019
+- **Titre** : Tableau n° 6 : dépenses d’intervention de la mission 2018 - 2019
 
 | En M€ | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 71,4 | 69,6 | 79,0 | 76,3 |
 | Dépenses discrétionnaires | 66,7 | 69,5 | 70,2 | 54,3 |
 | Total des dépenses d'intervention | 138,1 | 139,1 | 149,2 | 130,6 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses d’intervention relèvent des programmes 232 –Vie politique, culturelle et associative pour les dépenses de guichet et du programme 216 –Conduite et pilotage des politiques de l’intérieur pour les dépenses discrétionnaires. Les dépenses du programme 232 ont trait au remboursement des candidats aux élections et remplissant les conditions fixées par la loi. Les dépenses du programme 216 sont relatives au fonds interministériel de prévention de la délinquance. L’écart entre le tableau n°4 et le graphique n°7 est le produit de la redevance d’acheminement perçue à l’occasion de la délivrance des certificats d’immatriculation et qui transite par le programme 307- Administration territoriale avant d’être reversé à l’ANTS via une attribution de produits. Cette ressource n’est pas libre d’emploi pour le programme 307 – AT et est reversée intégralement à l’ANTS. Ce versement étant assimilé à celui d’une subvention classique, il est imputé en dépenses de titre 6 (intervention) sur le P307 - Administration territoriale.
 
@@ -708,17 +696,15 @@ Source : Cour des comptes – données ministère de l’intérieur
 
 Les programmes 307 – Administration territoriale et 232 – Vie politique, culturelle et associative portent respectivement 80,44 M€ et 11,2 M€ de restes à payer en hausse par rapport à l’année dernière.
 
-###### Tableau n° 7 : évolution des restes à payer du programme 307 - AT
-
 <!-- tableau id=p035-t652 pages=35 -->
-Tableau n° 7 : évolution des restes à payer du programme 307 - AT
+- **Titre** : Tableau n° 7 : évolution des restes à payer du programme 307 - AT
 
 | En M€ | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 | RàP | 42,85 | 56,33 | 69,79 | 78,38 | 80,44 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données ministère de l’intérieur
+- **Source** : Cour des comptes – données ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -1074,17 +1060,15 @@ Un nouveau contrat d’objectif et de performance a été signé en 2018 et une 
 
 L’agence nationale des titres sécurisés (ANTS) est un établissement public administratif créé par décret du 22 février 2007 dont l’objet est de répondre aux besoins des administrations, y compris hors ministère de l’intérieur, en matière de titres sécurisés. Les développements qui suivent ont été allégés par rapport aux années précédentes compte tenu de la publication du rapport annuel et de l’insertion35 y figurant relative à la dématérialisation des titres où sont mis en perspective les enjeux de modernisation de l’ANTS.
 
-###### Tableau n° 8 : évolution des dépenses de l’ANTS (2016 – 2019)
-
 <!-- tableau id=p051-t395 pages=51 -->
-Tableau n° 8 : évolution des dépenses de l’ANTS (2016 – 2019)
+- **Titre** : Tableau n° 8 : évolution des dépenses de l’ANTS (2016 – 2019)
 
 |  | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | Dépenses | 219,7 | 236,2 | 238,3 | 245,01* |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur / * données du budget initial
+- **Source** : Ministère de l’intérieur / * données du budget initial
+<!-- /tableau -->
 
 Le budget initial, en hausse par rapport aux années précédentes a fait l’objet d’un budget rectificatif en cours d’année avec une hausse de 8,4 M€ des dépenses de fonctionnement. Sur ces 8,4 M€ :
 
@@ -1116,10 +1100,8 @@ La démarche de performance du programme vise à mesurer les résultats des miss
 <!-- p. 53 -->
 <!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 53 -->
 
-###### Tableau n° 9 : résultats 2019 des indicateurs PAP/RAP du programme 307 - AT
-
 <!-- tableau id=p053-t197 pages=53 -->
-Tableau n° 9 : résultats 2019 des indicateurs PAP/RAP du programme 307 - AT
+- **Titre** : Tableau n° 9 : résultats 2019 des indicateurs PAP/RAP du programme 307 - AT
 
 | Indicateur PAP 2019 | Cible 2019 | Résultats 2019 |
 | --- | --- | --- |
@@ -1134,9 +1116,9 @@ Tableau n° 9 : résultats 2019 des indicateurs PAP/RAP du programme 307 - AT
 | Taux de contrôle des actes budgétaires des collectivités locales et établissements publics | 62 % | 59 % |
 | Taux d’actes transmis via le système d’information @ctes | 62 % | 66 % |
 | Taux de préfectures certifiées ou labellisées sur le nouveau référentiel | 20 % | 11 % |
-<!-- /tableau -->
 
-Source : RAP 2019
+- **Source** : RAP 2019
+<!-- /tableau -->
 
 Les indicateurs du programme répondent à quatre objectifs que sont l’amélioration de la prévention dans le domaine de la sécurité nationale, l’optimisation des conditions de délivrance de titres fiables, la modernisation et la rationalisation du contrôle de légalité et le développement des actions de modernisation et de qualité.
 
@@ -1147,19 +1129,17 @@ Certains indicateurs sont orientés vers l’efficacité socio-économique pour 
 
 Certains indicateurs non présentés dans la maquette des PAP et RAP sont également intéressants pour apprécier la performance d’ensemble des services, notamment s’agissant de la délivrance des titres.
 
-###### Tableau n° 10 : résultats 2019 des indicateurs de délivrance de titres absents des PAP/RAP
-
 <!-- tableau id=p054-t254 pages=54 -->
-Tableau n° 10 : résultats 2019 des indicateurs de délivrance de titres absents des PAP/RAP
+- **Titre** : Tableau n° 10 : résultats 2019 des indicateurs de délivrance de titres absents des PAP/RAP
 
 | Indicateur | Cible 2019 | Résultat 2019 |
 | --- | --- | --- |
 | Délai d’instruction en CERT des certificats d’immatriculation (en jours)37 | 17 | 19 |
 | Délai moyen de délivrance des premières demandes d’admission au séjour (en jours) | 90 | 97,6 |
 | Délai moyen des demandes de renouvellements de titres de séjour (en jours) | 30 | 57,8 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Pour les titres de séjour, les données disponibles sont celles des trois premiers trimestres de l’année 2019. Les résultats sont en amélioration par rapport à 2018, des renforts en effectifs, essentiellement contractuels, ayant été alloués aux services séjours les plus en difficulté afin de poursuivre la diminution de ces délais.
 
@@ -1189,10 +1169,8 @@ S’agissant de l’indicateur spécifique au programme et relatif à l’activi
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 11 : résultats 2019 de certains indicateurs PAP du programme 216 - CPPI
-
 <!-- tableau id=p056-t198 pages=56 -->
-Tableau n° 11 : résultats 2019 de certains indicateurs PAP du programme 216 - CPPI
+- **Titre** : Tableau n° 11 : résultats 2019 de certains indicateurs PAP du programme 216 - CPPI
 
 | Indicateurs | Cible 2019 | Résultat 2019 |
 | --- | --- | --- |
@@ -1206,9 +1184,9 @@ Tableau n° 11 : résultats 2019 de certains indicateurs PAP du programme 216 - 
 | Ratio entretien lourd / SUB | 22,21 | 17,45 |
 | Ratio entretien courant / SUB | 10,18 | 11,79 |
 | Gains relatifs aux actions achat | 80 | 40,9 |
-<!-- /tableau -->
 
-Source :RAP 2019
+- **Source** : RAP 2019
+<!-- /tableau -->
 
 Les limites de la démarche de performance du programme 216 -  Conduite et pilotage des politiques de l’intérieur exposées ci-dessus plaident pour le maintien de la recommandation des années précédentes.
 
@@ -1258,10 +1236,8 @@ https://www.ccomptes.fr/fr/publications/le-rapport-public-annuel-2019.
 
 MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 59
 
-#### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p059-t200 pages=59 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1281,10 +1257,8 @@ Source : rapport d’activité 2018 de la CCSP
 <!-- p. 61 -->
 <!-- entete-page: MISSION ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT 61 -->
 
-#### Annexe n° 4 : évolution des flux croisés entre l’ANTS et la mission AGTE (2018 – 2019)
-
 <!-- tableau id=p061-t199 pages=61 -->
-Annexe n° 4 : évolution des flux croisés entre l’ANTS et la mission AGTE (2018 – 2019)
+- **Titre** : Annexe n° 4 : évolution des flux croisés entre l’ANTS et la mission AGTE (2018 – 2019)
 
 | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS |
 | --- | --- | --- |
@@ -1298,6 +1272,6 @@ Annexe n° 4 : évolution des flux croisés entre l’ANTS et la mission AGTE (2
 | Montants versés par l’ANTS au programme 216 – CPPI |  |  |
 | › 2018 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application SIV | 1,17 M€ (AE/CP) |
 | ›› 2019 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application SIV | 3,89 M€ (AE/CP) |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->

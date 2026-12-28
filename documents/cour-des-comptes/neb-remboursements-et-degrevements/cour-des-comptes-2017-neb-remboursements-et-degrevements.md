@@ -207,19 +207,17 @@ La programmation initiale, comme d’ailleurs la gestion du programme, ne font p
 
 ###### Tableau n° 1 : Consommations de crédits prévues pour 2016 et 2017,
 
-###### par programme de la mission (CP, en Md€)
-
 <!-- tableau id=p012-t537 pages=12 -->
-par programme de la mission (CP, en Md€)
+- **Titre** : par programme de la mission (CP, en Md€)
 
 |  | Crédits pour 2016 (LFI 2016) | Montant révisé pour 2016 (PLF 2017) | Crédits pour 2017 (LFI 2017) |
 | --- | --- | --- | --- |
 | P. 200 | 88,19 | 92,50 | 96,96 |
 | P. 201 | 11,97 | 12,26 | 11,87 |
 | Mission | 100,16 | 104,76 | 108,83 |
-<!-- /tableau -->
 
-Source : lois de finances pour 2016 et 2017 ; projet annuel de performances « Remboursements et dégrèvements » annexé au PLF pour 2017
+- **Source** : lois de finances pour 2016 et 2017 ; projet annuel de performances « Remboursements et dégrèvements » annexé au PLF pour 2017
+<!-- /tableau -->
 
 [^2]: 2 Ce dernier se prononce en revanche sur les transaction conclues entre l’Etat et les collectivités territoriales, dans le cadre du règlement de contentieux de nature fiscale entre eux.
 
@@ -232,10 +230,8 @@ La LFI pour 2017 a doté de 96,96 Md€ de crédits le programme 200 soit une pr
 
 ###### Tableau n° 2 : Consommation de crédits prévue pour 2016 et 2017
 
-###### dans la LFI pour 2017 - programme 200 (CP, en Md€)
-
 <!-- tableau id=p013-t291 pages=13 -->
-dans la LFI pour 2017 - programme 200 (CP, en Md€)
+- **Titre** : dans la LFI pour 2017 - programme 200 (CP, en Md€)
 
 | Action Sous-action | Intitulé | Montant révisé pour 2016 (PLF 2017) | Crédits pour 2017 (LFI 2017) |
 | --- | --- | --- | --- |
@@ -261,9 +257,9 @@ dans la LFI pour 2017 - programme 200 (CP, en Md€)
 | 13-07 | Admissions en non-valeur | 2,4 | 2,2 |
 | 13-08 | Dations en paiement, intérêts moratoires, remises de débet | 0,51 | 0,51 |
 | Total Prog. 200 |  | 92,5 | 96,96 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -285,10 +281,8 @@ La LFI pour 2017 a ouvert 11,87 Md€ de crédits sur le programme 201 alors que
 
 ###### Tableau n° 3 : Consommation de crédits prévue pour 2016 et 2017
 
-###### dans la LFI pour 2017 pour le programme 201 (CP en Md€)
-
 <!-- tableau id=p015-t206 pages=15 -->
-dans la LFI pour 2017 pour le programme 201 (CP en Md€)
+- **Titre** : dans la LFI pour 2017 pour le programme 201 (CP en Md€)
 
 | Sous-action | Intitulé | Montant révisé pour 2016 (PLF 2017) | Crédits pour 2017 (LFI 2017) |
 | --- | --- | --- | --- |
@@ -297,9 +291,9 @@ dans la LFI pour 2017 pour le programme 201 (CP en Md€)
 | 201-03 | Taxe d’habitation | 4,01 | 3,71 |
 | 201-04 | Admissions en non-valeur d’impôts locaux | 0,53 | 0,48 |
 | Total |  | 12,26 | 11,87 |
-<!-- /tableau -->
 
-Source : Voies et moyens tome I 2017, loi de finances initiale pour 2017
+- **Source** : Voies et moyens tome I 2017, loi de finances initiale pour 2017
+<!-- /tableau -->
 
 ### 1.2 Une exécution 2017 supérieure de près de 4 Md€ à la prévision initiale
 
@@ -324,10 +318,8 @@ Les crédits de la mission ont été modifiés, mais dans une moindre mesure, pa
 
 ###### Tableau n° 4 : Dépenses de la mission Remboursements et
 
-###### dégrèvements en 2017 (Md€, CP)
-
 <!-- tableau id=p016-t424 pages=16 -->
-dégrèvements en 2017 (Md€, CP)
+- **Titre** : dégrèvements en 2017 (Md€, CP)
 
 | Crédits de paiement (en Md€) | P. 200 | P. 201 | Mission |
 | --- | --- | --- | --- |
@@ -338,9 +330,9 @@ dégrèvements en 2017 (Md€, CP)
 | 5. Crédits consommés | 99,91 | 12,67 | 112,57 |
 | Écart exécution - LFI (5) - (1) | \+2,95 | \+0,79 | \+3,74 |
 | Écart exécution – crédits disponibles (5) - (4) | -0,91 | \+0,20 | -0,71 |
-<!-- /tableau -->
 
-Source : Cour des comptes – extractions Chorus
+- **Source** : Cour des comptes – extractions Chorus
+<!-- /tableau -->
 
 ##### 1.2.1 Des R&D d’État qui augmentent en raison de l’annulation de la taxe sur les dividendes
 
@@ -353,10 +345,8 @@ L’exécution du programme 200 s’établit pour l’année 2017 comme suit :
 
 ###### Tableau n° 5 : Crédits ouverts et exécutés sur le programme 200 en
 
-###### 2017 (en Md€ et en %, CP)
-
 <!-- tableau id=p017-t206 pages=17 -->
-2017 (en Md€ et en %, CP)
+- **Titre** : 2017 (en Md€ et en %, CP)
 
 |  | Action › Sous-action | Intitulé |  | LFI 2017 | LFR 2 |  | Exécution › 2017 |  | Ecart à la LFI | en % | en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -383,9 +373,9 @@ L’exécution du programme 200 s’établit pour l’année 2017 comme suit :
 | › 200-13-07 |  | ANV |  | 2 200 | 2 063 |  | 1 916 |  | - 284 |  | -13% |
 | › 200-13-08 |  | DA/IM |  | 513 | 1 150 |  | 1 323 |  | 810 |  | 158% |
 | Total P. 200 |  |  | R&D Impôts d'État | 96 960 | 100 822 | 99 909 |  | 2 949 |  | 3% |  |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 Certaines dépenses sont plus élevées que la prévision initiale :
 
@@ -413,10 +403,8 @@ En définitive, l’événement exceptionnel qu’a constitué le remboursement 
 
 ###### Tableau n° 6 : Dépenses du programme 201 en prévision et en
 
-###### exécution (en Md€)
-
 <!-- tableau id=p019-t262 pages=19 -->
-exécution (en Md€)
+- **Titre** : exécution (en Md€)
 
 | Action | Intitulé | LFI 2017 | LFR2 2017 | Exécution 2017 | Écart à la LFI 2017 | en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -425,9 +413,9 @@ exécution (en Md€)
 | 201-03 | TH | 3 707 | 3 703 | 3 674 | - 33 | -1% |
 | 201-04 | ANV | 481 | 531 | 513 | 32 | 7% |
 |  | Total | 11 874 | 12 460 | 12 664 | 791 | 7% |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 La prévision initiale de dépense pour le programme 201 a été dépassée de 0,79 Md€, soit un écart de 7 % à la prévision. L’essentiel du dépassement s’explique par :
 
@@ -465,10 +453,8 @@ L’exécution 2017 de la mission Remboursements et dégrèvements s’établit 
 
 ###### Tableau n° 7 : Évolution des dépenses du programme 200 entre 2016
 
-###### et 201 (CP, Md€ et %)
-
 <!-- tableau id=p021-t248 pages=21 -->
-et 201 (CP, Md€ et %)
+- **Titre** : et 201 (CP, Md€ et %)
 
 | Sous-action | Intitulé | Exécution 2016 | Exécution 2017 | Variation 2017/2016 | en % |
 | --- | --- | --- | --- | --- | --- |
@@ -495,9 +481,9 @@ et 201 (CP, Md€ et %)
 | › 200-13-07 | ANV | 2,06 | 1,92 | -0,14 | -7% |
 | › 200-13-08 | DA/IM | 0,48 | 1,32 | 0,84 | 176% |
 | Total |  | 90,62 | 99,91 | 9,29 | 10% |
-<!-- /tableau -->
 
-Source : DGFIP, synthèse Cour des comptes
+- **Source** : DGFIP, synthèse Cour des comptes
+<!-- /tableau -->
 
 Les dépenses du programme 200 ont augmenté de 9,29 Md€ entre 2016 et 2017. Cette hausse résulte principalement de deux facteurs :
 
@@ -508,10 +494,8 @@ Les dépenses du programme 200 ont augmenté de 9,29 Md€ entre 2016 et 2017. C
 
 ###### Tableau n° 8 : Coût budgétaire des contentieux fiscaux en 2017 (en
 
-###### Md€)
-
 <!-- tableau id=p022-t245 pages=22 -->
-Md€)
+- **Titre** : Md€)
 
 |  | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- |
@@ -522,7 +506,7 @@ Md€)
 | Taxe sur les dividendes | 0 | 5,25* |
 | Total | 1,15 | 6,22 |
 
-* : y compris intérêts moratoires ** : hors intérêts moratoires Source : DGFIP
+- **Note** : * : y compris intérêts moratoires ** : hors intérêts moratoires Source : DGFIP
 <!-- /tableau -->
 
 L’annulation de la taxe à 3 % sur les dividendes
@@ -563,10 +547,8 @@ Sources : extrait du PLFR du 2 novembre 2017 (exposé des motifs) ; DC n° 2017-
 
 ###### Tableau n° 9 : Imputations et restitutions de CICE et de CIR sur l’IS
 
-###### entre 2015 et 2017 (Md€)
-
 <!-- tableau id=p024-t517 pages=24 -->
-entre 2015 et 2017 (Md€)
+- **Titre** : entre 2015 et 2017 (Md€)
 
 |  | Exécution 2015 | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -576,9 +558,9 @@ entre 2015 et 2017 (Md€)
 | Imputations | 1,7 | 1,9 | 2,3 |
 | Restitutions | 3,4 | 3,7 | 4,0 |
 | CIR | 5,1 | 5,7 | 6,3 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Le dynamisme de la dépense au titre du CICE s’explique principalement par le fait que les créances de CICE non imputées (millésime 2013) deviennent intégralement remboursables en 2017 pour la première fois pour l’ensemble des entreprises. Le CICE s’impute sur l’impôt à payer, les entreprises ayant le choix de l’imputer ou bien sur chaque acompte ou bien sur l’impôt finalement dû lors de sa liquidation. Si le CICE ne peut pas être utilisé intégralement (en cas d'excédent), il peut servir au paiement de l'impôt dû au cours des trois années suivantes. La fraction non imputée est remboursée intégralement au terme de cette période de 3 ans5. Ainsi, 2017 est la première année à partir de laquelle les créances non imputées deviennent intégralement restituables. Ces restitutions de créances 2013 se sont élevées à environ 2,7 Md€ en 2017.
 
@@ -602,10 +584,8 @@ Les autres éléments notables de l’exécution 2017 sont les suivants :
 
 ###### Tableau n° 10 : Montant des admissions en non-valeur par impôt et
 
-###### par année (en M€)
-
 <!-- tableau id=p026-t206 pages=26 -->
-par année (en M€)
+- **Titre** : par année (en M€)
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
@@ -614,26 +594,24 @@ par année (en M€)
 | TVA | 1557 | 1242 | 1158 |
 | Autres | 164 | 131 | 132 |
 | Total des ANV | 2513 | 2063 | 1916 |
-<!-- /tableau -->
 
-Sources : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 - bien que le montant en valeur absolue soit limitée, on note le dynamisme des remboursements de TICPE en 2017 par rapport à 2016, résultant principalement de l’augmentation des tarifs de la TICPE ;
 
 - les remises de débets sont en augmentation en nombre de dossiers ainsi qu’en montant moyen.
 
-###### Tableau n° 11 : Remises de débet de 2015 à 2017
-
 <!-- tableau id=p026-t441 pages=26 -->
-Tableau n° 11 : Remises de débet de 2015 à 2017
+- **Titre** : Tableau n° 11 : Remises de débet de 2015 à 2017
 
 | Année | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Nombre de dossiers | 896 | 911 | 1 040 |
 | Montant moyen (en €) | 148 160 | 118 842 | 246 509 |
-<!-- /tableau -->
 
-Sources : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 ##### 1.3.2 Des R&D d’impôts locaux qui s’établissent à un niveau comparable à 2016
 
@@ -644,10 +622,8 @@ Les dépenses du programme 201 sont restées stables entre 2016 et 2017 (-0,04 M
 
 ###### Tableau n° 12 : Évolution des dépenses du programme 201 entre
 
-###### 2016 et 2017 (en Md€)
-
 <!-- tableau id=p027-t206 pages=27 -->
-2016 et 2017 (en Md€)
+- **Titre** : 2016 et 2017 (en Md€)
 
 |  |  | Exécution 2016 | Exécution 2017 | Variation 2016/2017 |
 | --- | --- | --- | --- | --- |
@@ -656,9 +632,9 @@ Les dépenses du programme 201 sont restées stables entre 2016 et 2017 (-0,04 M
 | 201-03 | TH | 3,98 | 3,67 | -0,31 |
 | 201-04 | ANV | 0,53 | 0,52 | -0,01 |
 |  | Total | 12,71 | 12,67 | -0,04 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 La comptabilité budgétaire ne permet pas de détailler de manière exhaustive la dépense, qui est reconstituée, à partir de données extra-comptables. Ainsi, l’administration souligne l’importance de considérer les coûts détaillés comme des ordres de grandeur.
 
@@ -673,10 +649,8 @@ En revanche, les remboursements et dégrèvements de taxe foncière continuent d
 
 ###### Tableau n° 13 : Évolution des dépenses relatives à l’action n° 2
 
-###### « Taxes foncières » (en M€)
-
 <!-- tableau id=p028-t206 pages=28 -->
-« Taxes foncières » (en M€)
+- **Titre** : « Taxes foncières » (en M€)
 
 |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -685,18 +659,16 @@ En revanche, les remboursements et dégrèvements de taxe foncière continuent d
 | TFPNB | 27 | 15 | 182 | 43 |
 | Dégrèvements de TF pour cotisation inférieure à 12 € | 12 | 12 | 12 | 12 |
 | Total Action n°2 du P201 | 985 | 990 | 1 475 | 1 508 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Les admissions en non-valeur d’impôts locaux sont en légère diminution, s’établissant à 0,51 Md€ selon la décomposition suivante :
 
 ###### Tableau n° 14 : Évolution des dépenses relatives à l’action n° 4
 
-###### « Admissions en non-valeur d’impôts locaux » (en M€)
-
 <!-- tableau id=p028-t401 pages=28 -->
-« Admissions en non-valeur d’impôts locaux » (en M€)
+- **Titre** : « Admissions en non-valeur d’impôts locaux » (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -706,7 +678,7 @@ Les admissions en non-valeur d’impôts locaux sont en légère diminution, s�
 | Autres ANV * | 82 | 104 | 136 | 154 | 149 | 133 |
 | Total des ANV | 435 | 445 | 481 | 582 | 531 | 513 |
 
-* Ces admissions en non-valeur concernent des impôts auto-liquidés (CVAE) Source : DGFIP
+- **Note** : * Ces admissions en non-valeur concernent des impôts auto-liquidés (CVAE) Source : DGFIP
 <!-- /tableau -->
 
 ### 1.4 Des dépenses qui devraient poursuivre leur croissance en 2018, voire au-delà
@@ -722,19 +694,17 @@ La mission R&D a vocation à voir ses crédits augmenter dès 2018, cette augmen
 
 Ainsi, la LFI pour 2018 prévoit une dépense à hauteur de 119,97 Md€ après 112,58 Md€ en 2017, les R&D relatifs aux impôts d’État s’élevant à 104,76 Md€ soit une hausse de 5 % et ceux relatifs aux impôts locaux à 15,21 Md€ soit une hausse de 20 %.
 
-###### Tableau n° 15 : Prévision de R&D pour 2018 (en Md€)
-
 <!-- tableau id=p029-t298 pages=29 -->
-Tableau n° 15 :  Prévision de R&D pour 2018 (en Md€)
+- **Titre** : Tableau n° 15 :  Prévision de R&D pour 2018 (en Md€)
 
 |  | Exécution 2017 | LFI 2018 | Ecart Prévision 2018/ Exécution 2017 |
 | --- | --- | --- | --- |
 | Programme 200 – Remboursements et dégrèvements d’impôts d’État | 99,91 | 104,76 | \+ 4,9 % |
 | Programme 201 – Remboursements et dégrèvements d’impôts locaux | 12,66 | 15,21 | \+ 20 % |
 | Mission Remboursements et dégrèvements | 112,57 | 119,97 | \+ 6,6 % |
-<!-- /tableau -->
 
-Source : DGFIP, LFI 2018
+- **Source** : DGFIP, LFI 2018
+<!-- /tableau -->
 
 ##### 1.4.1 Les restitutions de créances au titre du CICE
 
@@ -742,10 +712,8 @@ S’agissant des impôts d’État, la montée en charge du CICE se traduira par
 
 ###### Tableau n° 16 : Stock de créances CICE depuis l’exercice budgétaire
 
-###### 2014 (en Md€)
-
 <!-- tableau id=p029-t586 pages=29 -->
-2014 (en Md€)
+- **Titre** : 2014 (en Md€)
 
 | Créances au titre de l’année… | Exercice 2014 | Exercice 2015 | Exercice 2016 | Exercice 2017 |
 | --- | --- | --- | --- | --- |
@@ -766,17 +734,15 @@ Le taux du CICE revient dès 2018 à 6 %. Le CICE sera supprimé en 2019 et remp
 
 ###### Tableau n° 17 : Chronique du coût budgétaire prévisionnel du CICE
 
-###### (Md€)
-
 <!-- tableau id=p030-t307 pages=30 -->
-(Md€)
+- **Titre** : (Md€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | CICE budgétaire | -12,5 | -12,9 | -15,0 | -21,4 | -20,0 | -10,6 |
-<!-- /tableau -->
 
-Source : direction du budget, estimations de mars 2018
+- **Source** : direction du budget, estimations de mars 2018
+<!-- /tableau -->
 
 ##### 1.4.2 Les contentieux fiscaux de série
 
@@ -843,10 +809,8 @@ Les dépenses de la mission Remboursements et dégrèvements sont classées dans
 
 ###### Tableau n° 18 : Dépenses de la mission par titres en 2017
 
-###### (CP, en Md€)
-
 <!-- tableau id=p033-t381 pages=33 -->
-(CP, en Md€)
+- **Titre** : (CP, en Md€)
 
 |  | Titre de dépenses | Consommation de CP | Ventilation par titres |
 | --- | --- | --- | --- |
@@ -858,9 +822,9 @@ Les dépenses de la mission Remboursements et dégrèvements sont classées dans
 | › Mission | Total | 112,6 |  |
 |  | Titre 3 | 3,9 | 3,5 % |
 |  | Titre 6 | 108,7 | 96,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Chorus
+- **Source** : Cour des comptes – données Chorus
+<!-- /tableau -->
 
 Selon le glossaire établi par la direction du budget, en annexe du recueil de la comptabilité budgétaire, publié au JO le 8 février 2015, « les dépenses d’intervention comprennent les transferts aux ménages, aux entreprises, aux collectivités territoriales et aux autres collectivités ainsi que les dépenses résultant de la mise en jeu de la garantie de l’État. Ces dépenses sont motivées par la mission de régulateur économique et social de l’État. »
 
@@ -927,16 +891,16 @@ L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et 
 ###### Tableau n° 19 : Suivi des indicateurs de performance du programme
 
 <!-- tableau id=p037-t322 pages=37 -->
-200
+- **Titre** : 200
 
 | Programme 200 | 2014 | 2015 | 2016 | Exécution 2017 | Cible fixée en 2017 | Prévision 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôt sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours | 88,3 % | 88,5 % | 88,9 % | 89,9 % | 80 % | 80 % |
 | › INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours | 55,9 j | 57,4 j | 58,0 j | 62,0 j | 60 j | 60 j |
 | ›› INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois | 97,6 % | 97,5 % | 97,3 % | 97,3 % | 96,6 % | 95,5 % |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Enfin, le seul indicateur du programme 201, le « taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux » couvre 30 % du contentieux traité. Il est stable, à 98,19 % en 2017 après 98,08 % en 2016. Ce résultat est supérieur à la cible pour 2017, fixée à 96,8 %.
 
@@ -945,17 +909,15 @@ Enfin, le seul indicateur du programme 201, le « taux net de réclamations cont
 
 ###### Tableau n° 20 : Suivi de l’indicateur de performance du programme
 
-###### 201 (%)
-
 <!-- tableau id=p038-t206 pages=38 -->
-201 (%)
+- **Titre** : 201 (%)
 
 | Programme 201 | 2014 | 2015 | 2016 | Exécution 2017 | Cible fixée en 2017 | Prévision 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois | 97,4 % | 97,9 % | 98,1 % | 98,2 % | 96,8 % | 96,0 % |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 ###### Rapport d’information de la commission des finances du Sénat
 
@@ -1084,10 +1046,8 @@ Au titre de la gestion 2017, la Cour formule quatre recommandations :
 
 ##### Annexe n° 1 : Nomenclature des programmes 200 et 201
 
-###### Tableau n° 21 : Nomenclature du programme 200
-
 <!-- tableau id=p045-t219 pages=45 -->
-Tableau n° 21 : Nomenclature du programme 200
+- **Titre** : Tableau n° 21 : Nomenclature du programme 200
 
 | Action 11 - mécanique de l'impôt | Action 11 - mécanique de l'impôt | Action 11 - mécanique de l'impôt |
 | --- | --- | --- |
@@ -1113,10 +1073,8 @@ Tableau n° 21 : Nomenclature du programme 200
 | ›› 200-13-08 | DA/IM | Dations en paiement, intérêts moratoires, remises de débets |
 <!-- /tableau -->
 
-###### Tableau n° 22 : Nomenclature du programme 201
-
 <!-- tableau id=p045-t597 pages=45 -->
-Tableau n° 22 : Nomenclature du programme 201
+- **Titre** : Tableau n° 22 : Nomenclature du programme 201
 
 |  |  |  |
 | --- | --- | --- |
@@ -1131,10 +1089,8 @@ Tableau n° 22 : Nomenclature du programme 201
 
 ##### Annexe n° 2 : Répartition des admissions en non-valeur par
 
-##### impôt (perçu par voie de rôle) et par années (€)
-
 <!-- tableau id=p046-t216 pages=46-47 -->
-impôt (perçu par voie de rôle) et par années (€)
+- **Titre** : impôt (perçu par voie de rôle) et par années (€)
 
 | Année de prise en charge | IR | ISF | IS | AIE | TH | TF | TP | TLV | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1184,10 +1140,8 @@ Sources : DGFIP, synthèse Cour des comptes
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-##### Annexe n° 3 : Principaux contentieux communautaires
-
 <!-- tableau id=p048-t202 pages=48 -->
-Annexe n° 3 :  Principaux contentieux communautaires
+- **Titre** : Annexe n° 3 :  Principaux contentieux communautaires
 
 |  |  | Origines et motifs du contentieux |
 | --- | --- | --- |
@@ -1196,6 +1150,6 @@ Annexe n° 3 :  Principaux contentieux communautaires
 | › De Ruyter | Ce contentieux porte sur l’unicité de la législation applicable en matière de sécurité sociale. A la suite des arrêts de la CJUE (623/13) et du Conseil d’État de 2015, la France a dû restituer la part contributive des prélèvements sociaux (CSG et CRDS) sur les revenus du patrimoine qui était acquittée par les personnes affiliées à un régime légal de sécurité sociale d’un autre pays européen. Le Conseil constitutionnel a cependant estimé en 2017 que cette jurisprudence ne s'étend pas aux français affiliés à un régime de sécurité sociale d'un État tiers à l’UE. |  |
 | › STERIA | Ce contentieux découle de la condamnation de la France par la CJUE (C-386/14) pour avoir appliqué un traitement différent aux dividendes de filiales françaises et étrangères pour le calcul de l’impôt sur les sociétés (IS) dû par la société mère. En application du principe de liberté d'établissement, la Cour a estimé que la France ne peut refuser à une société mère intégrante le bénéfice de la neutralisation d’une quote-part de frais et charges forfaitairement fixée à 5 % du montant net des dividendes perçus par elle des sociétés résidentes parties à l’intégration. Cette neutralisation était refusée pour les dividendes qui lui étaient distribués par ses filiales situées dans un autre État membre qui, si elles avaient été résidentes, y auraient été éligibles, sur option. Par ailleurs, de nouvelles contestations ont été portées contre le nouveau dispositif instaurant un taux différencié de quote-part de frais et charges applicables aux exercices ouverts à compter du 1er janvier 2016. |  |
 | › Taxe à 3% sur les dividendes | Ce contentieux porte sur l’application du régime fiscal commun applicable aux sociétés mères et filiales d’États membres différents. La France avait institué une contribution additionnelle à l'impôt sur les sociétés (IS) de 3% au titre des dividendes distribués dans la loi du 16 août 2012 de finances rectificative pour 2012. L’arrêt (C‑365/16) de la CJUE du 17 mai 2017, estime qu’une telle imposition contrevient à la directive mère fille qui prévoit la non-imposition des bénéfices distribués (à l’exception d’une quote-part de 5 % de frais et charges). Le Conseil constitutionnel a ensuite estimé que cette taxe méconnaissait les principes d’égalité devant la loi et devant les charges publiques. |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->

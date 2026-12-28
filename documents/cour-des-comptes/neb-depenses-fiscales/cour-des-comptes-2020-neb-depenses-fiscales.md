@@ -34,17 +34,15 @@ errata: []
 
 ## Infographies
 
-###### Évaluation du coût des dépenses fiscales pour l’année 2020 (Md€)
-
 <!-- tableau id=p002-t241 pages=2 -->
-Évaluation du coût des dépenses fiscales pour l’année 2020 (Md€)
+- **Titre** : Évaluation du coût des dépenses fiscales pour l’année 2020 (Md€)
 
 |  | Évaluation du PLF 2020 | Évaluation révisée du PLF 2021 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 90,0 | 89,1 | -0,9 |
-<!-- /tableau -->
 
-Source : annexes Voies et moyens (tome II) des PLF pour 2020 et 2021
+- **Source** : annexes Voies et moyens (tome II) des PLF pour 2020 et 2021
+<!-- /tableau -->
 
 ###### Décomposition de la révision du chiffrage du coût des dépenses fiscales pour l’année 2020 (Md€)
 
@@ -157,17 +155,15 @@ Les 475 dispositions fiscales dérogatoires recensées dans l’annexe au PLF po
 
 Le PLF pour 2020 estimait à 90,0 Md€ le coût total des dépenses fiscales en 2020. Dans le PLF pour 2021, ces dépenses sont réévaluées à 89,1 Md€, soit une baisse de 0,9 Md€.
 
-###### Tableau n° 1 : évaluation du coût des dépenses fiscales pour l’année 2020 (Md€)
-
 <!-- tableau id=p009-t369 pages=9 -->
-Tableau n° 1 : évaluation du coût des dépenses fiscales pour l’année 2020 (Md€)
+- **Titre** : Tableau n° 1 : évaluation du coût des dépenses fiscales pour l’année 2020 (Md€)
 
 |  | Évaluation du PLF 2020 | Évaluation révisée du PLF 2021 | Écart |
 | --- | --- | --- | --- |
 | Coût total | 90,0 | 89,1 | -0,9 |
-<!-- /tableau -->
 
-Source : PLF pour 2020 et 2021
+- **Source** : PLF pour 2020 et 2021
+<!-- /tableau -->
 
 Alors que depuis 2016, le chiffrage du coût des dépenses fiscales en année n est systématiquement sous-évalué, en moyenne de 1,76 Md€ à périmètre courant, comparé au chiffrage en année n + 1, l’année 2020 est une exception.
 
@@ -176,10 +172,8 @@ Le chiffrage en n + 2 pour 2020 n’est pas encore connu. En 2018, le chiffrage 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### Tableau n° 2 : le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2016, 2017, 2018, 2019 et 2020
-
 <!-- tableau id=p010-t206 pages=10 -->
-Tableau n° 2 : le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2016, 2017, 2018, 2019 et 2020
+- **Titre** : Tableau n° 2 : le chiffrage du coût des dépenses fiscales d’un PLF à l’autre en 2016, 2017, 2018, 2019 et 2020
 
 | En Md€ | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -188,9 +182,9 @@ Tableau n° 2 : le chiffrage du coût des dépenses fiscales d’un PLF à l’a
 | révision année n +2 | \+1,9 | \+0,5 | -1,2 | \+0,5 | n.c. |
 | écart total d’estimation | \+4,3 | \+3,6 | - 0,8 | \+1,7 | n.c. |
 | chiffrage final | 87,6 | 93,4 | 99,0 | 99,9 | n.c. |
-<!-- /tableau -->
 
-Source : PLF pour 2016, 2017, 2018, 2019, 2020 et 2021
+- **Source** : PLF pour 2016, 2017, 2018, 2019, 2020 et 2021
+<!-- /tableau -->
 
 La révision du coût des dépenses fiscales pour 2019 dans le PLF pour 2021, s’explique par des écarts de prévision, à hauteur de + 1,1 Md€3 et par une mesure de périmètre portant sur deux dépenses fiscales relatives aux taux réduits de TVA à hauteur de 0,6 Md€.
 
@@ -317,19 +311,17 @@ Entre 2013 et 2020 (estimation PLF pour 2021), le montant des dépenses fiscales
 
 Le coût estimé des dépenses fiscales s’établit à 4,0 % du PIB en 2020, le montant des dépenses fiscales en pourcentage des recettes fiscales nettes (RFN) s’établissant à 36,1 %. La quasi-stabilité de ce ratio entre 2019 et 2020 masque en réalité la baisse concomitante du montant des dépenses fiscales et des recettes fiscales (en lien avec la crise sanitaire et économique).
 
-###### Tableau n° 3 : coût des dépenses fiscales depuis 2013
-
 <!-- tableau id=p017-t509 pages=17 -->
-Tableau n° 3 : coût des dépenses fiscales depuis 2013
+- **Titre** : Tableau n° 3 : coût des dépenses fiscales depuis 2013
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,1 | 78,3 | 85,1 | 87,6 | 93,4 | 99,0 | 99,9 | 89,1 |
 | Coût (% PIB) | 3,4 | 3,6 | 3,9 | 3,9 | 4,1 | 4,3 | 4,1 | 4,0 |
 | Coût (% RFN10) | 25,4 | 28,5 | 30,4 | 30,8 | 31,6 | 33,5 | 35,5 | 36,1 |
-<!-- /tableau -->
 
-Source : PIB courant, PLF pour 2014 à 2021 * estimation PLF pour 2021
+- **Source** : PIB courant, PLF pour 2014 à 2021 * estimation PLF pour 2021
+<!-- /tableau -->
 
 [^9]: 9 Chiffrage PLF pour 2021 déflaté par l’indice des prix à la consommation. 10 Recettes fiscales nettes
 
@@ -400,18 +392,16 @@ Après une relative stabilité en 2014 et 2015, la hausse du coût des dépenses
 
 Hors CICE, les dépenses fiscales ont progressé de 8,7 Md€ depuis 201415, soit 12,1 % en valeur nominale sur la période.
 
-###### Tableau n° 4 : progression des dépenses fiscales hors CICE
-
 <!-- tableau id=p021-t231 pages=21 -->
-Tableau n° 4 : progression des dépenses fiscales hors CICE
+- **Titre** : Tableau n° 4 : progression des dépenses fiscales hors CICE
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant hors CICE (Md€) | 71,9 | 72,7 | 74,7 | 77,7 | 79,6 | 80,7 | 80,6 |
 | Variation (%) | - 0,33 | 1,16 | 2,77 | 3,99 | 2,44 | 1,37 | -0,11 |
-<!-- /tableau -->
 
-Source : PLF 2015 à 2021, retraitement Cour des comptes * estimation PLF pour 2021
+- **Source** : PLF 2015 à 2021, retraitement Cour des comptes * estimation PLF pour 2021
+<!-- /tableau -->
 
 ###### L’évolution des dépenses hors CICE entre 2019 et 202016
 
@@ -441,28 +431,24 @@ Le nombre de dépenses fiscales ayant eu un impact budgétaire en exécution 202
 <!-- p. 23 -->
 <!-- entete-page: LES DÉPENSES FISCALES 23 -->
 
-###### Tableau n° 5 : évolution du nombre de dépenses fiscales recensées en PLF
-
 <!-- tableau id=p023-t204 pages=23 -->
-Tableau n° 5 : évolution du nombre de dépenses fiscales recensées en PLF
+- **Titre** : Tableau n° 5 : évolution du nombre de dépenses fiscales recensées en PLF
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de dispositifs | 464 | 460 | 453 | 449 | 451 | 457 | 474 | 468 | 475 |
 | avec un impact budgétaire | 433 | 432 | 431 | 438 | 449 | 450 | 441 | 433 | 428 |
-<!-- /tableau -->
 
-Source : DLF, PLF pour 2021 Estimations pour 2020 et 2021
+- **Source** : DLF, PLF pour 2021 Estimations pour 2020 et 2021
+<!-- /tableau -->
 
 Le coût des dépenses fiscales est particulièrement concentré : les 15 premiers dispositifs représentent 52,7 % du total estimé pour 2020, soit 47,0 Md€ selon le chiffrage du PLF pour 2021. Le poids des 15 premières dépenses fiscales diminue toutefois par rapport à 2019 (où elles représentaient plus de 57 % du total), du fait notamment de l’extinction progressive du CICE et de l’impact de la crise sanitaire sur certains dispositifs (taux réduits de TVA notamment).
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : les 15 principales dépenses fiscales en 2020 (M€)
-
 <!-- tableau id=p024-t193 pages=24 -->
-Tableau n° 6 : les 15 principales dépenses fiscales en 2020 (M€)
+- **Titre** : Tableau n° 6 : les 15 principales dépenses fiscales en 2020 (M€)
 
 | N° DF | Impôt | Dispositif | PLF 2020 | PLF 2021 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -486,9 +472,9 @@ Tableau n° 6 : les 15 principales dépenses fiscales en 2020 (M€)
 | 800401 | TICPE | Exclusion des DOM du champ TIC carburants […] | 1 534 | 1 595 | 61 |
 | 110201 | IR | Réduction d’impôt au titre des dons | 1500 | 1545 | 45 |
 | Total (en M€) |  |  | 47 763 | 46 959 | -804 |
-<!-- /tableau -->
 
-Source : PLF pour 2021
+- **Source** : PLF pour 2021
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: LES DÉPENSES FISCALES 25 -->
@@ -563,10 +549,8 @@ Plusieurs missions connaissent sur longue période une augmentation continue. Ai
 <!-- p. 27 -->
 <!-- entete-page: LES DÉPENSES FISCALES 27 -->
 
-###### Tableau n° 7 : coût total par mission dont le montant des dépenses fiscales est supérieur à 1 Md€ en 2020 (PLF pour 2021)
-
 <!-- tableau id=p027-t204 pages=27 -->
-Tableau n° 7 : coût total par mission dont le montant des dépenses fiscales est supérieur à 1 Md€ en 2020 (PLF pour 2021)
+- **Titre** : Tableau n° 7 : coût total par mission dont le montant des dépenses fiscales est supérieur à 1 Md€ en 2020 (PLF pour 2021)
 
 | Mission budgétaire | Coût (Md€) | Nombre | % total |
 | --- | --- | --- | --- |
@@ -581,9 +565,9 @@ Tableau n° 7 : coût total par mission dont le montant des dépenses fiscales e
 | Sport, jeunesse et vie associative | 3,0 | 17 | 3,4% |
 | Agriculture, alimentation, forêt et affaires rurales | 2,1 | 34 | 2,3% |
 | Santé | 1,0 | 10 | 1,2% |
-<!-- /tableau -->
 
-Source : PLF pour 2021, DLF
+- **Source** : PLF pour 2021, DLF
+<!-- /tableau -->
 
 Trois impositions concentrent l’essentiel des mesures. Dans le PLF pour 2021, les dispositifs associés à la TVA, à l’IR et à l’IS représentent 85,2 % du montant de l’ensemble des dépenses fiscales pour 2020, tandis que les dépenses associées à tous les autres impôts (TICPE, impôts locaux et autres) représentent pour leur part moins de 15 % du total. L’IR et l’IS concentrent à eux seuls 67,6 % du montant de l’ensemble des dépenses fiscales.
 
@@ -679,10 +663,8 @@ La LPFP 2018-2022 rompt avec cette logique : son article 20 fixe aussi un plafon
 
 Les recettes fiscales nettes s’élevant à 281,3 Md€, le rapport au titre de 2019 s’établit ainsi à 26,2 %20, ce qui respecte le plafond fixé dans la LPFP : 99,9 / (281,3 + 99,9) = 26,2 %.
 
-###### Tableau n° 8 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
-
 <!-- tableau id=p032-t298 pages=32 -->
-Tableau n° 8 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
+- **Titre** : Tableau n° 8 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
 
 | Année | 2018 | 2019 | 2020* | 2021* | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -690,10 +672,10 @@ Tableau n° 8 : évolution des dépenses fiscales au regard des plafonds inscrit
 | Coût (%) | 25,1% | 26,2% | 26,5% | 24,1% | n.c |
 | Coût (Md€) | 99 | 99,9 | 89,1 | 85,9 | n.c |
 
+- **Source** : PLF 2018 à 2021, retraitement Cour des comptes
+
 *Prévisions du PLF 2021.
 <!-- /tableau -->
-
-Source : PLF 2018 à 2021, retraitement Cour des comptes
 
 Au titre de l’année 2020, le rapport entre les dépenses fiscales dont le coût global est évalué à 89,1 Md€ et les recettes fiscales nettes établies à 246,8 Md€ est de 26,5 %, ce qui respecte également le plafond fixé dans la LPFP.
 
@@ -1132,10 +1114,8 @@ Recommandation n°4 : accélérer la mise en œuvre du programme d’évaluation
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-##### Annexe n° 1 : extrait du programme d’évaluation présenté lors de l’examen du PLF 2020
-
 <!-- tableau id=p058-t217 pages=58 -->
-Annexe n° 1 : extrait du programme d’évaluation présenté lors de l’examen du PLF 2020
+- **Titre** : Annexe n° 1 : extrait du programme d’évaluation présenté lors de l’examen du PLF 2020
 
 |  |
 | --- |

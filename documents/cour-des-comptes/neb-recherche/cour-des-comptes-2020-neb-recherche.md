@@ -61,10 +61,8 @@ Source : Cour des comptes.
 
 ### Synthèse
 
-###### Données synthétiques de la mission en 2020
-
 <!-- tableau id=p005-t256 pages=5 -->
-Données synthétiques de la mission en 2020
+- **Titre** : Données synthétiques de la mission en 2020
 
 | Crédits de paiement en LFI 2020 : | Total des mouvements de crédits 2020(CP)1 : | Ouverture/Annulations en LFR 2020 (CP) :+19,33M€ | CP de la mission consommés 2020 : |
 | --- | --- | --- | --- |
@@ -328,10 +326,8 @@ Concernant les programmes Recherche, le programme 192 - Recherche et enseignemen
 
 ##### 1.1.3 Évolution des crédits ouverts après LFR 2019-2020
 
-###### Tableau n° 1 : écarts de crédits disponibles après LFR 2019-2020
-
 <!-- tableau id=p022-t221 pages=22 -->
-Tableau n° 1 : écarts de crédits disponibles après LFR 2019-2020
+- **Titre** : Tableau n° 1 : écarts de crédits disponibles après LFR 2019-2020
 
 | Programme | écart crédits LFI 2019/2020 CP (€) | écart crédits ouverts 2019/2020 après LFR -CP (€) |
 | --- | --- | --- |
@@ -345,9 +341,9 @@ Tableau n° 1 : écarts de crédits disponibles après LFR 2019-2020
 | 186 | -98 145 | -568 766 |
 | 142 | 3 920 202 | -321 355 |
 | Total | 516 452 529 | 845 193 515 |
-<!-- /tableau -->
 
-Source : LFI et LFR 2020
+- **Source** : LFI et LFR 2020
+<!-- /tableau -->
 
 Du fait de la crise et des différentes annonces gouvernementales, on constate que l’augmentation a été bien supérieure aux crédits initialement votés en LFI pour les P231 et P190, que l’ambition initiale d’augmentation de crédits a été maintenue au profit des programmes 150, 172 et 192, que les crédits du P191 ont été mieux préservés que prévu et que les programmes 186 et 142 sont ceux qui ont subi des ponctions les plus sévères.
 
@@ -540,10 +536,8 @@ Source : Cour des comptes.
 <!-- p. 35 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 35 -->
 
-###### Tableau n° 2 : crédits de paiement de la mission – Exécution 2020 par titres et catégories de dépenses
-
 <!-- tableau id=p035-t204 pages=35 -->
-Tableau n° 2 : crédits de paiement de la mission – Exécution 2020 par titres et catégories de dépenses
+- **Titre** : Tableau n° 2 : crédits de paiement de la mission – Exécution 2020 par titres et catégories de dépenses
 
 |  | M€ | % |
 | --- | --- | --- |
@@ -566,9 +560,9 @@ Tableau n° 2 : crédits de paiement de la mission – Exécution 2020 par titre
 | 71 Prêts et avances | 15,72 | 0,1% |
 | 72 Dotations en fonds propres | 377,42 | 1,3% |
 | Total des crédits de paiement exécutés | 28 747,55 | 100,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données Chorus.
+- **Source** : Cour des comptes à partir des données Chorus.
+<!-- /tableau -->
 
 Les dépenses du titre 3 se rattachent à près de 99 % à la catégorie 32 - subventions pour charges de service public. En moyenne sur la période, ces dépenses du titre 3 représentent 75,4 % des crédits de paiement exécutés. Elles augmentent de 6,3 % sur la période, ce qui représente 1,26 Md€ et 47 % de l’augmentation des crédits. Leur poids dans les dépenses de la mission diminue pourtant de manière ininterrompue depuis 2016, passant de 76,7 % à 73,9 %.
 
@@ -644,9 +638,9 @@ Source : Cour des comptes
 | P.186 | 1 004 | 1 035 | 990 |
 | P.142 | 3 830 | 4 003 | 3 821 |
 | Total | 251 008 | 270 479 | 250 996 |
-<!-- /tableau -->
 
-Source :  RAP 2020
+- **Source** : RAP 2020
+<!-- /tableau -->
 
 Dans la loi de finances initiale pour 2020, les plafonds d’emplois rémunérés par les opérateurs s’élevaient à 259 762 emplois. Près des deux tiers relèvent des opérateurs du programme 150, soit 165 939 ETPT. Cette prévision intègre les transferts d’emplois. Parmi les transferts entre programmes, le plus significatif (+ 874 ETPT) est celui qui a trait à l’inclusion au sein de l’université expérimentale Gustave Eiffel de l'Institut français des sciences et technologies des transports, de l'aménagement et des réseaux (IFSTTAR).
 
@@ -656,10 +650,8 @@ Dans la loi de finances initiale pour 2020, les plafonds d’emplois rémunéré
 
 -Les dépenses de personnel des ministères et des opérateurs qui ne sont pas passés aux RCE figurent au titre 2 (le programme 150 - Formations supérieures et recherche universitaire porte l’ensemble des dépenses de personnel du ministère de l’enseignement supérieur et de la recherche) et ne représentent que 2,8 % des dépenses de la mission ;
 
-###### Tableau n° 4 : dépenses de personnel (titre 2)
-
 <!-- tableau id=p038-t574 pages=38 -->
-Tableau n° 4 : dépenses de personnel (titre 2)
+- **Titre** : Tableau n° 4 : dépenses de personnel (titre 2)
 
 |  | Execution 2019 (AE=CP) | LFI 2020 | Execution 2020 (AE=CP) |
 | --- | --- | --- | --- |
@@ -667,9 +659,9 @@ Tableau n° 4 : dépenses de personnel (titre 2)
 | Programme 150 | 514 623 921 | 526 779 083 | 505 007 977 |
 | Programme 192 | 103 743 506 | 93 936 004 | 89 944 965 |
 | Total MIRES | 835 123 577 | 845 761 924 | 815 083 895 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 39 -->
@@ -727,10 +719,8 @@ portent sur la SCSP et la subvention d’intervention versées par le MESRI. Il 
 
 programmes concernés étant le 231 – Vie étudiante (0,4 M€ en AE et 2,7 M€ en CP), le 186 -  Recherche culturelle et culture scientifique (2,1 M€ en AE et 0,9 M€ en CP) et le 172 – Recherches scientifiques et technologiques pluridisciplinaires (1,8 M€ en AE et 1,1 M€ en CP).
 
-###### Tableau n° 5 : montant des AE/CP en exécution 2020 pour le titre 5
-
 <!-- tableau id=p042-t263 pages=42 -->
-Tableau n° 5 : montant des AE/CP en exécution 2020 pour le titre 5
+- **Titre** : Tableau n° 5 : montant des AE/CP en exécution 2020 pour le titre 5
 
 | Programmes | AE (en €) | CP (en €) |
 | --- | --- | --- |
@@ -740,16 +730,14 @@ Tableau n° 5 : montant des AE/CP en exécution 2020 pour le titre 5
 | Programmes | AE (en €) | CP (en €) |
 | › 231 | 377 053 | 2 746 293 |
 | › Titre 5 MIRES | 35 547 068 | 33 000 424 |
-<!-- /tableau -->
 
-Source : Cour des Comptes d’après Chorus
+- **Source** : Cour des Comptes d’après Chorus
+<!-- /tableau -->
 
 Une partie des dépenses d’investissement est réalisée directement par les opérateurs, qui supportent ces dépenses à partir de leur capacité d’autofinancement (CAF) et de leur fonds de roulement. Les éventuelles dotations en titre 7 concernent des opérations en capital, assimilables à des dotations. Elles couvrent notamment le financement d’opérations immobilières dont la maîtrise d’ouvrage est confiée par l’État à un opérateur ou à une collectivité territoriale.
 
-###### Tableau n° 6 : montant des AE/CP en exécution 2020 pour le titre 7
-
 <!-- tableau id=p042-t514 pages=42 -->
-Tableau n° 6 : montant des AE/CP en exécution 2020 pour le titre 7
+- **Titre** : Tableau n° 6 : montant des AE/CP en exécution 2020 pour le titre 7
 
 | Programmes | AE (en €) | CP (en €) |
 | --- | --- | --- |
@@ -762,9 +750,9 @@ Tableau n° 6 : montant des AE/CP en exécution 2020 pour le titre 7
 | 192 | 4 899 319 | 3 774 319 |
 | 231 | 99 330 204 | 93 767 476 |
 | Titre 7 MIRES | 374 553 480 | 393 143 943 |
-<!-- /tableau -->
 
-Source : Cour des Comptes d’après Chorus
+- **Source** : Cour des Comptes d’après Chorus
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 43 -->
@@ -775,10 +763,8 @@ Les principales opérations concernent le programme 150 – Formations supérieu
 
 Financé sur crédits extrabudgétaires27 (dotation en capital de 5 Md€, générant 200 M€ d'intérêts annuels, auxquels s’ajoutent les disponibilités procurées par l'emprunt tant auprès de la Banque européenne d'investissement (BEI) que de la Caisse des dépôts et consignations (CDC)).
 
-###### Tableau n° 7 : état des versements opérés au titre du plan Campus au titre du programme 150 action 14 (titre 7)
-
 <!-- tableau id=p043-t346 pages=43 -->
-Tableau n° 7 : état des versements opérés au titre du plan Campus au titre du programme 150 action 14 (titre 7)
+- **Titre** : Tableau n° 7 : état des versements opérés au titre du plan Campus au titre du programme 150 action 14 (titre 7)
 
 |  |  | Projets réalisés en MOP › AE | Projets réalisés en MOP › CP | Projets réalisés en PPP › AE | Projets réalisés en PPP › CP | Total Opération Campus › AE | Total Opération Campus › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -790,9 +776,9 @@ Tableau n° 7 : état des versements opérés au titre du plan Campus au titre d
 |  | Exécution | 14,30 | 19,96 | 17,53 | 31,12 | 31,83 | 51,08 |
 | 2020 | LFI | 22,46 | 15,12 | 14,42 | 23,76 | 36,88 | 38,88 |
 |  | Exécution | 18,70 | 10,37 | 9,49 | 18,40 | 28,19 | 28,77 |
-<!-- /tableau -->
 
-Source : MESRI, 31 décembre 2020, hors les 5 partenariats publics privés historiques (Sorbonne université, Paris 7, université de Versailles-Saint-Quentin-en-Yvelines, Muséum national d'Histoire naturelle et Toulouse 2).
+- **Source** : MESRI, 31 décembre 2020, hors les 5 partenariats publics privés historiques (Sorbonne université, Paris 7, université de Versailles-Saint-Quentin-en-Yvelines, Muséum national d'Histoire naturelle et Toulouse 2).
+<!-- /tableau -->
 
 Les écarts d’exécution pour 2020 s’expliquent principalement par le retard pris par des opérations en maîtrise d’ouvrage publique : le « campus prometteur » de Nice et l’opération Institut de Physique-Infini dont les chantiers ont été ralenti par la pandémie ; l’opération Pasteur 2 HELIX dont les études ont été décalées et dont le ministère précise qu’elle sera engagée en 2021.
 
@@ -807,10 +793,8 @@ Pour la génération des CPER 2015-2020, 520 opérations sont programmées pour 
 
 Au terme de l’exercice budgétaire 2020 et de cette génération de contrats, le taux d’exécution en autorisations d’engagement est de plus de 90 % pour le programme 150 et de plus de 98 % pour le programme 231.
 
-###### Tableau n° 8 : exécution des dépenses des CPER 2015-2020
-
 <!-- tableau id=p044-t246 pages=44 -->
-Tableau n° 8 : exécution des dépenses des CPER 2015-2020
+- **Titre** : Tableau n° 8 : exécution des dépenses des CPER 2015-2020
 
 | Exécution en M€ (AE) | P150 | P150 | P231 | P231 | TOTAL | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -825,9 +809,9 @@ Tableau n° 8 : exécution des dépenses des CPER 2015-2020
 | % d'exécution | 90,2% |  | 98,2% |  | 90,9% |  |
 | Total CP exécutés en cumulé | 421,80 |  | 78,94 |  | 500,74 |  |
 | % d'exécution sur les AE ouvertes | 50,5% |  | 81,2% |  | 53,7% |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du MESRI (Hors contrats de convergence et de transformation Outre-Mer).
+- **Source** : Cour des comptes d’après les données du MESRI (Hors contrats de convergence et de transformation Outre-Mer).
+<!-- /tableau -->
 
 Dans ses réponses au questionnaire adressé par la Cour, le ministère indique que « la crise sanitaire a un impact sur la conduite des opérations immobilières, notamment de celles conduites dans le cadre du CPER, [qui] ont enregistré un décalage dans leur réalisation ou leur lancement […] Ce décalage entraîne une augmentation du montant du report de crédits de paiement sur la gestion suivante. »
 
@@ -844,10 +828,8 @@ Les grandes évolutions structurelles qui vont jouer sur la soutenabilité de la
 
 Les dettes non-financières (DNF) correspondent aux engagements juridiques (AE consommées) pour lesquelles le service a été fait mais qui n’ont pas encore fait l’objet d’un décaissement (CP non-encore consommés)28. Il s’agit de dettes certaines et exigibles qui devront faire l’objet d’un report de crédits en 2020. L’évolution des dettes fournisseurs n’étant pas connue avec précision pour tous les programmes, l’analyse s’est donc concentrée sur l’évolution des charges à payer (CAP). L’évolution d’ensemble des CAP de 2019 à 2020 est retracée dans le tableau ci-après :
 
-###### Tableau n° 9 : évolution des charges à payer (CAP) entre le 31 décembre 2019 et le 31 décembre 2020.
-
 <!-- tableau id=p045-t339 pages=45 -->
-Tableau n° 9 : évolution des charges à payer (CAP) entre le 31 décembre 2019 et le 31 décembre 2020.
+- **Titre** : Tableau n° 9 : évolution des charges à payer (CAP) entre le 31 décembre 2019 et le 31 décembre 2020.
 
 | Programme | CAP 2019 (en M€) | CAP 2020 (en M€) | Différence (en M€) | Part des RAP 2019 en regard des crédits 2019 | Part des RAP 2020 en regard des crédits 2020 | Différence (en points) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -861,9 +843,9 @@ Tableau n° 9 : évolution des charges à payer (CAP) entre le 31 décembre 2019
 | 186 |  |  |  |  |  |  |
 | › 142 | 0,8 | 0,0 | -0,8 | 0,0% | 0,0% | 0,0 |
 | › MIRES | 1 460,9 | 1 280,2 | -107,9 | 5,2% | 4,5% | -0,7% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les ministères et les CBCM. Les programmes sont ici classés par ordre décroissant de la part des CAP en regard des crédits 2020 (CP, LFI 2020). Il est à noter que les chiffres 2020, recueillis plus précocement qu’en 2019 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2020 sont enregistrés tardivement dans le système d’information Chorus. Les données manquantes sont laissées vides. Concernant l’exercice 2020, le CBCM du MESRI précise que les CAP ici renseignées sont les CAP « automatiques » dans la mesure où il s’agit des seuls éléments connus à date. Le ministère de la culture précise que les CAP ne sont pas encore connues à date.
+- **Source** : Cour des comptes d’après les ministères et les CBCM. Les programmes sont ici classés par ordre décroissant de la part des CAP en regard des crédits 2020 (CP, LFI 2020). Il est à noter que les chiffres 2020, recueillis plus précocement qu’en 2019 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2020 sont enregistrés tardivement dans le système d’information Chorus. Les données manquantes sont laissées vides. Concernant l’exercice 2020, le CBCM du MESRI précise que les CAP ici renseignées sont les CAP « automatiques » dans la mesure où il s’agit des seuls éléments connus à date. Le ministère de la culture précise que les CAP ne sont pas encore connues à date.
+<!-- /tableau -->
 
 À l’échelle de la MIRES, les CAP sont en baisse en 2020 (- 12 %). Cette diminution est imputable à titre principal aux programmes 150 et 192.
 
@@ -889,10 +871,8 @@ Les restes à payer (RAP) résultent de la différence entre les engagements jur
 
 ###### Les restes à payer (RAP) en fin d'exercice 2020 sur le périmètre des programmes ministériels de la MIRES figurent dans le tableau ci-après :
 
-###### Tableau n° 10 : évolution des restes à payer (RAP) entre le 31/12/2019 et le 31 décembre 2020.
-
 <!-- tableau id=p047-t234 pages=47 -->
-Tableau n° 10 : évolution des restes à payer (RAP) entre le 31/12/2019 et le 31 décembre 2020.
+- **Titre** : Tableau n° 10 : évolution des restes à payer (RAP) entre le 31/12/2019 et le 31 décembre 2020.
 
 | Programm e | RAP 2019 (en M€) | RAP 2020 (en M€) | Différence (en M€) | Part des RAP 2019 en regard des crédits 2019 | Part des RAP 2020 en regard des crédits 2020 | Différence (en points) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -906,9 +886,9 @@ Tableau n° 10 : évolution des restes à payer (RAP) entre le 31/12/2019 et le 
 | 193 | 0,0 | 0,0 | 0,0 | 0,0% | 0,0% | 0,0 |
 | 191 | 0,0 | 0,0 | 0,0 | 0,0% | 0,0% | 0,0 |
 | MIRES | 2 622,6 | 2 775,3 | 152,7 | 9,3% | 9,7% | 0,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le RAP 2020. Les programmes sont ici classés par ordre décroissant de la part des RAP 2020 en regard des crédits 2020 (CP, LFI 2020).
+- **Source** : Cour des comptes d’après le RAP 2020. Les programmes sont ici classés par ordre décroissant de la part des RAP 2020 en regard des crédits 2020 (CP, LFI 2020).
+<!-- /tableau -->
 
 Entre 2019 et 2020, le rythme des paiements a été inférieur à celui des engagements, ce qui induit une hausse du niveau des restes à payer (+ 152,7 M€) pour l’ensemble des programmes ministériels de la MIRES. Cette hausse des RAP concerne tous les programmes à l’exception des programmes 150 et 142. Au global, la hausse des restes à payer reste limitée en regard des crédits de la mission (ratio de 9,7 % contre 9,3 % en 2019).
 
@@ -944,10 +924,8 @@ Concernant le programme 231, l’exécution est supérieure de 236,0 M€ à la 
 
 ###### S’agissant du programme 190, l’écart à la norme s’élève à 65,2 M€ en raison du plan de relance mis en place en LFR 3 qui a induit une ouverture de + 85 M€ de CP32 au titre du plan de soutien au secteur aéronautique.
 
-###### Tableau n° 11 : écart entre l’exécution 2020 et la norme de dépense de la LPFP.
-
 <!-- tableau id=p049-t353 pages=49 -->
-Tableau n° 11 : écart entre l’exécution 2020 et la norme de dépense de la LPFP.
+- **Titre** : Tableau n° 11 : écart entre l’exécution 2020 et la norme de dépense de la LPFP.
 
 |  | CP en M€ |
 | --- | --- |
@@ -959,9 +937,9 @@ Tableau n° 11 : écart entre l’exécution 2020 et la norme de dépense de la 
 | Contribution de la mission au CAS pensions (e) | 254,3 |
 | Exécution 2020 hors fonds de concours et pensions (II = c-d-e) | 28 314,5 |
 | Écart Exécution - LPFP (III=II-I) | -9,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du Budget et des ministères, hors programme 186.
+- **Source** : Cour des comptes d’après les données de la direction du Budget et des ministères, hors programme 186.
+<!-- /tableau -->
 
 ###### La DAF du MESRI considère que la norme LPFP est devenue caduque. Les avis récents du Conseil d’État34 et du Haut Conseil des
 
@@ -1208,10 +1186,8 @@ Dans la mesure où ce type d’initiatives internes favorisera l’information d
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### Tableau n° 12 : périmètre de dépenses de la Mission Recherche et enseignement supérieur nouvellement identifiées en faveur des objectifs de relance verte (Source : services de la DGRI).
-
 <!-- tableau id=p068-t216 pages=68 -->
-Tableau n° 12 : périmètre de dépenses de la Mission Recherche et enseignement supérieur nouvellement identifiées en faveur des objectifs de relance verte (Source : services de la DGRI).
+- **Titre** : Tableau n° 12 : périmètre de dépenses de la Mission Recherche et enseignement supérieur nouvellement identifiées en faveur des objectifs de relance verte (Source : services de la DGRI).
 
 | Programme | Nature des dépenses | Montant prévisionnel 2021 (M€) |
 | --- | --- | --- |
@@ -1223,9 +1199,9 @@ Tableau n° 12 : périmètre de dépenses de la Mission Recherche et enseignemen
 | 190 | Nouvelles technologies de l’énergie : Financement de la recherche appliquée sur des technologies disponibles à court/moyen terme par le CEA | 51 |
 | 190 | Université Gustave Eiffel et CSTB : Financement de la recherche appliquée sur la présentation du changement climatique et l'adaptation à ses effets, ainsi que sur la mise en œuvre de la transition énergétique et de la transition écologique. | 22 |
 |  | Montant total recensé | 1 611 |
-<!-- /tableau -->
 
-Source : MESRI. Le « verdissement » proposé des dépenses du ministère repose sur une démarche interne et est inséré à titre informatif ; la pertinence des agrégations opérées ne saurait faire l’objet d’une validation ou d’une appréciation spécifique de la part de la Cour.
+- **Source** : MESRI. Le « verdissement » proposé des dépenses du ministère repose sur une démarche interne et est inséré à titre informatif ; la pertinence des agrégations opérées ne saurait faire l’objet d’une validation ou d’une appréciation spécifique de la part de la Cour.
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 69 -->
@@ -1379,10 +1355,8 @@ Dès le début de la crise sanitaire et du confinement mis en place à partir du
 <!-- p. 77 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 77 -->
 
-###### Tableau n° 13 : évolution entre 2019 et 2020 des aides directes versées par le réseau des œuvres sociales (en M€)
-
 <!-- tableau id=p077-t204 pages=77 -->
-Tableau n° 13 : évolution entre 2019 et 2020 des aides directes versées par le réseau des œuvres sociales (en M€)
+- **Titre** : Tableau n° 13 : évolution entre 2019 et 2020 des aides directes versées par le réseau des œuvres sociales (en M€)
 
 | Dispositif | Evolution | LFI 2019 | Exe 2019 | Ecart | LFI 2020 | Exé 2020 | Ecart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1400,9 +1374,9 @@ Tableau n° 13 : évolution entre 2019 et 2020 des aides directes versées par l
 | Dont aide exceptionnelle 200 €- aide Covid | Aide pour perte d’emploi ou de stage / aide aux étudiants ultra-marins |  |  |  |  | 9,3 | 9,3 |
 | Certif langue anglaise |  |  |  |  | 3,12 | 0 | -3,12 |
 | Total aides directes |  | 2 223,3 | 2 204,7 | -18,6 | 2 274,62 | 2 440,37 | 165,75 |
-<!-- /tableau -->
 
-Source : MESRI
+- **Source** : MESRI
+<!-- /tableau -->
 
 Ainsi, les aides directes versées en réponse à la crise sanitaire ont généré 138 M€ de dépenses non budgétées en LFI : 16,5 M€ pour la mensualité supplémentaire versée aux boursiers sur critères sociaux dont les concours ou examens terminaux ont eu lieu après le 30 juin 2020 ; 112,2 M€ pour l’aide exceptionnelle de 150 € versée sous la forme d’une majoration de la mensualité de décembre des bourses sur critères sociaux ; 9,3 M€ pour l’aide exceptionnelle de 200 € annoncée en avril 2020 par le Président de la République pour les étudiants ayant perdu leur emploi, leur stage gratifié et pour les étudiants ultramarins. A l’inverse, dans ce contexte de pandémie, on relève une sous-exécution par rapport aux prévisions de la LFI pour toutes les aides destinées à favoriser la mobilité des étudiants (- 16,4 M€).
 
@@ -1432,10 +1406,8 @@ Le cumul de ces mesures et les pertes d’exploitation générées ont conduit l
 
 Sur les 240 M€ de crédits supplémentaires, 89 M€ ont été utilisés pour compenser les pertes d’exploitation (y compris le ticket à 1 euro) et les primes exceptionnelles versées aux personnels. L’analyse des comptes financiers devra permettre de mesurer l’impact sur la trésorerie des CROUS.
 
-###### Tableau n° 14 : évolution du chiffre d’affaires des CROUS (comptes 70)
-
 <!-- tableau id=p079-t343 pages=79 -->
-Tableau n° 14 : évolution du chiffre d’affaires des CROUS (comptes 70)
+- **Titre** : Tableau n° 14 : évolution du chiffre d’affaires des CROUS (comptes 70)
 
 | CROUS | 2018 | 2019 | 2020 | Evolution 2019-2020 |
 | --- | --- | --- | --- | --- |
@@ -1463,9 +1435,9 @@ Tableau n° 14 : évolution du chiffre d’affaires des CROUS (comptes 70)
 | POINTE A PITRE | 8 042 793 | 8 065 292 | 5 806 338 | -28,0% |
 | SAINT-DENIS (LA REUNION) | 3 905 337 | 4 404 045 | 3 828 831 | -13,1% |
 | CORTE | 3 170 560 | 3 281 405 | 2 738 280 | -16,6% |
-<!-- /tableau -->
 
-Source : Données issues des balances déposées sur l’infocentre de la DGFiP (balances définitives pour 2018 et 2019 ; balances provisoires pour 2020)
+- **Source** : Données issues des balances déposées sur l’infocentre de la DGFiP (balances définitives pour 2018 et 2019 ; balances provisoires pour 2020)
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
@@ -1496,10 +1468,8 @@ S’agissant du programme 172, une couverture budgétaire du surcoût lié aux p
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-###### Tableau n° 15 : crédits octroyés et estimés pour la prolongation des contrats des jeunes chercheurs en 2020 au titre du programme 172.
-
 <!-- tableau id=p082-t204 pages=82 -->
-Tableau n° 15 : crédits octroyés et estimés pour la prolongation des contrats des jeunes chercheurs en 2020 au titre du programme 172.
+- **Titre** : Tableau n° 15 : crédits octroyés et estimés pour la prolongation des contrats des jeunes chercheurs en 2020 au titre du programme 172.
 
 | Opérateur ou CIFRE | Crédits T3 octroyés pour la prolongation des contrats des jeunes chercheurs en 2020 | Nombre de dossiers imputés à l’exercice 2020 | Crédits estimés pour 2021 à 2023 | Nombre de dossiers imputés de 2021 à 2023 |
 | --- | --- | --- | --- | --- |
@@ -1522,9 +1492,9 @@ Tableau n° 15 : crédits octroyés et estimés pour la prolongation des contrat
 | BRGM | 0,0 M€ | NC | NC | NC |
 | CIFRE | 0,5 M€ | 147 | 3,7 M€ | 1 02669 |
 | Total | 6,6 M€ |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses du MESRI. Pour les CIFRE, le MESRI a communiqué à la Cour l’état des demandes de prolongation au 23 octobre 2020 avec projection au 31 décembre 2020. NC : chiffre non-communiqué par le MESRI.
+- **Source** : Cour des comptes à partir des réponses du MESRI. Pour les CIFRE, le MESRI a communiqué à la Cour l’état des demandes de prolongation au 23 octobre 2020 avec projection au 31 décembre 2020. NC : chiffre non-communiqué par le MESRI.
+<!-- /tableau -->
 
 L’analyse du cas des CIFRE est particulièrement éclairante. Le MESRI a communiqué un chiffrage détaillé pour les prolongations des CIFRE qui indique que les dépenses projetées en 2021 à 2023 seront plus de 7 fois plus élevées qu’en 2020 (3,7 M€ contre 0,5 M€). L’essentiel des impacts, pour 87 % des dossiers estimés recevables, concernent les exercices 2021 et 2022 (48 % pour 2021).La Cour constate que
 
@@ -1696,10 +1666,8 @@ Parallèlement, les crédits de la recherche duale, dont la partie la plus signi
 
 ###### Il s’ensuit que les circuits de financement du CNES se complexifient en 2021 (voir tableau ci-dessous).
 
-###### Tableau n° 17 : financement du CNES – 2015 à 2021.
-
 <!-- tableau id=p094-t228 pages=94 -->
-Tableau n° 17 : financement du CNES – 2015 à 2021.
+- **Titre** : Tableau n° 17 : financement du CNES – 2015 à 2021.
 
 | Subvention CNES - CP k€ | LFI 2015 | LFI 2016 | LFI 2017 | LFI 2018 | LFI 2019 | LFI 2020 | LFI 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1708,9 +1676,9 @@ Tableau n° 17 : financement du CNES – 2015 à 2021.
 | P146 - Equipement des forces |  |  |  |  |  | 0 | 100 000 |
 | P363- Compétitivité |  |  |  |  |  |  | 127 700 |
 | Total | 1 550 690 | 1 481 908 | 1 561 193 | 1 687 532 | 1 891 756 | 2 112 765 | 1 863 586 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI. Il est à noter que le programme 146 a été mis à contribution en 2019 et en 2020 pour compenser des annulations de crédits opérées en LFR au titre des programmes 193 et 191 (Cf. section 1.2).
+- **Source** : Cour des comptes d’après LFI. Il est à noter que le programme 146 a été mis à contribution en 2019 et en 2020 pour compenser des annulations de crédits opérées en LFR au titre des programmes 193 et 191 (Cf. section 1.2).
+<!-- /tableau -->
 
 En outre, comme l’indique le dossier préparatoire du conseil d’administration du CNES du 14 décembre 2020, « la programmation [du Centre] repose sur l’hypothèse qu’au-delà de 2022, les ressources issues du programme 193 croissent en conformité avec la loi de programmation de la recherche (Cf. section 1.4.4.2) sur les deux volets multilatéral [actions du CNES hors-ESA] et ESA [contribution du CNES à l’ESA], et que s’agissant du programme 191, elles sont stabilisées en euros courants à leur niveau de 2022 [Cf. tableau ci-dessous].
 
@@ -1809,19 +1777,17 @@ confinement apporté par le bâtiment, 3) à la capacité du risque considéré 
 
 ###### entreprises en difficulté (pour plus de 12,5 Md€) ; investissement dans les PME et ETI (pour près d'1 Md€) et soutien à la recherche et au développement de la filière (1,5 Md€).
 
-###### Tableau n° 20 : éxécution du programme 190 à jour des mesures de soutien
-
 <!-- tableau id=p101-t256 pages=101 -->
-Tableau n° 20 : éxécution du programme 190 à jour des mesures de soutien
+- **Titre** : Tableau n° 20 : éxécution du programme 190 à jour des mesures de soutien
 
 |  | Exécution 2019 › AE | Exécution 2019 | Exécution 2019 › CP | 2020 après LFR 3 › AE | 2020 après LFR 3 | 2020 après LFR 3 › CP | exécution 2020 › AE | exécution 2020 | exécution 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 135,0 M€ |  | 92,7 M€ | 135,0 M€+ 165,0 M€ | 110,1 M€+ 85,0 M€ |  | 300,0 M€ |  | 195,0 M€ |
 | › Sub. recherche | 119,6 M€ |  | 74,0 M€ | 120,0 M€+ 165,0 M€ | 98,5 M€+ 85,0 M€ |  | 278,0 M€ |  | 179,2 M€ |
 | › Avances remboursables | 15,4 M€ | 18,7 M€ |  | 15,0 M€ | 11,6 M€ |  | 22,0 M€ | 15,7 M€ |  |
-<!-- /tableau -->
 
-Source : ministère de la transition écologique.
+- **Source** : ministère de la transition écologique.
+<!-- /tableau -->
 
 La dotation initiale 2020 de cette action sur le programme 190 était de 135 M€ d’AE. La LFR 3 l’a portée à 300 M€ d’AE, qui ont été intégralement engagées dans l’année. Pour 2021, des crédits additionnels issus de la mission Plan de relance feront l'objet d'un transfert vers le programme P190 aux termes d'une convention entre les ministères de la transition écologique et le ministère de l'économie, des finances et de la relance fixant les modalités de gestion de ces derniers. Les détails figurent à la section 2.1.15.
 
@@ -1896,17 +1862,15 @@ En 2020, le dispositif JEI a fait l’objet d'un mécanisme inédit de plafonnem
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
 
-###### Tableau n° 21 : nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2018.
-
 <!-- tableau id=p106-t291 pages=106 -->
-Tableau n° 21 : nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2018.
+- **Titre** : Tableau n° 21 : nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2018.
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de JEI bénéficiaires | 3 170 | 3 389 | 3 501 | 3 623 | 3 902 | 3 900 | 4 200 |
-<!-- /tableau -->
 
-Sources : données ACOSS, calcul DGE. Les données 2020 ne sont pas encore disponibles.
+- **Source** : données ACOSS, calcul DGE. Les données 2020 ne sont pas encore disponibles.
+<!-- /tableau -->
 
 ###### Selon la DGE, les dépassements récurrents constatés sur ce dispositif entre les crédits votés en LFI et l’exécution étaient liés à deux facteurs :
 
@@ -1923,17 +1887,15 @@ Au vu des résultats de l’exécution 2020, le mécanisme de plafonnement a eu 
 
 ###### éventuellement lié à une insuffisante prise en compte des besoins devra être financé en gestion.
 
-###### Tableau n° 22 : état des dépenses du dispositif JEI sur la période 2013-2019.
-
 <!-- tableau id=p107-t243 pages=107 -->
-Tableau n° 22 : état des dépenses du dispositif JEI sur la période 2013-2019.
+- **Titre** : Tableau n° 22 : état des dépenses du dispositif JEI sur la période 2013-2019.
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant des dépenses | 112 | 138,8 | 164,2 | 171,2 | 191,1 | 223,9 | 210,6 |
-<!-- /tableau -->
 
-Sources : données ACOSS, calcul DGE. Les données 2020 ne sont pas encore disponibles.
+- **Source** : données ACOSS, calcul DGE. Les données 2020 ne sont pas encore disponibles.
+<!-- /tableau -->
 
 Au regard de la dépense dynamique de ce dispositif, la Cour ne peut qu'encourager la poursuite d'une évaluation plus précise de ses effets. Le nouveau dispositif JEI a fait l’objet de deux évaluations par la DGE, l’une en 200996 et l’autre en 201297. Un dernier rapport a également été remis au gouvernement en octobre 202098. Ces études (dont l’incidence sur la dépense fiscale sont détaillés à la partie 3.2.1), démontrent des effets favorables au sein des entreprises bénéficiaires, sur la dynamique d'emploi notamment, il demeure encore difficile à ce stade de démontrer un impact définitif de l’aide lorsque celle-ci s'adresse à des entreprises matures. Renouveler plus fréquemment ces évaluations pourrait ainsi permettre de calibrer davantage de régime d'aide (durée d'éligibilité ou dégressivité éventuelle par exemple).
 
@@ -1956,10 +1918,8 @@ L'évolution de la maquette du programme 192 tend ainsi à simplifier et recentr
 
 Les crédits votés sont en baisse de 20 % sur la période. En sciences du vivant, ils ont été divisés par deux. Cette baisse affecte la préparation des programmes futurs de recherche duale et pèse sur les moyens consacrés à la recherche fondamentale.
 
-###### Tableau n° 23 : évolution des crédits en LFI 2014-2020 par action
-
 <!-- tableau id=p108-t510 pages=108 -->
-Tableau n° 23 : évolution des crédits en LFI 2014-2020 par action
+- **Titre** : Tableau n° 23 : évolution des crédits en LFI 2014-2020 par action
 
 | Numéro et intitulé de l’action | + | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1968,9 +1928,9 @@ Tableau n° 23 : évolution des crédits en LFI 2014-2020 par action
 | 3 | Recherche duale dans le domaine aérospatial | 159 022 934 | 158 756 714 | 152 756 714 | 152 756 714 | 152 201 136 | 150 201 136 | 130 201 136 |
 | 4 | Autres recherches et développements technologiques duaux | 18 137 624 | 17 997 844 | 13 389 031 | 13 193 031 | 12 680 000 | 12 576 122 | 12 576 122 |
 | TOTAL |  | 192 074 745 | 192 074 745 | 180 074 745 | 180 074 745 | 179 519 167 | 179 519 167 | 154 019 167 |
-<!-- /tableau -->
 
-Source : PAP
+- **Source** : PAP
+<!-- /tableau -->
 
 99 Le GENES et l'Institut Mines télécom étant dorénavant, tous deux, passés au régime Responsabilités et compétences élargies (RCE) depuis le 1er janvier 2020, conduisant à transférer les crédits de titre 2 vers le HT2 à cette même date.
 
@@ -1979,19 +1939,17 @@ Source : PAP
 
 En LFI 2020 a été acté une réduction à hauteur de 25,5 M€ des crédits du programme 191. L’effort a été porté par les deux opérateurs du programme, le Centre d’études le centre national d'études spatiales (CNES) qui a vu sa subvention réduite de 20 M€ par rapport à 2019 et la subvention du commissariat à l'énergie atomique et aux énergies alternatives (CEA) a été réduite de 5,5 M€.
 
-###### Tableau n° 24 : évolution des crédits votés par opérateur en CP entre LFI 2019 et 2020
-
 <!-- tableau id=p109-t301 pages=109 -->
-Tableau n° 24 : évolution des crédits votés par opérateur en CP entre LFI 2019 et 2020
+- **Titre** : Tableau n° 24 : évolution des crédits votés par opérateur en CP entre LFI 2019 et 2020
 
 | Crédits votés Crédits LFI 2019 AE=CP |  | Crédits LFI 2020 | Ecart 2019-2020 |
 | --- | --- | --- | --- |
 | Crédits P.191 | 179 519 167 | 154 019 167 | -25 500 000 |
 | › CNES | 150 201 136 | 130 201 136 | -20 000 000 |
 | › CEA | 29 318 031 | 23 818 031 | -5 500 000 |
-<!-- /tableau -->
 
-Source : RPROG
+- **Source** : RPROG
+<!-- /tableau -->
 
 ###### 2.2.7.2 Le transfert en 2021 des crédits consacrés à la recherche duale au programme 363 « Compétitivité »100 :
 
@@ -2004,19 +1962,17 @@ Pour 2021, le versement de la totalité des crédits aux opérateurs est préser
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
 
-###### Tableau n° 25 : crédits votés en LFI 2020 et 2021
-
 <!-- tableau id=p110-t197 pages=110 -->
-Tableau n° 25 : crédits votés en LFI 2020 et 2021
+- **Titre** : Tableau n° 25 : crédits votés en LFI 2020 et 2021
 
 | année | 2020 | 2021 (plan de relance) |
 | --- | --- | --- |
 | Crédits prévus (LFI) | 154 | 150 |
 | › CEA | 23,8 | 22,3 |
 | › CNES | 130,2 | 127,7 |
-<!-- /tableau -->
 
-Source : PLF2021
+- **Source** : PLF2021
+<!-- /tableau -->
 
 Le ministère des armées a été associé aux travaux de préparation du plan de relance de l’économie et de prise en compte des activités du CNES et du CEA portées initialement par le P191.Une convention de délégation de gestion signée en date du 3 décembre 2020 entre la DB et la DGA qui est habilitée sur le P363 en qualité de RBOP.
 
@@ -2113,10 +2069,8 @@ Source : Cour des comptes d’après Evaluations des voies et moyens T2 et les N
 
 Les dépenses fiscales sont inégalement réparties sur la mission MIRES. Elles affectent prioritairement trois112 programmes budgétaires : le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires, le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle et le programme 231 - Vie étudiante.
 
-###### Tableau n° 26 : dépenses fiscales de la MIRES par programme budgétaire
-
 <!-- tableau id=p117-t515 pages=117 -->
-Tableau n° 26 : dépenses fiscales de la MIRES par programme budgétaire
+- **Titre** : Tableau n° 26 : dépenses fiscales de la MIRES par programme budgétaire
 
 | Dépenses fiscales principales (en M€) | 2018 › nombre | 2018 › montant | 2019 › nombre | 2019 › montant | 2020 › nombre | 2020 › montant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2125,9 +2079,9 @@ Tableau n° 26 : dépenses fiscales de la MIRES par programme budgétaire
 | Dépenses fiscales du P 172 | 2 | 6 205 | 2 | 6 405 | 2 | 6 605 |
 | Dépense fiscale du P 142 | 1 | nc | 1 | nc | 1 | nc |
 | TOTAL MIRES | 15 | 7337 | 15 | 7742 | 11 | 7398 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Evaluations des voies et moyens T2
+- **Source** : Cour des comptes d’après Evaluations des voies et moyens T2
+<!-- /tableau -->
 
 112 Si l’on compte en réalité quatre programmes budgétaires ayant des dépenses fiscales, on ignore le montant de la dépense impactant le programme 142. Il semblerait qu’elle soit faible. Faute d’élément quantitatif, cette dépense fiscale n’a pas été retenue dans les schémas ci-après.
 
@@ -2326,10 +2280,8 @@ Dès le début de la crise sanitaire, son impact financier sur les opérateurs a
 
 ###### septembre en vue des arbitrages de fin de gestion s’appuie sur une enquête générale lancée auprès des établissements RCE.135
 
-###### Tableau n° 28 : éstimations de l’impact de la crise sanitaire sur les opérateurs du programme 150 à l’appui du 2e CRG (en M€)
-
 <!-- tableau id=p128-t253 pages=128 -->
-Tableau n° 28 : éstimations de l’impact de la crise sanitaire sur les opérateurs du programme 150 à l’appui du 2e CRG (en M€)
+- **Titre** : Tableau n° 28 : éstimations de l’impact de la crise sanitaire sur les opérateurs du programme 150 à l’appui du 2e CRG (en M€)
 
 |  | CRG 2 (septembre) |
 | --- | --- |
@@ -2351,9 +2303,9 @@ Tableau n° 28 : éstimations de l’impact de la crise sanitaire sur les opéra
 | Dépenses de personnel supplémentaires (AE+CP) | - 50,4 |
 | Impact masse salariale | - 45,4 |
 | IMPACT GLOBAL (hors investissement) | - 81,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les CRG produits par la DAF du MESRI au CBCM
+- **Source** : Cour des comptes d’après les CRG produits par la DAF du MESRI au CBCM
+<!-- /tableau -->
 
 Ces éléments permettent d’avoir une estimation de l’impact sur les recettes et sur les dépenses, qu’il s’agisse des économies ou des coûts supplémentaires générés par la crise. Hors investissement, la charge supplémentaire qui pèse sur les opérateurs représente environ 80 M€, ce qui représente 0,6 % des subventions pour charges de services publics versées au titre du programme 150.
 
@@ -2375,10 +2327,8 @@ Les résultats financiers des opérateurs de recherche suggèrent que ces établ
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
 
-###### Tableau n° 29 : évolution pluriannuelle des résultats pour les opérateurs de recherche du MESRI (montants en M€).
-
 <!-- tableau id=p130-t204 pages=130 -->
-Tableau n° 29 : évolution pluriannuelle des résultats pour les opérateurs de recherche du MESRI (montants en M€).
+- **Titre** : Tableau n° 29 : évolution pluriannuelle des résultats pour les opérateurs de recherche du MESRI (montants en M€).
 
 | Opérateur | Numéro du programme principal de rattachement | Résultat 2018 | Résultat 2019 | Résultat provisoire 2020 |
 | --- | --- | --- | --- | --- |
@@ -2399,9 +2349,9 @@ Tableau n° 29 : évolution pluriannuelle des résultats pour les opérateurs de
 | TOTAL RESULTAT | 172 + 193 | 120,0 | 20,2 | -39,0 |
 | Dont total produits | 172 + 193 | 8 403,4 | 8 330,2 | 8 530,5 |
 | Dont total charges | 172 + 193 | 8 283,4 | 8 310,0 | 8 569,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de l’infocentre DGFiP pour l’ensemble des opérateurs des programmes 172 et 193 répertoriés (tous sauf le CEA, le CIRAD et le Génopole). Les données 2018 et 2019 sont définitives. Les données 2020 correspondent à des balances intermédiaires
+- **Source** : Cour des comptes d’après les données de l’infocentre DGFiP pour l’ensemble des opérateurs des programmes 172 et 193 répertoriés (tous sauf le CEA, le CIRAD et le Génopole). Les données 2018 et 2019 sont définitives. Les données 2020 correspondent à des balances intermédiaires
+<!-- /tableau -->
 
 <!-- p. 131 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 131 -->
@@ -2446,10 +2396,8 @@ La part des contrats de recherche passés avec des entreprises peut constituer u
 
 Le CNES apparaît comme l’un des opérateurs de recherche du MESRI particulièrement impacté en 2020, avec une dégradation importante du résultat en relatif et en absolu (voir tableau ci-dessous). Le budget rectificatif du CNES adopté en décembre 2020 indique un budget déficitaire pour un montant de - 109,9 M€ et souligne de nombreux impacts de la Covid sur les actions du Centre (sans chiffrage). Le contrôleur général du CNES indique toutefois dans le cadre de ses échanges avec la Cour que le Centre présente une bonne solidité financière et que la Covid a eu un impact qui demeure limité.
 
-###### Tableau n° 30 : évolution des principaux comptes du CNES.
-
 <!-- tableau id=p133-t484 pages=133 -->
-Tableau n° 30 : évolution des principaux comptes du CNES.
+- **Titre** : Tableau n° 30 : évolution des principaux comptes du CNES.
 
 | Comptes | Balances annuelles en M€ › 2018 | Balances annuelles en M€ › 2019 | Balances annuelles en M€ › 2020 | Variation 2018 à 2019 › (en %) | Variation 2019 à 2020 (%) | Différence des variations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2457,9 +2405,9 @@ Tableau n° 30 : évolution des principaux comptes du CNES.
 | Charges (6) | 1 472,20 | 1 291,50 | 1 477,80 | -12% | 14% | 27 points |
 | Résultat | 26,5 | 1,5 | -55,5 | -94% | -3 719 % | -3 625 points |
 | (7-6) |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de l’infocentre DGFIP. Les données 2018 et 2019 sont définitives. Les données 2020 correspondent à des balances intermédiaires déposées en janvier 2021.
+- **Source** : Cour des comptes d’après les données de l’infocentre DGFIP. Les données 2018 et 2019 sont définitives. Les données 2020 correspondent à des balances intermédiaires déposées en janvier 2021.
+<!-- /tableau -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
@@ -2600,10 +2548,8 @@ Le suivi des crédits est effectué conjointement par les ministères responsabl
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
 
-###### Tableau n° 31 : évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
-
 <!-- tableau id=p142-t211 pages=142 -->
-Tableau n° 31 : évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
+- **Titre** : Tableau n° 31 : évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
 
 | Programme support de l'ouverture des crédits | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2619,9 +2565,9 @@ Tableau n° 31 : évolution des enveloppes de crédits issus des PIA (périmètr
 | domaine de l'aéronautique |  |  |  |  | 1 009 | 1 009 | 1 009 | 1 009 | 1 009 | 1 009 | 679 |
 | Sous-total PIA 2 | - | - | - | - | 4 984 | 5 185 | 5 250 | 5 250 | 5 300 | 5 321 | 4 983 |
 | Total PIA | 21 900 | 21 900 | 22 227 | 22 190 | 27 359 | 27 560 | 27 728 | 27 728 | 27 778 | 27 799 | 27 488 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le rapport annexé au PLF 2021 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1&2, respectivement en 2010 et en 2014.
+- **Source** : Cour des comptes, d’après le rapport annexé au PLF 2021 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1&2, respectivement en 2010 et en 2014.
+<!-- /tableau -->
 
 Avec 24 M€ concernant exclusivement les « écosystèmes d’excellence » contre 21 M€ l’année précédente, les montants de redéploiement sur les actions de la MIRES relevant du MESRI demeurent relativement stables.
 
@@ -2634,10 +2580,8 @@ La ressource mobilisable est constituée des dotations consommables (DC) et int�
 <!-- p. 143 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 143 -->
 
-###### Tableau n° 32 : suivi financier des PIA 1&2 (MIRES, en M€)
-
 <!-- tableau id=p143-t192 pages=143 -->
-Tableau n° 32 : suivi financier des PIA 1&2 (MIRES, en M€)
+- **Titre** : Tableau n° 32 : suivi financier des PIA 1&2 (MIRES, en M€)
 
 |  |  |  | Ressource › DC + iDNC* | Conventionné | Conventionné |  | Total › Décaissements hors DNC |  | % › Décaissements › / Ressource |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2654,9 +2598,9 @@ Tableau n° 32 : suivi financier des PIA 1&2 (MIRES, en M€)
 |  | TOTAL PIA (Hors MESRI) |  | 3 794 |  | 4 221 |  | 3 416,4 |  | 90 % |
 |  | Total PIA MIRES |  | 15 265,07 |  | 31 259,1 |  | 11 582,8 |  | 76 % |
 | Campus PFE |  |  | 1 493,83 |  | 4 419,6 |  | 805,8 |  | 54 % |
-<!-- /tableau -->
 
-Source : données MESRI, réponse au questionnaire de la Cour et retraitement Cour des comptes (*) :iDNC : intérêts sur dotations non consommables
+- **Source** : données MESRI, réponse au questionnaire de la Cour et retraitement Cour des comptes (*) :iDNC : intérêts sur dotations non consommables
+<!-- /tableau -->
 
 Sur la période 2010-2020, hors Campus PFE, la moyenne des décaissements sur ressource mobilisable des actions PIA 1&2 relevant de la MIRES tous ministères confondus, s’élève à plus de 1,3 Md€, étant précisé que cette moyenne recouvre de fortes variations annuelles liées au rythme particulier de montée en charge des différents projets financés.
 
@@ -2794,10 +2738,8 @@ Source : Cour des comptes : le PIA 3 est inclus pour deux de ses trois programme
 
 150 COUR DES COMPTES
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p150-t201 pages=150 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2807,7 +2749,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 151 -->
 
 <!-- tableau id=p151-t175 pages=151 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 151
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 151
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2818,7 +2760,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 151
 <!-- p. 152 -->
 
 <!-- tableau id=p152-t175 pages=152 -->
-152 COUR DES COMPTES
+- **Titre** : 152 COUR DES COMPTES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2829,7 +2771,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 151
 <!-- p. 153 -->
 
 <!-- tableau id=p153-t175 pages=153 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 153
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 153
 
 |  |  | dimension européenne ou internationale, en les regroupant dans un seul programme et en les différenciant ainsi davantage des TGIR nationales qui resteraient suivies dans Programme 172. Dans l’attente d’une suite favorable à cette proposition, et dans le souci de progresser vers une meilleure appréhension des enjeux budgétaires et financiers des grandes infrastructures de recherche, les contributions aux « jaune » et « bleu » 2021 font l'objet d'un "volet TGIR" détaillé. | contribution des opérateurs à pour l’ensemble des TGIR relevant de catégories scientifiques classées par grandes thématiques. Cette évolution favorable conduit à donner une vision davantage consolidée des crédits consacrés aux TGIR, même si elle reste limitée. La Cour prend note de ces évolutions et de la prise en compte de sa recommandation. Dans l’attente de chiffre réellement consolidés portant sur l’ensemble des ressources budgétaires et extrabudgétaires versés par les opérateurs aux TGIR et TGIRI, sa recommandation est reconduite. |  |
 | --- | --- | --- | --- | --- |
@@ -2840,7 +2782,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 153
 <!-- p. 154 -->
 
 <!-- tableau id=p154-t175 pages=154 -->
-154 COUR DES COMPTES
+- **Titre** : 154 COUR DES COMPTES
 
 |  |  | fiscale n° 320139 qui permettait la taxation à un taux réduit des plus-values à long terme provenant des produits de cessions et de concessions de brevets (remplacée par une dépense fiscale n°210326 rattachée au P134). Aujourd'hui, le programme 192 ne compte plus que cinq dépenses fiscales actives. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2851,7 +2793,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 153
 <!-- p. 155 -->
 
 <!-- tableau id=p155-t175 pages=155 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 155
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 155
 
 |  |  | se fasse à la fois au niveau de l’établissement affectataire et du rectorat d’académie. Pour aider les établissements affectataires dans l’élaboration de ce bilan, une enquête nationale a été élaborée concernant l’usage des crédits CVEC obtenus en 2018 et 2019. Les rectorats procéderont à une synthèse académique, dans le cadre de la commission territoriale de la vie étudiante. Une enquête usage sera également envoyée chaque année. Ces bilans (par établissement, par académie et au niveau national) sont actuellement en cours d’élaboration avant publication. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2869,10 +2811,8 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 155
 
 ###### Sur l’ensemble de la mission MIRES, les mesures de périmètre, transferts, représentent un solde négatif de –4,75 M€ en AE et –3,28€ en CP.
 
-###### Tableau n° 33 : mesures de transferts – PLF 2020 – P150, 231, 172 et 193
-
 <!-- tableau id=p156-t310 pages=156 -->
-Tableau n° 33 : mesures de transferts – PLF 2020 – P150, 231, 172 et 193
+- **Titre** : Tableau n° 33 : mesures de transferts – PLF 2020 – P150, 231, 172 et 193
 
 | TRANSFERTS inscrits au PLF 2020 |  |  |  |
 | --- | --- | --- | --- |
@@ -2884,7 +2824,7 @@ Tableau n° 33 : mesures de transferts – PLF 2020 – P150, 231, 172 et 193
 | ›› Entrants Programme 172 Issus Réimputation amendement RDV salarial P150HT2 | -- | \+ 89 550 + 89 550 | \+ 89 550 + 89 550 |
 | Aucun transfert sur le 193 |  |  |  |
 
-Source : MESRI
+- **Source** : MESRI
 <!-- /tableau -->
 
 <!-- p. 157 -->
@@ -2925,10 +2865,8 @@ La loi de finances pour 2020 a acté le transfert de 721 165 € de crédits hor
 
 ###### 2. Détail des amendements parlementaires apportés lors du débat sur le PLF 2020
 
-###### Les amendements au PLF 2020 ont minoré les crédits des programmes gérés par le MESRI à hauteur de 10 M€ en AE/CP et de 17,821 M€ pour la totalité de la mission MIRES.
-
 <!-- tableau id=p158-t362 pages=158 -->
-Les amendements au PLF 2020 ont minoré les crédits des programmes gérés par le MESRI à hauteur de 10 M€ en AE/CP et de 17,821 M€ pour la totalité de la mission MIRES.
+- **Titre** : Les amendements au PLF 2020 ont minoré les crédits des programmes gérés par le MESRI à hauteur de 10 M€ en AE/CP et de 17,821 M€ pour la totalité de la mission MIRES.
 
 |  | AE 2020 › PLF | AE 2020 › LFI | AE 2020 › Ecart | CP 2020 › PLF | CP 2020 › LFI | CP 2020 › Ecart | Amendements AN |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2943,9 +2881,9 @@ Les amendements au PLF 2020 ont minoré les crédits des programmes gérés par 
 | 186 | 110 578 326 | 110 578 326 | 0 | 109 883 828 | 109 883 828 | 0 |  |
 | 142 | 356 315 200 | 355 873 439 | -441 761 | 357 177 921 | 356 736 160 | -441 761 | II-16 |
 | total MIRES |  |  | -17 820 895 |  |  | -17 820 895 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### P. 193
 
@@ -3073,10 +3011,8 @@ La soustraction des DNF aux RAP correspond aux engagement budgétaires sans serv
 
 ###### Les reports d’autorisations d’engagement affectées non engagées (AENE)
 
-###### Tableau n° 35 : état des AENE au 31/12/2020.
-
 <!-- tableau id=p166-t319 pages=166 -->
-Tableau n° 35 : état des AENE au 31/12/2020.
+- **Titre** : Tableau n° 35 : état des AENE au 31/12/2020.
 
 | Programme | AENE 2020 (en M€) |
 | --- | --- |
@@ -3090,9 +3026,9 @@ Tableau n° 35 : état des AENE au 31/12/2020.
 | › 191 | 0,0 |
 | › 186 | 4,7 |
 | Total MIRES | 213,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les ministères et CBCM. * : d’après le MAA, ces crédits sont des « AE […] destinées à l'opération Saclay, mais elles ne sont pas affectées. Autrement dit, elles ne sont pas dans une tranche fonctionnelle ». Formellement, ces crédits prennent la forme de reports assimilés par la Cour à des AENE comme en 2019 (Cf. NEB MIRES 2019) afin d’offrir un cadre de lecture homogène des programmes concernant les projets immobiliers de la MIRES.
+- **Source** : Cour des comptes d’après les ministères et CBCM. * : d’après le MAA, ces crédits sont des « AE […] destinées à l'opération Saclay, mais elles ne sont pas affectées. Autrement dit, elles ne sont pas dans une tranche fonctionnelle ». Formellement, ces crédits prennent la forme de reports assimilés par la Cour à des AENE comme en 2019 (Cf. NEB MIRES 2019) afin d’offrir un cadre de lecture homogène des programmes concernant les projets immobiliers de la MIRES.
+<!-- /tableau -->
 
 ###### Les reports de crédits et autres mouvements de fin de gestion
 
@@ -3229,10 +3165,8 @@ Pour apprécier les chances réelles de gain des déposants, ces grands paramèt
 <!-- p. 173 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 173 -->
 
-###### Tableau n° 36 : évolution des chances moyennes (espérance) de gain pour les porteurs de projets déposant des dossiers à l’ANR.
-
 <!-- tableau id=p173-t204 pages=173 -->
-Tableau n° 36 : évolution des chances moyennes (espérance) de gain pour les porteurs de projets déposant des dossiers à l’ANR.
+- **Titre** : Tableau n° 36 : évolution des chances moyennes (espérance) de gain pour les porteurs de projets déposant des dossiers à l’ANR.
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Évolution 2015 à 2020 | Évolution 2010 à 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3242,9 +3176,9 @@ Tableau n° 36 : évolution des chances moyennes (espérance) de gain pour les p
 | Financement des programmes [F] | 650 M€ | 629 M€ | 557 M€ | 556 M€ | 431 M€ | 414 M€ | 390 M€ | 457 M€ | 497 M€ | 540 M€ | 584 M€ | 611 M€ | 57 % | -3 % |
 | Montant moyen des engagements par projet financé (€) [M = F / S] | 487 k€ | 458 k€ | 430 k€ | 427 k€ | 403 k€ | 387 k€ | 374 k€ | 367 k€ | 360 k€ | 367 k€ | 367 k€ | 361 k€ | -4 % | -21 % |
 | Espérance nette de gain par projet déposé (en k€) [E = t * M] | 108 k€ | 98 k€ | 88 k€ | 81 k€ | 67 k€ | 39 k€ | 43 k€ | 52 k€ | 53 k€ | 60 k€ | 68 k€ | 65 k€ | 51 % | -33 % |
-<!-- /tableau -->
 
-Source : retraitements Cour des comptes à partir des données CBCM du MESRI
+- **Source** : retraitements Cour des comptes à partir des données CBCM du MESRI
+<!-- /tableau -->
 
 <!-- p. 174 -->
 
@@ -3254,10 +3188,8 @@ Source : retraitements Cour des comptes à partir des données CBCM du MESRI
 
 L’ensemble des actions financées par le fonds d’urgence visant à « consolider nos forces de recherche engagées contre l'épidémie de Covid-19 » sont rattachées à l’action 1 du Programme 172. Le détail des actions est reflété dans le tableau ci-dessous. Sur une enveloppe initiale fixée à 50,0 M€, 52,1 M€ ont été consommés.
 
-###### Tableau n° 37 : Actions financées par le fonds d’urgence du MESRI
-
 <!-- tableau id=p174-t269 pages=174 -->
-Tableau n° 37 : Actions financées par le fonds d’urgence du MESRI
+- **Titre** : Tableau n° 37 : Actions financées par le fonds d’urgence du MESRI
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3267,7 +3199,7 @@ Tableau n° 37 : Actions financées par le fonds d’urgence du MESRI
 <!-- p. 175 -->
 
 <!-- tableau id=p175-t175 pages=175 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 175
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 175
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3277,7 +3209,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 175
 <!-- p. 176 -->
 
 <!-- tableau id=p176-t175 pages=176 -->
-176 COUR DES COMPTES
+- **Titre** : 176 COUR DES COMPTES
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3289,7 +3221,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 175
 <!-- p. 177 -->
 
 <!-- tableau id=p177-t175 pages=177 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 177
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 177
 
 | Dénomination des actions › Actions de recherche financées | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets › Sélection | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire › Établissements | Description (source : MESRI) › Sur décision du MESRI, en lien avec le MSS, « financement d'actions de recherche ou d'études à lancer sans attendre, avec désignation d'un établissement pilote et une conduite de projet bien maîtrisée ». Ce montant se décompose de la façon suivante ; - 5,1 M€ pour le financement de deux projets de description et compréhension de l’épidémie et de ses conséquences sanitaires et |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3299,7 +3231,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 177
 <!-- p. 178 -->
 
 <!-- tableau id=p178-t175 pages=178 -->
-178 COUR DES COMPTES
+- **Titre** : 178 COUR DES COMPTES
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3309,7 +3241,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 177
 <!-- p. 179 -->
 
 <!-- tableau id=p179-t177 pages=179 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 179
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 179
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3319,7 +3251,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 179
 <!-- p. 180 -->
 
 <!-- tableau id=p180-t175 pages=180 -->
-180 COUR DES COMPTES
+- **Titre** : 180 COUR DES COMPTES
 
 | Dénomination des actions › Fonds CARE | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire › Établissements | Description (source : MESRI) › Permet de soutenir des projets d'innovation de court terme, après avis du Comité analyse, recherche et expertise (CARE155). * : Le montant total octroyé est de 1,6 M€ pour 21 projets sur lesquels le CARE a rendu un avis positif. La création de la boite à lettre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3331,7 +3263,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 179
 <!-- p. 181 -->
 
 <!-- tableau id=p181-t175 pages=181 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 181
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 181
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3341,7 +3273,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 181
 <!-- p. 182 -->
 
 <!-- tableau id=p182-t175 pages=182 -->
-182 COUR DES COMPTES
+- **Titre** : 182 COUR DES COMPTES
 
 | Dénomination des actions › Science ouverte et | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) › Financement d’actions en faveur de la science ouverte permettant de structurer et encourager davantage le partage des données. Il s'agit d'abord du financement d'une plateforme ouverte regroupant les métadonnées des essais de recherche non interventionnelle sur la covid-19 vivant à faciliter leur réutilisation par d'autres chercheurs pour en maximiser l'impact (200 k€) et l’extension de cette approche au-delà du seul COVID-19 afin de ne plus avoir à agir en urgence à |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3351,7 +3283,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 181
 <!-- p. 183 -->
 
 <!-- tableau id=p183-t175 pages=183 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 183
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 183
 
 | Dénomination des actions › Contribution du MESRI à des appels à projets de régions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) › - 2 M€ État | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] › Grand Est : 22 % [15/67] | Attributaire | Description (source : MESRI) données) dans les essais cliniques a été lancé (100 k€) avec un portage par le CHU de Rennes. |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3361,7 +3293,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 183
 <!-- p. 184 -->
 
 <!-- tableau id=p184-t175 pages=184 -->
-184 COUR DES COMPTES
+- **Titre** : 184 COUR DES COMPTES
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3372,7 +3304,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 183
 <!-- p. 185 -->
 
 <!-- tableau id=p185-t175 pages=185 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 185
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 185
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3382,7 +3314,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 185
 <!-- p. 186 -->
 
 <!-- tableau id=p186-t175 pages=186 -->
-186 COUR DES COMPTES
+- **Titre** : 186 COUR DES COMPTES
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3393,7 +3325,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 185
 <!-- p. 187 -->
 
 <!-- tableau id=p187-t175 pages=187 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 187
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 187
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3403,7 +3335,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 187
 <!-- p. 188 -->
 
 <!-- tableau id=p188-t175 pages=188 -->
-188 COUR DES COMPTES
+- **Titre** : 188 COUR DES COMPTES
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3415,14 +3347,14 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 187
 <!-- p. 189 -->
 
 <!-- tableau id=p189-t175 pages=189 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 189
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 189
 
 | Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) continuité des services publics dans le cadre de l'état d'urgence sanitaire déclaré pour faire face à l'épidémie de covid-19. |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total | 52,1 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : MESRI et ANR. NC : données non-communiquées à date.
+- **Source** : MESRI et ANR. NC : données non-communiquées à date.
+<!-- /tableau -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
@@ -3461,9 +3393,9 @@ Bénéficiaire Type de dépense d’après le MSS
 | ››› Recherche clinique vaccin (Discovery) | INSERM | Vaccins | Convention de subvention | 0,5 M€ AE 0,5 M€ CP | 0,0 M€ AE 0,0 M€ CP |
 | ›››› Epicov* (enquête) | DREES/INSERM | Enquête | DT/DV | 2,9 M€ AE 2,9 M€ CP | 2,9 M€ AE 2,9 M€ CP |
 | › TOTAL |  |  |  | 12,2 M€ AE 12,2 M€ CP | 7,4 M€ AE 3,2 M€ CP |
-<!-- /tableau -->
 
-Source : DGS du MSS, situation des dépenses du FDC n°1-2-00640 au 31/12/2020. * : dépense imputée au titre du programme 204 hors-FDC.
+- **Source** : DGS du MSS, situation des dépenses du FDC n°1-2-00640 au 31/12/2020. * : dépense imputée au titre du programme 204 hors-FDC.
+<!-- /tableau -->
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
@@ -3520,10 +3452,8 @@ Le suivi des crédits est effectué conjointement par les ministères responsabl
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
 
-###### Tableau n° 39 : évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
-
 <!-- tableau id=p196-t217 pages=196 -->
-Tableau n° 39 : évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
+- **Titre** : Tableau n° 39 : évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
 
 | Programme support de l'ouverture des crédits | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3543,9 +3473,9 @@ Tableau n° 39 : évolution des enveloppes de crédits issus des PIA (périmètr
 | Recherche dans le domaine de l'aéronautique |  |  |  |  |  |  |  |  |  | 1 009 | 679 |
 | Sous-total PIA 2 | - | - | - | - | 4 984 | 5 185 | 5 250 | 5 250 | 5 300 | 5 321 | 4 983 |
 | Total PIA | 21 900 | 21 900 | 22 227 | 22 190 | 27 359 | 27 560 | 27 728 | 27 728 | 27 778 | 27 799 | 27 488 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le rapport annexé au PLF 2021 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
+- **Source** : Cour des comptes, d’après le rapport annexé au PLF 2021 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
+<!-- /tableau -->
 
 ###### 2. Les redéploiements et rétablissements de crédits
 
@@ -3571,10 +3501,8 @@ La ressource mobilisable est constituée des dotations consommables (DC) et int�
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
 
-###### Tableau n° 40 : suivi financier des PIA 1&2 (MIRES, en M€)
-
 <!-- tableau id=p198-t192 pages=198 -->
-Tableau n° 40 : suivi financier des PIA 1&2 (MIRES, en M€)
+- **Titre** : Tableau n° 40 : suivi financier des PIA 1&2 (MIRES, en M€)
 
 |  |  |  | Ressource › DC + iDNC* | Conventionné | Conventionné | Total Décaissements hors DNC | Total Décaissements hors DNC | % Décaissements / Ressource | % Décaissements / Ressource |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3588,9 +3516,9 @@ Tableau n° 40 : suivi financier des PIA 1&2 (MIRES, en M€)
 |  | TOTAL PIA (Hors MESRI) |  | 3 794 |  | 4 221 |  | 3 416,4 |  | 90 % |
 |  | Total PIA MIRES |  | 15 265,07 |  | 31 259,1 |  | 11 582,8 |  | 76 % |
 | Campus PFE |  |  | 1 493,83 |  | 4 419,6 |  | 805,8 |  | 54 % |
-<!-- /tableau -->
 
-Source : données MESRI, réponse au question de la Cour et retraitement Cour des comptes
+- **Source** : données MESRI, réponse au question de la Cour et retraitement Cour des comptes
+<!-- /tableau -->
 
 (*) : Intérêts sur dotations non consommables
 
@@ -3603,10 +3531,8 @@ Sur la période 2010-2020, hors Campus PFE, la moyenne des décaissements sur re
 
 ###### Sur les 11 dépenses fiscales de la MIRES affectées à titre principal, 5 ont un chiffrage dont la fiabilité est considérée comme « ordre de grandeur » ou n’est pas précisé162, et 7 ne sont pas bornées.
 
-###### Tableau n° 41 : principales caractéristiques des dépenses fiscales de la MIRES
-
 <!-- tableau id=p199-t271 pages=199 -->
-Tableau n° 41 : principales caractéristiques des dépenses fiscales de la MIRES
+- **Titre** : Tableau n° 41 : principales caractéristiques des dépenses fiscales de la MIRES
 
 | Dépenses fiscales principales (MIRES) (en millions d'euros) › Programme | Dépenses fiscales principales (MIRES) (en millions d'euros) › Numéro | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Fiabilité | Création | Fin du fait générateur | Fin d'incidence budgétaire | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3626,9 +3552,9 @@ Tableau n° 41 : principales caractéristiques des dépenses fiscales de la MIRE
 | › | 230504 | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc |  |  | ?? | 1960 | 2018 | 2019 |  |
 | › P142 | 300201 | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc | ?? | 1948 | Non bornée |  |  |
 |  | Total | 7337 | 6237 | 4449 | 4581 | 4398 | 6083 | 5950 | 6423 | 7460 | 7337 | 7742 | 7398 | 7100 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le Voies et Moyens T2
+- **Source** : Cour des comptes d’après le Voies et Moyens T2
+<!-- /tableau -->
 
 162 Les dépenses fiscales pour lesquelles la fiabilité n'est pas précisée sont les dépenses non chiffrées. En effet, en l'absence de chiffrage, la fiabilité de celui-ci est sans objet.
 
@@ -3638,7 +3564,7 @@ Source : Cour des comptes d’après le Voies et Moyens T2
 ###### Tableau n° 42 : répartition du CIR selon les grands secteurs économiques des déclarants en 2018
 
 <!-- tableau id=p200-t222 pages=200 -->
-Tableau A5b. Distribution des créances de recherche, de collection et d’innovat
+- **Titre** : Tableau A5b. Distribution des créances de recherche, de collection et d’innovat
 
 | Part des Part de la Part de la Part de la Secteur d'activité (APE) dépenses créance créance créance de l'activité de recherche recherche recherche collection R&D+THC % % % % | Part des Part de la Part de la Part de la Secteur d'activité (APE) dépenses créance créance créance de l'activité de recherche recherche recherche collection R&D+THC % % % % | Part des Part de la Part de la Part de la Secteur d'activité (APE) dépenses créance créance créance de l'activité de recherche recherche recherche collection R&D+THC % % % % | Part de la créance innovation % |
 | --- | --- | --- | --- |
@@ -3661,16 +3587,14 @@ Tableau A5b. Distribution des créances de recherche, de collection et d’innov
 | › Agriculture, sylviculture, pêche 1,64 1,77 nd 1,76 Bâtiment, travaux publics 0,75 0,80 nd 0,79 |  |  | 0,09 0,84 |
 | Source : MESRI-DGRI-Sittar, GECIR novembre 2020 (don | nées provisoires) et Insee, répertoire Sirene. |  |  |
 
-Champs : Dépenses de recherche (lignes 1 à 31b de la déclaration 2069A au titre des dépenses de l'année 2018), de collection (L32 à L38b) et d'innovation (L70 à 82b).
+- **Champ** : Dépenses de recherche (lignes 1 à 31b de la déclaration 2069A au titre des dépenses de l'année 2018), de collection (L32 à L38b) et d'innovation (L70 à 82b).
 <!-- /tableau -->
 
 <!-- p. 201 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 201 -->
 
-###### Tableau n° 43 : nombre de bénéficiaires des dépenses fiscales affectées à titre principal de la mission MIRES.
-
 <!-- tableau id=p201-t228 pages=201 -->
-Tableau n° 43 : nombre de bénéficiaires des dépenses fiscales affectées à titre principal de la mission MIRES.
+- **Titre** : Tableau n° 43 : nombre de bénéficiaires des dépenses fiscales affectées à titre principal de la mission MIRES.
 
 | N° | Intitulé de la dépense fiscale | Nbre bénéficiaires - 2020 |
 | --- | --- | --- |
@@ -3685,6 +3609,6 @@ Tableau n° 43 : nombre de bénéficiaires des dépenses fiscales affectées à 
 | 160103 | Imputation sur le revenu global du déficit provenant des frais de brevet et de maintenance (art 156-I bis CGI) | non déterminé |
 | 140124 | Exoneration des dividendes perçus par l'associé unique d'une SNUIR (IR) (art 163 quinquies C bis CGI) | non déterminé |
 | 300201 | Exonération des revenus patrimoniaux des établissement publics scientifiques, d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers (art 206-5 CGI) | non déterminé |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Voies et Moyens T2
+- **Source** : Cour des comptes d’après Voies et Moyens T2
+<!-- /tableau -->

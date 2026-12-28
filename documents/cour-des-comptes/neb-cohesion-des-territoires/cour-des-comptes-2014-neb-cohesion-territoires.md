@@ -44,10 +44,8 @@ errata: []
 
 ### Programme 147 - Politique de la ville
 
-### Programme 337 - Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville
-
 <!-- tableau id=p002-t436 pages=2 -->
-Programme 337 - Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville
+- **Titre** : Programme 337 - Conduite et pilotage des politiques de l’égalité des territoires, du logement et de la ville
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -237,9 +235,9 @@ Il convient néanmoins de souligner que cette exécution masque un report de cha
 | FDC et attribution de produits | 1,06 |  | 341,58 |  |  | 342,64 | 342,64 |
 | Total des crédits disponibles | 1473,04 | 5192,73 | 704,71 | 442,28 |  | 7812,76 | 7812,76 |
 | Crédits consommés | 1469,24 | 5192,61 | 514,02 | 439,05 |  | 7614,92 | 7614,92 |
-<!-- /tableau -->
 
-Source : DGCS, DHUP, CGET
+- **Source** : DGCS, DHUP, CGET
+<!-- /tableau -->
 
 [^1]: 1 Ces montants intègrent, pour le programme 135, l’ensemble des crédits de fonds de concours, y compris ceux ayant fait l’objet d’un blocage en AE (144,6 M€) ou d’un rattachement en fin d’année (190 M€). 2 Le montant d’AE du programme 135 tient compte d’un retraitement de près de 21 M€ par rapport aux données brutes de Chorus. Ce retraitement a été réalisé par la DHUP afin de tenir compte des retraits d’engagements et des recyclages autorisés.
 
@@ -355,9 +353,9 @@ Les dépenses d’intervention constituent l’essentiel des crédits de la miss
 | › | Autres dépenses | 3,03 |
 |  | Total dotations réglementées | 696,83 |
 | Total dépenses d’intervention |  | 7 528,12 |
-<!-- /tableau -->
 
-Source : DHUP, DGCS, CGET et calculs Cour
+- **Source** : DHUP, DGCS, CGET et calculs Cour
+<!-- /tableau -->
 
 Dans la NEB 2013, l’ensemble des dépenses d’intervention portées par le programme 177 avaient été rattachées à la catégorie des dépenses de guichet. Le contrôleur budgétaire et comptable ministériel auprès des ministères sociaux ayant estimé que cette classification n’était pas adaptée, hormis pour les dépenses d’allocation de logement temporaire (ALT1), les dépenses relatives aux centres d’hébergement et de réinsertion sociale (CHRS) ont été rattachées en 2014, à la catégorie des dotations réglementées.
 
@@ -390,9 +388,9 @@ Dans leur globalité, les dépenses d’intervention de la mission demeurent sta
 | › Autres dépenses |  |  | 3,03 |
 | Total dotations réglementées | 683,50 | 681,33 | 696,83 |
 | Total dépenses d’intervention | 7 937,61 | 7 543,78 | 7 528,12 |
-<!-- /tableau -->
 
-Source : DHUP, DGCS, CGET et calculs Cour8
+- **Source** : DHUP, DGCS, CGET et calculs Cour8
+<!-- /tableau -->
 
 L’évolution des dépenses du programme 177 est essentiellement portée par la dynamique des dépenses d’hébergement d’urgence de l’action 12, en particulier des nuitées hôtelières, qui ont généré des tensions de trésorerie perceptibles dès le mois de mars chez les opérateurs locaux en charge de l’hébergement d’urgence et de la veille sociale. Ces tensions avaient alors nécessité un redéploiement des crédits destinés au financement de l’allocation de logement temporaire (ALT).
 
@@ -511,7 +509,7 @@ A compter de janvier 2015, la SGP ne sera plus rattachée au programme 135 mais 
 La mission est caractérisée par le poids important de ses dépenses fiscales : 66 dépenses lui sont rattachées à titre principal, pour un coût évalué à 13,76 Md€. La majorité d’entre elles (48) sont liées au programme 135.
 
 <!-- tableau id=p026-t345 pages=26 -->
-Les mesures les plus importantes (dont le coût dépasse 100 M€) sont présentées dans le tableau ci-après. Elles représentent 94% du coût total des dépenses fiscales de la mission.
+- **Titre** : Les mesures les plus importantes (dont le coût dépasse 100 M€) sont présentées dans le tableau ci-après. Elles représentent 94% du coût total des dépenses fiscales de la mission.
 
 | Dépense fiscale | Libellé | 2012 | 2013 | 2014 | Evol. 2014/13 |
 | --- | --- | --- | --- | --- | --- |

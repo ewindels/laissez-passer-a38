@@ -259,10 +259,8 @@ Entre programmation en LFI et exécution, la mission Défense a bénéficié de 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Suivi de l’exécution 2015 de la mission Défense
-
 <!-- tableau id=p010-t245 pages=10 -->
-Tableau n° 1 :  Suivi de l’exécution 2015 de la mission Défense
+- **Titre** : Tableau n° 1 :  Suivi de l’exécution 2015 de la mission Défense
 
 | en Md€ | CP | CP hors CAS Pensions | REX | Total hors CAS Pensions |
 | --- | --- | --- | --- | --- |
@@ -276,9 +274,9 @@ Tableau n° 1 :  Suivi de l’exécution 2015 de la mission Défense
 | Exécution | 40,98 | 33,19 | 0,21 | 33,40 |
 | Total hors FDC/ADP (2) |  | 31,47 |  | 31,68 |
 | Ecart (2) – (1) |  | 2,47 |  | 0,27 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 ###### 1.1.1 L’opération Sentinelle, un redéploiement significatif des effectifs en cours d’année
 
@@ -354,19 +352,17 @@ Par ailleurs, le coût des solutions palliatives des problèmes Louvois a attein
 
 À la suite des attentats de janvier 2015, lors d’une réunion du conseil de défense, le 29 avril 2015, une nouvelle trajectoire de réduction des effectifs a été actée. Elle a été retranscrite dans la loi d’actualisation de la LPM 2014-2019 (+ 18 750 ETP). Dans un second temps, après les attentats de novembre 2015, le Président de la République a annoncé la fin des diminutions d’effectifs après 2016 (+ 9 218 ETP supplémentaires). L’évolution du schéma d’emploi est synthétisée dans le tableau ci-dessous.
 
-###### Tableau n° 2 : Trajectoire de déflation d’effectifs
-
 <!-- tableau id=p014-t336 pages=14 -->
-Tableau n° 2 :  Trajectoire de déflation d’effectifs
+- **Titre** : Tableau n° 2 :  Trajectoire de déflation d’effectifs
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LPM initiale | -7 881 | -7 500 | -7 397 | -7 397 | -3 500 | 0 | -33 675 |
 | LPM actualisée | -8 0077 | 0 | 2 300 | -2 600 | -2 800 | -3 818 | -14 925 |
 | Discours PR | -8 007 | 0 | 2 300 | 0 | 0 | 0 | -5 707 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense
+- **Source** : Cour des comptes, d’après ministère de la défense
+<!-- /tableau -->
 
 Le ministère de la défense a indiqué dans sa réponse que l’annonce du Président de la République de novembre 2015 correspondait à la fin des suppressions d’effectifs, soit + 10 317 ETP sur la période 2017-2019 (somme des suppressions brutes figurant au §6.3 du rapport annexé à la loi actualisant la LPM). L’écart est lié au fait que cette interprétation ajoute aux 9 218 ETP résultant de la fin des suppressions « nettes » les créations de poste déjà prévues pour les exercices 2017-2019 (+ 1 099 ETP dans la cyberdéfense, le renseignement, la FOT…).
 
@@ -377,10 +373,8 @@ L’actualisation de la LPM a conduit à une évolution du schéma d’emploi po
 <!-- p. 15 -->
 <!-- entete-page: MISSION DEFENSE 15 -->
 
-###### Tableau n° 3 : Schéma d’emploi cible 2015 (PMEA) par catégorie et par employeur, en ETPE
-
 <!-- tableau id=p015-t206 pages=15 -->
-Tableau n° 3 :  Schéma d’emploi cible 2015 (PMEA) par catégorie et par employeur, en ETPE
+- **Titre** : Tableau n° 3 :  Schéma d’emploi cible 2015 (PMEA) par catégorie et par employeur, en ETPE
 
 | Employeur | Schéma d’emploi cible (ETPE) | Catégorie | Schéma d’emploi cible (ETPE) |
 | --- | --- | --- | --- |
@@ -396,9 +390,9 @@ Tableau n° 3 :  Schéma d’emploi cible 2015 (PMEA) par catégorie et par empl
 | BOP IMI | 15 | Total civil | - 331 |
 | BOP APM | 2 |  |  |
 | Total | - 11 |  | - 11 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense
+- **Source** : Cour des comptes, d’après ministère de la défense
+<!-- /tableau -->
 
 Cette évolution du schéma d’emploi, telle qu’elle résulte de la loi du 28 juillet 2015, n’a pas été homogène entre les différents employeurs et catégories : le schéma d’effectif prévoit une croissance dans l’armée de Terre (cible à + 1 658 ETPE) et un effort prépondérant sur les militaires du rang (+ 1 853 ETPE en cible), pour un effectif global stable.
 
@@ -499,10 +493,8 @@ Ces deux équilibres ont été bouleversés par les décisions du conseil de dé
 
 La LFI 2015 prévoyait un montant de CP (hors CAS Pensions) et de REX en croissance par rapport à 2014 (+ 80 M€), avec des effectifs en décroissance (- 7 500 ETP). Cette programmation reposait de manière importante sur les REX (+ 630 M€ par rapport à 2014).
 
-###### Tableau n° 4 : Programmation initiale de la mission Défense
-
 <!-- tableau id=p020-t298 pages=20 -->
-Tableau n° 4 :  Programmation initiale de la mission Défense
+- **Titre** : Tableau n° 4 :  Programmation initiale de la mission Défense
 
 | en Md€ | CP | CP hors CAS Pensions | REX | Total hors CAS Pensions |
 | --- | --- | --- | --- | --- |
@@ -511,9 +503,9 @@ Tableau n° 4 :  Programmation initiale de la mission Défense
 | LPFP 2014-2019 |  | 29,00 | 2,40 | 31,40 |
 | LFI 2015 | 36,79 | 29,00 | 2,40 | 31,40 |
 | LAPM 2014-2019 |  | 31,15 | 0,23 | 31,38 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense
+- **Source** : Cour des comptes, d’après ministère de la défense
+<!-- /tableau -->
 
 ###### 1.2.1 Un changement du modèle des ressources humaines après les attentats de janvier 2015
 
@@ -530,19 +522,17 @@ Le changement de la trajectoire d’effectifs a conduit à un examen tardif du d
 
 Au niveau du DPGECP, l’insuffisance prévisionnelle des crédits en titre 2 s’établit, pour une cible à + 2 716 ETPT par rapport à la LFI, et une variation estimée par le ministère de la défense de + 1 971 ETPT par rapport à la cible initiale du DRICE. Au niveau des effectifs physiques, la variation d’effectifs physiques s’établit à - 644 ETPE, soit en sous-exécution par rapport à la cible de stabilisation.
 
-###### Tableau n° 5 : Variation des ETPE et ETPT de la mission Défense entre 2014 et 2015
-
 <!-- tableau id=p021-t293 pages=21 -->
-Tableau n° 5 :  Variation des ETPE et ETPT de la mission Défense entre 2014 et 2015
+- **Titre** : Tableau n° 5 :  Variation des ETPE et ETPT de la mission Défense entre 2014 et 2015
 
 |  | LFI 2015 › 12/2014 | DPGECP › 05/2015 | LPM actualisée › 07/2015 | Réalisé › 12/2015 |
 | --- | --- | --- | --- | --- |
 | Effectifs – ETPE | - 7500 | - 11 | 0 | - 644 |
 | Effectifs – ETPT12 | - 7556 | - 4840 |  | - 5 585 |
 | Titre 2 (CP – CAS Pensions inclus) | - 308 M€ | - 185 M€ |  | - 210 M€13 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 L’évolution des effectifs, qui fondait la cohérence entre titre 2 et le schéma d’emploi, a été remise en cause après les attentats de janvier 2015. La cible de stabilisation des effectifs n’a pas été atteinte (- 644 ETPE) en 2015. Les effectifs recrutés (6 856 ETPE) étaient présents en moyenne depuis 3,4 mois en décembre 2015.
 
@@ -670,10 +660,8 @@ La trésorerie tendue du P146 a cependant en cours d’exercice conduit, pour la
 
 Au total, cependant, la trésorerie française auprès de l’OCCAr a augmenté, passant de 694 à 917 M€ entre 2014 et le 31 décembre 2015. Cette augmentation résulte de deux mouvements contradictoires : d’une part, les besoins à l’automne 2015 des programmes 146 et 178, d’autre part, les disponibilités, en toute fin d’année du programme 146.
 
-###### Tableau n° 6 : Evolution de la trésorerie française auprès de l’OCCAr
-
 <!-- tableau id=p027-t310 pages=27 -->
-Tableau n° 6 :  Evolution de la trésorerie française auprès de l’OCCAr
+- **Titre** : Tableau n° 6 :  Evolution de la trésorerie française auprès de l’OCCAr
 
 | en M€ | Balance au 01/01 | Contributions et encaissements | Décaissements | Balance au 31/12 |
 | --- | --- | --- | --- | --- |
@@ -681,9 +669,9 @@ Tableau n° 6 :  Evolution de la trésorerie française auprès de l’OCCAr
 | 2013 | 895 | 796 | 1 205 | 485 |
 | 2014 | 485 | 1 290 | 1 082 | 694 |
 | 2015 | 694 | 1 198(1) | 975 | 917 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 (1) Ce chiffre combine des versements à hauteur de 1 384 M€, et le rapatriement de fonds de 186 M€ pour un total « net » de 1 198 M€
 
@@ -795,18 +783,16 @@ Les dépenses de fonctionnement ne sont pas suivies pour la mission Défense en 
 
 Cet agrégat comprend les « opérations stratégiques activités opérationnelles » (OS AOP) et le « fonctionnement et activité spécifiques » (OS FAS). L’exécution 2015 (3 478 M€) est supérieure à la programmation (3 432 M€) et inférieure à l’exécution 2014 (3 504 M€).
 
-###### Tableau n° 7 : Dépenses de l’agrégat « fonctionnement » de la mission Défense
-
 <!-- tableau id=p032-t492 pages=32 -->
-Tableau n° 7 :  Dépenses de l’agrégat « fonctionnement » de la mission Défense
+- **Titre** : Tableau n° 7 :  Dépenses de l’agrégat « fonctionnement » de la mission Défense
 
 | CP en M€ | Exec. 2013 | LFI 2014 | Exec. 2014 | LFI 2015 | Exec. 2015 |
 | --- | --- | --- | --- | --- | --- |
 | A périmètre courant | 3 597,1 | 3 379,6 | 3 503,8 | 3 432,4 | 3 478,0 |
 | A périmètre constant | 3 607,2 | 3 379,6 | 3 503,8 | 3 432,4 | 3 478,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 L’agrégat FAS recouvre le soutien immobilier (+ 44 M€ net pour Balard entre les anciens loyers budgétaires et le fonctionnement du PPP), la location de véhicule (GE-Fleet notamment), les frais de mutation de personnel et, à titre plus marginal, la communication et les relations publiques. La réduction du format des armées permet mécaniquement une diminution d’une partie des frais de fonctionnement (déplacement, primes de mobilité, etc.). Mais l’externalisation ou le changement de périmètre transfère des crédits de titre 2 en titre 3 ou 6 (comme dans le cas de la subvention à l’Ecole polytechnique pour 15 M€).
 
@@ -853,10 +839,8 @@ Les dépenses de titre 5 s’élèvent à 8,3 Md€ en 2015, mais elles ne refl�
 
 Les principales évolutions ont lieu dans le domaine de l’acquisition de nouveaux armements23 (+ 1,1 Md€ par rapport à 2014, + 2,6 Md€ par rapport à la LFI 2015) et dans l’entretien des matériels existants24 (+ 0,5 Md€ par rapport à 2014).
 
-###### Tableau n° 8 : Principaux agrégats des dépenses d’investissement de la mission Défense entre 2013 et 2015
-
 <!-- tableau id=p035-t299 pages=35 -->
-Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mission Défense entre 2013 et 2015
+- **Titre** : Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mission Défense entre 2013 et 2015
 
 | (CP en M€) | + | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -866,9 +850,9 @@ Tableau n° 8 :  Principaux agrégats des dépenses d’investissement de la mis
 | › | exécution | 1 381,0 | 1 136,5 | 2 146,0(1) |
 | › Entretien programmé des matériels EPM | LFI | 2 910,8 | 3 082,6 | 3 224,3 |
 | › | exécution | 3 135,0 | 3 177,0 | 3 741,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense
+- **Source** : Cour des comptes, d’après ministère de la défense
+<!-- /tableau -->
 
 (1) La ligne AOA intègre les 950 M€ ayant servi à régler le contentieux BPC avec la Russie.
 
@@ -909,10 +893,8 @@ Les subventions pour charges de service public (SCSP) étaient, depuis 2010, en 
 
 Le tableau ci-dessous récapitule le financement des opérateurs au titre de l’exercice 2015. Aucun opérateur ne bénéficie de taxe affectée.
 
-###### Tableau n° 9 : Financement des opérateurs par la mission Défense
-
 <!-- tableau id=p037-t319 pages=37 -->
-Tableau n° 9 :  Financement des opérateurs par la mission Défense
+- **Titre** : Tableau n° 9 :  Financement des opérateurs par la mission Défense
 
 | En M€ | Exécution 2013 | Exécution 2014 | LFI 2015 | Exécution 2015 | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -920,9 +902,9 @@ Tableau n° 9 :  Financement des opérateurs par la mission Défense
 | Dotations en fonds propres (titre 7) | 4,47 | 11,62 | 4,97 | 5,02 | 12,48 |
 | Transferts (titre 6) |  |  |  | 0,05 |  |
 | Total | 339,34 | 329,03 | 321,47 | 337,74 | 352,36 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense
+- **Source** : Cour des comptes, d’après ministère de la défense
+<!-- /tableau -->
 
 Le principal écart constaté par rapport à la programmation est le report de crédit de 7,0 M€ opéré au profit de l’ONERA, dont l’effet était annoncé en LFI 201525, ainsi que d’un abondement en gestion de 9,15 M€.
 
@@ -1032,10 +1014,8 @@ La situation des reports de charge s’améliore par rapport aux années précé
 
 La dégradation des soldes pour le programme 144 s’explique par sa contribution en LFR (20 M€) et par l’engagement de certaines études amont en avance de phase.
 
-###### Tableau n° 10 : Report de charge de la mission Défense
-
 <!-- tableau id=p043-t286 pages=43 -->
-Tableau n° 10 :  Report de charge de la mission Défense
+- **Titre** : Tableau n° 10 :  Report de charge de la mission Défense
 
 | en M€ | au 31/12/2013 | au 31/12/2014 | au 31/12/2015 |
 | --- | --- | --- | --- |
@@ -1044,9 +1024,9 @@ Tableau n° 10 :  Report de charge de la mission Défense
 | P178 | 729,8 | 864,8 | 809,0 |
 | P212 | 209,4 | 116,7 | 102,9 |
 | Mission Défense | 3 451,8 | 3 498,1 | 3 088,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 ###### 3.2.2 Des engagements à payer en croissance
 
@@ -1059,10 +1039,8 @@ Au niveau des autorisations d’engagements affectées mais non engagées (AEANE
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Autorisations d’engagement affectées non engagées (AEANE) de la mission Défense
-
 <!-- tableau id=p044-t206 pages=44 -->
-Tableau n° 11 :  Autorisations d’engagement affectées non engagées (AEANE) de la mission Défense
+- **Titre** : Tableau n° 11 :  Autorisations d’engagement affectées non engagées (AEANE) de la mission Défense
 
 | AEANE en M€ | au 31/12/2013 | au 31/12/2014 | au 31/12/2015 |
 | --- | --- | --- | --- |
@@ -1071,9 +1049,9 @@ Tableau n° 11 :  Autorisations d’engagement affectées non engagées (AEANE) 
 | P178 | 1 251,9 | 1 169,1 | 1 040,7 |
 | P212 | 339,5 | 403,4 | 655,0 |
 | Mission Défense | 8 293,1 | 6 509,9 | 10 773,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 Concernant les engagements à payer, les situations sont relativement stables pour les programmes 144, 146 et 212, mais il convient de noter que les engagements à payer du programme 178 passent de 6,6 à 7,8 Md€ entre 2014 et 2015 ; le ministère explique une partie de cette hausse par des commandes de rations et de munitions pour l’opération Sentinelle mais il ne semble pas que ces deux postes puissent expliquer la totalité de l’écart.
 
@@ -1122,10 +1100,8 @@ Les besoins associés à ces paquets semblent excéder la dotation supplémentai
 <!-- p. 47 -->
 <!-- entete-page: MISSION DEFENSE 47 -->
 
-###### Tableau n° 12 : Echéancier de l’actualisation de la LPM 2014-2019
-
 <!-- tableau id=p047-t233 pages=47 -->
-Tableau n° 12 :  Echéancier de l’actualisation de la LPM 2014-2019
+- **Titre** : Tableau n° 12 :  Echéancier de l’actualisation de la LPM 2014-2019
 
 |  | 2016 | 2017 | 2018 | 2019 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1138,9 +1114,9 @@ Tableau n° 12 :  Echéancier de l’actualisation de la LPM 2014-2019
 | › Paquet « protection » | 577 | 746 | 855 | 855 | 3033 |
 | › Paquet « régénération » | 66 | 77 | 182 | 176 | 500 |
 | Solde | -68 | -249 | -289 | 334 | -273 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense
+- **Source** : Cour des comptes d’après ministère de la défense
+<!-- /tableau -->
 
 (1) L’effet des PEM/AOA est lissé sur les quatre années pour permettre des comparaisons annuelles.
 
@@ -1153,10 +1129,8 @@ Le calcul permettant l’estimation du tableau ci-dessous part du principe que l
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Analyse des dotations T2 sur 2016-2019 (T2 en M€, effectifs en ETPT)
-
 <!-- tableau id=p048-t206 pages=48 -->
-Tableau n° 13 :  Analyse des dotations T2 sur 2016-2019 (T2 en M€, effectifs en ETPT)
+- **Titre** : Tableau n° 13 :  Analyse des dotations T2 sur 2016-2019 (T2 en M€, effectifs en ETPT)
 
 |  | 2016 | 2017 | 2018 | 2019 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1527,10 +1501,8 @@ UE : Union européenne
 
 ###### Annexe n° 2 : Tableaux et séries historiques
 
-###### Tableau n° 14 : Solde d’exécution du CAS Patrimoine Immobilier
-
 <!-- tableau id=p064-t222 pages=64 -->
-Tableau n° 14 :  Solde d’exécution du CAS Patrimoine Immobilier
+- **Titre** : Tableau n° 14 :  Solde d’exécution du CAS Patrimoine Immobilier
 
 | CP – en M€ | 2013 | 2014 | 2015 | 2016 (p) |
 | --- | --- | --- | --- | --- |
@@ -1541,14 +1513,12 @@ Tableau n° 14 :  Solde d’exécution du CAS Patrimoine Immobilier
 | Dépense (exécution) (b) | 200 | 164 | 186 | 200 |
 | Dépenses (prévision LFI/LPM) | 200 | 206/206 | 230/200 | 200/200 |
 | Crédits reportés (a) – (b) | 124 | 164 | 186 | 138 |
+
+- **Source** : Cour des comptes d’après ministère de la défense.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après ministère de la défense.
-
-###### Tableau n° 15 : Evolution des dépenses de personnels de la mission Défense
-
 <!-- tableau id=p064-t459 pages=64 -->
-Tableau n° 15 :  Evolution des dépenses de personnels de la mission Défense
+- **Titre** : Tableau n° 15 :  Evolution des dépenses de personnels de la mission Défense
 
 |  | Exec › 2013 | Exec › 2014 | LFI › 2015 | Exec › 2015 | LFI › 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1563,17 +1533,15 @@ Tableau n° 15 :  Evolution des dépenses de personnels de la mission Défense
 | dont hors socle | 2,57 | 2,62 | 2,59 | 2,70 | 2,71 |
 | dont OPEX | 1,24 | 1,19 | 0,64 | 1,11 | 0,63 |
 | donc CAS Pensions | 28,66 | 28,69 | 29,30 | 29,58 | 28,95 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense et documentation budgétaire
+- **Source** : Cour des comptes, d’après ministère de la défense et documentation budgétaire
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: MISSION DEFENSE 65 -->
 
-###### Tableau n° 16 : Evolution des dépenses d’investissement (titre 5) de la mission Défense
-
 <!-- tableau id=p065-t206 pages=65 -->
-Tableau n° 16 :  Evolution des dépenses d’investissement (titre 5) de la mission Défense
+- **Titre** : Tableau n° 16 :  Evolution des dépenses d’investissement (titre 5) de la mission Défense
 
 | En M€ de CP | 2011 | 2012 | 2013 | 2014 | LFI › 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -1599,19 +1567,17 @@ Tableau n° 16 :  Evolution des dépenses d’investissement (titre 5) de la mis
 | Total mission Défense | 8 346 | 8 386 | 7 481 | 8 688 | 9 981 |
 | Crédits consommés sur les CAS | 118 | 1 141 | 1 267 | 180 | 230 |
 | Total mission CAS inclus | 8 464 | 9 527 | 8 748 | 8 868 | 10 211 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense et documentation budgétaire
+- **Source** : Cour des comptes, d’après ministère de la défense et documentation budgétaire
+<!-- /tableau -->
 
 [^35]: 35 Avec l’hypothèse que l’intégralité des ressources issues du CAS Fréquence sont utilisés en titre 5 pour 2015.
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 17 : PPP de la mission Défense
-
 <!-- tableau id=p066-t194 pages=66 -->
-Tableau n° 17 :  PPP de la mission Défense
+- **Titre** : Tableau n° 17 :  PPP de la mission Défense
 
 | CP en M€ courants | Montant total | Période | Annuité › 2014 | Annuité › 2015 |
 | --- | --- | --- | --- | --- |
@@ -1624,9 +1590,9 @@ Tableau n° 17 :  PPP de la mission Défense
 | Modernisation et exploitation de l'ISAE | 172 | 2014-2042 | 0,98 | 4,47 |
 | Total | 7358 | 2009-2042 | 127,64 | 278,87 |
 | Total 2014 (pour mémoire) | 7 299 |  | 121,07 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la défense
+- **Source** : Cour des comptes, d’après ministère de la défense
+<!-- /tableau -->
 
 ###### Graphique n° 6 : Restes à payer de la mission Défense
 
@@ -1660,10 +1626,8 @@ Source : Cour des comptes d’après documentation budgétaire
 <!-- p. 67 -->
 <!-- entete-page: MISSION DEFENSE 67 -->
 
-###### Tableau n° 18 : Stabilité des objectifs (indicateurs) au cours des différents PAP
-
 <!-- tableau id=p067-t206 pages=67 -->
-Tableau n° 18 :  Stabilité des objectifs (indicateurs) au cours des différents PAP
+- **Titre** : Tableau n° 18 :  Stabilité des objectifs (indicateurs) au cours des différents PAP
 
 |  | P144 | P146 | P178 | P212 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1671,6 +1635,6 @@ Tableau n° 18 :  Stabilité des objectifs (indicateurs) au cours des différent
 | › PAP 2014 | 5 (6) | 2 (6) | 7 (12) | 7 (12) | 21 (36) |
 | › PAP 2015 | 4 (5) | 2 (4) | 7 (11) | 5 (9) | 18 (29) |
 | › PAP 2016 | 4 (5) | 3 (4) | 6 (9) | 5 (11) | 17 (29) |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après documentation budgétaire
+- **Source** : Cour des comptes, d’après documentation budgétaire
+<!-- /tableau -->

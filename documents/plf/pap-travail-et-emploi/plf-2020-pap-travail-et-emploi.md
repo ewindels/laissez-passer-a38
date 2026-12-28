@@ -218,7 +218,7 @@ En revanche, les moyens de fonctionnement courant et les crédits immobiliers de
 ### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p011-t161 pages=11 -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020 (en millions d'euros)
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020 (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -260,10 +260,9 @@ L’année 2020 sera la dernière année d’exécution du 3ème plan santé au 
 
 Enfin, l’année 2020 sera une année de transition pour les services déconcentrés du ministère du travail dans le contexte de la réforme de l’organisation territoriale de l’État qui conduira à la création, d’une part, de nouvelles directions régionales regroupant les actuelles DIRECCTE et les missions de cohésion sociale des DRJSCS, d’autre part, de directions départementales en charge de l’insertion, de la cohésion sociale, du travail et de l’emploi. Dans ce contexte, la création des secrétariats généraux communs mutualisant les fonctions support au niveau départemental, pourra impacter le champ travail, même si le PLF 2020 ne prend pas en compte les conséquences budgétaires de cette réforme dont les modalités pratiques restent encore à discuter  avec le ministère de l’Intérieur.
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
-<!-- tableau id=p012-t631 pages=12 unite="(en millions d'euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+<!-- tableau id=p012-t631 pages=12 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Unité** : (en millions d'euros)
 
 | Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -330,7 +329,7 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 ### Indicateur : Taux d'emploi en France et dans l'Union européenne par tranches d'âge
 
 <!-- tableau id=p014-t311 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -344,7 +343,7 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 ### Indicateur : Part des entreprises et des salariés concernés par une négociation collective (P111)
 
 <!-- tableau id=p014-t464 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -620,10 +619,8 @@ Par ailleurs, la réforme de l’obligation d’emploi des travailleurs handicap
 
 L’année 2020 concrétisera donc ces avancées pour une politique de l’emploi des travailleurs handicapés plus inclusive, plus lisible, plus cohérente et fondée sur des modalités de calcul plus justes.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p025-t356 pages=25 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Favoriser l'accès et le retour à l'emploi |
 | --- | --- |
@@ -650,7 +647,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 L’objectif poursuivi est d’améliorer les perspectives d’accès ou de retour à l’emploi des personnes à la recherche d’un emploi. INDICATEUR Nombre de retours à l'emploi
 
 <!-- tableau id=p026-t331 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,7 +706,7 @@ Les objectifs stratégiques de Pôle emploi sont définis dans la cadre de la co
 ### INDICATEUR Taux de retour à l'emploi de tous les publics
 
 <!-- tableau id=p027-t264 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,7 +765,7 @@ L’objectif visé par ces indicateurs est de renforcer la personnalisation des 
 ### INDICATEUR Taux d'accès à l'emploi durable 6 mois après la fin d'une formation prescrite par Pôle emploi
 
 <!-- tableau id=p028-t445 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -817,7 +814,7 @@ Les objectifs stratégiques de Pôle emploi sont définis dans la cadre de la co
 ### INDICATEUR Taux de satisfaction des services rendus par Pôle Emploi aux usagers
 
 <!-- tableau id=p029-t348 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2018 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,7 +927,7 @@ Dans le but d’améliorer l’accès et le retour à l’emploi durable, une di
 ### INDICATEUR Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé
 
 <!-- tableau id=p031-t177 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -973,7 +970,7 @@ L’ensemble de ces actions doit permettre d’améliorer les conditions d’ins
 ### INDICATEUR Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique
 
 <!-- tableau id=p032-t158 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1011,7 +1008,7 @@ Compte tenu du rythme d’évolution constaté lors des années précédentes, l
 ### INDICATEUR Taux de retour à l'emploi durable des travailleurs handicapés suivis par le service public de l'emploi
 
 <!-- tableau id=p033-t175 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1061,7 +1058,7 @@ La réalisation 2018 est en baisse par rapport à 2017 (- 4%). L'accord-cadre su
 ### INDICATEUR Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d’un parcours d’accompagnement
 
 <!-- tableau id=p034-t175 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,7 +1101,7 @@ Les modifications apportées aux indicateurs présentés s’inscrivent en cohé
 ### Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- tableau id=p034-t736 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1141,10 +1138,8 @@ Cet engament porte notamment sur l'accompagnement des transitions professionnell
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p036-t262 pages=36 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1158,10 +1153,8 @@ Cet engament porte notamment sur l'accompagnement des transitions professionnell
 | Total | 1 335 395 785 | 5 028 131 916 | 7 900 000 | 6 371 427 701 | 42 787 344 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t530 pages=36 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1180,10 +1173,8 @@ Cet engament porte notamment sur l'accompagnement des transitions professionnell
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p037-t263 pages=37 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1202,10 +1193,8 @@ Cet engament porte notamment sur l'accompagnement des transitions professionnell
 | Total | 1 472 199 351 | 4 801 323 292 | 3 000 000 | 6 276 522 643 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t639 pages=37-38 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1230,10 +1219,8 @@ Cet engament porte notamment sur l'accompagnement des transitions professionnell
 <!-- p. 39 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 39 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p039-t226 pages=39 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1267,10 +1254,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p040-t425 pages=40 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p040-t425 pages=40 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -1304,10 +1290,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p041-t593 pages=41 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1330,10 +1314,8 @@ L'EPIDE a donc fait le choix d'une telle adhésion pour ses employés (plafond d
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p043-t214 pages=43 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -1349,10 +1331,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 6 381 947 777 | 183 329 994 | 1 932 682 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p043-t534 pages=43 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -1366,10 +1346,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 55,5%
 
-### Amélioration de l’efficacité du service public de l’emploi
-
 <!-- tableau id=p044-t218 pages=44 -->
-Amélioration de l’efficacité du service public de l’emploi
+- **Titre** : Amélioration de l’efficacité du service public de l’emploi
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1383,10 +1361,8 @@ Elle porte le soutien financier de l’État à Pôle emploi dans un contexte de
 
 Cette action a également pour objet le financement des allocations de solidarité (ASS), en direction notamment des personnes en fin de droit de l’assurance chômage.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t526 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1566,10 +1542,8 @@ Une nouvelle convention tripartite entre l’État, l’Unédic et Pôle emploi 
 
 ### ACTION n° 02 35,2%
 
-### Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
-
 <!-- tableau id=p049-t263 pages=49 -->
-Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
+- **Titre** : Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1683,10 +1657,8 @@ Dans le contexte de la stratégie nationale de prévention et de lutte contre la
 <!-- p. 53 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 53 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p053-t166 pages=53 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1935,7 +1907,7 @@ Les dotations pour 2020 constituent un effort exceptionnel de l’État en direc
 Les aides au poste indiquées ci-dessous tiennent compte du fait que les ETTI ont engagé un effort substantiel avec une baisse de 10 % de l’aide au poste. Parallèlement, les coûts unitaires incluent une modulation moyenne de 5% ainsi qu'une revalorisation du niveau du SMIC anticipé comme suit :
 
 <!-- tableau id=p059-t606 pages=59 -->
-PLF 2020 - montant des aides au poste
+- **Titre** : PLF 2020 - montant des aides au poste
 
 |  |  |
 | --- | --- |
@@ -1949,7 +1921,7 @@ PLF 2020 - montant des aides au poste
 - Les associations intermédiaires (AI) accueillent et mettent à disposition d’entreprises, de collectivités ou de particuliers, des salariés en insertion. Elles accompagnent ces salariés dans la résolution de difficultés sociales et professionnelles spécifiques.
 
 <!-- tableau id=p059-t752 pages=59 -->
-AI
+- **Titre** : AI
 
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x [(2) x (1+ (3)] |
 | --- | --- | --- | --- |
@@ -1970,7 +1942,7 @@ Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide es
 Ce sont 32 000 aides au poste qui sont financées dans le PLF 2020.
 
 <!-- tableau id=p060-t282 pages=60 -->
-ACI
+- **Titre** : ACI
 
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
@@ -1986,7 +1958,7 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 Les entreprises d’insertion bénéficient d’une aide au poste (article R. 5132-7 à 10 du code du travail)
 
 <!-- tableau id=p060-t461 pages=60 -->
-EI
+- **Titre** : EI
 
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
@@ -2000,7 +1972,7 @@ EI
 Les entreprises de travail temporaire d’insertion bénéficient d’une aide au poste d’accompagnement.
 
 <!-- tableau id=p060-t612 pages=60 -->
-ETTI
+- **Titre** : ETTI
 
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
@@ -2019,7 +1991,7 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel 
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 <!-- tableau id=p061-t132 pages=61 -->
-ETTI
+- **Titre** : ETTI
 
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
@@ -2088,7 +2060,7 @@ Le FDI bénéficie d’un cofinancement du FSE.
 Cette dépense constitue un transfert aux entreprises.
 
 <!-- tableau id=p062-t501 pages=62 -->
-PLF 2020 - montant des aides au poste « innovation »
+- **Titre** : PLF 2020 - montant des aides au poste « innovation »
 
 |  |  |
 | --- | --- |
@@ -2260,10 +2232,8 @@ En 2019, une dotation de 7,90 M€ est prévue pour l’ASP en vue de couvrir no
 
 ### ACTION n° 03 9,3%
 
-### Plan d'investissement des compétences
-
 <!-- tableau id=p067-t413 pages=67 -->
-Plan d'investissement des compétences
+- **Titre** : Plan d'investissement des compétences
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2273,10 +2243,8 @@ Plan d'investissement des compétences
 
 Sur le Programme 102, le Plan d'investissement dans les compétences contribue à l'objectif d'accompagnement de formation d'un million de jeunes d'ici 2022. Le Parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA) est le support de cette ambition du PIC.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t568 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2369,10 +2337,8 @@ L’allocation PACEA est prévue à l’article L. 5131-5 du code du travail. El
 
 Les crédits prévus au PLF 2020 au titre de cette allocation sont de 65 M€ en autorisations d’engagement et crédits de paiement, soit une augmentation par rapport à la LFI 2019 (+17 M€ en AE/CP) qui vise à soutenir l’amplification des solutions d’accompagnement de tous les jeunes notamment par la levée de certains freins périphériques (mobilité, santé, etc…), en cohérence avec la stratégie nationale de prévention et de lutte contre la pauvreté.
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p070-t351 pages=70 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2389,10 +2355,9 @@ Sur le programme 102, le PIC finance depuis 2018 les dépenses liées à la Gara
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p071-t218 pages=71 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p071-t218 pages=71 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2413,10 +2378,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p071-t559 pages=71 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2430,10 +2393,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 72 -->
 <!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p072-t139 pages=72 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -2472,10 +2433,9 @@ Elle s’élève à 56 M€ en autorisations d’engagement et en crédits de p
 
 Cette dotation doit permettre la poursuite de l’activité des 19 centres. Les dotations d’investissement finançant la construction du 20ème, dont l’ouverture est prévue en 2021, ont quant à elles déjà été versées au cours des années 2016 et 2017. Le déménagement et l’extension du centre de Combrée ainsi que la création d’un 21ème centre situé en Seine Saint-Denis seront financés par des crédits du plan d’Investissement dans les Compétences.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p073-t574 pages=73 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p073-t574 pages=73 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2501,7 +2461,9 @@ En ce qui concerne les investissements programmés jusqu'en 2022 (déménagement
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p074-t278 pages=74 unite="(en ETPT)" -->
+<!-- tableau id=p074-t278 pages=74 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 104,00 | 1 090,00 |
@@ -2571,10 +2533,9 @@ En termes de conduite opérationnelle, Pôle emploi se dotera dans les prochains
 <!-- p. 76 -->
 <!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLF 2020 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p076-t150 pages=76 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p076-t150 pages=76 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2601,7 +2562,9 @@ Des écarts existent entre le tableau de financement de l'Etat et le budget init
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p076-t629 pages=76 unite="(en ETPT)" -->
+<!-- tableau id=p076-t629 pages=76 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 46 045,00 | 46 995,00 |
@@ -2714,10 +2677,8 @@ La transformation du système de formation professionnelle initié par la loi du
 
 Afin de simplifier et rendre plus transparent le système de formation professionnelle, y compris dans la répartition et l’usage des fonds, l’établissement public France compétences a été créé au 1er janvier 2019. C’est un nouvel acteur important dans le système de formation professionnelle. Au-delà de ses missions de répartition des fonds, France compétences est d’abord une autorité de régulation, et un acteur en charge de canaliser la réflexion sur les évolutions des besoins de formation et les comportements des acteurs, notamment des financeurs. Son pouvoir de recommandations a déjà été exercé avec succès pour réduire des écarts constatés dans la fixation des niveaux de prise en charge des contrats d’apprentissage par les branches professionnelles. France compétences a aussi vocation à développer des missions d’observation et d’évaluation, et à contribuer ainsi à la stratégie nationale de développement des compétences.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p082-t550 pages=82 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Assurer l'effectivité du contrôle de la formation professionnelle (objectif transversal) |
 | --- | --- |
@@ -2768,7 +2729,7 @@ L’effectivité de cette mission se mesure à partir du nombre de contrôles en
 ### INDICATEUR Part des contrôles engagés parmi les organismes actifs en formation professionnelle
 
 <!-- tableau id=p084-t519 pages=84 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2815,7 +2776,7 @@ Afin de maintenir les emplois et de prévenir les licenciements économiques, le
 ### INDICATEUR Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC
 
 <!-- tableau id=p085-t764 pages=85 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2856,7 +2817,7 @@ L'outil ayant permis la réalisation d'enquêtes en 2016 et 2017 pour mesurer le
 ### INDICATEUR Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l'activité partielle
 
 <!-- tableau id=p086-t401 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2901,7 +2862,7 @@ Le contrat de sécurisation professionnelle (CSP) est applicable dans les entrep
 ### INDICATEUR Taux d'appropriation de la revitalisation par les entreprises
 
 <!-- tableau id=p087-t612 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2948,7 +2909,7 @@ Les prévisions actualisées pour l’année 2019 sont en légère augmentation 
 ### INDICATEUR Taux de reclassement à l'issue des dispositifs d'accompagnement des licenciés économiques
 
 <!-- tableau id=p088-t357 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2993,7 +2954,7 @@ Le sous-indicateur relatif au nombre de contrats d’apprentissage conclus au 31
 ### INDICATEUR Contrats d’apprentissage conclus au 31 décembre de l’année considérée
 
 <!-- tableau id=p089-t279 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3039,7 +3000,7 @@ La part des apprentis préparant un diplôme de niveau IV et V est fixée à 71%
 ### INDICATEUR Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
 <!-- tableau id=p090-t203 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3082,7 +3043,7 @@ Les effets de la mise en œuvre de la loi seront pleinement constatés en 2020 c
 ### INDICATEUR Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
 <!-- tableau id=p091-t158 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3137,7 +3098,7 @@ Pour atteindre ces objectifs, trois leviers d’action sont mis en œuvre :
 ### INDICATEUR Part des personnes en recherche d'emploi bénéficiaires de la formation professionnelle
 
 <!-- tableau id=p092-t356 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3174,7 +3135,7 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 ### INDICATEUR Part des personnes en recherche d'emploi peu ou faiblement qualifiés (sans diplôme ou titulaire d'un diplôme de niveau IV et inférieur) bénéficiaires d'au moins une action de formation professionnelle
 
 <!-- tableau id=p092-t765 pages=92-93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3228,7 +3189,7 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 ### INDICATEUR Taux de formation certifiantes
 
 <!-- tableau id=p093-t635 pages=93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3284,10 +3245,8 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p095-t262 pages=95 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -3304,10 +3263,8 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 | Total | 114 103 650 | 6 294 200 221 | 6 408 303 871 | 1 581 176 518 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p095-t634 pages=95-96 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -3332,10 +3289,8 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p097-t263 pages=97 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -3354,10 +3309,8 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 | Total | 7 121 650 | 6 379 571 357 | 6 386 693 007 | 1 532 100 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t702 pages=97-98 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -3382,10 +3335,8 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 <!-- p. 99 -->
 <!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 99 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p099-t226 pages=99 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3417,10 +3368,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
-
-<!-- tableau id=p100-t425 pages=100-102 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
+<!-- tableau id=p100-t425 pages=100-102 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -3470,10 +3420,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p103-t690 pages=103 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3501,10 +3449,8 @@ Transferts sortants
 
 Le transfert sortant, à hauteur de 5,4 M€ en AE et 2,8 M€ CP s’explique par la gestion, au sein d’une nouvelle action au sein du programme 162 « intervention territoriale de l’Etat », de l’ensemble des financements (dont ceux relatifs à l’emploi et à la formation professionnelle), des crédits dédiés à la Guyane. Les crédits associés au contrat de convergence et de transformation (CCT) pour la Guyane sont en effet transférés sur le programme 162 "Interventions territoriales de l'Etat".
 
-### MESURES DE PÉRIMÈTRE
-
 <!-- tableau id=p104-t337 pages=104 -->
-MESURES DE PÉRIMÈTRE
+- **Titre** : MESURES DE PÉRIMÈTRE
 
 |  | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3571,7 +3517,7 @@ Pour 2020, le budget de fonctionnement et d’évolution du SI PCF ne sera plus 
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p106-t356 pages=106 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3583,7 +3529,7 @@ Coût détaillé par nature (En million d'euros)
 Évolution du coût et de la durée
 
 <!-- tableau id=p106-t488 pages=106 -->
-Au lancement Actualisation Écarts en %
+- **Titre** : Au lancement Actualisation Écarts en %
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3629,7 +3575,7 @@ sé)
 CPER 2007-2014
 
 <!-- tableau id=p107-t238 pages=107 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractuali sé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 | AE demandées pour 2020 | CP demandés pour 2020 | CP sur engagement s à couvrir après 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3639,7 +3585,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p107-t441 pages=107 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2020 | CP sur engagements à couvrir après 2020 |
 | --- | --- |
@@ -3651,20 +3597,16 @@ Total des crédits de paiement pour ce programme
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p108-t214 pages=108 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 3 412 261 663 | 0 | 8 210 353 655 | 7 166 407 958 | 1 217 364 376 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p108-t322 pages=108 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -3676,10 +3618,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 7 246 015 115 | 1 740 393 334 | 220 436 316 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p108-t534 pages=108 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -3693,10 +3633,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 6,6%
 
-### Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
-
 <!-- tableau id=p109-t218 pages=109 -->
-Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
+- **Titre** : Anticipation et accompagnement des conséquences des mutations économiques sur l'emploi
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3714,10 +3652,8 @@ La politique d’anticipation des conséquences des mutations économiques sur l
 
 En sus de ces modalités d’appui aux entreprises, le dispositif d’aide directe au recrutement dit « Embauche PME », mis en oeuvre en 2016 pour une durée limitée, est en voie d’extinction, les crédits inscrits au PLF 2020 couvrant uniquement les paiements résiduels attachés aux contrats signés avant le 30 juin 2017.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p109-t528 pages=109 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3851,7 +3787,7 @@ Le salarié contribue au financement du dispositif en renonçant à la différen
 Les dépenses d’intervention s’établissent par conséquent à 0,2 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- tableau id=p113-t227 pages=113 -->
-La justification des crédits prévus au titre de ce dispositif est la suivante :
+- **Titre** : La justification des crédits prévus au titre de ce dispositif est la suivante :
 
 | Effectifs | Taux journalier moyen | Coût brut des allocations |
 | --- | --- | --- |
@@ -3870,7 +3806,7 @@ L’État peut, dans certains cas, participer au financement des allocations et 
 L’assiette de prise en charge de l’État ne peut excéder 65 % du salaire brut antérieur. Le taux de prise en charge par l’État est variable selon l’âge du bénéficiaire. Le taux moyen de prise en charge est de 46,8 %.
 
 <!-- tableau id=p113-t574 pages=113 -->
-La justification des crédits 2020 prévus au titre de ce dispositif, soit 1,04 M€ en autorisations d’engagement et en crédits de paiement, est la suivante :
+- **Titre** : La justification des crédits 2020 prévus au titre de ce dispositif, soit 1,04 M€ en autorisations d’engagement et en crédits de paiement, est la suivante :
 
 | Effectifs | Taux moyen journalier | Coût brut des allocations | Prise en charge des cotisations de retraite complémentaire | Crédits prévus en PLF 2020 |
 | --- | --- | --- | --- | --- |
@@ -3978,7 +3914,7 @@ Les cellules d’appui à la sécurisation professionnelle (CASP), qui complète
 <!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p116-t245 pages=116 -->
-Une dotation de 1,2 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2020 pour financer ce dispositif. Cette budgétisation s’appuie sur les sous-jacents suivants :
+- **Titre** : Une dotation de 1,2 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2020 pour financer ce dispositif. Cette budgétisation s’appuie sur les sous-jacents suivants :
 
 | Nombre moyen de nouveaux bénéficiaires (1) | Montant moyen de l’accompagnement (2) | Crédits prévus en PLF 2019 (1) x (2) |
 | --- | --- | --- |
@@ -4016,10 +3952,8 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 ### ACTION n° 02 25,6%
 
-### Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences
-
 <!-- tableau id=p117-t319 pages=117 -->
-Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences
+- **Titre** : Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4052,10 +3986,8 @@ Les crédits de l’action n°2 intègrent enfin la compensation par l’État d
 <!-- p. 118 -->
 <!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p118-t152 pages=118 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4256,10 +4188,8 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 
 ### ACTION n° 03 54,3%
 
-### Développement de l'emploi
-
 <!-- tableau id=p123-t239 pages=123 -->
-Développement de l'emploi
+- **Titre** : Développement de l'emploi
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4269,10 +4199,8 @@ Développement de l'emploi
 
 Les dispositifs mis en oeuvre dans le cadre de cette action visent à favoriser la création d’emplois durables et de qualité. Les crédits de cette action financent les dispositifs d’exonérations de cotisations sociales accordées à certains secteurs (services à la personne) et à certains territoires, ainsi que des aides à la création et à la reprise d'entreprises, au développement des nouvelles formes d'emploi ou à des dispositifs propres à l'outre-mer.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p123-t406 pages=123 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4544,10 +4472,8 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 
 ### ACTION n° 04 13,5%
 
-### Plan d'investissement des compétences
-
 <!-- tableau id=p130-t436 pages=130 -->
-Plan d'investissement des compétences
+- **Titre** : Plan d'investissement des compétences
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4608,10 +4534,8 @@ Les principales cibles d’entrées en formation et de prestations d’accompagn
 <!-- p. 133 -->
 <!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 133 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p133-t152 pages=133 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4626,10 +4550,8 @@ Une enveloppe financière globale de 870 M€ en autorisations d’engagement et
 
 Au total, ce sont donc 3,1 Mds€ en autorisations d’engagement et 2,72 Mds€ en crédits de paiement qui sont prévus pour 2020 dans le cadre du Plan d’Investissement dans les compétences sur le périmèter de la mission.
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p133-t696 pages=133 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4649,10 +4571,9 @@ Les crédits du PIC sont entièrement regroupés au sein de l'action 4 dédiée 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p135-t218 pages=135 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p135-t218 pages=135 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4676,10 +4597,8 @@ En plus des trois opérateurs rattachés au programme (AFPA, Centre inffo et Fra
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p135-t628 pages=135 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4696,10 +4615,8 @@ EMPLOIS DES OPÉRATEURS
 
 Le schéma d'emploi des opérateurs du Programme 103 connaît une baisse de 576 ETPT. Celle-ci est due aux mesures de resctructuration de l'Agence nationale pour la formation professionnelle des adultes (AFPA) prises afin de pérenniser les actions de l'établissement indispensables aux politiques de l'emploi.
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p136-t229 pages=136 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -4746,10 +4663,9 @@ Dans le respect des compétences des régions chargées du service public régio
 
 - fournir un appui aux opérateurs chargés des activités de conseil en évolution professionnelle.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p137-t682 pages=137-138 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p137-t682 pages=137-138 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4785,7 +4701,9 @@ Le plan d’actions relatif à la mise en œuvre des missions nationales de serv
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p138-t559 pages=138 unite="(en ETPT)" -->
+<!-- tableau id=p138-t559 pages=138 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 6 629,00 | 6 055,00 |
@@ -4806,10 +4724,9 @@ Compte tenu de sa situation financière et de l’évolution structurelle de son
 
 Le Centre pour le développement de l’information permanente (Centre INFFO) est une association loi 1901 à but non lucratif créée par le décret n°76-203 du 1er mars 1976, qui constitue l’échelon national de l’information et de la documentation dans le domaine de la formation professionnelle. Centre INFFO a pour mission d’élaborer, de capitaliser et de diffuser l’information et la documentation d’intérêt national à destination des pouvoirs publics, des partenaires sociaux et des professionnels de l’orientation et de la formation. Il est également chargé de développer et de diffuser des supports d’information, de formation et de documentation à destination du grand public via des portails Internet. La tutelle de l’État sur Centre INFFO prend la forme d’une contractualisation pluriannuelle. Un contrat d’objectifs et de moyens a ainsi été signé début 2016 et fixe le cadre d’action de l’opérateur pour la période 2016-2019. Ce dernier prévoit notamment le développement des ressources propres de Centre INFFO, ainsi que la poursuite des efforts de modernisation de son organisation interne et de ses outils de gestion et de performance. Dans un contexte d’évolution majeure du paysage institutionnel de la formation professionnelle continue et de l’apprentissage, consécutive au déploiement de la loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018, le contrat d’objectifs et de moyens pour la période 2020-2023, en cours d’élaboration, envisagera l’avenir des missions de Centre INFFO en synergie avec la création de France compétences, les opérateurs de compétences et les nouvelles impulsions données au dialogue social dans les branches et les entreprises.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p139-t430 pages=139 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p139-t430 pages=139 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4827,7 +4744,9 @@ La subvention pour charges de service public de l’État à Centre INFFO s’é
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p140-t167 pages=140 unite="(en ETPT)" -->
+<!-- tableau id=p140-t167 pages=140 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 79,00 | 77,00 |
@@ -4855,10 +4774,9 @@ France compétences a été créé par l’article 36 de la loi n° 2018-771 du 
 
 La convention d’objectifs et de performance de France compétences est en cours de formalisation avec une signature prévue pour la fin de l’année 2019.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p140-t739 pages=140-141 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p140-t739 pages=140-141 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4874,7 +4792,9 @@ FINANCEMENT DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p141-t343 pages=141 unite="(en ETPT)" -->
+<!-- tableau id=p141-t343 pages=141 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 70,00 | 70,00 |
@@ -5046,10 +4966,8 @@ Enfin, le développement et la mise à disposition au 1er janvier 2020 du code 
 
 Le projet est mené dans le cadre de l’incubateur des ministères sociaux par une équipe composée de membres de la Direction générale du travail, de la Direction des systèmes d'information du Secrétariat général des ministères sociaux (DSI), de la Direction interministérielle des systèmes d'information et de communication de l’État (DINSIC) et de partenaires externes experts, en collaboration avec les services de renseignements des DIRECCTE.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p148-t660 pages=148 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Orienter l'activité de contrôle des services d'inspection du travail sur des priorités de |
 | --- | --- |
@@ -5095,7 +5013,7 @@ Ainsi, sur la totalité des contrôles opérés par l’inspection du travail, 5
 ### INDICATEUR Part de l'activité de contrôle des services de l'inspection du travail portant sur les priorités de la politique du travail
 
 <!-- tableau id=p150-t632 pages=150 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5133,7 +5051,7 @@ L’indicateur relatif à l’amiante a lui pour objet de mesurer le renforcemen
 ### INDICATEUR Part du temps opérationnel de l'ANACT consacré au plan santé au travail
 
 <!-- tableau id=p151-t718 pages=151 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5166,7 +5084,7 @@ En 2020, dernière année du plan, l’indicateur entamera une diminution du fa
 ### INDICATEUR Part des interventions "amiante" des services de l'inspection du travail sur l'ensemble des interventions
 
 <!-- tableau id=p152-t592 pages=152 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5222,7 +5140,7 @@ S’agissant de l’indicateur 3.2, qui mesure le délai d’extension par l’a
 ### INDICATEUR mission Part des entreprises et des salariés concernés par une négociation collective
 
 <!-- tableau id=p154-t521 pages=154 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5256,7 +5174,7 @@ En 2018 et 2019, les acteurs de la négociation collective, tant au niveau de la
 ### INDICATEUR Délai d'extension par l'administration du travail des accords de branche
 
 <!-- tableau id=p155-t402 pages=155 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5324,7 +5242,7 @@ Ainsi, l’indicateur a été modifié au PLF 2019, en appréciant la part des i
 ### INDICATEUR Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal
 
 <!-- tableau id=p157-t189 pages=157 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5351,7 +5269,7 @@ Initialement, la part des interventions des services de l’inspection du travai
 ### INDICATEUR Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- tableau id=p157-t670 pages=157 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5381,10 +5299,8 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p159-t262 pages=159 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -5395,10 +5311,8 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 | Total | 43 536 888 | 26 167 603 | 69 704 491 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p159-t416 pages=159 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- |
@@ -5414,10 +5328,8 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p160-t263 pages=160 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -5427,10 +5339,8 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 | Total | 28 427 516 | 28 542 000 | 56 969 516 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p160-t403 pages=160 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- |
@@ -5443,10 +5353,8 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 <!-- p. 161 -->
 <!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 161 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p161-t226 pages=161 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5477,10 +5385,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
-
-<!-- tableau id=p162-t425 pages=162-163 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
+<!-- tableau id=p162-t425 pages=162-163 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -5545,7 +5452,7 @@ Après leur mise en place en 2017, le renouvellement des membres des commissions
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p165-t587 pages=165 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5557,7 +5464,7 @@ Coût détaillé par nature (En million d'euros)
 Évolution du coût et de la durée
 
 <!-- tableau id=p165-t719 pages=165 -->
-Au lancement Actualisation Écarts en %
+- **Titre** : Au lancement Actualisation Écarts en %
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -5593,20 +5500,16 @@ Ces projets génèrent des gains métiers importants. Ils permettent d’optimis
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p167-t214 pages=167 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 78 226 617 | 0 | 56 969 516 | 90 444 562 | 43 370 820 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p167-t322 pages=167 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -5618,10 +5521,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 99 339 262 | 13 157 674 | 578 375 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p167-t534 pages=167 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -5649,10 +5550,8 @@ Les engagements non couverts par des paiements au 31 décembre 2019, évalués �
 
 ### ACTION n° 01 35,3%
 
-### Santé et sécurité au travail
-
 <!-- tableau id=p168-t218 pages=168 -->
-Santé et sécurité au travail
+- **Titre** : Santé et sécurité au travail
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5664,10 +5563,8 @@ La prévention des risques professionnels et l’amélioration des conditions de
 
 Le troisième Plan Santé au travail pour 2016-2020 (PST 3) constitue la feuille de route gouvernementale pour la définition et la programmation des actions de l’ensemble des partenaires institutionnels et notamment les opérateurs de l’État.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p168-t510 pages=168 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5710,10 +5607,8 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 ### ACTION n° 02 24,9%
 
-### Qualité et effectivité du droit
-
 <!-- tableau id=p169-t509 pages=169 -->
-Qualité et effectivité du droit
+- **Titre** : Qualité et effectivité du droit
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5728,10 +5623,8 @@ C'est pourquoi il importe de définir des règles équilibrées conciliant effic
 <!-- p. 170 -->
 <!-- entete-page: 170 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p170-t152 pages=170 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5787,10 +5680,8 @@ Les modalités de prises en charge financière sont définies par le décret n°
 
 ### ACTION n° 03 39,9%
 
-### Dialogue social et démocratie sociale
-
 <!-- tableau id=p171-t465 pages=171 -->
-Dialogue social et démocratie sociale
+- **Titre** : Dialogue social et démocratie sociale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5802,10 +5693,8 @@ La politique du travail ne peut se construire et s'appliquer sans la participati
 
 La place croissante accordée à la négociation collective dans l'élaboration de la norme sociale conduit à renforcer la légitimité des acteurs et des accords collectifs. La loi du 28 août 2008 portant rénovation de la démocratie sociale s'inscrit dans cette dynamique (sur le nouveau cadre de la représentativité syndicale) laquelle est renforcée par la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale (sur la réforme de la représentativité patronale ou sur le financement des organisations professionnelles).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p171-t695 pages=171 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5874,10 +5763,8 @@ Il est prévu la mise en œuvre d’une action d’appui collectif aux entrepris
 
 ### ACTION n° 04 0,0%
 
-### Lutte contre le travail illégal
-
 <!-- tableau id=p173-t389 pages=173 -->
-Lutte contre le travail illégal
+- **Titre** : Lutte contre le travail illégal
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5892,10 +5779,9 @@ L'action 04 "Lutte contre le travail illégal" ne porte pas de crédit. C'est ce
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p174-t218 pages=174 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p174-t218 pages=174 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5923,10 +5809,8 @@ L’ANACT et l’ANSES sont les 2 opérateurs bénéficiant d’une subvention p
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p175-t185 pages=175 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5936,10 +5820,8 @@ EMPLOIS DES OPÉRATEURS
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p175-t390 pages=175 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -6000,10 +5882,9 @@ Dans le cadre du précédent COP, l’agence a engagé et mené à bien plusieur
 <!-- p. 178 -->
 <!-- entete-page: 178 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2020 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p178-t288 pages=178 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p178-t288 pages=178 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6022,7 +5903,9 @@ Les crédits alloués à l'ANACT se répartissent en 9,91 M€ au titre de la su
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p178-t639 pages=178 unite="(en ETPT)" -->
+<!-- tableau id=p178-t639 pages=178 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 81,00 | 79,00 |
@@ -6142,7 +6025,7 @@ Les ministères sociaux mènent une politique volontariste, qui s’inscrit dans
 ### INDICATEUR Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p184-t690 pages=184 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6188,7 +6071,7 @@ En l’état actuel des données connues, et compte tenu de la difficulté d'ant
 ### INDICATEUR Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p185-t713 pages=185 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6258,7 +6141,7 @@ En 2019, seul le projet SI CPF relatif à la mise en œuvre du compte personnel
 ### INDICATEUR Ratio d'efficience bureautique
 
 <!-- tableau id=p187-t556 pages=187 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6300,7 +6183,7 @@ L’année 2020 sera marquée par la mise en oeuvre d’une nouvelle offre d’a
 ### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p188-t339 pages=188 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6340,7 +6223,7 @@ En effet, il est prévu de réduire le nombre de sites actuellement occupés par
 ### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p189-t177 pages=189 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6366,7 +6249,7 @@ Cette nouvelle approche implique une importante réingénierie concernant tant l
 ### INDICATEUR Respect des coûts et délais des grands projets
 
 <!-- tableau id=p189-t629 pages=189 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2017 Réalisation › SO | 2018 Réalisation › SO | 2019 Prévision PAP 2019 › SO | 2019 Prévision actualisée › SO | 2020 Prévision › SO | 2020 Cible › SO |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6404,7 +6287,7 @@ Le choix de cet objectif correspond à la nécessité de développer une politiq
 ### INDICATEUR Part des publications programmées diffusées au plus tard le mois suivant la date indiquée
 
 <!-- tableau id=p190-t521 pages=190 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6427,7 +6310,7 @@ La programmation annuelle des publications récurrentes de la DARES est publiée
 ### INDICATEUR Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- tableau id=p191-t172 pages=191 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6455,10 +6338,8 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p192-t262 pages=192 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -6477,10 +6358,8 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 | Total | 598 952 266 | 70 144 514 | 194 389 | 669 291 169 | 10 300 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p192-t596 pages=192-193 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -6507,10 +6386,8 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p194-t263 pages=194 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -6529,10 +6406,8 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 | Total | 614 456 970 | 75 596 544 | 194 389 | 690 247 903 | 9 300 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p194-t597 pages=194-195 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -6557,10 +6432,8 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 <!-- p. 196 -->
 <!-- entete-page: 196 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p196-t226 pages=196 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6605,10 +6478,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p197-t668 pages=197 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6621,10 +6492,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 198 -->
 <!-- entete-page: 198 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p198-t136 pages=198 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -6643,10 +6512,9 @@ Les crédits hors titre 2 du programme 155 intègrent :
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p198-t472 pages=198 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p198-t472 pages=198 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6676,10 +6544,9 @@ a) la poursuite de l’effort de maîtrise des effectifs de l’Etat sur le qui
 
 Par ailleurs, les corrections techniques tiennent compte de la répartition des postes structurellement vacants et supprimés par amendement en LFR 2018 au titre de l'article 11 de la LPFP, ainsi que des effets de repyramidage liés à la poursuite du plan de requalification concernant les contrôleurs du travail (qui a conduit à diminuer les effectifs de B techniques, cf. mesures catégorielles infra).
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p199-t239 pages=199 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p199-t239 pages=199 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6714,10 +6581,9 @@ Les entrées prévues en 2020 (hors promotions vers la catégorie d'emplois sup�
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p199-t636 pages=199 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p199-t636 pages=199 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -6741,10 +6607,8 @@ Les données du RAP 2018 ont donc été actualisées des transferts et des sché
 
 La catégorie « Autres » correspond aux élèves inspecteurs du travail en formation à l’institut national du travail, de l’emploi et de la formation professionnelle (INTEFP). Ces agents ont tous vocation à rejoindre les services déconcentrés après leur formation.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p200-t318 pages=200 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -6778,10 +6642,8 @@ L’indicateur 11669 du volet performance précise le ratio d'efficience de la g
 <!-- p. 201 -->
 <!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p201-t161 pages=201 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -6834,10 +6696,8 @@ Le GVT négatif, économie réalisée au titre de l’écart de rémunération e
 
 Les mesures de restructurations (0,4 M€) correspondent aux versements prévisionnels de l’indemnité de départ volontaire (IDV) et de la prime d'accompagnement de la réorganisation régionale de l'Etat (PARRE).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p202-t364 pages=202 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6851,10 +6711,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le coût global correspond au coût moyen par agent, hors catégorie 23, tel que constaté en RAP 2018.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p202-t548 pages=202 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6877,10 +6735,8 @@ Les mesures catégorielles prévues en 2020 s’élèvent à 3,35 M€ hors CAS 
 
 - enfin une mesure indemnitaire d’un montant de 1,61M€ HCAS, destinée essentiellement à accroître la rémunération au mérite des agents.
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p203-t196 pages=203 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -6909,10 +6765,8 @@ Les crédits d’action sociale -hors titre 2- se composent de cinq postes :
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p204-t214 pages=204 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -6928,10 +6782,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 76 802 691 | 16 581 746 | 4 719 197 | 780 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p204-t530 pages=204 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -6961,10 +6813,8 @@ L'essentiel de ces restes à payer concernerait les dépenses liées aux études
 
 ### ACTION n° 07 0,0%
 
-### Fonds social européen - Assistance technique
-
 <!-- tableau id=p205-t218 pages=205 -->
-Fonds social européen - Assistance technique
+- **Titre** : Fonds social européen - Assistance technique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6994,10 +6844,8 @@ Ces crédits permettent également, pour 2,8 M€, de rémunérer 60 agents cont
 
 ### ACTION n° 08 0,4%
 
-### Fonctionnement des services
-
 <!-- tableau id=p205-t698 pages=205 -->
-Fonctionnement des services
+- **Titre** : Fonctionnement des services
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7016,10 +6864,8 @@ Les dépenses de fonctionnement des DIRECCTE sont, quant à elles, portées depu
 
 Enfin, les dépenses de l'administration centrale sont mutualisées sur le programme 124 "Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative" de la mission "Solidarité, insertion et égalité des chances".
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p206-t308 pages=206 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7051,10 +6897,8 @@ Une contribution d’un montant de 194 389 € en AE et CP est prévue en 2020 e
 <!-- p. 207 -->
 <!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 207 -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p207-t148 pages=207 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7068,10 +6912,8 @@ L'action n°08 contribue à hauteur de 0,5 M€ en AE et CP, à travers l'UO Mod
 
 ### ACTION n° 09 2,3%
 
-### Systèmes d'information
-
 <!-- tableau id=p207-t391 pages=207 -->
-Systèmes d'information
+- **Titre** : Systèmes d'information
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7081,10 +6923,8 @@ Systèmes d'information
 
 L’action n°09 permet de financer les dépenses liées aux systèmes d’information du ministère du travail sur le champ des projets applicatifs liés aux politiques publiques et à l’informatique statistique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p207-t549 pages=207 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7104,10 +6944,8 @@ Le projet de suivi de l’insertion des apprentis et lycéens sortant de formati
 <!-- p. 208 -->
 <!-- entete-page: 208 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p208-t171 pages=208 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7127,10 +6965,8 @@ L'action n°09 contribue à hauteur de 2,5 M€ en AE et CP aux dépenses du PIC
 
 ### ACTION n° 10 0,0%
 
-### Affaires immobilières
-
 <!-- tableau id=p208-t529 pages=208 -->
-Affaires immobilières
+- **Titre** : Affaires immobilières
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7142,10 +6978,8 @@ En 2020, l'action n°10 n'est plus abondée suite au transfert en base des créd
 
 ### ACTION n° 11 1,1%
 
-### Communication
-
 <!-- tableau id=p208-t740 pages=208 -->
-Communication
+- **Titre** : Communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7158,10 +6992,8 @@ Communication
 
 L'action n°11 couvre les dépenses de communication se rapportant aux champs du travail, de l'emploi, de la formation professionnelle et du dialogue social.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p209-t192 pages=209 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7178,10 +7010,8 @@ Les dépenses de communication peuvent être réparties en trois catégories :
 
 - Les dépenses relatives à l’organisation de manifestations publiques : les principales manifestations publiques recouvrent des colloques techniques organisés par les services centraux des ministères à l’attention de publics internes ou externes et dont l’objet est de diffuser des études ou de partager des bonnes pratiques. En 2020 auront lieu, notamment, la 7ème édition des Journées des initiatives territoriales de l’emploi réunissant acteurs locaux et services de l’Etat et la 2ème session « Réussites du dialogue social ». Le ministère participera également à des salons ayant trait à l’accès à l’emploi, la création ou la reprise d’activité ou encore la formation professionnelle tel que le Salon du travail et de la mobilité professionnelle.
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p209-t565 pages=209 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7198,10 +7028,8 @@ L'action n°11 contribue à hauteur de 3,64 M€ en AE et CP au financement des 
 
 ### ACTION n° 12 2,2%
 
-### Etudes, statistiques évaluation et recherche
-
 <!-- tableau id=p210-t162 pages=210 -->
-Etudes, statistiques évaluation et recherche
+- **Titre** : Etudes, statistiques évaluation et recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7213,10 +7041,8 @@ L'action n°12 regroupe les dépenses de production de statistiques, études et 
 
 Cette action porte également la subvention pour charge de service public (SCSP) versée au Centre d'études et de recherches sur les qualifications (CEREQ).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p210-t358 pages=210 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7247,10 +7073,8 @@ Il est prévu d’accorder une subvention pour charges de service public d’un 
 <!-- p. 211 -->
 <!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 211 -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p211-t148 pages=211 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7264,10 +7088,8 @@ L'action n°13 contribue à hauteur de 4 M€ en AE et CP au financement des act
 
 ### ACTION n° 13 4,5%
 
-### Politique des ressources humaines
-
 <!-- tableau id=p211-t405 pages=211 -->
-Politique des ressources humaines
+- **Titre** : Politique des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7285,10 +7107,8 @@ L’action n°13 regroupe l’ensemble des dépenses de personnel hors masse sal
 
 Cette action porte également la subvention pour charge de service public (SCSP) versée à l’Institut national du travail, de l'emploi et de la formation professionnelle (INTEFP).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p211-t617 pages=211 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7325,10 +7145,8 @@ L’accompagnement dans le cadre des réorganisations territoriales de l’Etat 
 
 ### ACTION n° 14 10,1%
 
-### Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi
-
 <!-- tableau id=p212-t539 pages=212 -->
-Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi
+- **Titre** : Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7338,10 +7156,8 @@ Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi
 
 Constitués d'une partie des effectifs de la délégation générale à l'emploi et à la formation professionnelles (DGEFP) et d'une partie des effectifs des services déconcentrés, les effectifs de l'action n° 14 contribuent aux politiques de lutte contre le chômage et l'exclusion durable du marché du travail. Leur nombre est estimé de façon indicative à 11% du plafond d'emplois autorisé pour 2020, soit 956 ETPT annuels.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p212-t707 pages=212 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7357,10 +7173,8 @@ Constitués d'une partie des effectifs de la délégation générale à l'emploi
 
 ### ACTION n° 15 12,5%
 
-### Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi
-
 <!-- tableau id=p213-t233 pages=213 -->
-Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi
+- **Titre** : Personnels mettant en oeuvre les politiques d'accompagnement des mutations économiques et développement de l'emploi
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7370,10 +7184,8 @@ Personnels mettant en oeuvre les politiques d'accompagnement des mutations écon
 
 Constitués d'une partie des effectifs de la délégation générale à l'emploi et à la formation professionnelles (DGEFP) et d'une partie des effectifs des services déconcentrés, les effectifs de l'action n° 15 contribuent aux politiques visant à prévenir et à prévoir l'impact des restructurations économiques. Leur nombre est estimé de façon indicative à 14% du plafond d'emplois autorisé pour 2020, soit 1 191 ETPT annuels.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p213-t401 pages=213 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7384,10 +7196,8 @@ Constitués d'une partie des effectifs de la délégation générale à l'emploi
 | Total | 83 483 186 | 83 483 186 |
 <!-- /tableau -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
 <!-- tableau id=p213-t566 pages=213 -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
 
 |  | Exécution 2019 au 30 Juin › Titre 2 | Exécution 2019 au 30 Juin › Hors Titre 2 | Exécution 2019 au 30 Juin › Total | Prévision 2020 › Titre 2 | Prévision 2020 › Hors Titre 2 | Prévision 2020 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7402,10 +7212,8 @@ Dans le cadre du plan d'investissement dans les compétences (PIC), 1 155 990 �
 
 ### ACTION n° 16 49,7%
 
-### Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
-
 <!-- tableau id=p214-t174 pages=214 -->
-Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
+- **Titre** : Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'emploi et des relations du travail
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7415,10 +7223,8 @@ Personnels mettant en oeuvre les politiques d'amélioration de la qualité de l'
 
 Les effectifs de l'action n° 16 sont les plus nombreux. Ils participent à l'action de l'Etat en matière de santé et de sécurité au travail, d'amélioration de la qualité et de l'effectivité du droit, de développement du dialogue social et de démocratie sociale, ainsi que de lutte contre le travail illégal. Ils regroupent les effectifs de la direction générale du travail (DGT) et des agents des services déconcentrés notamment les effectifs de l'inspection du travail affectés dans les unités de contrôle. Leur nombre est estimé de façon indicative à 54% du plafond d'emplois autorisé pour 2020, soit 4 667 ETPT annuels.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p214-t366 pages=214 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7431,10 +7237,8 @@ Les effectifs de l'action n° 16 sont les plus nombreux. Ils participent à l'ac
 
 ### ACTION n° 17 3,2%
 
-### Personnels de statistiques, études et recherche
-
 <!-- tableau id=p214-t566 pages=214 -->
-Personnels de statistiques, études et recherche
+- **Titre** : Personnels de statistiques, études et recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7447,10 +7251,8 @@ Les effectifs de l'action n°17 participent, en administration centrale (directi
 <!-- p. 215 -->
 <!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 215 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p215-t152 pages=215 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7463,10 +7265,8 @@ Les effectifs de l'action n°17 participent, en administration centrale (directi
 
 ### ACTION n° 18 13,9%
 
-### Personnels transversaux et de soutien
-
 <!-- tableau id=p215-t353 pages=215 -->
-Personnels transversaux et de soutien
+- **Titre** : Personnels transversaux et de soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7476,10 +7276,8 @@ Personnels transversaux et de soutien
 
 Constitués des agents chargés des fonctions d’état-major et de soutien des cabinets ministériels, des agents des directions support du secrétariat général des ministères chargés des affaires sociales et des agents des services déconcentrés exerçant des fonctions analogues, les effectifs de l’action n°18 sont estimés de façon indicative à 17 % du plafond d'emplois autorisé pour 2020, soit 1 460 ETPT annuels.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p215-t521 pages=215 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7495,10 +7293,9 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p216-t218 pages=216 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p216-t218 pages=216 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7518,10 +7315,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p216-t583 pages=216 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7534,10 +7329,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 217 -->
 <!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 217 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p217-t139 pages=217 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -7568,10 +7361,9 @@ Ces moyens servent à financer la formation professionnelle initiale et continue
 
 Il a été confié à l’INTEFP, par la loi n°2016-1088 du 8 août 2016, une nouvelle mission relative à la création de formations communes aux représentants des organisations syndicales salariées et aux employeurs ou leurs représentants. L’INTEFP développe une expérimentation relative au déploiement prochain de ces formations.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p218-t496 pages=218 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p218-t496 pages=218 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7591,7 +7383,9 @@ FINANCEMENT DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p219-t167 pages=219 unite="(en ETPT)" -->
+<!-- tableau id=p219-t167 pages=219 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 100,00 | 98,00 |

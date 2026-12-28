@@ -43,7 +43,6 @@ L’archive ouverte pluridisciplinaire HAL, est des-tinée au dépôt et à la d
 Distributed under a Creative Commons CC BY 4.0 - Attribution - International License
 
 <!-- p. 2 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 101 -->
 
 ## ÉCONOMIE
 
@@ -56,7 +55,6 @@ Cet article est consacré à l’estimation de l’effet des incitations fiscale
 * Universitat Pompeu Fabra, gabrielle.fack@upf.edu ** University California, Berkeley, camille_landais@berkeley.edu
 
 <!-- p. 3 -->
-<!-- pied-page: 102 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 # L
 
@@ -73,7 +71,6 @@ La littérature sur l’évaluation des incitations fiscales aux dons est princi
 1.  Les chiffres ont été calculés à partir des montants reportés dans les des déclarations de revenus et publiés par les autorités fiscales de chaque pays. 2.  Le « prix » d’un don est égal à 1 moins le taux de réduction d’impôt. Il s’agit donc de la part du don qui est effectivement à la charge du donateur. 3.  Pour une revue des résultats des estimations empiriques sur l’élasticité prix du don jusqu’en 2001, voir Schokkaert (2006), et pour une revue de littérature plus spécifique sur les études amé­ ricaines, voir Bakija et Heim (2008).
 
 <!-- p. 4 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 103 -->
 
 ques semblent plus appropriées pour estimer l’élasticité prix du don. Bakija et Heim (2008) montrent d’autre part que l’effet des incitations fiscales au don peut être hétérogène dans la population. En exploitant un panel contenant une forte proportion de ménages très aisés, ils montrent que l’élasticité du prix du don dif­ fère en fonction du niveau de revenu, et tend à être beaucoup plus forte pour les catégories de ménages les plus riches. D’autres sources d’hétérogénéité peuvent être envisagées en plus de celles liées au revenu, mais elles n’ont quasiment pas été étudiées. En particulier, les estimations empiriques se concentrent en géné­ ral sur l’effet moyen des incitations fiscales au don, mais il est possible que les donateurs les plus généreux aient des réactions très différen­ tes des autres donateurs.
 
@@ -86,17 +83,16 @@ Plus récemment, l’économie expérimentale s’est intéressée aux effets de
 4.  Parmi les études sur les incitations monétaires, on peut citer, en plus de Karlan et List (2007), Eckel et Grossman (2003), Meier (2007), Huck et Rasul (2007). Pour les études des incitations non monétaires, on peut citer entre autres List et Lucking-Riley (2002), Falk (2007) ainsi que Frey et Meier (2004).
 
 <!-- tableau id=p004-t577 pages=4 -->
-Tableau 1 Panorama des incitations fiscales au don dans différents pays en 2005
+- **Titre** : Tableau 1 Panorama des incitations fiscales au don dans différents pays en 2005
 
 | Déduction du revenu imposable | Réduction d’impôts | Pas d’incitation |
 | --- | --- | --- |
 | Allemagne Australie Belgique Danemark États-Unis Grèce Irlande Japon Pays-Bas Norvège Royaume-Uni Suisse | Canada (29 %) France (66 %) Italie (19 %) Nouvelle Zélande (33 %) Portugal (25 %) Espagne (25 %) | Autriche Finlande Suède |
+
+- **Source** : Roodman et Standley, 2006.
 <!-- /tableau -->
 
-Source : Roodman et Standley, 2006.
-
 <!-- p. 5 -->
-<!-- pied-page: 104 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 appliquant l’estimateur en trois étapes proposé par Chernozhukov et Hong (2002), qui permet de traiter simplement le problème de censure. L’utilisation de régressions quantiles permet aussi d’estimer si l’effet des incitations à donner varie en fonction du niveau de don.
 
@@ -117,7 +113,6 @@ sous la contrainte c + g (1 – t) ≤ z (1 – τ) + R où t est le taux de ré
 5.  Pour une présentation détaillée de la modélisation des com­ portements philanthropiques, voir Andreoni (2006).
 
 <!-- p. 6 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 105 -->
 
 pour des paramètres fiscaux (R, t et τ) don­ nés, on peut définir l’effet d’éviction comme
 
@@ -144,7 +139,6 @@ Il faut cependant garder à l’esprit que cette règle ne s’applique que sous
 6.  Les hypothèses concernent essentiellement les effets reve­ nus des paramètres de la politique fiscale, qui sont considérés comme négligeables.
 
 <!-- p. 7 -->
-<!-- pied-page: 106 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 En supposant qu’il n’y a pas d’effet d’éviction et que les fonds publics peuvent être utilisés de façon aussi efficace que les fonds privés, l’ob­ jectif simple de finance publique induit la même règle de décision que le modèle de Saez.
 
@@ -171,7 +165,6 @@ Le système initial, qui consistait en une déduc­ tion des dons du revenu impo
 Depuis la fin des années 1980, les gouverne­ ments successifs ont mis en œuvre plusieurs sur la Philanthropie (CeRPhi) pour le compte du Secours Catholique (14) montre de plus que la quasi-totalité des donateurs (respectivement 98 % et 92 % des donateurs imposables et non imposables) connaissent le dispositif. Les dona­ teurs réguliers sont tenus au courant des évo­ lutions de la fiscalité par les associations, qui doivent leur envoyer un reçu, à joindre à la déclaration de revenu, récapitulant les réduc­ tions dont ils peuvent bénéficier. On peut donc raisonnablement considérer que l’existence du dispositif et ses évolutions sont assez largement connus dans la population.
 
 <!-- p. 8 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 107 -->
 
 en 2004, avant de diminuer en 2005 et 2006. Ces statistiques ne permettent cependant pas de déceler un effet direct des réformes des incita­ tions fiscales : d’une part, les conditions macro­ économiques ont évolué au cours du temps, et l’augmentation des revenus peut expliquer une partie de la hausse du montant des dons, et d’autre part, la générosité des ménages a pu être affectée par des chocs particuliers, comme par exemple le tsunami qui a touché l’Asie en décembre 2004.
 
@@ -194,7 +187,6 @@ plir une déclaration d’impôts même s’ils ne sont pas imposables pour obte
 L’intérêt principal de cette base de données repose sur la représentativité de l’échantillon, puisque toutes les personnes domiciliées en France sont tenues de déclarer leurs revenus. Les foyers ont intérêt à rem­
 
 <!-- p. 9 -->
-<!-- pied-page: 108 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 ## La stratégie d’estimation
 
@@ -265,7 +257,6 @@ Lecture : en 2006, environ 15 % des foyers fiscaux reportent un don positif da
 [^1]: 1 000
 
 <!-- p. 10 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 109 -->
 
 seulement plus riches en moyenne que les foyers non imposables, mais également différents selon une grande variété de caractéristiques sus­ ceptibles d’influencer le don (statut d’activité, niveau d’éducation, etc.). Pour que la méthode d’estimation en double différence soit valide, il faut que le groupe de contrôle et le groupe de traitement soient suffisamment proches afin que le support des variables de contrôle soit simi­ laire pour les deux groupes, et qu’il soit ainsi raisonnable de supposer qu’ils subissent les mêmes chocs temporels. En d’autres termes, il faut trouver des groupes de ménages imposables et non imposables comparables, en s’assurant que les variations du statut d’imposabilité sont indépendantes du niveau de revenu et stables dans le temps (15).
 
@@ -286,7 +277,6 @@ Une présentation rapide du mode de fonctionnement du quotient familial (QF) per
 Du fait du fonctionnement du QF, certains foyers vont donc être imposables et bénéficier de la réduction d’impôt tandis que d’autres ayant pourtant le même revenu imposable vont être non-imposables du fait d’un nombre plus élevé de parts de QF. Notre métho­ dologie consiste à comparer, au sein de groupes de revenus stables dans le temps, des foyers se situant juste au-dessus du seuil d’imposabilité et des foyers se situant juste au-dessous de ce seuil du fait d’une part (ou d’une demi-part) supplémentaire de QF. Il faut également noter que certains foyers imposables (car au-dessus du seuil d’imposabilité défini plus haut) sont ensuite amenés à ne pas payer d’impôt du fait de la réduction d’impôt pour dons aux œuvres. Pour éviter toute corrélation de ce type entre le niveau de dons et le statut d’imposabilité, nous utilisons tou­ jours le statut d’imposabilité théorique défini plus haut (c’est-à-dire après barème/QF, décote et seuil de recouvrement et avant toute réduction ou crédit d’impôt) pour calculer le don pratiqué par le foyer. En d’autres termes nous utilisons le prix du don au premier euro donné (une pratique standard dans cette littérature). Les foyers se situant juste au-dessus du seuil d’imposabilité font face à des variations de l’in­ citation à donner au cours du temps en raison des réformes du taux de réduction, tandis que les foyers juste en-dessous du seuil ne subissent pas ces varia­ tions, tout en étant soumis aux mêmes chocs tempo­ rels inobservables influençant la générosité (tsunami, choc macroéconomique, etc.).
 
 <!-- p. 11 -->
-<!-- pied-page: 110 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 QF sont toujours imposables tandis que les foyers avec 1,5 part ne sont jamais imposables. Les foyers avec 1 part et dont les revenus sont compris entre P33 et P44 sont donc un groupe « traité » tandis que les foyers avec 1,5 part et dont les revenus sont également compris entre P33 et P44 forment un groupe de contrôle. Nous comparons de manière similaire au sein des foyers dont le revenu est compris entre P44 et P54, les foyers avec 1,5 part de QF qui sont tou­ jours imposables (groupe « traité ») et les foyers avec 2 parts du QF qui ne sont jamais impo­ sables (groupe de contrôle). Au sein des foyers dont le revenu est compris entre P54 et P62 nous comparons les foyers avec 2 parts (« traités ») et les foyers avec 2,5 parts (contrôle). Pour les foyers ayant un revenu imposable compris entre P62 et P68, nous comparons les foyers avec 2,5 parts (« traités ») et les foyers avec 3 parts (contrôle). Pour les foyers dont le revenu est compris entre P68 et P76, nous comparons les foyers avec 3  parts («  traités  ») et les foyers avec 4 parts (contrôle). Enfin, parmi les foyers dont le revenu est compris entre P76 et P83, nous comparons les foyers avec 4 parts (« trai­ tés ») et les foyers avec 5 parts de QF (contrôle). Nous obtenons ainsi 12 groupes de revenu/QF dont 6 sont des groupes de contrôle et 6 sont des groupes de traitement (cf. tableau 2). Notre échantillon d’estimation rassemble l’ensemble des ces 12 groupes, ce qui permet d’élargir la taille de l’échantillon pour des raisons d’infé­
 
@@ -299,7 +289,7 @@ ln(don) représente le logarithme du don du foyer auquel est ajouté 1 euro de 
 16.  Cette méthode d´estimation nécessite donc de faire l’hypo­ thèse que l’élasticité prix du don est la même au sein de l’ensem­ ble des groupes de revenus considérés. 17.  Cette méthode est standard dans la littérature (cf. Andreoni, 2006).
 
 <!-- tableau id=p011-t519 pages=11 -->
-Tableau 2 Statistiques descriptives sur l’échantillon d’estimation
+- **Titre** : Tableau 2 Statistiques descriptives sur l’échantillon d’estimation
 
 | Statut d’imposabilité | Parts de quotient familial | Revenu disponi­ ble moyen (en € constants de 2004) | Pourcentage de donateurs | Don moyen parmi les donateurs (en € constants de 2004) | Nombre d’observations |
 | --- | --- | --- | --- | --- | --- |
@@ -315,12 +305,11 @@ Tableau 2 Statistiques descriptives sur l’échantillon d’estimation
 | + | 2,5 | 24 182 | 13 | 127 | 18 705 |
 |  | 3,0 | 28 100 | 13 | 126 | 25 042 |
 |  | 4,0 | 33 311 | 17 | 124 | 12 493 |
+
+- **Lecture** : les groupes imposables représentent les contribuables se situant juste au-dessus du seuil d’imposabilité et bénéficiant de la réduction d’impôt pour dons aux œuvres. Les groupes non imposables représentent les contribuables se situant juste au-dessous du seuil d’imposabilité et ne bénéficiant pas de la réduction d’impôt pour dons. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
 <!-- /tableau -->
 
-Lecture : les groupes imposables représentent les contribuables se situant juste au-dessus du seuil d’imposabilité et bénéficiant de la réduction d’impôt pour dons aux œuvres. Les groupes non imposables représentent les contribuables se situant juste au-dessous du seuil d’imposabilité et ne bénéficiant pas de la réduction d’impôt pour dons. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
-
 <!-- p. 12 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 111 -->
 
 de dons de chacun de ces groupes. La variable traitementi est une indicatrice valant 1 pour les individus appartenant à un groupe «  traité  ». ln(1 – tn) représente le logarithme du prix du don pour l’année n. Un ensemble de variables indicatrices temporelles (Anneen) sont ajoutées pour permettre de tenir compte de la présence de chocs annuels dans les comportements de dons affectant tous les contribuables de notre échantillon de la même façon. Enfin un ensem­ ble de variables de contrôle Xk sont incluses ; ces variables sont le logarithme du revenu dis­ ponible du foyer (18), l’âge du chef de foyer, le statut marital du chef de foyer, et une varia­ ble indicatrice égale à 1 si le chef de foyer est salarié. Dans cette spécification en double-dif­ férence, l’élasticité prix du don est identifiée par le paramètre ß.
 
@@ -367,7 +356,6 @@ Part (en %) des contribuables ayant fait un don inférieur ou égal à… 100
 Lecture : durant la période 2000-2002, 5 % des contribuables des groupes imposables déclaraient un don supérieur à 65 euros. Les grou­ pes imposables représentent les contribuables se situant juste au-dessus du seuil d’imposabilité et bénéficiant de la réduction d’impôt pour dons aux œuvres. Les groupes non imposables représentent les contribuables se situant juste au-dessous du seuil d’imposabilité et ne bénéficiant pas de la réduction d’impôt pour dons aux œuvres. Les observations sont regroupées par groupes d’années. 2000-2002 représente la distribution pour l’ensemble des observations des années 2000 à 2002 regroupées ensemble. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : échantillons lourds DGI.
 
 <!-- p. 13 -->
-<!-- pied-page: 112 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 Pour évaluer dans quelle mesure les ménages non imposables reportent leur don, nous avons analysé les données de notre échantillon ainsi que des données externes. Nous avons en effet eu accès à une étude menée conjointement par le Centre de Recherches et d’Études sur la Philanthropie (CeRPhi) et le laboratoire de recherches GEGOR de l’Institut d’Adminis­ tration des Entreprises de Paris, portant sur un échantillon de 2 047 individus, et qui contient des questions sur la fréquence du report des dons dans les déclarations d’impôt. Parmi les ména­ ges qui déclarent donner aux œuvres et dont le revenu est compris entre 1 000 et 4 000 euros par mois, respectivement 81 % des ménages impo­ sables et 46  % des ménages non imposables reportent leurs dons dans leur déclaration d’im­ pôts. Ces chiffres bruts ne permettent cependant pas d’ajuster précisément le taux de réponse en fonction du niveau de revenu, et ne peuvent pas être directement comparés aux données fiscales, car ils proviennent des déclarations simples des individus et l’échantillon n’est pas forcément représentatif de la population. Cependant, ils montrent qu’une fraction non négligeable des ménages non imposables reporte effective­ ment ses dons dans les déclarations d’impôts, même si cette fraction est plus faible que pour les ménages imposables. De plus, nous avons analysé le comportement de don des ménages proches du seuil d’imposition de notre échan­ tillon, et il apparaît qu’une part importante des contribuables non imposables reportent effecti­ vement leurs dons (cf. tableau 2).
 
@@ -384,7 +372,6 @@ Par ailleurs, il est possible que certains contri­ buables choisissent de ne pa
 19.  Nous remercions un rapporteur pour avoir soulevé ce point.
 
 <!-- p. 14 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 113 -->
 
 Afin de tester la robustesse de nos résultats lors­ que les variations de statut d’imposabilité au cours du temps sont prises en compte, nous esti­ mons une spécification dans laquelle nous ajou­ tons une indicatrice pour les foyers passant d’un groupe non imposable à un groupe imposable entre l’année n-1 et l’année n, ainsi qu’une indi­ catrice pour les foyers passant à l’inverse d’un groupe imposable à un groupe non imposable. En cas d’optimisation temporelle des dons, un foyer passant d’un groupe non imposable à un groupe imposable devrait avoir tendance à don­ ner plus, toutes choses égales par ailleurs, du fait du report des dons de l’année n-1 sur ceux de l’année  n. Dans ce cas, l’effet du passage du statut de non imposable à celui d’imposa­ ble devrait être positif. Dans le cas contraire où les foyers ne connaissent pas précisément leur statut d’imposabilité du fait de fréquents chan­ gements de statut, un foyer non imposable l’an­ née n-1 devenu imposable l’année suivante aura tendance à se fonder sur sa situation précédente et donc donner moins, toutes choses égales par ailleurs. Dans ce cas, l’effet attendu de ce chan­ gement de statut sera négatif. Un autre test de la robustesse de nos résultats consiste simple­ ment à estimer notre modèle en retirant de notre échantillon les personnes changeant de statut d’une année sur l’autre.
 
@@ -403,7 +390,6 @@ Enfin, il faut souligner que notre stratégie d’esti­ mation nous conduit à 
 Il existe plusieurs estimateurs de régressions quantiles censurées. Nous utilisons ici une technique de régressions quantiles censurées en trois étapes (cf. encadré  3, ainsi que Fack
 
 <!-- p. 15 -->
-<!-- pied-page: 114 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 Encadré 3
 
@@ -468,7 +454,6 @@ Nous obtenons ainsi un estimateur sans biais et de variance minimale
 de β.
 
 <!-- p. 16 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 115 -->
 
 Résultats de la spécification de base
 
@@ -513,7 +498,6 @@ Quantile conditionnel de don
 Lecture : la courbe pleine représente les résultats des régressions quantiles censurées. Les courbes en pointillées représentent l’in­ tervalle de confiance à 95 % calculé avec la méthode du bootstrap (200 réplications). L’augmentation de 1 % du prix du don réduit de 0,16 % le montant des dons au niveau du 90e quantile conditionnel. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
 
 <!-- p. 17 -->
-<!-- pied-page: 116 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 ont donc réagi plus fortement à l’augmentation des incitations fiscales, que les « petits » contri­ buteurs, qui ne semblent pas avoir beaucoup modifié leur comportement suite aux réformes.
 
@@ -542,14 +526,13 @@ contraire réduire leur contribution aujourd’hui dans l’attente d’une bais
 Les résultats ne mettent pas en évidence de comportement d’optimisation de la part des ménages (cf. tableau  3, spécification  B). Les évolutions passées du prix n’ont pas d’effet significatif sur le don et le signe des coefficients suggère surtout que les ménages semblent pren­ dre en compte avec retard les évolutions du taux de réduction. De plus, l’introduction de varia­ bles pour prendre en compte l’effet des évolu­ tions futures et passées du prix n’affecte pas les estimations des élasticités prix de long terme, qui sont très similaires aux coefficients estimés avec la spécification de base.
 
 <!-- p. 18 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 117 -->
 
 ser leurs dons pour bénéficier des réductions lorsqu’ils sont imposables, mais au contraire, semblent donner en accord avec leur statut d’imposabilité antérieur. En effet, les ména­ ges qui étaient imposables l’année précédente, mais qui ne le sont plus, donnent plus toutes choses égales par ailleurs. Parallèlement, les ménages qui n’étaient pas imposables mais le deviennent donnent moins que les autres ménages. Il est possible que ces ménages ne soient pas en mesure de prédire parfaitement leur statut d’imposabilité et les réductions aux­ quelles ils auront droit. Pour évaluer le biais potentiel d’atténuation lié au fait que certains ménages ne connaissent pas parfaitement leur statut d’imposabilité, nous avons estimé la spé­ cification de base en excluant de l’échantillon les foyers qui changent de statut. Les résultats (cf. tableau  3, spécification  D) montrent que les coefficients des estimations des élastici­
 
 La deuxième série de tests de robustesse vise à vérifier si la présence de ménages qui chan­ gent de statut d’imposabilité d’une année sur l’autre affecte nos estimations. Un premier test consiste à estimer si le fait de passer du sta­ tut d’imposable à non imposable ou vice-versa affecte le comportement de don, en ajoutant deux indicatrices de changement de statut dans les régressions. Les résultats (cf. tableau  3, spécification  C) suggèrent que les ménages qui changent de statut ne semblent pas optimi­
 
 <!-- tableau id=p018-t374 pages=18 -->
-Tableau 3 Tests de Robustesse
+- **Titre** : Tableau 3 Tests de Robustesse
 
 | Variables | Quantile |
 | --- | --- |
@@ -559,12 +542,11 @@ Tableau 3 Tests de Robustesse
 | C. Mobilité entre les groupes - 0,176*** - 0,607*** - 0,598*** Traitement*ln(1-t) (- 0,262 ; - 0,091) (- 0,846 ; - 0,368) (- 0,908 ; - 0,287) - 0,040*** - 0,285*** - 0,139*** Non imposable/imposable (- 0,065 ; -0,014) (- 0,379 ; -0,191) (- 0,223 ; -0,055) 0,077*** 0,411*** 0,246*** Imposable/non imposable (0,038 ; 0,115) (0,319 ; 0,503) (0,145 ; 0,348) |  |
 | D. Exclusion des ménages qui changent de statut d’imposabilité - 0,296*** - 1,1017*** - 0,884*** Traitement*ln(1-t) (- 0,456 ; - 0,136) (- 1,362 ; - 0,673) (- 1,226 ; - 0,542) |  |
 | E. Censure portée à 10 euros - 0,0745*** - 0,308*** - 0,565*** Traitement*ln(1-t) (- 0,128 ; - 0,021) (- 0,477 ; - 0,140) (- 0,902 ; - 0,227) |  |
+
+- **Lecture** : les estimations proviennent de régressions quantiles censurées. Les intervalles de confiance à 95 % sont présentés entre parenthèses, et calculés à partir d’écarts-types estimés avec la méthode du bootstrap (200 réplications). *** indique une significativité à 1 %. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
 <!-- /tableau -->
 
-Lecture : les estimations proviennent de régressions quantiles censurées. Les intervalles de confiance à 95 % sont présentés entre parenthèses, et calculés à partir d’écarts-types estimés avec la méthode du bootstrap (200 réplications). *** indique une significativité à 1 %. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
-
 <!-- p. 19 -->
-<!-- pied-page: 118 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 tés prix sont plus élevés, surtout pour les 95e et 99e quantiles. La présence de ménages qui changent de statut tend donc à atténuer l’effet estimé des incitations fiscales.
 
@@ -593,7 +575,6 @@ Auten G., Sieg H. et Clotfelter C. (2002), «  Charitable Giving, Income and Ta
 Barett K.S., McGuirk A.M.  et Steinberg R. (1997), « Further Evidence of the Dynamic Impact of Taxes on Charitable Giving  », National Tax Journal, n° 50, Vol. 2, pp. 321-334.
 
 <!-- p. 20 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 119 -->
 
 Benabou R. et Tirole J. (2006), «  Incentives and Prosocial Behavior  », American Economic Review, n° 95, vol. 5.
 
@@ -644,12 +625,11 @@ Schokkaert E. (2006), « The Empirical Analysis of Transfer Motives », Handbo
 Huck S. et Rasul I. (2007), «  Comparing Charitable Fundraising Schemes: Evidence from a Natural Field Experiment  », Working Paper, University College London.
 
 <!-- p. 21 -->
-<!-- pied-page: 120 ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 -->
 
 Annexe_ ____________________________________________________________________________________
 
 <!-- tableau id=p021-t141 pages=21 -->
-Tableau A Statistiques descriptives par année et statut d´imposition
+- **Titre** : Tableau A Statistiques descriptives par année et statut d´imposition
 
 | Année | Statut d’imposition | Revenu disponible moyen | Donateurs (en %) | Don moyen parmi les donateurs | Parts de quotient familial | Nombre d’observations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -680,26 +660,25 @@ Tableau A Statistiques descriptives par année et statut d´imposition
 | › | Non imposable | 19 015 | 13 | 157 | 2 | 21 556 |
 | 2006 |  |  |  |  |  |  |
 | › | Imposable | 19 049 | 12 | 193 | 1,6 | 26 752 |
+
+- **Lecture** : les groupes imposables représentent les contribuables se situant juste au-dessus du seuil d’imposabilité et bénéficiant de la réduction d’impôt pour dons aux œuvres. Les groupes non imposables représentent les contribuables se situant juste au-dessous du seuil d’imposabilité et ne bénéficiant pas de la réduction d’impôt pour dons. Les montants sont exprimés en euros constants de 2004. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
 <!-- /tableau -->
 
-Lecture : les groupes imposables représentent les contribuables se situant juste au-dessus du seuil d’imposabilité et bénéficiant de la réduction d’impôt pour dons aux œuvres. Les groupes non imposables représentent les contribuables se situant juste au-dessous du seuil d’imposabilité et ne bénéficiant pas de la réduction d’impôt pour dons. Les montants sont exprimés en euros constants de 2004. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
-
 <!-- tableau id=p021-t510 pages=21 -->
-Tableau B Résultats de la spécification de base - Régressions quantiles censurées
+- **Titre** : Tableau B Résultats de la spécification de base - Régressions quantiles censurées
 
 | Variables | Quantile | Quantile | Quantile |
 | --- | --- | --- | --- |
 |  | 0,90 | 0,95 | 0,99 |
 | ln(1-t)*traitement ln(revenu disponible) Âge Célibataire Divorcé Marié Salarié Constante | - 0,155*** (- 0,251 ; - 0,060) 1,288*** (1,032 ; 1,545) 0,0219*** (0,018 ; 0,026) 0,0842* (- 0,007 ; 0,175) - 0,331*** (- 0,406 ; - 0,256) - 0,368*** (- 0,439 ; - 0,298) - 3,407*** (- 3,597 ; - 3,216) - 9,475*** (- 12,24 ; - 6,71) | - 0,576*** (- 0,818 ; - 0,334) 3,001*** (2,736 ; 3,267) 0,0805*** (0,077 ; 0,084) - 0,105 (- 0,266 ; 0,056) - 0,0202 (- 0,140 ; 0,099) - 0,496*** (- 0,750 ; - 0,242) - 0,751*** (- 0,851 ; - 0,652) - 29,74*** (- 32,24 ; - 27,24) | - 0,566*** (- 0,902 ; - 0,229) 1,534*** (1,309 ; 1,760) 0,0431*** (0,040 ; 0,046) 0,227*** (0,0762 ; 0,378) - 0,0523 (- 0,166 ; 0,062) - 0,160* (- 0,334 ; 0,014) - 0,474*** (- 0,569 ; -0,380) - 11,80*** (- 13,98 ; - 9,621) |
+
+- **Lecture** : estimations de régressions quantiles censurées. Les intervalles de confiance à 95 % sont présentés entre parenthèses, et calculés à partir d’écarts-types estimés avec la méthode du bootstrap (200 réplications). *** indique une significativité à 1 % et ** une significativité à 5 %. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
 <!-- /tableau -->
 
-Lecture : estimations de régressions quantiles censurées. Les intervalles de confiance à 95 % sont présentés entre parenthèses, et calculés à partir d’écarts-types estimés avec la méthode du bootstrap (200 réplications). *** indique une significativité à 1 % et ** une significativité à 5 %. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
-
 <!-- p. 22 -->
-<!-- pied-page: ÉCONOMIE ET STATISTIQUE N° 427-428, 2009 121 -->
 
 <!-- tableau id=p022-t092 pages=22 -->
-Tableau C Comparaison entre les régressions quantiles, OLS et Tobit
+- **Titre** : Tableau C Comparaison entre les régressions quantiles, OLS et Tobit
 
 |  | Quantile | Quantile | Quantile |
 | --- | --- | --- | --- |
@@ -707,6 +686,6 @@ Tableau C Comparaison entre les régressions quantiles, OLS et Tobit
 | Spécification de base - 0,155 - 0,576 - 0,566*** Traitement*ln(1-t) (- 0,251 ; - 0,260) (- 0,818 ; - 0,334) (- 0,902 ; - 0,229) |  |  |  |
 | OLS - 0,161*** Traitement*ln(1-t) - 0,235 ; - 0,088) |  |  |  |
 | Tobit (effet marginal sur la moyenne conditionnelle des dons observés) - 0,40*** Traitement*ln(1-t) (- 0,448 ; - 0,361) |  |  |  |
-<!-- /tableau -->
 
-Lecture : les intervalles de confiance à 95 % sont présentés entre parenthèses, et calculés à partir d’écarts-types estimés avec la méthode du bootstrap (200 réplications) pour les régressions quantiles, et à partir d´écarts-types robustes (groupés par groupe de ménages). *** indique une significativité à 1 % et ** une significativité à 5 %.. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
+- **Lecture** : les intervalles de confiance à 95 % sont présentés entre parenthèses, et calculés à partir d’écarts-types estimés avec la méthode du bootstrap (200 réplications) pour les régressions quantiles, et à partir d´écarts-types robustes (groupés par groupe de ménages). *** indique une significativité à 1 % et ** une significativité à 5 %.. Champ : foyers fiscaux français dont le revenu est compris entre le 33e et le 83e percentile de la distribution du revenu imposable, et ayant entre une et cinq parts de quotient familial. Source : calculs des auteurs d’après les échantillons lourds DGI.
+<!-- /tableau -->

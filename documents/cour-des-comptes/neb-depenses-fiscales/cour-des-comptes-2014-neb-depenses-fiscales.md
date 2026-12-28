@@ -146,10 +146,8 @@ Source : PLF 2014 et 2015
 
 Cette hausse de 2,12 Md€ provient pour plus de la moitié (1,18 Md€) de mesures nouvelles qui ont été décidées après la publication du PLF 2014. Pour le reste, elle s’explique par des changements de méthode (0,39 Md€) et une révision de l’évolution spontanée des dépenses fiscales (0,55 Md€).
 
-###### Révision du montant des dépenses fiscales 2014 entre les PLF 2014 et 2015 (en M€)
-
 <!-- tableau id=p008-t544 pages=8 -->
-Révision du montant des dépenses fiscales 2014 entre les PLF 2014 et 2015 (en M€)
+- **Titre** : Révision du montant des dépenses fiscales 2014 entre les PLF 2014 et 2015 (en M€)
 
 |  | 2014 | 2014 hors CICE |
 | --- | --- | --- |
@@ -159,9 +157,9 @@ Révision du montant des dépenses fiscales 2014 entre les PLF 2014 et 2015 (en 
 | Révision de l’évolution spontanée (hors CICE) | 545 | 545 |
 | Actualisation du chiffrage du CICE | -3 260 |  |
 | Total des dépenses fiscales PLF 2015 | 78 873 | 72 373 |
-<!-- /tableau -->
 
-Source : DLF 3 Ce montant est une estimation réalisée en cours d’année 2014, très proche du coût du CICE constaté en exécution (6,4 Md€).
+- **Source** : DLF 3 Ce montant est une estimation réalisée en cours d’année 2014, très proche du coût du CICE constaté en exécution (6,4 Md€).
+<!-- /tableau -->
 
 <!-- p. 9 -->
 <!-- entete-page: LES DEPENSES FISCALES 9 -->
@@ -176,10 +174,8 @@ Le montant des dépenses fiscales en 2014 a ensuite été sensiblement accru (+1
 
 Les augmentations comportaient notamment le maintien dans la LFI 2014 de la réduction d’impôt pour frais de scolarité dont le PLF proposait la suppression (0,44 Md€), une révision des taux réduits de TVA sur les travaux d’amélioration de la qualité énergétique des logements à usage d’habitation achevés depuis plus de deux ans (0,54 Md€), et dans la LFR 2013, le maintien à 7 % du taux réduit de TVA pour certains travaux (0,30 Md€). Quelques réductions ont également été décidées, concernant notamment le crédit d’impôt en faveur de l’apprentissage (-0,12 Md€) ou des taux réduits de TVA (-0,11 Md€).
 
-###### Mesures nouvelles sur les dépenses fiscales 2014 postérieures au PLF 2014 (M€)
-
 <!-- tableau id=p009-t574 pages=9 -->
-Mesures nouvelles sur les dépenses fiscales 2014 postérieures au PLF 2014 (M€)
+- **Titre** : Mesures nouvelles sur les dépenses fiscales 2014 postérieures au PLF 2014 (M€)
 
 |  | LFR 2013 | LFI 2014 | Total général |
 | --- | --- | --- | --- |
@@ -187,9 +183,9 @@ Mesures nouvelles sur les dépenses fiscales 2014 postérieures au PLF 2014 (M�
 | Créations | 0 | 980 | 980 |
 | Réductions | -12 | -253 | -265 |
 | Total général | 288 | 893 | 1181 |
-<!-- /tableau -->
 
-Source : PLF 2015
+- **Source** : PLF 2015
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
@@ -356,10 +352,8 @@ Compte tenu des révisions importantes qui sont apportées au montant des dépen
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Evaluation du montant des dépenses fiscales à méthodes constantes (méthodes de calcul du PLF 2013) – Md€
-
 <!-- tableau id=p018-t206 pages=18 -->
-Evaluation du montant des dépenses fiscales à méthodes constantes (méthodes de calcul du PLF 2013) – Md€
+- **Titre** : Evaluation du montant des dépenses fiscales à méthodes constantes (méthodes de calcul du PLF 2013) – Md€
 
 |  | 2012 | 2013 | 2014 hors CICE |
 | --- | --- | --- | --- |
@@ -370,9 +364,9 @@ Evaluation du montant des dépenses fiscales à méthodes constantes (méthodes 
 | PLF 2015 |  | 72,1 | 72,4 |
 | changements de méthode |  | 0,3 | 0,4 |
 | Evaluation PLF 2015 à méthode constante |  | 70,9 | 70,7 |
-<!-- /tableau -->
 
-Source : PLF 2013 à 2015
+- **Source** : PLF 2013 à 2015
+<!-- /tableau -->
 
 Le montant des dépenses à méthodes constantes
 
@@ -423,10 +417,8 @@ progresse de 10 % en 2014 et que sa dynamique est particulièrement soutenue. So
 
 L’article 16 de la LPFP prévoyait que les créations ou extensions de dépenses fiscales instaurées par un texte promulgué à compter du 1er janvier 2013 ne seraient applicables que pour une durée limitée. S’agissant des augmentations et créations décidées en 2014, 68 % ont été bornées dans le temps. En 2013, cette proportion avait été de 44 % sur les 64 créations ou extensions de dépenses fiscales.
 
-###### Limitation dans le temps des créations et augmentations de dépenses fiscales décidées en 2014
-
 <!-- tableau id=p021-t420 pages=21 -->
-Limitation dans le temps des créations et augmentations de dépenses fiscales décidées en 2014
+- **Titre** : Limitation dans le temps des créations et augmentations de dépenses fiscales décidées en 2014
 
 |  | Bornées dans le temps | Non bornées dans le temps | Total |
 | --- | --- | --- | --- |
@@ -434,9 +426,9 @@ Limitation dans le temps des créations et augmentations de dépenses fiscales d
 | Créations de dépenses fiscales | 8 | 2 | 10 |
 | Total | 50 | 24 | 74 |
 |  | 68% | 32 % | 100% |
-<!-- /tableau -->
 
-Source : DLF
+- **Source** : DLF
+<!-- /tableau -->
 
 #### D - L’absence d’informations définitives sur les dépenses fiscales
 
@@ -470,18 +462,16 @@ Le montant des dépenses fiscales reste en 2014 au niveau du plafond prévu par 
 
 Quant au nombre des dépenses fiscales, il n’a baissé que très légèrement entre 2012 et 2015, passant de 449 à 420 pour les dépenses fiscales considérées comme ayant un impact budgétaire. Le PLF 2015 ne prévoyait, quant à lui, aucune suppression de dépense fiscale.
 
-###### Evolution du nombre des dépenses fiscales
-
 <!-- tableau id=p023-t472 pages=23 -->
-Evolution du nombre des dépenses fiscales
+- **Titre** : Evolution du nombre des dépenses fiscales
 
 |  | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 491 | 464 | 460 | 453 |
 | Dépenses fiscales ayant un impact budgétaire | 449 | 433 | 427 | 420 |
-<!-- /tableau -->
 
-Source : PLF 2012 à 2015
+- **Source** : PLF 2012 à 2015
+<!-- /tableau -->
 
 Si les conférences fiscales, avec la production d’évaluation des dépenses fiscales et la discussion conjointe des crédits budgétaires et des dépenses fiscales constituent potentiellement un cadre favorable à une maîtrise des dépenses fiscales, force est de constater que ce processus n’a pour le moment pas porté ses fruits.
 

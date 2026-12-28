@@ -199,18 +199,16 @@ Les taux de contribution employeur (civils, militaires, allocations temporaire d
 <!-- p. 11 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 11 -->
 
-###### Tableau n° 1 : évolution du taux de contribution employeur pour les agents civils depuis 2008
-
 <!-- tableau id=p011-t233 pages=11 -->
-Tableau n° 1 : évolution du taux de contribution employeur pour les agents civils depuis 2008
+- **Titre** : Tableau n° 1 : évolution du taux de contribution employeur pour les agents civils depuis 2008
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de contribution employeur pour les agents civils | 55,71% | 58,47%* | 62,14% | 65,39% | 68,59% | 71,78%* |
 | › Évolution |  | 4,95% | 6,28% | 5,23% | 4,89% | 4,65% |
-<!-- /tableau -->
 
-Source : PAP CAS Pensions 2014 * : moyennes pondérées en raison de la réduction effectuée en décembre.
+- **Source** : PAP CAS Pensions 2014 * : moyennes pondérées en raison de la réduction effectuée en décembre.
+<!-- /tableau -->
 
 Ce taux est de 33,23 % pour les pensions des personnels ouvriers de l’État.
 
@@ -225,10 +223,8 @@ Les versements du budget général, estimées à 3 750 M€ en LFI, recouvrent d
 
 ### A - Un solde excédentaire mais inférieur à la prévision de la LFI
 
-###### Tableau n° 2 : Équilibre du CAS Pensions
-
 <!-- tableau id=p012-t284 pages=12 -->
-Tableau n° 2 : Équilibre du CAS Pensions
+- **Titre** : Tableau n° 2 : Équilibre du CAS Pensions
 
 | En M€ | + | 2013 › Recettes › LFI | 2013 › Recettes › Exécution | 2013 › Dépenses › LFI | 2013 › Dépenses › Exécution | 2013 › solde d’exécution › prévisionnel | 2013 › solde d’exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -236,9 +232,9 @@ Tableau n° 2 : Équilibre du CAS Pensions
 | P. 742 |  | 1 915,2 | 1 946,5 | 1 915,2 | 1 898,5 | 0 | 48 |
 | P. 743 |  | 2 361,4 | 2 326,3 | 2 391,4 | 2 368,4 | -30 | -42,1 |
 |  | TOTAL | 56 764,7 | 55 812,5 | 56 105,7 | 55 602,4 | 659 | 210,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’exécution 2013 s’est achevée pour la mission Pensions avec un excédent moindre que prévu de 659,0 M€ contre 210,1 M€ Ce résultat s’explique par deux séries de facteurs :
 
@@ -270,10 +266,8 @@ Pour l’ensemble des programmes de la mission, deux paramètres interviennent p
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 3 : écarts entre les principales hypothèses de budgétisation et la réalisation
-
 <!-- tableau id=p014-t203 pages=14 -->
-Tableau n° 3 : écarts entre les principales hypothèses de budgétisation et la réalisation
+- **Titre** : Tableau n° 3 : écarts entre les principales hypothèses de budgétisation et la réalisation
 
 |  | Prévision en LFI 2013 | Réalisation | Impact sur la dépense |
 | --- | --- | --- | --- |
@@ -287,9 +281,9 @@ Tableau n° 3 : écarts entre les principales hypothèses de budgétisation et l
 | Sorties pensions civiles | 49 400 | 49 100 * | 18 |
 | Sorties pensions militaires | 17 900 | 18 600 * | -1 |
 | Effectifs de pensionnés sur le programme 742 | 105 300 | 104 300 | -16 M€ |
-<!-- /tableau -->
 
-Source : SRE et DB (* Évaluations) ** dont 166 M€ sur le programme 741.
+- **Source** : SRE et DB (* Évaluations) ** dont 166 M€ sur le programme 741.
+<!-- /tableau -->
 
 a) L’impact d’une inflation moindre que prévue
 
@@ -317,10 +311,8 @@ Sans nier les difficultés de prévision des comportements, force est de constat
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Prévisions et réalisations d’entrées en paiement de pensions civiles
-
 <!-- tableau id=p016-t203 pages=16 -->
-Tableau n° 4 : Prévisions et réalisations d’entrées en paiement de pensions civiles
+- **Titre** : Tableau n° 4 : Prévisions et réalisations d’entrées en paiement de pensions civiles
 
 | Année | Prévision (LFI) | Réalisation | Écart en effectifs | Écart en % |
 | --- | --- | --- | --- | --- |
@@ -332,16 +324,14 @@ Tableau n° 4 : Prévisions et réalisations d’entrées en paiement de pension
 | 2011* | 69 215 | 74 655 | 5 440 | \+ 8 % |
 | 2012 | 55 900 | 49 265 | -6 635 | -12% |
 | 2013 | 61 800 | 55 900 | - 5 900 | -10% |
-<!-- /tableau -->
 
-Source : Cour des comptes. * Première année de mise en œuvre  de la réforme de 2010.
+- **Source** : Cour des comptes. * Première année de mise en œuvre de la réforme de 2010.
+<!-- /tableau -->
 
 Les prévisions d’entrée en paiement des pensions militaires révèlent des écarts encore plus importants avec leur réalisation, avec une surestimation de 14% en 2013.
 
-###### Tableau n° 5 : Entrées en paiement de pensions militaires de droit direct
-
 <!-- tableau id=p016-t453 pages=16 -->
-Tableau n° 5 : Entrées en paiement de pensions militaires de droit direct
+- **Titre** : Tableau n° 5 : Entrées en paiement de pensions militaires de droit direct
 
 | Année | Prévision (LFI) | Réalisation | Écart en effectifs | Écart en % |
 | --- | --- | --- | --- | --- |
@@ -385,18 +375,16 @@ Ces difficultés liées à l’estimation des assiettes sont encore plus fortes 
 
 Les assiettes des contributions assises sur les traitements des personnels civils ont été inférieures aux prévisions de 437 M€ soit une baisse de 1,2 %. Cette érosion est plus forte que celle déjà observée en 2011 et en 2012 alors comprise entre 100 et 200 M€.
 
-###### Tableau n° 6 : Comparaison entre la prévision et l’exécution des assiettes ministérielles de cotisations au CAS Pensions en 2013
-
 <!-- tableau id=p018-t439 pages=18 -->
-Tableau n° 6 : Comparaison entre la prévision et l’exécution des assiettes ministérielles de cotisations au CAS Pensions en 2013
+- **Titre** : Tableau n° 6 : Comparaison entre la prévision et l’exécution des assiettes ministérielles de cotisations au CAS Pensions en 2013
 
 | en M€ | LFI 2013 | Exécution 2013 | Écart | Écart en % |
 | --- | --- | --- | --- | --- |
 | assiettes « civiles » | 39 146 | 38 709 | -437 | -1,2% |
 | assiettes « militaires » | 7 494 | 7 461 | -33 | -0,4% |
-<!-- /tableau -->
 
-Source : ministère du budget
+- **Source** : ministère du budget
+<!-- /tableau -->
 
 Par contre, les assiettes de contribution des employeurs de fonctionnaires détachés (établissements publics, collectivités territoriales …) se sont avérées supérieures à la prévision (7 719 M€ contre 7 564 M€ prévus).
 
@@ -435,10 +423,8 @@ Aucun autre mouvement législatif ou réglementaire n’est à signaler, hormis 
 <!-- p. 21 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 21 -->
 
-###### Tableau n° 7 : Mouvements de crédits sur le CAS Pensions16
-
 <!-- tableau id=p021-t191 pages=21 -->
-Tableau n° 7 : Mouvements de crédits sur le CAS Pensions16
+- **Titre** : Tableau n° 7 : Mouvements de crédits sur le CAS Pensions16
 
 | AE = CP | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- |
@@ -456,9 +442,9 @@ Tableau n° 7 : Mouvements de crédits sur le CAS Pensions16
 | Fonds de concours et att. Produits | - | - | - | - |
 | Total des crédits disponibles | 52 079,5 | 1 907,4 | 2 382,7 | 56 369,6 |
 | Crédits consommés | 51 335,5 | 1 898,5 | 2 368,4 | 55 602,4 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ##### 2 - Une réduction du taux de contribution de 30 points en décembre 2013
 
@@ -564,10 +550,8 @@ Avec 51 335 M€ en dépenses et 51 540 M€ en recettes, ce programme présente
 
 Les dépenses de pensions, inférieures de 506 M€ aux crédits de la LFI, soit de 1 %, ont conduit à un écart de 464 M€ en exécution sur le programme. Cette situation concerne aussi bien les dépenses de pensions civiles (- 365 M€) que celles de militaires (- 140 M€).
 
-###### Tableau n° 8 : Les dépenses du programme 741
-
 <!-- tableau id=p025-t330 pages=25 -->
-Tableau n° 8 : Les dépenses du programme 741
+- **Titre** : Tableau n° 8 : Les dépenses du programme 741
 
 | Dépenses P.741 (en M€) | Exécution 2012 | LFI 2013 | Exécution 2013 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -583,9 +567,9 @@ Tableau n° 8 : Les dépenses du programme 741
 | Dont autres dépenses | 0 | 0 | 0,1 | 0,1 |
 | Action n°3 (charges liées aux ATI) | 143 | 144 | 143 | -1 |
 | Total programme 741 | 50 115 | 51 799 | 51 335 | -464 |
-<!-- /tableau -->
 
-Source : SRE et DB
+- **Source** : SRE et DB
+<!-- /tableau -->
 
 En 2012, l’écart sur les dépenses des pensions militaires était déjà de – 135 M€, alors qu’il n’était que de – 94 M€ pour les pensions civiles, avec des hypothèses démographiques qui s’étaient révélées encore plus éloignées de la réalité qu’en 2013.
 
@@ -609,10 +593,8 @@ Les autres écarts relevés (compensation entre régimes, affiliations rétroact
 
 Les recettes du programme 741 se sont avérées inférieures à l’évaluation de la LFI de – 948 M€, soit - 1,8 %. Elles représentent également un montant inférieur à celui de l’exécution de 2012.
 
-###### Tableau n° 9 : Les recettes du programme 741
-
 <!-- tableau id=p027-t271 pages=27 -->
-Tableau n° 9 : Les recettes du programme 741
+- **Titre** : Tableau n° 9 : Les recettes du programme 741
 
 | en M€ | Exec 2012 | LFI 2013 | Exec 2013 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -639,9 +621,9 @@ Tableau n° 9 : Les recettes du programme 741
 | CNRACL | 543 | 505 | 534 | 29 |
 | Autres | 349 | 0 | 6 | 6 |
 | Total recettes P.741 | 49 861 | 52 488 | 51 540 | -948 |
-<!-- /tableau -->
 
-Source : SRE et DB
+- **Source** : SRE et DB
+<!-- /tableau -->
 
 Cet écart à l’évaluation des recettes associées à la LFI s’explique par la réduction du taux de contribution de 30 points, soit une baisse de 968 M€, et par le mouvement d’érosion des assiettes des ministères employeurs de personnels civils, estimé par le ministère du budget à une baisse de 286 M€.
 
@@ -669,10 +651,8 @@ Les dépenses du programme ont été inférieures de près de 17 M€ par rappor
 <!-- p. 29 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 29 -->
 
-###### Tableau n° 10 : Les dépenses du programme 742
-
 <!-- tableau id=p029-t191 pages=29 -->
-Tableau n° 10 : Les dépenses du programme 742
+- **Titre** : Tableau n° 10 : Les dépenses du programme 742
 
 | En M€ | Exécution 2012 | LFI 2013 | Exécution 2013 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -681,9 +661,9 @@ Tableau n° 10 : Les dépenses du programme 742
 | Action n°4 Gestion du régime | 8,2 | 8,1 | 8,2 | 0,1 |
 | Action n° 5 RATOCEM | 59,7 | 61,0 | 56,4 | -4,6 |
 | Total dépenses programme 742 | 1 878,2 | 1 915,2 | 1 898,5 | -16,7 |
-<!-- /tableau -->
 
-Source : DB et SRE
+- **Source** : DB et SRE
+<!-- /tableau -->
 
 Certaines des raisons expliquant ces moindres dépenses ont déjà été évoquées :
 
@@ -706,10 +686,8 @@ Le principal facteur expliquant que les recettes ont été supérieures la LFI  
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Les recettes du programme 742
-
 <!-- tableau id=p030-t221 pages=30 -->
-Tableau n° 11 : Les recettes du programme 742
+- **Titre** : Tableau n° 11 : Les recettes du programme 742
 
 | En M€ | Exécution 2012 | LFI 2013 | Exécution 2013 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -719,9 +697,9 @@ Tableau n° 11 : Les recettes du programme 742
 | Recettes diverses | 4,8 | 4,3 | 3,1 | -1,1 |
 | Autres financement : FSV, FSI et cotisations rétroactives | 0,3 | 2,2 | 0,3 | -1,9 |
 | Total Recettes Programme 742 | 1 896,2 | 1 915,2 | 1 946,5 | 31,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 ### C - Le programme 743 : un déficit plus lourd que prévu en LFI
 
@@ -738,10 +716,8 @@ Ces dépenses d’intervention concernent principalement les versements effectu�
 
 logement, Régimes sociaux et de retraite…), qui alimentent en recettes le programme 743, sous la forme de subventions.
 
-###### Tableau n° 12 : Dépenses du programme 743
-
 <!-- tableau id=p031-t221 pages=31 -->
-Tableau n° 12 : Dépenses du programme 743
+- **Titre** : Tableau n° 12 : Dépenses du programme 743
 
 | En M€ | Exec 2012 | LFI 2013 | Exec 2013 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -753,9 +729,9 @@ Tableau n° 12 : Dépenses du programme 743
 | action n°6 pensions des sapeurs pompiers volontaires et anciens agents de la défense passive victimes d’accident | 12,7 | 12,9 | 12,7 | -0,1 |
 | action n°7 pensions de l’ORTF | 0,5 | 0,5 | 0,4 | -0,1 |
 | Total programme 743 | 2 437,6 | 2 391,4 | 2 368,4 | -23,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les dépenses de ce programme continuent à diminuer, affichant une baisse de 0,5 Md€ entre 2007 et 2013 due principalement à la déflation naturelle du nombre des bénéficiaires.
 
@@ -783,10 +759,8 @@ Ces recettes sont chaque année ajustées pour s’adapter à l’évolution des
 <!-- p. 33 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 33 -->
 
-###### Tableau n° 13 : Recettes du programme 743
-
 <!-- tableau id=p033-t191 pages=33 -->
-Tableau n° 13 : Recettes du programme 743
+- **Titre** : Tableau n° 13 : Recettes du programme 743
 
 | En M€ | Exécution 2012 | LFI 2013 | Exécution 2013 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -805,9 +779,9 @@ Tableau n° 13 : Recettes du programme 743
 | Financement pensions sapeurs pompiers et agents défenses passives : budget | 13,5 | 12,9 | 13,6 | 0,7 |
 | Financement pensions ORTF | 0,5 | 0,5 | 0,4 | -0,1 |
 | Total Recettes P.743 | 2 439,2 | 2 361,4 | 2 326,3 | -35,2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 -du point de vue de la régularité budgétaire, rien n’oblige le ministère du budget à une exécution en équilibre de la mission Pensions – a fortiori de l’un de ses programmes – sous réserve toutefois que le solde cumulé du compte spécial reste créditeur tout au long de l’année conformément à l’article 21-II de la LOLF ;
 
@@ -880,10 +854,8 @@ Selon les données de la DGFiP, l’ensemble de ces mesures devrait se traduire 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Les effets de la réforme de 2010*
-
 <!-- tableau id=p038-t191 pages=38 -->
-Tableau n° 14 : Les effets de la réforme de 2010*
+- **Titre** : Tableau n° 14 : Les effets de la réforme de 2010*
 
 | Impact de la réforme de 2010 * en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Projections actualisées › 2013 | Projections actualisées › 2014 | Projections actualisées › 2015 | Projections actualisées › 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -893,9 +865,9 @@ Tableau n° 14 : Les effets de la réforme de 2010*
 | › Mesures de convergence public / privé | 0,17 | 0,24 | 0,18 | 0,12 | 0,04 | -0,05 |
 | Impacts en recette | 0,16 | 0,32 | 0,48 | 0,65 | 0,81 | 0,97 |
 | › Alignement taux de cotisation | 0,16 | 0,32 | 0,48 | 0,65 | 0,81 | 0,97 |
-<!-- /tableau -->
 
-Source : FPE : DGFIP – Service des retraites de l’État. * Hors effet de l’extension du dispositif de « retraite anticipée pour carrière longue » prévue par le décret n° 2012-847 du 2 juillet 2012
+- **Source** : FPE : DGFIP – Service des retraites de l’État. * Hors effet de l’extension du dispositif de « retraite anticipée pour carrière longue » prévue par le décret n° 2012-847 du 2 juillet 2012
+<!-- /tableau -->
 
 A l’instar de l’exercice 2011, le rendement de la réforme a été diminué en 2012 (0,40 Md€ de gain, contre 0,42 Md€ initialement prévus) en raison de l’impact transitoire de l’aménagement de l’extinction du dispositif de départ anticipé des parents de trois enfants ayant effectué 15 années de service. Le coût de la phase transitoire de cette mesure ira toutefois en s’estompant jusqu’en 2015. Les chiffrages n’intègrent pas non plus l’impact de l’extension du dispositif de « retraite anticipée pour carrière longue ».
 

@@ -1751,10 +1751,8 @@ a) Ressources humaines
 
 ###### Les experts
 
-###### Répartition des experts par département
-
 <!-- tableau id=p094-t236 pages=94 -->
-Répartition des experts par département
+- **Titre** : Répartition des experts par département
 
 | DEPARTEMENT | Vague A 2019/2020 | Vague B 2021 |
 | --- | --- | --- |
@@ -1776,10 +1774,8 @@ Pour le recrutement des experts de la vague C, le Hcéres a profondément modifi
 
 ###### Les conseillers scientifiques
 
-###### Répartition des conseillers scientifiques par département (PP)
-
 <!-- tableau id=p094-t579 pages=94 -->
-Répartition des conseillers scientifiques par département (PP)
+- **Titre** : Répartition des conseillers scientifiques par département (PP)
 
 | DEPARTEMENT | Vague A 2019/2020 | Vague B 2021 |
 | --- | --- | --- |
@@ -1923,17 +1919,15 @@ Sources : GECIR juillet 2022, MESRI-DGRI-SITTAR et Enquêtes RD, MESRI-DGRI/DGES
 
 Selon les données de l’OCDE16 de 2019, la France (27 %) se situe parmi les huit pays ayant un niveau de soutien public compris entre 20 % et 30 % de la DIRDE. Son niveau est au-dessus de celui de l’Italie (22 %) mais inférieur à ceux du Portugal (33 %) et du Royaume-Uni (36 %). Parmi les pays ayant un plus faible taux de financement public des dépenses de R&D des entreprises, on retrouve les États-Unis (10 %), la Corée (8 %), le Japon (5 %) et l’Allemagne (3 %). Dans le cas de ces deux derniers pays, le faible taux de financement public s’allie à une intensité en R&D privée élevée du fait de la structure sectorielle de ces économies, où les secteurs comme l’automobile et l’électronique représentent une forte part de la R&D privée. En juin 202017, environ 27 400 entreprises ont envoyé une déclaration au titre de l’année 2020 (données provisoires) ce qui correspond à près de 22 000 entreprises bénéficiaires. Le nombre de bénéficiaires est inférieur au nombre de déclarants car c’est la tête des groupes fiscalement intégrés qui bénéficie du CIR de ses filiales. Au titre de l’année 2020, le « CIR recherche » s’élève à 6,5 Md€, le « CII – Crédit impôt innovation » à 302 M€ et le « CIC – Crédit impôt collection » à 31 M€ (tableau 1).
 
-###### Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et créances afférentes selon le type de dépenses déclarées en 2020
-
 <!-- tableau id=p098-t572 pages=98 -->
-Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et créances afférentes selon le type de dépenses déclarées en 2020
+- **Titre** : Tableau 1. Entreprises déclarantes et bénéficiaires du CIR, dépenses et créances afférentes selon le type de dépenses déclarées en 2020
 
 | Type de dépenses déclarées | Dépenses Nombre de déclarées % des déclarants (en M€) dépenses | Nombre de Créance % de bénéficiaires (en M€) créance |
 | --- | --- | --- |
 | Recherche Innovation Collection | 18 634 22 741 93,3 9 317 1 499 6,2 851 146 0,6 | 15 823 6 507 95,1 9 058 302 4,4 834 31 0,5 |
 | › Ensemble | 27 443(a) 24 386 100 | 21 918(a) 6 839 100 |
 
-Source : MESR-DGRI-Sittar, GECIR juin 2022 (données provisoires). (a) hors doubles comptes pour le nombre de déclarants et de bénéficiaires : le total est obtenu par la somme des lignes "Recherche", "Innovation uniquement", "Collection uniquement", à laquelle sont ajoutés le nombre d'entreprises ne déclarant que des dépenses d'innovation et de collection et le nombre d'entreprises qui ne déclarent pas de dépenses.
+- **Source** : MESR-DGRI-Sittar, GECIR juin 2022 (données provisoires). (a) hors doubles comptes pour le nombre de déclarants et de bénéficiaires : le total est obtenu par la somme des lignes "Recherche", "Innovation uniquement", "Collection uniquement", à laquelle sont ajoutés le nombre d'entreprises ne déclarant que des dépenses d'innovation et de collection et le nombre d'entreprises qui ne déclarent pas de dépenses.
 <!-- /tableau -->
 
 [^16]: 16 OECD, R&D Direct government funding of BERD, https://stats.oecd.org/ Science and Technology Indicators, juillet 2022. 17 Les entreprises ayant 4 années pour déposer leur demande de CIR, le MESR publie au cours de l’année civile 2022 des données CIR 2020 provisoires. Au cours de l’année 2023, les données CIR 2020 publiées seront plus complètes, elles deviendront semi-définitives. Enfin, ce sera au cours de l’année 2024 que le MESR publiera les données CIR 2020 définitives.
@@ -1949,10 +1943,8 @@ En 2020, les dépenses relatives aux activités de recherche représentent 93,3 
 
 Le CIR est une mesure très accessible aux petites et moyennes entreprises puisque toute entreprise, quels que soient sa taille et son secteur d’activité, peut en bénéficier sur simple déclaration fiscale à la condition que les dépenses déclarées soient éligibles21. Tableau 2a. Distribution par taille des bénéficiaires, des dépenses et de la créance afférentes, du CIR au titre de la
 
-###### recherche en 2020
-
 <!-- tableau id=p099-t463 pages=99 -->
-recherche en 2020
+- **Titre** : recherche en 2020
 
 | CIR RECHERCHE | Entreprise bénéficiaire du CIR recherche | Dépense de recherche déclarée | Créance recherche | Cérance moyenne (k€) | Taux moyen de CIR recherche (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -1963,13 +1955,11 @@ recherche en 2020
 | ETI | 2 160 14% | 5 736 25% | 1 722 26% | 797 | 30 |
 | GE | 534 3% | 10 709 47% | 2 892 44% | 5 416 | 27 |
 | Total | 15 823 100% | 22 741 100% | 6 507 100% | 411 | 29 |
+
+- **Source** : MESR-DGRI-Sittar, Gecir juin 2022 - données 2020 provisoires et Insee, répertoire Sirene pour la tranche d’effectif et la catégorie.
+- **Lecture** : seules les dépenses de recherche et la créance afférente pour 2020 sont représentées ici. En cas d'intégration fiscale, la taille de l'entreprise bénéficiaire est celle obtenue en sommant les effectifs salariés de chaque entreprise déclarante du groupe fiscal.
+- **Champ** : France entière, ensemble des entreprises bénéficiaires du CIR au titre des dépenses de recherche.
 <!-- /tableau -->
-
-Source : MESR-DGRI-Sittar,  Gecir juin 2022 - données 2020 provisoires et Insee, répertoire Sirene pour la tranche d’effectif et la catégorie.
-
-Note de lecture : seules les dépenses de recherche et la créance afférente pour 2020 sont représentées ici. En cas d'intégration fiscale, la taille de l'entreprise bénéficiaire est celle obtenue en sommant les effectifs salariés de chaque entreprise déclarante du groupe fiscal.
-
-Champ : France entière, ensemble des entreprises bénéficiaires du CIR au titre des dépenses de recherche.
 
 Les entreprises de moins de 250 salariés bénéficiant du CIR recherche représentent 89 % des 15 823 bénéficiaires (tableau 2a). Elles apportent 32 % des dépenses de recherche déclarées et reçoivent 34 % de la créance recherche. À l’inverse, les grands groupes bénéficiaires de 5 000 salariés et plus, relativement peu nombreux, concentrent 39 % des dépenses de recherche éligibles alors qu’elles reçoivent 36 % de la créance recherche. 18 Sur la logique des politiques de soutien aux activités de R&D, voir Développement et impact du CIR : 1983-2011 (http://cache.media.enseignementsup-recherche.gouv.fr/file/Rapports/85/7/1._Synthese_CIR_Publication_334857.pdf). 19 60 % dans les départements d’Outre-mer, 35 % pour les moyennes entreprises de Corse et 40 % pour les petites entreprises de Corse. 20 Sans doublon avec les dépenses déclarées au CIR. 21 Plus de 90 % de l’assiette des dépenses déclarées concernent des dépenses de R&D au sens du Manuel de Frascati (OCDE, 2015).
 
@@ -1978,19 +1968,17 @@ Les entreprises de moins de 250 salariés bénéficiant du CIR recherche représ
 
 Du fait du taux réduit au-delà de 100 M€ de dépenses de recherche éligibles, 5 % au lieu de 30 %, le taux moyen de CIR recherche observé (ratio dépenses déclarées / créance) se situe à 30 % pour toutes les tailles d’entreprises bénéficiaires, sauf pour celles ayant au moins 5 000 salariés pour lesquelles ce ratio est de 26 %. Sur toutes les tranches d’effectifs, la créance moyenne, croît avec la taille de l’entreprise : de 411 k€ pour l’ensemble des bénéficiaires, elle est de 158 k€ pour les moins de 250 salariés et supérieure à 10 M€ pour les entreprises bénéficiaires de 5 000 salariés et plus. La classification des bénéficiaires du CIR recherche selon leur catégorie d’entreprise donne une vision plus conforme des groupes économiques en France qu’une répartition par taille. En effet, certaines entreprises de moins de 5000 salariés peuvent être classées parmi les grandes entreprises (GE)22. Les PME et ETI, qui représentent respectivement 83 % et 14 % des entreprises bénéficiaires du CIR recherche, apportent chacune une part proche du quart des dépenses de recherche déclarées et bénéficient d’une part légèrement plus élevée (respectivement 29 % et 26 %) de la créance recherche. En revanche, les grandes entreprises représentent 3 % des entreprises bénéficiaires mais contribuent à hauteur de 47 % des dépenses de recherche. Elles bénéficient de 44 % de la « créance recherche » du fait du taux réduit au-delà de 100 M€ de dépenses, 5 % au lieu de 30 %, entraînant un taux moyen de CIR recherche observé égal à 27 %. Le CII ne concerne que les PME au sens communautaire et bénéficie à plus de 9 000 entreprises en 2020 (tableau 2b, données provisoires), pour une dépense moyenne d’innovation déclarée de 165 k€. Depuis sa création en 2013, le CII continue à séduire les PME : le nombre de déclarants a plus que doublé entre 2013 (4 100) et 2020 (9 058). La créance, elle, progresse d’environ 15 % en moyenne annuelle de 2017 à 2019, pour atteindre 298 M€ en 2019. La stagnation observée entre 2019 et 2020 est le fait de la baisse du taux forfaitaire des frais de fonctionnement (de 50 % à 43 % des frais de personnel).
 
-###### Tableau 2b. Distribution par taille des bénéficiaires au titre de dépenses d’innovation en 2020
-
 <!-- tableau id=p100-t414 pages=100 -->
-Tableau 2b. Distribution par taille des bénéficiaires au titre de dépenses d’innovation en 2020
+- **Titre** : Tableau 2b. Distribution par taille des bénéficiaires au titre de dépenses d’innovation en 2020
 
 | Effectif salarié de l'entreprise bénéficiaire | Nombre Dépenses Créance d'entreprises % des déclarées % des Créance % de moyenne par Taux moyen bénéficaires entreprises (en M€) dépenses (en M€) créance bénéficiaire CII CII CII CII (en K€) |
 | --- | --- |
 | 0 à 9 salariés 10 à 49 salariés 50 à 99 salariés 100 à 249 salariés | 4 687 52% 563 38% 114 38% 24,3 20% 3 375 37% 697 47% 140 47% 41,5 20% 608 7% 144 10% 29 10% 47,4 20% 388 4% 94 6% 19 6% 48,5 20% |
 | › Total général | 9 058 100% 1 499 100% 302 100% 33,3 20% |
 | › Source : MESR-DGRI-Sittar | , GECIR juin 2022 (données provisoires) et Insee, répertoire Sirene. |
-<!-- /tableau -->
 
-Champs : Dépenses d'innovation (lignes 70 à 82 de la déclaration 2069A au titre des dépenses de l'année 2020).
+- **Champ** : Dépenses d'innovation (lignes 70 à 82 de la déclaration 2069A au titre des dépenses de l'année 2020).
+<!-- /tableau -->
 
 Une grande partie des PME bénéficiaires du CII, 89 %, ont moins de cinquante salariés et apportent 84 % des dépenses et bénéficient dans la même proportion de la créance. La créance moyenne du CII, de 33 k€ pour l’ensemble des bénéficiaires, est supérieure à 45 000 € pour les entreprises de plus de 50 salariés. En 2020, 11 % des entreprises déclarant des dépenses d’innovation sont plafonnées à 400 k€. Ce plafonnement est l’une des raisons expliquant la plus faible disparité du CII par taille de bénéficiaire, par rapport au CIR recherche. Parmi les 9 300 PME déclarant des dépenses d’innovation, près de 3 900 déclarent également des dépenses de recherche, soit 42 %. Ces dernières, observées parmi les 13 500 PME déclarant des dépenses de recherche, montrent que près de trois PME sur 10, sont engagées dans le processus de recherche en déclarant la même année une innovation de produit (CII).
 
@@ -2064,10 +2052,8 @@ Les données CIR, issues des liasses fiscales, sont localisées au siège de la 
 <!-- p. 102 -->
 <!-- entete-page: 102 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS PLF 2023 -->
 
-###### Tableau 3. Distribution régionale du CIR recherche et du CII, en 2020
-
 <!-- tableau id=p102-t120 pages=102 -->
-Tableau 3. Distribution régionale du CIR recherche et du CII, en 2020
+- **Titre** : Tableau 3. Distribution régionale du CIR recherche et du CII, en 2020
 
 |  | CIR recherche ---répartitions %--- | CI innovation (CII) ---répartitions %--- |
 | --- | --- | --- |
@@ -2083,9 +2069,9 @@ Tableau 3. Distribution régionale du CIR recherche et du CII, en 2020
 | ››› LA RÉUNION ANTILLES-GUYANE | 0,5 0,1 0,1 49 0,2 0,0 0,0 50 | 0,5 0,3 0,6 39 0,2 0,1 0,3 36 |
 | ››› CORSE | 0,2 0,0 0,0 30 | 0,2 0,2 0,4 37 |
 | › Total général | 100 100 100 29 | 100 100 100 20 |
-<!-- /tableau -->
 
-Source : MESR-DGRI-Sittar, GECIR juin 2022 (données provisoires) et Insee, répertoire Sirene.
+- **Source** : MESR-DGRI-Sittar, GECIR juin 2022 (données provisoires) et Insee, répertoire Sirene.
+<!-- /tableau -->
 
 #### 3.2. Le transfert technologique
 
@@ -2157,7 +2143,7 @@ L’évaluation en 2020, des expérimentations « Normandie valorisation » et �
 <!-- entete-page: PLF 2023 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS 107 -->
 
 <!-- tableau id=p107-t119 pages=107 -->
-Dans ces conditions, l’État a autorisé le financement des SATT de ce groupe comme suit :
+- **Titre** : Dans ces conditions, l’État a autorisé le financement des SATT de ce groupe comme suit :
 
 | SATT Groupe 1 | Financement accordé pour la période 2022-2024 (M€) |
 | --- | --- |
@@ -2244,19 +2230,17 @@ Le financement des incubateurs de la recherche publique, principalement apporté
 
 Le statut de « jeune entreprise innovante » (JEI), mis en place par la loi de finances pour 2004, a vocation à apporter un soutien significatif à des jeunes entreprises très actives en R&D, pour leur permettre de passer le cap difficile des premières années de leur développement. Le bénéfice de ce statut est réservé aux PME. de moins de huit ans en ce qui concerne la partie exonération sociale et de moins de onze ans pour la partie exonération fiscale 24, indépendantes et nouvelles qui réalisent des dépenses de R&D représentant au moins 15 % des charges fiscalement déductibles. Le statut de JEI ouvre droit à des exonérations sociales pour certains salariés affectés, à titre principal, à des opérations de recherche ou des travaux d’innovation (chercheurs, techniciens, gestionnaires de projet de R&D, juristes chargés de la protection industrielle et des accords de technologie liés au projet, personnels chargés de tests pré-concurrentiels) et les mandataires sociaux relevant du régime général de sécurité sociale. Entre le 1er janvier 2011 et le 31 décembre 2013, ces avantages ont fait l’objet de deux plafonnements et d’une sortie dégressive. À partir du 1 er janvier 2014, les exonérations de cotisation sociale sont de nouveau à taux plein, avec deux plafonnements, par salarié et par établissement. Le tableau suivant présente le nombre d’établissements et les exonérations de charges sociales depuis 2004, date de mise en œuvre de la mesure. Depuis sa création, le dispositif attire un nombre croissant de jeunes entreprises : le nombre d’établissements ne cesse d’augmenter pour atteindre plus de 4 500 en 2021. Le montant des cotisations exonérées s’élève à 243 M€ en 2021, soit 12 % de hausse en une année.
 
-###### Jeunes entreprises innovantes (JEI) : bilan 2004 - 2021
-
 <!-- tableau id=p110-t612 pages=110 -->
-Jeunes entreprises innovantes (JEI) : bilan 2004 - 2021
+- **Titre** : Jeunes entreprises innovantes (JEI) : bilan 2004 - 2021
 
 | Statut de JEI | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'établissements | 1 427 | 1 808 | 1 952 | 2 183 | 2 283 | 2 122 | 2 407 | 3 195 | 3 250 | 3 402 | 3 616 | 3 663 | 3 818 | 4 241 | 4 269 | 4 312 | 4 489 | 4 544 |
 | Cotisations exonérées (en M€) | 67,7 | 84,1 | 99,2 | 114,4 | 118 | 131,3 | 143,1 | 92,8 | 108 | 110,8 | 146,8 | 158 | 171 | 193 | 203 | 209 | 218 | 243 |
 | Effectifs exonérés (fin d'année) | 5 909 | 8 218 | 9 640 | 11 029 | 11 573 | 10 816 | 12 032 | 12 057 | 12 663 | 13 000 | 13 855 | 14 225 | ND | ND | ND | ND | ND | ND |
-<!-- /tableau -->
 
-Source : ACOSS juillet 2022, ND : non disponible. Les données 2021 sont provisoires.
+- **Source** : ACOSS juillet 2022, ND : non disponible. Les données 2021 sont provisoires.
+<!-- /tableau -->
 
 Le statut de JEI ouvre également droit à des exonérations fiscales (exonération totale d’impôt sur les bénéfices la première année bénéficiaire, suivie d’une exonération partielle de 50 % la seconde année, exonération de la cotisation foncière des entreprises - contribution économique territoriale - et de la taxe foncière sur les propriétés bâties pendant sept ans sur délibération des collectivités territoriales). Les aides fiscales accordées aux entreprises placées sous le régime de JEI ne peuvent excéder le plafond des aides de minimis fixé par la Commission européenne, soit un montant de 200 000 € par période de trente-six mois pour chaque entreprise. La dépense fiscale relative aux jeunes entreprises innovantes (JEI + JEU) est estimée à 12 M€ en 2020, en faveur de 540 bénéficiaires (Source : Voie et Moyens Tome 2 - 2022).
 
@@ -2268,15 +2252,15 @@ Le statut de JEI ouvre également droit à des exonérations fiscales (exonérat
 ###### Dépenses fiscales relatives aux exonérations totale ou partielle des bénéfices réalisés par les JEI (existantes au 01/01/2004 ou créées entre le 01/01/2004 et le 31/12/2022) et les JEU
 
 <!-- tableau id=p111-t274 pages=111 -->
-prév. prév.
+- **Titre** : prév. prév.
 
 | Année | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant (M€) |  | 5 | 15 | 8 | 15 | 18 | 16 | 18 | 20 | 13 | 10 | 11 | 9 | 11 | 13 | 11 | 12 | 10 | 11 |
 | Nb de bénéficiaires |  |  |  | 470 | 570 | 600 | 500 | 600 | 620 | 550 | 450 | 500 | 460 | 410 | 420 | 410 | 540 |  |  |
-<!-- /tableau -->
 
-Source : ÉVALUATIONS DES VOIES ET MOYENS (Tome II Dépenses fiscales).
+- **Source** : ÉVALUATIONS DES VOIES ET MOYENS (Tome II Dépenses fiscales).
+<!-- /tableau -->
 
 Le dispositif s’applique aux entreprises créées jusqu’au 31 décembre 2022.
 
@@ -2286,19 +2270,17 @@ Le statut de JEU a vocation à encourager la création d’entreprises par les p
 
 -être dirigée ou détenue directement à hauteur de 10 % au moins par des étudiants ou anciens étudiants ou des personnes affectées à des activités d’enseignement ou de recherche ; - avoir pour activité principale la valorisation de travaux de recherche auxquels ses dirigeants ou ses associés ont participé au sein d’un établissement d’enseignement supérieur. Le tableau ci-dessous présente le nombre d’établissements, les effectifs concernés et les exonérations de charges sociales depuis 2009, date de mise en œuvre effective de la mesure. Le dispositif JEU a mis quelques années pour monter en charge. Il a atteint un niveau particulièrement élevé en 2012 et 2013, avec une centaine d’établissements et des cotisations exonérées de 1,9 M€ en 2013. Depuis 2014 et jusqu’en 2020, le dispositif s’est stabilisé autour d’une cinquantaine d’établissements. En 2021, le montant des cotisations exonérées atteint son niveau le plus élevé (2,5 M€), le nombre d’établissements augmente à nouveau 66 établissements), sans atteindre toutefois le niveau de 2013.
 
-###### Jeunes entreprises universitaires (JEU) : bilan 2009 – 2022
-
 <!-- tableau id=p111-t665 pages=111 -->
-Jeunes entreprises universitaires (JEU) : bilan 2009 – 2022
+- **Titre** : Jeunes entreprises universitaires (JEU) : bilan 2009 – 2022
 
 | Statut de JEU | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'établissements | 4 | 5 | 49 | 84 | 104 | 51 | 55 | 53 | 35 | 58 | 60 | 56 | 66 |
 | Cotisations exonérées (en k€) | 24 | 61 | 767 | 1 791 | 1 905 | 1 217 | 1 123 | 914 | 940 | 1 368 | 2 006 | 2 205 | 2 455 |
 | Effectifs exonérés (fin d'année) | 34 | 16 | 128 | 199 | 294 | 126 | 122 | ND | ND | ND | ND | ND | ND |
-<!-- /tableau -->
 
-Source : ACOSS juillet 2022, ND : non disponible. Les données 2021 sont provisoires.
+- **Source** : ACOSS juillet 2022, ND : non disponible. Les données 2021 sont provisoires.
+<!-- /tableau -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS PLF 2023 -->
@@ -2444,7 +2426,7 @@ Le MESR avait défini pour le volet enseignement supérieur du CPER 2015-2020, e
 <!-- entete-page: 120 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS PLF 2023 -->
 
 <!-- tableau id=p120-t128 pages=120 -->
-Le tableau ci-dessous retrace les autorisations d’engagement mises en place depuis 2015 :
+- **Titre** : Le tableau ci-dessous retrace les autorisations d’engagement mises en place depuis 2015 :
 
 | En millions d’euros | CPER 2015-2020 | AE 2015 | AE 2016 | AE 2017 | AE 2018 | AE 2019 | AE 2020 | Taux de réalisation fin 2020 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2538,10 +2520,8 @@ Les investissements réalisés par l’État, les régions, les autres collectiv
 <!-- p. 127 -->
 <!-- entete-page: PLF 2023 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS 127 -->
 
-###### Engagements des crédits CPER 2015-2020
-
 <!-- tableau id=p127-t121 pages=127 -->
-Engagements des crédits CPER 2015-2020
+- **Titre** : Engagements des crédits CPER 2015-2020
 
 | En millions d’euros | CPER 2015-2020* | AE 2015 | AE 2016 | AE 2017 | AE 2018 | AE 2019 (hors contrats de convergence et de transformation Outre-mer) | AE 2020 (hors contrats de convergence et de transformation Outre-mer) | Taux d’avancement en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2549,7 +2529,7 @@ Engagements des crédits CPER 2015-2020
 | › Recherche | 173,2 | 17,5 | 31,7 | 38,7 | 32,1 | 33,0 | 33,4 | 107,6 % |
 | › Innovation | 32,6 | 5,0 | 9,3 | 5,6 | 6,2 | 5,7 | 5,3 | 115,3 % |
 
-* À compter du 1er janvier 2019, les CPER des régions Guadeloupe, Guyane, La Réunion, Mayotte et Martinique ont été intégrés dans les contrats de convergence et de transformation (CCT) 2019-2022. Notification depuis 2019 au titre des CCT
+- **Note** : * À compter du 1er janvier 2019, les CPER des régions Guadeloupe, Guyane, La Réunion, Mayotte et Martinique ont été intégrés dans les contrats de convergence et de transformation (CCT) 2019-2022. Notification depuis 2019 au titre des CCT
 <!-- /tableau -->
 
 <!-- tableau id=p127-t345 pages=127 -->
@@ -3759,7 +3739,7 @@ Le dispositif d’aides sociales est destiné à permettre aux étudiants d’en
 Les bourses sur critères sociaux sont l’élément central du dispositif. Elles sont attribuées en fonction des ressources et des charges des parents (ou du tuteur légal), appréciées par rapport à un barème national, et sont réparties en échelons. Les critères d’attribution de « points de charge » sont l’éloignement entre le domicile et le lieu d’études et le nombre d’enfants à charge du foyer fiscal de référence. À la rentrée 2022, les montants annuels des bourses sur critères sociaux augmentent de 4 %, afin de soutenir le pouvoir d’achat des étudiants boursiers. Chaque étudiant verra donc sa bourse augmenter, selon son échelon, d’un montant compris entre 42 € pour l’échelon 0 bis et 229 € pour l’échelon 7. Les effectifs de boursiers représentent 38 % des étudiants inscrits dans une formation ouvrant droit à bourses.
 
 <!-- tableau id=p206-t510 pages=206 -->
-Évolution du montant annuel des bourses sur critères sociaux
+- **Titre** : Évolution du montant annuel des bourses sur critères sociaux
 
 |  | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3774,7 +3754,7 @@ Les bourses sur critères sociaux sont l’élément central du dispositif. Elle
 <!-- entete-page: PLF 2023 Rapport sur les politiques nationales de recherche et de formations supérieures LES PRINCIPALES ORIENTATIONS ET PRIORITÉS 207 -->
 
 <!-- tableau id=p207-t118 pages=207 -->
-Évolution des effectifs BCS*
+- **Titre** : Évolution des effectifs BCS*
 
 | Types de bourses | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3796,10 +3776,8 @@ L’aide à la mobilité internationale (AMI) est un complément de bourse desti
 
 Les aides spécifiques, dont la gestion est confiée aux CROUS, bénéficient à la fois aux étudiants qui rencontrent ponctuellement de graves difficultés (aides ponctuelles) et à ceux qui doivent faire face à des difficultés spécifiques durables, comme la rupture familiale ou la situation d’indépendance avérée (allocation annuelle). L’aide ponctuelle est versée en une seule fois aux étudiants bénéficiaires, qu’ils soient boursiers ou non. Son montant maximal correspond au montant annuel de l’échelon 2 des bourses sur critères sociaux de l’enseignement supérieur. Dans le cas où plusieurs aides ponctuelles sont accordées au titre de la même année universitaire, le montant cumulé des aides ne peut excéder deux fois le montant annuel de l’échelon 2 désormais. L’allocation annuelle, en faveur des étudiants rencontrant des difficultés pérennes et qui ne remplissent pas les conditions d’attribution des bourses sur critères sociaux, est versée pendant toute l’année universitaire en 10 mensualités. Ce nombre peut être réduit si la situation de l’étudiant le justifie mais ne peut être inférieur à 6. Elle peut donner lieu à un versem ent pendant les grandes vacances universitaires. Le montant de l’allocation annuelle correspond à l’un des échelons des bourses sur critères sociaux. L’allocation annuelle équivaut à un droit à bourse. Elle donne droit à exonération des droits de scolarité à l’université et de la contribution de vie étudiante et de campus (C.V.E.C). En 2021, les CROUS ont attribué 112 569 aides ponctuelles pour 90 010 étudiants bénéficiaires. Au titre de l’année 2021-2022, 5 730 allocations annuelles ont été accordées. Par ordre d’importance, les motifs d’attribution d’une aide d’urgence annuelle sont la rupture familiale, la situation liée aux étudiants élevés par un parent seul sans décision judiciaire et des difficultés particulières.
 
-###### Évolution du budget consacré aux bourses et aides de l'enseignement supérieur (en M€)
-
 <!-- tableau id=p208-t405 pages=208 -->
-Évolution du budget consacré aux bourses et aides de l'enseignement supérieur (en M€)
+- **Titre** : Évolution du budget consacré aux bourses et aides de l'enseignement supérieur (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4072,7 +4050,7 @@ Dans le cadre des textes législatifs et réglementaires en vigueur, la feuille 
 En 2022, le budget recherche et développement technologique de la mission interministérielle « Recherche et enseignement supérieur » s’élève à 14,8 Md€ en autorisations d’engagement réparties entre les différents opérateurs de la Mires. Le PIA ne relève pas du budget de la Mires et n’est donc pas inclus ici.
 
 <!-- tableau id=p225-t310 pages=225 -->
-Crédits budgétaires recherche de la Mires1 par type d'opérateurs en 2022
+- **Titre** : Crédits budgétaires recherche de la Mires1 par type d'opérateurs en 2022
 
 |  | Total crédits budgétaires (en M€) | Crédits budgétaires répartis par objectifs principaux En millions d'euros En % | Crédits budgétaires répartis par objectifs principaux En millions d'euros En % |
 | --- | --- | --- | --- |
@@ -4082,9 +4060,9 @@ Crédits budgétaires recherche de la Mires1 par type d'opérateurs en 2022
 | Institutions sans but lucratif3 | 169 | 165 | 1 |
 | Ministères4 | 6 213 | 6 202 | 44 |
 | Total | 14 841 | 14 211 | 100 |
-<!-- /tableau -->
 
-Source : MESR-SIES, enquête sur la ventilation des crédits budgétaires de la Mires par objectifs socio-économiques.
+- **Source** : MESR-SIES, enquête sur la ventilation des crédits budgétaires de la Mires par objectifs socio-économiques.
+<!-- /tableau -->
 
 \1. Hors dispositifs fiscaux. 2. Y compris l'ANR. 3. Associations, fondations, GIP. 4. Y compris recherche universitaire, crédits incitatifs et pilotage.
 
@@ -4209,10 +4187,8 @@ Sur le moyen terme, sa croissance avait été particulièrement soutenue de 2007
 
 Plusieurs acteurs financent la DIE : l’État, les collectivités territoriales, les autres administrations publiques, les ménages, les entreprises, l’Union Européenne. L’État est le premier financeur de la DIE du supérieur, principalement du fait de sa prépondérance dans la rémunération des enseignants ainsi que du versement des bourses d’études. En 2021, sa part dans le financement diminue légèrement (62,9 % après 65,1 %) car l’année 2020 avait été marquée par un effort public important pour soutenir les étudiants face à la crise sanitaire (tableau 1). Les crédits du programme 231, qui comporte les bourses versées aux étudiants sur critères sociaux, avaient ainsi augmentés de +12,7 % en 2020 en euros courants. En 2021, ils sont quasi-stables en euros courants, en lien avec le maintien des repas à 1€ pour les boursiers et la revalorisation des bourses. D’autres mesures n’ont pas été reconduites (comme l’aide exceptionnelle de 150 € versée aux boursiers fin 2020), mais sont compensées par l’attribution fin 2021 du chèque inflation de 100 € par étudiant boursier, et dans une moindre mesure, par la mise en place du « chèque-psy ». Les moyens du programme 150 progressent quant à eux de +2,4 % en 2021 (après +1,2 % en 2020) pour financer la création de places dans les filières en tension (notamment en médecine, en lien avec la loi « orientation et réussite des étudiants ») et la montée en puissance de la loi « programmation de la recherche » qui comprend des mesures de revalorisation des carrières des enseignants  Au total, en 2021, les moyens alloués aux programmes 150 et 231, seuls programmes de la MIRES retenus dans le champ de la DIE, augmentent de +2,1 % après une progression de +3,1 % en 2020 en euros courants. Via ces deux programmes, le MESR finance près de la moitié de la DIE de l’enseignement supérieur en 2021.  Le MENJ participe à la DIE du supérieur à hauteur de 9,9 % à travers les moyens alloués aux STS et aux CPGE (programme 141). En tenant compte du financement apporté par les autres ministères (y compris services du Premier Ministre pour le PIA et le plan de relance), l’État assure près des deux tiers du financement de la DIE du supérieur. La part du financement des collectivités territoriales est stable en 2021 à 8,3 %, après un repli de presque deux points en 2020, conséquence de la perte de la compétence « apprentissage » des régions au profit des organismes professionnels, à la suite de la loi « pour la liberté de choisir son avenir professionnel ». Parallèlement, la part des entreprises continue de progresser (10,1 % en 2019, 13,6 % en 2020 et 15,1 % en 2021), car l’apprentissage poursuit son dynamisme (+54,1 % d’effectifs par rapport à 2020). En 2021, les ménages ont quant à eux supporté des dépenses d’hébergement-restauration en hausse par rapport à 2020, année marquée par des fermetures d’établissements et des cours à distance. Toutefois leur poids dans la DIE du supérieur ne retrouve par son niveau de 2019 : le financement des ménages représente ainsi 9,8 % du total après 9,2 % en 2020 et 10,1 % en 2019.
 
-#### Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
-
 <!-- tableau id=p233-t460 pages=233 -->
-Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
+- **Titre** : Tableau 1 : Financeurs initiaux de la DIE pour l’enseignement supérieur
 
 | Financeur initial | 2010 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021p |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4385,10 +4361,8 @@ En euros 2021
 
 2021p : données provisoires Champ : France métropolitaine et DROM Source : DEPP, compte de l’éducation (*) Ne comprend pas les formations du privé hors contrat, celles relevant d’autres ministères et des grandes écoles . I- Crédits de la MIRES
 
-#### Tableau 4 : Evolution des crédits consommés des programmes 150 et 231(*)
-
 <!-- tableau id=p237-t372 pages=237 -->
-Tableau 4 : Evolution des crédits consommés des programmes 150 et 231(*)
+- **Titre** : Tableau 4 : Evolution des crédits consommés des programmes 150 et 231(*)
 
 | Année | Variation du prix du PIB (entre l'année considérée et 2021) | Crédits consommés des programmes 150 et 231 (en millions d'euros courants) | Evolution (en %) en euros courants | Evolution (en %) en euros constants aux prix 2021 |
 | --- | --- | --- | --- | --- |
@@ -4406,9 +4380,9 @@ Tableau 4 : Evolution des crédits consommés des programmes 150 et 231(*)
 | 2019 | 1,042 | 16 183,5 | 0,8% | -0,5% |
 | 2020 | 1,013 | 16 681,0 | 3,1% | 0,3% |
 | 2021 | 1,000 | 17 038,4 | 2,1% | 0,8% |
-<!-- /tableau -->
 
-Source : Rapports annuels de performance (RAP), Insee (comptes nationaux) (*) Ce montant est supérieur à la somme indiquée dans le tableau 1 au titre du financement du MESR car cert aines dépenses du programme 150 sont exclues de la DIE de l’enseignement supérieur : Des dépenses sont jugées hors champ du compte de l’éducation (par exemple celles allouées au musée du quai Branly ou au Centr e national d’Histoire de l’immigration) Certaines dépenses sont allouées à d’autres niveaux d’enseignement (en particulier, les dépenses pour la formation continue des pe rsonnels du MESR sont comptées dans la DIE extrascolaire). Afin de mieux identifier ce qui relève de la formation initiale et ce qui relève de la recherche, il est possible grâce au rapport annuel de performance 2021 (dépenses par destination de l’opérateur « universités et assimilés »), d’indiquer que sur les 11,4 Md€ dépensés par les universités et assimilés au titre des dépenses de personnel, 29,8 % porteraient sur des activités de recherche universitaire (actions 6 à 12), c'est-à-dire environ 3,4 Md€.
+- **Source** : Rapports annuels de performance (RAP), Insee (comptes nationaux) (*) Ce montant est supérieur à la somme indiquée dans le tableau 1 au titre du financement du MESR car cert aines dépenses du programme 150 sont exclues de la DIE de l’enseignement supérieur : Des dépenses sont jugées hors champ du compte de l’éducation (par exemple celles allouées au musée du quai Branly ou au Centr e national d’Histoire de l’immigration) Certaines dépenses sont allouées à d’autres niveaux d’enseignement (en particulier, les dépenses pour la formation continue des pe rsonnels du MESR sont comptées dans la DIE extrascolaire). Afin de mieux identifier ce qui relève de la formation initiale et ce qui relève de la recherche, il est possible grâce au rapport annuel de performance 2021 (dépenses par destination de l’opérateur « universités et assimilés »), d’indiquer que sur les 11,4 Md€ dépensés par les universités et assimilés au titre des dépenses de personnel, 29,8 % porteraient sur des activités de recherche universitaire (actions 6 à 12), c'est-à-dire environ 3,4 Md€.
+<!-- /tableau -->
 
 <!-- p. 238 -->
 <!-- entete-page: 238 Rapport sur les politiques nationales de recherche et de formations supérieures LE FINANCEMENT DE LA RECHERCHE ET DE L’ENSEIGNEMENT SUPERIEUR PLF 2023 -->
@@ -4452,27 +4426,27 @@ o Les effectifs d’apprentis de l’enseignement supérieur inscrits en CFA et 
 Dans le cadre de la préparation de la loi de programmation de la recherche, six indicateurs d’impact ont été élaborés et inclus dans l’étude d’impact du projet de loi. Ces indicateurs d’impact sont dorénavant intégrés dans le Jaune « enseignement supérieur et recherche » pour assurer un suivi annuel. Indicateur 1 : Part des publications dont des auteurs travaillent en France parmi les 10 % des publications scientifiques les plus citées à l’échelle mondiale. La part des publications qui appartiennent au décile des plus citées au monde n’est pas toujours exactement égale à 10% et peut être un peu supérieure ou un peu inférieure. Ce constat est lié aux publications exaequo en nombre de citations reçues – il y a notamment de nombreuses publications qui reçoivent 0 citation. Cela rajoute une incertitude, difficilement quantifiable, sur la valeur annuelle de cet indicateur. La baisse régulière de l’indicateur 1 depuis quelques années est en phase avec la baisse de la part des publications françaises dans la production mondiale, en lien avec la montée en puissance de pays comme la Chine et la Corée et le dynamisme de certains pays européens comme l’Espagne et l’Italie. La part des publications est calculée pour les publications dont au moins un des auteurs a une affiliation en France et témoigne ainsi du rayonnement scientifique de la nation. Les citations d’une publication parue en année n sont comptabilisées toutes les années à partir de n. La dernière année de publication disponible est 2020 et donc le calcul de l’indicateur n’est possible que pour l’année 2019 au plus tard.
 
 <!-- tableau id=p241-t371 pages=241 -->
-Tableau 1 : Part des publications dont des auteurs travaillent en France parmi les 10 % des publications scientifiques les plus citées à l’échelle mondiale
+- **Titre** : Tableau 1 : Part des publications dont des auteurs travaillent en France parmi les 10 % des publications scientifiques les plus citées à l’échelle mondiale
 
 |  | Année de publication** › 2005 | Année de publication** › 2010 | Année de publication** › 2015 | Année de publication** › 2016 | Année de publication** › 2017 | Année de publication** › 2018 | Année de publication** › 2019* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France | 11,0 | 11,6 | 10,7 | 10,6 | 9,7 | 9,0 | 8,6 |
 
-* Provisoire, calculé en utilisant les données 2020, dernière année disponible dans la base, complète à 95%, soit moins de deux ans de recul pour les citations des publications parues en 2019 (l’année de parution et l’année 2020). ** L’indice est calculé sans fenêtre, c’est-à-dire que pour chaque publication, toutes les citations sont prises en compte, en normalisant pour la discipline, le type de document et l’année de publication. Source: Base OST, Web of Science, calculs OST-Hcéres Indicateur 2 : Nombre de projets lauréats au programme Horizon Europe auxquels participe au moins une équipe française. Cet indicateur témoigne de la contribution de la France à l’espace européen de la recherche et de l’innovation. Il mesure la vitalité des équipes françaises pour soumettre et réussir aux appels à projets européens. Le périmètre des projets pris en compte est celui de la MIRES, c’est-à-dire celui des projets portés par des organismes de recherche ou des établissements d’enseignement supérieur.
+- **Note** : * Provisoire, calculé en utilisant les données 2020, dernière année disponible dans la base, complète à 95%, soit moins de deux ans de recul pour les citations des publications parues en 2019 (l’année de parution et l’année 2020). ** L’indice est calculé sans fenêtre, c’est-à-dire que pour chaque publication, toutes les citations sont prises en compte, en normalisant pour la discipline, le type de document et l’année de publication. Source: Base OST, Web of Science, calculs OST-Hcéres Indicateur 2 : Nombre de projets lauréats au programme Horizon Europe auxquels participe au moins une équipe française. Cet indicateur témoigne de la contribution de la France à l’espace européen de la recherche et de l’innovation. Il mesure la vitalité des équipes françaises pour soumettre et réussir aux appels à projets européens. Le périmètre des projets pris en compte est celui de la MIRES, c’est-à-dire celui des projets portés par des organismes de recherche ou des établissements d’enseignement supérieur.
 <!-- /tableau -->
 
 Tableau 2 : Nombre de projets lauréats au programme H2020 et Horizon Europe
 
 <!-- tableau id=p241-t589 pages=241 -->
-auxquels participe au moins une équipe française (MIRES)
+- **Titre** : auxquels participe au moins une équipe française (MIRES)
 
 |  | Nombre de projets H2020 | Nombre de projets Horizon Europe |
 | --- | --- | --- |
 | 2020 | 761 | - |
 | 2021 | 28 | 650 |
-<!-- /tableau -->
 
-Source : données Commission européenne, calculs OST-Hcéres Les valeurs correspondant à la France entière, pour H2020 et Horizon Europe en 2021, sont fournies au chapitre 14 (objectif 3). Indicateur 3 : Nombre d’établissements d’enseignement supérieur français classés parmi les 100 premiers dans les grands classements internationaux. La présence d’établissements d’enseignement supérieur, de recherche et d’innovation français dans les grands classements internationaux permet, à partir d’un ensemble de critères couvrant non seulement la recherche, mais également l’enseignement supérieur et l’innovation, de témoigner de leurs performances et de leur rayonnement à l’étranger. Améliorer le nombre d’établissements qui y figure et leur classement, c’est améliorer la visibilité nationale, européenne et internationale de notre recherche, notre enseignement supérieur, notre innovation. Cet indicateur repose sur plusieurs grands classements internationaux (classement de Shanghai – ARWU, CWTS Leiden, Times Higher Education – THE et Quacquarelli Symonds – QS) car chaque classement utilise son propre jeu de critères : suivre un seul de ces classements conduirait à un indicateur trop limité. Valeur en 2019 : 4 établissements classés dans les grands classements internationaux 50 :
+- **Source** : données Commission européenne, calculs OST-Hcéres Les valeurs correspondant à la France entière, pour H2020 et Horizon Europe en 2021, sont fournies au chapitre 14 (objectif 3). Indicateur 3 : Nombre d’établissements d’enseignement supérieur français classés parmi les 100 premiers dans les grands classements internationaux. La présence d’établissements d’enseignement supérieur, de recherche et d’innovation français dans les grands classements internationaux permet, à partir d’un ensemble de critères couvrant non seulement la recherche, mais également l’enseignement supérieur et l’innovation, de témoigner de leurs performances et de leur rayonnement à l’étranger. Améliorer le nombre d’établissements qui y figure et leur classement, c’est améliorer la visibilité nationale, européenne et internationale de notre recherche, notre enseignement supérieur, notre innovation. Cet indicateur repose sur plusieurs grands classements internationaux (classement de Shanghai – ARWU, CWTS Leiden, Times Higher Education – THE et Quacquarelli Symonds – QS) car chaque classement utilise son propre jeu de critères : suivre un seul de ces classements conduirait à un indicateur trop limité. Valeur en 2019 : 4 établissements classés dans les grands classements internationaux 50 :
+<!-- /tableau -->
 
 <!-- p. 242 -->
 <!-- entete-page: 242 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES PLF 2023 -->
@@ -4504,10 +4478,8 @@ Source : données Commission européenne, calculs OST-Hcéres Les valeurs corres
 
 ARWU THE LEIDEN² QS août-21 sept-21 juin-21 juin-21
 
-#### Regroupements
-
 <!-- tableau id=p242-t448 pages=242 -->
-Regroupements
+- **Titre** : Regroupements
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -4519,10 +4491,8 @@ Regroupements
 | Total nb établissements français classés | 4 | 3 | 2 | 4 |
 <!-- /tableau -->
 
-###### Valeur en 2022 : 5 établissements classés dans les grands classements internationaux (palmarès THE décalé en octobre 2022):
-
 <!-- tableau id=p242-t583 pages=242 -->
-Valeur en 2022 : 5 établissements classés dans les grands classements internationaux (palmarès THE décalé en octobre 2022):
+- **Titre** : Valeur en 2022 : 5 établissements classés dans les grands classements internationaux (palmarès THE décalé en octobre 2022):
 
 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 | ARWU THE LEIDEN² QS Regroupements août-22 oct-22 juin-22 juin-22 |
 | --- | --- | --- | --- | --- |
@@ -4558,17 +4528,16 @@ Cette partie décline les objectifs globaux des politiques nationales de recherc
 Deux indicateurs bibliométriques permettent de positionner la recherche française dans la production scientifique européenne et mondiale. L’actualisation de la base de publications de l’OST permet de disposer d’une année 2020 quasi complète (à 95 %) et d’indicateurs quasi définitifs. Les indicateurs de production pour 2021 ont été estimés. Même si les périmètres de la base OST et celle de la base Web of Science en ligne sont un peu différents53, une extraction de la base en ligne permet d’approcher la position des principaux pays selon le nombre de publications en 2021. L’indicateur 1-1 porte sur la part des publications scientifiques de la France dans le total de l’UE 2754 et du monde. Dans le tableau 1, le nombre de publications est calculé en compte fractionnaire, c’est à dire qu’un pays se voit accorder la fraction de chaque publication au prorata des adresses d’affiliation situées sur son territoire national. Par exemple, pour une publication signée par des auteurs affiliés à trois universités, une en Allemagne, une en Italie et une en France, la France se verra attribuer un tiers de publication. Il est important d’utiliser ce type de compte d’une part pour pouvoir calculer des parts nationales de publications et d’autre-part parce que la propension à co-publier avec des partenaires étrangers varie selon les disciplines. À l’inverse, le compte entier attribue entièrement une publication à un pays dès que l’une des adresses d’affiliation le mentionne (cf. graphique 1.B). Dès lors une même publication peut être comptabilisée pour plusieurs pays, ce qui génère des doublons (le compte entier n’est pas sommable).
 
 <!-- tableau id=p244-t319 pages=244 -->
-Tableau 1 : Part des publications scientifiques de la France toutes disciplines, compte fractionnaire, %
+- **Titre** : Tableau 1 : Part des publications scientifiques de la France toutes disciplines, compte fractionnaire, %
 
 | Part des publications de la France dans le total : | 2005 | 2010 | 2015 | 2018 | 2019 | 2020* | 2021** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | - UE 27 | 15,7 | 14,2 | 13,2 | 12,3 | 11,9 | 11,6 | 11,6 |
 | - Monde | 4,1 | 3,7 | 3,2 | 2,7 | 2,5 | 2,4 | 2,4 |
 
-* Provisoire, calculé sur données complètes à 95% ; ** Estimation de tendance par le biais d’une régression linéaire
+- **Note** : * Provisoire, calculé sur données complètes à 95% ; ** Estimation de tendance par le biais d’une régression linéaire
+- **Source** : Base OST, Web of Science, calculs OST-Hcéres Les parts européenne et mondiale de publications scientifiques de la France s’inscrivent à la baisse depuis le début des années 2000 (tableau 1). Cette tendance s’observe à des degrés divers dans d’autres pays à hauts revenus et s’explique en partie par le dynamisme de la production scientifique des pays émergents, et, au sein de l’Union européenne, de certains pays membres en phase de rattrapage en matière scientifique. Le graphique 1.A fournit l’évolution de la part mondiale des premiers pays publiant entre 2005 et 2020 en compte fractionnaire. Depuis 2005, l’érosion de la part des publications de la France dans le monde (42 %) est supérieure à celle des États-Unis ou du Royaume-Uni, mais moindre que celle du Japon (52 %). La Chine occupe la première place mondiale en termes de contribution à des publications scientifiques depuis 2017, devant les États-Unis. Le Royaume-Uni, l’Inde et l’Allemagne occupent les trois positions suivantes, avec une part mondiale autour de 4%. Si la France était au 7e rang mondial en 2012, en 2020, avec une part mondiale de 2,4 %, la France est au 12e rang mondial derrière le Japon (3,5 %), l’Italie (3,1 %), la Corée du Sud (2,8 %), le Canada (2,5 %), l’Espagne (2,5 %) et l’Australie (2,5%). En 2019, la France est le 4e pays producteur de l’UE à 27, derrière l’Allemagne, l’Italie et l’Espagne.
 <!-- /tableau -->
-
-Source : Base OST, Web of Science, calculs OST-Hcéres Les parts européenne et mondiale de publications scientifiques de la France s’inscrivent à la baisse depuis le début des années 2000 (tableau 1). Cette tendance s’observe à des degrés divers dans d’autres pays à hauts revenus et s’explique en partie par le dynamisme de la production scientifique des pays émergents, et, au sein de l’Union européenne, de certains pays membres en phase de rattrapage en matière scientifique. Le graphique 1.A fournit l’évolution de la part mondiale des premiers pays publiant entre 2005 et 2020 en compte fractionnaire. Depuis 2005, l’érosion de la part des publications de la France dans le monde (42 %) est supérieure à celle des États-Unis ou du Royaume-Uni, mais moindre que celle du Japon (52 %). La Chine occupe la première place mondiale en termes de contribution à des publications scientifiques depuis 2017, devant les États-Unis. Le Royaume-Uni, l’Inde et l’Allemagne occupent les trois positions suivantes, avec une part mondiale autour de 4%. Si la France était au 7e rang mondial en 2012, en 2020, avec une part mondiale de 2,4 %, la France est au 12e rang mondial derrière le Japon (3,5 %), l’Italie (3,1 %), la Corée du Sud (2,8 %), le Canada (2,5 %), l’Espagne (2,5 %) et l’Australie (2,5%). En 2019, la France est le 4e pays producteur de l’UE à 27, derrière l’Allemagne, l’Italie et l’Espagne.
 
 [^53]: 53 La base de publications de l’OST est une version enrichie de la base Web of Science (identification des institutions françaises plus précise par ex.), ce qui suppose un processus d’actualisation complexe. Par ailleurs, les calculs sur la base de l’OST font des choix sur les types de publication retenus pour se concentrer sur les publications citables. 54 Suite au Brexit, le périmètre de l’UE a été adapté.
 
@@ -4604,10 +4573,8 @@ Source : Web of Science en ligne, extraction juillet 2022 Le tableau 2 fournit l
 <!-- p. 246 -->
 <!-- entete-page: 246 Rapport sur les politiques nationales de recherche et de formations supérieures LES INDICATEURS DE LA LPR ET DE LA MIRES PLF 2023 -->
 
-###### Tableau 2 : Part des publications françaises dans la production scientifique mondiale par discipline, compte fractionnaire, en %
-
 <!-- tableau id=p246-t134 pages=246 -->
-Tableau 2 : Part des publications françaises dans la production scientifique mondiale par discipline, compte fractionnaire, en %
+- **Titre** : Tableau 2 : Part des publications françaises dans la production scientifique mondiale par discipline, compte fractionnaire, en %
 
 |  | 2005 | 2010 | 2015 | 2018 | 2019 | 2020* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4629,10 +4596,8 @@ Tableau 2 : Part des publications françaises dans la production scientifique mo
 
 Source: Base OST, Web of Science, calculs OST-Hcéres L’indicateur 1-2 fournit l’indice d’impact normalisé. Il est défini par le nombre moyen de citations des publications du pays, normalisé suivant plusieurs dimensions, notamment par spécialité scientifique (254). Cet indicateur tient ainsi compte de la structure disciplinaire de chaque pays. En effet, les disciplines ont des propensions à publier mais aussi à citer différentes. Par construction, l’indice est égal à 1 pour le monde : lorsque l’indice d’un pays est supérieur à 1, ses publications sont plus citées que la moyenne mondiale.
 
-###### Tableau 3 : Indice d’impact sans fenêtre des publications françaises par discipline, en compte fractionnaire
-
 <!-- tableau id=p246-t476 pages=246 -->
-Tableau 3 : Indice d’impact sans fenêtre des publications françaises par discipline, en compte fractionnaire
+- **Titre** : Tableau 3 : Indice d’impact sans fenêtre des publications françaises par discipline, en compte fractionnaire
 
 |  | 2005 | 2010 | 2015 | 2017 | 2018 | 2019* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4649,7 +4614,7 @@ Tableau 3 : Indice d’impact sans fenêtre des publications françaises par dis
 | Informatique | 1,20 | 1,07 | 0,97 | 0,83 | 0,89 | 0,80 |
 | Sciences humaines | 0,48 | 0,53 | 0,56 | 0,63 | 0,66 | 0,62 |
 
-* L’indice est calculé sans fenêtre et prend donc en compte toutes les citations depuis la publication en tenant compte de l’année de publication. Compte tenu de la dernière année de publication disponible dans la base (2020, année complète à 95 %), l’indicateur ne peut être fourni au-delà de 2019. Ainsi, cette colonne doit être considérée comme provisoire, les valeurs calculées sur les données complètes pouvant être un peu différentes. Source: Base OST, Web of Science, calculs OST-Hcéres L’indice d’impact des publications françaises toutes disciplines confondues, après avoir dépassé la moyenne mondiale jusqu’en 2016, a engagé un fléchissement depuis 2017. Certaines disciplines maintiennent, voire améliorent, leur impact depuis 2010. C’est le cas en particulier de la Recherche médicale, de la biologie fondamentale, des Sciences humaines et des sciences sociales. On retrouve dans cette tendance l’effort considérable de financement et de structuration tenu sur la décennie envers ces disciplines (40% des financements de l’ANR en biologie-recherche médicale, plans récurrents d’accompagnement à la structuration de la recherche en sciences humaines et sociales, qui représente 40% des enseignants-chercheurs). Les autres disciplines enregistrent des baisses plus ou moins importantes. Il faut être particulièrement prudent concernant les Mathématiques dans la mesure où les délais de citations sont plus longs dans cette discipline : une fenêtre de 5 ans de citations étant recommandé, il vaut mieux considérer les impacts après 2015 comme provisoires.
+- **Note** : * L’indice est calculé sans fenêtre et prend donc en compte toutes les citations depuis la publication en tenant compte de l’année de publication. Compte tenu de la dernière année de publication disponible dans la base (2020, année complète à 95 %), l’indicateur ne peut être fourni au-delà de 2019. Ainsi, cette colonne doit être considérée comme provisoire, les valeurs calculées sur les données complètes pouvant être un peu différentes. Source: Base OST, Web of Science, calculs OST-Hcéres L’indice d’impact des publications françaises toutes disciplines confondues, après avoir dépassé la moyenne mondiale jusqu’en 2016, a engagé un fléchissement depuis 2017. Certaines disciplines maintiennent, voire améliorent, leur impact depuis 2010. C’est le cas en particulier de la Recherche médicale, de la biologie fondamentale, des Sciences humaines et des sciences sociales. On retrouve dans cette tendance l’effort considérable de financement et de structuration tenu sur la décennie envers ces disciplines (40% des financements de l’ANR en biologie-recherche médicale, plans récurrents d’accompagnement à la structuration de la recherche en sciences humaines et sociales, qui représente 40% des enseignants-chercheurs). Les autres disciplines enregistrent des baisses plus ou moins importantes. Il faut être particulièrement prudent concernant les Mathématiques dans la mesure où les délais de citations sont plus longs dans cette discipline : une fenêtre de 5 ans de citations étant recommandé, il vaut mieux considérer les impacts après 2015 comme provisoires.
 <!-- /tableau -->
 
 <!-- p. 247 -->
@@ -4662,14 +4627,14 @@ Tableau 3 : Indice d’impact sans fenêtre des publications françaises par dis
 Trois indicateurs permettent de rendre compte de la dynamique de valorisation et de transfert de la recherche publique. Indicateur 2-1 : indicateur de financement de la recherche publique par le secteur privé, exprimé par la part de la dépense intérieure de R&D des administrations (DIRDA) financée par les entreprises.
 
 <!-- tableau id=p247-t310 pages=247 -->
-Indicateur 2-1 : indicateur de financement de la recherche publique par le secteur privé, exprimé par la part de la dépense intérieure de R&D des administrations (DIRDA) financée par les entreprises.
+- **Titre** : Indicateur 2-1 : indicateur de financement de la recherche publique par le secteur privé, exprimé par la part de la dépense intérieure de R&D des administrations (DIRDA) financée par les entreprises.
 
 | Part de la DIRDA financée | 1995 | 2000 | 2005 | 2006(r) | 2007 | 2008 | 2009(r) | 2010 | 2011 | 2012 | 2013 | 2014(r) | 2015(r) | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | par les entreprises (en %) | 4,9 | 5,0 | 4,8 | 4,9 | 4,3 | 4,5 | 4,9 | 4,7 | 5,0 | 5,2 | 5,3 | 5,0 | 5,2 | 5,2 | 5,3 | 5,3 | 5,3 | 5,8 |
-<!-- /tableau -->
 
-Source : MESR-SIES.
+- **Source** : MESR-SIES.
+<!-- /tableau -->
 
 (r) rupture de série
 
@@ -4688,7 +4653,7 @@ Indicateur 2-2 : indicateur de financement direct de la recherche privée par le
 Le financement direct de la recherche privée par l’État a fortement baissé depuis la fin des années 1990. Ce recul s’accompagne néanmoins d’une hausse des financements publics indirects (CIR, après 2008). En 2020, la part de la DIRDE financée directement par les administrations s’élève à 9,5 % en France, en progression de 0,8 point par rapport à 2019. Indicateur 2-3 : taux de financement de l’effort de R&D par les entreprises en % du PIB, exprimé par le rapport des dépenses intérieures de R&D des entreprises sur le PIB.
 
 <!-- tableau id=p247-t601 pages=247 -->
-Indicateur 2-3 : taux de financement de l’effort de R&D par les entreprises en % du PIB, exprimé par le rapport de dépense intérieure de R&D des entreprises sur le PIB
+- **Titre** : Indicateur 2-3 : taux de financement de l’effort de R&D par les entreprises en % du PIB, exprimé par le rapport de dépense intérieure de R&D des entreprises sur le PIB
 
 | DIRDE / PIB (en %) | 1995 | 2000 | 2005 | 2006(r) | 2007 | 2008 | 2009(r) | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4751,10 +4716,8 @@ Source : Base OST, OEB (Patstat) et OCDE (Regpat), calculs OST-Hcéres
 
 La part de la France au sein des dépôts de l’UE27 à l’OEB est relativement plus élevée en électronique-électricité et en chimie-matériaux que dans tous domaines (tableau 4).
 
-###### Tableau 4 : Part européenne des dépôts français à l’OEB, par domaine en %
-
 <!-- tableau id=p249-t180 pages=249 -->
-Tableau 4 : Part européenne des dépôts français à l’OEB, par domaine en %
+- **Titre** : Tableau 4 : Part européenne des dépôts français à l’OEB, par domaine en %
 
 |  | 2010 | 2015 | 2019 | 2020 | 2021* |
 | --- | --- | --- | --- | --- | --- |
@@ -4764,9 +4727,9 @@ Tableau 4 : Part européenne des dépôts français à l’OEB, par domaine en %
 | Machines-mécanique-transports | 15,1 | 15,8 | 14,6 | 15,7 | 15,8 |
 | Instrumentation | 15,4 | 17,5 | 15,3 | 15,2 | 15,1 |
 | Autres | 13,2 | 13,1 | 12,8 | 12,3 | 14,0 |
-<!-- /tableau -->
 
-Source : Base OST, OEB (Patstat) et OCDE (Regpat), calculs OST-Hcéres
+- **Source** : Base OST, OEB (Patstat) et OCDE (Regpat), calculs OST-Hcéres
+<!-- /tableau -->
 
 #### Objectif n° 3 : participer activement à la construction de l’espace européen de la recherche
 
@@ -4778,10 +4741,8 @@ La version de mai 2022 de la base e-corda permet de suivre l’exécution du nou
 
 L’indicateur 3-1 fournit le taux de participation aux projets de recherche financés par les programmes cadres. Ce taux est défini comme le ratio entre le nombre de participations des laboratoires du pays et le nombre total de participations du programme (projets financés).
 
-###### Tableau 5 : Taux de participation aux programmes, France, Allemagne, Royaume-Uni, Espagne et Italie, %
-
 <!-- tableau id=p249-t593 pages=249 -->
-Tableau 5 : Taux de participation aux programmes, France, Allemagne, Royaume-Uni, Espagne et Italie, %
+- **Titre** : Tableau 5 : Taux de participation aux programmes, France, Allemagne, Royaume-Uni, Espagne et Italie, %
 
 |  | 5e PCRD | 6e PCRD | 7e PCRD | H2020 Nov. 2021*§ | Horizon Europe Mai 2022*§ |
 | --- | --- | --- | --- | --- | --- |
@@ -4791,7 +4752,7 @@ Tableau 5 : Taux de participation aux programmes, France, Allemagne, Royaume-Uni
 | Italie | 9,8 | 9,2 | 8,9 | 9,6 | 10,0 |
 | France | 12,3 | 10,6 | 9,4 | 9,0 | 8,5 |
 
-* Date d’actualisation de la base e-corda
+- **Note** : * Date d’actualisation de la base e-corda
 <!-- /tableau -->
 
 § Statut « Beneficiary » uniquement
@@ -4807,10 +4768,8 @@ Depuis le début de H2020, la France se maintient au 5e rang en termes de partic
 
 L’indicateur 3-2 fournit le taux de coordination des projets de recherche financés. Ce taux est défini comme le ratio entre le nombre de projets coordonnés par un laboratoire du pays et le nombre total de projets du programme. Il n’y a qu’un coordinateur par projet alors qu’il peut y avoir plusieurs participants.
 
-###### Tableau 6 : Taux de coordination, France, Allemagne, Royaume-Uni, Italie et Espagne, % des projets financés par les programmes
-
 <!-- tableau id=p250-t257 pages=250 -->
-Tableau 6 : Taux de coordination, France, Allemagne, Royaume-Uni, Italie et Espagne, % des projets financés par les programmes
+- **Titre** : Tableau 6 : Taux de coordination, France, Allemagne, Royaume-Uni, Italie et Espagne, % des projets financés par les programmes
 
 |  | 5e PCRD | 6e PCRD | 7e PCRD | H2020 Nov. 2021* | Horizon Europe Mai 2022* |
 | --- | --- | --- | --- | --- | --- |
@@ -4820,19 +4779,16 @@ Tableau 6 : Taux de coordination, France, Allemagne, Royaume-Uni, Italie et Espa
 | France | 13,1 | 13,0 | 10,6 | 9,5 | 9,2 |
 | Italie | 9,5 | 8,8 | 7,7 | 8,9 | 9,9 |
 
-* Date d’actualisation de la base e-corda
+- **Note** : * Date d’actualisation de la base e-corda
+- **Source** : données Commission européenne, calculs OST-Hcéres
 <!-- /tableau -->
-
-Source : données Commission européenne, calculs OST-Hcéres
 
 Malgré un recul par rapport aux programmes précédents, le Royaume-Uni a conservé le taux de coordination le plus élevé des pays sélectionnés pour H2020. Sur le début d’Horizon Europe, malgré le Brexit et l’érosion de son taux de participation, le taux de coordination du Royaume-Uni reste relativement élevé. Le taux de coordination de l’Espagne a, comme son taux de participation, beaucoup augmenté (de plus de 75 % du 5e PCRD à H2020). Les taux de coordination de la France et de l’Allemagne ont baissé de près de 30 % entre le 5e PCRD et H2020. Dans le cas de l’Allemagne le taux remonte sensiblement au début d’Horizon Europe.
 
 L’indicateur 3-3 fournit la part des co-publications internationales entre pays de l’UE 27 (hors copublications avec des pays extra-européens) dans le total des publications du pays. La France, traditionnellement bien insérée dans les réseaux européens de la recherche, a une part de co-publications intra-UE désormais assez proche de celle de l’Allemagne. Ces parts ne manifestent pas d’évolution notable au cours des dernières années.
 
-###### Tableau 7 : Part des co-publications internationales intra-UE 27 de la France et l’Allemagne, en %
-
 <!-- tableau id=p250-t614 pages=250 -->
-Tableau 7 : Part des co-publications internationales intra-UE 27 de la France et l’Allemagne, en %
+- **Titre** : Tableau 7 : Part des co-publications internationales intra-UE 27 de la France et l’Allemagne, en %
 
 |  | 2005 | 2010 | 2015 | 2018 | 2019 | 2020* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5007,7 +4963,7 @@ Les financements reçus de l’étranger et des organisations internationales s�
 | Solde pour les administrations | -1 471 -1 467 -1 669 -1 770 -1 434 | -1 415 -1 546 | -1 826 | -1 335 (1) | -1 731 | -1 693 | -1 763 | -2 005 | -1 999 | -2 325 |
 | Solde pour les entreprises | 637 664 507 116 62 | 53 -473 | -189 - 2 021 (2) |  | -1 917 | -1 660 | -1 824 | -2 488 | -2 278 | -1 447 |
 
-Source : MESR-SIES.
+- **Source** : MESR-SIES.
 <!-- /tableau -->
 
 (r) Ruptures de série : à partir de 2006, les entreprises employant moins de 1 chercheur en ETP sont incluses dans les résultats. A compter de 2009, les dépenses de R&D des ministères et de certains organismes publics financeurs de R&D font l’objet d’une nouvelle méthode d’estimation.
@@ -5034,10 +4990,8 @@ Les données présentées dans cette annexe au PLF 2023 sont issues des enquête
 <!-- p. 257 -->
 <!-- entete-page: PLF 2023 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 257 -->
 
-## 16. Les activités de R&D dans le monde et la place de la France
-
 <!-- tableau id=p257-t139 pages=257 -->
-\16. Les activités de R&D dans le monde et la place de la France
+- **Titre** : 16. Les activités de R&D dans le monde et la place de la France
 
 | Dépenses de R&D et effectifs de chercheurs des principaux pays et zones économiques Dépenses intérieures de R&D Chercheurs Année M$ (*) effort de recherche (%) (**) Année ETP (***) pour mille actifs OCDE 2020 1 645 786 e 2,67 2019 5 521 922 e 8,6 États-Unis 2020 720 880 p 3,45 2019 1 586 497 e 9,6 Chine 2020 583 755 2,40 2020 2 281 134 2,9 Union européenne à 27 2020 441 367 e 2,19 2019 1 887 167 e 8,9 Japon 2020 174 065 3,27 2020 689 889 d 10,0 Allemagne 2020 144 353 e 3,13 2020 450 796 10,4 Corée du Sud 2020 112 868 4,81 2020 446 739 16,0 France 2020 73 187 2,30 2020 327 834 11,2 Royaume-Uni 2019 55 984 1,71 2019 316 296 9,3 Russie 2020 47 954 1,10 2020 397 187 5,3 Taipei 2020 47 935 3,63 2020 163 536 13,7 Italie 2020 37 704 1,51 2020 156 989 d 6,3 Canada 2020 32 628 p 1,84 2019 182 760 9,0 Espagne 2020 25 133 1,41 2020 145 372 d 6,4 Turquie 2020 25 013 1,09 2020 149 731 4,8 Australie 2019 24 012 e 1,80 .. .. Pays-Bas 2020 23 894 2,32 2020 102 077 10,9 Belgique 2020 20 692 e 3,38 2020 64 053 e 12,5 Suède 2020 20 099 3,49 2020 80 089 14,5 Israël 2020 19 780 d 5,44 .. .. Suisse 2019 19 438 3,15 2019 47 699 8,9 Pologne 2020 18 097 1,39 2020 124 600 d 7,3 Sources : OCDE (PIST 2022-2), MESR-SIES. (*) A la parité des pouvoirs d'achat (PPA) courante. (**) Dépenses intérieures de R&D rapportées au PIB. (***) Evalué en équivalent temps plein (ETP) et y compris les ingénieurs de recherche. | Dépenses de R&D et effectifs de chercheurs des principaux pays et zones économiques Dépenses intérieures de R&D Chercheurs Année M$ (*) effort de recherche (%) (**) Année ETP (***) pour mille actifs OCDE 2020 1 645 786 e 2,67 2019 5 521 922 e 8,6 États-Unis 2020 720 880 p 3,45 2019 1 586 497 e 9,6 Chine 2020 583 755 2,40 2020 2 281 134 2,9 Union européenne à 27 2020 441 367 e 2,19 2019 1 887 167 e 8,9 Japon 2020 174 065 3,27 2020 689 889 d 10,0 Allemagne 2020 144 353 e 3,13 2020 450 796 10,4 Corée du Sud 2020 112 868 4,81 2020 446 739 16,0 France 2020 73 187 2,30 2020 327 834 11,2 Royaume-Uni 2019 55 984 1,71 2019 316 296 9,3 Russie 2020 47 954 1,10 2020 397 187 5,3 Taipei 2020 47 935 3,63 2020 163 536 13,7 Italie 2020 37 704 1,51 2020 156 989 d 6,3 Canada 2020 32 628 p 1,84 2019 182 760 9,0 Espagne 2020 25 133 1,41 2020 145 372 d 6,4 Turquie 2020 25 013 1,09 2020 149 731 4,8 Australie 2019 24 012 e 1,80 .. .. Pays-Bas 2020 23 894 2,32 2020 102 077 10,9 Belgique 2020 20 692 e 3,38 2020 64 053 e 12,5 Suède 2020 20 099 3,49 2020 80 089 14,5 Israël 2020 19 780 d 5,44 .. .. Suisse 2019 19 438 3,15 2019 47 699 8,9 Pologne 2020 18 097 1,39 2020 124 600 d 7,3 Sources : OCDE (PIST 2022-2), MESR-SIES. (*) A la parité des pouvoirs d'achat (PPA) courante. (**) Dépenses intérieures de R&D rapportées au PIB. (***) Evalué en équivalent temps plein (ETP) et y compris les ingénieurs de recherche. |
 | --- | --- |
@@ -5099,10 +5053,8 @@ Dans le domaine de l’emploi scientifique, la France emploie 327 800 chercheurs
 
 En 2020, 66 % de l’activité de R&D en France est exécutée par les entreprises. Cette proportion est proche de celle de l’ensemble des pays de l’UE27 (65 %), mais inférieure à celle de l’ensemble des pays de l’OCDE (72 %). En 2020, avec une dépense de 48 Md$ (en parité de pouvoir d’achat courante), les dépenses de R&D des entreprises françaises se maintiennent au cinquième rang des pays de l’OCDE, derrière celles des États-Unis (543 Md$ en 2020), du Japon (137 Md$), de l’Allemagne (96 Md$), de la Corée du Sud (89 Md$). Relativement à la valeur ajoutée des branches marchandes - mesure du potentiel économique, hors services financiers et non marchands, harmonisée au niveau international par l'OCDE - la France, avec 2,6 % en 2020, se situe derrière la Corée du Sud (5,6 %), les États-Unis (4,0 %), le Japon (3,6 %) et l'Allemagne (3,4 %). Au sein de l’UE27, d’autres pays comme la Suède, avec 4,2 %, ont des dépenses intérieures de R&D dans le secteur des entreprises qui représentent une part de la valeur ajoutée des branches marchandes supérieure à celle de la France.
 
-#### Dépenses intérieures de R&D des entreprises dans les principaux pays en 2020
-
 <!-- tableau id=p259-t442 pages=259 -->
-Dépenses intérieures de R&D des entreprises dans les principaux pays en 2020
+- **Titre** : Dépenses intérieures de R&D des entreprises dans les principaux pays en 2020
 
 |  | en M$ (*) |  | en % de la DIRD |  | en % de la VA des branches marchandes |
 | --- | --- | --- | --- | --- | --- |
@@ -5115,9 +5067,9 @@ Dépenses intérieures de R&D des entreprises dans les principaux pays en 2020
 | Corée du Sud | 89 255 |  | 79 |  | 5,6 e |
 | France | 48 315 |  | 66 |  | 2,6 x |
 | Taïwan | 39 570 |  | 83 |  | 3,9 |
-<!-- /tableau -->
 
-Sources : OCDE (PIST 2022-2) et MESR-SIES.
+- **Source** : OCDE (PIST 2022-2) et MESR-SIES.
+<!-- /tableau -->
 
 (*) A la parité des pouvoirs d'achat (PPA) courante.
 
@@ -5148,9 +5100,9 @@ Le financement public de la R&D couvre à la fois les subventions et les soutien
 | Corée du Sud | 2020 | 76,6 | 23,2 | 0,2 | 5,3 | 8,3 |
 | France | 2020 | 56,8 | 35,5 | 7,7 | 8,7 | 4,7 |
 | Royaume-Uni | 2019 | 53,6 | 31,9 | 14,5 | 4,0 | 3,8 |
-<!-- /tableau -->
 
-Sources : OCDE (PIST 2022-2) et MESRI-SIES.
+- **Source** : OCDE (PIST 2022-2) et MESRI-SIES.
+<!-- /tableau -->
 
 (*) Le secteur public recouvre l'Etat, l'enseignement supérieur et les ISBL.
 
@@ -5169,10 +5121,8 @@ L’importance du financement public dépend aussi, essentiellement, de l’impo
 <!-- p. 261 -->
 <!-- entete-page: PLF 2023 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE 261 -->
 
-#### Crédits budgétaires publics de R&D rapportés au PIB des principaux pays
-
 <!-- tableau id=p261-t133 pages=261 -->
-Crédits budgétaires publics de R&D rapportés au PIB des principaux pays
+- **Titre** : Crédits budgétaires publics de R&D rapportés au PIB des principaux pays
 
 |  | Année | Crédits totaux (en %) | Crédits totaux (en %) | Crédits civils (en %) | Crédits civils (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -5184,9 +5134,9 @@ Crédits budgétaires publics de R&D rapportés au PIB des principaux pays
 | Corée du Sud | 2020 | 1,25 |  | 1,05 |  |
 | France | 2020 | 0,74 |  | 0,67 |  |
 | › Royaume-Uni | 2020 | 0,58 | p | 0,53 |  |
-<!-- /tableau -->
 
-Sources : OCDE (PIST 2022-2) et MESRI-SIES.
+- **Source** : OCDE (PIST 2022-2) et MESRI-SIES.
+<!-- /tableau -->
 
 (*) Le secteur public recouvre l'Etat, l'enseignement supérieur et les ISBL.
 
@@ -5245,7 +5195,7 @@ Les établissements publics et services ministériels, l’enseignement supérie
 | --- | --- | --- | --- | --- | --- |
 | Total | 18 097 | 100% | 188 982 | 100% | 124 215 |
 
-Source : MESR-SIES
+- **Source** : MESR-SIES
 <!-- /tableau -->
 
 Dans les établissements publics et les services ministériels, les dépenses intérieures de R&D s’élèvent à 9,5 Md€ en 2020, essentiellement réalisées par les EPST et les EPIC. Corrigées de la variation des prix, elles diminuent de 6,8 % entre 2019 et 2020. En équivalent temps plein, les établissements publics et services ministériels ont, en 2020, mobilisé 80 329 personnes, dont 49 293 chercheurs. Par rapport à 2019, et toujours en équivalent temps plein, les effectifs de chercheurs progressent de 1,6 %, tandis que les effectifs de personnel de soutien diminuent de 2,7 %. In fine, les effectifs totaux d’ETP diminuent légèrement (- 0,1 %).
@@ -5346,9 +5296,9 @@ En 2020, la dépense intérieure de recherche et développement expérimental de
 | En millions d'euros courants 27 455 | 28 851 | 30 041 30 590 | 31 133 31 665 | 32 326 33 019 | 34 023 | 35 237 | 35 140 |
 | En % du PIB 1,38% | 1,40% | 1,44% 1,44% | 1,45% 1,44% | 1,45% 1,44% | 1,44% | 1,45% | 1,52% |
 | Taux de croissance annuel en volume 2 (en %) 2,8% | 4,1% | 2,9% 1,0% | 1,2% 0,6% | 1,6% 1,6% | 2,0% | 2,3% | -3,0% |
-<!-- /tableau -->
 
-Sources : MESR-SIES (DIRDE) et Insee (PIB).
+- **Source** : MESR-SIES (DIRDE) et Insee (PIB).
+<!-- /tableau -->
 
 \1. Jusqu'au millésime 2019, les données d'une année n étaient publiées en provisoires (en avril n+2), semi-définitives (en septembre n+2) et définitives (en septembre n+3). A compter du millésime 2020, les données d'une année sont publiées uniquement en provisoires (en avril n+2) et en définitives (en septembre n+2). Ainsi, dans cette note, toutes les données sont définitives y compris celles de 2020.
 
@@ -5403,10 +5353,8 @@ En 2020, les entreprises françaises emploient 293 900 personnes en équivalent 
 
 En 2020, 77 % des entreprises qui exécutent des travaux de R&D en interne emploient moins de 5 chercheurs et ingénieurs de R&D. Ces entreprises ont engagé 3,6 Md€ de dépenses intérieures de R&D, soit 10 % de l’ensemble de la DIRD des entreprises. Elles bénéficient de 8 % des financements publics (hors crédits d'impôt) et emploient 12 % des chercheurs et ingénieurs de R&D du secteur privé. À l’opposé, seules 2 % des entreprises qui réalisent des travaux de R&D en interne emploient au moins 50 chercheurs et ingénieurs de R&D. Elles engagent 68 % des dépenses intérieures de R&D des entreprises et emploient 62 % des chercheurs et ingénieurs travaillant en entreprise. Elles bénéficient de 77 % des financements publics (hors crédits d'impôt).
 
-### Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs (en ETP) en 2020
-
 <!-- tableau id=p266-t661 pages=266 -->
-Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs (en ETP)  en 2020
+- **Titre** : Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs (en ETP)  en 2020
 
 | Nombre de chercheurs en ETP | Nombre d'entreprises en % du total | Effectif de chercheurs › en ETP | Effectif de chercheurs › en % du total | Dépenses intérieures › en M€ | Dépenses intérieures › en % du total | Financements publics › en M€ | Financements publics › en % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5418,7 +5366,7 @@ Concentration de la R&D des entreprises en fonction de l'effectif de chercheurs 
 | 100 chercheurs ou plus | 1 | 105 246 | 52 | 20 380 | 58 | 2 281 | 73 |
 | Total entreprises | 100 | 203 619 | 100 | 35 140 | 100 | 3 121 | 100 |
 
-Source : MESR-SIES
+- **Source** : MESR-SIES
 <!-- /tableau -->
 
 <!-- p. 267 -->
@@ -5557,7 +5505,7 @@ De 2019 à 2021, les collectivités territoriales affectent en moyenne près de 
 De 2004 à 2009, les financements des collectivités territoriales en faveur de la R&T n’ont cessé de progresser. L’année 2009 correspond d’une part, à la fin des transferts de compétences liés à l’acte II de la décentralisation (donc à la fin des nouvelles compensations financières de l’État qui les ont accompagnés) et d’autre part, à la mise en œuvre du plan de relance à la suite de la crise économique et financière de 2008. Les collectivités territoriales ont engagé lors de cet exercice un effort supplémentaire en faveur de la R&T. Après 2009, le niveau des budgets R&T a, dans un premier temps, légèrement diminué, puis s’est stabilisé. Un niveau de financement semblable à celui de 2009 est de nouveau atteint en 2014. Cependant, la mise en place des réformes institutionnelles (MAPTAM62 en 2014 et NOTRe en 2015) entraîne le retrait des départements en matière de développement économique et la restructuration des interventions des échelons régional et intercommunal. Ainsi, le niveau du financement territorial de la R&T, qui s’élevait à 1 250 M€ en 2014 est en net recul à partir de 2015 pour atteindre 842 M€ en 2019 puis 680 M€ en 2020, année de la crise sanitaire. En 2021, les collectivités territoriales prévoient de revenir à des financements similaires à ceux précédant la crise, soit 810 M€.
 
 <!-- tableau id=p270-t406 pages=270 -->
-Budget des collectivités territoriales consacré à la R&T de 2019 à 2021 (en millions d'euros) Ventilation par grand type d'opération
+- **Titre** : Budget des collectivités territoriales consacré à la R&T de 2019 à 2021 (en millions d'euros) Ventilation par grand type d'opération
 
 |  | 2019 (budget réalisé) | 2020 sd (budget réalisé) | 2021 p (budget prévisionnel) |
 | --- | --- | --- | --- |
@@ -5575,13 +5523,11 @@ Budget des collectivités territoriales consacré à la R&T de 2019 à 2021 (en 
 | › Réseaux haut-débits et TIC | 8 | 8 | 14 |
 | › Culture et information scientifiques et techniques | 31 | 29 | 30 |
 | › Non ventilé | 8 | 10 | 18 |
+
+- **Source** : MESR-SIES, enquête 2021 sur le financement de la recherche (R&T) et de l'enseignement supérieur (ES&VE) par les collectivités territoriales.
+- **Note** : les données 2020 sont semi-définitives (sd) et 2021 prévisionnelles (p).
+- **Champ** : France métropolitaine ; conseils régionaux, conseils départementaux et assimilés, EPCI à financement propre d'une population totale de plus de 50 000 habitants, communes de plus de 30 000 habitants. D’autres collectivités ciblées sur ces thématiques par les partenaires du SIES sont également interrogées.
 <!-- /tableau -->
-
-Source : MESR-SIES, enquête 2021 sur le financement de la recherche (R&T) et de l'enseignement supérieur (ES&VE) par les collectivités territoriales.
-
-Note : les données 2020 sont semi-définitives (sd) et 2021 prévisionnelles (p).
-
-Champ : France métropolitaine ; conseils régionaux, conseils départementaux et assimilés, EPCI à financement propre d'une population totale de plus de 50 000 habitants, communes de plus de 30 000 habitants. D’autres collectivités ciblées sur ces thématiques par les partenaires du SIES sont également interrogées.
 
 [^62]: 62 MAPTAM : loi de modernisation de l’action publique territoriale et d’affirmation des métropoles - NOTRe : loi portant Nouvelle Organisation Territoriale de la République.
 
@@ -5624,11 +5570,10 @@ Le poids des conseils régionaux dans le budget R&T d’un territoire régional 
 | › PAYS DE LA LOIRE | 87,6% | 77,3% | 70,5% | 1,3% | 1,5% | 1,2% | 11,1% | 21,3% | 28,2% |
 | › PROVENCE-ALPES-COTE D'AZUR | 65,6% | 60,1% | 63,4% | 7,7% | 6,7% | 10,1% | 26,7% | 33,2% | 26,5% |
 | › France métropolitaine | 76,4% | 73,5% | 72,8% | 5,0% | 4,4% | 3,5% | 18,6% | 22,1% | 23,8% |
+
+- **Source** : MESR-SIES, enquête 2021 sur le financement de la recherche (R&T) et de l'enseignement supérieur (ES&VE) par les Note : les données 2020 sont semi-définitives (sd) et 2021 prévisionnelles (p). Par convention, malgré ses compétences départementales, la métropole de Lyon est classée parmi les communes et EPCI ; la collectivité territoriale de Corse est classée parmi les conseils régionaux.
+- **Champ** : France métropolitaine ; conseils régionaux, conseils départementaux et assimilés, EPCI à financement propre d'une population totale de plus de 50 000 habitants, communes de plus de 30 000 habitants. D’autres collectivités ciblées sur ces thématiques par les partenaires du SIES sont également interrogées.
 <!-- /tableau -->
-
-Source : MESR-SIES, enquête 2021 sur le financement de la recherche (R&T) et de l'enseignement supérieur (ES&VE) par les Note : les données 2020 sont semi-définitives (sd) et 2021 prévisionnelles (p). Par convention, malgré ses compétences départementales, la métropole de Lyon est classée parmi les communes et EPCI ; la collectivité territoriale de Corse est classée parmi les conseils régionaux.
-
-Champ : France métropolitaine ; conseils régionaux, conseils départementaux et assimilés, EPCI à financement propre d'une population totale de plus de 50 000 habitants, communes de plus de 30 000 habitants. D’autres collectivités ciblées sur ces thématiques par les partenaires du SIES sont également interrogées.
 
 ###### Le budget R&T des conseils régionaux
 
@@ -5727,10 +5672,8 @@ Champ : France métropolitaine ; conseils régionaux, conseils départementaux e
 
 ## 20. Les indicateurs de la recherche et du développement expérimental
 
-#### 20.1. La R&D en France
-
 <!-- tableau id=p275-t167 pages=275 -->
-20.1. La R&D en France
+- **Titre** : 20.1. La R&D en France
 
 | Financement et exécution de la R&D en France entre 1980 et 2020 | Financement et exécution de la R&D en France entre 1980 et 2020 › 1980 1985 1990 1995 | 2000 | 2005 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -5767,9 +5710,9 @@ Champ : France métropolitaine ; conseils régionaux, conseils départementaux e
 | › Exécution par les administrations(en M€ courants) (**) | 17 794 | 17 295 | 17 325 | 17 494 | 17 891 | 18 216 | 18 090 |
 | › Exécution par les entreprises(en M€ courants) | 31 133 | 31 665 | 32 326 | 33 019 | 34 023 | 35 237 | 35 140 |
 | › Exécution par les administrations (en % de la DIRD) | 36,4 | 35,3 | 34,9 | 34,6 | 34,5 | 34,1 | 34,0 |
-<!-- /tableau -->
 
-Sources : MESR-SIES et Insee (PIB).
+- **Source** : MESR-SIES et Insee (PIB).
+<!-- /tableau -->
 
 * : Evalué sur la base de l'évolution du prix du PIB, en moyenne annuelle par période de cinq ans entre 1980 et 2010. ** : Etat, enseignement supérieur et institution sans but lucratif. n.d. : donnée non disponible.
 
@@ -5781,7 +5724,7 @@ Concernant les dépenses extérieures des entreprises, les données de 2014 int�
 <!-- entete-page: 276 Rapport sur les politiques nationales de recherche et de formations supérieures L’EFFORT DE RECHERCHE EN FRANCE ET DANS LE MONDE PLF 2023 -->
 
 <!-- tableau id=p276-t178 pages=276 -->
-Principaux agrégats financiers de la R&D des entreprises par branche de recherche en 2020
+- **Titre** : Principaux agrégats financiers de la R&D des entreprises par branche de recherche en 2020
 
 |  | Dépenses intérieures de R&D en % en M€ du total | Dépenses extérieures de R&D › en M€ | Dépenses extérieures de R&D › en % du total | Financements publics › en M€ | Financements publics › en % du total |
 | --- | --- | --- | --- | --- | --- |
@@ -5818,9 +5761,9 @@ Principaux agrégats financiers de la R&D des entreprises par branche de recherc
 | Activités financières et d'assurance | 364 1,0 | 28 | 0,2 | 2 | 0,1 |
 | Autres activités non comprises ailleurs | 237 0,7 | 29 | 0,2 | 8 | 0,3 |
 | Ensemble | 35 140 100,0 | 12 108 | 100,0 | 3 121 | 100,0 |
-<!-- /tableau -->
 
-Source : MESR-SIES.
+- **Source** : MESR-SIES.
+<!-- /tableau -->
 
 s : secret statistique.
 
@@ -5832,7 +5775,7 @@ s : secret statistique.
 Budget des collectivités territoriales en faveur de la recherche et transfert de technologie (R&T)
 
 <!-- tableau id=p277-t191 pages=277 -->
-De 2019 à 2021 en millions d'euros courants
+- **Titre** : De 2019 à 2021 en millions d'euros courants
 
 | Région › Auvergne-Rhône-Alpes 57,8 51,7 55,2 Bourgogne-Franche-Comté 30,2 29,8 30,3 Bretagne 43,1 42,1 43,0 | Conseils régionaux 2019 2020 sd 2021 p › Auvergne-Rhône-Alpes 57,8 51,7 55,2 Bourgogne-Franche-Comté 30,2 29,8 30,3 Bretagne 43,1 42,1 43,0 | Conseils départementaux 2019 2020 sd 2021 p › 3,8 7,2 2,9 0,0 0,0 0,0 6,1 4,9 3,8 | Communes et EPCI 2019 2020 sd 2021 p › 24,4 47,5 68,5 2,9 2,9 2,8 15,2 16,2 17,2 | Communes et EPCI 2019 2020 sd 2021 p › 24,4 47,5 68,5 2,9 2,9 2,8 15,2 16,2 17,2 | Communes et EPCI 2019 2020 sd 2021 p › 24,4 47,5 68,5 2,9 2,9 2,8 15,2 16,2 17,2 |
 | --- | --- | --- | --- | --- | --- |
@@ -5854,11 +5797,10 @@ De 2019 à 2021 en millions d'euros courants
 | Polynésie Française 4,5 7,4 6,2 |  |  |  |  |  |
 | Nouvelle-Calédonie 0,0 0,0 0,0 6,2 3,9 4,1 |  |  |  |  |  |
 | TOTAL FRANCE | 640,1 499,1 583,0 | 47,3 32,7 31,4 | 154,8 | 148,6 | 195,3 |
+
+- **Source** : MESR-SIES, enquête 2021 sur le financement de la recherche (R&T) et de l'enseignement supérieur (ES&VE) par les collectivités territoriales. Note : les données 2020 sont semi-définitives (sd) et 2021 prévisionnelles (p).
+- **Champ** : France métropolitaine ; conseils régionaux, conseils départementaux et assimilés, EPCI à financement propre d'une population totale de plus de 50 000 habitants, communes de plus de 30 000 habitants. D’autres collectivités ciblées sur ces thématiques par les partenaires du SIES sont également interrogées.
 <!-- /tableau -->
-
-Source : MESR-SIES, enquête 2021 sur le financement de la recherche (R&T) et de l'enseignement supérieur (ES&VE) par les collectivités territoriales. Note : les données 2020 sont semi-définitives (sd) et 2021 prévisionnelles (p).
-
-Champ : France métropolitaine ; conseils régionaux, conseils départementaux et assimilés, EPCI à financement propre d'une population totale de plus de 50 000 habitants, communes de plus de 30 000 habitants. D’autres collectivités ciblées sur ces thématiques par les partenaires du SIES sont également interrogées.
 
 <!-- p. 278 -->
 <!-- entete-page: 278 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2023 -->
@@ -6349,10 +6291,8 @@ Délivré depuis de nombreuses années dans les écoles d’architecture, le doc
 
 L'ouverture européenne et internationale concerne une grande partie des établissements du réseau de l’ESC. En 2022, 88 écoles sur 99 sont signataires de la nouvelle Charte Erasmus+ 2021-2027 et offrent ainsi à leurs étudiants, enseignants et personnels la possibilité de participer au programme Erasmus+. L’initiative de dématérialisation Erasmus+ Digital est la nouveauté du nouveau programme Erasmus+ 2021-2027 et s’inscrit dans la stratégie Education & Formation de l’Union Européenne. L’implémentation de cette initiative permettra aux écoles d’alléger la charge de gestion des mobilités étudiantes et de simplifier les procédures pour les étudiants. Environ 90 % des étudiants de l’ESC sont inscrits dans un établissement signataire de cette charte. Dans le cadre du programme Erasmus+, l’ESC envoyait jusqu’en 2020 environ 1 400 étudiants français en mobilité (chiffres préalables à 2020), tandis qu’il reçoit 800 étudiants étrangers par an. Ces mobilités concernent également 200 enseignants ou personnels administratifs de l’ESC chaque année. Ces mobilités, très ralenties durant la crise COVID n’ont pas encore retrouvé à ce jour leur niveau antérieur. Le programme Erasmus+ a eu des retombées positives sur les écoles en contribuant à leur ouverture européenne et internationale et en inscrivant la mobilité à l’étranger des étudiants dans les parcours de formation. Dans son ensemble, l’ESC parvient à capter 3,5 % des subventions du programme Erasmus+ en France, alors qu’il ne représente que 1,5 % de la population étudiante nationale. C’est dans cette optique de renforcement de l’internationalisation de l’ESC que le ministère de la Culture a fait son entrée dans le groupement d’intérêt public (GIP) de l’Agence Erasmus+ France / Education Formation en 2021. En sus des bourses Erasmus, le ministère de la Culture attribue des financements complémentaires permettant de doter les élèves boursiers en mobilité. Sur le programme 361, 2,1 M€ sont dédiés à ce soutien annuellement. Les établissements de l’ESC accueillent 17 % d’étudiants étrangers parmi leurs étudiants. II. Les établissements d’enseignement supérieur culture
 
-###### 1. La structure juridique des établissements Etablissements publics nationaux
-
 <!-- tableau id=p294-t591 pages=294-295 -->
-\1. La structure juridique des établissements Etablissements publics nationaux
+- **Titre** : 1. La structure juridique des établissements Etablissements publics nationaux
 
 | Programme | Opérateur | Statut | Direction de tutelle |
 | --- | --- | --- | --- |
@@ -6453,7 +6393,7 @@ Les écoles ayant un statut d’établissement public à caractère scientifique
 Les écoles d’enseignement supérieur du MTECT conduisent une politique d’ouverture européenne et internationale. En effet, elles accueillent des étudiants étrangers provenant de nombreux pays à travers le monde, notamment à travers la mise en place de doubles diplômes avec des universités étrangères qui recherchent et apprécient la formation d’ingénieurs « à la française ». Par ailleurs, afin de répondre aux critères de la CTI, elles incitent leurs élèves à effectuer une partie de leur formation à l’étranger (stages, doubles diplômes, etc.). Elles renforcent leurs exigences sur le niveau d’anglais. Elles accueillent également des enseignants et des chercheurs étrangers. On notera ainsi l’implication de l’ENPC dans le projet d’’université européenne EELISA (European Engineering Learning Innovation Science Alliance). Présentation des différents établissements supérieurs
 
 <!-- tableau id=p299-t330 pages=299 -->
-• La structure juridique des établissements :
+- **Titre** : • La structure juridique des établissements :
 
 | Établissement | Statut | Part des élèves fonctionnaires | Opérateur | Programme de rattachement |
 | --- | --- | --- | --- | --- |
@@ -7009,10 +6949,8 @@ Le Code du Sport identifie explicitement les établissements publics de formatio
 
 - les 17 centres de ressources, d'expertise et de performance sportive (CREPS). La loi n°2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République introduit une réforme concernant la répartition des missions et des compétences entre l’État et les Régions ayant des effets sur l’activité formation des CREPS. Dans le cadre de cette répartition, une classification des formations à conduire au niveau national (part nationale de formation – PNFO) et au niveau régional (part régionale de formation – PRFO) a été définie par la circulaire du 5 mai 2015 relative aux priorités du service public de formation du ministère de la Ville de la Jeunesse et des Sports et à la contribution des établissements publics de formation au service régional de formation (SPRF). Le niveau national répond aux politiques publiques, aux pratiques en environnement spécifique, aux formations rares que seuls les établissements publics peuvent supporter et la filière diplômante « JEPS » (diplômes de la jeunesse, des sports et de l’éducation populaire) de niveau 5 et 6. Le niveau régional, traduit l’activité formation de proximité élaborée avec les différents acteurs locaux ainsi qu’une adaptation aux besoins émergents, urgents et singuliers. Elle contribue fortement à la structuration des territoires.
 
-###### Représentativité en pourcentage des activités formations relevant de la PNFO et de la PRFO en 2021 :
-
 <!-- tableau id=p336-t512 pages=336 -->
-Représentativité en pourcentage des activités formations relevant de la PNFO et de la PRFO en 2021 :
+- **Titre** : Représentativité en pourcentage des activités formations relevant de la PNFO et de la PRFO en 2021 :
 
 | NOMBRE de SESSIONS | PNFO › 1 000 soit 64 % | PRFO › 571 soit 36 % |
 | --- | --- | --- |
@@ -7042,10 +6980,8 @@ Sur les 1571 sessions de formation organisées par les établissements, 837 rel�
 
 D’un point de vue géographique, sur les 15 738 stagiaires, 67 % proviennent de la région d’origine des établissements, 30 % d’une autre région et 3 % dont l’origine n’est pas connue.
 
-###### Enquête annuelle sur l'activité des établissements Formations aux diplômes de tous niveaux du ministère des sports et des jeux olympiques et paralympiques, se déroulant dans les établissements en 2021
-
 <!-- tableau id=p338-t480 pages=338 -->
-Enquête annuelle sur l'activité des établissements Formations aux diplômes de tous niveaux du ministère des sports et des jeux olympiques et paralympiques, se déroulant dans les établissements en 2021
+- **Titre** : Enquête annuelle sur l'activité des établissements Formations aux diplômes de tous niveaux du ministère des sports et des jeux olympiques et paralympiques, se déroulant dans les établissements en 2021
 
 | Établissements | Niveau 3 (CP JEPS) | Niveau 4 (BP JEPS) | Niveau post-bac (5 et 6/DE et DES JEPS). | Totaux |
 | --- | --- | --- | --- | --- |
@@ -7056,9 +6992,9 @@ Enquête annuelle sur l'activité des établissements Formations aux diplômes d
 | INSEP | - | 16 | 55 | 71 |
 | Total écoles et instituts | 0 | 124 | 379 | 503 |
 | Total général | 36 | 5167 | 2332 | 7535 |
-<!-- /tableau -->
 
-N.B : À ces 7 535 stagiaires, il convient de rajouter les 5 423 stagiaires des diplômes de la montagne (-DEMM- principalement des niveau 5 et 6), les 303 certificats complémentaires, ainsi que les 346 stagiaires du GIP Sport Bretagne pour obtenir le chiffre des 13 607 stagiaires sur les diplômes d’État.
+- **Note** : À ces 7 535 stagiaires, il convient de rajouter les 5 423 stagiaires des diplômes de la montagne (-DEMM- principalement des niveau 5 et 6), les 303 certificats complémentaires, ainsi que les 346 stagiaires du GIP Sport Bretagne pour obtenir le chiffre des 13 607 stagiaires sur les diplômes d’État.
+<!-- /tableau -->
 
 ###### Des perspectives et des enjeux
 
@@ -7752,10 +7688,8 @@ Par ailleurs, l’Institut de formation aux carrières administratives, sanitair
 <!-- p. 370 -->
 <!-- entete-page: 370 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2023 -->
 
-## Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2021 et prévision / LFI 2022
-
 <!-- tableau id=p370-t158 pages=370 -->
-Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2021 et prévision / LFI 2022
+- **Titre** : Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exécution 2021 et prévision / LFI 2022
 
 | Missions-Programmes | Exécution 2021 (M€) › AE | Exécution 2021 (M€) › CP | LFI 2022 (M€) › AE | LFI 2022 (M€) › CP | ETPT › 2021 | ETPT › 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7828,10 +7762,8 @@ Annexe 2 : Moyens consolidés consacrés à l’enseignement supérieur en exéc
 <!-- p. 372 -->
 <!-- entete-page: 372 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2023 -->
 
-## Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudiants 2021-2022
-
 <!-- tableau id=p372-t152 pages=372 -->
-Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudiants 2021-2022
+- **Titre** : Annexe 3 : Récapitulatif par mission des effectifs d’élèves et d’étudiants 2021-2022
 
 | Missions | Secteur public | Secteur privé | Total |
 | --- | --- | --- | --- |
@@ -8127,10 +8059,8 @@ ND: Non disponible
 <!-- p. 381 -->
 <!-- entete-page: PLF 2023 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 381 -->
 
-## Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
-
 <!-- tableau id=p381-t171 pages=381-384 -->
-Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
+- **Titre** : Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les politiques nationales de recherche et de formations supérieures
 
 | Nom de l'établissement | Sigle | Statut |
 | --- | --- | --- |
@@ -8199,10 +8129,8 @@ Annexe 4 : Liste des établissements entrant dans le champ du rapport sur les po
 
 ## Annexe 5 : Montant des droits d’inscription
 
-###### Panorama des droits d’inscription dans les formations d’enseignement supérieur Année 2022-2023 Textes de référence
-
 <!-- tableau id=p388-t216 pages=388-391 -->
-Panorama des droits d’inscription dans les formations d’enseignement supérieur Année 2022-2023 Textes de référence
+- **Titre** : Panorama des droits d’inscription dans les formations d’enseignement supérieur Année 2022-2023 Textes de référence
 
 | Nom de l'établissement | Textes prévoyant les droits d’inscription | Différenciation tarifaire pour les étudiants non UE |
 | --- | --- | --- |
@@ -8254,10 +8182,8 @@ Panorama des droits d’inscription dans les formations d’enseignement supéri
 
 ## Annexe 6 : Vague contractuelle C (2023)
 
-###### Sites et établissements publics – Projet -
-
 <!-- tableau id=p392-t172 pages=392 -->
-Sites et établissements publics – Projet -
+- **Titre** : Sites et établissements publics – Projet -
 
 | Site Bourgogne Franche-Comté | COMUE Université Bourgogne Franche-Comté (UBFC) | Université de Bourgogne (Dijon) Établissement membre de la Comue UBFC |
 | --- | --- | --- |
@@ -8296,10 +8222,8 @@ Sites et établissements publics – Projet -
 |  |  | Université de Nouvelle Calédonie |
 <!-- /tableau -->
 
-###### EESPIG
-
 <!-- tableau id=p393-t437 pages=393 -->
-EESPIG
+- **Titre** : EESPIG
 
 |  |
 | --- |
@@ -8480,10 +8404,8 @@ La Chaire « S’entendre », lancée en 2020 en partenariat avec le groupe CLEN
 <!-- p. 407 -->
 <!-- entete-page: PLF 2023 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 407 -->
 
-## Annexe 8 : La liste des organismes de recherche (principaux organismes sous la tutelle du MESR)
-
 <!-- tableau id=p407-t161 pages=407 -->
-Annexe 8 : La liste des organismes de recherche (principaux organismes sous la tutelle du MESR)
+- **Titre** : Annexe 8 : La liste des organismes de recherche (principaux organismes sous la tutelle du MESR)
 
 | Nom de l’établissement | Sigle | Statut |
 | --- | --- | --- |
@@ -8513,19 +8435,17 @@ Annexe 8 : La liste des organismes de recherche (principaux organismes sous la t
 | ››› Institut de recherche pour le développement | IRD | EPST |
 | ››› Institut de radioprotection et de sureté nucléaire | IRSN | EPIC |
 | › Universcience |  | EPIC |
-<!-- /tableau -->
 
-NB : liste non exhaustive en l’absence de définition légale ou réglementaire de la notion d’organisme de recherche. Pour cette liste, le critère principal retenu est le financement de la structure et/ou sa participation au conseil d’administration du MESR.
+- **Note** : liste non exhaustive en l’absence de définition légale ou réglementaire de la notion d’organisme de recherche. Pour cette liste, le critère principal retenu est le financement de la structure et/ou sa participation au conseil d’administration du MESR.
+<!-- /tableau -->
 
 <!-- p. 408 -->
 <!-- entete-page: 408 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES PLF 2023 -->
 
 ## Annexe 9 : Liste des OSI, IR*, IR, Projets
 
-## Composition de la Feuille de route nationale des infrastructures de recherche (édition 2021)
-
 <!-- tableau id=p408-t176 pages=408-416 -->
-Composition de la Feuille de route nationale des infrastructures de recherche (édition 2021)
+- **Titre** : Composition de la Feuille de route nationale des infrastructures de recherche (édition 2021)
 
 | Domaine scientifique principal | Domaine(s) scientifique(s) secondaire(s) | Acronyme | Titre complet de l’infrastructure | Type | ESFRI |
 | --- | --- | --- | --- | --- | --- |
@@ -8646,10 +8566,8 @@ Composition de la Feuille de route nationale des infrastructures de recherche (�
 
 ## Glossaire des sigles
 
-## A
-
 <!-- tableau id=p417-t206 pages=417-418 -->
-A
+- **Titre** : A
 
 |  |  |
 | --- | --- |
@@ -9005,10 +8923,8 @@ DEE Evaluation des établissements DEF Evaluation des formations DEI Europe et I
 <!-- p. 423 -->
 <!-- entete-page: PLF 2023 Rapport sur les politiques nationales de recherche et de formations supérieures ANNEXES 423 -->
 
-## M
-
 <!-- tableau id=p423-t131 pages=423-425 -->
-M
+- **Titre** : M
 
 |  |  |
 | --- | --- |

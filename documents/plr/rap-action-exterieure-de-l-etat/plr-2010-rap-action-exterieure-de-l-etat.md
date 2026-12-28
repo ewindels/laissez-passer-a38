@@ -37,7 +37,6 @@ errata: []
 # ACTION EXTÉRIEURE DE L’ÉTAT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -207,10 +206,8 @@ La dimension interministérielle est une composante fondamentale de la réforme 
 
 ### OBJECTIF : Construire l’Europe
 
-### Indicateur 105-1.1 : Présence des Français et usage du français dans l’Union européenne
-
 <!-- tableau id=p013-t660 pages=13 -->
-Indicateur 105-1.1 : Présence des Français et usage du français dans l’Union européenne
+- **Titre** : Indicateur 105-1.1 : Présence des Français et usage du français dans l’Union européenne
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 105) | Unité | Réalisation 2010 |
 | --- | --- | --- |
@@ -223,10 +220,8 @@ Indicateur 105-1.1 : Présence des Français et usage du français dans l’Unio
 
 ### OBJECTIF : Assurer un service diplomatique efficient et de qualité
 
-### Indicateur 105-4.1 : Taux de dématérialisation des procédures
-
 <!-- tableau id=p014-t176 pages=14 -->
-Indicateur 105-4.1 : Taux de dématérialisation des procédures
+- **Titre** : Indicateur 105-4.1 : Taux de dématérialisation des procédures
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 4 du programme n° 105) | Unité | Réalisation 2010 |
 | --- | --- | --- |
@@ -238,10 +233,8 @@ Indicateur 105-4.1 : Taux de dématérialisation des procédures
 
 ### OBJECTIF : Renforcer l’influence de la France en Europe et dans le monde
 
-### Indicateur 185-2.1 : Nombre d’inscrits dans les cursus francophones
-
 <!-- tableau id=p014-t332 pages=14 -->
-Indicateur 185-2.1 : Nombre d’inscrits dans les cursus francophones
+- **Titre** : Indicateur 185-2.1 : Nombre d’inscrits dans les cursus francophones
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 185) | Unité | Réalisation 2010 |
 | --- | --- | --- |
@@ -252,10 +245,8 @@ Indicateur 185-2.1 : Nombre d’inscrits dans les cursus francophones
 | Nombre de candidats aux certifications et tests de langue française | Nombre | 200 000 |
 <!-- /tableau -->
 
-### Indicateur 185-2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères.
-
 <!-- tableau id=p014-t463 pages=14 -->
-Indicateur 185-2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères.
+- **Titre** : Indicateur 185-2.2 : Augmentation de l’attractivité de la France en direction des élites étrangères.
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 185) | Unité | Réalisation 2010 |
 | --- | --- | --- |
@@ -502,10 +493,8 @@ Par ailleurs, un abondement en LFR a permis de compenser les besoins liés à l�
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t254 pages=24 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,10 +521,8 @@ Par ailleurs, un abondement en LFR a permis de compenser les besoins liés à l�
 <!-- p. 25 -->
 <!-- entete-page: PLR 2010 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 25 -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -564,10 +551,8 @@ Par ailleurs, un abondement en LFR a permis de compenser les besoins liés à l�
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -587,10 +572,8 @@ Par ailleurs, un abondement en LFR a permis de compenser les besoins liés à l�
 | Total des AE consommées |  |  | 544 501 990 | 309 429 957 | 106 653 075 | 845 728 588 | 9 057 |  | 1 806 322 667 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t510 pages=26 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -634,10 +617,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 28 -->
 <!-- entete-page: 28 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p028-t236 pages=28 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -664,10 +645,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p028-t674 pages=28 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2009 | Autorisations d’engagement › Prévues en LFI pour 2010 | Autorisations d’engagement › Ouvertes en 2010 | Crédits de paiement › Ouverts en 2009 | Crédits de paiement › Prévus en LFI pour 2010 | Crédits de paiement › Ouverts en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -681,20 +660,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
-
 <!-- tableau id=p029-t274 pages=29 -->
-DÉCRET POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
+- **Titre** : DÉCRET POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/05/2010 |  | 3 000 000 |  | 3 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p029-t382 pages=29 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -711,20 +686,16 @@ DÉCRET DE TRANSFERT
 | Total | 3 644 265 | 43 565 813 | 3 644 265 | 47 050 185 | 94 411 | 8 414 877 | 94 411 | 8 414 877 |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p029-t607 pages=29 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 15/12/2010 |  |  |  |  | 700 000 |  | 700 000 |  |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p029-t716 pages=29 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -736,10 +707,8 @@ DÉCRET D’AVANCE
 <!-- p. 30 -->
 <!-- entete-page: 30 Action de la France en Europe et dans le monde Programme n° 105 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p030-t150 pages=30 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -748,10 +717,8 @@ ARRÊTÉ DE REPORT
 | Total |  | 123 130 130 |  | 11 003 972 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p030-t279 pages=30 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,10 +764,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 31 -->
 <!-- entete-page: PLR 2010 Action de la France en Europe et dans le monde CRÉDITS DU PROGRAMME Programme n° 105 31 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p031-t137 pages=31 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -809,10 +774,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 74 830 000 |  | 74 830 000 |  | 7 433 318 |  | 7 433 318 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p031-t266 pages=31 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -824,10 +787,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p032-t236 pages=32 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1065,7 +1026,7 @@ Finalité : promouvoir et défendre les intérêts commerciaux de la France et d
 ### INDICATEUR 2.1 : Evaluation de la politique de sécurité et de défense
 
 <!-- tableau id=p040-t487 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1106,7 +1067,7 @@ Cet indicateur est modifié dans le PAP 2011 et s’intitule désormais « Taux 
 ### INDICATEUR 2.2 : Veiller à la sécurité des Français à l’étranger
 
 <!-- tableau id=p041-t148 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1400,7 +1361,7 @@ Bilan 2010 :
 ### INDICATEUR 3.1 : Présence des Français et usage du français dans les organisations internationales
 
 <!-- tableau id=p052-t426 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1466,7 +1427,7 @@ Bilan 2010 : le budget consacré au déploiement d’experts français a connu u
 ### INDICATEUR 3.2 : Evaluation du poids politique de la France dans les organisations internationales
 
 <!-- tableau id=p053-t655 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1590,7 +1551,7 @@ Au titre de l’année 2010, l’ouverture de la procédure CEF n’a concerné 
 ### INDICATEUR 4.2 : Efficience de la fonction support
 
 <!-- tableau id=p058-t688 pages=58 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1646,7 +1607,7 @@ Les augmentations de dépenses non prévues (investissements avancés dans la mo
 ### INDICATEUR 4.3 : Contrôle de gestion
 
 <!-- tableau id=p059-t552 pages=59 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1672,10 +1633,8 @@ Il a permis de fixer un objectif  de généralisation de la démarche de pilotag
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p060-t221 pages=60 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1700,7 +1659,7 @@ Il a permis de fixer un objectif  de généralisation de la démarche de pilotag
 <!-- /tableau -->
 
 <!-- tableau id=p060-t569 pages=60 -->
-(*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1726,10 +1685,9 @@ Il a permis de fixer un objectif  de généralisation de la démarche de pilotag
 | Prestations sociales et allocations diverses | 3 883 931 | 4 136 161 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p061-t241 pages=61 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p061-t241 pages=61 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1805,7 +1763,7 @@ La consommation de militaires hors budget, catégorie G4 (coopération militaire
 ### Crédits ouverts
 
 <!-- tableau id=p063-t490 pages=63 -->
-La LFI 2010 pour le ministère des Affaires étrangères et européennes était de 1.039,33 M€. Elle a connu les mouvements suivants en gestion :
+- **Titre** : La LFI 2010 pour le ministère des Affaires étrangères et européennes était de 1.039,33 M€. Elle a connu les mouvements suivants en gestion :
 
 |  |  |
 | --- | --- |
@@ -1834,7 +1792,7 @@ Le reliquat de 1,1 M€ de crédits non utilisés résulte :
 Depuis 2006, le PLF est établi sur la base de coûts moyens différenciés par programme et par catégorie d’emplois LOLF.
 
 <!-- tableau id=p064-t329 pages=64 -->
-Au vu de l’exécution 2010, les coûts moyens ministériels (hors prestations sociales) par catégorie de personnels sont les suivants :
+- **Titre** : Au vu de l’exécution 2010, les coûts moyens ministériels (hors prestations sociales) par catégorie de personnels sont les suivants :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 hors CAS | Catégorie 22 CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -1858,7 +1816,7 @@ La consommation des crédits sur le titre 2 s’établit à 99,94% des crédits 
 Le solde par rapport aux crédits ouverts s’élève à 0,36 M€ (soit 0,06%). Il résulte notamment de marges prudentielles conservées à la fois au niveau du programme et au niveau des postes pour la rémunération des personnels de droit local. Coûts moyens
 
 <!-- tableau id=p064-t697 pages=64 -->
-Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 105 (hors prestations sociales) par catégorie de personnel sont les suivants :
+- **Titre** : Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 105 (hors prestations sociales) par catégorie de personnel sont les suivants :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 hors CAS | Catégorie 22 CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -1874,10 +1832,8 @@ Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 105 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p065-t162 pages=65 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP au 31/12/2010 |
 | --- | --- | --- |
@@ -1890,10 +1846,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 8 071 | 8 030 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p065-t324 pages=65 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
@@ -1908,10 +1862,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Nota : les outils de gestion du MAEE ne permettent pas de suivre la consommation des ETPT par action. La consommation constatée sur le programme est donc ventilée au prorata des effectifs par actions prévus dans le PAP.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p065-t533 pages=65 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés ETP | Ratios gestionnaires / effectifs gérés ETP | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › intégralement | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › partiellement | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
@@ -1944,10 +1896,8 @@ Enfin, la gestion administrative des agents assurée par les gestionnaires conce
 
 Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p066-t412 pages=66 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -2004,10 +1954,8 @@ La hausse de la valeur du point fonction publique au 1er juillet 2010 (+0,5%) a 
 
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008, a été versée à 60 agents du ministère pour un coût de 0,06 M€, dont 0,03 M€ pour le seul programme 105.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p067-t594 pages=67 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -2026,10 +1974,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 <!-- p. 68 -->
 <!-- entete-page: 68 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p068-t137 pages=68 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2009 | LFI 2010 | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -2043,10 +1989,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la contribution du programme 105 au CAS Pensions s’élève à 91 908 299 €, soit 73,6 % de la contribution de la mission  « Action extérieure de l’Etat » qui s’élève à 124 885 341 €. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du ministère (taux de 5,40 %) a été de 3,8 M€. Le montant de la cotisation employeur au Fonds national d’aide au logement a été de 0,7 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p068-t367 pages=68 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 |  | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2062,10 +2006,8 @@ PRESTATIONS SOCIALES
 
 Nota bene : les bénéficiaires indiqués dans le tableau supra sont des effectifs physiques. Les dépenses au titre des prestations sociales ont représenté un montant de 3,5 M€ pour 2010 pour la seule PSOP et la HPSOP « traditionnelle » (ex : chômage) et enregistre une baisse de 4% par rapport à 2009. La rubrique « Autres » comprend l’ensemble des dépenses non listées dans le tableau. Elles correspondent entre autres à des prestations facultatives (aides individuelles au logement, allocations pour enfants handicapés) mais également aux dépenses réalisées pour les militaires et les agents de droit local. Pour ces deux catégories d’agents, les prestations sociales sont déterminées par les postes à l’étranger et le nombre des bénéficiaires n’est pas connu.
 
-### ACTION SOCIALE
-
 <!-- tableau id=p068-t668 pages=68 -->
-ACTION SOCIALE
+- **Titre** : ACTION SOCIALE
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2093,10 +2035,8 @@ La dépense de prévention représente uniquement le coût de la médecine de pr
 
 Les autres types de dépenses, soit 219 987 €, concernent uniquement le coût de la réservation de 20 berceaux  dans la crèche créée à l’initiative du ministère près du site de La Convention à Paris. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p069-t532 pages=69 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Services déconcentrés | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2113,7 +2053,7 @@ INDICATEURS IMMOBILIERS
 | + | 11 | Ratio entretien lourd * / SUB (parc domanial et quasi-propriété) | € / m2 | AE 0 CP 0 | AE 1,56 CP 1,46 | AE 1,45 CP 1,36 |
 | + | 12 | Coût des travaux structurants | € | AE - CP - | AE - CP - | AE - CP - |
 
-* Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État".
+- **Note** : * Y compris les crédits d'entretien lourd financés sur le BOP ministériel du CAS "Gestion du patrimoine immobilier de l'État".
 <!-- /tableau -->
 
 <!-- p. 70 -->
@@ -2134,10 +2074,8 @@ L'entretien lourd est financé  sur les  produits de cessions. Les crédits ment
 <!-- p. 71 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 71 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p071-t184 pages=71 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2167,9 +2105,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 221 277 222 |
 | AE reportées sur 2011 |  | 133 221 012 |
 | CP reportés sur 2011 |  | 28 716 716 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -2188,10 +2126,8 @@ Les engagements non couverts par des paiements à la fin de l’année 2010 conc
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Coordination de l’action diplomatique
-
 <!-- tableau id=p072-t204 pages=72 -->
-ACTION n° 01 : Coordination de l’action diplomatique
+- **Titre** : ACTION n° 01 : Coordination de l’action diplomatique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2201,10 +2137,8 @@ ACTION n° 01 : Coordination de l’action diplomatique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p072-t353 pages=72 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2378,10 +2312,8 @@ Consommation AE : 3,5 M€ Consommation CP : 3,8 M€ Les crédits alloués au C
 
 - de la crise politique en Côte d’Ivoire en décembre (101 534,68 euros).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p075-t723 pages=75 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2391,10 +2323,8 @@ DÉPENSES D’INVESTISSEMENT
 <!-- p. 76 -->
 <!-- entete-page: 76 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t150 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2424,10 +2354,8 @@ L’essentiel de la dotation (0,8 M€) a été consacrée aux subventions à de
 <!-- p. 77 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 77 -->
 
-### ACTION n° 02 : Action européenne
-
 <!-- tableau id=p077-t147 pages=77 -->
-ACTION n° 02 : Action européenne
+- **Titre** : ACTION n° 02 : Action européenne
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2437,10 +2365,8 @@ ACTION n° 02 : Action européenne
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p077-t297 pages=77 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2449,20 +2375,16 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les dépenses relatives aux actions d’information et de communication du cabinet du ministre chargé des Affaires européennes, budgétées à hauteur de 0,8 M€, ont été exécutées pour un montant de 0,02 M€ en AE et en CP. Il s’agit essentiellement de factures d’imprimerie pour la confection de documents destinés à la promotion de l’Europe. Ce faible montant s’explique par la priorité accordée aux subventions destinées aux associations. Les crédits consacrés au fonctionnement du Secrétariat franco-allemand de défense et de sécurité représentent 0,03 M€ en AE et en CP. Ils ont servis à régler des dépenses nécessaires au fonctionnement de ce secrétariat (téléphonie, petites fournitures). La contribution au fonds d’expertise de l’Union européenne, budgétée sur le titre 6, est comptabilisée  sur le titre 3. Elle s’élève à 1,22 M€.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p077-t543 pages=77 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État |  | -400 |  | 0 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t665 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2506,10 +2428,8 @@ Les dépenses d’intervention intègrent notamment :
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p078-t719 pages=78 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2575,10 +2495,8 @@ Le budget des principales organisations s’établit comme suit :
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p080-t714 pages=80 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2596,10 +2514,8 @@ Le montant des crédits dédiés à l’appui logistique de l’assistance techn
 
 - le fonctionnement de l’administration centrale de la Direction de la coopération de sécurité et de défense. La légère baisse des effectifs (2%) des coopérants militaires en poste à l’étranger a favorisé ces économies. Toutefois, cet effort reste menacé par la hausse du coût des carburants et des tarifs de transport aérien.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p081-t292 pages=81 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2641,10 +2557,8 @@ Cette somme a été affectée au plan SAHEL, qui reste une priorité constante, 
 
 Cet abondement a permis d’améliorer les conditions de gestion des projets relatifs à l’expertise auprès des armées, au renforcement de l’État de droit et de la sécurité intérieure, à l’appui au commandement et au renforcement des capacités opérationnelles.
 
-### ACTION n° 06 : Soutien
-
 <!-- tableau id=p082-t494 pages=82 -->
-ACTION n° 06 : Soutien
+- **Titre** : ACTION n° 06 : Soutien
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2654,10 +2568,8 @@ ACTION n° 06 : Soutien
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t643 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2678,10 +2590,8 @@ Pour ce qui concerne l’écart en AE, il s’agit d’un problème de consolida
 
 ### FONCTIONNEMENT COURANT DES SERVICES D’ADMINISTRATION CENTRALE
 
-#### Consommation en AE : 23,6 M€ Consommation en CP : 22,4 M€
-
 <!-- tableau id=p083-t174 pages=83 -->
-Consommation en AE : 23,6 M€ Consommation en CP : 22,4 M€
+- **Titre** : Consommation en AE : 23,6 M€ Consommation en CP : 22,4 M€
 
 |  | LFI 2010 › AE | LFI 2010 › CP | Exécution 2010 › AE | Exécution 2010 › CP |
 | --- | --- | --- | --- | --- |
@@ -2740,7 +2650,7 @@ Le ministère a par ailleurs accentué la contrainte sur l’agence de voyages e
 ### Fonctionnement de l’agence de voyages
 
 <!-- tableau id=p084-t293 pages=84 -->
-En 2010, les frais d’agence enregistrés ont été plus élevés que le montant de LFI car il a fallu apurer le solde restant du compte d’exploitation 2009. Archives
+- **Titre** : En 2010, les frais d’agence enregistrés ont été plus élevés que le montant de LFI car il a fallu apurer le solde restant du compte d’exploitation 2009. Archives
 
 |  | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -2764,7 +2674,7 @@ Par ailleurs, la valise diplomatique est amenée à assurer des transports excep
 ### RESSOURCES HUMAINES
 
 <!-- tableau id=p084-t654 pages=84 -->
-Consommation en AE : 7,6 M€ Consommation en CP : 7,7 M€ Formation
+- **Titre** : Consommation en AE : 7,6 M€ Consommation en CP : 7,7 M€ Formation
 
 |  | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -2783,7 +2693,7 @@ La sous-consommation observée en 2010 s’explique par :
 \1. la non reconduction en 2010 de la formation de deux mois destinée à 20/25 agents de l'encadrement supérieur du MAEE à l’Institut diplomatique et consulaire ; 2. une surestimation des coûts de la première session de formation initiale des diplomates à l'Institut diplomatique et consulaire : les dépenses de voyages et missions avaient en effet été programmées sur ce budget ; 3. de moindres abondements des postes en cours d'année ; 4. le maintien de notre formation interne à la sécurité (alors qu'il avait été envisagé d'en externaliser le portage). Action sociale
 
 <!-- tableau id=p085-t241 pages=85 -->
-LFI Exécution
+- **Titre** : LFI Exécution
 
 |  | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -2806,10 +2716,8 @@ L’exécution de dépense s’élève à 5,6 M€ en AE et 5,7 M€ en CP. L’
 
 ### IMMOBILIER
 
-#### Consommation en AE : 46,6 M€ Consommation en CP : 48,0 M€
-
 <!-- tableau id=p085-t510 pages=85 -->
-Consommation en AE : 46,6 M€ Consommation en CP : 48,0 M€
+- **Titre** : Consommation en AE : 46,6 M€ Consommation en CP : 48,0 M€
 
 |  | LFI 2010 › AE | LFI 2010 › CP | Exécution 2010 › AE | Exécution 2010 › CP |
 | --- | --- | --- | --- | --- |
@@ -2850,10 +2758,8 @@ Le ministère a bénéficié d’un dégel de crédits afin de pouvoir régler l
 
 ### SÉCURITÉ
 
-#### Consommation en AE : 33,3 M€ Consommation en CP : 33,1 M€
-
 <!-- tableau id=p086-t389 pages=86 -->
-Consommation en AE : 33,3 M€ Consommation en CP : 33,1 M€
+- **Titre** : Consommation en AE : 33,3 M€ Consommation en CP : 33,1 M€
 
 |  | LFI 2010 › AE | LFI 2010 › CP | Exécution 2010 › AE | Exécution 2010 › CP |
 | --- | --- | --- | --- | --- |
@@ -2903,10 +2809,8 @@ Le montant de l’exécuté (6,4 M€) est supérieur au montant de la LFI (5,5 
 
 ### INFORMATIQUE
 
-#### Consommation en AE : 46,9 M€ Consommation en CP : 38,5 M€
-
 <!-- tableau id=p087-t392 pages=87 -->
-Consommation en AE : 46,9 M€ Consommation en CP : 38,5 M€
+- **Titre** : Consommation en AE : 46,9 M€ Consommation en CP : 38,5 M€
 
 |  | LFI 2010 › AE | LFI 2010 › CP | Exécution 2010 › AE | Exécution 2010 › CP |
 | --- | --- | --- | --- | --- |
@@ -2988,10 +2892,8 @@ La DSI renforce sa politique de sécurité (programme sécurité +) :
 
 - spécification et élaboration du dossier de consultation pour mettre en place un catalogue de services, définir et introduire un suivi de projet normalisé et prendre en compte les actions de communication relatives aux nouveaux projets.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p088-t500 pages=88 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3004,10 +2906,8 @@ L’écart en AE entre les données du tableau ci-dessus et les montants détail
 
 ### PARC AUTOMOBILE
 
-#### Consommation AE : 0,8 M€ Consommation CP : 0,4 M€
-
 <!-- tableau id=p088-t704 pages=88 -->
-Consommation AE : 0,8 M€ Consommation CP : 0,4 M€
+- **Titre** : Consommation AE : 0,8 M€ Consommation CP : 0,4 M€
 
 |  | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -3021,10 +2921,8 @@ Ces dépenses concernent l’achat de véhicules respectant les normes environne
 
 ### IMMOBILIER EN FRANCE
 
-#### Consommation AE : 0,2 M€ Consommation CP : 5,2 M€
-
 <!-- tableau id=p089-t166 pages=89 -->
-Consommation AE : 0,2 M€ Consommation CP : 5,2 M€
+- **Titre** : Consommation AE : 0,2 M€ Consommation CP : 5,2 M€
 
 |  | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -3035,10 +2933,8 @@ Le loyer du bâtiment de la Courneuve a été réglé à hauteur de 5,0 M€ en 
 
 ### INFORMATIQUE
 
-#### Consommation AE : 7,5 M€ Consommation CP : 3,9 M€
-
 <!-- tableau id=p089-t308 pages=89 -->
-Consommation AE : 7,5 M€ Consommation CP : 3,9 M€
+- **Titre** : Consommation AE : 7,5 M€ Consommation CP : 3,9 M€
 
 |  | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -3049,7 +2945,7 @@ Consommation AE : 7,5 M€ Consommation CP : 3,9 M€
 <!-- /tableau -->
 
 <!-- tableau id=p089-t460 pages=89 -->
-Les montants correspondants aux achats de matériels se reportent du titre 5 vers le titre 3. ACTION n° 07 : Réseau diplomatique
+- **Titre** : Les montants correspondants aux achats de matériels se reportent du titre 5 vers le titre 3. ACTION n° 07 : Réseau diplomatique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3059,10 +2955,8 @@ Les montants correspondants aux achats de matériels se reportent du titre 5 ver
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p089-t609 pages=89 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3146,10 +3040,8 @@ Afrique - Océan indien
 
 fonctionnement courant gratification des stagiaires entretien, maintenance frais de représentation consommables informatiques petits matériels voyages et missions statutaires formation linguistique
 
-### IMMOBILIER
-
 <!-- tableau id=p091-t424 pages=91 -->
-IMMOBILIER
+- **Titre** : IMMOBILIER
 
 | Immobilier à l’étranger | AE | CP |
 | --- | --- | --- |
@@ -3166,10 +3058,8 @@ En 2010, les dépenses de locations à l’étranger étaient dotées de 18,3 M�
 
 L'enveloppe voyages et ICR était dotée de 23,8 M€ en LFI, soit 22,8 M€ en PBI après application de la réserve légale. Cette dotation a été consommée à hauteur de 92 % (21,05 M€). Le nombre de mouvements de mise en route des agents à l'étranger a baissé, notamment du fait de la poursuite de l’application de la révision générale des politiques publiques (RGPP). Cela représente 397 mouvements en moins en 2010 par rapport à 2009. Le reliquat a financé la contribution du ministère au «Grand emprunt » à hauteur de 0,8 M€ et un redéploiement de 0,7 M€ en fin d’exercice budgétaire. 3,18 M€ ont été dépensés au titre des voyages de mutations et 17,87 M€ au titre des déménagements et autres remboursements aux agents (préfinancement des billets de mutation et de rupture d’établissement, fret des volontaires internationaux et des agents relevant de la convention franco-tunisienne) pour une valeur de 0,47 M€.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p092-t309 pages=92 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3188,10 +3078,8 @@ Les dépenses d’équipement de titre 5 s’élèvent à 2,9 M€ en AE et CP. 
 
 Les dépenses d’investissement immobilier (entretien lourd), en France et à l’étranger, sont désormais financées par les produits de cession immobilière alimentant le compte d’affectation spéciale (CAS) « Gestion du patrimoine immobilier de l’Etat ». Aucun crédit d’investissement immobilier n’était donc prévu sur le programme 105. Toutefois, des dépenses ont été effectuées sur ce titre à hauteur de 2,9 M€. En effet, des travaux d’urgence étaient nécessaires après le séisme en Haïti. Ils ont été financés par un DDAI de 3 M€ qui n’a pu être entièrement mis en œuvre du fait des difficultés inhérentes aux travaux en zone post-séisme. 2,4 M € ont été consommés à ce titre. D’autre part, des dépenses liées à des opérations engagées sur le P105 avant le transfert au CAS ont été réglées en CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p092-t659 pages=92 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3203,20 +3091,16 @@ La comptabilisation de crédits d’intervention sur l’action 7 est due à une
 <!-- p. 93 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 93 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p093-t149 pages=93 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Prêts et avances |  | 53 886 |  | 53 886 |
 <!-- /tableau -->
 
-### ACTION n° 40 : Présidence française du G8/G20
-
 <!-- tableau id=p093-t294 pages=93 -->
-ACTION n° 40 : Présidence française du G8/G20
+- **Titre** : ACTION n° 40 : Présidence française du G8/G20
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3226,10 +3110,8 @@ ACTION n° 40 : Présidence française du G8/G20
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p093-t443 pages=93 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3378,10 +3260,8 @@ DÉVELOPPEMENT
 <!-- p. 95 -->
 <!-- entete-page: PLR 2010 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 95 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p095-t168 pages=95 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2010 Crédits directs y.c. FDC et ADP | LFI 2010 après ventilation interne | LFI 2010 après ventilation externe |
 | --- | --- | --- | --- |
@@ -3756,10 +3636,8 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t254 pages=107 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3778,10 +3656,8 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 | Total des AE consommées |  |  | 87 639 844 | 456 590 107 | 50 903 165 | 595 133 116 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p107-t502 pages=107 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3805,10 +3681,8 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p108-t255 pages=108 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3824,10 +3698,8 @@ INDICATEUR 3.2 Evaluation de la performance des opérateurs par rapport aux enga
 | Total des AE consommées |  |  | 84 092 901 | 446 842 483 | 62 997 689 |  | 593 933 073 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p108-t464 pages=108 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3865,10 +3737,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 110 -->
 <!-- entete-page: 110 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p110-t236 pages=110 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3892,10 +3762,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p110-t617 pages=110 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2009 | Autorisations d’engagement › Prévues en LFI pour 2010 | Autorisations d’engagement › Ouvertes en 2010 | Crédits de paiement › Ouverts en 2009 | Crédits de paiement › Prévus en LFI pour 2010 | Crédits de paiement › Ouverts en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3909,20 +3777,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p111-t274 pages=111 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 15/12/2010 |  |  |  |  | 550 000 |  | 550 000 |  |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p111-t382 pages=111 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3931,10 +3795,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  | 774 038 | 609 424 | 774 038 | 609 424 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p111-t511 pages=111 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3943,10 +3805,8 @@ ARRÊTÉ DE REPORT
 | Total |  | 244 440 |  | 2 679 124 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p111-t640 pages=111-112 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3969,10 +3829,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 112 -->
 <!-- entete-page: 112 Rayonnement culturel et scientifique Programme n° 185 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p112-t254 pages=112 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3982,10 +3840,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 9 273 000 |  | 5 135 761 |  | 6 526 346 |  | 6 151 971 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p112-t395 pages=112 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3997,10 +3853,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p113-t236 pages=113 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4046,7 +3900,7 @@ ACTION n° 05 : Service public d’enseignement à l’étranger
 ### INDICATEUR 1.1 : Fréquentation et efficience du site de l’ADIT dédié à la base de connaissances produite par les services scientifiques.
 
 <!-- tableau id=p115-t268 pages=115 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4320,7 +4174,7 @@ La formation universitaire, la recherche et le monde de l’entreprise sont bien
 ### INDICATEUR 3.1 : Dynamisation des ressources externes.
 
 <!-- tableau id=p123-t571 pages=123 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4402,7 +4256,7 @@ Il faut par ailleurs tenir compte de la diversité des domaines de compétence d
 ### INDICATEUR 3.2 : Evaluation de la performance des opérateurs par rapport aux engagements des contrats d’objectifs et de moyens.
 
 <!-- tableau id=p125-t209 pages=125 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4522,7 +4376,7 @@ Au regard des prévisions d'exécution du budget de l'Agence pour 2010, et du co
 ### INDICATEUR 3.3 : Coût moyen par élève pour l’État
 
 <!-- tableau id=p126-t419 pages=126 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4575,10 +4429,8 @@ La Direction Générale de la Mondialisation, du Développement et des Partenari
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p129-t221 pages=129 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4598,7 +4450,7 @@ La Direction Générale de la Mondialisation, du Développement et des Partenari
 <!-- /tableau -->
 
 <!-- tableau id=p129-t507 pages=129 -->
-(*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4624,10 +4476,9 @@ La Direction Générale de la Mondialisation, du Développement et des Partenari
 <!-- p. 130 -->
 <!-- entete-page: 130 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p130-t149 pages=130 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p130-t149 pages=130 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4651,7 +4502,7 @@ La consommation des crédits du titre 2 s’établit à 99,78 % des crédits ouv
 ### COÛTS MOYENS
 
 <!-- tableau id=p130-t638 pages=130 -->
-Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 185 (hors prestations sociales) par catégorie de personnel sont les suivants :
+- **Titre** : Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 185 (hors prestations sociales) par catégorie de personnel sont les suivants :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 hors CAS | Catégorie 22 CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -4666,10 +4517,8 @@ Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 185 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p131-t162 pages=131 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP au 31/12/2010 |
 | --- | --- | --- |
@@ -4682,10 +4531,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 1 173 | 1 154 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p131-t324 pages=131 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
@@ -4697,10 +4544,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Nota : les outils de gestion du MAEE ne permettent pas de suivre la consommation des ETPT par action. La consommation constatée sur le programme est donc ventilée au prorata des effectifs par actions prévus dans le PAP.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p131-t498 pages=131 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés ETP | Ratios gestionnaires / effectifs gérés ETP | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › intégralement | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › partiellement | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
@@ -4719,10 +4564,8 @@ Le ratio global gérants/gérés, qui s’établit à 2,22%, fait l’objet d’
 
 Les effectifs consacrés aux conditions de travail sont ceux de la Mission pour l’action sociale (MAS). Les ETP organisant la formation sont ceux du Département de la formation et de l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs administrant et gérant. Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec le ministère de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Tous les autres agents suscitent également tous les actes de gestion normale. Les agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAEE, même si leur carrière reste gérée par ailleurs par leur administration d’origine. Enfin, la gestion administrative des agents assurée par les gestionnaires concerne également des agents hors plafond d’emplois : 267 agents en disponibilité, 33 en congés parental, 160 détachés sortants, 15 en congés sans traitement et 135 agents affectés dans le cadre d’une convention de délégation de gestion au ministère chargé de l’immigration. Ces agents suscitent tous une activité de gestion administrative et statutaire, ceux qui sont affectés au ministère de l’immigration génèrent également au ministère des Affaires étrangères et européennes des activités d’affectation. Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p132-t388 pages=132 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -4769,10 +4612,8 @@ Nota sur les coûts d’entrée et de sortie : les outils à disposition du mini
 
 La hausse de la valeur du point fonction publique au 1er juillet 2010 (+0,5%) a représenté pour l’ensemble du ministère une dépense de 3,2 M€. L’extension en année pleine de l’augmentation de 2009 s’est élevée à 2,12 M€. Pour le seul programme 185, le coût est estimé à 0,2 M€ au titre de l’extension en année pleine de l’augmentation 2009 et à 0,1 M€ au titre de la hausse intervenue en 2010. L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008 a été versée à 60 agents du ministère un coût de 0,06 M€, dont 0,005 M€ pour le seul programme 185.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p133-t610 pages=133 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -4789,10 +4630,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 <!-- p. 134 -->
 <!-- entete-page: 134 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p134-t137 pages=134 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2009 | LFI 2010 | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -4810,10 +4649,8 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 
 Le montant de la cotisation employeur au Fonds national d’aide au logement a été de 0,1 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p134-t352 pages=134 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -5001,10 +4838,8 @@ Gouvernance - Droits de l'homme
 <!-- p. 138 -->
 <!-- entete-page: 138 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p138-t184 pages=138 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -5032,9 +4867,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 509 159 930 |
 | AE reportées sur 2011 |  | 343 714 |
 | CP reportés sur 2011 |  | 2 277 971 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -5049,10 +4884,8 @@ S'agissant des reports de crédits de paiements de 2010 sur 2011, 2 277 971 € 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Animation du réseau
-
 <!-- tableau id=p139-t204 pages=139 -->
-ACTION n° 01 : Animation du réseau
+- **Titre** : ACTION n° 01 : Animation du réseau
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5062,10 +4895,8 @@ ACTION n° 01 : Animation du réseau
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p139-t353 pages=139 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5073,10 +4904,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 10 148 755 | 12 497 585 | 10 148 755 | 12 757 585 |
 <!-- /tableau -->
 
-#### Le fonctionnement des SCAC et de l’administration centrale
-
 <!-- tableau id=p139-t454 pages=139 -->
-Le fonctionnement des SCAC et de l’administration centrale
+- **Titre** : Le fonctionnement des SCAC et de l’administration centrale
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5112,10 +4941,8 @@ Finlande, Slovaquie) qui entrainent une diminution des coûts de structure des �
 
 Malgré un impact de change défavorable ayant pour effet de diminuer les fonds de roulement des EAF, les crédits consommés au titre des dotations de fonctionnement des EAF ont néanmoins diminué de 15 % par rapport à 2009. Cette tendance confirme les efforts de rationalisation engagés par le MAEE, notamment dans le cadre des restructurations des EAF.
 
-#### Le soutien aux actions de coopération culturelle
-
 <!-- tableau id=p140-t288 pages=140 -->
-Le soutien aux actions de coopération culturelle
+- **Titre** : Le soutien aux actions de coopération culturelle
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5133,10 +4960,8 @@ L’écart observé entre le niveau de consommation des crédits en AE et en CP 
 
 ### SUBVENTIONS POUR CHARGE DE SERVICE PUBLIC
 
-#### Subvention pour charges de service public à CulturesFrance
-
 <!-- tableau id=p140-t621 pages=140 -->
-Subvention pour charges de service public à CulturesFrance
+- **Titre** : Subvention pour charges de service public à CulturesFrance
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5158,7 +4983,7 @@ Les crédits culturels exceptionnels ont permis d’aider à la création de l�
 A ces crédits s’ajoutent 260 000 € de reports de crédits de paiement 2009 au titre de la subvention de fonctionnement à Cultures France.
 
 <!-- tableau id=p141-t241 pages=141 -->
-Pour plus de détails, se référer à la partie « Opérateurs ». Subvention pour charge de service public à CampusFrance
+- **Titre** : Pour plus de détails, se référer à la partie « Opérateurs ». Subvention pour charge de service public à CampusFrance
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5172,10 +4997,8 @@ Une partie des crédits culturels exceptionnels (120 000 €) ont été affecté
 
 Pour plus de détails, se référer à la partie « Opérateurs ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p141-t420 pages=141 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5193,10 +5016,8 @@ Il s’agit de crédits de titre 6 initialement prévus sur l’action 02 et qui
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p141-t713 pages=141 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5210,10 +5031,8 @@ DÉPENSES D’INTERVENTION
 
 ### TRANSFERTS AUX MÉNAGES
 
-#### Bourses et assimilés
-
 <!-- tableau id=p142-t165 pages=142 -->
-Bourses et assimilés
+- **Titre** : Bourses et assimilés
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5224,7 +5043,7 @@ Bourses et assimilés
 On observe que les dépenses dédiées aux bourses dans le domaine de la culture et du français sont inférieures aux prévisions. Ceci s’explique par une mauvaise imputation initiale des crédits destinés aux stagiaires Français Langues Etrangères (FLE). En effet, cette ligne a été initialement imputée à tort sur la rubrique « Bourses » alors que les destinataires de ces stages sont des étudiants français désirant compléter leur formation de master en FLE et donc non éligibles aux bourses d’attractivité du programme 185. Ces crédits ont donc été consommés sur la ligne « échanges d’expertise » qui correspond mieux à ce type d’activité.
 
 <!-- tableau id=p142-t379 pages=142 -->
-Pour plus de détails sur les bourses mises en place par le ministère des Affaires étrangères et européennes, se référer à la partie « éléments transversaux ». Echanges d’expertises
+- **Titre** : Pour plus de détails sur les bourses mises en place par le ministère des Affaires étrangères et européennes, se référer à la partie « éléments transversaux ». Echanges d’expertises
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5252,10 +5071,8 @@ La différence entre AE et CP provient d’engagements passés en 2009 et liquid
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
-#### Les dotations pour opérations aux EAF
-
 <!-- tableau id=p143-t165 pages=143 -->
-Les dotations pour opérations aux EAF
+- **Titre** : Les dotations pour opérations aux EAF
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5293,10 +5110,8 @@ La différence entre AE et CP provient d’engagements passés en 2009 et liquid
 <!-- p. 144 -->
 <!-- entete-page: 144 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### TRANSFERTS AUX ENTREPRISES
-
 <!-- tableau id=p144-t152 pages=144 -->
-TRANSFERTS AUX ENTREPRISES
+- **Titre** : TRANSFERTS AUX ENTREPRISES
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5309,7 +5124,7 @@ Les transferts aux entreprises imputés sur l'action 02 concernent essentielleme
 Il est à souligner qu’aucune dépense n’avait été prévue sur cette catégorie. Le fait que des crédits y aient été consommés ne relève pas, à proprement parler, d'un problème de qualité comptable dans la mesure où les déterminants des opérations sont parfaitement compatibles avec l'imputation comptable ; mais par convention en administration centrale lors de l’élaboration du projet annuel de performance, ce type de dépenses est porté dans la catégorie « transfert aux autres collectivités ».
 
 <!-- tableau id=p144-t368 pages=144 -->
-La différence entre AE et CP provient d’engagements passés en 2009, dont la liquidation est intervenue en 2010. ACTION n° 04 : Echanges scientifiques, techniques et universitaires
+- **Titre** : La différence entre AE et CP provient d’engagements passés en 2009, dont la liquidation est intervenue en 2010. ACTION n° 04 : Echanges scientifiques, techniques et universitaires
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5319,10 +5134,8 @@ La différence entre AE et CP provient d’engagements passés en 2009, dont la 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p144-t518 pages=144 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5334,10 +5147,8 @@ DÉPENSES D’INTERVENTION
 
 ### TRANSFERTS AUX MÉNAGES
 
-#### Bourses et assimilés
-
 <!-- tableau id=p144-t680 pages=144 -->
-Bourses et assimilés
+- **Titre** : Bourses et assimilés
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5357,7 +5168,7 @@ Les dépenses dédiées aux bourses dans le domaine des échanges scientifiques 
 \3. Compte tenu du poids des récurrences des bourses dans leurs enveloppes de programmation certains postes préfèrent avoir recours aux bourses à coûts partagés ou aux échanges d’expertise (missions, invitations, programmes d’échanges scientifiques…) qu’ils considèrent comme des instruments plus flexibles car n’ayant pas d’impact sur leur enveloppe à moyen terme.
 
 <!-- tableau id=p145-t307 pages=145 -->
-Pour plus de détails sur les bourses mises en place par le ministère des Affaires étrangères et européennes, se référer à la partie « coûts synthétiques transversaux ». Echanges d’expertises
+- **Titre** : Pour plus de détails sur les bourses mises en place par le ministère des Affaires étrangères et européennes, se référer à la partie « coûts synthétiques transversaux ». Echanges d’expertises
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5390,10 +5201,8 @@ Les Partenariats Hubert Curien sont des programmes destinés à soutenir la mobi
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
-#### Les dotations pour opérations aux EAF
-
 <!-- tableau id=p146-t159 pages=146 -->
-Les dotations pour opérations aux EAF
+- **Titre** : Les dotations pour opérations aux EAF
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5422,10 +5231,8 @@ La consommation des crédits imputés sur la rubrique « Autres moyens bilatéra
 
 La différence entre AE et CP s’explique principalement par le report de 2010 sur 2011 en CP de 1,7 M€ au titre de la subvention à l’université franco-allemande.
 
-#### Volontariat international
-
 <!-- tableau id=p146-t745 pages=146 -->
-Volontariat international
+- **Titre** : Volontariat international
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5458,10 +5265,8 @@ Du fait d’un calendrier resserré en fin de gestion l’ensemble des engagemen
 
 ### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
-#### Coopération avec les collectivités territoriales
-
 <!-- tableau id=p147-t571 pages=147 -->
-Coopération avec les collectivités territoriales
+- **Titre** : Coopération avec les collectivités territoriales
 
 |  | Montant prévision LFI 2010 | Montant consommé en 2010 |
 | --- | --- | --- |
@@ -5478,10 +5283,8 @@ Enfin, 488 000 € ont été délégués directement aux préfectures, dont 23 0
 <!-- p. 148 -->
 <!-- entete-page: 148 Rayonnement culturel et scientifique Programme n° 185 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### TRANSFERTS AUX ENTREPRISES
-
 <!-- tableau id=p148-t179 pages=148 -->
-TRANSFERTS AUX ENTREPRISES
+- **Titre** : TRANSFERTS AUX ENTREPRISES
 
 |  | Montant prévision LFI 2009 | Montant consommé en 2009 |
 | --- | --- | --- |
@@ -5500,10 +5303,8 @@ Les transferts aux entreprises sur l'action 04 sont constituées essentiellement
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p148-t503 pages=148 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5529,10 +5330,8 @@ Afin de faire face à cet afflux d’élèves et dans un souci d’anticipation 
 
 En 2010, la contribution du MAEE au financement de l’activité des établissements, imputée sur le programme 185, représente 88% des dotations de l’Etat à l’AEFE. L'Agence perçoit par ailleurs des crédits sur le programme 151 au titre des bourses scolaires des élèves français. En raison de la prise en charge progressive des frais de scolarité des lycéens français, la dotation budgétaire annuelle globale consacrée à l’aide à la scolarité a fortement augmenté et s’élève en 2010 à 107,9 M€ (cf. indicateur 3.3 « coût moyen par élève pour l’Etat ») soit une augmentation de 129 % sur la période 2006-2010.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p149-t481 pages=149 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5546,10 +5345,8 @@ Ces crédits concernent les réserves parlementaires qui ont été versés à l�
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p150-t203 pages=150 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5561,10 +5358,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les 15 604 305 € de crédits de transferts concernent CulturesFrance pour 259 000 €, l’association Egide pour 11 532 305 €, et le CNOUS pour 3 813 000 €. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p150-t456 pages=150 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5585,10 +5380,9 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 ### AEFE - AGENCE POUR L’ENSEIGNEMENT FRANÇAIS À L’ÉTRANGER
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p151-t250 pages=151 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p151-t250 pages=151 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5613,7 +5407,7 @@ Les transferts de 2 580 894 € sur le programme 209 correspondent aux bourses d
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p151-t644 pages=151 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5633,7 +5427,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 152 Rayonnement culturel et scientifique Programme n° 185 OPÉRATEURS PLR 2010 -->
 
 <!-- tableau id=p152-t144 pages=152 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Comptes financiers (1) | Ressources | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5659,8 +5453,9 @@ Le calcul de la CAF intègre des reprises sur amortissements et provisions, une 
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p152-t556 pages=152 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p152-t556 pages=152 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5681,10 +5476,8 @@ Cette répartition tient compte uniquement des charges décaissables, donc hors 
 <!-- p. 153 -->
 <!-- entete-page: PLR 2010 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 153 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p153-t137 pages=153 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision 2010 (2) | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -5727,10 +5520,9 @@ Un contrat d’objectifs entre l’Agence et sa tutelle a été adopté par le c
 
 ### SCIENTIFIQUES
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p154-t366 pages=154 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p154-t366 pages=154 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5749,7 +5541,7 @@ La subvention pour charges de service public versée par le MAEE à Campus Franc
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p154-t649 pages=154 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5769,7 +5561,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2010 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 155 -->
 
 <!-- tableau id=p155-t157 pages=155 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Comptes financiers (1) | Ressources | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5785,8 +5577,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p155-t516 pages=155 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p155-t516 pages=155 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5796,10 +5589,8 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 
 Cette répartition tient compte uniquement des charges décaissables (exclusion du compte 68). Le montant des charges non décaissables s’élève à 77 K€ en prévisionnel et 109 K€ en réalisé.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p155-t650 pages=155 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision 2010 (2) | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -5865,10 +5656,9 @@ Le contrat d’objectifs et de performance n’a pas été élaboré pour 2010, 
 
 La lettre de mission au dirigeant de Campus France n’a en conséquence pas été adressée. CULTURESFRANCE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p157-t377 pages=157 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p157-t377 pages=157 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5898,7 +5688,7 @@ Sur les programmes 185 et 209 dépendant du MAEE, la différence entre la LFI 20
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p158-t166 pages=158 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5915,7 +5705,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à certification du commissaire aux comptes
 
 <!-- tableau id=p158-t357 pages=158 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Comptes financiers (1) | Ressources | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5931,8 +5721,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p158-t624 pages=158 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p158-t624 pages=158 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5945,10 +5736,8 @@ Cette répartition a été faite en tenant compte uniquement des charges décais
 <!-- p. 159 -->
 <!-- entete-page: PLR 2010 Rayonnement culturel et scientifique OPÉRATEURS Programme n° 185 159 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p159-t137 pages=159 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision 2010 (2) | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -6035,10 +5824,8 @@ Service public d’enseignement à l’étranger
 
 Service public d’enseignement à l’étranger
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p160-t625 pages=160 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2010 Crédits directs y.c. FDC et ADP | LFI 2010 après ventilation interne | LFI 2010 après ventilation externe |
 | --- | --- | --- | --- |
@@ -6241,10 +6028,8 @@ passeports biométriques à l’étranger. Aux termes du décret n°2010-926 du 
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p168-t254 pages=168 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6261,10 +6046,8 @@ passeports biométriques à l’étranger. Aux termes du décret n°2010-926 du 
 | Total des AE consommées |  |  | 198 534 350 | 12 072 371 | 1 709 373 | 128 064 035 | 340 380 129 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p168-t479 pages=168 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6286,10 +6069,8 @@ passeports biométriques à l’étranger. Aux termes du décret n°2010-926 du 
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p169-t255 pages=169 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6303,10 +6084,8 @@ passeports biométriques à l’étranger. Aux termes du décret n°2010-926 du 
 | Total des AE consommées |  |  | 192 553 236 | 15 262 529 | 139 768 | 105 182 892 |  | 313 138 425 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p169-t441 pages=169 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6341,10 +6120,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 171 -->
 <!-- entete-page: PLR 2010 Français à l’étranger et affaires consulaires CRÉDITS DU PROGRAMME Programme n° 151 171 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p171-t236 pages=171 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6369,10 +6146,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p171-t647 pages=171 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2009 | Autorisations d’engagement › Prévues en LFI pour 2010 | Autorisations d’engagement › Ouvertes en 2010 | Crédits de paiement › Ouverts en 2009 | Crédits de paiement › Prévus en LFI pour 2010 | Crédits de paiement › Ouverts en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6386,20 +6161,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p172-t274 pages=172 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 15/12/2010 | 550 000 |  | 550 000 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p172-t382 pages=172 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6408,10 +6179,8 @@ DÉCRET D’AVANCE
 | Total | 9 224 254 |  | 9 224 254 |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p172-t511 pages=172 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6420,10 +6189,8 @@ ARRÊTÉ DE REPORT
 | Total |  | 3 840 960 |  | 4 049 001 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p172-t640 pages=172-173 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6452,10 +6219,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 173 -->
 <!-- entete-page: PLR 2010 Français à l’étranger et affaires consulaires CRÉDITS DU PROGRAMME Programme n° 151 173 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p173-t326 pages=173 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6464,10 +6229,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 4 391 414 |  | 4 238 074 |  | 1 186 006 |  | 1 186 006 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p173-t455 pages=173 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6479,10 +6242,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p174-t236 pages=174 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6558,7 +6319,7 @@ ACTION n° 03 : Instruction des demandes de visa
 ### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p177-t256 pages=177 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6591,7 +6352,7 @@ Visas : le « Délai moyen de délivrance des visas de court séjour » : est un
 ### INDICATEUR 1.2 : Coût par type de document
 
 <!-- tableau id=p178-t148 pages=178 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6627,7 +6388,7 @@ Visas : ce coût (en charges de personnel uniquement) correspond à la moyenne p
 ### INDICATEUR 1.3 : Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p178-t690 pages=178 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6699,10 +6460,8 @@ En administration centrale, le nombre de documents délivrés par ETPT en exploi
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p182-t221 pages=182 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6720,7 +6479,7 @@ En administration centrale, le nombre de documents délivrés par ETPT en exploi
 <!-- /tableau -->
 
 <!-- tableau id=p182-t478 pages=182 -->
-(*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
+- **Titre** : (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6746,10 +6505,9 @@ En administration centrale, le nombre de documents délivrés par ETPT en exploi
 <!-- p. 183 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 183 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p183-t137 pages=183 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p183-t137 pages=183 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6777,7 +6535,7 @@ Le solde par rapport aux crédits ouverts s’élève à 0,23 M€ (soit 0,12 %)
 ### COÛTS MOYENS
 
 <!-- tableau id=p183-t635 pages=183 -->
-Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 151 (hors prestations sociales) par catégorie de personnel sont les suivants :
+- **Titre** : Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 151 (hors prestations sociales) par catégorie de personnel sont les suivants :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 hors CAS | Catégorie 22 CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -6792,10 +6550,8 @@ Au vu de l’exécution 2010, les coûts moyens constatés sur le programme 151 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p184-t162 pages=184 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP au 31/12/2010 |
 | --- | --- | --- |
@@ -6808,10 +6564,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 3 361 | 3 355 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p184-t324 pages=184 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -6822,10 +6576,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Nota : les outils de gestion du MAEE ne permettent pas de suivre la consommation des ETPT par action. La consommation constatée sur le programme est donc ventilée au prorata des effectifs par actions prévus dans le PAP.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p184-t479 pages=184 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés ETP | Ratios gestionnaires / effectifs gérés ETP | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › intégralement | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › partiellement | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
@@ -6844,10 +6596,8 @@ Le ratio global gérants/gérés, qui s’établit à 2,22 %, fait l’objet d�
 
 Les ETP organisant la formation sont ceux du Département de la formation et de l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs administrant et gérant. Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec le ministère de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Tous les autres agents suscitent également tous les actes de gestion normale. Les agents détachés sur emploi ou sur contrat génèrent autant d’actes de gestion au MAEE, même si leur carrière reste gérée par ailleurs par leur administration d’origine. Enfin, la gestion administrative des agents assurée par les gestionnaires concerne également des agents hors plafond d’emplois : 267 agents en disponibilité, 33 en congés parental, 160 détachés sortants, 15 en congés sans traitement et 135 agents affectés dans le cadre d’une convention de délégation de gestion au ministère chargé de l’immigration. Ces agents suscitent tous une activité de gestion administrative et statutaire, ceux qui sont affectés au ministère de l’immigration génèrent également au ministère des Affaires étrangères et européennes des activités d’affectation. Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p185-t375 pages=185 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -6903,10 +6653,8 @@ La hausse de la valeur du point fonction publique au 1er juillet 2010 (+0,5 %) a
 <!-- p. 187 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 187 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p187-t135 pages=187 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -6920,10 +6668,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 | Total | 4 835 |  | 1 174 638 | 1 178 529 |
 <!-- /tableau -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p187-t322 pages=187 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2009 | LFI 2010 | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -6941,10 +6687,8 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 
 Le montant de la cotisation employeur au Fonds national d’aide au logement a été de 0,2 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p187-t537 pages=187 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -6967,10 +6711,8 @@ La rubrique « Autres » comprend l’ensemble des dépenses non listées dans l
 <!-- p. 188 -->
 <!-- entete-page: 188 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p188-t184 pages=188 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -7000,9 +6742,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 1 003 803 |
 | AE reportées sur 2011 |  | 4 465 736 |
 | CP reportés sur 2011 |  | 4 424 022 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -7013,10 +6755,8 @@ Le solde de 1,003 M€ constaté à la fin 2010 correspond essentiellement une o
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
-
 <!-- tableau id=p189-t204 pages=189 -->
-ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
+- **Titre** : ACTION n° 01 : Offre d’un service public de qualité aux Français à l’étranger
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7026,10 +6766,8 @@ ACTION n° 01 : Offre d’un service public de qualité aux Français à l’ét
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p189-t353 pages=189 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7155,10 +6893,8 @@ Dotation en LFI 2010 : 0 € sur le titre 3 Consommation en AE : 0,02 M€ Conso
 
 Dotation LFI 2010 : 1,1 M€ Consommation AE : 0,90 M€ Consommation CP : 1,3 M€ Les actions finalisées en 2010 se résument essentiellement à des améliorations d’ordre technique du Registre mondial des Français établis hors de France et des applications Electis (gestion des listes électorales consulaires) ou Scola (gestion des demandes de bourses scolaires et dossiers AEFE) ainsi qu’à des opérations de maintenance réglementaire des applications du SCEC. De plus, la convocation des élections partielles de l’AFE a amené la signature de deux nouveaux avenants au marché ATOS dans le cadre du vote électronique. Le premier s’établit à 0,17 M€ (consommés en AE et en CP), au titre de la préparation et la gestion du nouveau scrutin pour l’élection partielle AFE 2010. Le second correspond une autre prestation au titre de la maintenance évolutive du logiciel pour les élections de 2012 (les AE ont été engagées dans leur totalité).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p193-t671 pages=193 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7173,10 +6909,8 @@ Le montant de 0,07 M€ correspond à deux marchés signés par la Direction au 
 
 Le montant de 0,05 M€ en AE et CP correspond quant à lui à une erreur d’imputation du consulat de Shanghai. En effet, ce montant a été imputé sur l’article d’exécution 21, qui correspond aux dépenses à l’étranger, alors qu’il aurait dû être imputé sur l’article 42, qui concerne les dépenses à l’étranger au titre du Fonds Européen pour les Frontières Extérieures. Il s’agit en l’occurrence de dépenses relevant de la rénovation des services des visas à Shanghai.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p194-t211 pages=194 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7204,7 +6938,7 @@ Dotation en LFI 2010 : 16,3 M€ Consommation AE : 15,1 M€ Consommation CP : 1
 | Secours occasionnels UE ("filet de sécurité") | 416 * | 0,29 |
 | TOTAL | 11 209 | 15,10 |
 
-* Afin de se mettre en conformité avec la réglementation européenne, le ministère a décidé de ne plus verser d'allocations non contributives (à l'exception des aides à l'enfance en détresse et à l'enfance handicapée) du CCPAS aux ressortissants français résidant en UE (hors NEM) et en AELE à compter d'avril 2010. Nos compatriotes doivent donc désormais s'adresser aux systèmes sociaux locaux. Dans le souci de répondre aux situations les plus sensibles et d'accompagner cette mutation, un dispositif d'accompagnement a été mis en place, sous la forme de la création d'un "filet de sécurité" qui a consisté à abonder l'enveloppe de secours occasionnels pour permettre d'apporter une aide financière à nos compatriotes qui se trouveraient en grande difficulté à la suite de l'application de cette mesure. Dans la pratique, ce dispositif concerne principalement les pays d'Europe du Sud (Andorre, Espagne, Grèce, Italie, Portugal). Les bénéficiaires d’un secours occasionnel de l’UE imputé sur le « filet de sécurité » ont perçu une allocation (AS, AAH ou ADD) pendant les deux premiers mois de l’année et à ce titre, ont été décomptés dans le total des allocataires ; ils ne sont donc pas inclus dans le total général des bénéficiaires, dans le souci d’éviter une double comptabilisation. Quelques points méritent d’être soulignés
+- **Note** : * Afin de se mettre en conformité avec la réglementation européenne, le ministère a décidé de ne plus verser d'allocations non contributives (à l'exception des aides à l'enfance en détresse et à l'enfance handicapée) du CCPAS aux ressortissants français résidant en UE (hors NEM) et en AELE à compter d'avril 2010. Nos compatriotes doivent donc désormais s'adresser aux systèmes sociaux locaux. Dans le souci de répondre aux situations les plus sensibles et d'accompagner cette mutation, un dispositif d'accompagnement a été mis en place, sous la forme de la création d'un "filet de sécurité" qui a consisté à abonder l'enveloppe de secours occasionnels pour permettre d'apporter une aide financière à nos compatriotes qui se trouveraient en grande difficulté à la suite de l'application de cette mesure. Dans la pratique, ce dispositif concerne principalement les pays d'Europe du Sud (Andorre, Espagne, Grèce, Italie, Portugal). Les bénéficiaires d’un secours occasionnel de l’UE imputé sur le « filet de sécurité » ont perçu une allocation (AS, AAH ou ADD) pendant les deux premiers mois de l’année et à ce titre, ont été décomptés dans le total des allocataires ; ils ne sont donc pas inclus dans le total général des bénéficiaires, dans le souci d’éviter une double comptabilisation. Quelques points méritent d’être soulignés
 <!-- /tableau -->
 
 Par rapport à 2009, une légère diminution du nombre global des allocataires est constatée (-0,68 %). En revanche, le nombre total de bénéficiaires d’aides sociales est en augmentation de 7,45 % (11 209 en 2010 contre 10 432 en 2009). La diminution des allocations de solidarité (-6,38 %) en faveur des personnes âgées, déjà constatée en 2009, s’est poursuivie en 2010.
@@ -7311,10 +7045,8 @@ Dotation en LFI 2010 : 0,22 M€ Consommation AE : 0,2 M€ Consommation CP : 0,
 <!-- p. 198 -->
 <!-- entete-page: 198 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ACTION n° 02 : Accès des élèves français au réseau AEFE
-
 <!-- tableau id=p198-t147 pages=198 -->
-ACTION n° 02 : Accès des élèves français au réseau AEFE
+- **Titre** : ACTION n° 02 : Accès des élèves français au réseau AEFE
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7324,10 +7056,8 @@ ACTION n° 02 : Accès des élèves français au réseau AEFE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p198-t297 pages=198 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7354,7 +7084,7 @@ Les données enregistrées pour les années scolaires 2010 du rythme sud et 2010
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 199 -->
 
 <!-- tableau id=p199-t126 pages=199 -->
-Pourcentage d’élèves français aidés
+- **Titre** : Pourcentage d’élèves français aidés
 
 |  | Élèves français | Bourses scolaires | Bourses scolaires | PEC | PEC | % total d’élèves français aidés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7380,10 +7110,8 @@ En fin d’exercice, le besoin en financement de l’aide à la scolarité s’�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p199-t579 pages=199 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7399,10 +7127,8 @@ Les crédits du fonds de concours Fonds européen pour les Frontières extérieu
 <!-- p. 200 -->
 <!-- entete-page: 200 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p200-t163 pages=200 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -7416,10 +7142,8 @@ Pour ce qui concerne les dépense d’investissement, le montant consommé au ti
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p201-t221 pages=201 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7484,10 +7208,8 @@ Instruction des demandes de visas
 
 Instruction des demandes de visas
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p202-t640 pages=202 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2010 Crédits directs y.c. FDC et ADP | LFI 2010 après ventilation interne | LFI 2010 après ventilation externe |
 | --- | --- | --- | --- |
@@ -7515,10 +7237,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 340 674 328 |  | 340 674 328 | \+14 848 131 | \+28 105 658 |
 <!-- /tableau -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p203-t411 pages=203 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |

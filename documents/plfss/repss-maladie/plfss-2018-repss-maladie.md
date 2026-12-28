@@ -30,7 +30,6 @@ errata: []
 # PLFSS 2018
 
 <!-- p. 3 -->
-<!-- pied-page: Programme "Maladie" • 3 -->
 
 ## SOMMAIRE
 
@@ -74,7 +73,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: 4 • Programme "Maladie" -->
 
 <!-- sommaire -->
     - Sous-indicateur n°1-2-1 : Part de la consommation de soins et de biens médicaux prise en charge par les administrations publiques — p. 86
@@ -118,7 +116,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: Programme "Maladie" • 5 -->
 
 ##### Indicateur n°4-4 : Indicateur de suivi de la mise en œuvre des contrats de bon usage des médicaments
 
@@ -145,7 +142,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Programme "Maladie" • 7 -->
 
 ## PRESENTATION STRATEGIQUE DU PROGRAMME DE QUALITE ET D’EFFICIENCE
 
@@ -171,7 +167,6 @@ Enfin, la mise en place de la protection universelle maladie (PUMa) au 1er janvi
 
 <!-- p. 8 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 8 • Programme "Maladie" -->
 
 La maîtrise des dépenses de santé est la condition du maintien d’un haut niveau de protection sociale pour nos concitoyens. La période récente a été marquée par des réussites en matière de maîtrise de la dépense d’assurance maladie, comme en témoigne le respect de l’objectif national des dépenses d’assurance maladie (ONDAM) voté par le Parlement depuis 2010.
 
@@ -211,7 +206,6 @@ La part des dépenses de santé laissée à la charge des ménages après interv
 
 <!-- p. 9 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "Maladie" • 9 -->
 
 ##### Graphique 1 - Part des dépenses de santé restant à la charge des ménages
 
@@ -257,7 +251,6 @@ La réduction des restes à charge des assurés est un objectif du Gouvernement 
 
 <!-- p. 10 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 10 • Programme "Maladie" -->
 
 Dans certaines zones telles que les grandes agglomérations, les patients peuvent rencontrer des difficultés à accéder à une offre de soins à tarifs opposables. Si l’indicateur n° 1-4 confirme en 2016 la tendance à la baisse de la part de la population résidant dans des départements dans lesquels plus de 20 % des omnipraticiens exercent en secteur à honoraires libres (6 % en 2016, trois fois moins qu'en 2006), l’accès à des spécialistes à tarifs opposables demeure moins aisé : une personne sur quatre réside dans un département où au moins 50 % des spécialistes facturent des dépassements d’honoraires (cf. graphique 2).
 
@@ -309,7 +302,6 @@ La prévalence de l’obésité et du surpoids se réduit chez les enfants de gr
 
 <!-- p. 11 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "Maladie" • 11 -->
 
 Le plan cancer pour la période 2014-2019 vise à améliorer la couverture des dépistages du cancer qui a tendance à diminuer. Le taux de couverture du cancer du sein par le dépistage organisé est de 50,7 % en 2016. Il est orienté à la baisse depuis 2008 (où il s'élevait à 55,5 %, indicateur n°2-3). Le taux de couverture de dépistage individuel du cancer du col de l’utérus s'élève à 51 % en 2015, en diminution de 2,5 points depuis 2009. Le taux de participation au dépistage organisé du cancer colorectal est plus modéré, de 29 % en 2016, en baisse de 5 points depuis 2009.
 
@@ -341,7 +333,6 @@ Concernant les médecins libéraux, au terme de la cinquième année de la mise 
 
 <!-- p. 12 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 12 • Programme "Maladie" -->
 
 2016-2021 a ainsi enrichi le dispositif de plusieurs indicateurs visant à améliorer la prévention.
 
@@ -369,12 +360,9 @@ Le développement d’alternatives à l’hospitalisation classique comme la chi
 
 <!-- p. 13 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "Maladie" • 13 -->
-
-##### Tableau 1 - Économies réalisées dans le cadre de la maîtrise médicalisée des dépenses d’assurance maladie
 
 <!-- tableau id=p013-t072 pages=13 -->
-Tableau 1 - Économies réalisées dans le cadre de la maîtrise médicalisée des dépenses d’assurance maladie
+- **Titre** : Tableau 1 - Économies réalisées dans le cadre de la maîtrise médicalisée des dépenses d’assurance maladie
 
 | En millions d'euros | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -411,9 +399,9 @@ Tableau 1 - Économies réalisées dans le cadre de la maîtrise médicalisée d
 | Total | 501 | 612 | 592 | 602 | 460 | 598 | 456 |
 | Objectif | 590 | 550 | 550 | 550 | 600 | 700 | 700 |
 | Taux d'atteinte de l'objectif | 85% | 111% | 108% | 109% | 77% | 85% | 65 % |
-<!-- /tableau -->
 
-Source : Cnamts.
+- **Source** : Cnamts.
+<!-- /tableau -->
 
 Dans le cadre du programme national de la pertinence des soins, des actions ont été mise en place au niveau régional afin de réduire les disparités de pratiques médicales, sur la base de référentiels nationaux. Elles portent en priorité sur la prise en charge de six actes chirurgicaux parmi lesquels la chirurgie bariatrique et la césarienne (indicateur n°4-13).
 
@@ -453,7 +441,6 @@ Source : Commission des comptes de la Sécurité sociale.
 
 <!-- p. 14 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 14 • Programme "Maladie" -->
 
 La réduction du déficit est le résultat des actions entreprises dans le champ de la dépense : ainsi, les dépenses dans le champ de l’ONDAM ont crû, en moyenne, de 2,5 points de moins par an en 2010-2016 qu’elles ne l’ont fait durant les dix années qui ont précédé la crise économique et financière (2,2 % en 2010-2016, contre +4,8 % en 1999-2008). En 2016, les dépenses ont progressé de 1,8 % et l’ONDAM fixé pour 2017 devrait être à nouveau respecté (indicateur n°5-2). Pour 2018, la progression de l'ONDAM soumise au vote du Parlement est de 2,3 %, afin de contribuer à maintenir un haut niveau d'exigence dans le pilotage des dépenses d'assurance maladie, tout en garantissant le maintien d’un haut niveau de protection sociale.
 
@@ -495,7 +482,6 @@ Sécurité sociale (DSS) ;
 
 <!-- p. 17 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 17 -->
 
 #### Indicateur n°1 : Part de la dépense courante de santé dans le PIB
 
@@ -553,7 +539,6 @@ Les pays de l’UE-15, sauf le Luxembourg et l’Irlande, consacrent plus de 8 %
 
 <!-- p. 18 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 18 • Programme "Maladie" -->
 
 ##### Évolution annuelle moyenne réelle de la dépense courante de santé au sens international (PPA en euros constants 2010, en %)
 
@@ -587,10 +572,8 @@ Les pays de l’UE-15, sauf le Luxembourg et l’Irlande, consacrent plus de 8 %
 
 Source : OCDE, Système international des comptes de la santé (SHA). Note : Les évolutions annuelles suivantes sont exclues du calcul en raison de ruptures de série : France 2005-2006, Suède 2010-2011, Italie 2011-2012, Royaume-Uni 2012-2013, Suisse 2009-2010, Japon 2010-2011. Les moyennes UE-15 et NM sont corrigées des ruptures de série.
 
-##### Dépense courante de santé, au sens français
-
 <!-- tableau id=p018-t382 pages=18 -->
-Dépense courante de santé, au sens français
+- **Titre** : Dépense courante de santé, au sens français
 
 | En milliards d'euros | 2016 | Taux d'évolution 2015-2016 (en %) |
 | --- | --- | --- |
@@ -614,12 +597,11 @@ Dépense courante de santé, au sens français
 | Coûts de gestion de la santé | 15,3 | -1,1 |
 | Dépense courante de santé (DCS) | 266,6 | 2,0 |
 
-* Optique, orthèses, prothèses, VHP (véhicules pour handicapés physiques), aliments, matériels et pansements. Sources : DREES, comptes de la santé 2016.
+- **Note** : * Optique, orthèses, prothèses, VHP (véhicules pour handicapés physiques), aliments, matériels et pansements. Sources : DREES, comptes de la santé 2016.
 <!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 19 -->
 
 ##### Le taux de croissance de la dépense courante de santé, au sens français, s’élève à 2% en 2016
 
@@ -685,7 +667,6 @@ Source : Drees, comptes de la santé 2016 ; Insee, comptes nationaux pour le PIB
 
 <!-- p. 20 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 20 • Programme "Maladie" -->
 
 - Précisions méthodologiques Définitions : Les comptes de la santé, publiés chaque année par la DREES, présentent différents agrégats, dans la mesure où la dépense de santé peut être appréhendée de plusieurs manières. Consommation de soins et biens médicaux (CSBM) : Elle comprend les soins hospitaliers, les soins de ville (médecins, dentistes, auxiliaires médicaux, laboratoires d’analyses, thermalisme), les transports de malades, les médicaments et les autres biens médicaux (optique, prothèses, petits matériels et pansements). La CSBM retrace l’ensemble des consommations, quel qu’en soit le financeur (Sécurité sociale, organismes complémentaires, ménages…). Ne sont prises en compte que les consommations de soins et biens médicaux qui concourent au traitement d’une perturbation provisoire de l’état de santé. Aussi en sont exclues les dépenses de soins de longue durée aux personnes âgées et aux personnes handicapées. Dépense courante de santé (DCS) au sens français : La dépense courante de santé (DCS) est l’agrégat le plus large des Comptes de la santé, qui comprend l’ensemble des dépenses courantes1 effectuées dans le secteur de la santé. Sa composante principale est la CSBM (trois quarts du total), mais la DCS comprend également :
 
@@ -701,14 +682,11 @@ Source : Drees, comptes de la santé 2016 ; Insee, comptes nationaux pour le PIB
 
 <!-- p. 21 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 21 -->
 
 #### Indicateur n°2 : Montant des dépenses de santé par habitant
 
-##### Dépenses de santé par habitant, de 2008 à 20161
-
 <!-- tableau id=p021-t113 pages=21 -->
-Dépenses de santé par habitant, de 2008 à 20161
+- **Titre** : Dépenses de santé par habitant, de 2008 à 20161
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Évolution annuelle moyenne 2008/2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,7 +718,6 @@ En 2015, au sein des pays de l’OCDE comparés dans le graphique ci-après (pay
 
 <!-- p. 22 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 22 • Programme "Maladie" -->
 
 En France, la consommation par habitant en volume reste néanmoins supérieure à celle de ses voisins européens. En revanche, en CAHT par habitant, c’est en Allemagne que la consommation est la plus élevée des huit pays (38 % de plus qu’en France en euros courants, en hausse de 5 % en un an). L’écart franco-allemand en matière de dépense continue de se creuser notamment du fait de l’importance des baisses de prix menées en France. Il s’explique aussi par la délivrance en officines, dans tous les pays dont la croissance 2015 est élevée, des nouveaux antiviraux à action directe dans le traitement de l’hépatite C mis sur le marché entre 2014 et 2015, ainsi que, en Allemagne, de certains anticorps monoclonaux (MAB) utilisés pour lutter contre les cancers et les désordres immunologiques et inflammatoires (ces produits ne le sont délivrés qu’à l’hôpital en France).
 
@@ -772,14 +749,11 @@ Total  (y compris produits médicaux non durables lorsque le détail n'est pas d
 
 <!-- p. 23 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 23 -->
 
 #### Indicateur n°3 : Principales causes de décès
 
-##### Principales causes de décès en 2014
-
 <!-- tableau id=p023-t113 pages=23 -->
-Principales causes de décès en 2014
+- **Titre** : Principales causes de décès en 2014
 
 |  | Hommes | Hommes › Nombre | Hommes | Hommes › en % | Femmes | Femmes › Nombre | Femmes › en % | Total | Total › Nombre | Total › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,9 +771,9 @@ Principales causes de décès en 2014
 | Maladies du système nerveux et des organes des sens |  | 13 483 | 4,8 |  |  | 21 299 | 7,7 |  | 34 782 | 6,3 |
 | Autres causes |  | 67 680 | 24,1 |  |  | 77 580 | 28,1 |  | 145 260 | 26,1 |
 | Toutes causes |  | 280 565 | 100 |  |  | 275 902 | 100 |  | 556 467 | 100 |
-<!-- /tableau -->
 
-Source : INSERM-CépiDc. Champ : France entière.
+- **Source** : INSERM-CépiDc. Champ : France entière.
+<!-- /tableau -->
 
 ##### Les tumeurs et les maladies de l’appareil circulatoire sont les causes de plus de la moitié des décès en 2014
 
@@ -813,7 +787,6 @@ Une surmortalité masculine est observée pour les principales causes de décès
 
 <!-- p. 24 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 24 • Programme "Maladie" -->
 
 ##### La France présente le taux de mortalité standardisé le plus faible de l’Union européenne en 2014, malgré des disparités en fonction des causes de mortalité
 
@@ -823,14 +796,11 @@ Au sein de l’Union européenne, la France présente en 2014 le taux standardis
 
 <!-- p. 25 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 25 -->
 
 #### Indicateur n°4 : Mortalité prématurée, par genre
 
-##### Taux standardisés* de mortalité prématurée (décès avant 65 ans pour 100 000 personnes)
-
 <!-- tableau id=p025-t113 pages=25 -->
-Taux standardisés* de mortalité prématurée (décès avant 65 ans pour 100 000 personnes)
+- **Titre** : Taux standardisés* de mortalité prématurée (décès avant 65 ans pour 100 000 personnes)
 
 |  | Hommes › Taux standardisés | Hommes › dont 15-24 ans (taux bruts) | Femmes › Taux standardisés | Femmes › dont 15-24 ans (taux bruts) | Total › Taux standardisés |
 | --- | --- | --- | --- | --- | --- |
@@ -846,7 +816,7 @@ Taux standardisés* de mortalité prématurée (décès avant 65 ans pour 100 00
 | 2013* | 278,7 | 49,1 | 130,1 | 17,9 | 202,5 |
 | 2014* | 267,2 | 45,2 | 127,4 | 16,6 | 195,4 |
 
-* rupture de série en 2011. Sources : Eurostat pour données standardisées, population européenne 2010 (Eurostat et EFTA), Cepidc pour taux brut 15-24 ans. Champ : France entière.
+- **Note** : * rupture de série en 2011. Sources : Eurostat pour données standardisées, population européenne 2010 (Eurostat et EFTA), Cepidc pour taux brut 15-24 ans. Champ : France entière.
 <!-- /tableau -->
 
 ##### Mortalité prématurée dans l’Union européenne en 2014 (taux standardisés pour 100 000 personnes)
@@ -877,7 +847,6 @@ L’analyse de la mortalité prématurée est particulièrement informative pour
 
 <!-- p. 26 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 26 • Programme "Maladie" -->
 
 ##### Une tendance à la diminution du taux de mortalité prématuré
 
@@ -893,14 +862,11 @@ Selon Eurostat, la comparaison des taux standardisés de mortalité prématurée
 
 <!-- p. 27 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 27 -->
 
 #### Indicateur n°5 : Évolution du taux de mortalité infantile
 
-##### Taux de mortalité infantile en France pour 1000 enfants nés vivants
-
 <!-- tableau id=p027-t115 pages=27 -->
-Taux de mortalité infantile en France pour 1000 enfants nés vivants
+- **Titre** : Taux de mortalité infantile en France pour 1000 enfants nés vivants
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -947,7 +913,6 @@ Il existe cependant des disparités territoriales importantes avec des taux de m
 
 <!-- p. 28 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 28 • Programme "Maladie" -->
 
 Près de la moitié des décès des enfants de moins d’un an surviennent au cours de la première semaine de vie et deux tiers d’entre eux au cours du premier mois de vie. La mortalité infantile est impactée de manière négative par le pourcentage croissant d’enfants nés vivants grands prématurés ou de très petit poids de naissance résultant des progrès de l’obstétrique et de la néonatologie, mais aussi de l’augmentation des naissances multiples.
 
@@ -963,7 +928,6 @@ Au sein de l’Union européenne des 28, le taux de mortalité infantile de la F
 
 <!-- p. 29 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 29 -->
 
 #### Indicateur n°6 : Écarts d’espérance de vie par profession et catégorie socioprofessionnelle
 
@@ -1041,7 +1005,6 @@ Les différences de mortalité entre les cadres et les ouvriers s’atténuent a
 
 <!-- p. 30 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 30 • Programme "Maladie" -->
 
 1,4 fois plus important. Il en va de même chez les femmes : à 45 ans, le risque est 2,0 fois plus grand ; à 90 ans, il l’est 1,3 fois plus.
 
@@ -1053,7 +1016,6 @@ Les natures mêmes des professions exercées expliquent en partie ces écarts. E
 
 <!-- p. 31 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 31 -->
 
 #### Indicateur n°7 : Espérance de vie à 65 ans
 
@@ -1147,7 +1109,6 @@ En 2015, la France atteint le quatrième rang des pays de l’OCDE s’agissant 
 
 <!-- p. 32 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 32 • Programme "Maladie" -->
 
 ##### Évolution de l'espérance de vie à 65 ans, 1980-2015, en années
 
@@ -1219,7 +1180,6 @@ L’écart d’espérance de vie à 65 ans est en faveur des femmes depuis 1980 
 
 <!-- p. 33 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 33 -->
 
 #### Sous-indicateur n°7-2 : Espérance de vie à 65 ans sans limitations d’activité, par genre
 
@@ -1361,7 +1321,6 @@ Suisse (2014)
 
 <!-- p. 34 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 34 • Programme "Maladie" -->
 
 ##### De fortes disparités en Europe en termes d’espérance de vie sans limitations d’activité
 
@@ -1377,7 +1336,6 @@ Les disparités constatées, y compris au sein de groupes homogènes au regard d
 
 <!-- p. 35 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 35 -->
 
 #### Indicateur n°8 : Densités départementales des médecins omnipraticiens et spécialistes pour 100 000 habitants
 
@@ -1397,7 +1355,6 @@ Pour les médecins spécialistes, les densités supérieures à la moyenne natio
 
 <!-- p. 36 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 36 • Programme "Maladie" -->
 
 ##### Taux d’évolution des densités des médecins entre 2007 et 2017
 
@@ -1419,7 +1376,6 @@ La part d’omnipraticiens âgés de 55 ans et plus s’élève à 48 % au nivea
 
 <!-- p. 37 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 37 -->
 
 La part des spécialistes âgés de 55 ans et plus est de 46 % au niveau national. Elle est relativement faible en Ille-et-Vilaine (35 %), en Loire Atlantique et dans le Nord (36 %), ou encore dans le Doubs, le Puy de Dôme ou le Maine et Loire (37 %) et beaucoup plus élevée dans des départements comme les Alpes de Haute Provence ou la Creuse (67 %), l’Yonne ou la Haute Marne (62 %). C’est en Creuse que la part de médecins âgés est la plus forte, toutes spécialités confondues.
 
@@ -1427,7 +1383,6 @@ La part des spécialistes âgés de 55 ans et plus est de 46 % au niveau nationa
 
 <!-- p. 38 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 38 • Programme "Maladie" -->
 
 #### Indicateur n°9 : Consommation de soins par habitant
 
@@ -1469,7 +1424,6 @@ Selon les données de l’OCDE, le nombre moyen de consultations par habitant a 
 
 <!-- p. 39 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 39 -->
 
 Turquie présente le plus fort accroissement du nombre de consultations sur la période 1990 - 2015 (8% de croissance annuelle moyenne), en raison d’une amélioration de l’accès aux soins grâce notamment à l’augmentation de la densité de médecins sur la période.
 
@@ -1477,7 +1431,6 @@ Turquie présente le plus fort accroissement du nombre de consultations sur la p
 
 <!-- p. 40 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 40 • Programme "Maladie" -->
 
 #### Sous-indicateur n°9-2 : Taux de recours aux soins et consommation moyenne par âge
 
@@ -1513,7 +1466,6 @@ La dépense moyenne est fortement croissante avec l’âge : de 480 € en moyen
 
 <!-- p. 41 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 41 -->
 
 ##### Consommation moyenne remboursable par tête de soins de ville en 2016, par âge
 
@@ -1565,10 +1517,8 @@ Ainsi, en moyenne, 20 % de la population a eu un séjour en médecine, chirurgie
 
 A l’inverse, le recours aux soins de suite et de réadaptation (SSR) est très faible (2 %) mais augmente avec l’âge, jusqu’à 6 % chez les 75-84 ans et 11 % chez les 85 ans et plus.
 
-##### Taux de recours aux établissements de santé en 2015 selon l’âge et le type d’activité
-
 <!-- tableau id=p041-t577 pages=41 -->
-Taux de recours aux établissements de santé en 2015 selon l’âge et le type d’activité
+- **Titre** : Taux de recours aux établissements de santé en 2015 selon l’âge et le type d’activité
 
 | Tranche d'âge | 0-1 | 2-16 | 17-59 | 60-74 | 75-84 | 85 et+ | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1577,9 +1527,9 @@ Taux de recours aux établissements de santé en 2015 selon l’âge et le type 
 | › Psychiatrie | 0,05 % | 0,3 % | 0,8 % | 0,6 % | 0,5 % | 0,4 % | 0,7 % |
 | › Soins de suite et réadaptation (SSR) | 0,08 % | 0,2 % | 0,7 % | 3 % | 6 % | 11 % | 2 % |
 | › Toutes hospitalisations | 63 % | 32 % | 39 % | 47 % | 55 % | 57 % | 41 % |
-<!-- /tableau -->
 
-Source : CNAMTS, SNIIRAM-DCIR et PMSI. Champ : régime général y.c. SLM, France entière. Établissements publics et privés. Hors hospitalisation à domicile, établissements de soins de longue durée et établissements médico-sociaux et y compris actes et consultations externes.
+- **Source** : CNAMTS, SNIIRAM-DCIR et PMSI. Champ : régime général y.c. SLM, France entière. Établissements publics et privés. Hors hospitalisation à domicile, établissements de soins de longue durée et établissements médico-sociaux et y compris actes et consultations externes.
+<!-- /tableau -->
 
 La dépense moyenne remboursable en établissements de santé pour un assuré (consommant) s’élève en 2015 à près de 1 080 € (hors dépassements).
 
@@ -1587,7 +1537,6 @@ La dépense moyenne est fortement croissante avec l’âge : mis à part les 0 �
 
 <!-- p. 42 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 42 • Programme "Maladie" -->
 
 L’essentiel de cette dépense en établissements de santé est liée aux séjours en médecine, chirurgie et obstétriques (68 % en moyenne). Malgré des taux de recours très faibles, de l’ordre de 1 % à 2 % en moyenne tous âges confondus, les dépenses des séjours en psychiatrie et soins de suite et de réadaptation, représentent respectivement 13 % et 12 % des dépenses hospitalières moyennes considérées. Cette répartition varie cependant selon l’âge.
 
@@ -1627,14 +1576,11 @@ Source : CNAMTS, SNIIRAM-DCIR. Champ : régime général y.c. SLM, France entiè
 
 <!-- p. 43 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 43 -->
 
 #### Indicateur n°10 : Honoraires totaux des médecins libéraux
 
-##### Honoraires annuels des médecins libéraux (issus de l’activité libérale)
-
 <!-- tableau id=p043-t112 pages=43 -->
-Honoraires annuels des médecins libéraux (issus de l’activité libérale)
+- **Titre** : Honoraires annuels des médecins libéraux (issus de l’activité libérale)
 
 |  | Honoraires totaux (en euros courants) | Honoraires totaux (en euros courants) › 2013 | Honoraires totaux (en euros courants) › 2014 | Honoraires totaux (en euros courants) › 2015 | Honoraires totaux (en euros courants) › 2016 | Évolution annuelle moyenne 2013-2016 | Effectifs et structure en 2016 | Part des dépassements en 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1677,7 +1623,6 @@ En 2016, les médecins libéraux ont perçu en moyenne 213 350 euros d’honorai
 
 <!-- p. 44 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 44 • Programme "Maladie" -->
 
 ##### Les honoraires des omnipraticiens en augmentation, portés par la rémunération sur objectifs de santé publique
 
@@ -1719,13 +1664,11 @@ Pour l’ensemble des médecins libéraux, les dépassements des tarifs conventi
 
 <!-- p. 45 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 45 -->
 
 - Précisions méthodologiques Sources des données : Le champ de l’étude recouvre l’ensemble des médecins installés en France métropolitaine pour lesquels au moins un euro d’honoraires a été liquidé au cours de l’année. Les données sont issues des statistiques du système national d’information inter-régimes (SNIR) et depuis 2015 de la base AMOS (assurance maladie-offre de soins). Indications complémentaires : Les médecins indiqués comme secteur 2 correspondent aux médecins disposant d’une liberté tarifaire. Par convention, ils incluent ici les médecins à honoraires libres, les médecins en secteur 1 avec dépassement permanent et les médecins non conventionnés. L’ensemble « spécialistes » correspond à l’ensemble des spécialités médicales existantes et non à la moyenne des seules spécialités présentées dans le tableau. La structure des honoraires des médecins généralistes est effectuée sur la base des données de remboursement du régime général, sur le champ remboursable (hors dépassements éventuels). Les « autres actes » incluent les actes techniques. Le bloc rémunération sur objectifs de santé publique (ROSP) comptabilise également les versements effectués au titre du contrat d’amélioration des pratiques individuelles (CAPI) pour les médecins y ayant souscrit avant la mise en place de la ROSP en 2012. Les « forfaits » regroupent la rémunération liée à la permanence de soins, la rémunération du médecin traitant pour les patients en affection de longue durée (ALD), les aides à l’installation au titre des options démographie et santé solidarité territoire. Organisme responsable de la production de l’indicateur : DSS.
 
 <!-- p. 46 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 46 • Programme "Maladie" -->
 
 #### Indicateur n°11 : Évolution de l’offre hospitalière
 
@@ -1779,7 +1722,6 @@ En hospitalisation à domicile (HAD), le nombre de places a fortement augmenté 
 
 <!-- p. 47 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 47 -->
 
 ##### Évolution du nombre de places d’hospitalisation partielle pour 10 000 habitants, en base 100 en 2000
 
@@ -1853,7 +1795,6 @@ Champ : France métropolitaine et DROM hors Mayotte, hors service de santé des 
 
 <!-- p. 48 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 48 • Programme "Maladie" -->
 
 - Précisions méthodologiques Définitions : L’hospitalisation complète est définie comme des unités hébergeant des patients pour une durée généralement supérieure à une journée. Elle inclut également les unités fermées le week-end (hospitalisation dite « de semaine »). L’hospitalisation partielle concerne l’accueil de jour ou de nuit et les unités ayant des activités d’anesthésie ou de chirurgie ambulatoire. Elle fait partie, avec l’hospitalisation à domicile (HAD), des alternatives à l’hospitalisation complète. Les capacités d’accueil des établissements de santé sont comptabilisées en nombre de lits (dont les berceaux et les couveuses agréés) pour l’hospitalisation complète, et en places pour l’hospitalisation partielle (le nombre de places est égal au nombre de patients pouvant être accueillis simultanément). Il s’agit des lits et places installés au 31 décembre, c’est-à-dire en état d’accueillir des malades, y compris ceux fermés temporairement pour cause de travaux. Leur nombre peut différer de celui des lits et places autorisés, qui ne sont pas nécessairement ouverts. Sources des données : La statistique annuelle des établissements de santé (SAE) est une enquête administrative exhaustive et obligatoire auprès des établissements de santé publics et privés installés en France (métropole et DROM), y compris les structures qui ne réalisent qu’un seul type d’hospitalisation ou qui ont une autorisation pour une seule activité de soins. Depuis 2002, les services de santé des armées (SSA) sont intégrés au champ de la SAE. La SAE produit deux types de données :
 
@@ -1863,16 +1804,13 @@ Champ : France métropolitaine et DROM hors Mayotte, hors service de santé des 
 
 <!-- p. 49 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 49 -->
 
 #### Indicateur n°12 : Nombre de séjours dans les établissements de santé par activité de soins autorisée pour 10 000 habitants par région, grande discipline et type d’hospitalisation
 
 En France métropolitaine et dans les DOM, le secteur hospitalier a pris en charge, en 2016, 142 millions de journées, dont 13,0 % concernent des séjours ayant duré moins d’une journée. Ces séjours en hospitalisation partielle prennent une part de plus en plus importante dans l’activité, avec une augmentation de 8,9 % du nombre de journées en hospitalisation partielle sur la période 2010-2016, soit une augmentation annuelle moyenne de 1,5 % entre 2010 et 2016 ; malgré un fort recul entre 2012 et 2013 (-5,0 %), imputable au secteur de la psychiatrie. La tendance à la hausse a repris entre 2013 et 2016 (+8,9 %) et ainsi le nombre total de journées atteint le niveau le plus élevé enregistré depuis 2010 .
 
-##### Nombre de séjours, de journées d’hospitalisation (en millions) et durées moyenne de séjour
-
 <!-- tableau id=p049-t226 pages=49 -->
-Nombre de séjours, de journées d’hospitalisation (en millions) et durées moyenne de séjour
+- **Titre** : Nombre de séjours, de journées d’hospitalisation (en millions) et durées moyenne de séjour
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Évolution 2010-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1894,13 +1832,12 @@ Nombre de séjours, de journées d’hospitalisation (en millions) et durées mo
 | Journées d'hospitalisation à domicile |  |  |  |  |  |  | 4,9 | 36,1% |
 | (HAD) | 3,6 | 3,9 | 4,2 | 4,4 | 4,4 | 4,6 |  |  |
 | Nombre de journées d'HAD pour 1000 journées d'hospitalisation complète/de semaine | 29,2 | 31,3 | 33,6 | 34,8 | 35,6 | 37,1 | 39,5 | 35,3% |
-<!-- /tableau -->
 
-Source : PMSI MCO HAD SSR PSY 2010 à 2016. MCO : médecine, chirurgie, obstétrique ; SSR : soins de suite et de réadaptation. Concernant les séjours, une majorité des séjours durent plus d’une journée (58,6 % en 2016), mais l’hospitalisation à temps partiel progresse entre 2010 et 2016 (+24,2 %). Concernant les journées, leur répartition selon les grandes disciplines médicales varie fortement selon le mode de prise en charge. En hospitalisation à temps complet, les activités de médecine, chirurgie et obstétrique (MCO, court séjour) concernent 57,6 % des journées réalisées, les soins de suite et de réadaptation (SSR, moyen séjour) 27,6 % et la psychiatrie 14,8 %. 37,5 % des journées d’hospitalisation à temps partiel relèvent de la psychiatrie (secteur dans lequel les alternatives à l’hospitalisation existent depuis les années 1960), 41,8% du secteur MCO, et 21,2 % des soins de suite et de réadaptation. Concernant l'hospitalisation à domicile (HAD), on observe une croissance continue de l’activité en nombre de journées depuis 2010, qui peut s’expliquer par une politique incitative de développement des alternatives à l’hospitalisation en établissement de santé. Malgré un fort recul des prises en charge en hospitalisation partielle observé en 2013 (-5 % entre 2012 et 2013), la tendance est de nouveau à la hausse avec +8,9 % entre 2013 et 2016. Cette tendance est fortement impulsée par les activités MCO et SSR qui progressent respectivement de 13,9 % et 22,6 % sur les trois dernières années. Ainsi, la part de journées en hospitalisation partielle en SSR dans le nombre total de journées en hospitalisation partielle est passée de 16,0 % en 2010 à 21,2 % en 2016. L’activité de psychiatrie est en nette diminution depuis 2013 et enregistre une baisse de 15% en 2016.
+- **Source** : PMSI MCO HAD SSR PSY 2010 à 2016. MCO : médecine, chirurgie, obstétrique ; SSR : soins de suite et de réadaptation. Concernant les séjours, une majorité des séjours durent plus d’une journée (58,6 % en 2016), mais l’hospitalisation à temps partiel progresse entre 2010 et 2016 (+24,2 %). Concernant les journées, leur répartition selon les grandes disciplines médicales varie fortement selon le mode de prise en charge. En hospitalisation à temps complet, les activités de médecine, chirurgie et obstétrique (MCO, court séjour) concernent 57,6 % des journées réalisées, les soins de suite et de réadaptation (SSR, moyen séjour) 27,6 % et la psychiatrie 14,8 %. 37,5 % des journées d’hospitalisation à temps partiel relèvent de la psychiatrie (secteur dans lequel les alternatives à l’hospitalisation existent depuis les années 1960), 41,8% du secteur MCO, et 21,2 % des soins de suite et de réadaptation. Concernant l'hospitalisation à domicile (HAD), on observe une croissance continue de l’activité en nombre de journées depuis 2010, qui peut s’expliquer par une politique incitative de développement des alternatives à l’hospitalisation en établissement de santé. Malgré un fort recul des prises en charge en hospitalisation partielle observé en 2013 (-5 % entre 2012 et 2013), la tendance est de nouveau à la hausse avec +8,9 % entre 2013 et 2016. Cette tendance est fortement impulsée par les activités MCO et SSR qui progressent respectivement de 13,9 % et 22,6 % sur les trois dernières années. Ainsi, la part de journées en hospitalisation partielle en SSR dans le nombre total de journées en hospitalisation partielle est passée de 16,0 % en 2010 à 21,2 % en 2016. L’activité de psychiatrie est en nette diminution depuis 2013 et enregistre une baisse de 15% en 2016.
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 50 • Programme "Maladie" -->
 
 ##### Une évolution de l’activité en médecine, chirurgie et obstétrique (MCO) variable selon les secteurs
 
@@ -1932,7 +1869,6 @@ La carte ci-après présente les taux de recours régionaux en chirurgie en hosp
 
 <!-- p. 51 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 51 -->
 
 ##### Taux de recours standardisés corrigés de l’état de santé en hospitalisation complète
 
@@ -1954,7 +1890,6 @@ Source : DGOS-R5, ATIH.
 
 <!-- p. 52 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 52 • Programme "Maladie" -->
 
 Taux de recours bruts en psychiatrie
 
@@ -1968,7 +1903,6 @@ Source : DGOS-R5, ATIH.
 
 <!-- p. 53 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 53 -->
 
 #### Indicateur n°13 : Évolution des dépenses et des effectifs de personnel des établissements de santé
 
@@ -2022,7 +1956,6 @@ Ces constats sont cohérents avec les évolutions observées pour ces deux caté
 
 <!-- p. 54 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 54 • Programme "Maladie" -->
 
 ##### Contribution de chaque catégorie de personnel dans l’évolution globale des dépenses de personnel
 
@@ -2138,7 +2071,6 @@ Champ : France métropolitaine et DROM (y compris Mayotte). Source : ATIH, Compt
 
 <!-- p. 55 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 55 -->
 
 ##### Les dépenses de personnel des établissements privés à but lucratif progressent en 2015
 
@@ -2170,7 +2102,6 @@ La masse salariale et les effectifs salariés du secteur privé lucratif évolue
 
 <!-- p. 56 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 56 • Programme "Maladie" -->
 
 #### Sous-indicateur n°13-2 : Évolution des effectifs (en équivalent temps plein) de personnel médical et non médical
 
@@ -2218,7 +2149,6 @@ Les ETP repartent à la hausse à partir de 2010, mais sur un rythme plus modér
 
 <!-- p. 57 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 57 -->
 
 ##### Évolution de 2004 à 2016 des équivalents temps plein de personnels non médicaux (base 100 en 2004)
 
@@ -2275,7 +2205,6 @@ La structure des qualifications du personnel non médical est relativement stabl
 
 <!-- p. 58 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 58 • Programme "Maladie" -->
 
 ##### Structure du personnel non médical en 2016
 
@@ -2327,7 +2256,6 @@ En 2016, les résultats sont provisoires. Champ : France métropolitaine et DROM
 
 <!-- p. 59 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 59 -->
 
 #### Indicateur n°14 : Effectif de malades pris en charge au titre d’une affection de longue durée (ALD liste) et dépense associée
 
@@ -2461,14 +2389,11 @@ Source : CNAMTS. Champ : régime général
 
 <!-- p. 60 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 60 • Programme "Maladie" -->
 
 Quant aux évolutions, le nombre d’admissions en ALD liste, au régime général, est passé de 869 000 en 2001 à 1 648 000 en 2016 (+89,6%). Entre 2011 et 2016, les admissions en ALD liste ont augmenté à un rythme annuel moyen de +5,7% contre +2,7% sur la période 2011-2015. L’augmentation du nombre d’admissions en ALD liste est particulièrement dynamique depuis 2014.
 
-##### Taux d’évolution annuel des admissions de 2011 à 2016
-
 <!-- tableau id=p060-t139 pages=60 -->
-Taux d’évolution annuel des admissions de 2011 à 2016
+- **Titre** : Taux d’évolution annuel des admissions de 2011 à 2016
 
 | Nature de l’affection | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Evolution Annuelle moyenne | Evolution Annuelle moyenne › 2006/2011 | Evolution Annuelle moyenne › 2011/2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2485,9 +2410,9 @@ Taux d’évolution annuel des admissions de 2011 à 2016
 | ›› Autres affections | 7,1% | 3,1% | 5,6% | 8,2% | 9,3% | 19,6% |  | 6,4% | 8,7% |
 | › Total | -4,1% | -4,2% | 2,6% | 4,8% | 8,2% | 18,8% |  | 4,1% | 5,7% |
 | Total hors ALD 12 | 2,4% | 1,7% | 2,7% | 4,8% | 8,1% | 18,8% |  |  |  |
-<!-- /tableau -->
 
-Source : CNAMTS - DSES. Champ : régime général
+- **Source** : CNAMTS - DSES. Champ : régime général
+<!-- /tableau -->
 
 L’année 2016 a été marquée, en terme d’admissions en ALD liste, par la mise en œuvre de la procédure  de simplification des ALD (cf. précisions méthodologiques). Celle-ci s’est traduite par une déclaration deux fois plus importante du nombre d’admissions en ALD liste que les années précédentes (+ 18,8% en 2016 vs + 8,1% en 2015). Toutefois, parmi les 1,648 millions d’admissions en ALD liste observées en 2016, plus d’un tiers (605 000 admissions soit 37%) concernaient des personnes bénéficiant déjà d’une ou plusieurs autres ALD liste.
 
@@ -2503,14 +2428,11 @@ Par rapport à 2015, le nombre de bénéficiaires de l’ALD 12 (HTA sévère) a
 
 <!-- p. 61 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 61 -->
 
 Hors ALD 12, la prévalence des ALD liste a ainsi augmenté de 4,3% en 2016 versus 2,8% avec l’ALD 12 (la contribution de l’ALD 12 à la croissance totale des ALD liste est de -44% en 2016). Ce sont surtout l’ALD 8 (diabète), l’ALD 5 (cardiopathie, troubles du rythme et valvulopathie), les artériopathies et maladies coronaires (ALD 3 et ALD 13), ainsi que les affections psychiatriques ou dégénératives regroupées avec la maladie d’Alzheimer (ALD 23 et ALD 15) qui, compte tenu de leurs effectifs et de taux de croissance élevés, expliquent les deux tiers de la croissance totale des ALD liste.
 
-##### Prévalence des ALD liste par affection en 2016
-
 <!-- tableau id=p061-t148 pages=61 -->
-Prévalence des ALD liste par affection en 2016
+- **Titre** : Prévalence des ALD liste par affection en 2016
 
 | Nature de l'ALD | 2015 | 2016 | Evolution 2015/2016 | % dans le total des ALD 2016 | Contribution à la croissance › 2006 | Contribution à la croissance › 2016 hors ALD |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2552,7 +2474,6 @@ Organisme responsable de la production de l’indicateur : CNAMTS.
 
 <!-- p. 62 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 62 • Programme "Maladie" -->
 
 #### Sous-indicateur n°14-2 : Évolution des dépenses d’assurance maladie des assurés en ALD
 
@@ -2612,7 +2533,6 @@ Les évolutions sociodémographiques de la population accroissent les facteurs d
 
 <!-- p. 63 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 63 -->
 
 La meilleure prise en charge des pathologies chroniques contribue également à l’accroissement des dépenses de santé. Les soins apportés aux patients s’améliorent considérablement au fil du temps. Ainsi, les dépistages précoces permettent de traiter les pathologies avec de meilleures chances d’endiguer leur progression et prolongent ainsi l’espérance de vie des patients atteints, avec la conséquence paradoxale d’amplifier encore la croissance des effectifs en ALD. L’innovation rapide rend par ailleurs disponibles de nouveaux traitements plus performants, qui permettent de traiter plus de patients et de prévenir de manière plus fiable les complications qui surviennent. Enfin, grâce à un meilleur suivi de leur état de santé, les patients souffrant d’une pathologie chronique lourde sont mieux couverts par le dispositif ALD.
 
@@ -2622,7 +2542,6 @@ Afin de mieux rendre compte de l’évolution de la prise en charge des maladies
 
 <!-- p. 64 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 64 • Programme "Maladie" -->
 
 #### Indicateur n°15 : Évolution des coûts moyens annuels des pathologies, traitements et événements de santé
 
@@ -2648,7 +2567,6 @@ Concernant les pathologies psychiatriques dont la sévérité a motivé une hosp
 
 <!-- p. 65 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 65 -->
 
 Le coût moyen de prise en charge d’une maternité est d’environ 6 200€, l’essentiel de ce coût étant induit par les hospitalisations (2 800€ soit 45%) et les prestations en espèces (2 500€ soit 40%) qui correspondent principalement au paiement des indemnités journalières maternité.
 
@@ -2656,10 +2574,8 @@ On retrouve également des coûts annuels moyens élevés (supérieur à 2 000�
 
 Pour les autres pathologies, traitements ou états de santé identifiés le coût moyen de prise de charge est majoritairement inférieur à 1 000€/an (individus traités par antalgiques ou anti-inflammatoires de façon chronique et sans pathologie repérée, individus avec une maladie respiratoire chronique autre que la mucoviscidose, individus traités par antihypertenseurs ou hypolipémiants).
 
-##### Effectifs et couts moyens annuels, décomposés par grands postes de dépenses, en 2015 pour différentes pathologies et évolution sur la période 2012-2015
-
 <!-- tableau id=p065-t280 pages=65 -->
-Effectifs et couts moyens annuels, décomposés par grands postes de dépenses, en 2015 pour différentes pathologies et évolution sur la période 2012-2015
+- **Titre** : Effectifs et couts moyens annuels, décomposés par grands postes de dépenses, en 2015 pour différentes pathologies et évolution sur la période 2012-2015
 
 |  | Effectifs | Coût total moyen en 2015 | Structure des coûts moyens › soins de ville | Structure des coûts moyens › Hospitali-sations | Structure des coûts moyens › prestations en espèces | Évolution annuelle moyenne du coût moyen 2012-2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2686,13 +2602,12 @@ Effectifs et couts moyens annuels, décomposés par grands postes de dépenses, 
 | Traitement antalgique ou anti-inflammatoire | 1 433 700 | 1 002 € | 55% | 8% | 37% | 2,5% |
 | Maternité | 1 270 300 | 6 152 € | 14% | 45% | 41% | 1,7% |
 | Hospitalisations ponctuelles (3) | 7 827 000 | 3 920 € | 13% | 78% | 9% | 0,9% |
-<!-- /tableau -->
 
-Source : CNAMTS. Champ : dépenses remboursées, régime général (y.c. SLM). (1) Traitements antihypertenseurs ou hypolipémiants, hors certaines pathologies cardio-neurovasculaires, diabète et IRCT. (2) Hors mucoviscidose. (3) Hospitalisations non repérées comme en lien avec une des pathologies chroniques précédentes.
+- **Source** : CNAMTS. Champ : dépenses remboursées, régime général (y.c. SLM). (1) Traitements antihypertenseurs ou hypolipémiants, hors certaines pathologies cardio-neurovasculaires, diabète et IRCT. (2) Hors mucoviscidose. (3) Hospitalisations non repérées comme en lien avec une des pathologies chroniques précédentes.
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 66 • Programme "Maladie" -->
 
 Le poids des soins de ville, des soins hospitaliers et des prestations en espèces (indemnités journalières, invalidité) varie selon les pathologies et situations de soins.
 
@@ -2716,13 +2631,11 @@ Enfin, cinq grandes catégories ont vu leur coût moyen de prise en charge augme
 
 <!-- p. 67 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 67 -->
 
 Définition des grandes catégories : les « pathologies cardio-neurovasculaires » regroupent les individus ayant les pathologies suivantes : maladie coronaire, accident vasculaire cérébral, insuffisance cardiaque, troubles du rythme et de la conduction, maladie valvulaire ; embolies pulmonaire aigue, autres pathologies cardio-neurovasculaires. Les « traitements du risque cardio vasculaire » comprennent les patients ayant une consommation régulière dans l’année d’un traitement antihypertenseur ou hypolipémiant et n’ayant ni pathologie cardio-neurovasculaire, ni diabète, ni IRCT. Les « maladies psychiatriques » regroupent l’ensemble des individus ayant une pathologie psychiatrique dont la sévérité a motivé une hospitalisation ou une prise en charge en ALD et pour lesquelles donc un diagnostic a pu être établi à partir des données médicalisées présentes dans les bases (SNIIRAM et PMSI). Les « traitements psychotropes » comprennent les individus avec des troubles psychiatriques, n’ayant pas entraîné d’hospitalisation ni de mise en ALD pour ce motif, mais les ayant conduit à une consommation régulière de médicaments psychotropes (antidépresseurs, neuroleptiques, anxiolytique, hypnotiques). Les « maladies dégénératives » regroupent les démences (dont la maladie d’Alzheimer) et la maladie de Parkinson. Les « maladies neurologiques » regroupent la sclérose en plaque, les paraplégies, les myopathies ou myasthénies, l’épilepsie et les autres affections neurologiques. Les « traitements antalgique ou anti-inflammatoires » comprennent les individus n’ayant aucune des pathologies/traitements identifiées, ni maternité ni hospitalisation ponctuelle mais prenant de façon régulière au cours de l’année un traitement antalgique ou anti-inflammatoire. Les « hospitalisations ponctuelles » regroupent à la fois les dépenses des individus n’ayant aucune des pathologies/traitements/épisode de soins identifiés mais ayant été hospitalisé au moins une fois dans l’année, ainsi que les dépenses des séjours hospitaliers sans relation avec les pathologies identifiées. Précisions sur les coûts : les coûts moyens sont estimés en rapportant les dépenses remboursées (régimes général et SLM) affectées à la pathologie/épisode de soins considérés aux effectifs correspondants. Les honoraires des actes effectués en établissement privé ont été retirés des soins de ville pour être réaffectés aux dépenses hospitalières. Le poste « hôpital » regroupe les dépenses des séjours (publics et privés) en MCO (y compris les produits en sus et les actes et consultations externes), ainsi que celles des séjours en psychiatrie (hors ambulatoires) et en soins de suite et de réadaptation (SSR). Le poste « prestations en espèces » regroupe les prestations en espèces versées au titre de la maladie, des accidents du travail et des maladies professionnelles, de la maternité et de l’invalidité. Organisme responsable de la production de l’indicateur : CNAMTS
 
 <!-- p. 68 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 68 • Programme "Maladie" -->
 
 #### Indicateur n°16 : La redistribution verticale opérée par l’assurance maladie
 
@@ -2784,7 +2697,6 @@ Source : INES-OMAR 2012. Champ : ménages ordinaires de métropole ; dépenses p
 
 <!-- p. 69 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 69 -->
 
 ##### Des contributions aux régimes d’assurance maladie obligatoire proportionelles aux revenus
 
@@ -2800,7 +2712,6 @@ La contribution de l’assurance maladie à la redistribution des revenus ne se 
 
 <!-- p. 70 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 70 • Programme "Maladie" -->
 
 #### Indicateur n°17 : Couverture de la population par l'assurance maladie complémentaire
 
@@ -2848,7 +2759,6 @@ Depuis février 2013, 1,5 million de personnes bénéficiaires de l’aide au pa
 
 <!-- p. 71 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: Programme "Maladie" • 71 -->
 
 Par ailleurs, depuis le 1er juillet 2015, les bénéficiaires de l’ACS doivent souscrire un contrat parmi une liste de contrats éligibles. Ces contrats sont issus d’une mise en concurrence des assureurs afin d’améliorer la lisibilité de l’offre et le rapport qualité-prix des contrats souscrits. Le Fonds de financement de la protection complémentaire de la couverture universelle du risque maladie a réalisé un premier bilan faisant état d’une baisse de 10% du prix moyen des contrats. Ainsi, le chèque ACS permet désormais de financer en moyenne 62% du prix du contrat contre 55% avant la réforme.
 
@@ -2902,7 +2812,6 @@ Enfin, la loi de financement de la sécurité sociale pour 2017 prévoit la supp
 
 <!-- p. 72 -->
 <!-- entete-page: PARTIE I - Données de cadrage -->
-<!-- pied-page: 72 • Programme "Maladie" -->
 
 - Précisions méthodologiques Précisions sur les enquêtes : L’enquête santé et protection sociale (ESPS) est représentative de la population vivant en ménage ordinaire (i.e. à l’exclusion des personnes en institution) en France métropolitaine, dont au moins un membre appartient à l’un des principaux régimes (régime général, RSI, MSA), soit au total 95 % de la population de France métropolitaine vivant en ménage ordinaire. L’enquête sur la participation, l’intéressement, les plans d’épargne entreprise (PEE) et l’actionnariat des salariés (ACEMO-PIPA) est réalisée chaque année par la DARES auprès de 17 500 entreprises employant 10 salariés ou plus et représentatives de toutes les activités marchandes non agricoles. Organisme responsable de la production de l’indicateur : DSS.
 
@@ -2912,12 +2821,9 @@ Enfin, la loi de financement de la sécurité sociale pour 2017 prévoit la supp
 
 <!-- p. 75 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: Programme "Maladie" • 75 -->
-
-## LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- tableau id=p075-t117 pages=75 -->
-LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
+- **Titre** : LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 | Objectifs Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
 | --- | --- | --- | --- |
@@ -2936,7 +2842,6 @@ LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- p. 76 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 76 • Programme "Maladie" -->
 
 <!-- tableau id=p076-t055 pages=76 -->
 | Objectifs › 2 - Développer la prévention | Indicateurs › Politiques préventives › 2-3 - Indicateurs sur le dépistage du cancer › 2-3-1 - Taux de couverture du dépistage organisé ou spontané du cancer du sein chez les femmes âgées de 50 à 74 ans | Cibles › Politiques préventives › Augmentation | Producteurs techniques › Politiques préventives › Santé publique France | Responsables administratifs portant les politiques à titre principal › Politiques préventives › DGS |
@@ -2969,7 +2874,6 @@ LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- p. 77 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: Programme "Maladie" • 77 -->
 
 <!-- tableau id=p077-t055 pages=77 -->
 | Objectifs Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
@@ -2995,7 +2899,6 @@ LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- p. 79 -->
 <!-- entete-page: Obj ectif n°1 : Assurer un ég al accès aux soi ns Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 79 -->
 
 #### Indicateur n°1-1 : Répartition territoriale de l’offre de soins de ville et hospitalière
 
@@ -3008,7 +2911,7 @@ En matière de densité médicale, le nombre de médecins généralistes libéra
 Garantir l’accès aux soins est une des priorités du gouvernement, ce qui s’est traduit notamment fin 2012 par le lancement du Pacte territoire-santé qui comportait un ensemble de mesures destinées à attirer les professionnels de santé, notamment les médecins généralistes libéraux, dans les territoires confrontés à des difficultés d’accès aux soins. A cela s’ajoutent les dispositifs incitatifs à l'installation des médecins libéraux dans les zones à faible densité médicale (réaffirmés dans la récente convention médicale entre l'État et l'assurance maladie).
 
 <!-- tableau id=p079-t366 pages=79 -->
-Résultats : la part de la population vivant dans un bassin de vie dont la densité en médecins généralistes libéraux est inférieure de 30 % à la moyenne nationale est présentée ci-dessous.
+- **Titre** : Résultats : la part de la population vivant dans un bassin de vie dont la densité en médecins généralistes libéraux est inférieure de 30 % à la moyenne nationale est présentée ci-dessous.
 
 |  |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2013* |  | 2014 |  | 2015 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3034,7 +2937,6 @@ Les données sur les effectifs de médecins proviennent de la base SNIIRAM (Syst
 
 <!-- p. 80 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 80 • Programme "Maladie" -->
 
 Précisions méthodologiques : l’indicateur se base sur l’indicateur de densité médicale suivi dans le contrat pluriannuel d’objectifs et de moyens (CPOM) État/ARS 2010-2013. Celui-ci a en effet servi de base pour la détermination de la part de population régionale vivant en zones fragiles (cf. arrêté zonage du 21 décembre 2011) et servant de référence, jusqu’à sa rénovation prochaine, pour l’attribution des aides à l’installation, notamment les aides conventionnelles aux médecins généralistes, même si ce découpage a fait l’objet de quelques aménagements.
 
@@ -3050,14 +2952,13 @@ Pour plus d’informations sur la répartition des médecins sur le territoire n
 
 <!-- p. 81 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 81 -->
 
 #### Sous-indicateur n°1-1-2 : Indicateur sur les inégalités territoriales de répartition des médecins spécialistes
 
 Finalité : construire des indicateurs de densités moyennes en médecins spécialistes dans les départements de densité respectivement inférieure et supérieure à la densité départementale médiane permet de mesurer les inégalités de répartition de ces médecins sur le territoire et de suivre leurs évolutions. La densité départementale moyenne de médecins spécialistes est au 1er janvier 2017 de 184 médecins pour 100 000 habitants, avec des disparités départementales importantes allant de 34 pour Mayotte, 74 pour l’Eure et 83 pour la Haute-Loire, jusqu’à 271 pour les Alpes-Maritimes ou 600 pour Paris (cf. indicateur de cadrage n°8).
 
 <!-- tableau id=p081-t215 pages=81 -->
-Résultats : la densité de médecins spécialistes pour 100 000 habitants évolue de la manière suivante (au 1er janvier de chaque année).
+- **Titre** : Résultats : la densité de médecins spécialistes pour 100 000 habitants évolue de la manière suivante (au 1er janvier de chaque année).
 
 |  | 2007 | 2009 | 2011 | 2012* | 2013 | 2014 | 2015 | 2016 | 2017 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3066,7 +2967,7 @@ Résultats : la densité de médecins spécialistes pour 100 000 habitants évol
 | Densité départementale médiane | 131,8 | 133,9 | 126,6 | 132,9 | 133,3 | 134,3 | 138,3 | 138,3 | 139,2 |  |
 | Densité moyenne France entière | 171,5 | 172,4 | 171,3 | 177,2 | 177,9 | 179,0 | 181,3 | 182,7 | 183,8 |  |
 
-* rupture de série entre 2011 et 2012 en raison d’un changement de source. Lecture : au 1er janvier 2017, il y a en moyenne en France (y compris DOM et Mayotte), 184 médecins spécialistes pour 100 000 habitants. La moitié des départements a une densité supérieure à 139 médecins pour 100 000 habitants (médiane). Dans ces départements, la densité est en moyenne de 215 médecins pour 100 000 habitants (et de 111 pour les départements dont la densité est inférieure à la médiane). Sources : 2007-2011 ADELI et 2012-2017 RPPS. Champ : France entière.
+- **Note** : * rupture de série entre 2011 et 2012 en raison d’un changement de source. Lecture : au 1er janvier 2017, il y a en moyenne en France (y compris DOM et Mayotte), 184 médecins spécialistes pour 100 000 habitants. La moitié des départements a une densité supérieure à 139 médecins pour 100 000 habitants (médiane). Dans ces départements, la densité est en moyenne de 215 médecins pour 100 000 habitants (et de 111 pour les départements dont la densité est inférieure à la médiane). Sources : 2007-2011 ADELI et 2012-2017 RPPS. Champ : France entière.
 <!-- /tableau -->
 
 Au 1er janvier 2017, la densité de médecins spécialistes est en augmentation (184 pour 100 000 habitants). La densité moyenne de la moitié des départements les mieux lotis s’élève à 215 spécialistes pour 100 000 habitants et continue d’augmenter. La densité moyenne de la moitié des départements les moins bien dotés diminue et se monte à 111.
@@ -3079,7 +2980,6 @@ Précisions méthodologiques : l’indicateur est calculé par la DREES. Le cham
 
 <!-- p. 82 -->
 <!-- entete-page: Sous-indicateur n°1-1-3 : Part de la population ayant accès aux soins urgents en moins de PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 82 • Programme "Maladie" -->
 
 #### 30 minutes
 
@@ -3104,9 +3004,9 @@ Résultats : la répartition au 1er novembre 2016 de la population selon le temp
 | ›› dont de 15 à 30 min | 30,1% | 30,0% | 32,0% | 32,5% |  |
 | ›› De 30 à 45 minutes | 5,1% | 3,7% | 1,8% | 1,5% |  |
 | › Plus de 45 min | 0,9% | 0,3% | 0,1% | 0,0% |  |
-<!-- /tableau -->
 
-Sources : SAE (mise à jour par la DGOS et les ARS), DREES ; Population municipale 2014, distancier METRIC, INSEE ; Base des HéliSMUR et hélicoptères de la Sécurité Civile, DGOS. Champ : France métropolitaine et DROM (y compris Mayotte). Note : Dans l'analyse, la population habitant dans des communes non accessibles par la route est considérée à plus de 30 minutes d'un accès aux soins urgents (le distancier METRIC ne calculant de fait pas de distance par la route pour ces communes). * Prise en compte du temps hélicoptère uniquement si le minimum des temps d'accès par la route (SU, SMUR, MCS) est supérieur à 30 minutes.
+- **Source** : SAE (mise à jour par la DGOS et les ARS), DREES ; Population municipale 2014, distancier METRIC, INSEE ; Base des HéliSMUR et hélicoptères de la Sécurité Civile, DGOS. Champ : France métropolitaine et DROM (y compris Mayotte). Note : Dans l'analyse, la population habitant dans des communes non accessibles par la route est considérée à plus de 30 minutes d'un accès aux soins urgents (le distancier METRIC ne calculant de fait pas de distance par la route pour ces communes). * Prise en compte du temps hélicoptère uniquement si le minimum des temps d'accès par la route (SU, SMUR, MCS) est supérieur à 30 minutes.
+<!-- /tableau -->
 
 Fin 2016, 98,5 % de la population accède en moins de 30 minutes aux soins urgents, en prenant en compte toutes les possibilités d’accès aux soins urgents : services d’urgences (SU), services mobiles d’urgences et de réanimation (SMUR) et leurs antennes, médecins correspondant du SAMU (MCS), HéliSMUR et hélicoptères de la sécurité civile.
 
@@ -3116,7 +3016,6 @@ Ce résultat se décompose de la manière suivante :
 
 <!-- p. 83 -->
 <!-- entete-page: 30 minutes d’un accès aux soins urgents (SU, SMUR ou MCS) (cf. tableau ci-après). Ce dispositif a ainsi permis, fin Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 83 -->
 
 2015, de ramener l’accès aux soins urgents sous la barre des 30 minutes pour plus de 1,1 million de personnes ; - comparativement à fin 2015, les nouveaux MCS installés au 1er novembre 2016 augmentent de près de 200 000 personnes la population à moins de 30 minutes d’un accès aux soins urgents (SU, SMUR ou MCS). Ainsi, la part de la population à moins de 30 minutes d’un accès aux soins urgents (SU, SMUR ou MCS) passe de 95,7 % au 31 décembre 2015 à 96 % au 1er novembre 2016. Au total, au 1er novembre 2016, le seul dispositif des MCS permet de ramener l’accès aux soins urgents sous la barre des 30 minutes pour près de 1,3 million de personnes supplémentaires ; - la prise en compte des HéliSMUR permet d’améliorer encore la couverture : ils permettent d’améliorer l’accès aux soins urgents de 1,4 million de personnes supplémentaires en journée. Ainsi, 98,1 % de la population se trouve à moins de 30 minutes d’un accès aux soins urgents en tenant compte des SU, SMUR, MCS ou HéliSMUR ; - la prise en compte de la flotte des hélicoptères de la Sécurité Civile améliore également la situation : ils couvrent près de 300 000 personnes supplémentaires en journée, ce qui permet d’aboutir au résultat énoncé précédemment : au 1er novembre 2016, 98,5 % de la population se trouve à moins de 30 minutes d’un accès aux soins urgents, en tenant compte de l’ensemble des modalités d’accès actuelles que sont les SU, les SMUR, les MCS, les HéliSMUR et les hélicoptères de la Sécurité Civile. Les cartes ci-après permettent d’illustrer ces résultats.
 
@@ -3124,13 +3023,11 @@ Ce résultat se décompose de la manière suivante :
 
 <!-- p. 84 -->
 <!-- entete-page: Temps d’accès aux soins urgents (SU/SMUR/MCS) les plus proches au 1er novembre 2016 PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 84 • Programme "Maladie" -->
 
 ##### Temps d’accès aux soins urgents (SU/SMUR/MCS/HéliSMUR et hélicoptères de la Sécurité Civile) les plus proches au 1er novembre 2016
 
 <!-- p. 85 -->
 <!-- entete-page: Construction des indicateurs : Les données utilisées par la DREES pour calculer les temps d’accès à des soins urgents Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 85 -->
 
 sont issues des données remplies dans les bordereaux relatifs à la médecine d’urgence et aux SAMU-SMUR de la statistique annuelle des établissements (SAE). Ces derniers permettent aux établissements de déclarer les autorisations de structure des urgences (générales ou pédiatriques) et des SMUR (généraux ou pédiatriques) dont ils disposent. La SAE nous renseigne également sur la commune d’implantation de chacun de ces établissements. Afin d’avoir un état des lieux des équipements à fin 2015 et au 1er novembre 2016, ces données ont été mises à jour par la DGOS, et affinées avec la participation des ARS, qui ont notamment fourni la liste des MCS en activité ainsi que les moyens héliportés disponibles1.
 
@@ -3154,7 +3051,6 @@ Les indicateurs ainsi obtenus ne doivent donc pas être comparés avec ceux prod
 
 <!-- p. 86 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 86 • Programme "Maladie" -->
 
 #### Indicateur n°1-2 : Financement des dépenses de santé et reste à charge des ménages
 
@@ -3164,10 +3060,8 @@ Finalité : les régimes obligatoires d’assurance maladie et, pour une contrib
 
 Résultats : la répartition du financement de la consommation de soins et de biens médicaux (CSBM) entre les régimes obligatoires, l’État et les ménages évolue de la manière suivante :
 
-##### Répartition du financement de la consommation de soins et de biens médicaux (CSBM)
-
 <!-- tableau id=p086-t256 pages=86 -->
-Répartition du financement de la consommation de soins et de biens médicaux (CSBM)
+- **Titre** : Répartition du financement de la consommation de soins et de biens médicaux (CSBM)
 
 | Financement de la CSBM | 2001 | 2004 | 2007 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,9 +3071,9 @@ Répartition du financement de la consommation de soins et de biens médicaux (C
 | Financements privés (en %) | 21,8 | 21,4 | 21,8 | 22,4 | 22,8 | 22,7 | 22,4 | 22,0 | 21,8 | 21,6 |  |
 | › Sociétés d'assurance, institutions de prévoyance et mutuelles (y compris versement au titre de la CMU-C) | 12,1 | 12,7 | 13,0 | 13,4 | 13,6 | 13,7 | 13,7 | 13,4 | 13,4 | 13,3 |  |
 | › Ménages (reste à charge) | 9,7 | 8,7 | 8,8 | 9,0 | 9,2 | 9,1 | 8,8 | 8,6 | 8,4 | 8,3 |  |
-<!-- /tableau -->
 
-Source : DREES, comptes de la santé 2016. La valeur 2016 est provisoire et ces données sont susceptibles de révisions ultérieures.
+- **Source** : DREES, comptes de la santé 2016. La valeur 2016 est provisoire et ces données sont susceptibles de révisions ultérieures.
+<!-- /tableau -->
 
 Les administrations publiques prennent en charge une part prépondérante (78,4 % en 2016) de la consommation de soins et de biens médicaux (CSBM). Ce sont les régimes obligatoires d’assurance maladie qui contribuent le plus à ce financement public (77,0 % en 2016), la part des autres administrations publiques étant réduite (1,4 %). Le solde du financement de la CSBM est assuré, d’une part, par les opérateurs de couvertures maladie complémentaires (13,3 %) et, d’autre part, par les dépenses qui restent à la charge des ménages (8,3 %).
 
@@ -3193,7 +3087,6 @@ En 2015, dans les pays de l’UE-15, 15 % de la dépense courante de santé au s
 
 <!-- p. 87 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 87 -->
 
 Bien que la part du reste à charge dans la DCSi soit supérieure à celle constatée en France (environ 15 %) dans la plupart des pays scandinaves, en Allemagne et au Japon, les régimes publics ou obligatoires couvrent la majorité des dépenses restantes, le poids des assurances privées dans le financement de la DCSi étant quasiment nul dans ces pays. Aux États-Unis, la dépense est particulièrement élevée (du fait d’honoraires de médecins et de prix des produits de santé bien supérieurs à ceux pratiqués dans les autres pays) et, plus que partout ailleurs, couverte par des assurances privées : les régimes publics ou obligatoires y représentent moins de la moitié du total de la DCSi.
 
@@ -3247,14 +3140,13 @@ Pour plus de détails, se reporter à la publication « Les dépenses de santé 
 
 <!-- p. 88 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 88 • Programme "Maladie" -->
 
 #### Sous-indicateur n°1-2-2 : Taux d’effort des ménages pour leurs dépenses de santé après remboursements des organismes de couverture maladie complémentaire
 
 Finalité : le taux d’effort mesure la part du revenu disponible moyen utilisé par les ménages pour leurs dépenses de santé demeurant à leur charge après remboursements de l’assurance maladie obligatoire (AMO) et des organismes complémentaires (AMC), après déduction des primes versées pour se couvrir d’une assurance maladie complémentaire. Il se fonde sur une approche ménage, ce qui permet de tenir compte de la mutualisation du risque, des ressources et des dépenses. Le taux d’effort s’interprète comme la charge financière directe qui pèse sur les ménages en matière de soins remboursables.
 
 <!-- tableau id=p088-t230 pages=88 -->
-Résultats : le tableau suivant présente le reste à charge annuel moyen par ménage et le taux d’effort correspondant, par décile de niveau de vie, sur leurs dépenses de santé en 2012 :
+- **Titre** : Résultats : le tableau suivant présente le reste à charge annuel moyen par ménage et le taux d’effort correspondant, par décile de niveau de vie, sur leurs dépenses de santé en 2012 :
 
 | Décile de niveau de vie (annuel) | Dépense présentée au remboursement | Dont dépassements d’honoraires et liberté tarifaire | Primes payées aux organismes de couverture complémentaire | Reste à charge annuel moyen par ménage après AMO et AMC | Taux d’effort | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3269,9 +3161,9 @@ Résultats : le tableau suivant présente le reste à charge annuel moyen par m�
 | D8 (25 660 € - 29 900 €) | 4 110 | 620 | 1 330 | 410 € | 1,0 % |  |
 | D9 (29 900 € - 38 000 €) | 4 180 | 680 | 1350 | 470 € | 0,9 % |  |
 | D10 (plus de 38 000 €) | 4 370 | 770 | 1 410 | 540 € | 0,6 % |  |
-<!-- /tableau -->
 
-Source : Ines-Omar 2012. Champ : ménage ordinaire, France métropolitaine ; dépenses présentées au remboursement de l’assurance maladie (pour les dépenses hospitalières, MCO uniquement). Note de lecture : en 2012, en prenant en compte l’ensemble des remboursements (assurance maladie et couverture maladie complémentaire), un ménage appartenant au premier décile de niveau de vie devait s’acquitter de 240 € en moyenne pour le financement direct de ses dépenses de santé. Rapporté au revenu disponible auquel on déduit 530 € de primes versées aux organismes complémentaires (y compris la partie payée par l’employeur dans le cas des contrats collectifs), ce montant représente un taux d’effort de 2,1 %.
+- **Source** : Ines-Omar 2012. Champ : ménage ordinaire, France métropolitaine ; dépenses présentées au remboursement de l’assurance maladie (pour les dépenses hospitalières, MCO uniquement). Note de lecture : en 2012, en prenant en compte l’ensemble des remboursements (assurance maladie et couverture maladie complémentaire), un ménage appartenant au premier décile de niveau de vie devait s’acquitter de 240 € en moyenne pour le financement direct de ses dépenses de santé. Rapporté au revenu disponible auquel on déduit 530 € de primes versées aux organismes complémentaires (y compris la partie payée par l’employeur dans le cas des contrats collectifs), ce montant représente un taux d’effort de 2,1 %.
+<!-- /tableau -->
 
 Le reste à charge moyen après remboursements de l’AMO et de l’AMC est croissant en fonction du niveau de vie (de 240 € pour les ménages du premier décile à 540 € pour ceux du dernier). Cependant, la part du revenu disponible moyen qui y est consacrée diminue fortement : 2,1 % du revenu disponible des ménages appartenant au premier décile de niveau de vie sont consacrés aux dépenses de santé effectives alors que seulement 0,6 % du revenu disponible des 10 % des ménages les plus aisés sont affectés au même poste.
 
@@ -3281,7 +3173,6 @@ Enfin, il convient de noter que les résultats présentés sont issus d’enquê
 
 <!-- p. 89 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 89 -->
 
 Construction de l’indicateur : l’indicateur est le rapport entre le reste à charge moyen par niveau de vie des ménages après intervention de l’assurance maladie obligatoire (AMO) et des organismes complémentaires (AMC) et le revenu disponible (net de tout prélèvement obligatoire) annuel moyen des ménages pour chaque décile de niveau de vie auquel sont retranchées les primes versées au titre de l’AMC (hors aide au paiement d’une complémentaire santé, ACS).
 
@@ -3307,7 +3198,6 @@ Le revenu disponible utilisé pour le calcul de cet indicateur provient donc de 
 
 <!-- p. 90 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 90 • Programme "Maladie" -->
 
 #### Sous-indicateur n°1-2-3 : Part des actes facturés en tiers payant
 
@@ -3363,12 +3253,9 @@ Résultats : les données suivantes dressent un état des lieux des pratiques de
 
 <!-- p. 91 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 91 -->
-
-##### Taux de tiers payant par motif et catégorie de médecins- 1er semestre 2017, pour la partie régime obligatoire
 
 <!-- tableau id=p091-t109 pages=91 -->
-Taux de tiers payant par motif et catégorie de médecins- 1er semestre 2017, pour la partie régime obligatoire
+- **Titre** : Taux de tiers payant par motif et catégorie de médecins- 1er semestre 2017, pour la partie régime obligatoire
 
 | Taux de tiers payant | 1er semestre 2016 | 2016 (année complète) | 1er Trimestre 2017 | 1er semestre 2017 | Objectif |
 | --- | --- | --- | --- | --- | --- |
@@ -3413,7 +3300,6 @@ Construction de l’indicateur : le taux des actes facturés en tiers payant rap
 
 <!-- p. 92 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 92 • Programme "Maladie" -->
 
 #### Indicateur n°1-3 : Recours à une complémentaire santé pour les plus démunis
 
@@ -3459,19 +3345,18 @@ En 2014, les modalités de prise en charge des soins pour les bénéficiaires de
 
 <!-- p. 93 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 93 -->
 
 <!-- tableau id=p093-t097 pages=93 -->
-Résultats : l’évolution du nombre de bénéficiaires de la CMU-C est présentée dans le tableau suivant, à fin décembre de chaque année, en millions de bénéficiaires
+- **Titre** : Résultats : l’évolution du nombre de bénéficiaires de la CMU-C est présentée dans le tableau suivant, à fin décembre de chaque année, en millions de bénéficiaires
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires de la CMU-C gérée par un régime obligatoire | 3,73 | 3,85 | 4,17 | 4,50 | 4,72 | 4,88 | Adéquation |
 | Bénéficiaires de la CMU-C gérée par un organisme complémentaire | 0,69 | 0,69 | 0,72 | 0,71 | 0,68 | 0,62 | au besoin |
 | Ensemble des bénéficiaires de la CMU-C | 4,42 | 4,54 | 4,89 | 5,21 | 5,40 | 5,50 |  |
-<!-- /tableau -->
 
-Source : Fonds CMU. Champ : France entière. Au mois de décembre 2016, le dispositif CMU-C compte 5,5 millions de bénéficiaires (dont 4,9 millions gérés par un régime obligatoire). La progression des effectifs est de 1,8 % entre 2015 et 2016, après avoir été de 3,8 % entre 2014 et 2015 et de 6,5 % entre 2013 et 2014. La hausse de 2014, et en partie celle de 2015, avaient été dynamisées par la mesure de relèvement exceptionnel du plafond, mise en œuvre au 1er juillet 2013. Dans ce cadre, le Fonds CMU a mis en place un suivi de la mesure avec 12 caisses locales du régime général, ainsi qu’avec le régime des indépendants et le régime agricole. On estime que plus de 800 000 attributions de la CMUC sont liées à la mesure entre 2013 et 2016.
+- **Source** : Fonds CMU. Champ : France entière. Au mois de décembre 2016, le dispositif CMU-C compte 5,5 millions de bénéficiaires (dont 4,9 millions gérés par un régime obligatoire). La progression des effectifs est de 1,8 % entre 2015 et 2016, après avoir été de 3,8 % entre 2014 et 2015 et de 6,5 % entre 2013 et 2014. La hausse de 2014, et en partie celle de 2015, avaient été dynamisées par la mesure de relèvement exceptionnel du plafond, mise en œuvre au 1er juillet 2013. Dans ce cadre, le Fonds CMU a mis en place un suivi de la mesure avec 12 caisses locales du régime général, ainsi qu’avec le régime des indépendants et le régime agricole. On estime que plus de 800 000 attributions de la CMUC sont liées à la mesure entre 2013 et 2016.
+<!-- /tableau -->
 
 Selon la dernière estimation de la DREES, le nombre de personnes éligibles à la CMU-C, sur la base d’une actualisation pour 2015, serait compris entre 5,1 et 7,4 millions de personnes pour la métropole. Le taux de recours à la CMU-C se situerait entre 64 % et 76 %. Cette fourchette de taux de recours est stable par rapport à 2013 et 2014.
 
@@ -3489,7 +3374,6 @@ Construction de l’indicateur : les effectifs de la CMU-C sont transmis par les
 
 <!-- p. 94 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 94 • Programme "Maladie" -->
 
 #### Sous-indicateur n°1-3-2 : Nombre de bénéficiaires de l’aide au paiement d’une complémentaire santé
 
@@ -3515,13 +3399,12 @@ Résultats : l’évolution dans le temps du nombre de bénéficiaires d’attes
 | Nombre de bénéficiaires d’une attestation ACS au cours de l’année | 1 005 200 | 1 157 200 | 1 202 300 | 1 352 900 | 1 463 600 | 1 508 000 | Adéquation au besoin |
 | Nombre de bénéficiaires d’une attestation ACS ayant effectivement utilisé leur attestation auprès d’un OC | 774 000 | 894 600 | 943 800 | 983 800 | 1 116 500 | 1 155 400 | Hausse |
 | Taux d'utilisation des attestations à la date considérée | 78,4% | 78,8% | 79,6% | 72,8% | 77,1% | 76,8% | Hausse |
-<!-- /tableau -->
 
-Source : Fonds CMU / Régimes / Organismes complémentaires. Champ : France entière. Chiffres arrondis à la centaine. Le nombre de bénéficiaires d’attestations est celui comptabilisé par les trois grands régimes au cours de l’année considérée. Le chiffre au 30 juin 2017 correspond au cumul sur les douze derniers mois. Le nombre d’utilisateurs correspond à celui déclaré par les OC (déclarations trimestrielles à la TSA) à fin novembre de l'exercice considéré. À partir de 2016, ce chiffre est issu des 11 groupements gestionnaires de l’aide et correspond à la situation au 31 décembre.
+- **Source** : Fonds CMU / Régimes / Organismes complémentaires. Champ : France entière. Chiffres arrondis à la centaine. Le nombre de bénéficiaires d’attestations est celui comptabilisé par les trois grands régimes au cours de l’année considérée. Le chiffre au 30 juin 2017 correspond au cumul sur les douze derniers mois. Le nombre d’utilisateurs correspond à celui déclaré par les OC (déclarations trimestrielles à la TSA) à fin novembre de l'exercice considéré. À partir de 2016, ce chiffre est issu des 11 groupements gestionnaires de l’aide et correspond à la situation au 31 décembre.
+<!-- /tableau -->
 
 <!-- p. 95 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 95 -->
 
 La délivrance des attestations par les caisses d’assurance maladie continue de progresser à un rythme satisfaisant : à fin juin 2017, sur les 12 derniers mois (en année complète mobile), le nombre de personnes ayant reçu une attestation ACS s’établit à 1,508 million. Cela correspond à une hausse de 5,7 % en référence aux 12 mois précédents. Sur les six premiers mois de l’année, la hausse est de 6,0 % en période comparable à l’année précédente (PCAP).
 
@@ -3531,10 +3414,8 @@ Dans le même temps, le prix moyen du contrat a baissé de 10 % alors que le niv
 
 L’analyse de l’évolution des contrats ACS metégalement en évidence le rôle central tenu par l’application effective par les médecins de la mesure d’opposabilité des tarifs prévue par le dispositif depuis février 2013, dans la valorisation du niveau de couverture des contrats ACS.
 
-##### Evolution mensuelle du nombre de personnes couvertes par un contrat ACS
-
 <!-- tableau id=p095-t308 pages=95 -->
-Evolution mensuelle du nombre de personnes couvertes par un contrat ACS
+- **Titre** : Evolution mensuelle du nombre de personnes couvertes par un contrat ACS
 
 |  | Nombre de personnes ayant souscrit un contrat ACS au cours du mois (premières demandes ou renouvellements) | Nombre de personnes avec une fin de contrat ACS au cours du mois | Evolution nette du nombre de personnes protégées par un contrat ACS sur le mois considéré |
 | --- | --- | --- | --- |
@@ -3549,13 +3430,12 @@ Evolution mensuelle du nombre de personnes couvertes par un contrat ACS
 | avr.-17 | 82 516 | 71 745 | 10 771 |
 | mai-17 | 78 935 | 69 928 | 9 007 |
 | juin-17 | 89 843 | 82 600 | 7 243 |
-<!-- /tableau -->
 
-Source : 11 groupements gestionnaires du nouveau dispositif ACS. Champ : France entière. Note de lecture : C'est à partir de juillet 2016 que l'ensemble des personnes avec un contrat ACS avaient migré sur les trois contrats (A, B et C). Le tableau débute donc à partir du mois d'août.
+- **Source** : 11 groupements gestionnaires du nouveau dispositif ACS. Champ : France entière. Note de lecture : C'est à partir de juillet 2016 que l'ensemble des personnes avec un contrat ACS avaient migré sur les trois contrats (A, B et C). Le tableau débute donc à partir du mois d'août.
+<!-- /tableau -->
 
 <!-- p. 96 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 96 • Programme "Maladie" -->
 
 #### Indicateur n°1-4 : Importance des dépassements tarifaires : répartition des médecins de secteur 2 et taux moyen de dépassement pratiqué
 
@@ -3568,7 +3448,7 @@ Un médecin en secteur 1 est un médecin qui applique les tarifs opposables. Il 
 En 2013, en application de l’avenant 8 à la convention médicale conclu en octobre 2012, les médecins pratiquant des honoraires libres et souscrivant à un contrat d’accès aux soins (CAS) s’engagent à geler les dépassements d’honoraires et à maintenir a minima la part de l’activité réalisée à tarifs opposables. En contrepartie, l’assurance maladie prend notamment en charge partiellement leurs cotisations sociales et améliore le remboursement des frais de soins. En 2016, 8 761 médecins de secteur 2 ont souscrit à un contrat d’accès aux soins, soit 28 % des médecins de secteur 2. La convention médicale de 2016 a légèrement modifié les règles et le nom du dispositif. Désormais, est offerte une option pour l’ensemble des médecins de secteur 2, l’Option Pratique tarifaire maitrisée (Optam). Les chirurgiens et les obstétriciens se voient proposer une option spécialement conçue pour eux, l’Optam-CO. Ce nouveau dispositif consiste à encourager les médecins de secteur 2 à stabiliser leurs tarifs et à facturer davantage aux tarifs opposables ; en contrepartie, ces médecins bénéficient des tarifs de remboursement de leurs actes alignés sur ceux des médecins exerçant en secteur 1 (permettant à leurs patients de bénéficier d’un meilleur niveau de remboursement) et d’une valorisation de l’activité réalisée aux tarifs opposables (sans dépassements). Ce dispositif est entré en vigueur en 2017.
 
 <!-- tableau id=p096-t570 pages=96 -->
-Résultats : la part de la population suivant la répartition des médecins, omnipraticiens et spécialistes, en secteur 2 est présentée ci-dessous :
+- **Titre** : Résultats : la part de la population suivant la répartition des médecins, omnipraticiens et spécialistes, en secteur 2 est présentée ci-dessous :
 
 |  | Part de la population résidant dans les départements où : | 2006 | 2008 | 2009 | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 | Objectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3578,15 +3458,14 @@ Résultats : la part de la population suivant la répartition des médecins, omn
 | ›› | Taux de dépassement des actes avec dépassement * |  |  |  |  |  | 78,3 % |  | 79,1 % |  | 78,7 % |  | 79,2 % |  | 80,4 % |  | 83% |  |
 | › Part de l’activité réalisée au tarif opposable * |  |  |  |  |  | 32,1 % |  | 32,9 % |  | 33,4 % |  | 34,7 % |  | 36,2 % |  | 37,5% |  | Pas de |
 | › |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | diminution |
-<!-- /tableau -->
 
-Source : CNAMTS, SNIR (2006-2014), AMOS (2015-2016) sauf (*) données DCIR. Champ : France métropolitaine, médecins actifs à part entière sauf (*) ensemble des médecins.
+- **Source** : CNAMTS, SNIR (2006-2014), AMOS (2015-2016) sauf (*) données DCIR. Champ : France métropolitaine, médecins actifs à part entière sauf (*) ensemble des médecins.
+<!-- /tableau -->
 
 En 2016, 5,9% de la population réside dans des départements où au moins 20 % des omnipraticiens libéraux exercent en secteur 2. Cette part diminue depuis 2006 où elle concernait près d’une personne sur cinq. L’accès aux spécialistes libéraux reste néanmoins moins favorable : 25,5 % de la population réside dans des départements où au moins 50 % des spécialistes pratiquent des honoraires libres. Ces évolutions reflètent pour partie celles du nombre de médecins exerçant en secteur 2. En 2016, la part des omnipraticiens conventionnés en secteur 2 baisse fortement pour atteindre 6,5 % montrant une nette diminution par rapport à 2003 (13 %). En revanche, la proportion des spécialistes conventionnés en secteur 2 continue à augmenter passant de 43,5 % en 2014 à 44,1 % en 2015 et 45,3% en 2016 (38 % en 2003).
 
 <!-- p. 97 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 97 -->
 
 En ce qui concerne leur répartition géographique, les médecins de secteur 2 (omnipraticiens et spécialistes) se concentrent surtout dans les régions à forte densité urbaine, près de deux tiers de ceux-ci se trouvant dans quatre régions : 33 % des médecins du secteur 2 exercent en Île-de-France, 12 % en région PACA – Corse, 14 % en région Auvergne et Rhône-Alpes et 8% en Nouvelle Aquitaine.
 
@@ -3610,7 +3489,6 @@ Les seuils de 20 % et 50 % sont conventionnels. Si on ne peut en tirer de conclu
 
 <!-- p. 98 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 98 • Programme "Maladie" -->
 
 #### Indicateur n°1-5 : Renoncement aux soins au cours des douze derniers mois pour raisons financières : écart entre les 20 % les plus modestes et l’ensemble de la population
 
@@ -3668,16 +3546,13 @@ Le taux de personnes déclarant avoir dû renoncer à un examen ou traitement m�
 
 <!-- p. 99 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 99 -->
 
 Pour les 20 % les plus modestes, contrairement à l’ensemble de la population, la hausse du renoncement aux soins dentaires s’est accentuée en 2014 : 12 % d’entre eux ont renoncé à un soin dentaire contre 10 % en 2013. L’écart entre les 20 % plus modestes et l’ensemble de la population est non seulement plus marqué que pour les examens et traitements médicaux mais progresse aussi plus fortement sur la période 2006-2014 (+3,5 points). En 2015, l’écart des taux entre les 20 % les plus modestes et l’ensemble de la population s’établit à 1,4 point pour les soins et traitements médicaux et à 4,1 points pour les soins dentaires.
 
 Les résultats présentés ci-dessus peuvent être complétés par ceux issus de l’enquête Santé et Protection Sociale (ESPS-EHIS), à partir de laquelle les taux de renoncement peuvent être différenciés par type de couverture complémentaire détenue. Il est important de noter que les niveaux de renoncement aux soins ne sont pas comparables entre ces deux sources (cf. précisions méthodologiques).
 
-##### Renoncement aux soins pour raisons financières par type de couverture complémentaire
-
 <!-- tableau id=p099-t252 pages=99 -->
-Renoncement aux soins pour raisons financières par type de couverture complémentaire
+- **Titre** : Renoncement aux soins pour raisons financières par type de couverture complémentaire
 
 | Taux de renoncement aux soins pour raisons financières (en %) |  | 2012 › Ensemble des soins |  | 2014 › Ensemble des soins | 2014 | 2014 › Soins dentaires | 2014 | 2014 › Soins d’optique | 2014 | 2014 › Consultation médicale | 2014 | 2014 › Autres soins ou examens | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3685,9 +3560,9 @@ Renoncement aux soins pour raisons financières par type de couverture compléme
 | › - des bénéficiaires de la CMU-C | 32,8 % |  | 34,3 % |  | 22,8 % |  | 17,2 % |  | 7,0 % |  | 7,4 % |  |  |
 | ›› - des bénéficiaires d’une complémentaire privée | 24,5 % |  | 23,8 % |  | 15,3 % |  | 8,9 % |  | 5,3% |  | 4,2 % |  |  |
 | › - des personnes sans complémentaire | 54,8 % |  | 47,3 % |  | 35,9 % |  | 20,0 % |  | 17,5 % |  | 12,7 % |  |  |
-<!-- /tableau -->
 
-Note de lecture : en neutralisant les spécificités d’âge et de sexe de chaque catégorie d’assuré complémentaire (hors non couverts), 23,8 % des bénéficiaires d’une couverture privée et 34,3 % des bénéficiaires de la CMU-C déclarent avoir renoncé à au moins un soin pour des raisons financières au cours des 12 derniers mois en 2014. Source : Drees-Irdes, ESPS-EHIS, calculs Drees. Champ : population métropolitaine âgée de 18 à 64 ans ; la structure par âge et sexe des bénéficiaires de la CMU-C et des bénéficiaires d’une complémentaire santé est calée sur la structure démographique de la population Française métropolitaine.
+- **Lecture** : en neutralisant les spécificités d’âge et de sexe de chaque catégorie d’assuré complémentaire (hors non couverts), 23,8 % des bénéficiaires d’une couverture privée et 34,3 % des bénéficiaires de la CMU-C déclarent avoir renoncé à au moins un soin pour des raisons financières au cours des 12 derniers mois en 2014. Source : Drees-Irdes, ESPS-EHIS, calculs Drees. Champ : population métropolitaine âgée de 18 à 64 ans ; la structure par âge et sexe des bénéficiaires de la CMU-C et des bénéficiaires d’une complémentaire santé est calée sur la structure démographique de la population Française métropolitaine.
+<!-- /tableau -->
 
 Selon l’enquête Santé et Protection Sociale, en 2014, 26,3 % de la population métropolitaine âgée de 18 à 64 ans déclare avoir renoncé pour des raisons financières à au moins un soin (en dentaire, en optique, à un médecin et/ou à un autre soin) au cours des douze derniers mois. Le premier poste de renoncement est constitué des soins dentaires (17,5%), suivis des soins d’optique (10,5 %). Sur les seules consultations médicales, le taux de renoncement pour raisons financières sur l’ensemble de la population est de 6,3 %. Le taux de renoncement aux soins pour raisons financières est stable par rapport à 2012 (26,7 %), dernier et seul point de comparaison disponible. En effet, les questions sur le renoncement aux soins pour raisons financières ont été reformulées de façon plus précise à compter de la vague 2012 de l’enquête ESPS-EHIS.
 
@@ -3699,7 +3574,6 @@ Une partie de l’écart entre le renoncement des bénéficiaires de la CMU-C et
 
 <!-- p. 100 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 100 • Programme "Maladie" -->
 
 Construction de l’indicateur : l’indicateur est la différence entre la part de la population déclarant au moins un besoin non satisfait d'examen ou de traitement médical pour raisons financières au cours des douze derniers mois des 20 % les plus modestes et celui de l’ensemble de la population des 16 ans ou plus. Cet indicateur est complété par une mesure équivalente sur les besoins non satisfaits en soins dentaires. Une baisse de l’indicateur s’interprète ici comme une diminution des inégalités sociales de renoncement aux soins pour raisons financières.
 
@@ -3753,7 +3627,6 @@ Dans l’enquête SRCV-SILC, le renoncement aux soins est analysé, jusqu’en 2
 
 <!-- p. 101 -->
 <!-- entete-page: Objectif n°1 :Assurer un égal accès aux soins -->
-<!-- pied-page: Programme "Maladie" • 101 -->
 
 À partir de 2015, si la question sur les motifs du renoncement est restée identique, elle est précédée non plus d’une seule question mais de deux qui s’articulent de la façon suivante :
 
@@ -3811,7 +3684,6 @@ Contrairement à SILC- SRCV, où les individus qui déclarent avoir renoncé à 
 
 <!-- p. 102 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 102 • Programme "Maladie" -->
 
 8) « Au cours des 12 derniers mois, vous est-il arrivé de renoncer, pour vous-même, à des soins ou à des examens y compris dentaires ou optiques parce que le délai pour un rendez-vous était trop long ? »
 
@@ -3825,7 +3697,6 @@ Ces questions sont posées à un peu plus de 8 000 individus.
 
 <!-- p. 103 -->
 <!-- entete-page: Obj ectif n°2 : Dével opper la pr évention Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 103 -->
 
 #### Indicateur n°2-1 : Prévalence de l’obésité et du surpoids chez l’enfant
 
@@ -3837,10 +3708,8 @@ Le PNNS a mis en place des stratégies d’information et d’éducation nutriti
 
 Résultats : d’après les enquêtes nationales de santé réalisées en milieu scolaire, 11,9 % des enfants en grande section de maternelle (GSM), 18,0% des enfants en CM2 et 17,6% des adolescents scolarisés en classe de troisième sont en surcharge pondérale (surpoids ou obésité) ; les chiffres relatifs aux adolescents sont plus anciens que pour les autres classes d’âge (cf. tableau). L’obésité à proprement parler (selon les normes de l’International Obesity Task Force (IOTF)) concerne entre 3,5% et 4,0% des enfants de chaque niveau (grande section de maternelle, CM2, 3ème). En grande section de maternelle, le surpoids est moins fréquent que chez les élèves de CM2 ou de troisième. L’enquête réalisée en 2012-2013 auprès des enfants de 5-6 ans montre que 3,5% des enfants sont obèses et 8,4% en surpoids. À cet âge, les filles sont plus fréquemment en surpoids (9,7%) que les garçons (7,1%) alors que les prévalences d’obésité sont proches (respectivement 3,8% et 3,2%). L’enquête réalisée en 2014-2015 auprès des enfants de CM2 montre que 3,6% des enfants sont obèses et 14,5% sont en surpoids. 15,1% des filles sont en surpoids contre 14,0% des garcons  et 3,9% sont obèses contre 3,4%).
 
-##### Prévalences de la surcharge pondérale et de l’obésité chez l’enfant et l’adolescent1
-
 <!-- tableau id=p103-t437 pages=103 -->
-Prévalences de la surcharge pondérale et de l’obésité chez l’enfant et l’adolescent1
+- **Titre** : Prévalences de la surcharge pondérale et de l’obésité chez l’enfant et l’adolescent1
 
 |  | Année de l'enquête |  | Surcharge pondérale (a+b) | Surpoids (a) | Obésité (b) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3853,9 +3722,9 @@ Prévalences de la surcharge pondérale et de l’obésité chez l’enfant et l
 | › Élèves de 3ème | 2000-2001 | 16,4 |  | 12,9 | 3,5 |  |
 | › | 2003-2004 | 17,4 |  | 13 | 4,4 |  |
 | › | 2008-2009 | 17,6 |  | 13,7 | 3,9 |  |
-<!-- /tableau -->
 
-Sources : DREES-DGESCO, enquêtes nationales de santé en milieu scolaire. Champ : France entière, normes de l’International Obesity Task Force (IOTF). 1les chiffres ont été légèrement révisés par rapport aux précédentes publications
+- **Source** : DREES-DGESCO, enquêtes nationales de santé en milieu scolaire. Champ : France entière, normes de l’International Obesity Task Force (IOTF). 1les chiffres ont été légèrement révisés par rapport aux précédentes publications
+<!-- /tableau -->
 
 Si globalement, la prévalence du surpoids et de l’obésité a reculé pour les enfants de grande section de maternelle ou de CM2 entre 2000 et 2013, ce n’est pas le cas pour les adolescents en classe de 3èmemais avec des données un peu plus anciennes.
 
@@ -3863,14 +3732,11 @@ Par ailleurs, les disparités sociales perdurent : les enfants de cadres présen
 
 <!-- p. 104 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 104 • Programme "Maladie" -->
 
 Compte tenu de leur structure sociale, les écoles relevant de l’éducation prioritaire ont plus d’enfants en surcharge pondérale : c’est le cas de 16,2 % des enfants scolarisés en GSM en zone d’éducation prioritaire1 (ZEP), contre 12 % dans les autres établissements publics hors éducation prioritaire et 8 % dans les écoles privées. De même, en 2014-2015, 24,6% des enfants de CM2 en éducation prioritaire2 sont en surcharge pondérale contre 17,6% dans les autres établissements publics hors éducation prioritaire et 14,3 % dans les écoles privées. Ces disparités reflètent notamment des différences de modes de vie (sédentarité) et de consommation alimentaire selon le milieu social.
 
-##### Prévalence de la surcharge pondérale et de l’obésité selon le groupe socio-professionnel des parents
-
 <!-- tableau id=p104-t162 pages=104 -->
-Prévalence de la surcharge pondérale et de l’obésité selon le groupe socio-professionnel des parents
+- **Titre** : Prévalence de la surcharge pondérale et de l’obésité selon le groupe socio-professionnel des parents
 
 | Groupe socioprofessionnel des parents (1) | Surcharge pondérale › GSM › 2012-2013 | Surcharge pondérale › CM2 › 2014-2015 | Surcharge pondérale › 3ème › 2008-2009 | Obésité › GSM › 2012-2013 | Obésité › CM2 › 2014-2015 | Obésité › 3ème › 2008-2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3898,7 +3764,6 @@ Pour plus de détails sur les commentaires de cette fiche, se reporter aux publi
 
 <!-- p. 105 -->
 <!-- entete-page: Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 105 -->
 
 #### Indicateur n°2-2 : Prévalence des pratiques addictives
 
@@ -3921,7 +3786,7 @@ Plusieurs mesures du PNRT se concrétisent en 2016 dans le cadre de la loi de mo
 La réduction de la prévalence du tabagisme a par ailleurs fait l’objet de la mise en œuvre de la convention cadre internationale de lutte antitabac de l’OMS (CCLAT) que la France a ratifiée en 2004.
 
 <!-- tableau id=p105-t516 pages=105 -->
-Résultats : les données concernant la prévalence du tabagisme quotidien sont présentées en % de la population :
+- **Titre** : Résultats : les données concernant la prévalence du tabagisme quotidien sont présentées en % de la population :
 
 |  | Prévalence du tabagisme quotidien |  | 2005 | 2010 | 2014 | 2016 | Objectif 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3930,29 +3795,26 @@ Résultats : les données concernant la prévalence du tabagisme quotidien sont 
 |  | dont hommes |  | 31,4 | 32,4 | 32,9 % | 33,0 % |  |
 | › Femmes enceintes (3e trimestre) |  | 21 %* |  | 17.1 % | 17 % |  | 15,3 % |
 | ›› Adolescents de 17 ans |  |  | 23,6 | 31,5 % | 32 % |  | 28,8 % |
-<!-- /tableau -->
 
-Sources : Baromètre santé (Santé publique France) pour la population générale, enquête nationale périnatale (Inserm) pour la femme enceinte, étude ESCAPAD (OFDT) pour les adolescents. *donnée 2003
+- **Source** : Baromètre santé (Santé publique France) pour la population générale, enquête nationale périnatale (Inserm) pour la femme enceinte, étude ESCAPAD (OFDT) pour les adolescents. *donnée 2003
+<!-- /tableau -->
 
 En France, en 2016, 34,5% des 15-75 ans fumaient du tabac, 28,7% quotidiennement. Ces prévalences sont stables depuis 2010, apres la hausse observée entre 2005 et 2010. Néanmoins, entre 2010 et 2016, le tabagisme quotidien a diminué parmi les hommes de 25-34 ans (de 47,9% a 41,4%) et parmi les femmes de 15-24 ans (de 30,0% a 25,2%). Sur la même période, la prévalence du tabagisme quotidien a augmenté de 35,2% a 37,5% parmi les personnes aux revenus de la tranche la plus basse, alors qu’elle a diminué de 23,5 a 20,9% parmi les personnes aux revenus de la tranche la plus haute. Les écarts selon le niveau de diplôme suivent une tendance similaire, témoignant ainsi d’une augmentation des inégalités sociales en matiere de  tabagisme.
 
 <!-- p. 106 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 106 • Programme "Maladie" -->
-
-##### Évolution de la prévalence du tabagisme quotidien chez les jeunes de 17 ans entre 2008 et 2014
 
 <!-- tableau id=p106-t072 pages=106 -->
-Évolution de la prévalence du tabagisme quotidien chez les jeunes de 17 ans entre 2008 et 2014
+- **Titre** : Évolution de la prévalence du tabagisme quotidien chez les jeunes de 17 ans entre 2008 et 2014
 
 |  | 2008 | 2011 | 2014 |
 | --- | --- | --- | --- |
 | Garçons | 29,9 % | 32,7 % | 33,0 % |
 | › Filles | 27,9 % | 30,2 % | 31,9 % |
 | › Ensemble | 28,9 % | 31,5 % | 32,4 % |
-<!-- /tableau -->
 
-Source : étude ESCAPAD (OFDT).
+- **Source** : étude ESCAPAD (OFDT).
+<!-- /tableau -->
 
 En France métropolitaine, la consommation de tabac chez les femmes enceintes a fortement augmenté dans les années 70 et 80, elle était stable au milieu des années 1990 et a diminué par la suite. Plus récemment, 17,1 % des femmes déclaraient fumer au troisième trimestre de la grossesse en 2010 contre 21 % en 2003 (enquêtes nationales périnatales).
 
@@ -3966,7 +3828,6 @@ L’enquête Baromètre Santé qui précise les prévalences du tabagisme a ét�
 
 <!-- p. 107 -->
 <!-- entete-page: Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 107 -->
 
 #### Sous-indicateur n°2-2-2 : Consommation moyenne d’alcool pur par habitant de 15 ans ou plus
 
@@ -3975,14 +3836,14 @@ Finalité : comme le tabac, l‘alcool est un facteur de morbidité important. L
 Malgré une diminution régulière de la consommation moyenne d’alcool pur par français de 15 ans et plus, celle-ci reste particulièrement élevée avec deux unités et demie d’alcool (25 grammes par jour) par personne. De ce fait, l’alcool est une source majeure de dommages sociaux et sanitaires. Sa part dans la mortalité évitable est majeure et on estime à près de 50 000 le nombre annuel de décès liés à l’usage d’alcool. La politique de lutte contre les usages nocifs d’alcool doit s’articuler autour de la prévention et de la prise en charge, avec une attention particulière à la politique de zéro alcool au cours de la grossesse compte tenu des conséquences possibles sur le fœtus, et de la protection des jeunes. Pour les mineurs, du fait de conséquences importantes sur le développement cérébral, il faut retarder au plus les usages précoces et viser une réduction des alcoolisations ponctuelles importantes. La prise en charge des personnes en difficulté avec leur consommation d’alcool est également prioritaire et relève tant des professionnels de première ligne que des dispositifs spécialisés (médico-sociaux et hospitaliers). Les mouvements d’entraide sont un dispositif associatif de proximité qui vient en appui des dispositifs professionnels pour l’accompagnement des personnes en difficultés et de leurs proches et qui porte la parole des malades de l’alcool.
 
 <!-- tableau id=p107-t329 pages=107 -->
-Résultats : la consommation annuelle moyenne d’alcool pur par habitant de 15 ans ou plus est indiquée ci-dessous :
+- **Titre** : Résultats : la consommation annuelle moyenne d’alcool pur par habitant de 15 ans ou plus est indiquée ci-dessous :
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Litres d’alcool pur | 12,4 | 12,2 | 11,7 | 12,0 | 11,8 | Diminution |
-<!-- /tableau -->
 
-Source : Observatoire français des drogues et des toxicomanies (OFDT), INSEE.
+- **Source** : Observatoire français des drogues et des toxicomanies (OFDT), INSEE.
+<!-- /tableau -->
 
 Le rythme de diminution de la consommation d’alcool sur le territoire français, assez rapide au début des années 2000 s’est ralenti depuis 2005, entre 2013 et 2014, il a connu une hausse de 0,33 litre équivalent d’alcool pur.
 
@@ -3996,7 +3857,6 @@ Pour plus de détails, se reporter au rapport publié par la DREES en 2015, "L�
 
 <!-- p. 108 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 108 • Programme "Maladie" -->
 
 #### Indicateur n°2-3 : Indicateurs sur le dépistage du cancer
 
@@ -4013,14 +3873,14 @@ Précisions sur le dispositif : initié en 1994, le programme national de dépis
 Le financement des structures de gestion responsables de la coordination du programme de dépistage du cancer du sein, organisé localement, est pris en charge à parité par l’État et l’assurance maladie après déduction des éventuels financements des conseils généraux ou d’autres partenaires.
 
 <!-- tableau id=p108-t482 pages=108 -->
-Résultats : le taux de participation au dépistage organisé du cancer du sein chez les femmes de 50 à 74 ans est présenté dans le tableau suivant.
+- **Titre** : Résultats : le taux de participation au dépistage organisé du cancer du sein chez les femmes de 50 à 74 ans est présenté dans le tableau suivant.
 
 | Dépistage organisé | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation (%) | 40,2 | 44,8 | 49,0 | 50,7 | 52,5 | 52,3 | 52,0 | 52,7 | 52,7 | 51,6 | 52,1 | 51,5 | 50,7 | Hausse |
-<!-- /tableau -->
 
-Source : Santé publique France. Note : le « taux de participation » est différent du « taux de couverture », qui comptabilise à la fois la participation des femmes au programme national et au dépistage individuel mais pour lequel il n’existe que des estimations.
+- **Source** : Santé publique France. Note : le « taux de participation » est différent du « taux de couverture », qui comptabilise à la fois la participation des femmes au programme national et au dépistage individuel mais pour lequel il n’existe que des estimations.
+<!-- /tableau -->
 
 En 2016, le taux brut de participation France entière est de 50,7 %, soit plus de 2 530 000 femmes dépistées au cours de l’année
 
@@ -4034,7 +3894,6 @@ Nous ne connaissons pas à l’heure actuelle les raisons de la légère baisse 
 
 <!-- p. 109 -->
 <!-- entete-page: Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 109 -->
 
 Il est encore nécessaire d’améliorer la participation au dépistage organisé en sensibilisant les femmes, en particulier celles qui ne font jamais de mammographie, à la qualité offerte par ce dépistage accessible gratuitement. Ces nouvelles données permettent de suivre et d’évaluer l’avancement des actions du Plan cancer 2014-2019 relatives au dépistage du sein et en particulier la lutte contre les inégalités d’accès et de recours aux programmes de dépistage (action 1.8).
 
@@ -4060,7 +3919,6 @@ Pour plus de précisions sur le cancer du sein chez la femme, voir aussi :
 
 <!-- p. 110 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 110 • Programme "Maladie" -->
 
 #### Sous-indicateur n°2-3-2 : Taux de couverture du dépistage par frottis cervico-vaginal du cancer du col de l’utérus des femmes âgées de 25 à 65 ans
 
@@ -4082,9 +3940,9 @@ Résultats : les estimations des taux de couverture de dépistage du cancer du c
 | 55-59 ans | 44,4 | 44,8 | 44,0 | 43,5 | 43,1 | 43,8 | 43,4 | 43,7 |  |
 | 60-65 ans | 38,0 | 38,2 | 39,0 | 39,2 | 38,6 | 39,6 | 39,4 | 40,1 |  |
 | Ensemble 25-65 ans | 53,0 | 53,6 | 53,1 | 52,4 | 51,5 | 51,6 | 50,9 | 50,9 |  |
-<!-- /tableau -->
 
-Source : SNIIRAM/EGB (CNAMTS), exploitation Sante publique France.
+- **Source** : SNIIRAM/EGB (CNAMTS), exploitation Sante publique France.
+<!-- /tableau -->
 
 Les facteurs influençant le recours au frottis cervico-utérin (FCU) sont liés à l’âge et au niveau socio-économique.
 
@@ -4094,7 +3952,6 @@ Santé publique France a réalisé une évaluation d’une expérimentation de d
 
 <!-- p. 111 -->
 <!-- entete-page: Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 111 -->
 
 L’application de la recommandation de la vaccination contre le Papillomavirus (HPV) devrait contribuer à réduire à terme l’incidence de ce cancer, en complément du dépistage par frottis cervico-utérin. Cette vaccination est recommandée chez les jeunes filles entre 11 et 14 ans (2 doses). Le rattrapage est possible entre 15 et 19 ans (3 doses). Deux vaccins (Gardasil® et Cervarix®) sont actuellement inscrits au remboursement : ils couvrent deux génotypes d’HPV oncogènes qui sont responsables d’environ 70 % des cancers du col de l’utérus.
 
@@ -4120,7 +3977,6 @@ Pour plus de détails, il est possible également de se reporter au rapport « l
 
 <!-- p. 112 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 112 • Programme "Maladie" -->
 
 #### Sous-indicateur n°2-3-3 : Taux de participation de la population au dépistage organisé du cancer colorectal
 
@@ -4135,7 +3991,7 @@ Précisions sur le dispositif : le financement du programme national de dépista
 Par ailleurs, les coûts de fonctionnement des structures de gestions des dépistages organisés des cancers sont répartis équitablement entre l’État (50 %) et l’assurance maladie (50 %) après déduction des éventuels financements des conseils généraux ou d’autres partenaires.
 
 <!-- tableau id=p112-t571 pages=112 -->
-Résultats : les résultats du taux de participation au dépistage organisé du cancer colorectal sont présentés dans le tableau suivant.
+- **Titre** : Résultats : les résultats du taux de participation au dépistage organisé du cancer colorectal sont présentés dans le tableau suivant.
 
 |  | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2015-2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4146,12 +4002,11 @@ Résultats : les résultats du taux de participation au dépistage organisé du 
 | chez les femmes | 36,5 % | 34 % | 33,7 % | 32,8 % | 31,5 % | 30,8 % |  |
 | chez les hommes | 31,4 % | 30 % | 29,6 % | 29,1 % | 27,9 % | 27,8 % |  |
 
-* Les taux sont estimés par rapport aux projections de population Insee (scénario central) 2007-2042 et standardisés sur la population française 2009 (projections de population Insee, scénario central 2007-2042). † Les données de participation 2013-2014 sont incomplètes en raison de l’arrêt anticipé des invitations dans certaines structures de gestion au cours du dernier trimestre 2014. ‡ Les données de participation 2015-2016 concernent à la fois les tests au gaïac lus au début de l’année 2015 et les tests immunologiques à partir du 14 avril 2015.
+- **Note** : * Les taux sont estimés par rapport aux projections de population Insee (scénario central) 2007-2042 et standardisés sur la population française 2009 (projections de population Insee, scénario central 2007-2042). † Les données de participation 2013-2014 sont incomplètes en raison de l’arrêt anticipé des invitations dans certaines structures de gestion au cours du dernier trimestre 2014. ‡ Les données de participation 2015-2016 concernent à la fois les tests au gaïac lus au début de l’année 2015 et les tests immunologiques à partir du 14 avril 2015.
 <!-- /tableau -->
 
 <!-- p. 113 -->
 <!-- entete-page: Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 113 -->
 
 Entre 1980 et 2005, l’incidence du cancer colorectal a augmenté d’en moyenne 0,5 % par an chez les hommes et de 0,3 % chez les femmes. En revanche, entre 2005 et 2012, l’incidence baisse de 0,3 % par an chez les hommes comme chez les femmes. En 25 ans, le taux de mortalité a diminué, de façon plus importante pour les femmes que pour les hommes.
 
@@ -4185,7 +4040,6 @@ Références
 
 <!-- p. 114 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 114 • Programme "Maladie" -->
 
 #### Indicateur n°2-4 : Taux de couverture vaccinale
 
@@ -4200,7 +4054,7 @@ La lutte contre la plupart de ces maladies (DTP, hépatite B, rougeole et rubéo
 Afin d’assurer une protection générale de la population, il est nécessaire d’atteindre un taux de couverture vaccinale de 95 %.
 
 <!-- tableau id=p114-t324 pages=114 -->
-Résultats : les taux de couverture vaccinale chez les enfants de 24 mois sont présentés dans le tableau suivant (en %).
+- **Titre** : Résultats : les taux de couverture vaccinale chez les enfants de 24 mois sont présentés dans le tableau suivant (en %).
 
 |  |  | 1990 |  | 1995 |  | 2000 |  | 2005 |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4219,9 +4073,9 @@ Résultats : les taux de couverture vaccinale chez les enfants de 24 mois sont p
 | Rougeole, 1 dose oreillons, 2 doses rubéole |  |  |  |  |  |  |  |  | 89,2 60,9 |  | 89,4 67,3 |  | 90,5 72,0 |  | 90,3 74,5 |  | 90,6 76,8 |  | 90,5 78,8 |  |  |  |
 | Pneumocoque |  |  |  |  |  |  |  |  | 88,6 |  | 88,8 |  | 88,8 |  | 89,2 |  | 89,3 |  | 91,4 |  |  |  |
 | Méningocoque C |  |  |  |  |  |  |  |  |  |  |  | 48,0 |  | 54,1 |  | 56,4 |  | 64,0 |  | 69,8 |  |  |
-<!-- /tableau -->
 
-Source : Drees, remontées des services de PMI – Certificat de santé du 24ème mois de 2015, traitement Santé publique France. Échantillon généraliste des bénéficiaires CnamTS/Santé publique France pour le vaccin contre le méningocoque C, données actualisées en 2016. nd : non disponible pour 2014 en raison de la modification du calendrier vaccinal de 2013
+- **Source** : Drees, remontées des services de PMI – Certificat de santé du 24ème mois de 2015, traitement Santé publique France. Échantillon généraliste des bénéficiaires CnamTS/Santé publique France pour le vaccin contre le méningocoque C, données actualisées en 2016. nd : non disponible pour 2014 en raison de la modification du calendrier vaccinal de 2013
+<!-- /tableau -->
 
 La France est l’un des pays européens ayant les meilleurs taux de couverture vaccinale contre la diphtérie, le tétanos, la coqueluche et la poliomyélite (DTCP) chez l’enfant de 2 ans. Elle est toutefois moins performante que certains pays pour la vaccination contre la rougeole, les oreillons et la rubéole (ROR) et l’hépatite B. La couverture « ROR première dose» est stable depuis 2010 mais reste incompatible avec l’objectif d’élimination de la rougeole et de la rubéole. La couverture «  ROR seconde dose » est en augmentation régulière mais demeure insuffisante. La couverture de la vaccination contre le pneumocoque continue de progresser chaque année et se situe dans des valeurs proches de celle du DTPC. La couverture contre l’hépatite virale B est en nette augmentation depuis l’admission au remboursement du vaccin hexavalent en 2008 et continue à progresser en 2015, tout en demeurant insuffisante.
 
@@ -4229,7 +4083,6 @@ La couverture par le vaccin contre la méningite à méningocoque du groupe C po
 
 <!-- p. 115 -->
 <!-- entete-page: Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 115 -->
 
 Globalement, les couvertures vaccinales les plus élevées sont observées pour les vaccinations obligatoires de l’enfant (DTP) ainsi que pour les vaccinations recommandées administrées de façon conjointe (coqueluche, Haemophilus influenzae b et hépatite B lors d’utilisation du vaccin hexavalent) ou au cours d’une même séance de vaccination (pneumocoque). Par contre, pour les vaccinations recommandées qui sont administrées selon un calendrier vaccinal différent de celui des vaccinations obligatoires, la couverture vaccinale estimée est nettement inférieure (ROR et méningocoque C).
 
@@ -4243,7 +4096,6 @@ Pour le vaccin contre la méningite à méningocoque C, recommandé depuis 2010 
 
 <!-- p. 116 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 116 • Programme "Maladie" -->
 
 #### Sous-indicateur n°2-4-2 : Vaccination contre la grippe chez les personnes âgées de 65 ans et plus et chez les autres groupes à risque
 
@@ -4258,16 +4110,16 @@ Le rôle du médecin traitant dans la participation à la vaccination est prépo
 Précisions sur la prise en charge : les patients âgés de moins de 65 ans porteurs d’une pathologie considérée à risque ne bénéficient pas tous d’une affection de longue durée (ALD), certaines maladies (comme l’asthme ou la bronchite chronique obstructive - BPCO) ne sont pas incluses dans une ALD mais appartiennent à la liste des affections exonérantes (cf. infra). Les femmes enceintes et les personnes obèses sont également incluses dans la population cible de la vaccination. Elles ne recoivent pas de bon de prise en charge qui doit être édité par un médecin. Les vaccins contre la grippe saisonnière font l’objet d’une prise en charge de la part de l’assurance maladie (65 %). Le fonds national de prévention, d’éducation et d’information sur la santé (FNPEIS) prend en charge la partie restant à charge (35 %) pour les populations cibles.
 
 <!-- tableau id=p116-t445 pages=116 -->
-Résultats : le taux de couverture vaccinale contre la grippe, chez les personnes à risque, évolue de la manière suivante en France métropolitaine :
+- **Titre** : Résultats : le taux de couverture vaccinale contre la grippe, chez les personnes à risque, évolue de la manière suivante en France métropolitaine :
 
 | Taux de couverture vaccinale | 2005 - 2006 | 2006 - 2007 | 2007 - 2008 | 2008 - 2009 | 2009 - 2010 | 2010 - 2011 | 2011 - 2012 | 2012 - 2013 | 2013 - 2014 | 2014-2015 | 2015-2016 | 2016-2017 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnes âgées de 65 ans ou plus | 63,5 | 63,4 | 63,9 | 64,8 | 63,9 | 56,2 | 55,2 | 53,1 | 51,9 | 48,5 | 50,8 | 49,8 |  |
 | Personnes de moins de 65 ans* |  |  |  | 39,4 | 47,2 | 37,2 | 39,5 | 39,1 | 38,3 | 37,5 | 39,1 | - |  |
 | Ensemble des personnes à risque | 61,4 | 61,3 | 62,1 | 58,7 | 60,2 | 51,8 | 51,7 | 50,1 | 48,9 | 46,1 | 48,3 | 46,0 | 75 % |
-<!-- /tableau -->
 
-Source : CNAMTS. Champ : France métropolitaine, régime général * personnes avec ALD ou souffrant d’asthme ou de BPCO
+- **Source** : CNAMTS. Champ : France métropolitaine, régime général * personnes avec ALD ou souffrant d’asthme ou de BPCO
+<!-- /tableau -->
 
 La couverture vaccinale contre la grippe reste très éloignée de l’objectif d’une couverture à 75 % des populations à risque de forme grave de grippe, malgré les campagnes annuelles en faveur de la vaccination. Chez les personnes âgées de 65 ans et plus, le taux de couverture vaccinale antigrippale est en baisse constante depuis la pandémie (48,5 % en 2014-2015 versus 63,9 % en 2009-2010),  et reste stable depuis 2014-2015, atteignant 49.8% en 2015-2016. Chez l’ensemble des personnes de moins de 65 ans en ALD ou souffrant d’asthme ou de BPCO la couverture vaccinale est stable depuis 2010-2011 mais très insuffisante1.
 
@@ -4275,7 +4127,6 @@ La couverture vaccinale contre la grippe reste très éloignée de l’objectif 
 
 <!-- p. 117 -->
 <!-- entete-page: Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 117 -->
 
 Construction de l’indicateur : les indicateurs sont constitués par le rapport entre :
 
@@ -4293,7 +4144,6 @@ La liste des ALD pour lesquelles l’Assurance maladie assure la prise en charge
 
 <!-- p. 118 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 118 • Programme "Maladie" -->
 
 #### Indicateur n°2-5 : Taux de personnes diabétiques bénéficiant des examens recommandés
 
@@ -4304,7 +4154,7 @@ Les complications potentielles du diabète étant nombreuses1  et pouvant être 
 Le suivi du diabète inclut le dosage de l’hémoglobine glyquée (HbA1c) au moins trois fois dans l’année, l’HbA1c permettant de contrôler la glycémie sur les quatre derniers mois. Il prévoit également la réalisation annuelle d’un bilan lipidique à jeun, ainsi que le dépistage précoce des complications du diabète, en particulier cardiaques (par un électrocardiogramme de repos) et rénales (par un dosage de la créatininémie et la recherche d’albumine dans les urines). La recherche de complications ophtalmologiques (par un examen du fond d’œil) est recommandée tous les 2 ans. Les indicateurs de suivi de cet objectif sont donc des indicateurs de bonne pratique.
 
 <!-- tableau id=p118-t361 pages=118 -->
-Résultats : l’évolution de la proportion de personnes diabétiques traitées pharmacologiquement, ayant bénéficié dans l’année des examens recommandés, est présentée dans le tableau suivant :
+- **Titre** : Résultats : l’évolution de la proportion de personnes diabétiques traitées pharmacologiquement, ayant bénéficié dans l’année des examens recommandés, est présentée dans le tableau suivant :
 
 | Part des patients diabétiques (en %) ayant effectué, en libéral, au cours de l’année : | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4315,9 +4165,9 @@ Résultats : l’évolution de la proportion de personnes diabétiques traitées
 | au moins une consultation en cardiologie ou un ECG | 35,0% | 35,1% | 35,6% | 37,0% | 39,5% |  |
 | au moins une consultation dentaire | 35,9% | 36,2% | 36,4% | 36,7% | 37,4% |  |
 | au moins une consultation d’ophtalmologie/2 ans | 62,2% | 62,3% | 62,4% | 63,2% | 65,0% |  |
-<!-- /tableau -->
 
-Source : SNIIRAM (DCIR-PMSI). Champ : tous régimes, France entière (hors Mayotte). Sur la période 2012-2016, le pourcentage de personnes diabétiques ayant bénéficié d’au moins 3 dosages de l’HbA1c a progressé de plus de 6 points, passant de 47,8% à 54,3%. Le pourcentage de personnes diabétiques traitées pharmacologiquement ayant bénéficié d’au moins un dosage de la créatinine et des lipides continuent d’augmenter pour atteindre respectivement 86,7% et 75,5% en 2016. En revanche, la proportion de personnes diabétiques bénéficiant d’au moins un dosage de l’albuminurie reste stable et inférieur à 32%, alors qu’il s’agit d’un marqueur essentiel de l’atteinte rénale. Par ailleurs, les examens de suivi clinique progressent peu sur cette période et concernent respectivement 39,5% et 37,4% des personnes diabétiques traitées pharmacologiquement pour le suivi cardiologique et le suivi dentaire annuels. Les consultations d’ophtalmologie sur 2 ans progressent pour atteindre 65%.
+- **Source** : SNIIRAM (DCIR-PMSI). Champ : tous régimes, France entière (hors Mayotte). Sur la période 2012-2016, le pourcentage de personnes diabétiques ayant bénéficié d’au moins 3 dosages de l’HbA1c a progressé de plus de 6 points, passant de 47,8% à 54,3%. Le pourcentage de personnes diabétiques traitées pharmacologiquement ayant bénéficié d’au moins un dosage de la créatinine et des lipides continuent d’augmenter pour atteindre respectivement 86,7% et 75,5% en 2016. En revanche, la proportion de personnes diabétiques bénéficiant d’au moins un dosage de l’albuminurie reste stable et inférieur à 32%, alors qu’il s’agit d’un marqueur essentiel de l’atteinte rénale. Par ailleurs, les examens de suivi clinique progressent peu sur cette période et concernent respectivement 39,5% et 37,4% des personnes diabétiques traitées pharmacologiquement pour le suivi cardiologique et le suivi dentaire annuels. Les consultations d’ophtalmologie sur 2 ans progressent pour atteindre 65%.
+<!-- /tableau -->
 
 Construction de l’indicateur : l’indicateur rapporte les personnes diabétiques traitées pharmacologiquement ayant effectué un examen dans l’année à l’ensemble des personnes diabétiques traitées pharmacologiquement.
 
@@ -4327,7 +4177,6 @@ Précisions méthodologiques : La population diabétique traitée pharmacologiqu
 
 <!-- p. 119 -->
 <!-- entete-page: Objectif n°2 :Développer la prévention -->
-<!-- pied-page: Programme "Maladie" • 119 -->
 
 A partir de 2015, la population d’étude intègre l’ensemble des régimes à l’exception du Sénat et de l’Assemblée Nationale.
 
@@ -4335,7 +4184,6 @@ Les dosages biologiques ont été identifiés à partir des codes de la nomencla
 
 <!-- p. 120 -->
 <!-- entete-page: Obj ectif n°3 : Amélior er la qualité de l a prise en charge par l e système de soins PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 120 • Programme "Maladie" -->
 
 #### Indicateur n°3-1 : Proportion de séjours avec une lettre de liaison datée du jour de la sortie et comportant les éléments essentiels à la continuité des soins
 
@@ -4349,19 +4197,17 @@ Les résultats de cet indicateur sont examinés lors de la certification des ét
 
 Résultats : l’indicateur QLS est présenté sous la forme d’un score de qualité compris entre 0 et 100. Il s’agit de la proportion (taux brut) de séjours pour lesquels une lettre de liaison est datée du jour de la sortie et comporte les 12 « critères » qualité essentiels à la continuité des soins (cf ci-après).
 
-##### Proportion de séjours avec une lettre de liaison datée du jour de la sortie et comportant les 12 critères « qualité » essentiels à la continuité des soins.
-
 <!-- tableau id=p120-t340 pages=120 -->
-Proportion de séjours avec une lettre de liaison datée du jour de la sortie et comportant les 12 critères « qualité » essentiels à la continuité des soins.
+- **Titre** : Proportion de séjours avec une lettre de liaison datée du jour de la sortie et comportant les 12 critères « qualité » essentiels à la continuité des soins.
 
 |  | Campagne 2016 sur données 2015 | Objectif |
 | --- | --- | --- |
 | Nombre d'établissements de santé avec plus de 10 dossiers éligibles au calcul de l’indicateur | 1 170 |  |
 | Nombre de dossiers audités | 93 148 |  |
 | Proportion de séjours avec une lettre de liaison datée du jour de la sortie et comportant 12 critères « qualité » essentiels à la continuité des soins | 35 % | 80% |
-<!-- /tableau -->
 
-Source : HAS – Résultats nationaux « Dossier patient en médecine, chirurgie, obstétrique » - campagne 2016.
+- **Source** : HAS – Résultats nationaux « Dossier patient en médecine, chirurgie, obstétrique » - campagne 2016.
+<!-- /tableau -->
 
 La moyenne nationale pondérée de l’indicateur « Qualité de la lettre de liaison à la sortie » est de 35% en 2016.
 
@@ -4379,7 +4225,6 @@ Six critères médicaux : (9) Motif de l’hospitalisation ; (10) Synthèse méd
 
 <!-- p. 121 -->
 <!-- entete-page: Précisions méthodologiques : l’indicateur a été construit en 2015 et expérimenté dans un panel de 50 établissements Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 121 -->
 
 de santé en vue de valider ses propritétés métrologiques en préalable au recueil national.
 
@@ -4417,7 +4262,6 @@ L’ambition, à terme, est que 80% des lettres de liaison à la sortie respecte
 
 <!-- p. 122 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 122 • Programme "Maladie" -->
 
 #### Indicateur n°3-2 : Part des actes régulés aux horaires de permanence des soins ambulatoire (PDSA)
 
@@ -4446,18 +4290,17 @@ La loi permet aux directeurs généraux des ARS de déterminer lequel de ces deu
 Le numéro national d’accès à la PDSA 116 117 a été mis en sercice le 5 avril 2017 dans trois régions pilotes (Pays de la Loire, Normandie, Corse). Il pourrait être étendu techniquement avant la fin de l’année 2017, ce point étant encore en cours d’analyse.
 
 <!-- tableau id=p122-t691 pages=122 -->
-Résultats : la part des actes régulés sur le total des actes réalisés aux heures de PDSA évolue de la manière suivante :
+- **Titre** : Résultats : la part des actes régulés sur le total des actes réalisés aux heures de PDSA évolue de la manière suivante :
 
 |  | 2005 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des actes régulés aux horaires de PDSA | 7 % | 54 % | 58 % | 58 % | 60 % | 62 % | 62 % | 71 % | 71 % | 72% | Augmentation |
-<!-- /tableau -->
 
-Source : CNAMTS. Champ : France entière.
+- **Source** : CNAMTS. Champ : France entière.
+<!-- /tableau -->
 
 <!-- p. 123 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 123 -->
 
 La part des actes régulés dans l’activité réalisée aux horaires de permanence des soins s’élève à 72% en 2016, en nette progression depuis 2005. Après une période de montée en charge, les actes régulés deviennent majoritaires dans l’activité aux heures de permanence depuis 2008. Le ratio s’est maintenu autour de 60 % entre 2009 et 2013, a connu en 2014 une forte augmentation puis s’est maintenu en 2015 et 2016. Cette progression s’explique notamment par la montée en charge de l’installation des dispositifs de régulation libérale venus renforcer les équipes des centres 15 des SAMU dans la gestion des appels qui relèvent de la PDSA. Une participation des médecins libéraux à la régulation des appels est désormais organisée dans la quasi-totalité des départements.
 
@@ -4485,7 +4328,6 @@ Dans la mesure où les cotations d’actes ne font pas l’objet de contrôles p
 
 <!-- p. 124 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 124 • Programme "Maladie" -->
 
 #### Indicateur n°3-3 : Indicateurs relatifs à la prévention des infections associées aux soins
 
@@ -4527,7 +4369,6 @@ Si globalement la part des patients infectés est restée stable (5 %), des évo
 
 <!-- p. 125 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 125 -->
 
 <!-- tableau id=p125-t082 pages=125 -->
 | Catégorie d'établissement de santé | Patients | 2006 › Effectif | 2006 › Infectés (toutes IN) › Effectif | 2006 › Infectés (toutes IN) › En % | Patients | 2012 › Effectif | 2012 › Infectés (toutes IN) › Effectif | 2012 › Infectés (toutes IN) › En % | Évolution* (%) | Objectif |
@@ -4541,16 +4382,14 @@ Si globalement la part des patients infectés est restée stable (5 %), des évo
 | Soins de suite et de réadaptation – soins de longue durée |  | 25 668 | 1 556 | 6,1 |  | 29 732 | 1 511 | 5,1 | -16,2 |  |
 | Centres de lutte contre le cancer |  | 2 086 | 197 | 9,4 |  | 2 213 | 220 | 9,9 | 5,3 |  |
 | Total |  | 281 661 | 14 079 | 5,0 |  | 266 954 | 13 417 | 5,0 | 0,5 |  |
-<!-- /tableau -->
 
-Sources : INVS/Raisin, Enquêtes nationales de prévalence, France, 2006 et 2012. * Analyse à champ constant entre 2006 et 2012. Les pourcentages d’évolution correspondent à des évolutions relatives.
+- **Source** : INVS/Raisin, Enquêtes nationales de prévalence, France, 2006 et 2012. * Analyse à champ constant entre 2006 et 2012. Les pourcentages d’évolution correspondent à des évolutions relatives.
+<!-- /tableau -->
 
 Sur l’ensemble des établissements enquêtés en 2012, 15 180 patients présentaient une ou plusieurs IN actives le jour de l’enquête, soit une prévalence des patients infectés de 5,1 %, c'est-à-dire un patient hospitalisé sur 20. Environ 3 infections sur 4 étaient acquises dans l’établissement réalisant l’enquête, une infection sur 4 étant importée d’un autre établissement. Les 3 micro-organismes les plus fréquemment responsables d’une IN étaient Escherichia coli (17,6 % des souches résistantes aux céphalosporines de 3ème génération), Staphylococcus aureus (38,1 % des souches résistantes à la méticilline) et Pseudomonas æruginosa.
 
-##### Résultats détaillés de l'enquête nationale de prévalence 2012
-
 <!-- tableau id=p125-t392 pages=125 -->
-Résultats détaillés de l'enquête nationale de prévalence 2012
+- **Titre** : Résultats détaillés de l'enquête nationale de prévalence 2012
 
 | Catégorie d’établissements de santé | Patients | Patients › Effectif | Patients › % | PPI | PPI › % | PIN | PIN › % | PIN › acquises › % | PIN › importées › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4564,9 +4403,9 @@ Résultats détaillés de l'enquête nationale de prévalence 2012
 | Soins de longue durée |  | 809 | 0,3 |  | 5,1 |  | 5,1 | 4,3 | 0,5 |
 | Centres de lutte contre le cancer |  | 2 267 | 0,8 |  | 10 |  | 11 | 8,9 | 1,5 |
 | Total |  | 300 330 | 100 |  | 5,1 |  | 5,3 | 3,9 | 1,2 |
-<!-- /tableau -->
 
-Source : InVS. PPI : prévalence des patients infectés ; PIN : prévalence des infections nosocomiales. Note : l’origine de 793 infections était indéterminée (4,9 %).
+- **Source** : InVS. PPI : prévalence des patients infectés ; PIN : prévalence des infections nosocomiales. Note : l’origine de 793 infections était indéterminée (4,9 %).
+<!-- /tableau -->
 
 Construction de l'indicateur : le taux de prévalence est le nombre de patients infectés ou le nombre d’IN rapporté au nombre de patients en hospitalisation complète présents un jour donné dans les établissements enquêtés.
 
@@ -4576,7 +4415,6 @@ L’ensemble des résultats est consultable sur : http://invs.santepubliquefranc
 
 <!-- p. 126 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 126 • Programme "Maladie" -->
 
 #### Sous-indicateur n°3-3-2 : Indicateur composite de bon usage des antibiotiques (ICATB.2)
 
@@ -4588,10 +4426,8 @@ Les établissements sont regroupés dans des classes de performance selon leur n
 
 Résultats : l’objectif visé par les éditions précédentes du PQE était d’amener 100% des établissements en classe A ou B en 2015. Cet objectif n’est pas atteint en 2015, bien que d’importants progrès aient été réalisés. 82% des établissements de santé sont en classe A ou B sur les données 2015 de l’indicateur ICATB.2, contre 68% sur 2013 et 40% sur 2011.
 
-##### Répartition des établissements selon les classes de performance
-
 <!-- tableau id=p126-t300 pages=126 -->
-Répartition des établissements selon les classes de performance
+- **Titre** : Répartition des établissements selon les classes de performance
 
 | Résultats ICATB.2 | Recueil 2012 (données 2011) | Recueil 2014 (données 2013) | Recueil 2016 (données 2015) | Objectif 2015 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -4601,14 +4437,12 @@ Répartition des établissements selon les classes de performance
 | Classe D | 20 % | 9 % | 5 % |  | 0 % |
 | Classe E | 20 % | 6 % | 3 % |  | 0 % |
 | Total des établissements répondants |  | 2 135 | 2 108 |  |  |
+
+- **Source** : HAS, ATIH et DGOS - indicateurs de qualité et de sécurité des soins - thème infections associées aux soins.
 <!-- /tableau -->
 
-Source : HAS, ATIH et DGOS - indicateurs de qualité et de sécurité des soins - thème infections associées aux soins.
-
-##### Distribution nationale des classes par catégorie
-
 <!-- tableau id=p126-t448 pages=126 -->
-Distribution nationale des classes par catégorie
+- **Titre** : Distribution nationale des classes par catégorie
 
 | Catégories d'établissements / classes | Résultats ICATB.2 › A | Résultats ICATB.2 › B | Résultats ICATB.2 › C | Résultats ICATB.2 › D | Résultats ICATB.2 › E | Résultats ICATB.2 › Effectif |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4623,22 +4457,19 @@ Distribution nationale des classes par catégorie
 | Soins de longue durée (SLD) | 48 % | 17 % | 23 % | 10 % | 2 % | 48 |
 | Total des établissements répondants | 1 260 | 465 | 227 | 96 | 60 | 2 108 |
 | Répartition par classe | 60 % | 22 % | 11 % | 5 % | 3 % | 100 % |
-<!-- /tableau -->
 
-Source : HAS, ATIH et DGOS - indicateurs de qualité et de sécurité des soins - thème infections associées aux soins – recueil 2016 sur les données de 2015.
+- **Source** : HAS, ATIH et DGOS - indicateurs de qualité et de sécurité des soins - thème infections associées aux soins – recueil 2016 sur les données de 2015.
+<!-- /tableau -->
 
 Les catégories d’établissement dont plus de 90 % des établissements sont en classe A ou B sont les Centres de lutte contre le cancer et les Cliniques MCO privées ou ex-PSPH sous OQN d’au moins 100 lits et places. Les plus gros efforts attendus se situent au niveau des unités de Soins de longue durée (SLD), dont moins de 50% des établissements sont en classe A.
 
 <!-- p. 127 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 127 -->
 
 Construction de l'indicateur : l’indicateur composite de bon usage des antibiotiques « ICATB.2 » est composé de 27 critères, regroupés en 3 volets Organisation (O), Moyens (M) et Actions (A) pondérés respectivement à 16, 38 et 46 points pour un total de 100 points. Le poids de l’indicateur en version 2 est porté sur les Actions (A) pour mesurer l’engagement des établissements dans des mesures concrètes de bon usage des antibiotiques.
 
-##### Proportion d’établissements de santé répondants qui satisfont les critères de l’indicateur ICATB.2
-
 <!-- tableau id=p127-t138 pages=127 -->
-Proportion d’établissements de santé répondants qui satisfont les critères de l’indicateur ICATB.2
+- **Titre** : Proportion d’établissements de santé répondants qui satisfont les critères de l’indicateur ICATB.2
 
 |  |  |  |
 | --- | --- | --- |
@@ -4670,9 +4501,9 @@ Proportion d’établissements de santé répondants qui satisfont les critères
 | ›› | Une évaluation des pratiques en matière de qualité des prescriptions a été réalisée dans les 3 dernières années, portant sur la réévaluation à 72h et la réadaptation de traitement (désescalade en cas d’antibiothérapie probabiliste…). | 84 % |
 | ›› | Les résultats des évaluations sont restitués à toutes les disciplines participantes. | 84 % |
 | › | Les résultats des évaluations sont présentés en CME. | 82 % |
-<!-- /tableau -->
 
-Source : HAS, ATIH et DGOS - indicateurs de qualité et de sécurité des soins - thème infections associées aux soins – recueil 2016 sur les données de 2015.
+- **Source** : HAS, ATIH et DGOS - indicateurs de qualité et de sécurité des soins - thème infections associées aux soins – recueil 2016 sur les données de 2015.
+<!-- /tableau -->
 
 Certaines catégories d'établissements sont considérées comme « non concernées » par cet indicateur, soit en raison d’un mode de prescription à usage externe, soit quand l’essentiel des soins comporte peu de prescriptions d’antibiotiques. Il s'agit des établissements d’hospitalisation à domicile (HAD), des maisons d'enfants à caractère sanitaire spécialisées (MECSS), des établissements d'hémodialyse et des établissements réalisant des prises en charge à plus de 80% ambulatoires.
 
@@ -4682,7 +4513,6 @@ Précisions méthodologiques : les bornes des classes A à E ont été établies
 
 <!-- p. 128 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 128 • Programme "Maladie" -->
 
 #### Indicateur n°3-4 : Proportion d’établissements certifiés de niveau A par la Haute Autorité de Santé
 
@@ -4694,10 +4524,8 @@ A l’heure actuelle, aucun établissement de santé ne s’engage plus dans la 
 
 Comme entre les versions précédentes de la certification (1 et 2 et la version 3 (V2010)), les niveaux de décisions quant à la décision de certification ont été modifiés pour la version 4 (V2014). Les barèmes sont présentés dans les tableaux suivants.
 
-##### Barème des niveaux de certification de la troisième procédure de certification (V2010)
-
 <!-- tableau id=p128-t409 pages=128 -->
-Barème des niveaux de certification de la troisième procédure de certification (V2010)
+- **Titre** : Barème des niveaux de certification de la troisième procédure de certification (V2010)
 
 |  | Appréciations |  | Modalités de suivi |
 | --- | --- | --- | --- |
@@ -4708,10 +4536,8 @@ Barème des niveaux de certification de la troisième procédure de certificatio
 | › Non certification |  | La HAS prononce une décision de non certification dans le cas où un établissement de santé présente des manquements graves en termes de qualité et de sécurité. |  |
 <!-- /tableau -->
 
-##### Barème des niveaux de certification de la troisième procédure de certification (V2014)
-
 <!-- tableau id=p128-t555 pages=128 -->
-Barème des niveaux de certification de la troisième procédure de certification (V2014)
+- **Titre** : Barème des niveaux de certification de la troisième procédure de certification (V2014)
 
 |  | Appréciations |  | Modalités de suivi |
 | --- | --- | --- | --- |
@@ -4724,10 +4550,9 @@ Barème des niveaux de certification de la troisième procédure de certificatio
 
 <!-- p. 129 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 129 -->
 
 <!-- tableau id=p129-t081 pages=129 -->
-Résultats : le nombre et la proportion d’établissements certifiés sous les deux dernières procédures de certification évoluent de la façon suivante :
+- **Titre** : Résultats : le nombre et la proportion d’établissements certifiés sous les deux dernières procédures de certification évoluent de la façon suivante :
 
 | Procédure de certification | v3 (v2010) › 2010 | v3 (v2010) › 2011 | v3 (v2010) › 2012 | v3 (v2010) › 2013 | v3 (v2010) › 2014 | v3 (v2010) › 2015 | v4 (v2014) › 2015 | v4 (v2014) › 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4737,7 +4562,7 @@ Résultats : le nombre et la proportion d’établissements certifiés sous les 
 <!-- /tableau -->
 
 <!-- tableau id=p129-t220 pages=129 -->
-Source : HAS. * Cf. les tableaux des barèmes des niveaux de certification des deuxième, troisième et quatrième procédures de certification. ** Données de la certification V2010 au 1er aout 2011.
+- **Titre** : Source : HAS. * Cf. les tableaux des barèmes des niveaux de certification des deuxième, troisième et quatrième procédures de certification. ** Données de la certification V2010 au 1er aout 2011.
 
 | Répartition par niveau de certification des établissements certifiés selon la procédure V2010 (suite visite initiale) | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4747,9 +4572,9 @@ Source : HAS. * Cf. les tableaux des barèmes des niveaux de certification des d
 | Sursis à la décision de certification | 41 | 57 | 130 | 226 | 295 | 329 |
 | Non certification | 1 | 3 | 4 | 8 | 8 | 10 |
 | Total | 422 | 652 | 1 296 | 1 965 | 2 436 | 2595 |
-<!-- /tableau -->
 
-Source : HAS.
+- **Source** : HAS.
+<!-- /tableau -->
 
 Les critères de certification deviennent de plus en plus exigeants entre les différentes versions des procédures de certification. Après une phase de montée en charge de la procédure V2010 durant les années 2010 et 2011. A fin 2015, 2 595 établissements ont reçu une visite initiale depuis la mise en place de la procédure, soit près de quatre fois plus qu’en 2011. Parmi ces établissements, 17 % ont obtenu une certification simple, une proportion relativement stable depuis 2011. Plus de 70 % des établissements visités ont reçu une certification avec recommandation(s) ou une certification avec réserve(s) et plus de 13 % ont fait l’objet d’un sursis à la décision de certification ou n’ont pas été certifiés.
 
@@ -4762,9 +4587,9 @@ Les critères de certification deviennent de plus en plus exigeants entre les di
 | Sursis à la décision de certification | 9 | 60 |
 | Non certification | 2 | 5 |
 | Total | 108 | 908 |
-<!-- /tableau -->
 
-Source : HAS.
+- **Source** : HAS.
+<!-- /tableau -->
 
 A fin 2016 et depuis le lancement de la procédure V2014, 908 établissements de santé ont reçu une visite initiale et ont fait l’objet d’une décision du collège de la HAS. Parmi ces établissements, 35 % ont obtenu une certification simple, 34 % des établissements visités ont reçu une certification avec recommandation d’amélioration, 24 % des établissements visités ont reçu une certification avec obligation d’amélioration et 6 % ont fait l’objet d’un sursis à la décision de certification 5 établissements, soit moins de 1% n’ont pas été certifiés.
 
@@ -4776,7 +4601,6 @@ Précisions méthodologiques : tous les établissements de santé publics et pri
 
 <!-- p. 130 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 130 • Programme "Maladie" -->
 
 #### Indicateur n°3-5 : Taux de réalisation des médecins rémunérés selon les objectifs de santé publique
 
@@ -4818,7 +4642,6 @@ Concernant le volet de la qualité de la pratique médicale, les résultats sont
 
 <!-- p. 131 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 131 -->
 
 ##### Suivi des pathologies chroniques
 
@@ -4831,9 +4654,9 @@ Depuis la mise en place du dispositif, une amélioration des pratiques est obser
 | › Suivi ophtalmologique | Part des patients diabétiques ayant eu une consultation d’ophtalmologie ou un examen du fond d’œil dans les deux dernières années | 61,3 % | 61,5 % | 61,4 % | 61,3 % | 62,4 % | 62.7% | 68 % | >= 80 % |
 | ›› Diabétiques à haut risque cardiovasculaire sous statines | Part des patients diabétiques (hommes de plus de 50 ans et femmes de plus de 60 ans) traités par antihypertenseurs qui ont bénéficié d’un traitement par statines | 58,3 % | 59,9 % | 60,0 % | 60,2 % | 60,2 % | 59.3% | 65 % | >= 75 % |
 | ›› Diabétiques à haut risque cardiovasculaire sous statines et aspirine faible dose | Part des patients diabétiques (hommes de plus de 50 ans et femmes de plus de 60 ans) traités par antihypertenseurs et statines qui ont bénéficié d’un traitement par aspirine à faible dosage ou anticoagulant | 51,6 % | 53,5 % | 56,1 % | 57,6 % | 58,8 % | 60.0% | 52 % | >= 65 % |
-<!-- /tableau -->
 
-Champ : médecins éligibles, actifs et conventionnés. Résultats à fin décembre de chaque année. Note : moyennes pondérées par la patientèle ou le nombre de boîtes.
+- **Champ** : médecins éligibles, actifs et conventionnés. Résultats à fin décembre de chaque année. Note : moyennes pondérées par la patientèle ou le nombre de boîtes.
+<!-- /tableau -->
 
 ##### Prévention
 
@@ -4841,7 +4664,6 @@ Depuis 2011, une baisse de 4,1 points de la part des patients de plus de 65 ans 
 
 <!-- p. 132 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 132 • Programme "Maladie" -->
 
 <!-- tableau id=p132-t054 pages=132 -->
 | Prévention | Indicateurs | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Objectifs intermé-diaires | Objectifs cibles |
@@ -4854,9 +4676,9 @@ Depuis 2011, une baisse de 4,1 points de la part des patients de plus de 65 ans 
 | Benzodiazépines à demi-vie longue | Part des patients de plus de 65 ans traités par benzodiazépines à demi-vie longue dans l’année (*) | 13,7 % | 12,1 % | 11,3 % | 10,8 % | 10,0 % | 9.6 % | 11 % | <= 5 % |
 | Durée de traitement par benzodiazépines | Part des patients ayant débuté un traitement par benzodiazépines et dont la durée de traitement est supérieure à 12 semaines (*) | 15,0 % | 15,9 % | 14,8 % | 14,7 % | 14,2 % | 14.3 % | 13 % | <= 12 % |
 | Antibiothérapie | Nombre de prescriptions d’antibiotiques réalisées pour 100 patients âgés de 16 à 65 ans sans ALD dans l’année (*) | 45,7 | 44,3 | 43,5 | 39,8 | 39,6 | 38.6 | 40 | <= 37 |
-<!-- /tableau -->
 
-Champ : médecins éligibles, actifs et conventionnés. Résultats à fin décembre de chaque année. Note : moyennes pondérées par la patientèle ou le nombre de boîtes. (*) Rappel : indicateurs à objectifs décroissants
+- **Champ** : médecins éligibles, actifs et conventionnés. Résultats à fin décembre de chaque année. Note : moyennes pondérées par la patientèle ou le nombre de boîtes. (*) Rappel : indicateurs à objectifs décroissants
+<!-- /tableau -->
 
 ##### L’optimisation et l’efficience des prescriptions
 
@@ -4864,7 +4686,6 @@ Depuis la mise en place du dispositif en 2011, les taux de prescription ont prog
 
 <!-- p. 133 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 133 -->
 
 <!-- tableau id=p133-t054 pages=133 -->
 | Optimisation des prescriptions | Indicateurs | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Objectifs intermé-diaires | Objectifs cibles |
@@ -4876,9 +4697,9 @@ Depuis la mise en place du dispositif en 2011, les taux de prescription ont prog
 | ›› Antidépresseurs | Part de prescriptions d'antidépresseurs réalisées sur les molécules disposant d’un générique (en nombre de boites) sur les 12 derniers mois | 66,0 % | 66,5 % | 68,2 % | 75,7 % | 86,5 % | 91.5 % | 75 % | >= 80 % |
 | ›› IEC-sartans | Part des inhibiteurs d’enzyme de conversion (IEC) sur l’ensemble des prescriptions d’IEC et de sartans (en nombre de boites) | 39,4 % | 39,6 % | 40,4 % | 41,5 % | 42,6 % | 44.0 % | 45 % | >= 65 % |
 | ›› AAP | Part des patients traités par aspirine à faible dosage parmi les patients traités par antiagrégants plaquettaires | 82,0 % | 83,3 % | 84,4 % | 85,4 % | 86,3 % | 87.2 % | 84 % | >= 85 % |
-<!-- /tableau -->
 
-Champ : médecins éligibles, actifs et conventionnés. Résultats à fin décembre de chaque année. Note : moyennes pondérées par la patientèle ou le nombre de boîtes.
+- **Champ** : médecins éligibles, actifs et conventionnés. Résultats à fin décembre de chaque année. Note : moyennes pondérées par la patientèle ou le nombre de boîtes.
+<!-- /tableau -->
 
 ##### Rémunérations versées pour 2016
 
@@ -4902,7 +4723,6 @@ Cancer du sein : nombre de patientes âgées de 50 à 74 ans ayant bénéficié 
 
 <!-- p. 134 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 134 • Programme "Maladie" -->
 
 Cancer du col de l’utérus : nombre de patientes âgées de 25 à 65 ans ayant bénéficié d'un frottis au cours des 3 dernières années rapporté au nombre de patientes âgées de 25 à 65 ans.
 
@@ -4930,7 +4750,6 @@ Aspirine à faible dose (AFD) : nombre de patients sous AAP traités par aspirin
 
 <!-- p. 135 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 135 -->
 
 #### Indicateur n°3-6 : Bénéficiaires de PRADO, Le service de retour à domicile
 
@@ -4966,7 +4785,6 @@ Pour le PRADO Chirurgie, plus de 34 000 patients ont pu bénéficier du disposit
 
 <!-- p. 136 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 136 • Programme "Maladie" -->
 
 <!-- tableau id=p136-t055 pages=136 -->
 |  | Indicateurs | Indicateurs | 2015 | 2015 | 2015 | 2016 | 2016 | 2016 |
@@ -5001,7 +4819,6 @@ diagnostic principal pour IC et BPCO) ;
 
 <!-- p. 137 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 137 -->
 
 Elle est redressée si nécessaire sur des critères pertinents (âge, sexe,…). Pour que les deux populations (témoin et PRADO) soient comparables, seuls les patients remplissant les critères d’éligibilité – définis pour chaque volet – sont étudiés dans la population des patients ayant bénéficié de PRADO. En effet, certains patients ne répondant pas strictement aux critères d’éligibilité intègrent le service sur décision médicale.
 
@@ -5009,7 +4826,6 @@ On compare ces deux populations afin d’évaluer les effets du service sur le r
 
 <!-- p. 138 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 138 • Programme "Maladie" -->
 
 #### Indicateur n°3-7 : Suivi de la satisfaction des patients : e-Satis (Nouveau !)
 
@@ -5046,7 +4862,7 @@ A partir de la réponse des patients au questionnaire, plusieurs résultats sont
 -des résultats détaillés supplémentaires sont produits à destination des établissements et restitués sur la plateforme nationale e-Satis et non diffusés publiquement.
 
 <!-- tableau id=p138-t576 pages=138 -->
-Résultats : les scores de satisfaction dans les différents domaines calculés au niveau national, ainsi que la répartition des établissement selon leur score figurent dans les tableaux suivants :
+- **Titre** : Résultats : les scores de satisfaction dans les différents domaines calculés au niveau national, ainsi que la répartition des établissement selon leur score figurent dans les tableaux suivants :
 
 | Scores de satisfaction nationaux (score/100) | 2016 | Objectif |
 | --- | --- | --- |
@@ -5055,9 +4871,9 @@ Résultats : les scores de satisfaction dans les différents domaines calculés 
 | - Satisfaction vis-à-vis de la prise en charge | 80,7 | Augmentation |
 | - Satisfaction vis-à-vis de la chambre et des repas | 66,7 |  |
 | - Satisfaction vis-à-vis de l’organisation de la sortie | 62,6 |  |
-<!-- /tableau -->
 
-Source : HAS / Résultats nationaux de la campagne 2016
+- **Source** : HAS / Résultats nationaux de la campagne 2016
+<!-- /tableau -->
 
 Si ce score de satisfaction national montre que les patients sont globalement satisfaits de leur séjour, le détail des résultats obtenus sur les différentes étapes de leur parcours, montre que des actions d’amélioration ciblées doivent être mises en œuvre par les établissements, et plus particulièrement sur l’organisation de la sortie des patients.
 
@@ -5067,12 +4883,11 @@ Au 7 novembre 2016, sur les 983 établissements qui ont participé à la campagn
 
 <!-- p. 139 -->
 <!-- entete-page: Objectif n°3 :Améliorer la qualité de la prise en charge par le système de soins -->
-<!-- pied-page: Programme "Maladie" • 139 -->
 
 -403 établissements sont intégrés au classement national ;
 
 <!-- tableau id=p139-t096 pages=139 -->
--580 ont moins de 30 questionnaires exploitables et ne peuvent être intégrés au classement.
+- **Titre** : -580 ont moins de 30 questionnaires exploitables et ne peuvent être intégrés au classement.
 
 | Classement 2016 | Nombre d’établissements de santé | Répartition (%) | Objectif |
 | --- | --- | --- | --- |
@@ -5081,9 +4896,9 @@ Au 7 novembre 2016, sur les 983 établissements qui ont participé à la campagn
 | Score de satisfaction globale >= à 70.7 / 100 et <74 / 100 | 166 | 41,1 | de la répartition vers |
 | Score de satisfaction globale < à 70.7 / 100 | 95 | 23,6 | la 1ère tranche |
 | Total | 403 | 100,0 |  |
-<!-- /tableau -->
 
-Source : HAS / Distribution du classement des établissements – Campagne nationale 2016
+- **Source** : HAS / Distribution du classement des établissements – Campagne nationale 2016
+<!-- /tableau -->
 
 Environ 10 % des établissements de santé classés se situent dans la meilleure classe qui correspond à une très bonne satisfaction de leurs patients.
 
@@ -5110,13 +4925,12 @@ La HAS prend en compte les caractéristiques de l’activité de chaque établis
 | Etablissements participants |  | 983 |
 | Etablissements « Non répondants »* |  | 169 |
 | Etablissements avec participation facultative et non participants |  | 341 |
-<!-- /tableau -->
 
-Source : HAS / Participation des établissements à la campagne nationale de 2016 *Non répondants : Les établissements « Non répondants » sont les établissements qui n’ont fait aucun dépôt de fichier d’adresses mails de leurs patients sur la plateforme nationale e-Satis, alors que la population hospitalisée (volume et âge) rend leur participation obligatoire. Au total, lors de la campagne nationale 2016, 56 759 patients ont répondu à l’enquête (seuls les questionnaires entièrement renseignés sont comptabilisés). Au niveau national, par rapport au nombre total de questionnaires qui ont été envoyés par mail, cela représente un taux de répondants de 17,2 %.
+- **Source** : HAS / Participation des établissements à la campagne nationale de 2016 *Non répondants : Les établissements « Non répondants » sont les établissements qui n’ont fait aucun dépôt de fichier d’adresses mails de leurs patients sur la plateforme nationale e-Satis, alors que la population hospitalisée (volume et âge) rend leur participation obligatoire. Au total, lors de la campagne nationale 2016, 56 759 patients ont répondu à l’enquête (seuls les questionnaires entièrement renseignés sont comptabilisés). Au niveau national, par rapport au nombre total de questionnaires qui ont été envoyés par mail, cela représente un taux de répondants de 17,2 %.
+<!-- /tableau -->
 
 <!-- p. 140 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 140 • Programme "Maladie" -->
 
 <!-- tableau id=p140-t055 pages=140 -->
 |  | Population participante | Pourcentage |
@@ -5128,20 +4942,19 @@ Source : HAS / Participation des établissements à la campagne nationale de 201
 | › De 35 à 54 ans |  | 28 % |
 | › De 55 à 74 ans |  | 38 % |
 | › Plus de 75 ans |  | 7 % |
-<!-- /tableau -->
 
-Source : HAS / Description de la population répondante – Campagne nationale 2016
+- **Source** : HAS / Description de la population répondante – Campagne nationale 2016
+<!-- /tableau -->
 
 <!-- p. 141 -->
 <!-- entete-page: Obj ectif n°4 : Renforcer l’efficience du système de soi ns et développer l a maîtrise médicalisée des dépenses Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 141 -->
 
 #### Indicateur n°4-1 : Décomposition du taux de croissance des dépenses de médicaments au cours des cinq dernières années
 
 Finalité : En 2016, les dépenses de médicaments délivrés en officine de ville représentent près de 13% des dépenses totales de l’assurance maladie entrant dans le champ de l’objectif national des dépenses d’assurance maladie (ONDAM) et un peu plus de 27,4% des dépenses de l’assurance maladie pour les soins de ville. Ces dernières années, les politiques menées en matière de baisses de prix et de diffusion des génériques ainsi que les politiques visant à augmenter l’efficience des prescriptions et améliorer la prise en charge médicamenteuse des patients ont conduit à modérer l'évolution des dépenses de médicaments en ville. Néanmoins, l’année 2016 est marquée par une hausse de la croissance des dépenses de médicaments. L’indicateur présenté ici inclut uniquement les dépenses de médicaments délivrés en officine de ville, qu’elles soient prescrites en ville ou à l’hôpital. En revanche, il n’inclut pas les dépenses de médicaments rétrocédés qui ont connu une hausse majeure en 2014 du fait de l’arrivée des nouveaux traitements contre l’hépatite C.
 
 <!-- tableau id=p141-t263 pages=141 -->
-Résultats : les taux de croissance des dépenses de médicaments en ville sont retracés dans le tableau suivant.
+- **Titre** : Résultats : les taux de croissance des dépenses de médicaments en ville sont retracés dans le tableau suivant.
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5152,9 +4965,9 @@ Résultats : les taux de croissance des dépenses de médicaments en ville sont 
 | › Effet structure | 4,5 % | 4,1 % | 3,1 % | 2,5 % | 3,7 % |  |
 | › Taux de croissance global | -1,3 % | -0,2 % | -1,1 % | -0,4 % | 0,2 % | Ralentissement |
 | › Part des prescriptions hospitalières | 25,2 % | 25,2 % | 29,3 % | 32,3 % | 34,4 % |  |
-<!-- /tableau -->
 
-Source : données CNAMTS : dépenses remboursées par l’assurance maladie, en date de remboursement, données brutes, régime général, France métropolitaine, y compris sections locales mutualistes. A partir de 2013, données tous régimes, France entière.
+- **Source** : données CNAMTS : dépenses remboursées par l’assurance maladie, en date de remboursement, données brutes, régime général, France métropolitaine, y compris sections locales mutualistes. A partir de 2013, données tous régimes, France entière.
+<!-- /tableau -->
 
 ##### L’année 2016 est marquée par un retour à la croissance des dépenses de médicaments en ville
 
@@ -5174,7 +4987,6 @@ En outre, il convient de noter que la part des prescriptions hospitalières exé
 
 <!-- p. 142 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 142 • Programme "Maladie" -->
 
 Par ailleurs, les baisses de prix et l’effet génériques particulièrement élevés ces trois dernières années pour les médicaments remboursés en ville entraînent mécaniquement que la part des remboursements consacrée aux prescriptions hospitalières augmente. Néanmoins il convient de noter un changement de série : à partir de 2013, les prescriptions hospitalières de tous les régimes sont comptabilisées.
 
@@ -5210,7 +5022,6 @@ Les données OCDE sont des données de dépenses pharmaceutiques, y compris l’
 
 <!-- p. 143 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 143 -->
 
 #### Indicateur n°4-2 : Indicateur de suivi de la consommation de médicaments
 
@@ -5229,7 +5040,7 @@ Actualisation des dispositifs pour 2017 : le 22 février 2017 ont été signés 
 - l’avenant n°11 à l’accord relatif à la fixation d’objectifs de délivrance de spécialités génériques, fixant quant à lui les objectifs annuels qui sont calculés sur l’année 2017. L’objectif national est fixé à 86% de taux de génériques sur 2017.
 
 <!-- tableau id=p143-t453 pages=143 -->
-Résultats : les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
+- **Titre** : Résultats : les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
 
 | Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 juin-07 › 31 déc. | 2008 juin-08 › 31 déc. | 2009 juin-09 › 31 déc. | 2010 juin-09 › 31 déc. | 2011 juin-10 › 31 déc. | 2012 juin-11 › 31 déc. | 2013 juin-12 › 31 déc. | 2014 juin-13 › 31 déc. | 2015 juin-14 › 31 déc. | 2016 › Juin 15 › 31 déc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5237,15 +5048,14 @@ Résultats : les taux de pénétration des génériques en nombre de boîtes son
 | › Part des génériques dans le répertoire | 81,7 % | 82,0 % | 77,2 % | 78,9 % | 76,3 % | 83,4 % | 81,8 % | 83,2 % | 83,2 % | 84,3 %* |
 | ›› Part du répertoire dans le marché global | 22,4 % | 22,0 % | 22,6 % | 23,9 % | 23,9 % | 26,5 % | 28,9 % | 31,7 % | 32,1 % | 33,1 % |
 | › Part des génériques dans le marché global | 17,1 % | 18,0 % | 17,8 % | 18,7 % | 18,2 % | 20,1 % | 23,5 % | 25,9 % | 26,5 % | 27,6 % |
-<!-- /tableau -->
 
-Source : CNAMTS. Champ : régime général, hors sections locales mutualistes, France métropolitaine. Lecture : en décembre 2016, les ventes de génériques représentent 84,3 % du nombre de boîtes vendues dans les groupes non soumis à tarif forfaitaire de responsabilité (TFR) du répertoire en vigueur au 30 juin 2015. En moyenne sur l’année 2016, la part du répertoire (hors TFR) en vigueur au 30 juin 2015 dans le marché total atteint 33,1% tandis que les génériques inscrits à ce répertoire représentent 27,6% du nombre de boîtes remboursées. * A partir de 2016 les objectifs sont fixés sur l’ensemble de l’année ; le taux moyen constaté en 2016 est de 83,4%. Le tableau contient la valeur du mois de décembre 2016 par cohérence avec l’historique des données.
+- **Source** : CNAMTS. Champ : régime général, hors sections locales mutualistes, France métropolitaine. Lecture : en décembre 2016, les ventes de génériques représentent 84,3 % du nombre de boîtes vendues dans les groupes non soumis à tarif forfaitaire de responsabilité (TFR) du répertoire en vigueur au 30 juin 2015. En moyenne sur l’année 2016, la part du répertoire (hors TFR) en vigueur au 30 juin 2015 dans le marché total atteint 33,1% tandis que les génériques inscrits à ce répertoire représentent 27,6% du nombre de boîtes remboursées. * A partir de 2016 les objectifs sont fixés sur l’ensemble de l’année ; le taux moyen constaté en 2016 est de 83,4%. Le tableau contient la valeur du mois de décembre 2016 par cohérence avec l’historique des données.
+<!-- /tableau -->
 
 En lien avec la mise en place de la ROSP et du renforcement du « tiers payant contre génériques », le taux de pénétration des génériques a augmenté de plus de 12 points depuis avril 2012, atteignant le taux historique de 83,4 % au 31 décembre 2012 sur la base du répertoire de référence au 30 juin 2011 hors tarif forfaitaire de responsabilité (TFR). Le taux de pénétration s’est ensuite stabilisé sur l’année 2013, pour atteindre 81,8% au 31 décembre 2013 sur la base du répertoire de référence au 30 juin 2012 hors TFR. Le changement de répertoire entre deux années conduit mécaniquement à une diminution du taux de substitution, le temps que les génériques des spécialités nouvellement inscrites au répertoire gagnent en parts de marché. En 2014, ce taux connait à nouveau une légère croissance et se situe à 83,2%% au 31 décembre 2014 sur la base du répertoire de référence au 30 juin 2013 hors TFR. En 2015, le taux de substitution connait une nouvelle période de constance. Ainsi, le 31 décembre 2015 le taux est à 83,2% tout comme en décembre 2014. En 2016, le taux renoue avec la progression pour atteindre 84,3% en décembre 2016. Le taux moyen constaté sur l’ensemble de l’année 2016 de 83,4% est quant à lui très proche du taux observé en décembre 2015.
 
 <!-- p. 144 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 144 • Programme "Maladie" -->
 
 Dans le marché total, la part des génériques non soumis à TFR avait presque doublé entre 2005 et 2010, passant de 10,2 % à 18,7 %, sous le double effet de la pénétration des génériques au sein du répertoire et de la diffusion du répertoire dans le marché. En 2016, la proportion des génériques non soumis à TFR dans le marché global est de 27,6% soit une hausse de 1,1 point par rapport à 2015.
 
@@ -5265,7 +5075,6 @@ La part du répertoire et celle des génériques dans le marché global sont cal
 
 <!-- p. 145 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 145 -->
 
 #### Sous-indicateur n°4-2-2 : Nombre moyen de médicaments prescrits par ordonnance
 
@@ -5280,9 +5089,9 @@ Résultats : le nombre moyen et la répartition des produits prescrits par ordon
 | Part des ordonnances sans produit | 10 % |  |  |  |  |  | 25 % |  |  |  |  |  |  |  |
 | Part des ordonnances avec plus de 4 produits | 25 % |  |  |  | 10 % |  |  |  |  |  |  |  |  |  |
 | Part des ordonnances avec plus de 6 produits | 10 % |  |  |  | 5 % |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Base de données IMS - EPPM. Note : les données sont des cumuls mobiles annuels de mars n-1 à février n.
+- **Source** : Base de données IMS - EPPM. Note : les données sont des cumuls mobiles annuels de mars n-1 à février n.
+<!-- /tableau -->
 
 En premier lieu, il convient de noter que le « nombre d’ordonnances » représente la totalité des prescriptions, à la fois les prescriptions de médicaments, mais aussi celles de dispositifs médicaux et d’analyse de biologies par exemple.
 
@@ -5298,7 +5107,6 @@ Pour plus de détails sur les données, se reporter à l’enquête « Étude pe
 
 <!-- p. 146 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 146 • Programme "Maladie" -->
 
 Les données proviennent du recueil des ordonnances pendant une semaine par trimestre (en jours ouvrables) avec une durée de participation à l’enquête limitée à 3 ans. Les consultations sont effectuées au cabinet ou au domicile du patient et peuvent ne pas systématiquement donner lieu à prescription ou bien seulement à un renouvellement de prescription.
 
@@ -5306,14 +5114,13 @@ Auparavant, le panel portait sur 835 médecins de France métropolitaine, hors C
 
 <!-- p. 147 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 147 -->
 
 #### Indicateur n°4-3 : Nombre de doses définies journalières d’antibiotiques pour 1000 habitants par an (en ville)
 
 Finalité : la forte consommation d’antibiotiques se traduit par une diminution de l’efficacité de ces médicaments, en raison du développement de résistances. C’est pourquoi la maîtrise de la consommation d’antibiotiques est une priorité de santé publique, tout autant qu’un enjeu de la régulation des dépenses de santé.
 
 <!-- tableau id=p147-t187 pages=147 -->
-Résultats : l’évolution de la consommation d’antibiotiques en ville, est exprimée en doses définies journalières (DDJ) pour 1 000 personnes et par jour :
+- **Titre** : Résultats : l’évolution de la consommation d’antibiotiques en ville, est exprimée en doses définies journalières (DDJ) pour 1 000 personnes et par jour :
 
 | Pays | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5329,9 +5136,9 @@ Résultats : l’évolution de la consommation d’antibiotiques en ville, est e
 | Belgique | 24,2 | 25,4 | 27,7 | 27,5 | 28,4 | 29,0 | 29,8 | 29,6 | 28,4 | 29,2 |  |  |
 | France | 27,9 | 28,6 | 28,0 | 29,6 | 28,2 | 28,7 | 29,7 | 30,1 | 29,0 | 29,9 | 30,3 | Diminution |
 | Grèce | 41,1 | 43,2 | 45,2 | 38,6 | 39,4 | 35,1 | 31,9 | 32,2 | 34,0 | 36,1 |  |  |
-<!-- /tableau -->
 
-Source : ECDC (European Centre for Disease Prevention and Control –Centre européen de contrôle et de prévention des maladies-Surveillance of antimicrobial consumption in Europe) et ANSM (pour les données françaises).
+- **Source** : ECDC (European Centre for Disease Prevention and Control –Centre européen de contrôle et de prévention des maladies-Surveillance of antimicrobial consumption in Europe) et ANSM (pour les données françaises).
+<!-- /tableau -->
 
 Le problème majeur de santé publique que pose dans le monde entier le développement des résistances aux antibiotiques n’est pas récent. Dès 1999, le Conseil de l’Union européenne adoptait une résolution puis, deux ans plus tard, une recommandation portant sur le problème de la résistance aux antibiotiques. Ces initiatives ont notamment conduit à ce que deux programmes européens, spécifiquement dédiés au suivi de la résistance aux antimicrobiens (EARSS) et au suivi des consommations (ESAC), soient lancés et bénéficient d’un financement communautaire. Ces deux projets font désormais partie des programmes de surveillance pilotés par le Centre européen de contrôle et de prévention des maladies (ECDC).
 
@@ -5349,14 +5156,11 @@ C’est dans ce contexte que le Comité Interministériel pour la Santé  a déf
 
 <!-- p. 148 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 148 • Programme "Maladie" -->
 
 -Recherche et innovation en matière de maîtrise de l’antibiorésistance ; - Mesure et surveillance de l’antibiorésistance ; - Gouvernance et politique intersectorielles de maîtrise de l’antibiorésistance.
 
-##### Évolution de la consommation d’antibiotiques en France par classe d’antibiotiques en DDJ pour 1000 personnes et par jour (en %)
-
 <!-- tableau id=p148-t143 pages=148 -->
-Évolution de la consommation d’antibiotiques en France par classe d’antibiotiques en DDJ pour 1000 personnes et par jour (en %)
+- **Titre** : Évolution de la consommation d’antibiotiques en France par classe d’antibiotiques en DDJ pour 1000 personnes et par jour (en %)
 
 | Classe ATC | 2006 | 2008 | 2010 | 2012 | 2014 | 2016 | structure 2006 | structure 2016 | Évolution 2006-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5372,9 +5176,9 @@ C’est dans ce contexte que le Comité Interministériel pour la Santé  a déf
 | J01M - Quinolones | 2,2 | 2,1 | 2,0 | 1,9 | 1,7 | 1,5 | 7,8% | 5,0% | -30,5% |
 | J01X - Autres antibactériens | 0,6 | 0,5 | 0,6 | 0,5 | 0,4 | 0,5 | 2,1% | 1,5% | -20,8% |
 | Total | 27,9 | 28,0 | 28,2 | 29,7 | 29,0 | 30,3 | 100% | 100% | 8,7% |
-<!-- /tableau -->
 
-Source : ANSM.
+- **Source** : ANSM.
+<!-- /tableau -->
 
 La part des Bêta-lactamines, pénicillines a régulièrement augmenté et représentait en 2016 plus de 65 % de la consommation d’antibiotiques en ville. Au sein de cette classe, les pénicillines à large spectre (essentiellement l’amoxicilline) constituaient à elles seules plus du tiers des consommations. Dans tous les pays européens, quel que soit leur niveau de consommation, les pénicillines constituent la classe d’antibiotiques la plus utilisée. Par ailleurs, la consommation des céphalosporines a diminué, que ce soit en valeur absolue ou en valeur relative. Il est très probable qu’une partie des prescriptions se soit reportée sur les pénicillines. Même l’usage des céphalosporines de 3ème et de 4ème génération, dont la consommation avait régulièrement progressé, parait aujourd’hui stabilisé. Une évolution beaucoup plus marquée caractérise les macrolides et les quinolones, dont l’usage a fortement diminué, que l’on raisonne en nombre de DDJ/1000 habitants ou en part de consommation. En ce qui concerne la dépense engendrée par la consommation d’antibiotiques, la part des génériques y est prépondérante. En 2016, les génériques représentent 80,7% du nombre total de boîtes d’antibiotiques remboursées par l’ensemble des régimes d’assurance maladie. Globalement, selon les données 2016 de Medic’am, les antibiotiques ne représentaient que 3,0 % du montant total de la dépense de médicaments délivrés en ville et remboursés.
 
@@ -5386,7 +5190,6 @@ Les résultats présentés ici ont été calculés à partir des données de ven
 
 <!-- p. 149 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 149 -->
 
 #### Indicateur n°4-4 : Indicateur de suivi de la mise en œuvre des contrats de bon usage des médicaments et des produits et prestations et régulation des dépenses des produits facturés en sus des GHS
 
@@ -5412,12 +5215,9 @@ Cette enquête a été menée en 2017, auprès des OMEDIT. Les résultats ont pe
 
 <!-- p. 150 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 150 • Programme "Maladie" -->
-
-##### Nombre de contrats signés par catégorie d’établissements
 
 <!-- tableau id=p150-t108 pages=150 -->
-Nombre de contrats signés par catégorie d’établissements
+- **Titre** : Nombre de contrats signés par catégorie d’établissements
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5427,14 +5227,12 @@ Nombre de contrats signés par catégorie d’établissements
 | Structures de dialyse | 81 | 89 | 95 | 89 | 95 | 93 | 94 | 95 | 88 |  |
 | Total | 1385 | 1349 | 1373 | 1329 | 1362 | 1306 | 1316 | 1335 | 1236 |  |
 | Taux d'établissements ayant signé un contrat de bon usage des médicaments | nc | nc | 91,2% | 88,8% | 91,7% | 89,1% | 89,8% | 99,0% | 97,2% | Augmentation |
+
+- **Source** : DGOS, Enquête menée auprès des OMEDIT. * le nombre d’établissements éligibles à la signature d’un CBU varie chaque année.
 <!-- /tableau -->
 
-Source : DGOS, Enquête menée auprès des OMEDIT. * le nombre d’établissements éligibles à la signature d’un CBU varie chaque année.
-
-##### Nombre d’établissements dont le taux de remboursement a été réduit
-
 <!-- tableau id=p150-t278 pages=150 -->
-Nombre d’établissements dont le taux de remboursement a été réduit
+- **Titre** : Nombre d’établissements dont le taux de remboursement a été réduit
 
 | Taux de remboursement | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5443,9 +5241,9 @@ Nombre d’établissements dont le taux de remboursement a été réduit
 |  |  |  |  |  |  |  |  |  |  | 0 |
 | 70 % - 89 % | 5 | 4 | 6 | 11 | 3 | 3 | 1 | 2 | 2 |  |
 | Total | 79 | 74 | 92 | 70 | 98 | 98 | 30 | 41 | 36 |  |
-<!-- /tableau -->
 
-Source : DGOS, Enquête menée auprès des OMEDIT. En 2017, le décret no 2017-584 du 20 avril 2017 pris en application de l’article 81 de la LFSS 2016 a fusionné ce contrat dans le contrat d’amélioration de la qualité et de l’efficience des soins avec les autres contrats applicables aux établissements de santé en matière de produits de santé, de transports et de qualité, et en élargissant le périmètre aux établissements de soins de suite et de réadaptation et de psychiatrie. Il entrera en application au 1er janvier 2018.
+- **Source** : DGOS, Enquête menée auprès des OMEDIT. En 2017, le décret no 2017-584 du 20 avril 2017 pris en application de l’article 81 de la LFSS 2016 a fusionné ce contrat dans le contrat d’amélioration de la qualité et de l’efficience des soins avec les autres contrats applicables aux établissements de santé en matière de produits de santé, de transports et de qualité, et en élargissant le périmètre aux établissements de soins de suite et de réadaptation et de psychiatrie. Il entrera en application au 1er janvier 2018.
+<!-- /tableau -->
 
 Au total, la réduction du taux de remboursement de la part prise en charge par les régimes obligatoires d’Assurance maladie pour l’ensemble des établissements sanctionnés représente une perte financière de 0,37M€ en 2015 contre 1,1M€ en 2014 (2,9M€ en 2012). Pour les médicaments de la liste en sus, le taux de prescription dans les indications de l’AMM, pour les régions disposant des résultats, à 86,7% en moyenne, à 3,6% pour les recommandations temporaires d’utilisation (RTU, art. L. 5121-12-1 du code de Santé publique) et à 9,6% pour les prescriptions réalisées hors AMM et hors RTU (dites hors référentiel). Les utilisations de produits de santé de la liste en sus constatées non conformes aux dispositions 1° 2° et 3° de l’article 6 du contrat type de bon usage fixé par l’arrêté du 18 novembre 2013, peuvent, le cas échéant, faire l’objet d’un recouvrement d’indus en application des dispositions de l’article L.133-4 du code de la Sécurité sociale, que le ou les taux d’évolution soient ou non dépassés, ou conduire à une baisse ciblée du taux de remboursement. Parmi les établissements de santé sanctionnés en 2015, 16 sont des ex-DG et 10 des ex-OQN, 9 sont des HAD et seul un établissement de dialyse a été sanctionné. Pour ces deux dernières catégories d’établissement, les montants dépensés et sanctionnables sont faibles. En 2015, les ARS ont procédé au contrôle de 32 établissements également. L’instruction No DSS/1C/DGOS/PF2/2015/265 du 31 juillet 2015 relative à la mise en œuvre en 2015 des dispositions rapprochant la maîtrise des dépenses au titre des produits de santé des listes en sus et le contrat de bon usage avait précisé que les taux d’évolution attendue pour les dépenses de médicaments de la liste en sus était de +3,5% et de +5,7% pour les dispositifs médicaux implantables et précisait que les contrôles devaient porter sur au moins 80% d’établissements de santé et sur des établissements prescrivant régulièrement des produits de la liste en sus et dont les montant sont significatifs (ciblage sur 10% des établissements de la région, dont 5% représentant au total 5% à 10% de la dépense totale de la liste en sus).
 
@@ -5459,7 +5257,6 @@ Il est renseigné à partir d’enquêtes annuelles réalisées par la DGOS, aup
 
 <!-- p. 151 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 151 -->
 
 #### Indicateur n°4-5 : Suivi de l’évolution des dépenses des médicaments et des produits et prestations financés en sus des groupes homogènes de séjours (GHS)
 
@@ -5481,10 +5278,9 @@ De plus, la croissance exponentielle des achats de médicaments sous ATU par les
 
 <!-- p. 152 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 152 • Programme "Maladie" -->
 
 <!-- tableau id=p152-t083 pages=152 -->
-Résultats : évolutions des dépenses de la liste en sus entre 2008 et 2016
+- **Titre** : Résultats : évolutions des dépenses de la liste en sus entre 2008 et 2016
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5497,9 +5293,9 @@ Résultats : évolutions des dépenses de la liste en sus entre 2008 et 2016
 | › Objectif* |  | 10,0 % | 8,0 % | 3,0 % | - | - | - | - | - | - |
 | ›› dont médicament | - | - | - | - | 2,0 % | 2,0 % | 1,5 % | 3,5 % | 4,0 % | 4,1% en 2017 |
 | › dont DMI |  | - | - | - | 1,5 % | 2,5 % | 6,0 % | 5,7 % | 6,3 % | 5,8% en 2017 |
-<!-- /tableau -->
 
-Sources : DSS, données issues du PMSI et traitées par l’ATIH. Champ : tous régimes, France entière, pour les médicaments en sus : délivrés en MCO, y compris en hospitalisation à domicile (HAD). * Un objectif global d’évolution des dépenses de la liste en sus a été fixé par l’Etat depuis 2009, puis scindé en deux dès 2012, afin de suivre de façon séparée les médicaments et les DMI. En 2017, cet objectif ne comprend pas les dépenses relatives aux nouveaux anticancéreux (molécules anti-PD1).
+- **Source** : DSS, données issues du PMSI et traitées par l’ATIH. Champ : tous régimes, France entière, pour les médicaments en sus : délivrés en MCO, y compris en hospitalisation à domicile (HAD). * Un objectif global d’évolution des dépenses de la liste en sus a été fixé par l’Etat depuis 2009, puis scindé en deux dès 2012, afin de suivre de façon séparée les médicaments et les DMI. En 2017, cet objectif ne comprend pas les dépenses relatives aux nouveaux anticancéreux (molécules anti-PD1).
+<!-- /tableau -->
 
 L’évolution globale de la dépense de la liste en sus peut être découpée en quatre phases :
 
@@ -5519,7 +5315,6 @@ Construction de l’indicateur : l’indicateur retrace l’évolution constaté
 
 <!-- p. 153 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 153 -->
 
 #### Indicateur n°4-6 : Évolution du remboursement des indemnités journalières de la branche maladie
 
@@ -5528,7 +5323,7 @@ Finalité : avec un montant de près de 7,1 Md€ en 2016 pour le seul régime g
 L’objectif pour l’ensemble de la période 2013-2018 serait que les dépenses d’indemnités journalières croissent à un rythme annuel moyen inférieur de 0,5 point à celui de la masse salariale du secteur privé, ce qui traduirait un effort constant de maîtrise de cette catégorie de dépenses. En effet, sur longue période, l’évolution des IJ principalement liée à l’emploi et au salaire, doit être proche de celle de la masse salariale privée. Tout effort de maîtrise des volumes notamment via la recherche de l’efficience de la prescription d’IJ devrait se traduire par une évolution des IJ inférieure à celle de la masse salariale.
 
 <!-- tableau id=p153-t274 pages=153 -->
-Résultats : les montants en valeur et taux d’évolution des dépenses d’indemnité journalière (IJ) pour cause de maladie sont présentés ci-dessous :
+- **Titre** : Résultats : les montants en valeur et taux d’évolution des dépenses d’indemnité journalière (IJ) pour cause de maladie sont présentés ci-dessous :
 
 | IJ maladie, montants (en M€) dont IJ de courte durée dont IJ de longue durée | 2009 › 5 959 3 519 2 440 | 2010 › 6 179 3 650 2 529 | 2011 › 6 280 3 746 2 534 | 2012 › 6 219 3 690 2 529 | 2013 › 6 230 3 732 2 498 | 2014 › 6 525 3 869 2 656 | 2015 › 6 758 3 971 2 786 | 2016 › 7 095 4 201 2 894 | Objectif › Sur la période 2013-2018, croissance |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5536,9 +5331,9 @@ Résultats : les montants en valeur et taux d’évolution des dépenses d’ind
 | › dont IJ de courte durée | 3,9 % | 3,7 % | 2,6 % | -1,5 % | 1,1 % | 3,7 % | 2,7 % | 5,8 % |  |
 | ›› dont IJ de longue durée | 6,6 % | 3,7 % | 0,2 % | -0,2 % | -1,2 % | 6,3 % | 4,9 % | 3,8 % |  |
 | › Masse salariale plafonnée du secteur privé | -0,3 % | 1,3 % | 3,4 % | 2,5 % | 1,2 % | 1,5 % | 1,5 % | 2,5 % | secteur privée diminuée de 0,5 % |
-<!-- /tableau -->
 
-Source : CNAMTS, ACOSS ; calculs DSS. Champ : régime général, périmètre ONDAM.
+- **Source** : CNAMTS, ACOSS ; calculs DSS. Champ : régime général, périmètre ONDAM.
+<!-- /tableau -->
 
 De 2009 à 2012, la croissance des dépenses des IJ s’est ralentie, et a même diminué, passant d’une progression de 5 % en 2009 à une diminution de 0,9 % en 2012. Cette diminution était entièrement imputable aux indemnités journalières de moins de trois mois (-1,5 %) tandis que les indemnités journalières de plus de trois mois restent stables (-0,2 %).
 
@@ -5554,7 +5349,6 @@ D’une façon générale, l’évolution des indemnités journalières résulte
 
 <!-- p. 154 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 154 • Programme "Maladie" -->
 
 En 2012 et 2013, l’objectif est atteint, en effet sur ces deux années, l’évolution des IJ maladie est de -1,0 % et 0,2 % alors que la masse salariale plafonnée du secteur privée a évolué de 2,5 % et 1,2 %. En revanche, l’objectif n’est pas respecté depuis 2014, la croissance étant de 4,7 % en 2014, 3,6 % en 2015 et 5,0% en 2016, contre une croissance de la masse salariale plafonnée de 1,5 % en 2014 et en 2015, puis 2,5 % en 2016.
 
@@ -5566,7 +5360,6 @@ Précisions méthodologiques : les données relatives aux IJ sont de source CNAM
 
 <!-- p. 155 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 155 -->
 
 #### Indicateur n°4-7 : Taux d’atteinte des objectifs de maîtrise médicalisée des dépenses d’assurance maladie
 
@@ -5598,7 +5391,6 @@ Enfin, pour ce qui concerne les actes d’IRM des membres inférieurs (hors urge
 
 <!-- p. 156 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 156 • Programme "Maladie" -->
 
 <!-- tableau id=p156-t069 pages=156 -->
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
@@ -5638,9 +5430,9 @@ Enfin, pour ce qui concerne les actes d’IRM des membres inférieurs (hors urge
 | Total | 754 | 606 | 490 | 482 | 523 | 501 | 612 | 592 | 602 | 460 | 598 | 456 |
 | Objectif | - | 816 | 683 | 635 | 660 | 590 | 550 | 550 | 550 | 600 | 700 | 700 |
 | Taux d'atteinte de l'objectif | - | 74 % | 69 % | 76 % | 79 % | 85 % | 111 % | 108 % | 109 % | 77 % | 85 % | 65 % |
-<!-- /tableau -->
 
-Source : CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 Construction de l’indicateur : l’économie réalisée une année donnée est calculée pour chaque thème par différence entre deux montants :
 
@@ -5654,7 +5446,6 @@ Le taux d’atteinte des objectifs rapporte le montant d’économies ainsi éva
 
 <!-- p. 157 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 157 -->
 
 #### Indicateur n°4-8 : Taux de pratique de la chirurgie ambulatoire
 
@@ -5668,12 +5459,11 @@ o améliorer l’organisation des structures pratiquant la chirurgie ambulatoire
 
 <!-- p. 158 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 158 • Programme "Maladie" -->
 
 -la HAS a développé et expérimenté en 2016 des indicateurs de qualité en chirurgie ambulatoire en complément de ceux déjà existants. Ces indicateurs seront généralisés à l’ensemble des établissements en 2017/2018 ; - l’ANAP/ATIH ont développé un indicateur de performance de chirurgie ambulatoire, maintenant disponible sur Scan-Santé permettant aux établissements de comparer leurs performances dans le temps, avec d’autres établissements de même type ou de leur région.
 
 <!-- tableau id=p158-t294 pages=158 -->
-Résultats : les tableaux suivants présentent le taux global de chirurgie ambulatoire et par secteur selon l’ancien et le nouveau périmètre, sur la période 2010-2016 (en %) :
+- **Titre** : Résultats : les tableaux suivants présentent le taux global de chirurgie ambulatoire et par secteur selon l’ancien et le nouveau périmètre, sur la période 2010-2016 (en %) :
 
 |  | Ancien périmètre |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5701,13 +5491,12 @@ Résultats : les tableaux suivants présentent le taux global de chirurgie ambul
 | ›› | Établissements privés à but non lucratif (EBNL) |  | 39,5 % |  | 41,2 % |  | 42,8 % |  | 45,6 % |  | 47,5 % |  | 49,7 % |  | 52,0% |  |
 | ›› | Établissements ex-OQN |  | 50,2 % |  | 51,8 % |  | 53,1 % |  | 55,2 % |  | 57,4 % |  | 59,6 % |  | 61,9 % |  |
 | › Ensemble |  |  | 43,3 % |  | 44,9 % |  | 46,1 % |  | 48,0 % |  | 49,9 % |  | 51,9 % |  | 54,1 % | 54,7 % en 2016 66,2 % en 2020 |
-<!-- /tableau -->
 
-Sources : ATIH, PMSI-MCO, 2010-2016.
+- **Source** : ATIH, PMSI-MCO, 2010-2016.
+<!-- /tableau -->
 
 <!-- p. 159 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 159 -->
 
 Sur l’ancien périmètre (tableau 1), le taux global de chirurgie ambulatoire s’élevait à près de 47,1 % en 2015 et se rapproche de l’objectif fixé pour 2016 avec 49,6%. Une progression de 2,5 points est à signaler par rapport à 2015, celle-ci n’était que de 2,2 par an depuis 2013. Si le secteur ex-OQN conserve une avance importante par rapport au secteur ex-DG, on constate que ce dernier poursuit sa progression (+4,5 points entre 2014 et 2016, versus +4 points entre 2012 et 2014, et +3,1 entre 2010 et 2012). Il convient de noter une forte progression des CLCC (+9,3 points depuis 2014) traduisant une volonté des acteurs de développer la chirurgie ambulatoire dans le domaine du cancer. Selon le nouveau périmètre (tableau 2), le taux global de chirurgie ambulatoire passe de 49,6 % (ancien périmètre) à 54,1 % en 2016. Il se situe à un niveau proche de l’objectif, fixé cette même année à 54,7 %. La progression entre 2015 et 2016 est sensiblement la même qu’avec l’ancien périmètre puisqu’elle s’établit à +2,2 points selon le nouveau. Enfin, la poursuite de la progression du secteur ex-DG est également constatée selon le nouveau périmètre tout comme l’avance importante du secteur ex-OQN. Construction de l'indicateur : l’analyse de l’évolution de la pratique de la chirurgie ambulatoire est effectuée au moyen d’un indicateur construit selon une méthodologie qui permet de ne cibler que les actes réalisables en ambulatoire selon les sociétés savantes. Le périmètre de cet indicateur a évolué :
 
@@ -5721,7 +5510,6 @@ Comme évoqué supra, le périmètre de cet indicateur a évolué en 2015 : en p
 
 <!-- p. 160 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 160 • Programme "Maladie" -->
 
 #### Indicateur n°4-9 : Recentrage des lits hospitaliers sur les soins aigus : évolution de la durée moyenne des séjours en médecine et en chirurgie suivis d’un séjour en soins de suite et de réadaptation ou en hospitalisation à domicile
 
@@ -5764,7 +5552,6 @@ SSR ou en HAD : elle est passée en moyenne de 8,5 jours à 6.7 jours en 2016.
 
 <!-- p. 161 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 161 -->
 
 Ces constats ne sont toutefois pas complets dans la mesure où l’indicateur n’aborde pas l’intégralité de la problématique des inadéquations hospitalières, en raison de la fragilité du recueil des variables du PMSI relatives aux mouvements du patient à sa sortie de MC (mode de sortie et destination : mutation, transfert, retour à domicile, orientation vers le secteur médico-social, …). Une étude nationale sur les inadéquations hospitalières menée en 2009 par La direction générale de l’offre de soins (DGOS1) a mis en évidence qu’en France métropolitaine, sur un jour donné au sein des établissements de santé sondés entre mars et mai 2010, 10,3 % des lits de médecine/chirurgie étaient occupés de manière inadéquate : 5 % dans les services de chirurgie et 17,5 % dans ceux de médecine, l’étude montrant aussi que les séjours totalement adéquats représentent 93 % de l’ensemble de ces séjours et les prolongations de séjour médicalement injustifiées n’étaient que de 3,9 %.
 
@@ -5778,10 +5565,8 @@ Afin d’approfondir cette question des inadéquations hospitalières, des indic
 
 Il s’agit là, de mettre en perspective la diversité des prises en charge pouvant faire suite à une hospitalisation en MC. Pour ces deux indicateurs complémentaires, les codes de la variable PMSI les codes de la variable PMSI permettent de décrire les destinations de sortie à la fin du séjour MCO.
 
-##### Évolution entre 2011 et 2015 des sorties vers les autres services hospitaliers ou médico-sociaux des patients hospitalisés en soins aigus
-
 <!-- tableau id=p161-t396 pages=161 -->
-Évolution entre 2011 et 2015 des sorties vers les autres services hospitaliers ou médico-sociaux des patients hospitalisés en soins aigus
+- **Titre** : Évolution entre 2011 et 2015 des sorties vers les autres services hospitaliers ou médico-sociaux des patients hospitalisés en soins aigus
 
 |  | Sorties vers : | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Evolution annuelle | Evolution annuelle › 2012-2011 | Evolution annuelle › 2013-2012 | Evolution annuelle › 2014- › 2013 | Evolution annuelle › 2014- › 2015 | Evolution annuelle › 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5795,9 +5580,9 @@ Il s’agit là, de mettre en perspective la diversité des prises en charge pou
 | › ex-OQN | HAD | 1 843 | 2 012 | 2 087 | 2 469 | 2 761 | 3 048 |  | 9% | 4% | 18% | 11% | 9% |
 | › | médico social | 1 215 | 1 662 | 1 703 | 1 547 | 2 486 | 4 629 |  | 37% | 2% | -9% | 38% | 46% |
 |  | Total | 174 470 | 173 483 | 173 755 | 172 079 | 168 988 | 170 732 |  | -1% | 0% | -1% | -2% | 1% |
-<!-- /tableau -->
 
-Source : ATIH. Sigles : « SSR » soins de suite et réadaptation, « USLD » unités de soins de longue durée, « HAD » hospitalisation à domicile, et « MS », structure d’hébergement médico-sociale.
+- **Source** : ATIH. Sigles : « SSR » soins de suite et réadaptation, « USLD » unités de soins de longue durée, « HAD » hospitalisation à domicile, et « MS », structure d’hébergement médico-sociale.
+<!-- /tableau -->
 
 Le transfert en SSR constitue en 2015 le mode de sortie le plus fréquent : 94 % en ex OQN et 77 % en ex-DG des sorties hors domicile. L’HAD constitue un mode de sortie moins fréquent en proportion (3.2 % en ex DG et 1.8 % en ex-OQN) mais ce mode de transfert enregistre une progression notable sur les 2 secteurs. On peut noter que les sorties vers le médico-social sont particulièrement représentées dans le secteur ex-DG (14.3 % des sorties hors domicile versus 2.7 % en ex-OQN). Cette observation est à rapprocher de la structure des classes d’âge des patients hospitalisés en MC en fonction des secteurs montrant une plus forte représentation des patients de 80 ans et plus dans le secteur ex-DG que dans le secteur ex-OQN. On note toutefois en 2016 une augmentation des transferts vers le médico-social dans le secteur ex-OQN, ce qui pourrait traduire une légère modification de la patientèle pris en charge dans ces établissements.
 
@@ -5805,7 +5590,6 @@ Le transfert en SSR constitue en 2015 le mode de sortie le plus fréquent : 94 %
 
 <!-- p. 162 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 162 • Programme "Maladie" -->
 
 En ce qui concerne l’HAD et le SSR, on note une croissance continue de l’activité en nombre de journées depuis 2010. Ceci peut s’expliquer par une augmentation des prescriptions d’HAD1 et de SSR en ville afin de répondre à des besoins de soins spécifiques identifiés par le médecin traitant en dehors de toute hospitalisation M/C, traduisant une meilleure utilisation par la ville d’alternatives à l’hospitalisation M/C. Enfin, s’agissant du SSR spécifiquement, la perspective de la réforme du financement joue probablement un rôle significatif.
 
@@ -5829,7 +5613,6 @@ Ces indicateurs qui nécessiteront un temps d’appropriation par les acteurs, p
 
 <!-- p. 163 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 163 -->
 
 #### Indicateur n°4-10 : Indice de performance – durée moyenne de séjour en médecine, chirurgie et obstétrique (IP-DMS MCO)
 
@@ -5838,7 +5621,7 @@ Finalité : l’indice de performance – durée moyenne de séjour basé sur la
 L’indicateur suit la part des établissements, par catégorie, ayant un IP-DMS supérieur à un seuil. Ce seuil est fixé chaque année à partir de la distribution de l'ensemble des établissements selon leur IP-DMS : il correspond à la valeur du 8ème décile de l’IP-DMS MCO national en 2015. Ainsi pour les 20 % des établissements au-delà de ce seuil, on peut considérer qu'ils présentent des durées moyennes de séjour anormalement longues.
 
 <!-- tableau id=p163-t249 pages=163 -->
-Résultats : le tableau ci-dessous donne la part des établissements ayant un IP-DMS supérieur au seuil fixé en 2015.
+- **Titre** : Résultats : le tableau ci-dessous donne la part des établissements ayant un IP-DMS supérieur au seuil fixé en 2015.
 
 | Type d'établissement | 2013* | 2014 | 2015 | Objectif |
 | --- | --- | --- | --- | --- |
@@ -5850,9 +5633,9 @@ Résultats : le tableau ci-dessous donne la part des établissements ayant un IP
 | › S/Total Privé à but non lucratif | 25 % | 33 % | 29% |  |
 | ›› Cliniques privées | 11 % | 10 % | 11% |  |
 | › Ensemble des établissements | 19 % | 20 % | 20% |  |
-<!-- /tableau -->
 
-Source : DGOS –ATIH. Champ : établissements publics et privés. * Afin de comparer le taux d’évolution de l’IP-DMS à champ constant, seuls les établissements ayant un taux d’IP-DMS en 2015 ont été comptabilisés en 2015 (donc conservés en 2014 et 2013) ; les valeurs peuvent ainsi différer de celles présentées dans le PQE annexé au PLFSS pour 2017. En outre, la valeur du 8ème décile de référence a été recalculée pour 2015. En 2015, 20 % des établissements de santé ont un IP-DMS MCO supérieur à 1,085, valeur du 8ème décile calculée pour l’ensemble des établissements de santé pour lesquels l’information est disponible. Selon le secteur, cette proportion d’établissements varie. Les cliniques privées ont de loin la proportion la plus faible (11 %), suivies ensuite des établissements publics (27 %) et des établissements privés à but non lucratif (29 %). Au sein de ces secteurs, les proportions par catégorie d’établissements sont également très hétérogènes. Au regard de ce critère, les CHR ressortent comme plus efficients que les centres hospitaliers et les CLCC que les autres EBNL. A noter qu’aucun CLCC n’enregistre sur les trois dernières années une IP-DMS MCO supérieure au 8ème décile calculé sur l’ensemble des établissements de santé. Au-delà de la performance de l’organisation, des facteurs sur lesquels les hôpitaux n’ont que des marges de manœuvre limitées, affectent cet indicateur : caractéristiques des patients hospitalisés (âge, niveau social, etc.) et modalités de prise en charge. Ainsi, pour certains groupes homogènes de séjours (GHM), la distribution des durées de séjour est très étendue.
+- **Source** : DGOS –ATIH. Champ : établissements publics et privés. * Afin de comparer le taux d’évolution de l’IP-DMS à champ constant, seuls les établissements ayant un taux d’IP-DMS en 2015 ont été comptabilisés en 2015 (donc conservés en 2014 et 2013) ; les valeurs peuvent ainsi différer de celles présentées dans le PQE annexé au PLFSS pour 2017. En outre, la valeur du 8ème décile de référence a été recalculée pour 2015. En 2015, 20 % des établissements de santé ont un IP-DMS MCO supérieur à 1,085, valeur du 8ème décile calculée pour l’ensemble des établissements de santé pour lesquels l’information est disponible. Selon le secteur, cette proportion d’établissements varie. Les cliniques privées ont de loin la proportion la plus faible (11 %), suivies ensuite des établissements publics (27 %) et des établissements privés à but non lucratif (29 %). Au sein de ces secteurs, les proportions par catégorie d’établissements sont également très hétérogènes. Au regard de ce critère, les CHR ressortent comme plus efficients que les centres hospitaliers et les CLCC que les autres EBNL. A noter qu’aucun CLCC n’enregistre sur les trois dernières années une IP-DMS MCO supérieure au 8ème décile calculé sur l’ensemble des établissements de santé. Au-delà de la performance de l’organisation, des facteurs sur lesquels les hôpitaux n’ont que des marges de manœuvre limitées, affectent cet indicateur : caractéristiques des patients hospitalisés (âge, niveau social, etc.) et modalités de prise en charge. Ainsi, pour certains groupes homogènes de séjours (GHM), la distribution des durées de séjour est très étendue.
+<!-- /tableau -->
 
 Sur la période 2013-2015, la proportion des établissements de santé ayant un IP-DMS MCO supérieur à 1,085 est relativement stable, mais les évolutions sont hétérogènes selon les secteurs. La part des EBNL et les CHR a légèrement diminué leur part alors que celle des CH et des cliniques privées ont légèrement augmenté.
 
@@ -5864,7 +5647,6 @@ Précisions méthodologiques : Les données sont transmises par établissement g
 
 <!-- p. 164 -->
 <!-- entete-page: Indicateur n°4-11 : Indice de performance des établissements de santé dans la gestion des achats PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 164 • Programme "Maladie" -->
 
 #### hospitaliers
 
@@ -5898,7 +5680,6 @@ Résultats : le tableau ci-après donne la valeur de l'indicateur de 2012 à 201
 
 <!-- p. 165 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 165 -->
 
 <!-- tableau id=p165-t035 pages=165 -->
 |  |  |  |  |  |  |  |
@@ -5908,9 +5689,9 @@ Résultats : le tableau ci-après donne la valeur de l'indicateur de 2012 à 201
 | Valeur-objectif de l'indicateur « Gains | 0,87% | 1,33% | 1,58 % | 1,75% | 2 % | 2,25% |
 | › Valeur réalisée de l'indicateur « Gains Achat » | 0,72% | 1,21% | 1,58% | 1,76% | 2,30% |  |
 | › Gains budgétaires au titre du plan triennal | / | / | / | 365 | 413 | 462* |
-<!-- /tableau -->
 
-Source : DGOS – Programme PHARE le 16/8/2017 * l’effort d’économie 2017 indiqué est indicatif et peut être amené à évoluer ultérieurement **  le volume d'achat de référence prix en compte est de 24 M€/an
+- **Source** : DGOS – Programme PHARE le 16/8/2017 * l’effort d’économie 2017 indiqué est indicatif et peut être amené à évoluer ultérieurement ** le volume d'achat de référence prix en compte est de 24 M€/an
+<!-- /tableau -->
 
 L’indicateur augmente progressivement depuis 2012, traduisant le déploiement de la démarche dans la totalité des régions métropolitaines (mise en place de plans d'action achat dans les établissements, développement de la mutualisation avec la montée en charge de groupements nationaux et territoriaux). Dès 2012, première année de mise en œuvre du programme, 172 millions d'euros de gains ont été recensés, valorisant ainsi, pour la première fois, la performance achat des acteurs. Cette somme se décomposait en 54 millions d'euros générés par les plans d'action achat de 64 établissements, 58 millions procurés par 28 groupements régionaux à leurs adhérents et 67 millions engrangés par les 3 opérateurs nationaux (UniHA, UGAP, la fédération des CLCC Unicancer).
 
@@ -5938,7 +5719,6 @@ La méthode de calcul des gains achat vs gains budgétaires s’effectue de la m
 
 <!-- p. 166 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 166 • Programme "Maladie" -->
 
 #### Indicateur n°4-12 : Situation financière des établissements de santé
 
@@ -5953,10 +5733,9 @@ Résultats : le niveau du résultat comptable observé sur le compte de résulta
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cliniques privées (ex-OQN) | 2,1 | 2,1 | 2,0 | 2,6 | 1,8 | 2,2 | 3,6 | 3,0 | n.d. |  |
 
-* Données provisoires.
+- **Note** : * Données provisoires.
+- **Lecture** : CHR/U : centres hospitaliers régionaux/universitaires ; CH : centres hospitaliers ; CHS centres hospitaliers spécialisés ; EBNL : établissements de santé privés à but non lucratif. NB : pour les cliniques privées (ex-OQN), l’indicateur utilisé est la rentabilité nette (cf. paragraphe « Construction de l’indicateur »). Sources : DGFIP, ATIH, greffes des tribunaux de commerce, calculs DREES. Champ : établissements publics et privés à but non lucratif et à but lucratif de France métropolitaine et DROM (y compris Mayotte), hors service de santé des armées (SSA).
 <!-- /tableau -->
-
-Note de lecture : CHR/U : centres hospitaliers régionaux/universitaires ; CH : centres hospitaliers ; CHS centres hospitaliers spécialisés ; EBNL : établissements de santé privés à but non lucratif. NB : pour les cliniques privées (ex-OQN), l’indicateur utilisé est la rentabilité nette (cf. paragraphe « Construction de l’indicateur »). Sources : DGFIP, ATIH, greffes des tribunaux de commerce, calculs DREES. Champ : établissements publics et privés à but non lucratif et à but lucratif de France métropolitaine et DROM (y compris Mayotte), hors service de santé des armées (SSA).
 
 En 2015, le résultat du budget principal des établissements de santé publics et privés à but non lucratif financés antérieurement par dotation globale (ex-DG) se dégrade depuis 2012, avec un déficit passant de 170 millions d’euros en 2012 à 627 millions d’euros en 2015. Rapporté aux produits, le déficit atteint ainsi 0,8 % en 2015, après 0,6 % en 2014 et 0,4 % en 2013. Contrairement à 2014, la dégradation en 2015 du résultat des établissements de santé ex-DG est totalement imputable aux établissements publics, qui enregistrent une augmentation de leur déficit de leur compte principal de plus de 200 millions d’euros, celui-ci passant de 385 millions d’euros en 2014 à 600 millions d’euros en 2015, soit 0,9 % des produits. En revanche, les résultats provisoires pour l’année 2016 indiquent une amélioration des comptes des hôpitaux publics : le déficit du budget principal serait ramené à un peu plus de 400 millions d’euros, soit 0,6 % des produits.
 
@@ -5966,7 +5745,6 @@ Au sein des hôpitaux publics, le nombre d’établissements enregistrant un dé
 
 <!-- p. 167 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 167 -->
 
 La situation des établissements de santé privés à but non lucratif (EBNL) s’améliore en 2015. Le déficit de leur compte principal passe de 72 millions d’euros en 2014 à 27 millions d’euros en 2015. Au sein des EBNL, cette amélioration des comptes concerne surtout les centres de lutte contre le cancer (CLCC) dont le résultat net redevient excédentaire pour la première fois depuis 2009. Pour les autres EBNL (hors CLCC), malgré une amélioration en 2016, les comptes restent déficitaires : la part du déficit dans les produits est passée de -0,7 % en 2014 à -0,4 % en 2015.
 
@@ -5996,7 +5774,6 @@ Concernant les cliniques privées à but lucratif, les entités étudiées sont 
 
 <!-- p. 168 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 168 • Programme "Maladie" -->
 
 #### Sous-indicateur n°4-12-2 : Marge brute d’exploitation des établissements de santé, en pourcentage des produits
 
@@ -6009,7 +5786,7 @@ Résultats : le tableau ci-dessous donne l’évolution de la marge brute d’ex
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cliniques privées (ex-OQN) | 5,9 | 6,1 | 6,1 | 5,7 | 5,6 | 6,5 | 7,1 | 7,2 | n.d. |  |
 
-* La méthode de calcul a été modifiée pour les établissements ex-DG en 2012 (cf. construction de l'indicateur). ** Données provisoires. Note de lecture : CHR/U : centres hospitaliers régionaux/universitaires ; CH : centres hospitaliers et centres hospitaliers spécialisés ; EBNL : établissements de santé privés à but non lucratif.Champ : établissements publics et privés à but non lucratif et à but lucratif de France métropolitaine et DROM (y compris Mayotte), hors SSA. Sources : DGFIP, ATIH, greffes des tribunaux de commerce, calculs DREES.
+- **Note** : * La méthode de calcul a été modifiée pour les établissements ex-DG en 2012 (cf. construction de l'indicateur). ** Données provisoires. Note de lecture : CHR/U : centres hospitaliers régionaux/universitaires ; CH : centres hospitaliers et centres hospitaliers spécialisés ; EBNL : établissements de santé privés à but non lucratif.Champ : établissements publics et privés à but non lucratif et à but lucratif de France métropolitaine et DROM (y compris Mayotte), hors SSA. Sources : DGFIP, ATIH, greffes des tribunaux de commerce, calculs DREES.
 <!-- /tableau -->
 
 Après une période de stabilisation (2009-2012), le taux de marge brute de l’ensemble des établissements de santé publics et privés non lucratifs (ex-DG) a commencé à se replier à partir de 2013. Il continue de diminuer en 2015 pour atteindre 5,9 %, après 6,2 % en 2014 et 7,2 % en 2012. La diminution de cet indicateur de gestion concerne toutes les catégories d’établissements ex-DG et est à mettre en regard de la dégradation du résultat comptable (cf. sous-indicateur n°4-12-1) sur cette période. Ce taux global recouvre de fortes disparités entre secteurs. En particulier, les hôpitaux publics affichent structurellement un taux de marge brute (6,1 % en 2015) supérieur à celui des établissements privés à but non lucratif (EBNL, 4,8 %). Les résultats provisoires 2016 pour les hôpitaux publics suggèrent la poursuite du recul de leur taux de marge brute (5,9 % en 2016), alors même que le résultat net comptable se serait amélioré en 2016.
@@ -6018,7 +5795,6 @@ Au sein du secteur public, les centres hospitaliers ex-hôpitaux locaux présent
 
 <!-- p. 169 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 169 -->
 
 Au sein des EBNL, les centres de lutte contre le cancer (CLCC) enregistrent en 2015 une hausse de leur taux de marge brute, qui fait écho au fait qu’ils renouent avec un résultat net excédentaire. Atteignant 6,3 %, il reste supérieur à celui des autres EBNL, où le taux de marge passe de 4,2 % en 2014 à 4,4 % en 2015.
 
@@ -6040,7 +5816,6 @@ Concernant les cliniques privées à but lucratif, les entités étudiées sont 
 
 <!-- p. 170 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 170 • Programme "Maladie" -->
 
 #### Indicateur n°4-13 : Indicateur d’amélioration de la pertinence des soins
 
@@ -6064,12 +5839,9 @@ La thématique cholécystectomie se partage en deux racines : la 07C13 (cholécy
 
 <!-- p. 171 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 171 -->
-
-##### Évolution des coefficients de variations des taux de recours pour les 6 thématiques prioritaires (en %)
 
 <!-- tableau id=p171-t072 pages=171 -->
-Évolution des coefficients de variations des taux de recours pour les 6 thématiques prioritaires (en %)
+- **Titre** : Évolution des coefficients de variations des taux de recours pour les 6 thématiques prioritaires (en %)
 
 |  | 2012 | 2013 | 2014 | 2015 | Objectif |
 | --- | --- | --- | --- | --- | --- |
@@ -6080,14 +5852,12 @@ La thématique cholécystectomie se partage en deux racines : la 07C13 (cholécy
 | Cholécystectomie 07C142 (%) | 23,52 | 24,57 | 24,10 | 22,63 |  |
 | Thyroïdectomie (%) | 14,93 | 16,19 | 18,30 | 14,75 |  |
 | Chirurgie bariatrique (%) | 35,66 | 44,16 | 44,93 | 41,92 |  |
+
+- **Source** : PMSI –ATIH et DGOS.
 <!-- /tableau -->
 
-Sources : PMSI –ATIH et DGOS.
-
-##### Évolution des taux de recours nationaux standardisés (âge et sexe) pour les 6 thématiques prioritaires (en ‰)
-
 <!-- tableau id=p171-t224 pages=171 -->
-Évolution des taux de recours nationaux standardisés (âge et sexe) pour les 6 thématiques prioritaires (en ‰)
+- **Titre** : Évolution des taux de recours nationaux standardisés (âge et sexe) pour les 6 thématiques prioritaires (en ‰)
 
 |  | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -6098,9 +5868,9 @@ Sources : PMSI –ATIH et DGOS.
 | Cholécystectomie 07C14 (‰) | 1,17 | 1,20 | 1,24 | 1,27 |
 | Thyroïdectomie (‰) | 0,76 | 0,73 | 0,71 | 0,67 |
 | Chirurgie bariatrique (‰) | 0,58 | 0,66 | 0,72 | 0,73 |
-<!-- /tableau -->
 
-Source : PMSI –ATIH.
+- **Source** : PMSI –ATIH.
+<!-- /tableau -->
 
 En préalable, il convient de préciser que les coefficients de variation ont été actualisés en tenant compte de la constitution des nouvelles régions. Les priorités n’ayant pas nécessairement été exactement les mêmes dans les périmètres régionaux antérieurs, les résultats des actions peuvent donc être minorés par cette approche « moyenne » et ainsi ne pas réfléter totalement les incidences des démarches menées.
 
@@ -6118,7 +5888,6 @@ La diminution des variations de pratiques observée pour ces deux gestes s’ins
 
 <!-- p. 172 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 172 • Programme "Maladie" -->
 
 Concernant la cholécystectomie, le coefficient de variation a augmenté entre 2012 et 2015 de 7,06 points pour ce qui concerne les affections aiguës, alors que le taux de recours durant la même période a diminué de 0,09 point. L’inverse est observé pour les cholecystectomies hors affections aiguës avec une diminution du coefficient de variation régulière depuis 2013 (- 1,94 point)  et une augmentation du taux de recours également régulière bien que faible, depuis 2013 (+0,07 point). Concernant la thyroïdectomie, le coefficient de variation a diminué (- 0,18 point) entre 2012 et 2015 après une augmentation observée en 2013 et 2014 avec une diminution régulière du taux de recours entre 2012 et 2015 (0,09 point).
 
@@ -6138,7 +5907,6 @@ Les taux de recours sont mis à jour annuellement par l’ATIH et mis à disposi
 
 <!-- p. 173 -->
 <!-- entete-page: Objectif n°4 :Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses -->
-<!-- pied-page: Programme "Maladie" • 173 -->
 
 #### Indicateur n°4-14 : Suivi de l’évolution des dépenses de prescriptions hospitalières exécutées en ville (PHEV) (Nouveau !)
 
@@ -6169,7 +5937,6 @@ S’agissant des transports sanitaires, il s’agit d’un volet additionnel du 
 
 <!-- p. 174 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 174 • Programme "Maladie" -->
 
 Source : CNAMTS, établissements publics sous dotation globale, France entière, tous régimes (sauf Mines, SNCF, RATP, ENIM, Port Autonome de Bordeaux et données de l’APRIA-AMEXA), hors cures - traitement DSS Les dépenses de produits de santé (hors rétrocession) passent de 6,0 Md€ en 2011 à 8,0 Md€ en 2016, progressant ainsi entre 6% et 7% chaque année sur cette période. Le taux d’évolution cible de ces dépenses de PHEV a été fixé à +5,0% de 2012 à 2014, puis diminué autour de 4,0% les années suivantes.
 
@@ -6181,21 +5948,20 @@ Construction de l’indicateur : L’indicateur retrace l’évolution constaté
 
 <!-- p. 175 -->
 <!-- entete-page: Obj ectif n°5 : Gar antir l a vi abilité financière de l a branche mal adi e Objectif n°5 :Garantir la viabilité financière de la branche maladie -->
-<!-- pied-page: Programme "Maladie" • 175 -->
 
 #### Indicateur n°5-1 : Taux d’adéquation des dépenses avec les recettes de la CNAMTS maladie
 
 Finalité : l’indicateur de taux d’adéquation des dépenses et des recettes retenu est similaire à celui présenté pour chacune des branches de la protection sociale examinées dans les différents programmes de qualité et d’efficience. Il vise à apprécier l’équilibre financier du régime général de la branche maladie.
 
 <!-- tableau id=p175-t182 pages=175 -->
-Résultats : l’équilibre réalisé et projeté pour la CNAMTS maladie est le suivant :
+- **Titre** : Résultats : l’équilibre réalisé et projeté pour la CNAMTS maladie est le suivant :
 
 | Recettes (Mds€) Dépenses (Mds€) Solde (Mds€) | 2013 › 157,8 164,6 -6,8 | 2014 › 161,8 168,3 -6,5 | 2015 › 167,4 173,2 -5,8 | 2016 › 194,6 199,4 -4,8 | 2017 (p) › 201,9 206,0 -4,1 | 2018 (p) › 209,8 210,6 -0,8 | 2019 (p) › 215,8 214,8 1,0 | 2020 (p) › 222,9 219,1 3,8 | 2021 (p) › 230,4 223,8 6,6 | Objectif › Redressement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes / dépenses | 95,9% | 96,1% | 96,7% | 97,6% | 98,0% | 99,6% | 100,5% | 101,7% | 102,9% |  |
-<!-- /tableau -->
 
-Source : PLFSS pour 2018.
+- **Source** : PLFSS pour 2018.
+<!-- /tableau -->
 
 Sous l’effet de la crise économique réduisant le rendement des recettes, le déficit de la branche maladie du régime général s’est aggravé de façon importante en 2009, et la dégradation s’est poursuivi en 2010, malgré le respect de l’ONDAM, pour la première fois depuis 1997. A cette date, les recettes de la CNAMTS ne couvraient que 92,4 % des dépenses. Le redressement amorcé en 2011 s’est poursuivi en 2012, sous l’effet d’une progression contenue des dépenses et d’une progression plus dynamique des recettes accompagnée d’un apport substantiel de nouvelles recettes. Après une légère dégradation en 2013, le déficit de la CNAMTS s’est continument résorbé jusqu’en 2016. Celà résulte en premier lieu d’une maîtrise continue des dépenses accompagnée d’une amélioration continue de la conjoncture macroéconomique. La masse salariale du secteur privé, qui constitue la principale assiette des recettes de la CNAMTS, a accéléré sur la période passant d’une progression de 1,2% en 2013 à 2,4% en 2016. L’ONDAM, principal indicateur de la dynamique des dépenses de la CNAMTS, a quant à lui progressé de près de 2% en moyenne depuis 2013, avec un point bas en 2016 de 1,8% La CNAMTS a également bénéficié de l’affectation de recettes nouvelles. Ainsi, elle s’est vu affecté environ 1 Md€ de recettes nouvelles en 2014 via le relèvement du montant de TVA. En 2015 et 2016, les taux de cotisations ont été relevés, de 0,09 point au total, et le transfert pour sous-déclaration des accidents du travail, en provenance de la branche AT-MP, a été majoré. Enfin l’affectation d’un produit exceptionnel de CSG de 0,7 Md€ a participé à cette amélioration.
 
@@ -6207,20 +5973,18 @@ Construction de l’indicateur : fondé sur les comptes de la branche maladie du
 
 <!-- p. 176 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 176 • Programme "Maladie" -->
 
 Précisions méthodologiques : les données sont établies sur le champ CNAMTS maladie, en milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi les charges nettes sont diminuées des reprises de provisions sur prestations et autres charges techniques, et n'intègrent pas les dotations aux provisions et admissions en non valeur (ANV) sur actifs circulants. Les produits nets ne prennent pas en compte les reprises de provisions sur prestations et autres charges techniques, et sont diminués des dotations aux provisions et ANV sur actifs circulants. Sont également neutralisées les écritures symétriques de la participation des caisses d’assurance maladie au financement de la CNSA. Cette définition a fait l’objet d’un changement pour la LFSS 2011, qui est pris en compte dans les chiffres présentés.
 
 <!-- p. 177 -->
 <!-- entete-page: Objectif n°5 :Garantir la viabilité financière de la branche maladie -->
-<!-- pied-page: Programme "Maladie" • 177 -->
 
 #### Indicateur n°5-2 : Niveaux et dépassements de l’ONDAM
 
 Finalité : la loi organique relative aux lois de financement de la sécurité sociale du 22 juillet 1996 a mis en place un cadrage financier des dépenses d’assurance maladie par la création de l’objectif national des dépenses d'assurance maladie (ONDAM). La loi du 13 août 2004 relative à l’assurance maladie a renforcé le caractère contraignant joué par l’ONDAM en instaurant un comité d’alerte sur l’évolution des dépenses d’assurance maladie. Ce comité est chargé d’alerter le Parlement, le Gouvernement et les caisses nationales d’assurance maladie en cas d’évolution incompatible des dépenses avec le respect de l’ONDAM. Le risque de dépassement était jusqu’en 2010 considéré comme sérieux si son ampleur prévisible est supérieure à un seuil de 0,75 %, fixé par décret. En 2012, ce seuil a été abaissé à 0,6 % (après 0,7 % en 2011) et a été ramené à 0,5 % depuis 2013, conformément au décret n°2011-432 du 19 avril 2011 qui a repris les conclusions du rapport du groupe de travail sur le pilotage des dépenses d'assurance maladie remis en avril 2010.
 
 <!-- tableau id=p177-t262 pages=177 -->
-Résultats : l’évolution de l’objectif national des dépenses d’assurance maladie et des écarts à l’objectif sont présentés dans le tableau suivant.
+- **Titre** : Résultats : l’évolution de l’objectif national des dépenses d’assurance maladie et des écarts à l’objectif sont présentés dans le tableau suivant.
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017(p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6228,9 +5992,9 @@ Résultats : l’évolution de l’objectif national des dépenses d’assurance
 | Dépenses réalisées (Md€) | 147,6 | 152,9 | 158,1 | 161,9 | 166,3 | 170,0 | 173,7 | 177,9 | 181,8 | 185,1 | 190,7 |  |
 | Écart à l’objectif (Md€) | 2,8 | 0,9 | 0,6 | -0,5 | -0,8 | -1,2 | -1,8 | -0,3 | -0,1 | 0,0 | 0,0 |  |
 | Écart à l’objectif, en % | 1,9 % | 0,6 % | 0,4 % | -0,3 % | -0,5 % | -0,7 % | -1,0 % | -0,2 % | -0,1 % | 0,0 % | 0,0% | inférieur à 0,5 % |
-<!-- /tableau -->
 
-Source : Commission des comptes de la Sécurité sociale – septembre 2017, DSS.
+- **Source** : Commission des comptes de la Sécurité sociale – septembre 2017, DSS.
+<!-- /tableau -->
 
 Entre 2009 et 2016, les dépenses dans le champ l’ONDAM sont passé de 158,1 Md€ à 190,7 Md€ (soit une évolution de 20,7%). Cela reflète le dynamisme des dépenses de santé dans le cadre de l’ONDAM ainsi que dans une moindre mesure les opérations de périmètres qui modifient la base d’une année sur l’autre.
 
@@ -6246,7 +6010,6 @@ En 2014, on constate une sous-exécution de 0,4 Md€ de l’objectif rectifié 
 
 <!-- p. 178 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 178 • Programme "Maladie" -->
 
 En 2015, les dépenses dans le champ de l’ONDAM se sont élevées à 181,8 Md€, soit une sous-exécution d’environ 0,5 Md€ par rapport à l’objectif rectifié en LFSS pour 2016 malgré un dépassement de 0,2 Md€ des soins de ville. Le dépassement de ce sous-objectif fut plus que couvert par une sous-exécution de l’ONDAM hospitalier ainsi que par 150 M€ d’annulation de crédits.
 
@@ -6264,7 +6027,6 @@ Une prévision en cours d’année dépassant l’objectif mais moins élevée q
 
 <!-- p. 179 -->
 <!-- entete-page: Objectif n°5 :Garantir la viabilité financière de la branche maladie -->
-<!-- pied-page: Programme "Maladie" • 179 -->
 
 #### Indicateur n°5-3 : Montants récupérés par la CNAMTS maladie dans le cadre des recours contre tiers
 
@@ -6273,14 +6035,14 @@ Finalité : l’indicateur vise à présenter les montants que l’assurance mal
 L’objectif pertinent en matière de recours contre tiers serait une hausse des récupérations en part des prestations faisant l’objet d’une telle procédure. Les données actuellement disponibles ne permettent pas de mesurer ce taux, faute d’une vision globale des créances. L’objectif retenu est donc une augmentation des montants récupérés en proportion du total des prestations légales versées par la branche.
 
 <!-- tableau id=p179-t227 pages=179 -->
-Résultats : la part des montants nets récupérés dans le total des prestations légales évolue comme suit :
+- **Titre** : Résultats : la part des montants nets récupérés dans le total des prestations légales évolue comme suit :
 
 | Part des montants nets récupérés (en M€ courants) › CNAMTS MSA - salariés MSA - exploitants CNMSS CANSSM SNCF ENIM Banque de France, CRPCEN, CAVIMAC, RATP RSI | 2011 › 0,4% 0,3% 0,1% 0,6% 0,2% 0,3% 0,0% 0,1% 0,4% | 2012 › 0,3% 0,4% 0,2% 0,6% 0,1% 0,3% 0,0% 0,2% 0,5% | 2013 › 0,5% 0,4% 0,1% 0,6% 0,1% 0,4% 0,3% 0,1% 0,5% | 2014 › 0,4% 0,4% 0,2% 0,7% 0,1% 0,3% 0,1% 0,2% 0,6% | 2015 › 0,4% 0,4% 0,2% 0,6% 0,1% 0,2% 1,1% 0,1% 0,7% | 2016 › 0,5% 0,3% 0,2% 0,5% 0,2% 0,2% 0,3% 0,3% 0,4% | 760,4 14,6 10,7 8,1 1,8 2,7 1,2 2,4 32,9 | Montant des produits en 2016* › 760,4 14,6 10,7 8,1 1,8 2,7 1,2 2,4 32,9 | 91,1% 1,7% 1,3% 1,0% 0,2% 0,3% 0,1% 0,3% 3,9% | Part 2016 de chacun des régimes › 91,1% 1,7% 1,3% 1,0% 0,2% 0,3% 0,1% 0,3% 3,9% | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tous régimes de base | 0,3% | 0,3% | 0,4% | 0,4% | 0,4% | 0,4% | 834,8 |  | 100,0% |  | Augmentation |
-<!-- /tableau -->
 
-Source : Commission des comptes de la Sécurité sociale - septembre 2017. * Il s'agit du montant de produits nets de recours contre tiers recouvrés par chaque organisme en 2016 En 2016, 835 M€ ont été récupérés au titre du recours contre tiers nets dans la branche « maladie », soit 0,4 % des prestations légales nettes des régimes. Plus de 90 % des sommes sont recouvrées par le régime général qui totalise 87 % de la dépense de prestations légales nettes maladie des régimes ici considérés.
+- **Source** : Commission des comptes de la Sécurité sociale - septembre 2017. * Il s'agit du montant de produits nets de recours contre tiers recouvrés par chaque organisme en 2016 En 2016, 835 M€ ont été récupérés au titre du recours contre tiers nets dans la branche « maladie », soit 0,4 % des prestations légales nettes des régimes. Plus de 90 % des sommes sont recouvrées par le régime général qui totalise 87 % de la dépense de prestations légales nettes maladie des régimes ici considérés.
+<!-- /tableau -->
 
 En 2016, les sommes recouvrées par la CNAMTS au titre des recours contre tiers nets ont représenté 0,5 % des prestations légales servies par la caisse, soit un pourcentage supérieur à celui constaté dans la plupart des autres régimes. Le taux moyen de recouvrement en 2016 est estimé à 0,4 %, tous régimes confondus. Pour le régime général, la part des produits de recours contre tiers dans le total des prestations légales servies par la branche a augmenté depuis 2011 même si cet indicateur a connu d’importantes variations liées à la nature particulière de ces produits.
 
@@ -6294,22 +6056,21 @@ Précisions méthodologiques : les montants indiqués pour 2016 sont ceux des co
 
 <!-- p. 180 -->
 <!-- entete-page: PARTIE II - Objectifs / Résultats -->
-<!-- pied-page: 180 • Programme "Maladie" -->
 
 #### Indicateur n°5-4 : Économies liées aux fraudes et aux activités fautives détectées et stoppées
 
 Finalité : un plan de lutte contre les fraudes, les activités fautives et abusives est mis en place annuellement par l’Assurance Maladie afin de dissuader l’ensemble des acteurs de frauder, fauter ou abuser. Depuis 2011, à la demande de la Direction de la sécurité sociale et de la Délégation nationale à la lutte contre la fraude, ce plan distingue d’une part, les fraudes et les activités fautives détectées et stoppées et, d’autre part, les activités abusives. L’indicateur vise à connaître l’efficacité des actions contentieuses en termes d’économies engendrées liées aux fraudes et aux activités fautives.
 
 <!-- tableau id=p180-t226 pages=180 -->
-Résultats : les économies liées aux fraudes et aux activités fautives détectées et stoppées (en millions d’euros) évoluent de la manière suivante :
+- **Titre** : Résultats : les économies liées aux fraudes et aux activités fautives détectées et stoppées (en millions d’euros) évoluent de la manière suivante :
 
 |  | Economies liées aux fraudes et aux activités fautives et abusives détectées et stoppées › 2010 | Economies liées aux fraudes et aux activités fautives et abusives détectées et stoppées › 2011 | Economies liées aux fraudes et aux activités fautives et abusives détectées et stoppées › 2012 | Economies liées aux fraudes et aux activités fautives et abusives détectées et stoppées › 2013 | Economies liées aux fraudes et aux activités fautives et abusives détectées et stoppées › 2014 | Economies liées aux fraudes et aux activités fautives et abusives détectées et stoppées › 2015 | Economies liées aux fraudes et aux activités fautives et abusives détectées et stoppées › 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultats | 185,6 | 150 | 141 | 147,2 | 161,1 | 183,6 | 182,6 |
 | Objectifs | 125 | 130 | 130 | 130 | 130 | 130 | 130 |
-<!-- /tableau -->
 
-Source : CNAMTS/DACCRF.
+- **Source** : CNAMTS/DACCRF.
+<!-- /tableau -->
 
 Compte tenu de la distinction entre les fraudes et les activités fautives d’une part, et, d’autre part, les activités abusives, l’indicateur ne prend en compte, depuis 2011, que les fraudes et les activités fautives, excluant ainsi les activités abusives. Ainsi, le tableau ci-dessous précise le montant des fraudes et des activités fautives détectées et stoppées et celui des économies réalisées au 31 décembre 2016 pour chacun des thèmes retenus, ainsi que les objectifs respectifs. Les économies constatées s’élèvent à 182,6 M€ en 2016 contre 183,6 M€ en 2015. Elles correspondent aux demandes de réparation du préjudice subi, aux prononcés de pénalités et de sanctions financières des dossiers de fraudes ou d’activités fautives traitées.
 
@@ -6326,9 +6087,9 @@ Compte tenu de la distinction entre les fraudes et les activités fautives d’u
 | dont : Hors T2A |  | 30,7 |  |  |  |  |
 | Autres fraudes professionnels de santé et assurés |  | 14,7 |  |  |  |  |
 | Total |  | 244,8 | 220 |  | 182,6 | 130 |
-<!-- /tableau -->
 
-Source : CNAMTS/DACCRF.
+- **Source** : CNAMTS/DACCRF.
+<!-- /tableau -->
 
 Pour l’ensemble des programmes de contrôle d’initiative nationale et des actions locales, la CNAMTS fixe :
 
@@ -6344,7 +6105,6 @@ Précisions méthodologiques : les contrôles portent sur les données du régim
 
 <!-- p. 181 -->
 <!-- entete-page: Objectif n°5 :Garantir la viabilité financière de la branche maladie -->
-<!-- pied-page: Programme "Maladie" • 181 -->
 
 ##### Rappel des définitions des concepts sous-jacents à l’indicateur :
 
@@ -6365,12 +6125,9 @@ Préjudice subi : montant des prestations versées à tort tel que l’évalue l
 Préjudice évité : dans le cas où la fraude a été découverte avant paiement et où le préjudice subi est donc nul, le préjudice évité est égal au montant des prestations que la caisse aurait versé à tort si la fraude n’avait pas été détectée. Dans le cas où la fraude a été découverte après paiement, un préjudice a été subi et le préjudice évité est égal au montant des prestations que l’assurance maladie aurait continué à régler si la fraude n’avait pas été découverte et le paiement arrêté.
 
 <!-- p. 183 -->
-<!-- pied-page: Programme "Maladie" • 183 -->
-
-## LISTE DES SIGLES UTILISES
 
 <!-- tableau id=p183-t119 pages=183 -->
-LISTE DES SIGLES UTILISES
+- **Titre** : LISTE DES SIGLES UTILISES
 
 | A |  | CIM | Classification internationale des maladies |
 | --- | --- | --- | --- |
@@ -6423,7 +6180,6 @@ LISTE DES SIGLES UTILISES
 
 <!-- p. 184 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: 184 • Programme "Maladie" -->
 
 <!-- tableau id=p184-t056 pages=184 -->
 | ECDC | European centre for disease prevention and | IGF | Inspection générale des finances |
@@ -6468,7 +6224,6 @@ LISTE DES SIGLES UTILISES
 
 <!-- p. 185 -->
 <!-- entete-page: Présentation stratégique -->
-<!-- pied-page: Programme "Maladie" • 185 -->
 
 <!-- tableau id=p185-t056 pages=185 -->
 | OMS | Organisation mondiale de la santé | SMUR | Service mobile d'urgence et de réanimation |

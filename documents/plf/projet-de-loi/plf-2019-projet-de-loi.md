@@ -362,10 +362,8 @@ Le PLF pour 2019 s’inscrit dans la continuité de la loi de règlement du budg
 
 ##### II. L’équilibre budgétaire du projet de loi de finances pour 2019
 
-###### 1. Le solde budgétaire
-
 <!-- tableau id=p015-t230 pages=15 -->
-\1.  Le solde budgétaire
+- **Titre** : 1.  Le solde budgétaire
 
 | en Md€ | Exécution 2017 | LFI 2018 Révisé 2018 |  | Écarts LFI | PLF 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -462,7 +460,7 @@ constant
 courant
 
 <!-- tableau id=p018-t197 pages=18 -->
-transfert
+- **Titre** : transfert
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -573,10 +571,8 @@ Au total, la baisse des prélèvements obligatoires est en 2019 quasi intégrale
 
 Les autres baisses de prélèvements obligatoires seront désormais, pour celles créées à compter de 2019, supportées par la sphère à laquelle le prélèvement est affecté : ainsi, par exemple, l’exonération de cotisations sur les heures supplémentaires, de portée générale, sera financée par la sécurité sociale. Enfin, si la transformation du CICE en allégement pérenne de cotisation est intégralement compensée par l’État en 2019, un dispositif de solidarité financière entre les deux sphères est institué par le présent projet de loi, conduisant à compter de 2020 à réduire progressivement ce transfert dans le contexte de retour durable à l’équilibre de la sécurité sociale et du maintien d’un déficit budgétaire de l’État élevé.
 
-###### 4. Les recettes de l’État
-
 <!-- tableau id=p020-t248 pages=20 -->
-\4.  Les recettes de l’État
+- **Titre** : 4.  Les recettes de l’État
 
 | en Md€ | Exécution 2017 | LFI 2018 Révisé 2018 | Écarts LFI | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -611,10 +607,8 @@ Les autres baisses de prélèvements obligatoires seront désormais, pour celles
 
 Les recettes non fiscales s’établiraient à 13,4 Md€ en 2018 et à 12,5 Md€ en 2019. La diminution des recettes non fiscales entre 2018 et 2019 est essentiellement liée à la suppression du dispositif de facturation des loyers budgétaires pour les ministères civils (0,9 Md€), traitée en mesure de périmètre car elle s’accompagne d’une moindre dépense équivalente (cf. partie IV infra), et à la baisse du produit des redevances d'usage des fréquences radioélectriques (- 0,7 Md€) alors que le versement du dernier quart du produit de cession de la bande des 700 MHz consécutif au processus d’enchères qui s’est achevé à la fin de l’année 2015 sera encaissé en 2018. Les exercices 2018 et 2019 sont également marqués par la reprise du versement du dividende EDF en numéraire, après deux années de versement sous forme de titres. La prévision au titre des amendes prononcées par l’Autorité de la concurrence est maintenue à 0,5 Md€ en 2018 mais elle est susceptible d’être revue à la baisse en fin d’année, à la lumière des encaissements constatés.
 
-###### 5. Le solde des comptes spéciaux
-
 <!-- tableau id=p021-t312 pages=21 -->
-\5.  Le solde des comptes spéciaux
+- **Titre** : 5.  Le solde des comptes spéciaux
 
 | en Md€ | Exécution 2017 | LFI 2018 Révisé 2018 | Écarts LFI | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -763,10 +757,8 @@ L’article 12 de la loi relative à l'orientation et à la réussite des étudi
 <!-- p. 26 -->
 <!-- entete-page: 26 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2019 -->
 
-###### 6. Typologie des changements de périmètre depuis 2016
-
 <!-- tableau id=p026-t143 pages=26 -->
-\6.  Typologie des changements de périmètre depuis 2016
+- **Titre** : 6.  Typologie des changements de périmètre depuis 2016
 
 |  | LFI 2016 | LFI 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -807,7 +799,9 @@ Enfin, comme le Gouvernement s’y était engagé, les usages ayant présidé à
 
 #### Évaluation des recettes du budget général
 
-<!-- tableau id=p028-t199 pages=28 unite="(en millions d’euros)" -->
+<!-- tableau id=p028-t199 pages=28 -->
+- **Unité** : (en millions d’euros)
+
 | Désignation des recettes | Évaluations initiales pour 2018 | Évaluations révisées pour 2018 | Évaluations pour 2019 |
 | --- | --- | --- | --- |
 | A. Recettes fiscales | 406 573 | 417 504 | 414 628 |
@@ -859,7 +853,7 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 (1) La prévision de solde structurel et de solde effectif de l'ensemble des administrations publiques pour 2019, l'exécution de l'année 2017 et la prévision d'exécution de l'année 2018 s'établissent comme suit :
 
 <!-- tableau id=p031-t218 pages=31 -->
-(2) (En points de produit intérieur brut)
+- **Titre** : (2) (En points de produit intérieur brut)
 
 | Solde structurel (1) Solde conjoncturel (2) Mesures exceptionnelles (3) Solde effectif (1 + 2 + 3) Solde effectif hors mesures exceptionnelles (1 + 2) | Exécution 2017 | Prévision d’exécution 2018 | Prévision 2019 |
 | --- | --- | --- | --- |
@@ -868,9 +862,9 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 |  | -0,1 | -0,2 | -0,9 |
 |  | -2,7 | -2,6 | -2,8 |
 |  | -2,6 | -2,4 | -1,9 |
-<!-- /tableau -->
 
-Note : L’écart entre le solde effectif et la somme de ses composantes s’explique par l’arrondi au dixième des différentes valeurs.
+- **Note** : L’écart entre le solde effectif et la somme de ses composantes s’explique par l’arrondi au dixième des différentes valeurs.
+<!-- /tableau -->
 
 ##### Exposé des motifs
 
@@ -894,7 +888,7 @@ Les hypothèses ayant servi au calcul du solde structurel et notamment l’estim
 2018 à 2022. La chronique de solde structurel est très proche de celle de la LPFP (-2,2 % en 2017, -2,1 % en 2018 et -1,9 % en 2019), l’écart s’expliquant principalement par le reclassement de SNCF Réseau dans les APU (-0,1 % PIB).
 
 <!-- tableau id=p032-t175 pages=32 -->
-Pour mémoire : solde public en Md€
+- **Titre** : Pour mémoire : solde public en Md€
 
 | En Md€ | Exécution 2017 | Prévision d’exécution 2018 | Prévision 2019 |
 | --- | --- | --- | --- |
@@ -1429,7 +1423,7 @@ Enfin, corrélativement, afin de responsabiliser les collectivités locales, l�
 (30) i) Le tableau du deuxième alinéa est remplacé par le tableau suivant :
 
 <!-- tableau id=p048-t279 pages=48 -->
-(31) «
+- **Titre** : (31) «
 
 | Désignation des installations de stockage de déchets non dangereux concernées | Unité de perception | Quotité en euros › 2019 | Quotité en euros › 2020 | Quotité en euros › 2021 | Quotité en euros › 2022 | Quotité en euros › 2023 | Quotité en euros › 2024 | Quotité en euros › À partir de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1447,7 +1441,7 @@ Enfin, corrélativement, afin de responsabiliser les collectivités locales, l�
 (33) b) Le tableau du deuxième alinéa du b est remplacé par le tableau suivant :
 
 <!-- tableau id=p048-t535 pages=48-49 -->
-(34) «
+- **Titre** : (34) «
 
 | Désignation des installations de traitement thermique de déchets non dangereux concernées | Unité de perception | Quotité en euros › 2019 | Quotité en euros › 2020 | Quotité en euros › 2021 | Quotité en euros › 2022 | Quotité en euros › 2023 | Quotité en euros › 2024 | Quotité en euros › À partir de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1488,7 +1482,7 @@ Enfin, corrélativement, afin de responsabiliser les collectivités locales, l�
 (44) « h) Sur les territoires des collectivités d’outre-mer relevant de l’article 73 de la Constitution sont appliqués les réfactions, déterminées à partir du tarif applicable en métropole, ou tarifs suivants :
 
 <!-- tableau id=p049-t512 pages=49 -->
-(45) «
+- **Titre** : (45) «
 
 | Collectivités concernées | Installations de traitement de déchets non dangereux concernées | 2019 | 2020 | À partir de 2021 |
 | --- | --- | --- | --- | --- |
@@ -1712,7 +1706,7 @@ Par ailleurs, la taxe pour frais de contrôle sur les activités de transports p
 (7) « IV. – 1. Pour chaque service de télévision, le montant de la taxe est calculé en appliquant à la fraction de chaque part de l’assiette les taux suivants :
 
 <!-- tableau id=p054-t373 pages=54 -->
-(8) «
+- **Titre** : (8) «
 
 | Fraction de l'assiette | Taux applicable |
 | --- | --- |
@@ -1726,7 +1720,7 @@ Par ailleurs, la taxe pour frais de contrôle sur les activités de transports p
 (9) « 2. Pour chaque service de radiodiffusion, le montant de la taxe est calculé en appliquant à la fraction de chaque part de l’assiette les taux suivants :
 
 <!-- tableau id=p054-t544 pages=54 -->
-(10) «
+- **Titre** : (10) «
 
 | Fraction de l'assiette | Taux applicable |
 | --- | --- |
@@ -2674,10 +2668,8 @@ Enfin, cette nouvelle déduction s’accompagne d’un mécanisme visant à pré
 
 (31) « Ce remboursement est calculé en appliquant au volume de gazole utilisé comme carburant dans des véhicules affectés au transport ferroviaire, acquis dans chaque région et dans la collectivité de Corse, la différence entre le tarif applicable en application des articles 265, 265 A bis et 265 A ter et les montants en euros par hectolitre suivants :
 
-###### (32)
-
 <!-- tableau id=p079-t346 pages=79 -->
-(32)
+- **Titre** : (32)
 
 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -3012,7 +3004,7 @@ Le IV du présent dispositif précise les modalités de minoration des variables
 (1) Le tableau du dernier alinéa du I de l’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est remplacé par le tableau suivant :
 
 <!-- tableau id=p090-t215 pages=90 -->
-(2) «
+- **Titre** : (2) «
 
 | Région | Gazole | Supercarburant sans plomb |
 | --- | --- | --- |
@@ -3746,10 +3738,8 @@ L. 5132-15-1, L. 5134-20, L. 5134-65, L. 5134-112 code du travail, cofinancés p
 
 (259) « À compter du 1er janvier 2019, les pourcentages de la part du produit de la taxe intérieure de consommation sur les produits énergétiques attribués aux départements au titre des transferts de compétences prévus par la loi n° 2003-1200 du 18 décembre 2003 portant décentralisation en matière de revenu minimum d'insertion et créant un revenu minimum d'activité sont fixés comme suit :
 
-###### (260) «
-
 <!-- tableau id=p105-t522 pages=105-108 -->
-(260) «
+- **Titre** : (260) «
 
 | Département | Pourcentage |
 | --- | --- |
@@ -3881,10 +3871,8 @@ L. 5132-15-1, L. 5134-20, L. 5134-65, L. 5134-112 code du travail, cofinancés p
 
 (268) « À compter du 1er janvier 2019, les pourcentages de la part du produit de la taxe intérieure de consommation sur les produits énergétiques attribués aux départements et à Saint-Pierre-et-Miquelon au titre du transfert de compétence résultant de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion et de l'ordonnance n° 2010-686 du 24 juin 2010 portant extension et adaptation dans les départements d'outre-mer, à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active et réformant les politiques d'insertion sont fixés comme suit :
 
-###### (269) «
-
 <!-- tableau id=p109-t216 pages=109-112 -->
-(269) «
+- **Titre** : (269) «
 
 | Département | Pourcentage |
 | --- | --- |
@@ -4045,10 +4033,8 @@ Le montant du droit à compensation pour l’État devra faire l’objet d’aju
 
 (1) Pour 2019, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 40 470 360 000 € qui se répartissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p114-t218 pages=114 -->
-(2)
+- **Titre** : (2)
 
 | Intitulé du prélèvement | Montant (en euros) |
 | --- | --- |
@@ -4151,7 +4137,7 @@ Article 43 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 Ag
 (13) 9° Après la quinzième ligne, il est inséré deux lignes ainsi rédigées :
 
 <!-- tableau id=p116-t508 pages=116 -->
-(14) «
+- **Titre** : (14) «
 
 |  |  |  |
 | --- | --- | --- |
@@ -4182,7 +4168,7 @@ Article 43 de la loi n° 2012-1509 du 29 décembre 2012 de finances pour 2013 Ag
 (24) 19° Après la trente-neuvième ligne, il est inséré une ligne ainsi rédigée :
 
 <!-- tableau id=p116-t756 pages=116 -->
-(25) «
+- **Titre** : (25) «
 
 |  |
 | --- |
@@ -4259,7 +4245,7 @@ Contribution à la vie étudiante (CVEC) 95 000
 (56) « Ce montant ne peut être supérieur ou inférieur de plus de 4 % par rapport au montant déterminé par l’application de la part inscrite à la colonne B du tableau ci-après au plafond prévu au I. La somme des plafonds fixés par l’arrêté précédemment mentionné est égale au plafond mentionné au I.
 
 <!-- tableau id=p117-t648 pages=117 -->
-(57) «
+- **Titre** : (57) «
 
 | A – PERSONNE affectataire | B – Part du plafond global |
 | --- | --- |
@@ -4382,7 +4368,7 @@ Ces dépenses prévisionnelles seront, au total, couvertes par un montant de TIC
 (1) Le tableau du deuxième alinéa du a du III de l’article 1011 bis du code général des impôts est remplacé par le tableau suivant :
 
 <!-- tableau id=p123-t218 pages=123-124 -->
-(2) «
+- **Titre** : (2) «
 
 | TAUX D’ÉMISSION DE DIOXYDE DE CARBONE (en grammes par kilomètre) | TARIF DE LA TAXE (en euros) |
 | --- | --- |
@@ -4625,10 +4611,9 @@ L’estimation de la contribution française prend également en compte, pour un
 
 (1) I. - Pour 2019, les ressources affectées au budget, évaluées dans l’état A annexé à la présente loi, les plafonds des charges et l’équilibre général qui en résulte sont fixés aux montants suivants :
 
-###### (2)
-
-<!-- tableau id=p130-t284 pages=130 unite="(En millions d’euros *)" -->
-(2)
+<!-- tableau id=p130-t284 pages=130 -->
+- **Titre** : (2)
+- **Unité** : (En millions d’euros *)
 
 |  | RESSOURCES | CHARGES | SOLDES |
 | --- | --- | --- | --- |
@@ -4671,10 +4656,8 @@ L’estimation de la contribution française prend également en compte, pour un
 
 ###### (5)
 
-###### (En milliards d’euros)
-
 <!-- tableau id=p131-t196 pages=131 -->
-(En milliards d’euros)
+- **Titre** : (En milliards d’euros)
 
 | Besoin de financement |  |
 | --- | --- |
@@ -4820,10 +4803,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 
 (1) Le plafond des autorisations d’emplois de l’État, pour 2019, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p138-t272 pages=138 -->
-(2)
+- **Titre** : (2)
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en ETPT |
 | --- | --- |
@@ -4879,7 +4860,7 @@ Toutefois, les plafonds annuels d’autorisation d’emplois augmentent de 4 326
 Il est rappelé que les effectifs du ministère des sports sont portés par le ministère des solidarités et de la santé.
 
 <!-- tableau id=p139-t401 pages=139 -->
-Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les plafonds des autorisations d’emplois font l’objet d’un vote unique.
+- **Titre** : Conformément aux dispositions de l’article 43 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, les plafonds des autorisations d’emplois font l’objet d’un vote unique.
 
 | Ministères | Schéma d'emplois (ETP) › LFI 2018 (format 2019) | Schéma d'emplois (ETP) › PLF 2019 |
 | --- | --- | --- |
@@ -4933,10 +4914,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 
 (1) Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2019, exprimé en équivalents temps plein travaillé, est fixé à 401 468 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p141-t206 pages=141-142 -->
-(2)
+- **Titre** : (2)
 
 | Mission / Programme | Plafond exprimé en ETPT |
 | --- | --- |
@@ -5081,10 +5060,8 @@ Cette évolution intègre :
 
 (1) I. - Pour 2019, le plafond des autorisations d’emplois des agents de droit local des établissements à autonomie financière mentionnés à l’article 66 de la loi de finances pour 1974 (n° 73-1150 du 27 décembre 1973), exprimé en équivalents temps plein, est fixé à 3 449. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p144-t215 pages=144 -->
-(2)
+- **Titre** : (2)
 
 | MISSION / PROGRAMME | PLAFOND exprimé en équivalents temps plein |
 | --- | --- |
@@ -5109,10 +5086,8 @@ Comme en 2018, ce plafond s’applique aux seuls agents de droit local recrutés
 
 (1) Pour 2019, le plafond des autorisations d’emplois de diverses autorités publiques dont les effectifs ne sont pas inclus dans un plafond d’autorisation des emplois rémunérés par l’État, exprimé en équivalents temps plein travaillé, est fixé à 2 553 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p145-t215 pages=145 -->
-(2)
+- **Titre** : (2)
 
 |  | PLAFOND exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -5151,10 +5126,8 @@ Aussi le présent article fixe-t-il, pour 2019, des plafonds couvrant l’ensemb
 
 (1) Les reports de 2018 sur 2019 susceptibles d’être effectués à partir des programmes mentionnés dans le tableau figurant ci-dessous ne pourront excéder le montant des crédits ouverts sur ces mêmes programmes par la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018.
 
-###### (2)
-
 <!-- tableau id=p146-t266 pages=146 -->
-(2)
+- **Titre** : (2)
 
 | INTITULÉ du programme 2018 | INTITULÉ de la mission de rattachement 2018 | INTITULÉ du programme 2019 | INTITULÉ de la mission de rattachement 2019 |
 | --- | --- | --- | --- |
@@ -6059,7 +6032,7 @@ Cette modification entrera en vigueur le 1er janvier 2021, date à laquelle le p
 (11) « IV. – Le tarif de la taxe et les pourcentages nationaux cibles d’incorporation d’énergie renouvelable dans les transports sont les suivants :
 
 <!-- tableau id=p171-t500 pages=171 -->
-(12) «
+- **Titre** : (12) «
 
 | Année | 2019 | A compter de 2020 |
 | --- | --- | --- |
@@ -6075,7 +6048,7 @@ Cette modification entrera en vigueur le 1er janvier 2021, date à laquelle le p
 (15) « B. – Pour chacune des catégories de matières premières suivantes, la part d’énergie issue de l’ensemble des matières premières de cette catégorie et excédant le seuil indiqué n’est pas prise en compte :
 
 <!-- tableau id=p171-t729 pages=171-172 -->
-(16) «
+- **Titre** : (16) «
 
 | Catégorie de matières premières | Seuil au-delà duquel la part de l’énergie issue de l’ensemble des matières premières de la catégorie n’est pas prise en compte |
 | --- | --- |
@@ -6090,7 +6063,7 @@ Cette modification entrera en vigueur le 1er janvier 2021, date à laquelle le p
 (17) « C. – Pour chacune des catégories de matières premières suivantes, la part d’énergie issue de l’ensemble des matières premières de cette catégorie est comptabilisée pour le double de sa valeur dans la limite, après application de ce compte double, du seuil indiqué. Elle est comptabilisée pour sa valeur réelle au-delà de ce seuil, le cas échéant dans la limite prévue au B.
 
 <!-- tableau id=p172-t285 pages=172 -->
-(18) «
+- **Titre** : (18) «
 
 | Catégorie de matières premières | Seuil au-delà duquel la part de l’énergie issue de l’ensemble des matières premières de la catégorie n’est pas comptée double |
 | --- | --- |
@@ -6452,7 +6425,7 @@ Les prestataires seront sélectionnés notamment en fonction de leur bonne impla
 <!-- entete-page: PLF 2019 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 183 -->
 
 <!-- tableau id=p183-t138 pages=183 -->
-(11) «
+- **Titre** : (11) «
 
 | Période | Du 1er mars 2019 au 31 octobre 2019 | Du 1er novembre 2019 au 29 février 2020 | Du 1er mars 2020 au 31 octobre 2020 | A compter du 1er novembre 2020 |
 | --- | --- | --- | --- | --- |
@@ -6862,7 +6835,7 @@ Enfin, la mesure proposée tend à modifier les modalités de répartition des c
 (12) « Le taux de la redevance, exprimé en euros par kilogramme, est fixé selon le tableau suivant :
 
 <!-- tableau id=p199-t512 pages=199 -->
-(13) «
+- **Titre** : (13) «
 
 | Substances : | Taux (en euros par kg) |
 | --- | --- |
@@ -7433,10 +7406,9 @@ Gérald DARMANIN
 
 #### ÉTAT A (Article 38 du projet de loi) Voies et moyens
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p220-t243 pages=220-223 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p220-t243 pages=220-223 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -7620,10 +7592,9 @@ BUDGET GÉNÉRAL
 <!-- p. 224 -->
 <!-- entete-page: 224 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2019 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p224-t178 pages=224 unite="(en euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p224-t178 pages=224 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -7654,10 +7625,9 @@ Récapitulation des recettes du budget général
 <!-- p. 225 -->
 <!-- entete-page: PLF 2019 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 225 -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p225-t178 pages=225 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p225-t178 pages=225 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette › Contrôle et exploitation aériens | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -7700,10 +7670,9 @@ BUDGETS ANNEXES
 <!-- p. 226 -->
 <!-- entete-page: 226 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2019 -->
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p226-t178 pages=226-229 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p226-t178 pages=226-229 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -7835,10 +7804,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 230 -->
 <!-- entete-page: 230 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2019 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p230-t178 pages=230-231 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p230-t178 pages=230-231 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -7891,10 +7859,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT B (Article 39 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p232-t247 pages=232-236 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p232-t247 pages=232-236 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8120,10 +8087,9 @@ BUDGET GÉNÉRAL
 
 #### ÉTAT C (Article 40 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p237-t247 pages=237 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p237-t247 pages=237 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8144,10 +8110,9 @@ BUDGETS ANNEXES
 
 #### ÉTAT D (Article 41 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p238-t263 pages=238-239 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p238-t263 pages=238-239 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8200,10 +8165,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 240 -->
 <!-- entete-page: 240 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2019 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p240-t178 pages=240 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p240-t178 pages=240 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8244,10 +8208,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT E (Article 42 du projet de loi) Répartition des autorisations de découvert
 
-### COMPTES DE COMMERCE
-
-<!-- tableau id=p241-t247 pages=241 unite="(en euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p241-t247 pages=241 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -8266,10 +8229,9 @@ COMPTES DE COMMERCE
 |  | Total | 19 860 809 800 |
 <!-- /tableau -->
 
-### COMPTES D’OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p241-t561 pages=241 unite="(en euros)" -->
-COMPTES D’OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p241-t561 pages=241 -->
+- **Titre** : COMPTES D’OPÉRATIONS MONÉTAIRES
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -8329,7 +8291,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 
 #### 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2019 à ceux votés pour 2018 (hors fonds de concours)
 
-<!-- tableau id=p245-t252 pages=245-248 unite="(en euros)" -->
+<!-- tableau id=p245-t252 pages=245-248 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -8500,10 +8464,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 249 -->
 <!-- entete-page: PLF 2019 INFORMATIONS ANNEXES Projet de loi de finances 249 -->
 
-#### 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2019 à ceux votés pour 2018 (hors fonds de concours)
-
-<!-- tableau id=p249-t212 pages=249 unite="(en euros)" -->
-\2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2019 à ceux votés pour 2018 (hors fonds de concours)
+<!-- tableau id=p249-t212 pages=249 -->
+- **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2019 à ceux votés pour 2018 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre 1. Dotations des pouvoirs publics › Mission / Programme | Titre 1. Dotations des pouvoirs publics › Autorisations d’engagement › LFI 2018 | Titre 1. Dotations des pouvoirs publics › Autorisations d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -8520,7 +8483,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 250 -->
 <!-- entete-page: 250 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
-<!-- tableau id=p250-t117 pages=250-251 unite="(en euros)" -->
+<!-- tableau id=p250-t117 pages=250-251 -->
+- **Unité** : (en euros)
+
 | Titre › Mission / Programme | 2. Dépenses de personnel › Autorisations › LFI 2018 | 2. Dépenses de personnel › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -8612,7 +8577,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 252 -->
 <!-- entete-page: 252 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
-<!-- tableau id=p252-t117 pages=252-255 unite="(en euros)" -->
+<!-- tableau id=p252-t117 pages=252-255 -->
+- **Unité** : (en euros)
+
 | Titre 3. › Mission / Programme | Dépenses de fonctionnement › Autorisations › LFI 2018 | Dépenses de fonctionnement › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -8761,7 +8728,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 256 -->
 <!-- entete-page: 256 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
-<!-- tableau id=p256-t117 pages=256 unite="(en euros)" -->
+<!-- tableau id=p256-t117 pages=256 -->
+- **Unité** : (en euros)
+
 | Titre 4. › Mission / Programme | Charges de la dette de l’État › Autorisations d’engagement › LFI 2018 | Charges de la dette de l’État › Autorisations d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions ministérielles |  |  |  |  |
@@ -8774,7 +8743,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 257 -->
 <!-- entete-page: PLF 2019 INFORMATIONS ANNEXES Projet de loi de finances 257 -->
 
-<!-- tableau id=p257-t129 pages=257 unite="(en euros)" -->
+<!-- tableau id=p257-t129 pages=257 -->
+- **Unité** : (en euros)
+
 | Titre 5. › Mission / Programme | Dépenses d’investissement › Autorisations › LFI 2018 | Dépenses d’investissement › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
@@ -8827,7 +8798,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 258 -->
 <!-- entete-page: 258 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
-<!-- tableau id=p258-t129 pages=258 unite="(en euros)" -->
+<!-- tableau id=p258-t129 pages=258 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2018 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Paysages, eau et biodiversité | 3 039 841 | 3 363 387 | 3 101 373 | 3 435 577 |
@@ -8866,7 +8839,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 259 -->
 <!-- entete-page: PLF 2019 INFORMATIONS ANNEXES Projet de loi de finances 259 -->
 
-<!-- tableau id=p259-t117 pages=259-261 unite="(en euros)" -->
+<!-- tableau id=p259-t117 pages=259-261 -->
+- **Unité** : (en euros)
+
 | Titre › Mission / Programme | 6. Dépenses d’intervention › Autorisations › LFI 2018 | 6. Dépenses d’intervention › d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
@@ -9011,7 +8986,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 262 -->
 <!-- entete-page: 262 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
-<!-- tableau id=p262-t117 pages=262 unite="(en euros)" -->
+<!-- tableau id=p262-t117 pages=262 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2018 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
@@ -9059,7 +9036,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 263 -->
 <!-- entete-page: PLF 2019 INFORMATIONS ANNEXES Projet de loi de finances 263 -->
 
-<!-- tableau id=p263-t129 pages=263 unite="(en euros)" -->
+<!-- tableau id=p263-t129 pages=263 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2018 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Investissements d'avenir |  | 0 | 0 | 50 000 000 | 105 000 000 |
@@ -9081,10 +9060,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- p. 264 -->
 <!-- entete-page: 264 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
-#### 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2019 à ceux votés pour 2018 (budget général ; hors fonds de concours)
-
-<!-- tableau id=p264-t212 pages=264 unite="(en euros)" -->
-\3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2019 à ceux votés pour 2018 (budget général ; hors fonds de concours)
+<!-- tableau id=p264-t212 pages=264 -->
+- **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2019 à ceux votés pour 2018 (budget général ; hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre / Catégorie | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -9121,7 +9099,9 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 
 #### 4. Tableau d’évolution des plafonds d’emplois
 
-<!-- tableau id=p265-t215 pages=265-266 unite="(en ETPT)" -->
+<!-- tableau id=p265-t215 pages=265-266 -->
+- **Unité** : (en ETPT)
+
 | Ministère ou budget annexe / Programme | Emplois 2018 | Emplois 2019 |
 | --- | --- | --- |
 | Budget général | 1 948 952 | 1 953 310 |
@@ -9206,16 +9186,16 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 
 #### 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2019 à celles de 2018
 
-<!-- tableau id=p267-t228 pages=267 unite="(en euros)" -->
+<!-- tableau id=p267-t228 pages=267 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations | d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
 |  | LFI 2018 | PLF 2019 | LFI 2018 PLF 2019 |
 <!-- /tableau -->
 
-###### Missions interministérielles
-
 <!-- tableau id=p267-t303 pages=267 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -9255,7 +9235,9 @@ Missions interministérielles
 <!-- p. 268 -->
 <!-- entete-page: 268 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
-<!-- tableau id=p268-t117 pages=268-269 unite="(en euros)" -->
+<!-- tableau id=p268-t117 pages=268-269 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2018 | d’engagement › PLF 2019 | Crédits de LFI 2018 | paiement › PLF 2019 |
 | --- | --- | --- | --- | --- |
 | Agriculture, alimentation, forêt et affaires rurales | 5 174 000 | 4 796 000 | 5 174 000 | 4 796 000 |
@@ -9325,10 +9307,9 @@ Missions interministérielles
 <!-- p. 270 -->
 <!-- entete-page: 270 Projet de loi de finances INFORMATIONS ANNEXES PLF 2019 -->
 
-#### 6. Présentation, regroupée par ministère, des crédits proposés pour 2019 par programme du budget général
-
-<!-- tableau id=p270-t212 pages=270-273 unite="(en euros)" -->
-\6. Présentation, regroupée par ministère, des crédits proposés pour 2019 par programme du budget général
+<!-- tableau id=p270-t212 pages=270-273 -->
+- **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2019 par programme du budget général
+- **Unité** : (en euros)
 
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9483,10 +9464,9 @@ Missions interministérielles
 
 #### Tableaux de synthèse des comptes spéciaux
 
-##### Solde des comptes spéciaux
-
-<!-- tableau id=p274-t260 pages=274 unite="(en euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p274-t260 pages=274 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -9505,10 +9485,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-##### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p274-t548 pages=274 unite="(en euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p274-t548 pages=274 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2018 | PLF 2019 |
 | --- | --- | --- |

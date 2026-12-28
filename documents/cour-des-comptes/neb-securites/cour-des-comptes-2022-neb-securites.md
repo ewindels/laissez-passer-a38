@@ -230,10 +230,8 @@ Source : Cour des comptes
 
 La mission Sécurités a vu ses crédits s’accroître de 6,7 % en autorisation d’engagement et de 4,08 % en crédits de paiement. Contrairement à l’an passé, où la hausse était portée pour moitié par une croissance des dépenses de titre 2 (+253 M€ HCAS), cette augmentation est due à titre principal aux crédits hors titre 2 (+22 % en CP, contre +11 % en 2021), tandis que les crédits de titre 2 devaient connaître une hausse modérée (+1,39 %). Cette forte hausse ne s’explique pas par des mesures de périmètre, très modestes lors de la budgétisation (à noter que la mesure de périmètre abusive évoquée en partie 1.1.2 n’était pas prévue en LFI). Elle s’explique surtout par le ralentissement de la hausse des recrutements de la police et de la gendarmerie nationales, combinée à une politique volontariste en matière d’équipements et d’immobilier.
 
-###### Tableau n° 1 : crédits ouverts par programme en loi de finances initiale pour 2022 (en Md€)
-
 <!-- tableau id=p013-t555 pages=13-14 -->
-Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale pour 2022 (en Md€)
+- **Titre** : Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale pour 2022 (en Md€)
 
 | En Md€ | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | Évolution 2021 – 2022 › AE | Évolution 2021 – 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -258,10 +256,8 @@ Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale pour
 
 Source : LFI pour 2022
 
-###### Tableau n° 2 : mesures nouvelles en loi de finances initiale pour 2022 (en CP, en M€)
-
 <!-- tableau id=p014-t250 pages=14 -->
-Tableau n° 2 :  mesures nouvelles en loi de finances initiale pour 2022 (en CP, en M€)
+- **Titre** : Tableau n° 2 :  mesures nouvelles en loi de finances initiale pour 2022 (en CP, en M€)
 
 | En M€ et en CP | LFI 2021 | Mesures de transfert8 | Évolution tendancielle | Mesures nouvelles9 | LFI 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -279,9 +275,9 @@ Tableau n° 2 :  mesures nouvelles en loi de finances initiale pour 2022 (en CP,
 | dont P152 | 1273,7 | -0,2 | -31,9 | 258,3 | 1 499,8 |
 | dont P176 | 998,48 | -5,72 | 0 | 315,93 | 1 308,7 |
 | Total mission | 20 718,91 | -5,62 | 106,36 | 744,13 | 21 563,77 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 #### B - Des mesures de périmètre limitées en 2022, à l’exception d’une pérennisation abusive de dépenses du plan de relance par la police nationale
 
@@ -322,10 +318,8 @@ Comme pour l’exercice 2021, le taux de mise en réserve est de 0,5 % pour les 
 <!-- p. 17 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
-###### Tableau n° 3 : évolution 2021 de la réserve de précaution de la mission Sécurités (T2 dont CAS Pensions et HT2) (en M€ de CP)
-
 <!-- tableau id=p017-t151 pages=17 -->
-Tableau n° 3 :  évolution 2021 de la réserve de précaution de la mission Sécurités (T2 dont CAS Pensions et HT2) (en M€ de CP)
+- **Titre** : Tableau n° 3 :  évolution 2021 de la réserve de précaution de la mission Sécurités (T2 dont CAS Pensions et HT2) (en M€ de CP)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -339,9 +333,9 @@ Tableau n° 3 :  évolution 2021 de la réserve de précaution de la mission Sé
 | % de restitution | 100% | 100% | 100% | 13% | 100% | 100% | - | 0% | 100% | 72% |
 | › Réserve ministérielle en début de gestion | 19,5 | 9,6 | 25,80 | 13,09 | - | - | - | - | 45,30 | 22,69 |
 | % de restitution en cours de gestion | 100% | 100% | 100% | 33% | - | - | - | - | 100% | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après responsables de programme et CBCM ministère de l’intérieur * Aucun surgel n’a été appliqué à la mission Sécurités en 2022.
+- **Source** : Cour des comptes d’après responsables de programme et CBCM ministère de l’intérieur * Aucun surgel n’a été appliqué à la mission Sécurités en 2022.
+<!-- /tableau -->
 
 Le taux de restitution est élevé en 2022 (100 % pour le titre 2 et 74 % pour le HT2) en comparaison à 2021 (30 % sur le T2 et 79 % en HT2). Ceci ne s’explique pas par des sous-budgétisations comme cela a pu s’observer par le passé sur les programmes 176 et 152 (dépenses de personnels mal évaluées en 2019) ou 161 (subvention à la BSPP sous-estimée en 2021). La réserve ministérielle comme la réserve de précaution ont été mobilisées à titre principal pour pallier des événements imprévus. Pour la police nationale, la gendarmerie nationale et la sécurité civile, le dégel de la réserve de précaution en titre 2 a permis de prendre en charge une partie des coûts liées aux mesures interministérielles de revalorisation (hausse du SMIC, hausse du point d’indice notamment)10. La gendarmerie nationale a bénéficié d’un dégel intégral de la réserve hors titre 2 pour prendre en compte les surcoûts liés à l’inflation, évalués à près de 40 M€ en fin d’année. Pour le programme 161 – Sécurité civile, le dégel a financé sous plafond certains surcoûts de la saison feux (7 M€ pour le MCO aéronautique, 4,5 M€ de produits retardant et 1 M€ de carburant).
 
@@ -371,10 +365,8 @@ Les virements et les transferts sont en hausse pour la seconde année consécuti
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
-###### Tableau n° 4 : mouvements 2022 des crédits de la mission
-
 <!-- tableau id=p019-t138 pages=19 -->
-Tableau n° 4 :  mouvements 2022 des crédits de la mission
+- **Titre** : Tableau n° 4 :  mouvements 2022 des crédits de la mission
 
 |  | Programme 152 |  |  |  |  |  | Programme |  | Total des |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,9 +392,9 @@ Tableau n° 4 :  mouvements 2022 des crédits de la mission
 |  | -133,37 |  | -40,19 | -40,19 | -20,11 | -20,11 | -0,21 | -0,21 | -193,89 | -193,89 |
 | crédits |  | 133,37 |  |  |  |  |  |  |  |  |
 | Taux de consommation | 95,8% | 99,7% | 98,5% | 99,7% | 88,0% | 96,6% | 95,0% | 98,6% | 97,0% | 99,6% |
-<!-- /tableau -->
 
-Source : CHORUS et responsables de programme / (*) (a)+(b)+(c)+(d)+(e) (hors reports vers 2023)
+- **Source** : CHORUS et responsables de programme / (*) (a)+(b)+(c)+(d)+(e) (hors reports vers 2023)
+<!-- /tableau -->
 
 Comme en 2021, le taux de consommation des crédits disponibles est très élevé : 97 % des AE (96,9 % en 2021) et de 99,6 % des CP (99,1 % en 2021).
 
@@ -411,10 +403,8 @@ Les mouvements de crédits en lois de finances rectificatives ont été d’une 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 5 : ouvertures et annulations de crédits de la mission Sécurités (exclusivement du hors titre 2)
-
 <!-- tableau id=p020-t152 pages=20 -->
-Tableau n° 5 :  ouvertures et annulations de crédits de la mission Sécurités (exclusivement du hors titre 2)
+- **Titre** : Tableau n° 5 :  ouvertures et annulations de crédits de la mission Sécurités (exclusivement du hors titre 2)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -425,9 +415,9 @@ Tableau n° 5 :  ouvertures et annulations de crédits de la mission Sécurités
 | Ouverture en LFR 2 | / | 21,37 | / | / | 18,12 | 26,25 | / | / | 18,12 | 47,62 |
 | Annulations en LFR 2 | 2,67 | / | 56,27 | 34,52 | / | / | 2,02 | 1,99 | 60,97 | 36,51 |
 | Solde décret d’avance + LFR 1 + LFR 2 | -2,67 | 21,37 | -56,27 | -34,52 | 23,12 | 31,26 | -2,02 | -1,99 | -37,86 | 16,11 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après décret d’avance, LFR n°1 et n°2
+- **Source** : Cour des comptes d’après décret d’avance, LFR n°1 et n°2
+<!-- /tableau -->
 
 Les trois programmes portant du titre 2 ont procédé à des opérations de fongibilité asymétrique dont le montant est croissant cette année. Elles se sont montées à 0,32 M€ pour le programme 161 – Sécurité civile, à 24,7 M€ pour la gendarmerie nationale et à 84,5 M€ pour la police nationale. Sur ce programme 176 – Police nationale, la fongibilité a permis de payer le solde des pénalités dû au FIPHFP, à hauteur de 61,9 M€, ainsi que diverses dépenses d’équipement.
 
@@ -435,17 +425,15 @@ Les trois programmes portant du titre 2 ont procédé à des opérations de fong
 
 La croissance des dépenses de la mission Sécurités a été soutenue : les autorisations d’engagement ont augmenté de 6,5 % (en périmètre 2021) et les crédits de paiement de 5 % (idem). Cette hausse s’explique à la fois par la croissance des crédits ouverts en LFI, par les mesures interministérielles de revalorisation indiciaire en cours d’année 2022 et par la réintégration dans les quatre programmes de 160 M€ de dépenses portées par le programme 363 – Compétitivité. La hausse s’est donc accélérée en 2022 par rapport à 2020 et 2021.
 
-###### Tableau n° 6 : croissance des dépenses exécutées par la mission Sécurités à périmètre constant
-
 <!-- tableau id=p020-t601 pages=20 -->
-Tableau n° 6 :  croissance des dépenses exécutées par la mission Sécurités à périmètre constant
+- **Titre** : Tableau n° 6 :  croissance des dépenses exécutées par la mission Sécurités à périmètre constant
 
 |  | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | Cumul sur 4 ans › AE | Cumul sur 4 ans › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Variation annuelle | \+5 % | \+5 % | \+0,7 % | \+2,7 % | \+2,4 % | \+1,8 % | \+6,5 % | \+5 % | \+15,3 % | \+15,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
@@ -564,10 +552,8 @@ Le schéma d’emplois de la mission était fixé à +946 ETP en loi de finances
 
 ###### Tableau n° 7 : structure de la variation des dépenses de personnel (hors CAS-Pensions)
 
-###### en 2022
-
 <!-- tableau id=p023-t260 pages=23 -->
-en 2022
+- **Titre** : en 2022
 
 | En M€ | P152 | P176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
@@ -583,9 +569,9 @@ en 2022
 | Rebasage de dépenses atypiques | 53,55 | 49,8 | 6,04 | 163,07 |
 | \+/- Mesures diverses | 18,64 | 25,63 | -0,55 | 79,81 |
 | Montant total exécuté 2021 | 4 442,59 | 6 977,68 | 132,52 | 11 552,79 |
-<!-- /tableau -->
 
-Source : responsables de programmes
+- **Source** : responsables de programmes
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -626,10 +612,8 @@ Plafond d’emplois de la mission  (LFI+ LFR + mouvements en gestion) Emplois de
 
 Source : Cour des comptes et responsables de programme
 
-###### Tableau n° 8 : évolution du plafond d’emplois
-
 <!-- tableau id=p024-t439 pages=24 -->
-Tableau n° 8 :  évolution du plafond d’emplois
+- **Titre** : Tableau n° 8 :  évolution du plafond d’emplois
 
 | En ETPT | + | 2017 | 2018 | 2019 | 2019 format 2020* | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -643,9 +627,9 @@ Tableau n° 8 :  évolution du plafond d’emplois
 |  | Mission | 249 451 | 249 258 | 250 436 | 246 166 | 247 629 | 249 839 | 250 097 |
 | Écart entre le plafond et l’exécution |  | - 2 270 | - 4 701 | - 4 071 |  | -2 676 | -2 671 | -3 400 |
 |  |  |  |  |  | -4 071 |  |  |  |
-<!-- /tableau -->
 
-Source : RAP 2017 à 2022 *Retraité des transferts d’effectifs en LFI 2022
+- **Source** : RAP 2017 à 2022 *Retraité des transferts d’effectifs en LFI 2022
+<!-- /tableau -->
 
 Depuis 2020, les responsables de programme ont mené des efforts pour combler l’écart entre le plafond d’emplois fixé en LFI avec l’exécution, pour revenir à un écart d’environ 1 %.
 
@@ -658,18 +642,16 @@ L’année a été principalement marquée par les mesures interministérielles 
 
 Malgré ce mouvement a priori défavorable, l’exécution des crédits de titre 2 a été marquée, pour la troisième année consécutive, par une sous-consommation globale de 114 M€ (en légère baisse par rapport aux 139,78 M€ CAS-Pensions compris sous-consommés en 2021). Cela représente 0,6 % des crédits de personnels ouverts en loi de finances initiale. La principale sous-consommation en proportion concerne le programme 176 – Police nationale, même si les trois programmes sont concernés.
 
-###### Tableau n° 9 : Exécution des dépenses de titre 2 en 2022 (en CP, en M€)
-
 <!-- tableau id=p025-t356 pages=25 -->
-Tableau n° 9 :  Exécution des dépenses de titre 2 en 2022 (en CP, en M€)
+- **Titre** : Tableau n° 9 :  Exécution des dépenses de titre 2 en 2022 (en CP, en M€)
 
 |  | P 161 › Crédits › disponibles | P 161 › Crédits › consommés | P 152 › Crédits › disponibles | P 152 › Crédits › consommés | P 176 › Crédits › disponibles | P 176 › Crédits › consommés | Mission › Crédits › disponibles | Mission › Crédits › consommés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2021 | 189,4 | 184,4 | 7 836,3 | 7 819,9 | 10 155 | 9 932,5 | 18 180,7 | 17 936,7 |
 | 2022 | 191,6 | 190,3 | 8 045,9 | 8 019 | 10 371,9 | 10 285,4 | 18 609,4 | 18 494,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données CHORUS
+- **Source** : Cour des comptes, d’après les données CHORUS
+<!-- /tableau -->
 
 Comme l’année dernière, cette sous-exécution résulte des difficultés de recrutement de ces trois programmes (cf. partie 2.1).
 
@@ -680,10 +662,8 @@ Cette sous-exécution permet aux programmes de combler les tensions sur le hors-
 
 ###### 3 - Des mises à disposition gratuites de personnel qui perdurent
 
-###### Tableau n° 10 : effectifs de la mission mis à disposition
-
 <!-- tableau id=p026-t172 pages=26 -->
-Tableau n° 10 : effectifs de la mission mis à disposition
+- **Titre** : Tableau n° 10 : effectifs de la mission mis à disposition
 
 |  | P161 › Payantes | P161 › Gratuites | P152 › Payantes | P152 › Gratuites | P176 › Payantes | P176 › Gratuites | Mission › Payantes | Mission › Gratuites |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,9 +671,9 @@ Tableau n° 10 : effectifs de la mission mis à disposition
 | 2020 | 0 | 3 | 4 882 | 50 | 99 | 126 | 4 981 | 179 |
 | 2021 | 0 | 4 | 4 90012 | 46 | 160 | 116 | 5 060 | 166 |
 | 2022 | 0 | 3 | 4 862 | 43 | 122 | 152 | 4 984 | 195 |
-<!-- /tableau -->
 
-Source : responsables de programmes
+- **Source** : responsables de programmes
+<!-- /tableau -->
 
 Dans la gendarmerie, le nombre de mises à disposition gratuites a diminué de 3 ETP et 99 % des mises à disposition sont payantes. Les mises à disposition à titre gratuit qui ne respectent pas les conditions fixées par l’article L. 512-11 du code général de la fonction publique13 ont vocation à s’éteindre progressivement, car le IV- de l’article 33 de la loi n° 2016-483 du 20 avril 2016 relative à la déontologie et aux droits et obligations des fonctionnaires interdit la conclusion ou le renouvellement de ces conventions, à partir du 20 avril 2016.
 
@@ -741,10 +721,8 @@ Le programme 363 a également décaissé 9,6 M€ de CP pour l’ensemble de la 
 
 En exécution, les crédits de paiement consommés s’élèvent à 2 736,38 M€, soit 414,19 M€ de plus que le montant des crédits initiaux.
 
-###### Tableau n° 11 : exécution des crédits de fonctionnement de la mission Sécurités
-
 <!-- tableau id=p028-t485 pages=28 -->
-Tableau n° 11 : exécution des crédits de fonctionnement de la mission Sécurités
+- **Titre** : Tableau n° 11 : exécution des crédits de fonctionnement de la mission Sécurités
 
 | En CP et en M€ | P 15218 | P176 | P 161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -753,9 +731,9 @@ Tableau n° 11 : exécution des crédits de fonctionnement de la mission Sécuri
 | Exécution 2022 | 1 380,52 | 1 120,77 | 194,65 | 40,45 | 2 736,38 |
 | Taux d’exécution | 114,2% | 121,5% | 126% | 108% | 118% |
 | Variation de l’exécution 2021/2022 | 13,8% | 25,6% | 12,9% | 27,7% | 19% |
-<!-- /tableau -->
 
-Source : CHORUS et documents annexés à la LFI 2022
+- **Source** : CHORUS et documents annexés à la LFI 2022
+<!-- /tableau -->
 
 En revanche, les dépenses de maintien en condition opérationnelle des hélicoptères sont en baisse de 15 %. Cette baisse est essentiellement due au marché conclu par la DMAé et qui n’apporte pas satisfaction.
 
@@ -768,10 +746,8 @@ Enfin, un tragique accident d’hélicoptère survenu le 12 septembre 2021 à Vi
 
 L’intensité de l’engagement des moyens, essentiellement aériens, de sécurité civile et la vigilance que soulèvent certains points, notamment en termes de maintien en condition opérationnelle, sont détaillés dans le point d’attention 2.3.
 
-###### Tableau n° 12 : évolution de certaines dépenses de fonctionnement
-
 <!-- tableau id=p029-t260 pages=29 -->
-Tableau n° 12 :  évolution de certaines dépenses de fonctionnement
+- **Titre** : Tableau n° 12 :  évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2021 | Montant 2022 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
@@ -794,9 +770,9 @@ Tableau n° 12 :  évolution de certaines dépenses de fonctionnement
 | ››› | Retardant | 4,2 | 8,6 | 104,8% | ↗ |
 | ››› | MCO Hélicoptères | 33,6 | 28,7 | -14,6% | ↘ |
 | ››› | Carburant aéronefs | 9,3 | 17 | 82,8% | ↗ |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Concernant le programme 207 – Sécurité et éducation routières, les crédits exécutés (40,45 M€) sont en forte hausse par rapport à 2021 (+ 27,7 %). Avec la reprise des campagnes de sensibilisation dans les médias, les dépenses de communication repartent logiquement à la hausse (+ 30 % par rapport à 2021) ainsi que les dépenses liées à l’organisation des examens (+ 11,2 %), notamment le fonctionnement des cellules d’éducation routière (+ 15,2 %).
 
@@ -817,10 +793,8 @@ Les crédits d’investissement ouverts en loi de finances initiale pour 2022 re
 
 Par ailleurs, le programme 363 a décaissé près de 120 M€ de CP en 2022 pour l’ensemble de la mission, dont 100 M€ pour les hélicoptères de la gendarmerie, 5,6 M€ pour ceux de la sécurité civile et 13 M€ d’opérations de maintenance lourde ou de construction.
 
-###### Tableau n° 13 : exécution des crédits d’investissement
-
 <!-- tableau id=p030-t428 pages=30 -->
-Tableau n° 13 :  exécution des crédits d’investissement
+- **Titre** : Tableau n° 13 :  exécution des crédits d’investissement
 
 | En M€ | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exécution 2022 › AE | Exécution 2022 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -829,9 +803,9 @@ Tableau n° 13 :  exécution des crédits d’investissement
 | P 161 | 38,32 | 94,61 | 37,94 | 35,16 | 35,00 | 94,69 | 269,30% |
 | P 207 | 2,13 | 1,67 | 3,84 | 3,84 | 0,69 | 0,92 | 24% |
 | Mission | 427,7 | 466,41 | 940,73 | 734,52 | 931,08 | 679,09 | 92,45% |
-<!-- /tableau -->
 
-Source : CHORUS, documents annexés à la LFI 2022
+- **Source** : CHORUS, documents annexés à la LFI 2022
+<!-- /tableau -->
 
 Le taux d’engagement des crédits d’investissement de la police nationale reste stable en 202221, très légèrement inférieur à la programmation, de même que les crédits de paiement. En montant, les autorisations d’engagement progressent de 186 % et les crédits exécutés de 86 %.
 
@@ -848,19 +822,17 @@ La réintégration de l’ensemble des crédits sur le programme 176 permet ains
 
 L’acquisition de véhicules représente le deuxième poste d’investissement avec 40 % des dépenses. Si la proportion diminue par rapport à 2021 (ce poste représentait 51 % des crédits d’investissement), en montant, montant, l’augmentation est de près de 40 %, ce qui traduit, cette année encore, la volonté de poursuivre le renouvellement de la flotte automobile. Ainsi, la taille du parc opérationnel est passée de 30 950 véhicules en 2021 à 32 5613 véhicules en 2022. Le programme 362- Écologie a permis de poursuivre le verdissement du parc, pour acquérir des véhicules hybrides et électriques.
 
-###### Tableau n° 14 : principaux investissements de la police nationale (en CP)
-
 <!-- tableau id=p031-t474 pages=31 -->
-Tableau n° 14 :  principaux investissements de la police nationale (en CP)
+- **Titre** : Tableau n° 14 :  principaux investissements de la police nationale (en CP)
 
 | Nature (en M€) | Exécution 2021 | Exécution 2022 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
 | Immobilier | 55,6 | 163,9 | 49% |
 | Véhicules | 95,4 | 133,1 | 40% |
 | Systèmes d’information | 31,4 | 34 | 10% |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Le taux d’engagement des crédits d’investissement de la gendarmerie nationale progresse en 202222, très légèrement supérieur à la programmation, alors que les crédits de paiement sont inférieurs à la programmation. En montant, les autorisations d’engagement progressent de 72 % et les crédits exécutés de 34 %.
 
@@ -877,19 +849,17 @@ Plusieurs opérations ont toutefois fait l’objet de reports d’investissement
 
 Par ailleurs, sur les 200 M€ ouverts en 2021 sur le programme 363 pour l’acquisition de dix hélicoptères H160, 99 M€ ont été payés en 2022 (toujours sur le programme 363), le financement s’étalant jusqu’en 2027.
 
-###### Tableau n° 15 : principaux investissements de la gendarmerie nationale (en CP)
-
 <!-- tableau id=p032-t540 pages=32 -->
-Tableau n° 15 :  principaux investissements de la gendarmerie nationale (en CP)
+- **Titre** : Tableau n° 15 :  principaux investissements de la gendarmerie nationale (en CP)
 
 | Nature (en M€) | Exécution 2021 | Exécution 2022 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
 | Véhicules | 89,7 | 122,9 | 49 % |
 | Immobilier | 86,7 | 95,3 | 38 % |
 | Moyens blindés | 1,1 | 22,3 | 9 % |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Les montants exécutés sur le programme 161– Sécurité civile sont légèrement inférieurs à la programmation initiale pour les autorisations d’engagement (92 %) alors que le taux d’exécution des crédits de paiement est nettement supérieur (269 %)24, ce qui s’explique logiquement par les premiers paiements des autorisations d’engagement exécutées en 2021. En montant, les crédits exécutés progressent ainsi de 59,53 M€.
 
@@ -908,10 +878,8 @@ Le marché de modification des deux Dash acquis en 2001 (acquisition d’une cap
 
 Par ailleurs, les difficultés rencontrées avec le marché de MCO des hélicoptères ont eu des incidences sur le calendrier de rénovation de l’avionique (cf. point 2.3).
 
-###### Tableau n° 16 : principaux investissements de la sécurité civile (en CP)
-
 <!-- tableau id=p033-t491 pages=33 -->
-Tableau n° 16 :  principaux investissements de la sécurité civile (en CP)
+- **Titre** : Tableau n° 16 :  principaux investissements de la sécurité civile (en CP)
 
 | Nature (en M€) | Exécution 2021 | Exécution 2022 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
@@ -920,9 +888,9 @@ Tableau n° 16 :  principaux investissements de la sécurité civile (en CP)
 | Véhicules et équipements spécialisés (incendie, déminage, UIISC) | 6,6 | 7,8 | 8 % |
 | › Immobilier | 6,4 | 5,5 | 6 % |
 | › Projet SAIP | 2,1 | 1,9 | 2 % |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 Les crédits d’investissement du programme 207 – Sécurité et éducation routières ont été engagés et exécutés à hauteur, respectivement, de 0,69 M€, soit 18 % des autorisations d’engagement ouvertes en loi de finances initiale, et de 0,92 M€ pour les crédits de paiement, soit 24 % de ceux votés27. Le faible taux d’engagement s’explique par la nature des opérations d’investissement qui concernent essentiellement des constructions de nouveaux centres d’examen (Carentan, Les Abymes, Tulle notamment), leur mise en sécurité ou leur rénovation (Gennevilliers, Jarry, etc.). Réalisés sur plusieurs exercices budgétaires, les opérations de construction peuvent être sujets à des glissements calendaires. Ainsi, trois importantes opérations font l’objet d’un report sur 2023 :
 
@@ -939,10 +907,8 @@ Les crédits d’investissement du programme 207 – Sécurité et éducation ro
 
 En loi de finances initiale, les crédits d’intervention ouverts au profit de la mission étaient de 173,21 M€, en très légère hausse de 1,84 %. En exécution, ces dépenses représentent un peu plus de 6 % des crédits hors T2 de la mission28, soit 227,44 M€. Ils restent majoritairement assurés par le programme 161- Sécurité civile (à hauteur de 167,3 M€ en CP).
 
-###### Tableau n° 17 : exécution des crédits d’intervention de la mission
-
 <!-- tableau id=p034-t504 pages=34 -->
-Tableau n° 17 :  exécution des crédits d’intervention de la mission
+- **Titre** : Tableau n° 17 :  exécution des crédits d’intervention de la mission
 
 | En CP en M€ | Exécution 2021 | LFI pour 2022 | Exécution 2022 |
 | --- | --- | --- | --- |
@@ -951,9 +917,9 @@ Tableau n° 17 :  exécution des crédits d’intervention de la mission
 | P 161 | 230,79 | 123,78 | 167,27 |
 | P 207 | 6,78 | 9,21 | 7,64 |
 | Mission | 278,16 | 173,21 | 227,44 |
-<!-- /tableau -->
 
-Source : Chorus et documents annexés à la LFI pour 2022
+- **Source** : Chorus et documents annexés à la LFI pour 2022
+<!-- /tableau -->
 
 Les dépenses d’intervention du programme 161 – Sécurité civile régressent par rapport à 2021 (- 63,5 M€) mais excèdent toujours les crédits programmés.
 
@@ -1009,19 +975,17 @@ Les dépenses de titre 6 du programme 207 – Sécurité et éducation routière
 
 Selon les données communiquées par le CBCM, le montant des charges à payer de la mission est en légère baisse par rapport au report sur 2021. C’est notamment le cas pour la police (- 6 %) et la gendarmerie (- 0,9 %).
 
-###### Tableau n° 18 : charges à payer à la clôture de l’exercice
-
 <!-- tableau id=p036-t370 pages=36 -->
-Tableau n° 18 :  charges à payer à la clôture de l’exercice
+- **Titre** : Tableau n° 18 :  charges à payer à la clôture de l’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2021 | 119,0 | 146,5 | 16,7 | 2,3 | 284,5 |
 | › 2022 | 118,0 | 137,2 | 17,6 | 2,4 | 275,3 |
 | › Progression 2021 - 2022 |  |  |  |  | - 3,2 % |
-<!-- /tableau -->
 
-Source : CBCM d’après DGFiP.
+- **Source** : CBCM d’après DGFiP.
+<!-- /tableau -->
 
 Les autorisations d’engagement non engagées (AENE) dont le report est demandé sur l’exercice suivant sont stables par rapport à 2021 et s’élèvent à 360 M€. Cette stabilité masque toutefois une forte disparité entre les programmes. Alors que la baisse est flagrante pour la gendarmerie nationale et la sécurité civile, les engagements à moyen terme de la police nationale sont en forte hausse. Cette augmentation est notamment due à plusieurs opérations immobilières d’envergure, notamment le futur hôtel de police de Nice (52 M€ au total), les constructions du nouvel hôtel de police d’Annecy (4,8 M€) ou celui de Cayenne (4 M€).
 
@@ -1030,19 +994,17 @@ Les autorisations d’engagement non engagées (AENE) dont le report est demand�
 <!-- p. 37 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
-###### Tableau n° 19 : montant des AENE en fin d’exercice
-
 <!-- tableau id=p037-t138 pages=37 -->
-Tableau n° 19 :  montant des AENE en fin d’exercice
+- **Titre** : Tableau n° 19 :  montant des AENE en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2021 | 208,44 | 79,21 | 71,94 | 1,76 | 361,35 |
 | › 2022 | 145.8 | 144,22 | 67,9 | 2,1 | 360 |
 | › Progression 2021 - 2022 |  |  |  |  | - 0,4 % |
-<!-- /tableau -->
 
-Source : CBCM d’après arrêté du 26/01/2023 NOR CCPB202000A.
+- **Source** : CBCM d’après arrêté du 26/01/2023 NOR CCPB202000A.
+<!-- /tableau -->
 
 Les restes à payer augmentent de 34 % à la clôture de l’exercice (4,9 Md€). Contradictoire avec le principe général de ne pas excéder le niveau de 201731 (2,2 Md€), ce montant est supérieur de 2,7 Md€ au niveau atteint en 2017.
 
@@ -1054,19 +1016,17 @@ Pour la sécurité civile, le nouvel engagement pour le MCO des avions en 2022 a
 
 La maîtrise de l’évolution des restes à payer reste un point de vigilance à ne pas négliger, malgré leur forte augmentation. Néanmoins, la Cour souscrit à l’effort réalisé par les responsables de programme d’une part pour engager des opérations sur le long terme et d’autre part pour identifier les restes à payer des années précédentes dès le début de la gestion afin de les couvrir prioritairement.
 
-###### Tableau n° 20 : montant des restes à payer en fin d’exercice
-
 <!-- tableau id=p037-t599 pages=37 -->
-Tableau n° 20 :  montant des restes à payer en fin d’exercice
+- **Titre** : Tableau n° 20 :  montant des restes à payer en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2021 | 2 268,16 | 1 036,85 | 301,74 | 7,8 | 3 614,5 |
 | › 2022 | 3 012,72 | 1 485,93 | 353,03 | 8,19 | 4 859,87 |
 | › Progression 2021 – 2022 |  |  |  |  | 34 % |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 [^31]: 31 L’article 17 de la LPFP pour les années 2018-2022 prévoit que le montant de restes à payer, retracé en annexe au projet de loi de règlement, ne peut excéder, pour chacune des années 2018 à 2022, le niveau atteint fin 2017.
 
@@ -1106,17 +1066,15 @@ La Cour formule les recommandations suivantes :
 
 L’année 2022 marque l’ultime année de déploiement du plan « 10 000 », visant à recruter 10 000 policiers et gendarmes sur la période 2017-2022. À l’échelle de la mission, la loi de finances initiale pour 2022 a fixé un schéma d’emploi à +910 ETP, croissance la plus modeste depuis 2017 mais suffisante pour atteindre l’objectif affiché. Le programme 152 – Gendarmerie nationale a créé 2 060 ETP de 2018 à 2022 inclus, tandis que le programme 176 – Police nationale a créé 6 410 ETP34.
 
-###### Tableau n° 21 : exécution annuelle des schémas d’emploi de la mission Sécurités (2015- 2022)
-
 <!-- tableau id=p041-t464 pages=41 -->
-Tableau n° 21 :  exécution annuelle des schémas d’emploi de la mission Sécurités (2015- 2022)
+- **Titre** : Tableau n° 21 :  exécution annuelle des schémas d’emploi de la mission Sécurités (2015- 2022)
 
 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 773 ETP | 4 730 ETP | 2 299 ETP | 1 750 ETP | 2 362 ETP | 1 914 ETP | 1 504 ETP | 910 ETP |
-<!-- /tableau -->
 
-Source : RAP 2015 à 2021 et responsables de programme
+- **Source** : RAP 2015 à 2021 et responsables de programme
+<!-- /tableau -->
 
 Néanmoins, les deux programmes ont de plus en plus de difficultés à remplir leurs ambitions en termes de création de postes, alors même que les crédits de personnels sont disponibles. En 2022, les recrutements au sein de la gendarmerie nationale ont dû être augmenté de 25 % et ceux de la police nationale de 29 % car les deux programmes ont connu une forte hausse des départs de leurs personnels, qui ont dû être compensés en plus des schémas d’emploi positifs prévus en loi de finances initiale.
 
@@ -1125,10 +1083,8 @@ Néanmoins, les deux programmes ont de plus en plus de difficultés à remplir l
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 22 : réalisation du schéma d’emplois de la mission Sécurités en 2022
-
 <!-- tableau id=p042-t138 pages=42 -->
-Tableau n° 22 :  réalisation du schéma d’emplois de la mission Sécurités en 2022
+- **Titre** : Tableau n° 22 :  réalisation du schéma d’emplois de la mission Sécurités en 2022
 
 |  | P 161 › LFI | P 161 › Exécution | P 152 › LFI | P 152 › Exécution | P 176 › LFI | P 176 › Exécution | Mission › LFI | Mission › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1136,9 +1092,9 @@ Tableau n° 22 :  réalisation du schéma d’emplois de la mission Sécurités 
 | dont retraites | 64 | 53 | 3 310 | 3 545 | 2 606 | 2 982 | 5 980 | 6 580 |
 | Entrées | 479 | 525 | 12 219 | 15 232 | 8 959 | 11 596 | 21 657 | 27 353 |
 | Schéma d’emplois | 0 | 0 | 185 | 154 | 761 | 756 | 946 | 910 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Depuis la pandémie de covid-19, le nombre de personnels quittant la police et la gendarmerie nationales est croissant. Sur les cinq dernières années, le record du nombre de départs a été atteint en 2021 pour les deux programmes, puis a été de nouveau battu en 2022, si bien que la gendarmerie nationale doit, à ce stade, renouveler 15 % de ses personnels chaque année seulement pour compenser les départs. Ce phénomène ne s’explique pas par les départs en retraite, globalement stables sur la période35. Les responsables de programme évoquent plusieurs motifs, notamment la concurrence avec les polices municipales qui attirent de plus de plus de policiers et gendarmes36 dont la formation a déjà été prise en charge, la hausse des démissions en école (le responsable de programme de la police nationale estime que cette hausse des départs de gardien de la paix en école a coûté 16 M€ en 2022) et l’augmentation des détachements dans d’autres administrations37.
 
@@ -1291,10 +1247,8 @@ Paradoxalement, cet accroissement des départs et ces difficultés de recrutemen
 
 Cette situation montre que l’attractivité et la fidélisation des personnels ne peuvent pas être assurées par les seules revalorisations indemnitaires, dont l’efficacité apparaît ici limitée, et qu’une politique globale différente doit être mise en œuvre par les deux responsables de programme, en insistant notamment sur l’amélioration des conditions de travail des personnels (dépenses hors titre 2) et sur la gestion dynamique des ressources humaines. À titre de comparaison, le coût de ces deux protocoles RH représente 1,25 fois le montant total des crédits d’investissement exécutés en 2022 sur les programmes 176 – Police nationale et 152 – Gendarmerie nationale.
 
-###### Tableau n° 23 : coût annuel des mesures nouvelles liées aux protocoles de 2016 et 2018 au profit de la police et de la gendarmerie nationale (en M€ HCAS)
-
 <!-- tableau id=p046-t542 pages=46 -->
-Tableau n° 23 :  coût annuel des mesures nouvelles liées aux protocoles de 2016 et 2018 au profit de la police et de la gendarmerie nationale (en M€ HCAS)
+- **Titre** : Tableau n° 23 :  coût annuel des mesures nouvelles liées aux protocoles de 2016 et 2018 au profit de la police et de la gendarmerie nationale (en M€ HCAS)
 
 |  | Protocole de… | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Coût cumulé en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1302,9 +1256,9 @@ Tableau n° 23 :  coût annuel des mesures nouvelles liées aux protocoles de 20
 | nationale | 2018 | 0 | 0 | 0 | 83,9 | 60,7 | 7,2 | 3,2 | 155 |
 | Gendarmerie | 2016 | 3,5 | 64,1 | 27,2 | 51,3 | 54,9 | 2,5 | n.c. | 203,5 |
 | nationale | 2018 | 0 | 0 | 0 | 54,2 | 37 | 1,5 | n.c. | 97,5 |
-<!-- /tableau -->
 
-Source : RAP 2015 à 2021 et responsables de programme
+- **Source** : RAP 2015 à 2021 et responsables de programme
+<!-- /tableau -->
 
 [^45]: 45 Coût de 0,6 M€ par an 46 22,74 M€ au titre des protocoles de 2016 et 2018, 15,21 M€ dans le cadre du Beauvau de la Sécurité, 18,55 M€ d’autres mesures, 126,34 M€ de mesures interministérielles.
 
@@ -1323,10 +1277,8 @@ La gestion 2022 s’inscrit dans une tendance au rééquilibrage des crédits ho
 
 Une partie du relâchement de la tension sur les crédits de fonctionnement date de la crise sanitaire, qui a ouvert une période de sous-consommation des dépenses de personnels – principalement due à une hausse des départs dans la police et la gendarmerie nationale (voir partie 2.1) –. Ceci a permis de réaliser des mouvements de fongibilité asymétrique de plus en plus élevés, y compris pour la gendarmerie nationale pour la première fois en 2022. En 2022, 109 M€ ont fait l’objet d’une fongibilité asymétrique vers le hors titre 2, soit plus de 3 % des crédits HT2 ouverts en LFI pour 2022.
 
-###### Tableau n° 24 : fongibilité asymétrique réalisée depuis 2020 (en M€, en CP)
-
 <!-- tableau id=p047-t516 pages=47 -->
-Tableau n° 24 : fongibilité asymétrique réalisée depuis 2020 (en M€, en CP)
+- **Titre** : Tableau n° 24 : fongibilité asymétrique réalisée depuis 2020 (en M€, en CP)
 
 |  | 2020 | 2021 | 2022 | Montant cumulé |
 | --- | --- | --- | --- | --- |
@@ -1334,9 +1286,9 @@ Tableau n° 24 : fongibilité asymétrique réalisée depuis 2020 (en M€, en C
 | Gendarmerie nationale | 0 | 0 | 24,7 | 24,7 |
 | Sécurité civile | 0 | 2,4 | 0,32 | 2,72 |
 | Mission Sécurités | 62,8 | 89,4 | 109,52 | 261,72 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les NEB Sécurités 2020 et 2021
+- **Source** : Cour des comptes, d’après les NEB Sécurités 2020 et 2021
+<!-- /tableau -->
 
 Le programme 176 – Police nationale est devenu dépendant de la sous-consommation de ses crédits de titre 2 pour financer son hors titre 2. En 2021, ceci lui a permis de financer divers investissements (achat de 5 000 caméras piétons, extension de la CRS de Vélizy-Villacoublay) et un aléa de gestion, à savoir les pénalités du FIPHFP d’un montant de 17,3 M€. En 2022, 42 % de la sur-exécution des dépenses de fonctionnement de la police nationale ont été financés par le mouvement de fongibilité asymétrique de 84,5 M€. Pour le programme 152 – Gendarmerie nationale, la fongibilité asymétrique a permis de faire face au surcoût de la gendarmerie mobile (31 M€).
 
@@ -1356,10 +1308,8 @@ Les tensions réapparaissant, la capacité de procéder à des mouvements de fon
 
 POINTS D’ATTENTION PAR PROGRAMME
 
-###### Tableau n° 25 : crédits prévisionnels de la mission Sécurités d’après la LOPMI
-
 <!-- tableau id=p049-t138 pages=49 -->
-Tableau n° 25 : crédits prévisionnels de la mission Sécurités d’après la LOPMI
+- **Titre** : Tableau n° 25 : crédits prévisionnels de la mission Sécurités d’après la LOPMI
 
 | En CP, en M€ | 2018 (exéc.) | 2019 (exéc.) | 2020 (exéc.) | 2021 (exéc.) | 2022 (exéc.) | 2023 (prév.) | 2024 (prév.) | 2025 (prév.) | 2026 (prév.) | 2027 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,9 +1344,9 @@ Tableau n° 25 : crédits prévisionnels de la mission Sécurités d’après la
 | › Programme « Sécurité et éducation routières » |  |  |  |  |  |  |  |  |  |  |
 | › Hors titre 2 | 38 | 40 | 42 | 40 | 51 | 74 | 105 | 109 | 110 | 113 |
 | Total | 38 | 40 | 42 | 40 | 51 | 74 | 105 | 109 | 110 | 113 |
-<!-- /tableau -->
 
-Source : rapport annexé à la loi d’orientation et de programmation du ministère de l’intérieur et NEB 2018 à 2021
+- **Source** : rapport annexé à la loi d’orientation et de programmation du ministère de l’intérieur et NEB 2018 à 2021
+<!-- /tableau -->
 
 La gendarmerie nationale risque d’être particulièrement concernée par la réduction des crédits de fonctionnement disponibles, car la LOPMI prévoit une stabilité des crédits hors titre 2 en 2023, alors que les crédits de personnels augmenteront de 7 %, engendrant un surcoût pour les dépenses « sac à dos ». En 2024, les dépenses de hors titre 2 doivent même diminuer de 2 %, alors que la masse salariale continuera sa croissance (+4 %). Il a cependant été indiqué à la Cour que les crédits prévus en LOPMI sont indicatifs et peuvent être reventilés entre titres.
 
@@ -1526,10 +1476,8 @@ Or, la situation demeure particulièrement préoccupante pour la sécurité civi
 
 POINTS D’ATTENTION PAR PROGRAMME
 
-###### Tableau n° 26 : exécution du marché subséquent n°1 (poste 1) ayant pour objet la réalisation des prestations de soutien technique et logistique notifié le 26/01/2021 pour une période de 27 mois (pour la part DGSCGC)
-
 <!-- tableau id=p057-t165 pages=57 -->
-Tableau n° 26 : exécution du marché subséquent n°1 (poste 1) ayant pour objet la réalisation des prestations de soutien technique et logistique notifié le 26/01/2021 pour une période de 27 mois (pour la part DGSCGC)
+- **Titre** : Tableau n° 26 : exécution du marché subséquent n°1 (poste 1) ayant pour objet la réalisation des prestations de soutien technique et logistique notifié le 26/01/2021 pour une période de 27 mois (pour la part DGSCGC)
 
 |  | Décision réception 17/05/2021 (1er trimestre | Décision réception 23/08/2021 (2e trimestre) | Décision réception 09/11/2021 (3e trimestre) | Décision réception 15/04/2022 (4e trimestre) | Décision réception 17/05/2022 (5e trimestre) | Décision réception 19/09/2022 (6e trimestre) | Décision réception 22/11/2022 (7e trimestre) | Total 2021-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1538,7 +1486,7 @@ Tableau n° 26 : exécution du marché subséquent n°1 (poste 1) ayant pour obj
 | Réfaction pour retard (TTC) |  |  |  | 27 236,61 | 46 980,00 | 6 120,00 |  | 80 336,61 |
 | Pénalisation pour retard de livraison pour l’entretien préventif et correctif (TTC) |  |  |  | 25 020,00 |  |  | 4 650,00 | 29 670,00 |
 
-* Article 2.1 de l’avenant 2. Source : Cour des comptes d’après pièces de marché
+- **Note** : * Article 2.1 de l’avenant 2. Source : Cour des comptes d’après pièces de marché
 <!-- /tableau -->
 
 Dès 2021, le taux de disponibilité des hélicoptères EC145 en base est en baisse par rapport à l’année précédente (91,2 % pour un objectif de 95 %), le responsable de programme justifiant cette dégradation par les difficultés logistiques rencontrées dans le cadre du nouveau marché notifié en début d’année se traduisant par un allongement des délais d’approvisionnement sur l’ensemble des pièces. La situation s’est par ailleurs répercutée sur les temps de réalisation des visites périodiques, avec un impact négatif sur la disponibilité opérationnelle et technique. En 2022, ce taux s’élevait à 90,7 %, la sécurité civile parlant toujours de « difficultés majeures de mise en œuvre du nouveau marché de MCO hélicoptère qui ont impacté la disponibilité technique et les délais de régénération du potentiel de vol des appareils ». La direction se montre toutefois optimiste pour les années à venir, du fait de l’acquisition de quatre appareils entre l’été 2022 et le début d’année 2023 dont le marché comporte une prise en charge de la maintenance des cellules des appareils jusqu’en décembre 2023. Par ailleurs, un marché, distinct du marché en cours, est en préparation pour une prise en charge de ces appareils à partir de janvier 2024.
@@ -1583,10 +1531,8 @@ La Cou formule les recommandations suivantes :
 
 Le projet annuel de performance pour 2023 recense six dépenses fiscales pour un montant de 153 M€ en 2022. Quatre d’entre elles sont portées à titre principal par la mission Sécurités, à hauteur de 78 M€, les deux autres, évaluées à 75 M€, étant rattachées à titre subsidiaire66. La direction de la législation fiscale estime que la part de la dépense fiscale n° 120-127 profitant à la mission Sécurités est de 11 M€ sur le montant total de 75 M€ (le reste étant composé des indemnités versées aux réservistes des armées, mais aussi des indemnités versées dans le cadre du service civique, des volontariats internationaux et des dispositifs de réinsertion dans l’emploi).
 
-###### Tableau n° 27 : évolution des dépenses fiscales de la mission
-
 <!-- tableau id=p061-t459 pages=61 -->
-Tableau n° 27 : évolution des dépenses fiscales de la mission
+- **Titre** : Tableau n° 27 : évolution des dépenses fiscales de la mission
 
 | P 176 et 152 › P161 | Nature › Exonération de droits de mutation des successions des personnels décédés dans l’accomplissement de leur mission | N° › 52012 2 › 52011 6 | Fondeme nt › CGI art.796-I-9° › CGI art.796-I-8° | 2017 ns | 2018 ns | 2019 ns | 2020 ns | 2021 ns | 2022 ns |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1612,9 +1558,9 @@ Tableau n° 27 : évolution des dépenses fiscales de la mission
 | et 161 | numéraires reçus par les ou agents des douanes blessés gendarmes, sapeurs-pompiers en opération ou, en cas de décès, par leurs proches* militaires, policiers, | 7 |  |  |  |  |  |  |  |
 | Part de la dépense totale de la mission (CP) |  |  |  | 0,59 | 0,65 | 0,66 | 0,82 | 0,7 | 0,69 |
 | Total (en M€) |  |  |  | 128 | 140 | 161 | 166 | 149 | 153 |
-<!-- /tableau -->
 
-Source : projet annuel de performance 2023 * Dépense fiscale qualifiée de subsidiaire pour le programme.
+- **Source** : projet annuel de performance 2023 * Dépense fiscale qualifiée de subsidiaire pour le programme.
+<!-- /tableau -->
 
 Il n’a toujours pas été remédié à l’absence de base juridique, déjà relevée par la Cour lors de l’examen de l’exécution budgétaire de 2017 à 2021, affectant le calcul de la dépense fiscale n° 120-127 « Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat ». La Cour rappelle de manière constante que ces exonérations sont dépourvues de base légale, car le 17° de l’article 81 du code général des impôts ne couvre pas les indemnités des réservistes. La direction de la législation fiscale avance que des décisions ministérielles fondent en réalité ces exonérations. Or, l’exonération des militaires de réserve repose sur des réponses à des questions parlementaires anciennes et l’élargissement de l’exonération aux réservistes de la police est évoqué dans une lettre du ministre de l’économie et des finances au ministre de l’intérieur en date du 12 juin 2004. Il doit être mis un terme à cette situation de fait, qui remet en cause les attributions exclusives du Parlement en matière fiscale, monopole garanti par la déclaration des droits de l’Homme et du Citoyen de 1789 et la Constitution (article 34).
 
@@ -1635,10 +1581,8 @@ Créée en octobre 201870, l’ANSC est chargée d’assurer la conception, le d
 
 L’ENSP et l’ANSC sont soumis à un plafond d’emplois, qui est respecté. Pour l’ENSOSP, l’autorisation d’emplois résulte d’une délibération du conseil d’administration. La consommation sera définitive à l’adoption du compte administratif de l’établissement.
 
-###### Tableau n° 28 : exécution des plafonds d’emplois (ETPT)
-
 <!-- tableau id=p063-t366 pages=63 -->
-Tableau n° 28 : exécution des plafonds d’emplois (ETPT)
+- **Titre** : Tableau n° 28 : exécution des plafonds d’emplois (ETPT)
 
 | En ETPT | Exécution 2021 | Plafond 2022 | Exécution 2022 |
 | --- | --- | --- | --- |
@@ -1646,9 +1590,9 @@ Tableau n° 28 : exécution des plafonds d’emplois (ETPT)
 | ENSOSP | 119,7 | 120 | 12172 |
 | ANSC | 12 | 12 | 12 |
 | Total | 406,7 | 418,7 | 412,2 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 [^68]: 68 Bien que n’étant pas principalement financé par l’État, il est traité avec la même considération que ses opérateurs. 69 L’institut national de la police scientifique ayant été intégré le 1er janvier 2021 au service national de police scientifique, il sort ainsi du champ des opérateurs. 70 Décret n° 2018-856 du 8 octobre 2018 portant création de l'Agence du numérique de la sécurité civile. 71 Les premiers financements des SDIS sont intervenus en 2020 (9,3 M€), mais la subvention ne devrait pas diminuer avant 2022. 72 Le dépassement est lié au remplacement d’un titulaire en arrêt maladie.
 
@@ -1687,10 +1631,8 @@ Source : Cour des comptes
 
 Au total, le budget alloué à ces organismes progresse de 3 % par rapport à 2021, de 34,7 M€ à 35,9 M€.
 
-###### Tableau n° 29 : subventions attribuées
-
 <!-- tableau id=p064-t513 pages=64 -->
-Tableau n° 29 : subventions attribuées
+- **Titre** : Tableau n° 29 : subventions attribuées
 
 | En M€ | Exécution 2021 | Prévision 202273 | Exécution 2022 |
 | --- | --- | --- | --- |
@@ -1698,9 +1640,9 @@ Tableau n° 29 : subventions attribuées
 | ENSOSP | 3,20 | 3,36 | 3,36 |
 | ANSC | 4,40 | 4,85 | 5,35 |
 | Total | 34,73 | 35,91 | 35,87 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Aucune modification (organique ou missionnelle) n’est intervenue en 2022 au sein de l’ENSP. Toutefois, un nouveau contrat d’objectif et de performance (COP) 2022-2024 a été adopté par le conseil d’administration de l’école en mars 2022. Ce COP est structuré autour de quatre grandes orientations stratégiques : développer les compétences des commissaires et des officiers de police, intensifier la recherche finalisée pour contribuer à l’amélioration des formations et des pratiques professionnelles, concevoir des actions partenariales valorisant l’expertise de l’établissement aux niveaux national et international, poursuivre les objectifs de
 
@@ -1807,10 +1749,8 @@ La Cour formule la recommandation suivante :
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-##### Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p072-t173 pages=72 -->
-Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2021 | Réponse de l’ administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |
@@ -1936,10 +1876,8 @@ ANNEXES
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-##### Annexe n° 2. évolution 2019-2022 de l’exécution de la mission Sécurités par programme et par titre
-
 <!-- tableau id=p078-t176 pages=78 -->
-Annexe n° 2. évolution 2019-2022 de l’exécution de la mission Sécurités par programme et par titre
+- **Titre** : Annexe n° 2. évolution 2019-2022 de l’exécution de la mission Sécurités par programme et par titre
 
 |  |  | Exécution 2019 AE CP | Exécution 2019 AE CP | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2021 › AE | Exécution 2021 › CP | Exécution 2022 › AE | Exécution 2022 › CP | Montants ouverts en LFI › AE | Montants ouverts en LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

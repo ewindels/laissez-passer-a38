@@ -197,10 +197,8 @@ En dépenses, cette année encore (2011), l’essentiel des crédits votés en L
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Prévisions de recettes et de crédits en 2011 (en €)
-
 <!-- tableau id=p014-t221 pages=14 -->
-Prévisions de recettes et de crédits en 2011 (en €)
+- **Titre** : Prévisions de recettes et de crédits en 2011 (en €)
 
 | Programme/ Action | Crédits reportés en 2011 | Prévision de Recettes LFI 2011 | Crédits LFI 201& AE = CP |
 | --- | --- | --- | --- |
@@ -228,10 +226,8 @@ La non exécution de cette dotation budgétée a eu pour effet d’améliorer le
 
 ## PASSES
 
-###### Exécution et solde du compte de 2005 à 2011
-
 <!-- tableau id=p015-t316 pages=15 -->
-Exécution et solde du compte de 2005 à 2011
+- **Titre** : Exécution et solde du compte de 2005 à 2011
 
 | En M€ | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -251,10 +247,8 @@ En 2011, le compte a enregistré un montant de recettes de 634 M€ pour 716 M�
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Dépenses et recettes du compte en 2011 (en €)
-
 <!-- tableau id=p016-t191 pages=16 -->
-Dépenses et recettes du compte en 2011 (en €)
+- **Titre** : Dépenses et recettes du compte en 2011 (en €)
 
 | Programme/ Action | Exécution 2010 Recettes | Exécution 2011 AE = CP |
 | --- | --- | --- |
@@ -419,10 +413,8 @@ En tout état de cause, les cinq indicateurs associés à l’objectif 1 du prog
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Indicateurs de performance de l’objectif 1 du programme 731
-
 <!-- tableau id=p022-t234 pages=22 -->
-Indicateurs de performance de l’objectif 1 du programme 731
+- **Titre** : Indicateurs de performance de l’objectif 1 du programme 731
 
 | Veiller à l’augmentation de la valeur des participations financières de l’Etat | RAPPEL REALISE 2010 | Prévision actualisée 2011 | Prévision 2012 |
 | --- | --- | --- | --- |

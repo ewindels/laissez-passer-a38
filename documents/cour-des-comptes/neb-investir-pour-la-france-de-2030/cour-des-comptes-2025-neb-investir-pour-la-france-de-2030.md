@@ -222,10 +222,8 @@ Enfin, CP et décaissements ne se confondent pas. Les CP consommés sur la missi
 
 Le tableau ci-dessous retrace l’exécution budgétaire des programmes de la mission en 2025, depuis la loi de finances jusqu’à la consommation des crédits.
 
-###### Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
-
 <!-- tableau id=p015-t434 pages=15 -->
-Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
+- **Titre** : Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
 
 |  | AE | AE | AE | AE | AE | AE | CP | CP | CP | CP | CP | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -241,9 +239,9 @@ Tableau n° 1 : montants des crédits ouverts et consommés (en M€)
 | Crédits mobilisables (a)+(b)+(c) +(d)+(e)+(f) | 0 | 0 | -152 | 1956 | 242 | 2047 | 156 | 195 | 36 | 2 109 | 819 | 3 316 |
 | Crédits consommés | 0 | 0 | -152 | 321 | 242 | 412 | 156 | 195 | 36 | 2 095 | 819 | 3 302 |
 | dont rétablissements de crédits |  |  | -83 |  |  |  |  |  | -83 | -221 |  | -304 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données SGPI
+- **Source** : Cour des comptes d’après des données SGPI
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -266,10 +264,8 @@ La loi de finances initiale pour 2025 a ouvert 5,27 Md€ de crédits de paiemen
 
 Ces crédits votés représentaient en baisse de 32 % (-2,44 Md€) par rapport à la LFI de l’année précédente et de 16 % (-1,01 Md€) par rapport aux dépenses réalisées en 2024.
 
-###### Tableau n° 2 : détail des CP votés et exécutés, en M€
-
 <!-- tableau id=p016-t456 pages=16 -->
-Tableau n° 2 : détail des CP votés et exécutés, en M€
+- **Titre** : Tableau n° 2 : détail des CP votés et exécutés, en M€
 
 |  | LFI 2024 | Exécution 2024 | LFI 2025 |
 | --- | --- | --- | --- |
@@ -281,9 +277,9 @@ Tableau n° 2 : détail des CP votés et exécutés, en M€
 | P. 425 | 1 653 | 1 380 | 779 |
 | Sous-total France 2030 | 7 344 | 6 023 | 4 736 |
 | Total mission | 7 702 | 6 270 | 5 265 |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 La LFI pour 2025 marquait par conséquent un net recul par rapport aux crédits votés les années précédentes.
 
@@ -434,10 +430,8 @@ L’État procède chaque année à des reports des AE ouvertes et non consommé
 
 Le montant des reports d’AE est en baisse par rapport aux années précédentes. Ces reports représentent toutefois une part croissante des AE disponibles et atteignaient 76 % des AE disponibles au titre de l’exercice 2024.
 
-###### Tableau n° 3 : détail des reports d’AE, en M€
-
 <!-- tableau id=p019-t249 pages=19 -->
-Tableau n° 3 :  détail des reports d’AE, en M€
+- **Titre** : Tableau n° 3 :  détail des reports d’AE, en M€
 
 |  | AE nouvelles | AE disponibles | AE consommées | AE reportées sur N+1 | AE reportées / AE disponibles |
 | --- | --- | --- | --- | --- | --- |
@@ -445,9 +439,9 @@ Tableau n° 3 :  détail des reports d’AE, en M€
 | 2022 | 34 009 | 36 177 | 26 565 | 9 513 | 26 % |
 | 2023 | 262 | 9 701 | 6 790 | 2 911 | 30 % |
 | 2024 | 0 | 2 713 | 742 | 2 061 | 76 % |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 Ces reports ont intégralement bénéficié au programme 424 du plan France 2030. Ils s’expliquent principalement par un rythme d’engagement inférieur aux prévisions sur certaines actions du programme 424, par des décalages calendaires dans la sélection ou la contractualisation des projets et par les ajustements intervenus en fin de gestion 2024.
 
@@ -468,25 +462,21 @@ En cours d’exercice, plusieurs mesures d’annulation sont intervenues pour un
 
 En intégrant le surgel, le montant annulé et bloqué atteint 1,94 Md€, soit 37 % de la ressource initiale. À titre de comparaison, aucune annulation de crédits n’avait été réalisée en 2023 et l’exercice 2024 avait connu des mesures de régulation d’une ampleur plus limitée, qui n’avaient porté que sur 17 % des crédits votés.
 
-###### Tableau n° 4 : comparaison des annulations de crédits, en M€
-
 <!-- tableau id=p020-t236 pages=20 -->
-Tableau n° 4 :  comparaison des annulations de crédits, en M€
+- **Titre** : Tableau n° 4 :  comparaison des annulations de crédits, en M€
 
 | Exercice | CP votés en LFI | CP annulés et bloqués (« surgel ») | CP annulés et bloqués / CP votés en LFI |
 | --- | --- | --- | --- |
 | 2024 | 7 702 | 1 305 | 17 % |
 | 2025 | 5 265 | 1 936 | 37 % |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 La régulation a principalement affecté le programme 424, qui concentre l’essentiel des CP de la mission. Les mesures d’annulation et de blocage ont concerné 11 % des CP votés dans le cadre du PIA 3 et 40 % des CP votés dans le cadre du plan France 2030.
 
-###### Tableau n° 5 : répartition des annulations et blocages de CP, en M€
-
 <!-- tableau id=p020-t404 pages=20 -->
-Tableau n° 5 :  répartition des annulations et blocages de CP, en M€
+- **Titre** : Tableau n° 5 :  répartition des annulations et blocages de CP, en M€
 
 |  | CP votés en LFI | CP annulés et bloqués | CP annulés et bloqués / CP votés en LFI |
 | --- | --- | --- | --- |
@@ -498,9 +488,9 @@ Tableau n° 5 :  répartition des annulations et blocages de CP, en M€
 | P425 | 779 | -43 | 6 % |
 | Total FR30 | 4 736 | -1 877 | 40 % |
 | Total mission | 5 265 | -1 936 | 37 % |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 Si le programme 424 avait déjà été mobilisé lors des ajustements intervenus en 2024, l’intensité de la régulation opérée en 2025 marque un changement d’échelle. Elle intervient en outre dans une phase de montée en charge des décaissements liés aux projets engagés les années précédentes, ce qui accentue la tension entre engagements et paiements.
 
@@ -586,10 +576,8 @@ Ces 2,05 Md€ d’AE représentent une capacité d’engagement significative c
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : détail des AE disponibles, en M€
-
 <!-- tableau id=p024-t136 pages=24 -->
-Tableau n° 6 :  détail des AE disponibles, en M€
+- **Titre** : Tableau n° 6 :  détail des AE disponibles, en M€
 
 |  | LFI 2025 | Reports | LFFG (redéploiements) | Transferts | AE disponibles |
 | --- | --- | --- | --- | --- | --- |
@@ -601,9 +589,9 @@ Tableau n° 6 :  détail des AE disponibles, en M€
 | P. 425 | 0 |  | 242 |  | 242 |
 | Sous-total France 2030 | 0 | 2 061 | 151 | -14 | 2 198 |
 | Total mission | 0 | 2 061 | 0 | -14 | 2 047 |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 b) Les CP disponibles
 
@@ -620,10 +608,8 @@ Source : SGPI
 
 Les mouvements réalisés en gestion n’ont pas fondamentalement modifié les équilibres au sein de la mission : le PIA 3 représentait ainsi 10 % des CP votés en LFI et 12 % des CP disponibles.
 
-###### Tableau n° 7 : détail des CP disponibles, en M€
-
 <!-- tableau id=p025-t189 pages=25 -->
-Tableau n° 7 :  détail des CP disponibles, en M€
+- **Titre** : Tableau n° 7 :  détail des CP disponibles, en M€
 
 |  | LFI 2025 | Annulations (LFR et LFFG) | Redéploiements (LFFG) | Surgel | Transferts | CP disponibles |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -635,9 +621,9 @@ Tableau n° 7 :  détail des CP disponibles, en M€
 | P. 425 | 779 | -43 | 83 |  |  | 819 |
 | Sous-total France 2030 | 4 736 | -1 677 | 83 | -200 | -14 | 2 928 |
 | Total mission | 5 265 | -1 736 | 0 | -200 | -14 | 3 316 |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 #### C - Exécution 2025 : une consommation ajustée à la ressource effectivement mobilisable
 
@@ -650,10 +636,8 @@ En 2025, aucune AE nouvelle n’a été ouverte en loi de finances initiale sur 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 8 : chronique de la consommation des AE, en M€
-
 <!-- tableau id=p026-t136 pages=26 -->
-Tableau n° 8 :  chronique de la consommation des AE, en M€
+- **Titre** : Tableau n° 8 :  chronique de la consommation des AE, en M€
 
 |  | AE ouvertes en LFI | AE disponibles | AE consommées | Taux d’exécution |
 | --- | --- | --- | --- | --- |
@@ -662,9 +646,9 @@ Tableau n° 8 :  chronique de la consommation des AE, en M€
 | 2023 | 263 | 9 701 | 6 790 | 70 % |
 | 2024 | 0 | 2 713 | 652 | 24 % |
 | 2025 | 0 | 2 047 | 412 | 20 % |
-<!-- /tableau -->
 
-Note : les AE consommées intègrent les annulations en cours d’exercice. Source : SGPI
+- **Note** : les AE consommées intègrent les annulations en cours d’exercice. Source : SGPI
+<!-- /tableau -->
 
 a) Les AE du PIA 3
 
@@ -750,10 +734,8 @@ Source : SGPI
 
 En 2025, la mission a consommé 3,30 Md€ de CP sur 3,32 Md€ disponibles, soit un taux d’exécution de 99,6 %. Cette exécution quasi intégrale doit être lue à l’aune de la régulation intervenue en gestion : la LFI 2025 prévoyait 5,27 Md€ de CP mais les annulations et le surgel ont réduit la ressource mobilisable de 1,94 Md€.
 
-###### Tableau n° 9 : CP disponibles et consommés en 2025, en M€
-
 <!-- tableau id=p027-t582 pages=27-28 -->
-Tableau n° 9 :  CP disponibles et consommés en 2025, en M€
+- **Titre** : Tableau n° 9 :  CP disponibles et consommés en 2025, en M€
 
 | Programme | CP disponibles | CP consommés | CP non consommés | Taux d’exécution |
 | --- | --- | --- | --- | --- |
@@ -861,10 +843,8 @@ Le plan France 2030 concentre l’essentiel de l’exécution 2025. Sur 2,93 Md�
 
 La consommation de CP en 2025 représente une baisse de 3,11 Md€ (51,6 %) par rapport à l’exécution 2024 (6,02 Md€). Le recul des CP consommés a porté sur les deux programmes (-55 % sur le programme 424 et -41 % sur le programme 425).
 
-###### Graphique n° 10 : évolution des CP consommés dans le cadre du plan France 2030, en M€
-
 <!-- tableau id=p029-t519 pages=29 -->
-Graphique n° 10 :  évolution des CP consommés dans le cadre du plan France 2030, en M€
+- **Titre** : Graphique n° 10 :  évolution des CP consommés dans le cadre du plan France 2030, en M€
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -991,19 +971,17 @@ Les engagements au titre du PIA 3 ont augmenté de 117 M€ entre 2024 et 2025.
 
 Au cours de l’exercice, les opérateurs ont décaissé 660 M€ aux bénéficiaires du PIA 3, portant le cumul des décaissements à 7,05 Md€ fin 2025, soit 75 % de l’enveloppe et 77 % des engagements.
 
-###### Tableau n° 10 : avancement du PIA 3 au 31/12/2025, en Md€
-
 <!-- tableau id=p032-t577 pages=32 -->
-Tableau n° 10 :  avancement du PIA 3 au 31/12/2025, en Md€
+- **Titre** : Tableau n° 10 :  avancement du PIA 3 au 31/12/2025, en Md€
 
 |  | P.421 | P.422 | P.423 | Total |
 | --- | --- | --- | --- | --- |
 | Enveloppe d’AE | 2,38 | 3,30 | 3,73 | 9,41 |
 | Engagements cumulés | 2,21 | 3,59 | 3,40 | 9,20 |
 | Décaissements cumulés | 1,41 | 3,00 | 2,64 | 7,05 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données SGPI
+- **Source** : Cour des comptes d’après des données SGPI
+<!-- /tableau -->
 
 Les engagements comme les décaissements ont progressé de manière régulière au cours des dernières années même si la croissance des décaissements fléchit en 2025.
 
@@ -1044,19 +1022,17 @@ Source : Cour des comptes d’après des données SGPI
 
 Au cours de l’exercice, les opérateurs ont décaissé 4,81 Md€ aux bénéficiaires du plan France 2030, portant le cumul des décaissements à 14,52 Md€ fin 2025, soit 30 % de l’enveloppe et 36 % des engagements.
 
-###### Tableau n° 11 : avancement du plan France 2030 au 31/12/2025, en Md€
-
 <!-- tableau id=p033-t530 pages=33 -->
-Tableau n° 11 :  avancement du plan France 2030 au 31/12/2025, en Md€
+- **Titre** : Tableau n° 11 :  avancement du plan France 2030 au 31/12/2025, en Md€
 
 |  | P. 424 | P. 425 | Total |
 | --- | --- | --- | --- |
 | Enveloppe d’AE | 38,69 | 10,23 | 48,91 |
 | Engagements cumulés | 31,12 | 8,70 | 39,82 |
 | Décaissements cumulés | 10,52 | 3,99 | 14,52 |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 Annoncé fin 2021 dans la continuité du plan France Relance, le plan France 2030 se démarque par la rapidité des engagements réalisés durant les premières années, qui témoigne de la volonté de déployer rapidement les dispositifs pour décaisser les financements.
 
@@ -1336,10 +1312,8 @@ Source : Cour des comptes d’après des données du SGPI
 
 La distribution de cette trésorerie entre les opérateurs ne reflète pas celle des décaissements. L’ADEME se distingue par une trésorerie très importante relativement aux décaissements observés en 2024 et 2025, qui s’explique notamment par la place prise dans son portefeuille par certains grands projets liés à la décarbonation de l’industrie.
 
-###### Tableau n° 12 : répartition entre les principaux opérateurs de la trésorerie et des décaissements, en Md€ et en jours de décaissements
-
 <!-- tableau id=p039-t473 pages=39 -->
-Tableau n° 12 :  répartition entre les principaux opérateurs de la trésorerie et des décaissements, en Md€ et en jours de décaissements
+- **Titre** : Tableau n° 12 :  répartition entre les principaux opérateurs de la trésorerie et des décaissements, en Md€ et en jours de décaissements
 
 |  |  | ADEME | ANR | Bpifrance | CDC | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,9 +1323,9 @@ Tableau n° 12 :  répartition entre les principaux opérateurs de la trésoreri
 |  | Trésorerie au 31/12 | 1 197 | 563 | 2 600 | 597 | 4 957 |
 | 2025 | Décaissements | 290 | 1 293 | 2 410 | 294 | 4 287 |
 |  | Trésorerie en jours | 1 506 | 159 | 394 | 742 | 422 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI
+- **Source** : Cour des comptes d’après des données du SGPI
+<!-- /tableau -->
 
 Cette trésorerie, constituée par des CP versés sur les comptes des opérateurs pour assurer des décaissements ultérieurs, ne constitue pas en elle-même une charge budgétaire supplémentaire pour l’État. Elle correspond à un décalage de calendrier entre, d’une part, des versements budgétaires effectués par anticipation par l’État et, d’autre part, des paiements réalisés par les opérateurs qui s’échelonnent au rythme de l’exécution des projets.
 
@@ -1612,10 +1586,8 @@ UNE ÉVALUATION DE LA PERFORMANCE À CONSOLIDER
 
 51
 
-###### Tableau n° 13 : cotation des CP 2023-2026 (en M€ et en %)
-
 <!-- tableau id=p051-t136 pages=51 -->
-Tableau n° 13 :  cotation des CP 2023-2026 (en M€ et en %)
+- **Titre** : Tableau n° 13 :  cotation des CP 2023-2026 (en M€ et en %)
 
 |  |  | 2023 | 2024 | 2025 | 2026 (prév) |
 | --- | --- | --- | --- | --- | --- |
@@ -1626,9 +1598,9 @@ Tableau n° 13 :  cotation des CP 2023-2026 (en M€ et en %)
 | CP non cotés35 | Montant en M€ | 4 000 | 1 725 | 766 | 909 |
 |  | Part | 66 % | 22 % | 13 % | 17 % |
 | Total |  | 6 090 | 7 702 | 5 800 | 5 498 |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 En 2025, sur l’ensemble de la mission Investir pour la France de 2030, 50 % des crédits de paiement ont été cotés comme ayant un impact favorable à l’environnement, ce qui représente 2,87 Md€, soit environ 8,5 % de toutes les dépenses favorables de l’État identifiées dans le PLF 2025 (34,5 Md€)36.
 
@@ -1663,10 +1635,8 @@ En 2025, la cotation des fonds propres et fonds de fonds a progressé. Ont ainsi
 
 Dans le cas des fonds, sont qualifiées comme « greentech » les entreprises dans lesquelles sont prises des participations quand leur secteur d’activité principal est l’un des suivants : construction durable, nouvelles énergies, industrie verte, protection des écosystèmes & transition environnementale, agriculture et agroalimentaire, mobilité propre. À partir de la liste des entreprises greentech et du montant des participations par entreprise, a été calculé un pourcentage moyen de participation favorable à l’environnement sur chacun des fonds.
 
-###### Tableau n° 14 : cotation des fonds (en %)
-
 <!-- tableau id=p053-t303 pages=53 -->
-Tableau n° 14 :  cotation des fonds (en %)
+- **Titre** : Tableau n° 14 :  cotation des fonds (en %)
 
 |  | Action | Fonds propre | Pourcentage favorable |
 | --- | --- | --- | --- |
@@ -1677,25 +1647,23 @@ Tableau n° 14 :  cotation des fonds (en %)
 | › | 424.5 | French Tech Accélération 2 | 11 % |
 | › CDC | 425.3 | Entrepreneurs du vivant | 100 % |
 | › | 425.3 | Métaux critiques | 0 % |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 Pour les fonds de fonds, la cotation s’est faite au niveau des fonds soutenus à partir de deux informations : la classification SFDR39 du fonds, en particulier s’il est considéré comme relevant de l’article 940, et les secteurs d’activités des entreprises, dans lesquels ces fonds investissent.
 
-###### Tableau n° 15 : cotation des fonds de fonds (en %)
-
 <!-- tableau id=p053-t556 pages=53 -->
-Tableau n° 15 :  cotation des fonds de fonds (en %)
+- **Titre** : Tableau n° 15 :  cotation des fonds de fonds (en %)
 
 |  | Action | Fonds de fonds | Pourcentage favorable |
 | --- | --- | --- | --- |
 | Bpifrance | 424.5 | FNVI | 70 % |
 | › | 424.5 | FNA 3 | 0% |
 | › | 425.3 | Multicap croissance 4 | 16 % |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 [^38]: 38 Fonds national d’amorçage 3 39 Il s’agit du règlement (UE) 2019/2088 Sustainable Finance Disclosure Regulation (SFRD) du Parlement européen et du Conseil du 27 novembre 2019 concernant les informations à fournir en matière de développement durable dans le secteur des services financiers (dit règlement SFDR ou règlement Disclosure). 40 La classification SFDR distingue trois types de produits financiers : les « article 9 » qui visent un objectif d’investissement durable, les « article 8 » qui intègrent des critères ESG, et les « article 6 » qui n’ont pas d’objectif durable ni de prise en compte des critères ESG.
 
@@ -1718,10 +1686,8 @@ Les fonds sans personnalité juridique (FSPJ) sont des véhicules financiers con
 
 Quinze FSPJ sont actuellement utilisés pour mettre en œuvre certaines actions de la mission (cf. tableau n° 12). Il s’agit principalement de fonds professionnels de capital investissement, encadrés par le code monétaire et financier. Leur abondement initial a été financé par le budget de l’État.
 
-###### Tableau n° 16 : enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
-
 <!-- tableau id=p055-t487 pages=55 -->
-Tableau n° 16 : enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
+- **Titre** : Tableau n° 16 : enveloppes et niveau d’exécution des FSPJ de la mission (en M€)
 
 | Programme Nom | AE | CP | Engagé (au T3) | Décaissé (T4) |
 | --- | --- | --- | --- | --- |
@@ -1755,9 +1721,9 @@ Tableau n° 16 : enveloppes et niveau d’exécution des FSPJ de la mission (en 
 |  | Fonds métaux critiques CDC | 505 | 505 | 505 |  | 0 |
 |  | Fonds Scale Up BPI | 1 000 | 1 000 | 997 |  | 190 |
 |  | Entrepreneurs du vivant CDC | 395 | 200 | 395 |  | 17 |
-<!-- /tableau -->
 
-Source : SGPI
+- **Source** : SGPI
+<!-- /tableau -->
 
 Ces fonds sont rattachés aux actions « Accélération de la croissance (fonds propres) » du programme 424 et « Aides à l’innovation « bottom up » (fonds propres) » du programme 425. Ils relèvent tous du levier 541 du plan France 2030 visant à répondre aux difficultés des start-ups françaises à se financer dans leur phase de croissance. L’intervention via des fonds propres est présentée comme complémentaire des subventions, prenant le relais de l’aide octroyée dans la phase d’amorçage de la start-up.
 
@@ -1775,10 +1741,8 @@ LES AUTRES MOYENS CONSACRÉS PAR L’ÉTAT AUX INVESTISSEMENTS D’AVENIR ET LEU
 
 57
 
-###### Tableau n° 17 : retours financiers réalisés et prévisionnels par nature pour l’ensemble des PIA et France 2030 (en M€)
-
 <!-- tableau id=p057-t149 pages=57 -->
-Tableau n° 17 :  retours financiers réalisés et prévisionnels par nature pour l’ensemble des PIA et France 2030 (en M€)
+- **Titre** : Tableau n° 17 :  retours financiers réalisés et prévisionnels par nature pour l’ensemble des PIA et France 2030 (en M€)
 
 | Type de retour | 2011-2024 | Retours prévisionnels | Retours prévisionnels › 2025 | Retours prévisionnels › 2026 | Retours prévisionnels › 2027 | Retours prévisionnels › 2028 | Retours prévisionnels › 2029-2050 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,9 +1750,9 @@ Tableau n° 17 :  retours financiers réalisés et prévisionnels par nature pou
 | Fonds propres (dividendes et produits assimilés) |  | 1 271,1 | 284,4 | 229,9 | 291 | 296,5 | 445,2 | 2 818,1 |
 | Prêts* | 2 515, 3 |  | 146,1 | 28,8 | 29,8 | 27,2 | 74,7 | 2 821,9 |
 | Total |  | 4 788,8 | 646,9 | 606,2 | 684,7 | 765,8 | 3 461,9 | 10 954,3 |
-<!-- /tableau -->
 
-Source : SGPI * Hors remboursement du principal ** Redevances, royalties et autres recettes
+- **Source** : SGPI * Hors remboursement du principal ** Redevances, royalties et autres recettes
+<!-- /tableau -->
 
 Les opérateurs sont en charge du recouvrement des retours financiers, dont le cadre est fixé dans les conventions qu’ils signent avec l’État. Ils reversent annuellement à l’État les montants encaissés et les informations relatives à ces retours (nature, action budgétaire concernée). L’imputation comptable de ces recettes est réalisée par l’ordonnateur compétent.
 
@@ -1838,10 +1802,8 @@ Annexe n° 1 : suivi des recommandations antérieures ..........................
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations antérieures
-
 <!-- tableau id=p062-t145 pages=62 -->
-Annexe n° 1 :  suivi des recommandations antérieures
+- **Titre** : Annexe n° 1 :  suivi des recommandations antérieures
 
 | Recommandation formulée au titre de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |

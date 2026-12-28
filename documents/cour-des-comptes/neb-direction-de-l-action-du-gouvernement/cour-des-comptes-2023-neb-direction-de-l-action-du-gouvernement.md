@@ -200,19 +200,17 @@ Programme 308 :
 
 Le programme 308 n’a pas connu de modification de périmètre.
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2023 par programme à périmètre courant
-
 <!-- tableau id=p012-t355 pages=12 -->
-Tableau n° 1 :  crédits ouverts en LFI pour 2023 par programme à périmètre courant
+- **Titre** : Tableau n° 1 :  crédits ouverts en LFI pour 2023 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2023/LFI 2022 | CP | Évolution LFI 2023/LFI 2022 |
 | --- | --- | --- | --- | --- |
 | Programme 129 | 814,1 | \+ 14,8 % | 801,4 | \+ 8,3 % |
 | Programme 308 | 127,3 | \+ 8,7 % | 127,7 | \+ 8,7 % |
 | Mission | 941,36 | \+ 10,8 % | 929,15 | - 3,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 À périmètre courant, les crédits inscrits en crédits de paiement (CP) en LFI 2023 sont en diminution par rapport à ceux inscrits en LFI 2022 de 3,2 %, tandis que ceux inscrits en autorisations d’engagement (AE) augmentent de 10,8 %. En LFI 2023, cependant, la mission ne comprend plus que deux programmes, contre trois en LFI 2022, le programme 359, portant les crédits destinés à financer les dépenses de la présidence française de l’Union européenne ayant été supprimé. À périmètre constant (programmes 129 et 308 uniquement), les crédits en LFI augmentent de 13,9 % en AE et de 8,4 % en CP.
 
@@ -230,10 +228,8 @@ Le projet de budget de la mission a été construit en tenant compte des prescri
 
 En 2023, les programmes de la mission DAG n’ont pas connu d’évolution dans leur périmètre, hormis la création d’un budget opérationnel de programme (BOP) consacré à la présidence française de l’Union européenne sur le programme 129, pour apurer les restes à payer du programme 359 - Présidence française du Conseil de l'Union européenne en 2022.
 
-###### Tableau n° 2 : de la LFI 2022 à la LFI 2023 (CP en M€)
-
 <!-- tableau id=p013-t486 pages=13 -->
-Tableau n° 2 :  de la LFI 2022 à la LFI 2023 (CP en M€)
+- **Titre** : Tableau n° 2 :  de la LFI 2022 à la LFI 2023 (CP en M€)
 
 |  | Prog 129 | Prog 308 | Prog 359 | Mission |
 | --- | --- | --- | --- | --- |
@@ -245,17 +241,15 @@ Tableau n° 2 :  de la LFI 2022 à la LFI 2023 (CP en M€)
 | Economies non reconductibles |  |  |  |  |
 | Economies structurelles |  |  |  |  |
 | LFI 2023 | 801 437 279 | 127 710 091 |  | 929 147 370 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 3 : de la LFI 2022 à la LFI 2023 par catégorie de dépenses (CP en M€)
-
 <!-- tableau id=p014-t138 pages=14 -->
-Tableau n° 3 :  de la LFI 2022 à la LFI 2023 par catégorie de dépenses (CP en M€)
+- **Titre** : Tableau n° 3 :  de la LFI 2022 à la LFI 2023 par catégorie de dépenses (CP en M€)
 
 | En M€ | PRG | LFI 2022 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -275,9 +269,9 @@ Tableau n° 3 :  de la LFI 2022 à la LFI 2023 par catégorie de dépenses (CP e
 | Dont P129 |  | 739 878 067 | -1 223 365 | 15 698 440 | 47 084 137 | 801 437 279 |
 | Dont P308 |  | 117 514 506 | 663 285 | 4 688 411 | 4 843 889 | 127 710 091 |
 | Dont P359 |  | 102 560 506 | 0 |  |  |  |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Les mesures nouvelles du programme 129 sur le hors titre 2 correspondent toutes à des mesures pérennes, à l’exception d’une autorisation d’engagement de 25 M€, votée en vue de permettre à l’ANSSI une nouvelle acquisition en VEFA, finalement annulée en fin d’exercice. Sur le titre 2, toutes les mesures nouvelles sont pérennes.
 
@@ -751,10 +745,8 @@ L’exécution du plafond d’emplois révèle l’augmentation des effectifs de
 <!-- p. 27 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
-###### Tableau n° 4 : évolution du plafond d’emplois
-
 <!-- tableau id=p027-t138 pages=27 -->
-Tableau n° 4 :  évolution du plafond d’emplois
+- **Titre** : Tableau n° 4 :  évolution du plafond d’emplois
 
 | en ETPT | PRG | 2020 | 2021 | 2022 | 2023 | Évolution 2022/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -770,9 +762,9 @@ Tableau n° 4 :  évolution du plafond d’emplois
 | › | Transferts prévus en gestion | 7 | 3 | 8 | 8 | 5 |
 | › | Exécution | 3 185 | 3 353 | 3 373 | 3 547 | 20 |
 | › | Ecart entre plafond et exécution | -331 | -29 | -125 | -182 | 0 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 En LFI, le plafond d’emplois autorisé du programme 129 était de 3 027 ETPT en 2023. Il s’élevait à 2 819 ETPT en 2022 et à 2 758 ETPT en 2021. L’augmentation du plafond de 208 ETPT entre les LFI 2022 et 2023 résulte des éléments suivants :
 
@@ -824,10 +816,8 @@ Les dépassements de plafond d’emplois constatés sur des entités de taille p
 
 ###### 2 - Le schéma d’emplois
 
-###### Tableau n° 5 : schéma d’emplois 2022 de la mission GFP (périmètre courant, en ETP)
-
 <!-- tableau id=p029-t320 pages=29 -->
-Tableau n° 5 : schéma d’emplois 2022 de la mission GFP (périmètre courant, en ETP)
+- **Titre** : Tableau n° 5 : schéma d’emplois 2022 de la mission GFP (périmètre courant, en ETP)
 
 | Schéma d'emplois en ETP | PRG | Exécution 2021 | Exécution 2022 | LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -841,9 +831,9 @@ Tableau n° 5 : schéma d’emplois 2022 de la mission GFP (périmètre courant,
 | Entrées | 308 | 179,9 | 213 | 174 | 212,5 |
 | Sous-total |  | 1 183 | 1 568 | 1 256 | 1 510 |
 | Variation des ETP (entrées moins sorties totales) |  | 117 | 210 | 161 | 177 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le schéma d’emplois du programme 129 arbitré en LFI 2023 était de +134 ETP hors transferts d’emplois entre ministères. Ce schéma d’emplois reflétait les priorités données aux orientations stratégiques du gouvernement, tout en maintenant un effort de rationalisation à l’échelle des services du Premier ministre. Il correspondait aux éléments suivants :
 
@@ -905,10 +895,8 @@ Le schéma d’emplois arbitré pour 2022 était donc finalement de +35 ETP pour
 
 ###### 3 - La gestion des crédits du titre 2
 
-###### Tableau n° 6 : l’exécution des crédits du titre 2
-
 <!-- tableau id=p031-t172 pages=31 -->
-Tableau n° 6 :  l’exécution des crédits du titre 2
+- **Titre** : Tableau n° 6 :  l’exécution des crédits du titre 2
 
 | En M€ | LFI 2023 | Crédits disponibles | Exécution 2023 | Exécution/LFI |
 | --- | --- | --- | --- | --- |
@@ -921,9 +909,9 @@ Tableau n° 6 :  l’exécution des crédits du titre 2
 | Mission HCAS | 298,66 | 303,81 | 281,04 | -17,63 |
 | Mission CAS | 41,79 | 41,88 | 35,08 | -6,73 |
 | Total T2 mission | 340,45 | 345,69 | 316,1 | -24,35 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 La consommation de crédits de titre 2 au titre du programme 129 s’élève au 31/12/2023 à 258,87 M€, dont 227,90 M€ hors CAS et 30,97 M€ de CAS Pensions. La dotation accordée en LFI 2023 au titre du programme 129 s’élevait à 281,09 M€, dont 243,99 M€ hors CAS et 37,1 M€ de CAS Pensions.
 
@@ -944,10 +932,8 @@ La dotation accordée en LFI 2023 s’élevait à 59,36 M€, dont 54,67 M€ de
 
 ###### 4 - La masse salariale
 
-###### Tableau n° 7 : facteurs d’évolution de la masse salariale de la mission
-
 <!-- tableau id=p032-t218 pages=32 -->
-Tableau n° 7 :  facteurs d’évolution de la masse salariale de la mission
+- **Titre** : Tableau n° 7 :  facteurs d’évolution de la masse salariale de la mission
 
 |  |  |  |
 | --- | --- | --- |
@@ -960,9 +946,9 @@ Tableau n° 7 :  facteurs d’évolution de la masse salariale de la mission
 | Mesures individuelles GVT positif |  | 2 955 916 |
 | Autres mesures, rebasages |  | -164 733 |
 | Dépenses de personnel 2023 |  | 281 039 310 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 L’exécution des mesures catégorielles nouvelles pour 2023 s’est élevée à 2,52 M€ pour le programme 129 - Coordination du travail gouvernemental.
 
@@ -999,28 +985,24 @@ L’augmentation générale de 1,5 % du point d'indice au 1er juillet 2023 a ent
 
 Le titre 3 est en augmentation depuis 2021 pour l’ensemble de la mission. Il représente 48,2 % des CP consommés par la mission en 2023. La diminution observée par rapport à 2022 s’explique principalement par le changement de périmètre dû à la disparition du programme 359. Sur le même périmètre que 2023, c’est-à-dire sans le programme 359, la consommation 2022 s’est élevée à 369,6 M€.
 
-###### Tableau n° 8 : évolution des dépenses de fonctionnement de la mission
-
 <!-- tableau id=p033-t503 pages=33 -->
-Tableau n° 8 :  évolution des dépenses de fonctionnement de la mission
+- **Titre** : Tableau n° 8 :  évolution des dépenses de fonctionnement de la mission
 
 | M€ | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
 | LFI | 360,9 | 415,7 | 357,4 |
 | Consommation | 390,2 | 455,8 | 431,4 |
-<!-- /tableau -->
 
-Source : RAP 2020, PAP 2022 et RPROG
+- **Source** : RAP 2020, PAP 2022 et RPROG
+<!-- /tableau -->
 
 Mais la situation est très différente entre les programmes 129 et 308. Le titre 3 représente 53,6 % des CP du programme 129, mais seulement 14,4 % des CP du programme 308.
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 9 : exécution des dépenses de fonctionnement
-
 <!-- tableau id=p034-t138 pages=34 -->
-Tableau n° 9 :  exécution des dépenses de fonctionnement
+- **Titre** : Tableau n° 9 :  exécution des dépenses de fonctionnement
 
 | En € | Cat ég | Intitulé | Exéc. 2022 › AE | Exéc. 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | Exéc. 2023 › AE | Exéc. 2023 › CP | AE | Evol exéc › 2023/2022 | Evol exéc › 2023/2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1042,9 +1024,9 @@ Tableau n° 9 :  exécution des dépenses de fonctionnement
 | MISSIO N | 31 | Dépenses de fonctionnement de l'Etat | 383,4 | 420,1 | 303,6 | 319, 9 | 372 | 394, 2 | - 11,6 |  | -26,2 |
 | + | 32 | Subventions pour charges de service public | 35,6 | 35,7 | 37,4 | 37,4 | 37,2 | 37,2 | 1,5 |  | 1,5 |
 | + | TOTAL MISSION |  | 419,0 | 455,8 | 341 | 357, 4 | 409, 2 | 431, 4 | - 10,1 |  | -24,7 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 ###### 2 - Programme 129 Coordination du travail gouvernemental
 
@@ -1098,10 +1080,8 @@ L’analyse des écarts entre l’exécution des crédits de titre 3 et les cré
 
 #### D - Les dépenses d’investissement
 
-###### Tableau n° 10 : dépenses d’investissement
-
 <!-- tableau id=p036-t174 pages=36 -->
-Tableau n° 10 :  dépenses d’investissement
+- **Titre** : Tableau n° 10 :  dépenses d’investissement
 
 | en M€ | Exéc. 2022 (1) › AE | Exéc. 2022 (1) › CP | LFI 2023 › AE | LFI 2023 › CP | Exéc. 2023 › AE | Exéc. 2023 › CP | Evol exéc 2023/2022 › AE | Evol exéc 2023/2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1109,9 +1089,9 @@ Tableau n° 10 :  dépenses d’investissement
 | PRG 308 | 0,0 | 0,0 | 1,0 | 1,0 | 0,1 | 0,1 | 0,1 | 0,1 |
 | PRG 359 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | TOTAL MISSION | 28,9 | 29,7 | 160,9 | 132,3 | 32,6 | 43,4 | 3,7 | 13,7 |
-<!-- /tableau -->
 
-Source : SGG (1) Format 2023
+- **Source** : SGG (1) Format 2023
+<!-- /tableau -->
 
 Les dépenses d’investissement représentent 7 % en AE et 8 % en CP des dépenses du programme 129.
 
@@ -1140,10 +1120,8 @@ Les écarts entre l’exécution 2023 et les crédits ouverts en LFI s’expliqu
 
 En 2023, les dépenses d’intervention (titre 6) représentent 12,1 % des dépenses totales de la mission DAG en CP. Elles augmentent de 15,9 % en AE et CP par rapport à l’exécution 2022.
 
-###### Tableau n° 11 : dépenses d’intervention mission DAG
-
 <!-- tableau id=p037-t334 pages=37 -->
-Tableau n° 11 :  dépenses d’intervention mission DAG
+- **Titre** : Tableau n° 11 :  dépenses d’intervention mission DAG
 
 | En M€ | Exéc. 2022 › AE | Exéc. 2022 › CP | LFI 2023 › AE | LFI 2023 › CP | Exéc. 2023 › AE | Exéc. 2023 › CP | Evol exéc 2023/2022 › AE | Evol exéc 2023/2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1151,9 +1129,9 @@ Tableau n° 11 :  dépenses d’intervention mission DAG
 | P 308 | 46,4 | 46,4 | 48,9 | 48,9 | 47,9 | 47,9 | 1,5 | 1,5 |
 | P 359 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | TOTAL MISSION | 105,6 | 95,3 | 99 | 99 | 105 | 103,7 | -0,6 | 8,4 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Sur le programme 129, les dépenses d’intervention sont en progression entre 2020 et 2023 (de 85 M€ à 103,7 M€ exécutés en CP). Cette augmentation est particulièrement liée à l’augmentation du nombre de dossiers traités par le CIVEN au titre de l’indemnisation des victimes d’essais nucléaires (même si un fléchissement a été constaté entre 2022 et 2023, à - 2,7 M€).
 
@@ -1176,10 +1154,8 @@ Sur l’ensemble de la mission, les charges à payer ont augmenté de 2022 à 20
 
 Le programme 129 en représente la plus grande part, avec 14 M€, le programme 308 en représentant le reste, avec 0,3 M€. Ces charges sont prises en compte dans la programmation des différents BOP du programme en 2024.
 
-###### Tableau n° 12 : charges à payer par programme (en M€)
-
 <!-- tableau id=p038-t391 pages=38 -->
-Tableau n° 12 :  charges à payer par programme (en M€)
+- **Titre** : Tableau n° 12 :  charges à payer par programme (en M€)
 
 | Programme | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -1187,16 +1163,14 @@ Tableau n° 12 :  charges à payer par programme (en M€)
 | 308 | 0,8 | 0,5 | 0,5 | 0,3 |
 | 359 | 0,0 | 1,7 | 0,1 | 0,0 |
 | Total de la mission | 20,6 | 13,4 | 12,2 | 14,3 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 #### B - Les restes à payer
 
-###### Tableau n° 13 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p038-t587 pages=38 -->
-Tableau n° 13 :  restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 13 :  restes à payer en fin d’exercice (en M€)
 
 | Programme | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -1204,9 +1178,9 @@ Tableau n° 13 :  restes à payer en fin d’exercice (en M€)
 | 308 | 2,4 | 3,6 | 3,1 | 2,9 |
 | 359 |  | 26,7 | 0,7 | 0 |
 | Total de la mission | 454,7 | 443,1 | 405,1 | 373,4 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le volume des restes à payer du programme 129 diminue de 7,8 % entre 2022 et 2023 (soit une baisse de 31,7 M€). Cette évolution s’explique principalement par les éléments suivants :
 
@@ -1240,10 +1214,8 @@ Sur le programme 308, le montant des restes à payer au 31 décembre 2023 est de
 
 #### C - Les AENE
 
-###### Tableau n° 14 : évolution des AENE
-
 <!-- tableau id=p040-t174 pages=40 -->
-Tableau n° 14 :  évolution des AENE
+- **Titre** : Tableau n° 14 :  évolution des AENE
 
 | En € | 2021 | 2022 | 2023 | Var. 2022/2021 |
 | --- | --- | --- | --- | --- |
@@ -1251,9 +1223,9 @@ Tableau n° 14 :  évolution des AENE
 | P 308 | 0 | 0 | 0 | 0,0 % |
 | P 359 |  |  |  | 0,0 % |
 | Total mission DAG | 4 976 373 | 2 153 495 | 11 497 050 | 51,79 % |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 Le montant des AE affectées non engagées (AEANE) disponibles s’élève, à la clôture de l’exercice 2023, à 11,5 M€ (affectations en vue de la réalisation d’opérations immobilière). Le report sur 2024 de ces AEANE a été demandé.
 
@@ -1372,10 +1344,8 @@ Tous les opérateurs de la mission DAG respectent les trois critères relatifs �
 
 #### B - Évolution des dépenses des opérateurs
 
-###### Tableau n° 15 : évolution des ressources et des dépenses de chaque opérateur entre 2022 et 2023 (M€).
-
 <!-- tableau id=p046-t248 pages=46 -->
-Tableau n° 15 :  évolution des ressources et des dépenses de chaque opérateur entre 2022 et 2023 (M€).
+- **Titre** : Tableau n° 15 :  évolution des ressources et des dépenses de chaque opérateur entre 2022 et 2023 (M€).
 
 |  | Exéc. 2022 format 2023 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- |
@@ -1438,10 +1408,8 @@ En 2023, l’OFDT a perçu des recettes complémentaires (2,2 M€) de la subven
 
 #### C - Le plafond d’emplois des opérateurs
 
-###### Tableau n° 16 : le plafond d’emplois des opérateurs de 2021 à 2023
-
 <!-- tableau id=p048-t174 pages=48 -->
-Tableau n° 16 :  le plafond d’emplois des opérateurs de 2021 à 2023
+- **Titre** : Tableau n° 16 :  le plafond d’emplois des opérateurs de 2021 à 2023
 
 | Opérateurs de la mission | 2021 | 2022 | 2023 | Evolution 2023/2022 |
 | --- | --- | --- | --- | --- |
@@ -1453,9 +1421,9 @@ Tableau n° 16 :  le plafond d’emplois des opérateurs de 2021 à 2023
 | › GCLH | 340 | 344 | 343 | -1 |
 | › IHEDN | 81 | 68 | 70 | 2 |
 | › OFDT | 27 | 25 | 24,8 | -0,2 |
-<!-- /tableau -->
 
-Source : SGG
+- **Source** : SGG
+<!-- /tableau -->
 
 ###### 1 - GCLH
 

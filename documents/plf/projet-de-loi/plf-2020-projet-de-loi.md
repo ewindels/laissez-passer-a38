@@ -272,16 +272,14 @@ Au total, les prélèvements obligatoires diminueraient, hors effet temporaire d
 | Effet temporaire de la bascule CICE cotisations * |  | -20,0 | -6,5 |
 | Total ** | -9,4 | -38,3 | -35,0 |
 
-* effet sur les prélèvements obligatoires et non sur le solde public. ** hors mesure de périmètre de France Compétences.
+- **Note** : * effet sur les prélèvements obligatoires et non sur le solde public. ** hors mesure de périmètre de France Compétences.
 <!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
-###### 2. L’amélioration du solde de l’État
-
 <!-- tableau id=p012-t148 pages=12 -->
-2. L’amélioration du solde de l’État
+- **Titre** : 2. L’amélioration du solde de l’État
 
 | en Md€ | Exécution 2018 | LFI 2019 | Révisé 2019 | Écarts LFI | PLF 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -366,7 +364,7 @@ Sur le périmètre de l’objectif de dépenses totales de l’État (ODETE), la
 Les priorités qui sont financées sont détaillées dans la deuxième partie du présent exposé général.
 
 <!-- tableau id=p014-t350 pages=14 -->
-Dépense de l’État (format maquette 2020 [1])
+- **Titre** : Dépense de l’État (format maquette 2020 [1])
 
 |  | Exécution 2017 | Exécution 2018 | LFI 2019 | PLF 2020 constant | Mesures de périmètre et transfert | PLF courant | Courant 2021 | Courant 2022 | Écart PLF 2020/L FI 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -390,7 +388,7 @@ Dépense de l’État (format maquette 2020 [1])
 <!-- entete-page: PLF 2020 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 15 -->
 
 <!-- tableau id=p015-t164 pages=15 -->
-Tableau à la mission (format maquette 2020 [1])
+- **Titre** : Tableau à la mission (format maquette 2020 [1])
 
 |  | Exécution 2017 | Exécution 2018 | LFI 2019 | PLF 2020 constant | Mesures de périmètre et de transfert | PLF courant | Courant 2021 | Courant 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -432,10 +430,8 @@ Tableau à la mission (format maquette 2020 [1])
 <!-- p. 16 -->
 <!-- entete-page: 16 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
-###### 4. L’évolution des recettes de l’État traduit des baisses d’impôts massives
-
 <!-- tableau id=p016-t148 pages=16 -->
-\4. L’évolution des recettes de l’État traduit des baisses d’impôts massives
+- **Titre** : 4. L’évolution des recettes de l’État traduit des baisses d’impôts massives
 
 | En Md€ | Exécution 2018 | LFI 2019 | Révisé 2019 | Écart LFI | PLF 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -480,10 +476,8 @@ En 2019, les recettes non fiscales s’établiraient à 14,5 Md€, soit + 2,0 
 
 En 2020, les recettes non fiscales s’établiraient à 14,4 Md€, en légère diminution (- 0,2 Md€) par rapport à 2019. Cette diminution s’explique par deux mouvements inverses. D’une part, les produits du domaine augmenteraient de + 0,6 Md€ du fait notamment d’une partie des recettes attendues de la cession des fréquences «  5G » tandis que les recettes non fiscales relatives aux investissements d’avenir augmenteraient de 0,3 Md€. D’autre part, les revenus d’amendes diminueraient (- 0,6 Md€), du fait du contrecoup des contentieux enregistrés en 2019.
 
-###### 5. Le solde des comptes spéciaux
-
 <!-- tableau id=p017-t416 pages=17 -->
-5. Le solde des comptes spéciaux
+- **Titre** : 5. Le solde des comptes spéciaux
 
 |  | Exécution 2018 | LFI 2019 | Révisé 2019 | Ecarts LFI | PLF 2020 | Ecarts PLF 2020-Révisé 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -688,10 +682,8 @@ A l’inverse, le PSR Guyane est supprimé et transformé en dotation budgétair
 <!-- p. 26 -->
 <!-- entete-page: 26 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
-###### Typologie des changements de périmètre depuis 2016
-
 <!-- tableau id=p026-t155 pages=26-27 -->
-Typologie des changements de périmètre depuis 2016
+- **Titre** : Typologie des changements de périmètre depuis 2016
 
 |  | LFI 2017 | LFI 2018 | LFI 2019 | PLF 2020 |
 | --- | --- | --- | --- | --- |
@@ -718,10 +710,9 @@ Typologie des changements de périmètre depuis 2016
 <!-- p. 28 -->
 <!-- entete-page: 28 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2020 -->
 
-#### Évaluation des Recettes du budget général
-
-<!-- tableau id=p028-t169 pages=28 unite="(en millions d'euros)" -->
-Évaluation des Recettes du budget général
+<!-- tableau id=p028-t169 pages=28 -->
+- **Titre** : Évaluation des Recettes du budget général
+- **Unité** : (en millions d'euros)
 
 | Désignation des recettes | Évaluations initiales pour 2019 | Évaluations révisées pour 2019 | Évaluations pour 2020 |
 | --- | --- | --- | --- |
@@ -773,7 +764,9 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 
 (1) Les prévisions de solde structurel et de solde effectif de l'ensemble des administrations publiques pour l'année 2020, l'exécution de l'année 2018 et la prévision d'exécution de l'année 2019 s'établissent comme suit :
 
-<!-- tableau id=p031-t259 pages=31 unite="(En points de produit intérieur brut)" -->
+<!-- tableau id=p031-t259 pages=31 -->
+- **Unité** : (En points de produit intérieur brut)
+
 |  | Exécution 2018 | Prévision d’exécution 2019 | Prévision 2020 |
 | --- | --- | --- | --- |
 | Solde structurel (1) | - 2,3 | - 2,2 | - 2,2 |
@@ -806,7 +799,7 @@ En 2020, le rythme de consolidation des comptes publics a de nouveau été ajust
 Les hypothèses ayant servi au calcul du solde structurel et notamment l’estimation de la croissance potentielle de l’économie sont inchangées par rapport à celles de la loi de programmation des finances publiques pour les années 2018 à 2022.
 
 <!-- tableau id=p032-t222 pages=32 -->
-Pour mémoire :
+- **Titre** : Pour mémoire :
 
 | En Md€ | Exécution 2018 | Prévision d’exécution 2019 | Prévision 2020 |
 | --- | --- | --- | --- |
@@ -902,7 +895,7 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 (25) 1° Le tableau du a est remplacé par le tableau suivant :
 
 <!-- tableau id=p035-t200 pages=35 -->
-(26) «
+- **Titre** : (26) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -933,7 +926,7 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 (28) 2° Le tableau du b est remplacé par le tableau suivant :
 
 <!-- tableau id=p035-t605 pages=35-36 -->
-(29) «
+- **Titre** : (29) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -967,7 +960,7 @@ Cet article reprend l’autorisation annuelle de percevoir les impôts et produi
 (31) 3° Le tableau du c est remplacé par le tableau suivant :
 
 <!-- tableau id=p036-t357 pages=36 -->
-(32) «
+- **Titre** : (32) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -1142,7 +1135,7 @@ Cette mesure s’appliquera à compter de l’imposition des revenus de l’ann�
 (35) « 1° Au moins égaux aux seuils suivants :
 
 <!-- tableau id=p040-t381 pages=40 -->
-(36) «
+- **Titre** : (36) «
 
 | Nombre de personnes composant le ménage | Île-de-France (en euros) | Autres régions (en euros) |
 | --- | --- | --- |
@@ -1178,7 +1171,7 @@ Cette mesure s’appliquera à compter de l’imposition des revenus de l’ann�
 (46) « 5. Sous réserve des dispositions du 5 ter, pour les dépenses autres que celles mentionnées au 5 bis, le crédit d’impôt est égal, selon la nature de chaque dépense, aux montants suivants :
 
 <!-- tableau id=p041-t158 pages=41 -->
-(47) «
+- **Titre** : (47) «
 
 | Nature de la dépense › Matériaux d’isolation thermique des parois vitrées à la condition que ces mêmes matériaux viennent en remplacement de parois en simple vitrage mentionnés au 2° du b du 1 › Matériaux d’isolation thermique des parois opaques mentionnés au 3° du b du 1 › Équipements de chauffage ou de fourniture d’eau chaude sanitaire fonctionnant au bois ou autres biomasses ou à l’énergie solaire thermique mentionnés au 1° du c du 1 › Pompes à chaleur, autres que air / air, dont la finalité essentielle est la production d’eau chaude sanitaire mentionnées au 3° du c du 1 | Montant › 40 € / équipement › 15 € / m² pour l’isolation des murs en façade ou pignon par l’intérieur, des rampants de toiture et plafonds de combles aménagés ou aménageables et 50 € / m² pour l’isolation des murs en façade ou pignon par l’extérieur, des toitures-terrasses › 4 000 € pour les chaudières à alimentation automatique fonctionnant au bois ou autres biomasse 3 000 € pour les systèmes solaires combinés 3 000 € pour les chaudières à alimentation manuelle fonctionnant au bois ou autres biomasses 1 500 € pour les poêles à granulés et cuisinières à granulés 2 000 € pour les chauffe-eau solaires individuels 1 000 € pour les poêles à bûches et cuisinières à bûches 600 € pour les foyers fermés et inserts à bûches ou granulés 1 000 € pour les équipements de chauffage ou de production d’eau chaude fonctionnant avec des capteurs solaires hybrides thermiques et électriques à circulation de liquide › 4 000 € pour les pompes à chaleur géothermiques 2 000 € pour les pompes à chaleur air/eau 400 € pour les pompes à chaleur dédiées à la production d’eau chaude sanitaire |
 | --- | --- |
@@ -2914,7 +2907,7 @@ En troisième lieu, cet article propose l'abrogation de l'option pour l'étaleme
 (60) 4° A l'article 278 sexies-0 A, les 1° et 2° sont remplacés par les dispositions suivantes :
 
 <!-- tableau id=p080-t146 pages=80 -->
-(61) «
+- **Titre** : (61) «
 
 | Secteurs ou locaux concernés | Subdivision de l’article 278 sexies | Taux |
 | --- | --- | --- |
@@ -2957,7 +2950,7 @@ En troisième lieu, cet article propose l'abrogation de l'option pour l'étaleme
 <!-- entete-page: PLF 2020 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances 81 -->
 
 <!-- tableau id=p081-t128 pages=81 -->
-(75) « II. – Les taux réduits prévus au I sont égaux à :
+- **Titre** : (75) « II. – Les taux réduits prévus au I sont égaux à :
 
 | Travaux concernés | Subdivision du I du présent article | Taux |
 | --- | --- | --- |
@@ -4010,7 +4003,7 @@ Enfin, des mesures d’accompagnement spécifiques, fiscales et non fiscales, so
 (38) a) Le tableau du b est remplacé par le tableau suivant :
 
 <!-- tableau id=p108-t366 pages=108 -->
-(39) «
+- **Titre** : (39) «
 
 | Usage du produit | Tarifs (en euros par mégawattheure) |
 | --- | --- |
@@ -4224,7 +4217,7 @@ Enfin, afin d'éviter toute surcompensation des coûts de production, inefficace
 (73) « a) Pour les véhicules relevant du nouveau dispositif d’immatriculation, le tarif applicable est le suivant :
 
 <!-- tableau id=p113-t302 pages=113 -->
-(74) «
+- **Titre** : (74) «
 
 | Émissions de dioxyde de carbone (en grammes par kilomètre) | Tarif unitaire (en euro par gramme de dioxyde de carbone) |
 | --- | --- |
@@ -4442,7 +4435,7 @@ Puissance administrative (en CV) Tarif (en euros)
 (165) « II – Le montant de la majoration est fixée, pour chacune des catégories listées dans le tableau suivant, par arrêté du ministre chargé du budget dans les limites prévues par ce même tableau.
 
 <!-- tableau id=p117-t452 pages=117 -->
-(166) «
+- **Titre** : (166) «
 
 | Catégorie de véhicules selon le poids total autorisé en charge | Minimum | Maximum |
 | --- | --- | --- |
@@ -4474,7 +4467,7 @@ Puissance administrative (en CV) Tarif (en euros)
 (175) a) Le tableau du deuxième alinéa du a est remplacé par le tableau suivant :
 
 <!-- tableau id=p118-t146 pages=118-119 -->
-(176) «
+- **Titre** : (176) «
 
 | Emissions de dioxyde de carbone (en grammes par kilomètre) | Tarif 2020 (en euros) |
 | --- | --- |
@@ -4555,7 +4548,7 @@ Puissance administrative (en CV) Tarif (en euros)
 (179) « a) Pour les véhicules mentionnés au a du II :
 
 <!-- tableau id=p119-t628 pages=119-121 -->
-(180) «
+- **Titre** : (180) «
 
 | Emissions de dioxyde de carbone (en grammes par kilomètre) | Tarif 2020 (en euros) |
 | --- | --- |
@@ -4636,7 +4629,7 @@ Puissance administrative (en CV) Tarif (en euros)
 (183) « b) Pour les véhicules mentionnés au b du II :
 
 <!-- tableau id=p121-t452 pages=121 -->
-(184) «
+- **Titre** : (184) «
 
 | Puissance administrative (en CV) | Tarif 2020 (en euros) |
 | --- | --- |
@@ -4766,7 +4759,7 @@ L’objectif de cette mesure est d’assurer une meilleure participation du tran
 (5) « Le tarif de la taxe est fixé par arrêté conjoint des ministres chargés de l’aviation  civile et du budget en fonction de la destination finale et de la catégorie de chaque passager dans les limites définies comme suit :
 
 <!-- tableau id=p125-t346 pages=125 -->
-(6) «
+- **Titre** : (6) «
 
 | Destination finale du passager : | Passager pouvant bénéficier, sans supplément de prix, de services à bord auxquels l’ensemble des passagers ne peut accéder gratuitement | Autre passager |
 | --- | --- | --- |
@@ -4933,7 +4926,7 @@ Le prélèvement sur recettes au profit de la collectivité territoriale de Guya
 (5) 4° Le tableau du neuvième alinéa est remplacé par le tableau suivant :
 
 <!-- tableau id=p131-t347 pages=131 -->
-(6) «
+- **Titre** : (6) «
 
 | Régions | Pourcentages |
 | --- | --- |
@@ -5024,10 +5017,8 @@ Conformément aux engagements pris par le Gouvernement de stabiliser et pérenni
 
 (2) 1°) Un prélèvement sur les recettes de l’État, d’un montant de 72 582 185 euros réparti ainsi :
 
-###### (3)
-
 <!-- tableau id=p135-t304 pages=135 -->
-(3)
+- **Titre** : (3)
 
 | Régions | Montant |
 | --- | --- |
@@ -5050,10 +5041,8 @@ Conformément aux engagements pris par le Gouvernement de stabiliser et pérenni
 
 (4) 2°) Un versement d’une part du produit de la taxe intérieure de consommation sur les produits énergétiques aux régions de métropole et d’outre-mer ainsi qu’à la collectivité de Corse, d’un montant de 156  886 260 euros et réparti ainsi :
 
-###### (5)
-
 <!-- tableau id=p135-t621 pages=135-136 -->
-(5)
+- **Titre** : (5)
 
 | Régions | Montant |
 | --- | --- |
@@ -5083,10 +5072,8 @@ Conformément aux engagements pris par le Gouvernement de stabiliser et pérenni
 
 (8) Le montant de cette reprise est fixé à 11 289 326 euros et se répartit ainsi :
 
-###### (9)
-
 <!-- tableau id=p136-t302 pages=136 -->
-(9)
+- **Titre** : (9)
 
 | Régions | Montant |
 | --- | --- |
@@ -5442,7 +5429,7 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (149) 5° Le tableau du onzième alinéa est remplacé par le tableau suivant :
 
 <!-- tableau id=p144-t495 pages=144-146 -->
-(150) «
+- **Titre** : (150) «
 
 | Départements | Pourcentages |
 | --- | --- |
@@ -5576,7 +5563,7 @@ En second lieu, le présent article prévoit les financements nécessaires aux r
 (160) 6° Le tableau du seizième alinéa est remplacé par le tableau suivant :
 
 <!-- tableau id=p147-t351 pages=147-149 -->
-(161) «
+- **Titre** : (161) «
 
 | Départements | Pourcentages |
 | --- | --- |
@@ -5757,10 +5744,8 @@ Le présent article instaure un mécanisme de garantie pour les départements fa
 
 (1) Pour 2020, les prélèvements opérés sur les recettes sur les recettes de l'État au profit des collectivités territoriales sont évalués à 40 898 219 377 € qui se répartissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p152-t262 pages=152 -->
-(2)
+- **Titre** : (2)
 
 | Intitulé du prélèvement | Montant (en euros) |
 | --- | --- |
@@ -6222,10 +6207,9 @@ S’agissant des dépenses, l’estimation est fondée sur une hypothèse relati
 
 (1) I. - Pour 2020, les ressources affectées au budget, évaluées dans l’état A annexé à la présente loi, les plafonds des charges et l’équilibre général qui en résulte sont fixés aux montants suivants :
 
-###### (2)
-
-<!-- tableau id=p167-t346 pages=167 unite="(En millions d'euros *)" -->
-(2)
+<!-- tableau id=p167-t346 pages=167 -->
+- **Titre** : (2)
+- **Unité** : (En millions d'euros *)
 
 |  | RESSOURCES | CHARGES | SOLDES |
 | --- | --- | --- | --- |
@@ -6257,23 +6241,24 @@ S’agissant des dépenses, l’estimation est fondée sur une hypothèse relati
 <!-- p. 168 -->
 <!-- entete-page: 168 Projet de loi de finances ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE PLF 2020 -->
 
-<!-- tableau id=p168-t114 pages=168 unite="(En millions d'euros *)" -->
+<!-- tableau id=p168-t114 pages=168 -->
+- **Unité** : (En millions d'euros *)
+
 |  | RESSOURCES | CHARGES SOLDES |
 | --- | --- | --- |
 | Solde pour les comptes spéciaux |  | \+ 35 |
 | Solde général |  | - 93 061 |
 
-* Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
+- **Note** : * Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
 <!-- /tableau -->
 
 (3) II. - Pour 2020 :
 
 (4) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
 
-###### (5)
-
-<!-- tableau id=p168-t297 pages=168 unite="(En milliards d’euros)" -->
-(5)
+<!-- tableau id=p168-t297 pages=168 -->
+- **Titre** : (5)
+- **Unité** : (En milliards d’euros)
 
 | Besoin de financement |  |
 | --- | --- |
@@ -6422,10 +6407,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 
 (1) Le plafond des autorisations d’emplois de l’État, pour 2020, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p175-t336 pages=175 -->
-(2)
+- **Titre** : (2)
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en ETPT |
 | --- | --- |
@@ -6519,10 +6502,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-
 
 (1) Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2020, exprimé en équivalents temps plein travaillé, est fixé à 402 032 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p178-t249 pages=178-180 -->
-(2)
+- **Titre** : (2)
 
 | Mission / Programme | Plafond exprimé en ETPT |
 | --- | --- |
@@ -6667,10 +6648,8 @@ Cette évolution intègre :
 
 (1) I. - Pour 2020, le plafond des autorisations d’emplois des agents de droit local des établissements à autonomie financière mentionnés à l’article 66 de la loi de finances pour 1974 (n° 73-1150 du 27 décembre 1973), exprimé en équivalents temps plein, est fixé à 3 411. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p183-t261 pages=183 -->
-(2)
+- **Titre** : (2)
 
 | MISSION / PROGRAMME | PLAFOND exprimé en équivalents temps plein |
 | --- | --- |
@@ -6697,10 +6676,8 @@ Le plafond d’emplois EAF est abaissé de 38 ETP en 2020, compte tenu d’un t
 
 (1) Pour 2020, le plafond des autorisations d’emplois de diverses autorités publiques dont les effectifs ne sont pas inclus dans un plafond d’autorisation des emplois rémunérés par l’État, exprimé en équivalents temps plein travaillé, est fixé à 2 589 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p184-t261 pages=184 -->
-(2)
+- **Titre** : (2)
 
 |  | PLAFOND exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -6733,10 +6710,8 @@ Le présent article fixe, pour 2020, des plafonds couvrant l’ensemble des empl
 
 (1) Les reports de 2019 sur 2020 susceptibles d’être effectués à partir des programmes mentionnés dans le tableau figurant ci-dessous ne pourront excéder le montant des crédits ouverts sur ces mêmes programmes par la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019.
 
-###### (2)
-
 <!-- tableau id=p185-t322 pages=185 -->
-(2)
+- **Titre** : (2)
 
 | INTITULE DU PROGRAMME 2019 | INTITULE DE LA MISSION DE RATTACHEMENT 2019 | INTITULE DU PROGRAMME 2020 | INTITULE DE LA MISSION DE RATTACHEMENT 2020 |
 | --- | --- | --- | --- |
@@ -8532,7 +8507,7 @@ Cette mesure, qui se traduit par un rendement constant pour le CNC, vise à ass
 (14) A. – Le tableau du I est remplacé par le tableau suivant :
 
 <!-- tableau id=p235-t556 pages=235-236 -->
-(15) «
+- **Titre** : (15) «
 
 | Groupe de produits | Du 1er janvier 2022 au 31 décembre 2022 | Du 1er janvier 2023 au 31 décembre 2023 | Du 1er janvier 2024 au 31 décembre 2024 | Du 1er janvier 2025 au 31 décembre 2025 |
 | --- | --- | --- | --- | --- |
@@ -8564,7 +8539,7 @@ Cette mesure, qui se traduit par un rendement constant pour le CNC, vise à ass
 (18) « II. – Pour les différents produits du tabac, le prix de vente au détail appliqué en  Corse est au moins égal à un pourcentage des prix de vente continentaux des mêmes produits, fixé conformément au tableau ci-après :
 
 <!-- tableau id=p236-t304 pages=236 -->
-(19) «
+- **Titre** : (19) «
 
 | Groupe de produits | Du 1er janvier 2022 au 31 décembre 2022 | Du 1er janvier 2023 au 31 décembre 2023 | Du 1er janvier 2024 au 31 décembre 2024 | Du 1er janvier 2025 au 31 décembre 2025 |
 | --- | --- | --- | --- | --- |
@@ -9216,10 +9191,9 @@ Gérald DARMANIN
 
 #### ÉTAT A (Article 37 du Projet de loi) Voies et moyens
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p264-t258 pages=264-267 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p264-t258 pages=264-267 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette › 1. Recettes fiscales | Évaluation pour 2020 |
 | --- | --- | --- |
@@ -9393,7 +9367,9 @@ BUDGET GÉNÉRAL
 <!-- p. 268 -->
 <!-- entete-page: 268 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
-<!-- tableau id=p268-t117 pages=268 unite="(en euros)" -->
+<!-- tableau id=p268-t117 pages=268 -->
+- **Unité** : (en euros)
+
 | Numéro de ligne | Intitulé de la recette vacants | Évaluation pour 2020 |
 | --- | --- | --- |
 | 3131 | Dotation de compensation liée au processus de départementalisation de Mayotte | 107 000 000 |
@@ -9412,10 +9388,9 @@ BUDGET GÉNÉRAL
 <!-- p. 269 -->
 <!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 269 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p269-t192 pages=269 unite="(en euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p269-t192 pages=269 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2020 |
 | --- | --- | --- |
@@ -9447,10 +9422,9 @@ Récapitulation des recettes du budget général
 <!-- p. 270 -->
 <!-- entete-page: 270 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p270-t192 pages=270 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p270-t192 pages=270 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette › Contrôle et exploitation aériens | Évaluation pour 2020 |
 | --- | --- | --- |
@@ -9494,10 +9468,9 @@ BUDGETS ANNEXES
 <!-- p. 271 -->
 <!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 271 -->
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p271-t192 pages=271-274 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p271-t192 pages=271-274 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2020 |
 | --- | --- | --- |
@@ -9623,10 +9596,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 275 -->
 <!-- entete-page: PLF 2020 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 275 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p275-t192 pages=275-276 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p275-t192 pages=275-276 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2020 |
 | --- | --- | --- |
@@ -9679,10 +9651,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT B (Article 38 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p277-t262 pages=277-282 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p277-t262 pages=277-282 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9907,10 +9878,9 @@ BUDGET GÉNÉRAL
 
 #### ÉTAT C (Article 39 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p283-t262 pages=283 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p283-t262 pages=283 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9931,10 +9901,9 @@ BUDGETS ANNEXES
 
 #### ÉTAT D (Article 40 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p284-t278 pages=284-285 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p284-t278 pages=284-285 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9980,10 +9949,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 286 -->
 <!-- entete-page: 286 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p286-t192 pages=286 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p286-t192 pages=286 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10024,10 +9992,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT E (Article 41 du projet de loi) Répartition des autorisations de découvert
 
-### COMPTES DE COMMERCE
-
-<!-- tableau id=p287-t262 pages=287 unite="(en euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p287-t262 pages=287 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -10046,10 +10013,9 @@ COMPTES DE COMMERCE
 |  | Total | 19 896 809 800 |
 <!-- /tableau -->
 
-### COMPTES D'OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p287-t586 pages=287 unite="(en euros)" -->
-COMPTES D'OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p287-t586 pages=287 -->
+- **Titre** : COMPTES D'OPÉRATIONS MONÉTAIRES
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -10073,10 +10039,9 @@ COMPTES D'OPÉRATIONS MONÉTAIRES
 
 #### Tableaux d’évolution des dépenses et observations générales
 
-#### 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2020 à ceux votés pour 2019 (hors fonds de concours)
-
-<!-- tableau id=p291-t232 pages=291 unite="(en euros)" -->
-\1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2020 à ceux votés pour 2019 (hors fonds de concours)
+<!-- tableau id=p291-t232 pages=291 -->
+- **Titre** : 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2020 à ceux votés pour 2019 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Autorisations | d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -10085,10 +10050,8 @@ COMPTES D'OPÉRATIONS MONÉTAIRES
 
 Mission / Programme
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p291-t350 pages=291 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10106,10 +10069,8 @@ Missions constituées de dotations
 | › Cour de justice de la République | 861 500 | 871 500 | 861 500 | 871 500 |
 <!-- /tableau -->
 
-###### Missions interministérielles
-
 <!-- tableau id=p291-t578 pages=291 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10130,7 +10091,9 @@ Missions interministérielles
 <!-- p. 292 -->
 <!-- entete-page: 292 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p292-t117 pages=292-293 unite="(en euros)" -->
+<!-- tableau id=p292-t117 pages=292-293 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | d'aménagement du territoire |  |  |  |  |
@@ -10181,10 +10144,8 @@ Missions interministérielles
 <!-- p. 293 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 293 -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p293-t330 pages=293 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10220,7 +10181,9 @@ Missions ministérielles
 <!-- p. 294 -->
 <!-- entete-page: 294 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p294-t117 pages=294-295 unite="(en euros)" -->
+<!-- tableau id=p294-t117 pages=294-295 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture | 1 268 058 803 | 1 175 772 051 | 1 239 590 023 | 1 169 802 758 |
@@ -10297,10 +10260,9 @@ Missions ministérielles
 <!-- p. 296 -->
 <!-- entete-page: 296 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-#### 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2020 à ceux votés pour 2019 (hors fonds de concours)
-
-<!-- tableau id=p296-t170 pages=296 unite="(en euros)" -->
-\2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2020 à ceux votés pour 2019 (hors fonds de concours)
+<!-- tableau id=p296-t170 pages=296 -->
+- **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2020 à ceux votés pour 2019 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics |
 | --- | --- | --- | --- | --- |
@@ -10308,10 +10270,8 @@ Missions ministérielles
 | › | LFI 2019 | PLF 2020 | LFI 2019 | PLF 2020 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p296-t309 pages=296 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10331,17 +10291,17 @@ Missions constituées de dotations
 <!-- p. 297 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 297 -->
 
-<!-- tableau id=p297-t139 pages=297 unite="(en euros)" -->
+<!-- tableau id=p297-t139 pages=297 -->
+- **Unité** : (en euros)
+
 | Titre 2. Dépenses de personnel | Titre 2. Dépenses de personnel | Titre 2. Dépenses de personnel | Titre 2. Dépenses de personnel | Titre 2. Dépenses de personnel |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
 | › | LFI 2019 | PLF 2020 | LFI 2019 | PLF 2020 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p297-t277 pages=297 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10349,10 +10309,9 @@ Missions constituées de dotations
 | › Provision relative aux rémunérations publiques | 52 749 773 | 26 000 000 | 52 749 773 | 26 000 000 |
 <!-- /tableau -->
 
-###### Missions interministérielles
-
-<!-- tableau id=p297-t356 pages=297-298 unite="(en euros)" -->
-Missions interministérielles
+<!-- tableau id=p297-t356 pages=297-298 -->
+- **Titre** : Missions interministérielles
+- **Unité** : (en euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10390,10 +10349,9 @@ Missions interministérielles
 <!-- p. 298 -->
 <!-- entete-page: 298 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-###### Missions ministérielles
-
-<!-- tableau id=p298-t314 pages=298-299 unite="(en euros)" -->
-Missions ministérielles
+<!-- tableau id=p298-t314 pages=298-299 -->
+- **Titre** : Missions ministérielles
+- **Unité** : (en euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10458,17 +10416,17 @@ Missions ministérielles
 <!-- p. 300 -->
 <!-- entete-page: 300 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p300-t139 pages=300 unite="(en euros)" -->
+<!-- tableau id=p300-t139 pages=300 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement | Titre 3. Dépenses de fonctionnement | Titre 3. Dépenses de fonctionnement | Titre 3. Dépenses de fonctionnement | Titre 3. Dépenses de fonctionnement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
 | › | LFI 2019 | PLF 2020 | LFI 2019 | PLF 2020 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p300-t277 pages=300 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10476,10 +10434,8 @@ Missions constituées de dotations
 | › Dépenses accidentelles et imprévisibles | 424 000 000 | 424 000 000 | 124 000 000 | 124 000 000 |
 <!-- /tableau -->
 
-###### Missions interministérielles
-
 <!-- tableau id=p300-t356 pages=300 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10513,7 +10469,9 @@ Missions interministérielles
 <!-- p. 301 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 301 -->
 
-<!-- tableau id=p301-t130 pages=301 unite="(en euros)" -->
+<!-- tableau id=p301-t130 pages=301 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2019 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Vie de l'élève | 51 972 507 | 46 713 099 | 51 972 507 | 46 713 099 |
@@ -10543,10 +10501,8 @@ Missions interministérielles
 | › Jeux olympiques et paralympiques 2024 | 8 000 000 | 8 000 000 | 8 000 000 | 8 000 000 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p301-t687 pages=301 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10560,7 +10516,9 @@ Missions ministérielles
 <!-- p. 302 -->
 <!-- entete-page: 302 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p302-t117 pages=302-304 unite="(en euros)" -->
+<!-- tableau id=p302-t117 pages=302-304 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2019 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 839 217 191 | 841 630 055 | 838 980 124 | 834 512 100 |
@@ -10649,7 +10607,9 @@ Missions ministérielles
 <!-- p. 305 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 305 -->
 
-<!-- tableau id=p305-t139 pages=305 unite="(en euros)" -->
+<!-- tableau id=p305-t139 pages=305 -->
+- **Unité** : (en euros)
+
 | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -10658,10 +10618,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p305-t316 pages=305 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10675,7 +10633,9 @@ Missions interministérielles
 <!-- p. 306 -->
 <!-- entete-page: 306 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p306-t139 pages=306 unite="(en euros)" -->
+<!-- tableau id=p306-t139 pages=306 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -10684,10 +10644,8 @@ Missions interministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p306-t317 pages=306 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10710,10 +10668,8 @@ Missions interministérielles
 | › Sport | 0 | 500 000 | 1 764 565 | 2 344 945 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p306-t657 pages=306 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10730,7 +10686,9 @@ Missions ministérielles
 <!-- p. 307 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 307 -->
 
-<!-- tableau id=p307-t130 pages=307 unite="(en euros)" -->
+<!-- tableau id=p307-t130 pages=307 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2019 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Conduite et pilotage des politiques de l'intérieur | 69 513 142 | 107 265 436 | 84 946 126 | 127 111 840 |
@@ -10771,7 +10729,9 @@ Missions ministérielles
 <!-- p. 308 -->
 <!-- entete-page: 308 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p308-t117 pages=308 unite="(en euros)" -->
+<!-- tableau id=p308-t117 pages=308 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses › Mission / Programme | Titre 5. Dépenses › Autorisations › LFI 2019 | d’investissement › Autorisations | d’investissement › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Protection judiciaire de la jeunesse | 38 030 | 000 | 43 960 000 | 18 111 742 | 24 043 818 |
@@ -10793,7 +10753,9 @@ Missions ministérielles
 <!-- p. 309 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 309 -->
 
-<!-- tableau id=p309-t139 pages=309 unite="(en euros)" -->
+<!-- tableau id=p309-t139 pages=309 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -10802,10 +10764,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p309-t317 pages=309 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10843,7 +10803,9 @@ Missions interministérielles
 <!-- p. 310 -->
 <!-- entete-page: 310 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p310-t130 pages=310 unite="(en euros)" -->
+<!-- tableau id=p310-t130 pages=310 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2019 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Enseignement technique agricole | 484 146 621 | 487 279 072 | 484 146 621 | 487 279 072 |
@@ -10871,10 +10833,8 @@ Missions interministérielles
 | › Jeux olympiques et paralympiques 2024 | 230 000 000 | 313 700 000 | 57 250 000 | 121 250 000 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p310-t680 pages=310 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -10891,7 +10851,9 @@ Missions ministérielles
 <!-- p. 311 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 311 -->
 
-<!-- tableau id=p311-t130 pages=311-313 unite="(en euros)" -->
+<!-- tableau id=p311-t130 pages=311-313 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2019 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Conduite et pilotage des politiques de l'intérieur | 70 218 869 | 69 118 869 | 70 218 869 | 69 118 869 |
@@ -10973,7 +10935,9 @@ Missions ministérielles
 <!-- p. 314 -->
 <!-- entete-page: 314 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p314-t139 pages=314 unite="(en euros)" -->
+<!-- tableau id=p314-t139 pages=314 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -10982,10 +10946,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p314-t317 pages=314 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11013,10 +10975,8 @@ Missions interministérielles
 | › Sport | 752 000 | 2 200 000 | 652 000 | 1 200 000 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p314-t784 pages=314 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11027,7 +10987,9 @@ Missions ministérielles
 <!-- p. 315 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 315 -->
 
-<!-- tableau id=p315-t130 pages=315 unite="(en euros)" -->
+<!-- tableau id=p315-t130 pages=315 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières › Mission / Programme l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2019 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Culture | 152 354 520 | 88 854 520 | 91 354 520 | 108 154 520 |
@@ -11059,10 +11021,9 @@ Missions ministérielles
 <!-- p. 316 -->
 <!-- entete-page: 316 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-#### 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2020 à ceux votés pour 2019 (budget général ; hors fonds de concours)
-
-<!-- tableau id=p316-t194 pages=316 unite="(en euros)" -->
-\3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2020 à ceux votés pour 2019 (budget général ; hors fonds de concours)
+<!-- tableau id=p316-t194 pages=316 -->
+- **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2020 à ceux votés pour 2019 (budget général ; hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre / Catégorie | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
@@ -11096,10 +11057,9 @@ Missions ministérielles
 <!-- p. 317 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 317 -->
 
-#### 4. Tableau d’évolution des plafonds d’emplois
-
-<!-- tableau id=p317-t148 pages=317-318 unite="(en ETPT)" -->
-\4. Tableau d’évolution des plafonds d’emplois
+<!-- tableau id=p317-t148 pages=317-318 -->
+- **Titre** : 4. Tableau d’évolution des plafonds d’emplois
+- **Unité** : (en ETPT)
 
 | Ministère ou budget annexe / Programme | Emplois 2019 | Emplois 2020 |
 | --- | --- | --- |
@@ -11184,10 +11144,9 @@ Missions ministérielles
 <!-- p. 319 -->
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 319 -->
 
-#### 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2020 à celles de 2019
-
-<!-- tableau id=p319-t191 pages=319 unite="(en euros)" -->
-\5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2020 à celles de 2019
+<!-- tableau id=p319-t191 pages=319 -->
+- **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2020 à celles de 2019
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations | d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11196,10 +11155,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p319-t349 pages=319 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -11235,7 +11192,9 @@ Missions interministérielles
 <!-- p. 320 -->
 <!-- entete-page: 320 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-<!-- tableau id=p320-t117 pages=320-321 unite="(en euros)" -->
+<!-- tableau id=p320-t117 pages=320-321 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Solidarité, insertion et égalité des chances | 0 | 475 000 | 0 | 475 000 |
@@ -11311,10 +11270,9 @@ Missions interministérielles
 <!-- p. 322 -->
 <!-- entete-page: 322 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
-#### 6. Présentation, regroupée par ministère, des crédits proposés pour 2020 par programme du budget général
-
-<!-- tableau id=p322-t194 pages=322-325 unite="(en euros)" -->
-\6. Présentation, regroupée par ministère, des crédits proposés pour 2020 par programme du budget général
+<!-- tableau id=p322-t194 pages=322-325 -->
+- **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2020 par programme du budget général
+- **Unité** : (en euros)
 
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11469,10 +11427,9 @@ Missions interministérielles
 
 #### Tableaux de synthèse des comptes spéciaux
 
-###### Solde des comptes spéciaux
-
-<!-- tableau id=p326-t229 pages=326 unite="(en euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p326-t229 pages=326 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -11491,10 +11448,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-###### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p326-t516 pages=326 unite="(en euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p326-t516 pages=326 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2019 | PLF 2020 |
 | --- | --- | --- |

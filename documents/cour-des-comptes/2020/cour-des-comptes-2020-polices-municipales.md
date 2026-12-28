@@ -26,7 +26,6 @@ errata: []
 ##### Octobre 2020
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- sommaire -->
 - Chapitre II Les missions : des polices de proximité, de prévention ou d’intervention ? — p. 79
@@ -91,7 +89,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -107,7 +104,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Procédures et méthodes
 
@@ -127,7 +123,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 La présente enquête a été pilotée par une formation inter-juridictions. Elle a associé la Cour des comptes et sept chambres régionales des comptes : Auvergne-Rhône-Alpes, Hauts-de-France, Île-de-France, La Réunion, Normandie, Occitanie et Provence-Alpes-Côte d’Azur. L’échantillon territorial était constitué de polices municipales de communes et d’intercommunalités, réparties sur le territoire métropolitain et à La Réunion, en milieu urbain comme rural, et présentant des caractéristiques variées.
 
@@ -144,7 +139,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Délibéré
 
@@ -169,7 +163,6 @@ M. Lefort secrétaire général, assurait le secrétariat de la chambre du conse
 Fait à la Cour, le 13 octobre 2020.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Synthèse
 
@@ -183,7 +176,6 @@ Dans une enquête portant sur L’organisation et la gestion des forces de sécu
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Dans le cadre d’une enquête achevée en juin 2020, la Cour a actualisé l’analyse réalisée en 2011. Elle observe que le développement des polices municipales qui se poursuit concerne moins les effectifs que les compétences et les équipements. Surtout, leur existence même ne fait plus guère l’objet de débats de principe et les polices municipales se trouvent durablement installées comme une composante utile, voire indispensable, de la sécurité publique.
 
@@ -200,7 +192,6 @@ Les services de police municipale se sont multipliés et leurs effectifs ont cr�
 [^3]: 3 Cour des comptes, Rapport public annuel 2018, Les activités privées de sécurité : une contribution croissante à la sécurité publique, une régulation insuffisante. La Documentation française, février 2018, disponible sur www.ccomptes.fr.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 SYNTHÈSE
 
@@ -220,7 +211,6 @@ En revanche, des débats importants ont désormais trait à l’encadrement des 
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ##### Une gouvernance nationale à réformer
 
@@ -239,7 +229,6 @@ Toutes les polices municipales, y compris les plus étoffées, ont la responsabi
 Ce faisant, ces polices municipales tendent à s’assimiler aux unités de voie publique de la police nationale, au-delà du partage des tâches initialement prévu par les conventions de coordination qui sont censées organiser leurs relations. Il est difficile de savoir si ce phénomène est l’effet de l’occupation, par les polices municipales, du vide créé par un moindre
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 SYNTHÈSE
 
@@ -261,7 +250,6 @@ De véritables dispositifs d’évaluation de la performance des polices municip
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Tout porte à croire que la croissance des polices municipales se poursuivra. Dans le cadre de l’état d’urgence sanitaire, les agents de police municipale ont également été fortement sollicités pour sanctionner les infractions aux règles de sécurité sanitaire.
 
@@ -278,7 +266,6 @@ Si, comme tout le donne à penser, les polices municipales sont appelées à inv
 [^4]: 4 Cour des comptes, Rapport public thématique, La Préfecture de police de Paris. La Documentation française, décembre 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Récapitulatif des recommandations
 
@@ -300,7 +287,6 @@ Si, comme tout le donne à penser, les polices municipales sont appelées à inv
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 \9. Améliorer la qualité de la formation continue obligatoire et inclure dans la formation initiale la formation préalable à l’armement pour les armes de catégorie D (SGMI, DCS, CNFPT).
 
@@ -309,7 +295,6 @@ Si, comme tout le donne à penser, les polices municipales sont appelées à inv
 \11. Organiser le contrôle externe des polices municipales selon des modalités adaptées (SGMI, DCS).
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Introduction
 
@@ -325,7 +310,6 @@ Si « l’État a le devoir d’assurer la sécurité en veillant, sur l’ensem
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 La pluralité des forces de sécurité publique se retrouve dans de nombreux pays européens, y compris certains de ceux qui n’ont pas une organisation fédérale, notamment l’Espagne et l’Italie. Les missions de sécurité publique y sont assurées par un ensemble de services relevant d’autorités nationales ou locales9.
 
@@ -340,7 +324,6 @@ Dans les espaces ruraux et périurbains et sur les voies de circulation14, les m
 [^9]: 9 Cf. annexe n° 4 : Les polices locales ou municipales en Europe. 10 La police nationale est présente sur 5 % du territoire où sont concentrés 50 % de la population. 11 La DCSP dispose de plus de 60 000 agents, effectif le plus important des directions opérationnelles de la direction générale de la police nationale. 12 La DSPAP, service de 20 000 agents, a absorbé les services de sécurité publique des départements de la petite couronne lors de la création de la police de l’agglomération parisienne en 2009. 13 Cour des comptes, La Préfecture de police de Paris : Réformer pour mieux assurer la sécurité dans l’agglomération parisienne, rapport public thématique. La Documentation française, décembre 2019, disponible sur www.ccomptes.fr. 14 Article L. 421-1 du code de la sécurité intérieure.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 INTRODUCTION
 
@@ -358,7 +341,6 @@ En 2011, la Cour avait constaté que les polices municipales s’étaient, au co
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Ce développement avait engendré des inégalités de situation entre villes ou territoires. Au moyen de conventions de coordination conclues par les communes, les polices municipales remplissaient des missions plus ou moins étendues, de la simple application des arrêtés du maire à l’interpellation des délinquants sur la voie publique. Les conditions de mise en œuvre des politiques de sécurité de l’État pouvaient donc varier en fonction des doctrines d’emploi et des degrés de professionnalisation des polices municipales. La Cour notait que « l’État paraît s’accommoder de cette situation au nom du principe de libre administration des collectivités territoriales mais surtout faute de moyens pour exercer une action régulatrice »23.
 
@@ -375,7 +357,6 @@ Les attributions des policiers municipaux ont été étendues par une série de 
 [^23]: 23 Rapport précité, p. 124. 24 Cf. annexe n° 2. 25 Cf. ordonnance n° 2012-351 du 12 mars 2012. 26 Cf. décret n° 2012-2 du 2 janvier 2012 relatif aux conventions types de coordination en matière de police municipale. 27 Cf. décret n° 2016-1616 du 28 novembre 2016. 28 Cf. loi n° 2017-258 du 28 février 2017 relative à la sécurité publique. 29 Cf. décrets n° 2017-1523 du 3 novembre 2017 et n° 2018-387 du 24 mai 2018.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 INTRODUCTION
 
@@ -397,7 +378,6 @@ La loi n° 2003-239 du 18 mars 2003 pour la sécurité intérieure a fait de la 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Le Président de la République a fait référence au « continuum de
 
@@ -414,7 +394,6 @@ Le champ de l’enquête s’étend aux polices municipales implantées en zones
 [^30]: 30 Cf. rapport Fauvergue-Thourot précité. 31 Assemblée nationale, document n° 2573, proposition de loi Vers une sécurité globale, 14 janvier 2020.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 INTRODUCTION
 
@@ -433,7 +412,6 @@ Vingt ans après la loi du 15 avril 1999 relative aux polices municipales, le pr
 [^32]: 32 Annexe n° 4. 33 Annexe n° 5.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Chapitre I
 
@@ -451,7 +429,6 @@ La sécurité publique est un enjeu majeur à la fois pour la population34 et le
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 La croissance des effectifs de policiers municipaux tend à se maintenir, mais à un rythme moindre (2002-2010 : augmentation de 35 % ; 2010-2019 : augmentation de 24 %). Les policiers municipaux représentent aujourd’hui près de 10 % des forces de sécurité intérieure. À ceux-ci, il convient d’ajouter les agents de surveillance de la voie publique dits « ASVP35 » (8 239) et les gardes-champêtres36 (725), ce qui porte le total des effectifs à 32 898 agents pour l’année 2019. L’ensemble de cette force de police locale a crû de 11 % de 2014 à 2019. En 2020, à titre de comparaison, les effectifs des policiers sont de 149 058 policiers et de 100 681 gendarmes37.
 
@@ -464,7 +441,6 @@ Les policiers municipaux ont la charge d’exécuter les tâches relevant de la 
 [^35]: 35 Sur le statut et les attributions des agents de surveillance de la voie publique, voir annexe n° 6. 36 Cf. annexe n° 7. 37 Données du projet annuel de performance pour 2020 de la mission « Sécurités ».
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -486,7 +462,6 @@ La diversité des statuts se retrouve en outre-mer, comme l’illustre la situat
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ###### L’évolution différenciée des effectifs des polices municipales à la Réunion
 
@@ -501,7 +476,6 @@ Le nombre de services de police municipale sur le territoire national s’élèv
 [^41]: 41 Saint-Denis, 19ème ville de France par la population (145 000 habitants), se classe en effectif d’agents de police (38) 88ème sur les 100 premières polices municipales. 42 Cette évolution doit être considérée avec prudence : l’enquête statistique annuelle n’a pris en compte les polices municipales de Guyane et de Polynésie qu’à partir de 2014 et de 2018 ; le département de l’Indre ne disposerait d’aucun effectif de policier municipal, garde-champêtre ou ASVP, ce qui ne correspond pas à la réalité (cf. Argenton-sur-Creuse).
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -515,7 +489,6 @@ Les villes du Sud de la France dominent le classement des quinze communes compta
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ###### Carte n° 1 : taux de couverture48 du territoire français par les polices municipales
 
@@ -524,16 +497,13 @@ Source : ministère de l’intérieur (direction des libertés publiques et des 
 [^48]: 48 Le taux de couverture correspond au nombre de policiers municipaux pour 1 000 habitants par département.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
 33
 
-###### Tableau n° 1 : taux d’effort et effectifs des 15 communes comptant le plus de policiers municipaux (2018)
-
 <!-- tableau id=p033-t210 pages=33 -->
-Tableau n° 1 : taux d’effort et effectifs des 15 communes comptant le plus de policiers municipaux (2018)
+- **Titre** : Tableau n° 1 : taux d’effort et effectifs des 15 communes comptant le plus de policiers municipaux (2018)
 
 | Position |  | Commune (département) | Effectif | Nombre de policiers/1 000 habitants |
 | --- | --- | --- | --- | --- |
@@ -552,9 +522,9 @@ Tableau n° 1 : taux d’effort et effectifs des 15 communes comptant le plus de
 | 13 | Strasbourg (67) |  | 141 | 0,5 |
 | › 14 | Lille (59) |  | 115 | 0,49 |
 | 15 | Nantes (44) |  | 115 | 0,37 |
-<!-- /tableau -->
 
-Source : collectivités territoriales pour les communes de l’échantillon et data.gouv.fr pour les autres communes
+- **Source** : collectivités territoriales pour les communes de l’échantillon et data.gouv.fr pour les autres communes
+<!-- /tableau -->
 
 Parmi les villes de plus de 100 000 habitants, seules celles de Brest et de Paris ne sont pas dotées d’un service de police municipale et n’ont pas recruté de policiers municipaux ; à Paris, ville où les responsabilités de police du maire sont particulières, cette situation pourrait évoluer à court terme (cf. Ch. I, § I-E). Tous les chefs-lieux de département, à l’exception de cinq d’entre eux49, disposent d’un tel service. Depuis le précédent rapport de la Cour, trois communes ont créé un service de police municipale (Le Mans, Nanterre et Saint-Nazaire).
 
@@ -564,7 +534,6 @@ Parmi les villes de plus de 100 000 habitants, seules celles de Brest et de Pari
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ###### Graphique n° 2 : répartition des services de police municipale selon la taille de l’effectif
 
@@ -585,7 +554,6 @@ On constate une forte concentration des effectifs : 70 % des polices municipales
 Des collectivités font le choix de ne pas avoir une police municipale. Tel est le cas de Brest (Finistère) dont la population municipale atteint près de 140 000 habitants et qui, à cet égard, apparaît comme une exception. D’autres communes privilégient une politique de prévention et de sécurité publique, sans police municipale ni vidéoprotection dans les rues. Ainsi, la commune d’Issy-les-Moulineaux (Hauts-de-Seine) se démarque dans un département où 30 communes sur 36 ont une police municipale et des caméras de vidéoprotection.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -603,7 +571,6 @@ D’autres collectivités considèrent que la sécurité publique est une missio
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Dans le même département, après un débat public et une consultation locale en 2003, Vitry-sur-Seine (92 000 habitants) s’est finalement dotée d’une police municipale54. En 2019, elle a commencé à déployer des caméras de vidéoprotection, à titre expérimental, dans l’objectif de lutter prioritairement contre les dépôts sauvages55, comme c’est, par exemple, le cas à Molenbeek-Saint-Jean, en Belgique (cf. annexe n° 1).
 
@@ -612,7 +579,6 @@ D’autres collectivités font évoluer leurs agents de surveillance de la voie 
 [^54]: 54 L’effectif de cette police municipale est de 25 agents au 31 décembre 2018. Sa mission est centrée sur la tranquillité publique. 55 La ville a implanté six caméras dans le premier des trois secteurs expérimentaux qu’elle doit équiper et mettre en service, dès la fin de la période de confinement liée à la covid 19, un centre de supervision situé au sein de l’hôtel de ville dont l’équipement est d’ores et déjà achevé. 56 Cf. le site www.chevillylarue.fr, rubrique Police municipale. 57 Les policiers municipaux de Chevilly-Larue ont un rôle de prévention et de sensibilisation auprès des publics spécifiques comme les élèves (dangers de la route) ou les personnes âgées (lutte contre le démarchage abusif, les escroqueries). Leurs missions consistent dans l’encadrement des manifestations organisées sur le territoire, le respect des arrêtés municipaux et règles sanitaires ainsi que la lutte contre les incivilités, les dépôts sauvages, les infractions routières et les nuisances sonores. 58 Les communes voisines de L’Haÿ-les-Roses (31 000 habitants) et de Thiais (29 000 habitants) disposent respectivement de 18 policiers et de cinq agents administratifs et de 29 agents municipaux.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -644,7 +610,6 @@ Dans le deuxième cas de figure, le président de l’EPCI recrute et affecte le
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Selon la délégation aux coopérations de sécurité du ministère de l’intérieur, une quarantaine de dispositifs de mutualisation existait en 2018, principalement dans le cadre des deux premières possibilités mentionnées ci-dessus.
 
@@ -657,7 +622,6 @@ En Seine-Maritime, Caux Seine Agglo62 (80 000 habitants, 50 communes, 450 agents
 [^60]: 60 Villes de France, Panorama de la police municipale, novembre 2018. 61 Enquête en ligne conduite entre mars et avril 2018 en partenariat avec La Gazette des communes. 62 Cf. le site www.cauxseine.fr, rubrique Police/sécurité.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -683,7 +647,6 @@ La police municipale intercommunale des transports (PMIT) d’Orléans63, commun
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Organisée en trois vacations (matin, après-midi, nuit), cette brigade
 
@@ -702,7 +665,6 @@ La collectivité dispose d’un centre de supervision urbain métropolitain qui 
 [^64]: 64 En cas d’incidents sur la commune d’Ingré, le maire considère que la police nationale, qui est armée, interviendra. 65 Cf. le site www.nantesmetropole.fr. 66 Des actions ponctuelles seront également possibles sur le réseau non structurant.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -726,7 +688,6 @@ Les agents de police transférés à Plaine Vallée ont une compétence partagé
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 La mutualisation s’étend à une unité cynotechnique, à l’habillement,
 
@@ -745,7 +706,6 @@ Par ailleurs, des conventions de mutualisation entre communes70 sont signées pa
 [^69]: 69 Cf. article L. 132-14 du CSI. 70 Par exemple, les maires de Plouguerneau et de Lannilis ont signé en juillet 2019 une convention de mutualisation pour développer la coopération entre les deux communes du Nord-Finistère. 71 L’article L. 512-1 du code de sécurité intérieure prévoit la transmission de ces conventions au préfet.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -761,7 +721,6 @@ La DLPAJ estime en outre qu’une évolution n’est pas d’actualité car « l
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 La loi n° 2019-1461 du 27 décembre 2019 relative à l’engagement dans la vie locale et à la proximité de l’action publique, portée par le ministère de la cohésion des territoires et des relations avec les collectivités territoriales, a assoupli les conditions de mutualisation des agents de police municipale (article 61) et des gardes-champêtres (article 63) au niveau intercommunal en confiant aux présidents de l’EPCI un pouvoir d’initiative partagé avec les maires pour le recrutement d’agents de police municipale au niveau intercommunal.
 
@@ -778,7 +737,6 @@ La loi du 31 décembre 1975 a réformé le statut de la capitale pour le rapproc
 [^74]: 74 Par exemple, celui de 80 000 habitants, fixé par l’article L. 512-1 CSI, au-delà duquel une mise en commun entre communes par voie conventionnelle n’est pas possible. 75 Loi n° 75-1331 du 31 décembre 1975. 76 Loi n° 82-1169 du 31 décembre 1982 dite « loi PLM », loi n° 86-1308 du 29 septembre 1986 portant adaptation du régime administratif et financier de la ville de Paris, loi n° 2002-276 du 27 février 2002 relative à la démocratie de proximité.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -796,7 +754,6 @@ Le Conseil d’État, dans son avis du 15 juillet 2019 sur le projet de loi « E
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Ce partage de compétences constitue cependant un équilibre provisoire qui devrait évoluer alors que la ville de Paris s’apprête à constituer une police municipale81.
 
@@ -811,7 +768,6 @@ La Ville souhaite doter l’ensemble des agents de la DPSP de pouvoirs identique
 [^81]: 81 La « police municipale » a fait l’objet d’une communication et d’un débat au Conseil de Paris des 4 et 5 février 2019. 82 Dont une centaine de « médiateurs » et près de 700 agents d’accueil et de surveillance des parcs et jardins.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -835,7 +791,6 @@ La loi n° 2016-41 du 26 janvier 201684 prévoit que, dès la constatation de to
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 La loi n° 2016-339 du 22 mars 201686 offre la possibilité aux communes contiguës desservies par un ou plusieurs réseaux de transports publics de conclure entre elles une convention locale de sûreté des transports collectifs, afin de permettre à leurs polices municipales d’exercer indistinctement leurs compétences sur les parties de réseaux qui les traversent.
 
@@ -848,7 +803,6 @@ La loi n° 2017-1510 du 30 octobre 201789 permet au préfet d’instaurer des p�
 86 Cf. loi n° 2016-339 du 22 mars 2016 relative à la prévention et à la lutte contre les incivilités, contre les atteintes à la sécurité publique et contre les actes terroristes dans les transports collectifs de voyageurs. 87 Le relevé d’identité prévu par l’article 78-6 du code de procédure pénal constitue le corollaire des pouvoirs de verbalisation étendus des agents de police municipale, notamment en matière de contraventions au code de la route et aux arrêtés de police du maire. La loi du 28 février 2017 a complété l’article 78-6 CPP pour préciser que « pendant le temps nécessaire à l’information et à la décision de l’officier de police judiciaire, le contrevenant est tenu de demeurer à la disposition d’un agent mentionné au même premier alinéa. La violation de cette obligation est punie de deux mois d’emprisonnement et de 7 500 € d’amende ». 88 En application de l’article L. 511-1, alinéa 6, ils peuvent également procéder à l’inspection visuelle des bagages et, avec le consentement de leur propriétaire, à leur fouille. 89 Cf. loi n° 2017-1510 du 30 octobre 2017 renforçant la sécurité intérieure et la lutte contre le terrorisme. 90 Cf. article L. 226-1 du CSI, issu de l’article 1er de la loi du 30 octobre 2017. 91 Le principe de la participation d’agents de police municipale aux opérations de vérification dans le cadre d’un périmètre de protection peut être inscrit dans la convention de coordination des interventions de la police municipale et des forces de sécurité de l’État, sans préjudice de la nécessité de rechercher l’accord du maire pour chaque périmètre de protection édicté.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -868,7 +822,6 @@ L’efficacité du dispositif est louée pour désamorcer un échange tendu. L�
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ##### 2 - Des dispositions parfois non mises en œuvre
 
@@ -885,7 +838,6 @@ Un dispositif semble avoir échappé à la nécessité d’un encadrement juridi
 [^93]: 93 Cf. loi MAPTAM du 27 janvier 2014. 94 178 communes ou EPCI dotés d’une brigade canine en 2019.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -905,7 +857,6 @@ Si la place du binôme constitué de l’animal et du maître-chien semble admis
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 #### B - Un accès encore trop limité aux fichiers de police au regard des exigences opérationnelles des services de police municipale
 
@@ -918,7 +869,6 @@ La loi n° 2003-239 du 18 mars 2003 pour la sécurité intérieure avait ouvert 
 [^98]: 98 Cf. l’ordonnance n° 2018-1125 du 12 décembre 2018 prise en application de l’article 32 de la loi n° 2018-493 du 20 juin 2018 relative à la protection des données personnelles et portant modification de la loi du 6 janvier 1978. Pris en application du règlement (UE) 2016/679 et de la directive (UE) 2016/680 du Parlement européen et du Conseil du 27 avril 2016, le texte, qui a modifié les règles relatives à la protection des données personnelles et à la CNIL, est entré en vigueur le 1er juin 2019. 99 Décision n° 2012-652 DC du 22 mars 2012. 100 Décret n° 2018-387 du 24 mai 2018 précisant les conditions d’accès aux informations des traitements de données à caractère personnel relatifs au permis de conduire et à la circulation des véhicules. Ce texte a pour objet de déterminer les catégories de personnes autorisées à accéder directement aux données du SNPC et du SIV ou à en être destinataires par l’intermédiaire d’un agent de l’État.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -938,7 +888,6 @@ En revanche, un accès direct des policiers municipaux au fichier des objets et 
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 De son côté, le président de la CCPM plaide pour un accès beaucoup plus large à un très grand nombre de fichiers, dont celui des personnes recherchées et le fichier de surveillance des personnes radicalisées au motif de terrorisme « fichés S ». L’exploitation des informations contenues dans ces fichiers est toutefois en décalage avec le cœur des missions des polices municipales ; aussi cette extension n’est-elle pas souhaitable.
 
@@ -953,7 +902,6 @@ Les policiers municipaux sont de plus en plus armés. L’enquête annuelle de l
 [^102]: 102 Cf. Question écrite de M. Jean-Claude Bouchet n° 13571, J.O. de l’Assemblée nationale du 24 septembre et réponse du ministère de l’intérieur publiée le 24 octobre 2019. 103 Cf. Question écrite de Mme Patricia Mirallès n° 14185 publiée au Journal officiel du 13 novembre 2018.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -979,7 +927,6 @@ En 2010, la Cour relevait qu’en zone police 39 % des policiers disposaient d�
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 - pour la catégorie D : matraques de type « bâton de défense » ou « tonfa », matraques ou « tonfas » télescopiques ; générateurs d'aérosols incapacitants ou lacrymogènes de moins de 100 ml ; projecteurs hypodermiques.
 
@@ -998,7 +945,6 @@ Trois types de missions peuvent justifier le port d’armes : la surveillance g�
 Le débat actuel concerne le port d’armes à feu, plus particulièrement d’armes de poing, les armes d’épaule étant prohibées (pour autant, certaines communes, telles que Clamart et Marseille, expriment le besoin d’équiper d’armes d’épaule leurs policiers). Le principe même d’armer les policiers municipaux n’est plus remis en cause.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1018,7 +964,6 @@ L’obligation de convention préalablement à l’armement n’a pas seulement 
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Le préfet du Gard n’a pas remis en cause cet armement au motif qu’il
 
@@ -1043,7 +988,6 @@ Cette proposition, reprise par le rapport précité des députés Alice Thourot 
 [^107]: 107 D’un continuum de sécurité vers une sécurité globale, Alice Thourot et Jean-Michel Fauvergue, députés, septembre 2018.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1063,7 +1007,6 @@ Les maires sont soumis à une forte demande de leurs policiers pour être dotés
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 #### D - L’usage des armes par les policiers municipaux :
 
@@ -1078,7 +1021,6 @@ L’article L. 435-1 du CSI, créé par l’article 1er de la loi n° 2017-258 d
 [^108]: 108 Cf. circulaire du secrétaire général du 11 juin 2010 « pour la sécurité de l’intervention, tenant notamment à la maîtrise de la ou des personnes menaçantes dont la maîtrise s’avère nécessaire, le PIE ne doit pas être confié à un policier municipal travaillant seul » et circulaire DGGN/DGPN 2014-5334 du 2 septembre 2014 sur l’usage du PIE. 109 Article 122-5 du code pénal : « N’est pas pénalement responsable la personne qui, devant une atteinte injustifiée envers elle-même ou autrui, accomplit, dans le même temps, un acte commandé par la nécessité de la légitime défense d’elle-même ou d’autrui, sauf s’il y a disproportion entre les moyens de défense employés et la gravité de l’atteinte… ».
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1098,7 +1040,6 @@ Dans ce domaine, le principal poste de dépense est lié aux entraînements (sta
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ## IV - Un usage croissant de la vidéoprotection :
 
@@ -1113,7 +1054,6 @@ Les systèmes permettant d’utiliser les images afin d’identifier les personn
 [^111]: 111 Un système de vidéoprotection est en général composé de cinq éléments : une caméra vidéo, un enregistreur des flux vidéo, un système de visualisation pour observer le flux vidéo, des liaisons entre les différents éléments et, en option, des logiciels d’analyse et de traitement d’images. 112 Cf. Notice d’information relative au formulaire CERFA n° 13806*03 et 14095*02 – demande d’autorisation d’un système de vidéoprotection (ministère de l’intérieur).
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1131,7 +1071,6 @@ La période couverte par le rapport que la Cour a publié en 2011 avait été ma
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 #### A - Le développement des caméras de surveillance de la voie publique
 
@@ -1156,7 +1095,6 @@ En règle générale, un tel centre est divisé en deux unités :
 [^114]: 114 Colombelles et Vitry-sur-Seine (qui en ont installées en 2019), Cormelles-le-Royal, Feyzin. 115 Berre l’Étang a installé 137 caméras pour une population de 13 572 habitants.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1178,7 +1116,6 @@ Le ministère de l’intérieur recense les autorisations préalables délivrée
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Les confusions sont en effet possibles entre caméras de surveillance de la voie publique et caméras installées sur des bâtiments communaux qui, pour la plupart, surveillent des accès à des équipements culturels ou sportifs et ne sont pas reliées à un centre de supervision. En outre, lorsqu’une autorisation préalable est délivrée, celle-ci n’emporte pas l’obligation pour son bénéficiaire de procéder ensuite à l’installation effective du dispositif correspondant. Il arrive donc, dans la pratique, que la mise en œuvre de certains projets s’inscrive dans la durée, voire qu’elle ne se concrétise finalement pas.
 
@@ -1193,7 +1130,6 @@ La connaissance du nombre de caméras effectivement installées reste donc appro
 Ce matériel est onéreux et le coût moyen de l’installation peut varier ; la différence vient notamment du choix du type de réseau de transmission : en zone urbaine, en règle générale, sont privilégiés les réseaux filaires, tandis qu’en zone rurale on utilise des réseaux radio pour des raisons de distance. Si le prix des caméras tend à baisser, la collectivité semble miser sur la qualité (bonne définition et maîtrise des contre-jours, vision nocturne, angle à 360°) plutôt que sur la quantité.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1207,10 +1143,8 @@ Peu de communes sont en mesure de tracer le coût d’exploitation, certaines ne
 
 Les coûts d’installation sont eux aussi difficilement exploitables car, les marchés n’ayant pas toujours été mis à la disposition de la Cour au moment de l’enquête, il n’est pas possible de savoir si l’installation inclut la maintenance. Le coût d’installation par caméra est compris dans une fourchette allant du simple au quintuple, cette amplitude s’expliquant en partie par la diversité des matériels déployés.
 
-###### Tableau n° 2 : exemples de coûts d’installation d’une caméra par commune
-
 <!-- tableau id=p067-t490 pages=67 -->
-Tableau n° 2 : exemples de coûts d’installation d’une caméra par commune
+- **Titre** : Tableau n° 2 : exemples de coûts d’installation d’une caméra par commune
 
 |  | Commune | Coût d’installation de la caméra |
 | --- | --- | --- |
@@ -1218,15 +1152,14 @@ Tableau n° 2 : exemples de coûts d’installation d’une caméra par commune
 | › Hénin-Beaumont (62) |  | 12 202 € |
 | ›› Toussieu (69) |  | 5 833 € |
 | › Le Teil (07) |  | 5 521 € |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données des communes
+- **Source** : Cour des comptes à partir des données des communes
+<!-- /tableau -->
 
 [^118]: 118 Le coût total, avec les restrictions mentionnées supra, prend, par ailleurs, en compte soit la totalité des caméras, soit uniquement celles installées sur l’exercice, sans que cela soit précisé. 119 Dans sa réponse à la Cour, la mairie d’Argenteuil annonce un « coût annuel du CSU d’Argenteuil » de 965 408€.
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Des communes bénéficient d’aides de l’État via le Fonds interministériel de prévention de la délinquance (FIPD), la vidéoprotection s’inscrivant dans le programme d’actions visant à améliorer la tranquillité publique. Le fonds est un dispositif d’amorce.
 
@@ -1257,7 +1190,6 @@ Par ailleurs, dans la mesure où la couverture du territoire en caméras semble 
 Les communes peuvent également bénéficier d’aides de la région (Argenteuil, Clamart, Décines, Vanves, Villefranche-sur-Saône) ou du département (Beauvais, Berre l’Étang, Boulogne, Cagnes, Clamart, La Seyne-sur-Mer, Marseille, Saint-Rémy de Provence, Villefranche-sur-Saône). Le département de l’Oise, notamment, a financé un réseau de
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1277,7 +1209,6 @@ Faute d’études statistiques et d’évaluations indépendantes, l’efficacit
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Au vu des constats locaux réultant de l’analyse de l’échantillon de la présente enquête,  aucune corrélation globale n’a été relevée entre l’existence de dispositifs de vidéoprotection et le niveau de la délinquance commise sur la voie publique, ou encore les taux d’élucidation122,.
 
@@ -1288,7 +1219,6 @@ Aussi, la mesure de l’efficacité de la vidéoprotection, complexe, représent
 [^122]: 122 cf. annexe n° 9 Statistiques de la délinquance, service statistique ministériel de la sécurité intérieure. 123 CAA de Nantes, 13 novembre 2018, aff. N° 17NT02743. 124 INHESJ, Les politiques publiques de vidéoprotection, l’heure des bilans, février 2015.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1308,7 +1238,6 @@ Si l’on peut admettre que la contribution de la vidéoprotection à la préven
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 #### E - Des nouvelles technologies qui se développent à la faveur d’un vide juridique persistant
 
@@ -1323,7 +1252,6 @@ Si le drone reste encore peu utilisé, le développement de son usage nécessite
 [^125]: 125 Le prestataire assure avoir mis au point un algorithme permettant la reconnaissance de dix sons, à l’exclusion de tous les autres. Sont concernés les accidents de véhicules, les bris de verre, les coups de feu, mais aussi les klaxons ou l’usage de bombes aérosols. 126 Lettre de la présidente de la CNIL au président de Saint-Etienne Métropole le 25 octobre 2019.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1343,7 +1271,6 @@ Les technologies avancées, qui intègrent des données à caractère biométriq
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ###### La reconnaissance faciale
 
@@ -1358,7 +1285,6 @@ Pendant le carnaval, en février 2019, la ville de Nice a utilisé un système d
 Par ailleurs, la CNIL s’est opposée à l’installation de portiques biométriques dans deux lycées en région Provence-Alpes-Côte d’Azur, destinés à filtrer à l’entrée les élèves. Elle a estimé que le dispositif envisagé était contraire aux principes de proportionnalité et de minimisation des données, garantis par les textes européens. Elle a souligné le caractère sensible des données biométriques lorsqu’elles sont utilisées à
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1376,7 +1302,6 @@ L’évolution nécessaire du régime juridique de la vidéoprotection fait actu
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Comme l’y invite le Conseil d’État dans son ordonnance du 18 mai 2020, le ministère de l’intérieur doit combler rapidement ce vide juridique et élaborer un cadre équilibré entre innovation et protection des droits fondamentaux132.
 
@@ -1395,7 +1320,6 @@ Alors que la vidéoprotection est devenue un outil commun de sécurité intérie
 [^132]: 132 À l’occasion de la publication de son rapport d’activité 2018, la CNIL a fait un premier bilan de l’entrée en application du RGPD.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 L’ESSOR DES POLICES MUNICIPALES
 
@@ -1418,7 +1342,6 @@ La recommandation 5, qui figurait dans le précédent rapport, demeure d’actua
 \5. engager une évaluation de l’efficacité de la vidéoprotection de la voie publique, notamment dans l’élucidation des crimes et délits, avec le concours de chercheurs et d’experts (SGMI, DCS, DACG).
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Chapitre II
 
@@ -1438,7 +1361,6 @@ Le rapport public thématique de 2011 indiquait que « les communes n’utilisen
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ###### La diversité des polices municipales : la typologie retenue par la Cour en 2011
 
@@ -1455,7 +1377,6 @@ L’analyse des conventions de coordination comme des documents internes formali
 Ce document tranche avec le Projet de service de la police municipale d’Hénin-Beaumont (octobre 2014), qui entérine la création d’une brigade cynophile, d’un centre de supervision urbain et une extension des horaires de la police municipale jusqu’à une présence en continu 24 heures sur 24 et sept jours sur sept.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1475,7 +1396,6 @@ La diversité des doctrines d’emploi est enfin à relativiser dans la mesure o
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 #### B - Une augmentation du volume d’activité des polices municipales et un développement des doctrines axées sur l’intervention
 
@@ -1486,7 +1406,6 @@ Si la typologie établie en 2011 reste pertinente, de nombreuses communes, parfo
 Si elles n’étaient pas citées dans le rapport de 2011, les missions des polices municipales de Clamart et de Hénin-Beaumont ont été largement réorientées pour devenir plus nettement répressives, à la suite d’une alternance politique intervenue lors du scrutin municipal de 2014. Ainsi, les interpellations en flagrance suivies de mises à disposition auprès d’un officier de police judiciaire sont passées de 10 à 255 entre 2014 et 2018 à Clamart (+ 2 450 %) et de 3 à 198 à Hénin-Beaumont (+ 6 500 % ; cf. tableau n° 3, § III-C).
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1510,7 +1429,6 @@ Si certaines conventions, principalement dans les petites communes, reprennent l
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Ces conventions sont désormais enrichies des nouvelles modalités de coopération opérationnelles entre forces : ainsi, la convention de Boulogne-Billancourt comprend un article consacré à la vidéoprotection qui mentionne l’existence du centre de supervision urbain et détermine les conditions de déport et d’extractions d’images. À Aulnay-sous-Bois, la convention encadre l’accueil de la police municipale sur la fréquence radio dite « conférence n° 30 » de la police nationale.
 
@@ -1521,7 +1439,6 @@ Enfin, des conventions ont évolué au gré des changements de majorité : le re
 Si un bilan positif peut être tiré de la procédure de conventionnement, toutes les exigences posées par le décret du 2 janvier 2012 ne sont, en revanche, pas systématiquement respectées. D’une part, toutes les conventions ne sont pas précédées d’un diagnostic de sécurité actualisé ; les guides pratiques élaborés en ce sens par certaines préfectures pourraient être généralisés. D’autre part, rares sont les communes qui en font un bilan annuel d’évaluation ; la mise en œuvre des conventions pourrait donner lieu à ce bilan au niveau de chaque département. Des campagnes d’audits de l’inspection générale de l’administration pourraient également être envisagées.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1539,7 +1456,6 @@ Certaines communes constituent des patrouilles mixtes, comme à Hyères où le r
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Certaines communes déplorent à l’inverse le défaut d’activités conjointes. C’est le cas à Feyzin par exemple, où la police municipale souhaiterait mutualiser davantage les contrôles de vitesse.
 
@@ -1554,7 +1470,6 @@ Le programme Acropol (automatisation des communications radio opérationnelles d
 [^138]: 138 Note de service DCSP/SD-RHL/UAT n°00028 du 14/12/2012 relative au prêt de moyens radio ACROLPOL aux partenaires institutionnels de la police. 139 Circulaire INTK1504903J du 14 avril 2015 relative à la généralisation de l’expérimentation des dispositifs d’interopérabilité des réseaux de radiocommunication.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1576,7 +1491,6 @@ La ville de Nice a proposé en 2015 à la préfecture des Alpes-Maritimes l’ut
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Le coût du projet est estimé à 155 M€ hors foncier, cofinancé par la
 
@@ -1593,7 +1507,6 @@ Dans l’ensemble des communes de l’échantillon de la Cour, les effectifs de 
 [^140]: 140 Pour parvenir à ces chiffres, la Cour a retenu d’une part l’ensemble des policiers municipaux (hors ASVP et gardes champêtres) déclarés par les communes et, d’autre part, les effectifs des corps actifs (CEA, CC et CCD) ainsi que les adjoints de sécurité des commissariats de police implantés sur chaque commune de l’échantillon ou, à défaut, dans les communes limitrophes. En zone gendarmerie, les effectifs comptabilisés sont ceux des officiers, sous-officiers et volontaires des communautés de brigades et des brigades territoriales de proximité implantées sur la commune ou dont relève la commune.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1615,7 +1528,6 @@ Ces baisses d’effectifs de la police nationale sont constatées par les commun
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 À l'inverse, des communes comme Argenteuil et Corbeil-Essonnes, qui bénéficient de renforts importants d’effectifs nationaux (respectivement + 26 % et + 20 %), figurent parmi celles où les effectifs municipaux se réduisent (respectivement - 35 % soit - 14 agents, - 19 % soit – cinq agents) ou bien restent stables (cas de Bailly-Romainvilliers : + 20 % de policiers nationaux pour un effectif municipal inchangé). La Ville d’Ivry-sur-Seine, qui n’a pas de police municipale, a accueilli 19 nouveaux policiers nationaux (+ 19 %) alors que l’effectif affecté à Issy-les-Moulineaux, qui n’a pas de police municipale, est passé de 94 à 89 (- 5 %).
 
@@ -1630,7 +1542,6 @@ Pour autant, on constate une baisse importante du nombre d’interventions polic
 [^142]: 142 La police-secours couvre les interventions à la suite d’un appel 17 ou effectuées par les brigades patrouillant sur la voie publique.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1644,10 +1555,8 @@ Les retraits les plus marqués concernent là encore les CSP de Clamart (- 77 %)
 
 Le croisement des données d’activité de la police nationale et des polices municipales permet de constater que ce retrait est très largement concomitant à une augmentation des interventions de la police municipale, comme en témoignent les cas de Nice et d’Hyères, deux des rares communes qui isolent ce type d’intervention dans leur outil statistique143 (cf. tableau ci-après).
 
-###### Tableau n° 3 : interventions pour tapage nocturne
-
 <!-- tableau id=p091-t370 pages=91 -->
-Tableau n° 3 : interventions pour tapage nocturne
+- **Titre** : Tableau n° 3 : interventions pour tapage nocturne
 
 |  |  | 2014 | 2015 | 2016 | 2017 | 2018 | Variation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1657,9 +1566,9 @@ Tableau n° 3 : interventions pour tapage nocturne
 | › | Interventions tapages PN | 209 | 272 | 263 | 162 | 151 | - 43 % |
 | Hyères |  |  |  |  |  |  |  |
 | › | Interventions tapages PM | 161 | 313 | 281 | 290 | 358 | \+ 122 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données communes et ministère de l’intérieur
+- **Source** : Cour des comptes à partir de données communes et ministère de l’intérieur
+<!-- /tableau -->
 
 À Hyères, les tapages nocturnes représentent 11 % de l’activité de la police municipale (hors verbalisation du stationnement et patrouilles mixtes) contre 3 % des interventions police-secours de la circonscription de sécurité publique.
 
@@ -1669,7 +1578,6 @@ Source : Cour des comptes à partir de données communes et ministère de l’in
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Entre 2014 et 2018, le commissariat de Villefranche s’est renforcé par l’arrivée de neuf fonctionnaires, soit 11 % de son effectif. Les effectifs municipaux sont restés parfaitement stables (21 agents). Sur la même période, les interventions police-secours ont augmenté de 15 % sur la circonscription – qui couvre aussi les communes d’Arnas (3 600 habitants), Gleizé (7 000 habitants) et Limas (5 000 habitants) et le nombre d’interventions pour tapages a augmenté de façon continue pour passer de 114 à 174.
 
@@ -1718,7 +1626,6 @@ Interventions tapages PM (somme des réquisitions particuliers et CSP pour tapag
 Source : Cour des comptes à partir de données commune et ministère de l’intérieur
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1736,7 +1643,6 @@ Le constat semble moins avéré dans les zones relevant de la gendarmerie nation
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 #### C - Au-delà de la tranquillité publique, une évolution de l’activité de certaines polices municipales vers les missions des forces de sécurité de l’État
 
@@ -1755,7 +1661,6 @@ Sur le fondement de cette distinction, le développement des doctrines axées su
 [^145]: 145 Article L. 2212-2 du CGCT.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1773,12 +1678,9 @@ Les communes qui fournissent le détail des motifs d’interpellation indiquent 
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
-
-###### Tableau n° 4 : nombre d’interpellations suivies de mises à disposition, 2014-2018
 
 <!-- tableau id=p096-t210 pages=96 -->
-Tableau n° 4 : nombre d’interpellations suivies de mises à disposition, 2014-2018
+- **Titre** : Tableau n° 4 : nombre d’interpellations suivies de mises à disposition, 2014-2018
 
 | Commune | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1793,16 +1695,15 @@ Tableau n° 4 : nombre d’interpellations suivies de mises à disposition, 2014
 | La Seyne-sur-Mer | 27 | 48 | 80 | 148 | 125 |
 | Saint-Fons | - | 31 | 39 | 45 | 247 |
 | Marseille | 350 | 823 | 1400 | 1204 | 1198 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données des communes de l’échantillon
+- **Source** : Cour des comptes à partir de données des communes de l’échantillon
+<!-- /tableau -->
 
 Concernant le périmètre d’activité, de nombreux rapports d’activité annuels font état d’interventions de la police municipale en matière de lutte contre la délinquance (atteintes aux biens, atteintes aux personnes, stupéfiants), soit pour des infractions d’ordre délictuel. À Bondy, 146 interventions étaient justifiées par des atteintes aux biens, vols et cambriolages en 2017 et 196 l’année précédente. À Hyères, la police a été confrontée à 130 cas d’atteintes aux personnes (agressions, altercations, rixes, différends de voisinage ou familiaux). Enfin, à Lyon en 2018, 67 interpellations étaient motivées par des infractions à la législation sur les stupéfiants (ILS). Le rapport d’activité 2018 de la Ville d’Aulnay-sous-Bois retrace la saisie de 526 grammes de résine, 20 grammes d’herbe et 8,3 grammes de cocaïne par le groupe de soutien et d’intervention de la police municipale. Le constat est le même en zone gendarmerie : la police municipale de Berre-l’Étang est intervenue à 26 reprises pour ILS.
 
 Le rapprochement avec les forces nationales touche aussi désormais les missions de maintien de l’ordre, pourtant exclues du champ de compétence des polices municipales. Lors des manifestations du mouvement des gilets jaunes, nombreuses sont les polices municipales qui ont été sollicitées pour réguler la circulation et sécuriser le passage des cortèges, se retrouvant parfois mêlée indistinctement à la police
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1822,7 +1723,6 @@ Il n’en demeure pas moins que le développement des polices municipales condui
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Les moyens humains, et notamment les équipages de nuit, sont aussi un confort pour les forces nationales qui n’hésitent pas à les solliciter pour les demandes, y compris hors tranquillité publique, qu’elles ne peuvent pas traiter – alimentant de ce fait l’effet d’assimilation. Les commissariats ne parviennent, en effet, pas toujours à déployer chaque nuit un véhicule sur l’ensemble des communes de la circonscription. Les cellules d’information et de commandement incitent donc à rabattre vers les équipages municipaux travaillant de nuit. Cette situation prévaut aussi en zone gendarmerie, comme le précise le rapport d’activité de Berre-l’Étang selon lequel « en ce qui concerne les interventions entre 01h00 et 06h00, la majorité d’entre elles sont demandées par la gendarmerie ».
 
@@ -1835,7 +1735,6 @@ Le président de l’AMF rejoint la Cour dans son constat que le champ de la tra
 Le constat de cette dépendance devrait conduire l’État à sortir de sa relative neutralité vis-à-vis des polices municipales et à définir une politique plus active de soutien et de clarification des interventions de chacune des forces.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1857,7 +1756,6 @@ En effet, la problématique est double. D’une part, le ministère de l’inté
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Or, là où il existe une police municipale, ce retrait ne pose pas de difficultés puisqu’un service équivalent est rendu à la population par des forces locales équipées et compétentes. Il est donc vain, pour la police et pour la gendarmerie nationales, de chercher à regagner un terrain qu’elles ont perdu et qui est efficacement occupé par les polices municipales. L’État a d’ailleurs accueilli favorablement la perspective de voir se créer une police municipale à Paris.
 
@@ -1874,7 +1772,6 @@ Ces conventions devraient clarifier la répartition des rôles et la coopératio
 [^150]: 150 Cour des comptes, Rapport public thématique La Préfecture de police de Paris précité, p.107.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1894,7 +1791,6 @@ En dernier lieu, il conviendrait pour la police et la gendarmerie de réinvestir
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Cette politique davantage proactive à l’égard du développement des polices municipales devrait faire partie intégrante de la réflexion conduite dans le cadre du Livre blanc de la sécurité intérieure, lancée au mois d’octobre 2019 et dont les travaux tardent à aboutir.
 
@@ -1909,7 +1805,6 @@ Le besoin de coordination avec les forces de sécurité intérieure s’en fait 
 Là où elles existent, les polices municipales occupent désormais pleinement le champ de la tranquillité publique, que les forces de sécurité nationales leur délèguent volontiers lorsque leurs moyens font défaut. Au-delà, un nombre croissant de services municipaux mettent en œuvre des doctrines d’intervention qui contribuent à les assimiler à la police et – dans une moindre mesure – à la gendarmerie nationale. Pour certaines infractions comme les tapages nocturnes, ces polices municipales se substituent aux forces nationales. Pour d’autres, comme les infractions liées aux stupéfiants, elles s’y ajoutent.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LES MISSIONS : DES POLICES DE PROXIMITÉ, DE PRÉVENTION OU D’INTERVENTION ?
 
@@ -1922,7 +1817,6 @@ La Cour formule la recommandation suivante :
 \6. dans le cadre des travaux relatifs à une future loi sur la sécurité, définir une politique plus active de soutien et de clarification des missions vis-à-vis des polices municipales, s’appuyant sur une contractualisation et, le cas échéant, un financement adéquat permettant de mieux assurer la complémentarité entre polices nationale et municipale dans le cadre du « continuum de sécurité » (SGMI, DCS).
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Chapitre III
 
@@ -1938,7 +1832,6 @@ Si l’organisation interne des services de police municipale relève exclusivem
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 #### A - Un suivi des polices municipales réparti entre différentes directions du ministère de l’intérieur
 
@@ -1953,7 +1846,6 @@ La délégation aux coopérations de sécurité (DCS) assure la coordination de 
 La commission consultative des polices municipales (CCPM), créée par la loi du 15 avril 1999 relative aux polices municipales et composée de 24 membres, est constituée à égalité des représentants des maires de communes dotées de polices municipales – désignés par l’Association des
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -1975,7 +1867,6 @@ En outre, les évolutions les plus récemment intervenues dans le champ de prér
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 La commission est particulièrement investie par les organisations syndicales, qui y voient une instance privilégiée d’expression des attentes de la profession vis-à-vis du collège employeur. Ses séances plénières sont, ainsi, accaparées par les questions statutaires, au détriment des sujets opérationnels et de la réflexion stratégique. Or, il n’est pas rare que les questions statutaires abordées en CCPM le soient également au sein du conseil supérieur de la fonction publique territoriale (CSFPT), parfois par les mêmes personnes lorsque les organisations syndicales y ont délégué les mêmes représentants. Les groupes de travail statutaires de la CCPM font parfois doublon avec les travaux du conseil supérieur, dans la limite des problématiques métier sur lesquelles ce dernier n’est pas compétent.
 
@@ -1990,7 +1881,6 @@ Les organisations syndicales et l’AMF sont attachées à la CCPM en ce qu’el
 Les financements alloués par les collectivités à la sécurité publique augmentent, ce qui illustre l’affirmation de leur rôle dans un secteur qui, par principe, relève de l’État. Mais l’engagement financier des collectivités territoriales dans le champ de la sécurité ne fait l’objet d’aucune évaluation globale.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2014,7 +1904,6 @@ Ces coûts peuvent toutefois être estimés par le Système d’information sur 
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Pour estimer un coût approchant de la masse salariale des policiers municipaux, la méthodologie utilisée par la Cour a consisté à rapporter la masse salariale déclarée par les communes160 de l’échantillon à l’effectif total de policiers municipaux sur le territoire national. Le chiffre ainsi obtenu est toutefois à relativiser dans la mesure où un certain nombre de communes de l’échantillon comptent un taux d’encadrement important et où certaines ont pu également inclure dans ces dépenses les rémunérations des personnels des CSU, qui sont la plupart du temps des agents techniques et administratifs.
 
@@ -2035,7 +1924,6 @@ Source : Cour des comptes à partir de données communes et DGCL Ces données n�
 [^160]: 160 Les communes étaient interrogées sur les dépenses de personnel, chapitre 012 de la nomenclature M14, qui comprend les personnels extérieurs, les rémunérations et les charges ainsi que les impôts et taxes sur rémunération. 161 Ces ratios bruts ne prennent pas en compte les effets du mode de gestion des communes et des transferts au niveau intercommunal sur la structure du compte administratif.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2069,7 +1957,6 @@ Source : Cour des comptes à partir de données communes du CNFPT
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Ces formations ont représenté 24,7 M€ pour le CNFPT en 2018, qui a vu croître ce poste de dépenses (+ 63 %) du fait de l’augmentation du nombre de bénéficiaires (+ 64 % de présents aux différentes formations entre 2014 et 2018) et de la progression de la formation préalable à l’armement qui a pratiquement triplé sur la période sous revue, pour connaître un pic en 2016, à la suite des attentats. Si les policiers municipaux représentent 1 % des effectifs formés par le CNFPT, leur formation est à l’origine de 6,3 % de son budget annuel. Les coûts unitaires sont en croissance (+ 19 %) et les recettes ne permettent pas de faire face à l’augmentation des coûts, générant un déficit croissant sur l’activité polices municipales (14 M€ en 2018).
 
@@ -2084,7 +1971,6 @@ Depuis leur publication au Journal officiel le 18 novembre 2006, les « décrets
 [^164]: 164 Décret n° 2016-1616 du 28 novembre 2016. 165 Décrets n° 2006-1390, 1391 et 1392 du 17 novembre 2006.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2110,7 +1996,6 @@ Ainsi, par un arrêt en date du 27 octobre 2017, la cour administrative d’appe
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ###### Arrêt CAA Marseille, 27 octobre 2017, commune de Nice (extraits)
 
@@ -2125,7 +2010,6 @@ Les candidats au concours pour accéder au grade de gardien-brigadier, premier g
 [^168]: 168 156 agents en 2017.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2143,7 +2027,6 @@ S’agissant de l’emploi fonctionnel, il est possible de créer un emploi de d
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Dans le cadre de leur mission déjà évoquée, les députés Alice Thourot et Jean-Michel Fauvergue ont consulté des élus, des associations d’élus, des acteurs des collectivités territoriales et des représentants des personnels de police municipale. Les propositions de ce rapport, notamment celles sur la revalorisation des titres et des grades de la police municipale170, feront l’objet d’une concertation.
 
@@ -2156,7 +2039,6 @@ Les collectivités rencontrent, par ailleurs, des difficultés de recrutement172
 [^170]: 170 Par exemple, l’appellation de chef de service de la police municipale pourrait être revue. 171 Cf. Conseil supérieur de la fonction publique territoriale, Rapport sur l’état des lieux de la filière sapeurs-pompiers, octobre 2018. 172 Ainsi, à la fin de l’année 2018, la police municipale de Vanves avait budgété sept postes mais ne disposait que de trois agents en poste, en raison des difficultés de recrutement de policiers municipaux et particulièrement en Île-de-France.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2176,7 +2058,6 @@ Actuellement, le code de la sécurité intérieure n’impose aucune exigence qu
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Il est souhaitable, plus largement, que le CSFPT apporte son expertise à l’examen de ce type de besoin des collectivités territoriales ayant recours à un système de vidéoprotection. Cette étude devrait porter une attention particulière aux conditions d’exploitation des caméras de vidéoprotection.
 
@@ -2191,7 +2072,6 @@ La formation des policiers municipaux est destinée tant aux agents recrutés su
 [^175]: 175 Par exemple, les trois concours d’adjoints techniques territoriaux sont ouverts dans l’une ou plusieurs spécialités (cf. décret n° 2006-1691 du 22 décembre 2006, article 7). 176 Les lauréats des concours se voient inscrits sur une liste d’aptitude qui leur permet de postuler aux emplois vacants des collectivités territoriales. 177 Elle est composée de 76 jours de sessions d’enseignement théorique, 24 jours de stages pratiques d’application en collectivité et de 20 jours de stages pratiques d’observation au sein de structures partenaires (gendarmerie nationale, police nationale, administration des douanes, administration pénitentiaire, sapeurs-pompiers, services sociaux, tribunal de police, maison de justice, etc.). 178 Par comparaison, les gardiens de la paix de la police nationale suivent une formation dans une école de police durant un an. 179 La formation initiale obligatoire s’adresse aux lauréats des concours ou examens professionnels de chef de service de police municipale, ainsi qu’à ceux relevant de la promotion interne et aux fonctionnaires détachés dans le cadre d’emplois de chef de service de police municipale. 180 La formation initiale s’adresse aux lauréats des concours et examens professionnels de directeur de police nationale ainsi qu’aux agents détachés dans le cadre d’emploi de directeur de police municipale. Les titulaires d’un concours ou détachés dans le cadre d’emploi sont nommés directeur de police municipale stagiaire pour une durée d’un an.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2207,7 +2087,6 @@ Cette mesure concerne en particulier les policiers nationaux et les militaires d
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Outre la formation initiale dont ils bénéficient en application de la loi n° 84-53 du 26 janvier 1984, les policiers municipaux reçoivent une formation continue. Sa durée est actuellement de dix jours tous les trois ans pour les agents de catégories A et B et de dix jours par période de cinq ans pour les agents de catégorie C. Elle est plus longue que celle des autres cadres d’emplois de la fonction publique territoriale.
 
@@ -2226,7 +2105,6 @@ Les forces de sécurité de l’État considèrent que, sauf à de rares excepti
 [^185]: 185 La gendarmerie nationale contribue actuellement à la formation de formateurs en maniement des armes, à la formation des unités motocyclistes et équestres. 186 Décret n° 2013-112 du 4 décembre 2013.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2246,7 +2124,6 @@ Dans leur rapport, les députés Alice Thourot et Jean-Michel Fauvergue préconi
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 À défaut d’une telle école, le CNFPT doit poursuivre la professionnalisation de son offre de formation et mieux contrôler la qualité de ses intervenants. Parallèlement, la formation préalable à l’armement pourrait être incluse d’office dans la formation initiale, à charge pour les communes dont les polices ne sont pas armées d’en dispenser leurs agents188. Le ministère de l’intérieur remarque « qu’une telle réforme pourrait être mise en œuvre s’il était décidé de rendre l’armement obligatoire pour les policiers municipaux ». La Cour constate, toutefois, que plus de 80 % des agents sont aujourd’hui dotés d’une arme de catégorie D. Le fait d’avoir effectué la formation considérée même sans avoir été agréé serait un atout pour la prise de fonction et pour la mobilité des policiers municipaux.
 
@@ -2261,7 +2138,6 @@ Le ministère de l’intérieur mesure aujourd’hui la délinquance en France a
 [^188]: 188 Aujourd’hui, la formation à l’armement est suivie par l’agent uniquement lorsque l’employeur territorial fait le choix d’armer une partie ou l’ensemble de ses policiers.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2283,7 +2159,6 @@ Dans les collectivités, l’activité des unités de la police municipale alime
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 À la ville de Paris, la direction de la prévention, de la sécurité et de la protection déploie plusieurs outils de suivi de son activité, comme les tableaux d’indicateurs, les statistiques de verbalisation et le bilan d’activité de la ville, qui ont vocation à intégrer l’activité de la police municipale.
 
@@ -2300,7 +2175,6 @@ Les polices municipales sont dotées depuis 2003 d’un code de déontologie, r�
 [^191]: 191 Cf. décret n° 2020-511 du 2 mai 2020 (article 2-III) modifiant l’article R. 515-7, alinéa 3, du CSI.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2320,7 +2194,6 @@ Enfin, les organisations syndicales peuvent être amenées à jouer le rôle d�
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 #### B - Un risque déontologique faible, mais non nul
 
@@ -2333,7 +2206,6 @@ Ces statistiques s’expliquent avant tout par le caractère limité des compét
 [^195]: 195 Le Défenseur des droits et la déontologie des policiers municipaux, Benoît Narbey, AJCT 2015.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2351,7 +2223,6 @@ Toute la responsabilité du contrôle repose in fine sur le pouvoir hiérarchiqu
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Cour parvenait déjà au même constat dans son rapport public thématique de 2011, en recommandant d’« étudier de nouvelles modalités de contrôle des polices municipales par le ministère de l’intérieur, adaptées à l’importance de leurs missions et de leurs effectifs ».
 
@@ -2366,7 +2237,6 @@ D’autre part, des inspecteurs généraux en service extraordinaire à l’IGA,
 [^200]: 200 Rapport sur le « continuum de sécurité » précité, p. 83. 201 En juin 2020 a été annoncée une réforme des inspections du ministère de l’intérieur. Un arrêté du 10 juin 2020, publié au J.O. du 12 juin, a institué un collège des inspections générales du ministère de l’intérieur, présidé par le chef du service de l’IGA.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2390,7 +2260,6 @@ Quelle que soit sa forme, cette structure devrait pouvoir agir sans l’aval de 
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Le portefeuille de l’organe de contrôle devrait pouvoir aussi inclure le contrôle des dispositifs de vidéoprotection, que la CNIL n’est pas en mesure de contrôler efficacement. Il pourrait être saisi par le maire, autorité hiérarchique du service concerné, le représentant de l’État dans le département ou le procureur de la République205.
 
@@ -2409,7 +2278,6 @@ Entre 2014 et 2018, 336 contrôles ont permis de vérifier la conformité des di
 [^205]: 205 Ces trois autorités sont, depuis la loi « Engagement et proximité » du 27 décembre 2019, signataires de la convention de coordination des interventions de la police municipale et des forces de sécurité de l’État. 206 Cf. article L. 253-1 du CSI. 207 Cf. article L. 253-2 du CSI. 208 Cf. CNIL, rapport annuel d’activité de 2013.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 LA GESTION ET LE FONCTIONNEMENT DES POLICES MUNICIPALES
 
@@ -2435,7 +2303,6 @@ L’effort financier en faveur des polices municipales est croissant au fur et �
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Si le dispositif de formation a largement contribué à la professionnalisation des polices municipales, il génère parfois des délais trop longs qui ne prennent pas suffisamment en compte les exigences opérationnelles des employeurs. Enfin, le contrôle des polices municipales est lacunaire au vu de l’extension de leurs attributions et l’évaluation de leur activité n’a pas fait, à ce stade, l’objet d’une réflexion aboutie. Une instance de contrôle dédiée, également compétente pour la vidéoprotection, permettrait d’y remédier.
 
@@ -2452,7 +2319,6 @@ La Cour formule les recommandations suivantes :
 \11. organiser le contrôle externe des polices municipales selon des modalités adaptées (SGMI, DCS).
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Conclusion générale
 
@@ -2468,7 +2334,6 @@ Pour autant, la croissance des polices municipales et la diffusion de doctrines 
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 En zone police, à l’heure de la police de sécurité du quotidien, la tendance au délaissement par la police nationale des missions de tranquillité publique à la faveur du développement des forces municipales se confirme. Il est symptomatique à cet égard que les missions qui leur sont habituellement confiées par les conventions de coordination sont dorénavant considérées comme « indues » par la police nationale, alors qu’elle en a normalement la responsabilité en l’absence de forces municipales. En zone gendarmerie, le constat de la dépendance aux moyens matériels et humains est le même. Toutefois, à la différence de 2011, l’effet de substitution touche aussi – quoique dans une moindre mesure – la lutte contre la délinquance, cœur de métier des forces de l’État dont elles n’ont manifestement plus le monopole.
 
@@ -2483,7 +2348,6 @@ En définitive, il convient d’approfondir la contractualisation, à l’échel
 Au-delà de cette orientation nécessaire, les constats de la Cour sur les polices municipales sont révélateurs des problèmes auxquels est confrontée la police nationale et des limites de sa présence. Ils appellent une nouvelle approche pour la police nationale, qui ne peut plus reposer, comme actuellement, sur un modèle conjuguant augmentation des effectifs, dépassement de la durée du temps de travail réglementaire et attribution d’avantages catégoriels pour compenser l’exposition aux risques et la pénibilité des missions, au détriment des moyens matériels d’exercice des missions. Le recul du taux d’engagement des effectifs sur le terrain plaide aussi en faveur d’une redéfinition de ces priorités en même temps que d’une nouvelle articulation avec les polices municipales.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Liste des abréviations
 
@@ -2503,7 +2367,6 @@ DDSP :  ............. Direction départementale de la sécurité publique DGCL :
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 DGPN :  ............ Direction générale de la police nationale
 
@@ -2530,7 +2393,6 @@ INHESJ :  ......... Institut national des hautes études de la sécurité et de 
 [^212]: 212 Cf. Circulaire NOR/INTK060011OC du ministère de l’intérieur et de l’aménagement du territoire du 4 décembre 2006.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Annexes
 
@@ -2550,7 +2412,6 @@ INHESJ :  ......... Institut national des hautes études de la sécurité et de 
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ### Annexe n° 1 : échantillon de l’enquête « Polices municipales »
 
@@ -2560,10 +2421,8 @@ Des études de cas spécifiques se sont ajoutées, formant un échantillon compl
 
 Au total, l’étude porte ainsi sur près de 15 % de la population nationale et s’intéresse à près de 20 % des 22 700 agents de police municipale (cf. tableau ci-après).
 
-###### Tableau n° 5 : représentativité des collectivités retenues dans les échantillons
-
 <!-- tableau id=p138-t429 pages=138 -->
-Tableau n° 5 : représentativité des collectivités retenues dans les échantillons
+- **Titre** : Tableau n° 5 : représentativité des collectivités retenues dans les échantillons
 
 |  | Échantillon initial | Échantillon complémentaire | Total | Proportion nationale |
 | --- | --- | --- | --- | --- |
@@ -2580,16 +2439,13 @@ L’échantillon global s’intéresse à une grande diversité d’acteurs loca
 L’échantillon se caractérise par une grande diversité des cas retenus pour l’étude. Si l’échantillon initial porte sur les zones où les concentrations des effectifs de policiers municipaux sont les plus élevées, comme l’Île-de-France, la région Provence-Alpes-Côte d’Azur ou le département du Rhône, les collectivités sélectionnées dans un deuxième temps élargissent l’étendue territoriale de l’étude, en particulier aussi envers l’outre-mer.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
 139
 
-###### Tableau n° 6 : répartition des collectivités en fonction de leur population
-
 <!-- tableau id=p139-t213 pages=139 -->
-Tableau n° 6 : répartition des collectivités en fonction de leur population
+- **Titre** : Tableau n° 6 : répartition des collectivités en fonction de leur population
 
 |  |  |
 | --- | --- |
@@ -2623,7 +2479,6 @@ La représentativité de l’échantillon repose sur quatre variables définies 
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ### Annexe n° 2 : rappel des recommandations
 
@@ -2650,7 +2505,6 @@ La représentativité de l’échantillon repose sur quatre variables définies 
 - Joindre à l’arrêté préfectoral d’autorisation des systèmes de surveillance de la voie publique la liste nominative, ou au moins fonctionnelle, des personnes habilitées à visionner les images, régulièrement tenue à jour en fonction des mouvements de personnel au sein des services concernés [non mise en œuvre] ;
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2662,12 +2516,9 @@ ANNEXES
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
-
-### Annexe n° 3 : le cadre juridique des polices municipales
 
 <!-- tableau id=p142-t223 pages=142 -->
-Annexe n° 3 : le cadre juridique des polices municipales
+- **Titre** : Annexe n° 3 : le cadre juridique des polices municipales
 
 | Missions | Missions | Missions |
 | --- | --- | --- |
@@ -2676,7 +2527,6 @@ Annexe n° 3 : le cadre juridique des polices municipales
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2696,7 +2546,6 @@ Aux Pays-Bas, depuis 1993, il existe une force de police nationale de 61 000 age
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Au Royaume-Uni, il n’existe pas de police municipale. La police est fortement décentralisée dans le cadre d’un système local construit au sein du comté. Elle est organisée en 45 forces territoriales214 (39 en Angleterre, quatre au Pays de Galles, un en Écosse, un en Irlande du Nord) qui ont toutes une structure organique similaire, à quatre directions (sécurité publique, police judiciaire, formation-éthique, administration-soutien). Ces forces sont attachées à une forte implication des agents de sécurité publique dans le « neighbourhood policing », c’est-à-dire la « police du voisinage », doctrine proche du concept de la police de proximité. S’il n’existe pas de polices municipales organiques, le déroulement de carrière des policiers, qui est caractérisée par une forte stabilité locale, facilite l’établissement d’une relation forte avec la population. C’est à la base de l’action policière de sécurité publique britannique.
 
@@ -2707,7 +2556,6 @@ En Allemagne, il n’y a pas de « police municipale » en tant que telle. Selon
 [^214]: 214 À part la Cité de Londres. L’agglomération londonienne possède le service policier le plus important du royaume en matière d’effectif (46 000 agents) : le Metropolitan Police Service (The Met).
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2725,7 +2573,6 @@ En Italie, les carabiniers (111 000 policiers militarisés) et les membres de la
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 En Espagne, la loi distingue trois catégories de forces : 1°) les forces de l’État, qui sont composées de la Guardia civil (force de 77 000 agents, à statut militaire)217 et du Cuerpo National de Policía de España (CNP, force civile de 65 000 agents dépendant du ministère de l’intérieur). Le CNP assure le maintien de l’ordre et le respect des lois en milieu urbain, mais à la différence de la Garde civile en milieu rural, n’exerce pas ses compétences sur l’ensemble du territoire espagnol. 2°) Quatre communautés autonomes disposent de leur propre corps de police, dont elles ont l’entière responsabilité : Îles Canaries (Corps général de la police canarienne, depuis 2010), Catalogne (Police de la Généralité, Mossos d’Esquadra, depuis 1983, 21 000 agents), Navarre (Police forale de Navarre, depuis 1987, 1000 agents) et Pays basque (Police du Pays basque, Ertzaintza, depuis 1982, 65 000 agents). Par ailleurs, cinq communautés autonomes disposent fonctionnellement d’une unité de police qui reste dépendante organiquement de l’État218 : Andalousie, Aragon, Asturies, Communauté valencienne, Galice. 3°) En complément, des polices municipales (68 000 agents, souvent armés), exercent les missions de proximité, aux côtés des autres forces de sécurité, avec des compétences de police judiciaire très réduites. Seules les villes de plus de 5 000 habitants peuvent décider de créer une police municipale. Dans les petites villes et villages, ce rôle est dévolu à la Garde civile ou aux polices des communautés autonomes. La création d’une police municipale suppose l’autorisation du ministre chargé de l’administration territoriale.
 
@@ -2736,16 +2583,13 @@ En l’absence de données d’activité qui permettraient de déterminer l’ac
 [^217]: 217 La Garde civile est placée sous la tutelle de quatre ministères (intérieur, défense, justice et finances) respectivement pour les missions touchant à la sécurité publique, pour l’administration du personnel, l’exercice de la police judiciaire, pour le service relevant du domaine fiscal. 218 Le maintien de l’ordre et la police judiciaire relèvent de la compétence exclusive l’État.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
 147
 
-###### Tableau n° 7 : les forces de sécurité intérieure (FSI) en Europe
-
 <!-- tableau id=p147-t198 pages=147-148 -->
-Tableau n° 7 : les forces de sécurité intérieure (FSI) en Europe
+- **Titre** : Tableau n° 7 : les forces de sécurité intérieure (FSI) en Europe
 
 | Organisation des forces de sécurité intérieure (FSI) | Allemagne › * 16 polices des Länder (États fédérés) * Police fédérale (missions spécialisées, dont police criminelle) | Belgique › Police « intégrée » à 2 niveaux : * police locale à caractère municipal répartie en 187 zones * Police fédérale (missions spécialisées) | Espagne › * Corps national de police (CNP & Guardía civil) * Polices de 9 communautés autonomes, dont 4 dépendent de l’État central * Polices municipales (villes > 5000 h) | France › * DGPN219 et préfecture de police de Paris, Gendarmerie nationale * 3 500 polices municipales et intercommu-nales | Italie › * Police d’État villes > 20 000 h. et carabiniers (y c. en agglomé-ration) * Garde des finances * polices municipales et provin-ciales | Pays-Bas › * Police nationale intégrée et Maré-chaussée royale * « agents de la paix » municipaux (équivalent aux ASVP) | Roy.-Uni › * Home office * 45 forces territoriales220 (comtés et groupe-ments de comtés) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2768,23 +2612,19 @@ Tableau n° 7 : les forces de sécurité intérieure (FSI) en Europe
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 [^219]: 219 L’échelon territorial de la DCSP est constitué de 99 directions départementales (DDSP) regroupant 426 circonscriptions. 220 Au Royaume-Uni, 45 services (appelés « territorial ») de police : 39 en Angleterre, quatre au Pays de Galles, un en Écosse (amalgamé en 2013), un en Irlande du Nord. 221 Source : Institut national des études démographiques (INED). 222 La maréchaussée royale des Pays-Bas a des missions de police civile et de prévôté militaire. 223 La police de Berlin dispose de 22 200 policiers dont 10 700 sont affectés à l’ordre et sécurité publique générale, y compris la mission de police judiciaire, assurée par un service du type du « service d’accueil et d’investigation de proximité » (SAIP).
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Source : DCI
 
 [^224]: 224 Militaires dans le cadre du plan Vigipirate et de son opération « Sentinelle ». 225 Cf. Cour des comptes, Rapport public annuel, Les activités privées de sécurité : une contribution croissante à la sécurité publique, une régulation insuffisante, février 2018.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2804,7 +2644,6 @@ Un rapport de l’Information Commissioner’s Officer226 (ICO) rappelle que l�
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Une évaluation de l’expérimentation menée dans les zones
 
@@ -2819,7 +2658,6 @@ Si l’Espagne et la Belgique autorisent le déploiement de la vidéoprotection,
 227Source : https://www.judiciary.uk/wp-content/uploads/2019/09/Press-Summary-Bridges-v-Cheif-Constable-South-Wales-Police-CO-4085-2018FINAL_-1.pdf 228 Loi organique du 13 décembre 1999 de protection des données à caractère personnel et la loi organique du 5 décembre 2018 relative à la protection des données personnelles et à la garantie des droits numériques.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2835,7 +2673,6 @@ Certaines législations demeurent très contraignantes lorsqu’il s’agit du d
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 En 2017, dans la gare de Südkreuz à Berlin, des caméras utilisant la technique de reconnaissance faciale ont été installées. Afin de tester le dispositif et d’en apprécier l’efficacité, cette expérimentation ne concerne que quelques centaines volontaires qui fréquentent régulièrement la gare. Leurs visages ont été enregistrés dans la base de données qui servira de base d’essai. Les tests effectués ont révélé que 80% des identifications étaient correctes.
 
@@ -2848,7 +2685,6 @@ La Suisse demande aux municipalités et aux cantons d’obéir à des critères 
 [^230]: 230 Loi sur la protection des données. Texte modifié à plusieurs reprises. 231 Loi fédérale sur le principe de la transparence dans l’administration, 2014.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2862,7 +2698,6 @@ L’installation de caméras aux abords des écoles nécessitent une démarche p
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ### Annexe n° 6 : les agents de surveillance de la voie publique (ASVP)
 
@@ -2875,7 +2710,6 @@ Leurs missions sont définies dans plusieurs codes (route235, assurances236, tra
 [^232]: 232 Les ASVP ne font partie d’aucune filière ou cadre d’emploi répertoriés dans la fonction publique territoriale. Ils sont le plus fréquemment intégrés comme adjoints administratif territorial (catégorie C). Par concours spécifique au titre de l’évolution de carrière, ils sont intégrés dans le cadre d’emplois des agents de police municipale. 233 Cf. articles D. 511-9 et D. 511-10 du code de la sécurité intérieure. 234 Il n’est pas prévu de formation spécifique initiale ou continue pour exercer leurs fonctions. 235 Cf. art. R. 233-3 du code de la route. 236 Cf. art. 211-21-5 du code des assurances. 237 Cf. art. 2241-1 du code des transports. 238 Cf. art. L. 1312-1 du code de la santé publique. 239 Cf. art. L. 581-40-7° et R. 571-92 du code de l’environnement. 240 Cf. art. L. 180-1 du code de l’urbanisme.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2889,10 +2723,9 @@ Faute de moyens matériels et financiers suffisants, des communes emploient des 
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- tableau id=p156-t206 pages=156 -->
-Les compétences des ASVP dans la capitale sont résumées dans le tableau ci-dessous :
+- **Titre** : Les compétences des ASVP dans la capitale sont résumées dans le tableau ci-dessous :
 
 | DOMAINES DE COMPETENCES | DOMAINES DE COMPETENCES | DOMAINES DE COMPETENCES | PM | ASP | ASVP |
 | --- | --- | --- | --- | --- | --- |
@@ -2920,14 +2753,13 @@ Les compétences des ASVP dans la capitale sont résumées dans le tableau ci-de
 |  |  | Transports publics de voyageurs (L. 511-1 CSI) |  |  |  |
 |  |  | Tabac, alcools, alambics et boissons (L. 220 et 221 LPF) |  |  |  |
 | › | Autres | Animaux dangereux (L. 215-3-1 CRPM) |  |  |  |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 [^243]: 243 Inspection visuelle et fouille des bagages, palpations de sécurité. 244 Inspection visuelle et fouille des bagages, mais pas de palpations de sécurité. 245 Liste fixée par décret, hors atteintes à l’intégrité des personnes et sans acte d’enquête.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2943,7 +2775,6 @@ Selon une donnée statistique du ministère de l’intérieur, leur effectif con
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ###### La brigade de l’environnement du Grand Paris Seine Ouest (GPSO)
 
@@ -2956,7 +2787,6 @@ Des projets de loi visent périodiquement à fusionner les gardes-champêtres av
 [^249]: 249 C’est tout l’intérêt des gardes-champêtres qui ont les mêmes prérogatives que les policiers municipaux. 250 En 2014, le Sénat avait adopté une proposition de loi visant à créer des « polices territoriales » réunissant policiers municipaux et gardes champêtres mais le texte n’avait pas été soumis à l’Assemblée nationale. 251 Cf. Assemblée nationale, rapport de MM. Fauvergue et Naegelen « sur la situation et les moyens des forces de sécurité », doc. n° 2111, juillet 2019, p. 114.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -2980,7 +2810,6 @@ L’article R. 2214-2 du CGCT, issu du décret n° 96-827 du 19 septembre 1996, 
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Dans les communes soumises au régime, l’article L. 2214-4 du CGCT confie à l’État « le soin de réprimer les atteintes à la tranquillité publique » sauf en ce qui concerne « les troubles de voisinage »253. L’État a également la charge du « bon ordre quand il se fait occasionnellement de grands rassemblements d’hommes ». Des dispositions spécifiques sont applicables à Paris et dans sa petite couronne (départements des Hauts-de-Seine, de la Seine-Saint-Denis et du Val-de-Marne) ou bien en vertu du droit alsacien-mosellan.
 
@@ -2995,7 +2824,6 @@ Aux termes des dispositions de l’article L. 122-1 du code de la sécurité int
 [^253]: 253 n° 2007-297 du 5 mars 2007 relative à la prévention de la délinquance a substitué ce terme à celui de « bruits de voisinage ». 254 Cf. loi du 3 août 2009 relative à la gendarmerie nationale et article L. 412-1 du CSI.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -3017,7 +2845,6 @@ La Cour des comptes a recommandé, dans son rapport de 2011, de « relancer un m
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Toutefois, les redéploiements opérés n’ont pas encore permis d’aboutir à un partage complètement rationnel entre les deux forces de sécurité de l’État (cf. la carte de répartition des zones de compétences entre la police et la gendarmerie dans le département des Bouches-du-Rhône). Force est de constater, en effet, que la publication des listes des communes concernées suscite le plus souvent des réactions d’opposition de la part des élus attachés à conserver la présence et les effectifs de forces de sécurité de l’État, ce qui ne permet pas forcément la mise en cohérence de la répartition territoriale des deux forces.
 
@@ -3026,7 +2853,6 @@ Toutefois, les redéploiements opérés n’ont pas encore permis d’aboutir à
 Source : DCSP
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -3035,14 +2861,12 @@ ANNEXES
 ### Annexe n° 9 : statistiques de la délinquance des communes de l’échantillon
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
 165
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -3050,12 +2874,10 @@ ANNEXES
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ### Annexe n° 10 : évolution des effectifs police nationale-gendarmerie nationale-police municipale des communes de l’échantillon
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -3063,12 +2885,10 @@ ANNEXES
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Source : Cour des comptes à partir des données des communes et du ministère de l’intérieur
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ANNEXES
 
@@ -3086,7 +2906,6 @@ La stratégie nationale de prévention de la délinquance (SNPD) pour 2013-2017 
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 Le secrétariat général du comité interministériel de prévention de la délinquance, devenu comité interministériel de prévention de la délinquance et de la radicalisation (SG-CIPDR), veille à la cohérence et à la mise en œuvre des orientations déterminées par la stratégie nationale dans le cadre d’une démarche globale et partenariale.
 
@@ -3095,19 +2914,15 @@ La nouvelle stratégie nationale de prévention de la délinquance (2020-2024) a
 La commission des lois de l’Assemblée nationale a entériné le 8 juillet 2020 la création d’une mission « sur l’évolution et la refondation des conseils locaux ou intercommunaux de sécurité et de prévention de la délinquance ».
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 # Réponses des administrations et organismes concernés à la date du 13 octobre 2020
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ## Réponse reçues à la date du 13 octobre 2020
 
-### 1. - Réponses publiées
-
 <!-- tableau id=p175-t252 pages=175 -->
-\1. - Réponses publiées
+- **Titre** : 1. - Réponses publiées
 
 |  |
 | --- |
@@ -3136,7 +2951,6 @@ La commission des lois de l’Assemblée nationale a entériné le 8 juillet 202
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- sommaire -->
 - Réponse du maire de la commune de Perpignan — p. 206
@@ -3153,12 +2967,11 @@ La commission des lois de l’Assemblée nationale a entériné le 8 juillet 202
 \2. - Destinataires n’ayant pas d’observation Madame la Défenseure des droits Président de l’association des petites villes de France (APVF) Président de la Région Sud Provence-Alpes-Côte d’Azur Maire de la commune d’Antibes Juan-les-Pins Maire de la commune d’Aulnay-sous-Bois Maire de la commune de Bailly-Romainvilliers Maire de la commune de Bandol Maire de la commune de Beauvais Maire de la commune de Berre-l’Etang Maire de la commune de Bondy Maire de la commune de Boulogne-Billancourt Maire de la commune de Cagnes-sur-Maire Maire de la commune de Chaumont Maire de la commune de Chevilly-Larue Maire de la commune de Clamart Maire de la commune de Cluses Maire de la commune de Colombelles Maire de la commune de Cormelles le-Royal
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 <!-- tableau id=p177-t176 pages=177-178 -->
-177
+- **Titre** : 177
 
 |  |
 | --- |
@@ -3218,10 +3031,8 @@ RÉPONSES DES ADMINISTRATIONS ET ORGANISMES CONCERNÉS
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 ###### RÉPONSE DE LA PRÉSIDENTE DE LA COMMISSION NATIONALE DE L’INFORMATIQUE ET DES LIBERTÉS (CNIL)
 
@@ -3240,7 +3051,6 @@ Or, les technologies de reconnaissance faciale permettent également la mise en 
 Ce cas d’usage de la reconnaissance faciale est d’autant plus intrusif et attentatoire aux libertés individuelles qu’il suppose l’analyse indifférenciée et simultanée de l’ensemble des visages détectés dans le champ de la caméra afin de les comparer à une base de données de visages, contrairement au cas d’usage de vérification d’identité aux fins d’autorisation d’accès qui est fondé sur l’analyse d’un seul visage présenté à une caméra installée sur un portique au moment du passage de l’individu. En tout état de cause, la reconnaissance faciale « à la volée »
 
 <!-- p. 180 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 178 COUR DES COMPTES
 
@@ -3257,7 +3067,6 @@ La CNIL a publié le 17 juin 2020 sur son site internet un document relatif aux 
 En conclusion, comme le relève le rapport public, la CNIL réclame depuis maintenant plusieurs années l’organisation d’un débat public qui, seul, permettra d’encadrer juridiquement les nouveaux usages de la vidéo et des technologies, dans le respect indispensable de la protection des données de nos concitoyens.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 179
 
@@ -3282,7 +3091,6 @@ Le CNFPT se félicite que la Cour des comptes souligne les efforts qu'il a conse
 Il est indiqué que la majorité des exécutifs municipaux se déclare satisfait de l'offre de formation qui répond, dans l'ensemble, à leurs attentes.
 
 <!-- p. 182 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 180 COUR DES COMPTES
 
@@ -3299,7 +3107,6 @@ S'agissant de la création du cadre d'emplois des directeurs de police municipal
 Concernant la durée des formations initiales, le CNFPT tient à rappeler que celle-ci est fixée par les statuts particuliers des cadres d'emplois concernés. De même, les principaux objectifs et contenus des formations concernées sont fixés par voie réglementaire. Par ailleurs la durée des formations initiales des cadres d'emplois de chef de service et de directeur de police municipale s'échelonne de 4 à 9 mois.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 181
 
@@ -3316,7 +3123,6 @@ Le sujet des polices municipales nous interpelle également dans la mesure où l
 Parmi les recommandations formulées dans le rapport, plusieurs ont retenu notre intérêt, particulièrement les recommandations n° 1 (mutualisation des polices municipales), 2 (contrats d’objectifs locaux de sûreté avec les autorités organisatrices de la mobilité et leurs exploitants) et 6 (contractualisation afin de clarifier les missions des polices municipales et continuum de sécurité entre polices nationale et municipale). La contractualisation fait l’objet de nombre de nos travaux et engagements associatifs. Nous souscrivons régulièrement au renforcement des outils de coopération entre l’Etat et les collectivités locales en vue d’une clarification des responsabilités, comme dans le cadre du Pacte de Dijon pour la cohésion urbaine et sociale de 2018 ou des contrats locaux ou intercommunaux de sécurité et de prévention de la délinquance (CLSPD/CISPD) que l’AdCF promeut.
 
 <!-- p. 184 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 182 COUR DES COMPTES
 
@@ -3335,7 +3141,6 @@ Sur le même sujet, il peut être relevé que l’existence d’une police munic
 La Cour formule la recommandation générale d’encourager la mutualisation des moyens humains et matériels des polices municipales au niveau des intercommunalités. L’AdCF est favorable à cet encouragement et rappelle qu’elle repose nécessairement sur le volontariat des communes et de l’intercommunalité, comme l’ensemble des mutualisations mises en place à transferts de compétences constants. Au-delà des évolutions légales, la mutualisation peut aussi être encouragée en facilitant, dans la
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 183
 
@@ -3356,7 +3161,6 @@ Par courrier du 28 juillet 2020, j’ai été destinataire du  rapport public th
 Je vous avais fait parvenir, le 6 mars dernier, un certain nombre d’observations sur le relevé d’observations provisoires.
 
 <!-- p. 186 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 184 COUR DES COMPTES
 
@@ -3379,7 +3183,6 @@ En ce qui concerne vos recommandations, les maires des villes moyennes se montre
 Nous souscrivons en revanche à votre recommandation d’adapter les moyens juridiques au traitement des infractions de la vie quotidienne (consultation du fichier FOVeS par exemple) ou encore à la vidéo-
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 185
 
@@ -3398,7 +3201,6 @@ Au niveau des principes, afin d’éviter d’accroître les distances entre la 
 Je profite enfin de la consultation que vous menez, pour vous indiquer que beaucoup de maires restent attachés à la distinction entre la gestion de la sécurité et de l’ordre public qui relèvent de l’Etat, et la tranquillité publique, qui relève du seul maire. Pour lever toute incertitude, Villes de France souhaite en conséquence que les pouvoirs publics apportent à tous les maires concernés, une clarification dans la doctrine d’emploi des polices, qui serait appropriée à la couverture de l’ensemble du territoire.
 
 <!-- p. 188 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 186 COUR DES COMPTES
 
@@ -3419,7 +3221,6 @@ Pour faire suite à votre courrier cité en objet, et comme demandé, je vous pr
 Au chapitre III, il faut noter que la formation préalable à l’armement dispensée par l'établissement publie est intervenue dès 2006, tout comme te formation des opérateurs de vidéoprotection, formation post prise de fonction initiée en partenariat avec le CNFPT. Les modules de formation créés à cette occasion sont devenus des référentiels, toujours en application dans l’offre de formation par le CNFPT. Il y avait, dans la démarche engagée paries élus de ce qui était alors la CAVAM, une volonté de professionnalisation pour l’ensemble des personnels affectés à des missions de sécurité publique, policiers municipaux et agents de surveillance de la voie publique. Pour ces derniers un plan de formation adapté aux compétences que leur donne la loi a donc été élaboré ».
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 187
 
@@ -3448,7 +3249,6 @@ J’ai demandé par ailleurs pour l’été au moins, et afin de faire face à l
 En date du 28 juillet 2020, vous nous avez communiqué le rapport public thématique intitulé « Les polices municipales » se rapportant au contrôle de la police municipale, et je vous en remercie.
 
 <!-- p. 190 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 188 COUR DES COMPTES
 
@@ -3469,14 +3269,13 @@ Il est intéressant   de constater, que   le coût lissé d’une   caméra, tou
 Les dépenses relatives à la vidéoprotection sont significatives tant sur les coûts de gestion du personnel affecté au sein du CSU, que sur les coûts d’acquisition et de maintenance mobilisant du personnel à plein temps.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 189
 
 Ainsi, l’engagement financier tan sur le coût du personnel, du matériel et de leur maintenance reste conséquent. Aussi vous pouvez noter que le coût annuel à Argenteuil de la vidéoprotection s'élève à 965 000 euros comme détaillé ci-dessous.
 
 <!-- tableau id=p191-t236 pages=191 -->
-Détail du coût annuel :
+- **Titre** : Détail du coût annuel :
 
 | Libellé du coût | Prix HT | Prix TTC/Coût | Durée de vie moyenne (en années) | Coût annuel pour une caméra | Coût annuel pour Argenteuil |
 | --- | --- | --- | --- | --- | --- |
@@ -3498,14 +3297,13 @@ Détail du coût annuel :
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 190 COUR DES COMPTES
 
 Nombre de caméras sur Argenteuil : 180
 
 <!-- tableau id=p192-t200 pages=192 -->
-Synthèse du coût annuel du CSU :
+- **Titre** : Synthèse du coût annuel du CSU :
 
 | Étiquettes de ligne | Somme de coût annuel pour Argenteuil |
 | --- | --- |
@@ -3531,7 +3329,6 @@ Synthèse du coût annuel du CSU :
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 191
 
@@ -3552,7 +3349,6 @@ Dès les années 90, la ville de Brest a fait un quadruple choix concernant les 
 Dans cette même logique de soutien de la ville à l’action de la police nationale, afin d’appuyer la nécessaire lutte contre les stupéfiants qui seule relève de l’État, la ville a proposé à l’Etat d’améliorer les conditions de travail des policiers de la brigade canine par la construction d’un ouvrage
 
 <!-- p. 194 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 192 COUR DES COMPTES
 
@@ -3573,7 +3369,6 @@ Issy-les-Moulineaux c’est une mobilisation forte pour l’éducation qui est l
 La ville de Brest a fait le choix de mobiliser de manière coordonnée tous ces axes d’actions et non un seul, pour apporter de manière forte sa contribution à une coproduction de sécurité qui respecte les compétences
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 193
 
@@ -3598,7 +3393,6 @@ Comme je l’ai indiqué récemment à Monsieur le Ministre de l’intérieur, l
 À cela s’ajoutent les récents événements dans certains secteurs sensibles de la commune, au cours desquels une voiture de Police Municipale a été incendiée.
 
 <!-- p. 196 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 194 COUR DES COMPTES
 
@@ -3617,7 +3411,6 @@ Le document fait le corolaire entre les effectifs des polices municipales et les
 La sécurité de ma ville est une de mes priorités.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 195
 
@@ -3644,7 +3437,6 @@ moderne et raccordé au commissariat de police depuis janvier 2019 permettant, s
 - la réalisation de plusieurs programmes de travaux établis en lien avec la Police nationale en vue de favoriser la sécurisation de l’espace public et de faciliter les interventions de police (création de voies de
 
 <!-- p. 198 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 196 COUR DES COMPTES
 
@@ -3667,7 +3459,6 @@ Cette lente mais constante substitution entre les deux forces de police attire d
 − Ma commune voit tripler sa population en période estivale alors que les effectifs de la police municipale sont constants. La possibilité de recruter des policiers municipaux en renfort durant les mois de juillet et août, venant de communes moins impactées par la saisonnalité, permettrait de répondre aux besoins accrus sans embauches supplémentaires.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 197
 
@@ -3690,7 +3481,6 @@ Vous m’avez transmis les extraits du rapport public thématique intitulé Les 
 Si globalement les éléments transmis n’appellent pas d’observations de ma part, je souhaite revenir sur deux formulations du rapport qui nécessitent des précisions de notre part.
 
 <!-- p. 200 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 198 COUR DES COMPTES
 
@@ -3705,7 +3495,6 @@ Par ailleurs, la police municipale de Lille reste une police assurant une proxim
 Enfin, je tiens à rappeler que la lutte contre la délinquance et la criminalité relève d'abord de la compétence de l’État. La ville de Lille a connu durant les quinze dernières années des baisses importantes du nombre de policiers nationaux affectés à l’agglomération lilloise et à la commune en particulier. La faiblesse de ces effectifs entraîne un abandon de certaines missions par les forces de sécurité de l’État et notamment les petites infractions et le lien avec la population.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 199
 
@@ -3726,10 +3515,9 @@ Enfin, l'ensemble des effectifs, actuellement réparti sur plusieurs implantatio
 Par ailleurs, la ville de Lille s’est engagée de longue date dans la prévention de la délinquance dans le cadre de son Conseil local de sécurité et de prévention de la délinquance (CLSPD). Nous sommes l’une des premières communes en France à avoir mis en place cette instance partenariale. Aujourd’hui, notre Stratégie territoriale de sécurité et de prévention de la délinquance se décline autour de six enjeux prioritaires en la matière. Notre CLSPD travaille étroitement avec l’ensemble des partenaires locaux grâce aux cellules de veille territorialisées et à nos groupes de travail thématiques (lutte contre les violences faites aux femmes, prévention de l’entrée des jeunes dans le trafic de stupéfiants…).
 
 <!-- p. 202 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- tableau id=p202-t144 pages=202 -->
-200 COUR DES COMPTES
+- **Titre** : 200 COUR DES COMPTES
 
 |  |
 | --- |
@@ -3754,7 +3542,6 @@ Il en ressort que la ville de Marseille fournit un effort financier considérabl
 Il me semble que la trajectoire engagée va devoir être améliorée pour rééquilibrer l’effort consenti par l’État en matière de sécurité : consolider les effectifs de police nationale, participer aux efforts financiers pour équiper ses équipes.
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 201
 
@@ -3777,7 +3564,6 @@ Par lettre en date du 28 juillet 2020, vous m’avez transmis le rapport  relati
 Ce rapport d’observations définitives permet de dresser un constat objectif sur l’évolution des polices municipales en France dans les années récentes, marquées par un bouleversement du contexte sécuritaire, d’une part, et une attente accrue de nos concitoyens en termes de sécurité des personnes et des biens, d’autre part.
 
 <!-- p. 204 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 202 COUR DES COMPTES
 
@@ -3796,7 +3582,6 @@ Nous souhaitons néanmoins souligner que le foisonnement des textes législatifs
 La Cour regrette la faible dynamique de mutualisation des polices municipales à l’échelon intercommunal en pointant les gains financiers possibles. Nous tenons néanmoins à réaffirmer la singularité du lien qui unit le Maire, en vertu de la loi, à la police municipale. L’exercice du pouvoir de police par les Maires est consubstantiel, en France, du rôle et
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 203
 
@@ -3815,7 +3600,6 @@ La Cour pointe également dans son rapport une importante diversité des doctrin
 Il paraît aujourd’hui nécessaire de bâtir une véritable doctrine d’emploi commune qui constituerait la base de l’exercice des missions des polices municipales, tout en étant adaptables par les Maires aux réalités et aux enjeux de leur territoire. L’État ne peut continuer à s’abstenir, ainsi que la Cour en fait état, de « définir une véritable politique vis-à-vis des polices municipales ».
 
 <!-- p. 206 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 204 COUR DES COMPTES
 
@@ -3834,7 +3618,6 @@ L’existence d’une formation aboutie, qui mérite encore d’être profession
 La conduite de cette réflexion stratégique sur le rôle et l’avenir des polices municipales doit s’opérer en considérant la singularité fondamentale du cadre d’emploi des policiers municipaux dont l’action est le prolongement du pouvoir de police dont dispose le Maire, cette
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 205
 
@@ -3853,10 +3636,9 @@ En conclusion, nous partageons l’analyse de la Cour selon laquelle l’État n
 Une clarification des rôles respectifs de chacun est plus que jamais nécessaire. Les Maires doivent être au cœur de ce débat essentiel, tant au plan national au sein d’une Commission consultative profondément rénovée et dotée d’un statut et de moyens de travail adaptés au suivi de la troisième force de sécurité de notre Nation, qu’au plan local dans le cadre de la mobilisation d’outils de contractualisation.
 
 <!-- p. 208 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- tableau id=p208-t144 pages=208 -->
-206 COUR DES COMPTES
+- **Titre** : 206 COUR DES COMPTES
 
 |  |
 | --- |
@@ -3881,7 +3663,6 @@ La complémentarité des polices à Perpignan devrait se traduire dans les proch
 Les moyens humains de la police municipale de Perpignan ont été doublés en 6 ans : 160 policiers municipaux armés, ont permis à nos agents d’être sur tous les fronts au quotidien : des patrouilles dans les quartiers sur les points sensibles, des équipages pour assurer la sécurité des grandes manifestations (VISA, USAP, Jeudis de Perpignan, festivités de Noël...), des équipages envoyés sur des points de rixe,......Aujourd’hui, 160 policiers municipaux armés assurent une présence sur le terrain jusqu’à 2 heures du matin.
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 207
 
@@ -3918,7 +3699,6 @@ Sur le terrain, même constat : les fonctionnaires des deux polices entretiennen
 Dans la pratique, les échanges qui concernent la strate de commandement supérieur sont quotidiens avec nos homologues du commissariat (officiers supérieurs et cadres). Ces échanges se font soit par mail (lors de demandes particulières ou de préparation d’opérations, ou en cas de besoin d’en garder trace) soit par téléphone (échanges d’informations, calage du dispatch sur le terrain, …).
 
 <!-- p. 210 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 208 COUR DES COMPTES
 
@@ -3941,7 +3721,6 @@ La ville de Perpignan est équipée de 280 caméras de vidéoprotection de voie 
 Est en attente de retour la demande de subvention formulée par le conseil municipal lors de sa séance du 7 févier 2020 pour un montant de 272 682 € concernant l’installation de 26 caméras pour un coût total H.T. de 681 705 € ; dossier qui avait déjà été présenté en 2018 mais qui n’avait pas eu de suite en raison d’un gel des crédits Vidéoprotection cette année-là par l’Etat.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 209
 
@@ -3984,7 +3763,6 @@ Concernant les habilitations des agents de police municipale :
 - 107 agents habilités au GAIL+
 
 <!-- p. 212 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 210 COUR DES COMPTES
 
@@ -4009,7 +3787,6 @@ C’est le cas de Ploërmel qui utilise ce système ; le conseil municipal a dé
 A cette occasion, un redéploiement raisonné a été réalisé en concertation étroite avec les forces de gendarmerie. Monsieur le Préfet du Morbihan jugeant que ce dispositif était conforme à la réglementation en vigueur a par arrêté autorisé le déploiement. Il est patent que suite à un recours, la CAA de Nantes a par un arrêt du 13 novembre 2018 annule cet arrêté qui concernait effet la ville de Ploërmel qui en a pris acte et a revu à la baisse son programme, lequel a été de nouveau autorisé par la préfecture.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 211
 
@@ -4032,7 +3809,6 @@ Je le conçois, en cette période d’insécurité dans laquelle nous sommes ent
 Il y a effectivement, ce me semble, une forme de contradiction de l’Etat en ce domaine qui incite les maires à développer des moyens propres à assurer la sécurité des biens publics et des citoyens - et l’évolution sociétale n’y est pas pour rien, tant sur le plan de la recherche des faits que sur le plan de l’anxiété croissante des populations - et qui en même
 
 <!-- p. 214 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 212 COUR DES COMPTES
 
@@ -4051,7 +3827,6 @@ Dans celui-ci, vous mentionnez la convention de mutualisation des polices munici
 Sur la base du premier rapport d'évaluation réalisé en fin d'année 2019 et bien que la gestion de la crise sanitaire n'ait pas permis à ce jour de faire une évaluation du 1er semestre 2020, je vous confirme le bilan à ce stade positif de cette coopération, notamment concernant le renforcement de l’efficacité des interventions menées.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 213
 
@@ -4074,7 +3849,6 @@ La Cour relève une augmentation des interventions des polices municipales. En c
 En dehors de ces deux observations, l’ensemble des éléments du chapitre II-I-B m’apparaissent conformes à la réalité de l’évolution du fonctionnement des polices municipales.
 
 <!-- p. 216 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 214 COUR DES COMPTES
 
@@ -4099,7 +3873,6 @@ Le choix du « positionnement » des polices municipales – lu au travers des p
 Ainsi, le rapport souligne que la Police Municipale de Lille est délibérément en retrait en matière de lutte contre la délinquance quand bien même son taux de criminalité s'élèverait à 23,5 pour 100 habitants, tandis que la Police Municipale de Saint-Étienne est identifiée comment
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 215
 
@@ -4120,10 +3893,9 @@ Pour répondre, ou plus exactement développer les phrases succinctes qui concer
 Les effectifs de la Police municipale ont évolué au cours des années 2017, 2018 et 2019, ainsi.
 
 <!-- p. 218 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- tableau id=p218-t163 pages=218 -->
-216 COUR DES COMPTES
+- **Titre** : 216 COUR DES COMPTES
 
 | Années | Catégories › ASVP Permanents › Ville | Catégories › ASVP Permanents › Port | Catégories › ASVP Saisonniers | Catégories › Total | Catégories › Police municipale › Ville | Catégories › Police municipale › Port | TOTAL général |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4145,7 +3917,6 @@ Au regard de ces chiffres, les ratios Police municipale/Population-lNSEE doivent
 Dans un souci de précision, il faudrait aussi intégrer à ces chiffres, le nombre de vigiles, ces derniers participant également au renforcement de la sécurité sur notre commune, soit de manière permanente sur certains sites, soit ponctuellement au regard des manifestations organisées dans la Commune.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 <!-- tableau id=p219-t163 pages=219 -->
 Vigiles
@@ -4180,7 +3951,6 @@ Seul l’État peut répondre à cette problématique et inverser la tendance da
 Cet extrait témoigne toutefois de l’engagement de la ville de Toulon pour la sécurité de sa population.
 
 <!-- p. 220 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 218 COUR DES COMPTES
 
@@ -4201,7 +3971,6 @@ Ce ratio complémentaire de comparaison, permettrait également d’apprécier l
 S’agissant des Centres de supervision urbain (CSU), leur prise en compte dans les effectifs des forces de sécurité recensées dans votre rapport public paraît pertinente, nonobstant l’entité qui porte ces CSU (notamment structure intercommunale) et la filière des agents affectés à ces services. Une réflexion doit être conduite sur la reconnaissance de l’expertise de ces agents dans une filière « sécurité » qui pourrait voir le jour et dont la Police municipale serait un segment ; il est notable de constater que nombre d’opérateurs de CSU sont d’anciens policiers municipaux, gendarmes ou adjoints de sécurité, notamment.
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 219
 
@@ -4216,7 +3985,6 @@ Ces investissements immobiliers sont induits par les accroissements de personnel
 Par ailleurs, la diversité des missions des agents territoriaux intervenant en matière de sécurité, implique des investissements complémentaires qui doivent être pris en compte dans le calcul du coût de la sécurité pour les communes et font mécaniquement baisser la part des charges de fonctionnement dans le coût global de la sécurité pour les communes. Ainsi, le partage des flux de vidéoprotection entre le poste de Police municipale, le CSU géré par l’agglomération et le Centre d’intervention et de commandement (CIC) de la DDSP, induit à Troyes des investissements de fibre optique (et les charges de maintenance et d’entretien consécutives) mais aussi la mutualisation des équipements
 
 <!-- p. 222 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 220 COUR DES COMPTES
 
@@ -4233,7 +4001,6 @@ Ce coût doit au demeurant être comparé avec celui des arrêts de travail que 
 À titre plus global, un point transversal aux trois aspects précédemment évoqués, doit être mis en exergue : la typologie des effectifs de police municipale liée au resserrement des grades. La disparition successive de plusieurs grades ces dernières années a eu pour principale conséquence une difficulté managériale liée aux très faibles perspectives d’évolution de carrière pour les agents. Elle a également généré une concurrence âpre entre les communes, pour offrir des conditions de travail optimales à leurs agents, du fait du mimétisme manifeste de leurs situations financières et professionnelles.
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Les polices municipales - octobre 2020 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS 221
 

@@ -383,7 +383,7 @@ Pour remplir ces objectifs sont mis à contribution les programmes suivants : 1
 #### DPT-Délais de délivrance des visas de court séjour
 
 <!-- tableau id=p019-t338 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -411,7 +411,7 @@ En raison du contexte sanitaire, les moyens de traitement de visas ont été pon
 #### Part des étudiants étrangers en mobilité internationale inscrits en Licence, en Master et en Doctorat sur l'ensemble des inscrits de ces mêmes formations
 
 <!-- tableau id=p019-t708 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -453,7 +453,7 @@ La légère reprise qui a pu être constatée à partir de 2021, se confirme en 
 #### DPT-Nombre de visas délivrés par ETPT
 
 <!-- tableau id=p020-t692 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -480,7 +480,7 @@ Après deux années marquées par une baisse sans précédent en raison de la pa
 #### Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
 <!-- tableau id=p021-t373 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,7 +523,7 @@ La proportion d’étrangers dans les recrutements d’enseignants-chercheurs a 
 #### DPT-Nombre d'éloignements et de départs aidés exécutés
 
 <!-- tableau id=p022-t374 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -556,7 +556,7 @@ Pour 2024, la prévision est établie à 8000, confortant la reprise des retours
 #### DPT-Lutte contre les filières
 
 <!-- tableau id=p023-t171 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,7 +588,7 @@ Afin de renforcer la lutte contre l’immigration irrégulière, la gendarmerie 
 #### DPT-Délai moyen d'instruction des demandes d'AME
 
 <!-- tableau id=p023-t598 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -621,7 +621,7 @@ Néanmoins, du fait de l’augmentation de l’activité des CPAM en 2023 (volum
 #### DPT-Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal
 
 <!-- tableau id=p024-t587 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -653,7 +653,7 @@ La LCTI est un enjeu fort pour les services de l’inspection du travail et une 
 #### DPT-Lutte contre les filières
 
 <!-- tableau id=p025-t413 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -686,7 +686,7 @@ Depuis le 1er janvier 2023, l’Office de lutte contre le trafic de migrants (OL
 #### DPT-Pourcentage des dossiers d'aide médicale de l'État (AME) contrôlés
 
 <!-- tableau id=p026-t207 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -719,7 +719,7 @@ Pour l’année 2023, il a été demandé aux services de l’agent comptable de
 #### DPT-Nombre de retours forcés exécutés
 
 <!-- tableau id=p027-t175 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -764,7 +764,7 @@ La disparition de la contrainte sanitaire, l’intensité des efforts diplomatiq
 #### DPT-Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- tableau id=p028-t260 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -825,7 +825,7 @@ Pour remplir ces objectifs, le programme 104 - Intégration et accès à la nati
 #### Part des personnes ayant bénéficié d'une orientation vers le service public de l'emploi qui s'y sont inscrites pendant la durée du CIR
 
 <!-- tableau id=p031-t352 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -864,7 +864,7 @@ Pour 2024, 2025 et 2026, il est donc proposé de conserver la cible à 75 %.
 #### DPT-Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)
 
 <!-- tableau id=p032-t277 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -914,7 +914,7 @@ La baisse en 2022 du taux de conformité aux exigences de la grille d’évaluat
 #### Taux de sortie positive en emploi ou en formation des bénéficiaires de la protection internationale
 
 <!-- tableau id=p033-t272 pages=33 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -957,7 +957,7 @@ Le programme AGIR, inscrit aux politiques prioritaires du Gouvernement (PPG), a 
 #### DPT-Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p034-t248 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,7 +1032,7 @@ Pour remplir ces objectifs sont mis à contribution les programmes suivants : 1
 #### DPT-Proportion d’affaires en stock enregistrées depuis plus d'un an à la Cour nationale du droit d'asile
 
 <!-- tableau id=p037-t338 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,7 +1060,7 @@ A la Cour nationale du droit d’asile, la proportion d’affaires enregistrées
 #### DPT-Nombre d'affaires réglées par agent de greffe à la Cour nationale du droit d'asile
 
 <!-- tableau id=p037-t711 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1095,7 +1095,7 @@ Pour la Cour nationale du droit d’asile, l’indicateur est calculé en tenant
 #### DPT-Nombre d'affaires réglées par rapporteur de la Cour nationale du droit d'asile
 
 <!-- tableau id=p038-t473 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1124,7 +1124,7 @@ A la Cour nationale du droit d’asile, le nombre d’affaires réglées en 2022
 #### DPT-Délai moyen constaté de jugement des affaires
 
 <!-- tableau id=p039-t175 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1155,7 +1155,7 @@ Il convient de rappeler que ces projections sont effectuées en tenant compte de
 #### DPT-Taux d’annulation par le Conseil d'Etat des décisions de la Cour nationale du droit d'asile
 
 <!-- tableau id=p039-t677 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1184,7 +1184,7 @@ S’agissant de la Cour nationale du droit d’asile, le taux d’annulation de 
 #### DPT-Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p040-t322 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1243,7 +1243,7 @@ La création d’espaces France Asile proposée dans le projet de loi pour contr
 #### DPT-Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p041-t661 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1294,7 +1294,7 @@ La mise en œuvre de ces différents leviers permettra d’augmenter le nombre d
 #### DPT-Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p042-t725 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) | 2026 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1346,7 +1346,7 @@ La cible est ainsi fixée à 86 % en 2024, à 87 % en 2025 et 91 % en 2026
 #### PROGRAMME P303 – Immigration et asile
 
 <!-- tableau id=p046-t209 pages=46 -->
-Mission : Immigration, asile et intégration Responsable du programme : Eric JALON, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Eric JALON, Directeur général des étrangers en France
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1494,7 +1494,7 @@ Des dépenses exceptionnelles ont été prises en charge en 2020 dans le cadre d
 #### PROGRAMME P104 – Intégration et accès à la nationalité française
 
 <!-- tableau id=p050-t457 pages=50 -->
-Mission : Immigration, asile et intégration Responsable du programme : Eric JALON, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Eric JALON, Directeur général des étrangers en France
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1656,7 +1656,7 @@ Préciser les mesures exceptionnelles mises en œuvre, y compris leurs montants,
 #### PROGRAMME P151 – Français à l'étranger et affaires consulaires
 
 <!-- tableau id=p056-t190 pages=56 -->
-Mission : Action extérieure de l'État Responsable du programme : Pauline CARMONA, Directrice des Français à l’étranger et de l'administration consulaire (DFAE)
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Pauline CARMONA, Directrice des Français à l’étranger et de l'administration consulaire (DFAE)
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1692,7 +1692,7 @@ En outre, le comité stratégique migrations, qui a réuni les ministres de l’
 Effectuée en poste par les moyens en personnels mis en œuvre par le programme 151, l’instruction des demandes de visa s’inscrit dans le cadre d’un processus de nature européenne et d’une action interministérielle. Par la diversité des types de visas délivrés et des motifs de séjours, elle concerne des domaines aussi variés que le tourisme, l’économie et l’emploi, l’éducation nationale et l’enseignement supérieur, la jeunesse et les sports, l’immigration et d’une façon générale la politique extérieure de la France.
 
 <!-- tableau id=p057-t235 pages=57 -->
-Les crédits hors titre 2 sont ceux dédiés aux frais de contentieux de refus de visa, nouvelle activité transférée du programme 151 HT2 depuis le 1er janvier 2022.
+- **Titre** : Les crédits hors titre 2 sont ceux dédiés aux frais de contentieux de refus de visa, nouvelle activité transférée du programme 151 HT2 depuis le 1er janvier 2022.
 
 | Programme 151 « Français à l’étranger et affaires consulaires » | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1732,7 +1732,7 @@ Sans objet.
 #### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p058-t190 pages=58 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1750,7 +1750,7 @@ Mission : Administration générale et territoriale de l'État Responsable du pr
 <!-- /tableau -->
 
 <!-- tableau id=p058-t450 pages=58 -->
-Conduite et pilotage des politiques de l’intérieur (216)
+- **Titre** : Conduite et pilotage des politiques de l’intérieur (216)
 
 | Numéro et intitulé du programme ou de l’action | + | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1822,7 +1822,7 @@ La prévision 2023 est de 4,17 ETPT pour une masse salariale de 0,32 M€.
 #### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p060-t365 pages=60 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1885,7 +1885,7 @@ L’impact sur les moyens mobilisés a donc perduré pour cette année scolaire.
 <!-- entete-page: 62 Politique française de l'immigration et de l'intégration DPT Présentation des crédits par programme PLF 2024 -->
 
 <!-- tableau id=p062-t198 pages=62 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans les premier et second degrés au cours des six dernières années :
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans les premier et second degrés au cours des six dernières années :
 
 | Premier degré | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1896,11 +1896,10 @@ Scolarisation des élèves allophones nouvellement arrivés (EANA) dans les prem
 | Nombres d’élèves allophones nouvellement arrivés (EANA) | 30 970 | 33 965 | 37 055 | nd | 35 816 | 42 061 |
 | Dont effectifs d’EANA en UPE2A et UPE2A-NSA | 21 755 | 21 516 | 25 920 | nd | 25 056* | 30 060 |
 | Dont effectifs d’élèves en modules de suivi FLS | 6 577 | nd | 7 903 | nd | 6 204* | 8 434 |
+
+- **Source** : MENJ-DEPP
+- **Champ** : France métropolitaine + DOM (hors Mayotte de 2012 à 2016)
 <!-- /tableau -->
-
-Source : MENJ-DEPP
-
-Champ : France métropolitaine + DOM (hors Mayotte de 2012 à 2016)
 
 NSA : non scolarisés antérieurement
 
@@ -1914,7 +1913,7 @@ Les nouvelles modalités d’enquête pour l’année 2016 - 2017 permettent de 
 #### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p063-t190 pages=63 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1983,7 +1982,7 @@ L’impact sur les moyens mobilisés a donc perduré pour cette année scolaire.
 <!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 65 -->
 
 <!-- tableau id=p065-t186 pages=65 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans les premier et second degrés au cours des six dernières années :
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans les premier et second degrés au cours des six dernières années :
 
 | Premier degré | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1994,11 +1993,10 @@ Scolarisation des élèves allophones nouvellement arrivés (EANA) dans les prem
 | Nombres d’élèves allophones nouvellement arrivés (EANA) | 30 970 | 33 965 | 37 055 | nd | 35 816 | 42 061 |
 | Dont effectifs d’EANA en UPE2A et UPE2A-NSA | 21 755 | 21 516 | 25 920 | nd | 25 056* | 30 060 |
 | Dont effectifs d’élèves en modules de suivi FLS | 6 577 | nd | 7 903 | nd | 6 204* | 8 434 |
+
+- **Source** : MENJ-DEPP
+- **Champ** : France métropolitaine + DOM (hors Mayotte de 2012 à 2016)
 <!-- /tableau -->
-
-Source : MENJ-DEPP
-
-Champ : France métropolitaine + DOM (hors Mayotte de 2012 à 2016)
 
 NSA : non scolarisés antérieurement
 
@@ -2012,7 +2010,7 @@ Les nouvelles modalités d’enquête pour l’année 2016 - 2017 permettent de 
 #### PROGRAMME P230 – Vie de l'élève
 
 <!-- tableau id=p066-t190 pages=66 -->
-Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Edouard GEFFRAY, Directeur général de l'enseignement scolaire
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2046,17 +2044,15 @@ Le dispositif s’articule autour de 3 axes :
 #### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p067-t190 pages=67 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Anne-Sophie BARTHEZ, Directrice générale de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 150 – Formations supérieures et recherche universitaire | 1 551 640 862 | 1 558 000 615 | 2 097 511 953 | 2 056 146 266 | 2 107 401 323 | 2 094 038 438 |
 <!-- /tableau -->
 
-##### FORMATIONS SUPERIEURES ET RECHERCHE UNIVERSITAIRE (N° 150)
-
 <!-- tableau id=p067-t300 pages=67 -->
-FORMATIONS SUPERIEURES ET RECHERCHE UNIVERSITAIRE (N° 150)
+- **Titre** : FORMATIONS SUPERIEURES ET RECHERCHE UNIVERSITAIRE (N° 150)
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2166,7 +2162,7 @@ L’EPIC Campus France, sous tutelle du ministère de l’Europe et des affaires
 #### PROGRAMME P165 – Conseil d'État et autres juridictions administratives
 
 <!-- tableau id=p072-t190 pages=72 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Roland TABUTEAU, Vice-président du Conseil d'État
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Roland TABUTEAU, Vice-président du Conseil d'État
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2181,7 +2177,7 @@ Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Rola
 <!-- /tableau -->
 
 <!-- tableau id=p072-t417 pages=72 -->
-Conseil d’État et autres juridictions administratives (165)
+- **Titre** : Conseil d’État et autres juridictions administratives (165)
 
 | Numéro et intitulé du programme ou de l’action | + | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2248,7 +2244,7 @@ Le relogement de la juridiction sur un site unique, dans les anciens locaux de l
 #### PROGRAMME P101 – Accès au droit et à la justice
 
 <!-- tableau id=p074-t567 pages=74 -->
-Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,7 +2257,7 @@ Mission : Justice Responsable du programme : Carine Chevrier, Secrétaire géné
 <!-- /tableau -->
 
 <!-- tableau id=p074-t735 pages=74-75 -->
-Accès au droit et à la justice (101)
+- **Titre** : Accès au droit et à la justice (101)
 
 | Numéro et intitulé du programme ou de l’action | + | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2346,7 +2342,7 @@ L’action 02 est mise en œuvre au niveau déconcentré par les cours d’appel
 #### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p077-t209 pages=77 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2376,10 +2372,8 @@ Depuis le 1er janvier 2020, le programme 354 regroupe :
 
 Les moyens de fonctionnement de l’ensemble des services de l’État, placés sous l’autorité des préfets, sont désormais rassemblés autour d’un support budgétaire unique permettant de renforcer la cohérence et la lisibilité de l’action publique locale. Ce mouvement de mutualisation et de gestion interministérielle opéré depuis le 1er janvier 2020 participe de la construction du nouvel État territorial.
 
-##### Contribution du programme à la politique française de l’immigration et de l’intégration
-
 <!-- tableau id=p078-t224 pages=78 -->
-Contribution du programme à la politique française de l’immigration et de l’intégration
+- **Titre** : Contribution du programme à la politique française de l’immigration et de l’intégration
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2439,7 +2433,7 @@ En 2023, la problématique de l’accueil des réfugiés ukrainiens a été int�
 #### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p080-t222 pages=80 -->
-Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2454,10 +2448,8 @@ Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur gé
 
 ##### P176 – Police Nationale
 
-##### CONTRIBUTION DU PROGRAMME À LA POLITIQUE française de l’immigration et de l’intégration
-
 <!-- tableau id=p080-t486 pages=80 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE française de l’immigration et de l’intégration
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE française de l’immigration et de l’intégration
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2615,7 +2607,7 @@ Dans le cadre des instructions ministérielles ayant fixé pour objectifs d’am
 #### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p086-t513 pages=86 -->
-Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Christian RODRIGUEZ, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2742,7 +2734,7 @@ A ce jour, les signalements en la matière demeurent anecdotiques et ne mettent 
 #### PROGRAMME P183 – Protection maladie
 
 <!-- tableau id=p091-t190 pages=91 -->
-Mission : Santé Responsable du programme : Franck von Lennep, Directeur de la sécurité sociale
+- **Titre** : Mission : Santé Responsable du programme : Franck von Lennep, Directeur de la sécurité sociale
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2959,7 +2951,7 @@ Les effets de cette mesure ne sont pas encore estimés à ce jour, mais devraien
 #### PROGRAMME P124 – Conduite et soutien des politiques sanitaires et sociales
 
 <!-- tableau id=p098-t190 pages=98 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3003,7 +2995,7 @@ Pour l’action 18, la contribution du programme 124 reprend les données relati
 Pour l’action 21, la contribution du programme 124 reprend l’exécution réelle.
 
 <!-- tableau id=p099-t347 pages=99 -->
-LFI 2023 et PLF 2024 : les moyens 2022 de l’action 18 ont été reconduits en 2023 et 2024.
+- **Titre** : LFI 2023 et PLF 2024 : les moyens 2022 de l’action 18 ont été reconduits en 2023 et 2024.
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3026,7 +3018,7 @@ Dans le prolongement de la gestion 2022, afin de mettre en œuvre la politique i
 #### PROGRAMME P147 – Politique de la ville
 
 <!-- tableau id=p100-t190 pages=100 -->
-Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Cécile RAQUIN, Directrice générale des collectivités locales
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3065,7 +3057,7 @@ La contribution du programme 147 de la mission « Cohésion des territoires »
 <!-- entete-page: PLF 2024 Politique française de l'immigration et de l'intégration Présentation des crédits par programme DPT 101 -->
 
 <!-- tableau id=p101-t142 pages=101 -->
-La population étrangère représente 21,8 % de la population totale des quartiers prioritaires.
+- **Titre** : La population étrangère représente 21,8 % de la population totale des quartiers prioritaires.
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3117,7 +3109,7 @@ Le programme 147 ne participe pas au financement de l’aide à l’accueil des 
 #### PROGRAMME P111 – Amélioration de la qualité de l'emploi et des relations du travail
 
 <!-- tableau id=p102-t482 pages=102 -->
-Mission : Travail et emploi Responsable du programme : Pierre RAMAIN, Directeur général du travail
+- **Titre** : Mission : Travail et emploi Responsable du programme : Pierre RAMAIN, Directeur général du travail
 
 |  | Exécution 2022 | Exécution 2022 | LFI + LFRs 2023 | LFI + LFRs 2023 | PLF 2024 | PLF 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3192,7 +3184,7 @@ La responsabilité du programme incombe au directeur général du travail. Il s�
 #### PROGRAMME P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables
 
 <!-- tableau id=p104-t509 pages=104 -->
-Mission : Cohésion des territoires Responsable du programme : Sylvain MATHIEU, Délégué interministériel pour l’hébergement et l’accès au logement
+- **Titre** : Mission : Cohésion des territoires Responsable du programme : Sylvain MATHIEU, Délégué interministériel pour l’hébergement et l’accès au logement
 
 | Numéro et intitulé de l'action | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3219,10 +3211,8 @@ Fondée sur les principes d’égalité de traitement, d’inconditionnalité de
 
 - assurer une orientation efficace des personnes sans domicile et prévenir les ruptures de prise en charge, dans une logique de continuité de parcours, en s’appuyant sur les dispositifs de veille sociale (Services intégrés d’accueil et d’orientation – qui est notamment l’opérateur départemental du 115 –, équipes mobiles et accueils de jour).
 
-##### Contribution du programme à la politique française de l’immigration et de l’intégration (hors crédits dédiés au dispositif d’accueil des réfugiés Ukrainiens).
-
 <!-- tableau id=p105-t316 pages=105 -->
-Contribution du programme à la politique française de l’immigration et de l’intégration (hors crédits dédiés au dispositif d’accueil des réfugiés Ukrainiens).
+- **Titre** : Contribution du programme à la politique française de l’immigration et de l’intégration (hors crédits dédiés au dispositif d’accueil des réfugiés Ukrainiens).
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2022 › Autorisations d’engagement | Exécution 2022 › Crédits de paiement | LFI 2023 › Autorisations d’engagement | LFI 2023 › Crédits de paiement | PLF 2024 › Autorisations d’engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3303,7 +3293,7 @@ Opérateurs concernés :
 #### PROGRAMME P304 – Inclusion sociale et protection des personnes
 
 <!-- tableau id=p107-t679 pages=107 -->
-Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
+- **Titre** : Mission : Solidarité, insertion et égalité des chances Responsable du programme : Jean-Benoît DUJOL, Directeur général de la cohésion sociale
 
 | Numéro et intitulé du programme | Exécution 2022 › Autorisations d'engagement | Exécution 2022 › Crédits de paiement | LFI + LFRs 2023 › Autorisations d'engagement | LFI + LFRs 2023 › Crédits de paiement | PLF 2024 › Autorisations d'engagement | PLF 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

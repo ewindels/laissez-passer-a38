@@ -160,10 +160,8 @@ En revanche, si la mission rassemble la plupart des crédits accordés par l’E
 
 Les dépenses d’intervention de la mission sont gérées par des caisses sur lesquelles l’Etat possède un pouvoir de tutelle d’intensité variable. Dans la pratique, la direction du Budget préside à la programmation et à l’élaboration des mesures de régulation, alors que les responsables de programme se situent dans les ministères sectoriels8. Cette situation provoque un éclatement de l’information financière disponible pour l’Etat, des pertes d’efficacité dans la programmation et le suivi budgétaires, et partant, une dilution des responsabilités.
 
-##### Tableau n°1 : gouvernance de la mission
-
 <!-- tableau id=p012-t331 pages=12 -->
-Tableau n°1 : gouvernance de la mission
+- **Titre** : Tableau n°1 : gouvernance de la mission
 
 | Programme et organisme | + | Responsabilité gestionnaire (RPROG) | Responsabilité opérationnelle | Tutelle | COG | Présence de l’Etat au CA |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -172,9 +170,9 @@ Tableau n°1 : gouvernance de la mission
 | ›› P 197 | ENIM | DAM13 | ENIM | Oui | Oui | inspections générales des affaires maritimes |
 | ››› P 195 | Mines | 6DB | Caisse des dépôts | Oui | Oui | commissaires du gouvernement14 |
 | ›››› | SEITA | 6DB | APC15 | Non – Statut privé |  |  |
-<!-- /tableau -->
 
-Source : Annexes LFI 2013, CPRP SNCF et CRP RATP, ENIM
+- **Source** : Annexes LFI 2013, CPRP SNCF et CRP RATP, ENIM
+<!-- /tableau -->
 
 [^8]: 8 à l’exception du P 195 comprenant les régimes « fermés » (Mines et SEITA) dont le responsable de programme est sous-directeur de la 6ème sous-direction de la direction du budget, en charge des retraites et des régimes spéciaux. 9 Caisse de prévoyance et de retraites du personnel de la SNCF 10 Direction générale des infrastructures des transports et de la mer 11 Direction du budget, Direction de la sécurité sociale 12 Caisse de retraites du personnel de la RATP 13 Direction des affaires maritimes 14 DB, DSS 15 Association pour la prévoyance collective
 
@@ -236,9 +234,9 @@ Tableau n°2 : Autorisation, ouverture et exécution des crédits de la mission 
 | P197 | 840,00 | - | - | - | - | 840,00 | 840,00 | 856,46 | 0,00% | -1,92% |
 | P198 | 4 184,36 | 1,13 | - 57,00 | - | - 19,97 | 4 108,52 | 4 108,51 | 4 031,00 | -1,81% | 1,92% |
 | Mission | 6 543,29 | 1,28 | - 86,40 | - | - 19,97 | 6 438,20 | 6 438,18 | 6 711,37 | -1,61% | -4,07% |
-<!-- /tableau -->
 
-Sources : direction générale des infrastructures, des transports et de la mer, direction des
+- **Source** : direction générale des infrastructures, des transports et de la mer, direction des
+<!-- /tableau -->
 
 affaires maritimes, direction du budget
 
@@ -515,19 +513,17 @@ Concernant les dépenses de personnel, la même trajectoire de réduction a ét�
 
 Cette réduction des dépenses de personnel est toutefois moins que proportionnelle à la réduction des ETP, en partie en raison des personnels mis à disposition de l’établissement. De la même manière, les dépenses de personnel ne devraient baisser entre 2012 et 2015 que de -6,1%, à iso-périmètre42, contre une réduction d’effectifs de 16%, ce qui interroge la capacité de l’ENIM à réaliser de véritables gains de productivité à plus long terme.
 
-##### Tableau n°7 : ETP sous plafonds et dépenses de personnel de l’ENIM (2011-2015)
-
 <!-- tableau id=p030-t543 pages=30 -->
-Tableau n°7 : ETP sous plafonds et dépenses de personnel de l’ENIM (2011-2015)
+- **Titre** : Tableau n°7 : ETP sous plafonds et dépenses de personnel de l’ENIM (2011-2015)
 
 |  | Exec. 2011 | Exec. 2012 | Exec. 2013 | COG 2013 (objectif) | COG 2014 | COG 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ETP sous plafond | 427 | 407 | 395 | 410 | 390 | 370 |
 | hors plafond | 4 |  |  |  |  |  |
 | Dépenses de personnel à iso-périmètre (K€) | 23 428 | 22 967 |  | 25 811 | 25 136 | 24 239 |
-<!-- /tableau -->
 
-Sources : ENIM, Direction des affaires maritimes (DAM)
+- **Source** : ENIM, Direction des affaires maritimes (DAM)
+<!-- /tableau -->
 
 [^41]: 41 Cette réduction des effectifs, qui est également respectée en comptant les effectifs hors plafonds, concerne par ailleurs l’ENIM dans son ensemble et n’est pas propre aux activités d’assurance-vieillesse. 42 C’est-à-dire incluant les personnels mis à disposition
 
@@ -538,10 +534,8 @@ b) La maîtrise des dépenses de fonctionnement courant
 
 Sur la période 2011-2013, la réduction des dépenses de fonctionnement courant s’est confirmée, mais essentiellement sur les postes liés à l’édition de courriers aux assurés (-56% entre 2010 et 2013) et l’informatique (-15% à iso-périmètre).
 
-##### Tableau n°8 : Dépenses de fonctionnement courant de l’ENIM (2012-2013)
-
 <!-- tableau id=p031-t276 pages=31 -->
-Tableau n°8 : Dépenses de fonctionnement courant de l’ENIM (2012-2013)
+- **Titre** : Tableau n°8 : Dépenses de fonctionnement courant de l’ENIM (2012-2013)
 
 |  | 2012 | 2013 | Evolution 2013/2012 |
 | --- | --- | --- | --- |
@@ -552,27 +546,25 @@ Tableau n°8 : Dépenses de fonctionnement courant de l’ENIM (2012-2013)
 | dont dépenses de personnel mis à disposition | 659 | 773 | 17,3% |
 | dont loyer ENIM | 152 | 418 | 175,0% |
 | dont facturation CNAMTS | - | 231 |  |
-<!-- /tableau -->
 
-Sources : ENIM, direction des affaires maritimes La trajectoire de maîtrise devrait être poursuivie sur la période couverte par la COG en vigueur (2012-2015). A iso-périmètre43, la réduction des dépenses de fonctionnement courant serait de -25,2%.
+- **Source** : ENIM, direction des affaires maritimes La trajectoire de maîtrise devrait être poursuivie sur la période couverte par la COG en vigueur (2012-2015). A iso-périmètre43, la réduction des dépenses de fonctionnement courant serait de -25,2%.
+<!-- /tableau -->
 
 #### 2 - Une évolution qui ne s’est pas traduite par la réduction de la subvention pour charge de service public
 
 En 2012 la subvention pour charge de service public versée par le budget général à l’ENIM a augmenté, et n’a que légèrement baissé en 2013, comme le montre le tableau ci-dessous. Il en résulte que sur la période, cette subvention a augmenté tandis que les coûts de fonctionnement diminuaient. Cette situation s’explique par le fait que la subvention exécutée a toujours été supérieure ou égale à celle prévue dans les PAP, ne répercutant ainsi pas les gains de productivité réalisés sur les coûts de gestion.
 
-##### Tableau n°9 : Evolution des charges et de la subvention pour charge de service public de l’ENIM (2011-2014)44
-
 <!-- tableau id=p031-t577 pages=31 -->
-Tableau n°9 : Evolution des charges et de la subvention pour charge de service public de l’ENIM (2011-2014)44
+- **Titre** : Tableau n°9 : Evolution des charges et de la subvention pour charge de service public de l’ENIM (2011-2014)44
 
 |  | Exec. 2011 | Exec. 2012 | PAP 2013 | PAP 2014 |
 | --- | --- | --- | --- | --- |
 | Total des charges de l'ENIM ventilées pour la Vieillesse et action sociale | 11 670 000 | 11 610 000 | 11 784 000 | 10 790 000 |
 | Subvention versée | 11 188 672 | 12 206 000 | 11 782 000 | 10 788 170 |
 | Différence | - 481 328 | 596 000 | - 2 000 | - 1 830 |
-<!-- /tableau -->
 
-Sources : ENIM, direction des affaires maritimes 43 hors dépenses de personnels mis à disposition et hors investissements informatiques 44 La subvention versée en 2013 est égale à celle prévue dans le PAP.
+- **Source** : ENIM, direction des affaires maritimes 43 hors dépenses de personnels mis à disposition et hors investissements informatiques 44 La subvention versée en 2013 est égale à celle prévue dans le PAP.
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -757,10 +749,8 @@ Concernant des dispositifs spécifiques, la Cour recommande à l’Etat de rené
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-#### Annexe n°2 : Tableau d’autorisation, d’ouverture, de modification et d’exécution des crédits de la mission par programme en 2013
-
 <!-- tableau id=p042-t228 pages=42 -->
-Annexe n°2 : Tableau d’autorisation, d’ouverture, de modification et d’exécution des crédits de la mission par programme en 2013
+- **Titre** : Annexe n°2 : Tableau d’autorisation, d’ouverture, de modification et d’exécution des crédits de la mission par programme en 2013
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -782,10 +772,8 @@ Annexe n°2 : Tableau d’autorisation, d’ouverture, de modification et d’ex
 <!-- p. 43 -->
 <!-- entete-page: MISSION RETRAITE 43 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
-##### Annexe n°3 : Analyse des écarts (2012-2013) entre exécution et prévisions en LFI et des dépenses et recettes des principaux organismes subventionnés60 (M€)
-
 <!-- tableau id=p043-t215 pages=43 -->
-Annexe n°3 : Analyse des écarts (2012-2013) entre exécution et prévisions en LFI et des dépenses et recettes des principaux organismes subventionnés60 (M€)
+- **Titre** : Annexe n°3 : Analyse des écarts (2012-2013) entre exécution et prévisions en LFI et des dépenses et recettes des principaux organismes subventionnés60 (M€)
 
 | CPRP SNCF | CPRP SNCF › 2012 2013 | CPRP SNCF › 2012 2013 | CPRP SNCF › 2012 2013 | CPRP SNCF › 2012 2013 | CPRP SNCF › 2012 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -856,19 +844,17 @@ Annexe n°3 : Analyse des écarts (2012-2013) entre exécution et prévisions en
 | › | \+43,8% | \+41,5 | \+25,49% | \+22,0 |
 | ›› Subvention Etat |  |  |  |  |
 | ›› |  | 0,0 |  | 0,0 |
-<!-- /tableau -->
 
-Sources : Direction générale des infrastructures des transports et de la mer, direction des affaires maritimes, direction du budget, Commission des comptes
+- **Source** : Direction générale des infrastructures des transports et de la mer, direction des affaires maritimes, direction du budget, Commission des comptes
+<!-- /tableau -->
 
 de la sécurité sociale, Calculs : Cour des comptes
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION RETRAITE 45 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
-##### Annexe n°4 : Gestion de la réserve de précaution par programme en 2013
-
 <!-- tableau id=p045-t222 pages=45 -->
-Annexe n°4 : Gestion de la réserve de précaution par programme en 2013
+- **Titre** : Annexe n°4 : Gestion de la réserve de précaution par programme en 2013
 
 | P 198 | P 198 |
 | --- | --- |
@@ -900,9 +886,9 @@ Annexe n°4 : Gestion de la réserve de précaution par programme en 2013
 | Tamponné du 9 septembre 2013 pour préserver l’équilibre des régimes subventionnés, affecté par : |  |
 | › Dégel sur les actions 1 et 3 (ENIM) | - 50,4 |
 | › Réserve résiduelle | 0,0 |
-<!-- /tableau -->
 
-Sources : DGITM, DB, DAM
+- **Source** : DGITM, DB, DAM
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
@@ -922,10 +908,8 @@ Source : annexes au PLFSS pour 2014
 <!-- p. 49 -->
 <!-- entete-page: MISSION RETRAITE 49 INTERMINISTÉRIELLERÉGIMES SOCIAUX ET DE -->
 
-##### Annexe n°762 : Résultats de la performance de la mission (2011-2013)
-
 <!-- tableau id=p049-t191 pages=49 -->
-Annexe n°762 : Résultats de la performance de la mission (2011-2013)
+- **Titre** : Annexe n°762 : Résultats de la performance de la mission (2011-2013)
 
 | Objectifs par programme | prév. PAP 2011 | RAP 2011 | RAP 2012 | cible 2013 dans PAP 2011 | prév. PAP 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -952,8 +936,8 @@ Annexe n°762 : Résultats de la performance de la mission (2011-2013)
 | ratio de rémunération de la gestion/prestations (c€/€) | 0,23 | 0,22 | 0,21 | 0,23 | 0,23 |
 | coût unitaire d'une primo-liquidation (€) | 320 | 318 | 324 | 326 | 330 |
 | taux de recouvrement des indus | 95 | 93 | 90,5 | 95 | 95 |
-<!-- /tableau -->
 
-Sources : LR 2011, LR 2012, DGITM, DAM, DB
+- **Source** : LR 2011, LR 2012, DGITM, DAM, DB
+<!-- /tableau -->
 
 [^62]: 62 Pour l’ENIM, le ratio rémunération de la gestion/ prestations comporte le coût de la taxation et du recouvrement, qui n’est pas pris en charge par d’autres caisses de la mission.

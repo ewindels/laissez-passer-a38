@@ -213,10 +213,8 @@ Le programme « Liens entre la nation et son armée » concourt au maintien et �
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -227,10 +225,8 @@ Le programme « Liens entre la nation et son armée » concourt au maintien et �
 | Totaux |  | 169 031 035 | 92 640 587 | 1 444 120 | 2 257 730 | 9 912 200 | 275 285 672 | 1 012 000 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t434 pages=15 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -246,10 +242,8 @@ Le programme « Liens entre la nation et son armée » concourt au maintien et �
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -260,10 +254,8 @@ Le programme « Liens entre la nation et son armée » concourt au maintien et �
 | Totaux |  | 191 100 602 | 98 885 870 | 2 029 000 | 2 581 960 | 294 597 432 | 306 000 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t431 pages=16 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -277,10 +269,8 @@ Le programme « Liens entre la nation et son armée » concourt au maintien et �
 <!-- p. 17 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 167 Liens entre la nation et son armée 17 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -309,10 +299,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p018-t236 pages=18 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -409,10 +397,8 @@ Le respect de cet objectif est mesuré au moyen de deux indicateurs.
 
 Cet indicateur permet de mesurer la satisfaction de l’usager et donc d’apprécier le niveau de la prestation fournie par la DSN et par les armées. Mesuré depuis la création de la JAPD, le taux de satisfaction est relativement stable. Il devrait croître légèrement en raison des améliorations apportées (introduction du secourisme, généralisation des visites sur les sites militaires, nouveaux supports pédagogiques …). Précisions méthodologiques : Ce taux peut être calculé pour chaque site, pour une période donnée. Le questionnaire porte sur les différents éléments de la JAPD (qualité des repas, date ou lieu de convocation, contact avec les militaires ou civils de la défense, etc.) et comporte un indice de satisfaction globale. Un nouveau questionnaire est entré en vigueur le 1er janvier 2006 en métropole et le 1er février 2006 outre-mer. Il permettra d'affiner les résultats grâce à des choix de réponses plus larges. Source des données : Extraction issue de la numérisation des questionnaires de satisfaction remplis par les jeunes Françaises et Français au terme de la JAPD. Données agrégées dans la base de données de la DSN. Explications sur la construction de l’indicateur : Le numérateur ne prend en compte que les réponses « satisfait » ou « très satisfait ». A compter de 2006, le questionnaire de satisfaction sera rénové. De plus, le dénominateur prendra désormais en compte l’ensemble des jeunes présents, qu’ils aient rempli ou non le questionnaire de satisfaction.
 
-## INDICATEUR 1.2 : Coût moyen par participant
-
 <!-- tableau id=p022-t571 pages=22 -->
-INDICATEUR 1.2 : Coût moyen par participant
+- **Titre** : INDICATEUR 1.2 : Coût moyen par participant
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -432,10 +418,8 @@ Explications sur la construction de l’indicateur : Le numérateur peut être a
 
 L’accès aux archives de la défense constitue le premier objectif du service historique. Le respect de cet objectif est évalué au moyen d’un indicateur qui permet de mesurer l’évolution du degré de satisfaction des usagers des bibliothèques et des fonds d’archives de la défense à partir d’un questionnaire spécifique élaboré en application de la charte d’accueil Marianne.
 
-## INDICATEUR 2.1 : Indice de satisfaction des usagers
-
 <!-- tableau id=p023-t308 pages=23 -->
-INDICATEUR 2.1 : Indice de satisfaction des usagers
+- **Titre** : INDICATEUR 2.1 : Indice de satisfaction des usagers
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -446,10 +430,8 @@ Précisions méthodologiques : Cet indicateur est destiné à devenir un outil d
 
 La sensibilisation du public à la culture de la défense est un axe moteur du renforcement des liens entre la nation et son armée. Dans ce cadre, l'objectif fixé aux musées est d'accroître leur autofinancement, notamment par une politique de développement de leur fréquentation.
 
-## INDICATEUR 3.1 : Ressources propres des 3 musées rapportées à leur coût de fonctionnement
-
 <!-- tableau id=p023-t626 pages=23 -->
-INDICATEUR 3.1 : Ressources propres des 3 musées rapportées à leur coût de fonctionnement
+- **Titre** : INDICATEUR 3.1 : Ressources propres des 3 musées rapportées à leur coût de fonctionnement
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -465,10 +447,8 @@ Précisions méthodologiques : La DMPA assure la synthèse des comptes de résul
 
 L'objectif recherché est d’optimiser la vente des différents vecteurs et produits de communication, qu'il s'agisse des revues institutionnelles des différentes armées et directions du ministère, des supports de communication multimédias ou des produits spécifiques réalisés notamment par l'ECPAD, afin d’augmenter les recettes.
 
-## INDICATEUR 4.1 : Recettes propres des revues de la défense et des produits de communication rapportées à leur coût de fabrication
-
 <!-- tableau id=p024-t437 pages=24 -->
-INDICATEUR 4.1 : Recettes propres des revues de la défense et des produits de communication rapportées à leur coût de fabrication
+- **Titre** : INDICATEUR 4.1 : Recettes propres des revues de la défense et des produits de communication rapportées à leur coût de fabrication
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -482,10 +462,8 @@ Précisions méthodologiques : il s'agit de poursuivre la démarche de réductio
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p025-t221 pages=25 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -496,10 +474,8 @@ Précisions méthodologiques : il s'agit de poursuivre la démarche de réductio
 | Totaux |  | 169 031 035 | 106 254 63 | 7 275 285 672 | 169 031 035 | 101 508 657 | 270 539 692 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p025-t412 pages=25 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -530,7 +506,7 @@ DÉPENSES DE PERSONNEL
 ## 1- Schéma d'emplois
 
 <!-- tableau id=p026-t176 pages=26 -->
-Exprimé en E.T.P.T
+- **Titre** : Exprimé en E.T.P.T
 
 | Catégories | Exécution 2005 (1) | Plafond d'emplois 2007 | Prévision 2006 (2) | Prévision 2007 | Variation 2007-2006 | Crédits demandés pour 2007 (yc. Charges sociales) (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -704,7 +680,7 @@ Les cotisations employeur relatives aux pensions des personnels militaires s'él
 ## 1 - Mesures générales
 
 <!-- tableau id=p030-t178 pages=30 -->
-Les montants indiqués sont chiffrés toutes charges incluses, hors CAS pensions.
+- **Titre** : Les montants indiqués sont chiffrés toutes charges incluses, hors CAS pensions.
 
 | Mesures générales | Montant |
 | --- | --- |
@@ -719,7 +695,7 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point foncti
 ## 2 - Mesures catégorielles
 
 <!-- tableau id=p030-t380 pages=30 -->
-Les montants indiqués sont chiffrés toutes charges incluses, hors CAS pensions. 2.1 - Mesures statutaires
+- **Titre** : Les montants indiqués sont chiffrés toutes charges incluses, hors CAS pensions. 2.1 - Mesures statutaires
 
 | Mesures catégorielles liées aux évolutions statutaires : Personnel civil | Montant |
 | --- | --- |
@@ -749,10 +725,8 @@ Cette enveloppe tient compte des mesures d’amélioration des carrières prévu
 <!-- p. 31 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 31 -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p031-t137 pages=31 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -764,7 +738,7 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 <!-- /tableau -->
 
 <!-- tableau id=p031-t298 pages=31 -->
-Le tableau ci-dessus indique la répartition théorique par action et sous-action du plafond d'emploi. Le tableau ci-dessous présente la prévision de réalisation des effectifs en 2007.
+- **Titre** : Le tableau ci-dessus indique la répartition théorique par action et sous-action du plafond d'emploi. Le tableau ci-dessous présente la prévision de réalisation des effectifs en 2007.
 
 | Répartition des ETPT par destination | Prévision 2007 en ETPT (1) |
 | --- | --- |
@@ -792,10 +766,8 @@ L'action sociale du ministère, répartie entre les titres 2 et 3 en fonction de
 
 ## COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-## DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM – ÉCHÉANCIER EN M€
-
 <!-- tableau id=p032-t174 pages=32 -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM – ÉCHÉANCIER EN M€
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM – ÉCHÉANCIER EN M€
 
 | AE Titre 2 | Titre 3 | Titre 5 | Titre 6 | Titre 7 | Total | CP › Titre 2 | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Titre 7 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -806,10 +778,8 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM – ÉCHÉANCIER EN M€
 | Total | 3,73 | 1,44 | 0,21 | 9,91 | 15,30 |  | 7,12 | 1,89 | 0,46 | 9,91 | 19,38 |
 <!-- /tableau -->
 
-## Engagements :
-
 <!-- tableau id=p032-t295 pages=32 -->
-Engagements :
+- **Titre** : Engagements :
 
 | Engagements antérieurs à 2007 Titre 2 2006 | Titre 3 › Avant 2006* | Titre 3 › 2006 | Titre 5 › Avant 2006* | Titre 5 › 2006 | Titre 6 › Avant 2006* | Titre 6 › 2006 | Total | Engagements envisagés en 2007 › Titre 2 | Engagements envisagés en 2007 › Titre 3 | Engagements envisagés en 2007 › Titre 5 | Engagements envisagés en 2007 › Titre 6 | Engagements envisagés en 2007 › Titre7 | Engagements envisagés en 2007 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -819,11 +789,11 @@ Engagements :
 | Action 4 |  | 0,96 | 1,06 | 1,05 |  |  | 3,07 |  | 0,97 | 0,06 |  |  | 1,03 |
 | Total | 0,64 | 17,82 | 5,05 | 4,04 | 3,42 | 4,35 | 35,33 |  | 3,73 | 1,44 | 0,21 | 9,91 | 15,30 |
 
-* : Engagements - paiements effectués au 31-12-2005 Paiements :
+- **Note** : * : Engagements - paiements effectués au 31-12-2005 Paiements :
 <!-- /tableau -->
 
 <!-- tableau id=p032-t456 pages=32 -->
-Paiements sur engagements antérieurs à 2007
+- **Titre** : Paiements sur engagements antérieurs à 2007
 
 | Titre 3 2006 |  | 2007 | Après 2007 | Titre 5 › 2006 | Titre 5 › 2007 | Titre 5 › Après 2007 | Titre 6 › 2006 | Titre 6 › 2007 | Titre 6 › Après 2007 | Titre 7 › 2006 | Titre 7 › 2007 | Titre 7 › Après 2007 | Total après 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -857,10 +827,8 @@ Paiements sur engagements antérieurs à 2007
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Journée d’appel de préparation à la défense
-
 <!-- tableau id=p033-t231 pages=33 -->
-ACTION n° 01 : Journée d’appel de préparation à la défense
+- **Titre** : ACTION n° 01 : Journée d’appel de préparation à la défense
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -872,10 +840,8 @@ ACTION n° 01 : Journée d’appel de préparation à la défense
 
 Cette action regroupe les effectifs de la direction du service national, dont les missions sont définies dans le décret n° 99-164 du 8 mars 1999 modifié qui précise qu'elle "…. propose et met en œuvre, en liaison avec les états-majors, directions et services, la politique du service national. En relation avec les autres administrations et les organismes concernés, elle participe, en faveur des jeunes citoyens, à l'insertion et à la lutte contre l'exclusion. …". Les effectifs concernés sont précisés supra. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p033-t500 pages=33 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -963,10 +929,8 @@ Total 115 061
 
 Les crédits de la catégorie de coûts "Etudes" sont destinés à financer une étude INSEE ainsi que les marchés pluriannuels de certification (démarche qualité) des organismes du service national.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p035-t680 pages=35 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -978,10 +942,8 @@ Coût déplacements et transports : Les crédits mis en place sur cette opérati
 <!-- p. 36 -->
 <!-- entete-page: 36 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p036-t141 pages=36 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1012,10 +974,8 @@ Les crédits de la catégorie de coûts "Interventions" correspondent, en 2007, 
 | Total |  | 33 164 502 | 203 400 | 45 000 | 33 412 902 |
 <!-- /tableau -->
 
-## ACTION n° 02 : Politique de mémoire
-
 <!-- tableau id=p036-t590 pages=36 -->
-ACTION n° 02 : Politique de mémoire
+- **Titre** : ACTION n° 02 : Politique de mémoire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1032,10 +992,8 @@ Cette action ne comporte plus d'effectifs ni de crédits de titre 2. En effet, l
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p037-t171 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1102,10 +1060,8 @@ Outre les cérémonies légales et l'hommage traditionnel à Jean Moulin à Pari
 
 - la revue "les chemins de la mémoire".
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p038-t391 pages=38 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1114,10 +1070,8 @@ DÉPENSES D’INVESTISSEMENT
 
 La contribution de la Défense correspond à 1,18 M€ d’autorisations d’engagement et de crédits de paiement qui doivent permettre l'entretien et la rénovation des sépultures de guerre ainsi que la création de nouveaux lieux de mémoire. En effet, le patrimoine de mémoire est le témoin de l'histoire de France, sa restauration ou la création de sites sont parties intégrantes du travail de mémoire et du respect dû aux morts. Ces crédits relèvent du périmètre financier de la LPM.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p038-t559 pages=38 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1137,7 +1091,7 @@ Les crédits de transferts aux collectivités territoriales hors LPM s'élèvent
 ## COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p039-t195 pages=39 -->
-En crédits de paiements
+- **Titre** : En crédits de paiements
 
 | Périmètre | Attributs | Titre 3 | Titre 5 | Titre 6 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1160,10 +1114,8 @@ En crédits de paiements
 | Total |  | 1 651 190 | 1179720 | 2 296 810 | 5 127 720 |
 <!-- /tableau -->
 
-## ACTION n° 03 : Promotion et valorisation du patrimoine culturel
-
 <!-- tableau id=p039-t533 pages=39 -->
-ACTION n° 03 : Promotion et valorisation du patrimoine culturel
+- **Titre** : ACTION n° 03 : Promotion et valorisation du patrimoine culturel
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1180,10 +1132,8 @@ Cette action regroupe les effectifs du Service historique de la défense (SHD), 
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p040-t171 pages=40 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1194,7 +1144,7 @@ DÉPENSES DE FONCTIONNEMENT
 ## DEPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
 <!-- tableau id=p040-t327 pages=40 -->
-Les besoins de crédits de fonctionnement s'élèvent à 13 622 785 € pour la DMPA et 3 934 829 € pour le SHD. 1 Crédits liés à l'homme
+- **Titre** : Les besoins de crédits de fonctionnement s'élèvent à 13 622 785 € pour la DMPA et 3 934 829 € pour le SHD. 1 Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -1212,10 +1162,8 @@ Les besoins de crédits de fonctionnement s'élèvent à 13 622 785 € pour la 
 | Total |  | 609 881 |  |  |  |
 <!-- /tableau -->
 
-## 2 Crédits liés à la structure
-
 <!-- tableau id=p040-t529 pages=40 -->
-2 Crédits liés à la structure
+- **Titre** : 2 Crédits liés à la structure
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -1231,7 +1179,7 @@ Les crédits liés à la structure couvrent les besoins du SHD. L'essentiel (75 
 ## 3 Crédits liés à l'activité
 
 <!-- tableau id=p040-t741 pages=40 -->
-Ces crédits couvrent les besoins de la DMPA à hauteur de 1 213 069 €, et du SHD à hauteur de 1 324 936 €.
+- **Titre** : Ces crédits couvrent les besoins de la DMPA à hauteur de 1 213 069 €, et du SHD à hauteur de 1 324 936 €.
 
 | Catégorie de coûts Sous-catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -1267,10 +1215,8 @@ Ces crédits couvrent les besoins de la DMPA à hauteur de 1 213 069 €, et du 
 | Total |  | 2 538 005 |  |  |  |
 <!-- /tableau -->
 
-## SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p041-t454 pages=41 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1300,10 +1246,8 @@ DÉPENSES D’INTERVENTION
 
 Les crédits d'intervention de cette action sont consacrés aux organismes qui conduisent des actions en faveur de la culture et du patrimoine militaires.
 
-## DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p042-t316 pages=42 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1311,7 +1255,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- /tableau -->
 
 <!-- tableau id=p042-t384 pages=42 -->
-Destination AE = CP
+- **Titre** : Destination AE = CP
 
 |  |  |
 | --- | --- |
@@ -1323,7 +1267,7 @@ Destination AE = CP
 Ces crédits relèvent du périmètre financier de la LPM Ces crédits d'opérations financières sont justifiés avec les autres crédits LPM destinés aux opérateurs de l'Etat dans la partie "coûts synthétiques". COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p042-t580 pages=42 -->
-\1. Subventions aux opérateurs En crédits de paiement
+- **Titre** : 1. Subventions aux opérateurs En crédits de paiement
 
 | Musée de l’armée | catégorie | AE | CP |
 | --- | --- | --- | --- |
@@ -1365,10 +1309,8 @@ Les crédits concernant la subvention d'investissement versée à chacun des tro
 | Total |  | 23 714 014 |  | 160 000 | 9 912 200 | 33 786 214 |
 <!-- /tableau -->
 
-## ACTION n° 04 : Communication
-
 <!-- tableau id=p043-t439 pages=43 -->
-ACTION n° 04 : Communication
+- **Titre** : ACTION n° 04 : Communication
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1382,10 +1324,8 @@ Cette action regroupe les effectifs de la Délégation à l'information et à la
 
 DICoD a pour mission de proposer et de conduire la politique générale d'information et de communication du ministère de la défense. Quant à l'ECPAD, il est en charge de la production audiovisuelle et numérique de la défense et de la conservation des archives audiovisuelles du ministère. Les effectifs concernés sont précisés supra. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t708 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1427,10 +1367,8 @@ Les crédits de fonctionnement concernent les seuls effectifs de la DICOD (212 a
 <!-- p. 45 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la nation et son armée 45 -->
 
-## 3 Crédits liés à l'activité
-
 <!-- tableau id=p045-t139 pages=45 -->
-3 Crédits liés à l'activité
+- **Titre** : 3 Crédits liés à l'activité
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -1447,10 +1385,8 @@ Les crédits de fonctionnement concernent les seuls effectifs de la DICOD (212 a
 | Total |  | 8 468 830 |  |  |  |
 <!-- /tableau -->
 
-## SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p045-t417 pages=45 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 | ECPAD | AE = CP (en euros) |
 | --- | --- |
@@ -1474,10 +1410,8 @@ La subvention d’investissement de l’ECPAD relève du périmètre financier d
 <!-- p. 46 -->
 <!-- entete-page: 46 Liens entre la nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p046-t141 pages=46 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1506,10 +1440,8 @@ Ces crédits d’investissement correspondent à 61 020 € d’autorisations d�
 | Total |  | 28 673 321 | 508 500 |  | 29 181 821 |
 <!-- /tableau -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t547 pages=46 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1521,10 +1453,8 @@ Ces crédits d’investissement correspondent à 61 020 € d’autorisations d�
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p047-t221 pages=47 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1534,10 +1464,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 31 067 142 | 30 524 142 | 44 369 685 | 47 762 125 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p047-t398 pages=47 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -1547,10 +1475,8 @@ CONSOLIDATION DES EMPLOIS
 
 En 2007, l'effectif de l'ECPAD passe à 302 agents en raison du transfert à l'établissement de 300 emplois civils et militaires.
 
-## 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p047-t557 pages=47 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT | ETP (à défaut) | Effectifs employés (à défaut) |
 | --- | --- | --- | --- |
@@ -1611,10 +1537,8 @@ Communication
 <!-- p. 49 -->
 <!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 167 Liens entre la nation et son armée 49 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p049-t184 pages=49 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1711,10 +1635,8 @@ pensions et délivrance des titres d'ancien combattant et de victime de guerre) 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t255 pages=54 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1742,10 +1664,8 @@ pensions et délivrance des titres d'ancien combattant et de victime de guerre) 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant CRÉDITS DU PROGRAMME Programme n° 169 55 -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p055-t131 pages=55 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1775,10 +1695,8 @@ pensions et délivrance des titres d'ancien combattant et de victime de guerre) 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t255 pages=56 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1806,10 +1724,8 @@ pensions et délivrance des titres d'ancien combattant et de victime de guerre) 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant CRÉDITS DU PROGRAMME Programme n° 169 57 -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p057-t131 pages=57 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1837,10 +1753,8 @@ pensions et délivrance des titres d'ancien combattant et de victime de guerre) 
 <!-- p. 58 -->
 <!-- entete-page: 58 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p058-t237 pages=58 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1865,10 +1779,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
-## DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p059-t254 pages=59 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p059-t254 pages=59 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -1887,10 +1800,8 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p060-t236 pages=60 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2043,10 +1954,8 @@ L’action porte sur l’instruction des dossiers de pensions militaires d’inv
 
 - un indicateur de délai.
 
-## INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent
-
 <!-- tableau id=p067-t376 pages=67 -->
-INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent
+- **Titre** : INDICATEUR 1.1 : Nombre moyen de dossiers de pensions traités par agent
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2059,10 +1968,8 @@ Précisions méthodologiques : l'indicateur est mesuré trimestriellement et con
 
 - le dénominateur donne l'effectif en équivalents temps plein présents des agents de catégories B et C directement affectés à l'instruction des dossiers de pension.
 
-## INDICATEUR 1.2 : Nombre moyen de dossiers de retraite du combattant traités par agent
-
 <!-- tableau id=p067-t618 pages=67 -->
-INDICATEUR 1.2 : Nombre moyen de dossiers de retraite du combattant traités par agent
+- **Titre** : INDICATEUR 1.2 : Nombre moyen de dossiers de retraite du combattant traités par agent
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2078,10 +1985,8 @@ Précisions méthodologiques : L'indicateur est mesuré trimestriellement et con
 <!-- p. 68 -->
 <!-- entete-page: 68 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 1.3 : Délai moyen de traitement d’un dossier de pension
-
 <!-- tableau id=p068-t174 pages=68 -->
-INDICATEUR 1.3 : Délai moyen de traitement d’un dossier de pension
+- **Titre** : INDICATEUR 1.3 : Délai moyen de traitement d’un dossier de pension
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2100,10 +2005,8 @@ L’action porte sur le règlement des soins médicaux gratuits et les prestatio
 
 - un indicateur de délai de traitement. Les deux premiers indicateurs permettent de comparer le résultat à une norme qui représente la charge annuelle de travail qu'un agent doit pouvoir assurer sans que la qualité du service ne s'en ressente. Cette norme établie à partir des conclusions d’un rapport sur l’évolution de l’activité et de l’organisation des directions interdépartementales des anciens combattants permet également de définir l’effectif nécessaire ; elle a été établie en prenant en compte la réduction de la durée annuelle du travail. Le résultat atteint une année ne remet pas en cause cette cible.
 
-## INDICATEUR 2.1 : Nombre moyen de dossier de soins médicaux gratuits traités par agent
-
 <!-- tableau id=p068-t714 pages=68 -->
-INDICATEUR 2.1 : Nombre moyen de dossier de soins médicaux gratuits traités par agent
+- **Titre** : INDICATEUR 2.1 : Nombre moyen de dossier de soins médicaux gratuits traités par agent
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2121,10 +2024,8 @@ Sources des données : DSPRS, services déconcentrés chargés des anciens comba
 
 - Le dénominateur donne l'effectif en équivalents temps plein présents des agents de catégories B et C directement affectés au règlement des dossiers de soins médicaux gratuits.
 
-## INDICATEUR 2.2 : Nombre moyen de dossiers d’appareillage traités par agent
-
 <!-- tableau id=p069-t251 pages=69 -->
-INDICATEUR 2.2 : Nombre moyen de dossiers d’appareillage traités par agent
+- **Titre** : INDICATEUR 2.2 : Nombre moyen de dossiers d’appareillage traités par agent
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2137,10 +2038,8 @@ Précisions méthodologiques : L'indicateur est mesuré trimestriellement et con
 
 - Le dénominateur donne l'effectif en équivalents temps plein présents des agents de catégories B et C administratifs directement affectés à l'instruction des dossiers d'appareillage. Les effectifs de catégorie B et C ne comptabilisent pas, depuis 2005, les experts-vérificateurs qui interviennent techniquement sur les appareillages.
 
-## INDICATEUR 2.3 : Délai moyen de traitement d’un dossier d’appareillage
-
 <!-- tableau id=p069-t504 pages=69 -->
-INDICATEUR 2.3 : Délai moyen de traitement d’un dossier d’appareillage
+- **Titre** : INDICATEUR 2.3 : Délai moyen de traitement d’un dossier d’appareillage
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2158,10 +2057,8 @@ L’objectif de performance fixé à l’ONAC est de concilier maîtrise des co�
 <!-- p. 70 -->
 <!-- entete-page: 70 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 3.1 : Coût moyen (RCS et fonctionnement) par acte de solidarité
-
 <!-- tableau id=p070-t192 pages=70 -->
-INDICATEUR 3.1 : Coût moyen (RCS et fonctionnement) par acte de solidarité
+- **Titre** : INDICATEUR 3.1 : Coût moyen (RCS et fonctionnement) par acte de solidarité
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2170,10 +2067,8 @@ INDICATEUR 3.1 : Coût moyen (RCS et fonctionnement) par acte de solidarité
 
 Précisions méthodologiques : les actes de solidarité revêtent une grande diversité mais l’instruction des demandes de secours représente 90 % de l’activité « solidarité » de l’ONAC. Pour garantir la fiabilité et la pertinence de l’indicateur, celui-ci portera uniquement sur l'instruction des demandes de secours. Sources des données : services départementaux de l’ONAC. Explications sur la construction de l’indicateur : Au numérateur : 90 % des rémunérations et charges de fonctionnement de l'activité «solidarité» des services départementaux de l'ONAC. Les rémunérations sont celles des effectifs en équivalent temps plein présents chargés directement et indirectement de l'activité. A compter de 2006, les charges de rémunération comprennent la cotisation au CAS Pensions. Au dénominateur : nombre de dossiers de secours (aide financière, prêt, attribution de colis) instruits dans l'année par les services départementaux. Un dossier instruit est un dossier qui a fait l'objet d'une attribution financière ou en nature ou d'un rejet dans l'année. 37 730 demandes ont été déposées en 2005 pour 35 153 aides accordées.
 
-## INDICATEUR 3.2 : Nombre moyen de dossiers de cartes et titres traités par agent
-
 <!-- tableau id=p070-t442 pages=70 -->
-INDICATEUR 3.2 : Nombre moyen de dossiers de cartes et titres traités par agent
+- **Titre** : INDICATEUR 3.2 : Nombre moyen de dossiers de cartes et titres traités par agent
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2191,10 +2086,8 @@ L’objectif de performance fixé à l'Institution nationale des Invalides (INI)
 <!-- p. 71 -->
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 71 -->
 
-## INDICATEUR 4.1 : Coût de la journée d’un pensionnaire de l’INI
-
 <!-- tableau id=p071-t143 pages=71 -->
-INDICATEUR 4.1 : Coût de la journée d’un pensionnaire de l’INI
+- **Titre** : INDICATEUR 4.1 : Coût de la journée d’un pensionnaire de l’INI
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2212,10 +2105,8 @@ Précisions méthodologiques :Cet indicateur ne concerne que l'activité hôteli
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p072-t221 pages=72 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2243,10 +2134,8 @@ Précisions méthodologiques :Cet indicateur ne concerne que l'activité hôteli
 <!-- p. 73 -->
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 73 -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p073-t143 pages=73 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2267,10 +2156,8 @@ DÉPENSES DE PERSONNEL
 
 ## ÉLÉMENTS SUR LES EFFETS DE STRUCTURE
 
-## 1- Schéma d'emplois
-
 <!-- tableau id=p073-t422 pages=73 -->
-1- Schéma d'emplois
+- **Titre** : 1- Schéma d'emplois
 
 | Catégories | Exécution 2005 (1) | Plafond d'emplois 2007 | (2) Prévision 2006 | Prévision 2007 | Variation 2007-2006 | Crédits demandés pour 2007 (yc. Charges sociales) (3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2329,7 +2216,7 @@ Les sorties définitives correspondent aux départs en retraite, aux démissions
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 75 -->
 
 <!-- tableau id=p075-t139 pages=75 -->
-4.2 - Flux d'entrées / Prévision 2006
+- **Titre** : 4.2 - Flux d'entrées / Prévision 2006
 
 | Personnes physiques | Recrutements | Autres entrées | Total |
 | --- | --- | --- | --- |
@@ -2373,7 +2260,7 @@ Les cotisations employeur relatives aux pensions et aux allocations temporaires 
 ## 1 - Mesures générales
 
 <!-- tableau id=p076-t354 pages=76 -->
-Les montants indiqués sont chiffrés toutes charges incluses, hors CAS pensions.
+- **Titre** : Les montants indiqués sont chiffrés toutes charges incluses, hors CAS pensions.
 
 | Mesures générales | Montant |
 | --- | --- |
@@ -2389,7 +2276,7 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point foncti
 ## 2 - Mesures catégorielles
 
 <!-- tableau id=p076-t595 pages=76 -->
-Les montants indiqués sont chiffrés toutes charges incluses, hors CAS pensions. 2.1 - Mesures statutaires
+- **Titre** : Les montants indiqués sont chiffrés toutes charges incluses, hors CAS pensions. 2.1 - Mesures statutaires
 
 | Mesures catégorielles liées aux évolutions statutaires (Personnel civil) | Montant |
 | --- | --- |
@@ -2411,10 +2298,8 @@ Cette enveloppe tient compte des mesures d’amélioration des carrières prévu
 
 Les mesures indemnitaires 2007 du personnel civil participent à l'amélioration de l'attractivité du ministère de la défense par la poursuite des revalorisations de masse salariale ou des enveloppes consacrées aux indemnités. Par ailleurs, la revalorisation de l'indemnité d'administration et de technicité en services déconcentrés et en administration centrale prend en compte l'évolution statutaire en cours de discussion au niveau interministériel des corps des ouvriers professionnels et des maîtres ouvriers.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p077-t225 pages=77 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2440,7 +2325,7 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 <!-- /tableau -->
 
 <!-- tableau id=p077-t607 pages=77 -->
-Le tableau ci-dessus indique la répartition théorique par action et sous-action du plafond d'emploi. Le tableau ci-dessous présente la prévision de réalisation des effectifs en 2007.
+- **Titre** : Le tableau ci-dessus indique la répartition théorique par action et sous-action du plafond d'emploi. Le tableau ci-dessous présente la prévision de réalisation des effectifs en 2007.
 
 | Répartition des ETPT par destination | Prévision | 2007 en ETPT (1) |
 | --- | --- | --- |
@@ -2466,10 +2351,9 @@ Les montants des prestations sociales s'élèvent à  871 061 € (hors cotisati
 
 L'action sociale du ministère, répartie entre les titres 2 et 3 en fonction de la nature de la prestation, est portée par le programme 212 action 6. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
-## DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM – ÉCHÉANCIER
-
-<!-- tableau id=p078-t426 pages=78 unite="(En millions d’euros)" -->
-DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM – ÉCHÉANCIER
+<!-- tableau id=p078-t426 pages=78 -->
+- **Titre** : DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM – ÉCHÉANCIER
+- **Unité** : (En millions d’euros)
 
 | AE Titre 2 | Titre 3 | Titre 5 | Titre 6 | Total | CP › Titre 2 | CP › Titre 3 | CP › Titre 5 | CP › Titre 6 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2481,10 +2365,9 @@ DÉPENSES RELEVANT DU PÉRIMÈTRE FINANCIER DE LA LPM – ÉCHÉANCIER
 | Total | 2,64 |  |  | 2,64 |  | 2,03 |  |  | 2,03 |
 <!-- /tableau -->
 
-## Engagements
-
-<!-- tableau id=p078-t552 pages=78 unite="(En millions d’euros)" -->
-Engagements
+<!-- tableau id=p078-t552 pages=78 -->
+- **Titre** : Engagements
+- **Unité** : (En millions d’euros)
 
 | Engagements antérieurs à 2007 Titre 2 2006 | Titre 3 › Avant 2006* | Titre 3 › 2006 | Titre 5 › Avant 2006* | Titre 5 › 2006 | Titre 6 › Avant 2006* | Titre 6 › 2006 | Total | Engagements envisagés en 2007 › Titre 2 | Engagements envisagés en 2007 › Titre 3 | Engagements envisagés en 2007 › Titre 5 | Engagements envisagés en 2007 › Titre 6 | Engagements envisagés en 2007 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2495,16 +2378,14 @@ Engagements
 | Action 5 |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total |  | 3,12 |  |  |  |  | 3,12 |  | 2,64 |  |  | 2,64 |
 
-* : Engagements - paiements effectués au 31-12-2005
+- **Note** : * : Engagements - paiements effectués au 31-12-2005
 <!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 79 -->
 
-## Paiements
-
 <!-- tableau id=p079-t138 pages=79 -->
-Paiements
+- **Titre** : Paiements
 
 | Paiements sur engagements antérieurs à 2007 | Paiements sur engagements antérieurs à 2007 › 2006 | Paiements sur engagements antérieurs à 2007 › Titre 3 › 2007 | Paiements sur engagements antérieurs à 2007 › Après 2007 | 2006 | Titre 5 › 2007 | Après 2007 | 2006 | Titre 6 › 2007 | (En millions d’euros) › Après 2007 | (En millions d’euros) › Total après › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2539,10 +2420,8 @@ Paiements
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Administration de la dette viagère
-
 <!-- tableau id=p080-t227 pages=80 -->
-ACTION n° 01 : Administration de  la dette viagère
+- **Titre** : ACTION n° 01 : Administration de  la dette viagère
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2552,20 +2431,16 @@ ACTION n° 01 : Administration de  la dette viagère
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t366 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Transferts aux ménages | 2 720 000 000 | 2 720 000 000 |
 <!-- /tableau -->
 
-## Sous-action 10 - Pensions militaires d'invalidité de victimes de guerre et allocations rattachées
-
 <!-- tableau id=p080-t448 pages=80 -->
-Sous-action 10 - Pensions militaires d'invalidité de victimes de guerre et allocations rattachées
+- **Titre** : Sous-action 10 - Pensions militaires d'invalidité de victimes de guerre et allocations rattachées
 
 | Catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -2577,7 +2452,7 @@ Total 1 965 000 000
 Les prévisions 2007 prennent en compte deux évolutions : celle des effectifs, avec une déflation qui situe le nombre prévisionnel de pensionnés à 362 000 en 2007, et celle de la valeur du point PMI, qui évolue en fonction des variations de l'indice d'ensemble des traitements bruts de la fonction publique de l'État constatées par l'INSEE.
 
 <!-- tableau id=p080-t590 pages=80 -->
-Evolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de la guerre : (consommation et nombre de pensionnés prévisionnels pour 2006 et 2007)
+- **Titre** : Evolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de la guerre : (consommation et nombre de pensionnés prévisionnels pour 2006 et 2007)
 
 | Année | LFI (PLF en 2007) | Evolution crédits ouverts LFI par rapport à n-1 (en %) | Crédits consommés | Evolution crédits consommés par rapport à n-1 (en %) | Nombre de pensionnés | Evolution effectifs (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2595,10 +2470,8 @@ Evolution des effectifs et des crédits consacrés aux pensions militaires d'inv
 <!-- p. 81 -->
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 81 -->
 
-## Sous-action 11 - Retraite du combattant
-
 <!-- tableau id=p081-t139 pages=81 -->
-Sous-action 11 - Retraite du combattant
+- **Titre** : Sous-action 11 - Retraite du combattant
 
 | Catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -2610,7 +2483,7 @@ Total 755 000 000
 La retraite du combattant est une récompense pour services rendus à la Nation. Elle est non réversible et accordée en général à partir de l'âge de 65 ans. Son montant annuel correspond à 35 points d'indice de pension militaire d'invalidité. Au 1er juillet 2006, il s’élève à 461,65 €. L'effectif prévisionnel des bénéficiaires est de 1 482 827 au 31 décembre 2006.
 
 <!-- tableau id=p081-t288 pages=81 -->
-Evolution des effectifs et des crédits consacrés à la retraite du combattant : (consommation et nombre de bénéficiaires prévisionnels pour 2006 et 2007)
+- **Titre** : Evolution des effectifs et des crédits consacrés à la retraite du combattant : (consommation et nombre de bénéficiaires prévisionnels pour 2006 et 2007)
 
 | Année | LFI (PLF en 2007) | Evolution en % | Crédits consommés | Evolution en % | Effectif au 31 décembre | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2637,7 +2510,7 @@ SEF (subventions et interventions, Études, frais de contentieux et de Réparati
 HLPM
 
 <!-- tableau id=p081-t739 pages=81 -->
-Somme HLPM 2 720 000 000 2 720 000 000 ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidité
+- **Titre** : Somme HLPM 2 720 000 000 2 720 000 000 ACTION n° 02 : Gestion  des droits liés aux pensions militaires d’invalidité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2650,10 +2523,8 @@ Somme HLPM 2 720 000 000 2 720 000 000 ACTION n° 02 : Gestion  des droits liés
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p082-t180 pages=82 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2702,7 +2573,7 @@ Les réductions accordées par la SNCF représentent 50 % ou 75 % des tarifs de 
 <!-- /tableau -->
 
 <!-- tableau id=p083-t272 pages=83 -->
-La reconduction des crédits permet de prendre en compte l'augmentation des coûts de transport. Sous-action 23 - Remboursement des prestations de sécurité sociale aux invalides
+- **Titre** : La reconduction des crédits permet de prendre en compte l'augmentation des coûts de transport. Sous-action 23 - Remboursement des prestations de sécurité sociale aux invalides
 
 | Catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -2725,7 +2596,7 @@ Les crédits diminuent de 6,868 M€ pour tenir compte de la diminution de l'eff
 ## COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p083-t566 pages=83 -->
-En crédits de paiement
+- **Titre** : En crédits de paiement
 
 | Périmètre | Attribut | Titre 6 | Total |
 | --- | --- | --- | --- |
@@ -2733,10 +2604,8 @@ En crédits de paiement
 | Somme HLPM |  | 257 503 309 | 257 503 309 |
 <!-- /tableau -->
 
-## ACTION n° 03 : Solidarité
-
 <!-- tableau id=p083-t670 pages=83 -->
-ACTION n° 03 : Solidarité
+- **Titre** : ACTION n° 03 : Solidarité
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2749,10 +2618,8 @@ ACTION n° 03 : Solidarité
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t171 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2761,10 +2628,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ## SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
-## Sous-action 35 - Office national des anciens combattants (ONAC) : subventions
-
 <!-- tableau id=p084-t285 pages=84 -->
-Sous-action 35 - Office national des anciens combattants (ONAC) : subventions
+- **Titre** : Sous-action 35 - Office national des anciens combattants (ONAC) : subventions
 
 | Catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -2785,10 +2650,8 @@ La subvention pour charges de service public attribuée pour le fonctionnement d
 
 La subvention pour charges de service public attribuée pour le fonctionnement de l'Institution Nationale des Invalides (INI), opérateur de l'État (cf. partie "opérateurs de l'État") augmente de 0,45 M€ par rapport à 2006 pour permettre le financement du relèvement du taux d'appel des cotisations au profit du CAS Pensions. La subvention d’investissement, qui correspond à la prise en charge des travaux de sécurité de l'Institution Nationale des Invalides (INI), relève du périmètre financier de la LPM.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t645 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2796,10 +2659,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 260 000 | 260 000 |
 <!-- /tableau -->
 
-## Sous-action 30 - Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine
-
 <!-- tableau id=p084-t740 pages=84 -->
-Sous-action 30 - Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine
+- **Titre** : Sous-action 30 - Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine
 
 | Catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire (moyenne mensuelle) |
 | --- | --- | --- | --- | --- |
@@ -2830,7 +2691,7 @@ Total 217 400 000
 Tous les titulaires de la carte du combattant ou du titre de reconnaissance de la Nation ont la possibilité d'adhérer à un dispositif particulier de rente viagère mutualiste. Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d'un plafond fixé par la loi de finances, au bénéfice d'une majoration spécifique variable selon l'âge et le délai de souscription (entre 12,5 % et 60 %) après la date de délivrance de la carte ou du titre. Le plafond donnant lieu à majoration de la retraite mutualiste du combattant est fixé à 122,5 points d'indice des pensions militaires d'invalidité, soit 1 608 € en 2006. Les mutuelles et les sociétés mutualistes versent les majorations aux souscripteurs et sont remboursées l'année suivante par l'État. La prévision 2007 repose en conséquence sur les montants prévisionnels qui seront servis en 2006 par les organismes débiteurs. Sur la base des dépenses 2005, la dotation prend en compte une hausse de 2,5 % de l'effectif des crédirentiers et la revalorisation du plafond au 1er janvier 2006, porté de 1 579 € à 1 608 € par l'effet de l'indexation sur la valeur du point PMI.
 
 <!-- tableau id=p085-t634 pages=85 -->
-Évolution des effectifs de crédirentiers et des dotations budgétaires :
+- **Titre** : Évolution des effectifs de crédirentiers et des dotations budgétaires :
 
 | Année | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- |
@@ -2838,10 +2699,8 @@ Tous les titulaires de la carte du combattant ou du titre de reconnaissance de l
 | Crédits LFI | 199 000 000 | 205 200 000 | 214 000 000 |
 <!-- /tableau -->
 
-## Sous-action 32 - Subventions aux associations et œuvres diverses
-
 <!-- tableau id=p085-t713 pages=85 -->
-Sous-action 32 - Subventions aux associations et œuvres diverses
+- **Titre** : Sous-action 32 - Subventions aux associations et œuvres diverses
 
 | Catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -2913,7 +2772,7 @@ La subvention attribuée à l’Office national des anciens combattants et victi
 L'ONAC intervient également en faveur des pupilles de la Nation (2 105 aides) et apporte son assistance aux ressortissants d'outre-mer ou vivant à l'étranger (7 818 bénéficiaires). COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p087-t439 pages=87 -->
-En crédits de paiement
+- **Titre** : En crédits de paiement
 
 | Périmètre | Attribut | Titre 3 | Titre 6 | Total |
 | --- | --- | --- | --- | --- |
@@ -2924,10 +2783,8 @@ En crédits de paiement
 | Total |  | 45 715 338 | 240 160 224 | 285 875 562 |
 <!-- /tableau -->
 
-## ACTION n° 04 : Entretien des lieux de mémoire
-
 <!-- tableau id=p087-t580 pages=87 -->
-ACTION n° 04 : Entretien des lieux de mémoire
+- **Titre** : ACTION n° 04 : Entretien des lieux de mémoire
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2944,10 +2801,8 @@ Cette action représente 15 % des effectifs globaux du programme dont 57 à l'é
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p088-t171 pages=88 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2995,10 +2850,8 @@ Les loyers de l'action 4 concernent des locaux servant de bases techniques pour 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 89 -->
 
-## 3. Crédits liés à l'activité
-
 <!-- tableau id=p089-t139 pages=89 -->
-\3. Crédits liés à l'activité
+- **Titre** : 3. Crédits liés à l'activité
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -3013,7 +2866,7 @@ Les loyers de l'action 4 concernent des locaux servant de bases techniques pour 
 Les lieux de mémoire comprennent les sépultures de guerre (nécropoles nationales et carrés militaires dans les cimetières communaux) ainsi que les Hauts-lieux de mémoire (Centre Européen du Résistant déporté au Struthof, Mont Valérien, mémorial du débarquement en Provence du Mont-Faron, mémorial de la déportation de l'IIe de la Cité, mémorial de l'internement en France au Camp des Milles, mémorial des guerres en Indochine à Fréjus). 900 000 tombes sont entretenues chaque année, dont 230 000 tombes situées à l'étranger et entretenues par des personnels de recrutement local sous le contrôle des ambassades et des consulats pour un coût annuel de 320 000 €. L'entretien des sépultures de guerre et Hauts-lieux recouvre les dépenses strictes d'entretien : l'achat de produits phytosanitaires, de matières premières et engrais, d'outillages, les frais de recherche, d'exhumation, d'inhumation et de transfert de corps. Cette rubrique comprend également des dépenses externalisées ainsi que le versement aux communes et à l'association "le Souvenir Français" de près de 90 000 indemnités pour l'entretien des sépultures des soldats Morts pour la France inhumés dans les carrés communaux. Cette dernière dépense est d'environ 110 000 € par an. Les frais de carburant sont liés à l'utilisation des 43 véhicules dédiés à l'entretien des sépultures de guerre et aux déplacements des équipes. 19 d'entre eux, dotés d'équipements spécifiques, ne sont pas concernés par l'externalisation des véhicules de la gamme commerciale mise en œuvre par le ministère. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p089-t508 pages=89 -->
-En crédits de paiement
+- **Titre** : En crédits de paiement
 
 | Périmètre | Attribut | Titre 3 | Total |
 | --- | --- | --- | --- |
@@ -3023,10 +2876,8 @@ En crédits de paiement
 | Somme HLPM |  | 1 800 362 | 1 800 362 |
 <!-- /tableau -->
 
-## ACTION n° 05 : Soutien
-
 <!-- tableau id=p089-t638 pages=89 -->
-ACTION n° 05 : Soutien
+- **Titre** : ACTION n° 05 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3043,20 +2894,16 @@ Les effectifs concourant à la mise en œuvre de cette action sont détaillés d
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p090-t171 pages=90 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 4 704 638 | 4 627 638 |
 <!-- /tableau -->
 
-## 1. Crédits liés à l'homme
-
 <!-- tableau id=p090-t249 pages=90 -->
-\1. Crédits liés à l'homme
+- **Titre** : 1. Crédits liés à l'homme
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
@@ -3086,10 +2933,8 @@ Les services déconcentrés de la DSPRS, au nombre de 22, sont répartis sur tou
 <!-- p. 91 -->
 <!-- entete-page: PLF 2007 Mémoire, reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 91 -->
 
-## 3. Crédits liés à l'activité (catégorie 31)
-
 <!-- tableau id=p091-t139 pages=91 -->
-\3. Crédits liés à l'activité (catégorie 31)
+- **Titre** : 3. Crédits liés à l'activité (catégorie 31)
 
 | Catégorie de coûts | Sous-catégorie de coûts | Prévisions de crédits 2007 | Volume |  | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3103,7 +2948,7 @@ Les services déconcentrés de la DSPRS, au nombre de 22, sont répartis sur tou
 Les activités des services déconcentrés de la DSPRS en faveur des ressortissants du code des PMIVG nécessitent de nombreux envois postaux : dossiers de pensions, d'appareillage, de soins médicaux gratuits, notifications des décisions concernant les demandes de pensions militaires d'invalidité notamment. Les frais de correspondance représentent un poste de dépense important (près de 50 % des crédits liés aux activités). Ils s'élèvent à 500 000€ par an. Les frais d'impression et de reproduction, de l'ordre de 80 000€ par an, représentent également une part importante des dépenses de communication, documentation et relations publiques. Les véhicules des services déconcentrés de la DSPRS, au nombre de 82, se composent, outre de deux véhicules administratifs par direction, de véhicules d'appareillage nécessaires aux visites à domicile et dans les centres d'appareillage. Cette organisation permet de servir les patients au plus près. 72 véhicules de ce parc sont inclus dans le marché d'externalisation des véhicules de la gamme commerciale en cours de passation au niveau du ministère. Le coût annuel pour l'action 5 est évalué à 52 000 € pris en charge sur le programme 212 qui bénéficie à cet effet, dès 2007, d'une mesure de transfert. COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p091-t469 pages=91 -->
-En crédits de paiement
+- **Titre** : En crédits de paiement
 
 | Périmètre | Attribut | Titre 3 | Total |
 | --- | --- | --- | --- |
@@ -3113,10 +2958,8 @@ En crédits de paiement
 | Somme HLPM |  | 4 627 638 | 4 627 638 |
 <!-- /tableau -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p091-t621 pages=91 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3128,10 +2971,8 @@ En crédits de paiement
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p092-t221 pages=92 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3141,10 +2982,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 58 544 467 | 59 043 467 | 59 921 338 | 59 315 338 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p092-t398 pages=92 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3152,10 +2991,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETP) rémunérés par les opérateurs hors plafond d’emplois du ministère |  | 1 861 | 1 810 |
 <!-- /tableau -->
 
-## 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p092-t522 pages=92 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT | ETP (à défaut) | Effectifs employés (à défaut) |
 | --- | --- | --- | --- |
@@ -3177,10 +3014,9 @@ La mission première de l'ONAC est l'action sociale en faveur des anciens combat
 
 - Programme 158 : "Action en faveur des victimes des législations antisémites en vigueur pendant l'occupation et des victimes d'actes de barbarie durant la deuxième guerre mondiale".
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p093-t717 pages=93-94 unite="(En euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p093-t717 pages=93-94 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3201,7 +3037,7 @@ FINANCEMENT DE L’ÉTAT
 ## 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR
 
 <!-- tableau id=p094-t400 pages=94 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3209,7 +3045,7 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p094-t486 pages=94 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3218,10 +3054,8 @@ Dépenses de l’opérateur (En milliers  d’euros)
 
 Les dépenses de transfert relatives à l'indemnisation des orphelins et spoliés pour 317 M€ ne sont pas reprises dans le tableau retraçant le budget de l'opérateur. Les dépenses de transfert concernant l'action sociale sont comprises dans les dépenses de fonctionnement.
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p094-t635 pages=94 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3241,10 +3075,9 @@ Etablissement public à caractère administratif, l'INI s'est vu confier trois m
 
 - accueillir dans un centre de pensionnaires à titre permanent ou temporaire, les invalides bénéficiaires des dispositions du code des pensions militaires d'invalidité et des victimes de guerre, - dispenser dans un centre médico-chirurgical (CMC) des soins en hospitalisation ou en consultation aux malades et blessés en vue de leur réadaptation fonctionnelle, professionnelle et sociale, - participer aux études et à la recherche de l'appareillage des handicapés. Pour exercer ses missions d'accueil des plus grands invalides de guerre et de soins sur le handicap, l'établissement perçoit une subvention de l'Etat et une participation des pensionnaires. En raison de la participation au service public hospitalier du centre médico-chirurgical, l'INI perçoit une dotation annuelle de financement (ministère de la santé) depuis juin 2001. L'INI est rattachée à l'action 3 « Solidarité » du programme 169 « Mémoire, reconnaissance et réparation en faveur du monde combattant ». Cette action regroupe tous les crédits du programme qui financent les actions de solidarité en faveur du monde combattant. La tutelle de l'INI est assurée par le ministère de la défense. Les grandes orientations suivantes ont été fixées : amélioration de la qualité pour les pensionnaires et les hospitalisés, développement d'une unité sensori-cognitive au sein du centre médico-chirurgical, définition claire du partage de financement entre les différents ministères (défense et santé). Dans le cadre de la stratégie de performance du programme, l'INI a reçu pour objectif de fournir des prestations médicales, paramédicales et hôtelières aux pensionnaires et aux hospitalisés au meilleur coût. Cet objectif correspond au souci de développer l'activité tout en contrôlant les coûts et en maintenant un service de qualité. Il est mesuré au moyen d'un indicateur qui donne le coût d'une journée d'un pensionnaire de l'institution. Les prises en charge comptabilisées dans les coût de journée réalisée comprennent les soins médicaux lorsque le pensionnaire est hospitalisé sur place, les prestations paramédicales et le service hôtelier.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p095-t547 pages=95 unite="(En euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p095-t547 pages=95 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3258,7 +3091,7 @@ FINANCEMENT DE L’ÉTAT
 ## 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR
 
 <!-- tableau id=p095-t754 pages=95 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3269,17 +3102,15 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- entete-page: 96 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p096-t158 pages=96 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
 | 18 260,4 | 8 297,7 | 6 529,5 | 33 087,6 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p096-t263 pages=96 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3354,10 +3185,8 @@ DÉFENSE
 <!-- p. 98 -->
 <!-- entete-page: 98 Mémoire, reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p098-t171 pages=98 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3440,10 +3269,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p103-t255 pages=103 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -3452,10 +3279,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 | Totaux 147 000 000 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p103-t438 pages=103 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -3469,10 +3294,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p104-t255 pages=104 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -3481,10 +3304,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 | Totaux 207 000 000 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p104-t438 pages=104 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -3496,10 +3317,8 @@ Le programme « Indemnisation des victimes de persécutions antisémites et des 
 <!-- p. 105 -->
 <!-- entete-page: PLF 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale CRÉDITS DU PROGRAMME Programme n° 158 105 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p105-t237 pages=105 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3514,10 +3333,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p106-t236 pages=106 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3571,10 +3388,8 @@ Cette action concerne la mise en œuvre du décret n°2004-751 du 27 juillet 200
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p109-t221 pages=109 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3588,10 +3403,8 @@ Cette action concerne la mise en œuvre du décret n°2004-751 du 27 juillet 200
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
-
 <!-- tableau id=p110-t243 pages=110 -->
-ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
+- **Titre** : ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3601,10 +3414,8 @@ ACTION n° 01 : Indemnisation des orphelins de la déportation et des victimes d
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p110-t378 pages=110 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3627,10 +3438,8 @@ Cette action recouvre deux séries d'indemnisations : celle des orphelins dont l
 <!-- p. 111 -->
 <!-- entete-page: PLF 2007 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 111 -->
 
-## ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
-
 <!-- tableau id=p111-t177 pages=111 -->
-ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
+- **Titre** : ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3640,10 +3449,8 @@ ACTION n° 02 : Indemnisation des victimes d’actes de barbarie durant la secon
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p111-t315 pages=111 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3653,7 +3460,7 @@ DÉPENSES D’INTERVENTION
 Transferts aux ménages
 
 <!-- tableau id=p111-t406 pages=111 -->
-Le nombre de demandes d'indemnisation au titre des victimes d'actes de barbarie durant la Seconde Guerre mondiale s'est révélé très supérieur aux estimations initiales.
+- **Titre** : Le nombre de demandes d'indemnisation au titre des victimes d'actes de barbarie durant la Seconde Guerre mondiale s'est révélé très supérieur aux estimations initiales.
 
 | Catégorie de coûts | Prévisions de crédits 2007 | Volume | Unité d'œuvre | Coût unitaire |
 | --- | --- | --- | --- | --- |
@@ -3739,10 +3546,8 @@ COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- p. 114 -->
 <!-- entete-page: 114 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 ANALYSE DES COÛTS PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p114-t184 pages=114 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -167,10 +167,8 @@ Les dépenses budgétaires de la mission Économie atteignent 3,5 Md€ (CP) en 
 
 Par rapport à 2020, les crédits de la mission Économie en LFI ont progressé tant en AE (+9,2 %) qu’en CP (+ 14,1 %).
 
-###### Tableau n° 1 : comparaison LFI 2020 à LFI 2021 (périmètre courant)
-
 <!-- tableau id=p010-t420 pages=10 -->
-Tableau n° 1 :  comparaison LFI 2020 à LFI 2021 (périmètre courant)
+- **Titre** : Tableau n° 1 :  comparaison LFI 2020 à LFI 2021 (périmètre courant)
 
 | AE | 2020 | 2021 | Variation % | CP | 2020 | 2021 | Variation % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -179,9 +177,9 @@ Tableau n° 1 :  comparaison LFI 2020 à LFI 2021 (périmètre courant)
 | P.220 P.305 | 430,7 401,1 | 424,6 417,0 | -1,4% 4,0% | P.220 | 433,2 | 420,0 | -3,1% |
 |  |  |  |  | P.305 | 403,5 | 417,6 | 3,5% |
 | Total | 1 901,9 | 2 076,2 | 9,2% | Total | 2 357,0 | 2 689,6 | 14,1% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires
+- **Source** : Cour des comptes d’après les documents budgétaires
+<!-- /tableau -->
 
 Cette hausse est tirée par les programmes 134 – Développement des entreprises et régulations et 343 – Plan France très haut débit (PFTHD), dont les dotations représentent respectivement 59 % et 69 % des AE et des CP, en hausse significative par rapport à 2020. S’agissant des programmes 220 – Statistiques et études économiques et 305 – Stratégies économiques, le montant des crédits de paiement inscrits en LFI diminue pour le premier de 3,2 % et augmente pour le second de 3,5 % par rapport à la LFI pour 2020. Pour le programme 220, la diminution résulte de l’adoption d’un amendement1 lors de l’examen du projet de loi de finances (PLF).
 
@@ -292,10 +290,8 @@ La réserve a été dégelée à hauteur de 13,4 M€, majoritairement pour les 
 
 Les crédits qui n’ont pas été dégelés ont été annulés pour un montant de 63,6 M€ (dont la moitié pour le programme 343) à l’occasion des deux lois de finances rectificatives.
 
-###### Tableau n° 2 : utilisation de la réserve de la mission Économie
-
 <!-- tableau id=p017-t417 pages=17 -->
-Tableau n° 2 : utilisation de la réserve de la mission Économie
+- **Titre** : Tableau n° 2 : utilisation de la réserve de la mission Économie
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -304,9 +300,9 @@ Tableau n° 2 : utilisation de la réserve de la mission Économie
 | Surgel des reports | - | Dégels en gestion | 13,4 |
 | Autres surgels | - | Annulations | 63,6 |
 | Surgels techniques | 18,6 | Réserve en fin de gestion | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du CBCM et RFFiM
+- **Source** : Cour des comptes d’après les données du CBCM et RFFiM
+<!-- /tableau -->
 
 ## III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -330,10 +326,8 @@ L’exécution des mesures d’urgence et de relance ayant été basculée au se
 <!-- p. 19 -->
 <!-- entete-page: MISSION ÉCONOMIE 19 -->
 
-###### Tableau n° 3 : dépenses liées aux mesures d’urgence et de relance en réponse à la crise sanitaire et économique en 2021 (CP en M€)
-
 <!-- tableau id=p019-t201 pages=19 -->
-Tableau n° 3 :  dépenses liées aux mesures d’urgence et de relance en réponse à la crise sanitaire et économique en 2021 (CP en M€)
+- **Titre** : Tableau n° 3 :  dépenses liées aux mesures d’urgence et de relance en réponse à la crise sanitaire et économique en 2021 (CP en M€)
 
 | Intitulé de la mesure | Source | Montant |
 | --- | --- | --- |
@@ -346,9 +340,9 @@ Tableau n° 3 :  dépenses liées aux mesures d’urgence et de relance en répo
 | Moindres dépenses liées à la crise en 2021 |  | -0,9 |
 | Fonds d’urgence pour les structures de l’ESS de moins de 10 salariés | LFR n° 4 pour 2020 | 29,3 |
 | Total |  | 65,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données RFFIM
+- **Source** : Cour des comptes d’après données RFFIM
+<!-- /tableau -->
 
 Parallèlement à ces dépenses supplémentaires, les restrictions sanitaires ont ralenti l’exécution d’autres dépenses, relatives notamment à la masse salariale de la DGCCRF (cf. 1.3.2.3), aux prestations du CCED et aux frais de déplacement de l’Insee. En dehors de certains moindres coûts documentés avec précision (0,9 M€), il n’a pas été possible d’estimer précisément ces moindres dépenses.
 
@@ -416,10 +410,8 @@ Le plafond d’emplois de la mission est respecté, avec un nombre d’emplois i
 
 Alors que la masse salariale de cette direction devait diminuer de 10 % entre 2019 et 2022 selon la cible déterminée initialement dans le cadre du programme Action publique 2022, cette cible a été ramenée à – 5,9 % en janvier 2019 à la suite d’une réunion interministérielle relative à l’évolution du réseau de l’État à l’étranger. Cette modification n’ayant pas été prise en compte dans le PLF pour 2021, le plafond d’emploi de la DG Trésor a été modifié en cours de gestion, passant de 1 236 à 1263 ETPT. L’exécution s’établit à 1 260 ETPT (contre 1 262 ETPT en 2020).
 
-###### Tableau n° 4 : évolution des effectifs de la mission Économie
-
 <!-- tableau id=p023-t384 pages=23 -->
-Tableau n° 4 : évolution des effectifs de la mission Économie
+- **Titre** : Tableau n° 4 : évolution des effectifs de la mission Économie
 
 |  | Schéma d’emplois (ETP) › LFI 2021 | Schéma d’emplois (ETP) › exécution 2021 | Plafond d’emplois (ETPT) › exécution 2020 | Plafond d’emplois (ETPT) › LFI 2021 | Plafond d’emplois (ETPT) › exécution 2021 | Plafond d’emplois (ETPT) › évolution 2020/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -427,9 +419,9 @@ Tableau n° 4 : évolution des effectifs de la mission Économie
 | Insee (P. 220) | -67 | -78 | 5151 | 5111 | 5 029 | - 122 |
 | DG Trésor (P. 305) | -13 | 7 | 1 262 | 1 236 | 1 260 | - 2 |
 | Total | -102 | -110 | 10 930 | 10 882 | 10 749 | - 184 |
-<!-- /tableau -->
 
-Source : RFFiM et Cour des comptes. Note : l’exécution 2020 n’intègre pas les effectifs de la DLF (198 ETPT) afin de conserver le même périmètre sur les exercices 2020 et 2021.
+- **Source** : RFFiM et Cour des comptes. Note : l’exécution 2020 n’intègre pas les effectifs de la DLF (198 ETPT) afin de conserver le même périmètre sur les exercices 2020 et 2021.
+<!-- /tableau -->
 
 En revanche, au sein du programme 134, les effectifs de la DGCCRF demeurent inférieurs de 63 ETPT au plafond d’emplois présenté en LFI. Ils diminuent de 50 ETPT par rapport à 2020, alors qu’une augmentation de 13 ETPT avait été présentée en LFI. En effet, les départs en retraite ont été plus nombreux que prévus (+24 ETPT par rapport à la prévision). Or, les contraintes sanitaires ont retardé la prise de poste des agents recrutés sur concours, conduisant à une diminution des ETPT consommés.
 
@@ -470,10 +462,8 @@ S’agissant du programme 220, le montant des restes à payer s’établit à 48
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 5 : évolution des restes à payer 2017-2021 (en M€)
-
 <!-- tableau id=p026-t193 pages=26 -->
-Tableau n° 5 : évolution des restes à payer 2017-2021 (en M€)
+- **Titre** : Tableau n° 5 : évolution des restes à payer 2017-2021 (en M€)
 
 | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 | Évolution 2019/2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -483,9 +473,9 @@ Tableau n° 5 : évolution des restes à payer 2017-2021 (en M€)
 | P 343 | 2 225,33 | 2 394,75 | 2 364,75 | 2 139,75 | 1 704,25 | -20,35% |
 | TOTAL | 2 329,08 | 2 555,97 | 2 502,60 | 2 295,14 | 1 855,64 | -19,15% |
 | dont hors programme 343 | 103,75 | 161,22 | 137,85 | 155,39 | 151,39 | -2,57% |
-<!-- /tableau -->
 
-Source : RFFIM et projet annuel de performance du PLF 2021
+- **Source** : RFFIM et projet annuel de performance du PLF 2021
+<!-- /tableau -->
 
 #### B - Des reports de crédits en augmentation
 
@@ -834,18 +824,16 @@ Cependant, les Voies et Moyens annexés au PLF obéissent « à la convention co
 
 Il conviendrait d’appliquer aux PAP de la mission Économie la méthode retenue dans le cadre de l’annexe Voies et Moyens.
 
-###### Tableau n° 6 : estimations initiales du coût des dépenses fiscales de la mission Économie dans les projets annuels de performance de la mission et dans les Voies et Moyens annexés aux PLF 2020, 2021 et 2022 (en M€)
-
 <!-- tableau id=p044-t442 pages=44 -->
-Tableau n° 6 : estimations initiales du coût des dépenses fiscales de la mission Économie dans les projets annuels de performance de la mission et dans les Voies et Moyens annexés aux PLF 2020, 2021 et 2022 (en M€)
+- **Titre** : Tableau n° 6 : estimations initiales du coût des dépenses fiscales de la mission Économie dans les projets annuels de performance de la mission et dans les Voies et Moyens annexés aux PLF 2020, 2021 et 2022 (en M€)
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | PAP de la mission Économie | 16 434 | 16 061 | 16 908 |
 | Voies et Moyens | 17 792 | 17 232 | 20 005 |
-<!-- /tableau -->
 
-Source : Voies et Moyens annexés au PLF 2020 (p.14), 2021 (p.13) et 2022 (p.14), et PAP de la mission Économie annexés aux PLF 2020, 2021 et 2022.
+- **Source** : Voies et Moyens annexés au PLF 2020 (p.14), 2021 (p.13) et 2022 (p.14), et PAP de la mission Économie annexés aux PLF 2020, 2021 et 2022.
+<!-- /tableau -->
 
 Concernant ces mesures, le dernier coût constaté est réintégré dans les montants présentés ci-après pour 2021 et 2022, afin de fournir une estimation plus complète des dépenses fiscales.
 
@@ -858,10 +846,8 @@ Enfin, le coût des dépenses fiscales se concentre à 91,3 % sur 7 dépenses su
 <!-- p. 45 -->
 <!-- entete-page: MISSION ÉCONOMIE 45 -->
 
-###### Tableau n° 7 : dépenses fiscales présentées au titre de l’année 2021 dans le projet annuel de performance de la mission Économie annexé au PLF 2022 (en M€)
-
 <!-- tableau id=p045-t213 pages=45 -->
-Tableau n° 7 :  dépenses fiscales présentées au titre de l’année 2021 dans le projet annuel de performance de la mission Économie annexé au PLF 2022 (en M€)
+- **Titre** : Tableau n° 7 :  dépenses fiscales présentées au titre de l’année 2021 dans le projet annuel de performance de la mission Économie annexé au PLF 2022 (en M€)
 
 |  | nombre de mesures | coût cumulé | part des dépenses totales |
 | --- | --- | --- | --- |
@@ -872,9 +858,9 @@ Tableau n° 7 :  dépenses fiscales présentées au titre de l’année 2021 dan
 | Dépenses de 10 à 500 M€ | 18 | 1 431 | 8,3% |
 | Dépenses supérieures à 500 M€ | 7 | 15 764 | 91,3% |
 | Total | 70 | 17 257 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de la DLF.
+- **Source** : Cour des comptes d’après données de la DLF.
+<!-- /tableau -->
 
 Le constat établi par la Cour concernant l’ensemble des dépenses fiscales du budget de l’État demeure ainsi pleinement valable pour la mission Économie en 2021. En effet, la concentration de la dépense sur quelques mesures « ne doit pas occulter la multitude de dispositifs de moindre ampleur, dont l’efficacité, la pertinence ou l’impact ne sont pas établis, qui ajoutent à la complexité de l’impôt et aux coûts de gestion »64.
 
@@ -906,19 +892,17 @@ Des versements de CICE relatifs aux créances acquises entre 2015 et 2019 ont é
 
 département de Mayotte après cette date). À cette date, le stock des créances issues de l’année 2018 devrait être liquidé à 98 %.
 
-###### Tableau n° 8 : échéances de liquidation des créances acquises au titre de CICE
-
 <!-- tableau id=p047-t246 pages=47 -->
-Tableau n° 8 : échéances de liquidation des créances acquises au titre de CICE
+- **Titre** : Tableau n° 8 : échéances de liquidation des créances acquises au titre de CICE
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | crédit 2016 | 59,3% | 5,7% | 0 % | 28,0% | 4,5% | 0,5% |  |  | 98,0% |
 | › crédit 2017 |  | 56,8% | 5,9% | 2,2% | 28,1% | 4,3% | 0,5% |  | 97,8% |
 | › crédit 2018 |  |  | 58,7% | 9,7% | 1,2% | 24,4% | 3,5% | 0,5% | 98,0% |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale
+- **Source** : Direction de la législation fiscale
+<!-- /tableau -->
 
 #### C - Hors effets de la crise et CICE, les dépenses fiscales augmentent du fait de la reprise économique
 
@@ -1003,10 +987,8 @@ La mission regroupe trois opérateurs : l’Agence nationale des fréquences (AN
 
 Les crédits de paiement ouverts en LFI 2021 s’élevaient à 127,67 M€, étant précisé que, s’agissant de Business France, les moyens alloués au titre du plan de relance sont désormais versés à partir du programme 363 - Compétitivité.
 
-###### Tableau n° 9 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulations
-
 <!-- tableau id=p052-t455 pages=52 -->
-Tableau n° 9 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulations
+- **Titre** : Tableau n° 9 : ressources budgétaires des opérateurs au titre du programme 134 – Développement des entreprises et régulations
 
 | (en M€) | 2020 › LFI | 2020 › Exéc. | 2021 › LFI | 2021 › Exéc. | LFI › 2021/ 2020 | Exécution › 2021/ 2020 | Taux d’exécution 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,18 +1057,16 @@ Les SCSP sont portées par les programmes 134 (87,2 M€ en exécution 2021), 11
 
 L’opérateur connaît également une diminution de son plafond d’emplois (supra).
 
-###### Tableau n° 10 : subvention versée à Business France depuis le programme 134 (en M€)
-
 <!-- tableau id=p056-t364 pages=56 -->
-Tableau n° 10 :  subvention versée à Business France depuis le programme 134 (en M€)
+- **Titre** : Tableau n° 10 :  subvention versée à Business France depuis le programme 134 (en M€)
 
 | Subvention P. 134 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2020/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 108,8 | 101,4 | 97,8 | 95,1 | 92,8 | 90,1 | 87,6 | - 19,5% |
 | Exécution | 105,4 | 96,2 | 92,1 | 93,8 | 92,3 | 89,7 | 87,2 | - 17,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes. Pour 2020, montant hors plan de relance.
+- **Source** : Cour des comptes. Pour 2020, montant hors plan de relance.
+<!-- /tableau -->
 
 En 2021, Business France a pris une part active au plan de relance, et perçu à ce titre des financements exceptionnels (54,2 M€ en 2021 pour une prévision de 60,3 M€90). Ce financement de l’État, amorcé par une première tranche de 6,5 M€ en LFR n°3 pour 2020, provient du programme 363 –Compétitivité à compter de 2021. Il a vocation à couvrir de nouveaux dispositifs (notamment « chèque relance export » et « chèque VIE ») et à renforcer les outils de veille. Ces crédits couvrent également le recrutement temporaire de 50 ETP en CDD au titre du plan de relance. L’opérateur bénéficie enfin d’un financement de 1,8 M€ provenant du programme 349 – Fonds pour la transformation de l’action publique (titre 6).
 
@@ -1110,10 +1090,8 @@ Les CTI et organismes assimilés rattachés à la mission sont financés essenti
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Tableau n° 11 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
-
 <!-- tableau id=p058-t205 pages=58 -->
-Tableau n° 11 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
+- **Titre** : Tableau n° 11 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
 
 | Montants en M€ | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1305,10 +1283,8 @@ Rapport particulier sur Business France, Exercices 2015-2019, juin 2021 : https:
 
 68 COUR DES COMPTES
 
-### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p068-t218 pages=68 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1329,7 +1305,7 @@ Cette lisibilité est également confortée par le choix d’isoler dans une mis
 <!-- p. 70 -->
 
 <!-- tableau id=p070-t171 pages=70 -->
-70 COUR DES COMPTES
+- **Titre** : 70 COUR DES COMPTES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1339,7 +1315,7 @@ Cette lisibilité est également confortée par le choix d’isoler dans une mis
 <!-- p. 71 -->
 
 <!-- tableau id=p071-t167 pages=71 -->
-MISSION ÉCONOMIE 71
+- **Titre** : MISSION ÉCONOMIE 71
 
 |  |  | modalités de ce transfert seront précisés dans le cadre d’un avenant à la présente convention et que ce transfert sera mis en œuvre en 2022 et effectif au 1er janvier 2023. |  |  |
 | --- | --- | --- | --- | --- |
@@ -1385,10 +1361,8 @@ Source : Cour des comptes
 <!-- p. 75 -->
 <!-- entete-page: MISSION ÉCONOMIE 75 -->
 
-### Annexe n° 4 : évolution des dépenses d’intervention du programme 134 –
-
 <!-- tableau id=p075-t212 pages=75 -->
-Annexe n° 4 : évolution des dépenses d’intervention du programme 134 –
+- **Titre** : Annexe n° 4 : évolution des dépenses d’intervention du programme 134 –
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1486,10 +1460,8 @@ MISSION ÉCONOMIE 79
 
 ### Annexe n° 7 : La trajectoire des crédits liés au plan France très haut débit
 
-###### Tableau n° 14 : Crédits budgétaires relatifs au plan France très haut débit (en M€)
-
 <!-- tableau id=p079-t237 pages=79 -->
-Tableau n° 14 :  Crédits budgétaires relatifs au plan France très haut débit (en M€)
+- **Titre** : Tableau n° 14 :  Crédits budgétaires relatifs au plan France très haut débit (en M€)
 
 |  |  | Exécution cumulée à la fin 2020 › AE | Exécution cumulée à la fin 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1507,10 +1479,8 @@ Tableau n° 14 :  Crédits budgétaires relatifs au plan France très haut débi
 
 80 COUR DES COMPTES
 
-###### Tableau n° 15 : Exécution des crédits relatifs au guichet RIP par le FSN (en M€)
-
 <!-- tableau id=p080-t237 pages=80 -->
-Tableau n° 15 :  Exécution des crédits relatifs au guichet RIP par le FSN (en M€)
+- **Titre** : Tableau n° 15 :  Exécution des crédits relatifs au guichet RIP par le FSN (en M€)
 
 |  | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | Enveloppe cible › AE | Enveloppe cible › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1533,10 +1503,8 @@ MISSION ÉCONOMIE 81
 
 ### Annexe n° 8 : Évolution de la rémunération de la Banque de France au regard des prestations effectuées
 
-###### Tableau n° 16 : Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
-
 <!-- tableau id=p082-t289 pages=82 -->
-Tableau n° 16 :  Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
+- **Titre** : Tableau n° 16 :  Coûts engagés par la Banque de France pour les missions effectuées pour le compte de l’État (en M€)
 
 | Prestations | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1551,29 +1519,25 @@ Tableau n° 16 :  Coûts engagés par la Banque de France pour les missions effe
 | Montant remboursé par l’État | 316,6 | 316,7 | 304,6 | 290,0 | 272,7 | 250,0 | 249,2 | 244,0 | 240,7 | 229,6 | 222 |
 | Déficit de compensation | 14,3 | 1,9 | 5,3 | 14,9 | 31,2 | 51,1 | 34,5 | 8,1 | 0 | 0 | 0 |
 | Minoration du dividende | - | - | 0,7 | 2,8 | 5,8 | 9,5 | 6,8 | 1,62 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 83 -->
 <!-- entete-page: MISSION ÉCONOMIE 83 -->
 
 ### Annexe n° 9 : Les dépenses fiscales liées à la mission Économie
 
-###### Tableau n° 17 : dépense fiscale ayant fait l’objet d’une suppression
-
 <!-- tableau id=p083-t241 pages=83 -->
-Tableau n° 17 :  dépense fiscale ayant fait l’objet d’une suppression
+- **Titre** : Tableau n° 17 :  dépense fiscale ayant fait l’objet d’une suppression
 
 | N° | Objet | Chiffrage Chiffrage Chiffrage pour 2020 2021 2022 |
 | --- | --- | --- |
 | 190211 | Exonérations des sommes perçues dans le cadre de l’attribution du prix "French Tech Ticket" | Supprimée par l’article 66 de la LFI 2021 |
 <!-- /tableau -->
 
-###### Tableau n° 18 : les six dépenses fiscales n’ayant plus d’incidence budgétaire
-
 <!-- tableau id=p083-t358 pages=83 -->
-Tableau n° 18 :  les six dépenses fiscales n’ayant plus d’incidence budgétaire
+- **Titre** : Tableau n° 18 :  les six dépenses fiscales n’ayant plus d’incidence budgétaire
 
 | N° | Objet | Chiffrage pour 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1589,10 +1553,8 @@ Tableau n° 18 :  les six dépenses fiscales n’ayant plus d’incidence budgé
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-###### Tableau n° 19 : les six dépenses fiscales mises en place en réponse à la crise sanitaire et économique et faisant l’objet d’une présentation au PLF 2022 (en M€)
-
 <!-- tableau id=p084-t217 pages=84 -->
-Tableau n° 19 :  les six dépenses fiscales mises en place en réponse à la crise sanitaire et économique et faisant l’objet d’une présentation au PLF 2022 (en M€)
+- **Titre** : Tableau n° 19 :  les six dépenses fiscales mises en place en réponse à la crise sanitaire et économique et faisant l’objet d’une présentation au PLF 2022 (en M€)
 
 | N° | Libellé | Chiffrage pour 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1607,10 +1569,8 @@ Tableau n° 19 :  les six dépenses fiscales mises en place en réponse à la cr
 <!-- p. 85 -->
 <!-- entete-page: MISSION ÉCONOMIE 85 -->
 
-###### Tableau n° 20 : Les sept dépenses fiscales dont le coût est supérieur ou égal à 500 M€ ayant fait l’objet d’un chiffrage en 2021 et 2022 (en M€)
-
 <!-- tableau id=p085-t213 pages=85 -->
-Tableau n° 20 :  Les sept dépenses fiscales dont le coût est supérieur ou égal à 500 M€ ayant fait l’objet d’un chiffrage en 2021 et 2022 (en M€)
+- **Titre** : Tableau n° 20 :  Les sept dépenses fiscales dont le coût est supérieur ou égal à 500 M€ ayant fait l’objet d’un chiffrage en 2021 et 2022 (en M€)
 
 | N° | Libellé | Chiffrage pour 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1626,10 +1586,8 @@ Tableau n° 20 :  Les sept dépenses fiscales dont le coût est supérieur ou é
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
 
-###### Tableau n° 21 : Les deux dépenses fiscales dont le coût est supérieur à 500 M€ en 2020 mais n’ayant pas fait l’objet d’un chiffrage en 2021 et 2022 (en M€)
-
 <!-- tableau id=p086-t217 pages=86 -->
-Tableau n° 21 : Les deux dépenses fiscales dont le coût est supérieur à 500 M€ en 2020 mais n’ayant pas fait l’objet d’un chiffrage en 2021 et 2022 (en M€)
+- **Titre** : Tableau n° 21 : Les deux dépenses fiscales dont le coût est supérieur à 500 M€ en 2020 mais n’ayant pas fait l’objet d’un chiffrage en 2021 et 2022 (en M€)
 
 | N° | Libellé | Chiffrage pour 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1642,10 +1600,8 @@ Tableau n° 21 : Les deux dépenses fiscales dont le coût est supérieur à 500
 
 ### Annexe n° 10 : Les taxes affectées relatives à la mission Économie
 
-###### Tableau n° 22 : Taxes affectées aux CCI et CRMA, plafonds et reversements au budget général (en M€)
-
 <!-- tableau id=p087-t254 pages=87 -->
-Tableau n° 22 :  Taxes affectées aux CCI et CRMA, plafonds et reversements au budget général (en M€)
+- **Titre** : Tableau n° 22 :  Taxes affectées aux CCI et CRMA, plafonds et reversements au budget général (en M€)
 
 | 2019 | Produit | Plafond | Rever-sement |
 | --- | --- | --- | --- |
@@ -1660,9 +1616,9 @@ Tableau n° 22 :  Taxes affectées aux CCI et CRMA, plafonds et reversements au 
 | En 2020 | 843,3 | 675,1 | 168,1 |
 | Fraction de la taxe additionnelle à la CFE des entreprises pour frais de CRMA + | 252 | 243,0 | 17,8 |
 | participation au financement de la formation | 248 | 243,0 | 13,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données des annexes du PLF 2021 et du PLF 2022 « Voies et moyens »
+- **Source** : Cour des comptes, d’après données des annexes du PLF 2021 et du PLF 2022 « Voies et moyens »
+<!-- /tableau -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->

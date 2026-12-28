@@ -243,10 +243,8 @@ Enfin, ce programme est concerné par un changement de périmètre en 2012, avec
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-## I - Les dépenses de l’exercice et la gestion des crédits
-
 <!-- tableau id=p012-t223 pages=12 -->
-I  -  Les dépenses de l’exercice et la gestion des crédits
+- **Titre** : I  -  Les dépenses de l’exercice et la gestion des crédits
 
 | Autorisations | Programme | Programme | Programme | Programme | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -281,19 +279,17 @@ I  -  Les dépenses de l’exercice et la gestion des crédits
 | › Fonds de concours et attribution de produits | 0,28 | 16,67 | 0,00 | 1,56 | 18,51 |
 | Total des crédits disponibles | 1 336,52 | 463,46 | 42,71 | 508,69 | 2 351,38 |
 | Crédits consommés | 1 026,95 | 452,80 | 42,33 | 503,58 | 2 025,65 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 [^5]: 5 Il s’agit des crédits ouverts, sachant que dans certains cas ces crédits ont pu être gelés jusqu’en fin de gestion et donc non utilisables par des responsables de programme.
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION ECONOMIE 13 -->
 
-### A - Une exécution des crédits de la mission presque conforme à la LFI et en diminution par rapport à 2011
-
 <!-- tableau id=p013-t215 pages=13 -->
-A - Une exécution des crédits de la mission presque conforme à la LFI et en diminution par rapport à 2011
+- **Titre** : A - Une exécution des crédits de la mission presque conforme à la LFI et en diminution par rapport à 2011
 
 | Autorisations d’engagement (en M€) | LFI | Evolution par rapport à 2011 (%) | Crédits disponibles | Evolution par rapport à 2011 (%) | Crédits consommés | Evolution par rapport à 2011 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -308,9 +304,9 @@ A - Une exécution des crédits de la mission presque conforme à la LFI et en d
 | Programme 223 | 43,46 | -14,7 | 42,71 | -14,5 | 42,33 | -8,6 |
 | Programme 305 | 505,10 | \+4,1 | 508,69 | -0,5 | 503,58 | -0,6 |
 | Mission | 1 986,73 | -3,7 | 2 351,38 | \+13,4 | 2 025,65 | -1,1 |
-<!-- /tableau -->
 
-Source : CBCM et Cour des comptes (comparaison à périmètre courant)
+- **Source** : CBCM et Cour des comptes (comparaison à périmètre courant)
+<!-- /tableau -->
 
 L’exécution 2012 se caractérise par une augmentation sensible des crédits de la mission en cours d’année (+ 18 % en AE et en CP) pour une consommation finalement proche de la LFI (+ 1,6 % en AE et + 1,9 % en CP) et en légère diminution par rapport à 2011 (-0,3 % en AE et -1,1 % en CP). Au final, seuls 85,7 % des AE et 86,1 % des CP disponibles de la mission ont été consommés.
 

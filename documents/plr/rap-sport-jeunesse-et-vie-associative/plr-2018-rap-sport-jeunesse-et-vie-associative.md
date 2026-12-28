@@ -107,10 +107,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### SPORT, JEUNESSE ET VIE ASSOCIATIVE
-
 <!-- tableau id=p007-t331 pages=7 -->
-SPORT, JEUNESSE ET VIE ASSOCIATIVE
+- **Titre** : SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
 |  |  |
 | --- | --- |
@@ -297,7 +295,7 @@ Des réflexions sur la mise en place d’éléments de comptabilité analytique 
 ### OBJECTIF MSF.1 (P219.1) : Réduire les inégalités d'accès à la pratique sportive
 
 <!-- tableau id=p015-t165 pages=15 -->
-Indicateur P219.1.1 : Pratique sportive des publics prioritaires (du point de vue de l'usager)
+- **Titre** : Indicateur P219.1.1 : Pratique sportive des publics prioritaires (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -312,7 +310,7 @@ Indicateur P219.1.1 : Pratique sportive des publics prioritaires (du point de vu
 ### OBJECTIF MSF.2 (P219.3) : Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
 <!-- tableau id=p015-t412 pages=15 -->
-Indicateur P219.3.1 : Rang sportif de la France (du point de vue du citoyen)
+- **Titre** : Indicateur P219.3.1 : Rang sportif de la France (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -324,7 +322,7 @@ Indicateur P219.3.1 : Rang sportif de la France (du point de vue du citoyen)
 ### OBJECTIF MSF.3 (P163.1) : Favoriser l’engagement et la mobilité des jeunes
 
 <!-- tableau id=p015-t615 pages=15 -->
-Indicateur P163.1.1 : Part des jeunes peu ou pas diplômés engagés dans le service civique (du point de vue du citoyen)
+- **Titre** : Indicateur P163.1.1 : Part des jeunes peu ou pas diplômés engagés dans le service civique (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,10 +549,8 @@ Au cours de l’année 2018, 15 600 Parcours Emploi Compétences (PEC) / CUI-CAE
 
 Le ministère a initié en 2015 un plan sur trois années de développement de l’apprentissage dans les domaines de l’animation et du sport (circulaire N°DS/DS.C2/2015/1 du 7 janvier 2015), qui s’est appuyé sur la mobilisation des services déconcentrés, l’engagement de crédits du CNDS et un partenariat formalisé par un protocole d’accord entre le ministère et les branches professionnelles de l’animation et du sport, Régions de France, le CNOSF, le CNAJEP, la Fédération nationale des CFA sport animation tourisme (FNCFASAT). L’objectif de doubler le nombre d’apprentis afin d’atteindre 6 600 apprentis fin 2017, a été atteint et même dépassé avec 6 740 enregistrés. En 2018, le ministère des sports a entendu poursuivre son effort de développement au moment où la loi « pour la liberté de choisir son avenir professionnel » été adoptée et promulguée. En 2018, une forte augmentation du nombre d’apprentis a été enregistrée pour atteindre un nouveau niveau record de 7 228 apprentis sur des diplômes JS (+7 % par rapport à 2017, +119 % entre 2014 et 2018). Le montant consacré à l’apprentissage par le CNDS, en 2018, s’est élevé à près de 3 M€ (contre 2,1 M€ en 2017).
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p025-t536 pages=25 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -584,7 +580,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 mission Pratique sportive des publics prioritaires
 
 <!-- tableau id=p026-t308 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,7 +610,7 @@ Le décompte du nombre de clubs sportifs garantissant l’accueil de personnes e
 ### INDICATEUR 1.2 Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- tableau id=p027-t183 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -681,7 +677,7 @@ Ce résultat s’explique par les mesures qui ont été prises en 2018 visant à
 ### INDICATEUR 2.1 Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p028-t691 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,7 +703,7 @@ Source des données : comptabilités des fédérations recueillies au cours de l
 ### INDICATEUR 2.2 Indépendance financière des fédérations sportives
 
 <!-- tableau id=p029-t336 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -745,7 +741,7 @@ Il convient toutefois de rappeler que le fragile équilibre économique d’une 
 ### INDICATEUR 3.1 mission Rang sportif de la France
 
 <!-- tableau id=p030-t387 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -772,7 +768,7 @@ Cette méthode permet de disposer d’un indicateur annuel fondé sur un périm�
 ### INDICATEUR 3.2 Taux d'insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p031-t199 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -790,7 +786,7 @@ Source des données : Bureau du sport de haut niveau, des fédérations unisport
 Ce sous-indicateur n'est réactualisé que tous les deux ans, à l'occasion des Jeux olympiques d'hiver ou d'été, soit à la fin de chaque année paire. La réalisation 2017 est donc, par construction, identique à la réalisation 2016 déterminée par le cumul des performances réalisées à Sotchi (2014) et à Rio (2016). La réalisation 2018 correspond au cumul des performances réalisées à Rio (2016) et à Pyeongchang (2018).
 
 <!-- tableau id=p031-t639 pages=31 -->
-Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2016 et 2017 était la suivante :
+- **Titre** : Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2016 et 2017 était la suivante :
 
 | Rang | Pays | Sotchi 2014 | Rio 2016 | Cumul indice POP |
 | --- | --- | --- | --- | --- |
@@ -840,7 +836,7 @@ Ce sous-indicateur n'est réactualisé que tous les deux ans, à l'occasion des 
 <!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 <!-- tableau id=p033-t140 pages=33 -->
-Selon cet indicateur, la hiérarchie des 11 premières nations mondiales en 2016 et 2017 était la suivante :
+- **Titre** : Selon cet indicateur, la hiérarchie des 11 premières nations mondiales en 2016 et 2017 était la suivante :
 
 | Pays Sotchi 2014 + Rio 2016 | Or | Argent | Bronze | Total | rang médaille |
 | --- | --- | --- | --- | --- | --- |
@@ -877,7 +873,7 @@ Lors des Jeux paralympiques d’hiver de PyeongChang 2018, la France termine 4 e
 <!-- /tableau -->
 
 <!-- tableau id=p033-t647 pages=33 -->
-En 2018, selon cet indicateur, la hiérarchie des 10 premières nations mondiales est désormais la suivante :
+- **Titre** : En 2018, selon cet indicateur, la hiérarchie des 10 premières nations mondiales est désormais la suivante :
 
 | Pays Rio 2016 + PyeongChang 2018 | Or | Argent | Bronze | Total | rang médaille |
 | --- | --- | --- | --- | --- | --- |
@@ -911,7 +907,7 @@ Pour information, plus de 200 pays intègrent ce classement en ayant obtenu au m
 Résultats des championnats du Monde 2016 (hiver) et des Jeux olympiques (été) - sports olympiques
 
 <!-- tableau id=p034-t360 pages=34 -->
-Championnats du monde 2016 hiver (disciplines olympiques) et Jeux Olympiques été 2016 (291 épreuves référencées pour les USA / 237 pour la France)
+- **Titre** : Championnats du monde 2016 hiver (disciplines olympiques) et Jeux Olympiques été 2016 (291 épreuves référencées pour les USA / 237 pour la France)
 
 | sigle | Pays | or | ar | br | Total | rang médaille | Indice PO | rang indice PO |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,7 +926,7 @@ Championnats du monde 2016 hiver (disciplines olympiques) et Jeux Olympiques ét
 Résultats des championnats du Monde 2017 (hiver et été) - sports olympiques
 
 <!-- tableau id=p034-t573 pages=34 -->
-Championnats du monde 2017 (disciplines olympiques) été/hiver (308 épreuves référencées pour les USA / 241 pour la France)
+- **Titre** : Championnats du monde 2017 (disciplines olympiques) été/hiver (308 épreuves référencées pour les USA / 241 pour la France)
 
 | sigle | Pays | or | ar | br | Total | rang médaille | Indice PO | rang indice PO |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -952,7 +948,7 @@ Championnats du monde 2017 (disciplines olympiques) été/hiver (308 épreuves r
 Résultats des championnats du Monde 2018 (été) et des Jeux olympiques (hiver) - sports olympiques
 
 <!-- tableau id=p035-t164 pages=35 -->
-Championnats du monde (disciplines olympiques) et Jeux Olympiques hiver 2018 (281 épreuves référencées pour les USA / 235 pour la France)
+- **Titre** : Championnats du monde (disciplines olympiques) et Jeux Olympiques hiver 2018 (281 épreuves référencées pour les USA / 235 pour la France)
 
 | sigle | Pays | or | ar | br | Total | rang médaille | Indice PO | rang indice PO |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -983,7 +979,7 @@ Au total les sortants de liste au 31/10/2016 représentent 1013 sportifs de haut
 ### INDICATEUR 4.1 Proportion de sportifs de haut niveau, des collectifs nationaux et espoirs ayant satisfait aux obligations de suivi médical complet
 
 <!-- tableau id=p035-t701 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,7 +997,7 @@ Source des données : bureau de la protection du public, de la promotion de la s
 ### INDICATEUR 4.2 Nombre de contrôles hors compétition / nombre total de contrôles
 
 <!-- tableau id=p036-t323 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1040,7 +1036,7 @@ Pour les contrôles réalisés sur les autres sportifs de catégorie 2, le taux 
 ### INDICATEUR 5.1 Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p037-t438 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1079,10 +1075,8 @@ Un peu moins de 3 100 diplômes de niveau IV du ministère champ animation (BPJE
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t255 pages=39 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1101,10 +1095,8 @@ Un peu moins de 3 100 diplômes de niveau IV du ministère champ animation (BPJE
 | Total des AE consommées |  | 61 519 501 | -324 427 | 212 469 428 | 69 338 556 | 343 003 058 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t520 pages=39 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1128,10 +1120,8 @@ Un peu moins de 3 100 diplômes de niveau IV du ministère champ animation (BPJE
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,10 +1137,8 @@ Un peu moins de 3 100 diplômes de niveau IV du ministère champ animation (BPJE
 | Total des AE consommées |  | 57 398 511 | 2 271 403 | 179 561 411 | 2 148 000 |  | 241 379 325 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t474 pages=40 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1169,10 +1157,8 @@ Un peu moins de 3 100 diplômes de niveau IV du ministère champ animation (BPJE
 <!-- p. 41 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 41 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p041-t237 pages=41 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1195,10 +1181,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p041-t614 pages=41 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1212,10 +1196,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p042-t274 pages=42 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1225,30 +1207,24 @@ DÉCRETS DE TRANSFERT
 | Total |  | 100 000 |  | 100 000 |  | 526 447 |  | 526 447 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p042-t417 pages=42 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  |  |  |  | 960 000 |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION
-
 <!-- tableau id=p042-t526 pages=42 -->
-DÉCRETS D'ANNULATION
+- **Titre** : DÉCRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 07/02/2019 |  |  |  |  |  | 524 969 |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p042-t634 pages=42 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1260,10 +1236,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 <!-- p. 43 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 43 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p043-t138 pages=43 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1271,20 +1245,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 18 649 | 0 | 18 649 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p043-t257 pages=43 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  |  | 1 740 000 |  | 11 129 426 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p043-t366 pages=43 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,10 +1270,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2018 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2018.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p044-t352 pages=44-45 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p044-t352 pages=44-45 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -1334,10 +1303,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p046-t224 pages=46 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1358,10 +1325,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p046-t502 pages=46 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1401,10 +1366,8 @@ Cette dotation finale prend en compte les mouvements de crédits (réglementaire
 
 L’unique fonds de concours rattaché au P219 en 2018, pour un montant de 0,02 M€ en AE = CP, est un fonds de concours créé en fin d’année : «Contribution de l’Union européenne à la performance environnementale des équipements sportifs». Par ailleurs, est intervenue une annulation de 0,52 M€ en AE, par décret n° 2019-80 du 7 février 2019, au titre d’une opération de régularisation constatant un rattachement excédentaire d’AE par rapport à la créance réelle, sur des crédits anciennement rattachés par voie de fonds de concours.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p047-t583 pages=47 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1435,7 +1398,7 @@ Le seul partenariat public privé (PPP) du programme 219 concerne l’opérateur
 Opération Acteur public Pouvoir adjudicateur Type de contrat Partenaire Date de signature
 
 <!-- tableau id=p048-t363 pages=48 -->
-Contrat de PPP INSEP État Ministère chargé des sports Contrat de partenariat Sport Partenariat 21/12/2006
+- **Titre** : Contrat de PPP INSEP État Ministère chargé des sports Contrat de partenariat Sport Partenariat 21/12/2006
 
 | Opération | Année de livraison | Investissement ( M€ TTC) incluant dédit | Dont État | Dont ODAC | Dont APUL (CPER) | Dont Europe (FEDER) | Dédit ( M€ TTC ) | Montant de la cession Dailly ( M€ TTC) | Loyers moyens ( M€ TTC) | Nombre d’années |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1537,7 +1500,7 @@ En 2018, trois avenants complémentaires ont été signés :
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p051-t313 pages=51 -->
-CPER 2007-2014
+- **Titre** : CPER 2007-2014
 
 | Action / Opérateur | Rappel du montant contractualisé | AE engagées au 31/12/2018 | Prévision 2018 › Crédits de paiement | Consommation 2018 › Crédits de paiement | Consommation 2007-2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -1547,7 +1510,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p051-t456 pages=51 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Prévision 2018 › Autorisations d’engagement | Prévision 2018 › Crédits de paiement | Consommation 2018 › Autorisations d’engagement | Consommation 2018 › Crédits de paiement | Consommation 2015- 2018 › Autorisations d’engagement | Consommation 2015- 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,10 +1533,9 @@ En outre, deux autres projets ont été engagés en 2016 (délibération n° 201
 
 Au final, pour ce qui concerne le CNDS, l’ensemble des opérations relevant aussi bien du CPER 2007-2014 que du CPER 2015-2020 ont été engagées.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p052-t398 pages=52 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p052-t398 pages=52 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1614,10 +1576,8 @@ Le montant exécuté en catégorie 72 en 2018 s’élève à 69 339 K€ en AE e
 <!-- p. 54 -->
 <!-- entete-page: 54 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p054-t161 pages=54 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1628,7 +1588,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p054-t403 pages=54 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1671,10 +1631,8 @@ Le solde des engagements non couverts par des paiements au 31/12/2018 (63,81 M�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Promotion du sport pour le plus grand nombre
-
 <!-- tableau id=p056-t220 pages=56 -->
-ACTION N° 01 Promotion du sport pour le plus grand nombre
+- **Titre** : ACTION N° 01 Promotion du sport pour le plus grand nombre
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1692,10 +1650,8 @@ infra, dépenses d’opérations financières de titre 7).
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p056-t463 pages=56 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1722,10 +1678,8 @@ Ce montant concerne la subvention de fonctionnement du Musée national du sport 
 
 Cette dépense correspond à des subventions versées aux Écoles et à l’INSEP pour la mise en œuvre d’actions entrant dans le champ de protocoles et d’accords intergouvernementaux.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t285 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1777,10 +1731,8 @@ Emplois sportifs qualifiés : les subventions au titre de ce dispositif transfé
 
 Compensation des exonérations de charges sociales accordées au titre des rémunérations des juges et arbitres sportifs : aucun crédit été n’a été versé à l’Agence centrale des organismes de sécurité sociale (ACOSS) au titre de ce dispositif compte tenu de l’absence de justificatif suffisant et du montant de la provision versée en 2017 (10,41 M€). Des travaux sont en cours pour permettre à l’avenir de rembourser à l’ACOSS les exonérations de charges accordées aux juges et arbitres sportifs.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p058-t387 pages=58 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1798,10 +1750,8 @@ Deux dotations en fonds propres ont été versées :
 <!-- p. 59 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
-### ACTION N° 02 Développement du sport de haut niveau
-
 <!-- tableau id=p059-t181 pages=59 -->
-ACTION N° 02 Développement du sport de haut niveau
+- **Titre** : ACTION N° 02 Développement du sport de haut niveau
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1811,10 +1761,8 @@ ACTION N° 02 Développement du sport de haut niveau
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t337 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1852,10 +1800,8 @@ La subvention attribuée à l’Institut national du sport, de l’expertise et 
 
 Par ailleurs, pour les Écoles nationales (ENSM et ENVSN) et l’IFCE, les subventions accordées en 2018 se sont élevées à0,34 M€ en AE et CP et concernent essentiellement l’accompagnement des sportifs de haut niveau et des sportifs classés en liste ministérielle « Espoir » dans la réalisation de leur double projet, sportif et scolaire, au sein de ces établissements, en particulier à travers le déploiement des parcours de l’excellence sportive (PES). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performances.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p060-t570 pages=60 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1877,10 +1823,8 @@ S’agissant des autres dépenses d’investissement (hors INSEP), une consommat
 
 L’écart important constaté entre la réalisation des dépenses d’investissement direct (titre 5) et la prévision initiale du PAP 2018 (-4,88 M€ en AE et -3,19 M€ en CP) est principalement lié au fait que l’exécution de la plupart des travaux a finalement été confiée en gestion 2018 aux établissements eux-mêmes : la dépense est dans ce cas imputée sur le titre 7 « Dépenses d’opérations financières » / catégorie 72 « Dotations en fonds propres » (cf. infra).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t380 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2013,10 +1957,8 @@ La faible consommation relative constatée sur ces dispositifs s’explique par 
 
 Il convient de souligner que cette moindre consommation a permis de redéployer une part importante des crédits disponibles sur ces deux dispositifs et de permettre ainsi de subventionner le CNDS en fin d’année (en ajoutant à ces crédits le reliquat de crédits non utilisés du dispositif de compensation des exonérations sociales des arbitres et juges sportifs sur l’action 01 du P219), de façon notamment à contribuer à l’apurement des restes à payer de cet établissement au titre des opérations d’équipement engagées antérieurement à 2018.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p064-t597 pages=64 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2038,10 +1980,8 @@ Ont été imputées sur cette ligne en 2018 des opérations d’investissement i
 
 - 0,25 M€ sur l’IFCE, pour des travaux de remplacement des bandeaux des manèges et divers travaux sur les bâtiments du site de Saumur.
 
-### ACTION N° 03 Prévention par le sport et protection des sportifs
-
 <!-- tableau id=p065-t226 pages=65 -->
-ACTION N° 03 Prévention par le sport et protection des sportifs
+- **Titre** : ACTION N° 03 Prévention par le sport et protection des sportifs
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2053,10 +1993,8 @@ La consommation des crédits est très proche de la prévision inscrite en LFI c
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p065-t407 pages=65 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2080,10 +2018,8 @@ Les dépenses de fonctionnement courant ont essentiellement concerné :
 
 Les actions de recherche menées avec l’INSEP via l’Institut de recherche médicale et d’épidémiologie (IRMES) (0,2 M€) constituent les principales dépenses de ce secteur.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t718 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2115,10 +2051,8 @@ Il s’agit du soutien du ministère aux fédérations sportives pour la structu
 
 Les services déconcentrés ont financé différentes actions de prévention et de lutte contre les formes variées de violence et d’incivilité dans le sport (violences physiques, discriminations, harcèlement moral et sexuel).
 
-### ACTION N° 04 Promotion des métiers du sport
-
 <!-- tableau id=p066-t489 pages=66 -->
-ACTION N° 04 Promotion des métiers du sport
+- **Titre** : ACTION N° 04 Promotion des métiers du sport
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2130,10 +2064,8 @@ La consommation des crédits est supérieure de 7 % aux crédits inscrits en LFI
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p066-t683 pages=66 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2166,10 +2098,8 @@ Cette subvention couvre les charges de rémunération des personnels (3,91 M€)
 
 Cette subvention concerne des actions menées au niveau national dans les domaines de la recherche pédagogique, de l'emploi et de la formation.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p067-t671 pages=67 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2209,10 +2139,9 @@ Le solde, soit 3,84 M€ en AE et 3,78 M€ en CP, a été consommé sur les dis
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p069-t233 pages=69 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p069-t233 pages=69 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2260,10 +2189,9 @@ S’agissant des transferts, les crédits consommés s’élèvent à 3,928 M€
 
 Pour l’ASP, l’INSEP et l’ENSM, les transferts correspondent à des aides à la formation versées aux établissements mais destinées aux ménages.
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p069-t737 pages=69 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p069-t737 pages=69 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -2276,10 +2204,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p070-t199 pages=70 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2018 (3) › ETPT rémunérés par ce programme (2) | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2018 › ETPT rémunérés par ce programme (2) | Réalisation 2018 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2018 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2018 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2292,10 +2218,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p070-t424 pages=70 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -2327,10 +2251,9 @@ S’agissant des écoles, la restructuration en cours de l’ENVSN, suite au ré
 
 Le contrat de performance élaboré pour le triennal 2015-2017, avait pour objectif de revenir à la vocation originelle de l’établissement par le recentrage de ses actions sur l’accès à la pratique sportive par le plus grand nombre (« sport pour tous »), tout en maîtrisant ses engagements financiers. Ce recentrage des missions du CNDS a été réalisé en 2018. Ainsi, dans le cadre d’une part territoriale resserrée, le CNDS a poursuivi en 2018 quatre objectifs prioritaires : soutenir la professionnalisation du mouvement sportif et en conséquence l’emploi sportif, corriger les inégalités d’accès à la pratique, promouvoir le sport-santé, et renforcer les actions en matière de lutte contre les discriminations, les violences et le harcèlement dans le sport. Dans le cadre du chantier lié à la nouvelle gouvernance, l’intégration de l’établissement dans la nouvelle agence nationale du sport a été actée. La fin de l’année 2018 a donc été marquée pour le CNDS par une participation à la réflexion en cours sur les champs et modalités d’intervention du projet de nouvelle agence.
 
-### FINANCEMENT DE L’État
-
-<!-- tableau id=p071-t390 pages=71 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’État
+<!-- tableau id=p071-t390 pages=71 -->
+- **Titre** : FINANCEMENT DE L’État
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2347,7 +2270,7 @@ Une dotation en fonds propres de 64,36 M€ versée au CNDS en 2018 vise à couv
 (en milliers d’euros)
 
 <!-- tableau id=p071-t618 pages=71 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -2368,7 +2291,7 @@ Compte de résultat
 <!-- entete-page: 72 Sport Programme n° 219 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p072-t138 pages=72 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2387,8 +2310,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p072-t380 pages=72 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p072-t380 pages=72 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2419,10 +2343,9 @@ Pour ce qui est des aides au fonctionnement et projets d’investissements, les 
 <!-- p. 73 -->
 <!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 219 Sport 73 -->
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p073-t150 pages=73 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p073-t150 pages=73 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -2434,7 +2357,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 313 | 313 | 284 | 284 |
 <!-- /tableau -->
 
-<!-- tableau id=p073-t276 pages=73 unite="(en milliers d’euros)" -->
+<!-- tableau id=p073-t276 pages=73 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 128 406 | 132 968 |
@@ -2487,10 +2412,9 @@ Il en résulte in fine un solde budgétaire excédentaire qui s’élève à 30,
 
 L’écart de 87,456 M€ constaté par rapport au budget initial 2018 s’explique en presque totalité par les deux facteurs, en encaissement et décaissement, précédemment évoqués : à savoir, d’une part, les versements fléchés enregistrés à hauteur de 68,16 M€ (programme 219) et, d’autre part, la sous-exécution des dépenses d’intervention (équipements) à hauteur de 15,929 M€.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p074-t528 pages=74 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p074-t528 pages=74 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -2509,7 +2433,9 @@ L’écart de 87,456 M€ constaté par rapport au budget initial 2018 s’expli
 <!-- p. 75 -->
 <!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 219 Sport 75 -->
 
-<!-- tableau id=p075-t126 pages=75 unite="(en milliers d’euros)" -->
+<!-- tableau id=p075-t126 pages=75 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 30 807 |
@@ -2529,10 +2455,9 @@ Il importe toutefois de souligner que le solde budgétaire n’explique pas à l
 
 Le solde budgétaire conjugué à ces opérations de trésorerie aboutit à une variation de trésorerie sur l’année (en l’occurrence un excédent pour l’exercice 2018). Les montants énumérés dans ce tableau retracent principalement les opérations réalisées pour le compte de tiers, notamment le plan exceptionnel d’investissement dans le département de Seine-Saint-Denis (SGCIV – PEI 93) pour 1,381 M€ en 2018. Il apparaît ainsi que le solde budgétaire, complété par les opérations de trésorerie, se traduit par une variation positive de la trésorerie qui est abondée à hauteur de 29,38 M€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p075-t477 pages=75 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p075-t477 pages=75 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -2558,10 +2483,9 @@ Les contrats d’objectifs et de performance de ces 2 écoles sont en cours de r
 
 Suite au référé de la Cour des comptes de juillet 2017, l’ENVSN connaît une profonde restructuration.
 
-### FINANCEMENT DE L’État
-
-<!-- tableau id=p076-t267 pages=76 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’État
+<!-- tableau id=p076-t267 pages=76 -->
+- **Titre** : FINANCEMENT DE L’État
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2586,7 +2510,7 @@ Enfin, pour la prise en charge de frais de formation de sportifs, l’ENSM a bé
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
 <!-- tableau id=p077-t155 pages=77 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -2604,7 +2528,7 @@ Compte de résultat (en milliers d’euros)
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- tableau id=p077-t368 pages=77 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2623,8 +2547,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p077-t597 pages=77 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p077-t597 pages=77 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,10 +2576,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Outre les fonctions support, le poste de dépenses le plus significatif concerne les formations. L’ENSM a dû faire face à un accroissement d’activité d’ingénierie de formation pour la mise en place des formations de recyclage obligatoire pour les moniteurs de ski et les guides de haute montagne.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p078-t226 pages=78 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p078-t226 pages=78 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -2666,7 +2590,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 3 103 | 3 103 | 2 700 | 2 700 |
 <!-- /tableau -->
 
-<!-- tableau id=p078-t352 pages=78 unite="(en milliers d’euros)" -->
+<!-- tableau id=p078-t352 pages=78 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 23 589 | 25 175 |
@@ -2695,10 +2621,9 @@ Les autres financements de l’État concernent les subventions d’investisseme
 <!-- p. 79 -->
 <!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 219 Sport 79 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p079-t151 pages=79 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p079-t151 pages=79 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -2713,7 +2638,9 @@ Les autres financements de l’État concernent les subventions d’investisseme
 | Total des besoins | 673 | 2 143 |
 <!-- /tableau -->
 
-<!-- tableau id=p079-t332 pages=79 unite="(en milliers d’euros)" -->
+<!-- tableau id=p079-t332 pages=79 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 2 154 |
@@ -2729,10 +2656,9 @@ Les autres financements de l’État concernent les subventions d’investisseme
 
 S’agissant du montant de -11 K€ figurant en « Autres encaissements non budgétaires », il résulte d’erreurs sur l’outil de gestion ayant générées la comptabilisation en 2018 de recettes encaissées en 2017. Une déduction sur les encaissements pour les comptes de tiers a été réalisée.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p079-t604 pages=79 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p079-t604 pages=79 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -2754,10 +2680,9 @@ Si l’ENSM atteint son plafond d’emploi en 2018 (130 ETPT), l’ENVSN est en 
 
 L’année 2018 a été consacré au bilan du COP 2015-2017. Une réécriture du COP 2019-2024 a été engagée à la fin de l’année 2018.
 
-### FINANCEMENT DE L’État
-
-<!-- tableau id=p080-t231 pages=80 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’État
+<!-- tableau id=p080-t231 pages=80 -->
+- **Titre** : FINANCEMENT DE L’État
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2779,7 +2704,7 @@ Enfin, 0,015 M€ de transferts correspondent à des aides à la formation vers�
 (en milliers d’euros)
 
 <!-- tableau id=p080-t562 pages=80 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -2800,7 +2725,7 @@ Compte de résultat
 <!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 219 Sport 81 -->
 
 <!-- tableau id=p081-t131 pages=81 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2819,8 +2744,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p081-t360 pages=81 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p081-t360 pages=81 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2865,10 +2791,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Les prévisions 2019 soulignent la volonté de l’établissement d’accompagner les sportifs de haut niveau dans leur double projet de formation et sportif, soit le 1er poste de dépenses après les fonctions support.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p082-t212 pages=82 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p082-t212 pages=82 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -2881,7 +2806,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 3 312 | 3 312 | 3 217 | 3 217 |
 <!-- /tableau -->
 
-<!-- tableau id=p082-t386 pages=82 unite="(en milliers d’euros)" -->
+<!-- tableau id=p082-t386 pages=82 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 35 366 | 35 309 |
@@ -2912,10 +2839,9 @@ Les recettes propres fléchées concernent les recettes liées à la taxe d’ap
 <!-- p. 83 -->
 <!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 219 Sport 83 -->
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p083-t151 pages=83 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p083-t151 pages=83 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -2930,7 +2856,9 @@ Les recettes propres fléchées concernent les recettes liées à la taxe d’ap
 | Total des besoins | 4 473 | 4 131 |
 <!-- /tableau -->
 
-<!-- tableau id=p083-t332 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t332 pages=83 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 1 814 |
@@ -2944,10 +2872,9 @@ Les recettes propres fléchées concernent les recettes liées à la taxe d’ap
 | Total des financements | 4 473 | 4 131 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p083-t549 pages=83 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p083-t549 pages=83 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -2969,10 +2896,9 @@ Le nombre d’emplois rémunérés par l’INSEP représente 284 ETPT au 31/12/2
 
 Le contrat d’objectifs et de performance 2015-2018 venant à échéance en 2018, la directrice générale a engagé une modification du projet scientifique et culturel (PSC) suite à une étude sur les publics réalisée en 2018. Les grandes orientations de ce PSC ont été présentées lors du conseil d’administration du 18 janvier 2019. L’écriture du nouveau contrat d’objectif et de performance s’appuiera sur le travail engagé pour la révision du PSC.
 
-### FINANCEMENT DE L’État
-
-<!-- tableau id=p084-t255 pages=84 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’État
+<!-- tableau id=p084-t255 pages=84 -->
+- **Titre** : FINANCEMENT DE L’État
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2991,7 +2917,7 @@ Par ailleurs, une dotation en fonds propres de 1 M€ en AE=CP a été versée a
 (en milliers d’euros)
 
 <!-- tableau id=p084-t549 pages=84 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -3012,7 +2938,7 @@ Compte de résultat
 <!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 219 Sport 85 -->
 
 <!-- tableau id=p085-t131 pages=85 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3031,8 +2957,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p085-t372 pages=85 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p085-t372 pages=85 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3052,10 +2979,9 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 Le premier poste de dépenses, après celui relatif aux fonctions support, concerne l’accueil du public. Cette destination comprend notamment les dépenses relatives à l’organisation des expositions temporaires, à l’action culturelle et à la communication.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p085-t660 pages=85 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p085-t660 pages=85 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -3070,7 +2996,9 @@ AUTORISATIONS BUDGÉTAIRES
 <!-- p. 86 -->
 <!-- entete-page: 86 Sport Programme n° 219 OPÉRATEURS PLR 2018 -->
 
-<!-- tableau id=p086-t126 pages=86 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t126 pages=86 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 2 992 | 3 174 |
@@ -3094,10 +3022,9 @@ Solde budgétaire (déficit)       (D2 = B - C)
 
 Afin de rendre le musée plus attractif et notamment dans la perspective des Jeux olympiques et paralympiques 2024, une modernisation de la présentation des collections (multimédias, interactivité) est indispensable. Un versement de 1 M€ (« Financements de l’État fléchés »)a été effectué fin 2018 dans cette perspective.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p086-t446 pages=86 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p086-t446 pages=86 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -3113,7 +3040,9 @@ Afin de rendre le musée plus attractif et notamment dans la perspective des Jeu
 | Total des besoins | 7 | 1 400 |
 <!-- /tableau -->
 
-<!-- tableau id=p086-t626 pages=86 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t626 pages=86 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 1 393 |
@@ -3132,10 +3061,9 @@ Afin de rendre le musée plus attractif et notamment dans la perspective des Jeu
 <!-- p. 87 -->
 <!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 219 Sport 87 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p087-t162 pages=87 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p087-t162 pages=87 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -3253,7 +3181,7 @@ INDICATEUR 1.3 Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeu
 ### INDICATEUR 1.1 mission Part des jeunes peu ou pas diplômés engagés dans le service civique
 
 <!-- tableau id=p094-t308 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3267,7 +3195,7 @@ Source des données : les données sont issues des fichiers transmis par l’Age
 ### INDICATEUR 1.2 Proportion des volontaires satisfaits de leur mission de service civique
 
 <!-- tableau id=p094-t520 pages=94 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3286,7 +3214,7 @@ Source des données : données collectées annuellement par l’Agence du Servic
 ### Part des jeunes ayant moins d’opportunité (JAMO) parmi les jeunes bénéficiaires d'un soutien de l'Office franco-allemand pour la jeunesse (OFAJ), de l'Office franco-québécois pour la jeunesse (OFQJ) et de l'Agence ERASMUS + France Jeunesse & Sport (AEFJS)
 
 <!-- tableau id=p095-t195 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3325,7 +3253,7 @@ L’indicateur montre une progression régulière. Le résultat très satisfaisa
 ### INDICATEUR 2.1 Proportion d’associations faiblement dotées en personnel salarié parmi celles ayant bénéficié d’une subvention versée par l’intermédiaire du FONJEP ou au titre du FDVA
 
 <!-- tableau id=p096-t432 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3376,7 +3304,7 @@ A l’avenir, rien ne permet d’affirmer que ce taux de 52 % constitue un palie
 ### INDICATEUR 3.1 Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- tableau id=p098-t233 pages=98 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée PAP 2019 | 2018 Réalisation | 2020 Cible PAP 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3405,10 +3333,8 @@ La réalisation 2018 est de 7,3 % pour les accueils sans hébergement. Cette moi
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p099-t255 pages=99 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -3425,10 +3351,8 @@ La réalisation 2018 est de 7,3 % pour les accueils sans hébergement. Cette moi
 | Total des AE consommées |  | 451 054 151 | 109 747 231 | 560 801 382 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p099-t482 pages=99 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -3450,10 +3374,8 @@ La réalisation 2018 est de 7,3 % pour les accueils sans hébergement. Cette moi
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p100-t255 pages=100 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -3467,10 +3389,8 @@ La réalisation 2018 est de 7,3 % pour les accueils sans hébergement. Cette moi
 | Total des AE consommées |  | 448 980 814 | 91 600 276 |  | 540 581 090 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p100-t444 pages=100 lignes="Prévision LFI 2017|Consommation 2017" -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -3487,10 +3407,8 @@ La réalisation 2018 est de 7,3 % pour les accueils sans hébergement. Cette moi
 <!-- p. 101 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 101 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p101-t237 pages=101 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3509,10 +3427,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p101-t551 pages=101 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2017 | Autorisations d’engagement › Prévues en LFI pour 2018 | Autorisations d’engagement › Ouvertes en 2018 | Crédits de paiement › Ouverts en 2017 | Crédits de paiement › Prévus en LFI pour 2018 | Crédits de paiement › Ouverts en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3526,10 +3442,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p102-t250 pages=102 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3538,40 +3452,32 @@ DÉCRETS DE TRANSFERT
 | Total |  | 44 100 |  | 44 100 |  | 2 000 000 |  | 2 000 000 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p102-t382 pages=102 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  |  |  | 173 000 |  | 173 000 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p102-t490 pages=102 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/03/2018 |  | 570 634 |  | 912 546 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p102-t598 pages=102 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2018 |  | 100 285 |  | 657 106 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p102-t707 pages=102 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3582,10 +3488,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 103 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeunesse et vie associative Programme n° 163 103 -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p103-t138 pages=103 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3600,10 +3504,8 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 | Total | 0 | 923 | 0 | 923 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p103-t341 pages=103 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3619,10 +3521,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2018 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2018.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
-
-<!-- tableau id=p104-t352 pages=104-105 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
+<!-- tableau id=p104-t352 pages=104-105 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -3656,10 +3557,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (11)
 <!-- p. 106 -->
 <!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p106-t148 pages=106 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p106-t148 pages=106 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2017 | Chiffrage initial pour 2018 | Chiffrage actualisé pour 2018 |
 | --- | --- | --- | --- |
@@ -3672,10 +3572,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p107-t224 pages=107 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3694,10 +3592,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p107-t479 pages=107 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3766,10 +3662,8 @@ Par ailleurs, compte tenu des reports de crédits de 2017 sur 2018 :
 
 - le montant de l’attribution de produits 2–2-00482 « produits de la vente des publications de l’INJEP » a été porté à 4 763 € en AE et en CP. Il n’y a pas eu de consommation de crédit sur cette attribution de produit en 2018.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p109-t293 pages=109 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3797,10 +3691,9 @@ Plusieurs mouvements de fongibilité ont été réalisés afin d’optimiser les
 <!-- p. 110 -->
 <!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p110-t165 pages=110 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p110-t165 pages=110 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3832,10 +3725,8 @@ Par ailleurs, 440 100 € d’AE et 460 100 € de CP ont été exécutés en 20
 <!-- p. 111 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 111 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p111-t161 pages=111 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3846,7 +3737,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p111-t403 pages=111 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3897,10 +3788,8 @@ Ce solde non couvert par des paiements au 31 décembre 2018, en hausse de 0,5 M�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Développement de la vie associative
-
 <!-- tableau id=p113-t220 pages=113 -->
-ACTION N° 01 Développement de la vie associative
+- **Titre** : ACTION N° 01 Développement de la vie associative
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3918,10 +3807,8 @@ L’écart constaté entre la LFI et l’exécution (-2,4 M€ en AE et 3,6 M€
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t684 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3948,10 +3835,8 @@ En effet, le ministère construit, en parallèle avec la caisse des dépôts et 
 
 En conséquence, parallèlement aux dépenses de fonctionnement réalisées par la DJEPVA (447 792 € en AE et 292 356 € en CP) pour la construction des systèmes d’information au sein de l’État, une convention (1 000 000 € en AE et 500 000 € en CP ont été exécutés) a été signée avec la Caisse des dépôts en toute fin de l’année 2018.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p114-t569 pages=114 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4006,10 +3891,8 @@ Ces dépenses constituent le solde des subventions de réserve parlementaire qui
 
 De même, 27 000 € de CP ont été soldés au titre des charges à payer sur la réserve parlementaire.
 
-### ACTION N° 02 Actions en faveur de la jeunesse et de l'éducation populaire
-
 <!-- tableau id=p116-t254 pages=116 -->
-ACTION N° 02 Actions en faveur de la jeunesse et de l'éducation populaire
+- **Titre** : ACTION N° 02 Actions en faveur de la jeunesse et de l'éducation populaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4030,10 +3913,8 @@ L’écart constaté entre la LFI et l’exécution (-1,95 M€ en CP) s’expli
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p117-t271 pages=117 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4092,10 +3973,8 @@ Le ministère a financé l’organisation des examens et des certifications (log
 
 Le ministère est l’autorité nationale pour le programme européen « Erasmus+ » pour les secteurs Jeunesse & Sport» et doit, à ce titre, faire auditer annuellement les comptes de l’agence Agence « Erasmus+ Jeunesse & Sport » par un organisme indépendant qui travaille selon les procédures définies par la Commission européenne. Il assume par ailleurs le remboursement des frais d’animation régionale assurée par les services déconcentrés dans ce cadre.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p118-t592 pages=118 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4170,10 +4049,8 @@ Comme indiqué supra (dépenses de fonctionnement), les dépenses visant au dév
 <!-- p. 121 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Jeunesse et vie associative Programme n° 163 121 -->
 
-### ACTION N° 04 Développement du service civique
-
 <!-- tableau id=p121-t175 pages=121 -->
-ACTION N° 04 Développement du service civique
+- **Titre** : ACTION N° 04 Développement du service civique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4191,10 +4068,8 @@ Les crédits nécessaires au développement du service civique ont été exécut
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p121-t658 pages=121 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4209,10 +4084,8 @@ Une subvention pour charges de service public de 443,3 M€ a été versée au b
 
 Des éléments complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p122-t190 pages=122 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4228,10 +4101,9 @@ Des crédits à hauteur de 1,3 M€ ont été mis à disposition des directions 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p123-t233 pages=123 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p123-t233 pages=123 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4249,10 +4121,8 @@ Aucun crédit n’a été alloué à ces opérateurs par dotation en fonds propr
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p123-t605 pages=123 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur › ETPT | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2018 (3) › ETPT rémunérés par ce programme (2) | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › sous plafond | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › hors plafond | Prévision 2018 (3) › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2018 › ETPT rémunérés par ce programme (2) | Réalisation 2018 › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2018 › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2018 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4265,10 +4135,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 124 -->
 <!-- entete-page: 124 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2018 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p124-t138 pages=124 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -4317,10 +4185,9 @@ Fin 2018, près de 345 000 volontaires ont réalisé une mission d’engagement 
 
 Les anciens volontaires tirent en effet un bilan très positif du dispositif : 86 % se déclarent satisfaits de cette expérience. (source : données collectées annuellement par l’Agence du Service civique auprès des jeunes ayant terminé leur mission et enquête IFOP novembre 2017)
 
-### FINANCEMENT DE L’État
-
-<!-- tableau id=p126-t298 pages=126 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’État
+<!-- tableau id=p126-t298 pages=126 -->
+- **Titre** : FINANCEMENT DE L’État
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 (RAP) › Autorisations d’engagement | Réalisation 2017 (RAP) › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | Réalisation 2018 › Autorisations d’engagement | Réalisation 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4340,7 +4207,7 @@ Le respect, par l’Agence du service civique, de l’enveloppe qui lui avait é
 (en milliers d’euros)
 
 <!-- tableau id=p126-t615 pages=126 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 | Charges | Budget initial 2018 | Compte financier (1) 2018 | Produits | Budget initial 2018 | Compte financier (1) 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -4361,7 +4228,7 @@ Compte de résultat
 <!-- entete-page: PLR 2018 OPÉRATEURS Jeunesse et vie associative Programme n° 163 127 -->
 
 <!-- tableau id=p127-t138 pages=127 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4417,8 +4284,9 @@ Concernant les autres dépenses de fonctionnement de service civique, l’écart
 
 Avertissement
 
-<!-- tableau id=p128-t235 pages=128 unite="(en milliers d’euros)" lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p128-t235 pages=128 lignes="Budget initial 2018|Compte de résultat 2018 (1)" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4469,10 +4337,9 @@ La ventilation plus précise des dépenses par destination est la suivante :
 
 - Le financement des projets éligibles dans le cadre du programme Erasmus + Jeunesse et sport a été assuré à hauteur de 19,7 M€ en AE et 15,7 M€ en CP. Par ailleurs les autres projets européens (PEJA, SALTO) ont nécessité 0,4 M€ en AE et en CP. Ces dépenses sont budgétées pour l’essentiel à hauteur des recettes versées par l’Union européenne. S’agissant des activités européennes, l’ajustement des dépenses, notamment en CP résulte d’une part de la réalisation d’un nombre d’activités moins important que prévu (paiement à échéance) et d’autre part de la réception avec un décalage temporel important des factures émanant de prestataires situés dans la zone Euro-méditerannée.
 
-### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p129-t410 pages=129 unite="(en milliers d’euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p129-t410 pages=129 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d’euros)
 
 | Dépenses | Budget initial 2018 › AE | Budget initial 2018 › CP | Compte financier 2018 (1) › AE | Compte financier 2018 (1) › CP |
 | --- | --- | --- | --- | --- |
@@ -4484,7 +4351,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Charges de pensions civiles globales | 615 | 615 | 495 | 495 |
 <!-- /tableau -->
 
-<!-- tableau id=p129-t537 pages=129 unite="(en milliers d’euros)" -->
+<!-- tableau id=p129-t537 pages=129 -->
+- **Unité** : (en milliers d’euros)
+
 | Recettes | Budget initial 2018 | Compte financier 2018 (1) |
 | --- | --- | --- |
 | Recettes globalisées | 428 277 | 443 354 |
@@ -4515,10 +4384,9 @@ L’écart constaté (15 M€) entre le montant de la subvention pour charge de 
 
 En dépenses, la quasi-intégralité du budget concerne directement le Service Civique : indemnisation des jeunes et couverture sociale, frais de gestion de l’Agence du service civique (ASC), promotion et développement du Service Civique, développement qualitatif et quantitatif, animation territoriale et contrôle. Aussi, compte tenu des perspectives de développement du service civique constatées dès la fin du 1 er semestre 2018, des ressources budgétaires complémentaires permettant d’assurer la prise en charge de davantage de jeunes ont été allouées en budget rectificatif n° 2. Celui-ci s’élevait à 521 M€ en autorisations d’engagement (+7 % par rapport au BI) et 517 M€ en crédits de paiement (+5 %), pour des recettes de 462 M€, portant ainsi le solde budgétaire à -55 M€. Ce sont finalement 139 744 jeunes (chiffre non stabilisé) qui auront accompli un service civique en 2018. Le solde budgétaire s’établit à  -43,8 M€.
 
-### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p130-t342 pages=130 unite="(en milliers d’euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p130-t342 pages=130 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d’euros)
 
 | Besoins | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
@@ -4534,7 +4402,9 @@ En dépenses, la quasi-intégralité du budget concerne directement le Service C
 | Total des besoins | 49 180 | 46 105 |
 <!-- /tableau -->
 
-<!-- tableau id=p130-t523 pages=130 unite="(en milliers d’euros)" -->
+<!-- tableau id=p130-t523 pages=130 -->
+- **Unité** : (en milliers d’euros)
+
 | Financement | Budget initial 2018 | Compte financier 2018 |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -4551,10 +4421,9 @@ En dépenses, la quasi-intégralité du budget concerne directement le Service C
 <!-- p. 131 -->
 <!-- entete-page: PLR 2018 OPÉRATEURS Jeunesse et vie associative Programme n° 163 131 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p131-t149 pages=131 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p131-t149 pages=131 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | Prévision 2018 (2) | Réalisation 2018 |
 | --- | --- | --- | --- |
@@ -4576,10 +4445,8 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 # Jeux olympiques et paralympiques 2024
 
-### PROGRAMME 350
-
 <!-- tableau id=p133-t291 pages=133 -->
-PROGRAMME 350
+- **Titre** : PROGRAMME 350
 
 | JEUX OLYMPIQUES ET PARALYMPIQUES 2024 |  |
 | --- | --- |
@@ -4635,10 +4502,8 @@ En outre, chaque CA donne l’occasion de présenter l’État d’avancement de
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p136-t255 pages=136 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- |
@@ -4654,10 +4519,8 @@ En outre, chaque CA donne l’occasion de présenter l’État d’avancement de
 | Total des AE consommées | 58 000 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p136-t512 pages=136 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- |
@@ -4676,10 +4539,8 @@ En outre, chaque CA donne l’occasion de présenter l’État d’avancement de
 <!-- p. 137 -->
 <!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Jeux olympiques et paralympiques 2024 Programme n° 350 137 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p137-t237 pages=137 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2017 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Consommées en 2018 (*) | Crédits de paiement › Consommés en 2017 (*) | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Consommés en 2018 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4699,20 +4560,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p138-t274 pages=138 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2018 |  |  |  | 960 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p138-t383 pages=138 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4724,10 +4581,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p139-t224 pages=139 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4747,10 +4602,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 La sous exécution de 0,96 M€ en CP correspond aux crédits ouverts par le décret de virement n° 2018-1109 du 10 décembre 2018, qui n’ont pas pu être mis en paiement à la SOLIDEO avant la fin de gestion 2018. Ces crédits ont été reportés sur la gestion 2019.
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p139-t569 pages=139 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4772,10 +4625,8 @@ Le programme a bénéficié du décret n°2018-1109 de virement du 10 décembre 
 
 Ce décret de virement était justifié par les besoins d’acquisition de foncier sur le secteur du village olympique, apparus en fin d’année 2018.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p140-t256 pages=140 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4791,10 +4642,8 @@ Les crédits initialement mis en réserve, correspondant à 3 % de la LFI, ont �
 <!-- p. 141 -->
 <!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Jeux olympiques et paralympiques 2024 Programme n° 350 141 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p141-t161 pages=141 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -4805,7 +4654,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p141-t403 pages=141 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4837,10 +4686,8 @@ Les restes à payer de 2018, pour 10 M€, seront payés en 2019. Ils correspond
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Société de livraison des ouvrages olympiques et paralympiques
-
 <!-- tableau id=p143-t220 pages=143 -->
-ACTION N° 01 Société de livraison des ouvrages olympiques et paralympiques
+- **Titre** : ACTION N° 01 Société de livraison des ouvrages olympiques et paralympiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4850,10 +4697,8 @@ ACTION N° 01 Société de livraison des ouvrages olympiques et paralympiques
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p143-t375 pages=143 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |

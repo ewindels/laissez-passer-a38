@@ -57,7 +57,6 @@ errata: []
 # PLFSS 2026
 
 <!-- p. 4 -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 3 -->
 
 # SOMMAIRE
 
@@ -93,7 +92,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 4 • PLFSS 2026 - Annexe 3 -->
 
 <!-- sommaire -->
   - 3. L’année 2025 marque la fin des reprises de dette décidées en 2020 — p. 44
@@ -104,7 +102,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 5 • PLFSS 2026 - Annexe 3 -->
 
 # INTRODUCTION
 
@@ -132,7 +129,6 @@ Enfin, une dernière partie (partie 5) apporte des précisions méthodologiques 
 
 <!-- p. 7 -->
 <!-- entete-page: Les prévisions rectifiées pour l’exercice 2025 -->
-<!-- pied-page: 6 • PLFSS 2026 - Annexe 3 -->
 
 ## PARTIE 1 - Les prévisions rectifiées pour l’exercice 2025
 
@@ -156,7 +152,6 @@ Les produits ralentiraient (+2,4% en 2025 après +4,6% en 2024) sous l’effet d
 
 <!-- p. 8 -->
 <!-- entete-page: Les prévisions rectifiées pour l’exercice 2025 -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 7 -->
 
 2024) que pour l’inflation (+1,0% au sens de l’IPC, après +1,8% en 2024) et l’activité (+0,7% de croissance du PIB en volume après +1,1% en 2024).
 
@@ -176,12 +171,9 @@ Pour ce qui est des dépenses, l’ONDAM 2025 anticipé est conforme à l’obje
 
 <!-- p. 9 -->
 <!-- entete-page: Les prévisions rectifiées pour l’exercice 2025 -->
-<!-- pied-page: 8 • PLFSS 2026 - Annexe 3 -->
-
-###### Tableau 2 ● Principaux écarts à la LFSS pour 2025 (Md€)
 
 <!-- tableau id=p009-t204 pages=9 -->
-Tableau 2 ● Principaux écarts à la LFSS pour 2025 (Md€)
+- **Titre** : Tableau 2 ● Principaux écarts à la LFSS pour 2025 (Md€)
 
 |  | 2024 | 2025 (p) |
 | --- | --- | --- |
@@ -210,13 +202,12 @@ Tableau 2 ● Principaux écarts à la LFSS pour 2025 (Md€)
 | Autres (y compris gestion administrative, recours contre tiers) | 0,2 | -0,1 |
 | Ensemble des révisions | 2,9 | -0,9 |
 | Soldes actualisés CCSS sept 2025/PLFSS 2026 | -15,3 | -23,0 |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A).
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A).
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: Les prévisions pour l’exercice 2026 -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 9 -->
 
 ## PARTIE 2 - Les prévisions pour l’exercice 2026
 
@@ -228,10 +219,8 @@ L’hypothèse de croissance du produit intérieur brut (PIB) retenue pour 2026 
 
 Le tableau ci-dessous détaille les principaux éléments retenus pour l’élaboration des prévisions de recettes et des objectifs de dépenses décrits dans la présente annexe :
 
-###### Tableau 3 ● Principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe
-
 <!-- tableau id=p010-t316 pages=10 -->
-Tableau 3 ● Principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe
+- **Titre** : Tableau 3 ● Principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe
 
 |  | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- |
@@ -242,7 +231,7 @@ Tableau 3 ● Principaux éléments retenus pour l’élaboration des prévision
 | › Revalorisations au 1er avril en moyenne annuelle** | 3,9% | 2,4% | 0,4% |
 | › ONDAM*** | 3,3% | 3,6% | 1,6% |
 
-* Masse salariale du secteur privé hors prime exceptionnelle de pouvoir d’achat et prime de partage de la valeur ajoutée. En incluant ces éléments de rémunération, la progression de la masse salariale s’est élevée à 2,8% en 2024. En 2025, la prime de partage de la valeur ajoutée se stabiliserait à un niveau proche de son niveau de 2024, malgré son assujettissement à certains prélèvements sociaux, si bien qu’il n’y a pas de déformation attendue à ce titre. ** Évolutions incluant, pour l’année 2026, les effets en moyenne annuelle d’un gel de l’ensemble des prestations sociales. *** Évolution de l’ONDAM, y compris dépenses de crise sanitaire. Sans prise en compte de ces dépenses, l’évolution de l’ONDAM est de 3,5% en 2024.
+- **Note** : * Masse salariale du secteur privé hors prime exceptionnelle de pouvoir d’achat et prime de partage de la valeur ajoutée. En incluant ces éléments de rémunération, la progression de la masse salariale s’est élevée à 2,8% en 2024. En 2025, la prime de partage de la valeur ajoutée se stabiliserait à un niveau proche de son niveau de 2024, malgré son assujettissement à certains prélèvements sociaux, si bien qu’il n’y a pas de déformation attendue à ce titre. ** Évolutions incluant, pour l’année 2026, les effets en moyenne annuelle d’un gel de l’ensemble des prestations sociales. *** Évolution de l’ONDAM, y compris dépenses de crise sanitaire. Sans prise en compte de ces dépenses, l’évolution de l’ONDAM est de 3,5% en 2024.
 <!-- /tableau -->
 
 ### 2. Trajectoire globale des comptes sociaux après les mesures du PLFSS 2026
@@ -257,7 +246,6 @@ Le PLFSS pour 2026 prévoit des mesures venant réduire les dépenses des régim
 
 <!-- p. 11 -->
 <!-- entete-page: Les prévisions pour l’exercice 2026 -->
-<!-- pied-page: 10 • PLFSS 2026 - Annexe 3 -->
 
 Hors du champ de l’ONDAM, le PLFSS pour 2026 prévoit de ne pas revaloriser les montants de l’ensemble des prestations sociales indexées selon les modalités prévues par l’article L. 161-25 du code de la sécurité sociale par rapport à 2025. Cela inclut notamment les pensions de retraite de droit propre et dérivé, les pensions d’invalidité et de capital décès, les rentes et indemnités en capital versées aux victimes d’un AT-MP, les prestations familiales (PAJE, AF, CF, ASF, ARS, AFDE, AJPP, PARS), les prestations d’autonomie (AEEH, AJPA) ainsi que les prestations de solidarité (ASPA/ASI, RSA, PA, AAH, ASS, RSO, AVFS, et autres aides sociales de l’État telles que l’allocation simple d’aide sociale aux personnes âgées), etc.
 
@@ -277,7 +265,6 @@ Le tableau d’équilibre financier pour 2026 tient compte par ailleurs d’une 
 
 <!-- p. 12 -->
 <!-- entete-page: Les prévisions pour l’exercice 2026 -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 11 -->
 
 Le PLFSS pour 2026 prévoit également la rétrocession à l’État des économies générées par la mesure de la LFSS 2025 de réduction des seuils en-deçà desquels s’appliquaient les réductions de taux de cotisation d’assurance maladie et d’allocations familiales (1,6 Md€). Le gain de cette mesure ayant été initialement affecté à la CNAV et à la CNAM pour l’année 2025 et, de manière conventionnelle, pris en compte dans la trajectoire pluriannuelle à compter de 2026, le solde de ces deux branches sera dégradé à hauteur de 0,8 Md€ chacune à compter de 2026 par rapport à la trajectoire prévue dans l’annexe à la LFSS 2025. Un transfert de 0,8 Md€ sera opéré de la CNAV vers la CNAM, tandis que la fraction de la TVA qui est affectée à cette dernière sera réduite à ce titre pour un montant égal au total des économies réalisées.
 
@@ -289,7 +276,6 @@ Enfin, le PLFSS comprend diverses mesures spécifiques à chacune des branches. 
 
 <!-- p. 13 -->
 <!-- entete-page: Les prévisions pour l’exercice 2026 -->
-<!-- pied-page: 12 • PLFSS 2026 - Annexe 3 -->
 
 <!-- tableau id=p013-t068 pages=13 -->
 | Tableau 4 ● Tableau d’équilibre financier pour 2026 (en Md€) | - Tableau 4<br>- Tableau d’équilibre financier pour 2026 (en Md€) | - Tableau 4<br>- Tableau d’équilibre financier pour 2026 (en Md€) |
@@ -307,13 +293,12 @@ Enfin, le PLFSS comprend diverses mesures spécifiques à chacune des branches. 
 | › | Rétrocession à la CNAM du gain réduction des niches sur les compléments de salaire (via TS) 1,2 -1,2 0,0 Rétrocession à l’Etat à compter de 2026 des économies sur les AG issus de la LFSS 2025 (Via TS) 0,8 -0,8 0,0 Neutralisation des impacts par branche du nouveau dispositif RGDU issu de la LFSS 2025 (via TS) -2,5 2,3 0,2 0,0 Neutralisation des impacts par branche du nouveau dispositif RGDU issu de la LFSS 2025 (via TSCA) 1,5 -1,5 0,0 Neutralisation des impacts par branche du nouveau dispositif RGDU issu de la LFSS 2025 (via TVS) 1,0 -1,0 0,0 Neutralisation des impacts par branche du nouveau dispositif RGDU issu de la LFSS 2025 (via prélèvements sur stock-options) 1,6 -1,6 0,0 Rétrocession des gains de la mesure d’économie supplémentaire sur la RGDU à compter de 2026 (via TS) 0,5 -0,5 0,0 0,0 Rétrocession des gains de la mesure d’économie supplémentaire sur la RGDU à compter de 2026 (via prélèvements sur stock-options) 0,1 -0,1 0,0 Rétrocession des gains de la mesure d’économie supplémentaire sur la RGDU à compter de 2026 (via contribution sur paris/jeux) 0,2 -0,2 0,0 Réaffectation de 0,69 pt de CSG remplacement de la CNAF à la CNAM 1,4 -1,4 0,0 |  |
 | › | Effets induits des mesures sur le solde financier 0,1 0,01 0,01 -0,01 -0,002 0,1 |  |
 |  | Solde après-mesures -12,5 -1,0 -3,0 0,7 -1,7 -17,5 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A).
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A).
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: Les prévisions pour l’exercice 2026 -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 13 -->
 
 #### 2.2. Prévisions de recettes et de dépenses de l’ensemble des régimes de base pour 2026
 
@@ -339,12 +324,9 @@ Le solde de la branche autonomie continuerait d’être négatif (-1,7 Md€), l
 
 <!-- p. 15 -->
 <!-- entete-page: Les prévisions pour l’exercice 2026 -->
-<!-- pied-page: 14 • PLFSS 2026 - Annexe 3 -->
-
-###### Tableau 5 ● Charges et produits nets des régimes de base, par branche, en 2026 (en milliards d’euros) et évolution par rapport à 2025
 
 <!-- tableau id=p015-t084 pages=15 -->
-Tableau 5 ● Charges et produits nets des régimes de base, par branche, en 2026 (en milliards d’euros) et évolution par rapport à 2025
+- **Titre** : Tableau 5 ● Charges et produits nets des régimes de base, par branche, en 2026 (en milliards d’euros) et évolution par rapport à 2025
 
 |  | Maladie | Vieillesse | Famille | AT-MP | Autonomie | Régimes de base | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -381,13 +363,12 @@ Tableau 5 ● Charges et produits nets des régimes de base, par branche, en 202
 | › Produits financiers | 0,0 | 0,6 | 0,1 | 0,1 | 0,0 | 0,9 | -0,1% |
 | › Produits divers | 17,3 | 0,5 | 0,8 | 0,6 | 0,0 | 19,2 | 9,1% |
 | RESULTAT NET | -12,5 | -3,0 | 0,7 | -1,0 | -1,7 | -17,5 |  |
-<!-- /tableau -->
 
-Source : Direction de la Sécurité sociale (SDEPF/6A).
+- **Source** : Direction de la Sécurité sociale (SDEPF/6A).
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: Les prévisions pour l’exercice 2026 -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 15 -->
 
 #### 2.3. Schéma de la répartition des impositions affectées à la sécurité sociale en 2025
 
@@ -397,7 +378,6 @@ Ce schéma est à lire en lien avec le tableau de répartition des impositions a
 
 <!-- p. 17 -->
 <!-- entete-page: Les prévisions pour l’exercice 2026 v ersement à (solde après l'ANSP) Prélèvements sur les jeux et paris en ligne 259 ANSP En millions d'euros -->
-<!-- pied-page: 16 • PLFSS 2026 - Annexe 3 -->
 
 5% dans la limite de 5 M€
 
@@ -621,7 +601,6 @@ Contribution tarifaire d'acheminement 1 855
 
 <!-- p. 18 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 17 -->
 
 ## PARTIE 3 - Les relations financières entre la sécurité sociale et les autres administrations publiques
 
@@ -655,12 +634,9 @@ L’année 2023 a marqué un retour à une évolution à la hausse du montant de
 
 <!-- p. 19 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: 18 • PLFSS 2026 - Annexe 3 -->
-
-###### Tableau 16 ● Évolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
 
 <!-- tableau id=p019-t106 pages=19 -->
-Tableau 16 ● Évolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
+- **Titre** : Tableau 16 ● Évolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
 
 | Prestations versées | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -671,11 +647,10 @@ Tableau 16 ● Évolution des montants des prestations versées par les organism
 | FNAL | 17,0 | 17,0 | 16,0 | 15,7 | 15,9 | 16,3 |
 | ALT | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Total | 38,7 | 39,7 | 39,3 | 38,6 | 40,4 | 41,9 |
+
+- **Source** : DSS
+- **Note** : Le montant de l’ASI est connu mais non significatif à l’échelle du milliard d’euros.
 <!-- /tableau -->
-
-Source : DSS
-
-Note : Le montant de l’ASI est connu mais non significatif à l’échelle du milliard d’euros.
 
 La gestion et le versement de ces prestations donnent lieu, lorsque cela est prévu par les textes, à des frais de gestion à la charge de l’État, dont le montant peut varier en fonction des prestations.
 
@@ -697,16 +672,13 @@ La transposition dans les régimes spéciaux des réformes des retraites success
 
 <!-- p. 20 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 19 -->
 
 Seule la subvention versée à la SNCF est mentionnée dans l’état annuel des dettes et créances entre l’État et la sécurité sociale. En effet, seule cette subvention est définie en droit comme une subvention d’équilibre1, à la différence des autres, qui ont cependant de facto pour rôle d’assurer leur équilibre dans des conditions analogues.
 
 ###### Tableau 17 ● Subventions d’équilibre de l’État versées ou à verser aux régimes spéciaux entre
 
-###### 2022 et 2026 (en M€)
-
 <!-- tableau id=p020-t159 pages=20 -->
-2022 et 2026 (en M€)
+- **Titre** : 2022 et 2026 (en M€)
 
 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 | 2018 2019 2020 2021 2022 2023 2024 LFI2025 PLF2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -717,9 +689,9 @@ Seule la subvention versée à la SNCF est mentionnée dans l’état annuel des
 | Subvention versée à la caisse SNCF | 3 408,0 | 3 249,6 | 3 342,0 | 3 272,5 | 3 238,0 | 3 245,8 | 3 316,6 | 3 229,4 | 3 225,8 |
 | Subvention versée à la caisse RATP | 712,3 | 679,9 | 732,1 | 737,0 | 778,0 | 809,8 | 874,8 | 890,7 | 885,6 |
 | Total régimes spéciaux | 6 266,3 | 6 005,1 | 6 096,7 | 5 948,8 | 5 911,5 | 5 916,0 | 6 022,2 | 5 880,3 | 5 872,6 |
-<!-- /tableau -->
 
-Source : PAP/RAP PLF 2026
+- **Source** : PAP/RAP PLF 2026
+<!-- /tableau -->
 
 #### 1.2. Les garanties de la neutralité financière des relations entre l’État et la sécurité sociale
 
@@ -745,7 +717,6 @@ Société nationale des chemins de fer français.
 
 <!-- p. 21 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: 20 • PLFSS 2026 - Annexe 3 -->
 
 -Des conventions financières entre l’ACOSS et l’État qui garantissent les échéances des versements au cours de l’année des crédits de compensation ouverts en loi de finances.
 
@@ -763,10 +734,8 @@ Concernant les prestations, la hausse du taux de couverture très légèrement a
 
 En 2024, le montant des remboursements de l’État prévus en LFI permettait de couvrir 97 % du coût des prestations gérées par la sécurité sociale pour le compte de l’État. Le « taux de couverture final » est calculé postérieurement à l’adoption de la loi de finances de fin de gestion (LFG), et tient compte des annulations ou des ouvertures éventuelles de crédits supplémentaires en décret d’avance ou en LFG afin de financer les dépenses de l’exercice. Ce taux est de 99,5 % au 31 décembre 2024. Autrement dit, les versements de l’État en fin d’exercice n’ont pas permis une couverture totale des coûts supportés par la sécurité sociale, ce qui alimente la  dette de l’État à hauteur de 249,5 M€ au titre des prestations.
 
-###### Tableau 18 ● Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
-
 <!-- tableau id=p021-t506 pages=21 -->
-Tableau 18 ● Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
+- **Titre** : Tableau 18 ● Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
 
 | Coût des prestations et taux de couverture En Md€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -775,11 +744,10 @@ Tableau 18 ● Taux de couverture des dépenses de prestations versées par les 
 | Taux de couverture LFI | 98% | 89% | 87% | 100% | 84% | 101% | 97% |
 | › Remboursements de l’État réalisés | 34,3 | 38,8 | 42,7 | 42,5 | 42,1 | 42,8 | 43,8 |
 | Taux de couverture final | 100% | 100% | 100% | 107% | 94% | 101% | 100% |
+
+- **Source** : DSS
+- **Lecture** : Le périmètre retenu pour le calcul est celui de l’AAH, de l’ASI, de l’AME, du FNSA, de la prime d’activité (à compter de 2016), du FNAL et de l’ALT. Le coût des mesures correspond aux montants des dépenses exposées par les organismes de sécurité sociale pour le service des prestations mentionnées ci-dessus. Les remboursements de l’État prévus en LFI correspondent aux dotations prévues en LFI et les remboursements de l’État réalisés correspondent aux versements aux régimes effectués par l'État au titre de l'exercice comprenant les versements faits en application de la loi de finances rectificative (LFR) de l’année. Cela n’intègre pas en revanche les éventuelles opérations exceptionnelles d’apurement des dettes, comme celle réalisée fin 2015.
 <!-- /tableau -->
-
-Source : DSS
-
-Note de lecture : Le périmètre retenu pour le calcul est celui de l’AAH, de l’ASI, de l’AME, du FNSA, de la prime d’activité (à compter de 2016), du FNAL et de l’ALT. Le coût des mesures correspond aux montants des dépenses exposées par les organismes de sécurité sociale pour le service des prestations mentionnées ci-dessus. Les remboursements de l’État prévus en LFI correspondent aux dotations prévues en LFI et les remboursements de l’État réalisés correspondent aux versements aux régimes effectués par l'État au titre de l'exercice comprenant les versements faits en application de la loi de finances rectificative (LFR) de l’année. Cela n’intègre pas en revanche les éventuelles opérations exceptionnelles d’apurement des dettes, comme celle réalisée fin 2015.
 
 Parallèlement, en 2024, le taux de couverture initial des exonérations ciblées était également de 91 %. La loi de fin de gestion a permis des ouvertures de crédits mais a également imposé des annulations de crédits budgétaires sur certains des programmes porteurs de dispositifs. Le taux final de couverture a atteint 96 %, néanmoins en-deçà du niveau cible de 100 % et ne garantissant pas stricto sensu le principe de neutralité financière des relations entre l’Etat et la sécurité sociale.
 
@@ -787,12 +755,9 @@ Parallèlement, en 2024, le taux de couverture initial des exonérations ciblée
 
 <!-- p. 23 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: 22 • PLFSS 2026 - Annexe 3 -->
-
-###### Tableau 19 ● Taux de couverture des mesures ciblées d’exonérations (en Md€)
 
 <!-- tableau id=p023-t091 pages=23 -->
-Tableau 19 ● Taux de couverture des mesures ciblées d’exonérations (en Md€)
+- **Titre** : Tableau 19 ● Taux de couverture des mesures ciblées d’exonérations (en Md€)
 
 | Mesures d'exonérations et taux de couverture En Md€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -801,9 +766,9 @@ Tableau 19 ● Taux de couverture des mesures ciblées d’exonérations (en Md�
 | Taux de couverture LFI | 103% | 103% | 100% | 92% | 103% | 114% | 94% | 75% | 91% | 91% |
 | › Remboursements de l’État réalisés | 3,3 | 3,6 | 6,1 | 6,3 | 5,9 | 9,4 | 9,8 | 7,0 | 6,6 | 6,6 |
 | Taux de couverture final | 98% | 98% | 98% | 96% | 103% | 116% | 94% | 91% | 100% | 96% |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 Les remboursements de l’État réalisés correspondent aux montants des compensations d’exonérations effectivement versées aux régimes de base intégrant les versements effectués sur les dotations votées en LFI et les abondements éventuels votés en LFR. L’ensemble est retracé dans l’état annuel des sommes restant dues par l’État aux régimes obligatoires de base (cf. supra).
 
@@ -825,7 +790,6 @@ Pour l’exercice 2024, la « situation nette », qui correspond à la somme de 
 
 <!-- p. 24 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 23 -->
 
 Plus précisément, le niveau de dette cumulée résulte de la situation nette par catégorie de dispositifs suivante (les montants positifs désignent une dette de l’État à l’égard de la sécurité sociale, les montant négatifs, une créance) :
 
@@ -833,12 +797,9 @@ Plus précisément, le niveau de dette cumulée résulte de la situation nette p
 
 <!-- p. 25 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: 24 • PLFSS 2026 - Annexe 3 -->
-
-###### Tableau 20 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par caisse ou régime (en €)
 
 <!-- tableau id=p025-t094 pages=25 -->
-Tableau 20 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par caisse ou régime (en €)
+- **Titre** : Tableau 20 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par caisse ou régime (en €)
 
 | NOM DU RÉGIME | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'État pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
 | --- | --- | --- | --- | --- | --- |
@@ -868,16 +829,14 @@ Tableau 20 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2
 | ›› AUTRES REGIMES | 152 831 631,51 € | -21 243 622,83 € | 5 163 093 696,21 € | 5 063 815 711,24 € | 273 353 239,31 € |
 | TOTAL GENERAL | -147 241 839,50 € | -101 637 421,95 € | 54 804 347 423,88 € | 54 014 832 476,38 € | 743 910 529,95 € |
 | Les régimes suivants ne présentant aucun flux avec l'Etat, ils ne sont pas présents dans cet Etat semestriel : Caisse de retraite de l'Opéra de Paris, Caisse de retraite des personnels de la commédie française et CAMIEG |  |  |  |  |  |
-<!-- /tableau -->
 
-Note de lecture : Les montants positifs désignent une dette de l’État vis-à-vis des organismes de sécurité sociale. À l’inverse, les montants négatifs désignent une créance de l’État.
+- **Lecture** : Les montants positifs désignent une dette de l’État vis-à-vis des organismes de sécurité sociale. À l’inverse, les montants négatifs désignent une créance de l’État.
+<!-- /tableau -->
 
 ###### 1.2.4.2. Évolution de la situation nette de l’État arrêtée au 31 décembre 2024 par catégorie de dispositifs
 
-###### Tableau 21 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par dispositif (en €)
-
 <!-- tableau id=p025-t632 pages=25 -->
-Tableau 21 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par dispositif (en €)
+- **Titre** : Tableau 21 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2024 et antérieurs, par dispositif (en €)
 
 | DISPOSITIFS | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
 | --- | --- | --- | --- | --- | --- |
@@ -892,7 +851,6 @@ Tableau 21 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2
 
 <!-- p. 26 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 25 -->
 
 <!-- tableau id=p026-t054 pages=26-28 -->
 | DISPOSITIFS | P r o g r a m m e | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) |
@@ -1030,11 +988,9 @@ Tableau 21 ● Situation arrêtée au 31 décembre 2024 au titre des exercices 2
 
 <!-- p. 28 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 27 -->
 
 <!-- p. 29 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: 28 • PLFSS 2026 - Annexe 3 -->
 
 ### 2. Les relations financières entre la sécurité sociale et les autres collectivités publiques
 
@@ -1068,7 +1024,6 @@ Cette régularisation fait l’objet d’une facture, adressée par la Caf au D�
 
 <!-- p. 30 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 29 -->
 
 Lors de la création du RSA, en juin 2009, une avance de trésorerie par les conseils départementaux aux CAF a été mise en place. L’avance est une déclinaison du principe de neutralité financière du dispositif RSA lié au décalage d’un mois entre le règlement par la CAF aux allocataires et le remboursement par le conseil départemental le mois suivant.
 
@@ -1102,7 +1057,6 @@ En miroir de la recentralisation opérée en Outre-Mer, les dépenses de prestat
 
 <!-- p. 31 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: 30 • PLFSS 2026 - Annexe 3 -->
 
 L’article 32 de la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et la simplification de l’action publique locale a ouvert une seconde vague de candidature à l’expérimentation, prolongeant jusqu’au 30 juin 2022 la période de candidature dans les mêmes conditions que celles fixées par la loi de finances pour 2022, pour une entrée dans l’expérimentation au 1er janvier 2023. Le département de l’Ariège a été retenue à ce titre pour intégrer l’expérimentation.
 
@@ -1128,7 +1082,6 @@ Les organismes de recouvrement du régime général et de la MSA assurent la col
 
 <!-- p. 32 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 31 -->
 
 ###### 3/ Enfin, la branche recouvrement recouvre également des cotisations et contributions sociales pour le compte de diverses entités publiques ou assimilées, en dehors des organismes de protection sociale. A titre principal :
 
@@ -1154,7 +1107,6 @@ o en janvier 2022, pour ce qui concerne la contribution à la formation professi
 
 <!-- p. 33 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres administrations publiques -->
-<!-- pied-page: 32 • PLFSS 2026 - Annexe 3 -->
 
 -les cotisations, prélèvements et majorations dus au Centre national de la fonction publique territoriale (CNFPT) au titre de la formation sont recouvrés par les URSSAF, depuis le 1er janvier 2019. Les montants recouvrés représentent 0,49 Md€ en 2024 (contre 0,47 Md€ en 2023); cette hausse de 4,9% s ‘explique par l’augmentation de l’assiette des cotisations ;
 
@@ -1170,7 +1122,6 @@ Un dispositif analogue est prévu à l’article 13 de la LFSS 2024 au bénéfic
 
 <!-- p. 34 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 33 -->
 
 ## PARTIE 4 - Le recours à l’emprunt
 
@@ -1200,7 +1151,6 @@ Le chapitre du code de la sécurité sociale relatif à la gestion des risques f
 
 <!-- p. 35 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: 34 • PLFSS 2026 - Annexe 3 -->
 
 Le recours à ces ressources externes vient en complément des avances ou prêts pouvant être consentis par voie conventionnelle entre divers régimes ou organismes du champ de la protection sociale dans le cadre d’une politique de mutualisation des trésoreries publiques qui permet une gestion plus efficiente de la trésorerie, notamment sociale, et limite les coûts et risques associés à l’endettement sur les marchés pour les administrations publiques dans leur ensemble. Le recours à des ressources non permanentes est autorisé en tant que moyen subsidiaire.
 
@@ -1222,7 +1172,6 @@ Le recours des caisses de sécurité sociale concernées aux instruments bancair
 
 <!-- p. 36 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 35 -->
 
 ###### Encadré 6 ● La gestion de trésorerie de l’ACOSS
 
@@ -1242,7 +1191,6 @@ Afin de limiter ses charges financières nettes, l’ACOSS est également autori
 
 <!-- p. 37 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: 36 • PLFSS 2026 - Annexe 3 -->
 
 ###### Encadré 7 ● La gestion du risque de liquidité par l’ACOSS
 
@@ -1284,12 +1232,9 @@ Le point bas annuel évalué en « brut », qui prend en compte les financements
 
 <!-- p. 38 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 37 -->
-
-###### Tableau 22● Plafonds des autorisations de recours aux ressources non permanentes accordées à l’ACOSS depuis 2019
 
 <!-- tableau id=p038-t136 pages=38 -->
-Tableau 22● Plafonds des autorisations de recours aux ressources non permanentes accordées à l’ACOSS depuis 2019
+- **Titre** : Tableau 22● Plafonds des autorisations de recours aux ressources non permanentes accordées à l’ACOSS depuis 2019
 
 | En Md€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1297,14 +1242,12 @@ Tableau 22● Plafonds des autorisations de recours aux ressources non permanent
 | Plafond après décret d'urgence |  |  |  |  |  | 70 puis 95** |  |  |  |  |  |
 | Plafond ratifié ou rectifié en LFSS suivante |  |  |  |  |  | 95 |  |  |  |  |  |
 
-* Un premier plafond d'emprunt de 40 Md€ du 1er janvier au 31 juillet 2016, puis un second plafond de 30 Md€ du 1er août jusqu’au 31 décembre 2016. ** Le plafond initialement fixé à 39 Md€ en 2020 a été relevé à deux reprises, d’abord à 70 Md€ en mars puis à 95 Md€ en mai.
+- **Note** : * Un premier plafond d'emprunt de 40 Md€ du 1er janvier au 31 juillet 2016, puis un second plafond de 30 Md€ du 1er août jusqu’au 31 décembre 2016. ** Le plafond initialement fixé à 39 Md€ en 2020 a été relevé à deux reprises, d’abord à 70 Md€ en mars puis à 95 Md€ en mai.
+- **Source** : DSS/ACOSS
 <!-- /tableau -->
-
-Source : DSS/ACOSS
 
 <!-- p. 39 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: 38 • PLFSS 2026 - Annexe 3 -->
 
 ##### 1.3.1. Les instruments financiers mobilisés par l’ACOSS confirment la tendance du recours quasi exclusif au financement sur les marchés financiers
 
@@ -1334,7 +1277,6 @@ Depuis le début l’année 2025, l’encours maximal des financements a été a
 
 <!-- p. 40 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 39 -->
 
 ###### 1.3.1.3. Autres concours publics
 
@@ -1354,7 +1296,6 @@ Après avoir été considérablement augmenté lors de l’épidémie de Covid-1
 
 <!-- p. 41 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: 40 • PLFSS 2026 - Annexe 3 -->
 
 ###### Graphique 6 ● Évolution du profil de trésorerie brut du régime général en 2025-2026 (prévision)
 
@@ -1376,7 +1317,6 @@ En plus du régime général, l’article x du projet de loi de financement de l
 
 <!-- p. 42 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 41 -->
 
 Le montant cumulé des autorisations d’emprunt octroyées à ces trois régimes est de 14,21 Md€ contre 13,95 Md€ pour 2025,
 
@@ -1396,10 +1336,8 @@ Pour l’exercice 2026, le solde moyen prévisionnel de trésorerie de la CANSSM
 
 En conséquence, il est proposé pour 2026 d’habiliter la CANSSM, comme en 2025, à recourir à des ressources non permanentes dans la limite de 450 M€.
 
-###### Tableau 23 ● Plafonds de trésorerie du régime depuis 2095
-
 <!-- tableau id=p042-t477 pages=42 -->
-Tableau 23 ● Plafonds de trésorerie du régime depuis 2095
+- **Titre** : Tableau 23 ● Plafonds de trésorerie du régime depuis 2095
 
 | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,7 +1346,6 @@ Tableau 23 ● Plafonds de trésorerie du régime depuis 2095
 
 <!-- p. 43 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: 42 • PLFSS 2026 - Annexe 3 -->
 
 ###### Graphique 8 ● Évolution du profil de trésorerie CANSSM 2025-2026
 
@@ -1426,10 +1363,8 @@ Sur l’année 2025, le solde moyen prévisionnel de trésorerie de la CPRPF s�
 
 En 2026, le solde moyen de trésorerie s’élèverait à –118,33 M€, tandis que le point bas est prévu le 4 décembre à -356,89 M€. Il est par conséquent proposé de retenir un plafond d’emprunt unique de 360 M€.
 
-###### Tableau 24 ● Plafonds de trésorerie du régime depuis 2019
-
 <!-- tableau id=p043-t628 pages=43 -->
-Tableau 24 ● Plafonds de trésorerie du régime depuis 2019
+- **Titre** : Tableau 24 ● Plafonds de trésorerie du régime depuis 2019
 
 | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1440,7 +1375,6 @@ Tableau 24 ● Plafonds de trésorerie du régime depuis 2019
 
 <!-- p. 44 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 43 -->
 
 ###### Graphique 9 ● Évolution du profil de trésorerie de la SNCF 2025-2026 (en M€)
 
@@ -1454,10 +1388,8 @@ Ainsi, en 2024, le solde moyen prévisionnel de trésorerie de la CNRACL s’ét
 
 En 2026, le solde prévisionnel moyen de trésorerie s’élèverait à -11 070,7 M€, avec un point bas prévu le 26 novembre 2025 à -13 136 M€, et une variation de trésorerie à -1 195,25 M€. En conséquence, il est proposé d’habiliter la CNRACL à recourir à des ressources non permanentes dans la limite de 13 400 M€.
 
-###### Tableau 25 ● Plafonds de trésorerie du régime depuis 2019
-
 <!-- tableau id=p044-t619 pages=44 -->
-Tableau 25 ● Plafonds de trésorerie du régime depuis 2019
+- **Titre** : Tableau 25 ● Plafonds de trésorerie du régime depuis 2019
 
 | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1468,7 +1400,6 @@ Tableau 25 ● Plafonds de trésorerie du régime depuis 2019
 
 <!-- p. 45 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: 44 • PLFSS 2026 - Annexe 3 -->
 
 ###### Graphique 10 ● Évolution du profil de trésorerie de la CNRACL 2025-2026 (en M€)
 
@@ -1492,7 +1423,6 @@ Depuis 1996, 396,4 Md€ de dettes ont été transférés à la CADES. Fin 2025,
 
 <!-- p. 46 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 45 -->
 
 ###### Graphique 11 ● Trajectoire d’amortissement de la dette portée par la CADES jusqu’en 2033
 
@@ -1524,12 +1454,9 @@ Ce rendement permet, d’autre part, d’investir dans d’autres actifs financi
 
 <!-- p. 47 -->
 <!-- entete-page: Le recours à l’emprunt -->
-<!-- pied-page: 46 • PLFSS 2026 - Annexe 3 -->
-
-###### Tableau 26 ● Actifs du FRR
 
 <!-- tableau id=p047-t071 pages=47 -->
-Tableau 26 ● Actifs du FRR
+- **Titre** : Tableau 26 ● Actifs du FRR
 
 | 2020 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1544,7 +1471,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 
 <!-- p. 48 -->
 <!-- entete-page: Appendices -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 47 -->
 
 ## PARTIE 5 - Appendices
 
@@ -1554,7 +1480,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 
 <!-- p. 49 -->
 <!-- entete-page: Appendices -->
-<!-- pied-page: 48 • PLFSS 2026 - Annexe 3 -->
 
 <!-- tableau id=p049-t068 pages=49-50 -->
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2026 | Montants prévisions 2025 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 |
@@ -1585,11 +1510,9 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 
 <!-- p. 50 -->
 <!-- entete-page: Appendices -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 49 -->
 
 <!-- p. 51 -->
 <!-- entete-page: Appendices -->
-<!-- pied-page: 50 • PLFSS 2026 - Annexe 3 -->
 
 <!-- tableau id=p051-t068 pages=51 -->
 | NATURE IMPOSITION | Organisme en charge du recouvremen t | Montants prévisions 2026 | Montants prévisions 2025 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 2013 | 2014 2013 | 2012 2011 | 2012 2011 | 2010 |
@@ -1615,7 +1538,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 
 <!-- p. 52 -->
 <!-- entete-page: Appendices -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 51 -->
 
 <!-- tableau id=p052-t068 pages=52 -->
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2026 | Montants prévisions 2025 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 |
@@ -1635,7 +1557,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 
 <!-- p. 53 -->
 <!-- entete-page: Appendices -->
-<!-- pied-page: 52 • PLFSS 2026 - Annexe 3 -->
 
 <!-- tableau id=p053-t068 pages=53 -->
 |  | NATURE IMPOSITION › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Organisme en charge du recouvrement › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2026 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2025 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2026 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2025 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2024 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2023 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2022 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2021 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2020 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2019 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2018 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL |
@@ -1648,7 +1569,6 @@ La valeur de marché des actifs du FRR au 31 décembre 2024 était de 20,4 Md€
 
 <!-- p. 54 -->
 <!-- entete-page: Appendices -->
-<!-- pied-page: PLFSS 2026 - Annexe 3 • 53 -->
 
 <!-- tableau id=p054-t068 pages=54 -->
 |  | NATURE IMPOSITION › CSG ET CRDS | Organisme en charge du recouvrement › CSG ET CRDS | Montants prévisions 2026 › CSG ET CRDS | Montants prévisions 2025 › CSG ET CRDS | CSG ET CRDS | 2026 › CSG ET CRDS | CSG ET CRDS | 2025 › CSG ET CRDS | CSG ET CRDS | 2024 › CSG ET CRDS | CSG ET CRDS | 2023 › CSG ET CRDS | CSG ET CRDS | 2022 › CSG ET CRDS | CSG ET CRDS | 2021 › CSG ET CRDS | CSG ET CRDS | 2020 › CSG ET CRDS | CSG ET CRDS | 2019 › CSG ET CRDS | CSG ET CRDS | 2018 › CSG ET CRDS |

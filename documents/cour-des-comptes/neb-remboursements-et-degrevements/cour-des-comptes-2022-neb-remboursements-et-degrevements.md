@@ -231,10 +231,8 @@ Les crédits ouverts sur la mission Remboursements et dégrèvements en LFI (130
 
 Les prévisions de remboursements et dégrèvements d’impôts d’État ont été relevées tout au long de l’année, pour finalement s’établir à un niveau compris entre celui de la LFI 2022 et celui de la LFR 1. Ces révisions successives recouvrent des mouvements d’ampleur et de sens différents selon les actions du programme.
 
-###### Tableau n° 1 : crédits ouverts et consommés de la mission (Md€)
-
 <!-- tableau id=p014-t356 pages=14 -->
-Tableau n° 1 : crédits ouverts et consommés de la mission (Md€)
+- **Titre** : Tableau n° 1 : crédits ouverts et consommés de la mission (Md€)
 
 | Action | LFI 2022 | LFR 1 2022 | LFR 2 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -244,9 +242,9 @@ Tableau n° 1 : crédits ouverts et consommés de la mission (Md€)
 | Total P. 200 | 124,0 | 126,8 | 129,5 | 125,8 |
 | Total P. 201 | 6,6 | 7,1 | 7,8 | 7,0 |
 | Total mission | 130,6 | 133,9 | 137,3 | 132,8 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 L’action mécanique de l’impôt porte des révisions importantes de restitutions de TVA, revues progressivement en hausse (+3,2 Md€ entre la LFR 2 et la LFI) pour tenir compte de la hausse des demandes de remboursement en cohérence avec la reprise économique. Les restitutions d’excédents d’IS ont également été revues, mais en baisse, afin de tenir compte de l’exploitation des données de solde à l’été 2021 : le bénéfice fiscal 2020 s’est avéré en effet meilleur qu’anticipé en LFI 2021. Cette sous-action intègre aussi le coût des remboursements de créances de reports en arrière de déficit : ce coût a été révisé en baisse en cours d’année pour tenir compte d’un impact moins fort qu’anticipé en LFI du contrecoup des assouplissements accordés en 2020 et 2021.
 
@@ -258,10 +256,8 @@ MALGRÉ DES INCERTITUDES IMPORTANTES, UN NIVEAU DE CONSOMMATION DES CRÉDITS PRO
 
 15
 
-###### Tableau n° 2 : crédits ouverts et consommés de l’action mécanique de l’impôt du programme 200 (Md€)
-
 <!-- tableau id=p015-t151 pages=15 -->
-Tableau n° 2 : crédits ouverts et consommés de l’action mécanique de l’impôt du programme 200 (Md€)
+- **Titre** : Tableau n° 2 : crédits ouverts et consommés de l’action mécanique de l’impôt du programme 200 (Md€)
 
 | Sous action | LFI 2022 | LFR 1 2022 | LFR 2 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -270,16 +266,14 @@ Tableau n° 2 : crédits ouverts et consommés de l’action mécanique de l’i
 | IR | 9,7 | 10,0 | 10,8 | 10,7 |
 | Autres | 0,2 | 0,2 | 0,2 | 0,2 |
 | Total | 85,9 | 88,5 | 90,9 | 89,6 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les révisions sur l’action politiques publiques s’expliquent tout d’abord par la suppression de la contribution à l’audiovisuel public, qui entraîne la disparition des versements aux organismes audiovisuels depuis le programme 200 de la compensation des exonérations et dégrèvements accordés redevables (0,6 Md€ prévus en LFI 2022), désormais financés par des transferts de TVA. Par ailleurs, entre la LFI 2022 et la LFR 1 2022, les prévisions de dégrèvements de TICFE ont été relevées de +1,5 Md€ suite à la mise en place du bouclier tarifaire, mais le surcoût constaté a finalement été très faible, les fournisseurs n’ayant pas formulé de demandes de remboursements à fin 2022.  Enfin, le coût des crédits d’impôt d’IS a également été révisé en baisse, avec une diminution particulièrement marquée entre 2021 et 2022 des restitutions de CICE en extinction progressive.
 
-###### Tableau n° 3 : crédits ouverts et consommés de l’action politiques publiques du programme 200 (Md€)
-
 <!-- tableau id=p015-t506 pages=15 -->
-Tableau n° 3 : crédits ouverts et consommés de l’action politiques publiques du programme 200 (Md€)
+- **Titre** : Tableau n° 3 : crédits ouverts et consommés de l’action politiques publiques du programme 200 (Md€)
 
 | Sous action | LFI 2022 | LFR 1 2022 | LFR 2 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -291,19 +285,17 @@ Tableau n° 3 : crédits ouverts et consommés de l’action politiques publique
 | TICFE | 0,2 | 1,7 | 1,7 | 0,3 |
 | CI-SAP | 1,1 | 0,5 | 0,3 | 0,3 |
 | Total | 23,8 | 23,4 | 23,1 | 21,1 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
 Les révisions sur l’action gestion des produits de l’État s’expliquent principalement par un coût des contentieux de série moins élevé qu’anticipé1.  Ceci est partiellement compensé par des dépenses liées à la gestion de la TVA plus importantes que prévues, conséquence d’une erreur déclarative induisant une recette et une dépense d’ordre, ainsi que par le remboursement par l’État d’une amende de l’Autorité de la concurrence qui a fait l’objet d’une annulation en 2022.  Enfin, la LFR 1 avait aussi pris en compte une admission en non-valeur de 0,8 Md€ (compensée par une recette pour ordre) suite au décalage de 2021 sur 2022 du jugement d’un contentieux individuel concernant une fraude de type carrousel. La société incriminée ayant formé un pourvoi devant le Conseil d’État, aucune décision définitive n’est intervenue en 2022, expliquant l’exécution plus faible que les prévisions.
 
-###### Tableau n° 4 : crédits ouverts et consommés de la sous-action gestion des produits de l’État du programme 200 (Md€)
-
 <!-- tableau id=p016-t309 pages=16 -->
-Tableau n° 4 : crédits ouverts et consommés de la sous-action gestion des produits de l’État du programme 200 (Md€)
+- **Titre** : Tableau n° 4 : crédits ouverts et consommés de la sous-action gestion des produits de l’État du programme 200 (Md€)
 
 | Sous action | LFI 2022 | LFR 1 2022 | LFR 2 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -313,9 +305,9 @@ Tableau n° 4 : crédits ouverts et consommés de la sous-action gestion des pro
 | TVA | 2,8 | 2,7 | 3,4 | 3,8 |
 | Autres | 4,2 | 5,2 | 5,2 | 5,0 |
 | Total | 14,4 | 14,9 | 15,6 | 15,0 |
-<!-- /tableau -->
 
-Source : DGFiP Lecture : AID : autres impôts directs et taxes assimilées, inclut les remboursements des contentieux précompte et OPCVM.
+- **Source** : DGFiP Lecture : AID : autres impôts directs et taxes assimilées, inclut les remboursements des contentieux précompte et OPCVM.
+<!-- /tableau -->
 
 S’agissant des remboursements et dégrèvements d’impôts locaux, la principale révision a été opérée entre la LFI et la LFR 1 : elle résulte notamment du relèvement des prévisions de dégrèvement barémique2 de CVAE afin de tenir compte des hypothèses macroéconomiques pour 2021, ainsi que de la prise en compte dans les prévisions du coût du contentieux de série de TEOM, qui impacte les dégrèvements de taxes foncières à hauteur de 0,07 Md€.
 
@@ -327,10 +319,8 @@ MALGRÉ DES INCERTITUDES IMPORTANTES, UN NIVEAU DE CONSOMMATION DES CRÉDITS PRO
 
 17
 
-###### Tableau n° 5 : crédits ouverts et consommés du programme 201- Remboursements et dégrèvements d’impôts locaux (Md€)
-
 <!-- tableau id=p017-t151 pages=17 -->
-Tableau n° 5 : crédits ouverts et consommés du programme 201- Remboursements et dégrèvements d’impôts locaux (Md€)
+- **Titre** : Tableau n° 5 : crédits ouverts et consommés du programme 201- Remboursements et dégrèvements d’impôts locaux (Md€)
 
 | Sous action | LFI 2022 | LFR 1 2022 | LFR 2 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -339,9 +329,9 @@ Tableau n° 5 : crédits ouverts et consommés du programme 201- Remboursements 
 | TH | 0,7 | 0,8 | 0,7 | 0,7 |
 | ANV | 0,5 | 0,5 | 0,5 | 0,4 |
 | Total | 6,6 | 7,2 | 7,0 | 7,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 ### II - Un impact limité des mesures de crise sur les remboursements et dégrèvements
 
@@ -374,19 +364,17 @@ Par ailleurs, le Plan de résilience a introduit plusieurs mesures sur la TICPE 
 
 Les remboursements et dégrèvements ont augmenté, mais modérément en 2022 par rapport à 2021 (+1,8 % soit +2,4 Md€) pour atteindre 132,8 Md€. Cette hausse concerne les remboursements et dégrèvements d’impôts d’État (+3,5 Md€ soit 2,9 %) tandis que les remboursements et dégrèvements d’impôts locaux diminuent (-1,1 Md€ soit -13,8 %) en raison de la diminution du coût du plafonnement à la valeur ajoutée dans le cadre de la baisse des impôts de production.
 
-###### Tableau n° 6 : crédits exécutés de la mission Remboursements et dégrèvements (Md€)
-
 <!-- tableau id=p019-t467 pages=19 -->
-Tableau n° 6 : crédits exécutés de la mission Remboursements et dégrèvements (Md€)
+- **Titre** : Tableau n° 6 : crédits exécutés de la mission Remboursements et dégrèvements (Md€)
 
 |  | Exécution 2021 | Exécution 2022 | Évolution 2021 - 2022 › (en Md€) | Évolution 2021 - 2022 › (en %) |
 | --- | --- | --- | --- | --- |
 | P. 200 | 122,3 | 125,8 | 3,5 | 2,9% |
 | P. 201 | 8,1 | 7,0 | -1,1 | -13,8% |
 | Mission | 130,4 | 132,8 | 2,4 | 1,8% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 ### I - Après une forte diminution en 2021, des remboursements et dégrèvements des impôts d’État en hausse
 
@@ -395,10 +383,8 @@ La hausse des dépenses de remboursements et dégrèvements d’impôts d’Éta
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 7 : crédits exécutés du programme 200 – Remboursements et dégrèvements d’impôts d’État (Md€)
-
 <!-- tableau id=p020-t148 pages=20 -->
-Tableau n° 7 : crédits exécutés du programme 200 – Remboursements et dégrèvements d’impôts d’État (Md€)
+- **Titre** : Tableau n° 7 : crédits exécutés du programme 200 – Remboursements et dégrèvements d’impôts d’État (Md€)
 
 | Action › Sous-action | Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021 - 2022 › (en Md€) | Évolution 2021 - 2022 › (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -406,18 +392,16 @@ Tableau n° 7 : crédits exécutés du programme 200 – Remboursements et dégr
 | 200-12 | Politiques publiques | 21,9 | 21,1 | -0,8 | -3,6% |
 | 200-13 | Gestion des produits de l'État | 14,0 | 15,0 | 1,0 | 7,3% |
 | Total P. 200 | R&D impôts d'État | 122,3 | 125,8 | 3,5 | 2,9% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 #### A - Des dépenses liées à la mécanique de l’impôt en hausse en 2022
 
 Les dépenses de l’action 200-11-01 - mécanique de l’impôt sur les sociétés diminuent de près de 3 Md€ entre 2021 et 2022 (11,8 Md€ en 2022 après 14,7 Md€ en 2021). Cette baisse s’explique tout d’abord par un bénéfice fiscal 2021 très dynamique (+41 %), ce qui limite le coût des restitutions d’excédents d’IS. Cette sous-action retrace également les restitutions de reports en arrière de déficit, qui, après une augmentation de +1,1 Md€ en 2021, liée aux assouplissements votés en LFR 3 2020 et en LFR 1 20213 (0,3 Md€) et à une restitution individuelle exceptionnelle (0,8 Md€), diminuent du même montant en 2022 (-1,1 Md€).
 
-###### Tableau n° 8 : crédits exécutés de l’action mécanique de l’impôt du programme 200 (Md€)
-
 <!-- tableau id=p020-t428 pages=20 -->
-Tableau n° 8 : crédits exécutés de l’action mécanique de l’impôt du programme 200 (Md€)
+- **Titre** : Tableau n° 8 : crédits exécutés de l’action mécanique de l’impôt du programme 200 (Md€)
 
 | Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -426,9 +410,9 @@ Tableau n° 8 : crédits exécutés de l’action mécanique de l’impôt du pr
 | IR | 10,8 | 10,7 | -0,1 | -0,6% |
 | Autres | 0,2 | 0,2 | 0,0 | -17,7% |
 | Total | 86,4 | 89,6 | 3,3 | 3,8% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les remboursements de crédit de TVA ont en revanche progressé (+10,3 %) pour atteindre 66,9 Md€. Leur évolution est en ligne avec l’évolution de la TVA brute (+9,5 %) : contrairement à 2020 et 2021, elle n’a pas été affectée par des modifications des rythmes de traitement des demandes de remboursement ou de comportement des redevables. En 2020, suite à l’arrêt brutal de l’économie, les entreprises dont la TVA déductible était supérieure à la TVA brute, avaient pour la plupart choisi de demander le remboursement plutôt qu’un report de leur crédit de TVA, ce qui avait entraîné un contrecoup en 2021, avec plus de demandes de reports et donc un ralentissement des restitutions.
 
@@ -452,10 +436,8 @@ Concernant l’IR, les restitutions de trop-versé de prélèvement à la source
 
 Les remboursements de l’action politiques publiques ont diminué (- 0,8 Md€) pour atteindre 21,1 Md€.
 
-###### Tableau n° 9 : crédits exécutés de l’action politiques publiques du programme 200 (Md€)
-
 <!-- tableau id=p021-t572 pages=21 -->
-Tableau n° 9 : crédits exécutés de l’action politiques publiques du programme 200 (Md€)
+- **Titre** : Tableau n° 9 : crédits exécutés de l’action politiques publiques du programme 200 (Md€)
 
 | Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -466,9 +448,9 @@ Tableau n° 9 : crédits exécutés de l’action politiques publiques du progra
 | TICFE | 0,2 | 0,3 | 0,0 | - |
 | Autres | 0,5 | 0,3 | -0,3 | -50,4% |
 | Total | 21,9 | 21,1 | -0,8 | -3,6% |
-<!-- /tableau -->
 
-Source : DGFiP Lecture : la ligne « Acompte crédit et réduction d’IR » comptabilise l’acompte de 60 % versé en janvier au titre de certains crédits et réductions d’impôt.
+- **Source** : DGFiP Lecture : la ligne « Acompte crédit et réduction d’IR » comptabilise l’acompte de 60 % versé en janvier au titre de certains crédits et réductions d’impôt.
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -479,10 +461,8 @@ Les restitutions de crédits d’impôt sur les sociétés diminuent fortement (
 
 Enfin, plusieurs mesures concernant la TICPE ont été introduites par le Plan de résilience mais leur impact est limité, à quelques millions d’euros en 2022.
 
-###### Tableau n° 10 : crédits d’impôt à l’IS (en M€)
-
 <!-- tableau id=p022-t390 pages=22 -->
-Tableau n° 10 : crédits d’impôt à l’IS (en M€)
+- **Titre** : Tableau n° 10 : crédits d’impôt à l’IS (en M€)
 
 |  | 2021 › Part imputée | 2021 › Part restituée | 2022 › Part imputée | 2022 › Part restituée |
 | --- | --- | --- | --- | --- |
@@ -491,9 +471,9 @@ Tableau n° 10 : crédits d’impôt à l’IS (en M€)
 | PTZ et PTZ renforcé | 992 | 115 | 821 | 102 |
 | Autres | 1 320 | 888 | 1 506 | 1 093 |
 | Total | 5 102 | 12 090 | 5 779 | 11 063 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Comme ces crédits d’impôts sont considérés comme des dépenses fiscales, il conviendrait d’enrichir le Tome II de l’annexe d’évaluation des Voies et moyens, d’informations issues du Compte général de l’État (CGE) présentant l’ensemble des engagements financiers liés à ces dispositifs.
 
@@ -519,10 +499,8 @@ DES DÉPENSES EN AUGMENTATION EN 2022 PAR RAPPORT À 2021
 
 Après des dépenses en forte baisse (-28,3 %) en 2021, les remboursements et dégrèvements de l’action gestion des produits de l’État ont crû modérément en 2022 (+7,3 % soit +1,0 Md€) pour atteindre 15,0 Md€ après 14,0 Md€ en 2021.
 
-###### Tableau n° 11 : crédits exécutés de l’action gestion des produits de l’État du programme 200 (Md€)
-
 <!-- tableau id=p023-t348 pages=23 -->
-Tableau n° 11 : crédits exécutés de l’action gestion des produits de l’État du programme 200 (Md€)
+- **Titre** : Tableau n° 11 : crédits exécutés de l’action gestion des produits de l’État du programme 200 (Md€)
 
 | Intitulé | Exécution 2021 | Exécution 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -534,9 +512,9 @@ Tableau n° 11 : crédits exécutés de l’action gestion des produits de l’�
 | IM | 0,6 | 0,4 | -0,2 | -33,33% |
 | Autres | 3,4 | 4,4 | 1,1 | 31,4% |
 | Total | 14,0 | 15,0 | 1,0 | 7,3% |
-<!-- /tableau -->
 
-Source : DGFiP Lecture : AID : autres impôts directs et taxes assimilées – ENR : enregistrement, timbre, autres contributions et taxes indirectes – IM : intérêts moratoires.
+- **Source** : DGFiP Lecture : AID : autres impôts directs et taxes assimilées – ENR : enregistrement, timbre, autres contributions et taxes indirectes – IM : intérêts moratoires.
+<!-- /tableau -->
 
 Les remboursements et dégrèvements d’IR ont baissé de plus de 20 % (2,4 Md€ après 3,1 Md€ en 2021), contrecoup de l’octroi en 2020 et 2021 de dégrèvements exceptionnels qui venaient corriger des erreurs déclaratives enregistrées à tort en recettes fiscales brutes. Les dépenses liées à des contentieux sur l’IS sont en hausse mais d’un niveau proche de ce qui a été observé par le passé.
 
@@ -589,10 +567,8 @@ S’il est vrai que tous les éléments afférents aux contentieux ne peuvent pa
 
 Les remboursements et dégrèvements d’impôts locaux ont atteint 7,0 Md€ en 2022, soit une diminution de 1,1 Md€ entre 2021 et 2022 (- 13,8 %).
 
-###### Tableau n° 12 : crédits exécutés du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
-
 <!-- tableau id=p025-t503 pages=25 -->
-Tableau n° 12 : crédits exécutés du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
+- **Titre** : Tableau n° 12 : crédits exécutés du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
 
 | Intitulé | Exécution › 2021 | Exécution › 2022 | Évolution 2021-2022 › (en Md€) | Évolution 2021-2022 › (en %) |
 | --- | --- | --- | --- | --- |
@@ -601,9 +577,9 @@ Tableau n° 12 : crédits exécutés du programme 201 – Remboursements et dég
 | TH | 0,8 | 0,7 | -0,1 | -17,3% |
 | ANV | 0,5 | 0,4 | 0,0 | -9,9% |
 | Total | 8,1 | 7,0 | -1,1 | -13,8% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 La dépense relative à la première sous-action « Taxe professionnelle et contribution économique territoriale » a baissé de 1,0 Md€ en 2022. Cette évolution résulte de plusieurs effets contraires.
 
@@ -632,10 +608,8 @@ DES DÉPENSES EN AUGMENTATION EN 2022 PAR RAPPORT À 2021
 
 27
 
-###### Tableau n° 13 : remboursements et dégrèvements de taxe d’habitation (Md€)
-
 <!-- tableau id=p027-t138 pages=27 -->
-Tableau n° 13 : remboursements et dégrèvements de taxe d’habitation (Md€)
+- **Titre** : Tableau n° 13 : remboursements et dégrèvements de taxe d’habitation (Md€)
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -644,9 +618,9 @@ Tableau n° 13 : remboursements et dégrèvements de taxe d’habitation (Md€)
 | Contentieux et grâcieux | 0,6 | 0,7 | 0,6 |
 | Autres dégrèvements | 0,2 | 0,1 | 0,1 |
 | Total | 14,5 | 0,8 | 0,7 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Enfin, les admissions en non-valeur sur les impôts locaux n’ont quasiment pas varié entre 2021 et 2022 (0,44 Md€ en 2022 après 0,48 Md€ en 2021).
 
@@ -715,19 +689,17 @@ Source : documents budgétaires
 
 Après une chute en 2021 puis une remontée modérée en 2022, la dépense devrait diminuer modérément en 2023 ou se stabiliser. En LFI 2023, les prévisions s’élevaient à128,3 Md€ soit -4,4 Md€ par rapport à l’exécution pour 2022.
 
-###### Tableau n° 14 : crédits exécutés et votés de la mission remboursements et dégrèvements (Md€)
-
 <!-- tableau id=p031-t493 pages=31 -->
-Tableau n° 14 : crédits exécutés et votés de la mission remboursements et dégrèvements (Md€)
+- **Titre** : Tableau n° 14 : crédits exécutés et votés de la mission remboursements et dégrèvements (Md€)
 
 |  | Exéc. 2022 | LFI 2023 | Évolution 2022 - 2023 › (en Md€) | Évolution 2022 - 2023 › (en %) |
 | --- | --- | --- | --- | --- |
 | Programme 200 | 125,8 | 123,8 | -2,0 | -1,6 % |
 | Programme 201 | 7,0 | 4,6 | -2,4 | -34,4 % |
 | Total | 132,8 | 128,3 | -4,4 | -3,3 % |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Les remboursements d’impôts d’impôt sur les sociétés, liés à la mécanique de l’impôt, devraient augmenter en 2023, le bénéfice fiscal 2022 étant attendu en net ralentissement, voire en décroissance par rapport au rebond observé en 2021. De même, les restitutions de TVA devraient s’accroître, en lien avec l’augmentation globale attendue des recettes de TVA nette.
 
@@ -736,31 +708,27 @@ Les remboursements d’impôts liés à des politiques publiques devraient en re
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 15 : restitutions attendues de créance de CICE en l’absence d’imputation (en Md€)
-
 <!-- tableau id=p032-t138 pages=32 -->
-Tableau n° 15 : restitutions attendues de créance de CICE en l’absence d’imputation (en Md€)
+- **Titre** : Tableau n° 15 : restitutions attendues de créance de CICE en l’absence d’imputation (en Md€)
 
 | 2022 | 2023 | 2024 |
 | --- | --- | --- |
 | 5,3 | 1,2 | 0,3 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les remboursements faisant suite à décision contentieuse devraient diminuer ou se stabiliser en 2023. Les dégrèvements de TVA devraient refluer en 2023, après des dépenses d’ordre très élevées en 2022. Les dégrèvements d’autres impôts d’État devraient également diminuer compte-tenu d’un remboursement exceptionnel en 2022 suite à l’annulation d’une amende de l’Autorité de la concurrence. En revanche, le coût des contentieux de série pourrait augmenter. Les paiements au titre du contentieux OPCVM devraient être de l’ordre de 1,0 Md€, comme en 2021. Les dépenses au titre du volet indemnitaire8 du contentieux précompte, qui devaient faire l’objet de premiers paiements en 2022 pour un peu plus d’1 Md€, devraient être reportées sur 2023, alors que la LFI 2023 ne prévoyait aucun report et donc aucune dépense majeure à ce titre. Le contentieux de série sur la taxe sur les ordures ménagères représente en outre un enjeu maximal de 0,2 Md€ pour l’État.
 
-###### Tableau n° 16 : provisions pour litiges fiscaux (en M€)
-
 <!-- tableau id=p032-t390 pages=32 -->
-Tableau n° 16 : provisions pour litiges fiscaux (en M€)
+- **Titre** : Tableau n° 16 : provisions pour litiges fiscaux (en M€)
 
 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 16 308 | 21 044 | 23 980 | 20 170 | 20 400 | 20 971 | 16 240 | 15 509 | 16 660 |
-<!-- /tableau -->
 
-Source : jusqu’en 2018, rapport fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le projet de loi de finances pour 2021 (n° 3360) annexe n°37 Remboursements et dégrèvements ; de 2019 à 2021, Compte général de l’État
+- **Source** : jusqu’en 2018, rapport fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le projet de loi de finances pour 2021 (n° 3360) annexe n°37 Remboursements et dégrèvements ; de 2019 à 2021, Compte général de l’État
+<!-- /tableau -->
 
 Enfin, les remboursements et dégrèvements d’impôts locaux, en particulier ceux liés à des impôts locaux professionnels devraient encore diminuer après deux années de baisse massive consécutivement aux réformes relatives à la taxe d’habitation et aux impôts de production. La suppression de la CVAE entraînera en effet dès 2023 la disparition du dégrèvement barémique, puis, en 2023 mais aussi en 2024, une nette diminution du coût du plafonnement de CET.
 
@@ -778,17 +746,15 @@ Le premier indicateur qui s’était amélioré en 2020 sous l’accélération 
 
 L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d’IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours » passe donc à 90,1 % en 2022 contre 91,9 % en 2021 : depuis dix ans, il évoluait alors dans une fourchette étroite (entre 88 % et 90 %). La hausse exceptionnelle constatée en 2020 retraçait la volonté de soutenir la trésorerie des entreprises dans un contexte de crise : l’indicateur avait d’ailleurs atteint 93,4 % en 2009, pour retomber à 91,5 % en 2010 et à 89,5 % en 2011.
 
-###### Tableau n° 17 : valeurs de l’indicateur 1.1 du programme 200
-
 <!-- tableau id=p033-t533 pages=33 -->
-Tableau n° 17 : valeurs de l’indicateur 1.1 du programme 200
+- **Titre** : Tableau n° 17 : valeurs de l’indicateur 1.1 du programme 200
 
 | Exécuté › 2020 | Cible › 2021 | Cible › 2022 | Prévision › 2022 | Prévision › 2023 |
 | --- | --- | --- | --- | --- |
 | 92,5 | 91,9 | 91,1 | 80,0 | 80,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -869,17 +835,15 @@ Le résultat de l’indicateur reste durablement au-dessus de l’objectif fixé
 
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » s’est également dégradé en 2022 (65,4 jours après 64,1 jours en 2021) et reste sensiblement supérieur à 2019 (63,9 jours) et surtout 2018 (61,3 jours), et au-dessus de la cible de 60 jours.
 
-###### Tableau n° 18 : valeurs de l’indicateur 1.2 du programme 200
-
 <!-- tableau id=p034-t584 pages=34 -->
-Tableau n° 18 : valeurs de l’indicateur 1.2 du programme 200
+- **Titre** : Tableau n° 18 : valeurs de l’indicateur 1.2 du programme 200
 
 | Exécuté › 2020 | Cible › 2021 | Cible › 2022 | Prévision › 2022 | Prévision › 2023 |
 | --- | --- | --- | --- | --- |
 | 65,6 | 64,1 | 65,4 | 60,0 | 60,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 L’indicateur 1.3 « Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux » a légèrement diminué (95,3 % en 2022 après 95,4 % en 2021 mais 94,4 % en 2020 et 95,6 % en 2019) et demeure au-dessus de la cible fixée (94,6 %). La suppression de la contribution à l’audiovisuel public en 2022 doit conduire à revoir cet indicateur.
 
@@ -889,31 +853,27 @@ DES INDICATEURS DE PERFORMANCE À RÉNOVER
 
 35
 
-###### Tableau n° 19 : valeurs de l’indicateur 1.3 du programme 200
-
 <!-- tableau id=p035-t138 pages=35 -->
-Tableau n° 19 : valeurs de l’indicateur 1.3 du programme 200
+- **Titre** : Tableau n° 19 : valeurs de l’indicateur 1.3 du programme 200
 
 | Exécuté › 2020 | Cible › 2021 | Cible › 2022 | Prévision › 2022 | Prévision › 2023 |
 | --- | --- | --- | --- | --- |
 | 94,4% | 95,4% | 95,3 % | 94,6% | 94,6% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Enfin, le seul indicateur du programme 201, le « Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux », s’est amélioré (97,3 % après 96,5 % en 2021 et après 95,3 % en 2020).
 
-###### Tableau n° 20 : valeurs de l’indicateur du programme 201
-
 <!-- tableau id=p035-t296 pages=35 -->
-Tableau n° 20 : valeurs de l’indicateur du programme 201
+- **Titre** : Tableau n° 20 : valeurs de l’indicateur du programme 201
 
 | Exécuté › 2020 | Cible › 2021 | Cible › 2022 | Prévision › 2022 | Prévision › 2023 |
 | --- | --- | --- | --- | --- |
 | 95,3% | 96,5% | 97,3 % | 95,5% | 95,5% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Compte-tenu de la suppression progressive de la taxe d’habitation sur les résidences principales, cet indicateur ne porte plus que sur la taxe d’habitation des résidences secondaires.
 

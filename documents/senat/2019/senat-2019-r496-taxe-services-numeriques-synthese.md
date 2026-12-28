@@ -70,7 +70,6 @@ Sénat - 15, rue de Vaugirard - 75291 Paris Cedex 06 - www.senat.fr
 
 <!-- p. 2 -->
 <!-- entete-page: PROJET DE LOI PORTANT CRÉATION D’UNE TAXE SUR LES SERVICES NUMÉRIQUES ET MODIFICATION DE LA TRAJECTOIRE DE BAISSE DE L’IMPÔT SUR LES SOCIÉTÉS 2 -->
-<!-- pied-page: Sénat – 15, rue de Vaugirard - 75291 Paris Cedex 06 - www.senat.fr -->
 
 ## La modification de la trajectoire de baisse de l’impôt sur les sociétés : une pause, qui ne saurait entraîner un renoncement au taux de 25 % en 2022
 
@@ -116,7 +115,6 @@ Ce périmètre exclut les services de mise à disposition de contenus numérique
 
 <!-- p. 3 -->
 <!-- entete-page: PROJET DE LOI PORTANT CRÉATION D’UNE TAXE SUR LES SERVICES NUMÉRIQUES ET MODIFICATION DE LA TRAJECTOIRE DE BAISSE DE L’IMPÔT SUR LES SOCIÉTÉS 3 -->
-<!-- pied-page: Sénat – 15, rue de Vaugirard - 75291 Paris Cedex 06 - www.senat.fr -->
 
 - Un taux de 3 % est appliqué à une assiette spécifique, correspondant au produit du total des sommes encaissées au titre des services taxables par l’entreprise dans le monde et de la proportion de leurs utilisateurs français.
 
@@ -156,7 +154,6 @@ Ce périmètre exclut les services de mise à disposition de contenus numérique
 
 <!-- p. 4 -->
 <!-- entete-page: PROJET DE LOI PORTANT CRÉATION D’UNE TAXE SUR LES SERVICES NUMÉRIQUES ET MODIFICATION DE LA TRAJECTOIRE DE BAISSE DE L’IMPÔT SUR LES SOCIÉTÉS 4 -->
-<!-- pied-page: Sénat – 15, rue de Vaugirard - 75291 Paris Cedex 06 - www.senat.fr -->
 
 # La position de la commission : sécuriser le dispositif de la taxe, consacrer son caractère temporaire et limiter ses effets collatéraux
 
@@ -189,7 +186,7 @@ Ce périmètre exclut les services de mise à disposition de contenus numérique
 - La taxe repose sur la capacité à localiser les utilisateurs situés en France, ce qui doit être concilié avec la protection des données personnelles. Pour garantir au mieux l’équilibre entre ces deux impératifs, la commission a renvoyé à un décret en Conseil d’État le soin de déterminer le critère de localisation.
 
 <!-- tableau id=p004-t605 pages=4 -->
-La discussion en séance publique portera sur le texte adopté par la commission des finances.
+- **Titre** : La discussion en séance publique portera sur le texte adopté par la commission des finances.
 
 | Commission des finances http://www.senat.fr/commission/fin/index.html Téléphone : 01 42 34 23 28 secretariat.finances@senat.fr | Albéric de Montgolfier Rapporteur général de la commission des finances Sénateur d’Eure-et--Loir (Groupe Les Républicains) |
 | --- | --- |

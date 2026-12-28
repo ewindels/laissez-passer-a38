@@ -230,10 +230,8 @@ Source : Cour des comptes, d’après les données Chorus
 
 #### A - Les crédits de paiement
 
-###### Tableau n° 1 : évolution des CP entre les LFI 2022 et 2023 (en €)
-
 <!-- tableau id=p013-t326 pages=13 -->
-Tableau n° 1 :  évolution des CP entre les LFI 2022 et 2023 (en €)
+- **Titre** : Tableau n° 1 :  évolution des CP entre les LFI 2022 et 2023 (en €)
 
 | Mission | LFI 2022 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -241,9 +239,9 @@ Tableau n° 1 :  évolution des CP entre les LFI 2022 et 2023 (en €)
 | P 219 | 654 395 516 | 89 852 | -8 491 633 | 54 268 410 | 700 262 145 |
 | P 350 | 295 653 000 | 0 | -793 000 | 0 | 294 860 000 |
 | Total | 1 722 119 357 | 14 489 852 | -17 705 402 | 113 289 179 | 1 832 192 986 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG
+- **Source** : Cour des comptes à partir des données RPROG
+<!-- /tableau -->
 
 ###### 1 - Les changements de périmètre
 
@@ -361,10 +359,8 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 a une structuration e
 
 ### II - La gestion des crédits et sa régularité
 
-###### Tableau n° 2 : des crédits initiaux aux crédits consommés (en €)
-
 <!-- tableau id=p017-t178 pages=17 -->
-Tableau n° 2 :  des crédits initiaux aux crédits consommés (en €)
+- **Titre** : Tableau n° 2 :  des crédits initiaux aux crédits consommés (en €)
 
 | En € | Programme 163 › AE | Programme 163 › CP | Programme 219 › AE | Programme 219 › CP | Programme 350 › AE | Programme 350 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -749,10 +745,8 @@ Toutefois, seules sont examinées ici les dépenses de fonctionnement de la cat�
 
 Ces dépenses représentent 113,2 M€ en CP en 2022, soit 6,6 % des crédits consommés de la mission. Elles sont en progression de 50,9 % par rapport à 2022 (+38,8 M€), en raison principalement de la montée en puissance du SNU porté par le programme 163 – Jeunesse et vie associative (+29,9 M€).
 
-###### Tableau n° 4 : évolution des dépenses de fonctionnement en CP (en M€)
-
 <!-- tableau id=p032-t329 pages=32 -->
-Tableau n° 4 :  évolution des dépenses de fonctionnement en CP (en M€)
+- **Titre** : Tableau n° 4 :  évolution des dépenses de fonctionnement en CP (en M€)
 
 | Mission | 2019 | 2020 | 2021 | 2022 | LFI 2023 | Exéc. 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -760,9 +754,9 @@ Tableau n° 4 :  évolution des dépenses de fonctionnement en CP (en M€)
 | P 219 | 15,5 | 15,1 | 20,2 | 17,6 | 17,6 | 25,1 |
 | P 350 |  |  |  |  |  |  |
 | Total | 19,4 | 20,4 | 46,1 | 75,0 | 125,0 | 113,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG et RAP
+- **Source** : Cour des comptes à partir des données RPROG et RAP
+<!-- /tableau -->
 
 Les dépenses de fonctionnement du programme 163 – Jeunesse et vie associative ont été multipliées par 16 depuis 2020, et par 3,5 depuis 2021, pour atteindre le montant de 88,1 M€. Elles sont essentiellement liées à l’organisation des séjours de cohésion du SNU (hébergement, transport, logistique des centres, modules pédagogiques), dont le coût atteint 84 M€ pour le titre 3 en 2023.
 
@@ -779,10 +773,8 @@ Pour mémoire, les dépenses d’intervention ont connu entre 2017 et 2022 une h
 <!-- p. 33 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
-###### Tableau n° 5 : évolution des dépenses d’intervention (en M€ et CP)
-
 <!-- tableau id=p033-t187 pages=33 -->
-Tableau n° 5 :  évolution des dépenses d’intervention (en M€ et CP)
+- **Titre** : Tableau n° 5 :  évolution des dépenses d’intervention (en M€ et CP)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -801,7 +793,7 @@ Tableau n° 5 :  évolution des dépenses d’intervention (en M€ et CP)
 | dont programme 350 0,0 0,0 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Total 352,1 400,5 543,7 | 894,7 | 965,8 | 1048,7 | 913,6 |
 
-Source : Cour des comptes à partir des données RPROG et RAP
+- **Source** : Cour des comptes à partir des données RPROG et RAP
 <!-- /tableau -->
 
 Les dépenses d’intervention du programme 163 – Jeunesse et vie associative s’élèvent à 237,6 M€ contre 217,2 M€ en 2022 (+20,3 M€, soit +9,4 %). Ces dépenses discrétionnaires sont pour l’essentiel des subventions directes, du soutien à la structuration du projet associatif ou autres subventions dans le cadre de partenariats, et sont stables dans la durée. Près de 112 M€ (47 %) des CP consommés ont concerné en 2023 trois dispositifs exerçant une forte pression sur l’évolution des dépenses d’intervention : le financement des postes FONJEP ; les conventions internationales ; le volet « financement et innovation » du FDVA. Au-delà, la progression de la dépense exécutée s’explique principalement par :
@@ -863,10 +855,8 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 n’a fait l’objet 
 
 #### B - Les restes à payer et les AE non engagés
 
-###### Tableau n° 7 : montant des restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p036-t167 pages=36 -->
-Tableau n° 7 :  montant des restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 7 :  montant des restes à payer en fin d’exercice (en M€)
 
 | Mission | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -874,9 +864,9 @@ Tableau n° 7 :  montant des restes à payer en fin d’exercice (en M€)
 | P 219 | 63,80 | 55,82 | 51,04 | 125,90 | 74,13 | 162,05 |
 | P 350 | 10,00 | 181,79 | 374,24 | 494,90 | 349,19 | 135,69 |
 | Total | 75,95 | 238,50 | 426,97 | 638,15 | 447,92 | 317,94 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG
+- **Source** : Cour des comptes à partir des données RPROG
+<!-- /tableau -->
 
 S’agissant du programme 163 – Jeunesse et vie associative, le montant des restes à payer s’élève à 20,2 M€ et se décompose de la façon suivante :
 
@@ -909,10 +899,8 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 enregistre 135,7 M€
 <!-- p. 37 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
-###### Tableau n° 8 : montant des AE non engagés (en €)
-
 <!-- tableau id=p037-t140 pages=37 -->
-Tableau n° 8 :  montant des AE non engagés (en €)
+- **Titre** : Tableau n° 8 :  montant des AE non engagés (en €)
 
 | Mission | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -920,9 +908,9 @@ Tableau n° 8 :  montant des AE non engagés (en €)
 | P 219 | 2 953 | 2 020 | 10 301 | 0 | 21 762 | 3 536 |
 | P 350 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Total | 2 953 | 2 020 | 10 301 | 0 | 21 762 | 3 536 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG
+- **Source** : Cour des comptes à partir des données RPROG
+<!-- /tableau -->
 
 Les autorisations d’engagement affectées non engagées (AENE) du programme 219 – Sport représentent 3 536 € pour la rénovation de locaux des CREPS. Elles doivent être clôturées dans le cadre de la revue des opérations arrivées à terme.
 
@@ -967,10 +955,8 @@ Au fil des années, la non-atteinte des objectifs d’accueil des volontaires a 
 
 S’agissant du nombre de volontaires, l’objectif de 150 000 jeunes accueillis devrait être quasiment atteint en 2023, une première depuis 2019. Le dispositif semble avoir atteint son rythme de croisière et un niveau plafond après la baisse constatée pendant la crise sanitaire, loin des objectifs fixés dans le cadre du plan de relance. L’objectif de volontaires fixé en 2023 a été reconduit en 2024.
 
-###### Tableau n° 9 : nombre de volontaires accueillis en service civique entre 2019 et 2023
-
 <!-- tableau id=p040-t418 pages=40 -->
-Tableau n° 9 : nombre de volontaires accueillis en service civique entre 2019 et 2023
+- **Titre** : Tableau n° 9 : nombre de volontaires accueillis en service civique entre 2019 et 2023
 
 | (Nombre de volontaires) | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -978,9 +964,9 @@ Tableau n° 9 : nombre de volontaires accueillis en service civique entre 2019 e
 | Cible ajustée |  | 165 000 | 200 000 | 159 000 |  |
 | Réalisation | 140 000 | 130 000 | 145 000 | 144 000 | 149 000* |
 | Taux de réalisation de la cible initiale | 93% | 90% | 59% | 65% | 99% |
-<!-- /tableau -->
 
-Sources : Cour des comptes à partir des données INJEP, RPROG, PAP et RAP (*) Données prévisionnelles à la date de dépôt du présent rapport
+- **Source** : Cour des comptes à partir des données INJEP, RPROG, PAP et RAP (*) Données prévisionnelles à la date de dépôt du présent rapport
+<!-- /tableau -->
 
 Si elle constate le vote en 2023 et 2024 d’enveloppes budgétaires surévaluées compte tenu de la trajectoire d’apurement en cours de mise en œuvre, la Cour prend acte de la poursuite des efforts de mobilisation de la trésorerie de l’ASC et de la fixation d’une cible permettant d’en assurer à terme le pilotage annuel.
 
@@ -999,10 +985,8 @@ Créé notamment en vue d’encourager l’engagement des jeunes et de favoriser
 
 La mise en œuvre du SNU s’est révélée chaotique depuis son lancement. Le secrétaire d’État à la jeunesse indiquait en février 2020 que l’objectif était d’accueillir 100 000 jeunes en 2021 puis 200 000 en 2022 en vue d’une généralisation du dispositif dès 2024. Compte tenu de sa faible montée en charge, les objectifs d’accueil ont été réajustés pour 2020, 2021 et 2022. La cible était fixée à 64 000 jeunes au stade de la LFI 2023, en progression de 30 % par rapport à la cible ajustée de 2022 (50 000 jeunes). Au final, si le nombre de volontaires participant au séjour de cohésion a fortement progressé depuis 2019, les résultats sont très inférieurs aux ambitions, conduisant à des sous-exécutions très importantes des crédits budgétaires.
 
-###### Tableau n° 10 : gestion budgétaire et opérationnelle du SNU 2020-2023
-
 <!-- tableau id=p041-t489 pages=41 -->
-Tableau n° 10 :  gestion budgétaire et opérationnelle du SNU 2020-2023
+- **Titre** : Tableau n° 10 :  gestion budgétaire et opérationnelle du SNU 2020-2023
 
 | (en M€ pour les crédits) | 2020 | 2021 | 2022 | 2023 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1018,9 +1002,9 @@ Tableau n° 10 :  gestion budgétaire et opérationnelle du SNU 2020-2023
 | › titre 2 | 0,0 | 11,0 | 18,5 | 9,8 | 39,4 |
 | › Ecart inscrits/consommés | -26,3 | -22,3 | -34,8 | -43,8 | -127,2 |
 | Taux d'exécution | 12% | 64% | 68% | 69% | 63% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG et RAP (1) Pour l’année 2020, les objectifs ont varié autour de 30 000 selon le secrétaire d'État à la jeunesse, 20 000 en socle dans le PAP, 25 000 dans le RAP, niveau qui a été retenu dans le tableau de synthèse. (2) En 2022 et 2023, hors dépenses de personnel relatives au SNU qui sont portées par le programme 214, notamment les 80 emplois créés pour exercer les fonctions de chefs de projet chargés de la mise en œuvre du SNU dans les territoires.
+- **Source** : Cour des comptes à partir des données RPROG et RAP (1) Pour l’année 2020, les objectifs ont varié autour de 30 000 selon le secrétaire d'État à la jeunesse, 20 000 en socle dans le PAP, 25 000 dans le RAP, niveau qui a été retenu dans le tableau de synthèse. (2) En 2022 et 2023, hors dépenses de personnel relatives au SNU qui sont portées par le programme 214, notamment les 80 emplois créés pour exercer les fonctions de chefs de projet chargés de la mise en œuvre du SNU dans les territoires.
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -1050,10 +1034,8 @@ Créé par l’article 39 de la loi du 8 août 2016 relative au « travail, à l
 
 La Cour a régulièrement souligné la sous-consommation des crédits32 liée d’abord au retard pris dans la mise en place du dispositif, plusieurs fois décalée pour être finalement ouvert en 2021, puis à un taux de recours des bénéficiaires largement inférieur aux prévisions.
 
-###### Tableau n° 11 : trajectoire de mobilisation du compte d’engagement citoyen
-
 <!-- tableau id=p043-t385 pages=43 -->
-Tableau n° 11 : trajectoire de mobilisation du compte d’engagement citoyen
+- **Titre** : Tableau n° 11 : trajectoire de mobilisation du compte d’engagement citoyen
 
 | CEC | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1063,9 +1045,9 @@ Tableau n° 11 : trajectoire de mobilisation du compte d’engagement citoyen
 | Nombre de dossiers validés depuis le lancement du dispositif |  |  | 10 838 | 22 870** | 31 350*** |
 | Nombre d'ayants droit estimé | 296 123 | 412 664 | 552 769 | 676 441 | 676 441**** |
 | Taux de recours |  |  | 2% | 3% | 5% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données RPROG (*) Le montant réalisé en 2021 tient compte d’un rétablissement de crédits de 10,1 M€ opéré après un premier versement de 6 M€ au bénéfice de la CDC. (**) Le nombre de dossiers validés a été arrêté à fin septembre 2022. (***) Le nombre de dossiers validés a été arrêté à fin octobre 2023. (****) En l’absence d’actualisation de l’estimation pour 2023, le nombre d’ayants droit estimé à fin 2022
+- **Source** : Cour des comptes d’après données RPROG (*) Le montant réalisé en 2021 tient compte d’un rétablissement de crédits de 10,1 M€ opéré après un premier versement de 6 M€ au bénéfice de la CDC. (**) Le nombre de dossiers validés a été arrêté à fin septembre 2022. (***) Le nombre de dossiers validés a été arrêté à fin octobre 2023. (****) En l’absence d’actualisation de l’estimation pour 2023, le nombre d’ayants droit estimé à fin 2022
+<!-- /tableau -->
 
 a été utilisé pour calculer le taux de recours.
 
@@ -1362,15 +1344,15 @@ POINTS D’ATTENTION PAR PROGRAMME
 Total 2018-2023 2018 2019 2020 2021 2022 2023
 
 <!-- tableau id=p057-t185 pages=57 -->
-AE CP AE CP AE CP AE CP AE CP AE CP AE CP
+- **Titre** : AE CP AE CP AE CP AE CP AE CP AE CP AE CP
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 58,0 | 48,0 | 238,0 | 65,3 | 320,0 | 129,3 | 340,3 | 225,6 | 69,9 | 262,9 | 81,3 | 269,8 | 1107,5 | 1000,9 |
 | Exéc. | 58,0 | 48,0 | 237,0 | 65,3 | 320,0 | 127,7 | 340,1 | 226,9 | 69,9 | 262,9 | 87,3 | 275,8 | 1112,3 | 1006,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des PAP, RAP, jaunes budgétaires et des résultats de l’exécution 2023
+- **Source** : Cour des comptes à partir des PAP, RAP, jaunes budgétaires et des résultats de l’exécution 2023
+<!-- /tableau -->
 
 Le programme 350 – Jeux olympiques et paralympiques 2024 a également financé en 2023 le COJOP à hauteur de 44,5 M€ en AE et de 69,5 M€ en CP. Ces montants correspondent à une exécution en totalité des crédits ouverts en LFI (25 M€ de CP), complétés par un abondement de 44,5 M€ en AE = CP voté en loi de finances de fin de gestion. En effet, suite à la révision budgétaire adoptée lors du conseil d’administration du COJOP du 12 décembre 2022, la contribution de l’État au financement des Jeux a été portée à 124,4 M€, soit une augmentation de 44,5 M€ par rapport à l’engagement pluriannuel initial (80 M€).
 
@@ -1410,10 +1392,8 @@ Pour le programme 219 – Sport, trois dispositifs sont concernés : le Pass’s
 
 POINTS D’ATTENTION PAR PROGRAMME
 
-###### Tableau n° 13 : dépenses de la mission Sport, jeunesse et vie associative en faveur de la jeunesse
-
 <!-- tableau id=p059-t163 pages=59 -->
-Tableau n° 13 :   dépenses de la mission Sport, jeunesse et vie associative en faveur de la jeunesse
+- **Titre** : Tableau n° 13 :   dépenses de la mission Sport, jeunesse et vie associative en faveur de la jeunesse
 
 | Programme | Nom du dispositif | AE 2023 (en M€) | CP 2023 (en M€) |
 | --- | --- | --- | --- |
@@ -1427,9 +1407,9 @@ Tableau n° 13 :   dépenses de la mission Sport, jeunesse et vie associative en
 | › Programme 219 | Pass'sport | 18,0 | 13,1* |
 | › | 2h de sport en plus au collège (2HSC) | 0,30 | 0,054** |
 | › | SESAME | 5,0 | 3,4656*** |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données RPROG (*) Montant calculé en tenant compte de la part des jeunes de la tranche d'âge des 15 à 25 ans éligibles au dispositif, soit 18% (**) Montant calculé en tenant compte de la part des bénéficiaires de l'expérimentation scolarisés en troisième, soit 15% (***) Montant calculé en tenant compte de la part des bénéficiaires de la tranche d'âge des 15 à 25 ans éligibles au dispositif, soit 96%
+- **Source** : Cour des comptes, d’après données RPROG (*) Montant calculé en tenant compte de la part des jeunes de la tranche d'âge des 15 à 25 ans éligibles au dispositif, soit 18% (**) Montant calculé en tenant compte de la part des bénéficiaires de l'expérimentation scolarisés en troisième, soit 15% (***) Montant calculé en tenant compte de la part des bénéficiaires de la tranche d'âge des 15 à 25 ans éligibles au dispositif, soit 96%
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
@@ -1464,15 +1444,15 @@ Source : Cour des comptes à partir des données RPROG
 0,0 0,5 1,0 1,5 2,0 2,5 3,0 3,5 4,0 4,5 5,0
 
 <!-- tableau id=p062-t280 pages=62 -->
-P. 350 P. 219 P. 163
+- **Titre** : P. 350 P. 219 P. 163
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Dépenses fiscales | 0,00 | 0,08 | 3,78 |
 | Dépenses budgétaires | 0,35 | 0,58 | 0,80 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données RPROG
+- **Source** : Cour des comptes à partir des données RPROG
+<!-- /tableau -->
 
 Les dépenses fiscales de la mission Sport, jeunesse et vie associative représentent plus du double des crédits budgétaires. Malgré les recommandations répétées de la Cour, cet enjeu essentiel de la mission demeure un angle mort de sa gestion, tant du point de vue des responsables de programme que de la direction de la législation fiscale (DLF).
 
@@ -1516,10 +1496,8 @@ Le programme 219 – Sport comporte six dépenses fiscales en 2023 dont une seul
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-###### Tableau n° 14 : évolution des dépenses fiscales depuis 2010 (en M€)
-
 <!-- tableau id=p064-t140 pages=64 -->
-Tableau n° 14 :  évolution des dépenses fiscales depuis 2010 (en M€)
+- **Titre** : Tableau n° 14 :  évolution des dépenses fiscales depuis 2010 (en M€)
 
 | Tome II du PLF | Coût exécuté | Dépenses fiscales rattachées au programme 163 › Nb de dispositifs | Montant total (en M€) | Dépenses fiscales rattachées au programme 219 › Nb de dispositifs | Montant total (en M€) | Dépenses fiscales rattachées à la mission › Nb de dispositifs | Montant total (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1538,9 +1516,9 @@ Tableau n° 14 :  évolution des dépenses fiscales depuis 2010 (en M€)
 | 2024* | 2022 | 11 | 3 526 | 6 | 72 | 17 | 3 598 |
 | 2024* | 2023 (prévision) | 11 | 3 777 | 6 | 78 | 17 | 3 855 |
 | Evolution depuis 2010 |  | -2 | \+ 2 125 | 4 | \+ 62 | \+2 | \+ 1 777 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RPROG, Tome II du Voies et moyens, RAP et PAP (*) À compter du PLF 2024, le coût exécuté des dépenses fiscales en TVA est calculé sur le seul périmètre du budget de l’État après transferts aux collectivités territoriales et aux organismes de sécurité sociale.
+- **Source** : Cour des comptes d’après RPROG, Tome II du Voies et moyens, RAP et PAP (*) À compter du PLF 2024, le coût exécuté des dépenses fiscales en TVA est calculé sur le seul périmètre du budget de l’État après transferts aux collectivités territoriales et aux organismes de sécurité sociale.
+<!-- /tableau -->
 
 Après une très forte progression en 2020 (+ 273 M€ par rapport à 2019), essentiellement liée à la dépense relative au mécénat, et une augmentation plus mesurée en 2021 (+ 27 M€), le coût des dépenses fiscales a connu une nouvelle augmentation significative en 2022 (+ 302 M€) pour s’établir à 3 598 M€63. La prévision pour 2023 est de 3 855 M€, soit une nouvelle hausse de 7,1 % (+257 M€). La progression de la dépense relative au mécénat est estimée à +194 M€, tandis que celle de la dépense relative aux dons des ménages est attendue à +52 M€.
 
@@ -1582,10 +1560,8 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 a pour opérateur l�
 
 En prenant en compte les taxes affectées et les différentes catégories de subvention dont les transferts de crédits, les dépenses destinées au financement des opérateurs de la mission se sont élevées à 1 115,3 M€ en 2023, en progression de 8 % (+ 82,3 M€) par rapport à 2022, en presque totalité compte tenu de l’augmentation de la SCSP de l’ASC. Les SCSP (titre 32) demeurent le premier poste de financement à 541,4 M€, soit 31 % du total des dépenses de la mission (contre 27 % en 2022).
 
-###### Tableau n° 15 : financement des opérateurs (en M€ et CP)
-
 <!-- tableau id=p066-t328 pages=66 -->
-Tableau n° 15 :  financement des opérateurs (en M€ et CP)
+- **Titre** : Tableau n° 15 :  financement des opérateurs (en M€ et CP)
 
 | Mission | 2018 | 2019 | 2020 | 2021 | 2022 | LFI 2023 | Exéc.2023 | Variation 2023/2022 (M€) | Variation 2023/2022 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1597,9 +1573,9 @@ Tableau n° 15 :  financement des opérateurs (en M€ et CP)
 | Taxes affectées | 127,95 | 140,59 | 140,59 | 158,89 | 154,32 | 159,46 | 148,24 | -6,08 | -4% |
 | Dotation en fonds propres | 69,94 | 0,15 | 0,29 | 1,60 | 2,59 | 2,67 | 2,11 | -0,48 | -18% |
 | Total général | 738,41 | 801,98 | 964,04 | 998,01 | 1033,01 | 1262,21 | 1115,32 | 82,32 | 8% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données RPROG Nota : 1) La Solideo et l’ANS sont intégrées respectivement à partir de 2018 et 2019 même si elles n’avaient pas alors juridiquement le statut d’opérateurs ; 2) La compensation de la perte de rendement de la taxe Buffet a fait l’objet de dotations complémentaires (19,8 M€ en régularisation en 2021, 14,7 M€ en 2022, et 14,4 M€ en 2023 au stade de la LFI pour compenser la diminution de son plafond). La dotation budgétaire de l’ANS pour 2023 a été réduite de 1 M€ pour tenir compte du trop-perçu en 2021 ; 3) Les montants pour les taxes affectées sont nets des frais d’assiette et de recouvrement.
+- **Source** : Cour des comptes d’après les données RPROG Nota : 1) La Solideo et l’ANS sont intégrées respectivement à partir de 2018 et 2019 même si elles n’avaient pas alors juridiquement le statut d’opérateurs ; 2) La compensation de la perte de rendement de la taxe Buffet a fait l’objet de dotations complémentaires (19,8 M€ en régularisation en 2021, 14,7 M€ en 2022, et 14,4 M€ en 2023 au stade de la LFI pour compenser la diminution de son plafond). La dotation budgétaire de l’ANS pour 2023 a été réduite de 1 M€ pour tenir compte du trop-perçu en 2021 ; 3) Les montants pour les taxes affectées sont nets des frais d’assiette et de recouvrement.
+<!-- /tableau -->
 
 #### A - La mise en réserve appliquée aux subventions
 
@@ -1655,10 +1631,8 @@ L’augmentation de la masse salariale au cours de la période est de 4,4 % pour
 
 #### E - L’évolution des plafonds d’emplois
 
-###### Tableau n° 17 : emplois des opérateurs sous plafond (ETP)
-
 <!-- tableau id=p068-t633 pages=68 -->
-Tableau n° 17 :  emplois des opérateurs sous plafond (ETP)
+- **Titre** : Tableau n° 17 :  emplois des opérateurs sous plafond (ETP)
 
 | Tous les opérateurs de la mission | 2019 | 2020 | 2021 | LFI/LF R2022 | Exéc.2022 | LFI/LFF G2023 | Exéc.2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1694,10 +1668,8 @@ Le produit de la taxe « Buffet » était affecté depuis 2006 au centre nationa
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-###### Tableau n° 18 : évolution du rendement de la Taxe « Buffet » entre 2018 et 2023 par saison sportive
-
 <!-- tableau id=p070-t154 pages=70 -->
-Tableau n° 18 :  évolution du rendement de la Taxe « Buffet » entre 2018 et 2023 par saison sportive
+- **Titre** : Tableau n° 18 :  évolution du rendement de la Taxe « Buffet » entre 2018 et 2023 par saison sportive
 
 | En M€ | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1706,9 +1678,9 @@ Tableau n° 18 :  évolution du rendement de la Taxe « Buffet » entre 2018 et 
 | Plafond brut | 40,0 | 40,0 | 74,1 | 74,1 | 59,7 |
 | Rendement net | 52,1 | 47,0 | 56,7 | 52,1 | 46,2** |
 | Plafond net | 38,4 | 38,4 | 71,1 | 71,1 | 57,3 |
-<!-- /tableau -->
 
-Source : RPROG (*) Pour 2023, montant perçu par l’ANS (montant net au 31/12/2023, augmenté de 4 % pour les frais d’assiette et de recouvrement) (**) Pour 2023, montant perçu par l’ANS au 31/12/2023
+- **Source** : RPROG (*) Pour 2023, montant perçu par l’ANS (montant net au 31/12/2023, augmenté de 4 % pour les frais d’assiette et de recouvrement) (**) Pour 2023, montant perçu par l’ANS au 31/12/2023
+<!-- /tableau -->
 
 Compte tenu de la défaillance du diffuseur concernant les droits de diffusion du football professionnel73, le rendement de la taxe « Buffet » a été inférieur au montant attendu en 2021 et 2022. La perte de rendement de la taxe a fait l’objet d’une compensation budgétaire de 19,8 M€ en 2021 prélevée sur les crédits inutilisés du Pass’sport, soit un montant supérieur de 5,3 M€ à la perte de recette définitivement constatée cette année-là (14,4 M€). Ces 5,3 M€ sont venus compléter les 14,7 M€ versés en 2022 à l’ANS selon le même schéma, portant la compensation à un total de 20 M€ contre une perte de rendement de la taxe de 19 M€ cette même année. La surcompensation de 1 M€ en résultant a été déduite de la dotation allouée à l’ANS en 2023. Pour l’année 2023, l’ANS a perçu un montant de 46,2 M€, soit un différentiel de 11,1 M€ par rapport au plafond net de la taxe. Aucun versement à l’ANS n’est intervenu au-delà du montant budgétisé correspondant à l’abaissement du plafond de la taxe.
 
@@ -1758,7 +1730,7 @@ FEJ 7,4
 <!-- entete-page: 73 -->
 
 <!-- tableau id=p073-t078 pages=73 -->
-MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
+- **Titre** : MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 |  |
 | --- |
@@ -1800,10 +1772,8 @@ ANNEXES
 
 79
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p079-t161 pages=79-80 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° reco 2022 | Libellé de la recommandation | Observation de l'administration | Observation de la Cour | Appréciation du degré de mise en œuvre | Suite donnée par la Cour dans la NEB 2023 |
 | --- | --- | --- | --- | --- | --- |

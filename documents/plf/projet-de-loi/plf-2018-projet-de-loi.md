@@ -554,10 +554,8 @@ La compensation de la baisse des cotisations maladie des exploitants agricoles a
 <!-- p. 24 -->
 <!-- entete-page: 24 Projet de loi de finances EXPOSÉ GÉNÉRAL DES MOTIFS PLF 2018 -->
 
-###### 3. Typologie des changements de périmètre depuis 2014
-
 <!-- tableau id=p024-t148 pages=24 -->
-\3.  Typologie des changements de périmètre depuis 2014
+- **Titre** : 3.  Typologie des changements de périmètre depuis 2014
 
 |  | LFI 2014 | LFI 2015 | LFI 2016 | LFI 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -598,7 +596,9 @@ Le Gouvernement souhaite par ailleurs renforcer le rôle du Parlement lors de l�
 
 #### Évaluation des recettes du budget général
 
-<!-- tableau id=p026-t199 pages=26 unite="(en millions d’euros)" -->
+<!-- tableau id=p026-t199 pages=26 -->
+- **Unité** : (en millions d’euros)
+
 | Désignation des recettes | Évaluations initiales pour 2017 | Évaluations révisées pour 2017 | Évaluations pour 2018 |
 | --- | --- | --- | --- |
 | A. Recettes fiscales | 401 182 | 398 320 | 403 978 |
@@ -654,7 +654,7 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 (En points de produit intérieur brut ; l'écart entre le solde effectif et la somme de ses composantes
 
 <!-- tableau id=p029-t244 pages=29 -->
-s'explique par l'arrondi au dixième des différentes valeurs)
+- **Titre** : s'explique par l'arrondi au dixième des différentes valeurs)
 
 |  | EXÉCUTION 2016 | PRÉVISION D’EXÉCUTION 2017 | PRÉVISION 2018 |
 | --- | --- | --- | --- |
@@ -1044,7 +1044,7 @@ Enfin, le taux réduit de 5,5 % de la TVA sera maintenu sans discontinuité pour
 (2) A. – Le tableau du 1° du 1 de l’article 265 est remplacé par le tableau suivant :
 
 <!-- tableau id=p042-t219 pages=42-43 -->
-(3) «
+- **Titre** : (3) «
 
 | DÉSIGNATION DES PRODUITS (numéros du tarif des douanes) | INDICE d'identification | UNITÉ de perception | TARIF (en euros) › 2018 | TARIF (en euros) › 2019 | TARIF (en euros) › 2020 | TARIF (en euros) › 2021 | TARIF (en euros) › À compter de 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1168,7 +1168,7 @@ thermiques à allumage par compression
 (5) B. – Le tableau du 8 de l’article 266 quinquies est remplacé par le tableau suivant :
 
 <!-- tableau id=p045-t184 pages=45 -->
-(6) «
+- **Titre** : (6) «
 
 | DÉSIGNATION DES PRODUITS | UNITÉ DE PERCEPTION | TARIF (en euros) › 2018 | TARIF (en euros) › 2019 | TARIF (en euros) › 2020 | TARIF (en euros) › 2021 | TARIF (en euros) › À compter de 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1180,7 +1180,7 @@ thermiques à allumage par compression
 (8) C. – Le tableau du 6 de l’article 266 quinquies B est remplacé par le tableau suivant :
 
 <!-- tableau id=p045-t328 pages=45 -->
-(9) «
+- **Titre** : (9) «
 
 | DÉSIGNATION DES PRODUITS | UNITÉ DE PERCEPTION | TARIF (en euros) › 2018 | TARIF (en euros) › 2019 | TARIF (en euros) › 2020 | TARIF (en euros) › 2021 | TARIF (en euros) › À compter de 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1192,7 +1192,7 @@ thermiques à allumage par compression
 (11) D. – Le tableau du B du 8 de l’article 266 quinquies C est remplacé par le tableau suivant :
 
 <!-- tableau id=p045-t467 pages=45 -->
-(12) «
+- **Titre** : (12) «
 
 | DÉSIGNATION DES PRODUITS | UNITÉ DE PERCEPTION | TARIF (en euros) |
 | --- | --- | --- |
@@ -2256,7 +2256,7 @@ Les nouvelles modalités d’imposition entreront en vigueur à compter de 2018.
 (88) « Art. 977. – 1. Le tarif de l’impôt est fixé à :
 
 <!-- tableau id=p069-t212 pages=69 -->
-(89) (En pourcentage)
+- **Titre** : (89) (En pourcentage)
 
 | FRACTION DE LA VALEUR NETTE TAXABLE du patrimoine | TARIF applicable |
 | --- | --- |
@@ -2845,7 +2845,7 @@ Les points IV à X définissent les montants cibles des variables d’ajustement
 (21) 4° Le tableau du neuvième alinéa est remplacé par le tableau suivant :
 
 <!-- tableau id=p083-t642 pages=83-84 -->
-(22) «
+- **Titre** : (22) «
 
 | RÉGIONS | POURCENTAGE |
 | --- | --- |
@@ -2902,10 +2902,8 @@ Au total, le présent article se traduit par un transfert de ressources fiscales
 
 (1) Pour 2018, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 40 326 598 000 € qui se répartissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p085-t216 pages=85 -->
-(2)
+- **Titre** : (2)
 
 | Intitulé du prélèvement | Montant (en euros) |
 | --- | --- |
@@ -3041,7 +3039,7 @@ Chambres des métiers et de l’artisanat »
 (27) 24° Après la soixante-sixième ligne, sont insérées deux lignes ainsi rédigées :
 
 <!-- tableau id=p087-t713 pages=87 -->
-(28) «
+- **Titre** : (28) «
 
 |  |  |  |
 | --- | --- | --- |
@@ -3238,7 +3236,7 @@ Le présent article vise, enfin, à matérialiser l’engagement de la France, i
 (2) 1° Le tableau figurant au a est remplacé par le tableau suivant :
 
 <!-- tableau id=p095-t216 pages=95-96 -->
-(3) «
+- **Titre** : (3) «
 
 | TAUX D’EMISSION DE DIOXYDE DE CARBONE (en grammes par kilomètre) | TARIF DE LA TAXE (en euros) |
 | --- | --- |
@@ -3319,7 +3317,7 @@ Le présent article vise, enfin, à matérialiser l’engagement de la France, i
 (4) 2° Le tableau figurant au b est remplacé par le tableau suivant :
 
 <!-- tableau id=p096-t376 pages=96 -->
-(5) «
+- **Titre** : (5) «
 
 | PUISSANCE FISCALE (en chevaux-vapeur) | TARIF DE LA TAXE (en euros) |
 | --- | --- |
@@ -3484,10 +3482,9 @@ L’estimation de la contribution française prend également en compte, pour un
 
 (1) I. - Pour 2018, les ressources affectées au budget, évaluées dans l’état A annexé à la présente loi, les plafonds des charges et l’équilibre général qui en résulte sont fixés aux montants suivants :
 
-###### (2)
-
-<!-- tableau id=p101-t282 pages=101 unite="(En millions d’euros *)" -->
-(2)
+<!-- tableau id=p101-t282 pages=101 -->
+- **Titre** : (2)
+- **Unité** : (En millions d’euros *)
 
 |  | RESSOURCES | CHARGES | SOLDES |
 | --- | --- | --- | --- |
@@ -3530,10 +3527,8 @@ L’estimation de la contribution française prend également en compte, pour un
 
 ###### (5)
 
-###### (En milliards d’euros)
-
 <!-- tableau id=p102-t196 pages=102 -->
-(En milliards d’euros)
+- **Titre** : (En milliards d’euros)
 
 | Besoin de financement |  |
 | --- | --- |
@@ -3681,10 +3676,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 
 (1) Le plafond des autorisations d’emplois de l’État, pour 2018, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p109-t271 pages=109 -->
-(2)
+- **Titre** : (2)
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en ETPT |
 | --- | --- |
@@ -3742,10 +3735,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 
 (1) Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2018, exprimé en équivalents temps plein travaillé, est fixé à 404 472 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p111-t205 pages=111-112 -->
-(2)
+- **Titre** : (2)
 
 | Mission / Programme | Plafond exprimé en ETPT |
 | --- | --- |
@@ -3862,10 +3853,8 @@ Le plafond des autorisations d’emplois autorisé par programme dans le tableau
 
 (1) I. - Pour 2018, le plafond des autorisations d’emplois des agents de droit local des établissements à autonomie financière mentionnés à l’article 66 de la loi de finances pour 1974 (n° 73-1150 du 27 décembre 1973), exprimé en équivalents temps plein, est fixé à 3 449. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p114-t214 pages=114 -->
-(2)
+- **Titre** : (2)
 
 | MISSION / PROGRAMME | PLAFOND exprimé en équivalents temps plein |
 | --- | --- |
@@ -3890,10 +3879,8 @@ Comme en 2017, ce plafond s’applique aux seuls agents de droit local recrutés
 
 (1) Pour 2018, le plafond des autorisations d’emplois de diverses autorités publiques dont les effectifs ne sont pas inclus dans un plafond d’autorisation des emplois rémunérés par l’État, exprimé en équivalents temps plein travaillé, est fixé à 2 577 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p115-t214 pages=115 -->
-(2)
+- **Titre** : (2)
 
 |  | PLAFOND exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -3926,10 +3913,8 @@ Aussi le présent article fixe-t-il, pour 2018, des plafonds couvrant l’ensemb
 
 (1) Les reports de 2017 sur 2018 susceptibles d’être effectués à partir des programmes mentionnés dans le tableau figurant ci-dessous ne pourront excéder le montant des crédits ouverts sur ces mêmes programmes par la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017.
 
-###### (2)
-
 <!-- tableau id=p116-t265 pages=116 -->
-(2)
+- **Titre** : (2)
 
 | INTITULÉ du programme 2017 | INTITULÉ de la mission de rattachement 2017 | INTITULÉ du programme 2018 | INTITULÉ de la mission de rattachement 2018 |
 | --- | --- | --- | --- |
@@ -4495,7 +4480,7 @@ La présente mesure vise donc à mettre fin à cette inégalité de traitement e
 (13) « Le montant mensuel de la réduction de loyer de solidarité est fixé chaque année par arrêté conjoint des ministres chargés du logement et du budget dans la limite des montants fixés de la manière suivante pour l’année 2018 :
 
 <!-- tableau id=p135-t553 pages=135 -->
-(14) «
+- **Titre** : (14) «
 
 | Désignation | Montant maximal (en euros) |
 | --- | --- |
@@ -5071,19 +5056,16 @@ Gérald DARMANIN
 
 #### ÉTAT A (Article 28 du projet de loi) Voies et moyens
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p158-t243 pages=158 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p158-t243 pages=158 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 <!-- /tableau -->
 
-###### 1. Recettes fiscales
-
 <!-- tableau id=p158-t328 pages=158 -->
-\1. Recettes fiscales
+- **Titre** : 1. Recettes fiscales
 
 |  |  |  |
 | --- | --- | --- |
@@ -5124,7 +5106,9 @@ BUDGET GÉNÉRAL
 <!-- p. 159 -->
 <!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 159 -->
 
-<!-- tableau id=p159-t130 pages=159-161 unite="(en euros)" -->
+<!-- tableau id=p159-t130 pages=159-161 -->
+- **Unité** : (en euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | 17. Enregistrement, timbre, autres contributions et taxes indirectes | 32 957 910 000 |
@@ -5273,10 +5257,9 @@ BUDGET GÉNÉRAL
 <!-- p. 162 -->
 <!-- entete-page: 162 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p162-t178 pages=162 unite="(en euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p162-t178 pages=162 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -5307,10 +5290,9 @@ Récapitulation des recettes du budget général
 <!-- p. 163 -->
 <!-- entete-page: PLF 2018 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 163 -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p163-t178 pages=163 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p163-t178 pages=163 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette › Contrôle et exploitation aériens | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -5352,10 +5334,9 @@ BUDGETS ANNEXES
 <!-- p. 164 -->
 <!-- entete-page: 164 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p164-t178 pages=164-167 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p164-t178 pages=164-167 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -5487,10 +5468,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 168 -->
 <!-- entete-page: 168 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p168-t178 pages=168-169 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p168-t178 pages=168-169 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -5541,10 +5521,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT B (Article 29 du projet de loi) Répartition, par mission et programme, des crédits du budget général
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p170-t247 pages=170-174 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p170-t247 pages=170-174 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5765,10 +5744,9 @@ BUDGET GÉNÉRAL
 
 #### ÉTAT C (Article 30 du projet de loi) Répartition, par mission et programme, des crédits des budgets annexes
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p175-t247 pages=175 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p175-t247 pages=175 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5789,10 +5767,9 @@ BUDGETS ANNEXES
 
 #### ÉTAT D (Article 31 du projet de loi) Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p176-t263 pages=176-177 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p176-t263 pages=176-177 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5845,10 +5822,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 178 -->
 <!-- entete-page: 178 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2018 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p178-t178 pages=178 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p178-t178 pages=178 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5887,10 +5863,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 #### ÉTAT E (Article 32 du projet de loi) Répartition des autorisations de découvert
 
-### COMPTES DE COMMERCE
-
-<!-- tableau id=p179-t247 pages=179 unite="(en euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p179-t247 pages=179 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -5909,10 +5884,9 @@ COMPTES DE COMMERCE
 |  | Total | 19 880 809 800 |
 <!-- /tableau -->
 
-### COMPTES D’OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p179-t561 pages=179 unite="(en euros)" -->
-COMPTES D’OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p179-t561 pages=179 -->
+- **Titre** : COMPTES D’OPÉRATIONS MONÉTAIRES
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -5931,10 +5905,8 @@ COMPTES D’OPÉRATIONS MONÉTAIRES
 
 #### Présentation des recettes et dépenses budgétaires pour 2018 en une section de fonctionnement et une section d’investissement
 
-###### I.Section de fonctionnement
-
 <!-- tableau id=p182-t246 pages=182 -->
-I.Section de fonctionnement
+- **Titre** : I.Section de fonctionnement
 
 | Charges pour 2018 | (En Md€) | Produits pour 2018 | (En Md€) |
 | --- | --- | --- | --- |
@@ -5959,10 +5931,8 @@ I.Section de fonctionnement
 |  |  | Total | 366,8 |
 <!-- /tableau -->
 
-###### II.Section d’investissement
-
 <!-- tableau id=p182-t597 pages=182 -->
-II.Section d’investissement
+- **Titre** : II.Section d’investissement
 
 | Emplois pour 2018 | (En Md€) | Ressources pour 2018 | (En Md€) |
 | --- | --- | --- | --- |
@@ -5975,7 +5945,7 @@ II.Section d’investissement
 | 3. Neutralisation des opérations budgétaires sans impact en trésorerie* | 0,3 |  |  |
 | Total | 208,3 | Total | 208,3 |
 
-* Ces opérations se composent des décaissements au titre des deux programmes d'investissements d'avenir et l'annulation des opérations budgétaires sans impact en trésorerie, soit principalement la charge d'indexation du capital des titres indexés
+- **Note** : * Ces opérations se composent des décaissements au titre des deux programmes d'investissements d'avenir et l'annulation des opérations budgétaires sans impact en trésorerie, soit principalement la charge d'indexation du capital des titres indexés
 <!-- /tableau -->
 
 <!-- p. 183 -->
@@ -5985,7 +5955,9 @@ II.Section d’investissement
 
 #### 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2018 à ceux votés pour 2017 (hors fonds de concours)
 
-<!-- tableau id=p183-t251 pages=183-186 unite="(en euros)" -->
+<!-- tableau id=p183-t251 pages=183-186 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2017 | d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -6155,10 +6127,9 @@ II.Section d’investissement
 <!-- p. 187 -->
 <!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 187 -->
 
-#### 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2018 à ceux votés pour 2017 (hors fonds de concours)
-
-<!-- tableau id=p187-t221 pages=187 unite="(en euros)" -->
-\2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2018 à ceux votés pour 2017 (hors fonds de concours)
+<!-- tableau id=p187-t221 pages=187 -->
+- **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2018 à ceux votés pour 2017 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics |
 | --- | --- | --- | --- | --- |
@@ -6166,10 +6137,8 @@ II.Section d’investissement
 | › | LFI 2017 | PLF 2018 | LFI 2017 | PLF 2018 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p187-t307 pages=187 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -6185,7 +6154,9 @@ Missions constituées de dotations
 <!-- p. 188 -->
 <!-- entete-page: 188 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
-<!-- tableau id=p188-t117 pages=188-189 unite="(en euros)" -->
+<!-- tableau id=p188-t117 pages=188-189 -->
+- **Unité** : (en euros)
+
 | Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations › LFI 2017 | Titre 2. Dépenses de personnel › d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -6271,7 +6242,9 @@ Missions constituées de dotations
 <!-- p. 190 -->
 <!-- entete-page: 190 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
-<!-- tableau id=p190-t117 pages=190-191 unite="(en euros)" -->
+<!-- tableau id=p190-t117 pages=190-191 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2017 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -6369,7 +6342,9 @@ Missions constituées de dotations
 <!-- p. 192 -->
 <!-- entete-page: 192 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
-<!-- tableau id=p192-t117 pages=192 unite="(en euros)" -->
+<!-- tableau id=p192-t117 pages=192 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2017 | Titre 3. Dépenses de fonctionnement › Autorisations | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables (LFI 2017 retraitée) | 197 846 | 093 | 193 976 361 | 247 676 582 | 227 266 719 |
@@ -6421,7 +6396,9 @@ Missions constituées de dotations
 <!-- p. 193 -->
 <!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 193 -->
 
-<!-- tableau id=p193-t117 pages=193 unite="(en euros)" -->
+<!-- tableau id=p193-t117 pages=193 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2017 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Travail et emploi | 1 756 701 705 | 1 663 216 474 | 1 770 638 842 | 1 659 799 896 |
@@ -6434,7 +6411,9 @@ Missions constituées de dotations
 <!-- p. 194 -->
 <!-- entete-page: 194 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
-<!-- tableau id=p194-t128 pages=194 unite="(en euros)" -->
+<!-- tableau id=p194-t128 pages=194 -->
+- **Unité** : (en euros)
+
 | Titre 4. | Charges de la dette de l’État |  |  |
 | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement | Crédits de | paiement |
@@ -6446,7 +6425,9 @@ Missions constituées de dotations
 <!-- p. 195 -->
 <!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 195 -->
 
-<!-- tableau id=p195-t130 pages=195-196 unite="(en euros)" -->
+<!-- tableau id=p195-t130 pages=195-196 -->
+- **Unité** : (en euros)
+
 | Titre 5. › Mission / Programme | Dépenses d’investissement › Autorisations › LFI 2017 | Dépenses d’investissement › d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
@@ -6533,7 +6514,9 @@ Missions constituées de dotations
 <!-- p. 197 -->
 <!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 197 -->
 
-<!-- tableau id=p197-t130 pages=197-198 unite="(en euros)" -->
+<!-- tableau id=p197-t130 pages=197-198 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2017 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
@@ -6633,7 +6616,9 @@ Missions constituées de dotations
 <!-- p. 199 -->
 <!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 199 -->
 
-<!-- tableau id=p199-t130 pages=199 unite="(en euros)" -->
+<!-- tableau id=p199-t130 pages=199 -->
+- **Unité** : (en euros)
+
 | Titre › Mission / Programme | 6. Dépenses d’intervention › Autorisations › LFI 2017 | 6. Dépenses d’intervention › d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 0 | 0 | 183 163 425 | 183 825 031 |
@@ -6684,7 +6669,9 @@ Missions constituées de dotations
 <!-- p. 200 -->
 <!-- entete-page: 200 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
-<!-- tableau id=p200-t130 pages=200 unite="(en euros)" -->
+<!-- tableau id=p200-t130 pages=200 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention › Autorisations › LFI 2017 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Conception, gestion et évaluation des politiques de l'emploi et du travail |  | 270 791 | 207 251 | 270 791 | 207 251 |
@@ -6693,7 +6680,9 @@ Missions constituées de dotations
 <!-- p. 201 -->
 <!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 201 -->
 
-<!-- tableau id=p201-t130 pages=201-202 unite="(en euros)" -->
+<!-- tableau id=p201-t130 pages=201-202 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2017 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
@@ -6756,7 +6745,9 @@ Missions constituées de dotations
 
 #### 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2018 à ceux votés pour 2017 (budget général ; hors fonds de concours)
 
-<!-- tableau id=p203-t227 pages=203 unite="(en euros)" -->
+<!-- tableau id=p203-t227 pages=203 -->
+- **Unité** : (en euros)
+
 | Titre / Catégorie | Autorisations › LFI 2017 | d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
 | Titre. 1er. Dotations des pouvoirs publics | 990 920 236 | 991 742 491 | 990 920 236 | 991 742 491 |
@@ -6790,10 +6781,9 @@ Missions constituées de dotations
 <!-- p. 204 -->
 <!-- entete-page: 204 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
-#### 4. Tableau d’évolution des plafonds d’emplois
-
-<!-- tableau id=p204-t199 pages=204-205 unite="(en ETPT)" -->
-\4. Tableau d’évolution des plafonds d’emplois
+<!-- tableau id=p204-t199 pages=204-205 -->
+- **Titre** : 4. Tableau d’évolution des plafonds d’emplois
+- **Unité** : (en ETPT)
 
 | Ministère ou budget annexe / Programme | Emplois 2017 | Emplois 2018 |
 | --- | --- | --- |
@@ -6877,10 +6867,9 @@ Missions constituées de dotations
 <!-- p. 206 -->
 <!-- entete-page: 206 Projet de loi de finances INFORMATIONS ANNEXES PLF 2018 -->
 
-#### 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2018 à celles de 2017
-
-<!-- tableau id=p206-t212 pages=206-208 unite="(en euros)" -->
-\5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2018 à celles de 2017
+<!-- tableau id=p206-t212 pages=206-208 -->
+- **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2018 à celles de 2017
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations › LFI 2017 | d’engagement › PLF 2018 | Crédits de LFI 2017 | paiement › PLF 2018 |
 | --- | --- | --- | --- | --- |
@@ -6986,10 +6975,9 @@ Missions constituées de dotations
 <!-- p. 209 -->
 <!-- entete-page: PLF 2018 INFORMATIONS ANNEXES Projet de loi de finances 209 -->
 
-#### 6. Présentation, regroupée par ministère, des crédits proposés pour 2018 par programme du budget général
-
-<!-- tableau id=p209-t212 pages=209-211 unite="(en euros)" -->
-\6. Présentation, regroupée par ministère, des crédits proposés pour 2018 par programme du budget général
+<!-- tableau id=p209-t212 pages=209-211 -->
+- **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2018 par programme du budget général
+- **Unité** : (en euros)
 
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7143,10 +7131,9 @@ Missions constituées de dotations
 
 #### Tableaux de synthèse des comptes spéciaux
 
-##### Solde des comptes spéciaux
-
-<!-- tableau id=p212-t260 pages=212 unite="(en euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p212-t260 pages=212 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -7165,10 +7152,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-##### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p212-t547 pages=212 unite="(en euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p212-t547 pages=212 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2017 | PLF 2018 |
 | --- | --- | --- |

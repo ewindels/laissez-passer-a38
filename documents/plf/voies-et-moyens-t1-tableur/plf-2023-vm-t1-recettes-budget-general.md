@@ -27,8 +27,9 @@ errata: []
 
 V&M - Evolution des recettes du budget général
 
-<!-- tableau id=p002-t005 feuille=Recettes plage=B5:K37 unite="En millions d'euros" -->
-En millions d'euros
+<!-- tableau id=p002-t005 feuille=Recettes plage=B5:K37 -->
+- **Titre** : En millions d'euros
+- **Unité** : En millions d'euros
 
 | Désignation des recettes | Exécution 2021 | Évaluation initiale pour 2022 LFI | Évaluation révisée pour 2022 LFR 1 | Évaluation révisée pour 2022 PLF 2023 | Ecarts entre les évaluations pour 2022 et proposées pour 2023 › Effet de l'évolution spontanée | Mesures antèrieures au présent PLF | Mesures nouvelles du présent PLF | Mesures de périmètre et de transfert | Evaluation proposée pour 2023 PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -74,8 +75,9 @@ V&M - Tableau récapitulatif des mesures nouvelles au présent PLF
 
 En millions d'euros
 
-<!-- tableau id=p003-t006 feuille="MN au présent PLF" plage=B6:F11 unite="En millions d'euros" -->
-Mesures nouvelles au présent PLF
+<!-- tableau id=p003-t006 feuille="MN au présent PLF" plage=B6:F11 -->
+- **Titre** : Mesures nouvelles au présent PLF
+- **Unité** : En millions d'euros
 
 | Impôt | Ligne budgétaire | Libellé | Nature | 2023 |
 | --- | --- | --- | --- | --- |
@@ -90,8 +92,9 @@ Mesures nouvelles au présent PLF
 
 V&M - Tableau récapitulatif des mesures de périmètre et de transfert
 
-<!-- tableau id=p004-t005 feuille="MP et MT" plage=B5:H23 unite="En millions d'euros" -->
-En millions d'euros
+<!-- tableau id=p004-t005 feuille="MP et MT" plage=B5:H23 -->
+- **Titre** : En millions d'euros
+- **Unité** : En millions d'euros
 
 |  |  | Mesures de périmètre | Mesures de transfert › Collectivités territoriales | Sécurité sociale | Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -120,8 +123,9 @@ En millions d'euros
 
 V&M - Tableau récapitulatif des recettes non fiscales
 
-<!-- tableau id=p006-t004 feuille=RNF plage=B4:L74 unite="En millions d'euros" -->
-En millions d'euros
+<!-- tableau id=p006-t004 feuille=RNF plage=B4:L74 -->
+- **Titre** : En millions d'euros
+- **Unité** : En millions d'euros
 
 | Ligne | Désignation des recettes | Exécution 2021 | Évaluation initiale pour 2022 LFI | Évaluation révisée pour 2022 LFR 1 | Évaluation révisée pour 2022 PLF 2023 | Ecarts entre les évaluations pour 2022 et proposées pour 2023 › Effet de l'évolution spontanée | Mesures antèrieures au présent PLF | Mesures nouvelles du présent PLF | Mesures de périmètre et de transfert | Evaluation proposée pour 2023 PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -194,8 +198,9 @@ En millions d'euros
 
 V&M - Tableau récapitulatif des remboursements et dégrèvements
 
-<!-- tableau id=p007-t004 feuille=RFN plage=B4:L108 unite="En millions d'euros" -->
-En millions d'euros
+<!-- tableau id=p007-t004 feuille=RFN plage=B4:L108 -->
+- **Titre** : En millions d'euros
+- **Unité** : En millions d'euros
 
 | Ligne | Désignation des recettes | Exécution 2021 | Évaluation initiale pour 2022 LFI | Évaluation révisée pour 2022 LFR 1 | Évaluation révisée pour 2022 PLF 2023 | Ecarts entre les évaluations pour 2022 et proposées pour 2023 › Effet de l'évolution spontanée | Mesures antèrieures au présent PLF | Mesures nouvelles du présent PLF | Mesures de périmètre et de transfert | Evaluation proposée pour 2023 PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,8 +308,9 @@ En millions d'euros
 
 V&M - Tableau récapitulatif des remboursements et dégrèvements
 
-<!-- tableau id=p008-t004 feuille=R&D plage=B4:L40 unite="En millions d'euros" -->
-En millions d'euros
+<!-- tableau id=p008-t004 feuille=R&D plage=B4:L40 -->
+- **Titre** : En millions d'euros
+- **Unité** : En millions d'euros
 
 | Ligne | Désignation des recettes | Exécution 2021 | Évaluation initiale pour 2022 LFI | Évaluation révisée pour 2022 LFR 1 | Évaluation révisée pour 2022 PLF 2023 | Ecarts entre les évaluations pour 2022 et proposées pour 2023 › Effet de l'évolution spontanée | Mesures antèrieures au présent PLF | Mesures nouvelles du présent PLF | Mesures de périmètre et de transfert | Evaluation proposée pour 2023 PLF 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -349,7 +355,7 @@ En millions d'euros
 V&M - Base de données des mesures nouvelles et de transfert chiffrées
 
 <!-- tableau id=p009-t005 feuille="MN, MT et MP" plage=B5:H176 -->
-PLF 2023 - V&M - MN
+- **Titre** : PLF 2023 - V&M - MN
 
 | Impôt | Lignes budgétaires | Intitulé de la mesure | Dispositif concerné | Références | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |

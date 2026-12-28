@@ -36,10 +36,8 @@ errata: []
 
 ## Recettes fiscales de l’État
 
-###### Prévision et exécution des recettes fiscales nettes de l’État en 2017
-
 <!-- tableau id=p002-t242 pages=2 -->
-Prévision et exécution des recettes fiscales nettes de l’État en 2017
+- **Titre** : Prévision et exécution des recettes fiscales nettes de l’État en 2017
 
 | Md€ | Exécution 2016 | LFI 2017 | LFR1 2017 | LFR2 2017 | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -49,9 +47,9 @@ Prévision et exécution des recettes fiscales nettes de l’État en 2017
 | Taxe sur la valeur ajoutée nette | 144,4 | 149,3 | 150,5 | 151,4 | 152,4 |
 | Autres recettes fiscales | 22,0 | 30,0 | 23,0 | 23,3 | 23,4 |
 | Recettes fiscales nettes | 284,1 | 292,3 | 289,6 | 291,3 | 295,6 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### Ventilation des recettes fiscales en 2017 (Md€)
 
@@ -262,10 +260,8 @@ Le produit de tous les grands impôts augmente, y compris de la TICPE, même si 
 <!-- p. 13 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 13 -->
 
-###### Tableau n° 1 : Recettes fiscales nettes de l’État (Md€)
-
 <!-- tableau id=p013-t293 pages=13 -->
-Tableau n° 1 : Recettes fiscales nettes de l’État (Md€)
+- **Titre** : Tableau n° 1 : Recettes fiscales nettes de l’État (Md€)
 
 | Md€ | Exécution 2016 | Exécution 2017 | Écart |
 | --- | --- | --- | --- |
@@ -275,9 +271,9 @@ Tableau n° 1 : Recettes fiscales nettes de l’État (Md€)
 | Taxe sur la valeur ajoutée nette | 144,4 | 152,4 | \+8 |
 | Autres recettes fiscales (hors correction) | 22 | 23,4 | \+1,4 |
 | Recettes fiscales nettes | 284,1 | 295,6 | \+11,5 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### Les composantes de l’évolution des recettes fiscales
 
@@ -357,19 +353,17 @@ Il subsiste une part inexpliquée dans l’évolution de la TVA, plus élevée e
 <!-- p. 17 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 17 -->
 
-###### Tableau n° 2 : Évolution de la TVA depuis 2015
-
 <!-- tableau id=p017-t233 pages=17 -->
-Tableau n° 2 : Évolution de la TVA depuis 2015
+- **Titre** : Tableau n° 2 : Évolution de la TVA depuis 2015
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Croissance spontanée des recettes de TVA au sens de la comptabilité nationale (champ État) | 1,6 % | 1,9 % | 4,9 % |
 | › dont croissance des emplois taxables y compris effets de structure | 0,6 % | 1,8 % | 3,2 % |
 | › dont « inexpliqué » par le modèle utilisé | 1,0 % | 0,0 % | 1,7 % |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 L’administration indique avoir observé une plus faible croissance des dépôts des demandes de remboursement de crédits de TVA en cours d’année, évolution prise en compte dans la LFR1. Le niveau des remboursements de crédits de TVA est à relier à l’évolution d’indicateurs macro-économiques en particulier l’investissement des sociétés non-financières.
 
@@ -390,17 +384,15 @@ Cet effet se décompose en - 1,7 Md€ pour les mesures antérieures à la LFI 2
 
 ###### Tableau n° 3 : Impact net des mesures sur les recettes fiscales en 2017
 
-###### (M€)
-
 <!-- tableau id=p018-t257 pages=18 -->
-(M€)
+- **Titre** : (M€)
 
 | Mesures antérieures à la LFI | Mesures nouvelles LFI et LFR | Mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- |
 | - 1731 | - 798 | - 201 | - 2730 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ##### 1.2.1 Les mesures touchant à la législation ont réduit les recettes de 2,5 Md€ par rapport à 2016
 
@@ -419,10 +411,8 @@ Les mesures antérieures ont un impact négatif de 0,1 Md€ sur l’IR. Cette d
 
 ###### Tableau n° 4 : Effet des mesures antérieures et nouvelles concernant
 
-###### l’IR (Md€) en 2017
-
 <!-- tableau id=p019-t206 pages=19 -->
-l’IR (Md€) en 2017
+- **Titre** : l’IR (Md€) en 2017
 
 |  |  |  | Mesures sur l’IR |  |
 | --- | --- | --- | --- | --- |
@@ -434,9 +424,9 @@ l’IR (Md€) en 2017
 |  | Mesures antérieures |  |  | -0,1 |
 | › LFI 2017 |  | Réduction d’impôt sur le revenu en faveur des ménages |  | -1,0 |
 |  | Mesures nouvelles |  |  | -1,0 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La hausse de la part carbone de la TICPE conduit à une augmentation des recettes de 1,4 Md€ sur la part État, l’ensemble des mesures antérieures concernant la TICPE ayant un impact global positif de 1,7 Md€.
 
@@ -457,27 +447,23 @@ Le traitement du contentieux de série a débuté en fin d’année 2017 en prio
 
 ###### Tableau n° 5 : Litiges relatifs à la taxe sur les dividendes traités en
 
-###### 2017 (remboursement rattaché à l’exercice 2017) en M€
-
 <!-- tableau id=p020-t556 pages=20 -->
-2017 (remboursement rattaché à l’exercice 2017) en M€
+- **Titre** : 2017 (remboursement rattaché à l’exercice 2017) en M€
 
 | Stade du litige | Nombre | Droits dégrevés | Intérêts moratoires | Total |
 | --- | --- | --- | --- | --- |
 | Réclamations | 125 | 3 068 | 307 | 3 375 |
 | Litiges portés devant le tribunal administratif | 60 | 1 640 | 237 | 1 876 |
 | Total général | 185 | 4 708 | 543 | 5 252 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
-###### Tableau n° 6 : mesures antérieures et nouvelles - IS (Md€ en 2017)
-
 <!-- tableau id=p021-t194 pages=21 -->
-Tableau n° 6 : mesures antérieures et nouvelles - IS (Md€ en 2017)
+- **Titre** : Tableau n° 6 : mesures antérieures et nouvelles - IS (Md€ en 2017)
 
 |  |  |  | Mesures sur l’IS |  |
 | --- | --- | --- | --- | --- |
@@ -492,18 +478,16 @@ Tableau n° 6 : mesures antérieures et nouvelles - IS (Md€ en 2017)
 | › LFI 2017 |  | Modification du régime des acomptes d’IS |  | \+0,5 |
 | › LFR1 2017 |  | Contribution exceptionnelle à l’IS |  | \+4,9 |
 | › | Mesures nouvelles |  |  | \+5,1 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les encaissements du STDR en recettes fiscales ont diminué en 2017 de 1,0 Md€ par rapport à 2016, la prévision initiale s’établissant à 2,1 Md€ et l’exécution à 1,1 Md€, s’agissant de la part revenant à l’État. Avec les prélèvements sociaux, les encaissements totaux du STDR se sont élevés à 1,3 Md€ en 2017.
 
 ###### Tableau n° 7 : Encaissements du STDR depuis 2014 (droits et
 
-###### pénalités, Md€) (toutes administrations publiques)
-
 <!-- tableau id=p021-t534 pages=21 -->
-pénalités, Md€) (toutes administrations publiques)
+- **Titre** : pénalités, Md€) (toutes administrations publiques)
 
 | Nature de l'impôt | 2014 | 2015 | 2016 | 2017 | Total | en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -514,9 +498,9 @@ pénalités, Md€) (toutes administrations publiques)
 | Amendes | 118 | 298 | 331 | 59 | 806 | 10 % |
 | Divers (taxe sur les métaux précieux, TVA ...) |  | 0,2 | 0,2 | 3 | 3,4 | 0 % |
 | Total | 1 914 | 2 654 | 2 476 | 1 315 | 8 359 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, direction du budget
+- **Source** : Cour des comptes, direction du budget
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -540,10 +524,8 @@ Selon la loi de finances initiale pour 2017, les recettes fiscales de l’État 
 
 ###### Tableau n° 8 : Prévision et exécution des recettes fiscales en 2017
 
-###### (Md€)
-
 <!-- tableau id=p023-t348 pages=23 -->
-(Md€)
+- **Titre** : (Md€)
 
 |  | Exécution 2016 | LFI | LFR 1 | LFR2 | Exécution 2017 | Ecart Exécution / LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -555,9 +537,9 @@ Selon la loi de finances initiale pour 2017, les recettes fiscales de l’État 
 | Taxe sur la valeur ajoutée nette | 144,4 | 149,3 | 150,5 | 151,4 | 152,4 | \+3,1 |
 | Autres recettes fiscales nettes | 22,0 | 30,0 | 23,0 | 23,3 | 23,4 | -6,6 |
 | …dont remboursements taxe dividendes | - | - | -5,0 | - | -5,3 | -5,3 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 L’écart entre la prévision initiale et l’exécution provient principalement de rentrées de TVA plus élevées que prévu à hauteur de 3,1 Md€. Le surplus de recettes d’IS à hauteur de 6,6 Md€ est intégralement compensé par la baisse des autres recettes fiscales nettes (- 6,6 Md€). L’exécution est en ligne avec la prévision initiale s’agissant des recettes d’IR, et un peu meilleure que la prévision concernant la TICPE.
 
@@ -574,19 +556,17 @@ L’écart entre l’exécution et la prévision de LFR2 intervenue mi-novembre 
 
 ###### Tableau n° 9 : Décomposition de l’évolution des recettes fiscales en
 
-###### 2017, en prévision et en exécution (Md€)
-
 <!-- tableau id=p024-t340 pages=24 -->
-2017, en prévision et en exécution (Md€)
+- **Titre** : 2017, en prévision et en exécution (Md€)
 
 |  | 2016 | Effet de l'évolution spontanée | Mesures antérieures | Mesures nouvelles | Mesures de périmètre et de transfert | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2017 | 285,3* | 10,3* | -2,3 | -0,3 | -0,6 | 292,3 |
 | Exécution | 284,1 | 14,3 | -1,7 | -0,8 | -0,2 | 295,6 |
 | Écart | -1,2 | \+4,0 | \+0,6 | -0,5 | \+0,4 | \+3,3 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes * évaluation de LFR pour 2016
+- **Source** : direction du budget – Cour des comptes * évaluation de LFR pour 2016
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
@@ -608,10 +588,8 @@ Les autres impôts sont, hors effets des remboursements de taxe sur les dividend
 
 ###### Tableau n° 10 : Prévision et exécution 2017 des autres recettes fiscales
 
-###### (Md€)
-
 <!-- tableau id=p026-t206 pages=26 -->
-(Md€)
+- **Titre** : (Md€)
 
 | Autres recettes fiscales | Réalisé 2016 | LFI 2017 | Réalisé 2017 |
 | --- | --- | --- | --- |
@@ -623,9 +601,9 @@ Les autres impôts sont, hors effets des remboursements de taxe sur les dividend
 | Remboursements et dégrèvements (autres recettes) | -6,9 | -7,4 | -12,9 |
 | Remboursements et dégrèvements (impôts locaux) | -12,7 | -11,9 | -12,7 |
 | Total (recettes nettes) | 22,0 | 30,0 | 23,4 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’évolution des recettes fiscales par rapport à l’exercice précédent peut être décomposée en trois composantes : (i) l’évolution de la base de l’année précédente c’est-à-dire le montant des recettes finalement perçu qui n’est connue définitivement que dans le courant de l’année suivante, (ii) l’évolution spontanée à législation constante et (iii) l’impact des mesures antérieures, nouvelles et de périmètre et transferts.
 
@@ -640,10 +618,8 @@ Le principal écart entre l’évaluation de LFR pour 2016 et l’exécution dé
 
 ###### Tableau n° 11 : Évaluation révisée en LFR et exécution définitive pour
 
-###### 2016 (Md€)
-
 <!-- tableau id=p027-t206 pages=27 -->
-2016 (Md€)
+- **Titre** : 2016 (Md€)
 
 |  | Évaluation de LFR pour 2016 | Exécution 2016 | Écart |
 | --- | --- | --- | --- |
@@ -653,9 +629,9 @@ Le principal écart entre l’évaluation de LFR pour 2016 et l’exécution dé
 | › TICPE | 15,7 | 15,9 | 0,2 |
 | › Taxe sur la valeur ajoutée nette | 144,4 | 144,4 | 0,1 |
 | › Autres recettes fiscales nettes | 23,2 | 22,0 | - 1,2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ### 2.2 Une évolution spontanée des recettes plus élevée que prévu
 
@@ -668,10 +644,8 @@ L’évolution spontanée est finalement de 5,0 %, représentant une hausse de 1
 
 ###### Tableau n° 12 : Révisions des hypothèses de croissance du PIB et
 
-###### d’évolution spontanée des recettes fiscales en 2017
-
 <!-- tableau id=p028-t206 pages=28 -->
-d’évolution spontanée des recettes fiscales en 2017
+- **Titre** : d’évolution spontanée des recettes fiscales en 2017
 
 |  | PIB en valeur | PIB en volume | Évolution spontanée | Élasticité |
 | --- | --- | --- | --- | --- |
@@ -679,18 +653,16 @@ d’évolution spontanée des recettes fiscales en 2017
 | Programme de stabilité | 2,4% | 1,5% | 3,0% | 1,3 |
 | LFR2 2017 | 2,5% | 1,7% | 3,7% | 1,5 |
 | Exécution | 2,8% | 2,2% | 5,0% | 1,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : PLF 2017, programme de stabilité d’avril 2017, Insee)
+- **Source** : Cour des comptes (données : PLF 2017, programme de stabilité d’avril 2017, Insee)
+<!-- /tableau -->
 
 Pour la première fois depuis 2013, l’élasticité des recettes fiscales nettes et le PIB en valeur sont supérieurs à la prévision.
 
 ###### Tableau n° 13 : Croissance du PIB en valeur et élasticité des recettes
 
-###### fiscales, en prévision et en exécution, de 2013 à 2017
-
 <!-- tableau id=p028-t421 pages=28 -->
-fiscales, en prévision et en exécution, de 2013 à 2017
+- **Titre** : fiscales, en prévision et en exécution, de 2013 à 2017
 
 |  | PLF › PIB en valeur | PLF › Élasticité | Exécution › PIB en valeur | Exécution › Élasticité |
 | --- | --- | --- | --- | --- |
@@ -699,9 +671,9 @@ fiscales, en prévision et en exécution, de 2013 à 2017
 | 2015 | 1,9% | 0,9 | 1,9% | 0,9 |
 | 2016 | 2,5% | 1,3 | 1,6% | 1,1 |
 | 2017 | 2,4% | 1,4 | 2,8% | 1,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : projets de lois de finances n+2 pour les années 2013-2016 ; ministère de l’économie et des finances et Insee pour 2017 en exécution).
+- **Source** : Cour des comptes (données : projets de lois de finances n+2 pour les années 2013-2016 ; ministère de l’économie et des finances et Insee pour 2017 en exécution).
+<!-- /tableau -->
 
 ### 2.3 Un impact des mesures cumulées en exécution inférieur aux prévisions (+ 0,5 Md€)
 
@@ -879,10 +851,8 @@ Bien que la fiscalité directe ne soit pas une compétence communautaire, un dro
 
 ###### Tableau n° 13 : Coût budgétaire des principaux contentieux
 
-###### fiscaux de série en 2017 (en Md€)
-
 <!-- tableau id=p036-t436 pages=36 -->
-fiscaux de série en 2017 (en Md€)
+- **Titre** : fiscaux de série en 2017 (en Md€)
 
 |  | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- |
@@ -893,7 +863,7 @@ fiscaux de série en 2017 (en Md€)
 | Taxe sur les dividendes | 0 | 5,25* |
 | Total | 1,15 | 6,22 |
 
-* y compris intérêts moratoires Source : DGFIP
+- **Note** : * y compris intérêts moratoires Source : DGFIP
 <!-- /tableau -->
 
 La comptabilité budgétaire n’est pas un bon vecteur pour rendre compte du coût des contentieux. Ces derniers sont enregistrés en R&D mais ne sont pas isolés en tant que tel sur une ligne budgétaire. Ils sont portés par l’action 13 sur les lignes « sommes indûment perçues », impôt par impôt. Une sous-action du programme porte les intérêts moratoires mais parmi d’autres dépenses et ils ne peuvent donc être identifiés à la lecture des seuls documents budgétaires publics.
@@ -1050,33 +1020,29 @@ part des autres recettes fiscales
 
 ###### Tableau n° 14 : Prévision et exécution de l’impôt sur le revenu en 2017
 
-###### (Md€)
-
 <!-- tableau id=p044-t234 pages=44 -->
-(Md€)
+- **Titre** : (Md€)
 
 | Exécution 2016 | Prévision LFI 2017 |  | Évaluation LFR2 |  | Exécution 2017 |  | Écart à la en % LFI |  |  | Écart à la en % LFR2 |  |  | Écart en % 2017/2016 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 71,8 |  | 73,4 |  | 72,6 |  | 73,0 |  | -0,3 | 0% |  | \+0,5 | 1% |  | \+1,3 | 2% |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 ###### Tableau n° 15 : Décomposition de l’évolution de l’impôt sur le revenu
 
-###### en 2017, en prévision et en exécution (Md€)
-
 <!-- tableau id=p044-t337 pages=44 -->
-en 2017, en prévision et en exécution (Md€)
+- **Titre** : en 2017, en prévision et en exécution (Md€)
 
 |  | Exécution 2016 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2017 | 71,5* | 2,6* | 0 | -0,8 | 0 | 73,4 |
 | Exécution | 71,8 | 2,4 | -0,2 | -1,0 | 0 | 73,0 |
 | Écart | \+0,3 | -0,2 | -0,2 | -0,3 | 0 | -0,4 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *évaluation de LFR pour 2016
+- **Source** : direction du budget – Cour des comptes *évaluation de LFR pour 2016
+<!-- /tableau -->
 
 Le rendement de l’impôt sur le revenu devait augmenter de 1,9 Md€ par rapport à l’évaluation de LFR pour 2016. Cette évolution reposait sur une croissance spontanée de l’IR net de 2,6 Md€, contrebalancée par l’effet négatif des mesures nouvelles (– 0,8 Md€), dont l’essentiel résultait de la réduction d’impôt de 20 % accordée aux foyers modestes décidée en LFI pour 20179 et de l’indexation du barème (-1,1 Md€).
 
@@ -1104,24 +1070,20 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ###### Tableau n° 16 : Prévision et exécution de l’impôt sur les sociétés en
 
-###### 2017 (Md€)
-
 <!-- tableau id=p046-t231 pages=46 -->
-2017 (Md€)
+- **Titre** : 2017 (Md€)
 
 | Exécution 2016 | Prévision LFI 2017 |  | Évaluation LFR2 |  | Exécution 2017 |  | Écart à la en % LFI |  |  | Écart à la en % LFR2 |  |  | Écart en % 2017/2016 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29 990 |  | 29 127 |  | 33 176 |  | 35 715 |  | 6 588 | 23% |  | 2 539 | 8% |  | 5 725 | 19% |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 ###### Tableau n° 17 : Décomposition de l’évolution de l’impôt sur les sociétés
 
-###### en 2016, en prévision et en exécution (Md€)
-
 <!-- tableau id=p046-t330 pages=46 -->
-en 2016, en prévision et en exécution (Md€)
+- **Titre** : en 2016, en prévision et en exécution (Md€)
 
 |  | Montant 2016 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1166,10 +1128,8 @@ S’agissant des modalités de versement, l’impôt est payé selon un système
 
 ###### Tableau n° 18 : Imputations et restitutions de CICE et de CIR sur l’IS
 
-###### entre 2015 et 2017 (Md€)
-
 <!-- tableau id=p048-t206 pages=48 -->
-entre 2015 et 2017 (Md€)
+- **Titre** : entre 2015 et 2017 (Md€)
 
 |  | Exécution 2015 | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -1179,23 +1139,21 @@ entre 2015 et 2017 (Md€)
 | Imputations | 1,7 | 1,9 | 2,3 |
 | Restitutions | 3,4 | 3,7 | 4,0 |
 | CIR | 5,1 | 5,7 | 6,3 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Le coût du CICE poursuit sa montée en charge en 2017, sous l’effet de la restitution, pour la première année depuis la création du dispositif, des créances non imputées jusque-là, qui deviennent intégralement remboursables à toutes les entreprises. Son coût budgétaire est évalué pour 2017 à 15,0 Md€. Selon les prévisions du ministère de l’économie, son coût devrait continuer à augmenter en 2018 compte tenu de la hausse du taux à 7 % en 2017 et de la restitution intégrale des créances 2014. En 2019, les effets du retour au taux à 6 % en 2018 apparaîtront. Le CICE est ensuite supprimé au 1er janvier 2019 mais aura encore des conséquences budgétaires.
 
-###### Tableau n° 19 : Chronique du coût budgétaire prévisionnel du CICE10
-
 <!-- tableau id=p048-t489 pages=48 -->
-Tableau n° 19 : Chronique du coût budgétaire prévisionnel du CICE10
+- **Titre** : Tableau n° 19 : Chronique du coût budgétaire prévisionnel du CICE10
 
 |  | 2015 | 2016 | 2017 | 2018* | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | CICE budgétaire | -12,5 | -12,9 | -15,0 | -21,4 | -20,0 | -10,6 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Sur longue période, l’exécution budgétaire de l’IS atteste d’une part de son caractère contra-cyclique, d’autre part de la tendance à la stagnation des recettes.
 
@@ -1213,33 +1171,29 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ##### Annexe n° 3 : TICPE
 
-###### Tableau n° 20 : Prévision et exécution de la TICPE en 2017 (Md€)
-
 <!-- tableau id=p050-t222 pages=50 -->
-Tableau n° 20 : Prévision et exécution de la TICPE en 2017 (Md€)
+- **Titre** : Tableau n° 20 : Prévision et exécution de la TICPE en 2017 (Md€)
 
 | Exécution 2016 | LFI 2017 | LFR2 2017 | Exécution | Écart exécution / LFI | Écart exécution / LFR2 | Écart 2017 / 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 15,88 | 10,58 | 10,87 | 11,11 | \+0,53 | \+0,24 | -4,77 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des compte
+- **Source** : direction du budget – Cour des compte
+<!-- /tableau -->
 
 ###### Tableau n° 21 : Décomposition de l’évolution de la TICPE en 2017, en
 
-###### prévision et en exécution (Md€)
-
 <!-- tableau id=p050-t342 pages=50 -->
-prévision et en exécution (Md€)
+- **Titre** : prévision et en exécution (Md€)
 
 |  | Montant 2016 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 15,7* | \+0,1* | \+1,7 | -0,0 | -7,0 | 10,6 |
 | Exécution | 15,9 | \+0,1 | \+1,7 | -0,0 | -6,6 | 11,1 |
 | Écart | \+0,2 | 0 | 0 | 0 | -0,4 | \+0,5 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes * évaluation LFR pour 2016
+- **Source** : direction du budget – Cour des comptes * évaluation LFR pour 2016
+<!-- /tableau -->
 
 Selon la LFI 2017, la TICPE (part État) devait diminuer de 5,3 Md€, sous l’effet cumulé :
 
@@ -1275,33 +1229,29 @@ Source : documents budgétaires – synthèse Cour des comptes
 
 ##### Annexe n° 4 : TVA
 
-###### Tableau n° 22 : Prévision et exécution de la TVA en 2017 (Md€)
-
 <!-- tableau id=p052-t222 pages=52 -->
-Tableau n° 22 : Prévision et exécution de la TVA en 2017 (Md€)
+- **Titre** : Tableau n° 22 : Prévision et exécution de la TVA en 2017 (Md€)
 
 | Exécution 2016 | LFI 2017 | LFR2 2017 | Exécution | Écart exécution / LFI | Écart exécution / LFR2 | Écart 2017 / 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 144,4 | 149,3 | 151,4 | 152,4 | \+3,2 | \+1,0 | \+8,0 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 ###### Tableau n° 23 : Décomposition de l’évolution de la TVA en 2017, en
 
-###### prévision et en exécution (Md€)
-
 <!-- tableau id=p052-t331 pages=52 -->
-prévision et en exécution (Md€)
+- **Titre** : prévision et en exécution (Md€)
 
 |  | Montant 2016 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 144,4* | \+4,0* | \+0,1 | -0,0 | \+0,8 | 149,3 |
 | Exécution | 144,4 | \+7,1 | \+0,1 | -0,0 | \+0,8 | 152,4 |
 | Écart | 0 | \+3,1 | 0 | 0 | 0 | \+3,2 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes * évaluation LFR pour 2016
+- **Source** : direction du budget – Cour des comptes * évaluation LFR pour 2016
+<!-- /tableau -->
 
 La LFI 2017 prévoyait une augmentation de 4,9 Md€ des recettes de TVA en 2017 par rapport à la prévision de LFR pour 2016, principalement liée :
 
@@ -1320,19 +1270,17 @@ TVA a été particulièrement favorable, ce qui n’est pas à ce jour expliqué
 
 Aucune mesure de périmètre significative n’a eu lieu en 2017. Concernant les transferts de TVA, essentiellement en provenance des organismes de sécurité sociale, ils ont été positifs pour l’État pour un montant de 0,75 Md€. Les mesures nouvelles et antérieures ont un impact favorable de 0,1 Md€.
 
-###### Tableau n° 24 : Évolution de la TVA depuis 2015
-
 <!-- tableau id=p053-t298 pages=53 -->
-Tableau n° 24 : Évolution de la TVA depuis 2015
+- **Titre** : Tableau n° 24 : Évolution de la TVA depuis 2015
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Croissance spontanée des recettes de TVA au sens de la comptabilité nationale (champ État) | \+ 1,6 % | \+1,9 % | \+4,9 % |
 | › dont croissance des emplois taxables y compris effets de structure | \+0,6 % | \+1,8 % | \+3,2 % |
 | › dont « inexpliqué » par le modèle utilisé | \+1,0 % | \+0 0 % | \+1,7 % |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 ###### Graphique n° 12 : Recettes budgétaires de TVA (Md€)
 
@@ -1345,33 +1293,29 @@ Source : documents budgétaires, synthèse Cour des comptes
 
 ###### Tableau n° 25 : Prévision et exécution des autres recettes fiscales
 
-###### en 2017 (Md€)
-
 <!-- tableau id=p054-t235 pages=54 -->
-en 2017 (Md€)
+- **Titre** : en 2017 (Md€)
 
 | Exécution 2016 | LFI 2017 | LFR2 2017 | Exécution | Écart exécution / LFI | Écart exécution / LFR2 | Écart 2017 / 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 22,0 | 30,0 | 23,3 | 23,4 | -6,7 | -0,0 | \+1,3 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 ###### Tableau n° 26 : Décomposition de l’évolution des autres recettes
 
-###### fiscales en 2017, en prévision et en exécution (Md€)
-
 <!-- tableau id=p054-t344 pages=54 -->
-fiscales en 2017, en prévision et en exécution (Md€)
+- **Titre** : fiscales en 2017, en prévision et en exécution (Md€)
 
 |  | Montant 2016 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2016 | 23,2* | \+0,8* | 0 | \+0,4 | \+5,6 | 30,0 |
 | Exécution | 22,0 | \+0,8 | -0,3 | -4,9 | \+5,7 | 23,4 |
 | Écart | -1,2 | 0 | -0,3 | -4,5 | 0,1 | -6,6 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes * évaluation LFR pour 2016
+- **Source** : direction du budget – Cour des comptes * évaluation LFR pour 2016
+<!-- /tableau -->
 
 Les autres recettes fiscales devaient s’élever en 2017 à 30,0 Md€ selon la prévision de la LFI 2017. En effet, elles devaient augmenter de 5,6 Md€ en raison de l’affectation au budget général des recettes de TICGN et de TICFE.
 
@@ -1380,10 +1324,8 @@ Cette catégorie regroupe un grand nombre de prélèvements et les remboursement
 <!-- p. 55 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 55 -->
 
-###### Tableau n° 27 : Composition des « autres recettes fiscales »
-
 <!-- tableau id=p055-t194 pages=55 -->
-Tableau n° 27 : Composition des « autres recettes fiscales »
+- **Titre** : Tableau n° 27 : Composition des « autres recettes fiscales »
 
 |  | Exécution 2016 | LFI 2017 | Exécution 2017 | Écart 17/16 |
 | --- | --- | --- | --- | --- |
@@ -1395,9 +1337,9 @@ Tableau n° 27 : Composition des « autres recettes fiscales »
 | › Remboursement et dégrèvements d'impôt d'État (hors IR, IS et TVA) | 6 904 | 7 355 | 12 916 | 87,1 % |
 | › Remboursement et dégrèvements d'impôts locaux | 12 708 | 11 874 | 12 664 | -0,3 % |
 | › Autres recettes fiscales nettes | 22 039 | 30 019 | 23 365 | 6,0 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’exécution s’établit finalement à 23,4 Md€ soit une baisse de 6,6 Md€ par rapport à la prévision dont 5,3 Md€ correspondent aux décaissements au titre de l’annulation de la taxe sur les dividendes et à hauteur de 1,5 Md€ par la non comptabilisation dans le budget de l’État de droits de mutation encaissés en 2017. La prévision initiale des autres recettes fiscales était donc correcte.
 
@@ -1410,10 +1352,8 @@ L’effet légèrement négatif des mesures antérieures (-0,3 Md€) traduit pr
 
 ###### Tableau n° 28 : Principales composantes des autres recettes fiscales
 
-###### comptabilisées en 2017*
-
 <!-- tableau id=p056-t206 pages=56 -->
-comptabilisées en 2017*
+- **Titre** : comptabilisées en 2017*
 
 | (En Mds €) | 2013 | 2014 | 2015 | 2016 | LFI 2017 | Exécution 2017 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1431,9 +1371,9 @@ comptabilisées en 2017*
 | Taxe sur les transactions financières | 0,7 | 0,8 | 0,9 | 0,5 | 0,8 | 0,7 |
 | Produits des jeux exploités par la Française des Jeux et prélèvements sur le produit des jeux | 3,4 | 3,5 | 3,5 | 3,7 | 3,7 | 3,8 |
 | Taxe intérieure sur le charbon (TICC), sur le gaz naturel (TIGCN) et Contribution au Service Public d’Électricité (CSPE) | 0,4 | 0,3 | 0,8 | 3,2 | 9,2 | 9,5 |
-<!-- /tableau -->
 
-Source : direction du budget (*) Les droits de mutation qui n’ont pu être rattachés à l’exercice 20117 au cours duquel ils ont été encaissés ne figurent pas dans ce tableau.
+- **Source** : direction du budget (*) Les droits de mutation qui n’ont pu être rattachés à l’exercice 20117 au cours duquel ils ont été encaissés ne figurent pas dans ce tableau.
+<!-- /tableau -->
 
 Impôt par impôt, les principaux écarts à la prévision sont les suivants :
 

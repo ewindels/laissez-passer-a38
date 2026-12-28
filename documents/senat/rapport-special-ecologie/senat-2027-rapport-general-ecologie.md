@@ -804,10 +804,9 @@ MOYENS CONSOLIDÉS POUR 2027, ALORS QUE LA DOTATION DE L’ADEME PRÉSENTE UNE D
 
 Pour 2027, le programme 181 « Prévention des risques » connaît une évolution globale positive en CP, avec une croissance notable de + 8 %, à 1,58 milliard d’euros (contre 1,46 milliard d’euros en LFI 2026). Cependant, la dotation du programme présente un ralentissement significatif en AE, de - 14 %, à 2,23 milliards d’euros (contre 2,60 milliards d’euros en LFI 2026).
 
-## Évolution des crédits du programme 181 entre 2025 et 2027
-
-<!-- tableau id=p038-t314 pages=38 unite="(en millions d’euros)" -->
-Évolution des crédits du programme 181 entre 2025 et 2027
+<!-- tableau id=p038-t314 pages=38 -->
+- **Titre** : Évolution des crédits du programme 181 entre 2025 et 2027
+- **Unité** : (en millions d’euros)
 
 |  | Exécution 2025 › AE* | Exécution 2025 › CP | LFI 2026 › AE | LFI 2026 › CP | PLF 2027 › AE | PLF 2027 › CP | Évolution PLF 2027 / LFI 2026 › AE | Évolution PLF 2027 / LFI 2026 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -819,9 +818,9 @@ Pour 2027, le programme 181 « Prévention des risques » connaît une évolutio
 | 14 – Fonds de prévention des risques naturels majeurs | 292 | 250 | 300 | 229 | 300 | 239 | 0 % | \+ 4 % |
 | 15 - Retrait gonflement d’argiles | 0,7 | 0,3 | 30 | 15 | 16 | 5 | - 47 % | - 67 % |
 | Total programme 181 | 1 291 | 1 251 | 2 598 | 1 459 | 2 226 | 1 576 | - 14 % | \+ 8 % |
-<!-- /tableau -->
 
-Note : la dotation en AE pour l’exécution 2025 est présentée hors retraitement des retraits d’engagements antérieurs. Source : commission des finances d’après les réponses de la direction générale de la prévention des risques (DGPR) aux questions du rapporteur spécial
+- **Note** : la dotation en AE pour l’exécution 2025 est présentée hors retraitement des retraits d’engagements antérieurs. Source : commission des finances d’après les réponses de la direction générale de la prévention des risques (DGPR) aux questions du rapporteur spécial
+<!-- /tableau -->
 
 Les actions 1 (prévention des risques technologiques et des pollutions) et 13 (INERIS) présentent un montant stable entre la LFI 2026 et le PLF 2027.
 
@@ -881,8 +880,9 @@ Comme le relève la DGPR, les augmentations en AE allouées au FPRNM depuis 2024
 <!-- p. 42 -->
 <!-- entete-page: - 42 - -->
 
-<!-- tableau id=p042-t150 pages=42 unite="(en millions d’euros)" -->
-Évolution des crédits (en AE) finançant la politique de prévention des risques naturels et comparaison avec le produit de la surprime Catnat entre 2022 et 2027
+<!-- tableau id=p042-t150 pages=42 -->
+- **Titre** : Évolution des crédits (en AE) finançant la politique de prévention des risques naturels et comparaison avec le produit de la surprime Catnat entre 2022 et 2027
+- **Unité** : (en millions d’euros)
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -892,11 +892,10 @@ Comme le relève la DGPR, les augmentations en AE allouées au FPRNM depuis 2024
 | Dont montant du Fonds vert |  |  | 155 | 119 | 196 | - |
 | Total | 272 | 243 | 418 | 514 | 591 | - |
 | Produit de la taxe de l’article 235 ter ZE du CGI | 252 | 273 | 295 | 485 | 550 (estimation) | 560 (estimation) |
+
+- **Note** : les montants indiqués correspondent, selon les cas, aux ressources initiales ou à des montants estimatifs.
+- **Source** : commission des finances d’après les réponses de la DGPR aux questions du rapporteur spécial
 <!-- /tableau -->
-
-Note : les montants indiqués correspondent, selon les cas, aux ressources initiales ou à des montants estimatifs.
-
-Source : commission des finances d’après les réponses de la DGPR aux questions du rapporteur spécial
 
 Les différents financements bénéficiant à la prévention des risques naturels répondent à des logiques distinctes et complémentaires :
 
@@ -1132,9 +1131,9 @@ Consommation du Fonds vert par axe et par mesure au 3 novembre 2026
 | › | Plan eau Mayotte | 0 | 0 |
 | › | PCAET - Soutien aux projets des plans climat air énergie territoriaux | 40 089 042 | 9 789 243 |
 |  | TOTAL programme |  | 485 401 518 590 434 744 |
-<!-- /tableau -->
 
-Source : réponses de la DGALN aux questions du rapporteur spécial
+- **Source** : réponses de la DGALN aux questions du rapporteur spécial
+<!-- /tableau -->
 
 [^1]: 1 Les mesures de régulation budgétaire ont porté le disponible budgétaire à hauteur de 609,8 millions d’euros en AE et 953,1 millions d’euros en CP, auxquels doit être ajouté le transfert au PITE Mayotte de 30 millions d’euros en AE.
 
@@ -1217,18 +1216,18 @@ Ainsi, à périmètre constant, le budget dédié aux forêts dans le nouveau pr
 <!-- p. 56 -->
 <!-- entete-page: - 56 - -->
 
-<!-- tableau id=p056-t137 pages=56 unite="(en euros et en pourcentages)" -->
-Évolution des crédits du programme 386 « Forêt » entre la base 2026 et le PLF 2027
+<!-- tableau id=p056-t137 pages=56 -->
+- **Titre** : Évolution des crédits du programme 386 « Forêt » entre la base 2026 et le PLF 2027
+- **Unité** : (en euros et en pourcentages)
 
 |  | Base 2026 | PLF 2027 | Évolution | Évolution (en %) |
 | --- | --- | --- | --- | --- |
 | AE | 380 716 810 | 417 043 794 | \+ 36 326 984 | \+ 9,54 % |
 | CP | 393 342 755 | 405 131 982 | \+ 11 789 227 | \+ 3,00 % |
+
+- **Lecture** : la base 2026 correspond au transfert sortant du programme 149 (périmètre constant). L’évolution est calculée par rapport à cette base : (PLF 2027 – base 2026) / base 2026.
+- **Source** : commission des finances, d’après le projet annuel de performances 2027 de la mission « Agriculture et alimentation » et le projet annuel de performances 2027 de la mission « Écologie, développement et mobilité durables » (programme 386)
 <!-- /tableau -->
-
-Lecture : la base 2026 correspond au transfert sortant du programme 149 (périmètre constant). L’évolution est calculée par rapport à cette base : (PLF 2027 – base 2026) / base 2026.
-
-Source : commission des finances, d’après le projet annuel de performances 2027 de la mission « Agriculture et alimentation » et le projet annuel de performances 2027 de la mission « Écologie, développement et mobilité durables » (programme 386)
 
 Les 36,2 millions d’euros d’augmentation en AE et les 11,8 millions d’augmentation en CP sont répartis au sein de 3 sous-actions du programme. Une nouvelle sous-action est dédiée à l’Institut national de l’information géographique et forestière (IGN) intitulée « monitoring de la forêt de demain » (386-10) et dotée d’une enveloppe de 26,3 millions d’euros en AE et de 6,6 millions d’euros en CP destinée au développement d’outils visant à améliorer le suivi et la gestion des forêts publiques via l’acquisition de survols LIDAR. Ensuite, 5 millions d’euros en AE et en CP supplémentaires viennent abonder les actions de la Mission d’intérêt général de l’ONF (386-02). Enfin, 5 millions d’euros en AE supplémentaires sont dédiés au renouvellement forestier (386-11) sans équivalent en CP.
 
@@ -1237,8 +1236,9 @@ Les 36,2 millions d’euros d’augmentation en AE et les 11,8 millions d’augm
 
 Ventilation en autorisations d’engagement du programme 386 « Forêt »
 
-<!-- tableau id=p057-t150 pages=57 unite="(en euros et en millions d’euros)" -->
-(PLF 2027)
+<!-- tableau id=p057-t150 pages=57 -->
+- **Titre** : (PLF 2027)
+- **Unité** : (en euros et en millions d’euros)
 
 | Poste | + | AE › (en M€) |
 | --- | --- | --- |
@@ -1259,8 +1259,9 @@ Source : commission des finances, d’après le projet annuel de performances 20
 <!-- p. 58 -->
 <!-- entete-page: - 58 - -->
 
-<!-- tableau id=p058-t137 pages=58 unite="(en euros et en millions d’euros)" -->
-Ventilation en crédits de paiement (CP) du programme 386 « Forêt » (PLF 2027)
+<!-- tableau id=p058-t137 pages=58 -->
+- **Titre** : Ventilation en crédits de paiement (CP) du programme 386 « Forêt » (PLF 2027)
+- **Unité** : (en euros et en millions d’euros)
 
 | Poste | Poste |  | CP › (en M€) |
 | --- | --- | --- | --- |
@@ -1349,15 +1350,16 @@ En matière d’emploi, les effectifs de l’ONF resteraient stables hors plafon
 
 À l’intérieur de ces ETP hors plafond, on observerait une diminution du nombre d’apprentis, qui passerait de 450 à 415 ETP.
 
-<!-- tableau id=p062-t259 pages=62 unite="(en ETPT)" -->
-Emplois rémunérés par l’ONF
+<!-- tableau id=p062-t259 pages=62 -->
+- **Titre** : Emplois rémunérés par l’ONF
+- **Unité** : (en ETPT)
 
 | Opérateur | LFI 2026 › Sous plafond | LFI 2026 › Hors plafond | LFI 2026 › dont apprentis | PLF 2027 › Sous plafond | PLF 2027 › Hors plafond | PLF 2027 › dont apprentis | Variation › Sous plafond | Variation › Hors plafond | Variation › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Office national des forêts (ONF) | 7 946 | 460 | 450 | 7 946 | 480 | 415 | 0 | \+ 20 | −35 |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2027
+- **Source** : commission des finances d’après le projet annuel de performances pour 2027
+<!-- /tableau -->
 
 Ensuite, le Centre national de la propriété forestière (CNPF) est le deuxième opérateur de la politique forestière au sein du programme 386. Il est compétent pour développer, orienter et améliorer la gestion forestière des bois et forêts des propriétaires privés, en menant différentes actions comme l’accompagnement du regroupement fonciers, l’incitation à l’adoption de méthodes de sylviculture conduisant à une gestion durable et multifonctionnelle de la forêt, l’élaboration de schémas régionaux de gestion sylvicole des forêts privées et de codes de bonnes pratiques sylvicoles, et la validation des plans simples de gestions (PSG) pour les forêts privées de plus de 20 hectares. L’année 2027 sera une année charnière pour le CNPF qui doit signer un nouveau contrat d’objectifs et de performance avec l’État pour remplacer celui de 2022-2026.
 
@@ -1366,15 +1368,16 @@ Le CNPF bénéficie de 16 millions d’euros en AE de la sous-action 7 dans le p
 <!-- p. 63 -->
 <!-- entete-page: - 63 - -->
 
-<!-- tableau id=p063-t137 pages=63 unite="(en ETPT)" -->
-Emplois rémunérés par le CNPF
+<!-- tableau id=p063-t137 pages=63 -->
+- **Titre** : Emplois rémunérés par le CNPF
+- **Unité** : (en ETPT)
 
 | Opérateur | LFI 2026 › Sous plafond | LFI 2026 › Hors plafond | LFI 2026 › dont apprentis | PLF 2027 › Sous plafond | PLF 2027 › Hors plafond | PLF 2027 › dont apprentis | Variation › Sous plafond | Variation › Hors plafond | Variation › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Centre national de la propriété forestière (CNPF) | 374 | 97 | 5 | 372 | 110 | 7 | −2 | \+ 13 | \+ 2 |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2027
+- **Source** : commission des finances d’après le projet annuel de performances pour 2027
+<!-- /tableau -->
 
 B. UN PROGRAMME JUSTIFIÉ POUR DONNER DE LA VISIBILITÉ A LA
 
@@ -1719,8 +1722,9 @@ Ainsi, pour 2027, 9 492 millions d’euros de crédits sont-ils prévus sur le p
 
 Charges de service public de l’énergie (CSPE) financées par des crédits
 
-<!-- tableau id=p082-t150 pages=82 unite="(en millions d’euros)" -->
-du programme 345 « Service public de l’énergie » (2026-2027)
+<!-- tableau id=p082-t150 pages=82 -->
+- **Titre** : du programme 345 « Service public de l’énergie » (2026-2027)
+- **Unité** : (en millions d’euros)
 
 |  | 2026 (Loi de finances 2026) | 2027 (PLF) | Variation 2026-2027 |
 | --- | --- | --- | --- |
@@ -1734,9 +1738,9 @@ du programme 345 « Service public de l’énergie » (2026-2027)
 | 17-Mesures exceptionnelles de protection des consommateurs | 33,4 | 3,3 | - 90,1 % |
 | 18-Soutien hydrogène | 3,3 | 2,0 | - 39,4 % |
 | Total programme | 9 583,7 | 9 491,7 | - 1,0 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires et délibérations de la CRE
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires et délibérations de la CRE
+<!-- /tableau -->
 
 ## 2. La hausse des prix de l’électricité ainsi que des mesures d’économies devraient contenir le coût des mécanismes de soutien à la production d’énergies renouvelables électriques
 
@@ -1868,8 +1872,9 @@ Source : commission des finances du Sénat
 
 Crédits de paiement sur le programme 174 « Énergie, climat et après-mines »
 
-<!-- tableau id=p090-t144 pages=90 unite="(en millions d’euros)" -->
-(2024-2027)
+<!-- tableau id=p090-t144 pages=90 -->
+- **Titre** : (2024-2027)
+- **Unité** : (en millions d’euros)
 
 |  | 2024 (Exécution) | 2025 (Exécution) | 2026 | 2027 (PLF) | Variation 2026-2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -2238,8 +2243,9 @@ La répartition des crédits inscrits entre les deux programmes du CAS resterait
 <!-- p. 108 -->
 <!-- entete-page: - 108 - -->
 
-<!-- tableau id=p108-t134 pages=108 unite="(en milliers d’euros)" -->
-Les crédits du CAS par programme en 2027
+<!-- tableau id=p108-t134 pages=108 -->
+- **Titre** : Les crédits du CAS par programme en 2027
+- **Unité** : (en milliers d’euros)
 
 | Programme | + | Exécution 2024 | Exécution 2025 | LFI 2026 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -2250,9 +2256,9 @@ Les crédits du CAS par programme en 2027
 |  | AE | 356,6 | 368,3 | 358,3 | 358,3 |
 | Total |  |  |  |  |  |
 | › | CP | 356,5 | 374,6 | 358,3 | 358,3 |
-<!-- /tableau -->
 
-Source : projets et rapports annuels de performances du CAS-FACÉ
+- **Source** : projets et rapports annuels de performances du CAS-FACÉ
+<!-- /tableau -->
 
 Chaque année, l’écart entre les ressources allouées au CAS et ses dépenses est affecté à la résorption de son déséquilibre historique résultant des engagements de crédits antérieurs à la création du CAS qui avaient été pris par EDF. À la fin de l’année 2025, cette dette historique s’élevait encore à 174,3 millions d’euros. Compte-tenu de l’écart entre les recettes et les dépenses du CAS prévu pour 2027, le présent projet de loi de finances propose d’affecter 23,6 millions à la résorption de ce déficit au cours de l’exercice budgétaire à venir.
 
@@ -2352,17 +2358,18 @@ Depuis la réforme de 2025, les critères d’éligibilité du chèque énergie 
 
 L’article L. 124-2 dispose que le montant de l’aide varie en fonction des revenus du foyer fiscal du titulaire du contrat de fourniture d’électricité et du nombre de personnes qui le composent selon des modalités prévues par arrêté. Ainsi le tableau de l’article 2 d’un arrêté du 31 juillet 20251, reproduit ci-après, détermine le montant alloué aux foyers éligibles selon leur revenu fiscal de référence et leur composition familiale exprimée en unités de consommation (UC).
 
-<!-- tableau id=p115-t420 pages=115 unite="(en euros)" -->
-Barème actuel du chèque énergie
+<!-- tableau id=p115-t420 pages=115 -->
+- **Titre** : Barème actuel du chèque énergie
+- **Unité** : (en euros)
 
 |  | RFR/UC<5 700 € | 5 700 €<RFR/UC<6 800 € | 6 800 €<RFR/UC<7 850 € | 7 850 €<RFR/UC<11 000 € |
 | --- | --- | --- | --- | --- |
 | 1 UC | 194 € | 146 € | 98 € | 48 € |
 | › 1 <UC<2 | 240 € | 176 € | 113 € | 63 € |
 | › 2 UC ou + | 277 € | 202 € | 126 € | 76 € |
-<!-- /tableau -->
 
-Source : article 2 de l’arrêté du 31 juillet 2025 fixant les critères d’éligibilité au chèque énergie et le plafond aux frais de gestion pouvant être déduits de l’aide spécifique
+- **Source** : article 2 de l’arrêté du 31 juillet 2025 fixant les critères d’éligibilité au chèque énergie et le plafond aux frais de gestion pouvant être déduits de l’aide spécifique
+<!-- /tableau -->
 
 \2. À partir d’informations qui lui sont notamment transmises par l’administration fiscale, les gestionnaires de réseaux publics de distribution d’électricité et les fournisseurs d’électricité, l’ASP effectue des croisements de données afin d’établir, en amont de chaque campagne, une liste des foyers éligibles au chèque énergie
 

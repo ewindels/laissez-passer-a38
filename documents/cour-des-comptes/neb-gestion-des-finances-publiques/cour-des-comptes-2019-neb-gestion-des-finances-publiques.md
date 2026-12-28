@@ -198,10 +198,8 @@ Elle se compose de quatre programmes qui peuvent être regroupés comme suit :
 
 -le programme 218 Conduite et pilotage des politiques économiques et financières4 dont la responsable est la secrétaire générale des MEF, regroupe les crédits de plusieurs directions et services d’état-major des MEF, dont certains pilotent des chantiers interministériels (Chorus et Chorus Portail Pro pour l’AIFE ; le système d'information de gestion des ressources humaines RenoiRH pour le CISIRH) ; - le programme 148 Fonction publique, placé sous la responsabilité du DGAFP, porte les crédits alloués à la formation des fonctionnaires de l’État, à l’action sociale interministérielle et à l’appui dans le domaine des ressources humaines.
 
-###### Tableau n° 1 : Crédits ouverts en LFI pour 2019 par programme
-
 <!-- tableau id=p014-t324 pages=14 -->
-Tableau n° 1 : Crédits ouverts en LFI pour 2019 par programme
+- **Titre** : Tableau n° 1 : Crédits ouverts en LFI pour 2019 par programme
 
 | En M€ | AE | Évolution LFI 2019/LFI 2018 | CP | Évolution LFI 2019/LFI 2018 |
 | --- | --- | --- | --- | --- |
@@ -210,9 +208,9 @@ Tableau n° 1 : Crédits ouverts en LFI pour 2019 par programme
 | Programme 302 | 1 609,9 | \+3,2 % | 1 586 | \+1,4 % |
 | Programme 148 | 205,6 | -13,8 % | 205,6 | -13,8 % |
 | Mission | 10 696 | -1,8 % | 10 442, 1 | -3,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^4]: 4 Le programme 218 comprend les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales (direction du budget, direction générale de l’administration et de la fonction publique, agence pour l'informatique financière de l'État, centre interministériel de services informatiques relatifs aux ressources humaines, direction des achats de l’État), l’inspection générale des finances (IGF), la délégation interministérielle à la transformation publiques (DITP), le contrôle général économique et financier (CGEFi) et plusieurs autres directions et entités : direction des affaires juridiques (DAJ), service commun des laboratoires (SCL), autorité de régulation des jeux en ligne (ARJEL), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, médiateur des ministères économiques et financiers. Sont également inscrits sur ce programme, depuis 2017, les effectifs et les crédits de l’agence française anti-corruption (AFA) créée par la loi n° 2016-1691 du 9 décembre 2016.
 
@@ -396,10 +394,8 @@ Sur le programme 218, les dépenses de personnel sont en augmentation de 0,9 % (
 
 La LFI pour 2019 a fixé un schéma d’emplois de - 1 947 ETP, dont - 2 130 sur le programme 156, - 67 sur le 218 et + 250 sur le 302. Le schéma d’emplois réalisé en 2019 présente une diminution de 2 082 ETP, soit 135 ETP de plus que prévu en LFI (contre 452 ETP de plus en 2018).
 
-###### Tableau n° 2 : Schéma d’emplois 2019 de la mission GFPRH (en ETP)
-
 <!-- tableau id=p025-t547 pages=25 -->
-Tableau n° 2 : Schéma d’emplois 2019 de la mission GFPRH (en ETP)
+- **Titre** : Tableau n° 2 : Schéma d’emplois 2019 de la mission GFPRH (en ETP)
 
 | Schéma d'emplois en ETP | Exécution 2017 | Exécution 2018 | LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -407,9 +403,9 @@ Tableau n° 2 : Schéma d’emplois 2019 de la mission GFPRH (en ETP)
 | dont sorties pour retraite | 4 687 | 5 070 | 5 049 | 4 923 |
 | Entrées | 6 237 | 6 063 | 5 940 | 5 895 |
 | Variation des ETP (entrées moins sorties totales) | -1 448 | -1 902 | -1 947 | -2 082 |
-<!-- /tableau -->
 
-Source : secrétariat général des MEF
+- **Source** : secrétariat général des MEF
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -569,10 +565,8 @@ Les charges à payer sont en diminution (- 5,8 M€) par rapport à l’exercice
 
 Les charges à payer, résultant des engagements ayant donné lieu au constat d’un service fait avant le 31 décembre 2019 et n’ayant pas donné lieu à un mandatement, s’élèvent à 69,8 M€ fin 2019, en hausse de 2,2 M€ par rapport aux charges à payer fin 2018.
 
-###### Tableau n° 3 : Charges à payer par programme (en M€)
-
 <!-- tableau id=p033-t444 pages=33 -->
-Tableau n° 3 : Charges à payer par programme (en M€)
+- **Titre** : Tableau n° 3 : Charges à payer par programme (en M€)
 
 | Programme | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -581,9 +575,9 @@ Tableau n° 3 : Charges à payer par programme (en M€)
 | 302 | 15,6 | 14,6 | 21,4 |
 | 148 | 2,6 | 2,3 | 1,9 |
 | Total | 66,7 | 67,6 | 69,8 |
-<!-- /tableau -->
 
-Source : Secrétariat général des MEF
+- **Source** : Secrétariat général des MEF
+<!-- /tableau -->
 
 #### 1.4.2 Restes à payer
 
@@ -594,10 +588,8 @@ Près des trois quarts de la hausse des restes à payer résultent du renouvelle
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p034-t236 pages=34 -->
-Tableau n° 4 : Restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 4 : Restes à payer en fin d’exercice (en M€)
 
 | Programme | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -606,9 +598,9 @@ Tableau n° 4 : Restes à payer en fin d’exercice (en M€)
 | 302 | 142,5 | 139,1 | 166,8 |
 | 148 | 26,2 | 27 | 31,6 |
 | Total | 948,4 | 928,1 | 1034,4 |
-<!-- /tableau -->
 
-Source : Secrétariat général des MEF
+- **Source** : Secrétariat général des MEF
+<!-- /tableau -->
 
 #### 1.4.3 La soutenabilité à court et moyen terme
 
@@ -827,10 +819,8 @@ En conséquence, le coût global de ces dépenses fiscales connaît une augmenta
 <!-- p. 45 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 45 -->
 
-###### Tableau n° 5 : Coût budgétaire des dépenses fiscales rattachées à la mission
-
 <!-- tableau id=p045-t214 pages=45 -->
-Tableau n° 5 : Coût budgétaire des dépenses fiscales rattachées à la mission
+- **Titre** : Tableau n° 5 : Coût budgétaire des dépenses fiscales rattachées à la mission
 
 | Dépense fiscale | Objectif | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -838,9 +828,9 @@ Tableau n° 5 : Coût budgétaire des dépenses fiscales rattachées à la missi
 | DF 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | Orienter certains contribuables vers un centre de gestion ou une association agréés | 54 | 45 | 80 | 89 |
 | DF 730225 Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés | Exclure de la base d’imposition de la TVA les marges commerciales postérieures à la fabrication ou à l’importation des tabacs manufacturés dans les départements d’outre-mer (article 298 sexdecies du CGI) | // | // | // | 65 |
 | TOTAL |  | 68 | 59 | 94 | 154 |
-<!-- /tableau -->
 
-Source : Annexe au PLF 2020, Évaluation des voies et moyens
+- **Source** : Annexe au PLF 2020, Évaluation des voies et moyens
+<!-- /tableau -->
 
 ## 3.2 Les opérateurs et les taxes affectées
 
@@ -853,10 +843,8 @@ Les dépenses exécutées à ce titre en 2019 ont été de 75,4 M€, dont 30,6 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Financement des écoles de formation des fonctionnaires (CP en exécution)
-
 <!-- tableau id=p046-t231 pages=46 -->
-Tableau n° 6 : Financement des écoles de formation des fonctionnaires (CP en exécution)
+- **Titre** : Tableau n° 6 : Financement des écoles de formation des fonctionnaires (CP en exécution)
 
 |  | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -873,9 +861,9 @@ Tableau n° 6 : Financement des écoles de formation des fonctionnaires (CP en e
 | Total |  |  |  |  |
 | ETPT sous plafond | 1 223 | 1 233 | 1 254 | 1 120 |
 | Subventions (en M€) | 70 | 71,5 | 76 | 75,4 |
-<!-- /tableau -->
 
-Source : secrétariat général des MEF
+- **Source** : secrétariat général des MEF
+<!-- /tableau -->
 
 Une partie des attachés reste recrutée directement par les ministères de l’éducation nationale et de l’intérieur. Ce recrutement direct, qui apporte à ces ministères une entrée en fonction plus rapide que les IRA et une souplesse de gestion, empêche l’harmonisation interministérielle de la formation initiale des attachés et une présentation transparente de son coût global. Le ministère de l’intérieur a organisé en 2019 son dernier recrutement direct et rejoindra à partir de 2020, le dispositif de formation initiale interministériel et mutualisé des attachés d’administration d’État porté par le programme 148. En revanche, le ministère de l’éducation nationale continuera de recruter une partie de ses attachés via un recrutement direct.
 
@@ -952,10 +940,8 @@ Par ailleurs, les indicateurs d’efficacité du recouvrement ne sont plus conce
 
 En 2018, la NEB fait donc le constat d’un manque d’harmonisation des indicateurs de civisme fiscal des entreprises, et également de ceux concernant les contrôles des fraudes fiscales graves. Le tableau ci-dessous présente les divergences dans leurs libellés relevés en 2018 par la Cour.
 
-###### Tableau n° 7 : Indicateurs divergents en 2018 entre les programmes 156 et 302
-
 <!-- tableau id=p049-t362 pages=49 -->
-Tableau n° 7 : Indicateurs divergents en 2018 entre les programmes 156 et 302
+- **Titre** : Tableau n° 7 : Indicateurs divergents en 2018 entre les programmes 156 et 302
 
 | Types d’indicateurs | Intitulés des indicateurs | Méthodes de calculs |
 | --- | --- | --- |
@@ -963,9 +949,9 @@ Tableau n° 7 : Indicateurs divergents en 2018 entre les programmes 156 et 302
 | › fraudes fiscales graves | P. 302 : « Nombre de contentieux fiscaux à enjeu» | Ratio ente les contrôles positifs de dédouanement et ceux ayant donné lieu à un contentieux supérieur à 3 500 € |
 | ›› Indicateurs de civisme fiscal des | P. 156 : « taux de recouvrement spontané des impôts des professionnels (hors contrôle fiscal)» | Ratio d'usagers professionnels s'acquittant de leurs obligations déclaratives dans les délais |
 | ›› entreprises | P. 302 : « indice de civisme fiscal » | Ratio entre le montant des créances payées à la date d’échéance et le montant total des créances dues |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des projets annuels de performance
+- **Source** : Cour des comptes à partir des projets annuels de performance
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
@@ -979,10 +965,8 @@ Ce travail conjoint, annoncé en octobre 2017, a abouti en 2019 avec l’inscrip
 <!-- p. 51 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 51 -->
 
-###### Tableau n° 8 : État de l’harmonisation en matière de civisme fiscal
-
 <!-- tableau id=p051-t202 pages=51 -->
-Tableau n° 8 : État de l’harmonisation en matière de civisme fiscal
+- **Titre** : Tableau n° 8 : État de l’harmonisation en matière de civisme fiscal
 
 |  | Programme 156 | Programme 302 |
 | --- | --- | --- |
@@ -990,9 +974,9 @@ Tableau n° 8 : État de l’harmonisation en matière de civisme fiscal
 | › Dénominateur PLF 2019 | Total des charges brutes de l'année hors contrôle fiscal (paiements intervenus spontanément +créances correspondant aux déclarations non accompagnées du paiement) | Montant total des créances dues |
 | ›› Numérateur PLF 2020 | Somme des paiements acquittés spontanément et des recouvrements sur les prises en charge brutes (hors CF) de l’année | Sommes à recouvrer payées + restes à recouvrer payés + bordereaux payés + admissions en non-valeur de l’année N sur des créances de l’année N |
 | › Dénominateur PLF 2020 | Total des charges brutes de l'année hors contrôle fiscal (paiements intervenus spontanément +créances correspondant aux déclarations non accompagnées du paiement) | Sommes à recouvrer créées + restes à payer de sommes à recouvrées annulées + restes à recouvrer créés non issus de prise en charge de sommes à recouvrer + bordereaux créés – restes à recouvrer admis en décharge |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des projets annuels de performance
+- **Source** : Cour des comptes à partir des projets annuels de performance
+<!-- /tableau -->
 
 Le calcul de l’indicateur de la DGDDI inclut à présent, comme pour celui de la DGFiP, les restes à recouvrer. À la différence de ce dernier, il fait intervenir au dénominateur des admissions en non-valeur (restes à recouvrer admis en décharge) et au numérateur.
 
@@ -1074,10 +1058,8 @@ commission des finances, de l’économie générale et du contrôle budgétaire
 
 ###### 58 COUR DES COMPTES
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p058-t183 pages=58 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1088,7 +1070,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 59 -->
 
 <!-- tableau id=p059-t174 pages=59 -->
-MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 59
+- **Titre** : MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 59
 
 |  |  |  | d’emplois théorique et celui constaté, selon les modalités de calculs de l’article 11, est ainsi de 1,19 %. Compte tenu des progrès réalisés par les MEF, la Cour ne reconduit pas sa recommandation. |  |
 | --- | --- | --- | --- | --- |

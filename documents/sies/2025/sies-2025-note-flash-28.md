@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Note Flash n°28 – novembre 2025 -->
 
 # N° 28 Novembre 2025
 

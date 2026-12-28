@@ -30,7 +30,6 @@ errata: []
 ## Février 2024
 
 <!-- p. 2 -->
-<!-- pied-page: 2 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 ### Rédacteurs : Vincent Ledoux (Cerema), Ornella Malagutti (ONISR), Manuelle Salathé (ONISR)
 
@@ -39,7 +38,6 @@ errata: []
 ### Gilles Duchamp (Cerema)
 
 <!-- p. 4 -->
-<!-- pied-page: 4 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 # Synthèse
 
@@ -67,12 +65,10 @@ La surmortalité estimée pour les départements du Groupe 90 est de 83 décès.
 
 <!-- p. 5 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 5 -->
 
 Ces constats révèlent une réelle évolution de la structure de l’accidentalité par mode de déplacement impactée non seulement par le relèvement partiel des routes à 90 km/h, mais aussi vraisemblablement par une évolution différenciée des mobilités post-pandémie (développement des modes doux, développement du télétravail et nouveaux déplacements) selon les caractéristiques socio-économiques et topologiques propres à chaque territoire.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 # Table des matières
 
@@ -107,7 +103,6 @@ Ces constats révèlent une réelle évolution de la structure de l’accidental
 
 <!-- p. 7 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 7 -->
 
 # Liste des figures
 
@@ -137,7 +132,6 @@ Ces constats révèlent une réelle évolution de la structure de l’accidental
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: 8 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 # Liste des tableaux
 
@@ -156,7 +150,6 @@ Glossaire et sigles BAAC : Bulletin d’Analyse des Accidents Corporel de la Cir
 
 <!-- p. 9 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 9 -->
 
 # Introduction
 
@@ -167,7 +160,6 @@ Le 23 décembre 2019 a été promulguée la loi d'orientation des mobilités, di
 La présente étude explore l'impact du relèvement à 90 km/h dans certains départements sur la mortalité routière en 2022, à la suite de l’étude publiée par l’ONISR « Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines routes départementales – Bilan des années 2020-2021 ». L’étude sur l’année 2022 dresse un état des lieux global sur le linéaire de routes affecté par ce retour au 90 km/h et propose un ensemble d’analyses relatives à l’évolution de la mortalité entre 2019 et 2022 sur le réseau routier hors agglomération et hors autoroute. Ces tendances sont appréciées au regard de divers critères tels que la typologie et le degré d’urbanité des départements, politique de relèvement de la VMA, la part de linéaire relevé.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 # I Le relèvement de la VMA à 90km/h – périmètre d’étude
 
@@ -185,7 +177,6 @@ Figure 1 : Carte des départements selon les années de première décision de r
 
 <!-- p. 11 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 11 -->
 
 Les départements restés avec une VMA de 80 km/h sur l’ensemble de leur réseau sont en majorité urbains :
 
@@ -198,7 +189,6 @@ Figure 3 : Carte des départements avec des VMA 90 km/h au 31/12/2022
 Cette typologie en trois catégories (ruralité dominante, avec pôles urbains, très urbains) a été définie par l’ONISR inspirée des études menées par le Cerema (voir Annexe 1).
 
 <!-- p. 12 -->
-<!-- pied-page: 12 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 ## I.2 Les routes de VMA 90km/h en France métropolitaine
 
@@ -214,7 +204,6 @@ hors agglomération à 90 km/h et estimation du linéaire de routes concernées
 
 <!-- p. 13 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 13 -->
 
 En analysant la mise en œuvre du relèvement à 90 km/h selon la typologie détaillée établie par le Cerema1, les routes limitées à 90km/h représentent désormais :
 
@@ -235,7 +224,6 @@ On observe qu’à fin 2022, les deux-tiers des départements à ruralité domin
 [^1]: 1 https://www.cerema.fr/fr/actualites/construction-typologie-departements-france-metropolitaine et Annexe 1
 
 <!-- p. 14 -->
-<!-- pied-page: 14 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 Figure 7 : Carte de répartition des décisions de VMA, par type de départements (rural, urbain, très urbain)
 
@@ -247,7 +235,6 @@ Figure 8 : Évolution de la proportion du linéaire de RD relevé à 90 km/h par
 
 <!-- p. 15 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 15 -->
 
 ## I.3 Les routes avec une VMA à 90km/h dans les départements ayant opté pour le relèvement
 
@@ -268,7 +255,6 @@ En utilisant la typologie simplifiée (Figure 10), la part de routes dont la VMA
 -31 % dans les départements à ruralité dominante ayant relevé la VMA à 90 km/h - 18 % dans les départements avec pôles urbains ayant relevé la VMA à 90 km/h.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 Figure 10 : Évolution de la proportion du linéaire de RD relevé à 90 km/h par groupe des départements ayant
 
@@ -280,7 +266,6 @@ Même si le relèvement concerne près de la moitié des départements de France
 
 <!-- p. 17 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 17 -->
 
 ## I.4 Périmètre d’étude de l’accidentalité – les routes hors agglomération
 
@@ -301,7 +286,6 @@ Par conséquent, dans le contexte de cette étude, les variations d'accidentalit
 [^2]: 2 Possibilité offerte par l’article 15 bis B de la loi d’orientation des mobilités, dite loi LOM, promulguée le 23 décembre 2019.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 Clé de lecture : Les barres verticales de cette figure représentent, pour chaque catégorie administrative de routes hors agglomération (hors autoroute), le nombre de départements distincts pour lesquels au moins un accident corporel a été saisi par les forces de l’ordre au cours des mois des années 2019 et 2022. De manière similaire les lignes continues horizontales représentent le nombre de départements distincts pour lesquels au moins un accident corporel a été saisi par les forces de l’ordre au cours des années 2019 et 2022.
 
@@ -323,7 +307,6 @@ La méthode retenue pour comparer l’accidentalité entre 2019 et 2022 entre d�
 
 <!-- p. 19 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 19 -->
 
 # II Description de l’accidentalité 2019 et 2022 sur les réseaux routiers et selon les départements
 
@@ -338,7 +321,6 @@ La Figure 12 présente la répartition des accidents en fonction de la catégori
 Figure 12 : Décès selon la VMA et le gestionnaire de routes en 2019 et 2022 pour les Groupes 80 et 90
 
 <!-- p. 20 -->
-<!-- pied-page: 20 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 ## II.2 Évolution de la mortalité par départements
 
@@ -356,7 +338,6 @@ NB : les barres bordées de noir indiquent les départements appartenant à la f
 
 <!-- p. 21 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 21 -->
 
 ## II.3 Évolution de la mortalité en fonction de la part de réseau RD relevé à 90 km/h
 
@@ -377,7 +358,6 @@ et 2022 par classes de part du réseau RD relevé à 90 km/h
 NB : Les départements ayant un nombre de tués nul en 2019 sur la période considérée ne sont pas représentés ; leur évolution relative n’étant pas déterminable.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 # III Analyse des évolutions de la mortalité sur les routes hors agglomération hors autoroute entre 2019 et 2022
 
@@ -395,7 +375,7 @@ Elle s’élève notamment à 71 décès supplémentaires pour les occupants de 
 ## III.1 Mortalité routière selon le mode de déplacement sur les routes hors agglomération hors autoroute
 
 <!-- tableau id=p022-t453 pages=22 -->
-La mortalité (voir Tableau 1) diminue très légèrement sur les routes hors agglomération hors autoroute entre 2019 et 2022 (-0,5 % soit 10 vies épargnées).
+- **Titre** : La mortalité (voir Tableau 1) diminue très légèrement sur les routes hors agglomération hors autoroute entre 2019 et 2022 (-0,5 % soit 10 vies épargnées).
 
 | Tués Piéton | Tués Piéton | Tués Piéton | Vélo | Mode de déplacement EDPm 2RM VT VU | Mode de déplacement EDPm 2RM VT VU | Mode de déplacement EDPm 2RM VT VU | Mode de déplacement EDPm 2RM VT VU | PL | Autre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,7 +397,6 @@ Les occupants de VT apparaissent comme les uniques bénéficiaires de cette amé
 
 <!-- p. 23 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 23 -->
 
 La mortalité globale connaît des évolutions contrastées selon le degré d’urbanité des départements (cf. Figure 17 et Tableau 2) :
 
@@ -430,7 +409,7 @@ Les changements de mobilité post-pandémie expliquent vraisemblablement une par
 Figure 17 : Évolution de la mortalité par catégorie d'usager sur les routes hors agglomération hors autoroute entre
 
 <!-- tableau id=p023-t550 pages=23 -->
-2019 et 2022 selon le degré d'urbanité des départements
+- **Titre** : 2019 et 2022 selon le degré d'urbanité des départements
 
 | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité | Mortalité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -452,7 +431,6 @@ Tableau 2 : Évolution de la mortalité par catégorie d'usager sur les routes h
 entre 2019 et 2022 selon le degré d'urbanité des départements
 
 <!-- p. 24 -->
-<!-- pied-page: 24 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 ## III.2 Comparaison globale entre Groupe 80 et Groupe 90
 
@@ -463,7 +441,7 @@ La dégradation observée sur la mortalité des usagers vulnérables est plus im
 Figure 18 : Évolution relative de la mortalité routière sur les routes hors agglomération hors autoroute entre 2019
 
 <!-- tableau id=p024-t553 pages=24 -->
-(départ des flèches) et 2022 (pointe des flèches) par type d’usagers du Groupe 80 et Groupe 90
+- **Titre** : (départ des flèches) et 2022 (pointe des flèches) par type d’usagers du Groupe 80 et Groupe 90
 
 | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 80 Piéton Vélo EDPm 2RM VT VU PL Autre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,7 +457,6 @@ mode de déplacement pour le Groupe 80
 
 <!-- p. 25 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 25 -->
 
 <!-- tableau id=p025-t072 pages=25 -->
 | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre | Mode de déplacement Groupe Tués 90 Piéton Vélo EDPm 2RM VT VU PL Autre |
@@ -503,7 +480,6 @@ Pour les départements à ruralité dominante (Figure 19), la mortalité augment
 Figure 19 : Évolution de la mortalité entre 2019 et 2022 pour les départements à ruralité dominante
 
 <!-- p. 26 -->
-<!-- pied-page: 26 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 Si la mortalité selon le mode de déplacement avait évolué dans les départements du Groupe 90 selon les mêmes tendances que celles observées pour chaque mode dans les départements du Groupe 80, 83 vies auraient pu être épargnées, dont 57 occupants de VT et 22 cyclistes (Tableau 5).
 
@@ -530,7 +506,6 @@ Figure 20 : Évolution de la mortalité entre 2019 et 2022 pour les département
 
 <!-- p. 27 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 27 -->
 
 Si la mortalité selon le mode de déplacement avait évolué dans les départements du Groupe 90 selon les mêmes tendances que celles observées pour chaque mode dans le Groupe 80, le résultat global aurait été équivalent, l’augmentation estimée du nombre de décès chez les cyclistes étant compensée par les gains de vie chez les occupants de VT (Tableau 6). Il semble que le télétravail4 s’est plus souvent développé dans les départements urbains que dans ceux à ruralité dominante, introduisant plus de déplacements5 de proximité et de loisirs (facilitant les modes doux) et moins de déplacements domicile-travail (souvent réalisés en voiture).
 
@@ -556,12 +531,11 @@ En cumulant ces résultats avec ceux des départements à ruralité dominante, l
 [^4]: 4 https://www.insee.fr/fr/statistiques/6209490 5 https://librairie.ademe.fr/mobilite-et-transport/3776-caracterisation-des-effets-rebond-induits-par-le-teletravail.html
 
 <!-- p. 28 -->
-<!-- pied-page: 28 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 ## III.4 Comparaison selon le relèvement de la VMA à 90 km/h et la typologie de départements (7 zones)
 
 <!-- tableau id=p028-t141 pages=28 -->
-Les départements montagneux et ruraux à faible densité, qui ont relevé la VMA sur des parts importantes de réseau, sont ceux qui contribuent le plus fortement à la surmortalité.
+- **Titre** : Les départements montagneux et ruraux à faible densité, qui ont relevé la VMA sur des parts importantes de réseau, sont ceux qui contribuent le plus fortement à la surmortalité.
 
 | Typologie | Mode de déplacement | Groupe 80 › 2019 | Groupe 80 › 2022 | Groupe 80 › Évol. | Groupe 90 › 2019 | Groupe 90 › 2022 | Groupe 90 › Évol. | Groupe 90 évoluant comme Groupe 80 › Simulé | Groupe 90 évoluant comme Groupe 80 › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -619,7 +593,6 @@ Les départements montagneux et ruraux à faible densité, qui ont relevé la VM
 
 <!-- p. 29 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 29 -->
 
 # Conclusion
 
@@ -646,7 +619,6 @@ Les hypothèses avancées plaident en faveur du renforcement de nos connaissance
 [^6]: 6 https://dumas.ccsd.cnrs.fr/ENPC-LVMT/hal-03697461v1
 
 <!-- p. 30 -->
-<!-- pied-page: 30 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 # Annexes
 
@@ -674,7 +646,6 @@ Figure 22 : Typologie ONISR pour les départements de France métropolitaine
 
 <!-- p. 31 -->
 <!-- entete-page: Observatoire National Interministériel de la Sécurité Routière – Février 2024 -->
-<!-- pied-page: ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD 31 -->
 
 ## Annexe 2 – Tableau d’indicateurs par département
 
@@ -741,7 +712,6 @@ Le tableau, ci-après, présente une partie des données utilisées pour l’ét
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- pied-page: 32 ONISR – Relèvement de la Vitesse Maximale Autorisée à 90 km/h sur certaines RD -->
 
 <!-- tableau id=p032-t071 pages=32 -->
 | Département | Typologie1 Groupe VMA | Typologie1 Groupe VMA | Date relèvement 90 km/h | Linéaire de RD (km) Réseau Relevé à Total principal 90 km/h | Linéaire de RD (km) Réseau Relevé à Total principal 90 km/h | Linéaire de RD (km) Réseau Relevé à Total principal 90 km/h | Tués 2019 2022 | Tués 2019 2022 |

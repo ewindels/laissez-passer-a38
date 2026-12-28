@@ -221,10 +221,8 @@ Le seuil de visa des actes appliqué pour le BOP central du programme 112 est pl
 
 La mission Politique des territoires est dotée de 988,90 M€ en autorisations d’engagement (AE) et 977,00 M€ en crédits de paiement (CP) sur la période 2011-2013.
 
-##### Aperçu de l’exécution des crédits de la mission (2012)1
-
 <!-- tableau id=p012-t457 pages=12 -->
-Aperçu de l’exécution des crédits de la mission (2012)1
+- **Titre** : Aperçu de l’exécution des crédits de la mission (2012)1
 
 | Autorisations d'engagement (AE) en M€ | Programmes 112 162 | Programmes 112 162 | Mission |
 | --- | --- | --- | --- |
@@ -239,9 +237,9 @@ Aperçu de l’exécution des crédits de la mission (2012)1
 | LFI | 300,47 | 36,06 | 336,53 |
 | Crédits disponibles | 254,31 | 86,72 | 341,03 |
 | Crédits consommés | 251,05 | 52,24 | 303,29 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^1]: 1 * Les données figurant dans le tableau divergent des extractions Chorus en ce qui concerne les crédits consommés en AE du programme 112. La différence correspond aux retraits d'engagements non pris en compte dans la restitution Chorus. Les données budgétaires sont corrigées dans l’ensemble des tableaux de cette note afin de rendre compte fidèlement de l'exercice budgétaire.
 
@@ -320,10 +318,8 @@ En ce qui concerne le programme 112, les écarts entre les montants des crédits
 
 En ce qui concerne le PITE, les crédits votés en LFI ont été abondés par le fonds de concours de l’AFITF et des reports de ce fonds.
 
-##### Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p015-t402 pages=15 -->
-Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 | M€ | Programme 112 › AE | Programme 112 › CP | Programme 162 › AE | Programme 162 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -350,7 +346,7 @@ Tableau de synthèse des crédits initiaux, des mouvements de crédits et des cr
 | › Crédits consommés | 245,32 | 251,05 | 73,73 | 52,24 | 319,05 | 303,29 |
 | Au montant des crédits disponibles s'ajoutent 4,17 M€ de recyclages en AE autorisés par le CBCM |  |  |  |  |  |  |
 
-Source : Cour des comptes - crédits consommés (DATAR)
+- **Source** : Cour des comptes - crédits consommés (DATAR)
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -358,10 +354,8 @@ Source : Cour des comptes - crédits consommés (DATAR)
 
 Les montants des crédits votés en LFI puis ouverts en 2012 en AE ont été inférieurs à ceux de 2011. En revanche, les crédits ouverts en CP ont été supérieurs. Ils ont fait l’objet d’annulations importantes notamment via le décret d’avance en fin d’année. Le montant des crédits exécutés en 2012 a bien été inférieur à celui de 2011. La programmation budgétaire a été menée dans la continuité de celles des années précédentes. De manière générale, les deux programmes de la mission ont en commun un mode de gestion très déconcentré (la totalité des crédits du PITE et les deux tiers des CP du programme 112).
 
-##### Evolution des crédits de 2011 à 2012
-
 <!-- tableau id=p016-t308 pages=16 -->
-Evolution des crédits de 2011 à 2012
+- **Titre** : Evolution des crédits de 2011 à 2012
 
 | M€ | + | AE | AE › 2011 | AE › 2012 | CP | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,9 +370,9 @@ Evolution des crédits de 2011 à 2012
 |  | Crédits ouverts |  | 350,2 | 329,8 |  | 321,7 | 336,5 |
 | Mission | Crédits disponibles |  | 391,2 | 310,5 |  | 343,6 | 308,0 |
 |  | Dépenses exécutées |  | 389,6 | 289,1 |  | 320,1 | 270,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### B - La programmation des crédits
 
@@ -406,10 +400,8 @@ Des discordances de données, notamment en matière d’engagement entre le syst
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-##### Ecart sur les crédits consommés en AE entre les données suivies par le gestionnaire et celles restituées par Chorus
-
 <!-- tableau id=p018-t198 pages=18 -->
-Ecart sur les crédits consommés en AE entre les données suivies par le gestionnaire et celles restituées par Chorus
+- **Titre** : Ecart sur les crédits consommés en AE entre les données suivies par le gestionnaire et celles restituées par Chorus
 
 | AE M€ | AE M€ | AE M€ | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- |
@@ -429,9 +421,9 @@ Ecart sur les crédits consommés en AE entre les données suivies par le gestio
 |  |  |  | 189,90 |  | 263,60 |
 |  |  | Chorus |  |  |  |
 |  |  | Ecart crédits consommés | 55,42 |  | 55,45 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données Chorus et DATAR
+- **Source** : Cour des comptes - données Chorus et DATAR
+<!-- /tableau -->
 
 ### C - La gestion des crédits en cours d’exercice
 
@@ -459,10 +451,8 @@ Sur le PITE, un recyclage d’AE pour un montant de 19 056 € de 2011 sur 2012 
 
 Les dépenses de la mission sont principalement des dépenses d’intervention (titre 6).
 
-##### Décomposition de la dépense par titre en 2012
-
 <!-- tableau id=p020-t256 pages=20 -->
-Décomposition de la dépense par titre en 2012
+- **Titre** : Décomposition de la dépense par titre en 2012
 
 | M€ | + | Programme 112 | Programme 162 | Mission |
 | --- | --- | --- | --- | --- |
@@ -474,9 +464,9 @@ Décomposition de la dépense par titre en 2012
 |  | Titre 3 | 15,38 | 3,49 | 18,87 |
 | › CP | Titre 5 | 0,16 | 0,05 | 0,21 |
 |  | Titre 6 | 226,13 | 48,70 | 274,83 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### A - La masse salariale et la gestion des emplois
 
@@ -499,10 +489,8 @@ POEMS qui devait permettre d’être pleinement interopérable avec les système
 
 Suite aux corrections du nombre de sorties et d’entrées de personnels effectuées par la DATAR, il apparaît que dans les PAP et RAP des années précédentes, les données n’étaient pas fiables. Dans les PAP, le nombre d’entrées et de sorties annoncé, très faible – 4 au lieu de 18 en 2010 - correspondait aux simples départs et entrées déjà connus et annoncés au moment du PAP et non pas en une estimation au vu des rotations fréquentes de personnels. Dans le RAP 2010, 29 sorties et 32 entrées sont annoncées alors que 21 entrées et 21 sorties ont réellement eu lieu soit un écart nul au lieu de trois ETP. Néanmoins, il conviendrait de ne pas dénombrer dans le calcul les personnels qui changent simplement de statut ou de fonction au sein de la DATAR sans qu’il y ait discontinuité entre les contrats. Les sorties et les entrées s’en trouvent en effet artificiellement gonflées (trois cas en 2012 par exemple soit 18 réelles entrées et sorties au lieu des 21 annoncés).
 
-##### Exécution du schéma d’emploi
-
 <!-- tableau id=p021-t488 pages=21 -->
-Exécution du schéma d’emploi
+- **Titre** : Exécution du schéma d’emploi
 
 | Exécution du schéma d'emplois en ETP | 2010 | 2011 | 2012 | Total 2010-2012 |
 | --- | --- | --- | --- | --- |
@@ -513,9 +501,9 @@ Exécution du schéma d’emploi
 | Variation des ETP (entrées moins sorties totales) | 0 | -1 | 0 | -1 |
 | "1 sur 2" théorique (la moitié des sorties pour retraite) | -2 | -2 | -1 | -5 |
 | Ecart entre la variation réalisée et le "1 sur 2" théorique en ETP | 2 | 1 | 1 | 4 |
-<!-- /tableau -->
 
-Source : Cour des comptes - tableaux d'entrées-sorties nominatifs (DATAR)
+- **Source** : Cour des comptes - tableaux d'entrées-sorties nominatifs (DATAR)
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -547,10 +535,8 @@ Si les dépenses ont diminué de 9 % sur le programme 112 sur la période 2011-2
 
 Les crédits du titre 6 représentent respectivement 73 % et 90 % des montants consommés sur la mission en AE et en CP. Ils correspondent à plus de 90 % des dépenses en AE et en CP sur le PITE (à plus de 70 % des transferts aux collectivités notamment au travers du PEI Corse) et sur le programme 112 à 89 % des dépenses en CP et 86 % des dépenses en AE (montants totaux issus de Chorus, donc corrigés des retraits d’engagement) (dont près de 50 % de transfert aux collectivités territoriales via le FNADT et 15 % à 20 % de transfert aux autres collectivités – GIP, associations etc).
 
-##### Répartition des dépenses d’intervention par catégorie
-
 <!-- tableau id=p023-t334 pages=23 -->
-Répartition des dépenses d’intervention par catégorie
+- **Titre** : Répartition des dépenses d’intervention par catégorie
 
 | M€ | M€ › Programme | M€ › Titre | M€ › Titre | M€ › Titre | Consommation 2012 | Consommation 2012 › AE | Consommation 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -574,9 +560,9 @@ Répartition des dépenses d’intervention par catégorie
 |  |  | Total |  |  |  | 68,19 | 48,70 |
 |  | Total des interventions de la mission |  |  |  |  | 231,98 | 272,19 |
 | % du montant total pour la mission |  |  |  |  |  | 72,71 % | 89,75 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (Chorus non corrigé des retraits)
+- **Source** : Cour des comptes (Chorus non corrigé des retraits)
+<!-- /tableau -->
 
 Les crédits du titre 6 financent plusieurs dispositifs du programme 112 : la PAT, le FNADT (CPER mais aussi les pôles de compétitivité, les grappes d’entreprises, les maisons pluridisciplinaires) et quatre actions du PITE dont principalement le PEI Corse (54,7 M€ en AE et 35,2 M€ en CP).
 
@@ -585,10 +571,8 @@ La mission ne compte aucune dépense de guichet ni réglementée. Elle ne compre
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-##### Répartition des dépenses d’intervention par catégories
-
 <!-- tableau id=p024-t246 pages=24 -->
-Répartition des dépenses d’intervention par catégories
+- **Titre** : Répartition des dépenses d’intervention par catégories
 
 | Dépenses discrétionnaires | Liste | Montant 2012 (M€) |
 | --- | --- | --- |
@@ -601,22 +585,20 @@ Répartition des dépenses d’intervention par catégories
 | › | pluridisciplinaires, section générale, etc. |  |
 | Total |  | 274,84 |
 
-Source : Cour des comptes - données fournies par les gestionnaires
+- **Source** : Cour des comptes - données fournies par les gestionnaires
 <!-- /tableau -->
 
-##### Evolution des dépenses discrétionnaires (M€)
-
 <!-- tableau id=p024-t499 pages=24 -->
-Evolution des dépenses discrétionnaires (M€)
+- **Titre** : Evolution des dépenses discrétionnaires (M€)
 
 | Dépenses discrétionnaires | 2010 | 2011 | 2012 | Diminution 2011-2012 |
 | --- | --- | --- | --- | --- |
 | Programme 112 | 275,07 | 249,12 | 226,13 | -9,2 % |
 | Programme 162 | 56,30 | 59,46 | 48,70 | -18,1 % |
 | Mission | 331,37 | 308,57 | 274,84 | -10,9 % |
-<!-- /tableau -->
 
-Source :  Cour des comptes - données fournies par les gestionnaires
+- **Source** : Cour des comptes - données fournies par les gestionnaires
+<!-- /tableau -->
 
 En ce qui concerne la PAT, l’initiative du délégué de la DATAR en 2011 (envoi d’un courrier aux préfets de région soulignant le faible taux de paiement effectué au titre de la PAT et demandant un retour pour le 31 octobre 2011 sur la base d’une liste des opérations pour chaque région) a été pérennisée en 2012. L’efficacité de cette procédure reste cependant dépendante des remontées d’information des unités opérationnelles. L’examen des comptes rendus des réunions de la CIALA en 2012 montre par ailleurs que l’application des règles relatives aux conditions de clôtures des dossiers de modification d’attribution de la PAT reste peu lisible et peu cohérente, ce que la Cour avait déjà relevé dans son rapport public de 2012. Plus de la moitié de ces dossiers de 2012 ne font pas l’objet d’un reversement des subventions perçues. Il conviendrait d’apporter plus de transparence et d’homogénéité dans les décisions prises par la CIALA.
 
@@ -649,10 +631,8 @@ Il conviendrait que le travail d’analyse fait par la direction du budget pour 
 <!-- p. 27 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 27 -->
 
-##### Evolution du nombre et du montant des dépenses fiscales de 2007 à 2012
-
 <!-- tableau id=p027-t203 pages=27 -->
-Evolution du nombre et du montant des dépenses fiscales de 2007 à 2012
+- **Titre** : Evolution du nombre et du montant des dépenses fiscales de 2007 à 2012
 
 | Année | Dépenses fiscales principales rattachées aux programmes › Nombre de dispositifs | Dépenses fiscales principales rattachées aux programmes › Montant total (M€) | Dépenses fiscales subsidiaires rattachées aux programmes › Nombre de dispositifs | Dépenses fiscales subsidiaires rattachées aux programmes › Montant total (M€) |
 | --- | --- | --- | --- | --- |
@@ -713,26 +693,22 @@ En ce qui concerne le PITE, la Cour souligne, comme en 2011, la nécessité d’
 
 Pour les BOP régionaux du programme 112, un nombre élevé de contrôleurs budgétaires régionaux font état pour 2012 de restes à payer en augmentation alors que ceux-ci s’étaient stabilisés ou avaient diminué précédemment. Pour l’ensemble du programme, les restes à payer ne réaugmentent cependant pas, contrairement à ce qui s’était produit en 2011. Ils augmentent par contre sur le PITE par rapport à 2010 et 2011 et même sur la mission par rapport à 2010. Il conviendra d’être attentif à l’évolution de ces restes à payer.
 
-##### Evolution des restes à payer de 2009 à 2012
-
 <!-- tableau id=p030-t321 pages=30 -->
-Evolution des restes à payer de 2009 à 2012
+- **Titre** : Evolution des restes à payer de 2009 à 2012
 
 | M€ › Programme | Restes à payer à la fin de l'année › 2009 | Restes à payer à la fin de l'année › 2010 | Restes à payer à la fin de l'année › 2011 | Restes à payer à la fin de l'année › 2012 |
 | --- | --- | --- | --- | --- |
 | 112 | 696,8 | 621,2 | 649,6 | 590,0 |
 | 162 | 226,4 | 216,8 | 240,8 | 261,1 |
 | Mission | 923 | 838 | 890 | 851 |
-<!-- /tableau -->
 
-Source : Cour des comptes - RAP 2009-2012 et données 2012 DATAR
+- **Source** : Cour des comptes - RAP 2009-2012 et données 2012 DATAR
+<!-- /tableau -->
 
 Les crédits ouverts en LFI sont conformes aux plafonds arrêtés par le budget triennal. La LFR a diminué ces crédits de 14,1 M€ et réduit ainsi notablement (4,9 %) les crédits en AE et CP du programme 112. L’exécution a également respecté les plafonds du budget triennal en 2012. Ce n’était pas le cas en 2011 pour la consommation d’AE.
 
-##### Respect du budget triennal de la mission (en M€)
-
 <!-- tableau id=p030-t503 pages=30 -->
-Respect du budget triennal de la mission (en M€)
+- **Titre** : Respect du budget triennal de la mission (en M€)
 
 | M€ | AE › 2011 | AE › 2012 | CP › 2011 | CP › 2012 |
 | --- | --- | --- | --- | --- |
@@ -742,9 +718,9 @@ Respect du budget triennal de la mission (en M€)
 | Ecart | -0,4 | 0,3 | -0,1 | -3,7 |
 | Dépenses exécutées | 389,6 | 289,1 | 320,1 | 270,3 |
 | Ecart | 39,0 | -40,5 | -1,7 | -69,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes - hors fonds de concours
+- **Source** : Cour des comptes - hors fonds de concours
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 31 -->

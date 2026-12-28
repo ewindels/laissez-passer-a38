@@ -57,7 +57,6 @@ Conformément aux dispositions des articles R. 135-1 et R. 141-8 du code des jur
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: 1 -->
 
 # SYNTHÈSE
 
@@ -78,7 +77,6 @@ Mais leur croissance continue tient également à la faiblesse des sorties en ra
 [^3]: 3 35 % de ceux qui sont handicapés depuis l’enfance sont dans cette situation.
 
 <!-- p. 5 -->
-<!-- pied-page: 2 -->
 
 L'augmentation du nombre des allocataires s'accompagne d'inégalités géographiques marquées. En dépit d'une volonté d'harmonisation dont témoigne la mise en place de différents outils, le taux d'allocataires varie selon le département de 3 à 16 pour 1 000 habitants âgés de 20 à 59 ans. Le taux d'attribution connaît les mêmes écarts et s'établit entre 0,9 et 3,2 pour 1 000.
 
@@ -97,7 +95,6 @@ Pourtant, à l’exception de deux années, la décennie 2000-2010 a connu une s
 Lors de la Conférence nationale du handicap du 10 juin 2008, divers engagements visant à favoriser l’emploi des personnes handicapées ont été pris. Il n'est pas certain que les mesures envisagées, dont la trimestrialisation de la déclaration de ressources et les modifications des règles de cumul avec les ressources issues du travail, produisent les effets escomptés. En revanche, la mise en oeuvre attendue d'une définition réglementaire de la notion de restriction substantielle et durable pour l'accès à l'emploi et les expérimentations qui y sont liées pourraient contribuer à résorber les écarts en matière d'attribution de l'allocation pour des incapacités inférieures à 80 %.
 
 <!-- p. 6 -->
-<!-- pied-page: 3 -->
 
 En dépit d'une lente amélioration du taux d'emploi des travailleurs handicapés, la difficulté à contenir la croissance des effectifs des allocataires apparaît inexorable. Elle est sans doute renforcée par les réformes des dispositifs de préretraite qui peuvent conduire, comme la Cour l'a relevé dans son récent Rapport sur l'application des lois de sécurité sociale à une augmentation des entrées à l’invalidité et, subsidiairement à l’AAH. Au surplus, le fonctionnement des maisons départementales des personnes handicapées et des commissions des droits et de l'autonomie montre la difficulté à harmoniser les pratiques.
 
@@ -106,7 +103,6 @@ L’ensemble de ces éléments laisse augurer la poursuite de l’augmentation d
 La similitude des parcours et la proximité de situation d’une partie des allocataires de l’AAH, des pensionnés à l’invalidité et des bénéficiaires du RSA nécessite de mieux connaître la porosité probable entre ces dispositifs qui répondent pour partie aux mêmes objectifs en relevant de législations et de financeurs différents (Etat, sécurité sociale, conseils généraux). Cette nécessité est d’autant plus forte que le nombre global des bénéficiaires, et donc le coût pour la collectivité, augmentent régulièrement.
 
 <!-- p. 7 -->
-<!-- pied-page: 4 -->
 
 # INTRODUCTION
 
@@ -127,7 +123,6 @@ La dépense budgétaire a atteint 6,1 milliards d’euros en 209 (4 milliards d�
 [^5]: 5 Exposé des motifs.
 
 <!-- p. 8 -->
-<!-- pied-page: 5 -->
 
 L’allocation aux adultes handicapés : une allocation différentielle d’un montant mensuel maximal de
 
@@ -178,7 +173,6 @@ Durée d'attribution
 La révision est possible à tout instant (évolution du handicap, modification des ressources, retour à l'emploi).
 
 <!-- p. 9 -->
-<!-- pied-page: 6 -->
 
 # PARTIE I : UNE CROISSANCE CONTINUE DU NOMBRE DE BENEFICIAIRES
 
@@ -197,7 +191,6 @@ Toutefois, l'effet des départs à la retraite de ces générations est contreba
 En effet, la prestation concerne de plus en plus de jeunes handicapés. Il s'agit des anciens bénéficiaires de l’allocation d’éducation des enfants handicapés (AEEH), qui a remplacé en 2006 l’allocation d’éducation spéciale (AES). A l'âge de  20 ans, ces jeunes adultes deviennent éligibles à l'AAH. Ainsi, en 2007, 10 % des premières demandes d'allocations concernaient des bénéficiaires de l'AEHH. Or, le nombre des allocataires de l'AEEH a  quasi doublé en 15 ans, passant de 88 000 environ en 1994 à 160 316 fin 2009. La dynamique est manifeste dans les dernières années, avec une augmentation de 5,2 % entre 2007 et 2008 et de 4,7 % entre 2008 et 2009. Elle semble traduire un accroissement du taux de prévalence pour cet âge, c'est-à-dire du nombre de bénéficiaires pour la tranche de population concernée. L’institut national de la santé et de la recherche médicale (INSERM) considère que le fait peut être mis en relation avec l’augmentation de la prématurité et de la grande prématurité (naissance avant 33 semaines) et avec la baisse continue de la mortalité néonatale.
 
 <!-- p. 10 -->
-<!-- pied-page: 7 -->
 
 Par ailleurs, le taux de prévalence augmente également pour les populations au-delà de 45 ans. Qu'il s'agisse des allocataires dont le taux d'incapacité est supérieur à 80 % (article L. 821-1 du code de la sécurité sociale) ou de ceux dont le taux est compris entre 50 % et 79 % (article L. 821-2), le taux de prévalence connaissait un palier, de 25 à 30 ans, suivi d'une croissance régulière puis d'un nouveau palier, après 45 ans, avant entrée dans un dispositif de prestations vieillesse.
 
@@ -263,7 +256,6 @@ Les raisons de cette évolution sont  délicates à cerner car elles  renvoient 
 [^6]: 6 Etudes et résultats n° 687 avril 2009.
 
 <!-- p. 11 -->
-<!-- pied-page: 8 -->
 
 ## B. LES EFFETS DES MESURES LEGISLATIVES
 
@@ -278,7 +270,6 @@ La revalorisation de l’AAH, mise en œuvre par la loi de finances pour 2008 (+
 [^7]: 7 La loi de finances pour 2009 (voir infra) a également contribué au phénomène.
 
 <!-- p. 12 -->
-<!-- pied-page: 9 -->
 
 Pour sa part, la suppression, par loi de finances initiale pour 2009, du délai d’un an au cours duquel la personne ayant un taux d’invalidité compris entre 50 et 79 % ne devait pas avoir travaillé pour pouvoir percevoir l’AAH, a permis à 10 000 personnes de plus (estimation DREES) de bénéficier de l’AAH au premier trimestre 2009. Cette mesure explique ainsi en partie l’augmentation de la prévalence observée pour les allocataires concernés. Elle s'est accompagnée d'une modification de la date d’examen des conditions de ressources. A dater du 1er janvier 2009, l’évaluation est réalisée au 1er janvier de l’année, sur la base des ressources de l’avant-dernière année civile, alors qu'auparavant, l’évaluation effectuée au 1er juillet se fondait sur les ressources de l’année précédente. Il en résulte mécaniquement une augmentation du nombre de bénéficiaires.
 
@@ -325,7 +316,6 @@ Quelle que soit la situation économique, le retour à l'emploi s'avère diffici
 [^28]: 28 mai 2010 9
 
 <!-- p. 13 -->
-<!-- pied-page: 10 -->
 
 Pourtant, l'analyse du déroulement de la vie professionnelle des allocataires indique que plus de la moitié d'entre eux (52 %) a connu un emploi régulier. Le taux atteint 65 % si l'on exclut du calcul les allocataires qui bénéficiaient, avant l'AAH, de l'allocation d'éducation des enfants handicapés. Un quart des bénéficiaires a alterné emploi et chômage, avec de plus ou moins longues périodes d’inactivité et 23 % seulement n'ont jamais travaillé 8 . Les difficultés de sortie du dispositif par un retour à un emploi rémunérateur s'avèrent donc certaines et renvoient à différentes causes, au-delà de la lourdeur et de la nature du handicap (2 % des demandeurs d’AAH sont polyhandicapés ou en état végétatif, 8 % souffrent de déficience intellectuelle).
 
@@ -346,7 +336,6 @@ Par ailleurs, les aménagements des lois de finances successives ont concouru à
 [^11]: 11 DREES Etudes et résultats n° 687 avril 2009.
 
 <!-- p. 14 -->
-<!-- pied-page: 11 -->
 
 L’AAH se distingue fortement d’autres prestations sociales par sa quasi-absence de sensibilité à la conjoncture économique. La lourdeur du handicap pour certains, le très faible niveau de formation pour beaucoup et l’âge moyen expliquent le faible taux d’emploi et en conséquence la rareté vraisemblable des sorties de l’allocation pour reprise d’emploi. Pour autant, les allocataires de l’AAH ont connu pour la moitié d’entre eux un emploi régulier avant de percevoir l’allocation.
 
@@ -371,7 +360,6 @@ Le taux d’incapacité est alors déterminé sur la base d'une évaluation glob
 [^12]: 12 Rapport du Gouvernement au Parlement relatif au bilan et aux orientations de la politique du handicap février 2009.
 
 <!-- p. 15 -->
-<!-- pied-page: 12 -->
 
 Le guide barème ne fixe pas de taux d'incapacité précis. En fonction du retentissement fonctionnel et du désavantage qui en résulte, il indique, pour chaque catégorie de déficience, différents degrés de sévérité en distinguant les formes légères à modérées (taux de 1 à 45 %), importantes (taux de 50 à 75 %), sévères ou majeures (taux de 80 % et plus). Les seuils de 50 % et de 80 %, qui déterminent l'accès à divers avantages ou prestations (dont l’AAH) font l'objet d'une définition particulière :
 
@@ -386,7 +374,6 @@ Le guide barème n’ayant pas pour seul objet d’analyser la situation de la p
 Le nombre de bénéficiaires de l'AAH, rapporté aux habitants âgés de 20 à 59 ans varie, en 2007, selon les départements, d'un minimum de 11,6 à un maximum de 54,8 pour mille. Ces disparités avaient déjà été observées avant la mise en place des MDPH et des commissions spécialisées qu'elles abritent. En 2003, les accords délivrés par les COTOREP conduisaient, comme le montrent les cartes ci-dessous, à des disparités territoriales comparables.
 
 <!-- p. 16 -->
-<!-- pied-page: 13 -->
 
 Nombre d’accords pour 1 000 habitants de 20 à 59 ans (Cotorep 2003) source : Drees / Cotorep
 
@@ -395,7 +382,6 @@ Nombre de bénéficiaires de l’AAH pour 1000 personnes de 20 à 59 ans (MDPH) 
 Ces écarts trouvent leur origine dans des taux de demande très dissemblables : en moyenne, ils s'établissent à 10 pour 1 000 habitants mais sont multipliés par 5 entre le département où le taux est le plus faible (3 pour 1 000 habitants de 20 à 59 ans) et celui où il est le plus fort (16 pour mille). S'y ajoutent les effets d'un taux d'acceptation des dossiers qui présente une certaine dispersion : premières demandes et renouvellement confondus, les demandes d'AAH sont accordées à un taux qui varie de 50 à 84 %, les trois quarts des MDPH acceptant au moins les deux tiers des dossiers présentés. Une analyse plus fine montre que, quel que soit le département, les renouvellements sont acceptés au minimum pour les deux tiers d'entre eux et au maximum à 91,5 % ; les premières demandes, quant à elles, sont satisfaites dans une proportion qui varie du tiers au moins (34 %) à près de 70 %.
 
 <!-- p. 17 -->
-<!-- pied-page: 14 -->
 
 ## C. MAIS RESTENT EN PARTIE INEXPLIQUEES
 
@@ -420,7 +406,6 @@ La prise en compte du contexte local conduit à moduler les variations du taux d
 [^13]: 13 Rapport du groupe de travail « Attribution de l’AAH » juillet 2009.
 
 <!-- p. 18 -->
-<!-- pied-page: 15 -->
 
 2,8 pour mille. Le résultat indique que seule une partie des écarts s'explique par les variables choisies et les données disponibles. L’absence de données individuelles, faute d’un système d’information partagé entre départements et organismes nationaux, n’a pas permis d’approfondir l’analyse.
 
@@ -439,7 +424,6 @@ Un impératif d’équité commande de mieux éclairer ce point, ce qui nécessi
 [^15]: 15 « Protocole pour réaliser une évaluation croisée des dossiers de demande d’AAH ».
 
 <!-- p. 19 -->
-<!-- pied-page: 16 -->
 
 # PARTIE II : UNE DEPENSE DYNAMIQUE CONSTAMMENT SOUS-BUDGETEE
 
@@ -448,7 +432,7 @@ Un impératif d’équité commande de mieux éclairer ce point, ce qui nécessi
 ## A. EN RAISON DE LA CROISSANCE DES EFFECTIFS ET DE L'AUGMENTATION DU MONTANT MOYEN DE L’ALLOCATION
 
 <!-- tableau id=p019-t322 pages=19 -->
-En 10 ans, de 2000 à 2009, le nombre de bénéficiaires a crû de 22,75 % et le montant mensuel moyen de 24,44 %.
+- **Titre** : En 10 ans, de 2000 à 2009, le nombre de bénéficiaires a crû de 22,75 % et le montant mensuel moyen de 24,44 %.
 
 | Année | Nombre de bénéficiaires | Dépense budgétaire | Montant moyen de l'AAH |
 | --- | --- | --- | --- |
@@ -462,16 +446,15 @@ En 10 ans, de 2000 à 2009, le nombre de bénéficiaires a crû de 22,75 % et le
 | 2007 | 809 000 | 5 372 824 000 | 553,44 |
 | 2008 | 832 800 | 5 646 000 000 | 564,96 |
 | 2009 | 862 200 | 6 147 500 000 | 594,17 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 Effet volume et effet prix évoluent donc à un rythme comparable, y compris si on exclut les années 2008 et 2009, marquées par une hausse volontariste du montant du plafond de l’AAH (respectivement + 15,7 % et + 15,9 %). De fait, le rythme d’évolution du montant moyen de l’AAH a été plus rapide que celui des prix à la consommation dont l’indice a progressé d’un peu plus de 17 % entre 2000 et 2009.
 
 Les coûts totaux annuels intègrent les deux compléments à l’AAH créés en 2005 : la majoration pour vie autonome perçue par 15 % des bénéficiaires de l’AAH et le complément de ressources versé à 7 % d’entre eux.
 
 <!-- p. 20 -->
-<!-- pied-page: 17 -->
 
 ## B. LA GESTION DE L’ALLOCATION
 
@@ -492,7 +475,6 @@ La CNAF estime la fraude aux prestations comprise entre 0,91 % et 1,36 % du budg
 [^17]: 17 La CNAF indique que l’augmentation du nombre d’allocataires se traduit notamment pour elle par une hausse des frais de gestion relatifs aux mesures de tutelle.
 
 <!-- p. 21 -->
-<!-- pied-page: 18 -->
 
 Les indus, pour leur part, résultent de changements de situation familiale, professionnelle ou financière non signalés à temps. Le taux d’indus diminue régulièrement et s’élève en 2009 à 2,32 % contre 5,94 % pour le RMI/RSA ou 4,24 % pour l’aide personnalisée au logement. L’encours des dettes, à ce titre, au 31 décembre 2009, s’élève à un peu plus de 136 M€.
 
@@ -509,7 +491,6 @@ Source et graphique : Direction du Budget
 Le phénomène est particulièrement marqué depuis 2008, mais il n'est pas nouveau : une analyse sur dix ans montre la sous-estimation constante de la dépense depuis 2000, à l’exception des années 2003 et 2005.
 
 <!-- p. 22 -->
-<!-- pied-page: 19 -->
 
 La Cour a récemment souligné cette sous-budgétisation, notamment dans son « Rapport au Parlement sur les décrets d’avance » de novembre 2009, ainsi que dans le « Rapport sur les résultats et la gestion budgétaire de l’Etat en 2009 » (pages 96-97).
 
@@ -532,12 +513,11 @@ Les crédits proposés en projet de loi de finances sont calculés à partir de 
 | 2007 | 819 051 | 809 000 | 5 304 014 000 | 539,65 | 5 372 824 000 | 553,44 |
 | 2008 | 811 300 | 832 800 | 5 410 000 000 | 555,69 | 5 646 000 000 | 564,96 |
 | 2009 | 824 400 | 862 200 | 5 811 900 000 | 587,49 | 6 147 500 000 | 594,17 |
+
+- **Source** : DGCS
 <!-- /tableau -->
 
-Source : DGCS
-
 <!-- p. 23 -->
-<!-- pied-page: 20 -->
 
 L’écart entre la prévision et la réalisation tient, en premier lieu, à des erreurs d'estimations du nombre de bénéficiaires, réalisées par la direction de la recherche, des études, de l'évaluation et des statistiques. Ses estimations reposent sur la prise en compte des effets démographiques, après extrapolation des taux de prévalence par âge au vu de l’évolution antérieure de ce taux. L’effet des réformes sur les entrées ou le maintien dans l’allocation est également évalué, en ce qui concerne récemment, par exemple, le relèvement du plafond de ressources, la modification des années de référence pour la prise en compte desdites ressources ou la suppression de la condition de non activité professionnelle pendant l'année qui précède la demande.
 
@@ -554,7 +534,6 @@ Les hypothèses de croissance du nombre des bénéficiaires retenues pour la loi
 [^18]: 18 Note DREES-BFHD n° 20/2009 du 10 avril 2009.
 
 <!-- p. 24 -->
-<!-- pied-page: 21 -->
 
 L'estimation de la dépense budgétaire consacrée à l’AAH en 2010 reposait aussi sur la mise en œuvre de mesures d’économies pour un montant total de 125 M€. Il s’agissait d'une part de l’harmonisation des pratiques des commissions des droits et de l'autonomie des personnes handicapées, d'autre part des effets de trois dispositifs dont l’évaluation des capacités à occuper un emploi pour laquelle les textes attendus ne sont pas intervenus. A titre principal, les économies devaient provenir de la trimestrialisation de la déclaration des ressources et de la réforme des règles de cumul entre l'allocation et les revenus du travail (voir IIIème partie)20. Mais, à mi-année, les réformes en cause ont été reportées à 2011.
 
@@ -567,7 +546,6 @@ Depuis 2000, à l’exception de deux années, la dépense a été constamment s
 [^20]: 20 Projet annuel de performance 2010 programme 157.
 
 <!-- p. 25 -->
-<!-- pied-page: 22 -->
 
 # PARTIE III : LES PERSPECTIVES A MOYEN TERME
 
@@ -602,12 +580,11 @@ La revalorisation du montant plafond de l’AAH se met en place conformément au
 | 01/09/12 | 2.2 | 3.0 |
 | 1/09/13 | 0 | 2.8 |
 |  | \+ 25 % | \+ 25 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 26 -->
-<!-- pied-page: 23 -->
 
 En outre, l’article 182 de la loi de finances pour 2009 a posé le principe d'une revalorisation annuelle, au moins égale à l'évolution prévisionnelle des prix à la consommation, hors tabac.
 
@@ -628,7 +605,6 @@ Le même objectif de lisibilité des conséquences financières de la reprise d�
 [^21]: 21 Appelé aussi rapport Busnel du nom du médecin, Président de l’association Comète France, auquel les ministres ont confié la mission.
 
 <!-- p. 27 -->
-<!-- pied-page: 24 -->
 
 Prévues pour juin 2010- le décret correspondant devant, selon la réunion interministérielle du 24 février 2010, être publié avant la fin mai- les deux réformes ont été repoussées à janvier 2011. Elles ont été retardées par les délais demandés par les gestionnaires de l'allocation et notamment la caisse nationale des allocations familiales, afin de mettre en place  les outils adaptés. Elles ont également suscité les inquiétudes des associations de personnes handicapées qui redoutaient, dans certains, cas, des pertes de ressources.
 
@@ -643,7 +619,6 @@ Pour les organismes gestionnaires, la lourdeur du dispositif est certaine. L’a
 [^22]: 22 Arbitrage du 21 avril 2010.
 
 <!-- p. 28 -->
-<!-- pied-page: 25 -->
 
 Il est plus difficile de chiffrer les effets de la réforme des modalités de prise en compte des revenus du travail qui n’est pas encore entrée dans les faits. Il semble toutefois qu'elle ne sera vraisemblablement qu’un élément pesant à la marge sur les comportements d’activité. Aucune étude n’est disponible sur l’intéressement et les comportements d’emploi des allocataires de l’AAH mais les analyses effectuées pour les bénéficiaires du RMI/RSA, de l’ancienne allocation parent isolé ou de l’allocation de solidarité spécifique montrent le caractère très peu déterminant des règles de cumul sur la reprise d’emploi : le sens de la corrélation entre la recherche d’emploi et la connaissance des règles d’intéressement n’est pas établi ; surtout l’aspect financier n’est mis en avant que par un faible nombre (5 % des bénéficiaires) pour expliquer l’abandon de la recherche d’emploi, alors que sont largement évoqués les problèmes de santé et les contraintes familiales24.
 
@@ -658,7 +633,6 @@ Leurs effets quant à l'évolution de la dépense sont difficilement chiffrables
 [^24]: 24 Deroyon/Hennion/Maigne/Ricroch « L’influence des incitations financières sur le retour à l’emploi des bénéficiaires du RMI ».
 
 <!-- p. 29 -->
-<!-- pied-page: 26 -->
 
 ## II. LES PERSPECTIVES D'EVOLUTION DU NOMBRE DES BENEFICAIRES
 
@@ -679,7 +653,6 @@ Les données des années ultérieures n'ont pu être utilisées, celles pour l'e
 [^27]: 27 Source : DARES et DOETH.
 
 <!-- p. 30 -->
-<!-- pied-page: 27 -->
 
 B. LES REFORMES DES DISPOSITIFS DE PRE- RETRAITE POURRAIENT CONDUIRE A L'AUGMENTATION DU TAUX DE PREVALENCE APRES 45 ANS.
 
@@ -700,7 +673,6 @@ L'évolution en ciseaux des montants respectifs de l’ASI et de l’AAH, du fai
 [^31]: 31 On comptait en mars 2010 8 300 personnes en pré retraite (FNE) ; elles étaient 10 300 un an auparavant.
 
 <!-- p. 31 -->
-<!-- pied-page: 28 -->
 
 ## C. LE FONCTIONNEMENT DES MAISONS DEPARTEMENTALES DES PERSONNES HANDICAPEES ET DES COMMISSIONS DES DROITS ET DE L'AUTONOMIE DES PERSONNES HANDICAPEES
 
@@ -715,7 +687,6 @@ Les particularités de l'allocation, revenu d’existence subsidiaire et différ
 [^32]: 32 Marie-Thérèse Boisseau secrétaire d’Etat aux personnes handicapées.
 
 <!-- p. 32 -->
-<!-- pied-page: 29 -->
 
 Le choix du statut de GIP permet d’associer l'Etat, le conseil général, les caisses locales de sécurité sociale et les associations représentant les personnes handicapées comme les organismes chargés de leur emploi. Mais, sans insister sur « les difficultés d’organisation consécutives à l’absence de stabilisation des équipes 33», difficultés liées à ce statut qui fait l'objet de réflexions34, il convient de noter que, pour l'Etat financeur de l'AAH comme pour la caisse nationale de solidarité pour l'autonomie, le pilotage n'est pas aisé. La caisse nationale de solidarité pour l'autonomie qui a la responsabilité « d’assurer un échange d’expériences et d’informations entre MDPH, de diffuser les bonnes pratiques d’évaluation individuelle des besoins et de veiller à l’équité du traitement des demandes de compensation "(article L. 14-10-1 du code de l’action sociale et des familles) organise effectivement, avec les administrations concernées, des ateliers d’échanges de pratiques et assure un appui juridique et technique ainsi qu'une diffusion de l’information. Mais le lien reste lâche avec les commissions des droits et de l'autonomie des personnes handicapées. Ainsi, peu de MDPH se sont senties le devoir de répondre à l’enquête conduite au premier trimestre 2009 par la CNSA en matière d'effectivité et de composition des équipes pluridisciplinaires.
 
@@ -738,14 +709,13 @@ Les travaux opérés par les administrations à la mi-2010 35 font apparaître u
 [^35]: 35 Compte tenu de la date de leur réalisation, ces travaux n’intègrent pas l’impact possible de la réforme des retraites.
 
 <!-- p. 33 -->
-<!-- pied-page: 30 -->
 
 2011 (après + 2,9 % en 2010), + 1,8 % en 2012 et + 2 % en 2013. Ce dernier tient compte des évolutions démographiques du scénario central de l’INSEE pour la période 2005 à 2050 et du taux de prévalence par âge.
 
 Ce taux a été évalué, dans l'hypothèse d'une  amélioration de la conjoncture à partir 2011, sur la base d'une progression égale à celle observée entre 2007 et 2008, en ajoutant l’effet lié aux revalorisations prévues de l’AAH. A partir de 2013, l’indexation sur les prix devrait limiter le poids des entrées liées au relèvement du plafond mais auparavant, il en résulte des prévisions d'entrées au titre de l’article L. 821-2 particulièrement soutenues. Par contre, du fait de la revalorisation du minimum vieillesse à compter d’avril 2011, il a été considéré qu'il convenait d'appliquer à la population concernée le taux de prévalence observé lorsque le minimum vieillesse était supérieur à l’AAH, soit en 2007.
 
 <!-- tableau id=p033-t284 pages=33 -->
-Estimation du nombre d’allocataires de l’AAH ayant un taux d’incapacité entre 50 et 80 %
+- **Titre** : Estimation du nombre d’allocataires de l’AAH ayant un taux d’incapacité entre 50 et 80 %
 
 | Années | Au 31 décembre | Au 31 décembre | En moyenne annuelle | En moyenne annuelle |
 | --- | --- | --- | --- | --- |
@@ -759,7 +729,7 @@ Estimation du nombre d’allocataires de l’AAH ayant un taux d’incapacité e
 <!-- /tableau -->
 
 <!-- tableau id=p033-t537 pages=33 -->
-Estimation du nombre d’allocataires de l’AAH ayant un taux d’incapacité supérieur à 80 %
+- **Titre** : Estimation du nombre d’allocataires de l’AAH ayant un taux d’incapacité supérieur à 80 %
 
 | Années | Au 31 décembre | Au 31 décembre | En moyenne annuelle | En moyenne annuelle |
 | --- | --- | --- | --- | --- |
@@ -775,7 +745,6 @@ Estimation du nombre d’allocataires de l’AAH ayant un taux d’incapacité s
 (1) : observés ; (2) : projetés, calcul DREES Source : 2005-2009: CNAF, 2010-2013 Hypothèses DREES
 
 <!-- p. 34 -->
-<!-- pied-page: 31 -->
 
 Taux de prévalence estimés selon l’âge
 
@@ -828,7 +797,6 @@ Les travaux de chiffrage prennent par ailleurs en considération l’évolution 
 L’exposé des motifs de la loi de 2005 indique la volonté du législateur de « garantir aux personnes handicapées le libre choix de leur projet de vie grâce à la compensation des conséquences de leur handicap et à un revenu minimum d’existence favorisant une vie autonome digne ». Ces principes de liberté de choix et de droit à un revenu minimum d’existence font de l’accès à l’emploi un droit pour la personne handicapée qui le souhaite et de la recherche d’emploi un outil, non une contrepartie au versement d’un revenu, à la différence du droit applicable à une partie des bénéficiaires du RSA.
 
 <!-- p. 35 -->
-<!-- pied-page: 32 -->
 
 Ce droit au travail peut au demeurant être difficile à exercer malgré les dispositifs légaux et les prestations qui existent. Pour autant, les économies envisagées ces dernières années pour limiter la croissance de la dépense d’AAH portent toutes sur un accroissement de l’emploi des handicapés. Ainsi, les quatre nouveaux indicateurs apparus dans le projet annuel de performances de la mission portent sur l’incitation à l’activité professionnelle.
 
@@ -847,12 +815,10 @@ Si les efforts pour favoriser l’emploi des personnes handicapées qui le souha
 [^37]: 37 Confer expérimentations à venir de la CNSA et des ministères des affaires sociales et de l’emploi.
 
 <!-- p. 36 -->
-<!-- pied-page: 33 -->
 
 La similitude des parcours et la proximité de situation d’une partie des allocataires de l’AAH, des pensionnés à l’invalidité et des bénéficiaires du RSA  nécessite de mieux connaître la porosité éventuelle entre des dispositifs qui répondent pour partie aux mêmes objectifs en relevant de législations et de financeurs différents (Etat, Sécurité sociale, conseils généraux). Cette nécessité est d’autant plus forte que le nombre global des bénéficiaires et donc le coût pour la collectivité augmentent régulièrement.
 
 <!-- p. 37 -->
-<!-- pied-page: 34 -->
 
 # ANNEXES
 
@@ -895,7 +861,6 @@ La similitude des parcours et la proximité de situation d’une partie des allo
 - Ronan Mahieu sous-directeur
 
 <!-- p. 38 -->
-<!-- pied-page: 35 -->
 
 # Annexe 2 : Sigles
 

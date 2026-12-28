@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1/16 -->
 
 # DÉLIBÉRATION N°2025-180
 
@@ -38,7 +37,6 @@ Tous les résultats sont arrondis à une décimale (la plus proche) dans le corp
 
 <!-- p. 2 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 2/16 -->
 
 # Sommaire
 
@@ -63,7 +61,6 @@ Tous les résultats sont arrondis à une décimale (la plus proche) dans le corp
 
 <!-- p. 3 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 3/16 -->
 
 # 1. Contexte et rappel des dispositifs
 
@@ -83,7 +80,6 @@ En application de l’article 225 de la loi de finances pour 2024, les pertes de
 
 <!-- p. 4 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 4/16 -->
 
 # 2. Charges liées au bouclier tarifaire gaz
 
@@ -117,12 +113,11 @@ Les pertes de recettes sur les parts variables sont calculées par application d
 
 <!-- p. 5 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 5/16 -->
 
 -Les TRV théoriques et gelés de chaque ELD concernée, pour les offres aux TRV ELD et indexées sur les TRV ELD.
 
 <!-- tableau id=p005-t160 pages=5 -->
-Les montants unitaires utilisés issus des TRVG d’ENGIE sont les suivants (en c€/KWh) :
+- **Titre** : Les montants unitaires utilisés issus des TRVG d’ENGIE sont les suivants (en c€/KWh) :
 
 | Tarifs | janv-22 | févr-22 | mars-22 | avr-22 | mai-22 | juin-22 | juil-22 | août-22 | sept-22 | oct-22 | nov-22 | déc-22 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -152,7 +147,7 @@ Les pertes de recettes sur les parts variables sont calculées par application d
 -Les TRV théoriques et gelés de chaque ELD concernée, pour les offres aux TRV ELD et indexées sur les TRV ELD.
 
 <!-- tableau id=p005-t638 pages=5 -->
-Les montants unitaires utilisés issus des TRVG d’ENGIE sont les suivants (en c€/KWh) :
+- **Titre** : Les montants unitaires utilisés issus des TRVG d’ENGIE sont les suivants (en c€/KWh) :
 
 |  | janv-23 | févr-23 | mars-23 | avr-23 | mai-23 | juin-23 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -165,7 +160,6 @@ Les montants unitaires utilisés issus des TRVG d’ENGIE sont les suivants (en 
 
 <!-- p. 6 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 6/16 -->
 
 L’exercice d’évaluation des pertes réalisées au titre de 2023 prend en compte l’application des trois contraintes prévues par la loi de finances pour 2023 pour les boucliers tarifaires :
 
@@ -183,10 +177,8 @@ Les fournisseurs avaient la possibilité de déclarer avant le 31 mars 2025, au 
 
 La déclaration au guichet du 31 mars 2025, de reliquats au titre du bouclier gaz 2023 par 1 fournisseur implique la réévaluation par la CRE des charges de 2023 au titre du bouclier tarifaire gaz à hauteur de + 0,4 M€ par rapport à la délibération n°2024-139, soit un total de 1 336,0 M€.
 
-## 2.4. Synthèse des charges constatées au titre des dispositifs gaz par opérateur
-
 <!-- tableau id=p006-t457 pages=6 -->
-2.4. Synthèse des charges constatées au titre des dispositifs gaz par opérateur
+- **Titre** : 2.4. Synthèse des charges constatées au titre des dispositifs gaz par opérateur
 
 | Nom opérateur | Reliquats : CSPE additionnelles pour 2021 et 2022 (€) | Reliquats : CSPE additionnelles pour 2023 (€) |
 | --- | --- | --- |
@@ -195,7 +187,6 @@ La déclaration au guichet du 31 mars 2025, de reliquats au titre du bouclier ga
 
 <!-- p. 7 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 7/16 -->
 
 # 3. Charges liées aux boucliers tarifaires électricité et amortisseurs électricité
 
@@ -231,7 +222,6 @@ Dans sa délibération n°2024-139 du 11 juillet 2024, la CRE a évalué le mont
 
 <!-- p. 8 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 8/16 -->
 
 -- 930 M€ au titre du montant redevable au titre du bouclier tarifaire 2022.
 
@@ -256,7 +246,7 @@ Les charges de service public de l’énergie de 2023 au titre du bouclier tarif
 Les charges au titre du bouclier 2023 sont calculées par application de montants unitaires semestriels qui correspondent à l’écart entre le TRV moyen gelé et les TRV moyens théoriques. Lors de l’évaluation des premiers acomptes du bouclier tarifaire 2023, dans sa délibération 2023-61, la CRE avait défini ces montants unitaires sur une base prévisionnelle en ne prenant pas d’hypothèse d’évolution ni du TRV théorique ni du TRV gelé. Dans la délibération de la CRE n°2023-148 du 22 juin 2023 portant proposition des tarifs réglementés de vente d’électricité à compter du 1er août 2023, les TRV théoriques ont été revus à la hausse. En application de la loi de finances pour 2023, le gouvernement a révisé à la hausse de 10% TTC les niveaux des tarifs gelés au 1er août 2023 résultant en la baisse des montants unitaires à compter du 1er août 2023. Les montants unitaires utilisés dans le calcul des pertes au titre du bouclier tarifaire électricité 2023 sont les suivants :
 
 <!-- tableau id=p008-t570 pages=8 -->
-Montants unitaires utilisés dans le calcul des pertes réalisées au titre du bouclier tarifaire 2023 (€/MWh)
+- **Titre** : Montants unitaires utilisés dans le calcul des pertes réalisées au titre du bouclier tarifaire 2023 (€/MWh)
 
 |  | Semestre 1 | Semestre 2 |
 | --- | --- | --- |
@@ -275,7 +265,6 @@ L’exercice d’évaluation des pertes réalisées au titre du bouclier électr
 
 <!-- p. 9 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 9/16 -->
 
 -La troisième contrainte, visant à contrôler que les pertes de recettes des fournisseurs sont compensées « dans la limite de la couverture des coûts d'approvisionnement effectivement supportés ».
 
@@ -301,7 +290,6 @@ La déclaration au guichet du 31 mars 2025, de reliquats bouclier électricité 
 
 <!-- p. 10 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 10/16 -->
 
 ## 3.3. Calcul des montants redevables en 2023 au titre du bouclier tarifaire 2022
 
@@ -312,7 +300,7 @@ Le montant redevable au titre du bouclier tarifaire 2022 est un montant dû à l
 Les volumes déclarés par les fournisseurs ont fait l’objet de contrôles de vraisemblance au regard des données transmises par les GRD. La CRE a vérifié que l’intégralité des volumes des clients résidentiels et que l’intégralité des volumes petits professionnels identifiés éligibles avaient été déclarés pour le calcul du montant redevable.
 
 <!-- tableau id=p010-t273 pages=10 -->
-Les niveaux unitaires utilisés pour calculer les montants redevables des fournisseurs sont les suivants :
+- **Titre** : Les niveaux unitaires utilisés pour calculer les montants redevables des fournisseurs sont les suivants :
 
 | Niveaux unitaires des montants redevables (MR) en 2023 au titre du bouclier tarifaire 2022 (€/MWh) | Niveaux unitaires des montants redevables (MR) en 2023 au titre du bouclier tarifaire 2022 (€/MWh) |
 | --- | --- |
@@ -342,14 +330,13 @@ Le montant des pertes de recettes constatées des fournisseurs au titre des amor
 
 <!-- p. 11 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 11/16 -->
 
 ## 3.5. Synthèse des charges constatées au titre des dispositifs électricité 2023 par opérateur
 
 Le montant des pertes de recettes constatées des fournisseurs au titre du bouclier tarifaire électricité 2023 et amortisseur 2023 est évalué dans cette présente délibération à 20 278,6 M€, soit + 26,0 M€ (+ 0 %) par rapport à la délibération n°2024-216, dont 19 212,5 M€ pour le bouclier tarifaire électricité, 1 994,8 M€ pour les amortisseurs 2023 et -928,8 M€ de montant redevable par les fournisseurs à l’Etat au titre du bouclier tarifaire électricité 2022.
 
 <!-- tableau id=p011-t282 pages=11 -->
-Liste et détail des charges par opérateur :
+- **Titre** : Liste et détail des charges par opérateur :
 
 | Nom opérateur | Total dispositifs 2023 | Bouclier électricité 2023 | Montant redevable 2022 | Amortisseurs 2023 |
 | --- | --- | --- | --- | --- |
@@ -357,13 +344,11 @@ Liste et détail des charges par opérateur :
 
 <!-- p. 13 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 13/16 -->
 
 Total 20 278 566 812 19 212 538 081 928 775 386 1 994 804 116
 
 <!-- p. 14 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 14/16 -->
 
 ## 3.6. Calcul des charges constatées au titre de 2024 – amortisseurs électricité
 
@@ -385,12 +370,10 @@ Liste et détail des charges par opérateur :
 
 <!-- p. 15 -->
 <!-- entete-page: Délibération n°2025-180 – Annexe 8 10 juillet 2025 -->
-<!-- pied-page: 15/16 -->
 
 Total 149 216 829,97
 
 <!-- p. 16 -->
-<!-- pied-page: 16/16 -->
 
 # 4. Synthèse générale
 

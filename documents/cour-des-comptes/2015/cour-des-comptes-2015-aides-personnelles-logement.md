@@ -26,7 +26,6 @@ errata: []
 ##### Juillet 2015
 
 <!-- p. 3 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -69,7 +68,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
   - A - Un système peu favorable au retour sur le marché du travail — p. 56
@@ -104,7 +102,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Avertissement
 
@@ -126,14 +123,12 @@ Des auditions du directeur de l’habitat, de l’urbanisme et des paysages, de 
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le présent rapport a été délibéré le 13 mai 2015 par la formation interchambres présidée par M. Duchadeuil, président de chambre, et composée de MM. Clément, Baccou, Antoine, Sépulchre et Diricq, conseillers maîtres.
 
 Il a ensuite été examiné et approuvé le 23 juin 2015 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Migaud, premier président, MM. Durrleman et Briet, Mme Ratte, MM. Vachia, Paul, rapporteur général du comité, Duchadeuil, Piolé, Mme Moati, présidents de chambre, et M. Johanet, procureur général, entendu en ses avis.
 
 <!-- p. 7 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Résumé
 
@@ -149,7 +144,6 @@ La capacité à poursuivre le financement des aides, dont le montant pourrait d�
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Malgré leur caractère globalement redistributif, les aides personnelles laissent subsister des inégalités entre les ménages au regard de leur situation de logement. Bénéficiant également aux occupants du parc social, elles leur permettent de cumuler cette aide avec l’existence de loyers plafonnés (qualifiée parfois d’« avantage HLM »), ce qui conduit à une différence marquée des taux d’effort des bénéficiaires en fonction des deux parcs, alors même que les allocataires à faibles revenus sont sensiblement plus nombreux dans le parc privé que dans le parc social. Depuis 1993, les étudiants bénéficient des aides personnelles sans aucune condition de ressources. Enfin, le régime actuel d’aide ne permet pas de couvrir les besoins des propriétaires disposant de faibles revenus, ni même ceux de l’ensemble des bénéficiaires potentiels (situations de non-recours).
 
@@ -162,7 +156,6 @@ Alors que le financement des aides personnelles au logement devient plus diffici
 Certaines pistes de réforme qui ont pu être proposées, telles que leur pilotage par le taux d’effort, la fusion des trois aides ou la mise en place d’une déclaration trimestrielle des ressources, paraissent impropres à restaurer l’efficacité de la prestation. En revanche, si l’on souhaite maintenir l’économie générale du système, diverses mesures permettraient
 
 <!-- p. 9 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RÉSUMÉ
 
@@ -173,7 +166,6 @@ d’améliorer la prévisibilité des allocations pour les bénéficiaires, d’
 Ces éventuels ajustements ne peuvent cependant masquer le fait que les aides personnelles au logement ont été conçues il y a plus de quarante ans dans un contexte où différaient, par rapport à aujourd’hui, non seulement les besoins de logement, mais plus généralement les conditions économiques et sociales de la population. Afin de mieux répondre aux priorités actuelles, des simulations effectuées à la demande de la Cour montrent qu’il pourrait être pertinent de faire évoluer cet instrument en le rapprochant des prestations sociales destinées aux personnes à ressources modestes. Une telle réforme, dont l’ampleur ne doit pas être sous-estimée, permettrait d’améliorer l’efficacité des aides en réduisant leurs effets inflationnistes, en diminuant les inégalités actuelles tenant au statut d’occupation (parc privé et social, locataires et propriétaires) et en améliorant l’incitation au retour à l’emploi de leurs bénéficiaires.
 
 <!-- p. 11 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Récapitulatif des recommandations
 
@@ -192,7 +184,6 @@ La Cour formule six recommandations à l’intention des ministres chargés du l
 \6. engager une réflexion sur la fusion à moyen terme des aides personnelles au logement avec certains minima sociaux et la future prime d’activité.
 
 <!-- p. 13 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -210,7 +201,6 @@ Entre 2007 et 2013, le montant total des trois aides personnelles au logement a 
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les trois aides personnelles au logement
 
@@ -237,7 +227,6 @@ Source : PLFSS 2015, programme de qualité et d’efficience (PQE) de la branche
 [^6]: 6 Stéphane Donné et Chantal Salesses « Les aides personnelles au logement, données de cadrage de 2002 à 2012 » - Politiques sociales et familiales - décembre 2013. 7 Ministère de l’égalité des territoires et du logement « Éléments de calcul des aides personnelles au logement » - 2013. 8 CNAF - avril 2014.
 
 <!-- p. 15 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -257,7 +246,6 @@ Dans sa rédaction modifiée en dernier lieu par la loi du 5 mars 2007, l’arti
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant des seules aides à la personne, la loi de finances continue de donner comme orientation majeure au programme 109 – Aide à l’accès au logement, qui assure leur financement budgétaire, d’« aider les ménages les plus modestes à accéder au logement et à s’y maintenir ». Comme le montre le graphique ci-dessous, les aides personnelles doivent donc satisfaire de nombreux objectifs relevant aussi bien du volet social (aides aux ménages peu favorisés) que du volet économique (politique de soutien au logement).
 
@@ -270,7 +258,6 @@ Le système français d’aide personnelle au logement reflète ainsi une concep
 [^9]: 9 Bénédicte Rolland « Les politiques du logement en France » - OCDE – Document de travail n° 870 – mai 2011. 10 INSEE (2014) – Base de données macroéconomique - Bonnet, Bono, Chapelle et Wasmer (2014) – « Les conditions de logement fin 2013 » - INSEE-Première – avril 2015.
 
 <!-- p. 17 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -287,7 +274,6 @@ La présente enquête analyse les principaux effets redistributifs des aides per
 [^11]: 11 Inspection générale des affaires sociales et Mission nationale de contrôle et d’audit des organismes de sécurité sociale - « Évaluation des aides personnelles au logement » - mai 2012. 12 Inspection générale des finances, CGEDD, IGAS – « Évaluation de la politique du logement » (non publiée) – août 2014. 13 Groupe de travail de la Commission des affaires économiques de l’Assemblée nationale sur les aides personnelles au logement présidé par M. François Pupponi – juin 2015.
 
 <!-- p. 19 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -303,10 +289,8 @@ En 2013, l’effort national en faveur du logement14, constitué de l’ensemble
 
 Cette double évolution confirme les aides personnelles (17,4 Md€ en 2013) comme une composante majeure et croissante de la politique publique d’aide au logement.
 
-###### Tableau n° 1 : les cinq catégories d’aides publiques de la politique du logement en 2013
-
 <!-- tableau id=p019-t536 pages=19 -->
-Tableau n° 1 : les cinq catégories d’aides publiques de la politique du logement en 2013
+- **Titre** : Tableau n° 1 : les cinq catégories d’aides publiques de la politique du logement en 2013
 
 |  | Montants des aides 2013 (en M€) |
 | --- | --- |
@@ -318,15 +302,14 @@ Tableau n° 1 : les cinq catégories d’aides publiques de la politique du loge
 | Avantages fiscaux | 14 519 |
 | Avantages de taux | 2 696 |
 | TOTAL | 40 782 |
-<!-- /tableau -->
 
-Source : SOeS, Compte du logement 2013
+- **Source** : SOeS, Compte du logement 2013
+<!-- /tableau -->
 
 [^14]: 14 Les différentes aides comprennent les aides aux consommateurs (aides personnelles au logement et autres prestations sociales liées au logement) et les aides aux producteurs (subventions d’exploitation et d’investissement versées aux bailleurs sociaux, avantages de taux, avantages fiscaux). 15 Service de l’observation et des statistiques (SOeS) du ministère du développement durable, Compte du logement 2013 - février 2015.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Comme le montre le tableau ci-dessus, tiré du compte du logement pour 2013, les aides publiques au logement sont constituées de différentes catégories de dépenses supportées par l’État, la sécurité sociale ou les collectivités territoriales :
 
@@ -342,33 +325,28 @@ Comme le montre le tableau ci-dessus, tiré du compte du logement pour 2013, les
 
 Les aides personnelles au logement constituent donc la première composante de la politique publique du logement, en termes de poids budgétaire. Au sein de l’effort public en faveur du logement, qui est demeuré stable au cours de la période (1,9 % du PIB), leur part a augmenté de 38,3 % en 2009 à 42,6 % en 2013 comme le montre le tableau ci-dessous.
 
-###### Tableau n° 2 : évolution de la part des aides personnelles dans la dépense publique en faveur du logement
-
 <!-- tableau id=p020-t531 pages=20 -->
-Tableau n° 2 : évolution de la part des aides personnelles dans la dépense publique en faveur du logement
+- **Titre** : Tableau n° 2 : évolution de la part des aides personnelles dans la dépense publique en faveur du logement
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Total des aides personnelles au logement | 15 615 | 15 928 | 16 357 | 16 730 | 17 385 |
 | Total de la dépense publique logement | 40 814 | 43 846 | 44 689 | 41 289 | 40 782 |
 | Part des aides personnelles dans la dépense publique logement | 38,26 % | 36,33 % | 36,60 % | 40,52 % | 42,63 % |
-<!-- /tableau -->
 
-Source : Cour des comptes sur la base des comptes du logement
+- **Source** : Cour des comptes sur la base des comptes du logement
+<!-- /tableau -->
 
 La hausse de ces aides personnelles s’explique en partie par la croissance quasi-continue du nombre de bénéficiaires. Comme le montre le tableau ci-dessous, l’APL demeure la principale des trois aides personnelles avec 42,3 % du total en 2013. En une décennie, le nombre de ses bénéficiaires a progressé plus rapidement que celui des allocataires de l’ALF mais moins rapidement que celui des allocataires de l’ALS.
 
 <!-- p. 21 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE AIDE IMPORTANTE PRINCIPALEMENT DESTINÉE AUX MÉNAGES MODESTES
 
 21
 
-###### Tableau n° 3 : évolution du nombre de bénéficiaires des aides personnelles au logement
-
 <!-- tableau id=p021-t138 pages=21 -->
-Tableau n° 3 : évolution du nombre de bénéficiaires des aides personnelles au logement
+- **Titre** : Tableau n° 3 : évolution du nombre de bénéficiaires des aides personnelles au logement
 
 | Nombre en milliers au 31/12 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,9 +354,9 @@ Tableau n° 3 : évolution du nombre de bénéficiaires des aides personnelles a
 | ALF | 1 234 | 1 255 | 1 244 | 1 263 | 1 351 | 1 356 | 1 335 | 1 332 | 1 323 | 1 317 |
 | ALS | 2 234 | 2 252 | 2 198 | 2 216 | 2 345 | 2 364 | 2 353 | 2 388 | 2 374 | 2 405 |
 | Total | 6 054 | 6 074 | 5 924 | 5 975 | 6 316 | 6 339 | 6 309 | 6 401 | 6 421 | 6 496 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 En 2013, les locataires représentaient  95 % des 6,5 millions de ménages bénéficiaires et les propriétaires 5 %. Les évolutions de ces deux populations sont très contrastées : le nombre des allocataires de l’aide à l’accession a diminué de 0,3 % par an entre 2002 et 2013, tandis que celui des aides à la location connaissait une augmentation de 0,5 % par an sur la même période16.
 
@@ -392,7 +370,6 @@ Ainsi, si un ménage sur cinq bénéficie aujourd’hui d’une aide personnelle
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Une singularité au sein de l’OCDE
 
@@ -447,7 +424,6 @@ Royaume-Uni
 Source : Cour des comptes à partir des données détaillées de l’OCDE, des comptes du logement français et de DESTATIS pour l’Allemagne
 
 <!-- p. 23 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE AIDE IMPORTANTE PRINCIPALEMENT DESTINÉE AUX MÉNAGES MODESTES
 
@@ -469,7 +445,6 @@ Plus de la moitié des bénéficiaires des aides personnelles résident dans le 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour les bailleurs, l’importance de ces aides varie en fonction du type de ménage hébergé, de son niveau de revenu et de la localisation du parc. Ainsi, selon un test du degré de dépendance des bailleurs sociaux aux aides au logement, les aides personnelles versées sont plus importantes, en comparaison des loyers, là où la part du parc social est faible et où il est concentré sur les ménages les plus défavorisés. La carte des départements de France ci-dessous montre que des régions, comme le Languedoc-Roussillon, ont un parc social particulièrement dépendant des aides personnelles de ses occupants.
 
@@ -480,7 +455,6 @@ Source : Cour des comptes à partir des données Geokit 3 – univers aides soci
 Au sein des principales zones urbaines, le poids des aides varie avec la localisation du parc social. De cette dernière dépend la capacité du bailleur à attirer des ménages solvables ne bénéficiant pas des aides au logement. Si le bailleur dispose de logements à proximité du centre-ville dans des zones relativement aisées, alors la part des allocataires est plus faible et vient diminuer la sensibilité aux aides personnelles. En revanche, lorsque ce parc se situe en périphérie ou dans des zones plus sensibles, la part des allocataires augmente en même temps que la vacance de logements, rendant les bailleurs plus sensibles aux aides.
 
 <!-- p. 25 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE AIDE IMPORTANTE PRINCIPALEMENT DESTINÉE AUX MÉNAGES MODESTES
 
@@ -506,22 +480,19 @@ Le taux d’effort net moyen des locataires calculé à partir des cas-types19, 
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 4 : évolution du taux d’effort net moyen des locataires (2007-2013)
 
-###### (en pourcentage)
-
 <!-- tableau id=p026-t151 pages=26 -->
-(en pourcentage)
+- **Titre** : (en pourcentage)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bénéficiaires des minima sociaux | 21,0 | 21,1 | 21,1 | 21,7 | 21,5 | 21,4 | 22,1 | 22,1 | 22,2 |
 | Salariés | 27,6 | 27,4 | 26,7 | 27,4 | 28,0 | 28,0 | 28,2 | 27,8 | 28,9 |
-<!-- /tableau -->
 
-Source : Rapports annuels de performance – programme 109 – Aide à l’accès au logement
+- **Source** : Rapports annuels de performance – programme 109 – Aide à l’accès au logement
+<!-- /tableau -->
 
 Le taux d’effort net médian, autre indicateur calculé par la CNAF à partir de données réelles, a enregistré pour sa part une stabilisation sur la période récente, avec une augmentation d’un point de 2000 à 2013, soit + 0,08 point par an20. Au-delà de l’effet de la sous-indexation du loyer-Plafond, la sous-actualisation du barème accroît la déconnexion des aides vis-à-vis du marché du logement, spécialement pour les ménages du parc privé, dont le taux d’effort a augmenté de 2001 à 201021.
 
@@ -538,7 +509,6 @@ Les zones géographiques du barème, dénommées I, II et III, ont été défini
 [^20]: 20 Le taux d’effort net médian a baissé de 2,2 points de 2000 à 2002, puis augmenté de 3,4 points de 2003 à 2008, puis a baissé de 0,2 point de 2009 à 2013 (CNAF et PLFSS). 21 Sur cette période, selon les calculs effectués dans le cadre de la MAP, le taux d’effort net moyen est resté globalement stable (+ 0,01 point par an) dans le parc public, mais il a progressé de + 0,6 point par an dans le parc privé.
 
 <!-- p. 27 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE AIDE IMPORTANTE PRINCIPALEMENT DESTINÉE AUX MÉNAGES MODESTES
 
@@ -554,25 +524,22 @@ Comme le confirment des travaux récents22, l’adaptation des aides personnelle
 
 Le tableau ci-dessous illustre la difficulté du zonage à harmoniser les taux d’effort entre zones. En effet, comme le montre le tableau ci-dessous, les écarts entre les taux d’effort bruts et nets restent à peu près constants entre les zones quel que soit le parc d’habitation.
 
-###### Tableau n° 5 : incapacité du zonage à réduire les taux d’effort
-
 <!-- tableau id=p027-t516 pages=27 -->
-Tableau n° 5 : incapacité du zonage à réduire les taux d’effort
+- **Titre** : Tableau n° 5 : incapacité du zonage à réduire les taux d’effort
 
 | Bénéficiaires d’une ALF ou d’une ALS locataires hors du secteur des HLM | Bénéficiaires d’une ALF ou d’une ALS locataires hors du secteur des HLM › Charges de loyer sans AL / revenus | Bénéficiaires d’une ALF ou d’une ALS locataires hors du secteur des HLM › Charges de loyer avec AL / revenus | Bénéficiaires d’une ALF ou d’une ALS locataires hors du secteur des HLM › Écarts en points | Bénéficiaires d’une APL locataires du secteur des HLM | Bénéficiaires d’une APL locataires du secteur des HLM › Charges de loyer sans APL / revenus | Bénéficiaires d’une APL locataires du secteur des HLM › Charges de loyer avec APL / revenus | Bénéficiaires d’une APL locataires du secteur des HLM › Écarts en points |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Zone 1 | 81,6 % | 49,7 % | 31,9 | Zone 1 | 39,3 % | 12,6 % | 26,6 |
 | Zone 2 | 64,0 % | 34,3 % | 29,7 | Zone 2 | 42,0 % | 13,2 % | 28,8 |
 | Zone 3 | 59,5 % | 30,7 % | 28,8 | Zone 3 | 40,7 % | 13,5 % | 27,2 |
-<!-- /tableau -->
 
-Source : BIPE, échantillon CNAF 2011, retraitements par la Cour des comptes
+- **Source** : BIPE, échantillon CNAF 2011, retraitements par la Cour des comptes
+<!-- /tableau -->
 
 [^22]: 22 Le rapport d’analyse sur l’évaluation de la territorialisation des politiques du logement, établi pour le Premier ministre en septembre 2013 par François Delarue, Alain Lecomte et Patrice Vergriete, estime que « le classement des communes au titre du zonage I, II et III n'apparaît plus en adéquation avec la réalité des marchés locatifs tel qu’a essayé d’en tenir compte, sans doute de manière imparfaite, le zonage A,B, C introduit par un arrêté du 19 décembre 2003 pour fixer les plafonds de loyers au titre de l’aide fiscale à l’investissement locatif privé ».
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La carte de Paris, ci-dessous exposée, présente les taux d’effort des ménages bénéficiaires d’une aide au logement dans cette ville selon le découpage infra-communal IRIS de l’INSEE (quartiers d’environ 2 000 habitants). Elle fait apparaître des différences de taux d’effort significatives au sein d’un même arrondissement. Ces écarts subsistent pour les trois aides et montrent que les coûts de location varient fortement sur des espaces très réduits.
 
@@ -581,7 +548,6 @@ La carte de Paris, ci-dessous exposée, présente les taux d’effort des ménag
 Source : CAF de Paris pour la Cour des comptes
 
 <!-- p. 29 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE AIDE IMPORTANTE PRINCIPALEMENT DESTINÉE AUX MÉNAGES MODESTES
 
@@ -615,7 +581,6 @@ Source : CNAF-DSER  ;  Nota : en ordonnée : montant mensuel de l’aide ; le po
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Comme l’ont établi les travaux de l’IGAS et du Haut Conseil de la famille (HCF), les aides personnelles se révèlent particulièrement redistributives puisque, pour les seuls allocataires de la CNAF, 76,2 % des ménages du 1er décile en bénéficient alors que ceux-ci ne sont que 43,4 % à recevoir des prestations familiales et 56,9 % à percevoir un minimum social.
 
@@ -630,7 +595,6 @@ L’évolution du profil des bénéficiaires confirme l’accroissement de la pa
 [^26]: 26 Plus de 60 % pour les allocataires sans enfant. 27 Mesuré comme inférieur ou égal à 60 % de la médiane des niveaux de vie.
 
 <!-- p. 31 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE AIDE IMPORTANTE PRINCIPALEMENT DESTINÉE AUX MÉNAGES MODESTES
 
@@ -642,10 +606,8 @@ Les aides au logement sont non seulement ciblées sur les ménages les plus mode
 
 Cet effet redistributif est renforcé pour les allocataires percevant en même temps un minimum social. Le cumul des deux prestations permet d’augmenter considérablement leur revenu disponible puisque, comme le montre le tableau ci-dessous, la part des deux prestations représente 63 % de l’ensemble des prestations perçues pour les ménages du premier quintile28.
 
-###### Tableau n° 6 : montants moyens des prélèvements et prestations par unité de consommation en 2012
-
 <!-- tableau id=p031-t350 pages=31 -->
-Tableau n° 6 : montants moyens des prélèvements et prestations par unité de consommation en 2012
+- **Titre** : Tableau n° 6 : montants moyens des prélèvements et prestations par unité de consommation en 2012
 
 |  | € / Unité de consommation |  | 1er décile |  | 1er quintile |
 | --- | --- | --- | --- | --- | --- |
@@ -675,7 +637,6 @@ Près de 53 % des bénéficiaires des aides sont des personnes isolées. Mais l�
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -684,7 +645,6 @@ Les aides au logement sont ainsi devenues une composante majeure et croissante d
 Les aides personnelles permettent de réduire le taux d’effort net des ménages, qui demeure le plus bas d’Europe. Cet effet solvabilisateur est un acquis essentiel du système, qui est pourtant atténué dans le parc privé par le jeu du loyer-Plafond, structurellement sous-indexé. L’effet des aides dans la réduction du taux d’effort est de ce fait nettement plus important dans le parc social que dans le parc privé. En termes de zones géographiques, les aides ne permettent pas de prendre en compte les différences de loyers liées aux territoires.
 
 <!-- p. 33 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -702,7 +662,6 @@ La sous-indexation des loyers-Plafonds et du forfait pour charges, dont la progr
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 6 : évolution du montant des aides en euros constants
 
@@ -731,7 +690,6 @@ Les prévisions de dépenses d’aides à la personne sont réalisées à partir
 La CNAF utilise un modèle économétrique à correction d’erreurs, qui lie la masse financière des aides au nombre de demandeurs d’emploi en fin de mois. Après neutralisation des effets conjoncturels, ce modèle aboutit à une prévision à trois ans de la masse globale des
 
 <!-- p. 35 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DÉPENSE PUBLIQUE CROISSANTE
 
@@ -755,12 +713,9 @@ Malgré ces divergences et des résultats assez différents, les totaux consolid
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 7 : prévisions de dépenses d’aide au logement 2014-2017
 
 <!-- tableau id=p036-t185 pages=36 -->
-Tableau n° 7 : prévisions de dépenses d’aide au logement 2014-2017
+- **Titre** : Tableau n° 7 : prévisions de dépenses d’aide au logement 2014-2017
 
 | (M€) | 2014 › CNAF | 2014 › DHUP | 2015 › CNAF | 2015 › DHUP | 2016 › CNAF | 2016 › DHUP | 2017 › CNAF | 2017 › DHUP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,9 +723,9 @@ Tableau n° 7 : prévisions de dépenses d’aide au logement 2014-2017
 | ALS | 5 345 | 5 365 | 5 468 | 5 499 | 5 608 | 5 687 | 5 762 | 5 687 |
 | ALF | 4 411 | 4 369 | 4 501 | 4 500 | 4 603 | 4 641 | 4 717 | 4 641 |
 | Total | 17 771 | 17 733 | 18 245 | 18 136 | 18 740 | 18 700 | 19 261 | 19 268 |
-<!-- /tableau -->
 
-Source : CNAF, 20 mai 2014 et DHUP
+- **Source** : CNAF, 20 mai 2014 et DHUP
+<!-- /tableau -->
 
 Si chaque année, une réunion technique dite « réunion prestations » est organisée par la direction du budget afin que soient confrontées les prévisions d’exécution de la CNAF et de la DHUP. Toutefois, la direction du budget n’y partage pas ses propres prévisions et la confrontation des prévisions d’exécution entre la CNAF et la DHUP n’entraîne pas l’harmonisation des hypothèses des deux modèles. Ceux-ci reposent donc sur des hypothèses peu robustes et non homogènes, émanant d’acteurs qui échangent peu entre eux en dehors de cette réunion, comme le relevait déjà l’IGAS en 2012 et comme l’a confirmé à la Cour le ministère chargé du logement en 2015. Plus fondamentalement, ni les autorités en charge de la prestation, ni la direction du budget n’ont mobilisé de travaux scientifiques sur les déterminants réels de l’évolution des dépenses, malgré les masses budgétaires en jeu. Cette méconnaissance des déterminants des aides, déjà relevée par la Cour et rappelée par le contrôleur budgétaire et comptable ministériel auprès du ministère chargé du logement, avait conduit la DHUP à annoncer en 2013 la mise en place d’un groupe de travail entre administrations, qui n’a toujours pas vu le jour.
 
@@ -781,7 +736,6 @@ Si chaque année, une réunion technique dite « réunion prestations » est org
 Le financement des aides personnelles au logement procède d’un système complexe ayant pour caractéristiques, d’une part, l’affectation de certaines recettes, et d’autre part, la mise en commun de recettes provenant du budget général de l’État et des régimes de sécurité sociale. Ainsi, l’ALF est intégralement prise en charge par le Fonds national des prestations familiales (FNPF) géré par la CNAF, et n’apparaît donc pas dans les documents associés à la loi de finances. Elle représente ainsi une prestation familiale sur laquelle le contrôle parlementaire ne s’exerce que lors de la discussion des projets de lois de financement de la
 
 <!-- p. 37 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DÉPENSE PUBLIQUE CROISSANTE
 
@@ -801,7 +755,6 @@ Le FNAL, outil principal de financement des aides au logement, centralise les re
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Une programmation budgétaire insuffisante pour faire face au dynamisme de la dépense
 
@@ -816,7 +769,6 @@ En pratique, depuis plusieurs années, la programmation budgétaire du programme
 [^33]: 33 Indexation sur l’inflation plutôt que sur les montants du RSA socle et de la base mensuelle de calcul des allocations familiales 34 L’entrée en vigueur de cette mesure a été repoussée par le Parlement au 1er janvier 2016. 35 Pour un montant de 400 M€ en 2013.
 
 <!-- p. 39 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DÉPENSE PUBLIQUE CROISSANTE
 
@@ -826,10 +778,8 @@ régulièrement dans ses analyses de l’exécution budgétaire de la mission É
 
 Pour les années 2015 et suivantes, de même, si l’on compare les prévisions d’évolution des besoins du programme 109 par son responsable budgétaire – le projet de tendanciel hors économies -, et les montants arrêtés par les lettres-plafonds, les écarts constatés se révèlent importants comme l’indique le tableau suivant.
 
-###### Tableau n° 8 : une programmation budgétaire systématiquement inférieure aux prévisions tendancielles du responsable de programme
-
 <!-- tableau id=p039-t274 pages=39 -->
-Tableau n° 8 : une programmation budgétaire systématiquement inférieure aux prévisions tendancielles du responsable de programme
+- **Titre** : Tableau n° 8 : une programmation budgétaire systématiquement inférieure aux prévisions tendancielles du responsable de programme
 
 | En Md€ | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -838,9 +788,9 @@ Tableau n° 8 : une programmation budgétaire systématiquement inférieure aux 
 | Projet de tendanciel établi par la DHUP - hors économies38 |  | 5,363 | 5,644 | 6,008 | 6,221 |
 | Dépenses tendancielles - économies attendues comprises39 |  |  | 5,492 | 5,770 | 5,873 |
 | Lettre-plafond du 24/07/2014 |  |  | 5,263 | 5,334 | 5,200 |
-<!-- /tableau -->
 
-Source : reconstitution par la Cour des comptes
+- **Source** : reconstitution par la Cour des comptes
+<!-- /tableau -->
 
 Pour expliquer ces écarts, la direction du budget met en avant le fait que les hypothèses d’inflation, qui sont un déterminant important de la dynamique des aides, ont été revues à la baisse entre la phase de conférences de sécurisation et le montant de la finalisation du projet de loi de finances pour l’année 2015. En outre, elle rappelle que la trajectoire retenue par les lettres-plafonds prévoit la mise en place d’un quantum d’économies plus important que celui pris en compte dans la trajectoire de la DHUP. Toutefois ces modifications sont peu documentées par la direction du budget, en dehors du changement des modalités d’indexation d’un des paramètres du barème des aides, le R0, indexé sur l’inflation en vertu du décret39 du 29 décembre 2014, applicable en janvier 2015.
 
@@ -850,7 +800,6 @@ Comme le montre le graphique n° 7, le FNAL a fait ainsi l’objet d’une progr
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour l’exercice 2013, la dérive s’explique par une augmentation des charges (210 M€) par rapport aux prévisions conjuguée à des recettes revues à la baisse, réévaluées postérieurement à la LFR de décembre 2013.
 
@@ -867,7 +816,6 @@ La question des charges financières incombant respectivement à l’État et à
 Dans le système qui prévalait jusqu’en 2014, une des prestations était financée intégralement par le FNAL (ALS) ; une autre était intégralement financée par le FNPF (ALF) ; la troisième prestation (APL) était financée par le FNAL mais seulement après un calcul permettant au FNPF de prendre une charge une partie de la prestation. Ce calcul d’ « allocation virtuelle » induisait un versement du FNPF vers le FNAL. Il existait donc trois modes de financement différents pour les trois prestations. Le mode de financement de l’APL,
 
 <!-- p. 41 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DÉPENSE PUBLIQUE CROISSANTE
 
@@ -879,23 +827,20 @@ La réforme du financement introduite par la loi de finances pour 2015 depuis le
 
 Au total, cette révision du mécanisme de financement a ajouté à la charge du budget général de l’État un montant de 5,722 Md€ en 2015, le programme 109 passant d’une enveloppe de 5,088 Md€ (LFI 2014) à 10,967 Md€ (LFI 2015)40. Elle simplifie les prévisions en réduisant les aléas sur les ressources, le principal élément d’incertitude demeurant l’évolution des recettes tirées des cotisations des employeurs. Au-delà de 2015, toutefois, une autre inconnue porte sur la mobilisation de la contribution de la PEEC au FNAL.
 
-###### Tableau n° 9 : évolution des ressources du FNAL à la suite de la loi de finances pour 2015
-
 <!-- tableau id=p041-t542 pages=41 -->
-Tableau n° 9 : évolution des ressources du FNAL à la suite de la loi de finances pour 2015
+- **Titre** : Tableau n° 9 : évolution des ressources du FNAL à la suite de la loi de finances pour 2015
 
 |  | Jusqu’en 2014 |  | Après 2015 |
 | --- | --- | --- | --- |
 | 1) Dotation budgétaire de l’État 2) Cotisations employeurs au FNAL 3) PEEC 4) Contribution du FNPF au titre de l’allocation logement virtuelle 5) Prélèvement de solidarité (contribution exceptionnelle sur les revenus du capital) |  | 1) Dotation budgétaire de l’État (+ 5,7 Md€) 2) Cotisations employeurs au FNAL (- 300 M€) 3) PEEC (sans changement par rapport à 2014) |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^40]: 40 La soustraction des deux montants ne donne pas exactement 5 722 Md€ car les deux chiffres présentés prennent comme référence les lois de finances initiales, et ne tiennent pas compte des ouvertures de crédits supplémentaires sur le programme 109 dans les lois de finances rectificatives de 2014.
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### IV - Une perspective de financement incertaine
 
@@ -912,7 +857,6 @@ La lettre-plafond du Premier ministre pour 2015 visait, par un ensemble de réfo
 [^41]: 41 Les montants réellement perçus au titre de la contribution de solidarité se sont avérés nettement inférieurs aux prévisions initiales. 42 La convention 2015-2019 a été signée le 27 novembre 2014.
 
 <!-- p. 43 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE DÉPENSE PUBLIQUE CROISSANTE
 
@@ -938,14 +882,12 @@ Dans ce contexte, la prévision des dépenses d’aide au logement semble trop f
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour l’État, cette question de la prévision de la dépense se révèle d’autant plus importante que la programmation budgétaire du programme 109 s’avère systématiquement insuffisante. Pour l’ensemble des parties intéressées, la lisibilité du système de financement des aides au logement demeure perfectible.
 
 La simplification du système de financement intervenue le 1er janvier 2015 constitue un progrès. Toutefois, celui-ci s’avérera insuffisant tant que les hypothèses d’économies à réaliser ne seront pas mieux justifiées et que l’apport de la participation des employeurs à l’effort de construction (PEEC) au FNAL ne sera pas stabilisé.
 
 <!-- p. 45 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -963,7 +905,6 @@ C’est dans cette perspective qu’il convient de souligner l’impact des nive
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, le graphique suivant décline la subvention moyenne mensuelle perçue par les locataires d’un logement social, selon leur quintile de niveau de vie. Par exemple, pour ceux du premier quintile, la subvention est d’environ 240 € par mois, contre 310 € environ pour ceux du dernier quintile.
 
@@ -988,7 +929,6 @@ Le barème des aides aux locataires est identique, quel que soit le parc, depuis
 Le soutien public aux locataires apparaît ainsi très différent selon que ces derniers bénéficient ou non d’un logement social.
 
 <!-- p. 47 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACITÉ
 
@@ -1042,7 +982,6 @@ Cette orientation n’est pas sans conséquences. Comme l’indiquait en 2014 l�
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### II - Le maintien d’inégalités entre ménages selon la nature de leurs ressources et de leur situation de logement
 
@@ -1056,10 +995,8 @@ Or, ces règles ne sont plus satisfaisantes aujourd’hui car elles aboutissent 
 
 Une simulation réalisée par la Cour pour un allocataire seul acquittant un loyer de 400 € par mois hors charges, en zone I, dont les revenus étaient de 13 300 € en 2012, permet de comparer l’impact sur l’allocation logement et le reste à vivre46 de quatre sources de revenus différentes (revenus issus des salaires, des allocations chômage, du RSA, de l’AAH).
 
-###### Tableau n° 10 : effets de la nature des revenus sur le montant des aides personnelle et du reste à vivre
-
 <!-- tableau id=p048-t556 pages=48 -->
-Tableau n° 10 : effets de la nature des revenus sur le montant des aides personnelle et du reste à vivre
+- **Titre** : Tableau n° 10 : effets de la nature des revenus sur le montant des aides personnelle et du reste à vivre
 
 | Ressources mensuelles › Revenus d’activité | Ressources mensuelles › Allocations chômage | Ressources mensuelles › RSA | Ressources mensuelles › AAH | Ressources mensuelles › Total | Allocation logement simulée | Reste à › vivre mensuel | Reste à › vivre / Ress. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1067,14 +1004,13 @@ Tableau n° 10 : effets de la nature des revenus sur le montant des aides person
 | 560,00 € | 0,00 € | 235,00 € | 0,00€ | 795,00 € | 68,58 € | 463,58 € | 58,3 % |
 | › 0,00 € | 790,00 € | 0,00 € | 0,00€ | 790,00 € | 184,46 € | 574,46 € | 72,7 % |
 | 0,00 € | 0,00 € | 0,00 € | 790,00 € | 790,00 € | 184,46 € | 574,46 € | 72,7 % |
-<!-- /tableau -->
 
-Source : Cour des comptes- résultats d’une simulation réalisée sur caf.fr, novembre 2014
+- **Source** : Cour des comptes- résultats d’une simulation réalisée sur caf.fr, novembre 2014
+<!-- /tableau -->
 
 [^44]: 44 François Delarue, Alain Lecomte et Patrice Vergriete op.cit. 45 Neutralisation : les revenus d’activité de l’année N-2, lorsqu’ils existent, ne sont pas pris en compte pour le calcul de l’aide au logement, ce qui équivaut à un abattement de 100 %. 46 Le reste à vivre est calculé comme la différence entre les ressources totales et le loyer net de l’allocation logement.
 
 <!-- p. 49 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACITÉ
 
@@ -1098,12 +1034,9 @@ Comme le montre le tableau ci-après, les planchers de ressources appliqués aux
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 11 : planchers de ressources annuels retenus dans le calcul des aides au logement depuis 2007
 
 <!-- tableau id=p050-t151 pages=50 -->
-Tableau n° 11 : planchers de ressources annuels retenus dans le calcul des aides au logement depuis 2007
+- **Titre** : Tableau n° 11 : planchers de ressources annuels retenus dans le calcul des aides au logement depuis 2007
 
 |  | (Euros) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,9 +1044,9 @@ Tableau n° 11 : planchers de ressources annuels retenus dans le calcul des aide
 |  | Boursiers | 5 500 | 5 500 | 5 700 | 5 700 | 5 800 | 5 900 | 6 000 |
 | › Foyers | Non-boursiers | 5 300 | 5 300 | 5 500 | 5 500 | 5 600 | 5 700 | 5 800 |
 |  | Boursiers | 4 600 | 4 600 | 4 700 | 4 700 | 4 800 | 4 800 | 4 900 |
-<!-- /tableau -->
 
-Source : CNAF
+- **Source** : CNAF
+<!-- /tableau -->
 
 Ces aides constituent une exception par rapport au régime général des aides personnelles car elles sont versées de fait sans condition de ressources. Elles sont incompatibles avec le versement aux parents d’allocations familiales, mais elles n’obligent pas ces derniers à exclure leur enfant de leur déclaration fiscale. Le foyer fiscal peut donc continuer à bénéficier d’une demi-part supplémentaire47 au titre de l’étudiant ou décider de l’exclure de la déclaration fiscale du foyer et déclarer le paiement d’une pension alimentaire48 déductible. Ce choix est aujourd’hui sans impact sur l’attribution de l’aide au logement de l’étudiant.
 
@@ -1122,16 +1055,13 @@ Un tiers des étudiants bénéficie d’une aide au logement. Plus des deux tier
 [^47]: 47 Peuvent être rattachés au foyer fiscal parental les enfants étudiants âgés de moins de 25 ans. Si l’enfant est célibataire, le rattachement permet de bénéficier d’une hausse du nombre de parts. Si l’enfant est en couple, le foyer fiscal de rattachement bénéficie d’un abattement de 5 726 € par personne rattachée. 48 Le foyer fiscal parental peut déduire une pension alimentaire versée à l’enfant majeur célibataire de 5 276 € ou de 11 452 €, s’il est en couple ou chargé de famille. 49 CNAF, fichiers FILEAS, statistiques annuelles.
 
 <!-- p. 51 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACITÉ
 
 51
 
-###### Tableau n° 12 : les aides au logement versées aux étudiants
-
 <!-- tableau id=p051-t134 pages=51 -->
-Tableau n° 12 : les aides au logement versées aux étudiants
+- **Titre** : Tableau n° 12 : les aides au logement versées aux étudiants
 
 |  |  |  | Toutes zones › Non-boursiers | Toutes zones | Toutes zones › Boursiers | Toutes zones | Toutes zones › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1145,9 +1075,9 @@ Tableau n° 12 : les aides au logement versées aux étudiants
 |  | Montant total de prestations versées | 117,6 M€ |  | 109,6 M€ |  | 227,2 M€ |  |
 | AL + APL | Nombre de bénéficiaires | 494 103 |  | 220 033 |  | 714 136 |  |
 |  | Montant total de prestations versées | 960,7 M€ |  | 503,2 M€ |  | 1 463,9 M€ |  |
-<!-- /tableau -->
 
-Source : Ministère chargé du logement -DHUP - données 2011
+- **Source** : Ministère chargé du logement -DHUP - données 2011
+<!-- /tableau -->
 
 Ces aides ont augmenté de plus de 18 % de 2007 à 2011 sous l’effet conjugué de la hausse du nombre d’étudiants et de celle du montant moyen de l’aide. Sur la même période, le nombre d’allocataires a ainsi augmenté de 6 %. On observe par ailleurs un très faible écart du montant moyen mensuel de l’aide (33 €) entre boursiers et non boursiers, malgré l’existence de deux plafonds de ressources distincts. Les aides au logement en direction des étudiants sont donc moins ciblées que les allocations logement en direction de l’ensemble de la population et que les bourses : elles ne tiennent pas compte du revenu des parents et des transferts familiaux et occupent plus une fonction d’aide à l’autonomie des jeunes, réservée à la population étudiante, qu’une fonction d’aide sociale en vue de l’accès au logement. Elles doivent donc plus largement être appréciées au regard des conditions de financement de la vie étudiante, en tenant compte de l’ensemble des sources de financement et des aides publiques, pour améliorer la cohérence d’un système qui relève du modèle familial pour les bourses et du modèle d’autonomie individuelle pour les aides au logement.
 
@@ -1155,7 +1085,6 @@ En plus des aides au logement, les aides sociales et fiscales en faveur des étu
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 10 : répartition des différentes aides monétaires aux étudiants par décile
 
@@ -1172,7 +1101,6 @@ Le régime des aides au logement ne couvre pas l’ensemble des ménages dont le
 Les aides au logement sont versées à plus de 75 % des ménages du 1er décile des allocataires des CAF. Cela signifie qu’un quart de ces ménages perçoit au moins une autre prestation mais pas l’aide au logement. Il s’agit essentiellement des ménages propriétaires de leur logement et de personnes hébergées par des tiers, exclus par définition des aides personnelles.
 
 <!-- p. 53 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACITÉ
 
@@ -1190,7 +1118,6 @@ En l’absence d’enquête plus récente, les travaux conduits par la Cour aupr
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les aides personnelles au logement en Seine-Saint-Denis
 
@@ -1211,7 +1138,6 @@ Selon un test effectué par la CAF, 26 % des dossiers d’aide au logement prés
 Source : Cour des comptes d’après INSEE et CAF de Seine-Saint-Denis
 
 <!-- p. 55 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACITÉ
 
@@ -1237,7 +1163,6 @@ Cette aide a aussi un moindre pouvoir de redistribution verticale. Les revenus d
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au total, et bien que le ministère chargé du logement s’en défende, ce dispositif n’est pas sans mérites mais se révèle aujourd’hui de moins en moins pertinent. L’absence d’effet déclencheur des aides à l’acquisition a ainsi été mise en évidence par plusieurs études53.
 
@@ -1254,7 +1179,6 @@ Mais surtout, le contexte du marché du travail a profondément évolué depuis 
 [^53]: 53 Ainsi, l’enquête du CREDOC de septembre 2014 relative aux attentes des Français en matière de politique du logement indique que les aides de l’État ne sont que le quatrième motif susceptible de déterminer un ménage à acheter un logement (sur six motifs indiqués dans l’enquête, les deux plus importants étant « une augmentation du revenu » et « une baisse des prix »). 54 199 € pour l’ALS, 242 € pour l’APL et 315 € pour l’ALF en 2013. 55 Enquête emploi de l’INSEE de septembre 2014.
 
 <!-- p. 57 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACITÉ
 
@@ -1278,7 +1202,6 @@ Scénario n° 2 : couple avec deux enfants de moins de 14 ans, l’un des deux a
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces deux simulations conduisent aux constats suivants :
 
@@ -1311,7 +1234,6 @@ Les effets sur les montants respectifs de RSA et d’aide au logement sont les s
 [^56]: 56 Le dépassement du seuil de 448 € de l’indemnité chômage (soit le montant du RSA « socle ») amenant la fin du RSA et par conséquent la fin de la neutralisation des revenus de N-2.
 
 <!-- p. 59 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACITÉ
 
@@ -1321,10 +1243,8 @@ UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACIT
 
 La CAF de Paris a simulé, à la demande de la Cour, le cas d’un allocataire isolé, sans activité, bénéficiaire d’une aide au logement et du RSA « socle » avec des ressources nulles, soit 448,18 €. Cet allocataire reprend un emploi en CDD du 15 septembre au 15 décembre 2014, puis devient chômeur non indemnisé. Il reprend une activité du 5 au 25 janvier 2015, puis du 5 mars au 24 mai, avant de retrouver un CDI le 1er juin.
 
-###### Tableau n° 13 : simulation sur une année (en €) de l’impact des dates d’effet des prestations
-
 <!-- tableau id=p059-t303 pages=59 -->
-Tableau n° 13 : simulation sur une année (en €) de l’impact des dates d’effet des prestations
+- **Titre** : Tableau n° 13 : simulation sur une année (en €) de l’impact des dates d’effet des prestations
 
 | Année | 2014 | 2014 | 2014 | 2014 | 2015 | 2015 | 2015 | 2015 | 2015 | 2015 | 2015 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1335,9 +1255,9 @@ Tableau n° 13 : simulation sur une année (en €) de l’impact des dates d’
 | Aide au logement | 307,82 | 307,82 | 307,82 | 307,82 | 307,82 | 307,82 | 307,82 | 307,82 | 307,82 | 307,82 | 60,39 | 60,39 |
 | Salaires | 550 | 1 100 | 1 100 | 550 | 900 | / | 900 | 1 100 | 900 | 1 100 | 1 100 | 1 100 |
 | Total des revenus disponibles | 1 306 | 1 856 | 1 856 | 1 306 | 1 656 | 756 | 1 656 | 1 697 | 1 656 | 1 489 | 1 241 | 1 241 |
-<!-- /tableau -->
 
-Source : CAF de Paris
+- **Source** : CAF de Paris
+<!-- /tableau -->
 
 Comme le montre le tableau ci-dessus, le jeu complexe des dates d’effet différenciées des allocations rend presque incompréhensibles pour les bénéficiaires les variations tant du RSA que des aides au logement, ce qui peut démotiver les ménages les plus fragiles pour un retour sur le marché du travail. Ce constat est partagé par l’IGAS57 et par la DGCS.
 
@@ -1349,7 +1269,6 @@ Compte tenu de son mode de calcul, le montant des aides au logement perçu dépe
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une part significative de l’aide au logement serait en effet captée par les propriétaires bailleurs. Dès 2002, Anne Lafferère et David Le Blanc ont montré, dans une étude souvent citée58, que pour la période 1992-1994, les loyers des logements dont le locataire était aidé avaient progressé plus vite que les autres et qu’une grande partie de l’aide était captée par les propriétaires qui augmentaient les loyers. En 2005, dans une autre étude de référence59, Gabrielle Fack a estimé, en étudiant la réforme des aides au logement du début des années 1990, qu’un euro d’aide supplémentaire se traduisait par une augmentation de 78 centimes du loyer, laissant seulement 22 centimes au bénéficiaire. Ce résultat suggérait également une inélasticité de l’offre de logement par rapport au prix.
 
@@ -1364,7 +1283,6 @@ Malgré ces travaux, la reconnaissance de ce caractère inflationniste des aides
 [^58]: 58 Anne Laferrère et David Le Blanc, « Les aides au logement et les loyers », Économie et Statistique – 2002 - n° 351. 59 Gabrielle Fack, « Pourquoi les ménages à bas revenus paient-ils des loyers de plus en plus élevés ? L’incidence des aides au logement en France (1973-2002) », Économie et statistique, n°381-382 – 2005. 60 Céline Grislain-Letrémy et Corentin Trévien, « L’impact des aides au logement sur le secteur locatif privé » – INSEE Analyses – novembre 2014.
 
 <!-- p. 61 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME QUI LAISSE SUBSISTER DES FACTEURS D’INÉGALITÉ ET D’INEFFICACITÉ
 
@@ -1388,7 +1306,6 @@ D’autres constats confortent cette présomption. En premier lieu, dans le sect
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -1401,7 +1318,6 @@ En outre, les aides ne parviennent pas à atteindre l’ensemble des ayant-droit
 Enfin, l’impact économique des aides personnelles au logement suscite des interrogations : elles contribuent, dans des proportions certes encore insuffisamment établies, au maintien d’un niveau de prix élevé des loyers ; à la différence des aides à la pierre, elles n’exercent guère d’effet sur la construction de logements ; elles peuvent pénaliser le retour à l’emploi de leurs bénéficaires.
 
 <!-- p. 63 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre IV
 
@@ -1421,7 +1337,6 @@ L’analyse du barème permet d’appréhender plus précisément cette complexi
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - abattement de 30 % sur les revenus d’activité professionnelle en cas de chômage indemnisé ou de chômage partiel ou de cessation d’activité professionnelle lors de l’admission au bénéfice d’un avantage vieillesse, d’une pension d’invalidité, d’une rente d’accidents du travail, de l’AAH ou de la prestation de compensation du handicap, ou encore en cas d’interruption de l’activité professionnelle supérieure à six mois ;
 
@@ -1446,7 +1361,6 @@ Bilan des enquêtes de la CNAF en matière d’indus et de rappels
 [^67]: 67 Conformément à l’article 1325 du code civil, un indu correspond à un versement de prestations effectué à destination d’un allocataire qui ne devait pas en bénéficier.
 
 <!-- p. 65 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE GESTION COMPLEXE ET COÛTEUSE DES AIDES
 
@@ -1458,19 +1372,17 @@ UNE GESTION COMPLEXE ET COÛTEUSE DES AIDES
 
 Les indus et rappels des aides au logement sont principalement générés par le mécanisme des abattements et des neutralisations. Selon les résultats du contrôle interne des CAF, présentés dans le tableau n° 14 ci-dessous, les montants relatifs aux aides personnelles relèvent pour l’essentiel de deux groupes de contrôles : la cible dite 70, qui exploite chaque mois les résultats des échanges automatisés de données avec Pôle emploi, notamment ceux relatifs à la situation professionnelle des allocataires sur laquelle repose, pour l’essentiel, le calcul des abattements et neutralisations ; et les RAC (Ressources ACtivité), qui rassemblent les contrôles de cohérence des revenus et des situations professionnelles. Ce sont les deux principaux contrôles pourvoyeurs d’indus (entre 62 % et 73 %) et de rappels (de 61 % à 73 %) pour les aides au logement.
 
-###### Tableau n° 14 : origines des indus détectés
-
 <!-- tableau id=p065-t360 pages=65 -->
-Tableau n° 14 : origines des indus détectés
+- **Titre** : Tableau n° 14 : origines des indus détectés
 
 | 2013 | Part de la cible 70 dans le total des indus | Part des RAC dans le total des indus | Total RAC + cible 70 | Part de la cible 70 dans le total des rappels | Part des RAC dans le total des rappels | Total RAC + cible 70 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Creuse | 37,1 % | 25,1 % | 62,2 % | 23,3 % | 37,5 % | 60,8 % |
 | › Val-de-Marne | 29,5 % | 36,6 % | 66,1 % | 19,0 % | 51,7 % | 70,7 % |
 | › Bouches-du-Rhône | 33,7 % | 39,5 % | 73,2 % | 15,5 % | 57,8 % | 73,3 % |
-<!-- /tableau -->
 
-Source : CAF nommées dans le tableau, retraitement par la Cour des comptes
+- **Source** : CAF nommées dans le tableau, retraitement par la Cour des comptes
+<!-- /tableau -->
 
 Certains allocataires changent plusieurs fois par an de situation au regard de l’emploi sans le signaler à temps. Afin de sécuriser les données, les CAF se fondent essentiellement sur des échanges automatisés de données pour mettre à jour les situations professionnelles. Selon le moment où l’information leur parvient, plus ou moins en décalage avec les dates d’effet des changements d’abattements et de neutralisations, des indus et des rappels sont générés automatiquement. Souvent les deux vont de pair, un indu étant compensé par un rappel.
 
@@ -1480,12 +1392,9 @@ Le nombre de foyers concernés par une mesure d’abattement ou de neutralisatio
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 15 : ménages concernés par un abattement ou une neutralisation des ressources en décembre 2013
 
 <!-- tableau id=p066-t151 pages=66 -->
-Tableau n° 15 : ménages concernés par un abattement ou une neutralisation des ressources en décembre 2013
+- **Titre** : Tableau n° 15 : ménages concernés par un abattement ou une neutralisation des ressources en décembre 2013
 
 | Isolés | Isolés | Isolés |
 | --- | --- | --- |
@@ -1498,9 +1407,9 @@ Tableau n° 15 : ménages concernés par un abattement ou une neutralisation des
 | Deux neutralisations | 53 544 | 3,1 % |
 | Un abattement et une neutralisation | 109 077 | 6,3 % |
 | TOTAL | 1 741 371 | 100,0 % |
-<!-- /tableau -->
 
-Source : CNAF, retraité par la Cour des comptes
+- **Source** : CNAF, retraité par la Cour des comptes
+<!-- /tableau -->
 
 Au total, les aides au logement apparaissent comme des prestations instables générant beaucoup d’indus et de rappels à cause de la complexité de leur réglementation69.
 
@@ -1515,7 +1424,6 @@ Compte tenu de ce processus, les analyses ont été limitées aux 23 organismes 
 [^69]: 69 « Les indus de la branche famille », rapport IGAS-IGF, juillet 2013. 70 Les résultats présentés sur les données 2012 doivent être analysés prudemment, car il s’agit, pour une majorité des CAF, de la première année d’exploitation. Leur fiabilité dépend de la qualité des informations saisies dans les applicatifs de gestion et celle des différents coûts calculés par le modèle analytique dépend de la qualité des données saisies dans la ventilation fonctionnelle des effectifs, les charges de personnels représentant entre 80 % et 90 % du coût d’un processus.
 
 <!-- p. 67 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE GESTION COMPLEXE ET COÛTEUSE DES AIDES
 
@@ -1525,10 +1433,8 @@ comme le montre le tableau n° 16 ci-dessous, la catégorie de prestation au co�
 
 Le coût de gestion total des aides au logement serait d’environ 600 M€, soit 3,5 % du total des APL versées. Malgré ce montant et le poids important des indus et rappels associés, les aides au logement ne font pas l’objet d’indicateurs spécifiques de qualité de la liquidation dans la convention d’objectifs et de gestion passée entre l’État et la CNAF en juillet 2013 pour la période 2013-2017. Pourtant, la mise en place en 2015 d’un indicateur du « risque métier résiduel » pourrait permettre, selon la CNAF, une meilleure appréhension du risque.
 
-###### Tableau n° 16 : coût moyen par prestation et répartition des coûts totaux selon les prestations (en 2012)
-
 <!-- tableau id=p067-t288 pages=67 -->
-Tableau n° 16 : coût moyen par prestation et répartition des coûts totaux selon les prestations (en 2012)
+- **Titre** : Tableau n° 16 : coût moyen par prestation et répartition des coûts totaux selon les prestations (en 2012)
 
 |  | Répartition des coûts | Coût unitaire par allocataire « noyau dur » | Coût unitaire par prestation |
 | --- | --- | --- | --- |
@@ -1556,7 +1462,6 @@ Cette enquête n’est pas pour autant exempte de faiblesses : en particulier, s
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La fraude aux aides au logement représentait environ 288 M€ en 2013, niveau légèrement supérieur à celui de l’année précédente (280 M€), soit 25 % de l’ensemble des fraudes estimées par la CNAF (1 143 M€), et 1,7 % du montant des allocations sous revue. Les aides au logement constituent la troisième catégorie de prestations la plus fraudée, derrière le RSA (6,4 %) et l’allocation de soutien familial (2,2 %).
 
@@ -1581,7 +1486,6 @@ Une étude des dossiers de la commission des fraudes de la CAF du Val-de-Marne d
 L’affinement des méthodes de détection, notamment à travers le développement des procédures de dématérialisation des relations entre les CAF et les bailleurs, devrait permettre de contenir la fraude mais des progrès supplémentaires supposeraient une amélioration des liaisons avec les services fiscaux, particulièrement cruciales pour les aides au logement.
 
 <!-- p. 69 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE GESTION COMPLEXE ET COÛTEUSE DES AIDES
 
@@ -1607,7 +1511,6 @@ La Cour a déjà eu l’occasion, dans son rapport annuel de 2009, de mettre en 
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une base de données devrait être construite sur la base d’un échange de données informatiques tel qu’il existe aujourd’hui entre la DGFiP et la CNAF pour les revenus des allocataires. La CNAF centraliserait les listes des allocataires, identifiés avec leur numéro d’inscription au répertoire (NIR), leur nom et leur adresse, et l’enverrait à la DGFiP qui, à partir d’un fichier de correspondance entre le NIR et le numéro fiscal, fournirait les caractéristiques demandées des logements occupés. Il est important que cet échange prenne la forme d’un échange massif de données et non d’une simple consultation des bases de données de la DGFiP, qui existe déjà pour les agents assermentés des CAF, afin que puisse se mettre en place un dépistage systématique de la fraude et des logements indignes.
 
@@ -1618,7 +1521,6 @@ La position de l’administration fiscale, qui considère que cet échange serai
 [^72]: 72 Un test de transfert informatisé de données en provenance des bases de données relatives à la taxe d’habitation de la DGFiP, réalisé en 2010 dans les CAF de Seine-Saint-Denis et du Maine-et-Loire, avait déjà conclu à la nécessité d’intensifier ces échanges en y incluant les identifiants de logement, ce qui n’avait pas été le cas à l’occasion de cet essai. 73 Délibérations n° 2010-120 et 2010-121 du 6 mai 2010, n° 2010-474 et 2010-475 du 16 décembre 2010.
 
 <!-- p. 71 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE GESTION COMPLEXE ET COÛTEUSE DES AIDES
 
@@ -1636,7 +1538,6 @@ Le contrôle de la décence du logement pour l’attribution des aides est cepen
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La situation à la CAF du Val-de-Marne
 
@@ -1657,7 +1558,6 @@ En matière de surpeuplement des logements, la France connaissait une situation 
 [^76]: 76 Selon l’Enquête nationale logement 2013 de l’INSEE, 2,7 millions de ménages, soit 8,5 % des ménages (hors étudiants) vivaient en situation de surpeuplement en 2013.
 
 <!-- p. 73 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE GESTION COMPLEXE ET COÛTEUSE DES AIDES
 
@@ -1680,7 +1580,6 @@ Cette ignorance contribue également à rendre inopérant le contrôle de l’in
 [^77]: 77 « Le parc HLM francilien renforce sa fonction sociale ». IAU IdF, note rapide n° 565, septembre 2011. 78 En 2010, 4,7 % des ménages en province vivaient dans un logement sur-occupé, mais 17,7 % en Île-de-France et 27,4 % à Paris (INSEE, Faits et chiffres n° 305, juin 2013).
 
 <!-- p. 75 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre V
 
@@ -1696,7 +1595,6 @@ La Cour suggérait par ailleurs en 2007 d’« accroître l’efficacité social
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, en 2007, la Cour constatait des inégalités croissantes entre les allocataires du parc social et ceux du parc privé et préconisait d’y « remédier au besoin par le découplage des loyers-Plafonds des allocations de logement et des aides personnalisées au logement ». Cette recommandation ne correspondait pas aux orientations stratégiques du ministère en charge du logement, qui entendait grâce aux dispositions de la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion, améliorer la gestion du parc locatif social, développer les parcours résidentiels vers le parc privé et donc réduire à terme les inégalités entre allocataires du parc privé et du parc social.
 
@@ -1711,7 +1609,6 @@ Dans la mesure où il n’appartient pas à la Cour de proposer une solution uni
 [^79]: 79 Cette annonce est une réponse à un document de travail des services de la Commission européenne du 26 février 2015 sur la prévention et la correction des déséquilibres macroéconomiques en France, qui recommande de « prendre des mesures pour réduire comme prévu l’augmentation des dépenses en matière de sécurité sociale à partir de 2015 de façon sensible (….) en rationalisant les (…) aides au logement ». 80 Cette étude, remise en décembre 2014 par Antoine Bozio, Gabrielle Fack, Julien Grenet, Malka Guillot, Marion Monnet et Lucile Romanello, a été publiée en juin 2015 sous le timbre de l’Institut des politiques publiques de l’École d’économie de Paris.
 
 <!-- p. 77 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -1733,7 +1630,6 @@ En second lieu, le HCF, dans un rapport de septembre 2013 consacré à la réduc
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Piloter les aides au logement par le taux d’effort pourrait paraître séduisant d’autant que cette réforme permettrait de remédier à une iniquité déjà relevée par la Cour. Toutefois, cette orientation n’est pas pertinente pour plusieurs raisons :
 
@@ -1752,7 +1648,6 @@ La balance des gains et des coûts apparait cependant très incertaine. La liqui
 [^83]: 83 AL et APL en locatif, AL accession, APL accession, AL foyer, APL foyer. 84 Cf. par exemple, dès 1982, Jacques Badet (rapport au ministre du logement sur la réforme des aides personnelles au logement) ou, plus récemment, Jacques Mistral et Valérie Plagnol, « Loger les classes moyennes : la demande, l’offre et l’équilibre du marché du logement », Conseil d’analyse économique – 2008.
 
 <!-- p. 79 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -1778,7 +1673,6 @@ La comparaison avec la procédure prévalant pour le RSA permet d’anticiper le
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### II - Des réformes nécessaires pour améliorer le régime existant
 
@@ -1799,7 +1693,6 @@ C’est pourquoi des pistes de simplification sont régulièrement avancées. Pa
 [^86]: 86 Plus généralement, une enquête réalisée par la CNAF en 2010 a mis en évidence qu’environ 20 % des indus et rappels sont générés par la « législation complexe », ce qui est conforme aux constats figurant dans le rapport conjoint de 2013 de l’IGF et de l’IGAS relatif aux indus de la branche famille.
 
 <!-- p. 81 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -1821,7 +1714,6 @@ Cette piste semblant prometteuse pour redonner de la prévisibilité aux allocat
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 3 - Simplifier la prise en compte des changements de situation professionnelle
 
@@ -1844,7 +1736,6 @@ En raison du plafonnement des loyers des logements sociaux, les taux d’effort 
 [^87]: 87 Rapport d’information sur les conditions d’exercice par les CAF de leurs missions, Commission des affaires sociales de l’Assemblée nationale - 8 juillet 2014.
 
 <!-- p. 83 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -1868,7 +1759,6 @@ Dans ces conditions, l’amélioration de l’équité entre les allocataires de
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - « appliquer sans dérogation ni plafonnement les suppléments de loyer de solidarité (…) ;
 
@@ -1885,16 +1775,13 @@ Le tableau ci-dessous présente les diverses pistes de réforme des aides person
 [^89]: 89 Cour des comptes, Rapport public thématique : Le logement en Île-de- France : donner la cohérence à l’action publique. La Documentation française, avril 2015, 224 p., disponible sur www.ccomptes.fr
 
 <!-- p. 85 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
 85
 
-###### Tableau n° 17 : les pistes de réformes possibles du régime étudiant
-
 <!-- tableau id=p085-t138 pages=85 -->
-Tableau n° 17 : les pistes de réformes possibles du régime étudiant
+- **Titre** : Tableau n° 17 : les pistes de réformes possibles du régime étudiant
 
 | Propositions de réformes | Avantages | Inconvénients | Impact pour les finances publiques |
 | --- | --- | --- | --- |
@@ -1913,7 +1800,6 @@ Si la création d’une allocation d’autonomie sous conditions de ressources s
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ainsi pourrait-il être institué un droit d’option entre le bénéfice des aides personnelles au logement pour l’étudiant et le rattachement de celui-ci au foyer fiscal parental.
 
@@ -1934,7 +1820,6 @@ Dans ces conditions, la Cour réitère sa recommandation visant à demander aux 
 [^90]: 90 Leurs analyses se fondent notamment sur un travail de la direction des statistiques, des études et de la recherche de la CNAF, qui a simulé différentes hypothèses à l’aide du modèle de micro-simulation « Myriade ».
 
 <!-- p. 87 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -1956,7 +1841,6 @@ Or, le pilotage des aides personnelles ne permet pas, dans sa configuration actu
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Si une logique de pilotage différente devait être promue, elle devrait combiner les instruments de la politique du logement fondés sur la stimulation de l’offre (aides à la pierre de type prêt locatif à usage social, prêt locatif aidé d’intégration et prêt locatif social) et ceux fondés sur la solvabilisation de la demande (principalement les aides à la personne). Une évolution de ces deux instruments en cohérence avec les besoins des territoires analysés pourrait être étudiée, afin, par exemple, d’éviter la croissance parallèle du montant des aides et du taux de vacance du parc social sur un même territoire. Les aides à la pierre pourraient ainsi être concentrées sur les besoins qui demeureraient non couverts après l’intervention des aides à la personne.
 
@@ -1973,7 +1857,6 @@ Elle pourrait être construite en systématisant les échanges informatiques dé
 [^91]: 91 Cour des comptes, op. cit. avril 2015.
 
 <!-- p. 89 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -1987,10 +1870,8 @@ La Cour recommande la création de cette base de données logement, dont le proj
 
 Ainsi parait-il possible de réduire les facteurs d’inefficacité et d’inégalité du régime des aides personnelles par diverses mesures résumées dans le tableau n° 18.
 
-###### Tableau n° 18 : pistes de réforme des aides personnelles au logement
-
 <!-- tableau id=p089-t396 pages=89 -->
-Tableau n° 18 : pistes de réforme des aides personnelles au logement
+- **Titre** : Tableau n° 18 : pistes de réforme des aides personnelles au logement
 
 | Piste | Équité | Coût | Simplicité | Niveau des loyers |
 | --- | --- | --- | --- | --- |
@@ -2006,7 +1887,6 @@ Tableau n° 18 : pistes de réforme des aides personnelles au logement
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### III - L’intérêt d’une nouvelle approche systémique
 
@@ -2025,7 +1905,6 @@ Les économistes Alain Trannoy et Etienne Wasmer, dans une note du Conseil d’a
 [^93]: 93 Rapport au Premier ministre du groupe de travail coprésidé par Dominique Lefebvre, député du Val-d’Oise, et François Auvigne, inspecteur général de finances – avril 2014. 94 TAXipp est un modèle de micro-simulation statique classique, comprenant notamment des modules « cotisations et prélèvements sociaux », « impôt sur le revenu » et « prestations sociales ». Les sources de données utilisées pour la simulation sont issus de l’enquête Revenus fiscaux et sociaux et de l’enquête Logement de l’INSEE, ainsi que de l’échantillon national des allocataires de la CNAF. 95 CAE, note n° 10, Alain Trannoy, Etienne Wasmer, La politique du logement locatif, 2013.
 
 <!-- p. 91 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -2049,7 +1928,6 @@ Plusieurs sous-scénarios sont envisageables. Un découplage partiel maintiendra
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutefois, l’impact sur les prix des loyers de ce découplage reste difficile à modéliser. On ne peut ainsi prendre en compte le parc locatif social, en l’absence d’estimations disponibles sur l’effet inflationniste des aides dans ce parc. Selon les hypothèses médianes retenues par l’IPP, les différentes variantes testées n’entraîneraient qu’une diminution modeste des prix des loyers, comprise entre 0,85 % et 1,9 % si l’on se limite au seul impact statique de la réforme97. L’effet dynamique, qui tient au fait que la modification du barème est susceptible de modifier la manière dont les loyers réagissent aux revalorisations ultérieures des aides au logement, serait beaucoup plus limité puisqu’il serait de l’ordre de deux à quatre fois plus faible que l’effet statique, 7 % seulement des ménages bénéficiaires des aides - ceux qui paient un loyer inférieur au loyer-Plafond dans le parc privé -, étant touchés par cette réforme.
 
@@ -2066,7 +1944,6 @@ Le constat de la mauvaise articulation entre certaines prestations d’aide soci
 [^97]: 97 L’effet des réformes de découplage pour les ménages du secteur privé est modélisé comme la somme d’un effet revenu et d’un effet de substitution. L’effet de substitution résulte uniquement du découplage entre les aides et le montant des loyers pour les ménages situés en-dessous du loyer-Plafond. Pour un effet inflationniste d’une hausse des allocations logement compris entre 50 % et 100 %, la baisse des loyers estimée en cas de découplage serait de l’ordre de 0,85 % à 1,9 %.
 
 <!-- p. 93 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -2086,7 +1963,6 @@ La mise en place de la réforme a connu des difficultés. Initialement prévue p
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Du fait des retards pris, la nouvelle prestation concernait seulement 17 850 personnes en octobre 2014, soit 0,3 % du total visé pour décembre 2019102. En tout état de cause, l’introduction de l’universal credit montre que notre voisin britannique, confronté à des problématiques similaires aux nôtres, a décidé de s’engager dans une réforme globale. S’il convient de prendre en compte les difficultés rencontrées dans la mise en œuvre de la réforme britannique, ainsi que son coût (700 M£103de frais engagés depuis 2010, selon la Chambre des communes), celle-ci constitue un point utile de comparaison. Mise en œuvre de manière trop récente, il est cependant encore trop tôt pour juger de sa capacité à corriger les imperfections du système précédent.
 
@@ -2105,7 +1981,6 @@ Cette simulation a été réalisée à budget constant. Elle pourrait être prol
 [^102]: 102 House of Commons, Public Accounts Committee, “Universal credit : progress update”, 25 février 2015. 103 Soit environ 950 M€. 104 Cf. également Olivier Bargain « Enjeux et principes d’une refonte du système redistributif français », Conseil des prélèvements obligatoires, octobre 2014. 105 Le projet de loi relatif au dialogue social et à l'emploi présenté par le Gouvernement le 22 avril dernier prévoit la fusion de ces deux dispositifs et leur remplacement, à compter du 1er janvier 2016, par une prestation sociale unique, la « prime d’activité », ouverte aux actifs dont la rémunération serait voisine du SMIC. Comme les aides personnelles au logement, cette prime d’activité devrait être versée par la CNAF et la CCMSA.
 
 <!-- p. 95 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -2129,30 +2004,26 @@ Si les simulations réalisées sont précieuses pour évaluer l’impact d’une
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Toutefois, il convient de ne pas s’arrêter à ces complexités. Comme au Royaume-Uni, la perspective de l’intégration des aides au logement dans cette nouvelle prestation fusionnant certains minima sociaux devrait contribuer à une simplification accrue des dispositifs sociaux en faveur des bas revenus. Cela rendrait une certaine liberté d’utilisation de la somme versée à l’allocataire tout en limitant la connaissance par le propriétaire bailleur de l’aide versée affectée à la dépense de logement, ce qui permettrait de lutter contre l’effet inflationniste. Cela améliorerait également la cohérence du « bouclier social » et réduirait les interférences constatées entre les divers dispositifs. Enfin, une fusion permettrait de corriger les effets déstabilisateurs liés aux interactions entre des aides multiples et, vraisemblablement les effets désincitatifs, en termes de retour à l’emploi, résultant de taux marginaux d’imposition élevés pour les ménages les plus modestes.
 
 Le tableau n° 19 ci-après récapitule les avantages et inconvénients des trois propositions simulées par la Cour. Il fait ressortir l’avantage comparatif du scénario de fusion des aides au logement avec le RSA et la PPE, qui permet de réduire les effets inflationnistes des aides, de diminuer les inégalités actuelles tenant au statut d’occupation (parc privé et social, locataires et propriétaires) et d’améliorer l’incitation au retour à l’emploi de leurs bénéficiaires. Aucun de ce scénarios ne permet en revanche de réduire significativement les inégalités territoriales, celles-ci tenant à la nature même du zonage.
 
-###### Tableau n° 19 : synthèse de l’impact des scénarios de réforme des aides personnelles au logement
-
 <!-- tableau id=p096-t486 pages=96 -->
-Tableau n° 19 : synthèse de l’impact des scénarios de réforme des aides personnelles au logement
+- **Titre** : Tableau n° 19 : synthèse de l’impact des scénarios de réforme des aides personnelles au logement
 
 |  | Réduction des effets inflationnistes | Redistribution horizontale entre zones | Redistribution horizontale selon la composition du ménage | Redistribution verticale | Équité entre les parcs | Équité entre propriétaires et locataires | Incitation au retour à l'emploi |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Découplage du loyer et des aides Partiel Total Sans zone gagnante Total Parcs privés et social séparément Partiel Total | \+ ++ ++ + ++ | = ----= -- | \+ + + + + | \+ + + + + | ------= = | = = = = = | = = = = = |
 | Fusion des APL, du RSA et de la PPE Maintien du revenu minimum +++ --= = = + = Prestation plus incitative +++ --= --= + ++ Variante intermédiaire +++ --= - = + + |  |  |  |  |  |  |  |
 | › Intégration à l'impôt sur le revenu Déduction complète des loyers Déduction des loyers sous plafond | \+ ++ | ---- | = = | = = | \++ + | \+++ ++ | = = |
-<!-- /tableau -->
 
-Source : rapport IPP pour la Cour des comptes, décembre 2014 « Réformer les aides personnelles au logement »
+- **Source** : rapport IPP pour la Cour des comptes, décembre 2014 « Réformer les aides personnelles au logement »
+<!-- /tableau -->
 
 La Cour considère ainsi que la fusion des aides personnelles avec certains minima sociaux semble l’option à terme la plus pertinente pour améliorer l’efficacité des aides au logement. Les responsables de la DHUP, de la DGCS et de la CNAF ayant confirmé leur intérêt pour cette piste de réforme, la Cour recommande à ces administrations et organismes
 
 <!-- p. 97 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN SYSTÈME À RÉFORMER
 
@@ -2171,7 +2042,6 @@ D’autres pistes apparaissent plus fructueuses comme la stabilisation temporell
 Ces orientations ne permettront cependant pas de restaurer l’efficacité d’un régime conçu il y a quarante ans. L’évolution des besoins en logement et des caractéristiques de la population bénéficiaire des aides appelle ainsi une approche systémique visant à refonder le régime d’aide comme d’autres pays l’ont fait récemment. À cet égard, la seule déconnexion des aides et du niveau de loyer ou l’intégration des charges de logement dans les revenus pris en compte fiscalement ne paraissent pas les meilleures options. C’est dans le rapprochement des aides personnelles et des minima sociaux, souvent déjà perçus par les bénéficiaires des aides, que paraît résider la solution permettant d’optimiser la prise en compte des besoins en logement des plus modestes, la limitation des inégalités constatées et la maîtrise des finances publiques.
 
 <!-- p. 99 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Conclusion générale
 
@@ -2187,7 +2057,6 @@ Un tel constat est partagé par la plupart des administrations et organismes con
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 C’est pourquoi il conviendrait d’étudier dès maintenant, comme d’autres pays voisins l’ont fait, une refonte des aides personnelles au logement qui s’inscrirait dans une vision plus large et rapprocherait celles-ci des minima sociaux.
 
@@ -2196,7 +2065,6 @@ Préparer une telle perspective n’exclut pas d’envisager dès maintenant plu
 Sans méconnaître les difficultés d’une réforme du régime des aides, la Cour estime que celle-ci est nécessaire pour rétablir l’efficience d’une intervention publique cruciale pour la cohésion sociale, tout en contribuant au redressement des finances publiques.
 
 <!-- p. 101 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Glossaire
 
@@ -2260,7 +2128,6 @@ RMI : Revenu minimum d’insertion
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 RSA : Revenu de solidarité active
 
@@ -2299,18 +2166,15 @@ Taux d’effort : proportion du revenu que le ménage consacre à ses dépenses 
 Tiers-payant : possibilité pour le bailleur de recevoir directement l’aide au logement à laquelle son locataire a droit.
 
 <!-- p. 103 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Annexe n° 1 : lettre de saisine du président de la commission des finances du Sénat
 
 <!-- p. 105 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXE 105
 
@@ -2318,7 +2182,6 @@ ANNEXE 105
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 2 : les réformes britanniques de l’aide au logement
 
@@ -2339,7 +2202,6 @@ Cette politique de déconnexion du lien direct entre montant pratiqué au niveau
 - une liberté de choix nouvelle, puisque l’allocation étant fixe par type de logement dans la zone considérée, elle permet potentiellement aux ménages de bénéficer d’un taux d’effort négatif en conservant le surplus d’allocation (jusqu’à 15 £ par semaine). Les allocataires peuvent donc faire des choix de logement en fonction de leur préférence pour le revenu ou pour l’espace occupé ;
 
 <!-- p. 107 -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXE 107
 
@@ -2359,7 +2221,6 @@ Par ailleurs, un débat sur l’indexation du housing benefit sur l’inflation 
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Les aides personnelles au logement – juillet 2015 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Parallèlement, une réforme du housing benefit dans le parc social est intervenue. Elle vise
 

@@ -531,10 +531,8 @@ Avertissement : certaines des données présentées pour 2020 ont été estimée
 <!-- p. 35 -->
 <!-- entete-page: PLF 2022 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 35 -->
 
-##### Tableau 1. Dépense totale par financeur final (en M€)
-
 <!-- tableau id=p035-t131 pages=35 -->
-Tableau 1. Dépense totale par financeur final (en M€)
+- **Titre** : Tableau 1. Dépense totale par financeur final (en M€)
 
 |  | 2018 | 2019 | 2020 | Structure 2020 (en %) | Évolution 2019 / 2020 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -548,12 +546,10 @@ Tableau 1. Dépense totale par financeur final (en M€)
 | Ménages | 1 371 | 1 595 | 1 556 | 7,8 | -2,4 |
 | TOTAL (hors fonctions publiques pour leurs propres agents ) | 20 738 | 20 371 | 19 872 | 100,0 | -2,4 |
 
-* Jusqu'en 2018, ces dépenses correspondent à celles effectuées par les Opcas et le Fonds paritaire de sécurisation des parcours professionnels (FPSPP).
+- **Note** : * Jusqu'en 2018, ces dépenses correspondent à celles effectuées par les Opcas et le Fonds paritaire de sécurisation des parcours professionnels (FPSPP).
+- **Lecture** : en 2020, les entreprises (hormis leurs dépenses directes) dépensent globalement 6 785 millions d'euros (6,8 milliards d'euros) pour la formation professionnelle continue et l'apprentissage. Note : les montants présentés dans ce tableau comprennent les dépenses d'investissement.
+- **Champ** : France entière. Source : Dares.
 <!-- /tableau -->
-
-Lecture : en 2020, les entreprises (hormis leurs dépenses directes) dépensent globalement 6 785 millions d'euros (6,8 milliards d'euros) pour la formation professionnelle continue et l'apprentissage. Note : les montants présentés dans ce tableau comprennent les dépenses d'investissement.
-
-Champ : France entière. Source : Dares.
 
 ##### 2. La dépense intermédiée des entreprises est en baisse en 2020.
 
@@ -570,10 +566,8 @@ De fait, les dépenses en faveur des jeunes (3,7 Mds€) sont prioritairement ci
 <!-- p. 36 -->
 <!-- entete-page: 36 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2022 -->
 
-##### Tableau 2. Dépense des opérateurs de compétences (dépenses intermédiées des entreprises) (en M€)
-
 <!-- tableau id=p036-t131 pages=36 -->
-Tableau 2. Dépense des opérateurs de compétences (dépenses intermédiées des entreprises) (en M€)
+- **Titre** : Tableau 2. Dépense des opérateurs de compétences (dépenses intermédiées des entreprises) (en M€)
 
 |  | 2018 | 2019 | 2020 | Structure 2020 (en %) | Évolution 2019 / 2020 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -595,10 +589,9 @@ Tableau 2. Dépense des opérateurs de compétences (dépenses intermédiées de
 | Investissement | 129 | 114 | 162 | 2,4 | 42,2 |
 | Total opérateurs de compétences | 8 422 | 7 198 | 6 785 | 100,0 | -5,7 |
 
-* A partir de 2019, en application de la réforme Liberté de choisir son avenir professionnel de septembre 2018, le plan de formation disparaît au profit du plan de développement des compétences. ** En 2018, le FPSPP avait procédé à des abondements pour le compte personnel de formation (CPF) des personnes en recherche d'emploi ; de plus, il prenait en charge une partie de la rémunération de fin de formation (R2F), qui a totalement basculé à l'Etat en 2019. Note : en raison notamment de l'intégration des non salariés dans les dépenses en faveur des actifs occupés du secteur privé, les dépenses pour 2018 ont été révisées par rapport à l'édition précédente de cet ouvrage.
+- **Note** : * A partir de 2019, en application de la réforme Liberté de choisir son avenir professionnel de septembre 2018, le plan de formation disparaît au profit du plan de développement des compétences. ** En 2018, le FPSPP avait procédé à des abondements pour le compte personnel de formation (CPF) des personnes en recherche d'emploi ; de plus, il prenait en charge une partie de la rémunération de fin de formation (R2F), qui a totalement basculé à l'Etat en 2019. Note : en raison notamment de l'intégration des non salariés dans les dépenses en faveur des actifs occupés du secteur privé, les dépenses pour 2018 ont été révisées par rapport à l'édition précédente de cet ouvrage.
+- **Champ** : France entière. Source : Dares.
 <!-- /tableau -->
-
-Champ : France entière. Source : Dares.
 
 ##### 3. Après une hausse en 2019, la dépense des régions diminue en 2020 en raison de l’apprentissage.
 
@@ -617,10 +610,8 @@ En revanche, les dépenses d’investissement sont nettement moins élevées en 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2022 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 37 -->
 
-##### Tableau 3. Dépense des conseils régionaux par public bénéficiaire (en M€)
-
 <!-- tableau id=p037-t131 pages=37 -->
-Tableau 3. Dépense des conseils régionaux par public bénéficiaire (en M€)
+- **Titre** : Tableau 3. Dépense des conseils régionaux par public bénéficiaire (en M€)
 
 |  | 2018 | 2019 | 2020 | Structure 2020 (en %) | Évolution 2019 / 2020 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -637,10 +628,9 @@ Tableau 3. Dépense des conseils régionaux par public bénéficiaire (en M€)
 | Pour les agents du secteur public | 122 | 122 | 87 | 2,2 | -29,0 |
 | Total Régions avec secteur public | 4 893 | 4 972 | 3 929 | 100,0 | -21,0 |
 
-* y compris formation initiale. Suivant la méthodologie retenue par chaque conseil régional, les dépenses de formation continue du secteur sanitaire et social peuvent apparaître dans la section formation continue ou dans la section sanitaire et social.
+- **Note** : * y compris formation initiale. Suivant la méthodologie retenue par chaque conseil régional, les dépenses de formation continue du secteur sanitaire et social peuvent apparaître dans la section formation continue ou dans la section sanitaire et social.
+- **Champ** : France entière. Source : Dares.
 <!-- /tableau -->
-
-Champ : France entière. Source : Dares.
 
 ##### 4. Les dépenses de l’État sont en hausse par rapport à 2019.
 
@@ -657,10 +647,8 @@ Enfin, la dépense en faveur des dispositifs ciblés sur les personnes en recher
 <!-- p. 38 -->
 <!-- entete-page: 38 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2022 -->
 
-##### Tableau 4. Dépense de l’État par public bénéficiaire (en M€)
-
 <!-- tableau id=p038-t134 pages=38 -->
-Tableau 4. Dépense de l’État par public bénéficiaire (en M€)
+- **Titre** : Tableau 4. Dépense de l’État par public bénéficiaire (en M€)
 
 |  |  | 2018 | 2019 | 2020 | Structure 2020 (en %) | Évolution 2019 / 2020 (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -684,7 +672,7 @@ Tableau 4. Dépense de l’État par public bénéficiaire (en M€)
 | Total État avec secteur public |  | 6 198 | 5 450 | - | - | - |
 | * Y compris | transferts du FSV au titre de la R2F, de la RFPE et de l'ASS-F. |  |  |  |  |  |
 
-Champ : France entière. Source : Dares.
+- **Champ** : France entière. Source : Dares.
 <!-- /tableau -->
 
 ##### 5. Après une forte hausse des dépenses en 2019 suite au Plan d’Investissement dans les Compétences (PIC), l’effort de formation des administrations publiques, dont Pôle emploi et la CDC, se poursuit en 2020.
@@ -702,10 +690,8 @@ Les dépenses de formation ciblées sur les jeunes diminuent nettement en 2020 (
 <!-- p. 39 -->
 <!-- entete-page: PLF 2022 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 39 -->
 
-##### Tableau 5. Dépense des autres administrations publiques en 2020 (en M€)
-
 <!-- tableau id=p039-t134 pages=39 -->
-Tableau 5. Dépense des autres administrations publiques en 2020 (en M€)
+- **Titre** : Tableau 5. Dépense des autres administrations publiques en 2020 (en M€)
 
 |  | 2018 | 2019 | 2020 | Structure 2020 (en %) | Évolution 2019 / 2020 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -720,7 +706,7 @@ Tableau 5. Dépense des autres administrations publiques en 2020 (en M€)
 | Investissement | 33 | 61 | 63 | 1,6 | 3,1 |
 | Total autres administrations publiques sans secteur public | 2 408 | 3 307 | 4 022 | 100,0 | 21,6 |
 
-Champ : France entière. Source : Dares.
+- **Champ** : France entière. Source : Dares.
 <!-- /tableau -->
 
 ##### 6. Les dépenses de formation de la fonction publique tendent à diminuer au cours des deux dernières années.
@@ -733,10 +719,8 @@ Si on se limite aux seuls frais de fonctionnement12, les dépenses de formation 
 
 Les dépenses de fonctionnement en faveur des agents hospitaliers diminuent fortement en 2020 (-26,4 %), une année marquée par les effets de la crise sanitaire qui a fortement mobilisé les agents hospitaliers au détriment de leur disponibilité pour des activités de formation continue.
 
-##### Tableau 6. Dépense des fonctions publiques pour leurs agents (en M€)
-
 <!-- tableau id=p039-t559 pages=39 -->
-Tableau 6. Dépense des fonctions publiques pour leurs agents (en M€)
+- **Titre** : Tableau 6. Dépense des fonctions publiques pour leurs agents (en M€)
 
 |  | 2018 | 2019 | 2020 | Évolution 2019 / 2020 (en %) |
 | --- | --- | --- | --- | --- |
@@ -750,10 +734,9 @@ Tableau 6. Dépense des fonctions publiques pour leurs agents (en M€)
 | des agents de la FPH | 417 | 419 | 308 | -26,4 |
 | Total frais de fonctionnement du secteur public (hors militaires) | 2 011 | 1 913 | - | - |
 
-* Pour 2019, ces données sont estimées.
+- **Note** : * Pour 2019, ces données sont estimées.
+- **Champ** : France entière. Source : Dares.
 <!-- /tableau -->
-
-Champ : France entière. Source : Dares.
 
 [^12]: 12 Les frais de fonctionnement incluent la rémunération des formateurs en face-à-face pédagogique, l’achat de matériel, le coût des structures, les frais d'administration générale (suivi des dossiers, gestion des rémunérations), les frais d'information, de conseil ou d'ingénierie en formation. Ils n’incluent pas la rémunération des agents eux-mêmes et permet donc de mesurer l’effort de formation en neutralisant les écarts de rémunération entre fonctions publiques.
 
@@ -783,10 +766,9 @@ La dépense totale en faveur des actifs occupés du secteur privé (hors dépens
 | Investissement | 416 | 493 | 480 | 2,4 | -2,7 |
 | TOTAL | 20 738 | 20 371 | 19 872 | 100,0 | -2,4 |
 
-* Une partie des dépenses bénéficiant aux jeunes sont classées avec les actifs occupés (plan de formation, ...) ou les personnes en recherche d’emploi (jeunes bénéficiant de l’Aref, ...). ** Y compris formation initiale.
+- **Note** : * Une partie des dépenses bénéficiant aux jeunes sont classées avec les actifs occupés (plan de formation, ...) ou les personnes en recherche d’emploi (jeunes bénéficiant de l’Aref, ...). ** Y compris formation initiale.
+- **Champ** : France entière. Source : Dares.
 <!-- /tableau -->
-
-Champ : France entière. Source : Dares.
 
 Enfin, les dépenses pour les formations du secteur sanitaire et social, qui sont à la main des Régions, augmentent en 2020 et représentent 6,1 % du budget total consacré à la formation continue et à l’apprentissage.
 
@@ -795,10 +777,8 @@ Enfin, les dépenses pour les formations du secteur sanitaire et social, qui son
 <!-- p. 41 -->
 <!-- entete-page: PLF 2022 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 41 -->
 
-##### Tableau 8. Dépense globale par public bénéficiaire et financeur final en 2020 (en Mds€)
-
 <!-- tableau id=p041-t134 pages=41 -->
-Tableau 8. Dépense globale par public bénéficiaire et financeur final en 2020 (en Mds€)
+- **Titre** : Tableau 8. Dépense globale par public bénéficiaire et financeur final en 2020 (en Mds€)
 
 |  | Apprentis | Jeunes en insertion professionnelle (hors apprentissage) | Personnes en recherche d'emploi | Actifs occupés du privé | Formations sanitaires et sociales * | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -810,12 +790,10 @@ Tableau 8. Dépense globale par public bénéficiaire et financeur final en 2020
 | Ménages | 0,28 | - | 0,36 | 0,92 | - | 1,56 |
 | Total | 6,25 | 0,76 | 6,94 | 4,670 | 1,25 | 19,87 |
 
-* Y compris formations initiales.
-
-** Dépenses intermédiées des entreprises Lecture : en 2020, l'Etat a dépensé 2,00 Mds€ pour les apprentis. Note : dans ce tableau, l’investissement est ventilé par public, d’où de légers écarts par rapport aux tableaux précédents.
+- **Note** : * Y compris formations initiales.
+- **Note** : ** Dépenses intermédiées des entreprises Lecture : en 2020, l'Etat a dépensé 2,00 Mds€ pour les apprentis. Note : dans ce tableau, l’investissement est ventilé par public, d’où de légers écarts par rapport aux tableaux précédents.
+- **Champ** : France entière. Source : Dares.
 <!-- /tableau -->
-
-Champ : France entière. Source : Dares.
 
 ##### Pour en savoir plus
 
@@ -925,7 +903,7 @@ Jusqu’en 2018, les entreprises étaient tenues de verser aux Organismes parita
 En % de la masse salariale
 
 <!-- tableau id=p044-t421 pages=44 -->
-Entreprises
+- **Titre** : Entreprises
 
 |  | de moins de 11 salariés | de 11 à 49 salariés | de 50 à 299 salariés | de 300 salariés ou plus |
 | --- | --- | --- | --- | --- |
@@ -962,14 +940,11 @@ La contribution est désormais collectée au titre de l’année en cours, tandi
 | Entreprises |  |  |  |  | 9 683 * |  |
 | Fonds Social Européen |  | 25 | n.d. ** | 3 | 68 | 78 |
 
-* Dont transferts au titre de l'apprentissage.
-
-** Le FSE transfère par ailleurs des fonds directement aux régions. Ces données sont pour l'instant indisponibles.
+- **Note** : * Dont transferts au titre de l'apprentissage.
+- **Note** : ** Le FSE transfère par ailleurs des fonds directement aux régions. Ces données sont pour l'instant indisponibles.
+- **Champ** : France entière.
+- **Source** : budget exécuté et rapport annuel de performance (RAP) de la mission « Travail et emploi », comptes des régions, états statistiques et financiers des opérateurs de compétences, annexe au projet de loi de finances « Formation professionnelle », DGEFP, Direction générale des collectivités locales.
 <!-- /tableau -->
-
-Champ : France entière.
-
-Sources : budget exécuté et rapport annuel de performance (RAP) de la mission « Travail et emploi », comptes des régions, états statistiques et financiers des opérateurs de compétences, annexe au projet de loi de finances « Formation professionnelle », DGEFP, Direction générale des collectivités locales.
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2022 -->
@@ -1071,9 +1046,9 @@ En 2020, la dépense de formation professionnelle et d’apprentissage des conse
 | La Réunion | 48,4 | 17,2 | 18,0 | 0,5 | 84,1 |
 | Martinique | 14,2 | 4,9 | 3,3 | 0,0 | 22,5 |
 | Total | 2 381,0 | 373,3 | 1 245,6 | 73,1 | 4 072,9 |
-<!-- /tableau -->
 
-Source : Direction Générale des collectivités locales (DGCL) ; traitement Dares. Champ : France hors Mayotte. Tableau 2. Evolution des dépenses des régions pour la formation professionnelle et l'apprentissage entre 2019 et 2020 (en M€)
+- **Source** : Direction Générale des collectivités locales (DGCL) ; traitement Dares. Champ : France hors Mayotte. Tableau 2. Evolution des dépenses des régions pour la formation professionnelle et l'apprentissage entre 2019 et 2020 (en M€)
+<!-- /tableau -->
 
 [^15]: 15 Jusqu’en 2018, les dépenses de formation professionnelle et d’apprentissage des régions étaient obtenues grâce à une enquête annuelle réalisée par la Dares auprès des conseils régionaux. 16 Données provisoires pour certaines régions. Les résultats présentés dans cette publication sont susceptibles d’être révisés dans la prochaine édition de cet ouvrage.
 
@@ -1088,9 +1063,9 @@ Source : Direction Générale des collectivités locales (DGCL) ; traitement Dar
 | Dépenses liées aux formations sanitaires et sociales | 1 138,9 | 1 245,6 | 9,4% |
 | Dépenses non ventilables | 79,9 | 73,1 | -8,6% |
 | Total | 5 285,8 | 4 072,9 | -22,9% |
-<!-- /tableau -->
 
-Source : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte. La structure des dépenses consacrées à la formation professionnelle et à l’apprentissage diffère assez fortement d’une région à l’autre. La part des dépenses relevant de la formation professionnelle continue est particulièrement élevée (plus des deux tiers) en Corse, en Normandie, en Bourgogne Franche Comté, dans le Grand Est et en Occitanie. Cette part apparaît plus faible en Provence-Alpes-Côte d’Azur et en Auvergne-Rhône-Alpes où le poids des dépenses en faveur des formations sanitaires et sociales est particulièrement élevé relativement aux autres régions. Par ailleurs, la part des non ventilables par grand type de dispositif est relativement faible, sauf en Bretagne où elle atteint 17,1 %. Tableau 3. Structure des dépenses de formation professionnelle et d’apprentissage par région en 2020 (en %)
+- **Source** : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte. La structure des dépenses consacrées à la formation professionnelle et à l’apprentissage diffère assez fortement d’une région à l’autre. La part des dépenses relevant de la formation professionnelle continue est particulièrement élevée (plus des deux tiers) en Corse, en Normandie, en Bourgogne Franche Comté, dans le Grand Est et en Occitanie. Cette part apparaît plus faible en Provence-Alpes-Côte d’Azur et en Auvergne-Rhône-Alpes où le poids des dépenses en faveur des formations sanitaires et sociales est particulièrement élevé relativement aux autres régions. Par ailleurs, la part des non ventilables par grand type de dispositif est relativement faible, sauf en Bretagne où elle atteint 17,1 %. Tableau 3. Structure des dépenses de formation professionnelle et d’apprentissage par région en 2020 (en %)
+<!-- /tableau -->
 
 <!-- tableau id=p051-t355 pages=51 -->
 | Région | Formation professionnelle continue | Apprentissage | Formations sanitaires et sociales | Dépenses non ventilables | Total (%) |
@@ -1113,9 +1088,9 @@ Source : Direction Générale des collectivités locales (DGCL). Champ : France 
 | La Réunion | 57,6 | 20,4 | 21,4 | 0,6 | 100,0 |
 | Martinique | 63,3 | 21,8 | 14,9 | 0,0 | 100,0 |
 | Total | 58,5 | 9,2 | 30,6 | 1,8 | 100,0 |
-<!-- /tableau -->
 
-Source : Direction Générale des collectivités locales (DGCL), traitement Dares. Champ : France hors Mayotte.
+- **Source** : Direction Générale des collectivités locales (DGCL), traitement Dares. Champ : France hors Mayotte.
+<!-- /tableau -->
 
 ##### 1.2. Les dépenses des régions pour la formation professionnelle continue
 
@@ -1127,7 +1102,7 @@ En 2020, les dépenses des conseils régionaux pour la formation professionnelle
 <!-- entete-page: 52 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2022 -->
 
 <!-- tableau id=p052-t134 pages=52 -->
-Tableau 4. Dépenses de formation professionnelle continue par région en 2020 (en M€)
+- **Titre** : Tableau 4. Dépenses de formation professionnelle continue par région en 2020 (en M€)
 
 | Région | Dépenses de fonctionnement | Dont : personnes en recherche d'emploi | Dont : actifs occupés | Dont : autres | Dépenses de rémunération | Dépenses d'investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1149,9 +1124,9 @@ Tableau 4. Dépenses de formation professionnelle continue par région en 2020 (
 | La Réunion | 27,6 | 24,1 | 0,5 | 3,1 | 17,3 | 3,6 | 48,4 |
 | Martinique | 13,4 | 11,6 | 0,4 | 1,4 | 0,2 | 0,6 | 14,2 |
 | Total | 1 625,4 | 1 432,6 | 25,3 | 167,6 | 746,6 | 8,9 | 2 381,0 |
-<!-- /tableau -->
 
-Source : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte. Les dépenses de fonctionnement peuvent se décliner par public. Celles qui ciblent les personnes en recherche d’emploi représentent 1,4 Mds€, soit 88,1 % des dépenses de fonctionnement (et 60,2 % du total des dépenses de formation professionnelle continue des régions). Cette part varie significativement d’une région à l’autre : 37,4 % des dépenses de fonctionnement ciblent les personnes en recherche d’emploi en Guyane, contre 98,7 % en Bretagne. Les dépenses de fonctionnement pour la formation professionnelle continue en faveur des actifs occupés représentent quant à elles une faible part faible du total des dépenses de fonctionnement (25 M€, soit 1,6 %). Tableau 5. Structure des dépenses de fonctionnement pour la formation professionnelle continue des personnes en recherche d'emploi par région en 2020 (en %)
+- **Source** : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte. Les dépenses de fonctionnement peuvent se décliner par public. Celles qui ciblent les personnes en recherche d’emploi représentent 1,4 Mds€, soit 88,1 % des dépenses de fonctionnement (et 60,2 % du total des dépenses de formation professionnelle continue des régions). Cette part varie significativement d’une région à l’autre : 37,4 % des dépenses de fonctionnement ciblent les personnes en recherche d’emploi en Guyane, contre 98,7 % en Bretagne. Les dépenses de fonctionnement pour la formation professionnelle continue en faveur des actifs occupés représentent quant à elles une faible part faible du total des dépenses de fonctionnement (25 M€, soit 1,6 %). Tableau 5. Structure des dépenses de fonctionnement pour la formation professionnelle continue des personnes en recherche d'emploi par région en 2020 (en %)
+<!-- /tableau -->
 
 <!-- tableau id=p052-t457 pages=52 -->
 | Région | Total (M€) | Formations d'insertion sociale et professionnelle | Formations professionnalisantes | Formations certifiantes | Total (%) |
@@ -1174,9 +1149,9 @@ Source : Direction Générale des collectivités locales (DGCL). Champ : France 
 | La Réunion | 24,1 | 21,4 | 8,3 | 70,3 | 100,0 |
 | Martinique | 11,6 | 18,0 | 76,4 | 5,7 | 100,0 |
 | Total | 1 432,6 | 29,5 | 8,2 | 62,2 | 100,0 |
-<!-- /tableau -->
 
-Source : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte Au sein des formations destinées aux personnes en recherche d’emploi, on distingue les formations certifiantes19, les formations professionnalisantes20 et les formations d’insertion sociale et professionnelle21. En 2020, les dépenses de fonctionnement des régions en faveur des personnes en recherche d’emploi concernent majoritairement des formations certifiantes (62,2 %). Le poids des formations certifiantes dans les dépenses de formation des régions en faveur des personnes en recherche d’emploi est particulièrement élevé en Bretagne, Nouvelle-Aquitaine, Provence-Alpes-Côte d’Azur. Par ailleurs, les régions Provence-Alpes-Côte d’Azur, Pays de la 19 Formations donnant lieu à un diplôme, à un titre ou à une certification du Répertoire national des certifications professionnelles (RNCP). 20 Formations visant à l’acquisition de compétences opérationnelles (hors formations certifiantes). 21 Les formations d’insertion sociale et professionnelle constituent la première étape d’un parcours de formation, avec des formations de remobilisation et d’aide à la définition d’un projet professionnel ainsi que des formations de remise à niveau et de maîtrise des savoirs de base.
+- **Source** : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte Au sein des formations destinées aux personnes en recherche d’emploi, on distingue les formations certifiantes19, les formations professionnalisantes20 et les formations d’insertion sociale et professionnelle21. En 2020, les dépenses de fonctionnement des régions en faveur des personnes en recherche d’emploi concernent majoritairement des formations certifiantes (62,2 %). Le poids des formations certifiantes dans les dépenses de formation des régions en faveur des personnes en recherche d’emploi est particulièrement élevé en Bretagne, Nouvelle-Aquitaine, Provence-Alpes-Côte d’Azur. Par ailleurs, les régions Provence-Alpes-Côte d’Azur, Pays de la 19 Formations donnant lieu à un diplôme, à un titre ou à une certification du Répertoire national des certifications professionnelles (RNCP). 20 Formations visant à l’acquisition de compétences opérationnelles (hors formations certifiantes). 21 Les formations d’insertion sociale et professionnelle constituent la première étape d’un parcours de formation, avec des formations de remobilisation et d’aide à la définition d’un projet professionnel ainsi que des formations de remise à niveau et de maîtrise des savoirs de base.
+<!-- /tableau -->
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2022 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 53 -->
@@ -1208,9 +1183,9 @@ En 2020, les dépenses des conseils régionaux en faveur de l’apprentissage22 
 | La Réunion | 12,8 | 2,1 | 4,3 | 17,2 |
 | Martinique | 4,5 | 1,4 | 0,4 | 4,9 |
 | Total | 216,5 | 83,1 | 156,8 | 373,3 |
-<!-- /tableau -->
 
-Source : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte.
+- **Source** : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte.
+<!-- /tableau -->
 
 ##### 1.4. Les dépenses des régions pour les formations sanitaires et sociales
 
@@ -1242,9 +1217,9 @@ En 2020, les dépenses des régions en faveur des formations sanitaires et socia
 | La Réunion | 15,4 | 2,6 | 0,0 | 18,0 |
 | Martinique | 1,9 | 1,4 | - | 3,3 |
 | Total | 1 025,0 | 193,5 | 27,6 | 1 245,6 |
-<!-- /tableau -->
 
-Source : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte.
+- **Source** : Direction Générale des collectivités locales (DGCL). Champ : France hors Mayotte.
+<!-- /tableau -->
 
 ## 2. Les entreprises et les partenaires sociaux
 
@@ -1259,19 +1234,17 @@ En 2020, année marquée par la crise sanitaire, le nombre de formations suivies
 <!-- p. 55 -->
 <!-- entete-page: PLF 2022 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 55 -->
 
-##### Coûts pédagogiques des formations de salariés réalisées en externe
-
 <!-- tableau id=p055-t134 pages=55 -->
-Coûts pédagogiques des formations de salariés réalisées en externe
+- **Titre** : Coûts pédagogiques des formations de salariés réalisées en externe
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 (1) | Evol. 2019/2020 en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'entrées en formation de salariés (millions) | 17,9 | 18,8 | 19,7 | 18,2 | 15,0 | -17,6 % |
 | Chiffre d’affaires des organismes de formation en provenance des entreprises pour la formation de leurs salariés (milllions d'euros) | 5 108 | 5 141 | 5 229 | 5 174 | 4 117 | -20,4 % |
 | Prises en charge de coûts pédagogiques directement par les OPCA/OPCO par subrogation (millions d’euros) (2) | 1 404 | 1 803 | 1 660 | 1 664 | 616 | -63,0 % |
-<!-- /tableau -->
 
-Sources : Bilans pédagogiques et financiers et États statistiques et financiers ; traitements Dares.
+- **Source** : Bilans pédagogiques et financiers et États statistiques et financiers ; traitements Dares.
+<!-- /tableau -->
 
 (1) Le nombre d’entrées en formation et le chiffre d’affaire 2020 sont encore provisoires. (2) Hors dépenses relatives à l’alternance.
 
@@ -1302,10 +1275,8 @@ Entre 2016 et 2019, les salariés bénéficient de 18 à 20 millions de formatio
 
 Les dépenses de formation des entreprises pour la formation de leurs salariés auprès des organismes de formation suivent la même évolution en 2019 avec une baisse de 1,1 %. Les entreprises contribuent au chiffre d’affaires des organismes de formation (OF) à hauteur de 5,1 à 5,2 Mds€ par an de 2016 à 2019. Une partie de ces dépenses externes fait l’objet de remboursement aux entreprises par les Opco. A cela s’ajoutent les coûts pédagogiques payés directement aux OF par les Opco par subrogation, qui représentent 2,8 à 2,9 Mds€ par an de 2016 à 2019.
 
-##### Coûts pédagogiques des formations de salariés réalisées en externe
-
 <!-- tableau id=p056-t365 pages=56 -->
-Coûts pédagogiques des formations de salariés réalisées en externe
+- **Titre** : Coûts pédagogiques des formations de salariés réalisées en externe
 
 |  | 2016 | 2017 | 2018 | 2019 (1) | Evol. 2018/2019 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1373,7 +1344,7 @@ Les données présentées ci-après relatives à la campagne de collecte 2020 se
 ##### Collecte 2020 de la taxe d’apprentissage assise sur les salaires 2020
 
 <!-- tableau id=p060-t394 pages=60 -->
-Environ 806 000 entreprises se sont libérées de la taxe d’apprentissage auprès d’un opérateur de compétences en 2020. Pour 79,9% d’entre elles, il s’agit d’entreprises de moins de 11 salariés.
+- **Titre** : Environ 806 000 entreprises se sont libérées de la taxe d’apprentissage auprès d’un opérateur de compétences en 2020. Pour 79,9% d’entre elles, il s’agit d’entreprises de moins de 11 salariés.
 
 | Nombres d'entreprises versantes en 2020 | Collecte 2020 |
 | --- | --- |
@@ -1548,7 +1519,7 @@ En produits, France compétences a perçu 5 198 M€ sur l’exercice (contre 3 
 <!-- entete-page: PLF 2022 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 67 -->
 
 <!-- tableau id=p067-t137 pages=67 -->
-En charges, France compétences a décaissé 9 818 M€ (contre 3 409 M€ sur 2019) :
+- **Titre** : En charges, France compétences a décaissé 9 818 M€ (contre 3 409 M€ sur 2019) :
 
 | Charges (en M€) | Charges (en M€) | Produits (en M€) | Produits (en M€) |
 | --- | --- | --- | --- |
@@ -1646,7 +1617,7 @@ Dans le cadre de la réforme de 2018, les branches professionnelles qui géraien
 | OPCO SANTE | Secteur privé de la santé | 8 | 10 575 | 928 034 | 367,0 |
 | UNIFORMATION | Cohésion sociale | 20 | 31 389 | 1 123 650 | 228,7 |
 
-* Les fonds gérés regroupent les produits comptabilisés suivants : les contributions des entreprises au titre des sections financières développement des compétences, alternance, contribution conventionnelles et versements volontaires et les dotations de France compétences au titre du plan de développement des compétences et de la péréquation pour le financement de l’alternance. [NB : hors reliquats de financement du CPF en 2020]
+- **Note** : * Les fonds gérés regroupent les produits comptabilisés suivants : les contributions des entreprises au titre des sections financières développement des compétences, alternance, contribution conventionnelles et versements volontaires et les dotations de France compétences au titre du plan de développement des compétences et de la péréquation pour le financement de l’alternance. [NB : hors reliquats de financement du CPF en 2020]
 <!-- /tableau -->
 
 De manière transitoire, les OPCO ont assuré la collecte des contributions légales de la formation professionnelle et de l’apprentissage de 2019 à 2021. Celles-ci seront recouvrées à partir de 2022 par les Urssaf et les caisses de la mutualité sociale agricole (voir encadré).
@@ -1692,9 +1663,9 @@ Les contrats d’apprentissage ont connu une hausse historique en 2020 avec une 
 | Contrats d'apprentissage sous conventions régionale repris par l’OPCO au 1er janvier 2020* | 1 592,1 |
 | Contrats d'apprentissage conclus hors convention régionale en 2019* | 581,7 |
 | Total | 7 908,6 |
-<!-- /tableau -->
 
-Source : États statistiques et financiers des OPCO (DGEFP). *la DGEFP ne dispose que de données partielles pour ces éléments, certains opérateurs de compétences n’ayant pas transmis les données.
+- **Source** : États statistiques et financiers des OPCO (DGEFP). *la DGEFP ne dispose que de données partielles pour ces éléments, certains opérateurs de compétences n’ayant pas transmis les données.
+<!-- /tableau -->
 
 En 2020, les opérateurs de compétences ont aussi pris en charge financièrement les contrats de professionnalisation à hauteur de 687 M€.
 
@@ -1703,10 +1674,8 @@ En 2020, les opérateurs de compétences ont aussi pris en charge financièremen
 
 2.2.2.2 Les dépenses des OPCO au titre du développement des compétences Le financement des plans de développement des compétences des entreprises de moins de 50 salariés Au titre des contributions légales, les OPCO ont financé les actions de formation du plan de développement des compétences des entreprises de moins de 50 salariés, à hauteur de 711 M€ en 2020.
 
-#### Plan de développement des compétences des entreprises de moins de 50 salariés
-
 <!-- tableau id=p073-t235 pages=73 -->
-Plan de développement des compétences des entreprises de moins de 50  salariés
+- **Titre** : Plan de développement des compétences des entreprises de moins de 50  salariés
 
 | en millions d'euros | 2019 | 2020 | Evolution 2020/2019 |
 | --- | --- | --- | --- |
@@ -1779,7 +1748,7 @@ Mise en œuvre du FNE formation dans le cadre de la crise et de la relance En 20
 Répartition par secteurs d’activité (15 principaux)
 
 <!-- tableau id=p077-t336 pages=77 -->
-Répartition par taille d’entreprises :
+- **Titre** : Répartition par taille d’entreprises :
 
 | Taille d’entreprise | Répartition |
 | --- | --- |
@@ -1821,10 +1790,8 @@ Les commissions paritaires interprofessionnelles régionales sont appelées auss
 <!-- p. 80 -->
 <!-- entete-page: 80 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2022 -->
 
-##### Caractéristiques des FAF
-
 <!-- tableau id=p080-t136 pages=80 -->
-Caractéristiques des FAF
+- **Titre** : Caractéristiques des FAF
 
 | Fonds d’assurance formation | Professions principales | Nombre de non-salariés en 2020 | Charges de formation en 2020 (en M€) |
 | --- | --- | --- | --- |
@@ -1836,7 +1803,7 @@ Caractéristiques des FAF
 | OCAPIAT* | Pêche et cultures marines | 6 873 | 0,2 |
 | VIVEA | Exploitants agricoles Chefs d’exploitation forestière | 529 117 | 45,8 |
 
-* FAF au sein d’opérateur de compétences ** Données provisoires *** Données hors conseils de la formation Sources : FAF États statistiques et financiers 2020
+- **Note** : * FAF au sein d’opérateur de compétences ** Données provisoires *** Données hors conseils de la formation Sources : FAF États statistiques et financiers 2020
 <!-- /tableau -->
 
 A noter que la prise en charge des formations par les FAF est soumise à la livraison de l’attestation d’acquittement des contributions de formation professionnelle.
@@ -1911,10 +1878,8 @@ Les dépenses de formation ont progressé de 6,5 % en 2018 (+ 8,7 % pour la form
 <!-- p. 84 -->
 <!-- entete-page: 84 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2022 -->
 
-##### Dépenses de formation statutaire et professionnelle et évolution en 2018 et 2019
-
 <!-- tableau id=p084-t168 pages=84 -->
-Dépenses de formation statutaire et professionnelle et évolution en 2018 et 2019
+- **Titre** : Dépenses de formation statutaire et professionnelle et évolution en 2018 et 2019
 
 |  | Formation statutaire | Formation professionnelle | Ensemble |
 | --- | --- | --- | --- |
@@ -1923,9 +1888,9 @@ Dépenses de formation statutaire et professionnelle et évolution en 2018 et 20
 | Dépense de formation en 2018 (en millions d'euros) | 1 305 | 2 212 | 3 516 |
 | Évolution 2019/2018 (en %) | -3,4 | -1,5 | -2,2 |
 | Dépense de formation en 2019 (en millions d'euros) | 1 260 | 2 179 | 3 438 |
-<!-- /tableau -->
 
-Source : Enquêtes annuelles Formation jusqu'en 2017, puis estimations depuis 2018, DGAFP - Sdessi "Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
+- **Source** : Enquêtes annuelles Formation jusqu'en 2017, puis estimations depuis 2018, DGAFP - Sdessi "Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour le ministère de la Culture, les EPA sont intégrés.
+<!-- /tableau -->
 
 ##### Définitions
 
@@ -2019,7 +1984,7 @@ Fonction formation
 236,6 79%
 
 <!-- tableau id=p086-t507 pages=86 -->
-Source : compte financier du CNFPT, retraitement CNFPT.
+- **Titre** : Source : compte financier du CNFPT, retraitement CNFPT.
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2279,7 +2244,7 @@ Total Privé Niv 5 à 8 (bac + 2 et plus) Niv 4 (bac pro., BP) Niv 4 (CAP, BEP) 
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 99 -->
 
 <!-- tableau id=p099-t124 pages=99 -->
-Tableau 1 : Les bénéficiaires des nouveaux contrats d'apprentissage en 2019 et 2020
+- **Titre** : Tableau 1 : Les bénéficiaires des nouveaux contrats d'apprentissage en 2019 et 2020
 
 |  | Secteur privé › 2019 | Secteur privé › 2020 | Secteur privé › Évolution des nouveaux contrats 2019/2020 |
 | --- | --- | --- | --- |
@@ -2331,10 +2296,9 @@ Tableau 1 : Les bénéficiaires des nouveaux contrats d'apprentissage en 2019 et
 | › Autres | 11,4 | 18,1 | 128,6 |
 | Total | 100,0 | 100,0 |  |
 
-* Y compris les mentions complémentaires.
+- **Note** : * Y compris les mentions complémentaires.
+- **Lecture** : en 2020, 59,4 % des nouveaux contrats enregistrés dans le secteur privé concernent des apprentis hommes. Leur nombre a augmenté de 32,6 % par rapport à 2019. Champ : France entière. Source : Système d'information sur l'apprentissage (SIA), Dares
 <!-- /tableau -->
-
-Lecture : en 2020, 59,4 % des nouveaux contrats enregistrés dans le secteur privé concernent des apprentis hommes. Leur nombre a augmenté de 32,6 % par rapport à 2019. Champ : France entière. Source : Système d'information sur l'apprentissage (SIA), Dares
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
@@ -2363,9 +2327,9 @@ Tableau 2 : Les employeurs utilisateurs des contrats d'apprentissage dans le sec
 | › 200 à 249 salariés | 1,4 | 1,4 | 44,0 |
 | › 250 salariés ou plus | 20,0 | 20,1 | 44,7 |
 | Total | 100,0 | 100,0 |  |
-<!-- /tableau -->
 
-Lecture : en 2020, 2,9 % des enregistrements de nouveaux contrats d'apprentissage concernent le secteur de l'agriculture. Ces nouveaux contrats dans l'agriculture augmentent de 30,5 % entre 2019 et 2020. Champ : secteur privé ; France entière. Source : Système d'information sur l'apprentissage (SIA), Dares * Nomenclature agrégée fondée sur la Naf rév.2 : le soutien aux entreprises couvre les secteurs des activités scientifiques et techniques et de services administratifs et de soutien. "
+- **Lecture** : en 2020, 2,9 % des enregistrements de nouveaux contrats d'apprentissage concernent le secteur de l'agriculture. Ces nouveaux contrats dans l'agriculture augmentent de 30,5 % entre 2019 et 2020. Champ : secteur privé ; France entière. Source : Système d'information sur l'apprentissage (SIA), Dares * Nomenclature agrégée fondée sur la Naf rév.2 : le soutien aux entreprises couvre les secteurs des activités scientifiques et techniques et de services administratifs et de soutien. "
+<!-- /tableau -->
 
 ###### 2. Le contrat de professionnalisation
 
@@ -2385,10 +2349,8 @@ Le contrat de professionnalisation a pour objectif de permettre l’acquisition 
 <!-- p. 102 -->
 <!-- entete-page: 102 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
-##### Tableau 3 : Les bénéficiaires de contrats de professionnalisation en 2020
-
 <!-- tableau id=p102-t134 pages=102 -->
-Tableau 3 : Les bénéficiaires de contrats de professionnalisation en 2020
+- **Titre** : Tableau 3 : Les bénéficiaires de contrats de professionnalisation en 2020
 
 |  | 2019(1) › Total des embauches | 2019(1) › dont jeunes de moins de 26 ans | 2020 › Total des embauches | 2020 › dont jeunes de moins de 26 ans | Evolution des embauches 2019/2020 › Total des embauches | Evolution des embauches 2019/2020 › dont jeunes de moins de 26 ans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2438,10 +2400,8 @@ Tableau 3 : Les bénéficiaires de contrats de professionnalisation en 2020
 <!-- p. 103 -->
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 103 -->
 
-##### Tableau 4 : Les employeurs utilisateurs des contrats de professionnalisation en 2019 et 2020
-
 <!-- tableau id=p103-t137 pages=103 -->
-Tableau 4 : Les employeurs utilisateurs des contrats de professionnalisation en 2019 et 2020
+- **Titre** : Tableau 4 : Les employeurs utilisateurs des contrats de professionnalisation en 2019 et 2020
 
 |  | 2019 › Total | 2019 › dont jeunes de moins de 26 ans | 2020(1) › Total | 2020(1) › dont jeunes de moins de 26 ans | Evolution des embauches 2019/2020 › Total | Evolution des embauches 2019/2020 › dont jeunes de moins de 26 ans |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2579,10 +2539,8 @@ L’article L.5314-2 du code du travail prévoit que : « Les missions locales p
 <!-- p. 107 -->
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 107 -->
 
-##### Tableau 1 : l’accueil des jeunes dans le réseau des missions locales entre 2015 et 2020
-
 <!-- tableau id=p107-t136 pages=107 -->
-Tableau 1 : l’accueil des jeunes dans le réseau des missions locales entre 2015 et 2020
+- **Titre** : Tableau 1 : l’accueil des jeunes dans le réseau des missions locales entre 2015 et 2020
 
 | Jeunes accueillis pour la première fois (1) | 2015 › 462 000 (Nouvelle définition) | 2016 › 427 000 (Nouvelle définition) | 2017 › 400 000 (Nouvelle définition) | 2018 › 395 000 (Nouvelle définition) | 2019 › 421 000 (Nouvelle définition) | 2020 › 393 347 (Nouvelle définition) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2590,9 +2548,9 @@ Tableau 1 : l’accueil des jeunes dans le réseau des missions locales entre 20
 | Dont mineurs (en %) | 15 | 17 | 18 | 20 | 21 | 18 |
 | Jeunes en contact avec le réseau (2) | 1 404 000 | 1 370 000 | 1 298 000 | 1 238 000 | 1 226 000 | 1 239 519 |
 | Dont jeunes reçus en entretien(3) | 1 206 000 | 1 182 000 | 1 109 000 | 1 053 000 | 1 058 000 | 1 077 954 |
-<!-- /tableau -->
 
-Champ : Jeunes ayant un contact (entretien individuel, information collective, atelier, visite…) avec le réseau des ML / PAIO. Sources : I-Milo - Traitement Dares NB : Les jeunes qui changent de mission locale sont comptés plusieurs fois. En 2018, 1,0 % des premiers accueils dans une mission locale n’étaient pas des premiers accueils à l’échelle de l’ensemble du réseau. (1) Le changement de système d'information en 2015 a entraîné une rupture de série dans le calcul du nombre de jeunes accueillis pour la première fois. Deux modifications ont ainsi eu lieu. Jusqu'en 2015, les dossiers des jeunes qui ne venaient plus en mission locale pendant plus de 29 mois étaient archivés et, si les jeunes revenaient, ils étaient à nouveau comptés comme primo-accueillis. Une partie de la baisse des premiers accueils s'explique par la suppression de cet archivage. Par ailleurs, la définition du premier accueil a également changé. Jusqu’en 2014, le premier accueil prenait la forme d’un premier entretien individuel dans une mission locale ou une PAIO. Depuis 2015, le premier accueil recouvre le premier entretien individuel, des ateliers ou des séances d'information collectives. (2) Contact : entretien, visite, e-mail, téléphone et sms à l’initiative du jeune, médiation, entretien par un partenaire (3) Entretien : entretien individuel, information collective ou atelier 1.1.3.2. Le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA)
+- **Champ** : Jeunes ayant un contact (entretien individuel, information collective, atelier, visite…) avec le réseau des ML / PAIO. Sources : I-Milo - Traitement Dares NB : Les jeunes qui changent de mission locale sont comptés plusieurs fois. En 2018, 1,0 % des premiers accueils dans une mission locale n’étaient pas des premiers accueils à l’échelle de l’ensemble du réseau. (1) Le changement de système d'information en 2015 a entraîné une rupture de série dans le calcul du nombre de jeunes accueillis pour la première fois. Deux modifications ont ainsi eu lieu. Jusqu'en 2015, les dossiers des jeunes qui ne venaient plus en mission locale pendant plus de 29 mois étaient archivés et, si les jeunes revenaient, ils étaient à nouveau comptés comme primo-accueillis. Une partie de la baisse des premiers accueils s'explique par la suppression de cet archivage. Par ailleurs, la définition du premier accueil a également changé. Jusqu’en 2014, le premier accueil prenait la forme d’un premier entretien individuel dans une mission locale ou une PAIO. Depuis 2015, le premier accueil recouvre le premier entretien individuel, des ateliers ou des séances d'information collectives. (2) Contact : entretien, visite, e-mail, téléphone et sms à l’initiative du jeune, médiation, entretien par un partenaire (3) Entretien : entretien individuel, information collective ou atelier 1.1.3.2. Le parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA)
+<!-- /tableau -->
 
 ##### a. Le parcours
 
@@ -2626,9 +2584,9 @@ Du 1er janvier 2017, entrée en vigueur du PACEA, au 31 juillet 2021, 1 489 724 
 | Sorties de PACEA | 23 049 | 144 000 | 312 000 | 314 700 |
 | Accès à l'autonomie avec situation active (%) | 49,5% | 47,5% | 40,0% | 41,0% |
 | Jeunes en PACEA au 31/12 | 248 821 | 398 000 | 415 000 | 442 700 |
-<!-- /tableau -->
 
-Champ : Jeunes en PACEA. Les entrées en PACEA correspondent aux premières entrées en PACEA, aux renouvellements de PACEA. Source : I-Milo - Traitement Dares 1.1.3.3. La Garantie jeunes, une modalité intensive du PACEA
+- **Champ** : Jeunes en PACEA. Les entrées en PACEA correspondent aux premières entrées en PACEA, aux renouvellements de PACEA. Source : I-Milo - Traitement Dares 1.1.3.3. La Garantie jeunes, une modalité intensive du PACEA
+<!-- /tableau -->
 
 ##### a. Le dispositif
 
@@ -2664,9 +2622,9 @@ En 2020, les jeunes entrés en accompagnement (46% de femmes et 54% d’hommes) 
 | Jeunes entrés en GJ | 34 400 | 54 700 | 82 200 | 92 000 | 99 300 | 100 000 |
 | Sorties de GJ | 9 600 | 37 000 | 57 700 | 82 600 | 93 000 | 101 100 |
 | Jeunes en GJ au 31/12 | 32 400 | 50100 | 74 600 | 83 400 | 89 000 | 87 700 |
-<!-- /tableau -->
 
-Sources :I-Milo à partir de 2015 - Traitement Dares.
+- **Source** : I-Milo à partir de 2015 - Traitement Dares.
+<!-- /tableau -->
 
 ##### c. Eléments de bilan et de financement
 
@@ -2695,10 +2653,8 @@ Par ailleurs, les crédits mobilisés au bénéfice des E2C dans le cadre du pla
 
 ##### b. Bilan d’activité et des résultats
 
-##### Bilan des E2C
-
 <!-- tableau id=p111-t632 pages=111 -->
-Bilan des E2C
+- **Titre** : Bilan des E2C
 
 | Bilan des E2C | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2731,7 +2687,7 @@ L’établissement dispose d’un siège national et de 19 centres implantés en
 En 2020, l’EPIDE a offert 2 805 places (contre 2 085 en 2014 soit + 35% de capacité d’accueil). Les recrutements de l’EPIDE ayant été très fortement impactés par la crise sanitaire, en particulier compte tenu de son fonctionnement avec hébergement, l’EPIDE n’a intégré que 1 974 volontaires en 2020 (contre 2 886 en 2019). Le taux de sorties positives s’élève à 52% en 2020 (stable par rapport à 2019). Près de la moitié (45%) des sorties positives se font dans un emploi durable, soit une hausse de 5 points par rapport à 2016. Le taux de sorties anticipées se maintient au même niveau qu’en 2019 (38%). L’EPIDE est ainsi parvenu à maintenir le contact et l’accompagnement des jeunes volontaires pendant les périodes de confinement, limitant ainsi les abondons prématurés de parcours. L’EPIDE continue de recruter des jeunes correspondant à son public cible, 86 % n’ayant ni diplôme ni qualification (- 1 point). 76 % des jeunes accueillis ne sont ni en étude, ni en emploi, ni en formation (NEET) (+ 2 points). Le recrutement dans les QPV demeure stable à 28 % (- 1 point) et la part des femmes recrutées augmente d’un point (27 %).
 
 <!-- tableau id=p113-t314 pages=113 -->
-Tableau - Evolution des indicateurs de performance du COP (résultats des années 2016 à 2020)
+- **Titre** : Tableau - Evolution des indicateurs de performance du COP (résultats des années 2016 à 2020)
 
 | Orientations stratégiques | Indicateurs de performance | Résultats › 2016 | Résultats › 2017 | Résultats › 2018 | Résultats › 2019 | Résultats › 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2819,16 +2775,16 @@ Les salariés accèdent davantage à des cours ou stages dans les plus grandes e
 <!-- p. 116 -->
 <!-- entete-page: 116 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
-##### Accès des salariés à la formation (cours ou stages) dans les entreprises de plus de 10 salariés en 2010 et 2015
-
 <!-- tableau id=p116-t147 pages=116 -->
-Accès des salariés à la formation (cours ou stages) dans les entreprises de plus de 10 salariés en 2010 et 2015
+- **Titre** : Accès des salariés à la formation (cours ou stages) dans les entreprises de plus de 10 salariés en 2010 et 2015
 
 |  | Nb d'entreprises | Taux d'accès des salariés à la formation (cours ou stages) | Effort physique (nb. d'heures de formation par salarié) | Nb. d'heures de formation par stagiaire |
 | --- | --- | --- | --- | --- |
 | Taille | 2010 2015 | 2010 2015 | 2010 2015 | 2010 2015 |
 | › 10 à 19 salariés | 100 474 99 980 57 825 56 777 24 731 24 423 2 993 3 051 1 320 1 412 1 173 1 372 188 515 187 015 | 24,8 24,3 28,5 31,2 41,2 41,0 50,4 56,3 55,8 61,4 57,7 63,9 45,4 48,3 | 7,1 7,2 7,8 7,7 9,9 10,4 12,3 14,2 13,8 15,6 18,0 16,4 12,8 12,4 | 28,6 29,6 27,2 24,7 24,0 25,5 24,3 25,2 24,8 25,3 31,2 25,7 28,2 25,7 |
 | Ensemble |  |  |  |  |
+
+- **Source** : CVTS4 et 5 ; traitements Dares.
 
 20 à 49 salariés
 
@@ -2841,22 +2797,18 @@ Accès des salariés à la formation (cours ou stages) dans les entreprises de p
 1000 et plus
 <!-- /tableau -->
 
-Source : CVTS4 et 5 ; traitements Dares.
-
 Le nombre d’entrées de salariés en formation dispensée par un organisme de formation a diminué très nettement en 2020 (-17,6 % à 15,0 millions d’entrées contre 18,2 % en 2019) tandis qu’il avait progressé d’environ 5 % chaque année entre 2016 et 2018. Pour rappel, les entrées en formation dispensées par les organismes de formation ne représentent pas l’ensemble des formations suivies par les salariés, puisque certaines sont organisées par les entreprises en interne sans faire appel à un prestataire.
 
-##### Nombre d’entrées en formation dans les organismes de formation de 2016 à 2019
-
 <!-- tableau id=p116-t417 pages=116 -->
-Nombre d’entrées en formation dans les organismes de formation de 2016 à 2019
+- **Titre** : Nombre d’entrées en formation dans les organismes de formation de 2016 à 2019
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 (1) | Evol. 2019/2020 en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d'entrées en formation de | 17,9 | 18,8 | 19,7 | 18,2 |  | -17,6% |
 | salariés (millions) |  |  |  |  | 15,0 |  |
-<!-- /tableau -->
 
-Sources : Bilans pédagogiques et financiers ; traitements Dares. (1) Chiffre provisoire.
+- **Source** : Bilans pédagogiques et financiers ; traitements Dares. (1) Chiffre provisoire.
+<!-- /tableau -->
 
 ##### L’intervention des opérateurs de compétences –OPCO– pour le plan de développement des compétences des entreprises de moins de cinquante salariés
 
@@ -2866,22 +2818,22 @@ Le nombre de prises en charge des actions de formation par les OPCO dans le cadr
 | % de stagiaires | Ouvriers | Employés | Agents de maîtrise, techniciens et autres professions intermédiaires | Ingénieurs et cadres | Non répartis | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 26% | 40% | 13% | 16% | 4% | 100% |
-<!-- /tableau -->
 
-Sources : éléments statistiques et financiers 2020 des OPCO
+- **Source** : éléments statistiques et financiers 2020 des OPCO
+<!-- /tableau -->
 
 <!-- p. 117 -->
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 117 -->
 
 <!-- tableau id=p117-t140 pages=117 -->
-La répartition des stagiaires par âge s’établit ainsi :
+- **Titre** : La répartition des stagiaires par âge s’établit ainsi :
 
 |  | moins de 25 ans | de 25 à 34 ans | de 35 à 44 ans | de 45 à 50 ans | 51 ans et plus | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 | Part des stagiaires | 5% | 32% | 31% | 16% | 16% | 100% |
-<!-- /tableau -->
 
-Sources : éléments statistiques et financiers 2020 des OPCO 1.2.2. L’intervention des OPCO au titre des contributions conventionnelles et volontaires Les OPCO suivent la collecte et l’emploi des montants versés au titre des contributions conventionnelles et légales dans des sections financières distinctes. L’intervention des OPCO au titre des contributions conventionnelles
+- **Source** : éléments statistiques et financiers 2020 des OPCO 1.2.2. L’intervention des OPCO au titre des contributions conventionnelles et volontaires Les OPCO suivent la collecte et l’emploi des montants versés au titre des contributions conventionnelles et légales dans des sections financières distinctes. L’intervention des OPCO au titre des contributions conventionnelles
+<!-- /tableau -->
 
 <!-- tableau id=p117-t336 pages=117 -->
 |  | 2019 | 2020 |
@@ -2889,9 +2841,9 @@ Sources : éléments statistiques et financiers 2020 des OPCO 1.2.2. L’interve
 | Nombres d'actions de formation | 368 886 | 331 806 |
 | Nombre de stagiaires | 953 190 | 833 890 |
 | Coût total des actions de formation prises en charge (en M€) | 535 | 431 |
-<!-- /tableau -->
 
-Sources : éléments statistiques et financiers 2020 des OPCO En 2020, les OPCO ont pris en charge à partir des financements conventionnels, issus des contributions obligatoires des entreprises fixées par accord de branches professionnelles, totalement ou partiellement, les dépenses liées à la réalisation d'actions de formation touchant 0,83 million de personnes (0,95 million en 2019), dont 43 % de femmes, soit au total le financement de 18,7 millions d’heures stagiaires financées. Il ressort de l’examen des actions de formation toutes catégories prises en charge que les formations sont courtes (37 % ont une durée d’au plus 10 heures et 57 % font moins de 60h). Pour les bénéficiaires, la formation profite principalement aux employés (33 %) et aux ouvriers (30,4%). La catégorie d’âge des 35 à 44 ans est prépondérante (27 %) et celle de 25 à 34 ans représente 26 %. A noter que 53 % de ces financements sont alloués à la prise en charge de formations des salariés d’entreprises de plus de 50 salariés. L’intervention des OPCO au titre des contributions volontaires
+- **Source** : éléments statistiques et financiers 2020 des OPCO En 2020, les OPCO ont pris en charge à partir des financements conventionnels, issus des contributions obligatoires des entreprises fixées par accord de branches professionnelles, totalement ou partiellement, les dépenses liées à la réalisation d'actions de formation touchant 0,83 million de personnes (0,95 million en 2019), dont 43 % de femmes, soit au total le financement de 18,7 millions d’heures stagiaires financées. Il ressort de l’examen des actions de formation toutes catégories prises en charge que les formations sont courtes (37 % ont une durée d’au plus 10 heures et 57 % font moins de 60h). Pour les bénéficiaires, la formation profite principalement aux employés (33 %) et aux ouvriers (30,4%). La catégorie d’âge des 35 à 44 ans est prépondérante (27 %) et celle de 25 à 34 ans représente 26 %. A noter que 53 % de ces financements sont alloués à la prise en charge de formations des salariés d’entreprises de plus de 50 salariés. L’intervention des OPCO au titre des contributions volontaires
+<!-- /tableau -->
 
 <!-- tableau id=p117-t644 pages=117 -->
 |  | 2019 | 2020 |
@@ -2899,9 +2851,9 @@ Sources : éléments statistiques et financiers 2020 des OPCO En 2020, les OPCO 
 | Nombres d'actions de formation | 763 563 | 478 623 |
 | Nombre de stagiaires | 2 443 166 | 1 556 028 |
 | Coût total des actions de formation prises en charge (en M€) | 1 191 | 736 |
-<!-- /tableau -->
 
-Sources : éléments statistiques et financiers 2020 des OPCO En 2020, les OPCO ont pris en charge, totalement ou partiellement, les dépenses liées à la réalisation d'actions de formation touchant plus de 1,5 millions de personnes, dont 47 % de femmes. Ce sont ainsi 39,4 millions d’heures stagiaires financées.
+- **Source** : éléments statistiques et financiers 2020 des OPCO En 2020, les OPCO ont pris en charge, totalement ou partiellement, les dépenses liées à la réalisation d'actions de formation touchant plus de 1,5 millions de personnes, dont 47 % de femmes. Ce sont ainsi 39,4 millions d’heures stagiaires financées.
+<!-- /tableau -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
@@ -2978,9 +2930,9 @@ La loi n° 2018-771 du 5 septembre 2018 « pour la liberté de choisir son aveni
 | › Ingénieurs / Cadres | 24,9 % | 19,9 % | 25,0 % | 21,0 % |  |  |
 | › Ouvriers | 18,6 % | 10,3 % | 18,6 % | 8,7 % |  |  |
 | › Professions intermédiaires | 15,9 % | 6,7 % | 15,8 % | 6,1 % |  |  |
-<!-- /tableau -->
 
-Sources :  Caisse des dépôts et consignations Globalement, les employés sont nettement plus représentés parmi l’ensemble des bénéficiaires, à l’inverse des professions intermédiaires. Cette observation est encore plus marquée pour les utilisateurs de l’application MCF. En effet, dans les dossiers MCF, 64 % des bénéficiaires sont des employés, contre 41 % pour les bénéficiaires « 1ère version du CPF ». Seulement 21 % des bénéficiaires MCF sont des cadres contre 25 % des bénéficiaires « 1ère version du CPF ». Quant au niveau de diplôme, il n’était connu que pour environ 84 % des bénéficiaires avant démarrage de Mon Compte Formation. Ainsi, 40 % des bénéficiaires MCF sont d’un niveau inférieur au BAC, là où ils étaient environ 33 % dans la première version du CPF, les 7 points d’écart se répartissant pour les deux tiers sur le niveau Bac + 2 ou supérieur. Cette observation est cohérente avec l’évolution observée sur la CSP. Les demandeurs d’emploi sont globalement moins diplômés que les salariés, alors que 43 % des bénéficiaires MCF salariés sont de niveau bac+2, 33 % des demandeurs d’emplois sont de niveau équivalent. Quelle que soit la population concernée (salariés ou demandeurs d’emploi), les coûts moyens sont nettement inférieurs pour les dossiers MCF : en moyenne, 1 290 euros pour les salariés et 1 100 euros pour les demandeurs d’emploi (respectivement 2 165 euros et 1 540 euros pour la 1ère version du CPF). Ceci est à mettre en parallèle avec les modifications du comportement de consommation de formation à la mise en place du parcours autonome. Le choix se porte en effet davantage sur des formations courtes et à distance (effets du confinement), accessibles financièrement (la possibilité d’abonder les formations pour Pôle Emploi, les régions et les OPCA disparait au démarrage de Mon Compte Formation et pour ne réapparaitre que très progressivement en juillet 2020 pour Pôle Emploi et fin 2020 pour les Régions).
+- **Source** : Caisse des dépôts et consignations Globalement, les employés sont nettement plus représentés parmi l’ensemble des bénéficiaires, à l’inverse des professions intermédiaires. Cette observation est encore plus marquée pour les utilisateurs de l’application MCF. En effet, dans les dossiers MCF, 64 % des bénéficiaires sont des employés, contre 41 % pour les bénéficiaires « 1ère version du CPF ». Seulement 21 % des bénéficiaires MCF sont des cadres contre 25 % des bénéficiaires « 1ère version du CPF ». Quant au niveau de diplôme, il n’était connu que pour environ 84 % des bénéficiaires avant démarrage de Mon Compte Formation. Ainsi, 40 % des bénéficiaires MCF sont d’un niveau inférieur au BAC, là où ils étaient environ 33 % dans la première version du CPF, les 7 points d’écart se répartissant pour les deux tiers sur le niveau Bac + 2 ou supérieur. Cette observation est cohérente avec l’évolution observée sur la CSP. Les demandeurs d’emploi sont globalement moins diplômés que les salariés, alors que 43 % des bénéficiaires MCF salariés sont de niveau bac+2, 33 % des demandeurs d’emplois sont de niveau équivalent. Quelle que soit la population concernée (salariés ou demandeurs d’emploi), les coûts moyens sont nettement inférieurs pour les dossiers MCF : en moyenne, 1 290 euros pour les salariés et 1 100 euros pour les demandeurs d’emploi (respectivement 2 165 euros et 1 540 euros pour la 1ère version du CPF). Ceci est à mettre en parallèle avec les modifications du comportement de consommation de formation à la mise en place du parcours autonome. Le choix se porte en effet davantage sur des formations courtes et à distance (effets du confinement), accessibles financièrement (la possibilité d’abonder les formations pour Pôle Emploi, les régions et les OPCA disparait au démarrage de Mon Compte Formation et pour ne réapparaitre que très progressivement en juillet 2020 pour Pôle Emploi et fin 2020 pour les Régions).
+<!-- /tableau -->
 
 <!-- p. 121 -->
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 121 -->
@@ -2997,10 +2949,8 @@ Pour l’ensemble des dossiers MCF (salariés et demandeurs d’emploi) dont la 
 | › Sécurité des biens et personne, police, surveillance (yc Hygiène et sécurité) | 4% | 4% | 5% | 4% |
 <!-- /tableau -->
 
-##### Part des 20 certifications les plus suivies de 2017 à 2020 :
-
 <!-- tableau id=p121-t428 pages=121 -->
-Part des 20 certifications les plus suivies de 2017 à 2020 :
+- **Titre** : Part des 20 certifications les plus suivies de 2017 à 2020 :
 
 |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -3043,7 +2993,7 @@ Face à la crise sanitaire, les Associations de Transitions professionnelles (AT
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 123 -->
 
 <!-- tableau id=p123-t148 pages=123 -->
-En 2020, les ATPRO ont reçu 29 075 demandes de financement dont 15 768 ont été prise en charge par les ATPRO*.
+- **Titre** : En 2020, les ATPRO ont reçu 29 075 demandes de financement dont 15 768 ont été prise en charge par les ATPRO*.
 
 | TRANSITIONS PRO | Nombre total de projets déposés à l'association | Nombre ayant fait l'objet d'une décision de prise en charge |
 | --- | --- | --- |
@@ -3080,17 +3030,15 @@ En 2020, les ATPRO ont reçu 29 075 demandes de financement dont 15 768 ont ét�
 | de 800 à 1199 h | 5 880 | 41,21% |
 | de 1200 heures et plus | 1 771 | 7,81% |
 | non répartis | 9 | 0,25% |
-<!-- /tableau -->
 
-Source : ESF 20 – données hors association Transitions Pro Mayotte ne dispose pas le SI
+- **Source** : ESF 20 – données hors association Transitions Pro Mayotte ne dispose pas le SI
+<!-- /tableau -->
 
 <!-- p. 124 -->
 <!-- entete-page: 124 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
-##### Répartition des bénéficiaires suivant la catégorie socio-professionnelle 2020*
-
 <!-- tableau id=p124-t137 pages=124 -->
-Répartition des bénéficiaires suivant la catégorie socio-professionnelle 2020*
+- **Titre** : Répartition des bénéficiaires suivant la catégorie socio-professionnelle 2020*
 
 | Catégories socio professionnelle | Année 2020 › Nombre de bénéficiaires | Année 2020 › Dont femmes | Rappel Année 2019 › Nombre en 2019 | Rappel Année 2019 › Dont femmes en 2019 |
 | --- | --- | --- | --- | --- |
@@ -3104,9 +3052,9 @@ Répartition des bénéficiaires suivant la catégorie socio-professionnelle 202
 | Pourcentage (%) | 5,80% | 54,90% | 6,20% | 3,7% |
 | Non répartis | 571 | 292 | 61 | 31 |
 | Pourcentage (%) | 3,60% | 51,10% | 0,30% | 0,2% |
-<!-- /tableau -->
 
-Source : ESF 20 – données hors association Transitions Pro Mayotte ne dispose pas le SI Les bénéficiaires d'un projet de transition professionnelles sont majoritairement des employés (61,6 %) puis des ouvriers (30.33 %).  On observe une baisse des cadres supérieurs (5.8%) et des agents de maîtrise (7.5%). Les bénéficiaires sont âgés de 25 à 34 ans pour 29,77 % d’entre eux et 41,12 % pour les bénéficiaires âgés de 35 à 44 ans. Répartition des bénéficiaires en fonction de la taille de l’entreprise en 2020
+- **Source** : ESF 20 – données hors association Transitions Pro Mayotte ne dispose pas le SI Les bénéficiaires d'un projet de transition professionnelles sont majoritairement des employés (61,6 %) puis des ouvriers (30.33 %). On observe une baisse des cadres supérieurs (5.8%) et des agents de maîtrise (7.5%). Les bénéficiaires sont âgés de 25 à 34 ans pour 29,77 % d’entre eux et 41,12 % pour les bénéficiaires âgés de 35 à 44 ans. Répartition des bénéficiaires en fonction de la taille de l’entreprise en 2020
+<!-- /tableau -->
 
 <!-- tableau id=p124-t435 pages=124 -->
 | Taille de | Moins de 11 |  |  | De 250 à | De 5000 et | Non |
@@ -3114,9 +3062,9 @@ Source : ESF 20 – données hors association Transitions Pro Mayotte ne dispose
 | l’entreprise |  | De 11 à 49 | De 50 à 249 | 4999 | plus | répartis |
 | Nombre de PTP 2020 | 2 611 | 3 532 | 3 927 | 5 442 | 185 | 70 |
 | % | 67% | 66% | 58% | 55% | 39% | 13% |
-<!-- /tableau -->
 
-Source : ESF 20 – données hors association Transitions Pro Mayotte ne dispose pas le SI Les bénéficiaires d’un projet de transition professionnelle sont majoritairement des employés issus d’entreprises de plus de 250 salariés. La crise sanitaire a impacté l’activité des petites et moyennes entreprises qui ont eu recours soit à l’activité partielle pour leurs salariés soit à des plans de sauvegarde de l’emploi.
+- **Source** : ESF 20 – données hors association Transitions Pro Mayotte ne dispose pas le SI Les bénéficiaires d’un projet de transition professionnelle sont majoritairement des employés issus d’entreprises de plus de 250 salariés. La crise sanitaire a impacté l’activité des petites et moyennes entreprises qui ont eu recours soit à l’activité partielle pour leurs salariés soit à des plans de sauvegarde de l’emploi.
+<!-- /tableau -->
 
 ##### « Le PTP relance »
 
@@ -3165,10 +3113,8 @@ En 201935, 9,1 millions de jours de formation ont été dispensés aux personnel
 
 En 2019, le nombre moyen de jours de formation par agent en fonction dans les ministères est stable par rapport à 201836. Cette stabilité est observée tant pour la formation statutaire que pour la formation professionnelle, avec 2,9 jours par agent.
 
-##### Figure 1 : Effectifs en formation et nombre de jours de formation par ministère en 2019
-
 <!-- tableau id=p127-t302 pages=127 -->
-Figure 1 : Effectifs en formation et nombre de jours de formation par ministère en 2019
+- **Titre** : Figure 1 : Effectifs en formation et nombre de jours de formation par ministère en 2019
 
 | Ministère | Formation statutaire › Effectifs en formation | Formation statutaire › Nombre de jours | Formation statutaire › Nombre moyen de jours par agent (8) | Formation professionnelle › Effectifs en formation | Formation professionnelle › Nombre de jours | Formation professionnelle › Nombre moyen de jours par agent (8) | Ensemble › Effectifs en formation | Ensemble › Nombre de jours | Ensemble › Nombre moyen de jours par agent (8) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3185,11 +3131,10 @@ Figure 1 : Effectifs en formation et nombre de jours de formation par ministère
 | Transition écologique et solidaire | 2 524 | 122 614 | 2,4 | 69 871 | 156 813 | 3,1 | 72 395 | 279 427 | 5,6 |
 | Formation interministérielle (6) | 1 422 | 232 972 | so | 80 158 | 97 228 | so | 81 580 | 330 199 | so |
 | Ensemble | 604 494 | 4 588 757 | 2,9 | 2 640 184 | 4 494 980 | 2,9 | 3 244 678 | 9 083 738 | 5,8 |
+
+- **Source** : Enquêtes annuelles Formation, DGAFP - SDessi ; Siasp, Insee.
+- **Champ** : Personnels civils des ministères hors établissements publics, y compris ceux en poste à l’étranger.
 <!-- /tableau -->
-
-Sources : Enquêtes annuelles Formation, DGAFP - SDessi ; Siasp, Insee.
-
-Champ : Personnels civils des ministères hors établissements publics, y compris ceux en poste à l’étranger.
 
 nd : données non disponibles, non communiquées ou manquantes.
 
@@ -3237,10 +3182,8 @@ La formation professionnelle est une formation facultative, destinée à parfair
 <!-- p. 129 -->
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 129 -->
 
-##### Figure 3 : Répartition du nombre de jours de formation professionnelle selon le dispositif et la catégorie hiérarchique en 2019 (en nombre de jours par agent)
-
 <!-- tableau id=p129-t157 pages=129 -->
-Figure 3 : Répartition du nombre de jours de formation professionnelle selon le dispositif et la catégorie hiérarchique en 2019 (en nombre de jours par agent)
+- **Titre** : Figure 3 : Répartition du nombre de jours de formation professionnelle selon le dispositif et la catégorie hiérarchique en 2019 (en nombre de jours par agent)
 
 |  | Catégorie A | Catégorie B | Catégorie C et ouvriers d’État | Ensemble des personnels | Répartition par dispositif (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -3251,11 +3194,10 @@ Figure 3 : Répartition du nombre de jours de formation professionnelle selon le
 | Validation des acquis de l’expérience | 0,0 | 0,0 | 0,0 | 0,0 | 0,0% |
 | Période de professionnalisation | 0,0 | 0,0 | 0,0 | 0,0 | 0,0% |
 | Ensemble | 2,7 | 3,8 | 3,1 | 2,9 | 100,0 |
+
+- **Source** : Enquête annuelle Formation, DGAFP - SDessi.
+- **Champ** : Personnels civils des ministères hors établissements publics, y compris ceux en poste à l’étranger (hors B et C non enseignants des ministères de l'enseignement).
 <!-- /tableau -->
-
-Source : Enquête annuelle Formation, DGAFP - SDessi.
-
-Champ : Personnels civils des ministères hors établissements publics, y compris ceux en poste à l’étranger (hors B et C non enseignants des ministères de l'enseignement).
 
 Le nombre de jours de formation professionnelle par agent varie moins entre les différents ministères que celui relatif à la formation statutaire. En 2019, il s’élève à 4,2 jours par agent au ministère de l’Europe et des Affaires étrangères, à cause du grand nombre de formations linguistiques dispensées. Au ministère de l’Économie et des Finances, le nombre de jours de formation professionnelle représente 4 jours par agent en 2019. Il a diminué par rapport à 2018 pour ces deux ministères. À l’inverse, il est inférieur ou égal à 2,5 jours par agent dans les ministères de l’Agriculture et de l’Alimentation, des Armées et de l’enseignement (Éducation nationale et Jeunesse, Enseignement supérieur, Recherche et Innovation). Le nombre de jours de formation professionnelle par agent est moins élevé pour les femmes (2,8 jours par an contre 3,1 jours pour les hommes), mais cet écart est nettement plus réduit que celui observé pour la formation statutaire. En effet, l’effort de formation professionnelle est plus faible pour les femmes qu e pour les hommes dans trois ministères parmi les ministères les plus nombreux en termes d’effectifs : le ministère de l’Intérieur et ceux de l’enseignement (avec un écart de -0,3 jour) ainsi qu’au ministère de l’Economie et des Finances (-0,4 jour) ; tandis qu’il est en faveur des femmes dans les autres départements ministériels. Le nombre de jours de formation professionnelle est plus élevé pour les personnels de catégorie B avec 3,8 jours par agent en 2019, contre respectivement 2,7 et 3,1 jours pour les personnels de catégorie A et C. Les personnels de catégorie B suivent en moyenne davantage de jours de formation continue (3 jours contre 2,2 jours dans l’ensemble) et de formation en vue de préparer des concours et examens (0,6 jour contre 0,2 jour dans l’ensemble). De leur côté, les personnels de catégorie A suivent en moyenne 2 jours de formation continue (contre 2,2 en moyenne) et prennent davantage de congés de formation (0,5 jour par congé par agent, contre 0,1 pour les autres catégories), en grande partie du fait de professeurs du 1er et 2nd degrés. Enfin, la durée moyenne des actions de formation professionnelle s’élève à 1,7 jour en 2019 et reste stable quelle que soit la catégorie hiérarchique des agents. Le développement des modules de formation à distance contribue à la baisse de la durée car ces formations sont en moyenne plus courtes qu’en face-à-face. En outre, plus découpées, elles peuvent conduire à un accroissement mécanique du nombre de stagiaires. Ces durées évoluent peu que ce soit pour les hommes ou pour les femmes ainsi que par catégorie hiérarchique.
 
@@ -3269,7 +3211,7 @@ Figure 4 : Durée moyenne d’une action de formation professionnelle selon la c
 Le compte personnel de formation (CPF) est entré en vigueur au 1er janvier 2017 en substitution au Droit individuel à la formation (DIF). Il permet à un agent désirant suivre une action de formation continue de prendre en charge tout ou partie du coût de la formation. Hors ministère de l’éducation nationale et de l’enseignement supérieur et ministères sociaux, il a été utilisé par près de 5 000 stagiaires en 2019, pour un équivalent de 23 300 jours de formation. Après une baisse en 2017, année d’instauration du DIF, le nombre de jours de formation retrouve dès 2018 un niveau similaire à celui de la dernière année du droit individuel à formation (DIF, 15 689 jours en 2016), puis poursuit sa croissance en 2019.
 
 <!-- tableau id=p130-t524 pages=130 -->
-Figure 5 : Effectifs en formation et nombre de jours de formation dans le cadre du compte personnel de formation par ministère en 2019
+- **Titre** : Figure 5 : Effectifs en formation et nombre de jours de formation dans le cadre du compte personnel de formation par ministère en 2019
 
 |  | Effectifs en formation | Nombre de jours |
 | --- | --- | --- |
@@ -3285,9 +3227,9 @@ Figure 5 : Effectifs en formation et nombre de jours de formation dans le cadre 
 | Services du Premier ministre | 18 | 172 |
 | Transition écologique et solidaire | 597 | 2 577 |
 | Formation interministérielle | 0 | 0 |
-<!-- /tableau -->
 
-Source : Enquête annuelle Formation, DGAFP - Sdessi. Champ : Personnels civils des ministères hors établissements publics, y compris ceux en poste à l'étranger. Les totaux ne sont pas calculés, faute de disponibilité des données pour certains ministères. nd : données non disponibles, non communiquées ou manquantes. (1) Y compris les personnels en poste dans un EPA. (2) Données non disponibles en 2019. (3) Le ministère de l'Intérieur dispose d'une nouvelle méthodologie permettant de mieux repérer les heures de formation CPF. Précédemment, des heures (hors CPF) étaient comptabilisées par erreur. Cela explique l'importante réduction observée en 2019. (4) Le ministère de la justice a réalisé un important travail permettant d'améliorer la qualité des données remontées et expl iquant ainsi l'importante augmentation observée en 2019.
+- **Source** : Enquête annuelle Formation, DGAFP - Sdessi. Champ : Personnels civils des ministères hors établissements publics, y compris ceux en poste à l'étranger. Les totaux ne sont pas calculés, faute de disponibilité des données pour certains ministères. nd : données non disponibles, non communiquées ou manquantes. (1) Y compris les personnels en poste dans un EPA. (2) Données non disponibles en 2019. (3) Le ministère de l'Intérieur dispose d'une nouvelle méthodologie permettant de mieux repérer les heures de formation CPF. Précédemment, des heures (hors CPF) étaient comptabilisées par erreur. Cela explique l'importante réduction observée en 2019. (4) Le ministère de la justice a réalisé un important travail permettant d'améliorer la qualité des données remontées et expl iquant ainsi l'importante augmentation observée en 2019.
+<!-- /tableau -->
 
 <!-- p. 131 -->
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 131 -->
@@ -3357,7 +3299,7 @@ municipale
 2019 17 299 20 322 6 401 9 305 6 393 2020 15 475 16 592 4 661 6 271 6 078
 
 <!-- tableau id=p133-t438 pages=133 -->
-L’évolution des modalités d’organisation des sessions de formation, hors séminaires en ligne et webinaires, s’est réalisée comme suit :
+- **Titre** : L’évolution des modalités d’organisation des sessions de formation, hors séminaires en ligne et webinaires, s’est réalisée comme suit :
 
 | En sessions Présentiel Présentiel et à distance À distance TOTAL | 2020 | En % | 2019 |
 | --- | --- | --- | --- |
@@ -3477,27 +3419,23 @@ Les collectivités ont supporté des dépenses imprévues et des pertes de recet
 
 \1. L’activité du CNFPT en chiffres
 
-##### Évolution du nombre de jours formation stagiaires (JFS) de 2015 à 2020
-
 <!-- tableau id=p135-t755 pages=135 -->
-Évolution du nombre de jours formation stagiaires (JFS) de 2015 à 2020
+- **Titre** : Évolution du nombre de jours formation stagiaires (JFS) de 2015 à 2020
 
 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | 2 601 691 | 2 576 304 | 2 281 438 | 2 205 865 | 2 534 249 | 1 265 072 |
-<!-- /tableau -->
 
-Source : rapports d’activité du CNFPT.
+- **Source** : rapports d’activité du CNFPT.
+<!-- /tableau -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
 En 2020, l’activité à distance représente 215 671 JFS sur les 1 265 072 JFS de 2020.
 
-##### Évolution des JFS par objectif de formation des stagiaires entre 2015 à 2020
-
 <!-- tableau id=p136-t154 pages=136 -->
-Évolution des JFS par objectif de formation des stagiaires entre 2015 à 2020
+- **Titre** : Évolution des JFS par objectif de formation des stagiaires entre 2015 à 2020
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3508,9 +3446,9 @@ En 2020, l’activité à distance représente 215 671 JFS sur les 1 265 072
 | Formation continue obligatoire | 30 807 | 32 695 | 35 232 | 35 956 | 35 696 | 13 052 |
 | Préparation aux concours et examens | 406 214 | 332 714 | 337 929 | 267 632 | 293 988 | 208 284 |
 | TOTAL | 2 601 691 | 2 576 304 | 2 281 438 | 2 205 865 | 2 534 249 | 1 265 072 |
-<!-- /tableau -->
 
-Source : rapports d’activité du CNFPT.
+- **Source** : rapports d’activité du CNFPT.
+<!-- /tableau -->
 
 #### Répartition des formations du CNFPT par objectifs de formation stagiaires en JFS pour l'année 2020
 
@@ -3555,10 +3493,8 @@ C’est pourquoi le CNFPT a également sollicité un arrêté interministériel,
 
 Les préparations aux concours et examens professionnels du premier semestre 2020 ont toutes été assurées. Pour ce faire, l’établissement a opté en faveur d’une adaptation des modalités en distanciel selon le niveau d’avancement des préparations aux concours et aux examens professionnels et le report des épreuves initialement programmées au premier semestre 2020.
 
-##### Évolution du nombre des stagiaires présents par nature de formation entre 2015 et 2020
-
 <!-- tableau id=p137-t363 pages=137 -->
-Évolution du nombre des stagiaires présents par nature de formation entre 2015 et 2020
+- **Titre** : Évolution du nombre des stagiaires présents par nature de formation entre 2015 et 2020
 
 | Evolution des stagiaires présents | 2015 | 2016 | 2017* | 2018* | 2019* | 2020* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3568,9 +3504,9 @@ Les préparations aux concours et examens professionnels du premier semestre 202
 | Formation continue obligatoire | 10 591 | 10 973 | 11 511 | 12 242 | 13 453 | 4 755 |
 | Préparation aux concours et examens | 139 148 | 129 148 | 130 702 | 127 783 | 152 087 | 105 933 |
 | TOTAL | 1 019 883 | 1 020 964 | 897 602 | 921 525 | 1 077 845 | 576 567 |
-<!-- /tableau -->
 
-Source : rapports d’activité du CNFPT
+- **Source** : rapports d’activité du CNFPT
+<!-- /tableau -->
 
 \2. Accompagner et soutenir les collectivités
 
@@ -3585,10 +3521,8 @@ Le tableau ci-dessous présente la répartition de l’activité du CNFPT par ty
 <!-- p. 138 -->
 <!-- entete-page: 138 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
-##### Répartition de l’activité de formation par type de collectivité en JFS
-
 <!-- tableau id=p138-t131 pages=138 -->
-Répartition de l’activité de formation par type de collectivité en JFS
+- **Titre** : Répartition de l’activité de formation par type de collectivité en JFS
 
 |  | 2020 | Part dans l'activité du CNFPT | Poids des effectifs FPT au 31/12/2017* |
 | --- | --- | --- | --- |
@@ -3606,13 +3540,11 @@ Répartition de l’activité de formation par type de collectivité en JFS
 | Autre | 40 975 | 3,2% | 1,1% |
 | TOTAL | 1 265 072 | 100,0% | 100,0% |
 
-* Source : rapport d’activité du CNFPT 2020, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autre : autres établissements publics et hors FPT
+- **Note** : * Source : rapport d’activité du CNFPT 2020, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autre : autres établissements publics et hors FPT
 <!-- /tableau -->
 
-##### Répartition de l’activité de formation par catégorie en JFS
-
 <!-- tableau id=p138-t447 pages=138 -->
-Répartition de l’activité de formation par catégorie en JFS
+- **Titre** : Répartition de l’activité de formation par catégorie en JFS
 
 |  | 2020 | Part dans l'activité du CNFPT › Global | Part dans l'activité du CNFPT › Hors autre | Poids des effectifs FPT au 31/12/2017* hors emplois aidés |
 | --- | --- | --- | --- | --- |
@@ -3621,17 +3553,15 @@ Répartition de l’activité de formation par catégorie en JFS
 | C | 788 107 | 62,3% | 70,5% | 75,5% |
 | Autre | 146 458 | 11,6% |  |  |
 | TOTAL | 1 265 072 | 100,0% | 100,0% | 99,1% |
-<!-- /tableau -->
 
-Source : rapport d’activité du CNFPT 2020, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autre : emplois aidés et inconnus
+- **Source** : rapport d’activité du CNFPT 2020, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autre : emplois aidés et inconnus
+<!-- /tableau -->
 
 <!-- p. 139 -->
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 139 -->
 
-##### Répartition de l’activité de formation par filière (titulaires) en JFS
-
 <!-- tableau id=p139-t143 pages=139 -->
-Répartition de l’activité de formation par filière (titulaires) en JFS
+- **Titre** : Répartition de l’activité de formation par filière (titulaires) en JFS
 
 |  | 2020 | Part dans l'activité du CNFPT | Poids des effectifs FPT au 31/12/2017* |
 | --- | --- | --- | --- |
@@ -3648,9 +3578,9 @@ Répartition de l’activité de formation par filière (titulaires) en JFS
 | Contractuels, emplois aidés, autre | s 483 677 |  |  |
 | Sous-total titulaires | 781 394 | 100,0% | 100,0% |
 | TOTAL | 1 265 072 |  |  |
-<!-- /tableau -->
 
-Source : rapport d’activité du CNFPT 2020, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autres : titulaires sans filière, contractuels, emplois aidés, inconnus Avec la crise sanitaire, la répartition de l’activité, par type de collectivité, catégorie ou filière, est globalement conforme avec les années précédentes. La surreprésentation des sapeurs-pompiers professionnels et des SDIS est due à une activité en préparation aux concours uniquement à distance.
+- **Source** : rapport d’activité du CNFPT 2020, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autres : titulaires sans filière, contractuels, emplois aidés, inconnus Avec la crise sanitaire, la répartition de l’activité, par type de collectivité, catégorie ou filière, est globalement conforme avec les années précédentes. La surreprésentation des sapeurs-pompiers professionnels et des SDIS est due à une activité en préparation aux concours uniquement à distance.
+<!-- /tableau -->
 
 Pour la formation continue, l’évolution de l’activité par champ d’action public local entre 2019 et 2020 se répartit comme suit :
 
@@ -3698,10 +3628,8 @@ OPCA de la fonction publique hospitalière,  l’ANFH est agréée par le Minist
 <!-- p. 141 -->
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 141 -->
 
-##### Chiffres clés de la formation des agents relevant de la fonction publique hospitalière en 2020 (source : données d’activité 2020 de l’ANFH complétées des données de l’Assistance Publique-Hôpitaux de Paris)
-
 <!-- tableau id=p141-t180 pages=141 -->
-Chiffres clés de la formation des agents relevant de la fonction publique hospitalière en 2020 (source : données d’activité 2020 de l’ANFH complétées des données de l’Assistance Publique-Hôpitaux de Paris)
+- **Titre** : Chiffres clés de la formation des agents relevant de la fonction publique hospitalière en 2020 (source : données d’activité 2020 de l’ANFH complétées des données de l’Assistance Publique-Hôpitaux de Paris)
 
 |  | ANFH 2020 | AP-HP 2020 |
 | --- | --- | --- |
@@ -3790,16 +3718,16 @@ Les données AP-HP comprennent les agents financés dans le cadre des EP par l�
 ##### 1.4. Les professions non salariées
 
 <!-- tableau id=p144-t175 pages=144 -->
-Le tableau suivant permet d’apprécier l’activité des Fonds d’assurance formation des travailleurs non-salariés sur l’année 2020 :
+- **Titre** : Le tableau suivant permet d’apprécier l’activité des Fonds d’assurance formation des travailleurs non-salariés sur l’année 2020 :
 
 | Fonds › Professions principales | AFDAS Artistes Auteurs › Artistes auteurs | AGEFICE › Commerçants et dirigeants non-salariés du commerce, de l’industrie et des services | OCAPIAT Pêche et cultures marines › Pêche et cultures marines | FAF PM › Professions médicales | FIF PL › Professions libérales | VIVEA › Exploitants agricoles Chefs d’exploitation forestière | FAFCEA › Artisans et chefs d’entreprise | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de stagiaires | 3 454 | 71 050 | 432 | 41 008 | 118 506 | 149 095 | 50 203 | 433 748 |
 | Nombre d'heure-stagiaires | 231 072 | 1 871 681 | 14 573 | 198 015 | 2 757 820 | 1 776 442 | 853 185 | 7 702 788 |
 | Coût des formations (en millions d'euros) | 7,0 | 78,7 | 0,2 | 15,4 | 86,3 | 45,7 | 22,2 | 255,6 |
-<!-- /tableau -->
 
-Sources : états statistiques et financiers des FAF au titre de l’année 2020. Les caractéristiques des formations financées par les FAF mentionnés dans le tableau supra sont les suivantes :
+- **Source** : états statistiques et financiers des FAF au titre de l’année 2020. Les caractéristiques des formations financées par les FAF mentionnés dans le tableau supra sont les suivantes :
+<!-- /tableau -->
 
 - les actions de formation sont toujours courtes. Ainsi, 92 % des actions de formation en 2019 sont de moins de 60 heures. Les actions de moins de 10 heures représentent 34 % des actions de formation ;
 
@@ -3822,7 +3750,7 @@ Les entrées en formation ont été diversement affectées par la crise sanitair
 <!-- entete-page: 146 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
 <!-- tableau id=p146-t096 pages=146 -->
-Tableau 1 : nombre de formations suivies par des personnes en recherche d’emploi en 2020 par commanditaire de la formation
+- **Titre** : Tableau 1 : nombre de formations suivies par des personnes en recherche d’emploi en 2020 par commanditaire de la formation
 
 |  | Conseils Régionaux | Pôle emploi | POEC(1) | État (2) | Opco | Financement par le stagiaire | CPF Autonome (3) | Autres (4) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3865,7 +3793,7 @@ Tableau 1 : nombre de formations suivies par des personnes en recherche d’empl
 <!-- entete-page: 148 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
 <!-- tableau id=p148-t155 pages=148 -->
-Tableau 2 : Caractéristiques des personnes en recherche d'emploi entrées en formation entre 2015 et 2020
+- **Titre** : Tableau 2 : Caractéristiques des personnes en recherche d'emploi entrées en formation entre 2015 et 2020
 
 | Caractéristiques des personnes en recherche d’emploi entrées en formation | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3898,9 +3826,9 @@ Tableau 2 : Caractéristiques des personnes en recherche d'emploi entrées en fo
 | › Moins de 6 heures | 34% | 34% | 33% | 34% | 38% | 43% |
 | 6 heures et plus | 66% | 66% | 67% | 66% | 62% | 57% |
 | Total | 100% | 100% | 100% | 100% | 100% | 100% |
-<!-- /tableau -->
 
-Champ : personnes en recherche d’emploi ayant débuté un stage en 2015, 2016, 2017, 2018, 2019 et 2020. Sources : Pôle Emploi, ASP, régions Bretagne, Guyane, Normandie, Nouvelle-Aquitaine, Docapost, Afpa, Urssaf, EPA Guadeloupe Formation ; Traitement Dares (Brest).
+- **Champ** : personnes en recherche d’emploi ayant débuté un stage en 2015, 2016, 2017, 2018, 2019 et 2020. Sources : Pôle Emploi, ASP, régions Bretagne, Guyane, Normandie, Nouvelle-Aquitaine, Docapost, Afpa, Urssaf, EPA Guadeloupe Formation ; Traitement Dares (Brest).
+<!-- /tableau -->
 
 En 2020, la part des femmes dans les personnes en recherche d’emploi entrées en formation devient majoritaire, tandis que celle des jeunes de moins de 26 ans progresse (de 26 à 29 %). La répartition des personnes en termes de diplôme est relativement stable ces dernières années. En tout, 93 % des personnes en recherche d’emploi devenues stagiaires de la formation professionnelle ont été rémunérées ou indemnisées au titre de la formation professionnelle, une part en légère hausse par rapport à 2019. 4 % de stagiaires ont seulement été pris en charge au titre de la protection sociale. 67 % des stagiaires de formation professionnelle ont bénéficié en 2020 de la rémunération des formations de Pôle emploi (RFPE), d’un complément spécifique lorsque ces allocations chômage s’interrompaient au cours de la formation (Rémunération de fin de formation (RFF)) ou de l’allocation de sécurisation professionnelle, soit une baisse de 6 points entre 2019 et 2020. 45 % de ces stagiaires ont suivi des stages commandés par Pôle emploi et 45 % par les Conseils régionaux.
 
@@ -3974,7 +3902,7 @@ Encadré : Le marché national 100% FOAD lancé en mars 2020 au début de la cri
 <!-- entete-page: 154 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2022 -->
 
 <!-- tableau id=p154-t136 pages=154 -->
-Tableau 1 : Formations financées par Pôle emploi
+- **Titre** : Tableau 1 : Formations financées par Pôle emploi
 
 |  | 2015 › Valeur | 2015 › % | 2016 › Valeur | 2016 › % | 2017 › Valeur | 2017 › % | 2018 › Valeur | 2018 › % | 2019 › Valeur | 2019 › % | 2020 › Valeur | 2020 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4023,7 +3951,7 @@ Tableau 1 : Formations financées par Pôle emploi
 | › Adaptation poste de travail (AFPR / POEI) | 51 388 | 21,2% | 73 713 | 14,0% | 78 931 | 21,5% | 83 004 | 21,5% | 84 738 | 17,4% | 66 340 | 20,4% |
 | › Autres | 34 | 0,0% | 913 | 0,2% | 8 131 | 2,2% | 14 229 | 3,7% | 12 177 | 2,5% | 0 | 0,0% |
 
-* Résultats 2020 provisoires
+- **Note** : * Résultats 2020 provisoires
 <!-- /tableau -->
 
 (1) Données définitives, fournies par la Direction Pilotage, Performance et Organisation du travail (source : SISP)
@@ -4038,7 +3966,7 @@ Source : Pôle emploi
 <!-- entete-page: PLF 2022 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 155 -->
 
 <!-- tableau id=p155-t134 pages=155 -->
-Tableau 2 : Formations suivies par les demandeurs d’emploi (tous financeurs)
+- **Titre** : Tableau 2 : Formations suivies par les demandeurs d’emploi (tous financeurs)
 
 |  | 2015 › Nombre | 2015 › % | 2016 › Nombre | 2016 › % | 2017 › Nombre | 2017 › % | 2018 › Nombre | 2018 › % | 2019 › Nombre | 2019 › % | 2020 › Nombre | 2020 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4057,10 +3985,9 @@ Tableau 2 : Formations suivies par les demandeurs d’emploi (tous financeurs)
 | Total des entrées en formation | 518 796 |  | 889 537 |  | 704 072 |  | 725 000 |  | 846 127 |  | 946 428 |  |
 | Total des entrées en formation (hors CPF autonome) | 518 796 |  | 889 537 |  | 704 072 |  | 725 000 |  | 846 127 |  | 631 719 |  |
 
-* Financeur non connu : correspond aux entrées en formation non tracées dans le SI Pôle emploi par une AES (attestation d'entrée en formation), mais identifiées à partir du changement de catégorie du demandeur d'emploi.
+- **Note** : * Financeur non connu : correspond aux entrées en formation non tracées dans le SI Pôle emploi par une AES (attestation d'entrée en formation), mais identifiées à partir du changement de catégorie du demandeur d'emploi.
+- **Source** : Pôle emploi La rémunération de fin de formation En 2011, le Gouvernement et le FPSPP ont décidé de créer un nouveau dispositif, la rémunération de fin de formation (R2F), destiné à assurer un revenu de remplacement aux demandeurs d’emploi suivant une formation dont la durée excède celle de leurs droits à indemnisation au titre de l’assurance chômage. Cette aide est attribuée selon certaines conditions (la formation doit être qualifiante et concerner un métier en tension). Le montant attribué dans le cadre de la R2F est égal au dernier montant journalier de l’ARE formation (AREF) perçu par l’intéressé à la date d’expiration de ses droits à cette allocation et dans la limite de 652,02 € par mois en métropole et dans les DOM. Le plafond est de 580€ pour les formations prescrites et réalisées à Mayotte. Jusqu’en 2018, cette allocation était financée par l’État et le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et versée par Pôle emploi. En 2019, la prise en charge du dispositif est assurée en totalité par l’État compte tenu de la suppression du FPSPP portée par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. A compter de 2020, le financement est assuré par Pôle emploi. En 2020, on dénombre en moyenne 15 900 bénéficiaires en fin de mois par mois, contre 17 200 en 2019. Les montants des prestations versées de 2016 à 2020 sont les suivants :
 <!-- /tableau -->
-
-Source : Pôle emploi La rémunération de fin de formation En 2011, le Gouvernement et le FPSPP ont décidé de créer un nouveau dispositif, la rémunération de fin de formation (R2F), destiné à assurer un revenu de remplacement aux demandeurs d’emploi suivant une formation dont la durée excède celle de leurs droits à indemnisation au titre de l’assurance chômage. Cette aide est attribuée selon certaines conditions (la formation doit être qualifiante et concerner un métier en tension). Le montant attribué dans le cadre de la R2F est égal au dernier montant journalier de l’ARE formation (AREF) perçu par l’intéressé à la date d’expiration de ses droits à cette allocation et dans la limite de 652,02 € par mois en métropole et dans les DOM. Le plafond est de 580€ pour les formations prescrites et réalisées à Mayotte. Jusqu’en 2018, cette allocation était financée par l’État et le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) et versée par Pôle emploi. En 2019, la prise en charge du dispositif est assurée en totalité par l’État compte tenu de la suppression du FPSPP portée par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. A compter de 2020, le financement est assuré par Pôle emploi. En 2020, on dénombre en moyenne 15 900 bénéficiaires en fin de mois par mois, contre 17 200 en 2019. Les montants des prestations versées de 2016 à 2020 sont les suivants :
 
 <!-- tableau id=p155-t583 pages=155 -->
 | En M€ | 2016 | 2017 | 2018 | 2019* | 2020 |
@@ -4112,10 +4039,8 @@ Avec la loi du 5 septembre 2018 pour la liberté de choisir son avenir professio
 
 Ce contexte, combiné avec l'impact négatif de la crise sanitaire expliquent la baisse en 2020 des financements de coûts pédagogiques de formations par l’Agefiph et le Fiphfp. A noter, si le nombre des entrées en formation financées ou cofinancées baisse celui-ci progresse davantage dans les offres de formation de droit commun (Conseil régional, Pôle Emploi…).
 
-##### Données formation des publics spécifiques
-
 <!-- tableau id=p158-t211 pages=158 -->
-Données formation des publics spécifiques
+- **Titre** : Données formation des publics spécifiques
 
 |  | 2018 › Actions de formation* | 2018 › Budget engagé (M€) › Agefiph | 2018 › Budget engagé (M€) › Fiphfp | 2018 › Budget engagé (M€) › Total | 2019 › Actions de formation* | 2019 › Budget engagé (M€) › Agefiph | 2019 › Budget engagé (M€) › Fiphfp | 2019 › Budget engagé (M€) › Total | 2020 › Actions de formation* | 2020 › Budget engagé (M€) › Agefiph | 2020 › Budget engagé (M€) › Fiphfp | 2020 › Budget engagé (M€) › Total | Taux d’évolution 2019-2020 › Actions de formation* | Taux d’évolution 2019-2020 › Fudget engagé (M€) › Agefiph | Taux d’évolution 2019-2020 › Fudget engagé (M€) › FIPHFP | Taux d’évolution 2019-2020 › Fudget engagé (M€) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4125,9 +4050,9 @@ Données formation des publics spécifiques
 |  |  |  |  |  |  |  |  |  |  |  |  | - |  |  |  |  |
 | - dont contrats prof. primés | 2 396,0 | 8,6 |  |  | 1 648,0 | 4,0 |  |  | 1 040,0 | 2,7 |  | 2,7 | -37% | -34% |  |  |
 | -dont contrat app. primés | 2 567,0 | 7,9 |  |  | 2 401,0 | 4,3 |  |  | 2 500,0 | 5,1 |  | 5,1 | 4% | 20% |  |  |
-<!-- /tableau -->
 
-Sources : Agefiph
+- **Source** : Agefiph
+<!-- /tableau -->
 
 * bénéficiaires
 
@@ -4287,10 +4212,8 @@ La loi n’a en revanche pas remis en cause les deux types d’enregistrement au
 
 L’exigence de qualité voulue par la loi du 5 septembre 2018 qui se traduit par un taux de rejet des dossiers en commission de 45% pour le RNCP et 80 % pour le RS et l’effort de rationalisation du nombre de fiches, en particulier dans le domaine de l’enseignement supérieur, ont permis une baisse significative du nombre de certifications professionnelles enregistrées dans le RNCP : 4 965 certifications professionnelles étaient enregistrées au 1er juillet 2021 contre 9 011 au 1er janvier 2019. Après une année 2019 marquée par une appropriation des nouveaux critères d’enregistrement, l’année 2020 a permis de constater une amélioration de la qualité des demandes d’enregistrement dans le RNCP avec une meilleure adéquation aux besoins en compétences du marché du travail.
 
-##### Nombre de certifications professionnelles actives enregistrées dans le RNCP (au 20 septembre 2020)
-
 <!-- tableau id=p165-t268 pages=165 -->
-Nombre de certifications professionnelles actives enregistrées dans le RNCP (au 20 septembre 2020)
+- **Titre** : Nombre de certifications professionnelles actives enregistrées dans le RNCP (au 20 septembre 2020)
 
 |  |  |
 | --- | --- |
@@ -4332,7 +4255,7 @@ En 2020, environ 42 000 candidats ont déposé un dossier de recevabilité en vu
 Cette baisse des candidats recevables, présentés et reçus est portée par les deux ministères qui certifient le plus via la VAE : le ministère de l’Education Nationale et le ministère chargé de la Santé et des Affaires Sociales. Le ministère de la Santé et des Affaires Sociales a subi une baisse très importante du nombre de candidats recevables entre 2019 et 2020 (près de 5 000 candidats en moins soit une baisse de 30 %), dénotant une attractivité moindre du dispositif en cette année de crise. Le nombre de candidats présentés en jury baisse également de 25 %, ce qui s’explique sans doute plus par les difficultés d’organisation des sessions en raison des conditions sanitaires, que par une répercussion du plus faible nombre de candidats recevables (la préparation à l’examen durant en général plusieurs mois). En conséquence, le nombre de candidats reçus diminue également de 20 % malgré un taux de réussite en légère hausse (45 % contre 42 % en 2019). Le ministère de l’Education Nationale subit également une baisse de plus de 5 000 candidats recevables entre 2019 et 2020 (baisse de 20 %), et une baisse des candidats reçus qui tombe à environ 10 500, contre 12 500 l’année précédente (baisse de 15 %). Ce ministère reste néanmoins le principal pourvoyeur de certifications, concentrant plus de la moitié des candidats et des certifications. Les données du ministère de l’enseignement supérieur et de la recherche, qui était en 2019 le troisième ministère certificateur par VAE en nombre de reçus, ne sont pas disponibles pour 2020 et ont été estimées en appliquant l’évolution moyenne des autres ministères entre 2019 et 2020. Le ministère de l’Emploi, qui avait connu une forte baisse de candidats reçus en 2018 et 2019, retrouve de la stabilité en 2020 avec une très légère baisse de 4% de candidats reçus. Le nombre de candidats recevables baisse cependant de façon plus importante (baisse de 23 %), ce qui laisse supposer que le nombre de reçus devrait à nouveau diminuer l’an prochain.
 
 <!-- tableau id=p167-t532 pages=167 -->
-Candidats à la VAE dans les différents ministères certificateurs
+- **Titre** : Candidats à la VAE dans les différents ministères certificateurs
 
 | Candidats à la VAE dans les différents ministères certificateurs | Nombre de candidats recevables › 2019 | Nombre de candidats recevables › 2020 | Nombre de candidats recevables › Evolution 2019/2020 | Nombres de candidats présentés en jury › 2019 | Nombres de candidats présentés en jury › 2020 | Nombres de candidats présentés en jury › Evolution 2019/2020 | Nombres de candidats reçus avec la certification complète › 2019 | Nombres de candidats reçus avec la certification complète › 2020 | Nombres de candidats reçus avec la certification complète › Evolution 2019/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4346,9 +4269,9 @@ Candidats à la VAE dans les différents ministères certificateurs
 | Ministère de la culture | 640 | 168 | -74% | 403 | 394 | -2% | 206 | 209 | 1% |
 | Ministère de l'écologie | 81 | 226 | 179% | 117 | 403 | 244% | 43 | 61 | 42% |
 | Ensemble des ministères certificateurs | 55 447 | 41 759 | -25% | 36 094 | 29 741 | -18% | 21 888 | 18 286 | -16% |
-<!-- /tableau -->
 
-Source : ministères certificateurs – traitement Dares
+- **Source** : ministères certificateurs – traitement Dares
+<!-- /tableau -->
 
 (1) Les données 2020 du ministère de l'enseignement supérieur sont estimées à partir des données 2019 auxquelles ont été appliquée l'évolution 2019/2020 moyenne des autres ministères. En effet l'enquête annuelle qui permettait les remontées d'information du ministère de l'enseignement supérieur est désormais une enquête bi-annuelle.
 
@@ -4631,11 +4554,10 @@ En 2019, 111 groupements d’établissements et 30 GIP FCIP (Groupement d’int�
 | DROM DROM |  |  | 11,9 |  | 66,4 |  | 11,4 |  |
 | France métro + Drom |  | France métro + | 545,2 |  | 64,4 |  | 378,7 |  |
 |  |  | Drom |  |  |  |  |  |  |
+
+- **Champ** : France métropolitaine + DOM (y compris Mayotte), réseau des Greta et des GIP-FCIP.
+- **Source** : MENJ-MESRI-DEPP/ Enquête n° 63 "Bilan des actions de formation continue du réseau des Greta". Réf. : Note d'information, n°21.28 © DEPP
 <!-- /tableau -->
-
-Champ : France métropolitaine + DOM (y compris Mayotte), réseau des Greta et des GIP-FCIP.
-
-Sources : MENJ-MESRI-DEPP/ Enquête n° 63 "Bilan des actions de formation continue du réseau des Greta". Réf. : Note d'information, n°21.28 © DEPP
 
 <!-- p. 181 -->
 <!-- entete-page: PLF 2022 LES ORGANISMES DE FORMATION Formation professionnelle 181 -->
@@ -4834,16 +4756,16 @@ Conformément à l’article 1609 quinvicies du code général des impôts, la c
 <!-- /tableau -->
 
 <!-- tableau id=p190-t291 pages=190 -->
-L’activité de contrôle de la CSA sur 3 ans est la suivante :
+- **Titre** : L’activité de contrôle de la CSA sur 3 ans est la suivante :
 
 | Contrôles engagés | Nombre de dossiers | Assiette contrôlée en € |
 | --- | --- | --- |
 | 2018 | 328 | 19 646 229 |
 | 2019 | 262 | 22 190 518 |
 | 2020 | 265 | 23 468 170 |
-<!-- /tableau -->
 
-Source : Système d’information des services régionaux de contrôle Les contrôles terminés en 2020 ont donné lieu à 22 décisions préfectorales de versement au comptable public pour un montant total de 393 408 euros.
+- **Source** : Système d’information des services régionaux de contrôle Les contrôles terminés en 2020 ont donné lieu à 22 décisions préfectorales de versement au comptable public pour un montant total de 393 408 euros.
+<!-- /tableau -->
 
 ##### 2.3. Contrôle d’opérations cofinancées par le Fonds social européen
 
@@ -4909,7 +4831,7 @@ Au 31 décembre 2020, on comptait 7.553 organismes de formation certifiés quali
 ##### 1. OPCO collecte sur la masse salariale 2020
 
 <!-- tableau id=p196-t151 pages=196 -->
-en million d'euros
+- **Titre** : en million d'euros
 
 |  | Contribution à la formation professionnelle (légale) | Contribution au CPF-CDD | Versements volontaires | Contributions conventionnelles | TOTAL Collecte contributions à la formation professionnelle continue | Part de chaque OPCO | Taxe d'apprentisssage | Contribution supplémentaire à l'apprentissage -CSA- | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

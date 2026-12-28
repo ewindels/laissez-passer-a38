@@ -28,7 +28,6 @@ errata: []
 ##### Février 2022
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ## Sommaire
 
@@ -70,7 +69,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 <!-- sommaire -->
 - III - DES FRAIS DE GESTION POUVANT ENCORE ÊTRE RÉDUITS — p. 49
@@ -93,7 +91,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ## Procédures et méthodes
 
@@ -113,7 +110,6 @@ La Cour des comptes a été saisie par le président de la commission des financ
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Des questionnaires ont été envoyés à la direction générale de l’énergie et du climat (DGEC) et
 
@@ -124,7 +120,6 @@ Le projet de rapport a été délibéré, le 14 janvier 2022 par la deuxième ch
 Le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, Mme Camby, rapporteure générale du comité, MM. Morin, Andréani, Mme Podeur, MM. Charpy, Gautier, Mme Démier et M. Bertucci, présidents de chambre, MM. Martin, Meddah, Lejeune, Advielle, Mmes Bergogne et Renet, présidents de chambre régionale des comptes, ainsi que Mme Hirsch, Procureure générale, a été consulté sur ce rapport le 25 janvier 2022. Le Premier président a approuvé la transmission du rapport au Parlement le 17 février 2022.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ## Synthèse
 
@@ -142,7 +137,6 @@ Par ailleurs, les tarifs sociaux reposaient sur l’éligibilité à certaines a
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Le chèque énergie s’appuie quant à lui sur un critère unique, fondé sur le revenu des ménages, ce qui concentre ses bénéficiaires sur les deux premiers déciles de revenus. Son taux d’usage1 atteint environ 80 %.
 
@@ -163,7 +157,6 @@ Sous le pilotage du ministère de la transition écologique, la gestion du dispo
 [^1]: 1 Rapport entre le nombre de chèques effectivement utilisés et le nombre de chèques envoyés aux bénéficiaires.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 SYNTHÈSE
 
@@ -189,7 +182,6 @@ Enfin, le fait que le chèque puisse financer de façon indiscriminée tout type
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### La clarification des objectifs pourrait guider la refondation de ce dispositif
 
@@ -204,7 +196,6 @@ Si le législateur souhaitait aller au-delà d’une évolution paramétrique du
 - soit le recentrer sur son objectif initial, la lutte contre la précarité énergétique ; ciblée sur les seuls ménages en situation de précarité énergétique, l’aide pourrait ainsi être augmentée à coût global constant et son effet sur la réduction de la précarité serait alors accru.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ## Recommandations
 
@@ -219,7 +210,6 @@ Si le législateur souhaitait aller au-delà d’une évolution paramétrique du
 \5. Supprimer la possibilité d’utiliser le chèque énergie pour financer des travaux d’efficacité énergétique (DGEC, ASP, 2022).
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ## Introduction
 
@@ -237,7 +227,6 @@ Les dispositifs de lutte contre la précarité énergétique sont nombreux et va
 
 <!-- p. 14 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Royaume-Uni :
 
@@ -272,7 +261,6 @@ Le présent rapport a pour objet d’évaluer l’efficacité du dispositif, la 
 Ses deux premières parties débouchent sur des recommandations qui aménagent le dispositif existant : la première se concentre sur les progrès et limites du chèque énergie par rapport aux tarifs sociaux de l’énergie, la deuxième sur sa gestion opérationnelle et financière. Au-delà des possibles améliorations du dispositif actuel, la troisième partie met en évidence une perte de cohérence par rapport aux objectifs initiaux ; la Cour suggère en conséquence de reconsidérer ces derniers en esquissant trois scénarios.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 # Un dispositif de lutte contre la précarité énergétique
 
@@ -292,7 +280,6 @@ En 2007, les principaux candidats à l’élection présidentielle ont signé le
 
 <!-- p. 16 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 À la suite de ces travaux, la loi de finances pour 2010 a prévu un dispositif de taxe carbone et de chèque vert7. Mais ce dernier a été annulé par le Conseil constitutionnel8. Le Gouvernement a ensuite renoncé à ce projet.
 
@@ -305,7 +292,6 @@ En juillet 2013, le chèque énergie a été proposé dans le cadre du débat na
 [^6]: 6 Rapport du groupe de travail Précarité énergétique, rédigé dans le cadre du Plan Bâtiment Grenelle à la demande de la secrétaire d’État à l’écologie, par MM. Alain de Quero et Bertrand Lapostolet, et présenté par M. Philippe Pelletier, 15 décembre 2009. 7 Compensation forfaitaire prenant la forme d’un crédit d’impôt versé lorsque les ménages ne paient pas l’impôt sur le revenu. Pour 2010, le crédit d’impôt individuel est calculé pour atteindre 46 € en milieu urbain, 61 € en milieu rural, auxquels s’ajoutent 10 € par personne à charge (article 9 du PLF 2010 adopté le 18 décembre 2009). 8 Essentiellement parce que « l’importance [des exonérations touchant les gros émetteurs] était contraire à l’objectif de lutte contre le réchauffement climatique et créait une rupture caractérisée de l’égalité devant les charges publiques ». Décision n° 2009-599 DC du 29 décembre 2009 relative à la loi de finances pour 2010. 9 Médiateur national de l’énergie, Rapport d’activité 2011. 10 Médiateur national de l’énergie, Rapport d’activité 2012. 11 Proposition de loi n° 509 visant à instaurer un chèque énergie, déposée le 12 décembre 2012 par M. Yves Jégo. Ce chèque était proposé sous deux formes : d’une part, un chèque énergie d’une valeur faciale de 100 € par mois, à destination des salariés, dont 40 à 60 % pris en charge par l’employeur (sur le modèle du titre-restaurant) ; d’autre part, un chèque énergie à vocation sociale alloué par les collectivités locales aux personnes rencontrant des difficultés sociales et en situation de précarité énergétique (avec une valeur faciale à moduler en fonction de la situation économique et sociale des bénéficiaires). L’exposé des motifs était très succinct. 12 Il s’agissait de l’une des les six actions recommandées face à la précarité énergétique, l’un des 15 enjeux identifiés par le rapport. Cf. Synthèse du débat national sur la transition énergétique, 18 juillet 2013.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
@@ -331,7 +317,6 @@ Le TPN était financé directement par les consommateurs d’électricité, par 
 
 <!-- p. 18 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Le premier audit, réalisé par l’Ademe en 201317, a proposé des mesures immédiates pour maximiser le nombre de bénéficiaires, améliorer la gestion opérationnelle et revaloriser les montants d’aides. Ce n’est qu’en complément de ces mesures qu’il recommandait la création d’un chèque énergie, sans proposer qu’il remplace les tarifs sociaux. Ces orientations étaient présentées comme « en phase avec la création d’un véritable bouclier énergétique, tel que préconisé par les recommandations du Conseil national du débat national sur la transition énergétique » (cf. annexe 6).
 
@@ -343,24 +328,21 @@ Elle préconisait de concentrer le chèque sur les populations les plus fragiles
 
 Elle envisageait de couvrir ainsi 4 millions de ménages pour un coût total de 500 M€, équivalent au coût qui aurait été celui de la loi du 15 avril 2013 si elle avait atteint sa cible théorique de 4 millions de foyers. La réforme devait ainsi permettre à 1,2 million de ménages de percevoir l’aide pour la première fois. Le rapport proposait trois tranches :
 
-###### Tableau n° 1 : barème du chèque énergie proposé par l’audit de 2014
-
 <!-- tableau id=p018-t568 pages=18 -->
-Tableau n° 1 : barème du chèque énergie proposé par l’audit de 2014
+- **Titre** : Tableau n° 1 : barème du chèque énergie proposé par l’audit de 2014
 
 | RFR/UC | < 5 776 € | 5 576 € à 6 627 € | 6 627 € à 7 373 € |
 | --- | --- | --- | --- |
 | Montant par unité de consommation (UC) | 119,60 € | 66,80 € | 32,50 € |
 | Montant par ménage | 150 € | 100 € | 50 € |
 | Population (millions de personnes) | 2,8 | 0,6 | 0,6 |
-<!-- /tableau -->
 
-Source : IGF, CGEDD, Igas, 2014
+- **Source** : IGF, CGEDD, Igas, 2014
+<!-- /tableau -->
 
 [^17]: 17 Ademe, Rapport d’audit sur les tarifs sociaux de l’énergie, 2013. 18 CGEDD, IGF, Igas, Dispositif d’aide au paiement de la facture d’énergie des ménages, 2014 (non publié).
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
@@ -380,7 +362,6 @@ Il ressort de ces différentes prises de position que l’objectif principal du 
 
 <!-- p. 20 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 #### D - Une étude d’impact sommaire peu prise en compte
 
@@ -401,7 +382,6 @@ L’étude d’impact précise que c’est conformément aux recommandations de 
 [^28]: 28 Cf. article 60 du projet de loi relatif à la transition énergétique pour la croissance verte.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
@@ -437,7 +417,6 @@ La LTECV en fixe les principales caractéristiques :
 
 <!-- p. 22 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Des détails sur le dispositif et le « parcours utilisateur » figurent en annexes 2 et 3.
 
@@ -449,10 +428,8 @@ La valeur faciale du chèque a été augmentée de 50 € à partir de 2019, pou
 
 Par ailleurs, le Gouvernement a annoncé, le 16 septembre 2021, le versement d’un chèque énergie exceptionnel de 100 € pour tous les bénéficiaires de la campagne 2021. Ce chèque additionnel a été envoyé automatiquement aux ménages concernés en décembre 2021.
 
-###### Tableau n° 2 : montant du chèque énergie en euros, par tranches de revenu fiscal de référence (RFR) par unité de consommation (UC)
-
 <!-- tableau id=p022-t424 pages=22 -->
-Tableau n° 2 : montant du chèque énergie en euros, par tranches de revenu fiscal de référence (RFR) par unité de consommation (UC)
+- **Titre** : Tableau n° 2 : montant du chèque énergie en euros, par tranches de revenu fiscal de référence (RFR) par unité de consommation (UC)
 
 |  | Taille | Revenu fiscal de référence par unité de consommation | Revenu fiscal de référence par unité de consommation | Revenu fiscal de référence par unité de consommation | Revenu fiscal de référence par unité de consommation |
 | --- | --- | --- | --- | --- | --- |
@@ -468,14 +445,13 @@ Tableau n° 2 : montant du chèque énergie en euros, par tranches de revenu fis
 | › À partir de 2021 | 1 UC | 194 | 146 | 98 | 48 |
 | › | 1 < UC < 2 | 240 | 176 | 113 | 63 |
 | › | 2 UC ou plus | 277 | 202 | 126 | 76 |
-<!-- /tableau -->
 
-Source : arrêtés ministériels
+- **Source** : arrêtés ministériels
+<!-- /tableau -->
 
 [^32]: 32 La dernière campagne s’appuyant sur ce critère aura lieu en 2023. Pendant la phase de transition antérieure à cette date, les dégrèvement progressifs et exonérations croissantes n’empêchent pas le recours à ce critère. Pour les campagnes à partir de 2024, la DGEC et la DGFiP travaillent actuellement sur différents scénarios. Aucune nouvelle méthode n’a, à ce stade, été décidée. 33 La première personne du ménage compte pour une UC, la deuxième pour 0,5 UC, les suivantes pour 0,3 UC. Ces valeurs sont réduites de moitié pour les enfants mineurs en résidence alternée au domicile de chacun des parents. 34 Somme des revenus fiscaux de référence des contribuables ayant la disposition ou la jouissance du local. 35 Note de la DGEC au cabinet en date du 7 juin 2018.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
@@ -499,7 +475,6 @@ Enfin, à partir de 2021, l’usage du chèque énergie a été étendu aux bén
 
 <!-- p. 24 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 #### B - Des droits connexes et des protections spécifiques
 
@@ -532,7 +507,6 @@ Conformément à la LTECV, le chèque énergie a d’abord été expérimenté d
 [^43]: 43 L’interruption complète pendant la période hivernale est quant à elle interdite pour tous les clients, et non seulement pour les bénéficiaires du chèque énergie. 44 Ses principaux résultats sont les suivants. En 2016, un total de 173 143 chèques a été envoyé, dont 134 997 ont été utilisés, soit un taux d’utilisation de 78 %. À titre de comparaison, il y avait 131 190 bénéficiaires des tarifs sociaux dans ces départements sur les 12 mois précédents. En 2017, moins de chèques ont été envoyés (165 956, soit 4 % de moins) en raison de l’évolution des revenus des ménages. Le taux d’utilisation a été nettement plus faible qu’en 2016 (64 %, soit 106 206 chèques utilisés) mais les chiffres alors disponibles ne couvraient que le premier semestre 2017.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
@@ -540,10 +514,8 @@ UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPAL
 
 La généralisation du chèque énergie est entrée en application au 1er janvier 2018, date limite prévue par la LTECV. Elle a entraîné la suppression à cette date des tarifs sociaux de gaz (TSS) et d'électricité (TPN). Cette généralisation s’est traduite par l’attribution du chèque énergie à 3,6 millions de bénéficiaires. Les personnes aux revenus les plus faibles (moins de 5 600 €) ont alors concentré 82 % de l’aide totale (cf. tableau suivant).
 
-###### Tableau n° 3 : campagne 2018 (hors résidences sociales)
-
 <!-- tableau id=p025-t227 pages=25 -->
-Tableau n° 3 : campagne 2018 (hors résidences sociales)
+- **Titre** : Tableau n° 3 : campagne 2018 (hors résidences sociales)
 
 | Revenu fiscal de référence par unité de consommation (en €) | Nombre de bénéficiaires | Répartition (%) | Montant total d’aide distribuée (€) | Répartition | Montant moyen (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -551,16 +523,14 @@ Tableau n° 3 : campagne 2018 (hors résidences sociales)
 | 5 600 à 6 699 € | 549 067 | 15 % | 66 075 746 | 12 % | 120,3 |
 | 6 700 à 7 699 € | 560 370 | 16 % | 33 430 011 | 6 % | 59,7 |
 | TOTAL | 3 603 772 | 100 % | 539 730 795 | 100 % | 149,8 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 En 2019, le nombre de bénéficiaires a augmenté de plus deux millions, pour atteindre 5,7 millions, à la suite de la création de la tranche supplémentaire de revenus 7 700 € - 10 699 €. Par ailleurs, la proportion de ménages recevant le chèque est plus élevée dans certains départements du nord, du centre et du sud de la France, ainsi qu’en outre-mer. La carte figurant à la page suivante permet de constater que si la répartition des bénéficiaires est logiquement fortement corrélée avec le niveau de vie des ménages, il n’existe en revanche aucune corrélation avec les conditions météorologiques des différentes régions, alors que celles-ci interviennent de façon importante dans les dépenses énergétiques destinées à assurer le chauffage du logement.
 
-###### Tableau n° 4 : campagne 2019 (hors résidences sociales)
-
 <!-- tableau id=p025-t559 pages=25 -->
-Tableau n° 4 : campagne 2019 (hors résidences sociales)
+- **Titre** : Tableau n° 4 : campagne 2019 (hors résidences sociales)
 
 | Revenu fiscal de référence par unité de consommation (en €) | Nombre de bénéficiaires | Répartition (%) | Montant total d’aide distribuée (€) | Répartition (%) | Montant moyen (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -569,13 +539,12 @@ Tableau n° 4 : campagne 2019 (hors résidences sociales)
 | 6 700 à 7 699 € | 552 120 | 10 % | 60 439 276 | 7 % | 109,5 |
 | 7 700 à 10 699 € | 2 105 638 | 37 % | 125 079 730 | 15 % | 59,4 |
 | TOTAL | 5 686 812 | 100 % | 839 656 190 | 100 % | 147,6 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Carte n° 1 : part des ménages ayant reçu un chèque énergie en 2019, parmi l’ensemble des ménages
 
@@ -590,16 +559,13 @@ La DGEC estime que l’indexation du seuil d’éligibilité sur l’indice des 
 [^45]: 45 Cet indice « catégoriel » permet d’adapter les coefficients budgétaires propres à la catégorie de ménages considérée ; on sait en particulier que les ménages du 1er quintile dépensent en moyenne 20 % de plus en produits alimentaires que l’ensemble des ménages et 60 % de plus en logement. 46 Note au cabinet du 15 janvier 2020.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
 29
 
-###### Tableau n° 5 : campagne 2020
-
 <!-- tableau id=p027-t138 pages=27 -->
-Tableau n° 5 : campagne 2020
+- **Titre** : Tableau n° 5 : campagne 2020
 
 | Revenu fiscal de référence par unité de consommation (en €) | Nombre de bénéficiaires | Répartition | Montant total d’aide distribuée (€) | Répartition | Montant moyen (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -608,16 +574,14 @@ Tableau n° 5 : campagne 2020
 | 6 700 à 7 699 € | 531 383 | 10 % | 58 035 096 | 7 % | 109,2 |
 | 7 700 à 10 699 € | 1 998 187 | 36 % | 118 262 613 | 15 % | 59,2 |
 | TOTAL | 5 483 261 | 100 % | 812 087 393 | 100 % | 148,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEC Note de lecture : dans les colonnes « répartition », les arrondis pratiqués expliquent le total inférieur ou supérieur à 100.
+- **Source** : Cour des comptes à partir des données de la DGEC Note de lecture : dans les colonnes « répartition », les arrondis pratiqués expliquent le total inférieur ou supérieur à 100.
+<!-- /tableau -->
 
 Pour l’exercice 2021, l’arbitrage interministériel consistait à maintenir constant le nombre de bénéficiaires. Pour répondre à cet objectif, le seuil d’éligibilité a été ajusté pour les seules tranches les plus élevées : ainsi, l’arrêté du 24 février 2021 a augmenté de 100 € le plafond de revenu du dispositif, de 10 700 à 10 800 €. En revanche, le plafond de revenu des tranches les plus faibles n’a pas évolué, ce qui aurait dû se traduire par une nouvelle diminution du nombre des bénéficiaires. De façon surprenante, cela n’a pas été le cas : le nombre de bénéficiaires a également augmenté dans les tranches les plus faibles qui n’ont pas été revalorisées. Au total, l’augmentation du nombre de bénéficiaires a été de près de 350 000.
 
-###### Tableau n° 6 : campagne 2021
-
 <!-- tableau id=p027-t444 pages=27 -->
-Tableau n° 6 : campagne 2021
+- **Titre** : Tableau n° 6 : campagne 2021
 
 | Revenus (€) | Nombre de bénéficiaires | Répartition | Montant total d’aide distribuée (€) | Répartition | Montant moyen (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -626,9 +590,9 @@ Tableau n° 6 : campagne 2021
 | 6 700 à 7 699 € | 547 164 | 9 % | 59 805 600 | 7 % | 109,3 |
 | 7 700 à 10 799 € | 2 119 812 | 36 % | 125 311 868 | 14 % | 59,1 |
 | TOTAL | 5 833 082 | 100 % | 864 714 547 | 100 % | 148,2 |
-<!-- /tableau -->
 
-Source : DGEC Note de lecture : dans les colonnes « répartition », les arrondis pratiqués expliquent le total inférieur ou supérieur à 100.
+- **Source** : DGEC Note de lecture : dans les colonnes « répartition », les arrondis pratiqués expliquent le total inférieur ou supérieur à 100.
+<!-- /tableau -->
 
 Les raisons de l’augmentation du nombre de bénéficiaires en 202147 restent à préciser. Selon les expertises en cours menées par la DGEC avec la DGFiP, elle pourrait résulter de l’exonération des heures supplémentaires en 2019, qui n’étaient pas pré-remplies dans la déclaration fiscale. Les déclarants n’auraient pas tous rempli les heures sachant qu’elles étaient exonérées, engendrant ainsi un impact sur le montant de ressources sur lequel sont calculées les prestations familiales. D’après les dernières informations de la DGFiP, pour la déclaration fiscale 2020, les heures supplémentaires devraient être pré-remplies et ainsi revenir à un niveau « normal » en 2022 (hors effet crise sanitaire).
 
@@ -636,7 +600,6 @@ Les raisons de l’augmentation du nombre de bénéficiaires en 202147 restent �
 
 <!-- p. 28 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Cette évolution ponctuelle – et dont les causes doivent encore être confirmées – ne doit pas occulter le fait que l’absence de revalorisation des tranches de revenus les plus faibles, si elle perdure, va se traduire par une diminution du nombre de ménages relevant des premières tranches du barème et recevant à ce titre des chèques d’un montant moyen plus élevé.
 
@@ -657,7 +620,6 @@ Enfin, le montant du chèque énergie est dégressif en fonction du revenu des b
 [^48]: 48 CSPE pour le TPN, CTSS pour le TSS (cf. supra).
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
@@ -679,7 +641,6 @@ Enfin, le nouveau critère du chèque ciblait à l’origine plus efficacement l
 
 <!-- p. 30 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 #### C - Un dispositif de versement plus simple pour l’administration
 
@@ -698,7 +659,6 @@ Le dispositif est plus simple avec le chèque énergie puisque les bénéficiair
 Le montant d’aide moyen du chèque énergie (valeur de l’enveloppe globale divisée par le nombre de bénéficiaires) est resté proche de celui des tarifs sociaux, autour de 150 €. Toutefois, certaines catégories ont vu leur montant d’aide moyen diminuer avec le passage au chèque énergie. En effet, le montant de l’aide reçue peut être très variable d’une situation à l’autre. Dans le cadre des tarifs sociaux, les ménages chauffés au gaz étaient très nettement avantagés par rapport aux ménages utilisant d’autres énergies de chauffage. Avec le chèque énergie, les montants d’aide les plus importants sont concentrés sur les 70 % des ménages aux revenus les plus faibles, puis dégressifs pour les 30 % suivants. Les deux dispositifs prennent en compte la composition familiale des ménages.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
@@ -724,7 +684,6 @@ Il apparaît donc indispensable de mieux estimer de nombre de bénéficiaires po
 
 <!-- p. 32 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 #### B - Une activation des droits associés plus contraignante pour les bénéficiaires
 
@@ -743,23 +702,20 @@ Le ministère de la transition écologique et l’ASP ont mis en place plusieurs
 [^54]: 54 Sensibilisation des têtes de réseaux afin de diffuser l'information (relais sociaux ou associatifs en lien avec les personnes en situation de précarité), invitation des préfets de région notamment à relayer l'information sur les sites internet et les réseaux sociaux des services de l'État, etc. Un kit de communication a été élaboré. Un site internet dédié s'adresse aux bénéficiaires et aux professionnels (https://chequeenergie.gouv.fr). Il fournit des informations et permet d’effectuer un certain nombre de démarches en ligne (utilisation du chèque, pré-affectation, etc.).
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
 35
 
-###### Tableau n° 7 : évolution du taux d’usage
-
 <!-- tableau id=p033-t138 pages=33 -->
-Tableau n° 7 : évolution du taux d’usage
+- **Titre** : Tableau n° 7 : évolution du taux d’usage
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (incomplet) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'utilisation | 79,1 % | 82,6 % | 78,8 % | 80,4 % | 80,64 % | 65,5 % |
-<!-- /tableau -->
 
-Source : DGEC (données au 28 décembre 2021)
+- **Source** : DGEC (données au 28 décembre 2021)
+<!-- /tableau -->
 
 Malgré les efforts entrepris, ce taux d’usage plafonne à 80 %55. Certes, il est plus élevé que celui d’autres aides sociales : par exemple, selon des informations transmises par la direction générale de la cohésion sociale (DGCS), le taux de recours trimestriel moyen à la prime d’activité était de 73 % en effectifs et de 77 % en masses financières en 2016, et le taux de recours au RSA socle de 64 % au dernier trimestre 2010. Mais il demeure nettement inférieur aux objectifs fixés par le MTE lui-même dans les documents budgétaires. Cette stagnation est d’autant plus regrettable que le mécanisme de pré-affectation a commencé à prendre de l’ampleur et aurait dû encourager l’usage du chèque56.
 
@@ -771,7 +727,6 @@ L’accumulation de modalités d’utilisation et d’explications sur les droit
 
 <!-- p. 34 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Parmi les pistes envisageables pour améliorer la connaissance et la compréhension du chèque énergie par les publics concernés, peut être citée la suggestion transmise à la Cour par la direction générale de la cohésion sociale (DGCS), consistant à mettre à profit les dispositifs existant pour lutter contre le non-recours au minima sociaux distribués par la Caisse nationale d’allocations familiales (Cnaf) et la Caisse centrale de la mutualité sociale agricole (CCMSA). Les « Rendez-vous des droits » (Cnaf) et les « Rendez-vous Prestations » (CCMSA) permettent aux allocataires de bénéficier d’une information complète sur les aides sociales existantes, y compris des droits gérés par d’autres organismes, ainsi que d’un examen individuel de leur situation. Comme le propose la DGCS, il pourrait donc être utile que ces rendez-vous soient l’occasion de rappeler l’existence et le fonctionnement du chèque énergie, afin de réduire le taux de non-recours au dispositif.
 
@@ -786,7 +741,6 @@ La proposition de ne pas limiter le chèque énergie au seul paiement des factur
 C’est cette logique qui a été retenue : le chèque énergie peut être converti en chèque travaux pour le financement des dépenses d'amélioration de la qualité environnementale ou de maîtrise de la consommation d'énergie du logement. Les chèques travaux peuvent être cumulés sur une durée maximale de trois ans.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UN DISPOSITIF DE LUTTE CONTRE LA PRÉCARITÉ ÉNERGÉTIQUE À VOCATION PRINCIPALEMENT SOCIALE
 
@@ -800,7 +754,6 @@ Il conviendrait donc de supprimer cette option qui se révèle très peu utilis�
 
 <!-- p. 36 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -825,7 +778,6 @@ Ces constats amènent la Cour à formuler les recommandations suivantes :
 \5. supprimer la possibilité d’utiliser le chèque énergie pour financer des travaux d’efficacité énergétique (DGEC, ASP, 2022).
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 # Une gestion opérationnelle réactive,
 
@@ -843,7 +795,6 @@ L’ASP assure la gestion opérationnelle du dispositif, directement ou par l’
 
 <!-- p. 38 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ### I - Le rôle central de l’ASP dans la gestion opérationnelle du dispositif
 
@@ -864,7 +815,6 @@ Le texte a été modifié tardivement dans la discussion parlementaire, par amen
 [^59]: 59 Amendement n° 717 rectifié, proposé par M. Denis Baupin, rapporteur du titre VIII du projet de loi, adopté en deuxième lecture à l’Assemblée (troisième séance du 21 mai 2015) : Adoption en séance plénière. 60 Ladislas Poniatowski, rapport n° 529 (2014-2015) sur le projet de loi relatif à la transition écologique pour la croissance verte, commission des affaires économiques, déposé le 17 juin 2015.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UNE GESTION OPÉRATIONNELLE RÉACTIVE, UNE AMÉLIORATION PROGRESSIVE DU PILOTAGE DES DÉPENSES, DES ÉCONOMIES RÉALISABLES
 
@@ -890,7 +840,6 @@ Pour les opérations liées à la fabrication et à l’envoi des chèques, mais
 
 <!-- p. 40 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Celui-ci a été choisi sur la base d’un marché public notifié en décembre 2015 pour une durée initiale de trois ans avec possibilité de prolongation jusqu’à cinq ans au maximum. Le prestataire retenu, Worldline, prend en charge directement les prestations informatiques et sous-traite les prestations de fabrication et d’envoi des chèques ainsi que l’assistance utilisateurs. Un nouveau marché a été notifié en décembre 2020, avec le même prestataire.
 
@@ -907,7 +856,6 @@ Le risque de fraude dans l’utilisation des chèques est plus significatif et a
 Pour garantir l’utilisation unique du chèque, l’ASP a modifié, pendant la période d’expérimentation, certaines de ses caractéristiques techniques. Le chèque est désormais imprimé sur un papier sécurisé, non photocopiable (apparition d’un mot latent). Pour garantir son unicité et son authenticité, il dispose d’un code à gratter pour l’utilisation en ligne. Si le code à gratter est découvert, le professionnel peut le refuser. De même, les professionnels peuvent vérifier en ligne la validité du chèque qui leur est remis. Enfin, la remise des chèques à fin de paiement repose sur l’enregistrement dans le système d’information « chèques » des données relatives aux chèques reçus. Cet enregistrement permet, après notamment vérification des numéros de chèque, ainsi que des codes à gratter en cas de remise sur le portail internet (remise dite « télé déposée), de passer les chèques valides du statut « déposé » (statut attribué au moment au moment de la remise des plis à la Poste) au statut « remisé ». Seuls les chèques disposant d’un statut « déposé » peuvent passer au statut « remisé ». La phase de paiement par l’ASP repose sur l’enrôlement régulier du fournisseur dans le système d’information. De même, seuls les chèques correctement remisés pourront passer au statut « demande de
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UNE GESTION OPÉRATIONNELLE RÉACTIVE, UNE AMÉLIORATION PROGRESSIVE DU PILOTAGE DES DÉPENSES, DES ÉCONOMIES RÉALISABLES
 
@@ -937,7 +885,6 @@ Si l’adaptation du cadre contractuel était rendue nécessaire par ces nombreu
 
 <!-- p. 42 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Une nouvelle convention a finalement été signée le 2 juillet 2020 afin de remettre à plat le cadre contractuel entre la DGEC et l’ASP. Elle affirme dans son préambule le double objectif de réussite du dispositif et de maîtrise de la dépense publique.
 
@@ -956,7 +903,6 @@ La création du nouveau dispositif a eu un impact tant sur la maquette budgétai
 La création du chèque énergie s’est caractérisée par un pilotage des crédits parfois tâtonnant, notamment les premières années. Par ailleurs, les évolutions successives du dispositif depuis 2016 ont conduit à une augmentation importante, sur la période, des crédits budgétaires.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UNE GESTION OPÉRATIONNELLE RÉACTIVE, UNE AMÉLIORATION PROGRESSIVE DU PILOTAGE DES DÉPENSES, DES ÉCONOMIES RÉALISABLES
 
@@ -982,14 +928,11 @@ Le tableau ci-dessous montre un décalage important entre les montants inscrits 
 
 <!-- p. 44 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Pour 2021 et 2022, le taux d’usage prévisionnel du chèque énergie reste élevé, à 87,5 %. La DGEC estime pouvoir atteindre ce taux grâce à la montée en puissance de la pré-affectation. S’agissant de la campagne 2021, le taux d’utilisation était de 65,5 % au 4 octobre 2021; il n’est donc pas certain que le taux d’usage atteigne la cible des 87,5 % d’ici la fin de la campagne, en mars 2022. S’agissant des résidences sociales, on note une baisse significative des crédits initiaux qui résulte d’une estimation plus réaliste du nombre de bénéficiaires (70 000 bénéficiaires au lieu de 100 00 en LFI 2021).
 
-###### Tableau n° 8 : crédits prévisionnels et exécutés (CP)
-
 <!-- tableau id=p044-t246 pages=44 -->
-Tableau n° 8 : crédits prévisionnels et exécutés (CP)
+- **Titre** : Tableau n° 8 : crédits prévisionnels et exécutés (CP)
 
 |  | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,9 +944,9 @@ Tableau n° 8 : crédits prévisionnels et exécutés (CP)
 | › Crédits de fonctionnement | 2,7 | 3,2 |  | 2,8 | 13 | 13,6 | 24 | 18,4 | 23 | 21,6 | 22 | 24 |
 | › |  |  | 2 |  |  |  |  |  |  |  |  |  |
 | Total | 28,7 | 22,2 | 28 | 25,4 | 576,4 | 437,6 | 902,8 | 713,0 | 822,1 | 691,1 | 755,8 | 837,5 |
-<!-- /tableau -->
 
-Source : DGEC et PAP 2022
+- **Source** : DGEC et PAP 2022
+<!-- /tableau -->
 
 La non-utilisation des crédits inscrits en loi de finances conduit à leur redéploiement éventuel ou à leur annulation en loi de finances rectificative. Cela a notamment été le cas pour l’exercice 2020, où 211 M€ de crédits du programme 174, résultant des sous-exécution sur les actions de ce programme – dont le chèque énergie – ont été annulés.
 
@@ -1016,7 +959,6 @@ Le CBCM a pointé les incohérences de certaines décisions budgétaires prises 
 D’autres défaillances résultent de l’émission tardive des factures par le prestataire de l’ASP. Ces retards de facturation ont entraîné des décalages importants entre la date de réalisation des prestations, la date de facturation et la date de paiement rendant difficile le suivi de l’exécution des budgets prévisionnels arrêtés dans la convention passée entre la DGEC et l’ASP et ses avenants.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UNE GESTION OPÉRATIONNELLE RÉACTIVE, UNE AMÉLIORATION PROGRESSIVE DU PILOTAGE DES DÉPENSES, DES ÉCONOMIES RÉALISABLES
 
@@ -1038,7 +980,6 @@ Les difficultés constatées en 2017 et 2018 se sont aplanies par la suite. Pour
 
 <!-- p. 46 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 #### C - Une forte variabilité des crédits d’intervention, un impact de la crise sanitaire prévu en 2022
 
@@ -1046,17 +987,15 @@ Les crédits d’intervention correspondent au nombre de chèques émis et à le
 
 Après la généralisation du chèque en 2018, les dépenses ont augmenté de manière importante entre 2018 et 2019 (+ 63 % en exécution), en raison de l’augmentation de 50 € du montant des chèques pour les tranches de revenus déjà bénéficiaires et de la création d’une nouvelle tranche. L’augmentation du montant du chèque figurait dans le PLF 2019. En revanche, l’élargissement du nombre de bénéficiaires a été introduit en cours de discussion parlementaire en réponse à la crise des « gilets jaunes ».
 
-###### Tableau n° 9 : évolution des crédits d’intervention
-
 <!-- tableau id=p046-t298 pages=46 -->
-Tableau n° 9 : évolution des crédits d’intervention
+- **Titre** : Tableau n° 9 : évolution des crédits d’intervention
 
 | M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 (LFI) | 2022 (PLF) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses d'intervention | 19 | 22,6 | 424 | 694,6 | 669,5 | 733,8 | 813,5 |
-<!-- /tableau -->
 
-Source : DGEC et PAP
+- **Source** : DGEC et PAP
+<!-- /tableau -->
 
 Les dépenses d’intervention ont ensuite diminué de 4 % entre 2019 et 2020. Cette diminution résulte de l’absence de revalorisation de la borne supérieure des tranches de revenus éligibles, conduisant à une diminution du nombre de bénéficiaires (- 203 551).
 
@@ -1069,7 +1008,6 @@ Pour 2022, le montant des crédits d’intervention consacrés au chèque énerg
 L’hypothèse d’une augmentation du nombre de bénéficiaires résultant d’une baisse des revenus de l’année 2020 des ménages les moins favorisés apparaît assez crédible. En revanche, celle d’un taux d’usage de 87,5 % semble optimiste, au vu des taux des précédentes campagnes (cf. supra).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UNE GESTION OPÉRATIONNELLE RÉACTIVE, UNE AMÉLIORATION PROGRESSIVE DU PILOTAGE DES DÉPENSES, DES ÉCONOMIES RÉALISABLES
 
@@ -1089,10 +1027,8 @@ De par son caractère inédit, la mise en place du dispositif en 2016/2017 a con
 
 ###### Tableau n° 10 : évolution des crédits d’intervention, des frais de gestion (CP)
 
-###### et du nombre de bénéficiaires
-
 <!-- tableau id=p047-t496 pages=47 -->
-et du nombre de bénéficiaires
+- **Titre** : et du nombre de bénéficiaires
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1101,15 +1037,14 @@ et du nombre de bénéficiaires
 | Bénéficiaires (M) | 0,1 | 0,1 | 2,9 | 4,6 | 4,4 |
 | Frais de gestion/crédits intervention (%) | 17 % | 12,4 % | 3,2 % | 2,6 % | 3,2 % |
 | Frais de gestion/bénéficiaire (€) | 23,36 | 20,30 | 4,77 | 4,01 | 4,89 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 À partir de 2018, les frais de gestion ont continué à augmenter de façon importante, en valeur absolue, sous l’effet de la généralisation et de l’élargissement du dispositif. En revanche, la part relative des frais de gestion par rapport aux crédits d’intervention s’est stabilisée autour de 3 %.
 
 <!-- p. 48 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 #### B - Une comparaison délicate par rapport aux tarifs sociaux
 
@@ -1119,10 +1054,8 @@ Les opérateurs étaient également compensés des frais exposés pour la mise e
 
 Entre 2014 et 2017, les frais de gestion ont représenté entre 14 et 17 M€ par an.
 
-###### Tableau n° 11 : évolution des charges à compenser aux opérateurs au titre des tarifs sociaux
-
 <!-- tableau id=p048-t364 pages=48 -->
-Tableau n° 11 : évolution des charges à compenser aux opérateurs au titre des tarifs sociaux
+- **Titre** : Tableau n° 11 : évolution des charges à compenser aux opérateurs au titre des tarifs sociaux
 
 |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -1132,9 +1065,9 @@ Tableau n° 11 : évolution des charges à compenser aux opérateurs au titre de
 | Frais de gestion/charges totales (%) | 6,0 % | 4,5 % | 3,7 % | 4,0 % |
 | Bénéficiaires (en millions) | 2,5 | 3,2 | 3,2 | 3,0 |
 | Frais de gestion/bénéficiaire (€) | 6,66 | 5,06 | 4,47 | 4,98 |
-<!-- /tableau -->
 
-Source : CRE (délibérations du 15 octobre 2015, du 13 juillet 2016, du 13 juillet 2017, du 12 juillet 2018 ; les chiffres figurant dans le tableau sont issus des annexes relatives aux charges constatées Note : le nombre de bénéficiaires pris en compte dans le tableau correspond au nombre de ménages bénéficiaires du tarif social de l’électricité (TPN).
+- **Source** : CRE (délibérations du 15 octobre 2015, du 13 juillet 2016, du 13 juillet 2017, du 12 juillet 2018 ; les chiffres figurant dans le tableau sont issus des annexes relatives aux charges constatées Note : le nombre de bénéficiaires pris en compte dans le tableau correspond au nombre de ménages bénéficiaires du tarif social de l’électricité (TPN).
+<!-- /tableau -->
 
 La comparaison avec le chèque énergie est difficile, s’agissant de dispositifs très différents dans leurs modalités. Par ailleurs, le nombre de bénéficiaires couvre des situations différentes dans la mesure où les bénéficiaires du tarif spécial gaz pouvaient aussi bénéficier du tarif spécial électricité. Si l’on s’en tient à la part des frais de gestion dans le total des charges supportées par les opérateurs, on constate qu’elle se situe légèrement au-delà de la part actuelle des frais de gestion du chèque énergie.
 
@@ -1143,7 +1076,6 @@ Dans ses délibérations sur les charges de service public, la CRE pointait auss
 Si l’augmentation de la diffusion du chèque énergie a conduit à une augmentation du montant total des frais de gestion, leur part relative dans le total des dépenses a connu une légère diminution. Leur décomposition est également devenue plus précise.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UNE GESTION OPÉRATIONNELLE RÉACTIVE, UNE AMÉLIORATION PROGRESSIVE DU PILOTAGE DES DÉPENSES, DES ÉCONOMIES RÉALISABLES
 
@@ -1165,7 +1097,6 @@ L’assistance utilisateurs (bénéficiaires du chèque et fournisseurs d’éne
 
 <!-- p. 50 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 L’ASP estime que les dépenses consacrées à ce poste devraient diminuer dans les prochaines années grâce à une stabilisation du dispositif permettant une meilleure appropriation par les bénéficiaires mais aussi avec le développement de la pré-affectation qui favorise l’automatisation de l’utilisation du chèque.
 
@@ -1190,7 +1121,6 @@ Même si leur part relative dans les frais de gestion a diminué à partir de 20
 Une grande partie des dépenses engagées sont destinées à garantir l’utilisation effective du chèque. L’assistance utilisateurs accompagne les bénéficiaires pour expliquer le dispositif et leur permettre de l’utiliser de façon autonome. De même, les évolutions successives ont permis de diversifier les modes d’utilisation du chèque (utilisation en ligne, pré-affectation, etc.) pour s’adapter aux besoins et aux pratiques de chacun.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UNE GESTION OPÉRATIONNELLE RÉACTIVE, UNE AMÉLIORATION PROGRESSIVE DU PILOTAGE DES DÉPENSES, DES ÉCONOMIES RÉALISABLES
 
@@ -1220,7 +1150,6 @@ Selon l’ASP, le nouveau marché des prestations externalisées notifié en dé
 
 <!-- p. 52 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Les économies potentielles du nouveau marché reposent sur différents facteurs : changement du mode de facturation du serveur vocal interactif (forfait au lieu de coût unitaire par appel), baisse des coûts unitaires des fournitures et des impressions. Le nouveau bordereau des prix unitaires (BPU) comprend néanmoins des risques d’augmentation : le coût horaire de communication pour l’assistance utilisateurs a été diminué pour des qualités de service usuelle (qualité de service entre 85 % et 90 % de 8h à 20h) mais le BPU prévoit des surfacturations importantes en cas de qualité de service très élevée.
 
@@ -1231,7 +1160,6 @@ La dématérialisation d’une partie des courriers d’envois et de relance pou
 Enfin, en application de l’article 6 de la convention de juillet 2020, la DGEC et l’ASP doivent rédiger un plan d’action annuel « permettant de simplifier et optimiser le dispositif et ainsi d’en diminuer les coûts de gestion ». Ce plan d’action, applicable à l’exercice budgétaire N+1 est en principe partagé avec l’État en septembre N-1 au plus tard. La Cour invite la DGEC et l’ASP à utiliser cet outil pour effectuer une revue des procédures de gestion afin d’identifier les pistes d’économies possibles et les actions à mener pour les concrétiser.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 UNE GESTION OPÉRATIONNELLE RÉACTIVE, UNE AMÉLIORATION PROGRESSIVE DU PILOTAGE DES DÉPENSES, DES ÉCONOMIES RÉALISABLES
 
@@ -1250,7 +1178,6 @@ Les crédits budgétaires consacrés au dispositif ont suivi les évolutions pro
 L’évolution des frais de gestion a suivi les ajustements importants apportés au dispositif les premières années. Il existe sans doute des marges de manœuvre pour optimiser encore ces dépenses. Ainsi, les dépenses consacrées à l’assistance utilisateurs et à la gestion des réclamations ne conduisent pas à une amélioration significative du taux d’usage et sont révélatrices de la complexité du dispositif. Au-delà, les pistes d’économies liées au développement de la pré-affectation, à la renégociation de certains tarifs dans le cadre du nouveau marché passé par l’ASP, et aux engagements de maîtrise de la dépenses pris par l’ASP et la DGEC, restent à concrétiser.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 # Des objectifs à clarifier et à hiérarchiser
 
@@ -1266,7 +1193,6 @@ Ces derniers ne font toujours l’objet d’aucune harmonisation au niveau europ
 
 <!-- p. 56 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Une part de ce phénomène est à relier à la hausse tendancielle des prix de l’électricité à usage domestique depuis une dizaine d’années dans l’UE (cf. graphique suivant).
 
@@ -1285,7 +1211,6 @@ La mesure de la précarité énergétique par l’ONPE
 [^66]: 66 Loi n°2010-788 du 12 juillet 2010 portant engagement national pour l’environnement, dite « loi Grenelle 2 ». 67 Observatoire national de la précarité énergétique (ONPE), Tableau de bord de la précarité énergétique, édition 2020 (2ème semestre), 2021.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1303,7 +1228,6 @@ Source : CGDD, Théma, janvier 2021. Note : le taux d’effort énergétique est
 
 <!-- p. 58 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Les facteurs expliquant cette évolution sont l’augmentation des revenus des ménages et la poursuite de la baisse de la consommation moyenne d’énergie par logement, en lien avec l’amélioration sensible des performances des logements et des équipements de chauffage. La hausse du prix hors taxes de l’énergie freine toutefois le recul de la précarité énergétique (cf. annexe 7).
 
@@ -1318,7 +1242,6 @@ Source : ONPE (2021), à partir du baromètre Énergie-Info du médiateur nation
 Dans les États membres de l’Union européenne, le soutien financier contre les effets de la précarité énergétique se fait surtout à travers le système de protection sociale (35 % des mesures) mais les subventions aux achats d’énergie représentent une proportion à peine inférieure (cf. exemples cités en introduction). S’agissant des mesures de protection du consommateur, elles sont dominées en Europe par les dispositifs prévenant la suspension de la fourniture d’énergie (40 % des mesures). D’autres dispositifs confèrent une responsabilité aux autorités nationales de régulation pour garantir les droits des consommateurs dans leurs relations avec les fournisseurs d’énergie (cf. annexe 7).
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1338,7 +1261,6 @@ Le CGDD estime toutefois nécessaire de compléter ces chiffres en utilisant l�
 
 <!-- p. 60 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 5 : ménages bénéficiaires et coût du chèque énergie
 
@@ -1349,7 +1271,6 @@ Les ménages en situation de précarité énergétique ne bénéficiant pas du c
 [^73]: 73 Part des ménages en situation de précarité énergétique. Ce taux est de 18 % (21 % dans l’actualisation du CGDD d’octobre 2021). 74 NB : les chiffres de ce graphique et de ce tableau résultent de la modélisation effectuée par le CGDD en avril 2021 ; contrairement aux chiffres précédents, ils n’ont pas été actualisés dans la publication Thema du MTE d’octobre 2021 citée plus haut, mais le CGDD a confirmé que les ordres de grandeurs restent pertinents et que le message principal demeure : les ménages en situation de précarité énergétique du troisième décile ne sont très majoritairement pas bénéficiaires du chèque, alors que ceux du premier décile le sont presque tous.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1359,10 +1280,8 @@ DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
 Source : CGDD
 
-###### Tableau n° 12 : précarité énergétique et distribution du taux d’effort énergétique des ménages non bénéficiaires du chèque énergie des trois premiers déciles de revenu
-
 <!-- tableau id=p061-t456 pages=61 -->
-Tableau n° 12 :  précarité énergétique et distribution du taux d’effort énergétique des ménages non bénéficiaires du chèque énergie des trois premiers déciles de revenu
+- **Titre** : Tableau n° 12 :  précarité énergétique et distribution du taux d’effort énergétique des ménages non bénéficiaires du chèque énergie des trois premiers déciles de revenu
 
 | Déciles de revenu total par UC (ménages potentiellement touchés par la précarité énergétique) | Nombre de ménage en précarité énergétique en milliers (avant chèque) (A) | Taux de précarité énergétique en % (avant cheque) | Nombre de ménages bénéficiaires du chèque en milliers | Taux de bénéficiaires du chèque en % | Nombre de ménages n précarité énergétique (avant chèque) et non bénéficiaires du chèque en milliers (B) | Part des ménages non bénéficiaires du chèque parmi les ménages en précarité énergétique (avant chèque) en % (B)/(A) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1370,15 +1289,14 @@ Tableau n° 12 :  précarité énergétique et distribution du taux d’effort �
 | D2 | 816 | 28,9 | 1 690 | 59,9 | 332 | 40,7 |
 | D3 | 508 | 18,0 | 553 | 19,6 | 427 | 84,0 |
 | Trois premiers déciles de revenu total par UC | 3 083 | 36,4 | 5 038 | 59,5 | 765 | 24,8 |
-<!-- /tableau -->
 
-Source : CGDD Note de lecture : le taux de précarité énergétique est la part des ménages en situation de précarité énergétique ; 99 % des ménages du premier décile de revenu total par unité de consommation sont bénéficiaires du chèque énergie, et 62 % des ménages du premier décile sont en précarité énergétique (1,8 million de ménages).
+- **Source** : CGDD Note de lecture : le taux de précarité énergétique est la part des ménages en situation de précarité énergétique ; 99 % des ménages du premier décile de revenu total par unité de consommation sont bénéficiaires du chèque énergie, et 62 % des ménages du premier décile sont en précarité énergétique (1,8 million de ménages).
+<!-- /tableau -->
 
 Le critère d’éligibilité du chèque énergie a le mérite de la simplicité. Mais le fait qu’il ne soit que très indirectement relié à la précarité énergétique oblige à fixer ses paramètres de manière à couvrir une population particulièrement vaste, avec des montants distribués par ménage relativement modestes. Le choix du critère de ressources conduit à envoyer le chèque à des personnes qui ne sont pas en situation de précarité énergétique et, en sens inverse, les seuils retenus de permettent pas de couvrir toutes les personnes en situation de précarité énergétique (cf. supra). Le chèque apparaît donc avant tout comme un dispositif social généraliste, même s’il est ciblé sur les dépenses énergétiques. Maintenir un certain degré de simplicité a impliqué de renoncer à la précision du ciblage.
 
 <!-- p. 62 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 C’était d’ailleurs un risque identifié dès l’audit IGF-CGEDD-Igas de 2014. Ce dernier estimait, à propos du chèque énergie, que « gagnant en visibilité, cette intervention deviendra inévitablement pour l’avenir à la fois sujette à des sollicitations visant à l’augmenter ou à l’étendre, et plus difficile à réformer ». Le rapport insistait sur la nécessité absolue de focaliser l’aide sur la population la plus vulnérable : « il est de première importance de rappeler ici l’un des constats majeurs de cette mission : seule une population réduite, située au bas de l’échelle des revenus, correspondant à peu près à celle du premier décile, est caractérisée simultanément par un comportement de restriction de sa consommation énergétique et par un taux d’effort énergétique hors norme, par rapport au reste de la population, même proche en revenu. C’est cette population spécifique qui semble justifier le chèque énergie ; l’étendre au-delà serait transformer la nature du geste, et entrer dans des logiques de redistribution relevant du soutien au pouvoir d’achat et non d’une aide spécifique à l’énergie domestique, à dimension à la fois sociale et environnementale ».
 
@@ -1391,7 +1309,6 @@ De forts écarts de taux d’effort énergétique existent parmi les ménages b�
 Source : CGDD Note de lecture : l’axe des ordonnées représente les taux d’effort énergétique des déciles de ménages. L’axe des abscisses représente les déciles de la population bénéficiaire du chèque par ordre croissant des taux d’effort individuels.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1407,23 +1324,20 @@ Source : CGDD
 
 De manière générale, la précarité énergétique est d’autant plus forte que les ménages sont de petite taille. En effet, en moyenne, les revenus augmentent beaucoup plus vite avec la taille du ménage que les dépenses énergétiques, ce qui diminue le taux d’effort énergétique (cf. tableau suivant).
 
-###### Tableau n° 13 : taux de précarité énergétique des ménages bénéficiaires du chèque énergie, par taille en unités de consommation (UC) et revenu fiscal de référence (RFR)
-
 <!-- tableau id=p063-t624 pages=63 -->
-Tableau n° 13 : taux de précarité énergétique des ménages bénéficiaires du chèque énergie, par taille en unités de consommation (UC) et revenu fiscal de référence (RFR)
+- **Titre** : Tableau n° 13 : taux de précarité énergétique des ménages bénéficiaires du chèque énergie, par taille en unités de consommation (UC) et revenu fiscal de référence (RFR)
 
 | Taille du ménage | RFR/UC < 5 600 € | 5 600 € ≤ RFR/UC < 6 700 € | 6 700 € ≤ RFR/UC < 7 700 € | 7 700 € ≤ RFR/UC < 10 700 € |
 | --- | --- | --- | --- | --- |
 | 1 UC | 63 % | 57 % | 56 % | 42 % |
 | › 1 < UC < 2 | 67 % | 45 % | 34 % | 27 % |
 | › 2 UC ou plus | 47 % | 27 % | 14 % | 8 % |
-<!-- /tableau -->
 
-Source : CGDD
+- **Source** : CGDD
+<!-- /tableau -->
 
 <!-- p. 64 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Or le barème du chèque énergie prévoit un montant moins élevé pour les ménages de petite taille. Certes, cela n’empêche pas que, au sein d’une même catégorie de revenu, l’impact positif du chèque sur le taux de précarité énergétique des ménages composés d’une seule personne soit plus élevé que pour les ménages de plus grande taille (car le revenu décroît plus vite dans ces ménages par rapport aux ménages de plus grande taille que le montant du chèque). Mais cela soulève malgré tout une question de cohérence dans le barème du chèque énergie.
 
@@ -1438,7 +1352,6 @@ Dans chaque catégorie de revenu, on observe une grande disparité des taux d’
 Ces informations ne sont pas des données observées de manière empirique mais les résultats d’une modélisation qui fournit une estimation de la réalité. L’enseignement principal qui en ressort est la faible précision du ciblage du chèque énergie s’agissant du critère de la précarité énergétique.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1454,14 +1367,12 @@ De nombreuses aides contre la précarité énergétique existent au niveau natio
 
 <!-- p. 66 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 10 : principaux dispositifs de lutte contre la précarité énergétique (2010-2020)
 
 Source : ONPE, 2021
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1493,7 +1404,6 @@ Le caractère fortement dégressif du chèque énergie par rapport aux revenus n
 
 <!-- p. 68 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Mais prenant en compte cette finalité sociale, un premier scénario pourrait consister à augmenter le niveau de bien-être78 des bénéficiaires en rendant l’allocation totalement libre d’emploi, comme le sont par exemple l’allocation de rentrée scolaire ou la prime de Noël.
 
@@ -1512,7 +1422,6 @@ De même, « l’indemnité inflation » d’un montant de 100 € dont le verse
 [^78]: 78 « Bien-être » et « bien-être social » renvoient ici à leur signification dans l’analyse micro-économique standard. 79 La prime de Noël est versée par les Caf, la MSA ou Pôle Emploi selon les cas. La prime de rentrée scolaire est versée par les Caf et la MSA.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1548,7 +1457,6 @@ Toutefois, les décisions combinées, à la suite du mouvement des « gilets jau
 
 <!-- p. 70 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Une voie d’évolution serait ainsi de refaire du chèque énergie un instrument – parmi d’autres le cas échéant – de compensation d’une augmentation de la taxation carbone, comme le rapport du Conseil des prélèvements obligatoires de 2019 sur « la fiscalité environnementale au défi du changement climatique » l’avait évoqué, en soulignant tout à la fois l’importance d’une trajectoire carbone en termes d’efficacité contre le changement climatique, et ses conséquences fortes pour certaines catégories de personnes. Son montant pourrait ensuite évoluer au fur et à mesure de l’augmentation de la taxation du carbone, les recettes issues de cette dernière étant alors pour partie utilisées à cette fin.
 
@@ -1567,7 +1475,6 @@ Ce scénario présenterait plusieurs avantages, selon les modalités qui seraien
 - sa mise en œuvre pourrait entraîner une réduction des émissions de gaz à effet de serre en même temps que celle de la précarité énergétique.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1593,7 +1500,6 @@ Un recentrage du dispositif sur la base du TEE aurait pour effet de faire rentre
 
 <!-- p. 72 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 En sens inverse, comme la cible actuelle du chèque énergie est plus large que celle des ménages en situation de précarité énergétique, ce sont près de 2 millions de ménages qui sortiraient du dispositif si on appliquait le critère du taux d’effort sur les trois premiers déciles par UC (cf. supra).
 
@@ -1616,7 +1522,6 @@ Dans sa modélisation citée supra, le CGDD a estimé les montants annuels de ch
 Parmi les dispositions favorisant de façon simple un meilleur ciblage il serait utile d’examiner la possibilité de moduler, par commune de résidence, le montant de l’aide selon les rigueurs du climat en s’appuyant sur les relevés de température moyennes de Météo France. En effet, ces données ont un impact direct sur le volume de consommation d’énergie domestique nécessaire au chauffage du logement, étant rappelé que le principe d’égalité n’emporte pas nécessairement un traitement uniforme lorsque les personnes concernées ne se trouvent pas dans une même situation.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1646,7 +1551,6 @@ Ce scénario présenterait les avantages suivants :
 
 <!-- p. 74 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Il présenterait les inconvénients suivants :
 
@@ -1659,7 +1563,6 @@ Il présenterait les inconvénients suivants :
 - enfin, effet inévitable du ciblage, il entraînerait une diminution importante du nombre de personnes bénéficiant du chèque énergie, y compris dans les tranches de revenus les plus faibles.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 DES OBJECTIFS À CLARIFIER ET À HIÉRARCHISER
 
@@ -1680,7 +1583,6 @@ Si le législateur souhaitait aller au-delà d’une évolution paramétrique du
 - soit le recentrer sur son objectif initial, la lutte contre la précarité énergétique ; ciblée sur les seuls ménages en situation de précarité énergétique, l’aide pourrait en contrepartie être augmentée, son effet sur la réduction de la précarité étant alors accru.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ## Liste des abréviations
 
@@ -1744,7 +1646,6 @@ EPIC ................. Établissement public industriel et commercial
 
 <!-- p. 78 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 GPL .................. Gaz de propane liquéfié
 
@@ -1787,7 +1688,6 @@ USLD ............... Unité de soins longue durée
 ZNI ................... Zones non interconnectées
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ## Annexes
 
@@ -1805,13 +1705,11 @@ ZNI ................... Zones non interconnectées
 
 <!-- p. 80 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 1 : saisine de l’Assemblée nationale et réponse de la Cour
 
 <!-- p. 84 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 2 : le chèque énergie dans le code de l’énergie81
 
@@ -1835,7 +1733,6 @@ Le ménage désigne une ou plusieurs personnes physiques qui ont, au 1er janvier
 
 <!-- p. 85 -->
 <!-- entete-page: ANNEXES 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Lors d'une demande initiale, le gestionnaire transmet ces éléments avant le 31 décembre de l'année suivant celle au titre de laquelle le bénéfice du chèque énergie est demandé. Les années suivant la première attribution du chèque énergie, si la composition du ménage n'a pas changé, il peut transmettre seulement les avis d'imposition de chaque contribuable occupant le logement. Au vu des justificatifs transmis, l’ASP émet, le cas échéant, un chèque énergie au bénéfice du ménage concerné, sauf si le sous-locataire figure sur le fichier des bénéficiaires du chèque énergie (code de l’énergie : R.124-7).
 
@@ -1847,7 +1744,6 @@ L’ASP peut demander aux ménages et aux gestionnaires des organismes exerçant
 
 <!-- p. 86 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Définition du "revenu fiscal de référence"
 
@@ -1881,7 +1777,6 @@ Les bénéficiaires du chèque énergie ont également des protections "spécifi
 
 <!-- p. 87 -->
 <!-- entete-page: ANNEXES 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Le bénéfice de ces droits et de ces protections spécifiques est ouvert à compter du 1er avril de l'année au titre de laquelle la personne a bénéficié du chèque énergie et jusqu'au 30 avril de l'année suivante, lorsque celle-ci s'est fait connaître auprès du fournisseur concerné, par le règlement d'une facture avec son chèque énergie ou par la transmission à ce fournisseur d’une attestation (code de l’énergie : R.124-16).
 
@@ -1899,7 +1794,6 @@ L'Agence de services et de paiement adresse un courrier ou un courriel aux bén�
 
 <!-- p. 88 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Utilisation du chèque énergie
 
@@ -1925,7 +1819,6 @@ Lorsqu'il a déjà été bénéficiaire du chèque énergie l'année précédent
 
 <!-- p. 89 -->
 <!-- entete-page: ANNEXES 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 La valeur du chèque est déduite par le fournisseur de la ou des factures du bénéficiaire qui suivent ce versement. Pour les consommateurs mensualisés, le paiement des mensualités s'effectue selon les mêmes modalités (code de l’énergie : R.124-10, II). Les modalités d'échange, entre l'Agence et le fournisseur d'électricité ou de gaz naturel, des informations nécessaires y compris des adresses courriels des bénéficiaires, sont prévues par les conditions d'adhésion au dispositif (code de l’énergie : R.124-8).
 
@@ -1939,7 +1832,6 @@ Les personnes morales et organismes ne sont tenus d'accepter un chèque énergie
 
 <!-- p. 90 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Sanctions (code de l’énergie : R.124-14)
 
@@ -1967,7 +1859,6 @@ bénéficiaire du chèque énergie, lorsqu'il est connu de l'administration fisc
 
 <!-- p. 91 -->
 <!-- entete-page: ANNEXES 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 o le nombre de personnes rattachées au ménage, correspondant à la ou aux
 
@@ -1985,7 +1876,6 @@ Lorsqu'un ménage n'a pas reçu de chèque en raison de son absence du fichier d
 
 <!-- p. 92 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Dérogation pour les personnes assujetties à taxe d’habitation
 
@@ -2009,7 +1899,6 @@ L'Agence est chargée, dans le cadre d'une convention avec l'État :
 
 <!-- p. 93 -->
 <!-- entete-page: ANNEXES 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 -de fournir, d'une part, aux bénéficiaires du chèque énergie, d'autre part, aux personnes ou organismes qui acceptent ce chèque, les renseignements pratiques dont ils peuvent avoir besoin, y compris en matière de réclamation ; - de collecter et de restituer au ministre chargé de l'énergie les informations relatives à la mise en œuvre du chèque énergie, concernant notamment le nombre de bénéficiaires, le taux d'utilisation du chèque, le type de dépenses acquittées, et les coûts de gestion associés.
 
@@ -2033,7 +1922,6 @@ Les occupants des résidences sociales conventionnées au titre de l’APL, lors
 
 <!-- p. 94 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Formulation de la demande d’aide (code de l’énergie : R.124-5, D.124-5-1)
 
@@ -2049,7 +1937,6 @@ Le montant de l'aide spécifique versée par l'Agence aux gestionnaires de rési
 
 <!-- p. 95 -->
 <!-- entete-page: ANNEXES 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 L'aide sera versée en deux parts avant le 1er mars et le 1er septembre de chaque année. Lorsque l'aide porte sur une année incomplète, à la suite d'une nouvelle demande ou d'une demande relative à l'évolution du nombre de logements ou à l'ouverture d'une résidence sociale, elle est versée en deux parts si la demande complète est reçue avant le 1er juillet ou en un versement unique si la demande est reçue postérieurement à cette date. Les montants des versements sont calculés au prorata des mois non écoulés avant la fin du semestre (code de l’énergie : R.124-5 / décret du 30 décembre 2020). Le montant de l'aide spécifique déduit des redevances est mentionné sur l'avis d'échéance correspondant. Le cas échéant, le gestionnaire procède à une régularisation pour les mois échus au titre desquels l'aide lui a été accordée.
 
@@ -2065,7 +1952,6 @@ La demande d'aide est réputée renouvelée chaque année au 15 octobre, jusqu'�
 
 <!-- p. 96 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 L'Agence contrôle a posteriori et par échantillonnage l'exactitude des éléments déclaratifs renseignés par les gestionnaires des résidences sociales. À cet effet, le gestionnaire de la résidence sociale fournit à l'Agence, sur sa demande, tout document permettant de contrôler les éléments déclarés par le gestionnaire, notamment :
 
@@ -2079,7 +1965,6 @@ Lorsqu'un consommateur d'électricité, de gaz, de chaleur ou d'eau n'a pas acqu
 
 <!-- p. 97 -->
 <!-- entete-page: ANNEXES 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Trêve hivernale énergétique
 
@@ -2087,7 +1972,6 @@ Du 1er novembre de chaque année au 31 mars de l'année suivante, les fournisseu
 
 <!-- p. 98 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 3 : parcours utilisateur du chèque énergie
 
@@ -2113,7 +1997,6 @@ Nota bene :
 
 <!-- p. 99 -->
 <!-- entete-page: ANNEXES 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 o il doit alors demander cette « pré-affectation » sur le site internet du chèque énergie, par courrier (en cochant la case dédiée à la pré-affectation sur son chèque énergie avant de l’envoyer à son fournisseur) ou par téléphone au numéro vert du chèque énergie ; o cette demande ne vaut qu’à partir de l’année suivante. Le bénéficiaire doit penser à utiliser son chèque la première année ; o à partir de la deuxième année, le bénéficiaire ne reçoit plus de chèque par courrier, mais un courriel au printemps avec le montant de son chèque pour l’année ; o de son côté, le fournisseur déduit automatiquement le montant du chèque de la facture et active les protections supplémentaires associées au chèque énergie (cf. infra) ; o la pré-affectation joue sur le même contrat d’énergie que celui utilisé la première année ; o elle est annulée si la composition du ménage évolue ou si le bénéficiaire change
 
@@ -2129,7 +2012,6 @@ Le bénéficiaire du chèque énergie bénéficie automatiquement de droits asso
 
 <!-- p. 100 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 o maintien de sa puissance électrique pendant la période de trêve hivernale (du 1er novembre au 31 mars) ; o réduction des frais liés à une intervention en cas d'impayés (réduction de puissance ou suspension d'alimentation) ; o exonération, le cas échéant, des frais liés à un rejet de paiement.
 
@@ -2145,7 +2027,6 @@ envoyer, avec son attestation, une copie d'un document de son fournisseur (factu
 
 <!-- p. 101 -->
 <!-- entete-page: ANNEXES 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 4 : l’expérimentation du chèque énergie en 2016-2017
 
@@ -2167,7 +2048,6 @@ L’usage de la pré-affectation a été très faible en 2016 (844 demandes) et 
 
 <!-- p. 102 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Sur les 818 professionnels « acceptants » enregistrés sur les quatre départements, seuls 5 % étaient des fournisseurs d’électricité ou de gaz naturel mais ils recouvraient 90 % des chèques acceptés. Les autres étaient des vendeurs de bois, biomasse et autres combustibles (35 %), des vendeurs de fioul domestique (22 %), des gestionnaires de logements-foyers conventionnés (20 %) et des professionnels de la rénovation énergétique (13 %). Une enquête effectuée auprès d’eux suggère qu’ils avaient accueilli plutôt favorablement le dispositif.
 
@@ -2175,19 +2055,17 @@ Le rapport identifie des catégories de personnes précaires risquant de ne pas 
 
 En 2017, le montant moyen du chèque énergie était de 150 €, contre environ 114 € en moyenne pour les tarifs sociaux. Près de 70 % des bénéficiaires se trouvaient dans la tranche de revenus la plus basse de la grille (cf. tableau suivant), avec un montant moyen d’environ 170 € (contre 100 € avec les tarifs sociaux).
 
-###### Tableau n° 14 : répartition des bénéficiaires du chèque énergie en 2017
-
 <!-- tableau id=p102-t390 pages=102 -->
-Tableau n° 14 : répartition des bénéficiaires du chèque énergie en 2017
+- **Titre** : Tableau n° 14 : répartition des bénéficiaires du chèque énergie en 2017
 
 |  | RFR / UC< 5600 € | 5600 € ≤ RFR / UC<6700 € | 6700€≤ RFR / UC<7700 € |
 | --- | --- | --- | --- |
 | 1 UC | 31 % | 6 % | 7 % |
 | › 1 < UC < 2 | 23 % | 5 % | 5 % |
 | › 2 UC ou + | 15 % | 4 % | 4 % |
-<!-- /tableau -->
 
-Source : MTE, rapport d’évaluation de l’expérimentation du chèque énergie, 2017
+- **Source** : MTE, rapport d’évaluation de l’expérimentation du chèque énergie, 2017
+<!-- /tableau -->
 
 D’après le rapport, le taux d’utilisation observé la première année est encourageant mais peut encore progresser. Le taux de non-recours de 22 % en 2016 est comparé avec ceux des autres aides sociales : RSA socle (36 %), RSA activité (68 %), CMU-C (entre 23 % et 36 %), ACS (entre 57 % et 70 %), APA (entre 20 et 28 %).
 
@@ -2197,7 +2075,6 @@ Une enquête87 de l’assistance utilisateurs du chèque énergie auprès des b�
 
 <!-- p. 103 -->
 <!-- entete-page: ANNEXES 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 11 : décomposition des cas de non-utilisation du chèque énergie
 
@@ -2215,7 +2092,6 @@ Le coût de gestion total du dispositif a été de 3,2 M€ en 2016. La prévisi
 
 <!-- p. 104 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 -coûts variables, quasiment proportionnels au nombre de bénéficiaires (édition, affranchissement, assistance utilisateurs). S’agissant du coût de traitement par les fournisseurs d’énergie, le rapport l’estime à entre 0,3 % et 2,2 % de l’aide distribuée. Mais le faible nombre de retours d’expérience et la forte hétérogénéité des méthodologies et évaluations rendent cette estimation très fragile.
 
@@ -2227,7 +2103,6 @@ Les principales pistes d’amélioration proposées par le rapport étaient les 
 
 <!-- p. 105 -->
 <!-- entete-page: ANNEXES 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 5 : le chèque dans les politiques publiques
 
@@ -2249,7 +2124,6 @@ L’utilisation des chèques dans le domaine social a débuté avec le chèque e
 
 <!-- p. 106 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Mais c’est surtout la création en 2005 du chèque emploi service universel (CESU)94 pour promouvoir les services à la personne qui a confirmé l’importance de l’outil du chèque dans les politiques sociales locales françaises. D’après l’auteur d’une thèse de doctorat sur ce sujet, « la diffusion et l’encouragement à la mise en place des chèques sociaux par les collectivités sont apparemment le résultat d’une législation avantageuse qui crée une aide sociale, puis un moyen de la régler […]. C’est cette possibilité offerte en 2005 de financer une grande partie de l’APA95 grâce à des chèques sociaux, CESU en majorité, qui a entraîné les conseils généraux à les utiliser pour financer tout ou partie de l’aide sociale aux personnes âgées dépendantes maintenues à domicile et aux personnes handicapées »96.
 
@@ -2263,7 +2137,6 @@ D’autre part, l’objectif était de rendre plus visible l’action publique. 
 
 <!-- p. 107 -->
 <!-- entete-page: ANNEXES 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Un recours croissant à l’échelon national dans tous les domaines
 
@@ -2277,7 +2150,6 @@ Un chèque eau est en cours de développement. Une expérimentation de tarificat
 
 <!-- p. 108 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 souhaitant, y compris à celles hors de l’expérimentation, de mettre en œuvre des mesures sociales (tarif social, chèque eau, etc.) d’accès à l’eau potable et à l’assainissement107.
 
@@ -2293,14 +2165,11 @@ Enfin, plusieurs économistes ont proposé de recourir aux chèques, en tant que
 
 <!-- p. 109 -->
 <!-- entete-page: ANNEXES 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 6 : les tarifs sociaux de l’énergie
 
-###### Tableau n° 15 : plafond de revenus mensuels donnant droit au TPN et au TSS au 01/07/20
-
 <!-- tableau id=p109-t188 pages=109 -->
-Tableau n° 15 : plafond de revenus mensuels donnant droit au TPN et au TSS au 01/07/20
+- **Titre** : Tableau n° 15 : plafond de revenus mensuels donnant droit au TPN et au TSS au 01/07/20
 
 | Nombre de personnes | Plafond de ressources métropole | Plafond de ressources DOM |
 | --- | --- | --- |
@@ -2310,9 +2179,9 @@ Tableau n° 15 : plafond de revenus mensuels donnant droit au TPN et au TSS au 0
 | 4 personnes | 2 030 | 2 259 |
 | 5 personnes | 2 417 | 2 690 |
 | Par personne supplémentaire | \+ 387 | \+ 430 |
-<!-- /tableau -->
 
-Source : IGF, CGEDD, Igas, 2014
+- **Source** : IGF, CGEDD, Igas, 2014
+<!-- /tableau -->
 
 ###### Rapport de l’Ademe sur les tarifs sociaux de l’énergie (2013)
 
@@ -2331,7 +2200,6 @@ Des solutions immédiates peuvent maximiser le nombre de bénéficiaires dès ce
 
 <!-- p. 110 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 - faire connaître les tarifs sociaux de façon neutre et concertée (ex : campagnes de communication commune).
 
@@ -2348,7 +2216,6 @@ Des évolutions en profondeur sont à initier dès à présent pour mettre en pl
 
 <!-- p. 111 -->
 <!-- entete-page: ANNEXES 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 7 : la précarité énergétique
 
@@ -2368,7 +2235,6 @@ L’Observatoire européen de la précarité énergétique utilise quatre critè
 
 <!-- p. 112 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 - des dépenses d’énergie anormalement faibles (part de la population dont la dépense d’énergie par rapport au revenu est inférieur à la médiane nationale).
 
@@ -2380,7 +2246,6 @@ Source : Observatoire européen de la précarité énergétique (EPOV), 2020 Arr
 
 <!-- p. 113 -->
 <!-- entete-page: ANNEXES 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 14 : causes de la baisse de l’indicateur de précarité énergétique fondé sur le taux d’effort énergétique en 2019
 
@@ -2392,7 +2257,6 @@ Source : CGDD, Théma, janvier 2021 Note de lecture : les barres verticales repr
 
 <!-- p. 114 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 16 : évolution et causes du ressenti du froid en France métropolitaine (2018-2020)
 
@@ -2404,7 +2268,6 @@ Source : DATALAB, chiffres clés de l’énergie, édition 2021 * NBP : National
 
 <!-- p. 115 -->
 <!-- entete-page: ANNEXES 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 18 : prix TTC des énergies à usage domestique pour 1 MWh PCI* (en € constants 2020)
 
@@ -2416,7 +2279,6 @@ Source : DATALAB, chiffres clés de l’énergie, édition 2021 * PCS : pouvoir 
 
 <!-- p. 116 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 20 : dépenses d’énergie des ménages et part dans leur budget
 
@@ -2428,7 +2290,6 @@ Source : DATALAB, chiffres clés de l’énergie, 2021 Champ : France entière (
 
 <!-- p. 117 -->
 <!-- entete-page: ANNEXES 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 22 : répartition des mesures de soutien financier contre la précarité énergétique dans l’UE, par catégories
 
@@ -2440,7 +2301,6 @@ Source : « L'Europe en Formation », 2015 Note : NRA = National Regulatory Auth
 
 <!-- p. 118 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Réglementation européenne en matière de lutte contre la précarité énergétique113
 
@@ -2460,7 +2320,6 @@ Quatre lois clés définissent les orientations nationales en matière de lutte 
 
 <!-- p. 119 -->
 <!-- entete-page: ANNEXES 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Elles instaurent des objectifs et des mesures concourant à la réduction des situations de précarité énergétique, et intègrent cette problématique parmi les priorités gouvernementales. De plus, la loi « Énergie Climat » de 2019120, bien que ne mentionnant pas le terme de précarité énergétique, introduit un certain nombre de mesures susceptibles d’avoir un impact sur le phénomène : rénovation des logements, éradication des passoires thermiques, etc.
 
@@ -2476,7 +2335,6 @@ Les Certificats d’Économie d’Énergie (CEE), créés par la loi Grenelle II
 
 <!-- p. 120 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Graphique n° 24 : acteurs de la lutte contre la précarité énergétique en fonction des problématiques rencontrées
 
@@ -2484,7 +2342,6 @@ Source : Réseau RAPPEL, 2020
 
 <!-- p. 121 -->
 <!-- entete-page: ANNEXES 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Tableau n° 16 : instruments de la politique de lutte contre la précarité énergétique en France
 
@@ -2492,7 +2349,6 @@ Source : Réseau RAPPEL, 2020
 
 <!-- p. 122 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Tableau n° 17 : principaux dispositifs contre la précarité énergétique en France
 
@@ -2500,7 +2356,6 @@ Source : Institut d’aménagement et d’urbanisme (IAU), Île-de-France, 2019
 
 <!-- p. 123 -->
 <!-- entete-page: ANNEXES 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Tableau n° 18 : aides financières contre la précarité énergétique
 
@@ -2508,7 +2363,6 @@ Source : ONPE, 2021
 
 <!-- p. 124 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Tableau n° 19 : possibilités de cumuls des aides nationales contre la précarité énergétique
 
@@ -2516,10 +2370,8 @@ Source : ONPE, 2021 * Écrêtement de MaPrimeRénov’ de façon que le montant 
 
 ###### Tableau n° 20 : précarité énergétique et distribution du taux d’effort énergétique des ménages bénéficiaires du chèque énergie, par tranche de chèque énergie en 2019
 
-###### Avant distribution du chèque énergie
-
 <!-- tableau id=p124-t509 pages=124 -->
-Avant distribution du chèque énergie
+- **Titre** : Avant distribution du chèque énergie
 
 | Revenu |  | Nombre | Répartition | Nombre de ménages | Répartition des ménages | Taux › de | Taux › d’effort | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2553,12 +2405,9 @@ Les revenus les plus faibles sont de mauvaise qualité et sous-estimés dans les
 
 <!-- p. 125 -->
 <!-- entete-page: ANNEXES 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
-
-###### Après distribution du chèque énergie
 
 <!-- tableau id=p125-t140 pages=125 -->
-Après distribution du chèque énergie
+- **Titre** : Après distribution du chèque énergie
 
 |  |  | Montant | Nombre de ménages en précarité énergétique en milliers (après chèque) | Répartition des ménages | Taux › de | Taux › d’effort | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Coût total | Répar- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2592,10 +2441,8 @@ Toutes tranches 144 1 856 100 34,6 6,5 2,6 4,0 6,2 9,9 16,7 770 100
 
 Les revenus les plus faibles sont de mauvaise qualité et sous-estimés dans les données statistiques utilisées, ainsi les taux d’effort énergétiques extrêmes sont surestimés pour les ménages aux revenus les plus faibles.
 
-###### Impact du chèque énergie
-
 <!-- tableau id=p125-t461 pages=125 -->
-Impact du chèque énergie
+- **Titre** : Impact du chèque énergie
 
 | Revenu fiscal de référence | Diminution du nombre | Diminution du nombre de | Diminution | Diminution › du taux | Diminution du taux d’effort énergétique en points | Diminution du taux d’effort énergétique en points | Diminution du taux d’effort énergétique en points | Diminution du taux d’effort énergétique en points | Diminution du taux d’effort énergétique en points |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2628,7 +2475,6 @@ Source : CGDD
 
 <!-- p. 126 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Carte n° 2 : performance des États membres dans la lutte contre la précarité énergétique du logement
 
@@ -2640,12 +2486,9 @@ Source : Union nationale des centres communaux d’actions sociale (UNCCAS), 201
 
 <!-- p. 127 -->
 <!-- entete-page: ANNEXES 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
-
-###### Tableau n° 21 : volume financier des aides à l’énergie distribuées par les CCAS/CIAS en 2015 (en €)
 
 <!-- tableau id=p127-t159 pages=127 -->
-Tableau n° 21 : volume financier des aides à l’énergie distribuées par les CCAS/CIAS en 2015 (en €)
+- **Titre** : Tableau n° 21 : volume financier des aides à l’énergie distribuées par les CCAS/CIAS en 2015 (en €)
 
 | Population du territoire | Budget moyen des aides financières à l’énergie en 2015 | Montant moyen d’une aide financière à l’énergie | Montant moyen distribué à un même ménage sur l’année |
 | --- | --- | --- | --- |
@@ -2655,18 +2498,15 @@ Tableau n° 21 : volume financier des aides à l’énergie distribuées par les
 | De 20 000 à 49 999 habitants | 14 084 | 79 | 106 |
 | Plus de 50 000 habitants | 26 307 | 82 | 100 |
 | Ensemble des CCAS/CIAS | 5 220 | 106 | 138 |
-<!-- /tableau -->
 
-Source : Union nationale des centres communaux d’actions sociale (UNCCAS), 2017 Note de lecture : CCAS : centres communaux d’action sociale. CIAS : centres intercommunaux d’actions sociales. NB : le montant moyen distribué à un même ménage est supérieur au montant moyen d’une aide financière car, selon l’UNCCAS, certains ménages ont reçu plusieurs aides la même année (le nombre moyen d’aides distribuées à un même ménage est de 1,3).
+- **Source** : Union nationale des centres communaux d’actions sociale (UNCCAS), 2017 Note de lecture : CCAS : centres communaux d’action sociale. CIAS : centres intercommunaux d’actions sociales. NB : le montant moyen distribué à un même ménage est supérieur au montant moyen d’une aide financière car, selon l’UNCCAS, certains ménages ont reçu plusieurs aides la même année (le nombre moyen d’aides distribuées à un même ménage est de 1,3).
+<!-- /tableau -->
 
 <!-- p. 128 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
-
-###### Tableau n° 22 : performance des États membres dans la lutte contre la précarité énergétique en général (EEPI), en matière de logement (EDEPI) et de transport (ETEPI)
 
 <!-- tableau id=p128-t165 pages=128 -->
-Tableau n° 22 : performance des États membres dans la lutte contre la précarité énergétique en général (EEPI), en matière de logement (EDEPI) et de transport (ETEPI)
+- **Titre** : Tableau n° 22 : performance des États membres dans la lutte contre la précarité énergétique en général (EEPI), en matière de logement (EDEPI) et de transport (ETEPI)
 
 | Country | European Energy poverty Index › EEPI › Rank | European Energy poverty Index › EEPI › Score | European Domestic Energy poverty Index › EDEPI › Rank | European Domestic Energy poverty Index › EDEPI › Score | European Transport Energy poverty Index › ETEPI › Rank | European Transport Energy poverty Index › ETEPI › Score |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2698,38 +2538,33 @@ Tableau n° 22 : performance des États membres dans la lutte contre la précari
 | Malta | 26 | 15,56 | 17 | 58,56 | 26 | 4,13 |
 | Bulgaria | 27 | 5,30 | 28 | 0,71 | 24 | 39,55 |
 | Hungary | 28 | 4,57 | 27 | 6,19 | 28 | 3,38 |
-<!-- /tableau -->
 
-Source : Fondation européenne pour le climat (FEC), 2019124
+- **Source** : Fondation européenne pour le climat (FEC), 2019124
+<!-- /tableau -->
 
 [^124]: 124 L’indice European Energy Poverty Index (EEPI) évalue la performance des États membres dans la lutte contre la précarité énergétique. Il est composé de deux sous-indicateurs concernant le logement et le transport : le European Domestic Energy Poverty (EDEPI) et le European Transport Energy Poverty (ETEPI). Il est calculé par la Fondation européenne pour le climat (FEC), fondation philanthropique privée, avec le soutien de la Commission européenne
 
 <!-- p. 129 -->
 <!-- entete-page: ANNEXES 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ###### Tableau n° 23 : liste des 49 dispositifs contre la précarité énergétique actifs entre 2010 et 2020
 
 <!-- p. 132 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Source : ONPE, 2021
 
 <!-- p. 133 -->
 <!-- entete-page: ANNEXES 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 8 : courrier d’envoi du chèque énergie
 
 <!-- p. 141 -->
 <!-- entete-page: ANNEXES 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 ##### Annexe n° 9 : courrier d’envoi du chèque travaux
 
 <!-- p. 143 -->
 <!-- entete-page: ANNEXES 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le chèque énergie - février 2022 -->
 
 Source : CCTP – marché ASP/Worldline

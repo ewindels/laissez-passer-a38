@@ -272,7 +272,7 @@ Les actions financées par ce programme seront mises en œuvre par l’administr
 ### Indicateur 1.1 : Délais de traitement des documents administratifs et des demandes de titres (P151)
 
 <!-- tableau id=p011-t258 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -287,7 +287,7 @@ Les actions financées par ce programme seront mises en œuvre par l’administr
 ### Indicateur 2.1 : Attractivité touristique de la France (P185)
 
 <!-- tableau id=p011-t458 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,7 +757,7 @@ Portées par la Direction des Affaires Stratégiques, de Sécurité et du Désar
 ### INDICATEUR 1.1 – Accroître la sécurité de la France au travers de celle de nos partenaires
 
 <!-- tableau id=p025-t480 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -811,7 +811,7 @@ La prévision pour 2022 est de 2,16 % et la cible 2023 de 2,50 %, la DCSD cherch
 ### INDICATEUR 1.2 – Veiller à la sécurité des Français à l'étranger
 
 <!-- tableau id=p027-t158 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -940,7 +940,7 @@ Les principales échéances bilatérales en 2022 seront : la saison croisée Fr
 ### INDICATEUR 2.1 – Optimiser l'effort français en faveur du maintien de la paix
 
 <!-- tableau id=p030-t431 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -978,7 +978,7 @@ La proportion de femmes sur les postes de direction (D1 et plus) au Secrétariat
 ### INDICATEUR 2.2 – Dossiers préparés dans le cadre des échéances européennes et des échanges bilatéraux
 
 <!-- tableau id=p031-t320 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,7 +1021,7 @@ Son activité concrète inclut des analyses juridiques (par exemple, droit du tr
 ### INDICATEUR 2.3 – Promouvoir les objectifs environnementaux à l'international
 
 <!-- tableau id=p032-t332 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,7 +1064,7 @@ Les spécificités du ministère, notamment sa forte présence à l’étranger,
 3.1 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
 
 <!-- tableau id=p033-t293 pages=33 -->
-* "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
+- **Titre** : * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1097,7 +1097,7 @@ La légère évolution prévisionnelle du taux de BOE entre 2021 et 2022 s’exp
 3.2 – Efficience de la fonction support (du point de vue du contribuable)
 
 <!-- tableau id=p034-t175 pages=34 -->
-* "Efficience de la gestion des ressources humaines"
+- **Titre** : * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1151,7 +1151,7 @@ Ainsi, le ratio d’efficience bureautique qui a connu une augmentation notable 
 3.3 – Efficience de la gestion immobilière (du point de vue du contribuable)
 
 <!-- tableau id=p035-t320 pages=35 -->
-* "Efficience de la gestion immobilière"
+- **Titre** : * "Efficience de la gestion immobilière"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,7 +1210,7 @@ En France, l’enveloppe accordée en 2022 participe à la mise en œuvre du SPS
 3.4 – Respect des coûts et délais des grands projets d'investissement (du point de vue du contribuable)
 
 <!-- tableau id=p036-t525 pages=36 -->
-* "Respect des coûts et délais des grands projets"
+- **Titre** : * "Respect des coûts et délais des grands projets"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1237,10 +1237,8 @@ En ce qui concerne les projets immobiliers, la date d’initialisation d’un pr
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
-#### 3.4.1 Projets SIC
-
 <!-- tableau id=p037-t170 pages=37 -->
-3.4.1 Projets SIC
+- **Titre** : 3.4.1 Projets SIC
 
 | PROJET DINSIC | Initialisation | Coût initial (en M€) | Coût révisé (en M€) | Durée initiale (en année) | Durée révisée (en année) |
 | --- | --- | --- | --- | --- | --- |
@@ -1258,10 +1256,8 @@ Le projet CROCUS, successeur de « Corège », concerne le développement d’
 
 Ces retards ont eu une incidence budgétaire limitée. En effet, la sous-consommation constatée au cours de l’exercice 2020 (- 0,5 M€), liée à l'arrêt des développements durant le confinement, a mécaniquement engendré une surconsommation en 2021 d’un montant équivalent. L’impact sur le coût pluriannuel global du projet est donc nul.
 
-#### 3.4.2 Projets immobiliers
-
 <!-- tableau id=p037-t635 pages=37 -->
-3.4.2 Projets immobiliers
+- **Titre** : 3.4.2 Projets immobiliers
 
 | Pays | Projets | Initialisation | Coût initial (en M€) | Coût révisé (en M€) | Durée initiale (année) | Durée révisée (année) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1290,7 +1286,7 @@ En France, le grand projet d’investissement est actuellement financé par le C
 3.5 – Efficience de la fonction achat (du point de vue du contribuable)
 
 <!-- tableau id=p038-t379 pages=38 -->
-* "Efficience de la fonction achat"
+- **Titre** : * "Efficience de la fonction achat"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1326,10 +1322,8 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p039-t262 pages=39 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1342,10 +1336,8 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 | Total | 723 443 927 | 325 167 628 | 82 391 017 | 738 195 380 | 1 869 197 952 | 8 707 500 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t443 pages=39 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1363,10 +1355,8 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p040-t263 pages=40 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1379,10 +1369,8 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 | Total | 687 171 047 | 320 769 521 | 79 861 486 | 749 727 023 | 1 837 529 077 | 7 675 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t444 pages=40 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,10 +1386,8 @@ Les éléments mentionnés ci-dessus sont également valables pour la prévision
 <!-- p. 41 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action de la France en Europe et dans le monde Programme n° 105 41 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p041-t226 pages=41 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1426,10 +1412,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p042-t286 pages=42 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1444,10 +1428,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p042-t523 pages=42 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,10 +1441,8 @@ TRANSFERTS EN CRÉDITS
 | Réforme de la gestion des retraites de l'État - MEAE | ► 156 | -47 712 | -17 712 | -65 424 | -2 500 | -2 500 | -67 924 | -67 924 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p042-t708 pages=42 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1483,10 +1463,9 @@ Le solde des transferts entrants et sortants à destination du programme 105 est
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p043-t388 pages=43 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p043-t388 pages=43 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1521,10 +1500,9 @@ Par ailleurs, le MEAE procédera en gestion à la restitution des emplois créé
 
 En 2022, le plafond d’emplois du programme 105 s’élève à 8 109 ETPT, en hausse de 41 ETPT par rapport au plafond d'emplois 2021 (cf ci-dessus).
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p044-t295 pages=44 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p044-t295 pages=44 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1551,10 +1529,9 @@ Au niveau ministériel, le remplacement des partants est assuré dans la limite 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p045-t187 pages=45 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p045-t187 pages=45 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1564,7 +1541,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 8 068,00 | 8 109,00 | \+1,00 | 0,00 | 40,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p045-t318 pages=45 unite="(en ETP)" -->
+<!-- tableau id=p045-t318 pages=45 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 2 145,00 |
@@ -1577,10 +1556,8 @@ Les personnels relevant des catégories G3 « CDD et volontaires internationaux 
 
 A titre indicatif, sur le périmètre ministériel, la consommation de la catégorie G3 s’élevait en 2020 à 1  806 ETPT à l'étranger (soit 74 % du total des G3) et à 645 ETPT en administration centrale (26 % du total). La catégorie G4 comptait en 2020 561 ETPT à l'étranger (soit 90 % des G4) et 63 ETPT en administration centrale (10 %).
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p045-t585 pages=45 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -1645,10 +1622,8 @@ L’indicateur de gestion des ressources humaines de la mission est affiché en 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 47 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p047-t171 pages=47 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -1671,10 +1646,9 @@ Le montant de la contribution employeur au compte d'affectation spéciale (CAS) 
 
 Le montant prévu au titre du versement de l'allocation d'aide au retour à l'emploi (ARE) s'élève à 3,9 M€ pour l'ensemble des programmes du MEAE pour un nombre prévisionnel de bénéficiaires de 240. Le montant prévu sur le programme 105 est de 1,1 M€ pour un nombre prévisionnel de bénéficiaires de 60.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p047-t515 pages=47-48 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p047-t515 pages=47-48 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -1720,10 +1694,8 @@ Les autres variations des dépenses de personnel s’élèvent à 8,69 M�
 
 Les autres variations comprennent également les prestations sociales et allocations diverses de catégorie 23 à hauteur de 0,95 M€ qui correspondent au remboursement d’une partie des cotisations de protection sociale complémentaire destinées à couvrir les frais de santé des agents civils et militaires de l’État conformément au décret n° 2021-1164 du 8 septembre 2021.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p048-t576 pages=48 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1749,10 +1721,8 @@ Les coûts globaux des agents de droit local (ADL - catégorie G5) sont calculé
 
 Le coût d’entrée prévisionnel des G5 est supérieur au coût de sortie prévisionnel afin de tenir compte des mesures prises en matière de fidélisation des agents de droit local en fonction de leur ancienneté et de leur forte spécialisation.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p049-t254 pages=49 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1793,10 +1763,8 @@ Pour 2022, outre la revalorisation annuelle des cadres salariaux des agents de d
 <!-- p. 50 -->
 <!-- entete-page: 50 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p050-t161 pages=50 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1852,7 +1820,7 @@ L'outil de comptabilité à l'étranger « Crocus », successeur de « Corège �
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p052-t502 pages=52 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2019 et années précédentes › AE | 2019 et années précédentes › CP | 2020 Exécution › AE | 2020 Exécution › CP | 2021 Prévision › AE | 2021 Prévision › CP | 2022 Prévision › AE | 2022 Prévision › CP | 2023 et années suivantes › AE | 2023 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,7 +1830,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p052-t624 pages=52 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -1880,7 +1848,7 @@ Ce report des développements sur l'année 2021 a un impact budgétaire limité 
 ### GAINS DU PROJET
 
 <!-- tableau id=p053-t152 pages=53 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -1909,7 +1877,7 @@ Le projet « Saphir » (système d’archivage pour l’histoire, l’informatio
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p053-t652 pages=53 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2019 et années précédentes › AE | 2019 et années précédentes › CP | 2020 Exécution › AE | 2020 Exécution › CP | 2021 Prévision › AE | 2021 Prévision › CP | 2022 Prévision › AE | 2022 Prévision › CP | 2023 et années suivantes › AE | 2023 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,7 +1890,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- entete-page: 54 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p054-t130 pages=54 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -1945,20 +1913,16 @@ Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p055-t209 pages=55 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- |
 | 128 081 758 | 0 | 1 195 200 252 | 1 176 165 323 | 110 390 995 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p055-t325 pages=55 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2021 | CP 2022 › CP demandés sur AE antérieures à 2022 CP PLF CP FdC et AdP | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2022 | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2022 | CP au-delà de 2024 › Estimation des CP au-delà de 2024 sur AE antérieures à 2022 |
 | --- | --- | --- | --- | --- |
@@ -1992,10 +1956,8 @@ Les engagements non couverts au 31 décembre 2021 sont estimés à 110 M€ et c
 
 ### ACTION 5,2 %
 
-### 01 – Coordination de l'action diplomatique
-
 <!-- tableau id=p056-t242 pages=56 -->
-01 – Coordination de l'action diplomatique
+- **Titre** : 01 – Coordination de l'action diplomatique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2005,10 +1967,8 @@ Les engagements non couverts au 31 décembre 2021 sont estimés à 110 M€ et c
 
 Les dépenses hors titre 2 de l'action n°1 "Coordination de l'action diplomatique" s'élèvent à 24,9 M€. Cette action regroupe les dépenses dites d'État-major, relatives notamment au fonctionnement des cabinets, ainsi que celles relatives au protocole, à la communication et à la presse ainsi qu'à la protection de nos ressortissants à l'étranger via l'action du centre de crise et de soutien.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p056-t431 pages=56 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2026,7 +1986,7 @@ Les dépenses hors titre 2 de l'action n°1 "Coordination de l'action diplomatiq
 ### 1) Protocole
 
 <!-- tableau id=p056-t646 pages=56 -->
-AE = CP
+- **Titre** : AE = CP
 
 |  |  |
 | --- | --- |
@@ -2060,10 +2020,8 @@ Le budget des missions et voyages officiels couvre essentiellement les missions 
 
 La dotation pour les conférences intermédiaires permet de couvrir les frais liés à des conférences et séminaires d’experts et de hauts fonctionnaires, généralement organisés au centre de conférences ministériel afin d’en limiter les coûts.
 
-### 2) État-major
-
 <!-- tableau id=p057-t659 pages=57 -->
-2) État-major
+- **Titre** : 2) État-major
 
 |  | AE = CP |
 | --- | --- |
@@ -2092,10 +2050,8 @@ Les crédits alloués au programme d'invitation des personnalités d'avenir (PIP
 
 Enfin, 0,08 M€ sont destinés à couvrir les dépenses de fonctionnement de la Commission nationale pour l'élimination des mines antipersonnel (CNEMA).
 
-### 3) Communication
-
 <!-- tableau id=p058-t509 pages=58 -->
-3) Communication
+- **Titre** : 3) Communication
 
 |  | AE = CP |
 | --- | --- |
@@ -2134,10 +2090,8 @@ L’enveloppe dédiée aux invitations de journalistes étrangers permet à des 
 
 Les subventions aux associations de presse diplomatique sont versées à l’Association de la presse étrangère (APE), à l’Association de la presse diplomatique française (APDF) et à la Maison des Journalistes (MDJ).
 
-### 4) Centre de crise et de soutien
-
 <!-- tableau id=p059-t411 pages=59 -->
-4) Centre de crise et de soutien
+- **Titre** : 4) Centre de crise et de soutien
 
 |  | AE = CP |
 | --- | --- |
@@ -2162,10 +2116,8 @@ Pour les subventions, 0,19 M€ seront alloués aux associations de victimes et 
 
 ### ACTION 3,3 %
 
-### 02 – Action européenne
-
 <!-- tableau id=p059-t701 pages=59 -->
-02 – Action européenne
+- **Titre** : 02 – Action européenne
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2178,10 +2130,8 @@ Les dépenses hors titre 2 de l'action n° 2 "Action européenne" s'élèvent à
 <!-- p. 60 -->
 <!-- entete-page: 60 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t173 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2199,7 +2149,7 @@ Les dépenses hors titre 2 de l'action n° 2 "Action européenne" s'élèvent à
 ### 1) Action européenne hors contributions
 
 <!-- tableau id=p060-t388 pages=60 -->
-AE=CP
+- **Titre** : AE=CP
 
 |  |  |
 | --- | --- |
@@ -2210,10 +2160,8 @@ AE=CP
 
 Ces crédits permettront d’accorder des subventions au profit d’associations, de centres de recherche et d’instituts qui favorisent les échanges sur l’Europe, développent des actions d’information et de formation et organisent des conférences et des universités d’été sur les questions européennes. Ils augmentent de +0,07M€ par rapport à la LFI 2021, dans le cadre de la Présidence française du Conseil de l'Union européenne au 1er semestre 2022.
 
-### 2) Les contributions européennes
-
 <!-- tableau id=p060-t536 pages=60 -->
-2) Les contributions européennes
+- **Titre** : 2) Les contributions européennes
 
 |  | AE=CP |
 | --- | --- |
@@ -2244,10 +2192,8 @@ Par ailleurs, des crédits supplémentaires ont été alloués à hauteur de 0,7
 
 ### ACTION 34,9 %
 
-### 04 – Contributions internationales
-
 <!-- tableau id=p061-t284 pages=61 -->
-04 – Contributions internationales
+- **Titre** : 04 – Contributions internationales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2275,7 +2221,7 @@ Les contributions additionnelles octroyées en PLF 2021 dans les domaines de la 
 66% en valeur des contributions (y compris les OMP) sont appelés en devises et sont donc tributaires de l’évolution de différents taux de change. 89% des contributions en devises sont libellés en dollars des États-Unis (USD). A cet égard, compte tenu du taux de change retenu en budgétisation, à périmètre constant, les crédits en euros alloués en PLF 2022 baissent par rapport à la LFI 2021.
 
 <!-- tableau id=p062-t190 pages=62 -->
-Les taux de change retenus pour l’élaboration du PLF 2022 sont les suivants :
+- **Titre** : Les taux de change retenus pour l’élaboration du PLF 2022 sont les suivants :
 
 | Taux de change retenus pour l’élaboration du PLF 2022 | + | €/1 DEV |
 | --- | --- | --- |
@@ -2288,10 +2234,8 @@ Les taux de change retenus pour l’élaboration du PLF 2022 sont les suivants :
 | ›› Roupies mauriciennes | MUR |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p062-t389 pages=62 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2428,10 +2372,8 @@ Enfin, une nouvelle contribution est inscrite en PLF 2022 en raison de l’adhé
 
 ### ACTION 5,9 %
 
-### 05 – Coopération de sécurité et de défense
-
 <!-- tableau id=p065-t360 pages=65 -->
-05 – Coopération de sécurité et de défense
+- **Titre** : 05 – Coopération de sécurité et de défense
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2450,10 +2392,8 @@ Depuis 2018 et le prolongement du plan d'action gouvernemental contre la radical
 <!-- p. 66 -->
 <!-- entete-page: 66 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t150 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2553,10 +2493,8 @@ Ces actions se décomposent de la manière suivante :
 
 ### ACTION 13,8 %
 
-### 06 – Soutien
-
 <!-- tableau id=p069-t164 pages=69 -->
-06 – Soutien
+- **Titre** : 06 – Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2566,10 +2504,8 @@ Ces actions se décomposent de la manière suivante :
 
 L'action n°6 "Soutien" finance le fonctionnement de l'administration générale, les dépenses liées à la gestion des ressources humaines et aux systèmes d'information et de télécommunication, ainsi que la politique immobilière et la sécurité pour les opérations conduites en France. Le budget de l'action s'élève à 122,31 M€ en AE et 125,3 M€ en CP.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t341 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2585,10 +2521,8 @@ L'action n°6 "Soutien" finance le fonctionnement de l'administration générale
 | Total | 258 013 669 | 261 003 642 |
 <!-- /tableau -->
 
-### 1) Administration générale
-
 <!-- tableau id=p069-t539 pages=69 -->
-1) Administration générale
+- **Titre** : 1) Administration générale
 
 |  | AE = CP |
 | --- | --- |
@@ -2627,10 +2561,8 @@ La dotation pour les achats en France et dépenses exceptionnelles sert à réap
 
 Le budget prévu pour le parc automobile est consacré à l'achat, via un marché UGAP dédié, d’un minimum de 50% de véhicules à faible émission (véhicules électriques), conformément aux préconisations sur la transition énergétique pour la croissance verte. Les dépenses liées au fonctionnement courant du parc automobile (carburant, parking, entretien, assurance) sont également imputées sur cette activité.
 
-### 2) Ressources humaines
-
 <!-- tableau id=p070-t701 pages=70 -->
-2) Ressources humaines
+- **Titre** : 2) Ressources humaines
 
 |  | AE = CP |
 | --- | --- |
@@ -2673,10 +2605,8 @@ Sont par ailleurs imputées sur cette ligne les dépenses relatives aux frais de
 
 Le budget prévu pour les actions d'accompagnement des volontaires internationaux, des agents contractuels et experts sera consacré au marché de protection sociale des volontaires internationaux, et en particulier les cotisations mensuelles de cette catégorie d’agents, dont le renouvellement a lieu en 2021. A ce stade, le montant total maximal envisagé s’élève à 864 000 € par an. Sont également prévues diverses dépenses d'expertises, des licences correspondant à un logiciel d’e-recrutement ainsi que les dépenses d’accompagnement des agents contractuels en fin de mission (formation, aide au retour à l’emploi y compris les frais de gestion dans le cadre d'une convention conclue avec pôle emploi).
 
-### 3) Numérique
-
 <!-- tableau id=p072-t325 pages=72 -->
-3) Numérique
+- **Titre** : 3) Numérique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2760,10 +2690,8 @@ Le budget de 0,2 M€ alloué à cette opération est utilisé pour les dépense
 <!-- p. 75 -->
 <!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 75 -->
 
-### 4) Politique immobilière
-
 <!-- tableau id=p075-t133 pages=75 -->
-4) Politique immobilière
+- **Titre** : 4) Politique immobilière
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2801,10 +2729,8 @@ Ce SPSI d’administration centrale a été présenté le 11 février 2021 devan
 
 Les opérations en cours du projet Quai d’Orsay 21 sont réparties entre le CAS 723 et le P105. Le CAS finance l’opération de rénovation de l’aile des Archives (projet ERA), et ses opérations connexes (écran acoustique, dévoiement des réseaux, curage et démolition du bunker). Les autres opérations sont principalement financées par le P105, autant sur Nantes que sur le Quai d’Orsay.
 
-### 5) Sécurité en France
-
 <!-- tableau id=p076-t261 pages=76 -->
-5) Sécurité en France
+- **Titre** : 5) Sécurité en France
 
 |  | AE = CP |
 | --- | --- |
@@ -2824,10 +2750,8 @@ Le respect de la réglementation sur les normes incendie induit notamment la pr�
 
 ### ACTION 36,9 %
 
-### 07 – Réseau diplomatique
-
 <!-- tableau id=p076-t646 pages=76 -->
-07 – Réseau diplomatique
+- **Titre** : 07 – Réseau diplomatique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2840,10 +2764,8 @@ Les dépenses hors titre 2 de l'action n° 7 "Réseau diplomatique" regroupent l
 <!-- p. 77 -->
 <!-- entete-page: PLF 2022 Action de la France en Europe et dans le monde JUSTIFICATION AU PREMIER EURO Programme n° 105 77 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p077-t173 pages=77 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2858,10 +2780,8 @@ Les dépenses hors titre 2 de l'action n° 7 "Réseau diplomatique" regroupent l
 | Total | 689 803 070 | 689 603 070 |
 <!-- /tableau -->
 
-### 1) Fonctionnement des ambassades
-
 <!-- tableau id=p077-t371 pages=77 -->
-1) Fonctionnement des ambassades
+- **Titre** : 1) Fonctionnement des ambassades
 
 |  | AE = CP |
 | --- | --- |
@@ -2901,10 +2821,8 @@ La dotation pour financer les gratifications des stagiaires permet de répondre 
 
 Une provision est constituée pour les contentieux et transactions sur contrats d'agents de droit local (ADL) intervenant dans le réseau à l'occasion du départ anticipé de personnels de droit local.
 
-### 2) Immobilier à l'étranger
-
 <!-- tableau id=p078-t697 pages=78 -->
-2) Immobilier à l'étranger
+- **Titre** : 2) Immobilier à l'étranger
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2948,10 +2866,8 @@ Le montant des indemnités est fixé en fonction des mouvements de personnels, d
 
 Environ 83% de ces crédits seront consacrés au versement de l’indemnité de changement de résidence des agents affectés à l’étranger et de retour de poste de l’étranger qui reçoivent une nouvelle affectation à l’étranger ou en France et 17% des crédits financeront les titres de transport liés aux voyages de mutation et aux voyages de congés des ayants droits résidant en France, ainsi que les frais collatéraux dus à la crise sanitaire (hausse du prix des billets, frais de quarantaine, le cas échéant) et la prise en charge du transport de 150 kg de bagages pour les volontaires internationaux.
 
-### 4) Sécurité à l'étranger
-
 <!-- tableau id=p080-t275 pages=80 -->
-4) Sécurité à l'étranger
+- **Titre** : 4) Sécurité à l'étranger
 
 |  | AE = CP |
 | --- | --- |
@@ -3189,7 +3105,7 @@ Afin de créer les conditions de l’adaptation et de la relance du réseau, le 
 ### INDICATEUR 1.1 – Présence de la culture et des idées françaises à l'étranger
 
 <!-- tableau id=p091-t177 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3253,7 +3169,7 @@ La croissance du nombre d’abonnés aux réseaux sociaux gérés par nos postes
 ### INDICATEUR 1.2 – Diffusion de la langue française
 
 <!-- tableau id=p093-t158 pages=93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3352,7 +3268,7 @@ France Éducation international, qui conçoit et gère administrativement les ce
 ### INDICATEUR 1.3 – Enseignement français et coopération éducative
 
 <!-- tableau id=p096-t163 pages=96 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3488,7 +3404,7 @@ Pour 2022, l'objectif est de consolider cette dynamique en s'appuyant notamment 
 ### INDICATEUR 2.1 – Attractivité de l'enseignement supérieur et de la recherche
 
 <!-- tableau id=p100-t393 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3652,7 +3568,7 @@ Cette année encore, une quasi parité est maintenue dans les bourses du gouvern
 ### INDICATEUR mission 2.2 – Attractivité touristique de la France
 
 <!-- tableau id=p104-t719 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3707,7 +3623,7 @@ Il est à noter qu'Atout France travaille à la consolidation des données commu
 ### INDICATEUR 2.3 – Attractivité de la France en termes d'investissements
 
 <!-- tableau id=p106-t339 pages=106 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3744,7 +3660,7 @@ Le MEAE en lien avec le ministère de l'Économie, des finances et de la relance
 ### INDICATEUR 3.1 – Accompagnement des acteurs économiques
 
 <!-- tableau id=p107-t302 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3815,7 +3731,7 @@ Il est donc indispensable d’accompagner la modernisation de ce réseau, qui a 
 ### INDICATEUR 4.1 – Autofinancement et partenariats
 
 <!-- tableau id=p109-t177 pages=109 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3971,10 +3887,8 @@ La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié 
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p113-t262 pages=113 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -3988,10 +3902,8 @@ La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié 
 | Total | 70 678 650 | 522 766 296 | 137 407 858 | 730 852 804 | 2 000 000 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p113-t465 pages=113 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -4010,10 +3922,8 @@ La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p114-t263 pages=114 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -4027,10 +3937,8 @@ La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié 
 | Total | 73 044 639 | 519 299 296 | 123 114 358 | 715 458 293 | 2 000 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p114-t465 pages=114 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -4047,10 +3955,8 @@ La prévision pour 2022 et la cible 2023 sont fondées sur l'indicateur dédié 
 <!-- p. 115 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Diplomatie culturelle et d'influence Programme n° 185 115 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p115-t226 pages=115 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4074,10 +3980,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p116-t286 pages=116 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4148,10 +4052,9 @@ Aucune modification de maquette n'a été demandée sur le PLF 2022.
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p119-t318 pages=119 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p119-t318 pages=119 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4164,10 +4067,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Le plafond d'emplois du programme 185 dans le cadre du PLF 2022 est programmé à hauteur de 791 ETPT.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p119-t554 pages=119 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p119-t554 pages=119 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4185,10 +4087,9 @@ Les commentaires sur l’évolution des emplois et les hypothèses d’entrées 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p120-t187 pages=120 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p120-t187 pages=120 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4198,7 +4099,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 791,00 | 791,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p120-t318 pages=120 unite="(en ETP)" -->
+<!-- tableau id=p120-t318 pages=120 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 50,00 |
@@ -4211,10 +4114,8 @@ Les personnels relevant des catégories LOLF G3 « CDD et volontaires internatio
 
 A titre indicatif, sur le périmètre ministériel, la consommation de la catégorie G3 s’élevait en 2020 à 1  806 ETPT à l'étranger (soit 74 % du total des G3) et à 645 ETPT en administration centrale (26 % du total).
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p120-t585 pages=120 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -4260,10 +4161,8 @@ L’indicateur de gestion des ressources humaines de la mission est affiché en 
 <!-- p. 122 -->
 <!-- entete-page: 122 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p122-t136 pages=122 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -4286,10 +4185,9 @@ Le montant de la contribution employeur au compte d'affectation spéciale (CAS) 
 
 Sur le programme 185, le montant prévu au titre du versement de l'allocation d'aide au retour à l'emploi (ARE) est de 0,6 M€, pour 34 bénéficiaires.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p122-t484 pages=122-123 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p122-t484 pages=122-123 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -4335,10 +4233,8 @@ Les autres variations des dépenses de personnel s’élèvent à 0,29 M
 
 Les autres variations comprennent également les prestations sociales et allocations diverses de catégorie 23 à hauteur de 0,04 M€ qui correspondent au remboursement d’une partie des cotisations de protection sociale complémentaire destinées à couvrir les frais de santé des agents civils et militaires de l’État conformément au décret n° 2021-1164 du 8 septembre 2021.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p123-t528 pages=123 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4363,10 +4259,8 @@ Le coût d’entrée prévisionnel des G5 est supérieur au coût de sortie pré
 <!-- p. 124 -->
 <!-- entete-page: 124 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p124-t161 pages=124 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4398,20 +4292,16 @@ Les éléments de l'action sociale ministérielle sont présentés dans le proje
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p125-t318 pages=125 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 193 949 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 643 897 263 | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | 644 077 189 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 14 023 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p125-t434 pages=125 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4423,10 +4313,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 662 174 154 14 023 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p125-t669 pages=125 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -4440,10 +4328,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION 5,5 %
 
-### 01 – Appui au réseau
-
 <!-- tableau id=p126-t242 pages=126 -->
-01 – Appui au réseau
+- **Titre** : 01 – Appui au réseau
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4453,10 +4339,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 Cette action couvre les dépenses de fonctionnement du réseau culturel et de coopération, ainsi que sa coordination et son animation au niveau de l’administration centrale. Ces dépenses font l’objet d’un suivi rigoureux avec un objectif transversal de rationalisation. Les priorités de cette action sont la mise en place d’outils et de fonctions support mutualisés pour le réseau, le bon fonctionnement des établissements à autonomie financière et l’appui nécessaire au fonctionnement des SCAC pour la mise en œuvre de leurs projets.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p126-t443 pages=126 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4466,7 +4350,7 @@ Cette action couvre les dépenses de fonctionnement du réseau culturel et de co
 <!-- /tableau -->
 
 <!-- tableau id=p126-t569 pages=126 -->
-Les crédits prévus en 2022 pour l’animation du réseau et le fonctionnement des services centraux sont essentiellement consacrés aux postes suivants:
+- **Titre** : Les crédits prévus en 2022 pour l’animation du réseau et le fonctionnement des services centraux sont essentiellement consacrés aux postes suivants:
 
 | Rubrique JPE | PLF 2022 |
 | --- | --- |
@@ -4535,10 +4419,8 @@ Ces crédits permettent d'appuyer des actions menées dans les domaines de la co
 
 ### ACTION 9,3 %
 
-### 02 – Coopération culturelle et promotion du français
-
 <!-- tableau id=p128-t530 pages=128 -->
-02 – Coopération culturelle et promotion du français
+- **Titre** : 02 – Coopération culturelle et promotion du français
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4546,10 +4428,8 @@ Ces crédits permettent d'appuyer des actions menées dans les domaines de la co
 | Crédits de paiement | 0 | 68 210 439 | 68 210 439 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p128-t655 pages=128 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4726,10 +4606,8 @@ Par ailleurs, le soutien spécifique apporté à la création d’instituts cult
 
 ### ACTION 0,3 %
 
-### 03 – Objectifs de développement durable
-
 <!-- tableau id=p135-t444 pages=135 -->
-03 – Objectifs de développement durable
+- **Titre** : 03 – Objectifs de développement durable
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4737,10 +4615,8 @@ Par ailleurs, le soutien spécifique apporté à la création d’instituts cult
 | Crédits de paiement | 0 | 2 390 802 | 2 390 802 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p135-t555 pages=135 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4787,10 +4663,8 @@ Ces dotations permettent la mise en place d’actions locales et régionales dan
 
 ### ACTION 13,9 %
 
-### 04 – Enseignement supérieur et recherche
-
 <!-- tableau id=p136-t626 pages=136 -->
-04 – Enseignement supérieur et recherche
+- **Titre** : 04 – Enseignement supérieur et recherche
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4801,10 +4675,8 @@ Ces dotations permettent la mise en place d’actions locales et régionales dan
 <!-- p. 137 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Diplomatie culturelle et d'influence Programme n° 185 137 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p137-t150 pages=137 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4953,10 +4825,8 @@ L’augmentation de cette ligne de crédits résulte de plusieurs besoins nouvea
 
 ### ACTION 57,0 %
 
-### 05 – Agence pour l'enseignement français à l'étranger
-
 <!-- tableau id=p143-t354 pages=143 -->
-05 – Agence pour l'enseignement français à l'étranger
+- **Titre** : 05 – Agence pour l'enseignement français à l'étranger
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4968,10 +4838,8 @@ Entièrement consacrée au service d’enseignement français à l’étranger d
 
 Une présentation complète de l’opérateur est réalisée dans le volet Opérateurs.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p143-t533 pages=143 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4982,10 +4850,8 @@ Une présentation complète de l’opérateur est réalisée dans le volet Opér
 
 ### ACTION 9,7 %
 
-### 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence"
-
 <!-- tableau id=p143-t698 pages=143 -->
-06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence"
+- **Titre** : 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence"
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4996,10 +4862,8 @@ Une présentation complète de l’opérateur est réalisée dans le volet Opér
 <!-- p. 144 -->
 <!-- entete-page: 144 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p144-t150 pages=144 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5012,10 +4876,8 @@ Une présentation complète de l’opérateur est réalisée dans le volet Opér
 
 ### ACTION 4,2 %
 
-### 07 – Diplomatie économique et développement du tourisme
-
 <!-- tableau id=p144-t321 pages=144 -->
-07 – Diplomatie économique et développement du tourisme
+- **Titre** : 07 – Diplomatie économique et développement du tourisme
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5029,10 +4891,8 @@ Atout France est depuis le 22 mai 2009 l'agence de développement touristique de
 
 La présentation et le budget d’Atout France sont présentés en détail dans le volet Opérateurs.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p144-t528 pages=144 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5058,10 +4918,8 @@ En sus de la SCSP d’Atout France, le programme bénéficie d’autres crédits
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p145-t226 pages=145 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5087,10 +4945,8 @@ Outre les SCSP, le P 185 prévoit un transfert de 3,7 M€ à l'AEFE au titre de
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p145-t641 pages=145 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5106,10 +4962,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 146 -->
 <!-- entete-page: 146 Diplomatie culturelle et d'influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p146-t168 pages=146 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -5267,10 +5121,9 @@ Des conventionnements temporaires d’une durée de 3 ans d’établissements pa
 
 Ces interventions ont permis de préserver l’équilibre budgétaire de l’opérateur et du réseau sur l’exercice 2020. A l’été 2021, les perspectives s’améliorent pour de nombreux établissements du réseau mais la vigilance reste de mise notamment en ce qui concerne le réseau libanais (55 établissements scolarisant au total 58 000 élèves qui est confronté à la crise profonde que traverse le pays.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p151-t366 pages=151 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p151-t366 pages=151 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5308,7 +5161,9 @@ Les crédits relatifs aux bourses d'aide à la scolarité et aux bourses Excelle
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p152-t242 pages=152 unite="(en ETPT)" -->
+<!-- tableau id=p152-t242 pages=152 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 10 699 | 10 765 |
@@ -5367,10 +5222,9 @@ Conformément aux orientations données par le Gouvernement dans le cadre d’Ac
 
 En 2022, l’opérateur continuera à renforcer ses liens avec les territoires en poursuivant la conclusion de contrats cadre de développement et d’internationalisation (ou contrat de destination) avec au moins 11 régions. Atout France poursuivra également le déploiement du dispositif France Tourisme Ingénierie (FTI) – programme ayant vocation à accélérer et accroître le rythme annuel d’investissement touristique dans l’ensemble des territoires français – en pilotant au moins 130 projets (soit 50 projets supplémentaires par rapport à 2021). Le GIE participera également à l’amélioration de l’offre touristique en portant le pourcentage des établissements classés à 82 % en 2022 (2 % de plus qu’en 2021), et développera l’innovation du secteur en soutenant au moins 70 entreprises innovantes en 2022 (30 de plus qu’en 2021). L’opérateur continuera par ailleurs à développer le projet de plateforme «  France Tourisme Observation ». A l’horizon 2022, Atout France y intégrera des briques plus prospectives, tout en veillant à ce que le nombre de partenaires institutionnels et privés engagés dans la plateforme augmente d’au moins 30 % par rapport à 2021. Des campagnes promotionnelles mettant en valeur la montagne sont également prévues à ce stade pour l’hiver 2021-2022. Atout France présentera par ailleurs une stratégie permettant de stimuler l’attractivité de la destination France en lien avec les grands évènements, et développera également l’adhésion des partenaires aux actions du GIE.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p154-t480 pages=154 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p154-t480 pages=154 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5390,7 +5244,9 @@ Conformément au décret n° 2018-693 du 2 août 2018 modifiant le décret n° 2
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p155-t167 pages=155 unite="(en ETPT)" -->
+<!-- tableau id=p155-t167 pages=155 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 338 | 338 |
@@ -5456,10 +5312,9 @@ Le rôle de l’opérateur en 2022 sera central pour accompagner la relance des 
 <!-- p. 157 -->
 <!-- entete-page: PLF 2022 Diplomatie culturelle et d'influence OPÉRATEURS Programme n° 185 157 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p157-t178 pages=157 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p157-t178 pages=157 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5493,7 +5348,9 @@ Les crédits prévus en transferts du P 209 pour 8,7 M€ correspondent à des c
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p158-t167 pages=158 unite="(en ETPT)" -->
+<!-- tableau id=p158-t167 pages=158 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 254 | 253 |
@@ -5568,10 +5425,9 @@ L’Institut français participe à la réalisation de l’objectif 1 « renforc
 
 Les priorités et perspectives pour 2021 et 2022 demeurent celles prévues dans le cadre du Contrat d’Objectif et de Performance (COP) 2020-2022. L’opérateur poursuivra notamment le suivi du projet central de transformation numérique du réseau qui lui a été confié, tout comme le lancement du nouveaux programmes de résidence (dispositifs de résidences au Liban, en Haïti, mobilité Culture au Sahel). En outre, en raison des conséquences de la crise sanitaire, l’appui et la formation au réseau culturel demeureront prioritaires pour l’opérateur. Dans la droite ligne de la priorité ministérielle pour les industries culturelles et créatives, l’opérateur renforce son action en faveur de l’accompagnement des secteurs culturels et créatifs à l’international, articulée autour de la création, l’incubation, de la mise en réseau et de la promotion et l’export. Dans le cadre du dialogue entre les sociétés civiles françaises et étrangères, l’Institut français renforce son expertise dans la conception de programmes à l’attention de la jeunesse, autour de programmes phares (Safir, AyadaLab, etc.). A ce titre, l’opérateur amorce une réflexion stratégique sur la refonte de ses dispositifs d’accompagnement des sociétés civiles. L’Institut français travaille également au renforcement de sa coopération avec les territoires. Il est particulièrement mobilisé au service de la stratégie française au sein de l’Union européenne et il poursuivra la mise en œuvre des projets sur financements européens (programme AWA ou Archipel!). L'Institut est également engagé dans la future présidence française du Conseil de l’Union européenne. Enfin, la priorité présidentielle donnée à l’Afrique se traduit dans les actions de l’opérateur, qui consacre 32,55 % de son budget d’activités à la zone. Cette priorisation sera poursuivie en 2022.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p160-t598 pages=160 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p160-t598 pages=160 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5593,7 +5449,9 @@ En PLF 2022, le financement, depuis le programme 185 s’élève à 28,3 M€, m
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p161-t264 pages=161 unite="(en ETPT)" -->
+<!-- tableau id=p161-t264 pages=161 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 155 | 157 |
@@ -5682,7 +5540,7 @@ Ce contexte impacte les objectifs de performance de la direction des Français �
 ### INDICATEUR 1.1 – Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p166-t588 pages=166 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5739,7 +5597,7 @@ En 2020, l'activité visa a connu une baisse sans précédent, conséquence de l
 ### INDICATEUR mission 1.2 – Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p168-t163 pages=168 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5805,7 +5663,7 @@ La crise sanitaire de la covid-19 a révélé le rôle primordial du numérique 
 ### INDICATEUR 2.1 – Dématérialisation des services consulaires
 
 <!-- tableau id=p169-t442 pages=169 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5845,10 +5703,8 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p171-t262 pages=171 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -5858,10 +5714,8 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 | Total | 232 042 058 | 25 308 010 | 116 804 393 | 374 154 461 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p171-t411 pages=171 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -5876,10 +5730,8 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p172-t263 pages=172 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -5889,10 +5741,8 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 | Total | 236 786 471 | 9 867 000 | 125 354 393 | 372 007 864 | 393 896 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p172-t411 pages=172 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -5905,10 +5755,8 @@ Dès le début de la crise sanitaire, les Français de l'étranger ont été inv
 <!-- p. 173 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Français à l'étranger et affaires consulaires Programme n° 151 173 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p173-t226 pages=173 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5931,10 +5779,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p174-t286 pages=174 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5946,10 +5792,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p174-t499 pages=174 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5981,10 +5825,9 @@ Le programme 151 « Français à l’étranger et affaires consulaires » bén
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p175-t281 pages=175 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p175-t281 pages=175 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5997,10 +5840,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Le plafond d'autorisation des emplois du programme 151 dans le cadre du PLF 2022 est programmé à hauteur de 3 248 ETPT. Ce plafond reprend celui de la LFI 2021 auquel est ajouté une mesure de périmètre de +2 ETPT en provenance de la CNAV dans le cadre d'un partenariat MEAE-CNAV pour lutter contre la fraude au certificat d'existence.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p175-t568 pages=175 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p175-t568 pages=175 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6018,10 +5860,9 @@ Les commentaires sur l’évolution des emplois et les hypothèses d’entrées 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p176-t187 pages=176 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p176-t187 pages=176 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6031,7 +5872,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 3 246,00 | 3 248,00 | 0,00 | \+2,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p176-t318 pages=176 unite="(en ETP)" -->
+<!-- tableau id=p176-t318 pages=176 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 474,00 |
@@ -6044,10 +5887,8 @@ Les personnels relevant des catégories LOLF G3 « CDD et volontaires internatio
 
 A titre indicatif, sur le périmètre ministériel, la consommation de la catégorie G3 s’élevait en 2020 à 1  806 ETPT à l'étranger (soit 74 % du total des G3) et à 645 ETPT en administration centrale (26 % du total).
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p176-t573 pages=176 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -6082,10 +5923,8 @@ d) Outre ces activités de services, les consulats ont une importante fonction d
 
 L’indicateur de gestion des ressources humaines de la mission est affiché en tant qu’indicateur de performance 3.2 au niveau du programme 105.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p177-t671 pages=177-178 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -6111,10 +5950,9 @@ Le montant de la contribution employeur au compte d'affectation spéciale (CAS) 
 
 Le montant prévu au titre de l’allocation d’aide au retour à l’emploi (ARE) sur le programme 151 est de 0,16 M€ pour un nombre prévisionnel de 14 bénéficiaires.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p178-t338 pages=178 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p178-t338 pages=178 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -6160,10 +5998,8 @@ Les autres variations des dépenses de personnel s’élèvent à 1,7 M�
 
 Les autres variations comprennent également les prestations sociales et allocations diverses de catégorie 23 à hauteur de 0,19 M€ qui correspondent au remboursement d’une partie des cotisations de protection sociale complémentaire destinées à couvrir les frais de santé des agents civils et militaires de l’État conformément au décret n° 2021-1164 du 8 septembre 2021.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p179-t342 pages=179 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6177,10 +6013,8 @@ Les coûts globaux des agents de droit local (ADL - catégorie G5) sont calculé
 
 Le coût d’entrée prévisionnel des G5 est supérieur au coût de sortie prévisionnel afin de tenir compte des mesures prises en matière de fidélisation des agents de droit local en fonction de leur ancienneté et de leur forte spécialisation.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p179-t584 pages=179-180 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6216,20 +6050,16 @@ Les éléments de l'action sociale ministérielle sont présentés dans le proje
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p181-t318 pages=181 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 1 486 989 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 158 929 352 | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | 159 923 904 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 1 080 600 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p181-t434 pages=181 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6241,10 +6071,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 142 237 403 855 600 100 000 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p181-t669 pages=181 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6258,10 +6086,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION 59,9 %
 
-### 01 – Offre d'un service public de qualité aux Français à l'étranger
-
 <!-- tableau id=p182-t242 pages=182 -->
-01 – Offre d'un service public de qualité aux Français à l'étranger
+- **Titre** : 01 – Offre d'un service public de qualité aux Français à l'étranger
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6273,10 +6099,8 @@ Les dépenses de l’action 1 « Offre d’un service public de qualité aux Fra
 
 Les crédits inscrits au PLF 2022 sont en hausse par rapport à la LFI 2021 en s’établissant à 44,9 M€ en CP contre 30,8 M€ l’année antérieure. Cette augmentation s’explique par l’organisation des élections présidentielle et législatives de 2022 pour lesquelles un transfert en base de 12 857 155 €  HT2 du ministère de l’Intérieur est prévu.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p182-t483 pages=182 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6295,10 +6119,8 @@ Les crédits inscrits au PLF 2022 sont en hausse par rapport à la LFI 2021 en s
 <!-- p. 183 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 183 -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p183-t142 pages=183 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Activité | Description | Volume | Dotation 2022 (en CP) |
 | --- | --- | --- | --- |
@@ -6514,10 +6336,8 @@ Le PLF 2022 prévoit un transfert en base en provenance du ministère de l’Int
 
 - L’achat de matériels et fournitures pour l’organisation des scrutins dans les postes, frais de location de sites de vote et les dépenses de nettoyage à hauteur de 2,15 M€.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p189-t526 pages=189 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Activité › Adoption internationale | Volume › 4 OAA et 2 organisations non gouvernementales 18 projets dans 10 pays d’origine des enfants | Dotation 2022 en AE=CP (titre 6) › 250 000 € 300 000 € |
 | --- | --- | --- |
@@ -6653,10 +6473,8 @@ En 2022, le STAFE sera doté à hauteur de 2,04 M€, soit en légère augmentat
 
 ### ACTION 25,6 %
 
-### 02 – Accès des élèves français au réseau AEFE
-
 <!-- tableau id=p193-t460 pages=193 -->
-02 – Accès des élèves français au réseau AEFE
+- **Titre** : 02 – Accès des élèves français au réseau AEFE
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6666,10 +6484,8 @@ En 2022, le STAFE sera doté à hauteur de 2,04 M€, soit en légère augmentat
 
 L’action 2 « Accès des élèves français au réseau de l’AEFE » est constituée de deux enveloppes, celle des bourses scolaires et celle de l'aide aux élèves à besoin éducatif particulier. Les bourses sont attribuées aux élèves français scolarisés dans les établissements homologués par l’Agence pour l’enseignement français à l’étranger (AEFE). Elles sont attribuées sur critères sociaux et après examen par la commission consulaire des bourses locales et validation par la commission nationale des bourses, puis versées à l'AEFE.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p193-t661 pages=193 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6699,10 +6515,8 @@ Le montant consacré à l’extension de cette mesure requiert une dotation en 2
 
 ### ACTION 14,5 %
 
-### 03 – Instruction des demandes de visa
-
 <!-- tableau id=p194-t530 pages=194 -->
-03 – Instruction des demandes de visa
+- **Titre** : 03 – Instruction des demandes de visa
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6737,10 +6551,8 @@ Il s’agit principalement des frais irrépétibles auxquels peut être condamn�
 
 Le PLF 2022 prévoit ainsi un transfert en base de 1 597 855 € HT2, émanant du programme 105 du MEAE, qui avait précédemment la charge de ce dossier.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p195-t501 pages=195 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6758,10 +6570,8 @@ Le PLF 2022 prévoit ainsi un transfert en base de 1 597 855 € HT2, émanant d
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p196-t226 pages=196 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6777,10 +6587,8 @@ Les montants prévus en transferts pour l'AEFE correspondent aux crédits de l�
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p196-t572 pages=196 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 |  | LFI 2021 | LFI 2021 | LFI 2021 | LFI 2021 | LFI 2021 | LFI 2021 | PLF 2022 | PLF 2022 | PLF 2022 | PLF 2022 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6794,10 +6602,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 197 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Français à l'étranger et affaires consulaires Programme n° 151 197 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p197-t140 pages=197 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |

@@ -135,7 +135,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Les dispositions de l'article 115 de la loi de finances pour 2002 prévoient, pour la Présidence de la République, la production d'un document budgétaire destiné à l'information du Parlement. Le présent document est établi alors même que se met en place le comité de réflexion et de proposition sur la modernisation et le rééquilibrage des institutions de la Cinquième République. Or, parmi les sujets de réflexion impartis à celui-ci par la lettre de mission qui lui a été adressée, figure notamment la question du budget de la Présidence de la République, de sa plus grande transparence et de son contrôle. C'est la raison pour laquelle la dotation sollicitée pour la Présidence de la République, au titre de l'année 2008, reprend en volume (avec une inflation de 1,6 %) le montant des crédits de l'année précédente. Les conséquences d'ordre budgétaire des travaux du comité seront dégagées le moment venu. LA PRÉSENTATION BUDGÉTAIRE
 
 <!-- tableau id=p012-t377 pages=12 -->
-La dotation nécessaire au fonctionnement de la Présidence de la République est retracée dans le tableau suivant qui détaille les charges et les ressources d'une année à l'autre :
+- **Titre** : La dotation nécessaire au fonctionnement de la Présidence de la République est retracée dans le tableau suivant qui détaille les charges et les ressources d'une année à l'autre :
 
 |  | Budget 2007 | Budget 2008 | Variations 2008 / 2007 › Montant | Variations 2008 / 2007 › en % |
 | --- | --- | --- | --- | --- |
@@ -214,7 +214,7 @@ Les produits divers sont évalués à  365 000 €. Ce sont  notamment les contr
 ## ANNEXE
 
 <!-- tableau id=p016-t178 pages=16 -->
-Tableau des effectifs de la Présidence de la République (au 1er juillet 2007)
+- **Titre** : Tableau des effectifs de la Présidence de la République (au 1er juillet 2007)
 
 | Entité | Catégorie › A | Catégorie › B | Catégorie › C | Total |
 | --- | --- | --- | --- | --- |
@@ -376,7 +376,7 @@ La dotation de l’Etat est fixée en 2008 à 315 487 000 € contre 301 865 785
 <!-- entete-page: PLF 2008 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 <!-- tableau id=p027-t139 pages=27 -->
-Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
+- **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
 
 |  | Exécuté 2006 | Budget 2007 | Budget 2008 | Variation 2008 / 2007 › en valeur absolue | Variation 2008 / 2007 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -499,7 +499,7 @@ Pour 2008, la dotation annuelle de la société a été arrêtée à la somme de
 - 840 000 € sous forme de subvention d’investissement. 600 000 € constituent la tranche 2008 prévue par le plan pluriannuel d’équipement présenté et approuvé en conseil d’administration, contre 630 000 € en 2007. Par ailleurs, 240 000 € sont dus à l’Agence nationale des fréquences au titre du réaménagement des fréquences, contre 352 000 € en 2007. ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p032-t240 pages=32 -->
-Le tableau suivant récapitule les crédits demandés pour 2008 par l'Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2008 par l'Assemblée nationale et le Sénat :
 
 |  | Dotation 2006 | Dotation 2007 | Dotation 2008 | Variation 2008/2007 › en valeur absolue | Variation 2008/2007 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -562,7 +562,7 @@ Ces crédits exceptionnels portent sur :
 | V – Frais généraux | 1 884 973 |
 | Total | 7 752 473 |
 
-* : Travaux en 2008 : 937 000 €
+- **Note** : * : Travaux en 2008 : 937 000 €
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -575,10 +575,8 @@ Ces crédits exceptionnels portent sur :
 <!-- p. 40 -->
 <!-- entete-page: 40 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2008 -->
 
-## Prévisions budgétaires pour l’année 2008 : Frais de fonctionnement et frais de justice
-
 <!-- tableau id=p040-t152 pages=40 -->
-Prévisions budgétaires pour l’année 2008 : Frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2008 : Frais de fonctionnement et frais de justice
 
 |  |  | Prévisions |
 | --- | --- | --- |

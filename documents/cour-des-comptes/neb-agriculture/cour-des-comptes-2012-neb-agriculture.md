@@ -237,10 +237,8 @@ APAFAR à hauteur de 101,28 M€ en AE et 171,47 M€ en CP. Ces marges donnent 
 
 12 COUR DES COMPTES
 
-###### Synthèse de la gestion des crédits 2012 de la mission APAFAR :
-
 <!-- tableau id=p012-t191 pages=12 -->
-Synthèse de la gestion des crédits 2012 de la mission APAFAR :
+- **Titre** : Synthèse de la gestion des crédits 2012 de la mission APAFAR :
 
 | Données en M€ | Programme 149 › AE | Programme 149 › CP | Programme 154 › AE | Programme 154 › CP | Programme 206 › AE | Programme 206 › CP | Programme 215 › AE | Programme 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -255,9 +253,9 @@ Synthèse de la gestion des crédits 2012 de la mission APAFAR :
 | Fonds de concours+ attributions de produits | 0,43 | 0,43 | 2,39 | 2,39 | 18,25 | 18,34 | 9,58 | 10,78 | 30,65 | 31,94 |
 | Total des crédits disponibles | 343,89 | 351,04 | 2 096,06 | 2 221,23 | 561,72 | 563,49 | 771,91 | 757,07 | 3 773,58 | 3 892,84 |
 | Crédits consommés | 338,11 | 348,05 | 2 081,92 | 2 196,13 | 543,28 | 544,29 | 758,11 | 750,34 | 3 721,43 | 3 838,81 |
-<!-- /tableau -->
 
-Source : MAAF.
+- **Source** : MAAF.
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: 13 COUR DES COMPTES -->
@@ -269,7 +267,7 @@ En 2012, les crédits ouverts de la mission APAFAR affichent une hausse de 0,9 %
 Cette nouvelle augmentation tient principalement aux reports de crédits de 2011 sur 2012 (101 M€ d’AE et 258 M€ de CP) qui s’expliquent par le règlement des indemnités liées à la sécheresse de 2011 (111,8 M€) et des ouvertures de fonds de concours (30,6 M€ en AE et 31,9 M€ en CP).
 
 <!-- tableau id=p013-t378 pages=13 -->
-Le taux d’exécution sur les crédits disponibles (crédits ouverts déduction faite des crédits non dégelés et des fonds de concours tardifs) atteint 99,2 % pour les AE et 99,4 % pour les CP.
+- **Titre** : Le taux d’exécution sur les crédits disponibles (crédits ouverts déduction faite des crédits non dégelés et des fonds de concours tardifs) atteint 99,2 % pour les AE et 99,4 % pour les CP.
 
 | Autorisations d'engagement (AE) en M€ | P.149 | P.154 | P.206 | P.215 | Mission APAFAR |
 | --- | --- | --- | --- | --- | --- |
@@ -279,7 +277,7 @@ Le taux d’exécution sur les crédits disponibles (crédits ouverts déduction
 <!-- /tableau -->
 
 <!-- tableau id=p013-t507 pages=13 -->
-(a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits.
+- **Titre** : (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits.
 
 | Crédits de paiement (CP) en M€ | P.149 | P.154 | P.206 | P.215 | Mission APAFAR |
 | --- | --- | --- | --- | --- | --- |

@@ -27,10 +27,8 @@ Ce jeu de données présente les cotations environnementales réalisées pour le
 
 Les différents onglets :  - justification des cotations des crédits budgétaires  - justification des cotations des taxes affectées plafonnées  - justification des cotations des dépenses fiscales  - Cotation AFITF : présente la répartition des cotations réalisées sur les taxes affectées à l'Agence de financements des infrastructures de transport de France, qui sont renseignées dans l'onglet "Taxes affectées plafonnées"  - Changements de cotation : présente les changements de cotations ayant eu lieu dans le cadre de la publication du rapport "budget vert" annexé au PLF 2026. Les changements de cotation globale sont également renseignés à partir de la page 24 du rapport "budget vert".  - Onglets France 2030 : Dans le cadre de la mission "Investir pour la France de 2030", les programmes d’investissement 4 (PIA 4) et France 2030 sont cotés depuis la 3e édition (PLF 2023). La cotation se fait à la maille de l’appel à projets, de la manière la plus précise possible, sur la base des appels à projets publiés et engagés en 2023, 2024 et 2025 (jusqu’à la date de publication du budget vert) et des crédits de paiement prévus pour le PLF 2026. Des montants par action, par opérateur et par catégorie de cotation globale (favorable, neutre ou non coté) ont ensuite été calculés, en lien avec le Secrétariat général pour l’investissement (SGPI), afin de résumer l’impact environnemental du PIA 4 et de France 2030.  - Politique agricole commune - PSN : Dans une logique d’extension du périmètre du budget vert, des travaux de cotation de l’impact environnemental de la politique agricole commune (PAC) en France, à partir du Plan stratégique national (PSN) associé, ont été engagés en 2025. Les justifications de ces nouvelles cotations sont présentées dans cet onglet.  - justification des cotations des dépenses de fonctionnement
 
-# Crédits budgétaires
-
 <!-- tableau id=p002-t001 feuille="Crédits budgétaires" plage=A1:X192 -->
-Crédits budgétaires
+- **Titre** : Crédits budgétaires
 
 | Type dépense | Mission | Numéro programme | Programme | Code action | Action | Code dépense | Libellé | Atténuation | Adaptation | Eau | Déchets | Pollutions | Biodiversité | Cotation globale | % 2024 (si différent de 100) | % 2025 (si différent de 100) | % 2026 (si différent de 100) | Catégorie générale | Explication de la dépense | Justification | Exécution 2024 (CP) | LFI 2025 (CP) (ou prévision 2025 si dépense fiscale) | PLF 2026 (CP) (ou prévision 2026 si dépense fiscale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -227,10 +225,8 @@ Crédits budgétaires
 | Crédits budgétaires | Financement des aides aux collectivités pour l'électrification rurale | 794 | Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 794-08 | Appel à projets innovants | 794-08 | Appel à projets innovants | 3 | 2 | 0 | 0 | 2 | 0 | Favorable |  |  |  | Énergie | Cette action a pour objet d’aider à la réalisation d’opérations exceptionnelles présentant un caractère innovant pour la distribution en électricité et développées en partenariat avec le ou les gestionnaires de réseau de distribution concernés. Ces opérations doivent présenter un intérêt certain pour améliorer la qualité de service des réseaux en basse tension, pouvoir être dupliquées sur plusieurs parties du territoire et s’appuyer sur un modèle économique pertinent. En particulier, le coût des opérations, exploitation et entretien inclus, ne doit pas excéder celui d’une opération de raccordement de référence, telle que définie à l’article 1er de l’arrêté du 28 août 2007, ou s’il l’excède, le surcoût doit être proportionné à l’amélioration de la qualité de service. | L'action finance des projets qui, en créant des énergies renouvelables et/ou en juxtaposant des outils de flexibilité, permettent de produire moins d'énergie du mix énergétique moyen et d'améliorer la qualité de service des réseaux de distribution d'électricité, d'où la cotation favorable sur l'axe atténuation (soutien au développement des énergies renouvelables). Des co-bénéfices sont également attendus en termes de lutte contre les pollutions et d'adaptation (sous réserve que le réseau de production électrique soit d'autant plus résilient face au changement climatique qu'il est décentralisé et renouvelable). | 0 | 100 000 | 500 000 |
 <!-- /tableau -->
 
-# Taxes affectées plafonnées
-
 <!-- tableau id=p003-t001 feuille="Taxes affectées plafonnées" plage=A1:W26 -->
-Taxes affectées plafonnées
+- **Titre** : Taxes affectées plafonnées
 
 | Type dépense | Mission | Numéro programme | Programme | Affectataire (si taxe affectée) | Code TA | Libellé | Atténuation | Adaptation | Eau | Déchets | Pollutions | Biodiversité | Cotation globale | % 2024 (si différent de 100) | % 2025 (si différent de 100) | % 2026 (si différent de 100) | Catégorie générale | Explication de la dépense | Justification | Exécution 2024 (CP) | LFI 2025 (CP) (ou prévision 2025 si dépense fiscale) | PLF 2026 (CP) (ou prévision 2026 si dépense fiscale) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -261,10 +257,8 @@ Taxes affectées plafonnées
 | Taxes affectées plafonnées | Agriculture, alimentation, forêt et affaires rurales | 206 | Sécurité et qualité sanitaires de l'alimentation | Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES) | AFF1-TA79 | Taxe sur la vente des produits phytopharmaceutiques disposant d'une autorisation de mise sur le marché (AMM) | 0 | 0 | 0 | 0 | 2 | 0 | Favorable |  |  |  | Agriculture | La taxe est affectée à l'Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail (ANSES). | Les projets portés par l'ANSES contribuent indirectement à la lutte contre les pollutions, par exemple via la publication d'évaluations des risques pour l'environnement associés aux produits phytosanitaires.  Par rapport à la précédente édition publiée avec le PLF 2023, les taxes affectées à l'ANSES sont désormais cotées neutres sur l’axe biodiversité aux motifs suivants :  La mission première de l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail est d’ordre sanitaire. L’ANSES contribue directement à la protection des populations humaines (risques pour la santé humaine) mais également des animaux d’élevage (santé des animaux) et des végétaux cultivés (phytosanitaires). A ce titre, elle mène des actions de recherche, de surveillance et d’évaluation des risques relatives à l’alimentation, la santé des animaux, la santé des végétaux, la santé au travail et la santé-environnement.  Par ces actions, l’Agence cible donc la protection d’espèces végétales et animales au sens sanitaire (lutte contre les maladies pouvant atteindre ces animaux et végétaux) mais non pas dans un objectif de préservation de la biodiversité c’est-à-dire de la diversité génétique, de la diversité des espèces animales et végétales, et de la diversité des écosystèmes. Parmi les activités de l'ANSES, seule la lutte contre les espèces invasives (ne correspondant  pas à une majorité des dépenses et activités de l'ANSES), qui est l’une des principales pressions responsables de l’érosion de la biodiversité d’après l’IPBES (Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques), contribue directement à la préservation de la biodiversité. La majorité des autres activités de l’ANSES n’a pas d’objectif direct de préservation de la biodiversité, et pas d'impact indirect positif documenté sur celle-ci.  Les montants des financements associés spécifiquement à la lutte contre les espèces invasives ne représentant pas la majorité des activités et des dépenses de l'ANSES, une cotation neutre sur l’axe biodiversité est choisie en cohérence avec la méthodologie Budget Vert. Cette cotation neutre permet en particulier de bien distinguer les dépenses d’agences ou d’instituts dont la mission principale est la préservation de la biodiversité, de dépenses majoritairement centrées sur un objectif de santé sanitaire, sans que les co-bénéfices sur la préservation de la biodiversité soient clairement documentés et correspondent à une majorité de la dépense ou des activités associées. | 4 200 000 | 4 200 000 | 4 200 000 |
 <!-- /tableau -->
 
-# Dépenses fiscales
-
 <!-- tableau id=p004-t001 feuille="Dépenses fiscales" plage=A1:Y127 -->
-Dépenses fiscales
+- **Titre** : Dépenses fiscales
 
 | Type dépense | Mission | Numéro programme | Programme | Impôt (si dépense fiscale) | Code dépense | Libellé | Atténuation | Adaptation | Eau | Déchets | Pollutions | Biodiversité | Cotation globale | % 2024 (si différent de 100) | % 2025 (si différent de 100) | % 2026 (si différent de 100) | Catégorie générale | Référence juridique Code | Référence juridique Référence | Explication de la dépense | Justification | Exécution 2024 (réalisation 2024) | LFI 2025 (prévision 2025) | PLF 2026 (prévision 2026) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -396,10 +390,8 @@ Dépenses fiscales
 | Dépenses fiscales | Écologie, développement et mobilité durables | 181 | Prévention des risques | Autres droits | 990203 | Tarif réduit de la composante « déchets » de la TGAP en Corse | 0 | 0 | 0 | -1 | 0 | 0 | Défavorable |  |  |  | Industrie | code des douanes | # 266 nonies-1-A-j | Cette dépense fiscale correspond à un tarif réduit de la composante "déchets" de la taxe générale sur les activités polluantes (en euros par tonne perçue par l'installation) pour la Corse. En Corse, entre le 1er janvier 2025 et le 31 décembre 2029, est appliquée une réfaction de 20 %. | Cette dépense fiscale correspond à un tarif réduit d'une taxe dont l'assiette correspond à un tonnage de déchets enfouis ou incinérés. Elle désincite donc à la réduction du volume de déchets enfouis ou incinérés, pour les collectivités d'Outre-Mer éligibles au tarif réduit, en réduisant le signal-prix associé. Elle est donc cotée défavorablement sur l'axe Déchets. | - | - | 2000000 |
 <!-- /tableau -->
 
-# Cotation AFITF
-
 <!-- tableau id=p005-t002 feuille="Cotation AFITF" plage=A2:C12 -->
-Cotation AFITF
+- **Titre** : Cotation AFITF
 
 |  | Budget initial 2025 CP | % sur total |
 | --- | --- | --- |
@@ -420,7 +412,7 @@ Cotation AFITF
 Cotation pour la 5e édition annexée au PLF 2025 (cellule vide si la dépense n'existait pas en PLF 2025)
 
 <!-- tableau id=p006-t002 feuille="Changements de cotation" plage=A2:W47 -->
-Cotation pour la 6e édition annexée au PLF 2026
+- **Titre** : Cotation pour la 6e édition annexée au PLF 2026
 
 | Type de dépense | Mission | Numéro programme | Programme | Code dépense | Libellé | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | % 2025 | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | % 2026 | Commentaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -468,10 +460,8 @@ Cotation pour la 6e édition annexée au PLF 2026
 | › Dépenses de fonctionnement |  |  |  |  | Transport maritime de personnes et de biens | 1 | 0 | 0 | 0 | 1 | 0 | Favorable |  | 1 | 0 | 0 | 0 | 0 | 0 | Favorable |  | La cotation sur l’axe "pollutions" est revue et désormais considérée neutre. Par rapport au contrefactuel qui serait le bus thermique ou l’avion, les ferrys utilisent souvent du fioul lourd, qui génère des émissions significatives de SO2 en plus des particules fines et NOx aussi émises par le transport routier ou aérien. Les comparaisons quantitatives des émissions de polluants entre avions et ferrys ne permettent pas de conclure à un impact favorable sur l'axe "pollutions" pour le transport maritime. |
 <!-- /tableau -->
 
-# FR 2030 - Notes moyennes
-
 <!-- tableau id=p007-t002 feuille="FR 2030 - Notes moyennes" plage=B2:I31 -->
-FR 2030 - Notes moyennes
+- **Titre** : FR 2030 - Notes moyennes
 
 | Action | Opérateur | Notes moyennes › Atténuation | Notes moyennes › Adaptation | Notes moyennes › Eau | Notes moyennes › Déchets | Notes moyennes › Pollution | Notes moyennes › Biodiversité |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,10 +495,9 @@ FR 2030 - Notes moyennes
 | › | CDC | 2 | 2 | 0 | 0 | 2 | 0 |
 <!-- /tableau -->
 
-# FR 2030 - Synthèse CP2026
-
-<!-- tableau id=p008-t002 feuille="FR 2030 - Synthèse CP2026" plage=B2:X86 unite="en millions d'euros" -->
-FR 2030 - Synthèse CP2026
+<!-- tableau id=p008-t002 feuille="FR 2030 - Synthèse CP2026" plage=B2:X86 -->
+- **Titre** : FR 2030 - Synthèse CP2026
+- **Unité** : en millions d'euros
 
 | Mission "Investir pour la France de 2030" › Programmes › P421 Soutenir les progrès de l'enseignement et de la recherche | Mission "Investir pour la France de 2030" › Actions PIA › Territoires d'innovation pédagogique › Nouveaux cursus à l'université | Mission "Investir pour la France de 2030" › Programmes LOLF › 421 | Mission "Investir pour la France de 2030" › Actions budgétaires › 421-07 › 421-01 | Mission "Investir pour la France de 2030" › Opérateur › CDC › ANR | Cotations CP › CP 2026 › 22,70 › 20,00 | Cotations CP › % favorable › 0 % | Cotations CP › % neutre › 0 % | Cotations CP › % NC › 100 % | Cotations CP › CP favorable › 0,0 | Cotations CP › CP neutre › 0,0 | Cotations CP › CP NC › 22,7 › 20,0 | CP 2026 Mission investir pour la France › en millions d'euros | CP 2026 Mission investir pour la France | CP 2026 Mission investir pour la France › Favorable | CP 2026 Mission investir pour la France › Favorable | CP 2026 Mission investir pour la France › Neutre | CP 2026 Mission investir pour la France › Neutre | CP 2026 Mission investir pour la France › NC | CP 2026 Mission investir pour la France › NC | CP 2026 Mission investir pour la France › Montant total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -595,10 +584,8 @@ FR 2030 - Synthèse CP2026
 |  |  |  |  |  | 5 497,83 | 35,1 % | 48,4 % | 16,5 % | 1 928,4 | 2 660,8 | 908,7 |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-# FR 2030 -Cotation programmation
-
 <!-- tableau id=p009-t002 feuille="FR 2030 -Cotation programmation" plage=A2:M295 -->
-FR 2030 -Cotation programmation
+- **Titre** : FR 2030 -Cotation programmation
 
 | Numéro objectif & levier | dénomination objectif & levier | stratégie nationale & objets FR30 | procédures de sélection | Outil | Opérateur | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité et gestion durable des espaces naturels, agricoles et forestiers | Cotation globale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -897,10 +884,8 @@ FR 2030 -Cotation programmation
 | Levier 4 | Maîtriser les technologies numériques souveraines et sûres | SA Intelligence artificielle | « Testing & Experimentation Facility » (TEF) du programme Europe Numérique sur le développement de composants de nouvelle génération PREVAIL | 424.2 | ANR | NC | NC | NC | NC | NC | NC | NC |
 <!-- /tableau -->
 
-# Politique agricole commune -PSN
-
 <!-- tableau id=p010-t001 feuille="Politique agricole commune -PSN" plage=A1:S122 -->
-Politique agricole commune -PSN
+- **Titre** : Politique agricole commune -PSN
 
 | Fonds européen | Type de dépense | Programme PSN | Mesure PSN | Libellé mesure | Atténuation climat | Adaptation climat | Eau | Déchets | Pollution | Biodiversité | Cotation globale | Montant total mesure 2026 (M€) | Montant 2026 (M€) | Quote part | Part Bio (d'apès mission IGF-IGEDD) | Part HVE (d'après mission) | Explication de la dépense | Justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1027,10 +1012,8 @@ Politique agricole commune -PSN
 | FEAGA | Aides diverses | 78 | 78.01 | Accès à la formation, au conseil ; actions de diffusion et échanges de connaissances et d’informations | 1 | 1 | 1 | 1 | 1 | 1 | Favorable | 19,47 | 19,47 | 100 % |  |  | La mesure vise le renforcement des compétences et la diffusion des connaissances afin de permettre aux publics cibles de faire évoluer leurs pratiques. Cela passe notamment par la formation, le conseil individualisé ou collectif et l’accès rapide à l’information technique, l’innovation et la diffusion des connaissances, y compris via les technologies numériques. | Ce type d’intervention pourra avoir des incidences environnementales neutres à très positives en fonction des contenus de formation, typologies de conseil et diffusion des connaissances et innovation effectivement déployés auprès des actifs agricoles et forestiers. Les incidences seront potentiellement nulles, pour des formations ou innovations purement techniques, à positives pour les projets de transfert de systèmes de production respectueux de l’environnement ou contribuant à la transition écologique et climatique (biomatériaux, EnR, valorisation du patrimoine écologique…).  Proposition de cotation +1 sur tous les axes car les effets sont incertains |
 <!-- /tableau -->
 
-# Dépenses de fonctionnement
-
 <!-- tableau id=p011-t001 feuille="Dépenses de fonctionnement" plage=A1:J52 -->
-Dépenses de fonctionnement
+- **Titre** : Dépenses de fonctionnement
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

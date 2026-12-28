@@ -139,10 +139,8 @@ Il importe, enfin, de souligner le maintien des efforts de l’ensemble des acte
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
-##### Tableau 1. Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p007-t248 pages=7 -->
-Tableau 1. Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Tableau 1. Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 | en M€ | + | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -162,9 +160,9 @@ Tableau 1. Synthèse des crédits initiaux, des mouvements de crédits et des cr
 | › FdC et AdP | Ouverture | 13,1 | 13,1 | - | - | 3,1 | 3,1 | 16,2 | 16,0 |
 | Total des crédits disponibles |  | 895,3 | 522,6 | 77,3 | 88,0 | 550,2 | 553,8 | 1 522,8 | 1 164,4 |
 | Crédits consommés |  | 850,5 | 495,1 | 74,8 | 86,7 | 524,6 | 546,4 | 1 449,9 | 1 128,2 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 ### A - Une exécution des crédits proche de la prévision
 
@@ -188,10 +186,8 @@ Pour ce qui est des dépenses hors titre 2, la quasi-totalité des crédits disp
 <!-- p. 9 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 9 -->
 
-##### Tableau 2. Evolution des crédits consommés entre 2013 et 2012
-
 <!-- tableau id=p009-t215 pages=9 -->
-Tableau 2. Evolution des crédits consommés entre 2013 et 2012
+- **Titre** : Tableau 2. Evolution des crédits consommés entre 2013 et 2012
 
 | en € | + | Gestion 2012 › AE | Gestion 2012 › CP | Gestion 2013 › AE | Gestion 2013 › CP | Ecart › AE | Ecart › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -208,9 +204,9 @@ Tableau 2. Evolution des crédits consommés entre 2013 et 2012
 | › | Titre 3 | 521,64 | 424,14 | 411,27 | 432,76 | -110,37 | 8,62 |
 | › | Titre 5 | 16,36 | 16,09 | 14,56 | 14,91 | -1,80 | -1,18 |
 | › | Titre 6 | 0,39 | 0,39 | 0,09 | 0,09 | -0,30 | -0,30 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Pour le programme 129, la baisse de 76,83 M€ en titre 2 correspond principalement au transfert des crédits vers le programme 333 (consommation de 98,27 M€ en 2012), à la création par transfert du SGMAP (+ 11,45 M€) et à la poursuite de la montée en puissance de l’ANSSI (+ 5,34 M€). En hors titre 2, l’évolution à la hausse correspond à la consommation de crédits à hauteur de 370 M€ en AE pour l’opération immobilière Ségur-Fontenoy, à la création du SGMAP dont la consommation de 2013 s’élève à 38,1 M€ en AE et 41,6 M€ en CP.
 
@@ -319,10 +315,8 @@ Pour le programme 333, les crédits sans emplois se montent à 25,6 M€ en AE e
 
 ### sous-consommation et renforcement de structures
 
-##### Tableau 3. Evolution du plafond d’emploi et de son exécution
-
 <!-- tableau id=p016-t270 pages=16 -->
-Tableau 3. Evolution du plafond d’emploi et de son exécution
+- **Titre** : Tableau 3. Evolution du plafond d’emploi et de son exécution
 
 |  |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -335,9 +329,9 @@ Tableau 3. Evolution du plafond d’emploi et de son exécution
 | › Programme 333 | Schéma d'emploi réalisé | 0 | 0 | -3 |
 | › | Plafond d'emploi (ETPT) | 0 | 840 | 837 |
 | › | Exécution du plafond d'emploi (ETPT) | 0 | 800 | 803 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Le plafond d’emploi du programme 129 passe de 2 829 ETPT en 2012 à 2 185 en 2013, soit une baisse de 644 ETPT, résultant, notamment, du transfert de 836 ETPT vers le programme 333, du renforcement de l’ANSSI par 52 ETPT et de la DISIC par 15 ETPT, ainsi que de l’apport de 137 ETPT dans le cadre de la création du SGMAP.
 
@@ -350,10 +344,8 @@ Le plafond d’emploi du programme 308 passe de 736 ETPT en 2012 à 744 en 2013,
 
 Pour ce qui est du programme 333, il supporte 837 emplois autorisés répartis entre 498 emplois de DDI et adjoint (fonctionnaires détachés sur emplois fonctionnels de directeurs de l’administration territoriale de l’Etat - DATE) et 339 emplois dans les secrétariats généraux des affaires régionales, dont 48 relèvent du statut de DATE (les SGAR et leurs adjoints). La sous-consommation de 34 emplois s’explique par des délais incompressibles pour les recrutements sur des emplois de DATE. Quant à la réalisation du schéma d’emploi de - 3 ETPT en 2013, elle a porté sur le périmètre hors DATE puisque la liste de ces derniers est fixée réglementairement et ne peut donc se voir appliquer une partie du schéma d’emploi.
 
-##### Tableau 4. Décomposition de l’évolution de la masse salariale
-
 <!-- tableau id=p017-t354 pages=17 -->
-Tableau 4. Décomposition de l’évolution de la masse salariale
+- **Titre** : Tableau 4. Décomposition de l’évolution de la masse salariale
 
 | en M€ | Programme 129 | Programme 308 | Programme 333 |
 | --- | --- | --- | --- |
@@ -365,9 +357,9 @@ Tableau 4. Décomposition de l’évolution de la masse salariale
 | GVT positif (mesures individuelles) | 952 203 | 525 379 | 243 869 |
 | Mesures diverses | 1 418 684 | -979 339 | -585 667 |
 | Exécution 2013 | 162 782 868 | 53 148 388 | 73 055 364 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Sur le programme 129, le GVT négatif est légèrement positif car le coût moyen des entrants a été supérieur à celui des sortants. A l’inverse, sur les deux autres programmes, le GVT négatif a permis de réaliser des économies, le coût des sortants étant supérieur à celui des entrants. Ce fut notamment le cas pour le Défenseur des droits, pour un montant de 380 870 €.
 
@@ -380,10 +372,8 @@ Quant aux mesures diverses, elles se justifient sur le programme 129, par la var
 
 ### B - Les efforts d’économie sur les autres dépenses de fonctionnement
 
-##### Tableau 5. Évolution des dépenses de fonctionnement
-
 <!-- tableau id=p018-t348 pages=18 -->
-Tableau 5. Évolution des dépenses de fonctionnement
+- **Titre** : Tableau 5. Évolution des dépenses de fonctionnement
 
 | en M€ | Exécution 2011 (1) | Exécution 2012 (2) | LFI 2013 | Exécution 2013 (3) | LFI 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -413,10 +403,8 @@ Quant au programme 333, il a vu la poursuite de la rationalisation du parc autom
 
 ### C - Des dépenses d’intervention maîtrisées
 
-##### Tableau 6. Les dépenses d’intervention
-
 <!-- tableau id=p020-t212 pages=20 -->
-Tableau 6. Les dépenses d’intervention
+- **Titre** : Tableau 6. Les dépenses d’intervention
 
 | Programme | Catégorie | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -426,14 +414,12 @@ Tableau 6. Les dépenses d’intervention
 |  | Dépenses discrétionnaires | 0,1 | 0,07 | 0,04 |
 | 308 | Total dépenses d’intervention | 0,1 | 0,07 |  |
 | + |  |  |  | 0,04 |
+
+- **Source** : DSAF
 <!-- /tableau -->
 
-Source : DSAF
-
-##### Tableau 7. Les dépenses d’intervention par action
-
 <!-- tableau id=p020-t318 pages=20 -->
-Tableau 7. Les dépenses d’intervention par action
+- **Titre** : Tableau 7. Les dépenses d’intervention par action
 
 | en € | Montant 2013 › AE | Montant 2013 › CP |
 | --- | --- | --- |
@@ -447,9 +433,9 @@ Tableau 7. Les dépenses d’intervention par action
 | Action 2 - CNIL | 31 140 | 31 140 |
 | Action 9 - Défenseur des droits | 6 250 | 6 250 |
 | Total des dépenses du programme 308 | 37 390 | 37 390 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les dépenses d’intervention de la mission sont des dépenses discrétionnaires recouvrant des subventions accordées principalement à des associations, des fondations ou des instituts de recherche. Elles s’inscrivent dans une trajectoire continue, voire en réduction, et leur exécution a été conforme à la programmation, la différence résultant essentiellement des mesures de réserve de précaution ainsi que de la réserve parlementaire venue abonder les dotations. Leur programmation et leur volumétrie obéissent aux conditions fixées par la lettre de cadrage du Premier ministre. Quant aux subventions versées au titre de la réserve parlementaire, elles sont conformes aux amendements votés par l’Assemblée nationale.
 
@@ -462,10 +448,8 @@ Les subventions relevant de l’action 1 sont des dépenses discrétionnaires no
 
 ### D - Des dépenses d’investissement limitées et stables
 
-##### Tableau 8. L’évolution des dépenses d’investissement
-
 <!-- tableau id=p021-t436 pages=21 -->
-Tableau 8. L’évolution des dépenses d’investissement
+- **Titre** : Tableau 8. L’évolution des dépenses d’investissement
 
 | en M€ |  | Exécution 2011 › AE | Exécution 2011 › CP | Exécution 2012 › AE | Exécution 2012 › CP | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,9 +463,9 @@ Tableau 8. L’évolution des dépenses d’investissement
 | Programme 333 |  |  |  |  |  |  |  |  |  |
 |  | Immobilisations incorporelles | - | - | - | - | - | - | - | - |
 | Total |  | 38,2 | 31,6 | 29,8 | 36,3 | 121,3 | 118,7 | 28,2 | 31,4 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les dépenses d’investissement sont peu importantes sur l’ensemble de la mission. En LFI 2013, les crédits de titre 5 ont représenté 121,4 M€ en AE et 118,6 M€ en CP, soit 9,7 % des AE totales de la mission et 9,8 % des CP. En exécution, les montants étaient de 28,3 M€ en AE (soit une exécution de 23,25 % des crédits initiaux) et de
 
@@ -503,10 +487,8 @@ Le montant des AE affectées non engagées à la fin de l’exercice 2013 et sus
 
 Enfin, les seuils de l’évaluation socio-économique prescrite par l’article 17 de la LPFP pour 2012-2017 ont été précisés par un décret du 23 décembre 2013 relatif à la procédure d’évaluation des investissements publics. Depuis l’entrée en vigueur de ce texte, aucune opération d’investissement portée par la mission n’a fait l’objet d’une évaluation s’inscrivant dans ce cadre.
 
-##### Tableau 9. Restes à payer sur investissements
-
 <!-- tableau id=p023-t366 pages=23 -->
-Tableau 9. Restes à payer sur investissements
+- **Titre** : Tableau 9. Restes à payer sur investissements
 
 | en M€ | 2014 | 2015 | 2016 | 2017 | 2018 et plus | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -514,9 +496,9 @@ Tableau 9. Restes à payer sur investissements
 | Programme 308 | 0,17 | 0,00 | 0,00 | 0,00 | 0,00 | 0,17 |
 | Programme 333 | 2,20 | 1,00 | 1,00 | 1,10 | 25,60 | 30,90 |
 | Total | 17,25 | 1,14 | 1,00 | 1,10 | 25,60 | 46,09 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 La part la plus importante des restes à payer sur investissement au 31 décembre 2013 correspond au remboursement, sur le programme 333, d’un crédit-bail d’un montant de 30,97 M€ pour le bâtiment « Le Tripode », hébergeant la direction régionale de l’environnement, de l’aménagement et du logement des Pays de la Loire, qui a donné lieu à l’ouverture d’une tranche fonctionnelle en 2011.
 
@@ -535,10 +517,8 @@ L’IHEDN et l’INHESJ sont sous la tutelle du SGDSN, tandis que le CIFAD et l�
 
 Le principe de la réduction de 10 % des crédits de fonctionnement définie pour le budget triennal 2011-2013 n’a véritablement été appliqué que pour l’IHEDN et l’INHESJ (hors loyers). L’ensemble des dépenses des opérateurs a, tout de même, été réduit de 7,3 % sur la période.
 
-##### Tableau 10. Evolution des dépenses de fonctionnement
-
 <!-- tableau id=p024-t451 pages=24 -->
-Tableau 10. Evolution des dépenses de fonctionnement
+- **Titre** : Tableau 10. Evolution des dépenses de fonctionnement
 
 | en M€ | Exécution 2011 | Exécution 2012 | Prévision 2013 | Evolution |
 | --- | --- | --- | --- | --- |
@@ -549,9 +529,9 @@ Tableau 10. Evolution des dépenses de fonctionnement
 | OFDT | 2,04 | 1,88 | 1,14 | -44,1 % |
 | CIFAD | 0,4 | 0,44 | 0,47 | 17,5 % |
 | Total | 15,52 | 15,3 | 14,39 | -7,3 % |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Les autres opérateurs se sont efforcés de maîtriser leurs dépenses, sous l’effet de diverses contraintes, justifiées au regard, soit de la structure même de leurs dépenses, soit d’objectifs plus ambitieux à enveloppe constante. La grande chancellerie de la Légion d’honneur a ainsi pour objectif de maintenir en-deçà de 5 M€ son budget de fonctionnement courant malgré les charges supplémentaires.
 
@@ -566,18 +546,16 @@ Les subventions pour charges de service public (SCSP) versées sur le titre 3 se
 
 Il faut, également, préciser que le programme 723 - Contribution aux dépenses immobilières - ne prend plus en charge les travaux immobiliers de la grande chancellerie de la Légion d’honneur, ces investissements étant désormais financés par le programme 129. Ainsi, une dotation en fonds propres de 2,5 M€ lui a été versée sur le titre 7 et la mise en réserve de précaution de 6 %, soit 0,2 M€, a été appliquée à cette dotation.
 
-##### Tableau 11. Les ressources accordées aux opérateurs
-
 <!-- tableau id=p025-t620 pages=25 -->
-Tableau 11. Les ressources accordées aux opérateurs
+- **Titre** : Tableau 11. Les ressources accordées aux opérateurs
 
 | en M€ | Exécution 2011 | Exécution 2012 | LFI 2013 | Exécution 2013 |
 | --- | --- | --- | --- | --- |
 | Crédits budgétaires | 55,6 | 58,2 | 49,1 | 51,8 |
 | Taxes affectées | - | - | - | - |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -638,10 +616,8 @@ Il convient, enfin, de souligner qu’il n’est, pour l’ensemble de la missio
 
 Dans le budget triennal 2013-2015, les crédits de la mission pour 2013 s’élèvent à 1 204,6 M€ en AE et 1 161,1 M€ en CP. Les crédits de la LFI 2013 s’élèvent à 1 253,1 M€ en AE (+4,03 %) et 1 209,6 M€ en CP (+4,18 %). Cette évolution de la budgétisation s’explique par des amendements adoptés lors des débats parlementaires, principalement celui ayant transféré les crédits et les emplois nécessaires à la création du SGMAP, qui a augmenté les crédits de titre 2 de 11,2 M€ et les crédits hors titre 2 de 36,4 M€. Par ailleurs, la LFR a annulé 1,6 M€ sur le titre 2, à la suite de l’abattement technique exceptionnel de 30 points du taux de contribution des personnels civils au CAS Pensions au mois de décembre 2013, ainsi que 104,3 M€ en AE et 45,8 M€ en CP en hors titre 2, les crédits étant devenus sans emploi.
 
-##### Tableau 12. Evolution de l’exécution par rapport au triennal
-
 <!-- tableau id=p030-t363 pages=30 -->
-Tableau 12. Evolution de l’exécution par rapport au triennal
+- **Titre** : Tableau 12. Evolution de l’exécution par rapport au triennal
 
 | en M€ | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
 | --- | --- | --- | --- | --- |
@@ -659,9 +635,9 @@ Tableau 12. Evolution de l’exécution par rapport au triennal
 | › Programme 308 | 76,8 | 75,8 | 88,7 | 86,7 |
 | › Programme 333 | 538,4 | 524,6 | 440,6 | 547,1 |
 | Ecart | 115,9 | 389,9 | -55,9 | 8,7 |
-<!-- /tableau -->
 
-Source : DSAF
+- **Source** : DSAF
+<!-- /tableau -->
 
 Quant à l’exécution de la mission, elle a, dans l’ensemble, respecté les plafonds arrêtés lors du budget triennal 2011-2013, en dépit des difficultés liées à la sous-budgétisation initiale du programme 333. Il en ressort que la trajectoire 2011-2013 a été respectée et que la LFI 2013 était soutenable. Pour le programme 333, il faut préciser que la programmation annuelle, en raison de la part très importante des dépenses incompressibles, n’a été soutenable que grâce au dégel d’une partie de la réserve de précaution dès le 15 janvier 2013.
 

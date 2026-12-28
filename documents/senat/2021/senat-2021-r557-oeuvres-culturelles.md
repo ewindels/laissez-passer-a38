@@ -417,7 +417,7 @@ Sous-section 2 (sans changement) : Mission d’encouragement au développement
 de l’offre légale et d’observation de l’utilisation licite et illicite d’œuvres et d’objets protégés par un droit d’auteur ou par un droit voisin sur les réseaux de
 
 <!-- tableau id=p018-t469 pages=18 -->
-communications électroniques
+- **Titre** : communications électroniques
 
 |  |  |
 | --- | --- |
@@ -443,7 +443,7 @@ communications électroniques
 Sous-section 4 (sans changement) : Mission de régulation et de veille dans le domaine des mesures techniques de protection et d’identification des œuvres et
 
 <!-- tableau id=p019-t149 pages=19 -->
-des objets protégés par un droit d’auteur ou un droit voisin
+- **Titre** : des objets protégés par un droit d’auteur ou un droit voisin
 
 |  |  |
 | --- | --- |
@@ -895,7 +895,7 @@ Le présent article propose donc d’étendre la protection prévue à l’artic
 ### II. – La position de la commission
 
 <!-- tableau id=p037-t278 pages=37 -->
-La commission est favorable à cette mesure, qui permet de prendre en compte l’importance de l’écosystème des podcast dans le paysage numérique.
+- **Titre** : La commission est favorable à cette mesure, qui permet de prendre en compte l’importance de l’écosystème des podcast dans le paysage numérique.
 
 |  |
 | --- |
@@ -975,10 +975,8 @@ Face à l’absence d’avancée significative près de deux ans après le vote 
 
 L’amendement portant article additionnel adopté par la commission à l’initiative de David Assouline (COM-33) s’inspire du « modèle australien ».
 
-## Il vise à contraindre les plateformes à entamer et conclure des négociations en vue de fixer le montant de la rémunération pour la reprise des publications de presse, sous peine d’astreinte.
-
 <!-- tableau id=p040-t498 pages=40 -->
-Il vise à contraindre les plateformes à entamer et conclure des négociations en vue de fixer le montant de la rémunération pour la reprise des publications de presse, sous peine d’astreinte.
+- **Titre** : Il vise à contraindre les plateformes à entamer et conclure des négociations en vue de fixer le montant de la rémunération pour la reprise des publications de presse, sous peine d’astreinte.
 
 |  |
 | --- |
@@ -1094,7 +1092,7 @@ L’article 3-1 de la loi du 30 septembre 1986 relative à la liberté de commun
 Conformément à la nouvelle mission générale de lutte contre le piratage confiée par l’article 1er du projet de loi à l’Arcom, il serait inséré un nouvel article 3-2 à la loi de 1986. Il indiquerait que l’Arcom assure les missions prévues « à l’article L. 331-12 » du CPI, dans sa rédaction issue de l’article 1er. De manière plus large, l’Arcom serait également chargée de veiller « au respect de la propriété littéraire et artistique ».
 
 <!-- tableau id=p046-t428 pages=46 -->
-La commission est favorable à cette mesure de coordination.
+- **Titre** : La commission est favorable à cette mesure de coordination.
 
 |  |
 | --- |
@@ -1170,7 +1168,7 @@ Il n’en a pourtant rien été puisque le projet de loi prévoit de doubler le 
 Le collège de l’Arcom comprendrait ainsi un membre en activité du Conseil d’État désigné par le vice-président du Conseil d’État ainsi qu’un membre en activité de la Cour de cassation désigné par le premier président de la Cour de cassation. Ces deux magistrats auraient plus particulièrement pour mission de mettre en œuvre la compétence de réponse graduée actuellement exercée par les membres de la commission de la protection des droits de l’Hadopi. Ils exerceraient cette compétence à tour de rôle comme titulaire et comme suppléant, pour la moitié de leur mandat.
 
 <!-- tableau id=p049-t600 pages=49 -->
-L’évolution de la composition du collège de l’Arcom
+- **Titre** : L’évolution de la composition du collège de l’Arcom
 
 |  | CSA | « Arcom V1 » « pjl Riester » | « Arcom V2 » « pjl Bachelot » |
 | --- | --- | --- | --- |
@@ -1640,10 +1638,8 @@ Lors de l’examen en première lecture du projet de loi relatif à la communica
 
 À l’initiative du rapporteur, la commission a décidé d’insérer cette disposition dans le présent projet de loi (COM-75) afin de ne pas interdire des opérations limitées de rapprochements entre réseaux. La hausse du seuil de 10 millions ne change pas l’équilibre entre les groupes de radio à dimension nationale et les radios indépendantes soucieuses d’éviter une trop grande concentration.
 
-## Cet article prévoit également l’indexation de ce seuil tous les cinq ans sur l’évolution de la population française par décret en Conseil d’État, afin de tenir compte des évolutions démographiques.
-
 <!-- tableau id=p071-t264 pages=71 -->
-Cet article prévoit également l’indexation de ce seuil tous les cinq ans sur l’évolution de la population française par décret en Conseil d’État, afin de tenir compte des évolutions démographiques.
+- **Titre** : Cet article prévoit également l’indexation de ce seuil tous les cinq ans sur l’évolution de la population française par décret en Conseil d’État, afin de tenir compte des évolutions démographiques.
 
 |  |
 | --- |
@@ -1789,7 +1785,7 @@ Le présent article propose d’introduire un montant maximal de sanction en cas
 Le montant de la pénalité infligée ne pourrait excéder deux fois le montant de l’obligation annuelle d’investissement dans la production et trois fois en cas de récidive.
 
 <!-- tableau id=p077-t464 pages=77 -->
-Il convient de relever que, dès le stade de la mise en demeure, un recours peut être introduit devant le Conseil d’État, car les mises en demeure sont des actes qui font grief.
+- **Titre** : Il convient de relever que, dès le stade de la mise en demeure, un recours peut être introduit devant le Conseil d’État, car les mises en demeure sont des actes qui font grief.
 
 |  |
 | --- |
@@ -1860,7 +1856,7 @@ Tout d’abord, il tient compte de la jurisprudence du Conseil d’État et du C
 Ensuite, le deuxième alinéa de l’article 42-4 serait complété afin de prévoir que le rapporteur devant le collège de l’Arcom puisse être assisté par des adjoints nommés suivant une procédure équivalente.
 
 <!-- tableau id=p080-t411 pages=80 -->
-Enfin, il serait précisé qu’une mise en demeure qui n’a donné lieu à aucune sanction dans un délai de cinq ans serait caduque.
+- **Titre** : Enfin, il serait précisé qu’une mise en demeure qui n’a donné lieu à aucune sanction dans un délai de cinq ans serait caduque.
 
 |  |
 | --- |

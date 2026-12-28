@@ -295,10 +295,8 @@ Le Centre national de développement du sport (CNDS) ne bénéficie pas de subve
 
 ##### 1.1.1 Synthèse de l’exécution en AE/CP dans le budget triennal
 
-###### Tableau n° 1 : Programmation et exécution des crédits en 2015 - Autorisations d'engagements et crédits de paiement en M€
-
 <!-- tableau id=p011-t333 pages=11 -->
-Tableau n° 1 : Programmation et exécution des crédits en 2015 - Autorisations d'engagements et crédits de paiement en M€
+- **Titre** : Tableau n° 1 : Programmation et exécution des crédits en 2015 - Autorisations d'engagements et crédits de paiement en M€
 
 | Autorisations d'engagements (en M€) | programme 163 › AE | programme 163 › CP | programme 219 › AE | programme 219 › CP | Mission sport jeunesse et vie associative › AE | Mission sport jeunesse et vie associative › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -315,9 +313,9 @@ Tableau n° 1 : Programmation et exécution des crédits en 2015 - Autorisations
 | Fonds de concours et att. produits | 0,55 | 0,55 | 15,93 | 15,93 | 16,48 | 16,48 |
 | Total des crédits disponibles | 270,27 | 272,33 | 233,56 | 242,65 | 503,83 | 514,99 |
 | Crédits consommés | 265,13 | 265,44 | 229,61 | 238,75 | 494,74 | 504,19 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 La loi de programmation des finances publiques (LPFP) 2014-2019 a fixé les plafonds de crédits alloués à la mission Sport, jeunesse et vie associative à 450 M€ pour l’exercice budgétaire 2015.
 
@@ -537,18 +535,16 @@ Les crédits de personnel et de fonctionnement concourant à la mise en œuvre d
 
 Ces dépenses2 sont peu élevées : elles représentent 18,10 M€ en 2015, soit 3,59 % des crédits consommés de la mission. Entre 2014 et 2015, elles ont progressé de 4,02 %.
 
-###### Tableau n°3 - Evolution des dépenses de fonctionnement en M€
-
 <!-- tableau id=p021-t449 pages=21 -->
-Tableau n°3 - Evolution des dépenses de fonctionnement en M€
+- **Titre** : Tableau n°3 - Evolution des dépenses de fonctionnement en M€
 
 | Dépense de fonctionnement (catégorie 31) | Exec. 2013 | Exec. 2014 | LFI 2015 | Exec. 2015 |
 | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 17,72 | 17,40 | 16,87 | 18,10 |
 | Dépenses à périmètre constant | 17,72 | 17,40 | 16,87 | 18,10 |
-<!-- /tableau -->
 
-Source : direction des finances, des achats et des services (DFAS)
+- **Source** : direction des finances, des achats et des services (DFAS)
+<!-- /tableau -->
 
 Une large part (83 %) des dépenses de fonctionnement du programme 163 - Jeunesse et vie associative consiste en une participation de l’Etat au fonctionnement du GIP Agence du service civique. L’augmentation sensible des dépenses de fonctionnement entre 2014 et 2015 (de 2,37 M€ à 3,23 M€) s’explique par la progression des dépenses, notamment de communication, de l’agence pour réussir la montée en charge du service civique.
 
@@ -563,10 +559,8 @@ Quant au programme 219 – Sport, la consommation 2015 des crédits de fonctionn
 
 Les dépenses d’intervention représentent 199,2 M€ en 2015 dont 87 M€ pour le programme 163 et 111,2 M€ pour le programme 219. Elles sont en progression de 8,97 % par rapport à l’exécution 2014 pour la mission, ce qui inverse la tendance à la baisse constatée depuis quelques années. Cependant, cette évolution concerne surtout le programme 163, puisque les dépenses d’intervention du programme 219 sont stables par rapport à 2014.
 
-###### Tableau n° 4 : Evolution des dépenses d'intervention depuis 2013 de la Mission Sport jeunesse et vie associative en M€
-
 <!-- tableau id=p022-t484 pages=22 -->
-Tableau n° 4 : Evolution des dépenses d'intervention depuis 2013 de la Mission Sport jeunesse et vie associative en M€
+- **Titre** : Tableau n° 4 : Evolution des dépenses d'intervention depuis 2013 de la Mission Sport jeunesse et vie associative en M€
 
 | Catégorie | 2013 | 2014 | LFI 2015 | 2015 | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -574,9 +568,9 @@ Tableau n° 4 : Evolution des dépenses d'intervention depuis 2013 de la Mission
 | Dépenses discrétionnaires | 194,3 | 181,4 | 179,3 | 199,0 | 245,6 |
 | Dotations réglementées | 32,3 | 1,2 | 0,0 | 0,1 | 5,0 |
 | Total des dépenses d'intervention | 242,9 | 182,8 | 181,5 | 199,2 | 253,1 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Ces crédits concernent, pour les dispositifs les plus importants : le soutien aux fédérations sportives (78,4 M€ en 2015, 86,3 M€ en 2014, 87,5 M€ en 2013), ainsi que le soutien aux projets associatifs FONJEP (24,8 M€ en 2013, 16,9 M€ en 2014, 25,5 M€ en 2015). Il convient de noter que la LPFP 2012-2017 n’a ni repris, ni reformulé d’objectif global de réduction des dépenses d’intervention.
 
@@ -612,19 +606,17 @@ Pour le programme 219 - Sport, ces dépenses se sont élevées à 8,14M€ en AE
 
 L’analyse de l’exécution des dépenses d’investissement en 2015 confirme la tendance de moyen terme d’une baisse des crédits dédiés à ces opérations. Si l’exécution traduit une sous consommation des CP (94,5 %), la consommation des AE excèdent de 16,4 % les crédits ouverts en LFI.
 
-###### Tableau n°5 : Dépenses d’investissement de la mission sport, jeunesse et vie associative (en M€)
-
 <!-- tableau id=p024-t460 pages=24 -->
-Tableau n°5 : Dépenses d’investissement de la mission sport, jeunesse et vie associative (en M€)
+- **Titre** : Tableau n°5 : Dépenses d’investissement de la mission sport, jeunesse et vie associative (en M€)
 
 |  | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP | LFI 2016 › AE | LFI 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 163 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Programme 219 | 10,66 | 14,30 | 14,30 | 18,63 | 6, 99 | 18,56 | 8,14 | 17,55 | 0,69 | 8,10 |
 | Total | 10,66 | 14,30 | 14,30 | 18,63 | 6,99 | 18,56 | 8,14 | 17,55 | 0,69 | 8,10 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Ces crédits concernent en 2015 la poursuite de la rénovation des équipements de l’INSEP, réalisée sous maîtrise d’ouvrage de l’État et des opérations de modernisation relatives à quatre CREPS, pour la plupart éjà engagées avant 20157. L’évolution des restes à payer - 57,27 M€ au 31 décembre 2015 contre 70,100M€ au 31 décembre 2014 – s’inscrit dans la perspective d’une décentralisation programmée du patrimoine des CREPS.
 
@@ -652,10 +644,8 @@ Les biens, droits et obligations de cet établissement, y compris à l’égard 
 
 En prenant en compte les taxes affectées et les différentes catégories de subvention, les dépenses destinées au financement des opérateurs de la mission se sont élevées à 544,13 M€ en 2015, en augmentation de 7,3 % par rapport à l’exécution 2014. Les subventions pour charges de service public (titre 32) représentent, à elles seules, 54,31 % du total des dépenses de la mission.
 
-###### Tableau n°7 : Financement des opérateurs (en M€)
-
 <!-- tableau id=p026-t291 pages=26 -->
-Tableau n°7 : Financement des opérateurs (en M€)
+- **Titre** : Tableau n°7 : Financement des opérateurs (en M€)
 
 | Tous opérateurs de la mission | 2013 | 2014 | LFI 2015 | 2015 | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -663,9 +653,9 @@ Tableau n°7 : Financement des opérateurs (en M€)
 | Prog 219 Subventions pour charge de service public | 94,35 | 96,29 | 99,43 | 98,95 | 102,03 |
 | Autres financements : Taxes affectées | 272,20 | 272,20 | 270,00 | 270,00 | 264,25 |
 | TOTAL | 505,41 | 507,19 | 521,12 | 544,13 | 660,91 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Cette évolution s’explique par une augmentation des subventions versées aux opérateurs du programme 163 – Jeunesse et vie associative. En effet, l’Agence du service civique a vu sa subvention pour charges de service public progresser de 28,4 %. Elle atteint désormais 173,9 M€ en exécution 2015 contre 135,4 M€ en 2014. Le financement du dispositif du service civique représente désormais 98 % du montant alloué aux opérateurs sur le programme 163. Parallèlement, l’INJEP a également enregistré, en raison de sa disparition dans sa forme juridique de 2015 au 1er janvier 2016, une forte diminution des subventions qui lui étaient allouées, passant de 3,27 M€ en 2014 à 1,29 M€ en 2015, soit une diminution de plus de la moitié.
 
@@ -701,18 +691,16 @@ Pour l’ensemble des opérateurs du programme 219- Sport, la part des crédits 
 
 La LPFP 2012-2017 fixe aux opérateurs l’objectif d’une « maîtrise » de leurs effectifs, avec un taux moyen d’effort de 0,7 %.
 
-###### Tableau n°8 : Emplois des opérateurs sous plafond (ETP)
-
 <!-- tableau id=p028-t241 pages=28 -->
-Tableau n°8 : Emplois des opérateurs sous plafond (ETP)
+- **Titre** : Tableau n°8 : Emplois des opérateurs sous plafond (ETP)
 
 |  | 2011 | 2012 | 2013 | 2014 | LFI 2015 | 2015 | LFI 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 163 | 54 | 54 | 56 | 54 | 55 | 63 | 41 |
 | Programme 219 | 881 | 1 600 | 1 568 | 1 608 | 1 601 | NC | 535 |
-<!-- /tableau -->
 
-Source : PAP et RAP - DFAS
+- **Source** : PAP et RAP - DFAS
+<!-- /tableau -->
 
 Pour le programme 219- Sport, après la forte augmentation des plafonds d’emplois sur la période 2010-2012 (802 en 2010 ; 1 600 en 2012)9, le périmètre s’est stabilisé en 2013, avec 1 568 ETP, puis est reparti à la hausse, avec 1 608 ETP en 2014. Pour 2015, la loi de finances a prévu une stabilisation avec 1 601 ETP, tandis que la subvention pour masse salariale a augmenté de 2,75 M€ (+ 3,5 %) après prise en compte des réductions d’effectifs, de l’impact du dispositif Sauvadet (+ 1,2 M€), du GVT et des mesures catégorielles ou indemnitaires.
 
@@ -735,10 +723,8 @@ Le nombre d’emplois hors plafond des opérateurs demeure significatif. Sur le 
 
 L’importance des dépenses fiscales de la mission Sport, jeunesse et vie associative et leur disproportion par rapport au budget global de celle-ci ont été régulièrement relevées dans les précédentes notes d’exécution budgétaire de la Cour.
 
-###### Tableau n°9 : Evolution des dépenses fiscales
-
 <!-- tableau id=p029-t340 pages=29 -->
-Tableau n°9 : Evolution des dépenses fiscales
+- **Titre** : Tableau n°9 : Evolution des dépenses fiscales
 
 |  | Dépenses fiscales rattachées au programme 163 › Nombre de dispositifs | Dépenses fiscales rattachées au programme 163 › Montant total (M€) | Dépenses fiscales rattachées au programme 219 › Nombre de dispositifs | Dépenses fiscales rattachées au programme 219 › Montant total (M€) | Dépenses fiscales rattachées à la mission › Nombre de dispositifs | Dépenses fiscales rattachées à la mission › Montant total (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -747,9 +733,9 @@ Tableau n°9 : Evolution des dépenses fiscales
 | 2015 | 13 | 2 482 | 5 | 54 | 18 | 2 536 |
 | Evolution sur 3 ans | = | \+ 190 | \+ 3 | \+ 37 | \+ 3 | \+ 227 |
 | LFI 2016 | 13 | 2 483 | 5 | 59 | 18 | 2 542 |
-<!-- /tableau -->
 
-Source : RAP et PAP
+- **Source** : RAP et PAP
+<!-- /tableau -->
 
 Le coût total des dépenses fiscales s’élevait à 1 457 M€ en 2009 et est estimé à 2 536 M€ en 2015, soit une hausse de 74 % en sept ans. C’est le programme 163- Jeunesse et Vie associative qui concentre l’essentiel des dépenses fiscales associées à la mission (97,9 %), soit près de neuf fois les crédits ouverts sur le programme 163 (272,33 M€).
 

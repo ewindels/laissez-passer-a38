@@ -219,7 +219,7 @@ Dans ce cadre, la demande de dotation 2025 s’élève à 125,66 M€, soit +2,5
 ### LES DÉPENSES
 
 <!-- tableau id=p012-t489 pages=12 -->
-Les dépenses sont ventilées en quatre grandes catégories :
+- **Titre** : Les dépenses sont ventilées en quatre grandes catégories :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -373,18 +373,16 @@ Ce budget est en hausse de 3,8 % pour 2024 par rapport au budget initial pour 20
 
 Les recettes budgétaires propres sont attendues à 1,9 M€, stables par rapport au budget pour 2023. Il est par ailleurs rappelé que les ressources budgétaires propres effectivement constatées ont été supérieures à la prévision tant en 2023 (+1,3 M€) et en 2022 (+5 M€), qu’en 2021 (+0,6 M€) ou en 2020 (+2 M€). Après avoir été portée en 2023 au niveau des dépenses de fonctionnement, soit 571 M€ (+3,3 %), et indexée, pour les exercices suivants, sur le taux d’inflation, la dotation de l’État s’élève en 2024 à 607,6 M€. L’indexation sur le taux d’inflation prévisionnel pour 2024 (2,4 % dans le programme de stabilité de 2023), auquel s’ajoutent l’effet de la hausse du point d’indice sur les dépenses ainsi que certaines opérations immobilières, notamment la rénovation de la bibliothèque, ont en effet conduit à rehausser le montant de la dotation de 6,4 % par rapport à 2023 (+36,6 M€). Les ressources budgétaires de l’Assemblée nationale (dotation de l’État et ressources budgétaires propres) étant, en prévision, insuffisantes pour couvrir la totalité des dépenses budgétaires, puisque les dépenses d’investissement sont supérieures aux recettes budgétaires propres, un prélèvement sur les disponibilités serait nécessaire à hauteur de 12,7 M€ dans l’hypothèse où l’ensemble des crédits seraient consommés, soit un étiage en baisse par rapport aux prélèvements prévus dans les budgets pour 2023, 2022 et 2021 (respectivement 26,7 M€, 51,3 M€ et 42,9 M€). Il est toutefois précisé que les prélèvements finalement opérés ont systématiquement été inférieurs aux prévisions ces quatre dernières années (cf. tableau infra).
 
-### Résultat budgétaire projeté et effectivement exécuté 2020-2024 (en M€)
-
 <!-- tableau id=p019-t383 pages=19 -->
-Résultat budgétaire projeté et effectivement exécuté 2020-2024 (en M€)
+- **Titre** : Résultat budgétaire projeté et effectivement exécuté 2020-2024 (en M€)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Budget initial | -48,5 M€ | -42,9 M€ | -51,3 M€ | -26,7 M€ | -12,7 M€ |
 | Exécution | -20,7 M€ | -37,3 | -39,3 | -19,6 |  |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 ### L’EXECUTION PROVISOIRE 2024 ET LA DEMANDE D’UNE DOTATION COMPLEMENTAIRE
 
@@ -412,7 +410,7 @@ En retranchant un certain nombre d’économies ou de moindres dépenses pour la
 ### Estimation des surcoûts liés à la dissolution et au renouvellement de l’Assemblée nationale en 2024 (a)
 
 <!-- tableau id=p020-t333 pages=20-21 -->
-.
+- **Titre** : .
 
 | Objet | Prévision au titre de l’exercice 2024 (en euros) |
 | --- | --- |
@@ -489,10 +487,8 @@ Le budget de l’Assemblée nationale pour 2025 prévoit un total de dépenses d
 
 Le tableau ci-après indique les principaux postes du budget et leur évolution depuis 2023.
 
-### Budget 2025 de l’Assemblée nationale (synthèse)
-
 <!-- tableau id=p022-t518 pages=22 -->
-Budget 2025 de l’Assemblée nationale (synthèse)
+- **Titre** : Budget 2025 de l’Assemblée nationale (synthèse)
 
 |  |  | Réalisé › 2023 | Taux exécution | Budget › 2024 | Budget › 2025 | Var. budget 2025/2024 › En € | Var. budget 2025/2024 › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -529,9 +525,9 @@ Budget 2025 de l’Assemblée nationale (synthèse)
 | D – RECETTES BUDGÉTAIRES PROPRES | 3 239 689 | 168,9 % | 1 852 409 | 2 132 800 | 280 391 | 15,1 % |
 | E – DOTATION DE L’ÉTAT | 571 005 584 |  | 607 647 569 | 617 977 578 | 10 330 009 | 1,7 % |
 | F – SOLDE BUDGÉTAIRE (D+E-C) | -19 631 481 |  | -12 662 020 | -23 074 822 | – 10 412 802 | 82,2 % |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat Compte tenu de ressources budgétaires propres s’élevant à 2,1 M€, et d’une dotation de 618,0 M€, le solde budgétaire serait un déficit de 23,1 M€, se creusant de 3,4 M€ par rapport au déficit 2023. Cette évolution résulte en premier lieu de la hausse des dépenses de fonctionnement liée, en partie, à la hausse des prix, en particulier des fluides (7,4 M€ en 2025, +21 % par rapport à 2024). Elle tient également compte des conséquences, en 2025, du renouvellement en 2024 de l’Assemblée (hausse des contributions à la Caisse de pensions des anciens députés au FAMDRE) et d’une progression des charges de personnel notamment due à la hausse de la contribution de l’Assemblée nationale à la Caisse de retraites des personnels (+4,2 M€). Le graphique ci-après présente l’évolution pluriannuelle des dépenses depuis 2012.
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat Compte tenu de ressources budgétaires propres s’élevant à 2,1 M€, et d’une dotation de 618,0 M€, le solde budgétaire serait un déficit de 23,1 M€, se creusant de 3,4 M€ par rapport au déficit 2023. Cette évolution résulte en premier lieu de la hausse des dépenses de fonctionnement liée, en partie, à la hausse des prix, en particulier des fluides (7,4 M€ en 2025, +21 % par rapport à 2024). Elle tient également compte des conséquences, en 2025, du renouvellement en 2024 de l’Assemblée (hausse des contributions à la Caisse de pensions des anciens députés au FAMDRE) et d’une progression des charges de personnel notamment due à la hausse de la contribution de l’Assemblée nationale à la Caisse de retraites des personnels (+4,2 M€). Le graphique ci-après présente l’évolution pluriannuelle des dépenses depuis 2012.
+<!-- /tableau -->
 
 ### Évolution des dépenses de l’Assemblée nationale et de la dotation de l’État depuis 2012
 
@@ -612,19 +608,17 @@ Une partie substantielle de cette évolution s’explique également par celle d
 
 Le coût des personnels contractuels hors présidence, à hauteur de 29,5 M€ hors prestations familiales, est également en hausse (+3,6 M€, soit +14,0 %), du fait de l’augmentation de leur effectif (remplacement de certains fonctionnaires partant à la retraite et éventuelles créations de postes correspondant à des besoins nouveaux en compétences spécialisées). Le nombre de contractuels dans les services devrait ainsi être de 550 au 31 décembre 2024 et de 559 au 31 décembre 2025, soit un effectif moyen de 555 contractuels à rémunérer en 2025 (à comparer à un effectif moyen de 466 contractuels dans le budget 2024, réestimé à 524). Le coût des prestations familiales porte le coût global des personnels contractuels hors présidence à 29,8 M€. Compte tenu de la hausse du nombre prévisionnel de fonctionnaires (+7) et d’agents contractuels (+9), le total des effectifs hors présidence est attendu en augmentation de 16 agents à la fin de l’année 2025. Le coût total des agents contractuels de la présidence est évalué à 1,3 M€, soit une reconduction du montant prévu en 2024.
 
-### Personnel de droit public employé à l’Assemblée nationale
-
 <!-- tableau id=p026-t652 pages=26 -->
-Personnel de droit public employé à l’Assemblée nationale
+- **Titre** : Personnel de droit public employé à l’Assemblée nationale
 
 | En effectif physique au 31/12 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (est. init.) | 2024 (est. rév) | 2025 (prev) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agents contractuels (présidence et services) | 239 | 268 | 354 | 402 | 498 | 495 | 550 | 559 |
 | Fonctionnaires | 983 | 945 | 913 | 864 | 841 | 750 | 812 | 819 |
 | TOTAL | 1 222 | 1 213 | 1 267 | 1 266 | 1 339 | 1 245 | 1 362 | 1 378 |
-<!-- /tableau -->
 
-Source : Assemblée nationale ; chiffres au 31/12. Les charges sociales et diverses, auxquelles se rattachent la subvention et les contributions de l’Assemblée au fonds de sécurité sociale des personnels et à la Caisse de retraites des personnels, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que les charges de recrutement et de formation professionnelle du personnel, s’établiraient à 74,5 M€, en hausse de 5,9 % par rapport à la prévision pour 2024 (70,3 M€).
+- **Source** : Assemblée nationale ; chiffres au 31/12. Les charges sociales et diverses, auxquelles se rattachent la subvention et les contributions de l’Assemblée au fonds de sécurité sociale des personnels et à la Caisse de retraites des personnels, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que les charges de recrutement et de formation professionnelle du personnel, s’établiraient à 74,5 M€, en hausse de 5,9 % par rapport à la prévision pour 2024 (70,3 M€).
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
@@ -697,10 +691,8 @@ S’y ajoutent, en outre, une provision pour dépenses imprévues et non affect�
 
 La principale ressource budgétaire de l’Assemblée nationale est la dotation de l’État, dont l’évolution est retracée dans le tableau ci-dessous.
 
-### Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2020-2025
-
 <!-- tableau id=p029-t448 pages=29 -->
-Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2020-2025
+- **Titre** : Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2020-2025
 
 |  |  | Budge t initial | Budget réalisé | Dotation › État | Évolution de la dotation de › l’État (M€) | Évolution de la dotation de › l’État (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -738,14 +730,14 @@ Il convient en outre de rappeler qu’il peut exister des différences significa
 ### Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale
 
 <!-- tableau id=p030-t608 pages=30 -->
-sur le FCP Concorde 96 (au 31/12)
+- **Titre** : sur le FCP Concorde 96 (au 31/12)
 
 | En M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 31/08/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres immobilisés | 319,5 | 262,3 | 270,3 | 261,1 | 283,2 | 285,9 | 277,6 | 203,9 | 218,2 | 183,2 |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 ### CONCLUSION
 
@@ -1198,10 +1190,8 @@ Depuis 2023, les dépenses du Conseil sont réparties selon les quatre « action
 
 \2. Élections, referendum, R.I.P 3. Relations extérieures et communication 4.Administration de l’institution
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2025 ENTRE LES 4 ACTIONS
-
 <!-- tableau id=p050-t488 pages=50 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2025 ENTRE LES 4 ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2025 ENTRE LES 4 ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1227,7 +1217,7 @@ PROJET DE BUDGET Pour l’année 2025
 Les prévisions budgétaires pour l’année 2025 sont identiques aux sommes allouées pour l’exercice 2024.
 
 <!-- tableau id=p051-t306 pages=51 -->
-La somme demandée est la même que celle sollicitée en 2024 soit 984 000 €
+- **Titre** : La somme demandée est la même que celle sollicitée en 2024 soit 984 000 €
 
 | Dotation demandée (en €) | PLF 2024 | PLF 2025 |
 | --- | --- | --- |

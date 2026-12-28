@@ -76,7 +76,6 @@ Relecteurs : Arnaud Guénivet, Ornella Malagutti, Isabelle Moina-Obeka, Manuelle
 Visuels titres chapitres : CEREMA et ONISR
 
 <!-- p. 3 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Chiffres clés de la sécurité routière pour l’année 2025
 
@@ -159,7 +158,6 @@ Visuels titres chapitres : CEREMA et ONISR
 Sources : ONISR données définitives 2025.
 
 <!-- p. 4 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Sources de données et méthodologie
 
@@ -194,7 +192,6 @@ Du fait de la coexistence des deux sources de données dans le département du R
 En dernière étape, on redistribue les blessés estimés selon le sexe grâce à la répartition de l’estimation Registre, et selon le milieu sur la base des répartitions observées dans les BAAC.
 
 <!-- p. 5 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ### Sommaire
 
@@ -265,7 +262,6 @@ En dernière étape, on redistribue les blessés estimés selon le sexe grâce �
 
 <!-- p. 8 -->
 <!-- entete-page: 8 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Synthèse du bilan définitif 2025 de l’accidentalité routière
 
@@ -353,7 +349,6 @@ Presque 8 tués sur 10 sont de sexe masculin. Chez les 0-13 ans, on compte presq
 
 <!-- p. 9 -->
 <!-- entete-page: 9 -->
-<!-- pied-page: Panorama – Synthèse du bilan 2025 de l’accidentalité routière -->
 
 ##### Selon le mode de déplacement
 
@@ -407,19 +402,18 @@ Parmi les 252 personnes décédées, 132 sont décédées dans l’accident qu�
 
 <!-- p. 10 -->
 <!-- entete-page: 10 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Bilan de l’accidentalité en France métropolitaine
 
 <!-- tableau id=p010-t106 pages=10 -->
-En 2025, 3 263 personnes sont décédées en France métropolitaine en 2025. La mortalité est en hausse de + 2,2 % par rapport à 2024.
+- **Titre** : En 2025, 3 263 personnes sont décédées en France métropolitaine en 2025. La mortalité est en hausse de + 2,2 % par rapport à 2024.
 
 |  | 2019 56 016 184 068 70 490 239 045 16 248 3 244 | 2024 51 058 180 026 64 535 235 610 15 924 3 193 | 2025 51 837 189 146 65 366 247 155 16 751 3 263 | Evolution 2025- 2025-2019 2024 -7,5% +1,5% +2,8% +5,1% -7,3% +1,3% +3,4% +4,9% +3,1% +5,2% +0,6% +2,2% |
 | --- | --- | --- | --- | --- |
 | Accidents BAAC Accidents estimés Blessés BAAC Blessés estimés dont Blessés graves Tués |  |  |  |  |
-<!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
+<!-- /tableau -->
 
 Évolution de la mortalité routière annuelle en France métropolitaine depuis 2010
 
@@ -551,12 +545,11 @@ Dans les 6 autres régions métropolitaines, la mortalité cumulée est de 1 425
 
 <!-- p. 11 -->
 <!-- entete-page: 11 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les réseaux routiers
 
 <!-- tableau id=p011-t118 pages=11 -->
-Parmi les 3 263 personnes décédées sur les routes en 2025, les routes hors agglomération enregistrent 60 % des décès (près de 2 000 tués) et 49 % des blessés graves.
+- **Titre** : Parmi les 3 263 personnes décédées sur les routes en 2025, les routes hors agglomération enregistrent 60 % des décès (près de 2 000 tués) et 49 % des blessés graves.
 
 |  |  | 2019 | 2024 | 2025 | Évolution 2025-2019 | 2025-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -568,12 +561,12 @@ Parmi les 3 263 personnes décédées sur les routes en 2025, les routes hors ag
 |  | Hors agglo | 7 545 | 7 578 | 8 218 | \+8,9% | \+8,5% |
 | › estimés | En agglo | 7 558 | 7 272 | 7 454 | -1,4% | \+2,5% |
 |  | Total | 16 248 | 15 924 | 16 751 | \+3,1% | \+5,2% |
+
+- **Source** : ONISR données définitives 2025
 <!-- /tableau -->
 
-Sources : ONISR données définitives 2025
-
 <!-- tableau id=p011-t293 pages=11 -->
-Répartition des tués et des blessés graves selon le milieu routier en France métropolitaine en 2025
+- **Titre** : Répartition des tués et des blessés graves selon le milieu routier en France métropolitaine en 2025
 
 |  |
 | --- |
@@ -636,7 +629,7 @@ Autre
 0 300 600 900 1 200 1 500 1 800
 
 <!-- tableau id=p011-t602 pages=11 -->
-En agglo Hors agglo Autoroute Tués
+- **Titre** : En agglo Hors agglo Autoroute Tués
 
 |  |
 | --- |
@@ -673,22 +666,21 @@ Les routes hors agglomération représentent désormais 49 % des blessés graves
 
 <!-- p. 12 -->
 <!-- entete-page: 12 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## L’âge et le sexe
 
 <!-- tableau id=p012-t118 pages=12 -->
-En 2025, sur les 3 263 personnes décédées sur les routes, 2 523 étaient des hommes (+ 58 tués par rapport à 2024) et 740 des femmes (+ 12 tuées).
+- **Titre** : En 2025, sur les 3 263 personnes décédées sur les routes, 2 523 étaient des hommes (+ 58 tués par rapport à 2024) et 740 des femmes (+ 12 tuées).
 
 | Tués Blessés graves estimés | homme femme homme femme | 2019 2 509 735 12 097 4 151 | 2024 2 465 728 11 960 3 964 | 2025p 2 523 740 12 618 4 132 | Evolution 2025- 2025-2019 2024 0,6% 2,4% 0,7% 1,6% 4,3% 5,5% -0,4% 4,2% |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | 2025-2024 2,4% 1,6% 5,5% 4,2% |
+
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
-
 <!-- tableau id=p012-t255 pages=12 -->
-Répartition des tués, des blessés graves et de la population selon le sexe en 2025
+- **Titre** : Répartition des tués, des blessés graves et de la population selon le sexe en 2025
 
 |  |
 | --- |
@@ -768,7 +760,6 @@ Ainsi, compte-tenu de l’augmentation de la population senior, les variations q
 
 <!-- p. 13 -->
 <!-- entete-page: 13 -->
-<!-- pied-page: Panorama – L’âge et le sexe -->
 
 Nombre de tués par classe d’âge en 2019, 2024 et 2025
 
@@ -942,7 +933,6 @@ Les 25-34 ans ont 1,3 fois plus de risque d’être blessés graves que la moyen
 
 <!-- p. 14 -->
 <!-- entete-page: 14 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les modes de déplacement
 
@@ -1078,7 +1068,6 @@ Par rapport à 2019, le nombre de blessés graves est en hausse de + 3 %, une ha
 
 <!-- p. 15 -->
 <!-- entete-page: 15 -->
-<!-- pied-page: Panorama – Les modes de déplacement -->
 
 ### Matrice de collision
 
@@ -1238,19 +1227,18 @@ Source : ONISR données définitives 2025
 
 <!-- p. 16 -->
 <!-- entete-page: 16 -->
-<!-- pied-page: Panorama – Les modes de déplacement -->
 
 <!-- tableau id=p016-t111 pages=16 -->
-Les modes doux (marche, vélo, EDPm) représentent 27 % de la mortalité en 2025, et 35 % des blessés graves.
+- **Titre** : Les modes doux (marche, vélo, EDPm) représentent 27 % de la mortalité en 2025, et 35 % des blessés graves.
 
 |  | 2019 | 2024 | 2025 | Évolution › 2025-2019 | Évolution › 2025-2024 |
 | --- | --- | --- | --- | --- | --- |
 | Marche | 483 | 456 | 503 | \+4,1% | \+10,3% |
 | Vélo | 187 | 224 | 235 | \+25,7% | \+4,9% |
 | EDPm | 10 | 45 | 79 | - | \+75,6% |
-<!-- /tableau -->
 
-Sources : ONISR données définitives 2025
+- **Source** : ONISR données définitives 2025
+<!-- /tableau -->
 
 Évolution de la mortalité piétonne par mois
 
@@ -1370,12 +1358,9 @@ Un quart des EDPm tués le sont sur des routes hors agglomération où ils sont 
 
 <!-- p. 17 -->
 <!-- entete-page: 17 -->
-<!-- pied-page: Panorama – Les modes de déplacement -->
-
-##### En 2025, on enregistre une baisse du nombre de tués en 2RM (- 3 %) et en voiturette (-25 tués) mais une hausse des tués en VT (+ 2 %).
 
 <!-- tableau id=p017-t105 pages=17 -->
-En 2025, on enregistre une baisse du nombre de tués en 2RM (- 3 %) et en voiturette (-25 tués) mais une hausse des tués en VT (+ 2 %).
+- **Titre** : En 2025, on enregistre une baisse du nombre de tués en 2RM (- 3 %) et en voiturette (-25 tués) mais une hausse des tués en VT (+ 2 %).
 
 |  |
 | --- |
@@ -1447,9 +1432,9 @@ Nombre d’occupants de VT tués selon la classe d’âge et le milieu routier e
 | › 121 118 8 97 116 3 5 60 |
 | › 43 24 54 45 38 31 28 28 23 20 12 |
 | 8 0-13 14-17 18-24 25-34 35-44 45-54 55-64 65-74 75-84 85 ans ans ans ans ans ans ans ans ans ans + En agglomération Hors agglomération Autoroute |
-<!-- /tableau -->
 
-Sources : ONISR données définitives 2025
+- **Source** : ONISR données définitives 2025
+<!-- /tableau -->
 
 ### Le deux-roues motorisé (2RM)
 
@@ -1481,7 +1466,6 @@ Sur autoroute, le nombre de tués augmente (+ 18 tués), principalement chez les
 
 <!-- p. 18 -->
 <!-- entete-page: 18 -->
-<!-- pied-page: Panorama – Les modes de déplacement -->
 
 En 2025, le nombre de personnes tuées dans un accident impliquant un véhicule utilitaire (VU), un poids lourd (PL) ou un TC est de 783 tués (dont 623 tués hors du VU, du PL ou du TC), soit 24 % de la mortalité routière.
 
@@ -1494,9 +1478,9 @@ En 2025, le nombre de personnes tuées dans un accident impliquant un véhicule 
 | Tués dans le PL | 36 | 30 | 42 | -6 tués | \+12 tués |
 | Tués dans acc. TC | 58 | 53 | 55 | -3 tués | \+2 tués |
 | Tués dans le TC | 4 | 7 | 9 | -5 tués | -2 tués |
-<!-- /tableau -->
 
-Source : ONISR données définitives jusqu’en 2025.
+- **Source** : ONISR données définitives jusqu’en 2025.
+<!-- /tableau -->
 
 Nombre d’usagers tués dans un accident impliquant un VU selon le milieu routier en 2025
 
@@ -1708,12 +1692,11 @@ Parmi ces accidents mortels impliquant un TC, 27 sont en agglomération, 20 sur 
 
 <!-- p. 19 -->
 <!-- entete-page: 19 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les accidents sans tiers
 
 <!-- tableau id=p019-t106 pages=19 -->
-En 2025, 1 381 personnes ont été tuées dans un accident sans tiers, soit une hausse de + 6 % par rapport à 2024 et de + 7 % par rapport à 2019.
+- **Titre** : En 2025, 1 381 personnes ont été tuées dans un accident sans tiers, soit une hausse de + 6 % par rapport à 2024 et de + 7 % par rapport à 2019.
 
 |  |
 | --- |
@@ -1724,7 +1707,7 @@ En 2025, 1 381 personnes ont été tuées dans un accident sans tiers, soit une 
 <!-- /tableau -->
 
 <!-- tableau id=p019-t256 pages=19 -->
-Répartition des tués dans un accident avec ou sans tiers selon le milieu routier en 2025
+- **Titre** : Répartition des tués dans un accident avec ou sans tiers selon le milieu routier en 2025
 
 |  |
 | --- |
@@ -1768,14 +1751,13 @@ Les blessés graves en mobilité douce sont souvent blessés dans des accidents 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les tués non présumés responsables
 
 Parmi les 3 263 tués dans un accident en 2025, 1 216 étaient non présumés responsables soit 37 % de la mortalité.
 
 <!-- tableau id=p020-t137 pages=20 -->
-Répartition des tués non présumés responsables par sexe en 2025
+- **Titre** : Répartition des tués non présumés responsables par sexe en 2025
 
 |  |
 | --- |
@@ -1957,23 +1939,22 @@ Les personnes non présumées responsables sont tuées à 81 % dans des accident
 
 <!-- p. 21 -->
 <!-- entete-page: 21 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 – ONISR mai 2026 -->
 
 ## Les présumés responsables d’accidents mortels
 
 En 2025, 3 235 personnes étaient présumées responsables d’un accident mortel dont 2 047 sont décédées, soit 63 % des PR.
 
 <!-- tableau id=p021-t137 pages=21 -->
-Répartition des présumés responsables d’accidents mortels par sexe en 2025
+- **Titre** : Répartition des présumés responsables d’accidents mortels par sexe en 2025
 
 |  |
 | --- |
 | Inc. Hommes Femmes 1% 83% 16% |
 | Source : ONISR données définitives 2025 Répartition des présumés responsables d’accidents mortels par âge en 2025 |
 | 1% 0,2% 0-13 ans 3% 3% 14-17 ans 8% 18-24 ans 19% 25-34 ans 10% 35-44 ans 45-54 ans 55-64 ans 12% 17% 65-74 ans 75-84 ans 12% 85 ans + 13% Inconnu |
-<!-- /tableau -->
 
-Source : ONISR données définitives 2025
+- **Source** : ONISR données définitives 2025
+<!-- /tableau -->
 
 Répartition des présumés responsables d’accidents mortels par mode en 2025
 
@@ -2101,21 +2082,20 @@ Les présumés responsables d’accidents mortels sont à 59 % dans un accident 
 
 <!-- p. 22 -->
 <!-- entete-page: 22 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les Outre-mer
 
 <!-- tableau id=p022-t118 pages=22 -->
-En 2025, 252 personnes ont été tuées sur les routes des outre-mer, soit une tendance à la hausse de + 5 % par rapport à 2024 et en légère baisse de -1 % par rapport à 2019.
+- **Titre** : En 2025, 252 personnes ont été tuées sur les routes des outre-mer, soit une tendance à la hausse de + 5 % par rapport à 2024 et en légère baisse de -1 % par rapport à 2019.
 
 |  | 2019 | 2024 | 2025 | 2025-2019 | Evolution 2025-2024 |
 | --- | --- | --- | --- | --- | --- |
 | Accidents BAAC | 2 824 | 3 344 | 3 256 | \+15% | -2,6% |
 | Tués à 30 jours | 254 | 239 | 252 | -0,8% | \+5,4% |
 | Blessés BAAC | 3 675 | 4 300 | 4 218 | \+15% | -1,9% |
-<!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
+<!-- /tableau -->
 
 Évolution du nombre de tués sur les routes d’outre-mer depuis 2010
 
@@ -2281,7 +2261,6 @@ Les principaux facteurs d’accidents mortels sont l’alcool (40 %), la vitesse
 
 <!-- p. 23 -->
 <!-- entete-page: 23 -->
-<!-- pied-page: Panorama – Les Outre-mer -->
 
 Évolution du nombre de tués selon certains modes et certaines tranches d’âge outre-mer depuis 2017
 
@@ -2306,7 +2285,7 @@ Marche Vélo EDPm 2RM VT 18-24 ans 65 ans et plus
 Source : ONISR données définitives jusqu'en 2025
 
 <!-- tableau id=p023-t285 pages=23 -->
-Mortalité moyenne annuelle par million d'habitants Outre-mer (période 2021-2025)
+- **Titre** : Mortalité moyenne annuelle par million d'habitants Outre-mer (période 2021-2025)
 
 |  |
 | --- |
@@ -2458,12 +2437,11 @@ Alors que la part moyenne représentée par les décès en 2RM est de 36 % sur l
 
 <!-- p. 24 -->
 <!-- entete-page: 24 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les départements et régions d’outre-mer
 
 <!-- tableau id=p024-t118 pages=24 -->
-En 2025, 179 personnes ont été tuées sur les routes des départements et régions d’outre-mer, soit une hausse de + 12 % par rapport à 2024 et de + 10 % par rapport à 2019.
+- **Titre** : En 2025, 179 personnes ont été tuées sur les routes des départements et régions d’outre-mer, soit une hausse de + 12 % par rapport à 2024 et de + 10 % par rapport à 2019.
 
 |  |
 | --- |
@@ -2638,12 +2616,11 @@ Après une baisse en 2023, le nombre de tués à pied repart à la hausse avec 3
 
 <!-- p. 25 -->
 <!-- entete-page: 25 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les collectivités d’outre-mer et la Nouvelle-Calédonie
 
 <!-- tableau id=p025-t118 pages=25 -->
-En 2025, 73 personnes ont été tuées sur les routes des collectivités d’outre-mer ou en Nouvelle-Calédonie, soit une baisse de - 8 % par rapport à 2024 et de - 21 % par rapport à 2019.
+- **Titre** : En 2025, 73 personnes ont été tuées sur les routes des collectivités d’outre-mer ou en Nouvelle-Calédonie, soit une baisse de - 8 % par rapport à 2024 et de - 21 % par rapport à 2019.
 
 |  |
 | --- |
@@ -2836,7 +2813,6 @@ Le nombre de tués à pied est en baisse avec 7 tués en 2025 (- 4 tués par rap
 
 <!-- p. 28 -->
 <!-- entete-page: 28 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Auvergne-Rhône-Alpes
 
@@ -2849,7 +2825,7 @@ Grand centre urbain Urbain intermédiaire Rural
 ##### Chiffres clés en 2025
 
 <!-- tableau id=p028-t137 pages=28 -->
-Part de population
+- **Titre** : Part de population
 
 |  |  |  |
 | --- | --- | --- |
@@ -2863,7 +2839,7 @@ Part de population
 <!-- /tableau -->
 
 <!-- tableau id=p028-t314 pages=28 -->
-64 tués 27 tués 11 tués 88 tués 175 tués
+- **Titre** : 64 tués 27 tués 11 tués 88 tués 175 tués
 
 |  |
 | --- |
@@ -2928,7 +2904,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 29 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 29 -->
-<!-- pied-page: 0 0 500 1 000 Population en millier 1 500 2 000 Atlas territorial – Auvergne-Rhône-Alpes 2 500 3 000 -->
 
 200
 
@@ -2970,7 +2945,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p029-t232 pages=29 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -3039,7 +3014,6 @@ Nombre de tués
 
 <!-- p. 30 -->
 <!-- entete-page: 30 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Bourgogne-Franche-Comté
 
@@ -3052,7 +3026,7 @@ Grand centre urbain Urbain intermédiaire Rural
 ##### Chiffres clés en 2025
 
 <!-- tableau id=p030-t137 pages=30 -->
-Part de population
+- **Titre** : Part de population
 
 |  |  |  |
 | --- | --- | --- |
@@ -3066,7 +3040,7 @@ Part de population
 <!-- /tableau -->
 
 <!-- tableau id=p030-t314 pages=30 -->
-20 tués 15 tués 4 tués 38 tués 98 tués
+- **Titre** : 20 tués 15 tués 4 tués 38 tués 98 tués
 
 |  |
 | --- |
@@ -3138,7 +3112,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 31 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 31 -->
-<!-- pied-page: 0 0 500 1 000 Population en millier 1 500 2 000 Atlas territorial – Bourgogne-Franche-Comté 2 500 3 000 -->
 
 200
 
@@ -3182,7 +3155,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p031-t232 pages=31 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -3250,7 +3223,6 @@ Nombre de tués
 
 <!-- p. 32 -->
 <!-- entete-page: 32 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Bretagne
 
@@ -3263,7 +3235,7 @@ Grand centre urbain Urbain intermédiaire Rural
 ##### Chiffres clés en 2025
 
 <!-- tableau id=p032-t137 pages=32 -->
-Part de population
+- **Titre** : Part de population
 
 |  |  |  |
 | --- | --- | --- |
@@ -3277,7 +3249,7 @@ Part de population
 <!-- /tableau -->
 
 <!-- tableau id=p032-t316 pages=32 -->
-35 tués 30 tués 5 tués 31 tués 83 tués
+- **Titre** : 35 tués 30 tués 5 tués 31 tués 83 tués
 
 | Moyenne de tués 2021-2025 par million d'habitants de › Bretagne | Moyenne de tués 2021-2025 par million d'habitants de | Moyenne de tués 2021-2025 par million d'habitants de | Moyenne de tués 2021-2025 par million d'habitants de › France métropolitaine | France métropolitaine |
 | --- | --- | --- | --- | --- |
@@ -3343,7 +3315,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 33 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 33 -->
-<!-- pied-page: 20 0 0 500 1 000 Population en millier 1 500 2 000 2 500 Atlas territorial – Bretagne 3 000 -->
 
 200
 
@@ -3387,7 +3358,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p033-t232 pages=33 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -3452,7 +3423,6 @@ Nombre de tués
 
 <!-- p. 34 -->
 <!-- entete-page: 34 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Centre-Val de Loire
 
@@ -3469,7 +3439,7 @@ Urbain intermédiaire
 Part de population
 
 <!-- tableau id=p034-t137 pages=34 -->
-Rural
+- **Titre** : Rural
 
 |  |  |  |
 | --- | --- | --- |
@@ -3483,7 +3453,7 @@ Rural
 <!-- /tableau -->
 
 <!-- tableau id=p034-t314 pages=34 -->
-10 tués 13 tués 3 tués 31 tués 92 tués
+- **Titre** : 10 tués 13 tués 3 tués 31 tués 92 tués
 
 |  |  |  |  |  |  | Ecart |  |  | Moyenne de tués 2021-2025 par million d'habitants de › Centre-Val de Loire | Moyenne de tués 2021-2025 par million d'habitants de › France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3528,7 +3498,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 35 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 35 -->
-<!-- pied-page: 0 0 36 500 1 000 Population en millier 1 500 2 000 Atlas territorial – Centre-Val de Loire 2 500 3 000 -->
 
 100
 
@@ -3575,7 +3544,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p035-t232 pages=35 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -3642,7 +3611,6 @@ Nombre de tués
 
 <!-- p. 36 -->
 <!-- entete-page: 36 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Corse
 
@@ -3659,7 +3627,7 @@ Urbain intermédiaire
 Part de population
 
 <!-- tableau id=p036-t139 pages=36 -->
-Rural
+- **Titre** : Rural
 
 |  |  |  |
 | --- | --- | --- |
@@ -3673,7 +3641,7 @@ Rural
 <!-- /tableau -->
 
 <!-- tableau id=p036-t316 pages=36 -->
-0 tué 1 tué 1 tué 6 tués 16 tués
+- **Titre** : 0 tué 1 tué 1 tué 6 tués 16 tués
 
 |  |
 | --- |
@@ -3732,7 +3700,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 37 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 37 -->
-<!-- pied-page: 0 0 500 1 000 Population en millier 1 500 2 000 2 500 Atlas territorial – Corse 3 000 -->
 
 20
 
@@ -3777,7 +3744,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p037-t232 pages=37 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -3846,7 +3813,6 @@ Nombre de tués
 
 <!-- p. 38 -->
 <!-- entete-page: 38 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Grand Est
 
@@ -3863,7 +3829,7 @@ Urbain intermédiaire
 Part de population
 
 <!-- tableau id=p038-t137 pages=38 -->
-Rural
+- **Titre** : Rural
 
 |  |  |  |
 | --- | --- | --- |
@@ -3877,7 +3843,7 @@ Rural
 <!-- /tableau -->
 
 <!-- tableau id=p038-t314 pages=38 -->
-51 tués 18 tués 9 tués 34 tués 166 tués
+- **Titre** : 51 tués 18 tués 9 tués 34 tués 166 tués
 
 |  |  |  |  |  |  | Ecart |  |  | Moyenne de tués 2021-2025 par million d'habitants de › Grand Est | Moyenne de tués 2021-2025 par million d'habitants de › France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3928,7 +3894,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 39 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 39 -->
-<!-- pied-page: 0 0 08 500 1 000 Population en millier 1 500 2 000 2 500 Atlas territorial – Grand Est 3 000 -->
 
 200
 
@@ -3968,7 +3933,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p039-t232 pages=39 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -4036,7 +4001,6 @@ Nombre de tués
 
 <!-- p. 40 -->
 <!-- entete-page: 40 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Hauts-de-France
 
@@ -4053,7 +4017,7 @@ Urbain intermédiaire
 Part de population
 
 <!-- tableau id=p040-t137 pages=40 -->
-Rural
+- **Titre** : Rural
 
 |  |  |  |
 | --- | --- | --- |
@@ -4067,7 +4031,7 @@ Rural
 <!-- /tableau -->
 
 <!-- tableau id=p040-t314 pages=40 -->
-41 tués 11 tués 11 tués 44 tués 137 tués
+- **Titre** : 41 tués 11 tués 11 tués 44 tués 137 tués
 
 |  |  |  |  |  |  | Ecart |  |  | Moyenne de tués 2021-2025 par million d'habitants de › Hauts-de-France | Moyenne de tués 2021-2025 par million d'habitants de › France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4121,7 +4085,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 41 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 41 -->
-<!-- pied-page: 20 0 0 500 1 000 Population en millier 1 500 2 000 Atlas territorial – Hauts-de-France 2 500 3 000 -->
 
 200
 
@@ -4161,7 +4124,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p041-t232 pages=41 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -4227,7 +4190,6 @@ Nombre de tués
 
 <!-- p. 42 -->
 <!-- entete-page: 42 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Île-de-France
 
@@ -4240,7 +4202,7 @@ Grand centre urbain Urbain intermédiaire Rural
 ##### Chiffres clés en 2025
 
 <!-- tableau id=p042-t137 pages=42 -->
-Part de population
+- **Titre** : Part de population
 
 |  |  |  |
 | --- | --- | --- |
@@ -4254,7 +4216,7 @@ Part de population
 <!-- /tableau -->
 
 <!-- tableau id=p042-t312 pages=42 -->
-72 tués 14 tués 15 tués 74 tués 80 tués
+- **Titre** : 72 tués 14 tués 15 tués 74 tués 80 tués
 
 |  |
 | --- |
@@ -4317,7 +4279,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 43 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 43 -->
-<!-- pied-page: 0 0 500 1 000 Population en millier 1 500 2 000 Atlas territorial – Île-de-France 2 500 3 000 -->
 
 100
 
@@ -4362,7 +4323,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p043-t232 pages=43 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -4430,7 +4391,6 @@ Nombre de tués
 
 <!-- p. 44 -->
 <!-- entete-page: 44 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Normandie
 
@@ -4443,7 +4403,7 @@ Grand centre urbain Urbain intermédiaire Rural
 ##### Chiffres clés en 2025
 
 <!-- tableau id=p044-t137 pages=44 -->
-Part de population
+- **Titre** : Part de population
 
 |  |  |  |
 | --- | --- | --- |
@@ -4457,7 +4417,7 @@ Part de population
 <!-- /tableau -->
 
 <!-- tableau id=p044-t314 pages=44 -->
-28 tués 16 tués 1 tué 35 tués 89 tués
+- **Titre** : 28 tués 16 tués 1 tué 35 tués 89 tués
 
 |  |
 | --- |
@@ -4522,7 +4482,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 45 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 45 -->
-<!-- pied-page: 20 0 0 500 1 000 Population en millier 1 500 2 000 2 500 Atlas territorial – Normandie 3 000 -->
 
 100
 
@@ -4568,7 +4527,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p045-t232 pages=45 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -4633,7 +4592,6 @@ Nombre de tués
 
 <!-- p. 46 -->
 <!-- entete-page: 46 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Nouvelle-Aquitaine
 
@@ -4650,7 +4608,7 @@ Urbain intermédiaire
 Part de population
 
 <!-- tableau id=p046-t137 pages=46 -->
-Rural
+- **Titre** : Rural
 
 |  |  |  |
 | --- | --- | --- |
@@ -4664,7 +4622,7 @@ Rural
 <!-- /tableau -->
 
 <!-- tableau id=p046-t314 pages=46 -->
-35 tués 32 tués 2 tués 70 tués 202 tués
+- **Titre** : 35 tués 32 tués 2 tués 70 tués 202 tués
 
 |  |  |  |  |  |  | Ecart |  |  | Moyenne de tués 2021-2025 par million d'habitants de › Nouvelle-Aquitaine | Moyenne de tués 2021-2025 par million d'habitants de › France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4704,7 +4662,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 47 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 47 -->
-<!-- pied-page: 0 0 500 1 000 Population en millier 1 500 2 000 Atlas territorial – Nouvelle-Aquitaine 2 500 3 000 -->
 
 250
 
@@ -4748,7 +4705,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p047-t232 pages=47 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -4817,7 +4774,6 @@ Nombre de tués
 
 <!-- p. 48 -->
 <!-- entete-page: 48 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Occitanie
 
@@ -4830,7 +4786,7 @@ Grand centre urbain Urbain intermédiaire Rural
 ##### Chiffres clés en 2025
 
 <!-- tableau id=p048-t137 pages=48 -->
-Part de population
+- **Titre** : Part de population
 
 |  |  |  |
 | --- | --- | --- |
@@ -4844,7 +4800,7 @@ Part de population
 <!-- /tableau -->
 
 <!-- tableau id=p048-t315 pages=48 -->
-59 tués 21 tués 6 tués 115 tués 191 tués
+- **Titre** : 59 tués 21 tués 6 tués 115 tués 191 tués
 
 |  |
 | --- |
@@ -4911,7 +4867,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 49 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 49 -->
-<!-- pied-page: 0 0 500 1 000 Population en millier 1 500 2 000 2 500 Atlas territorial – Occitanie 3 000 -->
 
 191
 
@@ -4955,7 +4910,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p049-t232 pages=49 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -5026,7 +4981,6 @@ Nombre de tués
 
 <!-- p. 50 -->
 <!-- entete-page: 50 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Pays de la Loire
 
@@ -5037,7 +4991,7 @@ Densité des communes dans la région Pays de la Loire en 2025
 ##### Chiffres clés en 2025
 
 <!-- tableau id=p050-t137 pages=50 -->
-Part de population
+- **Titre** : Part de population
 
 |  |  |  |
 | --- | --- | --- |
@@ -5057,7 +5011,7 @@ Urbain intermédiaire
 Rural
 
 <!-- tableau id=p050-t313 pages=50 -->
-28 tués 12 tués 2 tués 36 tués 121 tués
+- **Titre** : 28 tués 12 tués 2 tués 36 tués 121 tués
 
 |  |
 | --- |
@@ -5121,7 +5075,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 51 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 51 -->
-<!-- pied-page: 20 0 0 53 500 1 000 Population en millier 1 500 2 000 Atlas territorial – Pays de la Loire 2 500 3 000 -->
 
 150
 
@@ -5167,7 +5120,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p051-t232 pages=51 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -5232,7 +5185,6 @@ Nombre de tués
 
 <!-- p. 52 -->
 <!-- entete-page: 52 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Provence-Alpes-Côte d'Azur
 
@@ -5249,7 +5201,7 @@ Urbain intermédiaire
 Part de population
 
 <!-- tableau id=p052-t137 pages=52 -->
-Rural
+- **Titre** : Rural
 
 |  |  |  |
 | --- | --- | --- |
@@ -5263,7 +5215,7 @@ Rural
 <!-- /tableau -->
 
 <!-- tableau id=p052-t313 pages=52 -->
-60 tués 25 tués 9 tués 95 tués 93 tués
+- **Titre** : 60 tués 25 tués 9 tués 95 tués 93 tués
 
 |  |
 | --- |
@@ -5332,7 +5284,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 53 -->
 <!-- entete-page: Répartition des personnes tuées selon le mode et le niveau de densité des communes en 2025 Nombre de tués selon la tranche d’âge et le niveau de densité des communes en 2025 53 -->
-<!-- pied-page: 20 0 0 05 500 1 000 Population en millier 1 500 2 000 Atlas territorial – Provence-Alpes-Côte d’Azur 2 500 3 000 -->
 
 100
 
@@ -5379,7 +5330,7 @@ Marche Vélo EDPm 2RM VT
 Grand centre urbain Urbain intermédiaire Rural
 
 <!-- tableau id=p053-t232 pages=53 -->
-Grand centre urbain Urbain intermédiaire Rural
+- **Titre** : Grand centre urbain Urbain intermédiaire Rural
 
 |  |
 | --- |
@@ -5446,7 +5397,6 @@ Nombre de tués
 
 <!-- p. 54 -->
 <!-- entete-page: 54 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
 
 ## Outre-mer
 
@@ -5511,7 +5461,7 @@ DROM COM-NC
 988 - Nouvelle-Calédonie 986 - Wallis-et-Futuna 987 - Polynésie française
 
 <!-- tableau id=p054-t290 pages=54 -->
-44 tués 14 tués 0 tué 91 tués 88 tués
+- **Titre** : 44 tués 14 tués 0 tué 91 tués 88 tués
 
 |  |
 | --- |
@@ -5584,7 +5534,6 @@ Marche Vélo EDPm 2RM VT
 
 <!-- p. 55 -->
 <!-- entete-page: 55 -->
-<!-- pied-page: Atlas territorial – Outre-mer -->
 
 Répartition des personnes tuées selon le mode et le milieu routier en 2025
 
@@ -5624,7 +5573,7 @@ Nombre de tués selon la tranche d’âge et le milieu routier en 2025
 En agglo Hors agglo Autoroute Total
 
 <!-- tableau id=p055-t230 pages=55 -->
-En agglo Hors agglo Autoroute
+- **Titre** : En agglo Hors agglo Autoroute
 
 |  |  |
 | --- | --- |
@@ -5730,7 +5679,6 @@ Population en millier
 
 <!-- p. 58 -->
 <!-- entete-page: 58 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## La mortalité par région selon le mode de déplacement
 
@@ -5904,7 +5852,6 @@ Source : ONISR données définitives 2025
 
 <!-- p. 59 -->
 <!-- entete-page: 59 -->
-<!-- pied-page: Annexes – La mortalité par région selon le mode de déplacement -->
 
 Nombre de tués en voiturette et en quad selon le milieu routier par région en 2025
 
@@ -6118,12 +6065,9 @@ Source : ONISR données définitives 2025
 
 <!-- p. 60 -->
 <!-- entete-page: 60 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
-
-## Indicateurs départementaux et des territoires d’Outre-mer
 
 <!-- tableau id=p060-t082 pages=60-61 -->
-Indicateurs départementaux et des territoires d’Outre-mer
+- **Titre** : Indicateurs départementaux et des territoires d’Outre-mer
 
 |  |  | Personnes tuées › Total 2025 | Personnes tuées › Total 2024 | Personnes tuées › Evolution 2025/2019 | Personnes tuées › taux moyen 2021-2025 › tous âges pour 1 million habitant s (pop. 2025) | Personnes tuées › taux moyen 2021-2025 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2025) | Personnes tuées › taux moyen 2021-2025 › des 25-34 ans pour 1 million de 25-34 ans (pop. 2025) | Personnes tuées › taux moyen 2021-2025 › des 65 ans et plus pour 1 million de 65 ans et plus (pop. 2025) | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › en 2RM | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › dans un accident avec conducteu r novice moins de 2 ans | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › dans un accident avec conducteu r alcoolisé / alcool connu | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › dans un accident avec conducteur drogué ou alcoolisé / alcool drogue connu | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › dans un accident avec un véhicule seul sans piéton |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6241,7 +6185,6 @@ Indicateurs départementaux et des territoires d’Outre-mer
 
 <!-- p. 61 -->
 <!-- entete-page: 61 -->
-<!-- pied-page: Annexes - Indicateurs départementaux et des territoires d’Outre-mer -->
 
 Ensemble COM -NC*
 
@@ -6261,12 +6204,9 @@ Sources : ONISR données définitives 2021-2025, Insee-Population 2025 estimée 
 
 <!-- p. 62 -->
 <!-- entete-page: 62 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025- ONISR mai 2026 -->
-
-## Indicateurs départementaux et des territoires d’Outre-mer
 
 <!-- tableau id=p062-t082 pages=62-63 -->
-Indicateurs départementaux et des territoires d’Outre-mer
+- **Titre** : Indicateurs départementaux et des territoires d’Outre-mer
 
 | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › Sur autoroute | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › Sur autoroute | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › Sur autoroute | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › Sur routes hors agglo | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › En agglo | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › Piétons | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › en VT | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › en 2RM sans casque / port casque connu | en moyenne 2021-2025 part dans la mortalité des personnes tuées … › en VT ou VU ou PL sans ceinture / port ceinture connu | Nombre de présumés responsable s d'accidents mortels en 2025 | en moyenne 2021-2025 part des présumés responsables d'accidents mortels … › en VT | en moyenne 2021-2025 part des présumés responsables d'accidents mortels … › avec un facteur "vitesse excessive ou inadaptée" | en moyenne 2021-2025 part des présumés responsables d'accidents mortels … › avec un facteur "alcool" | en moyenne 2021-2025 part des présumés responsables d'accidents mortels … › avec un facteur "alcool" et/ou "stupéfiant" | en moyenne 2021-2025 part des présumés responsables d'accidents mortels … › avec un facteur "inattention" |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6387,27 +6327,23 @@ Indicateurs départementaux et des territoires d’Outre-mer
 
 <!-- p. 63 -->
 <!-- entete-page: 63 -->
-<!-- pied-page: Annexes - Indicateurs départementaux et des territoires d’Outre-mer -->
 
 Source : ONISR données définitives 2021-2025 Remarques : certains départements ou COM ont un nombre de personnes tuées qui est faible. Les conclusions seront donc à nuancer, notam-ment pour Mayotte, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon et Wallis-et-Futuna. * Données non labellisées concernant la drogue et pour tous les indicateurs sur les COM-NC.
 
 <!-- p. 64 -->
 <!-- entete-page: 64 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
-
-## Les indicateurs régionaux de sécurité routière
 
 <!-- tableau id=p064-t066 pages=64 -->
-Les indicateurs régionaux de sécurité routière
+- **Titre** : Les indicateurs régionaux de sécurité routière
 
 |  |  |  | Personnes tuées | Personnes tuées |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Évolution |  | Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge | Part | des personnes tuées sur la période 2021-2025… |  |  |  |
 | › | Total 2025 | 2024-2025 | 2019-2025 | des des des tous 65 18-24 25-34 âges ans et ans ans plus | en 2RM | ds acc avec conducteur novice de moins de 2 ans | ds acc avec conducteur alcoolisé / alcool connu | ds acc avec conducteur drogué ou alcoolisé/ alcool drogue connu | ds acc avec véhicule seul sans piéton |
 | ›› Auvergne-Rhône-Alpes Bourgogne-Franche-Comté Bretagne Centre-Val de Loire Corse Grand Est Hauts-de-France Ile-de-France Normandie Nouvelle-Aquitaine Occitanie Pays-de-la-Loire Provence-Alpes-Côte d'Azur Métropole | 396 189 192 157 24 303 255 263 185 370 422 214 293 3 263 | - 4,1 % + 8,0 % + 12,3 % - 7,6 % - 41,5 % + 2,4 % + 14,3 % + 0,0 % - 5,1 % - 1,6 % + 8,5 % + 16,3 % - 1,3 % + 2,2 % | - 12,2 % - 8,7 % + 12,3 % - 3,7 % - 20,0 % + 9,8 % - 0,8 % - 1,5 % + 6,9 % + 2,5 % + 8,2 % + 9,7 % - 3,3 % + 0,6 % | 48 105 55 61 70 152 82 90 50 92 63 68 62 132 70 65 91 191 83 107 50 100 61 64 43 81 61 48 22 32 30 30 53 113 68 60 59 128 78 71 61 128 68 71 48 108 61 59 54 129 73 52 48 95 58 59 | 24 % 17 % 18 % 17 % 36 % 15 % 18 % 27 % 20 % 20 % 24 % 20 % 37 % 22 % | 19 % 19 % 18 % 21 % 21 % 21 % 21 % 20 % 18 % 19 % 19 % 19 % 22 % 20 % | 28 % 26 % 31 % 29 % 35 % 27 % 32 % 22 % 31 % 33 % 27 % 39 % 29 % 29 % | 38 % 34 % 40 % 39 % 38 % 38 % 42 % 34 % 38 % 42 % 39 % 46 % 42 % 39 % | 43 % 44 % 46 % 38 % 57 % 44 % 37 % 28 % 41 % 43 % 46 % 42 % 40 % 41 % |
-<!-- /tableau -->
 
-Sources : ONISR données définitives 2021-2025, Insee-Population 2025 estimée au 1er janvier 2026. Exemples de lecture, pour la région Auvergne-Rhône-Alpes :
+- **Source** : ONISR données définitives 2021-2025, Insee-Population 2025 estimée au 1er janvier 2026. Exemples de lecture, pour la région Auvergne-Rhône-Alpes :
+<!-- /tableau -->
 
 -il y a eu 396 personnes tuées en 2025. L’évolution par rapport à 2019 est une baisse de - 12 %. L’évolution entre 2025 et 2024 est une baisse de - 4 % ; - sur les années 2021-2025, il y a en moyenne par an 48 personnes tuées par million d’habitants et 105 jeunes tués âgés de 18 à 24 ans ramenés à leur population ; - sur les années 2021-2025, 24 % des personnes tuées l’ont été en 2RM ; - sur les années 2021-2025, 19 % des personnes tuées l’ont été dans un accident avec un conducteur novice ; - sur les années 2021-2025, parmi les accidents où l’alcoolémie des conducteurs est connue, 28 % des personnes tuées l’ont été dans un accident où au moins un conducteur avait un taux supérieur à 0,5 g/l.
 
@@ -6428,22 +6364,19 @@ Sources : ONISR données définitives 2021-2025, Insee-Population 2025 estimée 
 | Pays-de-la-Loire | 4 % | 71 % | 25 % | 13 % | 51 % | 3 % | 18 % | 213 | 62 % | 26 % | 30 % | 33 % | 8 % |
 | Provence-Alpes-Côte d'Azur | 10 % | 52 % | 38 % | 16 % | 34 % | 4 % | 28 % | 299 | 50 % | 32 % | 21 % | 28 % | 10 % |
 | Métropole | 8 % | 60 % | 32 % | 15 % | 48 % | 4 % | 22 % | 3 235 | 58 % | 29 % | 22 % | 27 % | 13 % |
-<!-- /tableau -->
 
-Sources : ONISR données définitives 2021-2025 Exemples de lecture, pour la région Auvergne-Rhône-Alpes :
+- **Source** : ONISR données définitives 2021-2025 Exemples de lecture, pour la région Auvergne-Rhône-Alpes :
+<!-- /tableau -->
 
 -sur les années 2021-2025, 9 % des personnes tuées l’ont été sur autoroute ; 61 % des personnes tuées l’ont été sur les routes hors agglomération ; 30 % des personnes tuées l’ont été en agglomération ; - sur les années 2021-2025, 9 % des personnes tuées l’ont été à pied ; - sur les années 2021-2025, 97 % des personnes tuées en 2RM portaient un casque ; - sur les années 2021-2025, 75 % des personnes tuées en VU ou en PL ou en TC avaient leur ceinture attachée ; - il y a eu 395 usagers identifiés par les forces de l’ordre comme présumé responsable d’un accident mortel - sur les années 2021-2025, 56 % des personnes identifiées comme présumées responsables d’un accident mortel conduisaient un véhicule de tourisme.
 
 <!-- p. 65 -->
 <!-- entete-page: 65 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Évolutions mensuelles de la mortalité et des blessés estimés
 
-### Évolution mensuelle de la mortalité
-
 <!-- tableau id=p065-t180 pages=65 -->
-Évolution mensuelle de la mortalité
+- **Titre** : Évolution mensuelle de la mortalité
 
 | Année | janv | févr | mars | avr | mai | juin | Tués à 30 jours juil | août | sept | oct | nov | déc | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6463,14 +6396,12 @@ Sources : ONISR données définitives 2021-2025 Exemples de lecture, pour la ré
 | › 2023 2024 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | 246 | 226 | 256 | 236 | 242 | 293 | 275 | 290 | 266 | 318 | 266 | 279 | 3 193 |
 | › 2025 | 202 | 195 | 235 | 248 | 284 | 294 | 334 | 340 | 283 | 281 | 275 | 292 | 3 263 |
+
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
-
-### Évolution mensuelle des blessés graves estimés1
-
 <!-- tableau id=p065-t510 pages=65 -->
-Évolution mensuelle des blessés graves estimés1
+- **Titre** : Évolution mensuelle des blessés graves estimés1
 
 | Année | Blessés graves estimés › janv | Blessés graves estimés › févr | Blessés graves estimés › mars | Blessés graves estimés › avr | Blessés graves estimés › mai | Blessés graves estimés › juin | Blessés graves estimés › juil | Blessés graves estimés › août | Blessés graves estimés › sept | Blessés graves estimés › oct | Blessés graves estimés › nov | Blessés graves estimés › déc | Blessés graves estimés › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6483,22 +6414,21 @@ Source : ONISR données définitives jusqu'en 2025
 | 2023e | 1 007 | 987 | 1 058 | 1 217 | 1 472 | 1 725 | 1 609 | 1 420 | 1 608 | 1 503 | 1 205 | 1 126 | 15 936 |
 | 2024e | 1 026 | 1 010 | 1 176 | 1 318 | 1 326 | 1 584 | 1 733 | 1 586 | 1 366 | 1 375 | 1 236 | 1 187 | 15 924 |
 | 2025e | 1 029 | 932 | 1 284 | 1 439 | 1 578 | 1 730 | 1 695 | 1 634 | 1 465 | 1 486 | 1 255 | 1 222 | 16 751 |
-<!-- /tableau -->
 
-Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
+- **Source** : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
+<!-- /tableau -->
 
 [^1]: 1 Calcul de l’estimation détaillé dans la page 4 sur la méthodologie
 
 <!-- p. 66 -->
 <!-- entete-page: 66 -->
-<!-- pied-page: La sécurité routière en France – bilan définitif de l’année 2025 - ONISR 2026 -->
 
 ## Les séries statistiques de la mortalité1
 
 ### Mortalité en France métropolitaine
 
 <!-- tableau id=p066-t170 pages=66 -->
-Personnes tuées en France métropolitaine, selon le réseau routier
+- **Titre** : Personnes tuées en France métropolitaine, selon le réseau routier
 
 |  |  |
 | --- | --- |
@@ -6514,11 +6444,11 @@ Personnes tuées en France métropolitaine, selon le réseau routier
 | 2024 239 1 924 1 030 | 3 193 |
 | 2025 259 1 973 1 031 | 3 263 |
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
 <!-- tableau id=p066-t377 pages=66 -->
-Personnes tuées en France métropolitaine, selon l’âge et le sexe
+- **Titre** : Personnes tuées en France métropolitaine, selon l’âge et le sexe
 
 | Année | Tués à 30 jours › 0-13 ans | Tués à 30 jours › 14-17 ans | Tués à 30 jours › 18-24 ans | Tués à 30 jours › 25-34 ans | Tués à 30 jours › 35-44 ans | Tués à 30 jours › 45-54 ans | Tués à 30 jours › 55-64 ans | Tués à 30 jours › 65-74 ans | Tués à 30 jours › 75-84 ans | Tués à 30 jours › 85 ans ou + | Tués à 30 jours › Total | Année | Tués à 30 jours › Femme | Tués à 30 jours › Homme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6535,7 +6465,7 @@ Personnes tuées en France métropolitaine, selon l’âge et le sexe
 <!-- /tableau -->
 
 <!-- tableau id=p066-t547 pages=66 -->
-Source : ONISR données définitives jusqu'en 2025
+- **Titre** : Source : ONISR données définitives jusqu'en 2025
 
 | Année | Tués à 30 jours › Marche | Tués à 30 jours › Vélo | Tués à 30 jours › EDP-m | Tués à 30 jours › 2RM | Tués à 30 jours › VT | Tués à 30 jours › Autre | Tués à 30 jours › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6549,22 +6479,21 @@ Source : ONISR données définitives jusqu'en 2025
 | 2023 | 439 | 221 | 44 | 706 | 1 512 | 245 | 3 167 |
 | 2024 | 456 | 224 | 45 | 720 | 1 518 | 230 | 3 193 |
 | 2025 | 503 | 235 | 79 | 697 | 1 543 | 206 | 3 263 |
-<!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
+<!-- /tableau -->
 
 [^1]: 1 Données issues du BAAC : Fichier national des accidents corporels enregistrés par les forces de l’ordre
 
 <!-- p. 67 -->
 <!-- entete-page: 67 -->
-<!-- pied-page: Annexes - Les séries statistiques de la mortalité -->
 
 ### Mortalité dans les départements et régions d’outre-mer (DROM)*
 
 * Guadeloupe, Martinique, Guyane, La Réunion et Mayotte
 
 <!-- tableau id=p067-t124 pages=67 -->
-Personnes tuées dans les DROM, selon le milieu routier
+- **Titre** : Personnes tuées dans les DROM, selon le milieu routier
 
 |  |  |
 | --- | --- |
@@ -6580,11 +6509,11 @@ Personnes tuées dans les DROM, selon le milieu routier
 | 2024 6 105 49 | 160 |
 | 2025 3 128 48 | 179 |
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
 <!-- tableau id=p067-t358 pages=67 -->
-Personnes tuées dans les DROM, selon l’âge et le sexe
+- **Titre** : Personnes tuées dans les DROM, selon l’âge et le sexe
 
 | Année | Tués à 30 jours › 0-13 ans | Tués à 30 jours › 14-17 ans | Tués à 30 jours › 18-24 ans | Tués à 30 jours › 25-34 ans | Tués à 30 jours › 35-44 ans | Tués à 30 jours › 45-54 ans | Tués à 30 jours › 55-64 ans | Tués à 30 jours › 65-74 ans | Tués à 30 jours › 75 ans ou + | Tués à 30 jours › Total | Année | Tués à 30 jours › Femme | Tués à 30 jours › Homme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6598,12 +6527,12 @@ Personnes tuées dans les DROM, selon l’âge et le sexe
 | + |  |  |  |  |  |  |  |  |  |  | 2023 | 19 | 116 |
 | + |  |  |  |  |  |  |  |  |  |  | 2024 | 25 | 135 |
 | 2025 | 6 | 5 | 32 | 40 | 29 | 23 | 24 | 10 | 10 | 179 | 2025 | 36 | 143 |
+
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
-
 <!-- tableau id=p067-t591 pages=67 -->
-Personnes tuées dans les DROM, selon le mode déplacement
+- **Titre** : Personnes tuées dans les DROM, selon le mode déplacement
 
 | Année | Tués à 30 jours › Marche | Tués à 30 jours › Vélo | Tués à 30 jours › EDP-m | Tués à 30 jours › 2RM | Tués à 30 jours › VT | Tués à 30 jours › Autre | Tués à 30 jours › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6617,13 +6546,12 @@ Personnes tuées dans les DROM, selon le mode déplacement
 | 2023 | 29 | 11 | 1 | 43 | 46 | 5 | 135 |
 | 2024 | 34 | 8 | 1 | 54 | 56 | 7 | 160 |
 | 2025 | 37 | 11 | 0 | 64 | 61 | 6 | 179 |
-<!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 -->
-<!-- pied-page: Annexes - Les séries statistiques de la mortalité -->
 
 ### Mortalité dans les autres Outre-mer (COM et NC)**
 
@@ -6644,11 +6572,11 @@ Source : ONISR données définitives jusqu'en 2025
 | 2024 6 45 28 | 79 |
 | 2025 1 42 30 | 73 |
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
 <!-- tableau id=p068-t353 pages=68 -->
-Personnes tuées dans les autres Outre-mer, selon l’âge et le sexe
+- **Titre** : Personnes tuées dans les autres Outre-mer, selon l’âge et le sexe
 
 | Année | Tués à 30 jours › 0-13 ans | Tués à 30 jours › 14-17 ans | Tués à 30 jours › 18-24 ans | Tués à 30 jours › 25-34 ans | Tués à 30 jours › 35-44 ans | Tués à 30 jours › 45-54 ans | Tués à 30 jours › 55-64 ans | Tués à 30 jours › 65-74 ans | Tués à 30 jours › 75 ans ou + | Tués à 30 jours › Total | Année | Tués à 30 jours › Femme | Tués à 30 jours › Homme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6662,12 +6590,12 @@ Personnes tuées dans les autres Outre-mer, selon l’âge et le sexe
 | + |  |  |  |  |  |  |  |  |  |  | 2023 | 24 | 72 |
 | + |  |  |  |  |  |  |  |  |  |  | 2024 | 18 | 63 |
 | › 2025 | 2 | 3 | 13 | 16 | 15 | 8 | 7 | 6 | 3 | 74 | 2025 | 11 | 62 |
+
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
-
 <!-- tableau id=p068-t586 pages=68 -->
-Personnes tuées dans les autres Outre-mer, selon le mode déplacement
+- **Titre** : Personnes tuées dans les autres Outre-mer, selon le mode déplacement
 
 | Année | Tués à 30 jours › Marche | Tués à 30 jours › Vélo | Tués à 30 jours › EDP-m | Tués à 30 jours › 2RM | Tués à 30 jours › VT | Tués à 30 jours › Autre | Tués à 30 jours › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6681,13 +6609,12 @@ Personnes tuées dans les autres Outre-mer, selon le mode déplacement
 | 2023 | 10 | 4 | 0 | 29 | 38 | 15 | 96 |
 | 2024 | 11 | 1 | 0 | 29 | 30 | 8 | 79 |
 | 2025 | 7 | 3 | 0 | 27 | 27 | 9 | 73 |
-<!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: 67 69 -->
-<!-- pied-page: Annexes - Les séries statistiques de la mortalité -->
 
 ### Mortalité dans les Outre-mer***
 
@@ -6708,11 +6635,11 @@ Source : ONISR données définitives jusqu'en 2025
 | 2024 12 150 77 | 239 |
 | 2025 4 170 78 | 252 |
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
 <!-- tableau id=p069-t364 pages=69 -->
-Personnes tuées dans les Outre-mer, selon l’âge et le sexe
+- **Titre** : Personnes tuées dans les Outre-mer, selon l’âge et le sexe
 
 | Année | Tués à 30 jours › 0-13 ans | Tués à 30 jours › 14-17 ans | Tués à 30 jours › 18-24 ans | Tués à 30 jours › 25-34 ans | Tués à 30 jours › 35-44 ans | Tués à 30 jours › 45-54 ans | Tués à 30 jours › 55-64 ans | Tués à 30 jours › 65-74 ans | Tués à 30 jours › 75 ans ou + | Tués à 30 jours › Total | Année | Tués à 30 jours › Femme | Tués à 30 jours › Homme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6726,12 +6653,12 @@ Personnes tuées dans les Outre-mer, selon l’âge et le sexe
 | + |  |  |  |  |  |  |  |  |  |  | 2023 | 43 | 188 |
 |  |  |  |  |  |  |  |  |  |  |  | 2024 | 41 | 198 |
 | 2025 | 8 | 8 | 45 | 56 | 44 | 31 | 31 | 16 | 13 | 252 | 2025 | 47 | 205 |
+
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
-
 <!-- tableau id=p069-t590 pages=69 -->
-Personnes tuées dans les Outre-mer, selon le mode déplacement
+- **Titre** : Personnes tuées dans les Outre-mer, selon le mode déplacement
 
 | Année | Tués à 30 jours › Marche | Tués à 30 jours › Vélo | Tués à 30 jours › EDP-m | Tués à 30 jours › 2RM | Tués à 30 jours › VT | Tués à 30 jours › Autre | Tués à 30 jours › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6745,32 +6672,31 @@ Personnes tuées dans les Outre-mer, selon le mode déplacement
 | 2023 | 39 | 15 | 1 | 72 | 84 | 20 | 231 |
 | 2024 | 45 | 9 | 1 | 83 | 86 | 15 | 239 |
 | 2025 | 44 | 14 | 0 | 91 | 88 | 15 | 252 |
-<!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les séries statistiques des blessés
 
 ### Les séries des blessés estimés en France métropolitaine 1
 
 <!-- tableau id=p070-t188 pages=70 -->
-Blessés légers ou modérés (MAIS 1-2) estimés, selon le réseau routier
+- **Titre** : Blessés légers ou modérés (MAIS 1-2) estimés, selon le réseau routier
 
 |  | Blessés MAIS 1-2 estimés |
 | --- | --- |
 | Année | Marche Vélo EDPm 2RM VT Autre Total |
 |  | A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA |
 | › 2017e 2018e 2019e 2020e 2021e 2022e 2023e 2024e 2025e | 76 895 18 029 6 993 26 553 4 059 15 501 40 192 17 379 50 966 41 806 1 110 2 675 2 433 22 623 77 030 129 013 68 749 16 839 7 062 27 095 17 442 4 176 14 154 39 203 16 330 45 959 38 980 1 494 2 649 2 825 22 068 70 589 125 384 92 736 16 877 6 753 28 658 72 4 189 4 091 13 779 38 362 17 677 46 015 38 498 1 320 2 532 3 146 23 180 69 887 129 730 52 540 12 249 7 096 28 891 134 5 651 3 085 12 000 30 251 12 959 35 282 30 431 934 2 226 2 303 17 030 57 278 109 776 63 711 14 410 8 429 33 009 288 10 555 3 799 14 508 35 847 16 324 42 851 37 062 1 077 2 602 2 507 21 262 69 390 133 390 94 677 14 287 7 847 32 039 711 14 570 3 616 14 279 32 162 15 447 44 025 34 423 1 214 2 843 2 644 20 372 70 381 130 125 91 751 14 221 7 434 31 134 648 16 189 4 049 14 571 30 707 15 046 44 343 33 297 1 042 2 879 2 497 20 228 70 627 128 045 85 715 13 986 7 337 30 586 902 19 332 4 105 13 694 28 682 15 161 43 920 33 981 1 262 3 244 2 693 20 613 69 812 129 261 90 644 13 337 8 434 31 939 1 420 26 107 4 283 14 597 26 812 14 984 47 229 33 705 1 181 3 097 2 548 20 538 75 420 134 447 |
+
+- **Source** : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
 <!-- /tableau -->
 
-Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
-
 <!-- tableau id=p070-t369 pages=70 -->
-Blessés graves (MAIS 3+) estimés, selon le réseau routier
+- **Titre** : Blessés graves (MAIS 3+) estimés, selon le réseau routier
 
 | Année | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA | Blessés MAIS 3+ estimés Marche Vélo EDPm 2RM VT Autre Total A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA A HAHA EAHA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6783,12 +6709,12 @@ Blessés graves (MAIS 3+) estimés, selon le réseau routier
 | 2023e 2024e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | 97 97 | 248 285 | 1 632 1 568 | 1 007 1 227 | 1 570 1 587 | 170 203 | 662 951 | 360 325 | 2 520 2 733 | 2 190 2 135 | 522 551 | 3 223 3 399 | 1 072 1 090 | 95 105 | 408 371 | 146 123 | 1 074 1 078 | 7 578 8 218 | 7 272 7 454 |
 | 2025e |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
 <!-- /tableau -->
 
-Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
-
 <!-- tableau id=p070-t550 pages=70 -->
-Blessés toutes gravités (MAIS 1+) estimés, selon le réseau routier
+- **Titre** : Blessés toutes gravités (MAIS 1+) estimés, selon le réseau routier
 
 | Année | Blessés MAIS 1+ estimés › Marche › A | Blessés MAIS 1+ estimés › Marche › HAHA | Blessés MAIS 1+ estimés › Marche › EAHA | Blessés MAIS 1+ estimés › Vélo › A | Blessés MAIS 1+ estimés › Vélo › HAHA | Blessés MAIS 1+ estimés › Vélo › EAHA | Blessés MAIS 1+ estimés › EDPm › A | Blessés MAIS 1+ estimés › EDPm › HAHA | Blessés MAIS 1+ estimés › EDPm › EAHA | Blessés MAIS 1+ estimés › 2RM › A | Blessés MAIS 1+ estimés › 2RM › HAHA | Blessés MAIS 1+ estimés › 2RM › EAHA | Blessés MAIS 1+ estimés › VT › A | Blessés MAIS 1+ estimés › VT › HAHA | Blessés MAIS 1+ estimés › VT › EAHA | Blessés MAIS 1+ estimés › Autre › A | Blessés MAIS 1+ estimés › Autre › HAHA | Blessés MAIS 1+ estimés › Autre › EAHA | Blessés MAIS 1+ estimés › Total › A | Blessés MAIS 1+ estimés › Total › HAHA | Blessés MAIS 1+ estimés › Total › EAHA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6801,18 +6727,17 @@ Blessés toutes gravités (MAIS 1+) estimés, selon le réseau routier
 | 2023e | 185 | 1 010 | 15 875 | 0 | 8 489 | 32 623 | 0 | 757 | 16 751 | 4 383 | 17 255 | 33 055 | 15 604 | 47 504 | 34 369 | 1 137 | 3 233 | 2 606 | 21 309 | 78 249 | 135 279 |
 | 2024e | 182 | 962 | 15 618 | 0 | 8 345 | 32 156 | 0 | 1 072 | 19 995 | 4 466 | 16 214 | 30 873 | 15 683 | 47 144 | 35 053 | 1 357 | 3 653 | 2 839 | 21 687 | 77 390 | 136 533 |
 | 2025e | 187 | 929 | 14 905 | 0 | 9 661 | 33 526 | 0 | 1 623 | 27 058 | 4 608 | 17 330 | 28 947 | 15 535 | 50 628 | 34 795 | 1 286 | 3 468 | 2 671 | 21 616 | 83 638 | 141 901 |
-<!-- /tableau -->
 
-Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
+- **Source** : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
+<!-- /tableau -->
 
 [^1]: 1 Calcul de l’estimation détaillé dans la page 4 sur la méthodologie
 
 <!-- p. 71 -->
 <!-- entete-page: 71 -->
-<!-- pied-page: Annexes - Les séries statistiques des blessés -->
 
 <!-- tableau id=p071-t075 pages=71 -->
-Blessés légers ou modérés (MAIS 1-2) estimés, selon l’âge et le sexe
+- **Titre** : Blessés légers ou modérés (MAIS 1-2) estimés, selon l’âge et le sexe
 
 | Année 2017e 2018e 2019e 2020e 2021e 2022e 2023e | Blessés MAIS 1-2 estimés 0-13 14-17 18-24 25-34 35-44 45-54 55-64 65-74 75 ans ans ans ans ans ans ans ans ans ou + Total 15 368 20 839 49 547 46 273 31 700 28 469 18 570 10 199 7 707 228 672 14 045 19 655 47 209 44 160 30 347 27 266 18 275 9 999 7 084 218 041 14 173 19 883 49 639 45 428 30 334 27 503 18 402 10 078 7 358 222 797 11 527 16 614 41 294 38 364 25 223 22 150 15 486 7 931 5 496 184 084 14 738 21 736 52 753 46 110 29 698 25 984 17 230 9 455 6 337 224 042 14 492 21 121 50 274 44 943 29 359 25 870 18 444 9 567 6 809 220 878 13 414 21 324 50 699 43 201 29 789 25 549 18 162 9 690 7 073 218 900 13 546 22 252 50 461 43 087 29 640 25 156 17 865 9 960 7 721 219 687 15 930 24 766 51 880 44 304 30 809 25 714 19 000 10 112 7 889 230 404 |
 | --- | --- |
@@ -6846,7 +6771,7 @@ Femme Homme
 Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
 
 <!-- tableau id=p071-t277 pages=71 -->
-Blessés graves (MAIS 3+) estimés, selon l’âge et le sexe
+- **Titre** : Blessés graves (MAIS 3+) estimés, selon l’âge et le sexe
 
 | Année | 0-13 ans | 14-17 ans | 18-24 ans | 25-34 ans | 35-44 ans | Blessés MAIS 3+ estimés 45-54 ans | 55-64 ans | 65-74 ans | 75 ans ou + | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6888,7 +6813,7 @@ Femme Homme
 Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
 
 <!-- tableau id=p071-t478 pages=71 -->
-Blessés toutes gravités (MAIS 1+) estimés, selon l’âge et le sexe
+- **Titre** : Blessés toutes gravités (MAIS 1+) estimés, selon l’âge et le sexe
 
 | Année | Blessés MAIS 1+ estimés › 0-13 ans | Blessés MAIS 1+ estimés › 14-17 ans | Blessés MAIS 1+ estimés › 18-24 ans | Blessés MAIS 1+ estimés › 25-34 ans | Blessés MAIS 1+ estimés › 35-44 ans | Blessés MAIS 1+ estimés › 45-54 ans | Blessés MAIS 1+ estimés › 55-64 ans | Blessés MAIS 1+ estimés › 65-74 ans | Blessés MAIS 1+ estimés › 75 ans ou + | Blessés MAIS 1+ estimés › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6931,10 +6856,9 @@ Source : ONISR données estimées jusqu'en 2025 (méthode UGE-ONISR)
 
 <!-- p. 72 -->
 <!-- entete-page: 72 -->
-<!-- pied-page: Annexes - Les séries statistiques des blessés -->
 
 <!-- tableau id=p072-t075 pages=72 -->
-Blessés légers ou modérés (MAIS 1-2) estimés, selon le mode de déplacement
+- **Titre** : Blessés légers ou modérés (MAIS 1-2) estimés, selon le mode de déplacement
 
 | Année 2017e 2018e | Blessés MAIS 1-2 estimés Marche Vélo EDPm 2RM VT Autres Total 19 001 33 546 59 757 110 151 6 218 228 672 17 655 34 157 459 57 533 101 268 6 968 218 041 17 705 35 411 4 261 56 231 102 190 6 999 222 797 12 842 35 986 5 785 45 336 78 672 5 463 184 084 15 184 41 439 10 843 54 154 96 236 6 186 224 042 15 059 39 886 15 281 50 056 93 895 6 701 220 878 15 064 38 569 16 837 49 327 92 687 6 418 218 900 14 786 37 923 20 234 46 481 93 062 7 200 219 687 14 071 40 372 27 527 45 691 95 918 6 825 230 404 NISR données estimées jusqu'en 2025 (méthode UGE-ONISR) |
 | --- | --- |
@@ -6942,7 +6866,7 @@ Blessés légers ou modérés (MAIS 1-2) estimés, selon le mode de déplacement
 <!-- /tableau -->
 
 <!-- tableau id=p072-t272 pages=72 -->
-Blessés graves (MAIS 3+) estimés, selon le mode de déplacement
+- **Titre** : Blessés graves (MAIS 3+) estimés, selon le mode de déplacement
 
 | Année 2017e | Blessés MAIS 3+ estimés › Marche 2 446 2 253 2 315 | Blessés MAIS 3+ estimés › Vélo 2 259 2 302 2 314 | Blessés MAIS 3+ estimés › EDPm 20 158 | Blessés MAIS 3+ estimés › 2RM 6 131 5 844 5 742 | Blessés MAIS 3+ estimés › VT 5 511 5 120 5 173 | Blessés MAIS 3+ estimés › Autres 539 565 547 | Blessés MAIS 3+ estimés › Total 16 887 16 104 16 248 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6957,7 +6881,7 @@ Blessés graves (MAIS 3+) estimés, selon le mode de déplacement
 <!-- /tableau -->
 
 <!-- tableau id=p072-t469 pages=72 -->
-Blessés toutes gravités (MAIS 1+) estimés, selon le mode de déplacement
+- **Titre** : Blessés toutes gravités (MAIS 1+) estimés, selon le mode de déplacement
 
 | Année | Blessés MAIS 1+ estimés › Marche | Blessés MAIS 1+ estimés › Vélo | Blessés MAIS 1+ estimés › EDPm | Blessés MAIS 1+ estimés › 2RM | Blessés MAIS 1+ estimés › VT | Blessés MAIS 1+ estimés › Autres | Blessés MAIS 1+ estimés › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6975,14 +6899,13 @@ Blessés toutes gravités (MAIS 1+) estimés, selon le mode de déplacement
 
 <!-- p. 73 -->
 <!-- entete-page: 73 -->
-<!-- pied-page: Annexes - Les séries statistiques des blessés -->
 
 ### Les blessés du BAAC dans les Outre-mer***
 
 *** DROM : Guadeloupe, Martinique, Guyane, La Réunion et Mayotte COM-NC : Saint-Pierre-et-Miquelon depuis 2016, Saint-Barthélemy, Saint-Martin, Wallis-et-Futuna, Polynésie Française et Nouvelle-Calédonie– données hors périmètre de la labellisation par l’Autorité de la Statistique Publique
 
 <!-- tableau id=p073-t147 pages=73 -->
-Personnes blessées dans les Outre-mer, selon le milieu routier
+- **Titre** : Personnes blessées dans les Outre-mer, selon le milieu routier
 
 | Année | Blessés BAAC › Autoroutes | Blessés BAAC › Hors agglomération | Blessés BAAC › En agglomération | Blessés BAAC › Total |
 | --- | --- | --- | --- | --- |
@@ -6995,12 +6918,12 @@ Personnes blessées dans les Outre-mer, selon le milieu routier
 | 2023 | 162 | 1 736 | 2 302 | 4 200 |
 | 2024 | 134 | 1 795 | 2 371 | 4 300 |
 | 2025 | 127 | 1 663 | 2 428 | 4 218 |
+
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
-
 <!-- tableau id=p073-t339 pages=73 -->
-Personnes blessées dans les Outre-mer, selon l’âge et le sexe
+- **Titre** : Personnes blessées dans les Outre-mer, selon l’âge et le sexe
 
 | Année | Blessés BAAC › 0-13 ans | Blessés BAAC › 14-17 ans | Blessés BAAC › 18-24 ans | Blessés BAAC › 25-34 ans | Blessés BAAC › 35-44 ans | Blessés BAAC › 45-54 ans | Blessés BAAC › 55-64 ans | Blessés BAAC › 65-74 ans | Blessés BAAC › 75 ans ou + | Blessés BAAC › âge ind. | Blessés BAAC › Total | Année | Blessés BAAC › Femme | Blessés BAAC › Homme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7013,12 +6936,12 @@ Personnes blessées dans les Outre-mer, selon l’âge et le sexe
 | 2023 | 308 | 301 | 841 | 903 | 718 | 500 | 365 | 177 | 87 | 0 | 4 200 | 2023 | 1 432 | 2 768 |
 | 2024 | 334 | 287 | 885 | 980 | 670 | 504 | 365 | 191 | 83 | 1 | 4 299 | 2024 | 1 472 | 2 827 |
 | 2025 | 308 | 296 | 832 | 932 | 672 | 513 | 360 | 189 | 116 | 0 | 4 218 | 2025 | 1 449 | 2 769 |
+
+- **Source** : ONISR données définitives jusqu'en 2025
 <!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
-
 <!-- tableau id=p073-t556 pages=73 -->
-Personnes blessées dans les Outre-mer, selon le mode déplacement
+- **Titre** : Personnes blessées dans les Outre-mer, selon le mode déplacement
 
 | Année | Blessés BAAC › Marche | Blessés BAAC › Vélo | Blessés BAAC › EDP-m | Blessés BAAC › 2RM | Blessés BAAC › VT | Blessés BAAC › Autre | Blessés BAAC › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7031,13 +6954,12 @@ Personnes blessées dans les Outre-mer, selon le mode déplacement
 | 2023 | 485 | 76 | 174 | 1 456 | 1 727 | 282 | 4 200 |
 | 2024 | 434 | 158 | 196 | 1 567 | 1 684 | 261 | 4 300 |
 | 2025 | 488 | 178 | 163 | 1 497 | 1 578 | 314 | 4 218 |
-<!-- /tableau -->
 
-Source : ONISR données définitives jusqu'en 2025
+- **Source** : ONISR données définitives jusqu'en 2025
+<!-- /tableau -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Les principaux facteurs des présumés responsables d’accidents mortels
 
@@ -7195,7 +7117,6 @@ Source : ONISR données définitives 2023-2025
 
 <!-- p. 75 -->
 <!-- entete-page: 75 -->
-<!-- pied-page: Annexes - Les principaux facteurs des présumés responsables d’accidents mortels -->
 
 ### Outre-mer (DROM et COM-NC1)
 
@@ -7321,7 +7242,6 @@ Source : ONISR données définitives 2021-2025
 
 <!-- p. 76 -->
 <!-- entete-page: 76 -->
-<!-- pied-page: L’accidentalité routière en France – Principaux résultats 2025 - ONISR mai 2026 -->
 
 ## Glossaire et sigles
 
@@ -7387,7 +7307,6 @@ TRAxy : système d’information centralisant les fichiers BAAC à l’ONISR.
 
 <!-- p. 77 -->
 <!-- entete-page: 77 -->
-<!-- pied-page: Annexes - Glossaire et sigles -->
 
 ### Sigles
 

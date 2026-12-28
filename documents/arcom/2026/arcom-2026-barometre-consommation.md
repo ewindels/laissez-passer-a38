@@ -25,7 +25,6 @@ errata: []
 
 <!-- p. 2 -->
 <!-- entete-page: EVOLUTION DE LA CONSOMMATION GLOBALE DES CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS -->
-<!-- pied-page: Q1 - Parmi les produits ou services culturels suivants, le(s)quel(s) avez-vous déjà personnellement consommé(s) de façon dématérialisée sur Internet, au cours des 12 derniers mois ? ↗/↘Evolutions significatives à 95 % avec la vague précédente 2 -->
 
 ### La consommation globale des contenus culturels et sportifs dématérialisés se maintient à un niveau élevé en 2026. 47,6 millions des internautes français sont consommateurs.
 
@@ -75,7 +74,6 @@ sportifs (Millions)
 
 <!-- p. 3 -->
 <!-- entete-page: CONSOMMATION DE CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS AU COURS DES 12 DERNIERS MOIS -->
-<!-- pied-page: Q1. Parmi les contenus culturels et sportifs suivants, le(s)quel(s) avez-vous déjà personnellement consommé(s) de façon dématérialisée sur Internet, au cours des 12 derniers mois ? ↗/↘Evolutions significatives à 95 % avec la vague précédente 3 -->
 
 ### La consommation par contenu est majoritairement stable ces dernières années. Les séries, les podcasts et les logiciels ont vu leur consommation diminuer en 2026.
 
@@ -283,7 +281,6 @@ Spectacles vivants
 
 <!-- p. 4 -->
 <!-- entete-page: TAUX DE CONSOMMATION ILLICITE DE CONTENUS CULTURELS ET SPORTIFS AU COURS DES 12 DERNIERS MOIS -->
-<!-- pied-page: Q5. Plus précisément, pour chacun des contenus culturels et sportifs suivants, diriez-vous que vous les consommez…. 4 -->
 
 ### Sur le long terme, la consommation illicite a diminué et ne concerne plus qu’un quart des internautes français de plus de 15 ans en 2026.
 
@@ -343,7 +340,6 @@ Base : Ensemble des internautes français de 15 ans et plus (4500 ind.)
 
 <!-- p. 5 -->
 <!-- entete-page: TAUX DE CONSOMMATION ILLICITE PAR CONTENUS CULTURELS ET SPORTIFS SUR LES 5 DERNIÈRES ANNÉES -->
-<!-- pied-page: Q5. Plus précisément, pour chacun des contenus culturels et sportifs suivants, diriez-vous que vous les consommez…. ↗/↘Evolutions significatives à 95 % avec la vague précédente 5 -->
 
 ### Comme les années précédentes, les contenus les plus consommés de manière illicite par les internautes sont les films, les séries, la musique et les jeux vidéo.
 
@@ -505,7 +501,6 @@ Spectacles vivants
 
 <!-- p. 6 -->
 <!-- entete-page: CONSOMMATION ILLICITE DE CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS -->
-<!-- pied-page: Q5. Plus précisément, pour chacun des contenus culturels et sportifs suivants, diriez-vous que vous les consommez…. 0% 0% 5% 10% 15% 20% 25% 30% 31 % 35% 40% 45% 50% 55% 60% -->
 
 ### Bien que moins consommés, le spectacle vivant, les logiciels et les livres numériques ou audio figurent parmi les contenus les plus fortement consommés de manière illégale.
 
@@ -617,7 +612,6 @@ derniers mois
 
 <!-- p. 7 -->
 <!-- entete-page: PÉNÉTRATION DES MOYENS DE CONSOMMATION ILLICITE CHEZ LES CONSOMMATEURS ILLICITES -->
-<!-- pied-page: QBU10. Vous avez dit consommer de façon illégale les contenus culturels et sportifs suivants. Pour chaque, veuillez indiquer quel(s) moyen(s) vous utilisez pour les consommer de façon illégale. ↗/↘Evolutions significatives à 95 % avec la vague précédente 7 -->
 
 ### Combinés, les réseaux sociaux et les plateformes de partage de vidéo sont le premier moyen de consommation illicite, et sont utilisés par 56 % des consommateurs illicites.
 
@@ -819,7 +813,6 @@ D'autres moyens illégaux
 
 <!-- p. 8 -->
 <!-- entete-page: MOYENS DE CONSOMMATION ILLICITE – SELON LE PROFIL DES CONSOMMATEURS ILLICITES Nouvelle question -->
-<!-- pied-page: QBU10. Vous avez dit consommer de façon illégale les contenus culturels et sportifs suivants. Pour chaque, veuillez indiquer quel(s) moyen(s) vous utilisez pour les consommer de façon illégale. . xx/xx Ecarts significatifs positifs/négatifs à 95 % par rapport à l’ensemble des consommateurs illicites ↗/↘Evolutions significatives à 95 % avec la vague précédente 8 -->
 
 ### Plus de la moitié des moins de 40 ans utilisent les réseaux sociaux et plateformes de partage vidéo à des fins illicites. • On note un usage du pair à pair particulièrement élevé chez les 25 - 39 ans.
 
@@ -879,7 +872,6 @@ Réseaux sociaux ou plateformes de partage de vidéo Plateformes de partage de v
 
 <!-- p. 9 -->
 <!-- entete-page: EVOLUTION DES MOYENS DE CONSOMMATION ILLICITE CHEZ LES MOINS DE 40 ANS -->
-<!-- pied-page: Les réseaux sociaux sont présentés ici sans les plateformes de partage de vidéo, introduites au périmètre de l’étude en 2025 -->
 
 Les réseaux sociaux progressent fortement dans les pratiques illicites des moins de 40 ans
 
@@ -893,10 +885,8 @@ Base : Internautes français ayant consommé au moins un bien culturel illégale
 
 ### 15-24 ans
 
-### 25-39 ans
-
 <!-- tableau id=p009-t257 pages=9 -->
-25-39 ans
+- **Titre** : 25-39 ans
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,7 +916,6 @@ Sites de streaming Réseaux sociaux Réseaux de pair à pair
 
 <!-- p. 10 -->
 <!-- entete-page: Nouvelle question ANCIENNETÉ D’USAGE DES RÉSEAUX SOCIAUX ET PLATEFORMES DE PARTAGE DE VIDÉO POUR LA CONSOMMATION ILLICITE -->
-<!-- pied-page: QBU. RS. Depuis combien de temps utilisez-vous les réseaux sociaux ou les plateformes de partage de vidéo pour consommer illégalement certains contenus culturels et sportifs dématérialisés ? / 10 -->
 
 ## La consommation illicite sur les réseaux sociaux et les plateformes de partage de vidéo est une pratiques récente. • 51 % des internautes qui utilisent les réseaux sociaux ou les services de partage de vidéo pour la consommation illicite le font depuis moins de 3 ans.
 
@@ -962,7 +951,6 @@ Au global, 14% des internautes utilisent les réseaux sociaux ou les plateformes
 
 <!-- p. 11 -->
 <!-- entete-page: MOYENS DE CONSOMMATION ILLICITE SUR LES RÉSEAUX SOCIAUX Nouvelles questions -->
-<!-- pied-page: QBU. RS4. Comment faites-vous le plus souvent pour consommer certains contenus culturels et sportifs de façon illicite sur les réseaux sociaux ou plateformes de partage de vidéo suivants ? / QBU.RS5. Quels types de liens utilisez-vous pour consommer certains contenus culturels et sportifs de façon illicite sur les réseaux sociaux ou plateformes de partage de vidéo ? / QBU.RS6. Et avez-vous déjà partagé, sur des réseaux sociaux ou plateformes de partage de vidéo, des liens illicites ou des contenus illicites pour accéder à des contenus culturels ou sportifs? 11 -->
 
 ### Et ceux qui y ont recourt ont tendance à consommer directement sur la plateforme utilisée.
 
@@ -1012,7 +1000,6 @@ Autres types de liens
 
 <!-- p. 12 -->
 <!-- entete-page: Nouvelle question RAISONS D’USAGE DES RÉSEAUX SOCIAUX ET PLATEFORMES DE PARTAGE DE VIDÉO POUR LA CONSOMMATION ILLICITE -->
-<!-- pied-page: QBU. RS2 Pour quelles raisons utilisez-vous les réseaux sociaux et les plateformes de partage de vidéo pour consommer de façon illicite certains contenus culturels et sportifs dématérialisés ? Changement de méthodologie : l’historique n’est pas présenté 12 -->
 
 L’accès facile aux contenus, les interactions avec des communautés et la présence de contenus plus courts et ludiques motivent la consommation illicite sur les réseaux sociaux et les plateformes de partage de vidéo.
 
@@ -1072,7 +1059,6 @@ Autres raisons
 
 <!-- p. 13 -->
 <!-- entete-page: USAGE IPTV -->
-<!-- pied-page: QBU10B Vous avez indiqué recourir à l’IPTV pour consommer illégalement certains produits culturels dématérialisés. Avez-vous accès à l’IPTV de façon… / QBU10C Quel budget consacrez-vous à l’IPTV ? / QBU10E Comment avez-vous découvert le(s) service(s) que vous utilisez ? / QBU.10F. Globalement, depuis combien de temps utilisez-vous l’IPTV pour consommer illégalement certains contenus culturels et sportifs dématérialisés ? 13 -->
 
 ### 3 millions de Français utilisent l’IPTV et plus de la moitié d’entre eux y accèdent de manière gratuite.
 
@@ -1108,7 +1094,6 @@ Gratuit
 
 <!-- p. 14 -->
 <!-- entete-page: USAGE IPTV -->
-<!-- pied-page: QBU10B Vous avez indiqué recourir à l’IPTV pour consommer illégalement certains produits culturels dématérialisés. Avez-vous accès à l’IPTV de façon… / QBU10C Quel budget consacrez-vous à l’IPTV ? / QBU10E Comment avez-vous découvert le(s) service(s) que vous utilisez ? / QBU.10F. Globalement, depuis combien de temps utilisez-vous l’IPTV pour consommer illégalement certains contenus culturels et sportifs dématérialisés ? 14 -->
 
 ### Les consommateurs de services IPTV sont attirés par une large offre de contenus à moindre coût
 
@@ -1220,7 +1205,6 @@ Aucune de ces raisons
 
 <!-- p. 15 -->
 <!-- entete-page: USAGE IPTV -->
-<!-- pied-page: QBU10B Vous avez indiqué recourir à l’IPTV pour consommer illégalement certains produits culturels dématérialisés. Avez-vous accès à l’IPTV de façon… / QBU10C Quel budget consacrez-vous à l’IPTV ? / QBU10E Comment avez-vous découvert le(s) service(s) que vous utilisez ? / QBU.10F. Globalement, depuis combien de temps utilisez-vous l’IPTV pour consommer illégalement certains contenus culturels et sportifs dématérialisés ? 15 -->
 
 ### L’IPTV apparaît comme un mode de consommation privilégié pour les consommateurs illicites de contenus sportifs.
 
@@ -1264,7 +1248,6 @@ Note de lecture :  47% des consommateurs  illicites de contenus sportifs le font
 
 <!-- p. 16 -->
 <!-- entete-page: FREINS À LA CONSOMMATION LICITE DE CONTENUS CULTURELS OU SPORTIFS DÉMATÉRIALISÉS -->
-<!-- pied-page: QBU6 - Pour quelle(s) raison(s) ne consommez-vous pas aujourd’hui de la musique, des vidéos, des jeux vidéo, des livres, des séries TV, des photos, des logiciels, de la presse ou des retransmissions sportives en direct de façon légale ? 16 -->
 
 ### Le prix reste le principal frein à la consommation de contenus culturels ou sportifs dématérialisés.
 
@@ -1394,7 +1377,6 @@ Je ne connais pas de sites légaux
 
 <!-- p. 17 -->
 <!-- entete-page: ENSEIGNEMENTS CLÉS -->
-<!-- pied-page: 17 -->
 
 - 90 % des internautes Français, soit 47,6 millions, ont consommé au moins un contenu culturel ou sportif dématérialisé en 2026, en hausse de 21 pts par rapport à 2014. Les séries, les podcasts et les logiciels ont vu leur consommation diminuer en 2026.
 
@@ -1409,6 +1391,5 @@ Je ne connais pas de sites légaux
 - Le prix demeure le premier frein à la consommation licite (54 % des consommateurs illicites).
 
 <!-- p. 18 -->
-<!-- pied-page: Novembre 2026 -->
 
 ### BAROMÈTRE DE LA CONSOMMATION DES CONTENUS CULTURELS ET SPORTIFS DÉMATÉRIALISÉS

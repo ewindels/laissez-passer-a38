@@ -44,7 +44,6 @@ www.securite-sociale.fr
 # PLFSS 2023
 
 <!-- p. 5 -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 3 -->
 
 # SOMMAIRE
 
@@ -87,7 +86,6 @@ www.securite-sociale.fr
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 4 • PLFSS 2023 - Annexe 4 -->
 
 <!-- sommaire -->
     - 3. Dispositifs nouveaux créés en 2022 — p. 45
@@ -112,7 +110,6 @@ www.securite-sociale.fr
 
 <!-- p. 9 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 7 -->
 
 ## INTRODUCTION
 
@@ -140,7 +137,6 @@ D’autres mécanismes ont été récemment instaurés ou prolongés afin de ren
 
 <!-- p. 10 -->
 <!-- entete-page: INTRODUCTION -->
-<!-- pied-page: 8 • PLFSS 2023 - Annexe 4 -->
 
 Par ailleurs, la nouvelle loi organique relative aux lois de financement de la sécurité sociale du 14 mars 2022 permet d’apporter au Parlement une meilleure information sur les dispositifs d’exonération et d’exemption. En effet, l’adoption de la loi organique a entraîné la division de l’ancienne annexe en deux parties : la première dont la présente annexe est le premier spécimen est concentrée sur le niveau anticipé des mesures de compensation ainsi que sur les mesures nouvelles depuis la dernière loi de financement, et logiquement jointe à la loi de financement de l’année, tandis que la seconde, annexée à la loi d’approbation des comptes de la sécurité sociale (LACSS) nouvellement créée, sera plus complète et intégrera une évaluation des dispositifs par tiers mise à la disposition du Parlement pour son exercice d’évaluation.
 
@@ -156,7 +152,6 @@ L’objet de la présente annexe 4 au PLFSS est ainsi, conformément à ce nouve
 
 <!-- p. 12 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 10 • PLFSS 2023 - Annexe 4 -->
 
 ### 1 - Principes généraux
 
@@ -182,12 +177,9 @@ Les règles généralement applicables en matière de prélèvement social, auxq
 
 <!-- p. 13 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 11 -->
-
-###### Tableau 1 ● Règles générales en matière de prélèvements sociaux
 
 <!-- tableau id=p013-t076 pages=13 -->
-Tableau 1 ● Règles générales en matière de prélèvements sociaux
+- **Titre** : Tableau 1 ● Règles générales en matière de prélèvements sociaux
 
 |  | Nature des revenus et produits |  | Règle d’assujettissement |  | Principaux taux de référence |
 | --- | --- | --- | --- | --- | --- |
@@ -207,14 +199,11 @@ S’agissant spécifiquement des revenus d’activité, les différentes règles
 
 <!-- p. 14 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 12 • PLFSS 2023 - Annexe 4 -->
 
 Pour le régime général, les taux de cotisations et contributions applicables au 1er octobre 2022 pour les salariés et assimilés sont présentés dans le tableau suivant (les taux en couleur bleue sont ceux qui ont évolué en 2022). Ces taux tiennent compte des réductions des cotisations d’assurance maladie et d’allocations familiales en vigueur.
 
-###### Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé
-
 <!-- tableau id=p014-t149 pages=14 -->
-Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé
+- **Titre** : Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé
 
 | Cotisations et contributions | Taux (en %) › Salarié | Taux (en %) › Employeur | Taux (en %) › Total |
 | --- | --- | --- | --- |
@@ -261,12 +250,11 @@ Tableau 2 ● Taux de cotisations applicables aux salariés du secteur privé
 
 <!-- p. 15 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 13 -->
 
 -Pour les travailleurs indépendants, les principales règles d’assujettissement applicables à l’année 2022 sont les suivantes (les taux en couleur bleue sont ceux ayant évolué en application de l’article 3 de la loi n° 2022-1158 du 16 août 2022 portant mesures d'urgence pour la protection du pouvoir d'achat) :
 
 <!-- tableau id=p015-t111 pages=15 -->
-Tableau 3 ● Taux de cotisations applicables aux travailleurs indépendants par catégorie
+- **Titre** : Tableau 3 ● Taux de cotisations applicables aux travailleurs indépendants par catégorie
 
 | Risque | Exploitants agricoles › Assiette | Exploitants agricoles › Taux 2022 | TI Artisans et commerçants › Assiette | TI Artisans et commerçants › Taux 2022 | Professionnels libéraux › Assiette | Professionnels libéraux › Taux 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -282,10 +270,8 @@ Tableau 3 ● Taux de cotisations applicables aux travailleurs indépendants par
 
 Par ailleurs, pour les travailleurs indépendants non agricoles, à l’exception des personnes exerçant une profession libérale règlementée, la possibilité d’opter pour le dispositif micro-social permet le calcul des cotisations par l’application d’un taux unique assis directement sur le chiffre d’affaires ou les recettes (et non l’application de taux de cotisations sur les revenus nets). Ce taux, défini de façon à garantir un niveau équivalent entre le taux effectif des cotisations et des contributions sociales dues sur le chiffre d’affaires et celui dont ils auraient été redevables sur les revenus, tient compte d’un abattement forfaitaire représentatif des charges professionnelles. Compte tenu de ces règles, le dispositif micro-social peut être considéré comme une méthode simplifiée de calcul et de recouvrement des cotisations et contributions sociales dues, et ne constitue donc pas, en tant que tel, un dispositif dérogatoire à la règle générale.
 
-###### Tableau 4 ● Taux de cotisation du dispositif micro-social applicables en 2022
-
 <!-- tableau id=p015-t546 pages=15 -->
-Tableau 4 ● Taux de cotisation du dispositif micro-social applicables en 2022
+- **Titre** : Tableau 4 ● Taux de cotisation du dispositif micro-social applicables en 2022
 
 | Micro-social | Commerçants | Artisans | Professionnels libéraux | Professionnels libéraux CIPAV | Loueurs de meublés |
 | --- | --- | --- | --- | --- | --- |
@@ -303,7 +289,6 @@ Les prélèvements sociaux ont connu depuis l’origine ces types de dérogation
 
 <!-- p. 16 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 14 • PLFSS 2023 - Annexe 4 -->
 
 L’identification de ces dérogations n’a pas pour but de recommander l’application systématique et sans exception des règles de droit commun et de les remettre en cause dès lors qu’elles ont pour la plupart été mises en place au service d’objectifs spécifiques et qui demeurent. Il appartient toutefois au Gouvernement et au législateur de confirmer au fil du temps l’opportunité de ces objectifs et de s’assurer, le cas échéant, que les règles propres à chacune de ces dérogations restent adaptées et proportionnées à ces derniers, eu égard à leurs coûts et à leurs résultats. Cependant, la présente annexe ne peut prétendre à évaluer l’ensemble des pertes occasionnées à la protection sociale, au sens large, par ces dispositifs dérogatoires. Ainsi, les pertes de cotisations d’origine légale ou conventionnelle en dehors de la sécurité sociale (assurance chômage et cotisations de retraite complémentaire), dont les taux et les conditions de mise en œuvre sont fixés par les partenaires sociaux, ne sont pas prises en compte ici même si elles sont ponctuellement mentionnées pour la bonne compréhension de certaines exonérations ou exemptions.
 
@@ -329,7 +314,6 @@ La loi organique du 2 août 2005 relative aux lois de financement de la sécurit
 
 <!-- p. 17 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 15 -->
 
 Depuis la loi organique du 2 août 2005 et jusqu’à la LFSS pour 2020, 47 mesures de réduction ou d’exonérations ont fait l’objet d’une disposition expresse de non-compensation adoptée dans le cadre d’une loi de financement de la sécurité sociale.
 
@@ -345,7 +329,6 @@ En revanche, le tableau présenté ci-après recense les dispositifs d’exonér
 
 <!-- p. 18 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 16 • PLFSS 2023 - Annexe 4 -->
 
 <!-- tableau id=p018-t054 pages=18 -->
 | Mesures ayant fait l’objet de dispositions de non-compensations et de dérogations au sens de l’article L.131-7 du CSS depuis la LO du 2 août 2005 | Mesures ayant fait l’objet de dispositions de non-compensations et de dérogations au sens de l’article L.131-7 du CSS depuis la LO du 2 août 2005 |
@@ -371,7 +354,6 @@ En revanche, le tableau présenté ci-après recense les dispositifs d’exonér
 
 <!-- p. 19 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 17 -->
 
 <!-- tableau id=p019-t054 pages=19 -->
 | Exonération des rémunérations versées aux stagiaires auprès d’une entreprise agricole | Article 26 de la LOI n° 2008-1330 du 17 décembre 2008 de financement de la sécurité sociale pour 2009 |
@@ -404,7 +386,6 @@ En revanche, le tableau présenté ci-après recense les dispositifs d’exonér
 
 <!-- p. 20 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 18 • PLFSS 2023 - Annexe 4 -->
 
 <!-- tableau id=p020-t054 pages=20 -->
 | Non compensation en LFSS pour 2017 (article 34) | Non compensation en LFSS pour 2017 (article 34) |
@@ -445,7 +426,6 @@ L’article 48 de la loi de finances pour 2017 a supprimé certaines disposition
 
 <!-- p. 21 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 19 -->
 
 ₋ Aide au chômeur créateur et repreneur d’entreprises (ACCRE) ;
 
@@ -477,7 +457,6 @@ La loi de programmation pour les années 2014 à 2019 a prévu quant à elle des
 
 <!-- p. 22 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: 20 • PLFSS 2023 - Annexe 4 -->
 
 ###### Encadré 2 ● LPFP pour les années 2014 à 2019
 
@@ -495,7 +474,6 @@ L’article 21 de la loi de programmation des finances publiques 2018-2022 prév
 
 <!-- p. 23 -->
 <!-- entete-page: 1 - Principes généraux -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 21 -->
 
 ###### Encadré 3 ● LPFP pour les années 2018-2022
 
@@ -527,7 +505,6 @@ La mission pourra à cette occasion, et sans préjudice d’une revue exhaustive
 
 <!-- p. 24 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 22 • PLFSS 2023 - Annexe 4 -->
 
 ### 2 - Définition et évolution des dispositifs d’exonération et exemption
 
@@ -551,7 +528,6 @@ Ces exonérations présentent les caractéristiques suivantes :
 
 <!-- p. 25 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 23 -->
 
 -Les coûts de ces exonérations sont soit compensés par l’État par des crédits budgétaires ou de la fiscalité affectée, soit, supportés directement par les régimes de base de sécurité sociale. Pour les exonérations non compensées ou créées avant l’entrée en vigueur de la loi du 25 juillet 1994 (voir supra) l’État ou la sécurité sociale se substituent en quelque sorte au redevable initial pour leur paiement ;
 
@@ -573,7 +549,6 @@ La mise en œuvre d’une politique générale d’allègement des cotisations p
 
 <!-- p. 26 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 24 • PLFSS 2023 - Annexe 4 -->
 
 En 1998, puis à nouveau en 2000, cet allègement a été complété par des exonérations conditionnées à la réduction de la durée du travail. La première aide, dite « Aubry I », était une aide fixe incitative (entre 5 000 F et 9 000 F par salarié). La 2nde aide, dite « Aubry II » cumulait une aide fixe de 4 000 F et une aide dégressive entre 1 et 1,7 SMIC.
 
@@ -597,7 +572,6 @@ Les allègements généraux ont un poids prépondérant et croissant au sein des
 
 <!-- p. 27 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 25 -->
 
 ###### Graphique 2 ● Évolution du taux effectif des cotisations sociales au niveau du SMIC
 
@@ -615,7 +589,6 @@ Jusqu’à la crise économique de 2009, le montant des exonérations a crû à 
 
 <!-- p. 28 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 26 • PLFSS 2023 - Annexe 4 -->
 
 ###### Graphique 3 ● Rapport des exonérations aux cotisations de sécurité sociale dues aux URSSAF par les employeurs :
 
@@ -624,7 +597,7 @@ Source : ACOSS
 Le coût de l’ensemble des mesures d’exonération de cotisations et contributions de sécurité sociale, qu’elles soient compensées ou non, a atteint 61,6Md€ en 20216 (cf. tableau 6). Il est estimé à 66,2 Md€ en 2022 (après prise en compte du coût des exonérations décidées pour accompagner les entreprises les plus touchées par la crise sanitaire mais hors aide au paiement Covid) et devrait s’élever à 70,8 Md€ en 2023. Les hausses du coût en 2022 (+7 % pour atteindre 66,2 Md€) et 2023 (70,8 Md€, soit +7 %) par rapport à 2021 s’expliquent par la conjoncture économique, notamment le choc inflationniste et les augmentations automatiques successives du SMIC qui en ont découlé.
 
 <!-- tableau id=p028-t442 pages=28 -->
-Tableau 6 ● Synthèse des exonérations par nature (ROBSS)
+- **Titre** : Tableau 6 ● Synthèse des exonérations par nature (ROBSS)
 
 |  | 2021 › Coût | 2022 (P) › Coût | 2022 (P) › Évolution | 2023 (P) › Coût | 2023 (P) › Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -648,7 +621,6 @@ Les allègements généraux de cotisations sociales patronales sur les bas salai
 
 <!-- p. 29 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 27 -->
 
 -La réduction de 1,8 point des cotisations d’allocations familiales sur toutes les rémunérations inférieures à 1,6 SMIC en 2015 et 3,5 SMIC depuis 2016 versées par les employeurs éligibles à la réduction générale dégressive ;
 
@@ -670,7 +642,6 @@ Par ailleurs, l’article 2 de la loi n° 1158 du 16 août 2022 portant mesures 
 
 <!-- p. 30 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 28 • PLFSS 2023 - Annexe 4 -->
 
 ###### 1.3.3. Les exonérations ciblées compensées
 
@@ -700,7 +671,6 @@ En 2021, le montant des exonérations ciblées non compensées s’est élevé �
 
 <!-- p. 31 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 29 -->
 
 #### 2. Les exemptions d’assiette sociale
 
@@ -730,7 +700,6 @@ Les exemptions d’assiette présentent les caractéristiques suivantes :
 
 <!-- p. 32 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 30 • PLFSS 2023 - Annexe 4 -->
 
 ##### 2.2. Méthodologie de chiffrage des exemptions d’assiette
 
@@ -754,7 +723,6 @@ Ces évolutions structurelles doivent être prises en compte pour que le finance
 
 <!-- p. 33 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 31 -->
 
 Parmi les revenus d’activité versées aux salariés, on peut distinguer en effet :
 
@@ -774,7 +742,6 @@ Cette diversification des modes de rémunération a abouti à un développement 
 
 <!-- p. 34 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 32 • PLFSS 2023 - Annexe 4 -->
 
 d’épargne s’est ajouté l’actionnariat salarié par le biais des stock-options (loi du 31 décembre 1970 relative à l’ouverture d’options de souscription ou d’achat d’actions).
 
@@ -792,7 +759,6 @@ En outre, s’agissant plus spécifiquement de l’épargne salariale, le rappor
 
 <!-- p. 35 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 33 -->
 
 <!-- tableau id=p035-t054 pages=35 -->
 | Tableau 7 ● Évolution des principales exemptions d'assiette entre 2000 et 2022 : | - Tableau 7<br>- Évolution des principales exemptions d'assiette entre 2000 et 2022 : › Montants des assiettes concernées en M€ au titre de l'exercice 2000 2010 2012 2014 2016 2018 2019 2020 2021 2022 |  |  |  |  |  |  |  |  |  | - Tableau 7<br>- Évolution des principales exemptions d'assiette entre 2000 et 2022 : › Taux d’évolution annuel moyen 2000-2022 |
@@ -804,9 +770,9 @@ En outre, s’agissant plus spécifiquement de l’épargne salariale, le rappor
 | Titres restaurant | 1 483 | 2 702 | 2 936 | 3 215 | 3 394 | 3 757 | 3 944 | 3 869 | 4 285 | 4 646 | 5,3% |
 | Retraite supplémentaire et prévoyance complémentaire | n.d. | 15 678 | 17 917 | 18 904 | 19 532 | 20 949 | 21 598 | 18 661 | 19 275 | 20 558 | 2,8% |
 | Masse salariale | 354 452 | 476 866 | 504 785 | 517 424 | 538 904 | 577 685 | 595 649 | 561 596 | 611 578 | 663 173 | 2,9% |
-<!-- /tableau -->
 
-Source : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, REPSS financement (titres restaurants, retraite et
+- **Source** : DARES, enquête PIPA (épargne salariale) ; DSS, Annexe 1 au PLFSS, REPSS financement (titres restaurants, retraite et
+<!-- /tableau -->
 
 prévoyance complémentaire ; ACOSS (masse salariale).
 
@@ -822,7 +788,6 @@ Le dynamisme combiné des exonérations et des exemptions portant sur les revenu
 
 <!-- p. 36 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 34 • PLFSS 2023 - Annexe 4 -->
 
 <!-- tableau id=p036-t100 pages=36 -->
 | Tableau 8 ● Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › Taux des cotisations et contributions patronales | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2012 2013 2014 2015 2016 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2012 2013 2014 2015 2016 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2012 2013 2014 2015 2016 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2012 2013 2014 2015 2016 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2012 2013 2014 2015 2016 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2017 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2018 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2019 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2020 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2021 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2022 | - Tableau 8<br>- Cas d’un salarié rémunéré à 1,95 smic, soit le salaire moyen : › 2023 (p) |
@@ -872,7 +837,6 @@ Le coût net des exemptions d’assiette dont l’évaluation est possible (soit
 
 <!-- p. 37 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 35 -->
 
 ##### 2.5. La création de prélèvements spécifiques sur les exemptions d’assiette
 
@@ -892,12 +856,9 @@ Ces contributions portent :
 
 <!-- p. 38 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 36 • PLFSS 2023 - Annexe 4 -->
-
-###### Tableau 10 ● Taux de forfait social et types de revenus d’activité
 
 <!-- tableau id=p038-t075 pages=38 -->
-Tableau 10 ● Taux de forfait social et types de revenus d’activité
+- **Titre** : Tableau 10 ● Taux de forfait social et types de revenus d’activité
 
 | Taux de forfait social | Type de revenu d'activité |
 | --- | --- |
@@ -912,7 +873,6 @@ Tableau 10 ● Taux de forfait social et types de revenus d’activité
 
 <!-- p. 39 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 37 -->
 
 #### 3. Les autres types de dérogations portant sur les revenus d’activité
 
@@ -944,7 +904,6 @@ Des dispositions particulières qui s’appliquent directement à l’assiette o
 
 <!-- p. 40 -->
 <!-- entete-page: 2 - Définition et évolution des dispositifs d’exonération et exemption -->
-<!-- pied-page: 38 • PLFSS 2023 - Annexe 4 -->
 
 -Peut également être mentionné le cas des frais professionnels qui sont déductibles de l’assiette des cotisations. La règle générale est la déduction sur justificatifs. Toutefois, pour un certain nombre de professions, ont néanmoins été maintenus des taux de déduction proportionnels à la rémunération annuelle sans justificatifs qui s’appliquaient jusqu’en 2001 en matière fiscale avant d’être supprimés (cf. fiche n° 44 ci-après, consacrée à la déduction forfaitaire spécifique).
 
@@ -956,7 +915,6 @@ Des dispositions particulières qui s’appliquent directement à l’assiette o
 
 <!-- p. 42 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2022 -->
-<!-- pied-page: 40 • PLFSS 2023 - Annexe 4 -->
 
 ### 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2022
 
@@ -982,7 +940,6 @@ Ce dispositif est présenté plus en détail au sein de la fiche n° 54 (disposi
 
 <!-- p. 43 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2022 -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 41 -->
 
 ##### 1.3. Indemnités complémentaires aux indemnités légales versées en cas d’activité partielle
 
@@ -992,10 +949,8 @@ Ces dispositions ont été prolongées par la Ioi n° 2021-1754 du 23 décembre 
 
 Ce dispositif est présenté plus en détail au sein de la fiche n° 83 (dispositif n° 15100) de l’annexe 5 à la LFSS pour 2022.
 
-###### Tableau 11 ● Synthèse
-
 <!-- tableau id=p043-t274 pages=43 -->
-Tableau 11 ● Synthèse
+- **Titre** : Tableau 11 ● Synthèse
 
 | Intitulé › Dispositif « Bassin d’emploi à redynamiser (BER) » › Dispositif « Création d’emplois en zones de revitalisation rurale (ZRR) » | Objet de la mesure › Prolongation du dispositif jusqu’au 31 décembre 2023. | Impact financier › - 21 M € › - 10 M € | Compensation › Mesure compensée | Vecteur › Article 68 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 |
 | --- | --- | --- | --- | --- |
@@ -1006,7 +961,6 @@ Tableau 11 ● Synthèse
 
 <!-- p. 44 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2022 -->
-<!-- pied-page: 42 • PLFSS 2023 - Annexe 4 -->
 
 #### 2. Dispositifs existants dont les modalités ont été modifiées en 2021 ou 2022
 
@@ -1040,7 +994,6 @@ Ainsi, pour les années 2022 et 2023 :
 
 <!-- p. 45 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2022 -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 43 -->
 
 Les dispositifs existants sont présentés plus en détail au sein de la fiche n° 69 (dispositif n° 10160) de l’annexe 5 à la LFSS pour 2022.
 
@@ -1060,12 +1013,9 @@ Le dispositif existant est présenté plus en détail au sein de la fiche n° 4 
 
 <!-- p. 46 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2022 -->
-<!-- pied-page: 44 • PLFSS 2023 - Annexe 4 -->
-
-###### Tableau 12 ● Synthèse
 
 <!-- tableau id=p046-t076 pages=46 -->
-Tableau 12 ● Synthèse
+- **Titre** : Tableau 12 ● Synthèse
 
 | Intitulé › Prime exceptionnelle de pouvoir d’achat (PEPA) › Titres restaurant › Avantages accordés par les comités sociaux et économiques ou les employeurs dans le cadre des activités sociales | Objet de la mesure › Reconduction du dispositif d’exonération pour le versement d’une prime exceptionnelle de pouvoir d’achat › Revalorisation anticipée du montant maximum de la participation patronale à l’acquisition d’un titre restaurant exemptée à 5,92 € à compter du 1er septembre 2022 › Revalorisation à compter du 1er janvier 2022 du montant maximum de la participation du CSE | Impact financier › Sans impact financier › - 100 M € | Compensation › Sans objet | Vecteur › Article 4 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 › Article 1er de la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 › Arrêté du 9 août 2022 fixant le montant maximum de l'aide financière du comité social et |
 | --- | --- | --- | --- | --- |
@@ -1076,7 +1026,6 @@ Tableau 12 ● Synthèse
 
 <!-- p. 47 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2022 -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 45 -->
 
 #### 3. Dispositifs nouveaux créés en 2022
 
@@ -1108,12 +1057,9 @@ L’ article 5 de la loi n° 1157 du 16 août 2022 de finances rectificative pou
 
 <!-- p. 48 -->
 <!-- entete-page: 1 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette modifiées ou créées au cours de l’année 2022 -->
-<!-- pied-page: 46 • PLFSS 2023 - Annexe 4 -->
-
-###### Tableau 13 ●Synthèse
 
 <!-- tableau id=p048-t132 pages=48 -->
-Tableau 13 ●Synthèse
+- **Titre** : Tableau 13 ●Synthèse
 
 | Intitulé | Contenu de la mesure proposée | Impact Impact financier | Compensation | Vecteur |
 | --- | --- | --- | --- | --- |
@@ -1125,7 +1071,6 @@ Tableau 13 ●Synthèse
 
 <!-- p. 49 -->
 <!-- entete-page: 2 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette envisagées pour 2023 -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 47 -->
 
 ### 2 - Mesures de réduction ou d’exonération de cotisations ou de contributions sociales et de réduction de l'assiette ou d'abattement sur l'assiette envisagées pour 2023
 
@@ -1133,10 +1078,8 @@ Le PLFSS pour 2023 prévoit la prolongation jusqu’au 31 décembre 2023 du disp
 
 Ce dispositif est plus largement présenté dans la fiche n° 36 (dispositif n° 06105) de l’annexe 5 à la LFSS pour 2022.
 
-###### Tableau 14 ● Synthèse
-
 <!-- tableau id=p049-t296 pages=49 -->
-Tableau 14 ● Synthèse
+- **Titre** : Tableau 14 ● Synthèse
 
 | Intitulé | Contenu de la réforme proposée | Impact financier | Compensation |
 | --- | --- | --- | --- |
@@ -1151,7 +1094,6 @@ Tableau 14 ● Synthèse
 
 <!-- p. 52 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 50 • PLFSS 2023 - Annexe 4 -->
 
 ### 1 - Coûts des allègements généraux et des exonérations ciblées
 
@@ -1165,12 +1107,11 @@ Le dispositif TO-DE étant reconduit en 2023, son coût est comptabilisé dans l
 
 <!-- p. 53 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 51 -->
 
 ##### 1.1. Coût total
 
 <!-- tableau id=p053-t076 pages=53 -->
-Tableau 15 ● Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées – champs ROBSS
+- **Titre** : Tableau 15 ● Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées – champs ROBSS
 
 | Codes |  | 2021 | 2022 (P) | 2022 (P) › Évolution | 2023 (P) | 2023 (P) › Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,12 +1186,9 @@ Source : CCSS et remontées des régimes
 
 <!-- p. 54 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 52 • PLFSS 2023 - Annexe 4 -->
-
-###### Tableau 16 ● Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées non- compensées – champs ROBSS
 
 <!-- tableau id=p054-t090 pages=54 -->
-Tableau 16 ● Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées non- compensées – champs ROBSS
+- **Titre** : Tableau 16 ● Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées non- compensées – champs ROBSS
 
 | Codes |  | 2021 | 2022 (P) | 2022 (P) › Évolution | 2023 (P) | 2023 (P) › Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,10 +1203,8 @@ Tableau 16 ● Evolution 2021-2023 du coût des allègements généraux et des e
 
 DISPOSITIFS EN MILLIONS D'EUROS ET EN DROITS CONSTATES Source : CCSS et remontées des régimes
 
-###### Tableau 17 ● Coût des allègements généraux et des exonérations ciblées – synthèse par branche
-
 <!-- tableau id=p054-t238 pages=54 -->
-Tableau 17 ● Coût des allègements généraux et des exonérations ciblées – synthèse par branche
+- **Titre** : Tableau 17 ● Coût des allègements généraux et des exonérations ciblées – synthèse par branche
 
 |  | 2021 | 2022 (P) | Évolution 2021 - 2022 | 2023 (P) | Évolution 2022 - 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1285,12 +1221,9 @@ En millions d’€, en droits constatés
 
 <!-- p. 55 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 53 -->
-
-##### 1.2. Coût détaillé par branche
 
 <!-- tableau id=p055-t076 pages=55 -->
-1.2. Coût détaillé par branche
+- **Titre** : 1.2. Coût détaillé par branche
 
 | Tableau 18 ● Branche maladie - Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS | - Tableau 18<br>- Branche maladie - Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS › Codes | - Tableau 18<br>- Branche maladie - Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS › Branche Maladie › ALLEGEMENTS GENERAUX ET MESURES DE MODULATION DES TAUX | - Tableau 18<br>- Branche maladie - Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS › 2021 | - Tableau 18<br>- Branche maladie - Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS › 2022 (P) | - Tableau 18<br>- Branche maladie - Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS › 2023 (P) |
 | --- | --- | --- | --- | --- | --- |
@@ -1360,7 +1293,6 @@ En millions d’€, en droits constatés
 
 <!-- p. 56 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 54 • PLFSS 2023 - Annexe 4 -->
 
 <!-- tableau id=p056-t054 pages=56 -->
 | Tableau 19 ● Branche accident du travail et maladies professionnelles - Evolution 2021-2023 du | - Tableau 19<br>- Branche accident du travail et maladies professionnelles - Evolution 2021-2023 du | - Tableau 19<br>- Branche accident du travail et maladies professionnelles - Evolution 2021-2023 du | - Tableau 19<br>- Branche accident du travail et maladies professionnelles - Evolution 2021-2023 du | - Tableau 19<br>- Branche accident du travail et maladies professionnelles - Evolution 2021-2023 du | - Tableau 19<br>- Branche accident du travail et maladies professionnelles - Evolution 2021-2023 du |
@@ -1431,13 +1363,12 @@ En millions d’€, en droits constatés
 | ››› |  | Contrat de sécurisation professionnelle | - | - | - |
 | › |  | Exonération en faveur de jeunes chefs d'exploitations agricoles | - | - | - |
 | Dispositifs en M€ en droits constatés |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CCSS et remontées des régimes
+- **Source** : CCSS et remontées des régimes
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 55 -->
 
 <!-- tableau id=p057-t054 pages=57 -->
 | Tableau 20 ● Branche famille- Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS | Codes 01100 01101 01103 01102 01104 01105 02100 02100 02100 02105 05100 07105 05105 05110 03100 03105 03120 03125 03310 02140 03315 03316 06105 03200 03205 03205 03225 07120 07150 10100 08140 07100 04100 04100 03100 03115 07130 03130 02100 01106 02110 03305 13135 06110 | Branche famille | 2021 | 2022 (P) | 2023 (P) |
@@ -1511,13 +1442,12 @@ Source : CCSS et remontées des régimes
 |  |  | Contrat de sécurisation professionnelle | 7 | 4 | 4 |
 |  |  | Exonération en faveur de jeunes chefs d'exploitations agricoles | 4 | 4 | 4 |
 | Dispositifs, en M€ en droits constatés |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CCSS et remontées des régimes
+- **Source** : CCSS et remontées des régimes
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 56 • PLFSS 2023 - Annexe 4 -->
 
 <!-- tableau id=p058-t054 pages=58 -->
 | Tableau 21 ● Branche vieillesse - Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS | Codes 01100 01101 01103 01102 01104 01104 01105 02100 02100 02100 02105 05100 07105 05105 05110 03100 03105 03120 03125 03310 02140 03315 03316 06105 03200 03205 03205 03225 07120 07150 10100 08140 07100 04100 04100 03100 03115 07130 03130 02100 01106 02110 03305 13135 06110 | Branche vieillesse | 2021 | 2022 (P) | 2023 (P) |
@@ -1591,13 +1521,12 @@ Source : CCSS et remontées des régimes
 | ›› |  | Contrat de sécurisation professionnelle | - | - | - |
 | ›› |  | Exonération en faveur de jeunes chefs d'exploitations agricoles | 24 | 24 | 24 |
 | Dispositifs, en M€ en droits constatés |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CCSS et remontées des régimes
+- **Source** : CCSS et remontées des régimes
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 57 -->
 
 <!-- tableau id=p059-t054 pages=59 -->
 | Tableau 22 ● Branche autonomie - Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs ROBSS | Codes 01100 01101 01103 01102 01104 01105 02100 02100 02100 02105 05100 07105 05105 05110 03100 03105 03120 03125 03310 02140 03315 03316 06105 03200 03205 03205 03225 07120 07150 10100 08140 07100 04100 04100 03100 03115 07130 03130 02100 01106 02110 03305 13135 06110 | Branche autonomie | 2021 | 2022 (P) | 2023 (P) |
@@ -1671,18 +1600,17 @@ Source : CCSS et remontées des régimes
 | ›› |  | Contrat de sécurisation professionnelle | 30 | 19 | 19 |
 |  |  | Exonération en faveur de jeunes chefs d'exploitations agricoles | - | - | - |
 | Dispositifs, en M€ en droits constatés |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CCSS et remontées des régimes
+- **Source** : CCSS et remontées des régimes
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 58 • PLFSS 2023 - Annexe 4 -->
 
 #### 2. Evolution pluriannuelle du coût des allègements généraux et des exonérations ciblées - Champs hors ROBSS
 
 <!-- tableau id=p060-t114 pages=60 -->
-Tableau 23 ● Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs hors-ROBSS*
+- **Titre** : Tableau 23 ● Evolution 2021-2023 du coût des allègements généraux et des exonérations ciblées compensées et non- compensées – champs hors-ROBSS*
 
 | Codes |  | 2021 | 2022 (P) | 2022 (P) › Évolution | 2023 (P) | 2023 (P) › Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1716,14 +1644,13 @@ Source : remontées des régimes
 
 <!-- p. 61 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 59 -->
 
 #### 3. Coût prévisionnel 2023 des allègements généraux et des exonérations ciblées compensées et non compensées – champ ROBSS et hors ROBSS
 
 ###### TABLEAU 24 ● Coût prévisionnel des exonérations ciblées compensées en 2023
 
 <!-- tableau id=p061-t125 pages=61 -->
-HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISEES PAR LA CRISE
+- **Titre** : HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVEUR DES ENTREPRISES FRAGILISEES PAR LA CRISE
 
 | Codes | Dispositifs, en M€ en droits constatés | 2023 › Total ASSO | 2023 › Total ROBSS | 2023 › M | 2023 › AT | 2023 › V | 2023 › F | 2023 › A | 2023 › FNAL | 2023 › Unédic | 2023 › Agirc-Arrco |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1792,19 +1719,16 @@ HORS DISPOSITIFS EXCEPTIONNELS D’EXONERATIONS ET D’AIDES AU PAIEMENT EN FAVE
 | 13135 | Contrat de sécurisation professionnelle | 43 | 43 | 20 | - | - | 4 | 19 | - | - | - |
 | 06110 | Exonération en faveur de jeunes chefs d'exploitations agricoles | 37 | 37 | 8 | - | 24 | 4 | - | - | - | - |
 
-Source : remontées des régimes
+- **Source** : remontées des régimes
 <!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 1 - Coûts des allègements généraux et des exonérations ciblées -->
-<!-- pied-page: 60 • PLFSS 2023 - Annexe 4 -->
 
 #### 4. Coût des exonérations relatives à la crise de la Covid-19
 
-###### Tableau 25 ● Coût des exonérations relatives à la crise Covid entre 2021 et 2023
-
 <!-- tableau id=p062-t113 pages=62 -->
-Tableau 25 ● Coût des exonérations relatives à la crise Covid entre 2021 et 2023
+- **Titre** : Tableau 25 ● Coût des exonérations relatives à la crise Covid entre 2021 et 2023
 
 | EXONERATIONS CIBLEES COMPENSEES | 2020 | 2021 | 2022 | Total |
 | --- | --- | --- | --- | --- |
@@ -1823,16 +1747,13 @@ DISPOSITIFS EN MILLIONS D'EUROS
 
 <!-- p. 63 -->
 <!-- entete-page: 2 - Compensation 2021-2023 et solde de la compensation des exonérations ciblées -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 61 -->
 
 ### 2 - Compensation 2021-2023 et solde de la compensation des exonérations ciblées
 
 #### 1. Montants versés au titre de la compensation 2021-2023
 
-###### Tableau 26 ● Montants des versements au titre de la compensation par mesures entre 2021 et 2023
-
 <!-- tableau id=p063-t204 pages=63 -->
-Tableau 26 ● Montants des versements au titre de la compensation par mesures entre 2021 et 2023
+- **Titre** : Tableau 26 ● Montants des versements au titre de la compensation par mesures entre 2021 et 2023
 
 | Code | Mesures | Versements 2021 | LFI 2022 › ROBSS | LFI 2022 › Hors ROBSS | LFI 2022 › Total | PLF 2023 › ROBSS | PLF 2023 › Hors ROBSS | PLF 2023 › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1880,14 +1801,11 @@ Source : DSS/DB
 
 <!-- p. 64 -->
 <!-- entete-page: 2 - Compensation 2021-2023 et solde de la compensation des exonérations ciblées -->
-<!-- pied-page: 62 • PLFSS 2023 - Annexe 4 -->
 
 #### 2. Solde de la compensation des exonérations ciblées compensées
 
-###### Tableau 27 ● Solde de la compensation en 2021 et 2022
-
 <!-- tableau id=p064-t099 pages=64 -->
-Tableau 27 ● Solde de la compensation en 2021 et 2022
+- **Titre** : Tableau 27 ● Solde de la compensation en 2021 et 2022
 
 | DISPOSITIFS | Situation nette au 31 décembre 2021 Situation nette au | Correction de solde | Situation actualisée au 30 juin 2022 au 30 juin 2022 |
 | --- | --- | --- | --- |
@@ -1918,13 +1836,12 @@ Tableau 27 ● Solde de la compensation en 2021 et 2022
 | Activité partielle des particuliers employeurs - plan d'urgence Aide au paiement de cotisations - plan d'urgence Exonération de cotisations employeurs - plan d'urgence | -997 645 - 694 729 075 - 159 668 129 | --2 092 886 | -997 645 - 694 729 075 - 157 575 243 |
 | PLAN DE RELANCE FACE A LA CRISE SANITAIRE | -16 582 148 | - | -16 582 148 |
 | › Forfait Social | -16 582 148 | - | -16 582 148 |
-<!-- /tableau -->
 
-Source : ES au 30 juin 2022
+- **Source** : ES au 30 juin 2022
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: 3 - Coût des exemptions d’assiette -->
-<!-- pied-page: PLFSS 2023 - Annexe 4 • 63 -->
 
 ### 3 - Coût des exemptions d’assiette
 

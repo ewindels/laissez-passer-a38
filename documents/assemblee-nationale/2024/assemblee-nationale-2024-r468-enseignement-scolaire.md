@@ -116,8 +116,9 @@ En 2025, les crédits de la mission Enseignement scolaire s’élèveraient à 8
 
 ÉVOLUTION DES CRÉDITS DE LA MISSION ENSEIGNEMENT SCOLAIRE
 
-<!-- tableau id=p007-t254 pages=7 unite="(en millions d’euros)" -->
-PAR RAPPORT À 2024
+<!-- tableau id=p007-t254 pages=7 -->
+- **Titre** : PAR RAPPORT À 2024
+- **Unité** : (en millions d’euros)
 
 | Programmes | Autorisations d’engagement › LFI 2024 | Autorisations d’engagement › PLF 2025 | Autorisations d’engagement › Évolution › (en %) | Crédits de paiement › LFI 2024 | Crédits de paiement › PLF 2025 | Crédits de paiement › Évolution › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -138,9 +139,9 @@ PAR RAPPORT À 2024
 | + |  | 1 732,85 | \+ 2,1 % | 1 695,67 | 1 731,05 | \+ 2,1 % |
 | technique agricole |  |  |  |  |  |  |
 | Total mission | 87 105,63 | 88 828,11 | \+ 2 % | 87 002,15 | 88 817,13 | \+2,1 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2025.
+- **Source** : commission des finances d’après le projet annuel de performances pour 2025.
+<!-- /tableau -->
 
 Les cinq programmes de la mission Enseignement scolaire relevant du ministère de l’Éducation nationale et de la Jeunesse (programmes 140, 141, 230, 139 et 214) représenteraient 87,1 milliards d’euros en autorisations d’engagement et 87,09 milliards d’euros en crédits de paiement et constitueraient 98 % des crédits de la mission Enseignement scolaire. Les 2 % restants sont les crédits du programme 143 Enseignement technique agricole, qui relève du ministère de l’Agriculture, de la Souveraineté alimentaire et de la Forêt et qui représenteraient 1,73 milliard d’euros en autorisations d’engagement et en crédits de paiement.
 
@@ -218,8 +219,9 @@ Cette légère augmentation des crédits ne doit pas faire oublier que l’exéc
 
 ÉVOLUTION DES CRÉDITS ALLOUÉS AU MINISTÈRE DE L’ÉDUCATION NATIONALE
 
-<!-- tableau id=p011-t402 pages=11 unite="(en millions d’euros)" -->
-PAR RAPPORT À 2024
+<!-- tableau id=p011-t402 pages=11 -->
+- **Titre** : PAR RAPPORT À 2024
+- **Unité** : (en millions d’euros)
 
 | Programmes | Autorisations d’engagement › LFI 2024 | Autorisations d’engagement › PLF 2025 | Autorisations d’engagement › Évolution 2024-2025 | Crédits de paiement › LFI 2024 | Crédits de paiement › PLF 2025 | Crédits de paiement › Évolution 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -229,9 +231,9 @@ PAR RAPPORT À 2024
 | 139 – Enseignement privé du premier et du second degrés | 9 035,31 | 8 938,18 | – 1,1 % | 9 035,31 | 8 938,18 | – 1,1 % |
 | 214 – Soutien de la politique de l’éducation nationale | 2 945,55 | 3 000,00 | \+ 1,9 % | 2 873,78 | 2 980,82 | \+ 3,7 % |
 | Total des crédits alloués au ministère de l’Éducation nationale | 85 408,25 | 87 095,26 | \+ 2 % | 85 306,48 | 87 086,08 | \+ 2,1 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2025.
+- **Source** : commission des finances d’après le projet annuel de performances pour 2025.
+<!-- /tableau -->
 
 (1) Décret n° 2024-124 du 21 février 2024 portant annulation de crédits. (2) Source : réponses au questionnaire budgétaire.
 
@@ -251,7 +253,7 @@ Les crédits de personnel, au titre 2, représenteraient 94 % des crédits de pa
 En revanche, le schéma d’emplois est négatif. En effet, si le Gouvernement propose de créer 2 000 postes d’AESH (accompagnants d’élèves en situation de handicap), ce qui est une excellente mesure, à la rentrée 2025, il prévoit aussi de supprimer 4 000 postes d’enseignants. Le schéma d’emplois évoluerait de la manière suivante :
 
 <!-- tableau id=p012-t439 pages=12 -->
-ÉVOLUTION DU SCHÉMA D’EMPLOIS DU MINISTÈRE DE L’ÉDUCATION NATIONALE EN 2025
+- **Titre** : ÉVOLUTION DU SCHÉMA D’EMPLOIS DU MINISTÈRE DE L’ÉDUCATION NATIONALE EN 2025
 
 | Programme | Schéma d’emplois 2025 (en ETP) |
 | --- | --- |
@@ -262,9 +264,9 @@ En revanche, le schéma d’emplois est négatif. En effet, si le Gouvernement p
 | 139 – Enseignement privé du premier et du second degrés | – 700 |
 | 214 – Soutien de la politique de l’éducation nationale | 35 |
 | Total | – 2 000 |
-<!-- /tableau -->
 
-Source : réponses au questionnaire budgétaire.
+- **Source** : réponses au questionnaire budgétaire.
+<!-- /tableau -->
 
 (1) Source : commission des finances d’après le projet annuel de performances pour 2025. (2) Il traduit notamment l’effet financier des évolutions de carrière des personnels (avancement d’échelon, changement de grade, etc.). (3) Sources : réponses au questionnaire budgétaire.
 
@@ -304,7 +306,7 @@ Le plafond d’emplois du programme passerait de 342 947,00 ETPT en 2024 à 340 
 ÉVOLUTION DES EFFECTIFS D’ÉLÈVES DU PREMIER DEGRÉ
 
 <!-- tableau id=p015-t096 pages=15 -->
-DANS LE SECTEUR PUBLIC ENTRE 2022 ET 2025
+- **Titre** : DANS LE SECTEUR PUBLIC ENTRE 2022 ET 2025
 
 |  |  |
 | --- | --- |
@@ -318,9 +320,9 @@ DANS LE SECTEUR PUBLIC ENTRE 2022 ET 2025
 | Prévision 2025 (élèves) | 5 354 552 |
 | Évolution de 2024 à 2025 (élèves) | – 74 258 |
 | Évolution de 2024 à 2025 ( %) | – 1,4 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après les réponses au questionnaire budgétaire adressé au ministère de l’Éducation nationale.
+- **Source** : commission des finances d’après les réponses au questionnaire budgétaire adressé au ministère de l’Éducation nationale.
+<!-- /tableau -->
 
 La baisse du nombre d’élèves a eu un effet sur le ratio élèves/enseignants : il est passé de 20,1 élèves par enseignant en 2017 à 18,6 élèves par enseignant en 2023. Il est moins élevé pour le niveau élémentaire (les élèves sont en moyenne 17,5 par enseignant) que dans le niveau pré-élémentaire (où le ratio est de 21 élèves par enseignant) (1). Mais il convient de rappeler que la baisse de ce ratio est aussi liée au dédoublement des classes de CP et de CE1 en éducation prioritaire qui a été initié à la rentrée 2017 et au dédoublement des grandes sections de maternelle en éducation prioritaire a été initié à la rentrée 2020.
 
@@ -333,8 +335,9 @@ Le programme comporte en 2025 sept actions dont cinq (les actions 1, 2, 3, 5 et 
 <!-- p. 16 -->
 <!-- entete-page: — 16 — -->
 
-<!-- tableau id=p016-t106 pages=16 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DU PROGRAMME 140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ PAR RAPPORT À 2024
+<!-- tableau id=p016-t106 pages=16 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ PAR RAPPORT À 2024
+- **Unité** : (en millions d’euros)
 
 | Actions du programme (autorisations d’engagement et crédits de paiement) | LFI 2024 | PLF 2025 | Évolution 2024-2025 |
 | --- | --- | --- | --- |
@@ -346,9 +349,9 @@ Le programme comporte en 2025 sept actions dont cinq (les actions 1, 2, 3, 5 et 
 | 06 – Pilotage et encadrement pédagogique | 1 588,37 | 1 624,97 | \+ 2,3 % |
 | 07 – Personnels en situations diverses | 125,15 | 127,96 | \+ 2,3 % |
 | Total programme 140 | 26 873,76 | 27 490,91 | \+ 2,3 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2025. Remarque : Le montant des autorisations d’engagement est identique à celui des crédits de paiement pour le programme 140.
+- **Source** : commission des finances d’après le projet annuel de performances pour 2025. Remarque : Le montant des autorisations d’engagement est identique à celui des crédits de paiement pour le programme 140.
+<!-- /tableau -->
 
 L’action 4 Formation des personnels enseignants comprendrait 0,99 milliard d’euros de dépenses de personnel (soit plus de 97 % des crédits de l’action), pour financer la rémunération des intervenants. Elle comprendrait aussi 22,73 millions d’euros de dépenses de fonctionnement servant à financer une série de dépenses telles que les frais de déplacement.
 
@@ -387,7 +390,7 @@ Les prévisions de la direction de l’évaluation, de la prospective et de la p
 ÉVOLUTION DES EFFECTIFS D’ÉLÈVES DU SECOND DEGRÉ
 
 <!-- tableau id=p018-t193 pages=18 -->
-DANS LE SECTEUR PUBLIC ENTRE 2022 ET 2025
+- **Titre** : DANS LE SECTEUR PUBLIC ENTRE 2022 ET 2025
 
 |  | Total second degré | Collège | Total lycée | Lycée général et technologique | Lycée professionnel |
 | --- | --- | --- | --- | --- | --- |
@@ -401,9 +404,9 @@ DANS LE SECTEUR PUBLIC ENTRE 2022 ET 2025
 | Prévision 2025 (élèves) | 4 444 600 | 2 647 600 | 1 797 000 | 1 269 800 | 527 200 |
 | Évolution de 2024 à 2025 (élèves) | – 9 300 | – 23 400 | 14 100 | 10 600 | 3 500 |
 | Évolution de 2024 à 2025 ( %) | – 0,21 % | – 0,88 % | \+ 0,79 % | \+ 0,84 % | \+ 0,67 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après les réponses au questionnaire budgétaire.
+- **Source** : commission des finances d’après les réponses au questionnaire budgétaire.
+<!-- /tableau -->
 
 Le ratio élèves/enseignants a peu évolué entre 2017 et 2023, ce qui rend encore plus illogique les suppressions de postes. En collège, il est passé de 13,9 élèves par enseignant en 2017 à 14,2 élèves par enseignant en 2023. En lycée général et technologique, il est passé de 13,3 élèves par enseignant en 2017 à 13,7 élèves par enseignant en 2023. Enfin, en lycée professionnel, il est resté à 7,9 élèves par enseignant sur la période (2). Au contraire, les ratios doivent être améliorés, notamment en collège, pour favoriser l’acquisition des fondamentaux et lutter contre la baisse du niveau.
 
@@ -414,8 +417,9 @@ Le programme comprend treize actions dont huit regrouperaient plus de 98 % de cr
 <!-- p. 19 -->
 <!-- entete-page: — 19 — -->
 
-<!-- tableau id=p019-t106 pages=19 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DU PROGRAMME 141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ PAR RAPPORT À 2024
+<!-- tableau id=p019-t106 pages=19 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ PAR RAPPORT À 2024
+- **Unité** : (en millions d’euros)
 
 | Actions du programme (autorisations d’engagement et crédits de paiement) | LFI 2024 | PLF 2025 | Évolution 2024-2025 |
 | --- | --- | --- | --- |
@@ -433,9 +437,9 @@ Le programme comprend treize actions dont huit regrouperaient plus de 98 % de cr
 | 12 – Pilotage, administration et encadrement pédagogique | 4 024,38 | 4 138,03 | \+ 2,82 % |
 | 13 – Personnels en situations diverses | 119,36 | 122,46 | \+ 2,60 % |
 | Total programme 141 | 38 424,61 | 39 523,11 | \+ 2,86 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2025. Remarque : Le montant des autorisations d’engagement est identique à celui des crédits de paiement pour le programme 141.
+- **Source** : commission des finances d’après le projet annuel de performances pour 2025. Remarque : Le montant des autorisations d’engagement est identique à celui des crédits de paiement pour le programme 141.
+<!-- /tableau -->
 
 # Cinq actions comportent une part moins élevée de crédits de personnel et davantage de crédits de fonctionnement ou d’intervention.
 
@@ -476,8 +480,9 @@ Le programme comprend sept actions en 2025. Les crédits des actions 2 « Santé
 <!-- p. 22 -->
 <!-- entete-page: — 22 — -->
 
-<!-- tableau id=p022-t098 pages=22 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DU PROGRAMME 230 PAR RAPPORT À 2024
+<!-- tableau id=p022-t098 pages=22 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 230 PAR RAPPORT À 2024
+- **Unité** : (en millions d’euros)
 
 | Actions du programme (crédits de paiement) | LFI 2024 | PLF 2025 | Évolution 2024-2025 |
 | --- | --- | --- | --- |
@@ -489,9 +494,9 @@ Le programme comprend sept actions en 2025. Les crédits des actions 2 « Santé
 | 06 – Actions éducatives complémentaires aux enseignements | 254,56 | 185,87 | – 26,98 % |
 | 07 – Scolarisation à 3 ans | 46,00 | 45,21 | – 1,73 % |
 | Total programme 230 | 8 099,02 | 8 153,06 | \+ 0,67 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2025. Remarque : Le montant des autorisations d’engagement étant pratiquement identique à celui des crédits de paiement pour le programme 230, seule l’évolution du montant des crédits de paiement est retracée dans le tableau.
+- **Source** : commission des finances d’après le projet annuel de performances pour 2025. Remarque : Le montant des autorisations d’engagement étant pratiquement identique à celui des crédits de paiement pour le programme 230, seule l’évolution du montant des crédits de paiement est retracée dans le tableau.
+<!-- /tableau -->
 
 L’action 1 « Vie scolaire et éducation à la responsabilité » serait dotée en 2025 de 3,01 milliards d’euros en autorisations d’engagement et en crédits de paiement. Elle comporterait 1,47 milliard d’euros des dépenses de titre 2 relatives aux conseillers principaux d’éducation et aux assistants d’éducation en CDI qui sont affectés dans le second degré, ce qui représenterait près de 49 % de l’action. 1,48 milliard d’euros serviraient à financer la rémunération des assistants d’éducation travaillant dans des établissements publics locaux d’enseignement et recrutés en CDD (1) ainsi que les assistants d’éducation intégrés dans un parcours de préprofessionnalisation (2). Selon les données fournies par le projet annuel de performance pour 2025, au total, les effectifs d’AED rémunérés en 2025 sur le hors titre 2 s’élèveraient à 45 412 ETPT. Sur cet ensemble, les AED en préprofessionnalisation représenteraient 4 922 ETPT. Ces données, qui ne sont pas un plafond d’emplois mais des données indicatives fournies par le ministère, n’incluent pas les AED en CDI, qui sont rémunérés sur le titre 2 (3).
 
@@ -541,7 +546,7 @@ Le plafond d’emplois du programme 139 passerait de 132 960 ETPT en 2024 à 132
 Le nombre d’élèves scolarisés dans le premier degré dans l’enseignement privé sous contrat se réduit. Il était de 901 254 en 2017 et avait baissé à 853 453 à la rentrée 2023. Entre la rentrée 2022 et la rentrée 2023, les effectifs avaient baissé de 0,61 %. Les prévisions statistiques du ministère indiquent que la baisse doit être de 1,08 % à la rentrée 2024 puis de – 1,43 % à la rentrée 2025 (par rapport aux effectifs anticipés à la rentrée 2024).
 
 <!-- tableau id=p025-t422 pages=25 -->
-ÉVOLUTION DES EFFECTIFS D’ÉLÈVES DU PREMIER DEGRÉ DANS L’ENSEIGNEMENT PRIVÉ SOUS CONTRAT ENTRE 2022 ET 2025
+- **Titre** : ÉVOLUTION DES EFFECTIFS D’ÉLÈVES DU PREMIER DEGRÉ DANS L’ENSEIGNEMENT PRIVÉ SOUS CONTRAT ENTRE 2022 ET 2025
 
 |  |  |
 | --- | --- |
@@ -555,9 +560,9 @@ Le nombre d’élèves scolarisés dans le premier degré dans l’enseignement 
 | Prévision 2025 (élèves) | 832 368 |
 | Évolution de 2024 à 2025 (élèves) | – 11 862 |
 | Évolution de 2024 à 2025 ( %) | – 1,43 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après les réponses au questionnaire budgétaire.
+- **Source** : commission des finances d’après les réponses au questionnaire budgétaire.
+<!-- /tableau -->
 
 (1) Décret n° 2019-1555 du 30 décembre 2019 relatif aux modalités d’attribution des ressources dues aux communes au titre de l’abaissement de l’âge de l’instruction obligatoire. (2) Arrêté du 30 décembre 2019 pris pour l’application de l’article 2 du décret n° 2019-1555 du 30 décembre
 
@@ -578,7 +583,7 @@ Toutefois, le ministère anticipe une baisse des effectifs en collège à compte
 <!-- entete-page: — 27 — -->
 
 <!-- tableau id=p027-t096 pages=27 -->
-ÉVOLUTION DES EFFECTIFS D’ÉLÈVES DU SECOND DEGRÉ DANS L’ENSEIGNEMENT PRIVÉ SOUS CONTRAT ENTRE 2022 ET 2025
+- **Titre** : ÉVOLUTION DES EFFECTIFS D’ÉLÈVES DU SECOND DEGRÉ DANS L’ENSEIGNEMENT PRIVÉ SOUS CONTRAT ENTRE 2022 ET 2025
 
 |  | Total second degré | Collège | Total lycée | Lycée général et technologique | Lycée professionnel |
 | --- | --- | --- | --- | --- | --- |
@@ -592,9 +597,9 @@ Toutefois, le ministère anticipe une baisse des effectifs en collège à compte
 | Prévision 2025(élèves) | 1 187 300 | 722 100 | 465 200 | 345 700 | 119 500 |
 | Évolution de 2024 à 2025(élèves) | – 500 | – 3 500 | 3 000 | 2 100 | 900 |
 | Évolution de 2024 à 2025(%) | 0,04 % | 0,48 % | \+ 0,65 % | \+ 0,61 % | 0,76 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après les réponses au questionnaire budgétaire.
+- **Source** : commission des finances d’après les réponses au questionnaire budgétaire.
+<!-- /tableau -->
 
 Ces légères variations d’effectifs ne sauraient justifier les suppressions de postes qui risquent de dégrader le ratio élèves/enseignant. Cette situation est d’autant plus problématique que, malgré la baisse des effectifs dans le premier degré, le ratio élèves/enseignants est resté relativement stable : il est passé de 23,2 élèves par enseignant en 2017 à 22,4 élèves par enseignant en 2023. Le ratio élèves par enseignant est moins élevé pour le niveau élémentaire (les élèves sont en moyenne 20,8 par enseignant en 2023) que dans le niveau pré-élémentaire (où le ratio est de 26,7 élèves par enseignant en 2023). Le ratio élèves par enseignement a par contre augmenté dans le second degré entre 2017 et 2023. Il est passé de 16,3 à 16,7 élèves par enseignant en collège. En lycée général et technologique, il est passé de 13,5 à 13,8 élèves par enseignant. En lycée professionnel, il est passé de 8,6 à 8,9 élèves par enseignant (1).
 
@@ -605,8 +610,9 @@ Ces légères variations d’effectifs ne sauraient justifier les suppressions d
 <!-- p. 28 -->
 <!-- entete-page: — 28 — -->
 
-<!-- tableau id=p028-t106 pages=28 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DU PROGRAMME 139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS PAR RAPPORT À 2024
+<!-- tableau id=p028-t106 pages=28 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS PAR RAPPORT À 2024
+- **Unité** : (en millions d’euros)
 
 | Actions du programme (autorisations d’engagement et crédits de paiement) | LFI 2024 | PLF 2025 | Évolution 2024-2025 |
 | --- | --- | --- | --- |
@@ -623,9 +629,9 @@ Ces légères variations d’effectifs ne sauraient justifier les suppressions d
 | 11 – Remplacement | 229,20 | 225,89 | – 1,45 % |
 | 12 – Soutien | 249,79 | 246,22 | – 1,43 % |
 | Total programme 139 | 9 035,31 | 8 938,18 | – 1,07 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2025. Remarque : Le montant des autorisations d’engagement est identique à celui des crédits de paiement pour le programme 139.
+- **Source** : commission des finances d’après le projet annuel de performances pour 2025. Remarque : Le montant des autorisations d’engagement est identique à celui des crédits de paiement pour le programme 139.
+<!-- /tableau -->
 
 # Sept actions (actions 1, 2, 3, 4, 6, 7 et 11) ne comprendraient que des dépenses de personnel.
 
@@ -661,8 +667,9 @@ Les dépenses de fonctionnement seraient bien plus faibles (668,15 millions d’
 
 Le programme comprendra pas moins de onze actions en 2025. Les autorisations d’engagement de huit actions et les crédits de paiement de neuf actions augmenteraient par rapport à la loi de finances initiale pour 2024, comme l’indique le tableau ci-dessous.
 
-<!-- tableau id=p030-t200 pages=30 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DU PROGRAMME 214 SOUTIEN DE LA POLITIQUE DE L’ÉDUCATION NATIONALE PAR RAPPORT À 2024
+<!-- tableau id=p030-t200 pages=30 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 214 SOUTIEN DE LA POLITIQUE DE L’ÉDUCATION NATIONALE PAR RAPPORT À 2024
+- **Unité** : (en millions d’euros)
 
 | Actions du programme | Autorisations d’engagement › LFI 2024 | Autorisations d’engagement › PLF 2025 | Autorisations d’engagement › Évolution 2024-2025 | Crédits de paiement › LFI 2024 | Crédits de paiement › PLF 2025 | Crédits de paiement › Évolution 2024-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -678,9 +685,9 @@ Le programme comprendra pas moins de onze actions en 2025. Les autorisations d�
 | 10 – Transports scolaires | 3,32 | 3,32 | \+ 0 % | 3,32 | 3,32 | \+ 0 % |
 | 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative | 219,95 | 232,63 | \+ 5,77 % | 219,95 | 232,63 | \+ 5,77 % |
 | Total programme 214 | 2 945,55 | 3 000,00 | \+ 1,85 % | 2 873,78 | 2 980,82 | \+ 3,72 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après le projet annuel de performances pour 2025.
+- **Source** : commission des finances d’après le projet annuel de performances pour 2025.
+<!-- /tableau -->
 
 L’action 1 Pilotage et mise en œuvre des politiques éducatives serait dotée en 2025 de 521,38 millions d’euros en autorisations d’engagement et crédits de paiement, ce qui représenterait un peu plus de 17 % des crédits du programme. Elle comprend uniquement les dépenses de titre 2 relatives aux personnels de l’administration centrale et des services déconcentrés chargés de la conception des politiques éducatives et des contenus pédagogiques de l’enseignement, de la mise en œuvre des politiques éducatives et de l’organisation de la scolarité des élèves ainsi que du pilotage budgétaire et financier de l’ensemble des procédures de gestion administrative du ministère.
 
@@ -754,8 +761,9 @@ Le nombre d’enseignants resterait inchangé, ce qui est bien le moins car le n
 
 Le programme comprend cinq actions en 2024. Les crédits de paiement de l’action 2 augmenteraient par rapport à la loi de finances initiale pour 2024, tandis que les crédits de paiement des autres actions diminueraient, comme l’indique le tableau ci-dessous.
 
-<!-- tableau id=p034-t384 pages=34 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DU PROGRAMME 143 PAR RAPPORT À 2024
+<!-- tableau id=p034-t384 pages=34 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DU PROGRAMME 143 PAR RAPPORT À 2024
+- **Unité** : (en millions d’euros)
 
 | Actions du programme (Crédits de paiement) | LFI 2024 | PLF 2025 | Évolution 2024-2025 |
 | --- | --- | --- | --- |
@@ -765,9 +773,9 @@ Le programme comprend cinq actions en 2024. Les crédits de paiement de l’acti
 | 04 – Mise en œuvre de l’enseignement agricole dans les territoires | 5,30 | 5,25 | – 0,85 % |
 | 05 – Moyens communs à l’enseignement technique agricole (public et privé) | 89,21 | 63,28 | – 29,08 % |
 | Total programme 143 | 1 695,67 | 1 731,05 | \+ 2,09 % |
-<!-- /tableau -->
 
-Source : Direction générale de l’enseignement et de la recherche du ministère de l’Agriculture et de la Souveraineté alimentaire (3). Remarque : Le montant des autorisations d’engagement étant pratiquement identique à celui des crédits de paiement pour le programme 143, seuls les crédits de paiement sont présentés dans ce tableau.
+- **Source** : Direction générale de l’enseignement et de la recherche du ministère de l’Agriculture et de la Souveraineté alimentaire (3). Remarque : Le montant des autorisations d’engagement étant pratiquement identique à celui des crédits de paiement pour le programme 143, seuls les crédits de paiement sont présentés dans ce tableau.
+<!-- /tableau -->
 
 (1) Projet annuel de performances pour 2025, p. 360. (2) Source : réponses au questionnaire budgétaire. (3) Du fait de coquilles figurant dans le projet annuel de performances pour le programme 143 signalées au rapporteur spécial, ce tableau est réalisé à partir des données que lui a fournies la Direction générale de l’enseignement et de la recherche du ministère de l’Agriculture et de la Souveraineté alimentaire.
 

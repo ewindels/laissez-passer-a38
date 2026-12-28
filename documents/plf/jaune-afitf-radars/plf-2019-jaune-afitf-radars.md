@@ -185,7 +185,7 @@ II. L’affectation des autres amendes de la police de circulation (965,1 M€) 
 # III. L’affectation de l’ensemble des recettes du CAS
 
 <!-- tableau id=p010-t185 pages=10 -->
-L’affectation de l’ensemble des recettes du compte d’affectation spécial recouvrées en 2017 est retracée dans le tableau et le graphe ci-dessous :
+- **Titre** : L’affectation de l’ensemble des recettes du compte d’affectation spécial recouvrées en 2017 est retracée dans le tableau et le graphe ci-dessous :
 
 | en M€ | 2017 | Part du total |
 | --- | --- | --- |

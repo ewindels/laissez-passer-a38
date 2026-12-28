@@ -61,10 +61,8 @@ Source : Cour des comptes.
 
 ### Synthèse
 
-###### Données synthétiques de la mission en 2019
-
 <!-- tableau id=p003-t258 pages=3 -->
-Données synthétiques de la mission en 2019
+- **Titre** : Données synthétiques de la mission en 2019
 
 | Crédits de paiement en LFI 2019 : 28.1 Md€ › Crédits de paiement en LFI 2018 : | Total des mouvements de crédits 2019(CP)1 : 90,8 M€ › Total des mouvements de crédits 2018 (CP) : | Annulations en LFR 2019 (CP) : 309 M€ › Annulations en LFR 2018 (CP) : | CP de la mission consommés 2019 : 27,96 Md€ › CP de la mission consommés 2018 : |
 | --- | --- | --- | --- |
@@ -357,10 +355,8 @@ Pour cet exercice, les seuls dégels en gestion 2019 sur le programme 231 - Vie 
 
 Comme pour l’exercice précédent23, des redéploiements internes ont permis de rééquilibrer pour partie les écarts de prévision par rapport à l’exécution et notamment au regard des écarts constatés ci-dessous.
 
-###### Comparaison LFI –exécution sur des dispositifs du programme 231
-
 <!-- tableau id=p024-t386 pages=24 -->
-Comparaison LFI –exécution sur des dispositifs du programme 231
+- **Titre** : Comparaison LFI –exécution sur des dispositifs du programme 231
 
 | En M€ | LFI 2019 | Exécution | Ecarts |
 | --- | --- | --- | --- |
@@ -369,9 +365,9 @@ Comparaison LFI –exécution sur des dispositifs du programme 231
 | Aide à la mobilité master | 6,1 | 7,0 | \+0,9 |
 | Grande école du numérique | 3,0 | 4,0 | \+1,0 |
 | Aides spécifiques | 69,8 | 48,8 | -21,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données MESRI
+- **Source** : Cour des comptes d’après les données MESRI
+<!-- /tableau -->
 
 La sous-consommation des aides spécifiques (- 21 M€) par rapport à la LFI s’explique notamment par le faible nombre de demandes d’aides à la mobilité Parcoursup éligibles pour cette mesure nouvelle (sous consommation de l’aide à la mobilité Parcoursup à hauteur de 15 M€ et des autres aides spécifiques à hauteur de 5 M€)
 
@@ -525,7 +521,7 @@ LFI 17 Exécution
 18 LFI 19 Exécution
 
 <!-- tableau id=p033-t486 pages=33 -->
-19
+- **Titre** : 19
 
 |  |
 | --- |
@@ -582,7 +578,7 @@ Les enjeux mentionnés pendant l’instruction par le MESRI ont concerné la fin
 0 200 000 000 400 000 000 600 000 000 800 000 000 1 000 000 000 1 200 000 000 1 400 000 000 1 600 000 000 1 800 000 000 2 000 000 000
 
 <!-- tableau id=p035-t397 pages=35 -->
-2 017 2 018 2 019
+- **Titre** : 2 017 2 018 2 019
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -720,10 +716,8 @@ On peut aussi noter qu’une partie des enveloppes de personnel allouées dans l
 
 A l’échelle du programme 150, l’exécution 2019 du total des emplois opérateurs s’élève à 160 271 ETPT (6 232 ETPT sous plafond d’emploi émargeant au titre 2 du programme 150, pour les emplois Etat affectés aux opérateurs et 154 039 ETPT rémunérés par les opérateurs en HT2), en deçà des plafonds votés en LFI (171 308 ETPT), soit 402 ETPT supplémentaires par rapport à l’exécution 2018 (+ 0,25 %) et 1169 ETPT à 2015 (+ 0,73 %)
 
-###### Plafond d’emploi en LFI 2019 et exécution 2019 du programme 150
-
 <!-- tableau id=p041-t296 pages=41 -->
-Plafond d’emploi en LFI 2019 et exécution 2019 du programme 150
+- **Titre** : Plafond d’emploi en LFI 2019 et exécution 2019 du programme 150
 
 |  | En ETPT | plafond LFI | Réalisation |
 | --- | --- | --- | --- |
@@ -738,9 +732,9 @@ Plafond d’emploi en LFI 2019 et exécution 2019 du programme 150
 | › | EPAURIF - Etablissement public d'aménagement universitaire de la région Ile-de-France | 69 | 67 |
 | › | Communautés d'universités et d'établissements | 953 | 878 |
 | › | Total ETPT opérateurs HT2 du programme 150 | 164 838 | 154 039 |
-<!-- /tableau -->
 
-Source : données MESRI
+- **Source** : données MESRI
+<!-- /tableau -->
 
 ###### 1.3.10 Les dépenses de personnel
 
@@ -748,10 +742,8 @@ Les dépenses de personnel représentent une part importante des crédits allou�
 
 -Les dépenses de personnel des ministères et des opérateurs qui ne sont pas passés aux RCE figurent au titre 2 (le programme 150 - Formations supérieures et recherche universitaire porte l’ensemble des dépenses de personnel du ministère de l’enseignement supérieur et de la recherche ;
 
-###### Dépenses de personnel (titre 2) en exécution 2019
-
 <!-- tableau id=p041-t542 pages=41 -->
-Dépenses de personnel (titre 2) en exécution 2019
+- **Titre** : Dépenses de personnel (titre 2) en exécution 2019
 
 | titre 2 | en AE/CP |
 | --- | --- |
@@ -759,9 +751,9 @@ Dépenses de personnel (titre 2) en exécution 2019
 | 0150 | 514 623 921 |
 | 0192 | 103 743 506 |
 | Recherche et enseignement supérieur | 835 123 577 |
-<!-- /tableau -->
 
-Source : Tango
+- **Source** : Tango
+<!-- /tableau -->
 
 -En titre 3 au sein des SCSP pour les établissements passés aux RCE. Une partie des dépenses de personnel ne pèse pas sur le budget de l’État, s’agissant des crédits de personnel financés sur ressources propres.
 
@@ -823,10 +815,8 @@ Source : Cour des comptes d’après les données du MESRI
 
 Le taux de sélection augmente corrélativement. Son évolution doit être mise en regard avec la diminution du montant moyen des engagements par projets financés (cf. tableau ci-dessous).
 
-###### Évolution du taux de sélection et des engagements par projet financé de l’ANR
-
 <!-- tableau id=p044-t460 pages=44 -->
-Évolution du taux de sélection et des engagements par projet financé de l’ANR
+- **Titre** : Évolution du taux de sélection et des engagements par projet financé de l’ANR
 
 | ANR | Taux de sélection | Montant moyen des engagements par projet financé (€) |
 | --- | --- | --- |
@@ -842,9 +832,9 @@ Le taux de sélection augmente corrélativement. Son évolution doit être mise 
 | › 2016 | 14,31 % | 366 874 |
 | › 2017 | 14,86 % | 359 788 |
 | 2018 | 16,24 % | 352 182 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du MESRI
+- **Source** : Cour des comptes d’après les données du MESRI
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 45 -->
@@ -853,10 +843,8 @@ Source : Cour des comptes d’après les données du MESRI
 
 Les dépenses d’investissement du titre 5 (30,3 M€ en AE et 41,78 M€ en CP) représentent une faible part des dépenses de la mission, consacrées pour l’essentiel aux dépenses de fonctionnement. La majeure partie est inscrite et exécutée sur le programme 150 - Formations supérieures et recherche universitaire (25,37 M€ en AE et 39,6 M€ en CP), les autres programmes concernés étant le 231 – Vie étudiante (4,5 M€ en AE et 1,6 M€ en CP) et le programme 186 -  Recherche culturelle et culture scientifique (environ 500 K€ en AE=CP).
 
-###### Montant des AE/CP en exécution 2019 pour le titre 5
-
 <!-- tableau id=p045-t315 pages=45 -->
-Montant des AE/CP en exécution 2019 pour le titre 5
+- **Titre** : Montant des AE/CP en exécution 2019 pour le titre 5
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -921,9 +909,9 @@ Programme CAP 2018
 | 186 | 0,2 |  |  |  |
 | 191 | 0,0 | 0,0 | 0,0 | 0,0 % |
 | Total | 1 937,2 | 1 460,4 | -476,8 | 5,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les ministères. Les programmes sont ici classés par ordre décroissant de la part des CAP en regard des crédits 2019 (CP, LFI 2019). Il est à noter que les chiffres 2019, recueillis plus précocement qu’en 2018 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2019 sont enregistrés tardivement dans le système d’information Chorus. Les données manquantes sont laissées vides et concernent des montants de CAP négligeables. Le CBCM du MINEFI précise que les CAP ici renseignées sont les CAP « automatiques » dans la mesure où il s’agit des seuls éléments connus à date.
+- **Source** : Cour des comptes d’après les ministères. Les programmes sont ici classés par ordre décroissant de la part des CAP en regard des crédits 2019 (CP, LFI 2019). Il est à noter que les chiffres 2019, recueillis plus précocement qu’en 2018 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2019 sont enregistrés tardivement dans le système d’information Chorus. Les données manquantes sont laissées vides et concernent des montants de CAP négligeables. Le CBCM du MINEFI précise que les CAP ici renseignées sont les CAP « automatiques » dans la mesure où il s’agit des seuls éléments connus à date.
+<!-- /tableau -->
 
 À l’échelle de la MIRES, les CAP sont en forte baisse en 2019 (- 25 %). Cette diminution très marquée est imputable à titre principal au programme 193 dans le cadre d’un apurement de la dette de l’État français vis-à-vis de l’Agence spatiale européenne à hauteur de 351,6 M€ (cf. infra,).
 
@@ -957,10 +945,8 @@ Les restes à payer (RAP) en fin d'exercice 2019 sur le périmètre des programm
 
 ###### Évolution des restes à payer (RAP) entre le
 
-###### 31/12/2018 et le 31/12/2019.
-
 <!-- tableau id=p049-t322 pages=49 -->
-31/12/2018 et le 31/12/2019.
+- **Titre** : 31/12/2018 et le 31/12/2019.
 
 | Programme | RAP 2018 (en M€) | RAP 2019 (en M€) | Evolution (en M€) | Part des RAP 2019 en regard des crédits 2019 |
 | --- | --- | --- | --- | --- |
@@ -974,9 +960,9 @@ Les restes à payer (RAP) en fin d'exercice 2019 sur le périmètre des programm
 | 193 | 0,0 | 0,0 | 0,0 | 0,0 % |
 | 191 | 0,0 | 0,0 | 0,0 | 0,0 % |
 | Total | 2 817,5 | 2 622,5 | - 195,0 | 9,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus. Les programmes sont ici classés par ordre décroissant de la part des RAP 2019 en regard des crédits 2019 (CP, LFI 2019). Il est à noter que les chiffres 2019, recueillis plus précocement qu’en 2018 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2019 sont enregistrés dans le système d’information Chorus tardivement.
+- **Source** : Cour des comptes d’après Chorus. Les programmes sont ici classés par ordre décroissant de la part des RAP 2019 en regard des crédits 2019 (CP, LFI 2019). Il est à noter que les chiffres 2019, recueillis plus précocement qu’en 2018 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2019 sont enregistrés dans le système d’information Chorus tardivement.
+<!-- /tableau -->
 
 [^35]: 35 Aux termes de l’article 8 de la loi organique relative aux lois de finances, la double budgétisation, en autorisations d'engagements (AE) et en crédits de paiement (CP), correspond à la différence entre l'engagement de l'État à réaliser une dépense et le paiement effectif de celle-ci. Si ces deux opérations peuvent coïncider, par exemple en matière de dépenses de personnel, il est également possible que l'engagement et le paiement n'aient pas lieu la même année. Les restes à payer peuvent donc s'expliquer par un décalage normal entre engagement budgétaire et paiement.
 
@@ -1006,10 +992,8 @@ Dans le cadre de LPFP 2018-2022, l’État s’est donné des objectifs pluriann
 
 Alors que les crédits ouverts par la LFI se situaient au-delà de la norme, l’exécution 2019 de la MIRES a respecté la norme de dépense de la LPFP 2018-2022. À l’échelle de la mission, l’exécution est inférieure de 446,3 M€ à la norme. À un niveau d’analyse plus fin, pour chacun des programmes pour lesquels il a été répondu aux interrogations de la Cour, (tous sauf le 186) il est observé que la norme de dépense a été respectée.
 
-###### Écart entre la norme de dépense de la LPFP et l’exécution
-
 <!-- tableau id=p051-t370 pages=51 -->
-Écart entre la norme de dépense de la LPFP et l’exécution
+- **Titre** : Écart entre la norme de dépense de la LPFP et l’exécution
 
 |  | CP en M€ |
 | --- | --- |
@@ -1021,9 +1005,9 @@ Alors que les crédits ouverts par la LFI se situaient au-delà de la norme, l�
 | Contribution de la mission au CAS pensions (e) | 258,4 |
 | Exécution 2019 hors fonds de concours et pensions (II = c-d-e) | 27 454,9 |
 | Écart LPFP-Exécution (III=I-II) | 446,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des ministères, hors programme 186.
+- **Source** : Cour des comptes d’après les données des ministères, hors programme 186.
+<!-- /tableau -->
 
 ###### 1.4.4 Les procédures expérimentales d’allégement de gestion
 
@@ -1149,10 +1133,8 @@ Pour la rentrée 2019-2020 l’aide à la mobilité Parcoursup a été attribué
 <!-- p. 59 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 59 -->
 
-###### Mesures du Plan ORE (LFI et exécution 2018 et 2019, en M€)
-
 <!-- tableau id=p059-t206 pages=59 -->
-Mesures du Plan ORE (LFI et exécution 2018 et 2019, en M€)
+- **Titre** : Mesures du Plan ORE (LFI et exécution 2018 et 2019, en M€)
 
 | Libellé dispositif | 2018 | moyens soclés 2018 en 2019 | mesures nouvelles 2019 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -1165,9 +1147,9 @@ Mesures du Plan ORE (LFI et exécution 2018 et 2019, en M€)
 | Dispositif d'aide à la réussite ("oui si") | 7,8 | 7,8 | 18,1 | 25,9 |
 | Crédits d'investissement (72 projets ; 36 M€ sur 2018 -2022) | 7 | 7 | 5,8 | 12,8 |
 | Total | 45 | 33,4 | 64,7 | 98,1 |
-<!-- /tableau -->
 
-Source : MESRI et Cour des comptes
+- **Source** : MESRI et Cour des comptes
+<!-- /tableau -->
 
 Pour l’année 2020, des crédits prévisionnels à hauteur de 47 M€ sont consacrés à la mise en œuvre de la loi ORE en extension en année pleine, notamment au titre du financement des places supplémentaires, du renforcement des dispositifs et parcours « oui-si » et de la création de places dans les IUT. En LFI 2020, ce sont 85 M€ supplémentaires qui ont été prévus par rapport à la LFI 2019 (dont une partie sera notifiée via le dialogue stratégique et de gestion).
 
@@ -1276,10 +1258,8 @@ Source : MESRI – en réponse au questionnaire Cour
 
 L’augmentation des dépenses en exécution est représentative de l’accroissement de la population étudiante et des effectifs de boursiers, avec une phase de stabilisation à partir de 2018.
 
-###### Taux d’évolution annuels
-
 <!-- tableau id=p066-t448 pages=66 -->
-Taux d’évolution annuels
+- **Titre** : Taux d’évolution annuels
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | évolution | évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1289,9 +1269,9 @@ Taux d’évolution annuels
 | évolution annuelle |  | 3,85% | 1,49% | 0,83% | 2,18% | 2,09% | moyenne |
 | effectifs ESR | 2 449 000 | 2 509 000 | 2 554 000 | 2 622 000 | 2 679 000 | 9,39% | augmentation |
 | évolution annuelle |  | 2,45% | 1,79% | 2,66% | 2,17% | 2,27% | moyenne |
-<!-- /tableau -->
 
-Source : MESRI – en réponse au questionnaire Cour et note d’information n° 2 - janvier 2020 « Les effectifs d'étudiants dans le supérieur en 2018-2019 en progression constante ».
+- **Source** : MESRI – en réponse au questionnaire Cour et note d’information n° 2 - janvier 2020 « Les effectifs d'étudiants dans le supérieur en 2018-2019 en progression constante ».
+<!-- /tableau -->
 
 Dans le cadre de la stratégie de prévention et de lutte contre la pauvreté annoncée en septembre 2018 et du chantier de refonte des minimas sociaux et du projet de création d’un « revenu universel d'activité », une évolution du dispositif des aides financières aux étudiants est à l’étude, incluant une réflexion sur le devenir du dispositif des bourses sur critères sociaux. Les travaux d’un collège « jeunes » ont été ainsi été lancés à l’été 2019 dans le cadre de la concertation59 préparatoire, pour un projet de loi qui pourrait être présenté au premier semestre 2020.
 
@@ -1548,19 +1528,17 @@ Si les efforts mis en œuvre par le MTES pour apurer les dettes contractées son
 <!-- p. 85 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 85 -->
 
-###### Évolution des dettes non-financières du BOP Aéro en fin d’exercice
-
 <!-- tableau id=p085-t206 pages=85 -->
-Évolution des dettes non-financières du BOP Aéro en fin d’exercice
+- **Titre** : Évolution des dettes non-financières du BOP Aéro en fin d’exercice
 
 | Exercice | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
 | Charges à payer (A) | 18,3 M€ | 5,3 M€ | 9,0 M€ |
 | › Dettes fournisseurs (B) | 19,6 M€ | 2,2 M€ | 1,9 M€ |
 | ›› Total dettes non-financières (C = A+B) | 37,9 M€ | 7,5 M€ | 10,9 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du DCB de la DGAC
+- **Source** : Cour des comptes d’après les données du DCB de la DGAC
+<!-- /tableau -->
 
 #### 2.9 Programme 192 - Recherche et enseignement supérieur en matière économique et industrielle
 
@@ -1568,17 +1546,15 @@ Concernant le programme 192, et outre le Fonds pour l’innovation et l’indust
 
 Sur le fondement des prévisions de l’ACOSS, l’agence centrale des organismes de sécurité sociale, le dispositif JEI, a été doté de 196,4 M€ en titre 6 (AE=CP), en hausse de 10,3 % par rapport à la LFI 2018. Ce dispositif finance la compensation versée par l’État aux organismes de sécurité sociale de l’exonération de cotisations sociales patronales pour les « jeunes entreprises innovantes », c’est-à-dire des PME qui consacrent au moins 15 % de leurs charges annuelles à des projets de R&D et mobilisent le dispositif éponyme. Le JEI concerne un nombre croissant d’entreprises, avec une réduction de charges représentant de l’ordre de 50 k€ par an et par entreprise bénéficiaire (voir tableau infra).
 
-###### Nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2018.
-
 <!-- tableau id=p085-t604 pages=85 -->
-Nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2018.
+- **Titre** : Nombre annuel de bénéficiaires du dispositif JEI sur la période 2013-2018.
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de JEI bénéficiaires | 3 170 | 3 389 | 3 501 | 3 623 | 3 902 | 3 900 |
-<!-- /tableau -->
 
-Sources : données ACOSS, calcul DGE. Les données 2019 ne sont pas encore disponibles.
+- **Source** : données ACOSS, calcul DGE. Les données 2019 ne sont pas encore disponibles.
+<!-- /tableau -->
 
 Le dispositif JEI fait l’objet d’une évaluation. L’évaluation du dispositif JEI, menée par l’Insee et la DGE, sera conclue dans le courant de l’année 2020 et devrait donner lieu à un document de travail de l’Insee. Un rapport intermédiaire a été produit et publié sur le site de la DGE, dans le cadre d’un rapport transmis à la Commission européenne pour l’évaluation des aides d’État à la recherche-développement et à l’innovation (R&D&I). Ce rapport ne fournit pas encore de résultats d’évaluation, mais les premières analyses que ce document intermédiaire présente montrent, d’une part, les fortes interactions entre le dispositif JEI et les autres aides à la R&D&I (seules 10 % des JEI n’ont recours ni au CIR ni aux aides Bpifrance au cours de leurs huit premières années d’existence, et 59 % d’entre elles ont recours aux trois dispositifs). Le rapport souligne, d’autre part, la démarche entrepreneuriale des fondateurs des JEI (83 % d’entre eux souhaitent développer fortement leur entreprise, contre 33 % des créateurs d’entreprises des mêmes secteurs). Pour 2020, la Cour sera attentive aux résultats rapportés dans le rapport final d’évaluation.
 
@@ -1781,10 +1757,8 @@ Source : Cour des comptes d’après Evaluations des voies et moyens T2 et les N
 
 Les dépenses fiscales sont inégalement réparties sur la mission MIRES. Elles affectent prioritairement trois96 programmes budgétaires : le programme 172 - Recherches scientifiques et technologiques pluridisciplinaires, le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle et le programme 231 - Vie étudiante.
 
-###### Graphique n° 27 : Dépenses fiscales de la MIRES par programme budgétaire
-
 <!-- tableau id=p097-t511 pages=97 -->
-Graphique n° 27 : Dépenses fiscales de la MIRES par programme budgétaire
+- **Titre** : Graphique n° 27 : Dépenses fiscales de la MIRES par programme budgétaire
 
 | Dépenses fiscales principales (en M€) | 2018 › nombre | 2018 › montant | 2019 › nombre | 2019 › montant | 2020 › nombre | 2020 › montant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1793,9 +1767,9 @@ Graphique n° 27 : Dépenses fiscales de la MIRES par programme budgétaire
 | Dépenses fiscales du P 172 | 2 | 6 205 | 2 | 6 505 | 2 | 6 505 |
 | Dépense fiscale du P 142 | 1 | nc | 1 | nc | 1 | nc |
 | TOTAL MIRES | 15 | 7337 | 15 | 7806 | 11 | 7246 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Evaluations des voies et moyens T2
+- **Source** : Cour des comptes d’après Evaluations des voies et moyens T2
+<!-- /tableau -->
 
 [^96]: 96 Si l’on compte en réalité quatre programmes budgétaires ayant des dépenses fiscales, on ignore le montant de la dépense impactant le programme 142. Il semblerait qu’elle soit faible. Faute d’élément quantitatif, cette dépense fiscale n’a pas été retenue dans les schémas ci-après.
 
@@ -1850,19 +1824,17 @@ Le montant du crédit d'impôt recherche demeure difficile à anticiper : la dé
 
 La part des entreprises bénéficiaires du droit au remboursement immédiat et en demandant l'application peut en effet fluctuer selon les exercices et expliquer les variations de la dépense fiscale constatées en exécution. Ainsi, la créance fiscale a systématiquement été sous-évaluée entre 2010 et 2012, puis plus récemment, entre 2017 et 2019 alors qu’elle demeure très dynamique.
 
-###### Crédit d’impôt recherche (2015-2019)
-
 <!-- tableau id=p100-t301 pages=100 -->
-Crédit d’impôt recherche (2015-2019)
+- **Titre** : Crédit d’impôt recherche (2015-2019)
 
 | Année | 2015 | 2016 | 2017 | 2018 | 2019 (prévisionnel) | 2020 (prévisionnel) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Créance fiscale | 5 900 | 6 000 | 6 600 | 6 800 | 7 000 | 6 900 |
 | Dépense fiscale | 5 094 | 5 555 | 6 100 | 6 200 | 6 500 | 6 500 |
 | Nombre de déclarants | 23 194 | 22 194 | 22 993 | 21 087 | nd | nd |
-<!-- /tableau -->
 
-Source : Réponse de la Direction de la Législation Fiscale au questionnaire de la Cour
+- **Source** : Réponse de la Direction de la Législation Fiscale au questionnaire de la Cour
+<!-- /tableau -->
 
 L’étude de l’efficacité du CIR au regard de son objectif principal : l’augmentation de la dépense intérieure de recherche et développement des entreprises (DIRDE) reste difficile à établir.
 
@@ -2194,17 +2166,15 @@ Le graphique ci-après illustre la consolidation des montants de crédits budgé
 <!-- p. 119 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 119 -->
 
-###### Graphique n° 32 : Dépense budgétaire, extrabudgétaire et fiscale 2011-2019 (Mds €)
-
 <!-- tableau id=p119-t278 pages=119 -->
-Graphique n° 32 : Dépense budgétaire, extrabudgétaire et fiscale 2011-2019 (Mds €)
+- **Titre** : Graphique n° 32 : Dépense budgétaire, extrabudgétaire et fiscale 2011-2019 (Mds €)
 
 |  |
 | --- |
 | 40,00 30,00 20,00 10,00 0,00 2012 2013 2014 2015 2016 2017 2018 2019 MIRES (exécution) dépenses fiscales (voies et moyens) PIA 1 et 2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents annexés aux lois de finances, de Chorus et des données du MESRI. Note : les montants au titre du PIA sont la moyenne annuelle des décaissement observés depuis 2010 en matière de soutien à l’enseignement et à la recherche et de valorisation de la recherche. Les données PIA sont issues du « Bilan au troisième trimestre 2019 des financements par opérateur et par action ».
+- **Source** : Cour des comptes d’après les documents annexés aux lois de finances, de Chorus et des données du MESRI. Note : les montants au titre du PIA sont la moyenne annuelle des décaissement observés depuis 2010 en matière de soutien à l’enseignement et à la recherche et de valorisation de la recherche. Les données PIA sont issues du « Bilan au troisième trimestre 2019 des financements par opérateur et par action ».
+<!-- /tableau -->
 
 Toutefois ce graphique ne rend pas compte de la totalité de la dépense publique en matière d’ESR. Il faut y rajouter un ensemble de dépenses (cf. partie 1.5).
 
@@ -2326,7 +2296,7 @@ Les publications récentes de la Cour des comptes en lien avec les politiques pu
 - Cour des comptes, Référé les instituts d’études politiques en
 
 <!-- tableau id=p125-t246 pages=125 -->
-➢ Cour des comptes, Référé les instituts d’études politiques en
+- **Titre** : ➢ Cour des comptes, Référé les instituts d’études politiques en
 
 |  | région, 13 mars 2017, disponible sur www.ccomptes.fr. |
 | --- | --- |
@@ -2364,10 +2334,8 @@ civile du CEA, 2 décembre 2015, disponible sur www.ccomptes.fr
 
 MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 127
 
-###### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p127-t203 pages=127 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -2385,7 +2353,7 @@ Dans l’attente des suites données à ces pistes, et dans le souci de progress
 <!-- p. 129 -->
 
 <!-- tableau id=p129-t177 pages=129 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 129
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 129
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2414,7 +2382,7 @@ Dès lors, les crédits disponibles sont insuffisants pour couvrir ces dépenses
 <!-- p. 131 -->
 
 <!-- tableau id=p131-t177 pages=131 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 131
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 131
 
 |  |  | recommandation. Hormis ces cas, les autres dépenses obligatoires n’anticipent aucun dégel en DPG. On notera que les seuls dégels en gestion 2019 (en CP) ont concerné les OSI et les bourses. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2425,7 +2393,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 131
 <!-- p. 132 -->
 
 <!-- tableau id=p132-t177 pages=132 -->
-132 COUR DES COMPTES
+- **Titre** : 132 COUR DES COMPTES
 
 |  | consolider en parallèle le rythme d’apurement prévisionnel des engagements plus récents. | Concernant les éditions postérieures à 2010, l'agence poursuit les efforts engagés en suivant régulièrement l'évolution des engagements et par la mise en place de plan de relance auprès des bénéficiaires. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2436,7 +2404,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 131
 <!-- p. 133 -->
 
 <!-- tableau id=p133-t177 pages=133 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 133
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 133
 
 |  |  | Le prochain contrat d’objectifs et de performance (2021-2025) de l’opérateur devra comporter un axe fort lié au rôle attribué au réseau des œuvres en matière de développement de la vie étudiante dans le cadre de la mise en place de la contribution de vie étudiante et de campus (CVEC). Il mettra notamment l’accent sur le partenariat avec les universités dans le cadre des politiques de site mais aussi sur l’engagement du réseau à améliorer la performance, par la formation de ses agents, le développement des mutualisations entre CROUS, et une maîtrise des coûts renforcée, et servira de base à l’élaboration du prochain projet d’établissement. Par ailleurs, la fonctionnarisation des personnels ouvriers devra également être mentionnée. | l’opérateur principal pour le développement de la vie étudiante. |  |
 | --- | --- | --- | --- | --- |
@@ -2446,7 +2414,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 133
 <!-- p. 134 -->
 
 <!-- tableau id=p134-t179 pages=134 -->
-134 COUR DES COMPTES
+- **Titre** : 134 COUR DES COMPTES
 
 | du parc de logements des CROUS depuis le lancement du plan 40 000 en 2013, soit près de 23 000 logements supplémentaires. De ce point de vue, la hausse est signe d’une dynamique positive. | recommandation pour encourager les différents partenaires à établir une méthode de recensement et de consolidation annuelle | recommandation pour encourager les différents partenaires à établir une méthode de recensement et de consolidation annuelle |
 | --- | --- | --- |
@@ -2460,7 +2428,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 133
 <!-- p. 135 -->
 
 <!-- tableau id=p135-t177 pages=135 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 135
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 135
 
 |  |  | 2019. Au-delà du recensement des engagements hors bilan, l’intérêt de l’outil est en effet de connaître globalement le niveau d’endettement direct et indirect du réseau. Il est par exemple prévu que les CROUS puissent bénéficier d’un audit sur l’orientation stratégique de leur dette visant à générer des économies sur leurs charges en la matière. En février 2020, 16 Crous sont bien engagés dans la démarche, qui reste une priorité pour le réseau. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2470,7 +2438,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 135
 <!-- p. 136 -->
 
 <!-- tableau id=p136-t177 pages=136 -->
-136 COUR DES COMPTES
+- **Titre** : 136 COUR DES COMPTES
 
 |  |  | budgétaire, la loi de finances de la sécurité sociale pour 2020 prévoit un plafonnement des remboursements dus par l’État à l’ACOSS au niveau de la LFI (la LFI correspondant aux prévisions fournies par l’ACOSS en N-1). |  |  |
 | --- | --- | --- | --- | --- |
@@ -2480,7 +2448,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 135
 <!-- p. 137 -->
 
 <!-- tableau id=p137-t177 pages=137 -->
-MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 137
+- **Titre** : MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 137
 
 |  |  | de risque, essentielle dans le financement de l'innovation de rupture, et une plus grande souplesse, adaptée au pilotage des dépenses engagées notamment dans le cadre des Grands défis, pour lesquels un directeur de programme, chargé de leur mise en oeuvre, rend compte au Conseil de l'innovation. | recommandation formulée par la Cour dans son rapport sur le budget de l’État en 2018. Cette recommandation de la NEB 2018 est donc supprimée. |  |
 | --- | --- | --- | --- | --- |
@@ -2490,7 +2458,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 137
 <!-- p. 138 -->
 
 <!-- tableau id=p138-t177 pages=138 -->
-138 COUR DES COMPTES
+- **Titre** : 138 COUR DES COMPTES
 
 |  |  | termes d’innovation mais aussi plus largement de croissance économique et de création d’emplois |  |  |
 | --- | --- | --- | --- | --- |
@@ -2606,10 +2574,8 @@ S'agissant des crédits du titre 2, par l’arrêté du 29 octobre 2019, portant
 
 Les amendements au PLF 2019 ont minoré les crédits des programmes gérés par le MESRI à hauteur de 14,91 M€ en AE/CP et de 24,036 M€ pour la totalité de la mission MIRES.
 
-###### Amendements apportés en LFI aux programmes de la MIRES
-
 <!-- tableau id=p145-t356 pages=145 -->
-Amendements apportés en LFI aux programmes de la MIRES
+- **Titre** : Amendements apportés en LFI aux programmes de la MIRES
 
 |  |  |
 | --- | --- |
@@ -2618,9 +2584,9 @@ Amendements apportés en LFI aux programmes de la MIRES
 | Total MESRI 0 0 -14 910 451 0 0 | 0 0 -14 910 451 |
 | › P 190 P 191 -4 028 705 P 192 -4 997 707 P 142 -690 225 P 186 -259 255 | 0 -4 028 705 -4 997 707 590 225 -100 000 259 255 0 |
 | Total MIRES -24 886 343 | 849 480 -24 036 863 |
-<!-- /tableau -->
 
-Source : Mesri et retraitement Cour des comptes
+- **Source** : Mesri et retraitement Cour des comptes
+<!-- /tableau -->
 
 Ainsi, 7 M€ ont été annulés sur l’ARPE, dispositif en extinction et 8 M€ ont été annulés sur les opérations immobilières du programme 150.
 
@@ -2814,18 +2780,16 @@ En entrée : + 0,25 M€ au titre du regroupement du site nantais de l’école 
 
 Le programme 150 comptabilise deux mesures de transferts portant sur des ETPT en cours de gestion.
 
-###### Transferts d’emploi en cours de gestion P 150
-
 <!-- tableau id=p155-t532 pages=155 -->
-Transferts d’emploi en cours de gestion P 150
+- **Titre** : Transferts d’emploi en cours de gestion P 150
 
 |  |  | ETPT | M€ |
 | --- | --- | --- | --- |
 | Transfert effectué en gestion 2019 consolidé par le PLF 2020 | Transfert en provenance du titre 2 du programme, en conséquence de l’accession aux RCE de l’Observatoire de Paris au 1er janvier 2019 | -309 | -22,28 |
 | Transferts effectués en gestion 2019 | Transfert en provenance du titre 2 au bénéfice du programme 129 "Coordination du travail gouvernemental" | -2 | -0,14 |
-<!-- /tableau -->
 
-Source : MESRI
+- **Source** : MESRI
+<!-- /tableau -->
 
 B. Programmes 172 et 193
 
@@ -2919,10 +2883,8 @@ L’évolution des dettes fournisseurs n’étant pas connu avec précision pour
 
 2018 et 2019 sur le périmètre des programmes ministériels de la MIRES figurent dans le tableau ci-après.
 
-###### Évolution des charges à payer (CAP) entre le 31/12/2018 et le 31/12/2019.
-
 <!-- tableau id=p161-t236 pages=161 -->
-Évolution des charges à payer (CAP) entre le 31/12/2018 et le 31/12/2019.
+- **Titre** : Évolution des charges à payer (CAP) entre le 31/12/2018 et le 31/12/2019.
 
 | Programme | CAP 2018 (en M€) | CAP 2019 (en M€) | Évolution (en M€) | Part des CAP 2019 en regard des crédits 2019 |
 | --- | --- | --- | --- | --- |
@@ -2936,9 +2898,9 @@ L’évolution des dettes fournisseurs n’étant pas connu avec précision pour
 | 186 | 0,2 |  | -0,2 | 0,0 % |
 | 191 | 0,0 | 0,0 | 0,0 | 0,0 % |
 | Total | 1 937,2 | 1 460,4 | -476,8 | 5,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les ministères. Les programmes sont ici classés par ordre décroissant de la part des CAP en regard des crédits 2019 (CP, LFI 2019). Il est à noter que les chiffres 2019, recueillis plus précocement qu’en 2018 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2019 sont enregistrés tardivement dans le système d’information Chorus.
+- **Source** : Cour des comptes d’après les ministères. Les programmes sont ici classés par ordre décroissant de la part des CAP en regard des crédits 2019 (CP, LFI 2019). Il est à noter que les chiffres 2019, recueillis plus précocement qu’en 2018 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2019 sont enregistrés tardivement dans le système d’information Chorus.
+<!-- /tableau -->
 
 Concernant les programmes du MESRI, les charges à payer concernent pour l'essentiel des crédits engagés en titres 3 et 7 auprès d’opérateurs, et où le service est réputé fait à hauteur de l'engagement (flux de gestion dit « n°2 ») et qui n'ont pas intégralement donné lieu à décaissement en 2019. Il peut s'agir de soldes restant à verser sur 2019 comme de versements obéissant à des échéanciers plus longs. S'agissant du P150, les charges à payer concernent principalement des opérations immobilières : les contrats de partenariat public-privé, des dotations allouées à l’EPAURIF pour le chantier du campus de Jussieu ainsi que diverses opérations de construction pilotées par les rectorats au titre des CPER, dont au titre des opérations « Campus », ou hors CPER. Pour le P231, les charges à payer concernent des crédits d’investissements dus au CNOUS ainsi que diverses opérations de construction (maîtrise d'ouvrage État et opérateurs) des rectorats.
 
@@ -2960,10 +2922,8 @@ Les restes à payer (RAP) en fin d'exercice 2019 sur le périmètre des programm
 
 ###### Évolution des restes à payer (RAP) entre le
 
-###### 31/12/2018 et le 31/12/2019.
-
 <!-- tableau id=p163-t206 pages=163 -->
-31/12/2018 et le 31/12/2019.
+- **Titre** : 31/12/2018 et le 31/12/2019.
 
 | Programme | RAP 2018 (en M€) | RAP 2019 (en M€) | Evolution (en M€) | Part des RAP 2019 en regard des crédits 2019 |
 | --- | --- | --- | --- | --- |
@@ -2978,9 +2938,9 @@ Les restes à payer (RAP) en fin d'exercice 2019 sur le périmètre des programm
 | Programme | RAP 2018 (en M€) | RAP 2019 (en M€) | Evolution (en M€) | Part des RAP 2019 en regard des crédits 2019 |
 | › 191 | 0,0 | 0,0 | 0,0 | 0,0 % |
 | Total | 2 817,5 | 2 622,5 | -195,0 | 9,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus. Les programmes sont ici classés par ordre décroissant de la part des RAP 2019 en regard des crédits 2019 (CP, LFI 2019). Il est à noter que les chiffres 2019, recueillis plus précocement qu’en 2018 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2019 sont enregistrés dans le système d’information Chorus tardivement.
+- **Source** : Cour des comptes d’après Chorus. Les programmes sont ici classés par ordre décroissant de la part des RAP 2019 en regard des crédits 2019 (CP, LFI 2019). Il est à noter que les chiffres 2019, recueillis plus précocement qu’en 2018 dans le cadre d’un calendrier accéléré pour la campagne des NEB, sont susceptibles d’évoluer à la baisse si des décaissements 2019 sont enregistrés dans le système d’information Chorus tardivement.
+<!-- /tableau -->
 
 Entre 2018 et 2019, le rythme des paiements a été supérieur à celui des engagements, ce qui induit une baisse du niveau des restes à payer (- 195,0 M€) pour l’ensemble des programmes ministériels de la MIRES. Cette baisse des RAP concerne tous les programmes à l’exception du programme 190 (+ 38,6 M€) et, à titre marginal, du programme 186 (+0,3 M€).
 
@@ -3155,10 +3115,8 @@ En parallèle de ces allègements, un plan de contrôles a posteriori doit être
 
 Les opérations immobilières sont essentiellement financées dans le cadre des contrats de plan État-régions mais aussi au titre de l’Opération Campus sur des crédits budgétaires ou plus exceptionnellement hors CPER. Elles sont surtout réalisées au niveau local par les rectorats et les dépenses correspondantes sont exécutées au sein de BOP académiques.
 
-###### Crédits exécutés sur les BOP locaux du programme 150 (en millions d’euros)
-
 <!-- tableau id=p172-t296 pages=172 -->
-Crédits exécutés sur les BOP locaux du programme 150 (en millions d’euros)
+- **Titre** : Crédits exécutés sur les BOP locaux du programme 150 (en millions d’euros)
 
 |  | Imputation | Type d’opérations | exécution 2017 › AE | exécution 2017 › CP | exécution 2018 › AE | exécution 2018 › CP | exécution 2019 › AE | exécution 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3166,9 +3124,9 @@ Crédits exécutés sur les BOP locaux du programme 150 (en millions d’euros)
 | titre 5 | dépenses d’investissement | Opérations immobilières réalisées sous maîtrise d’ouvrage État (rectorats) | 18,78 | 19,17 | 62,5 | 27,4 | 23,78 | 38,19 |
 | titre 6 | dépenses d’intervention | Opérations immobilières réalisées sous maîtrise d’ouvrage confiées à des collectivités locales | 7,86 | 1,02 | 4,3 | 2,6 | 10,91 | 7,85 |
 | titre 7 | Dotations en fonds propres | Opérations immobilières réalisées sous maîtrise d’ouvrage confiée (établissements ou collectivités locales) | 137,83 | 111,57 | 118,2 | 123,1 | 122,95 | 126,27 |
-<!-- /tableau -->
 
-Source : MESRI – Chorus 14 janvier 2020
+- **Source** : MESRI – Chorus 14 janvier 2020
+<!-- /tableau -->
 
 On constate qu’une grande majorité des opérations immobilières CPER et hors CPER sont réalisées avec des maîtrises d’ouvrage confiées, en particulier aux établissements d’enseignement supérieur (les consommations sur le titre 7 représentent environ 72 % des AE consommées et 69 % des CP).
 
@@ -3185,18 +3143,16 @@ Comme l’a souligné la Cour dans le rapport public annuel 2018135., les opéra
 
 Les versements effectués au titre du Plan Campus sont détaillés dans le tableau ci-dessous.
 
-###### Etat des versements opérés au titre du plan Campus au titre du programme 150 action 14
-
 <!-- tableau id=p173-t277 pages=173 -->
-Etat des versements opérés au titre du plan Campus au titre du programme 150 action 14
+- **Titre** : Etat des versements opérés au titre du plan Campus au titre du programme 150 action 14
 
 | En M€ › Projets | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TOTAL | 20,08 | 51,47 | 30,54 | 59,75 | 50,26 | 65,78 | 18,7 | 44,71 | 37,25 | 62,43 | 31,83 | 51,08 |
 | dont réalisés en PPP | 17 | 26,51 | 26,63 | 41,3 | 16,35 | 26,68 | 15,15 | 25,48 | 19,6 | 32,91 | 17,53 | 31,12 |
-<!-- /tableau -->
 
-Source : MESRI, 31 décembre 2019, hors les 5 partenariats publics privés historiques (Sorbonne université, Paris 7, USVQ, MNHN et Toulouse 2).
+- **Source** : MESRI, 31 décembre 2019, hors les 5 partenariats publics privés historiques (Sorbonne université, Paris 7, USVQ, MNHN et Toulouse 2).
+<!-- /tableau -->
 
 Les écarts constatés entre la prévision de dépenses et l’exécution pour les opérations réalisées concernent principalement les opérations en MOP et relèvent d’imprévus techniques (retard de démarrage d’un an des travaux à Nice, modification de la zone constructible liée à la présence d’un réseau d’hydrocarbures à Cergy).Pour les PPP, la programmation initiale tient compte d’une estimation des redevances, qui a pu intervenir avant la cristallisation des taux et/ou qui ne prend pas en compte d’éventuels ajustements ou pénalités.
 
@@ -3211,10 +3167,8 @@ Pour la génération de CPER 2015-2020, 520 opérations sont programmées pour u
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
 
-###### Exécution des dépenses des CPER 2015-2020
-
 <!-- tableau id=p174-t225 pages=174 -->
-Exécution des dépenses des CPER 2015-2020
+- **Titre** : Exécution des dépenses des CPER 2015-2020
 
 | Exécution en AE | P150 | P231 | TOTAL | Taux d’exécution cumulé |
 | --- | --- | --- | --- | --- |
@@ -3229,9 +3183,9 @@ Exécution des dépenses des CPER 2015-2020
 | % d'exécution | 73,5% | 83,8% | 74,5% |  |
 | total CP exécutés en cumulé | 299 | 65,65 | 364,65 |  |
 | % d'exécution sur les AE ouvertes | 44,0% | 79,2% | 47,8% |  |
-<!-- /tableau -->
 
-Source : MESRI en réponse à la Cour. Hors contrats de convergence et de transformation Outre-Mer.
+- **Source** : MESRI en réponse à la Cour. Hors contrats de convergence et de transformation Outre-Mer.
+<!-- /tableau -->
 
 Le ministère indique en réponse à la Cour que le taux d’exécution en AE devrait atteindre 90,4 % pour les CPER 2015-2020 (dernière année d’exécution) et 30,7 % pour les contrats de convergence et de transformation Outre-Mer.
 
@@ -3505,10 +3459,8 @@ La loi de finances initiale pour 2020 prévoit dans son article 247 une refonte 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
 
-###### Annexe n° 9 : Dispositifs d’aide du programme 231
-
 <!-- tableau id=p192-t220 pages=192 -->
-Annexe n° 9 : Dispositifs d’aide du programme 231
+- **Titre** : Annexe n° 9 : Dispositifs d’aide du programme 231
 
 |  | Evolution | LFI 2017 | exécution | écart | LFI 2018 | exécution | écart | LFI 2019 | Exécution | écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3520,9 +3472,9 @@ Annexe n° 9 : Dispositifs d’aide du programme 231
 | aide mobilité internat | L’aide à la mobilité internationale constitue un complément de bourse pour les étudiants bénéficiaires d’une BCS ou d’une aide spécifique. D’un montant mensuel de 400 €, elle est accordée sur une période comprise entre 2 et 9 mois aux étudiants souhaitant suivre une Rentrée 2011 : passage d’une gestion par le CNOUSà un reversement direct aux établissements allocataires. | 25,7 | 24,19 | 1,51 | 25,7 | 24,9 | - 0,8 | 25,7 | 24,9 | -0,8 |
 | aides spécifiques CNOUS |  | 48,78 | 41,87 | 6,91 | 48,78 | 47,34 | -1,44 | 48,78 | 47,3 | - 1,48 |
 | total |  | 2262,15 | 2229,8 | 32,35 | 2 235,7 | 2 191,01 | -44,69 | 2 221,18 | 2 207,7 | -18,67 |
-<!-- /tableau -->
 
-Source : Cour des comptes et données 2018 MESRI
+- **Source** : Cour des comptes et données 2018 MESRI
+<!-- /tableau -->
 
 <!-- p. 193 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 193 -->
@@ -3558,7 +3510,7 @@ Quant au 3ème objectif, « développer le suivi de la santé des étudiants » 
 ###### Annexe n° 11 : Les modalités de répartition des dotations aux opérateurs du programme 150
 
 <!-- tableau id=p195-t279 pages=195 -->
-Au cours des trois dernières années (2017-2019), les dotations des opérateurs ont été abondées des moyens nouveaux annuels suivants159 :
+- **Titre** : Au cours des trois dernières années (2017-2019), les dotations des opérateurs ont été abondées des moyens nouveaux annuels suivants159 :
 
 | en M€ | 2017 | 2018 | 2019 | En cumulé | Poids relatif |
 | --- | --- | --- | --- | --- | --- |
@@ -3581,9 +3533,9 @@ Au cours des trois dernières années (2017-2019), les dotations des opérateurs
 | Soutien déménagement Centrale Supélec au plateau de Saclay | 1 050 000 |  |  | 1 050 000 | 0,19% |
 | Soutien aux humanités numériques |  |  | 250 000 | 250 000 | 0,04% |
 | Total | 244 476 960 | 182 260 481 | 132 549 465 | 559 530 852 | 100% |
-<!-- /tableau -->
 
-Source : données MESRI complétées par la Cour
+- **Source** : données MESRI complétées par la Cour
+<!-- /tableau -->
 
 En 2019, les moyens nouveaux aux opérateurs ont été répartis selon les modalités suivantes :
 
@@ -3690,10 +3642,8 @@ Du point de vue technique, la marge de gestion est simplement la capacité du RP
 
 Au total, le RProg a ainsi redéployé 61 M€ d’AE et 66 M€ de CP soit moins de 1 % des crédits de la LFI.
 
-###### Utilisation des crédits non répartis :
-
 <!-- tableau id=p200-t450 pages=200 -->
-Utilisation des crédits non répartis :
+- **Titre** : Utilisation des crédits non répartis :
 
 |  | Montant à répartir 2019 › AE | Montant à répartir 2019 › CP |
 | --- | --- | --- |
@@ -3770,9 +3720,9 @@ Au sein des 25 M€ consacrés aux laboratoires, 5 M€ ont été destinés au �
 | ›› SMI - Soutien à la mobilité internationale | 100 000,00 € |
 | ›› Campus islamologie | 100 000,00 € |
 | TOTAL | 5 000 000,00 € |
-<!-- /tableau -->
 
-Source : DGRI
+- **Source** : DGRI
+<!-- /tableau -->
 
 -Une action de programme collaboratif menée dans le cadre de la collaboration franco-allemande (3 M€ par an - budget ANR - sur les projets de recherche en SHS).
 
@@ -3853,7 +3803,7 @@ Un complément de subvention au titre du RIFSEEP a été notifié à hauteur de 
 <!-- entete-page: 208 COUR DES COMPTES -->
 
 <!-- tableau id=p208-t220 pages=208 -->
-P 172 - RIFSEEP - Détail des notifications depuis 2017 (net de MER)
+- **Titre** : P 172 - RIFSEEP - Détail des notifications depuis 2017 (net de MER)
 
 |  | 2017 | 2018 | 2019 | Cumul 2017-2019 |
 | --- | --- | --- | --- | --- |
@@ -3879,7 +3829,7 @@ Le MESRI a participé au financement du surcout du CET supporté par les EPST à
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 209 -->
 
 <!-- tableau id=p209-t195 pages=209 -->
-P 172 – CET – Détail des notifications 2019
+- **Titre** : P 172 – CET – Détail des notifications 2019
 
 |  | 2019 |
 | --- | --- |
@@ -3962,10 +3912,8 @@ Le chiffrage ainsi opéré est approximatif pour deux raisons principales :
 
 Les chiffres détaillés sont ensuite agrégés par ministère responsable et distinguent les crédits budgétaires MIRES et les crédits budgétaires hors-MIRES (dont budgets annexes et comptes d’affectation spéciaux mais hors-PIA ; voir tableau synthétique ci-dessous).
 
-###### Estimation des crédits consacrés à des actions d’ESRI financées par les ministères de la MIRES en dehors du MESRI.
-
 <!-- tableau id=p214-t350 pages=214 -->
-Estimation des crédits consacrés à des actions d’ESRI financées par les ministères de la MIRES en dehors du MESRI.
+- **Titre** : Estimation des crédits consacrés à des actions d’ESRI financées par les ministères de la MIRES en dehors du MESRI.
 
 | Ministère responsable de la MIRES hors MESRI | Crédits MIRES exécutés en 2019 (en M€) | Crédits budgétaires 2019 hors-MIRES estimés (hors PIA, en M€) | Total (en M€) | Part des crédits totaux dans la MIRES (en %) |
 | --- | --- | --- | --- | --- |
@@ -3975,9 +3923,9 @@ Estimation des crédits consacrés à des actions d’ESRI financées par les mi
 | Agriculture | 342,3 | 67,8 | 410,1 | 83 % |
 | Économie | 836,8 | 14,0 | 850,8 | 98 % |
 | Total | 3 117,8 | 1 714,8 | 4 832,6 | 65 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données du tableau détaillé en annexe n°14. Le chiffre estimé correspond probablement à une estimation basse car les crédits consacrés à la recherche n’ont pas pu être chiffrés à travers les documents budgétaires ou estimés à partir des états financiers de certains opérateurs (Météo-France par exemple dans le périmètre du MTES).
+- **Source** : Cour des comptes, à partir des données du tableau détaillé en annexe n°14. Le chiffre estimé correspond probablement à une estimation basse car les crédits consacrés à la recherche n’ont pas pu être chiffrés à travers les documents budgétaires ou estimés à partir des états financiers de certains opérateurs (Météo-France par exemple dans le périmètre du MTES).
+<!-- /tableau -->
 
 On remarque, en termes de crédits totaux, que seulement deux-tiers des actions d’ESRI des ministères hors-MESRI sont bien dans la MIRES.
 
@@ -3988,10 +3936,8 @@ Les deux cas les plus problématiques concerne les ministères des Armées et de
 
 À un niveau d’analyse plus qualitatif, on note, en croisant les enseignements du corps de texte et du tableau détaillé ci-dessous, que le programme 144 du ministère des Armées entretien des liens étroits avec le programme 192 porté par le MINEFI (co-gestion du dispositif RAPID et co-financement de l’IPP). Le programme 192 finance conjointement avec le programme 134, ainsi que le PIA171, les pôles de compétitivité.
 
-###### Revue des principales actions d’ESRI financées sur les budgets de l’État (budget général, budget annexes et comptes spéciaux) en dehors de la MIRES et du PIA.
-
 <!-- tableau id=p215-t379 pages=215 -->
-Revue des principales actions d’ESRI financées sur les budgets de l’État (budget général, budget annexes et comptes spéciaux) en dehors de la MIRES et du PIA.
+- **Titre** : Revue des principales actions d’ESRI financées sur les budgets de l’État (budget général, budget annexes et comptes spéciaux) en dehors de la MIRES et du PIA.
 
 | Mission (rattachement) | Programme | Action, sous-action ou dispositif | Nature des actions | Crédits 2019 et sources associées |
 | --- | --- | --- | --- | --- |
@@ -4117,10 +4063,8 @@ Le tableau ci-après présente l’évolution des enveloppes de crédits des PIA
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
 
-###### Évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
-
 <!-- tableau id=p222-t206 pages=222 -->
-Évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
+- **Titre** : Évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
 
 | Programme support de l'ouverture des crédits | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4139,9 +4083,9 @@ Le tableau ci-après présente l’évolution des enveloppes de crédits des PIA
 | + |  |  |  |  |  |  |  |  |  | 1 009 |
 | Sous-total PIA 2 | - | - | - | - | 4 984 | 5 185 | 5 250 | 5 250 | 5 300 | 5 321 |
 | Total PIA | 21 900 | 21 900 | 22 227 | 22 190 | 27 359 | 27 560 | 27 728 | 27 728 | 27 778 | 27 799 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le rapport annexé au PLF 2020 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
+- **Source** : Cour des comptes, d’après le rapport annexé au PLF 2020 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
+<!-- /tableau -->
 
 ###### 2. Les redéploiements et rétablissements de crédits
 
@@ -4160,10 +4104,8 @@ Le tableau ci-après fournit les données d’exécution disponibles au 31/10/20
 
 La ressource mobilisable est constituée des dotations consommables (DC) et intérêts de dotations non consomptibles (DNC), calculés sur toute la durée de vie des programmes selon des taux fixés à l’entrée en vigueur de chaque PIA. Le taux de conventionnement, rapporté à la ressource mobilisable correspond aux conventions passées par les opérateurs (principalement l'ANR) avec les porteurs et partenaires. Les décaissements, dont le taux est rapporté à la ressource mobilisable, sont présentés hors transferts de DNC.
 
-###### Suivi financier des PIA 1&2 (MIRES, en M€)
-
 <!-- tableau id=p223-t342 pages=223 -->
-Suivi financier des PIA 1&2 (MIRES, en M€)
+- **Titre** : Suivi financier des PIA 1&2 (MIRES, en M€)
 
 |  | Ressource DC + iDNC | Conventionné DC + iDNC | Total Décaissements hors DNC | % Décaissements / Ressource |
 | --- | --- | --- | --- | --- |
@@ -4183,9 +4125,9 @@ Suivi financier des PIA 1&2 (MIRES, en M€)
 | MESRI | 4 0938,82 | 3 697 ,52 | 3 238, 665 | 79 % |
 | Total PIA MIRES | 17 343,33 | 15 306,93 | 12 607,40 | 73 % |
 | Campus PFE | 1 493,83 | 705,88 | 1 322,19 | 89 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du MESRI. Note : Données au 31 octobre 2019.
+- **Source** : Cour des comptes d’après des données du MESRI. Note : Données au 31 octobre 2019.
+<!-- /tableau -->
 
 Sur la période 2010-2019, hors Campus PFE, la moyenne des décaissements sur ressource mobilisable des actions PIA 1 et 2 relevant de la MIRES tous ministères confondus, s’élève à environ 1,3 Md€, étant précisé que cette moyenne recouvre de fortes variations annuelles liées au rythme particulier de montée en charge des différents projets financés. Sur la période 2015-2019, cette moyenne peut être estimée à environ 1,5 Md€.
 
@@ -4230,10 +4172,8 @@ Au sein du P 423 Accélération de la modernisation des entreprises, deux types 
 
 - les actions relatives à l’aide et à la modernisation des entreprises (hors- innovation), souvent plus éloignées des écosystèmes précités, pour un total de 217 M€ en 2019. Le recensement et le chiffrage de ces actions au titre de 2019 est précisé dans le tableau ci-après. Conformément à l’esprit de l’article 7 de la LOLF qui prévoit un regroupement des actions et programmes au sein de politiques cohérentes, les actions d’innovation devraient relever de la MIRES tandis que les actions d’aide et de modernisation des entreprises auraient vocation à s’inscrire dans la mission Économie.
 
-###### Typologie et chiffrage des actions du programme 423 du PIA.
-
 <!-- tableau id=p226-t431 pages=226-227 -->
-Typologie et chiffrage des actions du programme 423 du PIA.
+- **Titre** : Typologie et chiffrage des actions du programme 423 du PIA.
 
 | Action | Éléments pour justifier du caractère innovant de l’action | Catégorie | CP 2019 versés (post LFR ; en M€) |
 | --- | --- | --- | --- |
@@ -4271,9 +4211,9 @@ Typologie et chiffrage des actions du programme 423 du PIA.
 | --- | --- | --- | --- |
 | Fonds à l'internationalisation des PME |  | Hors-innovation | 0,0 |
 | Grands défis | Le PLF 2019 évoque notamment la technologie « blockchain » | Innovation | 0,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du SGPI et l’analyse du PLF 2019
+- **Source** : Cour des comptes, d’après les données du SGPI et l’analyse du PLF 2019
+<!-- /tableau -->
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
@@ -4321,10 +4261,8 @@ Concernant le programme 231, par convention en date du 23 juillet 2008, l’Éta
 
 Sur les 15 dépenses fiscales de la MIRES, 8 ont un chiffrage dont la fiabilité est considérée comme « ordre de grandeur » ou n’est pas précisé197, 7 ne sont pas bornées, 4 ont une incidence budgétaire qui prend fin en 2019.
 
-###### Principales caractéristiques des dépenses fiscales de la MIRES
-
 <!-- tableau id=p233-t286 pages=233 -->
-Principales caractéristiques des dépenses fiscales de la MIRES
+- **Titre** : Principales caractéristiques des dépenses fiscales de la MIRES
 
 |  |
 | --- |
@@ -4364,10 +4302,8 @@ Source : Cour des comptes d’après le Voies et Moyens T2
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
 
-###### Nombre de bénéficiaires de dépenses fiscales de la mission MIRES.
-
 <!-- tableau id=p234-t206 pages=234 -->
-Nombre de bénéficiaires de dépenses fiscales de la mission MIRES.
+- **Titre** : Nombre de bénéficiaires de dépenses fiscales de la mission MIRES.
 
 | N° | Intitulé de la dépense fiscale | Nbre bénéficiaires |
 | --- | --- | --- |
@@ -4386,9 +4322,9 @@ Nombre de bénéficiaires de dépenses fiscales de la mission MIRES.
 | › 320139 | Taxation au taux réduit des plus-values à long-terme provenant de produits de cessions et de concessions de brevets (art 219-1-a quater CGI) | non déterminé |
 | 230504 | Exonération des plus-values de cession (art 40 sexies 2ème et 3ème alinéas CGI) | non déterminé |
 | 300201 | exonération des revenus patrimoniaux des établissement publics scientifiques, d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers (art 206-5 CGI) | non déterminé |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Voies et Moyens T2
+- **Source** : Cour des comptes d’après Voies et Moyens T2
+<!-- /tableau -->
 
 <!-- p. 235 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 235 -->

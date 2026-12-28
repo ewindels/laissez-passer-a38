@@ -150,10 +150,8 @@ Ce rapport analyse l’exécution budgétaire, les grandes composantes de la dé
 
 ### 1.1 La programmation initiale des crédits
 
-##### Tableau n° 1 : La programmation initiale des crédits en 2019
-
 <!-- tableau id=p010-t261 pages=10 -->
-Tableau n° 1 : La programmation initiale des crédits en 2019
+- **Titre** : Tableau n° 1 : La programmation initiale des crédits en 2019
 
 | En M€ en CP | P119 | P122 | TOTAL RCT |
 | --- | --- | --- | --- |
@@ -166,9 +164,9 @@ Tableau n° 1 : La programmation initiale des crédits en 2019
 | Economies non reconductibles |  |  | - |
 | Economies structurelles |  |  | - |
 | LFI 2019 | 3 166,04 | 272,84 | 3 438,88 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 En programmation initiale, la mission présente une baisse budgétaire de plus de 6 % par rapport à 2018. Cette baisse est due à la diminution des crédits du programme 119 (- 7 %), les crédits du programme 122 ayant progressé de 9 %.
 
@@ -189,10 +187,8 @@ La compensation financière résultant, pour la région Grand Est, de la mise en
 
 ### 1.2 La gestion des crédits et sa régularité
 
-##### Tableau n° 2 : Des crédits initiaux aux crédits consommés 2019
-
 <!-- tableau id=p011-t479 pages=11-12 -->
-Tableau n° 2 : Des crédits initiaux aux crédits consommés 2019
+- **Titre** : Tableau n° 2 : Des crédits initiaux aux crédits consommés 2019
 
 | En M€ | Programme 119 › AE | Programme 119 › CP | Programme 122 › AE | Programme 122 › CP | Total mission RCT › AE | Total mission RCT › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -427,18 +423,16 @@ Plusieurs mouvements de fongibilité interne ont permis de financer les besoins 
 
 #### 1.2.5 L’exécution des crédits
 
-##### Tableau n° 3 : Évolution des crédits exécutés de la mission entre 2015 et 2019
-
 <!-- tableau id=p022-t491 pages=22 -->
-Tableau n° 3 : Évolution des crédits exécutés de la mission entre 2015 et 2019
+- **Titre** : Tableau n° 3 : Évolution des crédits exécutés de la mission entre 2015 et 2019
 
 | en M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2016/2015 | 2017/2016 | 2018/2017 | 2019/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 3 005,20 | 3 726,60 | 4 372,70 | 3 772,20 | 3 957,64 | 24% | 17% | -14% | 5% |
 | CP | 2 738,00 | 2 747,60 | 3 389,00 | 3 571,80 | 3 439,61 | 0% | 23% | 5% | -4% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Entre 2019 et 2018, la consommation de crédits a augmenté en AE (+ 5 %) et a diminué en CP (- 4 %).
 
@@ -491,10 +485,8 @@ Ces évolutions s’expliquent notamment par :
 
 ### 1.3 L’évolution de la dépense
 
-##### Tableau n° 4 : Comparaison LPFP-exécution 2019
-
 <!-- tableau id=p025-t236 pages=25 -->
-Tableau n° 4 : Comparaison LPFP-exécution 2019
+- **Titre** : Tableau n° 4 : Comparaison LPFP-exécution 2019
 
 | En CP (Md€) | 2019 |
 | --- | --- |
@@ -506,9 +498,9 @@ Tableau n° 4 : Comparaison LPFP-exécution 2019
 | Contribution de la mission au CAS pensions (e) | 0,00 |
 | Exécution 2019 hors fonds de concours et pensions (II = c-d-e) | 3,49 |
 | Ecart Exécution-LPFP (III=I-II) | -0,05 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 ##### Graphique n° 4 : Exécution 2018-2019 en AE et en CP (en M€)
 
@@ -543,29 +535,25 @@ CP doit être considéré comme un point majeur de vigilance pour les administra
 
 La couverture de ces engagements fait l’objet d’un échéancier jusqu’à 2022 inclus, présenté dans le PAP 2020 et défini en fonction du taux de décaissement prévisionnel des dotations.
 
-##### Tableau n° 5 : Programme 119
-
 <!-- tableau id=p028-t274 pages=28 -->
-Tableau n° 5 : Programme 119
+- **Titre** : Tableau n° 5 : Programme 119
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion posterieurs au RAP 2018 | AE LFI 2019+ reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 3 712 343 161 € | 0€ | 3 779 980 339 € | 3 289 824 172 € | 4 202 499 328 € |
+
+- **Source** : projet annuel de performance 2020
 <!-- /tableau -->
 
-Source : projet annuel de performance 2020
-
-##### Tableau n° 6 : Programme 122
-
 <!-- tableau id=p028-t484 pages=28 -->
-Tableau n° 6 : Programme 122
+- **Titre** : Tableau n° 6 : Programme 122
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion posterieurs au RAP 2018 | AE LFI 2019+ reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 195 250 499 € | 0€ | 327 847 014 € | 303 105 682 € | 152 636 069 € |
-<!-- /tableau -->
 
-Source : projet annuel de performance 2020
+- **Source** : projet annuel de performance 2020
+<!-- /tableau -->
 
 L’augmentation des engagements non couverts nécessite une attention toute particulière pour assurer la soutenabilité budgétaire de la mission. Les efforts engagés par la DGCL, en lien avec ladirection du budget, pour mieux évaluer les rythmes de décaissement en fonction des différentes dotations et connaître les projets retenus sont à conforter.
 
@@ -664,10 +652,8 @@ Recommandation n°2 : Regrouper les crédits de fonctionnement et d’investisse
 
 ### 2.1 Des dépenses de guichet en grande majorité
 
-##### Tableau n° 7 : Répartition des dépenses de la mission RCT en 2018 et 2019
-
 <!-- tableau id=p034-t237 pages=34 -->
-Tableau n° 7 : Répartition des dépenses de la mission RCT en 2018 et 2019
+- **Titre** : Tableau n° 7 : Répartition des dépenses de la mission RCT en 2018 et 2019
 
 | en M€ | + | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -680,9 +666,9 @@ Tableau n° 7 : Répartition des dépenses de la mission RCT en 2018 et 2019
 |  | Dépenses de guichet | 2 194,3 | 2 187,5 | 2 194,3 | 2 187,5 | 1 888,7 | 1 853,9 |
 | MISSION | Dépenses discrétionnaires | 1 236,5 | 1 384,2 | 1 236,5 | 1 384,2 | 1 447,7 | 1 483,2 |
 | RCT | Total des dépenses d'intervention | 3 430,7 | 3 571,7 | 3 430,7 | 3 571,7 | 3 336,4 | 3 337,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCL
+- **Source** : Cour des comptes d’après données DGCL
+<!-- /tableau -->
 
 La mission RCT regroupe majoritairement (54 %) des dépenses de guichet pour lesquelles le responsable de programme ne dispose pas de marge de manœuvre.
 
@@ -697,10 +683,8 @@ En revanche, certaines dépenses sont davantage discrétionnaires même si elles
 
 Pour leur part, les dépenses exceptionnelles de la mission évoluent de la manière suivante :
 
-##### Tableau n° 8 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
-
 <!-- tableau id=p035-t362 pages=35 -->
-Tableau n° 8 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
+- **Titre** : Tableau n° 8 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
 
 | P. 122 › M€ | Communes en difficulté › AE | Communes en difficulté › CP | Calamités publiques › AE | Calamités publiques › CP | TDIL › AE | TDIL › CP | Restructurations Défense › AE | Restructurations Défense › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -710,9 +694,9 @@ Tableau n° 8 : Programmation et exécution de certaines aides exceptionnelles a
 | Crédits disponibles 2019 | 2,96 | 2,96 | 68,0 | 36,3 | 0,0 | 43,4 | 0,2 | 0,2 |
 | Exécution 2019 | 2,96 | 2,96 | 47,4 | 30,5 | 0,0 | 38,9 | 0,2 | 0,2 |
 | LFI 2020 | 2,0 | 2,0 | 40,0 | 30,0 |  | 18,9 |  |  |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Globalement, au sein de la mission, la diminution des dépenses de guichet10 et l’augmentation des dépenses discrétionnaires11 traduit une profonde modification du mode opératoire en matière de concours aux collectivités locales, qui semble vertueuse.
 
@@ -727,10 +711,8 @@ Le montant d’AE ouvertes concernant les concours à l’investissement local e
 
 En revanche, les crédits exécutés ont poursuivi leur croissance en 2019 (1,4 Md€ en 2019 contre 1,3 Md€ en 2018, 0,9 Md€ en 2017 et 0,7 Md€ en 2017). Ces concours représentent désormais près de la moitié des crédits de la mission. Leur croissance conjuguée à la stabilisation des AE permet en 2019 un léger rattrapage de la consommation des CP de ces dotations.
 
-##### Tableau n° 9 : Crédits en AE et CP dédiés aux DETR, DPV et DSIL, en M€
-
 <!-- tableau id=p036-t392 pages=36 -->
-Tableau n° 9 : Crédits en AE et CP dédiés aux DETR, DPV et DSIL, en M€
+- **Titre** : Tableau n° 9 : Crédits en AE et CP dédiés aux DETR, DPV et DSIL, en M€
 
 |  | DETR › AE | DETR › CP | DPV › AE | DPV › CP | DSIL › AE | DSIL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -746,9 +728,9 @@ Tableau n° 9 : Crédits en AE et CP dédiés aux DETR, DPV et DSIL, en M€
 | LFI 2019 | 1 046 | 807 | 150 | 111 | 570 | 503,5 |
 | Crédits disponibles 2019 | 1 046 | 807 | 150 | 111 | 570 | 503,5 |
 | Exécuté 2019 | 1027 | 816 | 150 | 120 | 572 | 435 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 On observe que le montant ouvert en LFI pour 2019 pour la DSIL est inférieur à 2018. Le besoin de CP a été estimé à partir d’un échéancier fondé sur les taux de consommation de la DSIL sur les années 2016-2017 mais également en référence au rythme de consommation de la DETR, le rythme de consommation de ces deux dotations devant converger. Si le taux de réalisation de ces crédits montre une certaine amélioration de la prévision en CP, l’importance des restes à payer au titre de tous les exercices précédents nécessite la poursuite de ces efforts de prévision.
 
@@ -855,7 +837,7 @@ La recommandation formulée dans la NEB de 2018 est donc réitérée et précis�
 Recommandation n°5 : Préciser les indicateurs de performance adaptés à chaque type de dotation (DSIL, DSID) en vérifiant que les financements accordés évitent une concentration exagérée ou un saupoudrage qui feraient perdre leur caractère déterminant dans la décision d'investir des collectivités bénéficiaires.
 
 <!-- tableau id=p042-t323 pages=42 -->
-Pour l’année 2019, les résultats, en augmentation par rapport à 2017, sont conformes à la cible, dont il convient de souligner qu’elle a été abaissée de 5 % entre 2017 et 2018.
+- **Titre** : Pour l’année 2019, les résultats, en augmentation par rapport à 2017, sont conformes à la cible, dont il convient de souligner qu’elle a été abaissée de 5 % entre 2017 et 2018.
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cible › 2018 | Cible › 2019 | Résultats › 2017 | Résultats › 2018 | Résultats › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,10 +912,8 @@ Recommandation n°5 : (précisée) Préciser les indicateurs de performance adap
 
 MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 47
 
-#### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p047-t202 pages=47 -->
-Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -945,7 +925,7 @@ Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 48 -->
 
 <!-- tableau id=p048-t177 pages=48 -->
-48 COUR DES COMPTES
+- **Titre** : 48 COUR DES COMPTES
 
 |  |  | la direction du numérique du ministère de l’intérieur (DNUM) a conduit au regroupement d’une partie des crédits informatiques. La DGCL maintient cependant son opposition au motif que ces crédits sont liés au financement des comités de représentation des élus locaux. La recommandation est donc maintenue. |  |
 | --- | --- | --- | --- |
@@ -994,7 +974,7 @@ Source : CBCM
 <!-- p. 52 -->
 
 <!-- tableau id=p052-t177 pages=52 -->
-52 COUR DES COMPTES
+- **Titre** : 52 COUR DES COMPTES
 
 |  |  |  |
 | --- | --- | --- |
@@ -1018,7 +998,7 @@ Source : CBCM
 <!-- p. 53 -->
 
 <!-- tableau id=p053-t176 pages=53 -->
-MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 53
+- **Titre** : MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 53
 
 |  |  |  |
 | --- | --- | --- |
@@ -1044,10 +1024,8 @@ MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 53
 
 54 COUR DES COMPTES
 
-#### PROGRAMME N° 122 : CONCOURS SPECIFIQUES ET ADMINISTRATION
-
 <!-- tableau id=p054-t229 pages=54 -->
-PROGRAMME N° 122 : CONCOURS SPECIFIQUES ET ADMINISTRATION
+- **Titre** : PROGRAMME N° 122 : CONCOURS SPECIFIQUES ET ADMINISTRATION
 
 | BOP 122 SEC : Aides exceptionnelles aux collectivités territoriales › 122-01 : Aides exceptionnelles aux collectivités territoriales | LFI 2019 | Crédits consommés au 31/12/2019 |
 | --- | --- | --- |
@@ -1069,7 +1047,7 @@ PROGRAMME N° 122 : CONCOURS SPECIFIQUES ET ADMINISTRATION
 <!-- p. 55 -->
 
 <!-- tableau id=p055-t177 pages=55 -->
-MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 55
+- **Titre** : MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 55
 
 | 122-04 Dotation Outre-mer | + | LFI 2019 | Crédits consommés au 31/12/2019 |
 | --- | --- | --- | --- |
@@ -1094,7 +1072,7 @@ MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 55
 <!-- p. 56 -->
 
 <!-- tableau id=p056-t176 pages=56 -->
-56 COUR DES COMPTES
+- **Titre** : 56 COUR DES COMPTES
 
 |  |  |  |
 | --- | --- | --- |
@@ -1152,7 +1130,7 @@ MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 57
 <!-- p. 59 -->
 
 <!-- tableau id=p059-t176 pages=59 -->
-MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 59
+- **Titre** : MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 59
 
 |  |  |  |
 | --- | --- | --- |
@@ -1176,7 +1154,7 @@ MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 59
 <!-- p. 60 -->
 
 <!-- tableau id=p060-t176 pages=60 -->
-60 COUR DES COMPTES
+- **Titre** : 60 COUR DES COMPTES
 
 | 119-06 : Dotation générale de décentralisation concours particuliers | LFI 2019 | Crédits consommés au 31/12/2019 |
 | --- | --- | --- |
@@ -1198,7 +1176,7 @@ BOP 122 SEC : Aides exceptionnelles  aux collectivités territoriales
 <!-- p. 61 -->
 
 <!-- tableau id=p061-t176 pages=61 -->
-MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 61
+- **Titre** : MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 61
 
 | 122-01 : Aides exceptionnelles aux collectivités territoriales | LFI 2019 | Crédits consommés au 31/12/2019 |
 | --- | --- | --- |
@@ -1221,7 +1199,7 @@ MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 61
 <!-- p. 62 -->
 
 <!-- tableau id=p062-t177 pages=62 -->
-62 COUR DES COMPTES
+- **Titre** : 62 COUR DES COMPTES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1247,7 +1225,7 @@ MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 61
 <!-- p. 63 -->
 
 <!-- tableau id=p063-t176 pages=63 -->
-MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 63
+- **Titre** : MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 63
 
 |  |  |  |
 | --- | --- | --- |

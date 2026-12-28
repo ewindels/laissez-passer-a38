@@ -693,7 +693,7 @@ La progression de l’âge moyen à la maternité se reflète dans l’analyse d
 <!-- entete-page: — 34 — -->
 
 <!-- tableau id=p034-t099 pages=34 -->
-TAUX DE FÉCONDITÉ PAR GROUPE D’ÂGE DEPUIS 2010 (NOMBRE DE NAISSANCES POUR 100 FEMMES DE CHAQUE GROUPE D’ÂGE)
+- **Titre** : TAUX DE FÉCONDITÉ PAR GROUPE D’ÂGE DEPUIS 2010 (NOMBRE DE NAISSANCES POUR 100 FEMMES DE CHAQUE GROUPE D’ÂGE)
 
 | Année | 15-24 ans | 25-29 ans | 30-34 ans | 35-39 ans | 40-50 ans |
 | --- | --- | --- | --- | --- | --- |
@@ -705,9 +705,9 @@ TAUX DE FÉCONDITÉ PAR GROUPE D’ÂGE DEPUIS 2010 (NOMBRE DE NAISSANCES POUR 1
 | 2022 | 2,0 | 9,9 | 12,3 | 7,1 | 1 |
 | 2023 | 1,9 | 9,1 | 11,3 | 6,7 | 0,9 |
 | 2024 | 1,9 | 8,8 | 11,1 | 6,7 | 1 |
-<!-- /tableau -->
 
-Source : INSEE.
+- **Source** : INSEE.
+<!-- /tableau -->
 
 iv.   La diminution du nombre total d’enfants par femme
 
@@ -895,7 +895,7 @@ Les résultats de la consultation citoyenne lancée par la mission d’informati
 NOMBRE IDÉAL D’ENFANT DANS UNE FAMILLE ET NOMBRE D’ENFANTS SOUHAITÉ
 
 <!-- tableau id=p046-t468 pages=46 -->
-À TITRE PERSONNEL (CONSULTATION CITOYENNE, ASSEMBLÉE NATIONALE)
+- **Titre** : À TITRE PERSONNEL (CONSULTATION CITOYENNE, ASSEMBLÉE NATIONALE)
 
 |  | Nombre idéal d’enfant dans une famille (% de répondants) | Nombre d’enfants souhaité à titre personnel (% de répondants) |
 | --- | --- | --- |
@@ -2025,7 +2025,7 @@ Malgré une amélioration par rapport aux années 2000, la fécondité reste don
 ÉVOLUTION DE L’INDICE CONJONCTUREL DE FÉCONDITÉ EN HONGRIE
 
 <!-- tableau id=p105-t258 pages=105 -->
-ENTRE 2004 ET 2024
+- **Titre** : ENTRE 2004 ET 2024
 
 | Année | Indice de fécondité |
 | --- | --- |
@@ -2050,9 +2050,9 @@ ENTRE 2004 ET 2024
 | 2022 | 1,55 |
 | 2023 | 1,51 |
 | 2024 | 1,39 |
-<!-- /tableau -->
 
-Source : Bureau des statistiques hongrois.
+- **Source** : Bureau des statistiques hongrois.
+<!-- /tableau -->
 
 La hausse constatée à partir de 2011 correspond à une période de politiques familiales intensives : allocations, avantages fiscaux, soutien au logement. Face à la stabilisation de l’ICF amorcée en 2021, le gouvernement hongrois a choisi de renforcer encore son dispositif, avec l’adoption de nombreuses mesures en 2024 et 2025 :
 
@@ -2635,8 +2635,9 @@ Parlement un rapport récapitulant les dépenses de l'État, des collectivités 
 
 ESTIMATION DU MONTANT DES DÉPENSES PUBLIQUES DE TOUTE NATURE CONSACRÉ À
 
-<!-- tableau id=p132-t109 pages=132 unite="(en milliards d’euros)" -->
-LA POLITIQUE FAMILIALE EN FRANCE DANS LA PÉRIODE ACTUELLE
+<!-- tableau id=p132-t109 pages=132 -->
+- **Titre** : LA POLITIQUE FAMILIALE EN FRANCE DANS LA PÉRIODE ACTUELLE
+- **Unité** : (en milliards d’euros)
 
 |  |  |
 | --- | --- |
@@ -2659,9 +2660,9 @@ LA POLITIQUE FAMILIALE EN FRANCE DANS LA PÉRIODE ACTUELLE
 | Droits familiaux de retraite (10) | 24,9 |
 | Charges de gestion de la branche famille (11) | 2,9 |
 | TOTAL | 109 |
-<!-- /tableau -->
 
-Source : Calculs de la mission d’information.
+- **Source** : Calculs de la mission d’information.
+<!-- /tableau -->
 
 Ce recensement n’inclut pas les dépenses de l’aide sociale à l’enfance des départements, chiffré à environ 7,5 milliards d’euros dans le compte de l’enfance de la DREES, ni les aides spécifiques versées au titre du handicap de l’enfant, mais fait le choix d’intégrer la conjugalisation de l’impôt sur le revenu ainsi que la prime de Noël qui, à compter de 2026, sera exclusivement destinée aux ménages avec enfants.
 
@@ -3211,7 +3212,7 @@ Le dispositif n’a en réalité que très partiellement atteint ses objectifs :
 En France, le congé parental d’éducation, bien que n’étant pas soumis à condition de ressources, présente des conditions d’indemnisation parmi les moins favorables des pays de l’OCDE, du fait du caractère forfaitaire de la PREPARE.
 
 <!-- tableau id=p153-t454 pages=153 -->
-MONTANTS DE LA PREPARE AU 1ER AVRIL 2025 SELON LA QUOTITÉ DE TRAVAIL
+- **Titre** : MONTANTS DE LA PREPARE AU 1ER AVRIL 2025 SELON LA QUOTITÉ DE TRAVAIL
 
 | Activité | Montants mensuels |
 | --- | --- |
@@ -4234,7 +4235,7 @@ Les tableaux suivants illustrent de façon simplifiée le scenario de référenc
 PRESTATIONS FAMILIALES ATTRIBUÉES EN FONCTION
 
 <!-- tableau id=p198-t146 pages=198 -->
-DU NOMBRE D'ENFANTS À CHARGE AUJOURD’HUI
+- **Titre** : DU NOMBRE D'ENFANTS À CHARGE AUJOURD’HUI
 
 | Condition | Prestations attribuées |
 | --- | --- |
@@ -4244,7 +4245,7 @@ DU NOMBRE D'ENFANTS À CHARGE AUJOURD’HUI
 <!-- /tableau -->
 
 <!-- tableau id=p198-t348 pages=198 -->
-PRESTATIONS FAMILIALES ATTRIBUÉES EN FONCTION DU NOMBRE D'ENFANTS À CHARGE APRÈS INSTAURATION DU VFU
+- **Titre** : PRESTATIONS FAMILIALES ATTRIBUÉES EN FONCTION DU NOMBRE D'ENFANTS À CHARGE APRÈS INSTAURATION DU VFU
 
 | Condition | Prestations attribuées |
 | --- | --- |
@@ -4638,16 +4639,16 @@ Sur la base des informations figurant dans l’étude d’impact de l’article 
 ESTIMATION DES TAUX DE RECOURS AU CPU TROIS ANS
 
 <!-- tableau id=p215-t154 pages=215 -->
-APRÈS L’ENTRÉE EN VIGUEUR DE LA RÉFORME
+- **Titre** : APRÈS L’ENTRÉE EN VIGUEUR DE LA RÉFORME
 
 | Conditions d’indemnisation | Taux de recours estimé pour les pères | Taux de recours estimé pour les mères |
 | --- | --- | --- |
 | Quatre mois rémunérés à 70 % du salaire net antérieur dans la limite du plafond de la sécurité sociale | 25 % | 65 % |
 | › Six mois rémunérés à 50 % du salaire net antérieur dans la limite d’un plafond fixé à 1 500 euros | 8 % | 35 % |
 | › Période rémunérée forfaitairement (environ 500 euros/mois) jusqu’aux trois ans de l’enfant | 5 % | 25 % |
-<!-- /tableau -->
 
-Source : mission d’information, d’après les données de l’annexe 9 du PLFSS pour 2026.
+- **Source** : mission d’information, d’après les données de l’annexe 9 du PLFSS pour 2026.
+<!-- /tableau -->
 
 Une réflexion pour une évolution vers une obligation de partage minimal entre les deux parents pourra éventuellement être menée en fonction des taux de recours effectifs des pères et des mères.
 
@@ -6621,9 +6622,9 @@ Le premier obstacle pour l’ensemble des répondants, avec 42,34 % des femmes e
 | Une expérience difficile de la parentalité | 596 | 3,73 % | 89 | 2,48 % |
 | Votre âge | 749 | 4,69 % | 298 | 8,30 % |
 | Total général | 15958 | 100 % | 3 588 | 100 % |
-<!-- /tableau -->
 
-Source : mission d’information à partir des données de la consultation publique. Nota : le total de répondants féminins et masculins ne correspond pas au total des 19 583 répondants ayant répondu à cette question, ce tableau ne comptabilisant pas les répondants n’ayant pas spécifié leur sexe.
+- **Source** : mission d’information à partir des données de la consultation publique. Nota : le total de répondants féminins et masculins ne correspond pas au total des 19 583 répondants ayant répondu à cette question, ce tableau ne comptabilisant pas les répondants n’ayant pas spécifié leur sexe.
+<!-- /tableau -->
 
 Des différences notables apparaissent également selon le niveau de revenu.
 
@@ -6647,9 +6648,9 @@ La réponse « La difficulté à concilier vie professionnelle et familiale » c
 | ›› Expérience difficile parentalité | 5,95 % | 4,66 % | 4,07 % | 3,79 % | 3,42 % | 2,97 % |
 | ›› Votre âge | 8,33 % | 3,94 % | 4,51 % | 4,28 % | 5,63 % | 6,05 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : mission d’information à partir des données de la consultation publique. Note de lecture : 9,52 % des personnes gagnant moins de 1 000 euros par foyer, ayant répondu à cette question, ont classé « Des raisons de santé » en premier rang parmi les freins à avoir un enfant supplémentaire.
+- **Source** : mission d’information à partir des données de la consultation publique. Note de lecture : 9,52 % des personnes gagnant moins de 1 000 euros par foyer, ayant répondu à cette question, ont classé « Des raisons de santé » en premier rang parmi les freins à avoir un enfant supplémentaire.
+<!-- /tableau -->
 
 <!-- p. 321 -->
 <!-- entete-page: — 321 — -->
@@ -6742,7 +6743,7 @@ Source : mission d’information à partir des données de la consultation publi
 <!-- entete-page: — 324 — -->
 
 <!-- tableau id=p324-t102 pages=324 -->
-Le tableau ci-après montre la corrélation entre ressources financières et appropriation des dispositifs d’aide à la parentalité.
+- **Titre** : Le tableau ci-après montre la corrélation entre ressources financières et appropriation des dispositifs d’aide à la parentalité.
 
 | Catégorie | < 1 000 euros | 1 000– 1 500 euros | 1 500– 3 000 euros | 3 000– 4 500 euros | 4 500– 6 000 euros | > 6 000 euros |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6751,9 +6752,9 @@ Le tableau ci-après montre la corrélation entre ressources financières et app
 | › Je connais bien même si je n’en bénéficie pas | 25,27 % | 29,33 % | 26,67 % | 28,02 % | 33,47 % | 37,21 % |
 | › Je ne savais pas que cela existait | 11,26 % | 7,30 % | 5,58 % | 3,01 % | 2,82 % | 2,43 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : mission d’information à partir des données de la consultation publique.
+- **Source** : mission d’information à partir des données de la consultation publique.
+<!-- /tableau -->
 
 G5Q04 : Si vous êtes bénéficiaire d’une ou plusieurs de ces aides, quel regard portez-vous sur le système mis en place pour alléger la charge financière liée à l’arrivée et à l’éducation d’un enfant ?
 
@@ -6817,7 +6818,7 @@ Source : mission d’information à partir des données de la consultation publi
 Au total, 27 477 participants ont répondu à cette question.
 
 <!-- tableau id=p325-t491 pages=325 -->
-Le tableau ci-après montre que la méconnaissance des avantages en matière de retraite décroît en fonction de l’âge des répondants.
+- **Titre** : Le tableau ci-après montre que la méconnaissance des avantages en matière de retraite décroît en fonction de l’âge des répondants.
 
 | Catégorie | Entre 18 et 24 ans | Entre 25 et 34 ans | Entre 35 et 44 ans | Entre 45 et 54 ans | 55 ans et plus |
 | --- | --- | --- | --- | --- | --- |
@@ -6825,9 +6826,9 @@ Le tableau ci-après montre que la méconnaissance des avantages en matière de 
 | › Je connais bien | 6,94 % | 7,87 % | 8,66 % | 13,70 % | 46,08 % |
 | › Je ne savais pas que cela existait | 55,42 % | 48,55 % | 41,30 % | 28,62 % | 10,87 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : mission d’information à partir des données de la consultation publique.
+- **Source** : mission d’information à partir des données de la consultation publique.
+<!-- /tableau -->
 
 <!-- p. 326 -->
 <!-- entete-page: — 326 — -->
@@ -6925,7 +6926,7 @@ Source : mission d’information à partir des données de la consultation publi
 <!-- entete-page: — 328 — -->
 
 <!-- tableau id=p328-t102 pages=328 -->
-La proportion des répondants à cette question dans chaque catégorie de revenu est la suivante :
+- **Titre** : La proportion des répondants à cette question dans chaque catégorie de revenu est la suivante :
 
 |  |
 | --- |
@@ -6952,7 +6953,7 @@ La proportion des répondants à cette question dans chaque catégorie de revenu
 Source : mission d’information à partir des données de la consultation publique.
 
 <!-- tableau id=p328-t237 pages=328 -->
-Le tableau ci-après retrace la répartition des réponses par catégorie de revenu.
+- **Titre** : Le tableau ci-après retrace la répartition des réponses par catégorie de revenu.
 
 | Catégorie | < 1 000 euros | 1 000– 1 500 euros | 1 500– 3 000 eur os | 3 000– 4 500 euros | 4 500– 6 000 euros | > 6 000 euros |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6963,9 +6964,9 @@ Le tableau ci-après retrace la répartition des réponses par catégorie de rev
 | › Soutien financier direct plus important | 18,6 % | 22,6 % | 12,6 % | 9,8 % | 5,7 % | 5,7 % |
 | ›› Aucune | 11,5 % | 10,5 % | 10,4 % | 6,4 % | 8,6 % | 5,7 % |
 | › Meilleure répartition des congés parentaux entre les deux parents | 2,7 % | 4,5 % | 5,0 % | 3,6 % | 6,3 % | 9,8 % |
-<!-- /tableau -->
 
-Source : mission d’information à partir des données de la consultation publique.
+- **Source** : mission d’information à partir des données de la consultation publique.
+<!-- /tableau -->
 
 Le soutien financier direct constitue la priorité des revenus les plus modestes (18,6 % des répondants ayant un revenu inférieur à 1 000 euros) mais perd progressivement de son importance jusqu’à devenir marginal pour les hauts revenus (5,7 % d’entre eux), tandis que toutes les autres mesures suivent une tendance similaire de décroissance proportionnelle aux ressources.
 
@@ -7015,7 +7016,7 @@ Source : mission d’information à partir des données de la consultation publi
 <!-- entete-page: — 330 — -->
 
 <!-- tableau id=p330-t113 pages=330 -->
-Le tableau ci-après donne la répartition des réponses de rang 1 entre les répondants féminins et les répondants masculins.
+- **Titre** : Le tableau ci-après donne la répartition des réponses de rang 1 entre les répondants féminins et les répondants masculins.
 
 | Catégorie | Femme (%) | Homme (%) |
 | --- | --- | --- |
@@ -7026,14 +7027,14 @@ Le tableau ci-après donne la répartition des réponses de rang 1 entre les ré
 | ›› Meilleure répartition des congés parentaux entre les deux parents | 3,5 % | 1,9 % |
 | ›› Autre | 2,7 % | 7,1 % |
 | › Aucune | 3,3 % | 5,5 % |
-<!-- /tableau -->
 
-Source : mission d’information à partir des données de la consultation publique.
+- **Source** : mission d’information à partir des données de la consultation publique.
+<!-- /tableau -->
 
 Les hommes évoquent en majorité un soutien financier direct plus important (29,4 % des répondants hommes contre 12,6 % des femmes), tandis que les femmes sont une grande majorité à préférer des congés parentaux mieux rémunérés et plus longs (43 % des répondantes femmes contre 18,9 % des hommes).
 
 <!-- tableau id=p330-t371 pages=330 -->
-La ventilation des réponses par tranche de revenu est retranscrite dans le tableau ci-dessous.
+- **Titre** : La ventilation des réponses par tranche de revenu est retranscrite dans le tableau ci-dessous.
 
 | Catégorie | < 1 000 euros | 1 000– 1 500 euros | 1 500– 3 000 euros | 3 000– 4 500 euros | 4 500– 6 000 euros | > 6 000 euros |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7044,9 +7045,9 @@ La ventilation des réponses par tranche de revenu est retranscrite dans le tabl
 | ›› Meilleure répartition des congés parentaux entre les deux parents | 1,2 % | 2,5 % | 2,2 % | 2,8 % | 3,6 % | 4,0 % |
 | ›› Aucune | 7,2 % | 5,7 % | 3,7 % | 3,3 % | 4,1 % | 3,6 % |
 | › Autre | 3,6 % | 6,1 % | 4,1 % | 3,3 % | 3,1 % | 3,7 % |
-<!-- /tableau -->
 
-Source : mission d’information à partir des données de la consultation publique.
+- **Source** : mission d’information à partir des données de la consultation publique.
+<!-- /tableau -->
 
 <!-- p. 331 -->
 <!-- entete-page: — 331 — -->
@@ -7191,7 +7192,7 @@ i. Analyse des réponses
 Plus de 3 300 commentaires, soit 11 % des répondants, évoquent le modèle socio-fiscal français.
 
 <!-- tableau id=p335-t360 pages=335 -->
-Au sein de ces commentaires, on retrouve 2 726 occurrences évoquant le système social et 1 544 occurrences évoquant le système fiscal, avec des termes recensés dans le tableau ci-dessous.
+- **Titre** : Au sein de ces commentaires, on retrouve 2 726 occurrences évoquant le système social et 1 544 occurrences évoquant le système fiscal, avec des termes recensés dans le tableau ci-dessous.
 
 | Référence explicite | Occurrences |
 | --- | --- |
@@ -7224,7 +7225,7 @@ D’autres critiques sont fréquemment formulées : la complexité administrativ
 Sur la question des allocations familiales, les commentaires sont partagés entre un appel à l’universalité des aides sans conditions de ressources, ou au contraire un ciblage plus précis.
 
 <!-- tableau id=p336-t286 pages=336 -->
-Exemples de commentaires portant sur la complexité administrative du système socio-fiscal :
+- **Titre** : Exemples de commentaires portant sur la complexité administrative du système socio-fiscal :
 
 | Type d’argument | Citation illustrative |
 | --- | --- |
@@ -7245,7 +7246,7 @@ Citation n° 1 – Critique des réformes récentes : modulation des allocations
 <!-- entete-page: — 337 — -->
 
 <!-- tableau id=p337-t091 pages=337 -->
-Citation n° 2 – Système fiscal désavantageux
+- **Titre** : Citation n° 2 – Système fiscal désavantageux
 
 |  |
 | --- |
@@ -7305,7 +7306,7 @@ Citation n° 1 – Congés trop faibles et mal rémunérés
 <!-- entete-page: — 339 — -->
 
 <!-- tableau id=p339-t101 pages=339 -->
-Citation n° 2 – Classe moyenne pénalisée par la faible rémunération du congé parental
+- **Titre** : Citation n° 2 – Classe moyenne pénalisée par la faible rémunération du congé parental
 
 |  |
 | --- |
@@ -7322,7 +7323,7 @@ Citation n° 2 – Classe moyenne pénalisée par la faible rémunération du co
 <!-- entete-page: — 340 — -->
 
 <!-- tableau id=p340-t091 pages=340 -->
-Citation n° 5 – Profession libérale : maternité sans filet de sécurité
+- **Titre** : Citation n° 5 – Profession libérale : maternité sans filet de sécurité
 
 |  |
 | --- |
@@ -7378,7 +7379,7 @@ Citation n° 1 – Déclin du système éducatif
 <!-- entete-page: — 342 — -->
 
 <!-- tableau id=p342-t091 pages=342 -->
-Citation n° 2 – Difficultés d’accès aux crèches et développement de l’enfant
+- **Titre** : Citation n° 2 – Difficultés d’accès aux crèches et développement de l’enfant
 
 |  |
 | --- |
@@ -7432,7 +7433,7 @@ Les craintes générales sur le système de soin en France sont également expri
 <!-- entete-page: — 344 — -->
 
 <!-- tableau id=p344-t098 pages=344 -->
-PRINCIPALES APPRÉHENSIONS LIÉES AUX QUESTIONS DE SANTÉ
+- **Titre** : PRINCIPALES APPRÉHENSIONS LIÉES AUX QUESTIONS DE SANTÉ
 
 | Sous-thème abordé dans les réponses | Analyse qualitative |
 | --- | --- |
@@ -7443,9 +7444,9 @@ PRINCIPALES APPRÉHENSIONS LIÉES AUX QUESTIONS DE SANTÉ
 | ›› Saturation du système de santé | Transversal |
 | › Déserts médicaux | Plutôt bas revenus et hors grandes villes |
 | › Médicalisation de la grossesse et de la naissance | Minoritaire mais très argumenté |
-<!-- /tableau -->
 
-Source : Exploitation de données qualitatives issues du questionnaire, réalisée au moyen de l’outil d’intelligence artificielle Claude (Anthropic).
+- **Source** : Exploitation de données qualitatives issues du questionnaire, réalisée au moyen de l’outil d’intelligence artificielle Claude (Anthropic).
+<!-- /tableau -->
 
 La santé maternelle englobe les sujets de grossesse, l’accouchement et post-partum. Les commentaires évoquent un suivi insuffisant, des violences obstétricales, un congé maternité jugé trop court au regard des besoins biologiques et une rupture brutale du soin après la maternité.
 
@@ -7467,7 +7468,7 @@ Enfin, le sous-thème de la GPA regroupe quelque 169 commentaires, soit environ 
 ii. Citations illustratives
 
 <!-- tableau id=p345-t107 pages=345 -->
-Citation n° 1 – Médicalisation et parcours de PMA
+- **Titre** : Citation n° 1 – Médicalisation et parcours de PMA
 
 |  |
 | --- |
@@ -7544,7 +7545,7 @@ Les grandes tendances qui émergent dans les préoccupations liées au logement 
 Certains évoquent également un arbitrage géographique entre travail et logement : les emplois en ville induisent des loyers chers, tandis qu’un logement abordable force à l’éloignement et à l’accroissement des temps de transport. Un tel éloignement est aussi difficilement compatible avec la garde d’enfant, la diminution des services disponibles et l’augmentation des temps de transport produisant un effet ciseau.
 
 <!-- tableau id=p347-t468 pages=347 -->
-Le tableau ci-dessous répertorie les principaux sous-thèmes mobilisés par les répondants en lien avec leur influence sur la natalité.
+- **Titre** : Le tableau ci-dessous répertorie les principaux sous-thèmes mobilisés par les répondants en lien avec leur influence sur la natalité.
 
 | Facteur | Proportion |
 | --- | --- |
@@ -7554,9 +7555,9 @@ Le tableau ci-dessous répertorie les principaux sous-thèmes mobilisés par les
 | › Propriété immobilière / achat impossible | 8,7 % |
 | › Mobilité / déménagement contraint | 3,3 % |
 | › Précarité / insalubrité / expulsion | 2,2 % |
-<!-- /tableau -->
 
-Source : ces occurrences et leurs proportions ont été extraites par l’intelligence artificielle à partir des commentaires présentant les mots-clés identifiés supra. Les proportions représentent le nombre d’occurrences du sous-thème sur l’ensemble des réponses à la question ouverte comprenant ces mots-clés. Le total des pourcentages dépasse 100 % en raison de commentaires citant parfois plusieurs thématiques.
+- **Source** : ces occurrences et leurs proportions ont été extraites par l’intelligence artificielle à partir des commentaires présentant les mots-clés identifiés supra. Les proportions représentent le nombre d’occurrences du sous-thème sur l’ensemble des réponses à la question ouverte comprenant ces mots-clés. Le total des pourcentages dépasse 100 % en raison de commentaires citant parfois plusieurs thématiques.
+<!-- /tableau -->
 
 (1) 25 % des répondants ayant déjà renoncé à un projet d’enfant placent la situation de logement en rang 1, iii. Citations illustratives
 
@@ -7595,7 +7596,7 @@ C’est un constat largement partagé par les économistes et confirmé par de n
 <!-- entete-page: — 349 — -->
 
 <!-- tableau id=p349-t091 pages=349 -->
-Citation n° 3 – Cherté du logement pour les jeunes actifs
+- **Titre** : Citation n° 3 – Cherté du logement pour les jeunes actifs
 
 |  |
 | --- |
@@ -7645,7 +7646,7 @@ Parmi les principaux motifs d’anxiété figurent, de façon le plus souvent in
 iii. Citations illustratives
 
 <!-- tableau id=p350-t279 pages=350 -->
-Citation n° 1 – Inquiétude écologique et responsabilité
+- **Titre** : Citation n° 1 – Inquiétude écologique et responsabilité
 
 |  |
 | --- |
@@ -7679,7 +7680,7 @@ On dit souvent que l’avenir c’est les jeunes générations, mais que va-t’
 Je suis une femme de 27 ans, vivant en France depuis toujours, je vois une France qui s’effondre, un droit des femmes qui s’effondre. Des droits parentaux mieux reconnu certes, mais encore moins bien accompagnés qu’avant.
 
 <!-- tableau id=p351-t255 pages=351 -->
-IL EST URGENT D’AGIR. Pour les futures générations , pour nos générations. »
+- **Titre** : IL EST URGENT D’AGIR. Pour les futures générations , pour nos générations. »
 
 |  |
 | --- |
@@ -7728,7 +7729,7 @@ Les répondants ont également émis des propositions concrètes, en lien avec u
 iii. Citations illustratives
 
 <!-- tableau id=p353-t107 pages=353 -->
-Citation n° 1 – Déconstruction du couple par les mœurs modernes
+- **Titre** : Citation n° 1 – Déconstruction du couple par les mœurs modernes
 
 |  |
 | --- |
@@ -7746,7 +7747,7 @@ Citation n° 1 – Déconstruction du couple par les mœurs modernes
 <!-- entete-page: — 354 — -->
 
 <!-- tableau id=p354-t091 pages=354 -->
-Citation n° 4 – Préparation au mariage et accompagnement des couples
+- **Titre** : Citation n° 4 – Préparation au mariage et accompagnement des couples
 
 |  |
 | --- |
@@ -7815,7 +7816,7 @@ Citation n° 3 et n° 4 – Place des enfants dans l’organisation spatiale et 
 <!-- entete-page: — 357 — -->
 
 <!-- tableau id=p357-t091 pages=357 -->
-Citations n° 5 et n° 6 – Poids de la parentalité et épanouissement personnel
+- **Titre** : Citations n° 5 et n° 6 – Poids de la parentalité et épanouissement personnel
 
 |  |
 | --- |

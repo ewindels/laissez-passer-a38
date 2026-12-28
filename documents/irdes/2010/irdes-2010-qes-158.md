@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Institut de recherche et documentation en économie de la santé -->
 
 # n° 158 - Octobre 2010
 
@@ -240,7 +239,7 @@ Questions d’économie de la santé n° 158 - Octobre 2010 5
 <!-- entete-page: LES FRANCHISES ONT-ELLES MODIFIÉ LES COMPORTEMENTS D’ACHATS DE MÉDICAMENTS ? -->
 
 <!-- tableau id=p006-t049 pages=6 -->
-T1 Influence des caractéristiques individuelles sur la probabilité d’avoir modifié son comportement d’achat de médicaments suite à la mise en place des franchises
+- **Titre** : T1 Influence des caractéristiques individuelles sur la probabilité d’avoir modifié son comportement d’achat de médicaments suite à la mise en place des franchises
 
 | Caractéristiques individuelles | Variation de la probabilité en points | Significativité (a) |
 | --- | --- | --- |

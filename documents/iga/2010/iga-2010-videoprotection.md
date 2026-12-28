@@ -190,7 +190,6 @@ Enfin, la mission estime qu’au-delà d’une telle approche globale dont les r
 IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection novembre 2010
 
 <!-- p. 7 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 4 -->
 
 ## SOMMAIRE
 
@@ -245,7 +244,6 @@ IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotec
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 5 -->
 
 <!-- sommaire -->
         - 2.2.1. Présentation des circonscriptions de sécurité publique — p. 41
@@ -303,7 +301,6 @@ IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotec
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 6 -->
 
 <!-- sommaire -->
     - • Vols simples sans violence – total des index 31 – 32 – 35 – 36 – 37 – 38 — p. 223
@@ -318,7 +315,6 @@ IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotec
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 7 -->
 
 ## INTRODUCTION
 
@@ -341,7 +337,6 @@ Compte tenu de la spécificité des deux questions à traiter, elles font l’ob
 1/ Les conditions de l’efficacité de la vidéoprotection dans les transports collectifs 2/ L’efficacité de la vidéoprotection, actualisation et approfondissement de l’étude effectuée en 2009
 
 <!-- p. 11 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 9 -->
 
 ## IÈRE PARTIE LES CONDITIONS DE L’EFFICACITE DE LA VIDEOPROTECTION DANS LES TRANSPORTS PUBLICS
 
@@ -366,7 +361,6 @@ Les transports collectifs terrestres constituent un ensemble de services publics
 Fait d’une multitude de réseaux et d’entreprises qui mettent en œuvre des moyens de transports spécifiques, le monde des transports en commun est un kaléidoscope. Il constitue un ensemble de réponses à des besoins de déplacements très divers, qui ne soulèvent pas les mêmes questions en termes de sécurité.
 
 <!-- p. 12 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 10 -->
 
 PM : la mission a jugé préférable d’exclure de ses analyses le transport aérien et le transport maritime de passagers, qui obéissent à des logiques très spécifiques.
 
@@ -395,7 +389,6 @@ Ils constituent, avec le réseau multimodal francilien, le cœur des préoccupat
 Ils assurent au quotidien les déplacements domicile-travail pour l’essentiel, mais aussi familiaux et de loisirs, des habitants d’une agglomération et de sa zone d’attraction. Ils représentent des parts modales parfois élevées et connaissent une fréquentation en développement depuis quelques années, marquée aussi par l’affluence aux heures de pointe, et par la desserte de tous les quartiers sur une large plage horaire.
 
 <!-- p. 13 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 11 -->
 
 Les questions de sécurité des personnes (usagers et personnels) s’y posent avec une acuité généralement corrélée au contexte sécuritaire général de l’agglomération et à sa population. Par leur immersion et la densité des échanges qu’ils permettent, ils participent largement de la vie urbaine, et sont donc des acteurs obligés – plus ou moins consentants - de la coproduction de sécurité.
 
@@ -420,7 +413,6 @@ La vidéoprotection y a connu un développement très important, qui se poursuit
 [^1]: 1 LOI n° 2009-1503 du 8 décembre 2009 relative à l'organisation et à la régulation des transports ferroviaires et portant diverses dispositions relatives aux transports.
 
 <!-- p. 14 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 12 -->
 
 Le partenariat entre les grandes entreprises nationales de transport qui opèrent (RATP, SNCF), les autorités de sécurité (préfet et services de police), et les collectivités territoriales (Ville de Paris, STIF) y est très développé et donne lieu à toutes sortes de réalisations et d’innovations.
 
@@ -445,7 +437,6 @@ Les départements quant à eux, assument cette fonction au niveau interurbain et
 [^2]: 2 Loi n°82-1153 du 30 décembre 1982 d'orientation des transports intérieurs.
 
 <!-- p. 15 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 13 -->
 
 L’entreprise de transport collectif de voyageurs quant à elle, est devenue un simple prestataire de service, exploitant un réseau appartenant à la collectivité (infrastructures, matériels de transports et équipements), sous différentes formules contractuelles, avec une marge de manœuvre limitée.
 
@@ -468,7 +459,6 @@ Du point de vue institutionnel, le cas francilien offre plus de différences que
 Les deux grandes entreprises nationales y opèrent en situation de monopole, jusqu’à des dates limites (dans 15 à 30 ans) fixées par la loi ARAF suivant les modes. Mais leurs positionnements respectifs sont différents. L’AO compétente, le Syndicat des Transports de l’Ile-de-France (STIF), joue un rôle important, mais plus limité qu’en province, en raison du caractère national des enjeux. Le développement de la vidéo s’y accompagne de moyens humains spécifiques de sécurité très importants.
 
 <!-- p. 16 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 14 -->
 
 Depuis la même loi ARAF, la RATP a vu son champ de compétence élargi, puisqu’elle s’est vu rétrocéder par le STIF, les infrastructures et matériels de transport existants, ce qui fait d’elle l’unique responsable de l’équipement du réseau actuel, et notamment des équipements de sécurité. A Paris et en Petite Couronne, elle est donc l’interlocuteur presqu’exclusif du Préfet de Police en ces matières. Le STIF avait jusqu’à présent largement contribué au développement des équipements, ainsi que l’Etat. L’entrée en vigueur de la loi de 2009 impliquera sans doute une remise à plat.
 
@@ -487,7 +477,6 @@ S’agissant de l’équipement éventuel en vidéoprotection des trains, il inc
 La vidéoprotection a connu un développement remarquable et continu, qui se poursuit, dans les transports en commun, où son utilité ne fait plus guère débat. La mission s’est donc concentrée sur les difficultés résiduelles et surtout sur les conditions de son efficacité, en faisant un constat, suivi de recommandations.
 
 <!-- p. 17 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 15 -->
 
 2.1.  LE CONSTAT 2.1.1. Les équipements et matériels - un bilan quantitatif très positif Pour mesurer la rapidité du développement de la vidéoprotection dans les transports en commun (TC), quelques indications suffisent :
 
@@ -500,7 +489,6 @@ L’équipement des trains des grandes lignes est-il souhaitable ? Les avis dive
 L’équipement de toutes les rames de métro et de RER existantes ne va pas non plus de soi. Il représenterait un investissement considérable et entraînerait une multiplication difficile à assumer du parc de caméras enregistreuses. Des choix de priorité devront donc être opérés qui relèvent également d’options stratégiques à arrêter entre l’Etat et les deux grandes entreprises nationales, susceptibles de faire école auprès des opérateurs privés en province.
 
 <!-- p. 18 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 16 -->
 
 ## - des capacités techniques en progrès constants
 
@@ -523,7 +511,6 @@ Il convient d’analyser séparément les différentes fonctions de la vidéopro
 Au cours de ses entretiens la mission a relevé des analyses discordantes à ce sujet, peut-être à corréler avec la taille des villes concernées ou le type de site filmé. L’effet dissuasif est d’autant plus net que la ville est petite, ou que le site est confiné, et au total il n’est guère discuté en province, sous réserve d’une communication appropriée, rééditée régulièrement de façon attractive. A Paris, certains responsables estiment par contre qu’il est très limité, en raison d’une certaine accoutumance, d’une pression accrue de la délinquance dans les transports en commun et d’une aggravation de la violence – que la vidéo a peut-être ralentie mais qu’elle n’a pas pu endiguer – et du caractère très spontané, opportuniste et circonstanciel des principaux méfaits commis.
 
 <!-- p. 19 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 17 -->
 
 Si l’on en juge toutefois par l’attitude des personnels de conduite des bus, qui vont parfois jusqu’à exiger – et obtenir - que l’entreprise s’engage à ce qu’aucun bus ne sorte sans un système vidéo en état de marche (Orléans), on doit admettre que dans ce contexte, à défaut de pouvoir la mesurer aisément, l’efficacité dissuasive de la vidéo est généralement admise.
 
@@ -552,7 +539,6 @@ Les observateurs s’accordent à décrire les conditions qui doivent être réu
 Certaines grandes villes de province, sous réserve de différences institutionnelles, juridiques et économiques sensibles, qui n’autorisent généralement pas la transposition complète du cas parisien, sont assez avancées dans la mise en place de dispositifs similaires toutes choses égales par ailleurs (Lyon, Lille, Rennes…).
 
 <!-- p. 20 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 18 -->
 
 Mais ces fonctionnalités, qui ne peuvent actuellement être activées que dans des réseaux multimodaux dont les stations de métro ou de tram, ou encore les sites d’échange ou les parkings relais sont équipés, sont encore peu structurées dans un grand nombre de sites urbains. Certaines collectivités locales, sans avoir vis-à-vis de la vidéo appliquée aux transports en communs les mêmes réticences de principe que vis-à-vis de la vidéo de voie publique, restent réservées sur l’exploitation opérationnelle des images par la police. L’éventail des situations est donc complet.
 
@@ -569,7 +555,6 @@ Quoiqu’il en soit, comme les indications fournies en première partie le rappe
 -à Paris : à la RATP, qui a su négocier et obtenir l’aide de l’Etat à l’origine et celle du STIF ces dernières années ; - sur les réseaux et dans les gares ferroviaires : à la SNCF, sous réserve des remarques faites ci-dessus sur ses rapports avec RFF, souvent avec l’appui décisif des régions (TER) et du STIF (RER et Francilien) qu’elle a recherché et obtenu, sauf exceptions. Au total la mission considère que des réponses appropriées sont apportées aujourd’hui à cette question, à due proportion de l’urgence ressentie. Seule la difficulté de la SNCF à assurer dans des délais raisonnables l’équipement des différentes catégories de gares, tel qu’il est prévu par son plan de 2007, ou à le prioriser, doit retenir l’attention. Elle implique la tutelle que l’Etat exerce sur les deux EPIC. Il lui appartient en effet :
 
 <!-- p. 21 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 19 -->
 
 -d’arbitrer d’urgence les discussions malsaines qui opposent  la SNCF et RFF sur leurs champs de responsabilités respectifs ; la mission, qui n’a pas qualité pour approfondir les aspects juridiques et financiers de ce dossier, estime que le bon sens et l’efficacité plaident pour une responsabilité pleine et entière de l’opérateur de transport (SNCF) ;
 
@@ -588,7 +573,6 @@ L’organisation professionnelle qui réunit les entreprises opérant en provinc
 La RATP, qui a dû multiplier par 5 en dix ans, au rythme de « l’explosion » des réquisitions, l’effectif qui se consacre à ces tâches, considère qu’elles font partie intégrante des responsabilités du transporteur, et n’envisage nullement d’en présenter la facture. Cependant elle approfondit son partenariat avec la Préfecture de Police pour optimiser les fonctions, en accueillant dans ses locaux deux policiers qui faciliteront l’expression, le tri et l’analyse des demandes, pour en alléger la charge et en accélérer le traitement.
 
 <!-- p. 22 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 20 -->
 
 La SNCF paraît camper sur une attitude plus fermée, et envisage, devant la même évolution des réquisitions, de demander le remboursement au titre des frais de justice des investigations concernant des faits qui ne se sont pas déroulés sur son réseau. Certains entretiens ont par ailleurs montré une certaine réticence de cet opérateur à accueillir des représentants des forces de sécurité dans ses locaux
 
@@ -607,7 +591,6 @@ Dans d’autres sites, de dimensions moindres, la police n’a pas d’accès di
 La mission quant à elle estime qu’il est hautement souhaitable que toutes les fonctionnalités de la vidéo puissent être activées, dès lors qu’on investit dans un tel dispositif, et qu’il convient d’en convaincre tous les protagonistes.
 
 <!-- p. 23 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 21 -->
 
 ## 2.1.4. Le contexte juridique et déontologique
 
@@ -626,7 +609,6 @@ Avant de formuler quelques recommandations, la mission tient à indiquer qu’il
 Elle reste encore à parfaire en de nombreux sites et sur le plan plus général de la profession, et à traduire dans des plans d’actions concertés au sein des instances prévues à cet effet. La sécurité est l’affaire de tous, et tout particulièrement du service public des transports en commun, et il serait souhaitable qu’aucune collectivité spécialisée ou transporteur, ne s’en défausse. Les dispositifs qui ont fait leurs preuves, notamment dans les plus grandes villes, peuvent servir de référence, même si les réponses locales doivent rester proportionnées aux besoins et aux moyens financiers disponibles localement.
 
 <!-- p. 24 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 22 -->
 
 ## 2.2.1. En matière d’équipements
 
@@ -649,7 +631,6 @@ Il lui semble tout à fait inutile qu’il intervienne en soutien des collectivi
 S’agissant des systèmes de transmission et de visualisation, qui ne concernent jusqu’à nouvel ordre que les réseaux les plus importants, équipés de modes lourds, il en va de même. Considérés comme des équipements de sécurité indispensables au bon fonctionnement du réseau, et inclus dans les projets de développement dont ils ne renchérissent pas significativement le coût, ils ne paraissent pas non plus justiciables d’une aide de l’Etat.
 
 <!-- p. 25 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 23 -->
 
 Sur ces bases clarifiées et affichées, ce qui éviterait l’afflux actuel de demandes d’interventions, l’appui financier de l’Etat (FIPD) ne devrait intervenir qu’exceptionnellement pour des projets et des expérimentations incontestablement innovants sur le plan technique ou sur le plan fonctionnel, quel qu’en soit le porteur.
 
@@ -662,7 +643,6 @@ S’agissant des normes techniques qui ont été arrêtées, et dont le respect 
 Une concertation spécifique avec les principaux interlocuteurs concernés : collectivités (GART) et profession (UTP, SNCF, RATP), débouchant sur des échéances volontaristes mais praticables, en échange de l’obligation pour les matériels neufs mentionnée ci-dessus paraît être la seule solution. Ce serait par ailleurs cohérent avec la non-implication financière de l’Etat.
 
 <!-- p. 26 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 24 -->
 
 ## 3 - LES CONDITIONS D’UNE INTEGRATION EFFICACE POUR LA COPRODUCTION DE SECURITE 3.1. LE CONSTAT
 
@@ -681,7 +661,6 @@ Il est à noter que dans le droit public et dans la tradition politique françai
 - L’agglomération et/ou l’autorité organisatrice des transports Sous une forme ou sous une autre (cf. supra) l’agglomération est, dans la plupart des cas, le niveau pertinent et choisi d’organisation des transports en commun.
 
 <!-- p. 27 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 25 -->
 
 A ce titre elle est en charge de choix d’aménagements structurants (développement du réseau, types et densité des dessertes, choix des modes….), ainsi que des équilibres économiques correspondants (arbitrage entre le paiement par l’usager ou par le contribuable, politique tarifaire, financement des équipements et du déficit…). Si c’est une collectivité dédiée qui exerce cette compétence, cela fait d’elle ipso facto un partenaire de poids. Si c’est un regroupement de droit commun (cas le plus fréquent) son portefeuille s’en trouve considérablement renforcé.
 
@@ -698,7 +677,6 @@ Cela fait de l’ensemble qu’ils forment un acteur de poids, mais composite et
 Sous les auspices d’un système largement décentralisé, la possibilité réelle qui est celle du préfet de créer ces conditions favorables est variable, et relève autant de son pouvoir d’influence et de ses capacités de persuasion, que des moyens financiers spécifiques dont il dispose. Elle suppose également qu’il soit en mesure de mettre en place avec les services concernés des réponses efficaces aux problèmes locaux, et qu’il parvienne à entraîner les élus dans un « échange de bons procédés ».
 
 <!-- p. 28 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 26 -->
 
 ## 3.1.2. Une coordination réelle, mais compliquée
 
@@ -719,7 +697,6 @@ La mission note qu’en ces matières, et malgré les obstacles rappelés ci-des
 Le partenariat RATP-Préfecture de police, qui doit répondre à des problèmes très aigus, apparaît à cet égard comme le nec plus ultra. Mais on observe en province, notamment dans les plus grandes villes des formules similaires, quoique dotées de moyens beaucoup plus modestes.
 
 <!-- p. 29 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 27 -->
 
 La mission relève cependant qu’il existe une grande diversité, faute d’une norme établie et praticable, et que les réponses locales sont souvent très insuffisantes. Car il ne suffit pas d’équiper en vidéo le réseau de transport, il faut optimiser l’exploitation de ces équipements.
 
@@ -742,7 +719,6 @@ Il est fondamental de pouvoir disposer d’images de qualité, sur toute la dur�
 La possibilité de transmettre en temps réel les images de caméras embarquées dans les véhicules à un PC n’est pas quant à elle encore opérationnelle et fait débat.
 
 <!-- p. 30 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 28 -->
 
 Elle n’est pas encore techniquement au point, même si des expériences sont en cours, chez des constructeurs en relation avec des transporteurs, qu’il serait souhaitable d’encourager, y compris financièrement.
 
@@ -767,7 +743,6 @@ La mission estime qu’une telle approche, déjà largement répandue, doit êtr
 Elle émet toutefois une préférence, lorsqu’une instance généraliste de prévention existe au sein de l’agglomération (CISPD), pour que les questions de transport soient traitées en son sein, fut-ce par une commission spécialisée, pour éviter de les isoler des autres et garantir de bonnes articulations.
 
 <!-- p. 31 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 29 -->
 
 Elle appelle l’attention sur l’importance du diagnostic préalable, complet, lucide et étayé par une bonne appréhension des attentes des usagers et des personnels du transport, qui seul permet de fonder des objectifs stratégiques adaptés. Elle rappelle l’intérêt de la mise au point d’une stratégie globale et d’objectifs précis, si possible chiffrés. C’est la seule façon de pouvoir évaluer le moment venu l’efficacité des actions menées – et notamment de la vidéoprotection.
 
@@ -790,7 +765,6 @@ Cela suppose pour les autorités préfectorales de convaincre les protagonistes 
 Cela peut justifier, dans la mesure où l’Etat est demandeur, qu’il mette en place au profit de ses services concernés (police et gendarmerie) les moyens financiers correspondants, de façon à priver les responsables locaux réticents de l’argument du coût. Il faudrait alors prioriser les sites urbains pour équiper d’abord ceux d’entre eux qui paraissent les plus urgents, en fonction de l’évolution de la délinquance.
 
 <!-- p. 32 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 30 -->
 
 - professionnaliser la veille La mission adhère à la conception suivant laquelle, à l’instar de ce qui se fait pour la vidéoprotection de rue, la veille des images transmises ainsi que l’alerte incombent à l’exploitant du réseau. Elle tient à souligner combien cette phase gagne en efficacité dès lors qu’elle est confiée à des professionnels qualifiés, issu des personnels du réseau de transport qui en connaissent toutes les arcanes. Leur dialogue opérationnel avec les forces de sécurité s’en trouve également facilité.
 
@@ -805,7 +779,6 @@ C’est l’esprit du plan de sécurisation des transports, qui a fixé des prio
 Il s’agit donc à la fois : - de sélectionner les sites et de faire porter l’effort d’équipements de dernière génération et de veille, sur les plus sensibles ; - de n’envisager à terme la transmission des images de caméras embarquées que sur les lignes sensibles ; - de faire évoluer progressivement la veille vers une véritable assistance à la direction des opérations et au management quotidien des ressources.
 
 <!-- p. 33 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 31 -->
 
 Les travaux menés par la RATP et la SNCF sur certains sites (Chatelet et Gare du Nord par ex.), vont dans ce sens. A Lyon, le grand site d’échange (SNCF-TCL-Ville) de la Part-Dieu fait également l’objet d’une approche expérimentale globale, dont des enseignements très utiles pourront certainement être tirés.
 
@@ -822,7 +795,6 @@ Cette démarche serait préparée au niveau technique par un travail en groupes 
 La vidéo a fait la preuve de son efficacité dans les TC, et il convient maintenant de tirer le profit maximum en termes de réduction de la délinquance, des investissements significatifs qu’elle implique, par une négociation globale qui permettrait de déboucher sur un consensus opérationnel.
 
 <!-- p. 34 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 32 -->
 
 ## IIÈME PARTIE EFFICACITE DE LA VIDEOPROTECTION - APPROFONDISSEMENT STATISTIQUE
 
@@ -851,7 +823,6 @@ Elle s’est donc penchée sur les principaux aspects qui ont donné lieu à dé
 - les modes de comparaison ;
 
 <!-- p. 35 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 33 -->
 
 - les aires de référence ;
 
@@ -874,7 +845,6 @@ La majorité des dispositifs de vidéoprotection de voie publique est aujourd’
 Il a été suggéré qu’il serait préférable de suivre l’évolution de la délinquance au niveau d’un quartier, pour mesurer l’effet d’une installation de vidéoprotection. C’est en effet une démarche qui peut se révéler intéressante, y compris pour analyser un éventuel effet « plumeau » ou encore pour porter une appréciation sur la qualité des emplacements choisis pour implanter les caméras. Mais il s’agit là d’une approche locale, totalement différente, et qui n’est pas celle – globale – suivie par les inspections.
 
 <!-- p. 36 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 34 -->
 
 Encore faut-il ajouter que jumeler la notion de paires appariées (cf. supra) avec celle d’une approche par quartiers s’avérera encore plus difficile qu’à l’échelle d’une ville. Le mieux est parfois l’ennemi du bien.
 
@@ -897,7 +867,6 @@ Dans un souci de tenir compte d’une réalité évolutive, et du fait de pério
 Cette approche avait été envisagée dans un souci de mieux isoler l’effet de la vidéoprotection. Consciente que la prise en compte de périodes qui n’étaient pas strictement identiques dans toutes les villes pouvait être jugée discutable, la mission avait complété cette analyse par une comparaison sur la période 2000-2008 dans toutes les villes. Cette approche complémentaire de contrôle avait donné des résultats très proches de ceux observés par la première approche sur l’échantillon, confortant la mission dans ses conclusions.
 
 <!-- p. 37 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 35 -->
 
 Pour éviter ces inconvénients, la mission a choisi pour cette nouvelle étude de faire porter l’analyse sur la totalité de la période 2000-2009 pour les circonscriptions de sécurité publique, et sur la période 2003-2009 en zone gendarmerie, période sur laquelle les statistiques sont disponibles par commune.
 
@@ -916,7 +885,6 @@ En ne prenant pas ces facteurs concurrents en considération dans son rapport de
 Dans cette nouvelle étude, la mission n’a pas davantage cherché à isoler ces facteurs concurrents car les délais et les moyens qui lui étaient impartis n’auraient permis une analyse que sur un nombre très réduit de sites et sur une période courte, rendant difficile toute extrapolation. Toutes les études de ce type sont confrontées à cette difficulté, ce qui rend hasardeuses les conclusions générales qui en sont hâtivement tirées.
 
 <!-- p. 38 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 36 -->
 
 Elle a préféré s’en tenir à nouveau à une approche globale, qui ne prétend pas à la précision scientifique, mais permet en tout cas d’observer des « tendances » susceptibles d’éclairer les choix des décideurs publics, ce pourquoi les inspections sont missionnées.
 
@@ -943,7 +911,6 @@ En retenant dans son étude 2009 les quatre grands agrégats de l’ONDRP, la mi
 C’est pourquoi elle a retenu dans cette étude complémentaire une approche  plus ciblée sur certains types de délinquance – la délinquance dite « de rue ». La mission a donc restreint son analyse aux groupes d’index qui seraient les plus susceptibles d’être sensibles aux dispositifs de vidéoprotection (cf. infra).
 
 <!-- p. 39 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 37 -->
 
 ## 1.2. L’EFFICACITE DE LA VIDEOPROTECTION EN MATIERE D’ELUCIDATION
 
@@ -962,7 +929,6 @@ Toutefois, pour être véritablement évalué, l’impact d’une politique doit
 Elle recommande à nouveau que ce suivi soit normé et généralisé dès que possible. Il s’agit de définir comment les services de police et de gendarmerie chargés des enquêtes doivent mentionner le facteur vidéo dans le suivi des faits constatés : il peut avoir été décisif pour l’élucidation, avoir eu une utilité accessoire, ou encore ne pas être intervenu. Ces notions devront être précisées et illustrées d’exemples simples pour une bonne utilisation. S’agissant des modalités de suivi de procédures à caractère judiciaire, ce protocole devrait être mis au point en liaison étroite avec les services de la chancellerie.
 
 <!-- p. 40 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 38 -->
 
 Elle recommande également que cette question fasse l’objet d’études spécifiques, qui ne pourront cependant être menées, que si le préalable méthodologique est levé, ou dans le cadre d’un protocole local ad-hoc.
 
@@ -979,7 +945,6 @@ La mission a fait porter son analyse sur la délinquance dont les faits se déro
 Elle n’a pas retenu les cambriolages de locaux d’habitation et de résidences secondaires puisque les zones correspondantes sont très peu équipées et que les images des dispositifs urbains masquent une grande partie des façades d’immeubles pour éviter les atteintes à la vie privée. De la même façon, elle n’a pas retenu les vols à l’étalage, qui sont souvent détectés par des caméras de surveillance des installations des commerces et non par les dispositifs vidéo  de voie publique.
 
 <!-- p. 41 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 39 -->
 
 Liste des index retenus :
 
@@ -998,7 +963,6 @@ Index 19 : Autres vols à main armée Index 20 : Vols avec armes blanches contre
 Index 6 : Coups et blessures volontaires suivis de mort
 
 <!-- p. 42 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 40 -->
 
 Index 7 : Autres CBV criminels ou correctionnels Ces index englobent des faits qui se déroulent aussi bien dans la sphère privée que sur la voie publique. Compte tenu de la taille de l’échantillon, la mission postule que l’évolution des faits qui se déroulent dans la sphère privée est similaire dans les villes qu’elles soient ou non équipées de caméras, et que les différenciations proviennent des faits constatés dans la sphère publique, sur lesquels les caméras peuvent avoir une incidence.
 
@@ -1025,7 +989,6 @@ o La première comptabilise les faits bruts enregistrés par les services de pol
 et de gendarmerie dans l’état 4001 ;
 
 <!-- p. 43 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 41 -->
 
 o La seconde détermine les faits constatés pour 1 000 habitants en 2000
 
@@ -1037,10 +1000,8 @@ En zone de gendarmerie, seule l’analyse à partir des faits bruts a pu être c
 
 La mission a choisi de présenter en premier les résultats « France entière » qui permettent d’avoir une vision d’ensemble de l’évolution de la délinquance en fonction de la densité de caméras.
 
-## Tableau 1 : Nombre de CSP et population par strate – France entière
-
 <!-- tableau id=p043-t458 pages=43 -->
-Tableau 1 : Nombre de CSP et population par strate – France entière
+- **Titre** : Tableau 1 : Nombre de CSP et population par strate – France entière
 
 | Strates de CSP | population 2009 | nombre CSP |
 | --- | --- | --- |
@@ -1053,14 +1014,11 @@ Tableau 1 : Nombre de CSP et population par strate – France entière
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 42 -->
 
 ## Tableau 2 : Nombre de CSP par strate en fonction de la densité de caméras –
 
-## France entière
-
 <!-- tableau id=p044-t141 pages=44 -->
-France entière
+- **Titre** : France entière
 
 |  | Nombre de CSP | CSP avec une densité supérieure à 1 caméra pour 4 000 habitants | CSP avec une densité comprise entre 1 caméra pour 4 000 et 10 000 habitants | CSP avec une densité inférieure à 1 caméra pour 10 000 habitants |
 | --- | --- | --- | --- | --- |
@@ -1076,10 +1034,8 @@ France entière
 
 L’étude porte sur 60 circonscriptions regroupant 4 274 654 habitants réparties comme suit :
 
-## Tableau 3 : Nombre de CSP et population par strate – Petite couronne
-
 <!-- tableau id=p044-t469 pages=44 -->
-Tableau 3 : Nombre de CSP et population par strate – Petite couronne
+- **Titre** : Tableau 3 : Nombre de CSP et population par strate – Petite couronne
 
 | Strates de CSP | population 2009 | nombre CSP |
 | --- | --- | --- |
@@ -1090,14 +1046,11 @@ Tableau 3 : Nombre de CSP et population par strate – Petite couronne
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 43 -->
 
 ## Tableau 4 : Nombre de CSP par strate en fonction de la densité de caméras –
 
-## Petite couronne
-
 <!-- tableau id=p045-t127 pages=45 -->
-Petite couronne
+- **Titre** : Petite couronne
 
 |  | Nombre de CSP | Densité supérieure à 1 caméra pour 4 000 habitants | Densité comprise entre 1 caméra pour 4 000 et 10 000 habitants | Densité inférieure à 1 caméra pour 10 000 habitants |
 | --- | --- | --- | --- | --- |
@@ -1113,10 +1066,8 @@ L’étude porte sur 333 circonscriptions regroupant 24 997 455 habitants répar
 
 ## Tableau 5 : Nombre de CSP et population par strate – Province et grande
 
-## couronne
-
 <!-- tableau id=p045-t491 pages=45 -->
-couronne
+- **Titre** : couronne
 
 | Strates de CSP | population 2009 | nombre CSP |
 | --- | --- | --- |
@@ -1129,14 +1080,11 @@ couronne
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 44 -->
 
 ## Tableau 6 : Nombre de CSP par strate en fonction de la densité de caméras –
 
-## Province et grande couronne
-
 <!-- tableau id=p046-t127 pages=46 -->
-Province et grande couronne
+- **Titre** : Province et grande couronne
 
 |  | Nombre de CSP | Densité supérieure à 1 caméra pour 4 000 habitants | Densité comprise entre 1 caméra pour 4 000 et 10 000 habitants | Densité inférieure à 1 caméra pour 10 000 habitants |
 | --- | --- | --- | --- | --- |
@@ -1152,10 +1100,8 @@ Province et grande couronne
 
 Pour conserver un traitement relativement homogène par rapport aux CSP, la mission a limité ses investigations aux communes de plus de 10 000 habitants en zone gendarmerie soit, 190 communes3. Pour mémoire en zone police toutes les CSP, sauf 24, ont plus de 10 000 habitants.
 
-## Tableau 7 : Nombre de communes et population par strate – Zone gendarmerie
-
 <!-- tableau id=p046-t496 pages=46 -->
-Tableau 7 : Nombre de communes et population par strate – Zone gendarmerie
+- **Titre** : Tableau 7 : Nombre de communes et population par strate – Zone gendarmerie
 
 |  | population 2009 | nombre de communes |
 | --- | --- | --- |
@@ -1164,10 +1110,8 @@ Tableau 7 : Nombre de communes et population par strate – Zone gendarmerie
 
 ## Tableau 8 : Nombre de communes en fonction de la densité de caméras – Zone
 
-## gendarmerie
-
 <!-- tableau id=p046-t608 pages=46 -->
-gendarmerie
+- **Titre** : gendarmerie
 
 |  | Nombre de communes | Densité supérieure à 1 caméra pour 4 000 habitants | Densité comprise entre 1 caméra pour 4 000 et 10 000 habitants | Densité inférieure à 1 caméra pour 10 000 habitants |
 | --- | --- | --- | --- | --- |
@@ -1177,7 +1121,6 @@ gendarmerie
 [^3]: 3 Ce seuil de population est pris en compte pour l’année 1999 ou l’année 2007. 4 Le Touquet-Paris-Plage et Port-Saint-Louis-du-Rhône.
 
 <!-- p. 47 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 45 -->
 
 ## 2.3. PRESENTATION DES ANNEXES STATISTIQUES :
 
@@ -1190,7 +1133,6 @@ o Toutes CSP confondues et par taille de CSP (plus de 250 000 habitants, entre
 blessures volontaires et destructions-dégradations ; o Par groupes d’index composant les deux premiers ensembles ci-dessus ; - Pour les communes situées en zone gendarmerie, seuls les faits pour 1000 habitants ne sont pas disponibles (cf. supra). Le rapport ne présente que les tendances principales et les éléments les plus marquants, le lecteur pouvant se rapporter aux annexes pour une analyse plus ciblée sur certains types de délinquance, ou certaines tailles de CSP ou de communes en zone gendarmerie. La mission n’a pas souhaité mettre en exergue ou stigmatiser les résultats particuliers de certaines villes sur la base de cette seule étude statistique.
 
 <!-- p. 48 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 46 -->
 
 # 3 - ANALYSE : LES GRANDES TENDANCES 3.1. APPROCHE GLOBALE
 
@@ -1217,7 +1159,6 @@ Toutefois, les constats ne sont pas uniformes dans toutes les strates de populat
 Globalement, le nombre de faits constatés a été mieux maîtrisé dans les villes dotées d’une forte densité de caméras puisqu’ils ont baissé de 0,7 % sur la période, alors que les vols avec violence ont progressé de 18,2 % dans les villes peu ou pas équipées. Il faut par ailleurs noter que les courbes d’évolution connaissent des évolutions similaires.
 
 <!-- p. 49 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 47 -->
 
 Evolution des vols avec violence - faits bruts
 
@@ -1290,7 +1231,6 @@ CSP avec une densité inférieure à 1 caméra pour 10 000 habitants
 Le rapport de 2009 indiquait sur l’échantillon des 53 CSP étudiées, une baisse des atteintes aux biens de 26,9 % dans les villes équipées, alors qu’elle n’était que de 20,6 % dans les villes sans caméra.
 
 <!-- p. 50 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 48 -->
 
 Les vols simples et cambriolages (tout comme les vols avec violence présentés supra) diminuent plus fortement dans les villes avec une forte densité de caméras que dans les villes sans équipement. Même si la vidéo ne paraît pas avoir d’effet sur les destructions et dégradations (cf. infra), la diminution globale des atteintes aux biens est donc plus marquée dans les villes avec une forte densité de caméras que dans celles avec peu ou pas d’équipements.
 
@@ -1331,7 +1271,6 @@ densité comprise entre 1 caméra pour 4 000 et 10 000 habitants densité infér
 2009
 
 <!-- p. 51 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 49 -->
 
 ## 3.1.2.2. Les destructions et dégradations
 
@@ -1372,12 +1311,9 @@ CSP avec une densité inférieure à 1 caméra pour 10 000 habitants
 Les agrégats vols avec violence, CBV et vols simples et cambriolages regroupent 20 index de l’état 4001 sur lesquels un écart très significatif entre villes à forte densité de caméras et celles avec peu ou pas de caméras. Sur les destructions et dégradations qui comportent 3 index, toutes les villes connaissent une baisse des faits constatés, mais elle est plus marquée dans les villes à densité moyenne de caméras (cf. supra).
 
 <!-- p. 52 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 50 -->
-
-## Tableau 9 : évolution des faits constatés par habitant
 
 <!-- tableau id=p052-t113 pages=52 -->
-Tableau 9 : évolution des faits constatés par habitant
+- **Titre** : Tableau 9 : évolution des faits constatés par habitant
 
 |  | Vols avec violence | CBV | Vols sans violence | Destructions et dégradations |
 | --- | --- | --- | --- | --- |
@@ -1394,7 +1330,6 @@ L’analyse par catégories de ville, voire ville par ville, montre toutefois qu
 3.2. L’ANALYSE PAR SOUS-AGREGATS CONFIRME CES TENDANCES L’analyse suivante décompose les vols avec violence en trois sous-groupes d’index retenus par l’ONDRP – vols à main armée, vols avec arme blanche et vols avec violence sans arme ; les vols simples et cambriolages sont décomposés selon trois sous-groupes : cambriolages, vols simples et autres cambriolages et vols. Les deux autres blocs étudiés (CBV et destructions et dégradations ne font pas l’objet de sous-ensemble par l’ONDRP).
 
 <!-- p. 53 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 51 -->
 
 ## 3.2.1. Les vols avec violence
 
@@ -1402,10 +1337,8 @@ L’analyse des trois sous-agrégats – vols avec violence à main armée, avec
 
 ## Tableau 10 : évolution des vols avec violence
 
-## faits constatés par habitant
-
 <!-- tableau id=p053-t251 pages=53 -->
-faits constatés par habitant
+- **Titre** : faits constatés par habitant
 
 | Evolution des faits constatés par habitant | Vols à main armée | Vols avec armes blanches | Vols sans arme |
 | --- | --- | --- | --- |
@@ -1420,10 +1353,8 @@ Dans tous les sous-agrégats, la baisse est plus marquée dans les villes ayant 
 
 ## Tableau 11 : évolution des vols sans violence
 
-## faits constatés par habitant
-
 <!-- tableau id=p053-t572 pages=53 -->
-faits constatés par habitant
+- **Titre** : faits constatés par habitant
 
 | Evolution des faits constatés par habitant | Cambriolages (index 29 – 30) | Vols simples (index 31, 32 et 35 à 38) | Autres cambriolages et vols (index 43) |
 | --- | --- | --- | --- |
@@ -1433,7 +1364,6 @@ faits constatés par habitant
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 52 -->
 
 ## 3.3. LA PETITE COURONNE
 
@@ -1443,10 +1373,8 @@ Toutefois, on constate que les CSP de la petite couronne enregistrent des évolu
 
 ## Tableau 12 : Evolution des faits constatés par habitant – petite couronne hors vols
 
-## avec violence
-
 <!-- tableau id=p054-t350 pages=54 -->
-avec violence
+- **Titre** : avec violence
 
 | évolution 2009/2000 en FC par habitant | CBV | Vols simples et cambriolages | Destructions et dégradations |
 | --- | --- | --- | --- |
@@ -1459,12 +1387,9 @@ avec violence
 Cependant, les vols avec violence connaissent une évolution qu’on pourrait qualifier de paradoxale puisqu’ils progressent de 10,6 % dans les villes avec une forte densité de caméras en petite couronne, alors qu’ils régressent de 3,5 % dans les villes non équipées.
 
 <!-- p. 55 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 53 -->
-
-## Tableau 13 : Evolution des vols avec violence – petite couronne
 
 <!-- tableau id=p055-t113 pages=55 -->
-Tableau 13 : Evolution des vols avec violence – petite couronne
+- **Titre** : Tableau 13 : Evolution des vols avec violence – petite couronne
 
 | évolution 2009/2000 en FC par habitant | Province et grande couronne | Petite couronne |
 | --- | --- | --- |
@@ -1479,12 +1404,9 @@ Différents facteurs impactent sans doute plus fortement l’évolution de la d�
 -une plus forte continuité urbaine, en liaison directe avec Paris (non pris en compte dans l’étude), avec des liaisons routières interurbaines nombreuses et des transports collectifs denses et rapides (RER, métro, tramways) qui peuvent faciliter une plus forte mobilité des délinquants ; - des structures urbaines particulières avec des centres urbains moins marqués qu’en province, mais des zones commerciales plus importantes en attractivité ; - des équipements vidéo qui ne sont pas forcément installés par des villes qui ne connaissent pas les plus forts taux de délinquance, mais par des villes qui souhaitent se protéger d’une délinquance en provenance d’autres villes ; - une plus forte présence de quartiers sensibles. 3.4.  L’INCIDENCE DE LA TAILLE DES VILLES 3.4.1. Une efficacité évidente pour les grandes villes et les plus petites Les atteintes aux personnes sont globalement mieux maîtrisées dans les grandes villes (Plus de 250 000 habitants) et les plus petites (moins de 100 000 habitants) qui disposent d’une forte densité de caméras.
 
 <!-- p. 56 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 54 -->
-
-## Tableau 14 : Evolution des AVIP – France entière
 
 <!-- tableau id=p056-t113 pages=56 -->
-Tableau 14 : Evolution des AVIP – France entière
+- **Titre** : Tableau 14 : Evolution des AVIP – France entière
 
 | évolution 2009/2000 en FC par habitant | Vols avec violence › CSP de plus de 250 000 hab. | Vols avec violence › CSP de 50 000 à 100 000 hab, | Vols avec violence › CSP de moins de 50 000 hab, | CBV › CSP de plus de 250 000 hab. | CBV › CSP de 50000 à 100000 hab, | CBV › CSP de moins de 50 000 hab, |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1503,12 +1425,9 @@ Les vols simples et cambriolages ainsi que les destructions et dégradations év
 Les CBV et les vols avec violence sont moins bien maîtrisés dans ces catégories de villes (150 000 à 250 000 hab. et 100 000 à 150 000 hab.) disposant d’une forte densité de caméras.
 
 <!-- p. 57 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 55 -->
-
-## Tableau 15 : Evolution des AVIP – France entière
 
 <!-- tableau id=p057-t137 pages=57 -->
-Tableau 15 : Evolution des AVIP – France entière
+- **Titre** : Tableau 15 : Evolution des AVIP – France entière
 
 | Faits constatés par habitant évolution 2009/2000 en FC par habitant | Vols avec violence › CSP de 150 000 à 250 000 hab. | Vols avec violence › CSP de 100 000 à 150000 hab. | CBV › CSP de 150 000 à 250 000 hab. | CBV › CSP de 100 000 à 150000 hab. |
 | --- | --- | --- | --- | --- |
@@ -1519,7 +1438,6 @@ Tableau 15 : Evolution des AVIP – France entière
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 56 -->
 
 Différents éléments peuvent expliquer ces résultats : - des écarts très importants à la moyenne pour certaines villes, et un nombre réduit de villes dans certaines strates, ce qui peut fausser l’analyse ; - des villes à la fois trop grandes pour qu’un contrôle social opère et trop petites pour disposer de moyens importants, humains ou techniques ;
 
@@ -1534,12 +1452,9 @@ Il convient de rester prudent dans l’interprétation de certains résultats en
 On constate cependant les mêmes évolutions d’ensemble en zone gendarmerie que celles constatées en zone de police, à savoir une baisse plus forte dans les communes disposant d’une forte densité de caméras pour les vols avec violence et les vols simples et cambriolages,  une meilleure maîtrise pour les CBV, et une baisse moins marquée pour les destructions et dégradations.
 
 <!-- p. 59 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 57 -->
-
-## Tableau 16 : Evolution de la délinquance – zone de gendarmerie
 
 <!-- tableau id=p059-t113 pages=59 -->
-Tableau 16 : Evolution de la délinquance – zone de gendarmerie
+- **Titre** : Tableau 16 : Evolution de la délinquance – zone de gendarmerie
 
 | évolution 2009/2003 - faits bruts | Vols avec violence | CBV | Vols simples et cambriolages | Destructions et dégradations |
 | --- | --- | --- | --- | --- |
@@ -1552,7 +1467,6 @@ Tableau 16 : Evolution de la délinquance – zone de gendarmerie
 S’agissant de communes de tailles équivalentes à celles des CSP de moins de 50 000 habitants, le type de force de sécurité (police ou gendarmerie) présente sur le territoire ne semble donc pas influencer notablement les résultats. On y retrouve les mêmes caractéristiques urbaines d’ensemble (centre bourg de taille modeste pouvant être facilement équipé en caméras, peu d’effet plumeau possible et probablement apport d’une forme de contrôle social de la vidéoprotection).
 
 <!-- p. 60 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 58 -->
 
 ## 4 - SUJETS A APPROFONDIR PAR DES ETUDES PLUS POUSSEES
 
@@ -1577,17 +1491,14 @@ Elle se limite donc à récapituler ci-dessous (à titre indicatif et non exhaus
 - études portant sur l’efficacité des équipements de vidéoprotection dans certains environnements spécifiques : centres commerciaux, parkings, etc.
 
 <!-- p. 61 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 59 -->
 
 - études portant sur les autres apports des dispositifs de vidéoprotection, notamment en matière de circulation routière, d’assistance aux personnes sur la voie publique et d’intervention des secours, de gestion des manifestations et des mouvements de foule.
 
 <!-- p. 62 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 60 -->
 
 ## ANNEXES
 
 <!-- p. 63 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 62 -->
 
 ## LISTE DES ANNEXES
 
@@ -1604,19 +1515,16 @@ Elle se limite donc à récapituler ci-dessous (à titre indicatif et non exhaus
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 64 -->
 
 ## ANNEXE 1 : LETTRE DE MISSION
 
 <!-- p. 66 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 66 -->
 
 ## ANNEXE 2 : LISTE DES CIRCONSCRIPTIONS DE SECURITE PUBLIQUE
 
 ## PRISES EN COMPTE POUR L’ETUDE
 
 <!-- p. 67 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 67 -->
 
 ## CSP DE PLUS DE 250 000 HABITANTS
 
@@ -1667,7 +1575,6 @@ Elle se limite donc à récapituler ci-dessous (à titre indicatif et non exhaus
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 68 -->
 
 ## CSP de 100 000 à 150 000 habitants
 
@@ -1766,7 +1673,6 @@ Elle se limite donc à récapituler ci-dessous (à titre indicatif et non exhaus
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 70 -->
 
 ## CSP DE MOINS DE 50 000 HABITANTS
 
@@ -1874,15 +1780,12 @@ Elle se limite donc à récapituler ci-dessous (à titre indicatif et non exhaus
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 73 -->
 
 <!-- p. 74 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 74 -->
 
 ## ANNEXE 3 : COMMUNES PRISES EN COMPTE EN ZONE DE GENDARMERIE
 
 <!-- p. 75 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 75 -->
 
 ## COMMUNES PRISES EN COMPTE EN ZONE GENDARMERIE
 
@@ -1987,15 +1890,12 @@ Elle se limite donc à récapituler ci-dessous (à titre indicatif et non exhaus
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 77 -->
 
 <!-- p. 78 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 78 -->
 
 ## ANNEXE 4 : EVOLUTION DE LA DELINQUANCE PROVINCE ET GRANDE COURONNE PAR GROUPES D’INDEX
 
 <!-- p. 79 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 79 -->
 
 - VOLS AVEC VIOLENCE
 
@@ -2036,7 +1936,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 80 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -2076,10 +1975,9 @@ province et grande couronne
 
 <!-- p. 81 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 81 -->
 
 <!-- tableau id=p081-t137 pages=81 -->
-Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
+- **Titre** : Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2111,10 +2009,9 @@ grande couronne
 
 <!-- p. 82 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 82 -->
 
 <!-- tableau id=p082-t137 pages=82 -->
-Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
+- **Titre** : Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2146,10 +2043,9 @@ province et grande couronne
 
 <!-- p. 83 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 83 -->
 
 <!-- tableau id=p083-t137 pages=83 -->
-Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
+- **Titre** : Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2181,7 +2077,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 84 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -2220,7 +2115,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 85 -->
 
 - Vols à main armée – total des index 15 – 16 – 17 – 19
 
@@ -2259,7 +2153,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 86 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -2299,10 +2192,9 @@ province et grande couronne
 
 <!-- p. 87 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 87 -->
 
 <!-- tableau id=p087-t137 pages=87 -->
-Vols avec violence à main armée - index 15 - 16 - 17 - 19
+- **Titre** : Vols avec violence à main armée - index 15 - 16 - 17 - 19
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2334,10 +2226,9 @@ province et grande couronne
 
 <!-- p. 88 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 88 -->
 
 <!-- tableau id=p088-t137 pages=88 -->
-Vols avec violence à main armée - index 15 - 16 - 17 - 19
+- **Titre** : Vols avec violence à main armée - index 15 - 16 - 17 - 19
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2369,10 +2260,9 @@ province et grande couronne
 
 <!-- p. 89 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 89 -->
 
 <!-- tableau id=p089-t137 pages=89 -->
-Vols avec violence à main armée - index 15 - 16 - 17 - 19
+- **Titre** : Vols avec violence à main armée - index 15 - 16 - 17 - 19
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2404,7 +2294,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 90 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -2430,7 +2319,7 @@ province et grande couronne
 Tableau 12 : Faits constatés par habitant - TOUTES CSP de moins de 50 000 habitants
 
 <!-- tableau id=p090-t452 pages=90 -->
-province et grande couronne
+- **Titre** : province et grande couronne
 
 | Vols avec violence à main armée - index 15 - 16 - 17 - 19 -24,1% -30,8% -38,3% -18,3% Evolution 2009/2000 | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2441,7 +2330,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 91 -->
 
 - Vols avec violence avec arme blanche – total des index 20 – 22
 
@@ -2480,7 +2368,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 92 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -2520,10 +2407,9 @@ province et grande couronne
 
 <!-- p. 93 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 93 -->
 
 <!-- tableau id=p093-t137 pages=93 -->
-Vols avec violence avec arme blanche - index 20 - 22
+- **Titre** : Vols avec violence avec arme blanche - index 20 - 22
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2555,10 +2441,9 @@ province et grande couronne
 
 <!-- p. 94 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 94 -->
 
 <!-- tableau id=p094-t137 pages=94 -->
-Vols avec violence avec arme blanche - index 20 - 22
+- **Titre** : Vols avec violence avec arme blanche - index 20 - 22
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2590,10 +2475,9 @@ province et grande couronne
 
 <!-- p. 95 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 95 -->
 
 <!-- tableau id=p095-t137 pages=95 -->
-Vols avec violence avec arme blanche - index 20 - 22
+- **Titre** : Vols avec violence avec arme blanche - index 20 - 22
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2625,7 +2509,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 96 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -2664,7 +2547,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 97 -->
 
 - Vols avec violence sans arme – total des index 23 – 25 – 26
 
@@ -2703,7 +2585,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 98 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -2743,10 +2624,9 @@ province et grande couronne
 
 <!-- p. 99 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 99 -->
 
 <!-- tableau id=p099-t137 pages=99 -->
-Vols avec violence sans arme - index 23 - 25 - 26
+- **Titre** : Vols avec violence sans arme - index 23 - 25 - 26
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2778,10 +2658,9 @@ province et grande couronne
 
 <!-- p. 100 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 100 -->
 
 <!-- tableau id=p100-t137 pages=100 -->
-Vols avec violence sans arme - index 23 - 25 - 26
+- **Titre** : Vols avec violence sans arme - index 23 - 25 - 26
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2813,10 +2692,9 @@ province et grande couronne
 
 <!-- p. 101 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 101 -->
 
 <!-- tableau id=p101-t137 pages=101 -->
-Vols avec violence sans arme - index 23 - 25 - 26
+- **Titre** : Vols avec violence sans arme - index 23 - 25 - 26
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2835,7 +2713,7 @@ Vols avec violence sans arme - index 23 - 25 - 26
 Tableau 10 : Faits constatés par habitant - TOUTES CSP de 50 000 à 100 000 habitants
 
 <!-- tableau id=p101-t452 pages=101 -->
-province et grande couronne
+- **Titre** : province et grande couronne
 
 | Vols avec violence sans arme - index 23 - 25 - 26 1,5% -0,4% 0,7% 6,1% Evolution 2009/2000 | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2846,7 +2724,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 102 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -2885,7 +2762,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 103 -->
 
 - VOLS ET CAMBRIOLAGES SANS VIOLENCE
 
@@ -2913,10 +2789,9 @@ Tableau 2 : Faits constatés par habitant - TOUTES CSP
 province et grande couronne
 
 <!-- p. 104 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 104 -->
 
 <!-- tableau id=p104-t085 pages=104 -->
-TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
+- **Titre** : TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
 
 |  | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 | Evolution 2009/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2927,7 +2802,6 @@ TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 105 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -2967,10 +2841,9 @@ province et grande couronne
 
 <!-- p. 106 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 106 -->
 
 <!-- tableau id=p106-t137 pages=106 -->
-TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
+- **Titre** : TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3002,10 +2875,9 @@ province et grande couronne
 
 <!-- p. 107 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 107 -->
 
 <!-- tableau id=p107-t137 pages=107 -->
-TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
+- **Titre** : TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3037,10 +2909,9 @@ province et grande couronne
 
 <!-- p. 108 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 108 -->
 
 <!-- tableau id=p108-t137 pages=108 -->
-TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
+- **Titre** : TOTAL Cambriolages et vols sans violence- index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3072,7 +2943,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 109 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -3111,7 +2981,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 110 -->
 
 - Cambriolages – total des index 29 – 30 (non compris les cambriolages de locaux d’habitation principales et de résidences secondaires)
 
@@ -3148,7 +3017,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 111 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -3188,10 +3056,9 @@ province et grande couronne
 
 <!-- p. 112 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 112 -->
 
 <!-- tableau id=p112-t137 pages=112 -->
-Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
+- **Titre** : Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3223,10 +3090,9 @@ province et grande couronne
 
 <!-- p. 113 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 113 -->
 
 <!-- tableau id=p113-t137 pages=113 -->
-Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
+- **Titre** : Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3258,10 +3124,9 @@ province et grande couronne
 
 <!-- p. 114 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 114 -->
 
 <!-- tableau id=p114-t137 pages=114 -->
-Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
+- **Titre** : Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3293,7 +3158,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 115 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -3332,7 +3196,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 117 -->
 
 - Vols simples sans violence – total des index 31 – 32 – 35 – 36 – 37 – 38
 
@@ -3369,7 +3232,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 118 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -3409,10 +3271,9 @@ province et grande couronne
 
 <!-- p. 118 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 119 -->
 
 <!-- tableau id=p118-t137 pages=118 -->
-Vols simples - index 31 -32 - 35 - 36 - 37 - 38
+- **Titre** : Vols simples - index 31 -32 - 35 - 36 - 37 - 38
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3444,10 +3305,9 @@ province et grande couronne
 
 <!-- p. 119 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 120 -->
 
 <!-- tableau id=p119-t137 pages=119 -->
-Vols simples - index 31 -32 - 35 - 36 - 37 - 38
+- **Titre** : Vols simples - index 31 -32 - 35 - 36 - 37 - 38
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3479,10 +3339,9 @@ province et grande couronne
 
 <!-- p. 120 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 121 -->
 
 <!-- tableau id=p120-t137 pages=120 -->
-Vols simples - index 31 -32 - 35 - 36 - 37 - 38
+- **Titre** : Vols simples - index 31 -32 - 35 - 36 - 37 - 38
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3514,7 +3373,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 122 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -3553,12 +3411,11 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 123 -->
 
 - Vols simples contre des particuliers dans des locaux ou lieux publics – Index 43
 
 <!-- tableau id=p122-t170 pages=122 -->
-Tableau 1 : Faits constatés - TOUTES CSP province et grande couronne
+- **Titre** : Tableau 1 : Faits constatés - TOUTES CSP province et grande couronne
 
 |  | Nom | Autres vols simples contre des particuliers › Nbre pop 2009 CSP | Autres vols simples contre des particuliers › Nbre 2000 caméras |  | dans des locaux ou lieux › 2001 | dans des locaux ou lieux |  | dans des locaux ou lieux › 2002 | publics - index 43 › 2003 | publics - index 43 › 2004 2005 | 2006 |  | 2007 | 2008 |  | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3580,7 +3437,6 @@ Tableau 1 : Faits constatés - TOUTES CSP province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 124 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -3620,10 +3476,9 @@ province et grande couronne
 
 <!-- p. 124 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 125 -->
 
 <!-- tableau id=p124-t137 pages=124 -->
-Autres vols simples contre des particuliers dans des locaux ou lieux publics - index 43
+- **Titre** : Autres vols simples contre des particuliers dans des locaux ou lieux publics - index 43
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3655,10 +3510,9 @@ province et grande couronne
 
 <!-- p. 125 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 126 -->
 
 <!-- tableau id=p125-t137 pages=125 -->
-Autres vols simples contre des particuliers dans des locaux ou lieux publics - index 43
+- **Titre** : Autres vols simples contre des particuliers dans des locaux ou lieux publics - index 43
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3690,7 +3544,6 @@ province et grande couronne
 
 <!-- p. 126 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 127 -->
 
 <!-- tableau id=p126-t137 pages=126 -->
 | Autres vols simples contre des particuliers dans des locaux ou lieux publics - index 43 2009 -7,9% -8,9% -17,3% -1,4% 32 333 13 345 6 108 12 880 | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
@@ -3721,7 +3574,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 128 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -3760,14 +3612,13 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 129 -->
 
 - COUPS ET BLESSURES VOLONTAIRES – TOTAL DES INDEX 6 - 7
 
 Tableau 1 : Faits constatés - TOUTES CSP
 
 <!-- tableau id=p128-t166 pages=128 -->
-province et grande couronne
+- **Titre** : province et grande couronne
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3778,7 +3629,7 @@ province et grande couronne
 Toutes CSP 333
 
 <!-- tableau id=p128-t234 pages=128 -->
-24 997 455 4 950 61 373 66 709 70 524 75 637 77 312 83 378 92 058 97 629 103 561 108 181
+- **Titre** : 24 997 455 4 950 61 373 66 709 70 524 75 637 77 312 83 378 92 058 97 629 103 561 108 181
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3799,10 +3650,9 @@ Tableau 2 : Faits constatés par habitant - TOUTES CSP
 province et grande couronne
 
 <!-- p. 129 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 130 -->
 
 <!-- tableau id=p129-t093 pages=129 -->
-Coups et blessures volontaires - index 6 - 7
+- **Titre** : Coups et blessures volontaires - index 6 - 7
 
 |  | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 | Evolution 2009/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3813,7 +3663,6 @@ Coups et blessures volontaires - index 6 - 7
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 131 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -3853,10 +3702,9 @@ province et grande couronne
 
 <!-- p. 131 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 132 -->
 
 <!-- tableau id=p131-t137 pages=131 -->
-Coups et blessures volontaires - index 6 - 7
+- **Titre** : Coups et blessures volontaires - index 6 - 7
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3888,10 +3736,9 @@ province et grande couronne
 
 <!-- p. 132 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 133 -->
 
 <!-- tableau id=p132-t137 pages=132 -->
-Coups et blessures volontaires - index 6 - 7
+- **Titre** : Coups et blessures volontaires - index 6 - 7
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3923,10 +3770,9 @@ province et grande couronne
 
 <!-- p. 133 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 134 -->
 
 <!-- tableau id=p133-t137 pages=133 -->
-Coups et blessures volontaires - index 6 - 7
+- **Titre** : Coups et blessures volontaires - index 6 - 7
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3958,7 +3804,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 135 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -3997,7 +3842,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 136 -->
 
 - DESTRUCTIONS ET DEGRADATIONS – TOTAL DES INDEX 66 – 67 - 68
 
@@ -4025,10 +3869,9 @@ Tableau 2 : Faits constatés par habitant - TOUTES CSP
 province et grande couronne
 
 <!-- p. 136 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 137 -->
 
 <!-- tableau id=p136-t085 pages=136 -->
-Autres destructions et dégradations - index 66 - 67 - 68
+- **Titre** : Autres destructions et dégradations - index 66 - 67 - 68
 
 |  | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 | Evolution 2009/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4039,7 +3882,6 @@ Autres destructions et dégradations - index 66 - 67 - 68
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 138 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -4079,10 +3921,9 @@ province et grande couronne
 
 <!-- p. 138 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 139 -->
 
 <!-- tableau id=p138-t137 pages=138 -->
-Autres destructions et dégradations - index 66 - 67 - 68
+- **Titre** : Autres destructions et dégradations - index 66 - 67 - 68
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4114,10 +3955,9 @@ province et grande couronne
 
 <!-- p. 139 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 140 -->
 
 <!-- tableau id=p139-t137 pages=139 -->
-Autres destructions et dégradations - index 66 - 67 - 68
+- **Titre** : Autres destructions et dégradations - index 66 - 67 - 68
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4149,10 +3989,9 @@ province et grande couronne
 
 <!-- p. 140 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants province et grande couronne -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 141 -->
 
 <!-- tableau id=p140-t137 pages=140 -->
-Autres destructions et dégradations - index 66 - 67 - 68
+- **Titre** : Autres destructions et dégradations - index 66 - 67 - 68
 
 |  | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4184,7 +4023,6 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 142 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -4223,12 +4061,10 @@ province et grande couronne
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 143 -->
 
 ## ANNEXE 5 : EVOLUTION DE LA DELINQUANCE PETITE COURONNE PAR GROUPES D’INDEX
 
 <!-- p. 143 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 144 -->
 
 ## ANNEXE 5 : EVOLUTION DE LA DELINQUANCE PETITE COURONNE PAR GROUPES D’INDEX
 
@@ -4269,7 +4105,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 145 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -4308,7 +4143,6 @@ petite couronne
 
 <!-- p. 145 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 146 -->
 
 <!-- tableau id=p145-t137 pages=145 -->
 TOTAL Vols avec violence - Index 15 - 16 - 17 - 19 -20 - 22 - 23 - 25 - 26
@@ -4345,7 +4179,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 147 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -4384,7 +4217,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 148 -->
 
 - Vols à main armée – total des index 15 – 16 – 17 – 19
 
@@ -4423,7 +4255,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 149 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -4462,7 +4293,6 @@ petite couronne
 
 <!-- p. 149 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 150 -->
 
 <!-- tableau id=p149-t137 pages=149 -->
 Vols avec armes - Index 15 - 16 - 17 - 19
@@ -4499,7 +4329,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 151 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -4536,14 +4365,13 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 152 -->
 
 - Vols avec violence avec arme blanche – total des index 20 - 22
 
 Tableau 1 : Faits constatés - TOUTES CSP
 
 <!-- tableau id=p151-t191 pages=151 -->
-petite couronne
+- **Titre** : petite couronne
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4567,7 +4395,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 153 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -4606,7 +4433,6 @@ petite couronne
 
 <!-- p. 153 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 154 -->
 
 <!-- tableau id=p153-t137 pages=153 -->
 Vols avec violence avec arme blanche - Index 20 - 22
@@ -4643,7 +4469,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 155 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -4680,14 +4505,13 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 156 -->
 
 - Vols avec violence sans arme – total des index 23 – 25 - 26
 
 Tableau 1 : Faits constatés - TOUTES CSP
 
 <!-- tableau id=p155-t189 pages=155 -->
-petite couronne
+- **Titre** : petite couronne
 
 |  | Nom | pop | Vols › Nbre 2009 CSP | avec violence sans arme - Index 23 - 25 - 26 › Nbre caméras | avec violence sans arme - Index 23 - 25 - 26 › 2000 | avec violence sans arme - Index 23 - 25 - 26 | avec violence sans arme - Index 23 - 25 - 26 › 2001 | avec violence sans arme - Index 23 - 25 - 26 › 2002 | avec violence sans arme - Index 23 - 25 - 26 › 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |  | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4709,7 +4533,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 157 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -4748,7 +4571,6 @@ petite couronne
 
 <!-- p. 157 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 158 -->
 
 <!-- tableau id=p157-t137 pages=157 -->
 Vols avec violence sans arme - Index 23 - 25 - 26
@@ -4785,7 +4607,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 159 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -4822,7 +4643,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 160 -->
 
 - VOLS ET CAMBRIOLAGES SANS VIOLENCE
 
@@ -4852,10 +4672,9 @@ Tableau 2 : Faits constatés par habitant - TOUTES CSP
 petite couronne
 
 <!-- p. 160 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 161 -->
 
 <!-- tableau id=p160-t085 pages=160 -->
-TOTAL Cambriolages et vols sans violence - Index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
+- **Titre** : TOTAL Cambriolages et vols sans violence - Index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
 
 |  | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 | Evolution 2009/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4866,7 +4685,6 @@ TOTAL Cambriolages et vols sans violence - Index 29 - 30 - 31 - 32 - 35 - 36 - 3
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 162 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -4905,7 +4723,6 @@ petite couronne
 
 <!-- p. 162 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 163 -->
 
 <!-- tableau id=p162-t137 pages=162 -->
 TOTAL Cambriolages et vols sans violence - Index 29 - 30 - 31 - 32 - 35 - 36 - 37 - 38 - 43
@@ -4942,7 +4759,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 164 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -4979,14 +4795,13 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 165 -->
 
 - Cambriolages – total des index 29 - 30
 
 Tableau 1 : Faits constatés - TOUTES CSP
 
 <!-- tableau id=p164-t188 pages=164 -->
-petite couronne
+- **Titre** : petite couronne
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5010,7 +4825,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 166 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -5035,7 +4849,7 @@ petite couronne
 Tableau 4 : Faits constatés par habitant - TOUTES CSP de 100 000 à 150 000 habitants
 
 <!-- tableau id=p165-t458 pages=165 -->
-petite couronne
+- **Titre** : petite couronne
 
 | Cambriolages hors locaux d'habitation et résidences secondaires - Index 29 - 30 -50,0% -53,1% -49,0% -49,4% Evolution 2009/2000 | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5047,7 +4861,6 @@ petite couronne
 
 <!-- p. 166 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 167 -->
 
 <!-- tableau id=p166-t137 pages=166 -->
 Cambriolages hors locaux d'habitation et résidences secondaires - Index 29 - 30
@@ -5084,7 +4897,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 168 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -5121,7 +4933,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 169 -->
 
 - Vols simples sans violence – total des index 31 – 32 – 35 – 36 – 37 - 38
 
@@ -5160,7 +4971,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 170 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -5199,7 +5009,6 @@ petite couronne
 
 <!-- p. 170 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 171 -->
 
 <!-- tableau id=p170-t137 pages=170 -->
 Vols simples sans violence - Index 31 - 32 - 35 - 36 - 37 - 38
@@ -5236,7 +5045,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 172 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -5273,14 +5081,13 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 173 -->
 
 - Vols simples contre des particuliers dans des locaux ou lieux publics – Index 43
 
 Tableau 1 : Faits constatés - TOUTES CSP
 
 <!-- tableau id=p172-t185 pages=172 -->
-petite couronne
+- **Titre** : petite couronne
 
 |  | Nom | Vols simples contre des particuliers dans des locaux › pop | Vols simples contre des particuliers dans des locaux › 2009 | Vols simples contre des particuliers dans des locaux › Nbre CSP | Vols simples contre des particuliers dans des locaux › Nbre caméras | Vols simples contre des particuliers dans des locaux › 2000 | Vols simples contre des particuliers dans des locaux › 2001 | ou lieux publics - Index 43 › 2002 | ou lieux publics - Index 43 | ou lieux publics - Index 43 › 2003 | ou lieux publics - Index 43 › 2004 | 2005 | 2006 | 2007 | 2008 |  | 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5302,7 +5109,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 174 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -5341,7 +5147,6 @@ petite couronne
 
 <!-- p. 174 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 175 -->
 
 <!-- tableau id=p174-t137 pages=174 -->
 Vols simples contre des particuliers dans des locaux ou lieux publics - Index 43
@@ -5378,7 +5183,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 176 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -5415,7 +5219,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 177 -->
 
 - COUPS ET BLESSURES VOLONTAIRES – TOTAL DES INDEX 6 - 7
 
@@ -5454,7 +5257,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 178 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -5493,7 +5295,6 @@ petite couronne
 
 <!-- p. 178 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 179 -->
 
 <!-- tableau id=p178-t137 pages=178 -->
 Coups et blessures volontaires - index 6 - 7
@@ -5530,7 +5331,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 180 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -5567,7 +5367,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 181 -->
 
 - DESTRUCTIONS ET DEGRADATIONS – TOTAL DES INDEX 66 – 67 - 68
 
@@ -5606,7 +5405,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 182 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -5645,7 +5443,6 @@ petite couronne
 
 <!-- p. 182 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 183 -->
 
 <!-- tableau id=p182-t137 pages=182 -->
 Destructions et dégradations - index 66 - 67 - 68
@@ -5682,7 +5479,6 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 184 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -5719,12 +5515,10 @@ petite couronne
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 185 -->
 
 ## ANNEXE 6 : EVOLUTION DE LA DELINQUANCE FRANCE ENTIERE PAR GROUPES D’INDEX
 
 <!-- p. 185 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 186 -->
 
 ## ANNEXE 6 : EVOLUTION DE LA DELINQUANCE FRANCE ENTIERE PAR GROUPES D’INDEX
 
@@ -5756,10 +5550,9 @@ Tableau 2 : Faits constatés par habitant - TOUTES CSP
 province, petite et grande couronnes
 
 <!-- p. 186 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 187 -->
 
 <!-- tableau id=p186-t085 pages=186 -->
-TOTAL Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
+- **Titre** : TOTAL Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
 
 |  | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 | Evolution 2009/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5770,7 +5563,6 @@ TOTAL Vols avec violence - index 15 - 16 -17 - 19 - 20 - 22 -23 - 25 - 26
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 188 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -5809,7 +5601,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 189 -->
 
 Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants
 
@@ -5847,7 +5638,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 190 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -5885,7 +5675,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 191 -->
 
 Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants
 
@@ -5924,7 +5713,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 192 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -5963,14 +5751,13 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 193 -->
 
 - Vols à main armée – total des index 15 – 16 – 17 – 19
 
 Tableau 1 : Faits constatés - TOUTES CSP
 
 <!-- tableau id=p192-t161 pages=192 -->
-province, petite et grande couronnes
+- **Titre** : province, petite et grande couronnes
 
 | Vols à main armée - index 15 - 16 - 17 - 19 2009 -18,7% -31,0% 835 -4,0% -11,2% 3 427 1 320 1 272 | Nom | pop 2009 | Nbre CSP | Nbre caméras | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6000,7 +5787,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 194 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -6040,7 +5826,6 @@ province, petite et grande couronnes
 
 <!-- p. 194 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 195 -->
 
 <!-- tableau id=p194-t137 pages=194 -->
 Vols à main armée - index 15 - 16 - 17 - 19
@@ -6077,7 +5862,6 @@ province, petite et grande couronnes
 
 <!-- p. 195 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 196 -->
 
 <!-- tableau id=p195-t137 pages=195 -->
 Vols à main armée - index 15 - 16 - 17 - 19
@@ -6114,7 +5898,6 @@ province, petite et grande couronnes
 
 <!-- p. 196 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 197 -->
 
 <!-- tableau id=p196-t137 pages=196 -->
 Vols à main armée - index 15 - 16 - 17 - 19
@@ -6151,7 +5934,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 198 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -6190,7 +5972,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 199 -->
 
 - Vols avec violence avec arme blanche – total des index 20 – 22
 
@@ -6216,7 +5997,7 @@ province, petite et grande couronnes
 Tableau 2 : Faits constatés par habitant - TOUTES CSP
 
 <!-- tableau id=p198-t486 pages=198 -->
-province, petite et grande couronnes
+- **Titre** : province, petite et grande couronnes
 
 | Vols avec violence avec arme blanche - index 20 - 22 -46,5% -53,5% -45,7% -39,0% Evolution 2009/2000 | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6227,7 +6008,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 200 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -6266,7 +6046,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 201 -->
 
 Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants
 
@@ -6304,7 +6083,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 202 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -6342,7 +6120,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 203 -->
 
 Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants
 
@@ -6381,7 +6158,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 204 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -6407,7 +6183,7 @@ province, petite et grande couronnes
 Tableau 12 : Faits constatés par habitant - TOUTES CSP de moins de 50 000 habitants
 
 <!-- tableau id=p203-t446 pages=203 -->
-province, petite et grande couronnes
+- **Titre** : province, petite et grande couronnes
 
 | Vols avec violence avec arme blanche - index 20 - 22 -53,2% -54,1% -55,9% -52,6% Evolution 2009/2000 | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6418,7 +6194,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 205 -->
 
 - Vols avec violence sans arme – total des index 23 – 25 – 26
 
@@ -6457,7 +6232,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 206 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -6496,7 +6270,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 207 -->
 
 Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants
 
@@ -6535,7 +6308,6 @@ province, petite et grande couronnes
 
 <!-- p. 207 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 208 -->
 
 <!-- tableau id=p207-t139 pages=207 -->
 Vols avec violence sans arme - index 23 - 25 - 26
@@ -6571,7 +6343,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 209 -->
 
 Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants
 
@@ -6610,7 +6381,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 210 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -6649,7 +6419,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 211 -->
 
 - VOLS ET CAMBRIOLAGES SANS VIOLENCE
 
@@ -6690,7 +6459,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 212 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -6729,7 +6497,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 213 -->
 
 Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants
 
@@ -6767,7 +6534,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 214 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -6805,7 +6571,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 215 -->
 
 Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants
 
@@ -6844,7 +6609,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 216 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -6883,7 +6647,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 217 -->
 
 - Cambriolages – total des index 29 – 30 (non compris les cambriolages de locaux d’habitation principales et de résidences secondaires)
 
@@ -6922,7 +6685,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 218 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -6961,7 +6723,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 219 -->
 
 Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants
 
@@ -6999,7 +6760,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 220 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -7037,7 +6797,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 221 -->
 
 Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants
 
@@ -7076,7 +6835,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 222 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -7102,7 +6860,7 @@ province, petite et grande couronnes
 Tableau 12 : Faits constatés par habitant - TOUTES CSP de moins de 50 000 habitants
 
 <!-- tableau id=p221-t449 pages=221 -->
-province, petite et grande couronnes
+- **Titre** : province, petite et grande couronnes
 
 | Cambriolages hors locaux d'habitation et résidences secondaires - index 29 - 30 -36,1% -39,1% -29,8% -35,5% Evolution 2009/2000 | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7113,7 +6871,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 223 -->
 
 - Vols simples sans violence – total des index 31 – 32 – 35 – 36 – 37 – 38
 
@@ -7155,7 +6912,7 @@ hab - 2000
 hab - 2009
 
 <!-- tableau id=p222-t570 pages=222 -->
-Toutes CSP 393 27,2 15,7 -42,4%
+- **Titre** : Toutes CSP 393 27,2 15,7 -42,4%
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7169,7 +6926,6 @@ Total général
 [^27]: 27 700 233 29 272 109 6 328 753 759 458 415
 
 <!-- p. 223 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 224 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -7208,7 +6964,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 225 -->
 
 Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants
 
@@ -7246,7 +7001,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 226 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -7284,7 +7038,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 227 -->
 
 Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants
 
@@ -7323,7 +7076,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 228 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -7349,7 +7101,7 @@ province, petite et grande couronnes
 Tableau 12 : Faits constatés par habitant - TOUTES CSP de moins de 50 000 habitants
 
 <!-- tableau id=p227-t448 pages=227 -->
-province, petite et grande couronnes
+- **Titre** : province, petite et grande couronnes
 
 | Vols simples sans violence - index 31 -32 - 35 - 36 - 37 - 38 -43,9% -46,6% -41,3% -43,0% Evolution 2009/2000 | Nom | pop 1999 | pop 2009 | nbre CSP | caméras | 2000 | 2009 | FC pour 1000 hab - 2000 | FC pour 1000 hab - 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7360,7 +7112,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 229 -->
 
 - Vols simples contre des particuliers dans des locaux ou lieux publics – Index 43
 
@@ -7399,7 +7150,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 230 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -7438,7 +7188,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 231 -->
 
 Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants
 
@@ -7476,7 +7225,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 232 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -7514,7 +7262,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 233 -->
 
 Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants
 
@@ -7553,7 +7300,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 234 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -7592,7 +7338,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 235 -->
 
 - COUPS ET BLESSURES VOLONTAIRES – TOTAL DES INDEX 6 - 7
 
@@ -7631,7 +7376,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 236 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -7671,7 +7415,6 @@ province, petite et grande couronnes
 
 <!-- p. 236 -->
 <!-- entete-page: Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 237 -->
 
 <!-- tableau id=p236-t137 pages=236 -->
 Coups et blessures volontaires - index 6 - 7
@@ -7708,7 +7451,6 @@ province, petite et grande couronnes
 
 <!-- p. 237 -->
 <!-- entete-page: Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 238 -->
 
 <!-- tableau id=p237-t137 pages=237 -->
 Coups et blessures volontaires - index 6 - 7
@@ -7745,10 +7487,9 @@ province, petite et grande couronnes
 
 <!-- p. 238 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 239 -->
 
 <!-- tableau id=p238-t138 pages=238 -->
-province, petite et grande couronnes
+- **Titre** : province, petite et grande couronnes
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7759,7 +7500,7 @@ province, petite et grande couronnes
 Toutes CSP 132
 
 <!-- tableau id=p238-t206 pages=238 -->
-9 203 759 2 514 22 914 24 977 25 561 27 302 27 834 29 661 32 488 34 311 36 241 36 677
+- **Titre** : 9 203 759 2 514 22 914 24 977 25 561 27 302 27 834 29 661 32 488 34 311 36 241 36 677
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7791,7 +7532,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 240 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -7810,7 +7550,7 @@ CSP
 Toutes CSP 196
 
 <!-- tableau id=p239-t206 pages=239 -->
-5 808 047 1 136 12 929 14 504 15 424 16 683 16 952 18 434 19 845 20 770 21 891 23 351
+- **Titre** : 5 808 047 1 136 12 929 14 504 15 424 16 683 16 952 18 434 19 845 20 770 21 891 23 351
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7844,7 +7584,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 241 -->
 
 - DESTRUCTIONS ET DEGRADATIONS – TOTAL DES INDEX 66 – 67 - 68
 
@@ -7883,7 +7622,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 242 -->
 
 Tableau 3 : Faits constatés - TOUTES CSP de plus de 250 000 habitants
 
@@ -7922,7 +7660,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 243 -->
 
 Tableau 5 : Faits constatés - TOUTES CSP de 150 000 à 250 000 habitants
 
@@ -7960,7 +7697,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 244 -->
 
 Tableau 7 : Faits constatés - TOUTES CSP de 100 000 à 150 000 habitants
 
@@ -7999,7 +7735,6 @@ province, petite et grande couronnes
 
 <!-- p. 244 -->
 <!-- entete-page: Tableau 9 : Faits constatés - TOUTES CSP de 50 000 à 100 000 habitants -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 245 -->
 
 <!-- tableau id=p244-t139 pages=244 -->
 Destructions et dégradations - index 66 - 67 - 68
@@ -8036,7 +7771,6 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 246 -->
 
 Tableau 11 : Faits constatés - TOUTES CSP de moins de 50 000 habitants
 
@@ -8075,12 +7809,10 @@ province, petite et grande couronnes
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 247 -->
 
 ## ANNEXE 7 : EVOLUTION DE LA DELINQUANCE FRANCE ENTIERE PAR GROUPES D’INDEX EN ZONE GENDARMERIE
 
 <!-- p. 247 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 248 -->
 
 # Evolution de la délinquance France entière
 
@@ -8122,7 +7854,6 @@ Tableau 2 : Faits constatés - Total vols à main armé index 15 – 16 – 17 -
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 249 -->
 
 <!-- tableau id=p248-t123 pages=248 -->
 Vols avec violence avec arme blanche - Index 20 - 22
@@ -8158,7 +7889,6 @@ Tableau 4 : Faits constatés -  total vols avec violence sans arme
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 250 -->
 
 - VOLS ET CAMBRIOLAGES SANS VIOLENCE
 
@@ -8200,10 +7930,9 @@ Tableau 2 : Faits constatés - Total cambriolages
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 251 -->
 
 <!-- tableau id=p250-t118 pages=250 -->
-Tableau 3 : Faits constatés - Total vols simples sans violence
+- **Titre** : Tableau 3 : Faits constatés - Total vols simples sans violence
 
 | Vols simples sans violence - Index 31 - 32 - 35 - 36 - 37 - 38 2009 29754 -37,2% 10156 -39,8% 1114 -55,2% 18484 -34,1% › Nom | Pop 2009 | Nbre de communes | Nbre Caméras | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8236,7 +7965,6 @@ publics
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 252 -->
 
 - COUPS ET BLESSURES VOLONTAIRES
 
@@ -8278,7 +8006,6 @@ Tableau 1 : faits constatés – Total destructions et dégradations
 ## ANNEXE 8 : LISTE DES PERSONNES RENCONRTREES
 
 <!-- p. 252 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 254 -->
 
 ## LISTE DES PERSONNES RENCONTREES
 
@@ -8317,7 +8044,6 @@ Tableau 1 : faits constatés – Total destructions et dégradations
 - Monsieur Didier MARTIN, préfet, secrétaire général pour l'administration
 
 <!-- p. 253 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 255 -->
 
 - Monsieur Thierry LEBLOND, ingénieur général de l'armement, directeur de projet vidéoprotection auprès du préfet secrétaire général pour l'administration
 
@@ -8362,7 +8088,6 @@ Tableau 1 : faits constatés – Total destructions et dégradations
 - Monsieur Gérard MOISSELIN, préfet de la région Centre, préfet du Loiret
 
 <!-- p. 254 -->
-<!-- pied-page: IGA/IGPN/IGGN – Rapport complémentaire sur l’efficacité de la vidéoprotection - novembre 2010 256 -->
 
 - Monsieur Etienne LAGUARIGUE de SURVILLIERS, directeur de cabinet du préfet
 

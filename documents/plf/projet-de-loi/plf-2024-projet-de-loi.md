@@ -253,7 +253,7 @@ La maîtrise des dépenses doit s’accompagner d’un renforcement de la qualit
 Cette maîtrise de la dépense permettra, sans remettre en cause l’objectif de normalisation des comptes publics, de mettre en œuvre les baisses d’impôt annoncées par le Président de la République et ainsi de consolider la baisse de la fiscalité engagée sous le mandat précédent et dès le début du mandat actuel. Au total, pendant le mandat actuel, le taux de prélèvement obligatoire devrait baisser de plus d’un point de PIB, passant de 45,4 % en 2022 à 44,4 % en 2027. Ainsi, l’objectif de soutenir le pouvoir d’achat des Français et la compétitivité des entreprises demeure un axe fort de la politique du Gouvernement. Cet objectif sera poursuivi, notamment avec la suppression progressive de la cotisation sur la valeur ajoutée des entreprises (CVAE), et une baisse supplémentaire de 2 Md€ d’impôts pour les ménages. La poursuite de cette stratégie s’accompagnera de mesures de lutte contre la fraude et d’une fiscalité cohérente avec la politique de transition écologique.
 
 <!-- tableau id=p013-t323 pages=13 -->
-(En points de produit intérieur brut sauf mention contraire) Ensemble des administrations publiques
+- **Titre** : (En points de produit intérieur brut sauf mention contraire) Ensemble des administrations publiques
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@ Cette maîtrise de la dépense permettra, sans remettre en cause l’objectif de
 | › Administrations de sécurité sociale |  |  |  |  |  |  |
 | Solde | 0,4 | 0,7 | 0,6 | 0,7 | 0,9 | 1,0 |
 
-* hors crédit d’impôt, hors transferts, à champ constant.
+- **Note** : * hors crédit d’impôt, hors transferts, à champ constant.
 <!-- /tableau -->
 
 ###### d. Le ratio de dette des administrations publiques amorcera sa décrue en 2025
@@ -609,7 +609,9 @@ Une mesure de périmètre de +1,2 M€ est positionnée sur la mission « Défen
 
 ## ÉVALUATION DES RECETTES DU BUDGET GENERAL
 
-<!-- tableau id=p029-t190 pages=29 unite="(en millions d'euros)" -->
+<!-- tableau id=p029-t190 pages=29 -->
+- **Unité** : (en millions d'euros)
+
 | Désignation des recettes | Évaluations › initiales pour 2023 | Évaluations › révisées pour 2023 | Évaluations › pour 2024 |
 | --- | --- | --- | --- |
 | A. Recettes fiscales | 455 249 | 470 636 | 485 384 |
@@ -661,10 +663,8 @@ Le présent projet de loi, délibéré en Conseil des ministres, après avis du 
 
 (1) Les prévisions de solde structurel et de solde effectif de l’ensemble des administrations publiques, les prévisions de solde par sous-secteur, la prévision, déclinée par sous-secteur d’administration publique, de l’objectif d’évolution en volume et la prévision en milliards d’euros courants des dépenses d’administrations publiques, les prévisions de prélèvements obligatoires, de dépenses et d’endettement de l’ensemble des administrations pour l’année 2024, les prévisions pour 2024 de ces mêmes agrégats de la loi de programmation des finances publiques pour les années 2023 à 2027, ainsi que les données d’exécution pour l’année 2022 et les prévisions d’exécution pour l’année 2023 de ces mêmes agrégats, s’établissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p033-t295 pages=33 -->
-(2)
+- **Titre** : (2)
 
 | En % du PIB sauf mention contraire › Projet de loi de finances pour 2024 | 2022 › Projet de loi de finances pour 2024 | 2023 › Projet de loi de finances pour 2024 | 2024 › Projet de loi de finances pour 2024 | 2024 › PLPFP 2023-2027 |
 | --- | --- | --- | --- | --- |
@@ -718,7 +718,7 @@ Le scénario potentiel retenu dans ce projet de loi de finances est cohérent av
 Les incertitudes autour de ces prévisions restent importantes. Les finances publiques sont sensibles aux aléas sur les évolutions macroéconomiques et en particulier aux variations des prix de l’énergie, qui jouent fortement sur le coût des mesures mises en place pour protéger les Français, en premier lieu desquelles les boucliers tarifaires sur l’énergie.
 
 <!-- tableau id=p034-t616 pages=34 -->
-Pour mémoire :
+- **Titre** : Pour mémoire :
 
 | Pour mémoire : en Md€ | Exécution 2022 | Prévision d’exécution 2023 | Prévision 2024 |
 | --- | --- | --- | --- |
@@ -795,7 +795,7 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (17) 1° Le tableau du a est ainsi rédigé :
 
 <!-- tableau id=p036-t594 pages=36-37 -->
-(18) «
+- **Titre** : (18) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -829,7 +829,7 @@ Cet article autorise la perception des impôts et produits existants pendant l�
 (19) 2° Le tableau du b est ainsi rédigé :
 
 <!-- tableau id=p037-t593 pages=37-39 -->
-(20) «
+- **Titre** : (20) «
 
 | Base mensuelle de prélèvement | Taux proportionnel |
 | --- | --- |
@@ -2078,7 +2078,7 @@ Corrélativement, il supprime la possibilité pour les mineurs d’ouvrir un pla
 (523) « Art 223 WA nonies. – 1. Par dérogation à l’article 223 WA ter, pour les exercices ouverts à compter du 31 décembre des années mentionnées ci-dessous, le taux de la déduction pour charges de personnel est fixé comme suit :
 
 <!-- tableau id=p068-t210 pages=68 -->
-(524) «
+- **Titre** : (524) «
 
 | Exercice ouvert à compter du 31 décembre de l’année : | Année | Taux applicable |
 | --- | --- | --- |
@@ -2097,7 +2097,7 @@ Corrélativement, il supprime la possibilité pour les mineurs d’ouvrir un pla
 (525) « 2. Par dérogation à l’article 223 WA quater, pour les exercices ouverts à compter du 31 décembre des années mentionnées ci-dessous, le taux de la déduction pour actifs corporels est fixé comme suit :
 
 <!-- tableau id=p068-t456 pages=68 -->
-(526) «
+- **Titre** : (526) «
 
 | Exercice ouvert à compter du 31 décembre de l’année : | Année | Taux applicable |
 | --- | --- | --- |
@@ -3195,7 +3195,7 @@ Conformément aux obligations prévues par le droit européen des aides d’Éta
 (22) « 1° Supérieurs aux seuils annuels suivants :
 
 <!-- tableau id=p097-t756 pages=97-98 -->
-(23) «
+- **Titre** : (23) «
 
 | Nombre de personnes composant le ménage | Île-de-France (en euros) | Autres régions (en euros) |
 | --- | --- | --- |
@@ -4103,7 +4103,7 @@ Ce plafond serait revalorisé chaque année en fonction de l’évolution de l�
 (30) « Art. 293 B. – I. – Pour leurs livraisons de biens et leurs prestations de services, les assujettis établis en France bénéficient d’une franchise qui les dispense du paiement de la taxe sur la valeur ajoutée lorsqu’ils n’ont pas réalisé en France un chiffre d’affaires, évalué dans les conditions prévues à l’article 293 D, excédant les plafonds suivants :
 
 <!-- tableau id=p118-t362 pages=118 -->
-(31) «
+- **Titre** : (31) «
 
 | Année d’évaluation | Chiffre d’affaires national total (€) | Chiffre d’affaires national afférent aux prestations de services autres que les ventes à consommer sur place et prestations d’hébergement (€) |
 | --- | --- | --- |
@@ -4114,7 +4114,7 @@ Ce plafond serait revalorisé chaque année en fonction de l’évolution de l�
 (32) « II. – A. – Les avocats, auteurs d’œuvres de l’esprit et artistes-interprètes assujettis et établis en France bénéficient d’une franchise qui les dispense du paiement de la taxe sur la valeur ajoutée lorsqu’ils n’ont pas réalisé en France un chiffre d’affaires, évalué dans les conditions prévues à l’article 293 D, excédant les plafonds suivants :
 
 <!-- tableau id=p118-t522 pages=118 -->
-(33) «
+- **Titre** : (33) «
 
 | Année d’évaluation | Chiffre d’affaires national afférent aux opérations mentionnées au B du présent II (€) | Chiffre d’affaires national afférent aux opérations autres que celles mentionnées au B du présent II (€) |
 | --- | --- | --- |
@@ -4824,7 +4824,7 @@ BARÈME NEDC
 (63) « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
 <!-- tableau id=p134-t751 pages=134-135 -->
-(64) «
+- **Titre** : (64) «
 
 | BARÈME EN PUISSANCE ADMINISTRATIVE | BARÈME EN PUISSANCE ADMINISTRATIVE |
 | --- | --- |
@@ -5070,7 +5070,7 @@ BARÈME EN PUISSANCE ADMINISTRATIVE
 (98) « Art. L. 421-135. – Le tarif annuel, en fonction de la catégorie d’émissions de polluants, est le suivant :
 
 <!-- tableau id=p139-t144 pages=139 -->
-(99) «
+- **Titre** : (99) «
 
 | CATÉGORIE D’ÉMISSIONS DE POLLUANTS | TARIF ANNUEL (€) |
 | --- | --- |
@@ -5365,7 +5365,7 @@ Le rendement attendu pour la première année est de l’ordre de 600 M€, rép
 (31) « Le seuil mentionné au II bis et au II ter est fixé par décret dans les limites suivantes :
 
 <!-- tableau id=p146-t284 pages=146 -->
-(32) «
+- **Titre** : (32) «
 
 | Éléments constitutifs de la pollution | Unité | Seuils de suivi régulier des rejets › Minimum | Seuils de suivi régulier des rejets › Maximum |
 | --- | --- | --- | --- |
@@ -5414,7 +5414,7 @@ Le rendement attendu pour la première année est de l’ordre de 600 M€, rép
 (45) « III. – Le montant de l’assiette est réputé nul lorsque le nombre des unités de gros bétail est inférieur au seuil suivant déterminé en fonction de la zone considérée :
 
 <!-- tableau id=p147-t185 pages=147 -->
-(46) «
+- **Titre** : (46) «
 
 | Zones | Seuil minimum (en nombre des unités de gros bétail) |
 | --- | --- |
@@ -5592,7 +5592,7 @@ Le rendement attendu pour la première année est de l’ordre de 600 M€, rép
 (126) « B. – 1. Le tarif relatif à chaque usage, autre que l’hydroélectricité, auquel donne lieu le prélèvement est déterminé entre les minima et maxima suivants exprimés en centimes d’euros par mètre cube :
 
 <!-- tableau id=p150-t284 pages=150 -->
-(127) «
+- **Titre** : (127) «
 
 | Usages | Catégorie 1 › Minimum (en centimes d’euros par m³) | Catégorie 1 › Maximum (en centimes d’euros par m³) | Catégorie 2 › Minimum (en centimes d’euros par m³) | Catégorie 2 › Maximum (en centimes d’euros par m³) |
 | --- | --- | --- | --- | --- |
@@ -6631,10 +6631,8 @@ La rétrocession du produit des amendes permet d’accompagner une mobilisation 
 
 (1) Pour 2024, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 44 842 463 483 € qui se répartissent comme suit :
 
-###### (2)
-
 <!-- tableau id=p179-t244 pages=179-180 -->
-(2)
+- **Titre** : (2)
 
 | Intitulé du prélèvement | Montant (en euros) |
 | --- | --- |
@@ -6701,10 +6699,8 @@ Enfin, l’exercice 2024 conduira au versement du solde des montants dus au titr
 
 (1) I.- Le produit des impositions de toutes natures mentionnées à la colonne A et dont le rendement prévisionnel est mentionné à la colonne D est affecté aux bénéficiaires suivants, autres que les collectivités territoriales, leurs établissements publics et les organismes de sécurité sociale, le cas échéant, dans la limite du plafond prévu au II du présent article :
 
-###### (2)
-
 <!-- tableau id=p182-t320 pages=182-195 -->
-(2)
+- **Titre** : (2)
 
 | A. – Impositions de toutes natures | B. - Bénéficiaire actuel | C. - Nouveau bénéficiaire éventuel | D. - Rendement prévisionnel total N+1 (en euros) * |
 | --- | --- | --- | --- |
@@ -6849,10 +6845,8 @@ Enfin, l’exercice 2024 conduira au versement du solde des montants dus au titr
 
 (4) II.- Au titre de l’année 2024, le produit des ressources instituées par les dispositions mentionnées à la colonne A affecté aux bénéficiaires mentionnés à la colonne B est plafonné conformément aux montants inscrits à la colonne C du tableau ci-après :
 
-###### (5)
-
 <!-- tableau id=p195-t703 pages=195-199 -->
-(5)
+- **Titre** : (5)
 
 | A. – Imposition de toutes natures ou ressource affectée | B. – Bénéficiaire | C. – Plafond (en euros) |
 | --- | --- | --- |
@@ -7343,10 +7337,8 @@ S’agissant des dépenses, l’estimation repose sur une prévision de dépense
 
 (1) I. - Pour 2024, les ressources affectées au budget, évaluées dans l’état A annexé à la présente loi, les plafonds des charges et l’équilibre général qui en résulte sont fixés aux montants suivants :
 
-###### (2)
-
 <!-- tableau id=p212-t368 pages=212-213 -->
-(2)
+- **Titre** : (2)
 
 | (en millions d'euros*) › Budget général Recettes fiscales** / dépenses*** Recettes non fiscales Recettes totales / dépenses totales À déduire : Prélèvements sur recettes au profit des collectivités territoriales et de l'Union européenne Montants nets pour le budget général Évaluation des fonds de concours et des attributions de produits Montants nets pour le budget général, y compris fonds de concours Budgets annexes Contrôle et exploitation aériens Publications officielles et information administrative Totaux pour les budgets annexes Évaluation des fonds de concours et des attributions de produits : - Contrôle et exploitation aériens - Publications officielles et information administrative Totaux pour les budgets annexes y compris fonds de concours Comptes spéciaux | RESSOURCES dont fonctionnement dont investissement | RESSOURCES dont fonctionnement dont investissement › 349 424 18 343 4 290 | CHARGES dont fonctionnement dont investissement | CHARGES dont fonctionnement dont investissement › 415 801 29 328 | SOLDE |
 | --- | --- | --- | --- | --- | --- |
@@ -7371,11 +7363,9 @@ S’agissant des dépenses, l’estimation repose sur une prévision de dépense
 |  |  |  |  |  | -5 138 |
 |  | -144 501 |  |  |  |  |
 
-* Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
-
-** Recettes fiscales brutes, minorées des remboursements et dégrèvements d’impôts d’Etat (cf. Etat B, mission "Remboursements et dégrèvements", programme 200).
-
-*** Dépenses budgétaires brutes, minorées des remboursements et dégrèvements d’impôts d’Etat (cf. Etat B, mission "Remboursements et dégrèvements", programme 200).
+- **Note** : * Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
+- **Note** : ** Recettes fiscales brutes, minorées des remboursements et dégrèvements d’impôts d’Etat (cf. Etat B, mission "Remboursements et dégrèvements", programme 200).
+- **Note** : *** Dépenses budgétaires brutes, minorées des remboursements et dégrèvements d’impôts d’Etat (cf. Etat B, mission "Remboursements et dégrèvements", programme 200).
 <!-- /tableau -->
 
 <!-- p. 213 -->
@@ -7385,10 +7375,9 @@ S’agissant des dépenses, l’estimation repose sur une prévision de dépense
 
 (4) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
 
-###### (5)
-
-<!-- tableau id=p213-t435 pages=213 unite="(en milliards d’euros)" -->
-(5)
+<!-- tableau id=p213-t435 pages=213 -->
+- **Titre** : (5)
+- **Unité** : (en milliards d’euros)
 
 | Besoin de financement |  |
 | --- | --- |
@@ -7548,10 +7537,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 
 (1) Le plafond des autorisations des emplois de l’État, pour 2024, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p221-t295 pages=221 -->
-(2)
+- **Titre** : (2)
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en ETPT |
 | --- | --- |
@@ -7607,10 +7594,8 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 
 (1) Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2024, exprimé en équivalents temps plein travaillé, est fixé à 408 281 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p223-t230 pages=223-225 -->
-(2)
+- **Titre** : (2)
 
 | Mission / Programme | Plafond exprimé en ETPT |
 | --- | --- |
@@ -7727,10 +7712,8 @@ Cette évolution intègre :
 
 (1) I. - Pour 2024, le plafond d’autorisation des emplois des agents de droit local des établissements à autonomie financière mentionnés à l’article 66 de la loi n° 73-1150 du 27 décembre 1973 de finances pour 1974, exprimé en équivalents temps plein, est fixé à 3 411. Ce plafond est réparti comme suit
 
-###### (2)
-
 <!-- tableau id=p226-t242 pages=226 -->
-(2)
+- **Titre** : (2)
 
 | MISSION / PROGRAMME | PLAFOND exprimé en équivalents temps plein |
 | --- | --- |
@@ -7755,10 +7738,8 @@ Comme en 2023, ce plafond s’applique aux seuls agents de droit local recrutés
 
 (1) Pour 2024, le plafond d’autorisation des emplois des autorités publiques indépendantes (API) dotées de la personnalité morale, exprimé en équivalents temps plein travaillé, est fixé à 1 744 emplois. Ce plafond est réparti comme suit :
 
-###### (2)
-
 <!-- tableau id=p227-t242 pages=227 -->
-(2)
+- **Titre** : (2)
 
 |  | PLAFOND exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -7790,10 +7771,8 @@ Outre la sortie du champ de cet article de l’Autorité de contrôle prudentiel
 
 (1) Les crédits de paiement disponibles à la fin de l’année 2023 sur les programmes mentionnés dans le tableau figurant ci-dessous peuvent être reportés en 2024, au-delà de la limite globale de 3 % de l’ensemble des crédits initiaux inscrits sur les mêmes titres du programme. Le montant total des crédits de paiement reportés en 2024 ne peut excéder 5 % des crédits de paiement ouverts par la loi de finances de l’année 2023.
 
-###### (2)
-
 <!-- tableau id=p228-t320 pages=228 -->
-(2)
+- **Titre** : (2)
 
 | INTITULE DU PROGRAMME 2023 | INTITULE DE LA MISSION DE RATTACHEMENT 2023 | INTITULE DU PROGRAMME 2024 | INTITULE DE LA MISSION DE RATTACHEMENT 2024 |
 | --- | --- | --- | --- |
@@ -8621,7 +8600,7 @@ Pour accompagner la rénovation de la dotation de soutien aux communes pour la p
 (4) «  Art. L. 2573-55. – Les dispositions du chapitre V du titre III du livre III de la deuxième partie mentionnées dans la colonne de gauche du tableau ci-après sont applicables aux communes en Polynésie française, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
 <!-- tableau id=p261-t367 pages=261 -->
-(5) «
+- **Titre** : (5) «
 
 | DISPOSITIONS APPLICABLES | DANS LEUR RÉDACTION RÉSULTANT DE |
 | --- | --- |
@@ -8694,7 +8673,7 @@ L. 2123-18-2 la loi n° 2022-1726 du 30 décembre 2022
 (15) « Art. L. 2573-10. – Les dispositions de la section 6 du chapitre III du titre II du livre Ier de la deuxième partie mentionnés dans la colonne de gauche du tableau ci-après sont applicables aux communes en Polynésie française, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
 <!-- tableau id=p263-t647 pages=263 -->
-(16) «
+- **Titre** : (16) «
 
 | DISPOSITIONS APPLICABLES | DANS LEUR RÉDACTION RÉSULTANT DE |
 | --- | --- |
@@ -8726,10 +8705,9 @@ Prévue à l’article L. 2335-1 du code général des collectivités territoria
 
 ## ÉTAT A (ARTICLE 34 DU PROJET DE LOI) VOIES ET MOYENS
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p268-t257 pages=268-269 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p268-t257 pages=268-269 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Intitulé de la recette pour 2024 | Évaluation pour 2024 |
 | --- | --- |
@@ -8795,7 +8773,9 @@ BUDGET GÉNÉRAL
 <!-- p. 270 -->
 <!-- entete-page: 270 Projet de loi de finances PLF -->
 
-<!-- tableau id=p270-t120 pages=270 unite="(en euros)" -->
+<!-- tableau id=p270-t120 pages=270 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- |
 | 1721 Timbre unique | 499 000 000 |
@@ -8837,17 +8817,17 @@ BUDGET GÉNÉRAL
 <!-- p. 271 -->
 <!-- entete-page: PLF Projet de loi de finances 271 -->
 
-<!-- tableau id=p271-t134 pages=271 unite="(en euros)" -->
+<!-- tableau id=p271-t134 pages=271 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette pour 2024 | Évaluation pour 2024 |
 | --- | --- |
 | 8. Autres remboursements et dégrèvements d'impôts d'État | -7 791 909 018 |
 | › Remboursements et dégrèvements d'impôts d'État, autres que ceux s'appliquant à l'impôt sur le revenu, l'impôt sur les sociétés, la taxe intérieure de consommation sur les produits énergétiques et la taxe sur la valeur ajoutée | -7 791 909 018 |
 <!-- /tableau -->
 
-###### Recettes non fiscales
-
 <!-- tableau id=p271-t272 pages=271 -->
-Recettes non fiscales
+- **Titre** : Recettes non fiscales
 
 |  |  |
 | --- | --- |
@@ -8882,7 +8862,9 @@ Recettes non fiscales
 <!-- p. 272 -->
 <!-- entete-page: 272 Projet de loi de finances PLF -->
 
-<!-- tableau id=p272-t120 pages=272 unite="(en euros)" -->
+<!-- tableau id=p272-t120 pages=272 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- |
 | 2413 Reversement au titre des créances garanties par l'État | 12 890 000 |
@@ -8922,7 +8904,9 @@ Recettes non fiscales
 <!-- p. 273 -->
 <!-- entete-page: PLF Projet de loi de finances 273 -->
 
-<!-- tableau id=p273-t120 pages=273 unite="(en euros)" -->
+<!-- tableau id=p273-t120 pages=273 -->
+- **Unité** : (en euros)
+
 |  | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- | --- |
 | 2627 | Soulte sur reprise de dette et recettes assimilées | 0 |
@@ -8931,10 +8915,8 @@ Recettes non fiscales
 | 2699 | Autres produits divers | 412 044 507 |
 <!-- /tableau -->
 
-###### Prélèvements sur les recettes de l'État
-
 <!-- tableau id=p273-t277 pages=273 -->
-Prélèvements sur les recettes de l'État
+- **Titre** : Prélèvements sur les recettes de l'État
 
 |  |  |
 | --- | --- |
@@ -8967,7 +8949,9 @@ Prélèvements sur les recettes de l'État
 <!-- p. 274 -->
 <!-- entete-page: 274 Projet de loi de finances PLF -->
 
-<!-- tableau id=p274-t120 pages=274 unite="(en euros)" -->
+<!-- tableau id=p274-t120 pages=274 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- |
 | 3138 Prélèvement sur les recettes de l'État au titre de la dotation globale d'autonomie de la | 90 552 000 |
@@ -8994,10 +8978,9 @@ Prélèvements sur les recettes de l'État
 <!-- p. 275 -->
 <!-- entete-page: PLF Projet de loi de finances 275 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p275-t211 pages=275 unite="(en euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p275-t211 pages=275 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (en euros)
 
 | Intitulé de la recette pour 2024 | Évaluation pour 2024 |
 | --- | --- |
@@ -9030,10 +9013,9 @@ Récapitulation des recettes du budget général
 <!-- p. 276 -->
 <!-- entete-page: 276 Projet de loi de finances PLF -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p276-t196 pages=276 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p276-t196 pages=276 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- |
@@ -9066,10 +9048,9 @@ BUDGETS ANNEXES
 <!-- p. 277 -->
 <!-- entete-page: PLF Projet de loi de finances 277 -->
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p277-t196 pages=277-281 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p277-t196 pages=277-281 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- | --- |
@@ -9191,10 +9172,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 282 -->
 <!-- entete-page: 282 Projet de loi de finances PLF -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p282-t196 pages=282-284 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p282-t196 pages=282-284 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- | --- |
@@ -9274,10 +9254,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 ## ÉTAT B (ARTICLE 35 DU PROJET DE LOI) REPARTITION, PAR MISSION ET PROGRAMME, DES CREDITS DU BUDGET GENERAL
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p285-t291 pages=285-292 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p285-t291 pages=285-292 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9516,10 +9495,9 @@ BUDGET GÉNÉRAL
 
 ## ÉTAT C (ARTICLE 36 DU PROJET DE LOI) REPARTITION, PAR MISSION ET PROGRAMME, DES CREDITS DES BUDGETS ANNEXES
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p293-t291 pages=293 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p293-t291 pages=293 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9540,10 +9518,9 @@ BUDGETS ANNEXES
 
 ## ÉTAT D (ARTICLE 37 DU PROJET DE LOI) REPARTITION, PAR MISSION ET PROGRAMME, DES CREDITS DES COMPTES D'AFFECTATION SPECIALE ET DES COMPTES DE CONCOURS FINANCIERS
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p294-t291 pages=294-295 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p294-t291 pages=294-295 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9580,10 +9557,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 296 -->
 <!-- entete-page: 296 Projet de loi de finances PLF -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p296-t196 pages=296-297 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p296-t196 pages=296-297 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9637,10 +9613,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 ## ÉTAT E (ARTICLE 39 DU PROJET DE LOI) REPARTITION DES AUTORISATIONS DE DECOUVERT
 
-### COMPTES DE COMMERCE
-
-<!-- tableau id=p298-t258 pages=298 unite="(en euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p298-t258 pages=298 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -9658,10 +9633,9 @@ COMPTES DE COMMERCE
 |  | Total | 19 982 609 800 |
 <!-- /tableau -->
 
-### COMPTES D'OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p298-t622 pages=298 unite="(en euros)" -->
-COMPTES D'OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p298-t622 pages=298 -->
+- **Titre** : COMPTES D'OPÉRATIONS MONÉTAIRES
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -9676,10 +9650,8 @@ COMPTES D'OPÉRATIONS MONÉTAIRES
 
 ## ÉTAT F (ARTICLE 35 DU PROJET DE LOI) REPARTITION DES MOYENS GLOBAUX ALLOUES PAR MISSION
 
-### BUDGET GÉNÉRAL
-
 <!-- tableau id=p299-t266 pages=299-312 -->
-BUDGET GÉNÉRAL
+- **Titre** : BUDGET GÉNÉRAL
 
 |  |  |
 | --- | --- |
@@ -10119,10 +10091,8 @@ BUDGET GÉNÉRAL
 <!-- p. 312 -->
 <!-- entete-page: 312 Projet de loi de finances PLF -->
 
-### BUDGETS ANNEXES
-
 <!-- tableau id=p312-t458 pages=312-313 -->
-BUDGETS ANNEXES
+- **Titre** : BUDGETS ANNEXES
 
 |  |  |
 | --- | --- |
@@ -10153,9 +10123,8 @@ BUDGETS ANNEXES
 | dont dotation en fonds propres | 0 |
 | › Ressources affectées*** | 0 |
 
-* Les fonds de concours et attributions de produits correspondent à des données estimatives pour 2024. Ces données sont calculées au regard des informations connues avant le dépôt du projet de loi de finances.
-
-** Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
+- **Note** : * Les fonds de concours et attributions de produits correspondent à des données estimatives pour 2024. Ces données sont calculées au regard des informations connues avant le dépôt du projet de loi de finances.
+- **Note** : ** Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales.
 <!-- /tableau -->
 
 <!-- p. 313 -->
@@ -13674,7 +13643,9 @@ Ratio d'efficience de la gestion des ressources humaines
 
 #### 1. TABLEAU DE COMPARAISON, PAR MISSION ET PROGRAMME DU BUDGET GENERAL, DES CRÉDITS PROPOSÉS POUR 2024 A CEUX VOTÉS POUR 2023 (HORS FONDS DE CONCOURS)
 
-<!-- tableau id=p360-t294 pages=360 unite="(en euros)" -->
+<!-- tableau id=p360-t294 pages=360 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations | d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
 |  | LFI 2023 | PLF 2024 | LFI 2023 | PLF 2024 |
@@ -13706,7 +13677,9 @@ Ratio d'efficience de la gestion des ressources humaines
 <!-- p. 361 -->
 <!-- entete-page: PLF Projet de loi de finances 361 -->
 
-<!-- tableau id=p361-t136 pages=361-363 unite="(en euros)" -->
+<!-- tableau id=p361-t136 pages=361-363 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Fonction publique | 295 520 062 | 275 775 829 | 300 973 842 | 282 563 995 |
@@ -13772,10 +13745,8 @@ Ratio d'efficience de la gestion des ressources humaines
 <!-- p. 363 -->
 <!-- entete-page: PLF Projet de loi de finances 363 -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p363-t518 pages=363 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13796,7 +13767,9 @@ Missions ministérielles
 <!-- p. 364 -->
 <!-- entete-page: 364 Projet de loi de finances PLF -->
 
-<!-- tableau id=p364-t120 pages=364-367 unite="(en euros)" -->
+<!-- tableau id=p364-t120 pages=364-367 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Diplomatie culturelle et d'influence | 743 762 450 | 805 972 195 | 743 762 450 | 805 972 195 |
@@ -13894,10 +13867,9 @@ Missions ministérielles
 <!-- p. 368 -->
 <!-- entete-page: 368 Projet de loi de finances PLF -->
 
-#### 2. TABLEAU DE COMPARAISON, PAR TITRE, MISSION ET PROGRAMME DU BUDGET GENERAL, DES CREDITS PROPOSES POUR 2024 A CEUX VOTES POUR 2023 (HORS FONDS DE CONCOURS)
-
-<!-- tableau id=p368-t229 pages=368 unite="(en euros)" -->
-\2. TABLEAU DE COMPARAISON, PAR TITRE, MISSION ET PROGRAMME DU BUDGET GENERAL, DES CREDITS PROPOSES POUR 2024 A CEUX VOTES POUR 2023 (HORS FONDS DE CONCOURS)
+<!-- tableau id=p368-t229 pages=368 -->
+- **Titre** : 2. TABLEAU DE COMPARAISON, PAR TITRE, MISSION ET PROGRAMME DU BUDGET GENERAL, DES CREDITS PROPOSES POUR 2024 A CEUX VOTES POUR 2023 (HORS FONDS DE CONCOURS)
+- **Unité** : (en euros)
 
 | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics |
 | --- | --- | --- | --- | --- |
@@ -13905,10 +13877,8 @@ Missions ministérielles
 | › | LFI 2023 | PLF 2024 | LFI 2023 | PLF 2024 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p368-t341 pages=368 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13928,7 +13898,9 @@ Missions constituées de dotations
 <!-- p. 369 -->
 <!-- entete-page: PLF Projet de loi de finances 369 -->
 
-<!-- tableau id=p369-t150 pages=369 unite="(en euros)" -->
+<!-- tableau id=p369-t150 pages=369 -->
+- **Unité** : (en euros)
+
 | Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -13960,7 +13932,9 @@ Missions constituées de dotations
 <!-- p. 370 -->
 <!-- entete-page: 370 Projet de loi de finances PLF -->
 
-<!-- tableau id=p370-t136 pages=370 unite="(en euros)" -->
+<!-- tableau id=p370-t136 pages=370 -->
+- **Unité** : (en euros)
+
 | Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Enseignement scolaire | 76 227 595 275 | 80 666 023 639 | 76 227 595 275 | 80 666 023 639 |
@@ -13981,10 +13955,8 @@ Missions constituées de dotations
 | › Jeunesse et vie associative | 35 952 981 | 40 952 981 | 35 952 981 | 40 952 981 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p370-t654 pages=370 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14000,7 +13972,9 @@ Missions ministérielles
 <!-- p. 371 -->
 <!-- entete-page: PLF Projet de loi de finances 371 -->
 
-<!-- tableau id=p371-t136 pages=371-372 unite="(en euros)" -->
+<!-- tableau id=p371-t136 pages=371-372 -->
+- **Unité** : (en euros)
+
 | Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Conduite et pilotage des politiques de l'intérieur | 829 787 282 | 861 202 618 | 829 787 282 | 861 202 618 |
@@ -14050,7 +14024,9 @@ Missions ministérielles
 <!-- p. 373 -->
 <!-- entete-page: PLF Projet de loi de finances 373 -->
 
-<!-- tableau id=p373-t150 pages=373 unite="(en euros)" -->
+<!-- tableau id=p373-t150 pages=373 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 3. Dépenses de | Titre 3. Dépenses de › Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |  |
@@ -14084,7 +14060,9 @@ Missions ministérielles
 <!-- p. 374 -->
 <!-- entete-page: 374 Projet de loi de finances PLF -->
 
-<!-- tableau id=p374-t136 pages=374-375 unite="(en euros)" -->
+<!-- tableau id=p374-t136 pages=374-375 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 3. Dépenses de Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Écologie, développement et mobilité durables | 2 496 952 416 | 2 795 113 353 | 2 474 130 688 | 2 786 981 448 |
@@ -14129,10 +14107,8 @@ Missions ministérielles
 <!-- p. 375 -->
 <!-- entete-page: PLF Projet de loi de finances 375 -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p375-t559 pages=375 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14151,7 +14127,9 @@ Missions ministérielles
 <!-- p. 376 -->
 <!-- entete-page: 376 Projet de loi de finances PLF -->
 
-<!-- tableau id=p376-t136 pages=376 unite="(en euros)" -->
+<!-- tableau id=p376-t136 pages=376 -->
+- **Unité** : (en euros)
+
 | Titre › Mission / Programme | 3. Dépenses de Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Diplomatie culturelle et d'influence | 524 247 532 | 536 447 532 | 524 247 532 | 536 447 532 |
@@ -14183,7 +14161,9 @@ Missions ministérielles
 <!-- p. 377 -->
 <!-- entete-page: PLF Projet de loi de finances 377 -->
 
-<!-- tableau id=p377-t136 pages=377 unite="(en euros)" -->
+<!-- tableau id=p377-t136 pages=377 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 3. Dépenses de Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Équipement des forces | 7 584 374 357 | 1 419 023 396 | 4 092 921 995 | 3 116 972 491 |
@@ -14218,7 +14198,9 @@ Missions ministérielles
 <!-- p. 378 -->
 <!-- entete-page: 378 Projet de loi de finances PLF -->
 
-<!-- tableau id=p378-t136 pages=378 unite="(en euros)" -->
+<!-- tableau id=p378-t136 pages=378 -->
+- **Unité** : (en euros)
+
 | Titre › Mission / Programme | 3. Dépenses de Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Livre et industries culturelles | 271 983 984 | 286 596 251 | 271 983 984 | 286 596 251 |
@@ -14248,7 +14230,9 @@ Missions ministérielles
 <!-- p. 379 -->
 <!-- entete-page: PLF Projet de loi de finances 379 -->
 
-<!-- tableau id=p379-t144 pages=379 unite="(en euros)" -->
+<!-- tableau id=p379-t144 pages=379 -->
+- **Unité** : (en euros)
+
 | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -14259,10 +14243,8 @@ Missions ministérielles
 
 ###### Missions interministérielles
 
-###### Missions ministérielles
-
 <!-- tableau id=p379-t341 pages=379 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14273,7 +14255,9 @@ Missions ministérielles
 <!-- p. 380 -->
 <!-- entete-page: 380 Projet de loi de finances PLF -->
 
-<!-- tableau id=p380-t144 pages=380 unite="(en euros)" -->
+<!-- tableau id=p380-t144 pages=380 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -14282,10 +14266,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p380-t299 pages=380 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14312,7 +14294,9 @@ Missions interministérielles
 <!-- p. 381 -->
 <!-- entete-page: PLF Projet de loi de finances 381 -->
 
-<!-- tableau id=p381-t136 pages=381 unite="(en euros)" -->
+<!-- tableau id=p381-t136 pages=381 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2023 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Recherche et enseignement supérieur | 274 189 785 | 800 802 921 | 264 160 171 | 526 471 032 |
@@ -14347,7 +14331,9 @@ Missions interministérielles
 <!-- p. 382 -->
 <!-- entete-page: 382 Projet de loi de finances PLF -->
 
-<!-- tableau id=p382-t136 pages=382-383 unite="(en euros)" -->
+<!-- tableau id=p382-t136 pages=382-383 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2023 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Agriculture, alimentation, forêt et affaires rurales | 102 516 769 | 130 338 800 | 87 583 612 | 106 179 030 |
@@ -14407,7 +14393,9 @@ Missions interministérielles
 <!-- p. 384 -->
 <!-- entete-page: 384 Projet de loi de finances PLF -->
 
-<!-- tableau id=p384-t144 pages=384 unite="(en euros)" -->
+<!-- tableau id=p384-t144 pages=384 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -14416,10 +14404,9 @@ Missions interministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
-<!-- tableau id=p384-t313 pages=384-386 unite="(en euros)" -->
-Missions interministérielles
+<!-- tableau id=p384-t313 pages=384-386 -->
+- **Titre** : Missions interministérielles
+- **Unité** : (en euros)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14489,10 +14476,8 @@ Missions interministérielles
 <!-- p. 386 -->
 <!-- entete-page: 386 Projet de loi de finances PLF -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p386-t662 pages=386 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14506,7 +14491,9 @@ Missions ministérielles
 <!-- p. 387 -->
 <!-- entete-page: PLF Projet de loi de finances 387 -->
 
-<!-- tableau id=p387-t136 pages=387-390 unite="(en euros)" -->
+<!-- tableau id=p387-t136 pages=387-390 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2023 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Financement structurel des écosystèmes d'innovation | 262 500 000 | 0 | 733 128 199 | 947 500 000 |
@@ -14599,7 +14586,9 @@ Missions ministérielles
 <!-- p. 391 -->
 <!-- entete-page: PLF Projet de loi de finances 391 -->
 
-<!-- tableau id=p391-t144 pages=391 unite="(en euros)" -->
+<!-- tableau id=p391-t144 pages=391 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -14608,10 +14597,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p391-t299 pages=391 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14631,10 +14618,8 @@ Missions interministérielles
 | › Sport | 3 700 000 | 0 | 5 372 000 | 652 800 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p391-t682 pages=391 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14647,7 +14632,9 @@ Missions ministérielles
 <!-- p. 392 -->
 <!-- entete-page: 392 Projet de loi de finances PLF -->
 
-<!-- tableau id=p392-t136 pages=392 unite="(en euros)" -->
+<!-- tableau id=p392-t136 pages=392 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2023 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Économie | 20 000 | 24 000 | 20 000 | 24 000 |
@@ -14667,7 +14654,9 @@ Missions ministérielles
 
 #### 3. TABLEAU DE COMPARAISON, PAR TITRE ET CATEGORIE, DES CREDITS PROPOSES POUR 2024 A CEUX VOTES POUR 2023 (BUDGET GENERAL ; HORS FONDS DE CONCOURS)
 
-<!-- tableau id=p393-t248 pages=393-394 unite="(en euros)" -->
+<!-- tableau id=p393-t248 pages=393-394 -->
+- **Unité** : (en euros)
+
 | Titre / Catégorie | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Titre. 1er. Dotations des pouvoirs publics | 1 076 534 706 | 1 137 842 143 | 1 076 534 706 | 1 137 842 143 |
@@ -14701,10 +14690,9 @@ Missions ministérielles
 <!-- p. 394 -->
 <!-- entete-page: 394 Projet de loi de finances PLF -->
 
-#### 4. TABLEAU D’EVOLUTION DES PLAFONDS D’EMPLOIS
-
-<!-- tableau id=p394-t400 pages=394-396 unite="(en ETPT)" -->
-\4. TABLEAU D’EVOLUTION DES PLAFONDS D’EMPLOIS
+<!-- tableau id=p394-t400 pages=394-396 -->
+- **Titre** : 4. TABLEAU D’EVOLUTION DES PLAFONDS D’EMPLOIS
+- **Unité** : (en ETPT)
 
 | Ministère ou budget annexe / Programme | Emplois › 2023 | Emplois › 2024 |
 | --- | --- | --- |
@@ -14787,10 +14775,9 @@ Missions ministérielles
 <!-- p. 397 -->
 <!-- entete-page: PLF Projet de loi de finances 397 -->
 
-#### 5. TABLEAU DE COMPARAISON, PAR MISSION ET PROGRAMME DU BUDGET GENERAL, DES EVALUATIONS DE CREDITS DE FONDS DE CONCOURS POUR 2024 A CELLES DE 2023
-
-<!-- tableau id=p397-t206 pages=397 unite="(en euros)" -->
-\5. TABLEAU DE COMPARAISON, PAR MISSION ET PROGRAMME DU BUDGET GENERAL, DES EVALUATIONS DE CREDITS DE FONDS DE CONCOURS POUR 2024 A CELLES DE 2023
+<!-- tableau id=p397-t206 pages=397 -->
+- **Titre** : 5. TABLEAU DE COMPARAISON, PAR MISSION ET PROGRAMME DU BUDGET GENERAL, DES EVALUATIONS DE CREDITS DE FONDS DE CONCOURS POUR 2024 A CELLES DE 2023
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations | d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14828,7 +14815,9 @@ Missions ministérielles
 <!-- p. 398 -->
 <!-- entete-page: 398 Projet de loi de finances PLF -->
 
-<!-- tableau id=p398-t120 pages=398 unite="(en euros)" -->
+<!-- tableau id=p398-t120 pages=398 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2023 PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- |
 | Enseignement scolaire public du second degré | 5 077 000 3 560 000 | 5 077 000 | 3 560 000 |
@@ -14845,10 +14834,8 @@ Missions ministérielles
 | › Jeunesse et vie associative | 17 500 000 17 500 000 | 17 500 000 | 17 500 000 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p398-t488 pages=398 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14870,7 +14857,9 @@ Missions ministérielles
 <!-- p. 399 -->
 <!-- entete-page: PLF Projet de loi de finances 399 -->
 
-<!-- tableau id=p399-t136 pages=399 unite="(en euros)" -->
+<!-- tableau id=p399-t136 pages=399 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Culture | 2 730 000 | 0 | 3 730 000 | 1 000 000 |
@@ -14906,7 +14895,9 @@ Missions ministérielles
 <!-- p. 400 -->
 <!-- entete-page: 400 Projet de loi de finances PLF -->
 
-<!-- tableau id=p400-t120 pages=400 unite="(en euros)" -->
+<!-- tableau id=p400-t120 pages=400 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2023 PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- |
 | Conduite et pilotage de la politique de la justice | 1 920 000 1 720 000 | 1 920 000 | 1 720 000 |
@@ -14929,10 +14920,9 @@ Missions ministérielles
 <!-- p. 401 -->
 <!-- entete-page: PLF Projet de loi de finances 401 -->
 
-#### 6. PRESENTATION, REGROUPEE PAR MINISTERE, DES CREDITS PROPOSES POUR 2024 PAR PROGRAMME DU BUDGET GENERAL
-
-<!-- tableau id=p401-t202 pages=401-405 unite="(en euros)" -->
-\6. PRESENTATION, REGROUPEE PAR MINISTERE, DES CREDITS PROPOSES POUR 2024 PAR PROGRAMME DU BUDGET GENERAL
+<!-- tableau id=p401-t202 pages=401-405 -->
+- **Titre** : 6. PRESENTATION, REGROUPEE PAR MINISTERE, DES CREDITS PROPOSES POUR 2024 PAR PROGRAMME DU BUDGET GENERAL
+- **Unité** : (en euros)
 
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15095,10 +15085,9 @@ Missions ministérielles
 
 ## TABLEAUX DE SYNTHESE DES COMPTES SPECIAUX
 
-###### Solde des comptes spéciaux
-
-<!-- tableau id=p406-t245 pages=406 unite="(en euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p406-t245 pages=406 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2023 | PLF 2024 |
 | --- | --- | --- |
@@ -15117,10 +15106,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-###### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p406-t536 pages=406 unite="(en euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p406-t536 pages=406 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2023 | PLF 2024 |
 | --- | --- | --- |

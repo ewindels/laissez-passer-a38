@@ -540,7 +540,7 @@ Cette évaluation n’intègre pas les engagements de retraite pour le groupe fe
 La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
 
 <!-- tableau id=p016-t586 pages=16 -->
-Tableau 6 : Montants des engagements selon quatre hypothèses différentes de taux d’actualisation
+- **Titre** : Tableau 6 : Montants des engagements selon quatre hypothèses différentes de taux d’actualisation
 
 | En Milliards d’euros | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
@@ -548,9 +548,9 @@ Tableau 6 : Montants des engagements selon quatre hypothèses différentes de ta
 | › 31/12/2017 | 2 212 | 1 938 | 1 558 | 1 410 |
 | › dont retraités | 1 089 | 1 001 | 868 | 812 |
 | › dont actifs | 1 123 | 937 | 690 | 598 |
-<!-- /tableau -->
 
-Source : Paragraphe 35.1.1 de l’annexe au Compte général de l’État (CGE) 2017
+- **Source** : Paragraphe 35.1.1 de l’annexe au Compte général de l’État (CGE) 2017
+<!-- /tableau -->
 
 Le montant de 2 212 Md€ correspond au taux d’actualisation de - 0,55 % net d’inflation (il serait de 2 179 Md€ au 31 décembre 2017 avec le taux d’actualisation retenu dans le CGE 2016 de -0,49 %). Sur ce montant, 49 % des engagements concernent les agents déjà à la retraite au 31 décembre 2017. Les modifications juridiques des réformes de 2010, 2012, 2014, et portant sur le traitement des fonctionnaires n’ont donc de conséquences que sur les autres 51 % d’engagements, à savoir les droits des actifs acquis au
 
@@ -584,15 +584,15 @@ Si la projection du besoin de financement actualisé était réalisée sur la ba
 La valeur du « besoin de financement actualisé » du régime des fonctionnaires de l’État est très sensible au taux d’actualisation retenu, comme le montre le tableau ci-après.
 
 <!-- tableau id=p017-t670 pages=17 -->
-Tableau 7 : Besoin de financement actualisé à horizon 2050 selon quatre hypothèses de taux d’actualisation
+- **Titre** : Tableau 7 : Besoin de financement actualisé à horizon 2050 selon quatre hypothèses de taux d’actualisation
 
 | Besoin de financement actualisé à horizon 2050 en Md€ 2016 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
 |  | -0,55 % | 0,00 % | 1,00 % | 1,50 % |
 |  | -1,4 Md€ | -3,6 Md€ | -7,0 Md€ | -8,3 Md€ |
-<!-- /tableau -->
 
-Source : Paragraphe 35.1.2 de l’annexe au Compte général de l’État (CGE) 2017
+- **Source** : Paragraphe 35.1.2 de l’annexe au Compte général de l’État (CGE) 2017
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 Rapport sur les pensions de retraite de la fonction publique PLF 2019 -->
@@ -691,7 +691,7 @@ L’application de la méthode des unités de crédits projetées aux cotisants 
 PARTIE I : ENJEUX FINANCIERS
 
 <!-- tableau id=p019-t143 pages=19 -->
-La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
+- **Titre** : La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
 
 | Engagements en Md€ 2017 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
@@ -699,9 +699,9 @@ La valeur des engagements dépend de façon sensible du taux d’actualisation r
 |  | 44 Md€ | 41 Md€ | 36 Md€ | 34 Md€ |
 | dont retraités | 31 Md€ | 29 Md€ | 26 Md€ | 25 Md€ |
 | dont actifs | 13 Md€ | 12 Md€ | 10 Md€ | 9 Md€ |
-<!-- /tableau -->
 
-Source : Paragraphe 35.3 de l’annexe au Compte général de l’État (CGE) 2017
+- **Source** : Paragraphe 35.3 de l’annexe au Compte général de l’État (CGE) 2017
+<!-- /tableau -->
 
 Le besoin de financement actualisé s’élève, quant à lui, à 45 Md€, correspondant à l’hypothèse de taux d’actualisation égal à -0,55 % à l’horizon 2050.
 
@@ -837,7 +837,7 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique 21 -->
 
 <!-- tableau id=p021-t113 pages=21 -->
-PARTIE I : ENJEUX FINANCIERS
+- **Titre** : PARTIE I : ENJEUX FINANCIERS
 
 | 42 situations professions ou statuts en termes de retraite 13 salariés du cadre statutaire de la SNCF | + | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » CPRP-SNCF | régime de régime de retraite base complémentaire Régime de base dit « intégré » ou « complet » CPRP-SNCF | régime de retraite additionnel |
 | --- | --- | --- | --- | --- |
@@ -871,7 +871,7 @@ Nota : ce tableau présente la situation en termes de retraite. Seuls les régim
 PARTIE I : ENJEUX FINANCIERS
 
 <!-- tableau id=p022-t127 pages=22 -->
-Tableau 11 : Financement de l’État vers les régimes spéciaux et vers d’autres régimes (montant en M€ en 2017)
+- **Titre** : Tableau 11 : Financement de l’État vers les régimes spéciaux et vers d’autres régimes (montant en M€ en 2017)
 
 | Régime | Caisse gestionnaire | Nombre de cotisants | Bénéficiaires Droits directs | Droits dérivés | Dépenses du régime | Financement Etat Subvention de l'Etat | Taxes affectées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -957,7 +957,7 @@ Il est à noter que le PLF 2019 prévoit la suppression au 1er janvier 2019 de l
 La protection sociale en matière de vieillesse des agents publics en 2017 repose sur six régimes, auxquels sont affiliés les agents en fonction de leur statut.
 
 <!-- tableau id=p026-t246 pages=26 -->
-Tableau 12 : Panorama des régimes de retraite des agents publics en 2017
+- **Titre** : Tableau 12 : Panorama des régimes de retraite des agents publics en 2017
 
 | Statut de l’agent | titulaire | titulaire | ouvrier d’État | agent non titulaire (contractuel) |
 | --- | --- | --- | --- | --- |
@@ -965,9 +965,9 @@ Tableau 12 : Panorama des régimes de retraite des agents publics en 2017
 | › Régime de base | régime de retraite de la fonction publique d’État (civils et militaires) dépenses : 52,6 Md€, retracées par le CAS Pensions. gestion : SRE. régi par le CPCMR. 2,0 M de cotisants 2,4 M de pensionnés assiette : traitement indiciaire brut. | régime de retraite des fonctionnaires hospitaliers et territoriaux dépenses : 18,6 Md€, retracées par la CNRACL. gestion : CDC. régi par décrets renvoyant au CPCMR 2,3 M de cotisants 1,3 M de pensionnés assiette : traitement indiciaire brut. | régime de retraite des ouvriers d'État dépenses : 1,8 Md€ (FSPOEIE) gestion : CDC. régi par décrets. 0,03 M de cotisants 0,10 M de pensionnés assiette : salaire | affiliés au régime général gestionnaire : Cnav assiette : salaire dans la limite du PSS. |
 | ›› Régime complémentaire |  |  |  | Ircantec dépenses : 2,7 Md€ 2,9 M de cotisants 2,0 M de pensionnés assiette : salaire dans la limite de 8 fois le PSS |
 | ›› Régime additionnel | régime additionnel de la fonction publique (RAFP) dépenses : 0,4 Md€, gestion par l'ERAFP. assiette : primes, dans la limite de 20 % du TIB. |  |  |  |
-<!-- /tableau -->
 
-Sources : Annexe D1 du présent rapport pour les dépenses de pension des 3 fonctions publiques et des ouvriers d’État, et abrégé statistique de la CNAV 2016 pour les effectifs de cotisants et de pensionnés ; rapport CCSS de septembre 2017 pour les dépenses Ircantec et ERAFP, et chiffres clés 2017 Ircantec pour les données démographiques de ce régime (effectifs au 31/12/2015). Nota : les montants indiqués ci-dessus couvrent les dépenses de pensions ou d’allocations au titre des risques vieillesse et invalidité (donc y.c . allocation temporaire d’invalidité), hors dépenses de transferts inter-régimes. PSS = plafond de la sécurité sociale.
+- **Source** : Annexe D1 du présent rapport pour les dépenses de pension des 3 fonctions publiques et des ouvriers d’État, et abrégé statistique de la CNAV 2016 pour les effectifs de cotisants et de pensionnés ; rapport CCSS de septembre 2017 pour les dépenses Ircantec et ERAFP, et chiffres clés 2017 Ircantec pour les données démographiques de ce régime (effectifs au 31/12/2015). Nota : les montants indiqués ci-dessus couvrent les dépenses de pensions ou d’allocations au titre des risques vieillesse et invalidité (donc y.c . allocation temporaire d’invalidité), hors dépenses de transferts inter-régimes. PSS = plafond de la sécurité sociale.
+<!-- /tableau -->
 
 1) Les agents titulaires des trois versants de la fonction publique sont couverts, de manière identique, par un régime complet leur assurant l’équivalent d’une retraite de base et d’une retraite complémentaire (régime de l’État pour les agents de la FPE et régime de la CNRACL pour les agents de la FPT et FPH), et par un régime additionnel par points (le RAFP) qui permet d’améliorer le taux de remplacement de leurs pensions.
 
@@ -1035,7 +1035,7 @@ Ces trois vagues d’augmentations portent finalement le taux de cotisation sala
 Le taux de cotisation salariale des fonctionnaires demeurera cependant inférieur, en 2020, de 0.21 point au taux de cotisation salariale sous le plafond annuel de la sécurité sociale (PASS) des régimes de droit commun, du fait de la non-répercussion sur le taux des fonctionnaires, des hausses de taux de cotisation salariale du régime complémentaire Agirc-Arrco décidées lors des accords de mars 2013 (deux hausses de +0,05 % intervenues en 2014 et en 2015) d’octobre 2015 et de novembre 2017. Outre la fusion Agirc-Arrco et la simplification des tranches, l’accord de 2015 a en effet prévu une augmentation du taux d’appel de 125 % à 127 % à partir de 2019 qui a pour conséquence, à cette date, une nouvelle augmentation de +0,05 % du taux de cotisation sous le PASS. Enfin, l’accord de 2017 conduit à une harmonisation par le haut des taux de cotisation sous le PASS entre Agirc et Arrco.
 
 <!-- tableau id=p029-t245 pages=29 -->
-Tableau 13 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 13 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
 
 | régimes de droit commun | + | 2010 | 2011 | ≤ 10/2012 | > 10/2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1065,7 +1065,7 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 -Les taux de contribution employeur du régime général ont été assez stables dans le temps : les taux de 8,2 % sur le salaire limité au PASS et de 1,6 % sur la totalité du salaire ont été en vigueur de 1991 à 2005. Le taux principal de 8,2 % a été porté à 8,3 % en 2006 puis a connu quelques relèvements rapprochés entre 2012 et 2016 pour atteindre aujourd’hui 8,55%. En revanche, dans le même temps, les taux en vigueur dans les régimes complémentaires de droit commun Arrco et Agirc ont beaucoup progressé (pour un non-cadre, le taux appliqué à la rémunération sous plafond est passé de 3,0 % en 1961 à 5,7 % en 2010). S’agissant de l’Ircantec, le taux de cotisation patronale sous plafond de la sécurité sociale qui était de 3,38 % depuis 1992, a été porté à 3,41 % en 2011 et 3,53 % en 2012. Dans une logique similaire à celle de l’Agirc-Arrco, il a été augmenté progressivement jusqu’à 4,20 %, en 2017.
 
 <!-- tableau id=p030-t256 pages=30 -->
-Tableau 14 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 14 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
 
 | Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1088,7 +1088,7 @@ Tableau 14 : Taux de contribution employeur des fonctionnaires et des ouvriers d
 | › 2017 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16,30 % |
 | 2018 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 34,63 % | 16.30 % |
 
-* Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
+- **Note** : * Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -1306,7 +1306,7 @@ Le tableau ci-dessous retrace l’évolution des taux de cotisation employeur, i
 <!-- entete-page: 38 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2019 -->
 
 <!-- tableau id=p038-t128 pages=38 -->
-Tableau 19 : Évolution des taux de cotisation employeur au régime de la fonction publique d’État
+- **Titre** : Tableau 19 : Évolution des taux de cotisation employeur au régime de la fonction publique d’État
 
 | Année | Taux de cotisation employeur de l'État implicite (1995-2005) | Taux de cotisation employeur de l'État implicite (1995-2005) | Taux de cotisation employeur de l'État implicite (1995-2005) | Taux de cotisation employeur de l'État implicite (1995-2005) | Taux de cotisations explicites des employeurs hors État | Taux de cotisations explicites des employeurs hors État | Taux de cotisations explicites des employeurs hors État | Taux de cotisations explicites des employeurs hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1340,7 +1340,7 @@ Tableau 19 : Évolution des taux de cotisation employeur au régime de la foncti
 | ›› 2017 |  | 74,28% | 126,07% | 0,32% |  | 74,28% |  | 0,32% |
 | › 2018 |  | 74,28% | 126,07% | 0,32% |  | 74,28% |  | 0,32% |
 
-* à compter du 13 mars 2007 ** en moyenne annuelle : 60,14 % les onze premiers mois de l’année, 40,14 % le dernier mois. *** en moyenne annuelle : 74,28 % les onze premiers mois de l’année, 44,28 % le dernier mois.
+- **Note** : * à compter du 13 mars 2007 ** en moyenne annuelle : 60,14 % les onze premiers mois de l’année, 40,14 % le dernier mois. *** en moyenne annuelle : 74,28 % les onze premiers mois de l’année, 44,28 % le dernier mois.
 <!-- /tableau -->
 
 ##### 4) L’équilibre du CAS Pensions mobilise également le solde cumulé du compte.
@@ -1350,7 +1350,7 @@ Le CAS « Pensions » est doté, depuis sa création, d'une marge budgétaire co
 Le solde cumulé a été initié par la loi de finances initiale pour 2006, qui a doté le CAS Pensions d’une recette exceptionnelle de 1 milliard d’euros. Le solde cumulé a évolué au cours des années suivantes ; il était égal à 5.1 Md€ en fin d’exercice 2016.
 
 <!-- tableau id=p038-t775 pages=38 -->
-Tableau 20 : Solde cumulé du CAS Pensions au 31/12 de l’année (en M€)
+- **Titre** : Tableau 20 : Solde cumulé du CAS Pensions au 31/12 de l’année (en M€)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1399,7 +1399,7 @@ Concernant l’appréciation des employeurs, les apports de l’ENSAP sont recon
 Régime de retraite et d’invalidité des fonctionnaires civils et militaires de l’État
 
 <!-- tableau id=p041-t144 pages=41 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Code des pensions civiles et militaires de retraite (CPCMR). - Loi organique relative aux lois de finances du 1er août 2001, loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. - Article 65 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État. | - Code des pensions civiles et militaires de retraite (CPCMR). - Loi organique relative aux lois de finances du 1er août 2001, loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. - Article 65 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État. | - Code des pensions civiles et militaires de retraite (CPCMR). - Loi organique relative aux lois de finances du 1er août 2001, loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. - Article 65 de la loi n° 84-16 du 11 janvier 1984 portant dispositions statutaires relatives à la fonction publique de l’État. |
 | --- | --- | --- | --- |
@@ -1475,24 +1475,24 @@ En 2017, avec 2 214 496 cotisants et 1 301 292 retraités au 31 décembre 2017, 
 <!-- entete-page: 44 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2019 -->
 
 <!-- tableau id=p044-t129 pages=44 -->
-Tableau 21 : Évolution de la démographie de la CNRACL
+- **Titre** : Tableau 21 : Évolution de la démographie de la CNRACL
 
 | Année 1990 | Nombre de cotisants 1 446 365 | Âge moyen des cotisants 39,6 ans | Nombre de pensionnés 403 208 | dont droits directs 311 209 | Rapport démographique 4,05 |
 | --- | --- | --- | --- | --- | --- |
 | 2017 | 2 218 659 | 46,1 ans | 1 280 165 | 1 111 143 | 1,73 |
+
+- **Source** : Caisse des dépôts et consignations – CNRACL. Nota : Les effectifs sont exprimés en moyenne annuelle.
 <!-- /tableau -->
 
-Source : Caisse des dépôts et consignations – CNRACL. Nota : Les effectifs sont exprimés en moyenne annuelle.
-
 <!-- tableau id=p044-t238 pages=44 -->
-Tableau 22 : Évolution de la situation financière de la CNRACL
+- **Titre** : Tableau 22 : Évolution de la situation financière de la CNRACL
 
 | Année 1990 | Recettes totales 5 857 M€ | dont cotisations 5 437 M€ | Dépenses totales 5 462 M€ | dont prestations* 3 643 M€ | Résultat net 395 M€ | Réserves au 31/12 1 849 M€ |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2017 | 21 711 M€ | 21 123 M€ | 21 696 M€ | 19 436 M€ | 15 M€ | 2 193 M€ |
-<!-- /tableau -->
 
-Source : Comptes de résultat de la CNRACL * Prestations légales (vieillesse et invalidité)
+- **Source** : Comptes de résultat de la CNRACL * Prestations légales (vieillesse et invalidité)
+<!-- /tableau -->
 
 Le montant des prestations vieillesse et invalidité s’établit à 19,4 Md€ en 2017, en progression de +4,1 % par rapport à 2016, augmentation due principalement à la croissance de l’effectif des pensionnés et à l’évolution structurelle des pensions. Les pensions vieillesse de droit direct et de droit dérivé l'ont été revalorisées de 0,8% au 1er octobre en 2017 (avec un effet annuel de +0,2%), et les pensions d’invalidité l’ont été à hauteur de 0,3 % au 1er avril 2017 (avec un effet annuel de +0,25%), en raison d’une faible inflation.
 
@@ -1506,7 +1506,7 @@ Enfin, les dépenses au titre de la compensation démographique (1,4 Md€) sont
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 45 -->
 
 <!-- tableau id=p045-t140 pages=45 -->
-Caisse nationale de retraites des agents des collectivités locales (CNRACL) I. Données juridiques
+- **Titre** : Caisse nationale de retraites des agents des collectivités locales (CNRACL) I. Données juridiques
 
 | Textes de référence | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) |
 | --- | --- | --- | --- |
@@ -1851,7 +1851,7 @@ Dans ce cadre, en application de la charte de pilotage du régime et dans un sou
 La valeur d’acquisition du point, fixé initialement à 1 € en 2005, a été revalorisée régulièrement et a atteint 1,2003 € en 2017 et 1,2123 € en 2018. La valeur de service du point a également été revalorisée régulièrement, à partir de 0,0400 € en 2005. Elle a atteint 0,04465 € en 2014, elle a été maintenue stable en 2015 puis a repris une trajectoire d’augmentation, à 0,04474 € en 2016, 0,04487 € en 2017 et 0,04432 € en 2018. Cette trajectoire correspond à un rendement stable du point de 4,075 % entre 2008 et 2014, qui a été ramené à 3,9 % en 2015 puis à 3,74 % en 2016 et 2017. Pour l’année 2018, le conseil d’administration a décidé de revaloriser la valeur de service et la valeur d’acquisition du point d’une même proportion (1 %), maintenant donc le rendement technique à 3,74 %.
 
 <!-- tableau id=p049-t609 pages=49 -->
-Tableau 24 : Paramètres du régime entre 2015 et 2017
+- **Titre** : Tableau 24 : Paramètres du régime entre 2015 et 2017
 
 | Année |  | 2005 |  | 2006 |  | 2007 |  | 2008 |  | 2009 |  | 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1866,9 +1866,9 @@ Tableau 24 : Paramètres du régime entre 2015 et 2017
 | Valeur d’acquisition | 1,05620 € |  | 1,07420 € |  | 1,08500 € |  | 1,09585 € |  | 1,1452 € |  | 1,1967 € |  | 1,2003 € |  | 1,2123 € |  |
 | › Valeur de service | 0,04304 € |  | 0,04378 € |  | 0,04421 € |  | 0,04465 € |  | 0,04465 € |  | 0,04474 € |  | 0,04487 € |  | 0,04532 € |  |
 | › Rendement technique | 4,075 % |  | 4,076 % |  | 4,075 % |  | 4,075% |  | 3,899% |  | 3.739% |  | 3.738% |  | 3.738% |  |
-<!-- /tableau -->
 
-Source : Rapport annuel 2017 du RAFP.
+- **Source** : Rapport annuel 2017 du RAFP.
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2019 -->
@@ -1934,7 +1934,7 @@ L’établissement a dorénavant la possibilité de poursuivre la diversificatio
 Établissement de retraite additionnelle de la fonction publique (ERAFP)
 
 <!-- tableau id=p052-t150 pages=52 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Article 76 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites. - Décret n°2004-569 du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique. - Arrêté du 26 novembre 2004 portant application du décret n°2004-569. | - Article 76 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites. - Décret n°2004-569 du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique. - Arrêté du 26 novembre 2004 portant application du décret n°2004-569. |
 | --- | --- | --- |
@@ -2049,7 +2049,7 @@ Le fonds dénombre 68 468 pensions de droit direct et 31 934 pensions de droit d
 Ce régime se caractérise par la baisse progressive de l’effectif des cotisants (25 605 au 31 décembre 2017 contre 28 151 au 31 décembre 2016) plus rapide que celle de l’effectif des pensionnés, conduisant à une dégradation régulière de son rapport démographique (calculé à partir d’effectifs recensés en moyenne annuelle), qui s’établissait en 2017 à 0,26 cotisant pour 1 retraité contre 0,28 en 2016, soit l’un des plus faibles du champ des régimes spéciaux.
 
 <!-- tableau id=p055-t744 pages=55 -->
-Le FSPOEIE compte, au 31 décembre 2017, 378 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
+- **Titre** : Le FSPOEIE compte, au 31 décembre 2017, 378 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
 | défense | équipement, logement et transport | anciens combattants | intérieur | industrie | économie et finances | autres |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2064,7 +2064,7 @@ Le solde budgétaire du programme 742 fait apparaître, en 2017, un résultat n�
 Le programme 742 « Ouvriers des établissements industriels de l’État » est l’un des trois programmes de la mission Pensions. Il retrace les opérations de dépenses et de recettes du FSPOEIE mais également du fonds des rentes d’accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 <!-- tableau id=p056-t193 pages=56 -->
-Tableau 25 : Exécution budgétaire du programme 742 en 2017 (en M€)
+- **Titre** : Tableau 25 : Exécution budgétaire du programme 742 en 2017 (en M€)
 
 |  |  |
 | --- | --- |
@@ -2083,9 +2083,9 @@ Tableau 25 : Exécution budgétaire du programme 742 en 2017 (en M€)
 | › Recettes diverses | 1 |
 | › Autres financements | 0 |
 | SOLDE | - 49 |
-<!-- /tableau -->
 
-Source : rapport annuel de performance de la mission Pensions pour l’année 2017
+- **Source** : rapport annuel de performance de la mission Pensions pour l’année 2017
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 57 -->
@@ -2093,7 +2093,7 @@ Source : rapport annuel de performance de la mission Pensions pour l’année 20
 Fonds spécial des pensions des ouvriers des établissements industriels d’État (FSPOEIE)
 
 <!-- tableau id=p057-t144 pages=57 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Loi du 21 mars 1928, Loi n° 49-1097 du 2 août 1949, loi n° 2003-775 du 21 août 2003. - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre 2004. | - Loi du 21 mars 1928, Loi n° 49-1097 du 2 août 1949, loi n° 2003-775 du 21 août 2003. - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre 2004. |
 | --- | --- | --- |
@@ -2153,7 +2153,7 @@ Les taux de cotisation applicables sont fonction de la tranche et sont répartis
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES 59 -->
 
 <!-- tableau id=p059-t128 pages=59 -->
-Tableau 26 : Taux de cotisation selon la tranche entre 1992 et 2018
+- **Titre** : Tableau 26 : Taux de cotisation selon la tranche entre 1992 et 2018
 
 | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
 | --- | --- | --- | --- | --- |
@@ -2277,7 +2277,7 @@ Champ : liquidations 2017 de droit direct à l'Ircantec, régime salariés (les 
 Tableau 29 : Répartition des nouveaux retraités de droit direct du régime salarié de l'Ircantec ayant liquidé en 2017
 
 <!-- tableau id=p062-t438 pages=62 -->
-selon le statut et la fonction publique d'appartenance
+- **Titre** : selon le statut et la fonction publique d'appartenance
 
 |  |  |  | TOTAL | TOTAL | TOTAL |  | FPE |  | FPT |  | FPH |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2295,11 +2295,10 @@ selon le statut et la fonction publique d'appartenance
 |  | - dont retraités n'ayant jamais cotisé à l'Ircantec en tant qu'agent de la fonction | 16 769 |  | 9,0% |  |  |  |  |  |  |  |
 | publique (2) |  |  |  |  |  |  |  |  |  |  |  |
 |  | - Indéterminé |  | 125 |  | 0,1% |  |  |  |  |  |  |
+
+- **Source** : Ircantec. Traitement Ircantec et DGAFP, bureau des statistiques, des études et de l'évaluation.
+- **Champ** : liquidations 2017 de droit direct à l'Ircantec, régime salariés (les élus sont exclus).
 <!-- /tableau -->
-
-Source : Ircantec. Traitement Ircantec et DGAFP, bureau des statistiques, des études et de l'évaluation.
-
-Champ : liquidations 2017 de droit direct à l'Ircantec, régime salariés (les élus sont exclus).
 
 (1) Les titulaires à temps incomplet (moins de 28h hebdomadaire) relèvent de l'Ircantec. Aucun titulaire à temps incomplet n'est présent dans la FPE.
 
@@ -2315,7 +2314,7 @@ Champ : liquidations 2017 de droit direct à l'Ircantec, régime salariés (les 
 Tableau 30 : Répartition des effectifs en fonction des différentes périodicités pour le stock des retraités et pour le
 
 <!-- tableau id=p063-t206 pages=63 -->
-flux de nouveaux retraités 2017
+- **Titre** : flux de nouveaux retraités 2017
 
 | Périodicité Mensuelle | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% | Stock des retraités à fin 2017 Flux nouveaux retraités 2017* Effectifs % Effectifs % 488 427 23,6% 21 519 10,7% |
 | --- | --- | --- | --- | --- |
@@ -2324,7 +2323,7 @@ flux de nouveaux retraités 2017
 | Capital unique |  |  | 103 700 | 51,4% |
 | Total | 2 066 381 | 100,0% | 201 665 | 100,0% |
 
-* inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
+- **Note** : * inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
 <!-- /tableau -->
 
 En 2017, plus de 51 % des nouveaux retraités ont perçu un capital unique. Cette proportion a augmenté ces dernières années et devrait continuer à progresser du fait d’une meilleure information des assurés par le droit à l’information sur la retraite ; les actifs qui ne liquidaient pas jusqu’à présents ont peu de points.
@@ -2332,7 +2331,7 @@ En 2017, plus de 51 % des nouveaux retraités ont perçu un capital unique. Cett
 La rente moyenne annuelle versée par l’Ircantec s’élève à 1 410 €, avec 1 503 € pour les droits propres et 810 € pour les droits dérivés.
 
 <!-- tableau id=p063-t432 pages=63 -->
-Tableau 31 : Effectifs de pensionnés du régime à fin 2017 et montant moyen annuelle de la pension
+- **Titre** : Tableau 31 : Effectifs de pensionnés du régime à fin 2017 et montant moyen annuelle de la pension
 
 | Catégorie Droits propres | Effectifs 1 786 785 | Nb moyen de points 3 140 | Pension moy. annuelle 2017 1 503 € |
 | --- | --- | --- | --- |
@@ -2350,7 +2349,7 @@ Enfin, concernant les nouveaux retraités 2017, l’âge moyen de liquidation s�
 <!-- entete-page: 64 Rapport sur les pensions de retraite de la fonction publique PARTIE II : PRÉSENTATION DES RÉGIMES PLF 2019 -->
 
 <!-- tableau id=p064-t132 pages=64 -->
-Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec)
+- **Titre** : Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques (Ircantec)
 
 | I. Données juridiques | + |  |
 | --- | --- | --- |
@@ -2372,7 +2371,7 @@ Institution de retraite complémentaire des agents non titulaires de l’État e
 <!-- /tableau -->
 
 <!-- tableau id=p064-t446 pages=64 -->
-III. Paramètres du régime et données financières
+- **Titre** : III. Paramètres du régime et données financières
 
 | Âge d’ouverture des droits et conditions › Dépenses (2017) › Recettes (2017) | L’âge d’ouverture des droits, auparavant fixé à 65 ans, est progressivement relevé de 4 puis 5 mois par génération › 67 ans pour la génération 1955. Toutefois, la pension peut être liquidée 10 ans avant l’âge normal d’ouverture du droit, avec application d’un coefficient de minoration. Ce coefficient de minoration ne s’applique pas en cas de liquidation de la retraite de base à taux plein. › 3 082 M€ de dépenses totales dont 2 927 M€ de prestations, 28 M€ de transfert de cotisations, 94 M€ de charges de gestion administrative. › 4 029 M€ de recettes, dont 3 423 M€ de cotisations, 279 M€ de produits financiers, 201 M€ de produits de compensations et | L’âge d’ouverture des droits, auparavant fixé à 65 ans, est progressivement relevé de 4 puis 5 mois par génération › 67 ans pour la génération 1955. Toutefois, la pension peut être liquidée 10 ans avant l’âge normal d’ouverture du droit, avec application d’un coefficient de minoration. Ce coefficient de minoration ne s’applique pas en cas de liquidation de la retraite de base à taux plein. › Évolution du rendement technique du En € 2013 2014 2015 › Valeur d’acquisition 4,172 4,415 4,616 Valeur de service 0,4746 0,4746 0,47507 | 67 ans pour la génération 1955. Toutefois, la pension peut être liquidée 10 ans avant l’âge normal d’ouverture du droit, avec application d’un coefficient de minoration. Ce coefficient de minoration ne s’applique pas en cas de liquidation de la retraite de base à taux plein. régime 2016 | pour atteindre › 67 ans pour la génération 1955. Toutefois, la pension peut être liquidée 10 ans avant l’âge normal d’ouverture du droit, avec application d’un coefficient de minoration. Ce coefficient de minoration ne s’applique pas en cas de liquidation de la retraite de base à taux plein. › régime 2016 › 4,766 0,47507 | pour atteindre › 67 ans pour la génération 1955. Toutefois, la pension peut être liquidée 10 ans avant l’âge normal d’ouverture du droit, avec application d’un coefficient de minoration. Ce coefficient de minoration ne s’applique pas en cas de liquidation de la retraite de base à taux plein. › 4,904 0,47887 | pour atteindre › 67 ans pour la génération 1955. Toutefois, la pension peut être liquidée 10 ans avant l’âge normal d’ouverture du droit, avec application d’un coefficient de minoration. Ce coefficient de minoration ne s’applique pas en cas de liquidation de la retraite de base à taux plein. › 2017 › 4,904 0,47887 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2405,7 +2404,7 @@ Aux termes de l’article 20, alinéa 3, de la loi n° 83-634 du 13 juillet 1983
 Les premiers régimes de la fonction publique ont été créés sous l’Ancien Régime. Leur existence et leurs spécificités n’ont pas été remises en cause par la création de la Sécurité sociale en 1945.
 
 <!-- tableau id=p066-t250 pages=66 -->
-Tableau 32 : Principaux textes en matière de retraite des fonctionnaires jusqu’à la loi du 13 juillet 1983
+- **Titre** : Tableau 32 : Principaux textes en matière de retraite des fonctionnaires jusqu’à la loi du 13 juillet 1983
 
 | Textes | Apports principaux |
 | --- | --- |
@@ -2474,7 +2473,7 @@ L’objectif poursuivi par cet allongement est de prendre en compte l’augmenta
 Tableau 34 : Durée d’assurance requise pour atteindre le taux plein, pour les générations nées avant 1958
 
 <!-- tableau id=p068-t347 pages=68 -->
-(hors départs anticipés)
+- **Titre** : (hors départs anticipés)
 
 | Année de naissance | + | ≤ 1943 | 1944 | 1945 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 | 1954 | 1955 | 1956 | 1957 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2492,7 +2491,7 @@ La loi n° 2014-40 du 20 janvier 2014, en son article 2, a écarté à partir de
 Tableau 35 : Durée d’assurance requise pour atteindre le taux plein par génération née à partir de 1958
 
 <!-- tableau id=p068-t590 pages=68 -->
-(hors départs anticipés)
+- **Titre** : (hors départs anticipés)
 
 | Année de naissance | + | De 1958 à 1960 | De 1961 à 1963 | De 1964 à 1966 | De 1967 à 1969 | De 1970 à 1972 | >1972 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2524,7 +2523,7 @@ Ainsi, à compter du 1er janvier 2004, les pensions sont indexées sur l’évol
 Comme expliqué dans la Partie II, la réforme de 2010 a programmé d’ici à 2020 une convergence des taux de retenues pour pension applicables aux agents vers la somme des taux de cotisation salariale des régimes de droit commun (régime général + régime complémentaire Arrco) au niveau du Smic. À cette convergence se sont ajoutées les hausses successives des taux prévues par le décret du 2 juillet 2012 élargissant le dispositif « carrières longues » et par la dernière réforme des retraites de 2014.
 
 <!-- tableau id=p069-t365 pages=69 -->
-Tableau 36 : Évolution du taux de cotisation salarial de la fonction publique de 2010 à 2020
+- **Titre** : Tableau 36 : Évolution du taux de cotisation salarial de la fonction publique de 2010 à 2020
 
 |  | 2010 | 2011 | du › 01/01/12 au 31/10/12 | du › 01/11/12 au 31/12/12 | 2013 | 2014 | 2015 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2546,7 +2545,7 @@ Le taux de cotisation salariale des fonctionnaires demeurera cependant inférieu
 <!-- entete-page: 70 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2019 -->
 
 <!-- tableau id=p070-t129 pages=70 -->
-Tableau 37 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 37 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
 
 |  | 2010 | 2011 | ≤ 10/2012 | > 10/2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2846,7 +2845,7 @@ Le taux de minoration appliqué par trimestre manquant aux fonctionnaires conna�
 Un exemple est présenté dans les deux dernières colonnes du tableau ci-après pour un assuré à qui il manquerait 5 années de durée d’assurance par rapport à la durée requise pour bénéficier d’une retraite à taux plein et qui se verrait appliquer, selon le régime d’affiliation et selon l’année au cours de laquelle il atteint l’âge d’ouverture des droits à retraite, un taux de décote allant de 3% à 37,5%.
 
 <!-- tableau id=p077-t530 pages=77 -->
-Tableau 39 : Taux de décote selon le régime et la génération
+- **Titre** : Tableau 39 : Taux de décote selon le régime et la génération
 
 | Année d’atteinte de l’âge légal de la retraite | Année d’atteinte de l’âge légal de la retraite | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote | Exemple : taux de décote pour une pension | Exemple : taux de décote pour une pension |
 | --- | --- | --- | --- | --- | --- |
@@ -2882,7 +2881,7 @@ Ce mécanisme de décote est également applicable aux militaires dont la limite
 En revanche, pour les militaires dont la limite d’âge est inférieure à 57 ans ou pour les militaires dont la limite d’âge est supérieure ou égale à 57 ans mais qui sont mis à la retraite avant l’âge de 52 ans, un mécanisme particulier est prévu aux alinéas 2 et suivants du II de l’article L. 14 du CPCMR. La décote représente alors 1,25 % par trimestre manquant et est plafonnée à dix trimestres (soit un effet maximal de 12,5 %).
 
 <!-- tableau id=p078-t405 pages=78 -->
-Tableau 40 : Âge d’annulation de la décote
+- **Titre** : Tableau 40 : Âge d’annulation de la décote
 
 | Année au cours de laquelle sont Age d’annulation de la décote, exprimé par réunies les conditions mentionnées au rapport à la limite d'âge du grade mentionnée au I et au II de l'article L. 24 1° du I de l'article L. 14 Jusqu’en 2005 Sans objet |
 | --- |
@@ -2955,7 +2954,7 @@ Enfin, l’article 41 de la loi n° 2017-1836 du 30 décembre 2017 de financemen
 Tableau 41 : Évolution des prix hors tabac et taux de revalorisation des pensions civiles et militaires entre 2004 et
 
 <!-- tableau id=p080-t142 pages=80 -->
-2018 (avec séparation retraite/invalidité à partir de 2014)
+- **Titre** : 2018 (avec séparation retraite/invalidité à partir de 2014)
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2017 | 2018 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3011,7 +3010,7 @@ Enfin, le décret n° 2014-350 du 19 mars 2014 relatif à la retraite anticipée
 Tableau 42: Évolution des trimestres réputés cotisés pour la retraite anticipée pour longue carrière
 
 <!-- tableau id=p081-t226 pages=81 -->
-effectués dans la fonction publique ou dans un autre régime de base obligatoire
+- **Titre** : effectués dans la fonction publique ou dans un autre régime de base obligatoire
 
 | Avant 2012 4 trimestres de service national | Depuis le 1er novembre 2012 4 trimestres de service national | À compter du 1er avril 2014 4 trimestres de service national |
 | --- | --- | --- |
@@ -3036,7 +3035,7 @@ Les conditions actuelles sont donc :
 <!-- entete-page: 82 Rapport sur les pensions de retraite de la fonction publique PARTIE III : RÈGLES JURIDIQUES PLF 2019 -->
 
 <!-- tableau id=p082-t128 pages=82 -->
-Tableau 43 : Conditions pour bénéficier de la retraite anticipée pour longue carrière dans la fonction publique
+- **Titre** : Tableau 43 : Conditions pour bénéficier de la retraite anticipée pour longue carrière dans la fonction publique
 
 | Date de naissance | Début d'activité | Nombre de Age de départ trimestres autorisé : cotisés | Nombre de Age de départ trimestres autorisé : cotisés |
 | --- | --- | --- | --- |
@@ -3284,7 +3283,7 @@ Dans certaines conditions, il est possible de maintenir en activité un fonction
 -enfin, l’article 1-3 de la loi du 13 septembre 1984 (issu de l’article 93 de la loi n° 2008-1330 du 17 décembre 2008 de financement de la sécurité sociale pour 2009) met fin aux clauses « couperets » dans la fonction publique en permettant aux fonctionnaires qui appartiennent à un corps dont la limite d’âge est inférieure à 67 ans (fonctionnaires dont l’emploi est classé dans la catégorie active, essentiellement), un maintien en activité jusqu’à cet âge, sous réserve de leur demande et de leur aptitude physique.
 
 <!-- tableau id=p088-t267 pages=88 -->
-Tableau 45 : Les conditions d’âge et de durée d’assurance applicables aux fonctionnaires sédentaires
+- **Titre** : Tableau 45 : Les conditions d’âge et de durée d’assurance applicables aux fonctionnaires sédentaires
 
 | Agents sédentaires nés : | Année au cours de laquelle sont réunies les conditions d’âge d’ouverture des droits | Age d’ouverture des droits | Durée de référence (en T) | Age d’annulation de la décote | Limite d’âge |
 | --- | --- | --- | --- | --- | --- |
@@ -3331,7 +3330,7 @@ Depuis la réforme de 2010 le droit au minimum garanti (MIGA) n’est ouvert qu�
 Tableau 47 : La condition d’âge pour bénéficier du minimum garanti, comparée avec l’âge d’ouverture des droits
 
 <!-- tableau id=p090-t321 pages=90 -->
-et l’âge d’annulation de la décote
+- **Titre** : et l’âge d’annulation de la décote
 
 | Agents sédentaires nés : | Âge d’ouverture des droits | Âge de bénéfice du MG | Âge d’annulation |
 | --- | --- | --- | --- |
@@ -3445,7 +3444,7 @@ Figure 48 : Proratisation du minimum garanti en fonction de la durée de service
 0
 
 <!-- tableau id=p091-t541 pages=91 -->
-Tableau 49 : Formule de calcul du minimum garanti
+- **Titre** : Tableau 49 : Formule de calcul du minimum garanti
 
 | Situation de l’assuré au moment de la liquidation : Valide | « MG max » : Montant maximal, pour 40 ans et plus de services effectifs IM 227 de 2004 revalorisé selon l'inflation | Montant pour une pension rémunérant moins de quinze années MG max x durée de services effectifs / durée requise | Montant pour une pension rémunérant 15 ans de services MG max x 57,5% | Par année supplémentaire de 15 à 30 ans, la pension pour 15 ans est augmentée de : + 2,5% x MG max | Et par année supplémentaire au-delà de 30 ans, jusqu'à 40 ans : + 0,5% x MG max |
 | --- | --- | --- | --- | --- | --- |
@@ -3462,7 +3461,7 @@ Nota : le minimum garanti est complété par un autre dispositif pour les foncti
 L’application de cette formule aboutit aux montants ci-dessous :
 
 <!-- tableau id=p092-t152 pages=92 -->
-Tableau 50 : Montant mensuel du minimum garanti au 01/01/2017
+- **Titre** : Tableau 50 : Montant mensuel du minimum garanti au 01/01/2017
 
 | Années de services : | Montant mensuel : |
 | --- | --- |
@@ -3475,7 +3474,7 @@ Tableau 50 : Montant mensuel du minimum garanti au 01/01/2017
 ##### Encart statistique 1 : Les bénéficiaires du minimum garanti (nouveaux retraités en 2017)
 
 <!-- tableau id=p092-t323 pages=92 -->
-Tableau 51 : Caractéristiques des bénéficiaires du minimum garanti, dans les 3 fonctions publiques
+- **Titre** : Tableau 51 : Caractéristiques des bénéficiaires du minimum garanti, dans les 3 fonctions publiques
 
 |  | Effectifs | Part parmi les liquidations de droit direct | Durée de services des bénéficiaires (en trimestres) | Montant mensuel moyen de pension › avant application du minimum garanti | Montant mensuel moyen de pension › après application du minimum garanti | Gain |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3483,11 +3482,10 @@ Tableau 51 : Caractéristiques des bénéficiaires du minimum garanti, dans les 
 | FPE - militaires | 2 057 | 17,9% | 38 | 426 € | 449 € | \+23 € (+5,4%) |
 | FPT | 11 308 | 27,9 % | 83 | 688 € | 821 € | \+133 € (+19,3 %) |
 | FPH | 4 147 | 16,4 % | 88 | 720 € | 857 € | \+137 € (+19 %) |
+
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions - CNRACL
+- **Note** : Durée de service des bénéficiaires = Durée de service acquis hors bonifications.
 <!-- /tableau -->
-
-Sources : DGFiP, Service des retraites de l'État, base des pensions - CNRACL
-
-Note : Durée de service des bénéficiaires = Durée de service acquis hors bonifications.
 
 Montant mensuel de pension = pension principale sans accessoires.
 
@@ -3587,7 +3585,7 @@ La Cour de justice de l’Union européenne, par sa décision du 17 juillet 2014
 La bonification de dépaysement (articles L. 12 a, D.8, D9, R.11 et R.12 du CPCMR et 15-I-4° du décret n°2003-1306 du 26 décembre 2003) s’ajoute aux services effectivement accomplis par le fonctionnaire civil qui en bénéficie. Elle est égale à une fraction variable, selon le territoire concerné, de la durée de ces services. L’article R. 11 du code précise la valeur de la bonification de dépaysement en fonction du lieu où ont été accomplis les services considérés :
 
 <!-- tableau id=p095-t441 pages=95 -->
-Tableau 52 : Taux de bonification de dépaysement acquise en fonction du territoire
+- **Titre** : Tableau 52 : Taux de bonification de dépaysement acquise en fonction du territoire
 
 | Algérie, Maroc, Tunisie (avant indépendance) |  | Autres territoires |
 | --- | --- | --- |
@@ -3595,9 +3593,9 @@ Tableau 52 : Taux de bonification de dépaysement acquise en fonction du territo
 |  | Indochine, anciens Établissements français dans l’Inde, Madagascar, Comores, Djibouti, iles Wallis et Futuna, TAAF. |  |
 | › Bonification du quart |  | Bonification du tiers |
 | › | Bonification de la moitié |  |
-<!-- /tableau -->
 
-Lecture : Trois années de services effectuées aux États-Unis, en Chine ou en Afghanistan ouvrent droit à une annuité supplémentaire, de même que quatre années de services accomplies en Algérie.
+- **Lecture** : Trois années de services effectuées aux États-Unis, en Chine ou en Afghanistan ouvrent droit à une annuité supplémentaire, de même que quatre années de services accomplies en Algérie.
+<!-- /tableau -->
 
 Tous les territoires ultra-marins français, bien que faisant partie du territoire national, sont considérés comme ouvrant droit à la bonification de dépaysement du seul fait de leur localisation géographique « hors d’Europe ». Par conséquent, les services qui y sont accomplis par les fonctionnaires ouvrent droit à la bonification de dépaysement même si ceux-ci en sont originaires.
 
@@ -3621,7 +3619,7 @@ Les opérations de guerre donnent droit à la campagne double : une année de se
 En dehors de la campagne double, le militaire peut prétendre à différents avantages en fonction du territoire et de la situation dans lesquels il exerce ses fonctions :
 
 <!-- tableau id=p096-t267 pages=96 -->
-Tableau 53 : Bénéfices de campagne acquis en fonction du territoire
+- **Titre** : Tableau 53 : Bénéfices de campagne acquis en fonction du territoire
 
 |  | Pas de | Demi-campagne | Demi-campagne | Campagne |
 | --- | --- | --- | --- | --- |
@@ -3695,7 +3693,7 @@ Lors de leur admission à la retraite, les agents doivent avoir accompli au moin
 | ›› |  | FPT | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |
 | › |  | FPH | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |
 
-Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL n.p. = non pertinent n.d. = non disponible n.s. = non significatif.
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions – CNRACL n.p. = non pertinent n.d. = non disponible n.s. = non significatif.
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -3712,7 +3710,7 @@ Dans les régimes spéciaux des fonctionnaires (art. L. 18 et R. 32 bis du CPCMR
 Tableau 55 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants
 
 <!-- tableau id=p098-t344 pages=98 -->
-parmi les pensions civiles et militaires entrées en paiement en 2017
+- **Titre** : parmi les pensions civiles et militaires entrées en paiement en 2017
 
 | Nombre d'enfants pris en compte 3 | Majoration pour enfant 10% | Hommes Coût moyen de la Effectif majoration pour enfant 5 915 2 748 | Hommes Coût moyen de la Effectif majoration pour enfant 5 915 2 748 | Civils Femmes Coût moyen de la Effectif majoration pour enfant 3 664 2 325 | Civils Femmes Coût moyen de la Effectif majoration pour enfant 3 664 2 325 | Dont femmes enseignantes Coût moyen de la Effectif majoration pour enfant 1 859 2 679 | Dont femmes enseignantes Coût moyen de la Effectif majoration pour enfant 1 859 2 679 | Militaires Hommes Femmes Coût Coût moyen de moyen de la la Effectif Effectif majoration majoration pour pour enfant enfant 1092 2 859 27 2 527 | Militaires Hommes Femmes Coût Coût moyen de moyen de la la Effectif Effectif majoration majoration pour pour enfant enfant 1092 2 859 27 2 527 | Militaires Hommes Femmes Coût Coût moyen de moyen de la la Effectif Effectif majoration majoration pour pour enfant enfant 1092 2 859 27 2 527 | Militaires Hommes Femmes Coût Coût moyen de moyen de la la Effectif Effectif majoration majoration pour pour enfant enfant 1092 2 859 27 2 527 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3722,11 +3720,10 @@ parmi les pensions civiles et militaires entrées en paiement en 2017
 | 7 | 30% | 19 | 5 902 | 3 | ns | 1 | ns | 3 | ns | - | - |
 | 8 et plus | 35% et plus | 23 | 7 399 | 7 | ns | 2 | ns | 3 | ns | - | - |
 | Total |  | 7 639 | 3 154 | 4 482 | 2 520 | 2 242 | 2 901 | 1 414 | 3 340 | 34 | 2 853 |
+
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2016.
+- **Champ** : pensions civiles d'ayants droit entrées en paiement en 2016.
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2016.
-
-Champ : pensions civiles d'ayants droit entrées en paiement en 2016.
 
 Les montants figurant ci-dessus sont des montants annuels payés, tenant compte des règles d'écrêtement en vigueur.
 
@@ -3740,7 +3737,7 @@ n.s. : secret statistique ou non significatif.
 Tableau 56 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants
 
 <!-- tableau id=p099-t142 pages=99 -->
-parmi les pensions civiles et militaires en paiement au 31/12/2017
+- **Titre** : parmi les pensions civiles et militaires en paiement au 31/12/2017
 
 | Nombre d'enfants pris en compte 3 | Majoration pour enfant 10% | Hommes Coût moyen de la Effectif majorati on pour enfant 146 353 2 712 | Hommes Coût moyen de la Effectif majorati on pour enfant 146 353 2 712 | Civils Femmes Coût moyen de la Effectif majorati on pour enfant 168 446 2 065 | Civils Femmes Coût moyen de la Effectif majorati on pour enfant 168 446 2 065 | Dont femmes enseignantes Coût moyen de la Effectif majorati on pour enfant 88 107 2 486 | Dont femmes enseignantes Coût moyen de la Effectif majorati on pour enfant 88 107 2 486 | Militaires Hommes Coût moyen de la Effectif majorati on pour enfant 67 2 400 | Militaires Hommes Coût moyen de la Effectif majorati on pour enfant 67 2 400 | Femmes Coût moyen de la Effectif majorati on pour enfant 2 586 1 655 | Femmes Coût moyen de la Effectif majorati on pour enfant 2 586 1 655 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3750,9 +3747,9 @@ parmi les pensions civiles et militaires en paiement au 31/12/2017
 | 7 | 30% | 1 641 | 6 718 | 1 031 | 4 807 | 316 | 6 502 | 660 | 7 622 | 7 | ns |
 | 8 et plus | 35% et plus | 1 484 | 6 823 | 719 | 5 803 | 169 | 7 769 | 508 | 8 406 | 2 | ns |
 | Total |  | 206 277 | 3 239 | 218 000 | 2 316 | 111 696 | 2 775 | 95 690 | 2 988 | 3 195 | 1 860 |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2016 Champ : pensions civiles d'ayants droit en paiement au 31/12/2016 Les montants figurant ci-dessus sont des montants annuels payés, tenant compte des règles d'écrêtement en vigueur. Ns : secret statistique ou non significatif
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2016 Champ : pensions civiles d'ayants droit en paiement au 31/12/2016 Les montants figurant ci-dessus sont des montants annuels payés, tenant compte des règles d'écrêtement en vigueur. Ns : secret statistique ou non significatif
+<!-- /tableau -->
 
 ##### 2) Les majorations de pensions liées au handicap
 
@@ -3832,7 +3829,7 @@ Le décret n° 52-1050 du 10 septembre 1952 a institué une indemnité temporair
 Cette indemnité de retraite était calculée par application au montant en principal de la pension d’un taux propre à chaque territoire de résidence établi suivant une logique de zone monétaire, aboutissant à majorer la pension :
 
 <!-- tableau id=p100-t537 pages=100 -->
-Tableau 58 : Taux de l'indemnité temporaire dans les DOM-COM
+- **Titre** : Tableau 58 : Taux de l'indemnité temporaire dans les DOM-COM
 
 | Collectivité | Taux de l'indemnité temporaire |
 | --- | --- |
@@ -3987,7 +3984,7 @@ Enfin, la reprise d’activité sur un emploi de fonctionnaire titulaire (repris
 Tableau 60 : Pourcentage de retraité ayant cumulé leur pension avec de l’activité et
 
 <!-- tableau id=p104-t206 pages=104 -->
-leurs caractéristiques, dans les 3 fonctions publiques
+- **Titre** : leurs caractéristiques, dans les 3 fonctions publiques
 
 |  |  | Ensemble | Hommes | Femmes |
 | --- | --- | --- | --- | --- |
@@ -4000,11 +3997,10 @@ leurs caractéristiques, dans les 3 fonctions publiques
 | › Montant moyen de retraite perçu lors du cumul | FPE Civils | 1 813 € | 2 015 € | 1 318 € |
 |  | Militaires | 1 524 € | - | - |
 | › (en € courant 2008) | CNRACL | 1 154 € | 1 306 € | 1 072 € |
+
+- **Champ** : retraités nés en 1942 ou avant, ayant liquidé un droit à retraite en 2007 ou avant, ayant cumulé une pension de droit direct du SRE (civils et militaires), de la CNRACL, du FSPOEIE, de la SNCF et de la RATP avec un emploi, en vie au 31/12/2008.
+- **Source** : DREES, EIR 2008.
 <!-- /tableau -->
-
-Champ : retraités nés en 1942 ou avant, ayant liquidé un droit à retraite en 2007 ou avant, ayant cumulé une pension de droit direct du SRE (civils et militaires), de la CNRACL, du FSPOEIE, de la SNCF et de la RATP avec un emploi, en vie au 31/12/2008.
-
-Source : DREES, EIR 2008.
 
 Des données statistiques plus détaillées sont présentés dans le focus thématique sur le CER des fonctionnaires et militaires retraités dans le Jaune Pensions annexé au projet de loi de finances pour 2014 (partie V.3) : il présente les caractéristiques des pensionnés en situation de cumul et des indications sur les nouveaux droits à retraite acquis par le CER.
 
@@ -4024,7 +4020,7 @@ Depuis la loi n° 2013-404 du 17 mai 2013 ouvrant le mariage aux couples de pers
 Tableau 61 : Comparaison des règles d’attribution d’une pension de réversion
 
 <!-- tableau id=p105-t142 pages=105 -->
-entre le régime général et le régime des fonctionnaires
+- **Titre** : entre le régime général et le régime des fonctionnaires
 
 | Régime général et régimes alignés ; MSA exploitants Conjoints et ex-conjoints survivants Bénéficiaires (même remariés) | Régimes complémentaires Agirc-Arrco Conjoints et ex-conjoints survivants (non-remariés) | Ircantec Conjoints et ex-conjoints survivants (non-remariés) | Fonction publique Conjoints et ex-conjoints survivants (isolés) |
 | --- | --- | --- | --- |
@@ -4151,7 +4147,7 @@ Par conséquent, la durée des services et bonifications de référence pour un 
 Tableau 62 : Âges d’ouverture des droits et limites d’âge des principaux emplois de fonctionnaires classés en
 
 <!-- tableau id=p109-t174 pages=109 -->
-catégorie active
+- **Titre** : catégorie active
 
 | Fonction publique de l'État | Âge d'ouverture des droits (1) | Limite d'âge (1) |
 | --- | --- | --- |
@@ -4198,7 +4194,7 @@ catégorie active
 Encart statistique 5 : les différents départs anticipés en retraite
 
 <!-- tableau id=p110-t254 pages=110 -->
-Tableau 63 : Taux de départs anticipés dans la fonction publique (flux 2017)
+- **Titre** : Tableau 63 : Taux de départs anticipés dans la fonction publique (flux 2017)
 
 |  |  | Pour services actifs (a) (b) | Pour carrières longues (b) | Pour invalidité (b) | Pour motifs familiaux et handicap (b) | Pour 3 enfants (b) | Ensemble de départs réalisés réellement avant âge légal des sédentaires ('c) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4210,9 +4206,9 @@ Tableau 63 : Taux de départs anticipés dans la fonction publique (flux 2017)
 | › Age moyen à la liquidation | Militaires | n.p. | n.p. | 29,2 | n.p. | n.p. | n.p |
 | › | FPT | 59,8 | 61,0 | 56,6 | 59,3 | 61,5 |  |
 | › | FPH | 59,0 | 60,9 | 55,1 | 58,5 | 59,3 |  |
-<!-- /tableau -->
 
-Champ : y compris soldes de réserve pour les militaires. n.p. = non pertinent. n.s. = non significatif.
+- **Champ** : y compris soldes de réserve pour les militaires. n.p. = non pertinent. n.s. = non significatif.
+<!-- /tableau -->
 
 (a) la colonne pour services actifs représente l’ensemble des assurés qui ont accompli 15 ans de services actifs et qui sont donc de potentiels bénéficiaires d’un départ anticipé.
 
@@ -4387,7 +4383,7 @@ Au 31 décembre 2017, le nombre de pensionnés des régimes de retraite de la fo
 Tableau 65 : Nombre total de pensionnés des régimes de retraite de la fonction publique (et parts relatives au sein
 
 <!-- tableau id=p114-t265 pages=114 -->
-de la fonction publique) et des ouvriers d’État en 1990, 2000, 2010 et 2017
+- **Titre** : de la fonction publique) et des ouvriers d’État en 1990, 2000, 2010 et 2017
 
 | Année | FPE : civils (y compris ATI) | FPE : civils (y compris ATI) | FPE : civils (y compris ATI) mais hors Orange SA et La Poste | FPE : civils (y compris ATI) mais hors Orange SA et La Poste | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | FSPOEIE (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4397,9 +4393,9 @@ de la fonction publique) et des ouvriers d’État en 1990, 2000, 2010 et 2017
 | › 2017 | 1 951 334 | 51% | 1 591 223 | 42% | 548 266 | 14% | 1 301 292 | 34% | 3 800 892 | 100 402 |
 | › Progression 2017/2000, en moyenne par an | \+2,3% |  | \+1,9% |  | -0,2% |  | \+4,2% |  | \+2,4% | -0,7% |
 | › Progression 2017/1990, en moyenne par an | \+2,5% |  | n.d. |  | -0,2% |  | \+4,4% |  | \+2,4% | n.d. |
-<!-- /tableau -->
 
-Sources : DGFiP (SRE), CDC (CNRACL, FSPOEIE). Champ : Nombre d’ayants droit (pension de droit direct) et d’ayants cause (pension de réversion) au 31 décembre de l’année. FPE : bénéficiaires d’une pension de retraite civile ou militaire (y compris soldes de réserve) ou d’une allocation temporaire d’invalidité (ATI) ; CNRACL : bénéficiaire d’une pension du régime de retraite des fonctions publiques territoriale et hospitalière. (*) Pour le régime des ouvriers d’État, ici assimilé à un régime de la fonction publique : pensions définitives uniquement.
+- **Source** : DGFiP (SRE), CDC (CNRACL, FSPOEIE). Champ : Nombre d’ayants droit (pension de droit direct) et d’ayants cause (pension de réversion) au 31 décembre de l’année. FPE : bénéficiaires d’une pension de retraite civile ou militaire (y compris soldes de réserve) ou d’une allocation temporaire d’invalidité (ATI) ; CNRACL : bénéficiaire d’une pension du régime de retraite des fonctions publiques territoriale et hospitalière. (*) Pour le régime des ouvriers d’État, ici assimilé à un régime de la fonction publique : pensions définitives uniquement.
+<!-- /tableau -->
 
 Figure 66 : Nombre de pensionnés des régimes de retraite de la fonction publique de 1990 à 2017
 
@@ -4484,7 +4480,7 @@ Dans la fonction publique d’État, environ 101 000 pensions civiles ou militai
 -Le nombre de nouvelles pensions civiles d’ayants cause augmente de 4,1 % en 2017 par rapport à 2016, après une baisse de -0,8 % en 2016 par rapport à 2015, alors que celui des pensions militaires progresse de +8,4 %, après une hausse plus mesurée de 1,7 % en 2016 par rapport à 2015
 
 <!-- tableau id=p118-t404 pages=118 -->
-Tableau 71 : Départs en retraites en 2016 et 2017
+- **Titre** : Tableau 71 : Départs en retraites en 2016 et 2017
 
 |  |  | Civils et ATI | Civils et ATI hors Orange La Poste | Militaires | Total FPE | CNRACL | TOTAL 3FP | FSPOEIE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4497,9 +4493,9 @@ Tableau 71 : Départs en retraites en 2016 et 2017
 | › Progression 2017/2016 | Ensemble | \+9,8% | \+8,4% | \+4,7% | \+8,8% | \+10,4% | \+9,5% | \+12,1% |
 | › | Droits directs | \+12,0% | \+10,4% | \+2,1% | \+10,3% | \+11,8% | \+11,0% | \+16,5% |
 | › | Droits dérivés | \+4,1% | \+3,6% | \+8,4% | \+5,3% | \+2,2% | \+4,5% | \+5,0% |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations.
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 Dans les fonctions publiques territoriales et hospitalières, les liquidations de droits augmentent de +10,4 % en 2017, après une hausse de 9,3 % en 2016. La hausse est principalement due aux ayants droit (+11,8 %), qui représentent 86 % de l’ensemble. Au total, ce sont environ 77 100 nouvelles pensions qui ont été liquidées par la caisse nationale de retraites des agents des collectivités locales en 2016. Les départs sont assez fluctuants sur la période, les écarts d’une année à l’autre pouvant atteindre 40 % en valeur absolue. Cette variabilité est en partie liée aux fluctuations de recrutement des fonctionnaires territoriaux et hospitaliers.
 
@@ -4515,7 +4511,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 ##### 1) L’âge moyen à la radiation des cadres dans les trois fonctions publiques augmente de 3 mois entre 2016 et 2017.
 
 <!-- tableau id=p119-t202 pages=119 -->
-Tableau 72 : Âge moyen de départ en retraite en 2016 et 2017
+- **Titre** : Tableau 72 : Âge moyen de départ en retraite en 2016 et 2017
 
 |  |  | Fonctionnaires de l'Etat | Fonctionnaires de l'Etat hors France Télécom et la Poste | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Ouvriers d'Etat |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4523,9 +4519,9 @@ Tableau 72 : Âge moyen de départ en retraite en 2016 et 2017
 | › | Age à la liquidation | 61 ans et 2 mois | 61 ans et 4 mois | 45 ans et 7 mois | 61 ans et 2 mois | 59 ans et 7 mois | 60 ans et 1 mois |
 | 2017 | Age à la radiation des cadres | 61 ans et 2 mois | 61 ans et 4 mois | 45 ans et 6 mois | 61 ans et 4 mois | 59 ans et 8 mois | 58 ans et 7 mois |
 |  | Age à la liquidation | 61 ans et 4 mois | 61 ans et 6 mois | 45 ans et 7 mois | 61 ans et 5 mois | 59 ans et 10 mois | 60 ans et 3 mois |
-<!-- /tableau -->
 
-Source : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2016 et 2017, y compris soldes de réserve pour les militaires, y compris départs anticipés pour carrières longues, invalidité, handicap et motifs familiaux.
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2016 et 2017, y compris soldes de réserve pour les militaires, y compris départs anticipés pour carrières longues, invalidité, handicap et motifs familiaux.
+<!-- /tableau -->
 
 Les âges de liquidation varient sensiblement selon la fonction publique et le statut civil, militaire ou ouvrier d’État de l'agent. En 2017, l’âge moyen de liquidation de la pension des fonctionnaires se situait à 59 ans et 10 mois pour les fonctionnaires hospitaliers (FPH), 60 ans et 3 mois pour les ouvriers d’État, 61 ans et 4 mois pour les fonctionnaires civils de l’État (FPE) et 61 ans et 5 mois pour les fonctionnaires territoriaux (FPT). Les militaires ont quant à eux un âge moyen très inférieur (45 ans et 7 mois) en raison des règles particulières de liquidation qui leur sont applicables (départ possible après 17 ans de services pour les non-officiers et 27 ans de services pour les officiers).
 
@@ -4543,7 +4539,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 Tableau 73 : Âge moyen de départ en retraite pour les fonctionnaires civils,
 
 <!-- tableau id=p120-t140 pages=120 -->
-séparé entre catégories sédentaires et actives
+- **Titre** : séparé entre catégories sédentaires et actives
 
 |  |  | Fonctionnaires de l'État sédentaires | Fonctionnaires de l'État de catégorie active | Fonctionnaires territoriaux sédentaires | Fonctionnaires territoriaux de catégorie active | Fonctionnaires hospitaliers sédentaires | Fonctionnaires hospitaliers de catégorie active |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4551,14 +4547,14 @@ séparé entre catégories sédentaires et actives
 | › | Age à la liquidation | 63 ans et 3 mois | 58 ans et 10 mois | 63 ans et 4 mois | 59 ans et 8 mois | 62 ans et 6 mois | 58 ans et 10 mois |
 | 2017 | Age à la radiation des cadres | 63 ans et 4 mois | 59 ans et 0 mois | 63 ans et 5 mois | 59 ans et 8 mois | 62 ans et 7 mois | 58 ans et 11 mois |
 |  | Age à la liquidation | 63 ans et 7 mois | 59 ans et 1 mois | 63 ans et 4 mois | 59 ans et 10 mois | 62 ans et 6 mois | 59 ans et 0 mois |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2016 et 2017, y compris soldes de réserve pour les militaires, mais hors départs anticipés pour invalidité, motifs familiaux, handicap et carrière longue.
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2016 et 2017, y compris soldes de réserve pour les militaires, mais hors départs anticipés pour invalidité, motifs familiaux, handicap et carrière longue.
+<!-- /tableau -->
 
 L’existence de possibilité de départs en retraite avant l’âge de 62 ans pour les catégories actives dans les régimes de retraite de la fonction publique fait que l’âge de départ en retraite d’un fonctionnaire (toutes fonctions publiques, hors militaires) est en moyenne inférieur d’environ 1 an et 7 mois à celui des salariés du secteur privé en 2017. Cet écart a tendance à se réduire depuis 1990, compte tenu de la baisse relative des catégories actives dans l’emploi public et des effets de la réforme de 2003. Ci-dessous le détail pour la FPE civile.
 
 <!-- tableau id=p120-t411 pages=120 -->
-Tableau 74 : Comparaison de l’âge de départ en retraite public – privé
+- **Titre** : Tableau 74 : Comparaison de l’âge de départ en retraite public – privé
 
 | Année | Public = FPE civile (*) | Privé (**) | Ecart |
 | --- | --- | --- | --- |
@@ -4590,7 +4586,7 @@ Une proportion importante des départs à la retraite avant l’âge légal d’
 Les départs anticipés pour carrière longue prennent une ampleur croissante (16 % du total des départs en 2017 pour les fonctionnaires civils de l’État, 18 % pour les fonctionnaires hospitaliers, 40 % pour les fonctionnaires territoriaux) avec l’élargissement du dispositif prévu par le décret de juillet 2012 (cf. Partie III). Au global, seuls 48 % des agents de la FPE et 38 % des agents de la FPT liquident dans les conditions de droit commun, cette part étant de seulement 21 % dans la FPH.
 
 <!-- tableau id=p121-t294 pages=121 -->
-Tableau 75 : Nombre et répartition des départs par motifs en 2017, hors militaires
+- **Titre** : Tableau 75 : Nombre et répartition des départs par motifs en 2017, hors militaires
 
 |  | Total | départ pour ancienneté hors dispositif spécifique | départs anticipés › au titre de la catégorie active (pour ancienneté) | départs anticipés › pour carrière longue (pour ancienneté) | départs anticipés › pour invalidité | départs anticipés › pour motifs familiaux et handicap |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4600,9 +4596,9 @@ Tableau 75 : Nombre et répartition des départs par motifs en 2017, hors milita
 | répartition | 100,0% | 37,6% | 6,4% | 39,6% | 9,8% | 6,2% |
 | Fonctionnaires hospitaliers | 25 470 | 5 318 | 11 253 | 4 499 | 1 818 | 2 534 |
 | répartition | 100,0% | 20,9% | 44,2% | 17,7% | 7,1% | 9,9% |
-<!-- /tableau -->
 
-Source : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2016. Note : Environ 9 % des départs comptés au titre de la catégorie active se produisent après l’âge d’ouverture des droits des sédentaires, bien que les personnes concernées aient effectivement droit à un départ anticipé (cf. âges de liquidation dans les tableaux B-6, B-8 et B-9 de l’annexe statistique).
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2016. Note : Environ 9 % des départs comptés au titre de la catégorie active se produisent après l’âge d’ouverture des droits des sédentaires, bien que les personnes concernées aient effectivement droit à un départ anticipé (cf. âges de liquidation dans les tableaux B-6, B-8 et B-9 de l’annexe statistique).
+<!-- /tableau -->
 
 En 2017, les départs se produisent principalement à quelques âges-clefs : le principal pic de départ s’effectue à l’âge d’ouverture des droits de la catégorie sédentaire, désormais de 62 ans (le flux de départ à cet âge concerne donc en 2017 la génération 1955), avec un second pic à 60 ans avec les départs anticipés au titre du dispositif carrières longues. Les actifs qui ont un âge d’ouverture des droits de 57 ans liquident à cet âge mais également plus tard, en raison de l’augmentation de la durée de référence pour le taux plein qui les incitent à prolonger leur activité. Deux autres pics de moindre ampleur sont constatés, l’un à 65 ans qui concerne les fonctionnaires qui partent à leur limite d’âge (la génération 1952 ayant 65 ans en 2017), et l’autre autour de 55 ans, qui concerne les fonctionnaires dont l’âge d’ouverture des droits est de 52 ans (policiers principalement), et qui comme les actifs ayant un âge d’ouverture des droits à 57 ans, prolongent de quelques années leur activité avant de partir en retraite. Les âges de départ des militaires sont atypiques, avec un nombre massif de départs avant 40 ans, des départs étalés entre 40 et 57 ans et un petit pic à 58 ans.
 
@@ -4691,7 +4687,7 @@ Sources : DGFiP (Service des retraites de l’État) ; CNRACL. Lecture : Parmi l
 Pour les titulaires, l'âge à l'entrée en paiement de la pension peut, dans certains cas, être relativement éloigné de l'âge à la radiation des cadres. Une très forte proportion des titulaires (en particulier dans la fonction publique de l’État) et des militaires sont cependant encore en poste dans la fonction publique moins d’un an avant la mise en paiement de leur pension. Ce n’est a contrario pas le cas de plus de la moitié des ouvriers d’État, en grande partie parce qu’ils travaillent dans un opérateur de l’État (les établissements d’enseignement militaires ou l’IGN par exemple) ou dans une entreprise de défense qui a été privatisée (Naval Group ou Nexter).
 
 <!-- tableau id=p123-t575 pages=123 -->
-Tableau 78 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation
+- **Titre** : Tableau 78 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation
 
 | Fonction publique d'État › Titulaires civils (*) | Fonction publique d'État › Militaires | Fonction publique d'État › Ouvriers d'État (**) | Fonction publique territoriale › Titulaires | Fonction publique hospitalière › Titulaires |
 | --- | --- | --- | --- | --- |
@@ -4727,7 +4723,7 @@ Sur la période 2000-2017, la progression de la pension moyenne a été dans tou
 PARTIE IV : PRINCIPALES DONNÉES
 
 <!-- tableau id=p125-t128 pages=125 -->
-Tableau 80 : Évolution de la pension moyenne du stock entre 2000 et 2017
+- **Titre** : Tableau 80 : Évolution de la pension moyenne du stock entre 2000 et 2017
 
 | Année | Fonctionnaires civils de l'État | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4737,9 +4733,9 @@ Tableau 80 : Évolution de la pension moyenne du stock entre 2000 et 2017
 | › Progression 2017/2000 (en € 2017) | \+108 € | \+74 € | \+32 € | \+135 € | \+79 € | \+179 € |
 | › Progression annuelle 2017/2000 en euros courants | \+1,68% | \+1,64% | \+1,49% | \+1,95% | \+1,71% | \+2,08% |
 | › Progression annuelle au-dessus de l’inflation | \+0,34% | \+0,31% | \+0,16% | \+0,62% | \+0,38% | \+0,74% |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations.
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 ##### 2) La pension moyenne des nouveaux pensionnés est supérieure à la pension moyenne du stock
 
@@ -4750,7 +4746,7 @@ Entre les années 2000 et 2017, la pension moyenne à la liquidation a réguliè
 Le ralentissement, puis le gel entre 2010 et 2016 de la valeur du point d’indice a pesé sur la progression récente, mais cet effet a pu être compensé par la refonte ou la revalorisation des grilles. La pension moyenne du flux de nouveaux pensionnés de 2017 s’étale entre 1 289 € pour les fonctionnaires territoriaux et 2 156 € pour les fonctionnaires de l’État, en raison notamment des différences de composition entre catégories A, B et C de chaque versant de la fonction publique.
 
 <!-- tableau id=p125-t552 pages=125 -->
-Tableau 81 : Pension moyenne des flux 2000, 2005, 2010 et 2017 (montant mensuel brut en € courants)
+- **Titre** : Tableau 81 : Pension moyenne des flux 2000, 2005, 2010 et 2017 (montant mensuel brut en € courants)
 
 | Année | Fonctionnaires civils de l'État | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4759,9 +4755,9 @@ Tableau 81 : Pension moyenne des flux 2000, 2005, 2010 et 2017 (montant mensuel 
 | 2005 | 1 860 | 1 579 | 1 130 | 1 270 | 1 201 | 1 516 |
 | 2010 | 2 035 | 1 555 | 1 250 | 1 404 | 1 322 | 1 715 |
 | 2017 | 2 156 | 1 608 | 1 289 | 1 560 | 1 393 | 1 728 |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+<!-- /tableau -->
 
 [^103]: 103 Y compris soldes de réserve.
 
@@ -4861,16 +4857,16 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 En se limitant aux départs pour ancienneté, les montants des pensions sont un peu plus élevés, en particulier pour les militaires (1 813 € par mois en 2017), les départs pour invalidité des militaires donnant lieu à des pensions de retraite très faibles (418 € par mois)104 du fait de leur liquidation à un âge précoce (autour de 27 ans en moyenne). Hors militaires, les différences restent peu marquées (cf. tableaux B-3 et B-3bis en annexes).
 
 <!-- tableau id=p126-t492 pages=126 -->
-Tableau 83 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
+- **Titre** : Tableau 83 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
 
 | Année | Fonctionnaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2015 | 2 161 | 1 867 | 1 289 | 1 516 | 1 376 | n.d. |
 | 2016 | 2 166 | 1 828 | 1 276 | 1 541 | 1 378 | n.d. |
 | 2017 | 2 182 | 1 813 | 1 304 | 1 566 | 1 404 | n.d. |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+<!-- /tableau -->
 
 Les différences de montant de pension entre les versants de la fonction publique s’expliquent par plusieurs facteurs :
 
@@ -4890,7 +4886,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 106, les carrières sont courtes, représentant en moyenne 29 années et 4 mois de services en 2016, tandis que s’agissant de l’État, la durée moyenne des services est de 35 ans et 6 mois pour les fonctionnaires civils dont une proportion importante effectue une carrière complète. Les militaires ont des carrières courtes (24 ans et 9 mois), mais qui donnent lieu à des bonifications importantes (équivalentes à 8 années et 6 mois de services en moyenne en 2017).
 
 <!-- tableau id=p127-t210 pages=127 -->
-Tableau 84 : Durée validée sur le flux de liquidations 2017
+- **Titre** : Tableau 84 : Durée validée sur le flux de liquidations 2017
 
 | En années | Fonctionnaires civils de l’État | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4910,7 +4906,7 @@ En 2017, le taux de liquidants bénéficiant du MG est très variable selon les 
 En 2017, le minimum garanti a bénéficié à 5,1 % des femmes et 5,2 % des hommes à la FPE. Les catégories C sont les principales bénéficiaires du minimum garanti pour les civils avec 20,0 % des pensions qui sont concernées par le dispositif, suivies par les catégories B (2,4 %) et très peu de catégories A (0,1 %). Plus d’un quart des pensions militaires des non-officiers (27,4 % %) entrées en paiement en 2017 bénéficient en revanche du minimum garanti108.
 
 <!-- tableau id=p127-t614 pages=127 -->
-Tableau 85 : Effectifs et durées de services des liquidants en 2017 bénéficiaires du minimum garanti
+- **Titre** : Tableau 85 : Effectifs et durées de services des liquidants en 2017 bénéficiaires du minimum garanti
 
 |  | Effectifs | Pourcentage des liquidations de droit direct | Durée de services des bénéficiaires |
 | --- | --- | --- | --- |
@@ -4918,9 +4914,9 @@ Tableau 85 : Effectifs et durées de services des liquidants en 2017 bénéficia
 | FPE - militaires | 2 057 | 17,90% | 9 ans et 6 mois |
 | FPT | 11 308 | 27,90% | 20 ans et 9 mois |
 | FPH | 4 147 | 16,40% | 21 ans et 11 mois |
-<!-- /tableau -->
 
-Champ : Pensions civiles et militaires d’ayants droit entrées en paiement en 2016 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées). Source : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations.
+- **Champ** : Pensions civiles et militaires d’ayants droit entrées en paiement en 2016 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées). Source : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 [^106]: 106 D’après « Les retraités et les retraites » édition 2017 (Tableau 2, page 23), publié par la DREES.
 
@@ -5053,7 +5049,7 @@ PARTIE IV : PRINCIPALES DONNÉES
 Tableau 88 : Comparaison des durées de services et des indices moyens entre les bénéficiaires
 
 <!-- tableau id=p130-t138 pages=130 -->
-du minimum garanti et les autres liquidants
+- **Titre** : du minimum garanti et les autres liquidants
 
 |  | Durées de services moyennes en 2017 › Pensions portées au MG | Durées de services moyennes en 2017 › Autres pensions | Indices moyens en 2017 › Pensions portées au MG | Indices moyens en 2017 › Autres pensions |
 | --- | --- | --- | --- | --- |
@@ -5072,7 +5068,7 @@ Les indices jouent un rôle très marqué pour distinguer les bénéficiaires du
 Les départs pour invalidité sont fréquemment associés au bénéfice du minimum garanti, en raison d’indices plus faibles que ceux obtenus en fin de carrière et du mode de calcul favorable aux durées intermédiaires.
 
 <!-- tableau id=p130-t538 pages=130 -->
-Tableau 89 : Part de pensions portées au minimum garanti en 2017 par motif de départs
+- **Titre** : Tableau 89 : Part de pensions portées au minimum garanti en 2017 par motif de départs
 
 |  | FPE civils | Militaires | FPT | FPH |
 | --- | --- | --- | --- | --- |
@@ -5093,7 +5089,7 @@ Le gain financier apporté par le minimum garanti est de l'ordre de 15 à 20 %. 
 PARTIE IV : PRINCIPALES DONNÉES
 
 <!-- tableau id=p131-t128 pages=131 -->
-Tableau 90 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2016
+- **Titre** : Tableau 90 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2016
 
 |  | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Taux de liquidation normal moyen (avant calcul du minimum garanti) | Pensions portées au minimum garanti › Montant mensuel moyen normal de pension avant application du minimum garanti | Pensions portées au minimum garanti › Montant mensuel moyen de pension après application du minimum garanti | Pensions portées au minimum garanti › Gain |
 | --- | --- | --- | --- | --- | --- |
@@ -5101,9 +5097,9 @@ Tableau 90 : Gain financier procuré par le minimum garanti pour les bénéficia
 | FPE Militaires | 345 | 28,1 | 426 € | 449 € | \+23 € (5,4 %) |
 | FPT | 407 | 39,1 | 688 € | 821 € | \+133 € (19,3 %) |
 | FPH | 400 | 41,9 | 720 € | 857 € | \+137 € (19 %) |
-<!-- /tableau -->
 
-Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2017. Montant de pension incluant principal, accessoires et majoration pour enfants.
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2017. Montant de pension incluant principal, accessoires et majoration pour enfants.
+<!-- /tableau -->
 
 Jusqu'en 2003, le niveau le plus élevé du minimum garanti était atteint pour 25 années de services effectifs. Son montant correspondait à celui de l'indice 216, soit un niveau de pension de 1 045 euros brut par mois fin 2010. Pour les durées inférieures, son montant était proportionnel à ce niveau. La réforme du minimum garanti réalisée dans le cadre de la réforme des retraites de 2003, et montée en charge entre 2004 et 2013, a introduit une modification des règles de calcul renforçant le caractère incitatif du minimum garanti à la prolongation d’activité. Elle encourage ainsi financièrement les reports y compris chez les carrières longues. En effet, le montant maximum est désormais acquis pour quarante années de services afin d'inciter les personnels à prolonger leur activité, et notamment pour favoriser ceux qui travaillent pendant une durée supérieure à 25 ans. Toutefois, cet effet incitatif reste limité par la faiblesse de la progressivité du montant : ainsi, 15 années de services suffisent à obtenir presque 60 % du montant « plein », tandis que l’incitation au-delà de la 30e année est particulièrement faible.
 
@@ -5157,7 +5153,7 @@ Pour l’année 2016, le surcoût lié à la décristallisation des pensions a �
 - 15,8 millions d’euros pour les pensions concédées depuis le 1er janvier 2011 (nouveaux droits).
 
 <!-- tableau id=p133-t516 pages=133 -->
-Tableau 91 : Impact de la décristallisation pour 2016
+- **Titre** : Tableau 91 : Impact de la décristallisation pour 2016
 
 |  | Pensions civiles › Effectifs Droit Droit direct dérivé | Pensions civiles › Effectifs Droit Droit direct dérivé | Pensions civiles › Montants * Droit Droit direct dérivé | Montants * Droit Droit direct dérivé | Effectifs Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Effectifs Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Montants * Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Montants * Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Effectifs Ensemble | Pensions civiles et Pensions militaires militaires de retraite › Montants* Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5170,7 +5166,7 @@ Tableau 91 : Impact de la décristallisation pour 2016
 | Pensions concédées en premier droit à partir du 1er janvier 2011 |  |  |  |  |  |  |  |  |  |  |
 | › Surcoût sur l'année 2016 |  | 15 |  | 111 283 | 83 | 4 162 | 773 733 | 14 875 915 | 4 260 | 15 760 932 |
 
-* Montants en année pleine n.s. : non significatif du fait du faible effectif concerné. Source : DGFiP – Service des retraites de l’État. Champ : pensions anciennement cristallisées en paiement au 31/12/2016, base définitive. À compter de 2017, le surcoût lié à la décristallisation des pensions n’est plus suivi de manière distincte, les pensions anciennement cristallisées étant dorénavant comprises dans l’ensemble des effectifs et indicateurs diffusés.
+- **Note** : * Montants en année pleine n.s. : non significatif du fait du faible effectif concerné. Source : DGFiP – Service des retraites de l’État. Champ : pensions anciennement cristallisées en paiement au 31/12/2016, base définitive. À compter de 2017, le surcoût lié à la décristallisation des pensions n’est plus suivi de manière distincte, les pensions anciennement cristallisées étant dorénavant comprises dans l’ensemble des effectifs et indicateurs diffusés.
 <!-- /tableau -->
 
 <!-- p. 135 -->
@@ -5251,7 +5247,7 @@ Ces trimestres « réputés cotisés » dans un régime de retraite le sont pour
 Le nombre de trimestres pris en compte pour la durée d’assurance est au maximum de 4 par an, qu’ils soient cotisés ou réputés tels, qu’ils l’aient été au régime des pensions civiles et militaires de retraite ou dans un autre régime obligatoire de base.
 
 <!-- tableau id=p137-t457 pages=137 -->
-Tableau 92 : nombre de trimestres cotisés requis pour un départ anticipé pour carrière longue
+- **Titre** : Tableau 92 : nombre de trimestres cotisés requis pour un départ anticipé pour carrière longue
 
 | Date de naissance | Age de départ | Début d'activité | Nombre de trimestres cotisés |
 | --- | --- | --- | --- |
@@ -5271,9 +5267,9 @@ Tableau 92 : nombre de trimestres cotisés requis pour un départ anticipé pour
 |  | 60 ans |  | 171 |
 | › Nés à partir de 1973 | 58 ans | Avant 16 ans Avant 20 ans | 180 |
 |  | 60 ans |  | 172 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État.
+- **Source** : DGFiP – Service des retraites de l’État.
+<!-- /tableau -->
 
 [^113]: 113 Ces durées sont fixées par l’article 2 de la loi du 20 janvier 2014 (pour les générations nées à partir de 1958).
 
@@ -5289,15 +5285,15 @@ Le nombre de départs pour carrière longue progresse tous les ans depuis 2010 p
 Depuis 2012, les femmes sont davantage concernées par le dispositif de départ à la retraite pour carrière longue. En 2010, moins de quatre départs sur dix concernaient des femmes contre plus d’un départ sur deux en 2017.
 
 <!-- tableau id=p138-t254 pages=138 -->
-Tableau 93 : Nombre de départs observés de 2010 à 2017
+- **Titre** : Tableau 93 : Nombre de départs observés de 2010 à 2017
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs | 772 | 882 | 2 915 | 6 287 | 7 320 | 7 537 | 8 626 | 9 622 |
 | % de femmes | 38,6 | 44,2 | 54,1 | 55,6 | 55,0 | 53,8 | 52,8 | 52,8 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils partis pour carrière longue.
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils partis pour carrière longue.
+<!-- /tableau -->
 
 Jusqu’en 2012 les départs à la retraite pour carrière longue concernaient majoritairement les fonctionnaires de catégorie C (cf. graphique 1). Mais depuis 2014 le nombre de départ de cette catégorie s’est stabilisé (aux alentours de 2 200 départs par an) contrairement aux autres catégories qui poursuivent leur progression. Les départs les plus importants en volume concernent dorénavant les fonctionnaires de catégorie B, puis ceux de catégorie A : en 2017, 41 % des départs pour carrière longue concernent la catégorie B contre 35 % pour la catégorie A et 24 % pour la catégorie C.
 
@@ -5313,22 +5309,22 @@ PARTIE V : ZOOMS THÉMATIQUES
 Les âges moyens de départ à la retraite pour carrière longue augmentent tous les ans depuis 2010 pour atteindre 60 ans et 7 mois en 2017 (cf. tableau ci-dessous). Entre 2010 et 2012 l’augmentation a été beaucoup plus importante que pour la période des cinq années suivantes : hausse de 1 an et 6 mois entre 2010 et 2012 contre 6 mois entre 2012 et 2017. La hausse reste néanmoins moins forte que celle observée pour l’ensemble des pensions d’agents de catégorie sédentaire partis au titre de l’ancienneté.
 
 <!-- tableau id=p139-t199 pages=139 -->
-Tableau 95 : Âges moyens à la date d’effet de la pension initiale de 2010 à 2017
+- **Titre** : Tableau 95 : Âges moyens à la date d’effet de la pension initiale de 2010 à 2017
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Carrière longue | 58,8 | 59,4 | 60,1 | 60,2 | 60,3 | 60,4 | 60,5 | 60,6 |
 | Ancienneté sédentaire | 61,3 | 61,7 | 62,3 | 62,4 | 62,9 | 63,2 | 63,3 | 63,4 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
+<!-- /tableau -->
 
 La pension moyenne des bénéficiaires du dispositif pour carrière longue a augmenté de 30 % entre 2010 et 2017, passant de 1 487€ à 1 937€ en euros courants (cf. tableau ci-dessous). Celle-ci a connu un saut en 2012 avec une évolution de + 16 %. Après cette importante évolution, les pensions moyennes ont atteint un plateau et évoluent depuis 2012 à un rythme annuel moyen de + 1,2 %.
 
 En euros constants 2017, l’évolution de la pension moyenne entre 2010 et 2017 est un peu plus faible (22 %), mais reste néanmoins beaucoup plus importante que celle des sédentaires partis pour ancienneté : + 4 % en euros courants et - 3 % en euros constants 2017.
 
 <!-- tableau id=p139-t389 pages=139 -->
-Tableau 96 : Pensions moyennes des départs à la retraite de 2010 à 2017
+- **Titre** : Tableau 96 : Pensions moyennes des départs à la retraite de 2010 à 2017
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5336,9 +5332,9 @@ Tableau 96 : Pensions moyennes des départs à la retraite de 2010 à 2017
 | Carrière longue, € constants 2017 | 1 591 | 1 649 | 1 875 | 1 857 | 1 875 | 1 888 | 1 902 | 1 937 |
 | Ancienneté sédentaire, € courants | 2 165 | 2 195 | 2 316 | 2 273 | 2 276 | 2 281 | 2 274 | 2 249 |
 | Ancienneté sédentaire, € constants 2017 | 2 316 | 2 299 | 2 377 | 2 312 | 2 304 | 2 309 | 2 297 | 2 249 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
+<!-- /tableau -->
 
 Le volume de départs pour carrière longue le plus important entre 2010 et 2017 se retrouve toujours dans l’Éducation nationale. En 2017, 2 766 fonctionnaires de l’Éducation nationale sont concernés par un départ au titre de ce dispositif, soit un peu moins de 3 départs pour carrière longue de la FPE sur 10 (29 %). Toutefois, cette proportion est inférieure à la part de ce périmètre ministériel dans l’ensemble des départs, qui s’élève à 45 % en 2017.
 
@@ -5367,28 +5363,28 @@ Entre 2012 et 2017, le dispositif a augmenté le nombre annuel de départs en re
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p141-t130 pages=141 -->
-Tableau 98 : impact en effectif de 2012 à 2022
+- **Titre** : Tableau 98 : impact en effectif de 2012 à 2022
 
 | Années | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs carrière longue | 2 915 | 6 287 | 7 320 | 7 537 | 8 626 | 9 622 | 8 500 | 8 400 | 8 100 | 8 000 | 7 800 |
 | Mêmes départs sans réforme | 1 378 | 4 480 | 5 506 | 4 606 | 5 522 | 8 372 | 9 400 | 8 900 | 8 300 | 8 400 | 7 900 |
 | Impact | 1 537 | 1 807 | 1 814 | 2 931 | 3 104 | 1 250 | -900 | -500 | -200 | -400 | -100 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État, modèle Paco. Champ : fonctionnaires civils partis pour carrière longue.
+- **Source** : DGFiP – Service des retraites de l’État, modèle Paco. Champ : fonctionnaires civils partis pour carrière longue.
+<!-- /tableau -->
 
 L’impact sur les dépenses est faible en 2012 (33,7 M€, cf. Tableau 99), puis il progresse tous les ans pour atteindre 278,4 M€ en 2017, dernière année où il y a eu un excédent de départs liés au dispositif. Le coût total de ce dispositif de départ pour carrière longue baisserait ensuite légèrement pour se stabiliser aux alentours de 230 M€ à horizon 2022.
 
 <!-- tableau id=p141-t281 pages=141 -->
-Tableau 99 : Coût annuel du dispositif depuis sa mise en place
+- **Titre** : Tableau 99 : Coût annuel du dispositif depuis sa mise en place
 
 | Années | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût en M€ | 33,7 | 73,3 | 113,6 | 179,2 | 249,4 | 278,4 | 257,5 | 245,9 | 241,2 | 231,9 | 229,6 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État, modèle Paco. Champ : fonctionnaires civils partis pour carrière longue. Nota : Le calcul du coût du dispositif repose sur une démarche simplificatrice, en appliquant la pension moyenne annuelle constatée aux effectifs concernés par le décalage de la date de départ à la retraite (la pension moyenne appliquée à partir de 2018 étant la pension moyenne de l’année 2017).
+- **Source** : DGFiP – Service des retraites de l’État, modèle Paco. Champ : fonctionnaires civils partis pour carrière longue. Nota : Le calcul du coût du dispositif repose sur une démarche simplificatrice, en appliquant la pension moyenne annuelle constatée aux effectifs concernés par le décalage de la date de départ à la retraite (la pension moyenne appliquée à partir de 2018 étant la pension moyenne de l’année 2017).
+<!-- /tableau -->
 
 #### Prévisions de départs d’ici 2070
 
@@ -5429,16 +5425,16 @@ Deux grandes catégories de militaires coexistent au sein des quatre forces arm�
 -Les militaires contractuels, qui peuvent être des officiers, des sous-officiers ou des militaires du rang, et qui servent sur la base d’un contrat à durée déterminée. À la différence des contractuels civils de l’État qui cotisent au régime général et à l’Ircantec, les militaires recrutés au titre d’un contrat cotisent au régime de la FPE. Il convient également de préciser que les militaires du rang sont destinés à effectuer des carrières courtes, sauf s’ils réussissent des concours pour passer sous-officiers.
 
 <!-- tableau id=p143-t342 pages=143 -->
-Tableau 102 : Effectifs des armées en 2016, hors Gendarmerie (en ETPT)
+- **Titre** : Tableau 102 : Effectifs des armées en 2016, hors Gendarmerie (en ETPT)
 
 |  | Officiers | Sous-officiers | Militaires du rang (MDR) | Volontaires | Total |
 | --- | --- | --- | --- | --- | --- |
 | Total | 32 459 | 92 090 | 78 505 | 2 067 | 205 121 |
 | dont sous contrat | 7 947 | 42 916 | 78 505 | 2 067 | 131 435 |
 | part des effectifs sous contrat (%) | 24,5% | 46,6% | 100,0% | 100,0% | 64,1% |
-<!-- /tableau -->
 
-Champ : ensemble du personnel militaire, hors sapeurs-pompiers de Paris (hors BSPP) et de Marseille (BMPM) sous gestion du ministère des armées au 31/12/2016 (les données ne comprennent pas les gendarmes, hormis la gendarmerie maritime, la gendarmerie de l’air, la gendarmerie de l’armement et la gendarmerie de la sécurité des armements nucléaires). Source : Chiffres clés de la Défense, pour l’année 2017.
+- **Champ** : ensemble du personnel militaire, hors sapeurs-pompiers de Paris (hors BSPP) et de Marseille (BMPM) sous gestion du ministère des armées au 31/12/2016 (les données ne comprennent pas les gendarmes, hormis la gendarmerie maritime, la gendarmerie de l’air, la gendarmerie de l’armement et la gendarmerie de la sécurité des armements nucléaires). Source : Chiffres clés de la Défense, pour l’année 2017.
+<!-- /tableau -->
 
 Cette dichotomie des statuts des militaires a une répercussion sur le nombre de militaires passant directement de l’état d’actif à celui de retraité. En effet, si, à l’instar des fonctionnaires de l’État, l’immense majorité des militaires de carrière quitte l’état militaire avec une pension de retraite, ce n’est pas le cas pour les militaires sous contrat et en particulier pour les militaires du rang.
 
@@ -5517,7 +5513,7 @@ Si les limites d’âges des fonctionnaires civils sont relativement simples et 
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p145-t128 pages=145 -->
-Tableau 103 : Limites d’âge des officiers (extrait)
+- **Titre** : Tableau 103 : Limites d’âge des officiers (extrait)
 
 | Limites d’âge exprimées en Officiers années subalternes | Commandant | Lieutenant-colonel | âge maximal de maintien en 1ère section Colonel des officiers généraux |
 | --- | --- | --- | --- |
@@ -5527,7 +5523,7 @@ Tableau 103 : Limites d’âge des officiers (extrait)
 <!-- /tableau -->
 
 <!-- tableau id=p145-t276 pages=145 -->
-Tableau 104 : Limites d’âge des sous-officiers (extrait)
+- **Titre** : Tableau 104 : Limites d’âge des sous-officiers (extrait)
 
 | Limites d’âge exprimées en Sergent Sergent-chef années | Adjudant | Adjudant-chef Majors |
 | --- | --- | --- |
@@ -5660,7 +5656,7 @@ L'aggravation, prouvée par le fait ou à l'occasion du service, de maladies ant
 ##### 1) Principales données (sur l’ensemble des armées)
 
 <!-- tableau id=p148-t398 pages=148 -->
-Tableau 105 : Évolution du stock de pensions militaires depuis 2010
+- **Titre** : Tableau 105 : Évolution du stock de pensions militaires depuis 2010
 
 |  | Droits directs › Hommes | Droits directs › Femmes | Droits directs › Ensemble | Droits directs › dont soldes de réserve | Droits dérivés › Hommes | Droits dérivés › Femmes | Droits dérivés › Orphelins | Droits dérivés › Ensemble | Droits directs et dérivés › Hommes | Droits directs et dérivés › Femmes | Droits directs et dérivés › Orphelins | Droits directs et dérivés › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5674,9 +5670,9 @@ Tableau 105 : Évolution du stock de pensions militaires depuis 2010
 | › 2017 | 362 503 | 28 358 | 390 861 | 4 322 | 904 | 153 077 | 6351 | 160 332 | 363 407 | 181 435 | 6 351 | 551 193 |
 | › Évolution 2017/2010 | \+2,04% | \+25,06 % | \+3,42% | -30,97% | \+33,93% | -9,07% | -17,40% | -9,26% | \+2,10% | -5,02% | -17,40% | -0,62% |
 | › En rythme annuel (1) | 0,29% | 3,25% | 0,48% | -5,16% | 4,26% | -1,35% | -2,69% | -1,38% | 0,30% | -0,73% | -2,69% | -0,09% |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État, bases des pensions 2010 à 2017. Champ : Pensions militaires de retraite en paiement au 31/12 de l’année, y compris pensions cristallisées, pensions principales et temporaires d'orphelins.  (1) sur la période 2010 - 2017.
+- **Source** : DGFiP – Service des retraites de l’État, bases des pensions 2010 à 2017. Champ : Pensions militaires de retraite en paiement au 31/12 de l’année, y compris pensions cristallisées, pensions principales et temporaires d'orphelins. (1) sur la période 2010 - 2017.
+<!-- /tableau -->
 
 <!-- p. 149 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique 149 -->
@@ -5684,7 +5680,7 @@ Source : DGFiP – Service des retraites de l’État, bases des pensions 2010 �
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p149-t128 pages=149 -->
-Tableau 106 : Évolution du flux de pensions militaires depuis 2010
+- **Titre** : Tableau 106 : Évolution du flux de pensions militaires depuis 2010
 
 |  | Droits directs › Hommes | Droits directs › Femmes | Droits directs › Ensemble | Droits directs › dont soldes de réserve | Droits dérivés › Hommes | Droits dérivés › Femmes | Droits dérivés › Orphelins | Droits dérivés › Ensemble | Droits directs et dérivés › Hommes | Droits directs et dérivés › Femmes | Droits directs et dérivés › Orphelins | Droits directs et dérivés › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5698,9 +5694,9 @@ Tableau 106 : Évolution du flux de pensions militaires depuis 2010
 | › 2017 | 10 394 | 1 236 | 11 630 | 139 | 84 | 8 071 | 558 | 8 713 | 10 478 | 9 307 | 558 | 20 343 |
 | › Évolution 2017/2010 | -13,36% | \+13,92% | -11,10% | -15,76% | \+16,67% | \+18,24% | -17,58% | \+15,02% | -13,18% | \+17,65% | -17,58% | -1,52% |
 | › En rythme annuel (1) | -2,03% | \+1,88% | -1,67% | -2,42% | \+2,23% | \+2,42% | -2,72% | \+2,02% | -2,00% | \+2,35% | -2,72% | -0,22% |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État, bases des pensions 2010 à 2017. Champ : Pensions militaires de retraite entrées en paiement durant l’année, y compris pensions cristallisées, pensions principales et temporaires d'orphelins. (1) sur la période 2010 - 2017.
+- **Source** : DGFiP – Service des retraites de l’État, bases des pensions 2010 à 2017. Champ : Pensions militaires de retraite entrées en paiement durant l’année, y compris pensions cristallisées, pensions principales et temporaires d'orphelins. (1) sur la période 2010 - 2017.
+<!-- /tableau -->
 
 Pour les militaires, l’impact des réformes des retraites et de la réforme de leur statut ayant pris effet au 1er juillet 2005 et qui a notamment introduit un recul des limites d’âge, n’est pas aisé à percevoir sur les flux de départs. Le nombre annuel de départs à la retraite des militaires est en effet largement déterminé par des facteurs propres à la politique de gestion des personnels militaires. Ainsi, les plans qui sont intervenus à ce sujet et les mesures d’incitation au départ qui les accompagnaient ont entraîné une forte progression des départs enregistrés annuellement entre 1997 et 2002.
 
@@ -5711,16 +5707,16 @@ Par ailleurs, l’effectif annuel des nouveaux retraités militaires reflète im
 Si les gendarmes représentent 20 % de l’ensemble du stock de droits directs, ils représentent 24 % du flux de pensions de droits directs entrées en paiement en 2017.
 
 <!-- tableau id=p149-t542 pages=149 -->
-Tableau 107 : effectifs de pensionnés militaires par ministère d’origine
+- **Titre** : Tableau 107 : effectifs de pensionnés militaires par ministère d’origine
 
 | Ministères / administrations d’origine | Nombre de pensionnés au 31/12/2017 (1) › Droits directs | Nombre de pensionnés au 31/12/2017 (1) › Droits dérivés | Nombre de pensionnés au 31/12/2017 (1) › Ensemble | Nombre de pensions entrées en paiement durant l’année 2017 (2) › Droits directs | Nombre de pensions entrées en paiement durant l’année 2017 (2) › Droits dérivés | Nombre de pensions entrées en paiement durant l’année 2017 (2) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
 | Défense (militaires) | 314 799 | 127 597 | 442 396 | 8 499 | 7 010 | 15 509 |
 | Intérieur (gendarmes) | 76 062 | 32 735 | 108 797 | 3 131 | 1 703 | 4 834 |
 | Total militaires | 390 861 | 160 332 | 551 193 | 11 630 | 8 713 | 20 343 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État, bases des pensions 2017. Champ : (1) Pensions militaires de retraite en paiement au 31/12/2017 y compris pensions anciennement cristallisées. (2) Pensions militaires de retraite entrées en paiement durant l’année, y compris soldes de réserve, pensions cristallisées, pensions principales et temporaires d'orphelins.
+- **Source** : DGFiP – Service des retraites de l’État, bases des pensions 2017. Champ : (1) Pensions militaires de retraite en paiement au 31/12/2017 y compris pensions anciennement cristallisées. (2) Pensions militaires de retraite entrées en paiement durant l’année, y compris soldes de réserve, pensions cristallisées, pensions principales et temporaires d'orphelins.
+<!-- /tableau -->
 
 <!-- p. 150 -->
 <!-- entete-page: 150 Rapport sur les pensions de retraite de la fonction publique PLF 2019 -->
@@ -5730,7 +5726,7 @@ PARTIE V : ZOOMS THÉMATIQUES
 ##### 3) La répartition des catégories hiérarchiques est stable
 
 <!-- tableau id=p150-t151 pages=150 -->
-Tableau 108 : effectifs par grades pour le stock et pour le flux de pensions
+- **Titre** : Tableau 108 : effectifs par grades pour le stock et pour le flux de pensions
 
 |  | Effectifs des pensions militaires au 31/12 (1) › 2012 | Effectifs des pensions militaires au 31/12 (1) › 2013 | Effectifs des pensions militaires au 31/12 (1) › 2014 | Effectifs des pensions militaires au 31/12 (1) › 2015 | Effectifs des pensions militaires au 31/12 (1) › 2016 | Effectifs des pensions militaires au 31/12 (1) › 2017 | Pensions militaires entrées en paiement dans l'année (2) › 2012 | Pensions militaires entrées en paiement dans l'année (2) › 2013 | Pensions militaires entrées en paiement dans l'année (2) › 2014 | Pensions militaires entrées en paiement dans l'année (2) › 2015 | Pensions militaires entrées en paiement dans l'année (2) › 2016 | Pensions militaires entrées en paiement dans l'année (2) › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5739,9 +5735,9 @@ Tableau 108 : effectifs par grades pour le stock et pour le flux de pensions
 | Officiers subalternes | 15 825 | 16 076 | 16 319 | 16 396 | 16 522 | 16 671 | 675 | 650 | 645 | 602 | 503 | 503 |
 | Sous-officiers | 276 163 | 276 468 | 276 669 | 276 515 | 276 508 | 277 013 | 7 075 | 7 194 | 6 998 | 6 861 | 7 051 | 7 219 |
 | Caporaux et soldats | 45 726 | 47 245 | 48 751 | 49 653 | 51 160 | 53 105 | 2 595 | 2 757 | 2 813 | 2 459 | 2 694 | 2 820 |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État, bases des pensions 2012 à 2017. (1) Champ : Pensions militaires de retraite de droits directs en paiement au 31/12 de l’année. (2) Champ : Pensions militaires de retraite de droits directs entrées en paiement durant l’année.
+- **Source** : DGFiP, Service des retraites de l’État, bases des pensions 2012 à 2017. (1) Champ : Pensions militaires de retraite de droits directs en paiement au 31/12 de l’année. (2) Champ : Pensions militaires de retraite de droits directs entrées en paiement durant l’année.
+<!-- /tableau -->
 
 Les sous-officiers représentent 62 % des flux de départs militaires de droits directs en 2017, contre 24 % pour les caporaux et soldats ainsi que 14 % pour les officiers. La part des sous-officiers atteint 71 % du stock des pensions militaires de droit direct au 31 décembre 2017.
 
@@ -5752,7 +5748,7 @@ Les sous-officiers représentent 62 % des flux de départs militaires de droits 
 Les âges de départs à la retraite varient fortement selon, d’une part, les catégories hiérarchiques et, d’autre part, le motif de radiation des cadres.
 
 <!-- tableau id=p150-t526 pages=150 -->
-Tableau 109 : Âges de départs (toutes armées & tous motifs) exprimés en années
+- **Titre** : Tableau 109 : Âges de départs (toutes armées & tous motifs) exprimés en années
 
 |  | Soldes de réserve | Officiers | Sous-officiers | militaires du rang | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -5762,9 +5758,9 @@ Tableau 109 : Âges de départs (toutes armées & tous motifs) exprimés en ann�
 | 2015 | 58,3 | 52,5 | 47,6 | 33,4 | 45,4 |
 | 2016 | 58,9 | 52,2 | 48,1 | 34,5 | 45,6 |
 | 2017 | 59,1 | 52,9 | 48,3 | 34,8 | 45,7 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres (tous motifs) de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres (tous motifs) de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+<!-- /tableau -->
 
 <!-- p. 151 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique 151 -->
@@ -5772,7 +5768,7 @@ Source : DGFiP – Service des retraites de l’État – Bases des pensions 201
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p151-t128 pages=151 -->
-Tableau 110 : Âges de départs (toutes armées) exprimés en années
+- **Titre** : Tableau 110 : Âges de départs (toutes armées) exprimés en années
 
 |  | Tous motifs | dont ancienneté | dont invalidité |
 | --- | --- | --- | --- |
@@ -5782,16 +5778,16 @@ Tableau 110 : Âges de départs (toutes armées) exprimés en années
 | 2015 | 45,4 | 48,2 | 28,5 |
 | 2016 | 45,6 | 48,2 | 29,0 |
 | 2017 | 45,7 | 48,5 | 29,2 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres (tous motifs) de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres (tous motifs) de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+<!-- /tableau -->
 
 Entre 2012 et 2015, l’âge de départ à la retraite au titre de l’ancienneté a régulièrement progressé (+1 an et 5 mois) et s’est stabilisé entre 2015 et 2016 avant de repartir à la hausse en 2017.
 
 Du fait de limites d’âges différentes et de comportements différents, les militaires de la gendarmerie ont des âges de départs à la retraite plus élevés que leurs homologues des trois autres armées.
 
 <!-- tableau id=p151-t363 pages=151 -->
-Tableau 111 : Âges de départs (gendarmerie et tous motifs), exprimé en années
+- **Titre** : Tableau 111 : Âges de départs (gendarmerie et tous motifs), exprimé en années
 
 |  | Soldes de réserve | Officiers | Sous-officiers | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -5801,12 +5797,12 @@ Tableau 111 : Âges de départs (gendarmerie et tous motifs), exprimé en année
 | 2015 | 59,3 | 56,5 | 52,5 | 53,1 |
 | 2016 | 58,8 | 56,2 | 52,5 | 52,9 |
 | 2017 | 59,2 | 57,1 | 52,6 | 53,2 |
+
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires de la gendarmerie radiés des cadres (tous motifs) de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
 <!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires de la gendarmerie radiés des cadres (tous motifs) de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
-
 <!-- tableau id=p151-t531 pages=151 -->
-Tableau 112 : Âges de départs (autres armées et tous motifs), exprimé en années
+- **Titre** : Tableau 112 : Âges de départs (autres armées et tous motifs), exprimé en années
 
 |  | Soldes de réserve | Officiers | Sous-officiers | militaires du rang | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -5816,9 +5812,9 @@ Tableau 112 : Âges de départs (autres armées et tous motifs), exprimé en ann
 | 2015 | 58,2 | 51,5 | 45 | 33,4 | 42,9 |
 | 2016 | 58,9 | 51,1 | 45,5 | 34,5 | 42,9 |
 | 2017 | 59,0 | 51,3 | 45,7 | 34,8 | 42,9 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires hors gendarmerie radiés des cadres (tous motifs) de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires hors gendarmerie radiés des cadres (tous motifs) de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+<!-- /tableau -->
 
 Appréhendé de manière globale, l’âge de départ des militaires de la gendarmerie est supérieur d’environ 10 ans à celui des militaires des autres armées. Plusieurs facteurs expliquent cet écart :
 
@@ -5840,7 +5836,7 @@ Du point de vue des seuls départs pour ancienneté, le constat est similaire ma
 -Un âge de départ des sous-officiers supérieur de plus de 6 ans pour les gendarmes.
 
 <!-- tableau id=p152-t216 pages=152 -->
-Tableau 113 : Âges de départs (toutes armées - ancienneté) exprimés en années
+- **Titre** : Tableau 113 : Âges de départs (toutes armées - ancienneté) exprimés en années
 
 |  | Soldes de réserve | Officiers | Sous-officiers | militaires du rang | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -5850,12 +5846,12 @@ Tableau 113 : Âges de départs (toutes armées - ancienneté) exprimés en ann�
 | 2015 | 58,3 | 52,8 | 48,3 | 40,3 | 48,2 |
 | 2016 | 58,9 | 52,6 | 48,7 | 40,8 | 48,2 |
 | 2017 | 59,1 | 53,4 | 49,0 | 41,1 | 48,5 |
+
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires toutes armées radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
 <!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires toutes armées radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
-
 <!-- tableau id=p152-t391 pages=152 -->
-Tableau 114 : Âges de départs (gendarmerie - ancienneté) exprimés en années
+- **Titre** : Tableau 114 : Âges de départs (gendarmerie - ancienneté) exprimés en années
 
 |  | Soldes de réserve | Officiers | Sous-officiers | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -5865,12 +5861,12 @@ Tableau 114 : Âges de départs (gendarmerie - ancienneté) exprimés en années
 | 2015 | 59,3 | 56,5 | 52,9 | 53,4 |
 | 2016 | 58,8 | 56,2 | 52,8 | 53,2 |
 | 2017 | 59,2 | 57,1 | 53,0 | 53,6 |
+
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires de la gendarmerie radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
 <!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires de la gendarmerie radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
-
 <!-- tableau id=p152-t566 pages=152 -->
-Tableau 115 : Âges de départs (autres armées - ancienneté) exprimés en années
+- **Titre** : Tableau 115 : Âges de départs (autres armées - ancienneté) exprimés en années
 
 |  | SDR | Officiers | Sous-officiers | militaires du rang | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -5880,9 +5876,9 @@ Tableau 115 : Âges de départs (autres armées - ancienneté) exprimés en ann�
 | 2015 | 58,2 | 51,8 | 45,8 | 40,3 | 46,2 |
 | 2016 | 58,9 | 51,6 | 46,2 | 40,8 | 46,1 |
 | 2017 | 59,0 | 51,9 | 46,6 | 41,1 | 46,3 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires autres armées radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires autres armées radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+<!-- /tableau -->
 
 <!-- p. 153 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique 153 -->
@@ -5892,7 +5888,7 @@ PARTIE V : ZOOMS THÉMATIQUES
 Un autre facteur d’explication de l’écart « tous départs » entre la gendarmerie et les « autres armées » provient de l’âge de départ au titre de l’invalidité. Le tableau suivant présente les âges de radiation des cadres au titre de l’invalidité des sous-officiers et des militaires du rang selon l’armée d’appartenance. Les âges des officiers ne sont pas représentés du fait de leur faible nombre.
 
 <!-- tableau id=p153-t186 pages=153 -->
-Tableau 116 : Âges de départs (invalidité), exprimé en années
+- **Titre** : Tableau 116 : Âges de départs (invalidité), exprimé en années
 
 |  | Sous-officiers gendarmerie | Sous-officiers autres armées | Militaires du rang |
 | --- | --- | --- | --- |
@@ -5902,9 +5898,9 @@ Tableau 116 : Âges de départs (invalidité), exprimé en années
 | 2015 | 42,6 | 33,4 | 26,0 |
 | 2016 | 45,1 | 32,9 | 26,4 |
 | 2017 | 42,6 | 34,2 | 26,4 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour invalidité de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour invalidité de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées.
+<!-- /tableau -->
 
 En ce qui concerne les départs pour ancienneté de militaires en 2017, il s’agit pour plus de 99 % d’entre eux de départ à jouissance immédiate (au maximum 1 mois d’écart entre la date de radiation des cadres et la date de liquidation de la pension). Pour les 89 pensions à jouissance différée enregistrées en 2017, 76 d’entre-elles ont un âge de départ à 50 ou 52 ans. Il s’agit dans tous les cas d’officiers non-gendarmes, qui ont effectué plus de 15 ans de services et moins de 27 ans.
 
@@ -5913,7 +5909,7 @@ En ce qui concerne les âges au départ, il a été effectué un travail de rapp
 Tableau 117 : Distribution des âges à la date d’effet de la pension initiale (en années) pour les catégories qui
 
 <!-- tableau id=p153-t485 pages=153 -->
-enregistrent au moins 100 départs en 2017
+- **Titre** : enregistrent au moins 100 départs en 2017
 
 |  | moyenne | Premier décile | Premier quantile | Médiane | Troisième quantile | Dernier décile |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5934,7 +5930,7 @@ Les effets de la réforme des retraites de 2003 sur les départs des militaires 
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p154-t128 pages=154 -->
-Tableau 118 : Ventilation des flux de militaires entre 2003 à 2017 par durée de référence
+- **Titre** : Tableau 118 : Ventilation des flux de militaires entre 2003 à 2017 par durée de référence
 
 | Durée de référence (trimestres) | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5950,14 +5946,14 @@ Tableau 118 : Ventilation des flux de militaires entre 2003 à 2017 par durée d
 | 164 | - | - | - | - | - | - | - | - | - | 4% | 5% | 6% | 3% | 6% | 4% |
 | › 165 | - | - | - | - | - | - | - | - | - | - | 6% | 10% | 13% | 13% | 15% |
 | 166 et plus | - | - | - | - | - | - | - | - | - | - | - | 0% | 3% | 8% | 13% |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État, bases des pensions 2003 à 2017. Champ : Flux des militaires de droits directs non radiés pour invalidité (hors soldes de réserve et hors pensions anciennement cristallisées).
+- **Source** : DGFiP, Service des retraites de l’État, bases des pensions 2003 à 2017. Champ : Flux des militaires de droits directs non radiés pour invalidité (hors soldes de réserve et hors pensions anciennement cristallisées).
+<!-- /tableau -->
 
 Toutefois, dans le cadre de la législation militaire, c’est bien l’année à laquelle est atteinte la condition de durée qui détermine le nombre de trimestres de référence. Ainsi, par exemple, un sous-officier qui a atteint 15 ans de durée de services en 2003 aura une durée de référence pour atteindre le taux plein de 150 trimestres. Cela explique que les effets de la réforme en la matière sont plus lents à constater que pour les fonctionnaires civils. Ainsi, 74% des gendarmes partis à la retraite en 2017 ont une durée de référence de 150 trimestres, car ils avaient atteint leur condition de durée avant 2004.
 
 <!-- tableau id=p154-t450 pages=154 -->
-Tableau 119 : Ventilation des flux de militaires entre 2017 par durée de référence et par arme
+- **Titre** : Tableau 119 : Ventilation des flux de militaires entre 2017 par durée de référence et par arme
 
 | Durée de référence (trimestres) | Gendarmerie | Terre | Air | Marine | Autres |
 | --- | --- | --- | --- | --- | --- |
@@ -5973,9 +5969,9 @@ Tableau 119 : Ventilation des flux de militaires entre 2017 par durée de réfé
 | › 164 | 1 % | 5 % | 5 % | 5 % | 5 % |
 | › 165 | 2 % | 27 % | 14 % | 17 % | 14 % |
 | 166 et plus | 3 % | 13 % | 20 % | 21 % | 26 % |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État, bases des pensions 2017. Champ : Flux des militaires de droits directs non radiés pour invalidité (hors soldes de réserve et hors pensions anciennement cristallisées).
+- **Source** : DGFiP, Service des retraites de l’État, bases des pensions 2017. Champ : Flux des militaires de droits directs non radiés pour invalidité (hors soldes de réserve et hors pensions anciennement cristallisées).
+<!-- /tableau -->
 
 La modification du statut des militaires intervenue en 2005 élargissant l’ouverture du droit à une pension militaire de retraite avant 15 ans de service à tous les militaires atteints d’une infirmité a eu des conséquences perceptibles sur les caractéristiques du flux des départs constatés en 2006, impactant à la baisse la plupart des indicateurs : âge de départ moyen, durées moyennes de services et bonifications, indice moyen de liquidation et, par voie de conséquence, pourcentage de liquidation et montant de pension moyens.
 
@@ -5989,7 +5985,7 @@ PARTIE V : ZOOMS THÉMATIQUES
 radiées pour invalidité. Mais l'évolution à la hausse reprend de 2012 à 2015. Les militaires sont assez peu touchés par la réforme de 2010 puisqu’ils étaient déjà nombreux à partir après 17 ans de services pour les non-officiers et après 27 ans pour les officiers.
 
 <!-- tableau id=p155-t175 pages=155 -->
-Tableau 120 : Indicateurs de liquidation par flux entre 2003 et 2017
+- **Titre** : Tableau 120 : Indicateurs de liquidation par flux entre 2003 et 2017
 
 |  | durée moyenne des services et bonifications (en trimestres) | pourcentage moyen de liquidation | indice moyen | montant moyen annuel hors accessoires de pension |
 | --- | --- | --- | --- | --- |
@@ -6008,12 +6004,12 @@ Tableau 120 : Indicateurs de liquidation par flux entre 2003 et 2017
 | Flux 2015 | 152,9 | 68,36% | 540 | 21 323 € |
 | Flux 2016 | 150,5 | 67,09% | 535 | 20 861 € |
 | Flux 2017 | 149,0 | 66,37% | 540 | 21 151 € |
+
+- **Source** : DGFiP, Service des retraites de l’État, bases des pensions 2003 à 2017. Champ : Flux des militaires de droits directs non radiés pour invalidité (hors soldes de réserve et hors pensions anciennement cristallisées).
 <!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État, bases des pensions 2003 à 2017. Champ : Flux des militaires de droits directs non radiés pour invalidité (hors soldes de réserve et hors pensions anciennement cristallisées).
-
 <!-- tableau id=p155-t519 pages=155 -->
-Tableau 121 : Indicateurs de liquidation en 2017 par arme
+- **Titre** : Tableau 121 : Indicateurs de liquidation en 2017 par arme
 
 |  | durée moyenne des services et bonifications (en trimestres) | pourcentage moyen de liquidation | indice moyen | montant moyen annuel hors accessoires |
 | --- | --- | --- | --- | --- |
@@ -6022,9 +6018,9 @@ Tableau 121 : Indicateurs de liquidation en 2017 par arme
 | Air | 147,5 | 64,05 | 502 | 18 895 € |
 | Marine | 163,0 | 67,14 | 490 | 19 178 € |
 | Autres | 143,1 | 62,85 | 696 | 26 124 € |
-<!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l’État, bases des pensions 2017. Champ : Flux des militaires de droits directs non radiés pour invalidité (hors soldes de réserve et hors pensions anciennement cristallisées).
+- **Source** : DGFiP, Service des retraites de l’État, bases des pensions 2017. Champ : Flux des militaires de droits directs non radiés pour invalidité (hors soldes de réserve et hors pensions anciennement cristallisées).
+<!-- /tableau -->
 
 <!-- p. 156 -->
 <!-- entete-page: 156 Rapport sur les pensions de retraite de la fonction publique PLF 2019 -->
@@ -6032,7 +6028,7 @@ Source : DGFiP, Service des retraites de l’État, bases des pensions 2017. Cha
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p156-t128 pages=156 -->
-Tableau 122 : Services et bonifications retenus (motif ancienneté, toutes armées) exprimés en trimestres
+- **Titre** : Tableau 122 : Services et bonifications retenus (motif ancienneté, toutes armées) exprimés en trimestres
 
 |  | Soldes de réserve › services retenus | Soldes de réserve › bonifications retenues | Officiers › services retenus | Officiers › bonifications retenues | Sous-Officiers › services retenus | Sous-Officiers › bonifications retenues | Militaires du rang › services retenus | Militaires du rang › bonifications retenues |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6042,14 +6038,14 @@ Tableau 122 : Services et bonifications retenus (motif ancienneté, toutes armé
 | 2015 | 149,3 | 9,9 | 128,7 | 31,8 | 111,7 | 32,4 | 77,2 | 29,4 |
 | 2016 | 149,1 | 9,4 | 126,8 | 34,1 | 113,1 | 29,4 | 78,7 | 29,1 |
 | 2017 | 149,4 | 10,0 | 128,2 | 30,6 | 113,3 | 28,3 | 79,8 | 28,6 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+<!-- /tableau -->
 
 Tableau 123 : Services et bonifications retenus (motif ancienneté, toutes armées) exprimés en trimestres, en 2017 et
 
 <!-- tableau id=p156-t327 pages=156 -->
-par arme
+- **Titre** : par arme
 
 |  | Soldes de réserve › services retenus | Soldes de réserve › bonifications retenues | Officiers › services retenus | Officiers › bonifications retenues | Sous-Officiers › services retenus | Sous-Officiers › bonifications retenues | Militaires du rang › services retenus | Militaires du rang › bonifications retenues |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6058,9 +6054,9 @@ par arme
 | Air | 150,0 | 10,0 | 117,2 | 49,3 | 107,8 | 28,4 | 80,5 | 24,2 |
 | Marine | 148,4 | 9,8 | 114,2 | 47,7 | 98,2 | 42,5 | ns | ns |
 | Autres | 149,1 | 10,1 | 121,6 | 25,7 | 96,7 | 26,7 | 78,8 | 28,4 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2017. Champ : Militaires radiés des cadres pour ancienneté de 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve. ns : non significatif.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2017. Champ : Militaires radiés des cadres pour ancienneté de 2017 dont la pension est entrée en paiement cette même année, y compris pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve. ns : non significatif.
+<!-- /tableau -->
 
 En lien avec les âges maximum de maintien en services actifs, plus la catégorie hiérarchique est élevée, plus les services retenus sont élevés. Concernant les bonifications retenues, alors que depuis 2012 les bonifications évoluaient de manière relativement similaire, l’année 2016 s’est caractérisée par une nette augmentation de celle des officiers (+ 2,3 trimestres) alors que les bonifications des sous-officiers baissent de 3 trimestres et que celles des militaires du rang restent stables. En 2017, hormis pour les soldes de réserve, les bonifications ont été orientées à la baisse, notamment pour les officiers.
 
@@ -6074,7 +6070,7 @@ En 2017, 13 % des pensions militaires de droit direct entrées en paiement, au m
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p157-t128 pages=157 -->
-Tableau 124 : Part des nouvelles pensions militaires donnant lieu à décote, et montant mensuel de cette décote
+- **Titre** : Tableau 124 : Part des nouvelles pensions militaires donnant lieu à décote, et montant mensuel de cette décote
 
 |  | Officiers › Part | Officiers › Montant moyen | Sous-Officiers › Part | Sous-Officiers › Montant moyen | Caporaux et soldats › Part | Caporaux et soldats › Montant moyen | Ensemble › Part | Ensemble › Montant moyen |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6085,9 +6081,9 @@ Tableau 124 : Part des nouvelles pensions militaires donnant lieu à décote, et
 | 2016 | 8% | 183 € | 10% | 56 € | 51% | 45 € | 13% | 66 € |
 | 2017 | 11% | 182 € | 10% | 64 € | 30% | 52 € | 13% | 75 € |
 | 2012 | 8% | 101 € | 8% | 42 € | 63% | 43 € | 12% | 49 € |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État, bases des pensions 2012 à 2017. Champ : Pensions des fonctionnaires militaires de droits directs, départs pour ancienneté hors minimum garanti, entrées en paiement durant l’année.
+- **Source** : DGFiP – Service des retraites de l’État, bases des pensions 2012 à 2017. Champ : Pensions des fonctionnaires militaires de droits directs, départs pour ancienneté hors minimum garanti, entrées en paiement durant l’année.
+<!-- /tableau -->
 
 La décote concerne assez peu les gendarmes : plus de 90 % des militaires qui décotent en 2017 sont en effet des militaires d’une autre armée que la gendarmerie. Les militaires sont soumis à deux types de décote (décote dite carrière courte, décote dite carrière longue) en fonction principalement de leur limite d’âge et de la date de liquidation de leur pension. Plus de 98 % des militaires qui décotent sont concernés par la décote carrière courte. Ainsi sur les 1 164 militaires, partis au titre de l’ancienneté et non concernés par le minimum garanti, qui enregistrent de la décote en 2017 :
 
@@ -6116,9 +6112,9 @@ Tableau 125 : Montants mensuels de pensions portées au minimum garanti, départ
 | 2015 | 2,50% | 890 | 49,30% | 872 |
 | 2016 | 3,00% | 910 | 51,90% | 873 |
 | 2017 | 2,61% | 917 | 29,38% | 877 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année y compris pensions anciennement cristallisées et y compris soldes de réserve.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année y compris pensions anciennement cristallisées et y compris soldes de réserve.
+<!-- /tableau -->
 
 Si la part des pensions pour ancienneté portées au minimum garanti des sous-officiers demeure faible et se stabilise depuis 2014 autour de 3 %, il n’en est pas de même pour les militaires du rang (caporaux et soldats) puisque, jusqu’en 2016, près de la moitié des pensions pour ancienneté étaient élevées au minimum garanti. En
 
@@ -6136,7 +6132,7 @@ Les militaires de la gendarmerie bénéficient d’une majoration de pension ré
 Aussi, dès la liquidation de leur pension, ils bénéficient de cette majoration de pension qui se traduit par une augmentation de l’indice de liquidation de la pension pouvant atteindre 26 % pour les sous-officiers. Aussi, il importe de ne pas globaliser les indices entre gendarmerie d’une part et « autres armées » d’autre part. En effet, une globalisation des indices entraînerait une appréciation imprécise de la situation des militaires.
 
 <!-- tableau id=p158-t322 pages=158 -->
-Tableau 126 : Indice moyen à la liquidation, toutes armées
+- **Titre** : Tableau 126 : Indice moyen à la liquidation, toutes armées
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6145,12 +6141,12 @@ Tableau 126 : Indice moyen à la liquidation, toutes armées
 | Sous-officiers | 484 | 490 | 498 | 513 | 518 | 524 |
 | Militaires du rang | 360 | 361 | 366 | 371 | 381 | 398 |
 | Ensemble | 532 | 545 | 551 | 564 | 563 | 562 |
+
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année pour motif d’ancienneté, y compris pensions anciennement cristallisées et y compris soldes de réserve, hors pensions portées au minimum garanti.
 <!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année pour motif d’ancienneté, y compris pensions anciennement cristallisées et y compris soldes de réserve, hors pensions portées au minimum garanti.
-
 <!-- tableau id=p158-t520 pages=158 -->
-Tableau 127 : Indice moyen à la liquidation, gendarmerie
+- **Titre** : Tableau 127 : Indice moyen à la liquidation, gendarmerie
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6158,9 +6154,9 @@ Tableau 127 : Indice moyen à la liquidation, gendarmerie
 | Officiers | 758 | 776 | 791 | 817 | 810 | 837 |
 | Sous-officiers | 551 | 564 | 578 | 590 | 593 | 603 |
 | Ensemble | 588 | 607 | 616 | 623 | 623 | 639 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires de la gendarmerie radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année pour motif d’ancienneté, y compris pensions anciennement cristallisées et y compris soldes de réserve, hors pensions portées au minimum garanti.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires de la gendarmerie radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année pour motif d’ancienneté, y compris pensions anciennement cristallisées et y compris soldes de réserve, hors pensions portées au minimum garanti.
+<!-- /tableau -->
 
 <!-- p. 159 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique 159 -->
@@ -6168,7 +6164,7 @@ Source : DGFiP – Service des retraites de l’État – Bases des pensions 201
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p159-t128 pages=159 -->
-Tableau 128 : Indice moyen à la liquidation, militaires hors gendarmerie
+- **Titre** : Tableau 128 : Indice moyen à la liquidation, militaires hors gendarmerie
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6177,9 +6173,9 @@ Tableau 128 : Indice moyen à la liquidation, militaires hors gendarmerie
 | Sous-officiers | 454 | 458 | 462 | 469 | 470 | 474 |
 | Militaires du rang | 360 | 361 | 366 | 371 | 381 | 398 |
 | Ensemble | 511 | 523 | 528 | 539 | 534 | 525 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires hors gendarmerie radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année pour motif d’ancienneté, y compris pensions anciennement cristallisées et y compris soldes de réserve, hors pensions portées au minimum garanti.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires hors gendarmerie radiés des cadres de 2012 à 2017 dont la pension est entrée en paiement cette même année pour motif d’ancienneté, y compris pensions anciennement cristallisées et y compris soldes de réserve, hors pensions portées au minimum garanti.
+<!-- /tableau -->
 
 Les indices des militaires de la gendarmerie sont donc, sans surprise plus élevés que ceux des autres militaires. De plus, cette différence est amplifiée par deux phénomènes :
 
@@ -6198,7 +6194,7 @@ En ce qui concerne le montant des pensions, les différences expliquées précé
 o Baisse de 4 points de la part des officiers, o Baisse de 0,7 point de la part des sous-officiers, o Augmentation de 5 points de la part des militaires du rang.
 
 <!-- tableau id=p159-t640 pages=159 -->
-Tableau 129 : structure du flux annuel - hors MG, toutes armées
+- **Titre** : Tableau 129 : structure du flux annuel - hors MG, toutes armées
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6207,9 +6203,9 @@ Tableau 129 : structure du flux annuel - hors MG, toutes armées
 | › Sous-officiers | 72,50% | 71,40% | 70,30% | 71,80% | 73,50% | 71,11% |
 | ›› militaires du rang | 7,90% | 8,20% | 8,70% | 7,30% | 8,30% | 12,24% |
 | Total | 100,00% | 100,00% | 100,00% | 100,00% | 100,00% | 100,00% |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, hors pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, hors pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+<!-- /tableau -->
 
 <!-- p. 160 -->
 <!-- entete-page: 160 Rapport sur les pensions de retraite de la fonction publique PLF 2019 -->
@@ -6217,7 +6213,7 @@ Source : DGFiP – Service des retraites de l’État – Bases des pensions 201
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p160-t128 pages=160 -->
-Tableau 130 : Montants mensuels moyens y compris accessoires exprimés en €, toutes armées
+- **Titre** : Tableau 130 : Montants mensuels moyens y compris accessoires exprimés en €, toutes armées
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6226,12 +6222,12 @@ Tableau 130 : Montants mensuels moyens y compris accessoires exprimés en €, t
 | Sous-officiers | 1 622 | 1 636 | 1 667 | 1 751 | 1 759 | 1 793 |
 | militaires du rang | 813 | 794 | 829 | 881 | 921 | 971 |
 | Ensemble | 1 818 | 1 866 | 1 879 | 1 956 | 1 934 | 1 927 |
+
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, hors pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
 <!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, hors pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
-
 <!-- tableau id=p160-t287 pages=160 -->
-Tableau 131 : Gendarmerie - montants mensuels moyens y compris accessoires exprimés en €
+- **Titre** : Tableau 131 : Gendarmerie - montants mensuels moyens y compris accessoires exprimés en €
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6239,12 +6235,12 @@ Tableau 131 : Gendarmerie - montants mensuels moyens y compris accessoires expri
 | Officiers | 2 936 | 2 964 | 2 996 | 3 113 | 3 054 | 3 231 |
 | Sous-officiers | 1 964 | 2 012 | 2 070 | 2 142 | 2 144 | 2 201 |
 | Ensemble | 2 138 | 2 208 | 2 236 | 2 285 | 2 272 | 2 357 |
+
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires de la gendarmerie radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, hors pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
 <!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires de la gendarmerie radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, hors pensions portées au MG,  y compris pensions anciennement cristallisées et y compris soldes de réserve.
-
 <!-- tableau id=p160-t431 pages=160 -->
-Tableau 132 : Hors gendarmerie - montants mensuels moyens y compris accessoires exprimés en €
+- **Titre** : Tableau 132 : Hors gendarmerie - montants mensuels moyens y compris accessoires exprimés en €
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6253,9 +6249,9 @@ Tableau 132 : Hors gendarmerie - montants mensuels moyens y compris accessoires 
 | Sous-officiers | 1 471 | 1 470 | 1 482 | 1 530 | 1 513 | 1 533 |
 | militaires du rang | 813 | 794 | 829 | 881 | 921 | 971 |
 | Ensemble | 1 700 | 1 740 | 1 750 | 1 814 | 1 770 | 1 722 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires hors gendarmerie radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, hors pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+- **Source** : DGFiP – Service des retraites de l’État – Bases des pensions 2012 à 2017. Champ : Militaires hors gendarmerie radiés des cadres pour ancienneté de 2012 à 2017 dont la pension est entrée en paiement cette même année, hors pensions portées au MG, y compris pensions anciennement cristallisées et y compris soldes de réserve.
+<!-- /tableau -->
 
 <!-- p. 161 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique 161 -->
@@ -6318,15 +6314,15 @@ Au total, 167 840 fonctionnaires ont bénéficié du dispositif de sa création 
 Graphique 133 : Départs observés de 2010 à 2017 au titre du dispositif parents de trois enfants
 
 <!-- tableau id=p162-t709 pages=162 -->
-Tableau 134 : Départ observés de 2010 à 2017 au titre du dispositif parents de trois enfants
+- **Titre** : Tableau 134 : Départ observés de 2010 à 2017 au titre du dispositif parents de trois enfants
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs | 6 990 | 18 010 | 3 597 | 3 372 | 3 372 | 3 116 | 3 003 | 3 684 |
 | Dont départs anticipés | 5 193 | 16 098 | 2 253 | 1 847 | 1 882 | 1 678 | 1 553 | 2 097 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils partis au titre du dispositif de parents de 3 enfants.
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils partis au titre du dispositif de parents de 3 enfants.
+<!-- /tableau -->
 
 [^122]: 122 Source : Service des retraites de l'État : base pensions et modèle Pablo.
 
@@ -6389,44 +6385,44 @@ PARTIE V : ZOOMS THÉMATIQUES
 Lors du pic de 2011, les départs à la retraite pour parents de 3 enfants se sont effectués à des âges relativement faibles (51 ans et 11 mois pour les départs anticipés, cf. tableau ci-dessous). L’année suivante une forte augmentation de l’âge a été constatée (+ 5 ans et 8 mois pour l’ensemble des départs et 4 ans et 5 mois pour les départs anticipés). Les âges augmentent par la suite régulièrement pour atteindre 60 ans et 8 mois en 2017 (58 ans et 5 mois pour les départs anticipés).
 
 <!-- tableau id=p166-t220 pages=166 -->
-Tableau 139 : Âges moyens à la date d’effet de la pension initiale de 2010 à 2017
+- **Titre** : Tableau 139 : Âges moyens à la date d’effet de la pension initiale de 2010 à 2017
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs | 55,5 | 53,0 | 58,7 | 59,7 | 60,0 | 60,6 | 60,9 | 60,7 |
 | Dont départs anticipés | 53,4 | 51,9 | 56,3 | 57,0 | 57,3 | 58,0 | 58,2 | 58,4 |
 | Ancienneté sédentaire | 61,3 | 61,7 | 62,3 | 62,4 | 62,9 | 63,2 | 63,3 | 63,4 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
+<!-- /tableau -->
 
 L’évolution de la pension moyenne de départ à la retraite pour parents de 3 enfants suit celle des âges moyens, à savoir une baisse en 2011, une forte hausse en 2012 et une légère augmentation par la suite. En 2017, la pension moyenne des départs pour parents de 3 enfants est de 2 339€ (2 187€ pour les départs anticipés, cf. tableau ci-dessous). En euros constants, la pension moyenne s’élève à 2 189€ en 2017 (2 046€ pour les départs anticipés, cf. Tableau 141).
 
 Pour comparaison, la pension moyenne des départs pour ancienneté des sédentaires (c’est-à-dire le droit commun) est inférieure à celle des départs pour parents de 3 enfants depuis 2015. En regardant par catégorie hiérarchique, on constate que c’est le cas pour les catégories B et C depuis 2013. Pour la catégorie A, la pension moyenne des départs pour parents de 3 enfants est toujours inférieure la pension moyenne des départs pour ancienneté des sédentaires.
 
 <!-- tableau id=p166-t458 pages=166 -->
-Tableau 140 : Pensions moyennes en euros courants de 2010 à 2017
+- **Titre** : Tableau 140 : Pensions moyennes en euros courants de 2010 à 2017
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs | 1 874 | 1 656 | 2 192 | 2 221 | 2 219 | 2 307 | 2 321 | 2 339 |
 | Dont départs anticipés | 1 775 | 1 587 | 2 045 | 2 059 | 2 029 | 2 138 | 2 161 | 2 187 |
 | Ancienneté sédentaire | 2 165 | 2 195 | 2 316 | 2 273 | 2 276 | 2 281 | 2 274 | 2 249 |
+
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
 <!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
-
 <!-- tableau id=p166-t559 pages=166 -->
-Tableau 141 : Pensions moyennes en euros constants 2017
+- **Titre** : Tableau 141 : Pensions moyennes en euros constants 2017
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs | 2 005 | 1 734 | 2 250 | 2 259 | 2 246 | 2 335 | 2 344 | 2 339 |
 | Dont départs anticipés | 1 899 | 1 662 | 2 099 | 2 094 | 2 054 | 2 164 | 2 183 | 2 187 |
 | Ancienneté sédentaire | 2 316 | 2 299 | 2 377 | 2 312 | 2 304 | 2 309 | 2 297 | 2 249 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils.
+<!-- /tableau -->
 
 ##### 5) Nombre de décotants
 
@@ -6440,30 +6436,30 @@ L’effet du changement de législation de 2010 se retrouve au niveau de la déc
 PARTIE V : ZOOMS THÉMATIQUES
 
 <!-- tableau id=p167-t130 pages=167 -->
-Tableau 142 : Part de décotants de 2010 à 2017 (en %)
+- **Titre** : Tableau 142 : Part de décotants de 2010 à 2017 (en %)
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs | 5,1 | 6,4 | 6,8 | 7,1 | 8,9 | 7,3 | 9,6 | 13,1 |
 | Dont départs anticipés | 6,4 | 7,0 | 10,4 | 11,7 | 15,0 | 12,9 | 17,0 | 21,4 |
 | Ancienneté sédentaire | 14,6 | 15,1 | 14,5 | 15,4 | 14,6 | 13,9 | 13,1 | 14,9 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils, hors MG. Lecture : en 2017, 21,4 % des départs anticipés pour parents de 3 enfants ont subi une décote.
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils, hors MG. Lecture : en 2017, 21,4 % des départs anticipés pour parents de 3 enfants ont subi une décote.
+<!-- /tableau -->
 
 Le taux moyen de décote augmente également sur la période concernée, avec une hausse est très marquée dès 2012, que les départs soient anticipés ou non (cf. tableau 6).
 
 <!-- tableau id=p167-t282 pages=167 -->
-Tableau 143 : Taux moyen de décote de 2010 à 2017
+- **Titre** : Tableau 143 : Taux moyen de décote de 2010 à 2017
 
 | Années | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Départs | 6,0 | 7,1 | 18,5 | 16,3 | 18,9 | 16,7 | 16,5 | 15,9 |
 | Dont départs anticipés | 6,3 | 7,2 | 19,1 | 18,0 | 19,8 | 17,6 | 17,9 | 16,8 |
 | Ancienneté sédentaire | 3,3 | 3,9 | 5,1 | 6,9 | 8,2 | 8,5 | 9,5 | 9,9 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils, hors MG.
+- **Source** : DGFiP – Service des retraites de l’État. Champ : fonctionnaires civils, hors MG.
+<!-- /tableau -->
 
 #### Impact net de la suppression du dispositif de départs anticipés depuis 2011
 
@@ -6476,7 +6472,7 @@ L’impact net correspond au nombre de départs pour parents de 3 enfants d’un
 En 2011, l’impact est très largement positif : il y a beaucoup plus de départs avec le dispositif que s’il n’avait pas existé. Pour toutes les années suivantes, l’impact net du dispositif est négatif (cf. tableau ci-dessous).
 
 <!-- tableau id=p167-t555 pages=167 -->
-Tableau 144 : Impact en effectif de 2011 à 2022
+- **Titre** : Tableau 144 : Impact en effectif de 2011 à 2022
 
 | Années | départs anticipés | Mêmes départs sans réforme | Impact |
 | --- | --- | --- | --- |
@@ -6492,9 +6488,9 @@ Tableau 144 : Impact en effectif de 2011 à 2022
 | 2020 | 1 500 | 4 800 | -3 300 |
 | 2021 | 1 500 | 4 400 | -2 900 |
 | 2022 | 1 400 | 3 600 | -2 200 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État, modèle Paco. Champ : fonctionnaires civils partis pour parents de 3 enfants.
+- **Source** : DGFiP – Service des retraites de l’État, modèle Paco. Champ : fonctionnaires civils partis pour parents de 3 enfants.
+<!-- /tableau -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 Rapport sur les pensions de retraite de la fonction publique PLF 2019 -->
@@ -6506,7 +6502,7 @@ Pour calculer le coût de la suppression du dispositif124, une pension moyenne a
 L’impact du dispositif sur les dépenses est important en 2011 (231,6 M€, cf. tableau ci-dessous). À partir de 2012, il diminue chaque année et devient négatif en 2015. À horizon 2022, l’économie annuelle réalisée dépasserait les 600 M€.
 
 <!-- tableau id=p168-t252 pages=168 -->
-Tableau 145 : Impact financier annuel de la suppression du dispositif depuis sa mise en place
+- **Titre** : Tableau 145 : Impact financier annuel de la suppression du dispositif depuis sa mise en place
 
 | Années | Coût (en M€) |
 | --- | --- |
@@ -6522,9 +6518,9 @@ Tableau 145 : Impact financier annuel de la suppression du dispositif depuis sa 
 | 2020 | -472,7 |
 | 2021 | -548,8 |
 | 2022 | -606,5 |
-<!-- /tableau -->
 
-Source : DGFiP – Service des retraites de l’État, modèle Paco. Champ : fonctionnaires civils partis pour parents de 3 enfants. Lecture : La suppression a généré à un surcoût en 2011 de 213,6 M€. Mais cette suppression entraîne sur la dépense de pension en 2022 une économie de 606,5 M€.
+- **Source** : DGFiP – Service des retraites de l’État, modèle Paco. Champ : fonctionnaires civils partis pour parents de 3 enfants. Lecture : La suppression a généré à un surcoût en 2011 de 213,6 M€. Mais cette suppression entraîne sur la dépense de pension en 2022 une économie de 606,5 M€.
+<!-- /tableau -->
 
 ##### 2) Prévisions de départs à l’horizon 2040
 
@@ -6685,7 +6681,7 @@ La pyramide des âges des agents relevant des autres catégories et statuts, qui
 ##### Graphique 149 - A / B / C / D : Évolution des pyramides des âges dans la fonction publique de l'État selon le statut
 
 <!-- tableau id=p173-t556 pages=173 -->
-FPE - fonctionnaires
+- **Titre** : FPE - fonctionnaires
 
 |  |
 | --- |
@@ -6826,7 +6822,7 @@ Effectifs
 Source : Siasp, Insee. Traitement DGAFP, département des études, des statistiques et des systèmes d'information. Champ : France hors collectivités d’outre-mer, hors emplois aidés, hors engagés du service civique. Militaires et militaires volontaires des ministères et EPA au 31 décembre de l'année.
 
 <!-- tableau id=p174-t594 pages=174 -->
-FPE - Autres catégories et statuts
+- **Titre** : FPE - Autres catégories et statuts
 
 |  |
 | --- |
@@ -7452,7 +7448,7 @@ Du fait de la réforme de 2003, la durée d’assurance requise pour une retrait
 La poursuite de l’allongement de la durée de référence prévue dans le cadre de la loi de 2003 a été ensuite confirmée par le décret n° 2012-1487 du 27 décembre 2012. Cet allongement repose sur un partage des gains d’espérance de vie entre temps passé à la retraite et temps travaillé : partage d’un tiers pour la retraite et des deux tiers pour le travail. La réforme des retraites de 2014 a modifié ensuite cette règle (cf. infra).
 
 <!-- tableau id=p180-t541 pages=180 -->
-Tableau 153: Durée d’assurance requise pour atteindre le taux plein par génération
+- **Titre** : Tableau 153: Durée d’assurance requise pour atteindre le taux plein par génération
 
 | ans naissance | Année des 60 ans année de naissance | ≤ 2003 › ≤ 1943 | ≤ 2003 › ≤ 1943 | 2004 › 1944 | 2004 › 1944 | 2005 › 1945 | 2005 › 1945 | 2006 › 1946 | 2006 › 1946 | 2007 › 1947 | 2007 › 1947 | 2008 › 1948 | 2008 › 1948 | 2009 › 1949 | 2009 › 1949 | 2010 › 1950 | 2010 › 1950 | 2011 › 1951 | 2011 › 1951 | 2012 › 1952 | 2012 › 1952 | 2013 › 1953 | 2013 › 1953 | 2014 › 1954 | 2014 › 1954 | 2015 › 1955 | 2015 › 1955 | 2016 › 1956 | 2016 › 1956 | 2017 › 1957 | 2017 › 1957 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7475,7 +7471,7 @@ PARTIE VI : PERSPECTIVES
 Dès lors, la progressivité de la mise en place des facteurs d’incitation au maintien en activité diffère l’atteinte du plein effet de ces mesures, les générations étant progressivement concernées ; ainsi en 2010, moins de 40 % des fonctionnaires partant en retraite sont soumis aux paramètres de l’année 2010, en particulier à la durée d’assurance minimale de 40,5 ans. Cette tendance reste la même en 2011 : seulement 24 % des fonctionnaires ont liquidé leur pension dans l’année avec une durée d’assurance de 163 trimestres. Toutefois, sur les flux récents de nouveaux pensionnés, un phénomène de report des départs commence à apparaître : en 2012 et 2013, près de 90 % des départs pour ancienneté ont une durée de référence de plus de 158 trimestres. En 2014 et 2015, plus de 92 % des départs pour ancienneté ont une durée de référence de plus de 160 trimestres et en 2016 et 2017, cette proportion s’élève à respectivement 97% et 98%.
 
 <!-- tableau id=p181-t248 pages=181 -->
-Tableau 154: Répartition des flux de départ des fonctionnaires civils de l’État selon la durée d’assurance acquise
+- **Titre** : Tableau 154: Répartition des flux de départ des fonctionnaires civils de l’État selon la durée d’assurance acquise
 
 | Durée de 2003 référence 150 trimestres 100 % | Durée de 2003 référence 150 trimestres 100 % | 2004 65 % | 2005 42 % | 2006 31 % | 2007 23 % | 2008 20 % | 2009 7 % | 2010 4 % | 2011 3 % | 2012 3 % | 2013 3% | 2014 1% | 2015 1% | 2016 1% | 2017 1% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7490,11 +7486,10 @@ Tableau 154: Répartition des flux de départ des fonctionnaires civils de l’�
 | 164 trimestres | - | - | - | - | - | - | - | - | - | 15 % | 35 % | 14% | 12% | 9% | 10% |
 | 165 trimestres | - | - | - | - | - | - | - | - | - | - | 13 % | 41% | 39% | 42% | 25% |
 | 166 trimestres | - | - | - | - | - | - | - | - | - | - | - | 0% | 12% | 23% | 50% |
+
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions 2003 à 2017.
+- **Champ** : pensions civiles entrées en paiement chaque année, non radiées pour invalidité ou pour départ anticipé pour motifs familiaux.
 <!-- /tableau -->
-
-Source : DGFiP - Service des retraites de l’État, bases des pensions 2003 à 2017.
-
-Champ : pensions civiles entrées en paiement chaque année, non radiées pour invalidité ou pour départ anticipé pour motifs familiaux.
 
 Les durées de services et bonifications acquis au régime ont sensiblement augmenté en 2009 : près de deux trimestres par rapport à 2008. Ce phénomène s’est poursuivi en 2010 à un rythme atténué (+ 0,3 trimestre). En 2011, cette durée globale moyenne est en légère régression, d’un mois. Depuis 2012, la durée globale progresse en moyenne d’environ 2,1 mois par année.
 
@@ -7506,7 +7501,7 @@ PARTIE VI : PERSPECTIVES
 Tableau 155: Durée de services et bonifications (DSB) moyenne acquise, selon le bénéfice ou non
 
 <!-- tableau id=p182-t139 pages=182 -->
-d’un départ anticipé au titre d’une catégorie active et le sexe (en trimestres)
+- **Titre** : d’un départ anticipé au titre d’une catégorie active et le sexe (en trimestres)
 
 |  |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7519,11 +7514,10 @@ d’un départ anticipé au titre d’une catégorie active et le sexe (en trime
 | › Ensemble | Hommes | 144,7 | 144,9 | 144,8 | 145,7 | 145,2 | 147,0 | 147,2 | 147,6 | 148,4 | 148,9 | 149,7 | 150,7 | 151,4 | 152,9 |
 | › | Femmes | 142,0 | 142,2 | 141,6 | 142,6 | 142,7 | 144,7 | 145,2 | 144,4 | 145,5 | 146,6 | 146,9 | 147,3 | 147,6 | 147,8 |
 |  | Ensemble | 143,4 | 143,6 | 143,3 | 144,1 | 144,0 | 145,9 | 146,2 | 146,1 | 147,0 | 147,8 | 148,4 | 149,1 | 149,6 | 150,4 |
+
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2004 à 2017.
+- **Champ** : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2004 à 2017.
-
-Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
 
 En 2014, la durée moyenne de services et bonifications des catégories sédentaires progresse d’un mois et demi et celle des catégories actives progresse d’un peu plus d’un trimestre. En 2015, la durée moyenne de services et bonifications des catégories sédentaires reste stable par rapport à 2014 et celle des catégories actives progresse de presque deux trimestres. Les durées de service, quant à elles, progressent aussi bien pour les actifs en 2015 (+6 mois) que pour les sédentaires (+1 trimestre). En 2016, la durée moyenne de service et bonifications des catégories à la fois pour les actifs et les sédentaires reste quasi stable par rapport à 2015. Ces données sont stables également en 2017 sauf pour la durée moyenne de service des catégories actives qui progresse légèrement (+1 trimestre).
 
@@ -7532,7 +7526,7 @@ Si la durée moyenne des services et bonifications est en augmentation quel que 
 Tableau 156: Durée de services effectifs acquis et bonifications acquises, selon le bénéfice ou non d’un départ
 
 <!-- tableau id=p182-t568 pages=182 -->
-anticipé au titre d’une catégorie active
+- **Titre** : anticipé au titre d’une catégorie active
 
 |  |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7542,11 +7536,10 @@ anticipé au titre d’une catégorie active
 |  | Actifs | 8 | 8 | 8 | 8 | 9 | 9 | 8 | 8 | 9 | 8 | 9 | 9 | 9 | 9 |
 | Bonifications |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › acquises | Sédentaires | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 4 | 5 | 5 | 5 | 5 | 5 | 5 |
+
+- **Source** : DGFiP, Service des retraites de l’État, bases des pensions 2004 à 2017.
+- **Champ** : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l’État, bases des pensions 2004 à 2017.
-
-Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
 
 <!-- p. 183 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique 183 -->
@@ -7562,7 +7555,7 @@ Pour les militaires il convient de prendre en compte à la fois les effets des r
 Le nombre annuel de départs en retraite des militaires est largement déterminé par des facteurs propres à la politique de gestion des personnels militaires. Ainsi les plans qui sont intervenus à ce sujet et les mesures d'incitation au départ qui les accompagnaient ont entraîné une forte progression des départs enregistrés annuellement entre 1997 et 2002.
 
 <!-- tableau id=p183-t329 pages=183 -->
-Tableau 157: Effectifs de nouveaux retraités militaires
+- **Titre** : Tableau 157: Effectifs de nouveaux retraités militaires
 
 | 2004 10 556 | 2005 9 753 | 2006 9 720 | 2007 10 832 | 2008 12 420 | 2009 12 152 | 2010 13 081 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7571,14 +7564,13 @@ Tableau 157: Effectifs de nouveaux retraités militaires
 <!-- tableau id=p183-t380 pages=183 -->
 | 2011 13 503 | 2012 11 415 | 2013 11 654 | 2014 11 647 | 2015 11 060 | 2016 11 259 | 2017 11 491 |
 | --- | --- | --- | --- | --- | --- | --- |
+
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2004 à 2017.
+- **Champ** : Flux des nouveaux militaires ayants droit dont la pension a commencé à être payée l’année considérée.
 <!-- /tableau -->
 
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2004 à 2017.
-
-Champ : Flux des nouveaux militaires ayants droit dont la pension a commencé à être payée l’année considérée.
-
 <!-- tableau id=p183-t468 pages=183 -->
-Tableau 158: Ventilation des flux de départ annuels selon la durée acquise pour les militaires
+- **Titre** : Tableau 158: Ventilation des flux de départ annuels selon la durée acquise pour les militaires
 
 | Durée de référence | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7596,11 +7588,10 @@ Tableau 158: Ventilation des flux de départ annuels selon la durée acquise pou
 | › 164 trimestres | - | - | - | - | - | - | - | - | - | 5% |  | 5 % |  | 6% |  | 5% |  | 6% |  | 4% |
 | › 165 trimestres | - | - | - | - | - | - | - | - | - | - |  | 6 % |  | 10% |  | 13% |  | 13% |  | 15% |
 | 166 trimestres | - | - | - | - | - | - | - | - | - | - |  | - |  | 0% |  | 3% |  | 8% |  | 13% |
+
+- **Source** : DGFiP, Service des retraites de l’État, bases des pensions 2003 à 2017.
+- **Champ** : Flux des nouveaux retraités militaires ayants droit non radiés pour invalidité.
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l’État, bases des pensions 2003 à 2017.
-
-Champ : Flux des nouveaux retraités militaires ayants droit non radiés pour invalidité.
 
 Les effets de la réforme des retraites de 2003 sur les départs des militaires sont devenus progressivement perceptibles. Alors que dans le flux des départs en retraite 2004, près de 90 % des militaires conservent une durée de référence de 150 trimestres, ce taux est passé à 59 % pour 2011, 50 % en 2013, 46 % en 2014, 43 % en 2015, 42 % en 2016 et 40 % en 2017.
 
@@ -7614,7 +7605,7 @@ La modification du statut des militaires intervenue en 2005, élargissant l’ou
 Si on ne prend en compte que les pensions militaires non radiées pour invalidité (tableau ci-dessous), l’ensemble des indicateurs a fléchi en 2006, puis progressé en 2007 avant de se stabiliser en 2008 et de progresser sensiblement en 2009 puis de façon un peu plus atténuée en 2010. Comme en 2011, les données 2012 et 2013 montrent un tassement des principaux indicateurs des pensions militaires d’ayants droit entrant en paiement et non radiées pour invalidité. Les militaires sont assez peu touchés par la réforme de 2010 puisqu’ils étaient déjà nombreux à partir après 17 ans de services pour les non-officiers et après 27 ans pour les officiers. En 2014, 2015, 2016 et 2017, la hausse de la durée moyenne des services et bonifications et du montant moyen annuel (hors accessoires) est expliquée par l’entrée en vigueur du dispositif de la pension afférente au grade supérieur (PAGS), qui constitue l’une des mesures d’incitation au départ mises en place par la loi de programmation militaire 2014-2019.
 
 <!-- tableau id=p184-t319 pages=184 -->
-Tableau 159: Caractéristiques moyennes des pensions de militaires
+- **Titre** : Tableau 159: Caractéristiques moyennes des pensions de militaires
 
 | Flux Flux 2003 | Durée moyenne des Age moyen à la services plus bonifications radiation des (en trimestres) cadres 138,1 45,14 | Durée moyenne des Age moyen à la services plus bonifications radiation des (en trimestres) cadres 138,1 45,14 | Pourcentage moyen de liquidation (1) 65,89 | Indice moyen (1) 474 | Montant moyen annuel hors accessoires 17 242 € |
 | --- | --- | --- | --- | --- | --- |
@@ -7632,11 +7623,10 @@ Tableau 159: Caractéristiques moyennes des pensions de militaires
 | Flux 2015 | 152,9 | 48,0 | 70,28 | 555 | 21 321 € |
 | Flux 2016 | 150,5 | 48,1 | 69,31 | 554 | 20 861 € |
 | Flux 2017 | 149,0 | 48,4 | 67,79 | 553 | 21 151 € |
+
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2003 à 2017.
+- **Champ** : Flux des militaires ayants droit non radiés pour invalidité.
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2003 à 2017.
-
-Champ : Flux des militaires ayants droit non radiés pour invalidité.
 
 (1) 2013 à 2017 : hors pensions élevées au minimum de pension.
 
@@ -7650,7 +7640,7 @@ PARTIE VI : PERSPECTIVES
 S’agissant des fonctions publiques territoriale et hospitalière relevant du régime de la CNRACL, la même montée en charge de la réforme que pour les fonctionnaires civils de l’État est observée.
 
 <!-- tableau id=p185-t184 pages=185 -->
-Tableau 160: Flux de départ en retraite selon la durée acquise pour les fonctionnaires hospitaliers et territoriaux
+- **Titre** : Tableau 160: Flux de départ en retraite selon la durée acquise pour les fonctionnaires hospitaliers et territoriaux
 
 | Durée de 2003 référence 150 trimestres 100 % | Durée de 2003 référence 150 trimestres 100 % | 2004 52 % | 2005 44 % | 2006 32 % | 2007 23 % | 2008 20 % | 2009 15 % | 2010 13% | 2011 21% | 2012 8% | 2013 6 % | 2014 6% | 2015 5% | 2016 4% | 2017 7% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7665,9 +7655,9 @@ Tableau 160: Flux de départ en retraite selon la durée acquise pour les foncti
 | 164 trimestres | - | - | - | - | - | - | - | - | - | 35% | 29 % | 12% | 8% | 6% | 12% |
 | 165 trimestres | - | - | - | - | - | - | - | - | - | - | 28 % | 52% | 35% | 31% | 44% |
 | 166 trimestres | - | - | - | - | - | - | - | - | - | - | - | 1% | 26% | 40% | 27% |
-<!-- /tableau -->
 
-Source : CNRACL
+- **Source** : CNRACL
+<!-- /tableau -->
 
 #### Évolution de l’âge au départ au regard de la mesure d’âge de 2010
 
@@ -7776,7 +7766,7 @@ Par rapport à 2016, l’âge moyen au départ observé en 2017 progresse d’en
 Toutes catégories confondues, l’âge moyen de départ des femmes reste supérieur à celui des hommes, de près de 5 mois en 2016 et 2017.
 
 <!-- tableau id=p187-t227 pages=187 -->
-Tableau 162: Âge moyen au départ, par année et par sexe dans la fonction publique de l’État (civils)
+- **Titre** : Tableau 162: Âge moyen au départ, par année et par sexe dans la fonction publique de l’État (civils)
 
 |  |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7791,11 +7781,10 @@ Tableau 162: Âge moyen au départ, par année et par sexe dans la fonction publ
 | › | femmes | 59,1 | 59,2 | 59,4 | 59,6 | 59,8 | 60,1 | 60,2 | 60,6 | 61,0 | 61,2 | 61,5 | 61,8 | 61,8 | 62,0 |
 | ›› des civils |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ›› | ensemble | 58,7 | 58,7 | 59,0 | 59,2 | 59,4 | 59,7 | 59,8 | 60,2 | 60,7 | 61,0 | 61,3 | 61,5 | 61,6 | 61,7 |
+
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions 2004 à 2017.
+- **Champ** : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté dont la pension a commencé à être payée l’année considérée.
 <!-- /tableau -->
-
-Source : DGFiP - Service des retraites de l’État, bases des pensions 2004 à 2017.
-
-Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté dont la pension a commencé à être payée l’année considérée.
 
 ##### 2) Fonctions publiques territoriale et hospitalière
 
@@ -7804,7 +7793,7 @@ La CNRACL présente un bilan comparable au régime des fonctionnaires de l’Ét
 Au total, et compte tenu de la déformation de la structure du flux126, l’âge moyen au départ du régime de la CNRACL progresse d’environ 3 ans et 7 mois entre 2004 et 2017.
 
 <!-- tableau id=p187-t542 pages=187 -->
-Tableau 163: Age moyen au départ, par année et par type de départ à la CNRACL
+- **Titre** : Tableau 163: Age moyen au départ, par année et par type de départ à la CNRACL
 
 | Type de départs Carrière longue | 2004 - | 2005 59,2 | 2006 58,7 | 2007 58,5 | 2008 57,8 | 2009 58,4 | 2010 58,6 | 2011 59,1 | 2012 59,8 | 2013 60,0 | 2014 60,4 | 2015 60,6 | 2016 60,8 | 2017 61,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7814,9 +7803,9 @@ Tableau 163: Age moyen au départ, par année et par type de départ à la CNRAC
 | Parents de 3 49,9 enfants |  | 50,1 | 50,8 | 51,1 | 52,0 | 54,3 | 54,3 | 51,8 | 57,9 | 58,8 | 59,1 | 60,1 | 60,3 | 60,3 |
 | Handicapés | - | - | - | - | 57,6 | 57,8 | 57,4 | 57,4 | 58,0 | 58,6 | 58,6 | 58,9 | 58,7 | 59,1 |
 | Total vieillesse | 57,6 | 57,4 | 58,0 | 57,9 | 57,8 | 58,4 | 58,4 | 57,0 | 60,1 | 60,3 | 60,7 | 61,0 | 61,0 | 61,2 |
-<!-- /tableau -->
 
-Source : CNRACL
+- **Source** : CNRACL
+<!-- /tableau -->
 
 [^126]: 126 La part des catégories actives dans le flux de départs et celle des parents de trois enfants diminuent entre 2002 et 2011.
 
@@ -7859,16 +7848,15 @@ PARTIE VI : PERSPECTIVES
 À noter que le Service des retraites de l’État a réalisé en 2011 une étude sur les bénéficiaires de la surcote avant et après 2009, disponible sur son site internet.
 
 <!-- tableau id=p189-t163 pages=189 -->
-Tableau 164: Fonctionnaires civils de l’État bénéficiaires de la surcote
+- **Titre** : Tableau 164: Fonctionnaires civils de l’État bénéficiaires de la surcote
 
 | Part des agents bénéficiaires | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 14 % 21 % 25 % 33 % 35 % 28 % 29 % 28 % 36 % 31 % 31% 31% 30% 28% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant mensuel de surcote moyen | 37 € | 60 € | 77 € | 85 € | 103 € | 153 € | 196 € | 235 € | 293 € | 304 € | 323 € | 317 € | 290 € | 271 € |
+
+- **Source** : DGFiP - Service des retraites de l'État, bases des pensions 2004 à 2017.
+- **Champ** : Flux de nouveaux retraités civils ayants droit bénéficiant d’une surcote (hors minimum garanti) dont la pension a commencé à être payée l’année considérée. Le gain moyen lié à la surcote est calculé sur le montant principal de la pension et la majoration pour enfant.
 <!-- /tableau -->
-
-Source : DGFiP - Service des retraites de l'État, bases des pensions 2004 à 2017.
-
-Champ : Flux de nouveaux retraités civils ayants droit bénéficiant d’une surcote (hors minimum garanti) dont la pension a commencé à être payée l’année considérée. Le gain moyen lié à la surcote est calculé sur le montant principal de la pension et la majoration pour enfant.
 
 ##### Décote
 
@@ -7877,23 +7865,22 @@ En 2017, la part des agents concernés par la décote est de 14 %, en légère a
 La perte mensuelle moyenne de pension était de 7 € mensuels en 2006, elle s‘élève désormais à 163 € pour les retraités concernés en 2017, en progression par rapport à 2016 (156 €).
 
 <!-- tableau id=p189-t369 pages=189 -->
-Tableau 165: Fonctionnaires civils de l’État concernés par la décote
+- **Titre** : Tableau 165: Fonctionnaires civils de l’État concernés par la décote
 
 | Part des agents atteints | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% | 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 - - 12 % 14 % 16 % 17 % 17 % 16 % 15 % 16 % 14% 13% 13% 14% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant mensuel de décote moyen | - | - | - 7 € | - 19 € | - 34 € | -51 € | - 67 € | - 74 € | - 96 € | -121 € | -138 € | -141 € | -156 € | -163 € |
+
+- **Source** : DGFiP - Service des retraites de l'État, bases des pensions 2004 à 2017.
+- **Champ** : Flux de nouveaux retraités civils ayants droit atteints par la décote (hors minimum garanti) dont la pension a commencé à être payée l’année considérée. La perte moyenne liée à la décote est calculée sur le montant principal de la pension et la majoration pour enfant.
 <!-- /tableau -->
-
-Source : DGFiP - Service des retraites de l'État, bases des pensions 2004 à 2017.
-
-Champ : Flux de nouveaux retraités civils ayants droit atteints par la décote (hors minimum garanti) dont la pension a commencé à être payée l’année considérée. La perte moyenne liée à la décote est calculée sur le montant principal de la pension et la majoration pour enfant.
 
 ##### 2) Fonctions publiques territoriale et hospitalière
 
 La surcote procure un gain moyen d’environ 177 € aux pensionnés du flux de liquidation 2017. Ce gain ne concerne que les nouveaux pensionnés de droit direct qui remplissent les conditions pour bénéficier de la surcote et qui ne sont pas relevés au minimum garanti, soit 17 % du flux des pensionnés de droit direct en 2017.
 
 <!-- tableau id=p189-t563 pages=189 -->
-Tableau 166: Fonctionnaires hospitaliers et territoriaux bénéficiaires de la surcote
+- **Titre** : Tableau 166: Fonctionnaires hospitaliers et territoriaux bénéficiaires de la surcote
 
 |  | part des agents | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7915,9 +7902,9 @@ Tableau 166: Fonctionnaires hospitaliers et territoriaux bénéficiaires de la s
 | › | montant mensuel |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › |  | 22 € | 38 € | 46 € | 49 € | 59 € | 94 € | 121 € | 136 € | 169 € | 182 € | 198 € | 189 € | 172 € | 177 € |
 | › | de surcote moyen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL.
+- **Source** : CNRACL.
+<!-- /tableau -->
 
 La perte moyenne occasionnée par la décote en 2015 s’établit à 112 € et concerne 7 % du flux 2017 des pensionnés vieillesse de droit direct.
 
@@ -7927,7 +7914,7 @@ La perte moyenne occasionnée par la décote en 2015 s’établit à 112 € et 
 PARTIE VI : PERSPECTIVES
 
 <!-- tableau id=p190-t128 pages=190 -->
-Tableau 167: Fonctionnaires hospitaliers et territoriaux concernés par la décote
+- **Titre** : Tableau 167: Fonctionnaires hospitaliers et territoriaux concernés par la décote
 
 |  |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7943,9 +7930,9 @@ Tableau 167: Fonctionnaires hospitaliers et territoriaux concernés par la déco
 | ›› Ensemble | montant mensuel de décote |  |  |  |  |  |  |  |  |  |  |  |  |
 | › |  | - 7 € | - 16 € | -24 € | - 38 € | -52 € | -59 € | -78 € | -86 € | -98 € | -97 € | -104 € | -112 € |
 | › | moyen |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL
+- **Source** : CNRACL
+<!-- /tableau -->
 
 #### Pourcentage de liquidation et montant de pension
 
@@ -7956,18 +7943,17 @@ En effet, cette baisse de taux est compensée par l’utilisation de durées de 
 Par ailleurs, la surcote permet de compenser en partie l’effet de la baisse de taux. L’écart entre le pourcentage moyen de liquidation avec surcote ou décote, et le pourcentage moyen de liquidation sans surcote ou décote est en effet positif ; il est passé de 0,5 point en 2005 à 1 point en 2009, près de 2 points en 2011 et plus de deux points et demi en 2012. Cet écart est ensuite redescendu jusqu’à un point et demi en 2017.
 
 <!-- tableau id=p190-t513 pages=190 -->
-Tableau 168: Pourcentage de liquidation des nouveaux retraités civils radiés des cadres pour ancienneté
+- **Titre** : Tableau 168: Pourcentage de liquidation des nouveaux retraités civils radiés des cadres pour ancienneté
 
 | 2003 % de liquidation sans surcote 70,28 ou décote | 2004 69,82 | 2005 69,32 | 2006 68,63 | 2007 68,33 | 2008 67,66 | 2009 67,99 | 2010 67,72 | 2011 67,32 | 2012 67,17 | 2013 68,52 | 2014 68,47 | 2015 68,50 | 2016 68,68 | 2017 68,49 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | % de liquidation avec surcote 70,28 ou décote | 70,01 | 69,80 | 69,24 | 69,14 | 68,58 | 68,95 | 68,95 | 69,26 | 69,79 | 70,70 | 70,85 | 70,93 | 70,59 | 69,98 |
 | % de liquidation avec surcote |  |  | 74,26 | 74,16 | 74,45 | 75,91 | 77,08 | 77,56 | 78,86 | 78,89 | 79,46 | 78,93 | 77,92 | 77,37 |
 | % de liquidation avec décote |  |  | 66,23 | 65,19 | 64,40 | 63,70 | 62,80 | 61,37 | 59,60 | 58,35 | 57,72 | 58,10 | 57,34 | 56,73 |
+
+- **Source** : DGFiP - Service des retraites de l'État, bases des pensions 2004 à 2017.
+- **Champ** : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
 <!-- /tableau -->
-
-Source : DGFiP - Service des retraites de l'État, bases des pensions 2004 à 2017.
-
-Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
 
 #### Autres dispositifs modifiés par les réformes de 2003 et 2010
 
@@ -7991,7 +7977,7 @@ Cette diminution provient d’une part, de la diminution de la durée des servic
 La réforme de 2010 a induit des conditions plus restrictives dans l’attribution du minimum garanti en termes d’âge ou de durées de services ; la proportion de bénéficiaires du minimum garanti au sein des pensions liquidant pour ancienneté, qui était de l’ordre de 8 à 9 % au cours des années 2006 à 2010, s’établit à 6 % en 2015 contre 6,4 % en 2014 et 5 % en 2013. Le pourcentage de liquidation, qui baissait d'environ 1 point par an entre 2005 et 2010, diminue de 5 points entre 2010 et 2013 (- 4,5 points en 2011, - 0,5 en 2012, + 0,4 en 2013) puis présente une certaine stabilité entre 2014 et 2016. Quant au montant principal moyen, il augmente de 1,2 % entre 2010 et 2015 (- 3,3 % en 2011, + 2 % en 2012, + 2,6 % en 2013 et + 0,1 % en 2014 et -0,1 % en 2015) et de 1,6 % en 2016. Toutefois, les effets du durcissement d’accès au minimum garanti sont délicats à mesurer. À peine 12 nouveaux retraités en 2014 (21 en 2013 et 27 en 2012) ne bénéficient plus du minimum garanti du fait de la modification de cette règle. En revanche, on peut présumer qu’une part des personnes qui auraient perdu l’accès au minimum garanti ont reporté leur départ. Il est délicat d’être plus affirmatif sur les effets de cette mesure de 2014 à 2017.
 
 <!-- tableau id=p191-t424 pages=191 -->
-Tableau 169: Pensions élevées au minimum garanti
+- **Titre** : Tableau 169: Pensions élevées au minimum garanti
 
 | Flux 2003 | Pourcentage moyen retenu pour le calcul 89,77 | Montant principal moyen annuel 10 179 € |
 | --- | --- | --- |
@@ -8008,11 +7994,10 @@ Tableau 169: Pensions élevées au minimum garanti
 | Flux 2015 | 75,07 | 10 430 € |
 | Flux 2016 | 75,41 | 10 477 € |
 | Flux 2017 | 75,35 | 10 555 € |
+
+- **Source** : DGFiP - Service des retraites de l'État, bases des pensions 2003 à 2017.
+- **Champ** : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté dont la pension, portée au minimum garanti, a commencé à être payée l’année considérée.
 <!-- /tableau -->
-
-Source : DGFiP - Service des retraites de l'État, bases des pensions 2003 à 2017.
-
-Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté dont la pension, portée au minimum garanti, a commencé à être payée l’année considérée.
 
 ##### Pensions de veufs
 
@@ -8049,7 +8034,7 @@ Par ailleurs, l’article 88 de la loi n°2011-1906 du 21 décembre 2011 de fina
 PARTIE VI : PERSPECTIVES
 
 <!-- tableau id=p193-t128 pages=193 -->
-Tableau 170: Impact de la réforme de 2010 sur les régimes de retraite des agents des trois fonctions publiques
+- **Titre** : Tableau 170: Impact de la réforme de 2010 sur les régimes de retraite des agents des trois fonctions publiques
 
 | Impact réforme de 2010 * en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Réalisé › 2013 | Réalisé › 2014 | Réalisé › 2015 | Réalisé › 2016 | Réalisé › 2017 | Projections actualisées › 2018 | Projections actualisées › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8067,7 +8052,7 @@ Tableau 170: Impact de la réforme de 2010 sur les régimes de retraite des agen
 | › Alignement taux de cotisation | 0,1 | 0,3 | 0,4 | 0,5 | 0,7 | 0,8 | 1,0 | 1,1 | 1,3 |
 | Total 3 FP | 0,0 | 0,6 | 1,5 | 2,3 | 3,2 | 4,3 | 5,3 | 6,4 | 7,1 |
 
-* Hors impact de l’extension du dispositif de « retraite anticipée pour carrière longue » prévue par le décret n°2012-847 du 2 juillet 2012 pour la FPE, mais yc cette extension pour la CNRACL (voir présentation détaillée ci-après). Source : Service des retraites de l’État de la DGFiP, direction du budget et Caisse des dépôts et consignations pour la CNRACL. Lecture : En 2017, la réforme a contribué à la situation financière du régime de la FPE pour +3,08 Md€, dont +1,18 Md€ de recettes supplémentaires et -1,90 Md€ lié à des économies sur la dépense.
+- **Note** : * Hors impact de l’extension du dispositif de « retraite anticipée pour carrière longue » prévue par le décret n°2012-847 du 2 juillet 2012 pour la FPE, mais yc cette extension pour la CNRACL (voir présentation détaillée ci-après). Source : Service des retraites de l’État de la DGFiP, direction du budget et Caisse des dépôts et consignations pour la CNRACL. Lecture : En 2017, la réforme a contribué à la situation financière du régime de la FPE pour +3,08 Md€, dont +1,18 Md€ de recettes supplémentaires et -1,90 Md€ lié à des économies sur la dépense.
 <!-- /tableau -->
 
 À l’instar de l’exercice 2011, le rendement de la réforme est ajusté en 2012 du fait de l’impact transitoire de l’aménagement de l’extinction du dispositif de départ anticipé des parents de trois enfants ayant effectué 15 années de service. En effet, la mesure n’est finalement entrée en vigueur qu’au 1er juillet 2011. Un peu plus de 15 000 départs anticipés de fonctionnaires de l’État parents de trois enfants ont été recensés en 2011 (soit environ 10 500 de plus qu’en 2010). Par ailleurs, le dispositif est encore ouvert aux agents qui étaient à moins de cinq années de l’âge d’ouverture des droits au 1er janvier 2011. Le coût de la phase transitoire de cette mesure s’est estompé ainsi jusqu’en 2015. Il convient également de rappeler que le décret n° 2012-847 du 2 juillet 2012 relatif à l’âge d’ouverture du droit à pension de vieillesse a prévu l’extension du dispositif de retraite anticipée pour carrière longue déjà modifié dans le cadre de la réforme de 2010 : la condition de début d’activité est élargie aux assurés ayant commencé à travailler avant 20 ans et les conditions de validation de la durée d’assurance ont été assouplies.
@@ -8086,7 +8071,7 @@ PARTIE VI : PERSPECTIVES
 Tableau 171: Impact de l’élargissement de juillet 2012 du dispositif de « retraite anticipée pour carrière longue » sur
 
 <!-- tableau id=p194-t138 pages=194 -->
-les régimes de retraite des agents des trois fonctions publiques
+- **Titre** : les régimes de retraite des agents des trois fonctions publiques
 
 | Impact de l’élargissement du dispositif de « retraite anticipée pour carrière longue » en Md€ courants | Réalisé › 2012 | Réalisé › 2013 | Réalisé › 2014 | Réalisé › 2015 | Réalisé › 2016 | Réalisé › 2017 | Projections actualisées › 2018 | Projections actualisées › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8098,7 +8083,7 @@ les régimes de retraite des agents des trois fonctions publiques
 | impact en recette - relèvement du taux de cotisation | 0,02 | 0,09 | 0,14 | 0,20 | 0,25 | 0,25 | 0,25 | 0,26 |
 | Total 3 FP | 0,03 | 0,02 | 0,00 | -0,08 | -0,13 | -0,20 | -0,22 | -0,23 |
 
-Source : FPE : DGFiP – Service des retraites de l’État et direction du budget et CNRACL : Caisse des Dépôts et Consignations
+- **Source** : FPE : DGFiP – Service des retraites de l’État et direction du budget et CNRACL : Caisse des Dépôts et Consignations
 <!-- /tableau -->
 
 L’extension de l’accès aux carrières longues a permis à 2 915 fonctionnaires de la fonction publique d’État d’anticiper leur départ dès 2012. Ce nombre de départs pour carrière longue progresse tous les ans depuis 2010 pour atteindre 9 622 départs en 2017.
@@ -8129,7 +8114,7 @@ PARTIE VI : PERSPECTIVES
 Tableau 172 : Amélioration de la situation financière des régimes de retraite la FPE et des ouvriers d’État apportée
 
 <!-- tableau id=p195-t225 pages=195 -->
-par la réforme 2013 entre 2015 et 2020
+- **Titre** : par la réforme 2013 entre 2015 et 2020
 
 | Impact de la réforme de 2013 en Md€ courants total | 2014 0,24 | Exécuté 2015 2016 0,35 0,40 | Exécuté 2015 2016 0,35 0,40 | 2017 0,53 | Projections actualisées 2018 2019 2020 0,51 0,51 0,50 | Projections actualisées 2018 2019 2020 0,51 0,51 0,50 | Projections actualisées 2018 2019 2020 0,51 0,51 0,50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8139,11 +8124,10 @@ par la réforme 2013 entre 2015 et 2020
 | › Impacts en recette | 0,03 | 0,07 | 0,11 | 0,18 | 0,19 | 0,19 | 0,19 |
 | › Augmentation recette cotisation 0,03 salariale P741 |  | 0,07 | 0,11 | 0,15 | 0,15 | 0,15 | 0,15 |
 | Augmentation recette cotisation < 0,01 salariale P742 |  | < 0,01 | < 0,01 | < 0,01 | < 0,01 | < 0,01 | < 0,01 |
+
+- **Source** : direction du Budget et Service des retraites de l’État (SRE) de la DGFiP.
+- **Lecture** : En 2018, la réforme contribuerait à l’amélioration de la situation financière du régime de la FPE pour +0,51 Md€, dont +0,19 Md€ de recettes supplémentaires et -0,32 Md€ de réductions de dépenses.
 <!-- /tableau -->
-
-Source : direction du Budget et Service des retraites de l’État (SRE) de la DGFiP.
-
-Lecture : En 2018, la réforme contribuerait à l’amélioration de la situation financière du régime de la FPE pour +0,51 Md€, dont +0,19 Md€ de recettes supplémentaires et -0,32 Md€ de réductions de dépenses.
 
 <!-- p. 196 -->
 <!-- entete-page: 196 Rapport sur les pensions de retraite de la fonction publique PLF 2019 -->
@@ -8335,7 +8319,7 @@ Effectifs de retraités des régimes des pensions civiles et militaires de retra
 <!-- /tableau -->
 
 <!-- tableau id=p202-t455 pages=202 -->
-Pensions de droit dérivé
+- **Titre** : Pensions de droit dérivé
 
 | Effectif | FPE - Pensions civiles hors La Poste et Orange 286 014 | FPE - Toutes pensions civiles 321 835 | FPE - Pensions militaires 159 546 | Régime des ouvriers d'État (1) 31 934 | Pensions de la FPT (CNRACL) (2) 115 809 | Pensions de la FPH (CNRACL) (2) 54 939 | Ensemble des pensions de la CNRACL (2) 170 748 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8347,19 +8331,17 @@ Pensions de droit dérivé
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 889 | 873 | 727 | 786 | 569 | 608 | 582 |
 | › Avantage principal et accessoires (en euros) (5) | 944 | 927 | 769 | 824 | 610 | 644 | 621 |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avance. Les autres données sont issues des titres définitifs uniquement. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (3) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. (4) SRE : Hors pensions portées au minimum garanti. (5) Les accessoires de pension comprennent les majorations de pension pour enfants, la prise en compte de la NBI et de la prime technicité, et la majoration pour tierce personne. (6) CNRACL et FSPOEIE : pensions principales d'orphelin majeur infirme.
+- **Source** : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avance. Les autres données sont issues des titres définitifs uniquement. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (3) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. (4) SRE : Hors pensions portées au minimum garanti. (5) Les accessoires de pension comprennent les majorations de pension pour enfants, la prise en compte de la NBI et de la prime technicité, et la majoration pour tierce personne. (6) CNRACL et FSPOEIE : pensions principales d'orphelin majeur infirme.
+<!-- /tableau -->
 
 <!-- p. 203 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique ANNEXES 203 -->
 
 ##### TABLEAU N°A-2
 
-##### Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2017
-
 <!-- tableau id=p203-t160 pages=203 -->
-Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2017
+- **Titre** : Ventilation par tranche d'âge des retraités des régimes des pensions civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre 2017
 
 | Tranches d'âge (en années) | + | < 35 | 35-39 | 40-44 | 45-49 | 50-54 | 55-59 | 60-64 | 65-69 | 70-74 | 75-79 | 80-84 | 85-89 | 90-94 | > 94 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8416,19 +8398,17 @@ Ventilation par tranche d'âge des retraités des régimes des pensions civiles 
 | ›› | Droit dérivé (2) | 377 | 481 | 1 087 | 2 605 | 5 415 | 10 645 | 17 672 | 23 333 | 23 102 | 21 991 | 26 029 | 22 382 | 11 854 | 3 775 | 170 748 |
 | ››› | Hommes | 210 | 199 | 385 | 795 | 1 522 | 2 750 | 4 784 | 6 511 | 5 721 | 4 728 | 5 024 | 3 924 | 1 665 | 391 | 38 609 |
 | ››› | Femmes | 167 | 282 | 702 | 1 810 | 3 893 | 7 895 | 12 888 | 16 822 | 17 381 | 17 263 | 21 005 | 18 458 | 10 189 | 3 384 | 132 139 |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE. (1) Pensions principales d'orphelins uniquement. (2) Concernant les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont incluses. (3) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte.
+- **Source** : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE. (1) Pensions principales d'orphelins uniquement. (2) Concernant les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont incluses. (3) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte.
+<!-- /tableau -->
 
 <!-- p. 204 -->
 <!-- entete-page: 204 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2019 -->
 
 ##### TABLEAU N°A-3
 
-##### Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre, de 2007 à 2017
-
 <!-- tableau id=p204-t160 pages=204 -->
-Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre, de 2007 à 2017
+- **Titre** : Effectifs de retraités des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL ayant une pension en paiement au 31 décembre, de 2007 à 2017
 
 |  |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | évolution 2017/2013 | en moyenne annuelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8453,16 +8433,14 @@ Effectifs de retraités des régimes des pensions civiles et militaires de l'Ét
 | › Ensemble des pensions de la CNRACL (2) | Total | 880 162 | 931 652 | 967 285 | 1 009 644 | 1 063 057 | 1 094 340 | 1 134 037 | 1 171 578 | 1 210 489 | 1 252 965 | 1 301 292 | \+14,75% | \+3,50% |
 | › | Droit direct | 743 737 | 791 842 | 823 725 | 862 380 | 912 072 | 939 890 | 976 577 | 1 011 523 | 1 046 858 | 1 085 923 | 1 130 544 | \+15,77% | \+3,73% |
 | › | Droit dérivé (1) | 136 425 | 139 810 | 143 560 | 147 264 | 150 985 | 154 450 | 157 460 | 160 055 | 163 631 | 167 042 | 170 748 | \+8,44% | \+2,05% |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE. Les donnés 2000 à 2006 sont disponibles dans les rapports précédents. (1) Concernant les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont incluses. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
+- **Source** : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE. Les donnés 2000 à 2006 sont disponibles dans les rapports précédents. (1) Concernant les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont incluses. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
+<!-- /tableau -->
 
 ##### TABLEAU N°A-4
 
-##### Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2007 à 2017
-
 <!-- tableau id=p204-t461 pages=204 -->
-Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2007 à 2017
+- **Titre** : Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles et militaires de retraite de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2007 à 2017
 
 | FPE - Pensions civiles hors La Poste et Orange | 2007 1 696 | 2008 1 742 | 2009 1 771 | 2010 1 798 | 2011 1 844 | 2012 1 891 | 2013 1 912 | 2014 1 919 | 2015 1 928 | 2016 1 935 | 2017 1 958 | évolution 2017/2013 2,39% | en moyenne annuelle 0,59% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8486,19 +8464,17 @@ Montant mensuel moyen des pensions de droit direct et de droit dérivé civiles 
 | Ensemble des pensions de la CNRACL | 1 102 | 1 131 | 1 147 | 1 162 | 1 189 | 1 216 | 1 234 | 1 237 | 1 241 | 1 244 | 1 258 | \+1,91% | \+0,47% |
 | droit direct | 1 199 | 1 228 | 1 244 | 1 260 | 1 287 | 1 315 | 1 333 | 1 335 | 1 338 | 1 340 | 1 353 | \+1,50% | \+0,37% |
 | droit dérivé | 570 | 579 | 584 | 588 | 599 | 610 | 618 | 617 | 617 | 616 | 621 | \+0,46% | \+0,11% |
-<!-- /tableau -->
 
-Sources : DGFiP  -  Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE. Les donnés 2000 à 2006 sont disponibles dans les rapports précédents.
+- **Source** : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE. Les donnés 2000 à 2006 sont disponibles dans les rapports précédents.
+<!-- /tableau -->
 
 <!-- p. 205 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique ANNEXES 205 -->
 
 ##### TABLEAU N°A-5
 
-##### Montant brut mensuel moyen des pensions de droit direct et de droit dérivé en paiement fin 2016 et fin 2017
-
 <!-- tableau id=p205-t148 pages=205 -->
-Montant brut mensuel moyen des pensions de droit direct et de droit dérivé en paiement fin 2016 et fin 2017
+- **Titre** : Montant brut mensuel moyen des pensions de droit direct et de droit dérivé en paiement fin 2016 et fin 2017
 
 |  | FPE - Pensions civiles hors La Poste et Orange › 2016 | FPE - Pensions civiles hors La Poste et Orange › 2017 | FPE - Toutes pensions civiles › 2016 | FPE - Toutes pensions civiles › 2017 | FPE - Pensions militaires › 2016 | FPE - Pensions militaires › 2017 | régime des ouvriers d'État (FSPOEIE) › 2016 | régime des ouvriers d'État (FSPOEIE) › 2017 | Pensions de la FPT (CNRACL) (1) › 2016 | Pensions de la FPT (CNRACL) (1) › 2017 | Pensions de la FPH (CNRACL) (1) › 2016 | Pensions de la FPH (CNRACL) (1) › 2017 | Ensemble des pensions de la CNRACL (1) › 2016 | Ensemble des pensions de la CNRACL (1) › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8508,13 +8484,13 @@ Montant brut mensuel moyen des pensions de droit direct et de droit dérivé en 
 | Hommes | 2 418 | 2 444 | 2 286 | 2 307 | 1 739 | 1 752 | 1 926 | 1 950 | 1 406 | 1 416 | 1 545 | 1 563 | 1 444 | 1 456 |
 | Femmes | 1 977 | 1 999 | 1 935 | 1 955 | 1 248 | 1 254 | 1 422 | 1 442 | 1 180 | 1 189 | 1 382 | 1 401 | 1 295 | 1 309 |
 
-Sources:DGFiP-Servicedesretraitesdel'État(chiffresdéfinitifs) CNRACLetFSPOEIE.
+- **Source** : DGFiP-Servicedesretraitesdel'État(chiffresdéfinitifs) CNRACLetFSPOEIE.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte.
 
 <!-- tableau id=p205-t280 pages=205 -->
-Pensions de droit dérivé
+- **Titre** : Pensions de droit dérivé
 
 |  | FPE - Pensions civiles hors La Poste et Orange › 2016 | FPE - Pensions civiles hors La Poste et Orange › 2017 | FPE - Toutes pensions civiles › 2016 | FPE - Toutes pensions civiles › 2017 | FPE - Pensions militaires › 2016 | FPE - Pensions militaires › 2017 | régime des ouvriers d'État (FSPOEIE) › 2016 | régime des ouvriers d'État (FSPOEIE) › 2017 | Pensions de la FPT (CNRACL) (1) › 2016 | Pensions de la FPT (CNRACL) (1) › 2017 | Pensions de la FPH (CNRACL) (1) › 2016 | Pensions de la FPH (CNRACL) (1) › 2017 | Ensemble des pensions de la CNRACL (1) › 2016 | Ensemble des pensions de la CNRACL (1) › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8524,17 +8500,15 @@ Pensions de droit dérivé
 | Hommes (2) | 852 | 865 | 842 | 854 | 647 | 662 | 610 | 625 | 532 | 538 | 613 | 621 | 575 | 582 |
 | Femmes (2) | 987 | 996 | 969 | 976 | 780 | 789 | 821 | 830 | 619 | 623 | 651 | 658 | 628 | 632 |
 
-Sources:DGFiP-Servicedesretraitesdel'État(chiffresdéfinitifs) CNRACLetFSPOEIE.
+- **Source** : DGFiP-Servicedesretraitesdel'État(chiffresdéfinitifs) CNRACLetFSPOEIE.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Conjoints survivants.
 
 ##### TABLEAU N°A-6
 
-##### Proportion des pensions portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2000 à 2017
-
 <!-- tableau id=p205-t471 pages=205 -->
-Proportion des pensions portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2000 à 2017
+- **Titre** : Proportion des pensions portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL en paiement au 31 décembre, de 2000 à 2017
 
 | FPE - Pensions civiles hors La Poste et Orange | 2000 14,8% | 2001 15,9% | 2002 15,6% | 2003 15,3% | 2004 15,0% | 2005 14,8% | 2006 14,6% | 2007 14,4% | 2008 14,1% | 2009 13,9% | 2010 13,6% | 2011 13,2% | 2012 13,0% | 2013 12,7% | 2014 12,4% | 2015 12,1% | 2016 11,8% | 2017 11,4% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8545,7 +8519,7 @@ Proportion des pensions portées au minimum garanti parmi les pensions civiles e
 | ›››› Pensions de la FPH (CNRACL) | 49,0% | 51,5% | 50,5% | 48,9% | 47,9% | 47,0% | 45,9% | 44,9% | 43,5% | 42,5% | 41,4% | 40,2% | 39,0% | 37,6% | 36,8% | 35,8% | 34,7% | 33,5% |
 | ›››› Ensemble des pensions de la CNRACL | 49,6% | 52,5% | 52,1% | 51,4% | 50,9% | 50,4% | 49,9% | 49,2% | 48,3% | 47,7% | 47,0% | 45,9% | 44,8% | 43,2% | 42,6% | 41,5% | 40,3% | 39,0% |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 n.c. : non communiqué
@@ -8555,10 +8529,8 @@ n.c. : non communiqué
 
 ##### TABLEAU N°A-7
 
-##### Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2017
-
 <!-- tableau id=p206-t160 pages=206 -->
-Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2017
+- **Titre** : Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL en paiement en 2017
 
 | Pour les pensions de droits directs | + | FPE - Pensions civiles hors La Poste et Orange | FPE - Toutes pensions civiles | FPE - Pensions militaires | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8577,7 +8549,7 @@ Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les
 | › bonifications ne relevant pas de l'article L12 du CPCMR (2) | bénéficiaires | 106 691 | 107 025 | 10 894 | - | - |
 | › | durée moyenne | 18,9 | 18,9 | 17,0 | - | - |
 
-Sources : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Principalement attribuées aux agents en catégorie active chargés de fonctions de surveillance :
@@ -8595,10 +8567,8 @@ Sources : DGFiP - Service des retraites de l'État (chiffres définitifs), CNRAC
 
 ### B/ Séries sur le flux de retraités en 2017 : effectifs, montant de pension, bonifications
 
-##### TABLEAU N°B-1 Pensions de droit direct entrées en paiement en 2017 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
-
 <!-- tableau id=p207-t192 pages=207 -->
-TABLEAU N°B-1 Pensions de droit direct entrées en paiement en 2017 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
+- **Titre** : TABLEAU N°B-1 Pensions de droit direct entrées en paiement en 2017 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
 
 |  | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions militaires | régime des PCMR de la fonction publique de l'État › pensions civiles et militaires de l'État | régime des ouvriers d'État (1) | régime de la CNRACL › Fonction publique territoriale (2) | régime de la CNRACL › Fonction publique hospitalière (2) | régime de la CNRACL › total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8646,7 +8616,7 @@ TABLEAU N°B-1 Pensions de droit direct entrées en paiement en 2017 dans les r�
 | › Avantage principal (en euros) | 2 174 | 2 092 | 1 565 | n.s. (10) | 1 681 | 1 240 | 1 470 | 1 329 |
 | › Avantage principal et accessoire (en euros) (9) | 2 245 | 2 156 | 1 608 |  | 1 728 | 1 289 | 1 560 | 1 393 |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Sur les 3 370 départs pour motifs familiaux de fonctionnaires civils de l'Etat en 2016, 1 872 correspondent réellement à des départs anticipés, c'est-à-dire avant l'âge d'ouverture des droits d'un sédentaire. De même, sur les 4 431 départs pour motifs familiaux à la CNRACL, 2 657 sont avant l'âge d'ouverture des droits. Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :
@@ -8664,10 +8634,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 
 ##### TABLEAU N°B-2
 
-##### Pensions de droit direct entrées en paiement en 2017 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
-
 <!-- tableau id=p208-t160 pages=208 -->
-Pensions de droit direct entrées en paiement en 2017 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
+- **Titre** : Pensions de droit direct entrées en paiement en 2017 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
 
 |  | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › hommes | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › femmes | régime des PCMR de la fonction publique de l'État › Pensions civiles › hommes | régime des PCMR de la fonction publique de l'État › Pensions civiles › femmes | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › hommes | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › femmes | régime des ouvriers d'État (1) › hommes | régime des ouvriers d'État (1) › femmes | régime de la CNRACL › Fonction publique territoriale (2) › hommes | régime de la CNRACL › Fonction publique territoriale (2) › femmes | régime de la CNRACL › Fonction publique hospitalière (2) › hommes | régime de la CNRACL › Fonction publique hospitalière (2) › femmes | régime de la CNRACL › total › hommes | régime de la CNRACL › total › femmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8705,9 +8673,9 @@ Pensions de droit direct entrées en paiement en 2017 dans les régimes des pens
 | › Avantage principal (en euros) | 2 365 | 2 031 | 2 214 | 1 982 | 1 612 | 1 171 | 1 706 | 1 561 | 1 328 | 1 165 | 1 545 | 1 449 | 1 378 | 1 300 |
 | › Avantage principal et accessoire (en euros) (9) | 2 463 | 2 082 | 2 299 | 2 028 | 1 660 | 1 180 | 1 760 | 1 572 | 1 388 | 1 203 | 1 646 | 1 535 | 1 447 | 1 361 |
 | ' |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) y compris départs pour handicap pour les pensions PCMR. (4)  Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (5) Hors pensions portées au minimum garanti. Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (6) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. (10) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. n.d. = non disponible. n.s. = non significatif
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. Les autres données sont issues des titres définitifs uniquement. (2) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) y compris départs pour handicap pour les pensions PCMR. (4) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (5) Hors pensions portées au minimum garanti. Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (6) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (7) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (8) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (9) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT. (10) n.p = non pertinent : moins de 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. n.d. = non disponible. n.s. = non significatif
+<!-- /tableau -->
 
 <!-- p. 209 -->
 <!-- entete-page: PLF 2019 Rapport sur les pensions de retraite de la fonction publique ANNEXES 209 -->
@@ -8716,10 +8684,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. (1) L'eff
 
 ##### Pensions de droit direct entrées en paiement en 2017 dans les régimes des pensions civiles et militaires de l'État :
 
-##### détail par motif de départ
-
 <!-- tableau id=p209-t160 pages=209 -->
-détail par motif de départ
+- **Titre** : détail par motif de départ
 
 |  | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour motifs familiaux (2) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour motifs familiaux (2) | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour motifs familiaux (2) | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour invalidité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8758,7 +8724,7 @@ détail par motif de départ
 | › Avantage principal (en euros) | 2 224 | 2 083 | 1 545 | 2 133 | 2 041 | 1 531 | 1 763 | n.s. (10) | 415 |
 | › Avantage principal et accessoire (en euros) (8) | 2 278 | 2 318 | 1 646 | 2 182 | 2 271 | 1 629 | 1 813 |  | 419 |
 
-Sources : DGFiP - Service des retraites de l'État ; n.s. = non significatif
+- **Source** : DGFiP - Service des retraites de l'État ; n.s. = non significatif
 <!-- /tableau -->
 
 (1) Y compris carrières longues, hors départs anticipés pour motifs familiaux et pour handicap. (2) Inclut les départs pour handicap. Sur les 3 370 départs pour motifs familiaux de fonctionnaires civils de l'Etat en 2016, 1 872 correspondent réellement à des départs anticipés, c'est-à-dire avant l'âge d'ouverture des droits d'un sédentaire. Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :
@@ -8776,10 +8742,8 @@ Sources : DGFiP - Service des retraites de l'État ; n.s. = non significatif
 
 ##### TABLEAU N°B-3BIS
 
-##### Pensions de droit direct entrées en paiement en 2017 dans le régime de la CNRACL : détail par motif de départ
-
 <!-- tableau id=p210-t148 pages=210 -->
-Pensions de droit direct entrées en paiement en 2017 dans le régime de la CNRACL : détail par motif de départ
+- **Titre** : Pensions de droit direct entrées en paiement en 2017 dans le régime de la CNRACL : détail par motif de départ
 
 | Ensemble des départs | Fonction publique territoriale (1) pour pour motifs pour ancien-familiaux invalidité neté (2) (3) 34 276 2 514 4 006 | Fonction publique territoriale (1) pour pour motifs pour ancien-familiaux invalidité neté (2) (3) 34 276 2 514 4 006 | Fonction publique territoriale (1) pour pour motifs pour ancien-familiaux invalidité neté (2) (3) 34 276 2 514 4 006 | régime de la CNRACL Fonction publique hospitalière (1) pour pour motifs pour ancien-familiaux invalidité neté (2) (3) 21 118 2 534 1 818 | régime de la CNRACL Fonction publique hospitalière (1) pour pour motifs pour ancien-familiaux invalidité neté (2) (3) 21 118 2 534 1 818 | régime de la CNRACL Fonction publique hospitalière (1) pour pour motifs pour ancien-familiaux invalidité neté (2) (3) 21 118 2 534 1 818 | pour ancien-neté (2) 55 394 | Total pour motifs familiaux (3) 5 048 | pour invalidité 5 824 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8816,9 +8780,9 @@ Pensions de droit direct entrées en paiement en 2017 dans le régime de la CNRA
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 1 269 | 1 376 | 892 | 1 498 | 1 537 | 1 028 | 1 356 | 1 457 | 934 |
 | › Avantage principal et accessoires (en euros) (9) | 1 304 | 1 528 | 988 | 1 566 | 1 758 | 1 185 | 1 404 | 1 643 | 1 050 |
-<!-- /tableau -->
 
-Sources : CNRACL. n.s. = non significatif (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Y compris carrières longues et départs pour handicap, hors motifs familiaux. (3) Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :
+- **Source** : CNRACL. n.s. = non significatif (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Y compris carrières longues et départs pour handicap, hors motifs familiaux. (3) Les départs anticipés pour motifs familiaux sont ouverts dans quatre situations :
+<!-- /tableau -->
 
 - pour les agents ayant plus de 15 ans de services, qui ont trois enfants vivants ou qui ont élevés trois enfants pendant 9 ans ;
 
@@ -8833,10 +8797,8 @@ Sources : CNRACL. n.s. = non significatif (1) Titulaires de la FPT et FPH affili
 
 ##### TABLEAU N°B-4
 
-##### Pensions de droit direct entrées en paiement en 2017 dans le régime de retraite de la fonction publique d'État : détail des départs pour ancienneté pour les civils et par armée pour les militaires
-
 <!-- tableau id=p211-t160 pages=211 -->
-Pensions de droit direct entrées en paiement en 2017 dans le régime de retraite de la fonction publique d'État : détail des départs pour ancienneté pour les civils et par armée pour les militaires
+- **Titre** : Pensions de droit direct entrées en paiement en 2017 dans le régime de retraite de la fonction publique d'État : détail des départs pour ancienneté pour les civils et par armée pour les militaires
 
 | Ensemble des départs | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 | régime des PCMR de la fonction publique de l'État Pensions civiles hors La Poste etOrange : toutes les pensions civiles : Pensions militaires : départs pour ancienneté départs pour ancienneté tous motifs de départ Catégorie active (2) Catégorie active (2) Terre, Mer et Air Gendarmerie Catégorie Catégorie Carrières Carrières sédentaire sédentaire Départ à 55 Départ à 50 Départ à 55 Départ à 50 Non Non longues longues Officiers Officiers (1) (1) ans ans ans ans officiers officiers 22 625 7 801 2 798 6 494 28 334 11 208 2 798 9 622 7 339 1 035 2 700 417 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8879,10 +8841,8 @@ Pensions de droit direct entrées en paiement en 2017 dans le régime de retrait
 
 ##### TABLEAU N°B-5
 
-##### Pensions de droit direct entrées en paiement en 2017 dans le régime de la CNRACL : détail des départs pour ancienneté
-
 <!-- tableau id=p212-t160 pages=212 -->
-Pensions de droit direct entrées en paiement en 2017 dans le régime de la CNRACL : détail des départs pour ancienneté
+- **Titre** : Pensions de droit direct entrées en paiement en 2017 dans le régime de la CNRACL : détail des départs pour ancienneté
 
 | Ensemble des départs | Fonction publique territoriale (1) Catégorie Catégorie Carrières sédentaire active (3) longues (2) 15 337 2 602 16 155 | Fonction publique territoriale (1) Catégorie Catégorie Carrières sédentaire active (3) longues (2) 15 337 2 602 16 155 | Fonction publique territoriale (1) Catégorie Catégorie Carrières sédentaire active (3) longues (2) 15 337 2 602 16 155 | régime de la CNRACL Fonction publique hospitalière (1) Catégorie Catégorie Carrières sédentaire active (3) longues (2) 5 318 11 253 4 499 | régime de la CNRACL Fonction publique hospitalière (1) Catégorie Catégorie Carrières sédentaire active (3) longues (2) 5 318 11 253 4 499 | régime de la CNRACL Fonction publique hospitalière (1) Catégorie Catégorie Carrières sédentaire active (3) longues (2) 5 318 11 253 4 499 | Catégorie sédentaire (2) 20 655 | Total Catégorie active (3) 13 855 | Carrières longues 20 654 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8916,9 +8876,9 @@ Pensions de droit direct entrées en paiement en 2017 dans le régime de la CNRA
 | Pension mensuelle moyenne |  |  |  |  |  |  |  |  |  |
 | › Avantage principal (en euros) | 1163,1 | 1623,5 | 1314,2 | 1467,4 | 1499,6 | 1533,3 | 1241,4 | 1522,9 | 1361,9 |
 | › Avantage principal et accessoires (en euros) (8) | 1193,5 | 1688,1 | 1349,7 | 1502,9 | 1597,3 | 1567,4 | 1273,2 | 1614,4 | 1397,2 |
-<!-- /tableau -->
 
-Sources: CNRACL. (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les départs pour handicap ne sont pas pris en compte (181 nouveaux pensionnés pour la FPT et 47 pour la FPH en 2017). Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Hors départs anticipés pour carrières longues, hors départs anticipés pour motifs familiaux et hors départs anticipés pour handicap. (3) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (4) Hors pensions portées au minimum garanti. Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (5) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (6) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (7) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (8) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT.
+- **Source** : CNRACL. (1) Titulaires de la FPT et FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les départs pour handicap ne sont pas pris en compte (181 nouveaux pensionnés pour la FPT et 47 pour la FPH en 2017). Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (2) Hors départs anticipés pour carrières longues, hors départs anticipés pour motifs familiaux et hors départs anticipés pour handicap. (3) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives. (4) Hors pensions portées au minimum garanti. Le taux et les perte/bénéfice sont calculés sur les seuls bénéficiaires de la surcote ou de la décote. Pour les indicateurs concernant la décote, les départs pour motifs d'ancienneté et familiaux (hors invalidité) ont été pris en compte. (5) Le coût présenté ici ne prend pas en compte les effets induits des modifications de comportements consécutifs aux incitations de la décote et la surcote. En effet, la décote et la surcote incitent au report d'activité, qui a pour effet de diminuer la charge de pension et d'augmenter les recettes de cotisations. Ces effets financiers induits n'ont pas été quantifiés et ne sont pas pris en compte dans les coûts et économies présentées. (6) Taux de liquidation de 75 % et plus, sans tenir compte de la surcote ni de la décote, ni des pensions portées au minimum garanti. (7) Le montant de ce supplément est calculé pour les seuls bénéficiaires d'une majoration pour enfant. (8) Les accessoires de pension comprennent la majoration de pension pour enfants, la majoration pour tierce personne, la rente viagère d'invalidité et la prise en compte de la NBI et de l'IMT.
+<!-- /tableau -->
 
 Complément d’explication pour la compréhension des tableaux B3 et B5 : Dans le tableau B5, il est question du motif de départ. : 2 267 agents pour la FPT sont partis à la retraite au titre de la catégorie active (ou insalubre). Le tableau B3 étudie les agents ayant 17 ans de services en catégorie active quel que soit leur type de départ : 2 279 agents de la FPT totalisaient au moment de leur départ la durée nécessaire de services relevant de la catégorie active pour prétendre à un départ en catégorie active.
 
@@ -8927,10 +8887,8 @@ Complément d’explication pour la compréhension des tableaux B3 et B5 : Dans 
 
 ##### TABLEAU N°B-6
 
-##### Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2017
-
 <!-- tableau id=p213-t160 pages=213 -->
-Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2017
+- **Titre** : Ventilation par âge et par sexe des titulaires de la fonction publique de l'État dont la pension (premier droit) est entrée en paiement en 2017
 
 | Âge à la date d'effet de la pension Total | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Pensions civiles hors La Poste et Orange départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 43 499 18 800 24 699 6 494 3 781 10 599 2 605 931 1 674 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Toutes pensions civiles départs pour motifs d'ancienneté ou familiaux (1) départs pour motif d'invalidité départs départs départs avec avec départs pour bénéfice bénéfice pour Total hommes femmes motifs d'une Total hommes femmes d'une carrières familiaux catégori catégori longues (1) e active e active (2) (2) 56 093 26 808 29 285 9 622 4 131 14 006 3 425 1 406 2 019 | Total 59 518 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8963,9 +8921,9 @@ Ventilation par âge et par sexe des titulaires de la fonction publique de l'Ét
 | 65 ans | 3 899 | 1 783 | 2 116 | 0 | 240 | 210 | 58 | 18 | 40 | 4 213 | 2 001 | 2 212 | 0 | 248 | 281 | 71 | 30 | 41 | 4 284 |
 | > 65 ans | 2 104 | 1 208 | 896 | 0 | 155 | 29 | 4 | 3 | 1 | 2 149 | 1 240 | 909 | 0 | 158 | 37 | 4 | 3 | 1 | 2 153 |
 | Âge moyen | 61,7 | 61,6 | 61,8 | 60,6 | 60,5 | 58,9 | 57,1 | 56,9 | 57,2 | 61,6 | 61,5 | 61,7 | 60,6 | 60,5 | 59,1 | 57,5 | 57,5 | 57,4 | 61,4 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État. (1) Les départs anticipés pour motifs familiaux sont ouverts dans trois situations :
+- **Source** : DGFiP - Service des retraites de l'État. (1) Les départs anticipés pour motifs familiaux sont ouverts dans trois situations :
+<!-- /tableau -->
 
 - pour les agents ayant plus de 15 ans de services, qui ont trois enfants vivants ou qui ont élevés trois enfants pendant 9 ans ;
 
@@ -8978,10 +8936,8 @@ Source : DGFiP - Service des retraites de l'État. (1) Les départs anticipés p
 
 ##### TABLEAU N°B-7
 
-##### Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2017
-
 <!-- tableau id=p214-t148 pages=214 -->
-Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2017
+- **Titre** : Ventilation par âge des militaires dont la pension de retraite (premier droit) est entrée en paiement en 2017
 
 | Âge à la date d'effet de la pension Total < 30 ans | Total des pensions 11 491 1150 72 54 42 37 31 82 187 272 469 620 559 543 487 430 398 338 | Caporaux et soldats 2 820 1006 48 30 16 10 9 23 60 110 195 266 262 253 175 133 86 45 35 | Sous-officiers 7 219 134 23 23 22 24 21 52 127 160 271 346 291 276 301 287 297 260 231 | Officiers 1 452 10 1 1 4 3 1 7 0 2 3 8 6 14 11 10 15 33 58 | dont départs pour invalidité 1 689 1 150 |
 | --- | --- | --- | --- | --- | --- |
@@ -9024,10 +8980,8 @@ Ventilation par âge des militaires dont la pension de retraite (premier droit) 
 
 ##### TABLEAU N°B-8
 
-##### Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2017
-
 <!-- tableau id=p215-t160 pages=215 -->
-Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2017
+- **Titre** : Ventilation par âge et par sexe des agents de la fonction publique territoriale affiliés à la CNRACL dont la pension est entrée en paiement en 2017
 
 | Âge à l'entrée en jouissance de la pension | Départs pour motifs d'ancienneté ou familiaux (1) › Total | Départs pour motifs d'ancienneté ou familiaux (1) › hommes | Départs pour motifs d'ancienneté ou familiaux (1) › femmes | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour carrières longues | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux (1) › départs avec bénéfice d'une catégorie active (2) | Départs pour motif d'invalidité › Total | Départs pour motif d'invalidité › hommes | Départs pour motif d'invalidité › femmes | Départs pour motif d'invalidité › départs avec bénéfice d'une catégorie active (2) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9062,7 +9016,7 @@ Ventilation par âge et par sexe des agents de la fonction publique territoriale
 | > 65 ans | 1 172 | 432 | 740 |  | 75 | 4 | 5 | 1 | 4 |  | 1 177 |
 | Âge moyen | 61,9 | 61,5 | 62,3 | 61,0 | 61,3 | 59,9 | 56,6 | 56,5 | 56,7 | 56,0 | 61,4 |
 
-Source : CNRACL. Champ : Titulaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures.
+- **Source** : CNRACL. Champ : Titulaires de la FPT affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures.
 <!-- /tableau -->
 
 (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
@@ -9072,10 +9026,8 @@ Source : CNRACL. Champ : Titulaires de la FPT affiliés à la CNRACL, dont la du
 
 ##### TABLEAU N°B-9
 
-##### Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2017
-
 <!-- tableau id=p216-t160 pages=216 -->
-Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2017
+- **Titre** : Ventilation par âge et par sexe des agents de la fonction publique hospitalière affiliés à la CNRACL dont la pension est entrée en paiement en 2017
 
 | Âge à l'entrée en jouissance de la pension | Départs pour motifs d'ancienneté ou familiaux (1) › Total | Départs pour motifs d'ancienneté ou familiaux (1) › hommes | Départs pour motifs d'ancienneté ou familiaux (1) › femmes | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour carrières longues | Départs pour motifs d'ancienneté ou familiaux (1) › départs pour motifs familiaux (1) | Départs pour motifs d'ancienneté ou familiaux (1) › départs avec bénéfice d'une catégorie active (2) | Départs pour motif d'invalidité › Total | Départs pour motif d'invalidité › hommes | Départs pour motif d'invalidité › femmes | Départs pour motif d'invalidité › départs avec bénéfice d'une catégorie active (2) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9110,7 +9062,7 @@ Ventilation par âge et par sexe des agents de la fonction publique hospitalièr
 | > 65 ans | 191 | 73 | 118 |  | 23 | 20 | 1 | 0 | 1 |  | 192 |
 | Âge moyen | 60,2 | 60,8 | 60,0 | 60,9 | 59,3 | 59,0 | 55,1 | 56,6 | 54,7 | 55,0 | 59,8 |
 
-Source : CNRACL. Champ : Titulaires de la FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas
+- **Source** : CNRACL. Champ : Titulaires de la FPH affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas
 <!-- /tableau -->
 
 pris en compte. (1) Y compris départs anticipés pour handicap, comptés dans les départs pour ancienneté. (2) Les agents bénéficiant de la catégorie active ont un âge d'ouverture des droits inférieurs à l'âge d'ouverture des droits des sédentaires (en général 57 ans pour les actifs et 52 ans pour les super-actifs), la plupart du temps sous conditions de service (17 ans ou 27 ans). Cf. III.3.b du présent rapport : Les départs anticipés dans de multiples situations ; 1. Le maintien d'âges de départ anticipé pour certaines catégories dites actives.
@@ -9120,10 +9072,8 @@ pris en compte. (1) Y compris départs anticipés pour handicap, comptés dans l
 
 ##### TABLEAU N°B-10
 
-##### Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2017
-
 <!-- tableau id=p217-t160 pages=217 -->
-Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2017
+- **Titre** : Ventilation par administration d'origine, catégorie hiérarchique et sexe, des agents titulaires des trois versants de la fonction publique dont la pension de droit direct est entrée en paiement en 2017
 
 |  | Administrations / macro-grades des militaires | Catégorie hiérarchique › A › Hommes | Catégorie hiérarchique › A › Femmes | Catégorie hiérarchique › B › Hommes | Catégorie hiérarchique › B › Femmes | Catégorie hiérarchique › C › Hommes | Catégorie hiérarchique › C › Femmes | Catégorie hiérarchique › Hors catégories › Hommes | Catégorie hiérarchique › Hors catégories › Femmes | Catégorie hiérarchique › Indéterminé › Hommes | Catégorie hiérarchique › Indéterminé › Femmes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9175,7 +9125,7 @@ Ventilation par administration d'origine, catégorie hiérarchique et sexe, des 
 | ›› | Centre d'hébergement de personnes âgées | 29 | 107 | 39 | 158 | 152 | 1 133 |  |  |  | 1 | 1 619 |
 | ›› | Autres collectivités hospitalières | 45 | 108 | 65 | 247 | 117 | 232 |  |  | 1 | 1 | 816 |
 
-Sources : DGFiP - Service des retraites de l'État ; CNRACL.
+- **Source** : DGFiP - Service des retraites de l'État ; CNRACL.
 <!-- /tableau -->
 
 (1) Les pensions civiles sont ventilées par administration selon le code de rattachement des services des employeurs. Cette ventilation ne correspond pas nécessairement à celle des ministères. (2) Titulaires affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Service départemental d'incendie et de secours. Remarque : Comptabilisation La Poste-Orange : l'écart entre les lignes 5 et 6 (pensions civiles et pensions civiles hors Laposte et Orange) ne correspond pas à la somme des lignes d'administration de La Poste et d'Orange. Cela provient du fait que le classements par administration s'appuie sur l'analyse du libellé de l'administration, alors que les pensions La Poste et Orange sont ciblées par des code service particuliers. Dans le cas présent, 2 pensions du flux 2016 ont bien un tel libellé mais le code service diffère, d'où l'écart.
@@ -9187,10 +9137,8 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL.
 
 ##### Pensions de droit dérivé (réversion) entrées en paiement en 2017 dans les régimes des FP et des ouvriers d'État :
 
-##### principales caractéristiques
-
 <!-- tableau id=p218-t160 pages=218 -->
-principales caractéristiques
+- **Titre** : principales caractéristiques
 
 |  | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › Décès en activité | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › Décès en retraite | régime des PCMR de la fonction publique de l'État › Pensions civiles › Décès en activité | régime des PCMR de la fonction publique de l'État › Pensions civiles › Décès en retraite | régime des PCMR de la fonction publique de l'État › Pensions militaires › Décès en activité | régime des PCMR de la fonction publique de l'État › Pensions militaires › Décès en retraite | régime des PCMR de la fonction publique de l'État › Ensemble du régime des pensions civiles et militaires de l'Etat › Décès en activité | régime des PCMR de la fonction publique de l'État › Ensemble du régime des pensions civiles et militaires de l'Etat › Décès en retraite | régime des ouvriers d'État › Décès en activité | régime des ouvriers d'État › Décès en retraite | Fonction publique territoriale (1) › Décès en activité | Fonction publique territoriale (1) › Décès en retraite | Fonction publique hospitalière (1) › Décès en activité | Fonction publique hospitalière (1) › Décès en retraite | Ensemble du régime de la CNRACL (1) › Décès en activité | Ensemble du régime de la CNRACL (1) › Décès en retraite |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9204,15 +9152,13 @@ principales caractéristiques
 | › Avantage principal (en euros) | 777 | 1 017 | 768 | 991 | 819 | 753 | n.p. |  | 885 | 853 | 506 | 618 | 541 | 660 | 515 | 634 |
 | › Avantage principal et accessoire (en euros | 805 | 1 061 | 793 | 1 033 | 837 | 789 | n.p. |  | 914 | 890 | 528 | 653 | 572 | 693 | 539 | 667 |
 
-Sources : DGFiP - Service des retraites de l'État CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1)  Les indicateurs sont calculés hors pensions cristallisées et hors pensions principales et temporaires d'orphelins (2) Pensions principales d'orphelins. CNRACL et FSPOEIE : pensions principales d'orphelin majeur infirme. Note : Les pensions de droit dérivé (ou pensions de réversion) sont attribuées suite à un décès d'un agent titulaire affilié au régime, qu'il ait déjà liquidé sa retraite ou non. TABLEAU N°B-12
 
-##### Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2007 à 2017
-
 <!-- tableau id=p218-t429 pages=218 -->
-Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2007 à 2017
+- **Titre** : Effectifs de pensions des régimes des pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL entrées en paiement, de 2007 à 2017
 
 |  |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | évolution 2017/2013 | moyenne annuelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9241,7 +9187,7 @@ Effectifs de pensions des régimes des pensions civiles et militaires de l'État
 | › | Pensions de droit direct | 53 111 | 62 592 | 47 200 | 53 927 | 66 183 | 45 137 | 54 148 | 54 529 | 54 193 | 59 249 | 66 266 | \+22,38% | \+5,18% |
 | › | Pensions de droit dérivé (2) | 8 564 | 8 680 | 8 987 | 9 036 | 9 276 | 9 375 | 9 726 | 9 726 | 10 416 | 10 577 | 10 813 | \+11,18% | \+2,68% |
 
-Sources:DGFiP-Servicedesretraitesdel'ÉtatCNRACLetFSPOEIELesdonnées2000à2006sontdisoniblesdanslesra orts récédents
+- **Source** : DGFiP-Servicedesretraitesdel'ÉtatCNRACLetFSPOEIELesdonnées2000à2006sontdisoniblesdanslesra orts récédents
 <!-- /tableau -->
 
 (1) Pensionnés en titre définitif + avances depuis 2004. (2) Titulaires affiliés à la CNRACL, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (3) Seules les pensions principales d'orphelin majeur infirme sont incluses. .
@@ -9251,10 +9197,8 @@ Sources:DGFiP-Servicedesretraitesdel'ÉtatCNRACLetFSPOEIELesdonnées2000à2006so
 
 ##### TABLEAU N°B-13
 
-##### Décès en 2017 de pensionnés relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
-
 <!-- tableau id=p219-t160 pages=219 -->
-Décès en 2017 de pensionnés relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
+- **Titre** : Décès en 2017 de pensionnés relevant des régimes des pensions civiles et militaires de l'État, des ouvriers d'État ou de la CNRACL
 
 |  | Pensions de droit direct › Ensemble | Pensions de droit direct › Hommes | Pensions de droit direct › Femmes | Pensions de droit dérivé › Ensemble | Pensions de droit dérivé › Hommes | Pensions de droit dérivé › Femmes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9271,7 +9215,7 @@ Décès en 2017 de pensionnés relevant des régimes des pensions civiles et mil
 | Pensionnés décédés affiliés à la CNRACL | 22 476 | 9 707 | 12 769 | 7 654 | 1 953 | 5 701 |
 | Durée moyenne de perception de la pension (en années) | 21,4 | 18,5 | 23,6 | 16,4 | 9,1 | 18,9 |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 <!-- p. 220 -->
@@ -9279,10 +9223,8 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 
 ##### TABLEAU N°B-14
 
-##### Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2007 et 2017
-
 <!-- tableau id=p220-t160 pages=220 -->
-Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2007 et 2017
+- **Titre** : Évolution de la pension mensuelle brute, de l'indice et du taux de liquidation moyens des pensions entrées en paiement chaque année, entre 2007 et 2017
 
 | Années d'admission à la retraite Flux droit direct Pension mensuelle moyenne (1) Pensions civiles de la Indice de liquidation (5) FPE hors La Taux de liquidation (en %) (5) Poste et Orange Flux droit dérivé Pension mensuelle moyenne (1) › Ensemble des pensions civiles de la FPE › Flux droit direct Pension mensuelle moyenne (1) Pensions Indice de liquidation (5) militaires de Taux de liquidation (en %) (5) la FPE Flux droit dérivé Pension mensuelle moyenne (1) régime des ouvriers d'État (FSPOEIE) (2) › FPT - Pensions CNRACL (4) | Années d'admission à la retraite Flux droit direct Pension mensuelle moyenne (1) Pensions civiles de la Indice de liquidation (5) FPE hors La Taux de liquidation (en %) (5) Poste et Orange Flux droit dérivé Pension mensuelle moyenne (1) › Flux droit direct Pension mensuelle moyenne (1) Indice de liquidation (5) Taux de liquidation (en %) (5) Flux droit dérivé Pension mensuelle moyenne (1) › Flux droit direct Pension mensuelle moyenne (1) Pensions Indice de liquidation (5) militaires de Taux de liquidation (en %) (5) la FPE Flux droit dérivé Pension mensuelle moyenne (1) › Flux droit direct Pension mensuelle moyenne (1) Indice de liquidation Taux de liquidation (en %) Taux de liquidation hors décote/surcote (en %) Flux droit dérivé (3) Pension mensuelle moyenne (1) | 2007 2008 2009 2010 2011 2012 2013 2 016 2 042 2 103 2 135 2 079 2 240 2 212 618 622 635 639 627 654 672 67,5% 67,2% 67,6% 67,6% 66,2% 68,9% 70,5% 899 921 941 952 970 992 950 › 1 929 1 957 2 006 2 035 1 975 2 158 2 113 593 598 608 612 599 633 645 67,5% 67,1% 67,5% 67,4% 65,9% 68,6% 70,1% 881 904 923 932 949 971 924 › 1 483 1 484 1 512 1 555 1 560 1 522 1 504 477 478 481 489 491 489 532 60,3% 60,1% 60,8% 61,3% 61,0% 59,0% 67,7% 798 820 816 846 869 891 813 › 1 537 1 555 1 627 1 715 1 696 1 782 1 710 n.s. n.s. n.s. n.s. n.s. n.s. n.s. 61,3% 65,6% 60,3% 60,6% 62,8% 61,9% 59,7% 61,1% 60,4% 61,0% 61,2% 62,2% 61,0% 59,5% 803 811 818 832 849 865 886 › 1 189 1 217 1 233 1 250 1 189 1 231 1 233 413 420 423 426 424 426 431 55,0% 55,0% 54,7% 55,2% 52,0% 53,7% 53,7% 54,4% 54,4% 53,9% 54,2% 50,8% 51,9% 52,2% 572 587 582 582 596 614 616 | 2007 2008 2009 2010 2011 2012 2013 2 016 2 042 2 103 2 135 2 079 2 240 2 212 618 622 635 639 627 654 672 67,5% 67,2% 67,6% 67,6% 66,2% 68,9% 70,5% 899 921 941 952 970 992 950 › 1 929 1 957 2 006 2 035 1 975 2 158 2 113 593 598 608 612 599 633 645 67,5% 67,1% 67,5% 67,4% 65,9% 68,6% 70,1% 881 904 923 932 949 971 924 › 1 483 1 484 1 512 1 555 1 560 1 522 1 504 477 478 481 489 491 489 532 60,3% 60,1% 60,8% 61,3% 61,0% 59,0% 67,7% 798 820 816 846 869 891 813 › 1 537 1 555 1 627 1 715 1 696 1 782 1 710 n.s. n.s. n.s. n.s. n.s. n.s. n.s. 61,3% 65,6% 60,3% 60,6% 62,8% 61,9% 59,7% 61,1% 60,4% 61,0% 61,2% 62,2% 61,0% 59,5% 803 811 818 832 849 865 886 › 1 189 1 217 1 233 1 250 1 189 1 231 1 233 413 420 423 426 424 426 431 55,0% 55,0% 54,7% 55,2% 52,0% 53,7% 53,7% 54,4% 54,4% 53,9% 54,2% 50,8% 51,9% 52,2% 572 587 582 582 596 614 616 | 2007 2008 2009 2010 2011 2012 2013 2 016 2 042 2 103 2 135 2 079 2 240 2 212 618 622 635 639 627 654 672 67,5% 67,2% 67,6% 67,6% 66,2% 68,9% 70,5% 899 921 941 952 970 992 950 › 1 929 1 957 2 006 2 035 1 975 2 158 2 113 593 598 608 612 599 633 645 67,5% 67,1% 67,5% 67,4% 65,9% 68,6% 70,1% 881 904 923 932 949 971 924 › 1 483 1 484 1 512 1 555 1 560 1 522 1 504 477 478 481 489 491 489 532 60,3% 60,1% 60,8% 61,3% 61,0% 59,0% 67,7% 798 820 816 846 869 891 813 › 1 537 1 555 1 627 1 715 1 696 1 782 1 710 n.s. n.s. n.s. n.s. n.s. n.s. n.s. 61,3% 65,6% 60,3% 60,6% 62,8% 61,9% 59,7% 61,1% 60,4% 61,0% 61,2% 62,2% 61,0% 59,5% 803 811 818 832 849 865 886 › 1 189 1 217 1 233 1 250 1 189 1 231 1 233 413 420 423 426 424 426 431 55,0% 55,0% 54,7% 55,2% 52,0% 53,7% 53,7% 54,4% 54,4% 53,9% 54,2% 50,8% 51,9% 52,2% 572 587 582 582 596 614 616 | 2007 2008 2009 2010 2011 2012 2013 2 016 2 042 2 103 2 135 2 079 2 240 2 212 618 622 635 639 627 654 672 67,5% 67,2% 67,6% 67,6% 66,2% 68,9% 70,5% 899 921 941 952 970 992 950 › 1 929 1 957 2 006 2 035 1 975 2 158 2 113 593 598 608 612 599 633 645 67,5% 67,1% 67,5% 67,4% 65,9% 68,6% 70,1% 881 904 923 932 949 971 924 › 1 483 1 484 1 512 1 555 1 560 1 522 1 504 477 478 481 489 491 489 532 60,3% 60,1% 60,8% 61,3% 61,0% 59,0% 67,7% 798 820 816 846 869 891 813 › 1 537 1 555 1 627 1 715 1 696 1 782 1 710 n.s. n.s. n.s. n.s. n.s. n.s. n.s. 61,3% 65,6% 60,3% 60,6% 62,8% 61,9% 59,7% 61,1% 60,4% 61,0% 61,2% 62,2% 61,0% 59,5% 803 811 818 832 849 865 886 › 1 189 1 217 1 233 1 250 1 189 1 231 1 233 413 420 423 426 424 426 431 55,0% 55,0% 54,7% 55,2% 52,0% 53,7% 53,7% 54,4% 54,4% 53,9% 54,2% 50,8% 51,9% 52,2% 572 587 582 582 596 614 616 | 2007 2008 2009 2010 2011 2012 2013 2 016 2 042 2 103 2 135 2 079 2 240 2 212 618 622 635 639 627 654 672 67,5% 67,2% 67,6% 67,6% 66,2% 68,9% 70,5% 899 921 941 952 970 992 950 › 1 929 1 957 2 006 2 035 1 975 2 158 2 113 593 598 608 612 599 633 645 67,5% 67,1% 67,5% 67,4% 65,9% 68,6% 70,1% 881 904 923 932 949 971 924 › 1 483 1 484 1 512 1 555 1 560 1 522 1 504 477 478 481 489 491 489 532 60,3% 60,1% 60,8% 61,3% 61,0% 59,0% 67,7% 798 820 816 846 869 891 813 › 1 537 1 555 1 627 1 715 1 696 1 782 1 710 n.s. n.s. n.s. n.s. n.s. n.s. n.s. 61,3% 65,6% 60,3% 60,6% 62,8% 61,9% 59,7% 61,1% 60,4% 61,0% 61,2% 62,2% 61,0% 59,5% 803 811 818 832 849 865 886 › 1 189 1 217 1 233 1 250 1 189 1 231 1 233 413 420 423 426 424 426 431 55,0% 55,0% 54,7% 55,2% 52,0% 53,7% 53,7% 54,4% 54,4% 53,9% 54,2% 50,8% 51,9% 52,2% 572 587 582 582 596 614 616 | 2007 2008 2009 2010 2011 2012 2013 2 016 2 042 2 103 2 135 2 079 2 240 2 212 618 622 635 639 627 654 672 67,5% 67,2% 67,6% 67,6% 66,2% 68,9% 70,5% 899 921 941 952 970 992 950 › 1 929 1 957 2 006 2 035 1 975 2 158 2 113 593 598 608 612 599 633 645 67,5% 67,1% 67,5% 67,4% 65,9% 68,6% 70,1% 881 904 923 932 949 971 924 › 1 483 1 484 1 512 1 555 1 560 1 522 1 504 477 478 481 489 491 489 532 60,3% 60,1% 60,8% 61,3% 61,0% 59,0% 67,7% 798 820 816 846 869 891 813 › 1 537 1 555 1 627 1 715 1 696 1 782 1 710 n.s. n.s. n.s. n.s. n.s. n.s. n.s. 61,3% 65,6% 60,3% 60,6% 62,8% 61,9% 59,7% 61,1% 60,4% 61,0% 61,2% 62,2% 61,0% 59,5% 803 811 818 832 849 865 886 › 1 189 1 217 1 233 1 250 1 189 1 231 1 233 413 420 423 426 424 426 431 55,0% 55,0% 54,7% 55,2% 52,0% 53,7% 53,7% 54,4% 54,4% 53,9% 54,2% 50,8% 51,9% 52,2% 572 587 582 582 596 614 616 | 2007 2008 2009 2010 2011 2012 2013 2 016 2 042 2 103 2 135 2 079 2 240 2 212 618 622 635 639 627 654 672 67,5% 67,2% 67,6% 67,6% 66,2% 68,9% 70,5% 899 921 941 952 970 992 950 › 1 929 1 957 2 006 2 035 1 975 2 158 2 113 593 598 608 612 599 633 645 67,5% 67,1% 67,5% 67,4% 65,9% 68,6% 70,1% 881 904 923 932 949 971 924 › 1 483 1 484 1 512 1 555 1 560 1 522 1 504 477 478 481 489 491 489 532 60,3% 60,1% 60,8% 61,3% 61,0% 59,0% 67,7% 798 820 816 846 869 891 813 › 1 537 1 555 1 627 1 715 1 696 1 782 1 710 n.s. n.s. n.s. n.s. n.s. n.s. n.s. 61,3% 65,6% 60,3% 60,6% 62,8% 61,9% 59,7% 61,1% 60,4% 61,0% 61,2% 62,2% 61,0% 59,5% 803 811 818 832 849 865 886 › 1 189 1 217 1 233 1 250 1 189 1 231 1 233 413 420 423 426 424 426 431 55,0% 55,0% 54,7% 55,2% 52,0% 53,7% 53,7% 54,4% 54,4% 53,9% 54,2% 50,8% 51,9% 52,2% 572 587 582 582 596 614 616 | 2014 2 214 673 70,5% 964 › 2 115 646 70,2% 938 › 1 543 542 68,4% 806 › 1 926 n.s. 63,5% 63,3% 892 › 1 267 439 54,4% 52,6% 617 | 2015 2 217 673 70,4% 969 › 2 124 645 70,3% 947 › 1 618 554 69,9% 786 › 1 955 n.s. 63,8% 63,5% 897 › 1 265 442 53,8% 52,1% 622 | 2016 2 224 677 69,9% 971 › 2 133 648 70,1% 948 › 1 594 552 68,9% 755 › 1 869 n.p. (11) 63,9% 63,8% 902 › 1 255 444 53,3% 51,9% 621 | 2017 2 245 679 69,1% 981 › 2 156 649 69,5% 957 › 1 608 551 67,3% 755 › 1 728 n.p. (11) 59,6% 59,8% 891 › 1 289 451 53,3% 52,1% 629 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9290,7 +9232,7 @@ Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE.
 | Ensemble - Pensions CNRACL (4) | Flux droit direct Pension mensuelle moyenne (1) Indice de liquidation Taux de liquidation (en %) Taux de liquidation hors décote/surcote (en %) Flux droit dérivé (3) Pension mensuelle moyenne (1) | 1 254 1 290 1 306 1 322 1 277 1 332 1 332 426 432 438 440 437 443 446 57,1% 57,3% 57,1% 57,2% 54,6% 56,8% 56,8% 56,7% 56,9% 56,6% 56,6% 54,0% 55,4% 55,6% 579 593 590 592 609 626 631 |  |  |  |  |  |  | 1 356 452 57,1% 55,8% 632 | 1 355 454 56,7% 55,4% 635 | 1 359 457 56,5% 55,3% 639 | 1 393 464 56,4% 55,5% 646 |
 | Valeur annuelle moyenne du point d'indice |  | 54,38 | 54,68 | 55,03 | 55,40 | 55,56 | 55,56 | 55,56 | 55,56 | 55,56 | 55,90 | 55,90 |
 
-Sources : DGFiP - Service des retraites de l'État (base des pensions au 31 décembre de chaque année), CNRACL et FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires.
+- **Source** : DGFiP - Service des retraites de l'État (base des pensions au 31 décembre de chaque année), CNRACL et FSPOEIE. En euros courants. (1) Montant moyen de pension y compris accessoires.
 <!-- /tableau -->
 
 (2)  Les données sont issues des titres définitifs uniquement. Les pensions en état d'avances ne sont pas prises en compte. (3) Pour les pensions d'orphelins, seules les pensions principales d'orphelins majeurs infirmes sont prises en compte. (4) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (5)  partir de 2016 : Hors pensions portées au minimum garanti. n.s = non significatif; seul 1% de la population des retraités du FSPOEIE a sa pension calculée sur une base indiciaire. NB : La détermination du montant de la pension pour le premier mois (avantage principal) se calcule en multipliant la valeur du point par l’indice de liquidation et par le taux de liquidation lorsque la pension n'est pas soumise au minimum garanti. .
@@ -9327,19 +9269,17 @@ entrées en paiement en 2016 et 2017 (flux)
 | Hommes | 913 | 934 | 900 | 917 | 666 | 713 | 723 | 702 | 558 | 568 | 640 | 642 |
 | Femmes | 1 072 | 1 082 | 1 041 | 1 049 | 799 | 791 | 911 | 901 | 642 | 649 | 702 | 717 |
 | ' |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. En euros courants. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Y compris accessoires de pension (majorations de pension pour enfants et pour tierce personne, IMT, NBI et rente viagère d'invalidité). (4) Respectivement pour les bénéficiaires d'une surcote ou décote uniquement, hors pensions portées au minimum garanti, et calculés sur le montant principal de la pension et la majoration pour enfant.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL et FSPOEIE. En euros courants. (1) L'effectif total prend en compte les pensionnés en titre définitif et en état d'avances. (2) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. (3) Y compris accessoires de pension (majorations de pension pour enfants et pour tierce personne, IMT, NBI et rente viagère d'invalidité). (4) Respectivement pour les bénéficiaires d'une surcote ou décote uniquement, hors pensions portées au minimum garanti, et calculés sur le montant principal de la pension et la majoration pour enfant.
+<!-- /tableau -->
 
 <!-- p. 222 -->
 <!-- entete-page: 222 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2019 -->
 
 ##### TABLEAU N°B-16
 
-##### Montant mensuel moyen des pensions de droit direct entrées en paiement en 2017 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
-
 <!-- tableau id=p222-t160 pages=222 -->
-Montant mensuel moyen des pensions de droit direct entrées en paiement en 2017 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
+- **Titre** : Montant mensuel moyen des pensions de droit direct entrées en paiement en 2017 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
 
 |  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension moyenne totale (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9359,7 +9299,7 @@ Montant mensuel moyen des pensions de droit direct entrées en paiement en 2017 
 | › Hommes |  |  |  |  | 85 | 1 917 | 65 | 3 332 | 150 | 2 534 |
 | › Femmes |  |  |  |  | 54 | 1 302 | 65 | 1 371 | 119 | 1 340 |
 
-Sources : DGFiP - Service des retraites de l'État et CNRACL. (1)PensionsattribuéesauxtitulairesdelaFPTetFPH dontladuréehebdomadairedetravailestd'auminimum28heures Lesmédecinshos italiers uirelèventduréime énéraletdel'Ircantec nesont
+- **Source** : DGFiP - Service des retraites de l'État et CNRACL. (1)PensionsattribuéesauxtitulairesdelaFPTetFPH dontladuréehebdomadairedetravailestd'auminimum28heures Lesmédecinshos italiers uirelèventduréime énéraletdel'Ircantec nesont
 <!-- /tableau -->
 
 pas pris en compte. (2) Montant moyen de pension y compris accessoires. n.s. : non significatif
@@ -9369,10 +9309,8 @@ pas pris en compte. (2) Montant moyen de pension y compris accessoires. n.s. : n
 
 ##### TABLEAU N°B-17
 
-##### Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2017 selon la catégorie hiérarchique et le sexe
-
 <!-- tableau id=p223-t171 pages=223 -->
-Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2017 selon la catégorie hiérarchique et le sexe
+- **Titre** : Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2017 selon la catégorie hiérarchique et le sexe
 
 |  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension moyenne totale (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9392,7 +9330,7 @@ Montant mensuel moyen des pensions de droit direct entrées en paiement pour inv
 | › Hommes |  |  |  |  | 6 | 1 470 | 0 | 0 | 6 | 1 470 |
 | › Femmes |  |  |  |  | 3 | 1 096 | 2 | 1 644 | 5 | 1 315 |
 
-Sources : DGFiP - Service des retraites de l'État et CNRACL (1)PensionsattribuéesauxtitulairesdelaFPTetFPH dontladuréehebdomadairedetravailestd'auminimum28heures Lesmédecinshos italiers uirelèventduréime énéraletdel'Ircantec nesont
+- **Source** : DGFiP - Service des retraites de l'État et CNRACL (1)PensionsattribuéesauxtitulairesdelaFPTetFPH dontladuréehebdomadairedetravailestd'auminimum28heures Lesmédecinshos italiers uirelèventduréime énéraletdel'Ircantec nesont
 <!-- /tableau -->
 
 pas pris en compte. (2) Montant moyen de pension y compris accessoires.
@@ -9402,10 +9340,8 @@ pas pris en compte. (2) Montant moyen de pension y compris accessoires.
 
 ##### TABLEAU N°B-18
 
-##### Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2017 selon le grade et le sexe (hors pensions d'invalidité)
-
 <!-- tableau id=p224-t159 pages=224 -->
-Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2017 selon le grade et le sexe (hors pensions d'invalidité)
+- **Titre** : Montant mensuel moyen des pensions militaires de droit direct entrées en paiement en 2017 selon le grade et le sexe (hors pensions d'invalidité)
 
 | Ensemble Officiers généraux Officiers supérieurs Officiers subalternes | Pensions militaires Avantage Pension totale principal moyen Effectif moyenne (en (en euros par euros par mois) mois) 9 802 1 763 1 813 59 4 263 4 451 878 2 994 3 146 474 2 504 2 589 | Pensions militaires Avantage Pension totale principal moyen Effectif moyenne (en (en euros par euros par mois) mois) 9 802 1 763 1 813 59 4 263 4 451 878 2 994 3 146 474 2 504 2 589 | Pensions militaires Avantage Pension totale principal moyen Effectif moyenne (en (en euros par euros par mois) mois) 9 802 1 763 1 813 59 4 263 4 451 878 2 994 3 146 474 2 504 2 589 |
 | --- | --- | --- | --- |
@@ -9429,10 +9365,8 @@ Montant mensuel moyen des pensions militaires de droit direct entrées en paieme
 
 ##### TABLEAU N°B-19
 
-##### Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2017 selon le grade et le sexe
-
 <!-- tableau id=p224-t495 pages=224 -->
-Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2017 selon le grade et le sexe
+- **Titre** : Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2017 selon le grade et le sexe
 
 | Ensemble | Effectif 1 689 | Pensions militaires Avantage principal moyen (en euros par mois) 415 | Pension totale moyenne (en euros par mois) 419 |
 | --- | --- | --- | --- |
@@ -9452,7 +9386,7 @@ Montant mensuel moyen des pensions militaires de droit direct entrées en paieme
 | Sous-officiers | 99 | 666 | 668 |
 | Caporaux et soldats | 148 | 271 | 273 |
 
-Source : DGFiP - Service des retraites de l'État.
+- **Source** : DGFiP - Service des retraites de l'État.
 <!-- /tableau -->
 
 n.s. : non significatif
@@ -9462,10 +9396,8 @@ n.s. : non significatif
 
 ##### TABLEAU N°B-20
 
-##### Répartition par décile des montants mensuels de pension (avantage principal) de droit direct entrés en paiement en 2017 hors pensions d'invalidité
-
 <!-- tableau id=p225-t160 pages=225 -->
-Répartition par décile des montants mensuels de pension (avantage principal) de droit direct entrés en paiement en 2017 hors pensions d'invalidité
+- **Titre** : Répartition par décile des montants mensuels de pension (avantage principal) de droit direct entrés en paiement en 2017 hors pensions d'invalidité
 
 | Effectifs | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 43 499 18 800 24 699 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 43 499 18 800 24 699 | Pensions civiles de la FPE hors La Poste et Orange total Hommes Femmes 43 499 18 800 24 699 | Ensemble des pensions civiles de la FPE total Hommes Femmes 56 093 26 808 29 285 | Ensemble des pensions civiles de la FPE total Hommes Femmes 56 093 26 808 29 285 | Ensemble des pensions civiles de la FPE total Hommes Femmes 56 093 26 808 29 285 | Pensions militaires de la FPE total Hommes Femmes 9 802 8 833 969 | Pensions militaires de la FPE total Hommes Femmes 9 802 8 833 969 | Pensions militaires de la FPE total Hommes Femmes 9 802 8 833 969 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 36 790 17 315 19 475 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 36 790 17 315 19 475 | Pensions de la FPT (CNRACL) (1) total Hommes Femmes 36 790 17 315 19 475 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 23 652 5 224 18 428 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 23 652 5 224 18 428 | Pensions de la FPH (CNRACL) (1) total Hommes Femmes 23 652 5 224 18 428 | Ensemble des pensions de la CNRACL total Hommes Femmes 60 442 22 539 37 903 | Ensemble des pensions de la CNRACL total Hommes Femmes 60 442 22 539 37 903 | Ensemble des pensions de la CNRACL total Hommes Femmes 60 442 22 539 37 903 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9479,17 +9411,15 @@ Répartition par décile des montants mensuels de pension (avantage principal) d
 | 8e décile | 2 838 | 2 997 | 2 757 | 2 747 | 2 809 | 2 680 | 2 350 | 2 436 | 1 988 | 1 771 | 1 823 | 1 735 | 1 947 | 1 934 | 1 950 | 1 871 | 1 865 | 1 874 |
 | 9e décile | 3 298 | 3 526 | 3 012 | 3 098 | 3 335 | 2 951 | 2 728 | 2 763 | 2 184 | 2 124 | 2 176 | 2 091 | 2 145 | 2 239 | 2 134 | 2 136 | 2 190 | 2 115 |
 
-Sources : DGFiP - Service des retraites de l'État et CNRACL.
+- **Source** : DGFiP - Service des retraites de l'État et CNRACL.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec, ne sont pas pris en compte. .
 
 ##### TABLEAU N°B-21
 
-##### Proportion des pensions de droit direct entrées en paiement portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL, de 2007 à 2017
-
 <!-- tableau id=p225-t483 pages=225 -->
-Proportion des pensions de droit direct entrées en paiement portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL, de 2007 à 2017
+- **Titre** : Proportion des pensions de droit direct entrées en paiement portées au minimum garanti parmi les pensions civiles et militaires de l'État, du FSPOEIE et de la CNRACL, de 2007 à 2017
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9507,10 +9437,8 @@ Proportion des pensions de droit direct entrées en paiement portées au minimum
 
 ##### TABLEAU N°B-22
 
-##### Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2017
-
 <!-- tableau id=p226-t171 pages=226 -->
-Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2017
+- **Titre** : Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2017
 
 | Pour les pensions de droits directs | + | Pensions civiles de la FPE hors La Poste et Orange | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9530,7 +9458,7 @@ Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les
 | › bonifications ne relevant pas de l'article L12 du CPCMR (2) | bénéficiaires | 3 291 | 3 291 | 235 |  |  |
 | › | durée moyenne | 19,5 | 19,5 | 5,3 |  |  |
 
-Sources : DGFiP - Service des retraites de l'État, CNRACL. (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL. (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont
 <!-- /tableau -->
 
 pas pris en compte. (2) Dans la FPE, attribuées aux policiers, agents de l'administration pénitentiaire, agents des douanes, ingénieurs du contrôle aérien. Pour les militaires : il s'agit des bénéfices d'étude dont bénéficient les officiers (les données ne concernent pas la rémunération des pensions afférentes au grade supérieur prévue à l'article 36 de la loi n° 2013-1168 du 18 décembre 2013 modifiée). NB : Les durées moyennes sont celles des seuls bénéficiaires, et sont exprimées en trimestres. Au sein de l'effectif de droit direct du régime, une personne peut avoir aucune, une ou plusieurs bonifications. n.s. : non significatif
@@ -9542,10 +9470,8 @@ pas pris en compte. (2) Dans la FPE, attribuées aux policiers, agents de l'admi
 
 ##### TABLEAUX N°C-1 ET N°C-1BIS
 
-##### Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2012 et 2017, hors invalidité
-
 <!-- tableau id=p227-t205 pages=227 -->
-Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2012 et 2017, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique d’État, entre 2012 et 2017, hors invalidité
 
 | Effectifs | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 2 253 1 847 1 882 1 678 1 553 2 097 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 2 253 1 847 1 882 1 678 1 553 2 097 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 2 253 1 847 1 882 1 678 1 553 2 097 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 2 253 1 847 1 882 1 678 1 553 2 097 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 2 253 1 847 1 882 1 678 1 553 2 097 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 2 253 1 847 1 882 1 678 1 553 2 097 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 150 199 231 239 319 390 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 150 199 231 239 319 390 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 150 199 231 239 319 390 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 150 199 231 239 319 390 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 150 199 231 239 319 390 | départs pour motifs familiaux hors parents de trois enfants (1) flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 150 199 231 239 319 390 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9615,9 +9541,9 @@ Ventilation des flux de départs anticipés, par motif et par âge, dans la fonc
 | › 59 | 439 | 496 | 63 | 58 | 33 | 30 | 802 | 1005 | 1232 | 1572 | 2145 | 2653 |
 | › 60 | 2364 | 5680 | 6951 | 6574 | 6849 | 7095 | 515 | 708 | 1091 | 1317 | 1460 | 2003 |
 | › 61 |  |  | 260 | 881 | 1733 | 2490 |  |  | 105 | 346 | 530 | 897 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ces tableaux présentent l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit leur catégorie, sédentaire ou actif. (1) Les départs pour autres motifs comprennent :
+- **Source** : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ces tableaux présentent l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit leur catégorie, sédentaire ou actif. (1) Les départs pour autres motifs comprennent :
+<!-- /tableau -->
 
 - les départs pour conjoint invalide, - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité (ces deux premiers motifs sont des départs pour motifs familiaux), - les départs pour handicap."
 
@@ -9626,10 +9552,8 @@ Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs
 
 ##### TABLEAU N°C-2
 
-##### Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique d’État, entre 2012 et 2017, hors invalidité
-
 <!-- tableau id=p229-t160 pages=229 -->
-Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique d’État, entre 2012 et 2017, hors invalidité
+- **Titre** : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique d’État, entre 2012 et 2017, hors invalidité
 
 |  | départs anticipés pour parents › flux 2012 | départs anticipés pour parents › flux 2013 | départs anticipés pour parents › flux 2014 | départs anticipés pour parents › flux 2015 | départs anticipés pour parents › flux 2016 | départs anticipés pour parents › flux 2017 | départs pour motifs familiaux hors parents de 3 enfants › flux 2012 | départs pour motifs familiaux hors parents de 3 enfants › flux 2013 | départs pour motifs familiaux hors parents de 3 enfants › flux 2014 | départs pour motifs familiaux hors parents de 3 enfants › flux 2015 | départs pour motifs familiaux hors parents de 3 enfants › flux 2016 | départs pour motifs familiaux hors parents de 3 enfants › flux 2017 | départs anticipés pour carrière longue › flux 2012 | départs anticipés pour carrière longue › flux 2013 | départs anticipés pour carrière longue › flux 2014 | départs anticipés pour carrière longue › flux 2015 | départs anticipés pour carrière longue › flux 2016 | départs anticipés pour carrière longue › flux 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9643,16 +9567,14 @@ Ventilation des départs anticipés, par motif, catégorie statutaire et durée 
 | › 150 trim. | 1 797 | 1 416 | 1 335 | 1 130 | 863 | 812 | 2 | 1 | 3 | 1 | 74 | 103 | 6 | 17 | 16 | 11 | 7 | 7 |
 | › 151 à 160 trim. | 177 | 173 | 183 | 184 | 122 | 115 | 20 | 16 | 4 | 1 | 17 | 27 | 3 | 1 | 0 | 0 | 0 | 0 |
 | › >160 trim. | 279 | 258 | 364 | 364 | 568 | 1 170 | 128 | 182 | 224 | 237 | 228 | 260 | 2 900 | 6 250 | 7 298 | 7 522 | 8 617 | 9 615 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie, sédentaire ou actif.
+- **Source** : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie, sédentaire ou actif.
+<!-- /tableau -->
 
 ##### TABLEAU N°C-3
 
-##### Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPE, entre 2012 et 2017, hors invalidité
-
 <!-- tableau id=p229-t416 pages=229 -->
-Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPE, entre 2012 et 2017, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPE, entre 2012 et 2017, hors invalidité
 
 |  | flux 2012 | flux 2013 | flux 2014 | flux 2015 | flux 2015 | flux 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9667,19 +9589,17 @@ Ventilation des flux de départs anticipés en fonction de caractéristiques à 
 | › Montant moyen de la pension (euros par mois) | 1 854 | 1 836 | 1 859 | 1 895 | 1 939 | 2 015 |
 | › Montant moyen de de la pension (euros par mois) pour les autres départs | 2 333 | 2 295 | 2 308 | 2 309 | 2 297 | 2 277 |
 | 'É |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie, sédentaire ou actif. (1) Durée de services hors bonifications. (2) Hors pensions portées au minimum garanti.
+- **Source** : DGFiP - Service des retraites de l'État. Champ : Ensemble des départs anticipés par rapport à l'âge légal de départ à la retraite, hors départs anticipés pour invalidité. NB : Ce tableau présente l'effectif des personnes dont l'âge de départ est inférieur à l'âge légal des sédentaires, quelque soit sa catégorie, sédentaire ou actif. (1) Durée de services hors bonifications. (2) Hors pensions portées au minimum garanti.
+<!-- /tableau -->
 
 <!-- p. 230 -->
 <!-- entete-page: 230 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2019 -->
 
 ##### TABLEAU N°C-4
 
-##### Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique territoriale, entre 2012 et 2017, hors invalidité (1)
-
 <!-- tableau id=p230-t160 pages=230 -->
-Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique territoriale, entre 2012 et 2017, hors invalidité (1)
+- **Titre** : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique territoriale, entre 2012 et 2017, hors invalidité (1)
 
 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 135 2 122 1 964 1 830 778 992 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 135 2 122 1 964 1 830 778 992 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 135 2 122 1 964 1 830 778 992 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 135 2 122 1 964 1 830 778 992 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 135 2 122 1 964 1 830 778 992 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 135 2 122 1 964 1 830 778 992 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 135 2 122 1 964 1 830 778 992 Âge à l’entrée en jouissance de la pension | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 291 310 357 350 310 160 | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 291 310 357 350 310 160 | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 291 310 357 350 310 160 | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 291 310 357 350 310 160 | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 291 310 357 350 310 160 |  | flux 2012 3 973 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 7 685 10 410 11 945 10 669 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 7 685 10 410 11 945 10 669 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 7 685 10 410 11 945 10 669 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 7 685 10 410 11 945 10 669 | flux 2017 12 229 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9721,9 +9641,9 @@ Ventilation des flux de départs anticipés, par motif et par âge, dans la fonc
 | › 69 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 70 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › 71 |  |  |  | 1 |  |  |  |  | 1 |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) A partir de 2016, seuls sont retenus les départs anticipés avant l’âge légal, tandis que de 2011 à 2015, l'ensemble des personnes faisant valoir un motif de départ anticipé, même au-delà de l'âge légal, était pris en compte.
 
@@ -9732,10 +9652,8 @@ Source : CNRACL Champ : Ensemble des départs anticipés, hors départs pour inv
 
 ##### TABLEAU N°C-5
 
-##### Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique territoriale, entre 2012 et 2017, hors invalidité
-
 <!-- tableau id=p231-t160 pages=231 -->
-Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique territoriale, entre 2012 et 2017, hors invalidité
+- **Titre** : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique territoriale, entre 2012 et 2017, hors invalidité
 
 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | flux 2012 | départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 | départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 | départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 | départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 | flux 2017 | flux 2012 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 | flux 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9747,18 +9665,16 @@ Ventilation des départs anticipés, par motif, catégorie statutaire et durée 
 | 150 trim. | 1 160 | 1 025 | 965 | 859 | 202 | 87 | 59 | 52 | 66 | 52 | 37 | 33 | 0 | 0 | 0 | 0 | 0 | 0 |
 | 151 à 160 trim. | 658 | 651 | 557 | 498 | 83 | 48 | 62 | 49 | 38 | 38 | 21 | 17 | 27 | 4 | 0 | 0 | 0 | 0 |
 | >160 trim. | 317 | 446 | 442 | 473 | 493 | 857 | 170 | 209 | 253 | 260 | 252 | 110 | 3 946 | 7 681 | 10 410 | 11 945 | 10 669 | 12 229 |
-<!-- /tableau -->
 
-Source : CNRACL (1) Pour la CNRACL, la catégorie hiérarchique A+ n’existe pas en tant que telle, elle est identifiée à partir d’une liste transmise par la DGAFP. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL (1) Pour la CNRACL, la catégorie hiérarchique A+ n’existe pas en tant que telle, elle est identifiée à partir d’une liste transmise par la DGAFP. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité.
 
 ##### TABLEAU N°C-6
 
-##### Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPT, entre 2012 et 2017, hors invalidité
-
 <!-- tableau id=p231-t392 pages=231 -->
-Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPT, entre 2012 et 2017, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPT, entre 2012 et 2017, hors invalidité
 
 |  | flux 2012 | flux 2013 | flux 2014 | flux 2015 | flux 2016 | flux 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9772,9 +9688,9 @@ Ventilation des flux de départs anticipés en fonction de caractéristiques à 
 | › Proportion des pensions portées au minimum garanti parmi les autres départs | 26,5% | 27,3% | 26,9% | 26,2% | 17,3% | 14,8% |
 | › Montant moyen de la pension (euros par an) | 14 408 | 14 891 | 15 603 | 15 724 | 15 131 | 15 597 |
 | › Montant moyen de la pension (euros par an) pour les autres départs | 15 481 | 15 309 | 15 639 | 15 498 | 18 674 | 19 381 |
-<!-- /tableau -->
 
-Source : CNRACL. En euros courants. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL. En euros courants. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) Durée de services hors bonifications.
 
@@ -9783,10 +9699,8 @@ Source : CNRACL. En euros courants. Champ : Ensemble des départs anticipés, ho
 
 ##### TABLEAU N°C-7
 
-##### Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique hospitalière, entre 2011 et 2016, hors invalidité (1)
-
 <!-- tableau id=p232-t160 pages=232 -->
-Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique hospitalière, entre 2011 et 2016, hors invalidité (1)
+- **Titre** : Ventilation des flux de départs anticipés, par motif et par âge, dans la fonction publique hospitalière, entre 2011 et 2016, hors invalidité (1)
 
 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 389 2 357 2 269 2 026 1 613 1 910 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 389 2 357 2 269 2 026 1 613 1 910 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 389 2 357 2 269 2 026 1 613 1 910 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 389 2 357 2 269 2 026 1 613 1 910 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 389 2 357 2 269 2 026 1 613 1 910 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 389 2 357 2 269 2 026 1 613 1 910 Âge à l’entrée en jouissance de la pension | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Effectifs 2 389 2 357 2 269 2 026 1 613 1 910 Âge à l’entrée en jouissance de la pension | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 197 177 219 184 184 117 | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 197 177 219 184 184 117 | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 197 177 219 184 184 117 | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 197 177 219 184 184 117 | départs pour motifs familiaux hors parents de 3 enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 197 177 219 184 184 117 |  | flux 2012 1 192 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 2 350 3 203 3 555 3 241 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 2 350 3 203 3 555 3 241 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 2 350 3 203 3 555 3 241 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 2 350 3 203 3 555 3 241 | flux 2017 3 623 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9826,9 +9740,9 @@ Ventilation des flux de départs anticipés, par motif et par âge, dans la fonc
 | › 67 | 2 | 2 | 1 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › 68 |  | 1 | 1 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 69 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) A partir de 2016, seuls sont retenus les départs anticipés avant l’âge légal, tandis que de 2011 à 2015, l'ensemble des personnes faisant valoir un motif de départ anticipé, même au-delà de l'âge légal, était pris en compte.
 
@@ -9837,10 +9751,8 @@ Source : CNRACL Champ : Ensemble des départs anticipés, hors départs pour inv
 
 ##### TABLEAU N°C-8
 
-##### Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique hospitalière, entre 2012 et 2017, hors invalidité
-
 <!-- tableau id=p233-t160 pages=233 -->
-Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique hospitalière, entre 2012 et 2017, hors invalidité
+- **Titre** : Ventilation des départs anticipés, par motif, catégorie statutaire et durée d'assurance, dans la fonction publique hospitalière, entre 2012 et 2017, hors invalidité
 
 | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | départs anticipés pour parents de trois enfants flux 2012 flux 2013 flux 2014 flux 2015 flux 2016 flux 2017 Catégorie statutaire | flux 2012 | départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 | départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 | départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 | départs pour motifs familiaux hors parents de 3 enfants flux 2013 flux 2014 flux 2015 flux 2016 | flux 2017 | flux 2012 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 | départs anticipés pour carrière longue flux 2013 flux 2014 flux 2015 flux 2016 | flux 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9852,18 +9764,16 @@ Ventilation des départs anticipés, par motif, catégorie statutaire et durée 
 | 150 trim. | 1 749 | 1 689 | 1 585 | 1 448 | 1 100 | 1 149 | 88 | 70 | 72 | 57 | 55 | 49 |  |  |  |  |  |  |
 | 151 à 160 trim. | 377 | 316 | 316 | 301 | 163 | 199 | 35 | 29 | 43 | 32 | 18 | 21 | 8 | 2 |  |  |  |  |
 | >160 trim. | 263 | 352 | 368 | 277 | 350 | 562 | 74 | 78 | 104 | 95 | 111 | 47 | 1 184 | 2 348 | 3 203 | 3 555 | 3 241 | 3 623 |
-<!-- /tableau -->
 
-Source : CNRACL (1) Pour la CNRACL, la catégorie hiérarchique A+ n’existe pas en tant que telle, elle est identifiée à partir d’une liste transmise par la DGAFP. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL (1) Pour la CNRACL, la catégorie hiérarchique A+ n’existe pas en tant que telle, elle est identifiée à partir d’une liste transmise par la DGAFP. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité.
 
 ##### TABLEAU N°C-9
 
-##### Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2012 et 2017, hors invalidité
-
 <!-- tableau id=p233-t388 pages=233 -->
-Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2012 et 2017, hors invalidité
+- **Titre** : Ventilation des flux de départs anticipés en fonction de caractéristiques à la liquidation dans la FPH, entre 2012 et 2017, hors invalidité
 
 |  | flux 2012 | flux 2013 | flux 2014 | flux 2015 | flux 2016 | flux 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9877,9 +9787,9 @@ Ventilation des flux de départs anticipés en fonction de caractéristiques à 
 | › Proportion des pensions portées au minimum garanti parmi les autres départs | 14,2% | 13,9% | 15,9% | 16,1% | 14,5% | 13,3% |
 | › Montant moyen de de la pension (euros par an) | 17 279 | 17 760 | 18 143 | 18 570 | 18 488 | 19 019 |
 | › Montant moyen de de la pension (euros par an) pour les autres départs | 18 247 | 18 156 | 18 176 | 18 241 | 18 253 | 18 807 |
-<!-- /tableau -->
 
-Source : CNRACL En euros courants. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+- **Source** : CNRACL En euros courants. Champ : Ensemble des départs anticipés, hors départs pour invalidité. Les départs pour motifs familiaux hors parents de 3 enfants comprennent :
+<!-- /tableau -->
 
 - les départs pour handicap - les départs pour conjoint invalide - les départs pour enfant âgé de plus d'un an et atteint d'une invalidité. (1) Durée de services hors bonifications.
 
@@ -9890,10 +9800,8 @@ Source : CNRACL En euros courants. Champ : Ensemble des départs anticipés, hor
 
 ##### TABLEAU N°D-1
 
-##### Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
-
 <!-- tableau id=p234-t206 pages=234 -->
-Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
+- **Titre** : Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
 
 |  | régime des PCMR de la fonction Publique d'État › Pensions civiles et ATI › Montant en M€ | régime des PCMR de la fonction Publique d'État › Pensions civiles et ATI › Progression annuelle en % | régime des PCMR de la fonction Publique d'État › Pensions militaires › Montant en M€ | régime des PCMR de la fonction Publique d'État › Pensions militaires › Progression annuelle en % | régime des PCMR de la fonction Publique d'État › Ensemble › Dépenses de pensions en M€ | régime des PCMR de la fonction Publique d'État › Ensemble › Progression annuelle en % | régime des PCMR de la fonction Publique d'État › Ensemble › Poids de la contrib. de l'État dans le BG (2) | régime des ouvriers d'État › Pensions › Montant en M€ | régime des ouvriers d'État › Pensions › Progression annuelle en % | régime des ouvriers d'État › Cotisations salariales et employeurs › Montant en M€ | régime des ouvriers d'État › Cotisations salariales et employeurs › Progression annuelle en % | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Pensions › Montant en M€ | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Pensions › Progression annuelle en % | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Cotisations salariales et employeurs › Montant en M€ | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Cotisations salariales et employeurs › Progression annuelle en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9928,7 +9836,7 @@ Dépenses de pension et recettes de cotisations des régimes des trois versants 
 | › évolution 2017/1990 |  | \+247,1% |  | \+71,2% |  | \+192,4% |  |  | \+75,4% |  | \+46,5% |  | \+433,5% |  | \+288,5% |
 | › en moyenne annuelle |  | \+4,7% |  | \+2,0% |  | \+4,1% |  |  | \+2,1% |  | \+1,4% |  | \+6,4% |  | \+5,2% |
 
-Sources : DGFiP - Service des retraites de l'Etat (ACCT jusqu’en 2005, INDIA-LOLF 2006-2011, Chorus depuis 2012) ; CNRACL et FSPOEIE.
+- **Source** : DGFiP - Service des retraites de l'Etat (ACCT jusqu’en 2005, INDIA-LOLF 2006-2011, Chorus depuis 2012) ; CNRACL et FSPOEIE.
 <!-- /tableau -->
 
 (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Poids des dépenses de pension prises en charge par l'État, au sein des dépenses du budget général nettes des remboursements et dégrèvements (données d'exécution). Depuis 2006, ce poids est limité à la contribution de l'État au CAS Pensions.
@@ -9938,10 +9846,8 @@ Sources : DGFiP - Service des retraites de l'Etat (ACCT jusqu’en 2005, INDIA-L
 
 ##### TABLEAU N°D-2
 
-##### Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
-
 <!-- tableau id=p235-t160 pages=235 -->
-Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
+- **Titre** : Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l'État, de la CNRACL et des ouvriers d'État
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9958,9 +9864,9 @@ Taux de cotisation relatifs aux régimes des pensions civiles et militaires de l
 | 3 / Régime de la CNRACL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Taux de cotisation salarié (1) | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 7,85 % | 8,12 % | 8,41 % | 8,76 % | 9,14 % | 9,54 % | 9,94 % | 10,29 % |
 | › Taux de cotisation employeur (6) | 25,60 % | 26,10 % | 26,10 % | 26,50 % | 26,90 % | 27,30 % | 27,30 % | 27,30 % | 27,30 % | 27,30 % | 27,30 % | 27,30 % | 27,32 % | 28,85 % | 30,40 % | 30,50 % | 30,60 % | 30,65 % |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) En 2012, le taux de cotisation salarié a été de 8,39 % de janvier à octobre et de 8,49 % en novembre et décembre. (2) Les taux de contribution relatifs aux pensions de retraite des fonctionnaires civils de l'Etat et aux militaires sont calculés de manière à respecter les contraintes d'équilibre financier du programme 741 du CAS Pensions (3) En 2009 (respectivement en 2013), le taux de contribution des ministères a été de 60,14 % (resp. 74,28 %) de janvier à novembre et de 40,14 % (resp. 44,28 %) en décembre. (4) ATI : allocation temporaire d'invalidité. Cotisation s'appliquant pour les personnels civils des ministères et les personnels des EP pour lesquels le risque AT-MP n'est aps couvert par le régime général. (5) En 2012, le taux de cotisation employeur a été de 33,0 % de janvier à octobre et de 33,23 % en novembre et décembre. La subvention d'équilibre n'est pas incluse. (6) En 2012, le taux de cotisation employeur a été de 27,30 % de janvier à octobre et de 27,40 % en novembre et décembre.
+- **Source** : DGFiP - Service des retraites de l'État ; CNRACL. (1) En 2012, le taux de cotisation salarié a été de 8,39 % de janvier à octobre et de 8,49 % en novembre et décembre. (2) Les taux de contribution relatifs aux pensions de retraite des fonctionnaires civils de l'Etat et aux militaires sont calculés de manière à respecter les contraintes d'équilibre financier du programme 741 du CAS Pensions (3) En 2009 (respectivement en 2013), le taux de contribution des ministères a été de 60,14 % (resp. 74,28 %) de janvier à novembre et de 40,14 % (resp. 44,28 %) en décembre. (4) ATI : allocation temporaire d'invalidité. Cotisation s'appliquant pour les personnels civils des ministères et les personnels des EP pour lesquels le risque AT-MP n'est aps couvert par le régime général. (5) En 2012, le taux de cotisation employeur a été de 33,0 % de janvier à octobre et de 33,23 % en novembre et décembre. La subvention d'équilibre n'est pas incluse. (6) En 2012, le taux de cotisation employeur a été de 27,30 % de janvier à octobre et de 27,40 % en novembre et décembre.
+<!-- /tableau -->
 
 ##### TABLEAU N°D-3
 
@@ -9968,10 +9874,8 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) En 2012, le tau
 
 ##### et au titre des allocations temporaires d'invalidité (ATI)
 
-##### (programme 741 du compte d'affectation spéciale Pensions)
-
 <!-- tableau id=p235-t437 pages=235 -->
-(programme 741 du compte d'affectation spéciale Pensions)
+- **Titre** : (programme 741 du compte d'affectation spéciale Pensions)
 
 | Dépenses (en millions d'euros) Pensions civiles (1) | 2007 31 171 | 2008 32 966 | 2009 34 577 | 2010 35 903 | 2011 37 747 | 2012 39 328 | 2013 40 501 | 2014 41 268 | 2015 41 835 | 2016 42 404 | 2017 43 016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9991,19 +9895,17 @@ Sources : DGFiP - Service des retraites de l'État ; CNRACL. (1) En 2012, le tau
 | › Transfert reçu de la CNRACL : neutralisation de la décentralisation | - | - | - | 434 | 641 | 543 | 534 | 581 | 573 | 580 | 568 |
 | › Autres recettes (dont subventions) (3) | 409 | 450 | 593 | 657 | 476 | 358 | 19 | 28 | 32 | 23 | 24 |
 | Total recettes | 40 992 | 43 733 | 45 268 | 46 713 | 48 201 | 49 861 | 51 540 | 52 785 | 53 301 | 53 908 | 55 875 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État et direction du Budget. (1) Y compris les pensions des retraités de La Poste et Orange. (2) Hors régularisation de l'échéance de décembre 2005. (3) Y compris cotisations salariales des agents de La Poste jusqu'en 2009 et y compris contributions exceptionnelles. (4) Y compris 1 milliard d'euros de fond de roulement en 2006. NB : les dépenses et recettes du CAS Pensions de 2006 à 2010 ont été reventilées selon la nouvelle nomenclature adoptée pour l'exercice 2011.
+- **Source** : DGFiP - Service des retraites de l'État et direction du Budget. (1) Y compris les pensions des retraités de La Poste et Orange. (2) Hors régularisation de l'échéance de décembre 2005. (3) Y compris cotisations salariales des agents de La Poste jusqu'en 2009 et y compris contributions exceptionnelles. (4) Y compris 1 milliard d'euros de fond de roulement en 2006. NB : les dépenses et recettes du CAS Pensions de 2006 à 2010 ont été reventilées selon la nouvelle nomenclature adoptée pour l'exercice 2011.
+<!-- /tableau -->
 
 <!-- p. 236 -->
 <!-- entete-page: 236 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2019 -->
 
 ##### TABLEAU N°D-4
 
-##### Compte de résultat simplifié de la CNRACL
-
 <!-- tableau id=p236-t148 pages=236 -->
-Compte de résultat simplifié de la CNRACL
+- **Titre** : Compte de résultat simplifié de la CNRACL
 
 | Charges (en millions d'euros) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10026,7 +9928,7 @@ Compte de résultat simplifié de la CNRACL
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | Résultat de l'exercice (en millions d'euros) | 464,8 | 320,2 | 26,1 | -490,8 | -375,1 | -14,3 | -105,0 | 432,4 | 296,3 | 274,1 | 15,3 |
 
-Sources:CNRACL
+- **Source** : CNRACL
 <!-- /tableau -->
 
 (1) Le produit exceptionnel de 690 M€ en 2012 correspond au transfert d’une partie des réserves de l’ATIACL pour 450 M€ et du FCCPA pour 240 M€ (ATIACL : Allocation Temporaire d’Invalidité des Agents des Collectivités Locales, FCCPA : Fonds de Compensation de la Cessation Progressive d’Activité des agents des collectivités locales).
@@ -10036,10 +9938,8 @@ Sources:CNRACL
 
 ##### TABLEAU N°D-5
 
-##### Évolution démographique de la branche des pensions civiles de l'État, de la CNRACL et du FSPOEIE
-
 <!-- tableau id=p237-t148 pages=237 -->
-Évolution démographique de la branche des pensions civiles de l'État, de la CNRACL et du FSPOEIE
+- **Titre** : Évolution démographique de la branche des pensions civiles de l'État, de la CNRACL et du FSPOEIE
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10075,9 +9975,9 @@ Sources:CNRACL
 | › en moyenne annuelle |  | \+2,6% |  | -4,7% | -0,3% |  |  | \+2,2% | \+0,7% | \+4,2% | \+4,6% |  |
 | › évolution -15,3% 2017/2007 |  | \+20,2% |  | -50,3% | -7,0% |  |  | \+19,3% | \+2,6% | \+52,0% | \+43,2% |  |
 | › en moyenne annuelle | -1,7% | \+1,9% |  | -6,7% | -0,7% |  |  | \+1,8% | \+0,3% | \+4,3% | \+3,7% |  |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'Etat  ; CNRACL et FSPOEIE. (1) Y compris pensionnés La Poste et Orange, et hors bénéficiaires d'une ATI seule. (2) Le ratio démographique est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs et de droits dérivés en moyenne annuelle, sauf pour les pensions civiles de l'État où il est calculé sur les données au 31 décembre. (3) Concernant 2017, l’effectif des cotisants est provisoire, l’ensemble des déclarations individuelles n’ayant pas encore été traité à l’heure où est réalisé ce tableau. (4) Les pensions en « état d’avances » du FSPOEIE sont des pensions dont le dossier est en cours. Les éléments de calcul sont provisoires, mais pour ne pas pénaliser le retraité, une avance sur pension est effectuée. Les données ne sont disponibles qu'à partir de 2004. (5) Pour la CNRACL et le FSPOEIE : à partir de l'année 2010, il a été procédé à un changement de méthode pour déterminer le nombre des cotisants. Il est désormais obtenu grâce aux déclarations individuelles de cotisations transmises par les employeurs.
+- **Source** : DGFiP - Service des retraites de l'Etat ; CNRACL et FSPOEIE. (1) Y compris pensionnés La Poste et Orange, et hors bénéficiaires d'une ATI seule. (2) Le ratio démographique est le rapport entre le nombre de cotisants et le nombre de pensionnés de droits directs et de droits dérivés en moyenne annuelle, sauf pour les pensions civiles de l'État où il est calculé sur les données au 31 décembre. (3) Concernant 2017, l’effectif des cotisants est provisoire, l’ensemble des déclarations individuelles n’ayant pas encore été traité à l’heure où est réalisé ce tableau. (4) Les pensions en « état d’avances » du FSPOEIE sont des pensions dont le dossier est en cours. Les éléments de calcul sont provisoires, mais pour ne pas pénaliser le retraité, une avance sur pension est effectuée. Les données ne sont disponibles qu'à partir de 2004. (5) Pour la CNRACL et le FSPOEIE : à partir de l'année 2010, il a été procédé à un changement de méthode pour déterminer le nombre des cotisants. Il est désormais obtenu grâce aux déclarations individuelles de cotisations transmises par les employeurs.
+<!-- /tableau -->
 
 <!-- p. 238 -->
 <!-- entete-page: 238 Rapport sur les pensions de retraite de la fonction publique ANNEXES PLF 2019 -->

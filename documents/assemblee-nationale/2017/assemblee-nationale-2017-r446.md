@@ -1925,7 +1925,7 @@ En application de la section 3 du chapitre Ier du titre VIII du livre III du cod
 Pour rémunérer cette prestation, le régime général verse des remises de gestion aux mutuelles délégataires (54 millions d’euros en 2016) comme l’illustre le tableau ci-dessous :
 
 <!-- tableau id=p100-t191 pages=100 -->
-GESTION DE LA SÉCURITÉ SOCIALE ÉTUDIANTE PAR LES MUTUELLES DÉLÉGATAIRES
+- **Titre** : GESTION DE LA SÉCURITÉ SOCIALE ÉTUDIANTE PAR LES MUTUELLES DÉLÉGATAIRES
 
 | 2016 | Effectifs | Prestations versées | Remises de gestion | Remise de gestion unitaire |
 | --- | --- | --- | --- | --- |
@@ -1942,9 +1942,9 @@ GESTION DE LA SÉCURITÉ SOCIALE ÉTUDIANTE PAR LES MUTUELLES DÉLÉGATAIRES
 | VITTAVI | 99 469 | 32 156 798 € | 4 675 043 € | 47,00 € |
 | Total SMER (**) | 1 013 334 | --- | 47 626 698 € | 47,00 € |
 | Total SMER + LMDE | 1 820 434 | --- | 53 922 078 € | 29,62 € |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale. * LMDE : La Mutuelle des Étudiants. ** SMER : Sociétés mutualistes étudiantes régionales.
+- **Source** : direction de la sécurité sociale. * LMDE : La Mutuelle des Étudiants. ** SMER : Sociétés mutualistes étudiantes régionales.
+<!-- /tableau -->
 
 De manière générale, les étudiants sont aujourd’hui peu satisfaits de leur couverture santé de base telle qu’elle est assurée par les mutuelles étudiantes. Retards d’affiliation, difficultés à obtenir une carte vitale, remboursements tardifs, tous ces facteurs peuvent amener un nombre significatif d’étudiants à renoncer à certains soins.
 
@@ -2862,7 +2862,7 @@ Scolaire (DGESCO) – M. Jean-Marc Huart, directeur général
 ANNEXE N° 2 : LISTE DES TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS
 
 <!-- tableau id=p141-t165 pages=141 -->
-À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
+- **Titre** : À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
 
 | Projet de loi › Article › Premier | Dispositions en vigueur modifiées › Codes et lois › Code de l'éducation | Dispositions en vigueur modifiées › Numéro d'article › L621-3 › L650-1 › L612-3-2 [nouveau] |
 | --- | --- | --- |

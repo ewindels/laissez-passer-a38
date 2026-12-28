@@ -432,10 +432,8 @@ Chapitre IV – Investissement 2 854 050,19 €
 
 ## ANALYSE DES DÉPENSES PAR CHAPITRE
 
-## Chapitre I : Membres
-
 <!-- tableau id=p020-t530 pages=20 -->
-Chapitre I : Membres
+- **Titre** : Chapitre I : Membres
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -444,10 +442,8 @@ Chapitre I : Membres
 
 Les dépenses (traitements + frais de mission) sont inférieures à la prévision budgétaire.
 
-## Chapitre II : Personnels
-
 <!-- tableau id=p020-t629 pages=20 -->
-Chapitre II : Personnels
+- **Titre** : Chapitre II : Personnels
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -456,10 +452,8 @@ Chapitre II : Personnels
 
 Les dépenses sont inférieures à la prévision.
 
-## Chapitre III : Fonctionnement
-
 <!-- tableau id=p020-t729 pages=20 -->
-Chapitre III : Fonctionnement
+- **Titre** : Chapitre III : Fonctionnement
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -471,10 +465,8 @@ Les dépenses sont supérieures à la prévision, ce qui s’explique principale
 <!-- p. 21 -->
 <!-- entete-page: PLR 2019 CONSEIL CONSTITUTIONNEL Pouvoirs publics Mission 21 -->
 
-## Chapitre IV : Investissement
-
 <!-- tableau id=p021-t159 pages=21 -->
-Chapitre IV : Investissement
+- **Titre** : Chapitre IV : Investissement
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -487,10 +479,8 @@ Les dépenses sont supérieures à la dotation du fait, en partie, des travaux s
 
 Le solde budgétaire au 31 décembre 2019 est déficitaire de 1 083 937,88 €.
 
-## DÉPENSES 2019 – RÉPARTITION PAR CHAPITRE
-
 <!-- tableau id=p021-t366 pages=21 -->
-DÉPENSES 2019 – RÉPARTITION PAR CHAPITRE
+- **Titre** : DÉPENSES 2019 – RÉPARTITION PAR CHAPITRE
 
 | Chapitre | Dotation | Dépense | Solde |
 | --- | --- | --- | --- |

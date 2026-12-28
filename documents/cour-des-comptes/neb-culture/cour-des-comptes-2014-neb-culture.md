@@ -39,10 +39,8 @@ errata: []
 
 ### Programme 131 – Création
 
-### Programme 224 – Transmission des savoirs et démocratisation de la culture
-
 <!-- tableau id=p002-t338 pages=2 -->
-Programme 224 – Transmission des savoirs et démocratisation de la culture
+- **Titre** : Programme 224 – Transmission des savoirs et démocratisation de la culture
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -493,10 +491,8 @@ Les dépenses de titre 2 (642,35 M€) représentent 26 % des crédits de la mis
 
 a) Un plafond d’emplois en augmentation
 
-###### Tableau n° 1 : Evolution du plafond d’emplois de la mission Culture entre 2011 et 2014 (en ETPT)
-
 <!-- tableau id=p024-t404 pages=24 -->
-Tableau n° 1 : Evolution du plafond d’emplois de la mission Culture entre 2011 et  2014 (en ETPT)
+- **Titre** : Tableau n° 1 : Evolution du plafond d’emplois de la mission Culture entre 2011 et  2014 (en ETPT)
 
 | en ETPT | 2011 | 2012 | 2013 | 2014 › hors sauvadet | 2014 › sauvadet inclus |
 | --- | --- | --- | --- | --- | --- |
@@ -504,9 +500,9 @@ Tableau n° 1 : Evolution du plafond d’emplois de la mission Culture entre 201
 | Transferts prévus en gestion | -56 | -44 | -33 | -30 | -30 |
 | Exécution du plafond d'emplois (hors transferts en gestion) | 10 923 | 10 773 | 10 758 | 10 833 | 10 885 |
 | Ecart entre plafond et exécution | -145 | -178 | -170 | -99 | -47 |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication
+- **Source** : ministère de la culture et de la communication
+<!-- /tableau -->
 
 Le plafond d’emplois ministériel autorisé par la LFI 2014 était de 10 932 ETPT. Il a été respecté puisque le plafond d'emplois exécuté s'élève à 10 833 ETPT à périmètre constant, auxquels doivent être ajoutés 52 ETPT correspondant aux agents contractuels des établissements publics (théoriquement sous plafond opérateurs) pris en charge sur le plafond d'emplois ministériel à compter de leur titularisation au cours de l’année 2014, dans le cadre de la  loi  Sauvadet. (cf. infra).
 
@@ -578,18 +574,16 @@ Ces dépenses (catégorie 31) comprennent toutes les dépenses de fonctionnement
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Evolution des dépenses de fonctionnement (cat. 31) entre 2011 et 2014 en CP
-
 <!-- tableau id=p028-t203 pages=28 -->
-Tableau n° 2 : Evolution des dépenses de fonctionnement (cat. 31) entre 2011 et  2014 en CP
+- **Titre** : Tableau n° 2 : Evolution des dépenses de fonctionnement (cat. 31) entre 2011 et  2014 en CP
 
 | En M€ | Exéc. 2011 | Exéc. 2012 | LFI 2013 | Exéc. 2013 | LFI 2014 | Exéc. 2014 | Ev. 2013-2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 136,67 | 150,37 | 133,55 | 152,30 | 126,50 | 142,98 | - 6,12% |
 | Dépenses à périmètre constant | 136,67 | 148,44 | 133,27 | 149,30 | 126,05 | 142,53 | - 4,53% |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication
+- **Source** : ministère de la culture et de la communication
+<!-- /tableau -->
 
 Par rapport à l’exécution 2013, les crédits de fonctionnement consommés en 2014 ont diminué de - 6,12% à périmètre courant (+ 1,28 % en 2013) et de - 4,53 % à périmètre constant (+ 0,63 % en 2013). Malgré cette baisse notable au regard de l’augmentation constatée en 2013, l’enveloppe de crédits fixée en LFI a été largement dépassée, (+ 16,48 M€) dans des proportions sensiblement égales au dépassement observé au cours de l’exercice précédent (+ 16,03 M€ à périmètre constant en 2013), ce qui semble accréditer l’idée d’une sous-budgétisation structurelle de cette catégorie de dépenses.
 
@@ -636,10 +630,8 @@ Après avoir amorcé une quasi-stabilisation entre 2011 et 2012 (- 0,11 %), les 
 <!-- p. 31 -->
 <!-- entete-page: MISSION CULTURE 31 -->
 
-###### Tableau n° 3 : Evolution des dépenses d’intervention entre 2009 et 2014 (en M€ - en CP)
-
 <!-- tableau id=p031-t211 pages=31 -->
-Tableau n° 3 : Evolution des dépenses d’intervention entre 2009 et 2014 (en M€ - en CP)
+- **Titre** : Tableau n° 3 : Evolution des dépenses d’intervention entre 2009 et 2014 (en M€ - en CP)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | Evol. 2012/2013 | Evol. 2013/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -647,9 +639,9 @@ Tableau n° 3 : Evolution des dépenses d’intervention entre 2009 et 2014 (en 
 | Programme 131 | 406 | 408,2 | 436,6 | 467,7 | 461,2 | 465,1 | -1,39% | 0,84% |
 | Programme 224 | 191,4 | 199,8 | 195,8 | 179,1 | 179,3 | 166,6 | 0,10% | -7,05% |
 | Mission Culture | 795,5 | 807,9 | 824 | 823,1 | 870,8 | 842,5 | 5,80% | -3,25% |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication, retraitement cour des comptes
+- **Source** : ministère de la culture et de la communication, retraitement cour des comptes
+<!-- /tableau -->
 
 #### D - Les dépenses d’investissement
 
@@ -819,10 +811,8 @@ Bien qu’il porte sur un montant modeste, le relèvement du plafond d’une tax
 
 d) L’évolution des effectifs
 
-###### Tableau n° 4 : Emplois des opérateurs sous et hors plafond entre 2011 et 2014
-
 <!-- tableau id=p039-t482 pages=39 -->
-Tableau n° 4 : Emplois des opérateurs sous et hors plafond entre 2011 et  2014
+- **Titre** : Tableau n° 4 : Emplois des opérateurs sous et hors plafond entre 2011 et  2014
 
 |  | Exécution 2011 | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 | Ev. 2013-2014 | Ev. 2013-2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -833,9 +823,9 @@ Tableau n° 4 : Emplois des opérateurs sous et hors plafond entre 2011 et  2014
 | Emplois opérateurs hors plafond (d) | 310 | 280 | 439 | 576 | 616 | 177 | 40,32% |
 | Total emplois opérateurs (e)=(c)+(d) | 19 566 | 19 447 | 19 477 | 20 380 | 19 884 | 407 | 2,09% |
 | Total emplois État et opérateurs (f) = (a)+(b)+(d) | 25 990 | 25 832 | 25 904 | 26 814 | 26 234 | 26 234 | 1,27% |
-<!-- /tableau -->
 
-Source : MCC, retraitement Cour des comptes
+- **Source** : MCC, retraitement Cour des comptes
+<!-- /tableau -->
 
 La programmation et le suivi des effectifs au sein des opérateurs s’avère particulièrement complexe en raison de la grande diversité des situations entre opérateurs et au sein de chaque établissement entre les effectifs sous plafond ministériel (pilotés et financés par le ministère sous-titre 2), les effectifs sous plafond opérateur (pilotés et financés par les établissements sous-titre 3) et les emplois hors plafond (financés  par le biais de ressources propres).
 
@@ -1118,17 +1108,15 @@ Recommandation n° 6 : Renforcer le pilotage des opérateurs en généralisant �
 | Taxe sur l'édition des ouvrages de librairie | 5,3 | 5 | 5 |  |  |  |  |  |
 | Taxe sur les appareils de reproduction ou d'impression | 27,4 | 21,2 | 28 |  |  |  |  |  |
 | Total des taxes affectées | 659,7 | 742,6 | 904 | 943 | 873,4 | 781,1 | 812,4 | 774,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après à partir des données de l’annexe au projet de loi de finances Voies et moyens Tome I, 2015  et   NEB 2013 *Prévisionnel, mars 2015
+- **Source** : Cour des comptes, d’après à partir des données de l’annexe au projet de loi de finances Voies et moyens Tome I, 2015 et NEB 2013 *Prévisionnel, mars 2015
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### 2 - Effort financier de l’État en faveur du secteur de la culture et de la communication (en M€)
-
 <!-- tableau id=p056-t218 pages=56 -->
-2 -  Effort financier de l’État en faveur du secteur de la  culture et de la communication (en M€)
+- **Titre** : 2 -  Effort financier de l’État en faveur du secteur de la  culture et de la communication (en M€)
 
 | En millions d'euros (CP) et en % | En millions d'euros (CP) et en % | En millions d'euros (CP) et en % | En millions d'euros (CP) et en % | 2013 › Montant | 2013 › Montant | 2013 › Part | 2013 › Part | 2014 › Montant | 2014 › Montant | 2014 › Part | 2014 › Part | 2015 › Montant | 2015 › Montant | 2015 › Part | 2015 › Part |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,18 +1135,16 @@ Source : Cour des comptes, d’après à partir des données de l’annexe au pr
 | › |  |  | Sous- total |  | 1 270,7 |  | 9% |  | 1 263,4 |  | 9% |  | 1 342,0 |  | 10% |
 |  | Sous-total des taxes affectées et dépenses fiscales |  |  | 2 133,3 |  | 15% |  | 2 155,4 |  | 16% |  | 2 148,7 |  | 17% |  |
 |  | Effort financier global en faveur de la culture et de la communication |  |  | 13 282,3 |  | 100% |  | 13 026,4 |  | 100% |  | 12 895,7 |  | 100% |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après annexe au PLF 2015 « effort financier de l’État dans le domaine de la culture et de la communication et PLF 2014, mars 2015
+- **Source** : Cour des comptes, d’après annexe au PLF 2015 « effort financier de l’État dans le domaine de la culture et de la communication et PLF 2014, mars 2015
+<!-- /tableau -->
 
 <!-- p. 57 -->
 
 MISSION CULTURE 57
 
-##### 3 - Programmation et exécution des crédits en 2014 - Autorisations d'engagement et crédits de paiement (en M€)
-
 <!-- tableau id=p057-t195 pages=57 -->
-3 -  Programmation et exécution des crédits en 2014 - Autorisations d'engagement  et crédits de paiement (en M€)
+- **Titre** : 3 -  Programmation et exécution des crédits en 2014 - Autorisations d'engagement  et crédits de paiement (en M€)
 
 | Autorisations d'engagements (en M€) | Programme 175 | Programme 131 | Programme 224 | Mission Culture | Crédits de paiement (en M€) | Programme 175 | Programme 131 | Programme 224 | Mission Culture |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1181,18 +1167,16 @@ MISSION CULTURE 57
 | Fonds de concours et att. produits | 10,66 | 0,26 | 6,59 | 17,52 | Fonds de concours et att. produits | 20,69 | 0,26 | 6,59 | 27,54 |
 | Total des crédits disponibles | 829,11 | 749,06 | 1 088,17 | 2 666,34 | Total des crédits disponibles | 765,64 | 768,37 | 1 083,16 | 2 617,17 |
 | Crédits consommés | 715,59 | 733,19 | 1 054,25 | 2 503,03 | Crédits consommés | 727,18 | 765,77 | 1 061,87 | 2 554,82 |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication, mars 2015
+- **Source** : ministère de la culture et de la communication, mars 2015
+<!-- /tableau -->
 
 <!-- p. 58 -->
 
 58 COUR DES COMPTES
 
-##### 4 - Exécution des crédits de la mission Culture en AE et en CP par titre de dépenses depuis 2011 (en M€)
-
 <!-- tableau id=p058-t193 pages=58 -->
-4 -  Exécution des crédits de la mission Culture en AE et en CP par titre de dépenses depuis 2011 (en M€)
+- **Titre** : 4 -  Exécution des crédits de la mission Culture en AE et en CP par titre de dépenses depuis 2011 (en M€)
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | Evolution › 2011/2012 | Evolution › 2012/2013 | Evolution › 2013/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,18 +1194,16 @@ Source : ministère de la culture et de la communication, mars 2015
 | Titre 6 | 824,00 | 823,07 | 869,12 | 842,54 | -0,10% | 5,59% | -3,06% |
 | Titre 7 | 21,00 | 76, 85 | 96,71 | 79,51 | 265,80% | 25,84% | -17,79% |
 | Total | 2 753,75 | 2 650,19 | 2 618,12 | 2 554,82 | -3,80% | -1,21% | -2,42% |
-<!-- /tableau -->
 
-Source : MCC, mars 2015
+- **Source** : MCC, mars 2015
+<!-- /tableau -->
 
 <!-- p. 59 -->
 
 MISSION CULTURE 59
 
-##### 5 - Réserve de précaution de la mission Culture en 2014 (en M€)
-
 <!-- tableau id=p059-t193 pages=59 -->
-5 -  Réserve de précaution de la mission Culture en 2014 (en M€)
+- **Titre** : 5 -  Réserve de précaution de la mission Culture en 2014 (en M€)
 
 | AE (en M€) | Titre 2 › Mise en réserve › initiale | Titre 2 › Mise en réserve › complémentaire | Titre 2 › Mise en réserve › % LFI | Titre 2 › Annulations | Autres titres › LFI 2014 | Autres titres › Mise en réserve › initiale | Autres titres › Mise en réserve › complémentaire | Autres titres › Mise en réserve › % LFI | Autres titres › Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1236,14 +1218,14 @@ MISSION CULTURE 59
 | › programme n°131 |  |  |  |  | 747,20 | 38,40 | 0 | 5,14% | 0 |
 | › programme n°224 | 3,29 | 0 | 0,5 | -1,0 | 438,17 | 24,55 | 0 | 7% | 0 |
 | Mission |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : MCC, mars 2015
+- **Source** : MCC, mars 2015
+<!-- /tableau -->
 
 <!-- p. 60 -->
 
 <!-- tableau id=p060-t189 pages=60 -->
-60 COUR DES COMPTES 6 -  Articulation de la réserve de précaution et des blocages de crédits pour reports (en M€)
+- **Titre** : 60 COUR DES COMPTES 6 -  Articulation de la réserve de précaution et des blocages de crédits pour reports (en M€)
 
 |  | P224 › HT2 › AE | P224 › HT2 › CP | P224 › T2 › AE = CP | P224 › dont T2 hors CAS › AE=CP | P224 › dont T2 CAS › AE=CP | P224 › TOTAL T2 + HT2 › AE | P224 › TOTAL T2 + HT2 › CP | P131 › HT2 › AE | P131 › HT2 › CP | P175 › HT2 › AE | P175 › HT2 › CP | Total mission culture › T2 + HT2 › AE | Total mission culture › T2 + HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,17 +1239,15 @@ Source : MCC, mars 2015
 | Dégel de fin de gestion pour reports sur 2015 | -19,93 | -10,10 |  |  |  | -19,93 | -10,10 | -1,70 | -1,74 | -10,30 | -9,28 | -31,93 | -21,12 |
 | Décret n° 2015-39 du 19 janvier 2015 portant annulation de crédits |  |  | -1,00 |  | -1,00 | -1,00 | -1,00 |  |  |  | -28,79 | -1,00 | -29,79 |
 | Total | 0 | 0 | 0 | 0 | 0 | -1,00 | -1,00 | 0 | 0 | 0 | -12,18 | -1,00 | -13,18 |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication, retraitement Cour des comptes, mars 2015
+- **Source** : ministère de la culture et de la communication, retraitement Cour des comptes, mars 2015
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: MISSION CULTURE 61 -->
 
-##### Ecart des crédits ouverts en LFI et exécutés par rapport au budget triennal (2013-2015) (en M€)
-
 <!-- tableau id=p061-t220 pages=61 -->
-Ecart des crédits ouverts en LFI et exécutés par rapport au budget triennal (2013-2015) (en M€)
+- **Titre** : Ecart des crédits ouverts en LFI et exécutés par rapport au budget triennal (2013-2015) (en M€)
 
 | Mission "Culture" › En Md€ |  | Autorisations d'engagement (AE) › 2013 | Autorisations d'engagement (AE) › 2014 | Autorisations d'engagement (AE) › 2015 |
 | --- | --- | --- | --- | --- |
@@ -1292,17 +1272,15 @@ Ecart des crédits ouverts en LFI et exécutés par rapport au budget triennal (
 | la mission (hors fonds de concours) |  | 2 600,46 | 2 527,28 |  |
 | Ecart triennal | - |  |  |  |
 | dépenses |  | 27,83 | 57,78 |  |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication, mars 2015
+- **Source** : ministère de la culture et de la communication, mars 2015
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### 7 - Evolution de la masse salariale (hors CAS pensions) en 2014
-
 <!-- tableau id=p062-t216 pages=62 -->
-7 -  Evolution de la masse salariale (hors CAS pensions) en 2014
+- **Titre** : 7 -  Evolution de la masse salariale (hors CAS pensions) en 2014
 
 | (en M€) | LFI 2014 | Exécution 2014 |
 | --- | --- | --- |
@@ -1329,17 +1307,15 @@ Source : ministère de la culture et de la communication, mars 2015
 | Diminution des charges patronales famille | 0 | -0,53 |
 | Prestations sociales et allocations diverses - catégorie 23 | 0,14 | 0,23 |
 | Total Titre 2 hors CAS Pensions | 457,42 | 455,69 |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication, mars 2015
+- **Source** : ministère de la culture et de la communication, mars 2015
+<!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: MISSION CULTURE 63 -->
 
-##### 8 - Les principaux dispositifs d’intervention (en nombre pour les dispositifs, en M€ pour les montants)
-
 <!-- tableau id=p063-t210 pages=63 -->
-8 -  Les principaux dispositifs d’intervention (en nombre pour les dispositifs, en M€ pour les montants)
+- **Titre** : 8 -  Les principaux dispositifs d’intervention (en nombre pour les dispositifs, en M€ pour les montants)
 
 | Catégorie | Dispositifs | Bénéficiaires | Montant 2013 | Montant 2014 | Part/total |
 | --- | --- | --- | --- | --- | --- |
@@ -1354,14 +1330,12 @@ Source : ministère de la culture et de la communication, mars 2015
 | autres dépenses | 179 |  | 312,37 | 281,43 | 33,40% |
 | Sous-total | 274 |  | 842,05 | 810,23 | 96,17% |
 | Total des dépenses d’intervention | 278 |  | 870,86 | 842,54 | 100% |
+
+- **Source** : Cour des comptes, d’après données MCC, mars 2015
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après données MCC, mars 2015
-
-##### 9 - Exécution des dépenses d’investissement de la mission Culture entre 2011 et 2014 en M€
-
 <!-- tableau id=p063-t463 pages=63 -->
-9 -   Exécution des dépenses d’investissement de la mission Culture entre 2011 et 2014 en M€
+- **Titre** : 9 -   Exécution des dépenses d’investissement de la mission Culture entre 2011 et 2014 en M€
 
 | en M€ | Exécution 2011 › AE | Exécution 2011 › CP | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP | Ev. 2013/2014 › AE | Ev. 2013/2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1369,18 +1343,16 @@ Source : Cour des comptes, d’après données MCC, mars 2015
 | P-175 | 196,39 | 191,55 | 108,37 | 176,95 | 128,46 | 125,88 | 129,5 | 113,64 | 107,84 | 114,39 | -16,05% | -9,13% |
 | P-224 | 45,95 | 11 | 13 | 23,61 | 6,15 | 19,38 | 19,1 | 29,64 | 7,95 | 15,09 | 29,27% | -22,14% |
 | Total | 281,34 | 222,14 | 134,52 | 219,61 | 140,75 | 151,99 | 166,83 | 152,72 | 116,08 | 134,38 | -17,53% | -11,59% |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication, mars 2015
+- **Source** : ministère de la culture et de la communication, mars 2015
+<!-- /tableau -->
 
 <!-- p. 64 -->
 
 64 COUR DES COMPTES
 
-##### 10 - Principales opérations d’investissement de la mission Culture (en M€)
-
 <!-- tableau id=p064-t195 pages=64 -->
-10 -  Principales opérations d’investissement de la mission Culture (en M€)
+- **Titre** : 10 -  Principales opérations d’investissement de la mission Culture (en M€)
 
 | Programme | Etablissement | Opération | Coût total du projet (TTC/TDC) | Restes à financer › AE | Restes à financer › CP | PLF 2014 › AE | PLF 2014 › CP | 2014-2017 › AE | 2014-2017 › CP | Prévisions 2018-2020 › AE | Prévisions 2018-2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1418,17 +1390,15 @@ Source : ministère de la culture et de la communication, mars 2015
 | 224 | Accessibilité | Mise en accessibilité des écoles |  |  |  | 4,20 | 4,08 | 21,20 | 20,20 | 0,00 | 0,00 |
 | 224 | ESBANM | ESBANM | 4,00 |  |  | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | 224 | Inv. Immobilier AC | Palais Royal | 19,52 |  |  | 2,00 | 1,50 | 8,00 | 7,50 | 0,00 | 1,00 |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication, retraitement Cour des comptes, mars 2015
+- **Source** : ministère de la culture et de la communication, retraitement Cour des comptes, mars 2015
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: MISSION CULTURE 65 -->
 
-##### 11 - Evolution des crédits de fonctionnement courant des opérateurs (en M€)
-
 <!-- tableau id=p065-t194 pages=65 -->
-11 -  Evolution des crédits de fonctionnement courant des opérateurs (en M€)
+- **Titre** : 11 -  Evolution des crédits de fonctionnement courant des opérateurs (en M€)
 
 |  | Exé. 2011 | Exé. 2012 | Exé. 2013 | LFI 2014 | Exé. 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1437,14 +1407,12 @@ Source : ministère de la culture et de la communication, retraitement Cour des 
 | Total des crédits budgétaires | 930,36 | 840,28 | 850,7 | n.c | 801,35 |
 | Taxes affectées | 943 | 873,4 | 781,1 | n.c | 812,4 |
 | Total des moyens alloués aux opérateurs | 1 873,36 | 1 713,68 | 1 631,80 | n.c | 1 613,75 |
+
+- **Source** : ministère de la culture et de la communication, mars 2015
 <!-- /tableau -->
 
-Source : ministère de la culture et de la communication, mars 2015
-
-##### 12 - Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2011 et 2014
-
 <!-- tableau id=p065-t372 pages=65 -->
-12 -  Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2011 et 2014
+- **Titre** : 12 -  Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2011 et 2014
 
 |  | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
@@ -1455,14 +1423,12 @@ Source : ministère de la culture et de la communication, mars 2015
 | Part des opérateurs inclus dans une démarche de performance | 57% | 51% | 52% | 58% |
 | Montant des SCSP couvertes par un contrat de performance en cours d’exécution |  |  | 559,34 | 296,30 |
 | Part des SCSP couvertes par un contrat de performance en cours d’exécution |  |  | 55% | 42% |
+
+- **Source** : Ministère de la culture et de la communication, mars 2015
 <!-- /tableau -->
 
-Source : Ministère de la culture et de la communication, mars 2015
-
-##### 13 - Evolution des restes à payer de la mission Culture depuis 2008 (en M€)
-
 <!-- tableau id=p065-t526 pages=65 -->
-13 -  Evolution des restes à payer de la mission Culture depuis 2008 (en M€)
+- **Titre** : 13 -  Evolution des restes à payer de la mission Culture depuis 2008 (en M€)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1470,14 +1436,12 @@ Source : Ministère de la culture et de la communication, mars 2015
 | Programme 131 | 84,14 | 82,7 | 95,85 | 194,7 | 142,8 | 111,82 | 79,23 |
 | Programme 224 | 104 | 59,37 | 74,23 | 109,4 | 101,9 | 70,45 | 62,75 |
 | Mission Culture | 979,6 | 858,7 | 891,3 | 922,5 | 893,2 | 770,39 | 718,78 |
+
+- **Source** : MCC, d’après INF-BUD-42 "État des restes à payer", mars 2015
 <!-- /tableau -->
 
-Source : MCC, d’après INF-BUD-42 "État des restes à payer", mars 2015
-
-##### 14 - Evolution des charges à payer de la mission Culture depuis 2008 en M€
-
 <!-- tableau id=p065-t657 pages=65 -->
-14 -  Evolution des charges à payer de la mission Culture depuis 2008 en M€
+- **Titre** : 14 -  Evolution des charges à payer de la mission Culture depuis 2008 en M€
 
 |  | Fin 2010 | Fin 2011 | Fin 2012 | Fin 2013 | Fin 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1487,17 +1451,15 @@ Source : MCC, d’après INF-BUD-42 "État des restes à payer", mars 2015
 | Mission Culture | 15,63 | 39,54 | 44,11 | 21,03 | 29,21 |
 | › Central | 2,49 | 3,05 | 6,98 | 4,21 | 16,56 |
 | › Déconcentré | 13,14 | 36,49 | 37,12 | 16,81 | 12,65 |
-<!-- /tableau -->
 
-Source : MCC, d’après DB dépenses obligatoires, mars 2015
+- **Source** : MCC, d’après DB dépenses obligatoires, mars 2015
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-##### 15 - Reliquat des AE non engagées en fin d’exercice 2014 (en M€)
-
 <!-- tableau id=p066-t209 pages=66 -->
-15 -  Reliquat des AE non engagées en fin d’exercice 2014 (en M€)
+- **Titre** : 15 -  Reliquat des AE non engagées en fin d’exercice 2014 (en M€)
 
 |  | P - 175 | P - 131 | P - 224 | Mission Culture |
 | --- | --- | --- | --- | --- |
@@ -1507,16 +1469,16 @@ Source : MCC, d’après DB dépenses obligatoires, mars 2015
 | AE non reportables (D) ** | 12,24 | 2,39 | 2,99 | 17,62 |
 | Reliquat (E) | 23,23 | 13 | 19,82 | 56,05 |
 | Demande de reports sur 2015 | 95,76 | 13,46 | 26,67 | 135,89 |
-<!-- /tableau -->
 
-Source : MCC, mars 2015
+- **Source** : MCC, mars 2015
+<!-- /tableau -->
 
 **AE non reportables au sens de l'article 158 du GBCP
 
 <!-- p. 67 -->
 
 <!-- tableau id=p067-t146 pages=67 -->
-MISSION CULTURE 67
+- **Titre** : MISSION CULTURE 67
 
 | Suivi des recommandations - Ministère de la Culture et de la Communication › Recommandation | Suivi des recommandations - Ministère de la Culture et de la Communication › Libellé de la recommandation | Suivi des recommandations - Ministère de la Culture et de la Communication › Degré de mise en œuvre | Suivi des recommandations - Ministère de la Culture et de la Communication › Proposition |
 | --- | --- | --- | --- |

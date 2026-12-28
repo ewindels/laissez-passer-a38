@@ -474,7 +474,7 @@ Les trois régimes spéciaux de la fonction publique (régime de la FPE, régime
 Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régimes spéciaux les régimes qui préexistaient à la création du régime général en 1945. Ces régimes couvrent l’intégralité des risques de sécurité sociale. Toutefois, la prise en charge de certains risques peut faire l’objet d’une intervention du régime général et de ses caisses. Les régimes spéciaux qui comportent une branche retraite sont au nombre de onze (cf. tableau ci-dessous)10. Ces régimes spéciaux présentent la particularité de ne jamais être associés à un régime de retraite complémentaire11.
 
 <!-- tableau id=p013-t376 pages=13 -->
-Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite obligatoires
+- **Titre** : Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite obligatoires
 
 | 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  |  |  | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite additionnel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -507,7 +507,7 @@ Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite 
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 14 -->
 
 <!-- tableau id=p014-t103 pages=14 -->
-PARTIE I : LA RETRAITE DES AGENTS PUBLICS
+- **Titre** : PARTIE I : LA RETRAITE DES AGENTS PUBLICS
 
 | 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  |  |  |  |  | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite additionnel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -556,7 +556,7 @@ PARTIE I : LA RETRAITE DES AGENTS PUBLICS
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 15 -->
 
 <!-- tableau id=p015-t103 pages=15 -->
-PARTIE I : LA RETRAITE DES AGENTS PUBLICS
+- **Titre** : PARTIE I : LA RETRAITE DES AGENTS PUBLICS
 
 | 42 situations en termes de retraite | professions ou statuts | régime de base Régime de | régime de retraite complémentaire base dit « intégré » ou « complet » sages-femmes), CAVP (pharmaciens), CARPIMKO (infirmiers, kinésithérapeutes...), CARPV (vétérinaires), CAVAMAC (agents d’assurance), CAVEC (experts-comptables), CIPAV (architectes et professions libérales diverses) | régime de retraite additionnel |
 | --- | --- | --- | --- | --- |
@@ -578,8 +578,9 @@ Les caractéristiques démographiques de ces régimes sont proches, et marquées
 
 PARTIE I : LA RETRAITE DES AGENTS PUBLICS
 
-<!-- tableau id=p016-t148 pages=16 unite="(montant en M€ en 2023)" -->
-Tableau 4 : Financement de l’État vers les régimes spéciaux et vers d’autres régimes
+<!-- tableau id=p016-t148 pages=16 -->
+- **Titre** : Tableau 4 : Financement de l’État vers les régimes spéciaux et vers d’autres régimes
+- **Unité** : (montant en M€ en 2023)
 
 | Régime | Caisse gestionnaire | Nombre de cotisants | Bénéficiaires Droits directs | Droits dérivés | Dépenses du régime (brut) | Financement Etat Subvention de l'Etat | Taxes affectées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -778,7 +779,7 @@ Au 31 décembre 2023, les engagements de retraites des fonctionnaires civils de 
 La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
 
 <!-- tableau id=p024-t637 pages=24 -->
-Tableau 7 : Montants des engagements selon quatre hypothèses différentes de taux d’actualisation
+- **Titre** : Tableau 7 : Montants des engagements selon quatre hypothèses différentes de taux d’actualisation
 
 | En Milliards d’euros 2023 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
@@ -826,7 +827,7 @@ La valeur du « besoin de financement actualisé » du régime des fonctionnaire
 Tableau 8 : Besoin de financement actualisé à horizon 2073 selon quatre hypothèses de taux
 
 <!-- tableau id=p026-t294 pages=26 -->
-d’actualisation
+- **Titre** : d’actualisation
 
 |  | Besoin de financement | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- | --- |
@@ -834,9 +835,9 @@ d’actualisation
 | › 2073 |  |  |  |  |  |
 | ›› |  | -153,6 | -200,6 | -122,7 | -94,7 |
 | ›› en Md€ 2023 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Paragraphe 25.1.2 de l’annexe au Compte général de l’État (CGE) 2023
+- **Source** : Paragraphe 25.1.2 de l’annexe au Compte général de l’État (CGE) 2023
+<!-- /tableau -->
 
 #### 36,3 Md€ d’engagements et 39,7 Md€ de besoin de financement actualisé à horizon 2073 au titre des ouvriers d’État
 
@@ -864,7 +865,7 @@ PARTIE I : LA RETRAITE DES AGENTS PUBLICS
 La valeur des engagements dépend de façon sensible du taux d’actualisation retenu, comme le montre la simulation ci-dessous.
 
 <!-- tableau id=p027-t167 pages=27 -->
-Tableaux 9 : Sensibilité des engagements et du besoin de financement aux taux d’actualisation
+- **Titre** : Tableaux 9 : Sensibilité des engagements et du besoin de financement aux taux d’actualisation
 
 | En Milliards d’euros 2023 | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- |
@@ -872,12 +873,12 @@ Tableaux 9 : Sensibilité des engagements et du besoin de financement aux taux d
 | › 31/12/2023 | 36,3 | 39,1 | 34,2 | 32,1 |
 | › Dont retraités | 27,8 | 29,5 | 26,5 | 25,2 |
 | › Dont actifs | 8,5 | 9,6 | 7,7 | 6,9 |
+
+- **Source** : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2023
 <!-- /tableau -->
 
-Source : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2023
-
 <!-- tableau id=p027-t334 pages=27 -->
-Le besoin de financement actualisé s’élève, quant à lui, à 39,7 Md€ à horizon 2073, correspondant à l’hypothèse de taux d’actualisation égal à 0,55 %.
+- **Titre** : Le besoin de financement actualisé s’élève, quant à lui, à 39,7 Md€ à horizon 2073, correspondant à l’hypothèse de taux d’actualisation égal à 0,55 %.
 
 |  | Besoin de financement | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation | Taux d’actualisation |
 | --- | --- | --- | --- | --- | --- |
@@ -885,9 +886,9 @@ Le besoin de financement actualisé s’élève, quant à lui, à 39,7 Md€ à 
 | › 2073 |  |  |  |  |  |
 | ›› |  | 39,7 | 43,5 | 37,0 | 34,3 |
 | ›› en Md€ 2023 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2023
+- **Source** : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 2023
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 28 -->
@@ -906,7 +907,7 @@ Source : Paragraphe 25.2 de l’annexe au Compte général de l’État (CGE) 20
 La protection sociale en matière de vieillesse des agents publics en 2023 repose sur six régimes, auxquels sont affiliés les agents en fonction de leur statut.
 
 <!-- tableau id=p029-t240 pages=29 -->
-Tableau 10 : Panorama des régimes de retraite des agents publics en 2023
+- **Titre** : Tableau 10 : Panorama des régimes de retraite des agents publics en 2023
 
 | Statut de l’agent | Titulaire | Titulaire | ouvrier d’État | agent non titulaire (contractuel) |
 | --- | --- | --- | --- | --- |
@@ -914,9 +915,9 @@ Tableau 10 : Panorama des régimes de retraite des agents publics en 2023
 | › Régime de base | régime de retraite de la fonction publique d’État (civils et militaires) dépenses : 60,2 Md€, retracées par le CAS Pensions. gestion : SRE. régi par le CPCMR. 2,0 M de cotisants 2,5 M de pensionnés assiette : traitement indiciaire brut. | régime de retraite des fonctionnaires hospitaliers et territoriaux dépenses : 26,1 Md€, retracées par la CNRACL. gestion : CDC. régi par décrets renvoyant au CPCMR 2,2 M de cotisants 1,6 M de pensionnés assiette : traitement indiciaire brut. | régime de retraite des ouvriers d'État dépenses : 2,0 Md€ (FSPOEIE) gestion : CDC. régi par décrets. 0,02 M de cotisants 0,1 M de pensionnés assiette : salaire | affiliés au régime général gestion : CNAV assiette : salaire dans la limite du PASS. |
 | ›› Régime complémentaire |  |  |  | Ircantec gestion : CDC dépenses : 4,06 Md€22 3,18 M de cotisants23 2,33 M de pensionnés assiette : salaire dans la limite de huit fois le PASS |
 | ›› Régime additionnel | régime additionnel de la fonction publique (RAFP) dépenses : 0,4 Md€, gestion par l'ERAFP. assiette : primes, dans la limite de 20 % du TIB. |  |  |  |
-<!-- /tableau -->
 
-Sources : Annexes D1 et D5 du présent rapport pour les dépenses de pension et les effectifs des trois fonctions publiques et des ouvriers d’État ; rapport annuel 2023 pour l’ERAFP, et rapport d’activité pour l’Ircantec.
+- **Source** : Annexes D1 et D5 du présent rapport pour les dépenses de pension et les effectifs des trois fonctions publiques et des ouvriers d’État ; rapport annuel 2023 pour l’ERAFP, et rapport d’activité pour l’Ircantec.
+<!-- /tableau -->
 
 Nota : les montants indiqués ci-dessus couvrent les dépenses de pensions ou d’allocations au titre des risques vieillesse et invalidité (donc y.c. allocation temporaire d’invalidité), hors dépenses de transferts inter-régimes. PASS = plafond de la sécurité sociale.
 
@@ -995,7 +996,7 @@ Depuis 2020, ce taux atteint 11,10 %, après 10,83 % en 2019, 10,56 % en 2018, 1
 Le taux de cotisation salariale des fonctionnaires demeure cependant inférieur, en 2021, de 0,21 point au taux de cotisation salariale sous le plafond annuel de la sécurité sociale (PASS) des régimes de droit commun, du fait de la non-répercussion sur le taux des fonctionnaires, des hausses de taux de cotisation salariale du régime complémentaire Agirc-Arrco décidées lors des accords de mars 2013 (deux hausses de +0,05 % intervenues en 2014 et en 2015) d’octobre 2015 et de novembre 2017. Outre la fusion Agirc-Arrco et la simplification des tranches, l’accord de 2015 a en effet prévu une augmentation du taux d’appel de 125 % à 127 % à partir de 2019 qui a pour conséquence, à cette date, une nouvelle augmentation de +0,05 % du taux de cotisation sous le PASS. Enfin, l’accord de 2017 conduit à une harmonisation par le haut des taux de cotisation sous le PASS entre Agirc et Arrco.
 
 <!-- tableau id=p033-t414 pages=33 -->
-Tableau 11 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 11 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
 
 | régimes de droit | 2010 | 2011 | ≤ 10/2012 | > 10/2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 - 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1031,7 +1032,7 @@ Alors que les régimes des fonctionnaires et des ouvriers d’État ont connu un
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 35 -->
 
 <!-- tableau id=p035-t121 pages=35 -->
-Tableau 12 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 12 : Taux de contribution employeur des fonctionnaires et des ouvriers d’État
 
 | Année 2000 | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux des employeurs de fonctionnaires de l’État civils, et agents au titre des ATI militaires détachés | Taux patronal CNRACL 25,60 % | Taux patronal FSPOEIE 24,00 % | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre 15,50 % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1060,7 +1061,7 @@ Tableau 12 : Taux de contribution employeur des fonctionnaires et des ouvriers d
 | › 2023 | 74,28 % | 0,32 % | 126,07 % | 30,65 % | 35,01 % | 16,46 % |
 | 2024 | 74,28 % | 0,32 % | 126,07 % | 31,65 % | 35,01 % | 16,58 % |
 
-* Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
+- **Note** : * Ces taux sont plus élevés de 0,10 point en novembre et décembre, en application du décret du 2 juillet 2012. ** Il s’agit du taux moyen sur l’année, prenant en compte la baisse ponctuelle de taux sur le mois de décembre 2013 (sans cette baisse, le taux de contribution aurait été de 74,28 %).
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1274,7 +1275,7 @@ Le solde cumulé a été initié par la loi de finances initiale pour 2006, qui 
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 43 -->
 
 <!-- tableau id=p043-t120 pages=43 -->
-Tableau 17 : Solde cumulé du CAS Pensions au 31/12 de l’année (en M€)
+- **Titre** : Tableau 17 : Solde cumulé du CAS Pensions au 31/12 de l’année (en M€)
 
 |  |  |  | 2006 |  | 2007 |  | 2008 |  | 2009 |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2016 |  | 2017 |  | 2018 |  | 2019 |  | 2020 |  | 2021 |  | 2022 |  | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1311,7 +1312,7 @@ Enfin, par avis du 24 novembre 2022, l’Autorité de la statistique publique a 
 Régime de retraite et d’invalidité des fonctionnaires civils et militaires de l’État
 
 <!-- tableau id=p045-t131 pages=45 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Code des pensions civiles et militaires de retraite (CPCMR). - Loi organique relative aux lois de finances du 1er août 2001, loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. - Article L. 824-1 du code général de la fonction publique. |
 | --- | --- |
@@ -1401,26 +1402,26 @@ Depuis 2018, le régime est de nouveau déficitaire avec une dégradation désor
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 49 -->
 
 <!-- tableau id=p049-t167 pages=49 -->
-Tableau 18 : Évolution de la démographie de la CNRACL
+- **Titre** : Tableau 18 : Évolution de la démographie de la CNRACL
 
 | Année 1990 | Nombre de cotisants 1 459 396 | Âge moyen des cotisants 39,6 ans | Nombre de pensionnés 413 069 | dont droits directs 311 209 | Ratio démographique corrigé 4,09 |
 | --- | --- | --- | --- | --- | --- |
 | 2023 | 2 195 281 | 46,8 ans | 1 588 275 | 1 397 242 | 1,47 |
-<!-- /tableau -->
 
-Source : Rapport annuel de la CNRACL et annexe tableau D-5.
+- **Source** : Rapport annuel de la CNRACL et annexe tableau D-5.
+<!-- /tableau -->
 
 Nota : Effectifs au 31 décembre de l’année N.
 
 <!-- tableau id=p049-t351 pages=49 -->
-Tableau 19 : Évolution de la situation financière de la CNRACL
+- **Titre** : Tableau 19 : Évolution de la situation financière de la CNRACL
 
 | Année 1990 | Recettes totales 5 857 M€ | dont cotisations 5 437 M€ | Dépenses totales 5 462 M€ | dont prestations* 3 643 M€ | Résultat net 395 M€ | Réserves au 31/12 1 849 M€ |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2023 | 25 119 M€ | 24 392 M€ | 27 642 M€ | 26 118 M€ | -2 523 M€ | - 4 855 M€ |
-<!-- /tableau -->
 
-Source : Comptes de résultat de la CNRACL
+- **Source** : Comptes de résultat de la CNRACL
+<!-- /tableau -->
 
 * Prestations légales (vieillesse et invalidité)
 
@@ -1436,7 +1437,7 @@ Enfin, les dépenses au titre de la compensation démographique sont en diminuti
 ###### Caisse nationale de retraites des agents des collectivités locales (CNRACL)
 
 <!-- tableau id=p050-t134 pages=50 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) | - Ordonnance n° 45-993 du 17 mai 1945 - Décrets n° 65-773 du 9 septembre 1965, n° 2003-1306 du 26 décembre 2003 et n° 2007-173 du 7 février 2007 - Code des pensions civiles et militaires de retraite (CPCMR) |
 | --- | --- | --- | --- |
@@ -1684,7 +1685,7 @@ Suite à la hausse des taux d’intérêt du marché et de la mise à jour de ce
 La valeur d’acquisition du point, fixée initialement à 1 € en 2005, a été revalorisée régulièrement pour atteindre 1,4112 € en 2024. En particulier, la baisse du rendement technique mentionnée supra a été réalisée par une hausse de 4,50 % de cette valeur en 2015 et en 2016. En parallèle, la valeur de service du point a également été revalorisée régulièrement, à partir de 0,0400 € en 2005. Elle a atteint 0,04465 € en 2014, a été maintenue stable en 2015 puis a repris une trajectoire d’augmentation à partir de 2016. Elle s’élève à 0,05378 € en 2024. Cette trajectoire correspond à un rendement technique stable du point de 4,08 % entre 2008 et 2014, qui a été ramené à 3,90 % en 2015 puis à 3,74 % en 2016. Entre 2017 et 2023, le conseil d’administration a décidé de revaloriser la valeur de service et la valeur d’acquisition du point d’une même proportion, maintenant donc le rendement technique à 3,74 %. La hausse du taux de rendement technique mentionnée supra a été réalisée par une hausse de 6,80 % de la valeur de service en 2024, portant le rendement technique à 3,81 %.
 
 <!-- tableau id=p058-t696 pages=58 -->
-Tableau 22 : Paramètres du régime au 1er janvier entre 2005 et 2024
+- **Titre** : Tableau 22 : Paramètres du régime au 1er janvier entre 2005 et 2024
 
 | Année |  | 2005 |  | 2006 |  | 2007 |  | 2008 |  | 2009 |  | 2010 |  | 2011 |  | 2012 |  | 2013 |  | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1704,9 +1705,9 @@ Tableau 22 : Paramètres du régime au 1er janvier entre 2005 et 2024
 | Valeur de |  | 0,04465 |  | 0,04474 |  | 0,04487 € | 0,04532 € | 0,04605 € | 0,04656 € | 0,04675 € | 0,04764 € | 0,05036 € | 0,05378 € |
 | service |  | € |  | € |  |  |  |  |  |  |  |  |  |
 | Rendement technique | 3,90% |  | 3,74% |  | 3,74% |  | 3,74% | 3,74% | 3,74% | 3,74 % | 3,74 % | 3,74 % | 3,81 % |
-<!-- /tableau -->
 
-Source : Rapport annuel 2023 de l’ERAFP.
+- **Source** : Rapport annuel 2023 de l’ERAFP.
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 60 -->
@@ -1774,7 +1775,7 @@ L’établissement a ainsi pu accroître la diversification de ses actifs, avec 
 Établissement de retraite additionnelle de la fonction publique (ERAFP)
 
 <!-- tableau id=p062-t133 pages=62 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Article 76 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites. - Décret n°2004-569 du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique. - Arrêté du 26 novembre 2004 portant application du décret n°2004-569. | - Article 76 de la loi n° 2003-775 du 21 août 2003 portant réforme des retraites. - Décret n°2004-569 du 18 juin 2004 relatif à la retraite additionnelle de la fonction publique. - Arrêté du 26 novembre 2004 portant application du décret n°2004-569. |
 | --- | --- | --- |
@@ -1901,7 +1902,7 @@ Au 31 décembre 2023, le fonds comptait 92 041 pensionnés dont 2 718 nouvelles 
 Ce régime se caractérise notamment par la baisse progressive de l’effectif des cotisants (17 144 au 31 décembre 2023 contre 18 435 au 31 décembre 2022) plus rapide que celle de l’effectif des pensionnés, conduisant à une dégradation régulière de son ratio démographique corrigé, qui s’établit en 2023 à 0,22 cotisant pour 1 retraité contre 0,23 en 2022, soit l’un des plus faibles du champ des régimes spéciaux.
 
 <!-- tableau id=p068-t242 pages=68 -->
-Le FSPOEIE compte, au 31 décembre 2023, 352 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
+- **Titre** : Le FSPOEIE compte, au 31 décembre 2023, 352 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
 | Armées | Transition écologique | Anciens combattants | Intérieur | Industrie | Economie et Finances | Autres |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1911,7 +1912,7 @@ Le FSPOEIE compte, au 31 décembre 2023, 352 établissements immatriculés et en
 Le programme 742 « Ouvriers des établissements industriels de l’État » est l’un des trois programmes de la mission Pensions. Il retrace les opérations de dépenses et de recettes du FSPOEIE mais également du fonds des rentes d’accidents du travail des ouvriers civils des établissements militaires (RATOCEM). Le solde budgétaire du programme 742 fait apparaître, en 2023, un résultat positif de 26,2 M€.
 
 <!-- tableau id=p068-t410 pages=68 -->
-Tableau 22 : Exécution budgétaire du programme 742 en 2023 (en M€)
+- **Titre** : Tableau 22 : Exécution budgétaire du programme 742 en 2023 (en M€)
 
 |  |  |
 | --- | --- |
@@ -1929,9 +1930,9 @@ Tableau 22 : Exécution budgétaire du programme 742 en 2023 (en M€)
 | › Recettes diverses | 9,6 |
 | › Autres financements | 0,1 |
 | SOLDE | 26,2 |
-<!-- /tableau -->
 
-Source : rapport annuel de performance de la mission Pensions pour l’année 2023
+- **Source** : rapport annuel de performance de la mission Pensions pour l’année 2023
+<!-- /tableau -->
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 69 -->
@@ -1939,7 +1940,7 @@ Source : rapport annuel de performance de la mission Pensions pour l’année 20
 Fonds spécial des pensions des ouvriers des établissements industriels d’État (FSPOEIE)
 
 <!-- tableau id=p069-t139 pages=69 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Loi du 21 mars 1928, Loi n° 49-1097 du 2 août 1949, loi n° 2003-775 du 21 août 2003. - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre 2004. | - Loi du 21 mars 1928, Loi n° 49-1097 du 2 août 1949, loi n° 2003-775 du 21 août 2003. - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre 2004. |
 | --- | --- | --- |
@@ -2031,7 +2032,7 @@ Les taux de cotisation applicables sont fonction de ces deux tranches et sont r�
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 72 -->
 
 <!-- tableau id=p072-t120 pages=72 -->
-Tableau 24 : Taux de cotisation réels depuis 1992
+- **Titre** : Tableau 24 : Taux de cotisation réels depuis 1992
 
 | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche A Période Agent Employeur | Tranche B Agent Employeur | Tranche B Agent Employeur |
 | --- | --- | --- | --- | --- |
@@ -2227,7 +2228,7 @@ Champ : liquidations 2023 de droit direct à l'Ircantec, régime salariés (les 
 Tableau 28 : Répartition des nouveaux retraités de droit direct du régime salarié de l'Ircantec ayant liquidé en 2023
 
 <!-- tableau id=p077-t133 pages=77 -->
-selon le statut et la fonction publique d'appartenance
+- **Titre** : selon le statut et la fonction publique d'appartenance
 
 |  |  | TOTAL | TOTAL | TOTAL | TOTAL | FPE | FPE | FPT | FPT | FPH | FPH |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2246,11 +2247,10 @@ selon le statut et la fonction publique d'appartenance
 |  | - dont retraités n'ayant jamais cotisé à l'Ircantec en tant qu'agent de la | 19 916 |  | 8,2% |  | - |  | - |  | - |  |
 | fonction publique (2) |  |  |  |  |  |  |  |  |  |  |  |
 |  | - Indéterminé |  | 173 |  | 0,1% |  | - |  | - |  | - |
+
+- **Source** : Ircantec. Traitement Ircantec et DGAFP, bureau des statistiques, des études et de l'évaluation.
+- **Champ** : liquidations 2023 de droit direct à l'Ircantec, régime salariés (les élus sont exclus). n.s.: non significatif.
 <!-- /tableau -->
-
-Source : Ircantec. Traitement Ircantec et DGAFP, bureau des statistiques, des études et de l'évaluation.
-
-Champ : liquidations 2023 de droit direct à l'Ircantec, régime salariés (les élus sont exclus). n.s.: non significatif.
 
 (1) Les titulaires de la FPT ou de la FPH occupant un emploi à temps non complet de moins de 28h hebdomadaires relèvent de l'Ircantec. Aucun titulaire à temps non complet n'est présent dans la FPE.
 
@@ -2263,7 +2263,7 @@ Champ : liquidations 2023 de droit direct à l'Ircantec, régime salariés (les 
 Tableau 29 : Répartition des effectifs en fonction des différentes périodicités pour le stock des retraités et pour le
 
 <!-- tableau id=p077-t578 pages=77 -->
-flux de nouveaux retraités 2023
+- **Titre** : flux de nouveaux retraités 2023
 
 | Périodicité Mensuelle | Stock des retraités à fin 2023 Effectifs % 548 200 23,6% | Stock des retraités à fin 2023 Effectifs % 548 200 23,6% | Flux nouveaux retraités 2023* Effectifs % 24 900 9,5% | Flux nouveaux retraités 2023* Effectifs % 24 900 9,5% |
 | --- | --- | --- | --- | --- |
@@ -2272,7 +2272,7 @@ flux de nouveaux retraités 2023
 | Capital unique |  |  | 145 100 | 55,1% |
 | Total | 2 326 400 | 100,0% | 263 300 | 100,0% |
 
-* inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
+- **Note** : * inclus liquidations de droit propre et pour conjoint, salariés et élus locaux
 <!-- /tableau -->
 
 En 2023, 55,1 % des nouveaux retraités ont perçu un capital unique, en hausse de 0,3 point par rapport à 2022. La hausse continue observée au cours des années précédentes résulte d’une baisse du non-recours au régime, qui était très élevé pour les affiliés ayant acquis peu de droits. La meilleure information des assurés grâce notamment au droit à l’information sur la retraite ainsi que les projets de simplification en gestion expliquent cette baisse du non-recours.
@@ -2283,7 +2283,7 @@ En 2023, 55,1 % des nouveaux retraités ont perçu un capital unique, en hausse 
 La rente moyenne annuelle versée par l’Ircantec s’élève à 1 689 €, avec 1 762 € pour les droits propres et 1 082 € pour les droits dérivés.
 
 <!-- tableau id=p078-t187 pages=78 -->
-Tableau 30 : Effectifs de pensionnés du régime à fin 2023 et montant moyen annuelle de la pension
+- **Titre** : Tableau 30 : Effectifs de pensionnés du régime à fin 2023 et montant moyen annuelle de la pension
 
 | Effectifs Catégorie | Effectifs Catégorie | Nb moyen de points | Pension moy. annuelle 2023 |
 | --- | --- | --- | --- |
@@ -2306,7 +2306,7 @@ Institution de retraite complémentaire des agents non titulaires de l’État e
 (Ircantec)
 
 <!-- tableau id=p079-t146 pages=79 -->
-I. Données juridiques
+- **Titre** : I. Données juridiques
 
 | Textes de référence | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. | - Décret n° 70-1277 du 23 décembre 1970 portant création d’un régime de retraites complémentaire des assurances sociales en faveur des agents non titulaires de l’État et des collectivités publiques. - Arrêté du 30 décembre 1970 relatif aux modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970. |
 | --- | --- | --- | --- |
@@ -2364,7 +2364,7 @@ Aux termes de l’article L. 115-2 du code général de la fonction publique : �
 Les premiers régimes de la fonction publique ont été créés sous l’Ancien Régime. Leur existence et leurs spécificités n’ont pas été remises en cause par la création de la Sécurité sociale en 1945.
 
 <!-- tableau id=p082-t311 pages=82 -->
-Tableau 30 : Principaux textes en matière de retraite des fonctionnaires jusqu’à la loi du 13 juillet 1983
+- **Titre** : Tableau 30 : Principaux textes en matière de retraite des fonctionnaires jusqu’à la loi du 13 juillet 1983
 
 | Textes | Apports principaux |
 | --- | --- |
@@ -2489,7 +2489,7 @@ L’objectif poursuivi par cet allongement est de prendre en compte l’augmenta
 Tableau 32 : Durée d’assurance requise pour atteindre le taux plein, pour les générations nées avant 1958
 
 <!-- tableau id=p084-t626 pages=84 -->
-(hors départs anticipés)
+- **Titre** : (hors départs anticipés)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2515,7 +2515,7 @@ La loi n° 2014-40 du 20 janvier 2014, en son article 2, a écarté à partir de
 Tableau 33 : Durée d’assurance requise pour atteindre le taux plein par génération née à partir de 1958
 
 <!-- tableau id=p085-t256 pages=85 -->
-(hors départs anticipés)
+- **Titre** : (hors départs anticipés)
 
 | septembre › Année de naissance | Année de naissance | De 1958 à 1960 | De 1958 à 1960 | Du 1er janvier 1961 au 31 août 1961 | Du 1er janvier 1961 au 31 août 1961 | septembre | Du 1er septembre › 1961 au 31 | 1963 | 1963 | 1964 | 1964 | 1965 et suivantes | 1965 et suivantes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2549,7 +2549,7 @@ Comme expliqué dans la Partie II, la réforme de 2010 a programmé d’ici à 2
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 86 -->
 
 <!-- tableau id=p086-t160 pages=86 -->
-Tableau 34 : Évolution du taux de cotisation salariale de la fonction publique de 2010 à 2020
+- **Titre** : Tableau 34 : Évolution du taux de cotisation salariale de la fonction publique de 2010 à 2020
 
 |  | 2010 | 2011 | du › 01/01/12 au 31/10/12 | du › 01/11/12 au 31/12/12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2576,7 +2576,7 @@ L’accord de 2015, outre la fusion des régimes Agirc et Arrco et la simplifica
 Enfin, l’accord de 2017 met en place une contribution d’équilibre général (CEG) se substituant à la cotisation association pour la gestion du fonds de financement (AGFF) et entraînant une hausse de +0,06 point sur la même assiette.
 
 <!-- tableau id=p086-t592 pages=86 -->
-Tableau 35 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
+- **Titre** : Tableau 35 : Taux de cotisation salariale des fonctionnaires et des ouvriers d’État
 
 |  | 2010 | 2011 | ≤ 10/2012 | > 10/2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2933,7 +2933,7 @@ Avec la loi n°2003-775 du 21 août 2003, le taux de minoration appliqué par tr
 Un exemple est présenté dans les deux dernières colonnes du tableau ci-après pour un assuré à qui il manquerait 5 années de durée d’assurance par rapport à la durée requise pour bénéficier d’une retraite à taux plein et qui se verrait appliquer, selon le régime d’affiliation et selon l’année au cours de laquelle il atteint l’âge d’ouverture des droits à retraite, un taux de décote allant de 3% à 37,5%.
 
 <!-- tableau id=p101-t403 pages=101 -->
-Tableau 37 : Taux de décote selon le régime et la génération
+- **Titre** : Tableau 37 : Taux de décote selon le régime et la génération
 
 | Année d’atteinte de l’âge légal de la retraite | Année d’atteinte de l’âge légal de la retraite | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote | Exemple : taux de décote pour une pension | Exemple : taux de décote pour une pension |
 | --- | --- | --- | --- | --- | --- |
@@ -3067,7 +3067,7 @@ son régime spécial ; - Création d’un nouvel âge de liquidation anticipé �
 Tableau 38 : Évolution des trimestres réputés cotisés pour la retraite anticipée pour longue carrière
 
 <!-- tableau id=p105-t330 pages=105 -->
-effectués dans la fonction publique ou dans un autre régime de base obligatoire
+- **Titre** : effectués dans la fonction publique ou dans un autre régime de base obligatoire
 
 | Avant 2012 | Depuis le 1er novembre 2012 | À compter du 1er avril 2014 |  |
 | --- | --- | --- | --- |
@@ -3114,7 +3114,7 @@ si l’activité a débuté avant l’âge de 16 ans ; de 60 ans pour un début 
 Tableau 39 : Conditions pour bénéficier de la retraite anticipée pour longue carrière dans la fonction
 
 <!-- tableau id=p107-t133 pages=107 -->
-publique
+- **Titre** : publique
 
 | Date de naissance | Début d'activité | Nombre de Age de départ trimestres autorisé : cotisés | Nombre de Age de départ trimestres autorisé : cotisés |
 | --- | --- | --- | --- |
@@ -3156,7 +3156,7 @@ publique
 | › | Avant 20 ans | 167 | 60 ans |
 | › Nés entre le 1er janvier 1960 et le 31 août 1961 (…) Nés à partir du 1er janvier 1970* | Avant 16 ans Avant 20 ans (…) Avant 16 ans Avant 18 ans Avant 20 ans Avant 21 ans | DAR + 8 T DAR (…) DAR | 58 ans 60 ans (…) 58 ans 60 ans 62 ans 63 ans |
 
-* Après complète montée en charge des 4 nouvelles bornes définies par la loi n°2023-270 du 14 avril 2023
+- **Note** : * Après complète montée en charge des 4 nouvelles bornes définies par la loi n°2023-270 du 14 avril 2023
 <!-- /tableau -->
 
 ###### 5) Le rachat des années d’études, dispositif commun au régime général et aux régimes de la fonction publique
@@ -3413,7 +3413,7 @@ fonctionnaires dont la limite d’âge est inférieure à 67 ans (ce qui recouvr
 Le bénéfice cumulé des reculs de limite d’âge, de prolongations d’activité et du maintien en fonctions ne peut conduire à être maintenu en fonctions au-delà de 70 ans, à la différence du régime général au sein duquel n’est prévue aucune limite d’âge.
 
 <!-- tableau id=p116-t190 pages=116-117 -->
-Tableau 41 : Les conditions d’âge et de durée d’assurance applicables aux fonctionnaires sédentaires
+- **Titre** : Tableau 41 : Les conditions d’âge et de durée d’assurance applicables aux fonctionnaires sédentaires
 
 | Agents sédentaires nés : | Année au cours de laquelle sont réunies les conditions d’âge d’ouverture des droits | Age d’ouverture des droits | Durée de référence (en T) | Age d’annulation de la décote | Limite d’âge |
 | --- | --- | --- | --- | --- | --- |
@@ -3551,7 +3551,7 @@ Depuis la réforme de 2010, le droit au minimum garanti (MIGA) n’est ouvert qu
 Tableau 43 : La condition d’âge pour bénéficier du minimum garanti, comparée avec l’âge d’ouverture des
 
 <!-- tableau id=p119-t374 pages=119 -->
-droits et l’âge d’annulation de la décote
+- **Titre** : droits et l’âge d’annulation de la décote
 
 | Agents sédentaires nés : | Âge d’ouverture des droits | Âge de bénéfice du MIGA | Âge |
 | --- | --- | --- | --- |
@@ -3585,9 +3585,9 @@ droits et l’âge d’annulation de la décote
 | ›› En 1966 | 63 ans et six mois | 67 ans | 67 ans |
 | › En 1967 | 63 ans et neuf mois | 67 ans | 67 ans |
 | › En 1968 et après | 64 ans | 67 ans | 67 ans |
-<!-- /tableau -->
 
-N.B. : ces âges diffèrent pour les agents relevant de la catégorie active.
+- **Note** : ces âges diffèrent pour les agents relevant de la catégorie active.
+<!-- /tableau -->
 
 Le minimum garanti reste par ailleurs alloué sans condition d’âge ou de durée d’assurance au titre des départs en retraite pour invalidité ou pour inaptitude physique, pour le fonctionnaire handicapé (avec une incapacité permanente d’au moins 50 %), parent d’un enfant handicapé, ou atteint ou dont le conjoint est atteint d’une infirmité ou d'une maladie incurable.
 
@@ -3621,7 +3621,7 @@ Source : direction du Budget
 NB : pour la proratisation entre 0 et 15 ans, la durée d’assurance requise pour le taux plein utilisée est celle applicable aux générations 1965 et suivantes (43 ans).
 
 <!-- tableau id=p121-t368 pages=121 -->
-Tableau 45 : Formule de calcul du minimum garanti
+- **Titre** : Tableau 45 : Formule de calcul du minimum garanti
 
 | Situation au moment de la liquidation : | « MIGA max » : Montant maximal, pour 40 ans et plus de services effectifs | Part du MIGA max pour une pension rémunérant moins de quinze années | Par année supplémentaire de 15 à 30 ans |  |
 | --- | --- | --- | --- | --- |
@@ -3632,15 +3632,15 @@ Tableau 45 : Formule de calcul du minimum garanti
 | ››› Invalide | IM 227 de 2004 revalorisé selon l'inflation (1325,01€ au 1er janvier 2024) | 57,5% x durée de service effectifs / 15 | 57,5% + 2,5% par an au-delà de 15 ans |  |
 | ›››› |  |  |  | 95% + 0,5% par an au-delà de 30 ans |
 
+- **Note** : le minimum garanti est complété par un autre dispositif pour les fonctionnaires atteints d'une invalidité d'un taux supérieur ou égal à 60 % et contraints de cesser leurs fonctions en raison d'une invalidité, dans certaines conditions, décrit par l'article L. 30 du CPCMR et l’article 34 du décret n° 2003-1306 du 26 décembre 2003. Dans ce cas, le montant de pension ne peut être inférieur à la moitié du traitement.
+
 30 ans à 40 ans :
 <!-- /tableau -->
-
-N.B. : le minimum garanti est complété par un autre dispositif pour les fonctionnaires atteints d'une invalidité d'un taux supérieur ou égal à 60 % et contraints de cesser leurs fonctions en raison d'une invalidité, dans certaines conditions, décrit par l'article L. 30 du CPCMR et l’article 34 du décret n° 2003-1306 du 26 décembre 2003. Dans ce cas, le montant de pension ne peut être inférieur à la moitié du traitement.
 
 L’application de cette formule aboutit aux montants ci-dessous :
 
 <!-- tableau id=p121-t606 pages=121 -->
-Tableau 46 : Montant mensuel du minimum garanti au 01/01/2024
+- **Titre** : Tableau 46 : Montant mensuel du minimum garanti au 01/01/2024
 
 | Années de services : | Montant mensuel : |
 | --- | --- |
@@ -3660,7 +3660,7 @@ Le décret n°2023-752 du 10 août 2023 prévoit également la prise en compte d
 ###### Encart statistique 1 : Les bénéficiaires du minimum garanti (nouveaux retraités en 2023)
 
 <!-- tableau id=p122-t272 pages=122 -->
-Tableau 47 : Caractéristiques des bénéficiaires du minimum garanti, dans les 3 fonctions publiques
+- **Titre** : Tableau 47 : Caractéristiques des bénéficiaires du minimum garanti, dans les 3 fonctions publiques
 
 |  | Effectifs | Part parmi les liquidations | Durée de services des bénéficiaires (en T) | Montant mensuel moyen de pension avant calcul du minimum garanti | Montant mensuel moyen de pension après calcul du minimum garanti | Gain |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3668,11 +3668,10 @@ Tableau 47 : Caractéristiques des bénéficiaires du minimum garanti, dans les 
 | FPE - militaires | 2 295 | 16,9% | 39 | 409 € | 475 € | \+66 € (16,1%) |
 | FPT | 12 760 | 27,3% | 84 | 757 € | n.d. | n.d. |
 | FPH | 5 514 | 22,3% | 87 | 764 € | n.d. | n.d. |
+
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions - CNRACL
+- **Note** : Durée de service des bénéficiaires = Durée de service acquis hors bonifications.
 <!-- /tableau -->
-
-Sources : DGFiP, Service des retraites de l'État, base des pensions - CNRACL
-
-Note : Durée de service des bénéficiaires = Durée de service acquis hors bonifications.
 
 Montant mensuel de pension = pension principale sans accessoires.
 
@@ -3783,15 +3782,15 @@ La Cour de justice de l’Union européenne, par sa décision du 17 juillet 2014
 La bonification de dépaysement (articles L. 12 a, R.11, R.12, D. 8 et D. 9, du CPCMR et 4° du I de l’article 15 du décret n°2003-1306 du 26 décembre 2003) s’ajoute aux services effectivement accomplis par le fonctionnaire civil qui en bénéficie. Elle est égale à une fraction variable, selon le territoire concerné, de la durée de ces services. L’article R. 11 du code précise la valeur de la bonification de dépaysement en fonction du lieu où ont été accomplis les services considérés :
 
 <!-- tableau id=p126-t529 pages=126 -->
-Tableau 48 : Taux de bonification de dépaysement acquise en fonction du territoire
+- **Titre** : Tableau 48 : Taux de bonification de dépaysement acquise en fonction du territoire
 
 | Algérie, Maroc, Tunisie (avant indépendance) | Ancienne AOF, Togo, Cameroun, ancienne | Autres territoires |
 | --- | --- | --- |
 | Indochine, anciens Établissements français dans l’Inde, Madagascar, Comores, Djibouti, îles Wallis et Futuna, TAAF. |  |  |
 | › Bonification du quart | Bonification de la moitié | Bonification du tiers |
-<!-- /tableau -->
 
-Lecture : Trois années de services effectuées aux États-Unis, en Chine ou en Afghanistan ouvrent droit à une annuité supplémentaire, de même que quatre années de services accomplies en Algérie.
+- **Lecture** : Trois années de services effectuées aux États-Unis, en Chine ou en Afghanistan ouvrent droit à une annuité supplémentaire, de même que quatre années de services accomplies en Algérie.
+<!-- /tableau -->
 
 Tous les territoires ultra-marins français, bien que faisant partie du territoire national, sont considérés comme ouvrant droit à la bonification de dépaysement du seul fait de leur localisation géographique « hors d’Europe ». Par conséquent, les services qui y sont accomplis par les fonctionnaires ouvrent droit à la bonification de dépaysement même si ceux-ci en sont originaires.
 
@@ -3819,7 +3818,7 @@ Les opérations de guerre donnent droit à la campagne double : une année de se
 En dehors de la campagne double, le militaire peut prétendre à différents avantages en fonction du territoire et de la situation dans lesquels il exerce ses fonctions.
 
 <!-- tableau id=p127-t463 pages=127 -->
-Tableau 49 : Bénéfices de campagne acquis en fonction du territoire
+- **Titre** : Tableau 49 : Bénéfices de campagne acquis en fonction du territoire
 
 |  | Pas de | Demi-campagne | Demi-campagne | Campagne |
 | --- | --- | --- | --- | --- |
@@ -3882,7 +3881,7 @@ Lors de leur admission à la retraite, les agents doivent avoir accompli au moin
 Tableau 50 : Pourcentage de retraités bénéficiaires d’une bonification de pension et
 
 <!-- tableau id=p129-t427 pages=129 -->
-gain moyen associé, dans les 3 fonctions publiques
+- **Titre** : gain moyen associé, dans les 3 fonctions publiques
 
 |  |  | Pour dépaysement | Pour enfant | Pour campagne militaire | Pour service aérien ou sous-marin | Pour enseignem ent technique | Du cinquième (L12) | Bonificatio ns non L12 | Ensemble (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3898,9 +3897,9 @@ gain moyen associé, dans les 3 fonctions publiques
 | › Gain sur le montant | Militaires | n.p. | 59 € | 101 € | 69 € | n.p. | 146 € | 59 € | 315 € |
 | ›› mensuel de la pension | FPT | n.d | n.d | n.d | n.d | n.d | n.d | n.d | n.d |
 |  | FPH | n.d | n.d | n.d | n.d | n.d | n.d | n.d | n.d |
-<!-- /tableau -->
 
-Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL n.p. = non pertinent         n.d. = non disponible         n.s. = non significatif.
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions – CNRACL n.p. = non pertinent n.d. = non disponible n.s. = non significatif.
+<!-- /tableau -->
 
 (1) Ensemble des personnes bénéficiant d'au moins une de ces bonifications, puis gain total pour ces personnes.
 
@@ -3922,7 +3921,7 @@ Dans les régimes spéciaux des fonctionnaires (art. L. 18 et R. 32 bis du CPCMR
 Tableau 51 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants
 
 <!-- tableau id=p130-t407 pages=130 -->
-parmi les pensions civiles et militaires entrées en paiement en 2023
+- **Titre** : parmi les pensions civiles et militaires entrées en paiement en 2023
 
 | Nombre d'enfants 3 | Majoration pour enfant 10% | Effectif 4 723 | Civils Hommes Coût moyen de la majoration pour Effectif enfant 255 5 555 | Civils Hommes Coût moyen de la majoration pour Effectif enfant 255 5 555 | Femmes Coût moyen de la majoration pour enfant 216 | Effectif 1 095 | Militaires Hommes Femmes Coût moyen de Coût moyen de la majoration Effectif la majoration pour enfant pour enfant 256 67 237 | Militaires Hommes Femmes Coût moyen de Coût moyen de la majoration Effectif la majoration pour enfant pour enfant 256 67 237 | Militaires Hommes Femmes Coût moyen de Coût moyen de la majoration Effectif la majoration pour enfant pour enfant 256 67 237 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3932,11 +3931,10 @@ parmi les pensions civiles et militaires entrées en paiement en 2023
 | 7 | 30% | 34 | 712 | 14 | 507 | 7 | 1 016 | 0 | n.p |
 | 8 et plus | 35% et plus | 28 | 783 | 6 | 566 | 7 | 1 452 | 0 | n.p |
 | Total |  | 6 317 | 302 | 6 827 | 236 | 1 465 | 323 | 83 | 252 |
+
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2023.
+- **Champ** : pensions civiles d'ayants droit entrées en paiement en 2023.
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2023.
-
-Champ : pensions civiles d'ayants droit entrées en paiement en 2023.
 
 Les montants figurant ci-dessus sont des montants mensuels payés, tenant compte des règles d'écrêtement en vigueur.
 
@@ -3950,7 +3948,7 @@ n.s. : secret statistique ou non significatif. n.p : non pertinent
 Tableau 52 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants
 
 <!-- tableau id=p131-t216 pages=131 -->
-parmi les pensions civiles et militaires en paiement au 31/12/2023
+- **Titre** : parmi les pensions civiles et militaires en paiement au 31/12/2023
 
 | Nombre d'enfants pris en compte 3 | Majoration pour enfant 10% | Effectif 150 573 | Civils Hommes Coût moyen de la majoration Effectif pour enfant 246 178 600 | Civils Hommes Coût moyen de la majoration Effectif pour enfant 246 178 600 | Femmes Coût moyen de la majoration pour enfant 189 | Effectif 66 692 | Militaires Hommes Coût moyen de la majoration Effectif pour enfant 212 3 272 | Militaires Hommes Coût moyen de la majoration Effectif pour enfant 212 3 272 | Femmes Coût moyen de la majoration pour enfant 151 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3960,11 +3958,10 @@ parmi les pensions civiles et militaires en paiement au 31/12/2023
 | 7 | 30% | 1 284 | 629 | 775 | 435 | 478 | 700 | 7 | 318 |
 | 8 et plus | 35% et plus | 1 163 | 626 | 520 | 515 | 336 | 895 | 3 | 595 |
 | Total |  | 205 909 | 290 | 225 441 | 209 | 90 633 | 259 | 3 977 | 168 |
+
+- **Source** : DGFiP, Service des retraites de l'État, bases des pensions 2023.
+- **Champ** : pensions civiles d'ayants droit en paiement au 31/12/2023.
 <!-- /tableau -->
-
-Source : DGFiP, Service des retraites de l'État, bases des pensions 2023.
-
-Champ : pensions civiles d'ayants droit en paiement au 31/12/2023.
 
 Les montants figurant ci-dessus sont des montants mensuels payés, tenant compte des règles d'écrêtement en vigueur.
 
@@ -3998,7 +3995,7 @@ Cette majoration peut également être accordée au fonctionnaire retraité (mê
 Tableau 53 : Pourcentage de retraités bénéficiaires d’une majoration de pension et
 
 <!-- tableau id=p132-t379 pages=132 -->
-montant moyen de cette majoration, dans les 3 fonctions publiques
+- **Titre** : montant moyen de cette majoration, dans les 3 fonctions publiques
 
 |  |  | Pour 3 enfants et plus | Pour handicap | Pour tierce personne |
 | --- | --- | --- | --- | --- |
@@ -4012,9 +4009,9 @@ montant moyen de cette majoration, dans les 3 fonctions publiques
 | › montant mensuel de | Militaires | 319 € | n.p. | n.p. |
 | › | FPT | 142 € | n.c. | 1 283 € |
 | › la pension | FPH | 153 € | n.c. | 1 283 € |
-<!-- /tableau -->
 
-Sources : DGFiP, Service des retraites de l'État, base des pensions - CNRACL n.c. = non concerné
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions - CNRACL n.c. = non concerné
+<!-- /tableau -->
 
 ###### 3) L’indemnité temporaire de retraite
 
@@ -4026,7 +4023,7 @@ Cette indemnité de retraite était calculée par application au montant en prin
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 133 -->
 
 <!-- tableau id=p133-t120 pages=133 -->
-Tableau 54 : Taux de l'indemnité temporaire dans les DOM-COM
+- **Titre** : Tableau 54 : Taux de l'indemnité temporaire dans les DOM-COM
 
 | Collectivité | Taux de l'indemnité temporaire |
 | --- | --- |
@@ -4191,7 +4188,7 @@ Enfin, la reprise d’activité sur un emploi de fonctionnaire titulaire (repris
 Tableau 56 : Pourcentage de retraité ayant cumulé leur pension avec de l’activité et
 
 <!-- tableau id=p137-t193 pages=137 -->
-leurs caractéristiques, dans les 3 fonctions publiques
+- **Titre** : leurs caractéristiques, dans les 3 fonctions publiques
 
 |  |  | Ensemble | Hommes | Femmes |
 | --- | --- | --- | --- | --- |
@@ -4204,11 +4201,10 @@ leurs caractéristiques, dans les 3 fonctions publiques
 | › Montant moyen de retraite perçu lors du cumul (en € courant 2008) | FPE Civils | 2 210 € | 2 407 € | 1 969 € |
 | › | Militaires | 2 439 € | - | - |
 | › | CNRACL | 1 719 € | 1 973 € | 1 652 € |
+
+- **Champ** : retraités de droit direct du SRE et de la CNRACL, nés en 1950, résidant en France ou à l'étranger, ayant liquidé un droit à retraite en 2015 ou avant, et avant l'âge de 66 ans, vivants au 31 décembre 2016
+- **Source** : DREES, EIR 2016.
 <!-- /tableau -->
-
-Champ : retraités de droit direct du SRE et de la CNRACL, nés en 1950, résidant en France ou à l'étranger, ayant liquidé un droit à retraite en 2015 ou avant, et avant l'âge de 66 ans, vivants au 31 décembre 2016
-
-Source : DREES, EIR 2016.
 
 Des données statistiques plus détaillées sont présentés dans le focus thématique sur le CER des fonctionnaires et militaires retraités dans le Jaune Pensions annexé au projet de loi de finances pour 2014 (partie V.3) : il présente les caractéristiques des pensionnés en situation de cumul et des indications sur les nouveaux droits à retraite acquis par le CER.
 
@@ -4365,7 +4361,7 @@ Le CPCMR (article L. 24) et ses dérogations pour les fonctionnaires civils de l
 Tableau 57 : Âges d’ouverture des droits et limites d’âge des principaux emplois de fonctionnaires classés
 
 <!-- tableau id=p143-t133 pages=143 -->
-en catégorie active
+- **Titre** : en catégorie active
 
 | Fonction publique de l'État | Âge d'ouverture des droits | Limite d'âge (1) |
 | --- | --- | --- |
@@ -4422,7 +4418,7 @@ en catégorie active
 ###### Encart statistique 5 : Les différents départs anticipés en retraite
 
 <!-- tableau id=p145-t157 pages=145 -->
-Tableau 58 : Taux de départs anticipés dans la fonction publique (flux 2023)
+- **Titre** : Tableau 58 : Taux de départs anticipés dans la fonction publique (flux 2023)
 
 |  |  | Pour services actifs (a) | Pour carrières longues | Pour invalidité | Pour motifs familiaux et handicap | Pour 3 enfants | Ensembe de départs réalisés réellemment avant age légal des sédentaires (b) | Total des effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4434,9 +4430,9 @@ Tableau 58 : Taux de départs anticipés dans la fonction publique (flux 2023)
 | › Age moyen à la liquidation | Militaires | n.p. | n.p. | 31,2 | n.s. | n.s. | n.p. | 45,7 |
 |  | FPT | 61,0 | 61,8 | 57,8 | 60,4 | 62,1 | 59,2 | 62,2 |
 |  | FPH | 60,2 | 61,7 | 55,7 | 59,7 | 60,5 | 58,8 | 60,9 |
-<!-- /tableau -->
 
-Champ : y compris soldes de réserve pour les militaires. n.p. = non pertinent. n.s. = non significatif.
+- **Champ** : y compris soldes de réserve pour les militaires. n.p. = non pertinent. n.s. = non significatif.
+<!-- /tableau -->
 
 (a) l’ensemble de ces départs sont représentés de manière exclusive les uns des autres : une personne ne peut pas ainsi être comptabilisé à la fois dans les départs pour services actifs et dans les départs pour 3 enfants.
 
@@ -4531,7 +4527,7 @@ Les effectifs des retraités des régimes de retraite de la fonction publique so
 Tableau 60 : Nombre total de pensionnés des régimes de retraite de la fonction publique (et parts relatives au sein
 
 <!-- tableau id=p151-t218 pages=151 -->
-de la fonction publique) et des ouvriers d’État en 1990, 2000, 2013, 2022 et 2023
+- **Titre** : de la fonction publique) et des ouvriers d’État en 1990, 2000, 2013, 2022 et 2023
 
 | Année | FPE : civils | FPE : civils | FPE : civils hors Orange et La Poste | FPE : civils hors Orange et La Poste | FPE : militaires | FPE : militaires | FPT et FPH (CNRACL) | FPT et FPH (CNRACL) | TOTAL 3FP | FSPOEIE (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4543,11 +4539,10 @@ de la fonction publique) et des ouvriers d’État en 1990, 2000, 2013, 2022 et 
 | › Progression 2023/1990, en moyenne par an | \+2,2% |  | n.d. |  | -0,2% |  | \+4,2% |  | \+2,3% | n.d. |
 | › Progression 2023/2000, en moyenne par an | \+2,0% |  | \+1,4% |  | -0,1% |  | \+4,0% |  | \+2,3% | -0,9% |
 | › Progression 2023/2022 | \+0,8% |  | \+0,9% |  | \+0,5% |  | \+3,2% |  | \+1,7% | -1,6% |
+
+- **Source** : DGFiP (SRE), CDC (CNRACL, FSPOEIE).
+- **Champ** : Nombre d’ayants droit (pension de droit direct) et d’ayants cause (pension de réversion) au 31 décembre 2023. FPE : bénéficiaires d’une pension de retraite civile ou militaire (y compris soldes de réserve) hors allocation temporaire d’invalidité (ATI) ; CNRACL : bénéficiaire d’une pension du régime de retraite des fonctions publiques territoriale et hospitalière.
 <!-- /tableau -->
-
-Sources : DGFiP (SRE), CDC (CNRACL, FSPOEIE).
-
-Champ : Nombre d’ayants droit (pension de droit direct) et d’ayants cause (pension de réversion) au 31 décembre 2023. FPE : bénéficiaires d’une pension de retraite civile ou militaire (y compris soldes de réserve) hors allocation temporaire d’invalidité (ATI) ; CNRACL : bénéficiaire d’une pension du régime de retraite des fonctions publiques territoriale et hospitalière.
 
 (*) Pour le régime des ouvriers d’État, ici assimilé à un régime de la fonction publique : pensions définitives uniquement.
 
@@ -4636,7 +4631,7 @@ PARTIE IV : PRINCIPALES DONNEES
 liée à un pic de mortalité observé fin 2022 (cf supra) compense la baisse des départs au titre de droits directs (cf tableau 70).
 
 <!-- tableau id=p155-t166 pages=155 -->
-Tableau 66 : Départs en retraites en 2022 et 2023
+- **Titre** : Tableau 66 : Départs en retraites en 2022 et 2023
 
 |  |  | Civils |  | Civils hors | Militaires | Militaires | Total FPE | Total FPE | CNRACL | CNRACL | TOTAL 3FP | TOTAL 3FP | FSPOEIE | FSPOEIE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4655,9 +4650,9 @@ Tableau 66 : Départs en retraites en 2022 et 2023
 | Progression |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 2023/2022 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Droits dérivés | \+19,1% | \+18,5% |  | \+15,0% |  | \+18,1% |  | \+1,1% |  | \+13,1% |  | -8,0% |  |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations.
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 <!-- p. 156 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 156 -->
@@ -4669,7 +4664,7 @@ PARTIE IV : PRINCIPALES DONNEES
 ###### 1) L’âge moyen à la radiation des cadres est stable pour les civils des trois fonctions publiques et les ouvriers d’Etat, il diminue de six mois pour les militaires entre 2022 et 2023.
 
 <!-- tableau id=p156-t175 pages=156 -->
-Tableau 67 : Âge moyen de départ en retraite en 2022 et 2023
+- **Titre** : Tableau 67 : Âge moyen de départ en retraite en 2022 et 2023
 
 |  |  | Fonctionnaires civils de l'État |  | Fonctionnaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Ouvriers d'Etat |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4681,11 +4676,10 @@ Tableau 67 : Âge moyen de départ en retraite en 2022 et 2023
 | › | Age à la radiation des | 62 ans et 2 mois | 62 ans et 2 mois |  | 45 ans et 7 mois | 61 ans et 11 mois | 60 ans et 6 mois | 60 ans et 1 mois |
 | › 2023 | cadres |  |  |  |  |  |  |  |
 |  | Age à la liquidation | 62 ans et 4 mois | 62 ans et 4 mois |  | 45 ans et 9 mois | 62 ans et 3 mois | 60 ans et 11 mois | 61 ans et 2 mois |
+
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2022 et 2023, y compris soldes de réserve pour les militaires, y compris départs anticipés pour carrières longues, invalidité, handicap et motifs familiaux.
+- **Note** : L’âge de radiation des cadres correspond à l’âge auquel le fonctionnaire a cessé d’appartenir au corps dans lequel il était titulaire d’un grade ou d’un emploi, tandis que l’âge de liquidation correspond à l’âge auquel la pension de retraite a été mise en paiement.
 <!-- /tableau -->
-
-Source : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2022 et 2023, y compris soldes de réserve pour les militaires, y compris départs anticipés pour carrières longues, invalidité, handicap et motifs familiaux.
-
-Note : L’âge de radiation des cadres correspond à l’âge auquel le fonctionnaire a cessé d’appartenir au corps dans lequel il était titulaire d’un grade ou d’un emploi, tandis que l’âge de liquidation correspond à l’âge auquel la pension de retraite a été mise en paiement.
 
 L’âge moyen de départ en retraite des fonctionnaires124, après avoir augmenté suite aux réformes des retraites de 2003 et 2010, a tendance à stagner.  En 2023, l’âge moyen de départ est stable pour l’ensemble des trois fonctions publiques civiles ; il diminue de 6 mois pour les militaires.
 
@@ -4696,7 +4690,7 @@ Ainsi, pour les fonctionnaires dits « sédentaires » des trois fonctions publi
 Tableau 68 : Âge moyen de départ en retraite pour les fonctionnaires civils,
 
 <!-- tableau id=p156-t688 pages=156 -->
-séparé entre catégories sédentaires et actives
+- **Titre** : séparé entre catégories sédentaires et actives
 
 |  | Fonctionnaires de l'État sédentaires | F l a | onctionnaires de | t s | Fonctionnaires erritoriaux édentaires | Fonctionnaires territoriaux de catégorie active | Fonctionnaires hospitaliers sédentaires | Fonctionnaires hospitaliers de catégorie active |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4712,7 +4706,7 @@ séparé entre catégories sédentaires et actives
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 157 -->
 
 <!-- tableau id=p157-t090 pages=157 -->
-PARTIE IV : PRINCIPALES DONNEES
+- **Titre** : PARTIE IV : PRINCIPALES DONNEES
 
 |  | Age à la | 63 ans et 10 mois | 60 ans et 1 mois |  | 60 ans et 10 mois | 63 ans et 0 mois | 60 ans et 1 mois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4723,14 +4717,14 @@ PARTIE IV : PRINCIPALES DONNEES
 | › | radiation des |  |  |  |  |  |  |
 | › 2023 | cadres |  |  |  |  |  |  |
 |  | Age à la liquidation | 63 ans et 11 mois | 60 ans et 2 mois | 63 ans et 8 mois | 61 ans et 0 mois | 63 ans et 1 mois | 60 ans et 3 mois |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2022 et 2023, y compris soldes de réserve pour les militaires, mais hors départs anticipés pour invalidité, motifs familiaux, handicap et carrière longue.
+- **Source** : DGFiP (Service des retraites de l’État) et Caisse des dépôts et consignations. Champ : Pensions de retraite d'ayants droit entrées en paiement en 2022 et 2023, y compris soldes de réserve pour les militaires, mais hors départs anticipés pour invalidité, motifs familiaux, handicap et carrière longue.
+<!-- /tableau -->
 
 L’existence de ces possibilités de départs en retraite avant l’âge d’ouverture des droits en vigueur de droit commun pour les catégories actives de la fonction publique explique que l’âge de départ en retraite d’un fonctionnaire (toutes fonctions publiques, hors militaires) est en moyenne inférieur d’environ 1 an et 8 mois à celui des salariés du secteur privé en 2023. Cet écart a tendance à se réduire depuis 1990, compte tenu de la baisse relative des catégories actives dans l’emploi public et des effets de la réforme de 2003. Ci-dessous le détail pour la FPE civile.
 
 <!-- tableau id=p157-t349 pages=157 -->
-Tableau 69 : Comparaison de l’âge de départ en retraite public – privé
+- **Titre** : Tableau 69 : Comparaison de l’âge de départ en retraite public – privé
 
 | Année | Public (*) | Public sédentaire | Privé (**) |
 | --- | --- | --- | --- |
@@ -4776,7 +4770,7 @@ Les départs anticipés pour carrière longue concernent un grand nombre d’age
 Au global, 61 % des agents de la FPE et 48 % des agents de la FPT liquident dans les conditions de droit commun, cette part étant de seulement 29 % dans la FPH.
 
 <!-- tableau id=p158-t275 pages=158 -->
-Tableau 70 : Nombre et répartition des départs par motifs en 2023 hors militaires
+- **Titre** : Tableau 70 : Nombre et répartition des départs par motifs en 2023 hors militaires
 
 |  | Total | départ pour ancienneté hors dispositif spécifique | départs anticipés › au titre de la catégorie active (pour ancienneté) | départs anticipés › pour carrière longue (pour ancienneté) | départs anticipés › pour invalidité | départs anticipés › pour motifs familiaux (et handicap pour le régime FPE) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4821,7 +4815,7 @@ Sources : Base des pensions de la DGFiP (Service des retraites de l’État) et 
 Pour les titulaires, l'âge à l'entrée en paiement de la pension peut, dans certains cas, être relativement éloigné de l'âge à la radiation des cadres. Une très forte proportion des titulaires (en particulier dans la fonction publique de l’État) et des militaires sont cependant encore en poste dans la fonction publique moins d’un an avant la mise en paiement de leur pension. Ce n’est a contrario pas le cas de près d’un quart des ouvriers d’État, en grande partie parce qu’ils travaillent dans un opérateur de l’État (les établissements d’enseignement militaires ou l’IGN par exemple) ou dans une entreprise de défense qui a été privatisée (Naval Group ou Nexter).
 
 <!-- tableau id=p160-t532 pages=160 -->
-Tableau 73 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation en 2023
+- **Titre** : Tableau 73 : Part des agents encore rémunérés dans la fonction publique moins d'un an avant la liquidation en 2023
 
 |  |  |  | Fonction | Fonction publique hospitalière |
 | --- | --- | --- | --- | --- |
@@ -4855,7 +4849,7 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 Sur la période 2000-2023, la progression de la pension moyenne a été supérieure à l’évolution des prix hors tabac sauf pour la fonction publique territoriale et les militaires, les progressions les plus importantes ayant concerné les pensions des ouvriers d’État et de la fonction publique hospitalière.
 
 <!-- tableau id=p161-t639 pages=161 -->
-Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2023
+- **Titre** : Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2023
 
 | Année | + | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4874,7 +4868,7 @@ Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2023
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 162 -->
 
 <!-- tableau id=p162-t089 pages=162 -->
-PARTIE IV : PRINCIPALES DONNEES
+- **Titre** : PARTIE IV : PRINCIPALES DONNEES
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4884,9 +4878,9 @@ PARTIE IV : PRINCIPALES DONNEES
 | › Progression annuelle | \+0,11% |  | -0,07% | \+0,34% | \+0,11% |  |
 | › |  | -0,01% |  |  |  | \+0,59% |
 | › au-dessus de l’inflation |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations.
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations.
+<!-- /tableau -->
 
 ###### 2) La pension moyenne des nouveaux pensionnés est supérieure à la pension moyenne du stock
 
@@ -4897,7 +4891,7 @@ Entre les années 2000 et 2023, la pension moyenne à la liquidation a réguliè
 Le ralentissement, puis le gel entre 2010 et 2016, puis de 2017 à 2022, de la valeur du point d’indice a pesé sur la progression de la pension moyenne, mais cet effet a pu être compensé par les refontes ou revalorisations des grilles, en particulier dans le cadre du Protocole Parcours, Carrières et Rémunérations (PPCR). La pension moyenne du flux de nouveaux pensionnés de 2023 varie de 1 360 € pour les fonctionnaires territoriaux à 2 388 € pour les fonctionnaires civils de l’État, en raison notamment des différences de composition entre catégories A, B et C de chaque versant de la fonction publique.
 
 <!-- tableau id=p162-t493 pages=162 -->
-Tableau 76 : Pension moyenne de droit direct des flux 2000, 2010 et 2023 (montant mensuel brut en € courants)
+- **Titre** : Tableau 76 : Pension moyenne de droit direct des flux 2000, 2010 et 2023 (montant mensuel brut en € courants)
 
 |  | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires | Fonctionnaires | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4911,9 +4905,9 @@ Tableau 76 : Pension moyenne de droit direct des flux 2000, 2010 et 2023 (montan
 | › 2010 |  |  |  |  |  |  |  |
 | › | 2 388 | 1 662 | 1 360 | 1 707 |  | 1 480 | 2 355 |
 | 2023 |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+<!-- /tableau -->
 
 [^126]: 126 Voir l’annexe B-14 pour une série sur l’indice moyen de liquidation.
 
@@ -4933,14 +4927,14 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 En se limitant aux départs pour ancienneté, les montants des pensions sont un peu plus élevés, en particulier pour les militaires), les départs pour invalidité des militaires donnant lieu à des pensions de retraite très faibles (583 € par mois)128 du fait de leur liquidation à un âge précoce (autour de 31 ans et 2 mois en moyenne). Hors militaires, les différences restent peu marquées.
 
 <!-- tableau id=p163-t474 pages=163 -->
-Tableau 78 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
+- **Titre** : Tableau 78 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
 
 | Année civils | Fonctionnaires civils | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2023 | 2 426 | 1 893 | 1 359 | 1 695 | 1 475 |  | n.d. |
-<!-- /tableau -->
 
-Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+- **Source** : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et consignations
+<!-- /tableau -->
 
 Les différences de montant de pension entre les versants de la fonction publique s’expliquent par plusieurs facteurs :
 
@@ -4960,7 +4954,7 @@ Les différences de montant de pension entre les versants de la fonction publiqu
 PARTIE IV : PRINCIPALES DONNEES
 
 <!-- tableau id=p164-t107 pages=164 -->
-Tableau 79 : Durée validée sur le flux de liquidations 2023
+- **Titre** : Tableau 79 : Durée validée sur le flux de liquidations 2023
 
 | En années | + | Fonctionnaires civils de l’État | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4988,7 +4982,7 @@ En 2023, le taux de liquidant bénéficiant du MIGA est très variable selon les
 En 2023, le minimum garanti a bénéficié à 4,6 % des femmes et 4,4 % des hommes à la FPE. Les catégories C sont les principales bénéficiaires du minimum garanti pour les civils avec 16,5 % des pensions qui sont concernées par le dispositif, suivies par les catégories B (3,8 %) et très peu de catégories A (0,2 %). 19,5 % des pensions militaires des non-officiers entrées en paiement en 2023 bénéficient en revanche du minimum garanti132.
 
 <!-- tableau id=p164-t554 pages=164 -->
-Tableau 80 : Effectifs et durées de services des liquidants en 2023 bénéficiaires du minimum garanti
+- **Titre** : Tableau 80 : Effectifs et durées de services des liquidants en 2023 bénéficiaires du minimum garanti
 
 |  |  | Effectifs | Pourcentage des | Durée de services des bénéficiaires |
 | --- | --- | --- | --- | --- |
@@ -4997,13 +4991,11 @@ Tableau 80 : Effectifs et durées de services des liquidants en 2023 bénéficia
 | › | FPE - militaires | 2 295 | 16,9% | 9 ans et 8 mois |
 | › | FPT | 12 760 | 27,3% | 20 ans et 12 mois |
 | › | FPH | 5 514 | 22,3% | 21 ans et 10 mois |
+
+- **Champ** : Pensions civiles et militaires d’ayants droit entrées en paiement en 2023 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées).
+- **Source** : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations.
+- **Note** : Les effectifs de ce tableau concernent uniquement les retraités dont la pension est en paiement à la date de l’extraction des données contrairement à ceux de la prtie IV.2
 <!-- /tableau -->
-
-Champ : Pensions civiles et militaires d’ayants droit entrées en paiement en 2023 et portées au minimum garanti (pour les pensions militaires, y compris soldes de réserve et pensions anciennement cristallisées).
-
-Source : Base des pensions de la DGFiP (Service des retraites de l'État) ; Caisse des dépôts et consignations.
-
-Note : Les effectifs de ce tableau concernent uniquement les retraités dont la pension est en paiement à la date de l’extraction des données contrairement à ceux de la prtie IV.2
 
 .
 
@@ -5052,7 +5044,7 @@ Pour ce qui concerne le temps partiel, il est, hors temps partiel de droit, pris
 Tableau 83 : Comparaison des durées de services et des indices moyens entre les bénéficiaires du minimum garanti et
 
 <!-- tableau id=p166-t702 pages=166 -->
-les autres liquidants
+- **Titre** : les autres liquidants
 
 |  | Durées de services moyennes en 2023 › Pensions portées au MG | Durées de services moyennes en 2023 › Autres pensions | Indices moyens en 2023 › Pensions portées au MG | Indices moyens en 2023 › Autres pensions |
 | --- | --- | --- | --- | --- |
@@ -5065,18 +5057,17 @@ les autres liquidants
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 167 -->
 
 <!-- tableau id=p167-t089 pages=167 -->
-PARTIE IV : PRINCIPALES DONNEES
+- **Titre** : PARTIE IV : PRINCIPALES DONNEES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | FPE - militaires | 9 ans et 8 mois | 27 ans et 6 mois | 364 | 565 |
 | FPT | 20 ans et 12 mois | 29 ans et 4 mois | 400 | 499 |
 | FPH | 21 ans et 10 mois | 31 ans et 11 mois | 395 | 537 |
+
+- **Champ** : Pensions ayants droit entrées en paiement en 2023.
+- **Source** : DGFiP – Service des retraites de l'État, base des pensions 2023 – CNRACL
 <!-- /tableau -->
-
-Champ : Pensions ayants droit entrées en paiement en 2023.
-
-Sources : DGFiP – Service des retraites de l'État, base des pensions 2023 – CNRACL
 
 <!-- p. 168 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 168 -->
@@ -5090,7 +5081,7 @@ Les indices jouent également un rôle très marqué pour distinguer les bénéf
 Les départs pour invalidité sont fréquemment associés au bénéfice du minimum garanti, en raison de conditions spécifiques applicables à ce type de départ : en effet, une pension liquidée pour invalidité peut être élevée au MIGA sans condition.
 
 <!-- tableau id=p168-t270 pages=168 -->
-Tableau 85 : Part de pensions portées au minimum garanti en 2023 par motif de départs
+- **Titre** : Tableau 85 : Part de pensions portées au minimum garanti en 2023 par motif de départs
 
 |  |  | FPE civils |  | Militaires | FPT |  | FPH |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5110,7 +5101,7 @@ Sources : DGFiP - Service des retraites de l'État, base des pensions 2023 – C
 Le gain financier apporté par le minimum garanti est de l'ordre de 15 à 21 % du montant moyen de pension avant application du MIGA. En 2023, il est plus élevé dans les fonctions publiques territoriale et hospitalière. Pour les militaires, le gain est plus faible, en lien avec les indices et les durées plus faibles des bénéficiaires militaires.
 
 <!-- tableau id=p168-t534 pages=168 -->
-Tableau 86 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2023
+- **Titre** : Tableau 86 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2023
 
 | Pensions portées au minimum garanti | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Taux de liquidation normal moyen (avant calcul du | Pensions portées au minimum garanti › Montant mensuel › moyen normal de pension avant application du | Pensions portées au minimum garanti › Montant mensuel › moyen de pension après application du minimum | Pensions portées au minimum garanti › Gain |
 | --- | --- | --- | --- | --- | --- |
@@ -5119,11 +5110,10 @@ Tableau 86 : Gain financier procuré par le minimum garanti pour les bénéficia
 | FPE Militaires | 364 | 22,6% | 409 € | 475 € | 66 € (16,1%) |
 | FPT | 400 | 39,6% | 757 € | n.d. | n.d. |
 | FPH | 395 | 41,2% | 764 € | n.d. | n.d. |
+
+- **Source** : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2023. Montant de pension incluant principal, accessoires et majoration pour enfants.
+- **Note** : Le calcul du gain procuré par le minimum garanti pour la FPT et la FPH n’est pas disponible cette année du fait d’une migration des Systèmes d’Information.
 <!-- /tableau -->
-
-Sources : DGFiP, Service des retraites de l'État, base des pensions – CNRACL. Champ : Pensions d’ayants droit entrées en paiement en 2023. Montant de pension incluant principal, accessoires et majoration pour enfants.
-
-Note : Le calcul du gain procuré par le minimum garanti pour la FPT et la FPH n’est pas disponible cette année du fait d’une migration des Systèmes d’Information.
 
 Jusqu'en 2003, le niveau le plus élevé du minimum garanti était atteint pour 25 années de services effectifs. Son montant correspondait à celui de l'indice 216, soit un niveau de pension de 1 045 euros brut par mois fin 2010. Pour les durées inférieures, son montant était proportionnel à ce niveau. La
 
@@ -5192,7 +5182,7 @@ Pour l’année 2016, le surcoût lié à la décristallisation des pensions a �
 PARTIE IV : PRINCIPALES DONNEES
 
 <!-- tableau id=p172-t108 pages=172 -->
-Tableau  87: Impact de la décristallisation pour 2016
+- **Titre** : Tableau  87: Impact de la décristallisation pour 2016
 
 |  | Pensions civiles › Effectifs Droit Droit direct dérivé | Pensions civiles › Effectifs Droit Droit direct dérivé | Pensions civiles › Montants * Droit Droit direct dérivé | Montants * Droit Droit direct dérivé | Effectifs Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Effectifs Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Montants * Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Montants * Droit Droit direct dérivé | Pensions civiles et Pensions militaires militaires de retraite › Effectifs Ensemble | Pensions civiles et Pensions militaires militaires de retraite › Montants* Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5205,7 +5195,7 @@ Tableau  87: Impact de la décristallisation pour 2016
 | Pensions concédées en premier droit à partir du 1er janvier 2011 |  |  |  |  |  |  |  |  |  |  |
 | › Surcoût sur l'année 2016 |  | 15 |  | 111 283 | 83 | 4 162 | 773 733 | 14 875 915 | 4 260 | 15 760 932 |
 
-* Montants en année pleine n.s. : non significatif du fait du faible effectif concerné. Source : DGFiP – Service des retraites de l’État. Champ : pensions anciennement cristallisées en paiement au 31/12/2016, base définitive. À compter de 2017, le surcoût lié à la décristallisation des pensions n’est plus suivi de manière distincte, les pensions anciennement cristallisées étant dorénavant comprises dans l’ensemble des effectifs et indicateurs diffusés.
+- **Note** : * Montants en année pleine n.s. : non significatif du fait du faible effectif concerné. Source : DGFiP – Service des retraites de l’État. Champ : pensions anciennement cristallisées en paiement au 31/12/2016, base définitive. À compter de 2017, le surcoût lié à la décristallisation des pensions n’est plus suivi de manière distincte, les pensions anciennement cristallisées étant dorénavant comprises dans l’ensemble des effectifs et indicateurs diffusés.
 <!-- /tableau -->
 
 ###### 4) Les pensions servies par la CNRACL et le FSPOEIE ont également été décristallisées par la loi de finances pour 2020
@@ -5363,7 +5353,7 @@ PARTIE V : PERSPECTIVES
 La poursuite de l’allongement de la durée d’assurance prévue dans le cadre de la loi de 2003 a été ensuite confirmée par le décret n° 2012-1487 du 27 décembre 2012. Cet allongement repose sur un partage des gains d’espérance de vie entre temps passé à la retraite et temps travaillé : partage d’un tiers pour la retraite et des deux tiers pour le travail. La réforme des retraites de 2014 a modifié ensuite cette règle (cf. infra). La réforme de 2023 a par la suite procédé à une accélération de la hausse de la durée d’assurance prévue par la loi de 2014 (cf. infra).
 
 <!-- tableau id=p180-t220 pages=180 -->
-Tableau 93 et 94 : Durée d’assurance requise pour atteindre le taux plein par génération
+- **Titre** : Tableau 93 et 94 : Durée d’assurance requise pour atteindre le taux plein par génération
 
 | des 60 | Année des 60 ans | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5410,7 +5400,7 @@ paramètres appliqués à la liquidation de la pension sont ainsi ceux de leur a
 La progressivité de la mise en place de ces facteurs d’incitation au maintien en activité diffère l’atteinte du plein effet de ces mesures, les générations étant progressivement concernées ; ainsi en 2023, 37 % des fonctionnaires partant en retraite sont soumis aux paramètres de l’année 2023 (168 ou 169 trimestres). Un décalage progressif est ainsi constaté : parmi les fonctionnaires partant en retraite en 2023, 99 % sont soumis à une durée d’assurance minimale supérieure à 40,5 ans (162 trimestres), contre moins de 40 % en 2010.
 
 <!-- tableau id=p181-t371 pages=181 -->
-Tableau 95 : Ventilation des nouvelles pensions civiles de droit direct selon la durée de référence
+- **Titre** : Tableau 95 : Ventilation des nouvelles pensions civiles de droit direct selon la durée de référence
 
 |  | Durée de référence | 2003 | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5430,9 +5420,9 @@ Tableau 95 : Ventilation des nouvelles pensions civiles de droit direct selon la
 |  | 167 | - | - | … | - | - | - | - | - | 0% | 0% | 1% | 12% | 22% | 44% | 53% | 55% | 42% |
 |  | 168 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 1% | 8% | 15% | 35% |
 |  | 169 | - | - | … | - | - | - | - | - | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 1% | 2% |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils.
+<!-- /tableau -->
 
 En revanche, si la durée de services et bonifications acquis a également augmenté sur longue période, elle connaît une certaine stabilité, voire une légère diminution sur la période récente, ce malgré la hausse de la durée d’assurance requise pour le taux plein. Ce phénomène peut s’expliquer par des entrées de plus en plus tardives dans la fonction publique, ainsi que par une progression des carrières mixtes, ou encore un recul des bonifications
 
@@ -5442,7 +5432,7 @@ En revanche, si la durée de services et bonifications acquis a également augme
 PARTIE V : PERSPECTIVES
 
 <!-- tableau id=p182-t124 pages=182 -->
-Tableau 96 : Durée moyenne des services et bonifications acquis selon le sexe et le motif de départ, des nouvelles pensions civiles de droit direct radiées pour ancienneté (en trimestres)
+- **Titre** : Tableau 96 : Durée moyenne des services et bonifications acquis selon le sexe et le motif de départ, des nouvelles pensions civiles de droit direct radiées pour ancienneté (en trimestres)
 
 |  |  | 2004 | … | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5456,7 +5446,7 @@ Tableau 96 : Durée moyenne des services et bonifications acquis selon le sexe e
 | › | Femmes | 142 | … | 147,6 | 147,8 | 147 | 146,7 | 146,7 | 147,1 | 146,1 | 146,3 |
 |  | Ensemble | 143,4 | … | 149,6 | 150,4 | 149,6 | 149,6 | 149,5 | 149,1 | 148,3 | 148,1 |
 
-* y compris radiation pour carrière longue Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
+- **Note** : * y compris radiation pour carrière longue Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté.
 <!-- /tableau -->
 
 <!-- p. 183 -->
@@ -5471,7 +5461,7 @@ Pour les militaires, les conditions de liquidation sont très spécifiques : l�
 Toutefois il convient de prendre en compte à la fois les effets des réformes des retraites et ceux liés à la réforme de leur statut qui ont pris effet au 1er juillet 2005 et qui ont notamment introduit un recul des limites d'âge : en 10 ans, la proportion de nouvelles pensions acquises sur la base d’une durée de 150 trimestres a été divisée par deux, et par cinq en 20 ans
 
 <!-- tableau id=p183-t319 pages=183 -->
-Tableau 97 : Ventilation des nouvelles pensions militaires de droit direct selon la durée de référence
+- **Titre** : Tableau 97 : Ventilation des nouvelles pensions militaires de droit direct selon la durée de référence
 
 |  | Durée de | 2003 | 2004 | … | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5492,9 +5482,9 @@ Tableau 97 : Ventilation des nouvelles pensions militaires de droit direct selon
 |  | 167 | - | - | … | - | - | - | - | 0% | 0% | 0% | 0% | 4% | 10% | 15% | 22% | 25% | 25% |
 |  | 168 | - | - | … | - | - | - | - | - | - | - | - | - | - | - | 4% | 7% | 12% |
 |  | 169 | - | - | … | - | - | - | - | - | - | - | - | - | - | - | - | 0% | 1% |
-<!-- /tableau -->
 
-Source : Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions militaires de droit direct radiés des cadres pour ancienneté (hors carrières longues).
+- **Source** : Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions militaires de droit direct radiés des cadres pour ancienneté (hors carrières longues).
+<!-- /tableau -->
 
 En conséquence, la durée moyenne des services et bonifications acquis a progressé de dix trimestres par rapport à 2003.
 
@@ -5504,7 +5494,7 @@ En conséquence, la durée moyenne des services et bonifications acquis a progre
 PARTIE V : PERSPECTIVES
 
 <!-- tableau id=p184-t112 pages=184 -->
-Tableau 98 : Caractéristiques moyennes des nouvelles pensions de droit direct des militaires
+- **Titre** : Tableau 98 : Caractéristiques moyennes des nouvelles pensions de droit direct des militaires
 
 | Flux Flux 2003 | Durée moyenne des services et des bonifications acquis (en trimestres) 138,1 | Age moyen à la radiation des cadres 45,14 | Taux moyen de liquidation après décote (1) 65,89 | Indice moyen de liquidation (1) 474 | Montant moyen annuel hors accessoires 17 242 € |
 | --- | --- | --- | --- | --- | --- |
@@ -5528,9 +5518,9 @@ Tableau 98 : Caractéristiques moyennes des nouvelles pensions de droit direct d
 | Flux 2021 | 150,3 | 48,9 | 66,1 | 572 | 21 775 € |
 | Flux 2022 | 150,2 | 48,9 | 66,0 | 569 | 22 349 € |
 | Flux 2023 | 148,1 | 48,6 | 65,1 | 568 | 22 024 € |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR – annexe tableau B-3. Champ : Nouvelles pensions de droit direct des militaires radiés des cadres pour ancienneté. (1) 2013 à 2023 : hors pensions élevées au minimum garanti.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR – annexe tableau B-3. Champ : Nouvelles pensions de droit direct des militaires radiés des cadres pour ancienneté. (1) 2013 à 2023 : hors pensions élevées au minimum garanti.
+<!-- /tableau -->
 
 ###### 3) Fonctions publiques territoriale et hospitalière
 
@@ -5595,7 +5585,7 @@ Toutes catégories confondues, l’âge moyen à la liquidation des femmes reste
 Tableau 101 : Âge moyen à la première mise en paiement des nouvelles pensions civiles de droit direct pour motif
 
 <!-- tableau id=p186-t595 pages=186 -->
-d’ancienneté, par sexe
+- **Titre** : d’ancienneté, par sexe
 
 |  |  | 2004 | 2005 | … | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5608,9 +5598,9 @@ d’ancienneté, par sexe
 | › Ensemble des civils | Hommes | 58,2 | 58,3 | … | 59,8 | 60,4 | 60,8 | 61,1 | 61,3 | 61,4 | 61,5 | 61,9 | 62,1 | 62,3 | 62,6 | 62,7 | 62,8 |
 |  | Femmes | 59,1 | 59,2 | … | 60,6 | 61 | 61,2 | 61,5 | 61,8 | 61,8 | 62 | 62,2 | 62,3 | 62,4 | 62,7 | 62,9 | 63,0 |
 |  | Ensemble | 58,7 | 58,7 | … | 60,2 | 60,7 | 61 | 61,3 | 61,5 | 61,6 | 61,7 | 62 | 62,2 | 62,3 | 62,5 | 62,6 | 62,8 |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté
+<!-- /tableau -->
 
 <!-- p. 187 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 187 -->
@@ -5624,7 +5614,7 @@ La CNRACL présente un bilan comparable au régime des fonctionnaires de l’Ét
 Tableau 102 : Age moyen de première mise en paiement de la pension, par année et par type de départ à
 
 <!-- tableau id=p187-t209 pages=187 -->
-la CNRACL
+- **Titre** : la CNRACL
 
 |  | Type de | 2004 | 2004 | 2005 | 2005 | … | … | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2015 |  | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5642,9 +5632,9 @@ la CNRACL
 |  | Total | 57,6 |  | 57,4 |  | … |  | 57 |  | 60,1 |  | 60,3 |  | 60,7 | 61 |  | 61,2 |  | 61,4 |  | 61,6 |  | 61,8 |  | 61,7 |  | 61,7 |  | 62,3 |  |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 61 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | vieillesse |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL
+- **Source** : CNRACL
+<!-- /tableau -->
 
 #### Dispositif de surcote / décote
 
@@ -5676,7 +5666,7 @@ Le montant moyen mensuel de la surcote était de 37 € mensuels en 2004 et de 1
 En lien avec l’allongement de la durée concernée par le nouveau taux de surcote, le montant moyen mensuel de la surcote poursuit sa progression de 2012 à 2014 pour atteindre 323 € par mois. Depuis 2014, le montant accusait une baisse tendancielle pouvant s’expliquer par l’allongement de la durée d’assurance nécessaire pour le taux plein, atteignant un montant mensuel de 225 € en 2021. Le montant moyen de surcote atteint 248€ pour le flux 2023.
 
 <!-- tableau id=p188-t554 pages=188 -->
-Tableau 103 : Les nouvelles pensions civiles de l’État de droit direct avec de la surcote
+- **Titre** : Tableau 103 : Les nouvelles pensions civiles de l’État de droit direct avec de la surcote
 
 |  |  |  | 2004 |  | … |  | 2011 |  | 2012 |  | 2013 | 2014 | 2015 | 2016 |  | 2017 |  | 2018 |  | 2019 |  | 2020 |  | 2021 |  | 2022 |  | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5685,9 +5675,9 @@ Tableau 103 : Les nouvelles pensions civiles de l’État de droit direct avec d
 | › bénéficiaires |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | Montant mensuel de | 37 € |  | … |  |  | 235 |  | 293 |  | 304 | 323 | 317 € | 290 | 271 € |  |  | 248 |  | 237 |  | 227 |  | 225 |  | 245 |  | 248 |
 | › | surcote moyen |  |  |  |  |  | € |  | € |  | € | € |  | € |  |  |  | € |  | € |  | € |  | € |  | € |  | € |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Les nouvelles pensions civiles de droit direct.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Les nouvelles pensions civiles de droit direct.
+<!-- /tableau -->
 
 ###### Décote
 
@@ -5701,7 +5691,7 @@ En 2023, la part des nouveaux retraités civils concernés par la décote est de
 PARTIE V : PERSPECTIVES
 
 <!-- tableau id=p189-t111 pages=189 -->
-Tableau 104 : Les nouvelles pensions civiles de l’État de droit direct avec de la décote
+- **Titre** : Tableau 104 : Les nouvelles pensions civiles de l’État de droit direct avec de la décote
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5712,18 +5702,17 @@ Tableau 104 : Les nouvelles pensions civiles de l’État de droit direct avec d
 | › Montant mensuel de | -7€ |  | … |  | -74 € |  | -96 € |  | -121 € |  | -141 € | -156 € | -163 € |  |  | -180 |  | € -187 € |  | -197 € |  | -197 € |  | -209 € | -219 € |
 |  |  |  |  |  |  |  |  |  |  | -138 € |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | décote moyen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR.
+- **Champ** : Les nouvelles pensions civiles de droit direct.
 <!-- /tableau -->
-
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR.
-
-Champ : Les nouvelles pensions civiles de droit direct.
 
 ###### 2) Fonctions publiques territoriale et hospitalière
 
 En 2023, la surcote concerne 24 % du flux des liquidants de droit direct à la CNRACL, et procure un gain moyen mensuel de 161 € à ces nouveaux pensionnés.
 
 <!-- tableau id=p189-t292 pages=189 -->
-Tableau 105 : Fonctionnaires hospitaliers et territoriaux bénéficiaires de la surcote
+- **Titre** : Tableau 105 : Fonctionnaires hospitaliers et territoriaux bénéficiaires de la surcote
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5746,14 +5735,14 @@ Tableau 105 : Fonctionnaires hospitaliers et territoriaux bénéficiaires de la 
 | ›› | Montant mensuel | 22 € |  | … |  | 182 € | 198 € | 189 € | 172 € |  | 165 € | 160 € |  | 153 € |  | 161 € |  | 161 € |
 | ›› |  |  |  |  |  |  |  |  |  | 177 € |  |  | 156 € |  |  |  |  |  |
 | › | de surcote moyen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL – annexe tableau B-1. Champ : nouvelles pensions de droit direct.
+- **Source** : CNRACL – annexe tableau B-1. Champ : nouvelles pensions de droit direct.
+<!-- /tableau -->
 
 Sur le flux 2023 des pensionnés vieillesse de droit direct de la CNRACL, la perte moyenne occasionnée par la décote s’établit à 126 € et concerne 10 % des affiliés. La perte moyenne est plus importante sur les agents de la FPH que sur ceux de la FPT.
 
 <!-- tableau id=p189-t555 pages=189 -->
-Tableau 106 : Fonctionnaires hospitaliers et territoriaux concernés par la décote
+- **Titre** : Tableau 106 : Fonctionnaires hospitaliers et territoriaux concernés par la décote
 
 |  |  | 2013 | 2014 | 2015 | 2016 |  | 2017 | 2018 | 2019 |  | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5769,9 +5758,9 @@ Tableau 106 : Fonctionnaires hospitaliers et territoriaux concernés par la déc
 | ›› |  | 8% |  |  | 6% |  |  |  |  |  |  |  |  |  |
 | ››› | Montant mensuel de décote moyen |  | -98 € | -97 € |  | -112 € |  | -114 € | -117 € | -114 € |  | -116 € | -126 € | -126 € |
 | ›› |  | -86 € |  |  | -104 € |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : CNRACL Champ : nouvelles pensions de droit direct.
+- **Source** : CNRACL Champ : nouvelles pensions de droit direct.
+<!-- /tableau -->
 
 <!-- p. 190 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 190 -->
@@ -5787,7 +5776,7 @@ Ainsi, la surcote permet de compenser en partie l’effet de la baisse de taux. 
 Tableau 107 : Taux de liquidation des nouvelles pensions civiles de droit direct avec radiation des cadres
 
 <!-- tableau id=p190-t351 pages=190 -->
-pour ancienneté (hors minimum garanti)
+- **Titre** : pour ancienneté (hors minimum garanti)
 
 |  |  |  | 2004 | 2005 |  | … | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |  | 2019 |  | 2020 | 2021 |  | 2022 |  | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5803,16 +5792,16 @@ pour ancienneté (hors minimum garanti)
 | › | % de liquidation avec |  |  |  | … |  | 58,35 | 57,72 |  | 58,1 | 57,34 | 54,76 |  | 54,04 |  | 54,36 | 54,89 |  | 54,98 |  | 54,87 |  |
 | + |  |  |  |  |  |  | 59,6 |  |  |  |  | 56,73 |  |  |  |  |  |  |  |  |  |  |
 | › décote |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État, bases des pensions 2003 à 2023. Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
+- **Source** : DGFiP - Service des retraites de l'État, bases des pensions 2003 à 2023. Champ : Flux de nouveaux retraités civils ayants droit liquidant pour ancienneté, dont la pension a commencé à être payée l’année considérée.
+<!-- /tableau -->
 
 Les différences de montant de pension et taux de liquidation entre versants de la fonction publique et catégories statutaires s’expliquent principalement par la structure des emplois et les durées de carrière (cf. partie IV.4). Pour les militaires, l’absence de dispositif de surcote explique mécaniquement un taux moyen de liquidation hors décote/surcote supérieur au taux moyen de liquidation après décote.
 
 Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidation des nouvelles pensions de
 
 <!-- tableau id=p190-t614 pages=190 -->
-droit direct par versant et catégorie statutaire
+- **Titre** : droit direct par versant et catégorie statutaire
 
 | Versant/ Catégorie statutaire | + | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -5831,7 +5820,7 @@ droit direct par versant et catégorie statutaire
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique 191 -->
 
 <!-- tableau id=p191-t095 pages=191 -->
-PARTIE V : PERSPECTIVES
+- **Titre** : PARTIE V : PERSPECTIVES
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5846,9 +5835,9 @@ PARTIE V : PERSPECTIVES
 | › Catégorie C | 7 468 | 1 198 | 48,4% | 47,9% |
 | › Non renseigné | 260 | 1 387 | 41,8% | 41,6% |
 | Ensemble CNRACL (FPT/FPH) | 72 794 | 1 480 | 53,4% | 52,4% |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l'État, CNRACL. Champ : Nouveaux retraités ayant droit dont la pension est entrée en paiement en 2023. (1) Montant moyen de pension y compris accessoires. Pour la CNRACL, les montants moyens sont ceux des pensions mises en paiement. (2) Hors pensions portées au minimum garanti pour la fonction publique d'État.
+- **Source** : DGFiP - Service des retraites de l'État, CNRACL. Champ : Nouveaux retraités ayant droit dont la pension est entrée en paiement en 2023. (1) Montant moyen de pension y compris accessoires. Pour la CNRACL, les montants moyens sont ceux des pensions mises en paiement. (2) Hors pensions portées au minimum garanti pour la fonction publique d'État.
+<!-- /tableau -->
 
 #### Autres dispositifs modifiés par les réformes de 2003 et 2010
 
@@ -5870,7 +5859,7 @@ La réforme de 2010 a induit des conditions plus restrictives dans l’attributi
 PARTIE V : PERSPECTIVES
 
 <!-- tableau id=p192-t112 pages=192 -->
-Tableau 109 : Pensions élevées au minimum garanti
+- **Titre** : Tableau 109 : Pensions élevées au minimum garanti
 
 | Flux 2003 | Taux de liquidation moyen retenu pour le calcul 89,77 | Montant principal moyen annuel 10 179 € |
 | --- | --- | --- |
@@ -5893,9 +5882,9 @@ Tableau 109 : Pensions élevées au minimum garanti
 | Flux 2021 | 76,07 | 10 806 € |
 | Flux 2022 | 76,76 | 11 475 € |
 | Flux 2023 | 76,47 | 11 528 € |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté, élevées au minimum garanti.
+- **Source** : DGFiP - Service des retraites de l’État, bases des pensions PCMR. Champ : Nouvelles pensions de droit direct des civils radiés pour ancienneté, élevées au minimum garanti.
+<!-- /tableau -->
 
 ###### Pensions de veufs
 
@@ -5930,7 +5919,7 @@ PARTIE V : PERSPECTIVES
 Tableau 110 : Impact de la réforme de 2010 sur les régimes de retraite des agents des trois fonctions
 
 <!-- tableau id=p194-t124 pages=194 -->
-publiques sur la période 2011-2018
+- **Titre** : publiques sur la période 2011-2018
 
 | en Md€ courants | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5978,9 +5967,9 @@ Tableau 111 : Impact de l’élargissement de juillet 2012 du dispositif de « r
 | dépense supplémentaire liée aux départs anticipés | 0,01 | 0,06 | 0,12 | 0,22 | 0,28 | 0,34 | 0,36 |
 | impact en recette - relèvement du taux de cotisation | 0,02 | 0,09 | 0,14 | 0,2 | 0,25 | 0,25 | 0,25 |
 | Total 3 FP | 0,03 | 0,02 | 0,00 | -0,08 | -0,13 | -0,20 | -0,20 |
-<!-- /tableau -->
 
-Source : FPE : DGFiP – Service des retraites de l’État et direction du budget et CNRACL : Caisse des Dépôts et Consignations. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de l’élargissement du dispositif au-delà de 2018.
+- **Source** : FPE : DGFiP – Service des retraites de l’État et direction du budget et CNRACL : Caisse des Dépôts et Consignations. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de l’élargissement du dispositif au-delà de 2018.
+<!-- /tableau -->
 
 L’extension de l’accès aux carrières longues a permis à 2 915 fonctionnaires de la fonction publique d’État d’anticiper leur départ dès 2012. Ce nombre de départs pour carrière longue a progressé pour atteindre 7 659 départs en 2019.
 
@@ -6008,7 +5997,7 @@ PARTIE V : PERSPECTIVES
 Tableau 112 : Amélioration de la situation financière des régimes de retraite la FPE et des ouvriers d’État
 
 <!-- tableau id=p196-t370 pages=196 -->
-apportée par la réforme 2013 entre 2014 et 2018
+- **Titre** : apportée par la réforme 2013 entre 2014 et 2018
 
 | en Md€ courants | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -6019,11 +6008,10 @@ apportée par la réforme 2013 entre 2014 et 2018
 | › Impacts en recette | 0,03 | 0,07 | 0,11 | 0,15 | 0,18 |
 | Augmentation recette cotisation salariale P741 | 0,03 | 0,07 | 0,11 | 0,15 | 0,18 |
 | Augmentation recette cotisation salariale P742 | < 0,01 | < 0,01 | < 0,01 | < 0,01 | < 0,01 |
+
+- **Source** : direction du Budget et Service des retraites de l’État (SRE) de la DGFiP.
+- **Lecture** : En 2018, la réforme contribue à l’amélioration de la situation financière du régime de la FPE pour +0,46 Md€, dont +0,18 Md€ de recettes supplémentaires et -0,28 Md€ de réductions de dépenses. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de la réforme de 2013 au-delà de 2018.
 <!-- /tableau -->
-
-Source : direction du Budget et Service des retraites de l’État (SRE) de la DGFiP.
-
-Lecture : En 2018, la réforme contribue à l’amélioration de la situation financière du régime de la FPE pour +0,46 Md€, dont +0,18 Md€ de recettes supplémentaires et -0,28 Md€ de réductions de dépenses. La correction des effets démographiques et économiques, ainsi que celle relatives aux nouvelles dispositions législatives ou réglementaires prises après 2010 rendent coûteux le suivi opérationnel des impacts de la réforme de 2013 au-delà de 2018.
 
 #### La réforme des retraites de 2023
 
@@ -6083,7 +6071,7 @@ PARTIE V : PERSPECTIVES
 revalorisées de +0,8 % au 1er janvier 2023, et les pensions d’invalidité de +1,6 % au 1er avril 2023.
 
 <!-- tableau id=p199-t166 pages=199 -->
-Tableau 113 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité
+- **Titre** : Tableau 113 : Le taux de revalorisation des pensions de retraite et des pensions d’invalidité
 
 |  | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
 | --- | --- | --- | --- | --- |
@@ -6106,9 +6094,9 @@ Tableau 113 : Le taux de revalorisation des pensions de retraite et des pensions
 | ›› 01/07/2022 | 4,00% |  | 01/07/2022 | 4,00% |
 | ›› 01/01/2023 | 0,80% |  | 01/04/2023 | 1,60% |
 | › 01/01/2024 | 5,30% |  | 01/04/2024 | 4,60% |
-<!-- /tableau -->
 
-Source : DGFiP - Service des retraites de l’État
+- **Source** : DGFiP - Service des retraites de l’État
+<!-- /tableau -->
 
 #### La mise en œuvre du protocole « PPCR » à partir de 2016 a rapidement stimulé les recettes de cotisations tout en augmentant durablement les dépenses de pensions des régimes de la fonction publique
 
@@ -6203,15 +6191,15 @@ PARTIE V : PERSPECTIVES
 S’agissant de la CNRACL, sur la base de ces hypothèses, les projections du COR de juin 2024 ont confirmé la dégradation de son rapport démographique entre cotisants et pensionnés tout au long de la projection. Sur la base de ces hypothèses, le ratio démographique du régime de la fonction publique d’État serait stable :
 
 <!-- tableau id=p203-t240 pages=203 -->
-Tableau 115 : Évolution du ratio démographique des régimes de retraite de la fonction publique
+- **Titre** : Tableau 115 : Évolution du ratio démographique des régimes de retraite de la fonction publique
 
 | Rapport démographique corrigé * | 2024 | 2030 | 2040 | 2050 | 2060 | 2070 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Fonctionnaires civils et militaires de l'État | 0,9 | 0,9 | 0,9 | 0,9 | 0,9 | 0,9 |
 | Fonctionnaires territoriaux et hospitaliers (CNRACL) | 1,5 | 1,3 | 1,1 | 1,0 | 1,0 | 0,9 |
-<!-- /tableau -->
 
-Source : - Calculs réalisés dans le cadre de l’exercice de projections du COR de juin 2024 par le SRE et la CNRACL
+- **Source** : - Calculs réalisés dans le cadre de l’exercice de projections du COR de juin 2024 par le SRE et la CNRACL
+<!-- /tableau -->
 
 * Le rapport démographique corrigé est le rapport entre, d’une part, le nombre de cotisants et, d’autre part, la somme du nombre de retraités de droits directs et de la moitié du nombre de retraités de droits dérivés.
 
@@ -6256,15 +6244,15 @@ A titre de comparaison, l’évolution démographique devrait également peser s
 Les projections figurent dans le tableau ci-dessous :
 
 <!-- tableau id=p205-t554 pages=205 -->
-Tableau 117 : Évolution du ratio démographique corrigé des régimes de droit commun
+- **Titre** : Tableau 117 : Évolution du ratio démographique corrigé des régimes de droit commun
 
 | Rapport démographique corrigé * | 2024 | 2030 | 2040 | 2050 | 2060 | 2070 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Cnav (régime général de base) | 1,4 | 1,4 | 1,3 | 1,2 | 1,1 | 1,1 |
 | Régime complémentaire Agirc-Arrco | 1,4 | 1,3 | 1,2 | 1,1 | 1,0 | 0,9 |
-<!-- /tableau -->
 
-Source : Calculs réalisés dans le cadre de l’exercice de projections du COR de juin 2024.
+- **Source** : Calculs réalisés dans le cadre de l’exercice de projections du COR de juin 2024.
+<!-- /tableau -->
 
 * Le rapport démographique corrigé est le rapport entre, d’une part, la somme du nombre de retraités de droits directs et de la moitié du nombre de retraités de droits dérivés et, d’autre part, le nombre de cotisants.
 
@@ -6315,14 +6303,14 @@ fonctionnaires et, en projection, des hypothèses techniques portant sur la vale
 Le solde technique de la CNRACL, excédentaire jusqu’en 2021, est déficitaire en 2023 (-0,1 % du PIB). Il se dégraderait tout au long de la période de projection, plus rapidement jusqu’en 2050, en lien avec l’augmentation de la part des dépenses du régime dans le PIB et sans apport de nouvelles ressources.
 
 <!-- tableau id=p207-t290 pages=207 -->
-Tableau 118 : Évolution du solde technique de la CNRACL
+- **Titre** : Tableau 118 : Évolution du solde technique de la CNRACL
 
 |  | Solde technique en % du PIB | 2024 | 2030 | 2040 | 2050 | 2060 | 2070 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNRACL |  | -0,1 | -0,3 | -0,4 | -0,4 | -0,4 | -0,3 |
-<!-- /tableau -->
 
-Source : Calculs réalisés par la CNRACL dans le cadre de l’exercice de projections du COR de juin 2024
+- **Source** : Calculs réalisés par la CNRACL dans le cadre de l’exercice de projections du COR de juin 2024
+<!-- /tableau -->
 
 <!-- p. 208 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique ANNEXES 208 -->
@@ -6931,10 +6919,8 @@ Source : CNRACL. Champ : Ensemble des départs anticipés, hors départs pour in
 
 ###### TABLEAU N°D-1
 
-###### Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
-
 <!-- tableau id=p258-t211 pages=258 -->
-Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
+- **Titre** : Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6974,9 +6960,9 @@ Dépenses de pension et recettes de cotisations des régimes des trois versants 
 | ›› 2023 | 49 800 | \+3,8% | 10 370 | \+3,0% | 60 170 | \+3,6% | 10,0% | 1 942 | \+2,0% | 317 | -3,9% | 26 118 | \+6,5% | 24 392 | \+3,6% |
 | ›› évolution +300,5% 2023/1990 |  |  |  | \+84,7% |  | \+233,4% |  |  | \+85,2% |  | \+12,0% |  | \+616,9% |  | \+348,6% |
 | › en moyenne +4,3% annuelle |  |  |  | \+1,9% |  | \+3,7% |  |  | \+1,9% |  | \+0,3% |  | \+6,2% |  | \+4,7% |
-<!-- /tableau -->
 
-Sources : DGFiP - Service des retraites de l'Etat  (ACCT jusqu’en 2005, INDIA-LOLF 2006-2011, Chorus depuis 2012) ; CNRACL et FSPOEIE. (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Poids des dépenses de pension prises en charge par l'État, au sein des dépenses du budget général nettes des remboursements et dégrèvements (données d'exécution). Depuis 2006, ce poids est limité à la contribution de l'État au CAS Pensions. (3) Sont prises en compte les cotisations normales, les autres cotisations et produits affectées ainsi que l'exonération CCAS. En revanche, sont exclues les cotisations rétroactives. Cette annexe doit être distinguée de l'annexe D-4 qui, elle, comptabilise l'ensemble des cotisations et produits affectés de la CNRACL y compris les cotisations rétroactives.
+- **Source** : DGFiP - Service des retraites de l'Etat (ACCT jusqu’en 2005, INDIA-LOLF 2006-2011, Chorus depuis 2012) ; CNRACL et FSPOEIE. (1) Pensions attribuées aux titulaires de la FPT et FPH, dont la durée hebdomadaire de travail est d'au minimum 28 heures. Les médecins hospitaliers, qui relèvent du régime général et de l'Ircantec ne sont pas pris en compte. (2) Poids des dépenses de pension prises en charge par l'État, au sein des dépenses du budget général nettes des remboursements et dégrèvements (données d'exécution). Depuis 2006, ce poids est limité à la contribution de l'État au CAS Pensions. (3) Sont prises en compte les cotisations normales, les autres cotisations et produits affectées ainsi que l'exonération CCAS. En revanche, sont exclues les cotisations rétroactives. Cette annexe doit être distinguée de l'annexe D-4 qui, elle, comptabilise l'ensemble des cotisations et produits affectés de la CNRACL y compris les cotisations rétroactives.
+<!-- /tableau -->
 
 <!-- p. 259 -->
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique ANNEXES 259 -->

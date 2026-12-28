@@ -165,10 +165,8 @@ De plus, la mission a bénéficié, dans les derniers jours de l’année, d’u
 
 Enfin, un retrait de 250 M€ d’AE a été réalisé sur le programme 344 (emprunts à risques des collectivités locales), correspondant à des AE engagées, mais devenues inutiles au regard des conventions signées.
 
-##### Tableau n° 1 : Exécution de la mission Engagements financiers de l’État (en M€)
-
 <!-- tableau id=p009-t274 pages=9 -->
-Tableau n° 1 :  Exécution de la mission Engagements financiers de l’État (en M€)
+- **Titre** : Tableau n° 1 :  Exécution de la mission Engagements financiers de l’État (en M€)
 
 | Autorisations | Programme | Programme | Programme | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -181,9 +179,9 @@ Tableau n° 1 :  Exécution de la mission Engagements financiers de l’État (e
 | LFI | 104 | 41 197 | 150 | 142 | 0 | 184 | 41 777 |
 | Crédits consommés | 45 | 41 541 | 101 | 143 | 100 | 190 | 42 119 |
 | Écart | -59 | \+344 | -49 | \+1 | \+100 | \+6 | \+342 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données Farandole
+- **Source** : Cour des comptes, données Farandole
+<!-- /tableau -->
 
 #### 1.1.2 Des mesures de régulation budgétaire marginales
 
@@ -260,19 +258,17 @@ L’exécution 2018 est inférieure à celle de l’année précédente de 232 M
 <!-- p. 15 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
-##### Tableau n° 2 : Exécution 2017 et 2018 de la mission en CP
-
 <!-- tableau id=p015-t193 pages=15 -->
-Tableau n° 2 :  Exécution 2017 et 2018 de la mission en CP
+- **Titre** : Tableau n° 2 :  Exécution 2017 et 2018 de la mission en CP
 
 | Exécution | Programme 114 | Programme 117 | Programme 145 | Programme 168 | Programme 336 | Programme 344 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2017 | 35 | 41 697 | 97 | 261 | 87 | 174 | 42 351 |
 | 2018 | 46 | 41 541 | 101 | 143 | 100 | 190 | 42 119 |
 | Écart | \+10 | -156 | \+4 | -118 | \+13 | \+16 | -232 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données Farandole
+- **Source** : Cour des comptes, données Farandole
+<!-- /tableau -->
 
 Sur la période 2009-2018, les dépenses de la mission ont fortement varié. L’évolution est principalement la résultante de trois facteurs :
 
@@ -280,10 +276,8 @@ Sur la période 2009-2018, les dépenses de la mission ont fortement varié. L�
 
 La dépense a globalement diminué de 14 Md€ entre 2012 (point haut de la période) et 2018.
 
-##### Tableau n° 3 : Évolution pluriannuelle des CP consommés sur la mission (M€)
-
 <!-- tableau id=p015-t464 pages=15 -->
-Tableau n° 3 :  Évolution pluriannuelle des CP consommés sur la mission (M€)
+- **Titre** : Tableau n° 3 :  Évolution pluriannuelle des CP consommés sur la mission (M€)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -299,10 +293,9 @@ Tableau n° 3 :  Évolution pluriannuelle des CP consommés sur la mission (M€
 | 2017 | 35 | 41 697 | 97 | 261 | 87 | - |  | 174 | 42 351 |
 | 2018 | 46 | 41 541 | 101 | 143 | 100 |  |  | 190 | 42 119 |
 
-* programme 338 : dotation de la Banque européenne d’investissement, programme 339 : recapitalisation de Dexia,
+- **Note** : * programme 338 : dotation de la Banque européenne d’investissement, programme 339 : recapitalisation de Dexia,
+- **Source** : Cour des comptes
 <!-- /tableau -->
-
-Source : Cour des comptes
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -353,10 +346,8 @@ Il n’y a pas eu de reports de crédits sur la mission. La totalité des crédi
 
 Les programmes 114, 117 et 145 fonctionnement en AE=CP et ne comportent pas d’engagements non soldés au titre des années antérieures.
 
-##### Tableau n° 4 : Restes à payer des programmes de la mission
-
 <!-- tableau id=p017-t251 pages=17 -->
-Tableau n° 4 :  Restes à payer des programmes de la mission
+- **Titre** : Tableau n° 4 :  Restes à payer des programmes de la mission
 
 | En M€ | Restes à payer au 31/12/2017 | Restes à payer au 31/12/2018 |
 | --- | --- | --- |
@@ -364,9 +355,9 @@ Tableau n° 4 :  Restes à payer des programmes de la mission
 | P.117 – Charge de la dette | 0 | 0 |
 | P.145 - Épargne | 0 | 0 |
 | P.344 – Fonds de soutien emprunts à risques | 2 504 | 2 064 |
-<!-- /tableau -->
 
-Source : RAP 2019
+- **Source** : RAP 2019
+<!-- /tableau -->
 
 Seul le programme 344 correspondant au fonds de soutien aux collectivités locales ayant souscrit des emprunts à risque comporte un reliquat important d’engagements non encore payés. Le dispositif est cependant désormais clos et les paiements s’étaleront jusqu’en 2027.
 
@@ -407,9 +398,9 @@ L’encours sur lequel portent les garanties de l’État s’élevait, fin 2018
 | Garanties liées à des missions d’intérêt général | BPIFrance Assurance export, livrets d’épargne, Natixis… | 506 | 519 |
 | Garanties de passif | SNPE, CNIEG, CNP | 40 | 37 |
 | Total |  | 754 | 767 |
-<!-- /tableau -->
 
-Source : Compte général de l’État 2018
+- **Source** : Compte général de l’État 2018
+<!-- /tableau -->
 
 En tant que responsable du programme 114 – Appels en garantie de l’État, le directeur général du Trésor assure le recensement des garanties octroyées par l’État5, au travers d’un « tableau d’inventaire des garanties recensées par l’État » (TIGRE).
 
@@ -423,7 +414,7 @@ Du point de vue budgétaire, les dépenses du programme 114 concernent général
 ###### 2.1.1.2 Les garanties mises en œuvre en 2018
 
 <!-- tableau id=p021-t235 pages=21 -->
-Quatre nouvelles garanties avaient été autorisées par le Parlement fin 2017 (LFR pour 2017). Toutes n’ont pas été mises en œuvre en 2018.
+- **Titre** : Quatre nouvelles garanties avaient été autorisées par le Parlement fin 2017 (LFR pour 2017). Toutes n’ont pas été mises en œuvre en 2018.
 
 | Bénéficiaire | Objet | Montant max. autorisé | Garantie accordée |
 | --- | --- | --- | --- |
@@ -431,9 +422,9 @@ Quatre nouvelles garanties avaient été autorisées par le Parlement fin 2017 (
 | › Comité d’organisation des JO 20248 | Déficit budgétaire ponctuel (emprunts de trésorerie de deux ans maximum) | 93 M€ | 93 M€9 |
 | ›› Unédic10 | Emprunt annuel | 4,5 Md€ | 3,5 Md€11 |
 | ››› Caisse des dépôts et consignations12 | Engagement conclu avec la société Action Logement Services de payer le montant de la bonification des prêts contractés par les organismes de logement social auprès du fonds d'épargne. Cette garantie couvre l'éventuel non-paiement des montants dus par ALS à la CDC et consignations au titre de cet engagement. | 1,2 Md€ | 1,2 Md€13 |
-<!-- /tableau -->
 
-Source : DGT et Légifrance
+- **Source** : DGT et Légifrance
+<!-- /tableau -->
 
 [^7]: 7 Art. 81 de la LFR pour 2017. 8 Art. 81 de la LFR pour 2017. 9 Deux arrêtés du 29 mars 2018 accordant la garantie de l’État à deux emprunts respectivement de 39 et 15 M€ et deux arrêtés du 19 décembre 2018 pour 19,5 M€ chacun. 10 Art. 82 de la LFR pour 2017. 11 Arrêtés des 10 avril et 10 juillet 2018. Seul un volume d’emprunt de 2,25 Md€ a finalement été émis par l’Unédic. 12 Art. 83 de la LFR pour 2017. 13 Convention tripartite État-ALS-Caisse des dépôts et consignation du 5 juin 2018.
 
@@ -463,10 +454,8 @@ Les dépenses étaient évaluées à 104 M€ en AE et CP en LFI pour 2018. Seul
 
 Depuis 2012, l’exécution du programme s’est établie comme suit :
 
-##### Tableau n° 5 : Exécution du programme 114 par action
-
 <!-- tableau id=p023-t250 pages=23 -->
-Tableau n° 5 :  Exécution du programme 114 par action
+- **Titre** : Tableau n° 5 :  Exécution du programme 114 par action
 
 | En AE=CP en M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -476,9 +465,9 @@ Tableau n° 5 :  Exécution du programme 114 par action
 | 04. Développement international de l’économie française | 106,8 | 109,6 | 125,3 | 97,5 | 0 | 18,2 |
 | 05. Autres garanties | 0,1 | 0 | 0 | 0 | 0 | 0 |
 | Programme 114 | 114,5 | 120,4 | 145,5 | 121,6 | 35,0 | 44,6 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 La dépense de l’action n° 3 est liée, comme en 2017, à la garantie apportée à la Société nationale des poudres et explosifs (SNPE)20.
 
@@ -491,27 +480,23 @@ Elle s’est cependant ponctuellement tassée en 2018, du fait d’un repli des 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-##### Tableau n° 6 : Sinistres sur les prêts garantis dans le cadre du FGAS
-
 <!-- tableau id=p024-t193 pages=24 -->
-Tableau n° 6 :  Sinistres sur les prêts garantis dans le cadre du FGAS
+- **Titre** : Tableau n° 6 :  Sinistres sur les prêts garantis dans le cadre du FGAS
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 1er sem.2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Déclarés | 326 | 341 | 406 | 1 018 | 1 223 | 1 566 | 436 |
 | Indemnisés | 295 | 342 | 483 | 953 | 1 202 | 1 548 | 546 |
-<!-- /tableau -->
 
-Source : PLF pour 2019
+- **Source** : PLF pour 2019
+<!-- /tableau -->
 
 L’action n° 4 développement international de l’économie française, qui retrace principalement les garanties délivrées par l’État21 au titre des procédures gérées anciennement par la Coface et désormais par BPI France Assurance Export, a de nouveau donné lieu à une dépense en 201822, correspondant aux déficits constatés en 2017.
 
 Ceux-ci ont cependant été très inférieurs à ce qui était anticipé (63 M€ dont 32 M€ pour l’assurance prospection et 30 M€ pour le risque exportateur), seule l’assurance prospection ayant finalement été déficitaire.
 
-##### Tableau n° 7 : Exécution de l’action n°4 du programme 114
-
 <!-- tableau id=p024-t438 pages=24 -->
-Tableau n° 7 :  Exécution de l’action n°4 du programme 114
+- **Titre** : Tableau n° 7 :  Exécution de l’action n°4 du programme 114
 
 | AE-CP / exécution M€ au 31.12 | + | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,9 +507,9 @@ Tableau n° 7 :  Exécution de l’action n°4 du programme 114
 | 04.05 | Garantie de taux Natixis | 0 | 0 | 0 | 0 | 0 | 0 |
 | 04.06 | Garantie du risque exportateur | 9,9 | 0 | 5 | 10,5 | 0 | 0 |
 |  | Total | 106,8 | 109,6 | 125,3 | 97,5 | 0 | 18,2 |
-<!-- /tableau -->
 
-Source : DGT
+- **Source** : DGT
+<!-- /tableau -->
 
 [^21]: 21 La procédure d’assurance-crédit est quant à elle généralement bénéficiaire et donne lieu à un reversement au budget général au travers d’une recette non fiscale. Cette recette est étudiée dans la note d’exécution budgétaire consacrée au compte de commerce de « soutien financier au commerce extérieur ». 22 En 2017, exceptionnellement, l’action n’avait pas généré de dépenses budgétaires.
 
@@ -548,10 +533,8 @@ En 2018, la charge de la dette et de la trésorerie de l’État a atteint 41,5 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-##### Tableau n° 8 : Aperçu général de l’exécution 2018 du programme 117 (AE=CP) en M€
-
 <!-- tableau id=p026-t206 pages=26 -->
-Tableau n° 8 : Aperçu général de l’exécution 2018 du programme 117 (AE=CP) en M€
+- **Titre** : Tableau n° 8 : Aperçu général de l’exécution 2018 du programme 117 (AE=CP) en M€
 
 |  | PGM 117 | Action › n° 01 › Dette | Action › n° 03 › Trésorerie de l’État |
 | --- | --- | --- | --- |
@@ -559,9 +542,9 @@ Tableau n° 8 : Aperçu général de l’exécution 2018 du programme 117 (AE=CP
 | Crédits annulés | - | - | - |
 | › LFR du 28 décembre 2017 | \+ 453 |  |  |
 | › Dépenses exécutées | 41 541 | 40 473 | 1 068 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 La charge de la dette a fait l’objet d’une révision à la hausse en loi de finances rectificative à hauteur de 453 M€.
 
@@ -580,19 +563,17 @@ Le programme comporte des dépenses d’intervention (titre 6) et, dans une moin
 
 La dépense budgétaire s’est stabilisée en 2018, après la diminution rapide engagée en 201024. L’exécution s’établit comme suit (AE=CP) :
 
-##### Tableau n° 9 : Exécution du programme 145
-
 <!-- tableau id=p027-t233 pages=27 -->
-Tableau n° 9 :  Exécution du programme 145
+- **Titre** : Tableau n° 9 :  Exécution du programme 145
 
 | Exécution en M€ en AE=CP | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Épargne logement | 572,8 | 382,8 | 251,3 | 121,4 | 95,7 | 100,0 |
 | Instruments de financement du logement | 3,1 | 2,6 | 2,2 | 1,7 | 1,3 | 1,0 |
 | Programme 145 | 575,9 | 385,4 | 253,5 | 123,1 | 97,1 | 101,0 |
-<!-- /tableau -->
 
-Source : DGT
+- **Source** : DGT
+<!-- /tableau -->
 
 #### 2.3.1 L’épargne-logement
 
@@ -604,10 +585,8 @@ Celles-ci financent le remboursement, par l’État, des primes versées par les
 
 Le versement de la prime est conditionné à la souscription d’un prêt épargne-logement pour les PEL ouverts après le 12 décembre 2002.
 
-##### Tableau n° 10 : Exécution de l’action n°1 du programme 145 – Épargne, par titre
-
 <!-- tableau id=p027-t554 pages=27 -->
-Tableau n° 10 : Exécution de l’action n°1 du programme 145 – Épargne, par titre
+- **Titre** : Tableau n° 10 : Exécution de l’action n°1 du programme 145 – Épargne, par titre
 
 | CP en M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -616,9 +595,9 @@ Tableau n° 10 : Exécution de l’action n°1 du programme 145 – Épargne, pa
 | dont SGFGAS | - | 0,2 | 0,7 | 0,8 | 0,8 | 1,1 |
 | Titre 6 | 572,2 | 382,0 | 249,6 | 120,0 | 94,3 | 98,3 |
 | Total | 572,8 | 382,8 | 251,3 | 121,4 | 95,7 | 100,0 |
-<!-- /tableau -->
 
-Source : Chorus et RAP
+- **Source** : Chorus et RAP
+<!-- /tableau -->
 
 [^24]: 24 En 2010, la dépense budgétaire s’élevait à 1,3 Md€ sur le programme. Elle a constamment diminué depuis. 25 La prime d’État est comprise entre 1000 et 1525 € selon la date d’ouverture du PEL. Elle est de 1144 € maximum pour les CEL ouverts avant 2018.
 
@@ -642,19 +621,17 @@ Les frais de gestion et de contrôle représentent à peu près le même montant
 <!-- p. 29 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
-##### Tableau n° 11 : Exécution de l’action n°2 du programme 145 – Épargne, par titre
-
 <!-- tableau id=p029-t206 pages=29 -->
-Tableau n° 11 :  Exécution de l’action n°2 du programme 145 – Épargne, par titre
+- **Titre** : Tableau n° 11 :  Exécution de l’action n°2 du programme 145 – Épargne, par titre
 
 | Crédits de paiement, M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Contrôle des prêts aidés pour l’accession à la propriété par le SGFGAS et Commission de gestion des prêts dans les DOM du CFF (titre 3) | 1,31 | 1,11 | 0,87 | 0,72 | 0,56 | 0,40 |
 | Bonification de prêts spéciaux du CFF (titre 6) | 1,78 | 1,53 | 1,33 | 0,96 | 0,78 | 0,56 |
 | Total | 3,09 | 2,64 | 2,20 | 1,68 | 1,34 | 0,96 |
-<!-- /tableau -->
 
-Sources : Chorus et DGT
+- **Source** : Chorus et DGT
+<!-- /tableau -->
 
 #### 2.3.3 La réforme intervenue en loi de finances initiale pour 2018
 
@@ -696,17 +673,15 @@ Lors de la gestion 2016, un report de charges de 117,4 M€ sur l’exercice 201
 
 L’exécution 2018, qui ne correspond donc qu’au seul exercice 2018, retrouve donc une tendance habituelle et s’élève à 142,5 M€.
 
-##### Tableau n° 12 : Exécution du programme 168
-
 <!-- tableau id=p031-t262 pages=31 -->
-Tableau n° 12 : Exécution du programme 168
+- **Titre** : Tableau n° 12 : Exécution du programme 168
 
 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | 179,2 | 169,0 | 159,8 | 32,1 | 260,9 | 142,5 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 ### 2.5 Programme n° 336 « Dotation du mécanisme européen de stabilité » : une compensation de l’érosion du capital du MES
 
@@ -752,10 +727,8 @@ La Cour a procédé à l’analyse de la création de ce dispositif dans le cadr
 
 Les dépenses du programme sont principalement des dépenses d’intervention et marginalement des dépenses de fonctionnement. L’exécution budgétaire du programme 344 depuis sa création se présente comme suit :
 
-##### Tableau n° 13 : Crédits disponibles et exécution budgétaire du fonds de 2014 à 2018 (en K€)
-
 <!-- tableau id=p033-t288 pages=33 -->
-Tableau n° 13 :  Crédits disponibles et exécution budgétaire du fonds de 2014 à 2018 (en K€)
+- **Titre** : Tableau n° 13 :  Crédits disponibles et exécution budgétaire du fonds de 2014 à 2018 (en K€)
 
 |  | Titre 6 dépenses d'intervention › AE | Titre 6 dépenses d'intervention › CP | Titre 3 fonctionnement › AE | Titre 3 fonctionnement › CP | Total programme › AE | Total programme › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -793,9 +766,9 @@ Tableau n° 13 :  Crédits disponibles et exécution budgétaire du fonds de 201
 | Total 2018 | 11 500 | 189 808 | 641 | 105 | 12 141 | 189 913 |
 | Exécution 2018 | 11 500 | 189 860 | 30 | 39 | 11 530 | 189 898 |
 | Exécution Chorus | - 250 009 | 189 860 | 30 | 39 | - 249 979 | 189 898 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 a) La consommation des autorisations d’engagement
 
@@ -860,7 +833,7 @@ Les crédits versés à l’ASP pour le paiement des aides aux collectivités on
 L’Agence des services de paiement disposait d’un reliquat de trésorerie de 11,9 M€ au 1er janvier 2018. Trois versements ont été réalisés par l’État au bénéfice de l’Agence en cours d’année pour un montant total de 189,8 M€, aux mois de mars (80 M€) et septembre (94 M€ et 16 M€).
 
 <!-- tableau id=p035-t551 pages=35 -->
-Au final, l’ASP a versé 194,8 M€ d’aides en 2018 et disposait de 7 M€ de solde de trésorerie en fin d’année.
+- **Titre** : Au final, l’ASP a versé 194,8 M€ d’aides en 2018 et disposait de 7 M€ de solde de trésorerie en fin d’année.
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -869,9 +842,9 @@ Au final, l’ASP a versé 194,8 M€ d’aides en 2018 et disposait de 7 M€ d
 | Ressources disponibles pour l’année | 43,5 | 73,4 | 223,0 | 186,2 | 201,7 |
 | Décaissements de l’année | 0 | 47,9 | 210,8 | 174,3 | 194,8 |
 | Solde de trésorerie au 31/12 | 43,5 | 25,4 | 12,2 | 11,9 | 7,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -942,18 +915,16 @@ Seule la dépense fiscale concernant l’exonération des sommes versées au tit
 
 La DGT indique que l’ensemble des dépenses est discuté dans le cadre des conférences fiscales et qu’elle les évalue, elle n’a toutefois pu fournir à la Cour aucun document présentant le résultat de ces conférences et de ces évaluations des dépenses fiscales.
 
-##### Tableau n° 14 : Montant des dépenses fiscales du programme 145 des dix dernières années (en M€)
-
 <!-- tableau id=p040-t269 pages=40 -->
-Tableau n° 14 :  Montant des dépenses fiscales du programme 145 des dix dernières années (en M€)
+- **Titre** : Tableau n° 14 :  Montant des dépenses fiscales du programme 145 des dix dernières années (en M€)
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200938 | 201039 | 201140 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | 4 364 | 4 034 | 3 963 | 5 011 | 5 420 | 5 825 | 5 714 | 5 663 | 5 619 | 5 895 |
-<!-- /tableau -->
 
-Source : RAP pour 2010 à 2017 et PLF pour 2019
+- **Source** : RAP pour 2010 à 2017 et PLF pour 2019
+<!-- /tableau -->
 
 Après avoir fortement progressé entre 2009 et 2014 (+33 %), le niveau global de la dépense fiscale est relativement stable depuis, mais sa composition évolue :
 
@@ -1158,10 +1129,8 @@ Recommandation n°1 : Inscrire en loi de finances initiale une dotation au titre
 
 #### Annexe n° 2 : Principales données liées au programme 344
 
-##### Tableau n° 15 : Typologie des collectivités ayant sollicité et bénéficiant du dispositif
-
 <!-- tableau id=p050-t272 pages=50 -->
-Tableau n° 15 :  Typologie des collectivités ayant sollicité et bénéficiant du dispositif
+- **Titre** : Tableau n° 15 :  Typologie des collectivités ayant sollicité et bénéficiant du dispositif
 
 |  | Nombre de collectivités ayant sollicité le dispositif | Encours de prêts concernés (M€) | Nombre de collectivités bénéficiant in fine du dispositif | Encours de prêts concernés (M€) |
 | --- | --- | --- | --- | --- |
@@ -1171,14 +1140,12 @@ Tableau n° 15 :  Typologie des collectivités ayant sollicité et bénéficiant
 | Régions | 6 | 243 | 2 | 102 |
 | Autres | 205 | 1 983 | 174 | 1 826 |
 | Total | 676 | 6 322 | 579 | 5 634 |
+
+- **Source** : DGFiP
 <!-- /tableau -->
 
-Source : DGFiP
-
-##### Tableau n° 16 : Dix plus gros montants des plafonds d’aide notifiés par prêts
-
 <!-- tableau id=p050-t486 pages=50 -->
-Tableau n° 16 : Dix plus gros montants des plafonds d’aide notifiés par prêts
+- **Titre** : Tableau n° 16 : Dix plus gros montants des plafonds d’aide notifiés par prêts
 
 | Déposant | Plafond d'aide notifié en M€ | Paiements 2016 | Paiements 2017 | Paiements 2018 |
 | --- | --- | --- | --- | --- |
@@ -1192,17 +1159,15 @@ Tableau n° 16 : Dix plus gros montants des plafonds d’aide notifiés par prê
 | Métropole de Lyon | 34,3 | 2,6 | 2,6 | 2,6 |
 | Synd. Point Fort | 33,9 | 4,8 | 2,4 | 2,4 |
 | ACM - Office public de l'Habitat | 32,2 | 2,4 | 2,4 | 2,4 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
-##### Tableau n° 17 : Type d’aides obtenus et versement au 31/12/2018
-
 <!-- tableau id=p051-t194 pages=51 -->
-Tableau n° 17 : Type d’aides obtenus et versement au 31/12/2018
+- **Titre** : Tableau n° 17 : Type d’aides obtenus et versement au 31/12/2018
 
 | (en M€) | Encours des prêts faisant l’objet d’une aide en une fois | Aide versée en une fois › Encours des prêts faisant l’objet d’une aide en une fois | Aide versée en une fois › Montant des aides versées en une seule fois |  | Aide à annuité constante (remboursement anticipé total) › Encours des prêts faisant | Aide à annuité constante (remboursement anticipé total) › Montant plafond de l’aide à annuité constant e | Aide à annuité constante (remboursement anticipé total) › Montant définitif de l’aide à annuité constant e | Aide à annuité constante (remboursement anticipé total) › Montant des aides déjà versées sous forme d’annuités constantes 45 | Aide via la procédure dérogatoire › Encours des prêts faisant l’objet d’une aide en dérogato ire | Aide via la procédure dérogatoire › Montant plafond de l’aide en déro-gatoire | Aide via la procédure dérogatoire › Montant des aides déjà versées pour les déro-gatoires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1213,9 +1178,9 @@ Tableau n° 17 : Type d’aides obtenus et versement au 31/12/2018
 | Région | 0 |  | 0 | 102 |  | 117 | 112 | 25,83 | 0 | 0 |  |
 | Autres | 3 |  | 7,5 | 1391 |  | 801 | 762 | 184,25 | 431 | 103 | 0,22 |
 | Total | 105 |  | 47,9 | 4759 |  | 2435 | 2344 | 578,17 | 770 | 153 | 1,62 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 [^45]: 45 Somme des flux actualisés au taux zéro.
 
@@ -1224,10 +1189,8 @@ Source : DGFiP
 
 #### Annexe n° 3 : Principaux indicateurs liés à la garantie des taux d’intérêt
 
-##### Tableau n° 18 : Résultat technique et solde du compte de l’État auprès de Natixis
-
 <!-- tableau id=p052-t272 pages=52 -->
-Tableau n° 18 :  Résultat technique et solde du compte de l’État auprès de Natixis
+- **Titre** : Tableau n° 18 :  Résultat technique et solde du compte de l’État auprès de Natixis
 
 | M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1236,29 +1199,25 @@ Tableau n° 18 :  Résultat technique et solde du compte de l’État auprès de
 | Prélèvement budgétaire sur le compte de l’État auprès de Natixis (c) | 61,0 | 60 | 60 | 45 | 40 | 0* |
 | Flux de trésorerie sur le compte de l’État auprès de Natixis (a) + (b) – (c) | 58,0 | 37,2 | 38,5 | 68,9 | 17,1 | 66,1 |
 | Solde de trésorerie du compte de l’État auprès de Natixis au 31.12 | 603,0 | 641,1 | 679,6 | 748,6 | 765,7 | 835,8 |
+
+- **Source** : DGT (* le prélèvement a été effectué le 10 janvier 2019 pour un montant de 35 M€)
 <!-- /tableau -->
 
-Source : DGT (* le prélèvement a été effectué le 10 janvier 2019 pour un montant de 35 M€)
-
-##### Tableau n° 19 : Rémunération de Natixis (en M€)
-
 <!-- tableau id=p052-t500 pages=52 -->
-Tableau n° 19 :  Rémunération de Natixis (en M€)
+- **Titre** : Tableau n° 19 :  Rémunération de Natixis (en M€)
 
 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | 7 | 6,8 | 6,5 | 6,9 | 5,1 | 5,0 |
-<!-- /tableau -->
 
-Source : DGT
+- **Source** : DGT
+<!-- /tableau -->
 
 <!-- p. 53 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT -->
 
-#### Annexe n° 4 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
-
 <!-- tableau id=p053-t216 pages=53 -->
-Annexe n° 4 :  Indicateurs de performance du programme 114 « Appels en garantie de l’État »
+- **Titre** : Annexe n° 4 :  Indicateurs de performance du programme 114 « Appels en garantie de l’État »
 
 | Indicateur | + | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,10 +1259,8 @@ Annexe n° 4 :  Indicateurs de performance du programme 114 « Appels en garanti
 
 COUR DES COMPTES
 
-#### Annexe n° 5 : Indicateurs de performance du programme 117 « Charge de la dette et trésorerie de l’État »
-
 <!-- tableau id=p054-t217 pages=54 -->
-Annexe n° 5 : Indicateurs de performance du programme 117 « Charge de la dette et trésorerie de l’État »
+- **Titre** : Annexe n° 5 : Indicateurs de performance du programme 117 « Charge de la dette et trésorerie de l’État »
 
 | Objectif | Indicateur | 2016 | Cibles | Cibles › 2017 | Cibles › 2018 | 2016 | Résultats | Résultats › 2017 | Résultats › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1322,26 +1279,24 @@ Annexe n° 5 : Indicateurs de performance du programme 117 « Charge de la dette
 55
 
 <!-- tableau id=p055-t177 pages=55 -->
-MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT
+- **Titre** : MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT
 
 | Objectif › N° 4 - Obtenir un niveau de contrôle des risques de qualité constante et qui minimise la survenance d’incidents | Indicateur › N° 4.1 - Qualité du système de contrôle : notation externe du contrôle interne | 2016 › Indicateur composite | Cibles › Indicateur composite | Cibles › 2017 › Indicateur composite | Cibles › 2018 › Indicateur composite | 2016 › Indicateur composite | Résultats › Indicateur composite | Résultats › 2017 › Indicateur composite | Résultats › 2018 › Indicateur composite |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | N° 4.2 - Nombre d'incidents d'exécution des opérations de dette et de trésorerie dégradant le niveau du compte BdF | 0 |  | 0 | 0 | 2 |  | 1 | 1 |
 |  | N° 4.2 - Nombre d'incidents d'exécution des opérations de dette et de trésorerie ne dégradant pas le niveau du compte BdF voire pouvant même l'améliorer | 0 |  | 0 | 0 | 9 |  | 11 | 6 |
 |  | N° 4.2 - Autres incidents | 0 |  | 0 | 0 | 39 |  | 55 | 43 |
-<!-- /tableau -->
 
-Source : RAP annexés aux projets de loi de règlement.
+- **Source** : RAP annexés aux projets de loi de règlement.
+<!-- /tableau -->
 
 n.s.* : l’indicateur n’est pas significatif lorsque le nombre de journées où une cible a pu être définie est faible.
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-#### Annexe n° 6 : Indicateurs de performance du programme 145 « Épargne »
-
 <!-- tableau id=p056-t233 pages=56 -->
-Annexe n° 6 :  Indicateurs de performance du programme 145 « Épargne »
+- **Titre** : Annexe n° 6 :  Indicateurs de performance du programme 145 « Épargne »
 
 | Indicateur | + | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Cible 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

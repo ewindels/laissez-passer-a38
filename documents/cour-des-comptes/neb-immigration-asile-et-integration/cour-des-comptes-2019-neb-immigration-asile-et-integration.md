@@ -381,10 +381,8 @@ Il en résulte que, à supposer même que la demande d’asile se soit effective
 <!-- p. 19 -->
 <!-- entete-page: MISSION IMMIGRATION ASILE ET INTÉGRATION 19 -->
 
-##### Évolution de la dépense d’ADA
-
 <!-- tableau id=p019-t250 pages=19 -->
-Évolution de la dépense d’ADA
+- **Titre** : Évolution de la dépense d’ADA
 
 | en M€ | LFI | CRG2 (prév. d'éxécution au 31/08) | Exécution | Ecart LFI-prév CRG2 | Écart LFI-Exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -393,9 +391,9 @@ Il en résulte que, à supposer même que la demande d’asile se soit effective
 | 2018 | 318,1 | 414,1 | 424,2 | 130,18% | 133,36% |
 | 2019 | 335,8 | 506,7 | 497,5 | 150,87% | 148,14% |
 | 2020 | 447,99 |  |  |  |  |
-<!-- /tableau -->
 
-Source : CBCM Intérieur (février 2020) et DGEF (mars 2020)
+- **Source** : CBCM Intérieur (février 2020) et DGEF (mars 2020)
+<!-- /tableau -->
 
 Alors que les dépenses d’ADA exécutées en 2017 s’élevaient à 348,8 M€, et que le CBCM, lors du CRG2 le 31 août 2018, dont la prévision s’avère, année après année, proche de l’exécution à venir, prévoyait un montant exécuté de 414,1 M€ pour l’année 2018, il apparaît qu’il était irréaliste de fixer en LFI pour 2019 la prévision de dépense de l’ADA à 335,8 M€, soit un montant inférieur de 20 % à la prévision 2018 et inférieur à l’exécution 2017.
 
@@ -466,10 +464,8 @@ Recommandation n°1 (DGEF, DB) : Revoir la programmation des crédits de la miss
 
 ### 1.2 La gestion des crédits et sa régularité
 
-##### Mouvements de crédits de la mission IAI
-
 <!-- tableau id=p024-t225 pages=24 -->
-Mouvements de crédits de la mission IAI
+- **Titre** : Mouvements de crédits de la mission IAI
 
 | En M€ | Programme 303 › AE | Programme 303 › CP | Programme 104 › AE | Programme 104 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -492,9 +488,9 @@ Mouvements de crédits de la mission IAI
 | Crédits disponibles | 1 649,47 | 1 488,71 | 387,06 | 387,29 | 2 036,53 | 1 876,01 |
 | Crédits consommés | 1 617,68 | 1 453,07 | 386,91 | 386,33 | 2 004,59 | 1 839,40 |
 | Solde | 31,79 | 35,64 | 0,15 | 0,96 | 31,94 | 36,61 |
-<!-- /tableau -->
 
-Source : DGEF février 2020
+- **Source** : DGEF février 2020
+<!-- /tableau -->
 
 #### Une réserve de précaution mobilisée majoritairement pour le financement de l’accueil des demandeurs d’asile
 
@@ -509,10 +505,8 @@ Pour l’exercice 2019, le taux de mise en réserve15 est de 4,0% en AE et de 3,
 
 En gestion, pour le programme 303, la totalité de la réserve de précaution a été dégelée le 28 octobre 2019 pour financer les dépenses obligatoires de l’ADA et de l’hébergement d’urgence. Concernant le programme 104, la loi de finances rectificatives du 2 décembre 2018 a annulé la totalité de la réserve du programme 104 afin de financer les dépenses de l’action 02 du programme 303. Comme les années précédentes, la totalité des crédits gelés des programmes 303 et 104 est utilisée, en cours de gestion, pour faire face en quasi-totalité aux dépenses de guichet de la demande d’asile, ce qui illustre le caractère artificiel de cette réserve de précaution.
 
-##### Évolution de la réserve de précaution
-
 <!-- tableau id=p025-t370 pages=25 -->
-Évolution de la réserve de précaution
+- **Titre** : Évolution de la réserve de précaution
 
 | En M€ | Programme 303 › AE | Programme 303 › CP | programme 104 › AE | programme 104 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -524,9 +518,9 @@ En gestion, pour le programme 303, la totalité de la réserve de précaution a 
 | Solde | 0 | 0 | 0 | 0 | 0 | 0 |
 | › % d'annulation | 100% | 100% | 100% | 100% | 100% | 100% |
 | % de restitution | 100% | 100% | 100% | 100% | 100% | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes ; données DGEF 2020
+- **Source** : Cour des comptes ; données DGEF 2020
+<!-- /tableau -->
 
 La hausse non anticipée de la demande d’asile en 2019 (+ 7,3 %) alors qu’une stabilité était prévue dans la programmation initiale constitue moins un aléa de gestion justifiant la levée de cette réserve que la conséquence d’une sous-budgétisation chronique, soulignée déjà dans les NEB passées.
 
@@ -639,7 +633,7 @@ Source : Cour des comptes
 ##### Écart programmation – exécution 2019 du programme
 
 <!-- tableau id=p031-t206 pages=31 -->
-303
+- **Titre** : 303
 
 | Action | + | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › écart en euros › AE | Evolution › écart en euros › CP | Evolution › écart en % › AE | Evolution › écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -648,9 +642,9 @@ Source : Cour des comptes
 | 03 | Lutte contre l'immigration irrégulière | 153 166 617 | 136 066 617 | 136 010 509 | 109 273 491 | -17 156 108 | -26 793 126 | -11% | -20% |
 | 04 | Soutien | 30 096 531 | 30 096 531 | 28 638 095 | 29 813 860 | -1 458 436 | -282 671 | -5% | -1% |
 | total |  | 1 442 297 816 | 1 279 742 068 | 1 594 557 928 | 1 427 067 525 | 152 260 112 | 147 325 457 | 11% | 12% |
-<!-- /tableau -->
 
-Source : Cour des comptes ; données DGEF février 2020
+- **Source** : Cour des comptes ; données DGEF février 2020
+<!-- /tableau -->
 
 L’exécution du programme 303 conduit à un dépassement de 151,9 M€ en AE et 147,2 M€ en CP, hors fonds de concours. Ce dépassement est légèrement inférieur après intégration des fonds de concours. Cette sur-exécution est essentiellement attribuable à l’action 02, « Garantie de l’exercice du droit d’asile » (+ 171 M€ en AE et + 174,5 M€ en CP, hors FDC).
 
@@ -660,10 +654,8 @@ La sous-exécution de l’action 01 (titre 3) résulte de l’absence de signatu
 
 ###### 1.3.1.2 Action 02 « Garantie de l’exercice du droit d’asile »
 
-##### Action 02 - LFI et Exécution 2019 (en M€)
-
 <!-- tableau id=p031-t522 pages=31 -->
-Action 02 - LFI et Exécution 2019 (en M€)
+- **Titre** : Action 02 - LFI et Exécution 2019 (en M€)
 
 |  |
 | --- |
@@ -696,7 +688,7 @@ L’action 03, « Lutte contre l’immigration irrégulière », connaît une so
 ##### Écart programmation – exécution 2019 du programme
 
 <!-- tableau id=p033-t206 pages=33 -->
-303
+- **Titre** : 303
 
 | en M€ | Titre | Sous Unité de budgétisation | LFI 2019 hors FDC › AE | LFI 2019 hors FDC › CP | Exécution 2019 hors FDC › AE | Exécution 2019 hors FDC › CP | Exécution /LFI 2019 › écart en euros › AE | Exécution /LFI 2019 › écart en euros › CP | Exécution /LFI 2019 › écart en % › AE | Exécution /LFI 2019 › écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -704,9 +696,9 @@ L’action 03, « Lutte contre l’immigration irrégulière », connaît une so
 |  | 5 | investissement | 64,73 | 49,61 | 45,18 | 20,43 | -19,55 | -29,18 | -30,20% | -58,81% |
 |  | 6 | intervention | 1 212,41 | 1 066,95 | 1 380,46 | 1 238,60 | 168,06 | 171,65 | 13,86% | 16,09% |
 |  |  |  | 1 442,30 | 1 279,74 | 1 594,26 | 1 426,95 | 151,96 | 147,21 | 10,54% | 11,50% |
-<!-- /tableau -->
 
-Source :Cour des comptes, données DGEF, février 2020
+- **Source** : Cour des comptes, données DGEF, février 2020
+<!-- /tableau -->
 
 L’analyse de l’exécution du programme 303, par titre de dépenses, confirme la prépondérance de la dépense d’intervention (titre 6, dépenses en matière d’ADA et d’hébergement) et son rôle dans la sur-exécution du programme. Sur le titre 5, les crédits présentent une sous-exécution marquée en raison des décalages de travaux relatifs aux projets d’extension et de création de nouveaux CRA.
 
@@ -717,7 +709,7 @@ Le programme 104 est, pour l’exercice 2019, sous-exécuté à hauteur de 55 M�
 ##### Écart programmation – exécution 2019 du programme
 
 <!-- tableau id=p033-t534 pages=33 -->
-104
+- **Titre** : 104
 
 | Action | + | LFI 2019 › AE | LFI 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › écart en euros › AE | Evolution › écart en euros › CP | Evolution › écart en % › AE | Evolution › écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -727,9 +719,9 @@ Le programme 104 est, pour l’exercice 2019, sous-exécuté à hauteur de 55 M�
 | 15 | Actions d'intégration des réfugiés | 97 948 651 | 97 948 651 | 94 150 128 | 94 140 128 | -3 798 523 | -3 808 523 | -4% | -4% |
 | 16 | Accompagnement du plan de traitement des FTM | 8 538 000 | 8 538 000 | 8 121 103 | 8 111 100 | -416 897 | -426 900 | -5% | -5% |
 | total |  | 408 610 814 | 408 664 692 | 353 566 713 | 352 911 780 | - 55 044 101 | - 55 752 912 | -13% | -14% |
-<!-- /tableau -->
 
-Source : DGEF février 2020
+- **Source** : DGEF février 2020
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -787,17 +779,15 @@ La hausse de la demande d’asile a également nécessité de renforcer signific
 
 Au 31 décembre 2019, les « restes à payer »25 s’élèvent à 319,6 M€ pour le programme 303.
 
-##### Restes à payer
-
 <!-- tableau id=p037-t443 pages=37 -->
-Restes à payer
+- **Titre** : Restes à payer
 
 | Reste à payer à fin 2018 | Reste à payer à fin 2019 | Écart |
 | --- | --- | --- |
 | 154,9 M€ | 319,6 M€ | \+ 164,7 M€ |
-<!-- /tableau -->
 
-Source : DGEF février 2020
+- **Source** : DGEF février 2020
+<!-- /tableau -->
 
 L’augmentation des restes à payer est due aux engagements pluriannuels liés à l’hébergement d’urgence des demandeurs d’asile :
 
@@ -831,10 +821,8 @@ Les crédits du programme 104, en LFI 2019, connaissent une hausse de 94,3 M€ 
 
 -la mise en œuvre des décisions prises lors du comité interministériel à l’intégration (CII) du 5 juin 2018 (+ 89,1 M€ en AE/CP), - l’évolution de la dépense de l’OFII, liée à l’augmentation des flux de la demande d’asile ainsi que la prise en compte de l’augmentation du nombre d’aide au retour volontaire (+ 5,2 M€ en AE/CP).
 
-##### Mission IAI – LPFP 2018 - 2022 et exécution 2019 (en M€)
-
 <!-- tableau id=p039-t460 pages=39 -->
-Mission IAI – LPFP 2018 - 2022 et exécution 2019 (en M€)
+- **Titre** : Mission IAI – LPFP 2018 - 2022 et exécution 2019 (en M€)
 
 | En CP (Md€) | 2019 |
 | --- | --- |
@@ -846,26 +834,24 @@ Mission IAI – LPFP 2018 - 2022 et exécution 2019 (en M€)
 | Contribution de la mission au CAS pensions € (e) | 0,00 |
 | Exécution 2019 hors fonds de concours et pensions (c-d-e) | 1779,77 |
 | Écart Exécution-LPFP | \+ 304,85 |
-<!-- /tableau -->
 
-Source : DGEF février 2020
+- **Source** : DGEF février 2020
+<!-- /tableau -->
 
 ##### L’exécution 2019 de la mission Immigration, Asile et Intégration conduit à un dépassement du plafond de la LPFP de + 304,85 M€.
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-##### Évolution LPFP – LFI 2020
-
 <!-- tableau id=p040-t194 pages=40 -->
-Évolution LPFP – LFI 2020
+- **Titre** : Évolution LPFP – LFI 2020
 
 | CP En M€ | LFI 2020 | LPFP 2020 actualisée des transferts | Évolution LPFP 2020/ LFI 2020 | Évolution LPFP 2020/ PLF 2020 en % |
 | --- | --- | --- | --- | --- |
 | Mission IAI | 1 812,3 | 1 444,92 | 367,38 | 25,42% |
-<!-- /tableau -->
 
-Source : Cour des comptes, février 2020.
+- **Source** : Cour des comptes, février 2020.
+<!-- /tableau -->
 
 La programmation pour 2020 ne permet pas de corriger la trajectoire au regard des plafonds fixés par la LPFP, malgré une progression de 112 M€ des crédits consacrés à l’ADA. L’écart de la mission au plafond 2020 de la LPFP est, en LFI 2020, de + 367,38M€ à périmètre courant26.
 
@@ -908,10 +894,8 @@ Or les crédits initialement inscrits en LFI sur ces deux postes de dépenses so
 
 Le tableau ci-après montre les décalages en exécution par rapport aux programmations en lois de finances initiales, s’agissant des dépenses relatives à l’ADA et au logement des demandeurs d’asile, de 2012 à 2019. Sauf en 2015, où l’exécution a été très légèrement inférieure à la prévision, et 2013 où le décalage n’avait été que de 7%, depuis 2012 la sur-exécution dépasse 10%. Elle est encore de 17% en 2019.
 
-##### Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile (en CP, en M€)
-
 <!-- tableau id=p043-t528 pages=43 -->
-Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile (en CP, en M€)
+- **Titre** : Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile (en CP, en M€)
 
 | en M€ › Année | HU › LFI | HU › Exécution | CADA › LFI | CADA › Exécution | ATA › LFI | ATA › Exécution | ADA › LFI | ADA › Exécution | Somme › LFI | Somme › Exécution | LFI/Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -924,45 +908,41 @@ Les dépenses d’hébergement et de prise en charge financière des demandeurs 
 | 2018 | 300,3 | 302,8 (*) | 295,8 | 286,5 | 0 | 9,9 | 317,7 | 424,3 | 913,8 | 1023,5 | 112% |
 | 2019 | 397 | 417,9 | 309,2 | 301,4 | 0 | 5,3 | 335,8 | 492,5 | 1042 | 1217,1 | 117% |
 | 2020 |  |  |  |  | 0 |  | 443,9 |  | 443,9 | 0 | 0% |
-<!-- /tableau -->
 
-Source : Cour des comptes, février 2020 ; (*) y inclut les fonds de concours ; ADA 2020 : PLF 2020
+- **Source** : Cour des comptes, février 2020 ; (*) y inclut les fonds de concours ; ADA 2020 : PLF 2020
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
 #### L’incapacité à anticiper la hausse continue de la demande d’asile depuis 2008
 
-##### L’augmentation de la demande d’asile enregistrée à l’OFPRA (y compris premières demandes et réexamens)28
-
 <!-- tableau id=p044-t248 pages=44 -->
-L’augmentation de la demande d’asile enregistrée à l’OFPRA (y compris premières demandes et réexamens)28
+- **Titre** : L’augmentation de la demande d’asile enregistrée à l’OFPRA (y compris premières demandes et réexamens)28
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de demandes d’asile | 42 599 | 47 686 | 52 762 | 57 337 | 61 468 | 66 251 | 64 811 | 80 075 | 85 725 | 100 755 | 123 625 | 132 614 |
 | % par rapport à l’année précédente | 19,90% | 11,90% | 10,60% | 8,70% | 7,20% | 7,80% | -2,20% | 22% | 6,50% | 17% | 22,70% | 7,27% |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEF février 2020
+- **Source** : Cour des comptes, données DGEF février 2020
+<!-- /tableau -->
 
 L’augmentation de 211% de la demande d’asile entre 2008 et 2019, soit une croissance de 11% en moyenne annuelle, a eu des conséquences sur les dispositifs de prise en charge des demandeurs d’asile, et plus particulièrement sur le coût de l’allocation perçue par les demandeurs et le financement des structures d’hébergement.
 
 L’année 2019 est encore marquée par une augmentation du flux de la demande d’asile déposée à l’OFPRA (+ 7,2%), même si une décélération par rapport à 2018 (+ 22,7%) doit être notée.
 
-##### Évolution des demandes d’asile enregistrées dans le SI asile depuis 2016
-
 <!-- tableau id=p044-t469 pages=44 -->
-Évolution des demandes d’asile enregistrées dans le SI asile depuis 2016
+- **Titre** : Évolution des demandes d’asile enregistrées dans le SI asile depuis 2016
 
 | Asile | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | Premières demandes | 89 983 | 111 953 (+ 24,4%) | 128 564 (+ 14,8%) | 143 025 (+ 11,2%) |
 | Ré-examens | 143 | 5 822 | 10 453 | 11 600 |
 | Total | 89 983 | 117 775 (+ 30,9%) | 139 017 (+ 18,0%) | 154 625 (+ 11,2%) |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEF février 2020
+- **Source** : Cour des comptes, données DGEF février 2020
+<!-- /tableau -->
 
 La hausse des passages en « guichet unique » des préfectures résulte à la fois des premières demandes déposées à l’OFPRA et des mouvements secondaires de personnes placées sous procédure Dublin III. Ce nombre total de demandes, déposées dans les GUDA, a donc continué à progresser en 2019 (+ 11,2%), même si cette hausse est moins soutenue qu’en 2018 (+ 18%) et surtout qu’en 2017 (+ 30,7%). Les mouvements, dits secondaires, de demandeurs en procédure Dublin, passent de 35 300 en 2018 à 36 900 en 2019, soit une hausse de 4,5%.
 
@@ -1006,10 +986,8 @@ En programmation initiale pour 2019, en raison de la saturation des dispositifs 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-##### Évolution du nombre de places d’hébergement
-
 <!-- tableau id=p048-t194 pages=48 -->
-Évolution du nombre de places d’hébergement
+- **Titre** : Évolution du nombre de places d’hébergement
 
 | Dispositif d’hébergement | Nombre de places (au 31/12/2018) | Nombre de places (prévu au 31/12/2019) | Augmentation 2019/2018 |
 | --- | --- | --- | --- |
@@ -1022,9 +1000,9 @@ En programmation initiale pour 2019, en raison de la saturation des dispositifs 
 | CAES | 2 986 | 3 136 |  |
 | Total | 86 592 | 98 626 | 12 034 |
 | Total hors transfert du CHUM IdF |  | 90 242 | 3 650 |
-<!-- /tableau -->
 
-Source : Cour des comptes chiffres DGEF février 2020
+- **Source** : Cour des comptes chiffres DGEF février 2020
+<!-- /tableau -->
 
 CADA 2019 : 43 452 (dont 1 000 places ouvertes à compter du 1er juillet 2019 dans la programmation)
 
@@ -1054,10 +1032,8 @@ Une expérimentation d’engagements pluriannuels a eu lieu en 2019 dans deux r�
 
 #### Des mesures d’économies sur l’attribution et la gestion de l’ADA qui se mettent en place mais sont loin de compenser la hausse du nombre de bénéficiaires
 
-##### Les dotations initiales inscrites en LFI pour l’ATA/ADA
-
 <!-- tableau id=p050-t449 pages=50 -->
-Les dotations initiales inscrites en LFI pour l’ATA/ADA
+- **Titre** : Les dotations initiales inscrites en LFI pour l’ATA/ADA
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1079,19 +1055,17 @@ En 2019, la sur-exécution de la dépense d’ADA s’élève à + 161,70 M€ e
 
 Le tableau ci-dessous présente le nombre d’individus et de ménages bénéficiaires en moyenne chaque mois, ainsi que les montants versés aux demandeurs d’asile pour chaque période renseignée, et n’inclut pas les frais de gestion.
 
-##### ADA - montants versés et bénéficiaires depuis 2015
-
 <!-- tableau id=p051-t258 pages=51 -->
-ADA - montants versés et bénéficiaires depuis 2015
+- **Titre** : ADA - montants versés et bénéficiaires depuis 2015
 
 |  | 2015 (2 mois) | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 | ADA versées par l’OFII (en M€) | 29 | 307 | 350 | 417 | 494 … |
 | Ménages bénéficiaires /mois | n.d. | 68 638 | 80 836 | 91 936 | 105 464 |
 | Individus bénéficiaires /mois | 54 070 | 95 247 | 112 499 | 130 127 | 148 113 |
-<!-- /tableau -->
 
-Source : DGEF questionnaire parlementaire août 2019
+- **Source** : DGEF questionnaire parlementaire août 2019
+<!-- /tableau -->
 
 (*) 2015 : l’ADA, qui s’est substituée à l’allocation temporaire d’attente (ATA) et à l’allocation mensuelle de subsistance (AMS), a commencé à être versée aux allocataires à partir du 1er novembre 2015. Auparavant, l’ATA était versée par Pôle Emploi et l’AMS par les CADA.
 
@@ -1262,10 +1236,8 @@ Une partie de ces crédits a été gérée de manière déconcentrée. Les créd
 
 MISSION IMMIGRATION ASILE ET INTÉGRATION 61
 
-##### Évolution des crédits du programme 104 depuis 2017
-
 <!-- tableau id=p061-t204 pages=61 -->
-Évolution des crédits du programme 104 depuis 2017
+- **Titre** : Évolution des crédits du programme 104 depuis 2017
 
 |  |  |  |  |  | 2017 › PAP › AE | 2017 › PAP › AE | 2017 › PAP › CP | 2017 › PAP › CP | 2017 | 2017 › RAP › AE | 2017 › RAP | 2017 › RAP › CP | 2018 › PAP › AE | 2018 › PAP › AE | 2018 › PAP › CP | 2018 › PAP › CP | 2018 | 2018 › RAP › AE | 2018 › RAP | 2018 › RAP › CP | 2019 › PAP › AE | 2019 › PAP › AE | 2019 › PAP › CP | 2019 › PAP › CP | 2019 | 2019 › Exécuté › AE | 2019 › Exécuté | 2019 › Exécuté › CP | 2020 › PAP › AE | 2020 › PAP › AE | 2020 › PAP › CP | 2020 › PAP › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1285,9 +1257,9 @@ MISSION IMMIGRATION ASILE ET INTÉGRATION 61
 |  | Total Prog 104 |  |  |  |  | 250,61 |  | 250,84 |  | 188,39 |  | 188,51 |  | 336,19 |  | 336,32 |  | 302,99 |  | 303,04 |  | 447,5 |  | 447,5 |  | 386,91 |  | 386,33 |  | 531,16 |  | 531,22 |
 |  | FDC P104 |  |  |  |  | 11,17 |  | 11,34 |  | 8,70 |  | 8,70 |  | 54,47 |  | 54,64 |  | 34,07 |  | 33,97 |  | 33,89 |  | 33,89 |  | 33,35 |  | 33,42 |  | 93,66 |  | 93,66 |
 |  | Total Hors FDC |  |  |  |  | 239,44 |  | 239,50 |  | 179,69 |  | 179,81 |  | 281,72 |  | 281,69 |  | 268,92 |  | 269,07 |  | 413,61 |  | 413,66 |  | 353,57 |  | 352,91 |  | 437,50 |  | 437,57 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEF
+- **Source** : Cour des comptes à partir des données de la DGEF
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
@@ -1319,18 +1291,16 @@ Ainsi, bien que le projet annuel de performance 2020 ne connaisse qu’une augme
 
 CIR sur un année complète fait apparaître un besoin financier pour 2020 en hausse de près de 51 M€ par rapport au montant exécuté en 201945.
 
-##### Coût des formations civiques et linguistiques
-
 <!-- tableau id=p063-t232 pages=63 -->
-Coût des formations civiques et linguistiques
+- **Titre** : Coût des formations civiques et linguistiques
 
 | En M€ (CP) | 2018 | 2019 | Est. 2020 |
 | --- | --- | --- | --- |
 | Formations linguistiques | 49,13 | 50,55 | 94,81 |
 | Formations civiques | 8,14 | 13,97 | 21,66 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEF
+- **Source** : Cour des comptes à partir des données de la DGEF
+<!-- /tableau -->
 
 Compte tenu des obligations portées par les CIR auxquels répondent les marchés passés, cette dépense, prenant quasiment les caractéristiques d’une dépense de guichet, sera sans doute plus fortement rigide par rapport à l’année 2019.
 
@@ -1374,19 +1344,17 @@ La mission finance deux opérateurs : l’Office français de protection des ré
 
 #### Les subventions pour charges de service public
 
-##### Les subventions pour charges de service public
-
 <!-- tableau id=p065-t375 pages=65 -->
-Les subventions pour charges de service public
+- **Titre** : Les subventions pour charges de service public
 
 |  | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OFPRA | 46 | 46,9 | 53,6 | 56,2 | 65 | 63,2 | 69,9 | 67,9 | 70,6 | 70 |
 | OFII | 10,4 | 4,4 | 18,1 | 17,6 | 163,0 | 113,8 | 180,9 | 173,9 | 238,5 | 194,6 |
 | Total | 56,4 | 51,3 | 71,7 | 73,8 | 228,0 | 177,0 | 250,8 | 241,8 | 309,1 | 264,6 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2020
+- **Source** : Dépafi et DGEF, février 2020
+<!-- /tableau -->
 
 Pour le programme 303, les crédits prévus en LFI 2019 pour l’OFPRA s’élèvent à 70,6 M€ et sont en légère augmentation (+ 0,7 M€) par rapport à la LFI 2018.
 
@@ -1438,18 +1406,16 @@ Plusieurs mesures de régulation ont été appliquées à ces crédits :
 
 Ainsi, depuis 2017, l’OFII joue le rôle d’amortisseur budgétaire au profit de la mission compte tenu des tensions récurrentes pour financer ses dispositifs sous-dotés. Cette situation, associée à un solde du fond de roulement devenu négatif, pourrait amener l’OFII à une certaine prudence dans l’engagement des dépenses associés aux objectifs ambitieux qui lui ont été fixés sur l’intégration.
 
-##### Recettes des opérateurs OFII et OFPRA 2017- 2018
-
 <!-- tableau id=p068-t373 pages=68 -->
-Recettes des opérateurs OFII et OFPRA 2017- 2018
+- **Titre** : Recettes des opérateurs OFII et OFPRA 2017- 2018
 
 | (En €) | Exécution 2017 | OFII | OFII › Exécution 2018 | OFII › Exécution 2019 | OFPRA › Exécution 2017 | OFPRA › Exécution 2018 | OFPRA › Exécution 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total des recettes de l’opérateur |  | 147,8 | 233,38 | 232,12 | 63,91 | 68,83 | 71,7 |
 | Total des dépenses de l’opérateur |  | 196,67 | 224,42 | 228,55 | 66,93 | 71,25 | 73,2 |
-<!-- /tableau -->
 
-Source : DEPAFI et DGEF, février 2020
+- **Source** : DEPAFI et DGEF, février 2020
+<!-- /tableau -->
 
 #### Les dépenses de personnel
 
@@ -1487,18 +1453,16 @@ L’augmentation du plafond d’emplois en 2019 devait permettre la réalisation
 
 Si l’OFII a réalisé son schéma d’emploi au 31 décembre, les ETPT n’ont quant à eux augmenté que de 54,1.
 
-##### Les plafonds d’emplois prévus et exécutés par les opérateurs
-
 <!-- tableau id=p070-t461 pages=70 -->
-Les plafonds d’emplois prévus et exécutés par les opérateurs
+- **Titre** : Les plafonds d’emplois prévus et exécutés par les opérateurs
 
 | ETPT | 2015 › LFI | 2015 › Exéc. | 2016 › LFI | 2016 › Exéc. | 2017 › LFI | 2017 › Exéc. | 2018 › LFI | 2018 › Exéc. | 2019 › LFI | 2019 › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OFPRA | 525 | 518 | 640 | 620 | 780 | 774 | 795 | 793,1 | 805 | 868,6 |
 | OFII | 822 | 799 | 970 | 919 | 1049 | 1024 | 1084 | 1080,5 | 1179 | 1134,5 |
-<!-- /tableau -->
 
-Source : DEPAFI et DGEF, février 2019
+- **Source** : DEPAFI et DGEF, février 2019
+<!-- /tableau -->
 
 #### Les méthodes de travail
 
@@ -1629,19 +1593,17 @@ Le FSI bénéficie également à d’autres entités ministérielles et a donc f
 
 Le montant des fonds de concours  évolue au cours de l’année compte tenu de la nature prévisionnelle des dépenses58. Entre le PAP et l’avis au programme, la hausse a été particulièrement marquée tant en AE qu’en CP sur le programme 104 en raison du versement des crédits forfaitaires pour la réinstallation.
 
-##### Évolution de la ressource issue des fonds de concours
-
 <!-- tableau id=p077-t463 pages=77 -->
-Évolution de la ressource issue des fonds de concours
+- **Titre** : Évolution de la ressource issue des fonds de concours
 
 | En M€ | Programmation initiale › AE | Programmation initiale › CP | Programmation initiale revue › AE | Programmation initiale revue › CP | Execution › FDC rattachés au cours de l'exercice › AE | Execution › FDC rattachés au cours de l'exercice › CP | Execution › FDC exécutés au cours de l'exercice › AE | Execution › FDC exécutés au cours de l'exercice › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 104 | 41,1 | 33,89 | 56,86 | 66,78 | 33,39 | 33,67 | 33,34 | 33,42 |
 | Programme 303 | 41 | 51,05 | 47,42 | 47,42 | 43,83 | 50,29 | 23,43 | 26,11 |
 | Total mission | 82,1 | 84,94 | 104,28 | 114,2 | 77,22 | 83,96 | 56,77 | 59,53 |
-<!-- /tableau -->
 
-Source : programmation initiale : PAP 2019 ; programmation initiale revue : avis au programme ; FDC rattachés au cours de l’exercice = FDC rattachés dans l’année + report 2018 + indus –annulations cf. DGF 2020 onglet « LFI – exécution – Actions – Titres »
+- **Source** : programmation initiale : PAP 2019 ; programmation initiale revue : avis au programme ; FDC rattachés au cours de l’exercice = FDC rattachés dans l’année + report 2018 + indus –annulations cf. DGF 2020 onglet « LFI – exécution – Actions – Titres »
+<!-- /tableau -->
 
 Le décalage entre la ressource et l’exécution 2019 s’explique par les incertitudes qui ont pesé sur le rattachement des fonds européens ; l’autorité responsable ayant décalé une partie des paiements en 2020 en lien avec la mise en œuvre du plan de trésorerie pour le paiement des bénéficiaires en 2019.
 
@@ -1730,10 +1692,8 @@ Source : Cour des comptes
 
 MISSION IMMIGRATION ASILE ET INTÉGRATION 83
 
-#### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p083-t204 pages=83 -->
-Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1741,7 +1701,7 @@ Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution b
 | 2 | (DGEF) : Stabiliser le périmètre et le calcul des indicateurs, particulièrement ceux du programme 303, pour qu’ils permettent une |  |  | mission en 2019. |
 | 3 4 | évaluation de la performance dans la durée et qu’ils reflètent la réalité de l’exercice de la mission (recommandation nouvelle). | Totalement mise en œuvre | Mise en œuvre |  |
 
-* Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 ** recommandations faisant partie du référé n°2017- 2207 du 19 juillet 201

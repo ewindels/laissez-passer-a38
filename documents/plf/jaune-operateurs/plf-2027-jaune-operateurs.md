@@ -392,7 +392,7 @@ EPA : établissement public administratif ; EPIC : établissement public industr
 Le champ des opérateurs se caractérise par une grande hétérogénéité quant à leur taille, allant de 5 ETPT sous plafond pour l’Institut Robert Badinter (IRB) à 48 232 ETPT sous plafond pour France Travail, opérateur qui dispose des effectifs les plus importants. 48 % des opérateurs ou catégories d’opérateurs comptent moins de 250 emplois.
 
 <!-- tableau id=p016-t550 pages=16 -->
-ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateur
+- **Titre** : ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateur
 
 | Nb et % d’opérateurs | de 0 à 49 | de 50 à 249 | de 250 à 499 | de 500 à 1 999 | de 2 000 à | plus de 5 000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -425,16 +425,14 @@ ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateu
 | Établissement public du Marais poitevin | 9 | 0 % |
 | Autres opérateurs ou catégories d’opérateurs | 397 243 | 100 % |
 | Total emplois sous plafond | 397 282 | 100 % |
-<!-- /tableau -->
 
-Sources : PAP 2027
+- **Source** : PAP 2027
+<!-- /tableau -->
 
 #### UNE DIVERSITE QUANT AU POIDS DES SUBVENTIONS DE L’ÉTAT
 
-#### Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de subventions pour charges de service public (SCSP) les plus importants représentent 19 916 M€ en autorisations d’engagements et crédits de paiements dans le PLF 2027, soit 60 % des crédits de SCSP.
-
 <!-- tableau id=p017-t312 pages=17 -->
-Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de subventions pour charges de service public (SCSP) les plus importants représentent 19 916 M€ en autorisations d’engagements et crédits de paiements dans le PLF 2027, soit 60 % des crédits de SCSP.
+- **Titre** : Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de subventions pour charges de service public (SCSP) les plus importants représentent 19 916 M€ en autorisations d’engagements et crédits de paiements dans le PLF 2027, soit 60 % des crédits de SCSP.
 
 | SCSP en AE=CP | LFI 2026 SCSP | PLF 2027 SCSP | Nbre d’opérateurs | Pourcentage du total de SCSP 2027 |
 | --- | --- | --- | --- | --- |
@@ -446,9 +444,9 @@ Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de s
 | Sous total des 5 opérateurs | 19 793 448 485 | 19 916 379 767 | 107 | 60 % |
 | Autres opérateurs | 14 176 264 712 | 13 186 431 136 | 316 | 40 % |
 | Total | 33 969 713 197 | 33 102 810 903 | 423 | 100 % |
-<!-- /tableau -->
 
-Sources : PAP 2027
+- **Source** : PAP 2027
+<!-- /tableau -->
 
 #### UNE DIVERSITE DE POLITIQUES PUBLIQUES MISES EN ŒUVRE
 
@@ -465,10 +463,8 @@ Sources : PAP 2027
 
 Source : PAP 2027 (somme des CP issus du tableau « Récapitulation des crédits alloués par le programme aux opérateurs » / total des crédits du programme y compris le titre 2)
 
-##### Pourcentage des financements aux opérateurs dans les crédits des programmes
-
 <!-- tableau id=p018-t599 pages=18-20 -->
-Pourcentage des financements aux opérateurs dans les crédits des programmes
+- **Titre** : Pourcentage des financements aux opérateurs dans les crédits des programmes
 
 | Programme | LFI 2026 | PLF 2027 | Opérateur |
 | --- | --- | --- | --- |
@@ -584,9 +580,9 @@ En PLF 2027, les 423 opérateurs de l’État bénéficieront d’un total de 72
 | Total budget général | 51 092 121 888 | 51 344 430 746 | 54 322 062 638 | 50 632 940 918 |
 | Taxes affectées |  | 22 292 839 758 |  | 21 939 333 403 |
 | Total financement public |  | 73 637 270 504 |  | 72 572 274 321 |
-<!-- /tableau -->
 
-Sources : PLF 2027 PAP et Voies et moyens
+- **Source** : PLF 2027 PAP et Voies et moyens
+<!-- /tableau -->
 
 #### Les subventions pour charges de service public (SCSP)
 
@@ -637,10 +633,8 @@ Le tableau relatif aux taxes affectées figurant en annexe ne présente qu’une
 
 #### FINANCEMENT DE L’ÉTAT AUX OPERATEURS DE L’ÉTAT A PERIMETRE CONSTANT
 
-#### CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2027
-
 <!-- tableau id=p025-t584 pages=25-26 -->
-CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2027
+- **Titre** : CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2027
 
 |  |  | SCI | SCSP | Transferts | Taxes affectées plafonnées | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -667,10 +661,8 @@ CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2027
 
 En Euros. Sources : PAP 2027 et Annexe du PLF 2027 « Évaluations Des Voies Et Moyens » - Tome 1 – Les évaluations de recettes
 
-#### EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2027 A CHAMP CONSTANT
-
 <!-- tableau id=p026-t406 pages=26 -->
-EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2027 A CHAMP CONSTANT
+- **Titre** : EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2027 A CHAMP CONSTANT
 
 |  | LFI 2026 | Mesures de périmètre et de transfert PLF 2027 | LFI 2026 au format PLF 2027 | PLF 2027 | Écarts PLF 2027/LFI 2026 au format PLF 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -687,10 +679,8 @@ En Euros. Sources : PAP 2027 et annexe du PLF 2027 « Évaluations des voies et 
 
 #### EMPLOIS DES OPERATEURS DE L’ÉTAT
 
-#### En PLF 2027, le plafond d’emplois des opérateurs s’établit à 397 282 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2026 et le projet de loi de finances 2027 à champ courant :
-
 <!-- tableau id=p026-t713 pages=26-27 -->
-En PLF 2027, le plafond d’emplois des opérateurs s’établit à 397 282 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2026 et le projet de loi de finances 2027 à champ courant :
+- **Titre** : En PLF 2027, le plafond d’emplois des opérateurs s’établit à 397 282 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2026 et le projet de loi de finances 2027 à champ courant :
 
 |  |  |
 | --- | --- |
@@ -730,9 +720,9 @@ Source : PAP 2027
 | Emplois rémunérés par l’État par d’autres programmes | 3 320 | 3 287 |
 | Emplois rémunérés par d’autres collectivités | 175 | 165 |
 | Total des emplois en fonction dans les opérateurs de l’État | 494 079 | 493 355 |
-<!-- /tableau -->
 
-Source : PAP 2027
+- **Source** : PAP 2027
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Annexe au projet de loi de finances : Opérateurs de l'État -->
@@ -780,10 +770,8 @@ Afin d’apprécier le niveau de ressources et de dépenses des organismes publi
 
 Pour faciliter la lecture de cette liste, les 423 opérateurs figurant au PLF 2027 sont présentés dans plusieurs tableaux. Le premier récapitule les entités par ordre alphabétique. Leur statut est précisé dans la seconde colonne. La quatrième colonne mentionne le programme chef de file et la mission auxquels l’opérateur est rattaché. La dernière colonne a pour simple but de rappeler, pour les opérateurs regroupés dans une catégorie, le nombre d’entités qui appartiennent à cette catégorie. Le second tableau, répertorie pour chaque catégorie d’opérateurs figurant au PLF 2027, le nom des entités qui la composent et leur statut. La liste ci-dessous est téléchargeable en format Excel sur : https ://www.budget.gouv.fr
 
-#### LISTE DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p032-t354 pages=32-40 -->
-LISTE DES OPERATEURS DE L’ÉTAT
+- **Titre** : LISTE DES OPERATEURS DE L’ÉTAT
 
 | Opérateur ou catégorie d'opérateurs 2027 | Statut | Comptabilité budgétaire | Mission et Programme chefs de file | Nombre d'opérateurs de la catégorie |
 | --- | --- | --- | --- | --- |
@@ -978,10 +966,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Agences de l'eau
 
-###### (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
-
 <!-- tableau id=p040-t443 pages=40 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -995,10 +981,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : ARS - Agences régionales de santé
 
-###### (rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
-
 <!-- tableau id=p040-t642 pages=40-41 -->
-(rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
+- **Titre** : (rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1027,10 +1011,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Associations de coordination technique agricole et des industries agroalimentaires
 
-###### (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p041-t356 pages=41 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1040,10 +1022,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Autres opérateurs d'enseignement supérieur et de recherche
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p041-t496 pages=41-42 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1091,10 +1071,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Communautés d'universités et d'établissements
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p042-t497 pages=42 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1105,10 +1083,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
-###### (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
-
 <!-- tableau id=p042-t651 pages=42-43 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1140,10 +1116,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'art en Région
 
-###### (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
-
 <!-- tableau id=p043-t414 pages=43 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1158,10 +1132,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'enseignement supérieur agricole et vétérinaire
 
-###### (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p043-t627 pages=43-44 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1182,10 +1154,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles et formations d'ingénieurs
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p044-t271 pages=44 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1229,10 +1199,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles nationales des sports
 
-###### (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
-
 <!-- tableau id=p045-t176 pages=45 -->
-(rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
+- **Titre** : (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1242,10 +1210,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Groupe Mines Télécom
 
-###### (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p045-t326 pages=45 -->
-(rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1255,10 +1221,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p045-t466 pages=45 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1281,10 +1245,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Parcs nationaux
 
-###### (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
-
 <!-- tableau id=p046-t163 pages=46 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1303,10 +1265,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Réseau des œuvres universitaires et scolaires
 
-###### (rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p046-t435 pages=46-47 -->
-(rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1344,10 +1304,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Universités et assimilés
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p047-t282 pages=47-48 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1434,7 +1392,9 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 Les financements prévisionnels apportés par le budget de l’État aux opérateurs de l’État au titre de la LFI 2026 et du PLF 2027 figurent dans les tableaux ci-dessous. Ces derniers sont classés dans l’ordre alphabétique des opérateurs. Le ou les programmes budgétaires financeurs sont précisés sur la ligne grise au-dessus des montants. Pour mémoire, un opérateur de l’État peut être financé par d’autres programmes budgétaires que son programme de rattachement. Il peut bénéficier d’une subvention pour charges de service public (SCSP) destinée à financer son personnel et son fonctionnement, de crédits d’intervention (transferts), de dotations en fonds propres destinées au financement de l’actif (par exemple : au titre de première dotation en fonds propres lors de la création de l’entité) et d’une subvention pour charges d’investissement destinée à financer ses investissements.
 
-<!-- tableau id=p049-t338 pages=49-50 unite="(en milliers d'euros)" -->
+<!-- tableau id=p049-t338 pages=49-50 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2026 › Autorisations d'engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Académie des technologies |  |  |  |  |
@@ -2420,7 +2380,7 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p074-t460 pages=74 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2439,7 +2399,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 75 -->
 
 <!-- tableau id=p075-t134 pages=75 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2453,7 +2413,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
 <!-- tableau id=p075-t363 pages=75 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2476,7 +2436,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p076-t183 pages=76 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2486,7 +2446,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p076-t331 pages=76 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2508,7 +2468,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 77 -->
 
 <!-- tableau id=p077-t134 pages=77 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2527,7 +2487,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p077-t472 pages=77 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2544,7 +2504,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p078-t193 pages=78 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2561,7 +2521,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p078-t461 pages=78 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2578,7 +2538,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 79 -->
 
 <!-- tableau id=p079-t134 pages=79 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2595,7 +2555,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 161 « Sécurité civile » de la mission « Sécurités »
 
 <!-- tableau id=p079-t406 pages=79 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2612,7 +2572,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture et alimentation »
 
 <!-- tableau id=p080-t183 pages=80 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2629,7 +2589,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p080-t496 pages=80 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2653,7 +2613,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
 <!-- tableau id=p081-t193 pages=81 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2667,7 +2627,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p081-t390 pages=81 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2685,7 +2645,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
 <!-- tableau id=p082-t183 pages=82 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2700,7 +2660,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p082-t431 pages=82 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2718,7 +2678,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p083-t183 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2733,7 +2693,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p083-t467 pages=83 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2747,7 +2707,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p083-t679 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2760,7 +2720,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 84 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p084-t134 pages=84 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2774,7 +2734,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
 <!-- tableau id=p084-t335 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2790,7 +2750,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p084-t604 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2805,7 +2765,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 85 -->
 
 <!-- tableau id=p085-t134 pages=85 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2824,7 +2784,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p085-t427 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2836,7 +2796,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p085-t595 pages=85 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2853,7 +2813,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p086-t193 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2863,7 +2823,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p086-t350 pages=86 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2877,7 +2837,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p086-t562 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2890,7 +2850,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 87 -->
 
 <!-- tableau id=p087-t134 pages=87 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2905,7 +2865,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
 <!-- tableau id=p087-t350 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2926,7 +2886,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p088-t183 pages=88 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2944,7 +2904,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
 <!-- tableau id=p088-t560 pages=88 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -2961,7 +2921,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
 <!-- tableau id=p089-t183 pages=89 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2978,7 +2938,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p089-t502 pages=89 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2995,7 +2955,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 90 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p090-t134 pages=90 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3009,7 +2969,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
 <!-- tableau id=p090-t345 pages=90 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3028,7 +2988,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 91 -->
 
 <!-- tableau id=p091-t134 pages=91 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3049,7 +3009,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 93 -->
 
 <!-- tableau id=p093-t134 pages=93-94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3082,7 +3042,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p094-t468 pages=94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3101,7 +3061,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 95 -->
 
 <!-- tableau id=p095-t134 pages=95 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3115,7 +3075,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p095-t345 pages=95 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3132,7 +3092,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p095-t668 pages=95 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3149,7 +3109,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
 <!-- tableau id=p096-t220 pages=96 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3168,7 +3128,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p096-t559 pages=96 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3181,7 +3141,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 97 -->
 
 <!-- tableau id=p097-t134 pages=97 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3196,7 +3156,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p097-t360 pages=97 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3217,7 +3177,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 98 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p098-t134 pages=98 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3234,7 +3194,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p098-t389 pages=98 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3244,7 +3204,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p098-t537 pages=98 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3261,7 +3221,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p099-t193 pages=99 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3282,7 +3242,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p099-t669 pages=99 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3300,7 +3260,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p100-t206 pages=100 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3315,7 +3275,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p100-t482 pages=100 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3332,7 +3292,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
 <!-- tableau id=p101-t183 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3350,7 +3310,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
 <!-- tableau id=p101-t498 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3370,7 +3330,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
 <!-- tableau id=p102-t183 pages=102 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3386,7 +3346,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
 <!-- tableau id=p102-t532 pages=102 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3403,7 +3363,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 103 -->
 
 <!-- tableau id=p103-t134 pages=103 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3417,7 +3377,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p103-t371 pages=103 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3436,7 +3396,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 303 « Immigration et asile » de la mission « Immigration, asile et intégration »
 
 <!-- tableau id=p103-t674 pages=103 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3455,7 +3415,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p104-t277 pages=104 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3470,7 +3430,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 386 « Forêt » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p104-t503 pages=104 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3484,7 +3444,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 105 -->
 
 <!-- tableau id=p105-t134 pages=105 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3501,7 +3461,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 214 « Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports » de la mission « Enseignement scolaire »
 
 <!-- tableau id=p105-t434 pages=105 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3518,7 +3478,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p106-t183 pages=106 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3535,7 +3495,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p106-t528 pages=106 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3552,7 +3512,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 214 « Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports » de la mission « Enseignement scolaire »
 
 <!-- tableau id=p107-t193 pages=107 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3562,7 +3522,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p107-t350 pages=107 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3577,7 +3537,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p107-t566 pages=107 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3593,7 +3553,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 108 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p108-t134 pages=108 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3607,7 +3567,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p108-t335 pages=108 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3621,7 +3581,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
 <!-- tableau id=p108-t591 pages=108 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3639,7 +3599,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 109 -->
 
 <!-- tableau id=p109-t134 pages=109 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3653,7 +3613,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p109-t344 pages=109 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3674,7 +3634,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 110 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p110-t134 pages=110 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2025 |
 | --- | --- | --- |
@@ -3690,7 +3650,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p110-t365 pages=110 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2025 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3850,7 +3810,7 @@ P131 - Création | P144 - Environnement et prospective de la politique de défen
 <!-- /tableau -->
 
 <!-- tableau id=p114-t536 pages=114 -->
-P129 - Coordination du travail gouvernemental | P303 - Immigration et asile | P354 - Administration territoriale de l'État
+- **Titre** : P129 - Coordination du travail gouvernemental | P303 - Immigration et asile | P354 - Administration territoriale de l'État
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3937,7 +3897,7 @@ P147 - Politique de la ville | P157 - Handicap et dépendance | P175 - Patrimoin
 <!-- /tableau -->
 
 <!-- tableau id=p116-t457 pages=116 -->
-P224 - Soutien aux politiques du ministère de la culture | P334 - Livre et industries culturelles | P361 - Transmission des savoirs et démocratisation de la culture
+- **Titre** : P224 - Soutien aux politiques du ministère de la culture | P334 - Livre et industries culturelles | P361 - Transmission des savoirs et démocratisation de la culture
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4824,7 +4784,7 @@ P111 - Amélioration de la qualité de l'emploi et des relations du travail | P1
 <!-- /tableau -->
 
 <!-- tableau id=p133-t648 pages=133 -->
-INRAE - Institut national pour la recherche en agriculture, alimentation et environnement
+- **Titre** : INRAE - Institut national pour la recherche en agriculture, alimentation et environnement
 
 | P112 - Impulsion et coordination de la politique d'aménagement du territoire \| P113 - Paysages, eau et biodiversité \| P135 - Urbanisme, territoires et | P112 - Impulsion et coordination de la politique d'aménagement du territoire \| P113 - Paysages, eau et biodiversité \| P135 - Urbanisme, territoires et |
 | --- | --- |
@@ -5255,7 +5215,7 @@ P103 - Accompagnement des mutations économiques et développement de l'emploi |
 <!-- /tableau -->
 
 <!-- tableau id=p141-t414 pages=141 -->
-P123 - Conditions de vie outre-mer | P129 - Coordination du travail gouvernemental | P212 - Soutien de la politique de la défense | P224 - Soutien aux politiques du ministère de la culture
+- **Titre** : P123 - Conditions de vie outre-mer | P129 - Coordination du travail gouvernemental | P212 - Soutien de la politique de la défense | P224 - Soutien aux politiques du ministère de la culture
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5456,7 +5416,9 @@ Subvention pour charges d'investissement
 
 ## Financement 2023/2025 des opérateurs par les taxes affectées
 
-<!-- tableau id=p145-t230 pages=145 unite="(en milliers d'euros)" -->
+<!-- tableau id=p145-t230 pages=145 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2023 | Exécution 2024 | Exécution 2025 |
 | --- | --- | --- | --- |
 | AFITF - Agence de financement des infrastructures de transport de France | 2 863 | 3 232 | 4 201 |
@@ -5495,7 +5457,9 @@ Subvention pour charges d'investissement
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat et évolution de la situation patrimoniale) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de ressources propres retenu correspond à la somme : des « Autres produits » auxquels sont soustraits les produits calculés (produits de cession d’éléments d’actif, reprises sur amortissements et provision, quote-part des subventions d’investissement virée au résultat de l’exercice) et des « Autres ressources ».
 
-<!-- tableau id=p146-t306 pages=146-150 unite="(en milliers d'euros)" -->
+<!-- tableau id=p146-t306 pages=146-150 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2023 | Exécution 2024 | Exécution 2025 |
 | --- | --- | --- | --- |
 | Académie des technologies | 12 | 11 | 7 |
@@ -5680,10 +5644,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Emplois 2023/2025 des opérateurs de l'État
 
-#### Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
-
-<!-- tableau id=p151-t256 pages=151-155 unite="(en ETPT)" -->
-Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p151-t256 pages=151-155 -->
+- **Titre** : Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en ETPT)
 
 | Opérateur | Exécution 2023 › Sous plafond | Exécution 2023 › Hors plafond | Exécution 2024 › Sous plafond | Exécution 2024 › Hors plafond | Exécution 2025 › Sous plafond | Exécution 2025 › Hors plafond |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5873,7 +5836,9 @@ Les données emplois qui figurent ci-dessous ont été saisies par les responsab
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de la masse salariale retenu correspond aux "Charges de personnel".
 
-<!-- tableau id=p156-t281 pages=156-160 unite="(en milliers d'euros)" -->
+<!-- tableau id=p156-t281 pages=156-160 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2023 | Exécution 2024 | Exécution 2025 |
 | --- | --- | --- | --- |
 | Académie des technologies | 579 | 614 | 605 |
@@ -6057,10 +6022,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Trésorerie 2023/2025 des opérateurs de l'État
 
-#### Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
-
-<!-- tableau id=p161-t256 pages=161-165 unite="(en milliers d'euros)" -->
-Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p161-t256 pages=161-165 -->
+- **Titre** : Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en milliers d'euros)
 
 | Opérateur | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -6253,25 +6217,21 @@ Les données qui figurent ci-dessous sont présentées telle qu’elles ont ét�
 
 ## Données immobilières relatives aux opérateurs de l'État
 
-#### ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p166-t234 pages=166 -->
-ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
+- **Titre** : ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
 
 |  | Au 31/12/2023 | Au 31/12/2024 | Au 31/12/2025 |
 | --- | --- | --- | --- |
 | m² SUB | 33,06 | 33,4 | 33,8 |
 | Variation n-1 / n | 1,1 % | 1,0 % | 1,1 % |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2023, 2024 et 2025
+- **Source** : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2023, 2024 et 2025
+<!-- /tableau -->
 
 #### En 2025, 57 % des surfaces occupées par les opérateurs de l’État sont la propriété de l’État, 25 % sont des biens propres et 17 % appartiennent à d’autres propriétaires (collectivités territoriales, multipropriété, autres).
 
-#### ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p166-t377 pages=166-169 -->
-ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
+- **Titre** : ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
 
 | Ministère | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6404,11 +6364,9 @@ Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2023, 2
 |  | 2024 | 19 349 435 | 8 487 365 | 2 034 556 | 3 535 080 | 33 406 436 |
 |  | 2025 | 19 372 433 | 8 597 312 | 2 080 535 | 3 707 383 | 33 757 663 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
-
-*** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
+- **Note** : *** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
 <!-- /tableau -->
 
 <!-- p. 169 -->
@@ -8453,10 +8411,9 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p221-t416 pages=221 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p221-t416 pages=221 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8476,10 +8433,9 @@ COMPTE DE RESULTAT
 <!-- p. 222 -->
 <!-- entete-page: 222 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p222-t170 pages=222 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p222-t170 pages=222 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -8491,10 +8447,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 1 163 | Total des ressources Diminution du fonds de roulement | 1 163 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p222-t402 pages=222 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p222-t402 pages=222 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8511,10 +8466,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 223 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 223 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p223-t170 pages=223 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p223-t170 pages=223 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8530,8 +8484,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p223-t473 pages=223 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p223-t473 pages=223 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8548,10 +8503,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p224-t244 pages=224 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p224-t244 pages=224 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8568,10 +8522,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 92 107 | Total : équilibre du CR | 92 107 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p224-t558 pages=224 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p224-t558 pages=224 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -8587,10 +8540,9 @@ COMPTE DE RESULTAT
 <!-- p. 225 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 225 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p225-t170 pages=225 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p225-t170 pages=225 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8606,10 +8558,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 18 890 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p225-t452 pages=225 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p225-t452 pages=225 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8645,10 +8596,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p226-t454 pages=226 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p226-t454 pages=226 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8669,10 +8619,9 @@ COMPTE DE RESULTAT
 <!-- p. 227 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 227 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p227-t170 pages=227 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p227-t170 pages=227 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -8685,10 +8634,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 33 468 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p227-t402 pages=227 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p227-t402 pages=227 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8707,10 +8655,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 228 -->
 <!-- entete-page: 228 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p228-t170 pages=228 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p228-t170 pages=228 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8727,8 +8674,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p228-t473 pages=228-229 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p228-t473 pages=228-229 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8767,10 +8715,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p229-t576 pages=229 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p229-t576 pages=229 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8791,10 +8738,9 @@ COMPTE DE RESULTAT
 <!-- p. 230 -->
 <!-- entete-page: 230 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p230-t183 pages=230 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p230-t183 pages=230 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -8807,10 +8753,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 62 037 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p230-t416 pages=230 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p230-t416 pages=230 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8829,10 +8774,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 231 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 231 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p231-t170 pages=231 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p231-t170 pages=231 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8848,8 +8792,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p231-t473 pages=231 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p231-t473 pages=231 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8866,10 +8811,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p232-t234 pages=232 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p232-t234 pages=232 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8882,10 +8826,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 3 757 456 | Total : équilibre du CR | 3 757 456 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p232-t548 pages=232 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p232-t548 pages=232 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -8900,10 +8843,9 @@ COMPTE DE RESULTAT
 <!-- p. 233 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 233 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p233-t170 pages=233 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p233-t170 pages=233 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8919,10 +8861,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 256 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p233-t452 pages=233 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p233-t452 pages=233 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8954,10 +8895,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p234-t406 pages=234 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p234-t406 pages=234 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -8978,10 +8918,9 @@ COMPTE DE RESULTAT
 <!-- p. 235 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 235 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p235-t170 pages=235 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p235-t170 pages=235 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -8996,8 +8935,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p235-t423 pages=235 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p235-t423 pages=235 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9012,10 +8952,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p236-t234 pages=236 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p236-t234 pages=236 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9033,10 +8972,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 10 216 | Total : équilibre du CR | 10 216 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p236-t548 pages=236 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p236-t548 pages=236 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9052,10 +8990,9 @@ COMPTE DE RESULTAT
 <!-- p. 237 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 237 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p237-t170 pages=237 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p237-t170 pages=237 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9069,10 +9006,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 382 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p237-t452 pages=237 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p237-t452 pages=237 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9108,10 +9044,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p238-t448 pages=238 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p238-t448 pages=238 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2026 › 132 363 6 301 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9129,10 +9064,9 @@ COMPTE DE RESULTAT
 <!-- p. 239 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 239 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p239-t170 pages=239 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p239-t170 pages=239 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9145,10 +9079,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 24 641 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p239-t402 pages=239 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p239-t402 pages=239 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9167,10 +9100,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 240 -->
 <!-- entete-page: 240 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p240-t170 pages=240 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p240-t170 pages=240 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9186,8 +9118,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p240-t473 pages=240-241 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p240-t473 pages=240-241 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9212,10 +9145,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p241-t381 pages=241 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p241-t381 pages=241 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9235,10 +9167,9 @@ COMPTE DE RESULTAT
 <!-- p. 242 -->
 <!-- entete-page: 242 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p242-t170 pages=242 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p242-t170 pages=242 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9251,10 +9182,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 234 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p242-t402 pages=242 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p242-t402 pages=242 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9273,10 +9203,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 243 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 243 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p243-t170 pages=243 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p243-t170 pages=243 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9292,8 +9221,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p243-t473 pages=243 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p243-t473 pages=243 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9311,10 +9241,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 111 « Amélioration de la qualité de l'emploi et des relations du travail » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p244-t244 pages=244 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p244-t244 pages=244 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9329,10 +9258,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 33 204 | Total : équilibre du CR | 33 204 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p244-t558 pages=244 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p244-t558 pages=244 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9347,10 +9275,9 @@ COMPTE DE RESULTAT
 <!-- p. 245 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 245 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p245-t170 pages=245 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p245-t170 pages=245 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9366,10 +9293,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 227 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p245-t452 pages=245 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p245-t452 pages=245 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9409,10 +9335,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p246-t498 pages=246 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p246-t498 pages=246 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9433,10 +9358,9 @@ COMPTE DE RESULTAT
 <!-- p. 247 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 247 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p247-t170 pages=247 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p247-t170 pages=247 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9448,10 +9372,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 242 732 | Total des ressources Diminution du fonds de roulement | 242 732 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p247-t402 pages=247 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p247-t402 pages=247 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9470,10 +9393,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 248 -->
 <!-- entete-page: 248 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p248-t170 pages=248 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p248-t170 pages=248 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9489,8 +9411,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p248-t473 pages=248 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p248-t473 pages=248 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9507,10 +9430,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p249-t234 pages=249 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p249-t234 pages=249 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2026 › 14 575 1 968 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9525,10 +9447,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 20 192 | Total : équilibre du CR | 20 192 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p249-t548 pages=249 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p249-t548 pages=249 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9544,10 +9465,9 @@ COMPTE DE RESULTAT
 <!-- p. 250 -->
 <!-- entete-page: 250 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p250-t170 pages=250 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p250-t170 pages=250 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9561,10 +9481,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 227 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p250-t452 pages=250 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p250-t452 pages=250 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9598,10 +9517,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p251-t435 pages=251 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p251-t435 pages=251 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9622,10 +9540,9 @@ COMPTE DE RESULTAT
 <!-- p. 252 -->
 <!-- entete-page: 252 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p252-t170 pages=252 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p252-t170 pages=252 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9638,10 +9555,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 2 426 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p252-t402 pages=252 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p252-t402 pages=252 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9660,10 +9576,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 253 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 253 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p253-t170 pages=253 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p253-t170 pages=253 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9679,8 +9594,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p253-t473 pages=253 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p253-t473 pages=253 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9701,10 +9617,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p254-t234 pages=254 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p254-t234 pages=254 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9722,10 +9637,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 369 235 | Total : équilibre du CR | 369 235 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p254-t548 pages=254 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p254-t548 pages=254 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9760,10 +9674,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p255-t457 pages=255 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p255-t457 pages=255 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9784,10 +9697,9 @@ COMPTE DE RESULTAT
 <!-- p. 256 -->
 <!-- entete-page: 256 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p256-t170 pages=256 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p256-t170 pages=256 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9800,10 +9712,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 971 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p256-t402 pages=256 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p256-t402 pages=256 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9822,10 +9733,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 257 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 257 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p257-t170 pages=257 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p257-t170 pages=257 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9841,8 +9751,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p257-t473 pages=257 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p257-t473 pages=257 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9862,10 +9773,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p258-t234 pages=258 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p258-t234 pages=258 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9883,10 +9793,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 216 743 | Total : équilibre du CR | 216 743 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p258-t548 pages=258 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p258-t548 pages=258 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -9902,10 +9811,9 @@ COMPTE DE RESULTAT
 <!-- p. 259 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 259 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p259-t170 pages=259 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p259-t170 pages=259 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9921,10 +9829,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 3 102 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p259-t452 pages=259 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p259-t452 pages=259 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9963,10 +9870,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p260-t508 pages=260 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p260-t508 pages=260 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -9987,10 +9893,9 @@ COMPTE DE RESULTAT
 <!-- p. 261 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 261 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p261-t170 pages=261 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p261-t170 pages=261 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10002,10 +9907,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 79 106 | Total des ressources Diminution du fonds de roulement | 79 106 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p261-t402 pages=261 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p261-t402 pages=261 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10024,10 +9928,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 262 -->
 <!-- entete-page: 262 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p262-t170 pages=262 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p262-t170 pages=262 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10043,8 +9946,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p262-t473 pages=262 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p262-t473 pages=262 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10061,10 +9965,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p263-t234 pages=263 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p263-t234 pages=263 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10081,10 +9984,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 446 135 | Total : équilibre du CR | 446 135 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p263-t548 pages=263 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p263-t548 pages=263 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10099,10 +10001,9 @@ COMPTE DE RESULTAT
 <!-- p. 264 -->
 <!-- entete-page: 264 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p264-t170 pages=264 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p264-t170 pages=264 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10118,10 +10019,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 75 879 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p264-t452 pages=264 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p264-t452 pages=264 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10155,10 +10055,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 161 « Sécurité civile » de la mission « Sécurités »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p265-t425 pages=265 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p265-t425 pages=265 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10176,10 +10075,9 @@ COMPTE DE RESULTAT
 <!-- p. 266 -->
 <!-- entete-page: 266 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p266-t170 pages=266 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p266-t170 pages=266 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10192,10 +10090,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 16 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p266-t402 pages=266 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p266-t402 pages=266 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10212,10 +10109,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 267 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 267 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p267-t170 pages=267 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p267-t170 pages=267 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10231,8 +10127,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p267-t473 pages=267 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p267-t473 pages=267 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10250,10 +10147,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture et alimentation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p268-t234 pages=268 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p268-t234 pages=268 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10271,10 +10167,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 178 766 | Total : équilibre du CR | 178 766 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p268-t548 pages=268 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p268-t548 pages=268 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10290,10 +10185,9 @@ COMPTE DE RESULTAT
 <!-- p. 269 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 269 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p269-t170 pages=269 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p269-t170 pages=269 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10309,10 +10203,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 14 494 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p269-t452 pages=269 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p269-t452 pages=269 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10346,10 +10239,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » de la mission « Contrôle de la circulation et du stationnement routiers »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p270-t444 pages=270 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p270-t444 pages=270 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10370,10 +10262,9 @@ COMPTE DE RESULTAT
 <!-- p. 271 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 271 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p271-t170 pages=271 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p271-t170 pages=271 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10386,10 +10277,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 20 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p271-t402 pages=271 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p271-t402 pages=271 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10408,10 +10298,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 272 -->
 <!-- entete-page: 272 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p272-t170 pages=272 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p272-t170 pages=272 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10427,8 +10316,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p272-t473 pages=272 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p272-t473 pages=272 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10448,10 +10338,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 354 « Administration territoriale de l'État » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p273-t234 pages=273 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p273-t234 pages=273 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10468,10 +10357,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 343 248 | Total : équilibre du CR | 343 248 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p273-t548 pages=273 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p273-t548 pages=273 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10487,10 +10375,9 @@ COMPTE DE RESULTAT
 <!-- p. 274 -->
 <!-- entete-page: 274 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p274-t170 pages=274 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p274-t170 pages=274 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10506,10 +10393,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 19 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p274-t452 pages=274 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p274-t452 pages=274 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10553,10 +10439,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p275-t571 pages=275 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p275-t571 pages=275 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10574,10 +10459,9 @@ COMPTE DE RESULTAT
 <!-- p. 276 -->
 <!-- entete-page: 276 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p276-t183 pages=276 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p276-t183 pages=276 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10590,10 +10474,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 578 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p276-t416 pages=276 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p276-t416 pages=276 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10612,10 +10495,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 277 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 277 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p277-t170 pages=277 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p277-t170 pages=277 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10631,8 +10513,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p277-t473 pages=277 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p277-t473 pages=277 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10651,10 +10534,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p278-t234 pages=278 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p278-t234 pages=278 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10672,10 +10554,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 826 393 | Total : équilibre du CR | 826 393 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p278-t548 pages=278 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p278-t548 pages=278 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10691,10 +10572,9 @@ COMPTE DE RESULTAT
 <!-- p. 279 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 279 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p279-t170 pages=279 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p279-t170 pages=279 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10710,10 +10590,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 502 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p279-t452 pages=279 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p279-t452 pages=279 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10753,10 +10632,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p280-t498 pages=280 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p280-t498 pages=280 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10777,10 +10655,9 @@ COMPTE DE RESULTAT
 <!-- p. 281 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 281 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p281-t170 pages=281 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p281-t170 pages=281 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10792,10 +10669,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 17 822 | Total des ressources Diminution du fonds de roulement | 17 822 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p281-t402 pages=281 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p281-t402 pages=281 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10814,10 +10690,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 282 -->
 <!-- entete-page: 282 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p282-t170 pages=282 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p282-t170 pages=282 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10834,8 +10709,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p282-t473 pages=282 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p282-t473 pages=282 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10859,10 +10735,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p283-t244 pages=283 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p283-t244 pages=283 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10880,10 +10755,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 386 256 | Total : équilibre du CR | 386 256 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p283-t558 pages=283 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p283-t558 pages=283 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -10899,10 +10773,9 @@ COMPTE DE RESULTAT
 <!-- p. 284 -->
 <!-- entete-page: 284 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p284-t170 pages=284 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p284-t170 pages=284 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10918,10 +10791,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 38 213 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p284-t452 pages=284 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p284-t452 pages=284 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10965,10 +10837,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p286-t234 pages=286 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p286-t234 pages=286 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -10985,10 +10856,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 7 715 | Total : équilibre du CR | 7 715 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p286-t548 pages=286 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p286-t548 pages=286 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11018,10 +10888,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p287-t384 pages=287 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p287-t384 pages=287 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11041,10 +10910,9 @@ COMPTE DE RESULTAT
 <!-- p. 288 -->
 <!-- entete-page: 288 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p288-t170 pages=288 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p288-t170 pages=288 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11058,8 +10926,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p288-t423 pages=288 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p288-t423 pages=288 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11080,10 +10949,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p289-t234 pages=289 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p289-t234 pages=289 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11101,10 +10969,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 648 766 | Total : équilibre du CR | 1 648 766 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p289-t548 pages=289 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p289-t548 pages=289 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11120,10 +10987,9 @@ COMPTE DE RESULTAT
 <!-- p. 290 -->
 <!-- entete-page: 290 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p290-t170 pages=290 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p290-t170 pages=290 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11143,10 +11009,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 111 966 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p290-t452 pages=290 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p290-t452 pages=290 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11197,10 +11062,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p292-t234 pages=292 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p292-t234 pages=292 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11218,10 +11082,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 280 286 | Total : équilibre du CR | 280 286 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p292-t548 pages=292 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p292-t548 pages=292 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11237,10 +11100,9 @@ COMPTE DE RESULTAT
 <!-- p. 293 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 293 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p293-t170 pages=293 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p293-t170 pages=293 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11260,10 +11122,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 4 156 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p293-t452 pages=293 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p293-t452 pages=293 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11298,10 +11159,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p294-t440 pages=294 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p294-t440 pages=294 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11322,10 +11182,9 @@ COMPTE DE RESULTAT
 <!-- p. 295 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 295 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p295-t170 pages=295 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p295-t170 pages=295 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11338,10 +11197,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 129 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p295-t402 pages=295 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p295-t402 pages=295 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11360,10 +11218,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 296 -->
 <!-- entete-page: 296 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p296-t170 pages=296 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p296-t170 pages=296 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11379,8 +11236,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p296-t473 pages=296 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p296-t473 pages=296 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11399,10 +11257,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p297-t244 pages=297 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p297-t244 pages=297 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11420,10 +11277,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 198 559 | Total : équilibre du CR | 198 559 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p297-t558 pages=297 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p297-t558 pages=297 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11458,10 +11314,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p298-t457 pages=298 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p298-t457 pages=298 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11482,10 +11337,9 @@ COMPTE DE RESULTAT
 <!-- p. 299 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 299 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p299-t170 pages=299 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p299-t170 pages=299 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11500,8 +11354,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p299-t423 pages=299 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p299-t423 pages=299 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11519,10 +11374,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p300-t234 pages=300 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p300-t234 pages=300 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11539,10 +11393,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 25 808 | Total : équilibre du CR | 25 808 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p300-t548 pages=300 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p300-t548 pages=300 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11557,10 +11410,9 @@ COMPTE DE RESULTAT
 <!-- p. 301 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 301 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p301-t170 pages=301 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p301-t170 pages=301 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11576,10 +11428,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 956 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p301-t452 pages=301 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p301-t452 pages=301 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11615,10 +11466,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p302-t481 pages=302 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p302-t481 pages=302 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11639,10 +11489,9 @@ COMPTE DE RESULTAT
 <!-- p. 303 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 303 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p303-t170 pages=303 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p303-t170 pages=303 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11655,10 +11504,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 966 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p303-t402 pages=303 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p303-t402 pages=303 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11677,10 +11525,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 304 -->
 <!-- entete-page: 304 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p304-t170 pages=304 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p304-t170 pages=304 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11696,8 +11543,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p304-t473 pages=304 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p304-t473 pages=304 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11716,10 +11564,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p305-t244 pages=305 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p305-t244 pages=305 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11734,10 +11581,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 7 168 434 | Total : équilibre du CR | 7 168 434 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p305-t558 pages=305 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p305-t558 pages=305 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11784,10 +11630,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p307-t234 pages=307 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p307-t234 pages=307 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11805,10 +11650,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 54 574 | Total : équilibre du CR | 54 574 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p307-t548 pages=307 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p307-t548 pages=307 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11824,10 +11668,9 @@ COMPTE DE RESULTAT
 <!-- p. 308 -->
 <!-- entete-page: 308 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p308-t170 pages=308 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p308-t170 pages=308 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11845,10 +11688,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 8 773 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p308-t452 pages=308 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p308-t452 pages=308 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11884,10 +11726,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p309-t463 pages=309 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p309-t463 pages=309 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11908,10 +11749,9 @@ COMPTE DE RESULTAT
 <!-- p. 310 -->
 <!-- entete-page: 310 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p310-t170 pages=310 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p310-t170 pages=310 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -11923,10 +11763,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 30 394 | Total des ressources Diminution du fonds de roulement | 30 394 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p310-t402 pages=310 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p310-t402 pages=310 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11945,10 +11784,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 311 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 311 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p311-t170 pages=311 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p311-t170 pages=311 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -11965,8 +11803,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p311-t473 pages=311 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p311-t473 pages=311 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11986,10 +11825,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p312-t244 pages=312 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p312-t244 pages=312 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12006,10 +11844,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 10 289 | Total : équilibre du CR | 10 289 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p312-t558 pages=312 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p312-t558 pages=312 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12024,10 +11861,9 @@ COMPTE DE RESULTAT
 <!-- p. 313 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 313 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p313-t170 pages=313 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p313-t170 pages=313 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12043,10 +11879,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 309 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p313-t452 pages=313 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p313-t452 pages=313 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12080,10 +11915,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p314-t425 pages=314 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p314-t425 pages=314 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12102,10 +11936,9 @@ COMPTE DE RESULTAT
 <!-- p. 315 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 315 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p315-t170 pages=315 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p315-t170 pages=315 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12118,10 +11951,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 12 900 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p315-t402 pages=315 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p315-t402 pages=315 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12138,10 +11970,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 316 -->
 <!-- entete-page: 316 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p316-t170 pages=316 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p316-t170 pages=316 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12157,8 +11988,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p316-t473 pages=316 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p316-t473 pages=316 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12178,10 +12010,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p317-t234 pages=317 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p317-t234 pages=317 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12199,10 +12030,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 20 087 | Total : équilibre du CR | 20 087 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p317-t548 pages=317 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p317-t548 pages=317 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12218,10 +12048,9 @@ COMPTE DE RESULTAT
 <!-- p. 318 -->
 <!-- entete-page: 318 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p318-t170 pages=318 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p318-t170 pages=318 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12237,10 +12066,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 17 154 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p318-t452 pages=318 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p318-t452 pages=318 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12276,10 +12104,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p319-t458 pages=319 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p319-t458 pages=319 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12295,10 +12122,9 @@ COMPTE DE RESULTAT
 <!-- p. 320 -->
 <!-- entete-page: 320 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p320-t170 pages=320 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p320-t170 pages=320 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12312,8 +12138,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p320-t413 pages=320 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p320-t413 pages=320 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12328,10 +12155,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p321-t244 pages=321 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p321-t244 pages=321 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12349,10 +12175,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 254 300 | Total : équilibre du CR | 254 300 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p321-t558 pages=321 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p321-t558 pages=321 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12387,10 +12212,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p322-t493 pages=322 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p322-t493 pages=322 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12411,10 +12235,9 @@ COMPTE DE RESULTAT
 <!-- p. 323 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 323 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p323-t170 pages=323 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p323-t170 pages=323 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12427,10 +12250,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 26 049 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p323-t402 pages=323 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p323-t402 pages=323 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12449,10 +12271,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 324 -->
 <!-- entete-page: 324 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p324-t170 pages=324 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p324-t170 pages=324 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12469,8 +12290,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p324-t473 pages=324 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p324-t473 pages=324 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12488,10 +12310,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p325-t234 pages=325 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p325-t234 pages=325 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12509,10 +12330,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 4 695 | Total : équilibre du CR | 4 695 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p325-t548 pages=325 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p325-t548 pages=325 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12542,10 +12362,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p326-t384 pages=326 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p326-t384 pages=326 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12566,10 +12385,9 @@ COMPTE DE RESULTAT
 <!-- p. 327 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 327 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p327-t170 pages=327 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p327-t170 pages=327 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12582,10 +12400,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 55 849 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p327-t402 pages=327 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p327-t402 pages=327 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12604,10 +12421,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 328 -->
 <!-- entete-page: 328 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p328-t170 pages=328 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p328-t170 pages=328 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12624,8 +12440,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p328-t473 pages=328 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p328-t473 pages=328 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12644,10 +12461,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p329-t234 pages=329 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p329-t234 pages=329 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12665,10 +12481,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 14 973 | Total : équilibre du CR | 14 973 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p329-t548 pages=329 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p329-t548 pages=329 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12684,10 +12499,9 @@ COMPTE DE RESULTAT
 <!-- p. 330 -->
 <!-- entete-page: 330 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p330-t170 pages=330 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p330-t170 pages=330 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12703,10 +12517,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 410 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p330-t452 pages=330 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p330-t452 pages=330 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12743,10 +12556,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p331-t482 pages=331 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p331-t482 pages=331 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12766,10 +12578,9 @@ COMPTE DE RESULTAT
 <!-- p. 332 -->
 <!-- entete-page: 332 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p332-t170 pages=332 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p332-t170 pages=332 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12782,10 +12593,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 134 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p332-t402 pages=332 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p332-t402 pages=332 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12804,10 +12614,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 333 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 333 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p333-t170 pages=333 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p333-t170 pages=333 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12823,8 +12632,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p333-t473 pages=333 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p333-t473 pages=333 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12842,10 +12652,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p334-t234 pages=334 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p334-t234 pages=334 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12863,10 +12672,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 876 274 | Total : équilibre du CR | 876 274 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p334-t548 pages=334 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p334-t548 pages=334 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12882,10 +12690,9 @@ COMPTE DE RESULTAT
 <!-- p. 335 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 335 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p335-t170 pages=335 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p335-t170 pages=335 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12901,10 +12708,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 13 564 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p335-t452 pages=335 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p335-t452 pages=335 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12943,10 +12749,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p336-t510 pages=336 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p336-t510 pages=336 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -12967,10 +12772,9 @@ COMPTE DE RESULTAT
 <!-- p. 337 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 337 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p337-t170 pages=337 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p337-t170 pages=337 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -12983,10 +12787,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 852 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p337-t402 pages=337 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p337-t402 pages=337 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13005,10 +12808,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 338 -->
 <!-- entete-page: 338 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p338-t170 pages=338 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p338-t170 pages=338 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13024,8 +12826,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p338-t473 pages=338 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p338-t473 pages=338 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13045,10 +12848,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p339-t244 pages=339 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p339-t244 pages=339 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13066,10 +12868,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 101 808 | Total : équilibre du CR | 101 808 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p339-t558 pages=339 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p339-t558 pages=339 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13085,10 +12886,9 @@ COMPTE DE RESULTAT
 <!-- p. 340 -->
 <!-- entete-page: 340 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p340-t170 pages=340 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p340-t170 pages=340 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13102,10 +12902,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 8 242 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p340-t452 pages=340 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p340-t452 pages=340 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13142,10 +12941,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p341-t478 pages=341 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p341-t478 pages=341 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13166,10 +12964,9 @@ COMPTE DE RESULTAT
 <!-- p. 342 -->
 <!-- entete-page: 342 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p342-t170 pages=342 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p342-t170 pages=342 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13182,10 +12979,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 146 660 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p342-t402 pages=342 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p342-t402 pages=342 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13204,10 +13000,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 343 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 343 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p343-t170 pages=343 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p343-t170 pages=343 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13224,8 +13019,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p343-t473 pages=343 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p343-t473 pages=343 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13244,10 +13040,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p344-t234 pages=344 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p344-t234 pages=344 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13265,10 +13060,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 28 990 | Total : équilibre du CR | 28 990 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p344-t548 pages=344 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p344-t548 pages=344 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13284,10 +13078,9 @@ COMPTE DE RESULTAT
 <!-- p. 345 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 345 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p345-t170 pages=345 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p345-t170 pages=345 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13303,10 +13096,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 350 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p345-t452 pages=345 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p345-t452 pages=345 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13342,10 +13134,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p346-t440 pages=346 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p346-t440 pages=346 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13366,10 +13157,9 @@ COMPTE DE RESULTAT
 <!-- p. 347 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 347 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p347-t170 pages=347 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p347-t170 pages=347 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13382,10 +13172,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 14 546 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p347-t402 pages=347 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p347-t402 pages=347 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13404,10 +13193,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 348 -->
 <!-- entete-page: 348 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p348-t170 pages=348 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p348-t170 pages=348 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13424,8 +13212,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p348-t473 pages=348 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p348-t473 pages=348 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13446,10 +13235,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 386 « Forêt » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p349-t234 pages=349 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p349-t234 pages=349 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13467,10 +13255,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 42 575 | Total : équilibre du CR | 42 575 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p349-t548 pages=349 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p349-t548 pages=349 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13486,10 +13273,9 @@ COMPTE DE RESULTAT
 <!-- p. 350 -->
 <!-- entete-page: 350 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p350-t170 pages=350 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p350-t170 pages=350 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13505,10 +13291,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 299 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p350-t452 pages=350 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p350-t452 pages=350 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13545,10 +13330,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p351-t479 pages=351 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p351-t479 pages=351 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13569,10 +13353,9 @@ COMPTE DE RESULTAT
 <!-- p. 352 -->
 <!-- entete-page: 352 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p352-t170 pages=352 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p352-t170 pages=352 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13585,10 +13368,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 239 091 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p352-t402 pages=352 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p352-t402 pages=352 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13606,10 +13388,9 @@ COMPTE DE RESULTAT
 <!-- p. 353 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 353 -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p353-t170 pages=353 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p353-t170 pages=353 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13629,10 +13410,9 @@ DEPENSES DE L'EPST
 | Total des dépenses | 4 423 612 | 4 401 948 |
 <!-- /tableau -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p353-t484 pages=353 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p353-t484 pages=353 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2026 |
 | --- | --- |
@@ -13650,10 +13430,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p354-t234 pages=354 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p354-t234 pages=354 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13671,10 +13450,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 6 699 | Total : équilibre du CR | 6 699 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p354-t548 pages=354 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p354-t548 pages=354 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13690,10 +13468,9 @@ COMPTE DE RESULTAT
 <!-- p. 355 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 355 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p355-t170 pages=355 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p355-t170 pages=355 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13709,10 +13486,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 880 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p355-t452 pages=355 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p355-t452 pages=355 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13748,10 +13524,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p356-t440 pages=356 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p356-t440 pages=356 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13772,10 +13547,9 @@ COMPTE DE RESULTAT
 <!-- p. 357 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 357 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p357-t170 pages=357 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p357-t170 pages=357 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13788,10 +13562,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 767 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p357-t402 pages=357 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p357-t402 pages=357 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13810,10 +13583,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 358 -->
 <!-- entete-page: 358 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p358-t170 pages=358 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p358-t170 pages=358 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13830,8 +13602,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p358-t473 pages=358 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p358-t473 pages=358 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13849,10 +13622,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p359-t234 pages=359 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p359-t234 pages=359 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13870,10 +13642,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 36 780 | Total : équilibre du CR | 36 780 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p359-t548 pages=359 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p359-t548 pages=359 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13889,10 +13660,9 @@ COMPTE DE RESULTAT
 <!-- p. 360 -->
 <!-- entete-page: 360 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p360-t170 pages=360 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p360-t170 pages=360 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13908,10 +13678,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 981 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p360-t452 pages=360 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p360-t452 pages=360 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13947,10 +13716,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p361-t448 pages=361 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p361-t448 pages=361 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -13971,10 +13739,9 @@ COMPTE DE RESULTAT
 <!-- p. 362 -->
 <!-- entete-page: 362 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p362-t170 pages=362 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p362-t170 pages=362 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -13987,10 +13754,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 10 961 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p362-t402 pages=362 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p362-t402 pages=362 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14011,10 +13777,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 363 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 363 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p363-t170 pages=363 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p363-t170 pages=363 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14030,8 +13795,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p363-t473 pages=363 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p363-t473 pages=363 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14049,10 +13815,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p364-t234 pages=364 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p364-t234 pages=364 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14070,10 +13835,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 124 588 | Total : équilibre du CR | 124 588 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p364-t548 pages=364 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p364-t548 pages=364 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14089,10 +13853,9 @@ COMPTE DE RESULTAT
 <!-- p. 365 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 365 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p365-t170 pages=365 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p365-t170 pages=365 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14108,10 +13871,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 15 244 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p365-t452 pages=365 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p365-t452 pages=365 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14159,10 +13921,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p367-t234 pages=367 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p367-t234 pages=367 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14180,10 +13941,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 32 425 | Total : équilibre du CR | 32 425 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p367-t548 pages=367 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p367-t548 pages=367 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14199,10 +13959,9 @@ COMPTE DE RESULTAT
 <!-- p. 368 -->
 <!-- entete-page: 368 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p368-t170 pages=368 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p368-t170 pages=368 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14218,10 +13977,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 205 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p368-t452 pages=368 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p368-t452 pages=368 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14258,10 +14016,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p369-t463 pages=369 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p369-t463 pages=369 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14282,10 +14039,9 @@ COMPTE DE RESULTAT
 <!-- p. 370 -->
 <!-- entete-page: 370 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p370-t170 pages=370 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p370-t170 pages=370 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14298,10 +14054,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 770 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p370-t402 pages=370 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p370-t402 pages=370 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14324,10 +14079,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 371 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 371 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p371-t170 pages=371 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p371-t170 pages=371 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14343,8 +14097,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p371-t473 pages=371 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p371-t473 pages=371 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14362,10 +14117,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p372-t234 pages=372 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p372-t234 pages=372 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14383,10 +14137,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 40 598 | Total : équilibre du CR | 40 598 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p372-t548 pages=372 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p372-t548 pages=372 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14402,10 +14155,9 @@ COMPTE DE RESULTAT
 <!-- p. 373 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 373 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p373-t170 pages=373 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p373-t170 pages=373 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14421,10 +14173,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 366 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p373-t452 pages=373 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p373-t452 pages=373 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14460,10 +14211,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p374-t484 pages=374 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p374-t484 pages=374 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14484,10 +14234,9 @@ COMPTE DE RESULTAT
 <!-- p. 375 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 375 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p375-t170 pages=375 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p375-t170 pages=375 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14500,10 +14249,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 21 479 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p375-t402 pages=375 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p375-t402 pages=375 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14526,10 +14274,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 376 -->
 <!-- entete-page: 376 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p376-t170 pages=376 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p376-t170 pages=376 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14545,8 +14292,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p376-t473 pages=376 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p376-t473 pages=376 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14561,10 +14309,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p377-t234 pages=377 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p377-t234 pages=377 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14582,10 +14329,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 19 567 | Total : équilibre du CR | 19 567 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p377-t548 pages=377 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p377-t548 pages=377 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14601,10 +14347,9 @@ COMPTE DE RESULTAT
 <!-- p. 378 -->
 <!-- entete-page: 378 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p378-t170 pages=378 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p378-t170 pages=378 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14624,10 +14369,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 861 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p378-t452 pages=378 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p378-t452 pages=378 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14662,10 +14406,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p379-t448 pages=379 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p379-t448 pages=379 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14686,10 +14429,9 @@ COMPTE DE RESULTAT
 <!-- p. 380 -->
 <!-- entete-page: 380 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p380-t170 pages=380 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p380-t170 pages=380 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14702,10 +14444,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 20 991 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p380-t402 pages=380 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p380-t402 pages=380 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14724,10 +14465,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 381 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 381 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p381-t170 pages=381 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p381-t170 pages=381 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14744,8 +14484,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p381-t473 pages=381 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p381-t473 pages=381 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14766,10 +14507,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p382-t234 pages=382 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p382-t234 pages=382 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14787,10 +14527,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 674 788 | Total : équilibre du CR | 1 674 788 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p382-t548 pages=382 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p382-t548 pages=382 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14806,10 +14545,9 @@ COMPTE DE RESULTAT
 <!-- p. 383 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 383 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p383-t170 pages=383 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p383-t170 pages=383 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14829,10 +14567,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 156 875 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p383-t452 pages=383 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p383-t452 pages=383 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14884,10 +14621,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p385-t234 pages=385 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p385-t234 pages=385 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14905,10 +14641,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 27 922 | Total : équilibre du CR | 27 922 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p385-t548 pages=385 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p385-t548 pages=385 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -14924,10 +14659,9 @@ COMPTE DE RESULTAT
 <!-- p. 386 -->
 <!-- entete-page: 386 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p386-t170 pages=386 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p386-t170 pages=386 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14943,10 +14677,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 645 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p386-t452 pages=386 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p386-t452 pages=386 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -14979,10 +14712,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p387-t396 pages=387 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p387-t396 pages=387 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15003,10 +14735,9 @@ COMPTE DE RESULTAT
 <!-- p. 388 -->
 <!-- entete-page: 388 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p388-t170 pages=388 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p388-t170 pages=388 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15019,10 +14750,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 224 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p388-t402 pages=388 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p388-t402 pages=388 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15041,10 +14771,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 389 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 389 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p389-t170 pages=389 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p389-t170 pages=389 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15060,8 +14789,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p389-t473 pages=389 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p389-t473 pages=389 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15082,10 +14812,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 613 « Soutien aux prestations de l'aviation civile » de la mission « Contrôle et exploitation aériens »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p390-t234 pages=390 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p390-t234 pages=390 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15103,10 +14832,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 151 848 | Total : équilibre du CR | 151 848 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p390-t548 pages=390 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p390-t548 pages=390 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15122,10 +14850,9 @@ COMPTE DE RESULTAT
 <!-- p. 391 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 391 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p391-t170 pages=391 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p391-t170 pages=391 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15145,10 +14872,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 0 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p391-t452 pages=391 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p391-t452 pages=391 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15183,10 +14909,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 107 « Administration pénitentiaire » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p392-t425 pages=392 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p392-t425 pages=392 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15207,10 +14932,9 @@ COMPTE DE RESULTAT
 <!-- p. 393 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 393 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p393-t170 pages=393 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p393-t170 pages=393 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15223,10 +14947,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 704 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p393-t402 pages=393 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p393-t402 pages=393 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15245,10 +14968,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 394 -->
 <!-- entete-page: 394 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p394-t170 pages=394 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p394-t170 pages=394 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15264,8 +14986,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p394-t473 pages=394 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p394-t473 pages=394 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15283,10 +15006,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p395-t234 pages=395 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p395-t234 pages=395 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15304,10 +15026,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 558 797 | Total : équilibre du CR | 1 558 797 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p395-t548 pages=395 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p395-t548 pages=395 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15323,10 +15044,9 @@ COMPTE DE RESULTAT
 <!-- p. 396 -->
 <!-- entete-page: 396 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p396-t170 pages=396 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p396-t170 pages=396 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15342,10 +15062,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 412 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p396-t452 pages=396 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p396-t452 pages=396 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15382,10 +15101,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p397-t469 pages=397 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p397-t469 pages=397 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15406,10 +15124,9 @@ COMPTE DE RESULTAT
 <!-- p. 398 -->
 <!-- entete-page: 398 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p398-t170 pages=398 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p398-t170 pages=398 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15422,10 +15139,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 678 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p398-t402 pages=398 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p398-t402 pages=398 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15443,10 +15159,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 399 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 399 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p399-t170 pages=399 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p399-t170 pages=399 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins › Solde budgétaire (déficit) | Budget Initial 2026 | Financement › Solde budgétaire (excédent) | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15461,8 +15176,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p399-t473 pages=399 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p399-t473 pages=399 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15483,10 +15199,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p400-t244 pages=400 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p400-t244 pages=400 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15504,10 +15219,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 60 300 | Total : équilibre du CR | 60 300 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p400-t558 pages=400 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p400-t558 pages=400 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15523,10 +15237,9 @@ COMPTE DE RESULTAT
 <!-- p. 401 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 401 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p401-t170 pages=401 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p401-t170 pages=401 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15546,10 +15259,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 928 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p401-t452 pages=401 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p401-t452 pages=401 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15584,10 +15296,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p402-t440 pages=402 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p402-t440 pages=402 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15608,10 +15319,9 @@ COMPTE DE RESULTAT
 <!-- p. 403 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 403 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p403-t170 pages=403 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p403-t170 pages=403 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15624,10 +15334,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 139 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p403-t402 pages=403 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p403-t402 pages=403 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15646,10 +15355,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 404 -->
 <!-- entete-page: 404 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p404-t170 pages=404 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p404-t170 pages=404 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15666,8 +15374,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p404-t473 pages=404 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p404-t473 pages=404 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15685,10 +15394,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p405-t234 pages=405 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p405-t234 pages=405 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15706,10 +15414,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 14 148 | Total : équilibre du CR | 14 148 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p405-t548 pages=405 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p405-t548 pages=405 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15725,10 +15432,9 @@ COMPTE DE RESULTAT
 <!-- p. 406 -->
 <!-- entete-page: 406 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p406-t170 pages=406 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p406-t170 pages=406 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15744,10 +15450,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 436 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p406-t452 pages=406 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p406-t452 pages=406 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15783,10 +15488,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p407-t440 pages=407 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p407-t440 pages=407 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15807,10 +15511,9 @@ COMPTE DE RESULTAT
 <!-- p. 408 -->
 <!-- entete-page: 408 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p408-t170 pages=408 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p408-t170 pages=408 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15823,10 +15526,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 458 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p408-t402 pages=408 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p408-t402 pages=408 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15845,10 +15547,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 409 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 409 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p409-t170 pages=409 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p409-t170 pages=409 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15864,8 +15565,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p409-t473 pages=409 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p409-t473 pages=409 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15883,10 +15585,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p410-t234 pages=410 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p410-t234 pages=410 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15897,10 +15598,9 @@ COMPTE DE RESULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p410-t548 pages=410 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p410-t548 pages=410 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget | Ressources | Budget |
 | --- | --- | --- | --- |
@@ -15931,10 +15631,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 205 « Mer, pêche et aquaculture » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p411-t384 pages=411 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p411-t384 pages=411 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -15955,10 +15654,9 @@ COMPTE DE RESULTAT
 <!-- p. 412 -->
 <!-- entete-page: 412 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p412-t170 pages=412 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p412-t170 pages=412 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -15970,10 +15668,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 6 767 | Total des ressources Diminution du fonds de roulement | 6 767 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p412-t402 pages=412 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p412-t402 pages=412 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15996,10 +15693,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 413 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 413 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p413-t170 pages=413 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p413-t170 pages=413 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16016,8 +15712,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p413-t473 pages=413 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p413-t473 pages=413 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16033,10 +15730,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p414-t234 pages=414 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p414-t234 pages=414 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16054,10 +15750,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 15 939 | Total : équilibre du CR | 15 939 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p414-t548 pages=414 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p414-t548 pages=414 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16073,10 +15768,9 @@ COMPTE DE RESULTAT
 <!-- p. 415 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 415 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p415-t170 pages=415 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p415-t170 pages=415 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16092,10 +15786,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 363 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p415-t452 pages=415 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p415-t452 pages=415 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16130,10 +15823,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 176 « Police nationale » de la mission « Sécurités »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p416-t458 pages=416 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p416-t458 pages=416 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16153,10 +15845,9 @@ COMPTE DE RESULTAT
 <!-- p. 417 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 417 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p417-t170 pages=417 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p417-t170 pages=417 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16169,10 +15860,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 557 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p417-t402 pages=417 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p417-t402 pages=417 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16191,10 +15881,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 418 -->
 <!-- entete-page: 418 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p418-t170 pages=418 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p418-t170 pages=418 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16211,8 +15900,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p418-t473 pages=418 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p418-t473 pages=418 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16231,10 +15921,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p419-t234 pages=419 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p419-t234 pages=419 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16252,10 +15941,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 69 961 | Total : équilibre du CR | 69 961 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p419-t548 pages=419 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p419-t548 pages=419 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16271,10 +15959,9 @@ COMPTE DE RESULTAT
 <!-- p. 420 -->
 <!-- entete-page: 420 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p420-t170 pages=420 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p420-t170 pages=420 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16294,10 +15981,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 227 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p420-t452 pages=420 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p420-t452 pages=420 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16333,10 +16019,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p421-t450 pages=421 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p421-t450 pages=421 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16357,10 +16042,9 @@ COMPTE DE RESULTAT
 <!-- p. 422 -->
 <!-- entete-page: 422 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p422-t170 pages=422 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p422-t170 pages=422 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16373,10 +16057,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 247 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p422-t402 pages=422 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p422-t402 pages=422 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16399,10 +16082,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 423 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 423 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p423-t170 pages=423 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p423-t170 pages=423 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16419,8 +16101,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p423-t473 pages=423 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p423-t473 pages=423 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16438,10 +16121,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p424-t234 pages=424 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p424-t234 pages=424 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16459,10 +16141,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 127 548 | Total : équilibre du CR | 127 548 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p424-t548 pages=424 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p424-t548 pages=424 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16478,10 +16159,9 @@ COMPTE DE RESULTAT
 <!-- p. 425 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 425 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p425-t170 pages=425 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p425-t170 pages=425 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16497,10 +16177,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 62 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p425-t452 pages=425 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p425-t452 pages=425 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16537,10 +16216,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p426-t496 pages=426 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p426-t496 pages=426 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16561,10 +16239,9 @@ COMPTE DE RESULTAT
 <!-- p. 427 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 427 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p427-t170 pages=427 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p427-t170 pages=427 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16577,10 +16254,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 7 139 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p427-t402 pages=427 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p427-t402 pages=427 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16599,10 +16275,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 428 -->
 <!-- entete-page: 428 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p428-t170 pages=428 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p428-t170 pages=428 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16618,8 +16293,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p428-t473 pages=428 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p428-t473 pages=428 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16638,10 +16314,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p429-t234 pages=429 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p429-t234 pages=429 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16659,10 +16334,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 67 714 | Total : équilibre du CR | 67 714 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p429-t548 pages=429 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p429-t548 pages=429 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16678,10 +16352,9 @@ COMPTE DE RESULTAT
 <!-- p. 430 -->
 <!-- entete-page: 430 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p430-t170 pages=430 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p430-t170 pages=430 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16697,10 +16370,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 115 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p430-t452 pages=430 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p430-t452 pages=430 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16739,10 +16411,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p431-t492 pages=431 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p431-t492 pages=431 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16763,10 +16434,9 @@ COMPTE DE RESULTAT
 <!-- p. 432 -->
 <!-- entete-page: 432 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p432-t170 pages=432 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p432-t170 pages=432 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16779,10 +16449,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 862 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p432-t402 pages=432 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p432-t402 pages=432 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16801,10 +16470,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 433 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 433 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p433-t170 pages=433 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p433-t170 pages=433 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16821,8 +16489,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p433-t473 pages=433 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p433-t473 pages=433 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16840,10 +16509,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p434-t234 pages=434 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p434-t234 pages=434 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16861,10 +16529,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 16 282 | Total : équilibre du CR | 16 282 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p434-t548 pages=434 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p434-t548 pages=434 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16880,10 +16547,9 @@ COMPTE DE RESULTAT
 <!-- p. 435 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 435 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p435-t170 pages=435 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p435-t170 pages=435 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16899,10 +16565,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 860 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p435-t452 pages=435 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p435-t452 pages=435 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16940,10 +16605,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p436-t478 pages=436 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p436-t478 pages=436 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -16964,10 +16628,9 @@ COMPTE DE RESULTAT
 <!-- p. 437 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 437 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p437-t170 pages=437 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p437-t170 pages=437 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -16980,10 +16643,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 540 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p437-t402 pages=437 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p437-t402 pages=437 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17002,10 +16664,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 438 -->
 <!-- entete-page: 438 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p438-t170 pages=438 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p438-t170 pages=438 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17021,8 +16682,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p438-t473 pages=438 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p438-t473 pages=438 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17041,10 +16703,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p439-t248 pages=439 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p439-t248 pages=439 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17062,10 +16723,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 11 684 | Total : équilibre du CR | 11 684 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p439-t561 pages=439 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p439-t561 pages=439 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17081,10 +16741,9 @@ COMPTE DE RESULTAT
 <!-- p. 440 -->
 <!-- entete-page: 440 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p440-t170 pages=440 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p440-t170 pages=440 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17100,10 +16759,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 14 567 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p440-t452 pages=440 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p440-t452 pages=440 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17137,10 +16795,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p441-t443 pages=441 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p441-t443 pages=441 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17160,10 +16817,9 @@ COMPTE DE RESULTAT
 <!-- p. 442 -->
 <!-- entete-page: 442 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p442-t170 pages=442 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p442-t170 pages=442 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17175,10 +16831,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 918 | Total des ressources Diminution du fonds de roulement | 918 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p442-t402 pages=442 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p442-t402 pages=442 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17197,10 +16852,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 443 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 443 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p443-t170 pages=443 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p443-t170 pages=443 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17216,8 +16870,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p443-t473 pages=443 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p443-t473 pages=443 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17236,10 +16891,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p444-t234 pages=444 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p444-t234 pages=444 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17257,10 +16911,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 160 559 | Total : équilibre du CR | 160 559 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p444-t548 pages=444 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p444-t548 pages=444 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17276,10 +16929,9 @@ COMPTE DE RESULTAT
 <!-- p. 445 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 445 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p445-t170 pages=445 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p445-t170 pages=445 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17297,10 +16949,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 38 127 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p445-t452 pages=445 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p445-t452 pages=445 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17336,10 +16987,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p446-t448 pages=446 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p446-t448 pages=446 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17360,10 +17010,9 @@ COMPTE DE RESULTAT
 <!-- p. 447 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 447 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p447-t170 pages=447 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p447-t170 pages=447 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17376,10 +17025,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 992 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p447-t402 pages=447 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p447-t402 pages=447 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17402,10 +17050,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 448 -->
 <!-- entete-page: 448 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p448-t170 pages=448 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p448-t170 pages=448 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17422,8 +17069,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p448-t473 pages=448 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p448-t473 pages=448 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17442,10 +17090,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p449-t234 pages=449 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p449-t234 pages=449 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17462,10 +17109,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 2 335 | Total : équilibre du CR | 2 335 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p449-t548 pages=449 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p449-t548 pages=449 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17480,10 +17126,9 @@ COMPTE DE RESULTAT
 <!-- p. 450 -->
 <!-- entete-page: 450 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p450-t170 pages=450 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p450-t170 pages=450 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17499,10 +17144,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 505 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p450-t452 pages=450 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p450-t452 pages=450 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17537,10 +17181,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p451-t435 pages=451 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p451-t435 pages=451 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17561,10 +17204,9 @@ COMPTE DE RESULTAT
 <!-- p. 452 -->
 <!-- entete-page: 452 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p452-t170 pages=452 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p452-t170 pages=452 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17577,10 +17219,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 443 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p452-t402 pages=452 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p452-t402 pages=452 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17599,10 +17240,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 453 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 453 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p453-t170 pages=453 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p453-t170 pages=453 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17619,8 +17259,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p453-t473 pages=453 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p453-t473 pages=453 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17639,10 +17280,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p454-t234 pages=454 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p454-t234 pages=454 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2026 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17654,10 +17294,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 402 567 | Total : équilibre du CR | 402 567 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p454-t548 pages=454 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p454-t548 pages=454 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17672,10 +17311,9 @@ COMPTE DE RESULTAT
 <!-- p. 455 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 455 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p455-t170 pages=455 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p455-t170 pages=455 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses › Personnel dont contribution employeur au CAS Pensions | Autorisations d’engagement | Crédits de paiement | Recettes › Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 325 000 275 000 50 000 |
 | --- | --- | --- | --- | --- |
@@ -17687,10 +17325,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 77 567 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p455-t452 pages=455 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p455-t452 pages=455 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17729,10 +17366,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p456-t553 pages=456 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p456-t553 pages=456 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17752,10 +17388,9 @@ COMPTE DE RESULTAT
 <!-- p. 457 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 457 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p457-t183 pages=457 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p457-t183 pages=457 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17770,8 +17405,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p457-t436 pages=457 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p457-t436 pages=457 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17786,10 +17422,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p458-t234 pages=458 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p458-t234 pages=458 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17804,10 +17439,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 7 059 234 | Total : équilibre du CR | 7 059 234 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p458-t548 pages=458 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p458-t548 pages=458 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17837,10 +17471,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p459-t394 pages=459 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p459-t394 pages=459 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17860,10 +17493,9 @@ COMPTE DE RESULTAT
 <!-- p. 460 -->
 <!-- entete-page: 460 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p460-t170 pages=460 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p460-t170 pages=460 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17876,10 +17508,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 81 806 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p460-t402 pages=460 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p460-t402 pages=460 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17898,10 +17529,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 461 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 461 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p461-t170 pages=461 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p461-t170 pages=461 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17917,8 +17547,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p461-t473 pages=461-462 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p461-t473 pages=461-462 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17954,10 +17585,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p462-t472 pages=462 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p462-t472 pages=462 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -17978,10 +17608,9 @@ COMPTE DE RESULTAT
 <!-- p. 463 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 463 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p463-t170 pages=463 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p463-t170 pages=463 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -17993,10 +17622,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 8 005 | Total des ressources Diminution du fonds de roulement | 8 005 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p463-t402 pages=463 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p463-t402 pages=463 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18015,10 +17643,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 464 -->
 <!-- entete-page: 464 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p464-t170 pages=464 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p464-t170 pages=464 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18034,8 +17661,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p464-t473 pages=464 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p464-t473 pages=464 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18052,10 +17680,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p465-t244 pages=465 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p465-t244 pages=465 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18073,10 +17700,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 15 175 | Total : équilibre du CR | 15 175 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p465-t558 pages=465 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p465-t558 pages=465 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18117,10 +17743,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p466-t545 pages=466 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p466-t545 pages=466 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2026 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2026 › 6 076 6 076 |
 | --- | --- | --- | --- |
@@ -18135,10 +17760,9 @@ COMPTE DE RESULTAT
 <!-- p. 467 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 467 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p467-t170 pages=467 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p467-t170 pages=467 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18153,8 +17777,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p467-t423 pages=467 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p467-t423 pages=467 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18170,10 +17795,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p468-t244 pages=468 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p468-t244 pages=468 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18190,10 +17814,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 21 231 | Total : équilibre du CR | 21 231 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p468-t558 pages=468 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p468-t558 pages=468 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18208,10 +17831,9 @@ COMPTE DE RESULTAT
 <!-- p. 469 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 469 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p469-t170 pages=469 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p469-t170 pages=469 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18227,10 +17849,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 389 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p469-t452 pages=469 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p469-t452 pages=469 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18267,10 +17888,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p470-t479 pages=470 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p470-t479 pages=470 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18288,10 +17908,9 @@ COMPTE DE RESULTAT
 <!-- p. 471 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 471 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p471-t170 pages=471 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p471-t170 pages=471 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18305,8 +17924,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p471-t423 pages=471 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p471-t423 pages=471 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18321,10 +17941,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p472-t234 pages=472 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p472-t234 pages=472 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18341,10 +17960,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 5 181 | Total : équilibre du CR | 5 181 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p472-t548 pages=472 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p472-t548 pages=472 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18376,10 +17994,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p473-t440 pages=473 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p473-t440 pages=473 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18400,10 +18017,9 @@ COMPTE DE RESULTAT
 <!-- p. 474 -->
 <!-- entete-page: 474 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p474-t170 pages=474 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p474-t170 pages=474 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18418,8 +18034,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p474-t423 pages=474 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p474-t423 pages=474 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18437,10 +18054,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p475-t244 pages=475 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p475-t244 pages=475 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18458,10 +18074,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 38 833 | Total : équilibre du CR | 38 833 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p475-t558 pages=475 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p475-t558 pages=475 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18476,10 +18091,9 @@ COMPTE DE RESULTAT
 <!-- p. 476 -->
 <!-- entete-page: 476 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p476-t170 pages=476 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p476-t170 pages=476 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18495,10 +18109,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 966 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p476-t452 pages=476 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p476-t452 pages=476 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18535,10 +18148,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p477-t464 pages=477 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p477-t464 pages=477 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18559,10 +18171,9 @@ COMPTE DE RESULTAT
 <!-- p. 478 -->
 <!-- entete-page: 478 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p478-t170 pages=478 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p478-t170 pages=478 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18575,10 +18186,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 25 419 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p478-t402 pages=478 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p478-t402 pages=478 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18597,10 +18207,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 479 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 479 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p479-t170 pages=479 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p479-t170 pages=479 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18617,8 +18226,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p479-t473 pages=479 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p479-t473 pages=479 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18636,10 +18246,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p480-t244 pages=480 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p480-t244 pages=480 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18657,10 +18266,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 61 874 | Total : équilibre du CR | 61 874 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p480-t558 pages=480 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p480-t558 pages=480 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18676,10 +18284,9 @@ COMPTE DE RESULTAT
 <!-- p. 481 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 481 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p481-t170 pages=481 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p481-t170 pages=481 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18695,10 +18302,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 12 032 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p481-t452 pages=481 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p481-t452 pages=481 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18752,10 +18358,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p483-t244 pages=483 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p483-t244 pages=483 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18773,10 +18378,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 297 568 | Total : équilibre du CR | 297 568 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p483-t558 pages=483 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p483-t558 pages=483 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18814,10 +18418,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p484-t511 pages=484 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p484-t511 pages=484 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18838,10 +18441,9 @@ COMPTE DE RESULTAT
 <!-- p. 485 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 485 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p485-t170 pages=485 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p485-t170 pages=485 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18854,10 +18456,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 29 272 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p485-t402 pages=485 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p485-t402 pages=485 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18876,10 +18477,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 486 -->
 <!-- entete-page: 486 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p486-t170 pages=486 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p486-t170 pages=486 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18896,8 +18496,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p486-t473 pages=486 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p486-t473 pages=486 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18915,10 +18516,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p487-t244 pages=487 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p487-t244 pages=487 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -18936,10 +18536,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 192 470 | Total : équilibre du CR | 192 470 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p487-t558 pages=487 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p487-t558 pages=487 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -18955,10 +18554,9 @@ COMPTE DE RESULTAT
 <!-- p. 488 -->
 <!-- entete-page: 488 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p488-t170 pages=488 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p488-t170 pages=488 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18974,10 +18572,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 630 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p488-t452 pages=488 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p488-t452 pages=488 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19014,10 +18611,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p489-t505 pages=489 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p489-t505 pages=489 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19038,10 +18634,9 @@ COMPTE DE RESULTAT
 <!-- p. 490 -->
 <!-- entete-page: 490 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p490-t170 pages=490 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p490-t170 pages=490 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19054,10 +18649,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 67 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p490-t402 pages=490 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p490-t402 pages=490 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19074,10 +18668,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 491 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 491 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p491-t170 pages=491 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p491-t170 pages=491 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19093,8 +18686,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p491-t473 pages=491 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p491-t473 pages=491 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19112,10 +18706,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p492-t244 pages=492 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p492-t244 pages=492 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19133,10 +18726,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 26 000 | Total : équilibre du CR | 26 000 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p492-t558 pages=492 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p492-t558 pages=492 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19151,10 +18743,9 @@ COMPTE DE RESULTAT
 <!-- p. 493 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 493 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p493-t170 pages=493 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p493-t170 pages=493 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19170,10 +18761,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 810 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p493-t452 pages=493 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p493-t452 pages=493 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19215,10 +18805,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et offre de soins » de la mission « Santé »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p494-t551 pages=494 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p494-t551 pages=494 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19238,10 +18827,9 @@ COMPTE DE RESULTAT
 <!-- p. 495 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 495 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p495-t170 pages=495 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p495-t170 pages=495 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19253,10 +18841,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 12 669 | Total des ressources Diminution du fonds de roulement | 12 669 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p495-t402 pages=495 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p495-t402 pages=495 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19275,10 +18862,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 496 -->
 <!-- entete-page: 496 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p496-t170 pages=496 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p496-t170 pages=496 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19295,8 +18881,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p496-t473 pages=496 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p496-t473 pages=496 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19316,10 +18903,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p497-t244 pages=497 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p497-t244 pages=497 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19337,10 +18923,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 28 607 | Total : équilibre du CR | 28 607 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p497-t558 pages=497 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p497-t558 pages=497 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19356,10 +18941,9 @@ COMPTE DE RESULTAT
 <!-- p. 498 -->
 <!-- entete-page: 498 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p498-t170 pages=498 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p498-t170 pages=498 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19374,10 +18958,9 @@ COMPTE DE RESULTAT
 |  |  | Total des financements | 3 559 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p498-t452 pages=498 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p498-t452 pages=498 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19399,10 +18982,9 @@ DEPENSES DE L'EPST
 <!-- p. 499 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 499 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p499-t170 pages=499 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p499-t170 pages=499 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2026 |
 | --- | --- |
@@ -19417,10 +18999,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p499-t492 pages=499 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p499-t492 pages=499 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19438,10 +19019,9 @@ COMPTE DE RESULTAT
 <!-- p. 500 -->
 <!-- entete-page: 500 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p500-t170 pages=500 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p500-t170 pages=500 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19454,10 +19034,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 12 254 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p500-t402 pages=500 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p500-t402 pages=500 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19476,10 +19055,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 501 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 501 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p501-t170 pages=501 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p501-t170 pages=501 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19496,8 +19074,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p501-t473 pages=501 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p501-t473 pages=501 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19516,10 +19095,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de l'agriculture » de la mission « Agriculture et alimentation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p502-t234 pages=502 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p502-t234 pages=502 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19537,10 +19115,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 2 592 | Total : équilibre du CR | 2 592 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p502-t548 pages=502 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p502-t548 pages=502 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19556,10 +19133,9 @@ COMPTE DE RESULTAT
 <!-- p. 503 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 503 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p503-t170 pages=503 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p503-t170 pages=503 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19575,10 +19151,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 647 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p503-t452 pages=503 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p503-t452 pages=503 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19614,10 +19189,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Monde combattant, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p504-t482 pages=504 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p504-t482 pages=504 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19638,10 +19212,9 @@ COMPTE DE RESULTAT
 <!-- p. 505 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 505 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p505-t170 pages=505 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p505-t170 pages=505 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19654,10 +19227,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 403 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p505-t402 pages=505 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p505-t402 pages=505 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19676,10 +19248,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 506 -->
 <!-- entete-page: 506 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p506-t170 pages=506 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p506-t170 pages=506 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19696,8 +19267,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p506-t473 pages=506 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p506-t473 pages=506 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19715,10 +19287,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p507-t234 pages=507 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p507-t234 pages=507 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19736,10 +19307,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 11 944 | Total : équilibre du CR | 11 944 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p507-t548 pages=507 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p507-t548 pages=507 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19755,10 +19325,9 @@ COMPTE DE RESULTAT
 <!-- p. 508 -->
 <!-- entete-page: 508 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p508-t170 pages=508 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p508-t170 pages=508 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19774,10 +19343,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 765 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p508-t452 pages=508 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p508-t452 pages=508 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19813,10 +19381,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p509-t448 pages=509 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p509-t448 pages=509 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2026 › 59 100 1 151 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19834,10 +19401,9 @@ COMPTE DE RESULTAT
 <!-- p. 510 -->
 <!-- entete-page: 510 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p510-t170 pages=510 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p510-t170 pages=510 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19849,10 +19415,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 21 530 | Total des ressources Diminution du fonds de roulement | 21 530 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p510-t402 pages=510 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p510-t402 pages=510 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19869,10 +19434,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 511 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 511 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p511-t170 pages=511 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p511-t170 pages=511 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19888,8 +19452,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p511-t473 pages=511 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p511-t473 pages=511 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19907,10 +19472,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p512-t244 pages=512 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p512-t244 pages=512 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19928,10 +19492,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 207 340 | Total : équilibre du CR | 1 207 340 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p512-t558 pages=512 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p512-t558 pages=512 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -19947,10 +19510,9 @@ COMPTE DE RESULTAT
 <!-- p. 513 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 513 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p513-t170 pages=513 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p513-t170 pages=513 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -19965,10 +19527,9 @@ COMPTE DE RESULTAT
 |  |  | Total des financements | 133 784 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p513-t452 pages=513 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p513-t452 pages=513 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19991,10 +19552,9 @@ DEPENSES DE L'EPST
 <!-- p. 514 -->
 <!-- entete-page: 514 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p514-t170 pages=514 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p514-t170 pages=514 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2026 |
 | --- | --- |
@@ -20009,10 +19569,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p514-t492 pages=514 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p514-t492 pages=514 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20033,10 +19592,9 @@ COMPTE DE RESULTAT
 <!-- p. 515 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 515 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p515-t170 pages=515 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p515-t170 pages=515 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20049,10 +19607,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 20 162 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p515-t402 pages=515 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p515-t402 pages=515 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20071,10 +19628,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 516 -->
 <!-- entete-page: 516 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p516-t170 pages=516 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p516-t170 pages=516 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20090,8 +19646,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p516-t473 pages=516 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p516-t473 pages=516 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20110,10 +19667,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p517-t244 pages=517 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p517-t244 pages=517 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20128,10 +19684,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 377 706 | Total : équilibre du CR | 377 706 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p517-t558 pages=517 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p517-t558 pages=517 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20147,10 +19702,9 @@ COMPTE DE RESULTAT
 <!-- p. 518 -->
 <!-- entete-page: 518 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p518-t170 pages=518 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p518-t170 pages=518 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20164,10 +19718,9 @@ COMPTE DE RESULTAT
 | Total des besoins | 52 291 | Total des financements | 52 291 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p518-t452 pages=518 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p518-t452 pages=518 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20192,10 +19745,9 @@ DEPENSES DE L'EPST
 <!-- p. 519 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 519 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p519-t170 pages=519 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p519-t170 pages=519 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2026 |
 | --- | --- |
@@ -20210,10 +19762,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p519-t492 pages=519 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p519-t492 pages=519 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20234,10 +19785,9 @@ COMPTE DE RESULTAT
 <!-- p. 520 -->
 <!-- entete-page: 520 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p520-t170 pages=520 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p520-t170 pages=520 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20250,10 +19800,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 210 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p520-t402 pages=520 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p520-t402 pages=520 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20272,10 +19821,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 521 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 521 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p521-t170 pages=521 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p521-t170 pages=521 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20291,8 +19839,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p521-t473 pages=521 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p521-t473 pages=521 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20317,10 +19866,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p522-t271 pages=522 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p522-t271 pages=522 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20338,10 +19886,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 410 440 | Total : équilibre du CR | 1 410 440 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p522-t585 pages=522 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p522-t585 pages=522 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20357,10 +19904,9 @@ COMPTE DE RESULTAT
 <!-- p. 523 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 523 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p523-t170 pages=523 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p523-t170 pages=523 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20374,10 +19920,9 @@ COMPTE DE RESULTAT
 | Total des besoins | 296 454 | Total des financements | 296 454 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p523-t452 pages=523 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p523-t452 pages=523 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20400,10 +19945,9 @@ DEPENSES DE L'EPST
 <!-- p. 524 -->
 <!-- entete-page: 524 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p524-t170 pages=524 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p524-t170 pages=524 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2026 |
 | --- | --- |
@@ -20418,10 +19962,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p524-t492 pages=524 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p524-t492 pages=524 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20442,10 +19985,9 @@ COMPTE DE RESULTAT
 <!-- p. 525 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 525 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p525-t170 pages=525 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p525-t170 pages=525 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20457,10 +19999,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 2 669 | Total des ressources Diminution du fonds de roulement | 2 669 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p525-t402 pages=525 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p525-t402 pages=525 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20479,10 +20020,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 526 -->
 <!-- entete-page: 526 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p526-t170 pages=526 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p526-t170 pages=526 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20499,8 +20039,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p526-t473 pages=526 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p526-t473 pages=526 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20521,10 +20062,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p527-t234 pages=527 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p527-t234 pages=527 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20542,10 +20082,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 29 793 | Total : équilibre du CR | 29 793 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p527-t548 pages=527 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p527-t548 pages=527 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20561,10 +20100,9 @@ COMPTE DE RESULTAT
 <!-- p. 528 -->
 <!-- entete-page: 528 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p528-t170 pages=528 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p528-t170 pages=528 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20580,10 +20118,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 31 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p528-t452 pages=528 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p528-t452 pages=528 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20617,10 +20154,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p529-t425 pages=529 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p529-t425 pages=529 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20641,10 +20177,9 @@ COMPTE DE RESULTAT
 <!-- p. 530 -->
 <!-- entete-page: 530 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p530-t170 pages=530 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p530-t170 pages=530 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20657,10 +20192,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 464 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p530-t402 pages=530 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p530-t402 pages=530 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20677,10 +20211,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 531 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 531 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p531-t170 pages=531 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p531-t170 pages=531 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20696,8 +20229,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p531-t473 pages=531 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p531-t473 pages=531 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20712,10 +20246,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p532-t244 pages=532 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p532-t244 pages=532 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20733,10 +20266,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 22 507 | Total : équilibre du CR | 22 507 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p532-t558 pages=532 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p532-t558 pages=532 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20751,10 +20283,9 @@ COMPTE DE RESULTAT
 <!-- p. 533 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 533 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p533-t170 pages=533 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p533-t170 pages=533 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20770,10 +20301,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 661 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p533-t452 pages=533 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p533-t452 pages=533 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20808,10 +20338,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p534-t448 pages=534 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p534-t448 pages=534 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20832,10 +20361,9 @@ COMPTE DE RESULTAT
 <!-- p. 535 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 535 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p535-t170 pages=535 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p535-t170 pages=535 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20848,10 +20376,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 4 004 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p535-t402 pages=535 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p535-t402 pages=535 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20870,10 +20397,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 536 -->
 <!-- entete-page: 536 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p536-t170 pages=536 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p536-t170 pages=536 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20890,8 +20416,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p536-t473 pages=536 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p536-t473 pages=536 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20906,10 +20433,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p537-t234 pages=537 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p537-t234 pages=537 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20926,10 +20452,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 631 | Total : équilibre du CR | 1 631 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p537-t548 pages=537 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p537-t548 pages=537 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois › Insuffisance d'autofinancement | Budget › Initial › 2026 | Ressources › Capacité d'autofinancement | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -20964,10 +20489,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p538-t496 pages=538 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p538-t496 pages=538 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -20987,10 +20511,9 @@ COMPTE DE RESULTAT
 <!-- p. 539 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 539 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p539-t170 pages=539 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p539-t170 pages=539 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21003,10 +20526,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 17 713 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p539-t402 pages=539 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p539-t402 pages=539 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21024,10 +20546,9 @@ COMPTE DE RESULTAT
 <!-- p. 540 -->
 <!-- entete-page: 540 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p540-t170 pages=540 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p540-t170 pages=540 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -21049,10 +20570,9 @@ DEPENSES DE L'EPST
 | Total des dépenses | 334 490 | 322 352 |
 <!-- /tableau -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p540-t484 pages=540 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p540-t484 pages=540 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2026 |
 | --- | --- |
@@ -21070,10 +20590,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p541-t234 pages=541 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p541-t234 pages=541 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21091,10 +20610,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 80 230 | Total : équilibre du CR | 80 230 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p541-t548 pages=541 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p541-t548 pages=541 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21110,10 +20628,9 @@ COMPTE DE RESULTAT
 <!-- p. 542 -->
 <!-- entete-page: 542 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p542-t170 pages=542 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p542-t170 pages=542 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21133,10 +20650,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 928 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p542-t452 pages=542 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p542-t452 pages=542 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21171,10 +20687,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission « Outre-mer »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p543-t440 pages=543 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p543-t440 pages=543 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21192,10 +20707,9 @@ COMPTE DE RESULTAT
 <!-- p. 544 -->
 <!-- entete-page: 544 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p544-t170 pages=544 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p544-t170 pages=544 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21208,10 +20722,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 6 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p544-t402 pages=544 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p544-t402 pages=544 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21230,10 +20743,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 545 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 545 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p545-t170 pages=545 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p545-t170 pages=545 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21249,8 +20761,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p545-t473 pages=545 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p545-t473 pages=545 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21269,10 +20782,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p546-t244 pages=546 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p546-t244 pages=546 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21288,10 +20800,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 76 978 | Total : équilibre du CR | 76 978 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p546-t558 pages=546 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p546-t558 pages=546 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21324,10 +20835,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p547-t428 pages=547 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p547-t428 pages=547 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21348,10 +20858,9 @@ COMPTE DE RESULTAT
 <!-- p. 548 -->
 <!-- entete-page: 548 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p548-t170 pages=548 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p548-t170 pages=548 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21364,10 +20873,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 079 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p548-t402 pages=548 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p548-t402 pages=548 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21386,10 +20894,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 549 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 549 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p549-t170 pages=549 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p549-t170 pages=549 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21405,8 +20912,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p549-t473 pages=549 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p549-t473 pages=549 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21426,10 +20934,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p550-t244 pages=550 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p550-t244 pages=550 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21447,10 +20954,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 479 738 | Total : équilibre du CR | 479 738 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p550-t558 pages=550 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p550-t558 pages=550 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21466,10 +20972,9 @@ COMPTE DE RESULTAT
 <!-- p. 551 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 551 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p551-t170 pages=551 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p551-t170 pages=551 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21485,10 +20990,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 863 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p551-t452 pages=551 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p551-t452 pages=551 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21528,10 +21032,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p552-t513 pages=552 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p552-t513 pages=552 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21552,10 +21055,9 @@ COMPTE DE RESULTAT
 <!-- p. 553 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 553 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p553-t170 pages=553 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p553-t170 pages=553 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21568,10 +21070,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 512 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p553-t402 pages=553 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p553-t402 pages=553 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21588,10 +21089,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 554 -->
 <!-- entete-page: 554 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p554-t170 pages=554 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p554-t170 pages=554 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21607,8 +21107,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p554-t473 pages=554 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p554-t473 pages=554 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21626,10 +21127,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p555-t234 pages=555 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p555-t234 pages=555 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21647,10 +21147,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 34 204 | Total : équilibre du CR | 34 204 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p555-t548 pages=555 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p555-t548 pages=555 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21666,10 +21165,9 @@ COMPTE DE RESULTAT
 <!-- p. 556 -->
 <!-- entete-page: 556 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p556-t170 pages=556 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p556-t170 pages=556 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21685,10 +21183,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 335 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p556-t452 pages=556 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p556-t452 pages=556 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21725,10 +21222,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p557-t463 pages=557 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p557-t463 pages=557 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21749,10 +21245,9 @@ COMPTE DE RESULTAT
 <!-- p. 558 -->
 <!-- entete-page: 558 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p558-t170 pages=558 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p558-t170 pages=558 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21765,10 +21260,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 28 239 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p558-t402 pages=558 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p558-t402 pages=558 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21787,10 +21281,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 559 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 559 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p559-t170 pages=559 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p559-t170 pages=559 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21806,8 +21299,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p559-t473 pages=559 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p559-t473 pages=559 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21826,10 +21320,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p560-t234 pages=560 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p560-t234 pages=560 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21847,10 +21340,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 18 578 | Total : équilibre du CR | 18 578 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p560-t548 pages=560 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p560-t548 pages=560 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21866,10 +21358,9 @@ COMPTE DE RESULTAT
 <!-- p. 561 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 561 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p561-t170 pages=561 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p561-t170 pages=561 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21885,10 +21376,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 319 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p561-t452 pages=561 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p561-t452 pages=561 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21924,10 +21414,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p562-t448 pages=562 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p562-t448 pages=562 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -21948,10 +21437,9 @@ COMPTE DE RESULTAT
 <!-- p. 563 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 563 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p563-t170 pages=563 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p563-t170 pages=563 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -21964,10 +21452,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 647 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p563-t402 pages=563 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p563-t402 pages=563 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21986,10 +21473,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 564 -->
 <!-- entete-page: 564 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p564-t170 pages=564 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p564-t170 pages=564 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22006,8 +21492,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p564-t473 pages=564-565 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p564-t473 pages=564-565 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22043,10 +21530,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p565-t440 pages=565 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p565-t440 pages=565 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22067,10 +21553,9 @@ COMPTE DE RESULTAT
 <!-- p. 566 -->
 <!-- entete-page: 566 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p566-t170 pages=566 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p566-t170 pages=566 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22085,8 +21570,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p566-t423 pages=566 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p566-t423 pages=566 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -22101,10 +21587,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p567-t234 pages=567 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p567-t234 pages=567 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22122,10 +21607,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 318 982 | Total : équilibre du CR | 318 982 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p567-t548 pages=567 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p567-t548 pages=567 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22141,10 +21625,9 @@ COMPTE DE RESULTAT
 <!-- p. 568 -->
 <!-- entete-page: 568 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p568-t170 pages=568 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p568-t170 pages=568 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22162,10 +21645,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 3 436 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p568-t452 pages=568 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p568-t452 pages=568 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22201,10 +21683,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p569-t463 pages=569 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p569-t463 pages=569 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22225,10 +21706,9 @@ COMPTE DE RESULTAT
 <!-- p. 570 -->
 <!-- entete-page: 570 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p570-t170 pages=570 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p570-t170 pages=570 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22241,10 +21721,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 4 466 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p570-t402 pages=570 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p570-t402 pages=570 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22263,10 +21742,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 571 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 571 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p571-t170 pages=571 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p571-t170 pages=571 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22282,8 +21760,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p571-t473 pages=571 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p571-t473 pages=571 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22302,10 +21781,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p572-t234 pages=572 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p572-t234 pages=572 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22323,10 +21801,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 684 | Total : équilibre du CR | 1 684 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p572-t548 pages=572 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p572-t548 pages=572 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22342,10 +21819,9 @@ COMPTE DE RESULTAT
 <!-- p. 573 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 573 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p573-t170 pages=573 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p573-t170 pages=573 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22361,10 +21837,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 374 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p573-t452 pages=573 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p573-t452 pages=573 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22400,10 +21875,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p574-t454 pages=574 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p574-t454 pages=574 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22424,10 +21898,9 @@ COMPTE DE RESULTAT
 <!-- p. 575 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 575 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p575-t170 pages=575 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p575-t170 pages=575 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22440,10 +21913,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 6 060 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p575-t402 pages=575 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p575-t402 pages=575 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22462,10 +21934,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 576 -->
 <!-- entete-page: 576 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p576-t170 pages=576 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p576-t170 pages=576 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22482,8 +21953,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p576-t473 pages=576 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p576-t473 pages=576 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22502,10 +21974,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p577-t234 pages=577 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p577-t234 pages=577 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22523,10 +21994,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 17 766 | Total : équilibre du CR | 17 766 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p577-t548 pages=577 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p577-t548 pages=577 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22542,10 +22012,9 @@ COMPTE DE RESULTAT
 <!-- p. 578 -->
 <!-- entete-page: 578 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p578-t170 pages=578 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p578-t170 pages=578 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22561,10 +22030,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 141 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p578-t452 pages=578 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p578-t452 pages=578 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22600,10 +22068,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture et de l'agroalimentaire » de la mission « Agriculture et alimentation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p579-t473 pages=579 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p579-t473 pages=579 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22621,10 +22088,9 @@ COMPTE DE RESULTAT
 <!-- p. 580 -->
 <!-- entete-page: 580 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p580-t170 pages=580 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p580-t170 pages=580 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22637,10 +22103,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 224 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p580-t402 pages=580 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p580-t402 pages=580 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22657,10 +22122,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 581 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 581 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p581-t170 pages=581 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p581-t170 pages=581 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22677,8 +22141,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p581-t473 pages=581 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p581-t473 pages=581 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22697,10 +22162,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p582-t234 pages=582 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p582-t234 pages=582 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22718,10 +22182,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 584 768 | Total : équilibre du CR | 584 768 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p582-t548 pages=582 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p582-t548 pages=582 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22737,10 +22200,9 @@ COMPTE DE RESULTAT
 <!-- p. 583 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 583 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p583-t170 pages=583 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p583-t170 pages=583 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22756,10 +22218,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 12 236 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p583-t452 pages=583 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p583-t452 pages=583 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22805,10 +22266,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p585-t234 pages=585 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p585-t234 pages=585 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22825,10 +22285,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 7 627 | Total : équilibre du CR | 7 627 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p585-t548 pages=585 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p585-t548 pages=585 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22843,10 +22302,9 @@ COMPTE DE RESULTAT
 <!-- p. 586 -->
 <!-- entete-page: 586 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p586-t170 pages=586 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p586-t170 pages=586 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22860,10 +22318,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 665 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p586-t452 pages=586 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p586-t452 pages=586 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22897,10 +22354,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 104 « Intégration et accès à la nationalité française » de la mission « Immigration, asile et intégration »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p587-t425 pages=587 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p587-t425 pages=587 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22918,10 +22374,9 @@ COMPTE DE RESULTAT
 <!-- p. 588 -->
 <!-- entete-page: 588 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p588-t170 pages=588 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p588-t170 pages=588 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -22934,10 +22389,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 11 178 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p588-t402 pages=588 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p588-t402 pages=588 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22956,10 +22410,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 589 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 589 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p589-t170 pages=589 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p589-t170 pages=589 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -22976,8 +22429,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p589-t473 pages=589 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p589-t473 pages=589 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22996,10 +22450,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 303 « Immigration et asile » de la mission « Immigration, asile et intégration »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p590-t234 pages=590 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p590-t234 pages=590 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23014,10 +22467,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 117 171 | Total : équilibre du CR | 117 171 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p590-t548 pages=590 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p590-t548 pages=590 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23033,10 +22485,9 @@ COMPTE DE RESULTAT
 <!-- p. 591 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 591 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p591-t170 pages=591 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p591-t170 pages=591 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23052,10 +22503,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 32 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p591-t452 pages=591 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p591-t452 pages=591 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23089,10 +22539,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Monde combattant, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p592-t435 pages=592 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p592-t435 pages=592 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23113,10 +22562,9 @@ COMPTE DE RESULTAT
 <!-- p. 593 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 593 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p593-t170 pages=593 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p593-t170 pages=593 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23129,10 +22577,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 391 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p593-t402 pages=593 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p593-t402 pages=593 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23151,10 +22598,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 594 -->
 <!-- entete-page: 594 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p594-t170 pages=594 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p594-t170 pages=594 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23171,8 +22617,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p594-t473 pages=594 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p594-t473 pages=594 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23194,10 +22641,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p595-t234 pages=595 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p595-t234 pages=595 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23215,10 +22661,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 314 218 | Total : équilibre du CR | 314 218 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p595-t548 pages=595 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p595-t548 pages=595 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23234,10 +22679,9 @@ COMPTE DE RESULTAT
 <!-- p. 596 -->
 <!-- entete-page: 596 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p596-t170 pages=596 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p596-t170 pages=596 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23253,10 +22697,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 18 233 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p596-t452 pages=596 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p596-t452 pages=596 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23290,10 +22733,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 386 « Forêt » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p597-t443 pages=597 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p597-t443 pages=597 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23314,10 +22756,9 @@ COMPTE DE RESULTAT
 <!-- p. 598 -->
 <!-- entete-page: 598 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p598-t170 pages=598 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p598-t170 pages=598 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23332,8 +22773,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p598-t423 pages=598 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p598-t423 pages=598 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -23355,10 +22797,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p599-t244 pages=599 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p599-t244 pages=599 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23376,10 +22817,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 32 992 | Total : équilibre du CR | 32 992 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p599-t558 pages=599 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p599-t558 pages=599 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23395,10 +22835,9 @@ COMPTE DE RESULTAT
 <!-- p. 600 -->
 <!-- entete-page: 600 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p600-t170 pages=600 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p600-t170 pages=600 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23414,10 +22853,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 597 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p600-t452 pages=600 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p600-t452 pages=600 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23454,10 +22892,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p601-t490 pages=601 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p601-t490 pages=601 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23478,10 +22915,9 @@ COMPTE DE RESULTAT
 <!-- p. 602 -->
 <!-- entete-page: 602 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p602-t170 pages=602 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p602-t170 pages=602 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23494,10 +22930,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 605 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p602-t402 pages=602 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p602-t402 pages=602 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23516,10 +22951,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 603 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 603 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p603-t170 pages=603 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p603-t170 pages=603 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23536,8 +22970,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p603-t473 pages=603 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p603-t473 pages=603 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23556,10 +22991,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p604-t234 pages=604 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p604-t234 pages=604 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23577,10 +23011,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 264 865 | Total : équilibre du CR | 264 865 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p604-t548 pages=604 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p604-t548 pages=604 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23596,10 +23029,9 @@ COMPTE DE RESULTAT
 <!-- p. 605 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 605 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p605-t170 pages=605 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p605-t170 pages=605 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23615,10 +23047,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 850 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p605-t452 pages=605 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p605-t452 pages=605 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23654,10 +23085,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p606-t472 pages=606 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p606-t472 pages=606 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23678,10 +23108,9 @@ COMPTE DE RESULTAT
 <!-- p. 607 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 607 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p607-t170 pages=607 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p607-t170 pages=607 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23694,10 +23123,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 6 886 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p607-t402 pages=607 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p607-t402 pages=607 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23716,10 +23144,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 608 -->
 <!-- entete-page: 608 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p608-t170 pages=608 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p608-t170 pages=608 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23736,8 +23163,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p608-t473 pages=608 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p608-t473 pages=608 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23756,10 +23184,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 224 « Soutien aux politiques du ministère de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p609-t234 pages=609 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p609-t234 pages=609 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23776,10 +23203,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 14 823 | Total : équilibre du CR | 14 823 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p609-t548 pages=609 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p609-t548 pages=609 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23794,10 +23220,9 @@ COMPTE DE RESULTAT
 <!-- p. 610 -->
 <!-- entete-page: 610 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p610-t170 pages=610 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p610-t170 pages=610 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23813,10 +23238,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 889 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p610-t452 pages=610 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p610-t452 pages=610 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23852,10 +23276,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Monde combattant, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p611-t464 pages=611 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p611-t464 pages=611 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23876,10 +23299,9 @@ COMPTE DE RESULTAT
 <!-- p. 612 -->
 <!-- entete-page: 612 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p612-t170 pages=612 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p612-t170 pages=612 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois › Insuffisance d'autofinancement | Budget › Initial › 2026 | Ressources › Capacité d'autofinancement | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23890,10 +23312,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 819 | Total des ressources Diminution du fonds de roulement | 819 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p612-t402 pages=612 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p612-t402 pages=612 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23910,10 +23331,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 613 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 613 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p613-t170 pages=613 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p613-t170 pages=613 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23929,8 +23349,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p613-t473 pages=613 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p613-t473 pages=613 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23946,10 +23367,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p614-t234 pages=614 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p614-t234 pages=614 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -23967,10 +23387,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 104 393 | Total : équilibre du CR | 104 393 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p614-t548 pages=614 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p614-t548 pages=614 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -23986,10 +23405,9 @@ COMPTE DE RESULTAT
 <!-- p. 615 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 615 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p615-t170 pages=615 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p615-t170 pages=615 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24009,10 +23427,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 8 807 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p615-t452 pages=615 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p615-t452 pages=615 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24050,10 +23467,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p616-t559 pages=616 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p616-t559 pages=616 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24071,10 +23487,9 @@ COMPTE DE RESULTAT
 <!-- p. 617 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 617 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p617-t183 pages=617 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p617-t183 pages=617 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24088,8 +23503,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p617-t436 pages=617 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p617-t436 pages=617 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24103,10 +23519,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p618-t244 pages=618 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p618-t244 pages=618 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24124,10 +23539,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 117 036 | Total : équilibre du CR | 117 036 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p618-t558 pages=618 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p618-t558 pages=618 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24143,10 +23557,9 @@ COMPTE DE RESULTAT
 <!-- p. 619 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 619 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p619-t170 pages=619 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p619-t170 pages=619 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24162,10 +23575,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 477 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p619-t452 pages=619 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p619-t452 pages=619 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24201,10 +23613,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p620-t466 pages=620 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p620-t466 pages=620 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24225,10 +23636,9 @@ COMPTE DE RESULTAT
 <!-- p. 621 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 621 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p621-t170 pages=621 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p621-t170 pages=621 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24241,10 +23651,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 94 898 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p621-t402 pages=621 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p621-t402 pages=621 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24267,10 +23676,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 622 -->
 <!-- entete-page: 622 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p622-t170 pages=622 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p622-t170 pages=622 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24287,8 +23695,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p622-t473 pages=622 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p622-t473 pages=622 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24306,10 +23715,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p623-t234 pages=623 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p623-t234 pages=623 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24327,10 +23735,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 205 258 | Total : équilibre du CR | 205 258 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p623-t548 pages=623 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p623-t548 pages=623 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24360,10 +23767,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p624-t384 pages=624 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p624-t384 pages=624 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24381,10 +23787,9 @@ COMPTE DE RESULTAT
 <!-- p. 625 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 625 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p625-t170 pages=625 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p625-t170 pages=625 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24397,10 +23802,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 2 290 593 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p625-t402 pages=625 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p625-t402 pages=625 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24417,10 +23821,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 626 -->
 <!-- entete-page: 626 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p626-t170 pages=626 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p626-t170 pages=626 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24436,8 +23839,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p626-t473 pages=626 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p626-t473 pages=626 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24460,10 +23864,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p627-t234 pages=627 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p627-t234 pages=627 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24481,10 +23884,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 74 735 | Total : équilibre du CR | 74 735 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p627-t548 pages=627 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p627-t548 pages=627 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24500,10 +23902,9 @@ COMPTE DE RESULTAT
 <!-- p. 628 -->
 <!-- entete-page: 628 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p628-t170 pages=628 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p628-t170 pages=628 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24519,10 +23920,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 9 082 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p628-t452 pages=628 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p628-t452 pages=628 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24560,10 +23960,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 385 « Jeux olympiques et paralympiques d'hiver 2030 » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p629-t523 pages=629 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p629-t523 pages=629 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24581,10 +23980,9 @@ COMPTE DE RESULTAT
 <!-- p. 630 -->
 <!-- entete-page: 630 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p630-t170 pages=630 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p630-t170 pages=630 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24599,8 +23997,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p630-t413 pages=630 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p630-t413 pages=630 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24615,10 +24014,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p631-t234 pages=631 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p631-t234 pages=631 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24636,10 +24034,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 13 366 | Total : équilibre du CR | 13 366 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p631-t548 pages=631 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p631-t548 pages=631 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24655,10 +24052,9 @@ COMPTE DE RESULTAT
 <!-- p. 632 -->
 <!-- entete-page: 632 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p632-t170 pages=632 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p632-t170 pages=632 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24674,10 +24070,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 098 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p632-t452 pages=632 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p632-t452 pages=632 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24712,10 +24107,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p633-t434 pages=633 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p633-t434 pages=633 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24736,10 +24130,9 @@ COMPTE DE RESULTAT
 <!-- p. 634 -->
 <!-- entete-page: 634 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p634-t170 pages=634 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p634-t170 pages=634 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24752,10 +24145,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 025 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p634-t402 pages=634 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p634-t402 pages=634 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24774,10 +24166,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 635 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 635 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p635-t170 pages=635 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p635-t170 pages=635 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24794,8 +24185,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p635-t473 pages=635 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p635-t473 pages=635 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24813,10 +24205,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p636-t234 pages=636 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p636-t234 pages=636 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24834,10 +24225,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 15 170 | Total : équilibre du CR | 15 170 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p636-t548 pages=636 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p636-t548 pages=636 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24853,10 +24243,9 @@ COMPTE DE RESULTAT
 <!-- p. 637 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 637 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p637-t170 pages=637 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p637-t170 pages=637 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24872,10 +24261,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 352 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p637-t452 pages=637 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p637-t452 pages=637 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24912,10 +24300,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p638-t472 pages=638 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p638-t472 pages=638 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24936,10 +24323,9 @@ COMPTE DE RESULTAT
 <!-- p. 639 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 639 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p639-t170 pages=639 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p639-t170 pages=639 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -24952,10 +24338,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 17 433 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p639-t402 pages=639 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p639-t402 pages=639 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24974,10 +24359,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 640 -->
 <!-- entete-page: 640 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p640-t170 pages=640 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p640-t170 pages=640 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -24993,8 +24377,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p640-t473 pages=640 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p640-t473 pages=640 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25013,10 +24398,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p641-t234 pages=641 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p641-t234 pages=641 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -25034,10 +24418,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 18 537 856 | Total : équilibre du CR | 18 537 856 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p641-t548 pages=641 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p641-t548 pages=641 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -25053,10 +24436,9 @@ COMPTE DE RESULTAT
 <!-- p. 642 -->
 <!-- entete-page: 642 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p642-t170 pages=642 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p642-t170 pages=642 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25076,10 +24458,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 081 461 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p642-t452 pages=642 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p642-t452 pages=642 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -25131,10 +24512,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p644-t234 pages=644 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p644-t234 pages=644 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -25152,10 +24532,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 678 015 | Total : équilibre du CR | 678 015 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p644-t548 pages=644 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p644-t548 pages=644 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -25171,10 +24550,9 @@ COMPTE DE RESULTAT
 <!-- p. 645 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 645 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p645-t170 pages=645 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p645-t170 pages=645 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25190,10 +24568,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 25 708 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p645-t452 pages=645 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p645-t452 pages=645 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -25227,10 +24604,9 @@ Avertissement : les dépenses 2026 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p646-t425 pages=646 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p646-t425 pages=646 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2026 | Produits | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -25251,10 +24627,9 @@ COMPTE DE RESULTAT
 <!-- p. 647 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 647 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p647-t170 pages=647 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p647-t170 pages=647 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2026 | Ressources | Budget › Initial › 2026 |
 | --- | --- | --- | --- |
@@ -25267,10 +24642,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 18 762 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p647-t402 pages=647 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p647-t402 pages=647 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25293,10 +24667,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 648 -->
 <!-- entete-page: 648 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p648-t170 pages=648 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p648-t170 pages=648 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2026 | Financement | Budget Initial 2026 |
 | --- | --- | --- | --- |
@@ -25313,8 +24686,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p648-t473 pages=648 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p648-t473 pages=648 -->
+- **Titre** : Avertissement : les dépenses 2026 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

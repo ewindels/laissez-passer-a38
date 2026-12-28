@@ -286,10 +286,8 @@ Les estimations de remboursements et dégrèvements ont de nouveau été révis�
 
 Finalement, en exécution, les dépenses (142,4 Md€) sont inférieures de 1,7 Md€ à la dernière prévision de LFG.
 
-###### Tableau n° 1 : prévisions et exécution des dépenses de la mission (Md€)
-
 <!-- tableau id=p013-t335 pages=13 -->
-Tableau n° 1 :  prévisions et exécution des dépenses de la mission (Md€)
+- **Titre** : Tableau n° 1 :  prévisions et exécution des dépenses de la mission (Md€)
 
 | Action | LFI 2023 | LFG 2023 | Exécution 2023 |
 | --- | --- | --- | --- |
@@ -299,9 +297,9 @@ Tableau n° 1 :  prévisions et exécution des dépenses de la mission (Md€)
 | Total P. 200 | 127,1 | 139,5 | 137,3 |
 | Total P. 201 | 4,6 | 4,6 | 5,1 |
 | Total mission | 131,6 | 144,1 | 142,4 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 #### B - Des écarts à la prévision qui affectent surtout les remboursements et dégrèvements d’impôts d’État
 
@@ -314,10 +312,8 @@ L’action mécanique de l’impôt porte des révisions importantes de restitut
 
 ###### Tableau n° 2 : prévisions et exécution des dépenses de l’action « mécanique de l’impôt »
 
-###### du programme 200 (Md€)
-
 <!-- tableau id=p014-t151 pages=14 -->
-du programme 200 (Md€)
+- **Titre** : du programme 200 (Md€)
 
 | Action | LFI 2023 | LFG 2023 | Exécution 2023 |
 | --- | --- | --- | --- |
@@ -326,9 +322,9 @@ du programme 200 (Md€)
 | IR | 11,4 | 12,3 | 12,4 |
 | Autres | 0,7 | 0,8 | 0,9 |
 | Total | 95,1 | 106,5 | 105,2 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les restitutions d’excédents d’IS ont également été revues en hausse au cours de l’année (+3,2 Md€ entre la LFG et la LFI), au regard de la dispersion importante entre les entreprises de leur évolution de bénéfice fiscal, induisant à la fois une révision en hausse du solde brut payé et des restitutions d’excédents d’acomptes. In fine, ces dernières s’élèvent à 17,9 Md€, soit 0,5 Md€ au-dessus des dernières prévisions de LFG : cet écart provient du solde des entreprises ayant liquidé leur exercice 2023 en cours d’année et qui présentent un résultat fiscal plus dégradé qu’anticipé. Enfin, les restitutions de trop-versé de prélèvement à la source d’IR sont en ligne avec les prévisions, qui avaient été relevées à l’occasion de la LFG pour tenir compte du dynamisme des encaissements.
 
@@ -336,10 +332,8 @@ Au cours de l’année, les révisions sur l’action politiques publiques ont �
 
 ###### Tableau n° 3 : prévisions et exécution des dépenses de l’action « politiques publiques »
 
-###### du programme 200 (Md€)
-
 <!-- tableau id=p014-t529 pages=14 -->
-du programme 200 (Md€)
+- **Titre** : du programme 200 (Md€)
 
 | Action | LFI 2023 | LFG 2023 | Exécution 2023 |
 | --- | --- | --- | --- |
@@ -351,9 +345,9 @@ du programme 200 (Md€)
 | TICFE | 0,1 | 0,7 | 0,5 |
 | CI-SAP | 2,5 | 1,0 | 0,8 |
 | Total | 18,7 | 18,3 | 18,1 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 15 -->
 
@@ -365,10 +359,8 @@ Une partie des demandes de restitutions de trop-versé de TICFE liées à la mis
 
 Les révisions sur l’action gestion des produits de l’État s’expliquent principalement par des révisions en hausse du coût des remboursements liés à la gestion de la TVA, avec une dynamique marquée des dégrèvements contentieux, des décharges, et des remboursements de crédits de TVA des entreprises non établies en France (+ 1,6 Md€ entre la LFG et la LFI). Le coût de ces remboursements a été légèrement moins élevé que prévu (-0,4 Md€ entre la LFG et l’exécution), de même que celui des dégrèvements d’origine contentieuse d’impôt sur les sociétés, plus faibles qu’anticipés (-0,4 Md€ entre les prévisions de LGF et l’exécution).
 
-###### Tableau n° 4 : prévisions et exécution des dépenses de l’action « gestion des produits de l’État » du programme 200 (Md€)
-
 <!-- tableau id=p015-t412 pages=15 -->
-Tableau n° 4 :  prévisions et exécution des dépenses de l’action « gestion des produits de l’État » du programme 200 (Md€)
+- **Titre** : Tableau n° 4 :  prévisions et exécution des dépenses de l’action « gestion des produits de l’État » du programme 200 (Md€)
 
 | Action | LFI 2023 | LFG 2023 | Exécution 2023 |
 | --- | --- | --- | --- |
@@ -378,9 +370,9 @@ Tableau n° 4 :  prévisions et exécution des dépenses de l’action « gestio
 | TVA | 2,4 | 4,0 | 3,6 |
 | Autres | 5,0 | 5,1 | 5,0 |
 | Total | 13,2 | 14,8 | 14,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Enfin, au cours des débats parlementaires sur la PLF 2023, une admission en non-valeur de +0,8 Md€ (compensée par une recette pour ordre) avait été décalée de 2022 sur 2023 : cette dernière correspond à l’impact attendu d’un jugement d’un contentieux individuel concernant une fraude de type carrousel. La société incriminée avait formé en 2019 un pourvoi devant le Conseil d’État, qui a renvoyé l’affaire devant la Cour administrative d’appel : elle n’avait toujours pas rendu son jugement fin 2023 et l’impact de l’admission en non-valeur a donc de nouveau été reporté, de 2023 sur 2024. L’effet de ce nouveau report (-0,8 Md€) est partiellement compensé par la croissance générale des montants admis en non-valeur.
 
@@ -389,10 +381,8 @@ Les révisions en cours d’année des prévisions de remboursements et dégrèv
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 5 : prévisions et exécution des dépenses du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
-
 <!-- tableau id=p016-t151 pages=16 -->
-Tableau n° 5 :  prévisions et exécution des dépenses du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
+- **Titre** : Tableau n° 5 :  prévisions et exécution des dépenses du programme 201 – Remboursements et dégrèvements d’impôts locaux (Md€)
 
 | Action | + | LFI 2023 | LFG 2023 | Exécution › 2023 |
 | --- | --- | --- | --- | --- |
@@ -401,9 +391,9 @@ Tableau n° 5 :  prévisions et exécution des dépenses du programme 201 – Re
 | › | TH | 0,2 | 0,3 | 0,7 |
 |  | ANV | 0,5 | 0,4 | 0,5 |
 | Total |  | 4,6 | 4,6 | 5,1 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Un nouveau processus de taxation de la taxe d’habitation sur les résidences secondaires a été mis en œuvre en 2023, induisant in fine un surcoût de +0,4 Md€ des dégrèvements de TH par rapport aux dernières prévisions de LFG : les traitements de taxation sont en effet désormais liés à la qualité des éléments déclarés par les propriétaires (à l’appui des déclarations d’occupation) et des locataires (à l’appui de leur déclaration d’impôt sur le revenu)1. Or, la DGFiP a été amenée à taxer à tort un nombre important de locataires dans les grands centres urbains, en raison notamment de déménagements récents non déclarés par les bailleurs ou par les locataires eux-mêmes, ce qui a conduit à un nombre élevé de déclarations contentieuses. La DGFiP a élaboré un plan d’action pluriannuel afin de réduire à terme le volume de ces dégrèvements. Ce plan devrait notamment permettre d’éviter des situations d’imposition à tort en adaptant le traitement de taxation sur les résidences secondaires2.
 
@@ -437,19 +427,17 @@ Après une croissance modérée entre 2021 et 2022 (+1,8 % soit +2,4 Md€), les
 
 Cette hausse concerne les remboursements et dégrèvements d’impôts d’État (+11,5 Md€ soit 9,2 %) sous l’effet de la croissance des restitutions d’excédents d’IS et des remboursements de crédits de TVA, et malgré la disparition des remboursements de CICE. En revanche, les remboursements et dégrèvements d’impôts locaux diminuent (-1,9 Md€ soit -26,6 %) en raison de la suppression du dégrèvement barémique (qui était une forme de dégrèvement de péréquation) liée à l’affectation au budget général de l’État de la CVAE à compter du 1er janvier 2023. L’effet de cette suppression (-2,5 Md€) n’est que partiellement compensé par l’impact de la budgétisation sur le programme 201 des restitutions de CVAE, auparavant comptabilisées en moindre recettes du compte d’avance aux collectivités territoriales (+0,5 Md€).
 
-###### Tableau n° 6 : dépenses de la mission « Remboursements et dégrèvements »
-
 <!-- tableau id=p019-t531 pages=19 -->
-Tableau n° 6 :  dépenses de la mission « Remboursements et dégrèvements »
+- **Titre** : Tableau n° 6 :  dépenses de la mission « Remboursements et dégrèvements »
 
 | Programme | Exécution 2022 | Exécution 2023 | Évolution 2022-2023 en Md€ | Évolution 2022-2023 en % |
 | --- | --- | --- | --- | --- |
 | P. 200 | 125,8 | 137,2 | 11,5 | 9,2 % |
 | P. 201 | 7,0 | 5,1 | -1,9 | -26,6 % |
 | Mission | 132,8 | 142,4 | 9,7 | 7,3 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -458,10 +446,8 @@ Source : DGFiP
 
 La hausse remboursements et dégrèvements d’impôts d’État entre 2022 et 2023 (+11,5 Md€) s’explique par celle de l’action mécanique de l’impôt (+15,6 Md€), seulement partiellement compensée par la baisse des dépenses des actions politiques publiques (-3,0 Md€) et gestion des produits de l’État (-1,0 Md€).
 
-###### Tableau n° 7 : dépenses du programme 200- Remboursements et dégrèvements d’impôts d’État (en Md€)
-
 <!-- tableau id=p020-t296 pages=20 -->
-Tableau n° 7 :  dépenses du programme 200- Remboursements et dégrèvements d’impôts d’État (en Md€)
+- **Titre** : Tableau n° 7 :  dépenses du programme 200- Remboursements et dégrèvements d’impôts d’État (en Md€)
 
 | Action / Sous-action | Intitulé | Exécution 2022 | Exécution 2023 | Évolution 2022-2023 | Évolution 2022-2023 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -469,9 +455,9 @@ Tableau n° 7 :  dépenses du programme 200- Remboursements et dégrèvements d�
 | 200-12 | Politiques publiques | 21,1 | 18,1 | -3,0 | -14,3 % |
 | 200-13 | Gestion des produits de l'État | 15,0 | 14,0 | -1,0 | -6,8 % |
 | Total P. 200 | R&D impôts d'État | 125,8 | 137,3 | 11,5 | 9,2 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 #### A - Des dépenses liées à la mécanique de l’impôt en forte hausse en 2023
 
@@ -480,10 +466,8 @@ Les dépenses de l’action 200-11-01 - mécanique de l’impôt sur les sociét
 <!-- p. 21 -->
 <!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 21 -->
 
-###### Tableau n° 8 : dépenses de l’action « mécanique de l’impôt » du programme 200
-
 <!-- tableau id=p021-t138 pages=21 -->
-Tableau n° 8 :   dépenses de l’action « mécanique de l’impôt » du programme 200
+- **Titre** : Tableau n° 8 :   dépenses de l’action « mécanique de l’impôt » du programme 200
 
 | Intitulé | Exécution 2022 | Exécution 2023 | Évolution 2022-2023 en Md€ | Évolution 2022-2023 en % |
 | --- | --- | --- | --- | --- |
@@ -492,9 +476,9 @@ Tableau n° 8 :   dépenses de l’action « mécanique de l’impôt » du prog
 | IR | 10,7 | 12,4 | 1,7 | 16,0 % |
 | Autres | 0,2 | 0,9 | 0,7 | 368,3 % |
 | Total | 89,6 | 105,2 | 15,3 | 17,1 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Sous l’effet d’une hausse des demandes de remboursements de crédits de TVA par les entreprises et en cohérence avec le dynamisme de l’assiette de TVA portée par l’inflation, les remboursements de crédit de TVA ont également progressé (+10,6 %) pour atteindre 74,0 Md€. Leur croissance est plus forte que celle de la TVA brute (+3 %), grevée par de nouveaux transferts aux collectivités locales pour compenser la suppression de la CVAE. Dans un contexte économique incertain où les conditions de crédit se durcissent, les entreprises ont préféré davantage demander le remboursement de leurs crédits de TVA (au lieu de les reporter) pour faire face à leurs besoins de trésorerie. Enfin, le niveau des remboursements de crédits de TVA a été affecté en 2023 par un ralentissement en fin d’année du rythme de traitement des demandes de remboursement : cet effet sera corrigé pour l’estimation de la TVA de comptabilité nationale, plus basse donc que la TVA nette budgétaire.
 
@@ -543,10 +527,8 @@ La hausse des autres dégrèvements s’explique par un effet de périmètre : �
 
 Les remboursements de l’action politiques publiques ont diminué (- 3,0 Md€) pour atteindre 18,1 Md€.
 
-###### Tableau n° 9 : dépenses de l’action « politiques publiques » du programme 200
-
 <!-- tableau id=p022-t362 pages=22 -->
-Tableau n° 9 :  dépenses de l’action « politiques publiques » du programme 200
+- **Titre** : Tableau n° 9 :  dépenses de l’action « politiques publiques » du programme 200
 
 | Intitulé | Exécution 2022 | Exécution 2023 | Évolution 2022-2023 en Md€ | Évolution 2022-2023 en % |
 | --- | --- | --- | --- | --- |
@@ -557,9 +539,9 @@ Tableau n° 9 :  dépenses de l’action « politiques publiques » du programme
 | TICFE | 0,3 | 0,5 | 0,2 | 81,4 % |
 | IR (CI SAP) | 0,3 | 0,8 | 0,6 | 231,4 % |
 | Total | 21,1 | 18,1 | -3,0 | -14,3 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les remboursements de crédits d’impôt à l’IR ont crû modérément entre 2022 et 2023 (+0,1 Md€). Le coût des crédits d’impôt pour frais de garde de jeunes enfants a augmenté, dans un contexte d’inflation et de revalorisation des salaires versés par les particuliers employeurs. Le plafond des frais de garde retenus pour le calcul du crédit d’impôt frais de garde jeunes enfants a de plus été relevé, de 2 300 € à 3 500 €. Le coût du crédit d’impôt au titre du prélèvement forfaitaire obligatoire augmente également, en cohérence avec le dynamisme de celui-ci en 2022 porté par des dividendes en progression. En contrepartie, la dépense afférente au CITE a de nouveau diminué : résiduelle en 2022, elle disparaît complètement en 2023, suite à la suppression du CITE au 1er janvier 2021 et de son remplacement par la prime de transition énergétique MaPrimeRénov.
 
@@ -572,19 +554,17 @@ Les restitutions de crédits d’impôt sur les sociétés diminuent fortement (
 
 Enfin, plusieurs mesures concernant la TICPE ont été introduites par le Plan de résilience en 2020 mais leur impact est limité à quelques millions d’euros en 2023.
 
-###### Tableau n° 10 : principaux crédits d’impôt à l’IS (en Md€)
-
 <!-- tableau id=p023-t260 pages=23 -->
-Tableau n° 10 :  principaux crédits d’impôt à l’IS (en Md€)
+- **Titre** : Tableau n° 10 :  principaux crédits d’impôt à l’IS (en Md€)
 
 |  | 2022 › Part imputée | 2022 › Part restituée | 2023 › Part imputée | 2023 › Part restituée |
 | --- | --- | --- | --- | --- |
 | CICE | 486 | 5 338 | 35 | 1 054 |
 | CIR | 2 966 | 4 530 | 3 122 | 4 778 |
 | PTZ et PTZ renforcé | 821 | 102 | 640 | 106 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Comme ces crédits d’impôts sont des dépenses fiscales, la Cour a recommandé d’enrichir le tome II de l’annexe d’évaluation des Voies et moyens, d’informations issues du Compte général de l’État (CGE) présentant l’ensemble des engagements financiers liés à ces dispositifs.
 
@@ -602,7 +582,7 @@ Après une augmentation en 2022 (+7,3 %), les remboursements et dégrèvements d
 ###### Tableau n° 11 : dépenses de l’action « gestion des produits de l’État » du programme
 
 <!-- tableau id=p024-t151 pages=24 -->
-200
+- **Titre** : 200
 
 | Intitulé | Exécution 2022 | Exécution 2023 | Évolution 2022-2023 en Md€ | Évolution 2022-2023 en % |
 | --- | --- | --- | --- | --- |
@@ -616,9 +596,9 @@ Après une augmentation en 2022 (+7,3 %), les remboursements et dégrèvements d
 | IM | 0,5 | 0,7 | 0,1 | 21,8 % |
 | PAS | 0,1 | 0,1 | 0,0 | 16,0 % |
 | Total | 15,0 | 14,0 | -1,0 | -6,8 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 ###### Graphique n° 4 : remboursements et dégrèvements liés à la gestion de l’impôt (en Md€)
 
@@ -675,10 +655,8 @@ Les remboursements et dégrèvements d’impôts locaux ont atteint 5,1 Md€ en
 <!-- p. 27 -->
 <!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 27 -->
 
-###### Tableau n° 12 : dépenses du programme 201 - Remboursements et dégrèvements d’impôts locaux
-
 <!-- tableau id=p027-t151 pages=27 -->
-Tableau n° 12 :  dépenses du programme 201 - Remboursements et dégrèvements d’impôts locaux
+- **Titre** : Tableau n° 12 :  dépenses du programme 201 - Remboursements et dégrèvements d’impôts locaux
 
 | Intitulé | Exécution 2022 | Exécution 2023 | Évolution 2022-2023 en Md€ | Évolution 2022-2023 en % |
 | --- | --- | --- | --- | --- |
@@ -687,9 +665,9 @@ Tableau n° 12 :  dépenses du programme 201 - Remboursements et dégrèvements 
 | TH | 0,7 | 0,7 | 0,0 | 2,2% |
 | ANV | 0,4 | 0,5 | 0,0 | 5,4% |
 | Total | 7,0 | 5,1 | -1,9 | -26,6% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Dans le cadre de la suppression progressive de la CVAE à compter de 20237, les recettes résiduelles de CVAE sont réaffectées à l’État depuis le 1er janvier 2023, les collectivités territoriales bénéficiant en compensation de nouveaux transferts de TVA. Cette budgétisation induit la suppression du dégrèvement barémique de CVAE8 (impact de -2,5 Md€ sur l’action - Taxe professionnelle et contribution économique territoriale).
 
@@ -699,10 +677,8 @@ Les autres remboursements et dégrèvements d’impôts locaux sont stables entr
 
 Après une chute de -13,6 Md€ en 2021 compte-tenu des nouvelles modalités de compensation de la suppression de la taxe d’habitation sur les résidences principales, les dégrèvements de taxe d’habitation ont légèrement diminué en 2022 (- 0,2 Md€), principalement sous l’effet d’une baisse des dépenses de contentieux suite à la réforme. Ils se sont stabilisés en 2023.
 
-###### Tableau n° 13 : remboursements et dégrèvements de taxe d’habitation (Md€)
-
 <!-- tableau id=p027-t597 pages=27-28 -->
-Tableau n° 13 :  remboursements et dégrèvements de taxe d’habitation (Md€)
+- **Titre** : Tableau n° 13 :  remboursements et dégrèvements de taxe d’habitation (Md€)
 
 | Intitulé | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -786,19 +762,17 @@ En 2023, les dépenses ont nettement augmenté, sous l’effet essentiellement d
 
 Après une chute en 2021 puis une accélération en 2022 et 2023, la dépense devrait de nouveau augmenter en 2024. En PLF 2024, les prévisions s’élevaient à 140,3 Md€ soit un niveau légèrement inférieur à l’exécution 2023, mais des reports de dépense de 2023 sur 2024 sont attendus.
 
-###### Tableau n° 14 : dépenses 2023 et prévisions 2024 de remboursements et dégrèvements
-
 <!-- tableau id=p030-t287 pages=30 -->
-Tableau n° 14 :  dépenses 2023 et prévisions 2024 de remboursements et dégrèvements
+- **Titre** : Tableau n° 14 :  dépenses 2023 et prévisions 2024 de remboursements et dégrèvements
 
 |  | Exécution 2023 | LFI 2024 | Évolution 2023-2024 en Md€ | Évolution 2023-2024 en % |
 | --- | --- | --- | --- | --- |
 | Programme 200 | 137,3 | 136,2 | -1,2 | -0,8 % |
 | Programme 201 | 5,1 | 4,3 | -0,8 | -16,2 % |
 | Total | 142,4 | 140,5 | -1,9 | -1,4 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les remboursements d’impôt sur les sociétés, liés à la mécanique de l’impôt, pourraient diminuer en 2024, si les prévisions de la LFI 2024 concernant un fort rebond du bénéfice fiscal en 2023 se vérifient. En revanche, les restitutions de TVA devraient s’accroître, en lien avec l’augmentation globale attendue des recettes de TVA nette. Les restitutions de trop-perçus d’IR, difficiles à prévoir, ne devraient pas subir d’à-coups importants compte-tenu de la revalorisation du barème au 1er janvier 2024.
 
@@ -811,18 +785,16 @@ Les remboursements faisant suite à décision contentieuse devraient aussi augme
 <!-- p. 31 -->
 <!-- entete-page: DES DÉPENSES EN NETTE AUGMENTATION EN 2023 PAR RAPPORT À 2022 31 -->
 
-###### Tableau n° 15 : provisions pour litiges fiscaux (en M€)
-
 <!-- tableau id=p031-t186 pages=31 -->
-Tableau n° 15 :  provisions pour litiges fiscaux (en M€)
+- **Titre** : Tableau n° 15 :  provisions pour litiges fiscaux (en M€)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2014 | 2015 | 2106 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | 16 308 | 21 044 | 23 980 | 20 170 | 20 400 | 20 971 | 16 240 | 15 509 | 16 660 |
-<!-- /tableau -->
 
-Source : jusqu’en 2018, rapport fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le projet de loi de finances pour 2021 (n° 3360) annexe n°37 Remboursements et dégrèvements ; de 2019 à 2021, Compte général de l’État.
+- **Source** : jusqu’en 2018, rapport fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le projet de loi de finances pour 2021 (n° 3360) annexe n°37 Remboursements et dégrèvements ; de 2019 à 2021, Compte général de l’État.
+<!-- /tableau -->
 
 Enfin, les remboursements et dégrèvements d’impôts locaux, en particulier ceux liés à des impôts locaux professionnels devraient encore diminuer après plusieurs années de baisse massive consécutivement aux réformes relatives à la taxe d’habitation, aux impôts de production et à la suppression de la CVAE. La budgétisation en 2023 de la CVAE restante a entraîné la disparition du dégrèvement barémique dès 2023. Dans les années à venir, la suppression de la taxe va induire une baisse du coût des restitutions de CVAE, tandis que le plafonnement à la valeur ajoutée, dont le taux sera ajusté en cohérence avec la baisse progressive du taux de la CVAE, devrait rester stable.
 
@@ -851,17 +823,15 @@ Le premier indicateur qui s’était amélioré en 2020 sous l’accélération 
 
 L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d’IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours » passe donc à 89,1 % en 2023 contre 90,1 % en 2022 : depuis dix ans, il évoluait alors dans une fourchette étroite (entre 88 % et 90 %). La hausse exceptionnelle constatée en 2020 retraçait la volonté de soutenir la trésorerie des entreprises dans un contexte de crise : l’indicateur avait d’ailleurs atteint 93,4 % en 2009, pour retomber à 91,5 % en 2010 et à 89,5 % en 2011.
 
-###### Tableau n° 16 : valeur de l’indicateur 1.1 du programme 200
-
 <!-- tableau id=p033-t547 pages=33 -->
-Tableau n° 16 :  valeur de l’indicateur 1.1 du programme 200
+- **Titre** : Tableau n° 16 :  valeur de l’indicateur 1.1 du programme 200
 
 | Exécuté › 2020 | Exécuté › 2021 | Exécuté › 2022 | Exécuté › 2023 | Cible › 2023 | Prévision › 2024 |
 | --- | --- | --- | --- | --- | --- |
 | 92,5 | 91,9 | 91,1 | 89,1 | 80,0 | 80,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -874,17 +844,15 @@ Le résultat de l’indicateur reste durablement au-dessus de l’objectif fixé
 
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » s’est amélioré en 2023, après une nette détérioration en 2022 (64 jours après 65,4 jours en 2022 et 64,1 jours). Il reste en 2023 sensiblement supérieur à 2019 (63,9 jours) et surtout 2018 (61,3 jours), et au-dessus de la cible de 60 jours.
 
-###### Tableau n° 17 : valeur de l’indicateur 1.2 du programme 200
-
 <!-- tableau id=p034-t587 pages=34 -->
-Tableau n° 17 :  valeur de l’indicateur 1.2 du programme 200
+- **Titre** : Tableau n° 17 :  valeur de l’indicateur 1.2 du programme 200
 
 | Exécuté › 2020 | Exécuté › 2021 | Exécuté › 2022 | Exécuté › 2023 | Cible › 2023 | Prévision › 2024 |
 | --- | --- | --- | --- | --- | --- |
 | 65,6 | 64,1 | 65,4 | 64 | 60,0 | 60,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 L’indicateur 1.3 « Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux » a légèrement diminué (94,8 % en 2023 après 95,3 % en 2022 ; 95,4 % en 2021 mais 94,4 % en 2020 et 95,6 % en 2019). Il demeure au-dessus de la cible fixée (94,6 %). La suppression de la contribution à l’audiovisuel public en 2022 doit conduire à revoir cet indicateur.
 
@@ -894,31 +862,27 @@ DES INDICATEURS DE PERFORMANCE À RÉNOVER
 
 35
 
-###### Tableau n° 18 : valeur de l’indicateur 1.3 du programme 200
-
 <!-- tableau id=p035-t138 pages=35 -->
-Tableau n° 18 :  valeur de l’indicateur 1.3 du programme 200
+- **Titre** : Tableau n° 18 :  valeur de l’indicateur 1.3 du programme 200
 
 | Exécuté › 2020 | Exécuté › 2021 | Exécuté › 2022 | Exécuté › 2023 | Cible › 2023 | Prévision › 2024 |
 | --- | --- | --- | --- | --- | --- |
 | 94,4% | 95,4% | 95,3 % | 94,8 % | 94,6% | 94,6% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Enfin, le seul indicateur du programme 201, le « Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux », s’est amélioré (97,6 % après 97,3 % en 2022 ; 96,5 % en 2021 et 95,3 % en 2020).
 
-###### Tableau n° 19 : valeur de l’indicateur du programme 201
-
 <!-- tableau id=p035-t304 pages=35 -->
-Tableau n° 19 :  valeur de l’indicateur du programme 201
+- **Titre** : Tableau n° 19 :  valeur de l’indicateur du programme 201
 
 | Exécuté › 2020 | Exécuté › 2021 | Exécuté › 2022 | Exécuté › 2023 | Cible › 2022 | Prévision › 2023 |
 | --- | --- | --- | --- | --- | --- |
 | 95,3% | 96,5% | 97,3 % | 97,6 % | 95,5% | 95,5% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Compte-tenu de la suppression de la taxe d’habitation sur les résidences principales, cet indicateur ne porte plus que sur la taxe d’habitation des résidences secondaires.
 
@@ -952,10 +916,8 @@ ANNEXES
 
 39
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exercice budgétaire 2022
-
 <!-- tableau id=p039-t163 pages=39 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exercice budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exercice budgétaire 2022
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

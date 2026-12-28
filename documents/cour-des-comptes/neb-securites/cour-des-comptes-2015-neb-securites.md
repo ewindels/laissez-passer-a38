@@ -31,10 +31,8 @@ errata: []
 
 <!-- p. 2 -->
 
-# Sécurités
-
 <!-- tableau id=p002-t195 pages=2 -->
-Sécurités
+- **Titre** : Sécurités
 
 | Programmes de la mission : | 176 – Police nationale › 152 – Gendarmerie nationale | 152 – Gendarmerie nationale |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -292,10 +290,8 @@ Les crédits ouverts en loi de finances initiale pour 2015, avant les évènemen
 
 Ces montants doivent être corrigés du transfert hors du périmètre de la mission au 1er janvier 2015 des dépenses de rémunérations du programme 207- Sécurité et éducation routières, pour 81 M€, ainsi que de l’attribution exceptionnelle, restée sans emploi, en 2014, de 167 M€ (en AE) au programme 161- Sécurité civile, pour le renouvellement du contrat de maintenance de la flotte d’avions de la sécurité civile. Abstraction faite de ces mouvements, les crédits ouverts en loi de finances initiale pour 2015 sont en légère croissance par rapport à 2014.
 
-###### Tableau 1. Répartition des crédits ouverts en loi de finances initiale pour 2015
-
 <!-- tableau id=p014-t448 pages=14 -->
-Tableau 1. Répartition des crédits ouverts en loi de finances initiale pour 2015
+- **Titre** : Tableau 1. Répartition des crédits ouverts en loi de finances initiale pour 2015
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission | Crédits 2014* | Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -303,7 +299,7 @@ Tableau 1. Répartition des crédits ouverts en loi de finances initiale pour 20
 | CP | 8 058,17 | 9 690,16 | 433,18 | 41,46 | 18 222,99 | 18 156,84 | 0,36% |
 | Part dans la mission (en CP) | 44,24 % | 53,18 % | 2,36 % | 0,22 % | 100 % |  |  |
 
-* : Crédits ouverts en LFI pour 2014, après retraitements Données : LFI, PAP 2014 de la mission Sécurités et CHORUS
+- **Note** : * : Crédits ouverts en LFI pour 2014, après retraitements Données : LFI, PAP 2014 de la mission Sécurités et CHORUS
 <!-- /tableau -->
 
 ###### 1.1.2 Des crédits disponibles plus étoffés
@@ -317,10 +313,8 @@ Les crédits disponibles, après les différents mouvements intervenus en cours 
 
 Les mouvements en cours d’exercice sont modestes au regard du montant des crédits ouverts en loi de finances initiale. Néanmoins, pour le programme 161- Sécurité civile, les autorisations d’engagement ouvertes en loi de finances initiale sont majorées de plus de 75% par les reports et le décret d’avance du 9 avril 2015 afin de permettre l’engagement d’un marché de maintenance des avions de la sécurité civile.
 
-###### Tableau 2. Mouvements 2015 des crédits de la mission
-
 <!-- tableau id=p015-t281 pages=15 -->
-Tableau 2. Mouvements 2015 des crédits de la mission
+- **Titre** : Tableau 2. Mouvements 2015 des crédits de la mission
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -342,7 +336,7 @@ Tableau 2. Mouvements 2015 des crédits de la mission
 | Solde | 115,23 |  | 90,85 | 54,15 | 30,36 |  | 56,91 |  | 24,70 |  | 1,61 |  | 1,26 | 227,9 | 147,19 |
 | Consommés / disponibles | 98,82% |  | 99,08% | 99,34% | 99,63% |  | 92,25% |  | 95,13% |  | 96,22% |  | 96,92% | 98,79% | 99,22% |
 
-* : Après retraitement des mouvements relatifs au titre 2 du programme 207 intervenus en 2014. Données : CHORUS
+- **Note** : * : Après retraitement des mouvements relatifs au titre 2 du programme 207 intervenus en 2014. Données : CHORUS
 <!-- /tableau -->
 
 Le montant des crédits non consommés en fin d’exercice avant les annulations de la loi de finances rectificative pour 2015 (247,3 M€ en AE et 167 M€ en CP, dont 70,2 M€ au titre des dépenses de rémunération) apparait supérieur à celui des crédits d’urgence ouverts par le décret d’avance du 9 avril 2015 (203,1 M€ en AE, 110,3 M€ en CP, dont 25,8 M€ au titre des dépenses de rémunération), suggérant qu’une meilleure mobilisation des crédits disponibles au sein de la mission auraient pu permettre de financer une part plus importante du plan de renforcement des moyens de lutte contre le terrorisme (PLAT), même si une partie des crédits en cause est, de fait, « fléchée » car se rapportant à des projets d’investissement reportés.
@@ -363,10 +357,8 @@ L’exécution 2015 confirme une inflexion dans l’orientation de la dépense. 
 <!-- p. 17 -->
 <!-- entete-page: MISSION SÉCURITÉ 17 -->
 
-###### Tableau 3. Exécution 2013-2015 par programme et par titre20 (en CP)
-
 <!-- tableau id=p017-t204 pages=17 -->
-Tableau 3. Exécution 2013-2015 par programme et par titre20 (en CP)
+- **Titre** : Tableau 3. Exécution 2013-2015 par programme et par titre20 (en CP)
 
 | En M€ | + | P 152 | P 176 | P16121 | P 207 | Mission22 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -411,10 +403,8 @@ Les programmes 152- Gendarmerie nationale, et 176- Police nationale, font l’ob
 
 Les principaux transferts d’ETPT hors de la mission sont effectués au profit du programme 107- Administration pénitentiaire, à hauteur de 214 ETPT, répartis à égalité entre les deux programmes, au titre de la reprise, par cette administration, des missions d’extraction des détenus.
 
-###### Tableau 4. Evolution du périmètre des programmes 152 et 176
-
 <!-- tableau id=p018-t547 pages=18 -->
-Tableau 4. Evolution du périmètre des programmes 152 et 176
+- **Titre** : Tableau 4. Evolution du périmètre des programmes 152 et 176
 
 | En ETPT | Entrées | Sorties | Solde |
 | --- | --- | --- | --- |
@@ -437,10 +427,8 @@ Le programme 161- Sécurité civile, ne fait l’objet que de modifications de p
 
 Les crédits ouverts en loi de finances initiale étaient, à périmètre constant25, stables en autorisations d’engagement et en légère croissance en crédits de paiement.
 
-###### Tableau 5. Crédits ouverts par programme en loi de finances initiale
-
 <!-- tableau id=p019-t312 pages=19 -->
-Tableau 5. Crédits ouverts par programme en loi de finances initiale
+- **Titre** : Tableau 5. Crédits ouverts par programme en loi de finances initiale
 
 | En Md€ | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP | Evolution 2015/201426 › AE | Evolution 2015/201426 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -543,10 +531,8 @@ La levée de la réserve a financé une partie des dépenses nécessaires à la 
 <!-- p. 25 -->
 <!-- entete-page: MISSION SÉCURITÉ 25 -->
 
-###### Tableau 6. Evolution 2015 de la réserve de précaution de la mission Sécurités
-
 <!-- tableau id=p025-t174 pages=25 -->
-Tableau 6. Evolution 2015 de la réserve de précaution de la mission Sécurités
+- **Titre** : Tableau 6. Evolution 2015 de la réserve de précaution de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,10 +612,8 @@ Néanmoins, dans le cadre du plan d’économie de 4 Md€ des administrations p
 <!-- p. 29 -->
 <!-- entete-page: MISSION SÉCURITÉ 29 -->
 
-###### Tableau 7. Ouvertures et annulations de crédits de la mission Sécurités
-
 <!-- tableau id=p029-t181 pages=29 -->
-Tableau 7. Ouvertures et annulations de crédits de la mission Sécurités
+- **Titre** : Tableau 7. Ouvertures et annulations de crédits de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -666,10 +650,8 @@ Par ailleurs, le responsable du programme 176- Police nationale, a fait usage de
 
 Au terme de l’exercice 2015, les charges à payer s’établissent à 116 M€, en diminution de 23 % par rapport à 2014. La baisse est particulièrement marquée pour le programme 152- Gendarmerie nationale, pour lequel elles passent de 66,8 M€ à 29,9 M€, celles se rapportant aux dépenses d’investissement de ce programme diminuant de 98%45.
 
-###### Tableau 8. Charges à payer à la clôture de l’exercice
-
 <!-- tableau id=p030-t341 pages=30 -->
-Tableau 8. Charges à payer à la clôture de l’exercice
+- **Titre** : Tableau 8. Charges à payer à la clôture de l’exercice
 
 | En M€ | P 152 | P 176 | P 161 | P 207 | Mission | Rappel 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -713,10 +695,8 @@ Néanmoins, même en présence de schémas d’emplois favorables, renforcés pa
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau 9. Evolution du plafond d’emplois
-
 <!-- tableau id=p032-t223 pages=32 -->
-Tableau 9. Evolution du plafond d’emplois
+- **Titre** : Tableau 9. Evolution du plafond d’emplois
 
 | En ETPT | + | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -744,10 +724,8 @@ Le schéma d’emplois de la mission, fixé en loi de finances initiale à 381 E
 <!-- p. 33 -->
 <!-- entete-page: MISSION SÉCURITÉ 33 -->
 
-###### Tableau 10. Réalisation du schéma d’emplois de la mission
-
 <!-- tableau id=p033-t174 pages=33 -->
-Tableau 10. Réalisation du schéma d’emplois de la mission
+- **Titre** : Tableau 10. Réalisation du schéma d’emplois de la mission
 
 | En ETP | P 152 | P 176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
@@ -764,10 +742,8 @@ Données : Responsables de programme et RAP 2016
 
 Le schéma d’emplois du programme 152- Gendarmerie nationale, après majoration au titre du plan de lutte contre le terrorisme (100 ETP) ainsi que de corrections, notamment d’une sur-exécution de 11 ETP en 2014, s’établissait à 254 ETP.
 
-###### Tableau 11. P152 : Réalisation du schéma d’emplois
-
 <!-- tableau id=p033-t399 pages=33 -->
-Tableau 11. P152 : Réalisation du schéma d’emplois
+- **Titre** : Tableau 11. P152 : Réalisation du schéma d’emplois
 
 | En ETP | Prévisions en LFI | Réalisation | Rappel : schéma d’emplois prévu |
 | --- | --- | --- | --- |
@@ -792,10 +768,8 @@ Les 100 emplois ouverts au titre du plan de lutte contre le terrorisme sont pour
 
 Si la loi de finance initiale pour 2015 prévoyait la création de 243 emplois au sein de la police, le schéma d’emplois, après correction, notamment d’une sur exécution de 96 emplois au titre de 2014 et l’ouverture 400 autres au titre du plan de lutte contre le terrorisme s’établit à 547 ETP. Cette cible est dépassée de six unités.
 
-###### Tableau 12. P176 : Réalisation du schéma d’emplois
-
 <!-- tableau id=p034-t277 pages=34 -->
-Tableau 12. P176 : Réalisation du schéma d’emplois
+- **Titre** : Tableau 12. P176 : Réalisation du schéma d’emplois
 
 | En ETP | Prévisions en LFI | Réalisation | Rappel : schéma d’emplois initial |
 | --- | --- | --- | --- |
@@ -820,10 +794,8 @@ In fine, après correction des sur-exécutions passées, les schémas d’emploi
 
 Ces écarts par rapport au schéma initial majoré sont de près de 7% pour la gendarmerie nationale et de 14% pour la police nationale.
 
-###### Tableau 13. Comparaison des schémas d’emplois prévus et réalisés des programmes 152- Gendarmerie nationale et 176- Police nationale
-
 <!-- tableau id=p035-t226 pages=35 -->
-Tableau 13. Comparaison des schémas d’emplois prévus et réalisés des programmes 152- Gendarmerie nationale et 176- Police nationale
+- **Titre** : Tableau 13. Comparaison des schémas d’emplois prévus et réalisés des programmes 152- Gendarmerie nationale et 176- Police nationale
 
 | En ETP | Prévisions › Schéma LFI | Prévisions › PLAT | Prévisions › Schéma théorique majoré du PLAT | Réalisé › Solde du schéma après corrections | Réalisé › PLAT | Réalisé › Total | Réalisé › Ecart / LFI + PLAT |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,10 +809,8 @@ Tableau : Cour des comptes. Données : LFI et responsables de programme
 
 Le schéma d’emplois du programme 162- Sécurité civile, prévoyait en 2015 une réduction de 24 ETP. Celle-ci est réalisée, notamment à la faveur de sorties définitives supérieures de 30 % à celles programmées.
 
-###### Tableau 14. P161 : Réalisation du schéma d’emplois
-
 <!-- tableau id=p035-t418 pages=35 -->
-Tableau 14. P161 : Réalisation du schéma d’emplois
+- **Titre** : Tableau 14. P161 : Réalisation du schéma d’emplois
 
 | En ETP | Prévisions en LFI | Réalisation |
 | --- | --- | --- |
@@ -863,10 +833,8 @@ Parmi les facteurs de croissance de la masse salariale, le schéma d’emplois e
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau 15. Composantes de l’évolution de la masse salariale de la mission, hors CAS Pensions
-
 <!-- tableau id=p036-t235 pages=36 -->
-Tableau 15. Composantes de l’évolution de la masse salariale de la mission, hors CAS Pensions
+- **Titre** : Tableau 15. Composantes de l’évolution de la masse salariale de la mission, hors CAS Pensions
 
 | En M€ | P 152 | P 176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
@@ -931,10 +899,8 @@ Ces dépenses, qui s’élèvent à 2,08 Md€ (en CP), représentent la plus gr
 <!-- p. 39 -->
 <!-- entete-page: MISSION SÉCURITÉ 39 -->
 
-###### Tableau 16. Suivi de l’exécution des dépenses hors titre 2 du PLAT
-
 <!-- tableau id=p039-t174 pages=39 -->
-Tableau 16. Suivi de l’exécution des dépenses hors titre 2 du PLAT
+- **Titre** : Tableau 16. Suivi de l’exécution des dépenses hors titre 2 du PLAT
 
 | En M€ | P 152 › AE | P 152 › CP |  | P 176 › AE | P 176 › CP | Mission (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -959,10 +925,8 @@ Au sein de la mission, la situation n’est pas homogène, trois des programmes 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau 17. Exécution des crédits de fonctionnement
-
 <!-- tableau id=p040-t194 pages=40 -->
-Tableau 17. Exécution des crédits de fonctionnement
+- **Titre** : Tableau 17. Exécution des crédits de fonctionnement
 
 | En CP et en M€ | LFI 2015 | Exécution 2015 | Exécution hors PLAT | Exécution 2014 |
 | --- | --- | --- | --- | --- |
@@ -980,10 +944,8 @@ Les baisses les plus significatives sont liées à celles des cours du pétrole 
 <!-- p. 41 -->
 <!-- entete-page: MISSION SÉCURITÉ 41 -->
 
-###### Tableau 18. Dépenses de fonctionnement en diminution
-
 <!-- tableau id=p041-t174 pages=41 -->
-Tableau 18. Dépenses de fonctionnement en diminution
+- **Titre** : Tableau 18. Dépenses de fonctionnement en diminution
 
 | En CP et en M€ | Nature | Montant 2014 | Montant 2015 | Variation |
 | --- | --- | --- | --- | --- |
@@ -1005,10 +967,8 @@ Données : CHORUS
 
 Parmi les dépenses qui augmentent, certaines ne semblent toutefois pas directement dues à la croissance de l’activité opérationnelle en 2015.
 
-###### Tableau 19. Dépenses de fonctionnement en augmentation
-
 <!-- tableau id=p041-t468 pages=41 -->
-Tableau 19. Dépenses de fonctionnement en augmentation
+- **Titre** : Tableau 19. Dépenses de fonctionnement en augmentation
 
 | En CP et en M€ | Nature | Montant 2014 | Montant 2015 | Variation |
 | --- | --- | --- | --- | --- |
@@ -1027,10 +987,8 @@ Les crédits, hors crédits de rémunération, attribués au titre du plan renfo
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau 20. Exécution des crédits hors titre 2 du PLAT (en CP)
-
 <!-- tableau id=p042-t247 pages=42 -->
-Tableau 20. Exécution des crédits hors titre 2 du PLAT (en CP)
+- **Titre** : Tableau 20. Exécution des crédits hors titre 2 du PLAT (en CP)
 
 | En CP en M€ | P 152 | P 176 |
 | --- | --- | --- |
@@ -1077,10 +1035,8 @@ Données : responsables de programme
 
 Au total, l’exécution budgétaire du PLAT peut être restituée de la manière suivante.
 
-###### Tableau 22. Financement et exécution du plan de lutte contre le terrorisme par les programmes 152- Gendarmerie nationale et 176- Police nationale
-
 <!-- tableau id=p043-t462 pages=43 -->
-Tableau 22. Financement et exécution du plan de lutte contre le terrorisme par les programmes 152- Gendarmerie nationale et 176- Police nationale
+- **Titre** : Tableau 22. Financement et exécution du plan de lutte contre le terrorisme par les programmes 152- Gendarmerie nationale et 176- Police nationale
 
 | En M€ | Crédits ouverts par DA › AE=CP | Dégel de la réserve › AE=CP | Total du financement du PLAT › AE=CP | Exécution au titre du PLAT › AE | Exécution au titre du PLAT › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1103,10 +1059,8 @@ L’absence de communication, par la police nationale, du montant des crédits d
 
 La mise en perspective des crédits supplémentaires attribués par le décret d’avance du 9 avril 2015, des annulations supportées par les programmes ainsi que des crédits exécutés au titre du PLAT montre, au moins pour les dépenses autres que celles de rémunération, qu’une part importante du plan a été financée par les ressources propres des programmes, prélevées, notamment, sur les crédits mis en réserve.
 
-###### Tableau 23. Incidence réelle du PLAT pour les programmes 152- Gendarmerie nationale et 176- Police nationale
-
 <!-- tableau id=p044-t376 pages=44 -->
-Tableau 23. Incidence réelle du PLAT pour les programmes 152- Gendarmerie nationale et 176- Police nationale
+- **Titre** : Tableau 23. Incidence réelle du PLAT pour les programmes 152- Gendarmerie nationale et 176- Police nationale
 
 | Titre 2 | Croissance des emplois prévue en LFI58 | Augmentation effective des emplois59 | Ecart en ETP | Variation des crédits disponibles60 | Crédits PLAT ouverts, nets des annulations61 |
 | --- | --- | --- | --- | --- | --- |
@@ -1130,10 +1084,8 @@ En loi de finances initiale, les crédits d’intervention ouverts au profit de 
 
 En exécution, ces dépenses représentent un peu moins de 7%, soit 176,4 M€, de l’exécution des crédits hors titre 2 de la mission. Elles sont majoritairement supportées par le programme 161- Sécurité civile (pour 103,4 M€ en CP). L’exécution, hors incidence du PLAT, est inférieure aux crédits ouverts en loi de finances initiale ainsi qu’à l’exécution de 2014.
 
-###### Tableau 24. Exécution des crédits d’intervention de la mission
-
 <!-- tableau id=p045-t315 pages=45 -->
-Tableau 24. Exécution des crédits d’intervention de la mission
+- **Titre** : Tableau 24. Exécution des crédits d’intervention de la mission
 
 | En CP en M€ | Exécution 2015 | Exécution 2015 hors PLAT | LFI pour 2015 | Exécution 2014 |
 | --- | --- | --- | --- | --- |
@@ -1174,10 +1126,8 @@ Les engagements s’élèvent à 322,3 M€ et les crédits exécutés à 290,9 
 
 Les taux d’exécution progressent65. Ils s’établissent à plus de 90% des autorisations d’engagement ouvertes en loi de finances initiale et à 80 % des crédits de paiement. L’exécution augmente de 60 % en autorisations d’engagement et de 14 % en crédits de paiement par rapport à 2014, sous l’effet de la poursuite de projets informatiques ou immobiliers d’ampleur ainsi que du PLAT.
 
-###### Tableau 25. Exécution des crédits d’investissement
-
 <!-- tableau id=p047-t310 pages=47 -->
-Tableau 25. Exécution des crédits d’investissement
+- **Titre** : Tableau 25. Exécution des crédits d’investissement
 
 | En M€ | Exécution 2014 › AE | Exécution 2014 › CP | LFI › AE | LFI › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1208,10 +1158,8 @@ Les crédits ouverts en titre 5 en loi de finances initiale au profit du program
 <!-- p. 49 -->
 <!-- entete-page: MISSION SÉCURITÉ 49 -->
 
-###### Tableau 26. P152 : Exécution des dépenses d’investissement
-
 <!-- tableau id=p049-t174 pages=49 -->
-Tableau 26. P152 : Exécution des dépenses d’investissement
+- **Titre** : Tableau 26. P152 : Exécution des dépenses d’investissement
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -1229,7 +1177,7 @@ Le taux d’exécution s’établit à près de 80 % en autorisations d’engage
 La fraction la plus importante (45,6 % des CP) des crédits exécutés est affectée au parc automobile, permettant d’en atténuer légèrement le vieillissement : 2 095 véhicules, représentant 8% de la flotte ont été acquis dans le cadre du PLAT. Les crédits immobiliers sont affectés, conformément au plan d’urgence pour 2015-2017, à la rénovation de logements ainsi qu’à des opérations de mise aux normes ou de réhabilitation de casernes, comme celle de Melun. En raison de retards dans la passation de marchés de travaux, deux opérations significatives (pour 2,2 M€) sises à Fort-de-France et à Colmar sont reportées sur 2016.
 
 <!-- tableau id=p049-t465 pages=49 -->
-Tableau 27. P152 : Répartition des dépenses d’investissement
+- **Titre** : Tableau 27. P152 : Répartition des dépenses d’investissement
 
 | En M€ | AE | CP | % (en CP) |
 | --- | --- | --- | --- |
@@ -1252,10 +1200,8 @@ Les crédits d’investissement ouverts en loi de finances initiale au profit du
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau 28. P176 : Exécution des dépenses d’investissement
-
 <!-- tableau id=p050-t247 pages=50 -->
-Tableau 28. P176 : Exécution des dépenses d’investissement
+- **Titre** : Tableau 28. P176 : Exécution des dépenses d’investissement
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -1275,10 +1221,8 @@ Des opérations immobilières d’ampleur comme la restructuration du cantonneme
 <!-- p. 51 -->
 <!-- entete-page: MISSION SÉCURITÉ 51 -->
 
-###### Tableau 29. P176 : Répartition des dépenses d’investissement
-
 <!-- tableau id=p051-t174 pages=51 -->
-Tableau 29. P176 : Répartition des dépenses d’investissement
+- **Titre** : Tableau 29. P176 : Répartition des dépenses d’investissement
 
 | En M€ | AE | CP | % (en CP) |
 | --- | --- | --- | --- |
@@ -1296,10 +1240,8 @@ Données : CHORUS
 
 Le programme 161- Sécurité civile, a été doté en loi de finances initiale de crédits d’investissement en hausse par rapport à 2014. La progression est de 35% pour les autorisations d’engagement et de 9% pour les crédits de paiement. Les crédits disponibles sont majorés de reports, notamment d’AENE, significatifs. Les taux d’exécution des crédits ouverts en loi de finances progressent par rapport à 201472, même si celui des crédits de paiement reste d’un niveau insuffisant.
 
-###### Tableau 30. P161 : Exécution des dépenses d’investissement
-
 <!-- tableau id=p051-t457 pages=51 -->
-Tableau 30. P161 : Exécution des dépenses d’investissement
+- **Titre** : Tableau 30. P161 : Exécution des dépenses d’investissement
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -1320,10 +1262,8 @@ Les travaux immobiliers des centres de déminage, dont l’urgence était avér�
 
 Enfin, le projet de déménagement de la base aérienne de la sécurité civile (BASC) de Marignane à Nîmes (13,2 M€ engagés en 2015) affiche d’ores et déjà, à l’échéance 2018, un dépassement de 1,4 M€ des coûts immobiliers, initialement évalués à 16,8 M€. En raison de ce montant, inférieur au seuil de 20 M€ hors taxes prévu par le décret n°2013-1211, le projet n’a pas fait l’objet d’une déclaration auprès du commissariat général à l’investissement.
 
-###### Tableau 31. P161 : Répartition des dépenses d’investissement
-
 <!-- tableau id=p052-t283 pages=52 -->
-Tableau 31. P161 : Répartition des dépenses d’investissement
+- **Titre** : Tableau 31. P161 : Répartition des dépenses d’investissement
 
 | En M€ | AE | CP | % (en CP) |
 | --- | --- | --- | --- |
@@ -1341,10 +1281,8 @@ Données : CHORUS
 
 Les dépenses d’investissement de ce programme sont, pour leur majorité, affectées à la construction et à l’entretien des centres d’examen du permis de conduire et de leurs pistes.
 
-###### Tableau 32. P207 : Répartition des dépenses d’investissement
-
 <!-- tableau id=p052-t495 pages=52 -->
-Tableau 32. P207 : Répartition des dépenses d’investissement
+- **Titre** : Tableau 32. P207 : Répartition des dépenses d’investissement
 
 | En M€ | AE | CP | % (en CP) |
 | --- | --- | --- | --- |
@@ -1364,10 +1302,8 @@ Deux opérateurs, l’école nationale supérieure de police (ENSP) et l’insti
 
 Parmi ces organismes, l’ENSP et l’ENSOSP sont soumis à un plafond d’emplois74. Ceux-ci sont respectés. Les effectifs de l’INPS, en croissance par rapport à 201475, ainsi que la masse salariale correspondante sont supportés par le programme 176- Police nationale.
 
-###### Tableau 33. Exécution des plafonds d’emplois
-
 <!-- tableau id=p053-t346 pages=53 -->
-Tableau 33. Exécution des plafonds d’emplois
+- **Titre** : Tableau 33. Exécution des plafonds d’emplois
 
 | En ETPT | Exécution 2014 | Plafond 2015 | Exécution 2015 |
 | --- | --- | --- | --- |
@@ -1379,10 +1315,8 @@ Données : responsables de programmes
 
 Le budget alloué à ces organismes diminue de 6 % par rapport à 2014, de 38,9 M€ à 36,6 M€.
 
-###### Tableau 34. Subventions attribuées
-
 <!-- tableau id=p053-t462 pages=53 -->
-Tableau 34. Subventions attribuées
+- **Titre** : Tableau 34. Subventions attribuées
 
 | En M€ | 2014 | 2015 |
 | --- | --- | --- |
@@ -1413,10 +1347,8 @@ Ce montant a progressé de près de 40% depuis 2013, essentiellement sous l’ef
 <!-- p. 55 -->
 <!-- entete-page: MISSION SÉCURITÉ 55 -->
 
-###### Tableau 35. Evolution des dépenses fiscales de la mission Sécurités
-
 <!-- tableau id=p055-t174 pages=55 -->
-Tableau 35. Evolution des dépenses fiscales de la mission Sécurités
+- **Titre** : Tableau 35. Evolution des dépenses fiscales de la mission Sécurités
 
 |  | Nature | N° de dépense | Fondement | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1425,9 +1357,9 @@ Tableau 35. Evolution des dépenses fiscales de la mission Sécurités
 | P152 | Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | 120 127 | CGI art. 81-17° | 30 M€ | 34 M€ | 41M€ |
 | P161 | Exonération d’impôt sur les revenus des vacations et des avantages retraites servies aux sapeurs-pompiers volontaires | 120 123 | CGI art 81-29 | 45 M€ | 50 M€ | 53 M€ |
 | Total |  |  |  | 75 M€ | 84 M€ | 93 M€ |
-<!-- /tableau -->
 
-Source : Projets annuels de performances 2013 à 2015 de la mission Sécurités
+- **Source** : Projets annuels de performances 2013 à 2015 de la mission Sécurités
+<!-- /tableau -->
 
 La dépense fiscale constituée par l’exonération d’impôt sur les revenus des indemnités versées aux réservistes de la gendarmerie nationale appelle deux observations.
 
@@ -1457,10 +1389,8 @@ Enfin, si l’exonération des cotisations sociales des indemnités et des avant
 
 A l’occasion de l’examen de l’exécution budgétaire 2014, la Cour avait appelé l’attention sur les écarts pouvant exister entre les états de référence de comptabilité budgétaire issus de l’application CHORUS et les données de pilotage restituées par les responsables de programme, dans le cadre de l’élaboration de la NEB. Des différences perdurent, notamment dans la comptabilisation des dépenses d’investissement et de fonctionnement.
 
-###### Tableau 36. Ecarts entre les données CHORUS et les données du programme 152- Gendarmerie nationale
-
 <!-- tableau id=p057-t356 pages=57 -->
-Tableau 36. Ecarts entre les données CHORUS et les données du programme 152- Gendarmerie nationale
+- **Titre** : Tableau 36. Ecarts entre les données CHORUS et les données du programme 152- Gendarmerie nationale
 
 | En M€ | + |  | Programme 152- Gendarmerie nationale › AE | Programme 152- Gendarmerie nationale | Programme 152- Gendarmerie nationale › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1498,10 +1428,8 @@ Les restes à payer de la mission progressent de près de 17 % par rapport à 20
 
 (210 M€ en AE). Corrigée de ce montant, la progression n’est que de 1,8%.
 
-###### Tableau 37. Restes à payer en fin d’exercice
-
 <!-- tableau id=p059-t204 pages=59 -->
-Tableau 37. Restes à payer en fin d’exercice
+- **Titre** : Tableau 37. Restes à payer en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -1514,10 +1442,8 @@ Données : CBCM ministère de l’intérieur et CBCM MEDDE
 
 Le montant des autorisations d’engagement affectées non engagées (AENE) de la mission diminue de près de 19% pour s’établir à 119 M€.
 
-###### Tableau 38. Montant des AENE en fin d’exercice
-
 <!-- tableau id=p059-t336 pages=59 -->
-Tableau 38. Montant des AENE en fin d’exercice
+- **Titre** : Tableau 38. Montant des AENE en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -1549,10 +1475,8 @@ Dans le cadre de la rationalisation du suivi de la performance, le nombre d’in
 <!-- p. 61 -->
 <!-- entete-page: MISSION SÉCURITÉ 61 -->
 
-###### Tableau 39. Evolution de la maquette de performance de la mission Sécurités entre 2014 et 2015
-
 <!-- tableau id=p061-t186 pages=61 -->
-Tableau 39. Evolution de la maquette de performance de la mission Sécurités entre 2014 et 2015
+- **Titre** : Tableau 39. Evolution de la maquette de performance de la mission Sécurités entre 2014 et 2015
 
 |  |  | P 152 | P 176 | P 161 | P 207 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1575,10 +1499,8 @@ Ainsi, si le nombre de crimes ou délits en matière d’atteinte aux biens cons
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### Tableau 40. Indicateurs représentatifs de la mission en progrès
-
 <!-- tableau id=p062-t194 pages=62 -->
-Tableau 40. Indicateurs représentatifs de la mission en progrès
+- **Titre** : Tableau 40. Indicateurs représentatifs de la mission en progrès
 
 | Prog. | N° | Nature |  | Réalisé en 2014 |  | Objectif › 2015 |  | Réalisé en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1602,10 +1524,8 @@ Les événements de 2015 ont même pu avoir une incidence négative non anticip�
 <!-- p. 63 -->
 <!-- entete-page: MISSION SÉCURITÉ 63 -->
 
-###### Tableau 41. Indicateurs représentatifs de la mission dont l’objectif n’est pas atteint
-
 <!-- tableau id=p063-t186 pages=63 -->
-Tableau 41. Indicateurs représentatifs de la mission dont l’objectif n’est pas atteint
+- **Titre** : Tableau 41. Indicateurs représentatifs de la mission dont l’objectif n’est pas atteint
 
 | Prog. | N° | Nature |  | Réalisé en 2014 |  | Objectif › 2015 |  | Réalisé en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,10 +1619,8 @@ A l’issue de l’examen des conditions d’exécution du budget 2015 de la mis
 
 <!-- p. 69 -->
 
-###### Evolution 2013 -2015 de l’exécution de la mission Sécurités par programme et par titre
-
 <!-- tableau id=p069-t111 pages=69-70 -->
-Evolution 2013 -2015 de l’exécution de la mission Sécurités par programme et par titre
+- **Titre** : Evolution 2013 -2015 de l’exécution de la mission Sécurités par programme et par titre
 
 | En € | + | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | Exécution 2015 › AE | Exécution 2015 › CP | Montants ouverts en LFI › AE | Montants ouverts en LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1751,10 +1669,8 @@ Evolution 2013 -2015 de l’exécution de la mission Sécurités par programme e
 
 <!-- p. 71 -->
 
-###### EXECUTION DU PLAT PAR TITRE POUR LES PROGRAMMES 152- GENDARMERIE NATIONALE et 176- POLICE NATIONALE
-
 <!-- tableau id=p071-t112 pages=71 -->
-EXECUTION DU PLAT PAR TITRE POUR LES PROGRAMMES 152- GENDARMERIE NATIONALE et 176- POLICE NATIONALE
+- **Titre** : EXECUTION DU PLAT PAR TITRE POUR LES PROGRAMMES 152- GENDARMERIE NATIONALE et 176- POLICE NATIONALE
 
 | En M€ | P 152 › AE | P 152 › CP | P 176 › AE | P 176 › CP | Commentaires |
 | --- | --- | --- | --- | --- | --- |

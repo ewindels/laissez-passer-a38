@@ -151,10 +151,8 @@ Recommandation n°1 (recommandation réitérée) : « Mettre à profit la créat
 <!-- p. 11 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 11 -->
 
-## Sommaire
-
 <!-- tableau id=p011-t213 pages=11 -->
-Sommaire
+- **Titre** : Sommaire
 
 |  |  |
 | --- | --- |
@@ -200,10 +198,8 @@ Cette évolution est marquée par une hausse en CP du programme 105 (+ 0,25 %).e
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Les masses budgétaires de la mission (M€)
-
 <!-- tableau id=p014-t230 pages=14 -->
-Tableau n° 1 : Les masses budgétaires de la mission (M€)
+- **Titre** : Tableau n° 1 : Les masses budgétaires de la mission (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
@@ -731,18 +727,16 @@ Pour le programme 185, le socle d’exécution 2019 à hauteur de 63,78 M€ HCA
 
 •Un plafond d’emploi en diminution
 
-###### Plafond d’emplois et exécution (en ETPT pour la mission)
-
 <!-- tableau id=p042-t520 pages=42 -->
-Plafond d’emplois et exécution (en ETPT pour la mission)
+- **Titre** : Plafond d’emplois et exécution (en ETPT pour la mission)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d’emplois de la mission (LFI+ LFR + mouvements en gestion) | 12 143 | 12 046 | 12 016 | 11 888 | 12 115 | 12 088 |
 | Emplois de la mission exécutés | 11 946 | 11 902 | 11 920 | 11 851 | 12 076 | 12 018 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le plafond d’emplois de la mission Action extérieure de l’État, prévu en LFI et LFR à 12 088 ETPT, s’établit in fine à 12 018 ETPT en 2020 contre 12 076 ETPT réalisés en 2019, soit une baisse de 58 ETPT après une hausse de 225 ETPT en 2019 par rapport à 2018. Le programme 105 voit son exécution augmenter de 6 ETPT en 2020, alors que les programmes 151 (- 51 ETPT) et 185 (- 13 ETPT) diminuent.
 
@@ -780,10 +774,8 @@ Pour 2020, le schéma d’emplois fixé par la loi de finances initiale (- 81 ET
 
 Toutes catégories d’emploi confondues, la mise en œuvre du schéma d’emplois a été respectée, en tenant compte de vacances de postes. Hors transferts, l’exécution du schéma d’emplois est en effet la suivante :
 
-###### Exécution du schéma d’emploi
-
 <!-- tableau id=p044-t286 pages=44 -->
-Exécution du schéma d’emploi
+- **Titre** : Exécution du schéma d’emploi
 
 | Catégories d'emplois | Schéma d'emplois 2020 en ETP prévu en PLF (hors créations PFUE) | Exécution du schéma d'emplois 2020 en ETP |
 | --- | --- | --- |
@@ -793,9 +785,9 @@ Exécution du schéma d’emploi
 | G4 - Militaires | -4 | -4 |
 | G5 - ADL | -30 | -25 |
 | Total | -81 | -51 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->
 
 Les écarts au schéma d’emplois constatés par catégorie s’expliquent de la façon suivante :
 
@@ -828,10 +820,8 @@ L’impact du schéma d’emplois inscrit dans le cadre de la réforme des rése
 
 ###### 1.3.4.2 Une exécution du titre 3 en hausse malgré une budgétisation initiale en baisse
 
-###### Crédits du titre 3
-
 <!-- tableau id=p045-t644 pages=45-46 -->
-Crédits du titre 3
+- **Titre** : Crédits du titre 3
 
 | Titre 3 (CP) | LFI 2019 | exécution 2019 | LFI 2020 | exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -1003,18 +993,16 @@ Les dépenses d’investissement représentent 2,6 % du montant LFI 2020 (48,9 M
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
 
-###### Dépenses d’investissement de la mission AEE
-
 <!-- tableau id=p054-t241 pages=54 -->
-Dépenses d’investissement de la mission AEE
+- **Titre** : Dépenses d’investissement de la mission AEE
 
 | En M€ | LFI 2019 | Exéc. 2019 | LFI 2019 format 2020 | Exéc. 2019 format 2020 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Investissements (AE) | 46,09 | 30,27 | 46,09 | 30,27 | 48,93 | 33,96 |
 | Investissements (CP) | 46,09 | 35,40 | 46,09 | 35,40 | 48,93 | 35,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses d’investissement sur le programme 105 se décomposent comme suit :
 
@@ -1522,10 +1510,8 @@ Le MEAE n’a pas apporté d’éléments sur ce point. Une relance a été fait
 <!-- p. 83 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 83 -->
 
-#### Annexe 2. Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p083-t206 pages=83 -->
-Annexe 2. Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe 2. Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | f | Recommandation | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -1544,7 +1530,7 @@ Le remboursement attendu entre 2021 et 2025 de l’avance au CAS 723 Créations 
 #### Annexe 3. Exécution de la mission
 
 <!-- tableau id=p085-t234 pages=85 -->
-1-Exécution générale de la mission
+- **Titre** : 1-Exécution générale de la mission
 
 | En M€ |  | Programme 105 | Programme 105 › AE | Programme 105 | Programme 105 › CP | Programme 151 | Programme 151 › AE | Programme 151 | Programme 151 › CP | Programme 185 | Programme 185 › AE | Programme 185 | Programme 185 › CP | Total mission | Total mission › AE | Total mission | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1575,17 +1561,15 @@ Le remboursement attendu entre 2021 et 2025 de l’avance au CAS 723 Créations 
 | › Crédits disponibles | 1 835,6 | 1 821,6 | 403,3 | 403,8 | 764,8 | 764,9 | 3 003,7 | 2 990,3 |
 | › Crédits consommés | 1 778,6 | 1 784,9 | 398,5 | 398,5 | 757,5 | 757,6 | 2 934,0 | 2 941,0 |
 | Taux de consommation ( En %) | 96,9 % | 98,0 % | 98,8% | 98,7% | 99,0% | 99,1% | 97,7% | 98,4% |
-<!-- /tableau -->
 
-Source : données MEAE et Chorus, présentation Cour
+- **Source** : données MEAE et Chorus, présentation Cour
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 87 -->
 
-###### Exécution par titre
-
 <!-- tableau id=p087-t187 pages=87 -->
-Exécution par titre
+- **Titre** : Exécution par titre
 
 | Mission AEE › En M€ |  | T2 › AE | CP | T3 › AE | CP | T5 › AE | CP | T6 › AE | CP | T7 › AE | CP | TOTAL › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1609,17 +1593,15 @@ Exécution par titre
 | P347 | 2019 | 0 | 0 | 16,44 | 16,44 | 0 | 0 | 0,17 | 0,17 | 0 | 0 | 16,62 | 16,61 |
 | + | 2020 |  |  |  |  |  |  |  |  |  |  |  |  |
 | Total mission 2020 |  | 980,68 | 980,68 | 882,17 | 885,68 | 33,96 | 35,51 | 1 036,95 | 1 038,86 | 0,24 | 0,27 | 2 934,01 | 2 941,00 |
-<!-- /tableau -->
 
-Source : données MEAE et Chorus, présentation Cour
+- **Source** : données MEAE et Chorus, présentation Cour
+<!-- /tableau -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
 
-###### Exécution par action et sous-action en hors titre 2
-
 <!-- tableau id=p088-t220 pages=88-90 -->
-Exécution par action et sous-action en hors titre 2
+- **Titre** : Exécution par action et sous-action en hors titre 2
 
 | Mission AEE HT2 › En M€ | Exécuté 2019 › AE | CP | Exécuté 2020 › AE | CP | Evolution exécution › AE | Evolution exécution › CP | Evolution exécution en % › AE | Evolution exécution en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1726,7 +1708,7 @@ Source : données MEAE et Chorus, présentation Cour
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 91 -->
 
 <!-- tableau id=p091-t190 pages=91 -->
-4- Taux d’exécution des crédits disponibles
+- **Titre** : 4- Taux d’exécution des crédits disponibles
 
 | M€ | + | Gestion 2019 › Crédits disponibles | Gestion 2019 › Crédits consommés | Gestion 2019 › Conso/crédits disponibles. | Gestion 2020 › Crédits disponibles | Gestion 2020 › Crédits consommés | Gestion 2020 › Conso/crédits disponibles. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1740,9 +1722,9 @@ Source : données MEAE et Chorus, présentation Cour
 | › | CP | 17,6 | 16,6 | 94,3 % |  |  |  |
 | Total mission | AE | 2 858,8 | 2 819,0 | 98,6 % | 3 003,7 | 2 934,0 | 97,7% |
 | › | CP | 2 854,4 | 2 819,0 | 98,8 % | 2 990,3 | 2 941,0 | 98,3% |
-<!-- /tableau -->
 
-Source : données MEAE et Chorus, présentation Cour
+- **Source** : données MEAE et Chorus, présentation Cour
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
@@ -1780,10 +1762,8 @@ Le rattachement de crédits de fonds de concours et attributions de produits sur
 
 ###### Un arrêté paru dans le JO du 13/01/2021 portant ouverture des crédits ADP et FDC 2020 (P105 : 5,9 M€ ; P185 : 56 K€) fera l’objet d’un report en 2021.
 
-###### La liste des fonds de concours et attributions de produits figure ci-après :
-
 <!-- tableau id=p093-t247 pages=93 -->
-La liste des fonds de concours et attributions de produits figure ci-après :
+- **Titre** : La liste des fonds de concours et attributions de produits figure ci-après :
 
 | Programme | Numéro | LIBELLE FDC | Titre | Taux de restitution |
 | --- | --- | --- | --- | --- |
@@ -1836,20 +1816,16 @@ Trois virements d’un montant total de 20 344 585 € en AE et 21 434 710 € e
 
 ###### Du P185 vers P209 = 12 054 834 € en AE et 12 054 834 € en CP
 
-###### Transferts entrants (T2) :
-
 <!-- tableau id=p095-t229 pages=95 -->
-Transferts entrants (T2) :
+- **Titre** : Transferts entrants (T2) :
 
 | prog. sortant | ministère | prog. entrant | ministère | objet | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 212 | Armées | 105 | Affaires étrangères | SLT - Rémunération de personnels (ADL) à l'étranger | 457 383 | 457 383 |
 <!-- /tableau -->
 
-###### Transferts entrants (HT2) :
-
 <!-- tableau id=p095-t362 pages=95-96 -->
-Transferts entrants (HT2) :
+- **Titre** : Transferts entrants (HT2) :
 
 | prog. sortant | ministère | prog. entrant | ministère | objet | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1873,10 +1849,8 @@ Transferts entrants (HT2) :
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-###### Transfert sortants (HT2) :
-
 <!-- tableau id=p096-t293 pages=96 -->
-Transfert sortants (HT2) :
+- **Titre** : Transfert sortants (HT2) :
 
 | prog. sortant | ministère | prog. entrant | ministèr e | objet | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1884,10 +1858,8 @@ Transfert sortants (HT2) :
 | 105 | Affaires étrangères | 224 | Culture | Convention MAC et VITAM (Archivage numérique) | -266 000 | -244 000 |
 <!-- /tableau -->
 
-###### Crédits annulés et ouverts en LFR :
-
 <!-- tableau id=p096-t485 pages=96 -->
-Crédits annulés et ouverts en LFR :
+- **Titre** : Crédits annulés et ouverts en LFR :
 
 | Programme | Sources | AE ouvertes | CP ouverts | AE annulées | CP annulés |
 | --- | --- | --- | --- | --- | --- |
@@ -1919,7 +1891,7 @@ Source : MEAE.
 #### Annexe 6. Contributions NUOI environnement
 
 <!-- tableau id=p098-t226 pages=98-99 -->
-2020-2022
+- **Titre** : 2020-2022
 
 |  |  | LFI 2020 | Exécution 2020 (1) | LFI 2021 | PLF 2022 (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -1956,7 +1928,7 @@ Source : MEAE.
 | › Total des contributions internationales inscrites sur le P.105 (hors OMP) |  | 413 950 664 € | 403 659 309 € | 423 977 299 € | 423 828 144 € |
 | ›› Part des dépenses environnement |  | 4,38% | 4,36% | 4,22% | 4,33% |
 
-(1) Données produites sous réserve de vérification des imputations dans le cadre des travaux sur le RAP
+- **Note** : (1) Données produites sous réserve de vérification des imputations dans le cadre des travaux sur le RAP
 <!-- /tableau -->
 
 <!-- p. 99 -->

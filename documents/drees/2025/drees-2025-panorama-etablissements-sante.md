@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: La DREES fait partie du Service statistique public piloté par l’Insee. -->
 
 ###### PANORAMAS DE LA DREES SANTÉ
 
@@ -142,7 +141,6 @@ Les fichiers supplémentaires en ligne correspondent à des statistiques ne fais
 
 <!-- p. 9 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 8 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Fin 2023, le secteur hospitalier français compte 2 965 établissements de santé : 1 330 hôpitaux publics, 978 cliniques privées et 657 établissements privés à but non lucratif. Sur l’année, l’activité d’hospitalisation partielle croît fortement (+8,6 % de journées) et l’hospitalisation complète plus modérément (+0,8 % de séjours). Les 685 structures des urgences ont traité 20,8 millions de passages en 2023 (-3,4 % par rapport à 2022). En 2023, la situation financière des hôpitaux publics se dégrade de nouveau très fortement avec un déficit de 2,4 milliards d’euros, alors que celle des cliniques privées à but lucratif reste bénéficiaire, avec un résultat net de 362 millions d’euros. Les effectifs salariés hospitaliers augmentent de 1,9 % dans les hôpitaux publics après avoir reculé de 0,8 % en 2022 ; ils augmentent de 2,3 % dans les établissements privés, après avoir été stables l’année précédente.
 
@@ -158,7 +156,6 @@ Conséquence de réorganisations et de restruc­ turations, le nombre d’entit�
 
 <!-- p. 10 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 9 -->
 
 ###### Les capacités d’hospitalisation complète diminuent régulièrement sur longue période
 
@@ -172,7 +169,6 @@ Entre fin 2022 et fin 2023, le nombre de lits en état d’accueillir des patien
 
 <!-- p. 11 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 10 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Les capacités d’hospitalisation partielle continuent de progresser
 
@@ -190,7 +186,6 @@ En 2023, les établissements de santé ont pris en charge 10,6 millions de séjo
 
 <!-- p. 12 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 11 -->
 
 séjours diminuait (-1,2 %), alors que le nombre de journées augmentait (+1,3 %), en raison d’un allongement de la durée moyenne de séjour (DMS) de 33,0 à 33,8 jours. En psychiatrie, l’acti­ vité d’hospitalisation complète poursuit sa dimi­ nution en 2023 (-0,3 % après -1,4 % en nombre de séjours, et -0,9 % après -1,6 % en nombre de journées). En 2023, le nombre de journées de SLD continue à décroître (-0,7 % en 2023, après
 
@@ -232,7 +227,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médicaux 
 
 <!-- p. 13 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 12 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 La structure des activités des établissements de santé varie selon leur statut juridique, tant en matière de grandes disciplines que de modes de prises en charge. Ces spécificités reflètent celles de la disparité des capacités par discipline et par statut (voir fiche 02, « Les capacités d’accueil en hospitalisation complète et partielle »). Les cli­ niques privées sont particulièrement présentes dans le moyen séjour et le court séjour (notam­ ment en chirurgie), où elles réalisent 49 % des journées d’hospitalisa­tion partielle (voir fiche 10, « MCO : activités et capacités »). Les établisse­ ments privés à but non lucratif sont relativement plus développés dans le moyen séjour (avec 32 % des journées d’hospitalisation partielle). Les hôpi­ taux publics dominent largement l’activité d’hos­ pitalisation complète en MCO (70 % des séjours), notamment en médecine (77 % des séjours) et en psychiatrie (65 % des séjours d’hospitalisation complète et 61 % des journées d’hospitalisation partielle). Enfin, les SLD sont essentiellement pris en charge par les établissements publics (89 % des journées d’hospitalisation complète).
 
@@ -252,7 +246,6 @@ En 2023, le taux d’occupation des lits en hospi­ talisation complète, toutes
 
 <!-- p. 14 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 13 -->
 
 ###### Les établissements publics continuent d’assurer des prises en charge plus complexes
 
@@ -268,7 +261,6 @@ En 2023, 685 structures des urgences géné­ rales ou pédiatriques situées da
 
 <!-- p. 15 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 14 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 De surcroît, elle est plus marquée dans les urgences pédiatriques (-10,6 %) que dans les urgences générales (-2,5 %), en raison poten­ tiellement d’une épidémie de bronchiolite plus intense fin 2022 que fin 2023 et de la baisse des naissances en 2022 et 2023. La médecine d’urgence est prise en charge prin­ cipalement par le secteur public, qui concentre 77 % des services d’urgence en 2023 (et quasi- ment tous ceux avec une autorisation d’ur­ gences pédiatriques), tandis que 18 % d’entre eux dépendent de cliniques privées (14 % des passages) et 5 % d’établissements privés à but non lucratif (5 % des passages). Tous secteurs confondus, 25 % des structures des urgences de France enregistrent 40 000 passages ou plus par an et concentrent 47 % de l’ensemble des passages, tandis que 20 % des structures des urgences reçoivent moins de 15 000 passages par an et traitent 7 % des passages. Aux côtés des structures des urgences hospi­ talières, 100 Samu et 402 structures mobiles d’urgence et de réanimation (SMUR) assurent l’orientation, la prise en charge préhospitalière et le transport des malades. Dans certains ter­ ritoires, en particulier lorsque le délai d’accès à des soins urgents est supérieur à trente minutes, des médecins correspondants du Samu (MCS), médecins de premier recours formés à l’urgence, peuvent intervenir dans l’attente du SMUR, sur demande de la régulation médicale.
 
@@ -288,7 +280,6 @@ Au 31 décembre 2023, 457 maternités sont recensées en France (464 en 2022 et 
 
 <!-- p. 16 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 15 -->
 
 ###### La part des IVG pratiquées hors des structures hospitalières continue de progresser
 
@@ -304,16 +295,13 @@ Au 31 décembre 2023, 1,39 million de salariés sont employés dans le secteur h
 
 <!-- p. 17 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 16 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Les effectifs salariés hospitaliers de personnel non médical s’établissent à 1,22 million fin 2023. Ils comprennent notamment 851 300 salariés de personnel soignant (dont 353 100 de personnel infirmier et 286 400 de personnel aide-soignant) et 368 300 salariés de personnel non soignant (filières administrative, médico-technique, tech­ nique, éducative et sociale).
 
 Aux côtés de ces effectifs salariés, l’activité hospi­ talière est aussi assurée par du personnel médical libéral (non salarié) exerçant en établissements de santé. Le nombre de postes de libéraux en éta­ blissements de santé s’élève à près de 42 600 au 31 décembre 2023, dont 82 % se trouvent dans les cliniques privées8 (voir fiche 05, « Les postes de personnel médical »).
 
-###### Tableau 1 Effectifs salariés au 31 décembre des secteurs hospitaliers public et privé en 2022 et 2023
-
 <!-- tableau id=p017-t201 pages=17 -->
-Tableau 1  Effectifs salariés au 31 décembre des secteurs hospitaliers public et privé en 2022 et 2023
+- **Titre** : Tableau 1  Effectifs salariés au 31 décembre des secteurs hospitaliers public et privé en 2022 et 2023
 
 |  | 2022 | 2023 | Évolution 2013-2023 (en %) | Évolution 2021-2022 (en %) | Évolution 2022-2023 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -353,7 +341,6 @@ FFI : faisant fonction d’internes. Note > Le secteur hospitalier privé compre
 
 <!-- p. 18 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 17 -->
 
 ###### En 2023, les effectifs publics et privés augmentent dans presque toutes les catégories de personnels
 
@@ -367,7 +354,6 @@ Avec 122,1 milliards d’euros de dépenses en 2023, financés à 92,6 % par l�
 
 <!-- p. 19 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 18 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Par ailleurs, les consommations intermédiaires augmentent également en 2023. Cette augmen­ tation est notamment due à la hausse des prix des matières premières, en particulier de l’éner­ gie, dont les effets se manifestent avec retard dans le secteur hospitalier public.
 
@@ -384,7 +370,7 @@ Hôpitaux publics
 4
 
 <!-- tableau id=p019-t462 pages=19 -->
-Cliniques privées
+- **Titre** : Cliniques privées
 
 |  |
 | --- |
@@ -409,7 +395,6 @@ Lecture > En 2023, le déficit global des hôpitaux publics (résultat net néga
 
 <!-- p. 20 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 19 -->
 
 Les dépenses sont estimées à 105,9 milliards d’euros (après 99,4 milliards d’euros en 2022), dont 90,3 % comptabilisés dans le budget princi­ pal9 (95,6 milliards d’euros). La forte progression des dépenses, amorcée depuis la crise sanitaire, se poursuit : +6,6 % en 2023, après +5,1 % en 2022. La progression des charges du budget prin­ cipal s’observe pour tous les titres définis dans la nomenclature budgétaire, notamment pour les dépenses de personnel (+5,0 % en 2023, à 60,8 milliards d’euros), pour les dépenses à carac­ tère médical (+5,3 %, à 21,0 milliards d’euros), et surtout pour les dépenses à caractère hôtelier et général (+34,5 %, à 12,0 milliards d’euros), en raison notamment de l’inflation et de l’aug­ mentation des prix des matières premières. Dans le même temps, les recettes augmentent aussi mais un peu plus modérément (+5,6 %), ce qui explique le creusement du déficit. L’effort d’investissement poursuit sa hausse amorcée en 2021, à la suite des engagements pris lors du Ségur de la santé. Les investissements représentent 5,6 milliards d’euros en 2023 (après 4,9 milliards en 2022), soit 5,4 % des recettes en 2023 (après 5,0 % en 2022) et le plus haut niveau observé depuis 2015 (5,7 %). Le niveau de l’ef­ fort d’investissement est supérieur à celui de la capacité d’autofinancement (CAF), qui repré­ sente les ressources dégagées par l’activité des établissements pour assurer leur financement et leur investissement, avec un écart qui se creuse du fait du repli de la CAF (1,7 % des recettes en 2023, après 2,9 % en 2022 et 4,9 % en 2020, son dernier point haut). Cet écart croissant fait état d’une baisse de la part des investissements financés par les ressources propres de l’établis­ sement (FHF et Banque postale, 2024). Dans le même temps, les dotations aux amortissements (qui constatent comptablement la dépréciation des immobilisations dans le temps) se replient à 6,1 % des recettes. Elles restent supérieures à l’ef­ fort d’investissement, témoignant d’une com­ pensation insuffisante de la dépréciation des immobilisations, mais avec un écart qui se réduit pour la troisième année consécutive. En 2023, l’encours de la dette des hôpitaux publics diminue pour la deuxième année consé­ cutive et s’établit à 30,1 milliards d’euros, après
 
@@ -419,7 +404,6 @@ avoir atteint, en 2021, son plus haut niveau depuis le point de départ des obse
 
 <!-- p. 21 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 20 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 à la hausse, sans pour autant retrouver son niveau d’avant la crise sanitaire. Elle atteint 36,3 % en 2023, après 33,6 % en 2022 et 41,5 % en 2019. En 2023, 32,1 % des établissements n’ont aucun critère de surendettement, une proportion en nette baisse par rapport à 2022 (36,4 %).
 
@@ -433,7 +417,6 @@ financier et exceptionnel12, diminue en 2023 et s’établit à 3,2 % des recet
 
 <!-- p. 22 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 21 -->
 
 Malgré l’évolution contrastée des indicateurs caractérisant le poids de la dette, la propor­ tion de cliniques privées surendettées diminue et atteint 13,9 % en 2023, son plus bas niveau
 
@@ -473,7 +456,6 @@ historique. Le pourcentage d’établissements sans aucun critère de surendette
 
 <!-- p. 27 -->
 <!-- entete-page: Les grandes catégories -->
-<!-- pied-page: 26 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### d’établissements de santé 01
 
@@ -493,7 +475,6 @@ nouveau mode de coopération à l’échelle d’un territoire entre les entité
 
 <!-- p. 28 -->
 <!-- entete-page: Les grandes catégories d’établissements de santé 01 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 27 -->
 
 Durant cette période, le nombre d’entités privées à but non lucratif, lui, a reculé dans les mêmes proportions (-25 entités et -3,7 % en dix ans), mais de façon irrégulière (-1 entité en 2023 soit -0,2 %, -3 entités en 2022 soit -0,5 %, après -9 entités en 2021 soit -1,3 %).
 
@@ -505,10 +486,8 @@ les plus spécialisés à la population de la région ainsi que les soins couran
 
 ###### leurs spécialisés en psychiatrie (tableau 1). Enfin, les 130 autres établissements publics correspondent majoritairement à des établissements de SLD.
 
-###### Tableau 1 Nombre d’entités et capacités d’hospitalisation des établissements de santé par catégorie d’établissement aux 31 décembre 2013 et 2023
-
 <!-- tableau id=p028-t256 pages=28 -->
-Tableau 1  Nombre d’entités et capacités d’hospitalisation des établissements de santé par catégorie d’établissement aux 31 décembre 2013 et 2023
+- **Titre** : Tableau 1  Nombre d’entités et capacités d’hospitalisation des établissements de santé par catégorie d’établissement aux 31 décembre 2013 et 2023
 
 |  | Entités › 2013 | Entités › 2023 | Nombre de lits › 2013 | Nombre de lits › 2023 | Nombre de places › 2013 | Nombre de places › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -535,7 +514,6 @@ CHR : centre hospitalier régional ; CHU : centre hospitalier universitaire ; CH
 
 <!-- p. 29 -->
 <!-- entete-page: 01 Les grandes catégories d’établissements de santé -->
-<!-- pied-page: 28 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Parmi les structures hospitalières privées, deux types d’établissements cohabitent : les cliniques privées (978 au total) et les établissements privés à but non lucratif (657 au total). Ces derniers comprennent 20 centres de lutte contre le can­ cer (CLCC), 346 établissements de soins de suite et de réadaptation (SSR), ainsi que 291 autres établissements privés à but non lucratif (voir encadré Sources et méthodes, partie Champ).
 
@@ -573,7 +551,6 @@ Note > Les bornes correspondent à une répartition en quartiles. Champ > France
 
 <!-- p. 30 -->
 <!-- entete-page: Les grandes catégories d’établissements de santé 01 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 29 -->
 
 ###### Encadré Sources et méthodes
 
@@ -605,7 +582,6 @@ Le nombre d’établissements indiqué correspond au nombre d’entités géogra
 
 <!-- p. 31 -->
 <!-- entete-page: Les capacités d’accueil -->
-<!-- pied-page: 30 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### en hospitalisation complète et partielle 02
 
@@ -629,7 +605,6 @@ Fin 2023, la capacité d’accueil en hospitalisation complète recule de 4 500
 
 <!-- p. 32 -->
 <!-- entete-page: Les capacités d’accueil en hospitalisation complète et partielle 02 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 31 -->
 
 En 2023, ce repli est principalement porté par les cliniques privées (-1 800 lits, pour une baisse totale de 2 700 lits). En psychiatrie, le nombre de lits diminue de 2,6 % fin 2023 (après -1,7 % en 2022 et -0,9 % par an en moyenne entre 2013 et 2019). Il s’agit de la plus forte baisse enregis­ trée sur la période. La baisse de lits provient ici principalement du secteur public (-1 400 lits, pour une baisse totale de 1 400 lits). Dans les cliniques privées, au contraire, le nombre de lits de psychiatrie augmente (+100). En SMR, le recul du nombre de lits est de 0,2 % en 2023 (après -1,3 % en 2022). La diminution de la capacité dans les hôpitaux publics (-500 lits, pour une baisse totale de 200 lits) contraste avec une progression dans les cliniques privées (+300 lits). La baisse se poursuit également en unités de soins de longue durée (USLD) : -0,9 % en 2023, après -2,2 % en 2022 et -1,2 % en 2021 (contre -0,5 % en moyenne entre 2013 et 2019). Elle est aussi portée par le secteur public, qui représente 89 % des lits de la discipline fin 2023.
 
@@ -693,7 +668,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médicaux 
 
 <!-- p. 33 -->
 <!-- entete-page: 02 Les capacités d’accueil en hospitalisation complète et partielle -->
-<!-- pied-page: 32 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 (+30,5 % en dix ans) [graphique 2]. Après une progression moyenne de 2,5 % par an entre 2013 et 2019, cette dernière atteint 3,0 % entre 2019 et 2023, en dépit du frein temporaire de 2020, dû à la crise sanitaire.
 
@@ -759,7 +733,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médicaux 
 
 <!-- p. 34 -->
 <!-- entete-page: Les capacités d’accueil en hospitalisation complète et partielle 02 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 33 -->
 
 ###### Des disparités départementales persistantes
 
@@ -799,7 +772,6 @@ Note > Les bornes correspondent à une répartition en quartiles. Champ > France
 
 <!-- p. 35 -->
 <!-- entete-page: 02 Les capacités d’accueil en hospitalisation complète et partielle -->
-<!-- pied-page: 34 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Carte 2 Densité de places d’hospitalisation partielle par département au 31 décembre 2023
 
@@ -841,7 +813,6 @@ Durant la crise sanitaire liée à l’épidémie de Covid-19, la collecte de la
 
 <!-- p. 36 -->
 <!-- entete-page: Les capacités d’accueil en hospitalisation complète et partielle 02 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 35 -->
 
 ###### Définitions Les capacités d’accueil sont classées selon l’autorisation de soin rattachée à l’unité d’hospitalisa­ tion à laquelle elles appartiennent :
 
@@ -867,7 +838,6 @@ Durant la crise sanitaire liée à l’épidémie de Covid-19, la collecte de la
 
 <!-- p. 37 -->
 <!-- entete-page: L’activité en hospitalisation -->
-<!-- pied-page: 36 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### 03 complète et partielle
 
@@ -887,7 +857,6 @@ de séjours. En 2023, le nombre de journées est supérieur de 21,5 % à celui 
 
 <!-- p. 38 -->
 <!-- entete-page: L’activité en hospitalisation complète et partielle 03 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 37 -->
 
 il reste inférieur de 16,1 % à son niveau de 2019, tous secteurs confondus. C’est le cas dans les établissements publics et privés à but non lucratif, où il demeure inférieur de respecti­ vement 24,6 % et 13,7 % à son niveau de 2019. En revanche, il est supérieur de 22,4 % dans les cliniques privées.
 
@@ -895,10 +864,8 @@ il reste inférieur de 16,1 % à son niveau de 2019, tous secteurs confondus. C
 
 En 2023, les établissements de santé ont pris en charge 10,6 millions de séjours d’hospitalisation complète (soins de longue durée [SLD] exclus)2 et 105,9 millions de journées (SLD inclus). Depuis une vingtaine d’années, le nombre de séjours
 
-###### Tableau 1 Nombre de journées et de séjours par discipline d’équipement et type d’activité selon le statut de l’établissement en 2023
-
 <!-- tableau id=p038-t195 pages=38 -->
-Tableau 1  Nombre de journées et de séjours par discipline d’équipement et type d’activité selon le statut de l’établissement en 2023
+- **Titre** : Tableau 1  Nombre de journées et de séjours par discipline d’équipement et type d’activité selon le statut de l’établissement en 2023
 
 |  | Établissements privés Établissements publics à but non lucratif › 2023 | Établissements privés Établissements publics à but non lucratif › Évolution 2022-2023 (en %) | Établissements privés Établissements publics à but non lucratif › 2023 | Établissements privés Établissements publics à but non lucratif › Évolution 2022-2023 (en %) | Établissements privés à but lucratif › 2023 | Établissements privés à but lucratif › Évolution 2022-2023 (en %) | Ensemble des établissements › 2023 | Ensemble des établissements › Évolution 2022-2023 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -929,7 +896,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médicaux 
 
 <!-- p. 39 -->
 <!-- entete-page: 03 L’activité en hospitalisation complète et partielle -->
-<!-- pied-page: 38 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 d’hospitalisation complète diminue. Après une relative stabilisation au début des années 2010, ce recul régulier a repris à partir de 2013 (-0,4 % de séjours en moyenne annuelle entre 2013 et 2019) [tableau complémentaire C]. En 2020, le nombre de séjours d’hospitalisation complète a connu un recul sans précédent (-12,4 %), car la crise sanitaire a entraîné la dépro­ grammation de nombreuses hospitalisations pour réduire les risques de contamination. Après un rebond en 2021 (+3,3 %), le nombre de séjours d’hospitalisation complète a diminué en 2022 (-0,9 %), avant une légère hausse en 2023 (+0,8 %). Le nombre de journées d’hospitalisa­ tion complète, pour sa part, a augmenté de 0,5 % en 2023, après plusieurs années de baisse consécutives (-0,4 % en 2022, après -1,0 % en 2021 et -8,4 % en 2020). La hausse du nombre de journées, comme celle du nombre de séjours, sont portées par les établissements privés. En 2023, le nombre de séjours et le nombre de journées sont ainsi en recul de respectivement 9,6 % et 9,3 % par rapport à 2019. Pour l’en­ semble des disciplines, la diminution annuelle moyenne de l’activité d’hospitalisation com­ plète entre 2019 et 2023 est beaucoup plus élevée que celle observée avant la crise sanitaire (entre 2013 et 2019), aussi bien pour les séjours que pour les journées. C’est également le cas pour chacun des statuts des établissements. En MCO, le nombre de séjours d’hospitalisation complète augmente de 0,7 % en 2023 (après -0,9 % en 2022) et celui des journées diminue de 0,2 % (après -0,5 % en 2022). L’activité d’hos­ pitalisation complète est nettement en deçà de son niveau observé avant la crise sanitaire (-8,9 % entre 2019 et 2023, soit -903 000 séjours). En SMR, le nombre de séjours et le nombre de journées progressent en 2023 (respective­ ment +3,1 % et +2,9 %). En 2022, le nombre de séjours diminuait (-1,2 %), alors que le nombre de journées augmentait (+1,3 %), en raison d’un allongement de la durée moyenne de séjour (DMS) de 33,0 jours à 33,8 jours. En psychiatrie, l’activité d’hospitalisation com­ plète poursuit son repli en 2023 (-0,3 % de séjours, après -1,4 % en 2022, et -0,9 % de journées après -1,6 % en 2022). En psychiatrie et en SMR, les cliniques privées se distinguent par une moindre diminution de leur activité d’hospitalisation complète entre 2019 et
 
@@ -943,7 +909,6 @@ En 2023, le taux d’occupation des lits d’hospitali­ sation complète, toute
 
 <!-- p. 40 -->
 <!-- entete-page: L’activité en hospitalisation complète et partielle 03 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 39 -->
 
 hôpitaux publics que dans les établissements privés : 83,3 %, contre 74,5 % dans les établis­ sements privés à but non lucratif et 56,1 % dans les cliniques privées. Dans ces dernières, l’écart pourrait provenir de la moindre part des hospi­ talisations non programmées, donc pouvant se produire le week-end. À l’inverse, en psychiatrie et en SMR, le taux d’occupation est plus élevé dans les cliniques privées. Il s’élève à 92,0 % en psychiatrie et à 88,0 % en SMR, soit respective­ ment 7 points de plus et 9 points de plus que dans le secteur public. Ces écarts pourraient également être liés aux différences de DMS selon le statut.
 
@@ -983,7 +948,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SLD : soins de longue 
 
 <!-- p. 41 -->
 <!-- entete-page: 03 L’activité en hospitalisation complète et partielle -->
-<!-- pied-page: 40 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Carte 1 Nombre de séjours de MCO en hospitalisation complète pour 100 habitants par département en 2023
 
@@ -1051,7 +1015,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médicaux 
 
 <!-- p. 42 -->
 <!-- entete-page: L’activité en hospitalisation complète et partielle 03 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 41 -->
 
 discipline et par statut (voir fiche 02, « Les capa­ cités d’accueil en hospitalisation complète et partielle »). Les cliniques privées sont particuliè­ rement présentes en moyen et en court séjour, notamment en chirurgie, où elles réalisent respectivement 48,8 % et 48,7 % des journées d’hospitalisation partielle (voir fiche 10). Les établissements privés à but non lucratif sont relativement plus développés en moyen séjour
 
@@ -1079,7 +1042,6 @@ Le taux d’occupation en MCO est calculé en rapportant le nombre de journées 
 
 <!-- p. 43 -->
 <!-- entete-page: 03 L’activité en hospitalisation complète et partielle -->
-<!-- pied-page: 42 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Pour en savoir plus
 
@@ -1089,7 +1051,6 @@ Le taux d’occupation en MCO est calculé en rapportant le nombre de journées 
 
 <!-- p. 44 -->
 <!-- entete-page: Les autres prises en charge -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 43 -->
 
 ### 04 hospitalières
 
@@ -1111,7 +1072,6 @@ sur 10 sont dispensées par des établissements privés (40 % par des établiss
 
 <!-- p. 45 -->
 <!-- entete-page: 04 Les autres prises en charge hospitalières -->
-<!-- pied-page: 44 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Par ailleurs, 524 200 personnes ont été transfu­ sées en 2023, selon l’Agence nationale de sécurité du médicament et des produits de santé (ANSM).
 
@@ -1123,10 +1083,8 @@ Le plan Alzheimer 2008-2012 et, dans sa conti­ nuité, le plan 2014-2019 pour l
 
 165 unités de soins palliatifs (USP) sont dénom­ brées en 2023 (après 169 en 2021 et 160 en 2019) [tableau 3 et tableau complémentaire C]. Celles-ci totalisent 2 000 lits fin 2023 (après 2 000 fin 2021, et 1 900 fin 2019). Elles sont pré­ sentes en court et en moyen séjour. Par ailleurs, 5 600 lits identifiés en soins palliatifs sont loca­ lisés hors des USP. Ces capacités sont stables
 
-###### Tableau 1 Nombre de séances selon le statut de l’établissement en 2023
-
 <!-- tableau id=p045-t377 pages=45 -->
-Tableau 1  Nombre de séances selon le statut de l’établissement en 2023
+- **Titre** : Tableau 1  Nombre de séances selon le statut de l’établissement en 2023
 
 | Séances | Établissements publics | Établissements privés à but non lucratif, dont CLCC | dont CLCC | Établissements privés à but lucratif | Ensemble des établissements |
 | --- | --- | --- | --- | --- | --- |
@@ -1144,7 +1102,6 @@ CLCC : centres de lutte contre le cancer. Champ > France (incluant Saint-Martin 
 
 <!-- p. 46 -->
 <!-- entete-page: Les autres prises en charge hospitalières 04 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 45 -->
 
 par rapport aux derniers relevés (5  600 en 2021 et 2019), mais en hausse par rapport à 2017 (5 200 lits). Enfin, 413 équipes mobiles de soins palliatifs (EMSP) rattachées à des établis­ sements de santé3 se déplacent au chevet des malades, auprès des soignants, voire au domi­ cile ou dans d’autres structures (contre 406 en 2021 et 417 en 2019). Elles ont un rôle de conseil et de soutien, mais ne prodiguent pas de soins.
 
@@ -1152,10 +1109,8 @@ par rapport aux derniers relevés (5  600 en 2021 et 2019), mais en hausse par 
 
 En France, 685 structures des urgences géné­ rales ou pédiatriques situées dans 615 établis­ sements de santé ont traité 20,8 millions de passages en 2023 (-3,4 % par rapport à 2022). Ce niveau représente 95 % du nombre de pas­ sages de 2019, mais 111 % de celui de 2013 (voir fiche 19, « La médecine d’urgence »).
 
-###### Tableau 2 Répartition des consultations mémoire selon le statut de l’établissement en 2023
-
 <!-- tableau id=p046-t216 pages=46 -->
-Tableau 2  Répartition des consultations mémoire selon le statut de l’établissement en 2023
+- **Titre** : Tableau 2  Répartition des consultations mémoire selon le statut de l’établissement en 2023
 
 |  | Établissements publics | dont CHR | dont CH | Établissements privés à but non lucratif | Établissements privés à but lucratif | Ensemble des établissements |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1169,10 +1124,8 @@ Tableau 2  Répartition des consultations mémoire selon le statut de l’étab
 
 CHR : centres hospitaliers régionaux ; CH : centres hospitaliers. 1. Pour être labellisée par l’agence régionale de santé, une consultation mémoire de territoire doit disposer d’une équipe pluridisciplinaire composée de neurologues ou de gériatres, de psychologues ou d’orthophonistes, d’un temps de secrétariat, et accueillir une file active annuelle d’au moins 125 nouveaux patients. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Source > DREES, SAE 2023, traitements DREES.
 
-###### Tableau 3 Répartition des structures d’accueil en soins palliatifs selon le statut de l’établissement en 2023
-
 <!-- tableau id=p046-t456 pages=46 -->
-Tableau 3  Répartition des structures d’accueil en soins palliatifs selon le statut de l’établissement en 2023
+- **Titre** : Tableau 3  Répartition des structures d’accueil en soins palliatifs selon le statut de l’établissement en 2023
 
 |  | Établissements publics | Établissements privés à but non lucratif | Établissements privés à but lucratif | Ensemble des établissements |
 | --- | --- | --- | --- | --- |
@@ -1189,7 +1142,6 @@ USP : unité de soins palliatifs. Champ > France (incluant Saint-Martin et Saint
 
 <!-- p. 47 -->
 <!-- entete-page: 04 Les autres prises en charge hospitalières -->
-<!-- pied-page: 46 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Encadré Sources et méthodes
 
@@ -1232,7 +1184,6 @@ Le programme de médicalisation des systèmes d’information (PMSI), mis en pla
 ###### > Ministère des Solidarités et de la Santé (2022, janvier). Développement des soins palliatifs et accompagnement de la fin de vie. Plan national 2021-2024.
 
 <!-- p. 48 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 47 -->
 
 ### Les postes de personnel médical 05
 
@@ -1256,12 +1207,9 @@ Fin 2023, 69 % des postes de médecins des éta­ blissements de santé sont d�
 
 <!-- p. 49 -->
 <!-- entete-page: 05 Les postes de personnel médical -->
-<!-- pied-page: 48 Les établissements de santé en 2023 > Édition 2025 > DREES -->
-
-###### Tableau 1 Les emplois médicaux dans les établissements de santé au 31 décembre 2023
 
 <!-- tableau id=p049-t079 pages=49 -->
-Tableau 1  Les emplois médicaux dans les établissements de santé au 31 décembre 2023
+- **Titre** : Tableau 1  Les emplois médicaux dans les établissements de santé au 31 décembre 2023
 
 |  | Établissements publics | Établissements privés à but non lucratif | Établissements privés à but lucratif | Ensemble des établissements |
 | --- | --- | --- | --- | --- |
@@ -1281,10 +1229,8 @@ Tableau 1  Les emplois médicaux dans les établissements de santé au 31 déce
 
 FFI : faisant fonction d’interne. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Source > DREES, SAE 2023, traitements DREES.
 
-###### Tableau 2 Répartition, en équivalent temps plein, des emplois médicaux salariés dans les établissements de santé en 2023
-
 <!-- tableau id=p049-t334 pages=49 -->
-Tableau 2  Répartition, en équivalent temps plein, des emplois médicaux salariés dans les établissements de santé en 2023
+- **Titre** : Tableau 2  Répartition, en équivalent temps plein, des emplois médicaux salariés dans les établissements de santé en 2023
 
 |  | Établissements publics | Établissements privés à but non lucratif | Établissements privés à but lucratif |
 | --- | --- | --- | --- |
@@ -1310,7 +1256,6 @@ CDD : contrat à durée déterminée ; CDI : contrat à durée indéterminée
 
 <!-- p. 50 -->
 <!-- entete-page: Les postes de personnel médical 05 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 49 -->
 
 La part des postes relevant des spécialités médicales est un peu plus élevée dans les éta­ blissements publics et privés à but non lucra­ tif (respectivement 72 % et 75 %) que dans les cliniques privées (61 %). Ces dernières se consacrent davantage à la chirurgie. La moindre proportion de postes de praticiens dédiés à la biologie médicale dans le secteur privé (à but lucratif ou non) traduit une externalisation plus importante de ces activités, parfois dans des structures spécifiques situées dans les locaux mêmes de ces établissements. La réforme du 3e cycle des études de médecine en 2017 a instauré un nouveau statut : celui de docteur junior. De ce fait, parmi les postes d’étu­ diants de 3e cycle fin 2023, 69 % sont pourvus par des internes, 13 % par des docteurs juniors et 18 % par des FFI (tableau 1). La proportion de FFI parmi les étudiants de 3e cycle augmente régulièrement depuis 2013, où elle était de 7 %.
 
@@ -1322,10 +1267,8 @@ Parmi les postes d’internes occupés fin 2023, plus de neuf étudiants sur dix
 
 teurs juniors et de FFI (soit 40 300 postes) se trouvent dans les établissements publics, dont ils constituent 29 % des postes de personnel médical, hors sages-femmes (tableau 4). Ils sont principalement présents en centres hospita­ liers universitaires (CHU) [53 % de l’ensemble des postes d’internes] et en centres hospita­ liers (CH) de grande taille (au moins 300 lits) [25 %], où se concentrent la majorité des ser­ vices agréés pour l’accueil des étudiants de 3e cycle des études de médecine. Le nombre
 
-###### Tableau 3 Les emplois de médecins, pharmaciens et odontologistes salariés et libéraux dans les établissements de santé, selon la spécialité, au 31 décembre 2023
-
 <!-- tableau id=p050-t351 pages=50 -->
-Tableau 3  Les emplois de médecins, pharmaciens et odontologistes salariés et libéraux dans les établissements de santé, selon la spécialité, au 31 décembre 2023
+- **Titre** : Tableau 3  Les emplois de médecins, pharmaciens et odontologistes salariés et libéraux dans les établissements de santé, selon la spécialité, au 31 décembre 2023
 
 | Spécialités | Établissements publics | Établissements privés à but non lucratif | Établissements privés à but lucratif | Total | Répartition (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -1341,13 +1284,14 @@ Tableau 3  Les emplois de médecins, pharmaciens et odontologistes salariés et
 | Pharmacie | 6 115 | 1 430 | 1 385 | 8 930 | 5,4 |
 | Autres | 4 722 | 550 | 441 | 5 713 | 3,5 |
 | Total | 103 336 | 21 199 | 40 957 | 165 492 | 100 |
-<!-- /tableau -->
 
-Lecture > 11,2 % des emplois médicaux (hors internes et sages-femmes) dans les établissements de santé relèvent de la médecine générale en 2023. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Source > DREES, SAE 2023, traitements DREES.
+- **Lecture** : 11,2 % des emplois médicaux (hors internes et sages-femmes) dans les établissements de santé relèvent de la médecine générale en 2023.
+- **Champ** : France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA.
+- **Source** : DREES, SAE 2023, traitements DREES.
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: 05 Les postes de personnel médical -->
-<!-- pied-page: 50 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 de postes d’internes par poste de praticien est plus élevé dans les CHU que dans les grands CH (0,5 poste d’interne pour 1 poste de praticien en CHU, contre 0,4 en grand CH). Toutes disciplines confondues, dans les CHU, le nombre d’internes par séjour en hospitalisation complète est ainsi particulièrement élevé : 0,8 pour 100 séjours fin 2023, contre 0,5 en moyenne pour l’ensemble des établissements de santé.
 
@@ -1357,10 +1301,8 @@ fin 2023, et de 300 dans les cliniques privées, qui ont la possibilité d’en 
 
 ###### des plus faibles (0,3 interne pour 1 poste de praticien fin 2023) des différentes disciplines.
 
-###### Tableau 4 Les emplois d’internes, de docteurs juniors et de faisant fonction d’internes dans les établissements de santé, selon la catégorie d’établissements, au 31 décembre 2023
-
 <!-- tableau id=p051-t256 pages=51 -->
-Tableau 4  Les emplois d’internes, de docteurs juniors et de faisant fonction d’internes dans les établissements de santé, selon la catégorie d’établissements, au 31 décembre 2023
+- **Titre** : Tableau 4  Les emplois d’internes, de docteurs juniors et de faisant fonction d’internes dans les établissements de santé, selon la catégorie d’établissements, au 31 décembre 2023
 
 | Spécialités | Établissements publics | dont CHU | dont CH de grande taille (au moins 300 lits) | Établissements privés à but non lucratif | dont CLCC | Établissements privés à but lucratif | Ensemble des établissements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1378,7 +1320,6 @@ CHU : centre hospitalier universitaire ; CH : centre hospitalier ; CLCC : c
 
 <!-- p. 52 -->
 <!-- entete-page: Les postes de personnel médical 05 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 51 -->
 
 ###### Les internes de ces services travaillent majoritai­ rement dans des centres hospitaliers spécialisés (CHS) dans la lutte contre les maladies mentales.
 
@@ -1388,10 +1329,8 @@ CHU : centre hospitalier universitaire ; CH : centre hospitalier ; CLCC : c
 
 profession, tandis que la part des contrats à durée déterminée (CDD) est de 11 % (tableau 2). Dans le secteur privé, les postes de sages-femmes sont près de deux fois plus nombreux dans les cliniques privées (2 200 postes fin 2023) que dans les établissements privés à but non lucratif (1 200 postes fin 2023), reflétant notamment la répartition des maternités et des capacités d’ac­ cueil en obstétrique entre les établissements pri- vés à but non lucratif et les cliniques privées. Dans les établissements privés, les postes en contrat à durée indéterminée (CDI) représentent 86 % des ETP salariés de sages-femmes.
 
-###### Tableau 5 Les internes, docteurs juniors et faisant fonction d’internes dans les établissements de santé, selon la discipline d’équipement de leur service d’affectation, en 2023
-
 <!-- tableau id=p052-t278 pages=52 -->
-Tableau 5  Les internes, docteurs juniors et faisant fonction d’internes dans les établissements de santé, selon la discipline d’équipement de leur service d’affectation, en 2023
+- **Titre** : Tableau 5  Les internes, docteurs juniors et faisant fonction d’internes dans les établissements de santé, selon la discipline d’équipement de leur service d’affectation, en 2023
 
 | Disciplines | Internes, docteurs juniors et FFI ETP % | Internes, docteurs juniors et FFI ETP % | Personnel médical salarié1 ETP % | Personnel médical salarié1 ETP % | Ratio internes/ personnel médical salarié1 |
 | --- | --- | --- | --- | --- | --- |
@@ -1410,7 +1349,6 @@ FFI : faisant fonction d’interne ; MCO : médecine, chirurgie, obstétrique
 
 <!-- p. 53 -->
 <!-- entete-page: 05 Les postes de personnel médical -->
-<!-- pied-page: 52 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Encadré Sources et méthodes
 
@@ -1438,7 +1376,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 
 <!-- p. 54 -->
 <!-- entete-page: Les postes de personnel médical 05 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 53 -->
 
 \> Faisant fonction d’internes (FFI) : ce sont le plus souvent des médecins diplômés hors Union euro­ péenne, inscrits à l’université en vue d’acquérir une spécialisation ou un diplôme complémentaire et qui, dans le cadre de leurs obligations de stage pratique, sont désignés en qualité de faisant fonction d’internes. L’exercice en France de ces médecins est conditionné à une autorisation. À défaut, ils ne peuvent exercer des fonctions hospitalières que s’ils sont inscrits à des formations universitaires et uniquement dans des établissements hospitaliers publics.
 
@@ -1458,7 +1395,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 
 <!-- p. 55 -->
 <!-- entete-page: Les postes de personnel -->
-<!-- pied-page: 54 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### non médical salarié 06
 
@@ -1478,7 +1414,6 @@ atteint 13 %, contre 7 % dans les hôpitaux publics et les cliniques privées 
 
 <!-- p. 56 -->
 <!-- entete-page: Les postes de personnel non médical salarié 06 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 55 -->
 
 ###### Les titulaires ou stagiaires de la fonction publique hospitalière occupent près de six postes de personnel non médical salarié sur dix
 
@@ -1486,10 +1421,8 @@ atteint 13 %, contre 7 % dans les hôpitaux publics et les cliniques privées 
 
 publique hospitalière (soit 657  600  postes) [tableau 3], 31 % sont des contrats à durée indé­ terminée (CDI) [soit 361 600] et 12 % des contrats à durée déterminée (CDD) [soit 134 500]. Pour le personnel non médical soignant, la répartition par statut des postes est proche de celle de l’ensemble du personnel non médical.
 
-###### Tableau 1 Les postes de personnel non médical des établissements de santé au 31 décembre 2023
-
 <!-- tableau id=p056-t194 pages=56 -->
-Tableau 1  Les postes de personnel non médical des établissements de santé au 31 décembre 2023
+- **Titre** : Tableau 1  Les postes de personnel non médical des établissements de santé au 31 décembre 2023
 
 |  | Établissements publics | Établissements privés à but non lucratif | Établissements privés à but lucratif | Ensemble des établissements |
 | --- | --- | --- | --- | --- |
@@ -1510,10 +1443,8 @@ Tableau 1  Les postes de personnel non médical des établissements de santé a
 
 \1. Y compris les infirmiers avec spécialisation et en secteur psychiatrique. Note > Les élèves encore en formation ne sont pas comptabilisés. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Source > DREES, SAE 2023, traitements DREES.
 
-###### Tableau 2 Les postes de personnel non médical, par discipline, en équivalent temps plein en 2023
-
 <!-- tableau id=p056-t478 pages=56 -->
-Tableau 2  Les postes de personnel non médical, par discipline, en équivalent temps plein en 2023
+- **Titre** : Tableau 2  Les postes de personnel non médical, par discipline, en équivalent temps plein en 2023
 
 | Disciplines | ETP |
 | --- | --- |
@@ -1532,16 +1463,13 @@ ETP : équivalent temps plein ; MCO : médecine, chirurgie, obstétrique et o
 
 <!-- p. 57 -->
 <!-- entete-page: 06 Les postes de personnel non médical salarié -->
-<!-- pied-page: 56 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Toutefois, cette répartition varie pour certaines catégories. Ainsi, les postes d’agents de services hospitaliers et des autres personnels des ser­ vices médicaux, ceux de psychologues et ceux de rééducateurs sont plus souvent en CDD que ceux de l’ensemble du personnel non médical soignant salarié (respectivement 23 %, 17 % et 13 %, contre 11 %).
 
 Les postes de personnel non médical non soignant comportent, en comparaison de l’ensemble du personnel non médical, un peu moins de postes de titulaires ou de stagiaires de la fonction publique (52 %), et plus de postes en CDI (34 %) et en CDD (13 %). Les postes de personnel technique sont un peu plus souvent en CDD (16 %).
 
-###### Tableau 3 Les postes de personnel non médical des établissements de santé selon la spécialité et le contrat au 31 décembre 2023
-
 <!-- tableau id=p057-t207 pages=57 -->
-Tableau 3  Les postes de personnel non médical des établissements de santé selon la spécialité et le contrat au 31 décembre 2023
+- **Titre** : Tableau 3  Les postes de personnel non médical des établissements de santé selon la spécialité et le contrat au 31 décembre 2023
 
 |  | Personnel en CDI | Personnel en CDD | Titulaires et stagiaires de la fonction publique hospitalière | Ensemble du personnel des établissements de santé |
 | --- | --- | --- | --- | --- |
@@ -1574,7 +1502,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 
 <!-- p. 58 -->
 <!-- entete-page: Les postes de personnel non médical salarié 06 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 57 -->
 
 ###### Méthodologie
 
@@ -1604,7 +1531,6 @@ Les personnels sont comptabilisés selon l’emploi ou le grade pour lequel ils 
 
 <!-- p. 59 -->
 <!-- entete-page: Les évolutions des effectifs salariés -->
-<!-- pied-page: 58 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### du secteur hospitalier 07
 
@@ -1626,7 +1552,6 @@ Les effectifs d’infirmiers augmentent de 4,5 % entre fin 2013 et fin 2023. Ce
 
 <!-- p. 60 -->
 <!-- entete-page: Les évolutions des effectifs salariés du secteur hospitalier 07 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 59 -->
 
 ###### En 2023, les effectifs publics et privés augmentent dans presque toutes les catégories de personnels
 
@@ -1702,12 +1627,9 @@ Note > Le secteur hospitalier privé comprend les établissements privés à but
 
 <!-- p. 61 -->
 <!-- entete-page: 07 Les évolutions des effectifs salariés du secteur hospitalier -->
-<!-- pied-page: 60 Les établissements de santé en 2023 > Édition 2025 > DREES -->
-
-###### Tableau 1 Effectifs salariés des secteurs hospitaliers public et privé au 31 décembre, depuis 2003
 
 <!-- tableau id=p061-t085 pages=61 -->
-Tableau 1  Effectifs salariés des secteurs hospitaliers public et privé au 31 décembre, depuis 2003
+- **Titre** : Tableau 1  Effectifs salariés des secteurs hospitaliers public et privé au 31 décembre, depuis 2003
 
 |  | 2003 | 2013 | 2019 | 2021 | 2022 | 2023 | Évolution 2013-2023 (en %) | Évolution 2021-2022 (en %) | Évolution 2022-2023 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,7 +1667,6 @@ FFI : faisant fonction d’internes  ; n.d. : non disponible. Notamment, les «�
 
 <!-- p. 62 -->
 <!-- entete-page: Les évolutions des effectifs salariés du secteur hospitalier 07 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 61 -->
 
 ###### Encadré Sources et méthodes
 
@@ -1771,7 +1692,6 @@ En 2022, conformément au décret n° 2016-611 du 18 mai 2016, la quasi-totalit
 
 <!-- p. 63 -->
 <!-- entete-page: 07 Les évolutions des effectifs salariés du secteur hospitalier -->
-<!-- pied-page: 62 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### > Internes : ils rassemblent les internes (toutes spécialités confondues) réalisant leur stage dans un établissement de santé, quelle que soit la structure qui les rémunère, ainsi que les docteurs juniors et les faisant fonction d’internes (FFI).
 
@@ -1801,7 +1721,6 @@ En 2022, conformément au décret n° 2016-611 du 18 mai 2016, la quasi-totalit
 
 <!-- p. 64 -->
 <!-- entete-page: Les salaires dans les établissements -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 63 -->
 
 ### 08 de santé
 
@@ -1821,12 +1740,9 @@ En 2022, le salaire mensuel net en EQTP s’éta­ blit en moyenne à 2 816 eu
 
 <!-- p. 65 -->
 <!-- entete-page: 08 Les salaires dans les établissements de santé -->
-<!-- pied-page: 64 Les établissements de santé en 2023 > Édition 2025 > DREES -->
-
-###### Tableau 1 Salaires mensuels nets en EQTP moyens par catégorie socioprofessionnelle et secteur d’activité en 2022
 
 <!-- tableau id=p065-t092 pages=65 -->
-Tableau 1  Salaires mensuels nets en EQTP moyens par catégorie socioprofessionnelle et secteur d’activité en 2022
+- **Titre** : Tableau 1  Salaires mensuels nets en EQTP moyens par catégorie socioprofessionnelle et secteur d’activité en 2022
 
 | Catégories socioprofessionnelles regroupées | Secteur public Évolution Salaire 2021-2022 2022 (% en euros (en euros) courants) | Secteur public Évolution Salaire 2021-2022 2022 (% en euros (en euros) courants) | Secteur privé à but non lucratif Évolution Salaire 2021-2022 2022 (% en euros (en euros) courants) | Secteur privé à but non lucratif Évolution Salaire 2021-2022 2022 (% en euros (en euros) courants) | Secteur privé à but lucratif Évolution Salaire 2021-2022 2022 (% en euros (en euros) courants) | Secteur privé à but lucratif Évolution Salaire 2021-2022 2022 (% en euros (en euros) courants) | Ensemble Évolution Salaire 2021-2022 2022 (% en euros (en euros) courants) | Ensemble Évolution Salaire 2021-2022 2022 (% en euros (en euros) courants) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1864,7 +1780,6 @@ EQTP : équivalent temps plein. 1. Y compris les personnels non ventilés, hors 
 
 <!-- p. 66 -->
 <!-- entete-page: Les salaires dans les établissements de santé 08 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 65 -->
 
 dans les hôpitaux publics et les cliniques pri­ vées (respectivement +4,8 % et +4,7 % en euros courants) que dans les établissements privés à but non lucratif (+3,4 % en euros courants). Le salaire mensuel net moyen en EQTP du per­ sonnel médical est moins élevé dans le secteur public (6 113 euros) que dans le secteur privé à but non lucratif (6 408 euros), malgré la revalo­ risation3, en 2021, de l’indemnité d’engagement de service public exclusif destinée au personnel médical qui ne réalise pas d’activité libérale au sein de l’hôpital et aux mesures salariales liées au plan d’urgence 2022 (surmajoration du temps de travail additionnel et des gardes et astreintes). Le salaire moyen le plus faible est observé, pour le personnel médical, dans le secteur privé à but lucratif (5 120 euros). L’écart entre ce dernier et les deux autres secteurs s’explique pour par­ tie par des effets de structure : en particulier, comme les médecins exercent majoritairement à titre libéral dans les cliniques privées (voir fiche 05, « Les postes de personnel médical »), la proportion de sages-femmes au sein des per­ sonnels médicaux salariés y est plus importante que dans les autres secteurs. Il s’explique aussi par le plus faible niveau de salaire mensuel net moyen des médecins, chirurgiens-dentistes et pharmaciens. Toutefois, les comparaisons de salaires entre médecins appartenant aux diffé­ rents secteurs se révèlent délicates en raison de la spécificité des modes de rémunération. En effet, dans les cliniques privées, les données de salaire ne reflètent qu’une partie de la situation du personnel médical, celui-ci y exerçant le plus souvent en tant que libéral ou en cumulant acti­ vités libérale et salariée. Le salaire mensuel net moyen en EQTP du person­ nel soignant est aussi plus élevé dans le secteur
 
@@ -1878,12 +1793,9 @@ En 2022, le rapport interdécile5 (tableau 2) est de 2,2 dans le secteur public,
 
 <!-- p. 67 -->
 <!-- entete-page: 08 Les salaires dans les établissements de santé -->
-<!-- pied-page: 66 Les établissements de santé en 2023 > Édition 2025 > DREES -->
-
-###### Tableau 2 Distribution des salaires mensuels nets en EQTP moyens par catégorie socioprofessionnelle et secteur d’activité en 2022
 
 <!-- tableau id=p067-t087 pages=67 -->
-Tableau 2  Distribution des salaires mensuels nets en EQTP moyens par catégorie socioprofessionnelle et secteur d’activité en 2022
+- **Titre** : Tableau 2  Distribution des salaires mensuels nets en EQTP moyens par catégorie socioprofessionnelle et secteur d’activité en 2022
 
 | Catégories socioprofessionnelles regroupées | Secteur public D1 Médiane D9 | Secteur public D1 Médiane D9 | Secteur public D1 Médiane D9 | Secteur privé à but non lucratif D1 Médiane D9 | Secteur privé à but non lucratif D1 Médiane D9 | Secteur privé à but non lucratif D1 Médiane D9 | En euros Secteur privé à but lucratif D1 Médiane D9 | En euros Secteur privé à but lucratif D1 Médiane D9 | En euros Secteur privé à but lucratif D1 Médiane D9 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1916,7 +1828,6 @@ EQTP : équivalent temps plein. 1. Y compris les personnels non ventilés, hors 
 
 <!-- p. 68 -->
 <!-- entete-page: Les salaires dans les établissements de santé 08 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 67 -->
 
 ###### Des salaires qui augmentent avec l’âge, quoique moins fortement dans le secteur privé à but lucratif
 
@@ -1924,10 +1835,8 @@ En 2022, hors personnel médical et contrats aidés, un salarié du secteur hosp
 
 soignante : 29,1 % d’entre elles sont infirmières et 34,2 % sont aides-soignantes ou agentes de ser­ vice hospitalier, contre respectivement 16,8 % et 20,8 % des hommes. L’écart de salaire moyen entre les femmes et les hommes se réduit encore par rapport à 2021 (baisse de 1,2 point de pourcen­ tage). Ce phénomène s’explique notamment par les effets de la revalorisation du smic, qui affecte le bas de l’échelle des salaires, parmi lequel les femmes sont surreprésentées.
 
-###### Tableau 3 Structure des emplois et salaires mensuels nets en EQTP moyens par tranche d’âge pour le personnel non médical, en 2022
-
 <!-- tableau id=p068-t340 pages=68 -->
-Tableau 3  Structure des emplois et salaires mensuels nets en EQTP moyens par tranche d’âge pour le personnel non médical, en 2022
+- **Titre** : Tableau 3  Structure des emplois et salaires mensuels nets en EQTP moyens par tranche d’âge pour le personnel non médical, en 2022
 
 | Tranche d’âge | Secteur public Salaire Évolution Répartition mensuel 2021-2022 des postes net moyen (% en euros (en %) (en euros) courants) | Secteur public Salaire Évolution Répartition mensuel 2021-2022 des postes net moyen (% en euros (en %) (en euros) courants) | Secteur public Salaire Évolution Répartition mensuel 2021-2022 des postes net moyen (% en euros (en %) (en euros) courants) | Secteur privé à but non lucratif Salaire Évolution Répartition mensuel 2021-2022 des postes net moyen (% en euros (en %) (en euros) courants) | Secteur privé à but non lucratif Salaire Évolution Répartition mensuel 2021-2022 des postes net moyen (% en euros (en %) (en euros) courants) | Secteur privé à but non lucratif Salaire Évolution Répartition mensuel 2021-2022 des postes net moyen (% en euros (en %) (en euros) courants) | Secteur privé à but lucratif Évolution Salaire Répartition 2021-2022 mensuel des postes net moyen (% en euros (en %) (en euros) courants) | Secteur privé à but lucratif Évolution Salaire Répartition 2021-2022 mensuel des postes net moyen (% en euros (en %) (en euros) courants) | Secteur privé à but lucratif Évolution Salaire Répartition 2021-2022 mensuel des postes net moyen (% en euros (en %) (en euros) courants) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1943,7 +1852,6 @@ EQTP : équivalent temps plein. Note > Hors internes et externes, hors contrats 
 
 <!-- p. 69 -->
 <!-- entete-page: 08 Les salaires dans les établissements de santé -->
-<!-- pied-page: 68 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Encadré Sources et méthodes
 
@@ -1963,7 +1871,6 @@ Jusqu’au 1er janvier 2022, la déclaration annuelle de données sociales (DADS
 
 <!-- p. 70 -->
 <!-- entete-page: Les salaires dans les établissements de santé 08 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 69 -->
 
 ###### Pour en savoir plus
 
@@ -1977,7 +1884,6 @@ Jusqu’au 1er janvier 2022, la déclaration annuelle de données sociales (DADS
 
 <!-- p. 71 -->
 <!-- entete-page: Les établissements de santé -->
-<!-- pied-page: 70 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### dans les départements et régions d’outre-mer 09
 
@@ -1997,7 +1903,6 @@ En 2023, la capacité d’accueil d’hospitalisation complète en médecine, ch
 
 <!-- p. 72 -->
 <!-- entete-page: Les établissements de santé dans les départements et régions d’outre-mer 09 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 71 -->
 
 celui de la France métropolitaine (45 places pour 100 000 habitants), hormis en Guadeloupe (46). Il est notamment nul à Mayotte. En soins médicaux et de réadaptation (SMR, anciennement SSR), ou moyen séjour, les écarts de capacités en hospitalisation complète sont également marqués entre, d’une part, la France métropolitaine (150 lits pour 100  000  habi­ tants), la Guadeloupe (181) et la Martinique
 
@@ -2005,10 +1910,8 @@ celui de la France métropolitaine (45 places pour 100 000 habitants), hormis 
 
 La Réunion et de la Guadeloupe sont plus élevés que celui de la France métropolitaine (respecti­ vement 79 et 48 places pour 100 000 habitants contre 28), les taux de la Guyane et de la Mar­ tinique sont plus proches de celui de la France métropolitaine (respectivement 30 et 21) et celui de Mayotte est quasi nul (2). La capacité d’accueil en soins de longue durée (SLD), ou long séjour, qui a lieu uniquement en hospitalisation complète, est beaucoup moins développée dans les DROM (hors Antilles) qu’en France métropolitaine, en raison notamment de la plus faible proportion de personnes âgées dans ces territoires. Mayotte se distingue à nou­ veau, puisque ce département n’offre aucune capacité d’accueil en long séjour.
 
-###### Tableau 1 Nombre d’établissements de santé selon la catégorie d’établissements en 2023
-
 <!-- tableau id=p072-t292 pages=72 -->
-Tableau 1  Nombre d’établissements de santé selon la catégorie d’établissements en 2023
+- **Titre** : Tableau 1  Nombre d’établissements de santé selon la catégorie d’établissements en 2023
 
 |  | Guadeloupe | Martinique | Guyane | La Réunion | Mayotte | France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2032,16 +1935,13 @@ CHR : centre hospitalier régional ; CHU : centre hospitalier universitaire ;
 
 <!-- p. 73 -->
 <!-- entete-page: 09 Les établissements de santé dans les départements et régions d’outre-mer -->
-<!-- pied-page: 72 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### En MCO, des taux d’hospitalisation inférieurs à celui de la France métropolitaine, hormis à La Réunion
 
 L’activité d’hospitalisation complète en MCO rap­ portée à la population est globalement plus faible dans les DROM qu’en France métropolitaine, où elle s’élève à 13,5 séjours pour 100 habitants (tableau 3). Seule, La Réunion a un taux identique à celui de la France métropolitaine (13,5 séjours pour 100 habitants). Il est plus faible en Guade­ loupe (12,9), en Guyane (12,3), en Martinique (11,6) et à Mayotte (8,2). En 2023, la durée moyenne de séjour (DMS) en MCO est plus élevée en Guyane (6,4 jours), à Mayotte (6,2 jours) et en Martinique (6,0 jours) qu’en France métropolitaine (5,5 jours) [tableau 4]. En revanche, elle s’avère un peu plus courte en Guadeloupe (5,3 jours) et à La Réunion (5,0 jours).
 
-###### Tableau 2 Nombre de lits et de places installés au 31 décembre 2023
-
 <!-- tableau id=p073-t210 pages=73 -->
-Tableau 2  Nombre de lits et de places installés au 31 décembre 2023
+- **Titre** : Tableau 2  Nombre de lits et de places installés au 31 décembre 2023
 
 |  |  | Guadeloupe | Martinique | Guyane | La Réunion | Mayotte | France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2085,7 +1985,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médica
 
 <!-- p. 74 -->
 <!-- entete-page: Les établissements de santé dans les départements et régions d’outre-mer 09 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 73 -->
 
 L’activité d’hospitalisation partielle en MCO est beaucoup moins développée à Mayotte et en Guyane qu’en France métropolitaine (respectivement 2,0 et 5,4 journées pour 100 habitants, contre 14,8 journées), en rai­ son d’une capacité d’accueil plus faible. L’écart est moindre avec la Guadeloupe (12,8), La Réunion (11,5) et la Martinique (9,7). La part de l’hospitalisation partielle (nombre de jour­ nées d’hospitalisation partielle rapporté à la somme des séjours d’hospitalisation complète et des journées d’hospitalisation partielle) est ainsi de 20 % à Mayotte et de 30 % en Guyane.
 
@@ -2095,10 +1994,8 @@ Elle atteint 45 % en Martinique, 46 % à La Réu­ nion et 50 % en Guadeloupe
 
 ###### Le nombre de séjours d’hospitalisation complète en psychiatrie, rapporté à la population, est de 0,8 séjour pour 100 habitants en France métro­ politaine (tableau 3). Ce taux est supérieur à ceux de La Réunion (0,7), de la Guadeloupe (0,6),
 
-###### Tableau 3 Activité des établissements de santé pour 100 habitants en 2023
-
 <!-- tableau id=p074-t260 pages=74 -->
-Tableau 3  Activité des établissements de santé pour 100 habitants en 2023
+- **Titre** : Tableau 3  Activité des établissements de santé pour 100 habitants en 2023
 
 |  |  | Guadeloupe | Martinique | Guyane | La Réunion | Mayotte | France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2115,7 +2012,7 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médica
 ###### Tableau 4 Durée moyenne de séjour en hospitalisation complète en 2023
 
 <!-- tableau id=p074-t487 pages=74 -->
-En journées
+- **Titre** : En journées
 
 |  | Guadeloupe | Martinique | Guyane | La Réunion | Mayotte | France métropolitaine |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2128,7 +2025,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médicau
 
 <!-- p. 75 -->
 <!-- entete-page: 09 Les établissements de santé dans les départements et régions d’outre-mer -->
-<!-- pied-page: 74 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 de la Martinique (0,5) et de la Guyane (0,3), mais l’écart s’avère particulièrement fort avec Mayotte (0,1), en raison de sa capacité d’ac­ cueil très réduite. Si la capacité d’accueil de la Martinique est comparable à celle de la France métropolitaine (respectivement 79 et 76 lits pour 100 000 habitants), la DMS y est plus élevée (respectivement 50 et 31 jours). C’est également le cas en Guadeloupe, où elle s’élève à 39 jours.
 
@@ -2148,7 +2044,6 @@ France métropolitaine ; il progresse davantage en Guadeloupe (+4,5 %), en Guya
 
 <!-- p. 76 -->
 <!-- entete-page: Les établissements de santé dans les départements et régions d’outre-mer 09 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 75 -->
 
 ###### Encadré Sources et méthodes
 
@@ -2188,7 +2083,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 
 <!-- p. 79 -->
 <!-- entete-page: Médecine, chirurgie, obstétrique -->
-<!-- pied-page: 78 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### 10 et odontologie : activité et capacités
 
@@ -2210,7 +2104,6 @@ Le nombre de séjours d’hospitalisation com­ plète (comprenant au moins une 
 
 <!-- p. 80 -->
 <!-- entete-page: Médecine, chirurgie, obstétrique et odontologie : activité et capacités 10 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 79 -->
 
 des hospitalisations complètes en médecine ; réciproquement, la médecine représente 71,5 % de l’ensemble des séjours d’hospitalisation complète dans le secteur public (graphique 3). En revanche, les hospitalisations complètes en chirurgie sont davantage réparties entre les
 
@@ -2260,10 +2153,8 @@ Lits (échelle de gauche) Places (échelle de droite)
 
 MCO : médecine, chirurgie, obstétrique et odontologie. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Sources > DREES, SAE 2013-2023, traitements DREES.
 
-###### Tableau 1 Nombre de lits et de places installés selon le statut de l’établissement au 31 décembre 2023
-
 <!-- tableau id=p080-t516 pages=80 -->
-Tableau 1  Nombre de lits et de places installés selon le statut de l’établissement au 31 décembre 2023
+- **Titre** : Tableau 1  Nombre de lits et de places installés selon le statut de l’établissement au 31 décembre 2023
 
 |  | Établissements publics › Lits | Établissements publics › Places | Établissements privés à but non lucratif › Lits | Établissements privés à but non lucratif › Places | Établissements privés à but lucratif › Lits | Établissements privés à but lucratif › Places | Ensemble des établissements › Lits | Ensemble des établissements › Places |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2271,13 +2162,13 @@ Tableau 1  Nombre de lits et de places installés selon le statut de l’étab
 | Chirurgie | 26 383 | 6 124 | 4 822 | 2 032 | 21 745 | 13 251 | 52 950 | 21 407 |
 | Gynécologie-obstétrique | 11 622 | 1026 | 1 061 | 70 | 3 153 | 87 | 15 836 | 1 183 |
 | Total | 131 915 | 19 521 | 16 462 | 3 831 | 39 188 | 15 584 | 187 565 | 38 936 |
-<!-- /tableau -->
 
-Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Source > DREES, SAE 2023, traitements DREES.
+- **Champ** : France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA.
+- **Source** : DREES, SAE 2023, traitements DREES.
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: 10 Médecine, chirurgie, obstétrique et odontologie : activité et capacités -->
-<!-- pied-page: 80 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 différents secteurs : près de la moitié de ces séjours ont lieu dans le secteur privé (40,8 % dans les cliniques privées et 9,4 % dans les établisse­ ments privés à but non lucratif). Les séjours en obstétrique et les séjours des nouveau-nés restés auprès de leur mère (classés en médecine) diminuent en 2023 (respective­ ment -6,0 % et -7,3 %). Pour ces derniers, il s’agit presque exclusivement de séjours d’hospitali­ sation complète, même si un retour à domicile quelques heures après l’accouchement (séjour de 0 jour) est envisageable, bien que marginal (moins de 0,2 % des séjours des nouveau-nés res­ tés auprès de leur mère). Ces baisses s’expliquent par la diminution particulièrement marquée des naissances, dont le nombre en 2023 est le plus faible depuis 1946 (Pointet, Thélot, 2024).
 
@@ -2321,12 +2212,9 @@ MCO : médecine, chirurgie, obstétrique et odontologie. Champ > France (incluan
 
 <!-- p. 82 -->
 <!-- entete-page: Médecine, chirurgie, obstétrique et odontologie : activité et capacités 10 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 81 -->
-
-###### Tableau 2 Nombre de séjours par discipline d’équipement selon le statut de l’établissement en 2023
 
 <!-- tableau id=p082-t090 pages=82 -->
-Tableau 2  Nombre de séjours par discipline d’équipement selon le statut de l’établissement en 2023
+- **Titre** : Tableau 2  Nombre de séjours par discipline d’équipement selon le statut de l’établissement en 2023
 
 |  | Établissements publics › 2023 (en milliers) | Établissements publics › Évolution 2022-2023 (en %) | Établissements privés à but non lucratif › 2023 (en milliers) | Établissements privés à but non lucratif › Évolution 2022-2023 (en %) | Établissements privés à but lucratif › 2023 (en milliers) | Établissements privés à but lucratif › Évolution 2022-2023 (en %) | Ensemble des établissements › 2023 (en milliers) | Ensemble des établissements › Évolution 2022-2023 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2343,9 +2231,11 @@ Tableau 2  Nombre de séjours par discipline d’équipement selon le statut de
 | › Séjours classés en chirurgie | 952 | 12,0 | 377 | 14,0 | 2 459 | 13,8 | 3 788 | 13,3 |
 | › Séjours classés en obstétrique | 234 | 1,3 | 12 | 0,2 | 27 | -4,0 | 274 | 0,7 |
 | Total | 4 075 | 7,9 | 1 038 | 10,9 | 4 854 | 8,6 | 9 967 | 8,6 |
-<!-- /tableau -->
 
-Note > Le regroupement des séjours par discipline d’équipement (médecine, chirurgie, obstétrique et odontologie) se fait dorénavant à partir des CAS (catégories d’activités de soins, établies sur le 3e caractère du groupe homogène de malades [GHM]) depuis les données 2012. Concernant les séjours de chirurgie, ils sont repérés avec un acte classant opératoire. La médecine regroupe, en plus des séjours sans acte classant, les techniques peu invasives. Les nouveau-nés restés auprès de leur mère ne sont pas intégrés aux totaux des séjours. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Sources > ATIH, PMSI-MCO 2022-2023, traitements DREES.
+- **Note** : Le regroupement des séjours par discipline d’équipement (médecine, chirurgie, obstétrique et odontologie) se fait dorénavant à partir des CAS (catégories d’activités de soins, établies sur le 3e caractère du groupe homogène de malades [GHM]) depuis les données 2012. Concernant les séjours de chirurgie, ils sont repérés avec un acte classant opératoire. La médecine regroupe, en plus des séjours sans acte classant, les techniques peu invasives. Les nouveau-nés restés auprès de leur mère ne sont pas intégrés aux totaux des séjours.
+- **Champ** : France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA.
+- **Source** : ATIH, PMSI-MCO 2022-2023, traitements DREES.
+<!-- /tableau -->
 
 ###### Graphique 3 Répartition des séjours en MCO selon le statut de l’établissement en 2023
 
@@ -2369,7 +2259,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; HC : hospitalisation c
 
 <!-- p. 83 -->
 <!-- entete-page: 10 Médecine, chirurgie, obstétrique et odontologie : activité et capacités -->
-<!-- pied-page: 82 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 L’activité dédiée à ces patients devient marginale en 2023 et ne représente plus que 2,2 % des séjours à temps complet (après 5,1 % en 2022 et 3,9 % en 2021). C’est dans les hôpitaux publics que la DMS est la plus longue (6,1 jours) et dans les cliniques privées qu’elle est la plus courte (3,9 jours). Les établissements privés à but non lucratif occupent, eux, une position intermédiaire
 
@@ -2378,7 +2267,7 @@ avec 5,3 jours. La diversité de la patientèle et des prises en charge pourrai
 ###### Tableau 3 Durée moyenne de séjour en hospitalisation complète en MCO selon le statut de l’établissement en 2022 et 2023
 
 <!-- tableau id=p083-t210 pages=83 -->
-En jours
+- **Titre** : En jours
 
 |  | Établissements publics › 2022 | Établissements publics › 2023 | Établissements privés à but non lucratif › 2022 | Établissements privés à but non lucratif › 2023 | Établissements privés à but lucratif › 2022 | Établissements privés à but lucratif › 2023 | Ensemble des établissements › 2022 | Ensemble des établissements › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2409,7 +2298,6 @@ Le programme de médicalisation des systèmes d’information (PMSI), mis en pla
 
 <!-- p. 84 -->
 <!-- entete-page: Médecine, chirurgie, obstétrique et odontologie : activité et capacités 10 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 83 -->
 
 \> Classement des séjours en médecine, chirurgie, obstétrique et odontologie (MCO) : il se fonde, dans cette fiche, la suivante et les fichiers supplémentaires en ligne A 1 à A 4, sur le calcul de l’activité de soins effectué par l’ATIH à partir du groupe homogène de malades (GHM) du séjour. Si le séjour a pour catégorie majeure de diagnostic « obstétrique », il est classé en obstétrique ; l’affectation se fait en séjour chirurgical si au moins un acte opératoire significatif (« classant ») est réalisé entre les dates d’entrée et de sortie de l’entité, quelle que soit la discipline à laquelle le lit où séjourne le patient est rattaché. Enfin, s’il n’entre pas dans les deux précédentes catégories, le séjour est qualifié de médical.
 
@@ -2435,7 +2323,6 @@ Fichiers supplémentaires en ligne sur le site internet de la DREES, rubrique P
 
 <!-- p. 85 -->
 <!-- entete-page: Médecine, chirurgie, obstétrique -->
-<!-- pied-page: 84 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### 11 et odontologie : principaux motifs de recours
 
@@ -2455,7 +2342,6 @@ Dans la classe d’âge des 15-44 ans, le motif de recours le plus fréquent es
 
 <!-- p. 86 -->
 <!-- entete-page: Médecine, chirurgie, obstétrique et odontologie : principaux motifs de recours 11 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 85 -->
 
 ###### Entre 45 et 74 ans, une prédominance des séjours liés aux tumeurs, aux maladies de l’appareil digestif et aux maladies de l’appareil circulatoire
 
@@ -2521,7 +2407,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie. 1. Après exclusion des
 
 <!-- p. 87 -->
 <!-- entete-page: 11 Médecine, chirurgie, obstétrique et odontologie : principaux motifs de recours -->
-<!-- pied-page: 86 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 du système ostéo-articulaire (10 %). Viennent ensuite les séjours pour affections de l’œil et de ses annexes (9 %), pour symptômes et signes mal définis (8 %), pour autres motifs (8 %) et pour maladies de l’appareil circulatoire (7 %). Pour les hommes, les motifs les plus fréquents, après les tumeurs (15 %) et les maladies de l’ap­ pareil digestif (14 %), sont les maladies de l’appa­ reil circulatoire (14 %), les maladies du système
 
@@ -2549,7 +2434,6 @@ Les groupes de pathologies étudiés ont été constitués à partir du diagnost
 
 <!-- p. 88 -->
 <!-- entete-page: Médecine, chirurgie, obstétrique et odontologie : principaux motifs de recours 11 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 87 -->
 
 ###### Pour en savoir plus
 
@@ -2569,7 +2453,6 @@ Les groupes de pathologies étudiés ont été constitués à partir du diagnost
 
 <!-- p. 91 -->
 <!-- entete-page: L’offre de soins de psychiatrie -->
-<!-- pied-page: 90 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### 12 dans les établissements de santé
 
@@ -2587,12 +2470,9 @@ D’après la statistique annuelle des établissements de santé (SAE), en 2023,
 
 <!-- p. 92 -->
 <!-- entete-page: L’offre de soins de psychiatrie dans les établissements de santé L’offre de soins de psychiatrie dans les établissements de santé 12 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 91 -->
-
-###### Tableau 1 Capacités d’accueil et activité en psychiatrie en 2023
 
 <!-- tableau id=p092-t079 pages=92 -->
-Tableau 1  Capacités d’accueil et activité en psychiatrie en 2023
+- **Titre** : Tableau 1  Capacités d’accueil et activité en psychiatrie en 2023
 
 |  | Psychiatrie générale (GEN) › Établissements publics | Psychiatrie générale (GEN) › Établissements privés à but non à but lucratif lucratif |  | Total | Psychiatrie infanto-juvénile (INF) › Établissements publics | Psychiatrie infanto-juvénile (INF) › Établissements privés à but non à but lucratif lucratif |  | Psychiatrie infanto-juvénile (INF) › Total | Psychiatrie infanto-juvénile (INF) › Ensemble de la psychiatrie (GEN + INF) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2643,7 +2523,6 @@ Tableau 1  Capacités d’accueil et activité en psychiatrie en 2023
 
 <!-- p. 93 -->
 <!-- entete-page: 12 L’offre de soins de psychiatrie dans les établissements de santé -->
-<!-- pied-page: 92 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 c’est-à-dire autorisés uniquement dans cette dis­ cipline4. C’est le cas de la quasi-totalité des éta­ blissements privés, à but lucratif ou non, ayant une activité de psychiatrie (respectivement 94 % et 97 %), et de 56 % des établissements publics.
 
@@ -2659,7 +2538,6 @@ En 2023, la prise en charge à temps partiel repose sur 29 800 places en hôpi
 
 <!-- p. 94 -->
 <!-- entete-page: L’offre de soins de psychiatrie dans les établissements de santé 12 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 93 -->
 
 ###### Une progression de l’activité à temps partiel, qui reste nettement inférieure à son niveau d’avant crise
 
@@ -2667,10 +2545,8 @@ En 2023, la prise en charge à temps partiel repose sur 29 800 places en hôpi
 
 des ateliers thérapeutiques) est en hausse en 2023 (+4,4 % par rapport à 2022), portée par l’hospita­ lisation de jour ou de nuit, qui représente 3,9 mil­ lions de journées en hôpital de jour ou de nuit sur 4,1 millions de prises en charge (graphique 2).
 
-###### Graphique 1 Évolution des capacités d’accueil à temps complet et partiel en psychiatrie depuis 2013
-
 <!-- tableau id=p094-t172 pages=94 -->
-Graphique 1  Évolution des capacités d’accueil à temps complet et partiel en psychiatrie depuis 2013
+- **Titre** : Graphique 1  Évolution des capacités d’accueil à temps complet et partiel en psychiatrie depuis 2013
 
 |  |  | Nombre de lits d’hospitalisation à temps complet1 (échelle de gauche) Nombre de places d’hospitalisation à temps partiel² |  | dont lits d’hospitalisation à temps plein (échelle de gauche) dont places pour l’hospitalisation de jour | dont lits d’hospitalisation à temps plein (échelle de gauche) dont places pour l’hospitalisation de jour |
 | --- | --- | --- | --- | --- | --- |
@@ -2722,7 +2598,6 @@ dont journées d’hospitalisation de jour et de nuit (échelle de droite)
 
 <!-- p. 95 -->
 <!-- entete-page: 12 L’offre de soins de psychiatrie dans les établissements de santé -->
-<!-- pied-page: 94 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Après avoir été stable de 2013 à 2016, puis avoir baissé jusqu’en 2019, le nombre d’hospitalisa­ tions à temps partiel9 a chuté au début de la crise sanitaire (-36,0 % en 2020), du fait des dif­ férents confinements, des jauges et du renonce­ ment aux soins de certains patients par peur de contracter le Covid-19. Depuis, il a rebondi, mais reste nettement en deçà de son niveau de 2019 (-16,2 %) [graphique 2]. La reprise d’activité, qui reste donc modérée, concerne essentiellement l’hospitalisation de jour, qui comptabilise, en 2023, 3,9 millions de journées de prise en charge, contre 4,7 millions en moyenne entre 2013 et 2019 (tableau complémentaire C). Les prises en charge en hôpital de nuit, elles, ont diminué de plus de moitié depuis 2013 (-57,8 %, à 73 milliers de nuitées en 2023), alors qu’un tiers des places dédiées à ce type de prise en charge ont été supprimées. La chute de cette activité avec la crise sanitaire a été suivie par un léger rebond en 2021 (+7,7 %), mais sa diminution s’est poursuivie en 2022 (-14,7 %), puis en 2023 (-13,2 %). Le nombre de prises en charge en atelier thé­ rapeutique, qui avait baissé de plus d’un quart en 2020, diminue de nouveau en 2023 (-12,9 %, à 144 milliers de venues), à la suite d’un rebond après la crise sanitaire. L’activité en atelier thé­ rapeutique a très fortement reculé en dix ans (-55,9 % par rapport à 2013).
 
@@ -2738,7 +2613,6 @@ En dix ans, les capacités d’accueil et l’activité d’hospitalisation à t
 
 <!-- p. 96 -->
 <!-- entete-page: L’offre de soins de psychiatrie dans les établissements de santé 12 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 95 -->
 
 pour atteindre 17,4 millions de journées (dont 16,0 millions de journées d’hospitalisation à temps plein), contre 20,5 millions en 2013 (graphique 2). La baisse régulière d’activité à temps complet entre 2013 et 2019 (-1,1 % par an, en moyenne) s’est accentuée pendant et après la crise sanitaire (-5,1 % en 2020, puis -1,5 % en moyenne annuelle entre 2021 et 2023). L’ac­ tivité d’hospitalisation à temps complet en psychiatrie atteint ainsi un niveau inférieur de 15,2 % à son niveau d’il y a dix ans. Toutefois, cette baisse ne concerne que la psychiatrie générale, puisque les hospitalisations à temps complet en psychiatrie infanto-juvénile, bien moins fréquentes, ont au contraire légèrement augmenté en dix ans (+1,8 %) [tableau complé­ mentaire D].
 
@@ -2760,7 +2634,6 @@ ment effectués dans des unités sanitaires au sein d’établissements péniten
 
 <!-- p. 97 -->
 <!-- entete-page: 12 L’offre de soins de psychiatrie dans les établissements de santé -->
-<!-- pied-page: 96 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Carte 1 Densité de lits et de places pour les prises en charge à temps complet et partiel en psychiatrie par département au 31 décembre 2023
 
@@ -2816,21 +2689,20 @@ Note > Les prises en charge ambulatoires considérées ici sont celles des centr
 
 <!-- p. 98 -->
 <!-- entete-page: L’offre de soins de psychiatrie dans les établissements de santé 12 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 97 -->
-
-###### Tableau 2 Offre de soins et activité d’hospitalisation à temps complet en psychiatrie pour les personnes détenues en 2023
 
 <!-- tableau id=p098-t087 pages=98 -->
-Tableau 2  Offre de soins et activité d’hospitalisation à temps complet en psychiatrie pour les personnes détenues en 2023
+- **Titre** : Tableau 2  Offre de soins et activité d’hospitalisation à temps complet en psychiatrie pour les personnes détenues en 2023
 
 |  | Nombre d’entités géographiques | Capacités d’accueil (en lits) | Activité (en journées) | Durée moyenne de séjour (en journées) |
 | --- | --- | --- | --- | --- |
 | Hospitalisation à temps plein | 13 | 401 | 112 955 | 35 |
 | › UHSA | 9 | 387 | 110 550 | 37 |
 | › Autres formes ponctuelles | 4 | 14 | 2 405 | 8 |
-<!-- /tableau -->
 
-Note > UHSA : unité hospitalière spécialement aménagée ; autres formes ponctuelles : unités transitoires d’accueil avant admission dans une UHSA ou un retour en détention, en services médico-psychologiques régionaux (SMPR), unités pour malades difficiles (UMD) ou unités sanitaires en milieu pénitentiaire (USMP). Ce tableau recense l’activité des établissements qui ont au moins un lit dédié en hospitalisation à temps plein en psychiatrie pénitentiaire au 31 décembre. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Source > DREES, SAE 2023, traitements DREES.
+- **Note** : UHSA : unité hospitalière spécialement aménagée ; autres formes ponctuelles : unités transitoires d’accueil avant admission dans une UHSA ou un retour en détention, en services médico-psychologiques régionaux (SMPR), unités pour malades difficiles (UMD) ou unités sanitaires en milieu pénitentiaire (USMP). Ce tableau recense l’activité des établissements qui ont au moins un lit dédié en hospitalisation à temps plein en psychiatrie pénitentiaire au 31 décembre.
+- **Champ** : France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA.
+- **Source** : DREES, SAE 2023, traitements DREES.
+<!-- /tableau -->
 
 ###### Encadré Sources et méthodes
 
@@ -2852,7 +2724,6 @@ En cas de réponse groupée, les informations (nombre de lits, de places, etc.) 
 
 <!-- p. 99 -->
 <!-- entete-page: 12 L’offre de soins de psychiatrie dans les établissements de santé -->
-<!-- pied-page: 98 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### > Journée et venue : une venue compte pour une journée ou une demi-journée selon la durée de prise en charge. Le nombre de venues en psychiatrie n’est donc pas égal au nombre de journées.
 
@@ -2885,7 +2756,6 @@ En cas de réponse groupée, les informations (nombre de lits, de places, etc.) 
 ###### > Glossaire des structures sur le site Psycom : https://www.psycom.org/, rubrique Soins, accompagnement et entraide.
 
 <!-- p. 100 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 99 -->
 
 ### 13 Les patients suivis en psychiatrie
 
@@ -2903,16 +2773,13 @@ Parmi les 407  600  patients pris en charge à temps complet ou à temps parti
 
 <!-- p. 101 -->
 <!-- entete-page: 13 Les patients suivis en psychiatrie -->
-<!-- pied-page: 100 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 partiel concerne 139 700 patients3 (+5,3 % par rapport à 2022, et +4,1 % par rapport à 2019). En 2023, l’activité à temps complet porte sur un total de 17,1 millions de journées (-0,3 % par rapport à 2022, et -8,3 % par rapport à 2019), et l’activité à temps partiel sur un total de 4,0 millions de journées (+7,6 % par rapport à 2022, mais -14,7 % par rapport à 2019). La durée moyenne d’hospi­ talisation à temps complet est de 54,8 journées (contre 55,1 journées en 2022, et 56,3 journées en 2019). La quasi-totalité du volume d’activité à temps complet (91 %) relève des hospitalisations à temps plein (voir encadré Sources et méthodes, partie Définitions), dont la durée moyenne est de 53,1 jours en 2023 (après 53,6 jours en 2022).
 
 Les patients pris en charge à temps complet ou partiel arrivent en grande majorité de leur domicile (75 % des hospitalisations). Toutefois, près d’une hospitalisation sur quatre (23 %) est précédée d’un passage aux urgences (11 %) ou d’un séjour en unités de médecine, chirurgie, obstétrique et odontologie (MCO) [8 %] ou de psychiatrie (4 %). Parmi les séjours terminés en 2023, 90 % se clôturent par un retour au domicile, 4 % par une prise en charge dans une autre structure psychiatrique, 3 % par un trans­ fert vers une unité de MCO ou de soins médi­ caux et de réadaptation (SMR, anciennement SSR), et 2 % par un accueil dans une structure médico-sociale.
 
-###### Tableau 1 Caractéristiques des patients et de leur suivi en établissement psychiatrique en 2023
-
 <!-- tableau id=p101-t286 pages=101 -->
-Tableau 1  Caractéristiques des patients et de leur suivi en établissement psychiatrique en 2023
+- **Titre** : Tableau 1  Caractéristiques des patients et de leur suivi en établissement psychiatrique en 2023
 
 |  | Ensemble des patients | Psychiatrie pour enfants et adolescents (≤ 16 ans)1 | Psychiatrie adulte (>16 ans)1 |
 | --- | --- | --- | --- |
@@ -2936,7 +2803,6 @@ Tableau 1  Caractéristiques des patients et de leur suivi en établissement ps
 
 <!-- p. 102 -->
 <!-- entete-page: Les patients suivis en psychiatrie 13 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 101 -->
 
 ###### Carte 1 Nombre de patients pris en charge à temps complet ou partiel en psychiatrie par département en 2023
 
@@ -2984,7 +2850,6 @@ Note > Les bornes correspondent à une répartition en quartiles. En 2023, le d�
 
 <!-- p. 103 -->
 <!-- entete-page: 13 Les patients suivis en psychiatrie -->
-<!-- pied-page: 102 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Un rebond au long cours des actes thérapeutiques réunissant plusieurs patients
 
@@ -3004,7 +2869,6 @@ par la hausse de la prise en charge des troubles de l’humeur (F3) et des troub
 
 <!-- p. 104 -->
 <!-- entete-page: Les patients suivis en psychiatrie 13 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 103 -->
 
 pour limiter la séparation de l’enfant de son envi­ ronnement familial et social. En 2023, les établis­ sements ont pris en charge 468 700 enfants et adolescents en ambulatoire (+0,3 % par rapport à 2022) [tableau 1]. Ces jeunes patients suivis en ambulatoire sont plus souvent des garçons (57 %). Ils ont bénéficié de 6,0 millions d’actes, réalisés essentiellement par des psychologues, des médecins psychiatres ou pédopsychiatres, ainsi que par des personnels de rééducation, en CMP dans 70 % des cas (contre 61 % pour les patients de plus de 16 ans). Les troubles du comportement et les troubles émotionnels de l’enfance et de l’adolescence (F9) constituent le motif de recours le plus fréquent en ambulatoire (30 % des patients parmi les garçons, et 21 % parmi les filles). Hormis ces diagnostics, les motifs de prises en charge principaux diffèrent selon le sexe. Les filles sont près de deux fois plus souvent prises en charge pour des troubles névrotiques, liés à des facteurs de stress ou somatoformes (F4), que les garçons (respectivement 21 % et 11 %). Les garçons sont pris en charge plus de deux fois plus souvent que les filles pour des troubles du déve­ loppement psychologique (F8) [respectivement 24 % et 11 %]. En 2023, 48 200 enfants et adolescents ont été
 
@@ -3025,7 +2889,7 @@ F90-F98
 F30-F39 F40-F48 F50-F79
 
 <!-- tableau id=p104-t363 pages=104 -->
-F99 Autres Non renseigné
+- **Titre** : F99 Autres Non renseigné
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3059,16 +2923,13 @@ F00-F09 : troubles mentaux organiques, y compris les troubles symptomatiques 
 
 <!-- p. 105 -->
 <!-- entete-page: 13 Les patients suivis en psychiatrie -->
-<!-- pied-page: 104 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 et des troubles émotionnels de l’enfance et de l’adolescence (F9). Les diagnostics des enfants et adolescents pris en charge à temps complet sont plus variés, et diffèrent beaucoup en fonction du sexe. La moitié des garçons sont hospitalisés à temps complet pour des troubles émotion­ nels de l’enfance et de l’adolescence (F9) [32 %]
 
 ou des troubles du développement psycholo­ gique (F8) [21 %], contre respectivement 16 % et 5 % des filles. Les troubles de l’humeur (F3) et les troubles névrotiques, liés à des facteurs de stress ou somatoformes (F4) concernent 50 % des filles hospitalisées à temps complet, contre 22 % des garçons.
 
-###### Tableau 2 Évolution du nombre de patients par sexe et type de prise en charge, selon le diagnostic principal, entre 2022 et 2023
-
 <!-- tableau id=p105-t198 pages=105 -->
-Tableau 2  Évolution du nombre de patients par sexe et type de prise en charge, selon le diagnostic principal, entre 2022 et 2023
+- **Titre** : Tableau 2  Évolution du nombre de patients par sexe et type de prise en charge, selon le diagnostic principal, entre 2022 et 2023
 
 |  |  | Évolution 2022-2023 des prises en charge à temps complet ou partiel › Femmes › en effectifs | Évolution 2022-2023 des prises en charge à temps complet ou partiel › Femmes › en % | Évolution 2022-2023 des prises en charge à temps complet ou partiel › Hommes › en effectifs | Évolution 2022-2023 des prises en charge à temps complet ou partiel › Hommes › en % | Évolution 2022-2023 des prises en charge ambulatoires › Femmes › en effectifs | Évolution 2022-2023 des prises en charge ambulatoires › Femmes › en % | Évolution 2022-2023 des prises en charge ambulatoires › Hommes › en effectifs | Évolution 2022-2023 des prises en charge ambulatoires › Hommes › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3084,13 +2945,15 @@ Tableau 2  Évolution du nombre de patients par sexe et type de prise en char
 | Autres | Motifs de recours aux soins et facteurs influant sur l’état de santé [Z00-Z99], symptômes [R00-R99] et autres diagnostics hors troubles mentaux | \+1 476 | \+12,7 | \+582 | \+4,6 | \+26 273 | \+11,8 | \+27 563 | \+12,5 |
 | Non renseigné | Non renseigné | -1 801 | -30,0 | -2 152 | -32,7 | -37 476 | -27,8 | -36 089 | -29,4 |
 | Total | Ensemble des diagnostics | \+3 767 | \+1,8 | \+1 418 | \+0,7 | \+26 254 | \+2,4 | \+13 047 | \+1,2 |
-<!-- /tableau -->
 
-Note > Les diagnostics de prise en charge sont codés par les équipes soignantes à partir de la classification internationale des maladies de l’Organisation mondiale de la santé (OMS), 10e révision (CIM-10). Des différences peuvent apparaître entre les sommes de pourcentages et le résultat réel, en raison des arrondis à une décimale. Lecture > Entre 2022 et 2023, le nombre de patientes avec un diagnostic de troubles mentaux organiques, y compris les troubles symptomatiques, prises en charge à temps complet ou partiel a diminué de 5,0 %, ce qui représente une baisse de 141 patientes. Champ > France (incluant Saint-Martin et Saint-Barthélemy, hors Mayotte), y compris le SSA. Sources > ATIH, RIM-P 2022 et 2023, traitements DREES.
+- **Note** : Les diagnostics de prise en charge sont codés par les équipes soignantes à partir de la classification internationale des maladies de l’Organisation mondiale de la santé (OMS), 10e révision (CIM-10). Des différences peuvent apparaître entre les sommes de pourcentages et le résultat réel, en raison des arrondis à une décimale.
+- **Lecture** : Entre 2022 et 2023, le nombre de patientes avec un diagnostic de troubles mentaux organiques, y compris les troubles symptomatiques, prises en charge à temps complet ou partiel a diminué de 5,0 %, ce qui représente une baisse de 141 patientes.
+- **Champ** : France (incluant Saint-Martin et Saint-Barthélemy, hors Mayotte), y compris le SSA.
+- **Source** : ATIH, RIM-P 2022 et 2023, traitements DREES.
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: Les patients suivis en psychiatrie 13 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 105 -->
 
 ###### Encadré Sources et méthodes
 
@@ -3120,7 +2983,6 @@ Le recueil d’informations médicalisé en psychiatrie (RIM-P), mis en place en
 
 <!-- p. 107 -->
 <!-- entete-page: 13 Les patients suivis en psychiatrie -->
-<!-- pied-page: 106 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Pour en savoir plus
 
@@ -3142,7 +3004,6 @@ Le recueil d’informations médicalisé en psychiatrie (RIM-P), mis en place en
 
 <!-- p. 108 -->
 <!-- entete-page: Les établissements d’hospitalisation -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 107 -->
 
 ### à domicile 14
 
@@ -3162,12 +3023,9 @@ Fin 2023, les 109 établissements du secteur privé à but non lucratif représe
 
 <!-- p. 109 -->
 <!-- entete-page: 14 Les établissements d’hospitalisation à domicile -->
-<!-- pied-page: 108 Les établissements de santé en 2023 > Édition 2025 > DREES -->
-
-###### Tableau 1 Capacités et activité des établissements d’HAD selon leur statut juridique en 2023
 
 <!-- tableau id=p109-t090 pages=109 -->
-Tableau 1  Capacités et activité des établissements d’HAD selon leur statut juridique en 2023
+- **Titre** : Tableau 1  Capacités et activité des établissements d’HAD selon leur statut juridique en 2023
 
 | Statut juridique des établissements | Nombre d’établissements | Nombre de patients pouvant être pris en charge simultanément1 | Nombre de séjours (en milliers) | Nombre de journées de présence (en milliers) | Pour les séjours terminés2 en 2023 Durée moyenne Durée des séjours moyenne monoséquences3 (en journées) (en journées) | Pour les séjours terminés2 en 2023 Durée moyenne Durée des séjours moyenne monoséquences3 (en journées) (en journées) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3208,7 +3066,6 @@ HAD : hospitalisation à domicile. Note > Le nombre de patients pouvant être 
 
 <!-- p. 110 -->
 <!-- entete-page: Les établissements d’hospitalisation à domicile 14 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 109 -->
 
 122 établissements du secteur public (dont 106 centres hospitaliers) et 62 cliniques privées représentent respectivement 22,1 % et 21,1 % des capacités de prise en charge en HAD. La part des cliniques privées, qui n’était que de 16,6 % en 2013, rejoint progressivement celle du public.
 
@@ -3270,7 +3127,6 @@ HAD : hospitalisation à domicile. Champ > France (incluant Saint-Martin et Sa
 
 <!-- p. 111 -->
 <!-- entete-page: 14 Les établissements d’hospitalisation à domicile -->
-<!-- pied-page: 110 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Ainsi, les soins de cancérologie et la périnatalité, pour lesquels les séjours sont réduits à quelques jours (voir fichier supplémentaire en ligne B 1 « Les patients hospitalisés à domicile »), sont plus répandus dans les secteurs public et privé à but non lucratif (graphique 3). À l’inverse, les séjours pour soins palliatifs, pansements com­ plexes et soins spécifiques, plus longs, sont un peu plus fréquents dans les cliniques privées.
 
@@ -3376,7 +3232,6 @@ HAD : hospitalisation à domicile. 1. Les autres motifs de prise en charge reg
 
 <!-- p. 112 -->
 <!-- entete-page: Les établissements d’hospitalisation à domicile 14 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 111 -->
 
 ###### Carte 1 Densité des capacités de prise en charge en HAD par région en 2023
 
@@ -3412,7 +3267,6 @@ D’après la circulaire du 30 mai 20001, « l’HAD concerne les malades attei
 
 <!-- p. 113 -->
 <!-- entete-page: 14 Les établissements d’hospitalisation à domicile -->
-<!-- pied-page: 112 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 En 2012, des décrets ouvrent son champ d’intervention à tous les établissements sociaux et médico-sociaux avec hébergement. La circulaire du 4 décembre 20133 indique que le développement de l’HAD s’inscrit dans la stratégie nationale de santé et définit quatre objectifs pour structurer l’offre sur le territoire. Le plan national « Soins palliatifs 2015-2018 »4 conforte, lui aussi, la place de l’HAD en fixant des objectifs de prescription pour développer cette prise en charge particulière à tous les établissements de santé. Dans le cadre de la réforme des autorisations5, l’HAD devient une activité de soin à part entière, à l’instar par exemple des activités de MCO ou de SMR.
 
@@ -3444,7 +3298,6 @@ En 2012, des décrets ouvrent son champ d’intervention à tous les établissem
 
 <!-- p. 114 -->
 <!-- entete-page: L’offre de soins médicaux -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 113 -->
 
 ### 15 et de réadaptation dans les établissements de santé
 
@@ -3464,16 +3317,13 @@ sans précédent, du fait des déprogrammations massives d’interventions liée
 
 <!-- p. 115 -->
 <!-- entete-page: 15 L’offre de soins médicaux et de réadaptation dans les établissements de santé -->
-<!-- pied-page: 114 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 +4,1 % en 2023, après +2,4 % et +2,7 % en 2022). Cette reprise est essentiellement portée par l’ac­ tivité d’hospitalisation à temps partiel, dont le nombre de séjours (respectivement de journées) a augmenté de 15,2 % en moyenne de 2020 à 2023 (+21,5 % pour le nombre de journées). En 2023, les établissements de santé comp­ tabilisent ainsi 1,4 million de séjours de SMR (dont 36 % à temps partiel), pour 35,1 millions de journées (dont 15  % à temps partiel), ce qui représente 28 % de l’activité hospitalière totale (s’agissant du nombre de journées). Si ces chiffres globaux restent en deçà de leurs niveaux d’avant la crise sanitaire (1,5  million de séjours et 37,4  millions de journées en 2019), ils les dépassent pour le temps partiel (506 000 séjours pour 5,4 millions de journées
 
 en 2023, contre 433 900 séjours pour 4,6 millions de journées en 2019). Considérant la répartition de l’activité par secteur, la part relative du secteur privé à but non lucratif est un peu plus faible en nombre de journées (26 %) qu’en nombre de lits et de places (29 %) ou de séjours (28 %). Cette situation est liée au fait que, si l’hospitalisation complète domine encore largement l’activité de SMR (85 % des journées), l’hospitalisation partielle est plus développée dans le secteur privé (19 % des journées dans le secteur privé à but lucratif et non lucratif, contre 9  % dans le secteur public). Ces différences pourraient s’expliquer, en partie, par la diversité des patientèles prises en charge. Par exemple, les patients des établissements privés à but non lucratif sont en moyenne plus jeunes.
 
-###### Tableau 1 Capacités, activité et personnel des établissements disposant de capacités de SMR selon leur statut juridique en 2023
-
 <!-- tableau id=p115-t322 pages=115 -->
-Tableau 1  Capacités, activité et personnel des établissements disposant de capacités de SMR selon leur statut juridique en 2023
+- **Titre** : Tableau 1  Capacités, activité et personnel des établissements disposant de capacités de SMR selon leur statut juridique en 2023
 
 |  | Secteur public | Secteur privé à but non lucratif | Secteur privé à but lucratif | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -3492,7 +3342,6 @@ SMR : soins médicaux et de réadaptation ; ETP : équivalent temps plein. 1.
 
 <!-- p. 116 -->
 <!-- entete-page: L’offre de soins médicaux et de réadaptation dans les établissements de santé 15 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 115 -->
 
 Enfin, la durée moyenne des séjours d’hospitali­ sation à temps complet est plus élevée dans les cliniques privées, où elle atteint 39,6 jours, contre 35,9 jours dans les hôpitaux publics et 35,7 jours dans les établissements privés à but non lucratif.
 
@@ -3586,7 +3435,6 @@ Note > Soins de suite et de réadaptation (SSR) avant 2023, soins médicaux et d
 
 <!-- p. 117 -->
 <!-- entete-page: 15 L’offre de soins médicaux et de réadaptation dans les établissements de santé -->
-<!-- pied-page: 116 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Les patients avec diagnostic de Covid-19 repré­ sentent une part plus importante des journées que des séjours, car leur durée moyenne de séjour (DMS) est particulièrement élevée  : 61,4 jours, contre 35,6 jours pour les autres séjours. Par ailleurs, la DMS pour les séjours avec diagnostic de Covid-19 a fortement aug­ menté par rapport à 2020 (38,8 jours) et même par rapport à 2022 (53,1 jours), ce qui pourrait s’expliquer par la prise en charge de patients atteints de « Covid long », c’est-à-dire présen­ tant des symptômes prolongés (plus de quatre semaines après l’infection).
 
@@ -3608,16 +3456,13 @@ Calculé en équivalent temps plein (ETP), le per­ sonnel non médical des éta
 
 <!-- p. 118 -->
 <!-- entete-page: L’offre de soins médicaux et de réadaptation dans les établissements de santé 15 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 117 -->
 
 effet dans d’autres (carte 1). Ainsi, la région Occi­ tanie, avec une densité de 495 lits et places de SMR pour 100 000 habitants de 50 ans ou plus, occupe la deuxième place des régions métropo­ litaines les mieux dotées. Cependant, les den­ sités infrarégionales y sont très hétérogènes : sur les treize départements qui la composent,
 
 six ont des densités supérieures à 510 lits et places pour 100  000  habitants de 50  ans ou plus (correspondant au dernier quintile au niveau national), alors que six autres ont des densités inférieures à 409 lits et places pour 100 000 habitants de 50 ans ou plus (correspon­ dant à la médiane).
 
-###### Tableau 2 Solde entre les taux de fuite et les taux d’entrée en SMR selon la région d’hospitalisation en 2023
-
 <!-- tableau id=p118-t194 pages=118 -->
-Tableau 2  Solde entre les taux de fuite et les taux d’entrée en SMR selon la région d’hospitalisation en 2023
+- **Titre** : Tableau 2  Solde entre les taux de fuite et les taux d’entrée en SMR selon la région d’hospitalisation en 2023
 
 |  | Densité de lits et de places1 | Solde sur l’ensemble de l’activité2 | Rapport du taux d’hospitalisation standardisé au taux national3 |
 | --- | --- | --- | --- |
@@ -3646,7 +3491,6 @@ SMR : soins médicaux et de réadaptation. 1. Densité de lits et de places pour
 
 <!-- p. 119 -->
 <!-- entete-page: 15 L’offre de soins médicaux et de réadaptation dans les établissements de santé -->
-<!-- pied-page: 118 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Carte 1 Densité de capacités en lits et places de SMR par département au 31 décembre 2023
 
@@ -3696,7 +3540,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 
 <!-- p. 120 -->
 <!-- entete-page: L’offre de soins médicaux et de réadaptation dans les établissements de santé 15 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 119 -->
 
 ###### Pour en savoir plus
 
@@ -3707,7 +3550,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 ###### Fichier supplémentaire en ligne sur le site internet de la DREES, rubrique Publications > collection Panoramas de la DREES : B2 • Les patients suivis en soins médicaux et de réadaptation
 
 <!-- p. 121 -->
-<!-- pied-page: 120 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### Les parcours de soins hospitaliers 16
 
@@ -3731,7 +3573,6 @@ huit et trente jours, pour 17 % entre un et trois mois, pour 8 % entre trois e
 
 <!-- p. 122 -->
 <!-- entete-page: Les parcours de soins hospitaliers 16 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 121 -->
 
 patients (7,9 %) ont été hospitalisés dans diffé­ rentes disciplines, ce qui recouvre alors une plus grande diversité d’intervenants et de coordina­ tion des soins.
 
@@ -3739,10 +3580,8 @@ patients (7,9 %) ont été hospitalisés dans diffé­ rentes disciplines, ce q
 
 Les patients sont âgés en moyenne de 50 ans (médiane à 54 ans) : 14 % ont moins de 18 ans, 25 % entre 18 et 44 ans, 41 % entre 45 et 74 ans et 20 % ont 75 ans ou plus. La proportion de femmes est de 54 %. Elle est naturellement plus élevée en raison des maternités, mais aussi des pathologies liées à la longévité, comme la cataracte ou les fractures du col du fémur. Les patients ayant été hospitalisés à plusieurs reprises ou ayant eu un épisode unique de soins hospitaliers avec plusieurs séjours sont en moyenne plus âgés (respectivement 58 ans et 64 ans, contre 45 ans pour ceux ayant connu un séjour unique d’hospitalisation). Hors mater­ nité (accouchées et nouveau-nés), l’âge moyen des patients hospitalisés à plusieurs reprises est
 
-###### Tableau 1 Caractéristiques des patients en fonction des parcours de soins hospitaliers en 2023
-
 <!-- tableau id=p122-t254 pages=122 -->
-Tableau 1  Caractéristiques des patients en fonction des parcours de soins hospitaliers en 2023
+- **Titre** : Tableau 1  Caractéristiques des patients en fonction des parcours de soins hospitaliers en 2023
 
 |  | Ensemble des patients | Patients (en %) | Hospitalisation unique | Patients (en %) | Épisode unique hospitalier | Patients (en %) | Hospitalisations multiples | Patients (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3762,7 +3601,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médica
 
 <!-- p. 123 -->
 <!-- entete-page: 16 Les parcours de soins hospitaliers -->
-<!-- pied-page: 122 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 de 59 ans, et celui des patients ayant eu un épi­ sode unique de soins hospitaliers composé de plusieurs séjours, de 66 ans, traduisant un épisode aigu plus difficile à surmonter. L’âge moyen des patients ayant connu un séjour unique s’élève, pour sa part, à 50 ans.
 
@@ -3770,10 +3608,8 @@ de 59 ans, et celui des patients ayant eu un épi­ sode unique de soins hospit
 
 ###### En 2023, 34 millions de séjours ont été réalisés, répartis dans dix-huit groupes médicaux de prise en charge (tableau 2), issus de l’algorithme
 
-###### Tableau 2 Groupes médicaux de prises en charge et caractéristiques des parcours de soins hospitaliers en 2023
-
 <!-- tableau id=p123-t181 pages=123 -->
-Tableau 2  Groupes médicaux de prises en charge et caractéristiques des parcours de soins hospitaliers en 2023
+- **Titre** : Tableau 2  Groupes médicaux de prises en charge et caractéristiques des parcours de soins hospitaliers en 2023
 
 | Nombre de séjours |  | Hospitalisation unique Nombre % Âge1 de patients |  |  | Épisode unique hospitalier Nombre % Âge1 de patients |  |  | Hospitalisations multiples Nombre % Âge1 de patients |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3802,7 +3638,6 @@ Tableau 2  Groupes médicaux de prises en charge et caractéristiques des parco
 
 <!-- p. 124 -->
 <!-- entete-page: Les parcours de soins hospitaliers 16 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 123 -->
 
 de groupage du PMSI. Les affections du sang et les tumeurs de siège diffus (tumeurs avec métastases) constituent, après les pathologies à traitements itératifs (dialyse, chimiothéra­ pie, radiothérapie), les groupes de pathologies concentrant la plus forte proportion de patients ayant été hospitalisés à plusieurs reprises dans l’année (les trois quarts). À l’opposé, le groupe des nouveau-nés, prématurés et
 
@@ -3834,7 +3669,6 @@ Les établissements transmettent une description anonyme détaillée par séjour
 
 <!-- p. 125 -->
 <!-- entete-page: 16 Les parcours de soins hospitaliers -->
-<!-- pied-page: 124 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 \> Groupes médicaux de prise en charge : ils sont constitués ici à partir du résultat de l’algorithme de groupage médico-économique appliqué automatiquement à la description médicale faite de chaque séjour (MCO) ou de chaque semaine (SMR), du code de mode de prise en charge principal (HAD) et du diagnostic principal (psychiatrie). L’algorithme de groupage est maintenu par l’ATIH.
 
@@ -3848,7 +3682,6 @@ Les établissements transmettent une description anonyme détaillée par séjour
 
 <!-- p. 127 -->
 <!-- entete-page: L’activité et les capacités d’accueil -->
-<!-- pied-page: 126 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### en soins critiques 17
 
@@ -3866,7 +3699,6 @@ Le nombre de lits en soins critiques a connu une augmentation régulière, de 1,
 
 <!-- p. 128 -->
 <!-- entete-page: L’activité et les capacités d’accueil en soins critiques 17 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 127 -->
 
 ###### En 2023, l’activité est moins importante qu’avant la crise sanitaire pour tous les types de soins critiques
 
@@ -3876,10 +3708,8 @@ L’activité en soins critiques a ensuite globale­ ment baissé entre 2019 et 
 
 du degré des tensions exercées sur les services de réanimation par les différentes vagues épi­ démiques entre 2020 et 2022, avec des pics d’activité très concentrés dans le temps et dans l’espace.
 
-###### Tableau 1 Activité et capacités d’accueil en soins critiques au 31 décembre 2023
-
 <!-- tableau id=p128-t268 pages=128 -->
-Tableau 1  Activité et capacités d’accueil en soins critiques au 31 décembre 2023
+- **Titre** : Tableau 1  Activité et capacités d’accueil en soins critiques au 31 décembre 2023
 
 |  | Réanimation › Adultes | Réanimation › Enfants | Soins intensifs › Cardiologie | Soins intensifs › Neurovasculaire | Soins intensifs › Autres | Surveillance continue › Adultes | Surveillance continue › Enfants | Ensemble des soins critiques |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3888,9 +3718,11 @@ Tableau 1  Activité et capacités d’accueil en soins critiques au 31 décemb
 | Nombre total de séjours | 243 828 | 18 604 | 267 365 | 89 281 | 107 419 | 445 455 | 77 962 | 1 125 848 |
 | Nombre de journées | 1 600 884 | 99 081 | 800 502 | 294 168 | 698 252 | 1 874 933 | 295 257 | 5 663 077 |
 | Durée moyenne de séjour | 6,6 | 5,3 | 3,0 | 3,3 | 6,5 | 4,2 | 3,8 | 5,0 |
-<!-- /tableau -->
 
-Note > Les berceaux ou couveuses de soins intensifs néonatals ou de réanimation néonatale ne sont pas comptabilisés. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Sources > DREES, SAE 2023, traitements DREES ; ATIH, PMSI-MCO 2023, traitements DREES.
+- **Note** : Les berceaux ou couveuses de soins intensifs néonatals ou de réanimation néonatale ne sont pas comptabilisés.
+- **Champ** : France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA.
+- **Source** : DREES, SAE 2023, traitements DREES ; ATIH, PMSI-MCO 2023, traitements DREES.
+<!-- /tableau -->
 
 ###### Graphique 1 Évolution du nombre de lits en soins critiques au 31 décembre depuis 2013
 
@@ -3920,7 +3752,6 @@ Note > Les berceaux ou couveuses de soins intensifs néonatals ou de réanimatio
 
 <!-- p. 129 -->
 <!-- entete-page: 17 L’activité et les capacités d’accueil en soins critiques -->
-<!-- pied-page: 128 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 L’activité a baissé dans les autres types d’unités de soins critiques en 2020, en raison notamment des nombreuses déprogrammations de soins au cours des vagues épidémiques, et elle n’a que peu rebondi depuis. En 2023, en soins intensifs et en surveillance continue, le nombre de jour­ nées est ainsi inférieur à celui de 2019, avec des niveaux plus bas de 3,0 % pour les soins intensifs et de 7,4 % pour la surveillance continue.
 
@@ -3958,7 +3789,6 @@ Note > Les nombres de journées en réanimation, soins intensifs et surveillance
 
 <!-- p. 130 -->
 <!-- entete-page: L’activité et les capacités d’accueil en soins critiques 17 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 129 -->
 
 Hors Mayotte, les départements et régions d’outre-mer (DROM) ont connu les plus grandes évolutions de leur densité de lits de réanimation entre 2013 et 2023, avec des améliorations per­ mettant d’atteindre un niveau proche de celui de la France métropolitaine : la densité de lits de réanimation progresse ainsi très fortement en Guadeloupe (+4,1 lits pour 100 000 habitants entre fin 2013 et fin 2023, soit +73,5 %), en Marti­ nique (+3,5, soit +75,7 %), à La Réunion (+3,3, soit +49,0 %) et en Guyane (+1,1, soit +19,1 %). Dans cette dernière, la densité de lits de réanimation, qui avait reculé de 19,5 % entre 2013 et 2019 alors que la population augmentait pendant cette période (+15,4 %), a fortement augmenté en 2020, mais elle reflue désormais et atteint 6,8 lits pour 100 000 habitants en 2023.
 
@@ -3994,7 +3824,6 @@ Note > Les bornes correspondent à une répartition en quintiles. Les berceaux o
 
 <!-- p. 131 -->
 <!-- entete-page: 17 L’activité et les capacités d’accueil en soins critiques -->
-<!-- pied-page: 130 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 après -0,6 lit en 2022). Elle est donc inférieure au niveau de fin 2020 (30,1 lits pour 100 000 habi­ tants) et même à celui d’avant la crise sanitaire (29,1). Elle reste plus élevée notamment en Guadeloupe (+4,2 lits pour 100 000 habitants entre fin 2019 et fin 2023), à La Réunion (+3,2), en
 
@@ -4038,7 +3867,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 
 <!-- p. 132 -->
 <!-- entete-page: L’activité et les capacités d’accueil en soins critiques 17 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 131 -->
 
 ###### Définitions
 
@@ -4061,7 +3889,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 ###### > Naouri, D., Jamme, M. (2024, juillet). L’évolution des séjours en réanimation entre 2014 et 2022 marquée par l’apparition du Covid-19. DREES, Études et Résultats, 1308.
 
 <!-- p. 133 -->
-<!-- pied-page: 132 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### La naissance : les maternités 18
 
@@ -4085,7 +3912,6 @@ sont mises en œuvre dans le secteur public. La seconde étape est amorcée avec
 
 <!-- p. 134 -->
 <!-- entete-page: La naissance : les maternités 18 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 133 -->
 
 800 000 par an : mais ils diminuent nettement durant la dernière décennie jusqu’à atteindre 626 800 accouchements et 639 500 naissances en 2023 (après 674  000  accouchements et 686  600 naissances en 2022) [tableau com­ plémentaire B]. Au cours de la même période, le nombre total de lits a été divisé par plus de deux : il est passé de 32 000 en 1975 à 13 300 fin 2023. Le taux d’utilisation des lits des mater­ nités a donc fortement augmenté, passant de 23 accouchements annuels par lit en moyenne en 1975 à 47 en 2023 (49 en 2022). Dans le même temps, la durée moyenne de séjour a diminué, passant de 8,0  jours en 1975 à 4,9  jours en 2013 et 4,6 jours en 2023.
 
@@ -4159,16 +3985,13 @@ Champ > France métropolitaine hors SSA ; France (incluant Saint-Martin et Saint
 
 <!-- p. 135 -->
 <!-- entete-page: 18 La naissance : les maternités -->
-<!-- pied-page: 134 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 En 2023, 37 % des maternités de France métro­ politaine (hors SSA) accueillent au moins 1 500 accouchements dans l’année, contre 13 % en 1996 (graphique 2). À l’opposé, 5 % d’entre elles prennent en charge moins de 300 accou­ chements dans l’année, une proportion en
 
 légère progression sur une décennie (elle était de 3 % en 2013). Ces maternités se situent majo­ ritairement dans des départements monta­ gneux (Hautes-Alpes, Savoie, Corse) ou ruraux (Ardèche, Ariège, Aveyron, Cantal, Corrèze, Dordogne).
 
-###### Tableau 1 Répartition des accouchements selon le type de maternité d’accueil en 1996, 2013 et 2023
-
 <!-- tableau id=p135-t178 pages=135 -->
-Tableau 1  Répartition des accouchements selon le type de maternité d’accueil en 1996, 2013 et 2023
+- **Titre** : Tableau 1  Répartition des accouchements selon le type de maternité d’accueil en 1996, 2013 et 2023
 
 |  | Année | Niveaux de spécialisation › Type 1 | Niveaux de spécialisation › Type 2a | Niveaux de spécialisation › Type 2b | Niveaux de spécialisation › Type 3 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4181,9 +4004,11 @@ Tableau 1  Répartition des accouchements selon le type de maternité d’accue
 | + | 1996 | 57 |  | 43 |  | 100 |
 | Part des accouchements (en %) | 2013 | 26 | 29 | 21 | 24 | 100 |
 | + | 2023 | 17 | 28 | 25 | 29 | 100 |
-<!-- /tableau -->
 
-Note > En 1996, les définitions de niveaux existaient déjà, sans être réglementaires (Ruffié et al., 1998). Champ > France métropolitaine, hors SSA. Sources > DREES, SAE 1996, 2013 et 2023, traitements DREES.
+- **Note** : En 1996, les définitions de niveaux existaient déjà, sans être réglementaires (Ruffié et al., 1998).
+- **Champ** : France métropolitaine, hors SSA.
+- **Source** : DREES, SAE 1996, 2013 et 2023, traitements DREES.
+<!-- /tableau -->
 
 ###### Graphique 2 Répartition des maternités selon leur nombre annuel d’accouchements en 1996, 2013 et 2023
 
@@ -4225,7 +4050,6 @@ Champ > France métropolitaine, hors SSA. Sources > DREES, SAE 1996, 2013 et 202
 
 <!-- p. 136 -->
 <!-- entete-page: La naissance : les maternités 18 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 135 -->
 
 ###### partielle, séances, etc.) et les facteurs de production associés (lits, places, équipements, personnel). Le nombre de naissances vivantes provient des données Insee issues de l’état civil.
 
@@ -4266,7 +4090,6 @@ Champ > France métropolitaine, hors SSA. Sources > DREES, SAE 1996, 2013 et 202
 ###### Fichier supplémentaire en ligne sur le site internet de la DREES, rubrique Publications > collection Panoramas de la DREES : D1 • La naissance : caractéristiques des accouchements
 
 <!-- p. 137 -->
-<!-- pied-page: 136 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### La médecine d’urgence 19
 
@@ -4284,16 +4107,13 @@ Les autorisations des SMUR et des structures des urgences peuvent être généra
 
 <!-- p. 138 -->
 <!-- entete-page: La médecine d’urgence 19 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 137 -->
 
 ###### Une diminution de 3,4 % du nombre annuel de passages en 2023
 
 En 2023, les structures des urgences ont pris en charge 20,8  millions de passages : c’est 3,4 % de moins qu’en 2022 et 4,9 % de moins qu’en 2019, avant la crise sanitaire liée à l’épi­ démie de Covid-19 [tableau 2 et graphique 1]. En 2023, le nombre de passages diminue dans toutes les régions métropolitaines, tandis qu’il continue à progresser dans les départements et régions d’outre-mer (DROM). Cette diminu­ tion pourrait s’expliquer par les mesures mises en place pour limiter l’afflux de patients ou en raison du manque de personnel : généralisation progressive du service d’accès aux soins (SAS), fermeture complète de structures d’urgences sur certains créneaux horaires, et mesures de régulation de l’accès au service des urgences conditionné à un appel préalable au service d’aide médicale urgente (Samu) ou au SAS1. De surcroît, elle est plus marquée dans les urgences pédiatriques (-10,6 %) que dans les urgences générales (-2,5 %), en raison potentiellement d’une épidémie de bronchiolite plus intense fin 2022 que fin 2023 et de la baisse du nombre des naissances en 2022 et 2023.
 
-###### Tableau 1 Nombre d’établissements de santé sièges de structures des urgences selon le statut et l’autorisation au 31 décembre 2023
-
 <!-- tableau id=p138-t304 pages=138 -->
-Tableau 1  Nombre d’établissements de santé sièges de structures des urgences selon le statut et l’autorisation au 31 décembre 2023
+- **Titre** : Tableau 1  Nombre d’établissements de santé sièges de structures des urgences selon le statut et l’autorisation au 31 décembre 2023
 
 |  | Établissements publics | Établissements privés à but non lucratif | Établissements privés à but lucratif | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -4316,7 +4136,6 @@ Samu : service d’aide médicale urgente ; SMUR : structure mobile d’urgence 
 
 <!-- p. 139 -->
 <!-- entete-page: 19 La médecine d’urgence -->
-<!-- pied-page: 138 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Sur le long cours, l’activité des urgences aug­ mentait régulièrement avant la crise sanitaire : entre 1996 et 2019, le nombre de passages en France métropolitaine, hors SSA2, a été multi­ plié par deux. Il a augmenté de manière conti­ nue, d’abord fortement entre 1996 et 2016 (+3,5 % par an en moyenne), puis à un rythme plus lent entre 2016 et 2019 (+1,6 % par an en moyenne, en France métropolitaine hors SSA, comme en France, SSA inclus). Il a subi une
 
@@ -4326,10 +4145,8 @@ Sur le long cours, l’activité des urgences aug­ mentait régulièrement avan
 
 En 2023, les structures des urgences accueillent chacune, en moyenne, 30 400 patients par an, le nombre moyen de passages étant un peu plus faible dans les structures des urgences pédia­ triques (26 400 passages par an en moyenne)
 
-###### Tableau 2 Nombre de passages aux urgences selon le statut et l’autorisation en 2023
-
 <!-- tableau id=p139-t222 pages=139 -->
-Tableau 2  Nombre de passages aux urgences selon le statut et l’autorisation en 2023
+- **Titre** : Tableau 2  Nombre de passages aux urgences selon le statut et l’autorisation en 2023
 
 | Établissements publics › Évolution 2023 2022-2023 (en %) | Établissements privés à but non lucratif › 2023 | Établissements privés à but non lucratif › Évolution 2022-2023 (en %) |  |  | Établissements privés à but lucratif | Établissements privés à but lucratif › 2023 | Établissements privés à but lucratif › Évolution 2022-2023 (en %) |  | Ensemble › 2023 | Ensemble › Évolution 2022-2023 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4349,7 +4166,7 @@ Tableau 2  Nombre de passages aux urgences selon le statut et l’autorisation 
 | 5 |  |  |  |  |  |  |  |  |  |  |
 | 0 |  |  |  |  |  |  |  |  |  |  |
 
-Sources > DREES, SAE 2022-2023, traitements DREES.
+- **Source** : DREES, SAE 2022-2023, traitements DREES.
 
 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023
 <!-- /tableau -->
@@ -4360,7 +4177,6 @@ Note > La modification du questionnaire relatif aux urgences et la référence a
 
 <!-- p. 140 -->
 <!-- entete-page: La médecine d’urgence 19 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 139 -->
 
 que dans les structures des urgences générales (30 900 passages par an). Par ailleurs, les struc­ tures des urgences générales des cliniques pri­ vées sont de plus petite taille (23 700 passages par an en moyenne) que celles des hôpitaux publics (33 100 passages par an) ou que celles des établissements privés à but non lucratif (28 600 passages par an). En 2023, tous secteurs confondus, 25 % des structures des urgences de France enre­ gistrent 40  000  passages ou plus par an et concentrent 47 % de l’ensemble des passages (tableau complémentaire A). À l’opposé, les structures des urgences recevant moins de 15 000 passages par an représentent 20 % du total des structures et traitent 7 % des passages. Entre 2013 et 2023, le nombre de structures des urgences a diminué de 5 %, alors que le nombre de passages progressait de 11 %, ce qui s’est tra­ duit par une augmentation du nombre de pas­ sages par structure (tableau complémentaire B). Au cours de cette même période, le nombre de structures enregistrant 40 000 passages ou plus a progressé de 36 % et la part relative des passages dans ces structures à forte activité a augmenté de 12 points.
 
@@ -4370,10 +4186,8 @@ En 2023, les Samu - Centre 15 ont traité 20,7 mil­ lions de dossiers de régu
 
 2022, en application d’une mission flash conduite sur les urgences et les soins non programmés, dont une campagne de communication auprès du public pour inciter les patients à appeler le 15 préalablement à tout déplacement aux urgences. Entre 2014 et 2019, le nombre de dossiers aug­ mentait modérément et régulièrement (+3,4 % en moyenne annuelle pour les dossiers de régulation, +4,6 % en moyenne annuelle pour les dossiers de régulation médicale), mais il avait déjà bondi en 2020 (respectivement +9,1 % et +10,0 %), notam­ ment en raison des recommandations de contac­ ter le Samu avant de se rendre aux urgences pendant la crise sanitaire. Au total, depuis 2014 (première année d’observation disponible), les dossiers de régulation ont augmenté de 48,1 %, et ceux de régulation médicale de 55,4 %.
 
-###### Tableau 3 Nombre de dossiers de régulation et nombre de dossiers de régulation médicale depuis 2014
-
 <!-- tableau id=p140-t423 pages=140 -->
-Tableau 3  Nombre de dossiers de régulation et nombre de dossiers de régulation médicale depuis 2014
+- **Titre** : Tableau 3  Nombre de dossiers de régulation et nombre de dossiers de régulation médicale depuis 2014
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4382,7 +4196,7 @@ Tableau 3  Nombre de dossiers de régulation et nombre de dossiers de régulati
 <!-- /tableau -->
 
 <!-- tableau id=p140-t551 pages=140 -->
-Champ > France (incluant Saint-Martin et Saint-Barthélemy). Sources > SAE 2014-2023, traitements DREES.
+- **Titre** : Champ > France (incluant Saint-Martin et Saint-Barthélemy). Sources > SAE 2014-2023, traitements DREES.
 
 | Encadré | Sources et méthodes |
 | --- | --- |
@@ -4394,7 +4208,6 @@ Champ
 
 <!-- p. 141 -->
 <!-- entete-page: 19 La médecine d’urgence -->
-<!-- pied-page: 140 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Sources
 
@@ -4426,7 +4239,6 @@ La statistique annuelle des établissements de santé (SAE) de la DREES décrit 
 
 <!-- p. 142 -->
 <!-- entete-page: Les interruptions volontaires -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 141 -->
 
 ### de grossesse 20
 
@@ -4446,7 +4258,6 @@ Le nombre d’IVG est stable en établissements de santé depuis trois ans (grap
 
 <!-- p. 143 -->
 <!-- entete-page: 20 Les interruptions volontaires de grossesse -->
-<!-- pied-page: 142 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Graphique 1 Évolution du taux de recours à l’IVG et de l’indice conjoncturel d’avortement depuis 1990
 
@@ -4554,7 +4365,6 @@ Note > Les bornes correspondent à une répartition en quartiles. Lecture > 8,9�
 
 <!-- p. 144 -->
 <!-- entete-page: Les interruptions volontaires de grossesse 20 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 143 -->
 
 Ainsi, la part des IVG réalisées en établisse­ ments de santé est de 59 % en 2023 (contre 62 % en 2022 et 80 % en 2016). Hors établissement de santé, 89 000 IVG ont été pratiquées en 2023 en cabinets privés (y compris téléconsultations) et 11 500 en centres de santé ou centres de santé sexuelle (tableau complémen-taire A). La part des IVG réalisées hors établisse­ ment de santé demeure très inégale en fonction des départements. Moins de 2 % des IVG sont pratiquées hors établissement dans les départe­ ments de l’Orne, la Sarthe, la Haute-Vienne ou la Creuse [carte 2]. Cette tendance peut être liée aux caractéristiques de la population ou à un déficit d’offre de soins de ville concernant les IVG dans ces départements. À l’inverse, en France métropo­ litaine, plus de 2 IVG sur 3 sont réalisées hors éta­ blissement dans les Hautes-Alpes, en Haute-Saône ou dans les Hauts-de-Seine. Dans les DROM, le taux d’IVG effectuées hors établissement de santé témoigne aussi de fortes disparités et d’une forte
 
@@ -4638,7 +4448,6 @@ Lecture > En 2023, en excluant les reprises à la suite d’un échec de l’IVG
 
 <!-- p. 145 -->
 <!-- entete-page: 20 Les interruptions volontaires de grossesse -->
-<!-- pied-page: 144 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Les sages-femmes ont réalisé près de la moi­ tié des IVG en cabinets de ville en 2023, et 1 200 sages-femmes ont pratiqué au moins une IVG dans l’année. 1 000 médecins généralistes et 900 gynécologues sont également concernés.
 
@@ -4682,7 +4491,6 @@ Note > Les bornes correspondent à une répartition en quartiles. Lecture > 40,3
 
 <!-- p. 146 -->
 <!-- entete-page: Les interruptions volontaires de grossesse 20 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 145 -->
 
 ###### Encadré Sources et méthodes
 
@@ -4706,7 +4514,6 @@ Toutes les IVG de chaque femme ont été chaînées entre 2016 et 2023, quand c�
 
 <!-- p. 147 -->
 <!-- entete-page: 20 Les interruptions volontaires de grossesse -->
-<!-- pied-page: 146 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Pour en savoir plus
 
@@ -4724,7 +4531,6 @@ Toutes les IVG de chaque femme ont été chaînées entre 2016 et 2023, quand c�
 
 <!-- p. 149 -->
 <!-- entete-page: Les médicaments et dispositifs -->
-<!-- pied-page: 148 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### 21 médicaux onéreux
 
@@ -4744,7 +4550,6 @@ Entre 2018 et 2023, cette dépense a progressé à un rythme beaucoup plus rapid
 
 <!-- p. 150 -->
 <!-- entete-page: Les médicaments et dispositifs médicaux onéreux 21 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 149 -->
 
 de santé (ANSM) et la Haute Autorité de santé (HAS) pour une indication, sur demande du laboratoire. Les médicaments disposant d’une AAC sont ceux n’ayant pas vocation à être commerciali­ sés, sans essai clinique en cours et n’ayant fait l’objet d’aucune démarche en vue d’obtenir une AMM. À la demande des professionnels de santé ou de sa propre initiative, l’ANSM évalue et décide de délivrer l’AAC pour une indication. Les médicaments bénéficiant d’une AAP ou d’une AAC sont fournis à l’établissement de santé par le laboratoire titulaire des droits d’exploita­ tion, qui en fixe le prix2. Les montants consacrés à ces médicaments peuvent être sujets à de fortes variations selon les années, au gré des inscriptions et radiations des médicaments.
 
@@ -4764,7 +4569,6 @@ Parmi les dix substances actives qui représentent les plus fortes dépenses, se
 
 <!-- p. 151 -->
 <!-- entete-page: 21 Les médicaments et dispositifs médicaux onéreux -->
-<!-- pied-page: 150 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 en progression en 2023, à la fois s’agissant des dépenses (+11,7 %) et du volume (+7,9 %). Depuis 2020, ces trois antinéoplasiques représentent les trois premiers postes de dépenses et totalisent, à eux seuls, près de la moitié de la dépense de la liste en sus en 2023. Comme en 2022, le quatrième poste de dépense est occupé par un anti-infectieux, l’im­ munoglobuline normale humaine, inscrit sur la liste en sus depuis plus de dix ans. La dépense liée à cette substance active reste au-dessus
 
@@ -4840,7 +4644,6 @@ AAP : autorisation d’accès précoce ; AAC : autorisation d’accès compas
 
 <!-- p. 152 -->
 <!-- entete-page: Les médicaments et dispositifs médicaux onéreux 21 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 151 -->
 
 l’éculizumab, autre immunosuppresseur, sont en net recul en 2023 (-21,4 %). Sixième poste de dépense de la liste en sus en 2022, il rétrograde à la neuvième place en 2023.
 
@@ -4906,7 +4709,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; HAD : hospitalisati
 
 <!-- p. 153 -->
 <!-- entete-page: 21 Les médicaments et dispositifs médicaux onéreux -->
-<!-- pied-page: 152 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Le troisième est un médicament indiqué dans les traitements des tumeurs du système lym­ phatique (organes comportant des globules blancs et les vaisseaux qui les transportent) [Yescarta®], qui a été délivré 325 fois pour un montant de 115,3 millions d’euros, soit dix fois plus qu’en 2022, en montant et en volume. Le quatrième est un médicament préconisé dans le traitement du cancer des bronches (Imfinzi®), il totalise une dépense de 108,2 millions d’euros, soit deux fois plus qu’en 2022. Un médicament recommandé dans le traitement du cancer du sein (Trodelvy®) conserve sa cinquième place en 2023, pour un montant de 67 millions d’eu­ ros, en hausse de 113 %.
 
@@ -4947,7 +4749,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie. Dispositifs médicaux 
 
 <!-- p. 154 -->
 <!-- entete-page: Les médicaments et dispositifs médicaux onéreux 21 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 153 -->
 
 ###### Encadré Sources et méthodes
 
@@ -4991,7 +4792,6 @@ Spécialités pharmaceutiques de la liste en sus (hors rétrocession hospitaliè
 
 <!-- p. 155 -->
 <!-- entete-page: La part des établissements de santé -->
-<!-- pied-page: 154 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ### dans la consommation de soins 22
 
@@ -5015,16 +4815,13 @@ Les dépenses de soins hospitaliers dans le sec­ teur public augmentent de 5,4�
 
 <!-- p. 156 -->
 <!-- entete-page: La part des établissements de santé dans la consommation de soins 22 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 155 -->
 
 en 2023 (de respectivement +0,7 % et +2,5 %), mais reste inférieur de respectivement 14,2 % et 11,5 % à son niveau de 2019. La revalorisation du point d’indice de la fonc­ tion publique de 1,5 % en juillet 2023, à laquelle s’ajoutent des mesures spécifiques aux profes­ sionnels de santé, telles que la revalorisation des indemnités de garde ou de l’indemnité for­ faitaire de sujétion, entraîne une augmentation des rémunérations des salariés de 4,7 % dans le secteur hospitalier public, prolongeant la tendance à la hausse observée pendant la crise sanitaire (+5,3 % en 2022, après +7,4 % en 2021). Ce dynamisme des rémunérations continue de soutenir la croissance en valeur de la consom­ mation des soins hospitaliers publics (estimée par les coûts de production) [graphique 2]. Par ailleurs, les consommations intermédiaires progressent également en 2023, selon les pre­ mières estimations disponibles. Cette augmen­ tation est notamment due à la hausse des prix des matières premières, en particulier de l’éner­ gie, dont les effets se manifestent avec retard dans le secteur hospitalier public. En définitive, la valeur des soins délivrés par le
 
 secteur public croît de nouveau fortement en 2023 (+5,4 %, après +4,6 % en 2022 et +6,5 % en 2021). Cette augmentation s’explique par une nouvelle hausse du prix des soins délivrés par l’hôpital public (+3,6 %, après +5,9 % en 2022), tandis que le rebond de l’activité en volume reste limité.
 
-###### Tableau 1 Consommation de soins hospitaliers et part dans la consommation de soins et de biens médicaux depuis 2013
-
 <!-- tableau id=p156-t303 pages=156 -->
-Tableau 1  Consommation de soins hospitaliers et part dans la consommation de soins et de biens médicaux depuis 2013
+- **Titre** : Tableau 1  Consommation de soins hospitaliers et part dans la consommation de soins et de biens médicaux depuis 2013
 
 |  |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5041,13 +4838,15 @@ Tableau 1  Consommation de soins hospitaliers et part dans la consommation de 
 | Évolution (en %) | Volume | 1,6 | 3,1 | 2,4 | 3,8 | 2,9 | 3,2 | 1,6 | -3,5 | 9,5 | 3,1 | 6,3 |
 |  | Prix | -0,2 | -0,4 | -1,2 | -1,4 | -1,4 | -1,2 | 0,6 | 5,3 | -0,2 | 0,5 | 0,4 |
 | Part de la consommation de soins hospitaliers dans la consommation de soins et de biens médicaux (en %) |  | 46,8 | 46,9 | 46,8 | 46,8 | 46,9 | 46,9 | 46,9 | 48,9 | 48,6 | 48,8 | 49,1 |
-<!-- /tableau -->
 
-Note > Le secteur public est défini par le mode de financement et regroupe les établissements publics et la quasi-totalité des établissements privés à but non lucratif. Le secteur privé à but lucratif regroupe les établissements privés à but lucratif et le reste des établissements privés à but non lucratif. Lecture > En 2023, la consommation de soins hospitaliers s’élève à 122,1 milliards d’euros. Elle augmente de 5,7 % en valeur. Cette évolution se décompose en une hausse du volume de soins de 2,8 % et une hausse des prix de 2,8 %. Champ > France (non compris Saint-Martin et Saint-Barthélemy), y compris le SSA. Source > DREES, comptes de la santé.
+- **Note** : Le secteur public est défini par le mode de financement et regroupe les établissements publics et la quasi-totalité des établissements privés à but non lucratif. Le secteur privé à but lucratif regroupe les établissements privés à but lucratif et le reste des établissements privés à but non lucratif.
+- **Lecture** : En 2023, la consommation de soins hospitaliers s’élève à 122,1 milliards d’euros. Elle augmente de 5,7 % en valeur. Cette évolution se décompose en une hausse du volume de soins de 2,8 % et une hausse des prix de 2,8 %.
+- **Champ** : France (non compris Saint-Martin et Saint-Barthélemy), y compris le SSA.
+- **Source** : DREES, comptes de la santé.
+<!-- /tableau -->
 
 <!-- p. 157 -->
 <!-- entete-page: 22 La part des établissements de santé dans la consommation de soins -->
-<!-- pied-page: 156 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Graphique 1 Évolution de la part de la consommation de soins hospitaliers dans la consommation effective des ménages depuis 2013
 
@@ -5121,7 +4920,6 @@ Note > Le secteur public regroupe les établissements publics et la quasi-totali
 
 <!-- p. 158 -->
 <!-- entete-page: La part des établissements de santé dans la consommation de soins 22 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 157 -->
 
 ###### La consommation de soins hospitaliers privés atteint 28 milliards d’euros en 2023
 
@@ -5129,10 +4927,8 @@ En 2023, les soins hospitaliers fournis par le sec­ teur privé à but lucratif
 
 +7,5 % en 2023). Cette évolution s’explique par une augmentation du nombre de séjours, portée par une hausse du recours à l’hospitalisation. La consommation de SMR continue de croître en 2023 (+3,2 %, après +2,1 % en 2022). Cette hausse s’explique par un rebond de l’activité à temps complet, mais surtout par le maintien de la ten­ dance haussière de l’activité à temps partiel. La consommation de soins d’HAD continue de progresser en 2023 (+5,4 %), après une année de forte hausse en 2022 (+8,4 %), la crise sanitaire ayant déporté une partie de l’activité vers le domicile des patients. Les dépenses de psychia­ trie décélèrent légèrement par rapport à 2022, mais restent dynamiques (+3,8 %, après +4,8 %). Les dépenses des médicaments de la liste en sus ou en accès dérogatoire2 sont très dynamiques, après avoir été également en forte croissance l’année précédente (+11,7 % en 2023, après +9,6 % en 2022). En 2023 comme en 2022, cette évolution est notamment portée par les antinéoplasiques (ralentisseurs de développement des tumeurs).
 
-###### Tableau 2 Décomposition de la dépense des soins hospitaliers dans le secteur privé à but lucratif de 2021 à 2023
-
 <!-- tableau id=p158-t369 pages=158 -->
-Tableau 2  Décomposition de la dépense des soins hospitaliers dans le secteur privé à but lucratif de 2021 à 2023
+- **Titre** : Tableau 2  Décomposition de la dépense des soins hospitaliers dans le secteur privé à but lucratif de 2021 à 2023
 
 |  | Niveaux (en millions d’euros) › 2021 | Niveaux (en millions d’euros) › 2022 | Niveaux (en millions d’euros) › 2023 | Répartition (en %) › 2023 | Évolutions (en %) › 2022 | Évolutions (en %) › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5153,7 +4949,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; HAD : hospitalisation 
 
 <!-- p. 159 -->
 <!-- entete-page: 22 La part des établissements de santé dans la consommation de soins -->
-<!-- pied-page: 158 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Enfin, les dotations, qui incluent la garantie de financement (GF), les missions d’intérêt général et d’aide à la contractualisation (Migac), l’inci­ tation financière à la qualité (Ifaq), ainsi que le coefficient prudentiel, sont divisées par deux (-55,8 % entre 2022 et 2023, passant de 2 801 à 1 237 millions d’euros). Cela s’explique par la cessation de la GF, après des baisses progressives entre 2020 et 2022.
 
@@ -5201,7 +4996,6 @@ Champ > France (non compris Saint-Martin et Saint-Barthélemy), y compris le SSA
 
 <!-- p. 160 -->
 <!-- entete-page: La part des établissements de santé dans la consommation de soins 22 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 159 -->
 
 \> Secteur public : il regroupe les hôpitaux publics et la quasi-totalité des établissements privés à but non lucratif. Dans les comptes de la santé, le secteur public est considéré comme un secteur non marchand. La consommation de soins hospitaliers du secteur public y est donc évaluée en fonction des coûts des différents facteurs de production : rémunération des salariés, consommation intermé­ diaire, impôts sur la production nette des subventions et consommation de capital fixe.
 
@@ -5223,7 +5017,6 @@ Champ > France (non compris Saint-Martin et Saint-Barthélemy), y compris le SSA
 
 <!-- p. 161 -->
 <!-- entete-page: La situation économique -->
-<!-- pied-page: 160 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 23
 
@@ -5245,7 +5038,6 @@ les tendances observées en 2022. La détério­ ration de la situation financi�
 
 <!-- p. 162 -->
 <!-- entete-page: La situation économique et financière des hôpitaux publics 23 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 161 -->
 
 ###### Graphique 1 Compte de résultat des hôpitaux publics depuis 2005
 
@@ -5317,10 +5109,8 @@ Résultat financier Résultat exceptionnel Résultat net
 
 Note > Le compte 7722 (produits sur exercices antérieurs à la charge de l’Assurance maladie) est exclu du résultat exceptionnel et inclus dans le résultat d’exploitation, mais cette correction n’est pas effective entre 2006 et 2011 inclus, étant donné que le compte 772 n’est pas subdivisé sur cette période (anciennes instructions budgétaires et comptables M21). Champ > France (incluant Saint-Martin et Saint-Barthélemy), hors SSA. Sources > DGFiP, traitements DREES.
 
-###### Tableau 1 Excédent ou déficit des hôpitaux publics depuis 2014
-
 <!-- tableau id=p162-t368 pages=162 -->
-Tableau 1  Excédent ou déficit des hôpitaux publics depuis 2014
+- **Titre** : Tableau 1  Excédent ou déficit des hôpitaux publics depuis 2014
 
 | Catégorie | 2023 Poids dans les Effectif recettes (en %) | 2023 Poids dans les Effectif recettes (en %) | 2014 | Excédent ou déficit de 2014 à 2023 (en % des recettes) 2015 2016 2017 2018 2019 2020 2021 2022 | Excédent ou déficit de 2014 à 2023 (en % des recettes) 2015 2016 2017 2018 2019 2020 2021 2022 | Excédent ou déficit de 2014 à 2023 (en % des recettes) 2015 2016 2017 2018 2019 2020 2021 2022 | Excédent ou déficit de 2014 à 2023 (en % des recettes) 2015 2016 2017 2018 2019 2020 2021 2022 | Excédent ou déficit de 2014 à 2023 (en % des recettes) 2015 2016 2017 2018 2019 2020 2021 2022 | Excédent ou déficit de 2014 à 2023 (en % des recettes) 2015 2016 2017 2018 2019 2020 2021 2022 | Excédent ou déficit de 2014 à 2023 (en % des recettes) 2015 2016 2017 2018 2019 2020 2021 2022 | Excédent ou déficit de 2014 à 2023 (en % des recettes) 2015 2016 2017 2018 2019 2020 2021 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5339,7 +5129,6 @@ AP-HP : Assistance publique - Hôpitaux de Paris ; CHR : centre hospitalier r
 
 <!-- p. 163 -->
 <!-- entete-page: 23 La situation économique et financière des hôpitaux publics -->
-<!-- pied-page: 162 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 à être excédentaire (depuis 2014), augmente et dépasse son niveau d’avant crise (435 millions d’euros en 2023, contre 388 millions d’euros en 2019). Il est à son plus haut niveau depuis 2005.
 
@@ -5359,7 +5148,6 @@ La progression des recettes totales des hôpi­ taux publics se poursuit et s’
 
 <!-- p. 164 -->
 <!-- entete-page: La situation économique et financière des hôpitaux publics 23 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 163 -->
 
 budget principal des hôpitaux publics à hauteur de 75,9 milliards d’euros (titre 1), en hausse de 5,7 % par rapport à 2022 (71,8 milliards d’euros) et de 30,1 % par rapport à 2019 (58,3 milliards d’euros). La part des produits financés par l’As­ surance maladie, largement majoritaire, baisse pour la deuxième année consécutive (76,4 % en 2023, après 77,1 % en 2022), mais reste supé­ rieure à son niveau d’avant crise (75,2 % en 2019).
 
@@ -5370,7 +5158,7 @@ ayant un niveau d’activité fragile tout en incitant à la reprise de l’acti
 ###### Tableau 2 Produits et charges des hôpitaux publics (budget principal) depuis 2019
 
 <!-- tableau id=p164-t310 pages=164 -->
-En milliards d’euros
+- **Titre** : En milliards d’euros
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -5395,7 +5183,6 @@ EPRD : état prévisionnel des recettes et des dépenses. Champ > France (inclu
 
 <!-- p. 165 -->
 <!-- entete-page: 23 La situation économique et financière des hôpitaux publics -->
-<!-- pied-page: 164 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Comptes, 2023) et 1,1 milliard d’euros en 2023 (PLFSS pour 2025, Annexe 5). Des ressources supplémentaires ont également été allouées aux établissements de santé pour compenser les revalorisations salariales accordées en vue de renforcer l’attractivité des carrières, ainsi que pour lutter contre l’inflation. Les ressources issues de la participation des assurances complémentaires et des patients aux soins hospitaliers (titre 2), en hausse de 4,6 %, atteignent 5,8 milliards d’euros en 2023 (après 5,6 milliards d’euros en 2022). Elles représentent 5,9 % des produits, soit 1,3 point de moins qu’en 2019. Les autres produits (titre 3), en hausse de 12,5 %, atteignent 17,7 milliards d’euros (après 15,7 milliards d’euros en 2022) et représentent 17,8 % des produits, comme en 2019 (17,7 %). Ils correspondent, par exemple, aux recettes issues des prestations non médicales en direction prin­ cipalement des patients et des accompagnants, aux subventions d’exploitation et aux fonds reçus, dont le Fonds pour l’emploi hospitalier (FEH) et le Fonds pour la modernisation et l’inves­ tissement en santé (FMIS), à des remboursements de frais et transferts de charges, ou encore aux produits financiers et aux produits exceptionnels liés à des cessions d’immobilisations.
 
@@ -5407,7 +5194,6 @@ sement d’une prime de pouvoir d’achat pour lutter contre l’inflation, ains
 
 <!-- p. 166 -->
 <!-- entete-page: La situation économique et financière des hôpitaux publics 23 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 165 -->
 
 ###### L’effort d’investissement des hôpitaux poursuit sa reprise
 
@@ -5481,7 +5267,6 @@ PPP : partenariat public-privé. Note > Les contrats de partenariat public-priv
 
 <!-- p. 167 -->
 <!-- entete-page: 23 La situation économique et financière des hôpitaux publics -->
-<!-- pied-page: 166 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 prises en charge des personnes âgées et 2 milliards d’euros en faveur du numérique en santé, dont 600 millions d’euros réservés au secteur médico-social. À l’exception des crédits dédiés au numérique en santé, les enveloppes d’aides aux investissements sont sous la responsabilité des agences régionales de santé (ARS), selon un pro­ cessus décrit dans la circulaire du 10 mars 2021. En 2023, la relance des investissements hospita­ liers s’observe à la fois pour les investissements de construction et « courants », à des rythmes toutefois contrastés. Après un net repli en 2020, l’effort d’investissement de construction, dont l’immobilier lourd, progresse pour la troisième année consécutive, bien que plus modérément (+0,2 point, après +0,3 point en 2021 et 2022). Il atteint 3,2 % des recettes en 2023 (contre 2,8 % en 2019, avant la crise sanitaire) [graphique 3]. L’évolution récente est cependant à nuancer : le renchérissement, depuis 2022, des coûts de construction en raison de la hausse des prix des matériaux et de l’énergie participe à l’augmentation du montant investi pour une opération donnée. L’effort d’investissement courant présente sa plus forte croissance depuis 2007 (+0,3 point), notamment avec la reprise des investissements d’équipement, qui en font partie (+0,1 point, après -0,1 point en 2022). Le financement des investissements hospita­ liers fait intervenir des sources variées, internes (capacité d’autofinancement [CAF]) ou externes
 
@@ -5547,7 +5332,6 @@ PPP : partenariats public-privé. Note > Cette distinction des investissements 
 
 <!-- p. 168 -->
 <!-- entete-page: La situation économique et financière des hôpitaux publics 23 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 167 -->
 
 Enfin, la dotation aux amortissements12 augmente légèrement, mais plus lentement que les recettes. Sa part dans ces dernières, stable autour de 7,0 % entre 2014 et 2020, baisse depuis, et s’établit à 6,1 % en 2023 (après 6,4 % en 2022). L’effort d’investisse­ ment demeure inférieur à la dotation aux amortis­ sements, ce qui témoigne d’une baisse du capital productif accumulé, qu’on enregistre sans disconti­ nuer depuis 2013. L’écart entre dotation aux amor­ tissements et investissement brut se réduit toutefois pour la troisième année consécutive. La baisse continue de l’investissement hospita­ lier depuis les plans Hôpital 2007 et Hôpital 2012 jusqu’en 2020 (en part de recettes) s’est accom­ pagnée d’une augmentation du taux de vétusté, un indicateur du besoin d’investissement requis pour maintenir en état les constructions ou les équipements de l’établissement. C’est encore le cas en 2023 pour les constructions, avec un taux de vétusté qui atteint 58,5 % (après 57,1 % en 2022). La problématique de renouvellement du bâti reste donc centrale, malgré la relance des investissements. Certaines opérations sus­ ceptibles d’être financées par ce biais n’ont pas encore été réellement lancées, le contexte économique ayant pu contraindre à redéfinir le plan de financement et à revoir le calendrier des opérations (Igas, 2024). En revanche, le taux de vétusté diminue légèrement, pour la troi­ sième année consécutive, pour les équipements (79,5 % en 2023, après 80,8 % en 2020, son der­ nier point haut), en rupture avec la tendance observée depuis 2015 (graphique 4).
 
@@ -5635,7 +5419,6 @@ Champ > France (incluant Saint-Martin et Saint-Barthélemy), hors SSA. Sources >
 
 <!-- p. 169 -->
 <!-- entete-page: 23 La situation économique et financière des hôpitaux publics -->
-<!-- pied-page: 168 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 dette aux capitaux permanents, s’établit à 45,0 %, après 45,7 % en 2022 (graphique 5). Cette baisse confirme le reflux entamé après le pic de 2018 (à 52,4 %), faisant suite à une progression conti­ nue depuis 2005. La proportion d’hôpitaux dont le ratio d’indépendance financière est supérieur à 50 % demeure quasi stable (19,6 % en 2023, après 19,5 % en 2022). Elle est nette­ ment inférieure au niveau atteint lors du dernier point haut (33,3 % en 2018). Ces améliorations s’expliquent principalement par les accords du Ségur de la santé, consolidés par l’article 50 de la LFSS pour 2021, qui prévoient un engagement de 6,5 milliards d’euros pour la restauration des capacités financières des hôpi­ taux d’ici 2029. En 2023, 657 millions d’euros ont été alloués en aides en capital14, s’ajoutant aux 648 millions d’euros versés en 2022 et 1,4 milliard d’euros versés en 2021. Initialement conçue comme une reprise de la dette, cette mesure prend plus concrètement la forme d’un soutien au désendettement, par un abondement des capitaux permanents15. Ces aides doivent per­
 
@@ -5731,7 +5514,6 @@ Note > Le ratio d’indépendance financière est l’un des critères permettan
 
 <!-- p. 170 -->
 <!-- entete-page: La situation économique et financière des hôpitaux publics 23 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 169 -->
 
 elle atteint la durée record de 16,8 ans (après 10,6 ans en 2022), soit près de dix ans de plus qu’en 2020, son dernier point bas (6,9  ans) [graphique 5]. Dans un contexte de baisse de l’encours de la dette, la hausse de cette durée, qui représente le nombre d’années nécessaire aux hôpitaux publics pour rembourser leur dette en y consacrant l’intégralité de leurs ressources propres, reflète la nette dégradation de la CAF, en raison notamment de la forte hausse des dépenses d’exploitation. Le bilan est donc contrasté : les effets des plans de soutien et de relance mis en place depuis la crise sanitaire se font sentir, mais dans un contexte sans précédent de dégradation des ressources générées par les établissements. Dans ces conditions, la part des établissements suren­ dettés16 repart à la hausse pour la deuxième année consécutive, sans pour autant retrouver son niveau d’avant crise. Elle atteint 36,3 % en 2023, après 33,6 % en 2022 et 41,5 % en 2019 (graphique 6 et tableau complémentaire A). En
 
@@ -5811,7 +5593,6 @@ Note > Distribution des établissements avec zéro, un, deux ou trois critères 
 
 <!-- p. 171 -->
 <!-- entete-page: 23 La situation économique et financière des hôpitaux publics -->
-<!-- pied-page: 170 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Encadré Sources et méthodes
 
@@ -5849,7 +5630,6 @@ Les données comptables des hôpitaux publics sont fournies par la DGFiP. Elles 
 
 <!-- p. 172 -->
 <!-- entete-page: La situation économique et financière -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 171 -->
 
 ### des cliniques privées à but lucratif 24
 
@@ -5863,7 +5643,6 @@ D’après de premières estimations1, la situation financière des cliniques pr
 
 <!-- p. 173 -->
 <!-- entete-page: 24 La situation économique et financière des cliniques privées à but lucratif -->
-<!-- pied-page: 172 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Le résultat net rapporté aux recettes des cliniques psychiatriques est plus de cinq fois supérieur à celui des cliniques de MCO
 
@@ -5943,12 +5722,9 @@ Note > Données provisoires pour 2023. Les données de 2012 à 2023 peuvent êtr
 
 <!-- p. 174 -->
 <!-- entete-page: La situation économique et financière des cliniques privées à but lucratif 24 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 173 -->
-
-###### Tableau 1 Compte de résultat des cliniques privées depuis 2018
 
 <!-- tableau id=p174-t081 pages=174 -->
-Tableau 1  Compte de résultat des cliniques privées depuis 2018
+- **Titre** : Tableau 1  Compte de résultat des cliniques privées depuis 2018
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5983,13 +5759,14 @@ Tableau 1  Compte de résultat des cliniques privées depuis 2018
 | Participation des salariés (en % des recettes) | -0,3 | -0,4 | -0,4 | -0,6 | -0,4 | -0,4 |
 | Impôts sur les bénéfices (en % des recettes) | -0,6 | -1,0 | -1,1 | -1,2 | -1,1 | -0,9 |
 | Résultat net (en % des recettes) | 1,9 | 1,6 | 2,6 | 3,4 | 3,0 | 1,8 |
-<!-- /tableau -->
 
-Note > Données provisoires pour 2023. Les données de 2018 à 2023 peuvent être révisées lors des prochaines éditions du fait de la réception de données complémentaires. Les dividendes versés aux actionnaires ne figurent pas dans ce tableau. Leur montant est très mal renseigné dans les liasses fiscales (moins de 6 % de remplissage depuis 2014). Le nombre de cliniques correspond au nombre d’entreprises distinctes (les Siren du Système d’identification au répertoire des entreprises), pour les établissements dans la catégorie juridique « privé à but non lucratif » de la SAE, et quel que soit le code d’activité principale d’exercice (APE) de l’unité légale. La proportion de répondants correspond au ratio du nombre de cliniques de la SAE ayant déposé leurs comptes auprès des greffes des tribunaux de commerce, dont le code APE prend la valeur 8610Z « activités hospitalières » (selon la nomenclature NAF, 2e révision), et du nombre de cliniques précédemment décrit. À titre d’illustration, 87 % des liasses fiscales des cliniques du champ SAE (sans restriction sur le code APE) sont disponibles auprès des greffes pour la période 2012-2023. Voir encadré Sources et méthodes pour plus de précisions. Champ > Cliniques privées de France (incluant Saint-Martin et Saint-Barthélemy), présentes dans la SAE. Sources > Greffes des tribunaux de commerce, SAE, traitements DREES.
+- **Note** : Données provisoires pour 2023. Les données de 2018 à 2023 peuvent être révisées lors des prochaines éditions du fait de la réception de données complémentaires. Les dividendes versés aux actionnaires ne figurent pas dans ce tableau. Leur montant est très mal renseigné dans les liasses fiscales (moins de 6 % de remplissage depuis 2014). Le nombre de cliniques correspond au nombre d’entreprises distinctes (les Siren du Système d’identification au répertoire des entreprises), pour les établissements dans la catégorie juridique « privé à but non lucratif » de la SAE, et quel que soit le code d’activité principale d’exercice (APE) de l’unité légale. La proportion de répondants correspond au ratio du nombre de cliniques de la SAE ayant déposé leurs comptes auprès des greffes des tribunaux de commerce, dont le code APE prend la valeur 8610Z « activités hospitalières » (selon la nomenclature NAF, 2e révision), et du nombre de cliniques précédemment décrit. À titre d’illustration, 87 % des liasses fiscales des cliniques du champ SAE (sans restriction sur le code APE) sont disponibles auprès des greffes pour la période 2012-2023. Voir encadré Sources et méthodes pour plus de précisions.
+- **Champ** : Cliniques privées de France (incluant Saint-Martin et Saint-Barthélemy), présentes dans la SAE.
+- **Source** : Greffes des tribunaux de commerce, SAE, traitements DREES.
+<!-- /tableau -->
 
 <!-- p. 175 -->
 <!-- entete-page: 24 La situation économique et financière des cliniques privées à but lucratif -->
-<!-- pied-page: 174 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 +5,0 % en 2023, +5,7 % en 2022 et +11,1 % en 2021, après +2,2 % par an en moyenne entre 2014 et 2020. En 2023, la hausse des recettes s’explique principalement par la dynamique croissante de l’activité des cliniques (+6,3 % par rapport à 2022 et +15,8 % par rapport à 2019) [voir fiche 22, « La part des établissements de santé dans la consomma­ tion de soins »]. En revanche, cette même année est marquée par la sortie progressive (ou le repli)
 
@@ -6067,7 +5844,6 @@ MCO : médecine, chirurgie, obstétrique et odontologie ; SMR : soins médicaux 
 
 <!-- p. 176 -->
 <!-- entete-page: La situation économique et financière des cliniques privées à but lucratif 24 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 175 -->
 
 ###### Les dépenses sont particulièrement dynamiques dans un contexte inflationniste
 
@@ -6147,7 +5923,6 @@ Note > Données provisoires pour 2023. Les données de 2012 à 2023 peuvent êtr
 
 <!-- p. 177 -->
 <!-- entete-page: 24 La situation économique et financière des cliniques privées à but lucratif -->
-<!-- pied-page: 176 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 établissements pour assurer leur financement et leur investissement. Celle-ci se replie fortement pour la deuxième année consécutive, particuliè­ rement en 2023, en lien avec la dégradation du résultat net. Elle atteint ainsi son niveau le plus bas depuis 2006, et s’établit à 2,9 % des recettes, après 3,7 % en 2022 et 4,5 % en 2021.
 
@@ -6161,7 +5936,6 @@ permanents (-3,5 points). En revanche, la durée apparente de la dette, qui rap
 
 <!-- p. 178 -->
 <!-- entete-page: La situation économique et financière des cliniques privées à but lucratif 24 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 177 -->
 
 ###### Graphique 4 Encours de la dette rapporté aux recettes, ratio d’indépendance financière et durée apparente de la dette des cliniques privées depuis 2006
 
@@ -6295,7 +6069,6 @@ Note > Données provisoires pour 2023. Les données de 2012 à 2023 peuvent êtr
 
 <!-- p. 179 -->
 <!-- entete-page: 24 La situation économique et financière des cliniques privées à but lucratif -->
-<!-- pied-page: 178 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Encadré Sources et méthodes
 
@@ -6321,7 +6094,6 @@ La disponibilité des comptes uniquement au niveau de l’ensemble de l’entit�
 
 <!-- p. 180 -->
 <!-- entete-page: La situation économique et financière des cliniques privées à but lucratif 24 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 179 -->
 
 ###### APE hospitalière, ayant également une activité secondaire non sanitaire, par exemple de maison de retraite. Dans ces cas-là, ces activités sont comprises dans les résultats financiers.
 
@@ -6349,7 +6121,6 @@ Enfin, certaines cliniques sont intégrées à des groupes de sociétés, dont l
 
 <!-- p. 183 -->
 <!-- entete-page: Annexe 1 -->
-<!-- pied-page: 182 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Glossaire économique et financier
 
@@ -6373,7 +6144,6 @@ M 21). Dans le budget global du secteur public, cette somme est majorée du co
 
 <!-- p. 184 -->
 <!-- entete-page: Annexe 1 > Glossaire économique et financier -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 183 -->
 
 ###### Chiffre d’affaires (CA) (secteur privé unique-ment) : il correspond aux produits de la vente de biens et de services par l’entité juridique, il est égal aux produits bruts d’exploitation, dont on soustrait la production stockée et immobilisée et les subventions d’exploitation.
 
@@ -6397,7 +6167,6 @@ Résultat exceptionnel : il comprend notam­ ment des opérations de gestion ou 
 
 <!-- p. 185 -->
 <!-- entete-page: Annexe 1 > Glossaire économique et financier -->
-<!-- pied-page: 184 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 Résultat net : solde final entre les dépenses et les recettes de l’exercice. Dans le secteur public, il correspond à la somme des résultats d’ex­ ploitation, exceptionnel et financier. Dans le secteur privé, il faut ajouter à cette somme les impôts sur les bénéfices, ainsi que les partici­ pations des salariés aux résultats de la clinique, participations qui permettent de redistribuer aux salariés une partie des bénéfices réalisés par la clinique et qui sont calculées directe­ ment à partir des bénéfices.
 
@@ -6421,7 +6190,6 @@ Taux de vétusté des investissements : mon­ tant des amortissements, ou perte 
 
 <!-- p. 186 -->
 <!-- entete-page: Annexe 1 > Glossaire économique et financier -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 185 -->
 
 ###### dans le secteur privé car les données sur les amortissements ou immobilisations sont insuf­ fisamment renseignées.
 
@@ -6437,7 +6205,6 @@ Durée apparente de la dette : encours de la dette rapporté à la capacité d�
 
 <!-- p. 187 -->
 <!-- entete-page: Annexe 2 Annexe 2 > Cadre juridique et institutionnel des établissements de santé Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 186 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Cadre juridique et institutionnel des établissements de santé
 
@@ -6457,7 +6224,6 @@ principal n’est ni industriel ni commercial, qu’ils sont dotés d’un conse
 
 <!-- p. 188 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 187 -->
 
 ###### Le statut des établissements privés de santé
 
@@ -6477,7 +6243,6 @@ Les établissements hospitaliers sont dénommés établissements de santé par l
 
 <!-- p. 189 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 188 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### L’amélioration de la qualité et de la sécurité des soins
 
@@ -6505,7 +6270,6 @@ Le groupement de coopération sanitaire (GCS), créé par les ordonnances de 199
 
 <!-- p. 190 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 189 -->
 
 Les GCS concernent potentiellement tous les secteurs : activités support (informatique, logis­ tique, fonctions administratives ou immobi­ lières), activités médico-techniques (pharmacie à usage intérieur, laboratoire, imagerie, blocs opératoires), activités de soins (interventions médicales croisées, permanence des soins) ou encore de recherche et d’enseignement. Ces coopérations poursuivent des objectifs variés et complémentaires : recherche de qua­ lité, acquisition d’équipements innovants ou encore performance interne. La mise en commun de moyens peut également être au service de l’exploitation d’autorisations d’activités de soins ou d’équipements médi­ caux lourds (EML), par le GCS lui-même (article L. 6133-1 du CSP) sur un site unique et pour le compte de ses membres, qui restent titulaires des autorisations. Ces GCS de moyens dits « exploitants » peuvent même opter pour une facturation directe sur autorisation du directeur général de l’ARS. Ce dispositif issu de l’ordon­ nance n° 2017-28 du 12 janvier 2017 a vocation à proposer un cadre adapté aux projets les plus intégrés. Les GCS peuvent détenir en propre cer­ taines activités de soins sans être érigés en éta­ blissements de santé (article R. 6133-21-1 du CSP). Les GCS peuvent également être constitués en établissements de santé (GCS-ES). Ceux-ci restent en nombre très limité, compte tenu du degré d’intégration requis. La vocation mixte des GCS (associant secteurs public et privé) apparaît complémentaire à la mise en place des groupements hospitaliers de territoire (GHT), qui constituent l’instrument pri­ vilégié des partenariats au sein du secteur public.
 
@@ -6523,7 +6287,6 @@ Les personnels intervenant dans les établissements publics sont en grande major
 
 <!-- p. 191 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 190 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 - des personnels titulaires relevant, au titre de leurs fonctions universitaires, de la fonction publique d’État – professeurs des universités-praticiens hospitaliers (PU-PH) et maîtres de conférences des universités-praticiens hospitaliers (MCU-PH) –, qui sont des fonc­ tionnaires en leur qualité de personnels ensei­ gnants titulaires des universités ;
 
@@ -6535,10 +6298,8 @@ Les praticiens hospitaliers (PH) ne relèvent pas de la fonction publique hospit
 
 ###### Tableau 1 Statuts et lieux d’exercice des médecins : tableau théorique
 
-###### Peu fréquent Situation majoritaire Situation impossible
-
 <!-- tableau id=p191-t287 pages=191 -->
-Peu fréquent Situation majoritaire Situation impossible
+- **Titre** : Peu fréquent Situation majoritaire Situation impossible
 
 | Statuts | + | Lieux d’exercice et types d’établissements | Lieux d’exercice et types d’établissements | Lieux d’exercice et types d’établissements |
 | --- | --- | --- | --- | --- |
@@ -6556,7 +6317,6 @@ CLCC : centre de lutte contre le cancer ; PU-PH : professeur des universités-pr
 
 <!-- p. 192 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 191 -->
 
 de santé pouvaient également recruter, sous certaines conditions, du personnel médical associé, c’est-à-dire n’ayant pas le plein exercice et non inscrit à l’ordre. Il s’agissait notamment des praticiens attachés associés et des assis­ tants associés dont les statuts ont été mis en extinction. Les praticiens à diplôme hors Union européenne (Padhue) relèvent désormais du sta­ tut de praticien associé (décret n° 2021-365 du
 
@@ -6566,7 +6326,6 @@ rémunération correspondant aux actes médi­ caux qu’ils réalisent. Quant a
 
 <!-- p. 193 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 192 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Le personnel non médical
 
@@ -6582,7 +6341,6 @@ a) elles organisent l’observation de la santé dans la région, en s’appuyan
 
 <!-- p. 194 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 193 -->
 
 c) elles établissent un programme annuel de contrôle du respect des règles d’hygiène, en fonction des orientations et des prio­ rités définies par le représentant de l’État territorialement compétent, réalisent ou font réaliser les prélèvements, analyses et vérifications prévus dans ce programme, et procèdent aux inspections nécessaires ; d) elles définissent et financent des actions
 
@@ -6596,7 +6354,6 @@ gration des services d’aide et de soins dans le champ de l’autonomie (articl
 
 <!-- p. 195 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 194 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Encadré 1 Les activités de soins et les équipements matériels lourds soumis à autorisation
 
@@ -6660,7 +6417,6 @@ Pour indiquer les services offerts par les établissements de santé, le fichier
 
 <!-- p. 196 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 195 -->
 
 f) Elles veillent à assurer l’accès à la prévention, à la promotion de la santé, aux soins de santé et aux services psychosociaux des personnes en situation de précarité ou d’exclusion. g) Elles définissent et mettent en œuvre, avec les organismes d’assurance maladie et la Caisse nationale de solidarité pour l’autonomie (CNSA), les actions régionales déclinant le plan national de gestion du risque et d’efficience du système de soins ou le complétant. Ces actions portent sur le contrôle et l’amélioration des modalités de recours aux soins et des pra­ tiques des professionnels de santé, en méde­ cine ambulatoire et dans les établissements et services de santé et médico-sociaux. À ce titre, elles publient un bilan annuel, quantitatif et qualitatif, des séjours et de l’activité des éta­ blissements de santé, portant notamment sur les actes et les interventions chirurgicales. La personne publique désignée par l’État (article L. 6113-8) en publie, chaque année, une analyse nationale et comparative par région. h) Elles encouragent et favorisent, au sein des établissements, l’élaboration et la mise en œuvre d’un volet culturel, en relation avec les autorités compétentes de l’État et les collectivités territoriales qui le souhaitent. i) Elles évaluent et identifient les besoins sanitaires des personnes en détention. Elles définissent et régulent l’offre de soins en milieu pénitentiaire. j) Elles sont chargées d’organiser les disposi­ tifs d’appui aux professionnels pour la coor­ dination des parcours de santé complexes (articles L. 6327-1 et L. 6327-2). k) Elles favorisent des actions tendant à rendre les publics cibles acteurs de leur propre santé. Elles visent, dans une démarche de respon­ sabilisation, à permettre l’appropriation des outils de prévention et d’éducation à la santé. l) Elles participent, en lien avec les universi­ tés et les collectivités territoriales concer­ nées, à l’analyse des besoins et de l’offre en matière de formation pour les profession­ nels des secteurs sanitaire et médico-social. Elles se prononcent sur la détermination par les universités des objectifs pluriannuels d’admission en 1re année du 2e cycle des études de médecine, de pharmacie, d’odontologie et de maïeutique. m) Elles s’associent avec l’ensemble des acteurs de santé, les universités, les établis­ sements publics à caractère scientifique et technologique ou tout autre organisme de recherche pour participer à l’organisation territoriale de la recherche en santé.
 
@@ -6672,7 +6428,6 @@ a) un cadre d’orientation stratégique, qui détermine des objectifs générau
 
 <!-- p. 197 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 196 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 tion de la réponse du système de santé en cas de situation sanitaire exceptionnelle (Orsan), mentionné à l’article L. 3131-11. Ils peuvent être mis en œuvre par les contrats territoriaux de santé (article L. 434-12), par les contrats territo­ riaux de santé mentale (article L. 3221-2) ou par les contrats locaux de santé (article L. 1434-10) ; c) un programme régional relatif à l’accès à la prévention et aux soins des personnes les plus démunies (PRAPS). Dans les territoires frontaliers ainsi que dans les départements et les régions d’outre-mer (DROM), le PRS organise, lorsqu’un accord-cadre internatio­ nal le permet, la coopération sanitaire et médico-sociale avec les autorités du pays voisin. Le SRS a pour objectif de structurer les évolu­ tions à apporter aux organisations des acteurs du système de santé dans une logique de trans­ versalité et de complémentarité au service des parcours de santé :
 
@@ -6696,7 +6451,6 @@ tion de la réponse du système de santé en cas de situation sanitaire exceptio
 
 <!-- p. 198 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 197 -->
 
 S’agissant des activités de médecine, chirurgie, obstétrique et odontologie (MCO), le modèle de financement est principalement fondé sur une tarification à l’activité (T2A). Celle-ci a été intro­ duite en 2004 dans les établissements publics et privés à but non lucratif financés antérieure­ ment par dotation globale (dits « établissements ex-DG ») et en 2005 dans les établissements pri­ vés (à but lucratif ou non) jusqu’alors rémunérés par des prix de journée et des forfaits techniques (dits «  établissements antérieurement sous objectif quantifié national » ou « ex-OQN »). La T2A rémunère l’activité de soins produite dans ces disciplines, quels que soient le type de séjour (hospitalisation complète, partielle, à domicile) et le statut de l’établissement, à l’exception des centres hospitaliers de Mayotte et de Saint-Pierre-et-Miquelon. Si la T2A s’applique aussi bien aux établisse­ ments ex-DG qu’aux établissements privés ex-OQN et se trouve régulée avec des objectifs communs aux deux secteurs d’établissements, des tarifs différents sont néanmoins appliqués à chaque secteur, car ils ont des périmètres comptables distincts. En effet, les tarifs des éta­ blissements ex-OQN n’incluent pas les hono­ raires perçus par les médecins, comptabilisés par ailleurs dans les dépenses de soins de ville de l’objectif national des dépenses d’assurance maladie (Ondam) et non dans les dépenses hospitalières. Ces tarifs sont toutefois calculés selon une méthodologie commune. Le péri­ mètre de la T2A a été élargi au service de santé des armées (SSA) depuis le 1er janvier 2009 et aux établissements de Guyane depuis le 1er jan­ vier 2010, avec une mise en œuvre progressive prenant fin en 2018. Les activités de soins médicaux et de réadap­ tation (SMR), de psychiatrie, ainsi que les unités de soins de longue durée (USLD), quant à elles, sont historiquement financées via une dotation annuelle de financement (DAF) pour les établis­ sements publics ou privés à but non lucratif, ou via des prix de journée pour les établissements privés à but lucratif (ainsi que pour les établisse­ ments privés à but non lucratif ayant opté pour ce mode de tarification).
 
@@ -6708,7 +6462,6 @@ Une évolution progressive des modalités de financement des établissements de
 
 <!-- p. 199 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 198 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### compte de cette dimension dans le finance­ ment des hôpitaux de proximité ;
 
@@ -6742,7 +6495,6 @@ Il conjugue une proportion de financement au montant de référence (à hauteur 
 
 <!-- p. 200 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 199 -->
 
 - des financements ciblés pour soutenir l’in­ novation, la recherche, ainsi que les activités dites d’expertise ou de recours. Par ailleurs, le Ségur de la santé, intervenu en 2020, est venu massivement revaloriser et consolider les ressources des établissements en sus de ces engagements pluriannuels, avec en particulier la mobilisation de :
 
@@ -6760,7 +6512,6 @@ Afin de mieux tenir compte de la qualité des soins délivrés par les établiss
 
 <!-- p. 201 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 200 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### des activités de MCO à compter du 1er janvier 2025. Le nouveau modèle de financement se décline
 
@@ -6776,7 +6527,6 @@ La réforme du financement pour les urgences Jusqu’au 31 décembre 2020, le fi
 
 <!-- p. 202 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 201 -->
 
 ###### La réforme du financement des activités de SMR
 
@@ -6804,7 +6554,6 @@ Jusqu’en 2021, les établissements publics et la majeure partie des établisse
 
 <!-- p. 203 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 202 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 - plusieurs compartiments de financements ciblés afin de soutenir la transformation du secteur, la structuration de la recherche en santé mentale et le développement d’activi­ tés innovantes ;
 
@@ -6902,7 +6651,6 @@ Ondam : objectif national des dépenses d’assurance maladie ; ODMCO : objectif
 
 <!-- p. 204 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 203 -->
 
 santé », afin d’améliorer la lisibilité et le suivi des dépenses hospitalières. Le niveau de l’Ondam établissements de santé est voté chaque année par le Parlement, dans le cadre du vote de la LFSS. Ce nouveau sous-objectif unique évolue, en lien avec les modalités de financement des établissements. Ainsi en 2023, ce sous-objectif est composé de :
 
@@ -6917,7 +6665,7 @@ santé », afin d’améliorer la lisibilité et le suivi des dépenses hospita
 ###### Tableau 2 Les dépenses hospitalières dans l’Ondam depuis 2009
 
 <!-- tableau id=p204-t273 pages=204 -->
-En milliards d’euros
+- **Titre** : En milliards d’euros
 
 |  | Dépenses hospitalières dans l’Ondam, hors FMESPP › Objectifs initiaux | Dépenses hospitalières dans l’Ondam, hors FMESPP › Dépenses constatées | ODSMR, ODPSY, Odam et non régulé › Objectifs initiaux | ODSMR, ODPSY, Odam et non régulé › Dépenses constatées | ODMCO + dotation Migac MCO › Objectifs initiaux | ODMCO + dotation Migac MCO › Dépenses constatées | ODMCO › Objectifs initiaux | ODMCO › Dépenses constatées | Dotation Migac MCO › Objectifs initiaux | Dotation Migac MCO › Dépenses constatées |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6943,7 +6691,6 @@ Ondam : objectif national des dépenses d’assurance maladie ; FMESPP : Fonds d
 
 <!-- p. 205 -->
 <!-- entete-page: Annexe 2 > Cadre juridique et institutionnel des établissements de santé -->
-<!-- pied-page: 204 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 L’Ondam établissements de santé voté initiale­ ment au titre de l’année 2021 s’élève à 92,9 mil­ liards d’euros. Pour l’année 2023, ce montant a été porté à 101,2 milliards d’euros, essentielle­ ment au regard des mesures exceptionnelles liées à la crise sanitaire. L’Ondam établissements de santé constitue le deuxième poste de dépense au sein de l’Ondam global (après l’enveloppe dédiée aux
 
@@ -6959,7 +6706,6 @@ L’Ondam établissements de santé voté initiale­ ment au titre de l’année
 
 <!-- p. 206 -->
 <!-- entete-page: Annexe 3 -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 205 -->
 
 ###### Les grandes sources de données sur les établissements de santé
 
@@ -6993,7 +6739,6 @@ Depuis la refonte de la SAE en 2013, l’interro­ gation est réalisée au nive
 
 <!-- p. 207 -->
 <!-- entete-page: Annexe 3 > Les grandes sources de données sur les établissements de santé -->
-<!-- pied-page: 206 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Diffusion
 
@@ -7015,7 +6760,6 @@ Le PMSI-MCO
 
 <!-- p. 208 -->
 <!-- entete-page: Annexe 3 > Les grandes sources de données sur les établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 207 -->
 
 pas totalement l’activité en MCO. Certains cen-tres hospitaliers ex-hôpitaux locaux et des cen-tres hospitaliers spécialisés en psychiatrie, entre autres, n’y répondaient pas. Jusqu’en 2009, un redressement était effectué à partir de la SAE, afin de compenser la non-réponse des établisse­ ments au PMSI-MCO. En raison de la forte amé­ lioration de l’exhaustivité du PMSI-MCO au fil du temps, en particulier depuis la mise en place de la tarification à l’activité (T 2A) en 2005, ce redressement n’est plus nécessaire. En MCO, les données d’activité et les durées de séjour pré­ sentées dans cet ouvrage proviennent du PMSI. Les durées moyennes de séjour sont calculées sur la base des séjours d’hospitalisation com­ plète de plus d’un jour hors nouveau-nés restés auprès de leur mère, et en prenant en compte une durée d’un jour en cas de décès le jour de l’admission, comme dans la SAE.
 
@@ -7031,7 +6775,6 @@ Classification des séjours par discipline d’équipement Ces distinctions entr
 
 <!-- p. 209 -->
 <!-- entete-page: Annexe 3 > Les grandes sources de données sur les établissements de santé -->
-<!-- pied-page: 208 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 comptabilisées dans la discipline à laquelle appar­ tient le lit où séjourne le patient (médecine, chirur­ gie, obstétrique et odontologie). Un séjour est considéré comme « chirurgical » lorsque le lit est répertorié en chirurgie, même si le patient n’est pas opéré, et comme « médical » si le lit est recensé en médecine. Ce classement est cohérent avec la logique de la SAE, qui est orientée vers l’analyse des moyens (facteurs de production) mobilisés pour un malade, et qui se fonde là aussi sur le typage des unités médicales du PMSI entre unités de méde­ cine, de chirurgie, d’obstétrique ou d’odontologie. Dans les fiches de cet ouvrage décrivant spécifi­ quement les séjours hospitaliers, l’ambition est davantage de décrire les prestations délivrées au patient. Le classement retenu pour les séjours par discipline d’équipement correspond donc au calcul de l’activité de soins effectué par l’ATIH à partir du GHM du séjour. Si le séjour a pour caté­ gorie majeure de diagnostic « obstétrique », il est classé en obstétrique. L’affectation se fait en séjour chirurgical si au moins un acte opératoire significatif (« classant ») est réalisé entre les dates d’entrée et de sortie de l’entité, quelle que soit la discipline à laquelle le lit où séjourne le patient est rattaché. Enfin, s’il n’entre pas dans les deux
 
@@ -7040,7 +6783,7 @@ précédentes catégories, le séjour est qualifié de médical. Les données du
 ###### Tableau 1 Répartition du nombre de séjours en fonction du lieu d’hospitalisation issu du typage des unités médicales et de l’activité réalisée en 2023
 
 <!-- tableau id=p209-t317 pages=209 -->
-En milliers
+- **Titre** : En milliers
 
 | Répartition des séjours en fonction de l’activité réalisée (via le groupage GHM) Lieu d’hospitalisation (issu du typage des Activité interventionnelle unités médicales) Chirurgie Médecine Obstétrique (techniques peu invasives) |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -7049,14 +6792,16 @@ En milliers
 | Gynécologie-obstétrique | 166 | 607 | 35 | 999 |
 | Dialyse | 0 | 2 | 1 | 0 |
 | Urgence | 15 | 1 532 | 7 | 2 |
-<!-- /tableau -->
 
-Lecture > La majorité des séjours se déroulant dans une unité médicale de chirurgie sont accompagnés d’un acte de chirurgie (5 612 milliers) ou d’un acte interventionnel (2 437 milliers), mais 870 milliers sont des séjours de médecine et 45 milliers des séjours d’obstétrique. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Source > ATIH, PMSI-MCO 2023, traitements DREES.
+- **Lecture** : La majorité des séjours se déroulant dans une unité médicale de chirurgie sont accompagnés d’un acte de chirurgie (5 612 milliers) ou d’un acte interventionnel (2 437 milliers), mais 870 milliers sont des séjours de médecine et 45 milliers des séjours d’obstétrique.
+- **Champ** : France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA.
+- **Source** : ATIH, PMSI-MCO 2023, traitements DREES.
+<!-- /tableau -->
 
 ###### Tableau 2 Répartition du nombre de séjours en fonction du mode d’hospitalisation issu du typage des unités médicales et de la durée effective du séjour (avec ou sans nuitée) en 2023
 
 <!-- tableau id=p209-t515 pages=209 -->
-En milliers
+- **Titre** : En milliers
 
 | Mode d’hospitalisation (issu du typage des unités médicales) | Nombre total de séjours | Nombre de séjours de plus d’un jour (avec nuitée) | Nombre de séjours de moins d’un jour (sans nuitée) |
 | --- | --- | --- | --- |
@@ -7069,7 +6814,6 @@ En milliers
 
 <!-- p. 210 -->
 <!-- entete-page: Annexe 3 > Les grandes sources de données sur les établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 209 -->
 
 ###### Le PMSI-SMR
 
@@ -7087,7 +6831,6 @@ La dépendance est recueillie à travers des variables mesurant le degré d’au
 
 <!-- p. 211 -->
 <!-- entete-page: Annexe 3 > Les grandes sources de données sur les établissements de santé -->
-<!-- pied-page: 210 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Le PMSI-HAD • Le recueil PMSI-HAD Depuis 2005, le PMSI-HAD permet de mesurer
 
@@ -7107,7 +6850,6 @@ Les données sociales
 
 <!-- p. 212 -->
 <!-- entete-page: Annexe 3 > Les grandes sources de données sur les établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 211 -->
 
 Pour 2018, 1 % des données du champ privé pro­ viennent des DADS ; ce nombre n’est plus que de 0,1 % pour 2019. En 2022, conformément au décret n° 2016-611 du 18 mai 2016, les employeurs de la fonction publique ont basculé leur système de déclara­ tion sociale en DSN. À cette occasion, ils ont pu revoir leurs systèmes d’information et de décla­ ration, et donc modifier potentiellement leurs comportements déclaratifs.
 
@@ -7123,13 +6865,11 @@ Poste (fiche 08, « Les salaires dans le secteur hos­ pitalier ») : au sens 
 
 <!-- p. 213 -->
 <!-- entete-page: Annexe 3 > Les grandes sources de données sur les établissements de santé -->
-<!-- pied-page: 212 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 dans le secteur privé. Ainsi, en 2022, environ 30 500 agents occupaient au moins deux postes actifs non annexes au 31 décembre, l’un dans le secteur public et l’autre, beaucoup plus rémuné­ rateur, dans le secteur privé. Les postes occupés par ces agents dans le secteur public ne sont désormais plus comptabilisés. Condition d’emploi (fiche 08, « Les salaires dans le secteur hospitalier ») : un poste est dit à temps complet (ou à temps plein) si le salarié effectue le nombre d’heures journalier conforme à la durée légale. Un poste est dit à temps partiel dans les autres cas (à condition que le temps et la durée de travail ne soient pas négligeables). Salaire net mensuel moyen (fiche 08, « Les salaires dans le secteur hospitalier ») : il est calculé à partir du revenu net fiscal annuel disponible dans les sources en entrée de la BTS ou du Siasp, divisé par douze pour correspondre à un salaire men­ suel. Il est net de toute cotisation sociale, y com­ pris de la contribution sociale généralisée (CSG) et de la contribution au remboursement de la dette sociale (CRDS). Pour chacun des postes, le salaire est donné en équivalent temps plein (ETP), ce qui correspond à la somme qu’aurait perçue le salarié s’il avait travaillé toute l’année à temps plein. Les moyennes sont obtenues en pondérant les salaires annualisés par les ETP, c’est-à-dire au prorata de la durée d’emploi et de la quotité travaillée de chaque poste. Par exemple, un poste occupé durant six mois à temps plein et rémunéré 10 000 euros compte pour 0,5 ETP, rémunéré 20 000 euros par an. Un poste occupé toute l’année avec une quotité travaillée de 60 % et rémunéré 12 000 euros compte pour 0,6 ETP rémunéré 20 000 euros par an. Le salaire net annuel moyen correspond au salaire net moyen versé par les établissements.
 
 <!-- p. 214 -->
 <!-- entete-page: Annexe 3 > Les grandes sources de données sur les établissements de santé -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 213 -->
 
 ###### Données de consommation des médicaments et dispositifs médicaux implantables de la liste en sus
 
@@ -7145,7 +6885,6 @@ Les données comptables et financières des hôpitaux publics (fiche 23, « La 
 
 <!-- p. 215 -->
 <!-- entete-page: Annexe 4 Annexe 4 > Liste des sigles et acronymes Annexe 4 > Liste des sigles et acronymes -->
-<!-- pied-page: 214 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### Liste des sigles et acronymes
 
@@ -7275,7 +7014,6 @@ Les données comptables et financières des hôpitaux publics (fiche 23, « La 
 
 <!-- p. 216 -->
 <!-- entete-page: Annexe 4 > Liste des sigles et acronymes -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 215 -->
 
 ###### DG : dotation globale
 
@@ -7439,7 +7177,6 @@ Les données comptables et financières des hôpitaux publics (fiche 23, « La 
 
 <!-- p. 217 -->
 <!-- entete-page: Annexe 4 > Liste des sigles et acronymes -->
-<!-- pied-page: 216 Les établissements de santé en 2023 > Édition 2025 > DREES -->
 
 ###### P
 
@@ -7607,7 +7344,6 @@ Les données comptables et financières des hôpitaux publics (fiche 23, « La 
 
 <!-- p. 218 -->
 <!-- entete-page: Annexe 4 > Liste des sigles et acronymes -->
-<!-- pied-page: Les établissements de santé en 2023 > Édition 2025 > DREES 217 -->
 
 ###### T
 
